@@ -1,0 +1,262 @@
+{
+  "material": "1QS",
+  "unidade": "II",
+  "edicao": "DSSSE2, 1999",
+  "paginas_impressas": [
+    70,
+    72
+  ],
+  "paginas_pdf": [
+    95,
+    97
+  ],
+  "estado_original": "extraido por posicao e conferido nas imagens; manter os sinais editoriais",
+  "linhas": [
+    {
+      "numero": 1,
+      "original": "ורחמי חסדו גמל עלינו מעולם ועד עולם והכוהנים מברכים את כול",
+      "analise": "ורחמי: ו + plural construto de רחמים, compaixões, ligado a חסדו, bondade com sufixo dele. גמל, Qal perfeito 3ms, conceder/retribuir; עלינו, sobre nós. מעולם ועד עולם: duração. והכוהנים מברכים: sacerdotes, plural, particípio Piel de ברך; את כול inicia o objeto, continuado na linha 2.",
+      "portugues": "e as compaixões de sua bondade concedeu sobre nós desde sempre e para sempre. E os sacerdotes abençoam todos os"
+    },
+    {
+      "numero": 2,
+      "original": "אנשי גורל אל ההולכים תמים בכול דרכיו ואומרים יברככה בכול",
+      "analise": "אנשי: plural construto de איש; גורל אל, lote de El. ההולכים: artigo + particípio Qal plural de הלך; תמים, íntegro, empregado distributivamente. בכול דרכיו: em todos os caminhos dele. ואומרים, particípio Qal plural de אמר; יברככה, forma volitiva Piel 3ms de ברך com objeto 2ms. בכול continua na linha 3.",
+      "portugues": "homens do lote de El (אל, \"Deus\"), os que andam íntegros em todos os seus caminhos, e dizem: Que te abençoe com todo"
+    },
+    {
+      "numero": 3,
+      "original": "טוב וישמורכה מכול רע ויאר לבכה בשכל חיים ויחונכה בדעת עולמים",
+      "analise": "טוב, bem, completa כול. וישמורכה: שמר, Qal volitivo 3ms + objeto 2ms. מכול רע: de todo mal. ויאר: אור, Hiphil volitivo; לבכה, coração teu. בשכל חיים, discernimento de vida, construção nominal. ויחונכה: חנן, Qal volitivo com objeto 2ms. בדעת עולמים: conhecimento de duração ilimitada; plural עולמים não exige vários mundos.",
+      "portugues": "bem e te guarde de todo mal, e ilumine teu coração com discernimento de vida, e te favoreça com conhecimento eterno,"
+    },
+    {
+      "numero": 4,
+      "original": "וישא פני חסדיו לכה לשלום עולמים vacat והלויים מקללים את כול אנשי",
+      "analise": "וישא: נשא, Qal volitivo 3ms; פני חסדיו: face das bondades dele, expressão de acolhimento. לכה, para ti; לשלום עולמים, paz duradoura. vacat assinala espaço. והלויים מקללים: levitas + particípio Piel plural de קלל. את כול אנשי inicia o objeto da maldição.",
+      "portugues": "e levante para ti a face de suas bondades, para paz eterna. E os levitas amaldiçoam todos os homens do"
+    },
+    {
+      "numero": 5,
+      "original": "גורל בליעל וענו ואמרו ארור אתה בכול מעשי רשע אשמתכה יתנכה",
+      "analise": "גורל בליעל: lote de Beliyyaal. וענו ואמרו: ענה e אמר, perfeitos coordenados de valor prescritivo. ארור: particípio passivo Qal de ארר; אתה, tu. בכול מעשי רשע אשמתכה: obras de perversidade da tua culpa, cadeia nominal densa. יתנכה: נתן, Qal volitivo 3ms + objeto 2ms; sujeito na linha 6.",
+      "portugues": "lote de Beliyyaal (בליעל, \"perversidade\"), e respondem e dizem: Maldito és tu em todas as obras de perversidade de tua culpa. Que te dê"
+    },
+    {
+      "numero": 6,
+      "original": "אל זעוה ביד כול נוקמי נקם ויפקיד אחריכה כלה ביד כול משלמי",
+      "analise": "אל é o sujeito de יתנכה. זעוה, terror, predicativo cuja ligação é difícil. ביד כול נוקמי נקם: pela mão de todos os vingadores de vingança, נקם repetido. ויפקיד: פקד, Hiphil volitivo, determinar/encarregar; אחריכה, atrás de ti. כלה, destruição. ביד כול משלמי: particípio Piel construto plural de שלם; complemento na linha 7.",
+      "portugues": "El [como] terror [?], pela mão de todos os vingadores de vingança, e determine atrás de ti destruição, pela mão de todos os que pagam"
+    },
+    {
+      "numero": 7,
+      "original": "גמולים ארור אתה לאין רחמים כחושך מעשיכה וזעום אתה",
+      "analise": "גמולים: plural de גמול, retribuições, completa משלמי. ארור אתה לאין רחמים: maldito tu, sem compaixão. כחושך מעשיכה: conforme a escuridão das tuas obras. וזעום: particípio passivo de זעם, objeto de indignação; אתה repete o destinatário.",
+      "portugues": "retribuições. Maldito és tu, sem compaixão, conforme a escuridão de tuas obras; e alvo de indignação és tu"
+    },
+    {
+      "numero": 8,
+      "original": "באפלת אש עולמים לוא יחונכה אל בקוראכה ולוא יסלח לכפר עווניך",
+      "analise": "באפלת אש עולמים: em treva de fogo eterno, cadeia construta; não substituir o paradoxo por fogo luminoso. לוא יחונכה: חנן, Qal negado, favorecer-te. אל, sujeito. בקוראכה: קרא, infinitivo + sufixo 2ms, quando invocas. ולוא יסלח לכפר עווניך: סלח Qal negado + כפר infinitivo Piel, perdoar para expiar iniquidades tuas.",
+      "portugues": "na treva de fogo eterno. Não te favoreça El quando invocares, e não perdoe para expiar tuas iniquidades."
+    },
+    {
+      "numero": 9,
+      "original": "ישא פני אפו לנקמתכה ולוא יהיה לכה שלום בפי כול אוחזי אבות",
+      "analise": "ישא פני אפו: נשא Qal + face da ira dele; paralelo invertido da bênção da linha 4. לנקמתכה: vingança contra ti, sufixo objetivo. ולוא יהיה לכה שלום: ausência de paz. בפי כול אוחזי אבות: boca de todos os que seguram, אחז particípio construto plural; אבות graficamente coincide com pais/antepassados, mas o objeto da expressão permanece duvidoso.",
+      "portugues": "Levante a face de sua ira para vingar-se de ti, e não haja para ti paz na boca de todos os que se apegam aos antepassados [?]."
+    },
+    {
+      "numero": 10,
+      "original": "וכול העוברים בברית אומרים אחר המברכים והמקללים אמן אמן",
+      "analise": "וכול העוברים: quantificador + particípio Qal plural de עבר, os que entram/passam. בברית, na aliança. אומרים, particípio plural; אחר המברכים והמקללים: depois dos que abençoam e amaldiçoam, particípios Piel substantivados. אמן repetido sem variação.",
+      "portugues": "E todos os que entram na aliança dizem depois dos que abençoam e dos que amaldiçoam: amen (אמן, \"assim seja\"), amen."
+    },
+    {
+      "numero": 11,
+      "original": "vacat והוסיפו הכוהנים והלויים ואמרו ארור בגלולי לבו לעבור",
+      "analise": "והוסיפו: יסף, Hiphil perfeito plural prescritivo, acrescentar. הכוהנים והלויים: sujeitos. ואמרו, dizer. ארור, passivo, começa nova maldição. בגלולי לבו: ב + plural construto de גלול com coração dele. לעבור, infinitivo Qal de עבר, transgredir/passar; ligação sintática com a frase seguinte é incerta.",
+      "portugues": "E acrescentem os sacerdotes e os levitas, e digam: Maldito pelos ídolos de seu coração, ao passar [?],"
+    },
+    {
+      "numero": 12,
+      "original": "הבא בברית הזות ומכשול עוונו ישים לפניו להסוג בו והיה",
+      "analise": "הבא: artigo + particípio Qal singular de בוא, quem entra. בברית הזות: nesta aliança, grafia longa do demonstrativo. ומכשול עוונו: tropeço de sua iniquidade. ישים: שים, Qal 3ms; לפניו: diante dele. להסוג בו: סוג, infinitivo, recuar por isso/nele. והיה introduz a ocorrência da linha 13.",
+      "portugues": "aquele que entra nesta aliança e põe diante de si o tropeço de sua iniquidade, para recuar por ele. E será"
+    },
+    {
+      "numero": 13,
+      "original": "בשומעו את דברי הברית הזות יתברך בלבבו לאמור שלום יהי לי",
+      "analise": "בשומעו: ב + infinitivo Qal de שמע com sufixo 3ms; ו está sobrescrito na edição. את דברי הברית הזות: palavras desta aliança. יתברך: ברך Hithpael 3ms, abençoar-se. בלבבו: no seu coração. לאמור: infinitivo de אמר. שלום יהי לי: paz haja para mim, היה volitivo.",
+      "portugues": "que, ao ouvir as palavras desta aliança, se abençoará em seu coração, dizendo: Paz haja para mim,"
+    },
+    {
+      "numero": 14,
+      "original": "כיא בשרירות לבי אלך ונספתה רוחו הצמאה עם הרויה לאין",
+      "analise": "כיא: pois/embora, ligação do discurso citado. בשרירות לבי: na obstinação do meu coração. אלך: הלך Qal 1cs. ונספתה: ספָה, Nifal perfeito 3fs, ser varrida/arrastada; concorda com רוחו. הצמאה e הרויה: adjetivos femininos, sedenta e saciada; o segundo elide רוח. עם: com. לאין continua na linha 15.",
+      "portugues": "embora eu ande na obstinação de meu coração. E será varrida sua ruach (רוח, \"sopro, espírito\") sedenta junto com a saciada, sem"
+    },
+    {
+      "numero": 15,
+      "original": "סליחה אף אל וקנאת משפטיו יבערו בו לכלת עולמים ידבקו בו כול",
+      "analise": "סליחה, perdão, completa a negação anterior. אף אל: ira de El. וקנאת משפטיו: zelo de seus juízos. יבערו: בער Qal plural, arder, sujeito composto. בו: nele. לכלת עולמים: destruição eterna. ידבקו: דבק Qal plural, aderir; בו כול introduz o sujeito da linha 16.",
+      "portugues": "perdão. A ira de El e o zelo de seus juízos arderão nele para destruição eterna; apegar-se-ão a ele todas as"
+    },
+    {
+      "numero": 16,
+      "original": "אלות הברית הזות ויבדילהו אל לרעה ונכרת מתוך כול בני אור בהסוגו",
+      "analise": "אלות: plural de אלה, maldições, não plural do título אל. הברית הזות: esta aliança. ויבדילהו: בדל Hiphil 3ms + objeto 3ms; אל sujeito; לרעה, para mal. ונכרת: כרת Nifal 3ms, ser cortado. מתוך כול בני אור: dentre todos os filhos de luz. בהסוגו: סוג, infinitivo + sufixo, quando recua.",
+      "portugues": "maldições desta aliança, e El o separará para mal, e será cortado dentre todos os filhos de luz ao recuar"
+    },
+    {
+      "numero": 17,
+      "original": "מאחרי אל בגלוליו ומכשול עוונו יתן גורלו בתוך ארורי עולמים",
+      "analise": "מאחרי אל: de seguir/atrás de El, continua o recuar. בגלוליו: por/com seus ídolos. ומכשול עוונו: tropeço de sua iniquidade. יתן: נתן Qal 3ms, dar, cujo sujeito pode retomar tropeço ou El. גורלו: seu lote. בתוך ארורי עולמים: entre malditos eternos, ארר particípio passivo plural construto.",
+      "portugues": "de seguir El, por seus ídolos e [pelo] tropeço de sua iniquidade. Dará seu lote [?] entre os malditos eternos."
+    },
+    {
+      "numero": 18,
+      "original": "וכול באי הברית יענו ואמרו אחריהם אמן אמן vacat",
+      "analise": "וכול באי הברית: todos os entrantes na aliança, בוא particípio construto plural. יענו: ענה Qal 3mp, responder. ואמרו: אמר perfeito coordenado, valor prescritivo. אחריהם: depois deles. אמן אמן: resposta dupla. vacat não é palavra do manuscrito.",
+      "portugues": "E todos os que entram na aliança responderão e dirão depois deles: amen, amen."
+    },
+    {
+      "numero": 19,
+      "original": "vacat ככה יעשו שנה בשנה כול יומי ממשלת בליעל הכוהנים יעבורו",
+      "analise": "ככה יעשו: assim farão, עשה Qal 3mp. שנה בשנה: ano por ano. כול יומי ממשלת בליעל: todos os dias do domínio de Beliyyaal. הכוהנים יעבורו: os sacerdotes passarão, עבר Qal plural, abrindo a ordem de entrada.",
+      "portugues": "Assim farão ano por ano, todos os dias do domínio de Beliyyaal. Os sacerdotes passarão"
+    },
+    {
+      "numero": 20,
+      "original": "ברשונה בסרך לפי רוחותם זה אחר זה והלויים יעבורו אחריהם",
+      "analise": "ברשונה: primeiro, ordinal adverbial. בסרך: em ordem, substantivo da raiz סרך. לפי רוחותם: segundo suas ruach no plural com sufixo 3mp, não traduzir automaticamente como graduação administrativa. זה אחר זה: um após outro. והלויים יעבורו אחריהם: repetição do passar, seguida dos levitas.",
+      "portugues": "primeiro, em ordem, segundo suas ruchot (רוחות, \"sopros, espíritos\"), um após outro, e os levitas passarão depois deles."
+    },
+    {
+      "numero": 21,
+      "original": "וכול העם {.}יעבורו בשלישית בסרך זה אחר זה לאלפים ומאות",
+      "analise": "וכול העם: todo o povo, sujeito coletivo. {.}: sinal apagado, não pronunciado. יעבורו: עבר Qal plural. בשלישית: em terceiro lugar. בסרך זה אחר זה: repetição de ordem. לאלפים ומאות: por milhares e centenas, agrupamento; preserva números sem acrescentar chefes.",
+      "portugues": "E todo o povo passará em terceiro lugar, em ordem, um após outro, por milhares e centenas"
+    },
+    {
+      "numero": 22,
+      "original": "וחמשים ועשרות לדעת כול איש ישראל איש בית מעמדו ביחד אל",
+      "analise": "וחמשים ועשרות: grupos de cinquenta e dezenas. לדעת: ידע infinitivo Qal, para conhecer/saber. כול איש ישראל: cada homem de Yisrael. איש בית מעמדו: cada um, casa de sua posição, nominal sem verbo expresso. ביחד אל: na comunidade de El; אל é título, não negação aqui.",
+      "portugues": "e grupos de cinquenta e dezenas, para que cada homem de Yisrael conheça, cada um, a casa de sua posição na comunidade de El,"
+    },
+    {
+      "numero": 23,
+      "original": "לעצת עולמים ולוא ישפול איש מבית מעמדו ולוא ירום ממקום גורלו",
+      "analise": "לעצת עולמים: para conselho eterno. ולוא ישפול: שפל Qal 3ms negado, descer; איש: nenhum homem sob a negação. מבית מעמדו: da casa de sua posição. ולוא ירום: רום Qal 3ms negado, subir. ממקום גורלו: do lugar de seu lote.",
+      "portugues": "para conselho eterno. E nenhum homem descerá da casa de sua posição, e não subirá do lugar de seu lote,"
+    },
+    {
+      "numero": 24,
+      "original": "כיא הכול יהיו ביחד אמת וענות טוב ואהבת חסד ומחשבת צדק",
+      "analise": "כיא הכול יהיו: pois todos serão/estarão, היה Qal plural. ביחד אמת: em comunidade de verdade, expressão nominal. וענות טוב: humildade de bem, construção cuja articulação é densa. ואהבת חסד: amor de bondade. ומחשבת צדק: pensamento de justiça, חשב e צדק; termos coordenados sem fusão.",
+      "portugues": "pois todos estarão em comunidade de verdade e humildade de bem e amor de bondade e pensamento de justiça,"
+    },
+    {
+      "numero": 25,
+      "original": "איש לרעהו בעצת קודש ובני סוד עולמים וכול המואס לבוא",
+      "analise": "איש לרעהו: cada um para seu próximo, reciprocidade. בעצת קודש: em conselho de santidade. ובני סוד עולמים: e filhos de conselho reservado eterno, construção sem verbo; סוד admite assembleia ou segredo. וכול המואס לבוא: todo aquele que rejeita entrar, מאס particípio Qal + בוא infinitivo.",
+      "portugues": "cada um para seu próximo, em conselho de santidade, e [serão] filhos de conselho reservado eterno. E todo aquele que rejeita entrar"
+    },
+    {
+      "numero": 26,
+      "original": "[בברית א]ל ללכת בשרירות לבו לוא [יעבור בי]חד אמתו כיא געלה",
+      "analise": "[בברית א]ל: restauração editorial parcialmente dentro de El. ללכת: הלך infinitivo, finalidade/conduta. בשרירות לבו: obstinação do coração dele. לוא [יעבור בי]חד אמתו: não passará/entrará na comunidade da verdade dele, parte restaurada. כיא געלה: pois rejeitou, געל Qal 3fs; sujeito נפשו só na coluna III.",
+      "portugues": "[na aliança de El], para andar na obstinação de seu coração, não [entrará na comunidade] de sua verdade, pois rejeitou"
+    }
+  ],
+  "fase": "rascunho revisto contra original e comparado com apoio",
+  "conferencia_original": "Releitura das 26 linhas contra o hebraico local: divisões, coordenações, quantificadores, sufixos, sinais editoriais e continuidade entre colunas conferidos; dúvidas mantidas.",
+  "apoio_ingles_consultado": true,
+  "paginas_apoio_pdf": [
+    96,
+    98
+  ],
+  "notas": [
+    {
+      "id": "N1",
+      "linhas": "II,1-4",
+      "texto": "A bênção começa na coluna I. As palavras finais de uma linha impressa não coincidem sempre com o fim da linha do rolo: II,1 termina com את כול; II,2, com בכול; II,3, com עולמים. A numeração foi reconstituída pela posição dos algarismos e conferida na imagem, PDF 95 e 97."
+    },
+    {
+      "id": "N2",
+      "linhas": "II,1-4",
+      "texto": "Bondade, conhecimento, íntegro e verdade mantêm o vocabulário da coluna I. מעולם ועד עולם foi vertido desde sempre e para sempre. O plural עולמים na duração não afirma por si a existência de muitos mundos."
+    },
+    {
+      "id": "N3",
+      "linhas": "II,4.9",
+      "texto": "Levantar a face é a imagem hebraica conservada. Na bênção, exprime acolhimento; na maldição, a face da ira se volta contra o destinatário. חסדיו é plural, suas bondades; não foi reduzido ao singular do apoio inglês."
+    },
+    {
+      "id": "N4",
+      "linhas": "II,5-6",
+      "texto": "[?] יתנכה אל זעוה: conservou-se Que te dê El [como] terror, com suplemento visível. Também se pode entender entregar-te ao terror; a tradução inglesa adota essa ligação. Klein, זעוה, p. 201 / PDF 217, confirma terror, mas não resolve a ausência de ל antes do nome. A sintaxe continua aberta."
+    },
+    {
+      "id": "N5",
+      "linhas": "II,6-8",
+      "texto": "Vingadores de vingança conserva a repetição de נקם. Retribuições conserva o plural גמולים. זעום recebeu alvo de indignação, sem impor uma sentença judicial não expressa; Klein p. 201 / PDF 217 admite maldito/irado. A treva de fogo é a imagem do texto, conservada sem harmonização."
+    },
+    {
+      "id": "N6",
+      "linhas": "II,8.15",
+      "texto": "סלח / סליחה é perdoar / perdão (Klein p. 447 / PDF 463); רחמים, em II,7, é compaixão. O apoio inglês usa mercy também em II,15, mas o substantivo hebraico aqui é סליחה. כפר é expiar (Klein p. 284 / PDF 300), distinto de perdoar."
+    },
+    {
+      "id": "N7",
+      "linhas": "II,9",
+      "texto": "[?] אוחזי אבות: apegam-se aos antepassados traduz provisoriamente אחז e אב, sem pretender identificar a função dos participantes. O apoio traz intercessores; não foi encontrada no Klein uma explicação dessa expressão completa. אב, p. 1 / PDF 17, tem plural אבות; אוב, p. 9 / PDF 25, também registra esse plural para um homônimo com sentido de necromante/fantasma. Essas coincidências gráficas não decidem o contexto. Não se acrescentou intercessão nem necromancia ao corpo como certeza."
+    },
+    {
+      "id": "N8",
+      "linhas": "II,10.18",
+      "texto": "amen é confirmação, assim seja (consulta anterior Klein p. 35 / PDF 51). A dupla ocorrência foi mantida. vacat marca espaço deixado no rolo; no português foi representado pela separação dos períodos, sem palavra acrescentada."
+    },
+    {
+      "id": "N9",
+      "linhas": "II,11-13",
+      "texto": "[?] A ligação de לעבור com a maldição é difícil. Ao passar conserva o verbo עבר sem convertê-lo silenciosamente em reverenciar os ídolos, como a articulação do apoio sugere. Há possibilidade de leitura transgredir. O sujeito aquele que entra vem em II,12. O trecho pede consulta especializada de sintaxe; não foi alisado para esconder a dificuldade. Em בשומעו, II,13, o ו sobrescrito da edição foi integrado à palavra e registrado aqui."
+    },
+    {
+      "id": "N10",
+      "linhas": "II,12.17",
+      "texto": "Tropeço traduz מכשול, de כשל, conforme Klein p. 347 / PDF 363. A metáfora da pedra/obstáculo permanece. סוג é recuar; a imagem não foi transformada em cair apenas porque o inglês adota esse desenvolvimento."
+    },
+    {
+      "id": "N11",
+      "linhas": "II,14",
+      "texto": "ruach é a forma já prevista na F12, agora efetivamente consultada em Klein p. 610 / PDF 626. O campo inclui vento, sopro, alma/espírito. Aqui a ruach é descrita como sedenta. Mantém-se o feminino do hebraico; a forma simples não decide uma doutrina sobre a alma. Sedenta com a saciada conserva o contraste צמאה / רויה (רוה, mesma página). Sua interpretação coletiva e o alcance de será varrida não são substituídos por uma explicação dentro do texto."
+    },
+    {
+      "id": "N12",
+      "linhas": "II,16-17",
+      "texto": "[?] O sujeito de יתן em II,17 pode retomar El após a expressão por seus ídolos e [pelo] tropeço de sua iniquidade; outra articulação dá a tropeço função de sujeito. O português omite o sujeito de Dará e mantém [?], sem decidir silenciosamente. [Pelo] repete a preposição de בגלוליו para explicitar a coordenação em português. O sufixo seu de lote retoma o excluído."
+    },
+    {
+      "id": "N13",
+      "linhas": "II,19-23",
+      "texto": "A ordem anual do ingresso conserva sacerdotes, levitas e povo, depois milhares, centenas, cinquenta e dezenas. Passar descreve o ingresso, o mesmo verbo עבר de entrar na aliança. Ruchot é plural de ruach, proposto com base em רוחות, Klein p. 610 / PDF 626; segundo suas ruchot não foi reduzido a antiguidade ou cargo. Casa de sua posição conserva בית מעמדו, sem criar uma casa física na organização."
+    },
+    {
+      "id": "N14",
+      "linhas": "II,21.24-25",
+      "texto": "O sinal {.} foi apagado e não é pronunciado. Em II,24, humildade de bem mantém a ligação nominal densa; o inglês desenvolve proper meekness. Em II,25, [serão] é suplemento português. Filhos de conselho reservado conserva בני סוד; conselho/assembleia e reserva são possibilidades do verbete סוד (Klein p. 437 / PDF 453). Não se trata de um novo nome próprio."
+    },
+    {
+      "id": "N15",
+      "linhas": "II,26; III,1",
+      "texto": "Os colchetes do original são da edição. Na tradução, [na aliança de El] e [entrará na comunidade] envolvem expressões com restauração parcial; a extensão exata das letras restauradas deve ser vista no hebraico. Não se completa a frase no fim da coluna: pois rejeitou recebe seu sujeito sua alma em III,1. A tradução não funde essas duas linhas."
+    },
+    {
+      "id": "N16",
+      "linhas": "II,4-11: outros testemunhos",
+      "texto": "Consultados os originais de 4Q256 II-III, p. 512 / PDF 537, e 4Q257 II, p. 516 / PDF 541. Os trechos conservados se sobrepõem às maldições; muitas palavras estão em lacunas/restaurações. A coordenação וישא em 4Q256 III,3 tem um e inicial onde 1QS II,9 tem ישא. Esse e não foi levado ao corpo de 1QS. Não se identificou nesses trechos uma leitura preservada que resolvesse אוחזי אבות. Isto é comparação localizada, não colação completa de todos os fragmentos."
+    }
+  ],
+  "estado": "rascunho conferido; duvidas abertas; nao aprovado filologicamente"
+}

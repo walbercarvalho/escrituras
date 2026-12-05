@@ -66,3 +66,20 @@ Acrescentar uma entrada datada a cada sessão ou lote. Informar o material e a u
 - Estado ao entregar: rascunho conferido, aguardando avaliação de estilo de Walber. Não houve início da coluna II nem criação de HTML. A parada após a primeira unidade cumpre a instrução do projeto.
 
 - Verificações finais: numeração I,1-26, correspondência entre dados e entrega, inventário de palavras do original, cinco marcadores de dúvida, 15 notas, 33 consultas e sete entradas no glossário conferidos. Fonte PDF e Klein conservaram seus SHA-256 do manifesto da Etapa 0. O resultado foi registrado em _trabalho/1qs-coluna-I-verificacao.json.
+
+
+## 05/12/2026: aprovação do estilo e lote 1QS II-III
+
+- Walber respondeu A à avaliação da primeira unidade: manter o estilo e continuar. Registrado na F26. A resposta não é aprovação do HTML nem resolução das cinco dúvidas de I.
+- Executado lote de duas colunas, II e III, do mesmo testemunho 1QS. São 52 linhas novas; I-III somam 78 linhas. O restante do material não foi traduzido.
+- Originais extraídos das páginas impressas 70, 72, 74 e 76, PDF 95, 97, 99 e 101. Os algarismos internos do texto indicam as linhas do rolo; a quebra da página impressa não serve para dividi-las.
+- Registradas análises das 52 linhas antes do português. As imagens dos verbetes do Klein foram abertas para os 24 grupos distintos anotados no lote, com página impressa e PDF. Consultas sem resultado confirmatório foram identificadas como limite.
+- Rascunhos independentes preservados antes da comparação com o inglês das páginas PDF 96, 98, 100 e 102. As extrações integrais desse apoio permanecem como consulta local, fora do histórico versionado; a entrega não reproduz sua tradução.
+- Releitura contra o hebraico e comparação realizadas. Em III,2, tumulto recebeu [?], pois o apoio traz lodo e o Klein não confirmou esse valor para a grafia do manuscrito. Em III,9, limpeza do primeiro rascunho foi revista para quebrantamento [?], sem apresentar o sentido qumrânico como comprovado. Em III,16-17, a pontuação foi revista para a oração Em sua mão [estão] os juízos.
+- Consultados localmente os originais paralelos de 4Q255 2, 4Q256 II-III e 4Q257 II-III, PDF 535, 537, 541 e 543. Variantes relevantes anotadas, sem misturá-las ao corpo de 1QS; não houve colação integral de todos os fragmentos.
+- Ruach foi consultada e sua página completada no glossário; ruchot foi proposta para os plurais רוחות e רוחי. Mantidas as formas anteriores.
+- Entregas com 16 notas em II e 20 em III. Dúvidas marcadas em quatro linhas de II e seis de III; III,3 contém mais de uma questão. Isto não é contagem de todas as interpretações alternativas.
+- Verificadas as contagens, a numeração, o pareamento original/português e o inventário de letras hebraicas. Fonte e Klein mantêm o SHA-256 do manifesto da Etapa 0. Essas verificações não provam a correção filológica.
+- Corrigido em FILA.md um caminho do Vaticanus com prefixo duplicado; o caminho simples foi conferido e o PDF existe. Nenhum arquivo de fonte foi modificado.
+- PROGRESSO.md, CATALOGO.md, FILA.md, GLOSSARIO.md e LICOES.md atualizados. A documentação anterior do diário permanece como registro do estado de cada etapa.
+- HTML continua pendente de organização. Coluna IV não iniciada. Não foi necessária instalação de ferramenta ou habilidade.

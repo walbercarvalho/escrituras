@@ -3,7 +3,7 @@
 - Texto-base: transcrição de 1QS em Florentino García Martínez e Eibert J. C. Tigchelaar, The Dead Sea Scrolls Study Edition, segunda edição, 1999, p. 70, página 95 do PDF.
 - Arquivo da fonte: 01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf.
 - Data: 05/12/2026.
-- Estado: rascunho, conferido contra a fonte e comparado com o apoio inglês; aguardando avaliação de Walber.
+- Estado: rascunho, conferido contra a fonte e comparado com o apoio inglês; estilo aprovado por Walber em 05/12/2026 (F26), com as cinco dúvidas filológicas ainda abertas.
 - Unidade e numeração: coluna I, linhas 1 a 26 do testemunho 1QS. As linhas do rolo não são versículos bíblicos e algumas frases continuam na linha seguinte.
 - Leitura: o original aparece acima do português, conforme F16. [...] indica lacuna; [palavras] indica restauração ou suplemento, distinguido nas notas; [?] indica dúvida. Letras entre chaves no original foram canceladas pelo copista.
 - Dúvidas ainda abertas: I,1; I,9; I,21; I,23; I,26. Ver N1, N6, N12, N13 e N14.

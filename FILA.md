@@ -1,12 +1,12 @@
 # Fila de manuscritos e textos para escolha
 
-Estado em 05/12/2026, após a Etapa 0. 1QS foi escolhido por Walber; a coluna I está traduzida e conferida em rascunho, aguardando avaliação de estilo. Os demais textos não foram iniciados. As datas e a ordem são as registradas no catálogo; a organização dos arquivos não constitui uma nova revisão dessas datações.
+Estado em 05/12/2026, após a Etapa 0. 1QS foi escolhido por Walber; as colunas I a III estão traduzidas e conferidas em rascunho, com dúvidas abertas. O estilo de I foi aprovado (F26). Os demais textos não foram iniciados. As datas e a ordem são as registradas no catálogo; a organização dos arquivos não constitui uma nova revisão dessas datações.
 
 | Ordem | Manuscrito | Data do manuscrito | O que contém | Texto-base | Estado |
 |---|---|---|---|---|---|
 | 1 | Manuscritos do Mar Morto, textos não bíblicos | século III a.C. ao I d.C. | Regra da Comunidade, Rolo da Guerra, Hodayot, Gênesis Apócrifo, Rolo do Templo, fragmentos aramaicos de 1 Enoque, fragmentos hebraicos de Jubileus e centenas de outros | 01-fontes/mar-morto/ (Study Edition; Milik para Enoque) | Pronto |
 | 2 | Manuscritos do Mar Morto, rolos bíblicos | século III a.C. ao I d.C. | por exemplo o Grande Rolo de Isaías (1QIsa-a) | não está na pasta | Buscar edição digital (F14) |
-| 3 | Codex Vaticanus | século IV | Novo Testamento grego, de Mateus a Hebreus 9:14 (volume que está na pasta) | 01-fontes/grego-vaticanus/01-fontes/grego-vaticanus/Codex Vaticanus.pdf | Só imagem; buscar edição digital (F14) |
+| 3 | Codex Vaticanus | século IV | Novo Testamento grego, de Mateus a Hebreus 9:14 (volume que está na pasta) | 01-fontes/grego-vaticanus/Codex Vaticanus.pdf | Só imagem; buscar edição digital (F14) |
 | 4 | Codex Sinaiticus | século IV | Antigo Testamento grego (parcial, com Tobias, Judite, Sabedoria, Sirácida e Macabeus), Novo Testamento completo, Epístola de Barnabé, Pastor de Hermas | 01-fontes/grego-sinaiticus/ (Tischendorf vol. 2, 3 e 4) | Só imagem; buscar edição digital (F14) |
 | 5 | Códices de Nag Hammadi | século IV | os tratados listados na seção 3.3 | edições Brill | Copta só em imagem; buscar edição digital (F14) |
 | 6 | Códice Askew e Códice Bruce | datação discutida, entre os séculos IV e VI | Pistis Sophia; Livros de Jeú e o Texto sem Título | edições Brill | Copta só em imagem; buscar edição digital (F14) |

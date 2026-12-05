@@ -8,12 +8,12 @@ Cada entrada fixa a forma usada no texto. Antes de traduzir um nome ou termo, o 
 | אֱלֹהִים | hebraico | ʾĕlōhîm | Elohim | deus, deuses; forma plural | Gn 1:1 | a preencher | |
 | אָדָם | hebraico | ʾādām | adam / Adam | ser humano; também nome próprio (sem artigo em Gn 4:25) | Gn 1:26 | a preencher | ligado a adamah (solo) |
 | שָׁמַיִם | hebraico | šāmayim | shamayim | céus | Gn 1:1 | a preencher | a leitura "águas elevadas" dos prompts antigos é etimologia popular; conferir no Klein antes de usar em nota |
-| רוּחַ | hebraico | rûaḥ | ruach | vento, sopro, espírito | Gn 1:2 | a preencher | |
+| רוּחַ | hebraico | rûaḥ | ruach | vento, sopro, espírito | Gn 1:2; em 1QS: II,14 | Klein, p. 610 (PDF 626), consulta em 1QS | Gêneros masculino e feminino; o contexto de 1QS inclui espírito/sopro. A referência de Gênesis continua semente, sem afirmar tradução de Gn. |
 | ῥαββί | grego (do hebraico רַבִּי) | rhabbi | rabi | mestre; literalmente "meu grande" | Mt 23:7 | a preencher | exemplo dado pelo Walber |
 
 ## Entradas de 1QS, coluna I, registradas em 05/12/2026
 
-Estado: propostas em uso no primeiro rascunho, aguardando ajuste de Walber; as formas já previstas nas decisões são indicadas. As ocorrências abaixo são no material de Qumran, sem substituir ocorrências anteriores registradas para o Tanakh.
+Estado: formas em uso; Walber aprovou o estilo da primeira unidade em F26. A aprovação não resolve as dúvidas filológicas; as formas já previstas nas decisões são indicadas. As ocorrências abaixo são no material de Qumran, sem substituir ocorrências anteriores registradas para o Tanakh.
 
 | Original | Língua | Transliteração acadêmica | Forma no texto | Sentido | Primeira ocorrência neste material | Dicionário, página | Observação |
 |---|---|---|---|---|---|---|---|
@@ -34,3 +34,19 @@ Estado: propostas em uso no primeiro rascunho, aguardando ajuste de Walber; as f
 - כוח: força; גבורה, em I,21, poder, com dúvida de flexão assinalada.
 - נדבים: os que se dispõem, em I,7 e I,11.
 - דעת: conhecimento em I,11-12; הון: bens em I,12-13.
+
+## Entradas e consistência de 1QS, colunas II e III
+
+Registrado em 05/12/2026. Formas propostas em uso, sem apagar as ocorrências sementes do Tanakh.
+
+| Original | Língua | Transliteração acadêmica | Forma no texto | Sentido contextual | Primeira ocorrência neste material | Dicionário | Observação |
+|---|---|---|---|---|---|---|---|
+| רוח | hebraico | rûaḥ | ruach | sopro, espírito; campo inclui vento/ar | II,14 | Klein p. 610 / PDF 626 | Feminino em ruach sedenta; não fixa identificação doutrinária nas expressões da coluna III. |
+| רוחות; רוחי | hebraico | rûḥôt; rûḥê | ruchot | plural de ruach, espíritos/sopros | II,20; forma רוחי em III,24 | Klein p. 610 / PDF 626 | O verbete registra ambos os plurais. Suas e de seu lote expressam os sufixos/construções da fonte. |
+
+- כפר / כפור: expiar / expiações; סלח / סליחה: perdoar / perdão; רחמים: compaixão. A comparação inglesa não autoriza fundir essas palavras.
+- עול: injustiça (III,19-21), distinguida de verdade, perversidade e mentira.
+- מלאך: mensageiro (III,20-24); o campo lexical inclui anjo. Não é um nome pessoal.
+- סוד: conselho reservado (II,25); assembleia/segredo são alternativas do campo.
+- נדה: impureza; águas de impureza é expressão ritual, esclarecida nas notas.
+- תעודה: determinações [?] em III,10.16; permanece a dúvida de I,9. סאון e דוכי também aguardam confirmação especializada; não são formas fixadas como certas.

@@ -14,8 +14,8 @@
 
 ## Tradução
 
-Primeiro texto escolhido: Regra da Comunidade (1QS), em 05/12/2026 (F20). Coluna I traduzida e conferida, em rascunho com cinco dúvidas abertas; aguardando avaliação de estilo.
-Fila e opções de leitura registradas em FILA.md. A primeira coluna está em 05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-I.md para ajuste de estilo antes de continuar. Walber solicitou considerar HTML para leitura e conferência.
+Primeiro texto escolhido: Regra da Comunidade (1QS), em 05/12/2026 (F20). Colunas I, II e III traduzidas e conferidas em rascunho. Walber aprovou o estilo de I (F26); as dúvidas filológicas continuam visíveis.
+Fila e opções de leitura registradas em FILA.md. As três unidades estão em 05-traducao/mar-morto/01-regra-da-comunidade/. O ajuste inicial de estilo foi aprovado; o lote II-III foi executado. Walber solicitou considerar HTML para leitura e conferência.
 
 ## Pendências conhecidas
 
@@ -35,23 +35,32 @@ Fila e opções de leitura registradas em FILA.md. A primeira coluna está em 05
 - Pendência de apresentação mantida: escolher entre índice com páginas por unidade e uma página por livro. Isso não altera a escolha de 1QS nem impede a preparação linguística.
 
 
-## Quadro atual: 1QS, coluna I
+## Quadro atual: 1QS, colunas I a III
 
-Atualização: 05/12/2026. A conferência registrada descreve o trabalho realizado; as cinco dúvidas continuam abertas. A coluna ainda não está aprovada por Walber.
+Atualização: 05/12/2026. A resposta A de Walber aprovou o estilo de I (F26). Nenhuma dúvida filológica foi considerada resolvida por essa resposta.
 
 | Tarefa | Estado | Evidência ou quantidade |
 |---|---|---|
 | Organização inicial | Concluída | Etapa 0 registrada e conferida |
-| Preparar o original por linha | Concluída | 26/26 linhas; fonte p. 70, PDF 95 |
-| Análise linguística inicial | Concluída para a unidade | 26/26 linhas; _trabalho/1qs-coluna-I-analise.md |
-| Consultas ao Klein | Realizadas e documentadas | 33 verbetes ou grupos; páginas impressas e PDF registradas |
-| Traduzir | Rascunho concluído | 26/26 linhas |
-| Conferir contra a fonte e comparar com apoio | Realizado | 26/26 linhas; sem eliminar as dúvidas |
-| Notas e glossário | Atualizados | 15 notas, 7 entradas do material, propostas ou formas já previstas |
-| Avaliação de estilo por Walber | Pendente | Primeira unidade entregue para essa avaliação |
-| Coluna II | Não iniciada | Aguardar o ajuste inicial, conforme AGENTS.md |
-| HTML | Organização pendente | Sem HTML criado nesta etapa |
+| Primeira unidade, I | Rascunho conferido; estilo aprovado | 26 linhas; 5 linhas com dúvidas |
+| Preparar II e III | Concluído | 52/52 linhas, com a numeração do rolo |
+| Análise linguística II e III | Registrada antes do português | 52/52 linhas |
+| Consultas do lote ao Klein | Realizadas e documentadas | 24 grupos distintos, incluindo buscas que não confirmaram o sentido |
+| Traduzir II e III | Rascunhos concluídos | 52/52 linhas; 78 linhas no total de I a III |
+| Reler contra o original e comparar com apoio | Realizado | 52/52 linhas; rascunhos anteriores ao apoio preservados |
+| Notas do lote | Registradas | II: 16; III: 20 |
+| Glossário | Atualizado | ruach consultada; ruchot proposta; plurais רוחות / רוחי distinguidos |
+| Dúvidas do lote | Abertas | II: 6, 9, 11, 17; III: 2, 3, 7, 9, 10, 16 |
+| Integridade das fontes | Conferida | Fonte e Klein com SHA-256 igual ao manifesto da Etapa 0 |
+| Próxima unidade, IV | Não iniciada | Mesmo livro e testemunho; não há nova escolha de livro |
+| HTML | Organização pendente | Solicitação preservada; nenhum HTML foi criado |
 
-Entrega: 05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-I.md.
-Dúvidas: I,1; I,9; I,21; I,23; I,26. Ver as notas da entrega e o arquivo de conferência.
-O material completo 1QS ainda não está traduzido. O balanço final será feito ao terminar o material; lições desta primeira unidade já foram registradas em LICOES.md.
+Entregas:
+
+- 05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-I.md
+- 05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-II.md
+- 05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-III.md
+
+Os arquivos _trabalho/ registram original, análise, consultas, rascunho inicial, comparação e verificações de cada unidade. A colação de variantes foi localizada nos paralelos citados, sem colação integral de todos os fragmentos. Estas são entregas em rascunho com dúvidas, não uma edição filológica aprovada.
+
+O material completo 1QS ainda não está traduzido. O balanço final será feito ao terminar o material; as lições já verificadas deste lote estão em LICOES.md.

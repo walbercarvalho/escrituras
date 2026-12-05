@@ -1,0 +1,31 @@
+{
+  "data": "2026-12-05",
+  "unidade": "II",
+  "estado": "rascunho conferido; duvidas abertas",
+  "linhas_original": 26,
+  "linhas_analise": 26,
+  "linhas_portugues": 26,
+  "linhas_conferidas": 26,
+  "notas": 16,
+  "duvidas_linhas": [
+    6,
+    9,
+    11,
+    17
+  ],
+  "numeracao": "1 a 26, sem duplicacao",
+  "original": "inventario de letras igual aos caracteres posicionados do PDF; limites de linha conferidos nas imagens",
+  "PDF_fonte_e_Klein": [
+    {
+      "arquivo": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+      "sha256": "ba692a4a7c09c986f1403013bf3c63a694e376f71dc63fad9f772522cb0ac95d",
+      "igual_ao_manifesto_etapa0": true
+    },
+    {
+      "arquivo": "03-dicionarios/Ernest Klein - etymological dictionary of the hebrew language.pdf",
+      "sha256": "a25a3a3fc3b92639b8356aedee77c6b3fd22c34ae8b5f882dbc0bcd830a05080",
+      "igual_ao_manifesto_etapa0": true
+    }
+  ],
+  "limite": "Verificacoes de integridade nao demonstram por si a correcao filologica. Colacao localizada; duvidas mantidas."
+}

@@ -6,3 +6,6 @@
 .etapa0-deps/
 tmp/
 __pycache__/
+
+# Extracoes locais das traducoes modernas consultadas, sem republicacao no historico
+05-traducao/**/_trabalho/1qs-apoio-pdf-*.txt

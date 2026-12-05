@@ -60,3 +60,5 @@ F23. Acompanhamento, pedido direto de Walber em 05/12/2026: mostrar o andamento 
 F24. Continuação autorizada por Walber em 05/12/2026: se o trabalho estiver parado, seguir em frente. Executar a primeira coluna de 1QS até o rascunho conferido, mantendo a parada já prevista após a primeira unidade para avaliação de estilo. A escolha de organização do HTML não impede a tradução.
 
 F25. Referências adicionais, instrução de Walber em 05/12/2026: se for necessário algum livro ou dicionário, pedir a ele que baixe. Ao pedir, informar título e edição identificados e a necessidade da consulta. O texto-base desta coluna e o Klein hebraico já estavam disponíveis.
+
+F26. Avaliação da primeira unidade, resposta A de Walber em 05/12/2026: manter o estilo apresentado em 1QS I e continuar. A aprovação se refere ao estilo; as cinco dúvidas filológicas de I continuam registradas como abertas. Para executar a continuação, o agente adotou um lote de duas unidades, colunas II e III, dentro do limite de até cinco. Isso não é uma nova escolha de livro atribuída a Walber.

@@ -101,4 +101,17 @@ Depois, acrescentar aqui um resumo das novas lições com um identificador, data
 
 ## Materiais concluídos
 
-Nenhum até o momento. Regra da Comunidade, 1QS: coluna I traduzida e conferida em rascunho, com dúvidas abertas; aguardando avaliação de estilo. O restante do material ainda não foi traduzido. O balanço será escrito a partir do trabalho efetivamente realizado, sem antecipar conclusões.
+Nenhum material completo até o momento. Regra da Comunidade, 1QS: colunas I a III traduzidas e conferidas em rascunho, 78 linhas, com dúvidas abertas; estilo de I aprovado na F26. O restante do material ainda não foi traduzido. O balanço será escrito a partir do trabalho efetivamente realizado, sem antecipar conclusões.
+
+
+## Lições verificadas no lote 1QS II-III
+
+Data: 05/12/2026. São lições de um lote em rascunho; o balanço final do material ainda não foi feito.
+
+1. Nas páginas da Study Edition, o número interno pode aparecer no meio da linha impressa, precedido pela continuação da linha anterior do rolo. Reconstituir a ordem pelos caracteres posicionados e conferir na imagem. O inventário de letras não detecta uma palavra atribuída à linha errada. Evidência: II,1-6 e III,1-12, páginas PDF 95, 97 e 99.
+2. Registrar uma busca que não confirmou o sentido. Klein רוח, p. 610 / PDF 626, sustenta campo semântico e plurais; Klein דכי/דכא, p. 124 / PDF 140, não demonstra sozinho o sentido de דוכי em III,9. Uma hipótese em texto de Qumran continua [?] até confirmação adequada.
+3. Uma grafia semelhante não autoriza substituir a palavra da fonte. סאון em III,2 não foi trocado por שאון para obter tumulto, nem por outra forma para obter lodo. A divergência com o inglês gerou uma dúvida explícita e a necessidade de léxico especializado.
+4. Guardar o rascunho antes do apoio permite distinguir tradução direta de correção posterior. A revisão pode mudar uma escolha, como em III,9, ou pontuação, como em III,16-17; registrar a razão e o limite, sem dizer que o apoio estabeleceu o original.
+5. Distinguir repetição do copista de proposta editorial de exclusão. Em III,26, a repetição sobre seus caminhos, todo serviço ficou no corpo; a sugestão do apoio de eliminar a segunda ocorrência ficou em nota. Em III,15, uma correção ה / ח recebeu colchetes e explicação.
+6. Flexões de um termo preservado precisam de registro próprio. O Klein registra רוחות e רוחים como plurais de רוח; em 1QS aparece a forma construta רוחי. A proposta simples ruchot registra o plural sem inventar um nome de entidade novo.
+7. A aprovação de estilo não resolve leitura, morfologia ou sentido. A resposta A foi ligada à pergunta de avaliação de I e registrada em F26; as cinco dúvidas antigas continuaram abertas. A aprovação tampouco foi aplicada à proposta de HTML.
