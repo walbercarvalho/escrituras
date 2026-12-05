@@ -24,3 +24,15 @@ Data: 05/12/2026. Arquivo aberto: 03-dicionarios/Ernest Klein - etymological dic
 Formas já consultadas na coluna I e reutilizadas: El (28 / 44), Beliyyaal (75 / 91), amen (35 / 51), Yisrael (266 / 282), maskil (391 / 407), serekh (459 / 475), yachad (257 / 273), verdade (37 / 53), bondade (225 / 241). Ver o registro anterior para os limites de cada consulta. Não foram abertas de novo só para aumentar a contagem.
 
 תעודה: consulta anterior p. 710 / PDF 726 não estabeleceu o sentido técnico de Qumran. Em III,10.16, determinações continua assinalado com [?].
+
+## Complemento da checagem final
+
+Consultas adicionais nas imagens das páginas, após os primeiros registros no histórico e antes da entrega do lote. Não resolveram as dúvidas assinaladas.
+
+| Verbete | Página impressa / PDF | Ocorrência | Resultado |
+|---|---|---|---|
+| עין I-II | 470 / 486 | III,3 | O verbete distingue olho e fonte; confirma a ambiguidade lexical, sem decidir a sintaxe de בעין תמימים. |
+| עול | 466 / 482 | III,19-21 | Injustiça, ausência de retidão. Sustenta a escolha em lugar de deceit do apoio; não fundir com mentira. |
+| מעון | 365 / 381 | III,19 | Morada, habitação, toca; a referência etimológica a עין não transforma o sentido lexical em fonte. |
+| תולדה; תולדות | 694 / 710 | III,13.19 | Nascimento/procriação e gerações; o verbete também registra resultados e natureza em períodos posteriores. A revisão prefere gerações, explicitando a alternativa natureza no contexto. |
+| תור | 695 / 711 | III,3 | Buscar, explorar; sustenta buscar a obstinação do coração para מתור, em vez de importar maintains do apoio. |

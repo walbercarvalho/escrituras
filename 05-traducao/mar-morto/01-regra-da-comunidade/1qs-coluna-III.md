@@ -86,7 +86,7 @@ comunidade eterna.
 
 vacat למשכיל להבין וללמד את כול בני אור בתולדות כול בני איש
 
-Para o maskil (משכיל, "o que tem entendimento"), compreender e ensinar todos os filhos de luz sobre as origens de todos os filhos de homem,
+Para o maskil (משכיל, "o que tem entendimento"), compreender e ensinar todos os filhos de luz sobre as gerações de todos os filhos de homem,
 
 **III,14**
 
@@ -122,7 +122,7 @@ mundo, e pôs para ele duas ruchot, para andar nelas até o tempo de sua visita�
 
 האמת והעול במעון אור תולדות האמת וממקור חושך תולדות העול
 
-a verdade e a injustiça. Em morada de luz [estão] as origens da verdade; e de fonte de escuridão, as origens da injustiça.
+a verdade e a injustiça. Em morada de luz [estão] as gerações da verdade; e de fonte de escuridão, as gerações da injustiça.
 
 **III,20**
 
@@ -182,7 +182,7 @@ A coluna começa continuando II,26: sua alma é sujeito de rejeitou. ביסור�
 
 **N4 | III,3-4**
 
-[?] עין admite olho e fonte. Aos olhos de íntegros é uma leitura; em fonte de íntegros, como sugere o apoio inglês, conecta a expressão à água e à pureza. Não há vogais na transcrição para fixar a escolha. A tradução conserva a dúvida no fim de III,3 e a continuação não será contado em III,4. Escuridão contemplará em relação aos caminhos de luz conserva a construção difícil; vê as trevas como caminhos de luz é desenvolvimento possível, não uma equivalência lexical de חושך e אור.
+[?] עין admite olho e fonte. Aos olhos de íntegros é uma leitura; em fonte de íntegros, como sugere o apoio inglês, conecta a expressão à água e à pureza. Não há vogais na transcrição para fixar a escolha. A tradução conserva a dúvida no fim de III,3 e a continuação não será contado em III,4. Escuridão contemplará em relação aos caminhos de luz conserva a construção difícil; vê as trevas como caminhos de luz é desenvolvimento possível, não uma equivalência lexical de חושך e אור. A consulta adicional de עין I-II, p. 470 / PDF 486, confirma os dois sentidos. תור, p. 695 / PDF 711, sustenta buscar/explorar em מתור.
 
 **N5 | III,4-9**
 
@@ -218,7 +218,7 @@ Pisar sobre uma palavra é a imagem de transgressão, mantida no texto. Expiaç�
 
 **N13 | III,13-15**
 
-Maskil mantém a forma da coluna I; compreender é possibilidade do Hiphil להבין, ao lado de fazer compreender/instruir. תולדות, origens, pode expressar gerações ou natureza transmitida; não se fixou somente genealogia biológica. Ruchot é o plural registrado no glossário. Visitação preserva פקודה (Klein p. 520 / PDF 536), que pode incluir inspeção e punição; paz conserva שלום em vez da recompensa do apoio. Devir significa aqui vir a ser, não uma doutrina filosófica acrescentada.
+Maskil mantém a forma da coluna I; compreender é possibilidade do Hiphil להבין, ao lado de fazer compreender/instruir. תולדות recebeu gerações na revisão final, conforme o substantivo registrado no Klein p. 694 / PDF 710. A primeira versão tinha origens. Nascimento, desenvolvimento e natureza transmitida continuam possibilidades contextuais; gerações aqui não obriga a uma genealogia biológica. Ruchot é o plural registrado no glossário. Visitação preserva פקודה (Klein p. 520 / PDF 536), que pode incluir inspeção e punição; paz conserva שלום em vez da recompensa do apoio. Devir significa aqui vir a ser, não uma doutrina filosófica acrescentada.
 
 **N14 | III,15**
 
@@ -230,7 +230,7 @@ A revisão separou não há [como] alterar de Em sua mão [estão] os juízos de
 
 **N16 | III,18-21**
 
-As duas ruchot são qualificadas como verdade e injustiça. O apoio usa deceit para עול; conservou-se injustiça para não fundir עול com mentira. A luz tem morada (מעון) e a escuridão, fonte (מקור); não se uniformizaram as duas imagens. Príncipe de luzes conserva o plural אורים. Mensageiro verte מלאך, Klein p. 348 / PDF 364, cujo campo inclui mensageiro divino/anjo; o título não é substituído por um nome pessoal não escrito.
+As duas ruchot são qualificadas como verdade e injustiça. O apoio usa deceit para עול; conservou-se injustiça para não fundir עול com mentira. A luz tem morada (מעון) e a escuridão, fonte (מקור); não se uniformizaram as duas imagens. Príncipe de luzes conserva o plural אורים. Mensageiro verte מלאך, Klein p. 348 / PDF 364, cujo campo inclui mensageiro divino/anjo; o título não é substituído por um nome pessoal não escrito. עול, Klein p. 466 / PDF 482, registra injustiça; מעון, p. 365 / PDF 381, morada/habitação. A etimologia proposta de מעון não autoriza substituir morada por fonte.
 
 **N17 | III,22-25**
 
@@ -247,6 +247,10 @@ No fragmento 2 de 4Q255, p. 510 / PDF 535, linha 1, lê-se וברוח קודשו
 **N20 | III,1-4: paralelo de 4Q257**
 
 Consultadas 4Q257 III,1-7, p. 516 e 518 / PDF 541 e 543. O paralelo é fragmentário; preserva parte de מחרשו e de בשובתו, mas não resolve por si o valor de סאון nem a alternativa olho/fonte. Não se atribui independência às letras inteiramente reconstruídas entre colchetes. A colação deste lote é localizada em 4Q255, 4Q256 e 4Q257; outros fragmentos e aparatos não receberam uma colação integral.
+
+**N21 | III,13.19**
+
+Na checagem lexical final, origens foi revisto para gerações, mantendo a mesma palavra portuguesa para תולדות. Klein p. 694 / PDF 710 registra diretamente o plural como gerações, além de história/cronologia e consequências. O contexto sobre a constituição humana e os dois domínios admite discutir natureza em nota; a tradução não deriva o sentido só da etimologia de ילד.
 
 ## Termos enviados ao glossário
 

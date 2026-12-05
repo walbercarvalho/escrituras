@@ -20,3 +20,12 @@ Data: 05/12/2026. Arquivo aberto: 03-dicionarios/Ernest Klein - etymological dic
 Formas já consultadas na coluna I e reutilizadas: El (28 / 44), Beliyyaal (75 / 91), amen (35 / 51), Yisrael (266 / 282), maskil (391 / 407), serekh (459 / 475), yachad (257 / 273), verdade (37 / 53), bondade (225 / 241). Ver o registro anterior para os limites de cada consulta. Não foram abertas de novo só para aumentar a contagem.
 
 תעודה: consulta anterior p. 710 / PDF 726 não estabeleceu o sentido técnico de Qumran. Em III,10.16, determinações continua assinalado com [?].
+
+## Complemento da checagem final
+
+Consultas adicionais nas imagens das páginas, após os primeiros registros no histórico e antes da entrega do lote. Não resolveram as dúvidas assinaladas.
+
+| Verbete | Página impressa / PDF | Ocorrência | Resultado |
+|---|---|---|---|
+| אחז | 17 / 33 | II,9 | Segurar, agarrar; a função de intercessor não é demonstrada por este verbo isolado. A frase אוחזי אבות continua [?]. |
+| ספה I | 453 / 469 | II,14 | Varrer, destruir; Nifal passivo. Confirma será varrida, sem apagar a imagem da sede e da saciedade. |

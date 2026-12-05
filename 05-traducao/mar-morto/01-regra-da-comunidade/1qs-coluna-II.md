@@ -194,7 +194,7 @@ Vingadores de vingança conserva a repetição de נקם. Retribuições conserv
 
 **N7 | II,9**
 
-[?] אוחזי אבות: apegam-se aos antepassados traduz provisoriamente אחז e אב, sem pretender identificar a função dos participantes. O apoio traz intercessores; não foi encontrada no Klein uma explicação dessa expressão completa. אב, p. 1 / PDF 17, tem plural אבות; אוב, p. 9 / PDF 25, também registra esse plural para um homônimo com sentido de necromante/fantasma. Essas coincidências gráficas não decidem o contexto. Não se acrescentou intercessão nem necromancia ao corpo como certeza.
+[?] אוחזי אבות: apegam-se aos antepassados traduz provisoriamente אחז e אב, sem pretender identificar a função dos participantes. O apoio traz intercessores; não foi encontrada no Klein uma explicação dessa expressão completa. אב, p. 1 / PDF 17, tem plural אבות; אוב, p. 9 / PDF 25, também registra esse plural para um homônimo com sentido de necromante/fantasma. Essas coincidências gráficas não decidem o contexto. Não se acrescentou intercessão nem necromancia ao corpo como certeza. A consulta adicional de אחז, p. 17 / PDF 33, confirma segurar/agarrar, sem estabelecer sozinho a função de intercessor.
 
 **N8 | II,10.18**
 
@@ -210,7 +210,7 @@ Tropeço traduz מכשול, de כשל, conforme Klein p. 347 / PDF 363. A metáf
 
 **N11 | II,14**
 
-ruach é a forma já prevista na F12, agora efetivamente consultada em Klein p. 610 / PDF 626. O campo inclui vento, sopro, alma/espírito. Aqui a ruach é descrita como sedenta. Mantém-se o feminino do hebraico; a forma simples não decide uma doutrina sobre a alma. Sedenta com a saciada conserva o contraste צמאה / רויה (רוה, mesma página). Sua interpretação coletiva e o alcance de será varrida não são substituídos por uma explicação dentro do texto.
+ruach é a forma já prevista na F12, agora efetivamente consultada em Klein p. 610 / PDF 626. O campo inclui vento, sopro, alma/espírito. Aqui a ruach é descrita como sedenta. Mantém-se o feminino do hebraico; a forma simples não decide uma doutrina sobre a alma. Sedenta com a saciada conserva o contraste צמאה / רויה (רוה, mesma página). Sua interpretação coletiva e o alcance de será varrida não são substituídos por uma explicação dentro do texto. ספה I, p. 453 / PDF 469, registra varrer/destruir e seu Nifal passivo, confirmando será varrida.
 
 **N12 | II,16-17**
 

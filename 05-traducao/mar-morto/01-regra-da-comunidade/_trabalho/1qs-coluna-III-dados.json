@@ -88,7 +88,7 @@
       "numero": 13,
       "original": "vacat למשכיל להבין וללמד את כול בני אור בתולדות כול בני איש",
       "analise": "למשכיל: destinatário maskil, particípio Hiphil de שכל. להבין: בין Hiphil infinitivo, compreender/fazer compreender; וללמד, למד Piel infinitivo, ensinar. את כול בני אור: todos os filhos de luz. בתולדות כול בני איש: origens/gerações de todos os filhos de homem; ילד substantivo plural construto.",
-      "portugues": "Para o maskil (משכיל, \"o que tem entendimento\"), compreender e ensinar todos os filhos de luz sobre as origens de todos os filhos de homem,"
+      "portugues": "Para o maskil (משכיל, \"o que tem entendimento\"), compreender e ensinar todos os filhos de luz sobre as gerações de todos os filhos de homem,"
     },
     {
       "numero": 14,
@@ -124,7 +124,7 @@
       "numero": 19,
       "original": "האמת והעול במעון אור תולדות האמת וממקור חושך תולדות העול",
       "analise": "האמת והעול: a verdade e a injustiça, nomes coordenados. במעון אור: morada de luz. תולדות האמת: origens da verdade, ילד. וממקור חושך: e de fonte de escuridão. תולדות העול: origens da injustiça. Frases nominais sem foi/criou expressos.",
-      "portugues": "a verdade e a injustiça. Em morada de luz [estão] as origens da verdade; e de fonte de escuridão, as origens da injustiça."
+      "portugues": "a verdade e a injustiça. Em morada de luz [estão] as gerações da verdade; e de fonte de escuridão, as gerações da injustiça."
     },
     {
       "numero": 20,
@@ -195,7 +195,7 @@
     {
       "id": "N4",
       "linhas": "III,3-4",
-      "texto": "[?] עין admite olho e fonte. Aos olhos de íntegros é uma leitura; em fonte de íntegros, como sugere o apoio inglês, conecta a expressão à água e à pureza. Não há vogais na transcrição para fixar a escolha. A tradução conserva a dúvida no fim de III,3 e a continuação não será contado em III,4. Escuridão contemplará em relação aos caminhos de luz conserva a construção difícil; vê as trevas como caminhos de luz é desenvolvimento possível, não uma equivalência lexical de חושך e אור."
+      "texto": "[?] עין admite olho e fonte. Aos olhos de íntegros é uma leitura; em fonte de íntegros, como sugere o apoio inglês, conecta a expressão à água e à pureza. Não há vogais na transcrição para fixar a escolha. A tradução conserva a dúvida no fim de III,3 e a continuação não será contado em III,4. Escuridão contemplará em relação aos caminhos de luz conserva a construção difícil; vê as trevas como caminhos de luz é desenvolvimento possível, não uma equivalência lexical de חושך e אור. A consulta adicional de עין I-II, p. 470 / PDF 486, confirma os dois sentidos. תור, p. 695 / PDF 711, sustenta buscar/explorar em מתור."
     },
     {
       "id": "N5",
@@ -240,7 +240,7 @@
     {
       "id": "N13",
       "linhas": "III,13-15",
-      "texto": "Maskil mantém a forma da coluna I; compreender é possibilidade do Hiphil להבין, ao lado de fazer compreender/instruir. תולדות, origens, pode expressar gerações ou natureza transmitida; não se fixou somente genealogia biológica. Ruchot é o plural registrado no glossário. Visitação preserva פקודה (Klein p. 520 / PDF 536), que pode incluir inspeção e punição; paz conserva שלום em vez da recompensa do apoio. Devir significa aqui vir a ser, não uma doutrina filosófica acrescentada."
+      "texto": "Maskil mantém a forma da coluna I; compreender é possibilidade do Hiphil להבין, ao lado de fazer compreender/instruir. תולדות recebeu gerações na revisão final, conforme o substantivo registrado no Klein p. 694 / PDF 710. A primeira versão tinha origens. Nascimento, desenvolvimento e natureza transmitida continuam possibilidades contextuais; gerações aqui não obriga a uma genealogia biológica. Ruchot é o plural registrado no glossário. Visitação preserva פקודה (Klein p. 520 / PDF 536), que pode incluir inspeção e punição; paz conserva שלום em vez da recompensa do apoio. Devir significa aqui vir a ser, não uma doutrina filosófica acrescentada."
     },
     {
       "id": "N14",
@@ -255,7 +255,7 @@
     {
       "id": "N16",
       "linhas": "III,18-21",
-      "texto": "As duas ruchot são qualificadas como verdade e injustiça. O apoio usa deceit para עול; conservou-se injustiça para não fundir עול com mentira. A luz tem morada (מעון) e a escuridão, fonte (מקור); não se uniformizaram as duas imagens. Príncipe de luzes conserva o plural אורים. Mensageiro verte מלאך, Klein p. 348 / PDF 364, cujo campo inclui mensageiro divino/anjo; o título não é substituído por um nome pessoal não escrito."
+      "texto": "As duas ruchot são qualificadas como verdade e injustiça. O apoio usa deceit para עול; conservou-se injustiça para não fundir עול com mentira. A luz tem morada (מעון) e a escuridão, fonte (מקור); não se uniformizaram as duas imagens. Príncipe de luzes conserva o plural אורים. Mensageiro verte מלאך, Klein p. 348 / PDF 364, cujo campo inclui mensageiro divino/anjo; o título não é substituído por um nome pessoal não escrito. עול, Klein p. 466 / PDF 482, registra injustiça; מעון, p. 365 / PDF 381, morada/habitação. A etimologia proposta de מעון não autoriza substituir morada por fonte."
     },
     {
       "id": "N17",
@@ -276,6 +276,11 @@
       "id": "N20",
       "linhas": "III,1-4: paralelo de 4Q257",
       "texto": "Consultadas 4Q257 III,1-7, p. 516 e 518 / PDF 541 e 543. O paralelo é fragmentário; preserva parte de מחרשו e de בשובתו, mas não resolve por si o valor de סאון nem a alternativa olho/fonte. Não se atribui independência às letras inteiramente reconstruídas entre colchetes. A colação deste lote é localizada em 4Q255, 4Q256 e 4Q257; outros fragmentos e aparatos não receberam uma colação integral."
+    },
+    {
+      "id": "N21",
+      "linhas": "III,13.19",
+      "texto": "Na checagem lexical final, origens foi revisto para gerações, mantendo a mesma palavra portuguesa para תולדות. Klein p. 694 / PDF 710 registra diretamente o plural como gerações, além de história/cronologia e consequências. O contexto sobre a constituição humana e os dois domínios admite discutir natureza em nota; a tradução não deriva o sentido só da etimologia de ילד."
     }
   ],
   "estado": "rascunho conferido; duvidas abertas; nao aprovado filologicamente"

@@ -30,3 +30,7 @@ Apoio: mesma edição, p. 75 e 77 / PDF 100 e 102. O recorte da p. 77 termina na
 - Aprovação de estilo da coluna I não significa aprovação filológica desta unidade.
 - Colação localizada dos testemunhos indicados nas notas; não foi feita colação integral de todos os fragmentos.
 - Ver o arquivo de verificação para as contagens.
+
+## Complemento final antes da entrega
+
+Consultas lexicais complementares registradas em consultas.md; as dúvidas persistem. Em III,13.19, origens foi revisto para gerações com a mesma forma para תולדות, Klein p. 694 / PDF 710. A quantidade de notas desta unidade passou a 21.

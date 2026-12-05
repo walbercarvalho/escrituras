@@ -50,3 +50,5 @@ Registrado em 05/12/2026. Formas propostas em uso, sem apagar as ocorrências se
 - סוד: conselho reservado (II,25); assembleia/segredo são alternativas do campo.
 - נדה: impureza; águas de impureza é expressão ritual, esclarecida nas notas.
 - תעודה: determinações [?] em III,10.16; permanece a dúvida de I,9. סאון e דוכי também aguardam confirmação especializada; não são formas fixadas como certas.
+
+- תולדות: gerações em III,13.19, após consulta adicional ao Klein p. 694 / PDF 710. Origens foi a opção anterior; natureza permanece alternativa contextual em nota. מעון: morada, p. 365 / PDF 381; não substituir pelo sentido de uma raiz proposta etimologicamente.

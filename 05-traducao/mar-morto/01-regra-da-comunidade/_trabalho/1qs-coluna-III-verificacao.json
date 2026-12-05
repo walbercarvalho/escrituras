@@ -6,7 +6,7 @@
   "linhas_analise": 26,
   "linhas_portugues": 26,
   "linhas_conferidas": 26,
-  "notas": 20,
+  "notas": 21,
   "duvidas_linhas": [
     2,
     3,
@@ -29,5 +29,6 @@
       "igual_ao_manifesto_etapa0": true
     }
   ],
-  "limite": "Verificacoes de integridade nao demonstram por si a correcao filologica. Colacao localizada; duvidas mantidas."
+  "limite": "Verificacoes de integridade nao demonstram por si a correcao filologica. Colacao localizada; duvidas mantidas.",
+  "checagem_lexical_final": "consultas complementares documentadas; em III,13.19, origens revisto para geracoes"
 }

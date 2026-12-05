@@ -28,3 +28,7 @@ Apoio: mesma edição, p. 71 e 73 / PDF 96 e 98, somente depois do rascunho.
 - Aprovação de estilo da coluna I não significa aprovação filológica desta unidade.
 - Colação localizada dos testemunhos indicados nas notas; não foi feita colação integral de todos os fragmentos.
 - Ver o arquivo de verificação para as contagens.
+
+## Complemento final antes da entrega
+
+Consultas lexicais complementares registradas em consultas.md; as dúvidas persistem. As consultas de אחז e ספה completam as referências de II,9.14, sem alterar o português.

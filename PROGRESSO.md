@@ -45,10 +45,10 @@ Atualização: 05/12/2026. A resposta A de Walber aprovou o estilo de I (F26). N
 | Primeira unidade, I | Rascunho conferido; estilo aprovado | 26 linhas; 5 linhas com dúvidas |
 | Preparar II e III | Concluído | 52/52 linhas, com a numeração do rolo |
 | Análise linguística II e III | Registrada antes do português | 52/52 linhas |
-| Consultas do lote ao Klein | Realizadas e documentadas | 24 grupos distintos, incluindo buscas que não confirmaram o sentido |
+| Consultas do lote ao Klein | Realizadas e documentadas | 31 grupos distintos, incluindo buscas que não confirmaram o sentido |
 | Traduzir II e III | Rascunhos concluídos | 52/52 linhas; 78 linhas no total de I a III |
 | Reler contra o original e comparar com apoio | Realizado | 52/52 linhas; rascunhos anteriores ao apoio preservados |
-| Notas do lote | Registradas | II: 16; III: 20 |
+| Notas do lote | Registradas | II: 16; III: 21 |
 | Glossário | Atualizado | ruach consultada; ruchot proposta; plurais רוחות / רוחי distinguidos |
 | Dúvidas do lote | Abertas | II: 6, 9, 11, 17; III: 2, 3, 7, 9, 10, 16 |
 | Integridade das fontes | Conferida | Fonte e Klein com SHA-256 igual ao manifesto da Etapa 0 |
@@ -64,3 +64,9 @@ Entregas:
 Os arquivos _trabalho/ registram original, análise, consultas, rascunho inicial, comparação e verificações de cada unidade. A colação de variantes foi localizada nos paralelos citados, sem colação integral de todos os fragmentos. Estas são entregas em rascunho com dúvidas, não uma edição filológica aprovada.
 
 O material completo 1QS ainda não está traduzido. O balanço final será feito ao terminar o material; as lições já verificadas deste lote estão em LICOES.md.
+
+## Referência adicional identificada, ainda não consultada
+
+Para investigar סאון (III,2) e דוכי (III,9): David J. A. Clines (ed.), The Dictionary of Classical Hebrew, edição integral DCH, volumes VI, Samekh-Pe, e II, Beth-Waw. Necessidade: um léxico que documente usos dos Manuscritos do Mar Morto além do Klein etimológico. A identificação bibliográfica não demonstra a solução dos verbetes. Nenhum volume foi baixado ou aberto. Pedido de obtenção dirigido a Walber conforme F25; sem aprovação de uma nova regra de tradução.
+
+Referências de identificação: https://cart.sbl-site.org/books/058006C ; https://books.google.com/books?id=G3rK0AEACAAJ .
