@@ -103,7 +103,7 @@ Faltam na coleção os volumes dos códices IV, V (restante), VI e VII (restante
 
 | Arquivo | Língua | Observação |
 |---|---|---|
-| 03-dicionarios/Ernest Klein - etymological dictionary of the hebrew language.pdf | Hebraico | Referência principal para o hebraico. Texto pesquisável, com OCR irregular nas letras hebraicas. |
+| 03-dicionarios/Ernest Klein - etymological dictionary of the hebrew language.pdf | Hebraico | Referência de consulta para o hebraico, sujeita a erros e limites (F28). Texto pesquisável, com OCR irregular nas letras hebraicas. |
 | 03-dicionarios/Koine Greek Dictionary - Abbott-Smith Lexicon.pdf | Grego do Novo Testamento | Indica os equivalentes hebraicos usados na Septuaginta. |
 | 03-dicionarios/1997-1997,_Strong_James,_Greek_Dictionary_of_the_New_Testament,_GR.pdf | Grego do Novo Testamento | Numeração de Strong. Texto limpo. |
 | 03-dicionarios/Coptict Dictionary - Azevedo J. - A Simplified Coptic Dictionary. Sahidic Dialect.pdf | Copta saídico | Referência para Nag Hammadi. OCR ruim; consultar pela imagem. |
@@ -295,3 +295,5 @@ Os nomes dos arquivos foram preservados. Esta relação fornece os caminhos exat
 - LICOES.md: aprendizado reutilizável e orientação para o balanço de cada material.
 - FILA.md: fila de manuscritos e opções de textos.
 - 05-traducao/[corpus]/[NN-livro]/balanco.md: balanço a criar ao concluir a tradução e revisão de cada material, identificando eventual aprovação pendente de Walber.
+
+- REVISAO-PENDENTE.md: índice das dúvidas marcadas, com passagem, motivo e nota, para revisão posterior por Walber em outro projeto (F28). O sistema de validação ainda não foi criado.

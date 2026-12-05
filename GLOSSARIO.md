@@ -1,6 +1,6 @@
 # Glossário de nomes e termos preservados
 
-Cada entrada fixa a forma usada no texto. Antes de traduzir um nome ou termo, o agente procura aqui; se não achar, propõe a entrada. As seis entradas iniciais são sementes, na forma definida em DECISOES.md (F10 a F13), e ainda precisam da página do dicionário. As entradas de 1QS abaixo registram as consultas efetivamente feitas e seus limites.
+Cada entrada fixa a forma usada no texto. Antes de traduzir um nome ou termo, o agente procura aqui; se não achar, propõe a entrada. As seis entradas iniciais são sementes, na forma definida em DECISOES.md (F10 a F13), e ainda precisam da página do dicionário. As entradas de 1QS abaixo registram as consultas efetivamente feitas e seus limites. Conforme F28, o Klein e os demais dicionários são referências revisáveis; as formas em uso não equivalem a sentidos definitivamente validados. As dúvidas para revisão futura estão em REVISAO-PENDENTE.md.
 
 | Original | Língua | Transliteração acadêmica | Forma no texto | Sentido | Primeira ocorrência | Dicionário, página | Observação |
 |---|---|---|---|---|---|---|---|

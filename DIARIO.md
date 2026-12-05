@@ -87,3 +87,13 @@ Acrescentar uma entrada datada a cada sessão ou lote. Informar o material e a u
 - Checagem final após os primeiros registros: acrescentadas sete consultas lexicais, totalizando 31 grupos no lote. Em III,13.19, origens foi revisto para gerações, por consulta de תולדה / תולדות no Klein p. 694 / PDF 710; explicação acrescentada na N21 de III. As contagens finais são 16 notas em II, 21 em III, 37 no lote.
 
 - Referência adicional identificada em registros da SBL e Google Books: The Dictionary of Classical Hebrew, David J. A. Clines (ed.), edição integral DCH, volumes II (Beth-Waw) e VI (Samekh-Pe), para investigar דוכי e סאון. A SBL descreve a cobertura de manuscritos do Mar Morto. Trata-se de identificação de obra para pedir a Walber, não de consulta aos verbetes; nenhum volume foi baixado. URLs de identificação em PROGRESSO.md.
+
+
+## 05/12/2026: referências revisáveis e dúvidas para outro projeto
+
+- Walber respondeu A ao pedido dos volumes II e VI do DCH e disse que vai baixá-los. Registrado em F27; não houve recebimento, download ou consulta desses volumes nesta atualização.
+- Walber orientou que o Klein pode conter erros e que as dúvidas sejam apenas marcadas agora, para revisão futura em outro projeto de tradução e revisão. Registrado em F28, sem atribuir infalibilidade a outro dicionário.
+- Criado REVISAO-PENDENTE.md, índice com 16 ocorrências de [?] em 15 linhas das colunas I-III, remetendo às notas existentes. III,3 tem dois marcadores. As alternativas adicionais continuam nas notas.
+- Preservados os três arquivos de tradução e os dados linguísticos. Nenhuma leitura foi reavaliada nem dúvida resolvida nesta etapa; não houve tradução de nova coluna.
+- AGENTS.md, CATALOGO.md, GLOSSARIO.md e PROGRESSO.md atualizados para manter essa orientação nas próximas sessões. LICOES.md recebeu a distinção entre evidência lexical e validação.
+- O sistema de validação foi reservado para trabalho futuro. Nesta etapa foi criado apenas um índice de pendências.

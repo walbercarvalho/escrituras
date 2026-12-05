@@ -67,6 +67,15 @@ O material completo 1QS ainda não está traduzido. O balanço final será feito
 
 ## Referência adicional identificada, ainda não consultada
 
-Para investigar סאון (III,2) e דוכי (III,9): David J. A. Clines (ed.), The Dictionary of Classical Hebrew, edição integral DCH, volumes VI, Samekh-Pe, e II, Beth-Waw. Necessidade: um léxico que documente usos dos Manuscritos do Mar Morto além do Klein etimológico. A identificação bibliográfica não demonstra a solução dos verbetes. Nenhum volume foi baixado ou aberto. Pedido de obtenção dirigido a Walber conforme F25; sem aprovação de uma nova regra de tradução.
+Para investigar סאון (III,2) e דוכי (III,9): David J. A. Clines (ed.), The Dictionary of Classical Hebrew, edição integral DCH, volumes VI, Samekh-Pe, e II, Beth-Waw. Necessidade: um léxico que documente usos dos Manuscritos do Mar Morto além do Klein etimológico. A identificação bibliográfica não demonstra a solução dos verbetes. Nenhum volume foi baixado ou aberto. Walber confirmou que vai baixar os volumes em F27. O recebimento e a consulta ainda não foram confirmados. A orientação de revisão futura foi registrada separadamente em F28.
 
 Referências de identificação: https://cart.sbl-site.org/books/058006C ; https://books.google.com/books?id=G3rK0AEACAAJ .
+
+
+## 05/12/2026: dúvidas reservadas para revisão futura
+
+- F27 registra a intenção de Walber de baixar os volumes II e VI do DCH.
+- F28 registra que o Klein e os demais dicionários são referências revisáveis; dúvidas não se tornam certezas pela consulta a um único verbete.
+- REVISAO-PENDENTE.md reúne 16 ocorrências de [?] em 15 linhas de 1QS I-III, com links para as entregas, motivos e números das notas. III,3 contém duas ocorrências.
+- Estado dos itens: revisão futura em outro projeto de tradução e revisão de Walber. Outras alternativas e limites permanecem nas notas.
+- O sistema de validação fica para depois. Nenhum trecho foi validado, nenhuma dúvida foi resolvida e nenhuma linha nova foi traduzida nesta atualização.

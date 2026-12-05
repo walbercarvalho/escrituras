@@ -132,3 +132,13 @@ Instrução de Walber em 05/12/2026, registrada na F21 de DECISOES.md.
 ## Acompanhamento visível
 
 A pedido de Walber (F23), mantenha no chat um quadro curto das tarefas enquanto trabalha: concluído, em andamento e pendente. Use contagens efetivamente conferidas para linhas, versículos ou unidades. Atualize nas mudanças de etapa e informe impedimentos sem esperar uma pergunta. Não apresente estimativas como medições nem prometa uma barra fixa que a interface não permite controlar. A falta de uma decisão de apresentação não impede o trabalho linguístico já autorizado.
+
+
+## Dúvidas reservadas para outro projeto de revisão
+
+Instrução de Walber em 05/12/2026, F28 de DECISOES.md.
+
+- Trate o Klein e os demais dicionários como referências sujeitas a erros e limites. Registre o que foi consultado e não transforme o verbete isolado em prova definitiva do sentido contextual.
+- Mantenha [?] na passagem duvidosa e a explicação nas notas; acrescente a ocorrência a REVISAO-PENDENTE.md, com material, testemunho, coluna/linha ou versículo, motivo e referência à nota. Preserve o original e a proposta portuguesa para revisão futura.
+- As dúvidas de interpretação serão revistas por Walber em outro projeto de tradução e revisão. Elas podem continuar abertas na tradução provisória, com os registros exigidos. As regras de fonte original legível, análise, consulta e conferência continuam valendo.
+- O sistema de validação será criado posteriormente. Nesta etapa, apenas mantenha as pendências documentadas; não o implemente nem declare como validado um trecho apenas marcado para revisão.

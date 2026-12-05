@@ -115,3 +115,12 @@ Data: 05/12/2026. São lições de um lote em rascunho; o balanço final do mate
 5. Distinguir repetição do copista de proposta editorial de exclusão. Em III,26, a repetição sobre seus caminhos, todo serviço ficou no corpo; a sugestão do apoio de eliminar a segunda ocorrência ficou em nota. Em III,15, uma correção ה / ח recebeu colchetes e explicação.
 6. Flexões de um termo preservado precisam de registro próprio. O Klein registra רוחות e רוחים como plurais de רוח; em 1QS aparece a forma construta רוחי. A proposta simples ruchot registra o plural sem inventar um nome de entidade novo.
 7. A aprovação de estilo não resolve leitura, morfologia ou sentido. A resposta A foi ligada à pergunta de avaliação de I e registrada em F26; as cinco dúvidas antigas continuaram abertas. A aprovação tampouco foi aplicada à proposta de HTML.
+
+
+## L013: referência lexical e validação são etapas distintas
+
+Data: 05/12/2026. Origem: orientação explícita de Walber, F28 de DECISOES.md; não é a comprovação de um erro específico do Klein.
+
+Uma consulta documenta o que o verbete diz; o sentido contextual e a leitura do manuscrito continuam sujeitos a exame. Dicionários podem ter erros, lacunas e limites de época ou corpus. A dúvida deve conservar sua marca [?], as alternativas e as páginas efetivamente consultadas, sem depender de uma certeza inventada para a tradução provisória continuar.
+
+Aplicação: REVISAO-PENDENTE.md reúne as 16 ocorrências atuais para outro projeto de tradução e revisão de Walber. O sistema de validação será criado depois. Registrar uma pendência não significa validar o trecho nem dispensar as análises e conferências já exigidas.
