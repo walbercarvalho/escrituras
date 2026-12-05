@@ -124,3 +124,12 @@ Data: 05/12/2026. Origem: orientação explícita de Walber, F28 de DECISOES.md;
 Uma consulta documenta o que o verbete diz; o sentido contextual e a leitura do manuscrito continuam sujeitos a exame. Dicionários podem ter erros, lacunas e limites de época ou corpus. A dúvida deve conservar sua marca [?], as alternativas e as páginas efetivamente consultadas, sem depender de uma certeza inventada para a tradução provisória continuar.
 
 Aplicação: REVISAO-PENDENTE.md reúne as 16 ocorrências atuais para outro projeto de tradução e revisão de Walber. O sistema de validação será criado depois. Registrar uma pendência não significa validar o trecho nem dispensar as análises e conferências já exigidas.
+
+
+## L014: confirmar volume e função pela página interna
+
+Data: 05/12/2026. Origem: recebimento de referências.
+
+Um título genérico no nome do arquivo não demonstra que a coleção esteja completa. O PDF The dictionary of classical Hebrew recebido é o volume II, conforme folha de rosto e dados editoriais nas páginas PDF 7-8; o arquivo Yodh-Lamedh é o volume IV, conforme página PDF 5. O VI solicitado continua pendente. Hebrew reference.pdf é uma tese de Susan Anne Groom, não um dicionário.
+
+Aplicação: registrar título interno, volume, edição e função antes de indicar um livro como disponível para uma consulta específica. Abertura das páginas iniciais não equivale a consulta de verbetes ou conferência integral do arquivo. O DjVu recebido foi registrado apenas pelo nome porque seu conteúdo não foi aberto.

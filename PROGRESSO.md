@@ -65,9 +65,9 @@ Os arquivos _trabalho/ registram original, análise, consultas, rascunho inicial
 
 O material completo 1QS ainda não está traduzido. O balanço final será feito ao terminar o material; as lições já verificadas deste lote estão em LICOES.md.
 
-## Referência adicional identificada, ainda não consultada
+## Referências adicionais: recebimento e pendências
 
-Para investigar סאון (III,2) e דוכי (III,9): David J. A. Clines (ed.), The Dictionary of Classical Hebrew, edição integral DCH, volumes VI, Samekh-Pe, e II, Beth-Waw. Necessidade: um léxico que documente usos dos Manuscritos do Mar Morto além do Klein etimológico. A identificação bibliográfica não demonstra a solução dos verbetes. Nenhum volume foi baixado ou aberto. Walber confirmou que vai baixar os volumes em F27. O recebimento e a consulta ainda não foram confirmados. A orientação de revisão futura foi registrada separadamente em F28.
+Para investigar סאון (III,2) e דוכי (III,9): David J. A. Clines (ed.), The Dictionary of Classical Hebrew, edição integral DCH, volumes VI, Samekh-Pe, e II, Beth-Waw. Necessidade: um léxico que documente usos dos Manuscritos do Mar Morto além do Klein etimológico. A identificação bibliográfica não demonstra a solução dos verbetes. Em 05/12/2026, Walber informou o recebimento dos livros. A inspeção local confirmou o DCH II (Beth-Waw, 1995) e um volume adicional, DCH IV (Yodh-Lamedh, 1998). O DCH VI (Samekh-Pe) ainda não foi localizado. Os PDFs foram abertos para identificação, sem consulta de verbetes ou revisão das dúvidas. A orientação de revisão futura foi registrada separadamente em F28.
 
 Referências de identificação: https://cart.sbl-site.org/books/058006C ; https://books.google.com/books?id=G3rK0AEACAAJ .
 
@@ -79,3 +79,12 @@ Referências de identificação: https://cart.sbl-site.org/books/058006C ; https
 - REVISAO-PENDENTE.md reúne 16 ocorrências de [?] em 15 linhas de 1QS I-III, com links para as entregas, motivos e números das notas. III,3 contém duas ocorrências.
 - Estado dos itens: revisão futura em outro projeto de tradução e revisão de Walber. Outras alternativas e limites permanecem nas notas.
 - O sistema de validação fica para depois. Nenhum trecho foi validado, nenhuma dúvida foi resolvida e nenhuma linha nova foi traduzida nesta atualização.
+
+
+## 05/12/2026: recebimento de seis referências
+
+- Cinco PDFs identificados nas páginas iniciais: DCH II (1995), DCH IV (1998), Hebrew Handbook de LaSor (folha de rosto de 1961, terceira edição), Biblical Lexicology (2015) e a tese de Susan Anne Groom (2000).
+- Um arquivo de Gesenius em DjVu recebido, mas ainda não aberto; a edição interna continua a conferir.
+- CATALOGO.md, seção 3.5, registra nomes exatos, páginas PDF e limites da inspeção. Os arquivos foram preservados, sem movimentos ou renomeações.
+- DCH II recebido; DCH VI ainda não localizado. DCH IV é referência adicional. Nenhum verbete desses volumes foi tratado como consultado.
+- As 16 marcações de dúvida permanecem em 15 linhas de 1QS I-III. Não houve nova tradução nem validação das passagens.

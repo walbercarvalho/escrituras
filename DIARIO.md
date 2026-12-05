@@ -97,3 +97,25 @@ Acrescentar uma entrada datada a cada sessão ou lote. Informar o material e a u
 - Preservados os três arquivos de tradução e os dados linguísticos. Nenhuma leitura foi reavaliada nem dúvida resolvida nesta etapa; não houve tradução de nova coluna.
 - AGENTS.md, CATALOGO.md, GLOSSARIO.md e PROGRESSO.md atualizados para manter essa orientação nas próximas sessões. LICOES.md recebeu a distinção entre evidência lexical e validação.
 - O sistema de validação foi reservado para trabalho futuro. Nesta etapa foi criado apenas um índice de pendências.
+
+
+## 05/12/2026: livros acrescentados à pasta de dicionários
+
+- Walber informou que colocou novos livros em 03-dicionarios. Identificados seis arquivos novos em relação ao catálogo: cinco PDFs e um DjVu.
+- Abertas as páginas iniciais dos cinco PDFs. Confirmados DCH II (Beth-Waw, 1995, PDF 672 páginas) e DCH IV (Yodh-Lamedh, 1998, PDF 652 páginas), nas folhas de rosto. O VI solicitado não foi localizado na pasta.
+- Identificados Biblical Lexicology: Hebrew and Greek (Bons, Joosten e Hunziker-Rodewald, 2015), Hebrew Handbook (LaSor, terceira edição indicada no verso, folha de rosto de 1961) e Sources for the Investigation of Meaning in the Hebrew Bible (Groom, tese de 2000, arquivo hebrew reference.pdf).
+- DCH II tem texto extraível na amostra PDF 400; sua grafia hebraica deverá ser conferida na imagem durante a consulta. DCH IV não apresentou texto extraível nas amostras iniciais e PDF 400. O OCR de LaSor é insuficiente nas páginas iniciais. Não se extrapolou esse exame para garantir a integridade de todas as páginas.
+- O arquivo de Gesenius é DjVu pelo cabeçalho; a edição e o conteúdo não foram abertos. Nenhum leitor/conversor DjVu foi encontrado nesta inspeção. Isso não impede a catalogação dos PDFs nem exige uma consulta ao Gesenius agora.
+- Os seis arquivos foram preservados nos nomes e locais enviados por Walber. Seus SHA-256 foram conferidos novamente após a inspeção, conforme relação abaixo.
+- Acrescentada exclusão de *.djvu ao histórico, como já ocorre com os livros PDF. Nenhum livro foi incluído no histórico.
+- Atualizados CATALOGO.md, PROGRESSO.md, REVISAO-PENDENTE.md e a informação factual de F27; LICOES.md recebeu a confirmação de volumes pela página interna.
+- Não foram consultados verbetes dos novos livros, alteradas as traduções ou resolvidas as 16 marcações de dúvida. A revisão futura segue a F28.
+
+| Arquivo recebido | SHA-256 na inspeção |
+|---|---|
+| 03-dicionarios/biblical-lexicology-hebrew-and-greek-semantics-exegesis-translation-beihefte-zur-zeitschrift-fur-die-alttestamentliche-wissenschaft-443-3110312069-9783110312065_compress.pdf | 5e44430c72ad91455d1e7918c93170151238b739ffaf3c3f880b75c4d897bef7 |
+| 03-dicionarios/Gesenius’ Hebrew Grammar ( etc.) (z-library.sk, 1lib.sk, z-lib.sk).djvu | 595a8ff3df62622a82aa8d6b70c334a143669a8e365567946f0e78b2cd99772b |
+| 03-dicionarios/Hebrew handbook  analytical study of the Hebrew text of Esther (with extensive references to the grammar) Grammar and basic… (La Sor, William Sanford) (z-library.sk, 1lib.sk, z-lib.sk).pdf | a078e7d20493c936a7a5e0313f8e1de6e8e202ff264152e4db1f281d45289fbf |
+| 03-dicionarios/hebrew reference.pdf | df31e5a8f951bb3362d8ec33e080e8aae235e2c6215fbe5ca2aa8c223ac46769 |
+| 03-dicionarios/The dictionary of classical Hebrew (Clines, David J. A. etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf | ea1513160c8d6f79934ad4fb8c522b7328ef6a25b5470e212a312473d7b1f0bd |
+| 03-dicionarios/The Dictionary of Classical Hebrew Yodh-Lamedh (David J. A. Clines) (z-library.sk, 1lib.sk, z-lib.sk).pdf | 2873c5448bc723aa9fd6b42266b56cbdc11247abb4586ae4040c510d5def587a |

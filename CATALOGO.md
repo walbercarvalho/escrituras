@@ -1,6 +1,6 @@
 # Catálogo da pasta Escrituras
 
-Levantamento feito em 05/12/2026. A pasta tem 65 arquivos, perto de 3 GB. Abri e conferi 64 deles. O "Leningrad Codex - Photo.pdf" (748 MB) passou do limite de transferência e está identificado só pelo nome e pelo tamanho.
+Levantamento inicial feito em 05/12/2026. A pasta tinha 65 arquivos, perto de 3 GB, naquele levantamento. Abri e conferi 64 deles. O "Leningrad Codex - Photo.pdf" (748 MB) passou do limite de transferência e está identificado só pelo nome e pelo tamanho.
 
 ## 1. O que apareceu de importante
 
@@ -108,6 +108,20 @@ Faltam na coleção os volumes dos códices IV, V (restante), VI e VII (restante
 | 03-dicionarios/1997-1997,_Strong_James,_Greek_Dictionary_of_the_New_Testament,_GR.pdf | Grego do Novo Testamento | Numeração de Strong. Texto limpo. |
 | 03-dicionarios/Coptict Dictionary - Azevedo J. - A Simplified Coptic Dictionary. Sahidic Dialect.pdf | Copta saídico | Referência para Nag Hammadi. OCR ruim; consultar pela imagem. |
 | 03-dicionarios/coptict dictionary - English Simplified.pdf | Copta boáirico | Apoio. Texto limpo em transliteração. |
+
+
+Novos arquivos recebidos de Walber em 05/12/2026, preservados onde ele os colocou, sem renomear. Cinco PDFs abertos para identificação; o DjVu permanece identificado apenas pelo nome. Esta inspeção não é revisão de traduções nem consulta de verbetes.
+
+| Arquivo recebido | Língua e função | Identificação e estado |
+|---|---|---|
+| 03-dicionarios/biblical-lexicology-hebrew-and-greek-semantics-exegesis-translation-beihefte-zur-zeitschrift-fur-die-alttestamentliche-wissenschaft-443-3110312069-9783110312065_compress.pdf | Hebraico e grego, estudo de lexicologia | Biblical Lexicology: Hebrew and Greek, organizado por Eberhard Bons, Jan Joosten e Regine Hunziker-Rodewald, De Gruyter, 2015; 404 páginas PDF. Folha de rosto e edição conferidas nas páginas PDF 3-4; sumário nas páginas 5-6. Apoio de método e semântica; não é dicionário de verbetes. |
+| 03-dicionarios/Gesenius’ Hebrew Grammar ( etc.) (z-library.sk, 1lib.sk, z-lib.sk).djvu | Gramática hebraica, a confirmar | Arquivo DjVu recebido, 18.106.994 bytes. O nome indica Gesenius’ Hebrew Grammar; título interno, edição e conteúdo ainda não conferidos. Não foi aberto, e não há leitor/conversor DjVu disponível nesta inspeção. |
+| 03-dicionarios/Hebrew handbook  analytical study of the Hebrew text of Esther (with extensive references to the grammar) Grammar and basic… (La Sor, William Sanford) (z-library.sk, 1lib.sk, z-lib.sk).pdf | Hebraico, gramática e análise | Hebrew Handbook, William Sanford LaSor; terceira edição indicada no verso, folha de rosto de 1961; 208 páginas PDF. Folha de rosto e verso conferidos nas páginas PDF 7 e 9. Análise de Ester, gramática, vocabulário e paradigmas; OCR inicial muito incompleto, consultar imagens. |
+| 03-dicionarios/hebrew reference.pdf | Hebraico, estudo de semântica | Sources for the Investigation of Meaning in the Hebrew Bible, Susan Anne Groom, tese de MPhil, Open University, junho de 2000; 239 páginas PDF. Identidade conferida nas páginas PDF 1-2. Apoio metodológico, não um léxico de verbetes. O nome genérico hebrew reference.pdf foi preservado. |
+| 03-dicionarios/The dictionary of classical Hebrew (Clines, David J. A. etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf | Hebraico, léxico DCH | The Dictionary of Classical Hebrew, David J. A. Clines (ed.), volume II, Beth-Waw, Sheffield Academic Press, 1995; 672 páginas PDF. Folha de rosto e dados editoriais conferidos nas páginas PDF 7-8. É um dos volumes solicitados na F27. Há camada de texto na amostra da página PDF 400; conferir o hebraico pela imagem antes de citar um verbete. Nenhum verbete foi consultado nesta inspeção. |
+| 03-dicionarios/The Dictionary of Classical Hebrew Yodh-Lamedh (David J. A. Clines) (z-library.sk, 1lib.sk, z-lib.sk).pdf | Hebraico, léxico DCH | The Dictionary of Classical Hebrew, David J. A. Clines (ed.), volume IV, Yodh-Lamedh, Sheffield Academic Press, 1998; 652 páginas PDF. Folha de rosto e sumário conferidos nas páginas PDF 5 e 7; cobre Yodh, Kaph e Lamedh. É adicional ao pedido. Amostras iniciais e página PDF 400 sem texto extraível; consulta pela imagem. Nenhum verbete foi consultado nesta inspeção. |
+
+Do pedido DCH II e VI: o volume II foi recebido e identificado. O volume VI, Samekh-Pe, ainda não foi localizado entre os arquivos da pasta. O volume IV foi mantido como referência adicional. As dúvidas de 1QS continuam reservadas para revisão futura (F28).
 
 ### 3.6 Referência geral
 
