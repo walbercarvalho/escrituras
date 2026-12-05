@@ -33,3 +33,21 @@ Fila e opções de leitura registradas em FILA.md. A primeira coluna será apres
 - AGENTS.md atualizado para exigir esses registros e sua consulta nos trabalhos seguintes.
 - Nenhum material traduzido e concluído até agora. As lições linguísticas serão registradas a partir das consultas e traduções efetivamente realizadas.
 - Pendência de apresentação mantida: escolher entre índice com páginas por unidade e uma página por livro. Isso não altera a escolha de 1QS nem impede a preparação linguística.
+
+
+## Quadro atual: 1QS, coluna I
+
+Atualização: 05/12/2026. Contagens são de linhas efetivamente traduzidas ou revisadas; não representam uma estimativa de tempo.
+
+| Tarefa | Estado | Evidência ou quantidade |
+|---|---|---|
+| Organização inicial | Concluída | Etapa 0 registrada e conferida |
+| Registros e lições | Concluídos para o trabalho já realizado | DIARIO.md, LICOES.md e instruções permanentes |
+| Localizar a fonte | Concluída | Página impressa 70, PDF 95 |
+| Preparar o original por linha | Em andamento | Extração bruta salva; recomposição e conferência pendentes |
+| Análise e consultas lexicais | Pendentes | Nenhum verbete validado para a coluna |
+| Traduzir | Pendente | 0/26 linhas |
+| Revisar e comparar | Pendente | 0/26 linhas de tradução revisadas |
+| HTML | Proposta pendente de organização | Sem arquivo HTML criado |
+
+Ainda não há base de execução suficiente para estimar o tempo restante com confiança. A decisão de HTML não impede as etapas linguísticas.

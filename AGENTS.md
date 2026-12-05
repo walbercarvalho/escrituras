@@ -128,3 +128,7 @@ Instrução de Walber em 05/12/2026, registrada na F21 de DECISOES.md.
 - Resuma em LICOES.md o aprendizado reaproveitável, com evidência, data, referência ao balanço, condições de uso e limites. Consulte-o no material seguinte. Lições específicas não alteram regras editoriais gerais sem decisão de Walber.
 - Atualize os registros e faça o commit de cada unidade ou lote, incluindo o balanço no encerramento do material. O histórico documenta as alterações; o diário explica seu motivo e resultado.
 - Nas tarefas técnicas deste projeto, use a habilidade ponytail já disponível no ambiente. Prefira a solução mais simples que cumpra o pedido. Isso não dispensa a análise linguística, as consultas e as conferências exigidas acima. Só será necessária instalação se a habilidade deixar de estar disponível.
+
+## Acompanhamento visível
+
+A pedido de Walber (F23), mantenha no chat um quadro curto das tarefas enquanto trabalha: concluído, em andamento e pendente. Use contagens efetivamente conferidas para linhas, versículos ou unidades. Atualize nas mudanças de etapa e informe impedimentos sem esperar uma pergunta. Não apresente estimativas como medições nem prometa uma barra fixa que a interface não permite controlar. A falta de uma decisão de apresentação não impede o trabalho linguístico já autorizado.

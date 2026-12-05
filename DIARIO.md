@@ -39,3 +39,12 @@ Este diário registra ações, verificações, correções e pendências. DECISO
 ## Como continuar o diário
 
 Acrescentar uma entrada datada a cada sessão ou lote. Informar o material e a unidade trabalhada, ações efetivamente realizadas, arquivos alterados, referências consultadas, verificações e resultados, correções e pendências. Citar a decisão de Walber quando houver. Não registrar como executado algo apenas proposto ou planejado. As justificativas devem ser verificáveis nas fontes e nos arquivos do trabalho; não é necessário transcrever cada operação de ferramenta nem raciocínios internos.
+
+## 05/12/2026: acompanhamento do andamento
+
+- Walber pediu uma barra de status e perguntou quanto falta. A instrução de acompanhamento foi registrada na F23.
+- Conferência: a pasta 05-traducao ainda estava sem entregas. A coluna I estava com 0/26 linhas traduzidas; localizar e visualizar a fonte não equivale a traduzir.
+- Foi informada a limitação da ferramenta disponível: resumo de execução e atualizações no chat, sem controle de uma barra percentual fixa. Não foi criado painel externo ou automação.
+- Será usado acompanhamento por etapas e contagens reais. A preparação linguística de 1QS foi retomada, independentemente da escolha de organização do HTML.
+
+- A extração bruta da página 95 foi salva em 05-traducao/mar-morto/01-regra-da-comunidade/_trabalho/1qs-pagina-95-extracao-bruta.txt, com PREPARACAO.md identificando seu alcance e suas limitações. O quadro atual foi acrescentado a PROGRESSO.md. O Klein foi aberto para pesquisa preliminar; nenhum verbete foi ainda validado ou citado como consulta concluída para a coluna. A tradução continua em 0/26 linhas.
