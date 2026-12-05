@@ -1,0 +1,3 @@
+*.md text eol=lf
+01-fontes/** -text
+_arquivo-chatgpt/*.txt -text

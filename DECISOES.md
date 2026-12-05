@@ -1,0 +1,47 @@
+# Decisões do projeto
+
+Todas as decisões abaixo foram tomadas pelo Walber em 05/12/2026. Decisão nova entra aqui com data, depois de uma pergunta de múltipla escolha feita a ele.
+
+F1. A tradução é para o português do Brasil, direto das línguas originais.
+
+F2. Fidelidade: preservar a palavra quando possível e o sentido sempre.
+
+F3. Nomes antigos de pessoas e lugares e alguns termos antigos ficam como foram registrados, com o sentido indicado. Exemplo: rabi (mestre).
+
+F4. Walber escolhe os livros. A fila segue a idade do manuscrito, do mais antigo para o mais recente: Mar Morto, depois Vaticanus e Sinaiticus, Nag Hammadi, Askew e Bruce, e o Códice de Leningrado perto do fim. Ver a seção 4 do CATALOGO.md.
+
+F5. Perguntas ao Walber: uma de cada vez, em múltipla escolha, com recomendação.
+
+F6. O texto não usa o travessão longo (em dash, caractere U+2014).
+
+F7. O dicionário de hebraico é o Klein do hebraico ("A Comprehensive Etymological Dictionary of the Hebrew Language"). O Klein do inglês, usado nos prompts antigos, sai do método.
+
+F8. Arquivos a excluir: as três cópias idênticas e as redundantes que não acrescentam nada, ou seja, o Klein "_compressed", os "Walber Ed 2.1" e "Ed 3" e as sete capturas "Leningrad Codex - 01 a 07". Os demais "Walber Ed" e os prompts antigos vão para _arquivo-chatgpt. Nenhum outro arquivo é apagado.
+
+F9. Estrutura de pastas: a completa, descrita na seção 6 do CATALOGO.md.
+
+F10. Nome divino. O tetragrama aparece como YHWH, sem vogais acrescentadas, com nota na primeira ocorrência de cada livro. Elohim, El, Shaddai e os demais títulos ficam transliterados. Quando o manuscrito substitui o nome por quatro pontos ou o escreve em letras paleo-hebraicas, como acontece em Qumran, isso vai em nota.
+
+F11. Termos preservados. Transliteração no corpo do texto. A escrita original e o sentido aparecem entre parênteses só na primeira ocorrência de cada capítulo; a entrada completa fica no glossário. Modelo:
+
+    1 No princípio criou Elohim (אֱלֹהִים, "Deus") os shamayim (שָׁמַיִם, "céus") e a erets (אֶרֶץ, "terra").
+    2 E a erets estava sem forma e vazia [...]
+
+F12. Transliteração simples no texto, com letras comuns: shamayim, ruach, Mosheh, Yitschaq, Yerushalayim, mashiach. A transliteração acadêmica com diacríticos fica no glossário.
+
+F13. Nomes de pessoas e lugares. Forma original no texto, com o nome tradicional entre parênteses só na primeira ocorrência de cada livro: Mosheh (Moisés), Yerushalayim (Jerusalém). Em fonte grega vale a forma grega, também em transliteração simples: Iesous (Jesus), Petros (Pedro).
+
+F14. Livros cujo original está na pasta só como imagem (grego do Vaticanus e do Sinaiticus, copta de Nag Hammadi, Askew e Bruce) e rolos bíblicos do Mar Morto que não estão na pasta. O Codex busca uma edição ou transcrição digital identificada e de uso livre, salva em 01-fontes com a origem e a licença anotadas, e confere trechos contra as imagens da pasta. Antes de baixar, mostra ao Walber qual edição achou.
+
+F15. Livros sem original na pasta (1 Enoque e Jubileus em ge'ez, 2 Enoque, 3 Enoque, Sefer haYashar, Talmud). O Codex procura edição digital livre do original e traduz dela. Se não achar, o livro fica na fila de espera. Não há tradução a partir do inglês.
+
+F16. Disposição do capítulo. Para cada versículo, a linha na língua original e, logo abaixo, a tradução. Notas no fim do capítulo. Modelo:
+
+    **1**  בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ
+    No princípio criou Elohim os shamayim e a erets.
+
+F17. Etimologia. O sentido da palavra no contexto decide a tradução. A etimologia vai em nota quando o dicionário a sustenta e ela ajuda o leitor, com a página do dicionário.
+
+F18. Numeração de capítulos, versículos, colunas e linhas: a do texto-base. Onde a Bíblia em português numera diferente, a numeração tradicional vai em nota. Esta foi definida pelo Claude como padrão, sem pergunta; Walber pode trocar.
+
+F19. Execução da Etapa 0 autorizada por Walber em 05/12/2026, resposta A: executar as exclusões da F8, os movimentos da seção 6 do CATALOGO.md, a extração do UXLC e a criação do histórico git, conforme o plano apresentado. Nenhum outro arquivo será apagado.

@@ -1,0 +1,8 @@
+# Fontes e documentos volumosos
+*.[pP][dD][fF]
+*.[zZ][iI][pP]
+*.[dD][oO][cC][xX]
+# Ferramentas locais e temporarios
+.etapa0-deps/
+tmp/
+__pycache__/

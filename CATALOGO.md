@@ -1,0 +1,286 @@
+# Catálogo da pasta Escrituras
+
+Levantamento feito em 05/12/2026. A pasta tem 65 arquivos, perto de 3 GB. Abri e conferi 64 deles. O "Leningrad Codex - Photo.pdf" (748 MB) passou do limite de transferência e está identificado só pelo nome e pelo tamanho.
+
+## 1. O que apareceu de importante
+
+Não existe nenhuma tradução em português salva na pasta. Os cinco arquivos "The Leningrad Codex - Walber Ed" contêm só o texto hebraico copiado do site tanach.us, em formatações diferentes. O que foi traduzido no ChatGPT ficou nas conversas de lá.
+
+Os prompts antigos (GPT Tradutor v1 a v6) mandavam validar o hebraico no "Klein's Comprehensive Etymological Dictionary of the English Language". Esse é o dicionário de inglês do mesmo autor. O dicionário certo, "A Comprehensive Etymological Dictionary of the Hebrew Language", também está na pasta e passa a ser a referência.
+
+O arquivo "coptict dictionary - English Simplified.pdf" é um dicionário boáirico (Hany Takla). Os textos de Nag Hammadi estão em saídico e licopolitano; o boáirico é outro dialeto e serve só como apoio. O dicionário saídico é o de Joaquim Azevedo.
+
+O "Codex vaticanus nr. 3773 (codex vaticanus B)" é um comentário em alemão sobre um códice pictográfico mexicano pré-colombiano guardado no Vaticano. Não tem relação com o Codex Vaticanus bíblico.
+
+Os prompts v4 a v6 citam um "Codex Sinaiticus - Walber Ed.docx" que não está na pasta.
+
+Só o hebraico do Tanakh e os textos do Mar Morto têm texto digital confiável. O grego (Sinaiticus e Vaticanus) existe apenas como imagem de página, e o copta das edições de Nag Hammadi tem uma camada de OCR ilegível. Ver a seção 5.
+
+## 2. Duplicados identificados no levantamento inicial
+
+Etapa 0 executada em 05/12/2026: os 10 arquivos presentes cuja exclusão estava autorizada foram enviados à Lixeira. As versões v5 e v6 e o Klein _compressed já estavam ausentes. As tabelas abaixo preservam a identificação das redundâncias; os caminhos atuais dos arquivos mantidos estão na seção 7.
+
+Idênticos byte a byte (conferidos por SHA-256):
+
+| Manter | Cópia idêntica |
+|---|---|
+| 03-dicionarios/Ernest Klein - etymological dictionary of the hebrew language.pdf | a comprehensive etymological dictionary of the hebrew language ernest klein 1987.pdf |
+| _arquivo-chatgpt/1 GPT Tradutor v4.txt | 1 GPT Tradutor v5.txt, 1 GPT Tradutor v6.txt |
+
+Mesmo conteúdo em outro arquivo (não são idênticos byte a byte). Walber decidiu excluir os quatro primeiros itens da tabela e manter os três últimos:
+
+| Arquivo | Redundante com | Observação |
+|---|---|---|
+| A comprehensive etymological dictionary of the hebrew language ernest klein_compressed.pdf | Ernest Klein (original) | mesmas 737 páginas, só recomprimido |
+| The Leningrad Codex - Walber Ed 3.docx | Walber Ed 2.docx | corpo do documento idêntico; muda só um arquivo interno de configuração |
+| The Leningrad Codex - Walber Ed 2.1.docx | Walber Ed 2.docx | texto idêntico |
+| Leningrad Codex - 01 Genesis.pdf até 07 Judges.pdf (769 MB) | 01-fontes/hebraico-tanakh/Tanach.txt.zip | capturas de tela do texto do tanach.us em imagem, sem texto pesquisável |
+| 01-fontes/hebraico-tanakh/Leningrad Codex - Hebrew.pdf | 01-fontes/hebraico-tanakh/Tanach.txt.zip | o mesmo texto UXLC em PDF |
+| 01-fontes/hebraico-tanakh/Tanach.pdf.zip | 01-fontes/hebraico-tanakh/Tanach.txt.zip | o mesmo texto UXLC, um PDF por livro |
+| The Leningrad Codex - Walber Ed.docx, Ed 2, Ed 4 | 01-fontes/hebraico-tanakh/Tanach.txt.zip | cópias do hebraico em Word, sem tradução |
+
+## 3. Catálogo
+
+### 3.1 Fontes primárias em hebraico e aramaico
+
+| Arquivo | O que é | Estado para tradução |
+|---|---|---|
+| 01-fontes/hebraico-tanakh/Tanach.txt.zip | Unicode/XML Leningrad Codex (UXLC 2.5, build de 31/03/2026), 39 livros em .txt, um versículo por linha, com vogais e acentos. Licença livre para copiar. | Pronto. É o texto-base do Tanakh. |
+| 01-fontes/hebraico-tanakh/Leningrad Codex.pdf | Westminster Leningrad Codex 4.5 (2009), 2.856 páginas. A camada de texto usa codificação própria e sai ilegível na extração. | Só leitura humana. |
+| 01-fontes/hebraico-tanakh/Leningrad Codex - text.pdf | Fac-símile fotográfico do Códice de Leningrado (manuscrito de 1008/1009), 988 páginas, Internet Archive. | Conferência visual. |
+| 01-fontes/hebraico-tanakh/Leningrad Codex - Photo.pdf | Não aberto (748 MB). Pelo nome, o fac-símile em resolução maior. | A conferir. |
+| 01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf | García Martínez e Tigchelaar, Brill 1999, 1.386 páginas, os dois volumes. Hebraico e aramaico em texto digital, com inglês na página ao lado. Só manuscritos não bíblicos. | Pronto. Texto-base do Mar Morto. Edição com direitos reservados. |
+| 01-fontes/mar-morto/MILIK_Enoch-in-Aramaic-Qumran-Cave-4.pdf | J. T. Milik, The Books of Enoch: Aramaic Fragments of Qumrân Cave 4, Oxford 1976, 487 páginas. | Fragmentos aramaicos de 1 Enoque. OCR fraco no aramaico e no grego. |
+
+### 3.2 Fontes primárias em grego
+
+| Arquivo | O que é | Estado para tradução |
+|---|---|---|
+| 01-fontes/grego-sinaiticus/Constantinus Tischdendorf (ed.), Bibliorum Codex Sinaiticus. Vol. Primum. Prolegomena, Commentarius, Tabulae(crop).pdf | Prolegômenos, comentário e pranchas, em latim. 181 páginas. | Referência. |
+| 01-fontes/grego-sinaiticus/Constantinus Tischdendorf (ed.), Bibliorum Codex Sinaiticus. Vol. Alterum. Veteris Testamenti Pars Prior(crop).pdf | Antigo Testamento grego, primeira parte. 185 páginas. | Só imagem. |
+| 01-fontes/grego-sinaiticus/Constantinus Tischdendorf (ed.), Bibliorum Codex Sinaiticus. Vol. Tertium. Veteris Testamenti Pars Posterior(crop).pdf | Antigo Testamento grego, segunda parte. 235 páginas. | Só imagem. |
+| 01-fontes/grego-sinaiticus/Constantinus Tischdendorf (ed.), Bibliorum Codex Sinaiticus. Vol. Quartum. Novum Testamentum cum Barnaba et Pastore(crop).pdf | Novo Testamento, Epístola de Barnabé e Pastor de Hermas. 307 páginas. | Só imagem. |
+| 01-fontes/grego-vaticanus/Codex Vaticanus.pdf | Edição Vercellone e Cozza (1868, reimpressão de 1982), volume do Novo Testamento, de Mateus a Hebreus 9:14. 285 páginas. | Só imagem. |
+| 01-fontes/grego-sinaiticus/Full Collation of the Codex Sinaiticus with New Testament (1864).pdf | Scrivener: lista das diferenças entre o Sinaiticus e o Texto Recebido. 269 páginas. | Apoio para notas de variantes. |
+| 01-fontes/grego-outros/Chadwick H. - The Sentences of Sextus.pdf | Edição de 1959 com o texto grego e a versão latina de Rufino. 207 páginas. | Texto grego com OCR a conferir. |
+
+Os quatro volumes do Sinaiticus são a edição tipográfica de Tischendorf (1862), que imita as letras unciais do manuscrito do século IV. Os arquivos vêm da Biblioteca Nacional de España. Agora estão em 01-fontes/grego-sinaiticus/.
+
+### 3.3 Fontes primárias em copta
+
+Todas trazem o texto copta e a tradução inglesa. O inglês sai limpo na extração; o copta sai ilegível e precisa ser lido da imagem da página ou obtido em edição digital.
+
+| Arquivo (em 01-fontes/copta-nag-hammadi, salvo indicação) | Conteúdo |
+|---|---|
+| Nag Hammadi Codex I (The Jung Codex), vol. I (textos) e vol. II (notas) | Oração do Apóstolo Paulo, Apócrifo de Tiago, Evangelho da Verdade, Tratado sobre a Ressurreição, Tratado Tripartite |
+| Nag Hammadi Codex II,2-7, vol. I | Evangelho de Tomé, Evangelho de Filipe, Hipóstase dos Arcontes |
+| Nag Hammadi Codex II,2-7, vol. II | Sobre a Origem do Mundo, Exegese da Alma, Livro de Tomé o Atleta |
+| Nag Hammadi Codices III,2 and IV,2 | Evangelho dos Egípcios |
+| Nag Hammadi Codices III,3-4 and V,1 | Eugnostos e Sofia de Jesus Cristo |
+| Nag Hammadi Codex III,5 | Diálogo do Salvador |
+| The Coptic Apocalypse of Peter (NHC VII,3) | Apocalipse de Pedro copta, edição Havelaar |
+| Nag Hammadi Codex VIII | Zostriano, Carta de Pedro a Filipe |
+| Nag Hammadi Codices IX and X | Melquisedeque, Pensamento de Norea, Testemunho da Verdade, Marsanes |
+| Nag Hammadi Codices XI, XII, XIII | Interpretação do Conhecimento, Exposição Valentiniana, Alógenes, Hipsifrone, Sentenças de Sexto (copta), Protenoia Trimórfica |
+| 01-fontes/copta-outros/Pistis Sophia.pdf | Códice Askew, texto de Schmidt com tradução de MacDermot, 826 páginas |
+| 01-fontes/copta-outros/The Books of Jeu and the Untitled Text in the Bruce Codex.pdf | Códice Bruce, mesma série, 371 páginas |
+
+Faltam na coleção os volumes dos códices IV, V (restante), VI e VII (restante), além do Apócrifo de João (II,1).
+
+### 3.4 Traduções de apoio (em inglês)
+
+| Arquivo | O que é |
+|---|---|
+| 02-apoio-ingles/The-Holy-Bible-King-James-Version.pdf | KJV, 742 páginas |
+| 02-apoio-ingles/Books Of Enoch - Complete.pdf | 1 Enoque, 2 Enoque e 3 Enoque, compilação de 2010, 119 páginas |
+| 02-apoio-ingles/The Complete Book of Enoch, Standard English Version - Jay Winter.pdf | 1 Enoque, tradução de 2015 |
+| 02-apoio-ingles/The-book-of-Enoch- notes.pdf | 1 Enoque, tradução de George Schodde a partir do etíope, 1882, com introdução e notas |
+| 02-apoio-ingles/Book-of-Jubilees-from-the-Ethiophic-by-Geo-Shodde.pdf | Jubileus, tradução de Schodde a partir do etíope |
+| 02-apoio-ingles/Book-of-Jasher.pdf | Sefer haYashar, tradução inglesa de 1840 (edição de Salt Lake City, 1887). Obra medieval, não é o livro perdido citado em Josué e 2 Samuel. |
+| 02-apoio-ingles/Babylonian-Talmud.pdf | Tradução de Rodkinson, volumes 1 a 10, edição de 1918. É uma versão abreviada, 3.225 páginas. |
+
+### 3.5 Dicionários
+
+| Arquivo | Língua | Observação |
+|---|---|---|
+| 03-dicionarios/Ernest Klein - etymological dictionary of the hebrew language.pdf | Hebraico | Referência principal para o hebraico. Texto pesquisável, com OCR irregular nas letras hebraicas. |
+| 03-dicionarios/Koine Greek Dictionary - Abbott-Smith Lexicon.pdf | Grego do Novo Testamento | Indica os equivalentes hebraicos usados na Septuaginta. |
+| 03-dicionarios/1997-1997,_Strong_James,_Greek_Dictionary_of_the_New_Testament,_GR.pdf | Grego do Novo Testamento | Numeração de Strong. Texto limpo. |
+| 03-dicionarios/Coptict Dictionary - Azevedo J. - A Simplified Coptic Dictionary. Sahidic Dialect.pdf | Copta saídico | Referência para Nag Hammadi. OCR ruim; consultar pela imagem. |
+| 03-dicionarios/coptict dictionary - English Simplified.pdf | Copta boáirico | Apoio. Texto limpo em transliteração. |
+
+### 3.6 Referência geral
+
+| Arquivo | O que é |
+|---|---|
+| 04-referencia/Asimovs-Guide-to-the-Bible-The-Old-and-New-Testaments.pdf | Guia histórico de Isaac Asimov, 1.296 páginas |
+| 04-referencia/Kleins_Comprehensive_Etymological_Dictionary_of_the_English_Language.pdf | Dicionário etimológico do inglês. Sem uso direto na tradução. |
+
+### 3.7 Material do trabalho anterior no ChatGPT
+
+Todos os arquivos preservados deste grupo estão em _arquivo-chatgpt/. Não contêm tradução portuguesa.
+
+| Arquivo | O que é |
+|---|---|
+| 1 GPT Tradutor v1.txt a v4.txt | Quatro versões do prompt; v4 é a última. |
+| The Leningrad Codex - Walber Ed.docx | Hebraico de Gênesis a Jeremias (13 livros). |
+| The Leningrad Codex - Walber Ed 2.docx | Hebraico de Gênesis a Malaquias (25 livros). |
+| The Leningrad Codex - Walber Ed 4.docx | Hebraico dos 39 livros, um versículo por linha. |
+
+As versões Ed 2.1 e Ed 3 foram enviadas à Lixeira, conforme F8.
+
+### 3.8 Fora do escopo
+
+| Arquivo | O que é |
+|---|---|
+| Codex vaticanus nr. 3773 (codex vaticanus B) eine altmexikanische Bilderschrift... | Comentário em alemão sobre códice mexicano pré-colombiano |
+| _fora-do-escopo/diario da mulher virtuosa.pdf | Devocional de 30 dias, em português |
+| _fora-do-escopo/proposito de 40 dias - mulher de proverbios.pdf | Devocional de 40 dias, em português |
+
+## 4. Fila por antiguidade do manuscrito
+
+Para as opções de textos dentro de cada conjunto, consulte FILA.md.
+
+
+Walber decidiu ordenar pela idade do manuscrito, do mais antigo para o mais recente. As datas são as aceitas pela maior parte dos estudiosos e são aproximadas. A coluna "Estado" diz se já existe texto original legível por máquina.
+
+| Ordem | Manuscrito | Data do manuscrito | O que contém | Texto-base | Estado |
+|---|---|---|---|---|---|
+| 1 | Manuscritos do Mar Morto, textos não bíblicos | século III a.C. ao I d.C. | Regra da Comunidade, Rolo da Guerra, Hodayot, Gênesis Apócrifo, Rolo do Templo, fragmentos aramaicos de 1 Enoque, fragmentos hebraicos de Jubileus e centenas de outros | Dead Sea Scrolls Study Edition; Milik para Enoque | Pronto |
+| 2 | Manuscritos do Mar Morto, rolos bíblicos | século III a.C. ao I d.C. | por exemplo o Grande Rolo de Isaías (1QIsa-a) | não está na pasta | Buscar edição digital (F14) |
+| 3 | Codex Vaticanus | século IV | Novo Testamento grego, de Mateus a Hebreus 9:14 (volume que está na pasta) | 01-fontes/grego-vaticanus/Codex Vaticanus.pdf | Só imagem; buscar edição digital (F14) |
+| 4 | Codex Sinaiticus | século IV | Antigo Testamento grego (parcial, com Tobias, Judite, Sabedoria, Sirácida e Macabeus), Novo Testamento completo, Epístola de Barnabé, Pastor de Hermas | Tischendorf vol. 2, 3 e 4 | Só imagem; buscar edição digital (F14) |
+| 5 | Códices de Nag Hammadi | século IV | os tratados listados na seção 3.3 | edições Brill | Copta só em imagem; buscar edição digital (F14) |
+| 6 | Códice Askew e Códice Bruce | datação discutida, entre os séculos IV e VI | Pistis Sophia; Livros de Jeú e o Texto sem Título | edições Brill | Copta só em imagem; buscar edição digital (F14) |
+| 7 | Manuscritos gregos das Sentenças de Sexto | séculos X e XIV (Patmiensis 263 e Vaticanus Graecus 742) | Sentenças de Sexto | Chadwick | OCR do grego a conferir |
+| 8 | Códice de Leningrado | 1008 ou 1009 d.C. | Tanakh completo, 39 livros | UXLC (Tanach.txt.zip) | Pronto |
+| 9 | Obras sem original na pasta | variável | 1 Enoque e Jubileus completos (ge'ez), 2 Enoque, 3 Enoque, Sefer haYashar, Talmud Babilônico | só traduções inglesas | Buscar o original (F15); sem ele, o livro espera |
+
+Consequência da ordem escolhida: o trabalho começa pelos textos não bíblicos de Qumran, e o Gênesis do Códice de Leningrado fica perto do fim da fila. Para começar por texto bíblico no manuscrito mais antigo que existe, o caminho é o item 2.
+
+## 5. O que falta para traduzir tudo
+
+Texto grego digital do Antigo e do Novo Testamento. Ler unciais direto da imagem, página por página, é lento e sujeito a erro. Existem transcrições digitais do Sinaiticus e edições gregas em domínio público que resolvem isso.
+
+Texto copta digital de Nag Hammadi, pelo mesmo motivo.
+
+Texto em ge'ez de 1 Enoque e de Jubileus, e um dicionário de ge'ez. Sem eles, a tradução desses dois livros sai do inglês, o que contraria o objetivo do projeto.
+
+Dicionário de aramaico (o Jastrow é de domínio público) e um léxico grego que cubra a Septuaginta. O Abbott-Smith e o Strong cobrem só o vocabulário do Novo Testamento.
+
+Os manuscritos bíblicos do Mar Morto (por exemplo o Grande Rolo de Isaías) não estão na Study Edition, que traz só os textos não bíblicos.
+
+## 6. Estrutura de pastas executada
+
+Walber aprovou esta estrutura e autorizou sua execução em 05/12/2026 (F19). A Etapa 0 foi executada nesta data. O pacote UXLC conserva sua organização original: os 39 livros estão em 01-fontes/hebraico-tanakh/uxlc-txt/TextFiles/, junto de TanachHeader.txt e TanachIndex.txt. Os PDFs, ZIPs e DOCXs ficam fora do histórico git.
+
+```
+Escrituras/
+  AGENTS.md  CATALOGO.md  DECISOES.md  GLOSSARIO.md  PROGRESSO.md
+  01-fontes/
+    hebraico-tanakh/      Tanach.txt.zip (extraído em uxlc-txt/), Tanach.pdf.zip, Leningrad Codex - Hebrew.pdf, Leningrad Codex.pdf, Leningrad Codex - text.pdf, Leningrad Codex - Photo.pdf
+    mar-morto/            The_Dead_Sea_Scrolls_Study_Edition.pdf, MILIK_Enoch-in-Aramaic-Qumran-Cave-4.pdf
+    grego-sinaiticus/     os quatro volumes de Tischendorf, Full Collation (1864)
+    grego-vaticanus/      Codex Vaticanus.pdf
+    grego-outros/         Chadwick H. - The Sentences of Sextus.pdf
+    copta-nag-hammadi/    os dez volumes de Nag Hammadi e o Apocalipse de Pedro
+    copta-outros/         Pistis Sophia.pdf, The Books of Jeu...pdf
+  02-apoio-ingles/        KJV, os três Enoque, Jubileus, Jasher, Talmud
+  03-dicionarios/         Klein (hebraico), Abbott-Smith, Strong, Azevedo (saídico), Takla (boáirico)
+  04-referencia/          Asimov, Klein (inglês)
+  05-traducao/            saída do trabalho, uma pasta por livro
+  _arquivo-chatgpt/       GPT Tradutor v1 a v4, Walber Ed, Ed 2 e Ed 4 (.docx)
+  _fora-do-escopo/        códice mexicano, dois devocionais
+```
+
+## 7. Caminhos atuais dos 52 arquivos preservados
+
+Os nomes dos arquivos foram preservados. Esta relação fornece os caminhos exatos, relativos à pasta Escrituras. O registro de movimentos, tamanhos e SHA-256 está em _arquivo-chatgpt/etapa-0-manifesto.json.
+
+### 01-fontes/copta-nag-hammadi
+
+- 01-fontes/copta-nag-hammadi/Nag Hammadi Codex I (The Jung Codex). I. Introductions, Texts, Translations, Indices.pdf
+- 01-fontes/copta-nag-hammadi/Nag Hammadi Codex I (The Jung Codex). II. Notes.pdf
+- 01-fontes/copta-nag-hammadi/Nag Hammadi Codex II,2-7, together with XIII, 2 Brit. Lib. Or. 4926(1) and P. Oxy. 1, 654, 655. Volume I.pdf
+- 01-fontes/copta-nag-hammadi/Nag Hammadi Codex II,2-7, together with XIII, 2 Brit. Lib. Or. 4926(1) and P. Oxy. 1, 654, 655. Volume II.pdf
+- 01-fontes/copta-nag-hammadi/Nag Hammadi Codex III,5. The Dialogue of The Savior.pdf
+- 01-fontes/copta-nag-hammadi/Nag Hammadi Codex VIII.pdf
+- 01-fontes/copta-nag-hammadi/Nag Hammadi Codices III,2 and IV,2.pdf
+- 01-fontes/copta-nag-hammadi/Nag Hammadi Codices III,3-4 and V,1 with papyrys Berolinensis 8502,3 and Oxyrhynchus Papyrus 1081.pdf
+- 01-fontes/copta-nag-hammadi/Nag Hammadi Codices IX and X.pdf
+- 01-fontes/copta-nag-hammadi/Nag Hammadi Codices XI, XII, XIII.pdf
+- 01-fontes/copta-nag-hammadi/The Coptic Apocalypse of Peter (Nag-Hammadi-Codex VII,3).pdf
+
+### 01-fontes/copta-outros
+
+- 01-fontes/copta-outros/Pistis Sophia.pdf
+- 01-fontes/copta-outros/The Books of Jeu and the Untitled Text in the Bruce Codex.pdf
+
+### 01-fontes/grego-outros
+
+- 01-fontes/grego-outros/Chadwick H. - The Sentences of Sextus.pdf
+
+### 01-fontes/grego-sinaiticus
+
+- 01-fontes/grego-sinaiticus/Constantinus Tischdendorf (ed.), Bibliorum Codex Sinaiticus. Vol. Alterum. Veteris Testamenti Pars Prior(crop).pdf
+- 01-fontes/grego-sinaiticus/Constantinus Tischdendorf (ed.), Bibliorum Codex Sinaiticus. Vol. Primum. Prolegomena, Commentarius, Tabulae(crop).pdf
+- 01-fontes/grego-sinaiticus/Constantinus Tischdendorf (ed.), Bibliorum Codex Sinaiticus. Vol. Quartum. Novum Testamentum cum Barnaba et Pastore(crop).pdf
+- 01-fontes/grego-sinaiticus/Constantinus Tischdendorf (ed.), Bibliorum Codex Sinaiticus. Vol. Tertium. Veteris Testamenti Pars Posterior(crop).pdf
+- 01-fontes/grego-sinaiticus/Full Collation of the Codex Sinaiticus with New Testament (1864).pdf
+
+### 01-fontes/grego-vaticanus
+
+- 01-fontes/grego-vaticanus/Codex Vaticanus.pdf
+
+### 01-fontes/hebraico-tanakh
+
+- 01-fontes/hebraico-tanakh/Leningrad Codex - Hebrew.pdf
+- 01-fontes/hebraico-tanakh/Leningrad Codex - Photo.pdf
+- 01-fontes/hebraico-tanakh/Leningrad Codex - text.pdf
+- 01-fontes/hebraico-tanakh/Leningrad Codex.pdf
+- 01-fontes/hebraico-tanakh/Tanach.pdf.zip
+- 01-fontes/hebraico-tanakh/Tanach.txt.zip
+
+### 01-fontes/mar-morto
+
+- 01-fontes/mar-morto/MILIK_Enoch-in-Aramaic-Qumran-Cave-4.pdf
+- 01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf
+
+### 02-apoio-ingles
+
+- 02-apoio-ingles/Babylonian-Talmud.pdf
+- 02-apoio-ingles/Book-of-Jasher.pdf
+- 02-apoio-ingles/Book-of-Jubilees-from-the-Ethiophic-by-Geo-Shodde.pdf
+- 02-apoio-ingles/Books Of Enoch - Complete.pdf
+- 02-apoio-ingles/The Complete Book of Enoch, Standard English Version - Jay Winter.pdf
+- 02-apoio-ingles/The-Holy-Bible-King-James-Version.pdf
+- 02-apoio-ingles/The-book-of-Enoch- notes.pdf
+
+### 03-dicionarios
+
+- 03-dicionarios/1997-1997,_Strong_James,_Greek_Dictionary_of_the_New_Testament,_GR.pdf
+- 03-dicionarios/Coptict Dictionary - Azevedo J. - A Simplified Coptic Dictionary. Sahidic Dialect.pdf
+- 03-dicionarios/Ernest Klein - etymological dictionary of the hebrew language.pdf
+- 03-dicionarios/Koine Greek Dictionary - Abbott-Smith Lexicon.pdf
+- 03-dicionarios/coptict dictionary - English Simplified.pdf
+
+### 04-referencia
+
+- 04-referencia/Asimovs-Guide-to-the-Bible-The-Old-and-New-Testaments.pdf
+- 04-referencia/Kleins_Comprehensive_Etymological_Dictionary_of_the_English_Language.pdf
+
+### _arquivo-chatgpt
+
+- _arquivo-chatgpt/1 GPT Tradutor v1.txt
+- _arquivo-chatgpt/1 GPT Tradutor v2.txt
+- _arquivo-chatgpt/1 GPT Tradutor v3.txt
+- _arquivo-chatgpt/1 GPT Tradutor v4.txt
+- _arquivo-chatgpt/The Leningrad Codex - Walber Ed 2.docx
+- _arquivo-chatgpt/The Leningrad Codex - Walber Ed 4.docx
+- _arquivo-chatgpt/The Leningrad Codex - Walber Ed.docx
+
+### _fora-do-escopo
+
+- _fora-do-escopo/Codex vaticanus nr. 3773 (codex vaticanus B) eine altmexikanische Bilderschrift der Vatikanischen Bibliothek.pdf
+- _fora-do-escopo/diario da mulher virtuosa.pdf
+- _fora-do-escopo/proposito de 40 dias - mulher de proverbios.pdf

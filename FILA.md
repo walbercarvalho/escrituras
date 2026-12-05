@@ -1,0 +1,60 @@
+# Fila de manuscritos e textos para escolha
+
+Estado em 05/12/2026, após a Etapa 0. Nenhum texto foi iniciado ou traduzido nesta sessão. As datas e a ordem são as registradas no catálogo; a organização dos arquivos não constitui uma nova revisão dessas datações.
+
+| Ordem | Manuscrito | Data do manuscrito | O que contém | Texto-base | Estado |
+|---|---|---|---|---|---|
+| 1 | Manuscritos do Mar Morto, textos não bíblicos | século III a.C. ao I d.C. | Regra da Comunidade, Rolo da Guerra, Hodayot, Gênesis Apócrifo, Rolo do Templo, fragmentos aramaicos de 1 Enoque, fragmentos hebraicos de Jubileus e centenas de outros | 01-fontes/mar-morto/ (Study Edition; Milik para Enoque) | Pronto |
+| 2 | Manuscritos do Mar Morto, rolos bíblicos | século III a.C. ao I d.C. | por exemplo o Grande Rolo de Isaías (1QIsa-a) | não está na pasta | Buscar edição digital (F14) |
+| 3 | Codex Vaticanus | século IV | Novo Testamento grego, de Mateus a Hebreus 9:14 (volume que está na pasta) | 01-fontes/grego-vaticanus/01-fontes/grego-vaticanus/Codex Vaticanus.pdf | Só imagem; buscar edição digital (F14) |
+| 4 | Codex Sinaiticus | século IV | Antigo Testamento grego (parcial, com Tobias, Judite, Sabedoria, Sirácida e Macabeus), Novo Testamento completo, Epístola de Barnabé, Pastor de Hermas | 01-fontes/grego-sinaiticus/ (Tischendorf vol. 2, 3 e 4) | Só imagem; buscar edição digital (F14) |
+| 5 | Códices de Nag Hammadi | século IV | os tratados listados na seção 3.3 | edições Brill | Copta só em imagem; buscar edição digital (F14) |
+| 6 | Códice Askew e Códice Bruce | datação discutida, entre os séculos IV e VI | Pistis Sophia; Livros de Jeú e o Texto sem Título | edições Brill | Copta só em imagem; buscar edição digital (F14) |
+| 7 | Manuscritos gregos das Sentenças de Sexto | séculos X e XIV (Patmiensis 263 e Vaticanus Graecus 742) | Sentenças de Sexto | Chadwick | OCR do grego a conferir |
+| 8 | Códice de Leningrado | 1008 ou 1009 d.C. | Tanakh completo, 39 livros | UXLC em 01-fontes/hebraico-tanakh/uxlc-txt/TextFiles/ | Pronto |
+| 9 | Obras sem original na pasta | variável | 1 Enoque e Jubileus completos (ge'ez), 2 Enoque, 3 Enoque, Sefer haYashar, Talmud Babilônico | só traduções inglesas | Buscar o original (F15); sem ele, o livro espera |
+
+## Opções iniciais do Mar Morto
+
+Identificações conferidas no índice de manuscritos da Study Edition, páginas impressas 1311 a 1324 (PDF 1336 a 1349). Os números abaixo identificam testemunhos separados: a tradução seguirá apenas o escolhido. A relação apresenta textos identificados e opções de entrada, sem pretender esgotar as centenas de fragmentos da edição. Os rolos bíblicos citados no índice possuem referências, sem transcrição dos originais nesta edição.
+
+| Opção | Texto | Testemunho disponível para começar | Observação |
+|---|---|---|---|
+| A | Regra da Comunidade | 1QS | Recomendação inicial: texto hebraico extenso, já em edição digital na pasta; existe dicionário hebraico. |
+| B | Rolo da Guerra | 1QM | Hebraico. |
+| C | Hodayot, Hinos de Ação de Graças | 1QHa | Hebraico. |
+| D | Gênesis Apócrifo | 1QapGen | Aramaico; propor Jastrow antes de traduzir. |
+| E | Rolo do Templo | 11Q19 | Hebraico; outros testemunhos são 11Q20 e 11Q21, este com identificação incerta. |
+| F | Pesher, comentário de Habacuque | 1QpHab | Hebraico. |
+| G | Documento de Damasco | 4Q266 | Fragmentos de Qumran; CD-A e CD-B também constam da edição, mas são cópias medievais do Cairo. |
+| H | Livro dos Gigantes | 1Q23 ou 1Q24 | Fragmentos aramaicos; escolher uma cópia e propor Jastrow. |
+| I | 1 Enoque | 4Q201, 4Q202, 4Q204 a 4Q207, 4Q212; livro astronômico em 4Q208 a 4Q211 | Fragmentos aramaicos; não é o livro completo. Propor Jastrow. |
+| J | Jubileus | 1Q17 ou 1Q18; outros fragmentos em 2Q19, 2Q20, 3Q5, 4Q216 a 4Q224 e 11Q12 | Fragmentos hebraicos; não é o livro completo. |
+| K | Tobias | 4Q196 a 4Q200 | Fragmentos: os quatro primeiros em aramaico, 4Q200 em hebraico. |
+| L | Rolo de Cobre | 3Q15 | Hebraico. |
+| M | Regra da Congregação | 1Q28a, também 1QSa | Hebraico. |
+| N | Regra das Bênçãos | 1Q28b, também 1QSb | Hebraico. |
+| O | Livro dos Mistérios | 1Q27 | Hebraico. |
+| P | Palavras de Moisés | 1Q22 | Hebraico. |
+| Q | Livro de Noé | 1Q19 e 1Q19bis | Fragmentos. |
+
+## Nag Hammadi: tratados identificados no catálogo
+
+Todos dependem da obtenção de transcrição copta digital identificada e livre, com aprovação prévia de Walber. Os PDFs preservados estão em 01-fontes/copta-nag-hammadi/.
+
+- Códice I: Oração do Apóstolo Paulo, Apócrifo de Tiago, Evangelho da Verdade, Tratado sobre a Ressurreição, Tratado Tripartite.
+- Códice II: Evangelho de Tomé, Evangelho de Filipe, Hipóstase dos Arcontes, Sobre a Origem do Mundo, Exegese da Alma, Livro de Tomé o Atleta.
+- Códices III, IV e V, nos volumes presentes: Evangelho dos Egípcios, Eugnostos, Sofia de Jesus Cristo, Diálogo do Salvador.
+- Códice VII, tratado 3: Apocalipse de Pedro.
+- Códice VIII: Zostriano, Carta de Pedro a Filipe.
+- Códices IX e X: Melquisedeque, Pensamento de Norea, Testemunho da Verdade, Marsanes.
+- Códices XI, XII e XIII: Interpretação do Conhecimento, Exposição Valentiniana, Alógenes, Hipsifrone, Sentenças de Sexto, Protenoia Trimórfica.
+
+O Apócrifo de João (II,1) e os demais volumes ausentes continuam a buscar. O catálogo detalha essas faltas.
+
+## Askew e Bruce
+
+- Askew: Pistis Sophia.
+- Bruce: Livros de Jeú e Texto sem Título.
+
+Originais coptas em imagem. Aplica-se F14 antes da tradução.

@@ -1,0 +1,25 @@
+# Progresso do projeto
+
+## 05/12/2026: Etapa 0
+
+- Autorização de Walber: resposta A, registrada na decisão F19.
+- 10 arquivos previstos na F8 enviados à Lixeira; 3 já ausentes foram pulados. Nenhum outro arquivo excluído.
+- 52 arquivos movidos conforme a seção 6 do catálogo, sem renomear os arquivos.
+- Tanach.txt.zip extraído em 01-fontes/hebraico-tanakh/uxlc-txt/. A estrutura original do ZIP foi preservada: 39 livros e 2 arquivos auxiliares em TextFiles/.
+- Repositório git iniciado; PDF, ZIP e DOCX excluídos do histórico.
+- Catálogo atualizado com os caminhos atuais. Manifesto de preservação em _arquivo-chatgpt/etapa-0-manifesto.json.
+- Conferência final de integridade concluída: os 52 arquivos movidos conservam o SHA-256 original. Os 45 arquivos extraídos conferem byte a byte com o ZIP; incluem 39 livros, 2 TXT auxiliares e 4 arquivos de apresentação/licença.
+- Regras de exclusão do git conferidas para PDF, ZIP, DOCX e as ferramentas locais.
+- Estado: Etapa 0 concluída. A organização inicial é registrada no commit desta etapa.
+
+## Tradução
+
+Nenhum livro iniciado nesta sessão. Nenhuma tradução portuguesa encontrada nos registros iniciais.
+Fila e opções de leitura registradas em FILA.md. Aguardando a escolha de Walber. O primeiro capítulo será apresentado para ajuste de estilo antes de continuar.
+
+## Pendências conhecidas
+
+- Completar as páginas dos dicionários nas entradas iniciais do glossário.
+- Antes do primeiro texto aramaico, propor a obtenção do Jastrow.
+- Obter edição digital livre e identificada dos originais somente em imagem, conforme F14, após aprovação de Walber.
+- Obras sem original aguardam a obtenção desse original, conforme F15.

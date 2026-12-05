@@ -1,0 +1,445 @@
+{
+  "data": "2026-12-05",
+  "autorizacao": "Walber, resposta A, F19",
+  "arquivos": [
+    {
+      "origem": "1 GPT Tradutor v1.txt",
+      "destino": "_arquivo-chatgpt/1 GPT Tradutor v1.txt",
+      "acao": "mover",
+      "bytes": 3545,
+      "sha256": "70e3c0365421d528624ec8c94d78f02992dc75699a69f773a9e2d562dc07c8ef"
+    },
+    {
+      "origem": "1 GPT Tradutor v2.txt",
+      "destino": "_arquivo-chatgpt/1 GPT Tradutor v2.txt",
+      "acao": "mover",
+      "bytes": 2219,
+      "sha256": "be220c155168248f45bc110c496e489920702095657d57bf2809385232da34dd"
+    },
+    {
+      "origem": "1 GPT Tradutor v3.txt",
+      "destino": "_arquivo-chatgpt/1 GPT Tradutor v3.txt",
+      "acao": "mover",
+      "bytes": 2453,
+      "sha256": "a532756a2247c771a85e4a2ad909cfdeb8ecb361b54532c62ce16d2b10710d64"
+    },
+    {
+      "origem": "1 GPT Tradutor v4.txt",
+      "destino": "_arquivo-chatgpt/1 GPT Tradutor v4.txt",
+      "acao": "mover",
+      "bytes": 2290,
+      "sha256": "b81f3a1742f8d91a31aabc28e119f03c2f22dea95828b62946539d03d3aafaf1"
+    },
+    {
+      "origem": "1997-1997,_Strong_James,_Greek_Dictionary_of_the_New_Testament,_GR.pdf",
+      "destino": "03-dicionarios/1997-1997,_Strong_James,_Greek_Dictionary_of_the_New_Testament,_GR.pdf",
+      "acao": "mover",
+      "bytes": 1209764,
+      "sha256": "88f757e477c6f19e3371e9c72deed5b484311df92ca722c40083885c81446e8c"
+    },
+    {
+      "origem": "a comprehensive etymological dictionary of the hebrew language ernest klein 1987.pdf",
+      "destino": null,
+      "acao": "lixeira",
+      "bytes": 56443155,
+      "sha256": "a25a3a3fc3b92639b8356aedee77c6b3fd22c34ae8b5f882dbc0bcd830a05080"
+    },
+    {
+      "origem": "Asimovs-Guide-to-the-Bible-The-Old-and-New-Testaments.pdf",
+      "destino": "04-referencia/Asimovs-Guide-to-the-Bible-The-Old-and-New-Testaments.pdf",
+      "acao": "mover",
+      "bytes": 30133061,
+      "sha256": "e6b09b4adc3313c9a919c85b00ac429892c921cf6ae37c4a62b85fa563b0b9a9"
+    },
+    {
+      "origem": "Babylonian-Talmud.pdf",
+      "destino": "02-apoio-ingles/Babylonian-Talmud.pdf",
+      "acao": "mover",
+      "bytes": 7790289,
+      "sha256": "0466f36a746cc95912c20e7d99506a702458a8bd51e4155abfd0d2e0316b911a"
+    },
+    {
+      "origem": "Book-of-Jasher.pdf",
+      "destino": "02-apoio-ingles/Book-of-Jasher.pdf",
+      "acao": "mover",
+      "bytes": 2919256,
+      "sha256": "755a528e07cc9562fbc2f1c9cdd4c1372bb2696676c3152b8d4dfe3f7832a3d5"
+    },
+    {
+      "origem": "Books Of Enoch - Complete.pdf",
+      "destino": "02-apoio-ingles/Books Of Enoch - Complete.pdf",
+      "acao": "mover",
+      "bytes": 525913,
+      "sha256": "4bfd68315c3ec29f53cee9d2234f39940f1d6a0fcd340608b9867ff0a1e0b297"
+    },
+    {
+      "origem": "Codex vaticanus nr. 3773 (codex vaticanus B) eine altmexikanische Bilderschrift der Vatikanischen Bibliothek.pdf",
+      "destino": "_fora-do-escopo/Codex vaticanus nr. 3773 (codex vaticanus B) eine altmexikanische Bilderschrift der Vatikanischen Bibliothek.pdf",
+      "acao": "mover",
+      "bytes": 49750724,
+      "sha256": "67cdb424d5dab3bcdccedecc77c80a5a2be73a880a2b109e5d7762a7f058e50a"
+    },
+    {
+      "origem": "Codex Vaticanus.pdf",
+      "destino": "01-fontes/grego-vaticanus/Codex Vaticanus.pdf",
+      "acao": "mover",
+      "bytes": 16412447,
+      "sha256": "f714f4c17f3bbabe6cce05b5ac0be3fe3fbb1e5e643348f38cff9ddd558a3933"
+    },
+    {
+      "origem": "Constantinus Tischdendorf (ed.), Bibliorum Codex Sinaiticus. Vol. Alterum. Veteris Testamenti Pars Prior(crop).pdf",
+      "destino": "01-fontes/grego-sinaiticus/Constantinus Tischdendorf (ed.), Bibliorum Codex Sinaiticus. Vol. Alterum. Veteris Testamenti Pars Prior(crop).pdf",
+      "acao": "mover",
+      "bytes": 155762732,
+      "sha256": "6cac046cc2f8867f5e4e52f96bddd7461250206d6d2f35ace059681354ed633d"
+    },
+    {
+      "origem": "Constantinus Tischdendorf (ed.), Bibliorum Codex Sinaiticus. Vol. Primum. Prolegomena, Commentarius, Tabulae(crop).pdf",
+      "destino": "01-fontes/grego-sinaiticus/Constantinus Tischdendorf (ed.), Bibliorum Codex Sinaiticus. Vol. Primum. Prolegomena, Commentarius, Tabulae(crop).pdf",
+      "acao": "mover",
+      "bytes": 138156973,
+      "sha256": "ced24da38990098e5336e5d70bfdaffc5fd331a27b9ac6992facb846b8071354"
+    },
+    {
+      "origem": "Constantinus Tischdendorf (ed.), Bibliorum Codex Sinaiticus. Vol. Quartum. Novum Testamentum cum Barnaba et Pastore(crop).pdf",
+      "destino": "01-fontes/grego-sinaiticus/Constantinus Tischdendorf (ed.), Bibliorum Codex Sinaiticus. Vol. Quartum. Novum Testamentum cum Barnaba et Pastore(crop).pdf",
+      "acao": "mover",
+      "bytes": 267702910,
+      "sha256": "9068215ca80fd9fa8dc89091abff9be4174bbacf59bb661f904307630232c452"
+    },
+    {
+      "origem": "Constantinus Tischdendorf (ed.), Bibliorum Codex Sinaiticus. Vol. Tertium. Veteris Testamenti Pars Posterior(crop).pdf",
+      "destino": "01-fontes/grego-sinaiticus/Constantinus Tischdendorf (ed.), Bibliorum Codex Sinaiticus. Vol. Tertium. Veteris Testamenti Pars Posterior(crop).pdf",
+      "acao": "mover",
+      "bytes": 185504133,
+      "sha256": "2a0ec85bddbaaa7dd6f29734aa3a23bd3e1f26684deace2b41c8d39fd44cb112"
+    },
+    {
+      "origem": "Coptict Dictionary - Azevedo J. - A Simplified Coptic Dictionary. Sahidic Dialect.pdf",
+      "destino": "03-dicionarios/Coptict Dictionary - Azevedo J. - A Simplified Coptic Dictionary. Sahidic Dialect.pdf",
+      "acao": "mover",
+      "bytes": 38776449,
+      "sha256": "3aefac578f58128c0f07dccc5d6ab05317aa01563f240aec073999de2ccc64c5"
+    },
+    {
+      "origem": "coptict dictionary - English Simplified.pdf",
+      "destino": "03-dicionarios/coptict dictionary - English Simplified.pdf",
+      "acao": "mover",
+      "bytes": 1335661,
+      "sha256": "6d4aa6c929fcbe47b03d612a096e36c77fc1a5758567893241eb594581a3bde3"
+    },
+    {
+      "origem": "diario da mulher virtuosa.pdf",
+      "destino": "_fora-do-escopo/diario da mulher virtuosa.pdf",
+      "acao": "mover",
+      "bytes": 2106020,
+      "sha256": "7079279741ad1c5077eb22555825e7244d397f6d56eb75ac3509608d39eff2c0"
+    },
+    {
+      "origem": "Ernest Klein - etymological dictionary of the hebrew language.pdf",
+      "destino": "03-dicionarios/Ernest Klein - etymological dictionary of the hebrew language.pdf",
+      "acao": "mover",
+      "bytes": 56443155,
+      "sha256": "a25a3a3fc3b92639b8356aedee77c6b3fd22c34ae8b5f882dbc0bcd830a05080"
+    },
+    {
+      "origem": "Full Collation of the Codex Sinaiticus with New Testament (1864).pdf",
+      "destino": "01-fontes/grego-sinaiticus/Full Collation of the Codex Sinaiticus with New Testament (1864).pdf",
+      "acao": "mover",
+      "bytes": 5108335,
+      "sha256": "7d7e7111a3d4ebe999d658c692f0c10351c1912593d12a18ff782f4a9cdcb14f"
+    },
+    {
+      "origem": "Kleins_Comprehensive_Etymological_Dictionary_of_the_English_Language.pdf",
+      "destino": "04-referencia/Kleins_Comprehensive_Etymological_Dictionary_of_the_English_Language.pdf",
+      "acao": "mover",
+      "bytes": 93199286,
+      "sha256": "2bbc22b02fbd9262e92da29e7f9cb3262d8308d35c3708e37bbb28d5e9010ae3"
+    },
+    {
+      "origem": "Koine Greek Dictionary - Abbott-Smith Lexicon.pdf",
+      "destino": "03-dicionarios/Koine Greek Dictionary - Abbott-Smith Lexicon.pdf",
+      "acao": "mover",
+      "bytes": 15488867,
+      "sha256": "f7c023fc9be903647a8bdf48af0751b474adf4391214b726ec0cc15346b5efb0"
+    },
+    {
+      "origem": "Leningrad Codex - 01 Genesis.pdf",
+      "destino": null,
+      "acao": "lixeira",
+      "bytes": 154000113,
+      "sha256": "7741b2625add26b9b8f1d2d58cf5abdf49d7d5dbca4d113153a05912dee1d78c"
+    },
+    {
+      "origem": "Leningrad Codex - 02 Exodus.pdf",
+      "destino": null,
+      "acao": "lixeira",
+      "bytes": 130344938,
+      "sha256": "da925b82169d449afdad43501771f99cef032c1b22040f494b40aafa121ae1d8"
+    },
+    {
+      "origem": "Leningrad Codex - 03 Leviticus.pdf",
+      "destino": null,
+      "acao": "lixeira",
+      "bytes": 90783240,
+      "sha256": "43790143372681d7bbecfa40609547903d87176afee659f0b830d5cbee118b64"
+    },
+    {
+      "origem": "Leningrad Codex - 04 Numbers.pdf",
+      "destino": null,
+      "acao": "lixeira",
+      "bytes": 127687259,
+      "sha256": "6a0df7df40d81d0e3ee59bc421a43645b35c4a010e9d69828444ff2bdf4e811e"
+    },
+    {
+      "origem": "Leningrad Codex - 05 Deuteronomy.pdf",
+      "destino": null,
+      "acao": "lixeira",
+      "bytes": 110845649,
+      "sha256": "a562e570ab5f4f53eaadc2c6d37d5846697e70a2da7ee4f26311ceaa905c9c07"
+    },
+    {
+      "origem": "Leningrad Codex - 06 Joshua.pdf",
+      "destino": null,
+      "acao": "lixeira",
+      "bytes": 77855768,
+      "sha256": "39a0e85ed49d734bf60c77e02e07ba48ce56fa67ebc6dab6886450b164bdd792"
+    },
+    {
+      "origem": "Leningrad Codex - 07 Judges.pdf",
+      "destino": null,
+      "acao": "lixeira",
+      "bytes": 76942787,
+      "sha256": "71a461cc12d2fa6ffdc06597f908c456f3d25da17e468eeab24d99b77143f7cc"
+    },
+    {
+      "origem": "Leningrad Codex - Hebrew.pdf",
+      "destino": "01-fontes/hebraico-tanakh/Leningrad Codex - Hebrew.pdf",
+      "acao": "mover",
+      "bytes": 26260479,
+      "sha256": "0bd806aaf0bb9e3f4dfad959663e6af030b862cb16eb113da439e197828a82fe"
+    },
+    {
+      "origem": "Leningrad Codex - Photo.pdf",
+      "destino": "01-fontes/hebraico-tanakh/Leningrad Codex - Photo.pdf",
+      "acao": "mover",
+      "bytes": 748064848,
+      "sha256": "2a7fd74faa77af20a35767455cce59d1b72e9d871f884a0a8c7440a263740421"
+    },
+    {
+      "origem": "Leningrad Codex - text.pdf",
+      "destino": "01-fontes/hebraico-tanakh/Leningrad Codex - text.pdf",
+      "acao": "mover",
+      "bytes": 34531571,
+      "sha256": "74f97dfa4857d0752551cd480e0ded18ab8ef5ecf6607bf6df0906a5a358868d"
+    },
+    {
+      "origem": "Leningrad Codex.pdf",
+      "destino": "01-fontes/hebraico-tanakh/Leningrad Codex.pdf",
+      "acao": "mover",
+      "bytes": 8482039,
+      "sha256": "2552330b5275d25ebd8c184d3dcc96978a68661a244bb18c6d248fb7cc0b27c3"
+    },
+    {
+      "origem": "MILIK_Enoch-in-Aramaic-Qumran-Cave-4.pdf",
+      "destino": "01-fontes/mar-morto/MILIK_Enoch-in-Aramaic-Qumran-Cave-4.pdf",
+      "acao": "mover",
+      "bytes": 49319685,
+      "sha256": "5cbe468cabe43f6c86b02e6f2f09be23b6c4869e9296d6d2ce9e6ff4e95ceb70"
+    },
+    {
+      "origem": "proposito de 40 dias - mulher de proverbios.pdf",
+      "destino": "_fora-do-escopo/proposito de 40 dias - mulher de proverbios.pdf",
+      "acao": "mover",
+      "bytes": 2982930,
+      "sha256": "a32332e139f35799a28057a99f9853c9b5d5ecd5179023c8d8f2b340d2f943e2"
+    },
+    {
+      "origem": "Tanach.pdf.zip",
+      "destino": "01-fontes/hebraico-tanakh/Tanach.pdf.zip",
+      "acao": "mover",
+      "bytes": 18251717,
+      "sha256": "dd211bd6455629aaa2e0639427f0bbf514b26eea321e5f262310f2312ef33f9b"
+    },
+    {
+      "origem": "Tanach.txt.zip",
+      "destino": "01-fontes/hebraico-tanakh/Tanach.txt.zip",
+      "acao": "mover",
+      "bytes": 1590361,
+      "sha256": "98fa9367f04acff81c4aa3893be51e9c49602d198f5da71a8d3817b12fe18af6"
+    },
+    {
+      "origem": "The Complete Book of Enoch, Standard English Version - Jay Winter.pdf",
+      "destino": "02-apoio-ingles/The Complete Book of Enoch, Standard English Version - Jay Winter.pdf",
+      "acao": "mover",
+      "bytes": 2952283,
+      "sha256": "f4170c02884aec47d7a9fae7a8a432d772113ccf9e2dc6a42f9fe948f23bd0f0"
+    },
+    {
+      "origem": "The Leningrad Codex - Walber Ed 2.1.docx",
+      "destino": null,
+      "acao": "lixeira",
+      "bytes": 1281803,
+      "sha256": "6f61d3baacea2716fddba79e7ff99ca34371867ca44af132db3b8c2abaac5a52"
+    },
+    {
+      "origem": "The Leningrad Codex - Walber Ed 2.docx",
+      "destino": "_arquivo-chatgpt/The Leningrad Codex - Walber Ed 2.docx",
+      "acao": "mover",
+      "bytes": 1281641,
+      "sha256": "d62a05891eb7245c69e4483b7753a0ed9caff650b193372baa5d7991ea186626"
+    },
+    {
+      "origem": "The Leningrad Codex - Walber Ed 3.docx",
+      "destino": null,
+      "acao": "lixeira",
+      "bytes": 1281641,
+      "sha256": "34a98cdd9ff388a7d3b18ebfcf0c2f596eb932d3dc26441a75a295f70fce61a6"
+    },
+    {
+      "origem": "The Leningrad Codex - Walber Ed 4.docx",
+      "destino": "_arquivo-chatgpt/The Leningrad Codex - Walber Ed 4.docx",
+      "acao": "mover",
+      "bytes": 2109729,
+      "sha256": "1d4aac323702606c512785bbca07d7e17694ae99224439f0e7ec35cd930e04d8"
+    },
+    {
+      "origem": "The Leningrad Codex - Walber Ed.docx",
+      "destino": "_arquivo-chatgpt/The Leningrad Codex - Walber Ed.docx",
+      "acao": "mover",
+      "bytes": 1082906,
+      "sha256": "5a04483697251762e7f5152a92d928cce67a096e72f2fca8bab6d37e3a08515f"
+    },
+    {
+      "origem": "The-book-of-Enoch- notes.pdf",
+      "destino": "02-apoio-ingles/The-book-of-Enoch- notes.pdf",
+      "acao": "mover",
+      "bytes": 1906516,
+      "sha256": "6a44d4e4de67773e05a3e9ac632736302d3c373d585ae5dc85659a1aa40d5d69"
+    },
+    {
+      "origem": "The-Holy-Bible-King-James-Version.pdf",
+      "destino": "02-apoio-ingles/The-Holy-Bible-King-James-Version.pdf",
+      "acao": "mover",
+      "bytes": 10235187,
+      "sha256": "c7e02d77b6750ff08c85cecf353070b3c3843b588df7f9b0d90aac66cf9a55d8"
+    },
+    {
+      "origem": "GPT/Book-of-Jubilees-from-the-Ethiophic-by-Geo-Shodde.pdf",
+      "destino": "02-apoio-ingles/Book-of-Jubilees-from-the-Ethiophic-by-Geo-Shodde.pdf",
+      "acao": "mover",
+      "bytes": 3710327,
+      "sha256": "b4abd4904f907a03250263343ef5caa0e3f867821da98ee957005a4b1dd37dcc"
+    },
+    {
+      "origem": "GPT/Chadwick H. - The Sentences of Sextus.pdf",
+      "destino": "01-fontes/grego-outros/Chadwick H. - The Sentences of Sextus.pdf",
+      "acao": "mover",
+      "bytes": 6302562,
+      "sha256": "8f197d624755ab44a5cdcd3ad7430892a0f7d9b050322197143ac5781b9b7b15"
+    },
+    {
+      "origem": "GPT/Nag Hammadi Codex I (The Jung Codex). I. Introductions, Texts, Translations, Indices.pdf",
+      "destino": "01-fontes/copta-nag-hammadi/Nag Hammadi Codex I (The Jung Codex). I. Introductions, Texts, Translations, Indices.pdf",
+      "acao": "mover",
+      "bytes": 13584773,
+      "sha256": "1a607ddcc0aae4dd7d23f69803334120f1cffcbfa3adbca95e9ea91b183bb613"
+    },
+    {
+      "origem": "GPT/Nag Hammadi Codex I (The Jung Codex). II. Notes.pdf",
+      "destino": "01-fontes/copta-nag-hammadi/Nag Hammadi Codex I (The Jung Codex). II. Notes.pdf",
+      "acao": "mover",
+      "bytes": 6187955,
+      "sha256": "a98f50ce2fe0e4bb8a6a7893a231936f059b647e84bcf94a2f99a8a984668730"
+    },
+    {
+      "origem": "GPT/Nag Hammadi Codex II,2-7, together with XIII, 2 Brit. Lib. Or. 4926(1) and P. Oxy. 1, 654, 655. Volume I.pdf",
+      "destino": "01-fontes/copta-nag-hammadi/Nag Hammadi Codex II,2-7, together with XIII, 2 Brit. Lib. Or. 4926(1) and P. Oxy. 1, 654, 655. Volume I.pdf",
+      "acao": "mover",
+      "bytes": 13224472,
+      "sha256": "a454867ca07f8ea1110c53ec39c11d68306b5b12bab027ef4e539f42c960d972"
+    },
+    {
+      "origem": "GPT/Nag Hammadi Codex II,2-7, together with XIII, 2 Brit. Lib. Or. 4926(1) and P. Oxy. 1, 654, 655. Volume II.pdf",
+      "destino": "01-fontes/copta-nag-hammadi/Nag Hammadi Codex II,2-7, together with XIII, 2 Brit. Lib. Or. 4926(1) and P. Oxy. 1, 654, 655. Volume II.pdf",
+      "acao": "mover",
+      "bytes": 7887537,
+      "sha256": "b33ce859b8fcd480add85a563a68c96074c09f26f767f0b9e43ff0053cf9b3ef"
+    },
+    {
+      "origem": "GPT/Nag Hammadi Codex III,5. The Dialogue of The Savior.pdf",
+      "destino": "01-fontes/copta-nag-hammadi/Nag Hammadi Codex III,5. The Dialogue of The Savior.pdf",
+      "acao": "mover",
+      "bytes": 4494153,
+      "sha256": "ecccd8af23e06def0c4af18a18a198451b0d47d57621464bb5e8d3c20bf29736"
+    },
+    {
+      "origem": "GPT/Nag Hammadi Codex VIII.pdf",
+      "destino": "01-fontes/copta-nag-hammadi/Nag Hammadi Codex VIII.pdf",
+      "acao": "mover",
+      "bytes": 12595822,
+      "sha256": "23aa41ad569b711bfd94a7320f63cb6846eef786cc12c4e14d1796c2fee16276"
+    },
+    {
+      "origem": "GPT/Nag Hammadi Codices III,2 and IV,2.pdf",
+      "destino": "01-fontes/copta-nag-hammadi/Nag Hammadi Codices III,2 and IV,2.pdf",
+      "acao": "mover",
+      "bytes": 15232539,
+      "sha256": "2f245ac7d4bc0839a0a3cb873ccf5ee40c03a97963a0d072cd85dcf7fde6f6c8"
+    },
+    {
+      "origem": "GPT/Nag Hammadi Codices III,3-4 and V,1 with papyrys Berolinensis 8502,3 and Oxyrhynchus Papyrus 1081.pdf",
+      "destino": "01-fontes/copta-nag-hammadi/Nag Hammadi Codices III,3-4 and V,1 with papyrys Berolinensis 8502,3 and Oxyrhynchus Papyrus 1081.pdf",
+      "acao": "mover",
+      "bytes": 9372730,
+      "sha256": "a7ff4b54c44cee5a2dd1f070bbf65d664bc3b154843852c88e90285429b3c557"
+    },
+    {
+      "origem": "GPT/Nag Hammadi Codices IX and X.pdf",
+      "destino": "01-fontes/copta-nag-hammadi/Nag Hammadi Codices IX and X.pdf",
+      "acao": "mover",
+      "bytes": 12247451,
+      "sha256": "457c1baae1df48bd6891f74f96b93e2620131b79d9a0bdc64203f4f1caa61432"
+    },
+    {
+      "origem": "GPT/Nag Hammadi Codices XI, XII, XIII.pdf",
+      "destino": "01-fontes/copta-nag-hammadi/Nag Hammadi Codices XI, XII, XIII.pdf",
+      "acao": "mover",
+      "bytes": 11053279,
+      "sha256": "40b57ab35cc0cd0b0763e5e7a1d96faa3ed0f96f0896a1a99692a2c55c51cf41"
+    },
+    {
+      "origem": "GPT/Pistis Sophia.pdf",
+      "destino": "01-fontes/copta-outros/Pistis Sophia.pdf",
+      "acao": "mover",
+      "bytes": 21008483,
+      "sha256": "8f43c7281df39634118506b97683abc93959606e330a100e6bded3d7bc1a0980"
+    },
+    {
+      "origem": "GPT/The Books of Jeu and the Untitled Text in the Bruce Codex.pdf",
+      "destino": "01-fontes/copta-outros/The Books of Jeu and the Untitled Text in the Bruce Codex.pdf",
+      "acao": "mover",
+      "bytes": 13557376,
+      "sha256": "0c4d0f95c424dd1ca7479206b8f3096c4f22ca160689e4916cb1996b1b0238f4"
+    },
+    {
+      "origem": "GPT/The Coptic Apocalypse of Peter (Nag-Hammadi-Codex VII,3).pdf",
+      "destino": "01-fontes/copta-nag-hammadi/The Coptic Apocalypse of Peter (Nag-Hammadi-Codex VII,3).pdf",
+      "acao": "mover",
+      "bytes": 16742815,
+      "sha256": "46fdb159cb06cc8c10a6fe664f6059b1d5b4e936291e64c6b7753bdc49d21179"
+    },
+    {
+      "origem": "GPT/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+      "destino": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+      "acao": "mover",
+      "bytes": 4349481,
+      "sha256": "ba692a4a7c09c986f1403013bf3c63a694e376f71dc63fad9f772522cb0ac95d"
+    }
+  ],
+  "ausentes": [
+    "1 GPT Tradutor v5.txt",
+    "1 GPT Tradutor v6.txt",
+    "A comprehensive etymological dictionary of the hebrew language ernest klein_compressed.pdf"
+  ]
+}
