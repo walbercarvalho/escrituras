@@ -1,0 +1,552 @@
+{
+  "material": "1QS",
+  "unidade": "I",
+  "edicao": "DSSSE2, 1999",
+  "pagina_impressa": 70,
+  "pagina_pdf": 95,
+  "estado_original": "conferido na imagem e por inventario de palavras",
+  "linhas": [
+    {
+      "numero": 1,
+      "original": "ל[משכיל ...]שים לחיו [ספר ס]רך היחד לדרוש",
+      "portugues": "Para [o maskil] (משכיל, \"o que tem entendimento\") [...] [?] para sua vida, [livro da Regra] da Comunidade, para buscar",
+      "analise": "ל é preposição de destinatário. [משכיל], de שכל, é particípio Hiphil masculino singular substantivado, com o campo de entendimento; o título está restaurado. שים é apenas o final preservado de uma palavra cuja identificação não se estabelece. לחיו: ל + forma de חיים com sufixo de terceira pessoa masculina singular, vida dele; a grafia é conservada. [ספר ס]רך: livro + serekh, substantivo em relação de dependência com היחד, artigo + coletivo. לדרוש: ל + infinitivo Qal de דרש, finalidade, buscar. As lacunas impedem restituir uma frase inicial completa."
+    },
+    {
+      "numero": 2,
+      "original": "אל ב[כול לב ו]בכ[ול נפש ]לעשות הטוב והישר לפניו כאשר",
+      "portugues": "El (אל, \"Deus\") com [todo o coração e] com [toda a alma], para fazer o bom e o reto diante dele, conforme",
+      "analise": "אל: substantivo/designação divina, objeto de buscar na linha 1. ב[כול לב ו]בכ[ול נפש ]: duas expressões com ב, כול e substantivos, לב masculino singular e נפש feminino singular; as restaurações são editoriais. לעשות: ל + infinitivo Qal de עשה. הטוב והישר: artigo e adjetivos masculinos singulares substantivados, o bom e o reto; ישר é a raiz do segundo. לפניו: preposição לפני + sufixo masculino singular. כאשר: conjunção relativa de conformidade. Não acrescentar silenciosamente possessivos ao coração e à alma."
+    },
+    {
+      "numero": 3,
+      "original": "צוה ביד מושה וביד כול עבדיו הנביאים ולאהוב כול",
+      "portugues": "ordenou pela mão de Mosheh (Moisés) e pela mão de todos os seus servos, os profetas, e para amar tudo",
+      "analise": "צוה: perfeito Piel, terceira pessoa masculina singular, raiz צוה. ביד: ב + יד, mão em construção; מושה é o nome próprio, grafia plena da fonte. וביד repete a mediação. כול: quantificador. עבדיו: plural de עבד com sufixo de terceira pessoa masculina singular. הנביאים: artigo + plural masculino de נביא, campo de נבא. ולאהוב: ו + ל + infinitivo Qal de אהב. כול introduz o objeto retomado pelo relativo da linha 4."
+    },
+    {
+      "numero": 4,
+      "original": "אשר בחר ולשנוא את כול אשר מאס לרחוק מכול רע",
+      "portugues": "o que escolheu e odiar tudo o que rejeitou, para afastar-se de todo mal",
+      "analise": "אשר: relativo. בחר: perfeito Qal, terceira pessoa masculina singular, escolher. ולשנוא: ו + ל + infinitivo Qal de שנא. את: marcador de objeto definido, sem palavra portuguesa obrigatória. כול אשר: tudo o que. מאס: perfeito Qal, terceira pessoa masculina singular, rejeitar. לרחוק: ל + infinitivo de רחק, afastar-se, manter distância. מכול רע: מן + כול + רע substantivado. O sujeito das escolhas continua o referente divino; não inserir outro sujeito."
+    },
+    {
+      "numero": 5,
+      "original": "ולדבוק בכול מעשי טוב ולעשות אמת וצדקה ומשפט",
+      "portugues": "e apegar-se a todas as obras de bem, e fazer verdade e justiça e juízo",
+      "analise": "ולדבוק: ו + ל + infinitivo Qal de דבק. בכול: ב + quantificador. מעשי: plural em construção de מעשה, raiz עשה; טוב caracteriza as obras. ולעשות repete o infinitivo de עשה. אמת é substantivo feminino, verdade. צדקה é substantivo feminino da raiz צדק. משפט é substantivo masculino da raiz שפט. Há coordenação de três objetos, que deve ser preservada, sem reduzir a um termo só."
+    },
+    {
+      "numero": 6,
+      "original": "בארץ ולוא ללכת עוד בשרירות לב אשמה ועיני זנות",
+      "portugues": "na terra, e não andar mais na obstinação de coração culpado e de olhos de prostituição,",
+      "analise": "בארץ: ב + ארץ, lugar. ולוא: conjunção e negação, grafia לוא conservada; ללכת é infinitivo Qal de הלך. עוד é advérbio, mais. בשרירות: ב + substantivo feminino da raiz שרר, em relação com לב. אשמה é substantivo de culpa, qualificando o coração na construção. ועיני: ו + forma construta dual de עין; זנות é substantivo da raiz זנה. O paralelo coração/olhos deve permanecer. O andar é também linguagem de conduta, sem apagar a imagem."
+    },
+    {
+      "numero": 7,
+      "original": "לעשות כול רע ולהבי את כול הנדבים לעשות חוקי אל",
+      "portugues": "para fazer todo mal, e trazer todos os que se dispõem a fazer os estatutos de El",
+      "analise": "לעשות כול רע continua a finalidade da conduta negativa. ולהבי é a grafia da fonte para o infinitivo Hiphil de בוא com ו e ל, trazer/fazer entrar; não acrescentar א ao original. את marca o objeto; כול הנדבים é quantificador + particípio Nifal masculino plural de נדב substantivado, os que se oferecem ou se dispõem. לעשות: infinitivo Qal de עשה. חוקי: plural masculino em construção de חוק; אל completa a dependência. O objeto do ingresso vem a seguir: aliança."
+    },
+    {
+      "numero": 8,
+      "original": "בברית חסד להיחד בעצת אל ולהתהלך לפניו תמים כול",
+      "portugues": "à aliança de bondade, para unir-se no conselho de El e andar diante dele íntegro [segundo] todas",
+      "analise": "בברית: ב + substantivo feminino ברית. חסד é substantivo masculino em dependência, bondade; não deduzir um sentido exclusivo a partir da etimologia. להיחד: infinitivo prefixado de יחד, valor passivo/reflexivo de reunir-se; a forma sem vogais não deve receber vocalização inventada no texto. בעצת: ב + construto de עצה; אל é o complemento. ולהתהלך: infinitivo Hithpael de הלך. לפניו retoma a presença dele. תמים é adjetivo masculino singular, íntegro/completo. כול introduz o que segue na linha 9."
+    },
+    {
+      "numero": 9,
+      "original": "הנגלות למועדי תעודותם ולאהוב כול בני אור איש",
+      "portugues": "as [coisas] reveladas para os tempos de seus testemunhos[?], e para amar todos os filhos de luz, cada um",
+      "analise": "הנגלות: artigo + particípio Nifal feminino plural de גלה, as reveladas; substantivação cujo nome pode ser expresso em português entre colchetes. למועדי: ל + plural construto de מועד, campo de יעד. תעודותם: plural de תעודה com sufixo em ם; o sentido técnico e a referência do sufixo não ficam estabelecidos apenas pelo Klein. ולאהוב: infinitivo Qal de אהב. כול בני אור: todos + filhos em construção + luz; איש é distributivo, cada um. Não transformar a interpretação de תעודותם em certeza."
+    },
+    {
+      "numero": 10,
+      "original": "כגורלו בעצת אל ולשנוא כול בני חושך איש כאשמתו",
+      "portugues": "conforme sua sorte no conselho de El, e odiar todos os filhos de trevas, cada um conforme sua culpa",
+      "analise": "כגורלו: כ + גורל, masculino singular com sufixo masculino singular. בעצת אל: mesma construção da linha 8. ולשנוא: infinitivo Qal de שנא. כול בני חושך: todos + filhos em construção + trevas. איש distribui novamente. כאשמתו: כ + אשמה com sufixo masculino singular; a medida é a culpa de cada um. A expressão liga-se a בנקמת אל na linha 11."
+    },
+    {
+      "numero": 11,
+      "original": "בנקמת אל וכול הנדבים לאמתו יביאו כול דעתם וכוחם",
+      "portugues": "na vingança de El. E todos os que se dispõem à sua verdade trarão todo o seu conhecimento e sua força",
+      "analise": "בנקמת: ב + construto de נקמה, raiz נקם; אל completa a expressão. וכול הנדבים repete a designação dos que se dispõem. לאמתו: ל + אמת com sufixo masculino singular. יביאו: imperfeito Hiphil, terceira pessoa masculina plural, raiz בוא; dever/ação futura de trazer. כול דעתם: quantificador + דעת, feminino singular com sufixo plural, raiz ידע. וכוחם: ו + כוח com sufixo plural. Os bens e o destino da entrega continuam na linha 12."
+    },
+    {
+      "numero": 12,
+      "original": "והונם ביחד אל לברר דעתם באמת חוקי אל וכוחם לתכן",
+      "portugues": "e seus bens à comunidade de El, para purificar seu conhecimento pela verdade dos estatutos de El e aferir sua força",
+      "analise": "והונם: ו + הון, bens/riqueza com sufixo plural. ביחד אל: ב + coletivo יחד em relação com אל, comunidade de El. לברר: ל + infinitivo de ברר, forma intensiva provável; purificar/esclarecer, com דעתם como objeto. באמת חוקי אל: ב + cadeia de dependência, verdade dos estatutos de El. וכוחם: força deles, segundo objeto do aperfeiçoamento. לתכן: ל + infinitivo de תכן, pesar/medir/aferir; a escrita sem vogais admite discussão sobre a forma. Conservar a imagem de medida e a ligação com כתם דרכיו."
+    },
+    {
+      "numero": 13,
+      "original": "כתם דרכיו וכול הונם כעצת צדקו ולוא לצעוד בכול אחד",
+      "portugues": "conforme a integridade dos caminhos dele, e todos os seus bens conforme o conselho de sua justiça, e não ultrapassar nenhum",
+      "analise": "כתם: כ + תם/תום, substantivo de integridade/completude, raiz תמם; não omitir essa palavra. דרכיו: plural de דרך com sufixo masculino singular, caminhos dele. וכול הונם: repetição dos bens, não eliminar por estilo. כעצת צדקו: כ + עצה em construção + צדק com sufixo masculino singular. ולוא: negação. לצעוד: infinitivo Qal de צעד, dar passo/avançar. בכול אחד: preposição + quantificador + um distributivo. A imagem de avançar exige nota ao assumir o sentido contextual de ultrapassar."
+    },
+    {
+      "numero": 14,
+      "original": "מכול דברי אל בקציהם ולוא לקדם עתיהם ולוא להתאחר",
+      "portugues": "de todos os pronunciamentos de El, nos seus termos, e não antecipar os seus tempos, e não se atrasar",
+      "analise": "מכול דברי אל: מן + quantificador + plural construto de דבר + אל. בקציהם: ב + plural de קץ com sufixo plural, termos/fins, contexto temporal. ולוא לקדם: negação + infinitivo Piel de קדם, antecipar. עתיהם: plural de עת com sufixo plural. ולוא להתאחר: negação + infinitivo Hithpael de אחר, atrasar-se. O contraste temporal limita a interpretação de avançar na linha anterior; não substituir os três verbos por uma explicação única."
+    },
+    {
+      "numero": 15,
+      "original": "מכול מועדיהם ולוא לסור מחוקי אמתו ללכת ימין ושמאול",
+      "portugues": "em nenhum de todos os seus tempos marcados, e não se desviar dos estatutos de sua verdade, para andar à direita ou à esquerda.",
+      "analise": "מכול מועדיהם: מן + quantificador + plural de מועד com sufixo plural. ולוא לסור: negação + infinitivo Qal de סור, desviar-se. מחוקי אמתו: מן + plural construto de חוק + אמת com sufixo masculino singular. ללכת: infinitivo Qal de הלך. ימין ושמאול: direita e esquerda, expressão de direção; a grafia שמאול permanece. A imagem é compreensível em português e permanece no texto."
+    },
+    {
+      "numero": 16,
+      "original": "וכול הבאים בסרך היחד י{א}עבורו בברית {א}לפני אל לעשות",
+      "portugues": "E todos os que entram na regra da comunidade entrarão na aliança diante de El, para fazer",
+      "analise": "וכול הבאים: conjunção, quantificador e particípio Qal masculino plural de בוא com artigo, os que entram. בסרך היחד: ב + serekh em relação com coletivo definido. י{א}עבורו: imperfeito Qal masculino plural de עבר, com א cancelado pelo copista; traduzir a leitura após o cancelamento e registrar o fato. בברית: ingresso na aliança. {א}לפני: א cancelado antes de לפני. אל: referente divino. לעשות: infinitivo Qal de עשה. O ingresso é expresso pelo verbo passar, mas pode ser vertido como entrar com nota do literal."
+    },
+    {
+      "numero": 17,
+      "original": "ככול אשר צוה ולוא לשוב מאחרו מכול פחד ואימה ומצרף",
+      "portugues": "conforme tudo o que ordenou, e não deixar de segui-lo por qualquer medo e terror e crisol",
+      "analise": "ככול אשר צוה: conforme tudo o que ordenou; צוה é perfeito Piel masculino singular. ולוא לשוב: negação + infinitivo Qal de שוב, voltar. מאחרו: מן + אחר com sufixo masculino singular, deixar de seguir atrás dele. מכול פחד ואימה: מן causal ou de afastamento + quantificador + medo e terror. ומצרף: ו + substantivo masculino construto מצרף, raiz צרף, crisol. Não substituir a imagem metalúrgica por uma abstração sem nota."
+    },
+    {
+      "numero": 18,
+      "original": "נסוים בממשלת בליעל ובעוברם בברית יהיו הכוהנים",
+      "portugues": "de provações sob o domínio de Beliyyaal (Belial; בליעל, \"perversidade\"). E, ao entrarem na aliança, estarão os sacerdotes",
+      "analise": "נסוים: grafia da fonte, campo de נסה; a ligação com מצרף indica provas/provações, sem impor vocalização à transcrição. בממשלת: ב + construto de ממשלה, raiz משל, domínio. בליעל: substantivo/designação do poder de perversidade, sem identificação automática com outra figura religiosa. ובעוברם: ו + ב + infinitivo Qal de עבר com sufixo plural, ao entrarem. בברית: mesma aliança. יהיו: imperfeito Qal plural de היה, com particípio na linha seguinte; הכוהנים é artigo + plural de כהן. A construção verbal atravessa a mudança de linha."
+    },
+    {
+      "numero": 19,
+      "original": "והלויים מברכים את אל ישועות ואת כול מעשי אמתו וכול",
+      "portugues": "e os levitas bendizendo El de salvações e todas as obras de sua verdade; e todos",
+      "analise": "והלויים: ו + artigo + plural de לוי, os levitas; a fonte tem apenas um ו depois de ל. מברכים: particípio Piel masculino plural de ברך, predicado com יהיו da linha 18. את אל ישועות: marcador de objeto e expressão El de salvações; ישועות é plural feminino de ישועה, campo de ישע. ואת כול מעשי אמתו: segundo objeto, todas as obras de sua verdade. וכול introduz o sujeito da linha 20."
+    },
+    {
+      "numero": 20,
+      "original": "העוברים בברית אומרים אחריהם אמן אמן",
+      "portugues": "os que entram na aliança dizem depois deles: amen (אמן, \"assim seja\"), amen.",
+      "analise": "העוברים בברית: particípio Qal masculino plural de עבר com artigo e complemento. אומרים: particípio Qal masculino plural de אמר, dizem. אחריהם: preposição + sufixo plural, depois deles. אמן אמן: fórmula repetida de confirmação; preservar ambas as ocorrências. Há vacat ao fim da linha, espaço não verbalizado como se fosse palavra da fonte."
+    },
+    {
+      "numero": 21,
+      "original": "והכוהנים מספרים את צדקות אל במעשי גבורתום",
+      "portugues": "E os sacerdotes contam as justiças de El nas obras de seu poder[?]",
+      "analise": "והכוהנים: sujeito plural sacerdotal. מספרים: particípio Piel de ספר, contam/relatam. את צדקות אל: objeto, plural de צדקה em relação com אל; manter a repetição lexical com a linha 5 e o plural. במעשי: ב + plural construto de מעשה. גבורתום: grafia exata desta edição; base גבורה, mas o final ום deixa a análise do sufixo em dúvida. Não corrigir para גבורותיו. A tradução deve preservar a incerteza de referência, com nota e [?]. Há vacat antes da frase."
+    },
+    {
+      "numero": 22,
+      "original": "ומשמיעים כול חסדי רחמים על ישראל והלויים מספרים",
+      "portugues": "e fazem ouvir todas as bondades de compaixões sobre Yisrael (Israel); e os levitas contam",
+      "analise": "ומשמיעים: ו + particípio Hiphil masculino plural de שמע, fazem ouvir. כול חסדי רחמים: todos + plural construto de חסד + רחמים, compaixões; manter o plural e a dependência. על ישראל: preposição e nome próprio. והלויים מספרים: novo sujeito com particípio Piel de ספר; inicia a enumeração de culpas, que continua na linha 23."
+    },
+    {
+      "numero": 23,
+      "original": "את עוונות בני ישראל וכול פשעי אשמתם והטאתם בממשלת",
+      "portugues": "as iniquidades dos filhos de Yisrael e todas as transgressões de sua culpa e seus pecados[?] sob o domínio de",
+      "analise": "את עוונות בני ישראל: objeto, plural construto de עוון + filhos + nome próprio. וכול פשעי אשמתם: coordenação, quantificador + plural construto de פשע + אשמה com sufixo plural. והטאתם: forma impressa com ה, correspondente pelo contexto ao campo de חטא; não substituir ה por ח na transcrição. בממשלת é construto e liga-se a בליעל na linha seguinte. Indicar a particularidade gráfica na nota."
+    },
+    {
+      "numero": 24,
+      "original": "בליעל [וכו]ל העוברים בברית מודים אחריהם לאמור נעוינו",
+      "portugues": "Beliyyaal. [E todos] os que entram na aliança confessam depois deles, dizendo: Fomos perversos,",
+      "analise": "בליעל completa o domínio referido na linha 23. [וכו]ל: restauração parcial do quantificador com conjunção. העוברים בברית: particípio Qal plural de עבר. מודים: particípio Hiphil masculino plural de ידה, confessam/reconhecem. אחריהם: depois deles. לאמור: ל + infinitivo Qal de אמר, introdução da fala. נעוינו: perfeito de primeira pessoa comum plural, raiz עוה, forma reflexiva/passiva de agir perversamente. A confissão começa nesta linha e continua nas seguintes."
+    },
+    {
+      "numero": 25,
+      "original": "[פ]שענו [חט]אנו הרשענו אנו ו[א]בותינו מלפנינו ב{ה}לכתנו",
+      "portugues": "[transgredimos], [pecamos], agimos com impiedade, nós e nossos [pais] antes de nós, em nosso andar",
+      "analise": "[פ]שענו: perfeito Qal de primeira pessoa comum plural, פשע, transgredimos. [חט]אנו: perfeito Qal de primeira pessoa comum plural, חטא, pecamos. הרשענו: perfeito Hiphil de primeira pessoa comum plural, רשע, agir com impiedade. אנו: pronome explícito enfático, nós. ו[א]בותינו: conjunção + plural de אב com sufixo de primeira pessoa plural. מלפנינו: מן + לפני + sufixo da primeira pessoa plural, antes de nós. ב{ה}לכתנו: ב + infinitivo de הלך com sufixo plural, ה cancelado. Preservar o caráter fragmentário da ligação à linha 26."
+    },
+    {
+      "numero": 26,
+      "original": "[...] אמת וצדיק[...] משפטו בנו ובאבותינ[ו]",
+      "portugues": "[...] verdade e justo [...] seu juízo em nós e em [nossos] pais[?]",
+      "analise": "אמת: substantivo verdade; וצדיק: conjunção + adjetivo masculino singular, justo. As lacunas não permitem decidir sem suplemento a estrutura completa. משפטו: substantivo de שפט com sufixo masculino singular. בנו: ב + primeira pessoa plural; ובאבותינ[ו]: conjunção, preposição, pais e sufixo da primeira pessoa plural parcialmente restaurado. Não acrescentar é, Deus ou uma explicação causal como se fossem palavras preservadas."
+    }
+  ],
+  "vacat": [
+    "após I,20",
+    "início de I,21"
+  ],
+  "convencoes": "Colchetes normalizados para ordem lógica Unicode; {...} conserva letras canceladas; [...] lacuna.",
+  "estado_analise": "primeira analise morfologica das 26 linhas; duvidas indicadas",
+  "estado_traducao": "rascunho conferido contra o original e comparado ao apoio; nao aprovado",
+  "revisao": {
+    "linhas_conferidas": 26,
+    "apoio": "DSSSE2, p. 71, PDF 96, consultado depois do rascunho inicial",
+    "duvidas_linhas": [
+      1,
+      9,
+      21,
+      23,
+      26
+    ],
+    "limite": "revisao nao equivale a resolucao de todas as duvidas filologicas"
+  },
+  "consultas_Klein": [
+    {
+      "verbete": "אל",
+      "pagina_impressa": 28,
+      "pagina_pdf": 44,
+      "observacao": "Designação divina, El; etimologia incerta no próprio verbete.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "אמן",
+      "pagina_impressa": 35,
+      "pagina_pdf": 51,
+      "observacao": "Confirmação, verdade; fórmula de assentimento.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "בליעל",
+      "pagina_impressa": 75,
+      "pagina_pdf": 91,
+      "observacao": "Desvalor e perversidade; designação preservada sem equiparação automática a outra figura.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "ברר",
+      "pagina_impressa": 86,
+      "pagina_pdf": 102,
+      "observacao": "Purificar; o Piel admite purificar e esclarecer.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "גבורה",
+      "pagina_impressa": 89,
+      "pagina_pdf": 105,
+      "observacao": "Força, poder; não resolve sozinho o sufixo de גבורתום.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "גורל",
+      "pagina_impressa": 95,
+      "pagina_pdf": 111,
+      "observacao": "Sorte ou porção atribuída; não se reduz ao acaso moderno.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "חטא",
+      "pagina_impressa": 213,
+      "pagina_pdf": 229,
+      "observacao": "Pecar e incorrer em culpa; consulta para as formas da confissão.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "חיה",
+      "pagina_impressa": 214,
+      "pagina_pdf": 230,
+      "observacao": "Viver; consulta auxiliar para לחיו, sem normalizar a grafia do rolo.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "חסד",
+      "pagina_impressa": 225,
+      "pagina_pdf": 241,
+      "observacao": "Bondade, misericórdia e afeição; bondade foi mantida nas duas ocorrências da coluna.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "ידה",
+      "pagina_impressa": 254,
+      "pagina_pdf": 270,
+      "observacao": "Hiphil com valor de confessar; usado em I,24.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "יחד",
+      "pagina_impressa": 257,
+      "pagina_pdf": 273,
+      "observacao": "Reunião e unidade; base lexical de comunidade neste título e contexto.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "ישועה",
+      "pagina_impressa": 265,
+      "pagina_pdf": 281,
+      "observacao": "Ajuda, salvação, vitória; preservado o plural em I,19.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "ישראל",
+      "pagina_impressa": 266,
+      "pagina_pdf": 282,
+      "observacao": "Israel; Klein apresenta a explicação do nome como lutar com El.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "מצרף",
+      "pagina_impressa": 377,
+      "pagina_pdf": 393,
+      "observacao": "Crisol ou recipiente de fundição; imagem preservada em I,17.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "משה",
+      "pagina_impressa": 389,
+      "pagina_pdf": 405,
+      "observacao": "Verbo tirar da água; não é verbete do nome próprio Mosheh e não prova sua origem.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "משכיל",
+      "pagina_impressa": 391,
+      "pagina_pdf": 407,
+      "observacao": "Sábio, dotado de entendimento; não confundir usos modernos com o título de Qumran.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "משפט",
+      "pagina_impressa": 394,
+      "pagina_pdf": 410,
+      "observacao": "Juízo, justiça, decisão; juízo mantido em I,5 e I,26.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "נסה e נסוי",
+      "pagina_impressa": 418,
+      "pagina_pdf": 434,
+      "observacao": "Provar e prova/ensaio; apoio lexical para נסוים em I,18.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "סרך",
+      "pagina_impressa": 459,
+      "pagina_pdf": 475,
+      "observacao": "Costume, maneira; regra é a aplicação contextual no título e em I,16.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "עוה e עוון",
+      "pagina_impressa": 466,
+      "pagina_pdf": 482,
+      "observacao": "Perversidade, iniquidade; Nifal com sentido de ser perverso.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "עצה",
+      "pagina_impressa": 480,
+      "pagina_pdf": 496,
+      "observacao": "Conselho ou plano; conselho conserva as duas possibilidades do português.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "פשע",
+      "pagina_impressa": 535,
+      "pagina_pdf": 551,
+      "observacao": "Rebelar-se ou transgredir; transgressão foi mantida na confissão e na enumeração.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "צעד",
+      "pagina_impressa": 553,
+      "pagina_pdf": 569,
+      "observacao": "Dar passo ou avançar; ultrapassar é interpretação contextual da imagem em I,13.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "קץ",
+      "pagina_impressa": 588,
+      "pagina_pdf": 604,
+      "observacao": "Termo ou fim; no contexto I,14, também sujeito à discussão temporal.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "רשע",
+      "pagina_impressa": 630,
+      "pagina_pdf": 646,
+      "observacao": "Agir com impiedade; valor do Hiphil em I,25.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "שרירות",
+      "pagina_impressa": 682,
+      "pagina_pdf": 698,
+      "observacao": "Firmeza ou obstinação; o contexto negativo em I,6 fundamenta obstinação.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "תכן",
+      "pagina_impressa": 702,
+      "pagina_pdf": 718,
+      "observacao": "Pesar, medir, examinar; aferir preserva a imagem de medida em I,12.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "תם e תום",
+      "pagina_impressa": 705,
+      "pagina_pdf": 721,
+      "observacao": "Integridade ou completude; palavra preservada em I,13, כתם.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "תמים",
+      "pagina_impressa": 706,
+      "pagina_pdf": 722,
+      "observacao": "Íntegro, completo; não implica automaticamente perfeição moral absoluta.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "תעודה",
+      "pagina_impressa": 710,
+      "pagina_pdf": 726,
+      "observacao": "Testemunho ou atestação; o uso técnico de I,9 não ficou resolvido e permanece marcado.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "אמת",
+      "pagina_impressa": 37,
+      "pagina_pdf": 53,
+      "observacao": "Estabilidade, fidelidade, certeza e verdade; a escolha verdade conserva a repetição da coluna.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "נקמה",
+      "pagina_impressa": 426,
+      "pagina_pdf": 442,
+      "observacao": "Vingança; sentido mantido em I,11, sem atenuação.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    },
+    {
+      "verbete": "עבר",
+      "pagina_impressa": 462,
+      "pagina_pdf": 478,
+      "observacao": "Passar ou atravessar; ingresso na aliança traduzido como entrar, com literal em nota.",
+      "consulta": "arquivo aberto e verbete visto em imagem"
+    }
+  ],
+  "notas": [
+    {
+      "titulo": "N1. I,1: início fragmentário e maskil",
+      "texto": "A edição imprime ל[משכיל ...]שים לחיו [ספר ס]רך. A terminação שים permanece legível, mas sua palavra e sua função não foram identificadas com segurança; ela não foi transformada em uma palavra portuguesa inventada. O trecho fica como lacuna com [?]. Maskil foi preservado, com o campo lexical de quem tem entendimento, conforme Klein, p. 391, verbete משכיל. A função de instrutor é uma interpretação contextual possível, também adotada pelo apoio, sem ser imposta como único sentido lexical. A edição restaura o termo. O segmento לחיו foi vertido por para sua vida, conservando o possessivo, sem reconstruir seu antecedente."
+    },
+    {
+      "titulo": "N2. Colchetes e lacunas",
+      "texto": "No original, [...] é lacuna, [letras] é restauração editorial e {letras} conserva o que foi cancelado ou corrigido pelo copista. A chave da edição foi conferida na p. xxii, PDF 23. Na tradução, [segundo], em I,8, e [coisas], em I,9, são suplementos sintáticos do tradutor. Nos demais segmentos restaurados, os colchetes portugueses abrangem a palavra ou expressão correspondente, não uma quantidade equivalente de letras: [transgredimos] traduz [פ]שענו; [pecamos], [חט]אנו; nossos [pais], ו[א]בותינו; e [nossos] pais, אבותינ[ו]. Não se pretende que toda a palavra hebraica esteja ausente. Em I,1, [livro da Regra] corresponde a [ספר ס]רך, cuja restauração é parcial no último substantivo."
+    },
+    {
+      "titulo": "N3. I,2-3: El e Mosheh",
+      "texto": "אל foi mantido como El, conforme F10. O verbete de Klein, p. 28, registra Deus/deus e discute uma etimologia que considera incerta; não se traduziu o nome por poderoso. מושה é a grafia desta edição. A forma portuguesa Mosheh já está prevista na F13; Moisés aparece na primeira ocorrência do livro. Klein, p. 389, foi consultado para o verbo משה, tirar da água. Isso não é uma confirmação da origem do nome próprio; nenhuma etimologia do nome foi declarada como estabelecida."
+    },
+    {
+      "titulo": "N4. I,5 e I,26: verdade, justiça e juízo",
+      "texto": "Em I,5 há três termos distintos: אמת, צדקה e משפט. Foram mantidos verdade, justiça e juízo. O apoio inglês prefere outra nuance para o terceiro, mas Klein, p. 394, registra juízo e justiça entre os sentidos de משפט. A distinção entre as palavras hebraicas foi conservada. Em I,26, o mesmo substantivo volta como seu juízo. As ocorrências de אמת também foram mantidas como verdade, com nota de que o campo pode abranger fidelidade e confiabilidade. אמת foi conferido também no verbete próprio, Klein, p. 37, que registra estabilidade, fidelidade, certeza e verdade."
+    },
+    {
+      "titulo": "N5. I,6-8: obstinação, ingresso e bondade",
+      "texto": "שרירות tem o campo de firmeza e obstinação; o coração culpado e os olhos de prostituição determinam a escolha negativa, obstinação, conforme Klein, p. 682. A imagem dos olhos não foi suavizada. ולהבי conserva no original a grafia sem א. נדבים foi traduzido de modo repetido como os que se dispõem, em I,7 e I,11. חסד foi traduzido como bondade em I,8 e no plural em I,22, com base no campo registrado por Klein, p. 225."
+    },
+    {
+      "titulo": "N6. I,8-10: revelações, tempos e conselho",
+      "texto": "[Segundo] e [coisas] foram acrescentados para explicitar a ligação sintática entre andar íntegro e הנגלות; por isso estão entre colchetes. Em תעודותם, o Klein, p. 710, oferece testemunho e atestação; suas acepções explicitamente modernas não bastam para estabelecer o uso de Qumran. O apoio entende uma determinação normativa, mas a expressão ainda precisa de exame especializado. Seus testemunhos[?] é uma tradução lexical provisória, não uma solução definitiva. עצה foi mantida como conselho, que pode indicar deliberação ou plano, conforme Klein, p. 480. גורל, sorte, inclui a porção atribuída, conforme Klein, p. 95; o texto não obriga o sentido moderno de mero acaso. Em I,11, נקמה foi mantido como vingança, conforme Klein, p. 426; a nuance do apoio, que realça a reparação da justiça, não levou a atenuar a palavra hebraica."
+    },
+    {
+      "titulo": "N7. I,12-13: purificar, aferir e integridade",
+      "texto": "Klein, p. 86, sustenta purificar para ברר. תכן admite pesar, medir e examinar, conforme p. 702; aferir mantém a imagem de medida, enquanto o apoio usa uma expressão de ordenação das forças. כתם דרכיו inclui a palavra כתם, conforme a integridade dos caminhos dele; ela não foi omitida ou absorvida por uma mudança estilística. תם/תום foi consultado na p. 705. O sufixo de דרכיו é singular: dele foi mantido, em vez de mudar silenciosamente para caminhos deles."
+    },
+    {
+      "titulo": "N8. I,13-15: passos, termos e direções",
+      "texto": "צעד significa dar passo ou avançar, conforme Klein, p. 553. Ultrapassar é o sentido contextual adotado junto à proibição de antecipar ou atrasar os tempos; a imagem literal é não dar um passo além. קץ foi mantido como termo, com apoio em Klein, p. 588. No contexto, pode referir-se a limites ou prazos; o apoio escolhe a interpretação temporal. As duas direções, direita e esquerda, permanecem. Não se harmonizou a frase com outra versão bíblica."
+    },
+    {
+      "titulo": "N9. I,16-18: correções e metáfora do crisol",
+      "texto": "A edição conserva י{א}עבורו e {א}לפני em I,16 e ב{ה}לכתנו em I,25. As letras entre chaves não foram pronunciadas na tradução, mas permanecem no original. עבר, literalmente passar, foi vertido como entrar na aliança em suas ocorrências neste rito. Em I,17, não deixar de segui-lo exprime o idiomatismo de não voltar de detrás dele. מצרף נסוים conserva a imagem crisol de provações: מצרף é crisol ou recipiente de fundição, Klein, p. 377; נסה/נסוי tem o campo de prova, p. 418. O apoio apresenta o resultado de modo mais abstrato, mas a imagem hebraica foi preservada. O verbete עבר, Klein, p. 462, confirma o campo de passar e atravessar."
+    },
+    {
+      "titulo": "N10. I,18: Beliyyaal",
+      "texto": "בליעל foi preservado como Beliyyaal, com a forma tradicional Belial na primeira ocorrência. Klein, p. 75, registra desvalor e perversidade, com propostas etimológicas discutidas no verbete. No contexto, a palavra designa um domínio associado a medo e transgressão. Não foi substituída pelo nome de outra figura religiosa. Perversidade é a indicação lexical adotada, não uma descrição exaustiva da entidade."
+    },
+    {
+      "titulo": "N11. I,19-20: salvações e amen",
+      "texto": "ישועות é plural. Klein, p. 265, registra para ישועה os sentidos de ajuda, salvação e vitória. El de salvações mantém o plural e um campo mais amplo do que o sentido especificamente militar adotado pelo apoio. Não se acrescentou uma doutrina de salvação. אמן aparece duas vezes, e as duas foram preservadas como amen. Seu valor de assentimento foi conferido no Klein, p. 35. Os espaços deixados pelo manuscrito ao fim de I,20 e no começo de I,21 estão assinalados nesta nota, sem serem convertidos em palavras da fala ritual."
+    },
+    {
+      "titulo": "N12. I,21: poder e testemunho paralelo",
+      "texto": "A edição usada imprime גבורתום. A base lexical גבורה foi consultada no Klein, p. 89, mas a forma do final ום e sua referência não ficaram suficientemente esclarecidas. Seu poder[?] deixa visível a dúvida. Em 4Q256, coluna II, linha 5, a mesma edição imprime גבורותיו, com referência singular, no contexto dos atos de poder. Esse testemunho paralelo foi visto na p. 512, PDF 537; sua leitura não foi inserida no original de 1QS. O apoio inglês resolve a expressão de 1QS como poder dele; essa escolha não foi silenciosamente adotada como se eliminasse a dificuldade da grafia. É necessário reexaminar a leitura e a flexão com referência especializada."
+    },
+    {
+      "titulo": "N13. I,22-23: Yisrael e a grafia de pecados",
+      "texto": "ישראל foi mantido como Yisrael, com Israel na primeira ocorrência. Klein, p. 266, registra o nome e apresenta sua explicação tradicional de lutar com El; não há aqui jogo de palavras que obrigue acrescentar essa etimologia ao corpo do texto. A edição imprime הטאתם, com ה, em I,23. Pelo contexto da enumeração e da confissão, foi relacionado ao campo de חטא, consultado no Klein, p. 213. A leitura pecados[?] continua provisória; o original não foi corrigido para חטאתם."
+    },
+    {
+      "titulo": "N14. I,24-26: confissão e frase interrompida",
+      "texto": "מודים, de ידה, tem aqui o sentido de confessar, Klein, p. 254. נעוינו foi tratado como forma de עוה, ser perverso, p. 466; פשע como transgredir, p. 535; חטא como pecar, p. 213; e הרשענו como agir com impiedade, p. 630. Os verbos não foram fundidos num único pedido de perdão. A linha 26 conserva partes de uma construção incompleta. Não se acrescentaram é, verdadeiro ou uma ligação causal como se fossem texto preservado. O [?] marca a estrutura não resolvida. A confissão continua na coluna II, que não está incluída nesta entrega."
+    },
+    {
+      "titulo": "N15. Limites da comparação entre cópias",
+      "texto": "Foram vistas a entrada de 4Q255, fragmento 1, na p. 510, PDF 535, e a parte pertinente de 4Q256 II na p. 512, PDF 537. São fragmentos paralelos; suas restaurações e diferenças não foram usadas para completar 1QS. A nota N12 registra a diferença que afeta a referência de poder. Esta consulta não é uma colação integral de todas as cópias 4Q, nem uma conferência das fotografias dos rolos. A tradução segue a transcrição de 1QS na edição identificada."
+    }
+  ],
+  "termos_novos": [
+    {
+      "original": "סרך היחד",
+      "lingua": "hebraico",
+      "academica": "sereḵ hayyaḥad",
+      "forma": "Serekh haYachad",
+      "sentido": "Regra da Comunidade; serekh é maneira/costume, yachad é reunião/unidade",
+      "primeira": "1QS I,1; título",
+      "referencia": "Klein, p. 459 e 257 (PDF 475 e 273)",
+      "observacao": "Nome do material proposto no cabeçalho; os substantivos comuns são traduzidos no corpo."
+    },
+    {
+      "original": "משכיל",
+      "lingua": "hebraico",
+      "academica": "maśkîl",
+      "forma": "maskil",
+      "sentido": "quem tem entendimento; função de instrutor é interpretação contextual possível",
+      "primeira": "1QS I,1",
+      "referencia": "Klein, p. 391 (PDF 407)",
+      "observacao": "Termo restaurado pela edição; proposta em uso no rascunho."
+    },
+    {
+      "original": "אל",
+      "lingua": "hebraico",
+      "academica": "ʾēl",
+      "forma": "El",
+      "sentido": "Deus/deus; designação divina neste texto",
+      "primeira": "1QS I,2",
+      "referencia": "Klein, p. 28 (PDF 44)",
+      "observacao": "Forma prevista na F10; etimologia incerta no verbete."
+    },
+    {
+      "original": "מושה",
+      "lingua": "hebraico",
+      "academica": "mōšeh",
+      "forma": "Mosheh",
+      "sentido": "nome próprio: Moisés; etimologia não estabelecida nesta consulta",
+      "primeira": "1QS I,3",
+      "referencia": "Klein, p. 389 (PDF 405), raiz משה",
+      "observacao": "A página trata do verbo tirar da água, não de um verbete do nome; forma já prevista na F13."
+    },
+    {
+      "original": "בליעל",
+      "lingua": "hebraico",
+      "academica": "bəliyyaʿal",
+      "forma": "Beliyyaal",
+      "sentido": "perversidade/desvalor; designação de um domínio no contexto",
+      "primeira": "1QS I,18",
+      "referencia": "Klein, p. 75 (PDF 91)",
+      "observacao": "Forma proposta; Belial na primeira ocorrência do livro."
+    },
+    {
+      "original": "אמן",
+      "lingua": "hebraico",
+      "academica": "ʾāmēn",
+      "forma": "amen",
+      "sentido": "assim seja; confirmação",
+      "primeira": "1QS I,20",
+      "referencia": "Klein, p. 35 (PDF 51)",
+      "observacao": "Forma proposta; preservar a repetição amen, amen."
+    },
+    {
+      "original": "ישראל",
+      "lingua": "hebraico",
+      "academica": "yiśrāʾēl",
+      "forma": "Yisrael",
+      "sentido": "Israel; Klein apresenta o sentido do nome como ele luta com El",
+      "primeira": "1QS I,22",
+      "referencia": "Klein, p. 266 (PDF 282)",
+      "observacao": "Forma proposta; Israel na primeira ocorrência do livro."
+    }
+  ]
+}

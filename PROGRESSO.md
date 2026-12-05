@@ -14,8 +14,8 @@
 
 ## Tradução
 
-Primeiro texto escolhido: Regra da Comunidade (1QS), em 05/12/2026 (F20). Preparação da coluna I; ainda sem tradução entregue.
-Fila e opções de leitura registradas em FILA.md. A primeira coluna será apresentada para ajuste de estilo antes de continuar. Walber solicitou considerar HTML para leitura e conferência.
+Primeiro texto escolhido: Regra da Comunidade (1QS), em 05/12/2026 (F20). Coluna I traduzida e conferida, em rascunho com cinco dúvidas abertas; aguardando avaliação de estilo.
+Fila e opções de leitura registradas em FILA.md. A primeira coluna está em 05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-I.md para ajuste de estilo antes de continuar. Walber solicitou considerar HTML para leitura e conferência.
 
 ## Pendências conhecidas
 
@@ -37,17 +37,21 @@ Fila e opções de leitura registradas em FILA.md. A primeira coluna será apres
 
 ## Quadro atual: 1QS, coluna I
 
-Atualização: 05/12/2026. Contagens são de linhas efetivamente traduzidas ou revisadas; não representam uma estimativa de tempo.
+Atualização: 05/12/2026. A conferência registrada descreve o trabalho realizado; as cinco dúvidas continuam abertas. A coluna ainda não está aprovada por Walber.
 
 | Tarefa | Estado | Evidência ou quantidade |
 |---|---|---|
 | Organização inicial | Concluída | Etapa 0 registrada e conferida |
-| Registros e lições | Concluídos para o trabalho já realizado | DIARIO.md, LICOES.md e instruções permanentes |
-| Localizar a fonte | Concluída | Página impressa 70, PDF 95 |
-| Preparar o original por linha | Em andamento | Extração bruta salva; recomposição e conferência pendentes |
-| Análise e consultas lexicais | Pendentes | Nenhum verbete validado para a coluna |
-| Traduzir | Pendente | 0/26 linhas |
-| Revisar e comparar | Pendente | 0/26 linhas de tradução revisadas |
-| HTML | Proposta pendente de organização | Sem arquivo HTML criado |
+| Preparar o original por linha | Concluída | 26/26 linhas; fonte p. 70, PDF 95 |
+| Análise linguística inicial | Concluída para a unidade | 26/26 linhas; _trabalho/1qs-coluna-I-analise.md |
+| Consultas ao Klein | Realizadas e documentadas | 33 verbetes ou grupos; páginas impressas e PDF registradas |
+| Traduzir | Rascunho concluído | 26/26 linhas |
+| Conferir contra a fonte e comparar com apoio | Realizado | 26/26 linhas; sem eliminar as dúvidas |
+| Notas e glossário | Atualizados | 15 notas, 7 entradas do material, propostas ou formas já previstas |
+| Avaliação de estilo por Walber | Pendente | Primeira unidade entregue para essa avaliação |
+| Coluna II | Não iniciada | Aguardar o ajuste inicial, conforme AGENTS.md |
+| HTML | Organização pendente | Sem HTML criado nesta etapa |
 
-Ainda não há base de execução suficiente para estimar o tempo restante com confiança. A decisão de HTML não impede as etapas linguísticas.
+Entrega: 05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-I.md.
+Dúvidas: I,1; I,9; I,21; I,23; I,26. Ver as notas da entrega e o arquivo de conferência.
+O material completo 1QS ainda não está traduzido. O balanço final será feito ao terminar o material; lições desta primeira unidade já foram registradas em LICOES.md.

@@ -56,3 +56,7 @@ F21. Documentação e aprendizado contínuo, instrução direta de Walber em 05/
 F22. Ponytail, solicitação de Walber em 05/12/2026: instalar no projeto se necessário. A habilidade já está instalada e disponível neste ambiente, em C:/Users/walbe/.codex/skills/ponytail/SKILL.md; foi lida e aplicada à organização técnica. Não foi necessária instalação adicional. Sua aplicação preserva as exigências de fidelidade, consulta e revisão do projeto.
 
 F23. Acompanhamento, pedido direto de Walber em 05/12/2026: mostrar o andamento das tarefas aqui no chat, para que ele não precise perguntar. Usar quadros curtos com etapas concluídas, em andamento e pendentes, além de contagens verificáveis quando existirem. Atualizar durante a execução, ao concluir uma etapa ou encontrar um impedimento. Não inventar percentuais ou prazos; informar quando não houver base para estimar. A ferramenta disponível permite um resumo de execução, sem controle de uma barra percentual fixa.
+
+F24. Continuação autorizada por Walber em 05/12/2026: se o trabalho estiver parado, seguir em frente. Executar a primeira coluna de 1QS até o rascunho conferido, mantendo a parada já prevista após a primeira unidade para avaliação de estilo. A escolha de organização do HTML não impede a tradução.
+
+F25. Referências adicionais, instrução de Walber em 05/12/2026: se for necessário algum livro ou dicionário, pedir a ele que baixe. Ao pedir, informar título e edição identificados e a necessidade da consulta. O texto-base desta coluna e o Klein hebraico já estavam disponíveis.

@@ -48,3 +48,21 @@ Acrescentar uma entrada datada a cada sessão ou lote. Informar o material e a u
 - Será usado acompanhamento por etapas e contagens reais. A preparação linguística de 1QS foi retomada, independentemente da escolha de organização do HTML.
 
 - A extração bruta da página 95 foi salva em 05-traducao/mar-morto/01-regra-da-comunidade/_trabalho/1qs-pagina-95-extracao-bruta.txt, com PREPARACAO.md identificando seu alcance e suas limitações. O quadro atual foi acrescentado a PROGRESSO.md. O Klein foi aberto para pesquisa preliminar; nenhum verbete foi ainda validado ou citado como consulta concluída para a coluna. A tradução continua em 0/26 linhas.
+
+## 05/12/2026: tradução e conferência de 1QS I
+
+- Walber mandou seguir em frente (F24) e ofereceu baixar livros ou dicionários que forem necessários (F25).
+- A página 70 da edição, PDF 95, foi relida em imagem. As 26 linhas de I foram separadas das duas primeiras linhas de II, que estavam na mesma página.
+- A transcrição de trabalho teve seus limites conferidos na imagem. Seu inventário de palavras foi comparado ao da extração; a checagem detectou dois ו que tinham sido acrescentados ao copiar levitas. A forma והלויים foi restaurada exatamente em I,19 e I,22. Depois, os inventários de palavras coincidiram.
+- A análise de palavras, raízes, formas e funções das 26 linhas foi registrada antes de inserir o português.
+- Foram abertos e consultados em imagem 33 verbetes ou grupos de verbetes do Klein hebraico, com as páginas impressas e do PDF registradas. Ver _trabalho/1qs-coluna-I-consultas.md.
+- O rascunho direto do hebraico foi salvo antes da comparação, em _trabalho/1qs-coluna-I-rascunho-inicial.md.
+- Depois, a fonte e a tradução foram relidas linha por linha, e o apoio inglês da p. 71, PDF 96, foi consultado para comparação. Essa página também foi vista em imagem.
+- Foram mantidos, com justificativa, juízo, vingança, a imagem do crisol de provações, o plural salvações e a repetição de verdade. O apoio não foi usado para completar as lacunas nem para substituir a grafia do testemunho escolhido.
+- Foram examinados os trechos paralelos em 4Q255 1 e 4Q256 II, nas páginas impressas 510 e 512, PDF 535 e 537. A diferença entre גבורתום em 1QS I,21 e גבורותיו em 4Q256 II,5 foi anotada; as leituras não foram misturadas.
+- A revisão corrigiu o uso dos colchetes nas palavras parcialmente restauradas de I,25-26 e a expressão do infinitivo em I,15. O registro de conferência explica cada ajuste.
+- A entrega 1qs-coluna-I.md reúne as 26 linhas, original acima do português, 15 notas e 7 entradas do material enviadas ao glossário. As entradas novas estão indicadas como propostas em uso no primeiro rascunho.
+- Cinco pontos continuam marcados com [?]: I,1; I,9; I,21; I,23; I,26. O registro de revisão não declara essas dúvidas resolvidas.
+- Estado ao entregar: rascunho conferido, aguardando avaliação de estilo de Walber. Não houve início da coluna II nem criação de HTML. A parada após a primeira unidade cumpre a instrução do projeto.
+
+- Verificações finais: numeração I,1-26, correspondência entre dados e entrega, inventário de palavras do original, cinco marcadores de dúvida, 15 notas, 33 consultas e sete entradas no glossário conferidos. Fonte PDF e Klein conservaram seus SHA-256 do manifesto da Etapa 0. O resultado foi registrado em _trabalho/1qs-coluna-I-verificacao.json.

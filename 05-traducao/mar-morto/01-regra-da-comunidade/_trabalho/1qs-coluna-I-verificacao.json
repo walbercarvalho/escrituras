@@ -1,0 +1,22 @@
+{
+  "data": "2026-12-05",
+  "estado": "verificacoes realizadas, rascunho nao aprovado",
+  "linhas_original": 26,
+  "linhas_analise": 26,
+  "linhas_portugues": 26,
+  "linhas_conferidas": 26,
+  "inventario_palavras_original": "igual ao da coluna I extraida; limites conferidos em imagem",
+  "notas": 15,
+  "consultas_Klein": 33,
+  "entradas_material_glossario": 7,
+  "duvidas_linhas": [
+    1,
+    9,
+    21,
+    23,
+    26
+  ],
+  "PDF_fonte_e_Klein": "SHA-256 igual ao manifesto da Etapa 0",
+  "limite": "Os testes de estrutura e integridade nao demonstram por si a correcao de uma traducao; as duvidas filologicas continuam abertas.",
+  "coluna_II": "nao iniciada"
+}

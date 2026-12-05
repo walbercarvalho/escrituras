@@ -52,6 +52,35 @@ Associar cada resposta à pergunta que a originou. A resposta A escolheu 1QS. A 
 
 Evidência: DECISOES.md, F20 e solicitação de apresentação; DIARIO.md, escolha de 1QS. O HTML ainda não foi criado, e a coluna I ainda não foi traduzida.
 
+
+## Lições da primeira unidade de 1QS
+
+As observações abaixo foram verificadas na coluna I em rascunho; não representam um balanço do material completo.
+
+### L007: inventário de palavras ajuda a detectar letras acrescentadas
+
+Data: 05/12/2026. A comparação entre o original recomposto e a extração de 1QS I detectou dois ו a mais em levitas. Conferir a imagem e comparar as palavras ajudou a retirar a normalização involuntária. Esse inventário não prova a ordem nem a tradução; as duas coisas precisam de revisão própria. Evidência: _trabalho/1qs-coluna-I-conferencia.md, na pasta da Regra da Comunidade.
+
+### L008: registrar página impressa e página do PDF
+
+Data: 05/12/2026. Nesta edição do Klein, a p. 28 corresponde ao PDF 44; na Study Edition, a p. 70 corresponde ao PDF 95. Registrar os dois números permitiu reencontrar os verbetes sem confundir os volumes. Não transferir esses deslocamentos a outras edições ou a todas as partes de um PDF. Evidência: arquivo de consultas da coluna I.
+
+### L009: separar acepções antigas das modernas
+
+Data: 05/12/2026. O Klein identifica algumas acepções como posteriores ou modernas. Em תכן, p. 702, aferir mantém o campo antigo de pesar e medir. Para תעודה, p. 710, as acepções modernas não bastam para decidir o uso técnico de Qumran. Esse trecho ficou como dúvida visível, sem decidir por semelhança com o apoio. Evidência: notas N6-N7 da entrega.
+
+### L010: conservar o cancelamento sem pronunciá-lo
+
+Data: 05/12/2026. A chave da edição distingue letras canceladas pelo copista, entre chaves, de restaurações do editor, entre colchetes. Em I,16 e I,25, foram preservadas as marcas do original e traduzida a leitura sem as letras canceladas. Antes de usar os sinais de outra edição, ler sua chave: uma mesma forma gráfica pode ter outra função. Evidência: nota N9 e chave da Study Edition, p. xxii, PDF 23.
+
+### L011: a comparação não apaga a imagem nem o plural
+
+Data: 05/12/2026. O rascunho direto foi preservado antes da comparação. מצרף continuou crisol, conforme Klein, p. 377, embora o apoio apresente a prova de forma mais abstrata. ישועות continuou no plural salvações, conforme o campo registrado na p. 265, sem restringi-lo automaticamente a vitórias. Divergência do apoio exige justificativa de língua e contexto; não é, por si, prova de erro nem de superioridade. Evidência: notas N9 e N11 e rascunho inicial.
+
+### L012: colchetes portugueses não correspondem letra por letra aos hebraicos
+
+Data: 05/12/2026. Em I,26, o ו restaurado integra um sufixo possessivo. Marcar pai[s] no português sugeria incorretamente uma restauração de plural. A forma foi corrigida para [nossos] pais. Quando uma palavra está parcialmente restaurada, explicar a convenção e assinalar no português a unidade de sentido correspondente. Evidência: rascunho inicial, versão conferida e nota N2.
+
 ## Balanço obrigatório ao fim de cada material
 
 Material significa o livro ou tratado no testemunho escolhido. Capítulos, colunas e fragmentos são unidades de trabalho; suas ocorrências são registradas durante a tradução e reunidas no balanço do material.
@@ -72,4 +101,4 @@ Depois, acrescentar aqui um resumo das novas lições com um identificador, data
 
 ## Materiais concluídos
 
-Nenhum até o momento. Regra da Comunidade, 1QS: escolhida; coluna I em preparação. O balanço será escrito a partir do trabalho efetivamente realizado, sem antecipar conclusões.
+Nenhum até o momento. Regra da Comunidade, 1QS: coluna I traduzida e conferida em rascunho, com dúvidas abertas; aguardando avaliação de estilo. O restante do material ainda não foi traduzido. O balanço será escrito a partir do trabalho efetivamente realizado, sem antecipar conclusões.

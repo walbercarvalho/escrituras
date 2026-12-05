@@ -1,6 +1,6 @@
 # Fila de manuscritos e textos para escolha
 
-Estado em 05/12/2026, após a Etapa 0. Nenhum texto foi iniciado ou traduzido nesta sessão. As datas e a ordem são as registradas no catálogo; a organização dos arquivos não constitui uma nova revisão dessas datações.
+Estado em 05/12/2026, após a Etapa 0. 1QS foi escolhido por Walber; a coluna I está traduzida e conferida em rascunho, aguardando avaliação de estilo. Os demais textos não foram iniciados. As datas e a ordem são as registradas no catálogo; a organização dos arquivos não constitui uma nova revisão dessas datações.
 
 | Ordem | Manuscrito | Data do manuscrito | O que contém | Texto-base | Estado |
 |---|---|---|---|---|---|
