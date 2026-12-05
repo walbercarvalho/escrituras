@@ -284,3 +284,14 @@ Os nomes dos arquivos foram preservados. Esta relação fornece os caminhos exat
 - _fora-do-escopo/Codex vaticanus nr. 3773 (codex vaticanus B) eine altmexikanische Bilderschrift der Vatikanischen Bibliothek.pdf
 - _fora-do-escopo/diario da mulher virtuosa.pdf
 - _fora-do-escopo/proposito de 40 dias - mulher de proverbios.pdf
+
+
+## 8. Registros do trabalho
+
+- DECISOES.md: escolhas e instruções de Walber, com data; propostas pendentes permanecem identificadas.
+- GLOSSARIO.md: nomes e termos, significados contextuais, ocorrências e páginas dos dicionários.
+- PROGRESSO.md: estado da tradução e da revisão, unidades entregues e pendências.
+- DIARIO.md: relato datado das ações, conferências, correções e decisões de cada sessão ou lote.
+- LICOES.md: aprendizado reutilizável e orientação para o balanço de cada material.
+- FILA.md: fila de manuscritos e opções de textos.
+- 05-traducao/[corpus]/[NN-livro]/balanco.md: balanço a criar ao concluir a tradução e revisão de cada material, identificando eventual aprovação pendente de Walber.

@@ -14,8 +14,8 @@
 
 ## Tradução
 
-Nenhum livro iniciado nesta sessão. Nenhuma tradução portuguesa encontrada nos registros iniciais.
-Fila e opções de leitura registradas em FILA.md. Aguardando a escolha de Walber. O primeiro capítulo será apresentado para ajuste de estilo antes de continuar.
+Primeiro texto escolhido: Regra da Comunidade (1QS), em 05/12/2026 (F20). Preparação da coluna I; ainda sem tradução entregue.
+Fila e opções de leitura registradas em FILA.md. A primeira coluna será apresentada para ajuste de estilo antes de continuar. Walber solicitou considerar HTML para leitura e conferência.
 
 ## Pendências conhecidas
 
@@ -23,3 +23,13 @@ Fila e opções de leitura registradas em FILA.md. Aguardando a escolha de Walbe
 - Antes do primeiro texto aramaico, propor a obtenção do Jastrow.
 - Obter edição digital livre e identificada dos originais somente em imagem, conforme F14, após aprovação de Walber.
 - Obras sem original aguardam a obtenção desse original, conforme F15.
+
+
+## 05/12/2026: documentação e aprendizado
+
+- Instrução de Walber registrada na F21; disponibilidade da ponytail registrada na F22.
+- DIARIO.md criado com a organização inicial, as verificações e correções da Etapa 0, a escolha de 1QS, a preparação já realizada e a proposta de HTML ainda pendente.
+- LICOES.md criado com seis lições da preparação e a orientação para o balanço final de cada material.
+- AGENTS.md atualizado para exigir esses registros e sua consulta nos trabalhos seguintes.
+- Nenhum material traduzido e concluído até agora. As lições linguísticas serão registradas a partir das consultas e traduções efetivamente realizadas.
+- Pendência de apresentação mantida: escolher entre índice com páginas por unidade e uma página por livro. Isso não altera a escolha de 1QS nem impede a preparação linguística.

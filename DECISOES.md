@@ -45,3 +45,12 @@ F17. Etimologia. O sentido da palavra no contexto decide a tradução. A etimolo
 F18. Numeração de capítulos, versículos, colunas e linhas: a do texto-base. Onde a Bíblia em português numera diferente, a numeração tradicional vai em nota. Esta foi definida pelo Claude como padrão, sem pergunta; Walber pode trocar.
 
 F19. Execução da Etapa 0 autorizada por Walber em 05/12/2026, resposta A: executar as exclusões da F8, os movimentos da seção 6 do CATALOGO.md, a extração do UXLC e a criação do histórico git, conforme o plano apresentado. Nenhum outro arquivo será apagado.
+
+F20. Primeiro texto escolhido por Walber em 05/12/2026, resposta A: Regra da Comunidade, testemunho 1QS. A tradução seguirá esse testemunho; o primeiro resultado será a coluna I, apresentada para ajuste de estilo antes de continuar.
+
+Solicitação de apresentação, 05/12/2026: Walber pediu considerar uma versão em HTML para conferir e ler. Proposta em definição: HTML local complementar ao Markdown, com original acima da tradução conforme F16. Ainda não registrado como formato aprovado.
+
+
+F21. Documentação e aprendizado contínuo, instrução direta de Walber em 05/12/2026: documentar o trabalho realizado e, ao fim da tradução de cada material, registrar as lições aprendidas para uso nas traduções futuras. DIARIO.md registra o trabalho; LICOES.md reúne as lições e orienta o balanço final em balanco.md na pasta de cada material. As decisões continuam em DECISOES.md, os termos em GLOSSARIO.md e o estado em PROGRESSO.md.
+
+F22. Ponytail, solicitação de Walber em 05/12/2026: instalar no projeto se necessário. A habilidade já está instalada e disponível neste ambiente, em C:/Users/walbe/.codex/skills/ponytail/SKILL.md; foi lida e aplicada à organização técnica. Não foi necessária instalação adicional. Sua aplicação preserva as exigências de fidelidade, consulta e revisão do projeto.

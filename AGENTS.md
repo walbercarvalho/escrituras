@@ -114,3 +114,17 @@ No primeiro capítulo de cada livro, pare e mostre o resultado para ele ajustar 
 - Ferramentas: Python 3 com PyMuPDF, ou Poppler, para extrair texto e renderizar páginas de PDF. Se faltar alguma, avise Walber em uma frase e instale.
 - PDF com camada de texto confiável (indicado no CATALOGO.md): extraia por script. Nos demais, leia a imagem da página.
 - Escreva em português do Brasil. Nunca use o travessão longo (em dash, caractere U+2014); use dois-pontos, ponto e vírgula, vírgula ou ponto.
+
+
+## Documentação e lições para reutilização
+
+Instrução de Walber em 05/12/2026, registrada na F21 de DECISOES.md.
+
+- Depois das quatro leituras iniciais, consulte as entradas recentes de DIARIO.md e as lições pertinentes de LICOES.md antes de retomar ou iniciar um material.
+- Documente cada sessão ou lote: ações realizadas, fonte e páginas, unidades trabalhadas, decisões, referências às notas linguísticas, correções, conferências e resultados, arquivos entregues e pendências. Use DIARIO.md para o relato; mantenha PROGRESSO.md como resumo.
+- Decisões explícitas de Walber entram em DECISOES.md no momento em que forem dadas. Propostas sem resposta continuam identificadas como pendentes. Não confunda a aprovação de uma escolha com a de outra pergunta.
+- Preserve nas notas de cada unidade a análise linguística, as páginas dos verbetes consultados, as variantes e a justificativa das escolhas. Não afirme consultas ou revisões ainda não realizadas.
+- Ao terminar a tradução e a revisão de cada livro ou tratado no testemunho escolhido, escreva balanco.md na pasta desse material. Siga a relação de conteúdo de LICOES.md. Informe o estado editorial e se a aprovação de Walber continua pendente.
+- Resuma em LICOES.md o aprendizado reaproveitável, com evidência, data, referência ao balanço, condições de uso e limites. Consulte-o no material seguinte. Lições específicas não alteram regras editoriais gerais sem decisão de Walber.
+- Atualize os registros e faça o commit de cada unidade ou lote, incluindo o balanço no encerramento do material. O histórico documenta as alterações; o diário explica seu motivo e resultado.
+- Nas tarefas técnicas deste projeto, use a habilidade ponytail já disponível no ambiente. Prefira a solução mais simples que cumpra o pedido. Isso não dispensa a análise linguística, as consultas e as conferências exigidas acima. Só será necessária instalação se a habilidade deixar de estar disponível.
