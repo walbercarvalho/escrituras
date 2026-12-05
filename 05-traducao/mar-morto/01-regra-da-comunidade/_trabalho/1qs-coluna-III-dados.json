@@ -1,0 +1,282 @@
+{
+  "material": "1QS",
+  "unidade": "III",
+  "edicao": "DSSSE2, 1999",
+  "paginas_impressas": [
+    74,
+    76
+  ],
+  "paginas_pdf": [
+    99,
+    101
+  ],
+  "estado_original": "extraido por posicao e conferido nas imagens; manter os sinais editoriais",
+  "linhas": [
+    {
+      "numero": 1,
+      "original": "נפשו ביסורי דעת משפטי צדק לוא חזק למשוב חיו ועם ישרים לוא יתחשב",
+      "analise": "נפשו: alma dele, sujeito feminino de געלה na coluna II. ביסורי דעת: disciplina de conhecimento, יסר. משפטי צדק: juízos de justiça, provável objeto antecipado de חזק. לוא חזק: חזק Qal perfeito negado, não se firmou; למשוב חיו: para retorno de sua vida, שוב. ועם ישרים לוא יתחשב: com retos não será contado, חשב Hithpael 3ms.",
+      "portugues": "sua alma a disciplina de conhecimento. Nos juízos de justiça não se firmou para retorno de sua vida, e com retos não será contado."
+    },
+    {
+      "numero": 2,
+      "original": "ודעתו וכוחו והונו לוא יבואו בעצת יחד כיא בסאון רשע מחרשו וגואלים",
+      "analise": "ודעתו וכוחו והונו: conhecimento, força e bens dele, sujeitos coordenados. לוא יבואו: בוא Qal plural negado. בעצת יחד: no conselho da comunidade. כיא בסאון רשע מחרשו: pois em tumulto de perversidade está seu lavrar/projeto, חרש nominal com sufixo; וגואלים: גאל II, impurezas, objeto nominal coordenado e continuado na linha 3.",
+      "portugues": "E seu conhecimento e sua força e seus bens não entrarão no conselho da comunidade, pois em tumulto [?] de perversidade [está] seu lavrar, e impurezas"
+    },
+    {
+      "numero": 3,
+      "original": "בשובתו ולוא יצדק במתור שרירות לבו וחושך יביט לדרכי אור בעין תמימים",
+      "analise": "בשובתו: ב + nome/forma ligada a שוב, retorno/persistência, sentido difícil. ולוא יצדק: צדק Qal 3ms, não será justo. במתור שרירות לבו: תור, busca/exploração da obstinação do coração. וחושך יביט: נבט Hiphil 3ms, contemplará escuridão, complemento antecipado. לדרכי אור: em relação aos caminhos de luz. בעין תמימים: aos olhos de íntegros.",
+      "portugues": "em seu retorno [?]. E não será justo ao buscar a obstinação de seu coração; e escuridão contemplará em relação aos caminhos de luz. Aos olhos de íntegros [?]"
+    },
+    {
+      "numero": 4,
+      "original": "לוא יתחשב לוא יזכה בכפורים ולוא יטהר במי נדה ולוא יתקדש בימים",
+      "analise": "לוא יתחשב: חשב Hithpael 3ms negado; encerra a avaliação anterior. לוא יזכה בכפורים: זכה Qal 3ms + כפור plural, não ficará puro por expiações. ולוא יטהר: טהר Qal 3ms, purificar-se, במי נדה, águas de impureza. ולוא יתקדש: קדש Hithpael, santificar-se. בימים, nos mares, não dias neste paralelo hídrico.",
+      "portugues": "não será contado. Não ficará puro por expiações e não se purificará com águas de impureza, e não se santificará nos mares"
+    },
+    {
+      "numero": 5,
+      "original": "ונהרות ולוא יטהר בכול מי רחץ טמא טמא יהיה כול יומי מואסו במשפטי",
+      "analise": "ונהרות: e rios, continua o locativo anterior. ולוא יטהר בכול מי רחץ: טהר, todas as águas de lavagem, רחץ. טמא טמא יהיה: adjetivo repetido + היה, impuro, impuro será. כול יומי מואסו: todos os dias de seu rejeitar, מאס particípio/expressão temporal com sufixo. במשפטי: juízos em construto, complemento na linha 6.",
+      "portugues": "e rios, e não se purificará com todas as águas de lavagem. Impuro, impuro será todos os dias em que rejeitar os juízos de"
+    },
+    {
+      "numero": 6,
+      "original": "אל לבלתי התיסר ביחד עצתו כיא ברוח עצת אמת אל דרכי איש יכופרו כול",
+      "analise": "אל: complemento dos juízos. לבלתי התיסר: negação + יסר Hithpael infinitivo, por não aceitar disciplina. ביחד עצתו: na comunidade do conselho dele. כיא ברוח עצת אמת אל: pois pela ruach do conselho da verdade de El. דרכי איש: caminhos de homem, ligação sintática aberta. יכופרו כול: כפר Pual 3mp, serão expiadas todas; sujeito na linha 7.",
+      "portugues": "El (אל, \"Deus\"), por não aceitar disciplina na comunidade de seu conselho. Pois pela ruach (רוח, \"sopro, espírito\") do conselho da verdade de El, [quanto aos] caminhos de homem, serão expiadas todas"
+    },
+    {
+      "numero": 7,
+      "original": "עוונותו להביט באור החיים וברוח קדושה ליחד באמתו יטהר מכול",
+      "analise": "עוונותו: iniquidades dele, plural com sufixo 3ms. להביט: נבט Hiphil infinitivo, contemplar; באור החיים, luz da vida. וברוח קדושה: ruach de santidade, não impor pessoa divina pelo uso de maiúsculas. ליחד באמתו: junto à comunidade/para unir em sua verdade, יחד; ambiguidade de função. יטהר מכול: טהר Qal 3ms, será purificado de todas.",
+      "portugues": "as suas iniquidades, para contemplar a luz da vida. E pela ruach de santidade, para a comunidade em sua verdade [?], será purificado de todas"
+    },
+    {
+      "numero": 8,
+      "original": "עוונותו וברוח יושר וענו{ת}ה תכופר חטתו ובענות נפשו לכול חוקי אל יטהר",
+      "analise": "עוונותו: retoma o plural anterior. וברוח יושר וענו{ת}ה: ruach de retidão e humildade; ת apagado. תכופר חטתו: כפר Pual 3fs + pecado dele. ובענות נפשו: humildade de sua alma. לכול חוקי אל: perante todos os estatutos de El. יטהר: טהר Qal 3ms, verbo cujo sujeito aparece a seguir.",
+      "portugues": "as suas iniquidades; e pela ruach de retidão e humildade será expiado seu pecado. E pela humildade de sua alma perante todos os estatutos de El será purificada"
+    },
+    {
+      "numero": 9,
+      "original": "בשרו להזות במי נדה ולהתקדש במי דוכי ויהכין פעמיו להלכת תמים",
+      "analise": "בשרו: carne dele, sujeito de יטהר anterior. להזות: נזה Hiphil infinitivo, aspergir; במי נדה: águas de impureza. ולהתקדש: קדש Hithpael infinitivo, santificar-se. במי דוכי: águas de limpeza. ויהכין: כון Hiphil 3ms, preparar/firmar. פעמיו: passos dele. להלכת תמים: הלך infinitivo, andar íntegro.",
+      "portugues": "sua carne, para aspergir com águas de impureza e santificar-se com águas de quebrantamento [?]. E firmará seus passos para andar íntegro"
+    },
+    {
+      "numero": 10,
+      "original": "בכול דרכי אל כאשר צוה למועדי תעודתיו ולוא לסור ימין ושמאול ואין",
+      "analise": "בכול דרכי אל: todos os caminhos de El, complemento do andar. כאשר צוה: conforme ordenou, צוה Piel 3ms. למועדי תעודתיו: tempos de suas determinações/testemunhos, תעודה permanece dúvida de I,9; não inventar acepção qumrânica apoiada só no hebraico moderno. ולוא לסור: סור infinitivo negado. ימין ושמאול: direita e esquerda. ואין continua na linha 11.",
+      "portugues": "em todos os caminhos de El, conforme ordenou para os tempos de suas determinações [?], e não se desviar à direita e à esquerda; e não há [como]"
+    },
+    {
+      "numero": 11,
+      "original": "לצעוד על אחד מכול דבריו אז ירצה בכפורי ניחוח לפני אל והיתה לו לברית",
+      "analise": "לצעוד על אחד: צעד infinitivo, pisar sobre um; imagem de transgressão, não deslocamento espacial obrigatório. מכול דבריו: dentre suas palavras. אז ירצה: רצה Nifal/Qal sem vogais, leitura passiva contextual será aceito. בכפורי ניחוח: expiações de odor agradável. לפני אל: diante de El. והיתה לו לברית: היה 3fs, e será para ele aliança; referente feminino anterior não explícito.",
+      "portugues": "pisar sobre uma dentre todas as suas palavras. Então será aceito com expiações de odor agradável diante de El, e será para ele aliança de"
+    },
+    {
+      "numero": 12,
+      "original": "יחד עולמים vacat",
+      "analise": "יחד עולמים: comunidade/unidade eterna, completa a aliança da linha 11. vacat indica espaço. A linha é curta no rolo e não pode receber palavras transferidas da linha anterior apenas para melhorar a leitura.",
+      "portugues": "comunidade eterna."
+    },
+    {
+      "numero": 13,
+      "original": "vacat למשכיל להבין וללמד את כול בני אור בתולדות כול בני איש",
+      "analise": "למשכיל: destinatário maskil, particípio Hiphil de שכל. להבין: בין Hiphil infinitivo, compreender/fazer compreender; וללמד, למד Piel infinitivo, ensinar. את כול בני אור: todos os filhos de luz. בתולדות כול בני איש: origens/gerações de todos os filhos de homem; ילד substantivo plural construto.",
+      "portugues": "Para o maskil (משכיל, \"o que tem entendimento\"), compreender e ensinar todos os filhos de luz sobre as origens de todos os filhos de homem,"
+    },
+    {
+      "numero": 14,
+      "original": "לכול מיני רוחותם באותותם למעשיהם בדורותם ולפקודת נגועיהם עם",
+      "analise": "לכול מיני רוחותם: segundo todas as espécies de suas ruchot, רוח plural com sufixo. באותותם: sinais deles. למעשיהם בדורותם: conforme obras deles em suas gerações, דור. ולפקודת נגועיהם: visitação/ocorrência de suas aflições, פקד e נגע. עם: com, complemento na linha 15.",
+      "portugues": "segundo todas as espécies de suas ruchot (רוחות, \"sopros, espíritos\"), por seus sinais, conforme suas obras em suas gerações, e sobre a visitação de suas aflições, com"
+    },
+    {
+      "numero": 15,
+      "original": "קצי שלומם מאל הדעות כול הויה ונהייה ולפני היותם הכין כול מהשבתם (מחשבתם)",
+      "analise": "קצי שלומם: períodos/fins de paz deles. מאל הדעות: de El dos conhecimentos. כול הויה ונהייה: toda existência e devir, היה e forma Nifal. ולפני היותם: antes de existirem, infinitivo היה + sufixo plural. הכין: כון Hiphil perfeito, preparou. כול מהשבתם (מחשבתם): toda sua [concepção], grafia com ה corrigida pelo editor para ח; não esconder emenda.",
+      "portugues": "os períodos de sua paz. De El dos conhecimentos [vem] toda existência e devir; e, antes de existirem, preparou todo o [pensamento deles],"
+    },
+    {
+      "numero": 16,
+      "original": "ובהיותם לתעודותם כמחשבת כבודו ימלאו פעולתם ואין להשנות בידו",
+      "analise": "ובהיותם: היה infinitivo + sufixo plural, ao existirem. לתעודותם: para determinações/testemunhos deles, mesma dúvida terminológica. כמחשבת כבודו: conforme pensamento da glória dele. ימלאו פעולתם: מלא Piel/Qal plural, cumprirão sua atividade, sujeito coletivo anterior. ואין להשנות בידו: שנה infinitivo Hiphil/Nifal, não há alterar em sua mão; objeto na linha 17.",
+      "portugues": "e, ao existirem para suas determinações [?], conforme o pensamento de sua glória, cumprirão sua atividade. E não há [como] alterar. Em sua mão"
+    },
+    {
+      "numero": 17,
+      "original": "משפטי כול והואה יכלכלם בכול חפציהם והואה ברא אנוש לממשלת",
+      "analise": "משפטי כול: juízos de tudo, objeto da proibição de alterar. והואה: pronome ele, grafia longa. יכלכלם: כול/כלכל Pilpel 3ms + sufixo plural, sustentar/administrar. בכול חפציהם: em todos os assuntos/desejos deles, חפץ. והואה ברא: ele criou, ברא Qal 3ms. אנוש: ser humano coletivo. לממשלת: para domínio em construto.",
+      "portugues": "[estão] os juízos de tudo. E ele os sustentará em todos os seus assuntos. E ele criou o ser humano para domínio do"
+    },
+    {
+      "numero": 18,
+      "original": "תבל וישם לו שתי רוחות להתהלך בם עד מועד פקודתו הנה רוחות",
+      "analise": "תבל: mundo, completa o domínio humano. וישם לו: שים Qal 3ms, pôs para ele. שתי רוחות: duas ruchot, numeral feminino. להתהלך בם: הלך Hithpael infinitivo, andar nelas; sufixo masculino retoma רוח, que admite dois gêneros. עד מועד פקודתו: até o tempo da visitação dele. הנה רוחות: eis ruchot, identificação na linha 19.",
+      "portugues": "mundo, e pôs para ele duas ruchot, para andar nelas até o tempo de sua visitação. Eis as ruchot:"
+    },
+    {
+      "numero": 19,
+      "original": "האמת והעול במעון אור תולדות האמת וממקור חושך תולדות העול",
+      "analise": "האמת והעול: a verdade e a injustiça, nomes coordenados. במעון אור: morada de luz. תולדות האמת: origens da verdade, ילד. וממקור חושך: e de fonte de escuridão. תולדות העול: origens da injustiça. Frases nominais sem foi/criou expressos.",
+      "portugues": "a verdade e a injustiça. Em morada de luz [estão] as origens da verdade; e de fonte de escuridão, as origens da injustiça."
+    },
+    {
+      "numero": 20,
+      "original": "וביד שר אורים ממשלת כול בני צדק בדרכי אור יתהלכו וביד מלאך",
+      "analise": "וביד שר אורים: na mão de príncipe de luzes; אורים plural de אור, não substituir por singular. ממשלת כול בני צדק: domínio de todos os filhos de justiça. בדרכי אור יתהלכו: הלך Hithpael plural, andarão. וביד מלאך: e na mão de mensageiro, complemento na linha 21.",
+      "portugues": "E na mão do príncipe de luzes [está] o domínio de todos os filhos de justiça. Nos caminhos de luz andarão. E na mão do mensageiro de"
+    },
+    {
+      "numero": 21,
+      "original": "חושך כול ממשלת בני עול ובדרכי חושך יתהלכו ובמלאך חושך תעות",
+      "analise": "חושך: escuridão, complemento de mensageiro. כול ממשלת בני עול: todo domínio de filhos de injustiça. ובדרכי חושך יתהלכו: paralelo exato do andar. ובמלאך חושך תעות: por/no mensageiro de escuridão, desvio; תעה nome de ação, sujeito/complemento na linha 22.",
+      "portugues": "escuridão [está] todo o domínio dos filhos de injustiça, e nos caminhos de escuridão andarão. E pelo mensageiro de escuridão [ocorre] o desvio de"
+    },
+    {
+      "numero": 22,
+      "original": "כול בני צדק וכול חטאתם ועוונותם ואשמתם ופשעי מעשיהם בממשלתו",
+      "analise": "כול בני צדק: todos os filhos de justiça, genitivo de desvio. וכול חטאתם ועוונותם ואשמתם: todos os pecados, iniquidades e culpa deles, sufixo plural. ופשעי מעשיהם: transgressões de suas obras, פשע e עשה. בממשלתו: em domínio dele; תו sobrescrito na fonte não deve desaparecer.",
+      "portugues": "todos os filhos de justiça; e todos os seus pecados e suas iniquidades e sua culpa e as transgressões de suas obras [estão] sob seu domínio,"
+    },
+    {
+      "numero": 23,
+      "original": "לפי רזי אל עד קצו וכול נגועיהם ומועדי צרותם בממשלת משטמתו",
+      "analise": "לפי רזי אל: segundo mistérios de El, רז plural construto. עד קצו: até seu fim, referente imediato mensageiro/domínio. וכול נגועיהם ומועדי צרותם: todas suas aflições e tempos de suas angústias, נגע, יעד, צרה. בממשלת משטמתו: no domínio de sua hostilidade, שטם.",
+      "portugues": "segundo os mistérios de El, até seu fim. E todas as suas aflições e os tempos de suas angústias [estão] sob o domínio de sua hostilidade."
+    },
+    {
+      "numero": 24,
+      "original": "וכול רוחי גורלו להכשיל בני אור ואל ישראל ומלאך אמתו עזר לכול",
+      "analise": "וכול רוחי גורלו: todas as ruchot de seu lote, variante plural construta רוחי junto da forma רוחות. להכשיל: כשל Hiphil infinitivo, fazer tropeçar. בני אור: filhos de luz. ואל ישראל: e El de Yisrael. ומלאך אמתו: mensageiro de sua verdade. עזר לכול: ajuda para todos, frase nominal continuada na linha 25.",
+      "portugues": "E todas as ruchot de seu lote [agem] para fazer tropeçar os filhos de luz. E El de Yisrael e o mensageiro de sua verdade [são] ajuda para todos os"
+    },
+    {
+      "numero": 25,
+      "original": "בני אור והואה ברא רוחות אור וחושך ועליהון יסד כול מעשה",
+      "analise": "בני אור: completa todos os filhos de luz. והואה ברא: ele criou, ברא Qal 3ms. רוחות אור וחושך: ruchot de luz e escuridão. ועליהון: sobre elas, sufixo plural longo, sem trocar por outro testemunho. יסד: יסד Piel perfeito, fundou. כול מעשה: toda obra.",
+      "portugues": "filhos de luz. E ele criou ruchot de luz e escuridão, e sobre elas fundou toda obra."
+    },
+    {
+      "numero": 26,
+      "original": "[ע]ל[ דרכ]יהן כול עבודה ועל דרכיהן [כו]ל[ ע]בודה אחת אהב אל לכול",
+      "analise": "[ע]ל[ דרכ]יהן: sobre seus caminhos, restauração parcial. כול עבודה: todo serviço, עבד. ועל דרכיהן [כו]ל[ ע]בודה repete a mesma expressão; não eliminar repetição. אחת אהב אל לכול: uma amou El por todos, אהב Qal 3ms; referente feminino é uma das רוח. לכול continua nos tempos da coluna IV; não completar aqui.",
+      "portugues": "[Sobre seus caminhos], todo serviço, e sobre seus caminhos, [todo serviço]. Uma amou El por todos os"
+    }
+  ],
+  "fase": "rascunho revisto contra original e comparado com apoio",
+  "conferencia_original": "Releitura das 26 linhas contra o hebraico local: divisões, coordenações, quantificadores, sufixos, sinais editoriais e continuidade entre colunas conferidos; dúvidas mantidas.",
+  "apoio_ingles_consultado": true,
+  "paginas_apoio_pdf": [
+    100,
+    102
+  ],
+  "notas": [
+    {
+      "id": "N1",
+      "linhas": "III,1-3",
+      "texto": "A coluna começa continuando II,26: sua alma é sujeito de rejeitou. ביסורי דעת permite ligar conhecimento aos juízos de justiça ou encerrar a expressão em conhecimento. A pontuação do rascunho é provisória. חזק pode descrever firmar-se ou ter força; retorno de sua vida conserva שוב sem acrescentar mudança doutrinária. Klein p. 643 / PDF 659 confirma o campo de retorno, não toda a sintaxe."
+    },
+    {
+      "id": "N2",
+      "linhas": "III,2",
+      "texto": "[?] סאון está escrito com ס no testemunho, conservado no original. O inglês interpreta lodo; o rascunho inicial tinha tumulto, ligado à possibilidade de grafia de שאון com ש. Klein p. 432 / PDF 448 traz סאון como sandália, e p. 633 / PDF 649 traz שאון como tumulto. Isso não confirma a equivalência no hebraico de Qumran. Tumulto ficou assinalado como dúvida, em vez de uma troca silenciosa por lodo. Lavrar preserva a imagem de חרש, cujo campo está documentado em חריש/חרישה, p. 232 / PDF 248. Impurezas liga-se a גאל II, contaminar, e não a גאל I, remir (p. 88 / PDF 104)."
+    },
+    {
+      "id": "N3",
+      "linhas": "III,3",
+      "texto": "[?] בשובתו permite a leitura em seu retorno, também interpretada como conversão/arrependimento. A condenação pode ser de um retorno que conserva impureza, não uma negação de todo retorno. A forma sem vogais e a ligação da frase não foram resolvidas pelo dicionário geral; a dificuldade fica aberta."
+    },
+    {
+      "id": "N4",
+      "linhas": "III,3-4",
+      "texto": "[?] עין admite olho e fonte. Aos olhos de íntegros é uma leitura; em fonte de íntegros, como sugere o apoio inglês, conecta a expressão à água e à pureza. Não há vogais na transcrição para fixar a escolha. A tradução conserva a dúvida no fim de III,3 e a continuação não será contado em III,4. Escuridão contemplará em relação aos caminhos de luz conserva a construção difícil; vê as trevas como caminhos de luz é desenvolvimento possível, não uma equivalência lexical de חושך e אור."
+    },
+    {
+      "id": "N5",
+      "linhas": "III,4-9",
+      "texto": "Águas de impureza traduz מי נדה literalmente; no contexto são águas usadas em relação à remoção da impureza, não uma afirmação de que a água contamina. Klein נדה, p. 405 / PDF 421. O texto condiciona a eficácia dos atos de purificação à conduta. Impuro, impuro foi mantido, assim como mares e rios. Não se adiciona um rito que o texto não especifica."
+    },
+    {
+      "id": "N6",
+      "linhas": "III,6",
+      "texto": "דרכי איש, caminhos de homem, está junto do verbo plural passivo serão expiadas e do plural iniquidades na linha seguinte. [Quanto aos] é suplemento para ligar o grupo antecipado em português. Também se pode tratar caminhos de homem como objeto lógico da expiação. O suplemento fica visível, sem substituir caminhos por pecados. כפר Pual é passivo, Klein p. 284 / PDF 300."
+    },
+    {
+      "id": "N7",
+      "linhas": "III,6-8",
+      "texto": "ruach aparece com conselho da verdade, santidade, retidão e humildade. O campo lexical não obriga a tratar cada expressão como o nome próprio de uma pessoa divina. Por isso não se introduz Espírito Santo como título. A consulta de רוח está em Klein p. 610 / PDF 626; santidade e retidão permanecem palavras comuns neste contexto."
+    },
+    {
+      "id": "N8",
+      "linhas": "III,7",
+      "texto": "[?] ליחד pode ligar a ruach de santidade à comunidade ou expressar finalidade de unir-se. Para a comunidade é uma leitura provisória; em sua verdade conserva um possessivo cuja referência pode ser El ou a comunidade. O apoio toma ruach da comunidade. As alternativas ficam em nota, sem misturar outro manuscrito ao corpo."
+    },
+    {
+      "id": "N9",
+      "linhas": "III,8",
+      "texto": "וענו{ת}ה contém ת apagado, conservado entre chaves na linha original e não traduzido como palavra. A leitura resultante corresponde a humildade. Klein p. 477 / PDF 493 distingue humildade, humilhação e aflição no grupo lexical; a repetição da humildade da alma na frase seguinte orienta o sentido adotado."
+    },
+    {
+      "id": "N10",
+      "linhas": "III,9",
+      "texto": "[?] דוכי: o rascunho independente tinha limpeza, mas essa acepção não foi estabelecida no Klein. A página lida, p. 124 / PDF 140, tem דכי como ondas e o grupo דכא/דכה como quebrantar, com adjetivo contrito. O apoio inglês interpreta arrependimento. A revisão adota quebrantamento como hipótese explícita, com [?]; a consulta não autoriza apresentar essa acepção qumrânica como demonstrada por etimologia. É necessária confirmação em léxico especializado. Não se traduz pelo inglês como fonte."
+    },
+    {
+      "id": "N11",
+      "linhas": "III,10.16",
+      "texto": "[?] תעודה continua a dúvida de I,9. Determinações é provisório, não a definição moderna de documento aplicada automaticamente a Qumran. Em III,10, o inglês adota assembleias; em III,16, uma expressão de tempo marcado. A mesma palavra foi mantida em português enquanto o sentido técnico permanece em exame. Klein consultado anteriormente p. 710 / PDF 726, insuficiente para decidir esse uso."
+    },
+    {
+      "id": "N12",
+      "linhas": "III,11-12",
+      "texto": "Pisar sobre uma palavra é a imagem de transgressão, mantida no texto. Expiações de odor agradável conserva o plural e a imagem cultual de ניחוח (Klein p. 414 / PDF 430); não se acrescenta uma vítima sacrificial. O sujeito feminino de e será não é identificado silenciosamente com um ritual específico. Comunidade eterna ocupa a linha curta III,12; não se deslocaram palavras da linha 11 para completá-la."
+    },
+    {
+      "id": "N13",
+      "linhas": "III,13-15",
+      "texto": "Maskil mantém a forma da coluna I; compreender é possibilidade do Hiphil להבין, ao lado de fazer compreender/instruir. תולדות, origens, pode expressar gerações ou natureza transmitida; não se fixou somente genealogia biológica. Ruchot é o plural registrado no glossário. Visitação preserva פקודה (Klein p. 520 / PDF 536), que pode incluir inspeção e punição; paz conserva שלום em vez da recompensa do apoio. Devir significa aqui vir a ser, não uma doutrina filosófica acrescentada."
+    },
+    {
+      "id": "N14",
+      "linhas": "III,15",
+      "texto": "A fonte imprime מהשבתם e a sugestão editorial (מחשבתם), trocando ה por ח. [Pensamento deles] segue a emenda explicitamente e vai entre colchetes; não é palavra legível nesse formato exato no manuscrito. Os parênteses de correção foram preservados na linha original."
+    },
+    {
+      "id": "N15",
+      "linhas": "III,16-17",
+      "texto": "A revisão separou não há [como] alterar de Em sua mão [estão] os juízos de tudo. O rascunho inicial ligava em sua mão ao alterar. A nova pontuação acompanha melhor a oração nominal e o controle de El expresso no contexto; ambas as frases usam as mesmas palavras hebraicas, sem importar texto do inglês. Sustentará em seus assuntos conserva a ação de כלכל e o campo de חפץ; desejos é alternativa nominal."
+    },
+    {
+      "id": "N16",
+      "linhas": "III,18-21",
+      "texto": "As duas ruchot são qualificadas como verdade e injustiça. O apoio usa deceit para עול; conservou-se injustiça para não fundir עול com mentira. A luz tem morada (מעון) e a escuridão, fonte (מקור); não se uniformizaram as duas imagens. Príncipe de luzes conserva o plural אורים. Mensageiro verte מלאך, Klein p. 348 / PDF 364, cujo campo inclui mensageiro divino/anjo; o título não é substituído por um nome pessoal não escrito."
+    },
+    {
+      "id": "N17",
+      "linhas": "III,22-25",
+      "texto": "Em בממשלתו, III,22, תו está sobrescrito e foi integrado à palavra, com registro aqui. Os possessivos alternam os filhos de justiça e o mensageiro/domínio da escuridão; não substituí-los todos por nomes próprios. רזי, mistérios, é plural de רז (Klein p. 612 / PDF 628). משטמה é hostilidade, não o nome próprio Satan: p. 390 / PDF 406. Os dois plurais רוחי e רוחות, no testemunho, recebem ruchot."
+    },
+    {
+      "id": "N18",
+      "linhas": "III,26",
+      "texto": "A repetição sobre seus caminhos, todo serviço ocorre duas vezes na transcrição de 1QS. O apoio inglês assinala a segunda como texto a eliminar editorialmente. Neste projeto ela foi conservada, com nota, sem corrigir o copista em silêncio. Colchetes envolvem palavras parcialmente restauradas; a extensão de letras aparece no original. Uma retoma uma das ruchot; não se escolhe por antecipação qual. Por todos os continua nos tempos da coluna IV, sem completar essa coluna de memória."
+    },
+    {
+      "id": "N19",
+      "linhas": "III,7-11: variante de 4Q255",
+      "texto": "No fragmento 2 de 4Q255, p. 510 / PDF 535, linha 1, lê-se וברוח קודשו, ruach de sua santidade, em lugar de וברוח קדושה em 1QS III,7. O possessivo da outra cópia não foi transferido. No mesmo fragmento, linhas 3-4, להזות עליו explicita aspergir sobre ele, enquanto 1QS III,9 tem להזות sem esse עליו. A diferença foi registrada sem completar 1QS a partir dela."
+    },
+    {
+      "id": "N20",
+      "linhas": "III,1-4: paralelo de 4Q257",
+      "texto": "Consultadas 4Q257 III,1-7, p. 516 e 518 / PDF 541 e 543. O paralelo é fragmentário; preserva parte de מחרשו e de בשובתו, mas não resolve por si o valor de סאון nem a alternativa olho/fonte. Não se atribui independência às letras inteiramente reconstruídas entre colchetes. A colação deste lote é localizada em 4Q255, 4Q256 e 4Q257; outros fragmentos e aparatos não receberam uma colação integral."
+    }
+  ],
+  "estado": "rascunho conferido; duvidas abertas; nao aprovado filologicamente"
+}
