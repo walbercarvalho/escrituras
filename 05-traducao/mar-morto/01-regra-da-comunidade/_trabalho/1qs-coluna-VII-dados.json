@@ -1,0 +1,467 @@
+{
+  "material": "Serekh haYachad (Regra da Comunidade), 1QS",
+  "unidade": "VII",
+  "edicao": "García Martínez e Tigchelaar, The Dead Sea Scrolls Study Edition, segunda edição, 1999",
+  "paginas_impressas": [
+    86,
+    88
+  ],
+  "paginas_pdf": [
+    111,
+    113
+  ],
+  "linhas": [
+    {
+      "numero": 1,
+      "original": "ואם קלל או להבעת מצרה או לכול דבר אשר לו {…} הואה קורה בספר או מברך והבדילהו",
+      "analise": "ואם קלל: קלל Piel perfeito, se amaldiçoou; retoma nome da coluna VI. או להבעת מצרה: בעת Hiphil infinitivo, assustar/expressar terror diante de aflição, sentido a consultar. או לכול דבר אשר לו: para qualquer assunto seu. {...}: texto cancelado, não lacuna. הואה קורה בספר או מברך: קרא Qal particípio e ברך Piel, lendo no livro ou bendizendo. והבדילהו: בדל Hiphil, separá-lo, sujeito genérico.",
+      "portugues": "e se amaldiçoar, ou por terror diante da aflição [?], ou por qualquer assunto seu, [enquanto] ele lê no livro ou bendiz, [o encarregado] o separará,"
+    },
+    {
+      "numero": 2,
+      "original": "ולוא ישוב עוד על עצה היחד vacat ואם באחד מן הכוהנים הכתובים בספר דבר בחמה ונענש שנה",
+      "analise": "ולוא ישוב עוד על עצה היחד: שוב Qal negativo, jamais retornar ao conselho. ואם באחד מן הכוהנים הכתובים בספר דבר בחמה: דבר Piel, falou contra um sacerdote registrado no livro com cólera, חמה. ונענש שנה: ענש Niphal, será penalizado por um ano, numeral continua.",
+      "portugues": "e não voltará mais ao conselho da comunidade. E, se falar com cólera contra um dos sacerdotes registrados no livro, será penalizado por um"
+    },
+    {
+      "numero": 3,
+      "original": "אחת ומובדל {א}על נפשו מן טהרת רבים ואם בשגגה דבר ונענש ששה חודשים vacat ואשר יכחס במדעו",
+      "analise": "אחת ומובדל {א}על נפשו מן טהרת רבים: um [ano], בדל Hoph/Pual particípio, separado por si/por sua pessoa da pureza, expressão difícil. ואם בשגגה דבר: שגג substantivo שגגה, inadvertência, דבר Piel. ונענש ששה חודשים: seis meses. ואשר יכחס במדעו: כחש com metátese/ortografia יכחס, negar/enganar com conhecimento, continua.",
+      "portugues": "ano, e separado por sua pessoa [?] da pureza [?] dos muitos. E, se falar por inadvertência, será penalizado por seis meses. E aquele que negar, sabendo,"
+    },
+    {
+      "numero": 4,
+      "original": "ונענש ששה חודשים והאיש אשר יצחה בלו משפט את רעהו בדעהא ונענש שנה אחת",
+      "analise": "ונענש ששה חודשים: ענש Niphal, seis meses. והאיש אשר יצחה בלו משפט את רעהו בדעהא: צחה verbo raro, agir injuriosamente contra companheiro sem juízo, conscientemente; forma בדעהא particular. ונענש שנה אחת: um ano. Não substituir raro יצחה por verbo comum sem nota.",
+      "portugues": "será penalizado por seis meses. E o homem que gritar [?] contra seu companheiro sem juízo, conscientemente, será penalizado por um"
+    },
+    {
+      "numero": 5,
+      "original": "ומובדל ואשר ידבר את רעהו במרום או יעשה רמיה במדעו ונענש ששה חודשים ואם",
+      "analise": "ומובדל: separado, particípio. ואשר ידבר את רעהו במרום יתרמה: דבר Piel; מרום altura/elevação e רמה Hitpael, enganar, articulação incerta. או יעשה רמיה במדעו: עשה Qal + רמיה engano, conscientemente. ונענש ששה חודשים: seis meses. ואם: nova condição interrompida por espaço da linha seguinte.",
+      "portugues": "ano e separado. E aquele que falar com seu companheiro com altivez [?], ou praticar engano, sabendo, será penalizado por seis meses. E se"
+    },
+    {
+      "numero": 6,
+      "original": "vacat ברעהו יתרמה ונענש שלושה חודשים vacat ואם בהון היחד יתרמה לאבדו ושלמו {…}",
+      "analise": "ברעהו: contra seu companheiro, sujeito/verbo da condição anterior não expressos, vacat não lacuna. ונענש שלושה חודשים: três meses. ואם בהון היחד יתרמה לאבדו: רמה Hitpael, enganar nos bens; אבד Piel infinitivo + sufixo, fazê-los perder. ושלמו: שלם Piel com sufixo, restituir. {...}: cancelado.",
+      "portugues": "contra seu companheiro agir com engano [?], será penalizado por três meses. E, se agir com engano [?] nos bens da comunidade, fazendo-os perder, os restituirá"
+    },
+    {
+      "numero": 7,
+      "original": "ברושו vacat",
+      "analise": "ברושו: grafia que pode representar רכושו sem kaf, bens próprios, não regularizar consoantes. Conclui restituição da linha 6. vacat: branco.",
+      "portugues": "pelo seu montante [?]."
+    },
+    {
+      "numero": "7a",
+      "original": "vacat",
+      "natureza": "espaco_sem_texto",
+      "analise": "vacat: espaço identificado como 7a, sem palavras hebraicas; conservar a etiqueta editorial, não contar como linha de texto traduzida.",
+      "portugues": "[espaço sem texto]"
+    },
+    {
+      "numero": "7b",
+      "original": "vacat",
+      "natureza": "espaco_sem_texto",
+      "analise": "vacat: espaço identificado como 7b, sem palavras hebraicas; conservar a etiqueta editorial, não contar como linha de texto traduzida.",
+      "portugues": "[espaço sem texto]"
+    },
+    {
+      "numero": 8,
+      "original": "ואם לוא תשיג ידו לשלמו ונענש ששים יום ואשר יטו{.}ר לרעהו אשר לוא {.}במשפט ונענש {ששה חודשים} שנה אחת",
+      "analise": "ואם לוא תשיג ידו לשלמו: נשג Hiphil, mão não alcançar para pagar, capacidade de pagamento. ונענש ששים יום: ענש Niphal, sessenta dias inseridos acima da linha. ואשר יטו{.}ר לרעהו אשר לוא {.}במשפט: נטר Qal, guardar rancor ao companheiro sem juízo; resh/bet supralineares. ונענש {ששה חדשים} שנה אחת: pena corrigida pelo copista de seis meses para um ano.",
+      "portugues": "E, se sua mão não alcançar para restituí-los, será penalizado por sessenta dias. E aquele que guardar rancor contra seu companheiro sem juízo será penalizado por um ano."
+    },
+    {
+      "numero": 9,
+      "original": "וכן לנוקם לנפשו כול דבר ואשר ידבר בפיהו דבר נבל שלושה חודשים ולמדבר בתוך דברי רעהו",
+      "analise": "וכן לנוקם לנפשו כול דבר: נקם Qal particípio, vingar-se por qualquer assunto, נפש si mesmo. ואשר ידבר בפיהו דבר נבל: דבר Piel; נבל adjectivo, palavra vil/insensata. שלושה חודשים: pena sem verbo, não inserir verbo sem colchetes. ולמדבר בתוך דברי רעהו: particípio דבר, quem interrompe, completa em 10.",
+      "portugues": "E assim [será] para quem se vingar por si mesmo de qualquer assunto. E aquele que falar com sua boca uma palavra vil: três meses. E para quem falar durante as palavras de seu companheiro:"
+    },
+    {
+      "numero": 10,
+      "original": "עשרת ימים ואשר ישכוב וישן במושב הרבים שלושים ימים וכן לאיש הנפ{ת}טר במושב הרבים",
+      "analise": "עשרת ימים: dez dias, completa pena da linha 9. ואשר ישכוב וישן במושב הרבים: שכב/ישן Qal, deitar e dormir na sessão. שלושים ימים: trinta dias. וכן לאיש הנפ{ת}טר: פטר Niphal particípio, afastar-se, taw cancelado, tet supralinear. במושב הרבים: locativo, continua proibição.",
+      "portugues": "dez dias. E aquele que se deitar e dormir na sessão dos muitos: trinta dias. E assim para o homem que se afastar na sessão dos muitos"
+    },
+    {
+      "numero": 11,
+      "original": "אשר לוא בעצה וחנם (והנם) עד שלוש פעמים על מושב אחד ונענש עשרת ימים ואם יז{.}קפו vacat",
+      "analise": "אשר לוא בעצה: sem conselho/consentimento. וחנם (והנום): correção editorial para נום, cochilar; não traduzir como gratuito. עד שלוש פעמים על מושב אחד: até três vezes numa sessão. ונענש עשרת ימים: dez dias. ואם יז{.}קפו: זקף Qal plural + objeto, levantarem-no, qof supralinear. Próxima ação em 12.",
+      "portugues": "sem consentimento; e o que cochilar [?] até três vezes em uma só sessão será penalizado por dez dias. E, se o levantarem"
+    },
+    {
+      "numero": 12,
+      "original": "ונפטר ונענש שלושים יום ואשר יהלך לפני רעהו ערום ולוא היה אנוש ונענש ששה חודשים",
+      "analise": "ונפטר: פטר Niphal, sair/afastar-se. ונענש שלושים יום: trinta dias. ואשר יהלך לפני רעהו ערום: הלך Piel/Qal iterativo, andar nu diante do companheiro. ולוא היה אנוש: אנוש adjetivo, gravemente enfermo, não אדם homem. ונענש ששה חודשים: seis meses.",
+      "portugues": "e [ele] se afastar, será penalizado por trinta dias. E aquele que andar nu diante de seu companheiro, sem estar gravemente enfermo, será penalizado por seis meses."
+    },
+    {
+      "numero": 13,
+      "original": "ואיש אשר ירוק אל תוך מושב הרבים ונענש שלושים יום ואשר יוציא ידו מתוחת בגדו והואה",
+      "analise": "ואיש אשר ירוק אל תוך מושב הרבים: ירק Qal, cuspir para dentro da sessão dos muitos. ונענש שלושים יום: trinta dias. ואשר יוציא ידו מתוחת בגדו: יצא Hiphil, tirar mão de debaixo da roupa, grafia מתוחת. והוא: estado concomitante, continua em 14.",
+      "portugues": "E o homem que cuspir para dentro da sessão dos muitos será penalizado por trinta dias. E aquele que tirar sua mão de debaixo de sua roupa, e ele [estiver]"
+    },
+    {
+      "numero": 14,
+      "original": "פוח ונר{ע}אתה ערותו ונענש שלושים יום ואשר יש{ה}חק בסכלות להשמיע קולו ונענש שלושים",
+      "analise": "פוח: פוח particípio/adjetivo, soprando ou esvoaçante/rasgado, referente e sentido incertos. ונר{ע}אתה ערותו: ראה Niphal perfeita 3fs, nudez vista, ayin cancelado. ונענש שלושים יום: trinta dias. ואשר יש{ה}חק בסכלות להשמיע קולו: שחק Qal, rir por insensatez; שמע Hiphil infinitivo, fazer voz ser ouvida. ונענש שלושים: duração continua.",
+      "portugues": "com roupas esfarrapadas [?], e sua nudez for vista, será penalizado por trinta dias. E aquele que rir com insensatez, fazendo sua voz ser ouvida, será penalizado por trinta"
+    },
+    {
+      "numero": 15,
+      "original": "יום והמוציא את יד שמאולו לשוח בה ונענש עשרת ימים והאיש אשר ילך רכיל ברעהו",
+      "analise": "יום: dia, completa trinta. והמוציא את יד שמאולו לשוח בה: יצא Hiphil particípio, tirar mão esquerda; שוח infinitivo, inclinar/gesticular? sentido do gesto não explicitado. ונענש עשרת ימים: dez dias. והאיש אשר ילך רכיל ברעהו: הלך Qal + רכיל, andar em maledicência contra companheiro, idiomatismo.",
+      "portugues": "dias. E aquele que tirar sua mão esquerda para gesticular [?] com ela será penalizado por dez dias. E o homem que andar em maledicência contra seu companheiro,"
+    },
+    {
+      "numero": 16,
+      "original": "והבדילהו שנה אחת מטהרת הרבים ונענש ואיש ברבים ילך רכיל לש{ו}לח הואה מאתם",
+      "analise": "והבדילהו שנה אחת מטהרת הרבים ונענש: בדל Hiphil, separar um ano da pureza e penalizar. ואיש ברבים ילך רכיל: maledicência contra os muitos, distinto de companheiro. לש{ו}לח הואה מאתם: שלח infinitivo/instrução de expulsar, waw cancelado; ele de entre eles. Completa em 17.",
+      "portugues": "[o encarregado] o separará por um ano da pureza [?] dos muitos, e será penalizado. E o homem que andar em maledicência contra os muitos: [é] para expulsar de entre eles"
+    },
+    {
+      "numero": 17,
+      "original": "ולוא ישוב עוד והאיש אשר ילון על יסוד היחד ישלחהו ולוא ישוב ואם על רעהו ילון",
+      "analise": "ולוא ישוב עוד: nunca retornar. והאיש אשר ילון על יסוד היחד: לון Niphal/imperfeito, murmurar contra fundamento, יסוד sentido institucional a marcar. ישלחהו ולוא ישוב: שלח Piel com sufixo, expulsar, não voltará. ואם על רעהו ילון: porém murmuração contra companheiro, continua 18.",
+      "portugues": "e não voltará mais. E o homem que murmurar contra o fundamento [?] da comunidade, [o encarregado] o expulsará e não voltará. E, se murmurar contra seu companheiro"
+    },
+    {
+      "numero": 18,
+      "original": "אשר לוא במשפט ונענש ששה חודשים והאיש אשר תזוע רוחו מיסוד היחד לבגוד באמת",
+      "analise": "אשר לוא במשפט: sem juízo, qualifica murmuração. ונענש ששה חודשים: seis meses. והאיש אשר תזוע רוחו מיסוד היחד: זוע Qal imperfeito 3fs, sua ruach abalar-se do fundamento da comunidade. לבגוד באמת: בגד Qal infinitivo, trair verdade; continua decisão em 19.",
+      "portugues": "sem juízo, será penalizado por seis meses. E o homem cuja ruach (רוח, espírito) se abalar do fundamento da comunidade, para trair a verdade"
+    },
+    {
+      "numero": 19,
+      "original": "וללכת בשרירות לבו אם ישוב ונענש שתי שנים ברשונה {.ו}לוא יגע בטהרת הרבים vacat",
+      "analise": "וללכת בשרירות לבו: הלך infinitivo, andar na obstinação do coração. אם ישוב ונענש שתי שנים: שוב e ענש Niphal, se voltar, dois anos de penalidade. בראשונה: na primeira [ano], feminino com שנה elíptico. {.ו}לוא יגע בטהרת הרבים: נגע, não tocar pureza, waw cancelado.",
+      "portugues": "e andar na obstinação de seu coração, se voltar, será penalizado por dois anos. No primeiro [ano] não tocará a pureza [?] dos muitos."
+    },
+    {
+      "numero": 20,
+      "original": "vacat {…} ובשנית לוא יגע ב{טהרת} משקה הרבים ואחר כול אנשי היחד ישב ובמלואת",
+      "analise": "{...}: cancelamento, não lacuna. ובשנית לוא יגע ב{טהרת} משקה הרבים: no segundo ano, pureza riscada, bebida inserida acima; ler estado corrigido. ואחר כול אנשי היחד ישב: ישב Qal, sentar depois de todos. ובמלואת: מלא infinitivo, completar, continua.",
+      "portugues": "E no segundo [ano] não tocará a bebida dos muitos, e se sentará depois de todos os homens da comunidade. E, ao completar"
+    },
+    {
+      "numero": 21,
+      "original": "לו שנתים ימים ישאלו הרבים vacat על דבריו ואם יקרבהו ונכתב בתכונו ואחר ישאל אל המשפט",
+      "analise": "לו שנתים ימים: dois anos completos para ele, dias qualificativo de duração. ישאלו הרבים על דבריו: שאל Qal plural com leitura passiva contextual, consultar os muitos sobre sua conduta. ואם יקרבהו ונכתב בתכונו: קרב com sufixo e כתב Niphal, readmissão e registro na posição. ואחר ישאל אל המשפט: שאל, depois consulta sobre juízo; passivo ou sujeito genérico, continua.",
+      "portugues": "para ele dois anos de dias, os muitos serão consultados acerca de seus assuntos. E, se o aproximarem, será registrado em sua posição, e depois será consultado para o juízo."
+    },
+    {
+      "numero": 22,
+      "original": "{…}וכול איש אשר יהיה בעצת היחד {…} על מלואת עשר שנים vacat",
+      "analise": "{...}וכול איש אשר יהיה בעצת היחד: após cancelamento, todo homem que estiver no conselho. {...} על מלואת עשר שנים: ao completar dez anos; על pode significar acima/além, limite exato pendente. Não reconstruir conteúdo dos cancelamentos.",
+      "portugues": "E todo homem que estiver no conselho da comunidade ao completar dez anos [?],"
+    },
+    {
+      "numero": 23,
+      "original": "vacat {…} ושבה רוחו לבגוד ביחד ויצא מלפני vacat",
+      "analise": "{...} ושבה רוחו לבגוד ביחד: שוב Qal perfeita 3fs, ruach voltou-se para trair comunidade. ויצא מלפני: יצא Qal, sair de diante de, sujeito homem. vacat: branco, continua em 24.",
+      "portugues": "e cuja ruach se voltar para trair a comunidade, e sair de diante"
+    },
+    {
+      "numero": 24,
+      "original": "הרבים ללכת בשרירות לבו לוא ישוב אל עצת היחד עוד ואיש מאנשי היח[ד א]שר יתערב",
+      "analise": "הרבים ללכת בשרירות לבו: os muitos, andar na obstinação do coração. לוא ישוב אל עצת היחד עוד: proibição de retorno, שוב Qal. ואיש מאנשי היח[ד א]שר יתערב: complemento parcialmente reconstruído, ערב Hithpael, misturar-se, continua.",
+      "portugues": "dos muitos para andar na obstinação de seu coração, não voltará mais ao conselho da comunidade. E um homem dentre os homens da comuni[dade] [q]ue se misturar"
+    },
+    {
+      "numero": 25,
+      "original": "עמו בטהרתו או בהונו אש[ר … ]הרבים והיה משפטו כמוהו לשל[חו …]",
+      "analise": "עמו בטהרתו או בהונו: com ele na pureza ou nos bens, sufixo pode retomar expulso. אש[ר ... ]הרבים: reconstrução parcial com lacuna, ligação perdida. והיה משפטו כמוהו: היה, juízo dele como o dele. לשל[חו ...]: שלח Piel infinitivo, expulsar parcialmente reconstruído. Não completar fórmula a partir de apoio.",
+      "portugues": "com ele na sua pureza [?] ou nos seus bens, [que] [...] os muitos, seu juízo será como o dele, para expul[sá-lo] [...]"
+    }
+  ],
+  "fase": "rascunho conferido, com dúvidas abertas",
+  "notas": [
+    {
+      "id": "N1",
+      "linhas": "VII,1",
+      "texto": "Por terror diante da aflição [?] traduz להבעת מצרה. בעת, Klein p. 79 / PDF 95: amedrontar/terror. Pode ser invocação sobressaltada pela aflição ou tentativa de afastá-la; não é possível decidir só pelo verbete. A frase continua a sanção pelo uso do nome em VI,27. [Enquanto] é conexão portuguesa proposta para o particípio lê, não palavra recuperada."
+    },
+    {
+      "id": "N2",
+      "linhas": "VII,2-3",
+      "texto": "O numeral uma vem no começo de VII,3; por um / ano permite a ordem portuguesa sem somar inteiro, que constava indevidamente do rascunho. Regra equivalente em VII,4-5. Foram preservadas as etiquetas de linha."
+    },
+    {
+      "id": "N3",
+      "linhas": "VII,3",
+      "texto": "Por sua pessoa [?] para על נפשו conserva a dificuldade: pode indicar punição que atinge sua vida ou sua pessoa, não apenas afastamento ritual. O apoio interpreta sob sentença de morte; não inseri morte como se estivesse escrita. Pureza [?] conserva a dúvida técnica de VI N11, com Klein p. 240 / PDF 256. São dois itens independentes de revisão."
+    },
+    {
+      "id": "N4",
+      "linhas": "VII,4",
+      "texto": "יצחה: gritar [?] contra o companheiro. A consulta da família צוח no Klein p. 542-543 / PDF 558-559 documenta gritar, mas não estabeleceu a relação exata da grafia יצחה. Insultar é a interpretação do apoio. O objeto את רעהו pode favorecer um ato ofensivo; não transformei a hipótese em leitura certa."
+    },
+    {
+      "id": "N5",
+      "linhas": "VII,5",
+      "texto": "Com altivez [?] traduz במרום. Klein מרום altura, p. 383 / PDF 399, permite investigar a imagem de elevação; o apoio entende engano. A construção pode ter sentido de fingimento, e a proposta continua aberta. יתרמה, que a primeira extração anexou aqui, é palavra supralinear ligada a ברעהו em VII,6, conforme a posição na imagem; foi transferida para a linha correta antes da entrega."
+    },
+    {
+      "id": "N6",
+      "linhas": "VII,5-6",
+      "texto": "O copista acrescentou יתרמה acima da linha, ligado a ברעהו, após o vacat de VII,6. A extração inicial o anexara a במרום em VII,5; a ampliação da imagem corrigiu o lugar. Portanto há verbo na condição, e a primeira hipótese de frase sem verbo foi retirada. As duas ocorrências de יתרמה em VII,6 recebem agir com engano [?] pela família רמה, Klein p. 619-620 / PDF 635-636. O apoio escolhe negligência; o uso contextual permanece em revisão. São dois marcadores, um por ocorrência."
+    },
+    {
+      "id": "N7",
+      "linhas": "VII,7-7b",
+      "texto": "Montante [?] para ברושו: hipótese ligada a ראש, cabeça/soma/principal, Klein p. 600-601 / PDF 616-617. A hipótese inicial bens dele, supondo omissão de kaf de רכוש, foi abandonada após a releitura e consulta de רכוש, p. 618 / PDF 634. Não inseri kaf no original. O apoio entende restituição integral; a grafia e a fórmula continuam pendentes. 7a e 7b são espaços sem palavras, não versículos traduzidos nem lacunas [...]."
+    },
+    {
+      "id": "N8",
+      "linhas": "VII,8",
+      "texto": "O copista inseriu sessenta dias acima da linha. Riscou seis meses e escreveu um ano na outra sanção. As duas camadas aparecem no original; o português segue o estado corrigido, sessenta dias e um ano. Resh supralinear completa יטור; bet completa a preposição de במשפט. Não conservar seis meses como pena vigente desta linha."
+    },
+    {
+      "id": "N9",
+      "linhas": "VII,9-10",
+      "texto": "Palavra vil para דבר נבל não acrescenta uma classe moderna de linguagem. As penas nominais três meses, dez dias e trinta dias continuam sem verbo explícito, conforme o original. Dormir tem trinta dias em 1QS, independentemente de outros testemunhos."
+    },
+    {
+      "id": "N10",
+      "linhas": "VII,10-12",
+      "texto": "Cochilar [?] depende da correção editorial de וחנם para והנום. Klein נום p. 408 / PDF 424 documenta o verbo, não comprova a emenda. פטר Niphal afastar-se/retirar-se, p. 503 / PDF 519; não é dispensa autorizada. יזקפו pode significar levantarem-no, mas a ação e o sujeito permanecem pouco claros; não substituí por acordarem-no."
+    },
+    {
+      "id": "N11",
+      "linhas": "VII,12",
+      "texto": "אנוש é gravemente enfermo, distinguido do substantivo humano homógrafo. Klein p. 39 / PDF 55: adjetivo grave/incurável/mortal. O apoio traduz sem necessidade; mantive a referência a enfermidade, mais próxima do adjetivo. Isso não afirma que toda nudez mencionada seja tratamento médico."
+    },
+    {
+      "id": "N12",
+      "linhas": "VII,13-14",
+      "texto": "Mão foi mantida para יד, sem decidir eventual eufemismo. O adjetivo פוח, Klein p. 496 / PDF 512, pode designar pessoa com roupas esfarrapadas. A primeira busca nas p. 499-500 / PDF 515-516 não bastava; a hipótese esvoaçando do rascunho foi retirada após abrir o verbete correto. O referente de והוא foi corrigido para ele."
+    },
+    {
+      "id": "N13",
+      "linhas": "VII,14",
+      "texto": "Com roupas esfarrapadas [?] é a proposta contextual para פוח, apoiada no verbete de p. 496 / PDF 512 e na nudez subsequente. A marca conserva a necessidade de verificar uso do termo em 1QS e a relação com a roupa ou a pessoa; não toma o registro pós-bíblico do Klein como prova final da história do vocábulo."
+    },
+    {
+      "id": "N14",
+      "linhas": "VII,15",
+      "texto": "Gesticular [?] para לשוח: Klein שוח p. 644 / PDF 660 registra andar/refletir e curvar-se, não demonstrando esse uso com a mão. O contexto descreve movimento da mão esquerda e o apoio entende gesto; a natureza do gesto não foi inventada nem identificada como obscenidade."
+    },
+    {
+      "id": "N15",
+      "linhas": "VII,15-16",
+      "texto": "Andar em maledicência, רכיל/רכל, Klein p. 618 / PDF 634. O texto distingue ofensa a um companheiro de ofensa aos muitos. A primeira recebe um ano fora da pureza [?], a segunda, expulsão sem retorno. A dúvida técnica de pureza é a de VI N11, Klein p. 240 / PDF 256."
+    },
+    {
+      "id": "N16",
+      "linhas": "VII,17-18",
+      "texto": "Fundamento [?] para יסוד: Klein p. 260 / PDF 276. Pode indicar estrutura, autoridade ou base institucional da comunidade, além da metáfora de fundação. Conservo fundamento onde o apoio também o entende assim. Não confundir com um chefe identificado pelo nome."
+    },
+    {
+      "id": "N17",
+      "linhas": "VII,18",
+      "texto": "Ruach (espírito) segue a entrada existente e a consulta de Klein p. 610 / PDF 626 documentada nas colunas anteriores. תזוע é abalar-se, não novo agente externo. O texto não especifica possessão ou divisão doutrinária."
+    },
+    {
+      "id": "N18",
+      "linhas": "VII,19-20",
+      "texto": "A pureza [?] no primeiro ano conserva a dúvida de VI N11. Em VII,20 o próprio copista substituiu טהרת por משקה, bebida, inserida acima da linha. Klein p. 394 / PDF 410. O português não funde as duas restrições. Conservar dois anos de penalidade e a posição depois de todos, sem transformar a sequência em suspensão de dois anos fora da comunidade."
+    },
+    {
+      "id": "N19",
+      "linhas": "VII,10-14",
+      "texto": "Variantes com mudança de pena: 4Q259 I,6-7, p. 528 / PDF 553, lê seis me[ses] para dormir; a palavra meses é parcialmente restaurada pela edição. 4Q261 fragmento 5,2-3, p. 540 / PDF 565, traz sessenta dias. 1QS VII,10 traz trinta dias. Na exposição da nudez, 4Q259 I,12-13 traz sessenta dias, frente a trinta em 1QS VII,14. Não transportei nenhuma dessas penas para o corpo de 1QS."
+    },
+    {
+      "id": "N20",
+      "linhas": "VII,21-22",
+      "texto": "O readmitido é registrado em sua posição e depois consultado para o juízo; não acrescentei poderes não descritos. Colação localizada de 4Q259 II,3-8, p. 528,530 / PDF 553,555: preserva partes do retorno após dois anos e do caso do membro antigo, com lacunas e restaurações. Isso não preenche automaticamente os cancelamentos de 1QS VII,22-23."
+    },
+    {
+      "id": "N21",
+      "linhas": "VII,22",
+      "texto": "Ao completar dez anos [?] para על מלואת עשר שנים. Klein על p. 472 / PDF 488 dá sobre/acima/em conforme o contexto. Pode tratar de dez anos completos ou de período superior a dez anos; a fronteira da regra deve ser revista. Não decidi silenciosamente mais de dez."
+    },
+    {
+      "id": "N22",
+      "linhas": "VII,23-25",
+      "texto": "Chaves com reticências representam cancelamentos do copista e não foram vertidas como lacunas portuguesas. Colchetes da edição em היח[ד א]שר, אש[ר ... ] e לשל[חו ...] foram preservados; no português comuni[dade], [q]ue, [que] e expul[sá-lo] mostram a dependência de restauração. As lacunas [...] não foram completadas pelo apoio. A lista de restaurados não assegura o texto que se perdeu."
+    },
+    {
+      "id": "N23",
+      "linhas": "VII,25",
+      "texto": "Pureza [?] com sufixo בטהרתו, seguida dos bens, retoma a questão técnica e deixa aberta a ligação exata com o expulso. A cláusula lacunosa antes de os muitos impede fixar todas as relações. O português mantém a sentença equivalente e a expulsão parcialmente restaurada, sem preencher o verbo perdido."
+    }
+  ],
+  "consultas_lexicais": [
+    {
+      "termos": "רבים / רב / רוב",
+      "paginas_pdf": [
+        617
+      ],
+      "ocorrencias": "VI,1-2.8-12.19; VII",
+      "resultado": "Muitos é o coletivo da assembleia; רוב em VI,19 é maioria, não o mesmo substantivo. Klein p. 601."
+    },
+    {
+      "termos": "טהרה / טהר",
+      "paginas_pdf": [
+        256
+      ],
+      "ocorrencias": "VI,16.22.25; VII,3.16.19.25",
+      "resultado": "Pureza/purificação, p. 240. O verbete não estabelece a metonímia alimento puro; conservar a dúvida técnica."
+    },
+    {
+      "termos": "משקה",
+      "paginas_pdf": [
+        410
+      ],
+      "ocorrencias": "VI,20; VII,20",
+      "resultado": "Bebida, p. 394, distinta de pureza. A correção do copista em VII,20 confirma que não se devem igualar as palavras."
+    },
+    {
+      "termos": "ענש",
+      "paginas_pdf": [
+        493,
+        494
+      ],
+      "ocorrencias": "VI,25.27; VII",
+      "resultado": "Família e verbo, p. 477-478; punir/multar. Penalizado não pressupõe pena corporal ou monetária em cada ocorrência."
+    },
+    {
+      "termos": "יסוד",
+      "paginas_pdf": [
+        276
+      ],
+      "ocorrencias": "VI,26; VII,17-18",
+      "resultado": "Base/fundamento, p. 260. Estatuto de membro ou estrutura da comunidade são interpretações, não definições demonstradas pelo verbete."
+    },
+    {
+      "termos": "מרה / מרום",
+      "paginas_pdf": [
+        399,
+        400
+      ],
+      "ocorrencias": "VI,26; VII,5",
+      "resultado": "Rebelar-se e altura, p. 383; derivados de rebeldia p. 384. Relação de אמרות com מרה e alcance de מרום continuam marcados."
+    },
+    {
+      "termos": "יד",
+      "paginas_pdf": [
+        270
+      ],
+      "ocorrencias": "VI,27; VII,8",
+      "resultado": "Mão/poder, p. 254; permite investigar força ou capacidade, sem provar a fórmula jurídica de VI,27."
+    },
+    {
+      "termos": "בעת",
+      "paginas_pdf": [
+        95
+      ],
+      "ocorrencias": "VII,1",
+      "resultado": "Amedrontar/terror, p. 79. A construção com מצרה permanece ambígua."
+    },
+    {
+      "termos": "יצחה / צוח",
+      "paginas_pdf": [
+        558,
+        559
+      ],
+      "ocorrencias": "VII,4",
+      "resultado": "צוח gritar, p. 542-543; busca da forma יצחה não confirmou verbete inequívoco. Gritar e insultar são alternativas anotadas."
+    },
+    {
+      "termos": "רמה / רמיה",
+      "paginas_pdf": [
+        635,
+        636
+      ],
+      "ocorrencias": "VII,5-6",
+      "resultado": "Enganar, p. 619-620. Não confirmou sozinho negligência; a diferença do apoio foi mantida como dúvida."
+    },
+    {
+      "termos": "ברושו / ראש / רכוש",
+      "paginas_pdf": [
+        616,
+        617,
+        634
+      ],
+      "ocorrencias": "VII,7",
+      "resultado": "ראש cabeça/soma/principal, p. 600-601; רכוש bens p. 618. A primeira hipótese de bens por omissão de kaf foi retirada; montante continua proposta contextual com [?]."
+    },
+    {
+      "termos": "נום",
+      "paginas_pdf": [
+        424
+      ],
+      "ocorrencias": "VII,11",
+      "resultado": "Cochilar, p. 408; a fonte imprime וחנם e propõe והנום. Tradução depende da correção editorial."
+    },
+    {
+      "termos": "פטר",
+      "paginas_pdf": [
+        518,
+        519
+      ],
+      "ocorrencias": "VII,10-12",
+      "resultado": "Derivados p. 502 e verbo p. 503: afastar-se/retirar-se no Niphal. Não implica dispensa autorizada."
+    },
+    {
+      "termos": "אנוש",
+      "paginas_pdf": [
+        55
+      ],
+      "ocorrencias": "VII,12",
+      "resultado": "Adjetivo grave/incurável/mortal, p. 39, distinto do coletivo humano homógrafo. Justifica gravemente enfermo, não apenas sem necessidade."
+    },
+    {
+      "termos": "פוח",
+      "paginas_pdf": [
+        512,
+        515,
+        516
+      ],
+      "ocorrencias": "VII,13-14",
+      "resultado": "Verbete decisivo: p. 496 / PDF 512, adjetivo de pessoa com roupas esfarrapadas. As buscas p. 499-500 / PDF 515-516 não o tinham resolvido. Respiração e roupa esfarrapada são entradas distintas na p. 496."
+    },
+    {
+      "termos": "שוח",
+      "paginas_pdf": [
+        660
+      ],
+      "ocorrencias": "VII,15",
+      "resultado": "Andar/refletir ou curvar-se, p. 644. Não comprova gesticular neste uso da mão esquerda; manter [?]."
+    },
+    {
+      "termos": "רכיל / רכל",
+      "paginas_pdf": [
+        634
+      ],
+      "ocorrencias": "VII,15-16",
+      "resultado": "Maledicência e andar de lugar em lugar como maledicente, p. 618. A expressão foi mantida sem paráfrase moral."
+    },
+    {
+      "termos": "על",
+      "paginas_pdf": [
+        488
+      ],
+      "ocorrencias": "VII,22",
+      "resultado": "Sobre/acima/em/conforme contexto, p. 472. O limite de dez anos não é resolvido por uma preposição isolada."
+    },
+    {
+      "termos": "שגג / שגגה",
+      "paginas_pdf": [
+        655
+      ],
+      "ocorrencias": "VII,3",
+      "resultado": "Errar inadvertidamente e inadvertência, p. 639. Não inserir intenção onde o texto opõe inadvertência a conhecimento."
+    }
+  ],
+  "apoio_comparado": true,
+  "apoio_paginas_pdf": [
+    112,
+    114
+  ],
+  "colacao": "Localizada: 4Q259 I-II; 4Q261 fragmentos 5-6",
+  "estado": "rascunho"
+}

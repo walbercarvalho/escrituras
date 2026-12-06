@@ -167,3 +167,35 @@ Essas consultas documentam nomes e construções, mas não estabelecem o sentido
 Data: 05/12/2026. Evidência: 4Q258 II,6, p. 520 / PDF 545, frente a 1QS V,25; nota V N17. 4Q258 registra um homem ao seu próximo onde 1QS tem a sequência difícil e a proposta editorial a seu irmão.
 
 A comparação sustenta o tipo de destinatário da proibição, mas não demonstra automaticamente a correção gráfica de 1QS. Conservar o original, marcar a emenda em português e manter [?] quando a leitura escolhida continua dependente da proposta. Também não tratar lacunas de outro fragmento como omissão deliberada. O balanço final do tratado permanece a fazer.
+
+## L020: conferir a numeração de cada coluna antes de contar traduções
+
+Data: 06/12/2026. Evidência: 1QS VI,1-27 e VII,1-25, com 7a e 7b como vacat; Study Edition p. 82-88 / PDF 107-113, entregas VI e VII.
+
+As cinco primeiras colunas tinham 26 linhas cada; isso não se repetiu. O lote VI-VII tem 52 linhas textuais e dois espaços registrados. Aplicação: conferir a numeração da fonte e separar texto de branco antes de apresentar progresso. Limite: as etiquetas 7a/7b pertencem à edição consultada; não são versículos novos nem conteúdo perdido que deva ser reconstruído.
+
+## L021: exclusão proposta pelo editor difere de correção do copista
+
+Data: 06/12/2026. Evidência: VI,5-6 N4; VII,8 N8 e VII,20 N18; páginas PDF 107,111.
+
+A frase repetida entre sinais angulares em VI foi mantida porque o editor propõe excluí-la, mas o testemunho a conserva. Já os cancelamentos e acréscimos do copista em VII alteram o estado legível: seis meses passa a um ano, pureza passa a bebida. Aplicação: identificar a convenção dos sinais e registrar cada camada. Limite: não generalizar a função de um sinal para outra edição sem consultar suas convenções.
+
+## L022: contar letras ajuda a encontrar perdas, mas não localiza as palavras
+
+Data: 06/12/2026. Evidência: VII,5-6 e VII,8; -conferencia.md e -verificacao.json de VII.
+
+O inventário detectou a falta de um waw dentro de חודשים, palavra cancelada em VII,8. A contagem sozinha não detectava a atribuição errada de יתרמה a VII,5: a palavra estava presente, mas pertencia a VII,6. Uma palavra supralinear de cinco letras tinha sido confundida com linha principal pela extração. Aplicação: usar inventário como verificação auxiliar e ler inserções na imagem; não inferir a linha apenas pela altura do texto. Limite: inventário igual não prova posição, interpretação nem ausência de erros compensatórios.
+
+## L023: consultar o verbete certo pode mudar o referente da frase
+
+Data: 06/12/2026. Evidência: פוח em VII,13-14 N12-N13; Klein p. 496 / PDF 512; rascunho inicial e consultas de VII.
+
+As primeiras buscas em páginas próximas não resolveram o termo. A p. 496 distingue respirar/soprar do adjetivo para pessoa com roupas esfarrapadas. A consulta corrigiu a hipótese esvoaçando e o referente ela para ele. Aplicação: verificar homógrafos e a classe da palavra antes de escolher um sentido por associação. Limite: o registro pós-bíblico do Klein não demonstra sozinho o uso histórico em 1QS; a proposta contextual permanece assinalada.
+
+## L024: penas diferentes nos paralelos não se conciliam no corpo do texto
+
+Data: 06/12/2026. Evidência: 1QS VII N19; 4Q259 I,6-7.12-13, p. 528 / PDF 553; 4Q261 fragmento 5,2-3, p. 540 / PDF 565.
+
+Para dormir na sessão, os testemunhos consultados registram 30 dias, seis me[ses] e 60 dias. A palavra meses é parcialmente restaurada em 4Q259 e deve ser apresentada assim. Aplicação: manter a pena do testemunho escolhido e registrar a variante com referência e grau de preservação. Limite: não concluir por uma única comparação qual pena é mais antiga ou correta. Nenhuma regra editorial geral foi alterada.
+
+O balanço final de 1QS continua pendente até o encerramento do material; estas são lições do lote, com evidência e limites próprios.

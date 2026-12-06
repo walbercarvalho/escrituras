@@ -4,7 +4,7 @@ Levantamento inicial feito em 05/12/2026. A pasta tinha 65 arquivos, perto de 3 
 
 ## 1. O que apareceu de importante
 
-No levantamento inicial, não existia tradução em português salva na pasta. Em 05/12/2026 foram produzidos os rascunhos conferidos de 1QS I, II e III, em 05-traducao/mar-morto/01-regra-da-comunidade/, somando 78 linhas. Walber aprovou o estilo de I; as dúvidas filológicas permanecem assinaladas e estão discriminadas em PROGRESSO.md. O material ainda não foi concluído. Os cinco arquivos "The Leningrad Codex - Walber Ed" contêm só o texto hebraico copiado do site tanach.us, em formatações diferentes. O que foi traduzido no ChatGPT ficou nas conversas de lá.
+No levantamento inicial, não existia tradução em português salva na pasta. Até 06/12/2026 foram produzidos os rascunhos conferidos de 1QS I a VII, em 05-traducao/mar-morto/01-regra-da-comunidade/, somando 182 linhas textuais, mais dois espaços identificados como 7a e 7b em VII. Walber aprovou o estilo de I; as dúvidas filológicas permanecem assinaladas e estão discriminadas em PROGRESSO.md. O material ainda não foi concluído. Os cinco arquivos "The Leningrad Codex - Walber Ed" contêm só o texto hebraico copiado do site tanach.us, em formatações diferentes. O que foi traduzido no ChatGPT ficou nas conversas de lá.
 
 Os prompts antigos (GPT Tradutor v1 a v6) mandavam validar o hebraico no "Klein's Comprehensive Etymological Dictionary of the English Language". Esse é o dicionário de inglês do mesmo autor. O dicionário certo, "A Comprehensive Etymological Dictionary of the Hebrew Language", também está na pasta e passa a ser a referência.
 

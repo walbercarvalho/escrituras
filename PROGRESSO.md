@@ -14,8 +14,8 @@
 
 ## Tradução
 
-Primeiro texto escolhido: Regra da Comunidade (1QS), em 05/12/2026 (F20). Colunas I a V traduzidas e conferidas em rascunho, 130 linhas. Walber aprovou o estilo de I (F26); as dúvidas filológicas continuam visíveis.
-Fila e opções de leitura registradas em FILA.md. As cinco unidades estão em 05-traducao/mar-morto/01-regra-da-comunidade/. O ajuste inicial de estilo foi aprovado; os lotes II-III e IV-V foram executados. Walber solicitou considerar HTML para leitura e conferência.
+Primeiro texto escolhido: Regra da Comunidade (1QS), em 05/12/2026 (F20). Colunas I a VII traduzidas e conferidas em rascunho, 182 linhas textuais; VII contém também dois espaços identificados como 7a e 7b. Walber aprovou o estilo de I (F26); as dúvidas filológicas continuam visíveis.
+Fila e opções de leitura registradas em FILA.md. As sete unidades estão em 05-traducao/mar-morto/01-regra-da-comunidade/. O ajuste inicial de estilo foi aprovado; os lotes II-III, IV-V e VI-VII foram executados. Walber solicitou considerar HTML para leitura e conferência.
 
 ## Pendências conhecidas
 
@@ -105,7 +105,7 @@ Referências de identificação: https://cart.sbl-site.org/books/058006C ; https
 - Relatório entregue: 05-traducao/mar-morto/01-regra-da-comunidade/_trabalho/1qs-consultas-novas-fontes.md. Análises, consultas, conferências, glossário e índice de revisão atualizados.
 - Total permanece: I-III, 78 linhas traduzidas, 16 marcadores de dúvida em 15 linhas. Nenhuma nova coluna traduzida; revisão futura e aprovação filológica pendentes.
 
-## Quadro atual: 1QS, colunas I a V
+## Quadro após o lote IV-V
 
 Atualização: 05/12/2026. Lote IV-V concluído em rascunho conferido; aprovação filológica pendente.
 
@@ -124,3 +124,25 @@ Atualização: 05/12/2026. Lote IV-V concluído em rascunho conferido; aprovaç�
 | HTML | Organização pendente | Nenhum HTML criado neste lote |
 
 Entregas novas: 05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IV.md e 1qs-coluna-V.md. A pasta _trabalho/ contém original, análise anterior à tradução, consultas com páginas, rascunho anterior ao apoio, dados atuais, conferência e verificação. A colação é localizada nos paralelos registrados nas notas, sem pretensão de cobrir todos os fragmentos.
+
+## Quadro atual: 1QS, colunas I a VII
+
+Atualização: 06/12/2026. Lote VI-VII concluído em rascunho conferido; aprovação filológica pendente.
+
+| Tarefa | Estado | Quantidade conferida |
+|---|---|---|
+| Colunas I-V | Rascunhos conferidos; estilo de I aprovado | 130 linhas |
+| Extrair e analisar VI-VII | Concluído antes do português | VI: 27; VII: 25 linhas de texto e 2 espaços, 7a/7b |
+| Consultar o Klein | Realizado nas imagens, com páginas | 28 grupos lexicais no lote; resultados negativos distinguidos |
+| Traduzir, reler e comparar | Concluído em rascunho | 52 linhas textuais; rascunhos independentes preservados |
+| Notas do lote | Registradas | VI: 20; VII: 23 |
+| Colação localizada | Registrada com limites | 4Q256, 4Q258, 4Q259, 4Q261 e 4Q263 |
+| Dúvidas novas | Revisão futura | 24 marcadores em 21 linhas |
+| Total traduzido | Rascunho conferido | 182 linhas textuais, I-VII; 2 espaços adicionais; 57 marcadores em 52 linhas |
+| Próximo trecho | VIII ainda não traduzida | A página de apoio vista inclui a continuidade, sem tradução de VIII |
+| Balanço final do material | Pendente | 1QS completo ainda não terminou |
+| HTML | Organização pendente | Nenhum HTML criado neste lote |
+
+Entregas: 1qs-coluna-VI.md e 1qs-coluna-VII.md, em 05-traducao/mar-morto/01-regra-da-comunidade/. O glossário recebeu a proposta mevaqqer e os termos de tradução do lote. As pendências novas têm original, proposta, motivo e nota nos arquivos -revisao-pendente.json, além do índice geral.
+
+Os 54 registros novos não são 54 linhas traduzidas: dois registram apenas espaços sem texto. Inventário de letras: VI, 1.797; VII, 1.380; lote, 3.177, coincidentes com o recorte do PDF. Essa igualdade não demonstra sentido nem posição; as inserções foram conferidas nas imagens.

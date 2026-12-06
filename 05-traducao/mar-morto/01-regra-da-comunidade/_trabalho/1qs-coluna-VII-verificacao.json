@@ -1,0 +1,61 @@
+{
+  "data": "2026-12-06",
+  "inicio": "2026-12-05",
+  "unidade": "VII",
+  "estado": "rascunho conferido; dúvidas abertas",
+  "registros": 27,
+  "linhas_textuais": 25,
+  "espacos_sem_texto": 2,
+  "linhas_analisadas": 27,
+  "notas": 23,
+  "marcadores_duvida": 16,
+  "linhas_duvidosas": 14,
+  "inventario_letras": {
+    "PDF": 1380,
+    "arquivos": 1380,
+    "igualdade": true,
+    "limite": "Contagem não prova posição, sentido ou tradução; inserções lidas nas imagens."
+  },
+  "numeracao_conferida": true,
+  "Markdown_e_dados_coincidem": true,
+  "original_txt_e_dados_coincidem": true,
+  "pendencias_preservam_original_e_proposta": true,
+  "PDF_preservados": [
+    {
+      "arquivo": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+      "sha256": "ba692a4a7c09c986f1403013bf3c63a694e376f71dc63fad9f772522cb0ac95d",
+      "igual_ao_registro_anterior": true
+    },
+    {
+      "arquivo": "03-dicionarios/Ernest Klein - etymological dictionary of the hebrew language.pdf",
+      "sha256": "a25a3a3fc3b92639b8356aedee77c6b3fd22c34ae8b5f882dbc0bcd830a05080",
+      "igual_ao_registro_anterior": true
+    },
+    {
+      "arquivo": "03-dicionarios/The dictionary of classical Hebrew (Clines, David J. A. etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "sha256": "ea1513160c8d6f79934ad4fb8c522b7328ef6a25b5470e212a312473d7b1f0bd",
+      "igual_ao_registro_anterior": true
+    },
+    {
+      "arquivo": "03-dicionarios/The Dictionary of Classical Hebrew Sameh-Pe (David J. A. Clines) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "sha256": "407495021b295b5c6cc44fe32fed32087e5f84761e64f36006aca0403f6f8177",
+      "igual_ao_registro_anterior": true
+    }
+  ],
+  "conferencias": [
+    "releitura do original local",
+    "rascunho independente preservado antes do apoio",
+    "comparação posterior com apoio inglês",
+    "colação localizada com variantes de sentido anotadas"
+  ],
+  "limite": "Verificações estruturais e inventário de letras não constituem aprovação filológica; dúvidas reservadas ao projeto de revisão.",
+  "total_I_VII": {
+    "linhas_textuais": 182,
+    "registros": 184,
+    "marcadores": 57,
+    "linhas_duvidosas": 52,
+    "IDs_revisao": 57,
+    "IDs_unicos": 57
+  },
+  "indice_e_ancoras_conferidos": true
+}

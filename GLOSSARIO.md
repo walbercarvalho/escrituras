@@ -79,3 +79,30 @@ Data: 05/12/2026. Formas propostas em uso, sujeitas à revisão; aprovação de 
 - שפטים: juízos em V,12 após o cancelamento de מ na fonte; Klein שפט p. 675 / PDF 691. Não repor a letra silenciosamente.
 - אדם em IV,23: ser humano [?], com Adam como alternativa; Klein p. 7 / PDF 23. Não se fixa uma leitura pessoal por comparação com o inglês.
 - Novos contextos em dúvida, sem forma definitiva: לאמת em IV,6; מדת הדר em IV,8; רחוב נפש em IV,9; הויות em IV,13; בד בבד em IV,16.25; לנצח em IV,19; מבני איש e מתכמי em IV,20; משובים em V,2; טהרת em V,13. Referências e alternativas nas notas e no índice de revisão.
+
+## Lote VI-VII de 1QS, 05/12/2026
+
+Proposta de termo preservado, ainda sujeita à revisão filológica:
+
+| Original | Língua | Transliteração | Forma no texto | Sentido contextual | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|---|
+| מבקר | hebraico | məvaqqēr, vocalização convencional de particípio Piel | mevaqqer (מבקר, o que examina) | Função de exame/supervisão; em VI,12 sobre os muitos, em VI,20 sobre o trabalho | 1QS VI,12 | Klein בקר p. 81 / PDF 97 | A página documenta buscar/examinar, não toda a instituição. A exceção ao consentimento em VI,11 continua [?]. |
+
+Termos de tradução, sem instituir transliterações novas:
+
+| Original | Português adotado | Passagens | Consulta e condição |
+|---|---|---|---|
+| הרבים / רבים | os muitos / muitos | VI-VII, desde VI,1 | Klein רב p. 601 / PDF 617. Assembleia no contexto; não confundir com רוב, maioria em VI,19. |
+| ממון | dinheiro | VI,2 | Klein p. 352 / PDF 368; riqueza também é possível. Não atribuir ao termo a etimologia proposta de depósito. |
+| תירוש | mosto | VI,4-6 | Klein p. 701 / PDF 717; não fixa teor alcoólico. |
+| משקה | bebida | VI,20; VII,20 | Klein p. 394 / PDF 410. Distinta de טהרה, que o copista substituiu por bebida em VII,20. |
+| ענש | penalizar; passivo ser penalizado | VI,25.27; VII | Klein p. 477-478 / PDF 493-494. A pena da passagem decide se há redução de alimento, afastamento ou outro procedimento. |
+| תכון | posição, na ordenação dos participantes | VI,4.8-11.22; VII,21 | Continuação contextual da ordenação já registrada; não mera escolha de sinônimo. |
+| טהרה | pureza [?], nos contextos técnicos assinalados | VI,16.25; VII,3.16.19.25 | Klein p. 240 / PDF 256. Refeição/alimento puro é interpretação possível, mantida em nota. |
+| יסוד | fundamento [?] | VI,26; VII,17-18 | Klein p. 260 / PDF 276. Posição ou base institucional são possibilidades, não substituições gerais do sentido. |
+| אנוש | gravemente enfermo, no contexto de nudez | VII,12 | Klein p. 39 / PDF 55: adjetivo grave/incurável/mortal, distinto do coletivo humano homógrafo. |
+| פוח | com roupas esfarrapadas [?] | VII,14 | Klein p. 496 / PDF 512, adjetivo específico; retirada a hipótese esvoaçando. O contexto histórico continua revisável. |
+| רכיל / רכל | maledicência / andar em maledicência | VII,15-16 | Klein p. 618 / PDF 634. Manter a distinção entre companheiro e os muitos. |
+| גורל | lote | VI,16.18.22 e conexões | Conserva a forma já usada nas colunas anteriores; sorte no rascunho inicial foi corrigida. |
+
+Sem sentido definitivo: יפות em VI,7; באמרות em VI,26; a fórmula da mão e לוא em VI,27; להבעת em VII,1; על נפשו em VII,3; יצחה em VII,4; במרום em VII,5; יתרמה em VII,6; ברושו em VII,7; correção editorial והנום em VII,11; לשוח em VII,15; limite dos dez anos em VII,22. Ver notas e REVISAO-PENDENTE.md. Ruach segue a entrada anterior; não houve nova consulta de seu verbete neste lote.

@@ -1,0 +1,420 @@
+{
+  "material": "Serekh haYachad (Regra da Comunidade), 1QS",
+  "unidade": "VI",
+  "edicao": "García Martínez e Tigchelaar, The Dead Sea Scrolls Study Edition, segunda edição, 1999",
+  "paginas_impressas": [
+    82,
+    84
+  ],
+  "paginas_pdf": [
+    107,
+    109
+  ],
+  "linhas": [
+    {
+      "numero": 1,
+      "original": "ישא עליו עוון וגם אל יביא איש על רעהו דבר לפני הרבים אשר לוא בתוכחת לפני עדים ב{.}אלה",
+      "analise": "ישא: נשא Qal imperfeito 3ms, carregar culpa, continuação de V,26. וגם אל יביא: בוא Hiphil volitivo negativo, não apresentar acusação. איש על רעהו דבר: homem, contra seu companheiro, assunto. לפני הרבים: diante dos muitos, assembleia. אשר לוא בתוכחת לפני עדים: relativa elíptica, não [houve] repreensão perante testemunhas; יכח substantivo תוכחת. ב{.}אלה: início da regra seguinte, com alef supralinear.",
+      "portugues": "carregará culpa por causa dele. E também nenhum homem apresentará contra seu companheiro um assunto diante dos muitos que não [tenha levado] em repreensão diante de testemunhas. Por estas"
+    },
+    {
+      "numero": 2,
+      "original": "יתהלכו בכול מגוריהם כול הנמצא איש את רעהו וישמעו הקטן לגדול למלאכה ולממון ויחד יואכלו",
+      "analise": "יתהלכו: הלך Hithpael imperfeito 3mp, conduzir-se. בכול מגוריהם: em todas as habitações, גור nome מגור. כול הנמצא: מצא Niphal particípio, cada um que se encontra; איש את רעהו: cada homem com seu companheiro. וישמעו: שמע Qal plural seguido de הקטן לגדול, singular distributivo, menor ao maior. למלאכה ולממון: trabalho e riqueza/dinheiro. ויחד יואכלו: אכל Qal plural, comer juntos.",
+      "portugues": "se conduzirão em todas as suas habitações, todos os que se encontram, cada homem com seu companheiro. E obedecerão, o menor ao maior, quanto ao trabalho e ao dinheiro. E juntos comerão,"
+    },
+    {
+      "numero": 3,
+      "original": "ויחד יברכו {לה}ויחד יועצו ובכול מקום אשר יהיה שם עשרה אנשים מעצת החיד (היחד) אל ימש מאתם איש",
+      "analise": "ויחד יברכו: ברך Piel imperfeito plural, bendizer juntos. {לה} cancelado. ויחד יועצו: יעץ Niphal, deliberar juntos. ובכול מקום אשר יהיה שם: היה Qal, locativa. עשרה אנשים מעצת: dez homens do conselho. החיד corrigido editorialmente היחד. אל ימש מאתם איש: מוש Qal volitivo, não se afastar deles um homem, completa na linha 4.",
+      "portugues": "e juntos bendirão, e juntos deliberarão. E em todo lugar onde houver dez homens do conselho da comunidade, não se afastará deles um homem"
+    },
+    {
+      "numero": 4,
+      "original": "כוהן ואיש כתכונו ישבו לפניו וכן ישאלו לעצתם לכול דבר והיה כיא יערוכו השול{}חן לאכול או התירוש",
+      "analise": "כוהן: sacerdote, aposto de איש. ואיש כתכונו ישבו לפניו: cada um segundo sua posição, ישב Qal plural distributivo. וכן ישאלו לעצתם לכול דבר: שאל Qal plural passivo contextual, serão consultados para seu conselho sobre cada assunto. והיה כיא יערוכו: היה + ערך Qal plural, quando dispuserem. השול{}חן: mesa, apagamento interno sem letras recuperadas. לאכול או התירוש: אכל infinitivo; mosto como objeto da ação seguinte.",
+      "portugues": "sacerdote. E se sentarão diante dele, cada homem segundo sua posição, e assim serão consultados para seu conselho sobre todo assunto. E quando dispuserem a mesa para comer ou o mosto"
+    },
+    {
+      "numero": 5,
+      "original": "לשתות הכוהן ישלח ידו לרשונה להברך בראשית הלחם <או התירוש לשתות הכוהן ישלח ידו לרשונה",
+      "analise": "לשתות: שתה infinitivo completa mosto da linha 4. הכוהן ישלח ידו לרשונה: שלח Qal, sacerdote estenderá sua mão primeiro. להברך: ברך forma de infinitivo particular, bendizer. בראשית הלחם: começo/primeira porção do pão, ראשית construto. Repetição de או התירוש até VI,6 entre sinais de exclusão proposta pelos editores, não cancelamento do copista; preservar no português.",
+      "portugues": "para beber, o sacerdote estenderá sua mão primeiro para bendizer a primeira porção do pão, ou o mosto para beber, o sacerdote estenderá sua mão primeiro"
+    },
+    {
+      "numero": 6,
+      "original": "להברך בראשית הלחם> והתירוש ואל ימש במקום אשר יהיו שם העשרה איש דורש בתורה יומם ולילה",
+      "analise": "להברך בראשית הלחם: conclusão da repetição. והתירוש: segundo objeto da bênção, ligado ao pão. ואל ימש במקום: מוש volitivo negativo, não faltar no lugar. אשר יהיו שם העשרה: dez, sujeito plural. איש דורש בתורה: דרש Qal particípio, homem que investiga a instrução. יומם ולילה: de dia e de noite; não acrescentar oração independente.",
+      "portugues": "para bendizer a primeira porção do pão e o mosto. E não faltará, no lugar onde estiverem os dez, um homem que investigue a instrução de dia e de noite,"
+    },
+    {
+      "numero": 7,
+      "original": "תמיד על יפות איש לרעהו והרבים ישקודו ביחד את שלישית כול לילות השנה לקרוא בספר ולדרוש משפט",
+      "analise": "תמיד: advérbio, continuamente. על יפות איש לרעהו: locução difícil; possível alternância, יפות a consultar, não derivar do adjetivo יפה sem evidência. והרבים ישקודו ביחד: שקד Qal plural, vigiar/empenhar-se juntos. את שלישית כול לילות השנה: porção temporal, terça parte de todas as noites do ano. לקרוא בספר ולדרוש משפט: קרא/דרש infinitivos, ler no livro e investigar juízo.",
+      "portugues": "continuamente, por turnos [?], um homem em lugar de seu companheiro. E os muitos velarão juntos a terça parte de todas as noites do ano, para ler no livro e investigar o juízo"
+    },
+    {
+      "numero": 8,
+      "original": "ולברך ביחד vacat {ה}וזה הסרך למושב הרבים איש בתכונו הכוהנים ישבו לרשונה והזקנים בשנית ושאר",
+      "analise": "ולברך ביחד: ברך Piel infinitivo, bendizer juntos, fecha a vigília. {ה} cancelado antes de וזה. וזה הסרך למושב הרבים: frase nominal, regra para a sessão dos muitos. איש בתכונו: cada homem em sua posição. הכוהנים ישבו לרשונה והזקנים בשנית: ישב Qal plural, sacerdotes primeiro, anciãos em segundo. ושאר: restante, continua.",
+      "portugues": "e bendizer juntos. E esta é a regra para a sessão dos muitos, cada homem em sua posição. Os sacerdotes se sentarão primeiro, e os anciãos em segundo, e o restante"
+    },
+    {
+      "numero": 9,
+      "original": "כול העם ישבו איש בתכונו וכן ישאלו למשפט ולכול עצה ודבר אשר יהיה לרבים להשיב איש את מדעו",
+      "analise": "כול העם: todo o povo, completa restante. ישבו איש בתכונו: ישב plural distributivo. וכן ישאלו למשפט ולכול עצה ודבר: שאל plural, consulta para juízo e todo conselho/assunto. אשר יהיה לרבים: relativa, que houver para os muitos. להשיב איש את מדעו: שוב Hiphil infinitivo, cada um apresentar seu conhecimento, מדע de ידע; completa na linha 10.",
+      "portugues": "de todo o povo se sentará, cada homem em sua posição. E assim serão consultados para o juízo e para todo conselho e assunto que houver para os muitos, para cada homem apresentar seu conhecimento"
+    },
+    {
+      "numero": 10,
+      "original": "לעצת היחד vacat אל ידבר איש בתוך דברי רעהו טרם יכלה אחיהו לדבר vacat וגם אל ידבר לפני תכונו הכתוב",
+      "analise": "לעצת היחד: ao conselho da comunidade. אל ידבר איש בתוך דברי רעהו: דבר Piel volitivo negativo, não falar durante as palavras do companheiro. טרם יכלה אחיהו לדבר: כלה Piel imperfeito, antes de o irmão concluir; דבר Piel infinitivo. וגם אל ידבר לפני תכונו הכתוב: לא proibição, לפני precedência, כתב Qal particípio passivo, posição registrada, continua.",
+      "portugues": "ao conselho da comunidade. Nenhum homem falará durante as palavras de seu companheiro, antes que seu irmão termine de falar. E também não falará antes [daquele] cuja posição [está] registrada"
+    },
+    {
+      "numero": 11,
+      "original": "לפניו האיש הנשאל ידבר בתרו ובמושב הרבים אל ידבר איש כול דבר אשר לוא להפץ (לחפץ) הרבים וכיא האיש",
+      "analise": "לפניו: diante dele, completa posição registrada. האיש הנשאל ידבר בתרו: שאל Niphal particípio, homem consultado; דבר Piel e תור com sufixo, falar em sua vez. ובמושב הרבים אל ידבר ... אשר לוא להפץ (לחפץ) הרבים: proibição, חפץ desejo, correção editorial expressa. וכיא האיש: início de condição; sintaxe suspensa até 13, possível supervisão ou ausência do supervisor.",
+      "portugues": "diante dele. O homem consultado falará em sua vez. E, na sessão dos muitos, nenhum homem falará qualquer coisa que não [seja] do desejo dos muitos, salvo [?] o homem,"
+    },
+    {
+      "numero": 12,
+      "original": "המבקר על הרבים וכול איש אשר יש אתו דבר לדבר לרבים אשר לוא במעמד האיש השואל את עצת",
+      "analise": "המבקר על הרבים: בקר Piel particípio definido, aquele que examina/supervisiona os muitos. וכול איש אשר יש אתו דבר לדבר לרבים: relativa possessiva, qualquer homem com assunto para dizer aos muitos. אשר לוא במעמד האיש השואל: ausência da posição/sessão do homem que consulta, מעמד nome de עמד e שאל particípio. את עצת: objeto de השואל, continua em 13. Relação com וכיא em 11 ambígua.",
+      "portugues": "o mevaqqer (מבקר, o que examina), sobre os muitos. E qualquer homem que tenha um assunto para dizer aos muitos, que não [esteja] na posição do homem que consulta o conselho"
+    },
+    {
+      "numero": 13,
+      "original": "היחד ועמד האיש על רגלוהי ואמר יש אתי דבר לדבר לרבים אם יומרו לו ידבר וכולה מתנדב (וכול המתנדב) מישראל",
+      "analise": "היחד: completa conselho. ועמד האיש על רגלוהי ואמר: עמד/אמר Qal perfeitos com valor normativo, levantar-se e dizer; pés com sufixo ampliado. יש אתי דבר לדבר לרבים: fala direta, tenho assunto a dizer aos muitos. אם יומרו לו ידבר: אמר Qal plural, se lhe disserem, falará. וכולה מתנדב (וכול המתנדב): correção editorial de segmentação; נדב Hithpael particípio. מישראל: origem, Yisrael.",
+      "portugues": "da comunidade, o homem se porá sobre seus pés e dirá: Tenho um assunto para dizer aos muitos. Se lhe disserem, falará. E todo o que se dispõe, de Yisrael,"
+    },
+    {
+      "numero": 14,
+      "original": "להוסיף על עצה היחד ידורשהו האיש הפקיד ברואש הרבים לשכלו ולמעשיו ואם ישיג מוסר יביאהו",
+      "analise": "להוסיף על עצה היחד: יסף Hiphil infinitivo, acrescentar-se ao conselho, grafia עצה sem construto explícito. ידורשהו האיש הפקיד ברואש הרבים: דרש imperfeito + sufixo, examinar candidato; פקיד particípio/encarregado, grafia רואש. לשכלו ולמעשיו: quanto ao entendimento e ações. ואם ישיג מוסר: נשג Hiphil, alcançar disciplina. יביאהו: בוא Hiphil, introduzir, completa em 15.",
+      "portugues": "a acrescentar-se ao conselho da comunidade, o homem encarregado à frente dos muitos o examinará quanto ao seu entendimento e às suas ações. E, se alcançar a disciplina, o introduzirá"
+    },
+    {
+      "numero": 15,
+      "original": "בברית לשוב לאמת ולסור מכול עול והבינהו בכול משפטי היחד ואחר בבואו לעמוד לפני הרבים ונשאלו",
+      "analise": "בברית לשוב לאמת ולסור מכול עול: aliança, שוב/סור infinitivos, voltar à verdade e afastar-se de injustiça. והבינהו: בין Hiphil com sufixo, instruí-lo; he supralinear incorporado. בכול משפטי היחד: todos os juízos da comunidade. ואחר בבואו לעמוד לפני הרבים: בוא/עמד infinitivos, depois quando vier apresentar-se. ונשאלו: שאל Niphal plural, consultar-se, sujeito em 16.",
+      "portugues": "na aliança, para voltar à verdade e afastar-se de toda injustiça. E o instruirá em todos os juízos da comunidade. E depois, quando vier apresentar-se diante dos muitos, serão consultados"
+    },
+    {
+      "numero": 16,
+      "original": "הכול על דבריו וכאשר יצא הגורל על עצה הרבים יקרב או ירחק ובקורבו לעצת היחד לוא יגע בטהרת",
+      "analise": "הכול על דבריו: todos acerca de seus assuntos/conduta. וכאשר יצא הגורל על עצה הרבים: יצא Qal, sair sorte conforme conselho. יקרב או ירחק: קרב/רחק, aproximação ou afastamento, aceitação ou rejeição, valor passivo contextual. ובקורבו ... לוא יגע בטהרת: קרב infinitivo com sufixo; נגע Qal negado, tocar a pureza de, tecnicismo pendente.",
+      "portugues": "todos acerca de seus assuntos. E, conforme sair o lote segundo o conselho dos muitos, será aproximado ou afastado. E, ao ser aproximado do conselho da comunidade, não tocará a pureza [?]"
+    },
+    {
+      "numero": 17,
+      "original": "הרבים עד אשר ידרושהו לרוחו ומעשו עד מולאת לו שנה תמימה וגם הואה אל יתערב בהון הרבים",
+      "analise": "הרבים: complemento de pureza. עד אשר ידרושהו לרוחו ומעשו: דרש com sufixo, examinar sua ruach e sua ação, singular מעשו preservado. עד מולאת לו שנה תמימה: מלא infinitivo, completar ano inteiro. וגם הואה אל יתערב: ערב Hithpael volitivo negativo, não se misturar. בהון הרבים: bens dos muitos; o candidato como sujeito do compartilhamento.",
+      "portugues": "dos muitos até que [o encarregado] o examine quanto à sua ruach (רוח, espírito) e à sua ação, até completar para ele um ano inteiro. E também ele não se misturará aos bens dos muitos."
+    },
+    {
+      "numero": 18,
+      "original": "ובמולאת לו שנה בתוך היחד ישאלו הרבים על דבריו לפי שכלו ומעשיו בתורה ואם יצא לו הגורל",
+      "analise": "ובמולאת לו שנה בתוך היחד: מלא infinitivo temporal, ano completo na comunidade. ישאלו הרבים על דבריו: שאל plural passivo contextual. לפי שכלו ומעשיו בתורה: segundo entendimento e ações na instrução. ואם יצא לו הגורל: יצא Qal, se lhe sair a sorte; não especificar instrumento de votação.",
+      "portugues": "E, ao completar para ele um ano dentro da comunidade, os muitos serão consultados acerca de seus assuntos, segundo seu entendimento e suas ações na instrução. E, se lhe sair o lote"
+    },
+    {
+      "numero": 19,
+      "original": "לקרוב לסוד היחד על פי הכוהנים ורוב אנשי בריתם יקר{י}בו גם את הונו ואת מלאכתו אל יד האיש",
+      "analise": "לקרוב לסוד היחד: קרב infinitivo, aproximar-se do conselho reservado. על פי הכוהנים ורוב אנשי בריתם: conforme palavra dos sacerdotes e da maioria dos homens de sua aliança; רבים não é רוב. יקר{י}בו גם את הונו ואת מלאכתו: קרב Hiphil plural, apresentar bens e trabalho, yod cancelado. אל יד האיש: à mão do homem, responsabilidade; continua.",
+      "portugues": "para aproximar-se do conselho reservado da comunidade, conforme a palavra dos sacerdotes e da maioria dos homens de sua aliança, apresentarão também seus bens e seu trabalho à mão do homem,"
+    },
+    {
+      "numero": 20,
+      "original": "המבקר {א}על מלאכת הרבים וכתבו בחשבון בידו ועל הרבים לוא יוציאנו אל יגע במשקה הרבים עד",
+      "analise": "המבקר {א}על מלאכת הרבים: בקר Piel particípio, supervisor do trabalho, alef cancelado. וכתבו בחשבון בידו: כתב Qal perfeito + objeto pronominal, registrar em conta sob sua mão. ועל הרבים לוא יוציאנו: יצא Hiphil negado, não o gastar para os muitos; objeto pode ser bens/trabalho. אל יגע במשקה הרבים: נגע volitivo e משקה nome de שקה, bebida dos muitos. עד: até, continua.",
+      "portugues": "o mevaqqer sobre o trabalho dos muitos, e [ele] o registrará em uma conta sob sua mão, mas não o gastará para os muitos. Não tocará a bebida dos muitos até"
+    },
+    {
+      "numero": 21,
+      "original": "מולאת לו שנה שנית בתוך אנשי היחד ובמולאת לו השנה השנית יפקודהו על פי הרבים ואם יצא לו",
+      "analise": "מולאת לו שנה שנית ... ובמולאת לו השנה השנית: מלא infinitivo repetido; segundo ano entre os homens, conservar repetição. יפקודהו על פי הרבים: פקד Qal com sufixo, examinar/avaliar conforme palavra dos muitos, agente singular genérico. ואם יצא לו: início da condição da sorte.",
+      "portugues": "completar para ele um segundo ano entre os homens da comunidade. E, ao completar para ele o segundo ano, [o encarregado] o avaliará conforme a palavra dos muitos. E, se lhe sair"
+    },
+    {
+      "numero": 22,
+      "original": "הגורל לקרבו ליחד יכתובהו בסרך תכונו בתוך אחיו לתורה ולמשפט ולטוהרה ולערב את הונו ויהי עצתו",
+      "analise": "הגורל לקרבו ליחד: sorte para aproximá-lo da comunidade. יכתובהו בסרך תכונו בתוך אחיו: כתב Qal com sufixo, registrá-lo na ordenação de sua posição. לתורה ולמשפט ולטוהרה: instrução, juízo, pureza; he supralinear completa טוהרה. ולערב את הונו: ערב infinitivo, misturar bens. ויהי עצתו: היה, conselho dele, yod supralinear; completa 23.",
+      "portugues": "o lote para aproximá-lo da comunidade, [o encarregado] o registrará na ordenação de sua posição entre seus irmãos, para a instrução, para o juízo e para a pureza, e para misturar seus bens. E seu conselho será"
+    },
+    {
+      "numero": 23,
+      "original": "ליחד ומשפטו vacat",
+      "analise": "ליחד ומשפטו: à comunidade e seu juízo. Frase nominal elíptica: conselho e juízo pertencerão/servirão à comunidade. vacat: espaço sem escrita, não lacuna.",
+      "portugues": "para a comunidade, e seu juízo."
+    },
+    {
+      "numero": 24,
+      "original": "vacat ואלה המשפטים אשר ישפטו בם במדרש יחד על פי הדברים אם ימצא בם איש אשר ישקר",
+      "analise": "ואלה המשפטים אשר ישפטו בם: משפט plural; שפט imperfeito plural, normas segundo as quais julgarão. במדרש יחד: דרש nome מדרש, investigação/sessão de estudo da comunidade, sentido institucional a conferir. על פי הדברים: conforme os assuntos/palavras. אם ימצא בם איש אשר ישקר: מצא Niphal e שקר Piel, se encontrado alguém mentindo, continua.",
+      "portugues": "E estes são os juízos pelos quais julgarão na investigação da comunidade [?], conforme os assuntos. Se for encontrado entre eles um homem que minta"
+    },
+    {
+      "numero": 25,
+      "original": "בהון והואה יודע ויבדילהו מתוך טהרת רבים שנה אחת ונענשו את רביעית לחמו ואשר ישוב את",
+      "analise": "בהון והוא יודע: acerca de bens, ידוע/ידע particípio ativo grafia יודע, sabendo. ויבדילהו מתוך טהרת רבים שנה אחת: בדל Hiphil com sufixo, separar da pureza por um ano. ונענשו את רביעית לחמו: ענש Niphal com acusativo da penalidade, quarta parte do pão, não duração do jejum. ואשר ישוב את: שוב imperfeito, responder, não conversão; objeto na linha seguinte.",
+      "portugues": "acerca de bens, sabendo, [o encarregado] o separará da pureza [?] dos muitos por um ano, e será penalizado em um quarto de seu pão. E aquele que responder ao"
+    },
+    {
+      "numero": 26,
+      "original": "רעהו בקשי עורף ידבר בקוצר אפים לפרוע את יסוד עמיתו באמרות את פי רעהו הכתוב לפנוהי",
+      "analise": "רעהו בקשי עורף: companheiro com dureza de nuca. ידבר בקוצר אפים: דבר Piel; קוצר de קצר + אפים dual, brevidade de fôlego/narinas, ira impaciente. לפרוע את יסוד עמיתו: פרע infinitivo, desfazer perturbar fundamento/posição do próximo. באמרות את פי רעהו הכתוב לפנוהי: אמר nome no plural; פי autoridade de quem tem precedência, sintaxe difícil a marcar.",
+      "portugues": "seu companheiro com dureza de nuca, falar com impaciência para desfazer o fundamento [?] de seu próximo, rebelando-se [?] contra a palavra de seu companheiro registrado antes dele,"
+    },
+    {
+      "numero": 27,
+      "original": "[וה]ושיעה ידו לוא ונ{א}נעש שנה אח[ת … וא]שר יזכיר דבר בשם הנכבד על כול ה.[…]",
+      "analise": "[וה]ושיעה ידו לוא: ישע Hiphil, mão não salvou, reconstrução parcial; leitura idiomática a consultar. ונ{א}נעש: forma irregular/correção, contexto sugere ענש mas ordem consonantal não normalizada. שנה אח[ת ... וא]שר: um ano, parcialmente reconstruído e lacuna. יזכיר דבר בשם הנכבד על כול ה.[...]: זכר Hiphil, mencionar palavra por nome honrado acima de todo..., raiz כבד Niphal particípio; continua VII,1.",
+      "portugues": "[e] sua mão trouxer salvação para ele [?], será penalizado por [um] ano [...] [e a]quele que mencionar uma palavra pelo nome honrado acima de todo o [...]"
+    }
+  ],
+  "fase": "rascunho conferido, com dúvidas abertas",
+  "notas": [
+    {
+      "id": "N1",
+      "linhas": "VI,1",
+      "texto": "Continuação de V,26: לוא antes da quebra de coluna nega ישא. O início isolado de VI não é afirmação de que se deve carregar culpa. A ligação com repreensão diante de testemunhas foi conservada sem acrescentar uma etapa processual detalhada."
+    },
+    {
+      "id": "N2",
+      "linhas": "VI,1-3",
+      "texto": "הרבים é os muitos, designação da assembleia no contexto; רוב em VI,19 é maioria. Klein p. 601 / PDF 617. ממון fica dinheiro, Klein p. 352 / PDF 368. As formas singular menor/maior podem indicar idade ou posição; não acrescentei um dos critérios."
+    },
+    {
+      "id": "N3",
+      "linhas": "VI,3-4",
+      "texto": "A fonte imprime החיד e propõe היחד, comunidade; a proposta foi usada no português e a grafia ficou no original. Em השול{}חן as chaves são apagamento sem conteúdo legível, não uma lacuna reconstruída pelo tradutor."
+    },
+    {
+      "id": "N4",
+      "linhas": "VI,4-6",
+      "texto": "תירוש: mosto, Klein p. 701 / PDF 717. A sequência repetida em VI,5-6 está entre sinais de exclusão proposta pelos editores. Ela foi traduzida inteira, conforme a regra de preservar a repetição do testemunho. Não é cancelamento do copista. A bênção toma a primeira porção do pão e o mosto; o rascunho inicialmente repetia do mosto e foi corrigido."
+    },
+    {
+      "id": "N5",
+      "linhas": "VI,7",
+      "texto": "יפות: por turnos [?]. A busca no Klein p. 262 / PDF 278 não confirmou esse sentido. O paralelismo um homem a seu companheiro favorece alternância, também interpretada pelo apoio, mas não constitui identificação lexical segura. Não derivei turnos do sentido beleza. A terça parte refere-se às noites; não atribuí uma duração em horas."
+    },
+    {
+      "id": "N6",
+      "linhas": "VI,8-11",
+      "texto": "תכון conserva posição neste contexto de ordem dos participantes, conforme o registro do glossário. Em VI,10-11 a posição registrada antes dele é interpretada como a de outro participante; [daquele] e [está] tornam explícita a elipse portuguesa. O rascunho dizia antes de sua posição, formulação que encobria a relação entre pessoas."
+    },
+    {
+      "id": "N7",
+      "linhas": "VI,12",
+      "texto": "מבקר: mevaqqer, o que examina, proposto como nome da função. בקר Piel buscar/examinar, Klein p. 81 / PDF 97. O texto distingue o mevaqqer dos muitos em VI,12 e o do trabalho em VI,20; não afirmei que sejam necessariamente duas pessoas nem uma única função idêntica."
+    },
+    {
+      "id": "N8",
+      "linhas": "VI,11-13",
+      "texto": "Salvo [?] interpreta וכיא como exceção ao consentimento para falar. O manuscrito não traz אם nessa sequência. Alternativas: ligação explicativa ou condicional com o homem encarregado. O apoio entende exceção. O rascunho E quando... tratava a continuação como frase suspensa e foi substituído por esta proposta marcada. Em VI,12 במעמד foi corrigido de ausência do homem para não estar na posição de quem consulta; não se exige que o encarregado esteja ausente."
+    },
+    {
+      "id": "N9",
+      "linhas": "VI,13-15",
+      "texto": "וכולה מתנדב recebe a segmentação editorial וכל המתנדב, preservada no original junto da forma impressa. להוסיף: acrescentar-se, não introduzir um segundo grupo. ישיג מוסר permanece alcançar a disciplina, sem substituir silenciosamente por ser aprovado. והבינהו contém he acrescentado acima da linha, incorporado entre waw e bet."
+    },
+    {
+      "id": "N10",
+      "linhas": "VI,16-21",
+      "texto": "גורל mantém lote, como nas colunas anteriores e no glossário; sorte foi retirada do rascunho por consistência. O texto menciona exame, sacerdotes e maioria, mas não descreve o mecanismo do lote. Não acrescentei urna, voto ou sorteio material."
+    },
+    {
+      "id": "N11",
+      "linhas": "VI,16-17",
+      "texto": "Pureza [?] para טהרת: Klein p. 240 / PDF 256 registra pureza/purificação. O apoio interpreta alimento puro, plausível com tocar e com a bebida de VI,20. Conservo o termo mais próximo e a dúvida quanto à metonímia; não confundir com ausência de contato físico entre pessoas. רוח segue ruach, consulta já documentada no Klein p. 610 / PDF 626; מעשו está no singular, sua ação."
+    },
+    {
+      "id": "N12",
+      "linhas": "VI,18-20",
+      "texto": "Após um ano, bens e trabalho são confiados ao mevaqqer e registrados; ainda não são gastos para os muitos. פי fica palavra, mão exprime encargo. משקה é bebida, Klein p. 394 / PDF 410; não traduzi como pureza. O original não nomeia o indivíduo que realiza todos os atos. [Ele] é suplemento de sujeito, não identificação histórica."
+    },
+    {
+      "id": "N13",
+      "linhas": "VI,21-23",
+      "texto": "פקד: avaliar, conforme a variação contextual já justificada no glossário. A repetição do segundo ano permanece. O he supralinear completa טוהרה em VI,22; o yod completa ויהי. O conselho e o juízo do admitido passam a ser para a comunidade; não acrescentei direito a voto."
+    },
+    {
+      "id": "N14",
+      "linhas": "VI,1-13",
+      "texto": "Colação localizada: 4Q258 II,6-10 e III,1-4, p. 520,522 / PDF 545,547; 4Q256 XI,5-13, p. 514 / PDF 539; 4Q263,1-5, p. 542,544 / PDF 567,569. Em 4Q258 II,9-10, pão e mosto aparecem sem a longa repetição de 1QS VI,5-6, mas há lacunas: isso não prova sozinho que a frase toda faltasse no rolo. A repetição não foi suprimida em 1QS. O paralelo de 4Q258 III,2 conserva וכי האיש המבקר, sem resolver a exceção da N8. 4Q256 XI é muito fragmentário para preencher as elipses do admitido."
+    },
+    {
+      "id": "N15",
+      "linhas": "VI,23-25",
+      "texto": "4Q261 fragmento 3,1-4, p. 540 / PDF 565, preserva a transição entre conselho/juízo e mentira sobre bens, com exclusão por um ano e pena na quarta parte, esta continuando fora do fragmento preservado. A sequência ajuda a localizar o regulamento; partes entre colchetes são restaurações da edição, não palavras asseguradas pelo fragmento."
+    },
+    {
+      "id": "N16",
+      "linhas": "VI,24",
+      "texto": "Investigação da comunidade [?] para מדרש יחד: Klein p. 321 / PDF 337 dá estudo/exposição. O contexto é de julgamento e exame comunitário, não necessariamente escola ou comentário de Escritura. Alternativas: sessão de exame ou investigação. O apoio escolhe exame; a função institucional precisa de revisão."
+    },
+    {
+      "id": "N17",
+      "linhas": "VI,25",
+      "texto": "A exclusão da pureza [?] mantém a questão técnica de N11. ענש, Klein p. 477-478 / PDF 493-494: punir/multar. Um quarto do pão é objeto da penalidade, não ordem para jejuar um quarto do ano. Não atribuí às demais penas a mesma redução sem indicação no texto."
+    },
+    {
+      "id": "N18",
+      "linhas": "VI,26",
+      "texto": "Desfazer o fundamento [?] traduz לפרוע את יסוד עמיתו. Klein פרע p. 531 / PDF 547 e יסוד p. 260 / PDF 276: perturbar/desordenar e fundamento. Possibilidades contextuais: abalar a posição do próximo, a relação entre os dois ou a autoridade institucional. A leitura não é segura. קוצר אפים: impaciência, literal brevidade de narinas/fôlego; Klein קוצר p. 590 / PDF 606 ilustra construção com רוח, não prova esta locução sozinho."
+    },
+    {
+      "id": "N19",
+      "linhas": "VI,26",
+      "texto": "Rebelando-se [?] para באמרות: proposta de ligação a מרה, com grafia/forma particular; Klein p. 383 / PDF 399, rebelar-se. A primeira análise relacionava a אמר, palavras, mas a construção את פי e o contexto de precedência favorecem oposição à ordem. פי pode ser boca/fala/ordem, Klein p. 495 / PDF 511. Original não foi emendado; palavras continua alternativa."
+    },
+    {
+      "id": "N20",
+      "linhas": "VI,27",
+      "texto": "[E] sua mão trouxer salvação para ele [?]: ישע Hiphil salvar/ajudar, Klein p. 266 / PDF 282; יד mão/poder, p. 254 / PDF 270. Esta proposta lê לוא como dativo לו com grafia plena; o apoio entende agir por conta própria. Alternativa importante: לוא negativo, sua mão não o salvar. Não explicitei a interpretação jurídica no corpo. A forma irregular ונ{א}נעש foi conservada no original, traduzida penalizado pelo contexto e pela consulta de ענש. [Um] traduz אח[ת], numeral parcialmente restaurado; [...] continua lacuna. [E a]quele e [e] correspondem a restaurações, não certeza sobre letras perdidas. O nome honrado continua em VII,1; o rolo não escreve YHWH aqui."
+    }
+  ],
+  "consultas_lexicais": [
+    {
+      "termos": "רבים / רב / רוב",
+      "paginas_pdf": [
+        617
+      ],
+      "ocorrencias": "VI,1-2.8-12.19; VII",
+      "resultado": "Muitos é o coletivo da assembleia; רוב em VI,19 é maioria, não o mesmo substantivo. Klein p. 601."
+    },
+    {
+      "termos": "ממון",
+      "paginas_pdf": [
+        368
+      ],
+      "ocorrencias": "VI,2",
+      "resultado": "Riqueza/dinheiro, p. 352. A hipótese etimológica de depósito não foi transportada ao texto."
+    },
+    {
+      "termos": "תירוש",
+      "paginas_pdf": [
+        717
+      ],
+      "ocorrencias": "VI,4-6",
+      "resultado": "Mosto/vinho novo, p. 701. Não determina sozinho fermentação ou teor alcoólico."
+    },
+    {
+      "termos": "יפות",
+      "paginas_pdf": [
+        278
+      ],
+      "ocorrencias": "VI,7",
+      "resultado": "Busca negativa, p. 262: formas dessa seção ligadas a beleza, respiração e brilho não comprovam turnos. A proposta contextual permanece [?]."
+    },
+    {
+      "termos": "בקר / מבקר",
+      "paginas_pdf": [
+        97
+      ],
+      "ocorrencias": "VI,12.20",
+      "resultado": "בקר Piel buscar/examinar; substantivação contextual mevaqqer, p. 81. A página não descreve todo o cargo de 1QS."
+    },
+    {
+      "termos": "טהרה / טהר",
+      "paginas_pdf": [
+        256
+      ],
+      "ocorrencias": "VI,16.22.25; VII,3.16.19.25",
+      "resultado": "Pureza/purificação, p. 240. O verbete não estabelece a metonímia alimento puro; conservar a dúvida técnica."
+    },
+    {
+      "termos": "משקה",
+      "paginas_pdf": [
+        410
+      ],
+      "ocorrencias": "VI,20; VII,20",
+      "resultado": "Bebida, p. 394, distinta de pureza. A correção do copista em VII,20 confirma que não se devem igualar as palavras."
+    },
+    {
+      "termos": "מדרש",
+      "paginas_pdf": [
+        337
+      ],
+      "ocorrencias": "VI,24",
+      "resultado": "Estudo/exposição, p. 321. Investigação comunitária ou sessão de exame são possibilidades contextuais não resolvidas."
+    },
+    {
+      "termos": "ענש",
+      "paginas_pdf": [
+        493,
+        494
+      ],
+      "ocorrencias": "VI,25.27; VII",
+      "resultado": "Família e verbo, p. 477-478; punir/multar. Penalizado não pressupõe pena corporal ou monetária em cada ocorrência."
+    },
+    {
+      "termos": "קצר / קוצר",
+      "paginas_pdf": [
+        605,
+        606
+      ],
+      "ocorrencias": "VI,26",
+      "resultado": "Curto/brevidade, p. 589-590; o verbete de קוצר exemplifica impaciência com רוח, não com אפים. A aplicação a קוצר אפים depende do contexto."
+    },
+    {
+      "termos": "פרע",
+      "paginas_pdf": [
+        547
+      ],
+      "ocorrencias": "VI,26",
+      "resultado": "Soltar/perturbar/desordenar, p. 531. Outro homógrafo significa pagar/retribuir; não confundi-los no contexto do fundamento."
+    },
+    {
+      "termos": "יסוד",
+      "paginas_pdf": [
+        276
+      ],
+      "ocorrencias": "VI,26; VII,17-18",
+      "resultado": "Base/fundamento, p. 260. Estatuto de membro ou estrutura da comunidade são interpretações, não definições demonstradas pelo verbete."
+    },
+    {
+      "termos": "מרה / מרום",
+      "paginas_pdf": [
+        399,
+        400
+      ],
+      "ocorrencias": "VI,26; VII,5",
+      "resultado": "Rebelar-se e altura, p. 383; derivados de rebeldia p. 384. Relação de אמרות com מרה e alcance de מרום continuam marcados."
+    },
+    {
+      "termos": "פה / פי",
+      "paginas_pdf": [
+        511
+      ],
+      "ocorrencias": "VI,26",
+      "resultado": "Boca/fala/ordem, p. 495. Palavra pode exprimir a autoridade do companheiro sem acrescentar um cargo."
+    },
+    {
+      "termos": "יד",
+      "paginas_pdf": [
+        270
+      ],
+      "ocorrencias": "VI,27; VII,8",
+      "resultado": "Mão/poder, p. 254; permite investigar força ou capacidade, sem provar a fórmula jurídica de VI,27."
+    },
+    {
+      "termos": "ישע",
+      "paginas_pdf": [
+        282
+      ],
+      "ocorrencias": "VI,27",
+      "resultado": "Hiphil salvar/ajudar, p. 266. Não decide se לוא nega ou representa o dativo לו nesta passagem."
+    }
+  ],
+  "apoio_comparado": true,
+  "apoio_paginas_pdf": [
+    108,
+    110
+  ],
+  "colacao": "Localizada: 4Q256 XI; 4Q258 II-III; 4Q263; 4Q261 fragmento 3",
+  "estado": "rascunho"
+}

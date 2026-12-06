@@ -75,3 +75,5 @@ Atualização complementar de F27, 05/12/2026: Walber informou novo arquivo na p
 F29. Uso imediato das fontes recebidas, instrução direta de Walber em 05/12/2026: "use agora as fontes que me pediu". Aplicar os volumes II e VI do DCH às questões que motivaram o pedido, documentando consultas e resultados. A instrução não revoga a F28 nem significa aprovação filológica das propostas produzidas.
 
 F30. Continuação autorizada por Walber em 05/12/2026: "siga em frente", reiterado por "continue" durante a execução. Continuar a Regra da Comunidade no testemunho 1QS, com o estilo da F26 e as dúvidas da F28. O agente executou um lote de duas unidades, IV e V, dentro do limite de até cinco; isso não é nova escolha de livro nem aprovação das interpretações pendentes.
+
+Atualização de execução da F30, 05/12/2026: Walber reiterou "siga". Executado outro lote de duas unidades do mesmo testemunho, VI e VII, iniciado em 05/12 e concluído em 06/12/2026, mantendo F26 e F28. A continuação não aprova as interpretações nem decide a organização do HTML.

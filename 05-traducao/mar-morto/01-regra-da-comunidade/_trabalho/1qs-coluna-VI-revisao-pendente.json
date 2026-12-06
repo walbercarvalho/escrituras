@@ -1,0 +1,98 @@
+[
+  {
+    "id": "1QS-VI-01",
+    "testemunho": "1QS",
+    "coluna": "VI",
+    "linha": 7,
+    "original": "תמיד על יפות איש לרעהו והרבים ישקודו ביחד את שלישית כול לילות השנה לקרוא בספר ולדרוש משפט",
+    "proposta_portuguesa": "continuamente, por turnos [?], um homem em lugar de seu companheiro. E os muitos velarão juntos a terça parte de todas as noites do ano, para ler no livro e investigar o juízo",
+    "nota": "N5",
+    "motivo": "יפות: por turnos [?]. A busca no Klein p. 262 / PDF 278 não confirmou esse sentido. O paralelismo um homem a seu companheiro favorece alternância, também interpretada pelo apoio, mas não constitui identificação lexical segura. Não derivei turnos do sentido beleza. A terça parte refere-se às noites; não atribuí uma duração em horas.",
+    "arquivo": "05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VI.md",
+    "estado": "revisão futura, outro projeto de Walber"
+  },
+  {
+    "id": "1QS-VI-02",
+    "testemunho": "1QS",
+    "coluna": "VI",
+    "linha": 11,
+    "original": "לפניו האיש הנשאל ידבר בתרו ובמושב הרבים אל ידבר איש כול דבר אשר לוא להפץ (לחפץ) הרבים וכיא האיש",
+    "proposta_portuguesa": "diante dele. O homem consultado falará em sua vez. E, na sessão dos muitos, nenhum homem falará qualquer coisa que não [seja] do desejo dos muitos, salvo [?] o homem,",
+    "nota": "N8",
+    "motivo": "Salvo [?] interpreta וכיא como exceção ao consentimento para falar. O manuscrito não traz אם nessa sequência. Alternativas: ligação explicativa ou condicional com o homem encarregado. O apoio entende exceção. O rascunho E quando... tratava a continuação como frase suspensa e foi substituído por esta proposta marcada. Em VI,12 במעמד foi corrigido de ausência do homem para não estar na posição de quem consulta; não se exige que o encarregado esteja ausente.",
+    "arquivo": "05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VI.md",
+    "estado": "revisão futura, outro projeto de Walber"
+  },
+  {
+    "id": "1QS-VI-03",
+    "testemunho": "1QS",
+    "coluna": "VI",
+    "linha": 16,
+    "original": "הכול על דבריו וכאשר יצא הגורל על עצה הרבים יקרב או ירחק ובקורבו לעצת היחד לוא יגע בטהרת",
+    "proposta_portuguesa": "todos acerca de seus assuntos. E, conforme sair o lote segundo o conselho dos muitos, será aproximado ou afastado. E, ao ser aproximado do conselho da comunidade, não tocará a pureza [?]",
+    "nota": "N11",
+    "motivo": "Pureza [?] para טהרת: Klein p. 240 / PDF 256 registra pureza/purificação. O apoio interpreta alimento puro, plausível com tocar e com a bebida de VI,20. Conservo o termo mais próximo e a dúvida quanto à metonímia; não confundir com ausência de contato físico entre pessoas. רוח segue ruach, consulta já documentada no Klein p. 610 / PDF 626; מעשו está no singular, sua ação.",
+    "arquivo": "05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VI.md",
+    "estado": "revisão futura, outro projeto de Walber"
+  },
+  {
+    "id": "1QS-VI-04",
+    "testemunho": "1QS",
+    "coluna": "VI",
+    "linha": 24,
+    "original": "vacat ואלה המשפטים אשר ישפטו בם במדרש יחד על פי הדברים אם ימצא בם איש אשר ישקר",
+    "proposta_portuguesa": "E estes são os juízos pelos quais julgarão na investigação da comunidade [?], conforme os assuntos. Se for encontrado entre eles um homem que minta",
+    "nota": "N16",
+    "motivo": "Investigação da comunidade [?] para מדרש יחד: Klein p. 321 / PDF 337 dá estudo/exposição. O contexto é de julgamento e exame comunitário, não necessariamente escola ou comentário de Escritura. Alternativas: sessão de exame ou investigação. O apoio escolhe exame; a função institucional precisa de revisão.",
+    "arquivo": "05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VI.md",
+    "estado": "revisão futura, outro projeto de Walber"
+  },
+  {
+    "id": "1QS-VI-05",
+    "testemunho": "1QS",
+    "coluna": "VI",
+    "linha": 25,
+    "original": "בהון והואה יודע ויבדילהו מתוך טהרת רבים שנה אחת ונענשו את רביעית לחמו ואשר ישוב את",
+    "proposta_portuguesa": "acerca de bens, sabendo, [o encarregado] o separará da pureza [?] dos muitos por um ano, e será penalizado em um quarto de seu pão. E aquele que responder ao",
+    "nota": "N17",
+    "motivo": "A exclusão da pureza [?] mantém a questão técnica de N11. ענש, Klein p. 477-478 / PDF 493-494: punir/multar. Um quarto do pão é objeto da penalidade, não ordem para jejuar um quarto do ano. Não atribuí às demais penas a mesma redução sem indicação no texto.",
+    "arquivo": "05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VI.md",
+    "estado": "revisão futura, outro projeto de Walber"
+  },
+  {
+    "id": "1QS-VI-06",
+    "testemunho": "1QS",
+    "coluna": "VI",
+    "linha": 26,
+    "original": "רעהו בקשי עורף ידבר בקוצר אפים לפרוע את יסוד עמיתו באמרות את פי רעהו הכתוב לפנוהי",
+    "proposta_portuguesa": "seu companheiro com dureza de nuca, falar com impaciência para desfazer o fundamento [?] de seu próximo, rebelando-se [?] contra a palavra de seu companheiro registrado antes dele,",
+    "nota": "N18",
+    "motivo": "Desfazer o fundamento [?] traduz לפרוע את יסוד עמיתו. Klein פרע p. 531 / PDF 547 e יסוד p. 260 / PDF 276: perturbar/desordenar e fundamento. Possibilidades contextuais: abalar a posição do próximo, a relação entre os dois ou a autoridade institucional. A leitura não é segura. קוצר אפים: impaciência, literal brevidade de narinas/fôlego; Klein קוצר p. 590 / PDF 606 ilustra construção com רוח, não prova esta locução sozinho.",
+    "arquivo": "05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VI.md",
+    "estado": "revisão futura, outro projeto de Walber"
+  },
+  {
+    "id": "1QS-VI-07",
+    "testemunho": "1QS",
+    "coluna": "VI",
+    "linha": 26,
+    "original": "רעהו בקשי עורף ידבר בקוצר אפים לפרוע את יסוד עמיתו באמרות את פי רעהו הכתוב לפנוהי",
+    "proposta_portuguesa": "seu companheiro com dureza de nuca, falar com impaciência para desfazer o fundamento [?] de seu próximo, rebelando-se [?] contra a palavra de seu companheiro registrado antes dele,",
+    "nota": "N19",
+    "motivo": "Rebelando-se [?] para באמרות: proposta de ligação a מרה, com grafia/forma particular; Klein p. 383 / PDF 399, rebelar-se. A primeira análise relacionava a אמר, palavras, mas a construção את פי e o contexto de precedência favorecem oposição à ordem. פי pode ser boca/fala/ordem, Klein p. 495 / PDF 511. Original não foi emendado; palavras continua alternativa.",
+    "arquivo": "05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VI.md",
+    "estado": "revisão futura, outro projeto de Walber"
+  },
+  {
+    "id": "1QS-VI-08",
+    "testemunho": "1QS",
+    "coluna": "VI",
+    "linha": 27,
+    "original": "[וה]ושיעה ידו לוא ונ{א}נעש שנה אח[ת … וא]שר יזכיר דבר בשם הנכבד על כול ה.[…]",
+    "proposta_portuguesa": "[e] sua mão trouxer salvação para ele [?], será penalizado por [um] ano [...] [e a]quele que mencionar uma palavra pelo nome honrado acima de todo o [...]",
+    "nota": "N20",
+    "motivo": "[E] sua mão trouxer salvação para ele [?]: ישע Hiphil salvar/ajudar, Klein p. 266 / PDF 282; יד mão/poder, p. 254 / PDF 270. Esta proposta lê לוא como dativo לו com grafia plena; o apoio entende agir por conta própria. Alternativa importante: לוא negativo, sua mão não o salvar. Não explicitei a interpretação jurídica no corpo. A forma irregular ונ{א}נעש foi conservada no original, traduzida penalizado pelo contexto e pela consulta de ענש. [Um] traduz אח[ת], numeral parcialmente restaurado; [...] continua lacuna. [E a]quele e [e] correspondem a restaurações, não certeza sobre letras perdidas. O nome honrado continua em VII,1; o rolo não escreve YHWH aqui.",
+    "arquivo": "05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VI.md",
+    "estado": "revisão futura, outro projeto de Walber"
+  }
+]
