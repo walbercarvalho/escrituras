@@ -77,3 +77,7 @@ F29. Uso imediato das fontes recebidas, instrução direta de Walber em 05/12/20
 F30. Continuação autorizada por Walber em 05/12/2026: "siga em frente", reiterado por "continue" durante a execução. Continuar a Regra da Comunidade no testemunho 1QS, com o estilo da F26 e as dúvidas da F28. O agente executou um lote de duas unidades, IV e V, dentro do limite de até cinco; isso não é nova escolha de livro nem aprovação das interpretações pendentes.
 
 Atualização de execução da F30, 05/12/2026: Walber reiterou "siga". Executado outro lote de duas unidades do mesmo testemunho, VI e VII, iniciado em 05/12 e concluído em 06/12/2026, mantendo F26 e F28. A continuação não aprova as interpretações nem decide a organização do HTML.
+
+Continuidade da F30 em 06/12/2026: Walber disse "pode seguir". Prosseguir no mesmo material e testemunho; o agente adotou o lote VIII-IX, dentro do limite de cinco unidades. A autorização não altera F26, F28 ou o formato de apresentação pendente.
+
+Solicitação reiterada em 06/12/2026: Walber perguntou onde está a versão em HTML para ler. O pedido de acesso imediato foi atendido com uma cópia local complementar, 1qs-leitura.html, preservando F16: original acima do português, numeração, notas e dúvidas. O arquivo reúne as colunas I-IX e abre sem conexão; o Markdown continua como entrega por unidade. Essa organização é implementação do pedido, não uma nova escolha editorial atribuída a Walber. A aprovação filológica continua pendente.

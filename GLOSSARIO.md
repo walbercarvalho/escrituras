@@ -4,8 +4,8 @@ Cada entrada fixa a forma usada no texto. Antes de traduzir um nome ou termo, o 
 
 | Original | Língua | Transliteração acadêmica | Forma no texto | Sentido | Primeira ocorrência | Dicionário, página | Observação |
 |---|---|---|---|---|---|---|---|
-| יהוה | hebraico | yhwh | YHWH | nome próprio divino | Gn 2:4 | a preencher | sem vogais acrescentadas (F10) |
-| אֱלֹהִים | hebraico | ʾĕlōhîm | Elohim | deus, deuses; forma plural | Gn 1:1 | a preencher | |
+| יהוה | hebraico | yhwh | YHWH | nome próprio divino | 1QS VIII,14; Gn 2:4 continua semente | Klein p. 255 / PDF 271 | Em 1QS VIII,14 a edição imprime ****, sinal substitutivo do nome; não quatro letras escritas. Sem vogais (F10). A consulta não fixa pronúncia nem etimologia. |
+| אֱלֹהִים; na fonte אלוהינו | hebraico | ʾĕlōhîm; com sufixo ʾĕlōhênû | Elohim | Deus/deuses; aqui nosso Deus | 1QS VIII,14; Gn 1:1 continua semente | Klein p. 28-29 / PDF 44-45 | Forma plural não define sozinha o número do referente. Primeira ocorrência efetivamente traduzida registrada; Gênesis não foi traduzido. |
 | אָדָם | hebraico | ʾādām | adam / Adam | ser humano; também nome próprio (sem artigo em Gn 4:25) | Gn 1:26; em 1QS: IV,23 | Klein p. 7 / PDF 23, consulta em 1QS | Ser humano e o nome Adam documentados; a referência em IV,23 permanece [?]. A relação com adamah não decide essa referência. |
 | שָׁמַיִם | hebraico | šāmayim | shamayim | céus | Gn 1:1; em 1QS: IV,22 | Klein p. 666 / PDF 682, consulta em 1QS | Céus/céu. A etimologia popular águas elevadas dos prompts antigos não foi adotada. A referência de Gn continua semente. |
 | רוּחַ | hebraico | rûaḥ | ruach | vento, sopro, espírito | Gn 1:2; em 1QS: II,14 | Klein, p. 610 (PDF 626), consulta em 1QS | Gêneros masculino e feminino; o contexto de 1QS inclui espírito/sopro. A referência de Gênesis continua semente, sem afirmar tradução de Gn. |
@@ -106,3 +106,23 @@ Termos de tradução, sem instituir transliterações novas:
 | גורל | lote | VI,16.18.22 e conexões | Conserva a forma já usada nas colunas anteriores; sorte no rascunho inicial foi corrigida. |
 
 Sem sentido definitivo: יפות em VI,7; באמרות em VI,26; a fórmula da mão e לוא em VI,27; להבעת em VII,1; על נפשו em VII,3; יצחה em VII,4; במרום em VII,5; יתרמה em VII,6; ברושו em VII,7; correção editorial והנום em VII,11; לשוח em VII,15; limite dos dez anos em VII,22. Ver notas e REVISAO-PENDENTE.md. Ruach segue a entrada anterior; não houve nova consulta de seu verbete neste lote.
+
+## 1QS VIII-IX: propostas e contextos, 06/12/2026
+
+As entradas são propostas em uso no rascunho, sem nova aprovação de forma ou interpretação por Walber. As referências acadêmicas com diacríticos descrevem vocalização convencional; a transcrição de 1QS não tem vogais.
+
+| Original | Língua | Transliteração acadêmica | Forma no texto | Sentido contextual | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|---|
+| משיח; construto plural משיחי | hebraico | māšîaḥ; mĕšîḥê | meshiche | ungidos de | 1QS IX,11 | Klein p. 391 / PDF 407 | O plural construto está na fonte; não usar o singular mashiach nesse encaixe. Não fixa número de figuras nem interpretação messiânica posterior. |
+| תרומה; construto תרומת | hebraico | tĕrûmāh; tĕrûmat | terumah | contribuição, aqui dos lábios | 1QS IX,4-5 | Klein p. 717 / PDF 733 | Não restringir a dinheiro nem explicar um gesto ritual no corpo. A segunda ocorrência em IX,26 é parcialmente restaurada. |
+
+Variações e escolhas contextuais registradas:
+
+- סוד: fundamento [?] em VIII,5, em vez de conselho reservado de contextos anteriores. DCH VI, p. 125-128 / PDF 126-129, admite ambos e cita a própria passagem; casa e muralha favorecem fundamento. Sem alteração da grafia para יסוד e sem mudar outras ocorrências silenciosamente.
+- מדרש: estudo em VIII,15, por ter a instrução como complemento; exame em VIII,26, em sequência jurídica. A consulta anterior de VI N16 é Klein p. 321 / PDF 337. O contexto institucional de VI,24 continua com sua dúvida própria.
+- רצה/רצון: satisfazer a culpa [?], VIII,3; vontade [?], VIII,6; aceitação, VIII,10 e IX,4-5; vontade, IX,13.24; aceitar voluntariamente, IX,24; ter prazer [?], IX,25. Klein p. 626-627 / PDF 642-643. Os encaixes e objetos diferem; nenhuma dessas formas determina sozinha as demais. Ver notas para alternativas.
+- תמים: íntegro/integridade nos contextos de conduta; Klein p. 706 / PDF 722. Não expandir para perfeição doutrinária.
+- טהרה: pureza [?] em VIII,17.24 conserva a dúvida técnica anterior. בור כפיו, pureza das mãos em IX,15, é outra expressão, com בור, Klein p. 82 / PDF 98; não recebeu automaticamente a hipótese alimentar.
+- ביד רמה: com mão elevada [?], VIII,17.22 e IX,1; imagem de ação deliberada/desafiadora. רום, Klein p. 611 / PDF 627. Não confundir com ברמיה, com engano, VIII,22.
+- למוד: medir [?] em IX,13, com alternativa aprender. Klein מדד p. 318 / PDF 334 e למד p. 302 / PDF 318. A relação com pesar favorece medir; a grafia e a ausência de vogais impedem certeza.
+- עושיו: seus fazedores [?] em IX,26 conserva a forma plural aparente; seu Criador é alternativa contextual, adotada pelo inglês. Klein עשה p. 488 / PDF 504 não resolve a morfologia nem o número do referente.

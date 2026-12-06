@@ -1,0 +1,69 @@
+{
+  "data": "06/12/2026",
+  "unidade": "IX",
+  "estado": "rascunho conferido; revisão futura pendente",
+  "registros": 26,
+  "linhas_textuais": 26,
+  "linhas_analisadas": 26,
+  "notas": 28,
+  "marcadores_duvida": 14,
+  "linhas_duvidosas": 11,
+  "inventario_letras": {
+    "fonte": 1394,
+    "salvo": 1394,
+    "igual": true,
+    "selecao": "Origem/linha de base dos segmentos; não recorte de caixas de caracteres que inclui hastes da unidade seguinte.",
+    "recortes": [
+      [
+        115,
+        320,
+        570
+      ],
+      [
+        117,
+        50,
+        570
+      ]
+    ]
+  },
+  "numeracao_conferida": true,
+  "Markdown_e_dados_coincidem": true,
+  "original_txt_e_dados_coincidem": true,
+  "pendencias_preservam_original_e_proposta": true,
+  "indice_e_ancoras_conferidos": true,
+  "PDF_preservados": [
+    {
+      "arquivo": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+      "sha256": "ba692a4a7c09c986f1403013bf3c63a694e376f71dc63fad9f772522cb0ac95d",
+      "igual_ao_registro_anterior": true
+    },
+    {
+      "arquivo": "03-dicionarios/Ernest Klein - etymological dictionary of the hebrew language.pdf",
+      "sha256": "a25a3a3fc3b92639b8356aedee77c6b3fd22c34ae8b5f882dbc0bcd830a05080",
+      "igual_ao_registro_anterior": true
+    },
+    {
+      "arquivo": "03-dicionarios/The dictionary of classical Hebrew (Clines, David J. A. etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "sha256": "ea1513160c8d6f79934ad4fb8c522b7328ef6a25b5470e212a312473d7b1f0bd",
+      "igual_ao_registro_anterior": true
+    },
+    {
+      "arquivo": "03-dicionarios/The Dictionary of Classical Hebrew Sameh-Pe (David J. A. Clines) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "sha256": "407495021b295b5c6cc44fe32fed32087e5f84761e64f36006aca0403f6f8177",
+      "igual_ao_registro_anterior": true
+    }
+  ],
+  "conferencias": [
+    "Imagens da fonte, inserções e cancelamentos",
+    "Rascunho independente antes da nova comparação inglesa",
+    "Comparação posterior com o inglês e releitura hebraica",
+    "Colação localizada, com partes restauradas distinguidas"
+  ],
+  "limite": "As conferências materiais não validam as 32 interpretações marcadas.",
+  "total_I_IX": {
+    "linhas_textuais": 235,
+    "espacos_sem_texto": 2,
+    "marcadores": 89,
+    "linhas_duvidosas": 77
+  }
+}

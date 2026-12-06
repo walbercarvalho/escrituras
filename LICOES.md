@@ -50,7 +50,7 @@ Data: 05/12/2026. Origem: escolha de 1QS e proposta de HTML.
 
 Associar cada resposta à pergunta que a originou. A resposta A escolheu 1QS. A escolha entre as duas organizações de HTML permanece pendente. Manter essa diferença nos registros evita tratar uma proposta como aprovação e uma preparação como tradução concluída.
 
-Evidência: DECISOES.md, F20 e solicitação de apresentação; DIARIO.md, escolha de 1QS. O HTML ainda não foi criado, e a coluna I ainda não foi traduzida.
+Evidência: DECISOES.md, F20 e solicitação de apresentação; DIARIO.md, escolha de 1QS. O HTML ainda não foi criado, e a coluna I ainda não foi traduzida. Estado histórico de 05/12/2026: em 06/12/2026 o pedido foi reiterado e a cópia HTML I-IX foi entregue, conforme L028; isso não transforma retroativamente aquela resposta A em aprovação de outra pergunta.
 
 
 ## Lições da primeira unidade de 1QS
@@ -101,7 +101,7 @@ Depois, acrescentar aqui um resumo das novas lições com um identificador, data
 
 ## Materiais concluídos
 
-Nenhum material completo até o momento. Regra da Comunidade, 1QS: colunas I a V traduzidas e conferidas em rascunho, 130 linhas, com dúvidas abertas; estilo de I aprovado na F26. O restante do material ainda não foi traduzido. O balanço será escrito a partir do trabalho efetivamente realizado, sem antecipar conclusões.
+Nenhum material completo até o momento. Regra da Comunidade, 1QS: colunas I a IX traduzidas e conferidas em rascunho, 235 linhas textuais, com dúvidas abertas; estilo de I aprovado na F26. O restante do material ainda não foi traduzido. O balanço será escrito a partir do trabalho efetivamente realizado, sem antecipar conclusões.
 
 
 ## Lições verificadas no lote 1QS II-III
@@ -199,3 +199,33 @@ Data: 06/12/2026. Evidência: 1QS VII N19; 4Q259 I,6-7.12-13, p. 528 / PDF 553; 
 Para dormir na sessão, os testemunhos consultados registram 30 dias, seis me[ses] e 60 dias. A palavra meses é parcialmente restaurada em 4Q259 e deve ser apresentada assim. Aplicação: manter a pena do testemunho escolhido e registrar a variante com referência e grau de preservação. Limite: não concluir por uma única comparação qual pena é mais antiga ou correta. Nenhuma regra editorial geral foi alterada.
 
 O balanço final de 1QS continua pendente até o encerramento do material; estas são lições do lote, com evidência e limites próprios.
+
+## L025: a mesma grafia pode pedir exceção contextual explícita
+
+Data: 06/12/2026. Evidência: 1QS VIII N7; DCH VI סוד I-II, p. 125-128 / PDF 126-129; consultas de VIII.
+
+סוד admite conselho e fundamento, com a própria passagem citada nas duas discussões. A sequência casa e muralha favorece fundamento, ainda com [?]. Aplicação: registrar a variação no glossário e preservar a grafia; não uniformizar por automatismo. Limite: a consulta não resolve todas as ocorrências nem autoriza alterar as colunas anteriores. Balanço final de 1QS ainda pendente.
+
+## L026: conservar o número e a construção do termo preservado
+
+Data: 06/12/2026. Evidência: 1QS IX,11 N11; Klein p. 391 / PDF 407; entrada meshiche no glossário.
+
+משיחי é plural construto, ungidos de; o exemplo editorial mashiach não autoriza trocar essa forma pelo singular. Aplicação: analisar a flexão antes de transliterar e registrar lema e forma da ocorrência separadamente. Limite: o plural não determina sozinho o número exato de figuras nem uma leitura doutrinária. Balanço final pendente.
+
+## L027: diferença de extensão exige uma junção legível
+
+Data: 06/12/2026. Evidência: 1QS VIII N28 e IX N12; 4Q259 III,6-7, p. 530 / PDF 555.
+
+No paralelo, Mosheh é seguido pelos estatutos do maskil, sem o trecho equivalente a VIII,16-IX,11 nesse encaixe. Aplicação: conferir a continuidade preservada antes de falar em ausência de um trecho; distinguir de lacuna editorial. Limite: isso não determina anterioridade, não vale automaticamente para todos os testemunhos e não altera o corpo de 1QS. Balanço final pendente.
+
+## L028: a cópia de leitura deve reproduzir as entregas
+
+Data: 06/12/2026. Evidência: 1qs-leitura.html e ferramentas/gerar-html-1qs.py; verificação HTML registrada na pasta _trabalho/.
+
+O HTML foi gerado dos mesmos dados do original, português e notas, com direção hebraica e portuguesa separadas. Aplicação: regenerar e conferir a cópia ao alterar uma unidade, mantendo as dúvidas e o estado editorial visíveis. A primeira geração revelou diferença de estrutura das notas de I; o gerador aceita o título já existente sem reescrever seus dados. Limite: igualdade de texto verifica a cópia, não valida a tradução. Não é o sistema de validação filológica reservado para outro projeto.
+
+## L029: uma haste pode atravessar o limite do recorte de PDF
+
+Data: 06/12/2026. Evidência: conferência do inventário VIII-IX, PDF 113,115,117; arquivos -verificacao.json.
+
+O recorte geométrico de VIII capturou três lamed da primeira linha de IX, cujas hastes ultrapassam a borda escolhida, produzindo 1.304 em vez de 1.301 letras. A seleção pela linha de base do segmento excluiu os três sinais da unidade seguinte. Aplicação: investigar diferenças de contagem no limite de página antes de emendar o original salvo. Limite: inventários iguais ainda não provam ordem, posição de inserções ou sentido. Balanço final pendente.

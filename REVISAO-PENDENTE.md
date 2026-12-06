@@ -6,9 +6,9 @@ Este é um índice das dúvidas já marcadas, para uso no futuro projeto de trad
 
 O Klein e os demais dicionários fornecem evidências revisáveis. A ausência de um sentido num verbete não demonstra que esse sentido seja impossível. Divergir de uma tradução de apoio também não prova, por si, erro ou acerto. As propostas devem ser avaliadas no contexto e no testemunho escolhido.
 
-Material: Serekh haYachad (Regra da Comunidade), testemunho 1QS, hebraico. Texto-base local: transcrição da Study Edition, segunda edição, 1999. Colunas I a VII: 182 linhas textuais traduzidas em rascunho, mais dois espaços sem texto registrados separadamente.
+Material: Serekh haYachad (Regra da Comunidade), testemunho 1QS, hebraico. Texto-base local: transcrição da Study Edition, segunda edição, 1999. Colunas I a IX: 235 linhas textuais traduzidas em rascunho, mais dois espaços sem texto registrados separadamente.
 
-Inventário atual: 52 linhas com [?], contendo 57 ocorrências do marcador; III,3, IV,20, VI,26, VII,3 e VII,6 têm duas cada uma. A tabela mantém um item por ocorrência. As demais alternativas de leitura, escolhas provisórias e limites de colação continuam nas notas e também devem ser considerados na revisão; esta contagem não é um inventário de todos os problemas possíveis.
+Inventário atual: 77 linhas com [?], contendo 89 ocorrências do marcador. A tabela mantém um item por ocorrência; os 57 itens anteriores continuam abertos. As demais alternativas de leitura, escolhas provisórias e limites de colação permanecem nas notas. Esta contagem não é um inventário de todos os problemas possíveis.
 
 | Identificação | Passagem | O que revisar | Nota da entrega | Estado |
 |---|---|---|---|---|
@@ -70,9 +70,42 @@ Inventário atual: 52 linhas com [?], contendo 57 ocorrências do marcador; III,
 | 1QS-VII-15 | [1QS VII,22](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VII.md) | Ao completar dez anos [?] para על מלואת עשר שנים. | [N21](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VII.md#n21) | Revisão futura |
 | 1QS-VII-16 | [1QS VII,25](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VII.md) | Pureza [?] com sufixo בטהרתו, seguida dos bens, retoma a questão técnica e deixa aberta a ligação exata com o expulso. | [N23](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VII.md#n23) | Revisão futura |
 
+| 1QS-VIII-01 | [1QS VIII,2](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | Com seu companheiro [?]. | [N2](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n2) | Revisão futura |
+| 1QS-VIII-02 | [1QS VIII,3](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | Satisfazer a culpa [?]. | [N4](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n4) | Revisão futura |
+| 1QS-VIII-03 | [1QS VIII,3](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | Pelos que fazem juízo [?] conserva בעושי משפט como particípio plural construto de עשה, fazer, Klein p. | [N5](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n5) | Revisão futura |
+| 1QS-VIII-04 | [1QS VIII,5](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | Fundamento [?] para סוד é exceção contextual à forma conselho reservado usada antes. | [N7](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n7) | Revisão futura |
+| 1QS-VIII-05 | [1QS VIII,6](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | Escolhidos da vontade [?]. | [N8](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n8) | Revisão futura |
+| 1QS-VIII-06 | [1QS VIII,7](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | Muralha de prova [?]. | [N9](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n9) | Revisão futura |
+| 1QS-VIII-07 | [1QS VIII,8](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | Não se apressarão [a sair] de seu lugar [?]. | [N10](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n10) | Revisão futura |
+| 1QS-VIII-08 | [1QS VIII,9](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | [Eterno] [?] segue a correção editorial עולם para o escrito כולם, todos eles. | [N11](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n11) | Revisão futura |
+| 1QS-VIII-09 | [1QS VIII,11](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | Encontrada [?]. | [N14](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n14) | Revisão futura |
+| 1QS-VIII-10 | [1QS VIII,12](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | Por temor de uma ruach que recua [?]. | [N15](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n15) | Revisão futura |
+| 1QS-VIII-11 | [1QS VIII,13](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | A expressão nestas ordenações é supralinear na fonte; foi ligada à existência da comunidade antes da separação. | [N16](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n16) | Revisão futura |
+| 1QS-VIII-12 | [1QS VIII,13](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | Caminho dele [?]. | [N17](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n17) | Revisão futura |
+| 1QS-VIII-13 | [1QS VIII,17](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | Por sua ruach de santidade mantém o possessivo da fonte sem resolver doutrina. | [N21](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n21) | Revisão futura |
+| 1QS-VIII-14 | [1QS VIII,17](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | Pureza [?] retoma a questão técnica de VI N11 e VII N18. | [N22](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n22) | Revisão futura |
+| 1QS-VIII-15 | [1QS VIII,22](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | Por sua ruach de santidade mantém o possessivo da fonte sem resolver doutrina. | [N21](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n21) | Revisão futura |
+| 1QS-VIII-16 | [1QS VIII,24](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | Pureza [?] retoma a questão técnica de VI N11 e VII N18. | [N22](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n22) | Revisão futura |
+| 1QS-VIII-17 | [1QS VIII,25](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | Examinarão o juízo mantém דרשו המשפט como redação jurídica. | [N25](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n25) | Revisão futura |
+| 1QS-VIII-18 | [1QS VIII,25](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | Não [será consultado] [?] segue [יש]אל como Niphal. | [N26](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n26) | Revisão futura |
+| 1QS-IX-01 | [1QS IX,1](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md) | A seção continua VIII,24-27. | [N1](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md#n1) | Revisão futura |
+| 1QS-IX-02 | [1QS IX,3](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md) | Para fundamento [?] de ruach de santidade. | [N3](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md#n3) | Revisão futura |
+| 1QS-IX-03 | [1QS IX,4](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md) | [Mais] que a carne ... | [N5](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md#n5) | Revisão futura |
+| 1QS-IX-04 | [1QS IX,7](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md) | Sairá o lote [?]. | [N9](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md#n9) | Revisão futura |
+| 1QS-IX-05 | [1QS IX,13](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md) | Medir [?] traduz למוד pela possibilidade de מדד, medir, Klein p. | [N14](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md#n14) | Revisão futura |
+| 1QS-IX-06 | [1QS IX,14](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md) | Filhos de Tsadoq [?]. | [N15](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md#n15) | Revisão futura |
+| 1QS-IX-07 | [1QS IX,14](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md) | Ruach deles [?]. | [N16](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md#n16) | Revisão futura |
+| 1QS-IX-08 | [1QS IX,16](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md) | Contender [?]. | [N18](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md#n18) | Revisão futura |
+| 1QS-IX-09 | [1QS IX,22](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md) | Ódio eterno com os homens da corrupção conserva a formulação dura. | [N21](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md#n21) | Revisão futura |
+| 1QS-IX-10 | [1QS IX,22](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md) | Humildade [?], ענוה, Klein p. | [N22](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md#n22) | Revisão futura |
+| 1QS-IX-11 | [1QS IX,24](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md) | Não desejará [?] toma לו como grafia por לא, negação. | [N24](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md#n24) | Revisão futura |
+| 1QS-IX-12 | [1QS IX,25](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md) | Terá prazer [?] corrige o rascunho agradará. | [N25](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md#n25) | Revisão futura |
+| 1QS-IX-13 | [1QS IX,26](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md) | Seus fazedores [?] conserva a morfologia aparente de עושיו, particípio plural com sufixo singular, de עשה, Klein p. | [N26](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md#n26) | Revisão futura |
+| 1QS-IX-14 | [1QS IX,26](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md) | O abençoará [?]. | [N27](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md#n27) | Revisão futura |
+
 ## Material que acompanha a revisão
 
-- Levar este índice junto das cinco entregas da Regra da Comunidade e de sua pasta _trabalho/: nelas estão o original, o português provisório, a análise, as alternativas e as páginas das consultas.
+- Levar este índice junto das nove entregas da Regra da Comunidade e de sua pasta _trabalho/: nelas estão o original, o português provisório, a análise, as alternativas e as páginas das consultas.
 - Levar GLOSSARIO.md e DECISOES.md para reconhecer as formas em uso e as instruções de Walber. Consultar os originais locais e os dicionários identificados, sem tratar um resultado anterior como decisão definitiva.
 - A documentação da Study Edition informa as páginas da fonte: I, p. 70 / PDF 95; II, p. 70 e 72 / PDF 95 e 97; III, p. 74 e 76 / PDF 99 e 101.
 - As dúvidas sobre תעודה em I,9 e III,10.16 devem ser examinadas juntas, preservando as diferenças entre os contextos e o histórico das escolhas.
@@ -97,3 +130,7 @@ Acrescentados 17 itens, em 16 linhas; IV,20 tem duas dúvidas independentes. As 
 Acrescentados 24 itens em 21 linhas: VI,26, VII,3 e VII,6 têm duas ocorrências independentes. Os 33 itens anteriores continuam abertos. Fonte: VI, p. 82 e 84 / PDF 107 e 109; VII, p. 86 e 88 / PDF 111 e 113.
 
 Cada item novo conserva o original completo da linha, a proposta portuguesa, o motivo, a nota e o estado nos arquivos 05-traducao/mar-morto/01-regra-da-comunidade/_trabalho/1qs-coluna-VI-revisao-pendente.json e 1qs-coluna-VII-revisao-pendente.json. As entregas e notas também preservam as alternativas. A enumeração não significa validação.
+
+## Lote VIII-IX, 06/12/2026
+
+Acrescentados 32 itens em 25 linhas: VIII tem 18 marcadores em 14 linhas; IX, 14 em 11. Cada item conserva original, proposta portuguesa completa, motivo e nota nos arquivos -revisao-pendente.json. Fonte: VIII, p. 88,90 / PDF 113,115; IX, p. 90,92 / PDF 115,117. As consultas e alternativas acompanham as entregas; nenhuma dúvida foi declarada validada.

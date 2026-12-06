@@ -4,7 +4,7 @@ Levantamento inicial feito em 05/12/2026. A pasta tinha 65 arquivos, perto de 3 
 
 ## 1. O que apareceu de importante
 
-No levantamento inicial, não existia tradução em português salva na pasta. Até 06/12/2026 foram produzidos os rascunhos conferidos de 1QS I a VII, em 05-traducao/mar-morto/01-regra-da-comunidade/, somando 182 linhas textuais, mais dois espaços identificados como 7a e 7b em VII. Walber aprovou o estilo de I; as dúvidas filológicas permanecem assinaladas e estão discriminadas em PROGRESSO.md. O material ainda não foi concluído. Os cinco arquivos "The Leningrad Codex - Walber Ed" contêm só o texto hebraico copiado do site tanach.us, em formatações diferentes. O que foi traduzido no ChatGPT ficou nas conversas de lá.
+No levantamento inicial, não existia tradução em português salva na pasta. Até 06/12/2026 foram produzidos os rascunhos conferidos de 1QS I a IX, em 05-traducao/mar-morto/01-regra-da-comunidade/, somando 235 linhas textuais, mais dois espaços identificados como 7a e 7b em VII. Walber aprovou o estilo de I; as dúvidas filológicas permanecem assinaladas e estão discriminadas em PROGRESSO.md. O material ainda não foi concluído. Os cinco arquivos "The Leningrad Codex - Walber Ed" contêm só o texto hebraico copiado do site tanach.us, em formatações diferentes. O que foi traduzido no ChatGPT ficou nas conversas de lá.
 
 Os prompts antigos (GPT Tradutor v1 a v6) mandavam validar o hebraico no "Klein's Comprehensive Etymological Dictionary of the English Language". Esse é o dicionário de inglês do mesmo autor. O dicionário certo, "A Comprehensive Etymological Dictionary of the Hebrew Language", também está na pasta e passa a ser a referência.
 
@@ -321,3 +321,5 @@ Os nomes dos arquivos foram preservados. Esta relação fornece os caminhos exat
 - 05-traducao/[corpus]/[NN-livro]/balanco.md: balanço a criar ao concluir a tradução e revisão de cada material, identificando eventual aprovação pendente de Walber.
 
 - REVISAO-PENDENTE.md: índice das dúvidas marcadas, com passagem, motivo e nota, para revisão posterior por Walber em outro projeto (F28). O sistema de validação ainda não foi criado.
+
+Atualização de leitura, 06/12/2026: HTML local com 1QS I-IX em 05-traducao/mar-morto/01-regra-da-comunidade/1qs-leitura.html. O material completo continua pendente: X-XI ainda não traduzidas; revisão das dúvidas e aprovação filológica também pendentes.

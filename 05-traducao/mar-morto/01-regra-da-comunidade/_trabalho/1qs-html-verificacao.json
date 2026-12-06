@@ -1,0 +1,32 @@
+{
+  "data": "06/12/2026",
+  "arquivo": "05-traducao/mar-morto/01-regra-da-comunidade/1qs-leitura.html",
+  "colunas": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V",
+    "VI",
+    "VII",
+    "VIII",
+    "IX"
+  ],
+  "registros": 237,
+  "linhas_textuais": 235,
+  "espacos_sem_texto": 2,
+  "notas": 192,
+  "marcadores_no_portugues": 89,
+  "originais_e_portugues_iguais_aos_dados": true,
+  "ids_unicos_e_ancoras_validas": true,
+  "sem_arquivos_externos_ou_scripts": true,
+  "direcao_do_hebraico_e_portugues": true,
+  "limite": "Conferência da cópia de leitura, sem validação filológica.",
+  "inspecao_visual": {
+    "navegador": "Microsoft Edge, modo sem janela",
+    "desktop": "Prévia 1200 x 1000 aberta e lida: cabeçalho, estado editorial, navegação, hebraico e português visíveis.",
+    "imagem_desktop": "tmp/pdfs/1qs-html-desktop.png",
+    "capturas_estreitas": "Inconclusivas: captura de 390 pixels cortou conteúdo e a captura na âncora ficou vazia. Não se declarou teste em celular aprovado. A inspeção textual e a de mesa permanecem válidas.",
+    "limite": "A prévia visual não é revisão linguística nem validação de todas as situações de tela."
+  }
+}

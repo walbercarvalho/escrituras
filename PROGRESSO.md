@@ -14,8 +14,8 @@
 
 ## Tradução
 
-Primeiro texto escolhido: Regra da Comunidade (1QS), em 05/12/2026 (F20). Colunas I a VII traduzidas e conferidas em rascunho, 182 linhas textuais; VII contém também dois espaços identificados como 7a e 7b. Walber aprovou o estilo de I (F26); as dúvidas filológicas continuam visíveis.
-Fila e opções de leitura registradas em FILA.md. As sete unidades estão em 05-traducao/mar-morto/01-regra-da-comunidade/. O ajuste inicial de estilo foi aprovado; os lotes II-III, IV-V e VI-VII foram executados. Walber solicitou considerar HTML para leitura e conferência.
+Primeiro texto escolhido: Regra da Comunidade (1QS), em 05/12/2026 (F20). Colunas I a IX traduzidas e conferidas em rascunho, 235 linhas textuais; VII contém também dois espaços identificados como 7a e 7b. Walber aprovou o estilo de I (F26); as dúvidas filológicas continuam visíveis.
+Fila e opções de leitura registradas em FILA.md. As nove unidades estão em 05-traducao/mar-morto/01-regra-da-comunidade/. O ajuste inicial de estilo foi aprovado; os lotes II-III, IV-V, VI-VII e VIII-IX foram executados. HTML de leitura disponível: 05-traducao/mar-morto/01-regra-da-comunidade/1qs-leitura.html, com I-IX, original, português e notas.
 
 ## Pendências conhecidas
 
@@ -125,7 +125,7 @@ Atualização: 05/12/2026. Lote IV-V concluído em rascunho conferido; aprovaç�
 
 Entregas novas: 05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IV.md e 1qs-coluna-V.md. A pasta _trabalho/ contém original, análise anterior à tradução, consultas com páginas, rascunho anterior ao apoio, dados atuais, conferência e verificação. A colação é localizada nos paralelos registrados nas notas, sem pretensão de cobrir todos os fragmentos.
 
-## Quadro atual: 1QS, colunas I a VII
+## Quadro após o lote VI-VII
 
 Atualização: 06/12/2026. Lote VI-VII concluído em rascunho conferido; aprovação filológica pendente.
 
@@ -146,3 +146,24 @@ Atualização: 06/12/2026. Lote VI-VII concluído em rascunho conferido; aprova�
 Entregas: 1qs-coluna-VI.md e 1qs-coluna-VII.md, em 05-traducao/mar-morto/01-regra-da-comunidade/. O glossário recebeu a proposta mevaqqer e os termos de tradução do lote. As pendências novas têm original, proposta, motivo e nota nos arquivos -revisao-pendente.json, além do índice geral.
 
 Os 54 registros novos não são 54 linhas traduzidas: dois registram apenas espaços sem texto. Inventário de letras: VI, 1.797; VII, 1.380; lote, 3.177, coincidentes com o recorte do PDF. Essa igualdade não demonstra sentido nem posição; as inserções foram conferidas nas imagens.
+
+## Quadro atual: 1QS, colunas I a IX
+
+Atualização: 06/12/2026. Lote VIII-IX concluído em rascunho conferido; aprovação filológica pendente.
+
+| Tarefa | Estado | Quantidade conferida |
+|---|---|---|
+| Extrair e analisar VIII-IX | Concluído antes do português | VIII: 27; IX: 26 linhas |
+| Consultar os dicionários | Imagens lidas, páginas nas notas | 40 grupos do lote, incluindo סוד I-II no DCH VI |
+| Traduzir, reler e comparar | Rascunho conferido | 53 linhas; primeiros rascunhos preservados |
+| Notas do lote | Registradas | VIII: 28; IX: 28 |
+| Colação localizada | Registrada com limites | 4Q258 VI-VIII e 4Q259 II-III |
+| Dúvidas novas | Revisão futura | 32 marcadores em 25 linhas |
+| Total de 1QS | Rascunho conferido | 235 linhas textuais, I-IX; 2 espaços adicionais; 89 marcadores em 77 linhas |
+| HTML de leitura | Disponível, complementar ao Markdown | I-IX, original acima do português, notas e dúvidas |
+| Próximo trecho | X ainda não traduzida | O lote atual termina em IX,26 |
+| Balanço final do material | Pendente | Restam as colunas X-XI |
+
+Entregas: 1qs-coluna-VIII.md, 1qs-coluna-IX.md e 1qs-leitura.html na pasta 05-traducao/mar-morto/01-regra-da-comunidade/. O HTML funciona localmente sem arquivos externos; o gerador ferramentas/gerar-html-1qs.py usa os dados das colunas para manter a mesma tradução e as mesmas notas. A numeração inclui os dois espaços de VII sem contá-los como texto traduzido.
+
+Inventário de letras deste lote: VIII 1.301; IX 1.394; total 2.695. A seleção é feita pela linha de base dos segmentos da página, evitando capturar hastes de letras da coluna seguinte no limite do recorte. Igualdade de inventário não demonstra posição nem sentido; as inserções foram lidas nas imagens. A verificação preserva os quatro SHA-256 anteriormente registrados.

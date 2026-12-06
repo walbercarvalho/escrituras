@@ -1,0 +1,476 @@
+{
+  "material": "Serekh haYachad (Regra da Comunidade), 1QS",
+  "unidade": "VIII",
+  "edicao": "García Martínez e Tigchelaar, The Dead Sea Scrolls Study Edition, segunda edição, 1999",
+  "paginas_impressas": [
+    88,
+    90
+  ],
+  "paginas_pdf": [
+    113,
+    115
+  ],
+  "linhas": [
+    {
+      "numero": 1,
+      "original": "בעצת היחד שנים עשר איש וכוהנים שלושה תמימים בכול הנגלה מכול",
+      "analise": "בעצת היחד: no conselho da comunidade. שנים עשר איש וכוהנים שלושה: frase nominal, doze homens e três sacerdotes, sem verbo expresso. תמימים: adjetivo plural תמים, inteiros/íntegros; não completar critério institucional. בכול הנגלה מכול: גלה Niphal particípio, tudo o revelado de toda, continua em 2.",
+      "portugues": "No conselho da comunidade, [haverá] doze homens e três sacerdotes, íntegros em tudo o que foi revelado de toda"
+    },
+    {
+      "numero": 2,
+      "original": "התורה לעשות אמת וצדקה ומשפט ואהבת חסד והצנע לכת איש אם רעהו",
+      "analise": "התורה: instrução, completa 1. לעשות: עשה infinitivo, finalidade de praticar. אמת וצדקה ומשפט: verdade, justiça e juízo, objetos coordenados. ואהבת חסד: amor de bondade, substantivo/infinitivo de אהב. והצנע לכת: צנע Hiphil infinitivo absoluto com הלך infinitivo, andar humildemente. איש אם רעהו: leitura impressa אם, proposta com companheiro pelo contexto, não trocar por עם sem nota.",
+      "portugues": "a instrução, para fazer verdade, justiça e juízo, e [ter] amor de bondade, e andar humildemente, cada homem com seu companheiro [?];"
+    },
+    {
+      "numero": 3,
+      "original": "לשמור אמונה בארץ ביצר סמוך ורוח נשברה ולרצת עוון בעושי משפט",
+      "analise": "לשמור אמונה בארץ: שמר Qal infinitivo, guardar fidelidade na terra. ביצר סמוך: יצר nome disposição e סמך particípio passivo, firme/apoiada. ורוח נשברה: רוח feminino, שבר Niphal particípio, ruach quebrantada. ולרצת עוון: רצה infinitivo, satisfazer/aceitar culpa, sentido ritual a consultar. בעושי משפט: עשה particípio plural, pelos que praticam juízo ou grafia de atos de juízo, manter ambiguidade.",
+      "portugues": "para guardar fidelidade na terra, com disposição firme e ruach (רוח, espírito) quebrantada, e satisfazer a culpa [?] pelos que fazem juízo [?]"
+    },
+    {
+      "numero": 4,
+      "original": "וצרת מצרף ולהתהלך עם כול ב{.}מדת האמת ובתכון העת בהיות אלה בישראל",
+      "analise": "וצרת מצרף: צרה aflição em construto e צרף nome crisol; ligação com expiação/aceitação anterior. ולהתהלך: הלך Hithpael infinitivo, andar/conduzir-se. עם כול: com todos. ב{.}מדת האמת: medida da verdade, מ em posição supralinear segundo imagem. ובתכון העת: ordenação do tempo. בהיות אלה בישראל: היה infinitivo temporal, quando estes existirem em Yisrael; abre nova seção ainda dentro da mesma linha.",
+      "portugues": "e aflição de crisol, e andar com todos na medida da verdade e na ordenação do tempo. Quando estes existirem em Yisrael,"
+    },
+    {
+      "numero": 5,
+      "original": "נכונה {ה}עצת היחד באמת {.} vacat למטעת עולם בית קודש לישראל וסוד קודש",
+      "analise": "נכונה: כון Niphal particípio feminino, estabelecido, sujeito עצת היחד. {ה} cancelado, não traduzir. באמת: em verdade. למטעת עולם: plantação perpétua, נטע nome com mem, conferir vocabulário botânico. בית קודש לישראל: casa de santidade para Yisrael. וסוד קודש: סוד conselho reservado ou fundamento no contexto arquitetônico; raiz e sentido não presumidos, completa em 6.",
+      "portugues": "será estabelecido o conselho da comunidade na verdade, como plantação eterna, casa de santidade para Yisrael e fundamento [?] de santidade"
+    },
+    {
+      "numero": 6,
+      "original": "קודשים לאהרון עדי אמת למשפט וב{י}חירי רצון לכפר בעד הארץ ולהשב",
+      "analise": "קודשים לאהרון: superlativo construto santidade de santidades para Aharon. עדי אמת למשפט: testemunhas de verdade para juízo. וב{י}חירי רצון: בחר nome/particípio escolhido, yod cancelado, רצון vontade/aceitação. לכפר בעד הארץ: כפר Piel infinitivo, expiar pela terra. ולהשב: שוב Hiphil infinitivo, retribuir/devolver, objeto em 7.",
+      "portugues": "de santidades para Aharon, testemunhas de verdade para o juízo e escolhidos da vontade [?], para expiar pela terra e devolver"
+    },
+    {
+      "numero": 7,
+      "original": "לרשעים גמולם vacat היאה חומת הבחן פנת יקר בל vacat",
+      "analise": "לרשעים גמולם: aos perversos sua retribuição, גמול. היאה חומת הבחן: pronome feminino; חומה muralha, בחן prova/exame, construto. פנת יקר: פנה esquina/pedra angular e יקר preciosidade. בל: negação poética; verbo em 8. Não completar pedra onde a imagem é compreensível sem indicá-la.",
+      "portugues": "aos perversos sua retribuição. Ela [será] uma muralha de prova [?], uma esquina preciosa. Não"
+    },
+    {
+      "numero": 8,
+      "original": "יזדעזעו יסודותיהו ובל יחישו ממקומם vacat מעון קודש קודשים",
+      "analise": "יזדעזעו יסודותיהו: זעזע forma reflexiva, tremer; fundamentos com sufixo singular ampliado, palavra supralinear incorporada após verbo. ובל יחישו ממקומם: חוש Qal, apressar/mover-se, não tremer exatamente; de seu lugar. מעון קודש קודשים: morada de santidade de santidades, retoma os predicados da comunidade.",
+      "portugues": "tremerão seus fundamentos, e não se apressarão [a sair] de seu lugar [?]. Morada de santidade de santidades"
+    },
+    {
+      "numero": 9,
+      "original": "לאהרון בדעת כולם (עולם) לברית משפט ולקריב ריח ניחוח ובית תמים ואמת בישראל",
+      "analise": "לאהרון בדעת כולם (עולם): para Aharon com conhecimento, edição corrige כולם todos eles para עולם eterno. לברית משפט: aliança de juízo. ולקריב: קרב Hiphil infinitivo, oferecer/fazer aproximar. ריח ניחוח: odor agradável/apaziguador, expressão cultual. ובית תמים ואמת בישראל: casa de integridade e verdade em Yisrael, não confundir nome תמים com adjetivo plural de 1.",
+      "portugues": "para Aharon, em conhecimento [eterno] [?], para uma aliança de juízo e para oferecer aroma agradável; e casa de integridade e verdade em Yisrael,"
+    },
+    {
+      "numero": 10,
+      "original": "להקם {…} ברית לח{.}קות עולם והיו לרצון לכפר בעד הארץ ולחרוץ משפט רשעה {בתמים דרך} ואין עולה בהכון אלה ביסוד היחד שנתים ימים בתמים דרך",
+      "analise": "להקם {...} ברית לח{.}קות עולם: קום Hiphil infinitivo, estabelecer aliança conforme estatutos perpétuos, cancelamentos preservados. והיו לרצון: היה plural, serão aceitos/para aceitação. לכפר בעד הארץ ולחרוץ משפט רשעה: כפר e חרץ infinitivos, expiar e decidir juízo de perversidade. {בתמים דרך} cancelado. ואין עולה: frase existencial negativa, não há injustiça. בהכון אלה ביסוד היחד שנתים ימים בתמים דרך: כון Niphal infinitivo, dois anos de dias em integridade de caminho; segue seção de 11. Longa inserção acima da linha não vira nova numeração.",
+      "portugues": "para estabelecer uma aliança por estatutos eternos. E serão para aceitação, para expiar pela terra e decidir o juízo da perversidade, e não [haverá] injustiça. Quando estes forem estabelecidos no fundamento da comunidade por dois anos de dias, com integridade de caminho,"
+    },
+    {
+      "numero": 11,
+      "original": "יבדלו קודש בתוך עצת אנשי היחד וכול דבר הנסתר מישראל ונמצאו לאיש",
+      "analise": "יבדלו: בדל Niphal imperfeito plural, palavra supralinear; serão separados. קודש בתוך עצת אנשי היחד: santidade no meio do conselho, valor predicativo. וכול דבר הנסתר מישראל: סתר Niphal particípio, toda coisa oculta a Yisrael. ונמצאו לאיש: מצא Niphal perfeito, forma plural com sujeito singular דבר, grafia/desequilíbrio a registrar; homem especificado em 12.",
+      "portugues": "serão separados [como] santidade no meio do conselho dos homens da comunidade. E toda palavra escondida de Yisrael e encontrada [?] pelo homem"
+    },
+    {
+      "numero": 12,
+      "original": "הדורש אל יסתרהו מאלה מיראת רוח נסוגה vacat ובהיות אלה ליחד בישראל",
+      "analise": "הדורש: דרש Qal particípio, homem que investiga. אל יסתרהו מאלה: סתר Hiphil volitivo negativo, não ocultar deles. מיראת רוח נסוגה: ירא nome temor, רוח e סוג Niphal particípio, ruach que recua; relação genitiva e agente do temor ambíguos. ובהיות אלה ליחד בישראל: היה infinitivo e יחד nome, ser comunidade em Yisrael; abre nova seção.",
+      "portugues": "que pesquisa, que ele não a esconda destes por temor de uma ruach que recua [?]. E, quando estes se tornarem comunidade em Yisrael,"
+    },
+    {
+      "numero": 13,
+      "original": "בתכונים האלה יבדלו מתוך מושב הנשי (אנשי) העול ללכת למדבר לפנות שם את דרך הואהא",
+      "analise": "בתכונים האלה: determinações/ordenações inseridas acima da linha. יבדלו מתוך מושב הנשי (אנשי) העול: בדל Niphal, separar-se; correção editorial homens em lugar da forma impressa הנשי, não silêncio. ללכת למדבר לפנות שם את דרך הואהא: הלך Qal infinitivo, ir ao deserto; פנה Piel infinitivo, desimpedir/preparar caminho. Pronome ampliado הואהא mantido, referente divino contextual a distinguir do nome seguinte.",
+      "portugues": "nestas ordenações, serão separados do meio da morada dos [homens] [?] da injustiça, para ir ao deserto, para desimpedir ali o caminho dele [?],"
+    },
+    {
+      "numero": 14,
+      "original": "כאשר כתוב במדבר פנו דרך **** ישרו בערבה מסלה לאלוהינו",
+      "analise": "כאשר כתוב: כתב particípio passivo, citação expressa. במדבר פנו דרך ****: פנה Piel imperativo plural, no deserto preparem caminho; quatro asteriscos na edição representam a substituição do nome, F10. ישרו בערבה מסלה: ישר Piel imperativo plural, endireitar estrada na estepe, סלל nome מסלה. לאלוהינו: título divino com sufixo 1cp, para nosso Elohim; não substituir por El nem atribuir vocalização ao nome.",
+      "portugues": "como está escrito:\nNo deserto, desimpedi o caminho de YHWH;\nendireitai na estepe uma estrada para nosso Elohim (אלוהינו, nosso Deus)."
+    },
+    {
+      "numero": 15,
+      "original": "היאה מדרש התורה א[ש]ר צוה ביד מושה לעשות ככול הנגלה עת בעת",
+      "analise": "היאה מדרש התורה: pronome e מדרש estudo/investigação, exegese do caminho/deserto. א[ש]ר צוה ביד מושה: restauração parcial da relativa, צוה Piel perfeito, pela mão de Mosheh. לעשות ככול הנגלה עת בעת: עשה infinitivo e גלה Niphal particípio, conforme tudo que se revela tempo a tempo; não inserir progresso histórico linear.",
+      "portugues": "Esse [é] o estudo da instrução [que] ordenou por mão de Mosheh, para fazer conforme tudo o que foi revelado, tempo a tempo,"
+    },
+    {
+      "numero": 16,
+      "original": "וכאשר גלו הנביאים ברוח קודשו vacat וכול איש מאנשי היחד ברית",
+      "analise": "וכאשר גלו הנביאים ברוח קודשו: גלה Piel/Qal perfeito plural, o que revelaram os profetas por ruach de sua santidade; referente do sufixo implícito. וכול איש מאנשי היחד ברית: cada homem dos homens da comunidade, aliança completa-se em 17.",
+      "portugues": "e conforme revelaram os profetas por sua ruach de santidade. E todo homem dos homens da comunidade, na aliança"
+    },
+    {
+      "numero": 17,
+      "original": "היחד אשר יסור מכול המצוה דבר ביד רמה אל יגע בטהרת אנשי הקודש",
+      "analise": "היחד: completa aliança da comunidade, repetição preservada. אשר יסור מכול המצוה דבר ביד רמה: סור Qal, desviar em uma coisa de tudo ordenado; mão elevada רמה feminino de רם, idiomatismo de ação deliberada, não do verbo רמה enganar. אל יגע בטהרת אנשי הקודש: נגע Qal volitivo negativo, pureza técnica; complemento homens da santidade.",
+      "portugues": "da comunidade, que se desviar de qualquer coisa ordenada, com mão elevada [?], não toque na pureza [?] dos homens da santidade,"
+    },
+    {
+      "numero": 18,
+      "original": "ואל ידע בכול עצתם עד אשר יזכו מעשיו מכול עול להלך בתמים דרך וקרבהו",
+      "analise": "ואל ידע בכול עצתם: ידע Qal volitivo, não conhecer/participar de conselho, valor institucional. עד אשר יזכו מעשיו מכול עול: זכה Qal plural, ações se tornarem limpas de injustiça. להלך בתמים דרך: הלך infinitivo, andar em integridade. וקרבהו: קרב com sufixo, aproximá-lo, continua conselho em 19.",
+      "portugues": "e não conheça nada de todo o conselho deles, até que suas obras sejam purificadas de toda injustiça, para andar com integridade de caminho. E faça-o aproximar-se"
+    },
+    {
+      "numero": 19,
+      "original": "בעצה על פי הרבים ואחר יכת{.}ב בתכונו וכמשפט הזה לכול הנוסף ליחד",
+      "analise": "בעצה על פי הרבים: no conselho conforme palavra dos muitos. ואחר יכת{.}ב בתכונו: כתב, forma passiva contextual não vocalizada; bet após cancelamento. וכמשפט הזה לכול הנוסף ליחד: משפט e יסף Niphal particípio, mesma regra para cada acrescentado à comunidade, sem inventar todos os passos do ingresso.",
+      "portugues": "no conselho, segundo a palavra dos muitos; e depois será inscrito em sua posição. E segundo este juízo [se fará] com todo o que for acrescentado à comunidade."
+    },
+    {
+      "numero": 20,
+      "original": "vacat ואלה המשפטים אשר ילכו בם אנשי התמים קודש איש את רעהו",
+      "analise": "vacat: separação na fonte. ואלה המשפטים אשר ילכו בם: הלך Qal plural, normas nas quais andarão. אנשי התמים קודש: homens de integridade/santidade, construção nominal composta. איש את רעהו: cada um com seu companheiro, não confundir את com marcador de objeto automático.",
+      "portugues": "E estes [são] os juízos pelos quais andarão os homens da integridade de santidade, cada homem com seu companheiro."
+    },
+    {
+      "numero": 21,
+      "original": "כול הבא בעצת הקודש ההולכים בתמים דרך כאשר צוה כול איש מהמה",
+      "analise": "כול הבא בעצת הקודש: בוא Qal particípio, cada entrante no conselho da santidade. ההולכים בתמים דרך כאשר צוה: הלך particípio plural e צוה Piel, os que andam em integridade como ordenou. כול איש מהמה: cada um deles, sujeito da relativa seguinte.",
+      "portugues": "Todo o que entra no conselho da santidade, os que andam com integridade de caminho, conforme ordenou, todo homem dentre eles"
+    },
+    {
+      "numero": 22,
+      "original": "אשר יעבר דבר מתורת מושה ביד רמה או ברמיה ישלחהו מעצת היחד",
+      "analise": "אשר יעבר דבר מתורת מושה: עבר Qal imperfeito, transgredir uma coisa da instrução de Mosheh. ביד רמה או ברמיה: mão elevada e engano, termos distintos. ישלחהו מעצת היחד: שלח Piel, expulsá-lo do conselho, agente genérico, não acrescentar nome de encarregado.",
+      "portugues": "que transgredir alguma palavra da instrução de Mosheh, com mão elevada [?] ou com engano, [o encarregado] o enviará para fora do conselho da comunidade,"
+    },
+    {
+      "numero": 23,
+      "original": "ולוא ישוב עוד ולוא יתערב איש מאנשי הקודש בהונו ועם עצתו לכול",
+      "analise": "ולוא ישוב עוד: שוב Qal, não voltar mais. ולוא יתערב איש מאנשי הקודש בהונו ועם עצתו לכול: ערב Hithpael negado, nenhum homem da santidade se misturar nos bens e com conselho dele; coordenação de ב e עם preservada sem reconstruir um único regime.",
+      "portugues": "e não voltará mais. E nenhum homem dos homens da santidade se misture com seus bens e com seu conselho, em qualquer"
+    },
+    {
+      "numero": 24,
+      "original": "דבר ואם בשגגה יעשה והובדל מן הטהרה ומן העצה ודרשו המשפט",
+      "analise": "דבר: completa em todo assunto. ואם בשגגה יעשה: שגגה inadvertência, עשה Qal. והובדל מן הטהרה ומן העצה: בדל Hophil, separado da pureza e conselho. ודרשו המשפט: דרש Qal plural, investigar juízo, sujeito possivelmente autoridades, não especificado. Relativa seguinte qualifica sua situação.",
+      "portugues": "assunto. E, se agir por inadvertência, será separado da pureza [?] e do conselho, e examinarão o juízo"
+    },
+    {
+      "numero": 25,
+      "original": "אשר לוא ישפוט איש ולוא [יש]אל על כול עצה שנתים ימים אם תתם דרכו",
+      "analise": "אשר לוא ישפוט איש ולוא [יש]אל על כול עצה שנתים ימים: שפט Qal e שאל, não julgar homem/não julgar um homem ou não ser consultado, formas sem vogais; restauração parcial [יש]. על כול עצה: sobre todo conselho/assunto. אם תתם דרכו: תמם Qal, caminho tornar-se íntegro, condição continua.",
+      "portugues": "segundo o qual não julgará homem algum [?] e não [será consultado] [?] sobre nenhum conselho, por dois anos de dias. Se seu caminho se tornar íntegro"
+    },
+    {
+      "numero": 26,
+      "original": "במושב במדרש ובעצה [ע]ל[ פי ]הרבים אם לוא שגג עוד עד מולאת לו שנתים",
+      "analise": "במושב במדרש ובעצה [ע]ל[ פי ]הרבים: sessão, estudo/exame e conselho, palavras parcialmente restauradas de conforme palavra. אם לוא שגג עוד: שגג Qal perfeito, se não tornou a errar inadvertidamente. עד מולאת לו שנתים: מלא infinitivo, completar para ele dois anos; completa-se em 27.",
+      "portugues": "na sessão, no exame e no conselho, [segundo a palavra dos] muitos, se não agir mais por inadvertência até que se completem para ele dois anos de"
+    },
+    {
+      "numero": 27,
+      "original": "ימים vacat",
+      "analise": "ימים: dias, qualifica a duração de dois anos da linha 26. vacat não contém palavras perdidas. Não transformar o registro curto em linha vazia nem omiti-lo da contagem.",
+      "portugues": "dias."
+    }
+  ],
+  "fase": "rascunho conferido, com dúvidas reservadas para revisão futura",
+  "notas": [
+    {
+      "id": "N1",
+      "linhas": "VIII,1-2",
+      "texto": "O início é uma frase nominal: doze homens e três sacerdotes. [Haverá] liga a frase em português sem alegar verbo hebraico expresso. תמים recebe íntegro, não uma explicação institucional de perfeição; Klein p. 706 / PDF 722. A lista prossegue pela linha 4."
+    },
+    {
+      "id": "N2",
+      "linhas": "VIII,2",
+      "texto": "Com seu companheiro [?]: a impressão traz אם, normalmente se, quando ou sob condição, Klein p. 33 / PDF 49, e não עם, com. O contexto recíproco favorece com; a grafia da fonte foi conservada no original. Não se afirmou emenda comprovada nem identidade fonética das duas palavras. הצנע לכת: andar humildemente; צנע, Klein p. 551-552 / PDF 567-568."
+    },
+    {
+      "id": "N3",
+      "linhas": "VIII,3",
+      "texto": "Disposição firme: יצר סמוך, com סמוך, apoiado/firme, Klein p. 449 / PDF 465; preserva a escolha de disposição já usada para יצר. Ruach quebrantada traduz נשברה, Niphal feminino de שבר; não substituí quebrantada por arrependida como no apoio. O gênero segue o particípio, sem identificação doutrinária."
+    },
+    {
+      "id": "N4",
+      "linhas": "VIII,3",
+      "texto": "Satisfazer a culpa [?]: לרצת עוון. Klein p. 626-627 / PDF 642-643 distingue aceitar/agradar de quitar/pagar em רצה e registra רצון. O contexto pode significar satisfazer, expiar ou aceitar a pena da culpa. Não reduzi automaticamente a expressão a כפר, expiar, que ocorre em 6 e 10. A etimologia e o verbete não encerram a escolha contextual."
+    },
+    {
+      "id": "N5",
+      "linhas": "VIII,3-4",
+      "texto": "Pelos que fazem juízo [?] conserva בעושי משפט como particípio plural construto de עשה, fazer, Klein p. 488 / PDF 504. O primeiro rascunho tinha mediante atos de juízo, leitura próxima ao apoio doing justice, mas apagava a forma participial. Permanece difícil coordenar pessoas com aflição de crisol em 4; alternativa: por atos de justiça e prova de aflição. מצרף é crisol, Klein p. 377 / PDF 393; צרף, refinar/provar, p. 557 / PDF 573. A metáfora foi conservada."
+    },
+    {
+      "id": "N6",
+      "linhas": "VIII,4-6",
+      "texto": "Quando estes existirem pode retomar pessoas ou condições anteriores; o hebraico não explicita coisas como faz o apoio. נכונה, Niphal feminino, concorda com conselho. מטעת: plantação, Klein p. 339 / PDF 355. Casa de santidade, santidade de santidades e testemunhas continuam a predicação coletiva; não acrescentei templo nem uma categoria doutrinária."
+    },
+    {
+      "id": "N7",
+      "linhas": "VIII,5",
+      "texto": "Fundamento [?] para סוד é exceção contextual à forma conselho reservado usada antes. DCH VI, סוד I-II, p. 125-128 / PDF 126-129, inclui 1QS VIII,5 tanto na discussão de conselho quanto na de fundamento. Casa, plantação e muralha favorecem fundamento, mas não eliminam conselho. A grafia sem yod não foi alterada para יסוד. O inglês também prefere foundation. A exceção foi registrada no glossário, sem revisar silenciosamente outras ocorrências."
+    },
+    {
+      "id": "N8",
+      "linhas": "VIII,6",
+      "texto": "Escolhidos da vontade [?]: בחירי רצון. Klein p. 626 / PDF 642 registra vontade, desejo e aceitação. O rascunho tinha da aceitação; a conferência favoreceu vontade, deixando aceitação/favor como alternativa. O apoio acrescenta of God; não acrescentei El onde não está escrito."
+    },
+    {
+      "id": "N9",
+      "linhas": "VIII,7-8",
+      "texto": "Muralha de prova [?]: חומת הבחן. חומה, muralha, Klein p. 210 / PDF 226; בחן, examinar/prova, p. 68-69 / PDF 84-85. A construção nominal permite muralha provada como interpretação, mas não é adjetivo inequívoco. Esquina preciosa conserva פנת יקר; פנה, esquina/canto, p. 513 / PDF 529. Pedra angular é alternativa de expressão arquitetônica; pedra não está escrita separadamente. Não transferi para cá a formulação de outro testemunho."
+    },
+    {
+      "id": "N10",
+      "linhas": "VIII,8",
+      "texto": "Não se apressarão [a sair] de seu lugar [?]: יחישו permite o Hiphil de חוש, apressar-se, Klein p. 211 / PDF 227. [A sair] explicita a ligação portuguesa proposta com de seu lugar. O apoio entende tremer, paralelo a יזדעזעו; deslocar-se é outra leitura contextual possível. A imagem favorece firmeza, mas não torna certa a identificação verbal. יסודותיהו, seus fundamentos, é inserção supralinear da fonte colocada após tremerão; a posição foi conferida na imagem do PDF 113."
+    },
+    {
+      "id": "N11",
+      "linhas": "VIII,9",
+      "texto": "[Eterno] [?] segue a correção editorial עולם para o escrito כולם, todos eles. A alternativa sem correção seria em conhecimento de todos eles, com ligação incerta. A proposta editorial está entre colchetes no português e ambas as leituras permanecem no original. 4Q258 VI,3, p. 522 / PDF 547, imprime בדעת עולם, conhecimento eterno, sem correção entre parênteses nesse ponto. Isso apoia a proposta sem substituir a leitura de 1QS."
+    },
+    {
+      "id": "N12",
+      "linhas": "VIII,9",
+      "texto": "Aroma agradável: ריח ניחוח. ריח, Klein p. 616 / PDF 632; ניחוח, p. 414 / PDF 430. Trata-se de linguagem de oferta; a hipótese etimológica de repouso não autoriza inserir apaziguar uma divindade. ריח é supralinear, conferido no PDF 113."
+    },
+    {
+      "id": "N13",
+      "linhas": "VIII,10-11",
+      "texto": "A adição longa de 10, de e serão para aceitação até e não [haverá] injustiça, e a adição serão separados em 11 foram reinseridas nas respectivas posições de leitura. בתמים דרך, com integridade de caminho, está cancelado dentro da adição e não recebeu tradução ali; a expressão final de 10 está ativa e foi traduzida. Dois anos de dias conserva o complemento ימים. A contagem de letras foi auxiliar, não prova da posição das inserções."
+    },
+    {
+      "id": "N14",
+      "linhas": "VIII,11-12",
+      "texto": "Encontrada [?]: כל דבר é singular, mas ונמצאו é forma plural do Niphal de מצא, e foram encontrados. A proposta portuguesa acompanha o assunto singular toda palavra; o desajuste não foi apagado do original. O homem que pesquisa pode exercer função interpretativa, mas não transformei o particípio דורש em título certo."
+    },
+    {
+      "id": "N15",
+      "linhas": "VIII,12",
+      "texto": "Por temor de uma ruach que recua [?]: מיראת רוח נסוגה. Pode ser receio de deserção, da disposição vacilante do próprio pesquisador ou de uma disposição que se afasta nos demais. נסוגה é particípio feminino de סוג, voltar-se para trás; Klein p. 436 / PDF 452, consulta complementar registrada. O apoio entende espírito de deserção. Não se fixou o sujeito desse temor. סתר, esconder, Klein p. 460 / PDF 476."
+    },
+    {
+      "id": "N16",
+      "linhas": "VIII,13",
+      "texto": "A expressão nestas ordenações é supralinear na fonte; foi ligada à existência da comunidade antes da separação. [Homens] [?] segue a correção editorial אנשי para הנשי. A leitura impressa pode sugerir a forma de mulheres/esposas, mas é irregular neste encaixe; não tratei a correção como letra preservada. O contexto e o paralelo 4Q259 III,4, p. 530 / PDF 555, favorecem homens da injustiça; parte do paralelo é restaurada."
+    },
+    {
+      "id": "N17",
+      "linhas": "VIII,13",
+      "texto": "Caminho dele [?]: הואהא parece pronome com grafia ampliada ou irregular, não o tetragrama. Klein הוא, p. 142 / PDF 158, registra ele/isso, sem resolver a grafia de 1QS. O referente divino decorre da citação seguinte, não de uma reconstrução hebraica do nome. 4Q259 III,4 traz דרך האמת, caminho da verdade; não importei verdade para 1QS."
+    },
+    {
+      "id": "N18",
+      "linhas": "VIII,14",
+      "texto": "A fonte representa o nome por quatro asteriscos, ****, correspondentes ao sinal substitutivo do manuscrito. YHWH segue F10, sem vogais acrescentadas e sem alegar que as quatro letras aparecem na transcrição desta linha. Klein יהוה, p. 255 / PDF 271, foi aberto; a consulta não estabelece pronúncia nem etimologia definitiva. No paralelo 4Q259 III,5, p. 530 / PDF 555, a edição imprime יהוה."
+    },
+    {
+      "id": "N19",
+      "linhas": "VIII,14",
+      "texto": "Elohim é a forma em uso para אלוהים. Aqui לאלוהינו contém a preposição para e o possessivo nosso. A primeira ocorrência efetiva em 1QS recebe original e sentido, nosso Deus. Klein p. 28-29 / PDF 44-45: אל e אלוה/אלהים; forma plural não determina por si o número do referente neste contexto. A entrada de Gênesis no glossário era apenas semente, sem tradução de Gênesis realizada."
+    },
+    {
+      "id": "N20",
+      "linhas": "VIII,14-16",
+      "texto": "A citação corresponde a Yeshayahu 40,3, mas o texto seguido continua sendo 1QS. ערבה, estepe, Klein p. 484 / PDF 500; מסלה, estrada, p. 361 / PDF 377. As duas proposições citadas ficaram em linhas de poesia dentro da mesma linha 14. מדרש התורה em 15 é estudo da instrução, não investigação judicial: ver a consulta de מדרש já documentada em VI N16, Klein p. 321 / PDF 337. [Que] traduz a palavra א[ש]ר parcialmente restaurada; não é suplemento português."
+    },
+    {
+      "id": "N21",
+      "linhas": "VIII,16-19",
+      "texto": "Por sua ruach de santidade mantém o possessivo da fonte sem resolver doutrina. Com mão elevada [?], ביד רמה, é expressão figurada de ação deliberada ou desafiadora; רום, elevar-se, Klein p. 611 / PDF 627. A imagem foi mantida, com o sentido em nota; não confundir רמה com רמיה, engano, de 22."
+    },
+    {
+      "id": "N22",
+      "linhas": "VIII,17.24",
+      "texto": "Pureza [?] retoma a questão técnica de VI N11 e VII N18: טהרה pode designar acesso à condição ou ao alimento puro comunitário. Klein p. 240 / PDF 256 foi consultado nos lotes anteriores; não houve nova abertura desse verbete neste lote. Não preenchi alimento no corpo. São duas ocorrências distintas para revisão."
+    },
+    {
+      "id": "N23",
+      "linhas": "VIII,18-19",
+      "texto": "Conhecer todo o conselho deles não foi ampliado para participar de todas as reuniões, embora a restrição institucional possa estar envolvida. וקרבהו permite a ordem singular faça-o aproximar-se; não acrescentei um novo grupo de agentes plurais como o inglês they. Inscrição em sua posição segue a forma já usada em VI-VII. [Se fará] apenas fecha a frase nominal final em português."
+    },
+    {
+      "id": "N24",
+      "linhas": "VIII,20-23",
+      "texto": "A nova seção prevê expulsão sem retorno por transgressão com mão elevada ou engano. Não harmonizei com a readmissão de 17-19. רמיה conserva engano; a consulta anterior de רמיה, Klein p. 619 / PDF 635, sustenta esse campo, sem provar intenção em todos os contextos. O apoio prefere carelessness, negligência. A diferença e a possibilidade contextual continuam vinculadas a VII N6."
+    },
+    {
+      "id": "N25",
+      "linhas": "VIII,24-25",
+      "texto": "Examinarão o juízo mantém דרשו המשפט como redação jurídica. Não julgará homem algum [?]: איש pode ser objeto do verbo, favorecido pelo contexto, ou sujeito, nenhum homem julgará. A alteração de um homem para homem algum após a comparação apenas tornou clara a negativa portuguesa escolhida; não resolve a ambiguidade hebraica."
+    },
+    {
+      "id": "N26",
+      "linhas": "VIII,25",
+      "texto": "Não [será consultado] [?] segue [יש]אל como Niphal. שאל, Klein p. 634 / PDF 650, distingue perguntar de ser consultado; o sentido passivo é classificado no verbete como pós-bíblico e não basta para datar nem resolver 1QS. Sem vogais, o Qal não perguntará continua possível. A palavra é parcialmente restaurada pela edição; os colchetes identificam essa restauração, além da dúvida de voz."
+    },
+    {
+      "id": "N27",
+      "linhas": "VIII,25-27",
+      "texto": "Se o caminho se tornar íntegro: תתם, de תמם, tornar-se completo, Klein p. 706 / PDF 722. A condição prossegue com sessão, exame e conselho; não acrescentei uma sentença de readmissão que não está escrita aqui. [Segundo a palavra dos] traduz [ע]ל[ פי ] como unidade restaurada. O ימים isolado de 27 foi traduzido por dias e não contado como linha vazia."
+    },
+    {
+      "id": "N28",
+      "linhas": "VIII,13-26",
+      "texto": "Colação localizada: 4Q258 VI-VII, p. 522-524 / PDF 547,549; 4Q259 II-III, p. 528-530 / PDF 553,555. Em 4Q259 III,6-7, depois da instrução ordenada por Mosheh vêm os estatutos do maskil, sem a sequência equivalente a 1QS VIII,16-IX,11 nessa junção preservada. Não se trata de lacuna indicada pelos editores nesse encaixe. A diferença de extensão foi anotada; não se inferiu prioridade histórica nem se suprimiu texto de 1QS."
+    }
+  ],
+  "estado": "rascunho conferido; aprovação filológica de Walber pendente",
+  "apoio_comparado": "Tradução inglesa da Study Edition, consultada depois do rascunho independente deste lote",
+  "apoio_paginas_pdf": [
+    114,
+    116
+  ],
+  "colacao": [
+    "4Q258 VI-VII, p. 522-524 / PDF 547,549",
+    "4Q259 II-III, p. 528-530 / PDF 553,555"
+  ],
+  "consultas_lexicais": [
+    {
+      "termo": "תמים; תמם",
+      "paginas": "Klein p. 706 / PDF 722",
+      "passagens": "VIII,1.25; IX,2.5",
+      "resultado": "Inteiro/íntegro e completar; não impor perfeição doutrinária."
+    },
+    {
+      "termo": "אם",
+      "paginas": "Klein p. 33 / PDF 49",
+      "passagens": "VIII,2",
+      "resultado": "Se/quando/sob condição; não demonstra que a escrita אם equivalha a עם."
+    },
+    {
+      "termo": "צנע",
+      "paginas": "Klein p. 551-552 / PDF 567-568",
+      "passagens": "VIII,2",
+      "resultado": "Humildade e andar humildemente."
+    },
+    {
+      "termo": "סמך; סמוך",
+      "paginas": "Klein p. 449 / PDF 465",
+      "passagens": "VIII,3",
+      "resultado": "Apoio/firmeza; disposição firme."
+    },
+    {
+      "termo": "רצה; רצון",
+      "paginas": "Klein p. 626-627 / PDF 642-643",
+      "passagens": "VIII,3.6.10; IX,4.5.13.24.25",
+      "resultado": "Aceitar/agradar, vontade/aceitação; família com homógrafo de pagar. Não resolve todas as construções."
+    },
+    {
+      "termo": "עשה",
+      "paginas": "Klein p. 488 / PDF 504",
+      "passagens": "VIII,3; IX,26",
+      "resultado": "Fazer; particípios. Verbete não determina a função de בעושי nem o número do referente de עושיו."
+    },
+    {
+      "termo": "מצרף; צרף",
+      "paginas": "Klein p. 377 / PDF 393; p. 557 / PDF 573",
+      "passagens": "VIII,4",
+      "resultado": "Crisol e refinar/provar; metáfora preservada. PDF 575 foi candidato sem o verbete, não apoio."
+    },
+    {
+      "termo": "מטע; מטעה",
+      "paginas": "Klein p. 339 / PDF 355",
+      "passagens": "VIII,5",
+      "resultado": "Plantação; forma feminina construta."
+    },
+    {
+      "termo": "סוד I-II",
+      "paginas": "DCH VI p. 125-128 / PDF 126-129",
+      "passagens": "VIII,5",
+      "resultado": "Conselho reservado e fundamento; p. 128 / PDF 129 cita 1QS VIII,5 e remete à alternativa."
+    },
+    {
+      "termo": "חומה",
+      "paginas": "Klein p. 210 / PDF 226",
+      "passagens": "VIII,7",
+      "resultado": "Muralha."
+    },
+    {
+      "termo": "בחן",
+      "paginas": "Klein p. 68-69 / PDF 84-85",
+      "passagens": "VIII,7; IX,2",
+      "resultado": "Provar/examinar e formas nominais; muralha de prova ainda discutível."
+    },
+    {
+      "termo": "פנה",
+      "paginas": "Klein p. 513 / PDF 529",
+      "passagens": "VIII,7",
+      "resultado": "Esquina/canto; a página PDF 530 não forneceu esse verbete."
+    },
+    {
+      "termo": "חוש I-II",
+      "paginas": "Klein p. 211 / PDF 227",
+      "passagens": "VIII,8",
+      "resultado": "Apressar-se versus campo de sentir; não resolveu a interpretação arquitetônica de יחישו."
+    },
+    {
+      "termo": "ריח; ניחוח",
+      "paginas": "Klein p. 616 / PDF 632; p. 414 / PDF 430",
+      "passagens": "VIII,9; IX,5",
+      "resultado": "Odor e aroma agradável de oferta; PDF 424 tinha remissão, não o desenvolvimento de ניחוח."
+    },
+    {
+      "termo": "חרץ",
+      "paginas": "Klein p. 233 / PDF 249",
+      "passagens": "VIII,10",
+      "resultado": "Cortar/decidir; decidir o juízo. Páginas PDF 247-248 eram derivados ou remissões."
+    },
+    {
+      "termo": "סוג",
+      "paginas": "Klein p. 436 / PDF 452",
+      "passagens": "VIII,12",
+      "resultado": "Voltar-se para trás, recuar; PDF 434 tinha derivado נסיגה, não substituiu a leitura do verbete."
+    },
+    {
+      "termo": "סתר",
+      "paginas": "Klein p. 460 / PDF 476",
+      "passagens": "VIII,12; IX,17.22",
+      "resultado": "Esconder e campo de segredo; não determina sozinho o alcance de ruach de ocultação."
+    },
+    {
+      "termo": "הוא",
+      "paginas": "Klein p. 142 / PDF 158",
+      "passagens": "VIII,13",
+      "resultado": "Pronome ele/isso; a grafia הואהא não foi resolvida pelo verbete."
+    },
+    {
+      "termo": "יהוה",
+      "paginas": "Klein p. 255 / PDF 271",
+      "passagens": "VIII,14",
+      "resultado": "Nome divino; não foi tomada uma vocalização como definitiva."
+    },
+    {
+      "termo": "אל; אלוה; אלהים",
+      "paginas": "Klein p. 28-29 / PDF 44-45",
+      "passagens": "VIII,14; IX,13",
+      "resultado": "El e Elohim, Deus/deuses; a flexão e o contexto precisam ser analisados separadamente. PDF 46 não acrescentou evidência útil."
+    },
+    {
+      "termo": "מסלה",
+      "paginas": "Klein p. 361 / PDF 377",
+      "passagens": "VIII,14",
+      "resultado": "Estrada/via."
+    },
+    {
+      "termo": "ערבה",
+      "paginas": "Klein p. 484 / PDF 500",
+      "passagens": "VIII,14",
+      "resultado": "Estepe, planície desértica."
+    },
+    {
+      "termo": "רום",
+      "paginas": "Klein p. 611 / PDF 627",
+      "passagens": "VIII,17.22; IX,1",
+      "resultado": "Elevar-se, altura; base da imagem da mão elevada, sem resolver sozinho o idiomatismo."
+    },
+    {
+      "termo": "שאל",
+      "paginas": "Klein p. 634 / PDF 650",
+      "passagens": "VIII,25",
+      "resultado": "Perguntar versus ser consultado; classificação pós-bíblica do passivo observada, não usada como datação de 1QS."
+    }
+  ]
+}

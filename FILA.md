@@ -1,6 +1,6 @@
 # Fila de manuscritos e textos para escolha
 
-Estado em 06/12/2026, após a Etapa 0. 1QS foi escolhido por Walber; as colunas I a VII estão traduzidas e conferidas em rascunho, 182 linhas textuais e dois espaços registrados separadamente, com dúvidas abertas. O estilo de I foi aprovado (F26). Os demais textos não foram iniciados. As datas e a ordem são as registradas no catálogo; a organização dos arquivos não constitui uma nova revisão dessas datações.
+Estado em 06/12/2026, após a Etapa 0. 1QS foi escolhido por Walber; as colunas I a IX estão traduzidas e conferidas em rascunho, 235 linhas textuais e dois espaços registrados separadamente, com dúvidas abertas. O estilo de I foi aprovado (F26). Os demais textos não foram iniciados. As datas e a ordem são as registradas no catálogo; a organização dos arquivos não constitui uma nova revisão dessas datações.
 
 | Ordem | Manuscrito | Data do manuscrito | O que contém | Texto-base | Estado |
 |---|---|---|---|---|---|
@@ -58,3 +58,5 @@ O Apócrifo de João (II,1) e os demais volumes ausentes continuam a buscar. O c
 - Bruce: Livros de Jeú e Texto sem Título.
 
 Originais coptas em imagem. Aplica-se F14 antes da tradução.
+
+Atualização de leitura, 06/12/2026: HTML local com 1QS I-IX em 05-traducao/mar-morto/01-regra-da-comunidade/1qs-leitura.html. O material completo continua pendente: X-XI ainda não traduzidas; revisão das dúvidas e aprovação filológica também pendentes.
