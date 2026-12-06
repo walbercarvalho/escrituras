@@ -283,3 +283,22 @@ Autorização: Walber pediu seguir em frente e reiterou continue durante o traba
 - CATALOGO.md, FILA.md, GLOSSARIO.md, PROGRESSO.md, REVISAO-PENDENTE.md e LICOES.md atualizados. balanco.md reúne os nove itens exigidos, com estado editorial explícito. Lições novas L030-L034 têm evidência, condições e limites.
 - O registro final no histórico tem o assunto Traduz 1QS X-XI e encerra rascunho integral com HTML e balanco. O hash efetivo fica no histórico do commit, sem referência circular inventada.
 - Rascunho integral encerrado; revisão filológica futura e aprovação integral de Walber permanecem pendentes. Nenhum sistema de validação foi implementado, nenhum novo livro foi escolhido e nenhuma mensagem foi enviada a terceiros.
+
+
+## 06/12/2026: escolha e preparação do Gênesis Apócrifo
+
+- Walber escolheu mar morto D: Gênesis Apócrifo, testemunho 1QapGen, conforme FILA.md. A escolha foi registrada em F31. Durante a preparação ele ordenou seguir até terminar o livro; F32 registra a continuidade integral, preservando as demais exigências.
+- Leituras: CATALOGO.md, DECISOES.md, GLOSSARIO.md e PROGRESSO.md, nessa ordem, seguidas do diário recente e das lições pertinentes. Usadas especialmente L003-L005, L010, L014, L016, L020-L022 e L028-L034; não transferir para o aramaico as formas verbais hebraicas que o DCH documentou para 1QS.
+- Inspeção de 03-dicionarios: nenhum Jastrow ou dicionário específico de aramaico localizado. A presença de cognatos no Klein não foi tratada como dicionário aramaico. Nenhum verbete aramaico foi consultado, nenhuma linha foi traduzida.
+- Fonte local aberta: The Dead Sea Scrolls Study Edition, segunda edição, 1999. O índice PDF 1336 localizou 1Q20 na p. 26 e 1QapGen ar na p. 28.
+- Abertas as imagens de PDF 51,53,55,57,59,61,63,65,67,69,71,73. A entrada principal vai de p. 28 a 48 / PDF 53 a 73; onze páginas originais, alternadas com apoio inglês não usado para tradução nesta sessão.
+- Conferidos cabeçalhos de 17 colunas: I,II,V,VI,VII,X,XI,XII,XIII,XIV,XV,XVI,XVII,XIX,XX,XXI,XXII. III,IV,VIII,IX,XVIII não têm unidade própria nessa seção da edição. Não se afirmou causa material ou editorial sem evidência, nem se completou o texto de outra fonte.
+- A entrada de fragmentos 1Q20 (1QapGen ar), p. 26 / PDF 51, contém Frag. 1 i, 1 ii e 2 e foi mantida distinta da numeração das colunas. O trabalho registra essa distinção sem decidir apenas pelo nome a relação de cada fragmento com o rolo principal.
+- Fronteira final: em p. 48 / PDF 73 termina XXII e começa CTLevi, outro material. O recorte de trabalho exclui a entrada seguinte; ela não foi traduzida nem escolhida.
+- Entregues preparacao.md, _trabalho/1qapgen-inventario-preparacao.json e _trabalho/1qapgen-extracao-bruta.json na pasta 05-traducao/mar-morto/02-genesis-apocrifo/. A extração bruta preserva blocos, posições e texto; não foi apresentada como original já reconstituído e conferido linha a linha.
+- Comparado SHA-256 da Study Edition ao registro de XI de 1QS; coincidiu. Arquivos 01-fontes, 02, 03 e 04 permaneceram somente leitura. Alterados apenas documentos e arquivos de preparação na área de tradução.
+- Referência pesquisada na página institucional do Palmer Seminary: Marcus Jastrow, A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature, London: Luzac & Co.; New York: G.P. Putnam's Sons, 1903. Volume I, Aleph-Kaph; II, Lamed-Taw. Fonte: https://tmcdaniel.palmerseminary.edu/Jastrow_1%262.htm .
+- A página oferece Jastrow_I.pdf e Jastrow_II.pdf. A abertura desses PDFs pela ferramenta de pesquisa falhou; não houve download, inspeção local, conferência de edição interna ou consulta de verbetes. A identificação foi da página que os oferece. A referência será pedida a Walber conforme F25 e AGENTS.md.
+- O Jastrow cobre outro conjunto de literatura aramaica, cuja época/corpus precisa ser distinguida de Qumran; não foi apresentado como prova definitiva de todos os sentidos do Gênesis Apócrifo. Dúvidas futuras seguirão F28.
+- Atualizados CATALOGO.md, FILA.md e PROGRESSO.md. GLOSSARIO.md e REVISAO-PENDENTE.md não receberam entradas linguísticas, pois ainda não houve tradução. Não há HTML nem balanço final deste material nesta etapa. O encerramento de 1QS continua documentado e suas 123 pendências permanecem abertas.
+- Próximo passo necessário: receber e identificar os dois volumes do Jastrow, reconstruir/analisar a primeira coluna e iniciar as consultas e a tradução. A autorização para completar o material já está registrada; não é preciso perguntar novamente se pode continuar.

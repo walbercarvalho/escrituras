@@ -16,7 +16,7 @@
 
 Primeiro texto escolhido: Regra da Comunidade (1QS), em 05/12/2026 (F20). As onze colunas, I-XI, estão traduzidas e conferidas em rascunho: 283 linhas textuais e dois espaços adicionais de VII. O estilo de I foi aprovado (F26); revisão filológica futura e aprovação integral pendentes.
 
-HTML integral: 05-traducao/mar-morto/01-regra-da-comunidade/1qs-leitura.html. Balanço do rascunho: balanco.md na mesma pasta. Há 123 ocorrências de [?] em 106 linhas e 250 notas. O próximo material aguarda escolha de Walber em FILA.md.
+HTML integral: 05-traducao/mar-morto/01-regra-da-comunidade/1qs-leitura.html. Balanço do rascunho: balanco.md na mesma pasta. Há 123 ocorrências de [?] em 106 linhas e 250 notas. Próximo material escolhido: Gênesis Apócrifo, 1QapGen, opção D, conforme F31-F32. A tradução aramaica aguarda Jastrow I-II; preparação em 05-traducao/mar-morto/02-genesis-apocrifo/preparacao.md.
 
 ## Pendências conhecidas
 
@@ -170,7 +170,7 @@ Entregas: 1qs-coluna-VIII.md, 1qs-coluna-IX.md e 1qs-leitura.html na pasta 05-tr
 Inventário de letras deste lote: VIII 1.301; IX 1.394; total 2.695. A seleção é feita pela linha de base dos segmentos da página, evitando capturar hastes de letras da coluna seguinte no limite do recorte. Igualdade de inventário não demonstra posição nem sentido; as inserções foram lidas nas imagens. A verificação preserva os quatro SHA-256 anteriormente registrados.
 
 
-## Quadro atual: 1QS, colunas I a XI
+## Quadro histórico de encerramento: 1QS, colunas I a XI
 
 Atualização: 06/12/2026. Rascunho integral conferido; aprovação filológica e revisão futura pendentes.
 
@@ -189,3 +189,22 @@ Atualização: 06/12/2026. Rascunho integral conferido; aprovação filológica 
 Inventário de letras do lote: X 1.565, XI 1.308, total 2.873, igual à fonte nos recortes por linha de base. As posições de inserções foram conferidas em imagem. Os quatro SHA-256 anteriores permaneceram iguais. Estes controles não validam a interpretação das dúvidas.
 
 As entregas 1qs-coluna-X.md e 1qs-coluna-XI.md estão na pasta do tratado. Não houve tradução de 1QSa, que aparece na página seguinte da edição. O encerramento do rascunho não substitui a revisão futura de F28.
+
+
+## Quadro atual: Gênesis Apócrifo, 1QapGen
+
+Atualização: 06/12/2026. Walber escolheu D e autorizou seguir até o fim do livro. O trabalho continua autorizado; falta referência para as consultas aramaicas.
+
+| Tarefa | Estado | Quantidade ou evidência |
+|---|---|---|
+| Escolha e continuidade | Registradas | F31 e F32 |
+| Ler registros e lições de 1QS | Realizado | Aplicar limites de extração, corpus e testemunho |
+| Identificar o original local | Concluído | Study Edition p. 28-48 / PDF 53-73 |
+| Conferir cabeçalhos e fronteiras | Realizado | 17 colunas identificadas em 11 páginas originais |
+| Preservar a extração de trabalho | Realizado | Bruta, com posições; ainda não reconstituída por linha |
+| Conferir integridade da fonte | Realizado | SHA-256 igual ao registro anterior |
+| Dicionário de aramaico | Pendente | Jastrow, 1903, volumes I e II, não localizado na pasta |
+| Análise e tradução | Ainda não iniciadas | 0 linhas traduzidas; 0 verbetes aramaicos consultados |
+| HTML e balanço | Pendentes | Serão produzidos com a tradução efetiva |
+
+As colunas sem unidade própria na edição não serão completadas de memória. A entrada de fragmentos 1Q20, PDF 51, fica identificada separadamente da sequência principal. CTLevi, que começa em PDF 73, não integra o livro escolhido. A ausência do dicionário é dependência bibliográfica, não uma dúvida de interpretação já traduzida.

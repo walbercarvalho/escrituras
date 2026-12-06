@@ -1,0 +1,103 @@
+{
+  "data": "06/12/2026",
+  "material": "Gênesis Apócrifo",
+  "testemunho": "1QapGen ar",
+  "fonte": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+  "sha256": "ba692a4a7c09c986f1403013bf3c63a694e376f71dc63fad9f772522cb0ac95d",
+  "igual_ao_registro_anterior": true,
+  "colunas_com_cabecalho_localizado": {
+    "I": [
+      53
+    ],
+    "II": [
+      53,
+      55
+    ],
+    "V": [
+      55
+    ],
+    "VI": [
+      55,
+      57
+    ],
+    "VII": [
+      57
+    ],
+    "X": [
+      57
+    ],
+    "XI": [
+      59
+    ],
+    "XII": [
+      59
+    ],
+    "XIII": [
+      59,
+      61
+    ],
+    "XIV": [
+      61
+    ],
+    "XV": [
+      61
+    ],
+    "XVI": [
+      61,
+      63
+    ],
+    "XVII": [
+      63
+    ],
+    "XIX": [
+      63,
+      65
+    ],
+    "XX": [
+      65,
+      67
+    ],
+    "XXI": [
+      67,
+      69,
+      71
+    ],
+    "XXII": [
+      71,
+      73
+    ]
+  },
+  "colunas_sem_unidade_propria_nesta_edicao": [
+    "III",
+    "IV",
+    "VIII",
+    "IX",
+    "XVIII"
+  ],
+  "limite": "Ausência de cabeçalho/transcrição nesta edição não determina por si o estado físico ou editorial de outra edição.",
+  "paginas_originais_pdf": [
+    53,
+    55,
+    57,
+    59,
+    61,
+    63,
+    65,
+    67,
+    69,
+    71,
+    73
+  ],
+  "entrada_fragmentaria_separada": {
+    "pagina_pdf": 51,
+    "rotulo": "1Q20 (1QapGen ar)",
+    "unidades": [
+      "Frag. 1 i",
+      "Frag. 1 ii",
+      "Frag. 2"
+    ]
+  },
+  "linhas_traduzidas": 0,
+  "consultas_aramaicas_realizadas": 0,
+  "dependencia": "Jastrow, volumes I e II, ainda não localizado em 03-dicionarios"
+}

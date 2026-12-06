@@ -322,4 +322,15 @@ Os nomes dos arquivos foram preservados. Esta relação fornece os caminhos exat
 
 - REVISAO-PENDENTE.md: índice das dúvidas marcadas, com passagem, motivo e nota, para revisão posterior por Walber em outro projeto (F28). O sistema de validação ainda não foi criado.
 
-Atualização de leitura, 06/12/2026: HTML local com 1QS I-XI em 05-traducao/mar-morto/01-regra-da-comunidade/1qs-leitura.html. Rascunho integral concluído; revisão das dúvidas e aprovação filológica pendentes. Balanço em 05-traducao/mar-morto/01-regra-da-comunidade/balanco.md. O próximo material aguarda escolha de Walber.
+Atualização de leitura, 06/12/2026: HTML local com 1QS I-XI em 05-traducao/mar-morto/01-regra-da-comunidade/1qs-leitura.html. Rascunho integral concluído; revisão das dúvidas e aprovação filológica pendentes. Balanço em 05-traducao/mar-morto/01-regra-da-comunidade/balanco.md. Em 06/12/2026 Walber escolheu a opção D, Gênesis Apócrifo, 1QapGen, e autorizou a continuidade até o fim. Fonte preparada em 05-traducao/mar-morto/02-genesis-apocrifo/; tradução ainda não iniciada, aguardando dicionário de aramaico.
+
+
+## 9. Gênesis Apócrifo: preparação em 06/12/2026
+
+Testemunho escolhido: 1QapGen ar, opção D de FILA.md, decisões F31-F32. Entrada principal da Study Edition, p. 28-48 / PDF 53-73, páginas ímpares: onze páginas originais abertas para conferir limites e cabeçalhos. A transcrição apresenta 17 colunas identificadas, I, II, V, VI, VII, X-XVII e XIX-XXII; não há unidades próprias III, IV, VIII, IX e XVIII nesse trecho da edição. A entrada fragmentária separada 1Q20 (1QapGen ar), p. 26 / PDF 51, foi identificada e conservada separadamente no trabalho.
+
+0 linhas traduzidas. Falta dicionário aramaico. Pedido preparado para Marcus Jastrow, A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature, 1903, volumes I, Aleph-Kaph, e II, Lamed-Taw. Nenhum Jastrow foi localizado em 03-dicionarios na inspeção desta sessão.
+
+Referência institucional: https://tmcdaniel.palmerseminary.edu/Jastrow_1%262.htm . A página confirma os dados e fornece links; os PDFs não foram baixados nem inspecionados localmente. O corpus targúmico/talmúdico/midráshico não deve ser confundido com aramaico de Qumran.
+
+Entregas preparatórias: 05-traducao/mar-morto/02-genesis-apocrifo/preparacao.md e _trabalho/1qapgen-inventario-preparacao.json, com mapa das colunas e estado das dependências. A extração bruta mantém posições e ainda precisa de reconstrução/conferência linha a linha.
