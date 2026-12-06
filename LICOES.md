@@ -133,3 +133,11 @@ Data: 05/12/2026. Origem: recebimento de referências.
 Um título genérico no nome do arquivo não demonstra que a coleção esteja completa. O PDF The dictionary of classical Hebrew recebido é o volume II, conforme folha de rosto e dados editoriais nas páginas PDF 7-8; o arquivo Yodh-Lamedh é o volume IV, conforme página PDF 5. Naquela primeira inspeção, o VI solicitado ainda estava pendente; foi recebido depois e identificado pelas páginas PDF 4-6. Hebrew reference.pdf é uma tese de Susan Anne Groom, não um dicionário.
 
 Aplicação: registrar título interno, volume, edição e função antes de indicar um livro como disponível para uma consulta específica. Abertura das páginas iniciais não equivale a consulta de verbetes ou conferência integral do arquivo. O DjVu recebido foi registrado apenas pelo nome porque seu conteúdo não foi aberto.
+
+## L015: consultar a ocorrência, distinguir homônimos e registrar a correção
+
+Data: 05/12/2026. Origem: reconsulta de 1QS III,2 e III,9; evidência em 05-traducao/mar-morto/01-regra-da-comunidade/_trabalho/1qs-consultas-novas-fontes.md, notas III N2 e N10. O material ainda não terminou; o balanço final permanece a fazer.
+
+DCH II p. 437 / PDF 441 registra דוכי no campo de pureza e cita III,9. Isso permitiu corrigir a proposta de quebrantamento, que se apoiava insuficientemente na aproximação etimológica do Klein. DCH VI p. 103 / PDF 104 cita III,2 sob a hipótese de propósito e admite outra análise; a entrada vizinha de sujeira cita outro texto. Consultar a página não dispensa distinguir qual referência pertence a qual verbete.
+
+Aplicação: quando o léxico geral não documentar um uso do corpus, procurar a ocorrência em fonte especializada, comparar sintaxe e contexto e registrar antes/depois com páginas. A ausência no primeiro dicionário não autoriza escolher por etimologia nem copiar o apoio. Limite: uma citação lexical localizada ainda pode ser uma análise discutível; manter alternativas e [?] quando exigido pela evidência e pela F28.

@@ -96,3 +96,11 @@ Referências de identificação: https://cart.sbl-site.org/books/058006C ; https
 - Também recebido e aberto o PDF de Gesenius' Hebrew Grammar, segunda edição inglesa de 1910, revista por Cowley a partir da edição de Kautzsch. O verso lista reimpressões até 1956. A edição do DjVu anterior continua sem confirmação.
 - Caminhos exatos e limites da inspeção registrados no CATALOGO.md, seção 3.5. Os dois PDFs foram preservados sem renomeação, edição ou movimento.
 - Inspeção bibliográfica concluída; nenhum verbete ou seção gramatical foi usado para rever 1QS nesta etapa. Permanecem 16 marcadores de dúvida em 15 linhas, reservados para o projeto futuro.
+
+## 05/12/2026: novas fontes aplicadas a 1QS
+
+- Concluídas consultas visuais: DCH II p. 437 / PDF 441; DCH VI p. 103 / PDF 104; GKC §117 ii e kk, p. 371-372 / PDF 395-396.
+- III,2: tumulto [?] corrigido para propósito [?]; III,9: quebrantamento [?] corrigido para pureza [?]. Notas N2 e N10 atualizadas com as alternativas e os limites.
+- II,5-6: nota N4 ampliada com a possibilidade gramatical do segundo acusativo; português mantido.
+- Relatório entregue: 05-traducao/mar-morto/01-regra-da-comunidade/_trabalho/1qs-consultas-novas-fontes.md. Análises, consultas, conferências, glossário e índice de revisão atualizados.
+- Total permanece: I-III, 78 linhas traduzidas, 16 marcadores de dúvida em 15 linhas. Nenhuma nova coluna traduzida; revisão futura e aprovação filológica pendentes.

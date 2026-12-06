@@ -34,3 +34,9 @@ Apoio: mesma edição, p. 75 e 77 / PDF 100 e 102. O recorte da p. 77 termina na
 ## Complemento final antes da entrega
 
 Consultas lexicais complementares registradas em consultas.md; as dúvidas persistem. Em III,13.19, origens foi revisto para gerações com a mesma forma para תולדות, Klein p. 694 / PDF 710. A quantidade de notas desta unidade passou a 21.
+
+## Reconsulta de 05/12/2026 às novas fontes
+
+III,2 e III,9 relidas na imagem do original, p. 74 / PDF 99. Grafias סאון e דוכי preservadas, sem troca de consoantes, vocalização acrescentada, fusão ou renumeração de linhas. Com o DCH, tumulto [?] foi substituído por propósito [?], e quebrantamento [?] por pureza [?]. A comparação foi retomada no apoio, p. 75 / PDF 100, que interpreta respectivamente lodo e arrependimento; essa diferença ficou explicada em N2 e N10. As afirmações anteriores neste arquivo documentam a sequência histórica, não a proposta atual.
+
+Ver [relatório das consultas](1qs-consultas-novas-fontes.md). Marcadores e identificadores de revisão futura mantidos.

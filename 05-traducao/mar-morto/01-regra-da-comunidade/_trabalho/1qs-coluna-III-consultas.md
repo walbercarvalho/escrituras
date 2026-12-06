@@ -36,3 +36,7 @@ Consultas adicionais nas imagens das páginas, após os primeiros registros no h
 | מעון | 365 / 381 | III,19 | Morada, habitação, toca; a referência etimológica a עין não transforma o sentido lexical em fonte. |
 | תולדה; תולדות | 694 / 710 | III,13.19 | Nascimento/procriação e gerações; o verbete também registra resultados e natureza em períodos posteriores. A revisão prefere gerações, explicitando a alternativa natureza no contexto. |
 | תור | 695 / 711 | III,3 | Buscar, explorar; sustenta buscar a obstinação do coração para מתור, em vez de importar maintains do apoio. |
+
+## Novas fontes consultadas, 05/12/2026
+
+O registro acima conserva as consultas anteriores ao Klein. DCH VI, p. 103 / PDF 104, e DCH II, p. 437 / PDF 441, foram lidos nas imagens e aplicados a III,2 e III,9. As propostas atuais são propósito [?] e pureza [?]; as hipóteses anteriores ficaram no histórico. Ver arquivos exatos, análise, resultados e limites em [Consultas às novas fontes](1qs-consultas-novas-fontes.md).

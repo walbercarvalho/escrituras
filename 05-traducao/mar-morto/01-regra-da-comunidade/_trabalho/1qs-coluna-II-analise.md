@@ -157,3 +157,9 @@ vacat ככה יעשו שנה בשנה כול יומי ממשלת בליעל הכ
 [בברית א]ל ללכת בשרירות לבו לוא [יעבור בי]חד אמתו כיא געלה
 
 [בברית א]ל: restauração editorial parcialmente dentro de El. ללכת: הלך infinitivo, finalidade/conduta. בשרירות לבו: obstinação do coração dele. לוא [יעבור בי]חד אמתו: não passará/entrará na comunidade da verdade dele, parte restaurada. כיא געלה: pois rejeitou, געל Qal 3fs; sujeito נפשו só na coluna III.
+
+## Reanálise após as novas fontes, 05/12/2026
+
+A análise acima conserva a fase inicial. A atualização posterior à comparação e às novas consultas está nos dados atuais e no relatório [Consultas às novas fontes](1qs-consultas-novas-fontes.md).
+
+- Linhas 5-6: נתן com objeto pronominal -כה e possível segundo acusativo predicativo זעוה. GKC §117 ii e kk documenta a construção geral; não resolve a aplicação a esta maldição de 1QS. O texto português permanece igual.

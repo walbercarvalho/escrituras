@@ -49,6 +49,12 @@ Registrado em 05/12/2026. Formas propostas em uso, sem apagar as ocorrências se
 - מלאך: mensageiro (III,20-24); o campo lexical inclui anjo. Não é um nome pessoal.
 - סוד: conselho reservado (II,25); assembleia/segredo são alternativas do campo.
 - נדה: impureza; águas de impureza é expressão ritual, esclarecida nas notas.
-- תעודה: determinações [?] em III,10.16; permanece a dúvida de I,9. סאון e דוכי também aguardam confirmação especializada; não são formas fixadas como certas.
+- תעודה: determinações [?] em III,10.16; permanece a dúvida de I,9. As novas consultas de סאון e דוכי estão registradas abaixo; as propostas continuam sujeitas à revisão futura.
 
 - תולדות: gerações em III,13.19, após consulta adicional ao Klein p. 694 / PDF 710. Origens foi a opção anterior; natureza permanece alternativa contextual em nota. מעון: morada, p. 365 / PDF 381; não substituir pelo sentido de uma raiz proposta etimologicamente.
+
+## Aplicação do DCH em 1QS, 05/12/2026
+
+- סאון, III,2: propósito [?], em com propósito de perversidade. DCH VI, p. 103 / PDF 104, cita a ocorrência; a hipótese anterior era tumulto [?], sem confirmação da aproximação com שאון. A alternativa por passos de bota do DCH e lodo do apoio permanecem em III N2. Não se fixa vocalização nem se generaliza o sentido para outros contextos.
+- דוכי, III,9: pureza [?], em águas de pureza. DCH II, verbete דכי II, p. 437 / PDF 441, registra a grafia e a ocorrência. Limpeza era a primeira proposta; quebrantamento foi a escolha intermediária, agora corrigida por insuficiência de apoio. O [?] conserva a revisão futura, sem anular a evidência lexical nova.
+- Relatório: 05-traducao/mar-morto/01-regra-da-comunidade/_trabalho/1qs-consultas-novas-fontes.md. Não há novo nome próprio ou termo mantido por transliteração nesta atualização.

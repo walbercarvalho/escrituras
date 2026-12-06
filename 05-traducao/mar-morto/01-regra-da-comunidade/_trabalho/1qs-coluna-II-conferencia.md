@@ -32,3 +32,9 @@ Apoio: mesma edição, p. 71 e 73 / PDF 96 e 98, somente depois do rascunho.
 ## Complemento final antes da entrega
 
 Consultas lexicais complementares registradas em consultas.md; as dúvidas persistem. As consultas de אחז e ספה completam as referências de II,9.14, sem alterar o português.
+
+## Reconsulta de 05/12/2026 às novas fontes
+
+A nota N4 foi ampliada com GKC §117 ii e kk, p. 371-372 / PDF 395-396. A construção de segundo acusativo é possível sem ל; isso corrige a insuficiência da justificativa anterior, mas não encerra a leitura contextual. O corpo da tradução e o original não foram alterados.
+
+Ver [relatório das consultas](1qs-consultas-novas-fontes.md). Marcadores e identificadores de revisão futura mantidos.

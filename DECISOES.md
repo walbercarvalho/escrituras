@@ -71,3 +71,5 @@ F28. Dúvidas e revisão posterior, instrução direta de Walber em 05/12/2026: 
 Atualização factual de F27, 05/12/2026: Walber informou que colocou os livros em 03-dicionarios. A inspeção confirmou DCH II e IV; o VI ainda não foi localizado. Outros quatro arquivos foram recebidos, conforme CATALOGO.md. Não houve nova regra editorial nem resolução das dúvidas da F28.
 
 Atualização complementar de F27, 05/12/2026: Walber informou novo arquivo na pasta. Confirmado o DCH VI (Samekh-Pe, exemplar de 2011); o pedido dos volumes II e VI está atendido. Também recebido um PDF de Gesenius, identificado nas páginas iniciais. A F28 continua valendo; a identificação não resolve as dúvidas de tradução.
+
+F29. Uso imediato das fontes recebidas, instrução direta de Walber em 05/12/2026: "use agora as fontes que me pediu". Aplicar os volumes II e VI do DCH às questões que motivaram o pedido, documentando consultas e resultados. A instrução não revoga a F28 nem significa aprovação filológica das propostas produzidas.

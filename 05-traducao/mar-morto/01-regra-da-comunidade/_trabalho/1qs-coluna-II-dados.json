@@ -45,7 +45,7 @@
     {
       "numero": 6,
       "original": "אל זעוה ביד כול נוקמי נקם ויפקיד אחריכה כלה ביד כול משלמי",
-      "analise": "אל é o sujeito de יתנכה. זעוה, terror, predicativo cuja ligação é difícil. ביד כול נוקמי נקם: pela mão de todos os vingadores de vingança, נקם repetido. ויפקיד: פקד, Hiphil volitivo, determinar/encarregar; אחריכה, atrás de ti. כלה, destruição. ביד כול משלמי: particípio Piel construto plural de שלם; complemento na linha 7.",
+      "analise": "אל é o sujeito de יתנכה. זעוה, terror, predicativo cuja ligação é difícil. ביד כול נוקמי נקם: pela mão de todos os vingadores de vingança, נקם repetido. ויפקיד: פקד, Hiphil volitivo, determinar/encarregar; אחריכה, atrás de ti. כלה, destruição. ביד כול משלמי: particípio Piel construto plural de שלם; complemento na linha 7. Consulta posterior: GKC §117 ii, kk, p. 371-372 / PDF 395-396, admite segundo acusativo predicativo com נתן; זעוה pode indicar a condição do objeto -כה, sem exigir ל. A aplicação contextual permanece [?].",
       "portugues": "El [como] terror [?], pela mão de todos os vingadores de vingança, e determine atrás de ti destruição, pela mão de todos os que pagam"
     },
     {
@@ -195,7 +195,7 @@
     {
       "id": "N4",
       "linhas": "II,5-6",
-      "texto": "[?] יתנכה אל זעוה: conservou-se Que te dê El [como] terror, com suplemento visível. Também se pode entender entregar-te ao terror; a tradução inglesa adota essa ligação. Klein, זעוה, p. 201 / PDF 217, confirma terror, mas não resolve a ausência de ל antes do nome. A sintaxe continua aberta."
+      "texto": "[?] יתנכה אל זעוה: conservou-se Que te dê El [como] terror, com suplemento visível. Também se pode entender entregar-te ao terror; a tradução inglesa adota essa ligação. Klein, זעוה, p. 201 / PDF 217, confirma terror. Consulta complementar de 05/12/2026: Gesenius-Kautzsch-Cowley, §117 ii, p. 371 / PDF 395, descreve um segundo acusativo que indica resultado ou condição e inclui נתן, dar/constituir, entre os verbos que admitem essa construção; §117 kk, p. 372 / PDF 396, distingue a função dos dois complementos. Portanto, a ausência de ל não exclui a análise de זעוה como predicativo do objeto -כה. Essa possibilidade sustenta [como] terror, mas a gramática trata principalmente de hebraico bíblico e não comenta esta linha de 1QS. A escolha contextual e a ligação de ביד continuam abertas; nenhum ל foi acrescentado ao original. Ver 1qs-consultas-novas-fontes.md e 1QS-II-06 de REVISAO-PENDENTE.md."
     },
     {
       "id": "N5",
@@ -258,5 +258,13 @@
       "texto": "Consultados os originais de 4Q256 II-III, p. 512 / PDF 537, e 4Q257 II, p. 516 / PDF 541. Os trechos conservados se sobrepõem às maldições; muitas palavras estão em lacunas/restaurações. A coordenação וישא em 4Q256 III,3 tem um e inicial onde 1QS II,9 tem ישא. Esse e não foi levado ao corpo de 1QS. Não se identificou nesses trechos uma leitura preservada que resolvesse אוחזי אבות. Isto é comparação localizada, não colação completa de todos os fragmentos."
     }
   ],
-  "estado": "rascunho conferido; duvidas abertas; nao aprovado filologicamente"
+  "estado": "rascunho conferido; duvidas abertas; nao aprovado filologicamente",
+  "consultas_complementares": {
+    "data": "2026-12-05",
+    "relatorio": "1qs-consultas-novas-fontes.md",
+    "notas_atualizadas": [
+      "N4"
+    ],
+    "estado": "propostas documentadas; revisão futura mantida"
+  }
 }

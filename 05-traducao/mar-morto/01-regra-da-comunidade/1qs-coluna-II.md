@@ -182,7 +182,7 @@ Levantar a face é a imagem hebraica conservada. Na bênção, exprime acolhimen
 
 **N4 | II,5-6**
 
-[?] יתנכה אל זעוה: conservou-se Que te dê El [como] terror, com suplemento visível. Também se pode entender entregar-te ao terror; a tradução inglesa adota essa ligação. Klein, זעוה, p. 201 / PDF 217, confirma terror, mas não resolve a ausência de ל antes do nome. A sintaxe continua aberta.
+[?] יתנכה אל זעוה: conservou-se Que te dê El [como] terror, com suplemento visível. Também se pode entender entregar-te ao terror; a tradução inglesa adota essa ligação. Klein, זעוה, p. 201 / PDF 217, confirma terror. Consulta complementar de 05/12/2026: Gesenius-Kautzsch-Cowley, §117 ii, p. 371 / PDF 395, descreve um segundo acusativo que indica resultado ou condição e inclui נתן, dar/constituir, entre os verbos que admitem essa construção; §117 kk, p. 372 / PDF 396, distingue a função dos dois complementos. Portanto, a ausência de ל não exclui a análise de זעוה como predicativo do objeto -כה. Essa possibilidade sustenta [como] terror, mas a gramática trata principalmente de hebraico bíblico e não comenta esta linha de 1QS. A escolha contextual e a ligação de ביד continuam abertas; nenhum ל foi acrescentado ao original. Ver 1qs-consultas-novas-fontes.md e 1QS-II-06 de REVISAO-PENDENTE.md.
 
 **N5 | II,6-8**
 

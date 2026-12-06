@@ -135,3 +135,19 @@ Acrescentar uma entrada datada a cada sessão ou lote. Informar o material e a u
 |---|---|
 | 03-dicionarios/Gesenius Hebrew Grammar (Heinrich Friedrich Wilhelm Gesenius etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf | 28a42ed1f001c66d14fc95d0c888c2f424a168e3d34c01748efad366440fde69 |
 | 03-dicionarios/The Dictionary of Classical Hebrew Sameh-Pe (David J. A. Clines) (z-library.sk, 1lib.sk, z-lib.sk).pdf | 407495021b295b5c6cc44fe32fed32087e5f84761e64f36006aca0403f6f8177 |
+
+## 05/12/2026: aplicação efetiva do DCH II, VI e de Gesenius
+
+Pedido: Walber determinou usar agora as fontes que havia obtido; registrado como F29, mantendo F28.
+
+Ações e evidências:
+- Leitura visual de DCH II p. 437 / PDF 441, דכי II, e DCH VI p. 103 / PDF 104, סאון. Ambos citam expressamente as linhas de 1QS em questão. A primeira página de verbetes do VI não mostra número; foi localizada entre as páginas numeradas 102 e 104. A numeração impressa do II foi lida na imagem, sem supor deslocamento fixo a partir das páginas iniciais.
+- GKC §117 ii e kk, p. 371-372 / PDF 395-396, lido para testar a possibilidade de segundo acusativo com נתן em II,5-6.
+- Original de III,2 e III,9 reaberto na imagem da Study Edition p. 74 / PDF 99. Comparação localizada retomada com o apoio p. 75 / PDF 100. Não se fez nova colação de testemunhos nem revisão integral de todas as colunas nesta sessão.
+- Duas correções de proposta: em III,2, tumulto [?] passou a propósito [?]; em III,9, quebrantamento [?] passou a pureza [?]. A aproximação anterior com שאון e a derivação de quebrantar tinham apoio insuficiente; isso está explicitado nas notas. Não se atribuiu a entrada vizinha de sujeira do DCH VI a 1QS.
+- II N4 ampliada: falta de ל não impede um predicativo do objeto. A construção bíblica documentada não resolve sozinha a frase qumrânica, que continua com [?].
+- Original, numeração e rascunhos iniciais preservados. Reanálises em apêndices datados e nos dados atuais; notas III N2/N10 e II N4 atualizadas nas entregas. As três fontes novas mantiveram os SHA-256 registrados no recebimento.
+- Relatório completo: 05-traducao/mar-morto/01-regra-da-comunidade/_trabalho/1qs-consultas-novas-fontes.md. Atualizados CATALOGO, DECISOES, GLOSSARIO, PROGRESSO, REVISAO-PENDENTE, LICOES e registros de trabalho pertinentes.
+- Escopo: duas linhas portuguesas alteradas, três notas ampliadas; nenhuma linha nova traduzida. Mantidos 78 linhas, 16 marcadores em 15 linhas e os 16 identificadores de revisão futura.
+- Pendências: validação contextual posterior por Walber, demais dúvidas do índice, continuação de 1QS. DCH IV e livros metodológicos não foram usados para decisões lexicais nesta sessão. Não foi criado sistema de validação nem balanço final do tratado.
+- Conferência final executada: numeração de 1 a 26 em cada coluna; texto e notas coincidentes entre entregas e dados; originais e rascunhos iniciais idênticos ao registro anterior; somente III,2 e III,9 alteradas no português; 78 linhas, 16 marcadores em 15 linhas e 16 identificadores preservados. Verificações de integridade não demonstram correção filológica definitiva.

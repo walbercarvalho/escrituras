@@ -161,3 +161,10 @@ vacat למשכיל להבין וללמד את כול בני אור בתולדו�
 ## Ajustes após as consultas e a comparação
 
 A análise inicial acima precede o português. Em III,9, a leitura inicial limpeza não foi estabelecida no Klein; a entrega usa quebrantamento [?], com o limite lexical explicado. Em III,2, tumulto recebeu [?] por falta de confirmação para a grafia סאון. A alternativa olho/fonte e a ligação de ליחד também permanecem abertas. Em III,16-17, a revisão separou a oração nominal Em sua mão [estão] os juízos. Ver as notas, sem tomar as hipóteses iniciais como conclusões.
+
+## Reanálise após as novas fontes, 05/12/2026
+
+A análise acima conserva a fase inicial. A atualização posterior à comparação e às novas consultas está nos dados atuais e no relatório [Consultas às novas fontes](1qs-consultas-novas-fontes.md).
+
+- Linha 2: ב + סאון, substantivo interpretado provisoriamente como propósito; רשע complementa o nome. Cláusula nominal com מחרשו, seu lavrar. O DCH VI cita esta linha e oferece também outra análise; por isso [?] permanece.
+- Linha 9: מי, águas em estado construto, seguido de דוכי, pureza, conforme DCH II. O enquadramento é ritual, não uma etimologia de quebrantar. A proposta atual é águas de pureza [?].

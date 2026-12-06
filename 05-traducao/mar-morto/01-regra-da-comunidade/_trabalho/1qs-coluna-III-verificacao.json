@@ -30,5 +30,66 @@
     }
   ],
   "limite": "Verificacoes de integridade nao demonstram por si a correcao filologica. Colacao localizada; duvidas mantidas.",
-  "checagem_lexical_final": "consultas complementares documentadas; em III,13.19, origens revisto para geracoes"
+  "checagem_lexical_final": "consultas complementares documentadas; em III,13.19, origens revisto para geracoes",
+  "reconsulta_novas_fontes": {
+    "data": "2026-12-05",
+    "relatorio": "1qs-consultas-novas-fontes.md",
+    "notas": [
+      "N2",
+      "N10"
+    ],
+    "fontes": [
+      {
+        "obra": "DCH II",
+        "arquivo": "03-dicionarios/The dictionary of classical Hebrew (Clines, David J. A. etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+        "paginas_impressas": 437,
+        "paginas_pdf": [
+          441
+        ],
+        "sha256": "ea1513160c8d6f79934ad4fb8c522b7328ef6a25b5470e212a312473d7b1f0bd",
+        "igual_ao_recebimento": true
+      },
+      {
+        "obra": "DCH VI",
+        "arquivo": "03-dicionarios/The Dictionary of Classical Hebrew Sameh-Pe (David J. A. Clines) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+        "paginas_impressas": 103,
+        "paginas_pdf": [
+          104
+        ],
+        "sha256": "407495021b295b5c6cc44fe32fed32087e5f84761e64f36006aca0403f6f8177",
+        "igual_ao_recebimento": true
+      },
+      {
+        "obra": "GKC",
+        "arquivo": "03-dicionarios/Gesenius Hebrew Grammar (Heinrich Friedrich Wilhelm Gesenius etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+        "paginas_impressas": "371-372",
+        "paginas_pdf": [
+          395,
+          396
+        ],
+        "sha256": "28a42ed1f001c66d14fc95d0c888c2f424a168e3d34c01748efad366440fde69",
+        "igual_ao_recebimento": true
+      }
+    ],
+    "limite": "Consulta visual localizada; nenhuma aprovação filológica final. Contagens e preservação conferidas nesta atualização.",
+    "checagem_final": {
+      "numeracao_1_a_26": true,
+      "original_e_rascunho_inicial_iguais_ao_commit_anterior": true,
+      "texto_e_notas_coincidem_com_dados": true,
+      "linhas_portuguesas_alteradas": [
+        2,
+        9
+      ],
+      "marcadores": 7,
+      "linhas_com_duvida": [
+        2,
+        3,
+        7,
+        9,
+        10,
+        16
+      ],
+      "limite": "Conferência estrutural e de preservação; não substitui avaliação filológica."
+    }
+  }
 }

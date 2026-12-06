@@ -20,7 +20,7 @@ sua alma a disciplina de conhecimento. Nos juízos de justiça não se firmou pa
 
 ודעתו וכוחו והונו לוא יבואו בעצת יחד כיא בסאון רשע מחרשו וגואלים
 
-E seu conhecimento e sua força e seus bens não entrarão no conselho da comunidade, pois em tumulto [?] de perversidade [está] seu lavrar, e impurezas
+E seu conhecimento e sua força e seus bens não entrarão no conselho da comunidade, pois com propósito [?] de perversidade [está] seu lavrar, e impurezas
 
 **III,3**
 
@@ -62,7 +62,7 @@ as suas iniquidades; e pela ruach de retidão e humildade será expiado seu peca
 
 בשרו להזות במי נדה ולהתקדש במי דוכי ויהכין פעמיו להלכת תמים
 
-sua carne, para aspergir com águas de impureza e santificar-se com águas de quebrantamento [?]. E firmará seus passos para andar íntegro
+sua carne, para aspergir com águas de impureza e santificar-se com águas de pureza [?]. E firmará seus passos para andar íntegro
 
 **III,10**
 
@@ -174,7 +174,7 @@ A coluna começa continuando II,26: sua alma é sujeito de rejeitou. ביסור�
 
 **N2 | III,2**
 
-[?] סאון está escrito com ס no testemunho, conservado no original. O inglês interpreta lodo; o rascunho inicial tinha tumulto, ligado à possibilidade de grafia de שאון com ש. Klein p. 432 / PDF 448 traz סאון como sandália, e p. 633 / PDF 649 traz שאון como tumulto. Isso não confirma a equivalência no hebraico de Qumran. Tumulto ficou assinalado como dúvida, em vez de uma troca silenciosa por lodo. Lavrar preserva a imagem de חרש, cujo campo está documentado em חריש/חרישה, p. 232 / PDF 248. Impurezas liga-se a גאל II, contaminar, e não a גאל I, remir (p. 88 / PDF 104).
+[?] סאון permanece com ס, conforme a transcrição do testemunho. Consulta de 05/12/2026: DCH VI, p. 103 / PDF 104, registra um substantivo de sentido propósito, citando expressamente 1QS III,2, e admite alternativamente a análise por passos de bota. O rascunho passa de em tumulto [?] para com propósito [?], tomando ב como preposição de acompanhamento e רשע como complemento nominal, de perversidade. A cláusula nominal mantém seu lavrar e o suplemento [está]. O Klein p. 432 / PDF 448 registra sandália; שאון, tumulto, tem outra consoante inicial (p. 633 / PDF 649). A escolha anterior de tumulto não tinha confirmação suficiente. O apoio inglês interpreta lodo; na página do DCH, a entrada vizinha de sujeira cita outra passagem, 4QBeat 2,16, e não deve ser confundida com o verbete que cita 1QS III,2. Propósito é a hipótese agora adotada, sem emendar o original; não é uma leitura definitivamente validada. Lavrar conserva a imagem de חרש, documentada na família חריש/חרישה, Klein p. 232 / PDF 248. Impurezas liga-se a גאל II, contaminar, distinto de גאל I, remir (p. 88 / PDF 104). Ver o relatório 1qs-consultas-novas-fontes.md e o item 1QS-III-02 de REVISAO-PENDENTE.md.
 
 **N3 | III,3**
 
@@ -206,7 +206,7 @@ ruach aparece com conselho da verdade, santidade, retidão e humildade. O campo 
 
 **N10 | III,9**
 
-[?] דוכי: o rascunho independente tinha limpeza, mas essa acepção não foi estabelecida no Klein. A página lida, p. 124 / PDF 140, tem דכי como ondas e o grupo דכא/דכה como quebrantar, com adjetivo contrito. O apoio inglês interpreta arrependimento. A revisão adota quebrantamento como hipótese explícita, com [?]; a consulta não autoriza apresentar essa acepção qumrânica como demonstrada por etimologia. É necessária confirmação em léxico especializado. Não se traduz pelo inglês como fonte.
+[?] דוכי: consulta de 05/12/2026 ao DCH II, p. 437 / PDF 441, no verbete דכי II, que registra a grafia qumrânica דוכי e cita expressamente מי דוכי em 1QS III,9 no campo de limpeza/pureza. מי é a forma construta de águas; דוכי é o complemento nominal, pureza. O paralelo de aspersão, santificação, águas e carne em III,8-9 favorece esse campo ritual. Corrigido águas de quebrantamento [?] para águas de pureza [?]. O primeiro rascunho tinha limpeza; a passagem posterior a quebrantamento se apoiou insuficientemente nos verbetes דכי/דכא/דכה do Klein, p. 124 / PDF 140, e na comparação com arrependimento do apoio inglês. A semelhança com esmagar/contrito não estabelece o sentido desta ocorrência. O DCH separa este verbete do homônimo ligado ao bater das ondas. Pureza passa a ser a proposta lexical documentada; a marca de revisão futura é mantida conforme F28, sem apresentar um dicionário isolado como validação definitiva. Ver 1qs-consultas-novas-fontes.md e 1QS-III-09 de REVISAO-PENDENTE.md.
 
 **N11 | III,10.16**
 

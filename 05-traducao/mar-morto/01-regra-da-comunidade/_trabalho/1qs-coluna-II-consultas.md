@@ -29,3 +29,7 @@ Consultas adicionais nas imagens das páginas, após os primeiros registros no h
 |---|---|---|---|
 | אחז | 17 / 33 | II,9 | Segurar, agarrar; a função de intercessor não é demonstrada por este verbo isolado. A frase אוחזי אבות continua [?]. |
 | ספה I | 453 / 469 | II,14 | Varrer, destruir; Nifal passivo. Confirma será varrida, sem apagar a imagem da sede e da saciedade. |
+
+## Novas fontes consultadas, 05/12/2026
+
+O registro acima conserva as consultas anteriores ao Klein. Gesenius-Kautzsch-Cowley, §117 ii e kk, p. 371-372 / PDF 395-396, foi lido nas imagens e aplicado à análise de II,5-6. A hipótese [como] terror [?] permanece. Ver arquivos exatos, análise, resultados e limites em [Consultas às novas fontes](1qs-consultas-novas-fontes.md).

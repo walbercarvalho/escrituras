@@ -28,5 +28,40 @@
     }
   ],
   "limite": "Verificacoes de integridade nao demonstram por si a correcao filologica. Colacao localizada; duvidas mantidas.",
-  "checagem_lexical_final": "consultas complementares documentadas; em III,13.19, origens revisto para geracoes"
+  "checagem_lexical_final": "consultas complementares documentadas; em III,13.19, origens revisto para geracoes",
+  "reconsulta_novas_fontes": {
+    "data": "2026-12-05",
+    "relatorio": "1qs-consultas-novas-fontes.md",
+    "notas": [
+      "N4"
+    ],
+    "fontes": [
+      {
+        "obra": "GKC",
+        "arquivo": "03-dicionarios/Gesenius Hebrew Grammar (Heinrich Friedrich Wilhelm Gesenius etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+        "paginas_impressas": "371-372",
+        "paginas_pdf": [
+          395,
+          396
+        ],
+        "sha256": "28a42ed1f001c66d14fc95d0c888c2f424a168e3d34c01748efad366440fde69",
+        "igual_ao_recebimento": true
+      }
+    ],
+    "limite": "Consulta visual localizada; nenhuma aprovação filológica final. Contagens e preservação conferidas nesta atualização.",
+    "checagem_final": {
+      "numeracao_1_a_26": true,
+      "original_e_rascunho_inicial_iguais_ao_commit_anterior": true,
+      "texto_e_notas_coincidem_com_dados": true,
+      "linhas_portuguesas_alteradas": [],
+      "marcadores": 4,
+      "linhas_com_duvida": [
+        6,
+        9,
+        11,
+        17
+      ],
+      "limite": "Conferência estrutural e de preservação; não substitui avaliação filológica."
+    }
+  }
 }
