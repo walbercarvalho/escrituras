@@ -6,9 +6,9 @@ Este é um índice das dúvidas já marcadas, para uso no futuro projeto de trad
 
 O Klein e os demais dicionários fornecem evidências revisáveis. A ausência de um sentido num verbete não demonstra que esse sentido seja impossível. Divergir de uma tradução de apoio também não prova, por si, erro ou acerto. As propostas devem ser avaliadas no contexto e no testemunho escolhido.
 
-Material: Serekh haYachad (Regra da Comunidade), testemunho 1QS, hebraico. Texto-base local: transcrição da Study Edition, segunda edição, 1999. Colunas I a IX: 235 linhas textuais traduzidas em rascunho, mais dois espaços sem texto registrados separadamente.
+Material: Serekh haYachad (Regra da Comunidade), testemunho 1QS, hebraico. Texto-base local: transcrição da Study Edition, segunda edição, 1999. Colunas I a XI: 283 linhas textuais traduzidas em rascunho, mais dois espaços sem texto registrados separadamente.
 
-Inventário atual: 77 linhas com [?], contendo 89 ocorrências do marcador. A tabela mantém um item por ocorrência; os 57 itens anteriores continuam abertos. As demais alternativas de leitura, escolhas provisórias e limites de colação permanecem nas notas. Esta contagem não é um inventário de todos os problemas possíveis.
+Inventário atual: 106 linhas com [?], contendo 123 ocorrências do marcador. A tabela mantém um item por ocorrência; os 89 itens anteriores ao lote X-XI continuam abertos. As demais alternativas de leitura, escolhas provisórias e limites de colação permanecem nas notas. Esta contagem não é um inventário de todos os problemas possíveis.
 
 | Identificação | Passagem | O que revisar | Nota da entrega | Estado |
 |---|---|---|---|---|
@@ -103,6 +103,41 @@ Inventário atual: 77 linhas com [?], contendo 89 ocorrências do marcador. A ta
 | 1QS-IX-13 | [1QS IX,26](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md) | Seus fazedores [?] conserva a morfologia aparente de עושיו, particípio plural com sufixo singular, de עשה, Klein p. | [N26](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md#n26) | Revisão futura |
 | 1QS-IX-14 | [1QS IX,26](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md) | O abençoará [?]. | [N27](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md#n27) | Revisão futura |
 
+| 1QS-X-01 | [1QS X,1](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-X.md) | Continuação de IX,26. Em אש{ה}ר a he cancelada não entra na tradução. חקקא recebe a proposta editorial (חקק אל), decretou El; o nome, não integralmente escrito na sequência conservada, fica  | N1 | Revisão futura |
+| 1QS-X-02 | [1QS X,2](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-X.md) | עלת [?] | N3 | Revisão futura |
+| 1QS-X-03 | [1QS X,4](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-X.md) | Depois de ואות a edição conserva um nun isolado, נ, antes de vacat. Sinal traduz אות, Klein p. 15 / PDF 31. O nun não recebeu significado inventado e permanece no original, sinalizado por [? | N5 | Revisão futura |
+| 1QS-X-04 | [1QS X,7](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-X.md) | Dia de seu juízo, de um para outro [?] | N8 | Revisão futura |
+| 1QS-X-05 | [1QS X,9](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-X.md) | Lira de minha harpa [?] | N11 | Revisão futura |
+| 1QS-X-06 | [1QS X,11](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-X.md) | אוכיח é Hiphil de יכח, demonstrarei/farei reconhecer; consulta anterior Klein p. 259 / PDF 275. כנעוותי foi ligado como conforme minhas perversidades; alternativa | N13 | Revisão futura |
+| 1QS-X-07 | [1QS X,14](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-X.md) | מערכת é fileira/linha ou disposição ordenada, Klein p. 368 / PDF 384. Fileira dos homens [?] substitui disposição dos homens por um sentido concreto do verbete. Não identifica reunião, hiera | N16 | Revisão futura |
+| 1QS-X-08 | [1QS X,16](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-X.md) | בהפלא מודה [?] reúne uma forma de פלא e מודה, possível particípio Hiphil de ידה. Klein פלא p. 507 / PDF 523 e ידה p. 254 / PDF 270 foram abertos. Ao agradecer extraordinariamente é proposta, | N17 | Revisão futura |
+| 1QS-X-09 | [1QS X,16](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-X.md) | אשוחח [?] permite meditar/falar na família de שיח, Polel שוחח, Klein p. 654 / PDF 670; שוח, abaixar-se/curvar-se, p. 644 / PDF 660, oferece alternativa homógrafa. Meditarei liga seu poder ao | N18 | Revisão futura |
+| 1QS-X-10 | [1QS X,18](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-X.md) | E [com] o bem perseguirei o homem [?] | N20 | Revisão futura |
+| 1QS-X-11 | [1QS X,19](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-X.md) | A imagem PDF 121 conserva ש supralinear em שחת e substitui טור באף לשבי, cancelado, por תפוש עד יום após o aleph ativo | N21 | Revisão futura |
+| 1QS-X-12 | [1QS X,21](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-X.md) | Não terei consolo nas aflições [?] | N23 | Revisão futura |
+| 1QS-X-13 | [1QS X,22](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-X.md) | כחש também é nome, mentira/engano, Klein p. 275 / PDF 291. Mentira culpável [?] entende עוון como qualificação; literalmente mentira de culpa. Corrige negação de culpa do rascunho, que escol | N24 | Revisão futura |
+| 1QS-X-14 | [1QS X,25](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-X.md) | תושיה é sabedoria/entendimento, Klein p. 696 / PDF 712, sem exigir eficaz pela etimologia. אשוך, cercarei | N26 | Revisão futura |
+| 1QS-X-15 | [1QS X,26](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-X.md) | A lacuna após ו. em 26 ficou [...], sem inventar verbo entre estatuto e justiça. [Ansiosos] [?] contém terminação restaurada em לנמהר[ים; מהר Niphal, apressado/ansioso, Klein p. 322 / PDF 33 | N27 | Revisão futura |
+| 1QS-XI-01 | [1QS XI,1](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-XI.md) | Completa [para dar a conhecer] de X,26. רוכנים | N1 | Revisão futura |
+| 1QS-XI-02 | [1QS XI,2](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-XI.md) | מטה [?] é homógrafo de vara e de desvio/perversão de justiça, Klein p. 338 / PDF 354. Desvio substitui vara por combinar com falam iniquidade e o contexto de conduta, após a comparação motiv | N2 | Revisão futura |
+| 1QS-XI-03 | [1QS XI,3](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-XI.md) | ואורת לבבי [?] ficou e a luz de meu coração, oração nominal/elíptica. אורה é nome feminino de luz, Klein p. 14 / PDF 30, mas o verbete não resolve אורת nem fornece verbo iluminar nesta frase | N4 | Revisão futura |
+| 1QS-XI-04 | [1QS XI,4](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-XI.md) | ברז נהיה | N5 | Revisão futura |
+| 1QS-XI-05 | [1QS XI,4](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-XI.md) | יזד עזרע recebe a proposta editorial (יזדעזע). [Tremerá] [?] depende dessa correção; não é uma forma verbal regular conservada. O sujeito pode ser caminho ou o orante por concordância de sen | N6 | Revisão futura |
+| 1QS-XI-06 | [1QS XI,6](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-XI.md) | Conhecimento que ficou oculto ao mortal [?] reordena אשר נסתרה מאנוש דעה; o feminino נסתרה pode retomar תושיה, sabedoria, enquanto דעה é aposição ou objeto de contemplou. O rascunho qualific | N8 | Revisão futura |
+| 1QS-XI-07 | [1QS XI,6](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-XI.md) | מקוה [?] admite reservatório/reunião de águas e esperança, Klein p. 378 / PDF 394. Fonte e nascente favorecem reservatório de força na imagem; esperança de força continua alternativa. O verb | N9 | Revisão futura |
+| 1QS-XI-08 | [1QS XI,8](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-XI.md) | סוד em conselho reservado e em fundamento [?] podem ser homógrafos distintos. Consulta anterior DCH VI p. 125-128 / PDF 126-129, especialmente p. 128, cita 1QS XI,8; não foi declarada nova l | N12 | Revisão futura |
+| 1QS-XI-09 | [1QS XI,9](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-XI.md) | ואני לאדם רשעה [?] admite pertença à humanidade de perversidade, [pertenço], mas a distribuição nominal é incerta. [Pertencem] em 10 explicita elipse após culpas, transgressões e pecados em  | N13 | Revisão futura |
+| 1QS-XI-10 | [1QS XI,10](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-XI.md) | ל(וא ל)אדם insere וא ל dentro da sequência, produzindo לוא לאדם. [Não cabe ao] homem seu caminho [?] depende da correção editorial que fornece a negativa; cabe é suplemento português. Sem a  | N14 | Revisão futura |
+| 1QS-XI-11 | [1QS XI,11](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-XI.md) | נהיה כול [?] admite tudo veio a ser ou tudo virá a ser. Mantive a primeira proposta; o apoio prefere futuro. Toda existência, ele a estabelece preserva a retomada pronominal. O sujeito de se | N16 | Revisão futura |
+| 1QS-XI-12 | [1QS XI,12](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-XI.md) | Meu juízo, pela justiça de El, permanecerá [?] | N17 | Revisão futura |
+| 1QS-XI-13 | [1QS XI,13](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-XI.md) | הגישני e שפטני são perfeitos. Me fez aproximar [?] e me julgou [?] mantêm apresentação concluída, enquanto o apoio prefere futuro. A sequência condicional admite valor prospectivo/ação apres | N19 | Revisão futura |
+| 1QS-XI-14 | [1QS XI,14](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-XI.md) | הגישני e שפטני são perfeitos. Me fez aproximar [?] e me julgou [?] mantêm apresentação concluída, enquanto o apoio prefere futuro. A sequência condicional admite valor prospectivo/ação apres | N19 | Revisão futura |
+| 1QS-XI-15 | [1QS XI,16](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-XI.md) | אמתכה [?] pode ser tua serva, de אמה com sufixo, não apenas tua verdade, de אמת. Klein אמה p. 34 / PDF 50 foi aberto, após busca negativa p. 32 / PDF 48. Filho de tua serva, depois de teu se | N22 | Revisão futura |
+| 1QS-XI-16 | [1QS XI,21](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-XI.md) | A he supralinear pertence ao artigo de בן האדם em 20. Em 21, י(ח)שב insere editorialmente het em ישב, sentar/habitar. [Será considerado] [?] segue essa proposta. 4Q264,9 escreve יחשב, mas is | N24 | Revisão futura |
+| 1QS-XI-17 | [1QS XI,21](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-XI.md) | צירוק [?] continua sem sentido estabelecido. Klein p. 547-548 / PDF 563-564, passagem de ציר para צל, foi aberto sem achar entrada exata; a busca errada p. 554-555 / PDF 570-571 também não a | N26 | Revisão futura |
+| 1QS-XI-18 | [1QS XI,22](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-XI.md) | קורץ, modelado/formado | N27 | Revisão futura |
+| 1QS-XI-19 | [1QS XI,22](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-XI.md) | יוצר יד [?] admite formado por mão ou formador de mão. Klein יוצר p. 257 / PDF 273 traz criador/oleiro como particípio ativo; יצר p. 263 / PDF 279 também traz formas passivas. [O] formado po | N28 | Revisão futura |
+
 ## Material que acompanha a revisão
 
 - Levar este índice junto das nove entregas da Regra da Comunidade e de sua pasta _trabalho/: nelas estão o original, o português provisório, a análise, as alternativas e as páginas das consultas.
@@ -134,3 +169,7 @@ Cada item novo conserva o original completo da linha, a proposta portuguesa, o m
 ## Lote VIII-IX, 06/12/2026
 
 Acrescentados 32 itens em 25 linhas: VIII tem 18 marcadores em 14 linhas; IX, 14 em 11. Cada item conserva original, proposta portuguesa completa, motivo e nota nos arquivos -revisao-pendente.json. Fonte: VIII, p. 88,90 / PDF 113,115; IX, p. 90,92 / PDF 115,117. As consultas e alternativas acompanham as entregas; nenhuma dúvida foi declarada validada.
+
+## Lote X-XI, 06/12/2026
+
+Acrescentados 34 itens em 29 linhas: X tem 15 ocorrências em 14 linhas; XI, 19 em 15. Os 89 itens anteriores continuam abertos. Total: 123 ocorrências em 106 linhas. Cada item novo tem original e proposta completos, posição do marcador, motivo e nota nos arquivos -revisao-pendente.json. Fonte: X, p. 94,96 / PDF 119,121; XI, p. 96,98 / PDF 121,123. O tratado está integral em rascunho; nenhuma dúvida foi validada pelo encerramento.

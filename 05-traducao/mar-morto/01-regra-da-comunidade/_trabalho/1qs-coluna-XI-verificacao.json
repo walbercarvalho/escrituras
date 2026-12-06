@@ -1,0 +1,56 @@
+{
+  "data": "06/12/2026",
+  "unidade": "XI",
+  "estado": "rascunho conferido; revisão futura e aprovação filológica pendentes",
+  "registros": 22,
+  "linhas_textuais": 22,
+  "linhas_analisadas": 22,
+  "notas": 30,
+  "marcadores_duvida": 19,
+  "linhas_duvidosas": 15,
+  "inventario_letras": {
+    "fonte": 1308,
+    "salvo": 1308,
+    "igual": true,
+    "recortes": [
+      [
+        121,
+        290,
+        550
+      ],
+      [
+        123,
+        50,
+        410
+      ]
+    ],
+    "selecao": "Origem/linha de base dos segmentos; a posição de inserções foi lida em imagem."
+  },
+  "numeracao_conferida": true,
+  "Markdown_e_dados_coincidem": true,
+  "original_txt_e_dados_coincidem": true,
+  "pendencias_preservam_original_e_proposta": true,
+  "PDF_preservados": [
+    {
+      "arquivo": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+      "sha256": "ba692a4a7c09c986f1403013bf3c63a694e376f71dc63fad9f772522cb0ac95d",
+      "igual_ao_registro_anterior": true
+    },
+    {
+      "arquivo": "03-dicionarios/Ernest Klein - etymological dictionary of the hebrew language.pdf",
+      "sha256": "a25a3a3fc3b92639b8356aedee77c6b3fd22c34ae8b5f882dbc0bcd830a05080",
+      "igual_ao_registro_anterior": true
+    },
+    {
+      "arquivo": "03-dicionarios/The dictionary of classical Hebrew (Clines, David J. A. etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "sha256": "ea1513160c8d6f79934ad4fb8c522b7328ef6a25b5470e212a312473d7b1f0bd",
+      "igual_ao_registro_anterior": true
+    },
+    {
+      "arquivo": "03-dicionarios/The Dictionary of Classical Hebrew Sameh-Pe (David J. A. Clines) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "sha256": "407495021b295b5c6cc44fe32fed32087e5f84761e64f36006aca0403f6f8177",
+      "igual_ao_registro_anterior": true
+    }
+  ],
+  "limite": "Igualdade de inventário não demonstra sentido nem posição. Revisão futura permanece pendente."
+}

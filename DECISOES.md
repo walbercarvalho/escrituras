@@ -81,3 +81,5 @@ Atualização de execução da F30, 05/12/2026: Walber reiterou "siga". Executad
 Continuidade da F30 em 06/12/2026: Walber disse "pode seguir". Prosseguir no mesmo material e testemunho; o agente adotou o lote VIII-IX, dentro do limite de cinco unidades. A autorização não altera F26, F28 ou o formato de apresentação pendente.
 
 Solicitação reiterada em 06/12/2026: Walber perguntou onde está a versão em HTML para ler. O pedido de acesso imediato foi atendido com uma cópia local complementar, 1qs-leitura.html, preservando F16: original acima do português, numeração, notas e dúvidas. O arquivo reúne as colunas I-IX e abre sem conexão; o Markdown continua como entrega por unidade. Essa organização é implementação do pedido, não uma nova escolha editorial atribuída a Walber. A aprovação filológica continua pendente.
+
+Continuidade da F30 em 06/12/2026: Walber disse "siga em frente" depois da entrega de VIII-IX e do HTML. Prosseguir nas colunas X-XI de 1QS, atualizar a cópia de leitura e documentar o balanço do material. A autorização mantém F26 e F28 e não escolhe o próximo livro.

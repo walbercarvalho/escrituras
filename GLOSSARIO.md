@@ -126,3 +126,21 @@ Variações e escolhas contextuais registradas:
 - ביד רמה: com mão elevada [?], VIII,17.22 e IX,1; imagem de ação deliberada/desafiadora. רום, Klein p. 611 / PDF 627. Não confundir com ברמיה, com engano, VIII,22.
 - למוד: medir [?] em IX,13, com alternativa aprender. Klein מדד p. 318 / PDF 334 e למד p. 302 / PDF 318. A relação com pesar favorece medir; a grafia e a ausência de vogais impedem certeza.
 - עושיו: seus fazedores [?] em IX,26 conserva a forma plural aparente; seu Criador é alternativa contextual, adotada pelo inglês. Klein עשה p. 488 / PDF 504 não resolve a morfologia nem o número do referente.
+
+## 1QS X-XI: encerramento do rascunho, 06/12/2026
+
+Formas propostas em uso, sem nova aprovação filológica. O original sem vogais não comprova a vocalização acadêmica nem as vogais das formas simplificadas.
+
+| Original | Língua | Transliteração acadêmica | Forma no texto | Sentido | Primeira ocorrência neste contexto | Dicionário, página | Limite |
+|---|---|---|---|---|---|---|---|
+| צירוק | hebraico | ṣyrwq, consoantes | tsiruq | não estabelecido [?] | 1QS XI,21 | Klein p. 547-548 / PDF 563-564: busca visual sem entrada exata; busca p. 554-555 / PDF 570-571 também negativa | Preservação provisória, não tradução por saliva do apoio. Necessária consulta futura que cubra Tsade, como DCH VII; o VI termina em Pe. XI N26. |
+| שבוע; שבועיים com sufixo | hebraico | šāḇûaʿ, vocalização convencional | septênios | unidades de sete anos | 1QS X,7-8 | Klein p. 635 / PDF 651 | Anos e libertação favorecem este sentido; corrige semanas do rascunho. Não fixa um jubileu inteiro. X N9. |
+| כנור; נבל | hebraico | kinnôr; nēḇel | lira; harpa | instrumentos de cordas | 1QS X,9 | Klein p. 280 / PDF 296; p. 402 / PDF 418 | A junção lira de minha harpa continua [?]; não são identificações organológicas definitivas. X N11. |
+| חליל | hebraico | ḥālîl | flauta | instrumento de sopro; aqui imagem dos lábios | 1QS X,9 | Klein p. 218 / PDF 234 | A metáfora foi mantida. X N12. |
+| מערכת | hebraico | maʿărāḵāh | fileira | disposição ordenada | 1QS X,14 | Klein p. 368 / PDF 384 | Fileira dos homens [?] não identifica a instituição ou reunião. X N16. |
+| אמתכה; leitura de אמה | hebraico | ʾămāh, com sufixo | tua serva | serva/escrava | 1QS XI,16 | Klein p. 34 / PDF 50 | Homografia com אמת, verdade; função de ל e interpretação continuam [?]. XI N22. |
+| מקוה | hebraico | miqwêh, vocalização convencional | reservatório | reunião de águas; esperança é homógrafo alternativo | 1QS XI,6 | Klein p. 378 / PDF 394 | Fonte e nascente favorecem a imagem, mas [?] permanece. XI N9. |
+
+Reutilizados, sem nova grafia: El, Elyon, ruach, terumah, Beliyyaal e shamayim. סוד em XI,8 segue a exceção contextual já documentada em VIII: fundamento [?], com conselho reservado como alternativa; Klein מבנה/מבני p. 312 / PDF 328 e consulta anterior DCH VI p. 125-128 / PDF 126-129, XI N12. A forma exata מבנית não foi localizada como verbete separado.
+
+שחת: cova em XI,13, no livramento; corrupção em X,19 qualifica pessoas, com cova/destruição em nota. כחש: mentira culpável [?] em X,22, literalmente mentira de culpa, substitui negação de culpa do rascunho após Klein p. 275 / PDF 291. מטה em XI,2: desvio [?], não a primeira proposta vara, pelo contexto e pelos homógrafos do Klein p. 338 / PDF 354. Essas variações não alteram silenciosamente ocorrências anteriores.

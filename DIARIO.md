@@ -232,3 +232,54 @@ Autorização: Walber pediu seguir em frente e reiterou continue durante o traba
 - Lições L025-L029: polissemia e exceção explícita, plural construto do termo preservado, diferença de extensão em junção legível, correspondência da cópia HTML e limites geométricos da extração de PDF. Todas têm evidência e limites; nenhuma altera as decisões editoriais gerais.
 - Restam 1QS X-XI, revisão futura das dúvidas e aprovação filológica. O balanço final será escrito depois do término da tradução e revisão do tratado; não foi antecipado. O sistema futuro de validação não foi implementado.
 - O commit deste lote reúne as duas unidades, a documentação, o HTML e seu gerador. O identificador efetivo fica no histórico do git, sem referência circular inventada no conteúdo do próprio commit.
+
+## 06/12/2026: 1QS X-XI, HTML integral e balanço
+
+### Autorização, leituras e alcance
+
+- Walber disse siga em frente depois da entrega de VIII-IX e do HTML. A continuidade foi registrada em DECISOES.md junto da F30. Não é escolha de outro livro.
+- Foram consultados os registros iniciais exigidos pelo projeto, as entradas recentes deste diário e as lições pertinentes. Ponytail já disponível foi mantida nas tarefas técnicas; não houve instalação.
+- O lote abrange somente X,1-26 e XI,1-22, 48 linhas textuais. PDF 125 foi visto para estabelecer o limite com 1QSa, que não foi traduzido.
+
+### Fonte, extração e análise
+
+- Texto-base: transcrição hebraica da Study Edition, segunda edição, 1999. X, p. 94,96 / PDF 119,121; XI, p. 96,98 / PDF 121,123. Original extraído para arquivos -original.txt e reconstruído contra as imagens.
+- O agrupamento por caixas de palavras capturou número de linha e pontuação afastada numa caixa só. A reconstrução passou a usar caracteres posicionados, agrupados pela origem/linha de base, e leitura da imagem para a numeração. O número 7 foi um dos pontos que exigiram essa distinção.
+- X,19: shin supralinear em שחת e correção após cancelamento, mantendo aleph ativo para formar אתפוש. X,24: pe supralinear em אס{ת}פר, forma ativa אספר.
+- XI,6-7: waw em מאנוש, resh em לאש{.}ר, lamed em וינחיל{י}ם e cancelamento do segundo yod. XI,20: he pertence a בן האדם, não à linha 21. As propostas editoriais de XI,10 e XI,21 foram distinguidas de inserções do copista.
+- As 48 análises foram salvas antes do português. O complemento sobre אמתכה, tua serva, foi registrado antes da tradução e do apoio; as hipóteses iniciais continuam visíveis, sem serem apresentadas como conclusões.
+- Inventário por origem dos segmentos: X 1.565 letras; XI 1.308; total 2.873, coincidente com o salvo. Este controle não prova posição nem sentido.
+
+### Consultas efetivas e tradução
+
+- As páginas necessárias foram abertas em imagem; os índices de texto do Klein e do DCH serviram para localizar verbetes. Arquivos 01-fontes e 03-dicionarios só foram lidos.
+- DCH II p. 137-138 / PDF 141-142: בחר e as formas הבחרה/אבחרה, primeira pessoa; p. 267-268 / PDF 271-272: ברך e הברכנו, primeira pessoa Piel. As grafias de X não foram emendadas por hábito.
+- DCH VI p. 431 / PDF 432: עלת, hipótese de abreviação de עלתבל, sobre o mundo. A proposta mantém colchetes e [?]; não é significado comprovado.
+- Klein: תקופה p. 714 / PDF 730; זבול p. 193 / PDF 209; מסר p. 363 / PDF 379; אות p. 15 / PDF 31; שבוע p. 635 / PDF 651; דרור p. 132 / PDF 148; כנור p. 280 / PDF 296; נבל p. 402 / PDF 418; חליל p. 218 / PDF 234.
+- Outras consultas do Klein: פלא p. 507 / PDF 523 e ידה p. 254 / PDF 270; שוח p. 644 / PDF 660 e שיח p. 654 / PDF 670; נחם/נחל p. 411 / PDF 427; נכאים p. 415 / PDF 431; נדה/נדכא p. 405 / PDF 421; נפתל p. 423 / PDF 439; תושיה p. 696 / PDF 712; שוך p. 645 / PDF 661; רכן p. 618 / PDF 634.
+- XI: מטה p. 338 / PDF 354; מקוה p. 378 / PDF 394; מבנה/מבני p. 312 / PDF 328; אמה p. 34 / PDF 50; אור p. 14 / PDF 30; גבל, entrada adjetiva, p. 89 / PDF 105; קרוץ, entrada com remissão, p. 592 / PDF 608; תשוקה p. 720 / PDF 736; יוצר p. 257 / PDF 273 e יצר p. 263 / PDF 279. Não foram declaradas como lidas as continuações verbais não abertas.
+- Consultas complementares: מערכת p. 368 / PDF 384; כחש p. 275 / PDF 291; ענוה p. 477 / PDF 493; שוב p. 643 / PDF 659; זעזע p. 201 / PDF 217. Reabertos ברך p. 85 / PDF 101, אחזה p. 17 / PDF 33, אנוש p. 39 / PDF 55, מהר p. 322 / PDF 338, רמה p. 619 / PDF 635, Elyon p. 473 / PDF 489 e terumah p. 717 / PDF 733.
+- Buscas sem localizar a entrada pretendida ou a forma exata ficaram separadas dos resultados positivos nas consultas: מסר PDF 378; נבל PDF 417; תושיה PDF 715; מבנית PDF 329-330; אור PDF 22; אמה PDF 48; שוב PDF 658. צירוק não apareceu como entrada exata na passagem Klein p. 547-548 / PDF 563-564, nem na busca errada p. 554-555 / PDF 570-571.
+- Foram reutilizadas, com identificação de consulta anterior, páginas de El, ruach, shamayim, Beliyyaal, רצה/רצון, סמוך, טהר e סוד. Não houve nova consulta ao GKC ou DCH IV.
+- O português independente das 48 linhas foi salvo em -rascunho-inicial.md antes de abrir o inglês das páginas PDF 120,122,124. A análise e o apoio não foram misturados retrospectivamente.
+
+### Releitura, apoio e variantes
+
+- As 48 linhas foram relidas contra o original e comparadas com o apoio. As notas registram correções e divergências, sem tratar o inglês como fonte da tradução.
+- Correções: semanas para septênios em X,7-8; disposição para fileira [?] em X,14; reformulação ainda duvidosa de בהפלא מודה em X,16; negação de culpa para mentira culpável [?] em X,22; vara para desvio [?] em XI,2; relação sabedoria/conhecimento em XI,6; negativa nada se fará em XI,17.
+- Corrigidos os limites portugueses: com no começo de X,10; E, se abrir no começo de XI,13; meu juízo no começo de XI,14; bênção em XI,15. Não houve mudança no original para ajustar o português.
+- Divergências mantidas e justificadas: minha luz em XI,3, contra sua luz do apoio; curvados em XI,1; reservatório [?] em XI,6; leitura reflexiva de consolo em X,21; perfeitos de XI,13-14 marcados [?]; termo tsiruq [?] em XI,21, sem copiar a tradução inglesa saliva cuspida.
+- Colação localizada: 4Q256 XIX-XX, p. 514-516 / PDF 539,541; 4Q258 VIII-X, p. 524-526 / PDF 549,551; 4Q260 II-V, p. 538 / PDF 563; 4Q264, p. 544 / PDF 569. Imagens e recortes foram lidos. Restaurações dos paralelos não foram apresentadas como texto integralmente conservado nem importadas para 1QS.
+- As entregas novas têm 28 notas em X e 30 em XI. As consultas e as conferências por linha apontam as páginas, escolhas e limites.
+
+### Entregas, índices e verificações
+
+- Entregues 1qs-coluna-X.md e 1qs-coluna-XI.md. A pasta _trabalho conserva originais, análises, consultas, rascunhos anteriores ao apoio, dados finais, conferências, pendências e verificações.
+- Novas pendências: X, 15 ocorrências em 14 linhas; XI, 19 em 15. Total do lote: 34 em 29 linhas. Os 89 itens anteriores continuam abertos; total integral: 123 ocorrências em 106 linhas.
+- Cada item novo preserva original e proposta completos, posição do marcador na linha, motivo e nota. O índice geral contém 123 IDs únicos, incluindo quatro IDs antigos com sufixos a/b. O primeiro verificador não aceitava esses sufixos e contou 119; a checagem foi corrigida sem mudar os IDs históricos.
+- O HTML foi regenerado a partir dos dados: I-XI, 285 registros, 283 linhas textuais e dois espaços adicionais, 250 notas. Conferência confirmou correspondência exata de originais, português e texto das notas, navegação válida, IDs únicos, hebraico RTL e português LTR, sem dependências externas.
+- A tentativa de nova captura de mesa no Edge atingiu o limite de 25 segundos sem gerar imagem. Não foi declarada inspeção visual da versão I-XI. A prévia I-IX fora conferida no lote anterior; as capturas estreitas anteriores continuam inconclusivas. A falha da captura não altera a correspondência textual conferida.
+- Os quatro SHA-256, Study Edition, Klein, DCH II e DCH VI, coincidiram com os registros anteriores. UTF-8, ausência de caractere substituto e de travessão longo foram conferidos nos arquivos do lote e registros pertinentes.
+- CATALOGO.md, FILA.md, GLOSSARIO.md, PROGRESSO.md, REVISAO-PENDENTE.md e LICOES.md atualizados. balanco.md reúne os nove itens exigidos, com estado editorial explícito. Lições novas L030-L034 têm evidência, condições e limites.
+- O registro final no histórico tem o assunto Traduz 1QS X-XI e encerra rascunho integral com HTML e balanco. O hash efetivo fica no histórico do commit, sem referência circular inventada.
+- Rascunho integral encerrado; revisão filológica futura e aprovação integral de Walber permanecem pendentes. Nenhum sistema de validação foi implementado, nenhum novo livro foi escolhido e nenhuma mensagem foi enviada a terceiros.

@@ -101,7 +101,7 @@ Depois, acrescentar aqui um resumo das novas lições com um identificador, data
 
 ## Materiais concluídos
 
-Nenhum material completo até o momento. Regra da Comunidade, 1QS: colunas I a IX traduzidas e conferidas em rascunho, 235 linhas textuais, com dúvidas abertas; estilo de I aprovado na F26. O restante do material ainda não foi traduzido. O balanço será escrito a partir do trabalho efetivamente realizado, sem antecipar conclusões.
+Regra da Comunidade, 1QS: rascunho integral I-XI traduzido e conferido em 06/12/2026, 283 linhas textuais e dois espaços adicionais, 250 notas e 123 marcadores de dúvida em 106 linhas. Estilo de I aprovado na F26; revisão filológica e aprovação integral pendentes. [Balanço do rascunho](05-traducao/mar-morto/01-regra-da-comunidade/balanco.md). O encerramento não valida as dúvidas de F28.
 
 
 ## Lições verificadas no lote 1QS II-III
@@ -229,3 +229,43 @@ O HTML foi gerado dos mesmos dados do original, português e notas, com direçã
 Data: 06/12/2026. Evidência: conferência do inventário VIII-IX, PDF 113,115,117; arquivos -verificacao.json.
 
 O recorte geométrico de VIII capturou três lamed da primeira linha de IX, cujas hastes ultrapassam a borda escolhida, produzindo 1.304 em vez de 1.301 letras. A seleção pela linha de base do segmento excluiu os três sinais da unidade seguinte. Aplicação: investigar diferenças de contagem no limite de página antes de emendar o original salvo. Limite: inventários iguais ainda não provam ordem, posição de inserções ou sentido. Balanço final pendente.
+
+## L030: Caixa de palavra não é limite seguro de linha
+
+Data: 06/12/2026. Origem: lote final X-XI de 1QS.
+
+Na extração de X-XI, número e pontuação distante entraram numa caixa única de palavra. A reconstrução por caracteres com origem e a imagem corrigiram a atribuição, especialmente do número 7. Usar posição dos caracteres quando a caixa agrega regiões remotas; conferir inserções visualmente. Igualdade de inventário não prova posição. Evidência: PDF 119,121,123; arquivos de extração temporários e conferências das duas unidades.
+
+Referência e estado editorial: [balanço de 1QS](05-traducao/mar-morto/01-regra-da-comunidade/balanco.md), rascunho integral com revisão futura pendente.
+
+## L031: Não emendar he inicial só por esperar aleph
+
+Data: 06/12/2026. Origem: lote final X-XI de 1QS.
+
+DCH II p. 137 / PDF 141 lista הבחרה na primeira pessoa Qal; p. 268 / PDF 272 lista הברכנו entre formas de primeira pessoa Piel. Isso sustenta X,12 e X,6 sem mudar letras. Consultar paradigmas do corpus antes de corrigir grafias inesperadas. Não transferir automaticamente o fenômeno para outra língua, época ou forma que o paradigma não ateste. Evidência: X N7,N14.
+
+Referência e estado editorial: [balanço de 1QS](05-traducao/mar-morto/01-regra-da-comunidade/balanco.md), rascunho integral com revisão futura pendente.
+
+## L032: Palavra rara não recebe tradução do apoio por falta de verbete
+
+Data: 06/12/2026. Origem: lote final X-XI de 1QS.
+
+צירוק, XI,21, não foi localizado como entrada nas páginas efetivamente abertas do Klein. A entrega preserva tsiruq [?], com a interpretação do inglês apenas como alternativa em nota. Registrar a busca negativa, manter o original e indicar a lacuna bibliográfica. Não concluir que a palavra é intraduzível ou que o sentido do apoio é errado. DCH VI não cobre Tsade; outro volume será pertinente. Evidência: XI N26.
+
+Referência e estado editorial: [balanço de 1QS](05-traducao/mar-morto/01-regra-da-comunidade/balanco.md), rascunho integral com revisão futura pendente.
+
+## L033: Conferir também os limites portugueses de cada unidade
+
+Data: 06/12/2026. Origem: lote final X-XI de 1QS.
+
+No rascunho, com passou de X,10 para X,9; meu juízo de XI,14 para XI,13; a bênção de XI,15 para XI,16. A releitura corrigiu essas posições sem alterar o hebraico. Comparar começos e finais do original com o português, mesmo quando a frase corre bem entre linhas. Contagem e texto concatenado iguais não detectam todos esses deslocamentos. Evidência: X N10; XI N18,N21; rascunhos iniciais preservados.
+
+Referência e estado editorial: [balanço de 1QS](05-traducao/mar-morto/01-regra-da-comunidade/balanco.md), rascunho integral com revisão futura pendente.
+
+## L034: A ordem da negação pode mudar seu alcance em português
+
+Data: 06/12/2026. Origem: lote final X-XI de 1QS.
+
+XI,17, não se fará tudo, podia indicar só parte não realizada; nada se fará exprime a dependência de toda realização nesse período. Conferir a relação entre negativa e quantificador, além de equivalência palavra por palavra. Não transformar isso em regra universal para כל com negativa: contexto, construção e alternativas de cada passagem continuam necessários. Evidência: XI N23.
+
+Referência e estado editorial: [balanço de 1QS](05-traducao/mar-morto/01-regra-da-comunidade/balanco.md), rascunho integral com revisão futura pendente.

@@ -14,8 +14,9 @@
 
 ## Tradução
 
-Primeiro texto escolhido: Regra da Comunidade (1QS), em 05/12/2026 (F20). Colunas I a IX traduzidas e conferidas em rascunho, 235 linhas textuais; VII contém também dois espaços identificados como 7a e 7b. Walber aprovou o estilo de I (F26); as dúvidas filológicas continuam visíveis.
-Fila e opções de leitura registradas em FILA.md. As nove unidades estão em 05-traducao/mar-morto/01-regra-da-comunidade/. O ajuste inicial de estilo foi aprovado; os lotes II-III, IV-V, VI-VII e VIII-IX foram executados. HTML de leitura disponível: 05-traducao/mar-morto/01-regra-da-comunidade/1qs-leitura.html, com I-IX, original, português e notas.
+Primeiro texto escolhido: Regra da Comunidade (1QS), em 05/12/2026 (F20). As onze colunas, I-XI, estão traduzidas e conferidas em rascunho: 283 linhas textuais e dois espaços adicionais de VII. O estilo de I foi aprovado (F26); revisão filológica futura e aprovação integral pendentes.
+
+HTML integral: 05-traducao/mar-morto/01-regra-da-comunidade/1qs-leitura.html. Balanço do rascunho: balanco.md na mesma pasta. Há 123 ocorrências de [?] em 106 linhas e 250 notas. O próximo material aguarda escolha de Walber em FILA.md.
 
 ## Pendências conhecidas
 
@@ -147,7 +148,7 @@ Entregas: 1qs-coluna-VI.md e 1qs-coluna-VII.md, em 05-traducao/mar-morto/01-regr
 
 Os 54 registros novos não são 54 linhas traduzidas: dois registram apenas espaços sem texto. Inventário de letras: VI, 1.797; VII, 1.380; lote, 3.177, coincidentes com o recorte do PDF. Essa igualdade não demonstra sentido nem posição; as inserções foram conferidas nas imagens.
 
-## Quadro atual: 1QS, colunas I a IX
+## Quadro histórico após VIII-IX
 
 Atualização: 06/12/2026. Lote VIII-IX concluído em rascunho conferido; aprovação filológica pendente.
 
@@ -167,3 +168,24 @@ Atualização: 06/12/2026. Lote VIII-IX concluído em rascunho conferido; aprova
 Entregas: 1qs-coluna-VIII.md, 1qs-coluna-IX.md e 1qs-leitura.html na pasta 05-traducao/mar-morto/01-regra-da-comunidade/. O HTML funciona localmente sem arquivos externos; o gerador ferramentas/gerar-html-1qs.py usa os dados das colunas para manter a mesma tradução e as mesmas notas. A numeração inclui os dois espaços de VII sem contá-los como texto traduzido.
 
 Inventário de letras deste lote: VIII 1.301; IX 1.394; total 2.695. A seleção é feita pela linha de base dos segmentos da página, evitando capturar hastes de letras da coluna seguinte no limite do recorte. Igualdade de inventário não demonstra posição nem sentido; as inserções foram lidas nas imagens. A verificação preserva os quatro SHA-256 anteriormente registrados.
+
+
+## Quadro atual: 1QS, colunas I a XI
+
+Atualização: 06/12/2026. Rascunho integral conferido; aprovação filológica e revisão futura pendentes.
+
+| Tarefa | Estado | Quantidade conferida |
+|---|---|---|
+| Extrair e analisar X-XI | Concluído antes do português | X: 26; XI: 22 linhas |
+| Consultas e comparação | Concluídas no âmbito do rascunho | Klein, DCH II e VI; apoio inglês posterior |
+| Notas novas | Registradas | X: 28; XI: 30 |
+| Dúvidas novas | Revisão futura | 34 ocorrências em 29 linhas |
+| Total traduzido de 1QS | Rascunho integral | 283 linhas textuais; 2 espaços adicionais |
+| Notas e dúvidas totais | Documentadas | 250 notas; 123 ocorrências em 106 linhas |
+| HTML I-XI | Atualizado e conferido | 285 registros, originais e português correspondentes |
+| Balanço e lições | Registrados | balanco.md; L030-L034 |
+| Próximo material | Aguarda escolha de Walber | Nenhum iniciado por conta própria |
+
+Inventário de letras do lote: X 1.565, XI 1.308, total 2.873, igual à fonte nos recortes por linha de base. As posições de inserções foram conferidas em imagem. Os quatro SHA-256 anteriores permaneceram iguais. Estes controles não validam a interpretação das dúvidas.
+
+As entregas 1qs-coluna-X.md e 1qs-coluna-XI.md estão na pasta do tratado. Não houve tradução de 1QSa, que aparece na página seguinte da edição. O encerramento do rascunho não substitui a revisão futura de F28.

@@ -1,0 +1,193 @@
+# 1QS X: rascunho independente, 06/12/2026
+
+Proposta feita a partir do hebraico local, das análises e das consultas lexicais. Salva antes da nova comparação inglesa deste lote. Não é a versão conferida.
+
+## X,1
+עם קצים אש{ה}ר חקקא (חקק אל) ברשית ממשלת אור עם תקופתו ובהאספו על מעון חוקו ברשית
+
+com os períodos que decretou [El (אל, Deus)] [?],
+no começo do domínio da luz, com seu circuito,
+e quando ela se recolhe à morada de seu estatuto, no começo das
+
+## X,2
+אשמורי חושך כיא יפתח אוצרו וישתהו עלת ובתקופתו עם האספו מפני אור באופיע
+
+vigílias da escuridão, quando abre seu tesouro
+e a estabelece [sobre o mundo] [?];
+e em seu circuito, quando se recolhe diante da luz, no resplandecer dos
+
+## X,3
+מאורות מזבול קודש עם האספם למעון כבוד במבוא מועדים לימי חודש יחד תקופתם עם
+
+luminares do habitáculo de santidade,
+quando se recolhem à morada de glória;
+na entrada dos tempos designados para os dias do mês,
+juntos em seu circuito, com
+
+## X,4
+מסרותם זה לזה בהתחדשם יום גדול לקודש קודשים ואות נ vacat למפתח חסדיו עולם לראשי
+
+sua passagem de um a outro, em sua renovação,
+um grande dia para santidade de santidades e um sinal [?],
+para a abertura eterna de suas bondades, nos começos dos
+
+## X,5
+מועדים בכול קץ נהיה vacat ברשית ירחים למועדיהם וימי קודש בתכונם לזכרון במועדיהם
+
+tempos designados, em cada período que venha a existir;
+no começo dos meses, em seus tempos designados,
+e nos dias de santidade, em sua ordenação,
+para memorial em seus tempos designados.
+
+## X,6
+{.}תרומת שפתים הברכנו כחוק חרות לעד בראשי {.} שנים ובתקופת מועדיהם בהשלם חוק
+
+[Com] a terumah (תרומת, contribuição) dos lábios o abençoarei,
+como estatuto gravado para sempre,
+nos começos dos anos e no circuito de seus tempos designados,
+quando se completa o estatuto de
+
+## X,7
+תכונם יום משפטו זה לזה מועד קציר לקיץ ומועד זרע למועד דשא מועדי שנים לשבועיהם
+
+sua ordenação, dia de seu juízo, de um para outro [?];
+tempo de colheita para o verão e tempo de semeadura,
+para o tempo da vegetação; tempos dos anos em suas semanas.
+
+## X,8
+וברוש שבועיהם למועד דרור ובכול היותי חוק חרות בלשוני לפרי תהלה ומנת שפתי {אשא}
+
+E no começo de suas semanas, no tempo de libertação.
+E em todo o meu existir, [haverá] estatuto gravado
+em minha língua, como fruto de louvor;
+e a porção de meus lábios
+
+## X,9
+{ש} אזמרה בדעת וכול נגינתי לכבוד אל וכנור נבלי לתכון קודשו וחליל שפתי אשא בקו משפטו
+
+cantarei com conhecimento, e toda a minha música
+[será] para a glória de El; e a lira de minha harpa [?],
+para a ordenação de sua santidade.
+E a flauta de meus lábios elevarei segundo a linha de seu juízo. Com
+
+## X,10
+עם מבוא יום ולילה אבו{ה}אה בברית אל ועם מוצא ערב ובוקר אמר חוקיו ובהיותם אשים
+
+a entrada do dia e da noite, entrarei na aliança de El;
+e com a saída da tarde e da manhã direi seus estatutos.
+E, quando existirem, estabelecerei
+
+## X,11
+גבולי לבלתי שוב ומשפטו אוכיח כנעוותי ופשעי לנגד עיני כחוק חרות ולאל אומר צדקי
+
+meus limites, para não voltar;
+e demonstrarei seu juízo conforme minhas perversidades
+e minhas transgressões diante de meus olhos, como estatuto gravado.
+E a El direi minha justiça [?],
+
+## X,12
+ולעליון מכין טובי מקור דעת ומעון קודש רום כבוד וגבורת כול לתפארת עולם הבחרה באשר
+
+e a Elyon (עליון, Altíssimo), que estabelece meu bem,
+fonte de conhecimento e morada de santidade, altura de glória
+e força de tudo, para esplendor eterno. Escolherei aquilo que
+
+## X,13
+יורני וארצה כאשר ישופטני בר{.}שית משלח ידי ורגלי אברך שמו בראשית צאת ובוא
+
+me ensinar, e aceitarei conforme me julgar.
+No começo da atividade de minhas mãos e de meus pés
+abençoarei seu nome; no começo de sair e entrar,
+
+## X,14
+לשבת וקום ועם משכב יצועי ארננה לו ואברכנו תרומת מוצא שפתי במערכת אנשים
+
+de sentar e levantar, e com o leito de meu repouso,
+cantarei alegremente para ele e o abençoarei [com] a terumah
+da saída de meus lábios, na disposição dos homens [?].
+
+## X,15
+ובטרם ארים ידי להדשן בעדני תנובת תבל ברשית פחד ואימה ובמכון צרה עם בוקה
+
+E antes de erguer minhas mãos para saciar-me
+nas delícias da produção do mundo,
+no começo do medo e do terror e no lugar de aflição com desolação,
+
+## X,16
+אברכנו בהפלא מודה ובגבורתו אשוחח ועל חסדיו אשען כול היום ואדעה כיא בידו משפט
+
+o abençoarei ao tornar extraordinário o agradecimento [?],
+e em seu poder meditarei [?], e em suas bondades me apoiarei
+todo o dia; e saberei que em sua mão [está] o juízo de
+
+## X,17
+כול חי ואמת כול מעשיו ובהפתח צרה אהללנו ובישועתו ארננה יחד לוא אשיב לאיש גמול
+
+todo vivente, e verdade [são] todas as suas obras.
+E, quando se abrir a aflição, o louvarei,
+e em sua salvação cantarei alegremente, juntos.
+Não devolverei a homem algum retribuição de
+
+## X,18
+רע וטוב ארדף גבר כיא את אל משפט כול חי והואה ישלם לאיש גמולו לוא אקנא ברוח
+
+mal; e [com] o bem perseguirei o homem [?],
+pois a El [pertence] o juízo de todo vivente,
+e ele retribuirá a cada homem sua retribuição.
+Não terei zelo com ruach (רוח, espírito) de
+
+## X,19
+רשעה ולהון חמס לוא תאוה נפשי וריב אנש שחת לוא א{טור באף לשבי}תפוש עד יום נקם ואפיא לוא
+
+perversidade, e por bens de violência não ansiará
+minha alma. E a disputa dos homens da corrupção [?]
+não assumirei até o dia de vingança; e minha cólera não
+
+## X,20
+אשיב מאנשי עולה ולוא ארצה עד הכון משפט לוא אטור באף לשבי פשע ולוא ארחם
+
+retirarei dos homens da injustiça e não aceitarei,
+até que se estabeleça o juízo. Não guardarei cólera
+contra os que voltam da transgressão, e não terei misericórdia
+
+## X,21
+על כול סוררי דרך לוא אנחם בנכאים עד תום דרכם ובליעל לוא אשמור בלבבי ולוא ישמע בפי
+
+de todos os que se desviam do caminho;
+não terei consolo nas aflições [?], até o fim do caminho deles.
+E Beliyyaal (בליעל, perversidade, desvalor)
+
+## X,22
+נבלות וכחש עוון ומרמות וכזבים לוא ימצאו בשפתי ופרי קודש בלשוני ושקוצים
+
+não guardarei em meu coração; e não se ouvirão em minha boca
+insensatezes, nem negação de culpa [?], nem enganos;
+e falsidades não serão encontradas em meus lábios.
+E fruto de santidade [estará] em minha língua; e abominações
+
+## X,23
+לוא ימצא בה בהודות אפתח פי וצדקות אל תספר לשוני תמיד ומעל אנשים עד תום
+
+não serão encontradas nela. Com ações de graças abrirei minha boca,
+e as justiças de El minha língua contará sempre,
+e a infidelidade dos homens, até o término de
+
+## X,24
+פשעם רקים אשבית משפתי נדות ונפתלות מדעת לבי בעצת תושיה אס{ת}פר דעת
+
+sua transgressão. [Palavras] vazias farei cessar de meus lábios;
+impurezas e coisas torcidas, do conhecimento de meu coração.
+Com conselho de sabedoria contarei conhecimento,
+
+## X,25
+ובערמת דעת אשוך [בע]דה גבול סמוך לשמור אמנים ומשפט עוז לצדקת אל אחלקה
+
+e com prudência de conhecimento cercarei [por ela] [?] um limite firme,
+para guardar fidelidades. E juízo de força, para a justiça de El, repartirei,
+
+## X,26
+חוק בקו עתים ו.[…]צדק אהבת חסד לנוכנעים וחזוק ידים לנמהר[ים להודיע]
+
+estatuto segundo a linha dos tempos, e [...] justiça, amor de bondade
+aos submissos e fortalecimento das mãos aos [ansiosos] [?],
+[para dar a conhecer]
