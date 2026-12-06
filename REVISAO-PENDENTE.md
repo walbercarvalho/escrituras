@@ -37,8 +37,8 @@ Inventário atual: 15 linhas com [?], contendo 16 ocorrências do marcador; III,
 - As dúvidas sobre תעודה em I,9 e III,10.16 devem ser examinadas juntas, preservando as diferenças entre os contextos e o histórico das escolhas.
 - Quando houver revisão efetiva, registrar data, evidências, conclusão e eventual alteração; conservar o histórico da proposta anterior. Até lá, manter o estado de revisão futura e os marcadores no texto.
 
-## Referências recebidas e ainda pendentes
+## Referências recebidas para a revisão futura
 
-Pedido original: The Dictionary of Classical Hebrew, organizado por David J. A. Clines, edição integral DCH, volumes II (Beth-Waw) e VI (Samekh-Pe), conforme F27. Em 05/12/2026 foram recebidos e identificados o volume II (1995) e um volume adicional, IV (Yodh-Lamedh, 1998). O volume VI ainda não foi localizado. Os livros foram abertos somente para identificação; nenhum verbete foi consultado nem os itens III,2 e III,9 foram reavaliados nesta etapa. Ver os caminhos exatos em CATALOGO.md, seção 3.5.
+Pedido original: The Dictionary of Classical Hebrew, organizado por David J. A. Clines, edição integral DCH, volumes II (Beth-Waw) e VI (Samekh-Pe), conforme F27. Em 05/12/2026 foram recebidos e identificados o volume II (1995) e um volume adicional, IV (Yodh-Lamedh, 1998). Em recebimento complementar de 05/12/2026, o volume VI, Samekh-Pe, edição de 2011, foi recebido e confirmado nas páginas PDF 4-6. Também chegou a gramática de Gesenius em PDF, segunda edição inglesa revista por Cowley. Os livros foram abertos somente para identificação; nenhum verbete ou seção gramatical foi usado para reavaliar os itens III,2 e III,9 nesta etapa. Ver os caminhos exatos em CATALOGO.md, seção 3.5.
 
 Identificações bibliográficas já registradas: [volume II, Google Books](https://books.google.com/books?id=G3rK0AEACAAJ) e [volume VI, SBL](https://cart.sbl-site.org/books/058006C).

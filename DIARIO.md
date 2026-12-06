@@ -119,3 +119,19 @@ Acrescentar uma entrada datada a cada sessão ou lote. Informar o material e a u
 | 03-dicionarios/hebrew reference.pdf | df31e5a8f951bb3362d8ec33e080e8aae235e2c6215fbe5ca2aa8c223ac46769 |
 | 03-dicionarios/The dictionary of classical Hebrew (Clines, David J. A. etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf | ea1513160c8d6f79934ad4fb8c522b7328ef6a25b5470e212a312473d7b1f0bd |
 | 03-dicionarios/The Dictionary of Classical Hebrew Yodh-Lamedh (David J. A. Clines) (z-library.sk, 1lib.sk, z-lib.sk).pdf | 2873c5448bc723aa9fd6b42266b56cbdc11247abb4586ae4040c510d5def587a |
+
+
+## 05/12/2026: recebimento complementar do DCH VI e de Gesenius em PDF
+
+- Walber informou que colocou o volume procurado na pasta. A inspeção encontrou dois PDFs novos.
+- DCH VI, Samekh-Pe: 1.003 páginas PDF; edição Sheffield Phoenix Press de 2011, ISBN 978-1-907534-44-7. A página de dados informa a publicação original em capa dura em 2007. Volume, cobertura e edição conferidos nas imagens das páginas PDF 4-6.
+- Gesenius' Hebrew Grammar: 626 páginas PDF; segunda edição inglesa, revista por A. E. Cowley conforme a 28ª edição alemã de Kautzsch (1909). A página de dados registra segunda edição inglesa de 1910 e reimpressões até 1956. Imagens das páginas PDF 5-6 lidas. Não foi presumida equivalência com o arquivo DjVu, que continua sem abertura.
+- A amostra da página PDF 400 contém texto extraível em ambos; a inspeção amostral não comprova a qualidade de todos os verbetes ou parágrafos, e o hebraico deverá ser conferido na imagem ao consultar.
+- Arquivos preservados com nomes e caminhos enviados por Walber, sem renomeação, movimento ou edição. SHA-256 conferidos depois da inspeção, na relação abaixo.
+- CATALOGO.md, PROGRESSO.md e REVISAO-PENDENTE.md atualizados para registrar que os volumes II e VI solicitados estão recebidos. Atualização factual acrescida à F27. A lição L014 teve sua cronologia esclarecida.
+- Não houve consulta de verbetes para rever 1QS, tradução de nova coluna ou resolução de dúvidas. Permanecem os 16 marcadores em 15 linhas; o sistema de validação continua reservado ao projeto futuro.
+
+| Arquivo recebido | SHA-256 |
+|---|---|
+| 03-dicionarios/Gesenius Hebrew Grammar (Heinrich Friedrich Wilhelm Gesenius etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf | 28a42ed1f001c66d14fc95d0c888c2f424a168e3d34c01748efad366440fde69 |
+| 03-dicionarios/The Dictionary of Classical Hebrew Sameh-Pe (David J. A. Clines) (z-library.sk, 1lib.sk, z-lib.sk).pdf | 407495021b295b5c6cc44fe32fed32087e5f84761e64f36006aca0403f6f8177 |

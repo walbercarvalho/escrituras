@@ -130,6 +130,6 @@ Aplicação: REVISAO-PENDENTE.md reúne as 16 ocorrências atuais para outro pro
 
 Data: 05/12/2026. Origem: recebimento de referências.
 
-Um título genérico no nome do arquivo não demonstra que a coleção esteja completa. O PDF The dictionary of classical Hebrew recebido é o volume II, conforme folha de rosto e dados editoriais nas páginas PDF 7-8; o arquivo Yodh-Lamedh é o volume IV, conforme página PDF 5. O VI solicitado continua pendente. Hebrew reference.pdf é uma tese de Susan Anne Groom, não um dicionário.
+Um título genérico no nome do arquivo não demonstra que a coleção esteja completa. O PDF The dictionary of classical Hebrew recebido é o volume II, conforme folha de rosto e dados editoriais nas páginas PDF 7-8; o arquivo Yodh-Lamedh é o volume IV, conforme página PDF 5. Naquela primeira inspeção, o VI solicitado ainda estava pendente; foi recebido depois e identificado pelas páginas PDF 4-6. Hebrew reference.pdf é uma tese de Susan Anne Groom, não um dicionário.
 
 Aplicação: registrar título interno, volume, edição e função antes de indicar um livro como disponível para uma consulta específica. Abertura das páginas iniciais não equivale a consulta de verbetes ou conferência integral do arquivo. O DjVu recebido foi registrado apenas pelo nome porque seu conteúdo não foi aberto.

@@ -121,7 +121,15 @@ Novos arquivos recebidos de Walber em 05/12/2026, preservados onde ele os coloco
 | 03-dicionarios/The dictionary of classical Hebrew (Clines, David J. A. etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf | Hebraico, léxico DCH | The Dictionary of Classical Hebrew, David J. A. Clines (ed.), volume II, Beth-Waw, Sheffield Academic Press, 1995; 672 páginas PDF. Folha de rosto e dados editoriais conferidos nas páginas PDF 7-8. É um dos volumes solicitados na F27. Há camada de texto na amostra da página PDF 400; conferir o hebraico pela imagem antes de citar um verbete. Nenhum verbete foi consultado nesta inspeção. |
 | 03-dicionarios/The Dictionary of Classical Hebrew Yodh-Lamedh (David J. A. Clines) (z-library.sk, 1lib.sk, z-lib.sk).pdf | Hebraico, léxico DCH | The Dictionary of Classical Hebrew, David J. A. Clines (ed.), volume IV, Yodh-Lamedh, Sheffield Academic Press, 1998; 652 páginas PDF. Folha de rosto e sumário conferidos nas páginas PDF 5 e 7; cobre Yodh, Kaph e Lamedh. É adicional ao pedido. Amostras iniciais e página PDF 400 sem texto extraível; consulta pela imagem. Nenhum verbete foi consultado nesta inspeção. |
 
-Do pedido DCH II e VI: o volume II foi recebido e identificado. O volume VI, Samekh-Pe, ainda não foi localizado entre os arquivos da pasta. O volume IV foi mantido como referência adicional. As dúvidas de 1QS continuam reservadas para revisão futura (F28).
+Do pedido DCH II e VI: ambos foram recebidos e identificados em 05/12/2026. O volume VI chegou depois do primeiro recebimento, junto de um PDF da gramática de Gesenius. O volume IV permanece como referência adicional. As dúvidas de 1QS continuam reservadas para revisão futura (F28); a identificação dos livros não equivale a consulta de verbetes.
+
+
+Recebimento complementar em 05/12/2026:
+
+| Arquivo recebido | Língua e função | Identificação e estado |
+|---|---|---|
+| 03-dicionarios/The Dictionary of Classical Hebrew Sameh-Pe (David J. A. Clines) (z-library.sk, 1lib.sk, z-lib.sk).pdf | Hebraico, léxico DCH | The Dictionary of Classical Hebrew, David J. A. Clines (ed.), volume VI, Samekh-Pe; Sheffield Phoenix Press, 2011, originalmente publicado em capa dura em 2007. ISBN do exemplar: 978-1-907534-44-7; 1.003 páginas PDF. Folha de rosto, dados editoriais e sumário conferidos nas páginas PDF 4-6. Cobre Samekh, Ayin e Pe. Texto extraível nas amostras iniciais e PDF 400, com OCR hebraico a conferir na imagem ao consultar. Nenhum verbete consultado nesta inspeção. |
+| 03-dicionarios/Gesenius Hebrew Grammar (Heinrich Friedrich Wilhelm Gesenius etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf | Hebraico, gramática | Gesenius' Hebrew Grammar, edição ampliada por E. Kautzsch, segunda edição inglesa revista por A. E. Cowley conforme a 28ª edição alemã de 1909. Segunda edição inglesa de 1910; verso enumera reimpressões até 1956. Oxford, Clarendon Press; 626 páginas PDF. Folha de rosto e verso conferidos nas páginas PDF 5-6; há texto extraível nessas páginas e na amostra PDF 400. O PDF foi aberto; o DjVu anterior continua sem abertura ou comparação de edição. Nenhuma seção gramatical foi consultada para rever 1QS nesta inspeção. |
 
 ### 3.6 Referência geral
 

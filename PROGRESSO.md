@@ -67,7 +67,7 @@ O material completo 1QS ainda não está traduzido. O balanço final será feito
 
 ## Referências adicionais: recebimento e pendências
 
-Para investigar סאון (III,2) e דוכי (III,9): David J. A. Clines (ed.), The Dictionary of Classical Hebrew, edição integral DCH, volumes VI, Samekh-Pe, e II, Beth-Waw. Necessidade: um léxico que documente usos dos Manuscritos do Mar Morto além do Klein etimológico. A identificação bibliográfica não demonstra a solução dos verbetes. Em 05/12/2026, Walber informou o recebimento dos livros. A inspeção local confirmou o DCH II (Beth-Waw, 1995) e um volume adicional, DCH IV (Yodh-Lamedh, 1998). O DCH VI (Samekh-Pe) ainda não foi localizado. Os PDFs foram abertos para identificação, sem consulta de verbetes ou revisão das dúvidas. A orientação de revisão futura foi registrada separadamente em F28.
+Para investigar סאון (III,2) e דוכי (III,9): David J. A. Clines (ed.), The Dictionary of Classical Hebrew, edição integral DCH, volumes VI, Samekh-Pe, e II, Beth-Waw. Necessidade: um léxico que documente usos dos Manuscritos do Mar Morto além do Klein etimológico. A identificação bibliográfica não demonstra a solução dos verbetes. Em 05/12/2026, Walber informou o recebimento dos livros. A inspeção local confirmou o DCH II (Beth-Waw, 1995) e um volume adicional, DCH IV (Yodh-Lamedh, 1998). O DCH VI (Samekh-Pe, edição de 2011) foi recebido depois e confirmado nas páginas iniciais; os volumes II e VI solicitados estão disponíveis. Os PDFs foram abertos para identificação, sem consulta de verbetes ou revisão das dúvidas. A orientação de revisão futura foi registrada separadamente em F28.
 
 Referências de identificação: https://cart.sbl-site.org/books/058006C ; https://books.google.com/books?id=G3rK0AEACAAJ .
 
@@ -86,5 +86,13 @@ Referências de identificação: https://cart.sbl-site.org/books/058006C ; https
 - Cinco PDFs identificados nas páginas iniciais: DCH II (1995), DCH IV (1998), Hebrew Handbook de LaSor (folha de rosto de 1961, terceira edição), Biblical Lexicology (2015) e a tese de Susan Anne Groom (2000).
 - Um arquivo de Gesenius em DjVu recebido, mas ainda não aberto; a edição interna continua a conferir.
 - CATALOGO.md, seção 3.5, registra nomes exatos, páginas PDF e limites da inspeção. Os arquivos foram preservados, sem movimentos ou renomeações.
-- DCH II recebido; DCH VI ainda não localizado. DCH IV é referência adicional. Nenhum verbete desses volumes foi tratado como consultado.
+- Na primeira inspeção: DCH II recebido; DCH VI ainda não localizado naquele momento. DCH IV é referência adicional. O VI chegou no recebimento complementar abaixo. Nenhum verbete desses volumes foi tratado como consultado.
 - As 16 marcações de dúvida permanecem em 15 linhas de 1QS I-III. Não houve nova tradução nem validação das passagens.
+
+
+## 05/12/2026: volume VI confirmado e Gesenius em PDF
+
+- DCH VI, Samekh-Pe, edição de 2011, confirmado na folha de rosto, dados editoriais e sumário, páginas PDF 4-6. Os volumes II e VI pedidos na F27 estão recebidos e identificados.
+- Também recebido e aberto o PDF de Gesenius' Hebrew Grammar, segunda edição inglesa de 1910, revista por Cowley a partir da edição de Kautzsch. O verso lista reimpressões até 1956. A edição do DjVu anterior continua sem confirmação.
+- Caminhos exatos e limites da inspeção registrados no CATALOGO.md, seção 3.5. Os dois PDFs foram preservados sem renomeação, edição ou movimento.
+- Inspeção bibliográfica concluída; nenhum verbete ou seção gramatical foi usado para rever 1QS nesta etapa. Permanecem 16 marcadores de dúvida em 15 linhas, reservados para o projeto futuro.
