@@ -1,0 +1,55 @@
+{
+  "data": "2026-12-05",
+  "unidade": "V",
+  "estado": "rascunho conferido; dúvidas abertas",
+  "linhas_original": 26,
+  "linhas_analise": 26,
+  "linhas_portugues": 26,
+  "linhas_conferidas": 26,
+  "notas": 19,
+  "duvidas_linhas": [
+    2,
+    13,
+    20,
+    21,
+    24,
+    25
+  ],
+  "marcadores_duvida": 6,
+  "numeracao": "1 a 26, sem duplicação",
+  "coincidencia_dados_Markdown": true,
+  "original_e_analise_e_rascunho_consistentes": true,
+  "inventario_letras_lote_IV_V": {
+    "letras_PDF": 3416,
+    "letras_arquivos": 3416,
+    "limite": "Igualdade de inventário não prova posição ou tradução; atribuição e linhas foram lidas nas imagens."
+  },
+  "PDF_preservados": [
+    {
+      "arquivo": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+      "sha256": "ba692a4a7c09c986f1403013bf3c63a694e376f71dc63fad9f772522cb0ac95d",
+      "igual_ao_registro_anterior": true
+    },
+    {
+      "arquivo": "03-dicionarios/Ernest Klein - etymological dictionary of the hebrew language.pdf",
+      "sha256": "a25a3a3fc3b92639b8356aedee77c6b3fd22c34ae8b5f882dbc0bcd830a05080",
+      "igual_ao_registro_anterior": true
+    },
+    {
+      "arquivo": "03-dicionarios/The dictionary of classical Hebrew (Clines, David J. A. etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "sha256": "ea1513160c8d6f79934ad4fb8c522b7328ef6a25b5470e212a312473d7b1f0bd",
+      "igual_ao_registro_anterior": true
+    },
+    {
+      "arquivo": "03-dicionarios/The Dictionary of Classical Hebrew Sameh-Pe (David J. A. Clines) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "sha256": "407495021b295b5c6cc44fe32fed32087e5f84761e64f36006aca0403f6f8177",
+      "igual_ao_registro_anterior": true
+    }
+  ],
+  "conferencias": [
+    "releitura do original antes do apoio",
+    "comparação inglesa posterior ao rascunho",
+    "colação localizada registrada nas notas"
+  ],
+  "limite": "A verificação estrutural e a consulta documentada não demonstram por si correção filológica. Aprovação de Walber e revisão futura pendentes."
+}

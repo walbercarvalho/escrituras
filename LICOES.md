@@ -101,7 +101,7 @@ Depois, acrescentar aqui um resumo das novas lições com um identificador, data
 
 ## Materiais concluídos
 
-Nenhum material completo até o momento. Regra da Comunidade, 1QS: colunas I a III traduzidas e conferidas em rascunho, 78 linhas, com dúvidas abertas; estilo de I aprovado na F26. O restante do material ainda não foi traduzido. O balanço será escrito a partir do trabalho efetivamente realizado, sem antecipar conclusões.
+Nenhum material completo até o momento. Regra da Comunidade, 1QS: colunas I a V traduzidas e conferidas em rascunho, 130 linhas, com dúvidas abertas; estilo de I aprovado na F26. O restante do material ainda não foi traduzido. O balanço será escrito a partir do trabalho efetivamente realizado, sem antecipar conclusões.
 
 
 ## Lições verificadas no lote 1QS II-III
@@ -141,3 +141,29 @@ Data: 05/12/2026. Origem: reconsulta de 1QS III,2 e III,9; evidência em 05-trad
 DCH II p. 437 / PDF 441 registra דוכי no campo de pureza e cita III,9. Isso permitiu corrigir a proposta de quebrantamento, que se apoiava insuficientemente na aproximação etimológica do Klein. DCH VI p. 103 / PDF 104 cita III,2 sob a hipótese de propósito e admite outra análise; a entrada vizinha de sujeira cita outro texto. Consultar a página não dispensa distinguir qual referência pertence a qual verbete.
 
 Aplicação: quando o léxico geral não documentar um uso do corpus, procurar a ocorrência em fonte especializada, comparar sintaxe e contexto e registrar antes/depois com páginas. A ausência no primeiro dicionário não autoriza escolher por etimologia nem copiar o apoio. Limite: uma citação lexical localizada ainda pode ser uma análise discutível; manter alternativas e [?] quando exigido pela evidência e pela F28.
+
+## L016: letras acima da linha exigem conferência própria
+
+Data: 05/12/2026. Evidência: 1QS IV,2.17; V,2.14-15.24, imagens da Study Edition p. 76, 78, 80 e 82 / PDF 101, 103, 105 e 107; arquivos de conferência de IV e V.
+
+A extração por posição deslocou letras acima da linha para palavras ou linhas vizinhas. O ו de IV,2 pertence a במשפטיו; o ם de IV,17 a מפלגותם; letras inseridas em V completam conjunção, bens, homens de e repreender. O inventário total de 3.416 letras do lote coincide com o PDF, mas essa igualdade não demonstra onde cada letra deve ficar.
+
+Aplicação: ler cada inserção no recorte ampliado, registrar a palavra e conferir sua linha. Limite: é uma lição da extração desta edição, não uma regra para corrigir o manuscrito. O balanço do material ainda está pendente.
+
+## L017: o contexto pode exigir duas traduções do mesmo radical
+
+Data: 05/12/2026. Evidência: ערמה em IV,6 e IV,11; Klein p. 486 / PDF 502 e DCH VI p. 564 / PDF 565, que cita as duas ocorrências; IV N5.
+
+Prudência acerca de tudo e astúcia de maldade pertencem a contextos opostos. A consistência exige registrar essa diferença sem forçar uma palavra portuguesa a todos os contextos. Aplica-se quando a construção e o campo do trecho sustentam a variação; não permite trocar sinônimos por estilo.
+
+## L018: um nome em verbete de construção não ganha etimologia
+
+Data: 05/12/2026. Evidência: Aharon em DCH II בן p. 198 / PDF 202, com citação de 1QS V,21; Tsadoq citado em Klein צדוקי p. 541 / PDF 557; V N3 e N6.
+
+Essas consultas documentam nomes e construções, mas não estabelecem o sentido etimológico dos nomes pessoais. Registrar o alcance real e também a busca negativa no Klein. Não converter menção de nome em consulta de um verbete próprio que não foi localizado.
+
+## L019: o paralelo ajuda a reconhecer uma frase, sem substituir o testemunho
+
+Data: 05/12/2026. Evidência: 4Q258 II,6, p. 520 / PDF 545, frente a 1QS V,25; nota V N17. 4Q258 registra um homem ao seu próximo onde 1QS tem a sequência difícil e a proposta editorial a seu irmão.
+
+A comparação sustenta o tipo de destinatário da proibição, mas não demonstra automaticamente a correção gráfica de 1QS. Conservar o original, marcar a emenda em português e manter [?] quando a leitura escolhida continua dependente da proposta. Também não tratar lacunas de outro fragmento como omissão deliberada. O balanço final do tratado permanece a fazer.

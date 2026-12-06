@@ -1,6 +1,6 @@
 # Fila de manuscritos e textos para escolha
 
-Estado em 05/12/2026, após a Etapa 0. 1QS foi escolhido por Walber; as colunas I a III estão traduzidas e conferidas em rascunho, com dúvidas abertas. O estilo de I foi aprovado (F26). Os demais textos não foram iniciados. As datas e a ordem são as registradas no catálogo; a organização dos arquivos não constitui uma nova revisão dessas datações.
+Estado em 05/12/2026, após a Etapa 0. 1QS foi escolhido por Walber; as colunas I a V estão traduzidas e conferidas em rascunho, 130 linhas, com dúvidas abertas. O estilo de I foi aprovado (F26). Os demais textos não foram iniciados. As datas e a ordem são as registradas no catálogo; a organização dos arquivos não constitui uma nova revisão dessas datações.
 
 | Ordem | Manuscrito | Data do manuscrito | O que contém | Texto-base | Estado |
 |---|---|---|---|---|---|

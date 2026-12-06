@@ -6,9 +6,9 @@ Este é um índice das dúvidas já marcadas, para uso no futuro projeto de trad
 
 O Klein e os demais dicionários fornecem evidências revisáveis. A ausência de um sentido num verbete não demonstra que esse sentido seja impossível. Divergir de uma tradução de apoio também não prova, por si, erro ou acerto. As propostas devem ser avaliadas no contexto e no testemunho escolhido.
 
-Material: Serekh haYachad (Regra da Comunidade), testemunho 1QS, hebraico. Texto-base local: transcrição da Study Edition, segunda edição, 1999. Colunas I, II e III: 78 linhas traduzidas em rascunho.
+Material: Serekh haYachad (Regra da Comunidade), testemunho 1QS, hebraico. Texto-base local: transcrição da Study Edition, segunda edição, 1999. Colunas I a V: 130 linhas traduzidas em rascunho.
 
-Inventário atual: 15 linhas com [?], contendo 16 ocorrências do marcador; III,3 tem duas. A tabela mantém um item por ocorrência. As demais alternativas de leitura, escolhas provisórias e limites de colação continuam nas notas e também devem ser considerados na revisão; esta contagem não é um inventário de todos os problemas possíveis.
+Inventário atual: 31 linhas com [?], contendo 33 ocorrências do marcador; III,3 e IV,20 têm duas cada uma. A tabela mantém um item por ocorrência. As demais alternativas de leitura, escolhas provisórias e limites de colação continuam nas notas e também devem ser considerados na revisão; esta contagem não é um inventário de todos os problemas possíveis.
 
 | Identificação | Passagem | O que revisar | Nota da entrega | Estado |
 |---|---|---|---|---|
@@ -28,10 +28,27 @@ Inventário atual: 15 linhas com [?], contendo 16 ocorrências do marcador; III,
 | 1QS-III-09 | [1QS III,9](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-III.md) | דוכי: proposta atual pureza [?], DCH II p. 437 / PDF 441, que cita esta passagem. Quebrantamento foi corrigido; avaliar o contexto ritual e a divergência do apoio. | N10 | Revisão futura |
 | 1QS-III-10 | [1QS III,10](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-III.md) | Sentido técnico de תעודה e sua ligação aos tempos; comparar I,9 e III,16. | N11 | Revisão futura |
 | 1QS-III-16 | [1QS III,16](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-III.md) | Sentido de תעודה nesta ocorrência; conferir consistência com I,9 e III,10. | N11 | Revisão futura |
+| 1QS-IV-06 | [1QS IV,6](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IV.md) | Ligação de לאמת com ocultar ou com o conteúdo dos mistérios; ocultar fielmente é provisório. | N5 | Revisão futura |
+| 1QS-IV-08 | [1QS IV,8](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IV.md) | מדת הדר: medida de esplendor ou leitura de veste; distinguir as formas lexicais e o uso de Qumran. | N8 | Revisão futura |
+| 1QS-IV-09 | [1QS IV,9](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IV.md) | רחוב נפש: amplitude de alma/apetite, provisoriamente cobiça; confirmar o idioma no corpus. | N9 | Revisão futura |
+| 1QS-IV-13 | [1QS IV,13](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IV.md) | הויות חושך: existências/condições de escuridão ou a interpretação de abismos do apoio. | N12 | Revisão futura |
+| 1QS-IV-16 | [1QS IV,16](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IV.md) | בד בבד: uma ao lado da outra ou partes iguais; conferir junto de IV,25. | N13 | Revisão futura |
+| 1QS-IV-19 | [1QS IV,19](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IV.md) | לנצח: valor temporal para sempre ou análise verbal de vencer. | N14 | Revisão futura |
+| 1QS-IV-20a | [1QS IV,20](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IV.md) | מבני איש: dentre os filhos de homem ou estrutura do homem; objeto e análise nominal. | N15 | Revisão futura |
+| 1QS-IV-20b | [1QS IV,20](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IV.md) | מתכמי בשרו: forma e sentido de תכם; interior é proposta ainda não confirmada no verbete próprio. | N15 | Revisão futura |
+| 1QS-IV-23 | [1QS IV,23](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IV.md) | אדם: ser humano/humanidade ou nome Adam no referente de glória. | N18 | Revisão futura |
+| 1QS-IV-24 | [1QS IV,24](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IV.md) | Sujeito de יתהלכו: ruchot ou humanos; não completar silenciosamente. | N19 | Revisão futura |
+| 1QS-IV-25 | [1QS IV,25](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IV.md) | בד בבד: conferir a mesma fórmula de IV,16 neste segundo contexto. | N13 | Revisão futura |
+| 1QS-V-02 | [1QS V,2](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-V.md) | משובים: reconduzidos e submissão à autoridade como análises; o termo moderno משוב não decide. | N2 | Revisão futura |
+| 1QS-V-13 | [1QS V,13](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-V.md) | טהרת: pureza ou referente técnico de alimento/bens puros. | N9 | Revisão futura |
+| 1QS-V-20 | [1QS V,20](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-V.md) | Predicado singular טמא com בכול הונם: sujeito e relação entre impureza pessoal e dos bens. | N13 | Revisão futura |
+| 1QS-V-21 | [1QS V,21](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-V.md) | רוחום: possessivo, número e referência no procedimento de avaliação. | N14 | Revisão futura |
+| 1QS-V-24 | [1QS V,24](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-V.md) | ולהיות פוקדם: leitura nominal/infinitiva ou participial e agente da avaliação anual. | N15 | Revisão futura |
+| 1QS-V-25 | [1QS V,25](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-V.md) | אלוהיהי e a emenda editorial אל אחיהו: destinatário da proibição; paralelo de 4Q258 não valida sozinho a emenda. | N17 | Revisão futura |
 
 ## Material que acompanha a revisão
 
-- Levar este índice junto das três entregas da Regra da Comunidade e de sua pasta _trabalho/: nelas estão o original, o português provisório, a análise, as alternativas e as páginas das consultas.
+- Levar este índice junto das cinco entregas da Regra da Comunidade e de sua pasta _trabalho/: nelas estão o original, o português provisório, a análise, as alternativas e as páginas das consultas.
 - Levar GLOSSARIO.md e DECISOES.md para reconhecer as formas em uso e as instruções de Walber. Consultar os originais locais e os dicionários identificados, sem tratar um resultado anterior como decisão definitiva.
 - A documentação da Study Edition informa as páginas da fonte: I, p. 70 / PDF 95; II, p. 70 e 72 / PDF 95 e 97; III, p. 74 e 76 / PDF 99 e 101.
 - As dúvidas sobre תעודה em I,9 e III,10.16 devem ser examinadas juntas, preservando as diferenças entre os contextos e o histórico das escolhas.
@@ -46,3 +63,7 @@ Identificações bibliográficas já registradas: [volume II, Google Books](http
 ## Aplicação localizada das referências, 05/12/2026
 
 Depois da identificação bibliográfica descrita acima, Walber pediu o uso imediato das fontes (F29). DCH II, p. 437 / PDF 441, e VI, p. 103 / PDF 104, foram lidos nas imagens e aplicados a III,9 e III,2. GKC §117 ii e kk, p. 371-372 / PDF 395-396, foi consultado para II,5-6. Há duas propostas corrigidas e uma nota gramatical ampliada, sem retirar marcadores ou encerrar a revisão futura. O histórico e as alternativas acompanham o [relatório de consultas](05-traducao/mar-morto/01-regra-da-comunidade/_trabalho/1qs-consultas-novas-fontes.md).
+
+## Lote IV-V, 05/12/2026
+
+Acrescentados 17 itens, em 16 linhas; IV,20 tem duas dúvidas independentes. As propostas e os originais estão nas duas entregas e nos arquivos de análise e consulta de cada coluna. As 16 ocorrências anteriores continuam abertas. Páginas de 1QS neste lote: IV, p. 76 e 78 / PDF 101 e 103; V, p. 78, 80 e 82 / PDF 103, 105 e 107. A numeração de revisão é estável e não implica validação.

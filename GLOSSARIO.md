@@ -1,13 +1,13 @@
 # Glossário de nomes e termos preservados
 
-Cada entrada fixa a forma usada no texto. Antes de traduzir um nome ou termo, o agente procura aqui; se não achar, propõe a entrada. As seis entradas iniciais são sementes, na forma definida em DECISOES.md (F10 a F13), e ainda precisam da página do dicionário. As entradas de 1QS abaixo registram as consultas efetivamente feitas e seus limites. Conforme F28, o Klein e os demais dicionários são referências revisáveis; as formas em uso não equivalem a sentidos definitivamente validados. As dúvidas para revisão futura estão em REVISAO-PENDENTE.md.
+Cada entrada fixa a forma usada no texto. Antes de traduzir um nome ou termo, o agente procura aqui; se não achar, propõe a entrada. As seis entradas iniciais são sementes, na forma definida em DECISOES.md (F10 a F13). As páginas vão sendo preenchidas conforme as consultas efetivas, sem antecipar a tradução dos livros citados. As entradas de 1QS abaixo registram as consultas efetivamente feitas e seus limites. Conforme F28, o Klein e os demais dicionários são referências revisáveis; as formas em uso não equivalem a sentidos definitivamente validados. As dúvidas para revisão futura estão em REVISAO-PENDENTE.md.
 
 | Original | Língua | Transliteração acadêmica | Forma no texto | Sentido | Primeira ocorrência | Dicionário, página | Observação |
 |---|---|---|---|---|---|---|---|
 | יהוה | hebraico | yhwh | YHWH | nome próprio divino | Gn 2:4 | a preencher | sem vogais acrescentadas (F10) |
 | אֱלֹהִים | hebraico | ʾĕlōhîm | Elohim | deus, deuses; forma plural | Gn 1:1 | a preencher | |
-| אָדָם | hebraico | ʾādām | adam / Adam | ser humano; também nome próprio (sem artigo em Gn 4:25) | Gn 1:26 | a preencher | ligado a adamah (solo) |
-| שָׁמַיִם | hebraico | šāmayim | shamayim | céus | Gn 1:1 | a preencher | a leitura "águas elevadas" dos prompts antigos é etimologia popular; conferir no Klein antes de usar em nota |
+| אָדָם | hebraico | ʾādām | adam / Adam | ser humano; também nome próprio (sem artigo em Gn 4:25) | Gn 1:26; em 1QS: IV,23 | Klein p. 7 / PDF 23, consulta em 1QS | Ser humano e o nome Adam documentados; a referência em IV,23 permanece [?]. A relação com adamah não decide essa referência. |
+| שָׁמַיִם | hebraico | šāmayim | shamayim | céus | Gn 1:1; em 1QS: IV,22 | Klein p. 666 / PDF 682, consulta em 1QS | Céus/céu. A etimologia popular águas elevadas dos prompts antigos não foi adotada. A referência de Gn continua semente. |
 | רוּחַ | hebraico | rûaḥ | ruach | vento, sopro, espírito | Gn 1:2; em 1QS: II,14 | Klein, p. 610 (PDF 626), consulta em 1QS | Gêneros masculino e feminino; o contexto de 1QS inclui espírito/sopro. A referência de Gênesis continua semente, sem afirmar tradução de Gn. |
 | ῥαββί | grego (do hebraico רַבִּי) | rhabbi | rabi | mestre; literalmente "meu grande" | Mt 23:7 | a preencher | exemplo dado pelo Walber |
 
@@ -58,3 +58,24 @@ Registrado em 05/12/2026. Formas propostas em uso, sem apagar as ocorrências se
 - סאון, III,2: propósito [?], em com propósito de perversidade. DCH VI, p. 103 / PDF 104, cita a ocorrência; a hipótese anterior era tumulto [?], sem confirmação da aproximação com שאון. A alternativa por passos de bota do DCH e lodo do apoio permanecem em III N2. Não se fixa vocalização nem se generaliza o sentido para outros contextos.
 - דוכי, III,9: pureza [?], em águas de pureza. DCH II, verbete דכי II, p. 437 / PDF 441, registra a grafia e a ocorrência. Limpeza era a primeira proposta; quebrantamento foi a escolha intermediária, agora corrigida por insuficiência de apoio. O [?] conserva a revisão futura, sem anular a evidência lexical nova.
 - Relatório: 05-traducao/mar-morto/01-regra-da-comunidade/_trabalho/1qs-consultas-novas-fontes.md. Não há novo nome próprio ou termo mantido por transliteração nesta atualização.
+
+## Entradas e consistência de 1QS, colunas IV e V
+
+Data: 05/12/2026. Formas propostas em uso, sujeitas à revisão; aprovação de estilo não estabelece aprovação filológica.
+
+| Original | Língua | Transliteração acadêmica | Forma no texto | Sentido ou identificação | Primeira ocorrência neste material | Dicionário e página | Limite |
+|---|---|---|---|---|---|---|---|
+| עליון | hebraico | ʿelyôn | Elyon | Altíssimo, título divino | IV,22 | Klein p. 473 / PDF 489 | Não é um nome pessoal novo inferido por etimologia. |
+| צדוק | hebraico | ṣādôq | Tsadoq (Zadoque) | Nome próprio; grupo designado como seus filhos | V,2 | Klein p. 541 / PDF 557, nome citado em צדוקי e família צדק | Sem fixar etimologia pessoal ou identidade histórica de todo o grupo. |
+| אהרון | hebraico | ʾahărôn, vocalização convencional; fonte sem vogais | Aharon (Aarão) | Nome próprio; referência sacerdotal no contexto | V,6; filhos em V,21 | Klein p. 8-9 / PDF 24-25: busca sem verbete próprio; DCH II בן p. 198 / PDF 202: nome na construção filhos de, com citação de 1QS V,21 | A consulta não estabeleceu etimologia. |
+
+- שמים: shamayim, céus, usado em IV,22; a entrada semente acima recebeu consulta efetiva. Não substituir filhos de shamayim por anjos.
+- רוח: ruach; רוחי: ruchot em IV,23. רוחום em V,21 permanece na grafia do original, com possessivo e referência assinalados para revisão.
+- ערמה: prudência em IV,6 e astúcia em IV,11. Os complementos acerca de tudo e de maldade exigem a diferença; DCH VI p. 564 / PDF 565 cita ambos. Não variar quando o sentido for o mesmo.
+- סוד: conselho reservado, plural conselhos reservados em IV,6; DCH VI p. 125 / PDF 126. Não alterado para fundamentos para acompanhar o inglês.
+- תורה: instrução em V; campo de ensino/instrução no Klein p. 694 / PDF 710. A expressão de Mosheh segue a citação feita por 1QS.
+- תכון: determinação do lote em V,3; ordenação dos caminhos em V,7, pelo objeto; Klein p. 701-702 / PDF 717-718.
+- פקד: visitação nos contextos de tempo/juízo em IV; examinar ou verificar no procedimento comunitário de V,22.24. Klein p. 520 / PDF 536 documenta a amplitude do verbo; a sintaxe de V,24 continua [?].
+- שפטים: juízos em V,12 após o cancelamento de מ na fonte; Klein שפט p. 675 / PDF 691. Não repor a letra silenciosamente.
+- אדם em IV,23: ser humano [?], com Adam como alternativa; Klein p. 7 / PDF 23. Não se fixa uma leitura pessoal por comparação com o inglês.
+- Novos contextos em dúvida, sem forma definitiva: לאמת em IV,6; מדת הדר em IV,8; רחוב נפש em IV,9; הויות em IV,13; בד בבד em IV,16.25; לנצח em IV,19; מבני איש e מתכמי em IV,20; משובים em V,2; טהרת em V,13. Referências e alternativas nas notas e no índice de revisão.

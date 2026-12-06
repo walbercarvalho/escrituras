@@ -14,8 +14,8 @@
 
 ## Tradução
 
-Primeiro texto escolhido: Regra da Comunidade (1QS), em 05/12/2026 (F20). Colunas I, II e III traduzidas e conferidas em rascunho. Walber aprovou o estilo de I (F26); as dúvidas filológicas continuam visíveis.
-Fila e opções de leitura registradas em FILA.md. As três unidades estão em 05-traducao/mar-morto/01-regra-da-comunidade/. O ajuste inicial de estilo foi aprovado; o lote II-III foi executado. Walber solicitou considerar HTML para leitura e conferência.
+Primeiro texto escolhido: Regra da Comunidade (1QS), em 05/12/2026 (F20). Colunas I a V traduzidas e conferidas em rascunho, 130 linhas. Walber aprovou o estilo de I (F26); as dúvidas filológicas continuam visíveis.
+Fila e opções de leitura registradas em FILA.md. As cinco unidades estão em 05-traducao/mar-morto/01-regra-da-comunidade/. O ajuste inicial de estilo foi aprovado; os lotes II-III e IV-V foram executados. Walber solicitou considerar HTML para leitura e conferência.
 
 ## Pendências conhecidas
 
@@ -35,7 +35,7 @@ Fila e opções de leitura registradas em FILA.md. As três unidades estão em 0
 - Pendência de apresentação mantida: escolher entre índice com páginas por unidade e uma página por livro. Isso não altera a escolha de 1QS nem impede a preparação linguística.
 
 
-## Quadro atual: 1QS, colunas I a III
+## Quadro registrado após o lote II-III
 
 Atualização: 05/12/2026. A resposta A de Walber aprovou o estilo de I (F26). Nenhuma dúvida filológica foi considerada resolvida por essa resposta.
 
@@ -104,3 +104,23 @@ Referências de identificação: https://cart.sbl-site.org/books/058006C ; https
 - II,5-6: nota N4 ampliada com a possibilidade gramatical do segundo acusativo; português mantido.
 - Relatório entregue: 05-traducao/mar-morto/01-regra-da-comunidade/_trabalho/1qs-consultas-novas-fontes.md. Análises, consultas, conferências, glossário e índice de revisão atualizados.
 - Total permanece: I-III, 78 linhas traduzidas, 16 marcadores de dúvida em 15 linhas. Nenhuma nova coluna traduzida; revisão futura e aprovação filológica pendentes.
+
+## Quadro atual: 1QS, colunas I a V
+
+Atualização: 05/12/2026. Lote IV-V concluído em rascunho conferido; aprovação filológica pendente.
+
+| Tarefa | Estado | Quantidade conferida |
+|---|---|---|
+| Colunas I-III | Rascunhos conferidos; estilo de I aprovado | 78 linhas; 16 marcadores em 15 linhas |
+| Extrair e analisar IV-V | Concluído antes do português | 52 linhas, 26 por coluna |
+| Consultas do lote | Lidas em imagem e documentadas | 38 grupos distintos do Klein e 3 consultas ao DCH II/VI |
+| Traduzir, reler e comparar IV-V | Rascunhos conferidos | 52 linhas; rascunhos anteriores ao apoio preservados |
+| Notas do lote | Registradas | IV: 22; V: 19 |
+| Novos nomes e título | Propostos no glossário | Tsadoq, Aharon e Elyon; shamayim recebeu consulta efetiva |
+| Dúvidas do lote | Revisão futura | 17 marcadores em 16 linhas; originais e propostas preservados |
+| Total de 1QS traduzido | Em rascunho | 130 linhas, I-V; 33 marcadores em 31 linhas |
+| Próxima coluna | VI ainda não traduzida | A continuidade de VI,1 foi vista apenas para conferir V,26 |
+| Balanço final do material | Pendente | A tradução do tratado completo ainda não terminou |
+| HTML | Organização pendente | Nenhum HTML criado neste lote |
+
+Entregas novas: 05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IV.md e 1qs-coluna-V.md. A pasta _trabalho/ contém original, análise anterior à tradução, consultas com páginas, rascunho anterior ao apoio, dados atuais, conferência e verificação. A colação é localizada nos paralelos registrados nas notas, sem pretensão de cobrir todos os fragmentos.
