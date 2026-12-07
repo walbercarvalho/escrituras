@@ -1,0 +1,144 @@
+{
+  "data": "2026-12-07",
+  "arquivo": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+  "sha256": "ba692a4a7c09c986f1403013bf3c63a694e376f71dc63fad9f772522cb0ac95d",
+  "paginas_pdf_abertas_em_imagem": [
+    47,
+    49,
+    239,
+    251,
+    483,
+    497,
+    499,
+    1229
+  ],
+  "limites": "Localizador de 14 entradas principais, não censo completo ou mapa versículo a versículo. Referências adicionais ainda não auditadas. 4Q225-227 são Pseudo-Jubileus e não entram automaticamente.",
+  "entradas": [
+    {
+      "entrada": "1Q17",
+      "cabecalho_pdf": 47,
+      "cabecalho_pagina_impressa": 22,
+      "inicio_texto_pdf": 49,
+      "inicio_texto_pagina_impressa": 24,
+      "inicio_aberto_em_imagem": true,
+      "nota": ""
+    },
+    {
+      "entrada": "1Q18",
+      "cabecalho_pdf": 49,
+      "cabecalho_pagina_impressa": 24,
+      "inicio_texto_pdf": 49,
+      "inicio_texto_pagina_impressa": 24,
+      "inicio_aberto_em_imagem": true,
+      "nota": ""
+    },
+    {
+      "entrada": "2Q19",
+      "cabecalho_pdf": 239,
+      "cabecalho_pagina_impressa": 214,
+      "inicio_texto_pdf": 239,
+      "inicio_texto_pagina_impressa": 214,
+      "inicio_aberto_em_imagem": true,
+      "nota": ""
+    },
+    {
+      "entrada": "2Q20",
+      "cabecalho_pdf": 239,
+      "cabecalho_pagina_impressa": 214,
+      "inicio_texto_pdf": 239,
+      "inicio_texto_pagina_impressa": 214,
+      "inicio_aberto_em_imagem": true,
+      "nota": ""
+    },
+    {
+      "entrada": "3Q5",
+      "cabecalho_pdf": 251,
+      "cabecalho_pagina_impressa": 226,
+      "inicio_texto_pdf": 251,
+      "inicio_texto_pagina_impressa": 226,
+      "inicio_aberto_em_imagem": true,
+      "nota": ""
+    },
+    {
+      "entrada": "4Q216",
+      "cabecalho_pdf": 483,
+      "cabecalho_pagina_impressa": 458,
+      "inicio_texto_pdf": 483,
+      "inicio_texto_pagina_impressa": 458,
+      "inicio_aberto_em_imagem": true,
+      "nota": ""
+    },
+    {
+      "entrada": "4Q217",
+      "cabecalho_pdf": 489,
+      "cabecalho_pagina_impressa": 464,
+      "inicio_texto_pdf": 489,
+      "inicio_texto_pagina_impressa": 464,
+      "inicio_aberto_em_imagem": false,
+      "nota": "Identificação com interrogação na edição; conferir no uso."
+    },
+    {
+      "entrada": "4Q218",
+      "cabecalho_pdf": 489,
+      "cabecalho_pagina_impressa": 464,
+      "inicio_texto_pdf": 489,
+      "inicio_texto_pagina_impressa": 464,
+      "inicio_aberto_em_imagem": false,
+      "nota": ""
+    },
+    {
+      "entrada": "4Q219",
+      "cabecalho_pdf": 491,
+      "cabecalho_pagina_impressa": 466,
+      "inicio_texto_pdf": 491,
+      "inicio_texto_pagina_impressa": 466,
+      "inicio_aberto_em_imagem": false,
+      "nota": ""
+    },
+    {
+      "entrada": "4Q220",
+      "cabecalho_pdf": 493,
+      "cabecalho_pagina_impressa": 468,
+      "inicio_texto_pdf": 493,
+      "inicio_texto_pagina_impressa": 468,
+      "inicio_aberto_em_imagem": false,
+      "nota": ""
+    },
+    {
+      "entrada": "4Q221",
+      "cabecalho_pdf": 495,
+      "cabecalho_pagina_impressa": 470,
+      "inicio_texto_pdf": 495,
+      "inicio_texto_pagina_impressa": 470,
+      "inicio_aberto_em_imagem": false,
+      "nota": ""
+    },
+    {
+      "entrada": "4Q222",
+      "cabecalho_pdf": 497,
+      "cabecalho_pagina_impressa": 472,
+      "inicio_texto_pdf": 497,
+      "inicio_texto_pagina_impressa": 472,
+      "inicio_aberto_em_imagem": true,
+      "nota": ""
+    },
+    {
+      "entrada": "4Q223-224",
+      "cabecalho_pdf": 497,
+      "cabecalho_pagina_impressa": 472,
+      "inicio_texto_pdf": 497,
+      "inicio_texto_pagina_impressa": 472,
+      "inicio_aberto_em_imagem": true,
+      "nota": "Entrada combinada na edição; não contar como dois votos independentes."
+    },
+    {
+      "entrada": "11Q12",
+      "cabecalho_pdf": 1229,
+      "cabecalho_pagina_impressa": 1204,
+      "inicio_texto_pdf": 1229,
+      "inicio_texto_pagina_impressa": 1204,
+      "inicio_aberto_em_imagem": true,
+      "nota": ""
+    }
+  ]
+}

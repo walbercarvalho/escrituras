@@ -178,7 +178,7 @@ Walber decidiu ordenar pela idade do manuscrito, do mais antigo para o mais rece
 | 6 | Códice Askew e Códice Bruce | datação discutida, entre os séculos IV e VI | Pistis Sophia; Livros de Jeú e o Texto sem Título | edições Brill | Copta só em imagem; buscar edição digital (F14) |
 | 7 | Manuscritos gregos das Sentenças de Sexto | séculos X e XIV (Patmiensis 263 e Vaticanus Graecus 742) | Sentenças de Sexto | Chadwick | OCR do grego a conferir |
 | 8 | Códice de Leningrado | 1008 ou 1009 d.C. | Tanakh completo, 39 livros | UXLC (Tanach.txt.zip) | Pronto |
-| 9 | Obras sem original na pasta | variável | 1 Enoque e Jubileus completos (ge'ez), 2 Enoque, 3 Enoque, Sefer haYashar, Talmud Babilônico | só traduções inglesas | Buscar o original (F15); sem ele, o livro espera |
+| 9 | Obras com fontes ainda a completar | variável | 1 Enoque completo, 2 Enoque, 3 Enoque, Sefer haYashar, Talmud Babilônico; Jubileus em preparação comparada (F33) | Jubileus: Dillmann 1859 em ge'ez e fragmentos hebraicos; demais obras conforme levantamento | Jubileus: transcrição e léxico pendentes; demais originais a buscar (F15) |
 
 Consequência da ordem escolhida: o trabalho começa pelos textos não bíblicos de Qumran, e o Gênesis do Códice de Leningrado fica perto do fim da fila. Para começar por texto bíblico no manuscrito mais antigo que existe, o caminho é o item 2.
 
@@ -188,7 +188,7 @@ Texto grego digital do Antigo e do Novo Testamento. Ler unciais direto da imagem
 
 Texto copta digital de Nag Hammadi, pelo mesmo motivo.
 
-Texto em ge'ez de 1 Enoque e de Jubileus, e um dicionário de ge'ez. Sem eles, a tradução desses dois livros sai do inglês, o que contraria o objetivo do projeto.
+Texto em ge'ez de 1 Enoque e um dicionário de ge'ez. Jubileus agora tem a edição etíope de Dillmann, 1859, em imagem, recebida em 07/12/2026; falta uma transcrição confiável e o léxico. As traduções inglesas continuam sendo apoio, nunca a origem do português.
 
 Um léxico grego que cubra a Septuaginta. Jastrow I-II foi recebido em 06/12/2026; ver atualização abaixo. O Abbott-Smith e o Strong cobrem só o vocabulário do Novo Testamento.
 
@@ -362,3 +362,11 @@ Atualização de 1QapGen em 07/12/2026, lote XXI-XXII: as 17 colunas principais 
 
 
 Atualização final de 1QapGen em 07/12/2026: cobertura disponível encerrada em rascunho, 17 colunas principais mais apêndice 1Q20 separado, 350 registros (307 com palavras; 43 sem palavras traduzíveis), 207 notas, 128 marcas [?] em 102 registros e 86 propostas onomásticas. HTML: 05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-leitura.html. Balanço na mesma pasta; L035-L041 em LICOES.md. Revisão filológica futura e aprovação integral de Walber pendentes. As indicações anteriores são históricas; nenhum próximo livro foi iniciado.
+
+## 07/12/2026: fontes recebidas para Jubileus
+
+Walber escolheu Jubileus e pediu confronto das versões antigas e recentes (F33). Identificados os 14 PDFs de 01-fontes/jubileus-diversos/ e o Schodde já existente em 02-apoio-ingles; inventário completo em [preparação de Jubileus](05-traducao/jubileus/01-edicao-comparada/preparacao.md), com manifesto de integridade.
+
+Dillmann, Liber Jubilaeorum, 1859 (liberjubilaeorum00dilluoft.pdf, 188 páginas PDF), contém texto em ge'ez, introdução latina e corrigenda. É versão antiga em edição moderna; OCR etíope não confiável. VanderKam recebido no arquivo 1e0e5eb98935c3b2ad5ca1b27e381c27.pdf é a tradução inglesa de 1989, CSCO 511, não o texto crítico etíope CSCO 510. vanderka1.pdf é The Dead Sea Scrolls and the Bible, 2012. O tomo II de Díez Macho contém a tradução espanhola de Corriente/Piñero. Parte dos outros arquivos pertence a assuntos distintos; nada foi movido ou excluído.
+
+Localizadas 14 entradas principais de fragmentos hebraicos na Study Edition, sem alegar censo completo ou correspondência já conferida versículo a versículo. Para o trabalho contínuo falta preparar/conferir uma transcrição etíope confiável e obter um léxico de ge'ez; recomendado Leslau. A ausência de ge'ez de Jubileus indicada no levantamento inicial é histórica: agora existe a edição de Dillmann em imagem. A falta de ge'ez de 1 Enoque continua sem nova verificação nesta sessão. Zero capítulos de Jubileus traduzidos.

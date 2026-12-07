@@ -1,6 +1,6 @@
 # Fila de manuscritos e textos para escolha
 
-Estado em 07/12/2026, após a Etapa 0. 1QS foi escolhido por Walber; as colunas I a XI estão traduzidas e conferidas em rascunho, 283 linhas textuais e dois espaços registrados separadamente, com dúvidas abertas. O estilo de I foi aprovado (F26). Gênesis Apócrifo, opção D, foi escolhido em 06/12/2026; Jastrow I-II recebido; as 17 colunas e apêndice 1Q20 em rascunho conferido, com HTML completo para o alcance disponível e dúvidas abertas. Os outros textos não foram iniciados. As datas e a ordem são as registradas no catálogo; a organização dos arquivos não constitui uma nova revisão dessas datações.
+Estado em 07/12/2026, após a Etapa 0. 1QS foi escolhido por Walber; as colunas I a XI estão traduzidas e conferidas em rascunho, 283 linhas textuais e dois espaços registrados separadamente, com dúvidas abertas. O estilo de I foi aprovado (F26). Gênesis Apócrifo, opção D, foi escolhido em 06/12/2026; Jastrow I-II recebido; as 17 colunas e apêndice 1Q20 em rascunho conferido, com HTML completo para o alcance disponível e dúvidas abertas. Jubileus foi escolhido em 07/12/2026 para edição comparada (F33); fontes inventariadas, zero capítulos traduzidos. Os demais textos não foram iniciados. As datas e a ordem são as registradas no catálogo; a organização dos arquivos não constitui uma nova revisão dessas datações.
 
 | Ordem | Manuscrito | Data do manuscrito | O que contém | Texto-base | Estado |
 |---|---|---|---|---|---|
@@ -12,7 +12,7 @@ Estado em 07/12/2026, após a Etapa 0. 1QS foi escolhido por Walber; as colunas 
 | 6 | Códice Askew e Códice Bruce | datação discutida, entre os séculos IV e VI | Pistis Sophia; Livros de Jeú e o Texto sem Título | edições Brill | Copta só em imagem; buscar edição digital (F14) |
 | 7 | Manuscritos gregos das Sentenças de Sexto | séculos X e XIV (Patmiensis 263 e Vaticanus Graecus 742) | Sentenças de Sexto | Chadwick | OCR do grego a conferir |
 | 8 | Códice de Leningrado | 1008 ou 1009 d.C. | Tanakh completo, 39 livros | UXLC em 01-fontes/hebraico-tanakh/uxlc-txt/TextFiles/ | Pronto |
-| 9 | Obras sem original na pasta | variável | 1 Enoque e Jubileus completos (ge'ez), 2 Enoque, 3 Enoque, Sefer haYashar, Talmud Babilônico | só traduções inglesas | Buscar o original (F15); sem ele, o livro espera |
+| 9 | Obras com fontes ainda a completar | variável | 1 Enoque completo, 2 Enoque, 3 Enoque, Sefer haYashar, Talmud Babilônico; Jubileus em preparação comparada (F33) | Jubileus: Dillmann 1859 em ge'ez e fragmentos hebraicos; demais obras conforme levantamento | Jubileus: transcrição e léxico pendentes; demais originais a buscar (F15) |
 
 ## Opções iniciais do Mar Morto
 
@@ -29,7 +29,7 @@ Identificações conferidas no índice de manuscritos da Study Edition, páginas
 | G | Documento de Damasco | 4Q266 | Fragmentos de Qumran; CD-A e CD-B também constam da edição, mas são cópias medievais do Cairo. |
 | H | Livro dos Gigantes | 1Q23 ou 1Q24 | Fragmentos aramaicos; escolher uma cópia e propor Jastrow. |
 | I | 1 Enoque | 4Q201, 4Q202, 4Q204 a 4Q207, 4Q212; livro astronômico em 4Q208 a 4Q211 | Fragmentos aramaicos; não é o livro completo. Propor Jastrow. |
-| J | Jubileus | 1Q17 ou 1Q18; outros fragmentos em 2Q19, 2Q20, 3Q5, 4Q216 a 4Q224 e 11Q12 | Fragmentos hebraicos; não é o livro completo. |
+| J | Jubileus, escolhido em 07/12/2026 (F33) | Fragmentos hebraicos em várias entradas; tradição etíope contínua em Dillmann 1859 | Preparação comparada; 14 PDFs novos identificados; transcrição etíope e léxico pendentes; zero capítulos traduzidos. |
 | K | Tobias | 4Q196 a 4Q200 | Fragmentos: os quatro primeiros em aramaico, 4Q200 em hebraico. |
 | L | Rolo de Cobre | 3Q15 | Hebraico. |
 | M | Regra da Congregação | 1Q28a, também 1QSa | Hebraico. |
@@ -78,3 +78,7 @@ Atualização de 1QapGen em 07/12/2026, lote XXI-XXII: as 17 colunas principais 
 
 
 Atualização final de 1QapGen em 07/12/2026: cobertura disponível encerrada em rascunho, 17 colunas principais mais apêndice 1Q20 separado, 350 registros (307 com palavras; 43 sem palavras traduzíveis), 207 notas, 128 marcas [?] em 102 registros e 86 propostas onomásticas. HTML: 05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-leitura.html. Balanço na mesma pasta; L035-L041 em LICOES.md. Revisão filológica futura e aprovação integral de Walber pendentes. As indicações anteriores são históricas; nenhum próximo livro foi iniciado.
+
+## Escolha atual: Jubileus, 07/12/2026
+
+A instrução F33 autoriza comparar versões antigas e recentes para uma versão portuguesa fiel. Preparação em [Jubileus](05-traducao/jubileus/01-edicao-comparada/preparacao.md). Foram identificados 14 PDFs novos, mais Schodde já existente, e localizadas 14 entradas principais de fragmentos hebraicos na Study Edition, sem censo completo. Base contínua proposta em ge'ez, com confrontos identificados; a hierarquia detalhada ainda é proposta. Não há capítulo traduzido. Próximos passos: completar o léxico e preparar a fonte etíope; primeiro capítulo e HTML para ajuste de estilo. As indicações anteriores sobre ausência total de ge'ez de Jubileus são históricas.

@@ -1,0 +1,212 @@
+{
+  "data": "2026-12-07",
+  "escopo": "14 PDFs de jubileus-diversos e um apoio preexistente; a Study Edition é registrada à parte.",
+  "arquivos": [
+    {
+      "id": 1,
+      "arquivo": "01-fontes/jubileus-diversos/14906.pdf",
+      "bytes": 60855592,
+      "paginas": 704,
+      "sha256": "e7f2344dd0651adb0adf254f1cae80326a0ec8096a0f019128d91d75b5d71004",
+      "identificacao": "Marcus Jastrow, A Dictionary of the Targumim..., volume I, 1903",
+      "funcao_e_limites": "Léxico hebraico/aramaico; não é dicionário de ge'ez.",
+      "paginas_pdf_abertas_em_imagem": [
+        2
+      ],
+      "escopo_conferencia": "Identificação e amostragem, não auditoria integral do conteúdo."
+    },
+    {
+      "id": 2,
+      "arquivo": "01-fontes/jubileus-diversos/1e0e5eb98935c3b2ad5ca1b27e381c27.pdf",
+      "bytes": 23626244,
+      "paginas": 406,
+      "sha256": "c2c37c5e8e6a235b2506d6cdd81d10c1121d6230f55954ae91ec93dc7992bee6",
+      "identificacao": "James C. VanderKam, The Book of Jubilees, Translated, CSCO 511 / Scriptores Aethiopici 88, 1989",
+      "funcao_e_limites": "Tradução inglesa e notas. Não é o volume do texto crítico etíope, CSCO 510.",
+      "paginas_pdf_abertas_em_imagem": [
+        2,
+        40
+      ],
+      "escopo_conferencia": "Identificação e amostragem, não auditoria integral do conteúdo."
+    },
+    {
+      "id": 3,
+      "arquivo": "01-fontes/jubileus-diversos/9fb831bfee0810fe7c04577c8a2e82c8.pdf",
+      "bytes": 4387080,
+      "paginas": 33,
+      "sha256": "fbfbb3cd6ed08498c808c85be940b808bccbd7cd188b4a7675abd94848fa5af4",
+      "identificacao": "Jacques T. A. G. M. van Ruiten, The Book of Jubilees as Paratextual Literature, 2010",
+      "funcao_e_limites": "Artigo acadêmico, p. 65-95 na publicação; não contém uma edição integral do texto antigo.",
+      "paginas_pdf_abertas_em_imagem": [
+        1
+      ],
+      "escopo_conferencia": "Identificação e amostragem, não auditoria integral do conteúdo."
+    },
+    {
+      "id": 4,
+      "arquivo": "01-fontes/jubileus-diversos/diez-macho-alejandro-apocrifos-del-antiguo-testamento-02.pdf",
+      "bytes": 28616227,
+      "paginas": 263,
+      "sha256": "ad1c01d11260cfa125422712aaf77cc5d7249ff5e3fcfc8d8020a2b768c2d9f4",
+      "identificacao": "Alejandro Díez Macho (dir.), Apócrifos del Antiguo Testamento, tomo II, 1983",
+      "funcao_e_limites": "Jubileus traduzido do etíope por F. Corriente e A. Piñero. Apoio espanhol.",
+      "paginas_pdf_abertas_em_imagem": [
+        3,
+        4
+      ],
+      "escopo_conferencia": "Identificação e amostragem, não auditoria integral do conteúdo."
+    },
+    {
+      "id": 5,
+      "arquivo": "01-fontes/jubileus-diversos/El Libro de los Jubileos.pdf",
+      "bytes": 597599,
+      "paginas": 76,
+      "sha256": "1cefec056a3b6d3c4ea914ce646df23b730da03e0c7163d5a914fbee8bc9454a",
+      "identificacao": "El Libro de los Jubileos, Filbluz éditions; edição e tradutor não confirmados",
+      "funcao_e_limites": "Compilação espanhola; não contar como testemunho antigo ou tradução independente sem apurar a origem.",
+      "paginas_pdf_abertas_em_imagem": [
+        1
+      ],
+      "escopo_conferencia": "Identificação e amostragem, não auditoria integral do conteúdo."
+    },
+    {
+      "id": 6,
+      "arquivo": "01-fontes/jubileus-diversos/el_libro_de_jubileos.pdf",
+      "bytes": 379541,
+      "paginas": 77,
+      "sha256": "b3151bef5367d8c022b731af3cce344cb6fc655cf2c5994be7fcc956e23a404b",
+      "identificacao": "Libro de los Jubileos (Parte I de IV), Traducción de la versión etiópica; edição não confirmada",
+      "funcao_e_limites": "Reformatação espanhola; o primeiro título menciona capítulos I-XI. Alcance total e dependência editorial não conferidos.",
+      "paginas_pdf_abertas_em_imagem": [
+        1
+      ],
+      "escopo_conferencia": "Identificação e amostragem, não auditoria integral do conteúdo."
+    },
+    {
+      "id": 7,
+      "arquivo": "01-fontes/jubileus-diversos/jubilees.pdf",
+      "bytes": 584355,
+      "paginas": 110,
+      "sha256": "6b9c949f6ef299bec0a855c9b02d2987cde2585284c2b3c04a151b3af9d85599",
+      "identificacao": "The Book of Jubilees; edição e tradutor não confirmados",
+      "funcao_e_limites": "Texto inglês sem identificação suficiente na abertura. Não atribuído automaticamente a Charles.",
+      "paginas_pdf_abertas_em_imagem": [
+        1
+      ],
+      "escopo_conferencia": "Identificação e amostragem, não auditoria integral do conteúdo."
+    },
+    {
+      "id": 8,
+      "arquivo": "01-fontes/jubileus-diversos/liberjubilaeorum00dilluoft.pdf",
+      "bytes": 13031424,
+      "paginas": 188,
+      "sha256": "08517a0786443ad1c7fbe4e2416ddb11d04bdce52585da897e523c0f53788dc2",
+      "identificacao": "August Dillmann, Liber Jubilaeorum..., 1859",
+      "funcao_e_limites": "Texto em ge'ez, introdução latina e correções. Imagens utilizáveis na amostragem; OCR etíope não confiável.",
+      "paginas_pdf_abertas_em_imagem": [
+        7,
+        9,
+        15,
+        17,
+        40,
+        170,
+        179,
+        180,
+        181
+      ],
+      "escopo_conferencia": "Identificação e amostragem, não auditoria integral do conteúdo."
+    },
+    {
+      "id": 9,
+      "arquivo": "01-fontes/jubileus-diversos/Liuzzo-ManuscriptsBetamaft-2019.pdf",
+      "bytes": 1357798,
+      "paginas": 47,
+      "sha256": "108580313e9c4791e3d9dd51406dd0f1bab22f1454cdf6a0a88e04b55f24607b",
+      "identificacao": "Pietro Maria Liuzzo, Manuscripts in Beta maṣāḥəft and out, 2019",
+      "funcao_e_limites": "Artigo sobre manuscritos e recursos digitais; licença CC BY-SA 4.0 indicada na abertura. Não é texto integral de Jubileus.",
+      "paginas_pdf_abertas_em_imagem": [
+        1
+      ],
+      "escopo_conferencia": "Identificação e amostragem, não auditoria integral do conteúdo."
+    },
+    {
+      "id": 10,
+      "arquivo": "01-fontes/jubileus-diversos/menfes kidus.pdf",
+      "bytes": 7284408,
+      "paginas": 73,
+      "sha256": "e186e7c1bcc9a3f0dd51c19a0bb71f59158524de2463befcd58b7c2a1f5d71ab",
+      "identificacao": "Arquivo menfes kidus.pdf; identificação bibliográfica incompleta",
+      "funcao_e_limites": "Texto religioso em escrita etíope; a página aberta trata do Espírito Santo/filioque. Não identificado como Jubileus ou léxico.",
+      "paginas_pdf_abertas_em_imagem": [
+        1
+      ],
+      "escopo_conferencia": "Identificação e amostragem, não auditoria integral do conteúdo."
+    },
+    {
+      "id": 11,
+      "arquivo": "01-fontes/jubileus-diversos/metsehafe qeder.pdf",
+      "bytes": 27259271,
+      "paginas": 42,
+      "sha256": "0fcfb147fe0259dc3e0598854a43b70debc6053f36a39ddfe92e6091c29e4fdc",
+      "identificacao": "Arquivo metsehafe qeder.pdf; identificação bibliográfica incompleta",
+      "funcao_e_limites": "Página aberta com cabeçalho Menfesawi Mel'ekt e endereço ethiopianorthodox.org. Não identificado como Jubileus ou léxico.",
+      "paginas_pdf_abertas_em_imagem": [
+        1
+      ],
+      "escopo_conferencia": "Identificação e amostragem, não auditoria integral do conteúdo."
+    },
+    {
+      "id": 12,
+      "arquivo": "01-fontes/jubileus-diversos/OCP-80.1-(2014).pdf",
+      "bytes": 19737700,
+      "paginas": 289,
+      "sha256": "cf6abc590e48dfe5a1e7a79af538a360391e510149e3bf3ec9ee4079018eefb3",
+      "identificacao": "Orientalia Christiana Periodica, volume 80, fascículo 1, 2014",
+      "funcao_e_limites": "Número de periódico acadêmico. Não identificado como edição integral de Jubileus.",
+      "paginas_pdf_abertas_em_imagem": [
+        1
+      ],
+      "escopo_conferencia": "Identificação e amostragem, não auditoria integral do conteúdo."
+    },
+    {
+      "id": 13,
+      "arquivo": "01-fontes/jubileus-diversos/The Nag Hammadi Library. The Definitive Translation of the Gnostic Scriptures Complete in One Volume.pdf",
+      "bytes": 23197006,
+      "paginas": 566,
+      "sha256": "34b3860cf3e4675883ca29a857c8ab491a8673425d021646ec1845c9e8bc6c53",
+      "identificacao": "James M. Robinson (ed. geral), The Nag Hammadi Library in English, terceira edição completamente revista",
+      "funcao_e_limites": "Tradução inglesa de outro conjunto de textos; não é Jubileus.",
+      "paginas_pdf_abertas_em_imagem": [
+        3
+      ],
+      "escopo_conferencia": "Identificação e amostragem, não auditoria integral do conteúdo."
+    },
+    {
+      "id": 14,
+      "arquivo": "01-fontes/jubileus-diversos/vanderka1.pdf",
+      "bytes": 2594242,
+      "paginas": 200,
+      "sha256": "c0698eb44f0404c090c6a8a0c43da84a34f4b696863fb8ac8046762e2fc45d48",
+      "identificacao": "James C. VanderKam, The Dead Sea Scrolls and the Bible, 2012",
+      "funcao_e_limites": "Estudo sobre os Manuscritos do Mar Morto, com discussão de Jubileus; não é a edição crítica em ge'ez.",
+      "paginas_pdf_abertas_em_imagem": [
+        1,
+        2
+      ],
+      "escopo_conferencia": "Identificação e amostragem, não auditoria integral do conteúdo."
+    },
+    {
+      "id": 15,
+      "arquivo": "02-apoio-ingles/Book-of-Jubilees-from-the-Ethiophic-by-Geo-Shodde.pdf",
+      "bytes": 3710327,
+      "paginas": 154,
+      "sha256": "b4abd4904f907a03250263343ef5caa0e3f867821da98ee957005a4b1dd37dcc",
+      "identificacao": "George H. Schodde, The Book of Jubilees, translated from the Ethiopic, 1888",
+      "funcao_e_limites": "Tradução inglesa já existente em 02-apoio-ingles. Apoio, não texto-base.",
+      "paginas_pdf_abertas_em_imagem": [
+        7
+      ],
+      "escopo_conferencia": "Identificação e amostragem, não auditoria integral do conteúdo."
+    }
+  ]
+}

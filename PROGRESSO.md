@@ -1,5 +1,7 @@
 # Progresso do projeto
 
+Em trabalho agora, 07/12/2026: Jubileus, edição comparada escolhida por Walber (F33). Fontes inventariadas; zero capítulos traduzidos. Ver o quadro de estado atual no fim deste arquivo e a [preparação](05-traducao/jubileus/01-edicao-comparada/preparacao.md).
+
 ## 05/12/2026: Etapa 0
 
 - Autorização de Walber: resposta A, registrada na decisão F19.
@@ -248,3 +250,19 @@ Atualização de 1QapGen em 07/12/2026, lote XXI-XXII: as 17 colunas principais 
 
 
 Atualização final de 1QapGen em 07/12/2026: cobertura disponível encerrada em rascunho, 17 colunas principais mais apêndice 1Q20 separado, 350 registros (307 com palavras; 43 sem palavras traduzíveis), 207 notas, 128 marcas [?] em 102 registros e 86 propostas onomásticas. HTML: 05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-leitura.html. Balanço na mesma pasta; L035-L041 em LICOES.md. Revisão filológica futura e aprovação integral de Walber pendentes. As indicações anteriores são históricas; nenhum próximo livro foi iniciado.
+
+## Estado atual, 07/12/2026: preparação de Jubileus
+
+Material escolhido por Walber: versão comparada de Jubileus em português (F33). Inventário em 05-traducao/jubileus/01-edicao-comparada/preparacao.md.
+
+| Tarefa | Estado | Evidência |
+|---|---|---|
+| Identificar arquivos recebidos | Concluído | 14 PDFs da pasta nova e um apoio Schodde já existente; folhas/amostras abertas |
+| Localizar fragmentos hebraicos | Levantamento inicial concluído | 14 entradas principais na Study Edition; não é censo completo nem mapa de sobreposição |
+| Identificar texto etíope | Concluído | Dillmann 1859, imagens amostradas; OCR não confiável |
+| Preparar base contínua e léxico ge'ez | Pendente | Recomendados CSCO 510 e Leslau; CSCO 511 inglês já está na pasta |
+| Traduzir e conferir capítulo 1 | Pendente | Zero capítulos traduzidos; primeiro ajuste de estilo mantido |
+| HTML de Jubileus | Pendente | Será entregue com o primeiro capítulo |
+| Documentação da preparação | Concluído | Manifesto de 15 arquivos e localizador hebraico, decisão, catálogo, fila e diário |
+
+Nenhuma fonte foi alterada ou baixada. Nenhuma consulta a verbete ge'ez, análise integral de capítulo ou aprovação filológica foi alegada. As pendências do material anterior continuam preservadas, sem impedir esta escolha nova.
