@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1QAPGEN-XV-9-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XV",
+    "linha": "9",
+    "ocorrencia": 1,
+    "original": "… ודי חזיתא כולהון […]ן יסורון משגיתהון להון רשיעין ודי חזיתה",
+    "proposta_portuguesa": "[...] e o que viste, todos eles [...] passarão [?]; a maioria deles [?] serão ímpios. E o que viste,",
+    "notas": [
+      "N2"
+    ],
+    "motivo": "יסורון: passarão [?], com alternativas afastar-se/remover ou correção por יסר. A análise inicial de afastar-se de seus erros foi retirada. משגיתהון: a maioria deles [?], proposta quantitativa, não pecado implicitamente corrigido. Família סגי/סגיא, Jastrow II p. 954-955 / PDF 271-272, quantidade/multidão, como hipótese para grafia com shin; verbete exato da forma não confirmado. Jastrow I p. 583 / PDF 599, יסר, castigar, foi consulta de alternativa; não prova o verbo exato. להון רשי עין: serão ímpios, construção futura, não simples pronome a eles. O apoio lê maioria ímpia; a morfologia rara permanece aberta.",
+    "estado": "revisão futura em outro projeto; não validado"
+  },
+  {
+    "id": "1QAPGEN-XV-9-2",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XV",
+    "linha": "9",
+    "ocorrencia": 2,
+    "original": "… ודי חזיתא כולהון […]ן יסורון משגיתהון להון רשיעין ודי חזיתה",
+    "proposta_portuguesa": "[...] e o que viste, todos eles [...] passarão [?]; a maioria deles [?] serão ímpios. E o que viste,",
+    "notas": [
+      "N2"
+    ],
+    "motivo": "יסורון: passarão [?], com alternativas afastar-se/remover ou correção por יסר. A análise inicial de afastar-se de seus erros foi retirada. משגיתהון: a maioria deles [?], proposta quantitativa, não pecado implicitamente corrigido. Família סגי/סגיא, Jastrow II p. 954-955 / PDF 271-272, quantidade/multidão, como hipótese para grafia com shin; verbete exato da forma não confirmado. Jastrow I p. 583 / PDF 599, יסר, castigar, foi consulta de alternativa; não prova o verbo exato. להון רשי עין: serão ímpios, construção futura, não simples pronome a eles. O apoio lê maioria ímpia; a morfologia rara permanece aberta.",
+    "estado": "revisão futura em outro projeto; não validado"
+  },
+  {
+    "id": "1QAPGEN-XV-12-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XV",
+    "linha": "12",
+    "ocorrencia": 1,
+    "original": "[… ]ורשעא ירמי על נורא כול פש[…]",
+    "proposta_portuguesa": "[...] e perversidade [?]. Lançará no fogo todo [...]",
+    "notas": [
+      "N4"
+    ],
+    "motivo": "ורשעא em 12 pode encerrar segmento anterior, perversidade [?], antes de lançará no fogo todo...; a primeira proposta de objeto explícito de lançar foi retirada, sem resolver a pontuação perdida. Jastrow II p. 1501 / PDF 818, רשע/רשעא, perversidade/ímpio: alternativas não eliminadas. יתה em 13 foi revisto de pronome a ele para virá por comparação com o mesmo verbo em 11 e pelo contexto; a separação diante de בין permanece. Não se completaram o que será lançado nem quem virá entre quem.",
+    "estado": "revisão futura em outro projeto; não validado"
+  }
+]

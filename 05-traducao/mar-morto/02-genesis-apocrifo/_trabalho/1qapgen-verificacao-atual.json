@@ -70,6 +70,27 @@
       "notas": 8,
       "marcadores": 7,
       "registros_com_duvida": 6
+    },
+    "XV": {
+      "registros": 8,
+      "com_palavras": 6,
+      "notas": 7,
+      "marcadores": 3,
+      "registros_com_duvida": 2
+    },
+    "XVI": {
+      "registros": 14,
+      "com_palavras": 11,
+      "notas": 7,
+      "marcadores": 4,
+      "registros_com_duvida": 3
+    },
+    "XVII": {
+      "registros": 15,
+      "com_palavras": 13,
+      "notas": 11,
+      "marcadores": 8,
+      "registros_com_duvida": 4
     }
   },
   "html_original_portugues_e_notas_exatos": true,

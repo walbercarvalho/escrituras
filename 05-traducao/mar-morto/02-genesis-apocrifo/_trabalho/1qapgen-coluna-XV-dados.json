@@ -1,0 +1,103 @@
+{
+  "material": "Gênesis Apócrifo",
+  "testemunho": "1QapGen ar",
+  "coluna": "XV",
+  "paginas_pdf": [
+    61
+  ],
+  "linhas": [
+    {
+      "numero": "4-8",
+      "original": "…[…]",
+      "analise": "4-8: intervalo sem palavra traduzível; a seção não oferece 1-3 como linhas próprias. Não criar palavras para preencher a numeração.",
+      "portugues": "[...]"
+    },
+    {
+      "numero": "9",
+      "original": "… ודי חזיתא כולהון […]ן יסורון משגיתהון להון רשיעין ודי חזיתה",
+      "analise": "ודי חזיתא כולהון...יסורון משגיתהון להון רשיעין: e o que viste, todos eles, afastarão/serão afastados, ou corrigirão, יסר/סור a consultar; משגיתהון pode grandeza/erros deles ou מן + nome; להון, a eles; רשיעין, ímpios, plural. Não fixar arrependimento nem castigo sem nota.",
+      "portugues": "[...] e o que viste, todos eles [...] passarão [?]; a maioria deles [?] serão ímpios. E o que viste,"
+    },
+    {
+      "numero": "10",
+      "original": "לגברא אתה מן ימין ארעא מגלא בידה ונורא עמה …",
+      "analise": "לגברא אתה מן ימין ארעא מגלא בידה ונורא עמה: homem que veio da direita da terra, foice em sua mão e fogo com ele; אתה é particípio/pretérito de vir, não pronome tu neste encaixe; מגלא a consultar, não confundir com rolo.",
+      "portugues": "o homem que veio da direita da terra, uma foice em sua mão e fogo com ele [...]"
+    },
+    {
+      "numero": "11",
+      "original": "… הוא די יתה מן ימין ארעא […]…",
+      "analise": "הוא די יתה מן ימין ארעא: ele que veio/virá da direita da terra, יתה família אתא, tempo não resolvido pelo fragmento.",
+      "portugues": "[...] ele que vem da direita da terra [...]"
+    },
+    {
+      "numero": "12",
+      "original": "[… ]ורשעא ירמי על נורא כול פש[…]",
+      "analise": "ורשעא ירמי על נורא כול פש...: perversidade/ímpio e verbo lançar, רמי imperfeito3; על fogo; início פש de palavra perdida não vira transgressões completas. Papel de objeto ou sujeito aberto.",
+      "portugues": "[...] e perversidade [?]. Lançará no fogo todo [...]"
+    },
+    {
+      "numero": "13",
+      "original": "ויתה בין …[…] ודי חזיתה …[…]",
+      "analise": "ויתה בין... ודי חזיתה: e a ele/ela entre, se יתה é pronome acusativo, ou verbos próximos, fragmentos; manter a separação impressa. Não completar agente/objeto.",
+      "portugues": "e virá entre [...] e o que viste [...]"
+    },
+    {
+      "numero": "14",
+      "original": "[…]…[…]… ארבעא מלאכין […]",
+      "analise": "ארבעא מלאכין: quatro mensageiros, nome plural aramaico, não demonstrar identidade angélica só por um paralelo.",
+      "portugues": "[...] quatro mensageiros [...]"
+    },
+    {
+      "numero": "15-22",
+      "original": "[…]…[…]",
+      "analise": "15-22: intervalo sem palavra traduzível.",
+      "portugues": "[...]"
+    }
+  ],
+  "estado": "rascunho conferido contra o aramaico e comparado posteriormente com apoio; revisão futura, verificação onomástica e aprovação pendentes",
+  "fonte": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+  "paginas_impressas": [
+    36
+  ],
+  "notas": [
+    {
+      "id": "N1",
+      "linhas": "4-8",
+      "texto": "A transcrição começa com um intervalo 4-8, sem palavras traduzíveis. Não há linhas 1-3 recuperadas nesta seção; não foram criadas."
+    },
+    {
+      "id": "N2",
+      "linhas": "9",
+      "texto": "יסורון: passarão [?], com alternativas afastar-se/remover ou correção por יסר. A análise inicial de afastar-se de seus erros foi retirada. משגיתהון: a maioria deles [?], proposta quantitativa, não pecado implicitamente corrigido. Família סגי/סגיא, Jastrow II p. 954-955 / PDF 271-272, quantidade/multidão, como hipótese para grafia com shin; verbete exato da forma não confirmado. Jastrow I p. 583 / PDF 599, יסר, castigar, foi consulta de alternativa; não prova o verbo exato. להון רשי עין: serão ímpios, construção futura, não simples pronome a eles. O apoio lê maioria ímpia; a morfologia rara permanece aberta."
+    },
+    {
+      "id": "N3",
+      "linhas": "10-11",
+      "texto": "מגלא, foice, Jastrow II p. 728 / PDF 45, מגל/מגלא, foice e instrumento de cortar, distinto de מגלה, rolo, p. 729 / PDF 46. ימין ארעא, direita da terra, mantido literal; o apoio interpreta sul. Sem orientação conservada no fragmento, a explicação sul fica em nota, não como identificação nova no corpo. אתה e יתה são formas de vir, não o pronome tu tomado isoladamente."
+    },
+    {
+      "id": "N4",
+      "linhas": "12-13",
+      "texto": "ורשעא em 12 pode encerrar segmento anterior, perversidade [?], antes de lançará no fogo todo...; a primeira proposta de objeto explícito de lançar foi retirada, sem resolver a pontuação perdida. Jastrow II p. 1501 / PDF 818, רשע/רשעא, perversidade/ímpio: alternativas não eliminadas. יתה em 13 foi revisto de pronome a ele para virá por comparação com o mesmo verbo em 11 e pelo contexto; a separação diante de בין permanece. Não se completaram o que será lançado nem quem virá entre quem."
+    },
+    {
+      "id": "N5",
+      "linhas": "14",
+      "texto": "מלאכין: quatro mensageiros. Jastrow II p. 786 / PDF 103, מלאך/מלאכא, mensageiro/anjo. O apoio adota anjos; a tradução preserva mensageiros, sem nomear seres ou classes ausentes na fonte."
+    },
+    {
+      "id": "N6",
+      "linhas": "15-22",
+      "texto": "Intervalo sem palavra traduzível. A visão não foi completada a partir de tradição posterior."
+    },
+    {
+      "id": "N7",
+      "linhas": "4-22",
+      "texto": "06/12/2026: imagem aramaica p. 36 / PDF 61 relida; apoio p. 37 / PDF 62, somente XV, aberto após o rascunho independente. Revistos maioria/ímpios, posição de perversidade e o verbo virá; foice e direita foram mantidos com suas notas. Sem colação de outro testemunho."
+    }
+  ],
+  "apoio_paginas_pdf": [
+    62
+  ]
+}

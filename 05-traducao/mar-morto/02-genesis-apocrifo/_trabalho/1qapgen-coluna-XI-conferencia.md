@@ -54,7 +54,7 @@ Relido; notas pertinentes: N5.
 
 … מלל עמי ולי אמר אל תדחל יא נוח עמך אנה ועם בניך די להון כואתך לעלמים
 
-[...] falou comigo e a mim disse: “Não temas, ó Noach; contigo [estou] eu, e com teus filhos que [serão] como tu [?], para as eternidades.
+[...] falou comigo e a mim disse: “Não temas, ó Noach; contigo [estou] eu, e com teus filhos que serão como tu [?], para as eternidades.
 
 Relido; notas pertinentes: N6.
 

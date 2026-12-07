@@ -16,7 +16,7 @@
 
 Primeiro texto escolhido: Regra da Comunidade (1QS), em 05/12/2026 (F20). As onze colunas, I-XI, estão traduzidas e conferidas em rascunho: 283 linhas textuais e dois espaços adicionais de VII. O estilo de I foi aprovado (F26); revisão filológica futura e aprovação integral pendentes.
 
-HTML integral: 05-traducao/mar-morto/01-regra-da-comunidade/1qs-leitura.html. Balanço do rascunho: balanco.md na mesma pasta. Há 123 ocorrências de [?] em 106 linhas e 250 notas. Próximo material escolhido: Gênesis Apócrifo, 1QapGen, opção D, conforme F31-F32. Jastrow I-II recebidos e usados em 06/12/2026. Colunas I-II,V-VII,X-XIV em rascunho conferido: 165 registros, 141 com palavras; HTML parcial atualizado. Preparação em 05-traducao/mar-morto/02-genesis-apocrifo/preparacao.md.
+HTML integral: 05-traducao/mar-morto/01-regra-da-comunidade/1qs-leitura.html. Balanço do rascunho: balanco.md na mesma pasta. Há 123 ocorrências de [?] em 106 linhas e 250 notas. Próximo material escolhido: Gênesis Apócrifo, 1QapGen, opção D, conforme F31-F32. Jastrow I-II recebidos e usados em 06/12/2026. Colunas I-II,V-VII,X-XVII em rascunho conferido: 202 registros, 171 com palavras; HTML parcial atualizado. Preparação em 05-traducao/mar-morto/02-genesis-apocrifo/preparacao.md.
 
 ## Pendências conhecidas
 
@@ -235,3 +235,12 @@ As colunas sem unidade própria na edição não serão completadas de memória.
 - Análises e rascunhos independentes salvos antes do apoio. Aramaico PDF 57,59,61; apoio posterior PDF 58,60,62, restrito a X-XIV. Originais, notas, consultas, conferências e pendências em _trabalho/.
 - Corrigidos encaixes: א em לאיסוד, X,15; י em תיבותא, XI,1; י em למשתיה, XII,15. Horas e broto continuam duvidosos; cópula de XIV,9 corrigida para tu [és].
 - HTML parcial atualizado na pasta do material. Próximo lote: XV-XVII; depois XIX-XXII e fragmentos separados de 1Q20, mantendo o testemunho escolhido. Balanço final pendente; continuidade autorizada por F32.
+
+
+## 06/12/2026: lote XV-XVII de 1QapGen
+
+- XV oito registros, seis com palavras, sete notas, três dúvidas; XVI 14 registros, onze com palavras, sete notas, quatro dúvidas; XVII 15 registros, treze com palavras, onze notas, oito dúvidas. Lote: 37 registros, trinta com palavras, 25 notas, 15 marcadores em nove registros.
+- Total: treze das 17 colunas principais; 202 registros, 171 com palavras, 31 sem palavras traduzíveis; 140 notas, 84 marcadores em 66 registros. Há 27 propostas onomásticas em seção separada para revisão; isso não soma marcadores ao português.
+- Rascunhos independentes anteriores ao apoio; aramaico PDF 61,63, apoio posterior PDF 62,64, somente XV-XVII. Recorte ampliado de מחען em XVII,11. Nomes/direções antigos preservados, sem mapa moderno inventado.
+- Corrigido XI,15: serão corresponde ao verbo להון e teve colchetes retirados; mesma pendência mantida aberta. Em XV,9, a hipótese de erros/arrependimento foi retirada; maioria deles [?] é quantitativa. Braço de mar/língua, limites e nomes não demonstrados continuam marcados.
+- HTML parcial atualizado. Próximo lote: XIX-XXII, as quatro colunas principais restantes; XVIII não é transcrita nesta seção. Depois: fragmentos separados de 1Q20 e balanço final. Continuidade autorizada por F32; livro ainda não encerrado.

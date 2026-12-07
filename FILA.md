@@ -1,6 +1,6 @@
 # Fila de manuscritos e textos para escolha
 
-Estado em 06/12/2026, após a Etapa 0. 1QS foi escolhido por Walber; as colunas I a XI estão traduzidas e conferidas em rascunho, 283 linhas textuais e dois espaços registrados separadamente, com dúvidas abertas. O estilo de I foi aprovado (F26). Gênesis Apócrifo, opção D, foi escolhido em 06/12/2026; Jastrow I-II recebido; colunas I-II,V-VII,X-XIV em rascunho conferido, com HTML parcial e dúvidas abertas. Os outros textos não foram iniciados. As datas e a ordem são as registradas no catálogo; a organização dos arquivos não constitui uma nova revisão dessas datações.
+Estado em 06/12/2026, após a Etapa 0. 1QS foi escolhido por Walber; as colunas I a XI estão traduzidas e conferidas em rascunho, 283 linhas textuais e dois espaços registrados separadamente, com dúvidas abertas. O estilo de I foi aprovado (F26). Gênesis Apócrifo, opção D, foi escolhido em 06/12/2026; Jastrow I-II recebido; colunas I-II,V-VII,X-XVII em rascunho conferido, com HTML parcial e dúvidas abertas. Os outros textos não foram iniciados. As datas e a ordem são as registradas no catálogo; a organização dos arquivos não constitui uma nova revisão dessas datações.
 
 | Ordem | Manuscrito | Data do manuscrito | O que contém | Texto-base | Estado |
 |---|---|---|---|---|---|
@@ -23,7 +23,7 @@ Identificações conferidas no índice de manuscritos da Study Edition, páginas
 | A | Regra da Comunidade | 1QS | Já traduzido integralmente em rascunho, I-XI; revisão futura e aprovação pendentes. |
 | B | Rolo da Guerra | 1QM | Hebraico. |
 | C | Hodayot, Hinos de Ação de Graças | 1QHa | Hebraico. |
-| D | Gênesis Apócrifo | 1QapGen | Escolhido em 06/12/2026, F31-F32; I-II,V-VII,X-XIV em rascunho conferido; 165 registros, 141 com palavras, 69 dúvidas; Jastrow I-II recebido. Continuidade autorizada até o fim. |
+| D | Gênesis Apócrifo | 1QapGen | Escolhido em 06/12/2026, F31-F32; I-II,V-VII,X-XVII em rascunho conferido; 202 registros, 171 com palavras, 84 dúvidas; Jastrow I-II recebido. Continuidade autorizada até o fim. |
 | E | Rolo do Templo | 11Q19 | Hebraico; outros testemunhos são 11Q20 e 11Q21, este com identificação incerta. |
 | F | Pesher, comentário de Habacuque | 1QpHab | Hebraico. |
 | G | Documento de Damasco | 4Q266 | Fragmentos de Qumran; CD-A e CD-B também constam da edição, mas são cópias medievais do Cairo. |
@@ -66,3 +66,6 @@ Atualização de 1QapGen em 06/12/2026, lote V-VII: cinco colunas conferidas em 
 
 
 Atualização de 1QapGen em 06/12/2026, lote X-XIV: dez colunas conferidas em rascunho, I-II,V-VII,X-XIV. São 165 registros (141 com palavras), 115 notas e 69 marcas de dúvida em 57 registros. Há propostas onomásticas separadas para revisão. HTML parcial atualizado; próxima unidade XV. Revisão futura e aprovação pendentes. As contagens anteriores são históricas.
+
+
+Atualização de 1QapGen em 06/12/2026, lote XV-XVII: treze colunas conferidas em rascunho, I-II,V-VII,X-XVII; 202 registros (171 com palavras), 140 notas e 84 marcas de dúvida em 66 registros. HTML parcial atualizado; próximas XIX-XXII, depois fragmentos de 1Q20 e balanço. Propostas onomásticas e aprovação pendentes. Contagens anteriores são históricas.

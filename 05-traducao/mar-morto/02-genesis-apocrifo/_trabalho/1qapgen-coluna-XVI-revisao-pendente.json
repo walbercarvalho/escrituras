@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1QAPGEN-XVI-9-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XVI",
+    "linha": "9",
+    "ocorrencia": 1,
+    "original": "לשנה די מן ביניהון ראיש מעין עד טינה נהרא ו… בעין …",
+    "proposta_portuguesa": "ao braço [de mar] [?], que [está] entre eles, a cabeceira da nascente [?], até Tinah, o rio, e [...] na fonte [...]",
+    "notas": [
+      "N2"
+    ],
+    "motivo": "לשנה: braço [de mar] [?], literalmente língua; Jastrow II p. 720 / PDF 37, לשן/לשנא e extensões para faixa/cunha/entrada. O sentido geográfico pode referir entrada de água ou faixa de terra; a primeira proposta língua de terra foi revista, mantendo alternativa em nota. [De mar] é explicação suprida e não palavra conservada. Cabeceira da nascente [?], ראש מעין, tem nexo fragmentário com o braço e o rio; não foram unidos num mapa moderno. Tinah, טינה, ṭynh, nome de vogais convencionais, sem entrada própria de rio confirmada no Jastrow. Não identificada automaticamente ao Dom/Tanais.",
+    "estado": "revisão futura em outro projeto; não validado"
+  },
+  {
+    "id": "1QAPGEN-XVI-9-2",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XVI",
+    "linha": "9",
+    "ocorrencia": 2,
+    "original": "לשנה די מן ביניהון ראיש מעין עד טינה נהרא ו… בעין …",
+    "proposta_portuguesa": "ao braço [de mar] [?], que [está] entre eles, a cabeceira da nascente [?], até Tinah, o rio, e [...] na fonte [...]",
+    "notas": [
+      "N2"
+    ],
+    "motivo": "לשנה: braço [de mar] [?], literalmente língua; Jastrow II p. 720 / PDF 37, לשן/לשנא e extensões para faixa/cunha/entrada. O sentido geográfico pode referir entrada de água ou faixa de terra; a primeira proposta língua de terra foi revista, mantendo alternativa em nota. [De mar] é explicação suprida e não palavra conservada. Cabeceira da nascente [?], ראש מעין, tem nexo fragmentário com o braço e o rio; não foram unidos num mapa moderno. Tinah, טינה, ṭynh, nome de vogais convencionais, sem entrada própria de rio confirmada no Jastrow. Não identificada automaticamente ao Dom/Tanais.",
+    "estado": "revisão futura em outro projeto; não validado"
+  },
+  {
+    "id": "1QAPGEN-XVI-11-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XVI",
+    "linha": "11",
+    "ocorrencia": 1,
+    "original": "[ו]עבר תחומא דן מי ימא רבא עד די דבק לג[די]רא …",
+    "proposta_portuguesa": "[E] esta fronteira atravessou as águas do grande mar [?] até que alcança [Gadira] [...]",
+    "notas": [
+      "N3"
+    ],
+    "motivo": "Toda a terra do norte inteira conserva a redundância. מי ימא רבא: águas do grande mar [?], com alternativa de expressão desde o grande mar, ainda discutível na frase de atravessar. O apoio lê águas. Gadira, ג[די]רא, gdyrʾ, tem dalet/yod restaurados, representados por [Gadira] no português. Jastrow I p. 215 / PDF 231 traz Geder/Gadara, outro nome, que não foi usado como prova da identidade deste lugar. Sem identificação moderna nem etimologia fixada.",
+    "estado": "revisão futura em outro projeto; não validado"
+  },
+  {
+    "id": "1QAPGEN-XVI-17-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XVI",
+    "linha": "17",
+    "ocorrencia": 1,
+    "original": "[ל]ים מלחא רבא ואזל תחומא דן כעין מן …[…]",
+    "proposta_portuguesa": "[ao] grande mar salgado, e vai esta fronteira como uma nascente [?] de [...]",
+    "notas": [
+      "N5"
+    ],
+    "motivo": "Tinah é a mesma forma de 9; nenhuma mudança silenciosa para um rio moderno. [Ao] em 17 restaura só a preposição. Grande mar salgado é descrição do texto: não substituída por Mar Morto. כעין: como uma nascente [?], alternativa como/tal como em vez de nome de fonte; a primeira proposta semelhante foi revista pelo contexto e pelo apoio. A relação com o segmento depois de מן está perdida, sem completar origem. A grafia com עין admite olho/fonte; não foi declarado um verbete específico da expressão qumrânica inteira. Consulta efetiva Jastrow II p. 1072 / PDF 389, עינא e formas de fonte/poço, sustenta a base lexical de nascente, sem resolver a expressão inteira כעין מן. A busca em p. 1073 / PDF 390 não é o verbete de fonte.",
+    "estado": "revisão futura em outro projeto; não validado"
+  }
+]

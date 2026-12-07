@@ -294,3 +294,37 @@ As 21 formas abaixo não receberam etimologia nem aprovação filológica; as gr
 | 1QAPGEN-ONOMA-19 | משוך | Meshukh (Meseque) | XII,12 | entrada própria com esta grafia não confirmada; nome pessoal; waw conservado, não normalizar para משך |
 | 1QAPGEN-ONOMA-20 | תירס | Tiras (Tiras) | XII,12 | entrada própria não confirmada; nome pessoal; sentido não estabelecido |
 | 1QAPGEN-ONOMA-21 | לובר | Lubar | XII,13 | entrada própria não confirmada; topônimo; sem localização moderna ou etimologia estabelecidas |
+
+
+## 1QapGen XV-XVII, 06/12/2026
+
+15 marcadores novos em nove registros: XV três, XVI quatro, XVII oito. Total atual: 84 marcadores em 66 registros de 1QapGen. A correção de serão em XI,15 conserva o mesmo ID e a revisão aberta da construção; não foi declarada validação. Originais, propostas e motivos atuais nos arquivos de pendências por coluna. As 123 dúvidas de 1QS continuam abertas.
+
+| ID | Passagem | Notas | Entrega |
+|---|---|---|---|
+| 1QAPGEN-XV-9-1 | XV,9, marcador 1 | N2 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XV.md) |
+| 1QAPGEN-XV-9-2 | XV,9, marcador 2 | N2 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XV.md) |
+| 1QAPGEN-XV-12-1 | XV,12, marcador 1 | N4 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XV.md) |
+| 1QAPGEN-XVI-9-1 | XVI,9, marcador 1 | N2 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVI.md) |
+| 1QAPGEN-XVI-9-2 | XVI,9, marcador 2 | N2 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVI.md) |
+| 1QAPGEN-XVI-11-1 | XVI,11, marcador 1 | N3 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVI.md) |
+| 1QAPGEN-XVI-17-1 | XVI,17, marcador 1 | N5 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVI.md) |
+| 1QAPGEN-XVII-10-1 | XVII,10, marcador 1 | N3 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVII.md) |
+| 1QAPGEN-XVII-11-1 | XVII,11, marcador 1 | N4 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVII.md) |
+| 1QAPGEN-XVII-11-2 | XVII,11, marcador 2 | N4 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVII.md) |
+| 1QAPGEN-XVII-13-1 | XVII,13, marcador 1 | N6 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVII.md) |
+| 1QAPGEN-XVII-13-2 | XVII,13, marcador 2 | N6 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVII.md) |
+| 1QAPGEN-XVII-17-1 | XVII,17, marcador 1 | N8, N9 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVII.md) |
+| 1QAPGEN-XVII-17-2 | XVII,17, marcador 2 | N8, N9 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVII.md) |
+| 1QAPGEN-XVII-17-3 | XVII,17, marcador 3 | N8, N9 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVII.md) |
+
+Propostas onomásticas adicionais, sem etimologia validada; a identificação tradicional de Chiddeqel/Purat tem verbete, ao contrário de identidades geográficas não demonstradas:
+
+| ID | Original | Proposta | Passagem | Limite |
+|---|---|---|---|---|
+| 1QAPGEN-ONOMA-22 | טינה | Tinah | XVI,9 | rio; sem identificação moderna ou etimologia fixadas; entrada própria de rio não confirmada no Jastrow |
+| 1QAPGEN-ONOMA-23 | גדירא | Gadira | XVI,11, parcialmente restaurado | topônimo de limite; sentido não estabelecido; I p. 215 / PDF 231, Geder/Gadara é outro nome; não prova a identidade |
+| 1QAPGEN-ONOMA-24 | חדקל | Chiddeqel (Tigre) | XVII,7 | nome de rio; identificação tradicional Tigre; I p. 427 / PDF 443, חדקל, Hiddekel/Tigris, verbete próprio |
+| 1QAPGEN-ONOMA-25 | תורא | Tura (Tauro) [?] | XVII,10 | nome/designação monte do touro, identidade ainda aberta; II p. 1656 / PDF 973, תורא, boi/touro; I p. 522 / PDF 538, Taurus Amanus em outra forma |
+| 1QAPGEN-ONOMA-26 | פורת | Purat (Eufrates) | XVII,12 | nome de rio; identificação tradicional Eufrates; II p. 1244 / PDF 561, פרת, Eufrates; grafia sem waw, distinta da fonte |
+| 1QAPGEN-ONOMA-27 | אמנא | Amana | XVII,14 | nome geográfico; classe e identificação moderna não fixadas; I p. 522 / PDF 538, Amanus, e p. 78 / PDF 94, Amanah/Abanah, não provam identidade desta ocorrência |

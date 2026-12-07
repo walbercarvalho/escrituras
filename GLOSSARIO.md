@@ -247,3 +247,21 @@ Nomes aramaicos desta fonte, com transliteração consonantal na segunda coluna 
 Outras escolhas: כפר, fazer expiação, X,13, Jastrow I p. 661-662 / PDF 677-678; קטר, fazer fumegar, X,14-17, II p. 1352-1353 / PDF 669-670; שפנינא, rola, X,15, II p. 1618 / PDF 935; סולת, farinha fina, X,16, II p. 998 / PDF 315; תוב, voltei [?]/novamente, XI,13, II p. 1649-1650 / PDF 966-967; צדיתא, desolação, XII,9, II p. 1262 / PDF 579; רגלא, festa, XII,14, II p. 1449 / PDF 766; חספיא, cacos/barro, XIII,9, I p. 489 / PDF 505; סוף, consumir/cessar [?], XIII,11-12, II p. 967 / PDF 284; שען, horas [?], XIII,13, II p. 1609,1613 / PDF 926,930; עפי, ramos, XIII,13, II p. 1099 / PDF 416; סגי, família de abundância [?] para משגית, XIII,14, II p. 954-955 / PDF 271-272, sem entrada exata da forma; חלפא/חלפתא, broto [?], XIV,10-15, alternativa salgueiro, I p. 472 / PDF 488; אעא, madeira [?], XIV,11, I p. 99 / PDF 115; שמאל, esquerda [?], XIV,17, II p. 1591 / PDF 908, com norte do apoio em nota.
 
 Sem confirmação de verbete exato: נשיפא e פילא, pura [?]/misturada [?], X,16; כומרא, jarro [?], XII,15. As buscas negativas e as interpretações contextuais estão nas notas; não foram declaradas definições comprovadas do Jastrow.
+
+
+## 1QapGen XV-XVII, 06/12/2026
+
+Propostas aramaicas; vogais convencionais na forma simples, não vogais conservadas. Identificação tradicional não fixa um mapa moderno ou uma etimologia. As formas anteriores continuam sujeitas à revisão.
+
+| Original | Consoantes | Forma no texto | Primeira ocorrência | Sentido/limite | Consulta Jastrow |
+|---|---|---|---|---|---|
+| טינה | ṭynh | Tinah | XVI,9 | rio; sem identificação moderna ou etimologia fixadas | entrada própria de rio não confirmada no Jastrow |
+| גדירא | gdyrʾ | Gadira | XVI,11, parcialmente restaurado | topônimo de limite; sentido não estabelecido | I p. 215 / PDF 231, Geder/Gadara é outro nome; não prova a identidade |
+| חדקל | ḥdql | Chiddeqel (Tigre) | XVII,7 | nome de rio; identificação tradicional Tigre | I p. 427 / PDF 443, חדקל, Hiddekel/Tigris, verbete próprio |
+| תורא | twrʾ | Tura (Tauro) [?] | XVII,10 | nome/designação monte do touro, identidade ainda aberta | II p. 1656 / PDF 973, תורא, boi/touro; I p. 522 / PDF 538, Taurus Amanus em outra forma |
+| פורת | pwrt | Purat (Eufrates) | XVII,12 | nome de rio; identificação tradicional Eufrates | II p. 1244 / PDF 561, פרת, Eufrates; grafia sem waw, distinta da fonte |
+| אמנא | ʾmnʾ | Amana | XVII,14 | nome geográfico; classe e identificação moderna não fixadas | I p. 522 / PDF 538, Amanus, e p. 78 / PDF 94, Amanah/Abanah, não provam identidade desta ocorrência |
+
+Variações do mesmo nome: גמר em XVII,16 e גומר em XII,12 recebem Gomer; משך em XVII,18 e משוך em XII,12 recebem a proposta Meshukh. A ausência/presença de waw foi preservada no original de cada linha e registrada em nota, sem inventar personagens novos nem corrigir silenciosamente as letras. Lud em XVII,17 permanece [?] como identificação geográfica; Lydia/Lídia do apoio é hipótese distinta de Lod/Lydda e do nome pessoal de XII.
+
+Escolhas contextuais: מגלא, foice, XV,10, Jastrow II p. 728 / PDF 45, distinta de rolo; מלאכין, mensageiros, XV,14, II p. 786 / PDF 103, mensageiro/anjo; לשנא/לשנה, braço [de mar] [?], XVI,9 e XVII, literal língua, II p. 720 / PDF 37, extensões para faixa/entrada; עדב, lote, XVI,12, II p. 1043 / PDF 360; עין, nascente [?] na expressão כעין מן, XVI,17, II p. 1072 / PDF 389, sem confirmação da expressão inteira. משגיתהון em XV,9, maioria deles [?], hipótese quantitativa da família סגי, II p. 954-955 / PDF 271-272; retirada a proposta inicial de erros e arrependimento. נגאותא, ilhas [?], e מחען, seio [?], continuam sem verbetes exatos confirmados: consultas negativas e limites nas notas. ימין, direita da terra em XV,10-11, não foi trocado silenciosamente por sul. Grande mar salgado não foi identificado automaticamente com Mar Morto.

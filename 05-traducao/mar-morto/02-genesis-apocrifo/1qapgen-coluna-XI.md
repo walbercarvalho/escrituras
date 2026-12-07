@@ -51,7 +51,7 @@ todos os praticantes de violência e perversidade e mentira; e livrou [...] por 
 
 … מלל עמי ולי אמר אל תדחל יא נוח עמך אנה ועם בניך די להון כואתך לעלמים
 
-[...] falou comigo e a mim disse: “Não temas, ó Noach; contigo [estou] eu, e com teus filhos que [serão] como tu [?], para as eternidades.
+[...] falou comigo e a mim disse: “Não temas, ó Noach; contigo [estou] eu, e com teus filhos que serão como tu [?], para as eternidades.
 
 **XI,16**
 
@@ -95,7 +95,7 @@ dou a ti e a teus filhos tudo como alimento, com [?] as verduras e a erva da ter
 
 ### N6: XI,15-16
 
-להון כואתך: [serão] como tu [?], futuro/contexto e forma pronominal ainda discutíveis. Jastrow I p. 626 / PDF 642, כוות, como/semelhante a, documenta a família, não toda a sequência qumrânica. [Estou]/[serão] são suplementos portugueses. שלט em 16 foi entendido como imperativo governa; objeto preservado sem completar a palavra rompida antes de desertos.
+להון כואתך: serão como tu [?], futuro/contexto e forma pronominal ainda discutíveis. Jastrow I p. 626 / PDF 642, כוות, como/semelhante a, documenta a família, não toda a sequência qumrânica. [Estou] é suplemento português. Correção no lote XV-XVII: להון é forma futura de ser, comparável ao mesmo verbo em XV,9; retirados os colchetes indevidos de serão. A forma verbal está conservada, embora a construção completa continue em revisão. שלט em 16 foi entendido como imperativo governa; objeto preservado sem completar a palavra rompida antes de desertos.
 
 ### N7: XI,17-24
 
