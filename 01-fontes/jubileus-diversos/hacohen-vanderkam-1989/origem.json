@@ -1,0 +1,32 @@
+{
+  "fonte": "Transcrição de Ran HaCohen, Jubileus segundo James C. VanderKam, CSCO 510-511, 1989",
+  "responsavel_hospedagem": "Ran HaCohen, Universidade de Tel Aviv",
+  "informacao_fonte": "https://www.tau.ac.il/~hacohen/Jubil/InformationVdK.html",
+  "url_capitulo": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%201.html",
+  "data_recebimento": "2026-12-07",
+  "autorizacao": "F35, resposta A de Walber",
+  "condicoes_declaradas": "Página da fonte informa disponibilização sob fair use e com anuência de VanderKam; não declara licença aberta geral. O aparato extenso é omitido.",
+  "uso": "Fonte antiga etíope para tradução e comparação local, não reprodução da tradução inglesa moderna ou das notas. Conferir com CSCO 510.",
+  "derivacao": "Coluna etíope extraída do HTML, entidades numéricas decodificadas, espaços normalizados e numeração preservada; nenhum inglês incorporado ao TXT.",
+  "unidades": 30,
+  "versiculos_numerados": 29,
+  "prologo_separado": true,
+  "arquivos": [
+    {
+      "arquivo": "jubileus-01.html",
+      "sha256": "26c66b4dd09ed0a886faa49852ef6699f35e289096b70c5fd8a233927b06bc35",
+      "bytes": 54527
+    },
+    {
+      "arquivo": "informacoes.html",
+      "sha256": "20723d82fac6a47984aa72902e34cf81ca04ef676388a9a1f8dc642261d77450",
+      "bytes": 4057
+    },
+    {
+      "arquivo": "jubileus-01-geez.txt",
+      "sha256": "fdb59c0efadefc650ba2e067116e7d3561f37a6dca69291075bbd9f12dae96e5",
+      "bytes": 11364
+    }
+  ],
+  "estado": "Transcrição extraída; conferência integral com as seis páginas do PDF ainda pendente."
+}

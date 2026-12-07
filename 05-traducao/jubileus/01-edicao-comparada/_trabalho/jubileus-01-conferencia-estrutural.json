@@ -1,0 +1,17 @@
+{
+  "data": "2026-12-07",
+  "unidades": 30,
+  "versiculos_numerados": 29,
+  "notas": 30,
+  "marcas_duvida": 10,
+  "versiculos_com_duvida": 10,
+  "retificacoes_transcricao": 4,
+  "propostas_nomes_titulos": 13,
+  "entradas_lexicais_documentadas": 35,
+  "fontes_com_hash_conferido": 21,
+  "igualdade_html_dados": true,
+  "igualdade_markdown_dados": true,
+  "ordem_e_ancoras": true,
+  "visual": "Captura do início efetivamente aberta: cabeçalho, prólogo e versículo 1; ge’ez e português legíveis. A âncora pedida 1:19 não resultou em captura dessa passagem.",
+  "limite": "Conferência estrutural e preservação de bytes não validam interpretação. Texto segue rascunho e dez dúvidas permanecem."
+}

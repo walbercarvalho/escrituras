@@ -465,3 +465,23 @@ Original, proposta integral, motivos e notas em 05-traducao/mar-morto/02-genesis
 | 1Q20-2-2-1 | 2,2, marcador 1 | N6 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |
 | 1Q20-2-4-1 | 2,4, marcador 1 | N7 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |
 | 1Q20-2-5-1 | 2,5, marcador 1 | N8 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |
+
+
+## Jubileus: capítulo 1, 07/12/2026
+
+Estado: rascunho comparado, sem aprovação; dúvidas reservadas à revisão futura da F28. Dez marcas em dez versículos. Original completo, proposta e justificativa preservados em [jubileus-01-pendencias.json](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-01-pendencias.json), com notas do capítulo. Testemunho-base: tradição etíope, edição crítica VanderKam, CSCO510, 1989; comparação selecionada com Dillmann 1859 e 4Q216. A transcrição recebida não foi alterada; retificações de trabalho estão documentadas.
+
+| ID | Passagem | Questão | Nota |
+|---|---|---|---|
+| JUB-01-04 | 1:4 | Tempos, lei e testemunho | [Jubileus N05](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n05) |
+| JUB-01-06 | 1:6 | Predicação de justiça | [Jubileus N07](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n07) |
+| JUB-01-08 | 1:8 | Testemunho que testemunha | [Jubileus N09](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n09) |
+| JUB-01-11 | 1:11 | Lugares altos, árvore e imagem | [Jubileus N12](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n12) |
+| JUB-01-14 | 1:14 | Início do mês | [Jubileus N15](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n15) |
+| JUB-01-15 | 1:15 | Encontrar ou ser encontrado | [Jubileus N16](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n16) |
+| JUB-01-19 | 1:19 | Negação adicional | [Jubileus N20](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n20) |
+| JUB-01-24 | 1:24 | Alma e mandamentos | [Jubileus N25](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n25) |
+| JUB-01-28 | 1:28 | Eu ou tu | [Jubileus N29](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n29) |
+| JUB-01-29 | 1:29 | Criação nova e correção do texto digital | [Jubileus N30](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n30) |
+
+As propostas onomásticas do glossário não equivalem a aprovação de pronúncia ou etimologia. Não houve implementação do sistema futuro de validação.

@@ -178,7 +178,7 @@ Walber decidiu ordenar pela idade do manuscrito, do mais antigo para o mais rece
 | 6 | Códice Askew e Códice Bruce | datação discutida, entre os séculos IV e VI | Pistis Sophia; Livros de Jeú e o Texto sem Título | edições Brill | Copta só em imagem; buscar edição digital (F14) |
 | 7 | Manuscritos gregos das Sentenças de Sexto | séculos X e XIV (Patmiensis 263 e Vaticanus Graecus 742) | Sentenças de Sexto | Chadwick | OCR do grego a conferir |
 | 8 | Códice de Leningrado | 1008 ou 1009 d.C. | Tanakh completo, 39 livros | UXLC (Tanach.txt.zip) | Pronto |
-| 9 | Obras com fontes ainda a completar | variável | 1 Enoque completo, 2 Enoque, 3 Enoque, Sefer haYashar, Talmud Babilônico; Jubileus em preparação comparada (F33) | Jubileus: Dillmann 1859 em ge'ez e fragmentos hebraicos; demais obras conforme levantamento | Jubileus: transcrição e léxico pendentes; demais originais a buscar (F15) |
+| 9 | Obras com fontes ainda a completar | variável | 1 Enoque completo, 2 Enoque, 3 Enoque, Sefer haYashar, Talmud Babilônico; Jubileus em preparação comparada (F33) | Jubileus: Dillmann 1859 em ge'ez e fragmentos hebraicos; demais obras conforme levantamento | Jubileus: capítulo 1 em rascunho e HTML, aguardando estilo; demais originais a buscar (F15) |
 
 Consequência da ordem escolhida: o trabalho começa pelos textos não bíblicos de Qumran, e o Gênesis do Códice de Leningrado fica perto do fim da fila. Para começar por texto bíblico no manuscrito mais antigo que existe, o caminho é o item 2.
 
@@ -370,3 +370,12 @@ Walber escolheu Jubileus e pediu confronto das versões antigas e recentes (F33)
 Dillmann, Liber Jubilaeorum, 1859 (liberjubilaeorum00dilluoft.pdf, 188 páginas PDF), contém texto em ge'ez, introdução latina e corrigenda. É versão antiga em edição moderna; OCR etíope não confiável. VanderKam recebido no arquivo 1e0e5eb98935c3b2ad5ca1b27e381c27.pdf é a tradução inglesa de 1989, CSCO 511, não o texto crítico etíope CSCO 510. vanderka1.pdf é The Dead Sea Scrolls and the Bible, 2012. O tomo II de Díez Macho contém a tradução espanhola de Corriente/Piñero. Parte dos outros arquivos pertence a assuntos distintos; nada foi movido ou excluído.
 
 Localizadas 14 entradas principais de fragmentos hebraicos na Study Edition, sem alegar censo completo ou correspondência já conferida versículo a versículo. Para o trabalho contínuo falta preparar/conferir uma transcrição etíope confiável e obter um léxico de ge'ez; recomendado Leslau. A ausência de ge'ez de Jubileus indicada no levantamento inicial é histórica: agora existe a edição de Dillmann em imagem. A falta de ge'ez de 1 Enoque continua sem nova verificação nesta sessão. Zero capítulos de Jubileus traduzidos.
+
+## 07/12/2026: referências de Jubileus confirmadas e capítulo 1
+
+- 01-fontes/jubileus-diversos/James C VanderKam The Book of Jubilees A Critical Text.pdf: CSCO510/Scriptores Aethiopici87, Leuven, Peeters, 1989, 318 páginas PDF; folha PDF2 aberta. Texto etíope e aparato; inclui também seção de evidências versionais. O OCR etíope não é confiável.
+- 01-fontes/jubileus-diversos/Leslau - Comparative Dictionary of Geʿez (1987).pdf: Wolf Leslau, Harrassowitz, 1987, 867 páginas PDF; folha PDF3 aberta; consultas em imagem documentadas. A posição nesta pasta foi preservada.
+- Transcrição Ran HaCohen/TAU autorizada em F35: capítulo 1 salvo em 01-fontes/jubileus-diversos/hacohen-vanderkam-1989/, com TXT etíope e origem. O bruto bilíngue não é republicado no histórico; as fontes recebidas foram preservadas. Quatro leituras de trabalho corrigidas contra imagens, com antes/depois registrado.
+- Inventário atual: 16 PDFs na pasta jubileus-diversos, mais o Schodde já existente; 17 PDFs com integridade registrada. Study Edition e transcrição ficam em registros próprios.
+- Primeira entrega: 05-traducao/jubileus/01-edicao-comparada/jubileus-01.md e jubileus-leitura.html. Prólogo e 29 versículos, 30 notas, dez dúvidas em dez versículos; treze propostas de nomes/títulos. Estado rascunho, ainda sem aprovação de estilo/filologia. Capítulos 2-50 não traduzidos.
+- As pendências antigas de ausência de léxico e texto crítico etíope de Jubileus foram atendidas. O restante do livro ainda exige transcrição/conferência por capítulo. Nenhuma fonte anterior movida, alterada ou excluída.

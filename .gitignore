@@ -12,3 +12,7 @@ __pycache__/
 
 # Livros digitalizados em DjVu
 *.djvu
+
+# HTML recebido com traducao inglesa moderna, mantido apenas localmente
+01-fontes/jubileus-diversos/hacohen-vanderkam-1989/jubileus-01.html
+01-fontes/jubileus-diversos/hacohen-vanderkam-1989/informacoes.html

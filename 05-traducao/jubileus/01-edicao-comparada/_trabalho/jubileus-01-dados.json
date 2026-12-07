@@ -1,0 +1,344 @@
+{
+  "livro": "መጽሐፈ ኩፋሌ (Livro das Divisões; Jubileus)",
+  "capitulo": 1,
+  "data": "07/12/2026",
+  "estado": "rascunho comparado, sujeito a ajuste de estilo, revisão futura e aprovação",
+  "base_continua": "VanderKam, CSCO 510, 1989, p.1-7/PDF18-24; transcrição Ran HaCohen autorizada em F35.",
+  "limites": "Confronto de leituras selecionadas com Dillmann 1859 e 4Q216; não é colação exaustiva de todos os manuscritos. Nenhuma substituição hebraica foi incorporada ao corpo deste capítulo.",
+  "registros": [
+    {
+      "unidade": "prologo",
+      "geez": "ዝንቱ ፡ ነገረ ፡ ኩፋሌ ፡ መዋዕላተ ፡ ሕግ ፡ ወለስምዕ ፡ ለግብረ ፡ ዓመታት ፡ ለተሳብዖቶሙ ፡ ለኢዮቤልውሳቲሆሙ ፡ ውስተ ፡ ኵሉ ፡ ዓመታተ ፡ ዓለም ፡ በከመ ፡ ተናገሮ ፡ ለሙሴ ፡ በደብረ ፡ ሲና ፡ አመ ፡ ዐርገ ፡ ይንሣእ ፡ ጽላተ ፡ እብን ፡ ሕግ ፡ ወትእዛዝ ፡ በቃለ ፡ እግዚአብሔር ፡ በከመ ፡ ይቤሎ ፡ ይዕርግ ፡ ውስተ ፡ ርእሰ ፡ ደብር ።",
+      "portugues": "Este [é] o relato da divisão dos tempos da lei e do testemunho, dos acontecimentos dos anos, das semanas de seus jubileus, durante todos os anos da eternidade, conforme [ele] relatou a Muse (Moisés), no monte Sina (Sinai), quando subiu para receber as tábuas de pedra, a lei e o mandamento, pela palavra de Egziabher (እግዚአብሔር, \"Deus\"), conforme lhe dissera que subisse ao cume do monte.",
+      "nota_id": "N01",
+      "nota_titulo": "Título, prólogo e semanas",
+      "nota": "Kufale significa divisão; Leslau p.276/PDF328, kfl. O prólogo não recebeu o número 1. A leitura liga semanas a seus jubileus, sem pressupor que toda semana aqui seja de sete dias; iyobel e formas derivadas em Leslau p.49/PDF101. Na primeira tradução, as preposições foram excessivamente separadas; a construção foi corrigida após reler o original e conferir o apoio, CSCO511 p.1/PDF38. O sujeito de relatou não foi identificado com um nome acrescentado. Muse, Sina e os demais nomes recebem formas de trabalho da tradição etíope; não são substituições por reconstruções hebraicas.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:1",
+      "geez": "ወኮነ ፡ በቀዳሚ ፡ ዓመት ፡ በፀአቶሙ ፡ ለደቂቀ ፡ እስራኤል ፡ እምነ ፡ ግብጽ ፡ በወርኅ ፡ ሣልስ ፡ አመ ፡ ዐሡሩ ፡ ወሰዱሱ ፡ ለውእቱ ፡ ወርኅ ፡ ተናገሮ ፡ እግዚአብሔር ፡ ለሙሴ ፡ እንዘ ፡ ይብል ፡ ዕርግ ፡ ኀቤየ ፡ ውስተ ፡ ደብር ፡ ወእሁበከ ፡ ክልኤ ፡ ጽላተ ፡ እብን ፡ ዘሕግ ፡ ወዘትእዛዝ ፡ ዘመጠነ ፡ ጸሐፍኩ ፡ ታለብዎሙ ።",
+      "portugues": "E aconteceu, no primeiro ano da saída dos filhos de Esrael (Israel) de Gebts (Egito), no terceiro mês, no dia dezesseis daquele mês: Egziabher falou a Muse, dizendo: Sobe a mim, ao monte, e te darei duas tábuas de pedra da lei e do mandamento, tudo quanto escrevi, para que os instruas.",
+      "nota_id": "N02",
+      "nota_titulo": "Data e título divino",
+      "nota": "O etíope diz primeiro ano, terceiro mês, dia dezesseis. Egziabher é o título que este texto emprega, não a escrita de YHWH. Leslau p.12/PDF64 e p.210/PDF262 registra o título e o associa a senhor/domínio; seu sentido de uso é Deus. O sentido literal aproximado Senhor da terra fica nesta nota, sem substituir a palavra contextual por etimologia. A forma simples Egziabher e a representação acadêmica do glossário são propostas de trabalho, sujeitas ao ajuste de estilo.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:2",
+      "geez": "ወዐርገ ፡ ሙሴ ፡ ውስተ ፡ ደብረ ፡ እግዚአብሔር ፡ ወኀደረ ፡ ስብሐተ ፡ እግዚአብሔር ፡ ውስተ ፡ ደብረ ፡ ሲና ፡ ወጸለሎ ፡ ደመና ፡ ሰዱሰ ፡ ዕለተ ።",
+      "portugues": "E Muse subiu ao monte de Egziabher, e a glória de Egziabher habitou no monte Sina, e uma nuvem o cobriu [por] seis dias.",
+      "nota_id": "N03",
+      "nota_titulo": "Nuvem e referente",
+      "nota": "O original termina com cobriu-o, sem substituir o sufixo pelo nome Muse. Ele pode retomar o monte no encadeamento. [Por] apenas fecha a expressão de duração em português. Conservar seis dias, distintos do sétimo dia de 1:3; não harmonizar o ponto de origem da voz com Êxodo.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:3",
+      "geez": "ወጸውዖ ፡ ለሙሴ ፡ በዕለተ ፡ ሳብዕት ፡ በማእከለ ፡ ደመና ፡ ወርእየ ፡ ስብሐተ ፡ እግዚአብሔር ፡ ከመ ፡ እሳት ፡ ዘይነድድ ፡ ውስተ ፡ ርእሰ ፡ ደብር ።",
+      "portugues": "E chamou Muse no sétimo dia, do meio da nuvem, e viu a glória de Egziabher como fogo que arde no cume do monte.",
+      "nota_id": "N04",
+      "nota_titulo": "Viu, não apareceu",
+      "nota": "Retificado o primeiro português: ወርእየ é leitura ativa de ver; ficou e viu a glória. Não se introduziu no corpo Muse como sujeito escrito, nem o povo como observador. A glória não é aqui sujeito de apareceu. A interpretação inicial errada permanece no arquivo de análise com retificação expressa; apoio posterior CSCO511 p.1-2/PDF38-39.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:4",
+      "geez": "ወሀሎ ፡ ሙሴ ፡ ውስተ ፡ ደብር ፡ አርብዓ ፡ ዕለተ ፡ ወአርብዓ ፡ ሌሊተ ። ወአመሮ ፡ እግዚአብሔር ፡ ዘቀዳሚ ፡ ወዘኒ ፡ ይመጽእ ፡ ነገሮ ፡ ኩፋሌ ፡ ኵሉ ፡ መዋዕላት ። ወለሕግ ፡ ወለስምዕ ፡",
+      "portugues": "E Muse esteve no monte quarenta dias e quarenta noites. E Egziabher lhe fez conhecer o que [era] anterior e o que também virá; relatou-lhe a divisão de todos os tempos da lei e do testemunho [?].",
+      "nota_id": "N05",
+      "nota_titulo": "Tempos, lei e testemunho",
+      "nota": "A relação da cauda ወለሕግ ወለስምዕ com as divisões dos tempos é difícil. O português propõe da lei e do testemunho, mantendo [?]. Outra disposição possível separa as duas frases de revelação e relaciona a lei e o testemunho ao conteúdo dos tempos. Não se acrescentou uma terceira revelação nem se trocou a numeração. Leslau p.227/PDF279, ḥgg; p.501/PDF553, smʿ. CSCO511 p.2/PDF39 discute a construção; isso é apoio, não original português.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:5",
+      "geez": "ወይቤሎ ፡ አንብር ፡ ልበከ ፡ ውስተ ፡ ኵሉ ፡ ነገር ፡ ዘአነ ፡ እነግረከ ፡ በዝንቱ ፡ ደብር ፡ ወጸሐፍ ፡ ውስተ ፡ መጽሐፍ ፡ ከመ ፡ ይርአዩ ፡ ትውልዶሙ ፡ ከመ ፡ ኢኀደግዎሙ ፡ በእንተ ፡ ኵሉ ፡ እኩይ ፡ ዘገብሩ ፡ ለአስሕቶ ፡ ሥርዓት ፡ ዘአነ ፡ እሠርዕ ፡ ማእከሌየ ፡ ወማእከሌከ ፡ ዮም ፡ ለትውልዶሙ ፡ በደብረ ፡ ሲና ።",
+      "portugues": "E lhe disse: Põe teu coração em toda palavra que eu te disser neste monte e escreve em um livro, para que suas gerações vejam que não os abandonei por causa de todo o mal que fizeram ao perverter a ordenação que eu estabeleço entre mim e ti hoje, para suas gerações, no monte Sina.",
+      "nota_id": "N06",
+      "nota_titulo": "Vejam e a leitura hebraica",
+      "nota": "Mantido ይርአዩ, vejam, do etíope. O primeiro rascunho propunha saibam pelo paralelo de 4Q216 I,13. A ampliação do hebraico, Study Edition p.458/PDF483, mostrou a sequência [... יד]עו דורותם כי לא עזבתים: as duas primeiras letras do verbo são restauração editorial. A proposta foi retirada do corpo, pois não há ganho de sentido que justifique substituir silenciosamente uma palavra etíope legível por uma reconstrução parcial. A alternativa [saibam] continua em nota para revisão, sem ser contada como verbo integralmente conservado no rolo. Consultado ידע, Klein p.255/PDF271. O hebraico de I,14-15 também preserva partes da fórmula entre mim e ti hoje. Ordenação traduz śərʿat; não foi automaticamente trocada por aliança. Perverter procura conservar o valor causativo de ለአስሕቶ, de sḥt, em vez de adotar a emenda intransitiva usada no inglês. Leslau p.494/PDF546; apoio CSCO511 p.2/PDF39.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:6",
+      "geez": "ወይከውን ፡ ከመዝ ፡ አመ ፡ ይመጽእ ፡ ኵሉ ፡ ዝነገር ፡ ላዕሌሆሙ ፡ ወያአምሩ ፡ ከመ ፡ ጸደቅ ፡ እምኔሆሙ ፡ በኵሉ ፡ ፍትሖሙ ፡ ወበኵሉ ፡ ምግባሮሙ ፡ ወያአምሩ ፡ ከመ ፡ ህልወ ፡ ኮንኩ ፡ ምስሌሆሙ ።",
+      "portugues": "E acontecerá assim: quando toda esta palavra vier sobre eles, saberão que [sou] mais justo do que eles [?], em todos os seus julgamentos e em todas as suas obras; e saberão que estive presente com eles.",
+      "geez_recebido": "ወይከውን ፡ ከመዝ ፡ አመ ፡ ይመጽእ ፡ ኵሉ ፡ ዝነገር ፡ ላዕሌሆሙ ፡ ወያአምሩ ፡ ከመ ፡ ጸደቁ ፡ እምኔሆሙ ፡ በኵሉ ፡ ፍትሖሙ ፡ ወበኵሉ ፡ ምግባሮሙ ፡ ወያአምሩ ፡ ከመ ፡ ህልወ ፡ ኮንኩ ፡ ምስሌሆሙ ።",
+      "nota_id": "N07",
+      "nota_titulo": "Predicação de justiça",
+      "nota": "A transcrição recebida apresenta ጸደቁ. A imagem ampliada de CSCO510 p.2/PDF19 foi lida como ጸደቅ; essa é a leitura de trabalho exibida acima do português, com a primeira forma preservada no registro de correções. A família ṣdq está em Leslau p.548/PDF600. A análise inicial como um verbo plural produziu uma frase incoerente, retirada. Propõe-se [sou] mais justo, com a cópula/pessoa explicitada entre colchetes e [?] para a predicação e seus referentes. Atribuir seus julgamentos às decisões divinas sobre eles é possível; o português não substitui o sufixo por meus. O apoio inglês, CSCO511 p.2/PDF39, oferece primeira pessoa. Ainda requer revisão própria da forma e da sintaxe, não validação pelo apoio.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:7",
+      "geez": "ወአንተኒ ፡ ጸሐፍ ፡ ለከ ፡ ኵሎ ፡ ዘቃለ ፡ ዘአነ ፡ አየድዐከ ፡ ዮም ፡ እስመ ፡ አአምር ፡ ምረቶሙ ፡ ወክሳዶሙ ፡ ይቡሰ ፡ ዘእንበለ ፡ አብኦሙ ፡ ውስተ ፡ ምድር ፡ እንተ ፡ መሐልኩ ፡ ለአብርሃም ፡ ወለይስሐቅ ፡ ወለያዕቆብ ፡ እንዘ ፡ እብል ፡ ለዘርእክሙ ፡ እሁብ ፡ ምድረ ፡ እንተ ፡ ትውሕዝ ፡ ሐሊበ ፡ ወመዓረ ። ወይበልዑ ፡ ወይጸግቡ ፡",
+      "portugues": "E tu, escreve para ti toda a palavra que hoje te faço conhecer, pois conheço sua rebeldia e a dureza de seu pescoço, antes que eu os faça entrar na terra que jurei a Abreham (Abraão), a Yeshaq (Isaque) e a Yaaqob (Jacó), dizendo: À vossa descendência darei uma terra que mana leite e mel. E comerão e se saciarão,",
+      "nota_id": "N08",
+      "nota_titulo": "Pescoço, entrada e nomes",
+      "nota": "O literal da imagem de obstinação é pescoço seco; Leslau p.296/PDF348 e p.626/PDF678 registra a expressão. Dureza do pescoço preserva a imagem com sentido compreensível. Corrigido antes que entrem para antes que eu os faça entrar: a forma causativa e seu objeto não devem desaparecer. Os nomes etíopes usados são Abreham, Yeshaq e Yaaqob; não se atribui ao Leslau uma etimologia desses nomes. A promessa mantém vossa, plural, e leite e mel. A frase comerão e se saciarão permanece no versículo 7.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:8",
+      "geez": "ወይትመየጡ ፡ ኀበ ፡ አምላክ ፡ ነኪር ፡ ኀበ ፡ እለ ፡ ኢያድኅንዎሙ ፡ እምኵሉ ፡ ምንዳቤሆሙ ። ወትስማዕ ፡ ዛቲ ፡ ስምዕ ፡ ለስምዕ ፡",
+      "portugues": "e se voltarão para deuses estrangeiros, para aqueles que não os salvarão de toda a sua aflição. E este testemunho testemunhará [?],",
+      "nota_id": "N09",
+      "nota_titulo": "Testemunho que testemunha",
+      "nota": "A repetição de smʿ foi conservada: testemunho/testemunhar. Leslau p.501/PDF553 inclui ouvir e dar testemunho na família. A tradição apresenta também uma leitura passiva, será ouvido, referida em CSCO511 p.3/PDF40 e no aparato etíope. A função exata da frase continua [?]; servir de prova é alternativa de sentido, não foi inserida como se fosse outra palavra da fonte. Deuses estrangeiros são substantivos de referente idólatra, distintos do título Amlak em 1:17; Leslau p.344/PDF396 e p.397/PDF449.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:9",
+      "geez": "እስመ ፡ ይረስዑ ፡ ኵሎ ፡ ትእዛዝየ ፡ ኵሎ ፡ ዘአነ ፡ እኤዝዞሙ ፡ ወየሐውሩ ፡ ድኅረ ፡ አሕዛብ ፡ ወድኅረ ፡ ርኵሶሙ ፡ ወድኅረ ፡ ኀሳሮሙ ፡ ወይትቀነዩ ፡ ለአማልክቲሆሙ ፡ ወይከውንዎሙ ፡ ማዕቀፈ ፡ ወለምንዳቤ ፡ ወለፃዕር ፡ ወለመሥገርት ፡",
+      "portugues": "pois esquecerão todos os meus mandamentos, tudo o que eu lhes ordeno, e andarão atrás das nações, atrás de sua impureza e atrás de sua desonra, e servirão a seus deuses, e [isso] lhes será tropeço, aflição, sofrimento e armadilha.",
+      "nota_id": "N10",
+      "nota_titulo": "Quatro consequências",
+      "nota": "Mantidos tropeço, aflição, sofrimento e armadilha, sem reduzir a lista. O sujeito de será pode ser o serviço aos deuses ou o conjunto referido; [isso] é suplemento português com essa abertura, não identificação de um deus novo. Maʿqaf e formas de tropeço em Leslau p.67/PDF119. Não foi harmonizado com a lista de outra tradução bíblica.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:10",
+      "geez": "ወይትሐጐሉ ፡ ብዙኃን ፡ ወይትአኀዙ ፡ ወይወድቁ ፡ ውስተ ፡ እደ ፡ ፀር ፡ እስመ ፡ ኀደጉ ፡ ሥርዓትየ ፡ ወትእዛዝየ ፡ ወበዓላተ ፡ ኪዳንየ ፡ ወሰንበታትየ ፡ ወቅድሳትየ ፡ ዘቀደስኩ ፡ ሊተ ፡ በማእከሎሙ ። ወደብተራየ ፡ ወመቅደስየ ፡ ዘቀደስኩ ፡ ሊተ ፡ በማእከለ ፡ ምድር ፡ ከመ ፡ እሢም ፡ ስምየ ፡ ላዕሌሁ ፡ ወይኅድር ።",
+      "portugues": "E muitos perecerão, serão capturados e cairão nas mãos do adversário, porque abandonaram minha ordenação, meus mandamentos, as festas de minha aliança, meus sábados e meus [lugares] santos, que santifiquei para mim no meio deles, e minha tenda e meu santuário, que santifiquei para mim no meio da terra, para pôr meu nome sobre ele e [para que] habite.",
+      "nota_id": "N11",
+      "nota_titulo": "Ordens e lugares santos",
+      "nota": "Śərʿat e təʾəzāz não foram fundidos: ordenação e mandamentos. Kidan, aliança, Leslau p.301/PDF353; sanbat e plurais, p.505/PDF557. [Lugares] é especificação contextual de santos, não palavra inteira comprovada nesse substantivo. A nota preserva a alternativa coisas santas. Minha tenda e meu santuário continuam separados; o sujeito de habite não foi explicitado por doutrina.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:11",
+      "geez": "ወገብሩ ፡ ሎሙ ፡ ፍሥሐታተ ፡ ወኦመ ፡ ወግልፎ ፡ ወሰገዱ ፡ ዘዘ ፡ ዚአሆሙ ፡ ለስሒት ፡ ወይዘብሑ ፡ ውሉዶሙ ፡ ለአጋንንት ፡ ወለኵሉ ፡ ግብረ ፡ ስሕተተ ፡ ልቦሙ ።",
+      "portugues": "E fizeram para si lugares altos, uma árvore e uma imagem talhada; e cada um se prostrou diante do que [era] seu, para o desvio [?]. E sacrificarão seus filhos aos demônios e a toda obra do desvio de seu coração.",
+      "nota_id": "N12",
+      "nota_titulo": "Lugares altos, árvore e imagem",
+      "nota": "Leslau p.168/PDF220 distingue a família de alegria e a entrada fśḥ II, que pode designar elevação/lugar alto. A enumeração cultual favorece lugares altos. ʿOm pode designar árvore, bosque ou floresta, p.62/PDF114; galfo é imagem talhada, p.190/PDF242. Não se inseriu o nome de uma deusa. Para o desvio [?] conserva a dificuldade da finalidade de ለስሒት; para se desviarem é alternativa, não leitura definitivamente fixada. Não suavizados o sacrifício dos filhos e os demônios.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:12",
+      "geez": "ወእፌኑ ፡ ኀቤሆሙ ፡ ሰማዕተ ፡ ከመ ፡ አስምዕ ፡ ሎሙ ፡ ወኢይሰምዑ ፡ ወሰማዕተኒ ፡ ይቀትሉ ፡ ወለእለሂ ፡ የኀሥሡ ፡ ሕገ ፡ ይሰደድዎሙ ፡ ወኵሎ ፡ ያፈርሱ ፡ ወይዌጥኑ ፡ ለገቢረ ፡ እኩይ ፡ በቅድመ ፡ አዕይንትየ ፡",
+      "portugues": "E lhes enviarei testemunhas para que eu lhes dê testemunho; e não ouvirão. Matarão também as testemunhas e perseguirão os que buscam a lei. Tudo destruirão e começarão a fazer o mal diante de meus olhos.",
+      "geez_recebido": "ወእፌኑ ፡ ኀቤሆሙ ፡ ሰማዕተ ፡ ከመ ፡ አስምዕ ፡ ሎሙ ፡ ወኢይሰምዑ ፡ ወሰማዕተኒ ፡ ይቀትሉ ፡ ወለእለሂ ፡ የኀሥሡ ፡ ሕገ ፡ ይሰደድዎሙ ፡ ወኵሎ ፡ ያፀርዑ ፡ ወይዌጥኑ ፡ ለገቢረ ፡ እኩይ ፡ በቅድመ ፡ አዕይንትየ ፡",
+      "nota_id": "N13",
+      "nota_titulo": "Correção na transcrição e testemunhas",
+      "nota": "No HTML recebido lia-se ያፀርዑ. A imagem ampliada de CSCO510 p.3/PDF20 foi lida como ያፈርሱ, de frs; Leslau p.167/PDF219, destruir/demolir. A identificação inicial como ṣrʿ foi retirada. Ficou tudo destruirão, sem acrescentar leis como objeto expresso. O eu de para que eu lhes dê testemunho foi mantido; o paralelo hebraico 4Q216 II,12-14, Study Edition p.460/PDF485, conserva apenas parte da oração. Não se chamou de letra preservada aquilo que a edição reconstrói.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:13",
+      "geez": "ወአኀብእ ፡ ገጽየ ፡ እምኔሆሙ ፡ ወእሜጥዎሙ ፡ ውስተ ፡ እደ ፡ አሕዛብ ፡ ለፂዋዌ ፡ ወለሕብል ፡ ወለተበልዖ ። ወአፈልሶሙ ፡ እማእከለ ፡ ምድር ፡ ወእዘርዎሙ ፡ ማእከለ ፡ አሕዛብ ፡",
+      "portugues": "E esconderei deles meu rosto e os entregarei nas mãos das nações, para o cativeiro, para o despojo e para serem devorados. Eu os retirarei do meio da terra e os espalharei entre as nações,",
+      "geez_recebido": "ወአኀብእ ፡ ገጽየ ፡ እምኔሆሙ ፡ ወእሜጥዎሙ ፡ ውስተ ፡ እደ ፡ አሕዛብ ፡ ለፂዋዌ ፡ ወለሕብል ፡ ወለተበልዖ ። ወአሴስሎሙ ፡ እማእከለ ፡ ምድር ፡ ወእዘርዎሙ ፡ ማእከለ ፡ አሕዛብ ፡",
+      "nota_id": "N14",
+      "nota_titulo": "Retirada, dispersão e despojo",
+      "nota": "A imagem de CSCO510 p.3/PDF20, ampliada e comparada com 1:16 na p.4/PDF21, levou à leitura de trabalho አፈልሶሙ em lugar de አሴስሎሙ recebido. Fls, Leslau p.160/PDF212, admite afastar/transferir/exilar/transplantar. Aqui, do meio da terra motiva retirarei; em 1:16 a plantação motiva transplantarei. Esta variação foi registrada no glossário. Despojo mantém a dificuldade do termo ሕብል sem adotar silenciosamente uma emenda para o vocábulo português presa; aparato e apoio CSCO511 p.4/PDF41. Serem devorados não é transformado em metáfora suave.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:14",
+      "geez": "ወይረስዑ ፡ ኵሎ ፡ ሕግየ ፡ ወኵሎ ፡ ትእዛዝየ ፡ ወኵሎ ፡ ፍትሕየ ፡ ወይስሕቱ ፡ ሠርቀ ፡ ወሰንበተ ፡ ወበዓለ ፡ ወኢዮቤለ ፡ ወሥርዓተ ።",
+      "portugues": "e esquecerão toda a minha lei, todos os meus mandamentos e todos os meus julgamentos; e errarão [quanto] ao início do mês [?], ao sábado, à festa, ao jubileu e à ordenação.",
+      "nota_id": "N15",
+      "nota_titulo": "Início do mês",
+      "nota": "Śarq pode significar surgimento e início do mês/lua nova; Leslau p.534/PDF586. Propõe-se início do mês [?]. A alternativa lua nova permanece visível e não foi descartada só porque um comentarista a considera incompatível com o calendário de Jubileus. O inglês de CSCO511 p.4/PDF41 favorece início do mês. O segundo verbo é errar, não apenas esquecer, repetido do começo; o suplemento [quanto] explicita a relação com os cinco itens.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:15",
+      "geez": "ወእምዝ ፡ ይትመየጡ ፡ ኀቤየ ፡ እማእከለ ፡ አሕዛብ ፡ በኵሉ ፡ ልቦሙ ፡ ወበኵሉ ፡ ነፍሶሙ ፡ ወበኵሉ ፡ ኀይሎሙ ፡ ወአስተጋብኦሙ ፡ እማእከለ ፡ ኵሉ ፡ አሕዛብ ፡ ወየኀሥሡኒ ፡ ከመ ፡ እትራከቦሙ ፡ ሶበ ፡ ኀሠሡኒ ፡ በኵሉ ፡ ልቦሙ ፡ ወበኵሉ ፡ ነፍሶሙ ፡ ወእከሥት ፡ ሎሙ ፡ ብዙኀ ፡ ሰላመ ፡ በጽድቅ ፡",
+      "portugues": "E depois voltarão a mim do meio das nações, com todo o seu coração, com toda a sua alma e com toda a sua força. E os reunirei do meio de todas as nações, e me buscarão para que eu me encontre com eles [?], quando me buscarem com todo o seu coração e com toda a sua alma. E lhes revelarei muita paz em justiça,",
+      "nota_id": "N16",
+      "nota_titulo": "Encontrar ou ser encontrado",
+      "nota": "A forma derivada de rkb pode ser entendida pelo encontro mútuo; Leslau p.469/PDF521 registra o passivo e o recíproco. O corpo propõe para que eu me encontre com eles [?]; para que eu seja encontrado por eles é a alternativa preferida no apoio, CSCO511 p.4/PDF41. Não se confunde a busca do povo com uma busca divina afirmada por outro verbo. Conservar as duas ocorrências de todo coração e alma, e a força apenas na primeira.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:16",
+      "geez": "ወአፈልሶሙ ፡ ተክለ ፡ ርትዕ ፡ በኵሉ ፡ ልብየ ፡ ወበኵሉ ፡ ነፍስየ ፡ ወይከውኑ ፡ ለበረከት ፡ ወአኮ ፡ ለመርገም ፡ ወይከውኑ ፡ ርእሰ ፡ ወአኮ ፡ ዘነበ ።",
+      "portugues": "e os transplantarei [como] plantação de retidão, com todo o meu coração e com toda a minha alma; e serão para bênção e não para maldição; serão cabeça e não cauda.",
+      "nota_id": "N17",
+      "nota_titulo": "Plantação de retidão",
+      "nota": "O mesmo fls de 1:13 tem aqui resultado de plantação; Leslau p.160/PDF212. [Como] explicita a relação predicativa em português. Não foi acrescentado um segundo verbo plantarei a partir de outro testemunho. Reto/retidão, rtʿ, p.475-476/PDF527-528. O texto tem meu coração e minha alma, não coração deles. Cabeça e cauda não foram trocadas por um resumo sobre prosperidade.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:17",
+      "geez": "ወአሐንጽ ፡ መቅደስየ ፡ ማእከሎሙ ፡ ወአኀድር ፡ ምስሌሆሙ ፡ ወእከውኖሙ ፡ አምላከ ፡ ወእሙንቱኒ ፡ ይከውኑኒ ፡ ሕዝብየ ፡ ዘበአማን ፡ ወዘበጽድቅ ፡",
+      "portugues": "E construirei meu santuário no meio deles e habitarei com eles. Serei para eles Amlak (አምላክ, \"Deus\"), e eles serão para mim meu povo em verdade e em justiça.",
+      "nota_id": "N18",
+      "nota_titulo": "Amlak e povo",
+      "nota": "Amlak fica como título etíope, Leslau p.344/PDF396, com sentido Deus na primeira ocorrência de uso divino. Verdade e justiça foram mantidas separadas. A construção serei para eles e serão para mim não é uma afirmação histórica de que o santuário já tivesse sido construído.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:18",
+      "geez": "ወኢየኀድጎሙ ፡ ወኢይትናከሮሙ ፡ እስመ ፡ አነ ፡ እግዚአብሔር ፡ አምላኮሙ ።",
+      "portugues": "E não os abandonarei nem os rejeitarei, pois eu [sou] Egziabher, seu Amlak.",
+      "nota_id": "N19",
+      "nota_titulo": "Primeira pessoa negativa",
+      "nota": "Corrigida a terceira pessoa do primeiro rascunho. O y depois da negação não basta para decidir terceira pessoa: Dillmann, Ethiopic Grammar, §48.6, p.92/PDF129 da cópia consultada em linha, descreve a passagem do ʾ da primeira pessoa a semivogal depois de ʾi. Assim, não os abandonarei nem os rejeitarei, em coerência com pois eu. Nakara/tanākara, rejeitar/alienar-se, consultado em Leslau p.397/PDF449. A consulta gramatical foi efetivamente aberta em imagem, não inferida apenas da tradução inglesa.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:19",
+      "geez": "ወወድቀ ፡ ሙሴ ፡ በገጹ ፡ ወጸለየ ፡ ወይቤ ፡ እግዚኦ ፡ አምላኪየ ፡ ኢትኅድግ ፡ ሕዝበከ ፡ ወርስተከ ፡ ለሐዊር ፡ በስሕተተ ፡ ልቦሙ ፡ ወኢትመጥዎሙ ፡ ውስተ ፡ እደ ፡ አሕዛብ ፡ ከመ ፡ ይኰንንዎሙ ፡ ወከመ ፡ ኢይግበርዎሙ ፡ ከመ ፡ ይኅጥኡ ፡ ለከ ።",
+      "portugues": "E Muse caiu sobre seu rosto, orou e disse: Egzio (እግዚኦ, \"Senhor!\"), meu Amlak, não deixes teu povo e tua herança andar no desvio de seu coração, e não os entregues nas mãos das nações para que os dominem, e para que não os façam pecar contra ti [?].",
+      "nota_id": "N20",
+      "nota_titulo": "Negação adicional",
+      "nota": "O etíope tem uma negação adicional em e para que não os façam pecar. Mantida, com [?], mesmo tornando a ligação do pedido difícil. CSCO511 p.5/PDF42 explica que o manuscrito 58 a omite e que outros acrescentam outra negação na oração anterior; o aparato de CSCO510 p.4/PDF21 foi consultado. O inglês resolve a construção como uma prevenção de causar pecado; não se copiou a solução apagando uma partícula. Egzio é o vocativo de senhor na tradição etíope, não outra ocorrência escrita de YHWH.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:20",
+      "geez": "ይትለዐል ፡ እግዚኦ ፡ ምሕረትከ ፡ ላዕለ ፡ ሕዝብከ ፡ ወፍጥር ፡ ሎሙ ፡ መንፈሰ ፡ ርቱዐ ፡ ወኢይኰንኖሙ ፡ መንፈሰ ፡ ቤልሖር ፡ ለአስተዋድዮቶሙ ፡ ቅድሜከ ፡ ወለአዕቅጾቶሙ ፡ እምኵሉ ፡ ፍኖተ ፡ ጽድቅ ፡ ከመ ፡ ይትሐጐሉ ፡ እምቅድመ ፡ ገጽከ ።",
+      "portugues": "Seja engrandecida, Egzio, tua misericórdia sobre teu povo, e cria para eles um espírito reto. Que o espírito de Belhor (Belial) não os domine para acusá-los diante de ti e para desviá-los de todo caminho de justiça, de modo que pereçam de diante de teu rosto.",
+      "nota_id": "N21",
+      "nota_titulo": "Belhor, acusação e tropeço",
+      "nota": "Conservada a grafia etíope Belhor, sem normalizar o corpo para Belial/Beliar; Leslau p.95/PDF147 registra formas relacionadas e uma proposta etimológica histórica, que não foi adotada como certeza. ʾAstawādaya, acusar, Leslau p.605/PDF657, confirma a escolha e permite retirar o [?] do primeiro rascunho. O segundo complemento vem da família de enredar/fazer tropeçar, p.68/PDF120. Espírito reto, rtʿ, p.475-476/PDF527-528. Não se deduz uma descrição doutrinária completa dessa oração.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:21",
+      "geez": "ወእሙንቱ ፡ ሕዝብከ ፡ ወርስትከ ፡ ዘባላሕከ ፡ በኀይልከ ፡ ዐቢይ ፡ እምእደ ፡ ግብጽ ። ፍጥር ፡ ሎሙ ፡ ልበ ፡ ንጹሐ ፡ ወመንፈሰ ፡ ቅዱሰ ፡ ወኢይትዐቀጹ ፡ በኃጢአቶሙ ፡ እምይእዜ ፡ ወእስከ ፡ ለዓለም ።",
+      "portugues": "Eles [são] teu povo e tua herança, que libertaste com tua grande força da mão de Gebts. Cria para eles um coração puro e um espírito santo, e que não tropecem em seus pecados desde agora e para sempre.",
+      "nota_id": "N22",
+      "nota_titulo": "Libertação e espírito santo",
+      "nota": "Blḥ, libertar/resgatar, Leslau p.95/PDF147, sustenta libertaste. Manfas, espírito, p.389/PDF441, tem faixa de sentidos que não define por si uma doutrina posterior. Espírito santo foi mantido como expressão do contexto. A negação de tropecem foi conservada. Não se trocou mão de Gebts por um governante nomeado.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:22",
+      "geez": "ወይቤሎ ፡ እግዚአብሔር ፡ ለሙሴ ፡ አነ ፡ አአምር ፡ ተዋሥኦቶሙ ፡ ወኅሊናሆሙ ፡ ወይቡሰ ፡ ክሳዶሙ ፡ ወኢይሰምዑ ፡ እስከ ፡ ሶበ ፡ ያአምሩ ፡ ኃጢአቶሙ ፡ ወኃጣውአ ፡ አበዊሆሙ ።",
+      "portugues": "E Egziabher disse a Muse: Eu conheço suas contradições, seus pensamentos e a dureza de seu pescoço. Não ouvirão até que reconheçam seus pecados e os pecados de seus pais.",
+      "nota_id": "N23",
+      "nota_titulo": "Contradições e pensamentos",
+      "nota": "Tawāśəʾot, Leslau p.621/PDF673, comporta respostas/oposição/contradições; pensamentos é outro termo, mantido separado. Repetida a imagem do pescoço de 1:7. A referência aos pecados próprios e aos dos pais é transmitida na base; não foi retirada por haver manuscritos que a omitem, conforme aparato e apoio CSCO511 p.5/PDF42.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:23",
+      "geez": "ወእምድኅረ ፡ ዝንቱ ፡ ይትመየጡ ፡ ኀቤየ ፡ በኵሉ ፡ ርትዕ ፡ ወበኵሉ ፡ ልብ ፡ ወበኵሉ ፡ ነፍስ ። ወአወቂ ፡ ቍልፈተ ፡ ልቦሙ ፡ ወቍልፈተ ፡ ልበ ፡ ዘርኦሙ ፡ ወእፈጥር ፡ ሎሙ ፡ መንፈሰ ፡ ቅዱሰ ፡ ወአነጽሖሙ ፡ ከመ ፡ ኢይትመየጡ ፡ እምድኅሬየ ፡ እምይእቲ ፡ ዕለት ፡ እስከ ፡ ለዓለም ፡",
+      "portugues": "E depois disto voltarão a mim com toda retidão, com todo o coração e com toda a alma. Cortarei o prepúcio de seu coração e o prepúcio do coração de sua descendência, criarei para eles um espírito santo e os purificarei, para que não deixem de me seguir daquele dia para sempre,",
+      "nota_id": "N24",
+      "nota_titulo": "Prepúcio do coração",
+      "nota": "Qwalfat, Leslau p.427/PDF479, pode designar prepúcio/incircuncisão; qlf de fechar é outra entrada. Waqaya, cortar, p.616/PDF668, sustenta cortarei, sem esconder a imagem corporal sob mudarei o coração. Manter duas vezes prepúcio e a referência à descendência. Espírito santo e purificação não foram ampliados por explicação dentro do texto. Não deixem de me seguir expressa o sentido de afastar-se de detrás de mim; esse literal fica aqui.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:24",
+      "geez": "ወትተሉ ፡ ነፍሶሙ ፡ ኀቤየ ፡ ወበኵሉ ፡ ትእዛዝየ ፡ ወይገብሩ ፡ ሎሙ ፡ ትእዛዛትየ ፡ ወእከውኖሙ ፡ አበ ፡ ወእሙንቱ ፡ ይከውኑኒ ፡ ውሉደ ።",
+      "portugues": "e sua alma me seguirá, e [seguirá] todos os meus mandamentos [?]. Cumprirão para si meus mandamentos; serei para eles pai e eles serão para mim filhos.",
+      "nota_id": "N25",
+      "nota_titulo": "Alma e mandamentos",
+      "nota": "Nafs é singular com sufixo de possuidor plural: sua alma, não o plural de manfas; Leslau p.389/PDF441. O português propõe [seguirá] para ligar a segunda expressão a todos os meus mandamentos, com [?] porque a fonte tem uma preposição e coordenação difíceis. Também é possível ligar a expressão ao cumprimento subsequente; não apagar a repetição dos mandamentos para resolver a frase por estilo. Para si conserva o lomu de fará/cumprirá.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:25",
+      "geez": "ወይሰመዩ ፡ ኵሎሙ ፡ ውሉደ ፡ አምላክ ፡ ሕያው ፡ ወየአምሮሙ ፡ ኵሉ ፡ መልአክ ፡ ወኵሉ ፡ መንፈስ ፡ ወያአምርዎሙ ፡ ከመ ፡ እሙንቱ ፡ ውሉድየ ፡ ወአነ ፡ አቡሆሙ ፡ በርትዕ ፡ ወበጽድቅ ፡ ወአፈቅሮሙ ።",
+      "portugues": "E todos serão chamados filhos do Amlak vivo. Todo anjo e todo espírito os conhecerão e reconhecerão que eles [são] meus filhos e eu [sou] seu pai em retidão e em justiça; e os amarei.",
+      "nota_id": "N26",
+      "nota_titulo": "Duas formas de conhecer",
+      "nota": "Os dois verbos de conhecimento foram conservados. CSCO511 p.5/PDF42 nota a alternância de prefixos, sem diferença de sentido assegurada. A concordância portuguesa foi ajustada a todo anjo e todo espírito como sujeito composto; isso não muda o número dos referentes. Retidão e justiça são palavras diferentes, não substituídas uma pela outra. Amlak vivo traduz o título e seu adjetivo, sem nome adicional.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:26",
+      "geez": "ወአንተ ፡ ጸሐፍ ፡ ለከ ፡ ኵሎ ፡ ዘንተ ፡ ነገረ ፡ ዘአነ ፡ አየድዐከ ፡ በዝንቱ ፡ ደብር ፡ ዘቀዳሚ ፡ ወዘደኃሪ ፡ ወዘይመጽእ ፡ ሀሎ ፡ በኵሉ ፡ ኩፋሌ ፡ መዋዕል ፡ ዘበሕግ ፡ ወዘበስምዕ ፡ ወበሱባዔሆሙ ፡ ለኢዮቤልዎን ፡ እስከ ፡ ለዓለም ። እስከ ፡ ሶበ ፡ እወርድ ፡ ወአኀድር ፡ ምስሌሆሙ ፡ በኵሉ ፡ ዓለመ ፡ ዓለም ።",
+      "portugues": "E tu, escreve para ti todo este relato que te faço conhecer neste monte: o que [é] anterior, o que [é] posterior e o que está por vir, em todas as divisões dos tempos da lei e do testemunho e nas semanas de seus jubileus, para sempre, até que eu desça e habite com eles por todo o sempre.",
+      "nota_id": "N27",
+      "nota_titulo": "Quem escreve",
+      "nota": "Mantido o imperativo escreve. CSCO510 p.6/PDF23 e CSCO511 p.6/PDF43 registram a leitura eu escreverei em manuscritos, mas ela não foi adotada silenciosamente. A ordem a Muse e a ordem seguinte ao anjo permanecem distintas. Anterior, posterior e o que está por vir não viraram uma cronologia moderna nem três eras nomeadas por nós. Iyobel e formas de empréstimo, Leslau p.49/PDF101.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:27",
+      "geez": "ወይቤሎ ፡ ለመልአከ ፡ ገጽ ፡ ጸሐፍ ፡ ለሙሴ ፡ እምቀዳሚ ፡ ፍጥረት ፡ እስከ ፡ አመ ፡ ይትሐነጽ ፡ መቅደስየ ፡ በማእከሎሙ ፡ ለዓለመ ፡ ዓለማት ።",
+      "portugues": "E disse ao anjo da Presença: Escreve para Muse desde o princípio da criação até quando meu santuário for construído no meio deles, pelos séculos dos séculos.",
+      "nota_id": "N28",
+      "nota_titulo": "Anjo da Presença e escrever",
+      "nota": "O original tem escreve para Muse. O inglês interpreta como ditar; isso não substitui o verbo etíope no corpo. Gaṣṣ significa rosto/presença, Leslau p.205/PDF257. Literal: anjo do rosto. Presença é a solução contextual, com o literal registrado nesta nota. Não se atribui ao anjo um nome próprio ausente. O paralelo 4Q216 IV,4-10, Study Edition p.460/PDF485, conserva partes da lei/testemunho, santuário, Yaaqob, realeza e cidade santa, entre lacunas.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:28",
+      "geez": "ወያስተርኢ ፡ እግዚአብሔር ፡ ለዐይነ ፡ ኵሉ ፡ ወያአምር ፡ ኵሉ ፡ ከመ ፡ አነ ፡ አምላከ ፡ እስራኤል ፡ ወአብ ፡ ለኵሎሙ ፡ ደቂቀ ፡ ያዕቆብ ፡ ወንጉሥ ፡ በደብረ ፡ ጽዮን ፡ ለዓለመ ፡ ዓለም ፡ ወትከውን ፡ ጽዮን ፡ ወኢየሩሳሌም ፡ ቅድስት ።",
+      "portugues": "E Egziabher aparecerá aos olhos de todos, e todos saberão que eu [sou] o Amlak de Esrael [?], pai de todos os filhos de Yaaqob e rei no monte Tseyon (Sião) para todo o sempre; e Tseyon e Iyerusalem (Jerusalém) serão santas.",
+      "nota_id": "N29",
+      "nota_titulo": "Eu ou tu",
+      "nota": "A base crítica imprime አነ, eu. Dillmann 1859 p.5/PDF19 traz አንተ, tu; o aparato de CSCO510 p.6/PDF23 também registra tu em muitos testemunhos. Foi mantido eu [?] da base de trabalho, com a alternativa tu expressa aqui. A troca muda a pessoa a quem Amlak/pai/rei se referem e não é só estilo. Não se resolve a variante pela doutrina sobre anjos ou pela quantidade de traduções modernas. O apoio CSCO511 p.6/PDF43 discute erro de cópia ou citação de outra passagem. Tseyon e Iyerusalem seguem as formas etíopes; santa no singular da fonte pode descrever a cidade ou o conjunto. A concordância portuguesa no plural não decide entre essas identificações.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    },
+    {
+      "unidade": "1:29",
+      "geez": "ወነሥአ ፡ መልአከ ፡ ገጽ ፡ ዘየሐውር ፡ ቅድመ ፡ ተዓይኒሆሙ ፡ ለእስራኤል ፡ ጽላተ ፡ ዘኩፋሌ ፡ ዓመታት ፡ እምአመ ፡ ፍጥረተ ፡ ሕግ ፡ ወለስምዕ ፡ ለሱባዔሁ ፡ ለኢዮቤልዎን ፡ በበ ፡ ዓመት ፡ በኵሉ ፡ ኆልቆሙ ፡ ወኢዮቤልዎን ፡ እምዕለተ ፡ ፍጥረት ፡ ሐዳስ ፡ አመ ፡ ይትሐደስ ፡ ሰማያት ፡ ወምድር ፡ ወኵሉ ፡ ፍጥረቶሙ ፡ በከመ ፡ ኀይላቲሆሙ ፡ ለሰማይ ፡ ወበከመ ፡ ኵሉ ፡ ፍጥረተ ፡ ምድር ፡ እስከ ፡ አመ ፡ ይትፈጠር ፡ መቅደሰ ፡ እግዚአብሔር ፡ በኢየሩሳሌም ፡ በደብረ ፡ ጽዮን ። ወኵሉ ፡ ብርሃናት ፡ ይትሐደሱ ፡ ለፈውስ ፡ ወለሰላም ፡ ወለበረከት ፡ ለኵሎሙ ፡ ኅሩያነ ፡ እስራኤል ፡ ወከመ ፡ ይኩን ፡ ከማሁ ፡ እምይእቲ ፡ ዕለት ፡ ወእስከ ፡ ኵሉ ፡ መዋዕለ ፡ ምድር ።",
+      "portugues": "E o anjo da Presença, que vai diante dos olhos de Esrael, tomou as tábuas das divisões dos anos desde a criação da lei e do testemunho, das semanas de seus jubileus, ano por ano, em toda a sua contagem, e dos jubileus desde o dia da criação nova [?], quando os céus, a terra e todas as suas criaturas se renovarem, conforme as forças do céu e conforme toda a criação da terra, até quando for criado o santuário de Egziabher em Iyerusalem, no monte Tseyon. E todos os luminares se renovarão para cura, para paz e para bênção de todos os eleitos de Esrael, e para que seja assim daquele dia por todos os tempos da terra.",
+      "geez_recebido": "ወነሥአ ፡ መልአከ ፡ ገጽ ፡ ዘየሐውር ፡ ቅድመ ፡ ተዓይኒሆሙ ፡ ለእስራኤል ፡ ጽላተ ፡ ዘኩፋሌ ፡ ዓመታት ፡ እምአመ ፡ ፍጥረተ ፡ ሕግ ፡ ወለስምዕ ፡ ለሱባዔሁ ፡ ለኢዮቤልዎን ፡ በበ ፡ ዓመት ፡ በኵሉ ፡ ኆልቆሙ ፡ ወኢዮቤልዎን ፡ እምዕለተ ፡ ፍጥረት ፡ ሐዳስ ፡ አመ ፡ ይትሐደስ ፡ ሰማያት ፡ ወምድር ፡ ወኵሉ ፡ ፍጥረቶሙ ፡ በከመ ፡ ኀይላቲሆሙ ፡ ለሰማይ ፡ ወበከመ ፡ ኵሉ ፡ ፍጥረተ ፡ ምድር ፡ እስከ ፡ አመ ፡ ይትፈጠር ፡ መቅደሰ ፡ እግዚአብሔር ፡ በኢየሩሳሌም ፡ በደብረ ፡ ጽዮን ። ወኵሉ ፡ ብርሃናት ፡ ይትሔደሱ ፡ ለፈውስ ፡ ወለሰላም ፡ ወለበረከት ፡ ለኵሎሙ ፡ ኅሩያነ ፡ እስራኤል ፡ ወከመ ፡ ይኩን ፡ ከማሁ ፡ እምይእቲ ፡ ዕለት ፡ ወእስከ ፡ ኵሉ ፡ መዋዕለ ፡ ምድር ።",
+      "nota_id": "N30",
+      "nota_titulo": "Criação nova e correção do texto digital",
+      "nota": "Mantido desde o dia da criação nova [?], leitura difícil da tradição etíope. A alternativa desde a criação até a criação nova exige correção/suplemento, discutido em CSCO511 p.6-7/PDF43-44; não foi inserida no texto como se todas essas palavras estivessem conservadas. A leitura é cronologicamente problemática e continua na revisão futura. O versículo prossegue em CSCO510 p.7/PDF24, antes de 2:1. A transcrição recebida trazia ይትሔደሱ; a imagem ampliada motivou ይትሐደሱ, renovarem-se, no texto de trabalho. Forças do céu conserva a expressão; exércitos celestes é alternativa contextual. Paz foi mantida para salam como em 1:15; bem-estar/saúde é outra possibilidade, sem alteração silenciosa. Não foram acrescentadas luzes ou eleitos de outro texto.",
+      "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
+      "estado": "rascunho"
+    }
+  ],
+  "retificacoes_transcricao": [
+    {
+      "unidade": "1:6",
+      "recebido": "ጸደቁ",
+      "leitura_de_trabalho": "ጸደቅ",
+      "fonte": "CSCO 510 p.2/PDF19, imagem ampliada",
+      "limite": "Leitura de trabalho; análise da predicação e da pessoa continua aberta em N07."
+    },
+    {
+      "unidade": "1:12",
+      "recebido": "ያፀርዑ",
+      "leitura_de_trabalho": "ያፈርሱ",
+      "fonte": "CSCO 510 p.3/PDF20, imagem ampliada; frs em Leslau p.167/PDF219",
+      "limite": "Retificada a identificação inicial equivocada como ṣrʿ."
+    },
+    {
+      "unidade": "1:13",
+      "recebido": "አሴስሎሙ",
+      "leitura_de_trabalho": "አፈልሶሙ",
+      "fonte": "CSCO 510 p.3/PDF20, ampliado e comparado com 1:16 p.4/PDF21; fls em Leslau p.160/PDF212",
+      "limite": "A mesma família verbal tem sentidos contextuais diferentes nos dois lugares."
+    },
+    {
+      "unidade": "1:29",
+      "recebido": "ይትሔደሱ",
+      "leitura_de_trabalho": "ይትሐደሱ",
+      "fonte": "CSCO 510 p.7/PDF24, imagem ampliada",
+      "limite": "Correção vocálica da transcrição; não foi proposta mudança de sentido."
+    }
+  ]
+}

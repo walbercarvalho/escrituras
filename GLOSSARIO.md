@@ -356,3 +356,32 @@ Outras escolhas: אלוני, carvalhos [?], XXI,19, Jastrow I p. 67 / PDF 83, א
 ## Apêndice 1Q20, 07/12/2026
 
 Sem novo nome próprio fixado. Oprimi [?], אניתי, frag. 1i,4: Jastrow I p. 84-85 / PDF 100-101, אני/אנה, opressão, não luto. כבי, apagados [?], 1i,3, I p. 607-608 / PDF 623-624, extinguir; תתסך, será derramada [?], 1i,1, II p. 917-918 / PDF 234-235, נסך, sem confirmação da flexão exata; מתמחין, golpeados [?], frag. 2,2, II p. 760-761 / PDF 77-78, מחא/מחי. דאלין, despojados [?], e מת.תנין, dados [?], continuam sem confirmação lexical exata; as buscas negativas e alternativas estão nas notas. עלמא em 2,5: mundo [?], também eternidade/era; Mareh segue o glossário. Nenhum termo apenas marcado foi declarado validado.
+
+
+## Jubileus 1: propostas da tradição etíope, 07/12/2026
+
+Treze formas usadas no primeiro capítulo para avaliação de estilo. Transliterações de trabalho, sem alegar restituição da pronúncia antiga. Não alteram as entradas hebraicas dos mesmos referentes. Os nomes em geral não recebem verbete no Leslau, conforme p.XXII/PDF22; a grafia da fonte foi conferida nas páginas indicadas, sem etimologia inventada. Belhor é exceção efetivamente encontrada. Aprovação de Walber e revisão onomástica continuam pendentes.
+
+| Original | Língua | Transliteração de trabalho | Forma no texto | Sentido | Primeira ocorrência em Jubileus | Consulta e evidência |
+|---|---|---|---|---|---|---|
+| ሙሴ | ge'ez | musē | Muse | Moisés; nome próprio, sem etimologia fixada | prólogo | CSCO510 p.1/PDF18; Leslau p.XXII/PDF22, limites onomásticos |
+| ሲና | ge'ez | sinā | Sina | Sinai; monte | prólogo | CSCO510 p.1/PDF18; Leslau p.XXII/PDF22, limites onomásticos |
+| እግዚአብሔር | ge'ez | ʾəgziʾabəḥer | Egziabher | Deus; título etíope | prólogo | Leslau p.12/PDF64 e p.210/PDF262 |
+| እስራኤል | ge'ez | ʾəsrāʾel | Esrael | Israel; povo/nome próprio | 1:1 | CSCO510 p.1/PDF18; Leslau p.XXII/PDF22, limites onomásticos |
+| ግብጽ | ge'ez | gəbṣ | Gebts | Egito; lugar | 1:1 | CSCO510 p.1/PDF18; Leslau p.XXII/PDF22, limites onomásticos |
+| አብርሃም | ge'ez | ʾabrəhām | Abreham | Abraão; nome próprio | 1:7 | CSCO510 p.2/PDF19; Leslau p.XXII/PDF22, limites onomásticos |
+| ይስሐቅ | ge'ez | yəsḥaq | Yeshaq | Isaque; nome próprio | 1:7 | CSCO510 p.2/PDF19; Leslau p.XXII/PDF22, limites onomásticos |
+| ያዕቆብ | ge'ez | yāʿqob | Yaaqob | Jacó; nome próprio | 1:7 | CSCO510 p.2/PDF19; Leslau p.XXII/PDF22, limites onomásticos |
+| አምላክ | ge'ez | ʾamlāk | Amlak | Deus; em referente estrangeiro, deus/deuses em português | 1:17, primeiro título divino preservado | Leslau p.344/PDF396; CSCO510 p.4/PDF21 |
+| እግዚኦ | ge'ez | ʾəgziʾo | Egzio | Senhor, vocativo | 1:19 | Leslau p.210/PDF262, ʾəgziʾ |
+| ቤልሖር | ge'ez | bēlḥor | Belhor | Nome do espírito adversário; tradicional Belial | 1:20 | Leslau p.95/PDF147; CSCO510 p.4-5/PDF21-22 |
+| ጽዮን | ge'ez | ṣəyon | Tseyon | Sião; monte/cidade | 1:28 | CSCO510 p.6/PDF23; Leslau p.XXII/PDF22, limites onomásticos |
+| ኢየሩሳሌም | ge'ez | ʾiyərusālem | Iyerusalem | Jerusalém; cidade | 1:28 | CSCO510 p.6/PDF23; Leslau p.XXII/PDF22, limites onomásticos |
+
+### Escolhas lexicais, sem exigir transliteração no corpo
+
+- fls, nas formas de አፈልሶሙ: retirarei em 1:13 porque o complemento é do meio da terra; transplantarei em 1:16 porque há plantação de retidão como resultado. Mesma família, sentidos contextuais distintos. Leslau p.160/PDF212; N14,N17.
+- ሠርቀ, śarq: início do mês [?] em 1:14; alternativa lua nova em N15, sem decisão por doutrina ou calendário presumido. Leslau p.534/PDF586.
+- ሥርዓት, śərʿat: ordenação em 1:5,10,14, distinta de ኪዳን, kidan, aliança em 1:10. Nenhuma substituição automática entre as famílias; N06,N11.
+- ሰላም, salam: paz em 1:15,29. Bem-estar/saúde é alternativa contextual em N30; não foi criada uma variação silenciosa.
+- መንፈስ, manfas, espírito, e ነፍስ, nafs, alma, foram distinguidos; Leslau p.389/PDF441. Não se deduz doutrina da etimologia.

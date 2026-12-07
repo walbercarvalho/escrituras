@@ -1,6 +1,6 @@
 # Progresso do projeto
 
-Em trabalho agora, 07/12/2026: Jubileus, edição comparada escolhida por Walber (F33). Fontes inventariadas; zero capítulos traduzidos. Ver o quadro de estado atual no fim deste arquivo e a [preparação](05-traducao/jubileus/01-edicao-comparada/preparacao.md).
+Em trabalho agora, 07/12/2026: Jubileus, edição comparada escolhida por Walber (F33). Prólogo e capítulo 1 em rascunho, com HTML para avaliar o estilo; 29 versículos, 30 notas e dez dúvidas em dez versículos. VanderKam CSCO510 e Leslau recebidos e usados. Aguardar ajuste de estilo antes de continuar. Ver o quadro atual no fim e a [preparação](05-traducao/jubileus/01-edicao-comparada/preparacao.md).
 
 ## 05/12/2026: Etapa 0
 
@@ -251,7 +251,7 @@ Atualização de 1QapGen em 07/12/2026, lote XXI-XXII: as 17 colunas principais 
 
 Atualização final de 1QapGen em 07/12/2026: cobertura disponível encerrada em rascunho, 17 colunas principais mais apêndice 1Q20 separado, 350 registros (307 com palavras; 43 sem palavras traduzíveis), 207 notas, 128 marcas [?] em 102 registros e 86 propostas onomásticas. HTML: 05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-leitura.html. Balanço na mesma pasta; L035-L041 em LICOES.md. Revisão filológica futura e aprovação integral de Walber pendentes. As indicações anteriores são históricas; nenhum próximo livro foi iniciado.
 
-## Estado atual, 07/12/2026: preparação de Jubileus
+## Preparação inicial, 07/12/2026: Jubileus, registro histórico
 
 Material escolhido por Walber: versão comparada de Jubileus em português (F33). Inventário em 05-traducao/jubileus/01-edicao-comparada/preparacao.md.
 
@@ -266,3 +266,18 @@ Material escolhido por Walber: versão comparada de Jubileus em português (F33)
 | Documentação da preparação | Concluído | Manifesto de 15 arquivos e localizador hebraico, decisão, catálogo, fila e diário |
 
 Nenhuma fonte foi alterada ou baixada. Nenhuma consulta a verbete ge'ez, análise integral de capítulo ou aprovação filológica foi alegada. As pendências do material anterior continuam preservadas, sem impedir esta escolha nova.
+
+## Estado atual, 07/12/2026: Jubileus 1 para ajuste de estilo
+
+| Tarefa | Estado | Evidência |
+|---|---|---|
+| Conferir os dois novos volumes | Concluído | VanderKam CSCO510, 318 páginas PDF; Leslau 1987, 867 |
+| Obter transcrição autorizada | Concluído para capítulo 1 | F35; prólogo mais 29 versículos, fonte e origem salvas |
+| Análise e primeiro português | Documentados | Trinta unidades; primeiro rascunho anterior ao apoio sistemático, exposições incidentais registradas |
+| Consultas e comparação | Realizadas com limites | Imagens dos verbetes; CSCO510 p.1-7; Dillmann e 4Q216 em leituras selecionadas; quatro retificações de transcrição |
+| Capítulo 1 e HTML | Entregues em rascunho | 29 versículos, prólogo, 30 notas, dez [?] em dez versículos |
+| Glossário e revisão futura | Atualizados | Treze propostas de nomes/títulos; dez passagens com original/proposta/motivo/nota |
+| Ajuste de estilo por Walber | Pendente | Parada exigida após o primeiro capítulo deste livro |
+| Capítulos 2-50 e balanço final | Pendentes | Nenhum capítulo seguinte traduzido; livro em andamento |
+
+Arquivos em 05-traducao/jubileus/01-edicao-comparada/. O estado rascunho não significa aprovação filológica nem colação exaustiva de todos os manuscritos. Preservadas as dúvidas da F28.

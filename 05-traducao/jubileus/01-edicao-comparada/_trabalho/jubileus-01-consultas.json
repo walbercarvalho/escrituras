@@ -1,0 +1,256 @@
+{
+  "dicionario": "Leslau 1987",
+  "paginas_com_entrada_utilizada": [
+    {
+      "impressa": 12,
+      "pdf": 64,
+      "entrada": "ʾəgziʾab(a)ḥer",
+      "resultado": "Título divino: Deus; composição ligada a senhor/terra.",
+      "unidades": "prólogo; 1:1,18"
+    },
+    {
+      "impressa": 49,
+      "pdf": 101,
+      "entrada": "iyobel e derivados",
+      "resultado": "Jubileu; formas de empréstimo e ano jubilar.",
+      "unidades": "prólogo; 1:14,26,29"
+    },
+    {
+      "impressa": 53,
+      "pdf": 105,
+      "entrada": "ʾazzaza/təʾəzāz",
+      "resultado": "Ordenar; mandamento, preceito.",
+      "unidades": "prólogo; 1:1,9-10,24"
+    },
+    {
+      "impressa": 62,
+      "pdf": 114,
+      "entrada": "ʿom",
+      "resultado": "Árvore, bosque, floresta; não decide sozinho um nome de divindade.",
+      "unidades": "1:11"
+    },
+    {
+      "impressa": 67,
+      "pdf": 119,
+      "entrada": "ʿaqafa/maʿqaf",
+      "resultado": "Tropeço, obstáculo e fazer tropeçar.",
+      "unidades": "1:9"
+    },
+    {
+      "impressa": 68,
+      "pdf": 120,
+      "entrada": "ʿaqaṣa",
+      "resultado": "Enredar, fazer tropeçar; nominalizações causativas.",
+      "unidades": "1:20-21"
+    },
+    {
+      "impressa": 95,
+      "pdf": 147,
+      "entrada": "bal(a)ḥa; balhor/balḥor",
+      "resultado": "Libertar/resgatar; formas do nome Belhor. Etimologia mencionada não adotada como certeza.",
+      "unidades": "1:20-21"
+    },
+    {
+      "impressa": 160,
+      "pdf": 212,
+      "entrada": "falasa/ʾaflasa",
+      "resultado": "Transferir, retirar, exilar, transplantar; sentido depende do complemento.",
+      "unidades": "1:13,16"
+    },
+    {
+      "impressa": 167,
+      "pdf": 219,
+      "entrada": "farasa/ʾafrasa",
+      "resultado": "Destruir, demolir; leitura corrigida da transcrição.",
+      "unidades": "1:12"
+    },
+    {
+      "impressa": 168,
+      "pdf": 220,
+      "entrada": "fśḥ, tafassaḥa; fśḥ II",
+      "resultado": "Alegria e elevação/lugar alto são possibilidades distintas; contexto cultual decide a proposta.",
+      "unidades": "1:11"
+    },
+    {
+      "impressa": 190,
+      "pdf": 242,
+      "entrada": "galafa/galfo",
+      "resultado": "Talhar; imagem talhada.",
+      "unidades": "1:11"
+    },
+    {
+      "impressa": 205,
+      "pdf": 257,
+      "entrada": "gaṣṣ",
+      "resultado": "Rosto, presença; termo do título anjo da Presença.",
+      "unidades": "1:13,20,27,29"
+    },
+    {
+      "impressa": 210,
+      "pdf": 262,
+      "entrada": "gazʾa; ʾəgziʾ; ʾəgziʾabəḥer",
+      "resultado": "Senhor/domínio e título divino; base para Egzio.",
+      "unidades": "prólogo; 1:19-20"
+    },
+    {
+      "impressa": 227,
+      "pdf": 279,
+      "entrada": "ḥgg/ḥəgg",
+      "resultado": "Lei, norma, ordenança.",
+      "unidades": "prólogo; 1:4,12,14,26,29"
+    },
+    {
+      "impressa": 276,
+      "pdf": 328,
+      "entrada": "kafala/kufale",
+      "resultado": "Dividir; divisão, partição; nome do livro.",
+      "unidades": "título; prólogo; 1:4,26,29"
+    },
+    {
+      "impressa": 296,
+      "pdf": 348,
+      "entrada": "kəsad",
+      "resultado": "Pescoço; expressão de obstinação.",
+      "unidades": "1:7,22"
+    },
+    {
+      "impressa": 301,
+      "pdf": 353,
+      "entrada": "kidan",
+      "resultado": "Aliança/pacto; não substitui automaticamente śərʿat.",
+      "unidades": "1:10"
+    },
+    {
+      "impressa": 344,
+      "pdf": 396,
+      "entrada": "ʾamlāk",
+      "resultado": "Deus/Senhor e plural de divindades falsas, conforme referente.",
+      "unidades": "1:8-9,17-19,25,28"
+    },
+    {
+      "impressa": 360,
+      "pdf": 412,
+      "entrada": "mrr/marrat",
+      "resultado": "Amargura, rebeldia; contexto decide.",
+      "unidades": "1:7"
+    },
+    {
+      "impressa": 389,
+      "pdf": 441,
+      "entrada": "nafasa/nafs/manfas",
+      "resultado": "Alma, vida, pessoa; espírito, sopro. Distinção entre formas nominais.",
+      "unidades": "1:15-16,20-25"
+    },
+    {
+      "impressa": 397,
+      "pdf": 449,
+      "entrada": "nakara/tanākara",
+      "resultado": "Estranhar, separar-se, rejeitar; divindade estrangeira.",
+      "unidades": "1:8,18"
+    },
+    {
+      "impressa": 421,
+      "pdf": 473,
+      "entrada": "qdm/qadāmi",
+      "resultado": "Primeiro/anterior; ordens temporais e início. Não é qds de santo.",
+      "unidades": "1:1,26-27"
+    },
+    {
+      "impressa": 427,
+      "pdf": 479,
+      "entrada": "qwalfat; qlf I e II",
+      "resultado": "Prepúcio/incircuncisão e fechar/fechadura como entradas a distinguir.",
+      "unidades": "1:23"
+    },
+    {
+      "impressa": 469,
+      "pdf": 521,
+      "entrada": "rakaba/tarakba/tārākaba",
+      "resultado": "Encontrar, ser encontrado, encontrar-se; sintaxe de 1:15 aberta.",
+      "unidades": "1:15"
+    },
+    {
+      "impressa": 475,
+      "pdf": 527,
+      "entrada": "ratʿa",
+      "resultado": "Ser reto/justo, endireitar.",
+      "unidades": "1:16,20,23,25"
+    },
+    {
+      "impressa": 476,
+      "pdf": 528,
+      "entrada": "rətʿ/rətuʿ",
+      "resultado": "Retidão, reto; não fundir automaticamente com ṣdq.",
+      "unidades": "1:16,20,23,25"
+    },
+    {
+      "impressa": 494,
+      "pdf": 546,
+      "entrada": "saḥta/ʾasḥata",
+      "resultado": "Errar/desviar-se e fazer errar; preservado o valor causativo de 1:5.",
+      "unidades": "1:5,8,11,14,19"
+    },
+    {
+      "impressa": 501,
+      "pdf": 553,
+      "entrada": "samʿa/səmʿ/samāʿt",
+      "resultado": "Ouvir/testemunhar; testemunho e testemunhas.",
+      "unidades": "prólogo; 1:4,8,12,26,29"
+    },
+    {
+      "impressa": 505,
+      "pdf": 557,
+      "entrada": "sanbat",
+      "resultado": "Sábado e plurais, também usos distintos conforme contexto.",
+      "unidades": "1:10,14"
+    },
+    {
+      "impressa": 534,
+      "pdf": 586,
+      "entrada": "śarqa/śarq",
+      "resultado": "Surgimento; início do mês/lua nova. Interpretação marcada.",
+      "unidades": "1:14"
+    },
+    {
+      "impressa": 548,
+      "pdf": 600,
+      "entrada": "ṣadqa/ṣadq",
+      "resultado": "Justiça/justo; a entrada não resolve a sintaxe de 1:6.",
+      "unidades": "1:6,15,17,20,25"
+    },
+    {
+      "impressa": 605,
+      "pdf": 657,
+      "entrada": "wadaya/ʾastawādaya",
+      "resultado": "Colocar/lançar; forma derivada de acusar.",
+      "unidades": "1:20"
+    },
+    {
+      "impressa": 616,
+      "pdf": 668,
+      "entrada": "waqaya",
+      "resultado": "Cortar; também uso de circuncisão.",
+      "unidades": "1:23"
+    },
+    {
+      "impressa": 621,
+      "pdf": 673,
+      "entrada": "tawāśəʾot",
+      "resultado": "Resposta, debate, contradição.",
+      "unidades": "1:22"
+    },
+    {
+      "impressa": 626,
+      "pdf": 678,
+      "entrada": "yabsa/yabus",
+      "resultado": "Seco; expressão pescoço seco/obstinado.",
+      "unidades": "1:7,22"
+    }
+  ],
+  "gramatica": {
+    "url": "https://www.ethiopianorthodox.org/amharic/archivee/historical/DILLMANN%27S%20ETHIOPIC%20GRAMMAR.pdf",
+    "sha256_copia_consultada": "28023d5fce909c879f29fe96cd5f3c736cde577965401c6d45901d9531c2f832",
+    "regra": "§48.6 p.92/PDF129"
+  },
+  "limite": "Não é prova de correção definitiva; consultas negativas e questões abertas no Markdown."
+}
