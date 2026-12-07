@@ -16,7 +16,7 @@
 
 Primeiro texto escolhido: Regra da Comunidade (1QS), em 05/12/2026 (F20). As onze colunas, I-XI, estão traduzidas e conferidas em rascunho: 283 linhas textuais e dois espaços adicionais de VII. O estilo de I foi aprovado (F26); revisão filológica futura e aprovação integral pendentes.
 
-HTML integral: 05-traducao/mar-morto/01-regra-da-comunidade/1qs-leitura.html. Balanço do rascunho: balanco.md na mesma pasta. Há 123 ocorrências de [?] em 106 linhas e 250 notas. Próximo material escolhido: Gênesis Apócrifo, 1QapGen, opção D, conforme F31-F32. Jastrow I-II recebidos e usados em 06/12/2026. Colunas I-II,V-VII em rascunho conferido: 100 registros, 87 com palavras; HTML parcial atualizado. Preparação em 05-traducao/mar-morto/02-genesis-apocrifo/preparacao.md.
+HTML integral: 05-traducao/mar-morto/01-regra-da-comunidade/1qs-leitura.html. Balanço do rascunho: balanco.md na mesma pasta. Há 123 ocorrências de [?] em 106 linhas e 250 notas. Próximo material escolhido: Gênesis Apócrifo, 1QapGen, opção D, conforme F31-F32. Jastrow I-II recebidos e usados em 06/12/2026. Colunas I-II,V-VII,X-XIV em rascunho conferido: 165 registros, 141 com palavras; HTML parcial atualizado. Preparação em 05-traducao/mar-morto/02-genesis-apocrifo/preparacao.md.
 
 ## Pendências conhecidas
 
@@ -226,3 +226,12 @@ As colunas sem unidade própria na edição não serão completadas de memória.
 - Corrigida a inserção רטת de II: pertence a 19, corri [?], não a 17. A alteração tem commit próprio e está no HTML. Análises iniciais preservadas com retificação nas notas finais.
 - Rascunhos independentes precederam o apoio. Original PDF 55,57; apoio posterior PDF 56,58, segmentos V-VII apenas. Consultas efetivas do Jastrow e negativas nas notas/arquivos -consultas.md.
 - HTML parcial atualizado: 05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-leitura.html. Próxima unidade: X, em continuidade autorizada por F32. Livro ainda em andamento; balanço final pendente do restante.
+
+
+## 06/12/2026: lote X-XIV de 1QapGen
+
+- Cinco colunas, 65 registros: X 15 (14 com palavras), XI dez (oito), XII 17 (13), XIII 12 (dez), XIV 11 (nove). Lote com 54 registros de palavras e onze de lacuna/vestígios. São 46 notas e 30 marcas de dúvida em 23 registros.
+- Total atual: dez das 17 colunas principais, 165 registros, 141 com palavras e 24 sem palavras traduzíveis; 115 notas, 69 marcadores em 57 registros. Propostas onomásticas separadas no glossário e índice, sem etimologias inventadas.
+- Análises e rascunhos independentes salvos antes do apoio. Aramaico PDF 57,59,61; apoio posterior PDF 58,60,62, restrito a X-XIV. Originais, notas, consultas, conferências e pendências em _trabalho/.
+- Corrigidos encaixes: א em לאיסוד, X,15; י em תיבותא, XI,1; י em למשתיה, XII,15. Horas e broto continuam duvidosos; cópula de XIV,9 corrigida para tu [és].
+- HTML parcial atualizado na pasta do material. Próximo lote: XV-XVII; depois XIX-XXII e fragmentos separados de 1Q20, mantendo o testemunho escolhido. Balanço final pendente; continuidade autorizada por F32.

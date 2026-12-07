@@ -228,3 +228,69 @@ Acrescentados 34 itens em 29 linhas: X tem 15 ocorrências em 14 linhas; XI, 19 
 | 1QAPGEN-VI-18-1 | VI,18, marcador 1 | N13 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
 | 1QAPGEN-VI-18-2 | VI,18, marcador 2 | N13 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
 | 1QAPGEN-VI-19-1 | VI,19, marcador 1 | N14 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
+
+
+## 1QapGen X-XIV, 06/12/2026
+
+30 marcadores novos em 23 registros: X seis, XI cinco, XII dois, XIII dez, XIV sete. Total atual do livro: 69 marcadores em 57 registros. As 123 marcas de 1QS continuam abertas. Os nomes da genealogia têm também propostas onomásticas pendentes, registradas separadamente abaixo; isso não acrescenta marcadores ao corpo nem declara etimologias.
+
+| ID | Passagem | Notas | Entrega |
+|---|---|---|---|
+| 1QAPGEN-X-2-1 | X,2, marcador 1 | N1 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-X.md) |
+| 1QAPGEN-X-8-1 | X,8, marcador 1 | N2 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-X.md) |
+| 1QAPGEN-X-12-1 | X,12, marcador 1 | N3 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-X.md) |
+| 1QAPGEN-X-12-2 | X,12, marcador 2 | N3 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-X.md) |
+| 1QAPGEN-X-16-1 | X,16, marcador 1 | N6 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-X.md) |
+| 1QAPGEN-X-16-2 | X,16, marcador 2 | N6 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-X.md) |
+| 1QAPGEN-XI-12-1 | XI,12, marcador 1 | N3 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XI.md) |
+| 1QAPGEN-XI-13-1 | XI,13, marcador 1 | N4 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XI.md) |
+| 1QAPGEN-XI-14-1 | XI,14, marcador 1 | N5 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XI.md) |
+| 1QAPGEN-XI-15-1 | XI,15, marcador 1 | N6 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XI.md) |
+| 1QAPGEN-XI-17-1 | XI,17, marcador 1 | N7 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XI.md) |
+| 1QAPGEN-XII-9-1 | XII,9, marcador 1 | N2 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XII.md) |
+| 1QAPGEN-XII-15-1 | XII,15, marcador 1 | N7 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XII.md) |
+| 1QAPGEN-XIII-11-1 | XIII,11, marcador 1 | N3 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XIII.md) |
+| 1QAPGEN-XIII-11-2 | XIII,11, marcador 2 | N3 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XIII.md) |
+| 1QAPGEN-XIII-12-1 | XIII,12, marcador 1 | N3 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XIII.md) |
+| 1QAPGEN-XIII-13-1 | XIII,13, marcador 1 | N4 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XIII.md) |
+| 1QAPGEN-XIII-13-2 | XIII,13, marcador 2 | N4 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XIII.md) |
+| 1QAPGEN-XIII-14-1 | XIII,14, marcador 1 | N5, N6 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XIII.md) |
+| 1QAPGEN-XIII-14-2 | XIII,14, marcador 2 | N5, N6 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XIII.md) |
+| 1QAPGEN-XIII-14-3 | XIII,14, marcador 3 | N5, N6 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XIII.md) |
+| 1QAPGEN-XIII-15-1 | XIII,15, marcador 1 | N7 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XIII.md) |
+| 1QAPGEN-XIII-17-1 | XIII,17, marcador 1 | N9 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XIII.md) |
+| 1QAPGEN-XIV-10-1 | XIV,10, marcador 1 | N2 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XIV.md) |
+| 1QAPGEN-XIV-11-1 | XIV,11, marcador 1 | N2, N3 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XIV.md) |
+| 1QAPGEN-XIV-11-2 | XIV,11, marcador 2 | N2, N3 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XIV.md) |
+| 1QAPGEN-XIV-14-1 | XIV,14, marcador 1 | N5 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XIV.md) |
+| 1QAPGEN-XIV-15-1 | XIV,15, marcador 1 | N5 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XIV.md) |
+| 1QAPGEN-XIV-16-1 | XIV,16, marcador 1 | N6 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XIV.md) |
+| 1QAPGEN-XIV-17-1 | XIV,17, marcador 1 | N6 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XIV.md) |
+
+### Propostas onomásticas para revisão
+
+As 21 formas abaixo não receberam etimologia nem aprovação filológica; as grafias consonantais são as da fonte, incluindo nomes restaurados. Originais e propostas no glossário e notas X N3, XII N3-N6. As buscas OCR sem verbete não foram apresentadas como consulta de verbete. Este registro não é um sistema de validação.
+
+| ID | Original | Proposta | Passagem | Limite |
+|---|---|---|---|---|
+| 1QAPGEN-ONOMA-01 | הוררט | Hurarat (Ararate) | X,12 | busca de entrada própria sem confirmação; topônimo; sentido não estabelecido |
+| 1QAPGEN-ONOMA-02 | שם | Shem (Sem) | XII,10, restaurado | II p. 1590 / PDF 907, שם I; nome pessoal; filho de Noach no verbete, sem etimologia fixada |
+| 1QAPGEN-ONOMA-03 | ארפכשד | Arpakhshad (Arfaxade) | XII,10 | entrada própria não confirmada; nome pessoal; sentido não estabelecido |
+| 1QAPGEN-ONOMA-04 | עילם | Elam (Elão) | XII,11, restaurado | II p. 1084-1085 / PDF 401-402, família e remissões; nome pessoal; não demonstrada etimologia ou identificação geográfica |
+| 1QAPGEN-ONOMA-05 | אשור | Ashur (Assur) | XII,11, parcialmente restaurado | I p. 133 / PDF 149, família aramaica de Assíria; sem entrada pessoal exata; nome pessoal; não equiparado automaticamente ao país |
+| 1QAPGEN-ONOMA-06 | לוד | Lud (Lude) | XII,11 | II p. 695 / PDF 12, homógrafos de Lod/Lydda, sem identidade pessoal demonstrada; nome pessoal; sentido não estabelecido |
+| 1QAPGEN-ONOMA-07 | ארם | Aram (Arã) | XII,11 | I p. 122 / PDF 138, ארם; nome pessoal; filho de Shem no verbete; não convertido em localização moderna |
+| 1QAPGEN-ONOMA-08 | חם | Cham (Cam) | XII,11, restaurado | I p. 475 / PDF 491, חם I; nome pessoal; filho de Noach; não importar para a tradução tradições raciais do dicionário |
+| 1QAPGEN-ONOMA-09 | כוש | Kush (Cuxe) | XII,11, restaurado | I p. 626 / PDF 642, כוש II; nome pessoal; filho de Cham no verbete, sem identificação étnica moderna acrescentada |
+| 1QAPGEN-ONOMA-10 | מצרין | Mitsrayin (Egito) | XII,11, parcialmente restaurado | entrada própria com terminação nun não confirmada; nome da lista; final nun aramaico preservado, sem trocar por Mitsrayim |
+| 1QAPGEN-ONOMA-11 | פוט | Put (Pute) | XII,11 | II p. 1140 / PDF 457, homógrafos e Puti de outros contextos, sem identidade demonstrada; nome pessoal; sentido não estabelecido |
+| 1QAPGEN-ONOMA-12 | כנען | Kenaan (Canaã) | XII,11 | entrada própria não confirmada; nome pessoal; sentido não estabelecido |
+| 1QAPGEN-ONOMA-13 | יפת | Yefet (Jafé) | XII,12 | entrada própria não confirmada; nome citado em שם I; nome pessoal; sem fixar etimologia ou vogais por uma citação |
+| 1QAPGEN-ONOMA-14 | גומר | Gomer (Gômer) | XII,12 | entrada própria não confirmada; nome pessoal; sentido não estabelecido |
+| 1QAPGEN-ONOMA-15 | מגוג | Magog (Magogue) | XII,12 | entrada própria não confirmada; nome pessoal; não atribuir identidade política moderna |
+| 1QAPGEN-ONOMA-16 | מדי | Madai (Madai) | XII,12 | II p. 734 / PDF 51, família, sem sentido pessoal demonstrado; nome pessoal; não substituir por gentílico |
+| 1QAPGEN-ONOMA-17 | יואן | Yawan (Javã) | XII,12 | entrada própria com esta grafia não confirmada; nome pessoal; aleph da fonte conservado, vogais convencionais |
+| 1QAPGEN-ONOMA-18 | תובל | Tuval (Tubal) | XII,12 | entrada própria não confirmada; nome pessoal; sentido não estabelecido |
+| 1QAPGEN-ONOMA-19 | משוך | Meshukh (Meseque) | XII,12 | entrada própria com esta grafia não confirmada; nome pessoal; waw conservado, não normalizar para משך |
+| 1QAPGEN-ONOMA-20 | תירס | Tiras (Tiras) | XII,12 | entrada própria não confirmada; nome pessoal; sentido não estabelecido |
+| 1QAPGEN-ONOMA-21 | לובר | Lubar | XII,13 | entrada própria não confirmada; topônimo; sem localização moderna ou etimologia estabelecidas |

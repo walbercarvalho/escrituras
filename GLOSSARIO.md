@@ -208,3 +208,42 @@ Escolhas e correções:
 | קדישא | aramaico | qaddîšāʾ, convencional | Qaddisha | Santo | II,14 | II p. 1315 / PDF 632, קדיש/קדישא | Título singular divino; não substitui toda ocorrência plural de santos. Grande traduz רבא, adjetivo. |
 
 Aplicação de F10 corrigida nas entregas atuais de II,VI,VII e no HTML; rascunhos independentes preservam a redação anterior como histórico. Não é nova regra editorial nem aprovação de Walber para vocalizações.
+
+
+## 1QapGen X-XIV: propostas e limites, 06/12/2026
+
+Nomes aramaicos desta fonte, com transliteração consonantal na segunda coluna e formas simples de vogais convencionais. Não estão filologicamente aprovados. As entradas próprias não confirmadas ficam como propostas onomásticas; seus sentidos não foram inventados. O localizador em _trabalho/1qapgen-X-XIV-nomes-localizador.json preserva os resultados de busca no OCR, que não provam ausência nem consulta de verbete. As consultas visuais efetivas e seus limites estão na tabela e em XII N4-N5. Nome restaurado não equivale a nome inteiramente conservado.
+
+| Original | Consoantes | Forma no texto | Primeira ocorrência no livro | Consulta Jastrow ou limite | Sentido/limite |
+|---|---|---|---|---|---|
+| הוררט | hwrrṭ | Hurarat (Ararate) | X,12 | busca de entrada própria sem confirmação | topônimo; sentido não estabelecido |
+| שם | šm | Shem (Sem) | XII,10, restaurado | II p. 1590 / PDF 907, שם I | nome pessoal; filho de Noach no verbete, sem etimologia fixada |
+| ארפכשד | ʾrpkšd | Arpakhshad (Arfaxade) | XII,10 | entrada própria não confirmada | nome pessoal; sentido não estabelecido |
+| עילם | ʿylm | Elam (Elão) | XII,11, restaurado | II p. 1084-1085 / PDF 401-402, família e remissões | nome pessoal; não demonstrada etimologia ou identificação geográfica |
+| אשור | ʾšwr | Ashur (Assur) | XII,11, parcialmente restaurado | I p. 133 / PDF 149, família aramaica de Assíria; sem entrada pessoal exata | nome pessoal; não equiparado automaticamente ao país |
+| לוד | lwd | Lud (Lude) | XII,11 | II p. 695 / PDF 12, homógrafos de Lod/Lydda, sem identidade pessoal demonstrada | nome pessoal; sentido não estabelecido |
+| ארם | ʾrm | Aram (Arã) | XII,11 | I p. 122 / PDF 138, ארם | nome pessoal; filho de Shem no verbete; não convertido em localização moderna |
+| חם | ḥm | Cham (Cam) | XII,11, restaurado | I p. 475 / PDF 491, חם I | nome pessoal; filho de Noach; não importar para a tradução tradições raciais do dicionário |
+| כוש | kwš | Kush (Cuxe) | XII,11, restaurado | I p. 626 / PDF 642, כוש II | nome pessoal; filho de Cham no verbete, sem identificação étnica moderna acrescentada |
+| מצרין | mṣryn | Mitsrayin (Egito) | XII,11, parcialmente restaurado | entrada própria com terminação nun não confirmada | nome da lista; final nun aramaico preservado, sem trocar por Mitsrayim |
+| פוט | pwṭ | Put (Pute) | XII,11 | II p. 1140 / PDF 457, homógrafos e Puti de outros contextos, sem identidade demonstrada | nome pessoal; sentido não estabelecido |
+| כנען | knʿn | Kenaan (Canaã) | XII,11 | entrada própria não confirmada | nome pessoal; sentido não estabelecido |
+| יפת | ypt | Yefet (Jafé) | XII,12 | entrada própria não confirmada; nome citado em שם I | nome pessoal; sem fixar etimologia ou vogais por uma citação |
+| גומר | gwmr | Gomer (Gômer) | XII,12 | entrada própria não confirmada | nome pessoal; sentido não estabelecido |
+| מגוג | mgwg | Magog (Magogue) | XII,12 | entrada própria não confirmada | nome pessoal; não atribuir identidade política moderna |
+| מדי | mdy | Madai (Madai) | XII,12 | II p. 734 / PDF 51, família, sem sentido pessoal demonstrado | nome pessoal; não substituir por gentílico |
+| יואן | ywʾn | Yawan (Javã) | XII,12 | entrada própria com esta grafia não confirmada | nome pessoal; aleph da fonte conservado, vogais convencionais |
+| תובל | twbl | Tuval (Tubal) | XII,12 | entrada própria não confirmada | nome pessoal; sentido não estabelecido |
+| משוך | mšwk | Meshukh (Meseque) | XII,12 | entrada própria com esta grafia não confirmada | nome pessoal; waw conservado, não normalizar para משך |
+| תירס | tyrs | Tiras (Tiras) | XII,12 | entrada própria não confirmada | nome pessoal; sentido não estabelecido |
+| לובר | lwbr | Lubar | XII,13 | entrada própria não confirmada | topônimo; sem localização moderna ou etimologia estabelecidas |
+
+| Original | Língua | Transliteração | Forma no texto | Sentido | Ocorrência | Consulta e limite |
+|---|---|---|---|---|---|---|
+| רוחי | aramaico | rûḥê, convencional | ruche | ventos de, plural construto | XIII,16 | Jastrow II p. 1458 / PDF 775, רוח/רוחא e vento/espírito; não comprova isoladamente a vocalização do construto. Distinto de ruchot hebraico. |
+
+אל עליון: El Elyon em XII,17 conserva a grafia da fórmula, em vez de trocar para אלהא עליא/Elaha Ilaya; segue as formas já registradas, com família עליון consultada em Jastrow II p. 1082-1083 / PDF 399-400. A expressão é usada em texto aramaico com esses títulos preservados. קדישא e מרה seguem Qaddisha e Mareh.
+
+Outras escolhas: כפר, fazer expiação, X,13, Jastrow I p. 661-662 / PDF 677-678; קטר, fazer fumegar, X,14-17, II p. 1352-1353 / PDF 669-670; שפנינא, rola, X,15, II p. 1618 / PDF 935; סולת, farinha fina, X,16, II p. 998 / PDF 315; תוב, voltei [?]/novamente, XI,13, II p. 1649-1650 / PDF 966-967; צדיתא, desolação, XII,9, II p. 1262 / PDF 579; רגלא, festa, XII,14, II p. 1449 / PDF 766; חספיא, cacos/barro, XIII,9, I p. 489 / PDF 505; סוף, consumir/cessar [?], XIII,11-12, II p. 967 / PDF 284; שען, horas [?], XIII,13, II p. 1609,1613 / PDF 926,930; עפי, ramos, XIII,13, II p. 1099 / PDF 416; סגי, família de abundância [?] para משגית, XIII,14, II p. 954-955 / PDF 271-272, sem entrada exata da forma; חלפא/חלפתא, broto [?], XIV,10-15, alternativa salgueiro, I p. 472 / PDF 488; אעא, madeira [?], XIV,11, I p. 99 / PDF 115; שמאל, esquerda [?], XIV,17, II p. 1591 / PDF 908, com norte do apoio em nota.
+
+Sem confirmação de verbete exato: נשיפא e פילא, pura [?]/misturada [?], X,16; כומרא, jarro [?], XII,15. As buscas negativas e as interpretações contextuais estão nas notas; não foram declaradas definições comprovadas do Jastrow.

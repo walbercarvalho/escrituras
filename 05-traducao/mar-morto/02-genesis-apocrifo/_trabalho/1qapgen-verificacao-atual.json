@@ -35,6 +35,41 @@
       "notas": 6,
       "marcadores": 0,
       "registros_com_duvida": 0
+    },
+    "X": {
+      "registros": 15,
+      "com_palavras": 14,
+      "notas": 8,
+      "marcadores": 6,
+      "registros_com_duvida": 4
+    },
+    "XI": {
+      "registros": 10,
+      "com_palavras": 8,
+      "notas": 8,
+      "marcadores": 5,
+      "registros_com_duvida": 5
+    },
+    "XII": {
+      "registros": 17,
+      "com_palavras": 13,
+      "notas": 11,
+      "marcadores": 2,
+      "registros_com_duvida": 2
+    },
+    "XIII": {
+      "registros": 12,
+      "com_palavras": 10,
+      "notas": 11,
+      "marcadores": 10,
+      "registros_com_duvida": 6
+    },
+    "XIV": {
+      "registros": 11,
+      "com_palavras": 9,
+      "notas": 8,
+      "marcadores": 7,
+      "registros_com_duvida": 6
     }
   },
   "html_original_portugues_e_notas_exatos": true,

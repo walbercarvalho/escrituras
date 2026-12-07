@@ -1,0 +1,120 @@
+{
+  "material": "Gênesis Apócrifo",
+  "testemunho": "1QapGen ar",
+  "coluna": "XI",
+  "paginas_pdf": [
+    59
+  ],
+  "linhas": [
+    {
+      "numero": "1",
+      "original": "[…] אנה נוח הוית בתרע תיבותא …",
+      "analise": "אנה נוח הוית בתרע תיבותא: eu Noach estava à porta da arca; תיבותא inclui yod elevado em PDF 59. Não deixar a letra no fim de X.",
+      "portugues": "[...] eu, Noach, estava à porta da arca [...]"
+    },
+    {
+      "numero": "2-10",
+      "original": "[…]…[…]",
+      "analise": "2-10: intervalo sem palavra traduzível, não nove versos recompostos.",
+      "portugues": "[...]"
+    },
+    {
+      "numero": "11",
+      "original": "[אדין אנ]ה נוח נפקת והלכת בארעא לאורכהא ולפותיהא […]",
+      "analise": "[אדין אנה] נוח נפקת והלכת: então eu parcialmente restaurado, Noach saí e andei, dois perfeitos1; בארעא לאורכהא ולפותיהא: na terra por comprimento/largura. Não completar viagem específica.",
+      "portugues": "[Então eu], Noach, saí e andei pela terra, por seu comprimento e por sua largura [...]"
+    },
+    {
+      "numero": "12",
+      "original": "… עליהא עדן בעליהון ובאנבהון וארעא כולהא מליא דתא ועשב ועבור אדין ברכת למרה",
+      "analise": "עליהא עדן בעליהון ובאנבהון: sobre ela, deleite/embelezar, folhas/frutos deles, ligação truncada; וארעא כולהא מליא דתא ועשב ועבור: terra cheia de vegetação, erva e cereal; ברכת למרה: abençoei a seu Senhor, título.",
+      "portugues": "[...] sobre ela, deleite [?] em suas folhas e em seus frutos; e a terra inteira cheia de vegetação, erva e cereal. Então abençoei a Mareh (מרה, Senhor de)"
+    },
+    {
+      "numero": "13",
+      "original": "[…]… לעלם הוא ולה תשבחתא ותבת וברכת די רחם על ארעא ודי אעדי ואבד מנהא",
+      "analise": "לעלם הוא ולה תשבחתא: eternamente ele, e a ele o louvor, orações nominais sem verbo; ותבת וברכת: voltei e abençoei, תוב perfeito1; רחם על ארעא: teve compaixão da terra; אעדי ואבד: removeu e destruiu, temas causativos.",
+      "portugues": "[...] para sempre ele [é], e a ele o louvor; e voltei [?] e abençoei, porque teve compaixão da terra e porque removeu e destruiu dela"
+    },
+    {
+      "numero": "14",
+      "original": "כול עבדי חמסא ורשעא ושקרא ופלט … בדילה vacat",
+      "analise": "כול עבדי חמסא ורשעא ושקרא: todos os praticantes de violência, perversidade e mentira; ופלט...בדילה: livrou por causa dele, referente não nomeado por memória.",
+      "portugues": "todos os praticantes de violência e perversidade e mentira; e livrou [...] por causa dele [?]."
+    },
+    {
+      "numero": "15",
+      "original": "… מלל עמי ולי אמר אל תדחל יא נוח עמך אנה ועם בניך די להון כואתך לעלמים",
+      "analise": "מלל עמי ולי אמר: falou comigo e me disse; אל תדחל: imperativo negativo não temas; עמך אנה ועם בניך: contigo eu, e filhos teus; די להון כואתך: que a eles como tu, ligação que exige consulta. Não substituir por descendentes infinitos.",
+      "portugues": "[...] falou comigo e a mim disse: “Não temas, ó Noach; contigo [estou] eu, e com teus filhos que [serão] como tu [?], para as eternidades."
+    },
+    {
+      "numero": "16",
+      "original": "… ארעא ושלט בכולהון …יהא ובמדבריהא ובטוריהא ובכול די בהון והא אנה",
+      "analise": "ארעא ושלט בכולהון: terra, governa sobre todos, possível imperativo; ובמדבריהא ובטוריהא: desertos/montes e tudo neles; והא אנה: eis eu continua em 17.",
+      "portugues": "[...] terra, e governa sobre todos [...] seus desertos e suas montanhas e tudo que neles [está]. E eis, eu"
+    },
+    {
+      "numero": "17",
+      "original": "יהב לך ולבניך כולא למאכל בירקא ועשבא די ארעא ברם כול דם לא תאכלון אימתכון ודחלתכון",
+      "analise": "יהב לך ולבניך כולא למאכל: dou a ti e teus filhos tudo para alimento; בירקא ועשבא: com verduras/como verduras e erva, ב ambíguo; ברם כול דם לא תאכלון: mas nenhum sangue comereis, segunda pessoa plural; אימתכון ודחלתכון: vosso terror/vosso temor, não completar verbo da sequência.",
+      "portugues": "dou a ti e a teus filhos tudo como alimento, com [?] as verduras e a erva da terra. Mas nenhum sangue comereis. Vosso terror e vosso temor"
+    },
+    {
+      "numero": "18-24",
+      "original": "[…]…",
+      "analise": "18-24: intervalo final de lacuna, explicitado na imagem mesmo sem texto no agrupamento preliminar.",
+      "portugues": "[...]"
+    }
+  ],
+  "estado": "rascunho conferido contra o aramaico e comparado posteriormente com apoio; revisão futura, verificação onomástica e aprovação pendentes",
+  "fonte": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+  "paginas_impressas": [
+    34
+  ],
+  "notas": [
+    {
+      "id": "N1",
+      "linhas": "1-10",
+      "texto": "תיבותא em 1 inclui yod elevada no PDF 59; não é letra perdida no fim de X. À porta da arca, sem localização acrescentada. 2-10: intervalo sem palavras traduzíveis."
+    },
+    {
+      "id": "N2",
+      "linhas": "11",
+      "texto": "[אדין אנה] tem restauração parcial de eu, representada por [Então eu]. Saí e andei são dois perfeitos distintos. Comprimento e largura não autorizam reconstruir itinerário perdido."
+    },
+    {
+      "id": "N3",
+      "linhas": "12",
+      "texto": "עליהא, sobre ela, não identifica antecedente perdido. עדן: deleite [?], família de prazer, Jastrow II p. 1045 / PDF 362; a construção nominal com folhas/frutos continua fragmentária. עלא, folha, Jastrow II p. 1080 / PDF 397, consulta anterior da família; não interpretar todos os על como preposição. דתא, עשב, עבור: vegetação, erva, cereal, três termos mantidos. Mareh com complemento perdido permanece incompleto na passagem seguinte."
+    },
+    {
+      "id": "N4",
+      "linhas": "13",
+      "texto": "ותבת foi conservado voltei [?], mas também pode ser advérbio verbal de repetição, voltei a/novamente. Jastrow II p. 1649-1650 / PDF 966-967, תוב, retornar e novamente. O inglês expressa voltei a abençoar; não se afirmou deslocamento geográfico. Orações nominais ele [é] e a ele o louvor não foram fundidas. Removeu e destruiu conservados como dois verbos."
+    },
+    {
+      "id": "N5",
+      "linhas": "14",
+      "texto": "בדילה: por causa dele [?]. O referente está perdido: pode remeter a Noach ou outro antecedente; o inglês também deixa pronome. Não se resolveu a referência por doutrina. רשעא, perversidade, segue Jastrow II p. 1501 / PDF 818; o verbo livrar não apaga os três grupos de conduta."
+    },
+    {
+      "id": "N6",
+      "linhas": "15-16",
+      "texto": "להון כואתך: [serão] como tu [?], futuro/contexto e forma pronominal ainda discutíveis. Jastrow I p. 626 / PDF 642, כוות, como/semelhante a, documenta a família, não toda a sequência qumrânica. [Estou]/[serão] são suplementos portugueses. שלט em 16 foi entendido como imperativo governa; objeto preservado sem completar a palavra rompida antes de desertos."
+    },
+    {
+      "id": "N7",
+      "linhas": "17-24",
+      "texto": "בירקא: com [?] as verduras, podendo admitir leitura comparativa/locativa ou alimento entre vegetação; a frase perdida impede fixar o alcance. O apoio adota comer das verduras, sem validar automaticamente a sintaxe. Mas nenhum sangue comereis mantém a proibição absoluta, sem harmonização. Vosso terror e vosso temor ficam sem verbo, que não foi recomposto. 18-24: intervalo de lacuna na imagem, recuperado como registro onde o agrupamento preliminar tinha texto vazio."
+    },
+    {
+      "id": "N8",
+      "linhas": "1-24",
+      "texto": "06/12/2026. Imagem aramaica p. 34 / PDF 59 relida, com yod elevada de 1. Apoio p. 35 / PDF 60, segmento XI, aberto após o rascunho independente. Verificadas fronteiras de linhas e intervalos. Sem colação com outro testemunho; o discurso não foi completado por memória de Gênesis."
+    }
+  ],
+  "apoio_paginas_pdf": [
+    60
+  ]
+}

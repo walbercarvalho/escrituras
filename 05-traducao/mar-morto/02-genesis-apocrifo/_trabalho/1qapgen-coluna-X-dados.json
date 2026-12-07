@@ -1,0 +1,153 @@
+{
+  "material": "Gênesis Apócrifo",
+  "testemunho": "1QapGen ar",
+  "coluna": "X",
+  "paginas_pdf": [
+    57,
+    59
+  ],
+  "linhas": [
+    {
+      "numero": "1",
+      "original": "רבא vacat באדין … כולא די בני מן …[…]",
+      "analise": "רבא: grande, adjetivo de referente perdido; באדין então, כולא tudo, די בני מן relativo filhos de..., não inventar oração na lacuna.",
+      "portugues": "grande. Então [...] tudo que os filhos de [...]"
+    },
+    {
+      "numero": "2",
+      "original": "לנוח …[…]",
+      "analise": "לנוח: a Noach, nome próprio, ou infinitivo repousar da família נוח; referente perdido exige nota.",
+      "portugues": "a Noach [?] [...]"
+    },
+    {
+      "numero": "3",
+      "original": "בליליא …[…]",
+      "analise": "בליליא: de/noite, nome enfático com preposição ב. Não determinar uma noite histórica pela narrativa conhecida.",
+      "portugues": "de noite [...]"
+    },
+    {
+      "numero": "4-7",
+      "original": "…[…]",
+      "analise": "4-7: intervalo de vestígios sem palavra traduzível.",
+      "portugues": "[...]"
+    },
+    {
+      "numero": "8",
+      "original": "… והללו ושבחו …",
+      "analise": "והללו ושבחו: dois imperativos masculinos plurais, louvai e exaltai, famílias הלל e שבח. Não fundir ações.",
+      "portugues": "[...] e louvai e exaltai [?] [...]"
+    },
+    {
+      "numero": "9",
+      "original": "… כולכון למרכון …",
+      "analise": "כולכון למרכון: todos vós, ao vosso Senhor, מר com sufixo plural. Título divino terá forma do glossário, sufixo expresso em português.",
+      "portugues": "[...] todos vós, ao vosso Mareh (מרכון, Senhor de vós) [...]"
+    },
+    {
+      "numero": "10",
+      "original": "למלך כול עלמיא לעלם ולעד עד כול עלמים vacat",
+      "analise": "למלך כול עלמיא לעלם ולעד עד כול עלמים: ao Rei de todas as eternidades, repetição de duração; מלך é título preservado Melekh. Não eliminar dupla construção até/para sempre.",
+      "portugues": "ao Melekh (מלך, Rei) de todas as eternidades, para sempre e perpetuamente, até todas as eternidades."
+    },
+    {
+      "numero": "11",
+      "original": "באדין … ונסב מן …",
+      "analise": "באדין ונסב מן: então e tomou de, נסב Peal perfeito3; sujeito e objeto não conservados.",
+      "portugues": "Então [...] e tomou de [...]"
+    },
+    {
+      "numero": "12",
+      "original": "…[…]תבותא נחת חד מן טורי הוררט ונור עלמא",
+      "analise": "תבותא נחת חד מן טורי הוררט: arca, desceu um de montes de Hurarat, relação com um incompleta; ונור עלמא: e fogo eterno ou fogo do mundo. Não substituir pelo nome moderno Ararate sem indicar nome tradicional.",
+      "portugues": "[...] a arca pousou [?] [sobre] um dos montes de Hurarat (Ararate), e fogo eterno [?]"
+    },
+    {
+      "numero": "13",
+      "original": "…[… ]ועל כול ארעא כולהא כפרת …",
+      "analise": "ועל כול ארעא כולהא כפרת: e por toda a terra inteira fiz expiação, כפר perfeito1. Preserve redundância toda/inteira.",
+      "portugues": "[...] e por toda a terra inteira fiz expiação [...]"
+    },
+    {
+      "numero": "14",
+      "original": "[…]… לקדמין …[…]… ותרבא על נורא אקטרת ותניאנא …",
+      "analise": "לקדמין: primeiro; ותרבא על נורא אקטרת: e a gordura sobre fogo fiz fumegar, קטר causativo1; ותנינא: e segundo, ordinal. Aleph menor pertence a לאיסוד de 15, não a 14.",
+      "portugues": "[...] primeiro [...] e a gordura no fogo fiz fumegar; e, segundo, [...]"
+    },
+    {
+      "numero": "15",
+      "original": "… דמהון לאיסוד מדבחא … וכול בשרהון על מדבחא אקטרת ותליתי לבני שפנינא",
+      "analise": "דמהון לאיסוד מדבחא: sangue deles na base do altar, a consultar; וכול בשרהון sobre altar fiz fumegar, carnes deles; ותליתי לבני שפנינא: e terceiro para filhotes de rolas, não verbo pendurar. Não inventar número de aves.",
+      "portugues": "[...] o sangue deles, à base do altar [...] e toda a carne deles sobre o altar fiz fumegar; e, terceiro, os filhotes de rolas"
+    },
+    {
+      "numero": "16",
+      "original": "… על מדבחא קרבנא …הון עליה יהבת סולת נשיפא פילא במשח עם לבונא למנחא",
+      "analise": "קרבנא, oferta; עליה יהבת: sobre ele dei; סולת נשיפא פילא במשח: farinha fina, seca/umedecida? dois qualificadores a consultar; עם לבונא למנחא: com incenso para oferta/oblação. Não pressupor nomes de rito hebraico sem fonte.",
+      "portugues": "[...] sobre o altar, oferta [...] deles; sobre ela pus farinha fina, pura [?], misturada [?] com óleo, junto com incenso, como oferta de alimento,"
+    },
+    {
+      "numero": "17",
+      "original": "… בכלהון מלחא הוית יהב ורח מקטורתי ל[ש]מיא סלק vacat",
+      "analise": "בכלהון מלחא הוית יהב: em todos eles sal eu estava dando, perífrase1; ורח מקטורתי לשמיא סלק: aroma de minha queima aos céus subiu, סלק perfeito3; shin parcialmente restaurado.",
+      "portugues": "[...] em todos eles sal eu punha, e o aroma da minha queima a [shamayin] ([ש]מיא, céus) subiu."
+    },
+    {
+      "numero": "18",
+      "original": "באדין עליא …[…]",
+      "analise": "באדין עליא: então Ilaya; verbo perdido. Yod pequeno da extração pertence a תיבותא em XI,1, não a esta linha.",
+      "portugues": "Então Ilaya (עליא, Altíssimo) [...]"
+    }
+  ],
+  "estado": "rascunho conferido contra o aramaico e comparado posteriormente com apoio; revisão futura, verificação onomástica e aprovação pendentes",
+  "fonte": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+  "paginas_impressas": [
+    32,
+    34
+  ],
+  "notas": [
+    {
+      "id": "N1",
+      "linhas": "1-3",
+      "texto": "Fragmentos, sem recompor o que veio antes de grande. בני pode filhos de ou meus filhos conforme a segmentação; conservada a construção de filhos de, sem suprir meu. לנוח, a Noach [?], pode também admitir ligação com repousar em outra sintaxe. Noach segue o nome de V,29, Jastrow II p. 893 / PDF 210; a consulta do nome não decide o referente desta linha."
+    },
+    {
+      "id": "N2",
+      "linhas": "4-11",
+      "texto": "4-7: intervalo sem palavras. הללו ושבחו, 8: formas podem ser imperativos plurais ou perfeitos de terceira pessoa. Lamentação não foi inventada. Mantidos louvai e exaltai [?], em relação possível com todos vós de 9; inglês escolhe passado. Jastrow I p. 353 / PDF 369, הלל, louvar, não decide o tempo sem contexto. מרכון, vosso Senhor: Mareh é a forma portuguesa da família מר, Jastrow II p. 834 / PDF 151; sufixo plural expresso em vosso. Melekh em 10 segue II,4, Jastrow II p. 791 / PDF 108. Não eliminadas as expressões repetidas de duração."
+    },
+    {
+      "id": "N3",
+      "linhas": "12",
+      "texto": "נחת: Jastrow II p. 897 / PDF 214, aramaico descer. Pousou [?] é proposta contextual para a arca e os montes; [sobre] é suplemento, não preposição conservada. Morfologia e construção ficam abertas. Hurarat, הוררט, hwrrṭ em consoantes, com vogais convencionais e Ararate como nome tradicional; busca no índice do Jastrow sem entrada própria confirmada. Não identificada montanha moderna nem etimologia. נור עלמא admite fogo eterno [?] ou fogo do mundo; עלמא, mundo/eternidade, Jastrow II p. 1084-1085 / PDF 401-402. A hipótese temporal do apoio foi mantida sem eliminar a alternativa do construto."
+    },
+    {
+      "id": "N4",
+      "linhas": "13",
+      "texto": "כפרת, primeira pessoa, fiz expiação por toda a terra inteira. Jastrow I p. 661-662 / PDF 677-678, כפר: expiar e formas aramaicas. Toda/inteira conserva a redundância. Não se explicitou pecados nem rito ausente na linha."
+    },
+    {
+      "id": "N5",
+      "linhas": "14-15",
+      "texto": "אקטרת é causativo de קטר: fiz fumegar, Jastrow II p. 1352-1353 / PDF 669-670, queimar/fazer subir fumaça ou incenso. Aves e gordura não foram transformadas em incenso material. O א elevado de PDF 57 integra לאיסוד em 15, não a linha 14; normalização registrada, sem duplicação. ותנינא e ותליתי são segundo/terceiro, não pendurei. בני שפנינא: filhotes de rolas, Jastrow II p. 1618 / PDF 935, שפנינא, rola. Não acrescentado número de aves."
+    },
+    {
+      "id": "N6",
+      "linhas": "16",
+      "texto": "סולת: farinha fina, Jastrow II p. 998 / PDF 315, סולת e aramaico סולתא. נשיפא e פילא têm propostas pura [?] e misturada [?] em óleo, ainda sem verbetes exatos confirmados. Buscas visuais Jastrow II p. 939-940 / PDF 256-257, e p. 1182,1184 / PDF 499,501, não confirmam os dois qualificadores; as entradas vistas são outras. O contexto farinha/óleo e o apoio favorecem mistura, sem validar a formação. O português mantém dois qualificadores, em vez de omitir um deles. Oferta de alimento distingue מנחא de קרבנא, oferta geral; não se impôs terminologia hebraica de outro testemunho."
+    },
+    {
+      "id": "N7",
+      "linhas": "17-18",
+      "texto": "הוית יהב é perífrase: eu punha sal, não ação isolada reduzida sem nota. מקטורתי: minha queima, família קטר, não novo objeto de incenso. ל[ש]מיא restaura somente shin: [shamayin] indica perda parcial, e o original em parênteses conserva [ש]מיא; forma aramaica enfática, Jastrow II p. 1595 / PDF 912. A yod menor de PDF 59 integra תיבותא em XI,1, retirada de X,18. Ilaya segue o título de II,4; nenhum verbo foi criado após então."
+    },
+    {
+      "id": "N8",
+      "linhas": "1-18",
+      "texto": "06/12/2026. Aramaico p. 32 / PDF 57 relido; recorte ampliado inclui inserção de 15. Apoio p. 33 / PDF 58, somente X, aberto depois do rascunho independente. Revistos pousou e a ambiguidade temporal de 8, limites das restaurações e letras elevadas. Não feita colação de outro testemunho; não completado o sacrifício com Gênesis."
+    }
+  ],
+  "apoio_paginas_pdf": [
+    58,
+    60
+  ]
+}

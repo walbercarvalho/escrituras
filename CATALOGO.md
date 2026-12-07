@@ -347,3 +347,6 @@ Camada extraída serve para localizar; a consulta linguística foi feita nas ima
 
 
 Atualização de 1QapGen em 06/12/2026, lote V-VII: cinco colunas conferidas em rascunho, I-II,V-VII, 100 registros (87 com palavras), 69 notas e 39 dúvidas abertas. HTML parcial na pasta do material; próxima unidade X. As indicações anteriores de I-II são registros históricos, não o estado final do livro. Jastrow I-II disponível e usado nas consultas documentadas.
+
+
+Atualização de 1QapGen em 06/12/2026, lote X-XIV: dez colunas conferidas em rascunho, I-II,V-VII,X-XIV. São 165 registros (141 com palavras), 115 notas e 69 marcas de dúvida em 57 registros. Há propostas onomásticas separadas para revisão. HTML parcial atualizado; próxima unidade XV. Revisão futura e aprovação pendentes. As contagens anteriores são históricas.

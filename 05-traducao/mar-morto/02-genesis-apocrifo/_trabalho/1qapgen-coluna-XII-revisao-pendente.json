@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1QAPGEN-XII-9-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XII",
+    "linha": "9",
+    "ocorrencia": 1,
+    "original": "[…] ארו צדיתא הואת שגיא בארעא ויל[ידו ]ל[… ב]נן מן בתר מבולא",
+    "proposta_portuguesa": "[...] Eis, a desolação [era] grande na terra, e [geraram] [...] [filhas] [?] depois do dilúvio.",
+    "notas": [
+      "N2"
+    ],
+    "motivo": "Hurarat segue X,12; não nova identificação geográfica. Partes baixas desta montanha conserva o plural שפולי e o singular טורא. צדיתא, desolação, Jastrow II p. 1262 / PDF 579, צדא e צדיאתא/צדיותא, desolar/desolação. Em 9, verbo de gerar e filhas são parcialmente restaurados: [geraram] [...] [filhas] [?] mantém o nexo truncado e a voz em aberto; o apoio prefere nascimento passivo.",
+    "estado": "revisão futura em outro projeto; não validado"
+  },
+  {
+    "id": "1QAPGEN-XII-15-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XII",
+    "linha": "15",
+    "ocorrencia": 1,
+    "original": "[…]… די כרמי כומרא דן פתחת ושרית למשתיה ביום חד לשתא חמישיתא",
+    "proposta_portuguesa": "[...] de minha vinha este jarro [?] abri, e comecei a beber no dia um do quinto ano.",
+    "notas": [
+      "N7"
+    ],
+    "motivo": "רגלא: festa, Jastrow II p. 1449 / PDF 766, רגל/רגלא, pé e festa/peregrinação. Não determinado o mês ou o nome da primeira festa por paralelo bíblico. כומרא, jarro [?], revisa a preservação inicial kumra: contexto abri/bebi favorece recipiente, como o apoio, mas as imagens de Jastrow I p. 646-647 / PDF 662-663, כמר e remissões, não confirmaram a entrada exata nesse sentido. Limite mantido em vez de declarar confirmação inexistente. A yod elevada integra למשתיה, beber, retirada da posição isolada anterior de 15.",
+    "estado": "revisão futura em outro projeto; não validado"
+  }
+]
