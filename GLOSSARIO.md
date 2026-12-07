@@ -167,3 +167,44 @@ Dicionário: Jastrow, 1903. As páginas abaixo são impressas e PDF. As formas s
 | פרוין | prwyn, consoantes | Parwayin [?] | designação geográfica não identificada | II,23 | II p. 1221 / PDF 538, sem verbete exato | Vogais e localização abertas; não associar silenciosamente a um lugar moderno. |
 
 Escolhas contextuais: נצבתא, plantação [?], I,1, e נצבת, plantação, II,15, Jastrow II p. 927 / PDF 244; רז/רזא, mistério, I,2-3, II p. 1464 / PDF 781; רשעא, perversidade, I,2, II p. 1501 / PDF 818; קצת, fim [?], I,10, II p. 1409 / PDF 726; שלה, tranquilidade/descanso [?], I,26, II p. 1582-1583 / PDF 899-900; נחת, descer [?], I,27, II p. 897 / PDF 214; נדן, bainha [?], II,10, II p. 879 / PDF 196; רטת, corri [?], II,19, família רהט, II p. 1454 / PDF 771; retirada a associação inicial com רטט/tremer; רט, correu, II,22, família רהט, II p. 1454 / PDF 771, sem entrada própria da grafia breve. Ver notas para alternativas e morfologia. Os sentidos permanecem dependentes do contexto.
+
+
+## 1QapGen V-VII, 06/12/2026
+
+Propostas em uso no rascunho. Vogais convencionais não equivalem a vogais conservadas no manuscrito. Análise inicial e primeiro rascunho preservam hipóteses depois corrigidas; as notas finais registram o estado atual.
+
+| Original | Língua | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta Jastrow | Limite |
+|---|---|---|---|---|---|---|---|
+| נוח | aramaico | nwḥ, consoantes; Nôaḥ convencional | Noach (Noé) | nome pessoal | V,29 | II p. 893 / PDF 210, נח, Noah | Grafia da fonte com waw. A entrada não comprova a vocalização nem um jogo etimológico nesta passagem. Cabeçalho ainda [?]. |
+| אמזרע | aramaico | ʾmzrʿ, consoantes | Amizra (Emzara) | nome feminino, sentido não estabelecido | VI,7 | I p. 74 / PDF 90, busca visual sem verbete próprio | Nenhuma etimologia fixada. Apoio usa Amzara; a proposta não foi validada por isso. |
+| עירא; עיריא | aramaico | ʿîrāʾ; ʿîrayyāʾ, convencionais | ir; irin | vigilante; vigilantes | VI,13; VII,2, como variantes de II,1 | II p. 1075 / PDF 392, עיר, guardião/anjo | Singular e plural enfático da família já registrada; sem identificar sua natureza por uma tradição posterior. |
+
+Escolhas e correções:
+
+- דמא/דמה, assemelhar-se, V,5, I p. 313 / PDF 329. Corrige uma primeira leitura nominal.
+- נור, fogo [?], V,13, II p. 890 / PDF 207; chama é alternativa do apoio, não expandida para doutrina.
+- עלמא, eternidade [?], V,17; em outros contextos mundo, II p. 1085 / PDF 402. Contexto fragmentário não decide a sintaxe.
+- עול, injustiça, VI,1, II p. 1050 / PDF 367, distinto do homógrafo infante. Não reutilizar automaticamente uma hipótese de infância.
+- כור, cadinho [?], VI,1, I p. 625 / PDF 641; metáfora da gestação, ventre em nota.
+- יעא, brotar, VI,1, I p. 583 / PDF 599; substitui a hipótese destinar.
+- יובלין, jubileus, VI,10, I p. 567 / PDF 583; sem calcular anos não expressos.
+- ציר, mensageiro, VI,13, II p. 1281 / PDF 598; ב é preposição, não parte de um termo betsir. Corrigida essa preservação provisória.
+- משלחת, missão [?], VI,13.15, II p. 855 / PDF 172; enviado/delegação é alternativa contextual.
+- שבועין, semanas [?], VI,18, II p. 1510 / PDF 827; setênios continua alternativa, sem transferir a cronologia de 1QS.
+- סתם, selar, VI,18, II p. 1031-1032 / PDF 348-349; objeto perdido mantém [?].
+- שפי/קוה, ficar tranquilo [?] / esperar, VI,19, II p. 1615 / PDF 932 e p. 1326 / PDF 643; relação do primeiro verbo com sangue continua aberta.
+- מזלת, constelações, VII,2, II p. 755 / PDF 72; não sorte neste elenco celeste.
+- שלם, retribuir, VII,5, II p. 1584-1585 / PDF 901-902; contraparte perdida, não completar pagamento.
+- צוח/צווח, clamar, VII,7, II p. 1266 / PDF 583. O original ואציחת contém ח e não é ואצית, ouvir; corrigida a primeira hipótese.
+
+אוחת de VI,3 não recebeu confirmação em verbete exato: se apressou [?], buscas negativas e limite nas notas. Nomes e formas anteriores, shamayin, Ilaya e Mareh, mantidos sem nova grafia. A inserção רטת de II continua corrigida para corri em 19, não treme em 17.
+
+
+### Títulos divinos de 1QapGen: aplicação de F10
+
+| Original | Língua | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta Jastrow | Limite |
+|---|---|---|---|---|---|---|---|
+| מלך | aramaico | mlk, consoantes; melekh convencional | Melekh | Rei | II,4 | II p. 791 / PDF 108, מלך e formas aramaicas מלכא/מלכין | Forma consonantal sem aleph final; não substituída por Malka. Vogais da forma simples são convencionais. |
+| קדישא | aramaico | qaddîšāʾ, convencional | Qaddisha | Santo | II,14 | II p. 1315 / PDF 632, קדיש/קדישא | Título singular divino; não substitui toda ocorrência plural de santos. Grande traduz רבא, adjetivo. |
+
+Aplicação de F10 corrigida nas entregas atuais de II,VI,VII e no HTML; rascunhos independentes preservam a redação anterior como histórico. Não é nova regra editorial nem aprovação de Walber para vocalizações.

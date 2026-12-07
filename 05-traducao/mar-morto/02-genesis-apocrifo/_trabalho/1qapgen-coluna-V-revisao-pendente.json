@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1QAPGEN-V-1-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "V",
+    "linha": "1",
+    "ocorrencia": 1,
+    "original": "וכתב …[…]",
+    "proposta_portuguesa": "e escreveu [?] [...]",
+    "notas": [
+      "N1"
+    ],
+    "motivo": "כתב pode ser forma verbal ou nominal; escreveu [?] em 1, sem sujeito recomposto. Nomes de II mantidos, sem repetir formas tradicionais. Menino este atravessa 2-3; a negação parcialmente restaurada opõe filhos de shamayin a Lemekh. Não completados os elos perdidos de III-IV.",
+    "estado": "revisão futura em outro projeto; não validado"
+  },
+  {
+    "id": "1QAPGEN-V-7-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "V",
+    "linha": "7",
+    "ocorrencia": 1,
+    "original": "חזוה דחל למך ברך … […]",
+    "proposta_portuguesa": "Lemekh, teu filho, temeu seu aspecto [?] [...]",
+    "notas": [
+      "N4"
+    ],
+    "motivo": "חזוה é aspecto/visão com sufixo. דחל é Peal, não causativo explícito: corrigido assustou para temeu, com objeto antecipado no original e ordem portuguesa ajustada para evitar ambiguidade de sujeito. O nexo continua [?]. Jastrow I p. 292 / PDF 308, דחל, temer.",
+    "estado": "revisão futura em outro projeto; não validado"
+  },
+  {
+    "id": "1QAPGEN-V-8-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "V",
+    "linha": "8",
+    "ocorrencia": 1,
+    "original": "בקושט מהימן די … vacat […]",
+    "proposta_portuguesa": "em verdade fiel [?], que [...]",
+    "notas": [
+      "N5"
+    ],
+    "motivo": "קושט מהימן: em verdade fiel [?] conserva a qualificação sem transformá-la em simples reforço. Jastrow I p. 77-78 / PDF 93-94, família אמן: firme, confiável, confiar. Não confirma isoladamente a expressão qumrânica inteira. קושטא em II p. 1344 / PDF 661.",
+    "estado": "revisão futura em outro projeto; não validado"
+  },
+  {
+    "id": "1QAPGEN-V-12-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "V",
+    "linha": "12",
+    "ocorrencia": 1,
+    "original": "לאנפוהי נסבא בי ודנחא עינוהי כש[משא …]",
+    "proposta_portuguesa": "seu rosto ergueu-se para mim [?], e brilham seus olhos como [o sol ...]",
+    "notas": [
+      "N7"
+    ],
+    "motivo": "נסבא, família נסב: Jastrow II p. 915 / PDF 232, levantar/carregar, tomar e casar. Corrigida aceitação para seu rosto ergueu-se para mim [?]; a flexão e a construção com אנפוהי e בי continuam difíceis. דנח, Jastrow I p. 315 / PDF 331, brilhar. כש[משא], como o sol, é restauração parcial, assinalada como [o sol] no português.",
+    "estado": "revisão futura em outro projeto; não validado"
+  },
+  {
+    "id": "1QAPGEN-V-13-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "V",
+    "linha": "13",
+    "ocorrencia": 1,
+    "original": "עולימא דן נור והוא ל…[…]",
+    "proposta_portuguesa": "este menino [é] fogo [?], e ele [...]",
+    "notas": [
+      "N8"
+    ],
+    "motivo": "נור, fogo, Jastrow II p. 890 / PDF 207, נור/נורא. Fogo [?] fica nominal, com [é] como suplemento; o apoio adota chama. Construção fragmentária, sem fixar a que se liga este menino.",
+    "estado": "revisão futura em outro projeto; não validado"
+  },
+  {
+    "id": "1QAPGEN-V-17-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "V",
+    "linha": "17",
+    "ocorrencia": 1,
+    "original": "עלמא יהבין …[…]",
+    "proposta_portuguesa": "eternidade [?] dão [...]",
+    "notas": [
+      "N9"
+    ],
+    "motivo": "14-15 sem palavra traduzível. אשתבשון é reflexivo plural de שבש, perturbados/confundidos, Jastrow II p. 1518 / PDF 835, sem nomear o sujeito perdido. עלמא em 17 pode ser mundo ou eternidade: eternidade [?] dão mantém a dificuldade sintática; Jastrow II p. 1085 / PDF 402, continuação de עולם, mundo e casa da eternidade. Em 18 conservados fazem e farão; muita qualifica violência.",
+    "estado": "revisão futura em outro projeto; não validado"
+  },
+  {
+    "id": "1QAPGEN-V-21-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "V",
+    "linha": "21",
+    "ocorrencia": 1,
+    "original": "ברך אחוי ברזא דנא …[…]",
+    "proposta_portuguesa": "[A] teu filho revela [?] este mistério [...]",
+    "notas": [
+      "N10"
+    ],
+    "motivo": "רז/רזא, mistério, como em I,2-3. Em 21, ברך pode ser objeto do imperativo ou continuação perdida; [a] é suplemento, [?] registra o nexo incerto. Em 23, מברך é particípio Pael, abençoando, ao contrário do imperativo do apoio. Mareh, מרה, Senhor de, Jastrow II p. 834 / PDF 151; tudo é seu complemento.",
+    "estado": "revisão futura em outro projeto; não validado"
+  },
+  {
+    "id": "1QAPGEN-V-29-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "V",
+    "linha": "29",
+    "ocorrencia": 1,
+    "original": "[…] כתב מלי נוח[ …]",
+    "proposta_portuguesa": "[...] Escrito das palavras de Noach (Noé) [?] [...]",
+    "notas": [
+      "N12"
+    ],
+    "motivo": "28: vacat, espaço, não palavras perdidas. 29: possível cabeçalho Escrito das palavras de Noach [?]; função nominal de כתב ainda aberta. Noach (Noé), נוח: Jastrow II p. 893 / PDF 210, nome נח, Noah. O waw da fonte foi preservado; o verbete não prova sozinho vocalização aramaica nem etimologia contextual. 30 tem vestígios sem palavra traduzível.",
+    "estado": "revisão futura em outro projeto; não validado"
+  }
+]

@@ -1,6 +1,6 @@
 # Conferência corrigida: 1QapGen II
 
-06/12/2026. Ampliação posterior: רטת de II,19, não II,17; ver N13-N14. O primeiro rascunho preserva o erro anterior, sem servir como entrega atual.
+06/12/2026. Inclui a inserção רטת em 19 e a aplicação de F10 a Melekh e Qaddisha.
 
 ## II,1
 
@@ -8,7 +8,7 @@
 
 Eis, então pensei em meu coração que dos irin (עירין, vigilantes) [vinha] a concepção, e dos santos [vinha] a gravidez, e aos nefilin (נפיל[ין], gigantes) [pertencia o menino] [?]
 
-Relido contra o original; dúvidas continuam nas notas.
+Relido; dúvidas abertas nas notas.
 
 ## II,2
 
@@ -16,7 +16,7 @@ Relido contra o original; dúvidas continuam nas notas.
 
 E meu coração se alterava dentro de mim acerca deste menino.
 
-Relido contra o original; dúvidas continuam nas notas.
+Relido; dúvidas abertas nas notas.
 
 ## II,3
 
@@ -24,15 +24,15 @@ Relido contra o original; dúvidas continuam nas notas.
 
 Então eu, Lemekh (Lameque), fiquei alarmado e entrei junto de Batenosh (Bitenosh), minha mulher, [e disse]:
 
-Relido contra o original; dúvidas continuam nas notas.
+Relido; dúvidas abertas nas notas.
 
 ## II,4
 
 [הא] אנה מועד בעליא במרה רבותא במלך כול ע[למים …]
 
-[Eis], eu [te] adjuro [?] por Ilaya (עליא, Altíssimo), por Mareh (מרה, Senhor da) grandeza, pelo rei de todas as [eternidades] [...]
+[Eis], eu [te] adjuro [?] por Ilaya (עליא, Altíssimo), por Mareh (מרה, Senhor da) grandeza, pelo Melekh (מלך, Rei) de todas as [eternidades] [...]
 
-Relido contra o original; dúvidas continuam nas notas.
+Relido; dúvidas abertas nas notas.
 
 ## II,5
 
@@ -40,7 +40,7 @@ Relido contra o original; dúvidas continuam nas notas.
 
 [...] filhos de shamayin (שמין, céus), que tudo em verdade me reveles, se [...]
 
-Relido contra o original; dúvidas continuam nas notas.
+Relido; dúvidas abertas nas notas.
 
 ## II,6
 
@@ -48,15 +48,15 @@ Relido contra o original; dúvidas continuam nas notas.
 
 [...] me reveles, e não com mentiras, isto [...]
 
-Relido contra o original; dúvidas continuam nas notas.
+Relido; dúvidas abertas nas notas.
 
 ## II,7
 
 במלך כול עלמים עד בקושט עמי תמללין ולא בכדבין […]
 
-pelo rei de todas as eternidades, que em verdade comigo fales, e não com mentiras [...]
+pelo Melekh de todas as eternidades, que em verdade comigo fales, e não com mentiras [...]
 
-Relido contra o original; dúvidas continuam nas notas.
+Relido; dúvidas abertas nas notas.
 
 ## II,8
 
@@ -64,7 +64,7 @@ Relido contra o original; dúvidas continuam nas notas.
 
 Então Batenosh, minha mulher, com ímpeto forte [?] comigo falou, e [...]
 
-Relido contra o original; dúvidas continuam nas notas.
+Relido; dúvidas abertas nas notas.
 
 ## II,9
 
@@ -72,7 +72,7 @@ Relido contra o original; dúvidas continuam nas notas.
 
 e disse: “Ó meu irmão e ó meu senhor, lembra-te de meu prazer [...]
 
-Relido contra o original; dúvidas continuam nas notas.
+Relido; dúvidas abertas nas notas.
 
 ## II,10
 
@@ -80,7 +80,7 @@ Relido contra o original; dúvidas continuam nas notas.
 
 no calor da hora [?], e minha respiração [estava] dentro de sua bainha [?]. E eu, em toda verdade, te revelarei [...]
 
-Relido contra o original; dúvidas continuam nas notas.
+Relido; dúvidas abertas nas notas.
 
 ## II,11
 
@@ -88,7 +88,7 @@ Relido contra o original; dúvidas continuam nas notas.
 
 [...] muito meu coração em mim então se alterou.
 
-Relido contra o original; dúvidas continuam nas notas.
+Relido; dúvidas abertas nas notas.
 
 ## II,12
 
@@ -96,7 +96,7 @@ Relido contra o original; dúvidas continuam nas notas.
 
 E quando Batenosh, minha mulher, viu que meu rosto se alterara em mim [...]
 
-Relido contra o original; dúvidas continuam nas notas.
+Relido; dúvidas abertas nas notas.
 
 ## II,13
 
@@ -104,15 +104,15 @@ Relido contra o original; dúvidas continuam nas notas.
 
 então conteve sua ruach (רוחהא, espírito dela) [?], e comigo fala e a mim diz: “Ó meu senhor e ó meu irmão, [lembra-te de]
 
-Relido contra o original; dúvidas continuam nas notas.
+Relido; dúvidas abertas nas notas.
 
 ## II,14
 
 עדינתי יאמיא אנה לך בקדישא רבא במלך שמ[י]א …[…]
 
-meu prazer. Juro-te pelo grande Santo, pelo rei de [shamayin] [...]
+meu prazer. Juro-te pelo Qaddisha (קדישא, Santo) grande, pelo Melekh de [shamayin] [...]
 
-Relido contra o original; dúvidas continuam nas notas.
+Relido; dúvidas abertas nas notas.
 
 ## II,15
 
@@ -120,7 +120,7 @@ Relido contra o original; dúvidas continuam nas notas.
 
 que de ti [é] esta semente, e de ti [é] esta gravidez, e de ti [é] a plantação [deste] fruto [...]
 
-Relido contra o original; dúvidas continuam nas notas.
+Relido; dúvidas abertas nas notas.
 
 ## II,16
 
@@ -128,7 +128,7 @@ Relido contra o original; dúvidas continuam nas notas.
 
 e não de nenhum estranho, e não de nenhum dos irin, e não de nenhum dos filhos de [shamayin. Por que a aparência de]
 
-Relido contra o original; dúvidas continuam nas notas.
+Relido; dúvidas abertas nas notas.
 
 ## II,17
 
@@ -136,7 +136,7 @@ Relido contra o original; dúvidas continuam nas notas.
 
 teu rosto assim em ti mudou e se desfigurou, e tua ruach assim [está] aflita? [... pois eu]
 
-Relido contra o original; dúvidas continuam nas notas.
+Relido; dúvidas abertas nas notas.
 
 ## II,18
 
@@ -144,7 +144,7 @@ Relido contra o original; dúvidas continuam nas notas.
 
 em verdade [estou] falando contigo”. [...]
 
-Relido contra o original; dúvidas continuam nas notas.
+Relido; dúvidas abertas nas notas.
 
 ## II,19
 
@@ -152,7 +152,7 @@ Relido contra o original; dúvidas continuam nas notas.
 
 Então eu, Lemekh, corri [?] a Metushelach (Matusalém), meu pai, e tudo a ele [revelei] [... Chanokh (Enoque)]
 
-Relido contra o original; dúvidas continuam nas notas.
+Relido; dúvidas abertas nas notas.
 
 ## II,20
 
@@ -160,7 +160,7 @@ Relido contra o original; dúvidas continuam nas notas.
 
 seu pai, e tudo dele, se quisesse, saberia, porque ele [é] amado e amigo [de Elaha (אלהא, Deus), e com os santos]
 
-Relido contra o original; dúvidas continuam nas notas.
+Relido; dúvidas abertas nas notas.
 
 ## II,21
 
@@ -168,7 +168,7 @@ Relido contra o original; dúvidas continuam nas notas.
 
 seu lote [é] partilhado, e a ele revelam tudo. E quando ouviu Metushelach [estas palavras]
 
-Relido contra o original; dúvidas continuam nas notas.
+Relido; dúvidas abertas nas notas.
 
 ## II,22
 
@@ -176,7 +176,7 @@ Relido contra o original; dúvidas continuam nas notas.
 
 correu a Chanokh, seu pai, para saber dele tudo em verdade [...]
 
-Relido contra o original; dúvidas continuam nas notas.
+Relido; dúvidas abertas nas notas.
 
 ## II,23
 
@@ -184,7 +184,7 @@ Relido contra o original; dúvidas continuam nas notas.
 
 sua vontade [...] [?], e foi a Arqabat [?], a Parwayin [?], e ali o encontrou, a Chanokh, [seu pai ...]
 
-Relido contra o original; dúvidas continuam nas notas.
+Relido; dúvidas abertas nas notas.
 
 ## II,24
 
@@ -192,7 +192,7 @@ Relido contra o original; dúvidas continuam nas notas.
 
 [E] disse a Chanokh, seu pai: “Ó meu pai e ó meu senhor, que eu a ti [vim] [...]
 
-Relido contra o original; dúvidas continuam nas notas.
+Relido; dúvidas abertas nas notas.
 
 ## II,25
 
@@ -200,7 +200,7 @@ Relido contra o original; dúvidas continuam nas notas.
 
 [...] e digo-te que não te irrites comigo, porque aqui vim [...]
 
-Relido contra o original; dúvidas continuam nas notas.
+Relido; dúvidas abertas nas notas.
 
 ## II,26
 
@@ -208,7 +208,7 @@ Relido contra o original; dúvidas continuam nas notas.
 
 temeroso diante de ti [?] [...]
 
-Relido contra o original; dúvidas continuam nas notas.
+Relido; dúvidas abertas nas notas.
 
 ## II,27
 
@@ -216,4 +216,4 @@ Relido contra o original; dúvidas continuam nas notas.
 
 [...]
 
-Relido contra o original; dúvidas continuam nas notas.
+Relido; dúvidas abertas nas notas.

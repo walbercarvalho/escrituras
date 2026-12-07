@@ -1,0 +1,92 @@
+{
+  "material": "Gênesis Apócrifo",
+  "testemunho": "1QapGen ar",
+  "coluna": "VII",
+  "paginas_pdf": [
+    57
+  ],
+  "linhas": [
+    {
+      "numero": "1",
+      "original": "…[…] עליהון ארעא וכול די עליהא בימיא ובטוריא",
+      "analise": "עליהון ארעא וכול די עליהא: sobre eles a terra e tudo que sobre ela, referente e verbo perdidos; בימיא ובטוריא: nos mares e nas montanhas, plurais enfáticos. Não compor uma oração de destruição sem verbo.",
+      "portugues": "[...] sobre eles a terra e tudo que sobre ela [está], nos mares e nas montanhas"
+    },
+    {
+      "numero": "2",
+      "original": "[…]…דא כול מזלת שמיא שמשא שהרא וכוכביא ועיריא",
+      "analise": "כול מזלת שמיא: todas as constelações dos céus, מזל precisa consulta; שמשא שהרא וכוכביא ועיריא: sol, lua, estrelas e vigilantes, nomes plurais e singular, עיריא pode outra leitura, a consultar.",
+      "portugues": "[...] todas as constelações de shamayin (שמיא, céus), o sol, a lua, as estrelas e os irin (עיריא, vigilantes) [...]"
+    },
+    {
+      "numero": "3-4",
+      "original": "[…]…",
+      "analise": "Intervalo 3-4 sem palavras seguras.",
+      "portugues": "[...]"
+    },
+    {
+      "numero": "5",
+      "original": "[…]… אנה משלם לך",
+      "analise": "אנה משלם לך: eu te pago/retribuo, שלם Pael particípio1contextual; sujeito explícito eu, não identificar o locutor perdido.",
+      "portugues": "[...] eu te retribuo [...]"
+    },
+    {
+      "numero": "6",
+      "original": "[…] vacat",
+      "analise": "vacat e lacuna; sem palavra traduzível.",
+      "portugues": "[...]"
+    },
+    {
+      "numero": "7",
+      "original": "[…] קדישא רבא וחדית למלי מרה שמיא ואציחת",
+      "analise": "קדישא רבא: grande santo; וחדית למלי: alegrei-me pelas palavras, חדי perfeito1; מרה שמיא, Mareh dos céus; ואצית: inclinei ouvido/obedeci, צות Afel1, consultar sentido.",
+      "portugues": "[...] Qaddisha (קדישא, Santo) grande. E alegrei-me pelas palavras de Mareh (מרה, Senhor de) shamayin e clamei."
+    },
+    {
+      "numero": "8-23",
+      "original": "[…]…",
+      "analise": "Intervalo 8-23 sem palavra traduzível.",
+      "portugues": "[...]"
+    }
+  ],
+  "estado": "rascunho conferido contra o aramaico e comparado posteriormente com apoio; revisão futura e aprovação pendentes",
+  "fonte": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+  "paginas_impressas": [
+    32
+  ],
+  "notas": [
+    {
+      "id": "N1",
+      "linhas": "1",
+      "texto": "Começo perdido: sobre eles, a terra e tudo que sobre ela; [está] é suplemento. Não se inventou verbo de destruir/salvar. Mares e montanhas são plurais enfáticos."
+    },
+    {
+      "id": "N2",
+      "linhas": "2",
+      "texto": "מזלת, constelações: Jastrow II p. 755 / PDF 72, מזל/מזלא, constelação/planeta, não sorte automaticamente. Sol, lua e estrelas em série. עיריא é plural enfático, irin na forma portuguesa fixada, Jastrow II p. 1075 / PDF 392, guardião/anjo. A relação com a frase perdida fica aberta. שמיא é forma enfática dos céus; shamayin é a forma portuguesa aramaica adotada."
+    },
+    {
+      "id": "N3",
+      "linhas": "3-6",
+      "texto": "3-4 sem palavras traduzíveis; 6 tem lacuna e espaço. משלם לך em 5, particípio Pael: eu te retribuo. Jastrow II p. 1584-1585 / PDF 901-902, família שלם, completar/pagar. O apoio adota darei; mantida retribuição sem inventar objeto. O contexto perdido poderia dar valor futuro ao particípio."
+    },
+    {
+      "id": "N4",
+      "linhas": "7",
+      "texto": "חדית, alegrei-me: Jastrow I p. 426 / PDF 442, חדי/חדא, alegrar-se. Mareh, מרה, Senhor de, Jastrow II p. 834 / PDF 151. O último verbo é ואציחת, com ח, não ואצית: corrigido escutei para clamei. Jastrow II p. 1266 / PDF 583, צוח/צווח, clamar/gritar e causativo; p. 1272 / PDF 589, צות, ouvir/obedecer, foi consulta da hipótese descartada. Não foi omitida a letra ח para sustentar a primeira interpretação. F10: Qaddisha preserva o título קדישא, com sentido na primeira ocorrência da coluna; Jastrow II p. 1315 / PDF 632, santo/sagrado. Grande traduz רבא."
+    },
+    {
+      "id": "N5",
+      "linhas": "8-23",
+      "texto": "Intervalo com vestígios e lacuna, não dezesseis linhas de conteúdo traduzido. VIII-IX não têm unidade própria nesta seção da edição."
+    },
+    {
+      "id": "N6",
+      "linhas": "1-23",
+      "texto": "06/12/2026: imagem aramaica p. 32 / PDF 57 relida; comparação posterior restrita ao segmento VII do inglês p. 33 / PDF 58, depois do rascunho independente salvo. Corrigido verbo final; retribuo mantido e explicado. Sem importação de colunas ausentes nem colação de outro testemunho."
+    }
+  ],
+  "apoio_paginas_pdf": [
+    58
+  ]
+}

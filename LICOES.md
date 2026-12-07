@@ -269,3 +269,12 @@ Data: 06/12/2026. Origem: lote final X-XI de 1QS.
 XI,17, não se fará tudo, podia indicar só parte não realizada; nada se fará exprime a dependência de toda realização nesse período. Conferir a relação entre negativa e quantificador, além de equivalência palavra por palavra. Não transformar isso em regra universal para כל com negativa: contexto, construção e alternativas de cada passagem continuam necessários. Evidência: XI N23.
 
 Referência e estado editorial: [balanço de 1QS](05-traducao/mar-morto/01-regra-da-comunidade/balanco.md), rascunho integral com revisão futura pendente.
+
+
+### L035: inserções elevadas exigem posição dentro da palavra
+
+Data: 06/12/2026. Evidência: 1QapGen II N13-N14 e VI N3,N8-N9,N14; DIARIO.md, correção das inserções. Aprendizado de lote ainda em andamento; o balanço final do material será acrescentado ao terminar.
+
+O agrupamento por altura de linha atribuiu letras menores à linha anterior. Em II, רטת foi primeiro lido como tremer em 17; a ampliação mostrou primeira pessoa corri em 19. Em VI, ת completa ואחואת de 11; ע integra o segundo עלי de 13; עד די ק segue וקוית em 19. Só ordenar grupos verticais ou conferir a concordância com o inglês não basta. Para cada inserção, ler a imagem ampliada e registrar seu encaixe horizontal antes de finalizar o original de trabalho; retirar a cópia da linha anterior para evitar duplicação.
+
+Condição de uso: PDFs com transcrição e caracteres elevados/interlineares. Limite: a posição tipográfica não decide sozinha a análise linguística nem a origem material da inserção no rolo. Preserve o primeiro rascunho, corrija as entregas e o índice, e documente o erro sem o tratar como validação. A lição não muda convenções editoriais gerais sem decisão de Walber.

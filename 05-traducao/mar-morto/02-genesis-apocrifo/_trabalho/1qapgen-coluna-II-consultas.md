@@ -1,6 +1,6 @@
-# Consultas: 1QapGen II
+# Consultas corrigidas: 1QapGen II
 
-06/12/2026. Imagens do Jastrow abertas. Incluídas as correções de posição da inserção רטת; a associação com tremer é retirada.
+06/12/2026. Inclui a correção da inserção e títulos preservados de F10.
 
 ## N1
 
@@ -16,7 +16,7 @@ O pensamento é de Lemekh, não uma confirmação do narrador sobre a origem do 
 
 ## N4
 
-Ilaya e Mareh preservam títulos aramaicos. Jastrow II p. 1082-1083 / PDF 399-400, עליון e família עילא/עילאי, superior/mais alto, sem verbete exato עליא confirmado; p. 834 / PDF 151, מר/מרי/מרא, senhor/mestre. Mareh é a forma construta da expressão, não outro nome pessoal. As vocalizações convencionais são propostas, não vogais escritas no rolo.
+Ilaya e Mareh preservam títulos aramaicos. Jastrow II p. 1082-1083 / PDF 399-400, עליון e família עילא/עילאי, superior/mais alto, sem verbete exato עליא confirmado; p. 834 / PDF 151, מר/מרי/מרא, senhor/mestre. Mareh é a forma construta da expressão, não outro nome pessoal. As vocalizações convencionais são propostas, não vogais escritas no rolo. Em conformidade com F10, מלך é preservado como Melekh, Rei; Jastrow II p. 791 / PDF 108, מלך e formas aramaicas מלכא/מלכין. Grafia consonantal do original sem aleph final, não substituída por Malka nem vocalizada no original; forma simples proposta, com vogais convencionais.
 
 ## N5
 
@@ -44,7 +44,7 @@ Ruach já existe no glossário hebraico; aqui recebe registro aramaico próprio:
 
 ## N11
 
-יאמיא introduz juramento em primeira pessoa. Jastrow I p. 580 / PDF 596, ימא/ימי, jurar, e Afel causar juramento. A análise inicial chamou Afel a forma da linha; o verbete não confirma essa identificação específica: a classificação do tema fica em aberto, sem alterar a tradução juro-te. שמ[י]א contém uma só letra restaurada; [shamayin] no português marca restauração parcial, não perda de todo o nome aramaico.
+יאמיא introduz juramento em primeira pessoa. Jastrow I p. 580 / PDF 596, ימא/ימי, jurar, e Afel causar juramento. A análise inicial chamou Afel a forma da linha; o verbete não confirma essa identificação específica: a classificação do tema fica em aberto, sem alterar a tradução juro-te. שמ[י]א contém uma só letra restaurada; [shamayin] no português marca restauração parcial, não perda de todo o nome aramaico. O título divino קדישא é preservado como Qaddisha, Santo, por F10; grande traduz רבא, adjetivo. Jastrow II p. 1315 / PDF 632, קדיש/קדישא, aramaico santo/sagrado. As ocorrências plurais dos santos não foram convertidas automaticamente no título singular divino.
 
 ## N12
 

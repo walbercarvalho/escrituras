@@ -29,7 +29,7 @@
       "numero": "4",
       "original": "[הא] אנה מועד בעליא במרה רבותא במלך כול ע[למים …]",
       "analise": "[הא] אנה מועד בעליא: eis restaurado, eu e particípio com força de adjuração/testemunho, termo מועד a consultar; בעליא título divino Altíssimo; במרה רבותא senhor da grandeza; במלך כול ע[למים …], rei de todas as eternidades, final parcialmente reconstruído. Títulos precisam de forma aramaica, não hebraização silenciosa.",
-      "portugues": "[Eis], eu [te] adjuro [?] por Ilaya (עליא, Altíssimo), por Mareh (מרה, Senhor da) grandeza, pelo rei de todas as [eternidades] [...]"
+      "portugues": "[Eis], eu [te] adjuro [?] por Ilaya (עליא, Altíssimo), por Mareh (מרה, Senhor da) grandeza, pelo Melekh (מלך, Rei) de todas as [eternidades] [...]"
     },
     {
       "numero": "5",
@@ -47,7 +47,7 @@
       "numero": "7",
       "original": "במלך כול עלמים עד בקושט עמי תמללין ולא בכדבין […]",
       "analise": "במלך כול עלמים, pelo rei de todas as eternidades; עד בקושט עמי תמללין ולא בכדבין: uma adjuração com verbo מלל Pael segunda pessoa feminina, falarás/comigo, verdadeira sem mentiras. Manter a repetição de 4-6.",
-      "portugues": "pelo rei de todas as eternidades, que em verdade comigo fales, e não com mentiras [...]"
+      "portugues": "pelo Melekh de todas as eternidades, que em verdade comigo fales, e não com mentiras [...]"
     },
     {
       "numero": "8",
@@ -89,7 +89,7 @@
       "numero": "14",
       "original": "עדינתי יאמיא אנה לך בקדישא רבא במלך שמ[י]א …[…]",
       "analise": "עדינתי יאמיא אנה לך: meu prazer/deleite, raiz עדן; jurarei/juro a ti, ימא Afel primeira pessoa com fórmula de juramento. בקדישא רבא במלך שמ[י]א, pelo grande santo, pelo rei dos céus, yod parcialmente restaurado.",
-      "portugues": "meu prazer. Juro-te pelo grande Santo, pelo rei de [shamayin] [...]"
+      "portugues": "meu prazer. Juro-te pelo Qaddisha (קדישא, Santo) grande, pelo Melekh de [shamayin] [...]"
     },
     {
       "numero": "15",
@@ -195,7 +195,7 @@
     {
       "id": "N4",
       "linhas": "4",
-      "texto": "Ilaya e Mareh preservam títulos aramaicos. Jastrow II p. 1082-1083 / PDF 399-400, עליון e família עילא/עילאי, superior/mais alto, sem verbete exato עליא confirmado; p. 834 / PDF 151, מר/מרי/מרא, senhor/mestre. Mareh é a forma construta da expressão, não outro nome pessoal. As vocalizações convencionais são propostas, não vogais escritas no rolo."
+      "texto": "Ilaya e Mareh preservam títulos aramaicos. Jastrow II p. 1082-1083 / PDF 399-400, עליון e família עילא/עילאי, superior/mais alto, sem verbete exato עליא confirmado; p. 834 / PDF 151, מר/מרי/מרא, senhor/mestre. Mareh é a forma construta da expressão, não outro nome pessoal. As vocalizações convencionais são propostas, não vogais escritas no rolo. Em conformidade com F10, מלך é preservado como Melekh, Rei; Jastrow II p. 791 / PDF 108, מלך e formas aramaicas מלכא/מלכין. Grafia consonantal do original sem aleph final, não substituída por Malka nem vocalizada no original; forma simples proposta, com vogais convencionais."
     },
     {
       "id": "N5",
@@ -230,7 +230,7 @@
     {
       "id": "N11",
       "linhas": "14",
-      "texto": "יאמיא introduz juramento em primeira pessoa. Jastrow I p. 580 / PDF 596, ימא/ימי, jurar, e Afel causar juramento. A análise inicial chamou Afel a forma da linha; o verbete não confirma essa identificação específica: a classificação do tema fica em aberto, sem alterar a tradução juro-te. שמ[י]א contém uma só letra restaurada; [shamayin] no português marca restauração parcial, não perda de todo o nome aramaico."
+      "texto": "יאמיא introduz juramento em primeira pessoa. Jastrow I p. 580 / PDF 596, ימא/ימי, jurar, e Afel causar juramento. A análise inicial chamou Afel a forma da linha; o verbete não confirma essa identificação específica: a classificação do tema fica em aberto, sem alterar a tradução juro-te. שמ[י]א contém uma só letra restaurada; [shamayin] no português marca restauração parcial, não perda de todo o nome aramaico. O título divino קדישא é preservado como Qaddisha, Santo, por F10; grande traduz רבא, adjetivo. Jastrow II p. 1315 / PDF 632, קדיש/קדישא, aramaico santo/sagrado. As ocorrências plurais dos santos não foram convertidas automaticamente no título singular divino."
     },
     {
       "id": "N12",

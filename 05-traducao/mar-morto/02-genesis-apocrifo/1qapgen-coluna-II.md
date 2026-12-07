@@ -33,7 +33,7 @@ Então eu, Lemekh (Lameque), fiquei alarmado e entrei junto de Batenosh (Bitenos
 
 [הא] אנה מועד בעליא במרה רבותא במלך כול ע[למים …]
 
-[Eis], eu [te] adjuro [?] por Ilaya (עליא, Altíssimo), por Mareh (מרה, Senhor da) grandeza, pelo rei de todas as [eternidades] [...]
+[Eis], eu [te] adjuro [?] por Ilaya (עליא, Altíssimo), por Mareh (מרה, Senhor da) grandeza, pelo Melekh (מלך, Rei) de todas as [eternidades] [...]
 
 **II,5**
 
@@ -51,7 +51,7 @@ Então eu, Lemekh (Lameque), fiquei alarmado e entrei junto de Batenosh (Bitenos
 
 במלך כול עלמים עד בקושט עמי תמללין ולא בכדבין […]
 
-pelo rei de todas as eternidades, que em verdade comigo fales, e não com mentiras [...]
+pelo Melekh de todas as eternidades, que em verdade comigo fales, e não com mentiras [...]
 
 **II,8**
 
@@ -93,7 +93,7 @@ então conteve sua ruach (רוחהא, espírito dela) [?], e comigo fala e a mim
 
 עדינתי יאמיא אנה לך בקדישא רבא במלך שמ[י]א …[…]
 
-meu prazer. Juro-te pelo grande Santo, pelo rei de [shamayin] [...]
+meu prazer. Juro-te pelo Qaddisha (קדישא, Santo) grande, pelo Melekh de [shamayin] [...]
 
 **II,15**
 
@@ -189,7 +189,7 @@ O pensamento é de Lemekh, não uma confirmação do narrador sobre a origem do 
 
 ### N4: II,4
 
-Ilaya e Mareh preservam títulos aramaicos. Jastrow II p. 1082-1083 / PDF 399-400, עליון e família עילא/עילאי, superior/mais alto, sem verbete exato עליא confirmado; p. 834 / PDF 151, מר/מרי/מרא, senhor/mestre. Mareh é a forma construta da expressão, não outro nome pessoal. As vocalizações convencionais são propostas, não vogais escritas no rolo.
+Ilaya e Mareh preservam títulos aramaicos. Jastrow II p. 1082-1083 / PDF 399-400, עליון e família עילא/עילאי, superior/mais alto, sem verbete exato עליא confirmado; p. 834 / PDF 151, מר/מרי/מרא, senhor/mestre. Mareh é a forma construta da expressão, não outro nome pessoal. As vocalizações convencionais são propostas, não vogais escritas no rolo. Em conformidade com F10, מלך é preservado como Melekh, Rei; Jastrow II p. 791 / PDF 108, מלך e formas aramaicas מלכא/מלכין. Grafia consonantal do original sem aleph final, não substituída por Malka nem vocalizada no original; forma simples proposta, com vogais convencionais.
 
 ### N5: II,5-7
 
@@ -217,7 +217,7 @@ Ruach já existe no glossário hebraico; aqui recebe registro aramaico próprio:
 
 ### N11: II,14
 
-יאמיא introduz juramento em primeira pessoa. Jastrow I p. 580 / PDF 596, ימא/ימי, jurar, e Afel causar juramento. A análise inicial chamou Afel a forma da linha; o verbete não confirma essa identificação específica: a classificação do tema fica em aberto, sem alterar a tradução juro-te. שמ[י]א contém uma só letra restaurada; [shamayin] no português marca restauração parcial, não perda de todo o nome aramaico.
+יאמיא introduz juramento em primeira pessoa. Jastrow I p. 580 / PDF 596, ימא/ימי, jurar, e Afel causar juramento. A análise inicial chamou Afel a forma da linha; o verbete não confirma essa identificação específica: a classificação do tema fica em aberto, sem alterar a tradução juro-te. שמ[י]א contém uma só letra restaurada; [shamayin] no português marca restauração parcial, não perda de todo o nome aramaico. O título divino קדישא é preservado como Qaddisha, Santo, por F10; grande traduz רבא, adjetivo. Jastrow II p. 1315 / PDF 632, קדיש/קדישא, aramaico santo/sagrado. As ocorrências plurais dos santos não foram convertidas automaticamente no título singular divino.
 
 ### N12: II,15-16
 
@@ -261,4 +261,4 @@ Conferência de 06/12/2026: releitura das imagens aramaicas p. 28,30 / PDF 53,55
 
 ## Termos enviados ao glossário
 
-Ver GLOSSARIO.md, propostas aramaicas de I-II. A análise inicial e o primeiro fechamento tinham a inserção רטת em posição errada; consultar N13-N14 para a correção.
+Ver GLOSSARIO.md: Melekh e Qaddisha preservam títulos conforme F10. Rascunhos anteriores preservados como histórico, com retificações nas notas.

@@ -16,7 +16,7 @@
 
 Primeiro texto escolhido: Regra da Comunidade (1QS), em 05/12/2026 (F20). As onze colunas, I-XI, estão traduzidas e conferidas em rascunho: 283 linhas textuais e dois espaços adicionais de VII. O estilo de I foi aprovado (F26); revisão filológica futura e aprovação integral pendentes.
 
-HTML integral: 05-traducao/mar-morto/01-regra-da-comunidade/1qs-leitura.html. Balanço do rascunho: balanco.md na mesma pasta. Há 123 ocorrências de [?] em 106 linhas e 250 notas. Próximo material escolhido: Gênesis Apócrifo, 1QapGen, opção D, conforme F31-F32. Jastrow I-II recebidos e usados em 06/12/2026. Colunas I-II em rascunho conferido, 39 registros, dos quais 36 com palavras; HTML parcial disponível. Preparação em 05-traducao/mar-morto/02-genesis-apocrifo/preparacao.md.
+HTML integral: 05-traducao/mar-morto/01-regra-da-comunidade/1qs-leitura.html. Balanço do rascunho: balanco.md na mesma pasta. Há 123 ocorrências de [?] em 106 linhas e 250 notas. Próximo material escolhido: Gênesis Apócrifo, 1QapGen, opção D, conforme F31-F32. Jastrow I-II recebidos e usados em 06/12/2026. Colunas I-II,V-VII em rascunho conferido: 100 registros, 87 com palavras; HTML parcial atualizado. Preparação em 05-traducao/mar-morto/02-genesis-apocrifo/preparacao.md.
 
 ## Pendências conhecidas
 
@@ -217,3 +217,12 @@ As colunas sem unidade própria na edição não serão completadas de memória.
 - Original, análise anterior à tradução, primeiro rascunho anterior ao inglês, consultas, conferência e pendências preservados em _trabalho/. Fonte p. 28,30 / PDF 53,55; apoio posterior p. 29,31 / PDF 54,56, restrito aos segmentos I-II.
 - HTML parcial: 05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-leitura.html, original aramaico acima do português. Revisão futura e aprovação pendentes.
 - Em continuidade por F32: V, VI, VII e as demais colunas disponíveis; depois conferir os fragmentos da entrada 1Q20 separada e produzir balanço. Não foi encerrado o livro.
+
+
+## 06/12/2026: lote V-VII de 1QapGen
+
+- V: 29 registros, 25 com palavras, 13 notas, oito dúvidas. VI: 25 registros, 22 com palavras, 16 notas, treze dúvidas. VII: sete registros, quatro com palavras, seis notas, sem marcador português. Lote: 61 registros, 51 com palavras, dez espaços/intervalos sem palavras traduzíveis, 35 notas, 21 dúvidas.
+- Total: cinco das 17 colunas principais disponíveis nesta edição; 100 registros, 87 com palavras, 13 sem palavras traduzíveis; 69 notas, 39 marcadores em 34 registros. III-IV e VIII-IX não recompostos. Revisão futura e aprovação pendentes.
+- Corrigida a inserção רטת de II: pertence a 19, corri [?], não a 17. A alteração tem commit próprio e está no HTML. Análises iniciais preservadas com retificação nas notas finais.
+- Rascunhos independentes precederam o apoio. Original PDF 55,57; apoio posterior PDF 56,58, segmentos V-VII apenas. Consultas efetivas do Jastrow e negativas nas notas/arquivos -consultas.md.
+- HTML parcial atualizado: 05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-leitura.html. Próxima unidade: X, em continuidade autorizada por F32. Livro ainda em andamento; balanço final pendente do restante.

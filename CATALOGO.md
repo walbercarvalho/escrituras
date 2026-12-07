@@ -344,3 +344,6 @@ Walber colocou ambos os volumes em 03-dicionarios/. Confirmados por imagem das f
 - Marcus Jastrow, A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature, 1903 Vol 2.pdf
 
 Camada extraída serve para localizar; a consulta linguística foi feita nas imagens dos verbetes citados. O corpus do Jastrow não é o mesmo de Qumran. A descrição anterior da falta é histórica, referente à preparação. Estado atual: I-II em rascunho conferido, 39 registros, 36 com palavras; 34 notas, 18 dúvidas abertas. HTML parcial em 05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-leitura.html. Continuar o material escolhido conforme F32.
+
+
+Atualização de 1QapGen em 06/12/2026, lote V-VII: cinco colunas conferidas em rascunho, I-II,V-VII, 100 registros (87 com palavras), 69 notas e 39 dúvidas abertas. HTML parcial na pasta do material; próxima unidade X. As indicações anteriores de I-II são registros históricos, não o estado final do livro. Jastrow I-II disponível e usado nas consultas documentadas.

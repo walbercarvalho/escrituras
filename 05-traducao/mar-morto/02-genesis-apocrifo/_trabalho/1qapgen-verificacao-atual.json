@@ -1,0 +1,44 @@
+{
+  "data": "06/12/2026",
+  "colunas": {
+    "I": {
+      "registros": 12,
+      "com_palavras": 10,
+      "notas": 13,
+      "marcadores": 7,
+      "registros_com_duvida": 6
+    },
+    "II": {
+      "registros": 27,
+      "com_palavras": 26,
+      "notas": 21,
+      "marcadores": 11,
+      "registros_com_duvida": 8
+    },
+    "V": {
+      "registros": 29,
+      "com_palavras": 25,
+      "notas": 13,
+      "marcadores": 8,
+      "registros_com_duvida": 8
+    },
+    "VI": {
+      "registros": 25,
+      "com_palavras": 22,
+      "notas": 16,
+      "marcadores": 13,
+      "registros_com_duvida": 12
+    },
+    "VII": {
+      "registros": 7,
+      "com_palavras": 4,
+      "notas": 6,
+      "marcadores": 0,
+      "registros_com_duvida": 0
+    }
+  },
+  "html_original_portugues_e_notas_exatos": true,
+  "ids_ancoras_idiomas_e_utf8": true,
+  "todas_duvidas_indexadas_com_original_e_proposta": true,
+  "inspecao_visual_html": "não realizada; conferência textual não substitui revisão filológica"
+}
