@@ -314,3 +314,10 @@ Autorização: Walber pediu seguir em frente e reiterou continue durante o traba
 - Glossário recebeu propostas aramaicas, distinguindo shamayin, Elaha, Ilaya e Mareh das formas hebraicas. Nomes sem verbete próprio confirmado continuam sem etimologia fixada. Arqabat e Parwayin marcados como incertos; não identificados em mapa nem convertidos silenciosamente em nomes modernos.
 - HTML parcial gerado com a estrutura já usada em 1QS, aramaico RTL acima do português LTR, notas por coluna. Inclui apenas dados conferidos. As colunas omitidas nesta seção da edição são explicitadas. Correspondência textual e navegação verificadas em arquivo de verificação do lote; inspeção visual só será registrada se efetivamente realizada.
 - Atualizados CATALOGO.md, FILA.md, GLOSSARIO.md, PROGRESSO.md e REVISAO-PENDENTE.md. Sem balanço final nesta etapa porque o livro está em andamento. Próximo lote começa em V, sem nova pergunta de continuidade, por F32.
+
+
+### Correção das inserções elevadas de 1QapGen
+
+A ampliação posterior de PDF 55 corrigiu uma atribuição errada do primeiro lote: רטת está depois de Lemekh em II,19, não no fim de II,17. Retirado treme de 17 e revisto [fui] para corri [?] em 19. O Jastrow רטט consultado para tremer não fundamenta essa ocorrência. Mantida a família רהט, correr, II p. 1454 / PDF 771, com limite da grafia breve. Dados atuais, original de trabalho, entrega, conferência, consultas, glossário, pendência e HTML foram corrigidos. A análise anterior e o rascunho inicial preservam a hipótese errada; o registro anterior deste diário é histórico e fica corrigido por esta entrada. As contagens do lote não mudam: 39 registros, 18 dúvidas. Não houve validação.
+
+Em VI, letras menores tinham sido anexadas à linha física anterior: ת de ואחואת é de 11, não de 10; ע pertence ao segundo עלי de 13, não a 12; עד די ק pertence ao fim de 19, não a 18. Conferidas em recortes ampliados. As letras devem ser associadas pela posição horizontal dentro da palavra e pela imagem, não só pela ordem vertical da extração.

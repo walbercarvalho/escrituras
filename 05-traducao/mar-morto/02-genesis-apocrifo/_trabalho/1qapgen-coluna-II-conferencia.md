@@ -1,6 +1,6 @@
-# Conferência: 1QapGen II
+# Conferência corrigida: 1QapGen II
 
-Data: 06/12/2026. Rascunho independente preservado antes do apoio. Releitura contra as imagens do original e comparação posterior restrita à unidade.
+06/12/2026. Ampliação posterior: רטת de II,19, não II,17; ver N13-N14. O primeiro rascunho preserva o erro anterior, sem servir como entrega atual.
 
 ## II,1
 
@@ -8,7 +8,7 @@ Data: 06/12/2026. Rascunho independente preservado antes do apoio. Releitura con
 
 Eis, então pensei em meu coração que dos irin (עירין, vigilantes) [vinha] a concepção, e dos santos [vinha] a gravidez, e aos nefilin (נפיל[ין], gigantes) [pertencia o menino] [?]
 
-Estado: relido; dúvida aberta, N1.
+Relido contra o original; dúvidas continuam nas notas.
 
 ## II,2
 
@@ -16,7 +16,7 @@ Estado: relido; dúvida aberta, N1.
 
 E meu coração se alterava dentro de mim acerca deste menino.
 
-Estado: relido; sem marcador de dúvida no português.
+Relido contra o original; dúvidas continuam nas notas.
 
 ## II,3
 
@@ -24,7 +24,7 @@ Estado: relido; sem marcador de dúvida no português.
 
 Então eu, Lemekh (Lameque), fiquei alarmado e entrei junto de Batenosh (Bitenosh), minha mulher, [e disse]:
 
-Estado: relido; sem marcador de dúvida no português.
+Relido contra o original; dúvidas continuam nas notas.
 
 ## II,4
 
@@ -32,7 +32,7 @@ Estado: relido; sem marcador de dúvida no português.
 
 [Eis], eu [te] adjuro [?] por Ilaya (עליא, Altíssimo), por Mareh (מרה, Senhor da) grandeza, pelo rei de todas as [eternidades] [...]
 
-Estado: relido; dúvida aberta, N3.
+Relido contra o original; dúvidas continuam nas notas.
 
 ## II,5
 
@@ -40,7 +40,7 @@ Estado: relido; dúvida aberta, N3.
 
 [...] filhos de shamayin (שמין, céus), que tudo em verdade me reveles, se [...]
 
-Estado: relido; sem marcador de dúvida no português.
+Relido contra o original; dúvidas continuam nas notas.
 
 ## II,6
 
@@ -48,7 +48,7 @@ Estado: relido; sem marcador de dúvida no português.
 
 [...] me reveles, e não com mentiras, isto [...]
 
-Estado: relido; sem marcador de dúvida no português.
+Relido contra o original; dúvidas continuam nas notas.
 
 ## II,7
 
@@ -56,7 +56,7 @@ Estado: relido; sem marcador de dúvida no português.
 
 pelo rei de todas as eternidades, que em verdade comigo fales, e não com mentiras [...]
 
-Estado: relido; sem marcador de dúvida no português.
+Relido contra o original; dúvidas continuam nas notas.
 
 ## II,8
 
@@ -64,7 +64,7 @@ Estado: relido; sem marcador de dúvida no português.
 
 Então Batenosh, minha mulher, com ímpeto forte [?] comigo falou, e [...]
 
-Estado: relido; dúvida aberta, N6.
+Relido contra o original; dúvidas continuam nas notas.
 
 ## II,9
 
@@ -72,7 +72,7 @@ Estado: relido; dúvida aberta, N6.
 
 e disse: “Ó meu irmão e ó meu senhor, lembra-te de meu prazer [...]
 
-Estado: relido; sem marcador de dúvida no português.
+Relido contra o original; dúvidas continuam nas notas.
 
 ## II,10
 
@@ -80,7 +80,7 @@ Estado: relido; sem marcador de dúvida no português.
 
 no calor da hora [?], e minha respiração [estava] dentro de sua bainha [?]. E eu, em toda verdade, te revelarei [...]
 
-Estado: relido; dúvida aberta, N7, N8.
+Relido contra o original; dúvidas continuam nas notas.
 
 ## II,11
 
@@ -88,7 +88,7 @@ Estado: relido; dúvida aberta, N7, N8.
 
 [...] muito meu coração em mim então se alterou.
 
-Estado: relido; sem marcador de dúvida no português.
+Relido contra o original; dúvidas continuam nas notas.
 
 ## II,12
 
@@ -96,7 +96,7 @@ Estado: relido; sem marcador de dúvida no português.
 
 E quando Batenosh, minha mulher, viu que meu rosto se alterara em mim [...]
 
-Estado: relido; sem marcador de dúvida no português.
+Relido contra o original; dúvidas continuam nas notas.
 
 ## II,13
 
@@ -104,7 +104,7 @@ Estado: relido; sem marcador de dúvida no português.
 
 então conteve sua ruach (רוחהא, espírito dela) [?], e comigo fala e a mim diz: “Ó meu senhor e ó meu irmão, [lembra-te de]
 
-Estado: relido; dúvida aberta, N9.
+Relido contra o original; dúvidas continuam nas notas.
 
 ## II,14
 
@@ -112,7 +112,7 @@ Estado: relido; dúvida aberta, N9.
 
 meu prazer. Juro-te pelo grande Santo, pelo rei de [shamayin] [...]
 
-Estado: relido; sem marcador de dúvida no português.
+Relido contra o original; dúvidas continuam nas notas.
 
 ## II,15
 
@@ -120,7 +120,7 @@ Estado: relido; sem marcador de dúvida no português.
 
 que de ti [é] esta semente, e de ti [é] esta gravidez, e de ti [é] a plantação [deste] fruto [...]
 
-Estado: relido; sem marcador de dúvida no português.
+Relido contra o original; dúvidas continuam nas notas.
 
 ## II,16
 
@@ -128,15 +128,15 @@ Estado: relido; sem marcador de dúvida no português.
 
 e não de nenhum estranho, e não de nenhum dos irin, e não de nenhum dos filhos de [shamayin. Por que a aparência de]
 
-Estado: relido; sem marcador de dúvida no português.
+Relido contra o original; dúvidas continuam nas notas.
 
 ## II,17
 
-אנפיך כדנא עליך שנא ושחת ורוחך כדן עליבא רטת .[… ארי אנה]
+אנפיך כדנא עליך שנא ושחת ורוחך כדן עליבא .[… ארי אנה]
 
-teu rosto assim em ti mudou e se desfigurou, e tua ruach assim [está] aflita, treme? [... pois eu]
+teu rosto assim em ti mudou e se desfigurou, e tua ruach assim [está] aflita? [... pois eu]
 
-Estado: relido; sem marcador de dúvida no português.
+Relido contra o original; dúvidas continuam nas notas.
 
 ## II,18
 
@@ -144,15 +144,15 @@ Estado: relido; sem marcador de dúvida no português.
 
 em verdade [estou] falando contigo”. [...]
 
-Estado: relido; sem marcador de dúvida no português.
+Relido contra o original; dúvidas continuam nas notas.
 
 ## II,19
 
-באדין אנה למך על מתושלח אבי וכולא לה חו[ית … חנוך]
+באדין אנה למך רטת על מתושלח אבי וכולא לה חו[ית … חנוך]
 
-Então eu, Lemekh, [fui] [?] a Metushelach (Matusalém), meu pai, e tudo a ele [revelei] [... Chanokh (Enoque)]
+Então eu, Lemekh, corri [?] a Metushelach (Matusalém), meu pai, e tudo a ele [revelei] [... Chanokh (Enoque)]
 
-Estado: relido; dúvida aberta, N14.
+Relido contra o original; dúvidas continuam nas notas.
 
 ## II,20
 
@@ -160,7 +160,7 @@ Estado: relido; dúvida aberta, N14.
 
 seu pai, e tudo dele, se quisesse, saberia, porque ele [é] amado e amigo [de Elaha (אלהא, Deus), e com os santos]
 
-Estado: relido; sem marcador de dúvida no português.
+Relido contra o original; dúvidas continuam nas notas.
 
 ## II,21
 
@@ -168,7 +168,7 @@ Estado: relido; sem marcador de dúvida no português.
 
 seu lote [é] partilhado, e a ele revelam tudo. E quando ouviu Metushelach [estas palavras]
 
-Estado: relido; sem marcador de dúvida no português.
+Relido contra o original; dúvidas continuam nas notas.
 
 ## II,22
 
@@ -176,7 +176,7 @@ Estado: relido; sem marcador de dúvida no português.
 
 correu a Chanokh, seu pai, para saber dele tudo em verdade [...]
 
-Estado: relido; sem marcador de dúvida no português.
+Relido contra o original; dúvidas continuam nas notas.
 
 ## II,23
 
@@ -184,7 +184,7 @@ Estado: relido; sem marcador de dúvida no português.
 
 sua vontade [...] [?], e foi a Arqabat [?], a Parwayin [?], e ali o encontrou, a Chanokh, [seu pai ...]
 
-Estado: relido; dúvida aberta, N18.
+Relido contra o original; dúvidas continuam nas notas.
 
 ## II,24
 
@@ -192,7 +192,7 @@ Estado: relido; dúvida aberta, N18.
 
 [E] disse a Chanokh, seu pai: “Ó meu pai e ó meu senhor, que eu a ti [vim] [...]
 
-Estado: relido; sem marcador de dúvida no português.
+Relido contra o original; dúvidas continuam nas notas.
 
 ## II,25
 
@@ -200,7 +200,7 @@ Estado: relido; sem marcador de dúvida no português.
 
 [...] e digo-te que não te irrites comigo, porque aqui vim [...]
 
-Estado: relido; sem marcador de dúvida no português.
+Relido contra o original; dúvidas continuam nas notas.
 
 ## II,26
 
@@ -208,7 +208,7 @@ Estado: relido; sem marcador de dúvida no português.
 
 temeroso diante de ti [?] [...]
 
-Estado: relido; dúvida aberta, N19.
+Relido contra o original; dúvidas continuam nas notas.
 
 ## II,27
 
@@ -216,4 +216,4 @@ Estado: relido; dúvida aberta, N19.
 
 [...]
 
-Estado: relido; sem marcador de dúvida no português.
+Relido contra o original; dúvidas continuam nas notas.

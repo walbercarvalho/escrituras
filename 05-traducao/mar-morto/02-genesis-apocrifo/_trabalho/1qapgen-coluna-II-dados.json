@@ -105,9 +105,9 @@
     },
     {
       "numero": "17",
-      "original": "אנפיך כדנא עליך שנא ושחת ורוחך כדן עליבא רטת .[… ארי אנה]",
+      "original": "אנפיך כדנא עליך שנא ושחת ורוחך כדן עליבא .[… ארי אנה]",
       "analise": "אנפיך כדנא עליך שנא ושחת ורוחך כדן עליבא רטת: teu rosto mudou e se deformou, e teu sopro/espírito aflito treme, רטת supralinear; pessoa passou para segunda pessoa na fala. O acréscimo pertence a 17, não a 18.",
-      "portugues": "teu rosto assim em ti mudou e se desfigurou, e tua ruach assim [está] aflita, treme? [... pois eu]"
+      "portugues": "teu rosto assim em ti mudou e se desfigurou, e tua ruach assim [está] aflita? [... pois eu]"
     },
     {
       "numero": "18",
@@ -117,9 +117,9 @@
     },
     {
       "numero": "19",
-      "original": "באדין אנה למך על מתושלח אבי וכולא לה חו[ית … חנוך]",
+      "original": "באדין אנה למך רטת על מתושלח אבי וכולא לה חו[ית … חנוך]",
       "analise": "על מתושלח אבי וכולא לה חו[ית … חנוך]: fui/junto a Metushelach meu pai e tudo a ele revelei, חוי Afel com final restaurado; Chanokh restaurado continua como complemento de 20.",
-      "portugues": "Então eu, Lemekh, [fui] [?] a Metushelach (Matusalém), meu pai, e tudo a ele [revelei] [... Chanokh (Enoque)]"
+      "portugues": "Então eu, Lemekh, corri [?] a Metushelach (Matusalém), meu pai, e tudo a ele [revelei] [... Chanokh (Enoque)]"
     },
     {
       "numero": "20",
@@ -240,12 +240,12 @@
     {
       "id": "N13",
       "linhas": "17",
-      "texto": "רטת é inserção supralinear impressa junto ao fim da linha 17. Foi incluída aqui e não anexada a 18/19. Jastrow II p. 1471 / PDF 788, רטט aramaico, tremer/agitar-se. Distingue-se de רט em 22. O apoio inglês não torna explícito esse treme; não foi omitido por isso."
+      "texto": "Correção de posição em 06/12/2026, após o primeiro fechamento: a ampliação de PDF 55 mostra רטת acima do espaço depois de Lemekh em II,19. Não pertence a II,17. Retirado treme de 17, cujo final é ruach aflita; acrescentado corri [?] em 19. A consulta anterior de Jastrow II p. 1471 / PDF 788, רטט, tremer, foi uma associação incorreta desta inserção e não fundamenta a tradução atual. Original de trabalho, português, HTML e pendências corrigidos; primeiro rascunho e análise inicial preservados como histórico."
     },
     {
       "id": "N14",
       "linhas": "18-19",
-      "texto": "O vacat e a passagem para Então eu, Lemekh separam a fala da mulher e a retomada do narrador. A análise preliminar de 18 antecipava o nome presente somente em 19; o português respeita a distribuição final. על em 19 não tem claramente a forma esperada de verbo de primeira pessoa. [Fui] [?] marca o nexo suprido; o inglês introduz ran como intervenção editorial. Não foi usado correu de modo silencioso."
+      "texto": "O vacat e a retomada Então eu, Lemekh separam a fala da mulher e a narração. A inserção רטת pertence a 19: primeira pessoa, corri, seguida de על, a/junto de. Corrigido [fui] do primeiro fechamento. Jastrow II p. 1454 / PDF 771, רהט aramaico, correr, oferece a família sem confirmar isoladamente a grafia breve qumrânica; permanece [?] nessa identificação morfológica. O apoio marca ran como intervenção. Não existe agora um verbo tremer em 17."
     },
     {
       "id": "N15",
@@ -260,7 +260,7 @@
     {
       "id": "N17",
       "linhas": "21-22",
-      "texto": "פליג é particípio passivo da partilha do lote; מחוין, particípio ativo plural, revelam, sem completar os agentes. Corrigida a distribuição do primeiro rascunho: שמע, ouviu, é conservado antes de Metushelach; as palavras seguintes estão restauradas. רט, correu, pode representar forma breve/defectiva da família רהט, Jastrow II p. 1454 / PDF 771, correr/ser rápido. A mesma página não fornece uma entrada própria para a grafia exata רט; a identificação é contextual, distinta de tremer de 17."
+      "texto": "פליג é particípio passivo da partilha do lote; מחוין, particípio ativo plural, revelam, sem completar os agentes. Corrigida a distribuição do primeiro rascunho: שמע, ouviu, é conservado antes de Metushelach; as palavras seguintes estão restauradas. רט, correu, pode representar forma breve/defectiva da família רהט, Jastrow II p. 1454 / PDF 771, correr/ser rápido. A mesma página não fornece uma entrada própria para a grafia exata רט; a identificação é contextual, em relação com a primeira pessoa רטת de 19, não com um verbo tremer de 17."
     },
     {
       "id": "N18",
@@ -280,7 +280,7 @@
     {
       "id": "N21",
       "linhas": "1-27",
-      "texto": "Conferência de 06/12/2026: releitura das imagens aramaicas p. 28,30 / PDF 53,55, incluindo recorte ampliado de 1-8 e inserção de 17. Depois do rascunho independente salvo, comparação com apoio p. 29,31 / PDF 54,56, somente o segmento II. Corrigidas a nominalização em 1, a ordem/restauração em 21, a disposição de [deste] em 15 e o final sem palavra segura de 25. Divergências justificadas nas notas: ímpeto, hora/bainha, ruach, treme e [fui]. Não houve colação com outro testemunho aramaico desta obra; comparações com narrativas de Gênesis não foram apresentadas como variantes deste rolo."
+      "texto": "Conferência de 06/12/2026: releitura das imagens aramaicas p. 28,30 / PDF 53,55, incluindo recorte ampliado de 1-8 e correção posterior da inserção רטת para 19. Depois do rascunho independente salvo, comparação com apoio p. 29,31 / PDF 54,56, somente o segmento II. Corrigidas a nominalização em 1, a ordem/restauração em 21, a disposição de [deste] em 15 e o final sem palavra segura de 25. Divergências justificadas nas notas: ímpeto, hora/bainha, ruach e a inserção corri de 19. Não houve colação com outro testemunho aramaico desta obra; comparações com narrativas de Gênesis não foram apresentadas como variantes deste rolo."
     }
   ],
   "apoio_paginas_pdf": [
