@@ -1,0 +1,223 @@
+{
+  "material": "Gênesis Apócrifo",
+  "testemunho": "1QapGen ar",
+  "coluna": "XIX",
+  "paginas_pdf": [
+    63,
+    65
+  ],
+  "linhas": [
+    {
+      "numero": "6",
+      "original": "…[…]…[…]…",
+      "analise": "6: vestígios e lacunas, sem palavra traduzível; o trecho anterior não foi recomposto.",
+      "portugues": "[...]"
+    },
+    {
+      "numero": "7",
+      "original": "…[…]. וקרית תמן ב[שם ]אל[הא] ואמרת אנתה הוא",
+      "analise": "וקרית תמן בשם אלהא ואמרת אנתה הוא: clamei/chamei ali no nome de Elaha e disse tu és; קרא/אמר perfeitos1, cópula pronominal אנתה הוא; nome e parte de Elaha restaurados. Não nomear o narrador antes da declaração conservada em 14.",
+      "portugues": "[...] e invoquei ali [o nome de] [Elaha] (אלהא, Deus), e disse: Tu [és]"
+    },
+    {
+      "numero": "8",
+      "original": "אל[הי א]ל[ה ע]ל[מיא …[…]… עד כען לא דבקתה לטורא קדישא ונגדת",
+      "analise": "אלהי אלה עלמיא: meu Deus, Deus de eternidades, parcialmente restaurados; títulos preservados Elahi/Elah da família Elaha, não hebraizar Elohai/Elohim. עד כען לא דבקתה לטורא קדישא: até agora não alcancei a montanha santa, דבק perfeito1 com heh final não regular; ונגדת, prossegui, נגד verbo de conduzir/puxar, sentido de viagem a consultar.",
+      "portugues": "[Elahi] (אלהי, meu Deus), [Elah] (אלה, Deus de) [eternidades] [...] Até agora não alcancei a montanha santa, e prossegui [?]"
+    },
+    {
+      "numero": "9",
+      "original": "ל… והוית אזל לדרומא … ואתית עד די דבקת לחברון ול[ה זמנא] אתב[נ]יאת חברון ויתבת",
+      "analise": "והוית אזל לדרומא: andava para sul, perífrase; ואתית עד די דבקת לחברון: vim até alcançar Chevron; ואתבניאת, foi construída, reflexivo/passivo feminino de בני; וישבת, sentei/morei, perfeito1; tempo e predicados parcialmente restaurados.",
+      "portugues": "para [...] e andava para o sul [...] e vim até alcançar Chevron (Hebrom), e [naquele tempo] Chevron foi [construída], e morei"
+    },
+    {
+      "numero": "10",
+      "original": "[תרתין שנין ת]מן vacat והוא כפנא בארעא דא כולא ושמעת די ע[בו]רא ה[וא] במצרין ונגדת",
+      "analise": "תרתין שנין תמן: dois anos ali, restauração; והוא כפנא בארעא דא כולה: houve fome nesta terra inteira; ושמעת די עבורא הוא במצרין: ouvi que cereal havia em Mitsrayin, שמ ע perfeito1; ונגדת continua em11. Não trocar cereal por toda comida genericamente.",
+      "portugues": "[dois anos] [ali]. E houve fome nesta terra inteira, e ouvi que [havia] [cereal] em Mitsrayin, e prossegui [?]"
+    },
+    {
+      "numero": "11",
+      "original": "ל[מעל] לארע מצרין […]…[… עד די דבק]ת לכרמונא נהרא חד מן",
+      "analise": "למעל לארע מצרין: para entrar na terra de Mitsrayin, עלל infinitivo restaurado; עד די דבקת לכרמונא נהרא חד מן: até alcançar Karmona, o rio, um de...; nome sem equivalente moderno fixado. A frase continua 12, não acrescentar Nilo à linha.",
+      "portugues": "para [entrar] na terra de Mitsrayin [...] [até que alcancei] Karmona, o rio, um dos"
+    },
+    {
+      "numero": "12",
+      "original": "ראשי נהרא …[…]כען אנחנא … ארענא [וח]לפת שבעת ראשי נהרא דן די",
+      "analise": "ראשי נהרא: cabeças/ramificações do rio, plural construto; כען אנחנא ארענא: agora nós, nossa terra, nexo quebrado; וחלפת שבעת ראשי נהרא דן: passei sete cabeças/braços deste rio, חלף perfeito1. Não reconstruir rota a partir de mapa atual.",
+      "portugues": "braços [?] do rio [...] agora nós [...] nossa terra [e] passei os sete braços [?] deste rio que"
+    },
+    {
+      "numero": "13",
+      "original": "…[…]א כען חלפנא ארענא ועלנא לארע בני חם לארע מצרין",
+      "analise": "כע ן חלפנא ארענא ועלנא לארע בני חם לארע מצרין: agora passamos nossa terra e entramos na terra dos filhos de Cham, terra de Mitsrayin; dois perfeitos1plural. Conjunção e começo perdidos não permitem preencher a migração.",
+      "portugues": "[...] agora passamos nossa terra e entramos na terra dos filhos de Cham, na terra de Mitsrayin."
+    },
+    {
+      "numero": "14",
+      "original": "vacat וחלמת אנה אברם חלם בלילה מעלי לארע מצרין וחזית בחלמי [וה]א ארז חד ותמרא",
+      "analise": "וחלמת אנה אברם חלם בלילה מעלי לארע מצרין: sonhei eu Avram um sonho na noite da minha entrada/antes de entrar, חלם perfeito1 + objeto cognato; וחזית בחלמי: vi em meu sonho, חזי perfeito1; והא ארז חד ותמרא: eis um cedro e uma palmeira, frase continua15. Nome אברם, não אברהם.",
+      "portugues": "E sonhei, eu, Avram (Abrão), um sonho na noite de minha entrada [?] na terra de Mitsrayin, e vi em meu sonho: [e eis] um cedro e uma palmeira"
+    },
+    {
+      "numero": "15",
+      "original": "חדא …[… ]וב[ני] אנוש אתו ובעון למקץ ולמעקר ל[א]רזא ולמשבק תמרתא בלחודיהה",
+      "analise": "חדא...ובני אנוש אתו ובעון למקץ ולמעקר לארזא: uma, filhos de humanos vieram e querem cortar/arrancar cedro, אתא perfeito3plural/בעא presente3plural e infinitivos; ולמשבק תמרתא בלחודיהה: deixar palmeira sozinha. A tav elevada em PDF63 integra תמרתא, removida da posição solta depois de למקץ.",
+      "portugues": "[...] e [filhos de] humanos vieram e queriam cortar e arrancar o [cedro], e deixar a palmeira sozinha."
+    },
+    {
+      "numero": "16",
+      "original": "ואכליאת תמרתא ואמרת אל תקוצו ל[א]רזא ארי תרינא מן שרש… …א ושביק ארזא בטלל תמרתא",
+      "analise": "ואכליאת תמרתא ואמרת: a palmeira clamou?/alterou-se? raiz a consultar; disse, perfeito3f; אל תקוצו לארזא: não corteis o cedro, proibição2plural; ארי תרינא מן שרש: nós dois de raiz..., referente truncado; ושביק ארזא בטלל תמרתא: cedro deixado à sombra da palmeira, particípio passivo.",
+      "portugues": "E a palmeira clamou e disse: Não corteis o [cedro], pois nós dois [somos] de raiz [...] E o cedro foi deixado à sombra da palmeira"
+    },
+    {
+      "numero": "17",
+      "original": "ולא [אתקץ] vacat ואתעירת בליליא מן שנתי ואמרת לשרי אנתתי חלם",
+      "analise": "ולא אתקץ: não foi cortado, reflexivo/passivo de קצץ restaurado; ואתעירת בליליא מן שנתי: acordei de noite do meu sono, perfeito1; ואמרת לשרי אנתתי: disse a Sarai minha mulher; חלם continua em18. Não identificar esposa como irmã ainda.",
+      "portugues": "e não [foi cortado]. E acordei de noite de meu sono, e disse a Sarai, minha mulher: Um sonho"
+    },
+    {
+      "numero": "18",
+      "original": "חלמת [אנה וא]דחל [מן] חלמא דן ואמרת לי אשתעי לי חלמך ואנדע ושרית לאשתעיא לה חלמא דן",
+      "analise": "חלמת אנה ואדחל מן חלמא דן: sonhei, temo este sonho, primeira pessoa e preposição restauradas; ואמרת לי אשתעי לי חלמך ואנדע: ela disse conta-me teu sonho e saberei, imperativo/futuro; ושרית לאשתעיא לה: comecei a narrar-lhe. Dois narradores de fala distinguidos.",
+      "portugues": "sonhei [eu, e] temo [por causa de] este sonho. E ela me disse: Conta-me teu sonho, e saberei. E comecei a contar-lhe este sonho"
+    },
+    {
+      "numero": "19",
+      "original": "[וחוית] ל[ה פשר] חלמא [דן ו]אמ[רת] … די יבעון למקטלני ולכי למשבק [ב]רם דא כול טבותא",
+      "analise": "וחוית לה פשר חלמא דן ואמרת: revelei interpretação do sonho e disse, vários segmentos restaurados; יבעון למקטלני ולכי למשבק: desejarão matar-me e a ti deixar, בעא impf3plural + infinitivos, sufixos eu/tu feminina; ברם דא כול טבותא: porém este todo bem..., frase continua20.",
+      "portugues": "[e mostrei] [a ela a interpretação] [deste] sonho [e disse] [...] que desejarão matar-me e deixar-te; [porém] este [é] todo o bem"
+    },
+    {
+      "numero": "20",
+      "original": "[די תעבדין עמי] בכול אתר די [נהך לה אמרי] עלי די אחי הוא ואחי בטליכי ותפלט נפשי בדיליכי",
+      "analise": "די תעבדין עמי...די נהך לה אמרי עלי די אחי הוא: benefício que farás comigo, todo lugar onde iremos, diz de mim meu irmão ele é, verbos femininos2 e imperativo; ואחי בטליכי ותפלט נפשי בדיליכי: viverei sob tua sombra, minha vida escapará por tua causa, futuro1 e נפשי sujeito3f.",
+      "portugues": "[que farás comigo]: em todo lugar onde [formos, diz] a meu respeito que ele [é] meu irmão; e viverei sob tua sombra, e minha vida escapará por tua causa."
+    },
+    {
+      "numero": "21",
+      "original": "[… יבעון] לאע[ד]יותכי מני ולמקטלני ובכת שרי על מלי בליליא דן",
+      "analise": "יבעון לאעדיותכי מני ולמקטלני: desejarão retirar-te de mim e matar-me, sufixo2f e1; ובכת שרי על מלי בליליא דן: chorou Sarai por minhas palavras nesta noite. Não suavizar o projeto de matar nem a mentira de parentesco.",
+      "portugues": "[...] [desejarão] [retirar-te] de mim e matar-me. E Sarai chorou por minhas palavras nesta noite."
+    },
+    {
+      "numero": "22",
+      "original": "[…]…[…] ופרעו צ[ען …] שרי למפנה לצען",
+      "analise": "ופרעו צען שרי למפנה לצען: Paro de Tsoan, começou a retornar a Tsoan, ou Sarai sujeito? שרי homógrafo do nome e verbo começar; contexto a consultar, não fixar simultaneamente os dois sentidos.",
+      "portugues": "[...] e Paro (faraó) [de Tsoan (Zoã)] [...] começou [?] a retornar a Tsoan."
+    },
+    {
+      "numero": "23",
+      "original": "[עמי והסתמרת י]תירא בנפשה די לא יחזנה כול [אנש חמש שני]ן ולסוף חמש שניא אלן",
+      "analise": "עמי והסתמרת יתירא בנפשה די לא יחזנה כול אנש חמש שנין: comigo, guardou-se muito para que ninguém a visse cinco anos, partes restauradas; ולסוף חמש שניא אלן: no fim destes cinco anos. Fonte mudou voz feminina sem sujeito inteiro conservado, não inventar ação.",
+      "portugues": "[comigo, e guardou-se] muito, para que nenhum [homem] a visse [durante cinco anos]. E no fim destes cinco anos"
+    },
+    {
+      "numero": "24",
+      "original": "[… אתו] תלתת גברין מן רברבי מצרי[ן …] די פרע[ו] צע[ן] על מל[י] ועל אנתתי והווא יהבין",
+      "analise": "אתו תלתת גברין מן רברבי מצרין: vieram três homens dos grandes de Mitsrayin, palavras iniciais restauradas; די פרעו צען על מלי ועל אנתתי: de Paro/Tsoan sobre minhas palavras e mulher; והווא יהבין: davam, perífrase3plural, continua25.",
+      "portugues": "[...] [vieram] três homens dos grandes de Mitsrayin [...] de [Paro] [de Tsoan], por causa de [minhas palavras] e de minha mulher, e davam"
+    },
+    {
+      "numero": "25",
+      "original": "[לי מתן שגיאן ובעו] ל[י] ל[אודעא] טבתא וחכמתא וקושטא וקרית קודמיהון ל[כתב] מלי חנוך",
+      "analise": "לי מתן שגיאן ובעו לי לאודעא טבתא וחכמתא וקושטא: muitos presentes, pediram-me conhecer bondade/sabedoria/verdade, primeiros segmentos restaurados; וקרית קודמיהון לכתב מלי חנוך: li diante deles escrito das palavras de Chanokh, letra/escrito parcial. Não decidir conteúdo do livro de Chanokh por outro testemunho.",
+      "portugues": "[a mim muitos presentes, e pediram] [a mim] para [dar a conhecer] bondade, sabedoria e verdade; e li diante deles o [escrito] das palavras de Chanokh"
+    },
+    {
+      "numero": "26",
+      "original": "[…] בכפנא די […]… ולא …ין למקם עד די … מלי",
+      "analise": "בכפנא די... ולא...ין למקם עד די...מלי: na fome que...não... levantar/permanecer...até que...palavras. Palavras quebradas não viram frases completas ou títulos.",
+      "portugues": "[...] na fome que [...] e não [...] pôr-se de pé até que [...] minhas palavras"
+    },
+    {
+      "numero": "27",
+      "original": "[…]ל[…]במאכל שגי ובמשתה[ … ]חמרא",
+      "analise": "במאכל שגי ובמשתה חמרא: com muita comida e bebida de vinho, segmento inicial e conector perdidos; não acrescentar festa formal.",
+      "portugues": "[...] com muita comida e com bebida [...] vinho."
+    },
+    {
+      "numero": "28-30",
+      "original": "[…]…[…]",
+      "analise": "28-30: intervalo sem palavra traduzível.",
+      "portugues": "[...]"
+    }
+  ],
+  "estado": "rascunho conferido; dúvidas e aprovação filológica pendentes",
+  "fonte": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+  "paginas_impressas": [
+    38,
+    40
+  ],
+  "notas": [
+    {
+      "id": "N1",
+      "linhas": "6-8",
+      "texto": "O começo está lacunoso. Nome e parte de Elaha em 7 e Elahi/Elah/eternidades em 8 são restaurações da edição, por isso as palavras portuguesas correspondentes estão entre colchetes. Elahi é a forma com sufixo meu, Elah a forma ligada ao complemento; não foram substituídas pelo hebraico Elohai/Elohim. Jastrow I p. 66-67 / PDF 82-83, אלה/אלהא, família Deus, já consultada em imagem; o verbete não certifica todas as flexões e vogais qumrânicas. קדישא em montanha santa é adjetivo, não título divino."
+    },
+    {
+      "id": "N2",
+      "linhas": "8-10",
+      "texto": "נגדת: proposta prossegui [?], verbo de deslocamento ligado à família נגד. Jastrow II p. 871 / PDF 188 registra puxar, conduzir, fluir e extensões, mas não resolve sozinho o emprego de viagem desta forma. O apoio entende partir; a nuance permanece aberta, sem importar o sentido de flagelar de outra construção."
+    },
+    {
+      "id": "N3",
+      "linhas": "9-10",
+      "texto": "Chevron (חברון, ḥbrwn), identificação tradicional Hebrom: Jastrow I p. 422 / PDF 438 tem verbete próprio. A etimologia do nome não foi fixada. A construção da cidade e os dois anos têm letras restauradas; traduziu-se toda palavra dependente dessas letras entre colchetes, sem reconstruir a história ausente."
+    },
+    {
+      "id": "N4",
+      "linhas": "11-13",
+      "texto": "Karmona (כרמונא, krmwnʾ) é o rio nomeado no original. Consulta negativa para entrada própria exata em Jastrow I p. 671 / PDF 687: כרם, כרמונא, Carmel e Carmi não comprovam identidade com este rio. ראשי, literalmente cabeças de, foi traduzido braços [?] na rede fluvial, duas vezes; cabeceiras continua alternativa. Não foi acrescentado Nilo nem um mapa moderno."
+    },
+    {
+      "id": "N5",
+      "linhas": "14-15",
+      "texto": "Avram (אברם, ʾbrm), forma distinta de Avraham/Abraão, identificação tradicional Abrão. Jastrow I p. 9 / PDF 25 foi consultado no setor אבר, sem verbete próprio do nome confirmado nessa página; não se declarou uma etimologia. מעלי: minha entrada, com a alternativa antes de minha entrada; a expressão temporal permanece [?], embora o apoio leia noite da entrada. Sonhei um sonho conserva o objeto repetido."
+    },
+    {
+      "id": "N6",
+      "linhas": "15-16",
+      "texto": "A tav elevada em PDF 63 pertence a תמרתא em 15. Foi incorporada à palavra palmeira, em vez de ficar solta depois de למקץ. ואכליאת, clamou: Jastrow I p. 63-64 / PDF 79-80 registra אכלי, clamar, Afel de כלי; a consulta corrigiu a hesitação inicial. A raiz comum do cedro e da palmeira está truncada, sem completar mesma ou única."
+    },
+    {
+      "id": "N7",
+      "linhas": "16-20",
+      "texto": "בטלל תמרתא, à sombra da palmeira, volta como בטליכי, sob tua sombra, em 20. Manteve-se a imagem compreensível; o apoio interpreta salvação/proteção. Não foi trocada silenciosamente por uma explicação. Em 17 a passiva foi cortado é restauração editorial."
+    },
+    {
+      "id": "N8",
+      "linhas": "17-18",
+      "texto": "Sarai (שרי, śry), não Sarah/Sara: Jastrow II p. 1628-1629 / PDF 945-946 distingue שרה e שרי, nome anterior de Sarah. Conservou-se Sarai, sem transferir para a narrativa uma mudança de nome de outro texto. Um sonho em 17 continua sonhei em 18; a quebra não funde as linhas."
+    },
+    {
+      "id": "N9",
+      "linhas": "19-21",
+      "texto": "Restaurações em 19-20: mostrei, a ela a interpretação, deste, disse, parte de porém, que farás comigo, formos e diz. A tradução conserva o plano de matar o narrador e poupar a mulher, a instrução de declarar parentesco e o choro dela. Vida traduz נפשי no risco de morte, não um segundo personagem ou doutrina de alma."
+    },
+    {
+      "id": "N10",
+      "linhas": "22",
+      "texto": "שרי permite a leitura verbal começou [?] e o nome próprio Sarai. O apoio apresenta Sarai antes de ir a Tsoan; a lacuna impede fixar o sujeito e o nexo. A proposta verbal é provisória, não uma correção da fonte. Paro (פרעו, prʿw), faraó, e Tsoan (צען, ṣʿn), Zoã, são propostas de forma simples. Consultas negativas para verbetes próprios exatos: Jastrow II p. 1235 / PDF 552, família פרע, e p. 1285 / PDF 602, região alfabética de צעל; essas páginas não confirmam os nomes nem uma localização moderna."
+    },
+    {
+      "id": "N11",
+      "linhas": "23-25",
+      "texto": "A cautela de Sarai e cinco anos em 23 dependem de restaurações. Em 25 לאודעא é infinitivo causativo, dar a conhecer; a primeira redação para conhecer foi corrigida após conferência da forma. O apoio interpreta que esperavam dele bondade, sabedoria e verdade. Conserva-se a estrutura do pedido sem copiar a frase inglesa. Escrito é restauração de כתב; palavras de Chanokh não autoriza inserir o conteúdo de 1 Enoque."
+    },
+    {
+      "id": "N12",
+      "linhas": "26-30",
+      "texto": "Os fragmentos de fome, pôr-se de pé, minhas palavras, comida, bebida e vinho não foram completados com uma cena de banquete. O intervalo 28-30 é um registro de lacuna, não três linhas recuperadas. Vestígios sem palavra não recebem tradução inventada."
+    },
+    {
+      "id": "N13",
+      "linhas": "6-30",
+      "texto": "Rascunho português salvo antes do apoio inglês desta coluna. Conferência posterior: aramaico p. 38,40 / PDF 63,65; inglês p. 39,41 / PDF 64,66. Releitura por linha, incluindo inserção elevada, restaurações e repetições. Não há segunda transcrição do mesmo trecho colacionada nesta entrega; paralelos de Gênesis não foram misturados ao testemunho. As dúvidas e propostas onomásticas aguardam o outro projeto de revisão."
+    }
+  ],
+  "data_conferencia": "07/12/2026"
+}

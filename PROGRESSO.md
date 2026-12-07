@@ -16,7 +16,7 @@
 
 Primeiro texto escolhido: Regra da Comunidade (1QS), em 05/12/2026 (F20). As onze colunas, I-XI, estão traduzidas e conferidas em rascunho: 283 linhas textuais e dois espaços adicionais de VII. O estilo de I foi aprovado (F26); revisão filológica futura e aprovação integral pendentes.
 
-HTML integral: 05-traducao/mar-morto/01-regra-da-comunidade/1qs-leitura.html. Balanço do rascunho: balanco.md na mesma pasta. Há 123 ocorrências de [?] em 106 linhas e 250 notas. Próximo material escolhido: Gênesis Apócrifo, 1QapGen, opção D, conforme F31-F32. Jastrow I-II recebidos e usados em 06/12/2026. Colunas I-II,V-VII,X-XVII em rascunho conferido: 202 registros, 171 com palavras; HTML parcial atualizado. Preparação em 05-traducao/mar-morto/02-genesis-apocrifo/preparacao.md.
+HTML integral: 05-traducao/mar-morto/01-regra-da-comunidade/1qs-leitura.html. Balanço do rascunho: balanco.md na mesma pasta. Há 123 ocorrências de [?] em 106 linhas e 250 notas. Próximo material escolhido: Gênesis Apócrifo, 1QapGen, opção D, conforme F31-F32. Jastrow I-II recebidos e usados em 06/12/2026. Colunas I-II,V-VII,X-XVII,XIX-XX em rascunho conferido: 259 registros, 225 com palavras; HTML parcial atualizado. Preparação em 05-traducao/mar-morto/02-genesis-apocrifo/preparacao.md.
 
 ## Pendências conhecidas
 
@@ -193,22 +193,16 @@ As entregas 1qs-coluna-X.md e 1qs-coluna-XI.md estão na pasta do tratado. Não 
 
 ## Quadro atual: Gênesis Apócrifo, 1QapGen
 
-Atualização: 06/12/2026. Walber escolheu D e autorizou seguir até o fim do livro. O trabalho continua autorizado; falta referência para as consultas aramaicas.
+Atualização: 07/12/2026. Continuidade até o fim autorizada por F32.
 
-| Tarefa | Estado | Quantidade ou evidência |
+| Tarefa | Estado | Evidência |
 |---|---|---|
-| Escolha e continuidade | Registradas | F31 e F32 |
-| Ler registros e lições de 1QS | Realizado | Aplicar limites de extração, corpus e testemunho |
-| Identificar o original local | Concluído | Study Edition p. 28-48 / PDF 53-73 |
-| Conferir cabeçalhos e fronteiras | Realizado | 17 colunas identificadas em 11 páginas originais |
-| Preservar a extração de trabalho | Realizado | Bruta, com posições; ainda não reconstituída por linha |
-| Conferir integridade da fonte | Realizado | SHA-256 igual ao registro anterior |
-| Dicionário de aramaico | Pendente | Jastrow, 1903, volumes I e II, não localizado na pasta |
-| Análise e tradução | Ainda não iniciadas | 0 linhas traduzidas; 0 verbetes aramaicos consultados |
-| HTML e balanço | Pendentes | Serão produzidos com a tradução efetiva |
-
-As colunas sem unidade própria na edição não serão completadas de memória. A entrada de fragmentos 1Q20, PDF 51, fica identificada separadamente da sequência principal. CTLevi, que começa em PDF 73, não integra o livro escolhido. A ausência do dicionário é dependência bibliográfica, não uma dúvida de interpretação já traduzida.
-
+| Fonte e Jastrow I-II | Concluído | PDFs locais identificados, consultas em imagem nas notas |
+| Tradução e conferência | Quinze colunas feitas | 259 registros, 225 com palavras, 170 notas |
+| Dúvidas reservadas | Registradas | 101 marcas em 80 registros; 36 propostas onomásticas separadas |
+| HTML | Parcial atualizado | Texto e notas das quinze colunas |
+| Próximas unidades | Em andamento | XXI-XXII, depois fragmentos 1Q20 |
+| Encerramento | Pendente | Balanço, lições e conferência final |
 
 ## 06/12/2026: Gênesis Apócrifo I-II
 
@@ -244,3 +238,6 @@ As colunas sem unidade própria na edição não serão completadas de memória.
 - Rascunhos independentes anteriores ao apoio; aramaico PDF 61,63, apoio posterior PDF 62,64, somente XV-XVII. Recorte ampliado de מחען em XVII,11. Nomes/direções antigos preservados, sem mapa moderno inventado.
 - Corrigido XI,15: serão corresponde ao verbo להון e teve colchetes retirados; mesma pendência mantida aberta. Em XV,9, a hipótese de erros/arrependimento foi retirada; maioria deles [?] é quantitativa. Braço de mar/língua, limites e nomes não demonstrados continuam marcados.
 - HTML parcial atualizado. Próximo lote: XIX-XXII, as quatro colunas principais restantes; XVIII não é transcrita nesta seção. Depois: fragmentos separados de 1Q20 e balanço final. Continuidade autorizada por F32; livro ainda não encerrado.
+
+
+Atualização de 1QapGen em 07/12/2026, lote XIX-XX: quinze colunas conferidas em rascunho, I-II,V-VII,X-XVII,XIX-XX; 259 registros (225 com palavras), 170 notas e 101 marcas de dúvida em 80 registros. HTML parcial atualizado; próximas XXI-XXII e fragmentos separados 1Q20, depois balanço. Há 36 propostas onomásticas. Revisão futura e aprovação pendentes; contagens anteriores são históricas.

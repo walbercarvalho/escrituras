@@ -265,3 +265,29 @@ Propostas aramaicas; vogais convencionais na forma simples, não vogais conserva
 Variações do mesmo nome: גמר em XVII,16 e גומר em XII,12 recebem Gomer; משך em XVII,18 e משוך em XII,12 recebem a proposta Meshukh. A ausência/presença de waw foi preservada no original de cada linha e registrada em nota, sem inventar personagens novos nem corrigir silenciosamente as letras. Lud em XVII,17 permanece [?] como identificação geográfica; Lydia/Lídia do apoio é hipótese distinta de Lod/Lydda e do nome pessoal de XII.
 
 Escolhas contextuais: מגלא, foice, XV,10, Jastrow II p. 728 / PDF 45, distinta de rolo; מלאכין, mensageiros, XV,14, II p. 786 / PDF 103, mensageiro/anjo; לשנא/לשנה, braço [de mar] [?], XVI,9 e XVII, literal língua, II p. 720 / PDF 37, extensões para faixa/entrada; עדב, lote, XVI,12, II p. 1043 / PDF 360; עין, nascente [?] na expressão כעין מן, XVI,17, II p. 1072 / PDF 389, sem confirmação da expressão inteira. משגיתהון em XV,9, maioria deles [?], hipótese quantitativa da família סגי, II p. 954-955 / PDF 271-272; retirada a proposta inicial de erros e arrependimento. נגאותא, ilhas [?], e מחען, seio [?], continuam sem verbetes exatos confirmados: consultas negativas e limites nas notas. ימין, direita da terra em XV,10-11, não foi trocado silenciosamente por sul. Grande mar salgado não foi identificado automaticamente com Mar Morto.
+
+
+## 1QapGen XIX-XX, 06-07/12/2026
+
+Propostas de forma simples, com vogais convencionais e consoantes preservadas. Referência lexical não é aprovação filológica; resultados negativos não provam ausência de verbete em todo o dicionário.
+
+| Original | Consoantes | Forma no texto | Primeira ocorrência | Sentido/limite | Consulta Jastrow |
+|---|---|---|---|---|---|
+| חברון | ḥbrwn | Chevron (Hebrom) | XIX,9 | nome de lugar; identificação tradicional Hebrom, etimologia não fixada | I p. 422 / PDF 438, verbete חברון |
+| כרמונא | krmwnʾ | Karmona | XIX,11 | nome de rio; identidade moderna e sentido não estabelecidos | I p. 671 / PDF 687, כרמונא/כרם e nomes próximos, sem identidade do rio comprovada |
+| אברם | ʾbrm | Avram (Abrão) | XIX,14 | nome pessoal; distinto de Avraham, etimologia não fixada | I p. 9 / PDF 25, busca no setor אבר sem entrada própria confirmada |
+| שרי | śry | Sarai | XIX,17 | nome pessoal anterior a Sarah na referência; sem substituir sua grafia | II p. 1628-1629 / PDF 945-946, שרה e שרי |
+| פרעו | prʿw | Paro (faraó) | XIX,22 | título real; grafia final waw preservada; vogais convencionais | II p. 1235 / PDF 552, família פרע, sem entrada própria exata confirmada |
+| צען | ṣʿn | Tsoan (Zoã) | XIX,22, parcialmente restaurado | nome de lugar; identidade moderna e etimologia não fixadas | II p. 1285 / PDF 602, busca em região próxima sem entrada própria confirmada |
+| חרקנוש | ḥrqnwš | Chirqanosh (Hircano) | XX,8 | nome pessoal; sem identificação histórica ou etimologia fixadas | I p. 506 / PDF 522, setor חרק, sem entrada própria confirmada |
+| לוט | lwṭ | Lot (Ló) | XX,11 | nome pessoal; sobrinho de Avram; etimologia não fixada | II p. 696 / PDF 13, לוט I |
+| הגר | hgr | Hagar (Agar) | XX,32 | nome pessoal; nenhuma etimologia ou descrição externa acrescentada | I p. 332 / PDF 348, הגר |
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta e limite |
+|---|---|---|---|---|---|
+| אלהי | ʾlhy, vogais convencionais | Elahi | meu Deus | XIX,8, restaurado em parte | I p. 66-67 / PDF 82-83, família אלה/אלהא; não certifica sozinho o sufixo qumrânico |
+| אלה | ʾlh, vogais convencionais | Elah | Deus de | XIX,8, restaurado em parte | mesma família; estado construto contextual |
+| מרי | mry, vogais convencionais | Mari | meu Senhor | XX,12 | II p. 834 / PDF 151, מר/מרי/מרא; tratamento divino aqui, humano em XX,25 traduzido |
+| שליט | šlyṭ, vogais convencionais | Shallit | Soberano | XX,13 | II p. 1581,1583 / PDF 898,900, שלט/שליט; vogais não conservadas |
+
+Escolhas revistas: אכלי, clamou, XIX,16, Jastrow I p. 63-64 / PDF 79-80; מתגר, obter benefício [?], XX,10, II p. 1646-1647 / PDF 963-964, distinto de homógrafos de disputa; חוש/חשא, fiquei em silêncio, XX,16, I p. 509-510 / PDF 525-526; אנס, à força, XX,11, I p. 86 / PDF 102; אשף, conjuradores, XX,19, I p. 129 / PDF 145; אסי/אסיא, médicos/curar, XX,19, I p. 93 / PDF 109; ניגדא, açoite, para flagelos de XX,18-25, II p. 873 / PDF 190, sentido distinto da viagem de XIX; בוץ, linho fino, XX,31, I p. 147 / PDF 163; ארגואן, púrpura, XX,31, I p. 115 / PDF 131. מקור מכדש/כתש, feridora [?], e שחלניא, chagas [?], permanecem sem confirmação inequívoca da forma exata; ver XX N8,N12. ידי, minha mão [?], admite plural minhas mãos em XX,22.29.

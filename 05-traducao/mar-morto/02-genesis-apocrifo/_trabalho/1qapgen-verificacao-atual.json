@@ -91,6 +91,20 @@
       "notas": 11,
       "marcadores": 8,
       "registros_com_duvida": 4
+    },
+    "XIX": {
+      "registros": 23,
+      "com_palavras": 21,
+      "notas": 13,
+      "marcadores": 6,
+      "registros_com_duvida": 5
+    },
+    "XX": {
+      "registros": 34,
+      "com_palavras": 33,
+      "notas": 17,
+      "marcadores": 11,
+      "registros_com_duvida": 9
     }
   },
   "html_original_portugues_e_notas_exatos": true,

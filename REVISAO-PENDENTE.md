@@ -328,3 +328,42 @@ Propostas onomásticas adicionais, sem etimologia validada; a identificação tr
 | 1QAPGEN-ONOMA-25 | תורא | Tura (Tauro) [?] | XVII,10 | nome/designação monte do touro, identidade ainda aberta; II p. 1656 / PDF 973, תורא, boi/touro; I p. 522 / PDF 538, Taurus Amanus em outra forma |
 | 1QAPGEN-ONOMA-26 | פורת | Purat (Eufrates) | XVII,12 | nome de rio; identificação tradicional Eufrates; II p. 1244 / PDF 561, פרת, Eufrates; grafia sem waw, distinta da fonte |
 | 1QAPGEN-ONOMA-27 | אמנא | Amana | XVII,14 | nome geográfico; classe e identificação moderna não fixadas; I p. 522 / PDF 538, Amanus, e p. 78 / PDF 94, Amanah/Abanah, não provam identidade desta ocorrência |
+
+
+## 1QapGen XIX-XX, 07/12/2026
+
+Ocorrências provisórias: original e proposta integral nos JSON de cada coluna; motivos e referências nas notas. Sem validação filológica.
+
+| ID | Passagem | Nota | Entrega |
+|---|---|---|---|
+| 1QAPGEN-XIX-8-1 | XIX,8, marcador 1 | N1, N2 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XIX.md) |
+| 1QAPGEN-XIX-10-1 | XIX,10, marcador 1 | N2, N3 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XIX.md) |
+| 1QAPGEN-XIX-12-1 | XIX,12, marcador 1 | N4 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XIX.md) |
+| 1QAPGEN-XIX-12-2 | XIX,12, marcador 2 | N4 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XIX.md) |
+| 1QAPGEN-XIX-14-1 | XIX,14, marcador 1 | N5 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XIX.md) |
+| 1QAPGEN-XIX-22-1 | XIX,22, marcador 1 | N10 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XIX.md) |
+| 1QAPGEN-XX-3-1 | XX,3, marcador 1 | N1 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XX.md) |
+| 1QAPGEN-XX-3-2 | XX,3, marcador 2 | N1 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XX.md) |
+| 1QAPGEN-XX-7-1 | XX,7, marcador 1 | N2 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XX.md) |
+| 1QAPGEN-XX-10-1 | XX,10, marcador 1 | N3, N4 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XX.md) |
+| 1QAPGEN-XX-16-1 | XX,16, marcador 1 | N8 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XX.md) |
+| 1QAPGEN-XX-17-1 | XX,17, marcador 1 | N9 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XX.md) |
+| 1QAPGEN-XX-22-1 | XX,22, marcador 1 | N11 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XX.md) |
+| 1QAPGEN-XX-26-1 | XX,26, marcador 1 | N12, N13 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XX.md) |
+| 1QAPGEN-XX-26-2 | XX,26, marcador 2 | N12, N13 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XX.md) |
+| 1QAPGEN-XX-29-1 | XX,29, marcador 1 | N13 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XX.md) |
+| 1QAPGEN-XX-34-1 | XX,34, marcador 1 | N16 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XX.md) |
+
+Propostas onomásticas adicionais; páginas consultadas e limites no glossário e nas notas XIX N3-N5,N8,N10 e XX N3,N5,N15.
+
+| ID | Original | Proposta | Passagem | Limite |
+|---|---|---|---|---|
+| 1QAPGEN-ONOMA-28 | חברון | Chevron (Hebrom) | XIX,9 | nome de lugar; identificação tradicional Hebrom, etimologia não fixada; I p. 422 / PDF 438, verbete חברון |
+| 1QAPGEN-ONOMA-29 | כרמונא | Karmona | XIX,11 | nome de rio; identidade moderna e sentido não estabelecidos; I p. 671 / PDF 687, כרמונא/כרם e nomes próximos, sem identidade do rio comprovada |
+| 1QAPGEN-ONOMA-30 | אברם | Avram (Abrão) | XIX,14 | nome pessoal; distinto de Avraham, etimologia não fixada; I p. 9 / PDF 25, busca no setor אבר sem entrada própria confirmada |
+| 1QAPGEN-ONOMA-31 | שרי | Sarai | XIX,17 | nome pessoal anterior a Sarah na referência; sem substituir sua grafia; II p. 1628-1629 / PDF 945-946, שרה e שרי |
+| 1QAPGEN-ONOMA-32 | פרעו | Paro (faraó) | XIX,22 | título real; grafia final waw preservada; vogais convencionais; II p. 1235 / PDF 552, família פרע, sem entrada própria exata confirmada |
+| 1QAPGEN-ONOMA-33 | צען | Tsoan (Zoã) | XIX,22, parcialmente restaurado | nome de lugar; identidade moderna e etimologia não fixadas; II p. 1285 / PDF 602, busca em região próxima sem entrada própria confirmada |
+| 1QAPGEN-ONOMA-34 | חרקנוש | Chirqanosh (Hircano) | XX,8 | nome pessoal; sem identificação histórica ou etimologia fixadas; I p. 506 / PDF 522, setor חרק, sem entrada própria confirmada |
+| 1QAPGEN-ONOMA-35 | לוט | Lot (Ló) | XX,11 | nome pessoal; sobrinho de Avram; etimologia não fixada; II p. 696 / PDF 13, לוט I |
+| 1QAPGEN-ONOMA-36 | הגר | Hagar (Agar) | XX,32 | nome pessoal; nenhuma etimologia ou descrição externa acrescentada; I p. 332 / PDF 348, הגר |

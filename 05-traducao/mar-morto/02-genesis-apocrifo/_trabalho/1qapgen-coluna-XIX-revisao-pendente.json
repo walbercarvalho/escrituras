@@ -1,0 +1,94 @@
+[
+  {
+    "id": "1QAPGEN-XIX-8-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XIX",
+    "linha": "8",
+    "ocorrencia": 1,
+    "original": "אל[הי א]ל[ה ע]ל[מיא …[…]… עד כען לא דבקתה לטורא קדישא ונגדת",
+    "proposta_portuguesa": "[Elahi] (אלהי, meu Deus), [Elah] (אלה, Deus de) [eternidades] [...] Até agora não alcancei a montanha santa, e prossegui [?]",
+    "notas": [
+      "N1",
+      "N2"
+    ],
+    "motivo": "O começo está lacunoso. Nome e parte de Elaha em 7 e Elahi/Elah/eternidades em 8 são restaurações da edição, por isso as palavras portuguesas correspondentes estão entre colchetes. Elahi é a forma com sufixo meu, Elah a forma ligada ao complemento; não foram substituídas pelo hebraico Elohai/Elohim. Jastrow I p. 66-67 / PDF 82-83, אלה/אלהא, família Deus, já consultada em imagem; o verbete não certifica todas as flexões e vogais qumrânicas. קדישא em montanha santa é adjetivo, não título divino. נגדת: proposta prossegui [?], verbo de deslocamento ligado à família נגד. Jastrow II p. 871 / PDF 188 registra puxar, conduzir, fluir e extensões, mas não resolve sozinho o emprego de viagem desta forma. O apoio entende partir; a nuance permanece aberta, sem importar o sentido de flagelar de outra construção.",
+    "estado": "revisão futura em outro projeto; não validado"
+  },
+  {
+    "id": "1QAPGEN-XIX-10-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XIX",
+    "linha": "10",
+    "ocorrencia": 1,
+    "original": "[תרתין שנין ת]מן vacat והוא כפנא בארעא דא כולא ושמעת די ע[בו]רא ה[וא] במצרין ונגדת",
+    "proposta_portuguesa": "[dois anos] [ali]. E houve fome nesta terra inteira, e ouvi que [havia] [cereal] em Mitsrayin, e prossegui [?]",
+    "notas": [
+      "N2",
+      "N3"
+    ],
+    "motivo": "נגדת: proposta prossegui [?], verbo de deslocamento ligado à família נגד. Jastrow II p. 871 / PDF 188 registra puxar, conduzir, fluir e extensões, mas não resolve sozinho o emprego de viagem desta forma. O apoio entende partir; a nuance permanece aberta, sem importar o sentido de flagelar de outra construção. Chevron (חברון, ḥbrwn), identificação tradicional Hebrom: Jastrow I p. 422 / PDF 438 tem verbete próprio. A etimologia do nome não foi fixada. A construção da cidade e os dois anos têm letras restauradas; traduziu-se toda palavra dependente dessas letras entre colchetes, sem reconstruir a história ausente.",
+    "estado": "revisão futura em outro projeto; não validado"
+  },
+  {
+    "id": "1QAPGEN-XIX-12-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XIX",
+    "linha": "12",
+    "ocorrencia": 1,
+    "original": "ראשי נהרא …[…]כען אנחנא … ארענא [וח]לפת שבעת ראשי נהרא דן די",
+    "proposta_portuguesa": "braços [?] do rio [...] agora nós [...] nossa terra [e] passei os sete braços [?] deste rio que",
+    "notas": [
+      "N4"
+    ],
+    "motivo": "Karmona (כרמונא, krmwnʾ) é o rio nomeado no original. Consulta negativa para entrada própria exata em Jastrow I p. 671 / PDF 687: כרם, כרמונא, Carmel e Carmi não comprovam identidade com este rio. ראשי, literalmente cabeças de, foi traduzido braços [?] na rede fluvial, duas vezes; cabeceiras continua alternativa. Não foi acrescentado Nilo nem um mapa moderno.",
+    "estado": "revisão futura em outro projeto; não validado"
+  },
+  {
+    "id": "1QAPGEN-XIX-12-2",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XIX",
+    "linha": "12",
+    "ocorrencia": 2,
+    "original": "ראשי נהרא …[…]כען אנחנא … ארענא [וח]לפת שבעת ראשי נהרא דן די",
+    "proposta_portuguesa": "braços [?] do rio [...] agora nós [...] nossa terra [e] passei os sete braços [?] deste rio que",
+    "notas": [
+      "N4"
+    ],
+    "motivo": "Karmona (כרמונא, krmwnʾ) é o rio nomeado no original. Consulta negativa para entrada própria exata em Jastrow I p. 671 / PDF 687: כרם, כרמונא, Carmel e Carmi não comprovam identidade com este rio. ראשי, literalmente cabeças de, foi traduzido braços [?] na rede fluvial, duas vezes; cabeceiras continua alternativa. Não foi acrescentado Nilo nem um mapa moderno.",
+    "estado": "revisão futura em outro projeto; não validado"
+  },
+  {
+    "id": "1QAPGEN-XIX-14-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XIX",
+    "linha": "14",
+    "ocorrencia": 1,
+    "original": "vacat וחלמת אנה אברם חלם בלילה מעלי לארע מצרין וחזית בחלמי [וה]א ארז חד ותמרא",
+    "proposta_portuguesa": "E sonhei, eu, Avram (Abrão), um sonho na noite de minha entrada [?] na terra de Mitsrayin, e vi em meu sonho: [e eis] um cedro e uma palmeira",
+    "notas": [
+      "N5"
+    ],
+    "motivo": "Avram (אברם, ʾbrm), forma distinta de Avraham/Abraão, identificação tradicional Abrão. Jastrow I p. 9 / PDF 25 foi consultado no setor אבר, sem verbete próprio do nome confirmado nessa página; não se declarou uma etimologia. מעלי: minha entrada, com a alternativa antes de minha entrada; a expressão temporal permanece [?], embora o apoio leia noite da entrada. Sonhei um sonho conserva o objeto repetido.",
+    "estado": "revisão futura em outro projeto; não validado"
+  },
+  {
+    "id": "1QAPGEN-XIX-22-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XIX",
+    "linha": "22",
+    "ocorrencia": 1,
+    "original": "[…]…[…] ופרעו צ[ען …] שרי למפנה לצען",
+    "proposta_portuguesa": "[...] e Paro (faraó) [de Tsoan (Zoã)] [...] começou [?] a retornar a Tsoan.",
+    "notas": [
+      "N10"
+    ],
+    "motivo": "שרי permite a leitura verbal começou [?] e o nome próprio Sarai. O apoio apresenta Sarai antes de ir a Tsoan; a lacuna impede fixar o sujeito e o nexo. A proposta verbal é provisória, não uma correção da fonte. Paro (פרעו, prʿw), faraó, e Tsoan (צען, ṣʿn), Zoã, são propostas de forma simples. Consultas negativas para verbetes próprios exatos: Jastrow II p. 1235 / PDF 552, família פרע, e p. 1285 / PDF 602, região alfabética de צעל; essas páginas não confirmam os nomes nem uma localização moderna.",
+    "estado": "revisão futura em outro projeto; não validado"
+  }
+]

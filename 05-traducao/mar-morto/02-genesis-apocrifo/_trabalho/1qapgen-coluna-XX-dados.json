@@ -1,0 +1,309 @@
+{
+  "material": "Gênesis Apócrifo",
+  "testemunho": "1QapGen ar",
+  "coluna": "XX",
+  "paginas_pdf": [
+    65,
+    67
+  ],
+  "linhas": [
+    {
+      "numero": "1",
+      "original": "…[…]…",
+      "analise": "1: vestígios e lacunas, sem palavra traduzível.",
+      "portugues": "[...]"
+    },
+    {
+      "numero": "2",
+      "original": "…[…] כמה … ושפיר לה צלם אנפיהא וכמא",
+      "analise": "כמה ושפיר לה צלם אנפיהא וכמא: quanto e belo a imagem de seu rosto; fórmula exclamativa, não pergunta real; pronomes femininos; conectores perdidos antes de quanto não recompostos.",
+      "portugues": "[...] quão [...] e bela [é] a forma de seu rosto, e quão"
+    },
+    {
+      "numero": "3",
+      "original": "[נ]עים וכמא רקיק לה שער ראישה כמא יאין להון לה עיניהא ומא רגג הוא לה אנפהא וכול נץ",
+      "analise": "נעים...רקיק לה שער ראישה: agradável/delicado cabelo da cabeça; כמה יאין עיניהא: quão belos seus olhos; ומה רגג הוא לה אנפהא וכול נץ: quanto desejável rosto e todo florescimento..., final continua4. Adjetivos e exclamações repetidos, raiz רגג a consultar.",
+      "portugues": "[agradável], e quão fino [é] o cabelo de sua cabeça, quão belos [são] seus olhos, e quão desejável [é] seu rosto [?], e todo o esplendor [?]"
+    },
+    {
+      "numero": "4",
+      "original": "אנפיהא … כמא יאא לה חדיה וכמא שפיר לה כול לבנהא דרעיהא מא שפירן וידיהא כמא",
+      "analise": "אנפיהא...יאא לה חדיה: rosto, belo seio/peito dela; שפר כול לבנהא: beleza/brancura dela toda, לבן; דרעיהא מא שפירן וידיהא כמא: braços belos e mãos como..., feminino plural, final continua5. Não omitir peito por pudor.",
+      "portugues": "de seu rosto [...] quão belos [são] seus seios, e quão bela [é] toda a sua brancura. Seus braços, quão belos, e suas mãos, quão"
+    },
+    {
+      "numero": "5",
+      "original": "כלילן וחמיד כול מחזה יד[י]הא כמא יאין כפיהא ומא אריכן וקטינן כול אצבעת ידיהא רגליהא",
+      "analise": "כלילן וחמיד כול מחזה ידיהא: perfeitas e desejável todo aspecto de mãos; כמה יאין כפיהא: belas palmas; אריכן וקטינן כול אצבעת ידיהא: longos e finos dedos; רגליהא continua6. Yod de ידיהא parcialmente restaurado.",
+      "portugues": "perfeitas; e desejável [é] todo o aspecto de suas [mãos]; quão belas [são] suas palmas, e quão longos e finos [são] todos os dedos de suas mãos. Seus pés,"
+    },
+    {
+      "numero": "6",
+      "original": "כמא שפירן וכמא שלמא להן לה שקיהא וכל בתולן וכלאן די יעלן לגנון לא ישפרן מנהא ועל כול",
+      "analise": "כמה שפירן...שלמא להן לה שקיהא: pés belos, pernas harmoniosas, dois grupos, não fundir; וכל בתולן וכל אן די יעלן לגנון לא ישפרן מנהא: virgens/noivas que entram na câmara nupcial não mais belas que ela; כל אן pode noivas, a consultar; numeral noivo não inventado.",
+      "portugues": "quão belos, e quão perfeitas [são] suas pernas. E todas as virgens e noivas que entram na câmara nupcial não são mais belas do que ela; e acima de todas"
+    },
+    {
+      "numero": "7",
+      "original": "נשין שופר שפרה ועליא שפרהא לעלא מן כולהן ועם כול שפרא דן חכמא שגיא עמהא ודלידיהא",
+      "analise": "ועל כול נשין שופר שפרה: beleza da beleza supera mulheres, repetição e adjetivos; ועליא שפרהא: elevada a beleza dela, עליא não título divino Ilaya aqui; חכמה שגיא עמהא ודלידיהא: grande sabedoria com ela e o que dela..., construção termina8.",
+      "portugues": "as mulheres sua beleza [é] bela, e sua beleza [é] elevada acima de todas elas. E com toda esta beleza [há] muita sabedoria com ela; e tudo que [é] dela [?]"
+    },
+    {
+      "numero": "8",
+      "original": "יאא וכדי שמע מלכא מלי חרקנוש ומלי תרין חברוהי די פם חד תלתהון ממללין שגי רחמה ושלח",
+      "analise": "יאא: belo, completa7; וכדי שמע מלכא מלי חרקנוש ומלי תרין חברוהי די פם חד תלתהון ממללין: rei ouviu Chirqanosh e dois companheiros, os três falando uma boca; שגי רחמה ושלח: muito a amou, enviou, dois perfeitos3.",
+      "portugues": "[é] belo. E quando o rei ouviu as palavras de Chirqanosh (Hircano) e as palavras de seus dois companheiros, que falavam os três [com] uma só boca, amou-a muito, e enviou"
+    },
+    {
+      "numero": "9",
+      "original": "לעובע דברהא וחזהא ואתמה על כול שפרהא ונסבהא לה לאנתא ובעא למקטלני ואמרת שרי",
+      "analise": "לעובע דבר הא וחזהא ואתמה על כול שפרהא: procurá-la, levou-a, viu-a, espantou-se com beleza; ונסבהא לה לאנתא: tomou-a para mulher; ובעא למקטלני: quis matar-me; ואמרת שרי: Sarai disse, não confundir1p anterior e3f aqui.",
+      "portugues": "para procurar trazê-la, e viu-a e admirou-se de toda a sua beleza, e tomou-a para si por mulher, e desejou matar-me; e Sarai disse"
+    },
+    {
+      "numero": "10",
+      "original": "למלכא דאחי הוא כדי הוית מתגר על דילהא ושביקת אנה אברם בדילהא ולא קטילת ובכית אנה",
+      "analise": "למלכא דאחי הוא כדי הוית מתגר על דילהא: ao rei, meu irmão ele é, enquanto eu era hostilizado/disputava por ela, מתגר reflexivo/passivo a consultar; ושביקת אנה אברם בדילהא ולא קטילת: fui deixado/vivo não morto por causa dela, passivos primeira pessoa; ובכית אנה continua11.",
+      "portugues": "ao rei que ele [é] meu irmão, para que eu obtivesse benefício [?] por causa dela. E fui deixado, eu, Avram, por causa dela, e não fui morto. E chorei, eu,"
+    },
+    {
+      "numero": "11",
+      "original": "אברם בכי תקיף אנה ולוט בר אחי עמי בליליא כדי דבירת מני שרי באונס vacat",
+      "analise": "אברם בכי תקיף אנה ולוט בר אחי עמי בליליא: Avram chorou choro forte, com Lot filho de irmão; כדי דבירת מני שרי באונס: quando levada de mim à força, דביר passivo, אונס coação. Repetição eu preservada, não esconder violência.",
+      "portugues": "Avram, um choro forte, eu e Lot (Ló), filho de meu irmão, comigo, de noite, quando Sarai foi levada de mim à força."
+    },
+    {
+      "numero": "12",
+      "original": "בליליא דן צלית ובעית ואתחננת ואמרת באתעצבא ודמעי נחתן בריך אנתה אל עליון מרי לכול",
+      "analise": "צלית ובעית ואתחננת: orei, pedi e supliquei, três perfeitos1; ואמרת באתעצבא ודמעי נחתן: disse entristecido com lágrimas descendo; בריך אנתה אל עליון מרי לכול: bendito tu El Elyon Mari por todas..., títulos/sufixo1, continua13.",
+      "portugues": "Nesta noite orei, pedi e supliquei, e disse com tristeza, e minhas lágrimas desciam: Bendito [és] tu, El (אל, Deus) Elyon (עליון, Altíssimo), Mari (מרי, meu Senhor), por todas"
+    },
+    {
+      "numero": "13",
+      "original": "עלמים די אנתה מרה ושליט על כולא ובכול מלכי ארעא אנתה שליט למעבד בכולהון דין וכען",
+      "analise": "עלמים די אנתה מרה ושליט על כולא: eternidades, tu Senhor/soberano sobre tudo; ובכול מלכי ארעא אנתה שליט למעבד בכלהון דין: tens domínio em/sobre reis para fazer juízo neles; וכען: agora, continua14. שליט como título/adjetivo divino a preservar F10.",
+      "portugues": "as eternidades, pois tu [és] Mareh (מרה, Senhor) e Shallit (שליט, Soberano) sobre tudo, e sobre todos os reis da terra tu [és] Shallit, para fazer juízo contra todos eles. E agora"
+    },
+    {
+      "numero": "14",
+      "original": "קבלתך מרי על פרעו צען מלך מצרין די דברת אנתתי מני בתוקף עבד לי דין מנה ואחזי ידך רבתא",
+      "analise": "קבלתך מרי על פרעו צען מלך מצרין: queixa a ti contra Paro de Tsoan rei de Mitsrayin, קבל primeira pessoa+obj2; דברת אנתתי מני בתוקף: levou mulher de mim pela força; עבד לי דין מנה ואחזי ידך רבתא: faze juízo e mostra tua grande mão, imperativos, continua15.",
+      "portugues": "queixo-me a ti, Mari, contra Paro de Tsoan, rei de Mitsrayin, pois minha mulher foi levada de mim à força. Faze-me juízo contra ele e mostra tua grande mão"
+    },
+    {
+      "numero": "15",
+      "original": "בה ובכול ביתה ואל ישלט בליליא דן לטמיא אנתתי מני וינדעוך מרי די אנתה מרה לכול מלכי",
+      "analise": "בה ובכול ביתה ואל ישלט בליליא דן לטמיא אנתתי מני: nele/casa, não tenha poder de tornar impura minha mulher, tirada de mim implícito, טמא; וינדעוך מרי די אנתה מרה לכל מלכי: que te conheçam, Mari, tu Senhor dos reis. Nun elevada inserida entre yod e dalet no verbo de conhecer, não palavra solta antes dele.",
+      "portugues": "nele e em toda a sua casa, e que não tenha poder nesta noite para tornar impura minha mulher, [tirada] de mim; e que te conheçam, Mari, pois tu [és] Mareh de todos os reis"
+    },
+    {
+      "numero": "16",
+      "original": "ארעא ובכית וחשית בליליא דן שלח לה אל עליון רוח מכדש למכתשה ולכול אנש ביתה רוח",
+      "analise": "ארעא ובכית וחשית בליליא דן שלח לה אל עליון רוח מכדש למכתשה ולכול אנש ביתה רוח: da terra, chorei e me afligi; nesta noite enviou El Elyon ruach feridora para feri-lo e toda sua casa, família כדש/כתש; segundo רוח continua17, não omitir repetição nem ler מקדש com qof como templo.",
+      "portugues": "da terra. E chorei e fiquei em silêncio. Nesta noite El Elyon enviou-lhe uma ruach (רוח, espírito) feridora [?], para feri-lo e a todos os homens de sua casa, uma ruach"
+    },
+    {
+      "numero": "17",
+      "original": "באישא והואת כתשא לה ולכול אנש ביתה ולא יכל למקרב בהא ואף לא ידעהא והוא עמה",
+      "analise": "באישא והואת כתשא לה ולכול אנש ביתה: ruach má tornou-se ferida/golpe para rei e casa; ולא יכל למקרב בהא ואף לא ידעהא: não pôde aproximar-se e não a conheceu, expressão sexual a explicar; והוא עמה: estava com ele, pronome feminino/masculino depende do nexo, a analisar.",
+      "portugues": "má; e ela feria a ele e a todos os homens de sua casa; e ele não podia aproximar-se dela, e também não a conheceu. E ele esteve com ela [?]"
+    },
+    {
+      "numero": "18",
+      "original": "תרתין שנין ולסוף תרתין שנין תקפו וגברו עלוהי מכתשיא ונגדיא ועל כול אנש ביתה ושלח",
+      "analise": "תרתין שנין ולסוף תרתין שנין תקפו וגברו עלוהי מכתשיא ונגדיא ועל כל אנש ביתה ושלח: dois anos, fim de dois anos golpes/flagelos se fortaleceram sobre ele e todos; enviou, sujeitos plurais da aflição distintos do rei singular.",
+      "portugues": "dois anos. E no fim de dois anos fortaleceram-se e cresceram sobre ele os golpes e os flagelos, e sobre todos os homens de sua casa. E mandou"
+    },
+    {
+      "numero": "19",
+      "original": "קרא לכול חכימ[י] מצרין ולכול אשפיא עם כול אסי מצרין הן יכולון לאסיותה מן מכתשה דן ולאנש",
+      "analise": "קרא לכל חכימי מצרין ולכל אשפיא עם כל אסי מצרין: chamou sábios, conjuradores, médicos, três grupos repetidos; הן יכולון לאסיותה מן מכתשה דן ולאנש: se podem curar do golpe e os homens..., família אסי, final continua20.",
+      "portugues": "chamar todos os [sábios] de Mitsrayin, e todos os conjuradores, com todos os médicos de Mitsrayin, [para ver] se podiam curá-lo deste golpe, e aos homens de"
+    },
+    {
+      "numero": "20",
+      "original": "ביתה ולא יכלו כול אסיא ואשפיא וכול חכימיא למקם לאסיותה ארי הוא רוחא כתש לכולהון",
+      "analise": "ביתה ולא יכלו כל אסיא ואשפיא וכל חכימיא למקם לאסיותה: casa, não puderam todos curadores/conjuradores/sábios pôr-se a curar; ארי הוא רוחא כתש לכלהון: a ruach golpeou todos, sujeito posposto; não racionalizar o agente como só doença.",
+      "portugues": "sua casa. E não puderam todos os médicos e conjuradores e todos os sábios pôr-se a curá-lo, pois a ruach feria todos eles,"
+    },
+    {
+      "numero": "21",
+      "original": "וערקו vacat באדין אתה עלי חרקנוש ובעא מני די אתה ואצלה על",
+      "analise": "וערקו באדין אתה עלי חרקנוש ובעא מני די אתה ואצלה על: fugiram, então Chirqanosh veio e pediu que eu venha e ore pelo..., primeira pessoa narrador restaurada pela flexão, não pelo inglês.",
+      "portugues": "e fugiram. Então Chirqanosh veio a mim e pediu-me que viesse e orasse pelo"
+    },
+    {
+      "numero": "22",
+      "original": "מלכא ואסמוך ידי עלוהי ויחת ארי ב[ח]לם חז[ני] ואמר לה לוט לא יכול אברם דדי לצליא על",
+      "analise": "מלכא ואסמוך ידי עלוהי ויחת ארי בחלם חזני: orar rei e apoiar minha mão/mãos sobre ele, סמך; para viver pois em sonho me viu, segmentos restaurados; Lot disse: לא יכול אברם דדי לצליא על: Avram meu tio não pode orar..., דדי não mero amado neste parentesco.",
+      "portugues": "rei, e apoiasse minha mão [?] sobre ele, e ele viveria, pois em sonho [me viu]. E Lot lhe disse: Avram, meu tio, não pode orar pelo"
+    },
+    {
+      "numero": "23",
+      "original": "מלכא ושרי אנתתה עמה וכען אזל אמר למלכא וישלח אנתתה מנה לבעלהא ויצלה עלוהו ויחה",
+      "analise": "מלכא ושרי אנתתה עמה וכען אזל אמר למלכא וישלח אנתתה מנה לבעלהא ויצלה עלוהו ויחה: rei enquanto Sarai sua mulher com ele; vai/diz e devolver esposa ao marido, ore/viva; séries de imperativos e jussivos, não afirmar coito.",
+      "portugues": "rei enquanto Sarai, sua mulher, [está] com ele. E agora vai, diz ao rei, e que envie de junto dele a mulher a seu marido, e ele orará por ele e viverá."
+    },
+    {
+      "numero": "24",
+      "original": "vacat וכדי שמע חרקנוש מלי לוט אזל אמר למלכא כול מכתשיא ונגדיא",
+      "analise": "וכדי שמע חרקנוש מלי לוט אזל אמר למלכא כול מכתשיא ונגדיא: ouviu Lot, foi e disse todos golpes/flagelos ao rei, frase continua25. Não acrescentar uma fala nova antes do período.",
+      "portugues": "E quando Chirqanosh ouviu as palavras de Lot, foi, disse ao rei: Todos os golpes e flagelos"
+    },
+    {
+      "numero": "25",
+      "original": "אלן די מתכתש ומתנגד מרי מלכא בדיל שרי אנתת אברם יתיבו נה לשרי לאברם בעלה",
+      "analise": "אלן די מתכתש ומתנגד מרי מלכא בדיל שרי אנתת אברם יתיבונה לשרי לאברם בעלה: estas aflições meu senhor rei sofre por Sarai esposa de Avram, devolvam-na, pluralimperativo ou ordem indireta; Senhor humano traduzido em português, distinto de título divino em oração.",
+      "portugues": "estes com que meu senhor, o rei, é ferido e flagelado, [são] por causa de Sarai, mulher de Avram. Devolvam Sarai a Avram, seu marido,"
+    },
+    {
+      "numero": "26",
+      "original": "ויתוך מנכה מכתשא דן ורוח שחלניא וקרא [מ]ל[כ]א לי ואמר לי מא עבדתה לי בדיל [שר]י ותאמר",
+      "analise": "ויתוך מנכה מכתשא דן ורוח שחלניא: cessará/deixará de ti golpe e ruach de chagas?, palavras a consultar; וקרא מלכא לי ואמר: rei chamou-me disse, rei parcialmente restaurado; מא עבדתה לי בדיל שרי ותאמר: que fizeste por Sarai e me disseste..., continua27.",
+      "portugues": "e cessará [?] de ti este golpe e a ruach de chagas [?]. E o [rei] chamou-me e disse-me: Que me fizeste por causa de [Sarai], e disseste"
+    },
+    {
+      "numero": "27",
+      "original": "לי די אחתי היא והיא הואת אנתתך ונסבתהא לי לאנתה הא אנתתך דברה אזל ועדי לך מן",
+      "analise": "די אחתי היא והיא ה ו ואת אנתתך ונסבתהא לי לאנתה: disseste irmã, era esposa, tomei para mulher; הא אנתתך דברה אזל ועדי לך מן: eis tua esposa, leva-a vai e afasta-te de..., imperativos2ms, sem suavizar exclusão do país.",
+      "portugues": "a mim que ela [é] minha irmã, e ela era tua mulher, e tomei-a para mim por mulher? Eis tua mulher, leva-a, vai, e retira-te de"
+    },
+    {
+      "numero": "28",
+      "original": "כול מדינת מצרין וכען צלי עלי ועל ביתי ותתגער מננה רוחא דא באישתא וצלית על [ד]י [ית]רפא",
+      "analise": "כול מדינת מצרין וכען צלי עלי ועל ביתי ותתגע ר מננה רוחא דא באישתא: toda província de Mitsrayin; ora sobre mim/casa e seja repreendida de nós esta ruach má; וצ לית על די יתרפא: orei para ele se curar, verbo parcialmente restaurado; não transformar exorcismo em diagnóstico moderno.",
+      "portugues": "toda a província de Mitsrayin. E agora ora por mim e por minha casa, e que esta ruach má seja repreendida [e afastada] de nós. E orei para [que] [fosse curado]"
+    },
+    {
+      "numero": "29",
+      "original": "הו וסמכת ידי על [ראי]שה ואתפלי מנה מכתשא ואתגערת [מנה רוחא] באישתא וחי וקם ויהב",
+      "analise": "הו וסמכת ידי על ראישה ואתפלי מנה מכתשא ואתגערת מנה רוחא באישתא וחי וקם ויהב: pus mão/mãos em cabeça, golpe afastou-se e ruach repreendida; viveu/recuperou, levantou e deu, três ações; palavras restauradas distintas de suplementos portugueses.",
+      "portugues": "ele, e apoiei minha mão [?] sobre sua [cabeça], e o golpe afastou-se dele, e foi repreendida [e afastada dele a ruach] má, e ele viveu, e levantou-se, e deu"
+    },
+    {
+      "numero": "30",
+      "original": "לי מלכא ב[יומא] דנא מנתנ[ן] שגיאן וימא לי מלכא במומה די לא …[…]הא ואתיב לי",
+      "analise": "לי מלכא ביומא דנא מתנן שגיאן וימא לי מלכא במומה: rei deu muitos presentes neste dia e jurou juramento, restaurações; די לא...הא ואתיב לי: não... mulher/ref perdido e devolveu-me; não completar promessa inteira.",
+      "portugues": "a mim o rei neste [dia] muitos [presentes]. E o rei jurou-me com juramento que não [...] e devolveu-me"
+    },
+    {
+      "numero": "31",
+      "original": "לשרי ויהב לה מלכא [כסף וד]הב שגיא ולבוש שגי די בוץ וארגואן ו[…]",
+      "analise": "לשרי ויהב לה מלכא כסף ודהב שגיא ולבוש שגי די בוץ וארגואן: Sarai devolvida, recebeu prata/ouro e roupas linho fino/púrpura; parte restaurada; conjunção continua32. Não assumir todas roupas de mesma pessoa sem sintaxe.",
+      "portugues": "Sarai, e o rei deu-lhe muita [prata e] ouro e muitas roupas de linho fino e púrpura, e [...]"
+    },
+    {
+      "numero": "32",
+      "original": "קודמיהא ואף להגר וא[ש]למה לי ומני עמי אנוש די ינפקונני ול… מן מצרין vacat",
+      "analise": "קודמיהא ואף להגר ואשלמה לי: diante dela, também Hagar, entregou-a a mim, nomes/verbos específicos; ומני עמי אנוש די ינפקונני ו...מן מצרין: designou comigo homens para me tirar de Mitsrayin, objeto1, nexo rompido não reconstruído.",
+      "portugues": "diante dela, e também Hagar (Agar), e [entregou-a] a mim. E designou comigo homens que me fizessem sair e [...] de Mitsrayin."
+    },
+    {
+      "numero": "33",
+      "original": "vacat ואזלת אנה אברם בנכסין שגיאין לחדא ואף בכסף ודהב וסלקת מן [מצרי]ן [ולוט]",
+      "analise": "ואזלת אנה אברם בנכסין שגיאין לחדא ואף בכסף ודהב וסלקת מן מצרין ולוט: fui eu Avram com muitíssimos bens, prata/ouro, subi de Mitsrayin, e Lot, nomes restaurados no final. Não anunciar mudança de nome para Avraham.",
+      "portugues": "E fui, eu, Avram, com muitíssimos bens, e também com prata e ouro; e subi de [Mitsrayin], [e Lot],"
+    },
+    {
+      "numero": "34",
+      "original": "בר אחי עמי ואף לוט קנה לה נכסין שגיאין ונסב לה אנתה מן בנת [מצרין] והוית ש[רא עמה]",
+      "analise": "בר אחי עמי ואף לוט קנה לה נכסין שגיאין ונסב לה אנתה מן בנת מצרין והוית שרא עמה: filho do irmão comigo, Lot adquiriu bens/tomou mulher dentre filhas de Mitsrayin, verbos3; e eu morava com ela ou sujeito Lot era morador?, הוית primeira/3f dependente do contexto a consultar. Não completar casamento do próprio narrador por parentesco conhecido.",
+      "portugues": "filho de meu irmão, comigo. E também Lot adquiriu para si muitos bens e tomou para si uma mulher dentre as filhas de [Mitsrayin], e eu [acampei com ele] [?]."
+    }
+  ],
+  "estado": "rascunho conferido; dúvidas e aprovação filológica pendentes",
+  "fonte": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+  "paginas_impressas": [
+    40,
+    42
+  ],
+  "notas": [
+    {
+      "id": "N1",
+      "linhas": "1-3",
+      "texto": "Vestígios sem palavras em 1. A descrição começa quebrada em 2; não foi inventado seu sujeito. אנפהא pode ser lido na descrição como rosto [?] ou nariz, opção do apoio. Jastrow I p. 87-88 / PDF 103-104 foi aberto: remissões de אנפי e palavras vizinhas, sem definição exata suficiente para decidir esta ocorrência. נץ é esplendor [?], imagem de flor/brilho; Jastrow II p. 929 / PDF 246, נץ, florescer/brilhar; p. 1279 / PDF 596, ציץ/flor, cognato e remissões, não prova isolada da forma qumrânica. Alternativa literal florescência em nota, sem converter a comparação em anatomia adicional."
+    },
+    {
+      "id": "N2",
+      "linhas": "4-8",
+      "texto": "חדיה: seios, Jastrow I p. 426 / PDF 442, חדי/חדיא, peito/seio. Mantidos brancura, braços, mãos, palmas, dedos, pés e pernas, sem omissão do corpo. A leitura coxas para שקים aparece no apoio; pernas preserva a designação ampla do membro, sem harmonizar outra descrição poética. גנון, câmara nupcial, conserva o contexto matrimonial, sem supor idade infantil. עליא em 7 é elevada, adjetivo da beleza, não título Ilaya. וכל דלידיהא em 7-8, tudo que é dela [?], tem nexo incerto; o apoio amplia para tudo que fazem suas mãos, mas mãos não está escrito nessa expressão."
+    },
+    {
+      "id": "N3",
+      "linhas": "8-10",
+      "texto": "Chirqanosh (חרקנוש, ḥrqnwš), identificação tradicional Hircano, conserva as consoantes registradas; não identifica um personagem histórico específico. Jastrow I p. 506 / PDF 522, setor חרק, não confirmou entrada própria exata do nome. Uma só boca foi mantida, imagem compreensível de concordância. O rei toma Sarai por mulher e deseja matar Avram; não se suavizou o relato."
+    },
+    {
+      "id": "N4",
+      "linhas": "10",
+      "texto": "מתגר: a hipótese inicial sendo hostilizado foi abandonada. Jastrow II p. 1646 / PDF 963, תגר, viajar/comerciar e extensão lucrar/ser beneficiado, favorece obter benefício [?] no nexo כדי; p. 1647 / PDF 964 contém outros homógrafos de disputa. A sintaxe foi revista para a finalidade assim eu obteria benefício por causa dela, de acordo com a declaração da irmã; nuance da construção continua marcada. Não se confundiu a forma com מתגרה da família גרה."
+    },
+    {
+      "id": "N5",
+      "linhas": "11",
+      "texto": "Lot (לוט, lwṭ), Ló: Jastrow II p. 696 / PDF 13, לוט I, nome do sobrinho de Abraham. O verbete identifica o nome; não fixa etimologia. באונס, à força: Jastrow I p. 86 / PDF 102, אנס, constranger/forçar. O texto registra a retirada coercitiva de Sarai, sem transformá-la em consentimento."
+    },
+    {
+      "id": "N6",
+      "linhas": "12-15",
+      "texto": "A oração conserva os títulos: El Elyon, Mari, Mareh, Shallit. Mari (מרי, mry) inclui o sufixo meu; Mareh (מרה) segue o glossário. Jastrow II p. 834 / PDF 151, מר/מרי/מרא, senhor; p. 1581,1583 / PDF 898,900, שלט e שליט, governar e soberano. As vogais simples são convencionais. A segunda ocorrência de Shallit mantém o termo; domínio sobre tudo e sobre todos os reis não foi fundido. Em 25 מרי מלכא é tratamento de senhor humano e foi traduzido."
+    },
+    {
+      "id": "N7",
+      "linhas": "14-15",
+      "texto": "קבלתך, queixo-me a ti, dirige queixa contra Paro de Tsoan. Mão grande conserva ידך רבתא, em vez de braço forte do apoio. Em 15, de mim acompanha mulher; [tirada] é suplemento português explicitado, não verbo legível na linha. A nun elevada do PDF 67 completa וינדעוך, conheçam-te; retirou-se o caractere solto anterior ao verbo. O plural ativo não foi trocado pelo impessoal inglês que seja conhecido."
+    },
+    {
+      "id": "N8",
+      "linhas": "16",
+      "texto": "חשית: fiquei em silêncio. A hipótese fiquei triste foi corrigida após consulta: Jastrow I p. 509-510 / PDF 525-526, חוש/חוש e חשא, calar/silêncio, com sentido de sofrer em outro emprego. O nexo chorar e calar é conservado. מכדש, feridora [?], parece metátese da família כתש/כדש; Jastrow I p. 683 / PDF 699, כתש, golpear/afligir e formas aramaicas. A página confirma a família de golpear, não prova sozinha a metátese exata. A letra inicial é kaf, não qof: não é מקדש, templo. Repetiu-se ruach antes e depois do complemento."
+    },
+    {
+      "id": "N9",
+      "linhas": "17-18",
+      "texto": "ידע, conheceu-a, é expressão de relação sexual no contexto da aproximação impedida; conservou-se o literal compreensível e explicou-se aqui. Jastrow I p. 565 / PDF 581, ידע, conhecer e eufemismo sexual na seção hebraica, com formas aramaicas no verbete. Não se afirmou que houve relação. והוא עמה: ele esteve com ela [?], antecedente provável o rei; a redação inicial invertia o pronome e foi corrigida. A grafia permite discussão do valor verbal/pronominal, mantida aberta. Dois anos aparece duas vezes, sem condensação."
+    },
+    {
+      "id": "N10",
+      "linhas": "18-20",
+      "texto": "Golpes e flagelos conservam dois substantivos. Para נגדיא/מתנגד, Jastrow II p. 873 / PDF 190, ניגדא, açoite, distinto da proposta de viagem נגדת em XIX. Três grupos aparecem: sábios, conjuradores e médicos. Jastrow I p. 129 / PDF 145, אשף, encantador/conjurador, e p. 93 / PDF 109, אסי/אסיא, curar/médico. A ordem e a repetição dos grupos foram preservadas. O agente do relato continua ruach, não um diagnóstico moderno."
+    },
+    {
+      "id": "N11",
+      "linhas": "21-23",
+      "texto": "ידי, minha mão [?], também admite minhas mãos; a escrita consonantal não decide o número. A mesma proposta singular aparece em 29; o apoio escolhe mãos, alternativa mantida. Não se inferiu um rito a partir dessa escolha. דדי, meu tio, acompanha o parentesco explícito filho de meu irmão em 11 e 34; não é só querido. A condição de devolver Sarai antecede a oração."
+    },
+    {
+      "id": "N12",
+      "linhas": "24-26",
+      "texto": "A fala de Chirqanosh repete golpes/flagelos e nomeia Sarai mulher de Avram. ויתוך, cessará [?]: Jastrow II p. 944 / PDF 261, נתך, derreter/reduzir/fluir, é uma comparação lexical possível, não confirmação da forma inteira; p. 1667-1668 / PDF 984-985, תך/תוך e palavras vizinhas, não resolveu o verbo. רוח שחלניא, ruach de chagas [?], permanece hipótese; Jastrow II p. 1548 / PDF 865, שחל e família de descascar/retirar, não traz definição inequívoca de males repugnantes/úlceras desta forma. A interpretação pestilências do apoio fica como alternativa, sem falsa certeza lexical."
+    },
+    {
+      "id": "N13",
+      "linhas": "26-29",
+      "texto": "O rei pergunta pelo engano sobre irmã/mulher, manda sair e pede oração. גער, repreender, permanece no texto; [e afastada] é suplemento português para o complemento de separação, não outro verbo aramaico. Em 28-29, para que fosse curado ele respeita a quebra da linha, sem fundir unidades. Em 29 preservaram-se viveu, levantou-se e deu; o sujeito contínuo é o rei, sem trocar levantou-se por começo de nova cena. Cabeça e parte de ruach foram restauradas pela edição."
+    },
+    {
+      "id": "N14",
+      "linhas": "30-32",
+      "texto": "O juramento está truncado: não se afirmou que o rei jurou nunca ter tocado Sarai. Os presentes a ela não foram omitidos. בוץ, linho fino: Jastrow I p. 147 / PDF 163, בוץ II, linho/bisso; ארגואן, púrpura, I p. 115 / PDF 131, ארגמן e formas aramaicas. Prata e parte de ouro/restante de presentes dependem de restaurações."
+    },
+    {
+      "id": "N15",
+      "linhas": "32",
+      "texto": "Hagar (הגר, hgr), Agar: Jastrow I p. 332 / PDF 348, verbete próprio Hagar. A descrição de serva de Sarah no dicionário não foi acrescentada à linha, que conserva apenas o nome e a entrega. Não se escolheu uma etimologia do nome. Entregou-a depende de shin restaurada; o trecho da escolta continua quebrado."
+    },
+    {
+      "id": "N16",
+      "linhas": "33-34",
+      "texto": "נכסין, bens, não foi limitado a gado/rebanhos, como o apoio. O casamento explicitamente atribuído é de Lot. והוית ש[רא עמה]: e eu [acampei com ele] [?], primeira pessoa provável de הוית, com שרא עמה restaurado; o início de XXI continua os lugares de acampamento. A hipótese feminina ela morava com ele do rascunho foi corrigida, mas a morfologia e o sufixo continuam documentados para revisão. Não se atribuiu outra esposa a Avram."
+    },
+    {
+      "id": "N17",
+      "linhas": "1-34",
+      "texto": "Português inicial salvo antes do apoio desta coluna. Conferência posterior: original p. 40,42 / PDF 65,67; inglês p. 41,43 / PDF 66,68. Cada linha foi relida contra o aramaico. A página inglesa 68 exibe também o início de XXI: houve exposição incidental a XXI,1-3 antes do trabalho nessa coluna; essa exceção será declarada no registro da unidade seguinte. Não houve mistura de outro testemunho no corpo. Dúvidas não equivalem a aprovação filológica."
+    }
+  ],
+  "data_conferencia": "07/12/2026"
+}
