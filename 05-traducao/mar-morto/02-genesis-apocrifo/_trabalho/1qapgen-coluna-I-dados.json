@@ -1,0 +1,157 @@
+{
+  "material": "Gênesis Apócrifo",
+  "testemunho": "1QapGen ar",
+  "coluna": "I",
+  "paginas_pdf": [
+    53
+  ],
+  "linhas": [
+    {
+      "numero": "1",
+      "original": "[…]… ועם נצבתא",
+      "analise": "ועם, conjunção e preposição com; נצבתא, nome feminino enfático da família נצב, planta/plantação. A relação e o referente foram perdidos. Não identificar a planta com uma pessoa sem base.",
+      "portugues": "[...] e com a plantação [?]"
+    },
+    {
+      "numero": "2",
+      "original": "[…]… אף רז רשעא די",
+      "analise": "אף, também; רז, nome singular em construção, mistério de; רשעא pode ser nome abstrato ou adjetivo enfático; די é relativo/conjunção que/de. A continuação está perdida.",
+      "portugues": "[...] também o mistério da perversidade que"
+    },
+    {
+      "numero": "3",
+      "original": "[…]… ורזא די",
+      "analise": "ורזא, conjunção e nome enfático mistério; די liga o segmento a conteúdo perdido. Não completar uma revelação por outro livro.",
+      "portugues": "[...] e o mistério que"
+    },
+    {
+      "numero": "4",
+      "original": "[…]… לא תדעון",
+      "analise": "לא negativa; תדעון, ידע, imperfeito Peal segunda pessoa masculina plural, sabereis/conhecereis. Sujeito não identificado nas lacunas.",
+      "portugues": "[...] não conhecereis"
+    },
+    {
+      "numero": "5-9",
+      "original": "[…]…",
+      "analise": "A edição agrupa o intervalo como lacuna/vestígios, sem palavra traduzível. Preservar a etiqueta de intervalo, sem produzir cinco versículos novos.",
+      "portugues": "[...]"
+    },
+    {
+      "numero": "10",
+      "original": "[… ]מן קצת",
+      "analise": "מן, preposição de/desde; קצת, nome em construção com complemento perdido. Fim/extremidade e parte são alternativas lexicais; não escolher um calendário.",
+      "portugues": "[...] desde o fim [?]"
+    },
+    {
+      "numero": "11-24",
+      "original": "[…]…",
+      "analise": "Intervalo agrupado pela edição, sem palavra traduzível. Não reconstruir quatorze linhas nem contar intervalo como texto traduzido.",
+      "portugues": "[...]"
+    },
+    {
+      "numero": "25",
+      "original": "[…]… ולקלל לכול בשרא",
+      "analise": "ולקלל, conjunção, ל e infinitivo Pael de קלל, amaldiçoar; לכול בשרא, preposição a/toda carne, בשרא enfático. Infinitivo sem oração regente conservada.",
+      "portugues": "[...] e para amaldiçoar toda carne"
+    },
+    {
+      "numero": "26",
+      "original": "[…]רה ובמשלהן לכון שלה הוא",
+      "analise": "[…]רה, fim de palavra sem identificação; ובמשלהן, ב e nome ligado a domínio/governo com sufixo plural, análise exata incerta; לכון segunda pessoa plural a vós; שלה הוא, dele é ele/isso, oração nominal. Não harmonizar os referentes de sufixos diferentes.",
+      "portugues": "[...] e no descanso deles [?], para vós [haverá] tranquilidade [?]"
+    },
+    {
+      "numero": "27",
+      "original": "[…]לארעא ולמחת להא …",
+      "analise": "לארעא, ל e ארעא, à terra; ולמחת, infinitivo problemático, examinar מחא ferir e נחת descer; להא, para/a ela, sufixo feminino. Não derivar significado apenas de cognato hebraico.",
+      "portugues": "[...] à terra e para descer a ela [?] [...]"
+    },
+    {
+      "numero": "28",
+      "original": "[… לא יד]עין מא למעבד אנשא לארעא",
+      "analise": "לא יד[עין, negativa e forma parcialmente perdida, provável particípio plural Peal de ידע; מא interrogativo o que; למעבד, infinitivo Peal de עבד fazer; אנשא, enfático coletivo humanos; לארעא à terra. O verbo contém restauração editorial e a relação de humanos/terra permanece difícil.",
+      "portugues": "[...] [não sabem] o que fazer; humanos à terra [?]"
+    },
+    {
+      "numero": "29",
+      "original": "[…] להון עבד ואף לכול בשרא",
+      "analise": "להון, a eles; עבד, perfeito Peal de עבד, fez, ou leitura nominal a examinar; ואף e também; לכול בשרא, a toda carne. A lacuna elimina agente e objeto do verbo.",
+      "portugues": "[...] a eles fez [?], e também a toda carne"
+    }
+  ],
+  "estado": "rascunho conferido contra o aramaico e comparado posteriormente com apoio; revisão futura pendente",
+  "paginas_impressas": [
+    28
+  ],
+  "fonte": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+  "notas": [
+    {
+      "id": "N1",
+      "linhas": "I,1",
+      "texto": "נצבתא: plantação [?], ou planta/rebento, nome feminino enfático. Jastrow II p. 927 / PDF 244, נצב/נציב e נצבתא, imagem aberta. O referente perdeu-se; não foi transformado num nome de personagem nem completado por outro livro."
+    },
+    {
+      "id": "N2",
+      "linhas": "I,2-3",
+      "texto": "רז/רזא: mistério; Jastrow II p. 1464 / PDF 781 traz רז/רזא, segredo. רשעא, perversidade, Jastrow II p. 1501 / PDF 818, nome abstrato e homógrafo adjetival. A terminação enfática não torna certa a relação com uma pessoa. די conserva a ligação que/de sem completar a oração."
+    },
+    {
+      "id": "N3",
+      "linhas": "I,4",
+      "texto": "תדעון: ידע, imperfeito Peal de segunda pessoa plural. Não conhecereis preserva a pessoa gramatical; a lacuna não permite identificar os destinatários. Não é palavra de orante em primeira pessoa. Consulta Jastrow I p. 565 / PDF 581, ידע aramaico, conhecer/saber. A escolha de tempo é contextual e não deriva de uma vogal escrita."
+    },
+    {
+      "id": "N4",
+      "linhas": "I,5-9.11-24",
+      "texto": "A edição agrupa dois intervalos, 5-9 e 11-24, com lacunas e vestígios não traduzíveis. São dois registros de intervalo, não dezenove linhas traduzidas. I,3 contém palavras e não é só lacuna: sua continuação ורזא די está na linha impressa seguinte antes do número 4."
+    },
+    {
+      "id": "N5",
+      "linhas": "I,10",
+      "texto": "קצת [?]: Jastrow II p. 1409 / PDF 726 distingue extremidade/fim e parte, inclusive a forma aramaica קצתא. Desde o fim é provisório, com desde uma parte como alternativa. O complemento da construção está perdido; não se restaurou tempo ou período."
+    },
+    {
+      "id": "N6",
+      "linhas": "I,25",
+      "texto": "ולקלל: infinitivo Pael, para amaldiçoar. Toda carne mantém a expressão, sem trocar por pessoas ou humanidade no corpo. A lacuna impede saber o agente e a oração que governa o infinitivo."
+    },
+    {
+      "id": "N7",
+      "linhas": "I,26",
+      "texto": "ובמשלהן [?] foi revisto após comparar o apoio: descanso deles é hipótese da família שלה, estar tranquilo, Jastrow II p. 1582-1583 / PDF 899-900, imagens abertas depois do rascunho. Domínio deles, primeiro rascunho, vinha de משל, p. 855-856 / PDF 172-173; essa aproximação não comprovava a forma inteira. O prefixo mem e o sufixo ainda exigem análise contextual; a hipótese de repouso também não foi declarada certa."
+    },
+    {
+      "id": "N8",
+      "linhas": "I,26",
+      "texto": "לכון é a vós, plural. שלה הוא [?] foi relido pela família שלה, tranquilidade/estar seguro, Jastrow II p. 1582-1583 / PDF 899-900. Corrige dele é isso do primeiro rascunho, que separava שלה como possessivo sem apoio contextual suficiente. [Haverá] explicita provisoriamente a ligação verbal/copular de הוא, cuja construção não ficou resolvida. O apoio prefere estareis seguros; não uniformizei a frase como se todos os elementos fossem inequívocos."
+    },
+    {
+      "id": "N9",
+      "linhas": "I,27",
+      "texto": "למחת [?]: Jastrow II נחת p. 897 / PDF 214 traz descer e o infinitivo com mem; מחא p. 760 / PDF 77 traz ferir. A forma favorece descer a ela, mas a lacuna e a sintaxe mantêm a alternativa de ação sobre a terra. Os verbetes não comprovam o contexto perdido."
+    },
+    {
+      "id": "N10",
+      "linhas": "I,28",
+      "texto": "Na imagem, os colchetes de [… לא יד]עין restauram a negativa e o começo de sabem; עין e as palavras seguintes estão escritos. [Não sabem] marca a palavra parcialmente restaurada como unidade portuguesa, sem colocar toda a frase conservada entre colchetes. Corrige a marcação excessiva do primeiro rascunho. Humanos à terra [?] continua sem regência segura: pode ser novo segmento ou ligar-se a fazer. Não completei o relato por um texto bíblico."
+    },
+    {
+      "id": "N11",
+      "linhas": "I,29",
+      "texto": "עבד [?] foi lido como perfeito, fez, mas a falta de sujeito e de regência permite discutir outra ligação ou forma nominal. A eles e a toda carne permanecem como estão escritos. Não acrescentei vingança, juízo ou outro objeto vindo de memória. Consulta Jastrow II p. 1035 / PDF 352: עבד aramaico, fazer/agir, e nome עבדא, servo, na mesma página. O verbete confirma a homografia, sem suprir o contexto perdido."
+    },
+    {
+      "id": "N12",
+      "linhas": "I,1-29",
+      "texto": "Texto-base: Study Edition p. 28 / PDF 53. A coluna é extremamente fragmentária, com dez registros que conservam palavras aramaicas e dois intervalos sem palavra traduzível. Os restos de palavra e vestígios não foram tratados como palavras inteiras nem como sentenças completas. A aprovação filológica continua pendente."
+    },
+    {
+      "id": "N13",
+      "linhas": "I,1-29",
+      "texto": "Comparação posterior com o inglês da Study Edition, p. 29 / PDF 54, somente o trecho de I: mantidos conhecereis, futuro possível do imperfeito, e desde o fim [?], contra parte de; descer a ela [?] permanece com ferir como alternativa lexical. Reaberta a família שלה em 26 e corrigidos os colchetes de 28 pela imagem. As divergências não são prova de acerto automático. Nenhuma tradução de apoio de II foi lida nesta comparação."
+    }
+  ],
+  "apoio_paginas_pdf": [
+    54
+  ]
+}

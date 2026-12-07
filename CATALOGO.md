@@ -190,7 +190,7 @@ Texto copta digital de Nag Hammadi, pelo mesmo motivo.
 
 Texto em ge'ez de 1 Enoque e de Jubileus, e um dicionário de ge'ez. Sem eles, a tradução desses dois livros sai do inglês, o que contraria o objetivo do projeto.
 
-Dicionário de aramaico (o Jastrow é de domínio público) e um léxico grego que cubra a Septuaginta. O Abbott-Smith e o Strong cobrem só o vocabulário do Novo Testamento.
+Um léxico grego que cubra a Septuaginta. Jastrow I-II foi recebido em 06/12/2026; ver atualização abaixo. O Abbott-Smith e o Strong cobrem só o vocabulário do Novo Testamento.
 
 Os manuscritos bíblicos do Mar Morto (por exemplo o Grande Rolo de Isaías) não estão na Study Edition, que traz só os textos não bíblicos.
 
@@ -322,7 +322,7 @@ Os nomes dos arquivos foram preservados. Esta relação fornece os caminhos exat
 
 - REVISAO-PENDENTE.md: índice das dúvidas marcadas, com passagem, motivo e nota, para revisão posterior por Walber em outro projeto (F28). O sistema de validação ainda não foi criado.
 
-Atualização de leitura, 06/12/2026: HTML local com 1QS I-XI em 05-traducao/mar-morto/01-regra-da-comunidade/1qs-leitura.html. Rascunho integral concluído; revisão das dúvidas e aprovação filológica pendentes. Balanço em 05-traducao/mar-morto/01-regra-da-comunidade/balanco.md. Em 06/12/2026 Walber escolheu a opção D, Gênesis Apócrifo, 1QapGen, e autorizou a continuidade até o fim. Fonte preparada em 05-traducao/mar-morto/02-genesis-apocrifo/; tradução ainda não iniciada, aguardando dicionário de aramaico.
+Atualização de leitura, 06/12/2026: HTML local com 1QS I-XI em 05-traducao/mar-morto/01-regra-da-comunidade/1qs-leitura.html. Rascunho integral concluído; revisão das dúvidas e aprovação filológica pendentes. Balanço em 05-traducao/mar-morto/01-regra-da-comunidade/balanco.md. Em 06/12/2026 Walber escolheu a opção D, Gênesis Apócrifo, 1QapGen, e autorizou a continuidade até o fim. Fonte preparada em 05-traducao/mar-morto/02-genesis-apocrifo/; Jastrow I-II recebido; colunas I-II traduzidas e conferidas em rascunho, com HTML parcial e dúvidas abertas.
 
 
 ## 9. Gênesis Apócrifo: preparação em 06/12/2026
@@ -334,3 +334,13 @@ Testemunho escolhido: 1QapGen ar, opção D de FILA.md, decisões F31-F32. Entra
 Referência institucional: https://tmcdaniel.palmerseminary.edu/Jastrow_1%262.htm . A página confirma os dados e fornece links; os PDFs não foram baixados nem inspecionados localmente. O corpus targúmico/talmúdico/midráshico não deve ser confundido com aramaico de Qumran.
 
 Entregas preparatórias: 05-traducao/mar-morto/02-genesis-apocrifo/preparacao.md e _trabalho/1qapgen-inventario-preparacao.json, com mapa das colunas e estado das dependências. A extração bruta mantém posições e ainda precisa de reconstrução/conferência linha a linha.
+
+
+### 9.1 Recebimento e uso do Jastrow, 06/12/2026
+
+Walber colocou ambos os volumes em 03-dicionarios/. Confirmados por imagem das folhas de rosto: Marcus Jastrow, A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature, London: Luzac & Co.; New York: G. P. Putnam’s Sons, 1903. Volume I, 699 páginas PDF; volume II, 1053. Dados e SHA-256 em 05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/jastrow-recebimento.json. Nomes exatos dos arquivos:
+
+- Marcus Jastrow, A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature, 1903 Vol 1.pdf
+- Marcus Jastrow, A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature, 1903 Vol 2.pdf
+
+Camada extraída serve para localizar; a consulta linguística foi feita nas imagens dos verbetes citados. O corpus do Jastrow não é o mesmo de Qumran. A descrição anterior da falta é histórica, referente à preparação. Estado atual: I-II em rascunho conferido, 39 registros, 36 com palavras; 34 notas, 18 dúvidas abertas. HTML parcial em 05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-leitura.html. Continuar o material escolhido conforme F32.

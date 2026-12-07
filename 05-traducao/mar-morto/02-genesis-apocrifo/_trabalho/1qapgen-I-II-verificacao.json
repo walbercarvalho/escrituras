@@ -1,0 +1,38 @@
+{
+  "data": "06/12/2026",
+  "colunas": {
+    "I": {
+      "registros": 12,
+      "com_palavras": 10,
+      "notas": 13,
+      "marcadores": 7
+    },
+    "II": {
+      "registros": 27,
+      "com_palavras": 26,
+      "notas": 21,
+      "marcadores": 11
+    }
+  },
+  "html_pares_exatos": 39,
+  "ids_e_ancoras": true,
+  "utf8_sem_substituicao_e_sem_travessao_longo": true,
+  "notas": "Rascunho conferido; testes de correspondência não resolvem dúvidas filológicas. Inspeção visual deste HTML ainda não realizada.",
+  "integridade_fontes": [
+    {
+      "arquivo": "03-dicionarios/Marcus Jastrow, A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature, 1903 Vol 1.pdf",
+      "sha256": "c2e5cd795260827d65f52cc25ba5346c29f1bbc830467be719a73ddad68856f0",
+      "igual_ao_recebimento": true
+    },
+    {
+      "arquivo": "03-dicionarios/Marcus Jastrow, A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature, 1903 Vol 2.pdf",
+      "sha256": "65a41c4e53ef2c4e1c61e13b30ddb43dfde6151706d4f4057622fea4960544cd",
+      "igual_ao_recebimento": true
+    },
+    {
+      "arquivo": "01-fontes\\mar-morto\\The_Dead_Sea_Scrolls_Study_Edition.pdf",
+      "sha256": "ba692a4a7c09c986f1403013bf3c63a694e376f71dc63fad9f772522cb0ac95d",
+      "igual_ao_registro_anterior": true
+    }
+  ]
+}

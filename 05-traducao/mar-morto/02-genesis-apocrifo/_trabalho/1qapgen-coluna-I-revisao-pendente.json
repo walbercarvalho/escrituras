@@ -1,0 +1,109 @@
+[
+  {
+    "id": "1QAPGEN-I-1-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "I",
+    "linha": "1",
+    "ocorrencia": 1,
+    "original": "[…]… ועם נצבתא",
+    "proposta_portuguesa": "[...] e com a plantação [?]",
+    "notas": [
+      "N1"
+    ],
+    "motivo": "נצבתא: plantação [?], ou planta/rebento, nome feminino enfático. Jastrow II p. 927 / PDF 244, נצב/נציב e נצבתא, imagem aberta. O referente perdeu-se; não foi transformado num nome de personagem nem completado por outro livro.",
+    "estado": "revisão futura em outro projeto; não validado"
+  },
+  {
+    "id": "1QAPGEN-I-10-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "I",
+    "linha": "10",
+    "ocorrencia": 1,
+    "original": "[… ]מן קצת",
+    "proposta_portuguesa": "[...] desde o fim [?]",
+    "notas": [
+      "N5"
+    ],
+    "motivo": "קצת [?]: Jastrow II p. 1409 / PDF 726 distingue extremidade/fim e parte, inclusive a forma aramaica קצתא. Desde o fim é provisório, com desde uma parte como alternativa. O complemento da construção está perdido; não se restaurou tempo ou período.",
+    "estado": "revisão futura em outro projeto; não validado"
+  },
+  {
+    "id": "1QAPGEN-I-26-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "I",
+    "linha": "26",
+    "ocorrencia": 1,
+    "original": "[…]רה ובמשלהן לכון שלה הוא",
+    "proposta_portuguesa": "[...] e no descanso deles [?], para vós [haverá] tranquilidade [?]",
+    "notas": [
+      "N7",
+      "N8"
+    ],
+    "motivo": "ובמשלהן [?] foi revisto após comparar o apoio: descanso deles é hipótese da família שלה, estar tranquilo, Jastrow II p. 1582-1583 / PDF 899-900, imagens abertas depois do rascunho. Domínio deles, primeiro rascunho, vinha de משל, p. 855-856 / PDF 172-173; essa aproximação não comprovava a forma inteira. O prefixo mem e o sufixo ainda exigem análise contextual; a hipótese de repouso também não foi declarada certa. לכון é a vós, plural. שלה הוא [?] foi relido pela família שלה, tranquilidade/estar seguro, Jastrow II p. 1582-1583 / PDF 899-900. Corrige dele é isso do primeiro rascunho, que separava שלה como possessivo sem apoio contextual suficiente. [Haverá] explicita provisoriamente a ligação verbal/copular de הוא, cuja construção não ficou resolvida. O apoio prefere estareis seguros; não uniformizei a frase como se todos os elementos fossem inequívocos.",
+    "estado": "revisão futura em outro projeto; não validado"
+  },
+  {
+    "id": "1QAPGEN-I-26-2",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "I",
+    "linha": "26",
+    "ocorrencia": 2,
+    "original": "[…]רה ובמשלהן לכון שלה הוא",
+    "proposta_portuguesa": "[...] e no descanso deles [?], para vós [haverá] tranquilidade [?]",
+    "notas": [
+      "N7",
+      "N8"
+    ],
+    "motivo": "ובמשלהן [?] foi revisto após comparar o apoio: descanso deles é hipótese da família שלה, estar tranquilo, Jastrow II p. 1582-1583 / PDF 899-900, imagens abertas depois do rascunho. Domínio deles, primeiro rascunho, vinha de משל, p. 855-856 / PDF 172-173; essa aproximação não comprovava a forma inteira. O prefixo mem e o sufixo ainda exigem análise contextual; a hipótese de repouso também não foi declarada certa. לכון é a vós, plural. שלה הוא [?] foi relido pela família שלה, tranquilidade/estar seguro, Jastrow II p. 1582-1583 / PDF 899-900. Corrige dele é isso do primeiro rascunho, que separava שלה como possessivo sem apoio contextual suficiente. [Haverá] explicita provisoriamente a ligação verbal/copular de הוא, cuja construção não ficou resolvida. O apoio prefere estareis seguros; não uniformizei a frase como se todos os elementos fossem inequívocos.",
+    "estado": "revisão futura em outro projeto; não validado"
+  },
+  {
+    "id": "1QAPGEN-I-27-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "I",
+    "linha": "27",
+    "ocorrencia": 1,
+    "original": "[…]לארעא ולמחת להא …",
+    "proposta_portuguesa": "[...] à terra e para descer a ela [?] [...]",
+    "notas": [
+      "N9"
+    ],
+    "motivo": "למחת [?]: Jastrow II נחת p. 897 / PDF 214 traz descer e o infinitivo com mem; מחא p. 760 / PDF 77 traz ferir. A forma favorece descer a ela, mas a lacuna e a sintaxe mantêm a alternativa de ação sobre a terra. Os verbetes não comprovam o contexto perdido.",
+    "estado": "revisão futura em outro projeto; não validado"
+  },
+  {
+    "id": "1QAPGEN-I-28-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "I",
+    "linha": "28",
+    "ocorrencia": 1,
+    "original": "[… לא יד]עין מא למעבד אנשא לארעא",
+    "proposta_portuguesa": "[...] [não sabem] o que fazer; humanos à terra [?]",
+    "notas": [
+      "N10"
+    ],
+    "motivo": "Na imagem, os colchetes de [… לא יד]עין restauram a negativa e o começo de sabem; עין e as palavras seguintes estão escritos. [Não sabem] marca a palavra parcialmente restaurada como unidade portuguesa, sem colocar toda a frase conservada entre colchetes. Corrige a marcação excessiva do primeiro rascunho. Humanos à terra [?] continua sem regência segura: pode ser novo segmento ou ligar-se a fazer. Não completei o relato por um texto bíblico.",
+    "estado": "revisão futura em outro projeto; não validado"
+  },
+  {
+    "id": "1QAPGEN-I-29-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "I",
+    "linha": "29",
+    "ocorrencia": 1,
+    "original": "[…] להון עבד ואף לכול בשרא",
+    "proposta_portuguesa": "[...] a eles fez [?], e também a toda carne",
+    "notas": [
+      "N11"
+    ],
+    "motivo": "עבד [?] foi lido como perfeito, fez, mas a falta de sujeito e de regência permite discutir outra ligação ou forma nominal. A eles e a toda carne permanecem como estão escritos. Não acrescentei vingança, juízo ou outro objeto vindo de memória. Consulta Jastrow II p. 1035 / PDF 352: עבד aramaico, fazer/agir, e nome עבדא, servo, na mesma página. O verbete confirma a homografia, sem suprir o contexto perdido.",
+    "estado": "revisão futura em outro projeto; não validado"
+  }
+]

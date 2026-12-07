@@ -144,3 +144,26 @@ Formas propostas em uso, sem nova aprovação filológica. O original sem vogais
 Reutilizados, sem nova grafia: El, Elyon, ruach, terumah, Beliyyaal e shamayim. סוד em XI,8 segue a exceção contextual já documentada em VIII: fundamento [?], com conselho reservado como alternativa; Klein מבנה/מבני p. 312 / PDF 328 e consulta anterior DCH VI p. 125-128 / PDF 126-129, XI N12. A forma exata מבנית não foi localizada como verbete separado.
 
 שחת: cova em XI,13, no livramento; corrupção em X,19 qualifica pessoas, com cova/destruição em nota. כחש: mentira culpável [?] em X,22, literalmente mentira de culpa, substitui negação de culpa do rascunho após Klein p. 275 / PDF 291. מטה em XI,2: desvio [?], não a primeira proposta vara, pelo contexto e pelos homógrafos do Klein p. 338 / PDF 354. Essas variações não alteram silenciosamente ocorrências anteriores.
+
+
+## 1QapGen I-II: propostas aramaicas, 06/12/2026
+
+Dicionário: Jastrow, 1903. As páginas abaixo são impressas e PDF. As formas são propostas em uso, sem aprovação filológica. Vogais convencionais não são vogais conservadas pelo testemunho. Buscas negativas não satisfazem a identificação etimológica de um nome; a limitação permanece explícita.
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência, 1QapGen | Consulta Jastrow | Limite |
+|---|---|---|---|---|---|---|
+| עירין | ʿîrîn, vocalização convencional | irin | vigilantes | II,1 | II p. 1075 / PDF 392 | עיר: guardião/anjo; plural contextual, sem fixar identidade dos seres. |
+| נפילין | nəp̄îlîn, convencional | nefilin | gigantes | II,1 | II p. 924 / PDF 241 | נפיל/נפילא; ין restaurado em II,1, não transportar terminação hebraica nefilim. |
+| שמין; שמיא | šəmayin / šəmayyāʾ, convencionais | shamayin | céus | II,5 | II p. 1595 / PDF 912 | Verbete שמיא; שמין é a forma da fonte em II,5. Terminações diferentes registradas; forma portuguesa única proposta, sem hebraizar. |
+| עליא | ʿillāyāʾ, convencional | Ilaya | Altíssimo | II,4 | II p. 1082-1083 / PDF 399-400 | Família de altura/superioridade; não confirmado verbete próprio para a grafia exata. |
+| מרה | mārēh, convencional | Mareh | Senhor de | II,4 | II p. 834 / PDF 151 | Construto na expressão Senhor da grandeza; verbetes מר/מרי/מרא. Não outro nome pessoal. |
+| אלהא | ʾĕlāhāʾ, convencional | Elaha | Deus | II,20 | I p. 66-67 / PDF 82-83 | Ocorrência inteiramente restaurada, mantida entre colchetes. |
+| רוחא; רוחהא; רוחך | rûḥāʾ; com sufixos, convencional | ruach | espírito; sopro/estado interior em nota | II,13 | II p. 1458 / PDF 775 | Registro aramaico próprio; ruach em II,13 [?], raiva é interpretação contextual do apoio. |
+| למך | lmk, consoantes | Lemekh (Lameque) | nome pessoal, sentido não estabelecido | II,3 | II p. 704 / PDF 21, busca sem verbete exato | Vogais convencionais; consulta não demonstra etimologia. |
+| בתאנוש | btʾnwš, consoantes | Batenosh (Bitenosh) | nome pessoal, sentido não estabelecido | II,3 | Índice extraído sem verbete exato confirmado; I p. 86 / PDF 102 consultada para אנס, não prova o nome | Não decompor o nome para inventar significado. |
+| מתושלח | mtwšlḥ, consoantes | Metushelach (Matusalém) | nome pessoal, sentido não estabelecido | II,19 | Busca no índice sem verbete próprio confirmado | Consulta negativa; não fornece etimologia. |
+| חנוך | ḥnwk, consoantes | Chanokh (Enoque) | nome pessoal, sentido não estabelecido | II,19, restaurado | I p. 481 / PDF 497, menção em חנוכה | Menção não equivale a verbete onomástico nem prova a vocalização. |
+| ארקבת | ʾrqbt, consoantes | Arqabat [?] | categoria e sentido não estabelecidos | II,23 | Busca sem verbete exato confirmado | Pode ser designação de nível superior, como no apoio, em vez de nome próprio. Preservação provisória. |
+| פרוין | prwyn, consoantes | Parwayin [?] | designação geográfica não identificada | II,23 | II p. 1221 / PDF 538, sem verbete exato | Vogais e localização abertas; não associar silenciosamente a um lugar moderno. |
+
+Escolhas contextuais: נצבתא, plantação [?], I,1, e נצבת, plantação, II,15, Jastrow II p. 927 / PDF 244; רז/רזא, mistério, I,2-3, II p. 1464 / PDF 781; רשעא, perversidade, I,2, II p. 1501 / PDF 818; קצת, fim [?], I,10, II p. 1409 / PDF 726; שלה, tranquilidade/descanso [?], I,26, II p. 1582-1583 / PDF 899-900; נחת, descer [?], I,27, II p. 897 / PDF 214; נדן, bainha [?], II,10, II p. 879 / PDF 196; רטת, treme, II,17, II p. 1471 / PDF 788; רט, correu, II,22, família רהט, II p. 1454 / PDF 771, sem entrada própria da grafia breve. Ver notas para alternativas e morfologia. Os sentidos permanecem dependentes do contexto.

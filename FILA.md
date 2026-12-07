@@ -1,6 +1,6 @@
 # Fila de manuscritos e textos para escolha
 
-Estado em 06/12/2026, após a Etapa 0. 1QS foi escolhido por Walber; as colunas I a XI estão traduzidas e conferidas em rascunho, 283 linhas textuais e dois espaços registrados separadamente, com dúvidas abertas. O estilo de I foi aprovado (F26). Gênesis Apócrifo, opção D, foi escolhido em 06/12/2026; a fonte foi preparada, e a tradução aguarda o dicionário aramaico. Os outros textos não foram iniciados. As datas e a ordem são as registradas no catálogo; a organização dos arquivos não constitui uma nova revisão dessas datações.
+Estado em 06/12/2026, após a Etapa 0. 1QS foi escolhido por Walber; as colunas I a XI estão traduzidas e conferidas em rascunho, 283 linhas textuais e dois espaços registrados separadamente, com dúvidas abertas. O estilo de I foi aprovado (F26). Gênesis Apócrifo, opção D, foi escolhido em 06/12/2026; Jastrow I-II recebido; colunas I-II em rascunho conferido, com HTML parcial e dúvidas abertas. Os outros textos não foram iniciados. As datas e a ordem são as registradas no catálogo; a organização dos arquivos não constitui uma nova revisão dessas datações.
 
 | Ordem | Manuscrito | Data do manuscrito | O que contém | Texto-base | Estado |
 |---|---|---|---|---|---|
@@ -23,7 +23,7 @@ Identificações conferidas no índice de manuscritos da Study Edition, páginas
 | A | Regra da Comunidade | 1QS | Já traduzido integralmente em rascunho, I-XI; revisão futura e aprovação pendentes. |
 | B | Rolo da Guerra | 1QM | Hebraico. |
 | C | Hodayot, Hinos de Ação de Graças | 1QHa | Hebraico. |
-| D | Gênesis Apócrifo | 1QapGen | Escolhido em 06/12/2026, F31-F32; fonte preparada, tradução aguarda Jastrow I-II. |
+| D | Gênesis Apócrifo | 1QapGen | Escolhido em 06/12/2026, F31-F32; I-II em rascunho conferido; 39 registros, 36 com palavras, 18 dúvidas; Jastrow I-II recebido. Continuidade autorizada até o fim. |
 | E | Rolo do Templo | 11Q19 | Hebraico; outros testemunhos são 11Q20 e 11Q21, este com identificação incerta. |
 | F | Pesher, comentário de Habacuque | 1QpHab | Hebraico. |
 | G | Documento de Damasco | 4Q266 | Fragmentos de Qumran; CD-A e CD-B também constam da edição, mas são cópias medievais do Cairo. |
@@ -38,7 +38,7 @@ Identificações conferidas no índice de manuscritos da Study Edition, páginas
 | P | Palavras de Moisés | 1Q22 | Hebraico. |
 | Q | Livro de Noé | 1Q19 e 1Q19bis | Fragmentos. |
 
-## Nag Hammadi: tratados identificados no catálogo
+  ## Nag Hammadi: tratados identificados no catálogo
 
 Todos dependem da obtenção de transcrição copta digital identificada e livre, com aprovação prévia de Walber. Os PDFs preservados estão em 01-fontes/copta-nag-hammadi/.
 

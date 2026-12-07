@@ -16,12 +16,12 @@
 
 Primeiro texto escolhido: Regra da Comunidade (1QS), em 05/12/2026 (F20). As onze colunas, I-XI, estão traduzidas e conferidas em rascunho: 283 linhas textuais e dois espaços adicionais de VII. O estilo de I foi aprovado (F26); revisão filológica futura e aprovação integral pendentes.
 
-HTML integral: 05-traducao/mar-morto/01-regra-da-comunidade/1qs-leitura.html. Balanço do rascunho: balanco.md na mesma pasta. Há 123 ocorrências de [?] em 106 linhas e 250 notas. Próximo material escolhido: Gênesis Apócrifo, 1QapGen, opção D, conforme F31-F32. A tradução aramaica aguarda Jastrow I-II; preparação em 05-traducao/mar-morto/02-genesis-apocrifo/preparacao.md.
+HTML integral: 05-traducao/mar-morto/01-regra-da-comunidade/1qs-leitura.html. Balanço do rascunho: balanco.md na mesma pasta. Há 123 ocorrências de [?] em 106 linhas e 250 notas. Próximo material escolhido: Gênesis Apócrifo, 1QapGen, opção D, conforme F31-F32. Jastrow I-II recebidos e usados em 06/12/2026. Colunas I-II em rascunho conferido, 39 registros, dos quais 36 com palavras; HTML parcial disponível. Preparação em 05-traducao/mar-morto/02-genesis-apocrifo/preparacao.md.
 
 ## Pendências conhecidas
 
 - Completar as páginas dos dicionários nas entradas iniciais do glossário.
-- Antes do primeiro texto aramaico, propor a obtenção do Jastrow.
+- Jastrow I-II recebidos e identificados em 06/12/2026; primeira consulta aramaica realizada no lote I-II de 1QapGen.
 - Obter edição digital livre e identificada dos originais somente em imagem, conforme F14, após aprovação de Walber.
 - Obras sem original aguardam a obtenção desse original, conforme F15.
 
@@ -208,3 +208,12 @@ Atualização: 06/12/2026. Walber escolheu D e autorizou seguir até o fim do li
 | HTML e balanço | Pendentes | Serão produzidos com a tradução efetiva |
 
 As colunas sem unidade própria na edição não serão completadas de memória. A entrada de fragmentos 1Q20, PDF 51, fica identificada separadamente da sequência principal. CTLevi, que começa em PDF 73, não integra o livro escolhido. A ausência do dicionário é dependência bibliográfica, não uma dúvida de interpretação já traduzida.
+
+
+## 06/12/2026: Gênesis Apócrifo I-II
+
+- Jastrow de 1903, volumes I (699 páginas PDF) e II (1053), identificado nas folhas de rosto; imagens dos verbetes abertas e páginas registradas nas notas/consultas.
+- Duas das 17 colunas da entrada principal conferidas em rascunho. I: 12 registros, dez com palavras e dois intervalos sem palavras; II: 27 registros, 26 com palavras e um com vestígios. Total: 39 registros, 36 com palavras, três sem palavras traduzíveis, 34 notas e 18 marcadores de dúvida em 14 registros.
+- Original, análise anterior à tradução, primeiro rascunho anterior ao inglês, consultas, conferência e pendências preservados em _trabalho/. Fonte p. 28,30 / PDF 53,55; apoio posterior p. 29,31 / PDF 54,56, restrito aos segmentos I-II.
+- HTML parcial: 05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-leitura.html, original aramaico acima do português. Revisão futura e aprovação pendentes.
+- Em continuidade por F32: V, VI, VII e as demais colunas disponíveis; depois conferir os fragmentos da entrada 1Q20 separada e produzir balanço. Não foi encerrado o livro.

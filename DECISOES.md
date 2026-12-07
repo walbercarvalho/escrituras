@@ -87,3 +87,5 @@ Continuidade da F30 em 06/12/2026: Walber disse "siga em frente" depois da entre
 F31. Próximo material escolhido por Walber em 06/12/2026: "mar morto D", opção D de FILA.md, Gênesis Apócrifo, testemunho 1QapGen. A tradução seguirá apenas esse testemunho, no original aramaico local da Study Edition.
 
 F32. Continuidade do novo material, instrução direta de Walber em 06/12/2026: "siga em frente até terminar este livro". Executar Gênesis Apócrifo, 1QapGen, até o término do texto disponível, com documentação, HTML e balanço, sem pedir nova autorização de continuidade a cada lote. Esta instrução dispensa a parada para ajuste de estilo após a primeira unidade deste material; mantém o método linguístico, a necessidade do dicionário aramaico e a revisão futura da F28. Não autoriza completar lacunas nem misturar testemunhos.
+
+Atualização factual de F31-F32, 06/12/2026: Walber informou que colocou ambos os volumes do Jastrow em dicionários. Confirmados os PDFs de 1903, volumes I e II, nas folhas de rosto. A referência necessária foi recebida; prosseguir no Gênesis Apócrifo conforme a autorização já registrada. O recebimento não valida verbetes ou propostas de tradução.

@@ -1,0 +1,290 @@
+{
+  "material": "Gênesis Apócrifo",
+  "testemunho": "1QapGen ar",
+  "coluna": "II",
+  "paginas_pdf": [
+    53,
+    55
+  ],
+  "linhas": [
+    {
+      "numero": "1",
+      "original": "הא באדין חשבת בלבי די מן עירין הריאתא ומן קדישין הריא ולנפיל[ין]",
+      "analise": "הא באדין, eis então; חשבת perfeito Peal primeira pessoa de חשב, pensei; בלבי, em meu coração; די introduz conteúdo: מן עירין, dos vigilantes, plural; הריאתה perfeito feminino grávida/concebeu, sujeito feminino implícito; מן קדישין dos santos e הריא concebeu; ולנפיל[ין], pertencimento a gigantes/nefilin com sufixo plural restaurado. Não converter uma suspeita do narrador em fato do livro.",
+      "portugues": "Eis, então pensei em meu coração que dos irin (עירין, vigilantes) [vinha] a concepção, e dos santos [vinha] a gravidez, e aos nefilin (נפיל[ין], gigantes) [pertencia o menino] [?]"
+    },
+    {
+      "numero": "2",
+      "original": "ולבי עלי משתני על עולימא דנא vacat",
+      "analise": "ולבי עלי משתני: coração, sufixo sobre mim e particípio reflexivo de שנה, muda-se/altera-se; על עולימא דנא, acerca deste menino, nome enfático e demonstrativo. Não explicar paternidade ainda.",
+      "portugues": "E meu coração se alterava dentro de mim acerca deste menino."
+    },
+    {
+      "numero": "3",
+      "original": "באדין אנה למך אתבהלת ועלת על בתאנוש אנתתי [ואמרת]",
+      "analise": "באדין אנה למך: então eu, nome próprio Lemekh; אתבהלת, perfeito reflexivo בהל, fiquei alarmado; ועלת, perfeito עלל, entrei; על בתאנוש אנתתי, junto de Batenosh minha mulher; [ואמרת], verbo dizer restaurado, primeira pessoa. Vacat segue menino de 2 antes do número 3 na disposição impressa.",
+      "portugues": "Então eu, Lemekh (Lameque), fiquei alarmado e entrei junto de Batenosh (Bitenosh), minha mulher, [e disse]:"
+    },
+    {
+      "numero": "4",
+      "original": "[הא] אנה מועד בעליא במרה רבותא במלך כול ע[למים …]",
+      "analise": "[הא] אנה מועד בעליא: eis restaurado, eu e particípio com força de adjuração/testemunho, termo מועד a consultar; בעליא título divino Altíssimo; במרה רבותא senhor da grandeza; במלך כול ע[למים …], rei de todas as eternidades, final parcialmente reconstruído. Títulos precisam de forma aramaica, não hebraização silenciosa.",
+      "portugues": "[Eis], eu [te] adjuro [?] por Ilaya (עליא, Altíssimo), por Mareh (מרה, Senhor da) grandeza, pelo rei de todas as [eternidades] [...]"
+    },
+    {
+      "numero": "5",
+      "original": "[…]. בני שמין עד כולא בקושטא תחוינני הן[ …]",
+      "analise": "[…] בני שמין, filhos dos céus, plural aramaico; עד כולא בקושטא, até/que inteiramente em verdade; תחוינני, חוי Afel segunda pessoa feminina com objeto primeira pessoa, me mostres/reveles; הן[ …], se ou elemento de oração perdido.",
+      "portugues": "[...] filhos de shamayin (שמין, céus), que tudo em verdade me reveles, se [...]"
+    },
+    {
+      "numero": "6",
+      "original": "[…] תחוינני ולא בכדבין הדא …[…]",
+      "analise": "תחוינני repetido, não fundir; ולא בכדבין, e não com mentiras, plural; הדא, isto feminino; lacunas não permitem recuperar o complemento.",
+      "portugues": "[...] me reveles, e não com mentiras, isto [...]"
+    },
+    {
+      "numero": "7",
+      "original": "במלך כול עלמים עד בקושט עמי תמללין ולא בכדבין […]",
+      "analise": "במלך כול עלמים, pelo rei de todas as eternidades; עד בקושט עמי תמללין ולא בכדבין: uma adjuração com verbo מלל Pael segunda pessoa feminina, falarás/comigo, verdadeira sem mentiras. Manter a repetição de 4-6.",
+      "portugues": "pelo rei de todas as eternidades, que em verdade comigo fales, e não com mentiras [...]"
+    },
+    {
+      "numero": "8",
+      "original": "אדין בתאנוש אנתתי בחלץ תקיף עמי מללת וב…[…]",
+      "analise": "אדין בתאנוש אנתתי: então Batenosh minha mulher; בחלץ תקיף עמי מללת, חִלְץ sentimento/impulso, fortemente em uma expressão idiomática a consultar; מללת perfeito feminino falou; וב… início de palavra e lacuna.",
+      "portugues": "Então Batenosh, minha mulher, com ímpeto forte [?] comigo falou, e [...]"
+    },
+    {
+      "numero": "9",
+      "original": "ואמרת יא אחי ויא מרי דכרלך על עדינתי א…[…]",
+      "analise": "ואמרת: e disse, feminino; יא אחי ויא מרי: vocativos irmão meu e senhor meu, não nomes próprios; דכרלך, lembrar/lembrar-te, imperativo reflexivo a consultar; על continua em 10, não é complemento já escrito em 9.",
+      "portugues": "e disse: “Ó meu irmão e ó meu senhor, lembra-te de meu prazer [...]"
+    },
+    {
+      "numero": "10",
+      "original": "בחום ענתא ונשמתי לגו נדנהא ואנה בקושט כולא אחוינך […]",
+      "analise": "בחום ענתא, calor de relação/prazer, expressão sexual a examinar; ונשמתי לגו נדנהא: sopro/alma para dentro de bainha, metáfora cujo sentido não se deduz da etimologia; ואנה בקושט כולא אחוינך: eu inteiramente em verdade te farei saber, חוי Afel. Restos de א em 9 não recebem palavra inventada.",
+      "portugues": "no calor da hora [?], e minha respiração [estava] dentro de sua bainha [?]. E eu, em toda verdade, te revelarei [...]"
+    },
+    {
+      "numero": "11",
+      "original": "[…]… שגי לבי עלי אדין אשתני vacat",
+      "analise": "[…] שגי לבי עלי אדין אשתני: muito meu coração sobre mim então mudou; voz do narrador e/ou citação não marcada formalmente. לא harmonizar repetições das reações; vacat encerra a fala de 10 antes de 11 na disposição.",
+      "portugues": "[...] muito meu coração em mim então se alterou."
+    },
+    {
+      "numero": "12",
+      "original": "וכדי חזת בתאנוש אנתתי די אשתני אנפי עלי …[…]",
+      "analise": "וכדי חזת בתאנוש אנתתי די אשתני אנפי עלי: quando viu Batenosh minha mulher que meu rosto mudou sobre mim. Mulher é sujeito de חזת, meu rosto de אשתני; palavra rosto plural formal com referência singular.",
+      "portugues": "E quando Batenosh, minha mulher, viu que meu rosto se alterara em mim [...]"
+    },
+    {
+      "numero": "13",
+      "original": "באדין אנסת רוחהא ועמי תמלל ולי תאמר יא מרי ויא אחי [דכרלך]",
+      "analise": "באדין אנסת רוחהא ועמי תמלל ולי תאמר: retomou/fortaleceu seu sopro, raiz אנס a consultar; ruach com sufixo feminino, não doutrina. Falou e disse comigo, construção verbal do discurso.",
+      "portugues": "então conteve sua ruach (רוחהא, espírito dela) [?], e comigo fala e a mim diz: “Ó meu senhor e ó meu irmão, [lembra-te de]"
+    },
+    {
+      "numero": "14",
+      "original": "עדינתי יאמיא אנה לך בקדישא רבא במלך שמ[י]א …[…]",
+      "analise": "עדינתי יאמיא אנה לך: meu prazer/deleite, raiz עדן; jurarei/juro a ti, ימא Afel primeira pessoa com fórmula de juramento. בקדישא רבא במלך שמ[י]א, pelo grande santo, pelo rei dos céus, yod parcialmente restaurado.",
+      "portugues": "meu prazer. Juro-te pelo grande Santo, pelo rei de [shamayin] [...]"
+    },
+    {
+      "numero": "15",
+      "original": "די מנך זרעא דן ומנך הריונא דן ומנך נצבת פריא[ דן …]",
+      "analise": "די מנך זרעא דן ומנך הריונא דן ומנך נצבת פריא[ דן …]: oração nominal repetida: de ti esta semente, esta gravidez, esta plantação de fruto; palavra demonstrativa final reconstruída. Preserve três declarações, não trocar todas por criança.",
+      "portugues": "que de ti [é] esta semente, e de ti [é] esta gravidez, e de ti [é] a plantação [deste] fruto [...]"
+    },
+    {
+      "numero": "16",
+      "original": "ולא מן כול זר ולא מן כול עירין ולא מן כול בני שמ[ין למא צלם]",
+      "analise": "ולא מן כול זר ולא מן כול עירין ולא מן כול בני שמ[ין למא צלם]: negações reiteradas de estranho, vigilantes e filhos dos céus; segmento final restaurado inclui pergunta por que... Não fundir com suspeita do narrador em 1.",
+      "portugues": "e não de nenhum estranho, e não de nenhum dos irin, e não de nenhum dos filhos de [shamayin. Por que a aparência de]"
+    },
+    {
+      "numero": "17",
+      "original": "אנפיך כדנא עליך שנא ושחת ורוחך כדן עליבא רטת .[… ארי אנה]",
+      "analise": "אנפיך כדנא עליך שנא ושחת ורוחך כדן עליבא רטת: teu rosto mudou e se deformou, e teu sopro/espírito aflito treme, רטת supralinear; pessoa passou para segunda pessoa na fala. O acréscimo pertence a 17, não a 18.",
+      "portugues": "teu rosto assim em ti mudou e se desfigurou, e tua ruach assim [está] aflita, treme? [... pois eu]"
+    },
+    {
+      "numero": "18",
+      "original": "בקושט ממללא עמך vacat […]",
+      "analise": "[ארי אנה] בקושט ממללא עמך vacat […] באדין אנה למך: pois eu reconstruído; falando verdade contigo, particípio feminino; termina a fala e recomeça então eu Lemekh. Separar transição, sem pôr nome na boca dela.",
+      "portugues": "em verdade [estou] falando contigo”. [...]"
+    },
+    {
+      "numero": "19",
+      "original": "באדין אנה למך על מתושלח אבי וכולא לה חו[ית … חנוך]",
+      "analise": "על מתושלח אבי וכולא לה חו[ית … חנוך]: fui/junto a Metushelach meu pai e tudo a ele revelei, חוי Afel com final restaurado; Chanokh restaurado continua como complemento de 20.",
+      "portugues": "Então eu, Lemekh, [fui] [?] a Metushelach (Matusalém), meu pai, e tudo a ele [revelei] [... Chanokh (Enoque)]"
+    },
+    {
+      "numero": "20",
+      "original": "אבוהי וכולא מנה ביצבא ינדע בדי הוא רחים ורעי[ אלהא ועם קדישיא]",
+      "analise": "אבוהי וכולא מנה ביצבא ינדע בדי הוא רחים ורעי[ אלהא ועם קדישיא]: seu pai; saberia tudo por sua vontade, ינדע imperfeito; é amado e companheiro de Elaha, nome restaurado, e com santos restaurado. Não afirmar que a edição conserva todas as letras dos títulos.",
+      "portugues": "seu pai, e tudo dele, se quisesse, saberia, porque ele [é] amado e amigo [de Elaha (אלהא, Deus), e com os santos]"
+    },
+    {
+      "numero": "21",
+      "original": "עדבה פליג ולה מחוין כולא vacat וכדי שמע מתושל[ח פתגמיא אלן]",
+      "analise": "עדבה פליג ולה מחוין כולא: seu lote foi dividido/partilhado; a ele revelam tudo, verbo חוי Afel participial plural, sujeito implícito. Vocabulário recorda 1QS, mas a análise e a língua são aramaicas.",
+      "portugues": "seu lote [é] partilhado, e a ele revelam tudo. E quando ouviu Metushelach [estas palavras]"
+    },
+    {
+      "numero": "22",
+      "original": "רט לחנוך אבוהי למנדע מנה כולא בקושטא …[…]",
+      "analise": "וכדי שמע מתושל[ח פתגמיא אלן] רט לחנוך אבוהי למנדע: quando ouviu Metushelach estas palavras reconstruídas, correu a Chanokh seu pai para saber; רט correr, não רטת tremer de 17. Não confundir grafia próxima.",
+      "portugues": "correu a Chanokh, seu pai, para saber dele tudo em verdade [...]"
+    },
+    {
+      "numero": "23",
+      "original": "רעותה ואזל לארקבת לפרוין ותמן אשכחה לחנוך [אבוהי …]",
+      "analise": "מנה כולא בקושטא …[…] רעותה ואזל לארקבת לפרוין ותמן אשכחה: saber dele tudo em verdade; sua vontade liga-se a um verbo perdido. Foi a Arqabat para Parwayin, topônimos não identificados sem consulta; lá o encontrou.",
+      "portugues": "sua vontade [...] [?], e foi a Arqabat [?], a Parwayin [?], e ali o encontrou, a Chanokh, [seu pai ...]"
+    },
+    {
+      "numero": "24",
+      "original": "[ו]אמר לחנוך אבוהי יא אבי ויא מרי די אנה לך את[ית …]",
+      "analise": "לחנוך [אבוהי …] [ו]אמר לחנוך אבוהי יא אבי ויא מרי די אנה לך את[ית …]: a Chanokh seu pai, parte reconstruída; e disse parcialmente reconstruído; meu pai/meu senhor, porque vim a ti, verbo de vir com final perdido.",
+      "portugues": "[E] disse a Chanokh, seu pai: “Ó meu pai e ó meu senhor, que eu a ti [vim] [...]"
+    },
+    {
+      "numero": "25",
+      "original": "[… ]ואמר לך דאל תרגז עלי די להכא אתית ל…ך[…]",
+      "analise": "[…] ואמר לך דאל תרגז עלי די להכא אתית ל…ך[…]: e direi a ti que não te irrites comigo, pois aqui vim para...; intenção cortada e letras finais não devem virar ouvir ou pedir.",
+      "portugues": "[...] e digo-te que não te irrites comigo, porque aqui vim [...]"
+    },
+    {
+      "numero": "26",
+      "original": "דחיל לעליך …[…]",
+      "analise": "דחיל לעליך …[…]: temoroso diante de ti/temer a ti, דחל, não traduzir o complemento perdido. A forma pode ser particípio e o sujeito não está presente.",
+      "portugues": "temeroso diante de ti [?] [...]"
+    },
+    {
+      "numero": "27",
+      "original": "…[…]",
+      "analise": "…[…] vestígios sem palavra traduzível. Não completar uma resposta de Chanokh que não esteja na fonte.",
+      "portugues": "[...]"
+    }
+  ],
+  "estado": "rascunho conferido contra o aramaico e comparado posteriormente com apoio; revisão futura e aprovação pendentes",
+  "fonte": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+  "paginas_impressas": [
+    28,
+    30
+  ],
+  "notas": [
+    {
+      "id": "N1",
+      "linhas": "1",
+      "texto": "O pensamento é de Lemekh, não uma confirmação do narrador sobre a origem do menino. Após a comparação, a análise inicial verbal de הריאתא / הריא foi corrigida para nomes: concepção e gravidez. Jastrow I, p. 366-367 / PDF 382-383, família הרה / הריון, documenta conceber/concepção, mas não prova toda a formação qumrânica. A atribuição final aos nefilin tem referente implícito; menino é suplemento, ainda [?]. Jastrow II, p. 1075 / PDF 392, עיר, guardião/anjo, e p. 924 / PDF 241, נפיל/נפילא, gigante. O sufixo ין de נפילין está restaurado, não a palavra inteira."
+    },
+    {
+      "id": "N2",
+      "linhas": "2-3",
+      "texto": "משתני e אתבהלת distinguem alteração do coração e alarme. Lemekh, למך, e Batenosh, בתאנוש, são propostas de grafia a partir das consoantes; vogais convencionais, sem etimologia fixada. Busca visual de למך em Jastrow II p. 704 / PDF 21 sem verbete próprio; busca dos nomes nos índices extraídos sem confirmação. Bitenosh é o nome tradicional usado no apoio, não uma vocalização demonstrada pela fonte."
+    },
+    {
+      "id": "N3",
+      "linhas": "4",
+      "texto": "מועד é particípio na fórmula de adjuração. Mantido adjuro [?], com [te] suprido. Consulta Jastrow II p. 1048 / PDF 365, עוד, inclui testemunhar, advertir e chamar por testemunha em hebraico; não confirma isoladamente a forma aramaica. O apoio adota adjuração; a hipótese permanece aberta."
+    },
+    {
+      "id": "N4",
+      "linhas": "4",
+      "texto": "Ilaya e Mareh preservam títulos aramaicos. Jastrow II p. 1082-1083 / PDF 399-400, עליון e família עילא/עילאי, superior/mais alto, sem verbete exato עליא confirmado; p. 834 / PDF 151, מר/מרי/מרא, senhor/mestre. Mareh é a forma construta da expressão, não outro nome pessoal. As vocalizações convencionais são propostas, não vogais escritas no rolo."
+    },
+    {
+      "id": "N5",
+      "linhas": "5-7",
+      "texto": "שמין, shamayin, é plural aramaico, distinto de shamayim hebraico. Jastrow II p. 1595 / PDF 912, שמיא, céus; o verbete tem outra terminação que a desta linha. תחוינני, Afel de חוי, segunda pessoa feminina com objeto me, foi conservado nas duas ocorrências. עד introduz o conteúdo solicitado na fórmula; os finais perdidos não foram reconstruídos por memória. קושטא, verdade, em Jastrow II p. 1344 / PDF 661."
+    },
+    {
+      "id": "N6",
+      "linhas": "8",
+      "texto": "בחַלץ תקיף: ímpeto forte [?] conserva proposta de disposição interior intensa. Jastrow I p. 473 / PDF 489 documenta חלצים, lombos, e חלץ, retirar, mas não confirma o sentido completo da expressão qumrânica. O apoio interpreta fala muito dura; isso não foi importado como equivalente inequívoco."
+    },
+    {
+      "id": "N7",
+      "linhas": "9-10",
+      "texto": "עדינתי deriva da família עדן, deleite/prazer, Jastrow II p. 1045 / PDF 362. O contexto é sexual, mas não foi inserido adjetivo ausente. חום: calor, Jastrow I p. 435 / PDF 451; ענתא: período/hora, Jastrow II p. 1067 / PDF 384, ענתא/עינתא. Calor da hora [?] mantém os elementos; calor da relação é interpretação contextual possível, adotada pelo apoio."
+    },
+    {
+      "id": "N8",
+      "linhas": "10",
+      "texto": "נשמתי foi revisto de alma para respiração no contexto da lembrança do prazer; bainha traduz נדנהא, com sufixo feminino. Jastrow II p. 879 / PDF 196, נדן/נדנא, bainha/estojo, registra metaforicamente o corpo como estojo da alma. O apoio explicita respiração ofegante no peito, sentido plausível, mas mais resolvido que a imagem aramaica. Mantida a imagem com [?]; [estava] é suplemento."
+    },
+    {
+      "id": "N9",
+      "linhas": "11-13",
+      "texto": "Não se fundiram as alterações do coração e do rosto. Em 13, אנסת é perfeito feminino de אנס; Jastrow I p. 86 / PDF 102 documenta pressionar/conter na entrada aramaica. Conteve sua ruach [?] é proposta: o apoio interpreta suprimiu sua raiva, mas espírito/sopro/estado interior permite mais de uma leitura. תמלל / תאמר são formas não passadas no discurso, preservadas como fala/diz."
+    },
+    {
+      "id": "N10",
+      "linhas": "13-17",
+      "texto": "Ruach já existe no glossário hebraico; aqui recebe registro aramaico próprio: רוחא e sufixos רוחהא, רוחך. Jastrow II p. 1458 / PDF 775, רוח/רוחא: vento, sopro, espírito/alma. O sentido contextual não se decide pela identidade das consoantes. Em 17 conserva-se ruach, em vez de nova troca silenciosa por ânimo."
+    },
+    {
+      "id": "N11",
+      "linhas": "14",
+      "texto": "יאמיא introduz juramento em primeira pessoa. Jastrow I p. 580 / PDF 596, ימא/ימי, jurar, e Afel causar juramento. A análise inicial chamou Afel a forma da linha; o verbete não confirma essa identificação específica: a classificação do tema fica em aberto, sem alterar a tradução juro-te. שמ[י]א contém uma só letra restaurada; [shamayin] no português marca restauração parcial, não perda de todo o nome aramaico."
+    },
+    {
+      "id": "N12",
+      "linhas": "15-16",
+      "texto": "Repetidos de ti, semente, gravidez e plantação do fruto. נצבת continua a família de I,1, Jastrow II p. 927 / PDF 244. [Deste] corresponde a דן restaurado; [é] são suplementos nominais. A pergunta da linha 16 é restauração editorial e continua na linha seguinte; a fonte não conserva todas essas palavras."
+    },
+    {
+      "id": "N13",
+      "linhas": "17",
+      "texto": "רטת é inserção supralinear impressa junto ao fim da linha 17. Foi incluída aqui e não anexada a 18/19. Jastrow II p. 1471 / PDF 788, רטט aramaico, tremer/agitar-se. Distingue-se de רט em 22. O apoio inglês não torna explícito esse treme; não foi omitido por isso."
+    },
+    {
+      "id": "N14",
+      "linhas": "18-19",
+      "texto": "O vacat e a passagem para Então eu, Lemekh separam a fala da mulher e a retomada do narrador. A análise preliminar de 18 antecipava o nome presente somente em 19; o português respeita a distribuição final. על em 19 não tem claramente a forma esperada de verbo de primeira pessoa. [Fui] [?] marca o nexo suprido; o inglês introduz ran como intervenção editorial. Não foi usado correu de modo silencioso."
+    },
+    {
+      "id": "N15",
+      "linhas": "19-20",
+      "texto": "Metushelach e Chanokh seguem as consoantes מתושלח e חנוך, com vogais convencionais; formas tradicionais na primeira ocorrência. Chanokh em 19 está inteiramente restaurado. Jastrow I p. 481 / PDF 497 menciona חנוך em outra entrada, sem oferecer aqui verbete onomástico nem etimologia comprovada; buscas de מתושלח não confirmaram entrada própria. Os sentidos dos nomes continuam não estabelecidos nesta consulta."
+    },
+    {
+      "id": "N16",
+      "linhas": "20",
+      "texto": "ביצבא é interpretado como construção condicional com צבא/צבי, querer. Consulta Jastrow II p. 1258 / PDF 575, צבא/צבי, escolher/desejar; grafia e segmentação qumrânicas não são demonstradas por esse verbete. Mantido se quisesse, conservando o caráter possível do saber e sem importar para a linha o certamente do apoio. Elaha, אלהא, está restaurado: Jastrow I p. 66-67 / PDF 82-83, אלה/אלהא, Deus. Também restaurados os santos que continuam em 21. Não se identifica aqui um cânon ou um relato externo."
+    },
+    {
+      "id": "N17",
+      "linhas": "21-22",
+      "texto": "פליג é particípio passivo da partilha do lote; מחוין, particípio ativo plural, revelam, sem completar os agentes. Corrigida a distribuição do primeiro rascunho: שמע, ouviu, é conservado antes de Metushelach; as palavras seguintes estão restauradas. רט, correu, pode representar forma breve/defectiva da família רהט, Jastrow II p. 1454 / PDF 771, correr/ser rápido. A mesma página não fornece uma entrada própria para a grafia exata רט; a identificação é contextual, distinta de tremer de 17."
+    },
+    {
+      "id": "N18",
+      "linhas": "23",
+      "texto": "Sua vontade depende de contexto perdido; não foi inventado o verbo que regia a expressão. Arqabat [?] preserva לארקבת, que o apoio interpreta nível superior, não necessariamente nome de local. A categoria e o sentido permanecem em aberto. Parwayin [?], פרוין, também tem vocalização e identificação geográfica incertas; busca visual em Jastrow II p. 1221 / PDF 538 não confirmou verbete exato. Não foi localizado um lugar moderno nem estabelecida etimologia."
+    },
+    {
+      "id": "N19",
+      "linhas": "24-26",
+      "texto": "Em 24 o início de ואמר e o final de אתית estão restaurados. [Vim] sinaliza restauração parcial. A linha 25 conserva letras partidas no fim, sem palavra portuguesa segura: foi retirada do rascunho a duplicação a ti para esse resto. דחיל em 26 pode ser nome/adjetivo ou forma participial sem sujeito conservado: temeroso diante de ti [?]. Jastrow I p. 292 / PDF 308, דחל/דחיל, temer/temeroso; o verbete não recompõe o sujeito perdido."
+    },
+    {
+      "id": "N20",
+      "linhas": "27",
+      "texto": "Vestígios sem palavra traduzível. A linha não foi completada com uma resposta de Chanokh. As colunas III-IV não aparecem como unidades transcritas nesta seção da edição; a continuação disponível é V."
+    },
+    {
+      "id": "N21",
+      "linhas": "1-27",
+      "texto": "Conferência de 06/12/2026: releitura das imagens aramaicas p. 28,30 / PDF 53,55, incluindo recorte ampliado de 1-8 e inserção de 17. Depois do rascunho independente salvo, comparação com apoio p. 29,31 / PDF 54,56, somente o segmento II. Corrigidas a nominalização em 1, a ordem/restauração em 21, a disposição de [deste] em 15 e o final sem palavra segura de 25. Divergências justificadas nas notas: ímpeto, hora/bainha, ruach, treme e [fui]. Não houve colação com outro testemunho aramaico desta obra; comparações com narrativas de Gênesis não foram apresentadas como variantes deste rolo."
+    }
+  ],
+  "apoio_paginas_pdf": [
+    54,
+    56
+  ]
+}

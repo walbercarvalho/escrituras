@@ -173,3 +173,29 @@ Acrescentados 32 itens em 25 linhas: VIII tem 18 marcadores em 14 linhas; IX, 14
 ## Lote X-XI, 06/12/2026
 
 Acrescentados 34 itens em 29 linhas: X tem 15 ocorrências em 14 linhas; XI, 19 em 15. Os 89 itens anteriores continuam abertos. Total: 123 ocorrências em 106 linhas. Cada item novo tem original e proposta completos, posição do marcador, motivo e nota nos arquivos -revisao-pendente.json. Fonte: X, p. 94,96 / PDF 119,121; XI, p. 96,98 / PDF 121,123. O tratado está integral em rascunho; nenhuma dúvida foi validada pelo encerramento.
+
+
+## Gênesis Apócrifo, 1QapGen ar, I-II, 06/12/2026
+
+18 ocorrências em 14 registros: I, sete em seis; II, onze em oito. Cada arquivo -revisao-pendente.json preserva original completo, proposta portuguesa, ocorrência, motivo e notas. As 123 pendências de 1QS permanecem abertas. Nenhum item foi validado.
+
+| ID | Passagem | Nota | Entrega |
+|---|---|---|---|
+| 1QAPGEN-I-1-1 | I,1, marcador 1 | N1 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-I.md) |
+| 1QAPGEN-I-10-1 | I,10, marcador 1 | N5 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-I.md) |
+| 1QAPGEN-I-26-1 | I,26, marcador 1 | N7, N8 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-I.md) |
+| 1QAPGEN-I-26-2 | I,26, marcador 2 | N7, N8 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-I.md) |
+| 1QAPGEN-I-27-1 | I,27, marcador 1 | N9 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-I.md) |
+| 1QAPGEN-I-28-1 | I,28, marcador 1 | N10 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-I.md) |
+| 1QAPGEN-I-29-1 | I,29, marcador 1 | N11 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-I.md) |
+| 1QAPGEN-II-1-1 | II,1, marcador 1 | N1 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-II.md) |
+| 1QAPGEN-II-4-1 | II,4, marcador 1 | N3 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-II.md) |
+| 1QAPGEN-II-8-1 | II,8, marcador 1 | N6 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-II.md) |
+| 1QAPGEN-II-10-1 | II,10, marcador 1 | N7, N8 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-II.md) |
+| 1QAPGEN-II-10-2 | II,10, marcador 2 | N7, N8 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-II.md) |
+| 1QAPGEN-II-13-1 | II,13, marcador 1 | N9 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-II.md) |
+| 1QAPGEN-II-19-1 | II,19, marcador 1 | N14 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-II.md) |
+| 1QAPGEN-II-23-1 | II,23, marcador 1 | N18 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-II.md) |
+| 1QAPGEN-II-23-2 | II,23, marcador 2 | N18 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-II.md) |
+| 1QAPGEN-II-23-3 | II,23, marcador 3 | N18 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-II.md) |
+| 1QAPGEN-II-26-1 | II,26, marcador 1 | N19 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-II.md) |
