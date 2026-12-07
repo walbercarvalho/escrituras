@@ -291,3 +291,63 @@ Propostas de forma simples, com vogais convencionais e consoantes preservadas. R
 | שליט | šlyṭ, vogais convencionais | Shallit | Soberano | XX,13 | II p. 1581,1583 / PDF 898,900, שלט/שליט; vogais não conservadas |
 
 Escolhas revistas: אכלי, clamou, XIX,16, Jastrow I p. 63-64 / PDF 79-80; מתגר, obter benefício [?], XX,10, II p. 1646-1647 / PDF 963-964, distinto de homógrafos de disputa; חוש/חשא, fiquei em silêncio, XX,16, I p. 509-510 / PDF 525-526; אנס, à força, XX,11, I p. 86 / PDF 102; אשף, conjuradores, XX,19, I p. 129 / PDF 145; אסי/אסיא, médicos/curar, XX,19, I p. 93 / PDF 109; ניגדא, açoite, para flagelos de XX,18-25, II p. 873 / PDF 190, sentido distinto da viagem de XIX; בוץ, linho fino, XX,31, I p. 147 / PDF 163; ארגואן, púrpura, XX,31, I p. 115 / PDF 131. מקור מכדש/כתש, feridora [?], e שחלניא, chagas [?], permanecem sem confirmação inequívoca da forma exata; ver XX N8,N12. ידי, minha mão [?], admite plural minhas mãos em XX,22.29.
+
+
+## 1QapGen XXI-XXII: propostas, 07/12/2026
+
+As formas simples abaixo continuam propostas, com vogais convencionais. Vários nomes não têm verbete próprio confirmado no Jastrow recebido. Essas lacunas de consulta ficam pendentes para revisão: não se declarou consulta de um verbete que não foi localizado. As identificações tradicionais auxiliam a leitura e não aprovam etimologias, coordenadas ou identidade histórica. Consoantes e notas conservam os limites.
+
+| Original | Consoantes | Forma no texto | Primeira ocorrência | Sentido/limite | Consulta Jastrow ou pendência |
+|---|---|---|---|---|---|
+| בית אל/ביתאל | byt ʾl | Beit El (Betel) | XXI,1 | casa de El, análise dos componentes; lugar sem coordenada fixada | I p. 66-67 / PDF 82-83, família אלה; composto próprio não confirmado |
+| ירדנא | yrdnʾ | Yardena (Jordão) | XXI,5 | rio; vogais aramaicas convencionais | I p. 596 / PDF 612, continuação de Jordão |
+| סודם/סדום/סודום | swdm/sdwm | Sodom (Sodoma) | XXI,6 | mesmo lugar no relato, variantes gráficas conservadas | entrada própria exata não confirmada |
+| רמת חצור | rmt ḥṣwr | Ramat Chatsor (Ramat-Hazor) | XXI,8 | nome de altura; etimologia e localização não fixadas | entrada própria exata não confirmada |
+| לבנן | lbnn | Levanon (Líbano) | XXI,11 | nome geográfico; identidade moderna não imposta | entrada própria exata não confirmada |
+| שניר | šnyr | Shenir (Senir) | XXI,11 | nome geográfico; sentido não fixado | entrada própria exata não confirmada |
+| חורן | ḥwrn | Chavran (Haurã) | XXI,11 | nome geográfico; vogais convencionais, identidade não demonstrada | I p. 440 / PDF 456, Horon e vizinhos, não prova a identidade |
+| גבל | gbl | Geval (Gabal) | XXI,11 | nome de lugar; não equiparar todas ocorrências | I p. 207 / PDF 223, Gabla/Gabal, correspondência da ocorrência pendente |
+| קדש | qdš | Qadesh (Cades) | XXI,11 | nome de lugar; etimologia contextual não fixada | II p. 1319 / PDF 636, קדש, santidade, não prova o topônimo |
+| גיחון/גחון | gyḥwn/gḥwn | Gichon (Giom) | XXI,15 | rio; variação de yod mantida; sem identificação moderna | entrada própria exata não confirmada |
+| ים סוף | ym swp | Yam Suf | XXI,18 | mar de juncos [?], proposta tradicional, não identidade geográfica moderna | II p. 967-968 / PDF 284-285, fim/cessar, negativo para verbete de juncos |
+| ממרה | mmrh | Mamreh (Manre) | XXI,19 | lugar e pessoa no relato; sentido não estabelecido | II p. 841 / PDF 158, setor מרח, sem entrada exata |
+| ערנם | ʿrnm | Arnam (Aner) | XXI,21 | nome pessoal; final nun-mem preservado; não reconstruir ענר | entrada própria exata não confirmada |
+| אשכול | ʾškwl | Eshkol (Escol) | XXI,21 | nome pessoal; etimologia do indivíduo não fixada | I p. 128 / PDF 144, אשכול, cacho, homógrafo não comprova etimologia |
+| כדרלעומר | kdr lʿwmr | Kedorlaomer (Quedorlaomer) | XXI,23 | nome real, sentido não fixado | entrada própria exata não confirmada |
+| אמרפל | ʾmrpl | Amrafel (Anrafel) | XXI,23 | nome real, sentido não fixado | entrada própria exata não confirmada |
+| בבל | bbl | Bavel (Babilônia) | XXI,23 | nome de reino/região | I p. 137 / PDF 153, família Bavel/Babilônia |
+| אריוך | ʾrywk | Aryokh (Arioque) | XXI,23 | nome real, sentido não fixado | entrada própria exata não confirmada |
+| כפתוך | kptwk | Kaftukh [?] | XXI,23 | reino; Capadócia é hipótese do apoio, não fixada | entrada própria exata não confirmada |
+| תדעל | tdʿl | Tidal | XXI,23 | nome real; vogais convencionais, etimologia não fixada | entrada própria exata não confirmada |
+| גוים | gwym | Goyim (Goim) | XXI,23 | designação de reino; na fonte entre os rios, sem mapa moderno | entrada própria exata não confirmada |
+| ברע | brʿ | Bera | XXI,24 | nome real, sentido não fixado | entrada própria exata não confirmada |
+| ברשע | bršʿ | Birsha (Birsa) | XXI,24 | nome real, sentido não fixado | entrada própria exata não confirmada |
+| עומרם/עומרים | ʿwmrm/ʿwmrym | Omeram (Gomorra) | XXI,24 | mesmo lugar no relato; grafias preservadas | entrada própria exata não confirmada |
+| שנאב | šnʾb | Shenav (Senabe) | XXI,24 | nome real, sentido não fixado | entrada própria exata não confirmada |
+| אדמא | ʾdmʾ | Adma (Admá) | XXI,24 | nome de cidade, sentido não fixado | entrada própria exata não confirmada |
+| שמיאבד | šmyʾbd | Shamiavd (Semeber) | XXI,25 | nome real; dalet final conservada; sentido não fixado | entrada própria exata não confirmada |
+| צבויין/צבואין | ṣbwyyn/ṣbwʾyn | Tsevoyin (Zeboim) | XXI,25 | nome de cidade, variantes conservadas | entrada própria exata não confirmada |
+| בלע | blʿ | Bela | XXI,25 | nome de cidade; rei sem nome próprio no trecho | entrada própria exata não confirmada |
+| סדיא | sdyʾ | Saddaya (Sidim) | XXI,25 | nome de vale; não substituído pela grafia hebraica | entrada própria exata não confirmada |
+| רפאיא | rpʾyʾ | Refaia (refains) | XXI,28 | nome de povo/grupo; não etimologizado por fraqueza/cura | II p. 1490 / PDF 807, רפא/Rafiah, negativo para etnônimo exato |
+| עשתרא | ʿštrʾ | Ashtara (Astarote) | XXI,28 | nome de local; sem completar identidade cultual | entrada própria exata não confirmada |
+| קרנין | qrnyn | Qarnayin (Carnaim) | XXI,29 | nome ligado a Ashtara; etimologia não fixada | entrada própria exata não confirmada |
+| זומזמיא | zwmzmyʾ | Zumzamia (zuzins) | XXI,29 | nome de povo/grupo; mem elevada incorporada | entrada própria exata não confirmada |
+| עמן | ʿmn | Amman (Amom) | XXI,29 | nome de local/região; sentido não fixado | entrada própria exata não confirmada |
+| אימיא | ʾymyʾ | Aimaia (emins) | XXI,29 | nome de povo/grupo; sentido não fixado | entrada própria exata não confirmada |
+| שוה הקריות | šwh hqrywt | Shaveh Haqeriyot (Savé-Quiriataim) | XXI,29 | nome de local; não normalizado pelo paralelo | entrada própria exata não confirmada |
+| חוריא | ḥwryʾ | Choraia (horeus) | XXI,29 | nome de povo/grupo; não etimologizado como cavernícolas | I p. 440 / PDF 456, palavras próximas, não prova de etnônimo |
+| איל פרן | ʾyl prn | Eil Paran (El-Parã) | XXI,29-30 | nome geográfico quebrado entre linhas, sentido não fixado | entrada própria exata não confirmada |
+| חצצן תמר | ḥṣṣn tmr | Chatsatson Tamar (Hazazom-Tamar) | XXI,30 | nome de local, sem identidade moderna fixada | entrada própria exata não confirmada |
+| דרמשק | drmšq | Darmesheq (Damasco) | XXII,5 | nome de cidade/província; resh preservado | entrada própria exata não confirmada |
+| דן | dn | Dan (Dã) | XXII,7 | nome geográfico; sem datar o lugar pelo nome | entrada própria exata não confirmada |
+| חלבון | ḥlbwn | Chelbon (Helbom) [?] | XXII,10 | nome geográfico, não trocado por Hobah | I p. 464 / PDF 480, clara de ovo, não confirma topônimo |
+| שלם | šlm | Shalem (Salém) | XXII,13 | cidade, identificada na fonte com Yerushalem | entrada própria exata não confirmada |
+| ירושלם | yrwšlm | Yerushalem (Jerusalém) | XXII,13 | identificação escrita na fonte, vogais convencionais | entrada própria exata não confirmada |
+| שוא | šwʾ | Shaveh (Savé) | XXII,13-14 | nome de vale; variante שוה em outro composto não apagada | entrada própria exata não confirmada |
+| בית כרמא | byt krmʾ | Beit Karma (Bete-Haquerém) | XXII,14 | nome de vale/local; composto com forma aramaica | I p. 671 / PDF 687, כרם, vinha, não confirma etimologia do lugar |
+| מלכיצדק | mlkyṣdq | Malkitsedeq (Melquisedeque) | XXII,14 | nome pessoal; rei e sacerdote na fonte; etimologia não fixada | II p. 790-791 / PDF 107-108, מלך, não verbete próprio exato |
+| חרן | ḥrn | Charan (Harã) | XXII,28 | nome de lugar; sentido não fixado | entrada própria exata não confirmada |
+| אליעזר | ʾlyʿzr | Eliezer (Eliézer) | XXII,34 | nome pessoal; patronímico perdido não recomposto | I p. 70 / PDF 86, nome do servo de Abraham |
+
+Outras escolhas: אלוני, carvalhos [?], XXI,19, Jastrow I p. 67 / PDF 83, אלון; עובד, assunto [?] dos pastores, XXI,5, II p. 1035-1036 / PDF 352-353, expressão ainda aberta; חלתא, grande vale [?], XXII,4, I p. 457 / PDF 473, חילתא/חלתא; חלים, fortaleceu-se [?], XXII,5, I p. 468 / PDF 484, distinto de sonhar em p. 471 / PDF 487; ערקא, correia, XXII,21, II p. 1123 / PDF 440; ערטלי, nu [?], XXII,33, II p. 1116 / PDF 433. אספרך, teu broquel [?], XXII,31, sem confirmação exata em I p. 95-97 / PDF 111-113; abandonada a hipótese de recompensa. שביתא: cativeiro em 2, os cativos no coletivo humano em 12,25, contexto decide. רוח: lados/quadrantes em XXII,8, distinto de espírito/vento; não é ruach personificada nesse ataque.

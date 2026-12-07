@@ -1,0 +1,402 @@
+[
+  {
+    "original": "בית אל/ביתאל",
+    "consoantes": "byt ʾl",
+    "forma": "Beit El (Betel)",
+    "primeira_ocorrencia": "XXI,1",
+    "sentido_limite": "casa de El, análise dos componentes; lugar sem coordenada fixada",
+    "consulta_limite": "I p. 66-67 / PDF 82-83, família אלה; composto próprio não confirmado"
+  },
+  {
+    "original": "ירדנא",
+    "consoantes": "yrdnʾ",
+    "forma": "Yardena (Jordão)",
+    "primeira_ocorrencia": "XXI,5",
+    "sentido_limite": "rio; vogais aramaicas convencionais",
+    "consulta_limite": "I p. 596 / PDF 612, continuação de Jordão"
+  },
+  {
+    "original": "סודם/סדום/סודום",
+    "consoantes": "swdm/sdwm",
+    "forma": "Sodom (Sodoma)",
+    "primeira_ocorrencia": "XXI,6",
+    "sentido_limite": "mesmo lugar no relato, variantes gráficas conservadas",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "רמת חצור",
+    "consoantes": "rmt ḥṣwr",
+    "forma": "Ramat Chatsor (Ramat-Hazor)",
+    "primeira_ocorrencia": "XXI,8",
+    "sentido_limite": "nome de altura; etimologia e localização não fixadas",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "לבנן",
+    "consoantes": "lbnn",
+    "forma": "Levanon (Líbano)",
+    "primeira_ocorrencia": "XXI,11",
+    "sentido_limite": "nome geográfico; identidade moderna não imposta",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "שניר",
+    "consoantes": "šnyr",
+    "forma": "Shenir (Senir)",
+    "primeira_ocorrencia": "XXI,11",
+    "sentido_limite": "nome geográfico; sentido não fixado",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "חורן",
+    "consoantes": "ḥwrn",
+    "forma": "Chavran (Haurã)",
+    "primeira_ocorrencia": "XXI,11",
+    "sentido_limite": "nome geográfico; vogais convencionais, identidade não demonstrada",
+    "consulta_limite": "I p. 440 / PDF 456, Horon e vizinhos, não prova a identidade"
+  },
+  {
+    "original": "גבל",
+    "consoantes": "gbl",
+    "forma": "Geval (Gabal)",
+    "primeira_ocorrencia": "XXI,11",
+    "sentido_limite": "nome de lugar; não equiparar todas ocorrências",
+    "consulta_limite": "I p. 207 / PDF 223, Gabla/Gabal, correspondência da ocorrência pendente"
+  },
+  {
+    "original": "קדש",
+    "consoantes": "qdš",
+    "forma": "Qadesh (Cades)",
+    "primeira_ocorrencia": "XXI,11",
+    "sentido_limite": "nome de lugar; etimologia contextual não fixada",
+    "consulta_limite": "II p. 1319 / PDF 636, קדש, santidade, não prova o topônimo"
+  },
+  {
+    "original": "גיחון/גחון",
+    "consoantes": "gyḥwn/gḥwn",
+    "forma": "Gichon (Giom)",
+    "primeira_ocorrencia": "XXI,15",
+    "sentido_limite": "rio; variação de yod mantida; sem identificação moderna",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "ים סוף",
+    "consoantes": "ym swp",
+    "forma": "Yam Suf",
+    "primeira_ocorrencia": "XXI,18",
+    "sentido_limite": "mar de juncos [?], proposta tradicional, não identidade geográfica moderna",
+    "consulta_limite": "II p. 967-968 / PDF 284-285, fim/cessar, negativo para verbete de juncos"
+  },
+  {
+    "original": "ממרה",
+    "consoantes": "mmrh",
+    "forma": "Mamreh (Manre)",
+    "primeira_ocorrencia": "XXI,19",
+    "sentido_limite": "lugar e pessoa no relato; sentido não estabelecido",
+    "consulta_limite": "II p. 841 / PDF 158, setor מרח, sem entrada exata"
+  },
+  {
+    "original": "ערנם",
+    "consoantes": "ʿrnm",
+    "forma": "Arnam (Aner)",
+    "primeira_ocorrencia": "XXI,21",
+    "sentido_limite": "nome pessoal; final nun-mem preservado; não reconstruir ענר",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "אשכול",
+    "consoantes": "ʾškwl",
+    "forma": "Eshkol (Escol)",
+    "primeira_ocorrencia": "XXI,21",
+    "sentido_limite": "nome pessoal; etimologia do indivíduo não fixada",
+    "consulta_limite": "I p. 128 / PDF 144, אשכול, cacho, homógrafo não comprova etimologia"
+  },
+  {
+    "original": "כדרלעומר",
+    "consoantes": "kdr lʿwmr",
+    "forma": "Kedorlaomer (Quedorlaomer)",
+    "primeira_ocorrencia": "XXI,23",
+    "sentido_limite": "nome real, sentido não fixado",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "אמרפל",
+    "consoantes": "ʾmrpl",
+    "forma": "Amrafel (Anrafel)",
+    "primeira_ocorrencia": "XXI,23",
+    "sentido_limite": "nome real, sentido não fixado",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "בבל",
+    "consoantes": "bbl",
+    "forma": "Bavel (Babilônia)",
+    "primeira_ocorrencia": "XXI,23",
+    "sentido_limite": "nome de reino/região",
+    "consulta_limite": "I p. 137 / PDF 153, família Bavel/Babilônia"
+  },
+  {
+    "original": "אריוך",
+    "consoantes": "ʾrywk",
+    "forma": "Aryokh (Arioque)",
+    "primeira_ocorrencia": "XXI,23",
+    "sentido_limite": "nome real, sentido não fixado",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "כפתוך",
+    "consoantes": "kptwk",
+    "forma": "Kaftukh [?]",
+    "primeira_ocorrencia": "XXI,23",
+    "sentido_limite": "reino; Capadócia é hipótese do apoio, não fixada",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "תדעל",
+    "consoantes": "tdʿl",
+    "forma": "Tidal",
+    "primeira_ocorrencia": "XXI,23",
+    "sentido_limite": "nome real; vogais convencionais, etimologia não fixada",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "גוים",
+    "consoantes": "gwym",
+    "forma": "Goyim (Goim)",
+    "primeira_ocorrencia": "XXI,23",
+    "sentido_limite": "designação de reino; na fonte entre os rios, sem mapa moderno",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "ברע",
+    "consoantes": "brʿ",
+    "forma": "Bera",
+    "primeira_ocorrencia": "XXI,24",
+    "sentido_limite": "nome real, sentido não fixado",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "ברשע",
+    "consoantes": "bršʿ",
+    "forma": "Birsha (Birsa)",
+    "primeira_ocorrencia": "XXI,24",
+    "sentido_limite": "nome real, sentido não fixado",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "עומרם/עומרים",
+    "consoantes": "ʿwmrm/ʿwmrym",
+    "forma": "Omeram (Gomorra)",
+    "primeira_ocorrencia": "XXI,24",
+    "sentido_limite": "mesmo lugar no relato; grafias preservadas",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "שנאב",
+    "consoantes": "šnʾb",
+    "forma": "Shenav (Senabe)",
+    "primeira_ocorrencia": "XXI,24",
+    "sentido_limite": "nome real, sentido não fixado",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "אדמא",
+    "consoantes": "ʾdmʾ",
+    "forma": "Adma (Admá)",
+    "primeira_ocorrencia": "XXI,24",
+    "sentido_limite": "nome de cidade, sentido não fixado",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "שמיאבד",
+    "consoantes": "šmyʾbd",
+    "forma": "Shamiavd (Semeber)",
+    "primeira_ocorrencia": "XXI,25",
+    "sentido_limite": "nome real; dalet final conservada; sentido não fixado",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "צבויין/צבואין",
+    "consoantes": "ṣbwyyn/ṣbwʾyn",
+    "forma": "Tsevoyin (Zeboim)",
+    "primeira_ocorrencia": "XXI,25",
+    "sentido_limite": "nome de cidade, variantes conservadas",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "בלע",
+    "consoantes": "blʿ",
+    "forma": "Bela",
+    "primeira_ocorrencia": "XXI,25",
+    "sentido_limite": "nome de cidade; rei sem nome próprio no trecho",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "סדיא",
+    "consoantes": "sdyʾ",
+    "forma": "Saddaya (Sidim)",
+    "primeira_ocorrencia": "XXI,25",
+    "sentido_limite": "nome de vale; não substituído pela grafia hebraica",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "רפאיא",
+    "consoantes": "rpʾyʾ",
+    "forma": "Refaia (refains)",
+    "primeira_ocorrencia": "XXI,28",
+    "sentido_limite": "nome de povo/grupo; não etimologizado por fraqueza/cura",
+    "consulta_limite": "II p. 1490 / PDF 807, רפא/Rafiah, negativo para etnônimo exato"
+  },
+  {
+    "original": "עשתרא",
+    "consoantes": "ʿštrʾ",
+    "forma": "Ashtara (Astarote)",
+    "primeira_ocorrencia": "XXI,28",
+    "sentido_limite": "nome de local; sem completar identidade cultual",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "קרנין",
+    "consoantes": "qrnyn",
+    "forma": "Qarnayin (Carnaim)",
+    "primeira_ocorrencia": "XXI,29",
+    "sentido_limite": "nome ligado a Ashtara; etimologia não fixada",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "זומזמיא",
+    "consoantes": "zwmzmyʾ",
+    "forma": "Zumzamia (zuzins)",
+    "primeira_ocorrencia": "XXI,29",
+    "sentido_limite": "nome de povo/grupo; mem elevada incorporada",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "עמן",
+    "consoantes": "ʿmn",
+    "forma": "Amman (Amom)",
+    "primeira_ocorrencia": "XXI,29",
+    "sentido_limite": "nome de local/região; sentido não fixado",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "אימיא",
+    "consoantes": "ʾymyʾ",
+    "forma": "Aimaia (emins)",
+    "primeira_ocorrencia": "XXI,29",
+    "sentido_limite": "nome de povo/grupo; sentido não fixado",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "שוה הקריות",
+    "consoantes": "šwh hqrywt",
+    "forma": "Shaveh Haqeriyot (Savé-Quiriataim)",
+    "primeira_ocorrencia": "XXI,29",
+    "sentido_limite": "nome de local; não normalizado pelo paralelo",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "חוריא",
+    "consoantes": "ḥwryʾ",
+    "forma": "Choraia (horeus)",
+    "primeira_ocorrencia": "XXI,29",
+    "sentido_limite": "nome de povo/grupo; não etimologizado como cavernícolas",
+    "consulta_limite": "I p. 440 / PDF 456, palavras próximas, não prova de etnônimo"
+  },
+  {
+    "original": "איל פרן",
+    "consoantes": "ʾyl prn",
+    "forma": "Eil Paran (El-Parã)",
+    "primeira_ocorrencia": "XXI,29-30",
+    "sentido_limite": "nome geográfico quebrado entre linhas, sentido não fixado",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "חצצן תמר",
+    "consoantes": "ḥṣṣn tmr",
+    "forma": "Chatsatson Tamar (Hazazom-Tamar)",
+    "primeira_ocorrencia": "XXI,30",
+    "sentido_limite": "nome de local, sem identidade moderna fixada",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "דרמשק",
+    "consoantes": "drmšq",
+    "forma": "Darmesheq (Damasco)",
+    "primeira_ocorrencia": "XXII,5",
+    "sentido_limite": "nome de cidade/província; resh preservado",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "דן",
+    "consoantes": "dn",
+    "forma": "Dan (Dã)",
+    "primeira_ocorrencia": "XXII,7",
+    "sentido_limite": "nome geográfico; sem datar o lugar pelo nome",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "חלבון",
+    "consoantes": "ḥlbwn",
+    "forma": "Chelbon (Helbom) [?]",
+    "primeira_ocorrencia": "XXII,10",
+    "sentido_limite": "nome geográfico, não trocado por Hobah",
+    "consulta_limite": "I p. 464 / PDF 480, clara de ovo, não confirma topônimo"
+  },
+  {
+    "original": "שלם",
+    "consoantes": "šlm",
+    "forma": "Shalem (Salém)",
+    "primeira_ocorrencia": "XXII,13",
+    "sentido_limite": "cidade, identificada na fonte com Yerushalem",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "ירושלם",
+    "consoantes": "yrwšlm",
+    "forma": "Yerushalem (Jerusalém)",
+    "primeira_ocorrencia": "XXII,13",
+    "sentido_limite": "identificação escrita na fonte, vogais convencionais",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "שוא",
+    "consoantes": "šwʾ",
+    "forma": "Shaveh (Savé)",
+    "primeira_ocorrencia": "XXII,13-14",
+    "sentido_limite": "nome de vale; variante שוה em outro composto não apagada",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "בית כרמא",
+    "consoantes": "byt krmʾ",
+    "forma": "Beit Karma (Bete-Haquerém)",
+    "primeira_ocorrencia": "XXII,14",
+    "sentido_limite": "nome de vale/local; composto com forma aramaica",
+    "consulta_limite": "I p. 671 / PDF 687, כרם, vinha, não confirma etimologia do lugar"
+  },
+  {
+    "original": "מלכיצדק",
+    "consoantes": "mlkyṣdq",
+    "forma": "Malkitsedeq (Melquisedeque)",
+    "primeira_ocorrencia": "XXII,14",
+    "sentido_limite": "nome pessoal; rei e sacerdote na fonte; etimologia não fixada",
+    "consulta_limite": "II p. 790-791 / PDF 107-108, מלך, não verbete próprio exato"
+  },
+  {
+    "original": "חרן",
+    "consoantes": "ḥrn",
+    "forma": "Charan (Harã)",
+    "primeira_ocorrencia": "XXII,28",
+    "sentido_limite": "nome de lugar; sentido não fixado",
+    "consulta_limite": "entrada própria exata não confirmada"
+  },
+  {
+    "original": "אליעזר",
+    "consoantes": "ʾlyʿzr",
+    "forma": "Eliezer (Eliézer)",
+    "primeira_ocorrencia": "XXII,34",
+    "sentido_limite": "nome pessoal; patronímico perdido não recomposto",
+    "consulta_limite": "I p. 70 / PDF 86, nome do servo de Abraham"
+  }
+]

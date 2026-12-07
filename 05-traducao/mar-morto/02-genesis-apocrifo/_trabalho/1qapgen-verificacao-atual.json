@@ -105,6 +105,20 @@
       "notas": 17,
       "marcadores": 11,
       "registros_com_duvida": 9
+    },
+    "XXI": {
+      "registros": 34,
+      "com_palavras": 34,
+      "notas": 14,
+      "marcadores": 10,
+      "registros_com_duvida": 9
+    },
+    "XXII": {
+      "registros": 34,
+      "com_palavras": 34,
+      "notas": 14,
+      "marcadores": 9,
+      "registros_com_duvida": 7
     }
   },
   "html_original_portugues_e_notas_exatos": true,

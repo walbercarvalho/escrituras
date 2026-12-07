@@ -1,0 +1,295 @@
+{
+  "material": "Gênesis Apócrifo",
+  "testemunho": "1QapGen ar",
+  "coluna": "XXII",
+  "paginas_pdf": [
+    71,
+    73
+  ],
+  "linhas": [
+    {
+      "numero": "1",
+      "original": "די אברם די הוא יתב בסודם כחדא עמהון וכול נכסוהי ואתה חד מן רעה",
+      "analise": "די אברם די הוא יתב בסודום כחדא עמהון וכל נכסוהי: de Avram, que morava Sodom, com eles e bens, continuação Lot; ואתה חד מן רעה: veio um dos pastores..., sintagma emestado construto continua2.",
+      "portugues": "de Avram, que morava em Sodom, junto com eles e todos os seus bens. E veio um dos pastores do"
+    },
+    {
+      "numero": "2",
+      "original": "ענה די יהב אברם ללוט די פלט מן שביא על אברם ואברם באדין הוא",
+      "analise": "ענה די יהב אברם ללוט די פלט מן שביא על אברם: rebanho que AvramdeuaLot, pastor escapou docativeiro veioAvram; duasrelativas comsujeitosdistintos; ואברם באדין הוא continua3, não fundir.",
+      "portugues": "rebanho que Avram dera a Lot, que escapara do cativeiro, até Avram; e Avram então estava"
+    },
+    {
+      "numero": "3",
+      "original": "יתב בחברון וחויה די שבי לוט בר אחוהי וכול נכסוהי ולא קטיל ודי",
+      "analise": "יתב בחברון וחויה די שבי לוט בר אחוהי...ולא קטיל: morava Chevron, informou que Lot e bens capturados, não morto; ודי continua4 novo relato.",
+      "portugues": "morando em Chevron. E informou-lhe que Lot, filho de seu irmão, fora capturado, e todos os seus bens, e não fora morto; e que"
+    },
+    {
+      "numero": "4",
+      "original": "נגדו מלכיא ארחא חלתא רבתא למדיתון ושבין ובזין ומחין וקטלין ואזלין",
+      "analise": "נגדו מלכיא ארחא חלתא רבתא למדיתון ושבין ובזין ומחין וקטלין ואזלין: conduziram reis caminho?...GrandeChalta? rumo sua província; participios capturando/saqueando/golpeando/matando/indo. Palavra חלתא precisa consulta; não apagar epíteto grande.",
+      "portugues": "os reis prosseguiam pelo caminho do grande vale [?], para sua província, e capturavam, saqueavam, golpeavam, matavam e iam"
+    },
+    {
+      "numero": "5",
+      "original": "למדינת דרמשק ובכא אברם על לוט בר אחוהי ואתחלם אברם וקם",
+      "analise": "למדינת דרמשק ובכא אברם...ואתחלם...וקם: Damasco, chorou Avram sobrinho e fortaleceu-se/sonhou, Ithpaal חלם ambiguidade,consultar; levantou, não completar sonho sem conteúdo.",
+      "portugues": "para a província de Darmesheq (Damasco). E Avram chorou por Lot, filho de seu irmão. E Avram se fortaleceu [?] e levantou-se"
+    },
+    {
+      "numero": "6",
+      "original": "ובחר מן עבדוהי גברין בחירין לקרב תלת מאא ותמניאת עשר וערנם",
+      "analise": "ובחר מן עבדוהי גברין בחירין לקרב תלת מאא ותמניאת עשר וערנם: escolheu dentre servos homensescolhidoscombate318, maisArnam segue7; conservarobjeto cognatoecontagem.",
+      "portugues": "e escolheu dentre seus servos homens escolhidos para a batalha, trezentos e dezoito. E Arnam"
+    },
+    {
+      "numero": "7",
+      "original": "ואשכול וממרה נגדו עמה והוא רדף בתרהון עד דבק לדן ואשכח אנון",
+      "analise": "ואשכול וממרה נגדו עמה והוא רדף בתרהון עד דבק לדן ואשכח אנון: Eshkol/Mamreh viajaramcom ele, perseguia atéDan e encontroueles, não inserir 318 soldados adicionais.",
+      "portugues": "e Eshkol e Mamreh prosseguiram com ele, e ele perseguia atrás deles, até que alcançou Dan (Dã), e encontrou-os"
+    },
+    {
+      "numero": "8",
+      "original": "שרין בבקעת דן ורמה עליהון בליליא מן ארבע רוחיהון והווא קטל",
+      "analise": "שרין בבקעת דן ורמה עליהון בליליא מן ארבע רוחותיהון והווא קטל: acampadosvaledeDan, lançou-secontraeles denoite quatrodireções, matava continua9; רוח aqui quadrantes/lados, não títuloespiritual ruach.",
+      "portugues": "acampados no vale de Dan, e lançou-se sobre eles de noite, desde seus quatro lados; e estava matando"
+    },
+    {
+      "numero": "9",
+      "original": "בהון בליליא ותבר אנון והוא רדף להון וכולהון הווא ערקין מן קודמוהי",
+      "analise": "בהון בליליא ותבר אנון והוא רדף להון וכולהון הווא ערקין מן קדמוהי: matava denoite/derrotou/perseguia, todosfugiam; conservarrepetiçãonoite e verbos.",
+      "portugues": "entre eles de noite, e derrotou-os, e perseguia-os, e todos fugiam de diante dele,"
+    },
+    {
+      "numero": "10",
+      "original": "עד דבקו לחלבון די שימא על שמאל דרמשק ואצל מנהון כול די שבוא",
+      "analise": "עד דבקו לחלבון די שימא על שמאל דרמשק ואצל מנהון כול די שבו: atéChelbon posto àesquerda/norteDar mesheq, resgatou tudoquetomaramcativo; nomeחלבון não Hobah.",
+      "portugues": "até que alcançaram Chelbon (Helbom) [?], que [está] situada à esquerda [?] de Darmesheq. E resgatou deles tudo o que haviam tomado cativo"
+    },
+    {
+      "numero": "11",
+      "original": "וכול די בזו וכול טבתהון ואף ללוט בר אחוהי פצא וכול נכסוהי וכול",
+      "analise": "וכול די בזו וכל טבתהון ואף ללוט בר אחוהי פצא וכל נכסוהי וכל: pilhagem/bens, tambémLotresgatou e bens e todo continua12; não duplicar bensdeAvram.",
+      "portugues": "e tudo o que haviam saqueado e todos os seus bens; e também libertou Lot, filho de seu irmão, e todos os seus bens, e todo"
+    },
+    {
+      "numero": "12",
+      "original": "שביתא די שבאו אתיב ושמע מלך סודם די אתיב אברם כול שביתא",
+      "analise": "שביתא די שבאו אתיב ושמע מלך סודם די אתיב אברם כל שביתא: cativeiroquelev aramdevolveu, reideSodomouviurestituição; cognatosmantidos, נזקnãoaparece.",
+      "portugues": "os cativos que haviam levado cativos devolveu. E o rei de Sodom ouviu que Avram havia devolvido todos os cativos"
+    },
+    {
+      "numero": "13",
+      "original": "וכול בזתא וסלק לעורעה ואתה לשלם היא ירושלם ואברם שרא בעמק",
+      "analise": "וכל בזתא וסלק לעורעה ואתה לשלם היא ירושלם ואברם שרא בעמק: espólios, reif oiencontrá-lo veioShalem “ela [é]Yerushalem”, identificaçãoexplícitafont e; Avramacampouvale...segue14.",
+      "portugues": "e todo o saque; e subiu ao encontro dele, e veio a Shalem (Salém), que [é] Yerushalem (Jerusalém). E Avram acampou no vale de"
+    },
+    {
+      "numero": "14",
+      "original": "שוא והוא עמק מלכא בקעת בית כרמא ומלכיצדק מלכא דשלם אנפק",
+      "analise": "שוא והוא עמק מלכא בקעת בית כרמא ומלכיצדק מלכא דשלם אנפק: Shaveh valeReivaledeBeitKarma;Malkitsedeq reideShalem fezsair comida15. Não dividir emdois reis, nem substituir porleituradeHebreus.",
+      "portugues": "Shaveh (Savé), e ele [é] o vale do Rei, o vale de Beit Karma (Bete-Haquerém). E Malkitsedeq (Melquisedeque), rei de Shalem, fez sair"
+    },
+    {
+      "numero": "15",
+      "original": "מאכל ומשתה לאברם ולכול אנשא די עמה והוא הוא כהן לאל עליון וברך",
+      "analise": "מאכל ומשתה לאברם ולכול אנשא די עמה והוא הוא כהן לאל עליון וברך: comida/bebidaaAvram/homens;eleera כהןsacerdote ElElyon, bendisseAvramsegue16. Termokohenexistenteglossárioconsultarantesnovavogal.",
+      "portugues": "comida e bebida para Avram e para todos os homens que [estavam] com ele; e ele era sacerdote de El (אל, Deus) Elyon (עליון, Altíssimo), e bendisse"
+    },
+    {
+      "numero": "16",
+      "original": "ל[א]ברם ואמר בריך אברם לאל עליון מרה שמיא וארעא ובריך אל עליון",
+      "analise": "לאברם ואמר בריך אברם לאל עליון מרה שמיא וארעא ובריך אל עליון: bênçãodeAvramparaElElyonMarehcéus/terra, divinaforma; abençoadosDeus/Avramdistintos, shamayinformaestabelecidaapesarשמיא.",
+      "portugues": "[Avram], e disse: Bendito [seja] Avram por El Elyon, Mareh (מרה, Senhor) de shamayin (שמיא, céus) e da terra; e bendito [seja] El Elyon,"
+    },
+    {
+      "numero": "17",
+      "original": "די סגר שנאיך בידך ויהב לה מעשר מן כול נכסיא די מלך עילם וחברוהי",
+      "analise": "די סגר שנאיך בידך ויהב לה מעשר מן כול נכסיא די מלך עילם וחברוהי: entregouinimigosnamão, deuaeledízimodosbensreiElamaliados. Sujeitode ויהב nãoexplícito, nãoacrescentarAvramouMalkitsedeq. Nunelevada compõenכסיא.",
+      "portugues": "que entregou teus inimigos em tua mão. E deu-lhe um décimo de todos os bens do rei de Elam e de seus companheiros."
+    },
+    {
+      "numero": "18",
+      "original": "vacat באדין קרב מלכא די סודם ואמר לאברם מרי אברם",
+      "analise": "באדין קרב מלכא די סודם ואמר לאברם מרי אברם: reideSodomaproximoufalameusenhorAvram, título humano, nãoMarioração.",
+      "portugues": "Então o rei de Sodom se aproximou e disse a Avram: Meu senhor, Avram,"
+    },
+    {
+      "numero": "19",
+      "original": "הב לי נפשא די איתי לי די שביא עמך די אצלתה מן מלך עילם ונכסיא",
+      "analise": "הב לי נפשא די איתי לי די שביא עמך די אצלתה מן מלך עילם ונכסיא: dá-measvidas/pessoas quemepertencemcativascontigo resgatouElam; yodelevadacompletaאיתי, nãoocorreêncianúmeronovo; benscontinua20.",
+      "portugues": "dá-me as pessoas que me pertencem, que [estão] cativas contigo, que resgataste do rei de Elam, e os bens"
+    },
+    {
+      "numero": "20",
+      "original": "כולהון שביקין לך vacat אדין אמר אברם למלך סודם מרים אנה",
+      "analise": "כולהון שביקין לך אדין אמר אברם למלך סודם מרים אנה: todosdeixadosati, Avramresponde ergoeu..., מריםpart Afelרום segue21objmão.",
+      "portugues": "todos [são] deixados para ti. Então Avram disse ao rei de Sodom: Ergo eu"
+    },
+    {
+      "numero": "21",
+      "original": "ידי יומא דן לאל עליון מרה שמיא וארעא אן מן חוט עד ערקא דמסאן",
+      "analise": "ידי יומא דן לאל עליון מרה שמיא וארעא אן מן חוט עד ערקא דמסאן: minhamão(singular/pluralambiguaflag)hojeaDeus; juramentose desdeumfioatécorreiasapato, negativoapodós elíptico; nãoimportarYHWH dohebraico.",
+      "portugues": "minha mão [?] neste dia a El Elyon, Mareh de shamayin e da terra: [Não tomarei] desde um fio até uma correia de sandália,"
+    },
+    {
+      "numero": "22",
+      "original": "אן אסב מן כול די איתי לך דלמא תהוה אמר vacat דמן נכסי כול עתרה די",
+      "analise": "אן אסב מן כל די איתי לך דלמא תהוה אמר דמן נכסי כול עתרה די: setomarde tudoquetens, paranãodizer...da minhapossetodariquezade...; memelevadacompletaדלמא. Vacat nãoseparaconteúd oantesdeAvramem23.",
+      "portugues": "[nem] tomarei de tudo o que tens, para que não fiques dizendo: De meus bens [é] toda a riqueza de"
+    },
+    {
+      "numero": "23",
+      "original": "אברם ברא מן די אכלו כבר עולימי די עמי וברא מן חולק תלתת גבריא די",
+      "analise": "אברם ברא מן די אכלו כבר עולימי די עמי וברא מן חולק תלתת גבריא די: riquezadeAvram;excetooconsumo dosjovenscomigo,excetopartedostrêshomensque...; עולימיjovens/nãonegocios, nãoadicionarpropósitoreligiosoàrecusa.",
+      "portugues": "Avram; exceto o que já comeram os jovens que [estão] comigo, e exceto a parte dos três homens que"
+    },
+    {
+      "numero": "24",
+      "original": "אזלו עמי אנון שליטין בחולקהון למנתן לך ואתיב אברם כול נכסיא וכול",
+      "analise": "אזלו עמי אנון שליטין בחולקהון למנתן לך ואתיב אברם כל נכסיא וכל: foramcomigo,elestêmcontrolede suaparteparadarat i, nãoforçarquesuaparteestárecusada, שליטaquiadjetivohumanoemportuguês; Avramdevolvebens/cativeirosegue25.",
+      "portugues": "foram comigo. Eles têm poder sobre sua parte, para dar a ti. E Avram devolveu todos os bens e todo"
+    },
+    {
+      "numero": "25",
+      "original": "שביתא ויהב למלך סודם וכול שביא די הואת עמה מן ארעה דא שבק",
+      "analise": "שביתא ויהב למלך סודם וכל שביא די הוות עמה מן ארעה דא שבק: cativeirodeuSodom, todoscativosdesta terradeixou/l ibertou, nãoescravizouparasitextonãodiz.",
+      "portugues": "os cativos, e deu ao rei de Sodom. E todo cativo que estava com ele desta terra deixou"
+    },
+    {
+      "numero": "26",
+      "original": "ושלח כולהון vacat",
+      "analise": "ושלח כולהון: envioutodos, vacatfimbloco.",
+      "portugues": "e enviou a todos."
+    },
+    {
+      "numero": "27",
+      "original": "בתר פתגמיא אלך אתחזי{ו} אלהא לאברם בחזוא ואמר לה הא עשר שנין",
+      "analise": "בתר פתגמיא אלך אתחזי{ו} אלהא לאברם בחזוא ואמר לה הא עשר שנין: apósestascoisasDeusapareceuAvramvisão,diz dezanos; wawcanceladanãotraduzircomo3plural; verpróximalinha.",
+      "portugues": "Depois destas palavras Elaha (אלהא, Deus) apareceu a Avram em visão, e disse-lhe: Eis dez anos"
+    },
+    {
+      "numero": "28",
+      "original": "שלמא מן יום די נפקתה מן חרן תרתין עבדתה תנה ושבע במצרין וחדא",
+      "analise": "שלמא מן יום די נפקתה מן חרן תרתין עבדתה תנה ושבע במצרין וחדא: completadosdesdesairCharan;doisaqui,seteMitsrayin,umdesdevoltacontinua29. Nãoharmonizardois/seteanoscomoutroslivros.",
+      "portugues": "completados desde o dia em que saíste de Charan (Harã): dois fizeste aqui, sete em Mitsrayin, e um"
+    },
+    {
+      "numero": "29",
+      "original": "מן די תבת מן מצרין וכען בקר ומני כול די איתי לך וחזי כמן כפלין שגיו מן",
+      "analise": "מן די תבת מן מצרין וכען בקר ומני כל די איתי לך וחזי כמן כפלין שגיו מן: umdesderetorno;imperativos examina/conta tudo,vêquantosdobroscresceramdesde...; formaכפליןnãoexigeapenasdobroexato.",
+      "portugues": "desde que voltaste de Mitsrayin. E agora examina e conta tudo o que tens, e vê quantas vezes se multiplicou [?] desde"
+    },
+    {
+      "numero": "30",
+      "original": "כול די נפקו עמך ביום מפקך מן חרן וכען אל תדחל אנה עמך ואהוה לך",
+      "analise": "כול די נפקו עמך ביום מפקך מן חרן וכען אל תדחל אנה עמך ואהוה לך: benssaíramcomigono diaCharan; negativa temer+eucontigo/serei ati..., nãofalar docaminhodoEgito comoúnicoponto.",
+      "portugues": "tudo o que saiu contigo no dia de tua saída de Charan. E agora não temas: eu [estou] contigo, e serei para ti"
+    },
+    {
+      "numero": "31",
+      "original": "סעד ותקף ואנה מגן עליך ואספרך לך לתקיף ברא מנך עתרך ונכסיך",
+      "analise": "סעד ותקף ואנה מגן עליך ואספרך לך לתקיף ברא מנך עתרך ונכסיך: apoio/força, eu escudosobret i/teprotejo; ספר causativodecontar/recompensar? pagamento? ל תקיףgrande/intenso; consultarassunto; riqueza:bensp rosseguem32. NãoharmonizarrecompensaGênesissemconferirforma.",
+      "portugues": "apoio e força, e eu [sou] escudo sobre ti; e [sou] para ti teu broquel [?] contra o mais forte do que tu [?]. Tua riqueza e teus bens"
+    },
+    {
+      "numero": "32",
+      "original": "ישגון לחדא vacat ואמר אברם מרי אלהא שגי לי עתר ונכסין ולמא לי",
+      "analise": "ישגון לחדא ואמר אברם מרי אלהא שגי לי עתר ונכסין ולמא לי: riqueza/bensmuitocrescerão, AvramfalaMariElaha,muitariqueza/bensparamim, למהporquê,paramimparaque?continua33.",
+      "portugues": "crescerão muitíssimo. E Avram disse: Mari (מרי, meu Senhor), Elaha, muita riqueza e bens [há] para mim, e para que [são] para mim"
+    },
+    {
+      "numero": "33",
+      "original": "כול אלן ואנה כדי אמות ערטלי אהך די לא בנין וחד מן בני ביתי ירתנני",
+      "analise": "כול אלן ואנה כדי אמות ערטלי אהך די לא בנין וחד מן בני ביתי ירתנני: todosestesquandomorrereinu/despidoire i, semfilhos,umdosfilhoscasaherdará; ערטלי literalnu vssemfilhos contextualpedidoglossnota, nãoapagarmetáfora.",
+      "portugues": "todos estes? E eu, quando morrer, irei nu [?], pois [não tenho] filhos; e um dos filhos de minha casa me herdará."
+    },
+    {
+      "numero": "34",
+      "original": "אליעזר בר[…]לד [י]רתני ואמר לה לא ירתנך דן להן די יפוק",
+      "analise": "אליעזר בר...לד ירתני ואמר לה לא ירתנך דן להן די יפוק: Eliezerfilhode...nascido?letrasldsolt asnãoformarnomedeDamasco;herdaráa mim, Deusdizeste nãoherdarámasquemsa irá..., finalquebrado,nãocompletar descendente por memóriadeGênesis15.",
+      "portugues": "Eliezer (Eliézer), filho de [...] [...] [me] herdará. E disse-lhe: Este não te herdará, mas quem sair [...]"
+    }
+  ],
+  "estado": "rascunho conferido; revisão futura e aprovação pendentes",
+  "notas": [
+    {
+      "id": "N1",
+      "linhas": "1-4",
+      "texto": "O sujeito inicial continua Lot, não Avram morando em Sodom. Rebanho, pastor fugitivo, tio avisado e sobrinho capturado são referentes distintos. Não morto não foi apagado nem transformado em fala sobre a morte de outro rei. חלתא רבתא, grande vale [?], substitui a hipótese de topônimo Chalta: Jastrow I p. 457 / PDF 473, חילתא/חלתא e formas de vale/cavidade, sustenta a leitura nominal; a falta de yod e o itinerário ainda merecem revisão. Grande foi preservado."
+    },
+    {
+      "id": "N2",
+      "linhas": "5-7",
+      "texto": "Darmesheq (דרמשק, drmšq) preserva o resh da forma registrada; não foi normalizado para דמשק. Dar mesheq no primeiro arquivo era apenas separação gráfica e foi unido. ואתחלם, fortaleceu-se [?]: Jastrow I p. 468 / PDF 484, חלים, são/capaz de recuperar forças; p. 471 / PDF 487 registra também חלם sonhar. O contexto de levantar e escolher homens favorece força, mas a construção permanece marcada. Não foi inventado um sonho ausente. Trezentos e dezoito e os três aliados ficaram separados, sem recalcular o exército."
+    },
+    {
+      "id": "N3",
+      "linhas": "7-10",
+      "texto": "Dan (דן), Dã, e Chelbon (חלבון), Helbom [?], são as formas do testemunho; não se substituiu Chelbon pela Hobah de outro Gênesis. Jastrow I p. 464 / PDF 480 foi aberto: חלבון está na família clara de ovo, sem entrada geográfica exata confirmada. Essa homografia não prova o sentido do lugar. À esquerda [?] admite norte como no apoio; Jastrow II p. 1591 / PDF 908. Quatro lados traduz רוחותיהון, quadrantes, não quatro espíritos; o contexto muda o sentido da família רוח."
+    },
+    {
+      "id": "N4",
+      "linhas": "8-12",
+      "texto": "Noite é repetida em 8-9. Matar, derrotar, perseguir, fugir, resgatar e devolver não foram condensados em uma vitória genérica. שביתא em 12 é coletivo de pessoas capturadas, por isso os cativos, em lugar do abstrato cativeiro do primeiro rascunho. O mesmo campo pode indicar situação de cativeiro em 2. A repetição cativos levados cativos conserva o cognato. נכסוהי é bens, mais amplo que rebanhos do apoio."
+    },
+    {
+      "id": "N5",
+      "linhas": "13-15",
+      "texto": "Shalem (שלם), Salém, é identificada pela própria fonte como Yerushalem (ירושלם), Jerusalém; a explicação não é acréscimo do tradutor. Shaveh (שוא), vale do Rei, e Beit Karma (בית כרמא) permanecem distintos na enumeração, sem impor geografia moderna. Malkitsedeq (מלכיצדק) é rei de Shalem e sacerdote de El Elyon; não recebeu títulos de outros livros. As entradas próprias exatas desses topônimos e do nome pessoal não foram confirmadas nas consultas do Jastrow; sem etimologia fixada."
+    },
+    {
+      "id": "N6",
+      "linhas": "15-17",
+      "texto": "Sacerdote traduz כהן como função humana, sem confundi-la com título divino. Jastrow I p. 621 / PDF 637 contém כומר, sacerdote, palavra relacionada funcionalmente mas não verbete de כהן: consulta negativa para a forma exata, não equivalência etimológica. El Elyon, Mareh e shamayin seguem o glossário. Entregou teus inimigos em tua mão conserva a imagem. ויהב לה, deu-lhe, não explicita o sujeito; o apoio acrescenta Avram entre parênteses. Não se acrescentou silenciosamente Avram nem Malkitsedeq ao português. A nun elevada em PDF 73 completa נכסיא, bens, em 17."
+    },
+    {
+      "id": "N7",
+      "linhas": "18-20",
+      "texto": "Meu senhor dirigido a Avram é tratamento humano, em português; Mari da oração de 32 é preservado. נפשא em 19 designa pessoas no pedido dos cativos, não almas desencarnadas; o coletivo não foi convertido em um único indivíduo. A yod elevada completa איתי, que tenho/que me pertencem, não נפשא. Todos os bens deixados para Avram em 20 respondem ao pedido, não a uma doação já aceita por ele."
+    },
+    {
+      "id": "N8",
+      "linhas": "20-23",
+      "texto": "Ergo minha mão [?] conserva o gesto da fórmula de juramento; ידי pode admitir plural, como XX,22.29. A fonte tem duas condicionais com אן, literalmente se desde um fio...se eu tomar..., com a consequência imprecatória omitida. No texto, [Não tomarei] e [nem] tornam explícita a recusa do juramento em português; são suplementos, não letras restauradas. Retirou-se [...] do primeiro rascunho em 22: elipse da fórmula não é lacuna material. Jastrow II p. 1123 / PDF 440, ערקא, correia, sustenta a peça do calçado. Não se importou YHWH do paralelo hebraico. A mem elevada completa דלמא, para que não, em 22."
+    },
+    {
+      "id": "N9",
+      "linhas": "23-26",
+      "texto": "As exceções da comida consumida pelos jovens e da parte dos três homens foram mantidas; eles têm controle de sua parte para dar, não se afirmou que Avram recusou também o que lhes cabia. שליטין é poder de pessoas humanas, traduzido; não título divino Shallit. Devolveu os bens, deu ao rei, deixou e enviou os cativos conserva a sequência e a libertação, sem propriedade privada acrescentada."
+    },
+    {
+      "id": "N10",
+      "linhas": "27-28",
+      "texto": "אתחזי{ו}: a waw cancelada da edição não produz apareceram nem outro sujeito; o original conserva o sinal, o português não a traduz. Dez anos completos, distribuídos em dois aqui, sete em Mitsrayin e um depois da volta, seguem este texto e não foram ajustados a cronologia de outro testemunho. Charan (חרן), Harã, forma convencional sem etimologia demonstrada."
+    },
+    {
+      "id": "N11",
+      "linhas": "29-31",
+      "texto": "כמן כפלין שגיו, quantas vezes se multiplicou [?], conserva a ideia de múltiplos, mas a construção admite leitura como crescimento ao dobro, opção do apoio; não é medição contábil estabelecida pelo tradutor. מגן, escudo/proteger, não autoriza fundir o termo seguinte אספרך. A hipótese inicial te recompensarei foi rejeitada: a forma parece nome de arma defensiva com sufixo, teu broquel [?]. Jastrow I p. 95-97 / PDF 111-113 foi aberto: nomes de equipamentos/espada e outras palavras אספ..., sem verbete exato que confirme broquel. Jastrow II p. 1017-1018 / PDF 334-335, ספר contar/escrever/cortar, não prova a interpretação recompensa; essa busca foi negativa para o contexto. לתקיף ברא מנך, contra o mais forte do que tu [?], e [sou] para ti completam a proposta de proteção, sem falsear uma confirmação lexical."
+    },
+    {
+      "id": "N12",
+      "linhas": "32-34",
+      "texto": "Mari Elaha segue os títulos de XX. ערטלי, nu [?], conserva a imagem ao lado da ausência de filhos; Jastrow II p. 1116 / PDF 433, ערטל e ערטילא, desnudez. Sem filhos é explícito na oração seguinte, mas o alcance de ir nu pode incluir morrer sem bens, não só falta de descendentes. Eliezer (אליעזר), Eliézer: Jastrow I p. 70 / PDF 86 tem nome próprio do servo de Abraham; o dicionário não permite completar o patronímico perdido em 34. בר [...] לד conserva letras sem leitura portuguesa segura, não foi reconstruído Damasco."
+    },
+    {
+      "id": "N13",
+      "linhas": "34",
+      "texto": "A última fala para em quem sair. [...] no português assinala a interrupção do trecho disponível, não uma palavra acrescentada de memória; não se completou de tuas entranhas ou herdeiro futuro a partir de Gênesis 15. O final físico do livro não é recuperado nesta transcrição."
+    },
+    {
+      "id": "N14",
+      "linhas": "1-34",
+      "texto": "Primeiro português desta coluna salvo antes de abrir seu apoio. Conferência posterior: aramaico p. 46,48 / PDF 71,73; inglês p. 47,49 / PDF 72,74, interrompido antes de CTLevi, outro material. Releitura por linha das formas, lacunas, cancelamento, três inserções elevadas e limite final. Revisão futura das dúvidas e aprovação de Walber pendentes."
+    }
+  ],
+  "fonte": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+  "paginas_impressas": [
+    46,
+    48
+  ],
+  "limite_independencia": "Apoio desta coluna ainda não aberto.",
+  "data_conferencia": "07/12/2026"
+}

@@ -356,3 +356,6 @@ Atualização de 1QapGen em 06/12/2026, lote XV-XVII: treze colunas conferidas e
 
 
 Atualização de 1QapGen em 07/12/2026, lote XIX-XX: quinze colunas conferidas em rascunho, I-II,V-VII,X-XVII,XIX-XX; 259 registros (225 com palavras), 170 notas e 101 marcas de dúvida em 80 registros. HTML parcial atualizado; próximas XXI-XXII e fragmentos separados 1Q20, depois balanço. Há 36 propostas onomásticas. Revisão futura e aprovação pendentes; contagens anteriores são históricas.
+
+
+Atualização de 1QapGen em 07/12/2026, lote XXI-XXII: as 17 colunas principais da edição estão em rascunho conferido, 327 registros, 293 com palavras, 198 notas e 120 marcas de dúvida. A entrada separada 1Q20 ainda precisa de conferência e eventual tradução como apêndice. Balanço final ainda pendente; aprovação e lacunas lexicais/onomásticas não resolvidas.

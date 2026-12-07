@@ -367,3 +367,85 @@ Propostas onomásticas adicionais; páginas consultadas e limites no glossário 
 | 1QAPGEN-ONOMA-34 | חרקנוש | Chirqanosh (Hircano) | XX,8 | nome pessoal; sem identificação histórica ou etimologia fixadas; I p. 506 / PDF 522, setor חרק, sem entrada própria confirmada |
 | 1QAPGEN-ONOMA-35 | לוט | Lot (Ló) | XX,11 | nome pessoal; sobrinho de Avram; etimologia não fixada; II p. 696 / PDF 13, לוט I |
 | 1QAPGEN-ONOMA-36 | הגר | Hagar (Agar) | XX,32 | nome pessoal; nenhuma etimologia ou descrição externa acrescentada; I p. 332 / PDF 348, הגר |
+
+
+## 1QapGen XXI-XXII, 07/12/2026
+
+Originais, propostas integrais e motivos nos arquivos de revisão de cada coluna, com notas identificadas.
+
+| ID | Passagem | Nota | Entrega |
+|---|---|---|---|
+| 1QAPGEN-XXI-5-1 | XXI,5, marcador 1 | N3, N4 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXI.md) |
+| 1QAPGEN-XXI-7-1 | XXI,7, marcador 1 | N3, N4 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXI.md) |
+| 1QAPGEN-XXI-8-1 | XXI,8, marcador 1 | N4, N5 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXI.md) |
+| 1QAPGEN-XXI-16-1 | XXI,16, marcador 1 | N8 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXI.md) |
+| 1QAPGEN-XXI-18-1 | XXI,18, marcador 1 | N8 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXI.md) |
+| 1QAPGEN-XXI-18-2 | XXI,18, marcador 2 | N8 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXI.md) |
+| 1QAPGEN-XXI-19-1 | XXI,19, marcador 1 | N9 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXI.md) |
+| 1QAPGEN-XXI-20-1 | XXI,20, marcador 1 | N9 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXI.md) |
+| 1QAPGEN-XXI-23-1 | XXI,23, marcador 1 | N10 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXI.md) |
+| 1QAPGEN-XXI-33-1 | XXI,33, marcador 1 | N13 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXI.md) |
+| 1QAPGEN-XXII-4-1 | XXII,4, marcador 1 | N1 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXII.md) |
+| 1QAPGEN-XXII-5-1 | XXII,5, marcador 1 | N2 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXII.md) |
+| 1QAPGEN-XXII-10-1 | XXII,10, marcador 1 | N3, N4 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXII.md) |
+| 1QAPGEN-XXII-10-2 | XXII,10, marcador 2 | N3, N4 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXII.md) |
+| 1QAPGEN-XXII-21-1 | XXII,21, marcador 1 | N8 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXII.md) |
+| 1QAPGEN-XXII-29-1 | XXII,29, marcador 1 | N11 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXII.md) |
+| 1QAPGEN-XXII-31-1 | XXII,31, marcador 1 | N11 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXII.md) |
+| 1QAPGEN-XXII-31-2 | XXII,31, marcador 2 | N11 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXII.md) |
+| 1QAPGEN-XXII-33-1 | XXII,33, marcador 1 | N12 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXII.md) |
+
+Propostas onomásticas deste lote. Todas conservam os limites da tabela do glossário e do arquivo de propostas; falta de verbete próprio não foi declarada resolvida.
+
+| ID | Original | Proposta | Passagem | Limite |
+|---|---|---|---|---|
+| 1QAPGEN-ONOMA-37 | בית אל/ביתאל | Beit El (Betel) | XXI,1 | casa de El, análise dos componentes; lugar sem coordenada fixada; I p. 66-67 / PDF 82-83, família אלה; composto próprio não confirmado |
+| 1QAPGEN-ONOMA-38 | ירדנא | Yardena (Jordão) | XXI,5 | rio; vogais aramaicas convencionais; I p. 596 / PDF 612, continuação de Jordão |
+| 1QAPGEN-ONOMA-39 | סודם/סדום/סודום | Sodom (Sodoma) | XXI,6 | mesmo lugar no relato, variantes gráficas conservadas; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-40 | רמת חצור | Ramat Chatsor (Ramat-Hazor) | XXI,8 | nome de altura; etimologia e localização não fixadas; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-41 | לבנן | Levanon (Líbano) | XXI,11 | nome geográfico; identidade moderna não imposta; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-42 | שניר | Shenir (Senir) | XXI,11 | nome geográfico; sentido não fixado; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-43 | חורן | Chavran (Haurã) | XXI,11 | nome geográfico; vogais convencionais, identidade não demonstrada; I p. 440 / PDF 456, Horon e vizinhos, não prova a identidade |
+| 1QAPGEN-ONOMA-44 | גבל | Geval (Gabal) | XXI,11 | nome de lugar; não equiparar todas ocorrências; I p. 207 / PDF 223, Gabla/Gabal, correspondência da ocorrência pendente |
+| 1QAPGEN-ONOMA-45 | קדש | Qadesh (Cades) | XXI,11 | nome de lugar; etimologia contextual não fixada; II p. 1319 / PDF 636, קדש, santidade, não prova o topônimo |
+| 1QAPGEN-ONOMA-46 | גיחון/גחון | Gichon (Giom) | XXI,15 | rio; variação de yod mantida; sem identificação moderna; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-47 | ים סוף | Yam Suf | XXI,18 | mar de juncos [?], proposta tradicional, não identidade geográfica moderna; II p. 967-968 / PDF 284-285, fim/cessar, negativo para verbete de juncos |
+| 1QAPGEN-ONOMA-48 | ממרה | Mamreh (Manre) | XXI,19 | lugar e pessoa no relato; sentido não estabelecido; II p. 841 / PDF 158, setor מרח, sem entrada exata |
+| 1QAPGEN-ONOMA-49 | ערנם | Arnam (Aner) | XXI,21 | nome pessoal; final nun-mem preservado; não reconstruir ענר; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-50 | אשכול | Eshkol (Escol) | XXI,21 | nome pessoal; etimologia do indivíduo não fixada; I p. 128 / PDF 144, אשכול, cacho, homógrafo não comprova etimologia |
+| 1QAPGEN-ONOMA-51 | כדרלעומר | Kedorlaomer (Quedorlaomer) | XXI,23 | nome real, sentido não fixado; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-52 | אמרפל | Amrafel (Anrafel) | XXI,23 | nome real, sentido não fixado; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-53 | בבל | Bavel (Babilônia) | XXI,23 | nome de reino/região; I p. 137 / PDF 153, família Bavel/Babilônia |
+| 1QAPGEN-ONOMA-54 | אריוך | Aryokh (Arioque) | XXI,23 | nome real, sentido não fixado; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-55 | כפתוך | Kaftukh [?] | XXI,23 | reino; Capadócia é hipótese do apoio, não fixada; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-56 | תדעל | Tidal | XXI,23 | nome real; vogais convencionais, etimologia não fixada; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-57 | גוים | Goyim (Goim) | XXI,23 | designação de reino; na fonte entre os rios, sem mapa moderno; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-58 | ברע | Bera | XXI,24 | nome real, sentido não fixado; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-59 | ברשע | Birsha (Birsa) | XXI,24 | nome real, sentido não fixado; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-60 | עומרם/עומרים | Omeram (Gomorra) | XXI,24 | mesmo lugar no relato; grafias preservadas; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-61 | שנאב | Shenav (Senabe) | XXI,24 | nome real, sentido não fixado; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-62 | אדמא | Adma (Admá) | XXI,24 | nome de cidade, sentido não fixado; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-63 | שמיאבד | Shamiavd (Semeber) | XXI,25 | nome real; dalet final conservada; sentido não fixado; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-64 | צבויין/צבואין | Tsevoyin (Zeboim) | XXI,25 | nome de cidade, variantes conservadas; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-65 | בלע | Bela | XXI,25 | nome de cidade; rei sem nome próprio no trecho; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-66 | סדיא | Saddaya (Sidim) | XXI,25 | nome de vale; não substituído pela grafia hebraica; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-67 | רפאיא | Refaia (refains) | XXI,28 | nome de povo/grupo; não etimologizado por fraqueza/cura; II p. 1490 / PDF 807, רפא/Rafiah, negativo para etnônimo exato |
+| 1QAPGEN-ONOMA-68 | עשתרא | Ashtara (Astarote) | XXI,28 | nome de local; sem completar identidade cultual; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-69 | קרנין | Qarnayin (Carnaim) | XXI,29 | nome ligado a Ashtara; etimologia não fixada; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-70 | זומזמיא | Zumzamia (zuzins) | XXI,29 | nome de povo/grupo; mem elevada incorporada; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-71 | עמן | Amman (Amom) | XXI,29 | nome de local/região; sentido não fixado; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-72 | אימיא | Aimaia (emins) | XXI,29 | nome de povo/grupo; sentido não fixado; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-73 | שוה הקריות | Shaveh Haqeriyot (Savé-Quiriataim) | XXI,29 | nome de local; não normalizado pelo paralelo; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-74 | חוריא | Choraia (horeus) | XXI,29 | nome de povo/grupo; não etimologizado como cavernícolas; I p. 440 / PDF 456, palavras próximas, não prova de etnônimo |
+| 1QAPGEN-ONOMA-75 | איל פרן | Eil Paran (El-Parã) | XXI,29-30 | nome geográfico quebrado entre linhas, sentido não fixado; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-76 | חצצן תמר | Chatsatson Tamar (Hazazom-Tamar) | XXI,30 | nome de local, sem identidade moderna fixada; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-77 | דרמשק | Darmesheq (Damasco) | XXII,5 | nome de cidade/província; resh preservado; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-78 | דן | Dan (Dã) | XXII,7 | nome geográfico; sem datar o lugar pelo nome; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-79 | חלבון | Chelbon (Helbom) [?] | XXII,10 | nome geográfico, não trocado por Hobah; I p. 464 / PDF 480, clara de ovo, não confirma topônimo |
+| 1QAPGEN-ONOMA-80 | שלם | Shalem (Salém) | XXII,13 | cidade, identificada na fonte com Yerushalem; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-81 | ירושלם | Yerushalem (Jerusalém) | XXII,13 | identificação escrita na fonte, vogais convencionais; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-82 | שוא | Shaveh (Savé) | XXII,13-14 | nome de vale; variante שוה em outro composto não apagada; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-83 | בית כרמא | Beit Karma (Bete-Haquerém) | XXII,14 | nome de vale/local; composto com forma aramaica; I p. 671 / PDF 687, כרם, vinha, não confirma etimologia do lugar |
+| 1QAPGEN-ONOMA-84 | מלכיצדק | Malkitsedeq (Melquisedeque) | XXII,14 | nome pessoal; rei e sacerdote na fonte; etimologia não fixada; II p. 790-791 / PDF 107-108, מלך, não verbete próprio exato |
+| 1QAPGEN-ONOMA-85 | חרן | Charan (Harã) | XXII,28 | nome de lugar; sentido não fixado; entrada própria exata não confirmada |
+| 1QAPGEN-ONOMA-86 | אליעזר | Eliezer (Eliézer) | XXII,34 | nome pessoal; patronímico perdido não recomposto; I p. 70 / PDF 86, nome do servo de Abraham |
