@@ -16,7 +16,7 @@
 
 Primeiro texto escolhido: Regra da Comunidade (1QS), em 05/12/2026 (F20). As onze colunas, I-XI, estão traduzidas e conferidas em rascunho: 283 linhas textuais e dois espaços adicionais de VII. O estilo de I foi aprovado (F26); revisão filológica futura e aprovação integral pendentes.
 
-HTML integral: 05-traducao/mar-morto/01-regra-da-comunidade/1qs-leitura.html. Balanço do rascunho: balanco.md na mesma pasta. Há 123 ocorrências de [?] em 106 linhas e 250 notas. Próximo material escolhido: Gênesis Apócrifo, 1QapGen, opção D, conforme F31-F32. Jastrow I-II recebidos e usados em 06/12/2026. Colunas I-II,V-VII,X-XVII,XIX-XX em rascunho conferido: 259 registros, 225 com palavras; HTML parcial atualizado. Preparação em 05-traducao/mar-morto/02-genesis-apocrifo/preparacao.md.
+HTML integral: 05-traducao/mar-morto/01-regra-da-comunidade/1qs-leitura.html. Balanço do rascunho: balanco.md na mesma pasta. Há 123 ocorrências de [?] em 106 linhas e 250 notas. Próximo material escolhido: Gênesis Apócrifo, 1QapGen, opção D, conforme F31-F32. Jastrow I-II recebidos e usados em 06/12/2026. As 17 colunas disponíveis e o apêndice 1Q20 estão em rascunho conferido: 350 registros, 307 com palavras, 207 notas, 128 marcas de dúvida em 102 registros. HTML completo para esse alcance; balanço entregue. Preparação em 05-traducao/mar-morto/02-genesis-apocrifo/preparacao.md.
 
 ## Pendências conhecidas
 
@@ -193,16 +193,17 @@ As entregas 1qs-coluna-X.md e 1qs-coluna-XI.md estão na pasta do tratado. Não 
 
 ## Quadro atual: Gênesis Apócrifo, 1QapGen
 
-Atualização: 07/12/2026. Continuidade até o fim autorizada por F32.
+Atualização: 07/12/2026. Cobertura do texto disponível concluída em rascunho; aprovação integral e revisão futura pendentes.
 
 | Tarefa | Estado | Evidência |
 |---|---|---|
-| Fonte e Jastrow I-II | Concluído | PDFs locais identificados, consultas em imagem nas notas |
-| Tradução e conferência | Quinze colunas feitas | 259 registros, 225 com palavras, 170 notas |
-| Dúvidas reservadas | Registradas | 101 marcas em 80 registros; 36 propostas onomásticas separadas |
-| HTML | Parcial atualizado | Texto e notas das quinze colunas |
-| Próximas unidades | Em andamento | XXI-XXII, depois fragmentos 1Q20 |
-| Encerramento | Pendente | Balanço, lições e conferência final |
+| Fonte e Jastrow I-II | Concluído | Identificados e consultados; bytes preservados |
+| Colunas principais | Rascunho conferido | 17 colunas, 327 registros |
+| Apêndice 1Q20 | Rascunho conferido | Fragmentos 1i,1ii,2; 23 registros separados |
+| HTML e notas | Entregue | 350 registros, 207 notas; igualdade textual conferida |
+| Dúvidas e nomes | Registrados | 128 marcas em 102 registros; 86 propostas onomásticas |
+| Balanço e lições | Entregues | balanco.md; L035-L041 |
+| Aprovação de Walber e revisão definitiva | Pendente | Não confundidas com autorização de continuidade |
 
 ## 06/12/2026: Gênesis Apócrifo I-II
 
@@ -244,3 +245,6 @@ Atualização de 1QapGen em 07/12/2026, lote XIX-XX: quinze colunas conferidas e
 
 
 Atualização de 1QapGen em 07/12/2026, lote XXI-XXII: as 17 colunas principais da edição estão em rascunho conferido, 327 registros, 293 com palavras, 198 notas e 120 marcas de dúvida. A entrada separada 1Q20 ainda precisa de conferência e eventual tradução como apêndice. Balanço final ainda pendente; aprovação e lacunas lexicais/onomásticas não resolvidas.
+
+
+Atualização final de 1QapGen em 07/12/2026: cobertura disponível encerrada em rascunho, 17 colunas principais mais apêndice 1Q20 separado, 350 registros (307 com palavras; 43 sem palavras traduzíveis), 207 notas, 128 marcas [?] em 102 registros e 86 propostas onomásticas. HTML: 05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-leitura.html. Balanço na mesma pasta; L035-L041 em LICOES.md. Revisão filológica futura e aprovação integral de Walber pendentes. As indicações anteriores são históricas; nenhum próximo livro foi iniciado.

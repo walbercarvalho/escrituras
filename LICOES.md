@@ -273,8 +273,49 @@ Referência e estado editorial: [balanço de 1QS](05-traducao/mar-morto/01-regra
 
 ### L035: inserções elevadas exigem posição dentro da palavra
 
-Data: 06/12/2026. Evidência: 1QapGen II N13-N14 e VI N3,N8-N9,N14; DIARIO.md, correção das inserções. Aprendizado de lote ainda em andamento; o balanço final do material será acrescentado ao terminar.
+Data: 06/12/2026. Evidência: 1QapGen II N13-N14 e VI N3,N8-N9,N14; DIARIO.md, correção das inserções. Balanço: [1QapGen](05-traducao/mar-morto/02-genesis-apocrifo/balanco.md), encerrado em rascunho em 07/12/2026, revisão futura e aprovação pendentes.
 
 O agrupamento por altura de linha atribuiu letras menores à linha anterior. Em II, רטת foi primeiro lido como tremer em 17; a ampliação mostrou primeira pessoa corri em 19. Em VI, ת completa ואחואת de 11; ע integra o segundo עלי de 13; עד די ק segue וקוית em 19. Só ordenar grupos verticais ou conferir a concordância com o inglês não basta. Para cada inserção, ler a imagem ampliada e registrar seu encaixe horizontal antes de finalizar o original de trabalho; retirar a cópia da linha anterior para evitar duplicação.
 
 Condição de uso: PDFs com transcrição e caracteres elevados/interlineares. Limite: a posição tipográfica não decide sozinha a análise linguística nem a origem material da inserção no rolo. Preserve o primeiro rascunho, corrija as entregas e o índice, e documente o erro sem o tratar como validação. A lição não muda convenções editoriais gerais sem decisão de Walber.
+
+
+## Lições do encerramento de 1QapGen, 07/12/2026
+
+Todas provêm de um rascunho conferido, com revisão filológica e aprovação pendentes. [Balanço e evidências](05-traducao/mar-morto/02-genesis-apocrifo/balanco.md).
+
+### L036: Título divino e adjetivo comum dependem do contexto
+
+Data: 07/12/2026. XX,7 usa עליא da beleza; XIX,8 usa קדישא da montanha; XX,12-15 usa títulos divinos; XX,25 e XXII,18 tratam um senhor humano. Aplicar F10 pelo referente e pela função, não por substituir toda ocorrência de uma sequência. Limite: a distinção exige análise contextual; não fixa uma lista universal de títulos. Evidência: XIX N1; XX N2,N6; XXII N7.
+
+Referência: [balanço de 1QapGen](05-traducao/mar-morto/02-genesis-apocrifo/balanco.md). Não altera regras gerais sem decisão de Walber.
+
+### L037: Busca negativa e cognato não confirmam a forma rara
+
+Data: 07/12/2026. O verbete עדב foi encontrado em imagem apesar de falha no OCR; nomes próprios e אספרך não receberam confirmação exata. Registrar páginas abertas, resultado positivo/negativo e alcance do corpus do dicionário. Limite: não achar no OCR não prova ausência; não achar em poucas páginas não encerra pesquisa. Uma hipótese marcada não se torna tradução validada. Evidência: XVI N4; XXII N11; apêndice N7.
+
+Referência: [balanço de 1QapGen](05-traducao/mar-morto/02-genesis-apocrifo/balanco.md). Não altera regras gerais sem decisão de Walber.
+
+### L038: Grafia de outro testemunho não corrige automaticamente um nome
+
+Data: 07/12/2026. דרמשק, שמיאבד e זומזמיא motivaram Darmesheq, Shamiavd e Zumzamia, sem normalizar por nomes conhecidos de Gênesis. Preservar consoantes e separar forma simples, identificação tradicional e etimologia. Limite: vogais propostas e identidade histórica continuam revisáveis; repetição do referente permite uma forma portuguesa com nota das variantes. Evidência: XXI N10-N12; XXII N2-N5 e glossário.
+
+Referência: [balanço de 1QapGen](05-traducao/mar-morto/02-genesis-apocrifo/balanco.md). Não altera regras gerais sem decisão de Walber.
+
+### L039: Exposição incidental ao apoio deve ficar registrada
+
+Data: 07/12/2026. Ao terminar XX, a página inglesa 68 também mostrou XXI,1-3. Esses três registros não foram chamados de rascunho independente; o restante foi preparado antes do apoio. Aplicar cortes por cabeçalho em páginas compartilhadas e registrar qualquer exposição ocorrida. Limite: o registro torna o processo verificável, não elimina a influência recebida. Evidência: XXI N1,N14 e primeiro rascunho.
+
+Referência: [balanço de 1QapGen](05-traducao/mar-morto/02-genesis-apocrifo/balanco.md). Não altera regras gerais sem decisão de Walber.
+
+### L040: Elipse sintática e sujeito implícito não são lacunas materiais
+
+Data: 07/12/2026. XXII,21-22 contém fórmula de juramento com condicionais e consequência omitida, não um buraco a representar com [...]. XXII,17 diz deu-lhe sem sujeito expresso; o apoio explicita Avram. Explicar suplementos e conservar ambiguidade do sujeito. Limite: não generalizar a tradução negativa para toda condicional nem proibir toda explicitação exigida pelo português. Evidência: XXII N6,N8.
+
+Referência: [balanço de 1QapGen](05-traducao/mar-morto/02-genesis-apocrifo/balanco.md). Não altera regras gerais sem decisão de Walber.
+
+### L041: Conservar uma palavra não exige ignorar sua função no período
+
+Data: 07/12/2026. נכסין foi bens em geral e propriedade apascentada no contexto; שביתא foi cativeiro ou os cativos; רוח foi espírito/vento/lados. A repetição lexical deve respeitar a igualdade de sentido, com motivo de variação no glossário. Limite: não usar a polissemia para variar por gosto estilístico nem restringir bens a gado só porque o apoio o faz. Evidência: XXI N1; XXII N3-N4 e glossário.
+
+Referência: [balanço de 1QapGen](05-traducao/mar-morto/02-genesis-apocrifo/balanco.md). Não altera regras gerais sem decisão de Walber.

@@ -1,5 +1,5 @@
 {
-  "data": "06/12/2026",
+  "data": "07/12/2026",
   "colunas": {
     "I": {
       "registros": 12,
@@ -119,6 +119,13 @@
       "notas": 14,
       "marcadores": 9,
       "registros_com_duvida": 7
+    },
+    "apendice_1Q20": {
+      "registros": 23,
+      "com_palavras": 14,
+      "notas": 9,
+      "marcadores": 8,
+      "registros_com_duvida": 6
     }
   },
   "html_original_portugues_e_notas_exatos": true,

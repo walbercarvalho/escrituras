@@ -54,12 +54,12 @@ nav a {padding: .25rem .75rem; border: 1px solid #c9c0b1; border-radius: .3rem}
 </head>
 <body>
 <header id="inicio">
-<p class="source">Projeto Escrituras · versão de leitura · 06/12/2026</p>
+<p class="source">Projeto Escrituras · versão de leitura · 07/12/2026</p>
 <h1>Gênesis Apócrifo</h1>
 <p>Testemunho 1QapGen ar · colunas I a IX</p>
 <p class="status"><strong>Rascunho conferido.</strong> A aprovação filológica de Walber e a revisão das dúvidas continuam pendentes.</p>
 <p>Original aramaico acima do português, com a numeração de coluna e linha do manuscrito. As notas ficam ao fim de cada coluna.</p>
-<p class="conventions"><strong>Convenções:</strong> [...] indica lacuna; [palavras], restauração editorial ou suplemento português, distinguido nas notas; <span class="doubt">[?]</span>, dúvida para revisão. Cancelamentos e sinais editoriais do original são explicados nas notas. A numeração conserva intervalos de lacuna e vestígios sem palavras traduzíveis. As colunas III, IV, VIII, IX e XVIII não têm unidade própria nesta seção da edição. Esta página reúne somente as colunas já conferidas.</p>
+<p class="conventions"><strong>Convenções:</strong> [...] indica lacuna; [palavras], restauração editorial ou suplemento português, distinguido nas notas; <span class="doubt">[?]</span>, dúvida para revisão. Cancelamentos e sinais editoriais do original são explicados nas notas. A numeração conserva intervalos de lacuna e vestígios sem palavras traduzíveis. As colunas III, IV, VIII, IX e XVIII não têm unidade própria nesta seção da edição. Esta página reúne as 17 colunas principais disponíveis nesta edição e o apêndice fragmentário 1Q20. A cobertura do texto disponível está concluída em rascunho; o original perdido não foi reconstruído.</p>
 <nav aria-label="Escolher coluna">"""]
     parts.extend(f'<a href="#coluna-{c}">Coluna {c}</a>' for c in COLUMNS)
     parts.append("</nav></header><main>")
@@ -80,6 +80,25 @@ nav a {padding: .25rem .75rem; border: 1px solid #c9c0b1; border-radius: .3rem}
             title = note.get("titulo", note_id + " · " + note.get("linhas", c))
             parts.append(f'<article id="nota-{c}-{escaped(note_id)}"><h3>{escaped(title)}</h3><p>{escaped(note["texto"])}</p></article>')
         parts.append(f'</section><p class="top"><a href="#inicio">Voltar às colunas</a></p></section>')
+    appendix = BOOK / "_trabalho" / "1q20-fragmentos-dados.json"
+    if appendix.is_file():
+        a = json.loads(appendix.read_text(encoding="utf-8"))
+        parts.append('<section aria-labelledby="apendice-1q20"><h2 id="apendice-1q20">Apêndice: fragmentos 1Q20</h2>')
+        parts.append('<p class="source">A própria edição identifica 1Q20 como 1QapGen ar. Fragmentos conservados separadamente, sem encaixe demonstrado nas colunas. Fonte: p. 26 / PDF 51.</p>')
+        for u in a["unidades"]:
+            f = u["fragmento"]
+            parts.append(f'<h3>Fragmento {escaped(f)}</h3>')
+            for row in u["linhas"]:
+                n = escaped(row["numero"])
+                original = escaped(row["original"])
+                translation = escaped(row["portugues"]).replace("[?]", '<span class="doubt" title="Dúvida para revisão futura">[?]</span>')
+                parts.append(f'<article class="unit" id="linha-1Q20-{f}-{n}"><h3>{f},{n}</h3><p class="original" lang="arc" dir="rtl">{original}</p><p class="translation" lang="pt-BR" dir="ltr">{translation}</p></article>')
+        parts.append('<section class="notes" aria-labelledby="notas-1q20"><h2 id="notas-1q20">Notas do apêndice</h2>')
+        for note in a["notas"]:
+            parts.append(f'<article id="nota-1Q20-{escaped(note["id"])}"><h3>{escaped(note["id"] + " · " + note["linhas"])}</h3><p>{escaped(note["texto"])}</p></article>')
+        parts.append('</section><p class="top"><a href="#inicio">Voltar às colunas</a></p></section>')
+        parts.insert(parts.index("</nav></header><main>"), '<a href="#apendice-1q20">Apêndice 1Q20</a>')
+    parts.append('<p class="source"><a href="balanco.md">Balanço e limites desta tradução</a></p>')
     parts.append("</main></body></html>\n")
     output = BOOK / "1qapgen-leitura.html"
     rendered = "\n".join(parts)

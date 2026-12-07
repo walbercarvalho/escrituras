@@ -359,3 +359,6 @@ Atualização de 1QapGen em 07/12/2026, lote XIX-XX: quinze colunas conferidas e
 
 
 Atualização de 1QapGen em 07/12/2026, lote XXI-XXII: as 17 colunas principais da edição estão em rascunho conferido, 327 registros, 293 com palavras, 198 notas e 120 marcas de dúvida. A entrada separada 1Q20 ainda precisa de conferência e eventual tradução como apêndice. Balanço final ainda pendente; aprovação e lacunas lexicais/onomásticas não resolvidas.
+
+
+Atualização final de 1QapGen em 07/12/2026: cobertura disponível encerrada em rascunho, 17 colunas principais mais apêndice 1Q20 separado, 350 registros (307 com palavras; 43 sem palavras traduzíveis), 207 notas, 128 marcas [?] em 102 registros e 86 propostas onomásticas. HTML: 05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-leitura.html. Balanço na mesma pasta; L035-L041 em LICOES.md. Revisão filológica futura e aprovação integral de Walber pendentes. As indicações anteriores são históricas; nenhum próximo livro foi iniciado.

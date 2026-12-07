@@ -449,3 +449,19 @@ Propostas onomásticas deste lote. Todas conservam os limites da tabela do gloss
 | 1QAPGEN-ONOMA-84 | מלכיצדק | Malkitsedeq (Melquisedeque) | XXII,14 | nome pessoal; rei e sacerdote na fonte; etimologia não fixada; II p. 790-791 / PDF 107-108, מלך, não verbete próprio exato |
 | 1QAPGEN-ONOMA-85 | חרן | Charan (Harã) | XXII,28 | nome de lugar; sentido não fixado; entrada própria exata não confirmada |
 | 1QAPGEN-ONOMA-86 | אליעזר | Eliezer (Eliézer) | XXII,34 | nome pessoal; patronímico perdido não recomposto; I p. 70 / PDF 86, nome do servo de Abraham |
+
+
+## Apêndice 1Q20, 07/12/2026
+
+Original, proposta integral, motivos e notas em 05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/1q20-fragmentos-revisao-pendente.json.
+
+| ID | Fragmento e linha | Nota | Entrega |
+|---|---|---|---|
+| 1Q20-1i-1-1 | 1i,1, marcador 1 | N1 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |
+| 1Q20-1i-1-2 | 1i,1, marcador 2 | N1 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |
+| 1Q20-1i-3-1 | 1i,3, marcador 1 | N2 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |
+| 1Q20-1i-3-2 | 1i,3, marcador 2 | N2 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |
+| 1Q20-1i-4-1 | 1i,4, marcador 1 | N3 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |
+| 1Q20-2-2-1 | 2,2, marcador 1 | N6 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |
+| 1Q20-2-4-1 | 2,4, marcador 1 | N7 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |
+| 1Q20-2-5-1 | 2,5, marcador 1 | N8 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |

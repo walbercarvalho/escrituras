@@ -290,7 +290,7 @@ Propostas de forma simples, com vogais convencionais e consoantes preservadas. R
 | מרי | mry, vogais convencionais | Mari | meu Senhor | XX,12 | II p. 834 / PDF 151, מר/מרי/מרא; tratamento divino aqui, humano em XX,25 traduzido |
 | שליט | šlyṭ, vogais convencionais | Shallit | Soberano | XX,13 | II p. 1581,1583 / PDF 898,900, שלט/שליט; vogais não conservadas |
 
-Escolhas revistas: אכלי, clamou, XIX,16, Jastrow I p. 63-64 / PDF 79-80; מתגר, obter benefício [?], XX,10, II p. 1646-1647 / PDF 963-964, distinto de homógrafos de disputa; חוש/חשא, fiquei em silêncio, XX,16, I p. 509-510 / PDF 525-526; אנס, à força, XX,11, I p. 86 / PDF 102; אשף, conjuradores, XX,19, I p. 129 / PDF 145; אסי/אסיא, médicos/curar, XX,19, I p. 93 / PDF 109; ניגדא, açoite, para flagelos de XX,18-25, II p. 873 / PDF 190, sentido distinto da viagem de XIX; בוץ, linho fino, XX,31, I p. 147 / PDF 163; ארגואן, púrpura, XX,31, I p. 115 / PDF 131. מקור מכדש/כתש, feridora [?], e שחלניא, chagas [?], permanecem sem confirmação inequívoca da forma exata; ver XX N8,N12. ידי, minha mão [?], admite plural minhas mãos em XX,22.29.
+Escolhas revistas: אכלי, clamou, XIX,16, Jastrow I p. 63-64 / PDF 79-80; מתגר, obter benefício [?], XX,10, II p. 1646-1647 / PDF 963-964, distinto de homógrafos de disputa; חוש/חשא, fiquei em silêncio, XX,16, I p. 509-510 / PDF 525-526; אנס, à força, XX,11, I p. 86 / PDF 102; אשף, conjuradores, XX,19, I p. 129 / PDF 145; אסי/אסיא, médicos/curar, XX,19, I p. 93 / PDF 109; ניגדא, açoite, para flagelos de XX,18-25, II p. 873 / PDF 190, sentido distinto da viagem de XIX; בוץ, linho fino, XX,31, I p. 147 / PDF 163; ארגואן, púrpura, XX,31, I p. 115 / PDF 131. מכדש/כתש, feridora [?], e שחלניא, chagas [?], permanecem sem confirmação inequívoca da forma exata; ver XX N8,N12. ידי, minha mão [?], admite plural minhas mãos em XX,22.29.
 
 
 ## 1QapGen XXI-XXII: propostas, 07/12/2026
@@ -351,3 +351,8 @@ As formas simples abaixo continuam propostas, com vogais convencionais. Vários 
 | אליעזר | ʾlyʿzr | Eliezer (Eliézer) | XXII,34 | nome pessoal; patronímico perdido não recomposto | I p. 70 / PDF 86, nome do servo de Abraham |
 
 Outras escolhas: אלוני, carvalhos [?], XXI,19, Jastrow I p. 67 / PDF 83, אלון; עובד, assunto [?] dos pastores, XXI,5, II p. 1035-1036 / PDF 352-353, expressão ainda aberta; חלתא, grande vale [?], XXII,4, I p. 457 / PDF 473, חילתא/חלתא; חלים, fortaleceu-se [?], XXII,5, I p. 468 / PDF 484, distinto de sonhar em p. 471 / PDF 487; ערקא, correia, XXII,21, II p. 1123 / PDF 440; ערטלי, nu [?], XXII,33, II p. 1116 / PDF 433. אספרך, teu broquel [?], XXII,31, sem confirmação exata em I p. 95-97 / PDF 111-113; abandonada a hipótese de recompensa. שביתא: cativeiro em 2, os cativos no coletivo humano em 12,25, contexto decide. רוח: lados/quadrantes em XXII,8, distinto de espírito/vento; não é ruach personificada nesse ataque.
+
+
+## Apêndice 1Q20, 07/12/2026
+
+Sem novo nome próprio fixado. Oprimi [?], אניתי, frag. 1i,4: Jastrow I p. 84-85 / PDF 100-101, אני/אנה, opressão, não luto. כבי, apagados [?], 1i,3, I p. 607-608 / PDF 623-624, extinguir; תתסך, será derramada [?], 1i,1, II p. 917-918 / PDF 234-235, נסך, sem confirmação da flexão exata; מתמחין, golpeados [?], frag. 2,2, II p. 760-761 / PDF 77-78, מחא/מחי. דאלין, despojados [?], e מת.תנין, dados [?], continuam sem confirmação lexical exata; as buscas negativas e alternativas estão nas notas. עלמא em 2,5: mundo [?], também eternidade/era; Mareh segue o glossário. Nenhum termo apenas marcado foi declarado validado.
