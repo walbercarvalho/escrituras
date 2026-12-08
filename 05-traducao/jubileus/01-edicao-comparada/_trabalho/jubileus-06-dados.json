@@ -1,0 +1,502 @@
+{
+  "livro": "መጽሐፈ ኩፋሌ (Livro das Divisões; Jubileus)",
+  "capitulo": 6,
+  "data": "08/12/2026",
+  "estado": "rascunho",
+  "base_continua": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho",
+  "limites": "Primeiro português escrito do ge’ez de trabalho antes de abrir o apoio; preservado em jubileus-06-primeiro-rascunho.json. Apoio CSCO511 p.36-43/PDF73-80 comparado depois. Ajustes feitos depois da comparação ou das consultas estão declarados nas notas. Emendas e suplementos do apoio inglês não entraram no texto. Não é colação exaustiva dos manuscritos. Texto ge’ez do capítulo conferido inteiro contra o impresso CSCO510 em 08/12/2026, antes da tradução.",
+  "retificacoes_transcricao": [
+    {
+      "unidade": "6:1",
+      "recebido": "ወፅእ",
+      "trabalho": "ወፅአ",
+      "fonte": "CSCO510 p.34/PDF51, linha 14, ampliação; lema do aparato ወፅአ; Leslau wḍʾ p.605/PDF657",
+      "motivo": "Última letra አ, não እ: perfeito saiu.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "6:3",
+      "recebido": "ምሥዋአ",
+      "trabalho": "ምሥዋዕ",
+      "fonte": "CSCO510 p.35/PDF52, linha 5, ampliação; sem lema para esta ocorrência; Leslau məśwāʿ p.538/PDF590",
+      "motivo": "Última letra ዕ, não አ; a mesma palavra altar aparece com ዕ no mesmo verso.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "6:3",
+      "recebido": "ወይሠውይ",
+      "trabalho": "ወይሠውጥ",
+      "fonte": "CSCO510 p.35/PDF52, linha 7; lema do aparato ይሠውጥ; Leslau swṭ I, śawaṭa p.521/PDF573",
+      "motivo": "Última letra ጥ, não ይ: derramar. A forma recebida só daria śawaya, amadurecer grão, vista só na camada de texto da p.539/PDF591; sentido forçado.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "6:13",
+      "recebido": "አምላክነ ፡ መዋዕለ",
+      "trabalho": "አምላክነ ፡ ኵሎ ፡ መዋዕለ",
+      "fonte": "CSCO510 p.37/PDF54, linha 10; o aparato não trata desta palavra; Leslau kʷəll- p.281/PDF333",
+      "motivo": "Palavra pulada: todos os dias.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "6:18",
+      "recebido": "እሰከ",
+      "trabalho": "እስከ",
+      "fonte": "CSCO510 p.38/PDF55, linha 10, ampliação; sem lema no aparato; Leslau ʾəska p.42/PDF94",
+      "motivo": "Segunda letra ስ, não ሰ: até.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "6:20",
+      "recebido": "በዝ ፡ ይግበሩ",
+      "trabalho": "በዝ ፡ ወርኅ ፡ ይግበሩ",
+      "fonte": "CSCO510 p.38/PDF55, linha 16; o aparato não trata desta palavra; Leslau warḫ p.617/PDF669",
+      "motivo": "Palavra pulada: neste mês.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "6:22",
+      "recebido": "ወይገብርዋ",
+      "trabalho": "ወይግበርዋ",
+      "fonte": "CSCO510 p.39/PDF56, linha 7; lema do aparato ይግበርዋ, com a variante ይገብርዋ de um manuscrito; Leslau gabra p.178/PDF230",
+      "motivo": "Segunda letra ግ e terceira በ: o impresso escolhe a outra forma do verbo.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "6:23",
+      "recebido": "ራብዕ ፡ ወበሠርቀ ፡ ወርኅ ፡ ዓሥር",
+      "trabalho": "ራብዕ ፡ ወበሠርቀ ፡ ወርኅ ፡ ሳብዕ ፡ ወበሠርቀ ፡ ወርኅ ፡ ዓሥር",
+      "fonte": "CSCO510 p.39/PDF56, linha 10; o aparato numera a quarta ocorrência de ሠርቀ; Leslau sābəʿ p.482/PDF534",
+      "motivo": "Três palavras puladas: e no começo do sétimo mês. Sem elas o verso lista três dos quatro dias de memória.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "6:35",
+      "recebido": "አአምር ፡ አነ",
+      "trabalho": "እስመ ፡ አአምር ፡ አነ",
+      "fonte": "CSCO510 p.41/PDF58, linha 10; o aparato não trata desta palavra; Leslau ʾəsma p.43/PDF95",
+      "motivo": "Palavra pulada no início do verso: pois.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "6:37",
+      "recebido": "ርኵሰተ",
+      "trabalho": "ርኵስተ",
+      "fonte": "CSCO510 p.42/PDF59, linhas 3 e 4; lema do aparato ርኵስተ; Leslau rəkus p.470/PDF522",
+      "motivo": "Terceira letra ስ, não ሰ, nas duas ocorrências.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "6:31",
+      "recebido": "ተቈርዐ",
+      "trabalho": "ተቈርፀ",
+      "fonte": "CSCO510 p.40/PDF57, linha 12, ampliação; lema do aparato ተቈርፀ, com a variante ተሐርጸ de 9 21 38; Leslau qarasa/qʷarasa p.444/PDF496",
+      "motivo": "Última letra ፀ, com o traço interno, não ዐ: comparada com ዐ de ወተሠርዐ na mesma linha. Gravado; ፀ e ጸ alternam na grafia da família qʷrṣ. A forma recebida não dá palavra no Leslau.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+      "revisao_0812": "acrescentada em 08/12/2026, durante a tradução de 5-6; falha não percebida na conferência integral anterior"
+    }
+  ],
+  "termos_glossario": "Oferta queimada, sacrifício, fazer expiação, festa da semana e das semanas, dias de memória, divisão dos tempos e a variação lua para ወርኅ registradas em GLOSSARIO.md. Não é aprovação.",
+  "registros": [
+    {
+      "unidade": "6:1",
+      "geez": "ወአመ ፡ ሠርቁ ፡ ለወርኅ ፡ ሣልስ ፡ ወፅአ ፡ እምነ ፡ ታቦት ። ወሐነጸ ፡ ምሥዋዐ ፡ ውስተ ፡ ዝንቱ ፡ ደብር ፡",
+      "geez_recebido": "ወአመ ፡ ሠርቁ ፡ ለወርኅ ፡ ሣልስ ፡ ወፅእ ፡ እምነ ፡ ታቦት ። ወሐነጸ ፡ ምሥዋዐ ፡ ውስተ ፡ ዝንቱ ፡ ደብር ፡",
+      "portugues": "E no início do terceiro mês[?] saiu da arca. E construiu um altar sobre este monte.",
+      "nota_id": "J06-N01",
+      "nota_titulo": "Saída e altar",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:1. ሠርቁ ፡ ለወርኅ: início do mês [?], primeira ocorrência do capítulo, com a dúvida fixada no glossário (alternativa lua nova). ምሥዋዕ, altar: Leslau məśwāʿ p.538/PDF590. CSCO511 p.36/PDF73 compara o fim de Gênesis 8:19 em alguns testemunhos. ውስተ ፡ ዝንቱ ፡ ደብር, sobre este monte, onde Muse está. Transcrição corrigida contra o impresso: recebido ወፅእ, impresso ወፅአ; CSCO510 p.34/PDF51, linha 14, ampliação; lema do aparato ወፅአ; Leslau wḍʾ p.605/PDF657. Última letra አ, não እ: perfeito saiu.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:2",
+      "geez": "ወአስተርአየ ፡ ዲበ ፡ ምድር ፡ ወነሥአ ፡ ማሕስአ ፡ ጠሊ ፡ ወአስተስረየ ፡ በደሙ ፡ በእንተ ፡ ኵሉ ፡ አበሳ ፡ ምድር ፡ እስመ ፡ ተደምሰሰ ፡ ኵሉ ፡ ዘሀሎ ፡ ውስቴታ ፡ ዘእንበለ ፡ እለ ፡ ሀለዉ ፡ ውስተ ፡ ታቦት ፡ ምስለ ፡ ኖኅ ።",
+      "portugues": "E apareceu[?] sobre a terra. E tomou um cabrito e fez expiação com o sangue dele por toda transgressão da terra, pois tudo o que havia nela fora apagado, exceto os que estavam na arca com Noh.",
+      "nota_id": "J06-N02",
+      "nota_titulo": "Apareceu ou fez expiação",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:2. ወአስተርአየ: tornar-se visível, aparecer, Leslau ʾastarʾaya p.459/PDF511, imagem aberta. O aparato de CSCO510 registra a variante አስተስረየ, fez expiação, nos manuscritos 25 e 44; CSCO511 p.36/PDF73 discute a preferência de Charles por ela. Ficou o texto impresso, com [?]. ማሕስአ ፡ ጠሊ, filhote de cabra: Leslau māḥsəʿ p.337/PDF389 e ṭali p.590/PDF642, imagens abertas; cabrito. ወአስተስረየ, fez expiação: Leslau saraya p.515/PDF567, forma ʾastasraya, fazer expiação, imagem aberta. አበሳ, transgressão.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:3",
+      "geez": "ወአዕረገ ፡ ስብሐ ፡ ዲበ ፡ ምሥዋዕ ፡ ወነሥአ ፡ ላህመ ፡ ወበሐኰ ፡ ወበግዐ ፡ ወአጣሌ ፡ ወፄወ ፡ ወመንጤጠ ፡ ወእጓለ ፡ ርግብ ። ወአዕረገ ፡ ጽንሐሐ ፡ ውስተ ፡ ምሥዋዕ ፡ ወይሠውጥ ፡ ላዕሌሆን ፡ መሥዋዕተ ፡ ልዉስ ፡ በቅብእ ። ወነዝሐ ፡ ወይነ ፡ ወወደየ ፡ ላዕለ ፡ ኵሉ ፡ ስሒነ ፡ ወአዕረገ ፡ መዓዛ ፡ ሠናየ ፡ ዘይሠምር ፡ ቅድመ ፡ እግዚአብሔር ።",
+      "geez_recebido": "ወአዕረገ ፡ ስብሐ ፡ ዲበ ፡ ምሥዋአ ፡ ወነሥአ ፡ ላህመ ፡ ወበሐኰ ፡ ወበግዐ ፡ ወአጣሌ ፡ ወፄወ ፡ ወመንጤጠ ፡ ወእጓለ ፡ ርግብ ። ወአዕረገ ፡ ጽንሐሐ ፡ ውስተ ፡ ምሥዋዕ ፡ ወይሠውይ ፡ ላዕሌሆን ፡ መሥዋዕተ ፡ ልዉስ ፡ በቅብእ ። ወነዝሐ ፡ ወይነ ፡ ወወደየ ፡ ላዕለ ፡ ኵሉ ፡ ስሒነ ፡ ወአዕረገ ፡ መዓዛ ፡ ሠናየ ፡ ዘይሠምር ፡ ቅድመ ፡ እግዚአብሔር ።",
+      "portugues": "E fez subir gordura sobre o altar. E tomou um boi, um carneiro, uma ovelha, cabritos, sal, uma rola e um filhote de pomba, e fez subir uma oferta queimada sobre o altar, e derramava sobre elas um sacrifício amassado com óleo. E aspergiu vinho, pôs sobre tudo incenso aromático e fez subir um bom aroma, que agrada diante de Egziabher.",
+      "nota_id": "J06-N03",
+      "nota_titulo": "A oferta de Noh",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:3. Leslau, imagens abertas: śəbḥ, gordura, p.525/PDF577; baḥakʷ, macho de gado, carneiro, bode, p.91/PDF143, aqui carneiro; ṭali, cabra, cabrito, p.590/PDF642; ṣew, sal, p.565/PDF617; manṭiṭ, rola, p.352/PDF404; ṣənḥāḥ, oferta queimada, p.560/PDF612; śawaṭa, derramar, p.521/PDF573; maśwāʿt, sacrifício, p.538/PDF590; ləwwus, amassado, misturado, p.321/PDF373. Aparato: በሐኰ] አብሐኰ, manuscrito 21. ዘይሠምር, que agrada: CSCO511 p.37/PDF74 discute uma emenda de Littmann; o impresso foi seguido. ይሠውጥ, imperfeito: derramava. Transcrição corrigida contra o impresso: recebido ምሥዋአ, impresso ምሥዋዕ; CSCO510 p.35/PDF52, linha 5, ampliação; sem lema para esta ocorrência; Leslau məśwāʿ p.538/PDF590. Última letra ዕ, não አ; a mesma palavra altar aparece com ዕ no mesmo verso. Transcrição corrigida contra o impresso: recebido ወይሠውይ, impresso ወይሠውጥ; CSCO510 p.35/PDF52, linha 7; lema do aparato ይሠውጥ; Leslau swṭ I, śawaṭa p.521/PDF573. Última letra ጥ, não ይ: derramar. A forma recebida só daria śawaya, amadurecer grão, vista só na camada de texto da p.539/PDF591; sentido forçado.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:4",
+      "geez": "ወአጼነወ ፡ እግዚአብሔር ፡ መዓዛ ፡ ሠናየ ፡ ወተካየደ ፡ ምስሌሁ ፡ ኪዳነ ፡ ከመ ፡ ኢይኩን ፡ ማየ ፡ አይኅ ፡ ዘያማስን ፡ ምድረ ፡ ኵሎ ፡ መዋዕለ ፡ ምድር ፡ ዘርእ ፡ ወማእረር ፡ ኢይትነተግ ፡ ደደክ ፡ ወመርቄ ፡ ሐጋይ ፡ ወክረምት ፡ ወመዓልት ፡ ወሌሊት ፡ ኢይወልጡ ፡ ሥርዓቶሙ ፡ ወኢይንተጉ ፡ ለዓለም ።",
+      "portugues": "E Egziabher sentiu o bom aroma e fez com ele uma aliança, de que não haja água do dilúvio que destrua a terra. Todos os dias da terra, semente e colheita não cessarão; frio e calor, verão e inverno, dia e noite não mudarão sua ordenação e não cessarão para sempre.",
+      "nota_id": "J06-N04",
+      "nota_titulo": "Aliança e estações",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:4. ዘያማስን ፡ ምድረ: ʾamāsana, corromper, aqui destruir, porque o sujeito é a água do dilúvio e o objeto a terra; Leslau p.366/PDF418, imagem aberta, dá corromper, destruir, devastar. Variação registrada no glossário; CSCO511 p.37/PDF74 entende do mesmo modo. ኢይትነተግ e ኢይንተጉ, cessar: Leslau natga p.407/PDF459, imagem aberta. ደደክ, frio, geada: Leslau dadak p.123/PDF175, imagem aberta. ዘርእ, semente, a mesma palavra de 6:12-13; o primeiro português tinha semeadura e foi alinhado. መርቄ, calor; ሐጋይ, verão; ክረምት, inverno; ማእረር, colheita, como em 1-4.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:5",
+      "geez": "ወአንትሙኒ ፡ ለሀቁ ፡ ወተባዝኁ ፡ ውስተ ፡ ምድር ፡ ወብዝኁ ፡ ላዕሌሃ ፡ ወኩኑ ፡ ለበረከት ፡ ማእከለ ፡ ፍርሃትክሙ ፡ ወረዓድክሙ ። እሁብ ፡ ዲበ ፡ ኵሉ ፡ ዘውስተ ፡ ምድር ፡ ወዘውስተ ፡ ባሕር ፡",
+      "portugues": "E vós, crescei e multiplicai-vos na terra, sede numerosos sobre ela e sede para bênção no meio [dela][?]. O vosso temor e o vosso tremor darei sobre tudo o que [há] na terra e no mar.",
+      "nota_id": "J06-N05",
+      "nota_titulo": "Bênção no meio de quê",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:5. ማእከለ vem sem sufixo e é seguido de ፍርሃትክሙ ፡ ወረዓድክሙ; o impresso põe ። depois de ወረዓድክሙ, o que daria sede para bênção no meio do vosso temor e do vosso tremor. Darei sobre tudo... Mas então darei fica sem objeto. O português segue o sentido de Gênesis 9:2 e supre [dela], com [?]; a leitura pela pontuação do impresso é a alternativa. CSCO511 p.37/PDF74 chama a construção de peculiar e nota que sede para bênção não tem paralelo em Gênesis. ለሀቁ, crescei: Leslau ləhqa p.309/PDF361.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:6",
+      "geez": "ወናሁ ፡ ወሀብኩክሙ ፡ ኵሎ ፡ አራዊተ ፡ ወኵሎ ፡ እንስሳ ፡ ወኵሎ ፡ ዘይሰርር ፡ ወኵሎ ፡ ዘይትሐወስ ፡ ውስተ ፡ ምድር ፡ ወውስተ ፡ ማያት ፡ ዓሣተ ፡ ወኵሎ ፡ ለሲሲት ፡ ከመ ፡ ሐምለ ፡ ሣዕር ፡ ወሀብኩክሙ ፡ ኵሎ ፡ ትብልዑ ።",
+      "portugues": "E eis que vos dei todos os animais selvagens, todos os animais domésticos, tudo o que voa, tudo o que se move na terra e, nas águas, os peixes, e tudo para alimento; como a verdura da erva, vos dei tudo para comerdes.",
+      "nota_id": "J06-N06",
+      "nota_titulo": "Alimento",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:6. ሲሲት, alimento: Leslau sisāy p.517/PDF569, imagem aberta. ወሀብኩክሙ, primeira pessoa: CSCO511 p.38/PDF75 nota que ela reflete a primeira pessoa de Gênesis 9:3. ዘይሰርር, o que voa, como em 2:11.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:7",
+      "geez": "ወባሕቱ ፡ ሥጋ ፡ ዘምስለ ፡ መንፈሱ ፡ ምስለ ፡ ደም ፡ ኢትብልዑ ፡ እስመ ፡ ነፍሰ ፡ ኵሉ ፡ ዘሥጋ ፡ ውስተ ፡ ደም ፡ ውእቱ ፡ ከመ ፡ ኢይትኃሠሥ ፡ ደምክሙ ፡ ውስተ ፡ ነፍሳቲክሙ ፡ እምውስተ ፡ እደ ፡ ኵሉ ፡ ሰብእ ፡ እምእደ ፡ ኵሉ ፡ አኀሥሦ ፡ ለደመ ፡ ሰብእ ።",
+      "portugues": "Mas carne que [está] com seu espírito, com sangue, não comereis, pois a alma de tudo o que [é] de carne está no sangue; para que o vosso sangue não seja requerido por vossas almas[?]. Da mão de todo ser humano, da mão de todos, requererei o sangue do ser humano.",
+      "nota_id": "J06-N07",
+      "nota_titulo": "Sangue e alma",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:7. ውስተ ፡ ነፍሳቲክሙ, literalmente em vossas almas; CSCO511 p.38/PDF75 também toma a expressão ao pé da letra. O português por vossas almas segue Gênesis 9:5 no sentido de pelas vossas vidas; [?], porque a preposição admite em e por. ኢይትኃሠሥ e አኀሥሦ, requerer, buscar, mesma raiz, mesmo verbo português. ሥጋ ፡ ዘምስለ ፡ መንፈሱ ፡ ምስለ ፡ ደም: CSCO511 p.38/PDF75 compara Gênesis 9:4.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:8",
+      "geez": "ዘይክዑ ፡ ደመ ፡ ሰብእ ፡ በሰብእ ፡ ደሙ ፡ ይትከዐው ፡ እስመ ፡ በመልክዐ ፡ እግዚአብሔር ፡ ገብሮ ፡ ለአዳም ፡",
+      "portugues": "Os que derramam o sangue do ser humano: pelo ser humano o sangue dele será derramado, pois à imagem de Egziabher ele fez Adam.",
+      "nota_id": "J06-N08",
+      "nota_titulo": "Adam",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:8. ዘይክዑ e ይትከዐው, derramar, ativo e passivo da mesma raiz. ለአዳም, Adam, nome conservado; o ge’ez escreve o nome próprio, e CSCO511 p.38/PDF75 lembra que em Gênesis 9:6 a palavra é humanidade. Fica Adam, com este sentido em nota. ገብሮ, ele fez, terceira pessoa, como o hebraico e o samaritano, segundo o apoio.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:9",
+      "geez": "ወአንትሙሂ ፡ ለሀቁ ፡ ወብዝኁ ፡ ዲበ ፡ ምድር ።",
+      "portugues": "E vós também, crescei e sede numerosos sobre a terra.",
+      "nota_id": "J06-N09",
+      "nota_titulo": "Repetição",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:9. Repete a ordem de 6:5 com dois dos três verbos; a repetição foi mantida. ለሀቁ, crescei; ብዝኁ, sede numerosos.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:10",
+      "geez": "ወመሐሉ ፡ ኖኅ ፡ ወደቂቁ ፡ ከመ ፡ ኢይብልዑ ፡ ኵሎ ፡ ደመ ፡ ዘበኵሉ ፡ ሥጋ ። ወተካየደ ፡ ኪዳነ ፡ ቅድመ ፡ እግዚአብሔር ፡ አምላክ ፡ ለዓለም ፡ በኵሉ ፡ ትውልደ ፡ ምድር ፡ በዝንቱ ፡ ወርኅ ።",
+      "portugues": "E Noh e seus filhos juraram que não comeriam nenhum sangue que [há] em toda carne. E ele fez aliança diante de Egziabher Amlak para sempre, por todas as gerações da terra, neste mês.",
+      "nota_id": "J06-N10",
+      "nota_titulo": "Juramento",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:10. ኵሎ ፡ ደመ com negação: nenhum sangue. ዘበኵሉ ፡ ሥጋ, que [há] em toda carne; CSCO511 p.39/PDF76 comenta uma citação siríaca do verso. አምላክ, Amlak sem sufixo, como no glossário. ትውልድ, gerações.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:11",
+      "geez": "በእንተ ፡ ዝንቱ ፡ ተናገረከ ፡ ትትካየድ ፡ ኪዳነ ፡ አንተኒ ፡ ምስለ ፡ ደቂቀ ፡ እስራኤል ፡ በዝ ፡ ወርኅ ፡ በዲበ ፡ ደብር ፡ ምስለ ፡ መሐላ ። ወትነዝኅ ፡ ላዕሌሆሙ ፡ ደመ ፡ በእንተ ፡ ኵሉ ፡ ነገረ ፡ ኪዳን ፡ ዘይትካየድ ፡ እግዚአብሔር ፡ ምስሌሆሙ ፡ ለኵሉ ፡ መዋዕል ።",
+      "portugues": "Por isso ele te falou[?] para fazeres aliança, também tu, com os filhos de Esrael, neste mês, sobre o monte, com juramento. E aspergirás sangue sobre eles por causa de todas as palavras da aliança que Egziabher faz com eles para todos os dias.",
+      "nota_id": "J06-N11",
+      "nota_titulo": "Quem falou",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:11. ተናገረከ, falou-te, sem sujeito expresso; CSCO511 p.39/PDF76 traduz ele te disse. Pode ser Egziabher; o texto não diz. [?]. ትነዝኅ, aspergirás: o mesmo verbo de 6:3, ali grafado ነዝሐ; o mesmo português.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:12",
+      "geez": "ወጽሕፍት ፡ ዛቲ ፡ ስምዕ ፡ ላዕሌክሙ ፡ ከመ ፡ ትዕቀብዋ ፡ ኵሎ ፡ መዋዕለ ፡ ከመ ፡ ኢትብልዑ ፡ በኵሉ ፡ መዋዕል ፡ ኵሎ ፡ ደመ ፡ አራዊት ፡ ወአዕዋፍ ፡ ኵሎ ፡ መዋዕለ ፡ ምድር ። ወሰብእ ፡ ዘበልዐ ፡ ደመ ፡ አርዌ ፡ ወዘእንስሳ ፡ ወዘአዕዋፍ ፡ በኵሉ ፡ መዋዕለ ፡ ምድር ፡ ይሠሮ ፡ ውእቱ ፡ ወዘርኡ ፡ እምድር ።",
+      "portugues": "E este testemunho está escrito a vosso respeito, para que o guardeis todos os dias, para que não comais, em todos os dias, nenhum sangue de animais selvagens e de aves, todos os dias da terra. E o ser humano que comer sangue de animal selvagem, de animal doméstico ou de ave, em todos os dias da terra, será extirpado, ele e sua semente, da terra.",
+      "nota_id": "J06-N12",
+      "nota_titulo": "Testemunho",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:12. ስምዕ, testemunho, feminino aqui: ጽሕፍት ፡ ዛቲ. አርዌ, singular de አራዊት: animal selvagem, Leslau ʾarwe p.40/PDF92; o primeiro português tinha fera e foi alinhado. ይሠሮ, extirpá-lo-á, sem sujeito expresso; traduzido pelo passivo será extirpado. ዘርእ, semente. CSCO511 p.39/PDF76 dá a alternativa para que o guardeis por todos os tempos. A repetição de todos os dias foi mantida.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:13",
+      "geez": "ወአንተ ፡ አዝዞሙ ፡ ለደቂቀ ፡ እስራኤል ፡ ኢይብልዑ ፡ ኵሎ ፡ ደመ ፡ ከመ ፡ የሀሉ ፡ ስሞሙ ፡ ወዘርኦሙ ፡ ቅድመ ፡ እግዚአብሔር ፡ አምላክነ ፡ ኵሎ ፡ መዋዕለ ።",
+      "geez_recebido": "ወአንተ ፡ አዝዞሙ ፡ ለደቂቀ ፡ እስራኤል ፡ ኢይብልዑ ፡ ኵሎ ፡ ደመ ፡ ከመ ፡ የሀሉ ፡ ስሞሙ ፡ ወዘርኦሙ ፡ ቅድመ ፡ እግዚአብሔር ፡ አምላክነ ፡ መዋዕለ ።",
+      "portugues": "E tu, ordena aos filhos de Esrael que não comam nenhum sangue, para que o seu nome e a sua semente estejam diante de Egziabher, nosso Amlak, todos os dias.",
+      "nota_id": "J06-N13",
+      "nota_titulo": "Ordem a Muse",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:13. ኵሎ ፡ መዋዕለ, todos os dias, palavra pulada pela transcrição recebida e reposta pelo impresso (ver abaixo). አምላክነ, nosso Amlak. Transcrição corrigida contra o impresso: recebido አምላክነ ፡ መዋዕለ, impresso አምላክነ ፡ ኵሎ ፡ መዋዕለ; CSCO510 p.37/PDF54, linha 10; o aparato não trata desta palavra; Leslau kʷəll- p.281/PDF333. Palavra pulada: todos os dias.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:14",
+      "geez": "ወአልቦ ፡ ለዝሕግ ፡ ዐቅመ ፡ መዋዕል ፡ እስመ ፡ ለዓለም ፡ ውእቱ ፡ ይዕቀብዎ ፡ ለትውልድ ፡ ከመ ፡ ይኩኑ ፡ እንዘ ፡ ይትመሀለሉ ፡ በእንቲአሆሙ ፡ በደም ፡ በቅድመ ፡ ምሥዋዕ ፡ በኵሉ ፡ ዕለት ፡ ወዕለተ ፡ ነግህ ፡ ወሰርክ ፡ ያስተስርዩ ፡ በእንቲአሆሙ ፡ ወትረ ፡ ቅድመ ፡ እግዚአብሔር ፡ ከመ ፡ ይዕቀብዎ ፡ ወኢይሠረዉ ።",
+      "portugues": "E não há para esta lei limite de dias, pois [é] para sempre. Guardem-na pelas gerações, para que estejam suplicando em favor deles com sangue diante do altar, em todo dia e dia, de manhã e à tarde[?], fazendo expiação por eles continuamente diante de Egziabher, para que a guardem e não sejam extirpados.",
+      "nota_id": "J06-N14",
+      "nota_titulo": "Todo dia e dia",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:14. በኵሉ ፡ ዕለት ፡ ወዕለተ ፡ ነግህ ፡ ወሰርክ: literalmente em todo dia e dia de manhã e tarde. CSCO511 p.39/PDF76 explica sua tradução como tentativa e registra variantes em ነግህ, uma delas ሰዓት; Charles entendeu na hora da manhã. A ligação entre dia e manhã fica com [?]. ይትመሀለሉ, suplicar: Leslau tamāḥlala p.335/PDF387, imagem aberta. ያስተስርዩ, fazendo expiação, como em 6:2. ዐቅመ ፡ መዋዕል, limite de dias.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:15",
+      "geez": "ወወሀቦ ፡ ለኖኅ ፡ ወለደቂቁ ፡ ትእምርተ ፡ ከመ ፡ ኢይኩን ፡ ዳግመ ፡ አይኅ ፡ ዲበ ፡ ምድር ፡",
+      "portugues": "E deu a Noh e a seus filhos um sinal de que não haveria outra vez dilúvio sobre a terra.",
+      "nota_id": "J06-N15",
+      "nota_titulo": "Sinal",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:15. ትእምርት, sinal, como em 2:9. ዳግመ, outra vez. አይኅ, dilúvio.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:16",
+      "geez": "ቀስቶ ፡ ወሀበ ፡ ውስተ ፡ ደመና ፡ ለትእምርተ ፡ ኪዳን ፡ ዘለዓለም ። ከመ ፡ ኢይኩን ፡ እንከ ፡ ማየ ፡ አይኅ ፡ ዲበ ፡ ምድር ፡ ለአማስኖታ ፡ ኵሎ ፡ መዋዕለ ፡ ምድር ።",
+      "portugues": "Pôs seu arco na nuvem como sinal da aliança eterna, de que não haja mais água do dilúvio sobre a terra para destruí-la, todos os dias da terra.",
+      "nota_id": "J06-N16",
+      "nota_titulo": "Arco",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:16. ቀስት, arco: Leslau qast p.447/PDF499, imagem aberta, onde qasta dammanā é o arco-íris. Aqui ቀስቶ, seu arco, na nuvem, ደመና; não se acrescentou íris. ኪዳን ፡ ዘለዓለም, aliança eterna, como lei eterna em 2:33. ለአማስኖታ, para destruí-la: ʾamāsana, mesma variação de 6:4.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:17",
+      "geez": "በእንተዝ ፡ ተሠርዐ ፡ ወተጽሕፈ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ፡ ከመ ፡ ይኩኑ ፡ ገበርተ ፡ በዓል ፡ ዘሱባዔ ፡ በዝ ፡ ወርኅ ፡ ምዕረ ፡ ለዓመት ፡ ለሐዲስ ፡ ኪዳን ፡ በኵሉ ፡ ዓም ፡ ወዓመት ።",
+      "portugues": "Por isso foi ordenado e escrito nas tábuas do céu que celebrem a festa da semana[?] neste mês, uma vez por ano, para a renovação da aliança[?], em todo ano e ano.",
+      "nota_id": "J06-N17",
+      "nota_titulo": "Festa da semana e renovação",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:17. በዓል ፡ ዘሱባዔ, festa da semana, no singular; em 6:21 o texto diz festa das semanas, ሱባዔያት. CSCO511 p.40/PDF77 traduz pela festa conhecida. O singular fica, com [?]. ለሐዲስ ፡ ኪዳን: ሐዲስ pode ser o adjetivo novo, para a aliança nova, ou nome, renovação; Leslau ḥaddasa p.225/PDF277, imagem aberta. Escolheu-se renovação por causa de 6:19, renovei; [?]. በኵሉ ፡ ዓም ፡ ወዓመት, em todo ano e ano, literal.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:18",
+      "geez": "ወኮነት ፡ ኵላ ፡ ዛቲ ፡ በዓል ፡ እንዘ ፡ ትትገበር ፡ በሰማይ ፡ እምዕለተ ፡ ፍጥረት ፡ እስከ ፡ መዋዕለ ፡ ኖኅ ፡ ዕሥራ ፡ ወስድስቱ ፡ ኢዮቤልዉ ፡ ወሱባዔ ፡ ዓመት ፡ ኃምስተ ፡ ወዐቀብዋ ፡ ኖኅ ፡ ወደቂቁ ፡ ሰብዓተ ፡ ኢዮቤልዉ ፡ ወሱባዔ ፡ ዓመታት ፡ አሐተ ፡ እስከ ፡ አመሞቱ ፡ ለኖኅ ፡ ወእምዕለተ ፡ ሞቱ ፡ ለኖኅ ፡ አማስኑ ፡ ውሉዱ ፡ እስከ ፡ አመ ፡ መዋዕለ ፡ አብርሃም ፡ ወይበልዑ ፡ ደመ ።",
+      "geez_recebido": "ወኮነት ፡ ኵላ ፡ ዛቲ ፡ በዓል ፡ እንዘ ፡ ትትገበር ፡ በሰማይ ፡ እምዕለተ ፡ ፍጥረት ፡ እስከ ፡ መዋዕለ ፡ ኖኅ ፡ ዕሥራ ፡ ወስድስቱ ፡ ኢዮቤልዉ ፡ ወሱባዔ ፡ ዓመት ፡ ኃምስተ ፡ ወዐቀብዋ ፡ ኖኅ ፡ ወደቂቁ ፡ ሰብዓተ ፡ ኢዮቤልዉ ፡ ወሱባዔ ፡ ዓመታት ፡ አሐተ ፡ እስከ ፡ አመሞቱ ፡ ለኖኅ ፡ ወእምዕለተ ፡ ሞቱ ፡ ለኖኅ ፡ አማስኑ ፡ ውሉዱ ፡ እሰከ ፡ አመ ፡ መዋዕለ ፡ አብርሃም ፡ ወይበልዑ ፡ ደመ ።",
+      "portugues": "E toda esta festa foi celebrada no céu desde o dia da criação até os dias de Noh: vinte e seis jubileus e cinco semanas de anos. E Noh e seus filhos a guardaram por sete jubileus e uma semana de anos, até o dia da morte de Noh. E desde o dia da morte de Noh seus filhos [a] corromperam, até os dias de Abreham, e comiam sangue.",
+      "nota_id": "J06-N18",
+      "nota_titulo": "Celebrada no céu",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:18. ኮነት ... እንዘ ፡ ትትገበር, foi sendo celebrada: perífrase contínua. CSCO511 p.40/PDF77 registra forte apoio de manuscritos para duas formas de até. Na primeira ocorrência, antes de os dias de Noh, o impresso traz አስከ, p.38/PDF55, linha 6; ficou a forma recebida እስከ, a do dicionário, Leslau ʾəska p.42/PDF94, segundo a conferência de 08/12/2026. Provável erro tipográfico; o sentido não muda. አማስኑ, corromperam, sem objeto expresso: [a], a festa, é suplemento. Transcrição corrigida contra o impresso: recebido እሰከ, impresso እስከ; CSCO510 p.38/PDF55, linha 10, ampliação; sem lema no aparato; Leslau ʾəska p.42/PDF94. Segunda letra ስ, não ሰ: até.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:19",
+      "geez": "ወአብርሃም ፡ ባሕቲቱ ፡ ዐቀበ ፡ ወይስሐቅ ፡ ወያዕቆብ ፡ ውሉዱ ፡ ዐቀብዋ ፡ እስከ ፡ መዋዕሊከ ። ወበመዋዕሊከ ፡ ረስዑ ፡ ውሉደ ፡ እስራኤል ፡ እስከ ፡ አመ ፡ ሐደስክዎሙ ፡ በኀበ ፡ ዝደብር ።",
+      "portugues": "E só Abreham [a] guardou; e Yeshaq e Yaaqob, seus filhos, a guardaram até os teus dias. E nos teus dias os filhos de Esrael [a] esqueceram, até que eu os renovei[?] junto a este monte.",
+      "nota_id": "J06-N19",
+      "nota_titulo": "Renovei",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:19. ሐደስክዎሙ, primeira pessoa com objeto masculino plural: renovei-os. CSCO511 p.40/PDF77 entende renovei [a festa] para eles. O objeto do original são eles; ficou eu os renovei, com [?]. Leslau ḥaddasa p.225/PDF277, imagem aberta. O apoio registra para ባሕቲቱ, só, uma variante bem atestada; ficou o impresso.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:20",
+      "geez": "ወአንተሂ ፡ አዝዞሙ ፡ ለውሉደ ፡ እስራኤል ፡ ወይዕቀብዋ ፡ ለዛቲ ፡ በዓል ፡ በኵሉ ፡ ትዝምዶሙ ፡ ለትእዛዝ ፡ ሎሙ ፡ ዕለተ ፡ አሐተ ፡ በዓመት ፡ በዝ ፡ ወርኅ ፡ ይግበሩ ፡ በዓለ ፡ ባቲ ፡",
+      "geez_recebido": "ወአንተሂ ፡ አዝዞሙ ፡ ለውሉደ ፡ እስራኤል ፡ ወይዕቀብዋ ፡ ለዛቲ ፡ በዓል ፡ በኵሉ ፡ ትዝምዶሙ ፡ ለትእዛዝ ፡ ሎሙ ፡ ዕለተ ፡ አሐተ ፡ በዓመት ፡ በዝ ፡ ይግበሩ ፡ በዓለ ፡ ባቲ ፡",
+      "portugues": "E tu também, ordena aos filhos de Esrael que guardem esta festa em todas as suas linhagens, como mandamento para eles: um dia no ano, neste mês, celebrem nele a festa.",
+      "nota_id": "J06-N20",
+      "nota_titulo": "Um dia no ano",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:20. በዝ ፡ ወርኅ, neste mês: ወርኅ foi pulado pela transcrição recebida e reposto pelo impresso (ver abaixo). ባቲ, nele, feminino, retoma o dia, ዕለት. CSCO511 p.40/PDF77 comenta uma proposta de Charles sobre no ano. Transcrição corrigida contra o impresso: recebido በዝ ፡ ይግበሩ, impresso በዝ ፡ ወርኅ ፡ ይግበሩ; CSCO510 p.38/PDF55, linha 16; o aparato não trata desta palavra; Leslau warḫ p.617/PDF669. Palavra pulada: neste mês.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:21",
+      "geez": "እስመ ፡ በዓለ ፡ ሱባዔያት ፡ ይእቲ ፡ ወበዓለ ፡ ቀዳሜ ፡ ፍሬ ፡ ይእቲ ፡ ክልኤ ፡ ዕፅፈት ፡ ይእቲ ፡ ወለክልኤ ፡ ዘመድ ፡ ዛቲ ፡ በዓል ፡ በከመ ፡ ጽሑፍ ፡ ወቍሩጽ ፡ በእንቲአሃ ፡ ግብራ ፡",
+      "portugues": "Pois ela é a festa das semanas, e ela é a festa dos primeiros frutos; ela é dupla[?], e de dois tipos [é] esta festa, como está escrito e gravado a respeito dela: a sua celebração[?].",
+      "nota_id": "J06-N21",
+      "nota_titulo": "Dupla e a sua celebração",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:21. ክልኤ ፡ ዕፅፈት, duas dobras: dupla, da família ʿṣf, dobrar; Leslau p.75/PDF127, imagem aberta só da continuação da família; o cabeçalho do verbete, p.74, não foi visto. [?]. ለክልኤ ፡ ዘመድ, de dois tipos: Leslau zmd p.638/PDF690. ግብራ, última palavra: nome com sufixo, a sua celebração, ou imperativo, celebra-a; CSCO511 p.40/PDF77 toma o imperativo. Ficou o nome, que fecha a frase de como está escrito; [?]. ቍሩጽ, gravado, como em 5:14.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:22",
+      "geez": "እስመ ፡ ጸሐፍኩ ፡ ውስተ ፡ መጽሐፈ ፡ ሕግ ፡ ዘቀዳሚ ፡ ውስተ ፡ ዘጸሐፍኩ ፡ ለከ ፡ ትግበራ ፡ በበ ፡ ጊዜሃ ፡ ዕለተ ፡ አሐተ ፡ ለዓመት ። ወቍርባኖሂ ፡ ነገርኩከ ፡ ከመ ፡ ይኩኑ ፡ ዝኩራነ ፡ ወይግበርዋ ፡ ውሉደ ፡ እስራኤል ፡ ውስተ ፡ ትዝምዶሙ ፡ በዝ ፡ ወርኅ ፡ ዕለተ ፡ አሐተ ፡ ለለ ፡ አሐዱ ፡ ዓመት ።",
+      "geez_recebido": "እስመ ፡ ጸሐፍኩ ፡ ውስተ ፡ መጽሐፈ ፡ ሕግ ፡ ዘቀዳሚ ፡ ውስተ ፡ ዘጸሐፍኩ ፡ ለከ ፡ ትግበራ ፡ በበ ፡ ጊዜሃ ፡ ዕለተ ፡ አሐተ ፡ ለዓመት ። ወቍርባኖሂ ፡ ነገርኩከ ፡ ከመ ፡ ይኩኑ ፡ ዝኩራነ ፡ ወይገብርዋ ፡ ውሉደ ፡ እስራኤል ፡ ውስተ ፡ ትዝምዶሙ ፡ በዝ ፡ ወርኅ ፡ ዕለተ ፡ አሐተ ፡ ለለ ፡ አሐዱ ፡ ዓመት ።",
+      "portugues": "Pois escrevi no livro da primeira lei[?], naquilo que escrevi para ti, que a celebres em seu tempo, um dia por ano; e também te contei a oferta dela, para que sejam lembrados e os filhos de Esrael a celebrem em suas linhagens, neste mês, um dia em cada ano.",
+      "nota_id": "J06-N22",
+      "nota_titulo": "Livro da primeira lei",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:22. መጽሐፈ ፡ ሕግ ፡ ዘቀዳሚ: ዘቀዳሚ pode qualificar a lei, livro da primeira lei, ou o livro, primeiro livro da lei. CSCO511 p.40/PDF77 traduz pela primeira opção; [?]. ቍርባን, oferta, como em 4:2. ዝኩራን, lembrados: Leslau zəkur p.636/PDF688, imagem aberta. ወይግበርዋ, jussivo, reposto pelo impresso (ver abaixo). Transcrição corrigida contra o impresso: recebido ወይገብርዋ, impresso ወይግበርዋ; CSCO510 p.39/PDF56, linha 7; lema do aparato ይግበርዋ, com a variante ይገብርዋ de um manuscrito; Leslau gabra p.178/PDF230. Segunda letra ግ e terceira በ: o impresso escolhe a outra forma do verbo.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:23",
+      "geez": "ወበሠርቀ ፡ ወርኅ ፡ ቀዳሚ ፡ ወበሠርቀ ፡ ወርኀ ፡ ራብዕ ፡ ወበሠርቀ ፡ ወርኅ ፡ ሳብዕ ፡ ወበሠርቀ ፡ ወርኅ ፡ ዓሥር ፡ ዕለታተ ፡ ተዝካር ፡ እማንቱ ፡ ወዕለታተ ፡ ጊዜ ፡ እማንቱ ። ውስተ ፡ አርባዕቱ ፡ መክፈልተ ፡ ዓመት ፡ ጽሑፋት ፡ እማንቱ ፡ ወሥሩዓት ፡ ለስምዐ ፡ ዓለም ።",
+      "geez_recebido": "ወበሠርቀ ፡ ወርኅ ፡ ቀዳሚ ፡ ወበሠርቀ ፡ ወርኀ ፡ ራብዕ ፡ ወበሠርቀ ፡ ወርኅ ፡ ዓሥር ፡ ዕለታተ ፡ ተዝካር ፡ እማንቱ ፡ ወዕለታተ ፡ ጊዜ ፡ እማንቱ ። ውስተ ፡ አርባዕቱ ፡ መክፈልተ ፡ ዓመት ፡ ጽሑፋት ፡ እማንቱ ፡ ወሥሩዓት ፡ ለስምዐ ፡ ዓለም ።",
+      "portugues": "E o início do primeiro mês, o início do quarto mês, o início do sétimo mês e o início do décimo mês são dias de memória e são dias de tempo[?]. Nas quatro partes do ano estão escritos e ordenados para testemunho da eternidade.",
+      "nota_id": "J06-N23",
+      "nota_titulo": "Dias de memória",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:23. ተዝካር, memória, memorial: Leslau təzkār p.636/PDF688, imagem aberta. ዕለታተ ፡ ጊዜ, dias de tempo: ጊዜ é tempo no glossário; CSCO511 p.40/PDF77 entende estações. Ficou tempo, com [?]. መክፈልት, partes, divisões: Leslau kafala p.276/PDF328, imagem aberta. ለስምዐ ፡ ዓለም, testemunho da eternidade, construto. O sétimo mês tinha sido pulado pela transcrição recebida; reposto pelo impresso (ver abaixo). Transcrição corrigida contra o impresso: recebido ራብዕ ፡ ወበሠርቀ ፡ ወርኅ ፡ ዓሥር, impresso ራብዕ ፡ ወበሠርቀ ፡ ወርኅ ፡ ሳብዕ ፡ ወበሠርቀ ፡ ወርኅ ፡ ዓሥር; CSCO510 p.39/PDF56, linha 10; o aparato numera a quarta ocorrência de ሠርቀ; Leslau sābəʿ p.482/PDF534. Três palavras puladas: e no começo do sétimo mês. Sem elas o verso lista três dos quatro dias de memória.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:24",
+      "geez": "ወኖኅ ፡ ሠርዖን ፡ ሎቱ ፡ ለበዓላት ፡ ለትውልድ ፡ ዘለዓለም ፡ እስከ ፡ አመ ፡ ኮነ ፡ ሎቱ ፡ ቦቶን ፡ ተዝካረ ።",
+      "portugues": "E Noh os ordenou para si como festas para as gerações eternas, até que houvesse para ele nelas memória.",
+      "nota_id": "J06-N24",
+      "nota_titulo": "Até que houvesse memória",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:24. እስከ ፡ አመ ፡ ኮነ, até que houve, literal. CSCO511 p.41/PDF78 lembra que as palavras são literalmente até quando e traduz com o resultado de que. Alternativa em nota: de modo que houvesse. ለትውልድ ፡ ዘለዓለም, para as gerações eternas, como 6:16 e 2:33.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:25",
+      "geez": "በሠርቀ ፡ ወርኅ ፡ ቀዳሚ ፡ ተብህለ ፡ ሎቱ ፡ ይግበር ፡ ታቦተ ፡ ወባቲ ፡ የብሰት ፡ ምድር ፡ ወአርኀወ ፡ ወርእየ ፡ ምድረ ፡",
+      "portugues": "No início do primeiro mês foi-lhe dito que fizesse a arca, e nele a terra secou, e ele abriu e viu a terra.",
+      "nota_id": "J06-N25",
+      "nota_titulo": "Arca e terra",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:25. ባቲ, nele, feminino no ge’ez, retoma o dia do início do mês. ወአርኀወ, abriu, sem objeto; pelo relato, a arca. Não se acrescentou a palavra.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:26",
+      "geez": "ወበሠርቀ ፡ ወርኅ ፡ ራብዕ ፡ ተፈጸመ ፡ አፈ ፡ መዓምቅቲሃ ፡ ለቀላይ ፡ ታሕቲት ፡ ወበሠርቀ ፡ ወርኅ ፡ ሳብዕ ፡ ተርኅወ ፡ ኵሉ ፡ አፈወ ፡ መዓምቅተ ፡ ምድር ፡ ወአኀዘ ፡ ማያት ፡ ይረድ ፡ ውስቴቱ ።",
+      "portugues": "E no início do quarto mês cessou a boca das profundezas do abismo de baixo. E no início do sétimo mês abriram-se todas as bocas das profundezas da terra, e a água começou a descer para dentro dele.",
+      "nota_id": "J06-N26",
+      "nota_titulo": "Boca do abismo",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:26. CSCO511 p.41/PDF78 registra vários problemas de crítica textual neste verso; o impresso segue os manuscritos 42 e 47. Seguiu-se o impresso. አፈ, boca, no singular; ውስቴቱ, dentro dele, masculino, retoma o abismo.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:27",
+      "geez": "ወበሠርቀ ፡ ወርኀ ፡ ዓሥር ፡ አስተርአየ ፡ አርእስተ ፡ አድባር ፡ ወተፈሥሐ ፡ ኖኅ ።",
+      "portugues": "E no início do décimo mês apareceram os cumes dos montes, e Noh se alegrou.",
+      "nota_id": "J06-N27",
+      "nota_titulo": "Noh se alegrou",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:27. Repete 5:30 e acrescenta a alegria de Noh. ወርኀ, com ኀ, como no impresso; o escaneado não distingue ኀ de ኅ, e ficou a forma recebida.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:28",
+      "geez": "በእንተዝ ፡ ሠርዖን ፡ ኪያሆን ፡ ሎቱ ፡ ለበዓላት ፡ ለተዝካር ፡ እስከ ፡ ለዓለም ። ወከመዝ ፡ እማንቱ ፡ ሥሩዓት ፡",
+      "portugues": "Por isso ele os ordenou para si como festas de memória para sempre; e assim elas [estão] ordenadas.",
+      "nota_id": "J06-N28",
+      "nota_titulo": "Festas de memória",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:28. ኪያሆን, a elas, objeto feminino plural reforçado; em português, os dias. ሥሩዓት, ordenadas, particípio feminino plural.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:29",
+      "geez": "ወያዐርግዎን ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ። ዓሥሩ ፡ ወሠላስ ፡ ሰንበታት ፡ አሐተ ፡ አሐተ ፡ እምኔሆን ፡ እምዛቲ ፡ ውስተ ፡ ዛቲ ፡ ተዝካሮን ፡ እምቀዳሚት ፡ እስከ ፡ ካልእት ፡ ወእምካልእት ፡ እስከ ፡ ሣልስት ፡ ወእምሣልስት ፡ እስከ ፡ ራብዕት ።",
+      "portugues": "E as fazem subir às tábuas do céu. Dez e três sábados [há em] cada uma delas, desta até esta, sua memória: da primeira até a segunda, da segunda até a terceira e da terceira até a quarta.",
+      "nota_id": "J06-N29",
+      "nota_titulo": "Treze sábados",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:29. ወያዐርግዎን, causativo de subir com objeto feminino plural: as fazem subir. CSCO511 p.41/PDF78 traduz eles as inserem e nota que a forma admite outra construção. Sujeito não expresso. ዓሥሩ ፡ ወሠላስ, dez e três, literal. [há em] é suplemento.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:30",
+      "geez": "ወይከውና ፡ ኵሎን ፡ መዋዕል ፡ ዘትእዛዛት ፡ ኀምሳ ፡ ወክልኤ ፡ ሰንበታተ ፡ መዋዕል ። ወኵሎ ፡ ዓመተ ፡ ፍጹመ ፡",
+      "portugues": "E todos os dias dos mandamentos serão cinquenta e dois sábados de dias; e todo o ano, completo.",
+      "nota_id": "J06-N30",
+      "nota_titulo": "Cinquenta e dois sábados",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:30. ሰንበታተ ፡ መዋዕል, sábados de dias, literal, paralelo a sábados de anos. ዘትእዛዛት, dos mandamentos. ወኵሎ ፡ ዓመተ ፡ ፍጹመ, em acusativo, sem verbo próprio; traduzido sem completar a frase.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:31",
+      "geez": "ከመዝ ፡ ተቈርፀ ፡ ወተሠርዐ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ። ወአልቦ ፡ ተዐድዎ ፡ አሐተ ፡ ዓመተ ፡ ዓመ ፡ ወዓመተ ።",
+      "geez_recebido": "ከመዝ ፡ ተቈርዐ ፡ ወተሠርዐ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ። ወአልቦ ፡ ተዐድዎ ፡ አሐተ ፡ ዓመተ ፡ ዓመ ፡ ወዓመተ ።",
+      "portugues": "Assim foi gravado e ordenado nas tábuas do céu; e não há ultrapassagem [em] um só ano, ano a ano[?].",
+      "nota_id": "J06-N31",
+      "nota_titulo": "Gravado e ultrapassagem",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:31. ተቈርፀ, foi gravado: Leslau qʷaraṣa p.444/PDF496, imagem aberta; forma reposta pelo impresso durante a tradução (ver abaixo). ተዐድዎ, ultrapassagem: Leslau taʿadawa p.56/PDF108. CSCO511 p.42/PDF79 cita a proposta de A. Jellinek de entender aqui intercalação, isto é, dia acrescentado ao ano. አሐተ ፡ ዓመተ ፡ ዓመ ፡ ወዓመተ: o apoio considera o texto incerto; [?]. Transcrição corrigida contra o impresso: recebido ተቈርዐ, impresso ተቈርፀ; CSCO510 p.40/PDF57, linha 12, ampliação; lema do aparato ተቈርፀ, com a variante ተሐርጸ de 9 21 38; Leslau qarasa/qʷarasa p.444/PDF496. Última letra ፀ, com o traço interno, não ዐ: comparada com ዐ de ወተሠርዐ na mesma linha. Gravado; ፀ e ጸ alternam na grafia da família qʷrṣ. A forma recebida não dá palavra no Leslau.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:32",
+      "geez": "ወአንተኒ ፡ አዝዞሙ ፡ ለደቂቀ ፡ እስራኤል ፡ ወይዕቀቡ ፡ ዓመታተ ፡ በዝ ፡ ኆልቍ ፡ ሠለስተ ፡ ምእተ ፡ ወስሳ ፡ ወረቡዐ ፡ መዋዕለ ፡ ወይከውን ፡ ፍጹመ ፡ ዓመት ። ወኢያማስን ፡ ጊዜሁ ፡ እመዋዕሊሁ ፡ ወእምበዓላቲሁ ፡ እስመ ፡ ኵሉ ፡ ይበጽሕ ፡ በከመ ፡ ስምዖሙ ፡ ወኢያዐርፉ ፡ ዕለተ ፡ ወኢያማስኑ ፡ በዓለ ።",
+      "portugues": "E tu, ordena aos filhos de Esrael que guardem os anos neste número: trezentos e sessenta e quatro dias, e será um ano completo. E não corromperá seu tempo, de seus dias e de suas festas; pois tudo chegará conforme o testemunho deles, e não farão cessar um dia[?] nem corromperão uma festa.",
+      "nota_id": "J06-N32",
+      "nota_titulo": "Trezentos e sessenta e quatro",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:32. ወኢያዐርፉ ፡ ዕለተ: causativo de ʿrf, fazer repousar, fazer cessar; Leslau ʾaʿrafa p.69/PDF121, imagem aberta. CSCO511 p.42/PDF79 entende omitir um dia. Ficou fazer cessar, com [?]. ወኢያማስን, 3ms, sujeito não expresso, provavelmente o ano. ይበጽሕ, chegará.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:33",
+      "geez": "ወለእመ ፡ ተዐደዉ ፡ ወኢገብርዎን ፡ በከመ ፡ ትእዛዙ ፡ ሎቱ ፡ አሜሃ ፡ ኵሎሙ ፡ ያማስኑ ፡ ጊዜያቲሆሙ ፡ ወዓመታትኒ ፡ ይትሐወሱ ፡ ዘእምውስተዝ ፡ ወጊዜያትሂ ፡ ያማስኑ ፡ ወዓመታትሂ ፡ ይትሐወሱ ፡ ወይትዐደዉ ፡ ሥርዓቶሙ ።",
+      "portugues": "E se ultrapassarem e não as fizerem conforme o mandamento dele, então todos eles corromperão seus tempos, e os anos se moverão a partir disto[?]; e os tempos também corromperão, e os anos se moverão, e ultrapassarão suas ordenações.",
+      "nota_id": "J06-N33",
+      "nota_titulo": "Os anos se moverão",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:33. ተዐደዉ, sem complemento: ultrapassarem, transgredirem. ይትሐወሱ, se moverão, o mesmo verbo de o que se move; CSCO511 p.42/PDF79 lembra a leitura de Charles, se misturarão. ዘእምውስተዝ, a partir disto, de leitura incerta; [?]. ወጊዜያትሂ ፡ ያማስኑ: ጊዜያት está no nominativo, sujeito; os tempos também corromperão, sem objeto expresso, literal.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:34",
+      "geez": "ወኵሎሙ ፡ ውሉደ ፡ እስራኤል ፡ ይረስዑ ፡ ወኢይረክቡ ፡ ፍኖተ ፡ ዓመታት ። ወይረስዑ ፡ ሠርቀ ፡ ወጊዜ ፡ ወሰንበተ ፡ ወኵሎ ፡ ሥርዓተ ፡ ዘዓመታት ፡ ይጌግዩ ፡",
+      "portugues": "E todos os filhos de Esrael esquecerão e não acharão o caminho dos anos; e esquecerão o início [do mês], o tempo e o sábado, e em toda a ordenação dos anos se desviarão.",
+      "nota_id": "J06-N34",
+      "nota_titulo": "Esquecer e desviar-se",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:34. ሠርቀ sem ወርኅ: o início [do mês], com o suplemento, como em 1:14. ይጌግዩ, se desviarão: Leslau gegaya p.185/PDF237, imagem aberta; família de ጌጋይ, desvio, 5:18.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:35",
+      "geez": "እስመ ፡ አአምር ፡ አነ ። ወእምይእዜ ፡ አነ ፡ አየድዐከ ፡ ወአኮ ፡ እምልብየ ፡ እስመ ፡ ከመዝ ፡ መጽሐፍ ፡ ጽሑፍ ፡ ቅድሜየ ፡ ወተሠርዐ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ። ኩፋሌሁ ፡ ለመዋዕል ። ከመ ፡ ኢይርሥዑ ፡ በዓላተ ፡ ኪዳን ፡ ወየሐውሩ ፡ በበዓላተ ፡ አሕዛብ ፡ ድኅረ ፡ ስሕተቶሙ ፡ ወድኅረ ፡ ኢያእምሮቶሙ ፡",
+      "geez_recebido": "አአምር ፡ አነ ። ወእምይእዜ ፡ አነ ፡ አየድዐከ ፡ ወአኮ ፡ እምልብየ ፡ እስመ ፡ ከመዝ ፡ መጽሐፍ ፡ ጽሑፍ ፡ ቅድሜየ ፡ ወተሠርዐ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ። ኩፋሌሁ ፡ ለመዋዕል ። ከመ ፡ ኢይርሥዑ ፡ በዓላተ ፡ ኪዳን ፡ ወየሐውሩ ፡ በበዓላተ ፡ አሕዛብ ፡ ድኅረ ፡ ስሕተቶሙ ፡ ወድኅረ ፡ ኢያእምሮቶሙ ፡",
+      "portugues": "Pois eu sei, e de agora em diante eu te faço conhecer, e não [é] de meu coração; pois assim o livro está escrito diante de mim e foi ordenado nas tábuas do céu: a divisão dos tempos. Para que não esqueçam as festas da aliança e andem nas festas das nações, atrás de seu erro e atrás de sua ignorância.",
+      "nota_id": "J06-N35",
+      "nota_titulo": "Divisão dos tempos",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:35. ኩፋሌሁ ፡ ለመዋዕል, a divisão dos tempos, como no prólogo; é o nome do livro em ge’ez, e o sufixo é antecipatório. Leslau kafala p.276/PDF328, imagem aberta. እስመ inicial foi pulado pela transcrição recebida e reposto pelo impresso (ver abaixo). በዓላተ ፡ አሕዛብ, festas das nações: CSCO511 p.43/PDF80 compara 4QpHos (4Q166) 2,16. ስሕተት, erro, da raiz de errar em 6:37-38. Transcrição corrigida contra o impresso: recebido አአምር ፡ አነ, impresso እስመ ፡ አአምር ፡ አነ; CSCO510 p.41/PDF58, linha 10; o aparato não trata desta palavra; Leslau ʾəsma p.43/PDF95. Palavra pulada no início do verso: pois.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:36",
+      "geez": "ወይከውኑ ፡ እለ ፡ ያስተሐይጹ ፡ ወርኀ ፡ በሑያጼ ፡ ወርኅ ። እስመ ፡ ትማስን ፡ ይእቲ ፡ ጊዜያተ ፡ ወትቀድም ፡ እምዓመታት ፡ ለዓመት ፡ ዐሡረ ፡ ዕለተ ።",
+      "portugues": "E haverá os que observarão a lua com observação de lua, pois ela corrompe os tempos e se adianta, de ano em ano, dez dias.",
+      "nota_id": "J06-N36",
+      "nota_titulo": "Observar a lua",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:36. ያስተሐይጹ ... በሑያጼ, observar com observação: Leslau ḥawwaṣa p.250/PDF302, imagem aberta. ወርኅ é mês e lua (Leslau warḫ p.617/PDF669); aqui o objeto observado é a lua; variação registrada no glossário. ትማስን, forma simples: CSCO511 p.43/PDF80 traduz está corrompida e diz que essa forma é mais bem atestada que a causativa. Como ጊዜያተ está no acusativo, o português ficou ela corrompe os tempos; alternativa: ela está corrompida [quanto aos] tempos.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:37",
+      "geez": "በእንተዝ ፡ ይመጽእ ፡ ዓመታት ፡ ሎሙ ፡ እንዘ ፡ ያማስኑ ፡ ወይገብሩ ፡ ዕለተ ፡ ስምዕ ፡ ምንንተ ። ወዕለተ ፡ ርኵስተ ፡ በዓለ ፡ ወኵሉ ፡ ይዴምር ፡ ወመዋዕለ ፡ ቅዱሳተ ፡ ርኩሰ ፡ ወዕለተ ፡ ርኵስተ ፡ ለዕለት ፡ ቅድስት ። እስመ ፡ ይስሕቱ ፡ አውራኀ ፡ ወሰንበታተ ፡ ወበዓላተ ፡ ወኢዮቤለ ።",
+      "geez_recebido": "በእንተዝ ፡ ይመጽእ ፡ ዓመታት ፡ ሎሙ ፡ እንዘ ፡ ያማስኑ ፡ ወይገብሩ ፡ ዕለተ ፡ ስምዕ ፡ ምንንተ ። ወዕለተ ፡ ርኵሰተ ፡ በዓለ ፡ ወኵሉ ፡ ይዴምር ፡ ወመዋዕለ ፡ ቅዱሳተ ፡ ርኩሰ ፡ ወዕለተ ፡ ርኵሰተ ፡ ለዕለት ፡ ቅድስት ። እስመ ፡ ይስሕቱ ፡ አውራኀ ፡ ወሰንበታተ ፡ ወበዓላተ ፡ ወኢዮቤለ ።",
+      "portugues": "Por isso lhes virão anos em que corromperão e farão do dia de testemunho [coisa] desprezada, e do dia impuro, festa; e cada um juntará os dias santos [como] impuro e o dia impuro ao dia santo. Pois errarão [quanto] aos meses, aos sábados, às festas e ao jubileu.",
+      "nota_id": "J06-N37",
+      "nota_titulo": "Dia impuro e dia santo",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:37. ምንንተ, coisa rejeitada, desprezada: Leslau mannana p.350/PDF402, imagem aberta. ርኵስት, impura: Leslau rəkus p.470/PDF522; forma reposta pelo impresso (ver abaixo). ይዴምር, juntará: Leslau ḍamara p.150/PDF202, imagem aberta; o texto grafa com ደ. CSCO511 p.43/PDF80 traduz perturbar, algo sem valor e juntar. ይስሕቱ com acusativo: errarão [quanto] aos, como em 1:14. Transcrição corrigida contra o impresso: recebido ርኵሰተ, impresso ርኵስተ; CSCO510 p.42/PDF59, linhas 3 e 4; lema do aparato ርኵስተ; Leslau rəkus p.470/PDF522. Terceira letra ስ, não ሰ, nas duas ocorrências.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "6:38",
+      "geez": "በእንተዝ ፡ አነ ፡ እኤዝዘከ ፡ ወአሰምዕ ፡ ለከ ፡ ከመ ፡ ታስምዕ ፡ ሎሙ ፡ እስመ ፡ እምድኅረ ፡ ሞትከ ፡ ያማስኑ ፡ ውሉድከ ፡ ከመ ፡ ኢይግበሩ ፡ ዓመተ ፡ ሠለስተ ፡ ምእተ ፡ ወስሳ ፡ ወረቡዐ ፡ ባሕቲቶን ። በእንተዝ ፡ ይስሕቱ ፡ ሠርቀ ፡ ወጊዜ ፡ ወሰንበተ ፡ ወበዓላተ ፡ ወይበልዑ ፡ ኵሎ ፡ ደመ ፡ ምስለ ፡ ኵሉ ፡ ዘሥጋ ።",
+      "portugues": "Por isso eu te ordeno e te dou testemunho, para que lhes dês testemunho; pois depois da tua morte teus filhos corromperão, de modo que não farão o ano de trezentos e sessenta e quatro [dias] somente. Por isso errarão [quanto] ao início [do mês], ao tempo, ao sábado e às festas, e comerão todo sangue com tudo o que [é] de carne.",
+      "nota_id": "J06-N38",
+      "nota_titulo": "Testemunho final",
+      "nota": "CSCO510 p.34-42/PDF51-59, 6:38. እኤዝዘከ ፡ ወአሰምዕ ፡ ለከ ... ታስምዕ: ordenar, dar testemunho, repetido. ከመ ፡ ኢይግበሩ, de modo que não farão. ባሕቲቶን, somente, feminino plural, concorda com os dias implícitos. ሠርቀ ... ወጊዜ ፡ ወሰንበተ, a mesma série de 6:34 e de 1:14.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.34-42/PDF51-59; Ran HaCohen F35, retificações em trabalho"
+    }
+  ]
+}

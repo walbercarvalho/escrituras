@@ -178,7 +178,7 @@ Walber decidiu ordenar pela idade do manuscrito, do mais antigo para o mais rece
 | 6 | Códice Askew e Códice Bruce | datação discutida, entre os séculos IV e VI | Pistis Sophia; Livros de Jeú e o Texto sem Título | edições Brill | Copta só em imagem; buscar edição digital (F14) |
 | 7 | Manuscritos gregos das Sentenças de Sexto | séculos X e XIV (Patmiensis 263 e Vaticanus Graecus 742) | Sentenças de Sexto | Chadwick | OCR do grego a conferir |
 | 8 | Códice de Leningrado | 1008 ou 1009 d.C. | Tanakh completo, 39 livros | UXLC (Tanach.txt.zip) | Pronto |
-| 9 | Obras com fontes ainda a completar | variável | 1 Enoque completo, 2 Enoque, 3 Enoque, Sefer haYashar, Talmud Babilônico; Jubileus em preparação comparada (F33) | Jubileus: Dillmann 1859 em ge'ez e fragmentos hebraicos; demais obras conforme levantamento | Jubileus: capítulo 1 em rascunho e HTML, aguardando estilo; demais originais a buscar (F15) |
+| 9 | Obras com fontes ainda a completar | variável | 1 Enoque completo, 2 Enoque, 3 Enoque, Sefer haYashar, Talmud Babilônico; Jubileus em preparação comparada (F33) | Jubileus: Dillmann 1859 em ge'ez e fragmentos hebraicos; demais obras conforme levantamento | Jubileus: capítulos 1-6 em rascunho e HTML, lote 2-6 da F36 traduzido em 08/12/2026; demais originais a buscar (F15) |
 
 Consequência da ordem escolhida: o trabalho começa pelos textos não bíblicos de Qumran, e o Gênesis do Códice de Leningrado fica perto do fim da fila. Para começar por texto bíblico no manuscrito mais antigo que existe, o caminho é o item 2.
 

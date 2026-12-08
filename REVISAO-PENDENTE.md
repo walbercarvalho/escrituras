@@ -505,7 +505,7 @@ São 16 marcas em treze versículos: oito marcas em sete versículos do capítul
 | 3:6 | Trouxe a ela e foi retirada | [J03-N06](05-traducao/jubileus/01-edicao-comparada/jubileus-03.md#j03-n06) |
 | 3:24 | Teu retorno e governo do marido | [J03-N24](05-traducao/jubileus/01-edicao-comparada/jubileus-03.md#j03-n24) |
 | 3:27 | Quatro aromáticos | [J03-N27](05-traducao/jubileus/01-edicao-comparada/jubileus-03.md#j03-n27) |
-| 3:32 | Nascer do mês e Elda | [J03-N32](05-traducao/jubileus/01-edicao-comparada/jubileus-03.md#j03-n32) |
+| 3:32 | Início do mês e Elda | [J03-N32](05-traducao/jubileus/01-edicao-comparada/jubileus-03.md#j03-n32) |
 | 3:34 | Até o primeiro jubileu | [J03-N34](05-traducao/jubileus/01-edicao-comparada/jubileus-03.md#j03-n34) |
 
 
@@ -530,3 +530,30 @@ Catorze marcas [?] em treze versículos depois da revisão de 08/12/2026; eram q
 | 4:33 | Emzara e parentesco | [J04-N33](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n33) |
 
 Retirada em 08/12/2026: 4:7, luto. O impresso traz ይላሕዉ, lamentar, Leslau p.312/PDF364; a transcrição recebida tinha ሳ no lugar de ላ e a proposta consumindo-se [de pesar] [?] foi construída sobre a letra errada. Explicação em [J04-N07](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n07). As outras catorze marcas seguem abertas; o capítulo não foi declarado validado.
+
+
+## Jubileus 5-6, 08/12/2026
+
+Capítulo 5: sete marcas [?] em cinco versículos. Capítulo 6: dezesseis marcas em catorze versículos. Original integral, português, motivo e nota nos índices de [5](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-05-pendencias.json) e de [6](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-06-pendencias.json). Em 3:32 e 4:26 a proposta mudou por alinhamento de vocabulário em 08/12/2026, e os índices de 3 e 4 foram atualizados; as duas dúvidas continuam. Nada foi declarado validado.
+
+| Unidade | Motivo | Nota |
+|---|---|---|
+| 5:1 | Um [ano] e para si | [J05-N01](05-traducao/jubileus/01-edicao-comparada/jubileus-05.md#j05-n01) |
+| 5:6 | No meio deles | [J05-N06](05-traducao/jubileus/01-edicao-comparada/jubileus-05.md#j05-n06) |
+| 5:21 | Arca e a quem salvar | [J05-N21](05-traducao/jubileus/01-edicao-comparada/jubileus-05.md#j05-n21) |
+| 5:22 | Dois jubileus | [J05-N22](05-traducao/jubileus/01-edicao-comparada/jubileus-05.md#j05-n22) |
+| 5:23 | Sexto ano e início do mês | [J05-N23](05-traducao/jubileus/01-edicao-comparada/jubileus-05.md#j05-n23) |
+| 6:1 | Saída e altar | [J06-N01](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n01) |
+| 6:2 | Apareceu ou fez expiação | [J06-N02](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n02) |
+| 6:5 | Bênção no meio de quê | [J06-N05](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n05) |
+| 6:7 | Sangue e alma | [J06-N07](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n07) |
+| 6:11 | Quem falou | [J06-N11](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n11) |
+| 6:14 | Todo dia e dia | [J06-N14](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n14) |
+| 6:17 | Festa da semana e renovação | [J06-N17](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n17) |
+| 6:19 | Renovei | [J06-N19](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n19) |
+| 6:21 | Dupla e a sua celebração | [J06-N21](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n21) |
+| 6:22 | Livro da primeira lei | [J06-N22](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n22) |
+| 6:23 | Dias de memória | [J06-N23](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n23) |
+| 6:31 | Gravado e ultrapassagem | [J06-N31](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n31) |
+| 6:32 | Trezentos e sessenta e quatro | [J06-N32](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n32) |
+| 6:33 | Os anos se moverão | [J06-N33](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n33) |

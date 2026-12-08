@@ -68,5 +68,14 @@
     "motivo": "Última letra ረ, não ር: montes de, em construto.",
     "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
     "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "5:31",
+    "recebido": "ሎቱ ፡",
+    "trabalho": "ሎቱ ።",
+    "fonte": "CSCO510 p.34/PDF51, linha 10; sem lema no aparato",
+    "motivo": "Pontuação: o impresso fecha a frase com ። depois de ሎቱ. Sem mudança de palavra; afeta a divisão das frases.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+    "revisao_0812": "acrescentada em 08/12/2026, durante a tradução de 5-6; falha não percebida na conferência integral anterior"
   }
 ]

@@ -46,3 +46,13 @@ Letras trocadas: ኩ por ኵ em 5:3 e 5:25, e o inverso em 5:2; sexta ordem por 
 - A pontuação, ፡ ou ።, não foi comparada.
 - Na correção de 6:3, o verbete śawaya, amadurecer grão, foi visto só na camada de texto da p.539/PDF591. ʾaḥadu p.12/PDF64 foi aberto na consulta do capítulo 4.
 - A conferência automática compara a transcrição recebida com o texto de trabalho: toda diferença tem registro. Ela não lê o impresso; a leitura foi feita em imagem.
+
+
+## Acréscimo de 08/12/2026, durante a tradução
+
+Duas falhas que a conferência integral não pegou apareceram durante a tradução e foram corrigidas pelo procedimento da F37:
+
+- 6:31: a transcrição recebida traz ተቈርዐ, forma que não dá palavra no Leslau. Reaberta a imagem: CSCO510 p.40/PDF57, linha 12, ampliação; a última letra é ፀ, com o traço interno, comparada com o ዐ de ወተሠርዐ na mesma linha. O aparato tem o lema ተቈርፀ, com a variante ተሐርጸ dos manuscritos 9, 21 e 38. Leslau qʷaraṣa p.444/PDF496, gravar. Troca nova nesta transcrição: ዐ por ፀ.
+- 5:31: a transcrição recebida tem ፡ depois de ሎቱ; o impresso, p.34/PDF51, linha 10, fecha a frase com ።. Só pontuação; muda a divisão das frases.
+
+Total de 5-6: dezenove retificações, oito no capítulo 5 e onze no 6, em dezoito versículos. Não se fez nova varredura do capítulo inteiro só para o par ዐ/ፀ; a pontuação dos demais versos continua não comparada.

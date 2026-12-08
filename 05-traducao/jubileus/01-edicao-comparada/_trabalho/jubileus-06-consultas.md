@@ -1,0 +1,44 @@
+# Jubileus 6: consultas efetivamente realizadas
+
+As páginas são da obra indicada. Imagem aberta no verbete é diferente de busca por palavra. A consulta não é certificação de sentido contextual nem de etimologia.
+
+- Leslau, Comparative Dictionary of Geʿez (1987), wḍʾ, p.605/PDF657: 6:1; saiu. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), məśwāʿ, p.538/PDF590: 6:1, 6:3; altar; maśwāʿt, sacrifício, na mesma página. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), ʾastarʾaya, p.459/PDF511: 6:2; aparecer. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), māḥsəʿ, p.337/PDF389: 6:2; filhote. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), ṭali, pl. ʾaṭāli, p.590/PDF642: 6:2-3; cabra, cabrito. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), saraya; ʾastasraya, p.515/PDF567: 6:2, 6:14; fazer expiação. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), śəbḥ, p.525/PDF577: 6:3; gordura. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), baḥakʷ, p.91/PDF143: 6:3; carneiro. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), ṣew, ḍew, p.565/PDF617: 6:3; sal. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), manṭiṭ, p.352/PDF404: 6:3; rola. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), ṣənḥāḥ, p.560/PDF612: 6:3; oferta queimada. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), swṭ I, śawaṭa, p.521/PDF573: 6:3; derramar. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), lws, ləwwus, p.321/PDF373: 6:3; amassado. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), māsana, ʾamāsana, p.366/PDF418: 6:4, 6:16; destruir; 6:18, 6:32-33, 6:36-38 corromper. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), natga, p.407/PDF459: 6:4; cessar. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), dadak, p.123/PDF175: 6:4; frio. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), ləhqa, p.309/PDF361: 6:5, 6:9; crescei. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), sisāy, sisit, p.517/PDF569: 6:6; alimento. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), ʾarwe, pl. ʾarāwit, p.40/PDF92: 6:12; animal selvagem; aberto em sessão anterior. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), kʷəll-, p.281/PDF333: 6:13; todos. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), tamāḥlala, p.335/PDF387: 6:14; suplicar. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), qast, p.447/PDF499: 6:16; arco. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), ḥaddasa, p.225/PDF277: 6:17, 6:19; renovar. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), ʾəska, p.42/PDF94: 6:18; até. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), warḫ, p.617/PDF669: 6:20, 6:36; mês e lua. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), ʿṣf, p.75/PDF127: 6:21; dupla; só a continuação da família foi vista, o cabeçalho na p.74 não. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), zmd, p.638/PDF690: 6:21; tipo, espécie; aberto em sessão anterior. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), zakr; zəkur; təzkār, p.636/PDF688: 6:22-24, 6:28-29; lembrados, memória. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), gabra, p.178/PDF230: 6:22; celebrar. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), kafala, p.276/PDF328: 6:23, 6:35; partes, divisão. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), sābəʿ, p.482/PDF534: 6:23; sétimo. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), qʷaraṣa, p.444/PDF496: 6:21, 6:31; gravado. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), taʿadawa, p.56/PDF108: 6:31, 6:33; ultrapassar. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), ʾaʿrafa, p.69/PDF121: 6:32; fazer cessar. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), gegaya, p.185/PDF237: 6:34; desviar-se. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), ʾəsma, p.43/PDF95: 6:35; pois. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), ḥawwaṣa, p.250/PDF302: 6:36; observar. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), mannana, p.350/PDF402: 6:37; desprezado. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), rəkus, p.470/PDF522: 6:37; impuro. Imagem efetivamente aberta; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), ḍamara, p.150/PDF202: 6:37; juntar, grafado com ደ. Imagem efetivamente aberta; contexto e limites registrados nas notas.

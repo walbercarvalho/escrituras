@@ -213,7 +213,7 @@ E ele queimou o incenso da tarde do santuário[?], que é aceito diante de Egzia
 
 እስመ ፡ አርባዕቱ ፡ መካን ፡ በዲበ ፡ ምድር ፡ ለእግዚአብሔር ፡ ገነተ ፡ ኤዶም ፡ ወደብረ ፡ ጽባሕ ፡ ወዝደብር ፡ ዘሀሎከ ፡ አንተ ፡ ውስቴቱ ፡ ደብረ ፡ ሲና ፡ ዮም ፡ ወደብረ ፡ ጽዮን ፡ ይትቄደስ ፡ በፍጥረት ፡ ሐዳስ ፡ ለቅዳሴ ፡ ምድር ፡ በእንተዝ ፡ ትትቄደስ ፡ ምድር ፡ እምኵሉ ፡ አበሳ ፡ ወእምርኵሳ ፡ በትውልደ ፡ ዓለም ።
 
-Pois quatro lugares sobre a terra [pertencem] a Egziabher: o jardim de Edom, o monte Tsebah (Aurora)[?], este monte em que tu estás hoje, o monte Sina, e o monte Tseyon. [Este] será santificado na criação nova para a santificação da terra; por isso a terra será santificada de todo pecado e de sua impureza pelas gerações da eternidade.
+Pois quatro lugares sobre a terra [pertencem] a Egziabher: o jardim de Edom, o monte Tsebah (Aurora)[?], este monte em que tu estás hoje, o monte Sina, e o monte Tseyon. [Este] será santificado na criação nova para a santificação da terra; por isso a terra será santificada de toda transgressão e de sua impureza pelas gerações da eternidade.
 
 [Nota J04-N26](#j04-n26)
 
@@ -429,7 +429,7 @@ CSCO510 p.21-28/PDF38-45, 4:25. Maset, tarde, Leslau p.368/PDF420; saṭawa/tasa
 
 ### J04-N26: Aurora ou Oriente
 
-CSCO510 p.21-28/PDF38-45, 4:26. Ṣabḥ, manhã/aurora/oriente, Leslau p.545/PDF597 aberto; Tsebah (Aurora)[?] é proposta, Oriente alternativa geográfica. Não se unificou com Qatr. Tu em Sina dirige-se a Muse. [Este] supre o referente Tseyon na oração seguinte; não afirma pronome conservado.
+CSCO510 p.21-28/PDF38-45, 4:26. Ṣabḥ, manhã/aurora/oriente, Leslau p.545/PDF597 aberto; Tsebah (Aurora)[?] é proposta, Oriente alternativa geográfica. Não se unificou com Qatr. Tu em Sina dirige-se a Muse. [Este] supre o referente Tseyon na oração seguinte; não afirma pronome conservado. Alinhado em 08/12/2026, na tradução de 5-6: አበሳ passou de pecado a transgressão, para distinguir de ኀጢአት, pecado, como em 5:17 e 6:2; Leslau ʾabasā p.5/PDF57, imagem aberta.
 
 <a id="j04-n27"></a>
 

@@ -229,7 +229,7 @@ E naquele dia, ao sair do jardim de Edom, queimou incenso para bom aroma: incens
 
 ወበይእቲ ፡ ዕለት ፡ ተፈጸመ ፡ አፈ ፡ ኵሉ ፡ አራዊት ፡ ወዘእንስሳ ፡ ወዘአዕዋፍ ፡ ወዘያንሶሱ ፡ ወዘይትሐወስ ፡ እምነቢብ ፡ እስመ ፡ ኵሎሙ ፡ ይትናገሩ ፡ ዝንቱ ፡ ምስለ ፡ ዝንቱ ፡ ከንፈረ ፡ አሐደ ፡ ወልሳነ ፡ አሐደ ።
 
-E naquele dia cessou a boca de todos os animais selvagens, dos animais domésticos, das aves, dos que se arrastam e dos que se movem, de falar; pois todos eles falavam uns com os outros, [com] um só lábio e uma só língua.
+E naquele dia cessou a boca de todos os animais selvagens, dos animais domésticos, das aves, dos que andam e dos que se movem, de falar; pois todos eles falavam uns com os outros, [com] um só lábio e uma só língua.
 
 [Nota J03-N28](#j03-n28)
 
@@ -261,7 +261,7 @@ Por isso foi ordenado nas tábuas a todos os que conhecem a regra da lei que cub
 
 ወአመ ፡ ሠርቀ ፡ ወርኅ ፡ ራብዕ ፡ ወፅኡ ፡ አዳም ፡ ወብእሲቱ ፡ እምገነተ ፡ ኤዶም ፡ ወኀደሩ ፡ ውስተ ፡ ምድረ ፡ ኤልዳ ፡ ውስተ ፡ ምድረ ፡ ፍጥረቶሙ ፡
 
-E ao nascer do quarto mês[?], Adam e sua mulher saíram do jardim de Edom e habitaram na terra de Elda, na terra da criação deles.
+E no início do quarto mês[?], Adam e sua mulher saíram do jardim de Edom e habitaram na terra de Elda, na terra da criação deles.
 
 [Nota J03-N32](#j03-n32)
 
@@ -457,7 +457,7 @@ CSCO510 p.15-21/PDF32-38, 3:27. ʿAṭana, queimar incenso, p.76/PDF128; səḥi
 
 ### J03-N28: A boca deixou de falar
 
-CSCO510 p.15-21/PDF32-38, 3:28. Tafaṣṣama significa chegar ao fim/cessar. Mantida boca coletiva cessou de falar, sem emendar para verbo semelhante de fechar ou calar. Um só lábio e uma só língua conserva a duplicação; o inglês torna o primeiro linguagem, opção mais interpretativa. Não há alegação científica sobre a fala de animais. Ge’ez corrigido em 08/12/2026, releitura integral: a transcrição recebida tem አራዊተ; o impresso, CSCO510 p.20/PDF37, linha 13, tem አራዊት, com ት diferente do ተ de ተፈጸመ na mesma linha. O aparato não traz lema desta palavra. Leslau ʾarwe, plural ʾarāwit, p.40/PDF92, imagem aberta. O português não muda.
+CSCO510 p.15-21/PDF32-38, 3:28. Tafaṣṣama significa chegar ao fim/cessar. Mantida boca coletiva cessou de falar, sem emendar para verbo semelhante de fechar ou calar. Um só lábio e uma só língua conserva a duplicação; o inglês torna o primeiro linguagem, opção mais interpretativa. Não há alegação científica sobre a fala de animais. Ge’ez corrigido em 08/12/2026, releitura integral: a transcrição recebida tem አራዊተ; o impresso, CSCO510 p.20/PDF37, linha 13, tem አራዊት, com ት diferente do ተ de ተፈጸመ na mesma linha. O aparato não traz lema desta palavra. Leslau ʾarwe, plural ʾarāwit, p.40/PDF92, imagem aberta. O português não muda. Alinhado em 08/12/2026, na tradução de 5-6: ዘያንሶሱ passou de se arrastam a andam, a mesma escolha de 5:2 e 5:26 para ʾansosawa, Leslau p.517/PDF569, imagem aberta.
 
 <a id="j03-n29"></a>
 
@@ -479,9 +479,9 @@ CSCO510 p.15-21/PDF32-38, 3:31. Regra da lei traduz a construção de fətḥ. A
 
 <a id="j03-n32"></a>
 
-### J03-N32: Nascer do mês e Elda
+### J03-N32: Início do mês e Elda
 
-CSCO510 p.15-21/PDF32-38, 3:32. Śrq com mês pode designar início do mês/lua nova; mantido nascer do mês[?], com a mesma dúvida do capítulo 1. Elda, ኤልዳ, é o nome da base. O apoio CSCO511 p.21/PDF58 discute hipóteses modernas de origem e a variante Edom; nenhuma delas foi tomada por etimologia demonstrada. Fonte para o nome: CSCO510 p.21/PDF38.
+CSCO510 p.15-21/PDF32-38, 3:32. Śrq com mês pode designar início do mês/lua nova; mantido nascer do mês[?], com a mesma dúvida do capítulo 1. Elda, ኤልዳ, é o nome da base. O apoio CSCO511 p.21/PDF58 discute hipóteses modernas de origem e a variante Edom; nenhuma delas foi tomada por etimologia demonstrada. Fonte para o nome: CSCO510 p.21/PDF38. Alinhado em 08/12/2026, na tradução de 5-6: ሠርቀ ፡ ወርኅ passou de nascer do mês a início do mês, a forma do glossário em 1:14 e a usada em 5-6. A dúvida continua.
 
 <a id="j03-n33"></a>
 

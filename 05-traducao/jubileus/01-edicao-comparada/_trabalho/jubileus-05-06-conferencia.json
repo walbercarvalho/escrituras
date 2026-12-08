@@ -30,6 +30,20 @@
     "5:23 ወስተ no impresso",
     "6:18 አስከ no impresso; mantido እስከ"
   ],
-  "traducao": "não iniciada",
-  "limite": "Conferência de forma. Não é validação nem tradução."
+  "traducao": "feita em 08/12/2026; ver jubileus-05-06-traducao-conferencia.md",
+  "limite": "Conferência de forma. Não é validação nem tradução.",
+  "acrescimo_durante_traducao": {
+    "data": "08/12/2026",
+    "6:31": "ተቈርዐ recebido; ተቈርፀ no impresso, p.40/PDF57, linha 12; lema do aparato",
+    "5:31": "pontuação ። depois de ሎቱ no impresso, p.34/PDF51, linha 10",
+    "total_retificacoes": {
+      "5": 8,
+      "6": 11
+    },
+    "trechos_diferentes_recebido_trabalho_atual": {
+      "5": 8,
+      "6": 12
+    },
+    "limite": "Sem nova varredura integral para ዐ/ፀ; pontuação dos demais versos não comparada."
+  }
 }

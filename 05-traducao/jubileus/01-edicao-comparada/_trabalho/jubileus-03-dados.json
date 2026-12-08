@@ -289,10 +289,10 @@
     {
       "unidade": "3:28",
       "geez": "ወበይእቲ ፡ ዕለት ፡ ተፈጸመ ፡ አፈ ፡ ኵሉ ፡ አራዊት ፡ ወዘእንስሳ ፡ ወዘአዕዋፍ ፡ ወዘያንሶሱ ፡ ወዘይትሐወስ ፡ እምነቢብ ፡ እስመ ፡ ኵሎሙ ፡ ይትናገሩ ፡ ዝንቱ ፡ ምስለ ፡ ዝንቱ ፡ ከንፈረ ፡ አሐደ ፡ ወልሳነ ፡ አሐደ ።",
-      "portugues": "E naquele dia cessou a boca de todos os animais selvagens, dos animais domésticos, das aves, dos que se arrastam e dos que se movem, de falar; pois todos eles falavam uns com os outros, [com] um só lábio e uma só língua.",
+      "portugues": "E naquele dia cessou a boca de todos os animais selvagens, dos animais domésticos, das aves, dos que andam e dos que se movem, de falar; pois todos eles falavam uns com os outros, [com] um só lábio e uma só língua.",
       "nota_id": "J03-N28",
       "nota_titulo": "A boca deixou de falar",
-      "nota": "CSCO510 p.15-21/PDF32-38, 3:28. Tafaṣṣama significa chegar ao fim/cessar. Mantida boca coletiva cessou de falar, sem emendar para verbo semelhante de fechar ou calar. Um só lábio e uma só língua conserva a duplicação; o inglês torna o primeiro linguagem, opção mais interpretativa. Não há alegação científica sobre a fala de animais. Ge’ez corrigido em 08/12/2026, releitura integral: a transcrição recebida tem አራዊተ; o impresso, CSCO510 p.20/PDF37, linha 13, tem አራዊት, com ት diferente do ተ de ተፈጸመ na mesma linha. O aparato não traz lema desta palavra. Leslau ʾarwe, plural ʾarāwit, p.40/PDF92, imagem aberta. O português não muda.",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:28. Tafaṣṣama significa chegar ao fim/cessar. Mantida boca coletiva cessou de falar, sem emendar para verbo semelhante de fechar ou calar. Um só lábio e uma só língua conserva a duplicação; o inglês torna o primeiro linguagem, opção mais interpretativa. Não há alegação científica sobre a fala de animais. Ge’ez corrigido em 08/12/2026, releitura integral: a transcrição recebida tem አራዊተ; o impresso, CSCO510 p.20/PDF37, linha 13, tem አራዊት, com ት diferente do ተ de ተፈጸመ na mesma linha. O aparato não traz lema desta palavra. Leslau ʾarwe, plural ʾarāwit, p.40/PDF92, imagem aberta. O português não muda. Alinhado em 08/12/2026, na tradução de 5-6: ዘያንሶሱ passou de se arrastam a andam, a mesma escolha de 5:2 e 5:26 para ʾansosawa, Leslau p.517/PDF569, imagem aberta.",
       "estado": "rascunho",
       "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
     },
@@ -330,10 +330,10 @@
     {
       "unidade": "3:32",
       "geez": "ወአመ ፡ ሠርቀ ፡ ወርኅ ፡ ራብዕ ፡ ወፅኡ ፡ አዳም ፡ ወብእሲቱ ፡ እምገነተ ፡ ኤዶም ፡ ወኀደሩ ፡ ውስተ ፡ ምድረ ፡ ኤልዳ ፡ ውስተ ፡ ምድረ ፡ ፍጥረቶሙ ፡",
-      "portugues": "E ao nascer do quarto mês[?], Adam e sua mulher saíram do jardim de Edom e habitaram na terra de Elda, na terra da criação deles.",
+      "portugues": "E no início do quarto mês[?], Adam e sua mulher saíram do jardim de Edom e habitaram na terra de Elda, na terra da criação deles.",
       "nota_id": "J03-N32",
-      "nota_titulo": "Nascer do mês e Elda",
-      "nota": "CSCO510 p.15-21/PDF32-38, 3:32. Śrq com mês pode designar início do mês/lua nova; mantido nascer do mês[?], com a mesma dúvida do capítulo 1. Elda, ኤልዳ, é o nome da base. O apoio CSCO511 p.21/PDF58 discute hipóteses modernas de origem e a variante Edom; nenhuma delas foi tomada por etimologia demonstrada. Fonte para o nome: CSCO510 p.21/PDF38.",
+      "nota_titulo": "Início do mês e Elda",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:32. Śrq com mês pode designar início do mês/lua nova; mantido nascer do mês[?], com a mesma dúvida do capítulo 1. Elda, ኤልዳ, é o nome da base. O apoio CSCO511 p.21/PDF58 discute hipóteses modernas de origem e a variante Edom; nenhuma delas foi tomada por etimologia demonstrada. Fonte para o nome: CSCO510 p.21/PDF38. Alinhado em 08/12/2026, na tradução de 5-6: ሠርቀ ፡ ወርኅ passou de nascer do mês a início do mês, a forma do glossário em 1:14 e a usada em 5-6. A dúvida continua.",
       "estado": "rascunho",
       "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
     },

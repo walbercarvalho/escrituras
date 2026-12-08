@@ -88,5 +88,14 @@
     "motivo": "Terceira letra ስ, não ሰ, nas duas ocorrências.",
     "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
     "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "6:31",
+    "recebido": "ተቈርዐ",
+    "trabalho": "ተቈርፀ",
+    "fonte": "CSCO510 p.40/PDF57, linha 12, ampliação; lema do aparato ተቈርፀ, com a variante ተሐርጸ de 9 21 38; Leslau qarasa/qʷarasa p.444/PDF496",
+    "motivo": "Última letra ፀ, com o traço interno, não ዐ: comparada com ዐ de ወተሠርዐ na mesma linha. Gravado; ፀ e ጸ alternam na grafia da família qʷrṣ. A forma recebida não dá palavra no Leslau.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+    "revisao_0812": "acrescentada em 08/12/2026, durante a tradução de 5-6; falha não percebida na conferência integral anterior"
   }
 ]

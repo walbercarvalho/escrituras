@@ -1,0 +1,39 @@
+{
+  "data": "08/12/2026",
+  "pedido": "Sim, traduzir",
+  "capitulos": {
+    "5": {
+      "versiculos": 32,
+      "notas": 32,
+      "marcas": 7,
+      "versiculos_duvidosos": 5,
+      "versiculos_com_geez_recebido_diferente": 8
+    },
+    "6": {
+      "versiculos": 38,
+      "notas": 38,
+      "marcas": 16,
+      "versiculos_duvidosos": 14,
+      "versiculos_com_geez_recebido_diferente": 10
+    }
+  },
+  "consultas_leslau": {
+    "5": 30,
+    "6": 40
+  },
+  "apoio": {
+    "5": "CSCO511 p.31-36/PDF68-73",
+    "6": "CSCO511 p.36-43/PDF73-80"
+  },
+  "livro": {
+    "versiculos": 200,
+    "prologo": 1,
+    "notas": 201,
+    "marcas": 62,
+    "versiculos_duvidosos": 54
+  },
+  "igualdade_html_dados_markdown": true,
+  "diferencas_transcricao_sem_registro": 0,
+  "travessao": false,
+  "limite": "Conferência estrutural e de registro, não validação filológica. Captura visual do HTML não realizada."
+}

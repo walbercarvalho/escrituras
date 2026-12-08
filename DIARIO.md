@@ -492,3 +492,17 @@ Conferência de F10 no lote V-VII: títulos divinos de II,VI,VII passaram a Mele
 - Limites: o escaneado não distingue ኦ de አ nem ኀ de ኅ; ficaram as formas recebidas. Pontuação não comparada.
 - Arquivos: `jubileus-05-original.json` e `jubileus-06-original.json` de trabalho; retificações dos capítulos 5 e 6, a do 6 criada agora; [conferência dos capítulos 5-6](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-05-06-conferencia.md), .md e .json; conferência da revisão de 08/12; DECISOES.md, F37; LICOES.md, L053; PROGRESSO.md.
 - Pendências: tradução dos capítulos 5 e 6, que completa o lote 2-6 da F36; 39 dúvidas abertas em 1-4; nomes e texto sem aprovação; balanço do livro só no fim.
+
+
+## 08/12/2026: tradução de Jubileus 5-6
+
+- Pedido de Walber: "Sim, traduzir". Completa o lote 2-6 da F36.
+- Ordem: análise de cada versículo; primeiro português escrito do ge’ez antes de abrir o apoio inglês, preservado nos arquivos de primeiro rascunho; consultas ao Leslau com imagem aberta; releitura; comparação com CSCO511 p.31-43/PDF68-80; notas e registros.
+- Leslau, imagens abertas nesta etapa, além das da conferência: raʿāyi p.460, tābot p.570, mənbāḥbāḥt e baḥakʷ p.91, ṣənḥāḥ p.560, ṣew p.565, manṭiṭ p.352, māḥsəʿ e maḥaḍa p.337, ṭali p.590, dadak p.123, sisāy e ʾansosawa p.517, tamāḥlala p.335, mannana p.350, ləwwus p.321, ḥəlyān p.231, mogas p.333, śarrawa p.535, kafala p.276, ḥawwaṣa p.250, qast p.447, zakr e təzkār p.636, ḍamara p.150, qʷaraṣa p.444, ʿṣf p.75 (só a continuação), śəbḥ p.525, ʾabasā p.5, gegaya p.185, ʿamaḍā p.63, damsasa p.136, taʿadawa p.56, ʾaʿrafa p.69, ʾamāsana p.366, naḍafa p.387, ḥaddasa p.225, tamaḥara p.336, natga p.407, ʾastarʾaya p.459, ḫadaga p.258, saraya p.515 e siʾol p.480. Página PDF = impressa + 52.
+- Transcrição: 6:31 ተቈርዐ passou a ተቈርፀ, pelo impresso p.40/PDF57, linha 12, e pelo lema do aparato; a forma recebida não dava palavra no dicionário. 5:31: pontuação ። reposta. As duas tinham escapado da conferência integral. Total de 5-6: dezenove retificações.
+- Mudanças depois da comparação e das consultas: 5:6, 5:10, 5:16, 5:17, 6:4, 6:12, 6:24, 6:37 e 6:38; marcas [?] acrescentadas em 6:1, 6:21 e 6:31. Mantido contra o apoio, com nota: 5:14, 5:19, 5:22, 6:2, 6:3, 6:19 e 6:21.
+- Alinhamento em 1-4, depois de varrer as mesmas palavras ge’ez: 3:28 andam, 3:32 início do mês, 4:26 transgressão.
+- Resultado: capítulo 5 com 32 versículos e sete [?] em cinco; capítulo 6 com 38 e dezesseis [?] em catorze. Livro: 200 versículos e prólogo, 201 notas, 62 [?] em 54 versículos.
+- Verificação: gerador com seis capítulos; todo texto e nota no Markdown e no HTML; toda diferença da transcrição registrada; sem travessão. Captura visual do HTML não feita.
+- Arquivos: dados, análise, consultas, pendências e primeiro rascunho dos capítulos 5 e 6; jubileus-05.md, jubileus-06.md e jubileus-leitura.html regerados; dados e pendências de 3 e 4; retificações de 5 e 6; conferência da transcrição com acréscimo; [conferência da tradução](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-05-06-traducao-conferencia.md); GLOSSARIO.md; REVISAO-PENDENTE.md; PROGRESSO.md; LICOES.md, L054 e L055; CATALOGO.md.
+- Pendências: 62 dúvidas abertas; nomes e texto sem aprovação; próximo lote depende de Walber; balanço do livro só no fim.

@@ -470,3 +470,33 @@ Trinta e quatro linhas de nomes/termos, não aprovação onomástica: às trinta
 Enoh, ኤኖኅ, filho de Qayan, e Henok, ሄኖክ, filho de Yared: pessoas diferentes, com inicial e final diferentes na fonte, não uniformizados. Henos em 4:11 e Enos em 4:13 são a mesma pessoa em duas grafias do impresso, também não uniformizadas. Edni e Edna: pessoas/formas diferentes. Irmã do pai e irmã foram mantidas na genealogia contra a emenda irmão do apoio inglês; isso não aprova os parentescos historicamente. Noh é associado à consolação no próprio relato, nzz p.412/PDF464, sem etimologia ge’ez demonstrada do nome; Yared é associado à descida dos anjos, sem fazer de wrd etimologia do nome. Set é associado a suscitar outra semente, não uma etimologia ge’ez comprovada.
 
 Escolhas lexicais: nūḫ, prolongamento [de vida] [?] em 4:4, Leslau p.409/PDF461; não fugitivo por memória. Lāḥawa, lamentar, em 4:7, forma ይላሕዉ, Leslau p.312/PDF364, imagem aberta em 08/12/2026. A indicação anterior saḥw, consumindo-se [de pesar] [?], p.495/PDF547, nasceu de uma letra trocada na transcrição recebida e está retirada junto com a dúvida. Təzmədd, linhagens, em 4:18, forma ትዝምደ, verbete zmd, p.638/PDF690; gerações fica reservado a ትውልድ, como em 4:19. Subāʿēhōmu, a semana de seus jubileus [?] em 4:18: singular preservado, não ciclo de sete jubileus declarado certo. ʿĀlam, mundo [?] em 4:23, alternativas era/eternidade, p.61/PDF113. Maset, tarde, p.368/PDF420; saṭawa/tasaṭwa, aceitar, p.519/PDF571; nəway, instrumento, p.410/PDF462; ʾaḥadu, um/mesmo, p.12/PDF64; bahla, dizer, p.89/PDF141. As imagens foram abertas e as consultas/limites estão nos arquivos de trabalho. A expressão ʿagʷāla ʾamaḥəyāw, humanos, é literalmente prole da mãe dos vivos, p.11/PDF63; literal em nota, sentido idiomático no corpo. ʾAyḫ, dilúvio, p.49/PDF101.
+
+
+## Jubileus 5-6: propostas e escolhas de trabalho, 08/12/2026
+
+Três propostas novas de nomes e termos, pela regra única da seção de Jubileus 1. Não são aprovação onomástica.
+
+| Original | Transliteração de trabalho | Forma no texto | Primeira ocorrência | Evidência e sentido |
+|---|---|---|---|---|
+| ሲኦል | siʾol | Siol (Xeol) | 5:14 | CSCO510, capítulo 5; reino dos mortos; Leslau siʾol p.480/PDF532, imagem aberta: empréstimo do siríaco, aparentado ao hebraico šəʾol |
+| ሉባር | lubār | Lubar | 5:28 | CSCO510 p.34/PDF51; monte, um dos montes de Ararat; não encontrado na camada de texto do Leslau; o mesmo nome em 1QapGen 10:12, segundo CSCO511 p.36/PDF73 |
+| አራራት | ʾarārāt | Ararat | 5:28 | CSCO510 p.34/PDF51; região dos montes; não encontrado na camada de texto do Leslau |
+
+Escolhas lexicais, com as imagens dos verbetes abertas em 08/12/2026; a lista completa está em jubileus-05-consultas.json e jubileus-06-consultas.json:
+- ረዓይት: gigantes, 5:1, Leslau raʿāyi p.460/PDF512. ታቦት: arca, 5:21, p.570/PDF622; a mesma palavra serve à arca da aliança. መንበሕባሕት: comportas, 5:24, p.91/PDF143.
+- Culto em 6:1-3: ምሥዋዕ, altar; መሥዋዕት, sacrifício, p.538/PDF590; ጽንሐሕ, oferta queimada, p.560/PDF612; ቍርባን, oferta, como em 4:2. Animais e matérias de 6:2-3: ማሕስአ ጠሊ, cabrito, p.337/PDF389 e p.590/PDF642; ላህም, boi; በሐኵ, carneiro, p.91/PDF143, onde o dicionário dá também macho de gado e bode; በግዕ, ovelha; አጣሌ, cabritos; ፄው, sal, p.565/PDF617; መንጤጥ, rola, p.352/PDF404; እጓለ ርግብ, filhote de pomba; ስብሕ, gordura, p.525/PDF577.
+- Família sry, Leslau saraya p.515/PDF567: ይሰሪ, perdoar, 5:17; አስተስረየ, fazer expiação, 6:2 e 6:14.
+- ኀደገ, ḫadaga, Leslau p.258/PDF310: abandonar em 1:10; remitir em 5:17, onde o objeto são as transgressões. Variação por contexto.
+- Falta e erro, quatro famílias distintas: አበሳ, transgressão, e አበሰ, transgredir, Leslau ʾabasā p.5/PDF57; ኀጢአት, pecado; ጌጋይ, desvio, e ጌገየ, desviar-se, p.185/PDF237; ስሕተት, erro, e ስሕተ, errar. Em 4:26, አበሳ passou de pecado a transgressão em 08/12/2026.
+- ተዐደወ, taʿadawa, Leslau p.56/PDF108: ultrapassar, transgredir; com እም-, afastar-se de, em 5:13 e 5:19. ተዐድዎ: ultrapassagem, 6:31.
+- አማሰነ, ʾamāsana, Leslau p.366/PDF418: corromper. Variação: destruir quando o sujeito é a água do dilúvio e o objeto a terra, 6:4 e 6:16. A forma simples ማሰነ é estar corrompido, 5:3.
+- አንሶሰወ, ʾansosawa, Leslau p.517/PDF569: andar, 5:2 e 5:26; 3:28 alinhado em 08/12/2026, antes se arrastam. ዘይትሐወስ continua o que se move.
+- ነሥአ ገጸ: fazer acepção de pessoas, 5:16 e 5:19. Em 5:19 a expressão é favorável a Noh e ficou a mesma, para não suavizar a passagem; literal levantar o rosto, em nota.
+- ሠርቀ ወርኅ: início do mês [?], com a marca na primeira ocorrência de cada capítulo. 3:32 alinhado em 08/12/2026, antes nascer do mês. Sem ወርኅ, em 6:34 e 6:38: o início [do mês].
+- ወርኅ: mês; lua em 6:36, onde o objeto observado é a lua. Leslau warḫ p.617/PDF669.
+- ዓለም: eternidade; ለዓለም, para sempre; ዘለዓለም, eterno, eterna, em 2:33, 6:16 e 6:24; mundo em ኵሉ ፡ ዓለም, 5:25, como em 4:23.
+- ዘርእ: semente, também em 6:4, semente e colheita.
+- ተዝካር: memória, 6:23-29; ዝኩር: lembrado, 6:22. Leslau p.636/PDF688.
+- በዓል ፡ ዘሱባዔ: festa da semana [?], 6:17, singular conservado; በዓለ ፡ ሱባዔያት: festa das semanas, 6:21. ክልኤ ፡ ዕፅፈት: dupla [?], 6:21, família ʿṣf, p.75/PDF127, cabeçalho do verbete não visto.
+- ኩፋሌሁ ፡ ለመዋዕል: a divisão dos tempos, 6:35, como no prólogo; መክፈልት, partes, 6:23. Leslau kafala p.276/PDF328.
+- ቍሩጽ e ተቈርፀ: gravado, 5:14, 6:21 e 6:31. Leslau qʷaraṣa p.444/PDF496.

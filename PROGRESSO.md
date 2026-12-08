@@ -321,3 +321,10 @@ Pendente: conferência dos capítulos 5 e 6 recebidos antes de traduzir; 39 dúv
 Capítulos 5 e 6 recebidos conferidos inteiros contra CSCO510 p.28-42/PDF45-59, antes da tradução. Dezessete falhas em dezesseis versículos, cinco delas palavras puladas, corrigidas no texto ge’ez de trabalho e registradas. Dois erros do próprio impresso mantidos com nota: 5:23 e 6:18. Tradução não iniciada. Lição L053. Detalhes na [conferência dos capítulos 5-6](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-05-06-conferencia.md).
 
 Pendente: traduzir 5 e 6; 39 dúvidas; aprovação dos nomes e do texto; capítulos 7 a 50; balanço final.
+
+
+## Jubileus 5-6: tradução, 08/12/2026
+
+Capítulos 5 e 6 traduzidos em rascunho: 70 versículos e 70 notas, 23 marcas [?] em 19 versículos, sete no 5 e dezesseis no 6. Durante a tradução apareceram duas falhas da transcrição que a conferência não tinha pegado, 6:31 e 5:31; corrigidas e registradas, total de dezenove em 5-6. Alinhamento de vocabulário em 3:28, 3:32 e 4:26. Três propostas novas no glossário: Siol (Xeol), Lubar e Ararat. Com isso o lote 2-6 da F36 está traduzido. Livro: 200 versículos e prólogo, 201 notas, 62 marcas [?] em 54 versículos. Lições L054 e L055. Detalhes na [conferência da tradução](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-05-06-traducao-conferencia.md).
+
+Pendente: 62 dúvidas; aprovação dos nomes e do texto; decisão de Walber sobre o próximo lote, capítulos 7 em diante; balanço final do livro.
