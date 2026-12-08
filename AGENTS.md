@@ -100,6 +100,16 @@ Um arquivo Markdown por capítulo em 05-traducao/[corpus]/[NN-livro]/[livro]-[ca
 - Dúvida real sobre uma leitura ou um sentido: marque com [?] e explique em nota. Walber prefere uma dúvida visível a uma certeza inventada.
 - As edições modernas (Brill, Milik, García Martínez e Tigchelaar) têm direitos reservados. Use o texto original que elas editam e consulte o aparato; não copie a tradução inglesa nem as notas delas para o texto final.
 
+## Correção de transcrição recebida
+
+Instrução de Walber em 08/12/2026, F37 de DECISOES.md.
+
+- A forma da transcrição recebida só é trocada depois de quatro passos, nesta ordem: ampliar a página do impresso e comparar a letra com outras ocorrências da mesma letra na mesma página; ver se a palavra aparece como lema no aparato; procurar a forma recebida no dicionário da língua; anotar página e linha. Se restar dúvida, fica a forma recebida, com nota.
+- Forma rara, semelhança com um verso vizinho ou com outro nome parecido não são motivo de troca.
+- Quando uma dúvida [?] não fecha ou o dicionário só dá um sentido forçado, reabra a imagem do impresso antes de propor o sentido.
+- Capítulo em que aparecem três ou mais falhas do mesmo tipo é relido inteiro contra o impresso antes da tradução.
+- Toda troca fica registrada com a forma recebida, a forma de trabalho, a fonte e o motivo. Os arquivos recebidos em 01-fontes não mudam.
+
 ## Perguntas ao Walber
 
 Uma de cada vez, em múltipla escolha, com a sua recomendação e o motivo em uma linha. Registre a resposta em DECISOES.md no mesmo momento. Não acumule perguntas e não decida por ele o que DECISOES.md não cobre.

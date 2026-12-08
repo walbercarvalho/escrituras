@@ -364,4 +364,4 @@ Data: 08/12/2026. Em 1:8, ለስምዕ, para testemunho, tinha ficado sem tradu�
 
 Data: 08/12/2026. A mesma vogal da primeira ordem aparecia ora como a, ora como e: Qayen, Melalel, Betenos, Qetr e Iyerusalem, ao lado de Baraka e Barakel, onde a mesma ordem já estava como a. A regra aplicada está no início da seção de Jubileus 1 do GLOSSARIO.md: cada letra é lida pela sua ordem. Ao propor um nome novo, escrever primeiro a transliteração letra por letra e tirar dela a forma do texto. Limite: a regra uniformiza a escrita e não afirma a pronúncia antiga; os nomes seguem propostas até a aprovação de Walber.
 
-Referência: [conferência da revisão de 08/12/2026](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-01-04-revisao-0812-conferencia.md). Não altera regras gerais sem decisão de Walber.
+Referência: [conferência da revisão de 08/12/2026](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-01-04-revisao-0812-conferencia.md). O procedimento de L042, L044, L045, L046 e L047 virou regra geral em 08/12/2026, por decisão de Walber: seção Correção de transcrição recebida do AGENTS.md, F37. As demais lições não alteram regras gerais sem decisão dele.
