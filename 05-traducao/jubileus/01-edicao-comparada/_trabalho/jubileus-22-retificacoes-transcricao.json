@@ -1,0 +1,83 @@
+[
+  {
+    "unidade": "22:1",
+    "recebido": "በካልእ ፡ ዓመት ፡ በዘ",
+    "trabalho": "በካልእ ፡ ዓመት ፡ ውእቱ ፡ ዓመት ፡ በዘ",
+    "fonte": "CSCO510 p.119/PDF136, linha 9, ampliação; lema do aparato ዓመት² (om. 12)",
+    "motivo": "Palavras puladas: no segundo ano, aquele ano. O lema ዓመት² só existe porque a palavra aparece duas vezes no texto.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "22:4",
+    "recebido": "ግሥሓ",
+    "trabalho": "ፍሥሓ",
+    "fonte": "CSCO510 p.120/PDF137, linha 2, ampliação; lema do aparato ፍሥሓ (pr. ወ 12; ፍትሐ 9; ፍቱሐ 38)",
+    "motivo": "Primeira letra ፍ, igual à de ፍሬ na linha 4: alegria. A forma recebida não dá palavra.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "22:9",
+    "recebido": "ሣልስከ",
+    "trabalho": "ሣህልከ",
+    "fonte": "CSCO510 p.120/PDF137, linha 16, ampliação; lema do aparato ሣህልከ/ሰላምከ (tr.)",
+    "motivo": "Letras ህል: a tua clemência, a mesma palavra de 22:28. A forma recebida não dá palavra.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "22:13",
+    "recebido": "ድማኀ",
+    "trabalho": "ድማኅ",
+    "fonte": "CSCO510 p.121/PDF138, linha 15, ampliação a 12x; lema do aparato ድማኅ (ድማኀ 42)",
+    "motivo": "Última letra ኅ, com a perna dobrada igual à de ለኖኅ na mesma linha; a forma recebida é a do ms. 42.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "22:22",
+    "recebido": "ጣዖተ ።",
+    "trabalho": "ጣዖተ ፡",
+    "fonte": "CSCO510 p.123/PDF140, linha 14, ampliação",
+    "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "22:24",
+    "recebido": "ምድር ።",
+    "trabalho": "ምድር ፡",
+    "fonte": "CSCO510 p.124/PDF141, linha 6, ampliação",
+    "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "22:25",
+    "recebido": "፡ ወአኅለቀ",
+    "trabalho": "ወአኅለቀ",
+    "fonte": "CSCO510 p.124/PDF141, linhas 6-7, ampliação",
+    "motivo": "Pontuação: sinal a mais no início do versículo.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "22:28",
+    "recebido": "ነዋኀ",
+    "trabalho": "ነዋኅ",
+    "fonte": "CSCO510 p.124/PDF141, linha 15, ampliação a 12x; lema do aparato ነዋኅ (ነዋኀ 9 21 39 42 47 48 58)",
+    "motivo": "Última letra ኅ, com a perna dobrada; a forma recebida é a de sete manuscritos.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "22:30",
+    "recebido": "ምድር ።",
+    "trabalho": "ምድር ፡",
+    "fonte": "CSCO510 p.125/PDF142, linha 7, ampliação",
+    "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+  }
+]

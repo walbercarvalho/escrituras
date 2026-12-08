@@ -643,3 +643,30 @@ Capítulo 5: sete marcas [?] em cinco versículos. Capítulo 6: dezesseis marcas
 | 21:13 | Rewa; firmes e firme | [J21-N13](05-traducao/jubileus/01-edicao-comparada/jubileus-21.md#j21-n13) |
 | 21:19 | E o sangue | [J21-N19](05-traducao/jubileus/01-edicao-comparada/jubileus-21.md#j21-n19) |
 | 21:20 | Para o bem | [J21-N20](05-traducao/jubileus/01-edicao-comparada/jubileus-21.md#j21-n20) |
+
+## Jubileus 22-26, 08/12/2026
+
+23 marcas [?] em 20 versículos. Original integral, português, motivo e nota nos índices de [22](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-22-pendencias.json), [23](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-23-pendencias.json), [24](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-24-pendencias.json), [25](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-25-pendencias.json), [26](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-26-pendencias.json). As marcas cobrem leitura que o Leslau não fecha (23:13 sakahkah, 24:33 gravado, 26:22 fragrância), sentido em que dicionário e apoio divergem (23:13 ódio, 22:28 longa), construção ou expressão ambígua do ge’ez (22:5, 22:13, 22:28, 23:18, 23:21, 23:27, 24:23, 24:27, 25:15, 25:23, 26:15, 26:34), nome ou palavra de identificação incerta (24:19 Feranga, 25:19 tenda, 26:8 escarnece, 26:33 morada) e forma do texto sem verbo claro (25:14).
+
+| Unidade | Motivo | Nota |
+|---|---|---|
+| 22:5 | O que era bom | [J22-N05](05-traducao/jubileus/01-edicao-comparada/jubileus-22.md#j22-n05) |
+| 22:13 | Repouse sobre a cabeça | [J22-N13](05-traducao/jubileus/01-edicao-comparada/jubileus-22.md#j22-n13) |
+| 22:28 | Abençoou Yaaqob; longa | [J22-N28](05-traducao/jubileus/01-edicao-comparada/jubileus-22.md#j22-n28) |
+| 23:13 | Os males | [J23-N13](05-traducao/jubileus/01-edicao-comparada/jubileus-23.md#j23-n13) |
+| 23:18 | Semente de videira; por causa | [J23-N18](05-traducao/jubileus/01-edicao-comparada/jubileus-23.md#j23-n18) |
+| 23:21 | Serão chamados | [J23-N21](05-traducao/jubileus/01-edicao-comparada/jubileus-23.md#j23-n21) |
+| 23:27 | Dia após dias | [J23-N27](05-traducao/jubileus/01-edicao-comparada/jubileus-23.md#j23-n27) |
+| 24:19 | Feranga; Difícil | [J24-N19](05-traducao/jubileus/01-edicao-comparada/jubileus-24.md#j24-n19) |
+| 24:23 | O altar primeiro | [J24-N23](05-traducao/jubileus/01-edicao-comparada/jubileus-24.md#j24-n23) |
+| 24:27 | Sob opressão | [J24-N27](05-traducao/jubileus/01-edicao-comparada/jubileus-24.md#j24-n27) |
+| 24:33 | Gravado | [J24-N33](05-traducao/jubileus/01-edicao-comparada/jubileus-24.md#j24-n33) |
+| 25:14 | O espírito | [J25-N14](05-traducao/jubileus/01-edicao-comparada/jubileus-25.md#j25-n14) |
+| 25:15 | A ti abençoe | [J25-N15](05-traducao/jubileus/01-edicao-comparada/jubileus-25.md#j25-n15) |
+| 25:19 | Na tenda dela; o ventre | [J25-N19](05-traducao/jubileus/01-edicao-comparada/jubileus-25.md#j25-n19) |
+| 25:23 | Senhor do mundo; quem abençoa | [J25-N23](05-traducao/jubileus/01-edicao-comparada/jubileus-25.md#j25-n23) |
+| 26:8 | Liso; como quem escarnece | [J26-N08](05-traducao/jubileus/01-edicao-comparada/jubileus-26.md#j26-n08) |
+| 26:15 | Me fez achar | [J26-N15](05-traducao/jubileus/01-edicao-comparada/jubileus-26.md#j26-n15) |
+| 26:22 | Fragrância | [J26-N22](05-traducao/jubileus/01-edicao-comparada/jubileus-26.md#j26-n22) |
+| 26:33 | A tua morada | [J26-N33](05-traducao/jubileus/01-edicao-comparada/jubileus-26.md#j26-n33) |
+| 26:34 | Inteiramente para a morte | [J26-N34](05-traducao/jubileus/01-edicao-comparada/jubileus-26.md#j26-n34) |

@@ -425,3 +425,15 @@ Data: 08/12/2026. Em 17-21 o primeiro português ainda trouxe sentidos de outro 
 ### L066: Uma raiz, uma palavra; duas raízes, duas palavras
 
 Data: 08/12/2026. O primeiro português de 17-21 pôs fiel para መሀይምን e para ምእመን, de raízes distintas, e lenha e madeiras para o mesmo ዕፀው em versículos seguidos (21:12-14). Ficou crente e fiel, e madeiras em toda a passagem. Ao fechar cada capítulo, listar as palavras portuguesas de termos-chave com o ge’ez de cada ocorrência e ver se duas raízes caíram na mesma palavra ou uma raiz ficou com duas. Evidência: J17-N15 e J21-N12. Limite: variação por contexto continua possível, com registro no glossário (ዘርእ, ትምክሕት).
+
+### L067: Forma sem verbete leva à imagem, não à troca de letra
+
+Data: 08/12/2026. Em 24:33 (ወተቈርዐ) e 25:19 a forma recebida não fechava no Leslau, e a troca por letra vizinha (ፀ por ዐ, ወ por መ) daria palavra conhecida. A página do CSCO510, ampliada e comparada com outras ocorrências das mesmas letras, confirmou ዐ e መ. As formas ficaram, com [?] e nota. Antes de propor uma letra vizinha, reabrir a imagem; a falta do verbete não basta. Evidência: J24-N33, J25-N19 e a [conferência da transcrição](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-22-26-conferencia.md). Limite: a imagem decide a letra, não o sentido; os dois pontos continuam em REVISAO-PENDENTE.md.
+
+### L068: Conferir a contagem de versículos pelos números do impresso
+
+Data: 08/12/2026. A transcrição recebida do capítulo 26 tem 34 registros e o impresso 35 versículos: o texto de 26:33 estava no fim de 26:32, sem número. A conferência palavra por palavra não acusa isso, porque nenhuma palavra falta. No início de cada capítulo, comparar a lista de números da transcrição com os números da margem do impresso. A divisão do impresso vale no texto de trabalho, e a forma recebida fica guardada no dado do versículo separado. Evidência: J26-N32, jubileus-26-dados.json e a conferência da transcrição. Limite: a divisão de versículos é do editor, não do manuscrito.
+
+### L069: Página do dicionário se confere no cabeçalho da imagem
+
+Data: 08/12/2026. No Leslau, duas páginas do PDF trazem duas páginas impressas, e a conversão automática do número do PDF deu 637 por 636 e 132 por 131 nas consultas do capítulo 23. As páginas foram corrigidas antes da publicação. Ao registrar uma consulta, ler o número impresso no cabeçalho da imagem aberta, e não só calcular pelo deslocamento. Evidência: jubileus-23-consultas.json. Limite: o deslocamento PDF = impressa + 52 continua certo nas páginas simples.

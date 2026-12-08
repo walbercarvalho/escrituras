@@ -1,0 +1,47 @@
+[
+  {
+    "unidade": "23:15",
+    "recebido": "መዋዕሌሆሙ",
+    "trabalho": "መዋዕሊሆሙ",
+    "fonte": "CSCO510 p.128/PDF145, linha 6, ampliação a 14x; sem lema",
+    "motivo": "Terceira ordem ሊ, com o pé curto e sem o anel de ሌ; a mesma grafia de 23:9 e 23:27.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "23:19",
+    "recebido": "ኵነኔ ።",
+    "trabalho": "ኵነኔ ፡",
+    "fonte": "CSCO510 p.129/PDF146, linha 12, ampliação",
+    "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "23:23",
+    "recebido": "ኃጢኣኒሆሙ",
+    "trabalho": "ኃጥኣኒሆሙ",
+    "fonte": "CSCO510 p.130/PDF147, linha 8, ampliação a 14x; lema do aparato ኃጥአኒሆሙ (ኃጢአቶሙ 17)",
+    "motivo": "Segunda letra ጥ, igual à de ኃጥኣን na linha 15: os pecadores deles. A terceira letra (ኣ/አ) fica como recebida.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "23:29",
+    "recebido": "ይከውና ።",
+    "trabalho": "ይከውና ፡",
+    "fonte": "CSCO510 p.131/PDF148, linha 12, ampliação",
+    "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "23:31",
+    "recebido": "ያፈቅርዎ ።",
+    "trabalho": "ያፈቅርዎ ፡",
+    "fonte": "CSCO510 p.132/PDF149, linha 6, ampliação",
+    "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+  }
+]

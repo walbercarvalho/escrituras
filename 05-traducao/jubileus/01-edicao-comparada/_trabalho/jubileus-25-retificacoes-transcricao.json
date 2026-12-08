@@ -1,0 +1,47 @@
+[
+  {
+    "unidade": "25:1",
+    "recebido": "እኵይ",
+    "trabalho": "እኩይ",
+    "fonte": "CSCO510 p.138/PDF155, linha 13, ampliação; lema do aparato እኩይ (እኩያን 44 48 63)",
+    "motivo": "Segunda letra ኩ, sem o gancho de ኵ de ኵሉ na linha 12: mau.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "25:10",
+    "recebido": "ለዓለም ።",
+    "trabalho": "ለዓለም ፡",
+    "fonte": "CSCO510 p.140/PDF157, linha 10, ampliação",
+    "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "25:14",
+    "recebido": "ወውእቱ",
+    "trabalho": "ወውእተ",
+    "fonte": "CSCO510 p.141/PDF158, linha 4, ampliação a 12x; lema do aparato ውእተ (ውእቱ 39; ይእተ 21)",
+    "motivo": "Última letra ተ, sem o traço de ቱ: e naquele tempo, acusativo. A forma recebida é a do ms. 39.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "25:14",
+    "recebido": "ወትቤ ።",
+    "trabalho": "ወትቤ ፡",
+    "fonte": "CSCO510 p.141/PDF158, linha 6, ampliação",
+    "motivo": "Pontuação: divisor de palavra antes da fala de 25:15, como no impresso.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "25:18",
+    "recebido": "ቡሩክ",
+    "trabalho": "ቡሩከ",
+    "fonte": "CSCO510 p.142/PDF159, linha 1, ampliação a 10x; lema do aparato ቡሩከ² (ቡሩክ 9 17 58 63)",
+    "motivo": "Última letra ከ, igual à do primeiro ቡሩከ da mesma linha: acusativo. A forma recebida é a de quatro manuscritos.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "unidade": "26:6",
+    "recebido": "ይባርክ",
+    "trabalho": "ይባርከ",
+    "fonte": "CSCO510 p.144/PDF161, linha 5, ampliação a 12x; lema do aparato ይባርከ (-ርክ 9 42 47 58)",
+    "motivo": "Última letra ከ, igual à de ለአቡከ na linha 4: para que te abençoe. A forma recebida é a de quatro manuscritos.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "26:9",
+    "recebido": "ቃልየ ።",
+    "trabalho": "ቃልየ ፡",
+    "fonte": "CSCO510 p.144/PDF161, linha 13, ampliação",
+    "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "26:19",
+    "recebido": "አሥግርከ",
+    "trabalho": "አሥገርከ",
+    "fonte": "CSCO510 p.146/PDF163, linha 3, ampliação a 12x; lema do aparato አሥገርከ (+ ሊተ 63)",
+    "motivo": "Terceira letra ገ, de primeira ordem, como em አሥገርኩ de 26:13: caçaste.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "26:20",
+    "recebido": "ወበልዐ ፡ ሎቱ",
+    "trabalho": "ወበልዐ ፡ ወአብአ ፡ ሎቱ",
+    "fonte": "CSCO510 p.146/PDF163, linha 4, ampliação; lemas do aparato አብአ (አብእ 25, አምጽአ 44) e ሎቱ² (om. 17t)",
+    "motivo": "Palavra pulada: e comeu, e trouxe-lhe vinho.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "26:20",
+    "recebido": "ወሰትየ ።",
+    "trabalho": "ወሰትየ ፡",
+    "fonte": "CSCO510 p.146/PDF163, linha 4, ampliação",
+    "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "26:31",
+    "recebido": "ወአውስአ",
+    "trabalho": "ወአውሥአ",
+    "fonte": "CSCO510 p.148/PDF165, linha 2, ampliação a 10x; sem lema",
+    "motivo": "Terceira letra ሥ, igual à de ነሥአ na linha 1 e à de ወአውሥአ em 26:33: respondeu.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "26:32/26:33",
+    "recebido": "um registro 26:32 com o texto de 26:32 e 26:33",
+    "trabalho": "26:32 termina em ቃሎ ፡ ወበክየ ።; 26:33 começa em ወአውሥአ ፡ ይስሐቅ e vai até እምላዕሉ ፡",
+    "fonte": "CSCO510 p.148/PDF165, linha 8, ampliação: o número 26:33 está impresso entre ወበክየ ። e ወአውሥአ",
+    "motivo": "Divisão de versículo: a transcrição não traz o número 26:33; o texto de trabalho segue a numeração do impresso. Nenhuma palavra muda.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+  }
+]

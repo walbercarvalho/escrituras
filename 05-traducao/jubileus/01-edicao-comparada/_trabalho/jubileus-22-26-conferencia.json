@@ -1,0 +1,59 @@
+{
+  "data": "08/12/2026",
+  "pedido": "Sim, 22 a 26 (F41). Conferência integral antes da tradução, pela seção Correção de transcrição recebida do AGENTS.md (F37).",
+  "paginas": "CSCO510 p.119-148/PDF136-165",
+  "unidades": {
+    "22": 30,
+    "23": 32,
+    "24": 33,
+    "25": 23,
+    "26": 35
+  },
+  "falhas": 39,
+  "versiculos_corrigidos": 35,
+  "palavras_puladas": [
+    "22:1",
+    "24:2",
+    "24:20",
+    "26:20"
+  ],
+  "divisao_de_versiculo": {
+    "unidade": "26:32/26:33",
+    "recebido": "um registro 26:32 com o texto de 26:32 e 26:33",
+    "trabalho": "26:32 termina em ቃሎ ፡ ወበክየ ።; 26:33 começa em ወአውሥአ ፡ ይስሐቅ e vai até እምላዕሉ ፡",
+    "fonte": "CSCO510 p.148/PDF165, linha 8, ampliação: o número 26:33 está impresso entre ወበክየ ። e ወአውሥአ",
+    "motivo": "Divisão de versículo: a transcrição não traz o número 26:33; o texto de trabalho segue a numeração do impresso. Nenhuma palavra muda."
+  },
+  "pontuacao_ou_colchete": [
+    "22:22",
+    "22:24",
+    "22:25",
+    "22:30",
+    "23:19",
+    "23:29",
+    "23:31",
+    "24:7",
+    "24:11",
+    "24:17",
+    "24:20",
+    "24:23",
+    "24:30",
+    "24:32",
+    "25:10",
+    "25:14",
+    "26:9",
+    "26:20"
+  ],
+  "mantido_recebido_com_nota": [
+    "22:15 መስሌከ: o impresso traz መ, igual à transcrição; a forma esperada seria ምስሌከ (contigo). Fica a forma impressa; a tradução segue o sentido claro, com nota.",
+    "23:11 እምርስኦሙ: a ampliação a 24x indica ኦ, como na transcrição. Sem troca.",
+    "23:23 ኃጥኣኒሆሙ, 23:24 ኃጥኣን e 23:31 ለአምኣት: o escaneado não separa ኣ de አ. Fica a forma recebida.",
+    "25:13 e 25:15 እግዚኦ, 25:23 እግዚአ: o escaneado não separa ኦ de አ no fim da palavra; o aparato de 25:15 e 25:23 registra variantes que só diferem nessa letra. Fica a forma recebida.",
+    "26:18 ለአኅልፎ e os demais ኀ/ኅ dos capítulos 23, 25 e 26: o escaneado não separa as duas letras com segurança. Fica a forma recebida. No capítulo 22 a distinção foi visível a 12x e todos os outros ኀ/ኅ conferem.",
+    "26:23 ብዝኀ: confirmado pela lógica do aparato (ብዝኀ]ብዙኀ 9; ብዙኅ 12 44; ብዝኅ 58).",
+    "26:25 ወፂኦ: confirmado pela ampliação e pelo aparato (ወፂኦ]ወፂአ 25 63)."
+  ],
+  "colchetes_do_editor": [
+    "Não há trechos entre colchetes do editor nos capítulos 22 a 26."
+  ]
+}

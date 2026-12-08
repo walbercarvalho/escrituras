@@ -1,0 +1,481 @@
+{
+  "livro": "መጽሐፈ ኩፋሌ (Livro das Divisões; Jubileus)",
+  "capitulo": 24,
+  "data": "08/12/2026",
+  "estado": "rascunho",
+  "base_continua": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho",
+  "limites": "Primeiro português escrito do ge’ez de trabalho antes de abrir o apoio; preservado em jubileus-24-primeiro-rascunho.json. Apoio CSCO511 p.150-159/PDF187-196 comparado depois. Ajustes feitos depois da comparação ou das consultas estão declarados nas notas. Emendas e suplementos do apoio inglês não entraram no texto. Não é colação exaustiva dos manuscritos. Texto ge’ez do capítulo conferido inteiro contra o impresso CSCO510 em 08/12/2026, antes da tradução. Verbetes que não foram localizados no Leslau nesta sessão ficam marcados [?] e listados nas notas.",
+  "retificacoes_transcricao": [
+    {
+      "unidade": "24:2",
+      "recebido": "ወበዓመት ፡ ዘሱባዔ",
+      "trabalho": "ወበዓመት ፡ አሐዱ ፡ ዘሱባዔ",
+      "fonte": "CSCO510 p.132/PDF149, linha 12, ampliação; sem variante no aparato",
+      "motivo": "Palavra pulada: no primeiro ano da semana, como em 24:1.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "24:5",
+      "recebido": "ወመሐላ",
+      "trabalho": "ወመሐለ",
+      "fonte": "CSCO510 p.133/PDF150, linha 5, ampliação; sem lema",
+      "motivo": "Última letra ለ, sem a perna alongada de ላ: e jurou-lhe, verbo.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "24:6",
+      "recebido": "ለቅድመ",
+      "trabalho": "ለቅድመተ",
+      "fonte": "CSCO510 p.133/PDF150, linha 8, ampliação; lema do aparato ቅድመት (ቀዳሚተ 17)",
+      "motivo": "Letra pulada: ተ final, primogenitura.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "24:7",
+      "recebido": "እምዕበዩ ።",
+      "trabalho": "እምዕበዩ ፡",
+      "fonte": "CSCO510 p.133/PDF150, linha 9, ampliação",
+      "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "24:11",
+      "recebido": "ምድር ።",
+      "trabalho": "ምድር ፡",
+      "fonte": "CSCO510 p.134/PDF151, linha 5, ampliação",
+      "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "24:16",
+      "recebido": "ይፈንዎ",
+      "trabalho": "ደፈንዎ",
+      "fonte": "CSCO510 p.134/PDF151, linha 15, ampliação; lema do aparato ደፈንዎ (ይፈንዎ 39 47)",
+      "motivo": "Primeira letra ደ, igual à de ደቀ na linha 14: taparam-nos. A forma recebida é a de dois manuscritos.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "24:17",
+      "recebido": "ጌራሮን ።",
+      "trabalho": "ጌራሮን ፡",
+      "fonte": "CSCO510 p.135/PDF152, linha 4, ampliação",
+      "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "24:20",
+      "recebido": "ወኢተጋአዙ ፡ ወጸውዐ",
+      "trabalho": "ወኢተጋአዙ ፡ በእንቲአሁ ፡ ወጸውዐ",
+      "fonte": "CSCO510 p.135/PDF152, linha 13, ampliação; lema do aparato በእንቲአሁ (+ -ሰ 9 12 17 38 39 42 44 47 48c 58)",
+      "motivo": "Palavra pulada: por causa dele.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "24:20",
+      "recebido": "ምድር ።",
+      "trabalho": "ምድር ፡",
+      "fonte": "CSCO510 p.135/PDF152, linha 15, ampliação",
+      "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "24:21",
+      "recebido": "ኢዮቤለው",
+      "trabalho": "ኢዮቤሌው",
+      "fonte": "CSCO510 p.136/PDF153, linha 2, ampliação a 10x; sem lema",
+      "motivo": "Quarta letra ሌ, com o anel igual ao de ሌሊት na linha 3.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "24:23",
+      "recebido": "ምሥዋዕ",
+      "trabalho": "ምሥዋዐ",
+      "fonte": "CSCO510 p.136/PDF153, linha 7, ampliação; lema do aparato ምሥዋዐ (ምሥዋዕ ፡ በሀየ 12 38)",
+      "motivo": "Última letra ዐ, igual à de ወሦዐ na linha 8: acusativo, um altar.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "24:23",
+      "recebido": "አቡሁ ።",
+      "trabalho": "አቡሁ ፡",
+      "fonte": "CSCO510 p.136/PDF153, linha 9, ampliação",
+      "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "24:30",
+      "recebido": "ምድር ።",
+      "trabalho": "ምድር ፡",
+      "fonte": "CSCO510 p.137/PDF154, linha 11, ampliação",
+      "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "24:32",
+      "recebido": "የሐውር ።",
+      "trabalho": "የሐውር ፡",
+      "fonte": "CSCO510 p.138/PDF155, linha 4, ampliação",
+      "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+    }
+  ],
+  "termos_glossario": "Abemelek, Felsteem, Geraro, Geraron, Keteem, Keftur, Akozat, Fikol, Feranga[?] e os poços Difícil, Estreito e Largo propostos conforme o impresso; Edom como nome de Esaw (24:6), com nota; ancianidade (ልህቃን) e primazia (ቅድመት) distinguidas. Não é aprovação.",
+  "registros": [
+    {
+      "unidade": "24:1",
+      "geez": "ወኮነ ፡ እምድኅረ ፡ ሞተ ፡ አብርሃም ፡ ባረኮ ፡ እግዚአብሔር ፡ ለይስሐቅ ፡ ወልዱ ፡ ወተንሥአ ፡ እምኬብሮን ፡ ወሖረ ፡ ወኀደረ ፡ ኀበ ፡ ዐዘቅተ ፡ ራእይ ፡ በዓመት ፡ አሐዱ ፡ ዘሣልስ ፡ ሱባዔ ፡ ዘዝ ፡ ኢዩቤሌዉ ፡ ሰብዐተ ፡ ዓመተ ፡",
+      "portugues": "E aconteceu, depois que Abreham morreu, [que] Egziabher abençoou Yeshaq, seu filho; e ele levantou-se de Kebron, foi e habitou junto ao Poço da Visão, no ano um da terceira semana deste jubileu, sete anos.",
+      "nota_id": "J24-N01",
+      "nota_titulo": "Poço da Visão; as datas",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:1. ዐዘቅተ ፡ ራእይ: Poço da Visão, nome curto, como na LXX e no Gênesis etíope de Gn 25:11; o massorético tem o nome longo, Beer-Laai-Roi (CSCO511 p.150/PDF187). A data refere-se à ida de Yeshaq e os sete anos ao tempo em que morou junto ao poço; o CSCO511 reordena as palavras, e o português segue a ordem do ge’ez.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:2",
+      "geez": "ወበዓመት ፡ አሐዱ ፡ ዘሱባዔ ፡ ራብዕ ፡ አኀዘ ፡ ዐባር ፡ ውስተ ፡ ምድር ፡ ዘእንበለ ፡ ቀዳማዊ ፡ ዐባር ፡ ዘኮነ ፡ በመዋዕለ ፡ አብርሃም ።",
+      "geez_recebido": "ወበዓመት ፡ ዘሱባዔ ፡ ራብዕ ፡ አኀዘ ፡ ዐባር ፡ ውስተ ፡ ምድር ፡ ዘእንበለ ፡ ቀዳማዊ ፡ ዐባር ፡ ዘኮነ ፡ በመዋዕለ ፡ አብርሃም ።",
+      "portugues": "E no ano um da quarta semana começou fome na terra, além da primeira fome que houve nos dias de Abreham.",
+      "nota_id": "J24-N02",
+      "nota_titulo": "Começou fome",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:2. አኀዘ ፡ ዐባር: começou fome; Dillmann, Lexicon 767, dá incipere para o passo, e o CSCO511 p.150/PDF187 aceita prevaleceu, a fome tomou a terra. Transcrição corrigida contra o impresso: recebido ወበዓመት ፡ ዘሱባዔ, impresso ወበዓመት ፡ አሐዱ ፡ ዘሱባዔ; CSCO510 p.132/PDF149, linha 12, ampliação; sem variante no aparato. Palavra pulada: no primeiro ano da semana, como em 24:1.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:3",
+      "geez": "ወአብሰለ ፡ ያዕቆብ ፡ ተብሲለ ፡ ብርስን ፡ ወመጽአ ፡ ዔሳው ፡ እምሐቅል ፡ ርኁብ ፡ ወይቤሎ ፡ ለያዕቆብ ፡ እኁሁ ፡ ሀበኒ ፡ እምዝ ፡ ተብሲል ፡ ዘስርናይ ። ወይቤሎ ፡ ያዕቆብ ፡ አግብእ ፡ ሊተ ፡ ልህቃኒከ ፡ ዘቅድመ ፡ ልደት ፡ ወአነኒ ፡ እሁበከ ፡ ኅብስተ ፡ ወእምዝሂ ፡ ተብሲል ።",
+      "portugues": "E Yaaqob cozinhou um cozido de lentilha, e Esaw veio do campo faminto e disse a Yaaqob, seu irmão: Dá-me deste cozido de trigo. E Yaaqob disse-lhe: Entrega-me a tua ancianidade, a do primeiro nascimento, e eu te darei pão e também deste cozido.",
+      "nota_id": "J24-N03",
+      "nota_titulo": "Lentilha; trigo; ancianidade",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:3. ብርስን: lentilha (Leslau bərsən p.107/PDF159: lentil); Jubileus traz a palavra já em Gn 25:29, como o grupo b da LXX (CSCO511 p.150/PDF187). ተብሲል ፡ ዘስርናይ: cozido de trigo; desde Dillmann se explica por confusão grega entre de trigo e vermelho, e vermelho é o que explica o nome Edom em 24:6 (CSCO511 p.150/PDF187); o ge’ez diz trigo, e o português também. ልህቃን: ancianidade, a condição de mais velho (Leslau ləhqān p.309/PDF361: seniority), da raiz de ልህቀ, crescer, envelhecer; o primeiro português pôs primazia[?], que fica para ቅድመት de 24:6. As três marcas [?] foram retiradas. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:4",
+      "geez": "ወይቤ ፡ ዔሳው ፡ በልቡ ፡ አነ ፡ እመውት ፡ ለምንትዝ ፡ ቀዲመ ፡ ተወልዶ ፡ ወይቤሎ ፡ ለያዕቆብ ፡ ወሀብኩከ ።",
+      "portugues": "E Esaw disse no seu coração: Eu morrerei; para que [me serve] isto, o ter nascido primeiro? E disse a Yaaqob: Dei-ta.",
+      "nota_id": "J24-N04",
+      "nota_titulo": "O ter nascido primeiro",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:4. ቀዲመ ፡ ተወልዶ: o ter nascido primeiro. ወሀብኩከ: dei-ta, perfeito. CSCO511 p.150/PDF187: E disse a Yaaqob: Dei-ta não está em Gn 25:32; o ms. 38 omite o trecho por salto.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:5",
+      "geez": "ወይቤሎ ፡ ያዕቆብ ፡ መሐል ፡ ሊተ ፡ ዮም ፡ ወመሐለ ፡ ሎቱ ።",
+      "geez_recebido": "ወይቤሎ ፡ ያዕቆብ ፡ መሐል ፡ ሊተ ፡ ዮም ፡ ወመሐላ ፡ ሎቱ ።",
+      "portugues": "E Yaaqob disse-lhe: Jura-me hoje; e jurou-lhe.",
+      "nota_id": "J24-N05",
+      "nota_titulo": "Jurou",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:5. ወመሐለ: e jurou, retificado contra o impresso. Transcrição corrigida contra o impresso: recebido ወመሐላ, impresso ወመሐለ; CSCO510 p.133/PDF150, linha 5, ampliação; sem lema. Última letra ለ, sem a perna alongada de ላ: e jurou-lhe, verbo.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:6",
+      "geez": "ወወሀቦ ፡ ያዕቆብ ፡ ለእኁሁ ፡ ዔሳው ፡ ኅብስተ ፡ ወተብሲለ ፡ ወበልዐ ፡ እስከ ፡ ይጸግብ ፡ ወመነነ ፡ ዔሳው ፡ ቀዲመ ፡ ተወልዶ ፡ በእንተዝ ፡ ተሰምየ ፡ ስሙ ፡ ዔሳው ፡ ወኤዶም ፡ በእንተ ፡ ተብሲለ ፡ ስርናይ ፡ ዘወሀቦ ፡ ያዕቆብ ፡ ለቅድመተ ፡ ልደቱ ።",
+      "geez_recebido": "ወወሀቦ ፡ ያዕቆብ ፡ ለእኁሁ ፡ ዔሳው ፡ ኅብስተ ፡ ወተብሲለ ፡ ወበልዐ ፡ እስከ ፡ ይጸግብ ፡ ወመነነ ፡ ዔሳው ፡ ቀዲመ ፡ ተወልዶ ፡ በእንተዝ ፡ ተሰምየ ፡ ስሙ ፡ ዔሳው ፡ ወኤዶም ፡ በእንተ ፡ ተብሲለ ፡ ስርናይ ፡ ዘወሀቦ ፡ ያዕቆብ ፡ ለቅድመ ፡ ልደቱ ።",
+      "portugues": "E Yaaqob deu a seu irmão Esaw pão e cozido, e comeu até se saciar; e Esaw desprezou o ter nascido primeiro. Por isso o seu nome foi chamado Esaw e Edom, por causa do cozido de trigo que Yaaqob lhe deu pela primazia do seu nascimento.",
+      "nota_id": "J24-N06",
+      "nota_titulo": "Esaw e Edom",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:6. ኤዶም: Edom, aqui nome de Esaw; a mesma grafia designa em 2:7 e 8:21 o jardim e a região de Edom (Éden), e o glossário pede não identificar os dois sem nota. O nome vem do cozido: o original falava de vermelho, que o grego confundiu com trigo (ver 24:3). ዔሳው ፡ ወኤዶም: Esaw e Edom, com a conjunção da melhor leitura etíope; Gn 25:30 não a tem (CSCO511 p.150-151/PDF187-188). ለቅድመተ ፡ ልደቱ: pela primazia do seu nascimento; ቅድመት, primazia, distinta de ልህቃን, ancianidade (24:3). ለ de troca, mantida pelo CSCO511 p.151/PDF188 contra a emenda para በ. ለቅድመተ foi retificado contra o impresso. Transcrição corrigida contra o impresso: recebido ለቅድመ, impresso ለቅድመተ; CSCO510 p.133/PDF150, linha 8, ampliação; lema do aparato ቅድመት (ቀዳሚተ 17). Letra pulada: ተ final, primogenitura.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:7",
+      "geez": "ወልህቀ ፡ ያዕቆብ ፡ ወዔሳውሰ ፡ ተትሕተ ፡ እምዕበዩ ፡",
+      "geez_recebido": "ወልህቀ ፡ ያዕቆብ ፡ ወዔሳውሰ ፡ ተትሕተ ፡ እምዕበዩ ።",
+      "portugues": "E Yaaqob cresceu, e Esaw foi rebaixado da sua grandeza.",
+      "nota_id": "J24-N07",
+      "nota_titulo": "Cresceu; rebaixado",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:7. ወልህቀ ፡ ያዕቆብ: e Yaaqob cresceu, da raiz de ልህቃን de 24:3; o verbo fecha a cena da venda, e o CSCO511 p.151/PDF188 traduz became the older one. Fica cresceu, como em 24:14 e 24:20; a ligação com a ancianidade vai nesta nota. ተትሕተ: foi rebaixado (Leslau tatəḥta p.572/PDF624: be made low, be humiliated, be inferior). Transcrição corrigida contra o impresso: recebido እምዕበዩ ።, impresso እምዕበዩ ፡; CSCO510 p.133/PDF150, linha 9, ampliação. Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:8",
+      "geez": "ወኮነ ፡ ዐባር ፡ ዲበ ፡ ምድር ፡ ወመጽአ ፡ ይስሐቅ ፡ ይረድ ፡ ግብጽ ፡ በካልእ ፡ ዓመት ፡ ዘዝ ፡ ሱባዔ ፡ ወሖረ ፡ ኀበ ፡ ንጉሠ ፡ ፍልስጥኤም ፡ ጌራሮሃ ፡ ኀበ ፡ አቤሜሌክ ።",
+      "portugues": "E houve fome sobre a terra, e Yeshaq veio para descer a Gebts, no segundo ano desta semana; e foi ao rei dos Felsteem, a Geraro, a Abemelek.",
+      "nota_id": "J24-N08",
+      "nota_titulo": "Geraro",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:8. ጌራሮሃ: a Geraro, com o -ሃ de direção; em 24:17 e 24:19 o impresso traz ጌራሮን, Geraron. As duas formas ficam como impressas. A grafia com -o tem paralelo em Josefo e no ms. 75 da LXX (CSCO511 p.151/PDF188). ፍልስጥኤም: Felsteem (filisteus). አቤሜሌክ: Abemelek.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:9",
+      "geez": "ወአስተርአዮ ፡ እግዚአብሔር ፡ ወይቤሎ ፡ ኢትረድ ፡ ግብጽ ፡ ንበር ፡ ውስተ ፡ ምድር ፡ እንተ ፡ አነ ፡ እብለከ ፡ ወፍልስ ፡ ውስተ ፡ ይእቲ ፡ ምድር ፡ ወእሄሉ ፡ ምስሌከ ፡ ወእባርከከ ።",
+      "portugues": "E Egziabher apareceu-lhe e disse-lhe: Não desças a Gebts; habita na terra que eu te disser, e emigra para aquela terra, e estarei contigo e te abençoarei.",
+      "nota_id": "J24-N09",
+      "nota_titulo": "Emigra",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:9. ፍልስ: emigra (Leslau falasa p.160/PDF212: depart, emigrate, go over to); o texto base, Gn 26:3, é peregrina nessa terra (CSCO511 p.151/PDF188). A mesma palavra em 24:17.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:10",
+      "geez": "እስመ ፡ ለከ ፡ ወለዘርእከ ፡ እሁብ ፡ ዛተ ፡ ምድረ ፡ ኵላ ፡ ወአቀውም ፡ መሐላየ ፡ ዘመሐልኩ ፡ ለአብርሃም ፡ አቡከ ፡ ወአበዝኅ ፡ ዘርአከ ፡ ከመ ፡ ከዋክብተ ፡ ሰማይ ። ወእሁብ ፡ ለዘርእከ ፡ ኵላ ፡ ዛተ ፡ ምድረ ፡",
+      "portugues": "Pois a ti e à tua descendência darei toda esta terra, e confirmarei o meu juramento que jurei a Abreham, teu pai, e multiplicarei a tua descendência como as estrelas do céu; e darei à tua descendência toda esta terra.",
+      "nota_id": "J24-N10",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:10. Comparado com o apoio CSCO511 p.150-159/PDF187-196: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:11",
+      "geez": "ወይትባረኩ ፡ በዘርእከ ፡ ኵሎሙ ፡ አሕዛበ ፡ ምድር ፡ ህየንተ ፡ ሰምዐ ፡ አቡከ ፡ ቃለ ፡ ዚአየ ፡ ወዐቀበ ፡ ዑቃቤየ ፡ ወትእዛዛትየ ፡ ወሕገጊየ ፡ ወሥርዓትየ ፡ ወኪዳንየ ። ወይእዜኒ ፡ ስማዕ ፡ ቃልየ ፡ ወኅድር ፡ ውስተዛ ፡ ምድር ፡",
+      "geez_recebido": "ወይትባረኩ ፡ በዘርእከ ፡ ኵሎሙ ፡ አሕዛበ ፡ ምድር ፡ ህየንተ ፡ ሰምዐ ፡ አቡከ ፡ ቃለ ፡ ዚአየ ፡ ወዐቀበ ፡ ዑቃቤየ ፡ ወትእዛዛትየ ፡ ወሕገጊየ ፡ ወሥርዓትየ ፡ ወኪዳንየ ። ወይእዜኒ ፡ ስማዕ ፡ ቃልየ ፡ ወኅድር ፡ ውስተዛ ፡ ምድር ።",
+      "portugues": "E serão abençoadas na tua descendência todas as nações da terra, porque o teu pai ouviu a voz minha e guardou a minha guarda, os meus mandamentos, as minhas leis, a minha ordenação e a minha aliança. E agora ouve a minha voz e habita nesta terra.",
+      "nota_id": "J24-N11",
+      "nota_titulo": "A minha guarda",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:11. ዐቀበ ፡ ዑቃቤየ: guardou a minha guarda, figura do mesmo verbo, literal. ቃለ ፡ ዚአየ: a voz minha. Transcrição corrigida contra o impresso: recebido ምድር ።, impresso ምድር ፡; CSCO510 p.134/PDF151, linha 5, ampliação. Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:12",
+      "geez": "ወኀደረ ፡ ጌራሮሃ ፡ ሠለስተ ፡ ሱባዔ ፡ ዓመት ፡",
+      "portugues": "E habitou em Geraro três semanas de anos.",
+      "nota_id": "J24-N12",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:12. Comparado com o apoio CSCO511 p.150-159/PDF187-196: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:13",
+      "geez": "ወአዘዘ ፡ አቤሜሌክ ፡ በእንቲአሁ ፡ ወበእንተ ፡ ኵሉ ፡ ዘዚአሁ ፡ እንዘ ፡ ይብል ፡ ኵሉ ፡ ሰብእ ፡ ዘይለክፎ ፡ ወለኵሉ ፡ ዘዚአሁ ፡ ሞተ ፡ ይሙት ።",
+      "portugues": "E Abemelek deu ordem a respeito dele e a respeito de tudo o que [era] dele, dizendo: Todo humano que o tocar, ou a qualquer coisa sua, morrerá de morte.",
+      "nota_id": "J24-N13",
+      "nota_titulo": "Tocar",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:13. ዘይለክፎ: que o tocar. Onde Gn 26:11 fala de sua mulher, Jubileus tem tudo o que é dele; a esposa sai da cena de Gerar (CSCO511 p.152/PDF189). ሞተ ፡ ይሙት: morrerá de morte, infinitivo intensivo.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:14",
+      "geez": "ወልህቀ ፡ ይስሐቅ ፡ በፍልስጥኤም ፡ ወኮነ ፡ ሎቱ ፡ ጥሪት ፡ ብዙኅ ፡ አልህምት ፡ ወአባግዕ ፡ ወአግማል ፡ ወአእዱግ ፡ ወጥሪት ፡ ብዙኅ ፡",
+      "portugues": "E Yeshaq cresceu entre os Felsteem, e teve muitos bens: bois, ovelhas, camelos e jumentos, e muitos bens.",
+      "nota_id": "J24-N14",
+      "nota_titulo": "Cresceu; muitos bens",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:14. ወልህቀ: cresceu, prosperou; CSCO511 p.152/PDF189 dá o literal increased. O segundo ጥሪት ፡ ብዙኅ, muitos bens, talvez esteja no lugar da criadagem de Gn 26:14; o português guarda a repetição do ge’ez.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:15",
+      "geez": "ወዘርኡ ፡ በምድረ ፡ ፍልስጥኤም ። ወአዕረገ ፡ ምእተ ፡ ሰዊተ ፡ ወዐብየ ፡ ይስሐቅ ፡ ፈድፋደ ፡ ወቀንኡ ፡ ላዕሌሁ ፡ ፍልስጥኤም ፡",
+      "portugues": "E semearam na terra dos Felsteem, e fez subir cem espigas; e Yeshaq tornou-se muito grande, e os Felsteem tiveram inveja dele.",
+      "nota_id": "J24-N15",
+      "nota_titulo": "Cem espigas",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:15. ወዘርኡ: e semearam, plural, a leitura mais difícil e mais bem atestada (CSCO511 p.152/PDF189); o latim e Gn 26:12 têm o singular. ወአዕረገ: e fez subir, masculino singular; o sujeito é Yeshaq, e o [a terra] do primeiro português, que não concorda com o verbo, foi retirado. ምእተ ፡ ሰዊተ: cem espigas (Leslau śawit p.539/PDF591: ear of corn, mature grain); o hebraico de Gn 26:12 tem cem medidas, e a LXX leu cevada, que o etíope segue (CSCO511 p.153/PDF190). O colchete [medidas de] e as marcas [?] foram retirados. ቀንኡ: tiveram inveja (Leslau qanʾa p.433/PDF485: be envious, be jealous). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:16",
+      "geez": "ወኵሎ ፡ ዐዘቃተ ፡ ዘከረዩ ፡ ደቀ ፡ አብርሃም ፡ በሕይወተ ፡ አብርሃም ፡ ደፈንዎ ፡ ፍልስጥኤም ፡ እምድኅረ ፡ ሞተ ፡ አብርሃም ፡ ወመልእዎ ፡ መሬተ ።",
+      "geez_recebido": "ወኵሎ ፡ ዐዘቃተ ፡ ዘከረዩ ፡ ደቀ ፡ አብርሃም ፡ በሕይወተ ፡ አብርሃም ፡ ይፈንዎ ፡ ፍልስጥኤም ፡ እምድኅረ ፡ ሞተ ፡ አብርሃም ፡ ወመልእዎ ፡ መሬተ ።",
+      "portugues": "E todos os poços que os criados de Abreham cavaram em vida de Abreham, os Felsteem taparam-nos depois que Abreham morreu, e encheram-nos de terra.",
+      "nota_id": "J24-N16",
+      "nota_titulo": "Criados; taparam",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:16. ደቅ: criados (Leslau daqq p.140/PDF192: little ones, children, servants). ደፈንዎ: taparam-nos, retificado contra o impresso. Transcrição corrigida contra o impresso: recebido ይፈንዎ, impresso ደፈንዎ; CSCO510 p.134/PDF151, linha 15, ampliação; lema do aparato ደፈንዎ (ይፈንዎ 39 47). Primeira letra ደ, igual à de ደቀ na linha 14: taparam-nos. A forma recebida é a de dois manuscritos.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:17",
+      "geez": "ወይቤሎ ፡ አቤሜሌክ ፡ ለይስሐቅ ፡ ሖር ፡ እምኀቤነ ፡ እስመ ፡ ዐበይከ ፡ ፈድፋደ ፡ እምኔነ ። ወሖረ ፡ ይስሐቅ ፡ በአሐዱ ፡ ዓመት ፡ ዘሱባዔ ፡ ሳብዕ ፡ እምህየ ፡ ወፈለሰ ፡ ውስተ ፡ ቈላተ ፡ ጌራሮን ፡",
+      "geez_recebido": "ወይቤሎ ፡ አቤሜሌክ ፡ ለይስሐቅ ፡ ሖር ፡ እምኀቤነ ፡ እስመ ፡ ዐበይከ ፡ ፈድፋደ ፡ እምኔነ ። ወሖረ ፡ ይስሐቅ ፡ በአሐዱ ፡ ዓመት ፡ ዘሱባዔ ፡ ሳብዕ ፡ እምህየ ፡ ወፈለሰ ፡ ውስተ ፡ ቈላተ ፡ ጌራሮን ።",
+      "portugues": "E Abemelek disse a Yeshaq: Vai-te de junto de nós, pois te tornaste muito maior do que nós. E Yeshaq foi-se dali no ano um da sétima semana, e emigrou para os vales de Geraron.",
+      "nota_id": "J24-N17",
+      "nota_titulo": "Geraron",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:17. ጌራሮን: Geraron, grafia de 24:17 e 24:19; em 24:8 e 24:12, ጌራሮ. ቈላት: vales, plural em todos os manuscritos, como só o Gênesis etíope (CSCO511 p.153/PDF190). Transcrição corrigida contra o impresso: recebido ጌራሮን ።, impresso ጌራሮን ፡; CSCO510 p.135/PDF152, linha 4, ampliação. Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:18",
+      "geez": "ወተመዪጦሙ ፡ ከረዩ ፡ ዐዘቃተ ፡ ዘማያት ፡ ዘከረዩ ፡ ደቀ ፡ አብርሃም ፡ አቡሁ ። ወደፈንዎ ፡ ፍልስጥኤም ፡ እምድኅረ ፡ ሞተ ፡ አብርሃም ፡ አቡሁ ። ወጸውዖን ፡ አስማቲሆን ፡ ዘሰመዮን ፡ አብርሃም ፡ አቡሁ ።",
+      "portugues": "E, tendo voltado, cavaram os poços de águas que os criados de Abreham, seu pai, cavaram e [que] os Felsteem taparam depois que Abreham, seu pai, morreu; e chamou-lhes os seus nomes [com] que Abreham, seu pai, os chamara.",
+      "nota_id": "J24-N18",
+      "nota_titulo": "Tendo voltado",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:18. ወተመዪጦሙ ፡ ከረዩ: tendo voltado, cavaram, isto é, cavaram de novo, como o hebraico (CSCO511 p.153/PDF190). አስማቲሆን: os nomes deles, com sufixo; o primeiro português o deixou de fora, e volta como os seus nomes. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:19",
+      "geez": "ወከረዩ ፡ ደቀ ፡ ይስሐቅ ፡ ዐዘቃተ ፡ በፍራንጋ ፡ ወረከቡ ፡ ማየ ፡ ሕያወ ፡ ወተጋአዙ ፡ ኖሎተ ፡ ጌራሮን ፡ ምስለ ፡ ኖሎተ ፡ ይስሐቅ ፡ እንዘ ፡ ይብሉ ፡ ዘዚአነ ፡ ዝማይ ። ወጸውዖ ፡ ይስሐቅ ፡ ስሞ ፡ ለውእቱ ፡ ዐዘቅት ፡ ዕጹብ ፡ እስመ ፡ ተዐጸቡ ፡ ምስሌነ ።",
+      "portugues": "E os criados de Yeshaq cavaram poços em Feranga[?] e acharam água viva; e os pastores de Geraron disputaram com os pastores de Yeshaq, dizendo: Esta água [é] nossa. E Yeshaq chamou o nome daquele poço Difícil, pois foram difíceis conosco.",
+      "nota_id": "J24-N19",
+      "nota_titulo": "Feranga; Difícil",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:19. በፍራንጋ: em Feranga[?]. O impresso traz mesmo በፍራንጋ (CSCO510 p.135/PDF152, conferido na leitura do apoio); o aparato registra ፋንጋ e ፍንጋ. O Leslau cita Jub 24:19 sob fəngā, ፍንጋ, com decayed, spoiled, fetid, e diz que Charles traduz valley (p.162/PDF214); não confirma nome de lugar. CSCO511 p.153/PDF190 traduz in the wadi, sem nota. Hipótese não confirmada no dicionário: empréstimo do grego φάραγγα, ravina, a palavra da LXX em Gn 26:17 e 26:19. Fica a transliteração com [?]. ተጋአዙ: disputaram (Leslau tagāʾaza p.174/PDF226: quarrel, dispute with one another). ዕጹብ ... ተዐጸቡ: Difícil ... foram difíceis, a mesma raiz (Leslau ʿəṣub e taʿaṣaba p.74/PDF126: hard, difficult; com sufixo, be hard for); o primeiro português pôs duros e perdeu o jogo, restituído. O massorético tem Eseq, contenda. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:20",
+      "geez": "ወከረዩ ፡ ዐዘቅተ ፡ ካልአ ፡ ወተበአሱ ፡ በእንቲአሁኒ ፡ ወጸውዐ ፡ ስሞ ፡ ጸባብ ፡ ወአንሥአ ፡ ወከረዩ ፡ ዐዘቅተ ፡ ካልአ ፡ ወኢተጋአዙ ፡ በእንቲአሁ ፡ ወጸውዐ ፡ ስሞ ፡ ስፉሕ ፡ ወይቤ ፡ ይስሐቅ ፡ ይእዜ ፡ አስፍሐ ፡ ለነ ፡ እግዚአብሔር ፡ ወልህቅነ ፡ ዲበ ፡ ምድር ፡",
+      "geez_recebido": "ወከረዩ ፡ ዐዘቅተ ፡ ካልአ ፡ ወተበአሱ ፡ በእንቲአሁኒ ፡ ወጸውዐ ፡ ስሞ ፡ ጸባብ ፡ ወአንሥአ ፡ ወከረዩ ፡ ዐዘቅተ ፡ ካልአ ፡ ወኢተጋአዙ ፡ ወጸውዐ ፡ ስሞ ፡ ስፉሕ ፡ ወይቤ ፡ ይስሐቅ ፡ ይእዜ ፡ አስፍሐ ፡ ለነ ፡ እግዚአብሔር ፡ ወልህቅነ ፡ ዲበ ፡ ምድር ።",
+      "portugues": "E cavaram outro poço, e contenderam também por ele; e chamou o seu nome Estreito. E partiu, e cavaram outro poço, e não disputaram por ele; e chamou o seu nome Largo. E Yeshaq disse: Agora Egziabher alargou para nós, e crescemos sobre a terra.",
+      "nota_id": "J24-N20",
+      "nota_titulo": "Estreito; Largo; partiu",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:20. ጸባብ: Estreito (Leslau ṣabib, feminino ṣabbāb, p.545/PDF597: narrow); a forma ጸባብ não está impressa como lema. Charles emendou para Inimizade, o nome bíblico (Sitna), e o CSCO511 p.154/PDF191 mantém ጸባብ. ስፉሕ: Largo, adjetivo, coerente com ዕጹብ e ጸባብ. ወአንሥአ: e partiu; Dillmann, Lexicon 637, dá castra movere, proficisci (CSCO511 p.154/PDF191); a marca [?] foi retirada. Muitos manuscritos acrescentam dali. ልህቅነ: crescemos. በእንቲአሁ foi restituído e a pontuação ajustada contra o impresso. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ወኢተጋአዙ ፡ ወጸውዐ, impresso ወኢተጋአዙ ፡ በእንቲአሁ ፡ ወጸውዐ; CSCO510 p.135/PDF152, linha 13, ampliação; lema do aparato በእንቲአሁ (+ -ሰ 9 12 17 38 39 42 44 47 48c 58). Palavra pulada: por causa dele. Transcrição corrigida contra o impresso: recebido ምድር ።, impresso ምድር ፡; CSCO510 p.135/PDF152, linha 15, ampliação. Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:21",
+      "geez": "ወዐርገ ፡ እምህየ ፡ ውስተ ፡ ዐዘቅተ ፡ መሐላ ፡ በቀዳሚ ፡ ዓመት ፡ ዘሱባዔ ፡ ቀዳሚ ፡ በራብዕ ፡ ወአርብዓ ፡ ኢዮቤሌው ፡",
+      "geez_recebido": "ወዐርገ ፡ እምህየ ፡ ውስተ ፡ ዐዘቅተ ፡ መሐላ ፡ በቀዳሚ ፡ ዓመት ፡ ዘሱባዔ ፡ ቀዳሚ ፡ በራብዕ ፡ ወአርብዓ ፡ ኢዮቤለው ፡",
+      "portugues": "E subiu dali ao Poço do Juramento, no primeiro ano da primeira semana, no quadragésimo quarto jubileu.",
+      "nota_id": "J24-N21",
+      "nota_titulo": "Jubileu",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:21. ኢዮቤሌው: retificado contra o impresso. Transcrição corrigida contra o impresso: recebido ኢዮቤለው, impresso ኢዮቤሌው; CSCO510 p.136/PDF153, linha 2, ampliação a 10x; sem lema. Quarta letra ሌ, com o anel igual ao de ሌሊት na linha 3.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:22",
+      "geez": "ወአስተርአዮ ፡ እግዚአብሔር ፡ በይእቲ ፡ ሌሊት ፡ በሠርቀ ፡ ቀዳሚ ፡ ወርኅ ፡ ወይቤሎ ፡ አነ ፡ ውእቱ ፡ አምላከ ፡ አብርሃም ፡ አቡከ ፡ ኢትፍራህ ፡ እስመ ፡ አነ ፡ ምስሌከ ፡ ሀለውኩ ፡ ወእባርከከ ፡ ወአብዝኆ ፡ አበዝኅ ፡ ዘርአከ ፡ ከመ ፡ ኆፃ ፡ ምድር ፡ በእንተ ፡ አብርሃም ፡ ቍልዔየ ።",
+      "portugues": "E Egziabher apareceu-lhe naquela noite, no início do primeiro mês, e disse-lhe: Eu sou o Amlak de Abreham, teu pai; não temas, pois eu estou contigo, e te abençoarei, e multiplicando multiplicarei a tua descendência como a areia da terra, por causa de Abreham, meu servo.",
+      "nota_id": "J24-N22",
+      "nota_titulo": "Multiplicando multiplicarei",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:22. ወአብዝኆ ፡ አበዝኅ: multiplicando multiplicarei, infinitivo intensivo, próprio do etíope de Jubileus (CSCO511 p.155/PDF192). ኆፃ ፡ ምድር: areia da terra; vários manuscritos têm mar. ቍልዔ: servo (Leslau qʷəlʿe p.426/PDF478: youth, boy, servant).",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:23",
+      "geez": "ወሐነጸ ፡ ህየ ፡ ምሥዋዐ ፡ ዘቀዳሚ ፡ ዘሐነጸ ፡ አብርሃም ፡ አቡሁ ። ወጸውዐ ፡ በስመ ፡ እግዚአብሔር ። ወሦዐ ፡ መሥዋዕተ ፡ ለአምላከ ፡ አብርሃም ፡ አቡሁ ፡",
+      "geez_recebido": "ወሐነጸ ፡ ህየ ፡ ምሥዋዕ ፡ ዘቀዳሚ ፡ ዘሐነጸ ፡ አብርሃም ፡ አቡሁ ። ወጸውዐ ፡ በስመ ፡ እግዚአብሔር ። ወሦዐ ፡ መሥዋዕተ ፡ ለአምላከ ፡ አብርሃም ፡ አቡሁ ።",
+      "portugues": "E edificou ali um altar, o primeiro[?] que Abreham, seu pai, edificara; e invocou pelo nome de Egziabher, e ofereceu sacrifício ao Amlak de Abreham, seu pai.",
+      "nota_id": "J24-N23",
+      "nota_titulo": "O altar primeiro",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:23. ምሥዋዐ ፡ ዘቀዳሚ ፡ ዘሐነጸ: um altar, o primeiro[?] que Abreham edificara. O CSCO511 p.155/PDF192 lê o altar que Abraham tinha edificado antes: Yeshaq reconstrói o altar de Abreham. As duas leituras ficam. ምሥዋዐ foi retificado contra o impresso. Transcrição corrigida contra o impresso: recebido ምሥዋዕ, impresso ምሥዋዐ; CSCO510 p.136/PDF153, linha 7, ampliação; lema do aparato ምሥዋዐ (ምሥዋዕ ፡ በሀየ 12 38). Última letra ዐ, igual à de ወሦዐ na linha 8: acusativo, um altar. Transcrição corrigida contra o impresso: recebido አቡሁ ።, impresso አቡሁ ፡; CSCO510 p.136/PDF153, linha 9, ampliação. Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:24",
+      "geez": "ወከረዩ ፡ ዐዘቅተ ፡ ወረከቡ ፡ ማየ ፡ ሕያወ ፡",
+      "portugues": "E cavaram um poço e acharam água viva.",
+      "nota_id": "J24-N24",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:24. Comparado com o apoio CSCO511 p.150-159/PDF187-196: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:25",
+      "geez": "ወደቀ ፡ ይስሐቅኒ ፡ ከረዩ ፡ ዐዘቅተ ፡ ካልአ ፡ ወኢረከቡ ፡ ማየ ። ወሖሩ ፡ ወነገርዎ ፡ ለይስሐቅ ፡ ከመ ፡ ኢረከቡ ፡ ማየ ፡ ወይቤ ፡ ይስሐቅ ፡ መሐልኩ ፡ በዛቲ ፡ ዕለት ፡ ለፍልስጥኤም ፡ ወኮነ ፡ ለነ ፡ ዝንቱ ፡ ነገር ፡",
+      "portugues": "E os criados de Yeshaq também cavaram outro poço e não acharam água. E foram e contaram a Yeshaq que não acharam água; e Yeshaq disse: Jurei neste dia aos Felsteem, e aconteceu-nos esta coisa.",
+      "nota_id": "J24-N25",
+      "nota_titulo": "Jurei neste dia",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:25. ወደቀ ፡ ይስሐቅኒ: os criados de Yeshaq também. ወኢረከቡ ፡ ማየ: não acharam água, como a LXX e o Gênesis etíope em Gn 26:32 (CSCO511 p.155-156/PDF192-193).",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:26",
+      "geez": "ወጸውዐ ፡ ስሞ ፡ ለውእቱ ፡ መካን ፡ ዐዘቅተ ፡ መሐላ ፡ እስመ ፡ በህየ ፡ መሐለ ፡ ለአቤሜሌክ ፡ ወለአኮዘት ፡ ካልኡ ፡ ሎቱ ፡ ወለፊኮል ፡ ዐቃቢሁ ፡",
+      "portugues": "E chamou o nome daquele lugar Poço do Juramento, pois ali jurou a Abemelek, e a Akozat, companheiro dele, e a Fikol, seu guarda.",
+      "nota_id": "J24-N26",
+      "nota_titulo": "Akozat; Fikol, seu guarda",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:26. አኮዘት: Akozat (Aussate). ፊኮል: Fikol (Ficol). ዐቃቢ: guarda (Leslau ʿaqqābi p.66/PDF118: guardian, guard, keeper). Charles corrigiu para chefe do seu exército, como Gn 26:26 e o latim; o CSCO511 p.156/PDF193 mantém guarda.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:27",
+      "geez": "ወአእመረ ፡ ይስሐቅ ፡ በይእቲ ፡ ዕለት ፡ ከመ ፡ በግፉዕ ፡ መሐለ ፡ ሎሙ ፡ ለገቢር ፡ ምስሌሆሙ ፡ ሰላመ ።",
+      "portugues": "E Yeshaq soube naquele dia que jurara a eles sob opressão[?], para fazer paz com eles.",
+      "nota_id": "J24-N27",
+      "nota_titulo": "Sob opressão",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:27. በግፉዕ: sob opressão[?]. ግፉዕ é particípio, oprimido (Leslau gəfuʿ p.183/PDF235: oppressed, who is suffering wrong; ba-gəfʿ, unjustly). Dez manuscritos leem ግፍዕ, opressão (CSCO511 p.156/PDF193). O sentido pode ser sob coação ou injustamente; fica a marca.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:28",
+      "geez": "ወረገሞሙ ፡ ይስሐቅ ፡ በይእቲ ፡ ዕለት ፡ ለፍልስጥኤም ፡ ወይቤ ፡ ርጉም ፡ ፍልስጥኤም ፡ ለዕለተ ፡ መዓት ፡ ወቍጥዓ ፡ እማእከለ ፡ ኵሉ ፡ አሕዛብ ። የሀቦ ፡ እግዚአብሔር ፡ ለዝንጓጔ ፡ ወለመርገም ፡ ወለመዓት ፡ ወቍጥዓ ፡ በእደ ፡ ኃጥኣን ፡ አሕዛብ ፡ ወውስተ ፡ እደ ፡ ኬጥኤም ፡",
+      "portugues": "E Yeshaq amaldiçoou naquele dia os Felsteem, e disse: Maldito [seja] Felsteem para o dia da ira e da cólera, do meio de todas as nações; Egziabher o entregue ao escárnio, à maldição, à ira e à cólera, na mão das nações pecadoras e na mão dos Keteem.",
+      "nota_id": "J24-N28",
+      "nota_titulo": "Escárnio; Keteem",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:28. ዝንጓጔ: escárnio (Leslau zangʷāgʷe p.640/PDF692: derision, mockery, scorn, reproach); a marca [?] foi retirada. ቍጥዓ: cólera (Leslau qʷəṭṭəʿā p.453/PDF505). በእደ: na mão, singular, como na frase seguinte; o primeiro português pôs mãos e mão para a mesma forma, unificado. ኬጥኤም: Keteem, os Kittim, não os hititas (CSCO511 p.157/PDF194). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:29",
+      "geez": "ወዘአምሠጠ ፡ እምሰይፈ ፡ ፀር ፡ ወእምነ ፡ ኬጥኤም ፡ ይሠርዎሙ ፡ ሕዝብ ፡ ጻድቅ ፡ በኵነኔ ፡ እምታሕተ ፡ ሰማይ ፡ እስመ ፡ ፀረ ፡ ወጸላእተ ፡ ይከውኑ ፡ ለውሉድየ ፡ በመዋዕሊሆሙ ፡ በዲበ ፡ ምድር ፡",
+      "portugues": "E quem escapar da espada do inimigo e dos Keteem, o povo justo os arrancará em julgamento de debaixo do céu; pois serão inimigos e adversários para os meus filhos, nos seus dias sobre a terra.",
+      "nota_id": "J24-N29",
+      "nota_titulo": "Escapar; os arrancará",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:29. አምሠጠ: escapar (Leslau ʾamśaṭa p.369/PDF421). ይሠርዎሙ: os arrancará; a grafia serve também ao desejo, que os arranque, leitura do CSCO511 p.157/PDF194, coerente com maldito [seja] e o entregue de 24:28. O latim omite o trecho entre os dois Kittim.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:30",
+      "geez": "ወአልቦ ፡ ተኀድጎ ፡ ሎሙ ፡ ተረፈ ፡ ወዘይድኅን ፡ አመ ፡ ዕለተ ፡ መዓተ ፡ ኵነኔ ። እስመ ፡ ለሐጕል ፡ ወለሥራዌ ፡ ወለሰስሎ ፡ እምድር ፡ ኵሉ ፡ ዘርአ ፡ ፍልስጥኤም ፡ ወአልቦ ፡ እንከ ፡ ለኵሉ ፡ ክፍቱር ፡ ምንተኒ ፡ ስመ ፡ ዘተረፈ ፡ ወዘርአ ፡ በላዕለ ፡ ምድር ፡",
+      "geez_recebido": "ወአልቦ ፡ ተኀድጎ ፡ ሎሙ ፡ ተረፈ ፡ ወዘይድኅን ፡ አመ ፡ ዕለተ ፡ መዓተ ፡ ኵነኔ ። እስመ ፡ ለሐጕል ፡ ወለሥራዌ ፡ ወለሰስሎ ፡ እምድር ፡ ኵሉ ፡ ዘርአ ፡ ፍልስጥኤም ፡ ወአልቦ ፡ እንከ ፡ ለኵሉ ፡ ክፍቱር ፡ ምንተኒ ፡ ስመ ፡ ዘተረፈ ፡ ወዘርአ ፡ በላዕለ ፡ ምድር ።",
+      "portugues": "E não lhes será deixado resto nem quem escape no dia da ira do julgamento; pois para a perdição, para o arrancamento e para a remoção da terra [é] toda a descendência dos Felsteem; e não haverá mais para todo Keftur nome algum que reste, nem descendência sobre a terra.",
+      "nota_id": "J24-N30",
+      "nota_titulo": "Keftur",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:30. ክፍቱር: Keftur (Caftor, Am 9:7), terra de origem dos Felsteem, em paralelo com Felsteem na frase anterior. Charles emendou ኵሉ para እሉ, estes; o CSCO511 p.157/PDF194 rejeita a emenda. A marca [?] foi retirada. A pontuação ። foi trocada por ፡ contra o impresso. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ምድር ።, impresso ምድር ፡; CSCO510 p.137/PDF154, linha 11, ampliação. Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:31",
+      "geez": "እስመ ፡ እመኒ ፡ እስከ ፡ ሰማይ ፡ ዐርገ ፡ እምህየ ፡ ይወርድ ፡ ወእመኒ ፡ ጸንዐ ፡ ውስተ ፡ ምድር ፡ እምህየ ፡ ይትመላሕ ፡ ወእመኒ ፡ ተኀብአ ፡ ማእከለ ፡ አሕዛብ ፡ እምህየ ፡ ይሤሮ ፡ ወእመኒ ፡ ወረደ ፡ ውስተ ፡ ሲኦል ፡ በህየ ፡ ይበዝኅ ፡ ኵነኔሁ ። ወአልቦ ፡ ሎቱ ፡ በህየ ፡ ምንተኒ ፡ ሰላመ ፡",
+      "portugues": "Pois ainda que suba até o céu, dali descerá; e ainda que se firme na terra, dali será arrancado; e ainda que se esconda no meio das nações, dali o arrancará; e ainda que desça ao Siol, ali o seu julgamento se multiplicará, e não haverá para ele ali paz alguma.",
+      "nota_id": "J24-N31",
+      "nota_titulo": "Se multiplicará",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:31. ይበዝኅ: se multiplicará, a raiz de multiplicar de 24:10 e 24:22; o primeiro português pôs será grande, que pertence a ዐብየ, corrigido. ይትመላሕ: será arrancado (Leslau tamalḥa p.343/PDF395: passive of malḥa, be thrown, uproot oneself). ይሤሮ: o arrancará, sem sujeito expresso. O latim tem e onde estiver fugindo por se firme na terra (CSCO511 p.158/PDF195). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:32",
+      "geez": "ወእመኒ ፡ ሖረ ፡ ውስተ ፡ ፂዋዌ ፡ በእደ ፡ እለ ፡ የኀሥሥዋ ፡ ለነፍሱ ፡ በማእከለ ፡ ፍኖት ፡ ይቀትልዎ ፡ ወአልቦ ፡ አትርፎ ፡ ሎቱ ፡ ስመ ፡ ወዘርአ ፡ ውስተ ፡ ኵሉ ፡ ምድር ። እስመ ፡ ውስተ ፡ መርገም ፡ ዘለዓለም ፡ የሐውር ፡",
+      "geez_recebido": "ወእመኒ ፡ ሖረ ፡ ውስተ ፡ ፂዋዌ ፡ በእደ ፡ እለ ፡ የኀሥሥዋ ፡ ለነፍሱ ፡ በማእከለ ፡ ፍኖት ፡ ይቀትልዎ ፡ ወአልቦ ፡ አትርፎ ፡ ሎቱ ፡ ስመ ፡ ወዘርአ ፡ ውስተ ፡ ኵሉ ፡ ምድር ። እስመ ፡ ውስተ ፡ መርገም ፡ ዘለዓለም ፡ የሐውር ።",
+      "portugues": "E ainda que vá para o cativeiro, pela mão dos que buscam a sua alma, no meio do caminho o matarão; e não lhe será deixado nome nem descendência em toda a terra, pois para a maldição eterna irá.",
+      "nota_id": "J24-N32",
+      "nota_titulo": "No caminho",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:32. በማእከለ ፡ ፍኖት ፡ ይቀትልዎ: no meio do caminho o matarão; o latim diz morrerá no Siol, e Charles corrigiu o latim pelo etíope (CSCO511 p.158-159/PDF195-196). A pontuação ። foi trocada por ፡ contra o impresso. Transcrição corrigida contra o impresso: recebido የሐውር ።, impresso የሐውር ፡; CSCO510 p.138/PDF155, linha 4, ampliação. Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "24:33",
+      "geez": "ወከመዝ ፡ ተጽሕፈ ፡ ወተቈርዐ ፡ በእንቲአሁ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ፡ ለገቢር ፡ ሎቱ ፡ በዕለተ ፡ ኵነኔ ፡ ከመ ፡ ይሠሮ ፡ እምድር ።",
+      "portugues": "E assim foi escrito e gravado[?] a respeito dele nas tábuas do céu, para [o] fazer a ele no dia do julgamento, para arrancá-lo da terra.",
+      "nota_id": "J24-N33",
+      "nota_titulo": "Gravado",
+      "nota": "CSCO510 p.132-138/PDF149-155, 24:33. ወተቈርዐ: e gravado[?]. O Leslau não tem lema com qʷ-r-ʿ; os vizinhos qarʿa e kʷarʿa dão bater na cabeça (p.439/PDF491; p.289/PDF341), e engrave só aparece em qʷaraṣa, ቈረጸ, terminado em ጸ (p.444/PDF496). O impresso foi reaberto (CSCO510 p.138/PDF155, linha 5): a última letra é ዐ, comparada com ዕ de በዕለተ e com ፂ de ፂዋዌ na mesma página. Fica a forma impressa, e gravado vem do contexto, ao lado de escrito. በእንቲአሁ: a respeito dele; o latim tem contra ele (CSCO511 p.159/PDF196). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.132-138/PDF149-155; Ran HaCohen F35, retificações em trabalho"
+    }
+  ]
+}

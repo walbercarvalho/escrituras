@@ -758,3 +758,46 @@ Escolhas lexicais do lote, com as imagens dos verbetes abertas em 08/12/2026; a 
 - ይጸራዕ: seja anulada, 21:11 (ḍarʿa p.151/PDF203). ኢይትረመም: não serão silenciados, 21:24 (rmm III p.471/PDF523).
 - ዕፀው: madeiras, 21:12-14. Árvores de 21:12: cipreste (ቄጳርሶን), abeto (ዴፍራን), amendoeira (ሶጋድ), satarobilon [?] (ሰጠሮቢሎን, pinheiro no Leslau), pinheiro (ጲጢን), cedro (ቄድሮን), burati [?] (ቡራቲ), tanak [?] (ታናክ), murta (ምርስኔ), loureiro (ድፍን), qedar [?] (ቄዳር), arbat [?] (አርባት), balsameiro (ቤስም). Páginas na nota de 21:12.
 - ሬዋ: rewa [?], 21:13, sem verbete no Leslau.
+
+## Jubileus 22-26: propostas e escolhas de trabalho, 08/12/2026
+
+10 propostas de nomes, pela regra única da seção de Jubileus 1. Não são aprovação onomástica. Os demais nomes do lote já estavam no glossário e seguem a forma registrada, entre eles Yeshaq, Yesmael, Rebqa, Yaaqob, Esaw, Kebron, Bersabe, Kanaan, Kam, Sadom, Set, Noh, Adam, Laba e Ketura.
+
+| Original | Transliteração de trabalho | Forma no texto | Primeira ocorrência | Evidência e sentido |
+|---|---|---|---|---|
+| ከለዳዊያን | kaladāwiyān | Kaladawiyan | 22:27 | CSCO510 p.119-125/PDF136-142; povo (caldeus), Ur dos Kaladawiyan |
+| አቤሜሌክ | ʾabēmēlēk | Abemelek | 24:8 | CSCO510 p.132-138/PDF149-155; rei dos Felsteem (Abimeleque) |
+| ፍልስጥኤም | fələsṭəʾēm | Felsteem | 24:8 | CSCO510 p.132-138/PDF149-155; povo e terra (filisteus); singular coletivo em 24:28 |
+| ጌራሮ | gērāro | Geraro | 24:8 | CSCO510 p.132-138/PDF149-155; cidade (Gerar), grafia de 24:8 e 24:12, com -ሃ de direção; Josefo e o ms. 75 da LXX também têm -o |
+| ጌራሮን | gērāron | Geraron | 24:17 | CSCO510 p.132-138/PDF149-155; a mesma cidade, grafia de 24:17 e 24:19; as duas formas ficam como impressas |
+| ፍራንጋ | fərāngā | Feranga [?] | 24:19 | CSCO510 p.132-138/PDF149-155; 24:19, em Feranga; Leslau p.162/PDF214 cita o passo sob fəngā (decayed, spoiled, fetid) e registra valley de Charles; CSCO511 traduz in the wadi; hipótese não confirmada: grego φάραγγα, ravina; talvez não seja nome próprio |
+| አኮዘት | ʾakozat | Akozat | 24:26 | CSCO510 p.132-138/PDF149-155; companheiro de Abemelek (Aussate) |
+| ፊኮል | fikol | Fikol | 24:26 | CSCO510 p.132-138/PDF149-155; guarda de Abemelek (Ficol) |
+| ኬጥኤም | kēṭəʾēm | Keteem | 24:28 | CSCO510 p.132-138/PDF149-155; os Kittim, não os hititas (CSCO511 p.157/PDF194) |
+| ክፍቱር | kəftur | Keftur | 24:30 | CSCO510 p.132-138/PDF149-155; terra (Caftor, Am 9:7), origem dos Felsteem |
+
+Nomes traduzidos pelo sentido e usos novos de nomes já registrados:
+- ኤዶም: Edom, em 24:6 nome de Esaw, ligado ao cozido; a mesma grafia é o jardim e a região de Edom (Éden) em 2:7 e 8:21. Os dois usos ficam distintos, com nota.
+- ዐዘቅተ ፡ ራእይ: Poço da Visão, 24:1 (Beer-Laai-Roi), como ዐዘቅተ ፡ መሐላ, Poço do Juramento.
+- Poços de 24:19-20, traduzidos pelo sentido, porque o texto explica o nome: ዕጹብ, Difícil (pois foram difíceis conosco; Leslau ʿəṣub p.74/PDF126); ጸባብ, Estreito (Leslau ṣabib p.545/PDF597; Charles emendou para Inimizade); ስፉሕ, Largo (com አስፍሐ, alargou).
+- በዐት ፡ ካዕበት: caverna dupla, 23:7, isto é, Macpela lido como dupla, como na LXX.
+
+Escolhas lexicais do lote, com as imagens dos verbetes abertas em 08/12/2026; a lista completa está nos arquivos jubileus-22-consultas.json a jubileus-26-consultas.json:
+- እትጋነይ: dou-te graças, 22:7, como ገነየ em 16:31; o Leslau dá thank para a forma básica e praise, acknowledge humbly para tagānaya, e o derivado taganyo, thanksgiving (p.199/PDF251).
+- ሰቆራር: abominação, 22:16, 23:14 e 23:17 (Leslau saqorār p.444/PDF496). ግሙን: contaminados, 22:16, dedução da raiz gammana (p.194/PDF246). ግማኔ: contaminação.
+- ነዋኅ: longa [?], 22:28 (Leslau nawwāḫ p.409/PDF461; nawwāḫ-a, por longo tempo).
+- ልህቀ: crescer (24:7, 24:14, 24:20), envelhecer (23:8); o contexto decide (Leslau ləhqa p.309/PDF361). ልህቃን: ancianidade, 24:3 (seniority). ቅድመት: primazia, 24:6. Palavras distintas.
+- Males de 23:13: ገበጥባጥ, mal do ventre (p.180/PDF232); አስሐትያ, neve (p.42/PDF94); በረድ, granizo; ሐመዳ, geada (p.232/PDF284); ነበርጻው, febre (p.384/PDF436); ሰከሕካሕ, sakahkah [?] (Leslau só palha, p.496/PDF548); ሰዖዛዝ, entorpecimento (verbo ʾasʿozaza, p.81/PDF133); ጽልዓን, ódio [?] (p.554/PDF606; o CSCO511 lê ferida).
+- መጥባሕት: faca, também como arma (23:13, 23:22, 26:34), para distinguir de ሰይፍ, espada (Leslau maṭbāḥt p.585/PDF637: sword, dagger, knife).
+- ነተገ: diminuir; አኅጸጸ: reduzir, 23:9 (Leslau ʾaḥṣaṣa, raiz com ሐ, p.247/PDF299).
+- ዘለፈ, recíproco: repreender, 23:16 (p.636-637/PDF688-689). ተባአሰ: contender, 23:19 e 24:20. ተጋአዘ: disputar, 24:19 e 25:8.
+- ብርስን: lentilha; ተብሲል: cozido; ስርናይ: trigo, 24:3 e 24:6. ሰዊት: espiga, 24:15 (p.539/PDF591).
+- ተዐጸበ: ser difícil, com o nome ዕጹብ, 24:19. ዝንጓጔ: escárnio, 24:28 (p.640/PDF692). ቍጥዓ: cólera; መዓት: ira.
+- ወተቈርዐ: gravado [?], 24:33; sem lema qʷ-r-ʿ no Leslau, e o impresso reaberto confirma ዐ.
+- ምርዓት: lascívia, 25:1 e 25:7 (p.356/PDF408). ፈኀረ: ficar noivo, 25:4 (p.158/PDF210). ትዝምድ: parentela, 25:5 (p.638/PDF690).
+- ሕይመት: tenda [?], 25:19 (p.269/PDF321); ሕምሥ: ventre (p.234/PDF286).
+- ዘመድ: família em 25:3; classe em 2:15 e 3:3; variação por contexto.
+- ሐቅል: campo (26:2, 24:3); ገዳም: campo (26:4, 26:22). Duas palavras ge’ez com a mesma portuguesa; o original fica visível no ge’ez de cada versículo.
+- መሓስአ ፡ ጠሊ: cabritos, 26:6-11, pela forma de 6:2. መሐከ: reter, 26:7, como em 18:11. ተመአከ: ameaçar, 26:35 (p.324/PDF376).
+- አስተአከየ: escarnecer [?], 26:8; a grafia não separa ʾastaʾakaya, fazer o mal, de ʾastaʾākaya, escarnecer (p.17/PDF69).
+- ሚጠት: reviravolta, 26:18 (p.377/PDF429). ዐዛ: fragrância [?], 26:22, sem verbete. መሥገርት: captura, 26:26, sentido; o Leslau dá laço, armadilha (p.527/PDF579). ንብረት: morada [?], 26:33 (p.384/PDF436). አዕቀጸ: suplantar, 26:30 (p.68/PDF120).

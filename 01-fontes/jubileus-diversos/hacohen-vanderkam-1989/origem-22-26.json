@@ -1,0 +1,115 @@
+{
+  "data": "2026-12-08",
+  "autorizacoes": [
+    "F35",
+    "F36",
+    "F41"
+  ],
+  "fonte": "Ran HaCohen/Universidade de Tel Aviv, transcrição segundo VanderKam 1989",
+  "informacao": "https://www.tau.ac.il/~hacohen/Jubil/InformationVdK.html",
+  "condicoes": "Fonte declara fair use e anuência de VanderKam; não licença aberta geral; aparato extenso omitido. Somente texto etíope no TXT derivado.",
+  "extracao": "Entidades HTML decodificadas, marcas removidas; cada versículo é o número seguido do trecho etíope contínuo, agora com os colchetes da transcrição mantidos dentro do trecho. O mesmo procedimento reproduz byte a byte os TXT já recebidos dos capítulos 7 a 11.",
+  "capitulos": [
+    {
+      "capitulo": 22,
+      "versiculos_distintos": 30,
+      "registros_recebidos": 30,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2022.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-22.html",
+          "bytes": 50155,
+          "sha256": "bd8a006418e076e66bee8943e1a5b6171f9117029c5eafc12c73b6ca8e62a8eb"
+        },
+        {
+          "arquivo": "jubileus-22-geez.txt",
+          "bytes": 10321,
+          "sha256": "7d151cdeb7942d51a0288e5d7eed71badd2df7e660919f7ab12a280eddffda2b"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar."
+    },
+    {
+      "capitulo": 23,
+      "versiculos_distintos": 32,
+      "registros_recebidos": 32,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2023.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-23.html",
+          "bytes": 56009,
+          "sha256": "81c6994a37312f8de3e2a3ce85792639cb4f99dc747864977c31afdd676678ab"
+        },
+        {
+          "arquivo": "jubileus-23-geez.txt",
+          "bytes": 11766,
+          "sha256": "450232e5e5a4f5ca67fa15f1cb80ab3eb10c20e044f84a172c28c2f6e3dff583"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar."
+    },
+    {
+      "capitulo": 24,
+      "versiculos_distintos": 33,
+      "registros_recebidos": 33,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2024.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-24.html",
+          "bytes": 51195,
+          "sha256": "856a5b247bf1ff06fbbfa49af94d9f682dd6fe8a5ff5648c96831c27da6164f4"
+        },
+        {
+          "arquivo": "jubileus-24-geez.txt",
+          "bytes": 9845,
+          "sha256": "cc8e345826fab2c77a4c2d5f76a75d339a6615a983c6faa8d11c5701b0795d74"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar."
+    },
+    {
+      "capitulo": 25,
+      "versiculos_distintos": 23,
+      "registros_recebidos": 23,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2025.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-25.html",
+          "bytes": 35438,
+          "sha256": "028cdfd703dd4243d3bf3b624c9c34aed7d2455c459df9509abf64e632399713"
+        },
+        {
+          "arquivo": "jubileus-25-geez.txt",
+          "bytes": 7449,
+          "sha256": "1c9fcbaa2200283512e9e06dfd157afe5a6ed2b4db78d11e35a48a74507d80e5"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar."
+    },
+    {
+      "capitulo": 26,
+      "versiculos_distintos": 35,
+      "registros_recebidos": 34,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2026.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-26.html",
+          "bytes": 50543,
+          "sha256": "e6f6c8f17ec52cab754ee5221c03686d502f0ef82870867940ddb0251d39ea9e"
+        },
+        {
+          "arquivo": "jubileus-26-geez.txt",
+          "bytes": 9655,
+          "sha256": "fb61d1051dbb0cd2ca24c0c85222ec8c4d254e497b08c886a2d107cdea6a0a28"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar.",
+      "marcador_ausente": "26:33. A página não tem o número 33 na coluna etíope; o trecho de 26:33 está no registro 26:32 do TXT, e a coluna inglesa da mesma página numera 33. A divisão do texto de trabalho segue o impresso CSCO510."
+    }
+  ]
+}

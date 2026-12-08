@@ -1,0 +1,168 @@
+{
+  "capitulo": 23,
+  "data": "08/12/2026",
+  "estado": "primeiro rascunho",
+  "limite": "Primeiro português, escrito do ge’ez de trabalho antes de abrir o apoio CSCO511 destes capítulos. Preservado sem correção; o texto final está em dados.json.",
+  "registros": [
+    {
+      "unidade": "23:1",
+      "geez": "ወአንበረ ፡ ክልኤሆን ፡ አጻብዐ ፡ ያዕቆብ ፡ ዲበ ፡ አዕይንቲሁ ፡ ወባረኮ ፡ ለአምላከ ፡ አማልክት ፡ ወከደነ ፡ ገጾ ፡ ወሰፍሐ ፡ እገሪሁ ፡ ወኖመ ፡ ንዋመ ፡ ዘለዓለም ። ወተጋብአ ፡ ኀበ ፡ አበዊሁ ።",
+      "portugues": "E Yaaqob pôs os seus dois dedos sobre os olhos dele, e bendisse o Amlak dos amlaks; e cobriu a sua face e estendeu os seus pés, e dormiu o sono eterno, e foi reunido junto aos seus pais."
+    },
+    {
+      "unidade": "23:2",
+      "geez": "ወበዝ ፡ ኵሉ ፡ ሀሎ ፡ ያዕቆብ ፡ ይሰክብ ፡ ውስተ ፡ ሕፅኑ ፡ ወኢያእመረ ፡ ከመ ፡ ሞተ ፡ አብርሃም ፡ አበ ፡ አቡሁ ።",
+      "portugues": "E em tudo isto Yaaqob estava deitado no seu seio, e não sabia que Abreham, pai do seu pai, morrera."
+    },
+    {
+      "unidade": "23:3",
+      "geez": "ወነቅሀ ፡ ያዕቆብ ፡ እምንዋሙ ። ወናሁ ፡ ቈረ ፡ አብርሃም ፡ ከመ ፡ በረድ ። ወይቤ ፡ አባ ፡ አባ ፡ ወአልቦ ፡ ዘነበቦ ። ወአእመረ ፡ ከመ ፡ ሞተ ፡",
+      "portugues": "E Yaaqob despertou do seu sono, e eis que Abreham estava frio como granizo. E disse: Pai, pai; e não havia quem lhe falasse. E soube que morrera."
+    },
+    {
+      "unidade": "23:4",
+      "geez": "ወተንሥአ ፡ እምሕፅኑ ፡ ወሮጸ ፡ ወነገራ ፡ ለርብቃ ፡ እሙ ። ወሖረት ፡ ርብቃ ፡ ኀበ ፡ ይስሐቅ ፡ ሌሊተ ፡ ወነገረቶ ፡ ወሖሩ ፡ ኅቡረ ፡ ወያዕቆብ ፡ ምስሌሆሙ ፡ ወማኅቶት ፡ ውስተ ፡ እዴሁ ፡ ወሐዊሮሙ ፡ ረከብዎ ፡ ለአብርሃም ፡ እንዘ ፡ ይሰክብ ፡ በድኖ ፡",
+      "portugues": "E levantou-se do seu seio, correu e contou a Rebqa, sua mãe. E Rebqa foi a Yeshaq de noite e contou-lhe; e foram juntos, e Yaaqob com eles, e uma lâmpada na sua mão; e, tendo ido, encontraram Abreham jazendo, o seu cadáver."
+    },
+    {
+      "unidade": "23:5",
+      "geez": "ወወድቀ ፡ ይስሐቅ ፡ ውስተ ፡ ገጸ ፡ አቡሁ ፡ ወበከየ ፡ ወሰዐሞ ።",
+      "portugues": "E Yeshaq caiu sobre a face do seu pai, e chorou e beijou-o."
+    },
+    {
+      "unidade": "23:6",
+      "geez": "ወቃል ፡ ተሰምዐ ፡ በቤተ ፡ አብርሃም ። ወተንሥአ ፡ ይስማዔል ፡ ወልዱ ፡ ወሖረ ፡ ኀበ ፡ አብርሃም ፡ አቡሁ ፡ ወበከየ ፡ ለአብርሃም ፡ አቡሁ ፡ ውእቱ ፡ ወኵሉ ፡ ቤተ ፡ አብርሃም ፡ ወበከዩ ፡ ብካየ ፡ ዐቢየ ፡",
+      "portugues": "E a voz foi ouvida na casa de Abreham. E levantou-se Yesmael, seu filho, e foi a Abreham, seu pai, e chorou por Abreham, seu pai, ele e toda a casa de Abreham; e choraram grande choro."
+    },
+    {
+      "unidade": "23:7",
+      "geez": "ወቀበርዎ ፡ ውስተ ፡ በዐት ፡ ካዕበት ፡ ቅሩበ ፡ ሳራ ፡ ብእሲቱ ፡ ወውሉዱ ፡ ይስሐቅ ፡ ወይስማዔል ። ወበከይዎ ፡ አርብዓ ፡ መዋዕለ ፡ ኵሉ ፡ ሰብአ ፡ ቤቱ ፡ ወይስሐቅ ፡ ወይስማዔል ፡ ወኵሉ ፡ ውሉዶሙ ፡ ወውሉደ ፡ ኬጡራ ፡ በመካኖሙ ፡ ወተፈጸመ ፡ ላሐ ፡ ብካየ ፡ አብርሃም ።",
+      "portugues": "E sepultaram-no na caverna dupla, perto de Sara, sua mulher, os seus filhos Yeshaq e Yesmael. E choraram-no quarenta dias toda a gente da sua casa, e Yeshaq e Yesmael, e todos os filhos deles, e os filhos de Ketura, nos seus lugares; e cumpriu-se o luto do choro de Abreham."
+    },
+    {
+      "unidade": "23:8",
+      "geez": "ሠለስተ ፡ ኢዮቤልዉ ፡ ሐይወ ፡ ወአርባዕተ ፡ ሱባዔ ፡ ዓመተ ፡ ምእተ ፡ ወሰብዓ ፡ ወኀምስተ ፡ ዓመተ ፡ ወፈጸመ ፡ መዋዕለ ፡ ሕይወቱ ፡ ልህቀ ፡ ወፍጹመ ፡ መዋዕል ፡",
+      "portugues": "Três jubileus viveu, e quatro semanas de anos, cento e setenta e cinco anos; e cumpriu os dias da sua vida, velho[?] e completo de dias."
+    },
+    {
+      "unidade": "23:9",
+      "geez": "እስመ ፡ መዋዕለ ፡ ቀደምት ፡ እማንቱ ፡ ለሕይወቶሙ ፡ ዐሠርቱ ፡ ወተስዐቱ ፡ ኢዮቤልውሳት ። ወእምድኅረ ፡ አይኅ ፡ አኀዙ ፡ ይንትጉ ፡ እምዐሠርቱ ፡ ወተስዐቱ ፡ ኢዮቤልውሳት ፡ ወለአኅጽጾ ፡ እምኢዮቤልውሳት ፡ ወለረሲእ ፡ ፍጡነ ፡ ወለተጸግቦ ፡ መዋዕሊሆሙ ፡ እምገጸ ፡ ሕማም ፡ ብዙኅ ፡ ወበእከየ ፡ ፍናዊሆሙ ፡ ዘእንበለ ፡ አብርሃም ።",
+      "portugues": "Pois os dias dos antigos, esses [eram], para a vida deles, dezenove jubileus. E depois do dilúvio começaram a diminuir dos dezenove jubileus, e a encurtar-se dos jubileus, e a envelhecer depressa, e a saciar-se dos seus dias, por causa de muito sofrimento e pela maldade dos seus caminhos, exceto Abreham."
+    },
+    {
+      "unidade": "23:10",
+      "geez": "እስመ ፡ አብርሃምሰ ፡ ፍጹም ፡ በኵሉ ፡ ምግባሪሁ ፡ ምስለ ፡ እግዚአብሔር ። ወእንዘ ፡ ያሠምር ፡ ዘበጽድቅ ፡ ኵሎ ፡ መዋዕለ ፡ ሕይወቱ ፡ ወናሁ ፡ ኢፈጸመ ፡ አርባዕተ ፡ ኢዮቤሉሳተ ፡ በሕይወቱ ፡ እስከ ፡ አመ ፡ ረስአ ፡ ቅድመ ፡ ገጸ ፡ እከይ ፡ ወጸግበ ፡ መዋዕላቲሁ ፡",
+      "portugues": "Pois Abreham [era] perfeito em todas as suas obras com Egziabher, e agradando em justiça todos os dias da sua vida; e eis que não completou quatro jubileus na sua vida, até que envelheceu diante da face do mal e se saciou dos seus dias."
+    },
+    {
+      "unidade": "23:11",
+      "geez": "ወኵሉ ፡ ትውልድ ፡ ዘይትነሣእ ፡ እምይእዜ ፡ ወእስከ ፡ ዕለተ ፡ ደይን ፡ ዐባይ ፡ ይረስኡ ፡ ፍጡነ ፡ ዘእንበለ ፡ ይፈጽሙ ፡ ክልኤ ፡ ኢዮቤልዉ ። ወትከውን ፡ እንተ ፡ ተኀድጎሙ ፡ አእምሮቶሙ ፡ እምርስኦሙ ፡ ወተአትት ፡ ኵላ ፡ አእምሮቶሙ ፡",
+      "portugues": "E toda geração que se levantar desde agora até o grande dia do juízo envelhecerá depressa, antes de completarem dois jubileus. E será que o seu conhecimento os deixará por causa da sua velhice, e todo o seu conhecimento será retirado."
+    },
+    {
+      "unidade": "23:12",
+      "geez": "ወበውእቱ ፡ መዋዕል ፡ እመ ፡ ሐይወ ፡ ብእሲ ፡ ኢዮቤልዉ ፡ ወመንፈቀ ፡ ዓመታት ፡ ይብሉ ፡ በእንቲአሁ ፡ አብዝኀ ፡ ሐይወ ፡ ወመብዝኅተ ፡ መዋዕሊሁ ፡ ሕማም ፡ ወስራሕ ፡ ወምንዳቤ ፡ ወአልቦ ፡ ሰላመ ፡",
+      "portugues": "E naqueles dias, se um homem viver um jubileu e meio de anos, dirão a respeito dele: Viveu muito; e a maior parte dos seus dias [é] sofrimento, fadiga e aflição, e não há paz."
+    },
+    {
+      "unidade": "23:13",
+      "geez": "እስመ ፡ መቅሠፍት ፡ ዲበ ፡ መቅሠፍት ፡ ወጽልዓን ፡ ዲበ ፡ ጽልዓን ፡ ወምንዳቤ ፡ ዲበ ፡ ምንዳቤ ፡ ወስምዓተ ፡ እኩይ ፡ ዲበ ፡ ስምዓተ ፡ እኩይ ፡ ወደዌ ፡ ዲበ ፡ ደዌ ፡ ወኵሉ ፡ ኵነኔ ፡ እኩይ ፡ ዘከማሁ ፡ ዝንቱ ፡ ምስለ ፡ ዝንቱ ፡ ደዌ ፡ ወገበጥባጥ ፡ ወአስሐትያ ፡ ወበረድ ፡ ወሐመዳ ፡ ወነበርጻው ፡ ወሰከሕካሕ ፡ ወሰዖዛዝ ፡ ወዐባር ፡ ወሞት ፡ ወመጥባሕት ፡ ወፂዋዌ ። ወኵሉ ፡ መቅሠፍት ፡ ወሕማም ።",
+      "portugues": "Pois flagelo sobre flagelo, e ódio sobre ódio, e aflição sobre aflição, e más notícias sobre más notícias, e doença sobre doença, e todo julgamento mau como este, este com este: doença, gabatbat[?], ashatya[?], granizo, hamada[?], nabartsaw[?], sakahkah[?], saozaz[?], fome, morte, faca[?] e cativeiro; e todo flagelo e sofrimento."
+    },
+    {
+      "unidade": "23:14",
+      "geez": "ወኵሉ ፡ ዝንቱ ፡ ይመጽእ ፡ በትውልድ ፡ እኪት ፡ እንተ ፡ ታኤብስ ፡ ምድረ ፡ በርኵሰ ፡ ዝሙት ፡ ወበግማኔ ፡ ወበሰቆራር ፡ ግብሮሙ ።",
+      "portugues": "E tudo isto virá sobre a geração má, que faz a terra transgredir[?] pela impureza da fornicação, e pela contaminação e pela abominação[?] da obra deles."
+    },
+    {
+      "unidade": "23:15",
+      "geez": "አሜሃ ፡ ይብሉ ፡ ለቀደምት ፡ መዋዕሊሆሙ ፡ ብዙኅ ፡ እስከ ፡ ዐሠርቱ ፡ ምእት ፡ ዓመት ፡ ወሠናይ ። ወናሁ ፡ መዋዕለ ፡ ሕይወትነ ፡ እመ ፡ አብዝኀ ፡ ሰብእ ፡ ሐይወ ፡ ሰብዓ ፡ ዓመተ ፡ ወእመ ፡ ኀየለ ፡ ሰማንያ ፡ ዓመተ ፡ ወኵሉ ፡ እኩይ ፡ ወአልቦ ፡ ምንተኒ ፡ ሰላመ ፡ በመዋዕለ ፡ ትውልድ ፡ ይእቲ ፡ እኪት ።",
+      "portugues": "Então dirão: Os antigos, os dias deles [eram] muitos, até dez centenas de anos, e bons. E eis que os dias da nossa vida, se um humano viver muito, [são] setenta anos, e se for forte, oitenta anos, e tudo mau; e não há paz alguma nos dias daquela geração má."
+    },
+    {
+      "unidade": "23:16",
+      "geez": "ወበይእቲ ፡ ትውልድ ፡ ይከውኑ ፡ ደቂቅ ፡ እንዘ ፡ ይዛለፉ ፡ አበዊሆሙ ፡ ወአዕሩጊሆሙ ፡ በእንተ ፡ ኀጢአት ፡ ወበእንተ ፡ ዐመፃ ፡ ወበእንተ ፡ ንባበ ፡ አፉሆሙ ፡ ወበእንተ ፡ እከያት ፡ ዐበይት ፡ ዘእሙንቱ ፡ ይገብሩ ። ወበእንተ ፡ ኀዲጎቶሙ ፡ ሥርዓተ ፡ ዘተካየደ ፡ እግዚአብሔር ። ማእከሎሙ ፡ ወማእከሎ ፡ ከመ ፡ ይዕቀቡ ፡ ወይግበሩ ፡ ኵሎ ፡ ትእዛዞ ፡ ወሥርዓቶ ፡ ወኵሎ ፡ ሕጎ ፡ ወአልቦ ፡ ተግኅሦ ፡ ፀጋመ ፡ ወየማነ ፡",
+      "portugues": "E naquela geração as crianças estarão repreendendo os seus pais e os seus anciãos, por causa do pecado e por causa da injustiça, e por causa da palavra da boca deles, e por causa das grandes maldades que eles fazem, e por terem abandonado a ordenação que Egziabher pactuou entre eles e ele, para que guardassem e fizessem todo o seu mandamento, a sua ordenação e toda a sua lei, sem desvio à esquerda nem à direita."
+    },
+    {
+      "unidade": "23:17",
+      "geez": "እስመ ፡ ኵሎሙ ፡ አእከዩ ፡ ወኵሉ ፡ አፍ ፡ ይትናገር ፡ አበሳ ። ወኵሉ ፡ ግብሮሙ ፡ ርኩስ ፡ ወሰቆራር ፡ ወኵሉ ፡ ፍኖቶሙ ፡ ግማኔ ፡ ወርኵስ ፡ ወሙስና ።",
+      "portugues": "Pois todos fizeram o mal, e toda boca fala transgressão; e toda a obra deles [é] impura e abominação[?], e todo o seu caminho [é] contaminação, impureza e corrupção."
+    },
+    {
+      "unidade": "23:18",
+      "geez": "ናሁ ፡ ምድር ፡ ትትሐጐል ፡ በእንተ ፡ ኵሉ ፡ ምግባሮሙ ፡ ወአልቦ ፡ ዘርአ ፡ ወይን ፡ ወአልቦ ፡ ቅብአ ፡ እስመ ፡ ኵሉ ፡ ካሕድ ፡ ምግባሪሆሙ ፡ ወኵሎሙ ፡ ይትሐጐሉ ፡ ኅቡረ ፡ አራዊት ፡ ወእንስሳ ፡ ወአዕዋፍ ። ወኵሉ ፡ ዓሣተ ፡ ባሕር ፡ እምቅድመ ፡ ውሉደ ፡ ሰብእ ፡",
+      "portugues": "Eis que a terra perecerá por causa de todas as obras deles; e não haverá semente de videira, e não haverá óleo, pois todas as obras deles [são] negação; e todos perecerão juntos, animais selvagens, animais domésticos e aves, e todos os peixes do mar, por causa[?] dos filhos dos humanos."
+    },
+    {
+      "unidade": "23:19",
+      "geez": "ወይትባአሱ ፡ እሉ ፡ ምስለ ፡ እሉ ፡ ወራዙት ፡ ምስለ ፡ ሊቃናት ፡ ወሊቃናት ፡ ምስለ ፡ ወራዙት ፡ ነዳይ ፡ ምስለ ፡ ባዕል ፡ ትሑት ፡ ምስለ ፡ ዐቢይ ፡ ወምስኪን ፡ ምስለ ፡ መኰንን ፡ በእንተ ፡ ሕግ ፡ ወበእንተ ፡ ኪዳን ፡ እስመ ፡ ረስዑ ፡ ትእዛዘ ፡ ወኪዳነ ፡ ወበዓለ ፡ ወወርኀ ፡ ወሰንበተ ፡ ወኢዮቤሌው ፡ ወኵሎ ፡ ኵነኔ ፡",
+      "portugues": "E contenderão estes com estes: os jovens com os anciãos, e os anciãos com os jovens; o pobre com o rico, o humilde com o grande, e o necessitado com o governante, por causa da lei e por causa da aliança; pois esqueceram mandamento, aliança, festa, mês, sábado, jubileu e todo julgamento."
+    },
+    {
+      "unidade": "23:20",
+      "geez": "ወይቀውሙ ፡ በአስይፍት ፡ ወበቀትል ፡ ከመ ፡ ይሚጥዎሙ ፡ ውስተ ፡ ፍኖት ፡ ወኢይትመየጡ ፡ እስከ ፡ ይትከዐው ፡ ደም ፡ ብዙኅ ፡ ዲበ ፡ ምድር ፡ እሉ ፡ በእሉ ፡",
+      "portugues": "E levantar-se-ão com espadas e com matança, para os fazer voltar ao caminho; e não se voltarão até que muito sangue seja derramado sobre a terra, estes por estes."
+    },
+    {
+      "unidade": "23:21",
+      "geez": "ወእለ ፡ ድኅኑ ፡ በፍኖተ ፡ ጽድቅ ፡ ኢይትመየጡ ፡ እምነ ፡ እከዮሙ ፡ እስመ ፡ ኵሎሙ ፡ ለትእግልት ፡ ወውስተ ፡ ብዕል ፡ ይትነሥኡ ፡ ከመ ፡ ይንሣእ ፡ አሐዱ ፡ ኵሎ ፡ ዘቢጹ ፡ ወስመ ፡ ዐቢየ ፡ ይሰመዩ ፡ ወአኮ ፡ በህልው ፡ ወአኮ ፡ በጽድቅ ፡ ወቅድሳተ ፡ ቅዱስ ፡ ያረኵሱ ፡ በርኵሰ ፡ ሙስና ፡ ግማኔሆሙ ።",
+      "portugues": "E os que escaparam não se voltarão da maldade deles para o caminho da justiça[?]; pois todos se levantarão para a extorsão e para a riqueza, para que um tome tudo o que [é] do seu próximo; e serão chamados por grande nome, e não em verdade e não em justiça; e tornarão impuras as santidades do santo com a impureza da corrupção da sua contaminação."
+    },
+    {
+      "unidade": "23:22",
+      "geez": "ወይከውን ፡ መቅሠፍት ፡ ዐቢይ ፡ ዲበ ፡ ግብረ ፡ ይእቲ ፡ ትውልድ ፡ እምኀበ ፡ እግዚአብሔር ፡ ወይሁቦሙ ፡ ለመጥባሕት ፡ ወለኵነኔ ፡ ወለፂዋዌ ፡ ወለሀይድ ፡ ወለብልዐት ።",
+      "portugues": "E haverá grande flagelo sobre a obra daquela geração da parte de Egziabher; e os entregará à faca[?], ao julgamento, ao cativeiro, ao despojo e a serem devorados."
+    },
+    {
+      "unidade": "23:23",
+      "geez": "ወያነቅህ ፡ ላዕሌሆሙ ፡ ኃጥኣኒሆሙ ፡ ለአሕዛብ ፡ እለ ፡ አልቦሙ ፡ ላዕሌሆሙ ፡ ምሕረተ ፡ ወሣህለ ፡ ወለገጸ ፡ መኑሂ ፡ ኢያደልው ፡ ኢለልሂቅ ፡ ወኢለወሬዛ ፡ ወኢለመኑሂ ፡ እስመ ፡ እኩያን ፡ ወኀያላን ፡ ከመ ፡ ይእከዩ ፡ እምኵሉ ፡ ውሉደ ፡ ሰብእ ፡ ወይገብሩ ፡ ውስተ ፡ እስራኤል ፡ ሀከከ ፡ ወዲበ ፡ ያዕቆብ ፡ አበሳ ፡ ወይትከዐው ፡ ደም ፡ ብዙኅ ፡ ዲበ ፡ ምድር ፡ ወአልቦ ፡ ዘያስተጋብእ ፡ ወአልቦ ፡ ዘይቀብር ።",
+      "portugues": "E despertará contra eles os pecadores das nações, que não têm para com eles misericórdia nem clemência, e não fazem acepção da face de ninguém, nem do velho, nem do jovem, nem de ninguém; pois [são] maus e fortes para fazer o mal, mais que todos os filhos dos humanos. E farão em Esrael tumulto e sobre Yaaqob transgressão; e muito sangue será derramado sobre a terra, e não haverá quem reúna nem quem sepulte."
+    },
+    {
+      "unidade": "23:24",
+      "geez": "በውእቱ ፡ መዋዕል ፡ ይጸርኁ ፡ ወይጼውዑ ፡ ወይጼልዩ ፡ ከመ ፡ ይድኀኑ ፡ እምእደ ፡ ኃጥኣን ፡ አሕዛብ ፡ ወአልቦ ፡ ዘያድኅን ፡",
+      "portugues": "Naqueles dias clamarão, chamarão e orarão para serem salvos da mão das nações pecadoras; e não haverá quem salve."
+    },
+    {
+      "unidade": "23:25",
+      "geez": "ወይጸዐዱ ፡ አርእስተ ፡ ደቂቅ ፡ በሲበት ፡ ወያስተርኢ ፡ ሕፃን ፡ ወልደ ፡ ሠለስቱ ፡ ሱባዔ ፡ ልሂቀ ፡ ከመ ፡ ዘምእት ፡ ዓመቱ ፡ ወይትሐጐል ፡ ቁመቶሙ ፡ በምንዳቤ ፡ ወበጻዕር ።",
+      "portugues": "E as cabeças das crianças embranquecerão com cãs, e um menino de três semanas aparecerá velho, como aquele cujos anos [são] cem; e a estatura deles perecerá com aflição e dor."
+    },
+    {
+      "unidade": "23:26",
+      "geez": "ወበውእቶን ፡ መዋዕል ፡ ይእኅዙ ፡ ደቂቅ ፡ ይትኀሠሡ ፡ ሕገገ ፡ ወለኃሢሠ ፡ ትእዛዝ ፡ ወለተመይጦ ፡ ውስተ ፡ ፍኖተ ፡ ጽድቅ ።",
+      "portugues": "E naqueles dias as crianças começarão a buscar as leis, e a buscar o mandamento, e a voltar ao caminho da justiça."
+    },
+    {
+      "unidade": "23:27",
+      "geez": "ወይእኅዛ ፡ መዋዕል ፡ ይብዝኃ ፡ ወይልሀቃ ፡ ወውሉደ ፡ ሰብእ ፡ ትውልድ ፡ እምትውልድ ፡ ወዕለት ፡ እመዋዕል ፡ እስከ ፡ ሶበ ፡ ይቀርብ ፡ መዋዕሊሆሙ ፡ ለዐሠርቱ ፡ ምእት ፡ ዓመት ፡ ወለብዙኅ ፡ ዓመታት ፡ እምነ ፡ ብዙኅ ፡ መዋዕል ፡",
+      "portugues": "E os dias começarão a multiplicar-se e a crescer, e os filhos dos humanos, geração após geração e dia de dias[?], até que os seus dias se aproximem de dez centenas de anos, e de muitos anos, mais que muitos dias."
+    },
+    {
+      "unidade": "23:28",
+      "geez": "ወአልቦ ፡ ልሂቀ ፡ ወአልቦ ፡ ዘይጸግብ ፡ መዋዕለ ፡ እስመ ፡ ኵሎሙ ፡ ሕፃናተ ፡ ወደቂቀ ፡ ይከውኑ ፡",
+      "portugues": "E não haverá velho, nem quem se sacie de dias, pois todos serão meninos e crianças."
+    },
+    {
+      "unidade": "23:29",
+      "geez": "ወኵሎን ፡ መዋዕሊሆሙ ፡ በሰላም ፡ ወበፍሥሓ ፡ ይፌጽሙ ፡ ወይሐይዉ ፡ ወአልቦ ፡ መነሂ ፡ ሰይጣነ ፡ ወአልቦ ፡ መነሂ ፡ እኩየ ፡ ዘያማስን ፡ እስመ ፡ ኵሎን ፡ መዋዕሊሆሙ ፡ መዋዕለ ፡ በረከት ፡ ወፈውስ ፡ ይከውና ፡",
+      "portugues": "E todos os seus dias completarão e viverão em paz e em alegria, e não haverá nenhum Saytan nem nenhum mau que corrompa; pois todos os seus dias serão dias de bênção e de cura."
+    },
+    {
+      "unidade": "23:30",
+      "geez": "አሜሃ ፡ ይፌውስ ፡ እግዚአብሔር ፡ አግብርቲሁ ፡ ወይትነሥኡ ፡ ወይሬእዩ ፡ ሰላመ ፡ ዐቢየ ፡ ወይሰድድ ፡ ጸላእቶ ፡ ወይሬእዩ ፡ ጻድቃን ፡ ወያአኵቱ ፡ ወይትፌሥሑ ፡ እስከ ፡ ለዓለመ ፡ ዓለም ፡ በፍሥሓ ። ወይሬእዩ ፡ በፀሮሙ ፡ ኵሎ ፡ ኵነኔሆሙ ፡ ወኵሎ ፡ መርገሞሙ ፡",
+      "portugues": "Então Egziabher curará os seus servos, e levantar-se-ão e verão grande paz, e expulsará os seus adversários; e os justos verão e glorificarão, e alegrar-se-ão até todo o sempre com alegria; e verão nos seus inimigos todo o julgamento deles e toda a maldição deles."
+    },
+    {
+      "unidade": "23:31",
+      "geez": "ወያዐርፍ ፡ አዕፅምቲሆሙ ፡ ውስተ ፡ ምድር ። ወመንፈሶሙ ፡ ያበዝኅ ፡ ትፍሥሕተ ፡ ወያአምሩ ፡ ከመ ፡ ሀሎ ፡ እግዚአብሔር ፡ ገባሬ ፡ ኵነኔ ፡ ወይገብር ፡ ሣህለ ፡ ለአምኣት ፡ ወለአእላፍ ፡ ወለኵሎሙ ፡ እለ ፡ ያፈቅርዎ ፡",
+      "portugues": "E os seus ossos repousarão na terra, e o seu espírito multiplicará regozijo; e saberão que Egziabher está [presente], executor de julgamento, e faz clemência a centenas e a milhares e a todos os que o amam."
+    },
+    {
+      "unidade": "23:32",
+      "geez": "ወአንተኒ ፡ ሙሴ ፡ ጸሐፍ ፡ ዘንተ ፡ ቃላተ ፡ እስመ ፡ ከመዝ ፡ ጽሑፍ ፡ ውእቱ ፡ ወየዐርጉ ፡ ውስተ ፡ ስምዐ ፡ ጽላተ ፡ ሰማይ ፡ ለትውልድ ፡ ዘለዓለም ።",
+      "portugues": "E tu, Muse, escreve estas palavras, pois assim está escrito, e sobem[?] ao testemunho das tábuas do céu, para geração eterna."
+    }
+  ]
+}
