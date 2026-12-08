@@ -1,0 +1,138 @@
+{
+  "capitulo": 21,
+  "data": "08/12/2026",
+  "estado": "primeiro rascunho",
+  "limite": "Primeiro português, escrito do ge’ez de trabalho antes de abrir o apoio CSCO511 destes capítulos. Preservado sem correção; o texto final está em dados.json.",
+  "registros": [
+    {
+      "unidade": "21:1",
+      "geez": "ወበሳድስ ፡ ዓመት ፡ ዘሳብዕ ፡ ሱባዔ ፡ ዘዝንቱ ፡ ኢዮቤልዉ ፡ ጸውዐ ፡ አብርሃም ፡ ይስሐቅሃ ፡ ወልዶ ፡ ወአዘዞ ፡ እንዘ ፡ ይብል ፡ አነ ፡ ረሳእኩ ፡ ወኢያአምር ፡ ዕለተ ፡ ሞትየ ፡ እስመ ፡ ጸገብኩ ፡ መዋዕልየ ።",
+      "portugues": "E no sexto ano da sétima semana deste jubileu, Abreham chamou Yeshaq, seu filho, e lhe deu ordem, dizendo: Eu envelheci e não sei o dia da minha morte, pois estou saciado dos meus dias."
+    },
+    {
+      "unidade": "21:2",
+      "geez": "ወናሁ ፡ አነ ፡ ወልደ ፡ ምእት ፡ ወሰብዓ ፡ ወኀምስቱ ፡ ዓመት ፡ ወበኵሉ ፡ መዋዕለ ፡ ሕይወትየ ፡ ሀሎኩ ፡ እንዘ ፡ እዜከሮ ፡ ለእግዚአብሔር ፡ ወእንዘ ፡ አኀሥሥ ፡ በኵሉ ፡ ልብየ ፡ ከመ ፡ እግበር ፡ ፈቃዳቲሁ ፡ ወከመ ፡ አርትዕ ፡ ሐዊረ ፡ በኵሉ ፡ ፍናዊሁ ፡",
+      "portugues": "E eis que eu [sou] filho de cento e setenta e cinco anos; e em todos os dias da minha vida estive lembrando-me de Egziabher e buscando com todo o meu coração fazer as suas vontades e endireitar o andar em todos os seus caminhos."
+    },
+    {
+      "unidade": "21:3",
+      "geez": "ጣዖተ ፡ ጸልአት ፡ ነፍስየ ፡ ከመ ፡ እትዓቀብ ፡ ለገቢረ ፡ ፈቃዱ ፡ ለዘ ፡ ፈጠረኒ ፡",
+      "portugues": "A minha alma odiou os ídolos, para guardar-me para fazer a vontade daquele que me criou."
+    },
+    {
+      "unidade": "21:4",
+      "geez": "እስመ ፡ አምላክ ፡ ሕያው ፡ ውእቱ ፡ ወቅዱስ ፡ ውእቱ ፡ ወምእመን ፡ ወጻድቅ ፡ ውእቱ ፡ እምኵሉ ፡ ወአልቦ ፡ በኀቤሁ ፡ ነሢአ ፡ ገጽ ፡ ወነሢአ ፡ ሕልያን ፡ እስመ ፡ አምላክ ፡ ጻድቅ ፡ ውእቱ ፡ ወገባሬ ፡ ኵነኔ ፡ ውእቱ ፡ እምኵሎሙ ፡ እለ ፡ ይትዐደዉ ፡ ትእዛዞ ፡ ወለእለ ፡ ይሜንኑ ፡ ኪዳኖ ።",
+      "portugues": "Pois ele [é] Amlak vivo, e é santo, fiel e justo acima de todos, e não há junto dele acepção de pessoa nem aceitação de suborno; pois ele [é] Amlak justo e executor de julgamento contra todos os que transgridem o seu mandamento e os que desprezam a sua aliança."
+    },
+    {
+      "unidade": "21:5",
+      "geez": "ወአንተኒ ፡ ወልድየ ፡ ዕቀብ ፡ ትእዛዞ ፡ ወሥርዓቶ ፡ ወኵነኔሁ ፡ ወኢትሖር ፡ ድኅሬሆሙ ፡ ለርኩሳን ፡ ወድኅሬሆሙ ፡ ለግልፎ ፡ ወድኅሬሆሙ ፡ ለስብኮ ፡",
+      "portugues": "E tu, meu filho, guarda o seu mandamento, a sua ordenação e o seu julgamento, e não andes atrás dos impuros, nem atrás das imagens esculpidas, nem atrás das imagens fundidas."
+    },
+    {
+      "unidade": "21:6",
+      "geez": "ወኢትብላዕ ፡ ምንተኒ ፡ ደመ ፡ ዘአርዌ ፡ ወእንስሳ ፡ ወዘኵሉ ፡ ዖፍ ፡ ዘይሰርር ፡ ውስተ ፡ ሰማይ ፡",
+      "portugues": "E não comas sangue algum de animal selvagem nem de animal doméstico, nem de qualquer ave que voa no céu."
+    },
+    {
+      "unidade": "21:7",
+      "geez": "ወለእመ ፡ ኀረድከ ፡ ኅርድ ፡ ለጽንሐሐ ፡ ሰላም ፡ ዘይሰጠው ፡ ኅርድዎ ፡ ወደሞሙ ፡ ትክዕዉ ፡ ውስተ ፡ ምሥዋዕ ፡ ወኵሎ ፡ ስብሐ ፡ ጽንሐሕ ፡ ታዐርግ ፡ ውስተ ፡ ምሥዋዕ ፡ ምስለ ፡ ስንዳሌ ፡ ወመሥዋዕተ ፡ ልዉሰ ፡ በቅብእ ፡ ምስለ ፡ ሞጻሕቱ ፡ ታዐርጎ ፡ ኵሎ ፡ ኅቡረ ፡ ዲበ ፡ ምሥዋዕ ፡ ጽንሐሐ ፡ መዓዛ ፡ ሠናይ ፡ ቅድመ ፡ እግዚአብሔር ፡",
+      "portugues": "E se imolares uma vítima para oferta queimada de paz que seja aceita, imolai-a, e derramai o sangue delas sobre o altar; e toda a gordura da oferta queimada oferecerás sobre o altar, com flor de farinha e sacrifício amassado com óleo, com a sua libação: oferecê-lo-ás todo junto sobre o altar, oferta queimada de aroma agradável diante de Egziabher."
+    },
+    {
+      "unidade": "21:8",
+      "geez": "በከመ ፡ ስብሐ ፡ መሥዋዕተ ፡ መድኃኒት ፡ ታነብር ፡ ዲበ ፡ እሳት ፡ ዘዲበ ፡ መሥዋዕት ፡ በከመ ፡ ስብሕ ፡ ዘዲበ ፡ ከርሥ ፡ ወኵሎ ፡ ስብሐ ፡ ዘዲበ ፡ ንዋየ ፡ ውስጥ ፡ ወክልኤ ፡ ኵልያተ ፡ ወኵሎ ፡ ስብሐ ፡ ዘዲቤሆሙ ፡ ወዘዲበ ፡ መናቅዕ ፡ ወከብድ ፡ ምስለ ፡ ኵልያት ፡ ጥብሉለ ፡",
+      "portugues": "Como a gordura do sacrifício de salvação, porás sobre o fogo que [está] sobre o altar[?] como a gordura que [está] sobre o ventre, e toda a gordura que [está] sobre as entranhas, e os dois rins, e toda a gordura que [está] sobre eles e sobre os lombos[?], e o fígado com os rins, separado[?]."
+    },
+    {
+      "unidade": "21:9",
+      "geez": "ወታዐርግ ፡ ዘንተ ፡ ኵሎ ፡ ለመዓዛ ፡ ሠናይ ፡ ዘይሰጠው ፡ ቅድመ ፡ እግዚአብሔር ፡ ምስለ ፡ መሥዋዕቱ ፡ ወምስለ ፡ ሞጻሕቱ ፡ ለመዓዛ ፡ ሠናይ ፡ ኅብስተ ፡ ጽንሐሕ ፡ ለእግዚአብሔር ።",
+      "portugues": "E oferecerás tudo isto para aroma agradável que seja aceito diante de Egziabher, com o seu sacrifício e com a sua libação, para aroma agradável, pão da oferta queimada para Egziabher."
+    },
+    {
+      "unidade": "21:10",
+      "geez": "ወሥጋሁ ፡ ብላዕ ፡ በይእቲ ፡ ዕለት ፡ ወበሳኒታ ፡ ወኢይዕረብ ፡ ላዕሌሁ ፡ ፀሐይ ፡ ዘአመ ፡ ሳኒታ ፡ እስከ ፡ ሶበ ፡ ይትበላዕ ፡ ወኢይትርፍ ፡ ለዕለት ፡ ሣልስት ፡ እስመ ፡ ኢይሠጠዎ ፡ እስመ ፡ ኢኮነ ፡ ኅሩየ ፡ ወኢይትበሀል ፡ እንከ ። ወኵሎሙ ፡ እለ ፡ ይበልዕዎ ፡ ኀጢአተ ፡ ሎሙ ፡ ይነሥኡ ፡ እስመ ፡ ከመዝ ፡ ረከብኩ ፡ ጽሑፈ ፡ ውስተ ፡ መጽሐፈ ፡ አበዊየ ፡ ቀደምት ፡ ውስተ ፡ ነገረ ፡ ኤኖክ ፡ ወውስተ ፡ ነገረ ፡ ኖኅ ።",
+      "portugues": "E come a carne dela naquele dia e no dia seguinte, e não se ponha sobre ela o sol do dia seguinte até que seja comida; e não fique para o terceiro dia, pois não é aceita, pois não é escolhida, e não se diga mais [aceita][?]. E todos os que a comerem tomam pecado para si. Pois assim encontrei escrito no livro dos meus primeiros pais, nas palavras de Enok e nas palavras de Noh."
+    },
+    {
+      "unidade": "21:11",
+      "geez": "ውስተ ፡ ኵሉ ፡ ምሥዋዓቲከ ፡ ትደይ ፡ ፄወ ፡ ወኢይጸራዕ ፡ ኪዳነ ፡ ፄው ፡ ውስተ ፡ ኵሉ ፡ ምሥዋዓቲከ ፡ ቅድመ ፡ እግዚአብሔር ።",
+      "portugues": "Em todos os teus altares porás sal, e não seja abolida a aliança do sal em todos os teus altares diante de Egziabher."
+    },
+    {
+      "unidade": "21:12",
+      "geez": "ወተዐቀብ ፡ በዕፀወ ፡ መሥዋዕት ፡ ከመ ፡ ኢታብእ ፡ ዕፀወ ፡ ዲበ ፡ ምሥዋዕ ፡ ዘንተ ፡ ክመ ፡ ቄጳርሶን ፡ ወዴፍራን ፡ ወሶጋድ ፡ ወሰጠሮቢሎን ፡ ወጲጢን ፡ ወቄድሮን ፡ ወቡራቲ ፡ ወታናክ ፡ ወዕፀ ፡ ዘይት ፡ ምርስኔ ፡ ወድፍን ፡ ወቄዳር ፡ ዘስሙ ፡ አርባት ፡ ወቤስም ፡",
+      "portugues": "E toma cuidado com a lenha do sacrifício: que não tragas lenha sobre o altar [senão] desta, como[?]: qeparson[?], defran[?], sogad[?], satarobilon[?], pitin[?], qedron[?], burati[?], tanak[?], madeira de oliveira, mersene[?], defn[?], qedar, cujo nome [é] arbat[?], e besem[?]."
+    },
+    {
+      "unidade": "21:13",
+      "geez": "ወእምእሉ ፡ ዕፀው ፡ አንብር ፡ መትሕተ ፡ ጽንሐሕ ፡ ዲበ ፡ ምሥዋዕ ፡ ምኩረ ፡ ርእዮሙ ፡ ወኢታንብር ፡ ኵሎ ፡ ዕፀ ፡ ንቁዐ ፡ ወሬዋ ፡ ዕፀወ ፡ ጽኑዓነ ፡ ወጽኑዐ ፡ ዘአልቦ ፡ ምንተኒ ፡ ነውረ ፡ ፍጹመ ፡ ወሐደስተ ፡ ተክለ ፡ ወኢታንብር ፡ ዕፀ ፡ ብሉየ ፡ እስመ ፡ ወፅአ ፡ መዓዛሁ ፡ እስመ ፡ እንከ ፡ አልቦ ፡ መዓዛ ፡ ላዕሌሁ ፡ ከመ ፡ ቀዳማዊ ፡",
+      "portugues": "E destas madeiras põe debaixo da oferta queimada sobre o altar, examinadas na aparência delas; e não ponhas nenhuma madeira rachada nem reva[?]; [mas] madeiras firmes e sólidas, que não tenham defeito algum, perfeitas, e plantas novas; e não ponhas madeira velha, pois o seu aroma saiu, pois não há mais aroma nela como no princípio."
+    },
+    {
+      "unidade": "21:14",
+      "geez": "ዘእንበለ ፡ እሉ ፡ ዕፀው ፡ አልቦ ፡ ዘታነብር ፡ ባዕደ ። እስመ ፡ መዓዛሁ ፡ ፍሉጥ ፡ ወየዐርግ ፡ ጼና ፡ መዓዛሁ ፡ ወስተ ፡ ሰማይ ።",
+      "portugues": "Além destas madeiras, não há outra que ponhas, pois o aroma delas [é] distinto e o cheiro do seu aroma sobe ao céu."
+    },
+    {
+      "unidade": "21:15",
+      "geez": "ዑቅ ፡ ዛትእዛዘ ፡ ወግበራ ፡ ወልድየ ፡ ከመ ፡ ታርትዕ ፡ በኵሉ ፡ ግብርከ ።",
+      "portugues": "Observa este mandamento e cumpre-o, meu filho, para que sejas reto em toda a tua obra."
+    },
+    {
+      "unidade": "21:16",
+      "geez": "ወበኵሉ ፡ ጊዜ ፡ ኩን ፡ ንጹሐ ፡ በሥጋከ ፡ ወኅፅብ ፡ በማይ ፡ ዘእንበለ ፡ ትሖር ፡ ለአዕርጎ ፡ ውስተ ፡ ምሥዋዕ ፡ ወኅፅብ ፡ እዴከ ፡ ወእግረከ ፡ ዘእንበለ ፡ ትቅረብ ፡ ውስተ ፡ መሥዋዕት ፡ ሶበ ፡ ፈጸምከ ፡ አዕርጎ ፡ ግባእ ፡ ወተኀፀብ ፡ እደዊከ ፡ ወእገሪከ ፡",
+      "portugues": "E em todo tempo sê puro no teu corpo, e lava-te com água antes de ires oferecer sobre o altar; e lava a tua mão e o teu pé antes de te aproximares do sacrifício; quando acabares de oferecer, volta e lava as tuas mãos e os teus pés."
+    },
+    {
+      "unidade": "21:17",
+      "geez": "ወኢያስተርኢ ፡ በዲቤክሙ ፡ ኵሉ ፡ ደም ፡ ወውስተ ፡ አልባሲክሙ ፡ ተዐቀብ ፡ ወልድየ ፡ በደም ፡ ተዐቀብ ፡ ጥቀ ፡ ድፍኖ ፡ ምድረ ፡",
+      "portugues": "E não apareça sangue algum sobre vós nem nas vossas vestes. Toma cuidado, meu filho, com o sangue; toma muito cuidado [em] cobri-lo com terra."
+    },
+    {
+      "unidade": "21:18",
+      "geez": "ወኢትብልዑ ፡ እንከ ፡ ደመ ፡ እስመ ፡ ደም ፡ ነፍስ ፡ ይእቲ ፡ ወኢትብላዕ ፡ ምንተኒ ፡ ደመ ።",
+      "portugues": "E não comais mais sangue, pois o sangue é a alma; e não comas sangue algum."
+    },
+    {
+      "unidade": "21:19",
+      "geez": "ወኢትንሣእ ፡ ሕልያነ ፡ ዲበ ፡ ኵሉ ፡ ደመ ፡ ሰብእ ፡ ከመ ፡ ኢይትከዐው ፡ በከ ፡ ዘእንበለ ፡ ኵነኔ ፡ እስመ ፡ ደም ፡ ውእቱ ፡ ዘይትከዐው ፡ ያኀጥኣ ፡ ለምድር ፡ ወደም ፡ ኢትክል ፡ ነጺሐ ፡ እምደመ ፡ ሰብእ ፡ ዘእንበለ ፡ በደመ ፡ ዘከዐዎ ።",
+      "portugues": "E não recebas suborno por nenhum sangue humano, para que não seja derramado em vão, sem julgamento; pois o sangue que é derramado faz a terra pecar[?], e a terra não pode ser purificada do sangue humano senão pelo sangue daquele que o derramou."
+    },
+    {
+      "unidade": "21:20",
+      "geez": "ወኢትንሣእ ፡ ሕልያነ ፡ ወአምኃ ፡ በደመ ፡ ሰብእ ፡ ደመ ፡ በደም ፡ ወይሠጠው ፡ ቅድመ ፡ አምላክ ፡ ልዑል ። ወይከውን ፡ ዑቃቤሁ ፡ ለሠናይ ፡ ወከመ ፡ ትትዐቀብ ፡ እምኵሉ ፡ እኩይ ፡ ወከመ ፡ ያድኅንከ ፡ እምኵሉ ፡ ሞት ።",
+      "portugues": "E não recebas suborno nem presente pelo sangue humano: sangue por sangue, e será aceito diante do Amlak Altíssimo. E a guarda dele será para o bem[?], para que sejas guardado de todo mal e para que te salve de toda morte."
+    },
+    {
+      "unidade": "21:21",
+      "geez": "እሬኢ ፡ አነ ፡ ወልድየ ፡ ኵሎ ፡ ግብረ ፡ እጓለ ፡ እመሕያው ፡ ከመ ፡ ኃጢአት ፡ ወእከይ ፡ ወኵሉ ፡ ግብሮሙ ፡ ርኵስ ፡ ወምናኔ ፡ ወግማኔ ። ወአልቦ ፡ ጽድቀ ፡ ምስሌሆሙ ፡",
+      "portugues": "Eu vejo, meu filho, toda a obra dos humanos: que [é] pecado e maldade, e toda a obra deles [é] impureza, desprezo e contaminação; e não há justiça com eles."
+    },
+    {
+      "unidade": "21:22",
+      "geez": "ተዐቀብ ፡ ኢትሖር ፡ ውስተ ፡ ፍኖቶሙ ፡ ወለከይደ ፡ አሰሮሙ ፡ ወኢትስሐት ፡ ስሕተተ ፡ ለሞት ፡ ቅድመ ፡ አምላክ ፡ ልዑል ። ወየኀብእ ፡ ገጾ ፡ እምኔከ ፡ ወያገብአከ ፡ ውስተ ፡ እደ ፡ አበሳከ ፡ ወይሤርወከ ፡ እምነ ፡ ምድር ፡ ወዘርአከኒ ፡ እምታሕተ ፡ ሰማይ ፡ ወይትሐጐል ፡ ስምከ ፡ ወዘርእከ ፡ እምኵሉ ፡ ምድር ።",
+      "portugues": "Toma cuidado: não andes no caminho deles, nem pises nas pegadas deles, e não erres um erro para a morte diante do Amlak Altíssimo; e ele esconderá a face de ti, e te entregará nas mãos da tua transgressão, e te arrancará da terra, e também a tua descendência de debaixo do céu; e perecerá o teu nome e a tua descendência de toda a terra."
+    },
+    {
+      "unidade": "21:23",
+      "geez": "ተገሐሥ ፡ እምኵሉ ፡ ምግባሪሆሙ ፡ ወእምኵሉ ፡ ርኵሶሙ ፡ ወተዐቀብ ፡ ዑቃቤ ፡ ዘአምላክ ፡ ልዑል ፡ ወግበር ፡ ፈቃዳቲሁ ፡ ወታረትዕ ፡ በኵሉ ።",
+      "portugues": "Afasta-te de todas as obras deles e de toda a impureza deles, e guarda a guarda do Amlak Altíssimo, e faze as suas vontades, e serás reto em tudo."
+    },
+    {
+      "unidade": "21:24",
+      "geez": "ወይባርከከ ፡ በኵሉ ፡ ምግባሪከ ፡ ወያነሥእ ፡ እምኔከ ፡ ተክለ ፡ ጽድቅ ፡ በኵሉ ፡ ምድር ፡ በኵሉ ፡ ትውልደ ፡ ምድር ፡ ወኢይትረመም ፡ ስምየ ፡ ወስምከ ፡ በመትሕተ ፡ ሰማይ ፡ በኵሉ ፡ መዋዕል ፡",
+      "portugues": "E ele te abençoará em todas as tuas obras e levantará de ti uma planta de justiça em toda a terra, em todas as gerações da terra; e o meu nome e o teu nome não serão esquecidos[?] debaixo do céu, por todos os dias."
+    },
+    {
+      "unidade": "21:25",
+      "geez": "ሖር ፡ ወልድየ ፡ በሰላም ፡ ያጽንዕከ ፡ አምላክ ፡ ልዑል ፡ አምላኪየ ፡ ወአምላክከ ፡ ለገቢረ ፡ ፈቃዳቲሁ ፡ ወይባርክ ፡ ኵሎ ፡ ዘርእከ ፡ ተረፈ ፡ ዘርእከ ፡ ለትውልድ ፡ ዘለዓለም ፡ በኵሉ ፡ በረከተ ፡ ጽድቅ ፡ ከመ ፡ ትኩን ፡ በረከተ ፡ በኵሉ ፡ ምድር ።",
+      "portugues": "Vai, meu filho, em paz. O Amlak Altíssimo, meu Amlak e teu Amlak, te fortaleça para fazer as suas vontades, e abençoe toda a tua descendência, o resto da tua descendência, por geração eterna, com toda bênção de justiça, para que sejas bênção em toda a terra."
+    },
+    {
+      "unidade": "21:26",
+      "geez": "ወወፅአ ፡ እምኀቤሁ ፡ እንዘ ፡ ይትፌሣሕ ።",
+      "portugues": "E saiu de junto dele alegrando-se."
+    }
+  ]
+}

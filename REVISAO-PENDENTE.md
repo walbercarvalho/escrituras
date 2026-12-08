@@ -621,3 +621,25 @@ Capítulo 5: sete marcas [?] em cinco versículos. Capítulo 6: dezesseis marcas
 | 16:28 | Pois | [J16-N28](05-traducao/jubileus/01-edicao-comparada/jubileus-16.md#j16-n28) |
 | 16:30 | Em cabanas | [J16-N30](05-traducao/jubileus/01-edicao-comparada/jubileus-16.md#j16-n30) |
 | 16:31 | Coração de palma | [J16-N31](05-traducao/jubileus/01-edicao-comparada/jubileus-16.md#j16-n31) |
+
+## Jubileus 17-21, 08/12/2026
+
+21 marcas [?] em 15 versículos. Original integral, português, motivo e nota nos índices de [17](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-17-pendencias.json), [18](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-18-pendencias.json), [19](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-19-pendencias.json), [20](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-20-pendencias.json), [21](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-21-pendencias.json). As marcas cobrem forma do impresso mantida (17:1), frase estranha do próprio texto (18:12, 19:10, 20:2), sentido que o Leslau não fecha (19:18, 21:8, 21:13), leitura ambígua (19:19, 19:20, 20:4, 21:10, 21:20), escolha do ge’ez contra a emenda corrente (20:6, 21:8, 21:19) e árvores sem identificação segura (21:12).
+
+| Unidade | Motivo | Nota |
+|---|---|---|
+| 17:1 | Deixou o peito; banquete | [J17-N01](05-traducao/jubileus/01-edicao-comparada/jubileus-17.md#j17-n01) |
+| 18:12 | Preso, e vinha | [J18-N12](05-traducao/jubileus/01-edicao-comparada/jubileus-18.md#j18-n12) |
+| 19:10 | Batuel gerou-os | [J19-N10](05-traducao/jubileus/01-edicao-comparada/jubileus-19.md#j19-n10) |
+| 19:18 | Povo duradouro | [J19-N18](05-traducao/jubileus/01-edicao-comparada/jubileus-19.md#j19-n18) |
+| 19:19 | Em justiça | [J19-N19](05-traducao/jubileus/01-edicao-comparada/jubileus-19.md#j19-n19) |
+| 19:20 | Com amor | [J19-N20](05-traducao/jubileus/01-edicao-comparada/jubileus-19.md#j19-n20) |
+| 20:2 | Em toda guerra | [J20-N02](05-traducao/jubileus/01-edicao-comparada/jubileus-20.md#j20-n02) |
+| 20:4 | Atrás dos olhos | [J20-N04](05-traducao/jubileus/01-edicao-comparada/jubileus-20.md#j20-n04) |
+| 20:6 | Jactância | [J20-N06](05-traducao/jubileus/01-edicao-comparada/jubileus-20.md#j20-n06) |
+| 21:8 | Como, assim; envolto | [J21-N08](05-traducao/jubileus/01-edicao-comparada/jubileus-21.md#j21-n08) |
+| 21:10 | Não se diga mais | [J21-N10](05-traducao/jubileus/01-edicao-comparada/jubileus-21.md#j21-n10) |
+| 21:12 | As árvores | [J21-N12](05-traducao/jubileus/01-edicao-comparada/jubileus-21.md#j21-n12) |
+| 21:13 | Rewa; firmes e firme | [J21-N13](05-traducao/jubileus/01-edicao-comparada/jubileus-21.md#j21-n13) |
+| 21:19 | E o sangue | [J21-N19](05-traducao/jubileus/01-edicao-comparada/jubileus-21.md#j21-n19) |
+| 21:20 | Para o bem | [J21-N20](05-traducao/jubileus/01-edicao-comparada/jubileus-21.md#j21-n20) |

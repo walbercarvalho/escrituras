@@ -1,0 +1,40 @@
+{
+  "data": "08/12/2026",
+  "pedido": "Sim, 17 a 21 (F40). Conferência integral antes da tradução, pela seção Correção de transcrição recebida do AGENTS.md (F37).",
+  "paginas": "CSCO510 p.99-119/PDF116-136",
+  "unidades": {
+    "17": 18,
+    "18": 19,
+    "19": 31,
+    "20": 13,
+    "21": 26
+  },
+  "falhas": 26,
+  "versiculos_corrigidos": 24,
+  "palavras_puladas": [
+    "18:10",
+    "20:2"
+  ],
+  "pontuacao_ou_colchete": [
+    "17:6",
+    "17:14",
+    "18:8",
+    "19:7",
+    "21:24"
+  ],
+  "mantido_recebido_com_nota": [
+    "17:1 ደስሐቅ: o impresso traz ደ como primeira letra na segunda ocorrência do nome (linha 3); o lema do aparato é ወልዱ ፡ ይስሐቅ (tr. 20). Provável erro tipográfico do impresso. Fica a forma recebida, igual ao impresso; a tradução lê Yeshaq, com [?] e nota.",
+    "17:3 አፉሁ ፡ ለፈጣሬ: o impresso não mostra divisor entre as duas palavras; provável falha tipográfica. Fica o divisor recebido, que não muda o texto.",
+    "17:10 ኤልያስ: impresso com clareza; a consulta posterior ao Leslau (ʾelyās p.21/PDF73) dá oliveira, do grego elaia; ver a nota de 17:10.",
+    "18:3 ወስተ: o texto principal traz ወስተ; o lema do aparato é ውስተ. Fica a forma impressa; a tradução segue ውስተ (para, em), com nota.",
+    "19:6 ሤጦ e 19:28 ይመብሉ: confirmados no impresso. Na conferência, ይመብሉ pareceu erro por ይመልኩ; a consulta posterior ao Leslau achou o verbo mabbala, dominar (p.328/PDF380, imagem aberta). A forma impressa está certa e fica sem [?].",
+    "19:22 ኆልቆ ፡ ኆፃ e ይትኌለቁ: o escaneado não separa os pares de letra nesta linha. Fica a forma recebida.",
+    "19:29 ሖር: a gramática pede ሑር (vai, imperativo); a transcrição é igual ao impresso. Fica a forma impressa; a tradução segue o sentido claro, com nota.",
+    "20 e 21:7 ኀረድከ ፡ ኅርድ: o escaneado não separa ኀ de ኅ. Fica a forma recebida.",
+    "21:12 ክመ, 21:14 ወስተ, 21:15 ዛትእዛዘ e 21:19 ያኀጥኣ: a transcrição é igual ao impresso, sem lema no aparato. Fica a forma impressa; a tradução segue o sentido do contexto (ከመ, ውስተ, ዛተ ፡ ትእዛዘ), com nota. Para ክመ, o CSCO511 p.123/PDF160 registra ከመ nos manuscritos 9(?), 20 e 39.",
+    "17:9-12 ወሖረት: confirmado no impresso."
+  ],
+  "colchetes_do_editor": [
+    "Não há trechos entre colchetes do editor nos capítulos 17 a 21."
+  ]
+}

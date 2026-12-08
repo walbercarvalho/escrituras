@@ -1,0 +1,83 @@
+[
+  {
+    "unidade": "17:1",
+    "recebido": "ኀድገ",
+    "trabalho": "ኀደገ",
+    "fonte": "CSCO510 p.99/PDF116, linha 3, ampliação; sem lema no aparato",
+    "motivo": "Segunda letra ደ de primeira ordem, igual à de ኀደገ na linha 1: desmamou.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 17-21 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "17:6",
+    "recebido": "ወዘርእ ።",
+    "trabalho": "ወዘርእ ፡",
+    "fonte": "CSCO510 p.100/PDF117, linha 3, ampliação",
+    "motivo": "Pontuação: divisor de palavra antes de 17:7.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 17-21 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "17:7",
+    "recebido": "ወልዳስ",
+    "trabalho": "ወልዳሰ",
+    "fonte": "CSCO510 p.100/PDF117, linha 3, ampliação; lema do aparato -ሰ (om. 20 25 35 63)",
+    "motivo": "Última letra ሰ, partícula enfática -ሰ: e quanto ao filho dela.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 17-21 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "17:13",
+    "recebido": "ሎሙ",
+    "trabalho": "ሎቱ",
+    "fonte": "CSCO510 p.101/PDF118, linha 2, ampliação; lema do aparato ሎቱ ፡ እሙ",
+    "motivo": "Pronome singular: tomou para ele.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 17-21 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "17:14",
+    "recebido": "ጸዋዕክዎ ።",
+    "trabalho": "ጸዋዕክዎ ፡",
+    "fonte": "CSCO510 p.101/PDF118, linha 5, ampliação",
+    "motivo": "Pontuação: divisor de palavra antes de 17:15.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 17-21 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "17:16",
+    "recebido": "ወሀይምን",
+    "trabalho": "መሀይምን",
+    "fonte": "CSCO510 p.101/PDF118, linha 13, ampliação; lema do aparato መሀይምን",
+    "motivo": "Primeira letra መ, igual à de መሀይምን em 17:15: fiel. A forma recebida não dá palavra.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 17-21 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "17:17",
+    "recebido": "ወአመከሮ",
+    "trabalho": "ወአመክሮ",
+    "fonte": "CSCO510 p.101/PDF118, linha 16, ampliação; lema do aparato አመክሮ (-ከ- 48)",
+    "motivo": "Terceira letra ክ, igual à de አመክሮ na linha 15 e à de ዘታሜክሮ na linha 14.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 17-21 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "17:17",
+    "recebido": "ወአመከሮ",
+    "trabalho": "ወአመክሮ",
+    "fonte": "CSCO510 p.101/PDF118, linha 16, ampliação; lema do aparato na p.102 (-ከ- 48)",
+    "motivo": "Mesma letra das outras ocorrências.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 17-21 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "17:18",
+    "recebido": "በዘአመከሮ",
+    "trabalho": "በዘአመክሮ",
+    "fonte": "CSCO510 p.102/PDF119, linha 2, ampliação; lema do aparato አመክሮ",
+    "motivo": "Mesma letra de ወአመክሮ ፡ በይስማዔል na linha 1.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 17-21 contra o impresso, antes da tradução"
+  }
+]

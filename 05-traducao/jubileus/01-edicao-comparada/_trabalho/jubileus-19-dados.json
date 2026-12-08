@@ -1,0 +1,333 @@
+{
+  "livro": "መጽሐፈ ኩፋሌ (Livro das Divisões; Jubileus)",
+  "capitulo": 19,
+  "data": "08/12/2026",
+  "estado": "rascunho",
+  "base_continua": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho",
+  "limites": "Primeiro português escrito do ge’ez de trabalho antes de abrir o apoio; preservado em jubileus-19-primeiro-rascunho.json. Apoio CSCO511 p.109-115/PDF146-152 comparado depois. Ajustes feitos depois da comparação ou das consultas estão declarados nas notas. Emendas e suplementos do apoio inglês não entraram no texto. Não é colação exaustiva dos manuscritos. Texto ge’ez do capítulo conferido inteiro contra o impresso CSCO510 em 08/12/2026, antes da tradução. Verbetes que não foram localizados no Leslau nesta sessão ficam marcados [?] e listados nas notas.",
+  "retificacoes_transcricao": [
+    {
+      "unidade": "19:7",
+      "recebido": "ለሳራ ።",
+      "trabalho": "ለሳራ ፡",
+      "fonte": "CSCO510 p.106/PDF123, linha 15, ampliação",
+      "motivo": "Pontuação: divisor de palavra antes de 19:8, que continua a frase.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 17-21 contra o impresso, antes da tradução"
+    }
+  ],
+  "termos_glossario": "Ket, Qariyatarbaq, Mambram, Rebqa, Batuel, Laba, Melka (ሜልከ), Ketura e os filhos de Ketura propostos conforme o impresso; Batuelawiyan[?] em aberto. Não é aprovação.",
+  "registros": [
+    {
+      "unidade": "19:1",
+      "geez": "ወበዓመት ፡ አሐዱ ፡ ዘሱባዔ ፡ ቀዳሚ ፡ በዘ ፡ አርብዓ ፡ ወክልኤቱ ፡ ኢዮቤልዉ ፡ ተመይጠ ፡ አብርሃም ፡ ወኀደረ ፡ አንጸረ ፡ ኬብሮን ፡ ዛቲ ፡ ይእቲ ፡ ቀሪያታርባቅ ፡ ክልኤ ፡ ሱባዔ ፡ ዓመት ።",
+      "portugues": "E no primeiro ano da primeira semana do quadragésimo segundo jubileu, Abreham voltou e habitou defronte de Kebron, esta é Qariyatarbaq, duas semanas de anos.",
+      "nota_id": "J19-N01",
+      "nota_titulo": "Qariyatarbaq",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:1. ቀሪያታርባቅ: Qariyatarbaq (Quiriate-Arba), escrito como uma só palavra; ኬብሮን: Kebron (Hebrom). CSCO511 p.109-110/PDF146-147: o latim omite primeiro; Charles achou a data cronologicamente difícil. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Nomes escritos pela regra única do glossário, primeira ordem a e sexta ordem pronunciada e, revista na finalização de 08/12/2026.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:2",
+      "geez": "ወበዓመት ፡ ቀዳሚ ፡ ዘሱባዔ ፡ ሣልስ ፡ ዘዝ ፡ ኢዮቤልዉ ፡ ተፈጸመ ፡ መዋዕለ ፡ ሕይወተ ፡ ሳራ ፡ ወሞተት ፡ በኬብሮን ።",
+      "portugues": "E no primeiro ano da terceira semana deste jubileu completaram-se os dias da vida de Sara, e ela morreu em Kebron.",
+      "nota_id": "J19-N02",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:2. Comparado com o apoio CSCO511 p.109-115/PDF146-152: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:3",
+      "geez": "ወሖረ ፡ አብርሃም ፡ ከመ ፡ ይብኪያ ፡ ወይቅብራ ። ወናሜክሮ ፡ እመ ፡ ይትዔገሥ ፡ መንፈሱ ፡ ወኢይትአነተል ፡ በቃለ ፡ አፉሁ ፡ ወተረክበ ፡ በዝኒ ፡ ዕጉሠ ፡ ወኢተሀውከ ።",
+      "portugues": "E Abreham foi para chorá-la e sepultá-la. E nós o provávamos, [para ver] se o seu espírito seria paciente e se não se impacientaria na palavra da sua boca; e também nisto foi achado paciente e não se perturbou.",
+      "nota_id": "J19-N03",
+      "nota_titulo": "Paciente",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:3. ይትዔገሥ, ዕጉሠ, ትዕግሥት: ser paciente, paciente, paciência (Leslau taʿaggaśa p.59/PDF111). ተአነተለ: impacientar-se, como em 17:18 (Leslau p.33/PDF85); CSCO511 p.110/PDF147 confirma o sentido. ተሀውከ: perturbar-se (Leslau tahawka p.220/PDF272). ናሜክሮ: nós o provávamos; fala o anjo.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:4",
+      "geez": "እስመ ፡ በትዕግሥተ ፡ መንፈስ ፡ ተናገረ ፡ ምስለ ፡ ውሉደ ፡ ኬጥ ፡ ከመ ፡ የሀብዎ ፡ መካነ ፡ ከመ ፡ ይቅበር ፡ በድኖ ፡ ውስቴቱ ።",
+      "portugues": "Pois com paciência de espírito falou com os filhos de Ket, para que lhe dessem um lugar para sepultar nele o seu morto.",
+      "nota_id": "J19-N04",
+      "nota_titulo": "Filhos de Ket",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:4. ኬጥ: Ket (Hete); filhos de Ket, os heteus. በድን: morto, cadáver (Leslau badn p.87/PDF139).",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:5",
+      "geez": "ወእግዚአብሔር ፡ ወሀቦ ፡ ሞገሰ ፡ ሎቱ ፡ በቅድመ ፡ ኵሎሙ ፡ እለ ፡ ይሬእይዎ ። ወአስተብቍዐ ፡ በየውሀት ፡ እምኀበ ፡ ውሉደ ፡ ኬጥ ፡ ወወሀብዎ ፡ ምድረ ፡ በዐት ፡ ዘካዕበት ፡ ዘአንጸረ ፡ መምብራም ፡ እንተ ፡ ይእቲ ፡ ኬብሮን ፡ በአርብዓ ፡ ብሩር ፡",
+      "portugues": "E Egziabher lhe deu graça diante de todos os que o viam. E pediu com mansidão aos filhos de Ket, e deram-lhe a terra da caverna dupla, que [está] defronte de Mambram, que é Kebron, por quarenta [peças de] prata.",
+      "nota_id": "J19-N05",
+      "nota_titulo": "Quarenta de prata",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:5. ሞገስ: graça (Leslau mogas p.333/PDF385). የውሀት: mansidão (Leslau yawwəhat p.628/PDF680). በዐት: caverna (Leslau baʾatt p.114/PDF166). ዘካዕበት: dupla (Leslau kāʿ(ə)bat p.271/PDF323), a caverna de Macpela. መምብራም: Mambram (Manre). ብሩር: prata (Leslau bərur p.106/PDF158). O ge’ez diz quarenta; o latim e Gn 23:16 têm quatrocentos. CSCO511 p.110/PDF147: o número 40 é unânime nos manuscritos etíopes; VanderKam supõe confusão no grego e traduz 400. Fica o ge’ez.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:6",
+      "geez": "ወእሙንቱሂ ፡ ያስተበቍዕዎ ፡ እንዘ ፡ ይብሉ ፡ ነሀብከ ፡ በከ ፡ ወኢነሥአ ፡ እምእዴሆሙ ፡ በከ ፡ እስመ ፡ ወሀበ ፡ ሤጦ ፡ ለመካን ፡ ብሩረ ፡ ፍጹመ ። ወሰገደ ፡ ሎሙ ፡ ካዕበ ፡ ወእምዝ ፡ ቀበረ ፡ በድኖ ፡ ውስተ ፡ በዐት ፡ ዘካዕበት ።",
+      "portugues": "E eles também lhe suplicavam, dizendo: Damos-te de graça. E ele não [a] tomou da mão deles de graça, pois deu o preço do lugar, prata completa. E prostrou-se diante deles outra vez, e depois sepultou o seu morto na caverna dupla.",
+      "nota_id": "J19-N06",
+      "nota_titulo": "De graça",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:6. በከ: em vão, por nada (Leslau bakka p.94/PDF146: in vain, for nothing). Aqui, de graça, sem pagamento. ሤጦ: preço (Leslau śeṭ p.540/PDF592), confirmado no impresso. ብሩረ ፡ ፍጹመ: prata completa.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:7",
+      "geez": "ወኮነ ፡ ኵሉ ፡ መዋዕለ ፡ ሕይወታ ፡ ለሳራ ፡ ምእት ፡ ወዕሥራ ፡ ወሰብዐቱ ፡ እሉ ፡ ዝክልኤ ፡ ኢዮቤልዉ ፡ ወአርባዕቱ ፡ ሱባዔ ፡ ወዓመት ፡ አሐዱ ፡ ዝንቱ ፡ መዋዕለ ፡ ዓመታተ ፡ ሕይወታ ፡ ለሳራ ፡",
+      "geez_recebido": "ወኮነ ፡ ኵሉ ፡ መዋዕለ ፡ ሕይወታ ፡ ለሳራ ፡ ምእት ፡ ወዕሥራ ፡ ወሰብዐቱ ፡ እሉ ፡ ዝክልኤ ፡ ኢዮቤልዉ ፡ ወአርባዕቱ ፡ ሱባዔ ፡ ወዓመት ፡ አሐዱ ፡ ዝንቱ ፡ መዋዕለ ፡ ዓመታተ ፡ ሕይወታ ፡ ለሳራ ።",
+      "portugues": "E todos os dias da vida de Sara foram cento e vinte e sete [anos]: estes [são] dois jubileus, quatro semanas e um ano. Estes [são] os dias dos anos da vida de Sara.",
+      "nota_id": "J19-N07",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:7. Comparado com o apoio CSCO511 p.109-115/PDF146-152: sem diferença de sentido que pedisse ajuste. Transcrição corrigida contra o impresso: recebido ለሳራ ።, impresso ለሳራ ፡; CSCO510 p.106/PDF123, linha 15, ampliação. Pontuação: divisor de palavra antes de 19:8, que continua a frase.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:8",
+      "geez": "ወዝመከራ ፡ ዓሥር ፡ በዘ ፡ ተመከረ ፡ ቦቱ ፡ አብርሃም ፡ ወተረክበ ፡ ምእመነ ፡ ዕጉሠ ፡ መንፈስ ፡",
+      "portugues": "E esta [é] a décima provação com que Abreham foi provado; e foi achado fiel, paciente de espírito.",
+      "nota_id": "J19-N08",
+      "nota_titulo": "Décima provação",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:8. መከራ: provação (Leslau makarā p.340-341/PDF392-393: trial, testing). ምእመን: fiel (ver 17:15).",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:9",
+      "geez": "ወኢይቤ ፡ ቃለ ፡ በእንተ ፡ ንባብ ፡ ዘምድር ፡ ዘይቤ ፡ እግዚአብሔር ፡ የሀባ ፡ ኪያሃ ፡ ሎቱ ፡ ወለዘርኡ ፡ እምድኅሬሁ ። ወመካነ ፡ አስተብቍዐ ፡ በህየ ፡ ከመ ፡ ይቅበር ፡ በድኖ ፡ እስመ ፡ ተረክበ ፡ መሃይምነ ፡ ወተጽሕፈ ፡ ዐርከ ፡ እግዚአብሔር ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ።",
+      "portugues": "E não disse palavra a respeito da palavra da terra, que Egziabher dissera que lha daria, a ele e à sua descendência depois dele; e pediu ali um lugar para sepultar o seu morto, pois foi achado crente; e foi escrito amigo de Egziabher nas tábuas do céu.",
+      "nota_id": "J19-N09",
+      "nota_titulo": "A palavra da terra",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:9. ንባብ: palavra, fala. O primeiro português pôs promessa, que é interpretação; volta o literal. CSCO511 p.111/PDF148: Littmann e Rönsch entendem promessa; Dillmann dá rumor; os manuscritos se dividem entre ዘምድር e ዘበምድር, e o texto de trabalho tem ዘምድር. መሃይምን: crente (ver 17:15). ዐርከ: amigo (Leslau ʿark p.70/PDF122). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:10",
+      "geez": "ወበዓመት ፡ ራብዕ ፡ ሎቱ ፡ ነሥአ ፡ ለይስሐቅ ፡ ወልዱ ፡ ብእሲተ ፡ ወስማ ፡ ርብቃ ፡ ወለተ ፡ ባቱኤል ፡ ወልደ ፡ ናኮር ፡ እኅወ ፡ አብርሃም ፡ እኅተ ፡ ላባ ፡ ወባቱኤል ፡ ወለዶሙ ፡ ለባቱኤላዊያን ፡ ወልደ ፡ ሜልከ ፡ ዘብእሲተ ፡ ናኮር ፡ እኅወ ፡ አብርሃም ።",
+      "portugues": "E no quarto ano dela tomou para Yeshaq, seu filho, uma mulher, e o nome dela [era] Rebqa, filha de Batuel, filho de Nakor, irmão de Abreham; irmã de Laba; e Batuel gerou-os, aos batuelawiyan[?]; filho de Melka, a mulher de Nakor, irmão de Abreham.",
+      "nota_id": "J19-N10",
+      "nota_titulo": "Batuel gerou-os",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:10. ወባቱኤል ፡ ወለዶሙ ፡ ለባቱኤላዊያን: literal e Batuel gerou-os, aos batuelawiyan[?]. CSCO511 p.111-112/PDF148-149: o latim não tem a oração e traz filha de Batuel duas vezes; Berger explica a palavra estranha como duas palavras gregas unidas (de Batuel e filha). O texto fica como está. ርብቃ: Rebqa (Rebeca); ባቱኤል: Batuel (Betuel); ላባ: Laba (Labão); ሜልከ: Melka (Milca), grafia distinta de ሜልካ de 8:5, outra pessoa; ናኮር: Nakor.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:11",
+      "geez": "ወአብርሃም ፡ ነሥአ ፡ ሎቱ ፡ ሣልስተ ፡ ብእሲተ ፡ ወስማ ፡ ኬጡራ ፡ እምነ ፡ ውሉደ ፡ ልደ ፡ ቤቱ ፡ አመ ፡ ሞተት ፡ አጋር ፡ እምቅድመ ፡ ሳራ ፡",
+      "portugues": "E Abreham tomou para si uma terceira mulher, e o nome dela [era] Ketura, dentre os filhos dos nascidos da sua casa, quando Agar morreu, antes de Sara.",
+      "nota_id": "J19-N11",
+      "nota_titulo": "Nascidos da sua casa",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:11. ልደ ፡ ቤት: nascido em casa (Leslau ləda bet p.613/PDF665: home-born slave). ኬጡራ: Ketura (Quetura). CSCO511 p.112/PDF149: o latim tem filhas onde o ge’ez tem filhos, e porque onde o ge’ez tem quando. Fica o ge’ez.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:12",
+      "geez": "ወወለደት ፡ ሎቱ ፡ ውሉደ ፡ ስድስተ ፡ ዘንበሪሃ ፡ ወያክስንሃ ፡ ወማዳይሃ ፡ ወማዳንሃ ፡ ወኢያዝቦቅሃ ፡ ወሴሂያሃ ፡ በክልኤ ፡ ሱባዔ ፡ ዓመት ።",
+      "portugues": "E ela lhe deu à luz seis filhos: Zanbari, Yaksen, Maday, Madan, Iyazboq e Sehiya, em duas semanas de anos.",
+      "nota_id": "J19-N12",
+      "nota_titulo": "Filhos de Ketura",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:12. Nomes conforme o impresso, sem a marca de acusativo -ሃ: ዘንበሪ, Zanbari (Zinrã); ያክስን, Yaksen (Jocsã); ማዳይ, Maday (Medã); ማዳን, Madan (Midiã); ኢያዝቦቅ, Iyazboq (Isbaque); ሴሂያ, Sehiya (Suá). CSCO511 p.112/PDF149 anota as formas latinas.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:13",
+      "geez": "ወበሱባዔ ፡ ሳድስ ፡ በካልእ ፡ ዓመቱ ፡ ወለደት ፡ ርብቃ ፡ ለይስሐቅ ፡ ክልኤ ፡ ደቂቀ ፡ ያዕቆብሃ ፡ ወዔሳውሃ ፡ ወያዕቆብሰ ፡ ፍጹም ፡ ወራትዕ ፡ ወዔሳው ፡ ውእቱ ፡ ብእሲ ፡ ድሩክ ፡ ወሐቃላዊ ፡ ወጸጓር ፡ ወያዕቆብ ፡ የኀድር ፡ ውስተ ፡ ምጽላላት ፡",
+      "portugues": "E na sexta semana, no seu segundo ano, Rebqa deu à luz para Yeshaq dois filhos, Yaaqob e Esaw. E Yaaqob [era] perfeito e reto; e Esaw era homem duro, do campo e peludo; e Yaaqob habitava em tendas.",
+      "nota_id": "J19-N13",
+      "nota_titulo": "Perfeito e reto; duro",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:13. ፍጹም: perfeito; CSCO511 p.112-113/PDF149-150: o latim tem liso, que Charles seguiu; VanderKam vê Gn 25:27. ድሩክ: duro (Leslau dəruk p.142/PDF194: hard, harsh). ሐቃላዊ: do campo (Leslau ḥaqqālāwi p.239/PDF291). ጸጓር: peludo (Leslau ṣaggʷār p.550/PDF602). ምጽላላት: tendas (Leslau məṣlāl p.555/PDF607). ያዕቆብ: Yaaqob; ዔሳው: Esaw.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:14",
+      "geez": "ወልህቁ ፡ ወራዙት ፡ ወተምህረ ፡ ያዕቆብ ፡ መጽሐፈ ፡ ወዔሳውሰ ፡ ኢተምህረ ፡ እስመ ፡ ብእሲ ፡ ሐቃላዊ ፡ ውእቱ ፡ ወነዓዊ ፡ ወተምህረ ፡ ፀብአ ፡ ወኵሉ ፡ ግብሩ ፡ ድሩክ ።",
+      "portugues": "E os jovens cresceram; e Yaaqob aprendeu a escrita, mas Esaw não aprendeu, pois era homem do campo e caçador, e aprendeu a guerra; e toda a sua obra [era] dura.",
+      "nota_id": "J19-N14",
+      "nota_titulo": "Jovens; caçador",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:14. ወራዙት: jovens (Leslau wareẓā, pl. warāzut, p.619/PDF671). ነዓዊ: caçador (Leslau naʿāwi p.382/PDF434). መጽሐፈ: escrita, literal livro.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:15",
+      "geez": "ወያፈቅር ፡ ያዕቆብሃ ፡ አብርሃም ፡ ወይስሐቅ ፡ ዔሳውሃ ።",
+      "portugues": "E Abreham amava Yaaqob, e Yeshaq [amava] Esaw.",
+      "nota_id": "J19-N15",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:15. Comparado com o apoio CSCO511 p.109-115/PDF146-152: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:16",
+      "geez": "ወርእየ ፡ አብርሃም ፡ ግብሮ ፡ ለዔሳው ፡ ወአእመረ ፡ ከመ ፡ በያዕቆብ ፡ ይጼዋዕ ፡ ሎቱ ፡ ስም ፡ ወዘርእ ። ወጸውዓ ፡ ለርብቃ ፡ ወአዘዛ ፡ በእንተ ፡ ያዕቆብ ፡ እስመ ፡ ርእየ ፡ ከመ ፡ ይእቲኒ ፡ ታፈቅሮ ፡ ለያዕቆብ ፡ ፈድፋደ ፡ እምነ ፡ ዔሳው ፡",
+      "portugues": "E Abreham viu a obra de Esaw e soube que em Yaaqob seria chamado para ele nome e descendência. E chamou Rebqa e lhe deu ordem a respeito de Yaaqob, pois viu que ela também amava Yaaqob muito mais do que Esaw.",
+      "nota_id": "J19-N16",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:16. Comparado com o apoio CSCO511 p.109-115/PDF146-152: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:17",
+      "geez": "ወይቤላ ፡ ወለትየ ፡ ዕቀቢ ፡ ወልድየ ፡ ያዕቆብሃ ፡ እስመ ፡ ውእቱ ፡ ይከውን ፡ ህየንቴየ ፡ ዲበ ፡ ምድር ፡ ወለበረከት ፡ በማእከለ ፡ ውሉደ ፡ ሰብእ ፡ ወለኵሉ ፡ ዘርአ ፡ ሴም ፡ ለትምክሕት ፡",
+      "portugues": "E disse-lhe: Minha filha, guarda o meu filho Yaaqob, pois ele será em meu lugar sobre a terra, e para bênção no meio dos filhos dos humanos, e para toda a descendência de Sem, para glória.",
+      "nota_id": "J19-N17",
+      "nota_titulo": "Para glória",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:17. ወለኵሉ ፡ ዘርአ ፡ ሴም ፡ ለትምክሕት: e para toda a descendência de Sem, para glória; as duas preposições voltam ao texto. ትምክሕት: glória (Leslau təmkəḥt p.339/PDF391: glory, vainglory, boasting). CSCO511 p.113/PDF150: a palavra traduz o hebraico de louvor em Dt 10:21; o latim tem minha descendência. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:18",
+      "geez": "እስመ ፡ አአምር ፡ ከመ ፡ ኪያሁ ፡ የኀሪ ፡ እግዚአብሔር ፡ ሎቱ ፡ ለሕዝብ ፡ ቃውም ፡ እምኵሎሙ ፡ እለ ፡ ዲበ ፡ ገጸ ፡ ምድር ።",
+      "portugues": "Pois sei que a ele Egziabher escolherá para si por povo duradouro[?] dentre todos os que [estão] sobre a face da terra.",
+      "nota_id": "J19-N18",
+      "nota_titulo": "Povo duradouro",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:18. ቃውም: Leslau qāwm p.455/PDF507: protector, patron, defender; os vizinhos qawāmi (stable, permanent) e qəwwum (settled, fixed). A frase repete Dt 7:6, onde Israel é povo de propriedade (LXX περιούσιος). CSCO511 p.113-114/PDF150-151: Charles julgou corrompidas todas as leituras etíopes; o latim tem santo; o manuscrito 9 tem outra forma. Fica duradouro[?], do sentido de qawāmi, para revisão.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:19",
+      "geez": "ወናሁ ፡ ይስሐቅ ፡ ወልድየ ፡ ያፈቅሮ ፡ ለዔሳው ፡ እምነ ፡ ያዕቆብ ፡ ወአነ ፡ እሬእየኪ ፡ መፍቀሪተ ፡ ጽድቅ ፡ ያዕቆብሃ ፡",
+      "portugues": "E eis que Yeshaq, meu filho, ama Esaw mais do que Yaaqob; e eu vejo que tu amas Yaaqob em justiça[?].",
+      "nota_id": "J19-N19",
+      "nota_titulo": "Em justiça",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:19. መፍቀሪተ ፡ ጽድቅ ፡ ያዕቆብሃ: literal amante de justiça, Yaaqob. Duas leituras: tu, amante da justiça, [amas] Yaaqob; ou tu amas Yaaqob com justiça. CSCO511 p.114/PDF151: rightly, sem nota. Fica [?].",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:20",
+      "geez": "ወስኪ ፡ ዓዲ ፡ አሠንዮ ፡ ላዕሌሁ ፡ ወይኩና ፡ አዕይንቲኪ ፡ ላዕሌሁ ፡ ለፍቁር ። እስመ ፡ ውእቱ ፡ ይከውነነ ፡ ለበረከት ፡ ዲበ ፡ ምድር ፡ እምይእዜ ፡ ወእስከ ፡ ኵሉ ፡ ትውልደ ፡ ዓለም ፡",
+      "portugues": "E acrescenta ainda o fazer-lhe bem, e estejam os teus olhos sobre ele com amor[?], pois ele nos será para bênção sobre a terra, de agora até todas as gerações da eternidade.",
+      "nota_id": "J19-N20",
+      "nota_titulo": "Com amor",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:20. ወስኪ ፡ ዓዲ ፡ አሠንዮ: acrescenta ainda o fazer bem (Leslau ʾaśannaya p.531/PDF583: do good, treat well). ለፍቁር: com amor[?]; também para o amado ou como amado (Leslau fəqur p.164/PDF216: loved, beloved). CSCO511 p.114/PDF151: lovingly. ትውልደ ፡ ዓለም: gerações da eternidade, como em 4:26; o CSCO511 lê história da terra, porque ዓለም também é mundo.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:21",
+      "geez": "ይጽንዓ ፡ እደዊኪ ፡ ወትትፈሣሕ ፡ ልብኪ ፡ በወልድኪ ፡ ያዕቆብ ። እስመ ፡ ኪያሁ ፡ አፍቀርኩ ፡ ፈድፋደ ፡ እምኵሎሙ ፡ ውሉድየ ፡ እስመ ፡ ለዓለም ፡ ይትባረክ ፡ ወዘርኡ ፡ ይከውን ፡ ዘይመልእ ፡ ኵላ ፡ ምድረ ፡",
+      "portugues": "Sejam fortes as tuas mãos, e alegre-se o teu coração no teu filho Yaaqob, pois a ele amei muito mais do que a todos os meus filhos; pois para sempre será abençoado, e a sua descendência será a que enche toda a terra.",
+      "nota_id": "J19-N21",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:21. Comparado com o apoio CSCO511 p.109-115/PDF146-152: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:22",
+      "geez": "እመ ፡ ይክል ፡ ሰብእ ፡ ኆልቆ ፡ ኆፃ ፡ ምድር ፡ ከማሁ ፡ ይትኌለቁ ፡ ዘርኡሂ ፡",
+      "portugues": "Se o homem puder contar a areia da terra, assim também será contada a sua descendência.",
+      "nota_id": "J19-N22",
+      "nota_titulo": "Areia da terra",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:22. ኆልቆ: contar (Leslau ḫʷallaqʷa p.261/PDF313, já consultado em 14:4). O escaneado não separa com segurança ኆ de ኈ nesta linha; fica a forma recebida.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:23",
+      "geez": "ወኵሎን ፡ በረከት ፡ እለ ፡ ባረከኒ ፡ እግዚአብሔር ፡ ኪያየ ፡ ወዘርእየ ፡ ለያዕቆብ ፡ ወለዘርኡ ፡ ይኩን ፡ ኵሎ ፡ መዋዕለ ፡",
+      "portugues": "E todas as bênçãos com que Egziabher me abençoou, a mim e à minha descendência, sejam para Yaaqob e para a sua descendência todos os dias.",
+      "nota_id": "J19-N23",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:23. Comparado com o apoio CSCO511 p.109-115/PDF146-152: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:24",
+      "geez": "ወበዘርኡ ፡ ይትባረክ ፡ ስምየ ፡ ወስመ ፡ አበዊየ ፡ ሴም ፡ ወኖኅ ፡ ወሄኖክ ፡ ወመላልኤል ፡ ወሄኖስ ፡ ወሴት ፡ ወአዳም ፡",
+      "portugues": "E na sua descendência seja abençoado o meu nome e o nome dos meus pais, Sem, Noh, Henok, Malalel, Henos, Set e Adam.",
+      "nota_id": "J19-N24",
+      "nota_titulo": "Os pais",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:24. ይትባረክ pode ser indicativo ou subjuntivo: seja ou será abençoado (CSCO511 p.114/PDF151). Fica o desejo, como em 19:23. Nomes do glossário: Sem, Noh, Henok, Malalel, Henos, Set, Adam.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:25",
+      "geez": "ወእሙንቱ ፡ ይኩኑ ፡ ለሣርሮ ፡ ሰማይ ፡ ወለአጽንዖ ፡ ምድር ፡ ወለሐድሶ ፡ ኵሉ ፡ ብርሃናት ፡ ዘዲበ ፡ ምጽናዓት ።",
+      "portugues": "E eles sejam para fundar o céu, para firmar a terra e para renovar todos os luzeiros que [estão] sobre o firmamento.",
+      "nota_id": "J19-N25",
+      "nota_titulo": "Fundar o céu",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:25. ሣርሮ: fundar (Leslau śārara p.534/PDF586). ምጽናዓት: firmamento (Leslau məṣnāʿ p.559/PDF611). CSCO511 p.114-115/PDF151-152: o latim tem sejam percebidos onde o ge’ez tem renovar.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:26",
+      "geez": "ወጸውዖ ፡ ለያዕቆብ ፡ በቅድመ ፡ አዕይንቲሃ ፡ ለርብቃ ፡ እሙ ፡ ወሰዐሞ ፡ ወባረኮ ፡ ወይቤ ፡",
+      "portugues": "E chamou Yaaqob diante dos olhos de Rebqa, mãe dele, beijou-o, abençoou-o e disse:",
+      "nota_id": "J19-N26",
+      "nota_titulo": "Beijou-o",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:26. ሰዐሞ: beijou-o (Leslau saʿama p.481/PDF533).",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:27",
+      "geez": "ወልድየ ፡ ያዕቆብ ፡ ፍቁር ፡ ዘአፍቀረት ፡ ነፍስየ ፡ ይባርከ ፡ አምላክ ፡ እመልዕልተ ፡ ምጽናዓት ፡ ወየሀብከ ፡ ኵሎን ፡ በረከታተ ፡ እለ ፡ ባረኮ ፡ ለአዳም ፡ ወሄኖክሃ ፡ ወኖኅሃ ፡ ወሴምሃ ፡ ወኵሎ ፡ ዘመጠነ ፡ ተናገረኒ ። ወኵሎ ፡ ዘመጠነ ፡ ይቤ ፡ የሀበኒ ፡ ያጥግእ ፡ ላዕሌከ ፡ ወላዕለ ፡ ዘርእከ ፡ እስከ ፡ ለዓለም ፡ በከመ ፡ መዋዕለ ፡ ሰማይ ፡ ዲበ ፡ ምድር ፡",
+      "portugues": "Meu filho Yaaqob, amado, a quem a minha alma amou: Amlak te abençoe de cima do firmamento e te dê todas as bênçãos com que abençoou Adam, Henok, Noh e Sem; e tudo o que me falou e tudo o que disse que me daria faça aderir a ti e à tua descendência até sempre, como os dias do céu sobre a terra.",
+      "nota_id": "J19-N27",
+      "nota_titulo": "Faça aderir",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:27. ያጥግእ: faça aderir (Leslau ṭagʿa e causativo ʾaṭgəʿa p.589/PDF641: cleave, adhere). ይባርከ: grafia do impresso, abençoe-te.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:28",
+      "geez": "ወኢይመብሉ ፡ ላዕሌከ ፡ ወላዕለ ፡ ዘርእከ ፡ መናፍስተ ፡ መስቴማ ፡ ከመ ፡ ያርኅቁከ ፡ እምድኅረ ፡ እግዚአብሔር ፡ ዘውእቱ ፡ አምላክከ ፡ እምይእዜ ፡ ወእስከ ፡ ለዓለም ።",
+      "portugues": "E não dominem sobre ti e sobre a tua descendência os espíritos de Mastema, para te afastarem de seguir Egziabher, que é o teu Amlak, de agora até sempre.",
+      "nota_id": "J19-N28",
+      "nota_titulo": "Dominem",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:28. ይመብሉ: dominem (Leslau mabbala p.328/PDF380: rule, domineer, exercise authority; imagem aberta). A conferência de transcrição supôs erro por ይመልኩ; o verbete mostra que a forma impressa é um verbo próprio. A marca [?] do primeiro português foi retirada. CSCO511 p.115/PDF152: rule. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:29",
+      "geez": "ወይኩንከ ፡ እግዚአብሔር ፡ አምላክ ፡ አበ ፡ ወአንተሂ ፡ ወልደ ፡ በኵረ ፡ ወለሕዝብ ፡ ኵሎ ፡ መዋዕለ ። ሖር ፡ ወልድየ ፡ በሰላም ።",
+      "portugues": "E Egziabher Amlak te seja pai, e tu também [lhe sejas] filho primogênito e por povo, todos os dias. Vai, meu filho, em paz.",
+      "nota_id": "J19-N29",
+      "nota_titulo": "Por povo",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:29. ወለሕዝብ: e por povo, com ለ, como em 19:18. ሖር: forma do impresso por ሑር, vai. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:30",
+      "geez": "ወወፅኡ ፡ ክልኤሆሙ ፡ ኅቡረ ፡ እምኀበ ፡ አብርሃም ፡",
+      "portugues": "E saíram os dois juntos de junto de Abreham.",
+      "nota_id": "J19-N30",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:30. Comparado com o apoio CSCO511 p.109-115/PDF146-152: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "19:31",
+      "geez": "ወአፍቀረቶ ፡ ርብቃ ፡ ለያዕቆብ ፡ በኵሉ ፡ ልባ ፡ ወበኵሉ ፡ መንፈሳ ፡ ብዙኀ ፡ ፈድፋደ ፡ እምነ ፡ ዔሳው ፡ ወይስሐቅ ፡ ያፈቅሮ ፡ ለዔሳው ፡ ፈድፋደ ፡ እምያዕቆብ ።",
+      "portugues": "E Rebqa amou Yaaqob com todo o seu coração e com todo o seu espírito, muito, muito mais do que Esaw; e Yeshaq amava Esaw muito mais do que Yaaqob.",
+      "nota_id": "J19-N31",
+      "nota_titulo": "Todo o seu espírito",
+      "nota": "CSCO510 p.105-111/PDF122-128, 19:31. በኵሉ ፡ መንፈሳ: com todo o seu espírito. ብዙኀ ፡ ፈድፋደ: muito, muito mais.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.105-111/PDF122-128; Ran HaCohen F35, retificações em trabalho"
+    }
+  ]
+}

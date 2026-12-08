@@ -1,0 +1,56 @@
+[
+  {
+    "unidade": "18:2",
+    "recebido": "ንሥእ",
+    "trabalho": "ንሣእ",
+    "fonte": "CSCO510 p.102/PDF119, linha 7, ampliação; sem lema",
+    "motivo": "Segunda letra ሣ, sem o gancho do ሥ de ነሥአ na linha 10: toma, imperativo.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 17-21 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "18:3",
+    "recebido": "በነገህ",
+    "trabalho": "በነግህ",
+    "fonte": "CSCO510 p.102/PDF119, linha 9, ampliação; lema do aparato በነግህ",
+    "motivo": "Terceira letra ግ, igual à de ግት na linha 14: de madrugada.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 17-21 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "18:7",
+    "recebido": "ያሬኢ",
+    "trabalho": "ይሬኢ",
+    "fonte": "CSCO510 p.103/PDF120, linha 6, ampliação; sem lema",
+    "motivo": "Primeira letra ይ, igual à de ወይቤ na mesma linha: verá.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 17-21 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "18:8",
+    "recebido": "ይንሥእ",
+    "trabalho": "ይንሣእ",
+    "fonte": "CSCO510 p.103/PDF120, linha 10, ampliação; lema do aparato ይንሣእ (ንንሣእ 58)",
+    "motivo": "Terceira letra ሣ: para tomar.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 17-21 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "18:8",
+    "recebido": "ወልዱ ።",
+    "trabalho": "ወልዱ ፡",
+    "fonte": "CSCO510 p.103/PDF120, linha 11, ampliação",
+    "motivo": "Pontuação: divisor de palavra antes de 18:9.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 17-21 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "18:10",
+    "recebido": "አብርሃም (uma vez)",
+    "trabalho": "አብርሃም ፡ አብርሃም",
+    "fonte": "CSCO510 p.103/PDF120, linha 15, ampliação; sem variante no aparato",
+    "motivo": "Palavra pulada: o nome repetido no chamado, como em 18:1.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 17-21 contra o impresso, antes da tradução"
+  }
+]

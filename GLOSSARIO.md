@@ -713,3 +713,48 @@ Escolhas lexicais do lote, com as imagens dos verbetes abertas em 08/12/2026; a 
 - ምጽላል: cabanas, 16:30, e መጸለት, festa das cabanas, 16:29; distinta de ደብተራ, tenda, 13:5 e 13:15. ትርሲት: adorno [?], 16:18.
 - ልበ ፡ ፀበርት: coração de palma [?], 16:31, literal. ገነየ: dar graças, p.199/PDF251.
 - ዐዘቅተ ፡ መሐላ: Poço do Juramento, 16:11, 16:15 e 16:20.
+
+## Jubileus 17-21: propostas e escolhas de trabalho, 08/12/2026
+
+21 propostas de nomes, pela regra única da seção de Jubileus 1. Não são aprovação onomástica. Os demais nomes do lote já estavam no glossário e seguem a forma registrada, entre eles Yesmael, Agar, Kebron, Nakor, Yaaqob, Esaw, Tseyon, Babilon, Enok, Mastema e os patriarcas de 19:24. ማዳይ, Maday, em 19:12 é filho de Ketura (Medã), outra pessoa com a grafia de 7:19. ዐረብ é nome de povo, Arab (árabes), em 20:13; em 8:12 e 10:29 a mesma grafia é ocidente.
+
+| Original | Transliteração de trabalho | Forma no texto | Primeira ocorrência | Evidência e sentido |
+|---|---|---|---|---|
+| ቤርሳቦ | bērsābo | Bersabo | 17:9 | CSCO510 p.99-102/PDF116-119; lugar, grafia de 17:9 (Berseba) |
+| ፍራም | fərām | Feram | 17:12 | CSCO510 p.99-102/PDF116-119; deserto (Parã), 17:12 |
+| ናቤዎት | nābēwot | Nabewot | 17:14 | CSCO510 p.99-102/PDF116-119; filho de Yesmael (Nebaiote) |
+| ቤርሳቤ | bērsābē | Bersabe | 18:17 | CSCO510 p.102-105/PDF119-122; lugar, grafia de 18:17 (Berseba); a de 17:9 é Bersabo |
+| ቀሪያታርባቅ | qariyātārbāq | Qariyatarbaq | 19:1 | CSCO510 p.105-111/PDF122-128; outro nome de Kebron (Quiriate-Arba), escrito como uma palavra |
+| ኬጥ | kēṭ | Ket | 19:4 | CSCO510 p.105-111/PDF122-128; filhos de Ket (Hete, heteus) |
+| መምብራም | mambrām | Mambram | 19:5 | CSCO510 p.105-111/PDF122-128; lugar (Manre); grafia distinta de Mamri (13-14) e Mamrim (16) |
+| ርብቃ | rəbqā | Rebqa | 19:10 | CSCO510 p.105-111/PDF122-128; mulher de Yeshaq (Rebeca) |
+| ባቱኤል | bātuʾēl | Batuel | 19:10 | CSCO510 p.105-111/PDF122-128; pai de Rebqa (Betuel) |
+| ላባ | lābā | Laba | 19:10 | CSCO510 p.105-111/PDF122-128; irmão de Rebqa (Labão) |
+| ባቱኤላዊያን | bātuʾēlāwiyān | Batuelawiyan | 19:10 | CSCO510 p.105-111/PDF122-128; 19:10, palavra estranha, com [?]; Berger: duas palavras gregas unidas (de Batuel e filha) |
+| ሜልከ | mēləka | Melka | 19:10 | CSCO510 p.105-111/PDF122-128; mulher de Nakor (Milca); grafia distinta de ሜልካ de 8:5, outra pessoa |
+| ኬጡራ | kēṭurā | Ketura | 19:11 | CSCO510 p.105-111/PDF122-128; mulher de Abreham (Quetura) |
+| ዘንበሪ | zanbari | Zanbari | 19:12 | CSCO510 p.105-111/PDF122-128; filho de Ketura (Zinrã); impresso com acusativo -ሃ |
+| ያክስን | yāksən | Yaksen | 19:12 | CSCO510 p.105-111/PDF122-128; filho de Ketura (Jocsã) |
+| ማዳን | mādān | Madan | 19:12 | CSCO510 p.105-111/PDF122-128; filho de Ketura (Midiã) |
+| ኢያዝቦቅ | ʾiyāzbəq | Iyazboq | 19:12 | CSCO510 p.105-111/PDF122-128; filho de Ketura (Isbaque) |
+| ሴሂያ | sēhiyā | Sehiya | 19:12 | CSCO510 p.105-111/PDF122-128; filho de Ketura (Suá) |
+| ፋርሞን | fārmon | Farmon | 20:12 | CSCO510 p.111-114/PDF128-131; lugar (Parã), 20:12; grafia distinta de Feram |
+| እስማዔላዊያን | ʾəsmāʿēlāwiyān | Esmaelawiyan | 20:13 | CSCO510 p.111-114/PDF128-131; povo (ismaelitas) |
+| ዐረብ | ʿarab | Arab | 20:13 | CSCO510 p.111-114/PDF128-131; povo (árabes); o texto liga o nome a ተደመሩ, misturaram-se (Leslau p.135/PDF187); ocidente em 8:12 e 10:29 |
+
+Escolhas lexicais do lote, com as imagens dos verbetes abertas em 08/12/2026; a lista completa está nos arquivos jubileus-17-consultas.json a jubileus-21-consultas.json:
+- ኤልያስ: oliveira, 17:10; Leslau ʾelyās p.21/PDF73, do grego elaia. ዕፀ ፡ ዘይት: madeira de oliveira, 21:12 (zayt p.647/PDF699).
+- መሀይምን, መሃይምን: crente, 17:15-17 e 19:9 (Leslau mahayyəmn p.221/PDF273). ምእመን: fiel, 17:18 e 19:8 (məʾəman p.24/PDF76). Raízes distintas, palavras distintas.
+- ያስተአድሞ: compraz-se nele, 17:16 (ʾastaʾaddama p.7/PDF59); o verbete não dá preferir.
+- ጸዐነ: carregar animal, 18:3 (p.543/PDF595). መሐከ: reter, 18:11 e 18:15 (p.333/PDF385).
+- መኰንን ፡ መስቴማ: o governante Mastema (11:5, 17:16). መኰንነ ፡ መስቴማ: o governante de Mastema, construto, 18:9 e 18:12.
+- በርእስየ ፡ መሐልኩ: pela minha cabeça jurei, 18:15, idioma literal.
+- መሥዋዕት: sacrifício também onde o sentido é altar (18:8, 21:8, 21:16); o sentido vai em nota. ምሥዋዕ: altar.
+- ንባብ: palavra, 19:9. ትምክሕት: glória em 19:17, jactância [?] em 20:6 (Leslau təmkəḥt p.339/PDF391); variação por contexto.
+- ቃውም: duradouro [?], 19:18 (Leslau qāwm p.455/PDF507; qawāmi). ይመብሉ: dominem, 19:28 (mabbala p.328/PDF380).
+- ፀብእ: guerra, 20:2 (p.544/PDF596). ረዐይት: gigantes, 20:5, como ረዓይት em 5:1.
+- ዘርእ em 20:9: descendência do teu ventre e semente da tua terra, pela regra de ዘርእ.
+- በከመ ... በከመ: como ... assim, 21:8. መናቅዕ: coxas [?], 21:8 (manqəʿt p.399/PDF451). ጥብሉል: envolto [?], 21:8 (ṭablala p.586/PDF638).
+- ይጸራዕ: seja anulada, 21:11 (ḍarʿa p.151/PDF203). ኢይትረመም: não serão silenciados, 21:24 (rmm III p.471/PDF523).
+- ዕፀው: madeiras, 21:12-14. Árvores de 21:12: cipreste (ቄጳርሶን), abeto (ዴፍራን), amendoeira (ሶጋድ), satarobilon [?] (ሰጠሮቢሎን, pinheiro no Leslau), pinheiro (ጲጢን), cedro (ቄድሮን), burati [?] (ቡራቲ), tanak [?] (ታናክ), murta (ምርስኔ), loureiro (ድፍን), qedar [?] (ቄዳር), arbat [?] (አርባት), balsameiro (ቤስም). Páginas na nota de 21:12.
+- ሬዋ: rewa [?], 21:13, sem verbete no Leslau.

@@ -1,0 +1,114 @@
+{
+  "data": "2026-12-08",
+  "autorizacoes": [
+    "F35",
+    "F36",
+    "F40"
+  ],
+  "fonte": "Ran HaCohen/Universidade de Tel Aviv, transcrição segundo VanderKam 1989",
+  "informacao": "https://www.tau.ac.il/~hacohen/Jubil/InformationVdK.html",
+  "condicoes": "Fonte declara fair use e anuência de VanderKam; não licença aberta geral; aparato extenso omitido. Somente texto etíope no TXT derivado.",
+  "extracao": "Entidades HTML decodificadas, marcas removidas; cada versículo é o número seguido do trecho etíope contínuo, agora com os colchetes da transcrição mantidos dentro do trecho. O mesmo procedimento reproduz byte a byte os TXT já recebidos dos capítulos 7 a 11.",
+  "capitulos": [
+    {
+      "capitulo": 17,
+      "versiculos_distintos": 18,
+      "registros_recebidos": 18,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2017.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-17.html",
+          "bytes": 30208,
+          "sha256": "622de51c5ec4bad83cc475d3e6c15fc313eda01e19f2fc978f64a29632740c35"
+        },
+        {
+          "arquivo": "jubileus-17-geez.txt",
+          "bytes": 5729,
+          "sha256": "974c677c11765ba1d7aee775c96f58c1fea899be816e3712e815ba19b081a5bc"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar."
+    },
+    {
+      "capitulo": 18,
+      "versiculos_distintos": 19,
+      "registros_recebidos": 19,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2018.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-18.html",
+          "bytes": 28296,
+          "sha256": "d8eb29b969643e9a0b13ae50ed30ae260cc5cca71f56d52329533c20cbebfc4c"
+        },
+        {
+          "arquivo": "jubileus-18-geez.txt",
+          "bytes": 5367,
+          "sha256": "6f5f3d114fbcc7fe3496facdf6c4f5dcec212015ffd9414508957d00fcad42b3"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar."
+    },
+    {
+      "capitulo": 19,
+      "versiculos_distintos": 31,
+      "registros_recebidos": 31,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2019.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-19.html",
+          "bytes": 44024,
+          "sha256": "84bf9fa795dad491c6b6c1fa2db7ea82ef6bf9a45a969aded3f92395123232e4"
+        },
+        {
+          "arquivo": "jubileus-19-geez.txt",
+          "bytes": 8627,
+          "sha256": "4e04f44c4ceeab4298ab17dea2e8a37677a9894536d883fd45e0c88eb5ac6dbe"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar."
+    },
+    {
+      "capitulo": 20,
+      "versiculos_distintos": 13,
+      "registros_recebidos": 13,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2020.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-20.html",
+          "bytes": 23234,
+          "sha256": "e8728ca12a505959f95b13b518e42b93325f194291c26b964eb4b839ec2b0509"
+        },
+        {
+          "arquivo": "jubileus-20-geez.txt",
+          "bytes": 4794,
+          "sha256": "57ca7615cba4644568bc9415e250555c4d5e0845e7f99f7158c0ab3417306b1d"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar."
+    },
+    {
+      "capitulo": 21,
+      "versiculos_distintos": 26,
+      "registros_recebidos": 26,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2021.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-21.html",
+          "bytes": 41483,
+          "sha256": "0710a0b9621bbce5f5443cea85dede7e6a9f89275ac9727e1858e67c0920d447"
+        },
+        {
+          "arquivo": "jubileus-21-geez.txt",
+          "bytes": 8796,
+          "sha256": "85d2e15ad8f777fb94bd5063ca2ced50a47563102f8e8806539ddfd23265ba44"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar."
+    }
+  ]
+}

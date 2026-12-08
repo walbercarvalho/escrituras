@@ -391,3 +391,5 @@ Atualização de Jubileus em 07/12/2026, capítulo 4: [HTML de 1-4](05-traducao/
 Atualização de Jubileus em 08/12/2026, capítulos 7-11 (F38): transcrição conferida contra CSCO510 e traduzida em rascunho. [HTML de 1-11](05-traducao/jubileus/01-edicao-comparada/jubileus-leitura.html): 344 versículos mais prólogo, 345 notas e 93 [?] em 79 versículos. Capítulos 12-50 não traduzidos. Livro em rascunho, sem aprovação filológica final.
 
 Atualização de Jubileus em 08/12/2026, capítulos 12-16 (F39): transcrição conferida contra CSCO510 e traduzida em rascunho. [HTML de 1-16](05-traducao/jubileus/01-edicao-comparada/jubileus-leitura.html): 493 versículos mais prólogo, 494 notas e 120 [?] em 104 versículos. Capítulos 17-50 não traduzidos. Livro em rascunho, sem aprovação filológica final.
+
+Atualização de Jubileus em 08/12/2026, capítulos 17-21 (F40): transcrição conferida contra CSCO510 e traduzida em rascunho. [HTML de 1-21](05-traducao/jubileus/01-edicao-comparada/jubileus-leitura.html): 600 versículos mais prólogo, 601 notas e 141 [?] em 119 versículos. Capítulos 22-50 não traduzidos. Livro em rascunho, sem aprovação filológica final.

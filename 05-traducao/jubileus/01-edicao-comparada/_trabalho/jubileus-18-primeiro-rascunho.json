@@ -1,0 +1,103 @@
+{
+  "capitulo": 18,
+  "data": "08/12/2026",
+  "estado": "primeiro rascunho",
+  "limite": "Primeiro português, escrito do ge’ez de trabalho antes de abrir o apoio CSCO511 destes capítulos. Preservado sem correção; o texto final está em dados.json.",
+  "registros": [
+    {
+      "unidade": "18:1",
+      "geez": "ወይቤሎ ፡ እግዚአብሔር ፡ አብርሃም ፡ አብርሃም ፡ ወይቤ ፡ ነየ ፡ አነ ፡",
+      "portugues": "E Egziabher disse-lhe: Abreham, Abreham. E ele disse: Eis-me [aqui]."
+    },
+    {
+      "unidade": "18:2",
+      "geez": "ወይቤሎ ፡ ንሣእ ፡ ወልደከ ፡ ፍቁረከ ፡ ዘታፈቅር ፡ ይስሐቅሃ ፡ ወሖር ፡ ውስተ ፡ ምደር ፡ ልዕልት ፡ ወአዕርጎ ፡ ውስተ ፡ አሐዱ ፡ እምአድባር ፡ ዘአነ ፡ አየድዐከ ፡",
+      "portugues": "E disse-lhe: Toma o teu filho, o teu amado, que amas, Yeshaq, e vai à terra alta, e oferece-o sobre um dos montes que eu te farei saber."
+    },
+    {
+      "unidade": "18:3",
+      "geez": "ወአሌለየ ፡ በነግህ ፡ ወጸዐነ ፡ አድግቶ ፡ ወክልኤተ ፡ ደቆ ፡ ነሥአ ፡ ምስሌሁ ፡ ወይስሐቅሃ ፡ ወልዶ ፡ ወዕፀወ ፡ መሥዋዕት ፡ ሠፀረ ፡ ወሖረ ፡ ወስተ ፡ መካን ፡ በሠሉስ ፡ ዕለት ። ወርእየ ፡ መካነ ፡ እምርሑቅ ፡",
+      "portugues": "E levantou-se de madrugada, selou a sua jumenta, tomou consigo dois dos seus servos e Yeshaq, seu filho, e rachou a lenha do sacrifício; e foi ao lugar no terceiro dia. E viu o lugar de longe."
+    },
+    {
+      "unidade": "18:4",
+      "geez": "ወበጽሐ ፡ እስከ ፡ ዐዘቅተ ፡ ማይ ፡ ወይቤ ፡ ለደቁ ፡ ንበሩ ፡ ዝየ ፡ ምስለ ፡ አድግት ፡ ወአነ ፡ ወሕፃን ፡ ነሐውር ፡ ወሰጊደነ ፡ ንገብእ ፡ ኀቤክሙ ።",
+      "portugues": "E chegou até um poço de água e disse aos seus servos: Ficai aqui com a jumenta; e eu e o menino iremos, e, depois de nos prostrarmos, voltaremos a vós."
+    },
+    {
+      "unidade": "18:5",
+      "geez": "ወነሥአ ፡ ዕፀ ፡ መሥዋዕት ፡ ወአስከሞ ፡ ለይስሐቅ ፡ ወልዱ ፡ ወነሥአ ፡ በእዴሁ ፡ እሳተ ፡ ወመጥባሕተ ። ወሖሩ ፡ ክልኤሆሙ ፡ ኅቡረ ፡ እስከ ፡ ውእቱ ፡ መካን ።",
+      "portugues": "E tomou a lenha do sacrifício e a pôs sobre o ombro de Yeshaq, seu filho, e tomou na sua mão o fogo e a faca; e foram os dois juntos até aquele lugar."
+    },
+    {
+      "unidade": "18:6",
+      "geez": "ወይቤ ፡ ይስሐቅ ፡ ለአቡሁ ፡ አባ ። ወይቤ ፡ ነየ ፡ አነ ፡ ወልድየ ። ወይቤሎ ፡ ናሁ ፡ እሳት ፡ ወመጥባሕት ፡ ወዕፀው ፡ ወአይቴ ፡ በግዕ ፡ ዘለጽንሓሕ ፡ አባ ።",
+      "portugues": "E Yeshaq disse a seu pai: Pai. E ele disse: Eis-me [aqui], meu filho. E ele lhe disse: Eis o fogo, a faca e a lenha; e onde [está] o cordeiro para a oferta queimada, pai?"
+    },
+    {
+      "unidade": "18:7",
+      "geez": "ወይቤ ፡ እግዚአብሔር ፡ ይሬኢ ፡ ሎቱ ፡ በግዐ ፡ ለጽንሓሕ ፡ ወልድየ ። ወቀርበ ፡ ኀበ ፡ መካን ፡ ዘደብረ ፡ እግዚአብሔር ፡",
+      "portugues": "E ele disse: Egziabher verá para si um cordeiro para a oferta queimada, meu filho. E aproximou-se do lugar do monte de Egziabher."
+    },
+    {
+      "unidade": "18:8",
+      "geez": "ወሐነጸ ፡ ምሥዋዐ ፡ ወአንበረ ፡ ዕፀወ ፡ ዲበ ፡ መሥዋዕት ፡ ወአሰረ ፡ ይስሐቅሃ ፡ ወልዶ ፡ ወአንበሮ ፡ ዲበ ፡ ዕፀው ፡ ዘመልዕልተ ፡ ምሥዋዕ ፡ ወሰፍሐ ፡ እዴሁ ፡ ይንሣእ ፡ መጥባሕተ ፡ ከመ ፡ ይዝብሖ ፡ ለይስሐቅ ፡ ወልዱ ፡",
+      "portugues": "E construiu um altar, pôs a lenha sobre o sacrifício, amarrou Yeshaq, seu filho, e o pôs sobre a lenha que [estava] em cima do altar; e estendeu a sua mão para tomar a faca, para degolar Yeshaq, seu filho."
+    },
+    {
+      "unidade": "18:9",
+      "geez": "ወአነ ፡ ቆምኩ ፡ ቅድሜሁ ፡ ወቅድመ ፡ መኰንነ ፡ መስቴማ ፡ ወይቤ ፡ እግዚአብሔር ፡ በሎ ፡ ኢያውርድ ፡ እዴሁ ፡ ላዕለ ፡ ሕፃን ፡ ወኢይግበር ፡ ምንተኒ ፡ ላዕሌሁ ፡ እስመ ፡ አእመርኩ ፡ ከመ ፡ ፈራሄ ፡ እግዚአብሔር ፡ ውእቱ ።",
+      "portugues": "E eu estava de pé diante dele e diante do governante Mastema. E Egziabher disse: Dize-lhe que não faça descer a sua mão sobre o menino e que não lhe faça coisa alguma, pois soube que ele [é] temente a Egziabher."
+    },
+    {
+      "unidade": "18:10",
+      "geez": "ጸዋዕክዎ ፡ እምሰማይ ፡ ወእቤሎ ፡ አብርሃም ፡ አብርሃም ፡ ወደንገፀ ፡ ወይቤ ፡ ነየ ፡ አነ ።",
+      "portugues": "Chamei-o do céu e disse-lhe: Abreham, Abreham. E ele se assustou e disse: Eis-me [aqui]."
+    },
+    {
+      "unidade": "18:11",
+      "geez": "ወእቤሎ ፡ ኢትፈኑ ፡ እዴከ ፡ ዲበ ፡ ሕፃን ፡ ወኢትግበረ ፡ ምንተኒ ፡ ዲቤሁ ፡ እስመ ፡ ይእዜ ፡ አእመርኩ ፡ ከመ ፡ ፈራሄ ፡ እግዚአብሔር ፡ አንተ ፡ ወኢመሐከ ፡ ወልደከ ፡ በኵረከ ፡ እምኔየ ፡",
+      "portugues": "E disse-lhe: Não estendas a tua mão sobre o menino e não lhe faças coisa alguma, pois agora soube que tu [és] temente a Egziabher e não me recusaste o teu filho, o teu primogênito."
+    },
+    {
+      "unidade": "18:12",
+      "geez": "ወተኀፍረ ፡ መኰንነ ፡ መስቴማ ፡ ወአንሥአ ፡ አብርሃም ፡ አዕይንቲሁ ፡ ወርእየ ፡ ወናሁ ፡ አሐዱ ፡ በሐኵ ፡ እኁዝ ፡ ወይመጽእ ፡ በአቅርንቲሁ ፡ ወሖረ ፡ አብርሃም ፡ ወነሥኦ ፡ ለበሐኵ ፡ ወአዕረጎ ፡ ለጽንሓሕ ፡ ህየንተ ፡ ወልዱ ።",
+      "portugues": "E o governante Mastema envergonhou-se. E Abreham levantou os seus olhos e viu, e eis um carneiro preso, e vinha[?] pelos seus chifres. E Abreham foi, tomou o carneiro e o ofereceu como oferta queimada em lugar do seu filho."
+    },
+    {
+      "unidade": "18:13",
+      "geez": "ወጸውዖ ፡ አብርሃም ፡ ለውእቱ ፡ መካን ፡ እግዚአብሔር ፡ ርእየ ፡ ከመ ፡ ይትበሀል ፡ እግዚአብሔር ፡ ርእየ ፡ ውእቱ ፡ ደብሩ ፡ ለጽዮን ።",
+      "portugues": "E Abreham chamou aquele lugar: Egziabher viu, de modo que se diz: Egziabher viu. Ele [é] o monte de Tseyon."
+    },
+    {
+      "unidade": "18:14",
+      "geez": "ወጸውዖ ፡ እግዚአብሔር ፡ ለአብርሃም ፡ በስሙ ፡ ዳግመ ፡ እምሰማይ ፡ በከመ ፡ አስተርአይነ ፡ ከመ ፡ ንትናገሮ ፡ በስመ ፡ እግዚአብሔር ፡",
+      "portugues": "E Egziabher chamou Abreham pelo seu nome, segunda vez, do céu, como aparecemos para lhe falar em nome de Egziabher."
+    },
+    {
+      "unidade": "18:15",
+      "geez": "ወይቤ ፡ በርእስየ ፡ መሐልኩ ፡ ይቤ ፡ እግዚአብሔር ፡ እስመ ፡ ገበርከ ፡ ዘንተ ፡ ቃለ ፡ ወኢመሐከ ፡ ወልደከ ፡ በኵረከ ፡ እምኔየ ፡ ዘአፍቀርከ ። እስመ ፡ ባርኮ ፡ እባርከከ ፡ ወአብዝኆ ፡ አበዝኅ ፡ ዘርአከ ፡ ከመ ፡ ከዋክብተ ፡ ሰማይ ፡ ወከመ ፡ ኆፃ ፡ ዘድንጋገ ፡ ባሕር ። ወይወርሱ ፡ ዘርእከ ፡ አህጉረ ፡ ፀሮሙ ፡",
+      "portugues": "E disse: Por mim mesmo jurei, disse Egziabher, porque fizeste esta palavra e não me recusaste o teu filho, o teu primogênito, que amaste: pois abençoando te abençoarei, e multiplicando multiplicarei a tua descendência como as estrelas do céu e como a areia da margem do mar; e a tua descendência herdará as cidades dos seus inimigos."
+    },
+    {
+      "unidade": "18:16",
+      "geez": "ወይትባረኩ ፡ በዘርእከ ፡ ኵሎሙ ፡ አሕዛበ ፡ ምድር ፡ ህየንተ ፡ ዘሰማዕከ ፡ ቃለ ፡ ዚአየ ። ወአይዳዕኩ ፡ ለኵሉ ፡ ከመ ፡ ምእመን ፡ አንተ ፡ ሊተ ፡ በኵሉ ፡ ዘእቤለከ ፡ ሖር ፡ በሰላም ።",
+      "portugues": "E serão abençoadas na tua descendência todas as nações da terra, em troca de teres ouvido a minha voz. E fiz saber a todos que tu [és] fiel a mim em tudo o que te disse. Vai em paz."
+    },
+    {
+      "unidade": "18:17",
+      "geez": "ወሖረ ፡ አብርሃም ፡ ኀበ ፡ ደቁ ፡ ወተንሥኡ ፡ ወሖሩ ፡ ቤርሳቤ ፡ ኅቡረ ። ወኀደረ ፡ አብርሃም ፡ ኀበ ፡ ዐዘቅተ ፡ መሐላ ።",
+      "portugues": "E Abreham foi para junto dos seus servos, e levantaram-se e foram juntos a Bersabe. E Abreham habitou junto ao Poço do Juramento."
+    },
+    {
+      "unidade": "18:18",
+      "geez": "ወይገብር ፡ ዛተ ፡ በዓለ ፡ በኵሉ ፡ ዓመታት ፡ ሰቡዐ ፡ ዕለተ ፡ በፍሥሓ ፡ ወሰመያ ፡ በዓለ ፡ እግዚአብሔር ፡ በከመ ፡ ሰቡዕ ፡ ዕለት ፡ እለ ፡ ሖረ ፡ ወተመይጠ ፡ በሰላም ።",
+      "portugues": "E celebrava esta festa todos os anos, sete dias, com alegria, e chamou-a festa de Egziabher, segundo os sete dias em que foi e voltou em paz."
+    },
+    {
+      "unidade": "18:19",
+      "geez": "ወከመዝ ፡ ሥሩዕ ፡ ውእቱ ፡ ወጽሑፍ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ፡ በእንተ ፡ እስራኤል ፡ ወዲበ ፡ ዘርኡ ፡ ለገቢረ ፡ ዛቲ ፡ በዓል ፡ ሰቡዐ ፡ ዕለተ ፡ በፍሥሓ ፡ በዓል ።",
+      "portugues": "E assim está ordenado e escrito nas tábuas do céu a respeito de Esrael e da sua descendência: fazer esta festa sete dias, com alegria de festa."
+    }
+  ]
+}

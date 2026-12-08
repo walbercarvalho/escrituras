@@ -409,3 +409,19 @@ Data: 08/12/2026. Em 15:26 ነፍስቱ foi lido como alma, mas alma com sufixo 
 ### L062: Palavras pequenas somem: conjunção, negação total, pronome
 
 Data: 08/12/2026. Ainda em 12-16, o primeiro português perdeu um ወ em 16:13 e outro em 16:18, o ኵሎ que com a negação dá nenhuma em 16:9, e acrescentou ainda sem colchetes em 14:16. Na releitura contra a fonte, contar os ወ e as negações de cada versículo, como se contam as palavras. Evidência: J16-N09, J16-N13, J16-N18 e J14-N16. Limite: a contagem não acha erro de sentido; ela só garante que nada pequeno sumiu.
+
+### L063: Forma impressa que parece errada vai ao dicionário antes da suspeita
+
+Data: 08/12/2026. Na conferência de 17-21, ይመብሉ (19:28) foi descrito como verbo desconhecido, provável erro por ይመልኩ, e o primeiro português marcou dominem[?]. O Leslau tem mabbala, rule, domineer (p.328/PDF380): a forma impressa estava certa. Antes de escrever que uma forma não dá palavra, procurá-la no dicionário pela raiz, como manda o terceiro passo da seção Correção de transcrição recebida. Evidência: J19-N28 e a [conferência da transcrição](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-17-21-conferencia.md). Limite: o Leslau não registra todas as formas; ሬዋ (21:13) segue sem verbete.
+
+### L064: O glossário se consulta também para grafias vizinhas
+
+Data: 08/12/2026. Em 20:5 o primeiro português pôs pastores[?] para ረዐይት, quando o glossário já tinha ረዓይት = gigantes desde 5:1; a diferença é só ዐ/ዓ. Antes de traduzir um substantivo, procurar no glossário a raiz e as grafias com as guturais trocadas (ዐ/ዓ, አ/ኣ, ሀ/ሐ/ኀ, ሰ/ሠ, ጸ/ፀ). Evidência: J20-N05. Limite: troca de gutural às vezes separa palavras distintas; o contexto decide.
+
+### L065: L058 voltou a falhar; a concordância não autoriza trocar a palavra
+
+Data: 08/12/2026. Em 17-21 o primeiro português ainda trouxe sentidos de outro testemunho: 21:19 a terra, emenda de Dillmann, porque ኢትክል é feminino; 21:8 separado, do latim separa; 17:16 prefere, que o verbete não dá. O texto voltou ao ge’ez com [?]. Quando a gramática da frase parece pedir outra palavra, traduzir a que está escrita, marcar a dúvida e pôr na nota a emenda possível. Evidência: J21-N19, J21-N08 e J17-N16. Limite: em 21:19 a leitura do ge’ez é difícil, e a emenda continua defensável; a nota a registra.
+
+### L066: Uma raiz, uma palavra; duas raízes, duas palavras
+
+Data: 08/12/2026. O primeiro português de 17-21 pôs fiel para መሀይምን e para ምእመን, de raízes distintas, e lenha e madeiras para o mesmo ዕፀው em versículos seguidos (21:12-14). Ficou crente e fiel, e madeiras em toda a passagem. Ao fechar cada capítulo, listar as palavras portuguesas de termos-chave com o ge’ez de cada ocorrência e ver se duas raízes caíram na mesma palavra ou uma raiz ficou com duas. Evidência: J17-N15 e J21-N12. Limite: variação por contexto continua possível, com registro no glossário (ዘርእ, ትምክሕት).

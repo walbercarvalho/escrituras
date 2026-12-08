@@ -1,0 +1,262 @@
+{
+  "livro": "መጽሐፈ ኩፋሌ (Livro das Divisões; Jubileus)",
+  "capitulo": 18,
+  "data": "08/12/2026",
+  "estado": "rascunho",
+  "base_continua": "Ge’ez de VanderKam CSCO510 p.102-105/PDF119-122; Ran HaCohen F35, retificações em trabalho",
+  "limites": "Primeiro português escrito do ge’ez de trabalho antes de abrir o apoio; preservado em jubileus-18-primeiro-rascunho.json. Apoio CSCO511 p.105-109/PDF142-146 comparado depois. Ajustes feitos depois da comparação ou das consultas estão declarados nas notas. Emendas e suplementos do apoio inglês não entraram no texto. Não é colação exaustiva dos manuscritos. Texto ge’ez do capítulo conferido inteiro contra o impresso CSCO510 em 08/12/2026, antes da tradução. Verbetes que não foram localizados no Leslau nesta sessão ficam marcados [?] e listados nas notas.",
+  "retificacoes_transcricao": [
+    {
+      "unidade": "18:2",
+      "recebido": "ንሥእ",
+      "trabalho": "ንሣእ",
+      "fonte": "CSCO510 p.102/PDF119, linha 7, ampliação; sem lema",
+      "motivo": "Segunda letra ሣ, sem o gancho do ሥ de ነሥአ na linha 10: toma, imperativo.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 17-21 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "18:3",
+      "recebido": "በነገህ",
+      "trabalho": "በነግህ",
+      "fonte": "CSCO510 p.102/PDF119, linha 9, ampliação; lema do aparato በነግህ",
+      "motivo": "Terceira letra ግ, igual à de ግት na linha 14: de madrugada.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 17-21 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "18:7",
+      "recebido": "ያሬኢ",
+      "trabalho": "ይሬኢ",
+      "fonte": "CSCO510 p.103/PDF120, linha 6, ampliação; sem lema",
+      "motivo": "Primeira letra ይ, igual à de ወይቤ na mesma linha: verá.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 17-21 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "18:8",
+      "recebido": "ይንሥእ",
+      "trabalho": "ይንሣእ",
+      "fonte": "CSCO510 p.103/PDF120, linha 10, ampliação; lema do aparato ይንሣእ (ንንሣእ 58)",
+      "motivo": "Terceira letra ሣ: para tomar.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 17-21 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "18:8",
+      "recebido": "ወልዱ ።",
+      "trabalho": "ወልዱ ፡",
+      "fonte": "CSCO510 p.103/PDF120, linha 11, ampliação",
+      "motivo": "Pontuação: divisor de palavra antes de 18:9.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 17-21 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "18:10",
+      "recebido": "አብርሃም (uma vez)",
+      "trabalho": "አብርሃም ፡ አብርሃም",
+      "fonte": "CSCO510 p.103/PDF120, linha 15, ampliação; sem variante no aparato",
+      "motivo": "Palavra pulada: o nome repetido no chamado, como em 18:1.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 17-21 contra o impresso, antes da tradução"
+    }
+  ],
+  "termos_glossario": "Bersabe proposto conforme o impresso; o governante de Mastema (construto) registrado em GLOSSARIO.md. Não é aprovação.",
+  "registros": [
+    {
+      "unidade": "18:1",
+      "geez": "ወይቤሎ ፡ እግዚአብሔር ፡ አብርሃም ፡ አብርሃም ፡ ወይቤ ፡ ነየ ፡ አነ ፡",
+      "portugues": "E Egziabher disse-lhe: Abreham, Abreham. E ele disse: Eis-me [aqui].",
+      "nota_id": "J18-N01",
+      "nota_titulo": "Eis-me",
+      "nota": "CSCO510 p.102-105/PDF119-122, 18:1. ነየ ፡ አነ: eis-me, eu; [aqui] suprido, como em 12:1. CSCO511 p.105/PDF142: o nome repetido acompanha a LXX; muitos manuscritos põem ለ antes do primeiro nome, que o texto de trabalho não tem.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.102-105/PDF119-122; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "18:2",
+      "geez": "ወይቤሎ ፡ ንሣእ ፡ ወልደከ ፡ ፍቁረከ ፡ ዘታፈቅር ፡ ይስሐቅሃ ፡ ወሖር ፡ ውስተ ፡ ምደር ፡ ልዕልት ፡ ወአዕርጎ ፡ ውስተ ፡ አሐዱ ፡ እምአድባር ፡ ዘአነ ፡ አየድዐከ ፡",
+      "geez_recebido": "ወይቤሎ ፡ ንሥእ ፡ ወልደከ ፡ ፍቁረከ ፡ ዘታፈቅር ፡ ይስሐቅሃ ፡ ወሖር ፡ ውስተ ፡ ምደር ፡ ልዕልት ፡ ወአዕርጎ ፡ ውስተ ፡ አሐዱ ፡ እምአድባር ፡ ዘአነ ፡ አየድዐከ ፡",
+      "portugues": "E disse-lhe: Toma o teu filho, o teu amado, que amas, Yeshaq, e vai à terra alta, e oferece-o sobre um dos montes que eu te farei saber.",
+      "nota_id": "J18-N02",
+      "nota_titulo": "Terra alta",
+      "nota": "CSCO510 p.102-105/PDF119-122, 18:2. ልዕልት: alta, feminino de ləʿul (Leslau p.304/PDF356). ምደር: grafia do impresso por ምድር. CSCO511 p.105-106/PDF142-143: alta segue a interpretação de Moriá da LXX; vários manuscritos leem monte em lugar de terra. ፍቁረከ: o teu amado (Leslau fəqur p.164/PDF216), como a LXX; o hebraico tem único. Transcrição corrigida contra o impresso: recebido ንሥእ, impresso ንሣእ; CSCO510 p.102/PDF119, linha 7, ampliação; sem lema. Segunda letra ሣ, sem o gancho do ሥ de ነሥአ na linha 10: toma, imperativo.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.102-105/PDF119-122; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "18:3",
+      "geez": "ወአሌለየ ፡ በነግህ ፡ ወጸዐነ ፡ አድግቶ ፡ ወክልኤተ ፡ ደቆ ፡ ነሥአ ፡ ምስሌሁ ፡ ወይስሐቅሃ ፡ ወልዶ ፡ ወዕፀወ ፡ መሥዋዕት ፡ ሠፀረ ፡ ወሖረ ፡ ወስተ ፡ መካን ፡ በሠሉስ ፡ ዕለት ። ወርእየ ፡ መካነ ፡ እምርሑቅ ፡",
+      "geez_recebido": "ወአሌለየ ፡ በነገህ ፡ ወጸዐነ ፡ አድግቶ ፡ ወክልኤተ ፡ ደቆ ፡ ነሥአ ፡ ምስሌሁ ፡ ወይስሐቅሃ ፡ ወልዶ ፡ ወዕፀወ ፡ መሥዋዕት ፡ ሠፀረ ፡ ወሖረ ፡ ወስተ ፡ መካን ፡ በሠሉስ ፡ ዕለት ። ወርእየ ፡ መካነ ፡ እምርሑቅ ፡",
+      "portugues": "E levantou-se de madrugada, carregou a sua jumenta, tomou consigo dois dos seus servos e Yeshaq, seu filho, e rachou a lenha do sacrifício; e foi ao lugar no terceiro dia. E viu o lugar de longe.",
+      "nota_id": "J18-N03",
+      "nota_titulo": "Carregou a jumenta",
+      "nota": "CSCO510 p.102-105/PDF119-122, 18:3. ጸዐነ: carregar animal (Leslau ṣaʿana p.543/PDF595: load an animal); selar só aparece no causativo; o primeiro português pôs selou, corrigido. አድግት: jumenta (Leslau ʾadəgt p.7/PDF59). ደቅ: servos, moços (Leslau daqq p.140/PDF192). ሠፀረ: rachou (Leslau śaḍara p.537/PDF589: split wood). ወአሌለየ: Leslau p.314/PDF366 registra dois homônimos, um de noite (rise early in the night) e outro de separar; o contexto pede o primeiro. ወስተ: forma impressa, lida como ውስተ (o lema do aparato é ውስተ). በሠሉስ ፡ ዕለት: no terceiro dia, ou em três dias (CSCO511 p.106/PDF143). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido በነገህ, impresso በነግህ; CSCO510 p.102/PDF119, linha 9, ampliação; lema do aparato በነግህ. Terceira letra ግ, igual à de ግት na linha 14: de madrugada.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.102-105/PDF119-122; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "18:4",
+      "geez": "ወበጽሐ ፡ እስከ ፡ ዐዘቅተ ፡ ማይ ፡ ወይቤ ፡ ለደቁ ፡ ንበሩ ፡ ዝየ ፡ ምስለ ፡ አድግት ፡ ወአነ ፡ ወሕፃን ፡ ነሐውር ፡ ወሰጊደነ ፡ ንገብእ ፡ ኀቤክሙ ።",
+      "portugues": "E chegou até um poço de água e disse aos seus servos: Ficai aqui com a jumenta; e eu e o menino iremos, e, depois de nos prostrarmos, voltaremos a vós.",
+      "nota_id": "J18-N04",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.102-105/PDF119-122, 18:4. Comparado com o apoio CSCO511 p.105-109/PDF142-146: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.102-105/PDF119-122; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "18:5",
+      "geez": "ወነሥአ ፡ ዕፀ ፡ መሥዋዕት ፡ ወአስከሞ ፡ ለይስሐቅ ፡ ወልዱ ፡ ወነሥአ ፡ በእዴሁ ፡ እሳተ ፡ ወመጥባሕተ ። ወሖሩ ፡ ክልኤሆሙ ፡ ኅቡረ ፡ እስከ ፡ ውእቱ ፡ መካን ።",
+      "portugues": "E tomou a lenha do sacrifício e a pôs sobre o ombro de Yeshaq, seu filho, e tomou na sua mão o fogo e a faca; e foram os dois juntos até aquele lugar.",
+      "nota_id": "J18-N05",
+      "nota_titulo": "Faca",
+      "nota": "CSCO510 p.102-105/PDF119-122, 18:5. መጥባሕት: faca (Leslau maṭbāḥt p.585/PDF637: knife, sacrificial knife). እዴሁ: a sua mão, singular ou plural no ge’ez.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.102-105/PDF119-122; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "18:6",
+      "geez": "ወይቤ ፡ ይስሐቅ ፡ ለአቡሁ ፡ አባ ። ወይቤ ፡ ነየ ፡ አነ ፡ ወልድየ ። ወይቤሎ ፡ ናሁ ፡ እሳት ፡ ወመጥባሕት ፡ ወዕፀው ፡ ወአይቴ ፡ በግዕ ፡ ዘለጽንሓሕ ፡ አባ ።",
+      "portugues": "E Yeshaq disse a seu pai: Pai. E ele disse: Eis-me [aqui], meu filho. E ele lhe disse: Eis o fogo, a faca e a lenha; e onde [está] o cordeiro para a oferta queimada, pai?",
+      "nota_id": "J18-N06",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.102-105/PDF119-122, 18:6. Comparado com o apoio CSCO511 p.105-109/PDF142-146: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.102-105/PDF119-122; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "18:7",
+      "geez": "ወይቤ ፡ እግዚአብሔር ፡ ይሬኢ ፡ ሎቱ ፡ በግዐ ፡ ለጽንሓሕ ፡ ወልድየ ። ወቀርበ ፡ ኀበ ፡ መካን ፡ ዘደብረ ፡ እግዚአብሔር ፡",
+      "geez_recebido": "ወይቤ ፡ እግዚአብሔር ፡ ያሬኢ ፡ ሎቱ ፡ በግዐ ፡ ለጽንሓሕ ፡ ወልድየ ። ወቀርበ ፡ ኀበ ፡ መካን ፡ ዘደብረ ፡ እግዚአብሔር ፡",
+      "portugues": "E ele disse: Egziabher verá para si um cordeiro para a oferta queimada, meu filho. E aproximou-se do lugar do monte de Egziabher.",
+      "nota_id": "J18-N07",
+      "nota_titulo": "Verá para si",
+      "nota": "CSCO510 p.102-105/PDF119-122, 18:7. ይሬኢ: verá, retificado contra o impresso (a transcrição trazia ያሬኢ). CSCO511 p.106/PDF143: provide; fica o literal. ዘደብረ ፡ እግዚአብሔር: do monte de Egziabher; Charles quis emendar para lugar e desistiu. Transcrição corrigida contra o impresso: recebido ያሬኢ, impresso ይሬኢ; CSCO510 p.103/PDF120, linha 6, ampliação; sem lema. Primeira letra ይ, igual à de ወይቤ na mesma linha: verá.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.102-105/PDF119-122; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "18:8",
+      "geez": "ወሐነጸ ፡ ምሥዋዐ ፡ ወአንበረ ፡ ዕፀወ ፡ ዲበ ፡ መሥዋዕት ፡ ወአሰረ ፡ ይስሐቅሃ ፡ ወልዶ ፡ ወአንበሮ ፡ ዲበ ፡ ዕፀው ፡ ዘመልዕልተ ፡ ምሥዋዕ ፡ ወሰፍሐ ፡ እዴሁ ፡ ይንሣእ ፡ መጥባሕተ ፡ ከመ ፡ ይዝብሖ ፡ ለይስሐቅ ፡ ወልዱ ፡",
+      "geez_recebido": "ወሐነጸ ፡ ምሥዋዐ ፡ ወአንበረ ፡ ዕፀወ ፡ ዲበ ፡ መሥዋዕት ፡ ወአሰረ ፡ ይስሐቅሃ ፡ ወልዶ ፡ ወአንበሮ ፡ ዲበ ፡ ዕፀው ፡ ዘመልዕልተ ፡ ምሥዋዕ ፡ ወሰፍሐ ፡ እዴሁ ፡ ይንሥእ ፡ መጥባሕተ ፡ ከመ ፡ ይዝብሖ ፡ ለይስሐቅ ፡ ወልዱ ።",
+      "portugues": "E construiu um altar, pôs a lenha sobre o sacrifício, amarrou Yeshaq, seu filho, e o pôs sobre a lenha que [estava] em cima do altar; e estendeu a sua mão para tomar a faca, para degolar Yeshaq, seu filho.",
+      "nota_id": "J18-N08",
+      "nota_titulo": "Sobre o sacrifício",
+      "nota": "CSCO510 p.102-105/PDF119-122, 18:8. ዲበ ፡ መሥዋዕት: sobre o sacrifício. O CSCO511 p.106/PDF143 lê altar, e a frase pede esse sentido, ao lado de ምሥዋዕ logo depois; o português guarda a palavra do ge’ez, como em 21:8 e 21:16. ይዝብሖ: degolar (Leslau zabḥa p.631/PDF683: slaughter, sacrifice). ይንሣእ: retificado contra o impresso. Transcrição corrigida contra o impresso: recebido ይንሥእ, impresso ይንሣእ; CSCO510 p.103/PDF120, linha 10, ampliação; lema do aparato ይንሣእ (ንንሣእ 58). Terceira letra ሣ: para tomar. Transcrição corrigida contra o impresso: recebido ወልዱ ።, impresso ወልዱ ፡; CSCO510 p.103/PDF120, linha 11, ampliação. Pontuação: divisor de palavra antes de 18:9.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.102-105/PDF119-122; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "18:9",
+      "geez": "ወአነ ፡ ቆምኩ ፡ ቅድሜሁ ፡ ወቅድመ ፡ መኰንነ ፡ መስቴማ ፡ ወይቤ ፡ እግዚአብሔር ፡ በሎ ፡ ኢያውርድ ፡ እዴሁ ፡ ላዕለ ፡ ሕፃን ፡ ወኢይግበር ፡ ምንተኒ ፡ ላዕሌሁ ፡ እስመ ፡ አእመርኩ ፡ ከመ ፡ ፈራሄ ፡ እግዚአብሔር ፡ ውእቱ ።",
+      "portugues": "E eu estava de pé diante dele e diante do governante de Mastema. E Egziabher disse: Dize-lhe que não faça descer a sua mão sobre o menino e que não lhe faça coisa alguma, pois soube que ele [é] temente a Egziabher.",
+      "nota_id": "J18-N09",
+      "nota_titulo": "O governante de Mastema",
+      "nota": "CSCO510 p.102-105/PDF119-122, 18:9. መኰንነ ፡ መስቴማ: forma de construto, o governante de Mastema; em 17:16 o impresso traz መኰንን ፡ መስቴማ, o governante Mastema. CSCO511 p.105-107/PDF142-144 distingue do mesmo modo (Prince Mastema; the prince of Mastema). A diferença fica no texto. ፈራሄ: temente (Leslau farāhi p.166/PDF218: fearful, reverent). አእመርኩ: soube; CSCO511 p.107/PDF144 nota que o latim tem mostrei, sentido do causativo. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.102-105/PDF119-122; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "18:10",
+      "geez": "ጸዋዕክዎ ፡ እምሰማይ ፡ ወእቤሎ ፡ አብርሃም ፡ አብርሃም ፡ ወደንገፀ ፡ ወይቤ ፡ ነየ ፡ አነ ።",
+      "geez_recebido": "ጸዋዕክዎ ፡ እምሰማይ ፡ ወእቤሎ ፡ አብርሃም ፡ ወደንገፀ ፡ ወይቤ ፡ ነየ ፡ አነ ።",
+      "portugues": "Chamei-o do céu e disse-lhe: Abreham, Abreham. E ele se assustou e disse: Eis-me [aqui].",
+      "nota_id": "J18-N10",
+      "nota_titulo": "Abreham, Abreham",
+      "nota": "CSCO510 p.102-105/PDF119-122, 18:10. O segundo አብርሃም foi restituído contra o impresso (CSCO510 p.103/PDF120, linha 15): a transcrição o tinha pulado. ደንገፀ: assustou-se (Leslau dangaḍa p.137/PDF189: be terrified, be alarmed). CSCO511 p.106/PDF143: os manuscritos 17 e 63 leem ele chamou. Transcrição corrigida contra o impresso: recebido አብርሃም (uma vez), impresso አብርሃም ፡ አብርሃም; CSCO510 p.103/PDF120, linha 15, ampliação; sem variante no aparato. Palavra pulada: o nome repetido no chamado, como em 18:1.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.102-105/PDF119-122; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "18:11",
+      "geez": "ወእቤሎ ፡ ኢትፈኑ ፡ እዴከ ፡ ዲበ ፡ ሕፃን ፡ ወኢትግበረ ፡ ምንተኒ ፡ ዲቤሁ ፡ እስመ ፡ ይእዜ ፡ አእመርኩ ፡ ከመ ፡ ፈራሄ ፡ እግዚአብሔር ፡ አንተ ፡ ወኢመሐከ ፡ ወልደከ ፡ በኵረከ ፡ እምኔየ ፡",
+      "portugues": "E disse-lhe: Não estendas a tua mão sobre o menino e não lhe faças coisa alguma, pois agora soube que tu [és] temente a Egziabher e não me retiveste o teu filho, o teu primogênito.",
+      "nota_id": "J18-N11",
+      "nota_titulo": "Não retiveste",
+      "nota": "CSCO510 p.102-105/PDF119-122, 18:11. መሐከ: poupar, reter (Leslau mahaka p.333/PDF385: spare, refrain, withhold). O primeiro português pôs recusaste; reter está no verbete e no sentido do texto. በኵር: primogênito (Leslau bakʷr p.94/PDF146); CSCO511 p.107-108/PDF144-145: leitura própria do etíope, julgada provavelmente original. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.102-105/PDF119-122; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "18:12",
+      "geez": "ወተኀፍረ ፡ መኰንነ ፡ መስቴማ ፡ ወአንሥአ ፡ አብርሃም ፡ አዕይንቲሁ ፡ ወርእየ ፡ ወናሁ ፡ አሐዱ ፡ በሐኵ ፡ እኁዝ ፡ ወይመጽእ ፡ በአቅርንቲሁ ፡ ወሖረ ፡ አብርሃም ፡ ወነሥኦ ፡ ለበሐኵ ፡ ወአዕረጎ ፡ ለጽንሓሕ ፡ ህየንተ ፡ ወልዱ ።",
+      "portugues": "E o governante de Mastema envergonhou-se. E Abreham levantou os seus olhos e viu, e eis um carneiro preso, e vinha[?] pelos seus chifres. E Abreham foi, tomou o carneiro e o ofereceu como oferta queimada em lugar do seu filho.",
+      "nota_id": "J18-N12",
+      "nota_titulo": "Preso, e vinha",
+      "nota": "CSCO510 p.102-105/PDF119-122, 18:12. ወይመጽእ ፡ በአቅርንቲሁ: e vinha pelos seus chifres; ቀርን, chifre (Leslau qarn p.442/PDF494). A frase é estranha e fica literal, com [?]. CSCO511 p.107/PDF144: Charles emendou para no arbusto (Gn 22:13); VanderKam recusa e supõe dupla tradução do particípio grego preso, lido também como e vindo; o latim não tem as palavras. ተኀፍረ: envergonhou-se (Leslau taḫafra p.259/PDF311). መኰንነ: o governante de Mastema, como em 18:9. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.102-105/PDF119-122; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "18:13",
+      "geez": "ወጸውዖ ፡ አብርሃም ፡ ለውእቱ ፡ መካን ፡ እግዚአብሔር ፡ ርእየ ፡ ከመ ፡ ይትበሀል ፡ እግዚአብሔር ፡ ርእየ ፡ ውእቱ ፡ ደብሩ ፡ ለጽዮን ።",
+      "portugues": "E Abreham chamou aquele lugar: Egziabher viu, de modo que se diz: Egziabher viu. Ele [é] o monte de Tseyon.",
+      "nota_id": "J18-N13",
+      "nota_titulo": "Egziabher viu",
+      "nota": "CSCO510 p.102-105/PDF119-122, 18:13. ውእቱ ፡ ደብሩ ፡ ለጽዮን: ele [é] o monte de Tseyon (Sião). CSCO511 p.107-108/PDF144-145: o etíope não tem a palavra nome depois de chamou; o perfeito viu concorda com a LXX.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.102-105/PDF119-122; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "18:14",
+      "geez": "ወጸውዖ ፡ እግዚአብሔር ፡ ለአብርሃም ፡ በስሙ ፡ ዳግመ ፡ እምሰማይ ፡ በከመ ፡ አስተርአይነ ፡ ከመ ፡ ንትናገሮ ፡ በስመ ፡ እግዚአብሔር ፡",
+      "portugues": "E Egziabher chamou Abreham pelo seu nome, segunda vez, do céu, como aparecemos para lhe falar em nome de Egziabher.",
+      "nota_id": "J18-N14",
+      "nota_titulo": "Como aparecemos",
+      "nota": "CSCO510 p.102-105/PDF119-122, 18:14. በከመ ፡ አስተርአይነ: como aparecemos, isto é, nós, os anjos, para falar em nome de Egziabher. CSCO511 p.108/PDF145: a melhor leitura etíope difere por uma vogal; Charles traduziu fez-nos aparecer. O texto de trabalho segue o impresso.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.102-105/PDF119-122; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "18:15",
+      "geez": "ወይቤ ፡ በርእስየ ፡ መሐልኩ ፡ ይቤ ፡ እግዚአብሔር ፡ እስመ ፡ ገበርከ ፡ ዘንተ ፡ ቃለ ፡ ወኢመሐከ ፡ ወልደከ ፡ በኵረከ ፡ እምኔየ ፡ ዘአፍቀርከ ። እስመ ፡ ባርኮ ፡ እባርከከ ፡ ወአብዝኆ ፡ አበዝኅ ፡ ዘርአከ ፡ ከመ ፡ ከዋክብተ ፡ ሰማይ ፡ ወከመ ፡ ኆፃ ፡ ዘድንጋገ ፡ ባሕር ። ወይወርሱ ፡ ዘርእከ ፡ አህጉረ ፡ ፀሮሙ ፡",
+      "portugues": "E disse: Pela minha cabeça jurei, disse Egziabher, porque fizeste esta palavra e não me retiveste o teu filho, o teu primogênito, que amaste: pois abençoando te abençoarei, e multiplicando multiplicarei a tua descendência como as estrelas do céu e como a areia da margem do mar; e a tua descendência herdará as cidades dos seus inimigos.",
+      "nota_id": "J18-N15",
+      "nota_titulo": "Pela minha cabeça",
+      "nota": "CSCO510 p.102-105/PDF119-122, 18:15. በርእስየ ፡ መሐልኩ: literal pela minha cabeça jurei, isto é, jurei por mim mesmo; o idioma fica no texto. ድንጋግ: margem (Leslau dəngāg p.137/PDF189: edge, seashore). ፀር: inimigo (Leslau ḍar p.152/PDF204). CSCO511 p.108/PDF145: cidades com a LXX, onde o hebraico tem porta. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.102-105/PDF119-122; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "18:16",
+      "geez": "ወይትባረኩ ፡ በዘርእከ ፡ ኵሎሙ ፡ አሕዛበ ፡ ምድር ፡ ህየንተ ፡ ዘሰማዕከ ፡ ቃለ ፡ ዚአየ ። ወአይዳዕኩ ፡ ለኵሉ ፡ ከመ ፡ ምእመን ፡ አንተ ፡ ሊተ ፡ በኵሉ ፡ ዘእቤለከ ፡ ሖር ፡ በሰላም ።",
+      "portugues": "E serão abençoadas na tua descendência todas as nações da terra, em troca de teres ouvido a minha voz. E fiz saber a todos que tu [és] fiel a mim em tudo o que te disse. Vai em paz.",
+      "nota_id": "J18-N16",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.102-105/PDF119-122, 18:16. Comparado com o apoio CSCO511 p.105-109/PDF142-146: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.102-105/PDF119-122; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "18:17",
+      "geez": "ወሖረ ፡ አብርሃም ፡ ኀበ ፡ ደቁ ፡ ወተንሥኡ ፡ ወሖሩ ፡ ቤርሳቤ ፡ ኅቡረ ። ወኀደረ ፡ አብርሃም ፡ ኀበ ፡ ዐዘቅተ ፡ መሐላ ።",
+      "portugues": "E Abreham foi para junto dos seus servos, e levantaram-se e foram juntos a Bersabe. E Abreham habitou junto ao Poço do Juramento.",
+      "nota_id": "J18-N17",
+      "nota_titulo": "Bersabe",
+      "nota": "CSCO510 p.102-105/PDF119-122, 18:17. ቤርሳቤ: Bersabe (Berseba), grafia deste versículo; em 17:9 ቤርሳቦ, Bersabo. ዐዘቅተ ፡ መሐላ: Poço do Juramento, como em 16:11.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.102-105/PDF119-122; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "18:18",
+      "geez": "ወይገብር ፡ ዛተ ፡ በዓለ ፡ በኵሉ ፡ ዓመታት ፡ ሰቡዐ ፡ ዕለተ ፡ በፍሥሓ ፡ ወሰመያ ፡ በዓለ ፡ እግዚአብሔር ፡ በከመ ፡ ሰቡዕ ፡ ዕለት ፡ እለ ፡ ሖረ ፡ ወተመይጠ ፡ በሰላም ።",
+      "portugues": "E celebrava esta festa todos os anos, sete dias, com alegria, e chamou-a festa de Egziabher, segundo os sete dias em que foi e voltou em paz.",
+      "nota_id": "J18-N18",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.102-105/PDF119-122, 18:18. Comparado com o apoio CSCO511 p.105-109/PDF142-146: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.102-105/PDF119-122; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "18:19",
+      "geez": "ወከመዝ ፡ ሥሩዕ ፡ ውእቱ ፡ ወጽሑፍ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ፡ በእንተ ፡ እስራኤል ፡ ወዲበ ፡ ዘርኡ ፡ ለገቢረ ፡ ዛቲ ፡ በዓል ፡ ሰቡዐ ፡ ዕለተ ፡ በፍሥሓ ፡ በዓል ።",
+      "portugues": "E assim está ordenado e escrito nas tábuas do céu a respeito de Esrael e sobre a sua descendência: fazer esta festa sete dias, com alegria de festa.",
+      "nota_id": "J18-N19",
+      "nota_titulo": "Alegria de festa",
+      "nota": "CSCO510 p.102-105/PDF119-122, 18:19. ወዲበ ፡ ዘርኡ: e sobre a sua descendência; a preposição volta ao texto. በፍሥሓ ፡ በዓል: com alegria de festa. CSCO511 p.109/PDF146 acha o texto suspeito e sugere que festa traduz mal um verbo hebraico de festejar; o latim tem gaudentes. Fica o ge’ez. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.102-105/PDF119-122; Ran HaCohen F35, retificações em trabalho"
+    }
+  ]
+}
