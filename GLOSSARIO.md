@@ -421,6 +421,7 @@ Escolhas lexicais para consistência, com as imagens dos verbetes efetivamente a
 - ጠቀበ: costurar, p.595/PDF647; ሞራእ: avental/faixa, p.356/PDF408; ማእስ: pele, p.324/PDF376.
 - ዐጠነ/ዕጣን: queimar incenso/incenso, p.76/PDF128; ስሒን: incenso aromático, p.495/PDF547; ቅንአት: gálbano [?]/óleo de mirra, p.434/PDF486; ማየ ልብን: estacte [?], p.376/PDF428; ሰንበልት: nardo/planta aromática, p.505/PDF557. Identificações botânicas antigas permanecem limitadas; não são certificação de espécie.
 - አርዌ ምድር: serpente da terra, expressão lexical, p.40/PDF92; não é um nome próprio demoníaco.
+- ወለአብኦ e ወለአውፅኦ, causativos ʾabəʾa, de bwʾ, e ʾawḍəʾa, de wḍʾ: trazer para dentro e levar para fora em 2:29-30, Leslau p.114/PDF166 e p.605/PDF657, imagens abertas em 08/12/2026. Variação por contexto: com pessoa como objeto, ʾabəʾa fica fazer entrar, em 3:9 e 3:12. Tirar fica para tirar água, em 2:29.
 
 A opção [neve][?] em 2:2 vem da citação grega antiga χιόνος, Epifânio, CSCO510 p.258/PDF275; Abbott-Smith χιών p.482/PDF496, imagem aberta. O ge’ez lê tudo. Esta escolha comparada está identificada no corpo e nas notas, não foi atribuída ao léxico ge’ez.
 

@@ -29,3 +29,8 @@ As páginas são da obra indicada. Imagem aberta no verbete é diferente de busc
 - Leslau, ʾaʾmara, p.25/PDF77: 3:6,19,34, conhecer, inclusive relação sexual. Imagem aberta na preparação de 2:20 nesta mesma sessão; reutilizada.
 - Leslau, gasasa, p.204/PDF256: 3:10,13; verbos diferentes para tocar. Imagem aberta depois do primeiro rascunho.
 - Leslau, lakafa, p.313/PDF365: 3:10,13; verbos diferentes para tocar. Imagem aberta depois do primeiro rascunho.
+- Leslau, Comparative Dictionary of Geʿez (1987), ʾanəst, p.32/PDF84: 3:13; mulher, fêmea; forma ወለአንስት do impresso. Imagem aberta no verbete em 08/12/2026, releitura integral.
+- Leslau, Comparative Dictionary of Geʿez (1987), samʿa; səm(ə)ʿ, p.501/PDF553: 3:14; testemunho; forma ወስምዕ do impresso. Imagem aberta no verbete em 08/12/2026, releitura integral.
+- Leslau, Comparative Dictionary of Geʿez (1987), ʾəmənna, p.25/PDF77: 3:18,25; preposição com sufixo na base ʾəmənne-. Imagem aberta no verbete em 08/12/2026, releitura integral.
+- Leslau, Comparative Dictionary of Geʿez (1987), labsa; ʾalbasa, p.305/PDF357: 3:26; vestir; forma ወአልበሶሙ do impresso. Imagem aberta no verbete em 08/12/2026, releitura integral.
+- Leslau, Comparative Dictionary of Geʿez (1987), ʾarwe, plural ʾarāwit, p.40/PDF92: 3:28; plural animais selvagens; forma አራዊት do impresso. Imagem reaberta no verbete em 08/12/2026, releitura integral.

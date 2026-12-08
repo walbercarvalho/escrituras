@@ -15,5 +15,25 @@
     "fonte": "CSCO510 p.9/PDF26, linha 5; ampliação aberta",
     "motivo": "Transcrição omite o distributivo bäbä conservado na imagem. Não é restauração conjectural.",
     "estado": "retificação de transcrição na cópia de trabalho"
+  },
+  {
+    "unidade": "2:21",
+    "recebido": "ወግብረ",
+    "trabalho": "ወገብረ",
+    "fonte": "CSCO510 p.12/PDF29, linha 5, ampliação; Leslau gabra p.178/PDF230",
+    "motivo": "Primeira letra é ገ, não ግ; comparada com ግብር na mesma linha. Verbo fez, perfeito.",
+    "estado": "retificação de transcrição na cópia de trabalho",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+    "revisao_0812": "acrescentada em 08/12/2026, releitura integral dos capítulos 1-3 contra o impresso"
+  },
+  {
+    "unidade": "2:29",
+    "recebido": "ወለአብኦ ፡ ባቲ",
+    "trabalho": "ወለአብኦ ፡ ወለአውፅኦ ፡ ባቲ",
+    "fonte": "CSCO510 p.14/PDF31, linha 6, ampliação; lema do aparato አውፅአ na mesma página; Leslau wḍʾ p.605/PDF657",
+    "motivo": "Palavra pulada na transcrição. Vogal final ኦ segue a forma vizinha ወለአብኦ; o escaneado não distingue ኦ de አ.",
+    "estado": "retificação de transcrição na cópia de trabalho",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+    "revisao_0812": "acrescentada em 08/12/2026, releitura integral dos capítulos 1-3 contra o impresso"
   }
 ]

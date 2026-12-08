@@ -309,3 +309,9 @@ Capítulos 1-4 em rascunho: 130 versículos e prólogo, 131 notas, 41 marcas [?]
 Revisão pedida por Walber e correções autorizadas na F37. Nove retificações de 07/12 estavam erradas: sete anuladas, duas corrigidas. Nove registros novos de retificação, oito deles no capítulo 4, relido inteiro contra o impresso. Português corrigido em treze versículos: 1:3, 1:6, 1:8, 1:9, 1:12, 1:13, 1:20, 1:29, 4:1, 4:7, 4:9, 4:13 e 4:18. Cinco formas de nomes uniformizadas por regra única. Estado: 130 versículos e prólogo, 131 notas, 39 marcas [?] em 35 versículos; capítulo 1 com nove em nove, capítulo 2 com oito em sete, capítulo 3 com oito em seis, capítulo 4 com catorze em treze. Lições L042 a L051. Detalhes na [conferência da revisão](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-01-04-revisao-0812-conferencia.md).
 
 Pendente: releitura integral dos capítulos 1 a 3 contra o impresso; conferência dos capítulos 5 e 6 recebidos antes de traduzir; 39 dúvidas; aprovação dos nomes e do texto; capítulos 5 a 50; balanço final.
+
+## Jubileus 1-3: releitura integral, 08/12/2026
+
+Capítulos 1 a 3 relidos inteiros contra CSCO510 p.1-21/PDF18-38. Capítulo 1 sem falha nova. Capítulos 2 e 3: nove falhas da transcrição em oito versículos, corrigidas e registradas: 2:21, 2:29, 3:13, 3:14, 3:18, 3:25, 3:26 e 3:28. Em 2:29 faltava uma palavra; o português de 2:29 e 2:30 mudou. Erro tipográfico do próprio impresso em 3:12, mantida a forma recebida. Estado: 130 versículos e prólogo, 131 notas, 39 marcas [?] em 35 versículos. Lição L052. Detalhes na [conferência da revisão](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-01-04-revisao-0812-conferencia.md).
+
+Pendente: conferência dos capítulos 5 e 6 recebidos antes de traduzir; 39 dúvidas; aprovação dos nomes e do texto; capítulos 5 a 50; balanço final.

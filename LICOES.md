@@ -346,7 +346,7 @@ Data: 08/12/2026. As dúvidas de 1:6 e de 4:7 não eram de interpretação. Em 1
 
 ### L047: Capítulo com transcrição estragada pede releitura inteira, não amostra
 
-Data: 08/12/2026. O capítulo 4 teve dezoito ajustes em 07/12 e ainda assim passaram oito registros de falha, dez palavras, só achados na releitura palavra por palavra contra CSCO510 p.21-28/PDF38-45. Trocas que se repetem nesta transcrição: ላ por ሳ, ኤ por ኡ, ኵ por ዙ, e vogal trocada na mesma consoante. Regra prática: quando um capítulo mostrar três ou mais falhas do mesmo tipo, reler o capítulo inteiro contra o impresso antes de traduzir e procurar no texto todas as trocas já conhecidas. Limite: os capítulos 1 a 3 parecem melhores, mas ainda não tiveram releitura integral; os capítulos 5 e 6 recebidos não foram conferidos.
+Data: 08/12/2026. O capítulo 4 teve dezoito ajustes em 07/12 e ainda assim passaram oito registros de falha, dez palavras, só achados na releitura palavra por palavra contra CSCO510 p.21-28/PDF38-45. Trocas que se repetem nesta transcrição: ላ por ሳ, ኤ por ኡ, ኵ por ዙ, e vogal trocada na mesma consoante. Regra prática: quando um capítulo mostrar três ou mais falhas do mesmo tipo, reler o capítulo inteiro contra o impresso antes de traduzir e procurar no texto todas as trocas já conhecidas. Limite: os capítulos 1 a 3 foram relidos inteiros depois, ver L052; os capítulos 5 e 6 recebidos não foram conferidos.
 
 ### L048: Conferir número e pessoa do verbo antes de suprir palavra entre colchetes
 
@@ -363,5 +363,9 @@ Data: 08/12/2026. Em 1:8, ለስምዕ, para testemunho, tinha ficado sem tradu�
 ### L051: Uma regra só para escrever os nomes ge’ez
 
 Data: 08/12/2026. A mesma vogal da primeira ordem aparecia ora como a, ora como e: Qayen, Melalel, Betenos, Qetr e Iyerusalem, ao lado de Baraka e Barakel, onde a mesma ordem já estava como a. A regra aplicada está no início da seção de Jubileus 1 do GLOSSARIO.md: cada letra é lida pela sua ordem. Ao propor um nome novo, escrever primeiro a transliteração letra por letra e tirar dela a forma do texto. Limite: a regra uniformiza a escrita e não afirma a pronúncia antiga; os nomes seguem propostas até a aprovação de Walber.
+
+### L052: Amostra limpa não prova capítulo limpo; o aparato pega o que a vista perde
+
+Data: 08/12/2026. A conferência por amostra dava os capítulos 1 a 3 como melhores. A releitura inteira contra CSCO510 p.1-21/PDF18-38 achou nove falhas da transcrição nos capítulos 2 e 3 e nenhuma no 1: uma palavra pulada em 2:29, ወለአውፅኦ, e oito letras trocadas, em 2:21, 3:13 duas vezes, 3:14, 3:18, 3:25, 3:26 e 3:28. A palavra pulada tinha produzido uma nota errada, que afirmava a ausência do verbo em 2:29. O lema do aparato confirmou cinco formas e mostrou um erro tipográfico do próprio impresso em 3:12, ውለተ por ውስተ; ali ficou a forma recebida. Troca que se repete: primeira e sexta ordem da mesma consoante, como ግ por ገ, እ por አ, ሰ por ስ, መ por ም e ተ por ት; e uma vez ቦ por በ. Antes de escrever numa nota que uma palavra não está no verso, conferir a linha do impresso. Evidência: J02-N21, J02-N29, J03-N12 a J03-N28. Limite: o escaneado não distingue ኦ de አ nem ጎ de ኅ; nesses pontos ficou a forma recebida. Os capítulos 5 e 6 recebidos não foram conferidos.
 
 Referência: [conferência da revisão de 08/12/2026](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-01-04-revisao-0812-conferencia.md). O procedimento de L042, L044, L045, L046 e L047 virou regra geral em 08/12/2026, por decisão de Walber: seção Correção de transcrição recebida do AGENTS.md, F37. As demais lições não alteram regras gerais sem decisão dele.

@@ -22,5 +22,59 @@
     "fonte": "CSCO510 p.21/PDF38, imagem aberta",
     "motivo": "Inversão de sinais no nome comum jardim.",
     "limite": "Apenas arquivo de trabalho alterado; original recebido preservado."
+  },
+  {
+    "unidade": "3:13",
+    "recebido": "ወለእንስት",
+    "trabalho": "ወለአንስት",
+    "fonte": "CSCO510 p.18/PDF35, linhas 4 e 6; lema do aparato ለአንስት; Leslau ʾanəst p.32/PDF84",
+    "motivo": "Primeira vogal ʾa, não ʾə, nas duas ocorrências.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+    "revisao_0812": "acrescentada em 08/12/2026, releitura integral dos capítulos 1-3 contra o impresso"
+  },
+  {
+    "unidade": "3:14",
+    "recebido": "ወሰምዕ",
+    "trabalho": "ወስምዕ",
+    "fonte": "CSCO510 p.18/PDF35, linha 7; lema do aparato ስምዕ; Leslau səm(ə)ʿ p.501/PDF553",
+    "motivo": "Substantivo testemunho, mesma grafia de 2:33.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+    "revisao_0812": "acrescentada em 08/12/2026, releitura integral dos capítulos 1-3 contra o impresso"
+  },
+  {
+    "unidade": "3:18",
+    "recebido": "እመኔሁ",
+    "trabalho": "እምኔሁ",
+    "fonte": "CSCO510 p.19/PDF36, linha 5; lema do aparato እምኔሁ; Leslau ʾəmənna p.25/PDF77",
+    "motivo": "Preposição com sufixo, base ʾəmənne-.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+    "revisao_0812": "acrescentada em 08/12/2026, releitura integral dos capítulos 1-3 contra o impresso"
+  },
+  {
+    "unidade": "3:25",
+    "recebido": "እመኔሃ",
+    "trabalho": "እምኔሃ",
+    "fonte": "CSCO510 p.20/PDF37, linha 7; sem lema no aparato; Leslau ʾəmənna p.25/PDF77",
+    "motivo": "Preposição com sufixo, base ʾəmənne-.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+    "revisao_0812": "acrescentada em 08/12/2026, releitura integral dos capítulos 1-3 contra o impresso"
+  },
+  {
+    "unidade": "3:26",
+    "recebido": "ወአልቦሶሙ",
+    "trabalho": "ወአልበሶሙ",
+    "fonte": "CSCO510 p.20/PDF37, linha 9; lema do aparato ወአልበሶሙ; Leslau labsa/ʾalbasa p.305/PDF357",
+    "motivo": "Causativo vestir; terceira letra በ, não ቦ.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+    "revisao_0812": "acrescentada em 08/12/2026, releitura integral dos capítulos 1-3 contra o impresso"
+  },
+  {
+    "unidade": "3:28",
+    "recebido": "አራዊተ",
+    "trabalho": "አራዊት",
+    "fonte": "CSCO510 p.20/PDF37, linha 13; sem lema no aparato; Leslau ʾarwe p.40/PDF92",
+    "motivo": "Última letra ት, comparada com ተ de ተፈጸመ na mesma linha.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+    "revisao_0812": "acrescentada em 08/12/2026, releitura integral dos capítulos 1-3 contra o impresso"
   }
 ]

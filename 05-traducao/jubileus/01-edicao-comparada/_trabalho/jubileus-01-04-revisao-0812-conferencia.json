@@ -25,9 +25,9 @@
       "marcas": 8,
       "versiculos_com_duvida": 7,
       "palavras_recebido": 743,
-      "palavras_exibido": 744,
-      "trechos_diferentes": 1,
-      "retificacoes_em_vigor": 1,
+      "palavras_exibido": 745,
+      "trechos_diferentes": 3,
+      "retificacoes_em_vigor": 3,
       "retificacoes_anuladas": 1
     },
     "3": {
@@ -35,8 +35,8 @@
       "versiculos_com_duvida": 6,
       "palavras_recebido": 668,
       "palavras_exibido": 669,
-      "trechos_diferentes": 3,
-      "retificacoes_em_vigor": 3,
+      "trechos_diferentes": 10,
+      "retificacoes_em_vigor": 9,
       "retificacoes_anuladas": 0
     },
     "4": {
@@ -57,8 +57,34 @@
   "travessao": false,
   "releitura_integral_contra_o_impresso": {
     "capitulo_4": true,
-    "capitulos_1_a_3": false,
+    "capitulos_1_a_3": true,
     "capitulos_5_e_6_recebidos": false
   },
-  "limite": "Conferência de arquivos e de formas. Não é validação da tradução nem aprovação dos nomes."
+  "limite": "Conferência de arquivos e de formas. Não é validação da tradução nem aprovação dos nomes.",
+  "releitura_1_a_3": {
+    "pedido": "Sim, reler 1 a 3",
+    "paginas": "CSCO510 p.1-21/PDF18-38",
+    "falhas_capitulo_1": 0,
+    "falhas_capitulos_2_3": 9,
+    "versiculos_corrigidos": [
+      "2:21",
+      "2:29",
+      "3:13",
+      "3:14",
+      "3:18",
+      "3:25",
+      "3:26",
+      "3:28"
+    ],
+    "palavra_pulada": "2:29 ወለአውፅኦ",
+    "portugues_alterado": [
+      "2:29",
+      "2:30"
+    ],
+    "erro_do_impresso_mantida_forma_recebida": "3:12 ውለተ no texto, lema ውስተ p.17/PDF34",
+    "marcas_duvida_antes_e_depois": [
+      39,
+      39
+    ]
+  }
 }

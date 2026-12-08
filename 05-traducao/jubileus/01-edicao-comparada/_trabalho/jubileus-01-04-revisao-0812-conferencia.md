@@ -12,7 +12,7 @@ Origem: pedido de Walber para verificar a tradução e as transliterações de J
 ## Cobertura
 
 - Capítulo 4: texto ge’ez relido inteiro, palavra por palavra, contra CSCO510 p.21-28/PDF38-45.
-- Capítulos 1 a 3: conferidos os pontos corrigidos e trechos das p.2, 3, 7, 8, 9, 16, 18 e 21. Não houve releitura integral palavra por palavra.
+- Capítulos 1 a 3: na primeira etapa, conferidos os pontos corrigidos e trechos das p.2, 3, 7, 8, 9, 16, 18 e 21. Depois, a pedido de Walber, relidos inteiros, palavra por palavra, contra CSCO510 p.1-21/PDF18-38. Ver a seção Releitura integral dos capítulos 1 a 3.
 - Capítulos 5 e 6, só recebidos: não conferidos.
 
 ## Resultado
@@ -20,8 +20,8 @@ Origem: pedido de Walber para verificar a tradução e as transliterações de J
 | Capítulo | Palavras na transcrição recebida | Palavras no texto exibido | Trechos diferentes | Retificações em vigor | Retificações anuladas |
 |---:|---:|---:|---:|---:|---:|
 | 1 | 663 | 663 | 1 | 1 | 4 |
-| 2 | 743 | 744 | 1 | 1 | 1 |
-| 3 | 668 | 669 | 3 | 3 | 0 |
+| 2 | 743 | 745 | 3 | 3 | 1 |
+| 3 | 668 | 669 | 10 | 9 | 0 |
 | 4 | 759 | 753 | 22 | 24 | 2 |
 
 Nove retificações de 07/12 estavam erradas:
@@ -38,17 +38,46 @@ Português corrigido por causa da letra: 1:6, 1:12, 1:13, 4:7, 4:9, 4:13, 4:18. 
 
 Dúvidas depois da revisão: 39 marcas [?] em 35 versículos; eram 41 em 37. Capítulo 1: nove em nove. Capítulo 2: oito em sete. Capítulo 3: oito em seis. Capítulo 4: catorze em treze. Saíram as dúvidas de 1:6 e de 4:7, que nasciam de letra errada.
 
+Números dos capítulos 2 e 3 já depois da releitura integral. No capítulo 3, uma retificação cobre duas ocorrências da mesma palavra, por isso há dez trechos diferentes para nove registros.
+
+## Releitura integral dos capítulos 1 a 3
+
+Pedido de Walber em 08/12/2026: "Sim, reler 1 a 3". Método da seção Correção de transcrição recebida do AGENTS.md: cada linha do impresso ampliada; letra comparada com a mesma letra na mesma página; lema do aparato; forma recebida procurada no Leslau; página e linha na nota.
+
+Capítulo 1: nenhuma falha nova.
+
+Capítulos 2 e 3: nove falhas da transcrição recebida, em oito versículos, corrigidas no texto de trabalho e registradas nas retificações: 2:21 ወገብረ, não ወግብረ; 2:29 ወለአውፅኦ, palavra pulada; 3:13 ወለአንስት, duas vezes, não ወለእንስት; 3:14 ወስምዕ, não ወሰምዕ; 3:18 እምኔሁ, não እመኔሁ; 3:25 እምኔሃ, não እመኔሃ; 3:26 ወአልበሶሙ, não ወአልቦሶሙ; 3:28 አራዊት, não አራዊተ.
+
+| Versículo | Impresso, página e linha | Lema do aparato | Leslau, imagem aberta |
+|---|---|---|---|
+| 2:21 | p.12/PDF29, linha 5 | só a falta do ወ em um manuscrito | gabra p.178/PDF230 |
+| 2:29 | p.14/PDF31, linha 6 | አውፅአ | bwʾ p.114/PDF166; wḍʾ p.605/PDF657 |
+| 3:13 | p.18/PDF35, linhas 4 e 6 | ለአንስት | ʾanəst p.32/PDF84 |
+| 3:14 | p.18/PDF35, linha 7 | ስምዕ | səm(ə)ʿ p.501/PDF553 |
+| 3:18 | p.19/PDF36, linha 5 | እምኔሁ | ʾəmənna p.25/PDF77 |
+| 3:25 | p.20/PDF37, linha 7 | não há | ʾəmənna p.25/PDF77 |
+| 3:26 | p.20/PDF37, linha 9 | ወአልበሶሙ | labsa p.305/PDF357 |
+| 3:28 | p.20/PDF37, linha 13 | não há | ʾarwe p.40/PDF92 |
+
+A palavra pulada em 2:29 tinha gerado uma nota errada: J02-N29 dizia que o verbo levar para fora não estava em 2:29. A nota foi reescrita e o português de 2:29 e 2:30 passou a usar trazer para dentro e levar para fora para os mesmos dois verbos. Nos outros sete versículos o português não mudou; as notas registram a troca.
+
+Erro do próprio impresso: em 3:12 o texto de CSCO510 p.18/PDF35, linha 2, traz ውለተ, e o lema do aparato, p.17/PDF34, lê ውስተ, como a transcrição recebida. Ficou a forma recebida, com nota em J03-N12.
+
+Limites da imagem: o escaneado não distingue ኦ de አ nem ጎ de ኅ. Nesses pontos ficou a forma recebida. A vogal final de ወለአውፅኦ segue a forma recebida vizinha ወለአብኦ.
+
+Dúvidas: continuam 39 marcas [?] em 35 versículos. Nenhuma nasceu nem saiu nesta releitura.
+
 ## Conferência automática executada
 
 - Ge’ez, português e nota das 131 unidades são iguais nos dados, nas páginas de cada capítulo e no HTML.
-- Toda diferença entre a transcrição recebida e o texto exibido tem um registro de retificação em vigor.
+- Toda diferença entre a transcrição recebida e o texto exibido tem um registro de retificação em vigor. Na releitura dos capítulos 1 a 3, a comparação passou a aceitar a forma registrada dentro de uma palavra com prefixo ou sufixo, como በኵሉ em ወዘበኵሉ e ኤኖኅ em ኤኖኅሃ; a comparação exata dava esses casos como falta de registro.
 - Toda retificação anulada tem a forma recebida de volta no texto exibido.
 - Nenhuma forma antiga de nome restou nos quatro capítulos nem no HTML.
 - Nenhum travessão longo.
 
 ## Consultas abertas em imagem nesta revisão
 
-Leslau: ʾaḍrəʿa p.152/PDF204; ʾasassala p.516/PDF568; taʿayyənt p.80/PDF132; lāḥawa p.312/PDF364; raqaya II com marqe p.473/PDF525; zmd p.638/PDF690. Dillmann, Ethiopic Grammar, §102, p.206/PDF243, para a escrita de ጸደቁ.
+Leslau: ʾaḍrəʿa p.152/PDF204; ʾasassala p.516/PDF568; taʿayyənt p.80/PDF132; lāḥawa p.312/PDF364; raqaya II com marqe p.473/PDF525; zmd p.638/PDF690. Na releitura de 1 a 3: gabra p.178/PDF230; bwʾ p.114/PDF166; wḍʾ p.605/PDF657; ʾanəst p.32/PDF84; samʿa com səm(ə)ʿ p.501/PDF553; ʾəmənna p.25/PDF77; labsa p.305/PDF357; ʾarwe p.40/PDF92. Dillmann, Ethiopic Grammar, §102, p.206/PDF243, para a escrita de ጸደቁ.
 
 ## Limites
 

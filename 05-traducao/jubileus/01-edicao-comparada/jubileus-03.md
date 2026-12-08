@@ -107,7 +107,7 @@ E tendo ela completado estes oitenta dias, fizemo-la entrar no jardim de Edom, p
 
 ## 13
 
-በእንተዝ ፡ ተሠርዐ ፡ ለእንተ ፡ ትወልድ ፡ ለተባዕት ፡ ወለእንስት ፡ ፍትሖን ፡ ለእላንቱ ፡ መዋዕል ፡ ኵሎ ፡ ቅዱሰ ፡ ኢትልክፍ ፡ ወውስተ ፡ መቅደስ ፡ ኢትባእ ፡ እስከ ፡ አመ ፡ ይትፌጸማ ፡ እላንቱ ፡ መዋዕል ፡ ለተባዕት ፡ ወለእንስት ።
+በእንተዝ ፡ ተሠርዐ ፡ ለእንተ ፡ ትወልድ ፡ ለተባዕት ፡ ወለአንስት ፡ ፍትሖን ፡ ለእላንቱ ፡ መዋዕል ፡ ኵሎ ፡ ቅዱሰ ፡ ኢትልክፍ ፡ ወውስተ ፡ መቅደስ ፡ ኢትባእ ፡ እስከ ፡ አመ ፡ ይትፌጸማ ፡ እላንቱ ፡ መዋዕል ፡ ለተባዕት ፡ ወለአንስት ።
 
 Por isso foi ordenada, para aquela que dá à luz um macho ou uma fêmea, a regra desses dias: não toque em coisa alguma santa nem entre no santuário até se completarem para ela esses dias por um macho ou uma fêmea.
 
@@ -115,7 +115,7 @@ Por isso foi ordenada, para aquela que dá à luz um macho ou uma fêmea, a regr
 
 ## 14
 
-ዝንቱ ፡ ሕግ ፡ ወሰምዕ ፡ ዘተጽሕፈ ፡ ለእስራኤል ፡ ይዕቀቡ ፡ ኵሎ ፡ መዋዕለ ።
+ዝንቱ ፡ ሕግ ፡ ወስምዕ ፡ ዘተጽሕፈ ፡ ለእስራኤል ፡ ይዕቀቡ ፡ ኵሎ ፡ መዋዕለ ።
 
 Esta [é] a lei e o testemunho que foram escritos para Esrael, para que [os] guardem todos os dias.
 
@@ -147,7 +147,7 @@ E terminado o fim dos sete anos que completou ali, sete anos exatos, no segundo 
 
 ## 18
 
-ወትቤሎ ፡ እምኵሉ ፡ ፍሬ ፡ ዕፅ ፡ ዘውስተ ፡ ገነት ፡ ይቤለነ ፡ እግዚአብሔር ፡ ብልዑ ። ወእምነ ፡ ፍሬ ፡ ዕፅ ፡ ዘማእከለ ፡ ገነት ፡ ይቤለነ ፡ ኢትብልዑ ፡ እመኔሁ ፡ ወኢትልክፍዎ ፡ ከመ ፡ ኢትሙቱ ።
+ወትቤሎ ፡ እምኵሉ ፡ ፍሬ ፡ ዕፅ ፡ ዘውስተ ፡ ገነት ፡ ይቤለነ ፡ እግዚአብሔር ፡ ብልዑ ። ወእምነ ፡ ፍሬ ፡ ዕፅ ፡ ዘማእከለ ፡ ገነት ፡ ይቤለነ ፡ ኢትብልዑ ፡ እምኔሁ ፡ ወኢትልክፍዎ ፡ ከመ ፡ ኢትሙቱ ።
 
 E ela lhe disse: “De todo fruto de árvore que [há] no jardim, Egziabher nos disse: ‘Comei’. Mas do fruto da árvore que [está] no meio do jardim, disse-nos: ‘Não comais dele nem o toqueis, para que não morrais’”.
 
@@ -203,7 +203,7 @@ E Egziabher amaldiçoou a serpente da terra e se indignou com ela para sempre. T
 
 ## 25
 
-ወለአዳምሂ ፡ ይቤሎ ፡ እስመ ፡ ሰማዕከ ፡ ለብእሲትከ ፡ ወበላዕከ ፡ እምውስተ ፡ ውእቱ ፡ ዕፅ ፡ ዘአዘዝኩከ ፡ ከመ ፡ ኢትብላዕ ፡ እምኔሁ ። ርግምተ ፡ ትኩን ፡ ምድር ፡ በእንቲአከ ፡ አስዋከ ፡ ወአሜከላ ፡ ይብቈልከ ፡ ወብላዕ ፡ ኅብስተከ ፡ በሃፈ ፡ ገጽከ ፡ እስከ ፡ አመ ፡ ትገብእ ፡ ውስተ ፡ ምድር ፡ እንተ ፡ እመኔሃ ፡ ተንሣእከ ፡ እስመ ፡ ምድር ፡ አንተ ፡ ወውስተ ፡ ምድር ፡ ትገብእ ።
+ወለአዳምሂ ፡ ይቤሎ ፡ እስመ ፡ ሰማዕከ ፡ ለብእሲትከ ፡ ወበላዕከ ፡ እምውስተ ፡ ውእቱ ፡ ዕፅ ፡ ዘአዘዝኩከ ፡ ከመ ፡ ኢትብላዕ ፡ እምኔሁ ። ርግምተ ፡ ትኩን ፡ ምድር ፡ በእንቲአከ ፡ አስዋከ ፡ ወአሜከላ ፡ ይብቈልከ ፡ ወብላዕ ፡ ኅብስተከ ፡ በሃፈ ፡ ገጽከ ፡ እስከ ፡ አመ ፡ ትገብእ ፡ ውስተ ፡ ምድር ፡ እንተ ፡ እምኔሃ ፡ ተንሣእከ ፡ እስመ ፡ ምድር ፡ አንተ ፡ ወውስተ ፡ ምድር ፡ ትገብእ ።
 
 E também a Adam disse: “Porque ouviste tua mulher e comeste daquela árvore da qual te ordenei que não comesses, amaldiçoada seja a terra por tua causa. Espinhos e abrolhos ela fará brotar para ti. Come teu pão com o suor de teu rosto, até voltares à terra da qual foste retirado, pois tu [és] terra e à terra voltarás”.
 
@@ -211,7 +211,7 @@ E também a Adam disse: “Porque ouviste tua mulher e comeste daquela árvore d
 
 ## 26
 
-ወገብረ ፡ ሎሙ ፡ አልባሰ ፡ ዘማእስ ፡ ወአልቦሶሙ ፡ ወፈነዎሙ ፡ እምገነተ ፡ ኤዶም ።
+ወገብረ ፡ ሎሙ ፡ አልባሰ ፡ ዘማእስ ፡ ወአልበሶሙ ፡ ወፈነዎሙ ፡ እምገነተ ፡ ኤዶም ።
 
 E fez para eles roupas de pele, vestiu-os e os mandou embora do jardim de Edom.
 
@@ -227,7 +227,7 @@ E naquele dia, ao sair do jardim de Edom, queimou incenso para bom aroma: incens
 
 ## 28
 
-ወበይእቲ ፡ ዕለት ፡ ተፈጸመ ፡ አፈ ፡ ኵሉ ፡ አራዊተ ፡ ወዘእንስሳ ፡ ወዘአዕዋፍ ፡ ወዘያንሶሱ ፡ ወዘይትሐወስ ፡ እምነቢብ ፡ እስመ ፡ ኵሎሙ ፡ ይትናገሩ ፡ ዝንቱ ፡ ምስለ ፡ ዝንቱ ፡ ከንፈረ ፡ አሐደ ፡ ወልሳነ ፡ አሐደ ።
+ወበይእቲ ፡ ዕለት ፡ ተፈጸመ ፡ አፈ ፡ ኵሉ ፡ አራዊት ፡ ወዘእንስሳ ፡ ወዘአዕዋፍ ፡ ወዘያንሶሱ ፡ ወዘይትሐወስ ፡ እምነቢብ ፡ እስመ ፡ ኵሎሙ ፡ ይትናገሩ ፡ ዝንቱ ፡ ምስለ ፡ ዝንቱ ፡ ከንፈረ ፡ አሐደ ፡ ወልሳነ ፡ አሐደ ።
 
 E naquele dia cessou a boca de todos os animais selvagens, dos animais domésticos, das aves, dos que se arrastam e dos que se movem, de falar; pois todos eles falavam uns com os outros, [com] um só lábio e uma só língua.
 
@@ -361,19 +361,19 @@ CSCO510 p.15-21/PDF32-38, 3:11. Dois setes mais sessenta e seis totalizam oitent
 
 ### J03-N12: Santidade do jardim
 
-CSCO510 p.15-21/PDF32-38, 3:12. A fonte tem santo em toda a terra; o contexto e a comparação podem pedir mais santo de toda a terra. O português preserva a construção sem introduzir um superlativo como palavra expressa. Todas as árvores plantadas nele também são ditas santas.
+CSCO510 p.15-21/PDF32-38, 3:12. A fonte tem santo em toda a terra; o contexto e a comparação podem pedir mais santo de toda a terra. O português preserva a construção sem introduzir um superlativo como palavra expressa. Todas as árvores plantadas nele também são ditas santas. Releitura de 08/12/2026: o texto do impresso, CSCO510 p.18/PDF35, linha 2, traz ውለተ, erro tipográfico da própria edição; o lema do aparato, p.17/PDF34, lê ውስተ, como a transcrição recebida. Ficou a forma recebida.
 
 <a id="j03-n13"></a>
 
 ### J03-N13: Ordenação e proibições
 
-CSCO510 p.15-21/PDF32-38, 3:13. A mesma regra retoma os prazos para macho e fêmea. Não se retirou a repetição por ser semelhante a 3:10-11. Gasasa e lakafa são verbos diferentes traduzidos tocar neste contexto, com registros lexicais; suas páginas foram abertas na consulta complementar.
+CSCO510 p.15-21/PDF32-38, 3:13. A mesma regra retoma os prazos para macho e fêmea. Não se retirou a repetição por ser semelhante a 3:10-11. Gasasa e lakafa são verbos diferentes traduzidos tocar neste contexto, com registros lexicais; suas páginas foram abertas na consulta complementar. Ge’ez corrigido em 08/12/2026, releitura integral: a transcrição recebida tem ወለእንስት duas vezes; o impresso, CSCO510 p.18/PDF35, linhas 4 e 6, tem ወለአንስት, e o lema do aparato da mesma página é ለአንስት. Leslau ʾanəst, mulher, fêmea, p.32/PDF84, imagem aberta. O português fêmea não muda.
 
 <a id="j03-n14"></a>
 
 ### J03-N14: Lei e testemunho
 
-CSCO510 p.15-21/PDF32-38, 3:14. A grafia recebida de testemunho difere da de 2:33, mas o substantivo é o mesmo no contexto. Mantida a dupla, sem trocar o segundo por mandamento.
+CSCO510 p.15-21/PDF32-38, 3:14. Ge’ez corrigido em 08/12/2026, releitura integral: a transcrição recebida tem ወሰምዕ; o impresso, CSCO510 p.18/PDF35, linha 7, tem ወስምዕ, e o lema do aparato da mesma página é ስምዕ. É a mesma grafia de testemunho em 2:33. Leslau səm(ə)ʿ, testemunho, p.501/PDF553, imagem aberta. Mantida a dupla, sem trocar o segundo por mandamento.
 
 <a id="j03-n15"></a>
 
@@ -397,7 +397,7 @@ CSCO510 p.15-21/PDF32-38, 3:17. ʾArwe mədr é expressão lexical para serpente
 
 ### J03-N18: O relato da mulher
 
-CSCO510 p.15-21/PDF32-38, 3:18. Mantida a diferença entre comer das árvores e a proibição da árvore central, incluindo não tocar. Não se corrigiu a fala com o que outra versão de Gênesis registra. Os imperativos plurais são discurso referido, comais e toqueis.
+CSCO510 p.15-21/PDF32-38, 3:18. Mantida a diferença entre comer das árvores e a proibição da árvore central, incluindo não tocar. Não se corrigiu a fala com o que outra versão de Gênesis registra. Os imperativos plurais são discurso referido, comais e toqueis. Ge’ez corrigido em 08/12/2026, releitura integral: a transcrição recebida tem እመኔሁ; o impresso, CSCO510 p.19/PDF36, linha 5, tem እምኔሁ, e o lema do aparato da mesma página é እምኔሁ. Leslau ʾəmənna, com sufixo na base ʾəmənne-, p.25/PDF77, imagem aberta. O português dele não muda.
 
 <a id="j03-n19"></a>
 
@@ -439,13 +439,13 @@ CSCO510 p.15-21/PDF32-38, 3:24. Mat, marido, Leslau p.371/PDF423; məgbaʾ, reto
 
 ### J03-N25: Terra e pão
 
-CSCO510 p.15-21/PDF32-38, 3:25. A fonte repete mədr, terra, inclusive tu és terra; não foi introduzido pó por harmonização. ʾAswāk, espinhos, Leslau sok p.529/PDF581; ʾamekala, abrolho/planta espinhosa, p.24/PDF76, imagens abertas. A forma de brotar pode ter valor transitivo neste contexto; a terra é o sujeito inferido, não uma palavra nova de Deus no verso.
+CSCO510 p.15-21/PDF32-38, 3:25. A fonte repete mədr, terra, inclusive tu és terra; não foi introduzido pó por harmonização. ʾAswāk, espinhos, Leslau sok p.529/PDF581; ʾamekala, abrolho/planta espinhosa, p.24/PDF76, imagens abertas. A forma de brotar pode ter valor transitivo neste contexto; a terra é o sujeito inferido, não uma palavra nova de Deus no verso. Ge’ez corrigido em 08/12/2026, releitura integral: a transcrição recebida tem እመኔሃ; o impresso, CSCO510 p.20/PDF37, linha 7, tem እምኔሃ. O aparato não traz lema desta palavra. Leslau ʾəmənna, base ʾəmənne- com sufixo, p.25/PDF77, imagem aberta. O português da qual não muda.
 
 <a id="j03-n26"></a>
 
 ### J03-N26: Roupas de pele
 
-CSCO510 p.15-21/PDF32-38, 3:26. Maʾs, pele, Leslau p.324/PDF376 aberto. Não há nome de espécie animal nem indicação de sacrifício para produzir as vestes. Mandou embora mantém fnw, diferente de fazer entrar.
+CSCO510 p.15-21/PDF32-38, 3:26. Maʾs, pele, Leslau p.324/PDF376 aberto. Não há nome de espécie animal nem indicação de sacrifício para produzir as vestes. Mandou embora mantém fnw, diferente de fazer entrar. Ge’ez corrigido em 08/12/2026, releitura integral: a transcrição recebida tem ወአልቦሶሙ; o impresso, CSCO510 p.20/PDF37, linha 9, tem ወአልበሶሙ, e o lema do aparato da mesma página é ወአልበሶሙ. Leslau labsa, causativo ʾalbasa, vestir, p.305/PDF357, imagem aberta. O português vestiu-os não muda.
 
 <a id="j03-n27"></a>
 
@@ -457,7 +457,7 @@ CSCO510 p.15-21/PDF32-38, 3:27. ʿAṭana, queimar incenso, p.76/PDF128; səḥi
 
 ### J03-N28: A boca deixou de falar
 
-CSCO510 p.15-21/PDF32-38, 3:28. Tafaṣṣama significa chegar ao fim/cessar. Mantida boca coletiva cessou de falar, sem emendar para verbo semelhante de fechar ou calar. Um só lábio e uma só língua conserva a duplicação; o inglês torna o primeiro linguagem, opção mais interpretativa. Não há alegação científica sobre a fala de animais.
+CSCO510 p.15-21/PDF32-38, 3:28. Tafaṣṣama significa chegar ao fim/cessar. Mantida boca coletiva cessou de falar, sem emendar para verbo semelhante de fechar ou calar. Um só lábio e uma só língua conserva a duplicação; o inglês torna o primeiro linguagem, opção mais interpretativa. Não há alegação científica sobre a fala de animais. Ge’ez corrigido em 08/12/2026, releitura integral: a transcrição recebida tem አራዊተ; o impresso, CSCO510 p.20/PDF37, linha 13, tem አራዊት, com ት diferente do ተ de ተፈጸመ na mesma linha. O aparato não traz lema desta palavra. Leslau ʾarwe, plural ʾarāwit, p.40/PDF92, imagem aberta. O português não muda.
 
 <a id="j03-n29"></a>
 
