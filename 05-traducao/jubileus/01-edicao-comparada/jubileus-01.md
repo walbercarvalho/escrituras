@@ -163,7 +163,7 @@ E não os abandonarei nem os rejeitarei, pois eu [sou] Egziabher, seu Amlak.
 
 ወወድቀ ፡ ሙሴ ፡ በገጹ ፡ ወጸለየ ፡ ወይቤ ፡ እግዚኦ ፡ አምላኪየ ፡ ኢትኅድግ ፡ ሕዝበከ ፡ ወርስተከ ፡ ለሐዊር ፡ በስሕተተ ፡ ልቦሙ ፡ ወኢትመጥዎሙ ፡ ውስተ ፡ እደ ፡ አሕዛብ ፡ ከመ ፡ ይኰንንዎሙ ፡ ወከመ ፡ ኢይግበርዎሙ ፡ ከመ ፡ ይኅጥኡ ፡ ለከ ።
 
-E Muse caiu sobre seu rosto, orou e disse: Egzio (እግዚኦ, "Senhor!"), meu Amlak, não deixes teu povo e tua herança andar no desvio de seu coração, e não os entregues nas mãos das nações para que os dominem, e para que não os façam pecar contra ti [?].
+E Muse caiu sobre seu rosto, orou e disse: Egzio (እግዚኦ, "Senhor!"), meu Amlak, não deixes teu povo e tua herança andar no erro de seu coração, e não os entregues nas mãos das nações para que os dominem, e para que não os façam pecar contra ti [?].
 
 [Nota N20](#n20)
 
@@ -347,7 +347,7 @@ Corrigida a terceira pessoa do primeiro rascunho. O y depois da negação não b
 <a id="n20"></a>
 ### N20: Negação adicional
 
-O etíope tem uma negação adicional em e para que não os façam pecar. Mantida, com [?], mesmo tornando a ligação do pedido difícil. CSCO511 p.5/PDF42 explica que o manuscrito 58 a omite e que outros acrescentam outra negação na oração anterior; o aparato de CSCO510 p.4/PDF21 foi consultado. O inglês resolve a construção como uma prevenção de causar pecado; não se copiou a solução apagando uma partícula. Egzio é o vocativo de senhor na tradição etíope, não outra ocorrência escrita de YHWH.
+O etíope tem uma negação adicional em e para que não os façam pecar. Mantida, com [?], mesmo tornando a ligação do pedido difícil. CSCO511 p.5/PDF42 explica que o manuscrito 58 a omite e que outros acrescentam outra negação na oração anterior; o aparato de CSCO510 p.4/PDF21 foi consultado. O inglês resolve a construção como uma prevenção de causar pecado; não se copiou a solução apagando uma partícula. Egzio é o vocativo de senhor na tradição etíope, não outra ocorrência escrita de YHWH. Em 08/12/2026, no lote 12-16, desvio passou a erro para ስሕተተ ፡ ልብ, forma fixada em 2:29, 11:16, 12:3, 12:5, 12:21 e 15:34; ጌጋይ continua desvio.
 
 <a id="n21"></a>
 ### N21: Belhor, acusação e tropeço

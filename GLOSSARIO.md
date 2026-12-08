@@ -624,3 +624,92 @@ Escolhas lexicais do lote, com as imagens dos verbetes abertas em 08/12/2026; a 
 - ምናኔ: desprezo, 11:17; Leslau mannana p.350/PDF402.
 - ኤኖክ: Enok, 10:17, grafia distinta de ሄኖክ, Henok, na mesma frase, e de ኤኖኅ, Enoh, em 4:9. As três ficam como impressas.
 - እግዚኦ: Egzio, vocativo, em 10:8, como em 1:19.
+
+## Jubileus 12-16: propostas e escolhas de trabalho, 08/12/2026
+
+58 propostas de nomes, pela regra única da seção de Jubileus 1. Não são aprovação onomástica. Doze nomes do lote já estavam no glossário e seguem a forma registrada: Asur, Emat, Elam, Sinaar, Ewfratis, Abreham, Yeshaq, Esrael, Ur, Libanos, Gebts e Noh. A mulher de Abram aparece com quatro grafias no impresso (Sora, Soray, Saray, Sara); cada uma fica onde está. Mamri tem duas grafias (መምሪ e ማምሪ). Os nomes em geral não recebem verbete no Leslau.
+
+| Original | Transliteração de trabalho | Forma no texto | Primeira ocorrência | Evidência e sentido |
+|---|---|---|---|---|
+| ሶራ | sorā | Sora | 12:9 | CSCO510 p.72-77/PDF89-94; mulher de Abram, 12:9 e 15:15; nome tradicional Sarai; cada grafia como impressa |
+| ሶራይ | sorāy | Soray | 13:1 | CSCO510 p.78-83/PDF95-100; mesma mulher, grafia do capítulo 13 |
+| ሰራይ | sarāy | Saray | 14:21 | CSCO510 p.83-86/PDF100-103; mesma mulher, grafia do capítulo 14 |
+| ሳራ | sārā | Sara | 15:15 | CSCO510 p.87-93/PDF104-110; nome dado em 15:15; nome tradicional Sara |
+| ኤኑር | ʾēnur | Enur | 12:14 | CSCO510 p.72-77/PDF89-94; lugar da morte de Aran; nome tradicional Ur; ver nota de 12:14 |
+| አራን | ʾarān | Aran | 12:10 | CSCO510 p.72-77/PDF89-94; irmão de Abram (Harã) |
+| ሎጥ | loṭ | Lot | 12:10 | CSCO510 p.72-77/PDF89-94; filho de Aran (Ló) |
+| ካራን | kārān | Karan | 12:15 | CSCO510 p.72-77/PDF89-94; cidade (Harã) |
+| ሰቂሞን | saqimon | Saqimon | 13:1 | CSCO510 p.78-83/PDF95-100; lugar (Siquém) |
+| ቤቴል | bētēl | Betel | 13:5 | CSCO510 p.78-83/PDF95-100; lugar (Betel) |
+| አጌ | ʾagē | Age | 13:5 | CSCO510 p.78-83/PDF95-100; lugar (Ai) |
+| ኬብሮን | kēbəron | Kebron | 13:10 | CSCO510 p.78-83/PDF95-100; cidade (Hebrom) |
+| ጠናይስ | ṭanāyəs | Tanays | 13:12 | CSCO510 p.78-83/PDF95-100; cidade de Gebts (Tânis, Zoã) |
+| ፈርዖን | farəʿon | Faron | 13:13 | CSCO510 p.78-83/PDF95-100; rei de Gebts (faraó) |
+| ሰዶም | sadom | Sadom | 13:17 | CSCO510 p.78-83/PDF95-100; cidade (Sodoma) |
+| ከደለጎሞር | kadalagomor | Kadalagomor | 13:22 | CSCO510 p.78-83/PDF95-100; rei de Elam (Quedorlaomer) |
+| አመርፋል | ʾamarəfāl | Amarfal | 13:22 | CSCO510 p.78-83/PDF95-100; rei de Sinaar (Anrafel) |
+| አሪአክ | ʾariʾak | Ariak | 13:22 | CSCO510 p.78-83/PDF95-100; rei de Selasar (Arioque) |
+| ሴለሳር | sēlasār | Selasar | 13:22 | CSCO510 p.78-83/PDF95-100; reino (Elasar) |
+| ቴርጋል | tērəgāl | Tergal | 13:22 | CSCO510 p.78-83/PDF95-100; rei das nações (Tidal) |
+| ጎሞር | gomor | Gomor | 13:22 | CSCO510 p.78-83/PDF95-100; cidade, grafia de 13:22 (Gomorra) |
+| ሰዲማው | sadimāw | Sadimaw | 13:22 | CSCO510 p.78-83/PDF95-100; lugar de 13:22, depois de ሰላ; ver nota (Sidim) |
+| ሴቦኤም | sēboʾēm | Seboem | 13:23 | CSCO510 p.78-83/PDF95-100; cidade (Zeboim) |
+| አዳማ | ʾadāmā | Adama | 13:23 | CSCO510 p.78-83/PDF95-100; cidade (Admá) |
+| ዳን | dān | Dan | 13:23 | CSCO510 p.78-83/PDF95-100; lugar (Dã) |
+| መልከ | maləka | Malka | 13:25 | CSCO510 p.78-83/PDF95-100; com Tsedeq, Malka Tsedeq (Melquisedeque) |
+| ጼዴቅ | ṣēdēq | Tsedeq | 13:25 | CSCO510 p.78-83/PDF95-100; ver Malka |
+| አውናን | ʾawənān | Awnan | 13:29 | CSCO510 p.78-83/PDF95-100; aliado de Abram (Aner) |
+| ኤስከል | ʾēsəkal | Eskal | 13:29 | CSCO510 p.78-83/PDF95-100; aliado de Abram (Escol) |
+| መምሪ | maməri | Mamri | 13:29 | CSCO510 p.78-83/PDF95-100; carvalho e aliado (Manre); duas grafias, ambas impressas |
+| ማሴቅ | māsēq | Maseq | 14:2 | CSCO510 p.83-86/PDF100-103; mãe de Eleezer, 14:2 (Mesek) |
+| ደማስቆስ | damāsəqos | Damasqos | 14:2 | CSCO510 p.83-86/PDF100-103; com Eleezer, Damasqos Eleezer (Damasco Eliézer) |
+| ኤሌኤዜር | ʾēlēʾēzēr | Eleezer | 14:2 | CSCO510 p.83-86/PDF100-103; servo de Abram (Eliézer) |
+| ማምሪ | māməri | Mamri | 14:10 | CSCO510 p.83-86/PDF100-103; carvalho e aliado (Manre); duas grafias, ambas impressas |
+| አሞሬዎን | ʾamorēwon | Amorewon | 14:16 | CSCO510 p.83-86/PDF100-103; povo, 14:16 (amorreus) |
+| ቄኔውስ | qēnēwəs | Qenews | 14:18 | CSCO510 p.83-86/PDF100-103; povo de 14:18 (quenitas) |
+| ቄኔዜውስ | qēnēzēwəs | Qenezews | 14:18 | CSCO510 p.83-86/PDF100-103; povo de 14:18 (quenezeus) |
+| ቅድሞኔውስ | qədəmonēwəs | Qedmonews | 14:18 | CSCO510 p.83-86/PDF100-103; povo de 14:18 (cadmoneus) |
+| ፌሬዜውስ | fērēzēwəs | Ferezews | 14:18 | CSCO510 p.83-86/PDF100-103; povo de 14:18 (ferezeus) |
+| ረፌእያን | rafēʾəyān | Rafeyan | 14:18 | CSCO510 p.83-86/PDF100-103; povo de 14:18 (refains) |
+| ፈከሬውስ | fakarēwəs | Fakarews | 14:18 | CSCO510 p.83-86/PDF100-103; povo de 14:18; identificação incerta |
+| ኤዌውስ | ʾēwēwəs | Ewews | 14:18 | CSCO510 p.83-86/PDF100-103; povo de 14:18 (heveus) |
+| አሞሬውስ | ʾamorēwəs | Amorews | 14:18 | CSCO510 p.83-86/PDF100-103; povo de 14:18 (amorreus); grafia distinta de 14:16 |
+| ከናኔውስ | kanānēwəs | Kananews | 14:18 | CSCO510 p.83-86/PDF100-103; povo de 14:18 (cananeus) |
+| ጌርጌሴውስ | gērəgēsēwəs | Gergesews | 14:18 | CSCO510 p.83-86/PDF100-103; povo de 14:18 (girgaseus) |
+| ኢየቡሴውስ | ʾiyabusēwəs | Iyabusews | 14:18 | CSCO510 p.83-86/PDF100-103; povo de 14:18 (jebuseus) |
+| ከነናዊያን | kananāwiyān | Kananawiyan | 14:7 | CSCO510 p.83-86/PDF100-103; povo, 14:7 (cananeus) |
+| አጋር | ʾagār | Agar | 14:22 | CSCO510 p.83-86/PDF100-103; criada de Saray (Agar) |
+| ይስማዔል | yəsəmāʿēl | Yesmael | 14:24 | CSCO510 p.83-86/PDF100-103; filho de Abram e Agar (Ismael) |
+| ሰዳይ | sadāy | Saday | 15:3 | CSCO510 p.87-93/PDF104-110; em Amlak Saday, 15:3 (El Shaddai) |
+| ዔሳው | ʿēsāw | Esaw | 15:30 | CSCO510 p.87-93/PDF104-110; filho de Yeshaq (Esaú) |
+| ቤልአር | bēləʾar | Belar | 15:33 | CSCO510 p.87-93/PDF104-110; Belar, 15:33 (Beliar) |
+| ገሞራ | gamorā | Gamora | 16:5 | CSCO510 p.93-98/PDF110-115; cidade, grafia de 16:5 (Gomorra) |
+| ሶቦኤም | soboʾēm | Soboem | 16:5 | CSCO510 p.93-98/PDF110-115; cidade, grafia de 16:5 (Zeboim) |
+| ዮርዳኖስ | yorədānos | Yordanos | 16:5 | CSCO510 p.93-98/PDF110-115; rio (Jordão) |
+| ቃዴስ | qādēs | Qades | 16:10 | CSCO510 p.93-98/PDF110-115; lugar (Cades) |
+| ሱር | sur | Sur | 13:1 | CSCO510 p.78-83/PDF95-100; lugar (Sur) |
+| ጌራሮን | gērāron | Geraron | 16:10 | CSCO510 p.93-98/PDF110-115; lugar (Gerar) |
+
+Escolhas lexicais do lote, com as imagens dos verbetes abertas em 08/12/2026; a lista completa está nos arquivos jubileus-12-consultas.json a jubileus-16-consultas.json:
+- ስሕተት ፡ ልብ: erro do coração, em 12:3, 12:5, 12:21 e 15:34, como em 2:29 e 11:16. 1:19 foi acertado de desvio para erro em 08/12/2026. ጌጋይ continua desvio.
+- ስግመት: mudez, 12:3, substantivo; Leslau səgmat p.491/PDF543.
+- ተድላ: deleite, 12:2, p.132/PDF184. ኀሳር: desonra, 12:5, p.265-266/PDF317-318.
+- ተአምር: sinais, plural de ትእምርት, 12:17; Leslau p.25/PDF77. መለኮት: divindade, 12:19, p.344/PDF396.
+- ደገመ: repetir [?], 12:27, p.126/PDF178; o verbete não dá copiar.
+- ተማኅፀነ: tomar sob guarda, 12:29, p.335/PDF387.
+- ድርስ: carvalho [?], 13:1 e 13:6, p.144/PDF196; ባላን: balan [?], transliterado, p.96/PDF148.
+- ዓሥራተ ፡ ቀዳሚ: dízimo das primícias, 13:25, como ቀዳሚ ፡ ማእረር, primícias da colheita, 16:13.
+- ቀሠፈ, መቅሠፍት: flagelar, flagelo, 13:13, p.448/PDF500. ሜጠ: fazer voltar, 13:15.
+- ሊባ: sul, 13:19, do grego liba, p.304/PDF356. Na mesma lista ሰሜን fica norte; ver a regra do capítulo 8.
+- ልእክት: criada, 14:23; distinta de አመት, serva, 14:2. ተካየደ: pactuar; em 14:18 Egziabher é o sujeito.
+- ስፍሕ, ስፍሐት: estendido [?], 14:12, 14:17, 14:19; Leslau safḥa p.487/PDF539.
+- ጠሌ, 14:9: cabra [?]; Leslau ṭali p.590/PDF642, goat, kid. መንጤጥ: rola.
+- ምክሳብ: prepúcio [?], 15:23, distinto de ቍልፈት, prepúcio, 15:11 e 15:14.
+- ነፍስት: sexo, 15:26, ሥጋ ፡ ነፍስቱ, a carne do seu sexo; Leslau p.389/PDF441, body, genitals. Distinto de ነፍስ, alma.
+- መላእክት: chefes, 15:20, como መልአክ em 10:8; anjo nos demais lugares.
+- ኅድገት: remissão; ስርየት: perdão, 15:34.
+- ዘርእ: descendência quando é prole (12:20, 14:18, 16:18 e outros); semente quando é o que se planta (11:12, 13:26, 15:1). Variação por contexto.
+- ናርዶስ: nardo, 16:24; por isso ሰንበልት fica planta aromática nesse versículo. ቍስጥ: costo.
+- ምጽላል: cabanas, 16:30, e መጸለት, festa das cabanas, 16:29; distinta de ደብተራ, tenda, 13:5 e 13:15. ትርሲት: adorno [?], 16:18.
+- ልበ ፡ ፀበርት: coração de palma [?], 16:31, literal. ገነየ: dar graças, p.199/PDF251.
+- ዐዘቅተ ፡ መሐላ: Poço do Juramento, 16:11, 16:15 e 16:20.

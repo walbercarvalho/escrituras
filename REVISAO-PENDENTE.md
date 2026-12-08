@@ -589,3 +589,35 @@ Capítulo 5: sete marcas [?] em cinco versículos. Capítulo 6: dezesseis marcas
 | 11:8 | Kaladawiyan | [J11-N08](05-traducao/jubileus/01-edicao-comparada/jubileus-11.md#j11-n08) |
 | 11:23 | Armação e ponta do arado | [J11-N23](05-traducao/jubileus/01-edicao-comparada/jubileus-11.md#j11-n23) |
 | 11:24 | Toda a terra fez | [J11-N24](05-traducao/jubileus/01-edicao-comparada/jubileus-11.md#j11-n24) |
+
+## Jubileus 12-16, 08/12/2026
+
+27 marcas [?] em 25 versículos. Original integral, português, motivo e nota nos índices de [12](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-12-pendencias.json), [13](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-13-pendencias.json), [14](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-14-pendencias.json), [15](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-15-pendencias.json), [16](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-16-pendencias.json). As marcas cobrem leitura difícil do próprio texto (13:8, 13:10, 13:15, 15:34, 16:4), sentido que o Leslau não fecha (12:27, 13:1, 13:6, 14:9, 14:12, 14:17, 14:19, 15:23, 16:18, 16:31), forma ambígua (14:14, 15:19), expressão sem paralelo seguro (15:25, 15:32, 15:33), formas do impresso mantidas (16:28, 16:30), identificação de nome (13:22) e de substância (16:24).
+
+| Unidade | Motivo | Nota |
+|---|---|---|
+| 12:27 | Repetir | [J12-N27](05-traducao/jubileus/01-edicao-comparada/jubileus-12.md#j12-n27) |
+| 13:1 | Carvalho alto | [J13-N01](05-traducao/jubileus/01-edicao-comparada/jubileus-13.md#j13-n01) |
+| 13:6 | Árvores da terra | [J13-N06](05-traducao/jubileus/01-edicao-comparada/jubileus-13.md#j13-n06) |
+| 13:8 | Altar já construído | [J13-N08](05-traducao/jubileus/01-edicao-comparada/jubileus-13.md#j13-n08) |
+| 13:10 | Lot entrou | [J13-N10](05-traducao/jubileus/01-edicao-comparada/jubileus-13.md#j13-n10) |
+| 13:13 | Para si | [J13-N13](05-traducao/jubileus/01-edicao-comparada/jubileus-13.md#j13-n13) |
+| 13:15 | Altar de Age | [J13-N15](05-traducao/jubileus/01-edicao-comparada/jubileus-13.md#j13-n15) |
+| 13:22 | Sala Sadimaw | [J13-N22](05-traducao/jubileus/01-edicao-comparada/jubileus-13.md#j13-n22) |
+| 14:9 | Cabra e rola | [J14-N09](05-traducao/jubileus/01-edicao-comparada/jubileus-14.md#j14-n09) |
+| 14:12 | Estendido | [J14-N12](05-traducao/jubileus/01-edicao-comparada/jubileus-14.md#j14-n12) |
+| 14:14 | Julgar o povo | [J14-N14](05-traducao/jubileus/01-edicao-comparada/jubileus-14.md#j14-n14) |
+| 14:17 | Estendido | [J14-N17](05-traducao/jubileus/01-edicao-comparada/jubileus-14.md#j14-n17) |
+| 14:19 | Estendidos | [J14-N19](05-traducao/jubileus/01-edicao-comparada/jubileus-14.md#j14-n19) |
+| 15:19 | Chamarás | [J15-N19](05-traducao/jubileus/01-edicao-comparada/jubileus-15.md#j15-n19) |
+| 15:23 | Prepúcio | [J15-N23](05-traducao/jubileus/01-edicao-comparada/jubileus-15.md#j15-n23) |
+| 15:25 | Circuncisão de dias | [J15-N25](05-traducao/jubileus/01-edicao-comparada/jubileus-15.md#j15-n25) |
+| 15:32 | Mandamentos | [J15-N32](05-traducao/jubileus/01-edicao-comparada/jubileus-15.md#j15-n32) |
+| 15:33 | Sobra | [J15-N33](05-traducao/jubileus/01-edicao-comparada/jubileus-15.md#j15-n33) |
+| 15:34 | Erro desta ordenação | [J15-N34](05-traducao/jubileus/01-edicao-comparada/jubileus-15.md#j15-n34) |
+| 16:4 | No tempo da hora | [J16-N04](05-traducao/jubileus/01-edicao-comparada/jubileus-16.md#j16-n04) |
+| 16:18 | Povo de adorno | [J16-N18](05-traducao/jubileus/01-edicao-comparada/jubileus-16.md#j16-n18) |
+| 16:24 | Incenso | [J16-N24](05-traducao/jubileus/01-edicao-comparada/jubileus-16.md#j16-n24) |
+| 16:28 | Pois | [J16-N28](05-traducao/jubileus/01-edicao-comparada/jubileus-16.md#j16-n28) |
+| 16:30 | Em cabanas | [J16-N30](05-traducao/jubileus/01-edicao-comparada/jubileus-16.md#j16-n30) |
+| 16:31 | Coração de palma | [J16-N31](05-traducao/jubileus/01-edicao-comparada/jubileus-16.md#j16-n31) |

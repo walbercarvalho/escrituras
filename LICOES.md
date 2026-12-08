@@ -397,3 +397,15 @@ Data: 08/12/2026. Ao comparar 7-11 com CSCO511, quatro versículos do primeiro p
 Data: 08/12/2026. Mesmo com a regra única dos nomes (L051) e com ደቡብ = norte já fixado no capítulo 8, o primeiro português de 7-11 trazia 7:17 norte para ሰሜን e onze nomes fora da regra, como Indeke, Gihon e Megog, além de Senhor em 10:8, onde 1:19 tem Egzio. Ao fixar uma regra, varrer os capítulos já feitos pelas palavras que ela cobre; conferir cada nome contra a transliteração automática pela ordem das letras antes de fechar o lote. Evidência: J07-N17, J10-N08 e a seção Jubileus 7-11 do GLOSSARIO.md. Limite: 10:28 ምድረ ደቡብ fica como exceção marcada, porque ali o contexto pede sul.
 
 Referência: [conferência da revisão de 08/12/2026](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-01-04-revisao-0812-conferencia.md). O procedimento de L042, L044, L045, L046 e L047 virou regra geral em 08/12/2026, por decisão de Walber: seção Correção de transcrição recebida do AGENTS.md, F37. As demais lições não alteram regras gerais sem decisão dele.
+
+### L060: Construto e sufixo se marcam na análise, palavra por palavra
+
+Data: 08/12/2026. A comparação de 12-16 achou nove erros do primeiro português da mesma família: construto não lido (13:15 altar de Age, 13:25 dízimo das primícias, 15:34 erro desta), construto suposto onde não há (14:18, ኪዳን sem -e, Egziabher sujeito), sufixo que antecipa o objeto lido como predicativo (14:20), sufixo esquecido ou com pessoa errada (13:13, 14:14, 14:19, 16:19). Na análise, anotar para cada nome se está em construto e para cada sufixo a pessoa, o gênero e o número, e só então escrever o português. Evidência: [conferência da tradução 12-16](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-12-16-traducao-conferencia.md). Limite: a construção ለ- mais sufixo ainda admite leituras diferentes; nesses casos vai [?] e nota.
+
+### L061: Palavra parecida com uma comum precisa ser conferida letra a letra
+
+Data: 08/12/2026. Em 15:26 ነፍስቱ foi lido como alma, mas alma com sufixo seria ነፍሱ; a forma é ነፍስት, corpo, genitais (Leslau p.389/PDF441). Em 14:9 o impresso tem ጠሌ, não ጠሊ de 6:2. Antes de traduzir pela palavra conhecida, conferir se a forma impressa é a dela com o sufixo; se sobra ou falta letra, procurar outro lema. Evidência: J15-N26 e J14-N09. Limite: o Leslau nem sempre imprime a forma flexionada; a decisão fica no paradigma e no contexto.
+
+### L062: Palavras pequenas somem: conjunção, negação total, pronome
+
+Data: 08/12/2026. Ainda em 12-16, o primeiro português perdeu um ወ em 16:13 e outro em 16:18, o ኵሎ que com a negação dá nenhuma em 16:9, e acrescentou ainda sem colchetes em 14:16. Na releitura contra a fonte, contar os ወ e as negações de cada versículo, como se contam as palavras. Evidência: J16-N09, J16-N13, J16-N18 e J14-N16. Limite: a contagem não acha erro de sentido; ela só garante que nada pequeno sumiu.

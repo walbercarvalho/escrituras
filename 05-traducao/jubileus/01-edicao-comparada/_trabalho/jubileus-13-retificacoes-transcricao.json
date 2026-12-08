@@ -1,0 +1,128 @@
+[
+  {
+    "unidade": "13:1",
+    "recebido": "ድርሰ",
+    "trabalho": "ድርስ",
+    "fonte": "CSCO510 p.78/PDF95, linha 4, ampliação; lema do aparato ድርስ (ድርሰ 58)",
+    "motivo": "Última letra ስ, igual à de ድርስ em 13:2; a forma recebida é a do manuscrito 58.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "13:6",
+    "recebido": "ዕፅ",
+    "trabalho": "ዕፀ",
+    "fonte": "CSCO510 p.78/PDF95, linha 12, ampliação; lema do aparato ዕፀ",
+    "motivo": "Segunda letra ፀ sem a haste, igual à de ወዕፀወ na mesma linha: árvore de.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "13:7",
+    "recebido": "ደብር ።",
+    "trabalho": "ደብር ፡",
+    "fonte": "CSCO510 p.78/PDF95, linha 15, ampliação",
+    "motivo": "Pontuação: divisor de palavra antes de 13:8.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "13:11",
+    "recebido": "አብራም ፡ ግብጽ",
+    "trabalho": "አብራም ፡ ውስተ ፡ ግብጽ",
+    "fonte": "CSCO510 p.79/PDF96, linha 9; lema do aparato ውስተ ፡ ግብጽ (om. 9 38)",
+    "motivo": "Palavra pulada: para dentro de Gebts.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "13:11",
+    "recebido": "ብእሲቱ ። እምኔሁ",
+    "trabalho": "ብእሲቱ ፡ እምኔሁ",
+    "fonte": "CSCO510 p.79/PDF96, linha 11, ampliação; lema do aparato ብእሲቱ ፡ እምኔሁ",
+    "motivo": "Pontuação: divisor de palavra, não ponto final, no meio da frase.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "13:12",
+    "recebido": "ተሐብጸት",
+    "trabalho": "ተሐንጸት",
+    "fonte": "CSCO510 p.79/PDF96, linha 12, ampliação; sem lema no aparato",
+    "motivo": "Terceira letra ን, igual à de ተሐንጸት em 13:10: foi construída. A forma recebida não dá palavra.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "13:15",
+    "recebido": "ወባሪኮ",
+    "trabalho": "ወባረኮ",
+    "fonte": "CSCO510 p.80/PDF97, linha 5, ampliação; lema do aparato ባረኮ",
+    "motivo": "Terceira letra ረ, igual à de ወባረኮ em 13:7: e abençoou.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "13:15",
+    "recebido": "በሰላም ።",
+    "trabalho": "በሰላም ፡",
+    "fonte": "CSCO510 p.80/PDF97, linha 6, ampliação",
+    "motivo": "Pontuação: divisor de palavra antes de 13:16.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "13:16",
+    "recebido": "በስመ ፡ እግዚአብሔር ፡ አምላክ",
+    "trabalho": "በስመ ፡ እግዚአብሔር ፡ አንተ ፡ እግዚአብሔር ፡ አምላክ",
+    "fonte": "CSCO510 p.80/PDF97, linha 9, ampliação; lema do aparato አንተ ፡ እግዚአብሔር (om. 20 21 38)",
+    "motivo": "Duas palavras puladas na repetição: tu, Egziabher.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "13:20",
+    "recebido": "እመሁባ",
+    "trabalho": "እሁባ",
+    "fonte": "CSCO510 p.81/PDF98, linha 3, ampliação; lema do aparato እሁባ",
+    "motivo": "Três letras no impresso; a forma recebida tem መ a mais: eu a darei.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "13:22",
+    "recebido": "በስላ",
+    "trabalho": "በሰላ",
+    "fonte": "CSCO510 p.81/PDF98, linha 11, ampliação; lema do aparato ሰላ (ሰለለ- em vários manuscritos)",
+    "motivo": "Segunda letra ሰ, sem o pé do ስ de በቍስል na mesma linha.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "13:23",
+    "recebido": "ሰኵሎ",
+    "trabalho": "ወኵሎ",
+    "fonte": "CSCO510 p.81/PDF98, linha 13, ampliação; lema do aparato ወ(ኵሎ)",
+    "motivo": "Primeira letra ወ, igual à de ወሖረ na mesma linha: e todos.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "13:25",
+    "recebido": "ወየመይጠ",
+    "trabalho": "ወተመይጠ",
+    "fonte": "CSCO510 p.82/PDF99, linha 3, ampliação; sem lema próprio",
+    "motivo": "Segunda letra ተ, igual à de ዐሥራተ na mesma linha: e voltou.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "13:25",
+    "recebido": "ዐሥራት ] ፡",
+    "trabalho": "ዐሥራት ፡ ]",
+    "fonte": "CSCO510 p.82/PDF99, linha 4, ampliação; aparato: o trecho entre colchetes foi suprido pelo editor a partir dos manuscritos 38 corrigido, 40 e 45",
+    "motivo": "Posição do colchete: o divisor fica dentro do trecho suprido.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  }
+]

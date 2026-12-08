@@ -1,0 +1,440 @@
+{
+  "livro": "መጽሐፈ ኩፋሌ (Livro das Divisões; Jubileus)",
+  "capitulo": 13,
+  "data": "08/12/2026",
+  "estado": "rascunho",
+  "base_continua": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho",
+  "limites": "Primeiro português escrito do ge’ez de trabalho antes de abrir o apoio; preservado em jubileus-13-primeiro-rascunho.json. Apoio CSCO511 p.75-83/PDF112-120 comparado depois. Ajustes feitos depois da comparação ou das consultas estão declarados nas notas. Emendas e suplementos do apoio inglês não entraram no texto. Não é colação exaustiva dos manuscritos. Texto ge’ez do capítulo conferido inteiro contra o impresso CSCO510 em 08/12/2026, antes da tradução. Verbetes que não foram localizados no Leslau nesta sessão ficam marcados [?] e listados nas notas.",
+  "retificacoes_transcricao": [
+    {
+      "unidade": "13:1",
+      "recebido": "ድርሰ",
+      "trabalho": "ድርስ",
+      "fonte": "CSCO510 p.78/PDF95, linha 4, ampliação; lema do aparato ድርስ (ድርሰ 58)",
+      "motivo": "Última letra ስ, igual à de ድርስ em 13:2; a forma recebida é a do manuscrito 58.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "13:6",
+      "recebido": "ዕፅ",
+      "trabalho": "ዕፀ",
+      "fonte": "CSCO510 p.78/PDF95, linha 12, ampliação; lema do aparato ዕፀ",
+      "motivo": "Segunda letra ፀ sem a haste, igual à de ወዕፀወ na mesma linha: árvore de.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "13:7",
+      "recebido": "ደብር ።",
+      "trabalho": "ደብር ፡",
+      "fonte": "CSCO510 p.78/PDF95, linha 15, ampliação",
+      "motivo": "Pontuação: divisor de palavra antes de 13:8.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "13:11",
+      "recebido": "አብራም ፡ ግብጽ",
+      "trabalho": "አብራም ፡ ውስተ ፡ ግብጽ",
+      "fonte": "CSCO510 p.79/PDF96, linha 9; lema do aparato ውስተ ፡ ግብጽ (om. 9 38)",
+      "motivo": "Palavra pulada: para dentro de Gebts.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "13:11",
+      "recebido": "ብእሲቱ ። እምኔሁ",
+      "trabalho": "ብእሲቱ ፡ እምኔሁ",
+      "fonte": "CSCO510 p.79/PDF96, linha 11, ampliação; lema do aparato ብእሲቱ ፡ እምኔሁ",
+      "motivo": "Pontuação: divisor de palavra, não ponto final, no meio da frase.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "13:12",
+      "recebido": "ተሐብጸት",
+      "trabalho": "ተሐንጸት",
+      "fonte": "CSCO510 p.79/PDF96, linha 12, ampliação; sem lema no aparato",
+      "motivo": "Terceira letra ን, igual à de ተሐንጸት em 13:10: foi construída. A forma recebida não dá palavra.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "13:15",
+      "recebido": "ወባሪኮ",
+      "trabalho": "ወባረኮ",
+      "fonte": "CSCO510 p.80/PDF97, linha 5, ampliação; lema do aparato ባረኮ",
+      "motivo": "Terceira letra ረ, igual à de ወባረኮ em 13:7: e abençoou.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "13:15",
+      "recebido": "በሰላም ።",
+      "trabalho": "በሰላም ፡",
+      "fonte": "CSCO510 p.80/PDF97, linha 6, ampliação",
+      "motivo": "Pontuação: divisor de palavra antes de 13:16.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "13:16",
+      "recebido": "በስመ ፡ እግዚአብሔር ፡ አምላክ",
+      "trabalho": "በስመ ፡ እግዚአብሔር ፡ አንተ ፡ እግዚአብሔር ፡ አምላክ",
+      "fonte": "CSCO510 p.80/PDF97, linha 9, ampliação; lema do aparato አንተ ፡ እግዚአብሔር (om. 20 21 38)",
+      "motivo": "Duas palavras puladas na repetição: tu, Egziabher.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "13:20",
+      "recebido": "እመሁባ",
+      "trabalho": "እሁባ",
+      "fonte": "CSCO510 p.81/PDF98, linha 3, ampliação; lema do aparato እሁባ",
+      "motivo": "Três letras no impresso; a forma recebida tem መ a mais: eu a darei.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "13:22",
+      "recebido": "በስላ",
+      "trabalho": "በሰላ",
+      "fonte": "CSCO510 p.81/PDF98, linha 11, ampliação; lema do aparato ሰላ (ሰለለ- em vários manuscritos)",
+      "motivo": "Segunda letra ሰ, sem o pé do ስ de በቍስል na mesma linha.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "13:23",
+      "recebido": "ሰኵሎ",
+      "trabalho": "ወኵሎ",
+      "fonte": "CSCO510 p.81/PDF98, linha 13, ampliação; lema do aparato ወ(ኵሎ)",
+      "motivo": "Primeira letra ወ, igual à de ወሖረ na mesma linha: e todos.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "13:25",
+      "recebido": "ወየመይጠ",
+      "trabalho": "ወተመይጠ",
+      "fonte": "CSCO510 p.82/PDF99, linha 3, ampliação; sem lema próprio",
+      "motivo": "Segunda letra ተ, igual à de ዐሥራተ na mesma linha: e voltou.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "13:25",
+      "recebido": "ዐሥራት ] ፡",
+      "trabalho": "ዐሥራት ፡ ]",
+      "fonte": "CSCO510 p.82/PDF99, linha 4, ampliação; aparato: o trecho entre colchetes foi suprido pelo editor a partir dos manuscritos 38 corrigido, 40 e 45",
+      "motivo": "Posição do colchete: o divisor fica dentro do trecho suprido.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+    }
+  ],
+  "termos_glossario": "Nomes de lugares, de pessoas e dos reis de 13:22 propostos conforme o impresso; Soray como grafia do capítulo; carvalho, balan, dízimo das primícias e flagelo registrados em GLOSSARIO.md. Não é aprovação.",
+  "registros": [
+    {
+      "unidade": "13:1",
+      "geez": "ወሖረ ፡ አብራም ፡ እምካራን ፡ ወነሥአ ፡ ሶራይሃ ፡ ብእሲቶ ። ወሎጥሃ ፡ ወልደ ፡ አራን ፡ እኁሁ ፡ ውስተ ፡ ምድረ ፡ ከናአን ። ወመጽአ ፡ ውስተ ፡ አሱር ፡ ወአንሶሰወ ፡ እስከ ፡ ሰቂሞን ፡ ወኀደረ ፡ ኀበ ፡ ድርስ ፡ ነዋኅ ።",
+      "geez_recebido": "ወሖረ ፡ አብራም ፡ እምካራን ፡ ወነሥአ ፡ ሶራይሃ ፡ ብእሲቶ ። ወሎጥሃ ፡ ወልደ ፡ አራን ፡ እኁሁ ፡ ውስተ ፡ ምድረ ፡ ከናአን ። ወመጽአ ፡ ውስተ ፡ አሱር ፡ ወአንሶሰወ ፡ እስከ ፡ ሰቂሞን ፡ ወኀደረ ፡ ኀበ ፡ ድርሰ ፡ ነዋኅ ።",
+      "portugues": "E Abram foi de Karan, e tomou Soray, sua mulher, e Lot, filho de Aran, seu irmão, para a terra de Kanaan. E veio a Asur e andou até Saqimon, e habitou junto ao carvalho[?] alto.",
+      "nota_id": "J13-N01",
+      "nota_titulo": "Carvalho alto",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:1. ድርስ ፡ ነዋኅ: carvalho alto. Leslau dərs p.144/PDF196: oak, do grego drys; logo acima, dars (Lt), dərs (T) olive tree. A grafia serve às duas; fica carvalho[?]. CSCO511 p.75/PDF112: tall oak, com nota. Asur: ver glossário. Transcrição corrigida contra o impresso: recebido ድርሰ, impresso ድርስ; CSCO510 p.78/PDF95, linha 4, ampliação; lema do aparato ድርስ (ድርሰ 58). Última letra ስ, igual à de ድርስ em 13:2; a forma recebida é a do manuscrito 58.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:2",
+      "geez": "ወርእየ ፡ ወናሁ ፡ ምድር ፡ አዳም ፡ ጥቀ ፡ እምብዋአ ፡ ኤማት ፡ እስከ ፡ ኀበ ፡ ድርስ ፡ ነዋኅ ።",
+      "portugues": "E viu, e eis a terra muito agradável, desde a entrada de Emat até junto ao carvalho alto.",
+      "nota_id": "J13-N02",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:2. Comparado com o apoio CSCO511 p.75-83/PDF112-120: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:3",
+      "geez": "ወይቤሎ ፡ እግዚአብሔር ፡ ለከ ፡ ወለዘርእከ ፡ እሁብ ፡ ዛተ ፡ ምድረ ፡",
+      "portugues": "E Egziabher lhe disse: A ti e à tua descendência darei esta terra.",
+      "nota_id": "J13-N03",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:3. Comparado com o apoio CSCO511 p.75-83/PDF112-120: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:4",
+      "geez": "ወሐነጸ ፡ በህየ ፡ ምሥዋዐ ፡ ወአዕረገ ፡ ዲቤሁ ፡ ጽንሐሐ ፡ ለእግዚአብሔር ፡ ዘአስተርአዮ ።",
+      "portugues": "E construiu ali um altar, e ofereceu sobre ele oferta queimada a Egziabher, que lhe aparecera.",
+      "nota_id": "J13-N04",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:4. Comparado com o apoio CSCO511 p.75-83/PDF112-120: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:5",
+      "geez": "ወአንሥአ ፡ እምህየ ፡ ውስተ ፡ ደብረ ፡ ቤቴል ፡ ዘመንገለ ፡ ባሕር ፡ ወአጌ ፡ መንገለ ፡ ጽባሕ ፡ ወተከለ ፡ ደብተራሁ ፡ ህየ ።",
+      "portugues": "E partiu dali para o monte Betel, que [fica] do lado do mar, e Age do lado do oriente; e plantou ali a sua tenda.",
+      "nota_id": "J13-N05",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:5. Comparado com o apoio CSCO511 p.75-83/PDF112-120: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:6",
+      "geez": "ወርእየ ፡ ወናሁ ፡ ምድር ፡ ጽፍሕት ፡ ወኄርት ፡ ጥቀ ፡ ወኵሉ ፡ ይሠርፅ ፡ ላዕሌሃ ፡ አውያን ፡ ወበለስ ፡ ወሮማን ፡ ዕፀ ፡ ባላን ፡ ወድርስ ፡ ወጤሬቤንቶስ ፡ ወዕፀወ ፡ ዘይት ፡ ወቄድሮስ ፡ ወቄጲሪሶስ ፡ ወሊባኖስ ፡ ወኵሉ ፡ ዕፀወ ፡ ገዳም ፡ ወማይ ፡ ዲበ ፡ አድባር ።",
+      "geez_recebido": "ወርእየ ፡ ወናሁ ፡ ምድር ፡ ጽፍሕት ፡ ወኄርት ፡ ጥቀ ፡ ወኵሉ ፡ ይሠርፅ ፡ ላዕሌሃ ፡ አውያን ፡ ወበለስ ፡ ወሮማን ፡ ዕፅ ፡ ባላን ፡ ወድርስ ፡ ወጤሬቤንቶስ ፡ ወዕፀወ ፡ ዘይት ፡ ወቄድሮስ ፡ ወቄጲሪሶስ ፡ ወሊባኖስ ፡ ወኵሉ ፡ ዕፀወ ፡ ገዳም ፡ ወማይ ፡ ዲበ ፡ አድባር ።",
+      "portugues": "E viu, e eis a terra larga e muito boa; e tudo brota sobre ela: videiras, figueiras, romãzeiras, árvores de balan[?], carvalho, terebinto, árvores de oliva, cedro, cipreste, libanos[?] e todas as árvores do campo; e água sobre os montes.",
+      "nota_id": "J13-N06",
+      "nota_titulo": "Árvores da terra",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:6. ጽፍሕት: larga (Leslau ṣəfḥ p.548/PDF600). ባላን: Leslau balan p.96/PDF148: oak tree, (T) acacia; do grego balanos, bolota; a forma fica transliterada, balan[?]. ድርስ: carvalho, como em 13:1. ሊባኖስ: transliterado, libanos[?]; CSCO511 p.75/PDF112 traduz incense trees e nota que a palavra falta em cinco manuscritos. Terebinto, cedro e cipreste: Leslau p.586/597, 422 e 438. Transcrição corrigida contra o impresso: recebido ዕፅ, impresso ዕፀ; CSCO510 p.78/PDF95, linha 12, ampliação; lema do aparato ዕፀ. Segunda letra ፀ sem a haste, igual à de ወዕፀወ na mesma linha: árvore de.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:7",
+      "geez": "ወባረኮ ፡ ለእግዚአብሔር ፡ ዘአውፅኦ ፡ እምነ ፡ ኡር ፡ ዘከለዳዊያን ፡ ወአምጽኦ ፡ ውስተዝ ፡ ደብር ፡",
+      "geez_recebido": "ወባረኮ ፡ ለእግዚአብሔር ፡ ዘአውፅኦ ፡ እምነ ፡ ኡር ፡ ዘከለዳዊያን ፡ ወአምጽኦ ፡ ውስተዝ ፡ ደብር ።",
+      "portugues": "E abençoou Egziabher, que o fizera sair de Ur dos Kaladawiyan e o trouxera a este monte.",
+      "nota_id": "J13-N07",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:7. Comparado com o apoio CSCO511 p.75-83/PDF112-120: sem diferença de sentido que pedisse ajuste. Transcrição corrigida contra o impresso: recebido ደብር ።, impresso ደብር ፡; CSCO510 p.78/PDF95, linha 15, ampliação. Pontuação: divisor de palavra antes de 13:8.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:8",
+      "geez": "ወኮነ ፡ በአሐዱ ፡ ዓመት ፡ በሱባዔ ፡ ሳብዕ ፡ በሠርቀ ፡ ወርኅ ፡ በዘ ፡ ቀዳሚ ፡ ሐነጸ ፡ ምሥዋዐ ፡ በዝ ፡ ደብር ፡ ወጸውዖ ፡ በስመ ፡ እግዚአብሔር ፡ አንተ ፡ አምላኪየ ፡ አምላከ ፡ ዘለዓለም ።",
+      "portugues": "E aconteceu, no primeiro ano da sétima semana, no início do mês, naquele em que antes[?] construíra um altar neste monte, que o invocou pelo nome de Egziabher: Tu, meu Amlak, Amlak eterno.",
+      "nota_id": "J13-N08",
+      "nota_titulo": "Altar já construído",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:8. በዘ ፡ ቀዳሚ ፡ ሐነጸ: no em que antes construiu. O primeiro português leu primeiro mês e fez de construiu o verbo principal, deixando በዘ sem tradução. Corrigido: a oração é relativa e ወጸውዖ é o verbo principal. CSCO511 p.76/PDF113 lê assim e rejeita a leitura primeiro mês. Fica [?] porque o ge’ez também admite o em que (mês) primeiro. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:9",
+      "geez": "ወአዕረገ ፡ ዲበ ፡ ምሥዋዕ ፡ ጽንሐሐ ፡ ለእግዚአብሔር ፡ ከመ ፡ የሀሉ ፡ ምስሌሁ ፡ ወኢይኅድጎ ፡ ኵሎ ፡ መዋዕለ ፡ ሕይወቱ ።",
+      "portugues": "E ofereceu sobre o altar oferta queimada a Egziabher, para que estivesse com ele e não o abandonasse todos os dias da sua vida.",
+      "nota_id": "J13-N09",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:9. Comparado com o apoio CSCO511 p.75-83/PDF112-120: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:10",
+      "geez": "ወአንሥአ ፡ እምህየ ፡ ወሖረ ፡ መንገለ ፡ ደቡብ ፡ ወበጽሐ ፡ እስከ ፡ ኬብሮን ፡ ወኬብሮን ፡ አሜሃ ፡ ተሐንጸት ፡ ወነበረ ፡ ህየ ፡ ዓመተ ፡ ክልኤተ ፡ ወሖረ ፡ ውስተ ፡ ምድረ ፡ ደቡብ ፡ እስከ ፡ ቦአ ፡ ሎጥ ። ወኮነ ፡ ዐባር ፡ ዲበ ፡ ምድር ፡",
+      "portugues": "E partiu dali e foi para o lado do sul, e chegou até Kebron; e Kebron foi construída naquele tempo. E ficou ali dois anos, e foi para a terra do sul, até que Lot entrou[?]. E houve fome sobre a terra.",
+      "nota_id": "J13-N10",
+      "nota_titulo": "Lot entrou",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:10. ቦአ ፡ ሎጥ: literal até que entrou Lot. CSCO511 p.76-77/PDF113-114 lê nome de lugar, Boa Lot (latim bahalot). Fica o literal com [?]. ዐባር: fome (Leslau ʿabār p.54/PDF106).",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:11",
+      "geez": "ወሖረ ፡ አብራም ፡ ውስተ ፡ ግብጽ ፡ በሣልስ ፡ ዓመት ፡ ዘሱባዔ ፡ ወኀደረ ፡ ውስተ ፡ ግብጽ ፡ ኀምስተ ፡ ዓመተ ፡ ዘእንበለ ፡ ትትሀየድ ፡ ብእሲቱ ፡ እምኔሁ ።",
+      "geez_recebido": "ወሖረ ፡ አብራም ፡ ግብጽ ፡ በሣልስ ፡ ዓመት ፡ ዘሱባዔ ፡ ወኀደረ ፡ ውስተ ፡ ግብጽ ፡ ኀምስተ ፡ ዓመተ ፡ ዘእንበለ ፡ ትትሀየድ ፡ ብእሲቱ ። እምኔሁ ።",
+      "portugues": "E Abram foi para Gebts, no terceiro ano da semana, e habitou em Gebts cinco anos, antes que a sua mulher lhe fosse tomada à força.",
+      "nota_id": "J13-N11",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:11. Comparado com o apoio CSCO511 p.75-83/PDF112-120: sem diferença de sentido que pedisse ajuste. Transcrição corrigida contra o impresso: recebido አብራም ፡ ግብጽ, impresso አብራም ፡ ውስተ ፡ ግብጽ; CSCO510 p.79/PDF96, linha 9; lema do aparato ውስተ ፡ ግብጽ (om. 9 38). Palavra pulada: para dentro de Gebts. Transcrição corrigida contra o impresso: recebido ብእሲቱ ። እምኔሁ, impresso ብእሲቱ ፡ እምኔሁ; CSCO510 p.79/PDF96, linha 11, ampliação; lema do aparato ብእሲቱ ፡ እምኔሁ. Pontuação: divisor de palavra, não ponto final, no meio da frase.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:12",
+      "geez": "ወጠናይስ ፡ ዘግብጽ ፡ አሜሃ ፡ ተሐንጸት ፡ በሰብዓቱ ፡ ክረምት ፡ እምድኅረ ፡ ኬብሮን ።",
+      "geez_recebido": "ወጠናይስ ፡ ዘግብጽ ፡ አሜሃ ፡ ተሐብጸት ፡ በሰብዓቱ ፡ ክረምት ፡ እምድኅረ ፡ ኬብሮን ።",
+      "portugues": "E Tanays de Gebts foi construída naquele tempo, sete invernos depois de Kebron.",
+      "nota_id": "J13-N12",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:12. Comparado com o apoio CSCO511 p.75-83/PDF112-120: sem diferença de sentido que pedisse ajuste. Transcrição corrigida contra o impresso: recebido ተሐብጸት, impresso ተሐንጸት; CSCO510 p.79/PDF96, linha 12, ampliação; sem lema no aparato. Terceira letra ን, igual à de ተሐንጸት em 13:10: foi construída. A forma recebida não dá palavra.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:13",
+      "geez": "ወኮነ ፡ አመ ፡ ሄዶ ፡ ፈርዖን ፡ ሶራይ ፡ ብእሲቶ ፡ ለአብራም ፡ ቀሠፈ ፡ እግዚአብሔር ፡ ፈርዖንሃ ፡ ወቤቶ ፡ በመቅሠፍት ፡ ዐቢይ ፡ በእንተ ፡ ሶራይ ፡ ብእሲቱ ፡ ለአብራም ።",
+      "portugues": "E aconteceu, quando Faron tomou à força para si[?] Soray, a mulher de Abram, [que] Egziabher flagelou Faron e a casa dele com grande flagelo, por causa de Soray, mulher de Abram.",
+      "nota_id": "J13-N13",
+      "nota_titulo": "Para si",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:13. ሄዶ: tomou à força, com sufixo masculino -o que o primeiro português não traduziu. CSCO511 p.77/PDF114 traduz para si. O sufixo pode antecipar o objeto; fica para si[?]. ቀሠፈ, መቅሠፍት: flagelar, flagelo (Leslau qaśafa p.448/PDF500). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:14",
+      "geez": "ወአብራም ፡ ክቡር ፡ በጥሪት ፡ ጥቀ ፡ በአባግዕ ፡ ወበአልህምት ፡ ወበአእዱግ ፡ ወበአፍራስ ፡ ወበአግማል ፡ ወበአግብርት ፡ ወበአእማት ፡ ወበብሩር ፡ ወበወርቅ ፡ ፈድፋደ ። ወለሎጥኒ ፡ ወልደ ፡ እኁሁ ፡ በጥሪት ።",
+      "portugues": "E Abram [era] muito honrado em bens: em ovelhas, em bois, em jumentos, em cavalos, em camelos, em servos, em servas, em prata e em ouro, em abundância. E Lot também, filho de seu irmão, [era honrado] em bens.",
+      "nota_id": "J13-N14",
+      "nota_titulo": "Honrado",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:14. ክቡር: honrado, do verbo kabra, ser honrado, glorioso (Leslau kabra p.274/PDF326). CSCO511 p.77/PDF114: very wealthy; o latim glorificauit apoia o sentido do verbete. Marca retirada. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:15",
+      "geez": "ወአግብአ ፡ ፈርዖን ፡ ሶራይሃ ፡ ብእሲተ ፡ አብራም ፡ ወአፍለሶ ፡ እምድረ ፡ ግብጽ ፡ ወሖረ ፡ ውስተ ፡ መካን ፡ ኀበ ፡ ተከለ ፡ ደብተራሁ ፡ እንተ ፡ ቀዲሙ ፡ ውስተ ፡ መካነ ፡ ምሥዋዐ ፡ አጌ ፡ እምጽባሐ ፡ ቤቴል ፡ ወባሕር ፡ ወባረኮ ፡ ለእግዚአብሔር ፡ አምላኩ ፡ ዘሜጦ ፡ በሰላም ፡",
+      "geez_recebido": "ወአግብአ ፡ ፈርዖን ፡ ሶራይሃ ፡ ብእሲተ ፡ አብራም ፡ ወአፍለሶ ፡ እምድረ ፡ ግብጽ ፡ ወሖረ ፡ ውስተ ፡ መካን ፡ ኀበ ፡ ተከለ ፡ ደብተራሁ ፡ እንተ ፡ ቀዲሙ ፡ ውስተ ፡ መካነ ፡ ምሥዋዐ ፡ አጌ ፡ እምጽባሐ ፡ ቤቴል ፡ ወባሕር ፡ ወባሪኮ ፡ ለእግዚአብሔር ፡ አምላኩ ፡ ዘሜጦ ፡ በሰላም ።",
+      "portugues": "E Faron devolveu Soray, mulher de Abram, e o fez partir da terra de Gebts. E ele foi ao lugar onde plantara a sua tenda no princípio, ao lugar do altar de Age, ao oriente de Betel, e o mar[?]. E abençoou Egziabher, seu Amlak, que o fizera voltar em paz.",
+      "nota_id": "J13-N15",
+      "nota_titulo": "Altar de Age",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:15. ምሥዋዐ ፡ አጌ e እምጽባሐ ፡ ቤቴል estão em construto: altar de Age, ao oriente de Betel. O primeiro português os separou; corrigido depois da comparação com CSCO511 p.77/PDF114, que dá o literal e traduz no corpo a emenda de Charles (não seguida aqui). ወባሕር: e o mar, que no uso semítico é o ocidente; fica [?] porque a ligação com o resto da frase não é clara. ሜጠ: fazer voltar (Leslau p.377/PDF429); አፍለሰ: fazer partir (Leslau p.160/PDF212). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ወባሪኮ, impresso ወባረኮ; CSCO510 p.80/PDF97, linha 5, ampliação; lema do aparato ባረኮ. Terceira letra ረ, igual à de ወባረኮ em 13:7: e abençoou. Transcrição corrigida contra o impresso: recebido በሰላም ።, impresso በሰላም ፡; CSCO510 p.80/PDF97, linha 6, ampliação. Pontuação: divisor de palavra antes de 13:16.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:16",
+      "geez": "ወኮነ ፡ በዝ ፡ አርብዓ ፡ ወአሐዱ ፡ ኢዮቤልዎን ፡ በሣልስ ፡ ዓም ፡ ዘሱባዔ ፡ ቀዳሚ ፡ ገብአ ፡ ውስተ ፡ ዝመካን ፡ ወአዕረገ ፡ በዲቤሁ ፡ ጽንሐሐ ፡ ወጸውዐ ፡ በስመ ፡ እግዚአብሔር ፡ አንተ ፡ እግዚአብሔር ፡ አምላክ ፡ ልዑል ፡ አምላኪየ ፡ ለዓለመ ፡ ዓለም ።",
+      "geez_recebido": "ወኮነ ፡ በዝ ፡ አርብዓ ፡ ወአሐዱ ፡ ኢዮቤልዎን ፡ በሣልስ ፡ ዓም ፡ ዘሱባዔ ፡ ቀዳሚ ፡ ገብአ ፡ ውስተ ፡ ዝመካን ፡ ወአዕረገ ፡ በዲቤሁ ፡ ጽንሐሐ ፡ ወጸውዐ ፡ በስመ ፡ እግዚአብሔር ፡ አምላክ ፡ ልዑል ፡ አምላኪየ ፡ ለዓለመ ፡ ዓለም ።",
+      "portugues": "E aconteceu, neste quadragésimo primeiro jubileu, no terceiro ano da primeira semana, [que] voltou a este lugar e ofereceu sobre ele oferta queimada, e invocou pelo nome de Egziabher: Tu, Egziabher, Amlak Altíssimo, meu Amlak para todo o sempre.",
+      "nota_id": "J13-N16",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:16. Comparado com o apoio CSCO511 p.75-83/PDF112-120: sem diferença de sentido que pedisse ajuste. Transcrição corrigida contra o impresso: recebido በስመ ፡ እግዚአብሔር ፡ አምላክ, impresso በስመ ፡ እግዚአብሔር ፡ አንተ ፡ እግዚአብሔር ፡ አምላክ; CSCO510 p.80/PDF97, linha 9, ampliação; lema do aparato አንተ ፡ እግዚአብሔር (om. 20 21 38). Duas palavras puladas na repetição: tu, Egziabher.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:17",
+      "geez": "ወበራብዕ ፡ ዓመት ፡ ዘዝ ፡ ሱባዔ ፡ ተፈልጠ ፡ ሎጥ ፡ እምኔሁ ፡ ወኀደረ ፡ ሎጥ ፡ ውስተ ፡ ሰዶም ፡ ወሰብአ ፡ ሰዶም ፡ ኃጥኣን ፡ ጥቀ ።",
+      "portugues": "E no quarto ano desta semana Lot separou-se dele, e Lot habitou em Sadom; e a gente de Sadom [era] muito pecadora.",
+      "nota_id": "J13-N17",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:17. Comparado com o apoio CSCO511 p.75-83/PDF112-120: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:18",
+      "geez": "ወአከዮ ፡ በልቡ ፡ እስመ ፡ ተፈልጠ ፡ ወልደ ፡ እኁሁ ፡ እምኔሁ ፡ እስመ ፡ አልቦ ፡ ውሉደ ፡",
+      "portugues": "E pesou-lhe no seu coração que o filho de seu irmão se separasse dele, pois não tinha filhos.",
+      "nota_id": "J13-N18",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:18. Comparado com o apoio CSCO511 p.75-83/PDF112-120: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:19",
+      "geez": "በውእቱ ፡ ዓመት ፡ አመ ፡ ተፄወወ ፡ ሎጥ ። ወይቤሎ ፡ እግዚአብሔር ፡ ለአብራም ፡ እምድኅረ ፡ ተፈልጠ ፡ እምኔሁ ፡ ሎጥ ፡ በራብዕ ፡ ዓመት ፡ ዘዝ ፡ ሱባዔ ። ወይቤሎ ፡ አንሥእ ፡ አዕይንቲከ ፡ እመካን ፡ ውእደ ፡ ሀለውከ ፡ ትነብር ፡ ህየ ፡ መንገለ ፡ ሰሜን ፡ ወሊባ ፡ ወባሕር ፡ ወጽባሕ ፡",
+      "portugues": "Naquele ano em que Lot foi levado cativo. E Egziabher disse a Abram, depois que Lot se separou dele, no quarto ano desta semana; e disse-lhe: Levanta os teus olhos do lugar onde estás morando, ali, para o norte, o sul, o mar e o oriente;",
+      "nota_id": "J13-N19",
+      "nota_titulo": "Direções",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:19. ሊባ: sul, sudoeste, do grego liba (Leslau libā p.304/PDF356, imagem aberta). Marca retirada. ሰሜን aqui fica norte porque ሊባ ocupa o sul na mesma lista; ver a regra do capítulo 8 no glossário. A primeira oração (naquele ano em que Lot foi levado cativo) é solta no ge’ez: a análise a ligava ao versículo anterior, o apoio CSCO511 p.78/PDF115 ao que segue. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:20",
+      "geez": "እስመ ፡ ኵላ ፡ ምድረ ፡ እንተ ፡ ትሬኢ ፡ ለከ ፡ ወለዘርእከ ፡ እሁባ ፡ እስከ ፡ ለዓለም ። ወእሬሲ ፡ ዘርእከ ፡ ከመ ፡ ኆፃ ፡ ባሕር ፡ እመ ፡ ይክል ፡ ሰብእ ፡ ኆልቆ ፡ ኆፃ ፡ ምድር ፡ ወዘርእከኒ ፡ ኢይትኆለቍ ።",
+      "geez_recebido": "እስመ ፡ ኵላ ፡ ምድረ ፡ እንተ ፡ ትሬኢ ፡ ለከ ፡ ወለዘርእከ ፡ እመሁባ ፡ እስከ ፡ ለዓለም ። ወእሬሲ ፡ ዘርእከ ፡ ከመ ፡ ኆፃ ፡ ባሕር ፡ እመ ፡ ይክል ፡ ሰብእ ፡ ኆልቆ ፡ ኆፃ ፡ ምድር ፡ ወዘርእከኒ ፡ ኢይትኆለቍ ።",
+      "portugues": "pois toda a terra que vês, a ti e à tua descendência a darei até para sempre. E farei a tua descendência como a areia do mar: se um ser humano puder contar a areia da terra, também a tua descendência não será contada.",
+      "nota_id": "J13-N20",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:20. Comparado com o apoio CSCO511 p.75-83/PDF112-120: sem diferença de sentido que pedisse ajuste. Transcrição corrigida contra o impresso: recebido እመሁባ, impresso እሁባ; CSCO510 p.81/PDF98, linha 3, ampliação; lema do aparato እሁባ. Três letras no impresso; a forma recebida tem መ a mais: eu a darei.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:21",
+      "geez": "ተንሥእ ፡ ወአንሶሱ ፡ ውስተ ፡ ኑኃ ፡ ወርሕባ ፡ ወርኢ ፡ ኵሎ ፡ እስመ ፡ ለዘርእከ ፡ እሁባ ። ወሖረ ፡ አብራም ፡ ኬብሮን ፡ ወኀደረ ፡ ህየ ።",
+      "portugues": "Levanta-te e anda pelo comprimento e pela largura dela, e vê tudo, pois à tua descendência a darei. E Abram foi [a] Kebron e habitou ali.",
+      "nota_id": "J13-N21",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:21. Comparado com o apoio CSCO511 p.75-83/PDF112-120: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:22",
+      "geez": "ወበዝ ፡ ዓመት ፡ መጽአ ፡ ከደለጎሞር ፡ ንጉሠ ፡ ኤላም ፡ አመርፋል ፡ ንጉሠ ፡ ሲናአር ፡ ወአሪአክ ፡ ንጉሠ ፡ ሴለሳር ፡ ወቴርጋል ፡ ንጉሠ ፡ አሕዛብ ፡ ወቀተልዎ ፡ ለንጉሠ ፡ ጎሞር ፡ ወጐየ ፡ ንጉሠ ፡ ሰዶም ። ወብዙኃን ፡ ወድቁ ፡ በቍስል ፡ በሰላ ፡ ሰዲማው ፡ በባሕረ ፡ ፄው ፡",
+      "geez_recebido": "ወበዝ ፡ ዓመት ፡ መጽአ ፡ ከደለጎሞር ፡ ንጉሠ ፡ ኤላም ፡ አመርፋል ፡ ንጉሠ ፡ ሲናአር ፡ ወአሪአክ ፡ ንጉሠ ፡ ሴለሳር ፡ ወቴርጋል ፡ ንጉሠ ፡ አሕዛብ ፡ ወቀተልዎ ፡ ለንጉሠ ፡ ጎሞር ፡ ወጐየ ፡ ንጉሠ ፡ ሰዶም ። ወብዙኃን ፡ ወድቁ ፡ በቍስል ፡ በስላ ፡ ሰዲማው ፡ በባሕረ ፡ ፄው ፡",
+      "portugues": "E neste ano veio Kadalagomor, rei de Elam, Amarfal, rei de Sinaar, e Ariak, rei de Selasar, e Tergal, rei das nações; e mataram o rei de Gomor, e o rei de Sadom fugiu. E muitos caíram feridos em Sala Sadimaw[?], no mar de sal.",
+      "nota_id": "J13-N22",
+      "nota_titulo": "Sala Sadimaw",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:22. በሰላ ፡ ሰዲማው: transliterado Sala Sadimaw[?]. CSCO511 p.80/PDF117 traduz valley of Saddimaw e supõe que ሰላ seja corrupção da palavra vale. Sem prova no ge’ez, fica a forma impressa. ባሕረ ፡ ፄው: mar de sal (Leslau ḍew p.565/PDF617). ቍስል: ferida (Leslau p.446/PDF498). Transcrição corrigida contra o impresso: recebido በስላ, impresso በሰላ; CSCO510 p.81/PDF98, linha 11, ampliação; lema do aparato ሰላ (ሰለለ- em vários manuscritos). Segunda letra ሰ, sem o pé do ስ de በቍስል na mesma linha.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:23",
+      "geez": "ወፄወዉ ፡ ሰዶምሃ ፡ ወአዳማሃ ፡ ወሴቦኤም ፡ ወፄወውዎ ፡ ለሎጥኒ ፡ ወልደ ፡ እኁሁ ፡ ለአብራም ፡ ወኵሎ ፡ ጥሪቶ ፡ ወሖረ ፡ እስከ ፡ ዳን ።",
+      "geez_recebido": "ወፄወዉ ፡ ሰዶምሃ ፡ ወአዳማሃ ፡ ወሴቦኤም ፡ ወፄወውዎ ፡ ለሎጥኒ ፡ ወልደ ፡ እኁሁ ፡ ለአብራም ፡ ሰኵሎ ፡ ጥሪቶ ፡ ወሖረ ፡ እስከ ፡ ዳን ።",
+      "portugues": "E levaram cativos Sadom, Adama e Seboem, e levaram cativo também Lot, filho do irmão de Abram, e todos os bens dele; e foi até Dan.",
+      "nota_id": "J13-N23",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:23. Comparado com o apoio CSCO511 p.75-83/PDF112-120: sem diferença de sentido que pedisse ajuste. Transcrição corrigida contra o impresso: recebido ሰኵሎ, impresso ወኵሎ; CSCO510 p.81/PDF98, linha 13, ampliação; lema do aparato ወ(ኵሎ). Primeira letra ወ, igual à de ወሖረ na mesma linha: e todos.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:24",
+      "geez": "ወመጽአ ፡ ዘድኅነ ፡ ወነገሮ ፡ ለአብራም ፡ ከመ ፡ ተፄወወ ፡ ወልደ ፡ እኁሁ ።",
+      "portugues": "E veio um que escapara e contou a Abram que o filho de seu irmão fora levado cativo.",
+      "nota_id": "J13-N24",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:24. Comparado com o apoio CSCO511 p.75-83/PDF112-120: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:25",
+      "geez": "ወአስተረሰየ ፡ ልደ ፡ ቤቱ ፡ [ ወሖረ ፡ አብራም ፡ ወቀተሎ ፡ ለከደለጎሞር ፡ ወተመይጠ ፡ ወዐሠረ ፡ ዐሥራተ ፡ እምኵሉ ፡ ወወሀቦ ፡ ለመልከ ፡ ጼዴቅ ። ወዝንቱ ፡ ዐሥራት ፡ ] ዲበ ፡ አብራም ፡ ወዲበ ፡ ዘርኡ ፡ ዓሥራተ ፡ ቀዳሚ ፡ ለእግዚአብሔር ። ወእግዚአብሔር ፡ ሠርዖ ፡ ሥርዓተ ፡ ለዓለም ፡ ከመ ፡ የሀብዎ ፡ ለካህናት ፡ ለእለ ፡ ይትቀነዩ ፡ በቅድሜሁ ፡ ከመ ፡ የአኀዝዋ ፡ ለዓለም ።",
+      "geez_recebido": "ወአስተረሰየ ፡ ልደ ፡ ቤቱ ፡ [ ወሖረ ፡ አብራም ፡ ወቀተሎ ፡ ለከደለጎሞር ፡ ወየመይጠ ፡ ወዐሠረ ፡ ዐሥራተ ፡ እምኵሉ ፡ ወወሀቦ ፡ ለመልከ ፡ ጼዴቅ ። ወዝንቱ ፡ ዐሥራት ] ፡ ዲበ ፡ አብራም ፡ ወዲበ ፡ ዘርኡ ፡ ዓሥራተ ፡ ቀዳሚ ፡ ለእግዚአብሔር ። ወእግዚአብሔር ፡ ሠርዖ ፡ ሥርዓተ ፡ ለዓለም ፡ ከመ ፡ የሀብዎ ፡ ለካህናት ፡ ለእለ ፡ ይትቀነዩ ፡ በቅድሜሁ ፡ ከመ ፡ የአኀዝዋ ፡ ለዓለም ።",
+      "portugues": "E armou os nascidos de sua casa [e Abram foi e matou Kadalagomor, e voltou, e dizimou o dízimo de tudo e o deu a Malka Tsedeq. E este dízimo] sobre Abram e sobre a sua descendência, o dízimo das primícias para Egziabher. E Egziabher o ordenou como ordenação para sempre: que o deem aos sacerdotes que servem diante dele, para que o possuam para sempre.",
+      "nota_id": "J13-N25",
+      "nota_titulo": "Dízimo das primícias",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:25. ዓሥራተ ፡ ቀዳሚ está em construto: dízimo do primeiro, das primícias, como ቀዳሚ ፡ ማእረር em 16:13. O primeiro português pôs o primeiro dízimo; corrigido. CSCO511 p.82/PDF119 discute a variante de Caquot. O trecho entre colchetes é suplemento do editor CSCO510, mantido entre colchetes. ዐሠረ, ዐሥራት: dizimar, dízimo (Leslau p.73/PDF125); አስተረሰየ: armar (Leslau p.474-475/PDF526-527). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ወየመይጠ, impresso ወተመይጠ; CSCO510 p.82/PDF99, linha 3, ampliação; sem lema próprio. Segunda letra ተ, igual à de ዐሥራተ na mesma linha: e voltou. Transcrição corrigida contra o impresso: recebido ዐሥራት ] ፡, impresso ዐሥራት ፡ ]; CSCO510 p.82/PDF99, linha 4, ampliação; aparato: o trecho entre colchetes foi suprido pelo editor a partir dos manuscritos 38 corrigido, 40 e 45. Posição do colchete: o divisor fica dentro do trecho suprido.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:26",
+      "geez": "ወአልቦ ፡ ለዝ ፡ ሕግ ፡ ወሰነ ፡ መዋዕል ፡ እስመ ፡ ትውልድ ፡ ዘለዓለም ፡ ሠርዖ ፡ ከመ ፡ የሀቡ ፡ ዓሥራተ ፡ እምኵሉ ፡ ለእግዚአብሔር ፡ እምዘርእ ፡ ወእምወይን ፡ ወእምቅብእ ፡ ወእምአልህምት ፡ ወእምአባግዕ ፡",
+      "portugues": "E não há para esta lei limite de dias, pois para geração eterna o ordenou: que deem o dízimo de tudo a Egziabher, da semente, do vinho, do azeite, dos bois e das ovelhas.",
+      "nota_id": "J13-N26",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:26. Comparado com o apoio CSCO511 p.75-83/PDF112-120: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:27",
+      "geez": "ወውእቱ ፡ ወሀበ ፡ ለካህናቲሁ ፡ ለበሊዕ ፡ ወለሰቲይ ፡ በፍሥሓ ፡ በቅድሜሁ ።",
+      "portugues": "E ele [o] deu aos seus sacerdotes, para comer e para beber com alegria diante dele.",
+      "nota_id": "J13-N27",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:27. Comparado com o apoio CSCO511 p.75-83/PDF112-120: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:28",
+      "geez": "ወበጽሐ ፡ ኀቤሁ ፡ ንጉሠ ፡ ሰዶም ፡ ወሰገደ ፡ ቅድሜሁ ፡ ወይቤ ፡ እግዚእነ ፡ አብራም ፡ ጸግወነ ፡ ነፍሰ ፡ እለ ፡ ባለሕከ ፡ ወምህርካሁሰ ፡ ይኩንከ ።",
+      "portugues": "E o rei de Sadom chegou a ele, prostrou-se diante dele e disse: Nosso senhor Abram, dá-nos as almas que libertaste, e o despojo seja teu.",
+      "nota_id": "J13-N28",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:28. Comparado com o apoio CSCO511 p.75-83/PDF112-120: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "13:29",
+      "geez": "ወይቤሎ ፡ አብራም ፡ ሎቱ ፡ አነሥእ ፡ እደዊየ ፡ ኀበ ፡ አምላክ ፡ ልዑል ፡ እምፈትል ፡ እስከ ፡ ቶታነ ፡ አሣእን ፡ እመ ፡ እነሥእ ፡ እምኵሉ ፡ ዘዚአከ ፡ ከመ ፡ ኢትኩን ፡ በሃሌ ፡ አነ ፡ አብዐልክዎ ፡ ለአብራም ። ዘእንበለ ፡ ዘበልዑ ፡ ዳእሙ ፡ ወራዙት ፡ ወመክፈልቶሙ ፡ ለዕደው ፡ እለ ፡ ሖሩ ፡ ምስሌየ ፡ አውናን ፡ ወኤስከል ፡ ወመምሪ ፡ እሙንቱ ፡ ይነሥኡ ፡ መክፈልቶሙ ።",
+      "portugues": "E Abram lhe disse: Levanto as minhas mãos ao Amlak Altíssimo: de um fio até uma correia de sandálias, se eu tomar de tudo o que é teu, para que não digas: Eu enriqueci Abram. Exceto somente o que os jovens comeram, e a porção dos homens que foram comigo, Awnan, Eskal e Mamri: eles tomarão a sua porção.",
+      "nota_id": "J13-N29",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.78-83/PDF95-100, 13:29. Comparado com o apoio CSCO511 p.75-83/PDF112-120: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.78-83/PDF95-100; Ran HaCohen F35, retificações em trabalho"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "data": "2026-12-08",
+  "autorizacoes": [
+    "F35",
+    "F36",
+    "F39"
+  ],
+  "fonte": "Ran HaCohen/Universidade de Tel Aviv, transcrição segundo VanderKam 1989",
+  "informacao": "https://www.tau.ac.il/~hacohen/Jubil/InformationVdK.html",
+  "condicoes": "Fonte declara fair use e anuência de VanderKam; não licença aberta geral; aparato extenso omitido. Somente texto etíope no TXT derivado.",
+  "extracao": "Entidades HTML decodificadas, marcas removidas; cada versículo é o número seguido do trecho etíope contínuo, agora com os colchetes da transcrição mantidos dentro do trecho. O mesmo procedimento reproduz byte a byte os TXT já recebidos dos capítulos 7 a 11.",
+  "capitulos": [
+    {
+      "capitulo": 12,
+      "versiculos_distintos": 31,
+      "registros_recebidos": 31,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2012.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-12.html",
+          "bytes": 47230,
+          "sha256": "6d6f42f53025d3f0383396cd6af81194df658fc9b181f69dbd762674513f492f"
+        },
+        {
+          "arquivo": "jubileus-12-geez.txt",
+          "bytes": 9215,
+          "sha256": "1fc7d6d323d9debf6e953a0271181c08925c4fc51d89c095d5cd1b521a831aa8"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar."
+    },
+    {
+      "capitulo": 13,
+      "versiculos_distintos": 29,
+      "registros_recebidos": 29,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2013.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-13.html",
+          "bytes": 44935,
+          "sha256": "c2f25406b84a4ae4bb3d57b591fa7a4958da2c66385f5b7a8e69ef904ea744ff"
+        },
+        {
+          "arquivo": "jubileus-13-geez.txt",
+          "bytes": 8675,
+          "sha256": "79970c1b7c1b1c7e999338dad02f46a82a4b6a467665789a9bae89502e960d05"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar.",
+      "observacao": "13:25 traz um trecho entre colchetes na transcrição; mantido no TXT para conferência contra o impresso."
+    },
+    {
+      "capitulo": 14,
+      "versiculos_distintos": 24,
+      "registros_recebidos": 24,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2014.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-14.html",
+          "bytes": 33015,
+          "sha256": "7453f46e9ddda43f9f1bc17ea17302ba1e234095270a5c3daed5a5e75576e4e6"
+        },
+        {
+          "arquivo": "jubileus-14-geez.txt",
+          "bytes": 6100,
+          "sha256": "91de3b0896f2e74454fe32c03f4a3ae88cb9028934dea5b213b2b27138cd81f1"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar.",
+      "observacao": "O HTML marca 14:3 como '3 2'; o extrator usou 3, número esperado na sequência."
+    },
+    {
+      "capitulo": 15,
+      "versiculos_distintos": 34,
+      "registros_recebidos": 34,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2015.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-15.html",
+          "bytes": 51516,
+          "sha256": "2459ab2f2d144c3ee6ae8f396fa4f9bd249b80cbd583a456acbb2f978f533e0e"
+        },
+        {
+          "arquivo": "jubileus-15-geez.txt",
+          "bytes": 10067,
+          "sha256": "d014c816dd338abd93dfc04e4a8d63b2104f68b7c239f522270026bb49884daf"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar.",
+      "observacao": "15:10 e um trecho de 15:24 vêm entre colchetes na transcrição; mantidos no TXT para conferência contra o impresso."
+    },
+    {
+      "capitulo": 16,
+      "versiculos_distintos": 31,
+      "registros_recebidos": 31,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2016.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-16.html",
+          "bytes": 46615,
+          "sha256": "6f62b5acf308ef005a15667361edbfd33374afffda467199e26d8993f9248554"
+        },
+        {
+          "arquivo": "jubileus-16-geez.txt",
+          "bytes": 9574,
+          "sha256": "e871c9dde23dd9ebaed946a203cca68793bb46fee361d1bb1d3f88b714f53fdf"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar."
+    }
+  ]
+}

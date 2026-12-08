@@ -335,3 +335,10 @@ Pendente: 62 dúvidas; aprovação dos nomes e do texto; decisão de Walber sobr
 Lote da F38. Transcrição dos capítulos 7 a 11 conferida inteira contra CSCO510 antes da tradução: 37 falhas em 33 versículos, três palavras puladas, corrigidas e registradas. Capítulos traduzidos em rascunho: 144 versículos e 144 notas, 31 marcas [?] em 25 versículos. 53 versículos ajustados depois da comparação com CSCO511 e das consultas ao Leslau. 7:17 corrigido para sul. Onze nomes acertados pela regra única do glossário; 93 propostas de nomes no GLOSSARIO.md. Livro: 344 versículos e prólogo, 345 notas, 93 marcas [?] em 79 versículos. Lições L056 a L059. Detalhes na [conferência da transcrição](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-07-11-conferencia.md) e na [conferência da tradução](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-07-11-traducao-conferencia.md).
 
 Pendente: 93 dúvidas; aprovação dos nomes e do texto; decisão de Walber sobre o próximo lote, capítulos 12 em diante; balanço final do livro.
+
+
+## Jubileus 12-16: tradução, 08/12/2026
+
+Lote da F39. Transcrição dos capítulos 12 a 16 conferida inteira contra CSCO510 antes da tradução: 42 falhas em 34 versículos, sete palavras puladas, corrigidas e registradas. Capítulos traduzidos em rascunho: 149 versículos e 149 notas, 27 marcas [?] em 25 versículos. 34 versículos ajustados depois da comparação com CSCO511 e das consultas ao Leslau; 15:26 corrigido para a carne do seu sexo. 1:19 acertado de desvio para erro. 58 propostas novas de nomes no GLOSSARIO.md. Livro: 493 versículos e prólogo, 494 notas, 120 marcas [?] em 104 versículos. Lições L060 a L062. Detalhes na [conferência da transcrição](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-12-16-conferencia.md) e na [conferência da tradução](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-12-16-traducao-conferencia.md).
+
+Pendente: 120 dúvidas; aprovação dos nomes e do texto; decisão de Walber sobre o próximo lote, capítulos 17 em diante; balanço final do livro.

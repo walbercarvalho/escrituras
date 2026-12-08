@@ -1,0 +1,74 @@
+[
+  {
+    "unidade": "14:2",
+    "recebido": "ማሴቅ ፡ አመትየ",
+    "trabalho": "ማሴቅ ፡ ወልደ ፡ አመትየ",
+    "fonte": "CSCO510 p.83/PDF100, linha 10; lema do aparato ወልደ, segunda ocorrência (om. 47)",
+    "motivo": "Palavra pulada: filho da minha serva.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "14:14",
+    "recebido": "እምህየ ፡ ጥሪት",
+    "trabalho": "እምህየ ፡ ምስለ ፡ ጥሪት",
+    "fonte": "CSCO510 p.85/PDF102, linha 5, ampliação; sem lema para esta palavra",
+    "motivo": "Palavra pulada: com muitos bens.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "14:17",
+    "recebido": "ወነቅህ",
+    "trabalho": "ወነቅሀ",
+    "fonte": "CSCO510 p.85/PDF102, linha 9, ampliação; sem lema no aparato",
+    "motivo": "Última letra ሀ de primeira ordem, de hastes retas, diferente do ህ de እምህየ na p.85: e despertou.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "14:18",
+    "recebido": "ኪዳነ",
+    "trabalho": "ኪዳን",
+    "fonte": "CSCO510 p.85/PDF102, linha 11, ampliação; lema do aparato ኪዳን ፡ እግዚአብሔር",
+    "motivo": "Última letra ን, de sexta ordem.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "14:18",
+    "recebido": "ፈለገ",
+    "trabalho": "ፈለግ",
+    "fonte": "CSCO510 p.85/PDF102, linha 13, ampliação; lema do aparato ፈለግ (-ገ 12 58)",
+    "motivo": "Última letra ግ, diferente do ገ de እምፈለገ na mesma linha; a forma recebida é a de dois manuscritos.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "14:18",
+    "recebido": "ወለኢየቡሴው",
+    "trabalho": "ወለኢየቡሴውስ",
+    "fonte": "CSCO510 p.86/PDF103, linha 1, ampliação; lema do aparato ወለኢየቡሴውስ",
+    "motivo": "Letra final ስ visível antes do ።. Nome de povo.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "14:20",
+    "recebido": "ለዓለም ።",
+    "trabalho": "ለዓለም ፡",
+    "fonte": "CSCO510 p.86/PDF103, linha 5, ampliação",
+    "motivo": "Pontuação: o impresso tem divisor de palavra no fim do versículo; pode ser falha do próprio impresso, mantida a forma impressa.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "14:21",
+    "recebido": "ዘንተ ፡ ኵሎ",
+    "trabalho": "ዘንተ ፡ ነገረ ፡ ኵሎ",
+    "fonte": "CSCO510 p.86/PDF103, linha 6, ampliação; lema do aparato ዘንተ-ኵሎ (om. 12)",
+    "motivo": "Palavra pulada: toda esta palavra.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  }
+]

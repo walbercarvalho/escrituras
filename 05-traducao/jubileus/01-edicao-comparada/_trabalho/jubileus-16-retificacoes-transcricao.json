@@ -1,0 +1,38 @@
+[
+  {
+    "unidade": "16:6",
+    "recebido": "ይኵሶሙ",
+    "trabalho": "ርኵሶሙ",
+    "fonte": "CSCO510 p.94/PDF111, linha 4, ampliação; lema do aparato ርኵሶሙ",
+    "motivo": "Primeira letra ር: a impureza deles.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "16:10",
+    "recebido": "ወአዝንቱ",
+    "trabalho": "ወበዝንቱ",
+    "fonte": "CSCO510 p.94/PDF111, linha 13, ampliação",
+    "motivo": "Segunda letra በ: e nesta. A forma recebida não dá palavra.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "16:19",
+    "recebido": "ፍሥሐ",
+    "trabalho": "ፍሥሓ",
+    "fonte": "CSCO510 p.96/PDF113, linha 6, ampliação; lema do aparato com ሓ",
+    "motivo": "Última letra ሓ, igual à de ፍሥሓ em 16:20.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "16:24",
+    "recebido": "ወጉአ",
+    "trabalho": "ውጉአ",
+    "fonte": "CSCO510 p.97/PDF114, linha 8, ampliação; sem lema no aparato",
+    "motivo": "Primeira letra ው, igual à de ውእቱ na linha 10.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  }
+]

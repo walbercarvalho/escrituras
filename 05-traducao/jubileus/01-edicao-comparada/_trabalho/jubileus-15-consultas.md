@@ -1,0 +1,43 @@
+# Jubileus 15: consultas efetivamente realizadas
+
+As páginas são da obra indicada. Imagem aberta no verbete é diferente de busca por palavra. A consulta não é certificação de sentido contextual nem de etimologia.
+
+- Leslau, Comparative Dictionary of Geʿez (1987), śərnāy ሥርናይ,, p.534/PDF586: 15:1; ሥርናይ. Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), ʾəkl እክል, p.15/PDF67: 15:2; እክል. Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), lāhm, p.309/PDF361: 15:2; ላህም. Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), sadāy ሰዳይ, p.487/PDF539: 15:3; ሰዳይ (አምላከ ፡ ሰዳይ). Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), śamra, śamara, p.530/PDF582: 15:3; አሥመረ (ወአሥምር). Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), fəṣṣum, p.169/PDF221: 15:3; ፍጹም. Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), ləhqa, p.309/PDF361: 15:4; አልሀቀ (ወአልህቀከ). Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), śym I, śema, p.540/PDF592: 15:7; ሤመ (ሤምኩከ). Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), falasa, p.160/PDF212: 15:10; ፈለሰ (ፈለስከ). Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), kʷannana ኰነነ, p.287/PDF339: 15:10; ኴነነ (ዘትኴንን). Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), kasaba I, p.295/PDF347: 15:11-26; ከሰበ / ተከስበ / ክስበት / ክሱብ / ምክሳብ. Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), rws, rosa ሮሰ, p.477/PDF529: 15:11, 12, 14, 23; ሮስ (ኵሎ ፡ ሮስክሙ ; ኵሎ ፡ ሮሰ). Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), qʷəlfat, p.427/PDF479: 15:11; ቍልፈት. Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), sāmən, p.502/PDF554: 15:12; ሳምን (አመ ፡ ሳምንት ፡ ዕለት). Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), śyṭ, śeṭa, p.540/PDF592: 15:12; ተሣየጠ. Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), ṭarya, ṭaraya, p.597/PDF649: 15:12; አጥረየ. Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), śərw ሥርው 'root', p.535/PDF587: 15:14, 26, 28, 34; ሠረየ / ተሠረየ (ትሤሮ) ; ሠረወ / ተሠርዎ. Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), zamad, p.638/PDF690: 15:14; ዘመድ (እምዘመዳ). Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), naśata, p.404/PDF456: 15:14, 26; ነሠተ. Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), musənnā, musunnā, p.366/PDF418: 15:26; ሙስና. Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), hagʷla, p.215/PDF267: 15:26; ተሐጕለ (ለተሐጕሎ). Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), ʿadawa, p.56/PDF108: 15:25; ተዐድዎ. Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), qəddāse, p.423/PDF475: 15:27; ቅዳሴ. Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), ʾastagābəʾa, p.176/PDF228: 15:31; አስተጋብአ. Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), śallaṭa ሠለጠ,, p.530/PDF582: 15:31-32; አስለጠ (ኢያስለጠ). Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), ḥasawa, p.245/PDF297: 15:33; ሔሰወ (ይሔስዉ). Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), matrəf, p.579/PDF631: 15:33; መትርፍ (መትርፋነ). Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), não registrado nessa grafia, p.108/PDF160: 15:33; ቤልአር. Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), maʿat, maʿāt, p.325/PDF377: 15:34; መዓት. Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), gəḥśa, gəhśa, gəḫśa ግሕሠ ፣ ግሀሠ ፣ ግኅሠ, p.188/PDF240: 15:34; ተግኅሠ (ተግኅሡ). Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), waḥaka ወሐከ,, p.610/PDF662: 15:34; ወሐከ (ወወሐኩ). Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), ḍarafa, ḍarfa, p.152/PDF204: 15:34; ፀረፈ (ወፀረፉ). Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), sassala ሰሰለ, p.516/PDF568: 15:34; ሰሰለ (ለሰስሎ). Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), ḫədgat, p.258/PDF310: 15:34; ኅድገት. Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), səryat, səryāt, səret, p.515/PDF567: 15:34; ስርየት. Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), ʾoho, p.12/PDF64: 15:19; ኦሆ. Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), maftəw, p.171/PDF223: 15:18; convém. Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), malʾak, p.303/PDF355: 15:20; chefes. Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.
+- Leslau, Comparative Dictionary of Geʿez (1987), nafsāt; nafəst, p.389/PDF441: 15:26; sexo. Imagem efetivamente aberta em 08/12/2026; contexto e limites registrados nas notas.

@@ -1,0 +1,49 @@
+{
+  "data": "08/12/2026",
+  "pedido": "Sim, 12 a 16 (F39). Conferência integral antes da tradução, pela seção Correção de transcrição recebida do AGENTS.md (F37).",
+  "paginas": "CSCO510 p.72-98/PDF89-115",
+  "unidades": {
+    "12": 31,
+    "13": 29,
+    "14": 24,
+    "15": 34,
+    "16": 31
+  },
+  "falhas": 42,
+  "versiculos_corrigidos": 34,
+  "palavras_puladas": [
+    "12:1",
+    "12:15",
+    "12:28",
+    "13:11",
+    "14:2",
+    "14:14",
+    "14:21"
+  ],
+  "pontuacao_ou_colchete": [
+    "12:21",
+    "13:7",
+    "13:11",
+    "13:15",
+    "13:25",
+    "14:20",
+    "15:10"
+  ],
+  "mantido_recebido_com_nota": [
+    "12:2 ረድኤተ e 12:5 ረጽኤተ: o impresso traz ድ em 12:2 e ጽ em 12:5; a transcrição reproduz o impresso. O lema do aparato em 12:5 não se lê com segurança. Fica a forma impressa; a tradução segue o sentido de ajuda, com nota.",
+    "12:17 እትኃሠሠ: no texto as duas últimas letras são ሠ; o lema do aparato parece terminar em ሥ, em corpo pequeno. Fica a forma do texto principal.",
+    "12:31 እኅዋከ ፡ ኅድግ ፡ ኀቤየ: o escaneado não separa ኀ de ኅ nesta linha. Nada a propor.",
+    "13:7 ዘአውፅኦ e ወአምጽኦ: os lemas do aparato sugerem አ no fim, mas o escaneado não separa ኦ de አ. Fica a forma recebida; o sentido não muda.",
+    "13:17 ኃጥኣን e 16:5 ወኃጥኣን: o escaneado não separa ኣ de አ. Fica a forma recebida.",
+    "14:2, 14:8 እግዚኦ e 14:12 ወይከልኦሙ: par ኦ/አ não separável no escaneado. Fica a forma recebida.",
+    "15:3 አምላከ: a letra inicial no texto impresso é እ (እምላከ); o lema do aparato é አምላከ, como a transcrição. Provável erro tipográfico do texto impresso. Fica a forma recebida, que coincide com o lema, com nota; decisão final de Walber.",
+    "16:28 እስወ e 16:30 ወስተ: a transcrição é igual ao impresso; prováveis erros do próprio impresso por እስመ e ውስተ, sem lema no aparato. Fica a forma impressa; a tradução segue o sentido claro do contexto, com nota e [?].",
+    "16:20 ዘባልሖ, ወለዘያስተፈሥሖ, 16:23 ሥብሖሙ, 16:30 ወኲሐ, 16:5 ወይትራኰሱ, አይዳዕኩከ, 16:23 ኅሩየ, 13:29 ወመምሪ, 14:10 ዘማምሪ: formas confirmadas na ampliação ou no lema do aparato."
+  ],
+  "colchetes_do_editor": [
+    "13:25: o trecho [ወሖረ ፡ አብራም ... ወዝንቱ ፡ ዐሥራት ፡] está entre colchetes no impresso; o aparato diz que foi suprido de uma combinação dos manuscritos 38 corrigido, 40 e 45 (ver a nota à tradução inglesa). Na tradução fica entre colchetes, com nota.",
+    "15:10: o colchete cobre ወእሁብ ፡ ለከ ፡ ወለዘርእከ ፡ እምድኅሬከ ፡, sem lema no aparato.",
+    "15:24: o impresso traz [ወልደ ፡ ቤቱ] ፡, sem lema no aparato.",
+    "A Introdução do CSCO510 (PDF16, p. xvii, lida na camada de texto do PDF, sem abrir a imagem) diz que o editor põe entre colchetes palavras que ele mesmo inseriu onde uma lacuna parecia muito provável. Nos três casos, o trecho é suplemento do editor e vai entre colchetes na tradução, com nota."
+  ]
+}

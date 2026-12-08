@@ -1,0 +1,74 @@
+[
+  {
+    "unidade": "15:1",
+    "recebido": "ማእረረ",
+    "trabalho": "ማእረር",
+    "fonte": "CSCO510 p.87/PDF104, linha 3, ampliação; lema do aparato ማእረር (-ረ 44)",
+    "motivo": "Última letra ር, de sexta ordem; a forma recebida é a do manuscrito 44.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "15:2",
+    "recebido": "ሐዲስ",
+    "trabalho": "ሐዲሰ",
+    "fonte": "CSCO510 p.87/PDF104, linha 4, ampliação; lema do aparato ሐዲሰ (ሐዲስ 17 58)",
+    "motivo": "Última letra ሰ, sem o pé de ስ; a forma recebida é a de dois manuscritos.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "15:10",
+    "recebido": "እምድኅሬከ ] ፡",
+    "trabalho": "እምድኅሬከ ፡ ]",
+    "fonte": "CSCO510 p.88/PDF105, linha 5, ampliação; trecho entre colchetes inserido pelo editor (Introdução, p. xvii)",
+    "motivo": "Posição do colchete: o divisor fica dentro do trecho suprido.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "15:21",
+    "recebido": "ዘትውልድ",
+    "trabalho": "ዘትወልድ",
+    "fonte": "CSCO510 p.90/PDF107, linha 1, ampliação; lema do aparato ትወልድ (ትውልድ 58)",
+    "motivo": "Terceira letra ወ, sem o pé de ው; a forma recebida é a do manuscrito 58.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "15:26",
+    "recebido": "ዘትውልደ",
+    "trabalho": "ዘተወልደ",
+    "fonte": "CSCO510 p.90/PDF107, linha 13, ampliação; lema do aparato ተወልደ",
+    "motivo": "Segunda letra ተ e terceira ወ, de primeira ordem: que nasceu.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "15:26",
+    "recebido": "ዘትካየደ",
+    "trabalho": "ዘተካየደ",
+    "fonte": "CSCO510 p.90/PDF107, linha 14, ampliação; lema do aparato ተካየደ",
+    "motivo": "Segunda letra ተ, igual à de ዘተወልደ na linha anterior.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "15:34",
+    "recebido": "ትእምርተ",
+    "trabalho": "ትእምርት",
+    "fonte": "CSCO510 p.93/PDF110, linha 1, ampliação; lema do aparato ትእምርት (-ተ 12)",
+    "motivo": "Última letra ት, igual à do início da palavra; a forma recebida é a do manuscrito 12.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "15:34",
+    "recebido": "እምኩሉ",
+    "trabalho": "እምኵሉ",
+    "fonte": "CSCO510 p.93/PDF110, linha 3, ampliação; sem lema no aparato",
+    "motivo": "Terceira letra ኵ, igual à de ኵሉ no capítulo, diferente do ኩ de ይኩን.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "unidade": "12:1",
+    "recebido": "በኡባዔ",
+    "trabalho": "በሱባዔ",
+    "fonte": "CSCO510 p.72/PDF89, linha 5, ampliação; sem lema no aparato",
+    "motivo": "Segunda letra ሱ, igual à de ዘሱባዔ na p.73: na semana. A forma recebida não dá palavra.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "12:1",
+    "recebido": "ሳድስ ፡ ዓመቱ",
+    "trabalho": "ሳድስ ፡ በሳብዕ ፡ ዓመቱ",
+    "fonte": "CSCO510 p.72/PDF89, linha 5, ampliação; lema do aparato ሳብዕ (ሳድስ 38; ፸ 63)",
+    "motivo": "Palavra pulada: no sétimo ano dela.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "12:15",
+    "recebido": "ክልኤ ፡ ዓመታተ",
+    "trabalho": "ክልኤ ፡ ሱባዔ ፡ ዓመታተ",
+    "fonte": "CSCO510 p.74/PDF91, linhas 8 e 9, ampliação; o aparato só trata de ዓመታተ",
+    "motivo": "Palavra pulada: duas semanas de anos.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "12:20",
+    "recebido": "ወኢያስሕቱኑ",
+    "trabalho": "ወኢያስሕቱኒ",
+    "fonte": "CSCO510 p.75/PDF92, linha 7, ampliação; sem lema no aparato",
+    "motivo": "Última letra ኒ, igual à de ወትረስየኒ na mesma linha: e não me façam errar.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "12:21",
+    "recebido": "አምላኪየ ።",
+    "trabalho": "አምላኪየ ፡",
+    "fonte": "CSCO510 p.75/PDF92, linha 13, ampliação",
+    "motivo": "Pontuação: divisor de palavra antes de 12:22; o ። está depois de ወጸልዮ, na linha seguinte.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "12:22",
+    "recebido": "ወጸዕዮ",
+    "trabalho": "ወጸልዮ",
+    "fonte": "CSCO510 p.75/PDF92, linha 14, ampliação; sem lema no aparato",
+    "motivo": "Terceira letra ል, igual à de ልብየ na linha anterior: e orar. A forma recebida não dá palavra.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "12:28",
+    "recebido": "(começo) በዓመት",
+    "trabalho": "ወኮነ ፡ በዓመት",
+    "fonte": "CSCO510 p.77/PDF94, linha 2, ampliação; o aparato de 12:28 começa em በ",
+    "motivo": "Palavra pulada no começo do versículo: e aconteceu.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "12:29",
+    "recebido": "እምኩሉ",
+    "trabalho": "እምኵሉ",
+    "fonte": "CSCO510 p.77/PDF94, linha 7, ampliação; sem lema no aparato",
+    "motivo": "Terceira letra ኵ, igual à de ኵሉ na linha seguinte, diferente do ኩ de እኩይ ao lado: de todo.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 12-16 contra o impresso, antes da tradução"
+  }
+]
