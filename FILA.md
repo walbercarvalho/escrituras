@@ -86,3 +86,8 @@ A instrução F33 autoriza comparar versões antigas e recentes para uma versão
 ## Entrega atual de Jubileus, 07/12/2026
 
 Prólogo e capítulo 1 em rascunho comparado, com 29 versículos, 30 notas, dez dúvidas em dez versículos e treze propostas de nomes/títulos. [HTML para avaliação](05-traducao/jubileus/01-edicao-comparada/jubileus-leitura.html). VanderKam CSCO510 e Leslau confirmados; transcrição obtida com autorização F35. Aguardar ajuste de estilo deste primeiro capítulo antes da continuidade. O livro não está encerrado e nenhum outro material foi escolhido automaticamente.
+
+
+## Jubileus: continuidade em 07/12/2026
+
+F36 autoriza manter a apresentação e continuar. Prólogo e capítulos 1-3 disponíveis em rascunho no [HTML local](05-traducao/jubileus/01-edicao-comparada/jubileus-leitura.html): 97 versículos e prólogo, 98 notas e 26 marcas [?] em 23 versículos. Quatro novas propostas onomásticas, dezessete no livro. Capítulos 4-6 com transcrição recebida, ainda sem português; etapa seguinte do lote 2-6. Capítulos 7-50, revisão futura, aprovação integral e balanço final pendentes. Nada foi movido ou excluído nesta continuidade.

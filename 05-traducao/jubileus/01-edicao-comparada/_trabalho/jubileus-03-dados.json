@@ -1,0 +1,398 @@
+{
+  "livro": "መጽሐፈ ኩፋሌ (Livro das Divisões; Jubileus)",
+  "capitulo": 3,
+  "data": "07/12/2026",
+  "estado": "rascunho",
+  "base_continua": "Ge’ez de VanderKam CSCO510 p.15-21/PDF32-38; transcrição Ran HaCohen, F35",
+  "limites": "Comparação selecionada da citação grega de Sincelo e do apoio CSCO511. Nenhuma leitura de outro testemunho foi incorporada ao corpo. Fragmentos hebraicos não colacionados integralmente. Revisão futura e aprovação de Walber pendentes.",
+  "registros": [
+    {
+      "unidade": "3:1",
+      "geez": "ወበሰዱስ ፡ መዋዕል ፡ ዘሰንበት ፡ ካልእ ፡ አምጻእነ ፡ በቃለ ፡ እግዚአብሔር ፡ ኀበ ፡ አዳም ፡ ኵሎ ፡ አራዊተ ፡ ወኵሎ ፡ እንስሳ ፡ ወኵሎ ፡ አዕዋፈ ፡ ወኵሎ ፡ ዘይትሐወስ ፡ ውስተ ፡ ምድር ። ወኵሎ ፡ ዘይትሐወስ ፡ ውስተ ፡ ማይ ፡ በበ ፡ ዘመዶሙ ፡ ወበበ ፡ አምሳሎሙ ፡ ወአራዊተ ፡ በቀዳሚት ፡ ዕለት ፡ ወእንስሳ ፡ በሳኒታ ፡ ዕለት ፡ ወአዕዋፈ ፡ በዕለተ ፡ ሣልስት ፡ ወኵሎ ፡ ዘይትሐወስ ፡ ዲበ ፡ ምድር ፡ በዕለተ ፡ ራብዕት ። ወዘይትሐወስ ፡ ውስተ ፡ ማይ ፡ በዕለተ ፡ ኃምስት ፡",
+      "portugues": "No sexto dia da segunda semana[?], trouxemos, pela palavra de Egziabher (Deus), a Adam todos os animais selvagens, todos os animais domésticos, todas as aves, tudo o que se move na terra e tudo o que se move na água, cada qual segundo sua classe e sua forma: os animais selvagens no primeiro dia; os animais domésticos no segundo dia; as aves no terceiro dia; tudo o que se move sobre a terra no quarto dia; e o que se move na água no quinto dia.",
+      "nota_id": "J03-N01",
+      "nota_titulo": "Dias da segunda semana",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:1. A base tem በሰዱስ መዋዕል, com dias no plural, mas a leitura tradicional sexto dia permanece no rascunho, marcada [?]. A distribuição explícita dos animais vai do primeiro ao quinto dia. A citação grega antiga de Sincelo, CSCO510 p.260/PDF277, começa Τῇ πρώτῃ ἡμέρᾳ ἑβδομάδος, no primeiro dia da semana. Não se misturou primeiro ao corpo ge’ez nem se converteu a discrepância em certeza cronológica. Rever numeral e plural na construção.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35",
+      "comparacoes": [
+        {
+          "idioma": "grego",
+          "texto": "Τῇ πρώτῃ ἡμέρᾳ ἑβδομάδος",
+          "testemunho": "Sincelo, Chronographia 7.20-9.14; CSCO510 p.260/PDF277",
+          "opcao": "No primeiro dia da semana. Comparação em nota, sem substituir a abertura ge’ez."
+        }
+      ]
+    },
+    {
+      "unidade": "3:2",
+      "geez": "ወሰመዮሙ ፡ አዳም ፡ ለኵሎሙ ፡ በበ ፡ አስማቲሆሙ ፡ ወበከመ ፡ ጸውዖሙ ፡ ከማሁ ፡ ኮነ ፡ ስሞሙ ።",
+      "portugues": "E Adam nomeou todos eles, cada qual com seu nome. Conforme os chamou, assim se tornou o nome deles.",
+      "nota_id": "J03-N02",
+      "nota_titulo": "Nomear cada classe",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:2. Bäbä distribui os nomes. Não se introduziu uma lista de nomes de animais nem se reconstruíram palavras hebraicas. Adam segue a proposta de 2:23.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:3",
+      "geez": "ወበኃምስ ፡ እላ ፡ መዋዕል ፡ ሀለወ ፡ አዳም ፡ እንዘ ፡ ይሬኢ ፡ ዘንተ ፡ ኵሎ ፡ ተባዕተ ፡ ወአንስተ ፡ በኵሉ ፡ ዘመድ ፡ ዘበምድር ፡ ወውእቱሰ ፡ ሀሎ ፡ ባሕቲቱ ፡ ወአልቦ ፡ ዘረከበ ፡ ሎቱ ፡ ዘይረድኦ ፡ ዘከማሁ ።",
+      "portugues": "E durante estes cinco dias Adam ficou vendo tudo isso, machos e fêmeas em toda classe que [há] na terra. Ele, porém, estava sozinho e não encontrou para si quem o ajudasse, que [fosse] como ele.",
+      "nota_id": "J03-N03",
+      "nota_titulo": "Ajudante que fosse como ele",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:3. O ativo rkb foi preservado: ele não encontrou para si. A construção portuguesa não havia quem encontrasse pode parecer um sujeito indeterminado; lê-se não encontrou ninguém para si. Ajuste de clareza abaixo não altera a agência. Rkb: Leslau p.469/PDF521, consulta já feita no capítulo 1.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:4",
+      "geez": "ወይቤለነ ፡ እግዚአብሔር ፡ ለነ ፡ አኮ ፡ ሠናይ ፡ የሀሉ ፡ ብእሲ ፡ ባሕቲቱ ፡ ንግበር ፡ ሎቱ ፡ መርድአ ፡ ዘከማሁ ፡",
+      "portugues": "E Egziabher disse-nos, a nós: “Não [é] bom que o homem esteja sozinho; façamos para ele um ajudante que [seja] como ele”.",
+      "nota_id": "J03-N04",
+      "nota_titulo": "Façamos",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:4. A fala contém primeira pessoa plural, e também repete nos, a nós. Mantidas as duas coisas. Não há identificação expressa de todos os integrantes de façamos.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:5",
+      "geez": "ወወደየ ፡ እግዚአብሔር ፡ አምላክነ ፡ ሕድመተ ፡ ላዕሌሁ ፡ ወኖመ ። ወነሥአ ፡ ለብእሲት ፡ እማእከለ ፡ አዕጽምቲሁ ፡ ዐጽመ ፡ አሐደ ፡ ወይእቲ ፡ ገቦ ፡ ፍጥረታ ፡ ለብእሲት ፡ እማእከለ ፡ አዕጽምቲሁ ፡ ወሐነጸ ፡ ሥጋ ፡ ህየንቴሃ ። ወሐነጸ ፡ ብእሲተ ፡",
+      "portugues": "E Egziabher, nosso Amlak (Deus), pôs sobre ele um sono profundo, e dormiu. Tomou, dentre os seus ossos, um osso para [fazer] uma mulher. Essa costela [foi] a origem da mulher dentre os seus ossos. Edificou carne no lugar dela e edificou a mulher.",
+      "nota_id": "J03-N05",
+      "nota_titulo": "Osso, costela, edificar",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:5. ʿAṣm, osso, Leslau p.58/PDF110; gabo, lado/costela, p.176/PDF228; sono profundo, p.214/PDF266: imagens abertas. O contexto de um osso permite costela, mas a palavra tem também lado. Mantido edificou nas duas ocorrências; fechou seria substituição por outra redação de Gênesis.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:6",
+      "geez": "ወአንቅሆ ፡ ለአዳም ፡ እምንዋሙ ። ወነቂሆ ፡ ተንሥአ ፡ በዕለተ ፡ ሳድስት ፡ ወአምጽአ ፡ ኀቤሃ ፡ ወአእመራ ፡ ወይቤላ ፡ ዝንቱ ፡ ይእዜ ፡ ዐጽም ፡ እምዐጽምየ ፡ ወሥጋ ፡ እምሥጋየ ፡ ዛቲ ፡ ትሰመይ ፡ ብእሲትየ ፡ እስመ ፡ እምነ ፡ ብእሲሃ ፡ ተንሥአት ፡",
+      "portugues": "E despertou Adam de seu sono. Ao despertar, ele se levantou no sexto dia. Então [o] trouxe a ela[?], e ele a conheceu e lhe disse: “Esta agora [é] osso de meu osso e carne de minha carne. Esta será chamada minha mulher, pois de seu homem foi retirada[?]”.",
+      "nota_id": "J03-N06",
+      "nota_titulo": "Trouxe a ela e foi retirada",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:6. O destino do causativo é ኀቤሃ, a ela. [O] marca o objeto masculino inferido, não letras conservadas; o destino foi mantido com [?], sem inverter como em versões de Gênesis. Há variantes de sufixos no aparato CSCO510 p.16/PDF33. Conheceu-a é ʾaʾmara, Leslau p.25/PDF77, já consultado: o verbo admite reconhecimento e relação sexual, e a tradução não elimina a ambiguidade. Minha mulher contém possessivo explícito. Tanśəʾa pode indicar levantar-se ou passivo de tomar: Leslau p.404/PDF456 aberto. Foi retirada fica [?]; não foi emendado o ge’ez para resolver o problema.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:7",
+      "geez": "በእንተዝ ፡ ይኩን ፡ ብእሲ ፡ ወብእሲት ፡ አሐደ ፡ ወበእንተዝ ፡ የኀድግ ፡ አባሁ ፡ ወእሞ ፡ ወይፃመር ፡ ምስለ ፡ ብእሲቱ ፡ ወይከውኑ ፡ ሥጋ ፡ አሐደ ።",
+      "portugues": "Por isso, sejam homem e mulher um; e por isso ele deixa seu pai e sua mãe e se une à sua mulher, e eles se tornam uma só carne.",
+      "nota_id": "J03-N07",
+      "nota_titulo": "Uma só carne",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:7. Conservadas a primeira declaração de unidade e as duas ocorrências de por isso. O aparato p.16/PDF33 registra omissões e variações, mas a base de trabalho inclui a oração longa. A tradução não mistura as versões de Gênesis.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:8",
+      "geez": "በሳብዕት ፡ ቀዳሚት ፡ ተፈጥረ ፡ አዳም ፡ ወገቦ ፡ ብእሲቱ ፡ ወበሳብዕት ፡ ካልእት ፡ አርአዮ ፡ ኪያሃ ፡ ሎቱ ። ወበእንተ ፡ ዝንቱ ፡ ተውህበ ፡ ትእዛዝ ፡ ለዐቂበ ፡ ሰቡዕ ፡ መዋዕል ፡ ለተባዕት ፡ ወለአንስት ፡ ክልኤ ፡ ሰቡዕ ፡ መዋዕል ፡ ውስተ ፡ ርኵሶን ።",
+      "geez_recebido": "በሳብዕት ፡ ቀዳሚት ፡ አዳም ፡ ወገቦ ፡ ብእሲቱ ፡ ወበሳብዕት ፡ ካልእት ፡ አርአዮ ፡ ኪያሃ ፡ ሎቱ ። ወበእንተ ፡ ዝንቱ ፡ ተውህበ ፡ ትእዛዝ ፡ ለዐቂበ ፡ ሰቡዕ ፡ መዋዕል ፡ ለተባዕት ፡ ወለአንስት ፡ ክልኤ ፡ ሰቡዕ ፡ መዋዕል ፡ ውስተ ፡ ርኵሶን ።",
+      "portugues": "Na primeira semana foram criados Adam e a costela, sua mulher; na segunda semana mostrou-a a ele. Por isso foi dado um mandamento de guardar sete dias por um [filho] macho e, por uma [filha] fêmea, dois [períodos de] sete dias na impureza delas.",
+      "nota_id": "J03-N08",
+      "nota_titulo": "Criação e semanas",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:8. No impresso p.16/PDF33 está ተፈጥረ, foi criado, omitido no HTML. Restituído na cópia de trabalho antes do primeiro português, com registro recebido/proposto. A costela, sua mulher é aposição. [Filho], [filha] e [períodos de] identificam os suplementos portugueses. Impureza é categoria ritual do texto; não é diagnóstico ou inferioridade biológica.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:9",
+      "geez": "ወእምድኅረ ፡ ተፈጸመ ፡ ለአዳም ፡ አርብዓ ፡ መዋዕል ፡ በምድር ፡ ኀበ ፡ ተፈጥረ ፡ አባእናሁ ፡ ውስተ ፡ ገነተ ፡ ኤዶም ፡ ከመ ፡ ይትቀነይ ፡ ወይዕቀባ ። ወብእሲቶኒ ፡ አብኡ ፡ በሰማንያ ፡ መዋዕል ፡ እምድኅረ ፡ ዝንቱ ፡ ቦአት ፡ ውስተ ፡ ገነተ ፡ ኤዶም ።",
+      "portugues": "E depois que se completaram para Adam quarenta dias na terra onde foi criado, fizemo-lo entrar no jardim de Edom, para cultivá-lo e guardá-lo. E fizeram sua mulher entrar no octogésimo dia; depois disso entrou no jardim de Edom.",
+      "nota_id": "J03-N09",
+      "nota_titulo": "Quarenta e oitenta dias",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:9. Narrador angélico: fizemo-lo entrar. Para a mulher a base tem terceira pessoa plural de fazer entrar; o agente não foi nomeado. Oitenta dias é lido temporalmente como o octogésimo dia, como o apoio CSCO511 p.16-17/PDF53-54, sem transformar os quarenta dias de Adam em uma nova data calculada. Cultivar: qny I, Leslau p.437/PDF489, aberto.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:10",
+      "geez": "በእንተ ፡ ዝንቱ ፡ ተጽሕፈ ፡ ትእዛዝ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ፡ ለእንተ ፡ ትወልድ ፡ ለእመ ፡ ተባዕተ ፡ ወለደት ፡ ሰቡዐ ፡ መዋዕለ ፡ ትንበር ፡ ውስተ ፡ ርኵሳ ፡ በከመ ፡ ሰቡዕ ፡ መዋዕል ፡ ቀዳሚት ፡ ወሠላሳ ፡ መዋዕለ ፡ ወሠሉሰ ፡ ዕለተ ፡ ትንበር ፡ ውስተ ፡ ደመ ፡ ንጽሕ ፡ ወኵሎ ፡ ቅዱሰ ፡ ኢትግሥሥ ፡ ወውስተ ፡ መቅደስ ፡ ኢትባእ ፡ እስከ ፡ አመ ፡ ትፌጽም ፡ ዘንተ ፡ መዋዕለ ፡ ዘበተባዕት ።",
+      "portugues": "Por isso foi escrito nas tábuas do céu um mandamento para aquela que dá à luz: se deu à luz um macho, permaneça sete dias em sua impureza, como os primeiros sete dias; e trinta dias e três dias permaneça no sangue de purificação. Não toque em coisa alguma santa nem entre no santuário até completar estes dias por um macho.",
+      "nota_id": "J03-N10",
+      "nota_titulo": "Dias após nascimento de macho",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:10. Mantidos sete e trinta mais três, com soma contextual de quarenta. Tocar aqui é gss, diferente de lkf em 3:13; ambos indicam tocar neste contexto. O sangue de purificação não foi trocado por uma expressão médica moderna. A palavra santo conserva o sentido ritual.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:11",
+      "geez": "ወዘበአንስት ፡ ክልኤ ፡ ሰቡዓተ ፡ መዋዕለ ፡ በከመ ፡ ክልኤ ፡ ሰቡዓት ፡ ቀዳሚያት ፡ በርኵሳ ፡ ወስሳ ፡ መዋዕለ ፡ ወሰዱሰ ፡ ዕለተ ፡ ትንበር ፡ በደመ ፡ ንጽሕ ፡ ወይከውና ፡ ኵሎን ፡ ሰማንያ ፡ መዋዕለ ።",
+      "portugues": "E por uma fêmea, dois [períodos de] sete dias, como os primeiros dois [períodos de] sete, em sua impureza; e sessenta dias e seis dias permaneça no sangue de purificação. Todos eles serão oitenta dias.",
+      "nota_id": "J03-N11",
+      "nota_titulo": "Dias após nascimento de fêmea",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:11. Dois setes mais sessenta e seis totalizam oitenta, número que o texto declara. A assimetria foi mantida sem defesa doutrinária ou suavização.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:12",
+      "geez": "ወፈጺማ ፡ እላንተ ፡ ሰማንያ ፡ መዋዕለ ፡ አባእናሃ ፡ ውስተ ፡ ገነተ ፡ ኤዶም ፡ እስመ ፡ ቅድስት ፡ ይእቲ ፡ ውስተ ፡ ኵሉ ፡ ምድር ፡ ወኵሉ ፡ ዕፅ ፡ ዘትኩል ፡ ውስቴታ ፡ ቅዱስ ።",
+      "portugues": "E tendo ela completado estes oitenta dias, fizemo-la entrar no jardim de Edom, pois ele [é] santo em toda a terra, e toda árvore plantada nele [é] santa.",
+      "nota_id": "J03-N12",
+      "nota_titulo": "Santidade do jardim",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:12. A fonte tem santo em toda a terra; o contexto e a comparação podem pedir mais santo de toda a terra. O português preserva a construção sem introduzir um superlativo como palavra expressa. Todas as árvores plantadas nele também são ditas santas.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:13",
+      "geez": "በእንተዝ ፡ ተሠርዐ ፡ ለእንተ ፡ ትወልድ ፡ ለተባዕት ፡ ወለእንስት ፡ ፍትሖን ፡ ለእላንቱ ፡ መዋዕል ፡ ኵሎ ፡ ቅዱሰ ፡ ኢትልክፍ ፡ ወውስተ ፡ መቅደስ ፡ ኢትባእ ፡ እስከ ፡ አመ ፡ ይትፌጸማ ፡ እላንቱ ፡ መዋዕል ፡ ለተባዕት ፡ ወለእንስት ።",
+      "portugues": "Por isso foi ordenada, para aquela que dá à luz um macho ou uma fêmea, a regra desses dias: não toque em coisa alguma santa nem entre no santuário até se completarem para ela esses dias por um macho ou uma fêmea.",
+      "nota_id": "J03-N13",
+      "nota_titulo": "Ordenação e proibições",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:13. A mesma regra retoma os prazos para macho e fêmea. Não se retirou a repetição por ser semelhante a 3:10-11. Gasasa e lakafa são verbos diferentes traduzidos tocar neste contexto, com registros lexicais; suas páginas foram abertas na consulta complementar.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:14",
+      "geez": "ዝንቱ ፡ ሕግ ፡ ወሰምዕ ፡ ዘተጽሕፈ ፡ ለእስራኤል ፡ ይዕቀቡ ፡ ኵሎ ፡ መዋዕለ ።",
+      "portugues": "Esta [é] a lei e o testemunho que foram escritos para Esrael, para que [os] guardem todos os dias.",
+      "nota_id": "J03-N14",
+      "nota_titulo": "Lei e testemunho",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:14. A grafia recebida de testemunho difere da de 2:33, mas o substantivo é o mesmo no contexto. Mantida a dupla, sem trocar o segundo por mandamento.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:15",
+      "geez": "ወበሱባዔ ፡ ቀዳማዊ ፡ ዘኢዮቤልዉ ፡ ቀዳሚ ፡ ሀለወ ፡ አዳም ፡ ወብእሲቱ ፡ ሰብዓተ ፡ ዓመተ ፡ ውስተ ፡ ገነተ ፡ ኤዶም ፡ እንዘ ፡ ይትቀነይ ፡ ወየዐቅባ ፡ ወምግባረ ፡ ወሀብናሁ ፡ ወሀሎነ ፡ እንዘ ፡ ንሜህሮ ፡ ገቢሮቶ ፡ ኵሎ ፡ ዘያስተርኢ ፡ ለቅኔ ።",
+      "geez_recebido": "ወበሱባዔ ፡ ቀዳማዊ ፡ ዘኢዮቤልዉ ፡ ቀዳሚ ፡ ወለወ ፡ አዳም ፡ ወብእሲቱ ፡ ሰብዓተ ፡ ዓመተ ፡ ውስተ ፡ ገነተ ፡ ኤዶም ፡ እንዘ ፡ ይትቀነይ ፡ ወየዐቅባ ፡ ወምግባረ ፡ ወሀብናሁ ፡ ወሀሎነ ፡ እንዘ ፡ ንሜህሮ ፡ ገቢሮቶ ፡ ኵሎ ፡ ዘያስተርኢ ፡ ለቅኔ ።",
+      "portugues": "E na primeira semana [de anos] do primeiro jubileu, Adam e sua mulher estiveram sete anos no jardim de Edom, cultivando-o e guardando-o. Demos-lhe trabalho e o ensinávamos a fazer tudo o que convinha ao trabalho.",
+      "nota_id": "J03-N15",
+      "nota_titulo": "Trabalho ensinado",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:15. Hālawā, esteve, foi lido na p.18/PDF35; ወለወ do HTML não foi usado como verbo válido. Semana [de anos] é esclarecida pelo próprio seguimento sete anos. Qny I dá trabalho/serviço, não o gênero de poesia qny II: Leslau p.437/PDF489 aberto. O relativo pode ser visível, pertinente ou conveniente; convinha é escolha contextual, não equivalência única.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:16",
+      "geez": "ወሀሎ ፡ እንዘ ፡ ይትቀነይ ፡ ወውእቱሰ ፡ ዕራቁ ፡ ወኢያአምር ፡ ወኢየኀፍር ፡ ወየዐቅብ ፡ ገነተ ፡ እምአዕዋፍ ፡ ወእምአራዊት ፡ ወእምእንስሳ ፡ ወያስተጋብእ ፡ ፍሬሁ ፡ ወይበልዕ ፡ ወያነብር ፡ ትራፎ ፡ ሎቱ ፡ ወለብእሲቱ ፡ ወያነብር ፡ ዘይትዐቀብ ።",
+      "portugues": "E ele estava cultivando, mas [estava] nu e não sabia nem se envergonhava. Guardava o jardim das aves, dos animais selvagens e dos animais domésticos. Reunia o seu fruto, comia e reservava o restante para si e para sua mulher; e reservava o que podia ser guardado.",
+      "nota_id": "J03-N16",
+      "nota_titulo": "Nudez e reservas",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:16. ʿRaq, nu: Leslau p.71/PDF123 aberto. Mantidos não sabia e não se envergonhava como orações distintas. Não se eliminou a segunda reserva como suposta duplicação: o apoio discute, mas a base a conserva. O que podia ser guardado dá valor modal ao relativo passivo; guardava o que era guardado é alternativa mais literal.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:17",
+      "geez": "ወኀሊቆ ፡ ፍጻሜሁ ፡ ለሰብዓቱ ፡ ዓመት ፡ እለ ፡ ፈጸመ ፡ በህየ ፡ ሰብዓተ ፡ ዓመተ ፡ ጥንቁቀ ። ወበካልእ ፡ ወርኅ ፡ አመ ፡ ዐሡሩ ፡ ወሰቡዑ ፡ መጽአ ፡ አርዌ ፡ ምድር ፡ ወቀርበ ፡ ኀበ ፡ ብእሲት ፡ ወይቤላ ፡ አርዌ ፡ ምድር ፡ ለብእሲት ፡ እምኵሉ ፡ ፍሬ ፡ ዕፀው ፡ ዘውስተ ፡ ገነት ፡ አዘዘክሙ ፡ እግዚአብሔር ፡ እንዘ ፡ ይብል ፡ ኢትብልዑ ፡ እምኔሁ ።",
+      "portugues": "E terminado o fim dos sete anos que completou ali, sete anos exatos, no segundo mês, no dia dez e sete, veio a serpente da terra e se aproximou da mulher. A serpente da terra disse à mulher: “De todo fruto das árvores que [há] no jardim Egziabher vos ordenou, dizendo: ‘Não comais dele’?”",
+      "nota_id": "J03-N17",
+      "nota_titulo": "Serpente da terra",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:17. ʾArwe mədr é expressão lexical para serpente, embora literalmente animal da terra: Leslau p.40/PDF92 aberto. A forma estendida serpente da terra conserva a composição e não introduz Satanás. Dez e sete mantém o numeral composto; a duplicação de conclusão dos sete anos foi preservada.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:18",
+      "geez": "ወትቤሎ ፡ እምኵሉ ፡ ፍሬ ፡ ዕፅ ፡ ዘውስተ ፡ ገነት ፡ ይቤለነ ፡ እግዚአብሔር ፡ ብልዑ ። ወእምነ ፡ ፍሬ ፡ ዕፅ ፡ ዘማእከለ ፡ ገነት ፡ ይቤለነ ፡ ኢትብልዑ ፡ እመኔሁ ፡ ወኢትልክፍዎ ፡ ከመ ፡ ኢትሙቱ ።",
+      "portugues": "E ela lhe disse: “De todo fruto de árvore que [há] no jardim, Egziabher nos disse: ‘Comei’. Mas do fruto da árvore que [está] no meio do jardim, disse-nos: ‘Não comais dele nem o toqueis, para que não morrais’”.",
+      "nota_id": "J03-N18",
+      "nota_titulo": "O relato da mulher",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:18. Mantida a diferença entre comer das árvores e a proibição da árvore central, incluindo não tocar. Não se corrigiu a fala com o que outra versão de Gênesis registra. Os imperativos plurais são discurso referido, comais e toqueis.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:19",
+      "geez": "ወይቤላ ፡ አርዌ ፡ ምድር ፡ ለብእሲት ፡ አኮ ፡ ሞተ ፡ ዘትመውቱ ፡ እስመ ፡ ያአምር ፡ እግዚአብሔር ፡ አመ ፡ ዕለተ ፡ ትበልዑ ፡ ይትረኀው ፡ አዕይንቲክሙ ፡ ወትከውኑ ፡ ከመ ፡ አማልክት ፡ ወታአምሩ ፡ ሠናየ ፡ ወእኩየ ።",
+      "portugues": "E a serpente da terra disse à mulher: “Certamente não morrereis, pois Egziabher sabe que, no dia em que comerdes, os vossos olhos se abrirão e sereis como deuses, e conhecereis o bom e o mau”.",
+      "nota_id": "J03-N19",
+      "nota_titulo": "Como deuses",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:19. ʾAmaləkt é plural, ao contrário do título singular Amlak; aqui deuses não foi transformado em um nome divino. Conhecer bom e mau fica como oposição do texto, sem definir por doutrina o alcance da promessa.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:20",
+      "geez": "ወርእየት ፡ ብእሲት ፡ ዕፀ ፡ ከመ ፡ አዳም ፡ ውእቱ ፡ ወያሠምር ፡ ለዐይን ፡ ወሠናይ ፡ ፍሬሁ ፡ ለበሊዕ ። ወነሥአት ፡ እምኔሁ ፡ ወበልዐት ፡",
+      "portugues": "E a mulher viu que a árvore [era] agradável, que agradava ao olho e que seu fruto [era] bom para comer. Tomou dele e comeu.",
+      "nota_id": "J03-N20",
+      "nota_titulo": "Árvore agradável",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:20. ʾAdam aqui é adjetivo, não Adam como nome do homem. Leslau p.7/PDF59 contém ʾaddama e ʾaddām agradável e também uma entrada separada do nome ʾaddām: imagem aberta. A semelhança gráfica não autoriza um trocadilho etimológico não marcado pelo texto. Fruto não foi identificado como maçã.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:21",
+      "geez": "ወከደነት ፡ ኀፍረታ ፡ በቈጽለ ፡ በለስ ፡ ዘቀዳሚ ። ወወሀበቶ ፡ ለአዳም ፡ ወበልዐ ፡ ወተርኅወ ፡ አዕይንቲሁ ፡ ወርእየ ፡ ከመ ፡ ዕራቁ ፡ ውእቱ ፡",
+      "portugues": "E primeiro cobriu sua vergonha com folhas de figueira. Deu [do fruto] a Adam, e ele comeu; os seus olhos se abriram, e viu que [estava] nu.",
+      "nota_id": "J03-N21",
+      "nota_titulo": "Primeiro ela se cobre",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:21. A mulher cobre-se antes de dar a Adam. Os olhos e a percepção posteriores estão no singular dele, não no plural dos dois, como em versões de Gênesis. Bäläs: figueira/figo/sicômoro, Leslau p.97/PDF149; figueira é escolha contextual. [Do fruto] marca o objeto não repetido.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:22",
+      "geez": "ወነሥአ ፡ ቈጽለ ፡ በለስ ፡ ወጠቀበ ፡ ወገብረ ፡ ሎቱ ፡ ሞራአ ፡ ወከደነ ፡ ኀፍረቶ ።",
+      "portugues": "E tomou folhas de figueira, costurou e fez para si um avental, e cobriu sua vergonha.",
+      "nota_id": "J03-N22",
+      "nota_titulo": "Costura e avental",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:22. Ṭaqaba, costurar, Leslau p.595/PDF647; moraʾ, avental/faixa, p.356/PDF408: imagens abertas. Vestes de pele ainda não aparecem. Vergonha é metonímia corporal da fonte, não um comentário moral acrescentado.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:23",
+      "geez": "ወረገሞ ፡ እግዚአብሔር ፡ ለአርዌ ፡ ምድር ፡ ወተምዕዎ ፡ ለዓለም ። ወለብእሲትሂ ፡ ተምዕዓ ፡ እስመ ፡ ሰምዐት ፡ ቃለ ፡ አርዌ ፡ ምድር ፡ ወበልዐት ። ወይቤላ ፡",
+      "portugues": "E Egziabher amaldiçoou a serpente da terra e se indignou com ela para sempre. Também se indignou com a mulher, pois ouviu a voz da serpente da terra e comeu. Disse-lhe:",
+      "nota_id": "J03-N23",
+      "nota_titulo": "Maldição e ira",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:23. Rgm é amaldiçoar; tamaʿʿa é indignar-se, família mʿʿ, com t de forma derivada, não raiz tmʿ. Corrigida a atribuição inicial de raiz na análise. Leslau p.325/PDF377 aberto, raiva/indignação. Não se acrescentaram quatro pernas para a serpente a partir de atribuições antigas discutíveis.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:24",
+      "geez": "አብዝኆ ፡ አበዝኅ ፡ ሐዘንኪ ፡ ወፀዕርኪ ፡ በሐዘን ፡ ለዲ ፡ ውሉደ ፡ ወኀበ ፡ ምትኪ ፡ ምግባኢኪ ፡ ወውእቱ ፡ ይኴንነኪ ።",
+      "portugues": "“Certamente multiplicarei tua dor e teu sofrimento. Com dor dá à luz filhos. Para o teu marido [será] teu retorno[?], e ele te governará”.",
+      "nota_id": "J03-N24",
+      "nota_titulo": "Teu retorno e governo do marido",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:24. Mat, marido, Leslau p.371/PDF423; məgbaʾ, retorno/lugar de retorno/refúgio, p.177/PDF229, imagens abertas. Mantido retorno[?]; desejo pertence a outra tradição de Gênesis e não é a palavra ge’ez aqui. Pode ser lugar de retorno ou refúgio, sem decidir silenciosamente. Dá à luz é imperativo, não troca para futuro automático. Dor e sofrimento continuam palavras distintas.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:25",
+      "geez": "ወለአዳምሂ ፡ ይቤሎ ፡ እስመ ፡ ሰማዕከ ፡ ለብእሲትከ ፡ ወበላዕከ ፡ እምውስተ ፡ ውእቱ ፡ ዕፅ ፡ ዘአዘዝኩከ ፡ ከመ ፡ ኢትብላዕ ፡ እምኔሁ ። ርግምተ ፡ ትኩን ፡ ምድር ፡ በእንቲአከ ፡ አስዋከ ፡ ወአሜከላ ፡ ይብቈልከ ፡ ወብላዕ ፡ ኅብስተከ ፡ በሃፈ ፡ ገጽከ ፡ እስከ ፡ አመ ፡ ትገብእ ፡ ውስተ ፡ ምድር ፡ እንተ ፡ እመኔሃ ፡ ተንሣእከ ፡ እስመ ፡ ምድር ፡ አንተ ፡ ወውስተ ፡ ምድር ፡ ትገብእ ።",
+      "portugues": "E também a Adam disse: “Porque ouviste tua mulher e comeste daquela árvore da qual te ordenei que não comesses, amaldiçoada seja a terra por tua causa. Espinhos e abrolhos ela fará brotar para ti. Come teu pão com o suor de teu rosto, até voltares à terra da qual foste retirado, pois tu [és] terra e à terra voltarás”.",
+      "nota_id": "J03-N25",
+      "nota_titulo": "Terra e pão",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:25. A fonte repete mədr, terra, inclusive tu és terra; não foi introduzido pó por harmonização. ʾAswāk, espinhos, Leslau sok p.529/PDF581; ʾamekala, abrolho/planta espinhosa, p.24/PDF76, imagens abertas. A forma de brotar pode ter valor transitivo neste contexto; a terra é o sujeito inferido, não uma palavra nova de Deus no verso.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:26",
+      "geez": "ወገብረ ፡ ሎሙ ፡ አልባሰ ፡ ዘማእስ ፡ ወአልቦሶሙ ፡ ወፈነዎሙ ፡ እምገነተ ፡ ኤዶም ።",
+      "portugues": "E fez para eles roupas de pele, vestiu-os e os mandou embora do jardim de Edom.",
+      "nota_id": "J03-N26",
+      "nota_titulo": "Roupas de pele",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:26. Maʾs, pele, Leslau p.324/PDF376 aberto. Não há nome de espécie animal nem indicação de sacrifício para produzir as vestes. Mandou embora mantém fnw, diferente de fazer entrar.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:27",
+      "geez": "ወበይእቲ ፡ ዕለት ፡ እንዘ ፡ ይወፅእ ፡ እምገነተ ፡ ኤዶም ፡ ዐጠነ ፡ ለመዓዛ ፡ ሠናይ ፡ ዕጣነ ፡ ስሒነ ፡ ወቅንአተ ፡ ወማየ ፡ ልብን ፡ ወሰንበልተ ፡ በጽባሕ ፡ ምስለ ፡ ትንሣኤ ፡ ፀሐይ ፡ አመ ፡ ከደነ ፡ ኃፍረቶ ፡",
+      "portugues": "E naquele dia, ao sair do jardim de Edom, queimou incenso para bom aroma: incenso aromático, gálbano[?], estacte[?] e nardo, de manhã, com o levantar do sol, quando cobriu sua vergonha.",
+      "nota_id": "J03-N27",
+      "nota_titulo": "Quatro aromáticos",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:27. ʿAṭana, queimar incenso, p.76/PDF128; səḥin, incenso aromático, p.495/PDF547; qannaʾat, gálbano/óleo de mirra, p.434/PDF486; maya labn, estacte, p.376/PDF428; sanbalt, planta aromática/nardo, p.505/PDF557: Leslau, imagens abertas. Gálbano e estacte ficam [?] pela identificação botânica e material imprecisa; nardo também é denominação antiga, não espécie certificada. O inglês usa uma categoria mais ampla para o último termo; nardo segue a entrada ge’ez consultada, com esse limite. O sujeito de queimou é Adam pelo contexto da saída, não um sacerdote introduzido.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:28",
+      "geez": "ወበይእቲ ፡ ዕለት ፡ ተፈጸመ ፡ አፈ ፡ ኵሉ ፡ አራዊተ ፡ ወዘእንስሳ ፡ ወዘአዕዋፍ ፡ ወዘያንሶሱ ፡ ወዘይትሐወስ ፡ እምነቢብ ፡ እስመ ፡ ኵሎሙ ፡ ይትናገሩ ፡ ዝንቱ ፡ ምስለ ፡ ዝንቱ ፡ ከንፈረ ፡ አሐደ ፡ ወልሳነ ፡ አሐደ ።",
+      "portugues": "E naquele dia cessou a boca de todos os animais selvagens, dos animais domésticos, das aves, dos que se arrastam e dos que se movem, de falar; pois todos eles falavam uns com os outros, [com] um só lábio e uma só língua.",
+      "nota_id": "J03-N28",
+      "nota_titulo": "A boca deixou de falar",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:28. Tafaṣṣama significa chegar ao fim/cessar. Mantida boca coletiva cessou de falar, sem emendar para verbo semelhante de fechar ou calar. Um só lábio e uma só língua conserva a duplicação; o inglês torna o primeiro linguagem, opção mais interpretativa. Não há alegação científica sobre a fala de animais.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:29",
+      "geez": "ወፈነወ ፡ እምገነተ ፡ ኤዶም ፡ ኵሎ ፡ ዘሥጋ ፡ ዘሀሎ ፡ ውስተ ፡ ገነተ ፡ ኤዶም ፡ ወተዘርዉ ፡ ኵሉ ፡ ዘሥጋ ፡ በበ ፡ ዘመዶሙ ፡ ወበበ ፡ ፍጥረቶሙ ፡ ውስተ ፡ መካን ፡ ዘተፈጥረ ፡ ሎሙ ።",
+      "geez_recebido": "ወፈነወ ፡ እምገነተ ፡ ኤዶም ፡ ኵሎ ፡ ዘሥጋ ፡ ዘሀሎ ፡ ውስተ ፡ ነገተ ፡ ኤዶም ፡ ወተዘርዉ ፡ ኵሉ ፡ ዘሥጋ ፡ በበ ፡ ዘመዶሙ ፡ ወበበ ፡ ፍጥረቶሙ ፡ ውስተ ፡ መካን ፡ ዘተፈጥረ ፡ ሎሙ ።",
+      "portugues": "E mandou embora do jardim de Edom toda carne que estava no jardim de Edom. Toda carne se dispersou, cada qual segundo sua classe e sua natureza, para os lugares que foram criados para eles.",
+      "nota_id": "J03-N29",
+      "nota_titulo": "Jardim e dispersão",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:29. A fonte impressa p.21/PDF38 traz ganat, jardim, onde o HTML tem nagat. Retificado só no trabalho. Toda carne permanece a expressão coletiva; não se reduziu o verso a expulsão dos dois humanos, pois os animais também estão na base.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:30",
+      "geez": "ወለአዳም ፡ ባሕቲቱ ፡ ወሀቦ ፡ ይክድን ፡ ኃፍረቶ ፡ እምኵሉ ፡ አራዊት ፡ ወእንስሳ ።",
+      "portugues": "E somente a Adam, dentre todos os animais selvagens e domésticos, concedeu cobrir sua vergonha.",
+      "nota_id": "J03-N30",
+      "nota_titulo": "Concessão a Adam",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:30. Só a Adam, em distinção dos animais, concede-se cobrir a vergonha. Não se suprimiu a tensão com as roupas dadas ao casal em 3:26; o texto apresenta ambas as afirmações.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:31",
+      "geez": "በእንተዝ ፡ ተአዘዘ ፡ ውስተ ፡ ጽላት ፡ ላዕለ ፡ ኵሎሙ ፡ እለ ፡ ያአምሩ ፡ ፍትሐ ፡ ሕግ ፡ ይክድኑ ፡ ኀፍረቶሙ ፡ ወኢይትከሠቱ ፡ ከመ ፡ አሕዛብ ፡ ይትከሠቱ ።",
+      "portugues": "Por isso foi ordenado nas tábuas a todos os que conhecem a regra da lei que cubram sua vergonha e não se descubram como as nações se descobrem.",
+      "nota_id": "J03-N31",
+      "nota_titulo": "Cobrir a vergonha",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:31. Regra da lei traduz a construção de fətḥ. A comparação com as nações é do texto e não uma classificação inventada pelo tradutor. Não há no verso um nome de povo estrangeiro a completar.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:32",
+      "geez": "ወአመ ፡ ሠርቀ ፡ ወርኅ ፡ ራብዕ ፡ ወፅኡ ፡ አዳም ፡ ወብእሲቱ ፡ እምገነተ ፡ ኤዶም ፡ ወኀደሩ ፡ ውስተ ፡ ምድረ ፡ ኤልዳ ፡ ውስተ ፡ ምድረ ፡ ፍጥረቶሙ ፡",
+      "portugues": "E ao nascer do quarto mês[?], Adam e sua mulher saíram do jardim de Edom e habitaram na terra de Elda, na terra da criação deles.",
+      "nota_id": "J03-N32",
+      "nota_titulo": "Nascer do mês e Elda",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:32. Śrq com mês pode designar início do mês/lua nova; mantido nascer do mês[?], com a mesma dúvida do capítulo 1. Elda, ኤልዳ, é o nome da base. O apoio CSCO511 p.21/PDF58 discute hipóteses modernas de origem e a variante Edom; nenhuma delas foi tomada por etimologia demonstrada. Fonte para o nome: CSCO510 p.21/PDF38.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:33",
+      "geez": "ወሰመየ ፡ አዳም ፡ ስመ ፡ ብእሲቱ ፡ ሔዋ ፡",
+      "portugues": "E Adam chamou o nome de sua mulher Hewa (Eva).",
+      "nota_id": "J03-N33",
+      "nota_titulo": "Hewa",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:33. Proposta Hewa (Eva), ሔዋ, conforme este testemunho ge’ez, CSCO510 p.21/PDF38. Não se trocou pela reconstrução hebraica de outro corpus. O verso não explica o nome; não se acrescentou etimologia dentro do texto. Nome sem verbete ge’ez localizado, significado não fixado.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:34",
+      "geez": "ወኢኮኑ ፡ ምስለ ፡ ወልድ ፡ እስከ ፡ ቀዳሚ ፡ ኢዮቤልዉ ። ወእምድኅረ ፡ ዝንቱ ፡ አእመራ ፡",
+      "portugues": "E não estavam com filho até o primeiro jubileu[?]. Depois disso ele a conheceu.",
+      "nota_id": "J03-N34",
+      "nota_titulo": "Até o primeiro jubileu",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:34. A fonte usa até, não durante todo. O contexto sugere até o fim do primeiro jubileu, mas fim não foi introduzido como palavra conservada. Dúvida [?] fica aberta. Conheceu-a conserva o verbo que também pode expressar relação sexual; Leslau p.25/PDF77 efetivamente aberto no capítulo 2.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    },
+    {
+      "unidade": "3:35",
+      "geez": "ወውእቱሰ ፡ ይትጌበራ ፡ ለምድር ፡ በከመ ፡ ተምህረ ፡ በገነተ ፡ ኤዶም ።",
+      "portugues": "E ele cultivava a terra conforme fora ensinado no jardim de Edom.",
+      "nota_id": "J03-N35",
+      "nota_titulo": "Cultivar como foi ensinado",
+      "nota": "CSCO510 p.15-21/PDF32-38, 3:35. Yətgēbbara, gbr, trabalhar/cultivar, Leslau p.178/PDF230 aberto; taqanya de 3:9,15-16 é outra família com sentido contextual semelhante. Não se uniformizaram os originais, mas a equivalência portuguesa foi documentada. A forma passiva foi ensinado mantém o ensino anterior.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez CSCO510 p.15-21/PDF32-38, Ran HaCohen F35"
+    }
+  ],
+  "retificacoes_transcricao": [
+    {
+      "unidade": "3:8",
+      "recebido": "በሳብዕት ፡ ቀዳሚት ፡ አዳም",
+      "trabalho": "በሳብዕት ፡ ቀዳሚት ፡ ተፈጥረ ፡ አዳም",
+      "fonte": "CSCO510 p.16/PDF33, imagem aberta",
+      "motivo": "Verbo foi criado conservado no impresso, omitido na transcrição.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado."
+    },
+    {
+      "unidade": "3:15",
+      "recebido": "ወለወ ፡ አዳም",
+      "trabalho": "ሀለወ ፡ አዳም",
+      "fonte": "CSCO510 p.18/PDF35, imagem aberta",
+      "motivo": "Leitura esteve no impresso, em vez de sequência sem sentido no recebido.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado."
+    },
+    {
+      "unidade": "3:29",
+      "recebido": "ውስተ ፡ ነገተ",
+      "trabalho": "ውስተ ፡ ገነተ",
+      "fonte": "CSCO510 p.21/PDF38, imagem aberta",
+      "motivo": "Inversão de sinais no nome comum jardim.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado."
+    }
+  ],
+  "termos_glossario": "Propostas novas: Elda (ኤልዳ, nome geográfico) em 3:32 e Hewa (ሔዋ, Eva) em 3:33. Mantidas Edom e Adam. Sem etimologias fixadas para Elda/Hewa. Critérios lexicais de cultivar, costela, retorno, vergonha e aromáticos registrados no glossário, com páginas e limites."
+}

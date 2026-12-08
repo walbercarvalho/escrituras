@@ -385,3 +385,35 @@ Treze formas usadas no primeiro capítulo para avaliação de estilo. Transliter
 - ሥርዓት, śərʿat: ordenação em 1:5,10,14, distinta de ኪዳን, kidan, aliança em 1:10. Nenhuma substituição automática entre as famílias; N06,N11.
 - ሰላም, salam: paz em 1:15,29. Bem-estar/saúde é alternativa contextual em N30; não foi criada uma variação silenciosa.
 - መንፈስ, manfas, espírito, e ነፍስ, nafs, alma, foram distinguidos; Leslau p.389/PDF441. Não se deduz doutrina da etimologia.
+
+
+## Jubileus 2-3: propostas e escolhas de trabalho, 07/12/2026
+
+F36 aprova manter estilo e apresentação, não resolve etimologias nem as pendências. As quatro propostas abaixo preservam a tradição ge’ez e não substituem formas dos outros corpora.
+
+| Original | Língua | Transliteração de trabalho | Forma no texto | Sentido | Primeira ocorrência em Jubileus | Consulta e evidência |
+|---|---|---|---|---|---|---|
+| ኤዶም | ge’ez | ʾēdom | Edom (Éden) | jardim/região; sentido etimológico não fixado; não identificar automaticamente com outro Edom | 2:7 | CSCO510 p.9/PDF26; nome fora do escopo normal do Leslau, sem verbete próprio confirmado |
+| አዳም | ge’ez | ʾādām | Adam (Adão) | nome do primeiro humano; etimologia não fixada aqui | 2:23 | CSCO510 p.12/PDF29; Leslau p.7/PDF59, entrada nominal encontrada e aberta durante 3:20 |
+| ኤልዳ | ge’ez | ʾēldā | Elda | terra da criação do casal no relato, sem etimologia certa | 3:32 | CSCO510 p.21/PDF38; conjecturas modernas não tomadas por verbete comprovado |
+| ሔዋ | ge’ez | ḥēwā | Hewa (Eva) | nome da mulher de Adam, sem etimologia fixada no verso | 3:33 | CSCO510 p.21/PDF38; sem verbete próprio confirmado |
+
+Escolhas lexicais para consistência, com as imagens dos verbetes efetivamente abertas:
+- ፈጠረ/ፍጥረት, fṭr: criar/criação, Leslau p.171-172/PDF223-224; a acepção inventar não decide estes contextos.
+- ምጽናዓት, ṣnʿ: firmamento, p.559/PDF611. Não modernizar a cosmologia.
+- ክረምት: inverno/estação chuvosa, p.292/PDF344; መጸው: primavera/estação das flores, p.331/PDF383; ማእረር: colheita, p.39/PDF91; ሐጋይ: verão/estação seca, p.228/PDF280. Meses locais das definições não são datas do calendário brasileiro. Frio, qʷarr, p.443/PDF495; calor, mawq, p.375/PDF427.
+- ዐናብርት: criaturas marinhas, singular ʿanbar, baleia/monstro marinho, p.64/PDF116; sem espécie zoológica fixada.
+- ጠል: orvalho, p.591/PDF643; ምዕቃል: reservatório, p.67/PDF119.
+- አርእስት: cabeças/chefes, rʾs, p.458/PDF510; em 2:23 preservada a imagem cabeças, com referente em nota.
+- ቅዳሴ/ቅድሳት: santificação/santidades, qds, p.422/PDF474; as formas diferentes não foram todas uniformizadas no corpo.
+- አዳም em 3:20: agradável, adjetivo ʾaddām, separado do nome próprio, p.7/PDF59.
+- ገቦ: costela em 3:5, também lado/flanco, p.176/PDF228; osso, ʿaṣm, p.58/PDF110.
+- ይትቀነይ e ቅኔ: cultivar/trabalho, qny I, p.437/PDF489; não o gênero de poesia qny II. ይትጌበራ em 3:35: cultivar, gbr, p.178/PDF230; equivalência contextual de raízes diferentes.
+- ምግባእ: retorno [?] em 3:24, também lugar de retorno/refúgio, p.177/PDF229; não substituir automaticamente por desejo. Marido, mat, p.371/PDF423.
+- ግሠሠ e ለከፈ: tocar, raízes distintas gss e lkf, p.204/PDF256 e p.313/PDF365; equivalência contextual, sem fingir que são uma só palavra original.
+- ተምዐ: indignar-se, forma derivada da família mʿʿ, p.325/PDF377; corrige a raiz tmʿ suposta na análise inicial.
+- ጠቀበ: costurar, p.595/PDF647; ሞራእ: avental/faixa, p.356/PDF408; ማእስ: pele, p.324/PDF376.
+- ዐጠነ/ዕጣን: queimar incenso/incenso, p.76/PDF128; ስሒን: incenso aromático, p.495/PDF547; ቅንአት: gálbano [?]/óleo de mirra, p.434/PDF486; ማየ ልብን: estacte [?], p.376/PDF428; ሰንበልት: nardo/planta aromática, p.505/PDF557. Identificações botânicas antigas permanecem limitadas; não são certificação de espécie.
+- አርዌ ምድር: serpente da terra, expressão lexical, p.40/PDF92; não é um nome próprio demoníaco.
+
+A opção [neve][?] em 2:2 vem da citação grega antiga χιόνος, Epifânio, CSCO510 p.258/PDF275; Abbott-Smith χιών p.482/PDF496, imagem aberta. O ge’ez lê tudo. Esta escolha comparada está identificada no corpo e nas notas, não foi atribuída ao léxico ge’ez.

@@ -379,3 +379,8 @@ Localizadas 14 entradas principais de fragmentos hebraicos na Study Edition, sem
 - Inventário atual: 16 PDFs na pasta jubileus-diversos, mais o Schodde já existente; 17 PDFs com integridade registrada. Study Edition e transcrição ficam em registros próprios.
 - Primeira entrega: 05-traducao/jubileus/01-edicao-comparada/jubileus-01.md e jubileus-leitura.html. Prólogo e 29 versículos, 30 notas, dez dúvidas em dez versículos; treze propostas de nomes/títulos. Estado rascunho, ainda sem aprovação de estilo/filologia. Capítulos 2-50 não traduzidos.
 - As pendências antigas de ausência de léxico e texto crítico etíope de Jubileus foram atendidas. O restante do livro ainda exige transcrição/conferência por capítulo. Nenhuma fonte anterior movida, alterada ou excluída.
+
+
+## Jubileus: continuidade em 07/12/2026
+
+F36 autoriza manter a apresentação e continuar. Prólogo e capítulos 1-3 disponíveis em rascunho no [HTML local](05-traducao/jubileus/01-edicao-comparada/jubileus-leitura.html): 97 versículos e prólogo, 98 notas e 26 marcas [?] em 23 versículos. Quatro novas propostas onomásticas, dezessete no livro. Capítulos 4-6 com transcrição recebida, ainda sem português; etapa seguinte do lote 2-6. Capítulos 7-50, revisão futura, aprovação integral e balanço final pendentes. Nada foi movido ou excluído nesta continuidade.

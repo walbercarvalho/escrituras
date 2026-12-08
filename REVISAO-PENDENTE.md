@@ -485,3 +485,24 @@ Estado: rascunho comparado, sem aprovação; dúvidas reservadas à revisão fut
 | JUB-01-29 | 1:29 | Criação nova e correção do texto digital | [Jubileus N30](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n30) |
 
 As propostas onomásticas do glossário não equivalem a aprovação de pronúncia ou etimologia. Não houve implementação do sistema futuro de validação.
+
+
+## Jubileus 2-3, 07/12/2026
+
+São 16 marcas em treze versículos: oito marcas em sete versículos do capítulo 2 e oito em seis do capítulo 3. Original ge’ez integral, proposta portuguesa e motivo estão preservados nos índices [capítulo 2](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-02-pendencias.json) e [capítulo 3](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-03-pendencias.json), além das notas abaixo. A interpretação não foi validada pela conferência de estrutura.
+
+| Unidade | Motivo | Nota |
+|---|---|---|
+| 2:2 | Neve: opção de outro testemunho | [J02-N02](05-traducao/jubileus/01-edicao-comparada/jubileus-02.md#j02-n02) |
+| 2:7 | Edom e finalidade do jardim | [J02-N07](05-traducao/jubileus/01-edicao-comparada/jubileus-02.md#j02-n07) |
+| 2:23 | Cabeças desde Adam | [J02-N23](05-traducao/jubileus/01-edicao-comparada/jubileus-02.md#j02-n23) |
+| 2:24 | O grupo, a lei primeira e o testemunho | [J02-N24](05-traducao/jubileus/01-edicao-comparada/jubileus-02.md#j02-n24) |
+| 2:29 | Escopo da proibição e sexto dia | [J02-N29](05-traducao/jubileus/01-edicao-comparada/jubileus-02.md#j02-n29) |
+| 2:30 | Jubileu de jubileus | [J02-N30](05-traducao/jubileus/01-edicao-comparada/jubileus-02.md#j02-n30) |
+| 2:31 | Quem é abençoado | [J02-N31](05-traducao/jubileus/01-edicao-comparada/jubileus-02.md#j02-n31) |
+| 3:1 | Dias da segunda semana | [J03-N01](05-traducao/jubileus/01-edicao-comparada/jubileus-03.md#j03-n01) |
+| 3:6 | Trouxe a ela e foi retirada | [J03-N06](05-traducao/jubileus/01-edicao-comparada/jubileus-03.md#j03-n06) |
+| 3:24 | Teu retorno e governo do marido | [J03-N24](05-traducao/jubileus/01-edicao-comparada/jubileus-03.md#j03-n24) |
+| 3:27 | Quatro aromáticos | [J03-N27](05-traducao/jubileus/01-edicao-comparada/jubileus-03.md#j03-n27) |
+| 3:32 | Nascer do mês e Elda | [J03-N32](05-traducao/jubileus/01-edicao-comparada/jubileus-03.md#j03-n32) |
+| 3:34 | Até o primeiro jubileu | [J03-N34](05-traducao/jubileus/01-edicao-comparada/jubileus-03.md#j03-n34) |

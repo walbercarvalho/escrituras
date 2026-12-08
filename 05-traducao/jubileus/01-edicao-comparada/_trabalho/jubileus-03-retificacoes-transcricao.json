@@ -1,0 +1,26 @@
+[
+  {
+    "unidade": "3:8",
+    "recebido": "በሳብዕት ፡ ቀዳሚት ፡ አዳም",
+    "trabalho": "በሳብዕት ፡ ቀዳሚት ፡ ተፈጥረ ፡ አዳም",
+    "fonte": "CSCO510 p.16/PDF33, imagem aberta",
+    "motivo": "Verbo foi criado conservado no impresso, omitido na transcrição.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado."
+  },
+  {
+    "unidade": "3:15",
+    "recebido": "ወለወ ፡ አዳም",
+    "trabalho": "ሀለወ ፡ አዳም",
+    "fonte": "CSCO510 p.18/PDF35, imagem aberta",
+    "motivo": "Leitura esteve no impresso, em vez de sequência sem sentido no recebido.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado."
+  },
+  {
+    "unidade": "3:29",
+    "recebido": "ውስተ ፡ ነገተ",
+    "trabalho": "ውስተ ፡ ገነተ",
+    "fonte": "CSCO510 p.21/PDF38, imagem aberta",
+    "motivo": "Inversão de sinais no nome comum jardim.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado."
+  }
+]

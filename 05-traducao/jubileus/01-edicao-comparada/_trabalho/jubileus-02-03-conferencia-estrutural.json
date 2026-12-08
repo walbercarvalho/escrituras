@@ -1,0 +1,22 @@
+{
+  "data": "07/12/2026",
+  "capitulos": [
+    1,
+    2,
+    3
+  ],
+  "versiculos": 97,
+  "prologos": 1,
+  "notas": 98,
+  "marcas_duvida": 26,
+  "versiculos_com_duvida": 23,
+  "novas_fontes_com_hash_conferido": 10,
+  "igualdade_html_dados_markdown": true,
+  "ancoras_e_links": true,
+  "retificacoes_de_2_3_explicadas": true,
+  "indices_pendentes_completos": true,
+  "utf8_sem_substituicao_ou_travessao": true,
+  "limite": "Conferência técnica de arquivos; não é validação filológica de interpretações.",
+  "destaques_duvida": 26,
+  "visual": "Captura da abertura mostra navegação 1-3, contagens, ge’ez legível e português abaixo. Captura com âncora 3 ficou vazia; não considerada inspeção de 3."
+}

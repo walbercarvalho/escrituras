@@ -281,3 +281,20 @@ Nenhuma fonte foi alterada ou baixada. Nenhuma consulta a verbete ge'ez, anális
 | Capítulos 2-50 e balanço final | Pendentes | Nenhum capítulo seguinte traduzido; livro em andamento |
 
 Arquivos em 05-traducao/jubileus/01-edicao-comparada/. O estado rascunho não significa aprovação filológica nem colação exaustiva de todos os manuscritos. Preservadas as dúvidas da F28.
+
+
+## Jubileus: continuidade autorizada e capítulos 2-3, 07/12/2026
+
+F36: Walber escolheu A, manter o estilo e continuar; não é aprovação filológica. Lote adotado 2-6, em andamento.
+
+| Tarefa | Estado | Evidência |
+|---|---|---|
+| Fontes 2-6 | Recebidas | 171 versículos distintos; 5:27 tem prefixo duplicado, preservado no recebido e retirado do trabalho |
+| Capítulo 2 | Rascunho conferido com limites | 33 versículos, 33 notas, oito [?] em sete versículos; duas retificações da transcrição |
+| Capítulo 3 | Rascunho conferido com limites | 35 versículos, 35 notas, oito [?] em seis versículos; três retificações da transcrição |
+| HTML | Atualizado para 1-3 | 97 versículos e prólogo, 98 notas, 26 [?] em 23 versículos |
+| Glossário | Atualizado | Quatro novas propostas de nomes, total dezessete em Jubileus; escolhas lexicais com páginas |
+| Capítulos 4-6 | Pendentes de análise/tradução/conferência | Fontes recebidas; ainda sem português |
+| Capítulos 7-50 e balanço | Pendentes | Livro em andamento; revisão futura e aprovação integral pendentes |
+
+As indicações anteriores de parada por estilo são históricas e foram superadas pela F36. As pendências filológicas continuam abertas.
