@@ -298,3 +298,8 @@ F36: Walber escolheu A, manter o estilo e continuar; não é aprovação filoló
 | Capítulos 7-50 e balanço | Pendentes | Livro em andamento; revisão futura e aprovação integral pendentes |
 
 As indicações anteriores de parada por estilo são históricas e foram superadas pela F36. As pendências filológicas continuam abertas.
+
+
+## Jubileus 4, 07/12/2026
+
+Capítulos 1-4 em rascunho: 130 versículos e prólogo, 131 notas, 41 marcas [?] em 37 versículos. Capítulo 4: 33 versículos e 33 notas, quinze [?] em catorze versículos; dezoito registros de ajuste em onze versículos, incluindo correção de uma primeira transcrição manual do agente. Trinta e três novas propostas de nomes/termos, cinquenta no livro. HTML atualizado. No lote 2-6, 101 de 171 versículos com português; 5-6 ainda pendentes de análise/tradução/conferência. Revisão futura, aprovação integral, capítulos 7-50 e balanço final pendentes.

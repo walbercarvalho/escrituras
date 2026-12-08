@@ -506,3 +506,25 @@ São 16 marcas em treze versículos: oito marcas em sete versículos do capítul
 | 3:27 | Quatro aromáticos | [J03-N27](05-traducao/jubileus/01-edicao-comparada/jubileus-03.md#j03-n27) |
 | 3:32 | Nascer do mês e Elda | [J03-N32](05-traducao/jubileus/01-edicao-comparada/jubileus-03.md#j03-n32) |
 | 3:34 | Até o primeiro jubileu | [J03-N34](05-traducao/jubileus/01-edicao-comparada/jubileus-03.md#j03-n34) |
+
+
+## Jubileus 4, 07/12/2026
+
+Quinze marcas [?] em catorze versículos. Original integral, português, motivo e nota no [índice de 4](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-04-pendencias.json). Propostas onomásticas no glossário continuam pendentes; não se declarou o texto validado.
+
+| Unidade | Motivo | Nota |
+|---|---|---|
+| 4:2 | Deslocamento e aceitamos | [J04-N02](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n02) |
+| 4:4 | Duração, não fugitivo | [J04-N04](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n04) |
+| 4:7 | Luto e Set | [J04-N07](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n07) |
+| 4:15 | Irmã do pai e Teguhan | [J04-N15](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n15) |
+| 4:16 | Baraka e a data | [J04-N16](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n16) |
+| 4:18 | Semana no singular | [J04-N18](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n18) |
+| 4:21 | Seis jubileus de anos | [J04-N21](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n21) |
+| 4:23 | Retirado e mundo | [J04-N23](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n23) |
+| 4:25 | Qetr e incenso | [J04-N25](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n25) |
+| 4:26 | Aurora ou Oriente | [J04-N26](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n26) |
+| 4:27 | Ano daquele ano | [J04-N27](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n27) |
+| 4:29 | Primeiro sepultado | [J04-N29](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n29) |
+| 4:31 | Um ou mesmo ano | [J04-N31](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n31) |
+| 4:33 | Emzara e parentesco | [J04-N33](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n33) |

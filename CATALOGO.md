@@ -384,3 +384,6 @@ Localizadas 14 entradas principais de fragmentos hebraicos na Study Edition, sem
 ## Jubileus: continuidade em 07/12/2026
 
 F36 autoriza manter a apresentação e continuar. Prólogo e capítulos 1-3 disponíveis em rascunho no [HTML local](05-traducao/jubileus/01-edicao-comparada/jubileus-leitura.html): 97 versículos e prólogo, 98 notas e 26 marcas [?] em 23 versículos. Quatro novas propostas onomásticas, dezessete no livro. Capítulos 4-6 com transcrição recebida, ainda sem português; etapa seguinte do lote 2-6. Capítulos 7-50, revisão futura, aprovação integral e balanço final pendentes. Nada foi movido ou excluído nesta continuidade.
+
+
+Atualização de Jubileus em 07/12/2026, capítulo 4: [HTML de 1-4](05-traducao/jubileus/01-edicao-comparada/jubileus-leitura.html), 130 versículos mais prólogo, 131 notas e 41 [?] em 37 versículos; cinquenta propostas de nomes/termos. Capítulos 5-6 com fonte recebida, ainda sem português. Livro em rascunho, sem aprovação filológica final.

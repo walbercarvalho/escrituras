@@ -1,0 +1,184 @@
+{
+  "capitulo": 4,
+  "data": "07/12/2026",
+  "estado": "primeiro rascunho anterior ao apoio sistemático, com exposição declarada",
+  "limite": "Houve exposição incidental a trechos curtos do apoio de 4:5,9,17 na localização do capítulo 3. A nota e o corpo de 4:4 foram consultados antes deste português para diagnosticar o termo duração, depois de abrir o léxico, conforme declarado na análise. Original de trabalho corrigido contra CSCO510, 17 registros em onze versos.",
+  "registros": [
+    {
+      "unidade": "4:1",
+      "geez": "ወበሣልስ ፡ ሱባዔ ፡ በካልእ ፡ ኢዮቤልዉ ፡ ወለደቶ ፡ ለቃየን ፡ ወበራብዕ ፡ ወለደቶ ፡ ለአቤል ። ወበኃምስ ፡ ወለደታ ፡ ለአዋን ፡ ወለቱ ።",
+      "portugues": "E na terceira semana [de anos] do segundo jubileu ela deu à luz Qayen (Caim) para ele; na quarta, deu à luz Abel; e na quinta, deu à luz Awan, sua filha."
+    },
+    {
+      "unidade": "4:2",
+      "geez": "ወበቀዳሚሁ ፡ ለኢዮቤልዉ ፡ ሣልስ ፡ ቀተሎ ፡ ቃየን ፡ ለአቤል ፡ እስመ ፡ ተወክፈ ፡ እምእደሁ ፡ ቍርባኖ ፡ ወእምእደ ፡ ቃየን ፡ ኢተወክፈ ።",
+      "geez_recebido": "ወበቀዳሚሁ ፡ ለኢዮቤልዉ ፡ ሣልስ ፡ ቀተሎ ፡ ቃየን ፡ ወልደ ፡ በታስዕ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ቀዳሚ ፡ በሣልስ ፡ ዓመት ፡ በሱባዔሁ ፡ ለዝ ፡ ወጸውዐ ፡ ስሞ ፡ መላልኤል ።",
+      "portugues": "E no primeiro [período] do terceiro jubileu[?], Qayen matou Abel, pois [ele] aceitou de sua mão a oferta dele, mas da mão de Qayen não aceitou."
+    },
+    {
+      "unidade": "4:3",
+      "geez": "ወቀተሎ ፡ በገዳም ፡ ወጸርኀ ፡ ደሙ ፡ እምድር ፡ ውስተ ፡ ሰማይ ፡ እንዘ ፡ ይበኪ ፡ በእንተ ፡ ዘተቀትለ ።",
+      "geez_recebido": "ወቀተሎ ፡ በገዳም ፡ ወጸርኀ ፡ ደሙ ፡ እምድር ፡ ውስተ ፡ ሰማይ ፡ እንዘ ፡ ይበኪ ፡ በአንተ ፡ ዘተቀትለ ።",
+      "portugues": "E o matou no campo, e seu sangue gritou da terra ao céu, chorando porque fora morto."
+    },
+    {
+      "unidade": "4:4",
+      "geez": "ወዘለፎ ፡ እግዚአብሔር ፡ ለቃየን ፡ በእንተ ፡ አቤል ፡ በእንተ ፡ ዘቀተሎ ፡ ወገብረ ፡ ሎቱ ፡ ኑኅ ፡ ዲበ ፡ ምድር ፡ በእንተ ፡ ደመ ፡ እኁሁ ፡ ወረገሞ ፡ በዲበ ፡ ምድር ።",
+      "geez_recebido": "ወዘለፎ ፡ እግዚአብሔር ፡ ለቃየን ፡ በእንተ ፡ አቤል ፡ በእንተ ፡ ዘቀተሎ ፡ ወገብረ ፡ ሎቱ ፡ ኑኅ ፡ ዲበ ፡ ምድር ፡ በእንተ ፡ ደመ ፡ እፓኑሁ ፡ ወረገሞ ፡ በዲበ ፡ ምድር ።",
+      "portugues": "E Egziabher (Deus) censurou Qayen por causa de Abel, porque o matou; concedeu-lhe prolongamento [de vida] sobre a terra[?], por causa do sangue de seu irmão, e o amaldiçoou sobre a terra."
+    },
+    {
+      "unidade": "4:5",
+      "geez": "በእንተ ፡ ዝንቱ ፡ ተጽሕፈ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ፡ ርጉም ፡ ዘይዘብጥ ፡ ካልኦ ፡ በእከይ ፡ ወይቤሉ ፡ ኵሎሙ ፡ እለ ፡ ርእዩ ፡ ይኩን ፡ ወሰብእ ፡ ዘርእየ ፡ ወኢነገረ ፡ ይኩን ፡ ርጉመ ፡ ከማሁ ።",
+      "geez_recebido": "በእንተ ፡ ዝንቱ ፡ ተጽሕፈ ፡ ውስተ ፡ ጽሳተ ፡ ሰማይ ፡ ርጉም ፡ ዘይዘብጥ ፡ ካልኦ ፡ በእከይ ፡ ወይቤሉ ፡ ኵሎሙ ፡ እለ ፡ ርእዩ ፡ ይኩን ፡ ወሰብእ ፡ ዘርእየ ፡ ወኢነ ፡ ገረ ፡ ይኩን ፡ ርጉመ ፡ ከማሁ ።",
+      "portugues": "Por isso está escrito nas tábuas do céu: “Amaldiçoado [seja] quem golpeia seu próximo com maldade”. Todos os que viram digam: “Assim seja”. E o ser humano que viu e não contou seja amaldiçoado como ele."
+    },
+    {
+      "unidade": "4:6",
+      "geez": "በእንተዝ ፡ ንሕነ ፡ ናየድዕ ፡ መጺአነ ፡ ቅድመ ፡ እግዚአብሔር ፡ አምላክነ ፡ ኵሎ ፡ ኃጢአተ ፡ ዘይከውን ፡ ውስተ ፡ ሰማይ ፡ ወምድር ፡ ወዘበብርሃን ፡ ወዘበጽልመት ፡ ወዘበኵሉ ።",
+      "geez_recebido": "በእንተዝ ፡ ንሕነ ፡ ናየድዕ ፡ መጺአነ ፡ ቅድመ ፡ እግዚአብሔር ፡ አምሳክነ ፡ ዙሎ ፡ ኃጢአተ ፡ ዘይከውን ፡ ውስተ ፡ ሰማይ ፡ ወምድር ፡ ወዘበብርሃን ፡ ወዘበጽልመት ፡ ወዘበዙሉ ።",
+      "portugues": "Por isso nós damos a conhecer, ao comparecermos diante de Egziabher, nosso Amlak (Deus), todo pecado que acontece no céu e na terra, o que [acontece] na luz, na escuridão e em tudo."
+    },
+    {
+      "unidade": "4:7",
+      "geez": "ወሀለዉ ፡ አዳም ፡ ወብእሲቱ ፡ እንዘ ፡ ይሳሕዉ ፡ በእንተ ፡ አቤል ፡ አርባዕተ ፡ ሱባዔ ፡ ዓመት ። ወበራብዕ ፡ ዓመት ፡ ዘሱባዔ ፡ ኃምስ ፡ ተፈሥሑ ። ወአእመራ ፡ ዳግመ ፡ ለብእሲቱ ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ ወሰመዮ ፡ ስሞ ፡ ሴት ፡ እስመ ፡ ይቤ ፡ አንሥአ ፡ ለነ ፡ እግዚአብሔር ፡ ዘርአ ፡ ውስተ ፡ ምድር ፡ ካልአ ፡ ህየንተ ፡ አቤል ፡ እስመ ፡ ቀተሎ ፡ ቃየን ።",
+      "portugues": "E Adam e sua mulher ficaram consumindo-se [de pesar][?] por Abel durante quatro semanas de anos. No quarto ano da quinta semana alegraram-se. Ele conheceu novamente sua mulher, e ela lhe deu à luz um filho. Chamou seu nome Set (Sete), pois disse: “Egziabher levantou para nós outra semente na terra em lugar de Abel, pois Qayen o matou”."
+    },
+    {
+      "unidade": "4:8",
+      "geez": "በሱባዔ ፡ ሳድስ ፡ ወለዳ ፡ ለአዙራ ፡ ወለቱ ።",
+      "portugues": "Na sexta semana [de anos], gerou Azura, sua filha."
+    },
+    {
+      "unidade": "4:9",
+      "geez": "ወነሥአ ፡ ቃየን ፡ ለአዋን ፡ እኅቱ ፡ ሎቱ ፡ ብእሲተ ፡ ወወለደት ፡ ሎቱ ፡ ሄኖኅሃ ፡ በፍጸሚ ፡ ራብዕ ፡ ኢዮቤልዉ ። ወበአሐዱ ፡ ዓመት ፡ ዘሱባዔ ፡ ቀዳሚ ፡ ኃምስ ፡ ኢዮቤልዉ ፡ ተሐንጹ ፡ አብያት ፡ ውስተ ፡ ምድር ፡ ወሐነጸ ፡ ቃየን ፡ ሀገረ ፡ ወሰመያ ፡ ስማ ፡ በስመ ፡ ወልዱ ፡ ሄኖኅ ።",
+      "geez_recebido": "ወነሥአ ፡ ቃየን ፡ ለአዋን ፡ እኅቱ ፡ ሎቱ ፡ ብእሲተ ፡ ወወለደት ፡ ሎቱ ፡ ኡኖኅሃ ፡ በፍጸሚ ፡ ራብዕ ፡ ኢዮቤልዉ ። ወበአሐዱ ፡ ዓመት ፡ ዘሱባዔ ፡ ቀዳሚ ፡ ኃምስ ፡ ኢዮቤልዉ ፡ ተሐንጹ ፡ አብያት ፡ ውስተ ፡ ምድር ፡ ወሐነጸ ፡ ቃየን ፡ ሀገረ ፡ ወሰመያ ፡ ስማ ፡ በስመ ፡ ወልዱ ፡ ኡኖኅ ።",
+      "portugues": "E Qayen tomou Awan, sua irmã, por mulher para si, e ela lhe deu à luz Henoh (Enoque), ao fim do quarto jubileu. No primeiro ano da primeira semana do quinto jubileu foram edificadas casas na terra. Qayen edificou uma cidade e chamou seu nome pelo nome de seu filho Henoh."
+    },
+    {
+      "unidade": "4:10",
+      "geez": "ወአዳም ፡ አእመራ ፡ ለሔዋ ፡ ብእሲቱ ፡ ወወለደት ፡ ዓዲ ፡ ተስዓተ ፡ ደቂቀ ።",
+      "portugues": "E Adam conheceu Hewa, sua mulher, e ela deu à luz ainda nove filhos."
+    },
+    {
+      "unidade": "4:11",
+      "geez": "ወበሱባዔ ፡ ኃምስ ፡ ዘኃምስ ፡ ኢዮቤልዉ ፡ ነሥአ ፡ ሴት ፡ ለአዙራ ፡ እኅቱ ፡ ሎቱ ፡ ብእሲተ ፡ ወበራብዑ ፡ ሎቱ ፡ ወለደት ፡ ሎቱ ፡ ሄኖስሃ ፡",
+      "geez_recebido": "ወበሱባዔ ፡ ኃምስ ፡ ዘኃምስ ፡ ኢዮቤልዉ ፡ ነሠአ ፡ ሴት ፡ ለአዙራ ፡ እኅቱ ፡ ሎቱ ፡ ብእሲተ ፡ ወበራብዑ ፡ ሎቱ ፡ ወለደት ፡ ሎቱ ፡ ሄኖስሃ ፡",
+      "portugues": "E na quinta semana do quinto jubileu Set tomou Azura, sua irmã, por mulher para si. No quarto [ano] dela, ela lhe deu à luz Henos (Enos)."
+    },
+    {
+      "unidade": "4:12",
+      "geez": "ውእቱ ፡ ቀዳሚ ፡ ጸውዖ ፡ ስመ ፡ እግዚአብሔር ፡ በዲበ ፡ ምድር ።",
+      "portugues": "Ele [foi] o primeiro a invocar o nome de Egziabher sobre a terra."
+    },
+    {
+      "unidade": "4:13",
+      "geez": "ወበሳብዕ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ሣልስ ፡ ነሥአ ፡ ሄኖስ ፡ ኖአምሃ ፡ እኅቶ ፡ ሎቱ ፡ ብእሲተ ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በሣልስ ፡ ዓመት ፡ ዘኃምስ ፡ ሱባዔ ፡ ወሰመዮ ፡ ስሞ ፡ ቃይናን ።",
+      "geez_recebido": "ወበሳብዕ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ሣልስ ፡ ነሥአ ፡ ኡኖስ ፡ ኖአምሃ ፡ እኅቶ ፡ ሎቱ ፡ ብእሲተ ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በሣልስ ፡ ዓመት ፡ ዘኃምስ ፡ ሱባዔ ፡ ወሰመዮ ፡ ስሞ ፡ ቃይ ፡ ናን ።",
+      "portugues": "E no sétimo jubileu, na terceira semana, Henos tomou Noam, sua irmã, por mulher para si. Ela lhe deu à luz um filho no terceiro ano da quinta semana, e ele chamou seu nome Qaynan (Cainã)."
+    },
+    {
+      "unidade": "4:14",
+      "geez": "ወበፍጸሜ ፡ ሳምን ፡ ኢዮቤልዉ ፡ ነሥአ ፡ ሎቱ ፡ ቃይናን ፡ ብእሲተ ፡ ሙአሌሊትሃ ፡ እኅቶ ፡ ሎቱ ፡ ብእሲተ ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በታስዕ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ቀዳሚ ፡ በሣልስ ፡ ዓመት ፡ በሱባዔሁ ፡ ለዝ ፡ ወጸውዐ ፡ ስሞ ፡ መላልኤል ።",
+      "geez_recebido": "ወበፍጸሜ ፡ ሳምን ፡ ኢዮቤልዉ ፡ ነሥአ ፡ ሎቱ ፡ ቃይናን ፡ ብእሲተ ፡ ሙአሌሊትሃ ፡ እኅቶ ፡ ሎቱ ፡ ብእሲተ ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በታስዕ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ቀዳሚ ፡ በሣልስ ፡ ዓመት ፡ በሱባዔሁ ፡ ለዝ ፡ ወጸውዐ ፡ ስሞ ፡ መሳልኡል ።",
+      "portugues": "E ao fim do oitavo jubileu Qaynan tomou para si uma mulher, Mualelit, sua irmã, por mulher para si. Ela lhe deu à luz um filho no nono jubileu, na primeira semana, no terceiro ano dessa semana; chamou seu nome Melalel (Maalalel)."
+    },
+    {
+      "unidade": "4:15",
+      "geez": "ወበካልእ ፡ ሱባዔ ፡ ዘዓሥር ፡ ኢዮቤልዉ ፡ ነሥአ ፡ ሎቱ ፡ መላልኤል ፡ ብእሲተ ፡ ዲናሃ ፡ ወለተ ፡ በራክኤል ፡ ወለተ ፡ እኅተ ፡ አቡሁ ፡ ሎቱ ፡ ብእሲተ ። ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በሱባዔ ፡ ሣልስ ፡ በሳድስ ፡ ዓመቱ ፡ ወጸውዐ ፡ ስሞ ፡ ያሬድሃ ፡ እስመ ፡ በመዋዕሊሁ ፡ ወረዱ ፡ መላእክተ ፡ እግዚአብሔር ፡ ውስተ ፡ ምድር ፡ እለ ፡ ተሰምዩ ፡ ትጉሃነ ፡ ከመ ፡ ይምሀርዎሙ ፡ ለደቂቀ ፡ እጓለ ፡ እመሕያው ፡ ወይገብሩ ፡ ፍትሐ ፡ ወርትዐ ፡ በዲበ ፡ ምድር ።",
+      "portugues": "E na segunda semana do décimo jubileu Melalel tomou para si uma mulher, Dina, filha de Barakel, filha da irmã de seu pai, por mulher para si. Ela lhe deu à luz um filho na terceira semana, no sexto ano dela; chamou seu nome Yared (Jarede), pois nos seus dias desceram à terra os anjos de Egziabher chamados Teguhan (Vigilantes), para ensinarem os filhos dos humanos e fazerem juízo e retidão sobre a terra[?]."
+    },
+    {
+      "unidade": "4:16",
+      "geez": "ወበዓሥር ፡ ወአሐዱ ፡ ኢዮቤልዉ ፡ ነሥአ ፡ ሎቱ ፡ ያሬድ ፡ ብእሲተ ፡ ወስማ ፡ ባረከ ፡ ወለተ ፡ ራሱእያል ፡ ወለተ ፡ እኅተ ፡ አቡሁ ፡ ሎቱ ፡ ብእሲተ ፡ በሱባዔ ፡ ራብዕ ፡ ዘኢዮቤልዉ ፡ ዝንቱ ። ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በሱባዔ ፡ ኃምስ ፡ በራብዕ ፡ ዓመት ፡ ዘኢዮቤልዉ ፡ ወጸውዐ ፡ ስሞ ፡ ሄኖክ ።",
+      "portugues": "E no décimo primeiro jubileu Yared tomou para si uma mulher, e seu nome [era] Baraka, filha de Rasueyal, filha da irmã de seu pai, por mulher para si, na quarta semana deste jubileu. Ela lhe deu à luz um filho na quinta semana, no quarto ano do jubileu[?]; chamou seu nome Henok (Enoque)."
+    },
+    {
+      "unidade": "4:17",
+      "geez": "ውእቱ ፡ ቀዳሚ ፡ ተምህረ ፡ መጽሐፈ ፡ ወትምህርተ ፡ ወጥበበ ፡ እምእጓለ ፡ እመሕያው ፡ እምእለ ፡ ተወልዱ ፡ ዲበ ፡ ምድር ። ወዘጸሐፈ ፡ ተአምረ ፡ ሰማይ ፡ በከመ ፡ ሥረዓተ ፡ አውራኂሆሙ ፡ ውስተ ፡ መጽሐፍ ። ከመ ፡ ያእምሩ ፡ እጓለ ፡ እመሕያው ፡ ጊዜ ፡ ዓመታት ፡ በከመ ፡ ሥርዐታቲሆሙ ፡ ለለ ፡ ወርኆሙ ።",
+      "portugues": "Ele [foi] o primeiro dentre os humanos nascidos sobre a terra a aprender escrita, instrução e sabedoria. Escreveu os sinais do céu, segundo a ordenação de seus meses, em um livro, para que os humanos conhecessem os tempos dos anos segundo as ordenações de cada um de seus meses."
+    },
+    {
+      "unidade": "4:18",
+      "geez": "ውእቱ ፡ ቀዳሚ ፡ ጸሐፈ ፡ ስምዐ ፡ ወአስምዐ ፡ ለደቂቀ ፡ እጓለ ፡ እመሕያው ፡ ውስተ ፡ ትውልደ ፡ ምድር ፡ ወሱባዔሆሙ ፡ ለኢዮቤልዉሳት ፡ ነገረ ፡ ወመዋዕለ ፡ ዓመታት ፡ አይድዐ ፡ ወአውራኃተ ፡ ሠርዐ ፡ ወሰንበታተ ፡ ዓመታት ፡ ነገረ ፡ በከመ ፡ አይዳዕናሁ ፡",
+      "geez_recebido": "ውእቱ ፡ ቀዳሚ ፡ ጸሐፈ ፡ እምዐ ፡ ወአስምዐ ፡ ለደቂቀ ፡ እጓለ ፡ እመሕያው ፡ ውስተ ፡ ትዝምደ ፡ ምድር ፡ ወሱባዔሆሙ ፡ ለኢዮቤልዉሳት ፡ ነገረ ፡ ወመዋዕለ ፡ ዓመታት ፡ አይድዐ ፡ ወአውራኃተ ፡ ሠርዐ ፡ ወሰንበታተ ፡ ዓመታት ፡ ነገረ ፡ በከመ ፡ አይዳዕናሁ ፡",
+      "portugues": "Ele primeiro escreveu um testemunho e deu testemunho aos filhos dos humanos durante as gerações da terra. Relatou as semanas de seus jubileus, fez conhecer os dias dos anos, ordenou os meses e relatou os sábados de anos, conforme nós lhe fizemos conhecer."
+    },
+    {
+      "unidade": "4:19",
+      "geez": "ወዘኮነ ፡ ወዘይከውን ፡ ርእየ ፡ በራእየ ፡ ንዋሙ ፡ ዘከመ ፡ ይከውን ፡ ዲበ ፡ ደቂቀ ፡ እጓለ ፡ እመሕያው ፡ በትውልዶሙ ፡ እስከ ፡ አመ ፡ ዕለተ ፡ ደይን ፡ ኵሎ ፡ ርእየ ፡ ወአእመረ ። ወጸሐፎ ፡ ስምዐ ፡ ወአንበሮ ፡ ዲበ ፡ ምድር ፡ ላዕለ ፡ ኵሉ ፡ ደቂቀ ፡ እጓለ ፡ እመሕያው ፡ ወለትውልዶሙ ።",
+      "portugues": "E viu o que aconteceu e o que acontecerá em uma visão de seu sono: o que acontecerá aos filhos dos humanos por suas gerações até o dia do juízo. Tudo viu e conheceu; escreveu-o [como] testemunho e o pôs sobre a terra, contra todos os filhos dos humanos e para suas gerações."
+    },
+    {
+      "unidade": "4:20",
+      "geez": "ወበዐሠርቱ ፡ ወክልኤቱ ፡ ኢዮቤልዉ ፡ በሳብዕ ፡ ሱባዔሁ ፡ ሎቱ ፡ ነሥአ ፡ ሎቱ ፡ ብእሲተ ፡ ወስማ ፡ እድኒ ፡ ወለተ ፡ ዳንኤል ፡ ወለተ ፡ እኅተ ፡ አቡሁ ፡ ሎቱ ፡ ብእሲተ ። ወበሳድስ ፡ ዓመት ፡ ለሱባዔሁ ፡ ለዝ ፡ ወለደት ፡ ሎቱ ፡ ወልደ ፡ ወጸውዐ ፡ ስሞ ፡ ማቱሳላ ።",
+      "geez_recebido": "ወበዐሠርቱ ፡ ወክልኤቱ ፡ ኢዮበቤልዉ ፡ በሳብዕ ፡ ሱባዔሁ ፡ ሎቱ ፡ ነሥአ ፡ ሎቱ ፡ ብእኢተ ፡ ወስማ ፡ እድኒ ፡ ወለተ ፡ ዳንኤል ፡ ወለተ ፡ እኅተ ፡ አቡሁ ፡ ሎቱ ፡ ብእሲተ ። ወበሳድስ ፡ ዓመት ፡ ለሱባዔሁ ፡ ለዝ ፡ ወለደት ፡ ሎቱ ፡ ወልደ ፡ ወጸውዐ ፡ ስሞ ፡ ማቱሳላ ።",
+      "portugues": "E no décimo segundo jubileu, na sétima semana dele, tomou para si uma mulher, e seu nome [era] Edni, filha de Danel (Daniel), filha da irmã de seu pai, por mulher para si. No sexto ano dessa semana ela lhe deu à luz um filho, e chamou seu nome Matusala (Matusalém)."
+    },
+    {
+      "unidade": "4:21",
+      "geez": "ወሀሎ ፡ እንከ ፡ ምስለ ፡ መላእክተ ፡ አምላክ ፡ ስድስተ ፡ ዘኢዮቤልዉሳት ፡ ዓመታተ ። ወአርአይዎ ፡ ኵሎ ፡ ዘውስተ ፡ ምድር ፡ ወዘበሰማያት ፡ ስልጣኖ ፡ ለፀሐይ ፡ ወጸሐፈ ፡ ኵሎ ፡",
+      "portugues": "E então permaneceu com os anjos de Amlak seis jubileus de anos. Mostraram-lhe tudo o que [há] na terra e nos céus, o domínio do sol, e escreveu tudo."
+    },
+    {
+      "unidade": "4:22",
+      "geez": "ወአስምዐ ፡ ለትጉሃን ፡ ለእለ ፡ አበሱ ፡ ምስለ ፡ አዋልደ ፡ ሰብእ ። እስመ ፡ አኀዙ ፡ እሉ ፡ ይደመሩ ፡ ከመ ፡ ይርኰሱ ፡ ምስለ ፡ አዋልደ ፡ ምድር ፡ ወአስምዐ ፡ ሄኖክ ፡ ላዕለ ፡ ኵሎሙ ።",
+      "portugues": "E deu testemunho aos Teguhan que pecaram com as filhas dos seres humanos, pois eles começaram a unir-se para se tornarem impuros com as filhas da terra. Henok deu testemunho contra todos eles."
+    },
+    {
+      "unidade": "4:23",
+      "geez": "ወተንሥአ ፡ እማእከለ ፡ ደቂቀ ፡ እጓለ ፡ እመሕያው ፡ ወወሰድናሁ ፡ ውስተ ፡ ገነተ ፡ ኤዶም ፡ ለዕበይ ፡ ወለክብር ። ወናሁ ፡ ውእቱ ፡ በህየ ፡ ይጽሕፍ ፡ ደይነ ፡ ወኵነኔ ፡ ዓለም ፡ ወኵሉ ፡ እከዮሙ ፡ ለደቂቀ ፡ እጓለ ፡ እመሕያው ።",
+      "portugues": "E foi retirado[?] dentre os filhos dos humanos, e nós o levamos ao jardim de Edom, para grandeza e honra. Eis que ele ali escreve o juízo e o julgamento do mundo e toda a maldade dos filhos dos humanos."
+    },
+    {
+      "unidade": "4:24",
+      "geez": "ወበእንቲአሁ ፡ ኢመጽአ ፡ ማየ ፡ አይኅ ፡ ዲበ ፡ ኵሉ ፡ ምድረ ፡ ኤዶም ፡ እስመ ፡ ህየ ፡ ተውህበ ፡ ውእቱ ፡ ለትእምርት ፡ ወከመ ፡ ያስምዕ ፡ ላዕለ ፡ ኵሉ ፡ ደቂቀ ፡ ሰብእ ፡ ከመ ፡ ይንግር ፡ ኵሎ ፡ ግብረ ፡ ትውልድ ፡ እስከ ፡ አመ ፡ ዕለተ ፡ ደይን ፡",
+      "portugues": "E por causa dele a água do dilúvio não veio sobre toda a terra de Edom, pois ali ele foi colocado [como] sinal e para testemunhar contra todos os filhos dos seres humanos, para relatar toda a obra das gerações até o dia do juízo."
+    },
+    {
+      "unidade": "4:25",
+      "geez": "ወውእቱ ፡ ዐጠነ ፡ ዕጣነ ፡ ምሴተ ፡ መቅደስ ፡ ዘይሰጠው ፡ ቅድመ ፡ እግዚአብሔር ፡ በደብረ ፡ ቀትር ።",
+      "portugues": "E ele queimou o incenso da tarde do santuário[?], que é aceito diante de Egziabher, no monte Qetr (Meio-dia)."
+    },
+    {
+      "unidade": "4:26",
+      "geez": "እስመ ፡ አርባዕቱ ፡ መካን ፡ በዲበ ፡ ምድር ፡ ለእግዚአብሔር ፡ ገነተ ፡ ኤዶም ፡ ወደብረ ፡ ጽባሕ ፡ ወዝደብር ፡ ዘሀሎከ ፡ አንተ ፡ ውስቴቱ ፡ ደብረ ፡ ሲና ፡ ዮም ፡ ወደብረ ፡ ጽዮን ፡ ይትቄደስ ፡ በፍጥረት ፡ ሐዳስ ፡ ለቅዳሴ ፡ ምድር ፡ በእንተዝ ፡ ትትቄደስ ፡ ምድር ፡ እምኵሉ ፡ አበሳ ፡ ወእምርኵሳ ፡ በትውልደ ፡ ዓለም ።",
+      "portugues": "Pois quatro lugares sobre a terra [pertencem] a Egziabher: o jardim de Edom, o monte Tsebah (Aurora)[?], este monte em que tu estás hoje, o monte Sina, e o monte Tseyon. [Este] será santificado na criação nova para a santificação da terra; por isso a terra será santificada de todo pecado e de sua impureza pelas gerações da eternidade."
+    },
+    {
+      "unidade": "4:27",
+      "geez": "ወበኢዮቤልዉ ፡ ዘውእቱ ፡ ዓሥር ፡ ወራብዕ ፡ ኢዮቤልዉ ፡ ነሥአ ፡ ማቱሳላ ፡ እድናሃ ፡ ብእሲቶ ፡ ወለተ ፡ እዝራኤል ፡ ወለተ ፡ እኅተ ፡ አቡሁ ፡ ብእሲተ ፡ ሎቱ ፡ በሱባዔ ፡ ሣልስ ፡ በዓመት ፡ አሐዱ ፡ ዘውእቱ ፡ ዓመት ፡ ወወለደ ፡ ወልደ ፡ ወጸውዐ ፡ ስሞ ፡ ላሜክ ፡",
+      "portugues": "E naquele jubileu, o décimo quarto jubileu, Matusala tomou Edna, filha de Ezrael, filha da irmã de seu pai, por mulher para si, na terceira semana, no primeiro ano daquele ano[?]. Gerou um filho e chamou seu nome Lamek (Lameque)."
+    },
+    {
+      "unidade": "4:28",
+      "geez": "ወበዓሥር ፡ ወኃምስ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ሣልስ ፡ ነሥአ ፡ ላሜክ ፡ ብእሲተ ፡ ወስማ ፡ ቤተኖስ ፡ ወለተ ፡ በራክኤል ፡ ወለተ ፡ እኅተ ፡ አቡሁ ፡ ሎቱ ፡ ብእሲተ ፡ ወበዝ ፡ ሱባዔ ፡ ወለደት ፡ ሎቱ ፡ ወልደ ፡ ወጸውዐ ፡ ስሞ ፡ ኖኅ ፡ እንዘ ፡ ይብል ፡ ዘይናዝዘኒ ፡ እምሐዘንየ ፡ ወእምኵሉ ፡ ግብርየ ፡ ወእምድር ፡ እንተ ፡ ረገማ ፡ እግዚአብሔር ።",
+      "portugues": "E no décimo quinto jubileu, na terceira semana, Lamek tomou uma mulher, e seu nome [era] Betenos, filha de Barakel, filha da irmã de seu pai, por mulher para si. Nesta semana ela lhe deu à luz um filho; chamou seu nome Noh (Noé), dizendo: “Aquele que me consolará de minha dor, de toda a minha obra e da terra que Egziabher amaldiçoou”."
+    },
+    {
+      "unidade": "4:29",
+      "geez": "ወበፍጻሜሁ ፡ ለዓሥር ፡ ወታስዕ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ሳብዕ ፡ በሳድስ ፡ ዓመቱ ፡ ሎቱ ፡ ሞተ ፡ አዳም ፡ ወቀበርዎ ፡ ኵሎሙ ፡ ደቂቁ ፡ ወስተ ፡ ምድረ ፡ ፍጥረቱ ። ወውእቱ ፡ መቅድመ ፡ ተቀብረ ፡ ውስተ ፡ ምድር ።",
+      "portugues": "E ao fim do décimo nono jubileu, na sétima semana, no sexto ano dela, Adam morreu. Todos os seus filhos o sepultaram na terra de sua criação. Ele [foi] o primeiro sepultado na terra[?]."
+    },
+    {
+      "unidade": "4:30",
+      "geez": "ወሰብዓ ፡ ዓመተ ፡ አሕጸጸ ፡ እምዐሠርቱ ፡ ምእት ፡ ዓም ፡ እስመ ፡ ዐሠርቱ ፡ ምእት ፡ ዓመት ፡ አሐቲ ፡ ዕለተ ፡ ውስተ ፡ ስምዐ ፡ ሰማያት ። በእንተ ፡ ዝንቱ ፡ ተጽሕፈ ፡ በእንተ ፡ ዕፅ ፡ አእምሮ ፡ እስመ ፡ በዕለተ ፡ ትበልዑ ፡ እምኔሁ ፡ ትመውቱ ። በእንተዝ ፡ ኢፈጸመ ፡ ዓመታተ ፡ ዛቲ ፡ ዕለት ፡ እስመ ፡ ባቲ ፡ ሞተ ።",
+      "portugues": "E faltaram-lhe setenta anos das dez centenas de anos, pois dez centenas de anos [são] um dia no testemunho dos céus. Por isso está escrito a respeito da árvore do conhecimento: “No dia em que comerdes dela, morrereis”. Por isso não completou os anos deste dia, pois nele morreu."
+    },
+    {
+      "unidade": "4:31",
+      "geez": "በተፍጻሜቱ ፡ ለዝንቱ ፡ ኢዮቤልዉ ፡ ተቀትለ ፡ ቃየን ፡ እምድኅሬሁ ፡ በአሐዱ ፡ ዓም ፡ ወወድቀ ፡ ቤቱ ፡ ላዕሌሁ ፡ ወሞተ ፡ በማእከለ ፡ ቤቱ ፡ ወተቀትለ ፡ በእበኒሃ ። እስመ ፡ በእብን ፡ ቀተሎ ፡ ለአቤል ፡ ወበእብን ፡ ተቀትለ ፡ በኵነኔ ፡ ጽድቅ ።",
+      "portugues": "Ao término deste jubileu, Qayen foi morto, um ano depois dele[?]. Sua casa caiu sobre ele, e morreu no meio de sua casa; foi morto pelas pedras dela. Pois com pedra matou Abel, e com pedra foi morto, em julgamento de justiça."
+    },
+    {
+      "unidade": "4:32",
+      "geez": "በእንተዝ ፡ ተሠርዐ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ፡ በንዋይ ፡ ዘቀተለ ፡ ብእሲ ፡ ቢጾ ፡ ቦቱ ፡ ይትቀትል ፡ በከመ ፡ አቍሰሎ ፡ ከማሁ ፡ ይግበሩ ፡ ሎቱ ።",
+      "portugues": "Por isso foi ordenado nas tábuas do céu: com o instrumento com que um homem matou seu companheiro, com ele seja morto; conforme o feriu, assim lhe façam."
+    },
+    {
+      "unidade": "4:33",
+      "geez": "ወበዕሥራ ፡ ወኃምስ ፡ ኢዮቤልዉ ፡ ነሥአ ፡ ሎቱ ፡ ኖኅ ፡ ብእሲተ ፡ ወስማ ፡ ዕምዛራ ፡ ወለተ ፡ ራኪኤል ፡ ወለተ ፡ እኅቱ ፡ ሎቱ ፡ ብእሲተ ። በቀዳሚ ፡ ዓመት ፡ በሱባዔ ፡ ኃምስ ፡ ወበሣልስ ፡ ዓመቱ ፡ ወለደት ፡ ሎቱ ፡ ሴምሃ ። ወበኃምስ ፡ ዓመቱ ፡ ወለደት ፡ ሎቱ ፡ ካምሃ ። ወበዓመት ፡ ቀዳሚ ፡ በሱባዔ ፡ ሳድስ ፡ ወለደት ፡ ሎቱ ፡ ያፌትሃ ።",
+      "portugues": "E no vigésimo quinto jubileu Noh tomou para si uma mulher, e seu nome [era] Emzara, filha de Rakiel, filha de sua irmã[?], por mulher para si, no primeiro ano, na quinta semana. No terceiro ano dela, ela lhe deu à luz Sem; no quinto ano dela, deu-lhe à luz Kam (Cam); e no primeiro ano da sexta semana deu-lhe à luz Yafet (Jafé)."
+    }
+  ]
+}

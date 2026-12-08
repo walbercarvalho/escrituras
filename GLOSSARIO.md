@@ -417,3 +417,48 @@ Escolhas lexicais para consistência, com as imagens dos verbetes efetivamente a
 - አርዌ ምድር: serpente da terra, expressão lexical, p.40/PDF92; não é um nome próprio demoníaco.
 
 A opção [neve][?] em 2:2 vem da citação grega antiga χιόνος, Epifânio, CSCO510 p.258/PDF275; Abbott-Smith χιών p.482/PDF496, imagem aberta. O ge’ez lê tudo. Esta escolha comparada está identificada no corpo e nas notas, não foi atribuída ao léxico ge’ez.
+
+
+## Jubileus 4: propostas da tradição ge’ez, 07/12/2026
+
+Trinta e três propostas de nomes/termos, não aprovação onomástica. Não substituem formas hebraicas/aramaicas dos outros corpora. Transliterações de trabalho, sem restituição certa da pronúncia antiga. (ሃ) registra a forma final encontrada na fonte, distinguida no trabalho do nome proposto em português; a segmentação também continua sujeita a revisão. Para nomes sem verbete próprio confirmado, não se fixa etimologia a partir de raízes parecidas. O Leslau limita nomes próprios, p.XXII/PDF22, já aberto.
+
+| Original | Transliteração de trabalho | Forma no texto | Primeira ocorrência | Evidência e sentido |
+|---|---|---|---|---|
+| ቃየን | qāyen | Qayen (Caim) | 4:1 | CSCO510 p.21; nome de pessoa; etimologia não fixada |
+| አቤል | ʾabēl | Abel | 4:1 | CSCO510 p.21; nome de pessoa; etimologia não fixada |
+| አዋን | ʾawān | Awan | 4:1 | CSCO510 p.21; nome de pessoa; etimologia não fixada |
+| ሴት | sēt | Set (Sete) | 4:7 | CSCO510 p.22-23; nome de pessoa; etimologia não fixada |
+| አዙራ | ʾazurā | Azura | 4:8 | CSCO510 p.23; nome de pessoa; etimologia não fixada |
+| ሄኖኅ(ሃ) | hēnoḫ(ha) | Henoh (Enoque) | 4:9 | CSCO510 p.23; nome de pessoa; etimologia não fixada |
+| ሄኖስ(ሃ) | hēnos(ha) | Henos (Enos) | 4:11 | CSCO510 p.23; nome de pessoa; etimologia não fixada |
+| ኖአም(ሃ) | noʾam(ha) | Noam | 4:13 | CSCO510 p.23; nome de pessoa; etimologia não fixada |
+| ቃይናን | qāynān | Qaynan (Cainã) | 4:13 | CSCO510 p.23; nome de pessoa; etimologia não fixada |
+| ሙአሌሊት(ሃ) | muʾalēlīt(ha) | Mualelit | 4:14 | CSCO510 p.23-24; nome de pessoa; etimologia não fixada |
+| መላልኤል | malālʾēl | Melalel (Maalalel) | 4:14 | CSCO510 p.24; nome de pessoa; etimologia não fixada |
+| ዲና(ሃ) | dinā(ha) | Dina | 4:15 | CSCO510 p.24; nome de pessoa; etimologia não fixada |
+| በራክኤል | barākʾēl | Barakel | 4:15 | CSCO510 p.24; nome de pessoa; etimologia não fixada |
+| ያሬድ(ሃ) | yārēd(ha) | Yared (Jarede) | 4:15 | CSCO510 p.24; nome de pessoa; etimologia não fixada |
+| ትጉሃነ / ትጉሃን | teguhan, formas de trabalho | Teguhan (Vigilantes) | 4:15 | CSCO510 p.24; vigilantes, denominação angélica; Leslau p.571/PDF623 aberto |
+| ባረከ | bāraka | Baraka | 4:16 | CSCO510 p.24; nome de pessoa; etimologia não fixada |
+| ራሱእያል | rāsuʾeyāl | Rasueyal | 4:16 | CSCO510 p.24; nome de pessoa; etimologia não fixada |
+| ሄኖክ | hēnok | Henok (Enoque) | 4:16 | CSCO510 p.24; nome de pessoa; etimologia não fixada |
+| እድኒ | ʾedni | Edni | 4:20 | CSCO510 p.25; nome de pessoa; etimologia não fixada |
+| ዳንኤል | dānʾēl | Danel (Daniel) | 4:20 | CSCO510 p.25; nome de pessoa; etimologia não fixada |
+| ማቱሳላ | mātusālā | Matusala (Matusalém) | 4:20 | CSCO510 p.25; nome de pessoa; etimologia não fixada |
+| ቀትር | qatr / qətr | Qetr (Meio-dia) | 4:25 | CSCO510 p.26; meio-dia; Sul/incenso são outras hipóteses discutidas, não fixadas; Leslau p.452/PDF504 aberto |
+| ጽባሕ | ṣabḥ / ṣəbāḥ | Tsebah (Aurora) [?] | 4:26 | CSCO510 p.26; manhã/aurora/oriente, leitura geográfica pendente; Leslau p.545/PDF597 aberto |
+| እድና(ሃ) | ʾednā(ha) | Edna | 4:27 | CSCO510 p.27; nome de pessoa; etimologia não fixada |
+| እዝራኤል | ʾezrāʾēl | Ezrael | 4:27 | CSCO510 p.27; nome de pessoa; etimologia não fixada |
+| ላሜክ | lāmēk | Lamek (Lameque) | 4:27 | CSCO510 p.27; nome de pessoa; etimologia não fixada |
+| ቤተኖስ | bētenos | Betenos | 4:28 | CSCO510 p.27; nome de pessoa; etimologia não fixada |
+| ኖኅ | noḫ | Noh (Noé) | 4:28 | CSCO510 p.27; nome de pessoa; etimologia não fixada |
+| ዕምዛራ | ʿemzārā | Emzara | 4:33 | CSCO510 p.28; nome de pessoa; etimologia não fixada |
+| ራኪኤል | rākiʾēl | Rakiel | 4:33 | CSCO510 p.28; nome de pessoa; etimologia não fixada |
+| ሴም(ሃ) | sēm(ha) | Sem | 4:33 | CSCO510 p.28; nome de pessoa; etimologia não fixada |
+| ካም(ሃ) | kām(ha) | Kam (Cam) | 4:33 | CSCO510 p.28; nome de pessoa; etimologia não fixada |
+| ያፌት(ሃ) | yāfēt(ha) | Yafet (Jafé) | 4:33 | CSCO510 p.28; nome de pessoa; etimologia não fixada |
+
+Henoh, filho de Qayen, e Henok, filho de Yared: pessoas e finais diferentes, não uniformizados. Edni e Edna: pessoas/formas diferentes. Irmã do pai e irmã foram mantidas na genealogia contra a emenda irmão do apoio inglês; isso não aprova os parentescos historicamente. Noh é associado à consolação no próprio relato, nzz p.412/PDF464, sem etimologia ge’ez demonstrada do nome; Yared é associado à descida dos anjos, sem fazer de wrd etimologia do nome. Set é associado a suscitar outra semente, não uma etimologia ge’ez comprovada.
+
+Escolhas lexicais: nūḫ, prolongamento [de vida] [?] em 4:4, Leslau p.409/PDF461; não fugitivo por memória. Saḥw, consumindo-se [de pesar] [?] em 4:7, p.495/PDF547, significado contextual ainda aberto. Subāʿēhōmu, a semana de seus jubileus [?] em 4:18: singular preservado, não ciclo de sete jubileus declarado certo. ʿĀlam, mundo [?] em 4:23, alternativas era/eternidade, p.61/PDF113. Maset, tarde, p.368/PDF420; saṭawa/tasaṭwa, aceitar, p.519/PDF571; nəway, instrumento, p.410/PDF462; ʾaḥadu, um/mesmo, p.12/PDF64; bahla, dizer, p.89/PDF141. As imagens foram abertas e as consultas/limites estão nos arquivos de trabalho. A expressão ʿagʷāla ʾamaḥəyāw, humanos, é literalmente prole da mãe dos vivos, p.11/PDF63; literal em nota, sentido idiomático no corpo. ʾAyḫ, dilúvio, p.49/PDF101.
