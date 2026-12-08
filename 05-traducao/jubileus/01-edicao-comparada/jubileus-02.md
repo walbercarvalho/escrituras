@@ -2,7 +2,7 @@
 
 Capítulo: 2.
 Texto-base: Ge’ez de VanderKam, CSCO510, p.7-15/PDF24-32; transcrição Ran HaCohen, F35.
-Data: 07/12/2026.
+Data: 07/12/2026; revisto em 08/12/2026.
 Estado: **rascunho**; revisão filológica futura e aprovação integral de Walber pendentes.
 Comparação: Uma opção grega efetiva em 2:2, identificada. Conferência de 4Q216 V-VII por imagens apenas para localizar sobreposição, não colação exaustiva nem tradução integral do hebraico. Aprovação editorial e revisão futura pendentes.
 Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às notas e à revisão futura.
@@ -17,7 +17,7 @@ E o anjo da Presença disse a Muse, pela palavra de Egziabher (Deus), dizendo: �
 
 ## 2
 
-እስመ ፡ በዕለት ፡ ቀዳሚት ፡ ፈጠረ ፡ ሰማያተ ፡ እለ ፡ መልዕልት ፡ ወምድረ ፡ ወማያተ ፡ ወኵሉ ፡ መንፈስ ፡ ዘይትለአክ ፡ ቅድሜሁ ፡ ወመላእክተ ፡ ገጽኒ ፡ ወመላእክተ ፡ ቅዳሴ ፡ ወመላእክተ ፡ መንፈሰ ፡ እሳት ፡ ወመላእክተ ፡ መንፈሰ ፡ እስትንፋስ ፡ ወመላእክተ ፡ መንፈሰ ፡ ደመናት ፡ ለጽልመት ፡ ወለኵሉ ፡ ወለበረድ ፡ ወለአስሐትያ ፡ ወመላእክተ ፡ ቃላት ፡ ወነጐድጓዳት ፡ ወለመባርቅት ፡ ወመላእክተ ፡ መናፍስት ፡ ለቍር ፡ ወለመውቄ ፡ ወለክረምት ፡ ወለመጸው ፡ ወለማእረር ፡ ወለሐጋይ ፡ ወለኵሉ ፡ መናፍስተ ፡ ተግባሩ ፡ ዘበሰማያት ፡ ወዘበምድር ፡ ወዘበኵሉ ፡ ቀላያት ፡ ወጽልመት ፡ ወብርሃን ፡ ወጎሕ ፡ ወምሴት ፡ ዘአስተዳለወ ፡ በአእምሮ ፡ ልቡ ።
+እስመ ፡ በዕለት ፡ ቀዳሚት ፡ ፈጠረ ፡ ሰማያተ ፡ እለ ፡ መልዕልት ፡ ወምድረ ፡ ወማያተ ፡ ወኵሉ ፡ መንፈስ ፡ ዘይትለአክ ፡ ቅድሜሁ ፡ ወመላእክተ ፡ ገጽኒ ፡ ወመላእክተ ፡ ቅዳሴ ፡ ወመላእክተ ፡ መንፈሰ ፡ እሳት ፡ ወመላእክተ ፡ መንፈሰ ፡ እስትንፋስ ፡ ወመላእክተ ፡ መንፈሰ ፡ ደመናት ፡ ለጽልመት ፡ ወለኵሉ ፡ ወለበረድ ፡ ወለአስሐትያ ፡ ወመላእክተ ፡ ቃላት ፡ ወነጐድጓዳት ፡ ወለመባርቅት ፡ ወመላእክተ ፡ መናፍስት ፡ ለቍር ፡ ወለመርቄ ፡ ወለክረምት ፡ ወለመጸው ፡ ወለማእረር ፡ ወለሐጋይ ፡ ወለኵሉ ፡ መናፍስተ ፡ ተግባሩ ፡ ዘበሰማያት ፡ ወዘበምድር ፡ ወዘበኵሉ ፡ ቀላያት ፡ ወጽልመት ፡ ወብርሃን ፡ ወጎሕ ፡ ወምሴት ፡ ዘአስተዳለወ ፡ በአእምሮ ፡ ልቡ ።
 
 Comparação antiga (grego): χιόνος. Epifânio, De mensuris et ponderibus 22; CSCO510 p.258/PDF275.
 
@@ -285,7 +285,7 @@ CSCO510 p.7/PDF24. Anjo da Presença traduz o título literalmente anjo do rosto
 
 ### J02-N02: Neve: opção de outro testemunho
 
-CSCO510 p.7-8/PDF24-25: o ge’ez tem ወለኵሉ, e para tudo. Neste único ponto adotou-se provisoriamente [neve][?] da citação grega antiga de Epifânio, De mensuris et ponderibus 22, χιόνος, CSCO510 p.258/PDF275, efetivamente aberta. O grego é uma citação, não o original hebraico integral. Abbott-Smith χιών p.482/PDF496 aberto. É opção comparada autorizada pela F33, não correção silenciosa do etíope. O ge’ez acima continua mostrando tudo. A citação grega também tem glória no lugar de santificação e omite o grupo de fogo; esses pontos não foram substituídos. Na ordem das estações, mantidos maṣaw como primavera e maʾarar como colheita, com a distinção lexical registrada. Leslau p.42,103,228,292,331,375,443/PDF94,155,280,344,383,427,495. A transcrição calor foi retificada contra a imagem; arquivo recebido intacto. Abismos foi mantido ligado à enumeração ge’ez de espíritos, apesar da organização diferente do grego/apoio.
+CSCO510 p.7-8/PDF24-25: o ge’ez tem ወለኵሉ, e para tudo. Neste único ponto adotou-se provisoriamente [neve][?] da citação grega antiga de Epifânio, De mensuris et ponderibus 22, χιόνος, CSCO510 p.258/PDF275, efetivamente aberta. O grego é uma citação, não o original hebraico integral. Abbott-Smith χιών p.482/PDF496 aberto. É opção comparada autorizada pela F33, não correção silenciosa do etíope. O ge’ez acima continua mostrando tudo. A citação grega também tem glória no lugar de santificação e omite o grupo de fogo; esses pontos não foram substituídos. Na ordem das estações, mantidos maṣaw como primavera e maʾarar como colheita, com a distinção lexical registrada. Leslau p.42,103,228,292,331,375,443/PDF94,155,280,344,383,427,495. O impresso traz ወለመርቄ, CSCO510 p.8/PDF25, linha 3; a transcrição recebida estava certa e a retificação de 07/12 para ወለመውቄ está anulada. Marqe é calor forte: Leslau p.473/PDF525, raqaya II, verbete aberto em imagem em 08/12/2026, com remissão na p.359/PDF411. Calor continua no português. Abismos foi mantido ligado à enumeração ge’ez de espíritos, apesar da organização diferente do grego/apoio.
 
 <a id="j02-n03"></a>
 

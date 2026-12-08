@@ -1,0 +1,64 @@
+{
+  "data": "08/12/2026",
+  "capitulos": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "unidades": 131,
+  "versiculos": 130,
+  "prologo": 1,
+  "marcas_duvida": 39,
+  "versiculos_com_duvida": 35,
+  "por_capitulo": {
+    "1": {
+      "marcas": 9,
+      "versiculos_com_duvida": 9,
+      "palavras_recebido": 663,
+      "palavras_exibido": 663,
+      "trechos_diferentes": 1,
+      "retificacoes_em_vigor": 1,
+      "retificacoes_anuladas": 4
+    },
+    "2": {
+      "marcas": 8,
+      "versiculos_com_duvida": 7,
+      "palavras_recebido": 743,
+      "palavras_exibido": 744,
+      "trechos_diferentes": 1,
+      "retificacoes_em_vigor": 1,
+      "retificacoes_anuladas": 1
+    },
+    "3": {
+      "marcas": 8,
+      "versiculos_com_duvida": 6,
+      "palavras_recebido": 668,
+      "palavras_exibido": 669,
+      "trechos_diferentes": 3,
+      "retificacoes_em_vigor": 3,
+      "retificacoes_anuladas": 0
+    },
+    "4": {
+      "marcas": 14,
+      "versiculos_com_duvida": 13,
+      "palavras_recebido": 759,
+      "palavras_exibido": 753,
+      "trechos_diferentes": 22,
+      "retificacoes_em_vigor": 24,
+      "retificacoes_anuladas": 2
+    }
+  },
+  "retificacoes_de_0712_erradas": 9,
+  "registros_novos_de_retificacao": 9,
+  "igualdade_dados_markdown_html": true,
+  "diferencas_sem_registro": 0,
+  "nomes_antigos_restantes": 0,
+  "travessao": false,
+  "releitura_integral_contra_o_impresso": {
+    "capitulo_4": true,
+    "capitulos_1_a_3": false,
+    "capitulos_5_e_6_recebidos": false
+  },
+  "limite": "Conferência de arquivos e de formas. Não é validação da tradução nem aprovação dos nomes."
+}

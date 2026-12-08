@@ -319,3 +319,49 @@ Referência: [balanço de 1QapGen](05-traducao/mar-morto/02-genesis-apocrifo/bal
 Data: 07/12/2026. נכסין foi bens em geral e propriedade apascentada no contexto; שביתא foi cativeiro ou os cativos; רוח foi espírito/vento/lados. A repetição lexical deve respeitar a igualdade de sentido, com motivo de variação no glossário. Limite: não usar a polissemia para variar por gosto estilístico nem restringir bens a gado só porque o apoio o faz. Evidência: XXI N1; XXII N3-N4 e glossário.
 
 Referência: [balanço de 1QapGen](05-traducao/mar-morto/02-genesis-apocrifo/balanco.md). Não altera regras gerais sem decisão de Walber.
+
+## Lições da revisão de Jubileus 1-4, 08/12/2026
+
+Origem comum: revisão pedida por Walber, F37. Livro em andamento; estas lições saem antes do balanço final porque servem já para os capítulos seguintes.
+
+### L042: Não trocar uma letra da transcrição antes de procurar a forma recebida
+
+Data: 08/12/2026. Em 07/12, sete formas recebidas que estavam certas foram trocadas por formas mais conhecidas, depois de uma leitura apressada da imagem ampliada. Todas as sete existem: estão no Leslau ou seguem uma regra de escrita. Ordem a seguir antes de qualquer troca: primeiro, ampliar a página do impresso e comparar a letra com outras ocorrências da mesma letra na mesma página; segundo, ver se a palavra aparece como lema no aparato ao pé da página, que é um segundo testemunho da forma impressa; terceiro, procurar a forma recebida no dicionário; quarto, só então registrar a troca, com página e linha. Se restar dúvida, fica a forma recebida, com nota. Evidência: 1:6, 1:12, 1:13, 1:29, 2:2, 4:11 e 4:18, nas retificações anuladas. Limite: o aparato só traz lema onde há variante; o dicionário mostra que a palavra existe, não que é ela que está impressa.
+
+### L043: Forma rara ou de escrita incomum não é erro de cópia
+
+Data: 08/12/2026. ጸደቁ parecia terceira pessoa do plural e é primeira do singular: a terminação se junta ao ቀ da raiz, Dillmann §102, p.206/PDF243. ያፀርዑ e አሴስሎሙ são verbos raros com verbete próprio, Leslau p.152/PDF204 e p.516/PDF568. መርቄ é palavra rara para calor, p.473/PDF525. Estranhar a forma é motivo para consultar, não para corrigir. Limite: a regra de gramática explica a escrita; a escolha do sentido continua dependendo do contexto.
+
+### L044: Semelhança com um verso vizinho não autoriza trocar a palavra
+
+Data: 08/12/2026. Em 1:13, አሴስሎሙ foi trocado por አፈልሶሙ por causa de 1:16. Em 4:18, ትዝምደ foi trocado por ትውልደ por causa de 4:19. Em 2:2, መርቄ foi trocado por uma forma da palavra comum para calor. O autor pode usar duas palavras diferentes em lugares parecidos, e a tradução precisa mostrar as duas. O paralelo serve de pista para olhar de novo a imagem; não serve de prova. Evidência: N14, J02-N02 e J04-N18. Limite: quando a imagem de fato mostra a palavra do paralelo, a troca é registrada pela imagem, não pelo paralelo.
+
+### L045: Nome com letra danificada se restaura pela imagem, não por outro nome parecido
+
+Data: 08/12/2026. A transcrição recebida trazia ኡኖኅ em 4:9 e ኡኖስ em 4:13, com a primeira letra estragada. Em 07/12 os nomes foram refeitos como ሄኖኅ e ሄኖስ, por semelhança com ሄኖስ de 4:11 e ሄኖክ de 4:16. O impresso e o lema do aparato trazem ኤኖኅ e ኤኖስ. Quando o impresso escreve o mesmo nome de duas maneiras, como Henos em 4:11 e Enos em 4:13, as duas ficam; a diferença vai para a nota e para o glossário. Limite: a forma em português continua proposta, sem aprovação de Walber.
+
+### L046: Dúvida que não fecha pode ser sinal de letra errada
+
+Data: 08/12/2026. As dúvidas de 1:6 e de 4:7 não eram de interpretação. Em 1:6 a letra tinha sido trocada em 07/12; em 4:7 a transcrição recebida trazia ሳ no lugar de ላ, e a tradução consumindo-se [de pesar] [?] foi montada sobre a palavra errada, com um sentido forçado do dicionário. Quando o verbete só dá um sentido que entra à força, ou quando a frase não fecha, reabrir a imagem do impresso antes de propor sentido ou marcar [?]. Limite: a maior parte das dúvidas é mesmo de interpretação; esta lição pede só a conferência da letra primeiro.
+
+### L047: Capítulo com transcrição estragada pede releitura inteira, não amostra
+
+Data: 08/12/2026. O capítulo 4 teve dezoito ajustes em 07/12 e ainda assim passaram oito registros de falha, dez palavras, só achados na releitura palavra por palavra contra CSCO510 p.21-28/PDF38-45. Trocas que se repetem nesta transcrição: ላ por ሳ, ኤ por ኡ, ኵ por ዙ, e vogal trocada na mesma consoante. Regra prática: quando um capítulo mostrar três ou mais falhas do mesmo tipo, reler o capítulo inteiro contra o impresso antes de traduzir e procurar no texto todas as trocas já conhecidas. Limite: os capítulos 1 a 3 parecem melhores, mas ainda não tiveram releitura integral; os capítulos 5 e 6 recebidos não foram conferidos.
+
+### L048: Conferir número e pessoa do verbo antes de suprir palavra entre colchetes
+
+Data: 08/12/2026. Em 1:9 o português trazia [isso] como sujeito de um verbo que é plural, e lhes serão; o sujeito são os deuses da oração anterior. Em 1:6 a pessoa do verbo decide a frase inteira. Em 4:2, já em 07/12, tinha faltado a terminação de nós em dois verbos. Antes de pôr um sujeito ou complemento entre colchetes, ler a terminação do verbo e procurar o sujeito no próprio texto. Evidência: N07, N10, J04-N02. Limite: quando o verbo não decide, as leituras possíveis vão para a nota, sem escolha silenciosa.
+
+### L049: Ler a construção ge’ez antes de montar a frase portuguesa
+
+Data: 08/12/2026. Em 4:1, o verbo com sufixo seguido de ለ mais o nome marca o objeto direto; não existe ali um para ele. Em 1:3, በማእከለ é no meio de; a preposição በ não indica de onde, e o primeiro português do meio coincidia com Êxodo 24:16. Em 1:29, ተዓይኒሆሙ é acampamentos, Leslau p.80/PDF132, e tinha sido lido como olhos por semelhança com outra palavra. Plural de forma estranha e partícula pequena se procuram no dicionário ou na gramática antes de ligar à palavra parecida ou à frase bíblica conhecida. Limite: três casos; não é uma descrição completa da sintaxe ge’ez.
+
+### L050: Contar as palavras do verso e manter a mesma raiz com a mesma palavra
+
+Data: 08/12/2026. Em 1:8, ለስምዕ, para testemunho, tinha ficado sem tradução: a frase tem três palavras da mesma família e o português mostrava duas. Em 1:20 e 1:21 a mesma raiz aparecia como desviar e como tropeçar. Na releitura do capítulo, conferir palavra por palavra se cada termo da fonte tem correspondente, e se a mesma raiz, com o mesmo sentido, recebeu a mesma palavra. Quando duas raízes diferentes recebem a mesma palavra portuguesa, como em 1:9 e 1:20, registrar no glossário. Limite: a regra vale quando o sentido é o mesmo; variação por contexto continua permitida, com motivo anotado.
+
+### L051: Uma regra só para escrever os nomes ge’ez
+
+Data: 08/12/2026. A mesma vogal da primeira ordem aparecia ora como a, ora como e: Qayen, Melalel, Betenos, Qetr e Iyerusalem, ao lado de Baraka e Barakel, onde a mesma ordem já estava como a. A regra aplicada está no início da seção de Jubileus 1 do GLOSSARIO.md: cada letra é lida pela sua ordem. Ao propor um nome novo, escrever primeiro a transliteração letra por letra e tirar dela a forma do texto. Limite: a regra uniformiza a escrita e não afirma a pronúncia antiga; os nomes seguem propostas até a aprovação de Walber.
+
+Referência: [conferência da revisão de 08/12/2026](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-01-04-revisao-0812-conferencia.md). Não altera regras gerais sem decisão de Walber.

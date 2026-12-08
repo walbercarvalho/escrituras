@@ -469,12 +469,11 @@ Original, proposta integral, motivos e notas em 05-traducao/mar-morto/02-genesis
 
 ## Jubileus: capítulo 1, 07/12/2026
 
-Estado: rascunho comparado, sem aprovação; dúvidas reservadas à revisão futura da F28. Dez marcas em dez versículos. Original completo, proposta e justificativa preservados em [jubileus-01-pendencias.json](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-01-pendencias.json), com notas do capítulo. Testemunho-base: tradição etíope, edição crítica VanderKam, CSCO510, 1989; comparação selecionada com Dillmann 1859 e 4Q216. A transcrição recebida não foi alterada; retificações de trabalho estão documentadas.
+Estado: rascunho comparado, sem aprovação; dúvidas reservadas à revisão futura da F28. Nove marcas em nove versículos depois da revisão de 08/12/2026; eram dez em dez em 07/12. Original completo, proposta e justificativa preservados em [jubileus-01-pendencias.json](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-01-pendencias.json), com notas do capítulo. Testemunho-base: tradição etíope, edição crítica VanderKam, CSCO510, 1989; comparação selecionada com Dillmann 1859 e 4Q216. A transcrição recebida não foi alterada; retificações de trabalho estão documentadas.
 
 | ID | Passagem | Questão | Nota |
 |---|---|---|---|
 | JUB-01-04 | 1:4 | Tempos, lei e testemunho | [Jubileus N05](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n05) |
-| JUB-01-06 | 1:6 | Predicação de justiça | [Jubileus N07](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n07) |
 | JUB-01-08 | 1:8 | Testemunho que testemunha | [Jubileus N09](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n09) |
 | JUB-01-11 | 1:11 | Lugares altos, árvore e imagem | [Jubileus N12](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n12) |
 | JUB-01-14 | 1:14 | Início do mês | [Jubileus N15](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n15) |
@@ -485,6 +484,8 @@ Estado: rascunho comparado, sem aprovação; dúvidas reservadas à revisão fut
 | JUB-01-29 | 1:29 | Criação nova e correção do texto digital | [Jubileus N30](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n30) |
 
 As propostas onomásticas do glossário não equivalem a aprovação de pronúncia ou etimologia. Não houve implementação do sistema futuro de validação.
+
+Retirada em 08/12/2026: JUB-01-06, 1:6, predicação de justiça. A dúvida vinha de uma troca indevida de letra feita em 07/12, ጸደቁ por ጸደቀ. Com a forma do impresso reposta, o verbo é primeira pessoa, fui justo, e a frase fecha sem [?]. Explicação em [Jubileus N07](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n07). A regra de gramática que explica a escrita está em Dillmann, Ethiopic Grammar, §102, p.206/PDF243, imagem aberta em 08/12/2026. A dúvida de 1:8 continua, agora com as três palavras da mesma família traduzidas. Isto não é validação: as outras nove marcas seguem abertas.
 
 
 ## Jubileus 2-3, 07/12/2026
@@ -510,21 +511,22 @@ São 16 marcas em treze versículos: oito marcas em sete versículos do capítul
 
 ## Jubileus 4, 07/12/2026
 
-Quinze marcas [?] em catorze versículos. Original integral, português, motivo e nota no [índice de 4](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-04-pendencias.json). Propostas onomásticas no glossário continuam pendentes; não se declarou o texto validado.
+Catorze marcas [?] em treze versículos depois da revisão de 08/12/2026; eram quinze em catorze em 07/12. Original integral, português, motivo e nota no [índice de 4](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-04-pendencias.json). Propostas onomásticas no glossário continuam pendentes; não se declarou o texto validado.
 
 | Unidade | Motivo | Nota |
 |---|---|---|
 | 4:2 | Deslocamento e aceitamos | [J04-N02](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n02) |
 | 4:4 | Duração, não fugitivo | [J04-N04](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n04) |
-| 4:7 | Luto e Set | [J04-N07](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n07) |
 | 4:15 | Irmã do pai e Teguhan | [J04-N15](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n15) |
 | 4:16 | Baraka e a data | [J04-N16](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n16) |
 | 4:18 | Semana no singular | [J04-N18](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n18) |
 | 4:21 | Seis jubileus de anos | [J04-N21](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n21) |
 | 4:23 | Retirado e mundo | [J04-N23](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n23) |
-| 4:25 | Qetr e incenso | [J04-N25](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n25) |
+| 4:25 | Qatr e incenso | [J04-N25](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n25) |
 | 4:26 | Aurora ou Oriente | [J04-N26](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n26) |
 | 4:27 | Ano daquele ano | [J04-N27](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n27) |
 | 4:29 | Primeiro sepultado | [J04-N29](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n29) |
 | 4:31 | Um ou mesmo ano | [J04-N31](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n31) |
 | 4:33 | Emzara e parentesco | [J04-N33](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n33) |
+
+Retirada em 08/12/2026: 4:7, luto. O impresso traz ይላሕዉ, lamentar, Leslau p.312/PDF364; a transcrição recebida tinha ሳ no lugar de ላ e a proposta consumindo-se [de pesar] [?] foi construída sobre a letra errada. Explicação em [J04-N07](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n07). As outras catorze marcas seguem abertas; o capítulo não foi declarado validado.

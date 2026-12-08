@@ -20,7 +20,7 @@
     "verbete": "qatr",
     "pagina_impressa": 452,
     "pagina_pdf": 504,
-    "uso": "4:25; meio-dia, proposta Qetr",
+    "uso": "4:25; meio-dia, proposta Qatr",
     "consulta": "Imagem efetivamente aberta; contexto e limites registrados nas notas."
   },
   {
@@ -108,7 +108,7 @@
     "verbete": "saḥwa",
     "pagina_impressa": 495,
     "pagina_pdf": 547,
-    "uso": "4:7; página já aberta nesta sessão, família sḥw relida, definhar/languir e outros sentidos; proposta contextual ainda duvidosa",
+    "uso": "4:7; página já aberta nesta sessão, família sḥw relida, definhar/languir e outros sentidos; proposta contextual ainda duvidosa. Revisão de 08/12/2026: consulta sem efeito para 4:7; o impresso traz ይላሕዉ, de lāḥawa, p.312/PDF364.",
     "consulta": "Imagem efetivamente aberta; contexto e limites registrados nas notas."
   },
   {
@@ -118,5 +118,21 @@
     "pagina_pdf": 545,
     "uso": "Busca de luto de 4:7, resultado negativo para a forma exata: raiz diferente, não usada como prova.",
     "consulta": "Imagem aberta; separada da consulta de saḥwa p.495."
+  },
+  {
+    "obra": "Leslau, Comparative Dictionary of Geʿez (1987)",
+    "verbete": "lāḥawa",
+    "pagina_impressa": 312,
+    "pagina_pdf": 364,
+    "uso": "4:7; ይላሕዉ, lamentar, prantear, chorar por. Forma do impresso CSCO510 p.22/PDF39; a transcrição recebida trocou ላ por ሳ.",
+    "consulta": "Imagem aberta no verbete em 08/12/2026; a forma recebida foi procurada antes de qualquer troca. O dicionário não é prova isolada do sentido contextual."
+  },
+  {
+    "obra": "Leslau, Comparative Dictionary of Geʿez (1987)",
+    "verbete": "zmd; zamada, zamad, təzmədd",
+    "pagina_impressa": 638,
+    "pagina_pdf": 690,
+    "uso": "4:18; ትዝምደ, linhagem, família, raça, tribo. Forma da transcrição recebida, igual ao impresso CSCO510 p.25/PDF42.",
+    "consulta": "Imagem do verbete zmd aberta em 08/12/2026; a linha de təzmədd foi lida na camada de texto da mesma página, não na imagem ampliada."
   }
 ]

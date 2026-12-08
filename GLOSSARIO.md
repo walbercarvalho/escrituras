@@ -358,16 +358,18 @@ Outras escolhas: אלוני, carvalhos [?], XXI,19, Jastrow I p. 67 / PDF 83, א
 Sem novo nome próprio fixado. Oprimi [?], אניתי, frag. 1i,4: Jastrow I p. 84-85 / PDF 100-101, אני/אנה, opressão, não luto. כבי, apagados [?], 1i,3, I p. 607-608 / PDF 623-624, extinguir; תתסך, será derramada [?], 1i,1, II p. 917-918 / PDF 234-235, נסך, sem confirmação da flexão exata; מתמחין, golpeados [?], frag. 2,2, II p. 760-761 / PDF 77-78, מחא/מחי. דאלין, despojados [?], e מת.תנין, dados [?], continuam sem confirmação lexical exata; as buscas negativas e alternativas estão nas notas. עלמא em 2,5: mundo [?], também eternidade/era; Mareh segue o glossário. Nenhum termo apenas marcado foi declarado validado.
 
 
-## Jubileus 1: propostas da tradição etíope, 07/12/2026
+## Jubileus 1: propostas da tradição etíope, 07/12/2026; revisto em 08/12/2026
 
 Treze formas usadas no primeiro capítulo para avaliação de estilo. Transliterações de trabalho, sem alegar restituição da pronúncia antiga. Não alteram as entradas hebraicas dos mesmos referentes. Os nomes em geral não recebem verbete no Leslau, conforme p.XXII/PDF22; a grafia da fonte foi conferida nas páginas indicadas, sem etimologia inventada. Belhor é exceção efetivamente encontrada. Aprovação de Walber e revisão onomástica continuam pendentes.
+
+Regra única das formas no texto, aplicada na revisão de 08/12/2026 (F37): cada letra etíope é lida pela sua ordem. Primeira ordem vira a; quinta ordem vira e; sexta ordem vira e quando é pronunciada e some quando é muda. Na coluna de transliteração de trabalho, a sexta ordem pronunciada é sempre ə, e a quinta ordem é sempre ē. Por essa regra ኢየሩሳሌም passou de Iyerusalem para Iyarusalem, porque የ é de primeira ordem. A regra uniformiza a escrita; não afirma a pronúncia antiga.
 
 | Original | Língua | Transliteração de trabalho | Forma no texto | Sentido | Primeira ocorrência em Jubileus | Consulta e evidência |
 |---|---|---|---|---|---|---|
 | ሙሴ | ge'ez | musē | Muse | Moisés; nome próprio, sem etimologia fixada | prólogo | CSCO510 p.1/PDF18; Leslau p.XXII/PDF22, limites onomásticos |
 | ሲና | ge'ez | sinā | Sina | Sinai; monte | prólogo | CSCO510 p.1/PDF18; Leslau p.XXII/PDF22, limites onomásticos |
-| እግዚአብሔር | ge'ez | ʾəgziʾabəḥer | Egziabher | Deus; título etíope | prólogo | Leslau p.12/PDF64 e p.210/PDF262 |
-| እስራኤል | ge'ez | ʾəsrāʾel | Esrael | Israel; povo/nome próprio | 1:1 | CSCO510 p.1/PDF18; Leslau p.XXII/PDF22, limites onomásticos |
+| እግዚአብሔር | ge'ez | ʾəgziʾabḥēr | Egziabher | Deus; título etíope | prólogo | Leslau p.12/PDF64, que registra ʾəgziʾab(a)ḥer, e p.210/PDF262 |
+| እስራኤል | ge'ez | ʾəsrāʾēl | Esrael | Israel; povo/nome próprio | 1:1 | CSCO510 p.1/PDF18; Leslau p.XXII/PDF22, limites onomásticos |
 | ግብጽ | ge'ez | gəbṣ | Gebts | Egito; lugar | 1:1 | CSCO510 p.1/PDF18; Leslau p.XXII/PDF22, limites onomásticos |
 | አብርሃም | ge'ez | ʾabrəhām | Abreham | Abraão; nome próprio | 1:7 | CSCO510 p.2/PDF19; Leslau p.XXII/PDF22, limites onomásticos |
 | ይስሐቅ | ge'ez | yəsḥaq | Yeshaq | Isaque; nome próprio | 1:7 | CSCO510 p.2/PDF19; Leslau p.XXII/PDF22, limites onomásticos |
@@ -376,11 +378,15 @@ Treze formas usadas no primeiro capítulo para avaliação de estilo. Transliter
 | እግዚኦ | ge'ez | ʾəgziʾo | Egzio | Senhor, vocativo | 1:19 | Leslau p.210/PDF262, ʾəgziʾ |
 | ቤልሖር | ge'ez | bēlḥor | Belhor | Nome do espírito adversário; tradicional Belial | 1:20 | Leslau p.95/PDF147; CSCO510 p.4-5/PDF21-22 |
 | ጽዮን | ge'ez | ṣəyon | Tseyon | Sião; monte/cidade | 1:28 | CSCO510 p.6/PDF23; Leslau p.XXII/PDF22, limites onomásticos |
-| ኢየሩሳሌም | ge'ez | ʾiyərusālem | Iyerusalem | Jerusalém; cidade | 1:28 | CSCO510 p.6/PDF23; Leslau p.XXII/PDF22, limites onomásticos |
+| ኢየሩሳሌም | ge'ez | ʾiyarusālēm | Iyarusalem | Jerusalém; cidade | 1:28 | CSCO510 p.6/PDF23; Leslau p.XXII/PDF22, limites onomásticos. Forma anterior Iyerusalem corrigida em 08/12/2026: የ é de primeira ordem |
 
 ### Escolhas lexicais, sem exigir transliteração no corpo
 
-- fls, nas formas de አፈልሶሙ: retirarei em 1:13 porque o complemento é do meio da terra; transplantarei em 1:16 porque há plantação de retidão como resultado. Mesma família, sentidos contextuais distintos. Leslau p.160/PDF212; N14,N17.
+- fls, na forma አፈልሶሙ: transplantarei, só em 1:16. Leslau p.160/PDF212; N17. Corrigido em 08/12/2026: 1:13 não tem este verbo. O impresso de 1:13 traz አሴስሎሙ, de ʾasassala, remover, tirar, expulsar, Leslau p.516/PDF568, imagem aberta; ficou removerei; N14.
+- አፅርዐ, ʾaḍrəʿa: abolir em 1:12, forma ያፀርዑ. Fazer cessar, anular, revogar. Leslau p.152/PDF204, imagem aberta em 08/12/2026; N13. Não é frs, destruir: essa leitura de 07/12 foi erro e está anulada.
+- ተዓይን, plural de taʿayyənt: acampamentos em 1:29. Leslau p.80/PDF132, imagem aberta em 08/12/2026; N30. Não é ʿayn, olho, cujo plural aparece em 1:12 com outra forma.
+- Tropeço e tropeçar vêm de duas raízes diferentes: o nome maʿqaf, ʿqf, em 1:9, Leslau p.67/PDF119; e o verbo ʿaqaṣa, ʿqṣ, em 1:20 e 1:21, p.68/PDF120. Dentro de 1:20-21 a mesma raiz recebe a mesma palavra portuguesa. A coincidência com 1:9 é equivalência de contexto entre raízes diferentes, registrada aqui.
+- ጸደቁ em 1:6: fui justo, primeira pessoa. A escrita junta o q da raiz com o k da terminação, como ኢኀደግዎሙ em 1:5. Família ṣdq, Leslau p.548/PDF600. Regra em Dillmann, Ethiopic Grammar, §102, p.206/PDF243, imagem aberta em 08/12/2026.
 - ሠርቀ, śarq: início do mês [?] em 1:14; alternativa lua nova em N15, sem decisão por doutrina ou calendário presumido. Leslau p.534/PDF586.
 - ሥርዓት, śərʿat: ordenação em 1:5,10,14, distinta de ኪዳን, kidan, aliança em 1:10. Nenhuma substituição automática entre as famílias; N06,N11.
 - ሰላም, salam: paz em 1:15,29. Bem-estar/saúde é alternativa contextual em N30; não foi criada uma variação silenciosa.
@@ -401,7 +407,7 @@ F36 aprova manter estilo e apresentação, não resolve etimologias nem as pend�
 Escolhas lexicais para consistência, com as imagens dos verbetes efetivamente abertas:
 - ፈጠረ/ፍጥረት, fṭr: criar/criação, Leslau p.171-172/PDF223-224; a acepção inventar não decide estes contextos.
 - ምጽናዓት, ṣnʿ: firmamento, p.559/PDF611. Não modernizar a cosmologia.
-- ክረምት: inverno/estação chuvosa, p.292/PDF344; መጸው: primavera/estação das flores, p.331/PDF383; ማእረር: colheita, p.39/PDF91; ሐጋይ: verão/estação seca, p.228/PDF280. Meses locais das definições não são datas do calendário brasileiro. Frio, qʷarr, p.443/PDF495; calor, mawq, p.375/PDF427.
+- ክረምት: inverno/estação chuvosa, p.292/PDF344; መጸው: primavera/estação das flores, p.331/PDF383; ማእረር: colheita, p.39/PDF91; ሐጋይ: verão/estação seca, p.228/PDF280. Meses locais das definições não são datas do calendário brasileiro. Frio, qʷarr, p.443/PDF495; calor, መርቄ, marqe, calor forte, em raqaya II, p.473/PDF525, imagem aberta em 08/12/2026. A indicação anterior mawq, p.375/PDF427, vinha de uma troca indevida da palavra recebida e está anulada; a palavra portuguesa não mudou.
 - ዐናብርት: criaturas marinhas, singular ʿanbar, baleia/monstro marinho, p.64/PDF116; sem espécie zoológica fixada.
 - ጠል: orvalho, p.591/PDF643; ምዕቃል: reservatório, p.67/PDF119.
 - አርእስት: cabeças/chefes, rʾs, p.458/PDF510; em 2:23 preservada a imagem cabeças, com referente em nota.
@@ -419,46 +425,47 @@ Escolhas lexicais para consistência, com as imagens dos verbetes efetivamente a
 A opção [neve][?] em 2:2 vem da citação grega antiga χιόνος, Epifânio, CSCO510 p.258/PDF275; Abbott-Smith χιών p.482/PDF496, imagem aberta. O ge’ez lê tudo. Esta escolha comparada está identificada no corpo e nas notas, não foi atribuída ao léxico ge’ez.
 
 
-## Jubileus 4: propostas da tradição ge’ez, 07/12/2026
+## Jubileus 4: propostas da tradição ge’ez, 07/12/2026; revisto em 08/12/2026
 
-Trinta e três propostas de nomes/termos, não aprovação onomástica. Não substituem formas hebraicas/aramaicas dos outros corpora. Transliterações de trabalho, sem restituição certa da pronúncia antiga. (ሃ) registra a forma final encontrada na fonte, distinguida no trabalho do nome proposto em português; a segmentação também continua sujeita a revisão. Para nomes sem verbete próprio confirmado, não se fixa etimologia a partir de raízes parecidas. O Leslau limita nomes próprios, p.XXII/PDF22, já aberto.
+Trinta e quatro linhas de nomes/termos, não aprovação onomástica: às trinta e três de 07/12 somou-se a grafia ኤኖስ de 4:13, que o impresso distingue de ሄኖስ(ሃ) de 4:11. As formas seguem a regra única registrada na seção de Jubileus 1. Não substituem formas hebraicas/aramaicas dos outros corpora. Transliterações de trabalho, sem restituição certa da pronúncia antiga. (ሃ) registra a forma final encontrada na fonte, distinguida no trabalho do nome proposto em português; a segmentação também continua sujeita a revisão. Para nomes sem verbete próprio confirmado, não se fixa etimologia a partir de raízes parecidas. O Leslau limita nomes próprios, p.XXII/PDF22, já aberto.
 
 | Original | Transliteração de trabalho | Forma no texto | Primeira ocorrência | Evidência e sentido |
 |---|---|---|---|---|
-| ቃየን | qāyen | Qayen (Caim) | 4:1 | CSCO510 p.21; nome de pessoa; etimologia não fixada |
+| ቃየን | qāyan | Qayan (Caim) | 4:1 | CSCO510 p.21; nome de pessoa; etimologia não fixada. Forma anterior Qayen corrigida em 08/12/2026: የ é de primeira ordem |
 | አቤል | ʾabēl | Abel | 4:1 | CSCO510 p.21; nome de pessoa; etimologia não fixada |
 | አዋን | ʾawān | Awan | 4:1 | CSCO510 p.21; nome de pessoa; etimologia não fixada |
 | ሴት | sēt | Set (Sete) | 4:7 | CSCO510 p.22-23; nome de pessoa; etimologia não fixada |
 | አዙራ | ʾazurā | Azura | 4:8 | CSCO510 p.23; nome de pessoa; etimologia não fixada |
-| ሄኖኅ(ሃ) | hēnoḫ(ha) | Henoh (Enoque) | 4:9 | CSCO510 p.23; nome de pessoa; etimologia não fixada |
-| ሄኖስ(ሃ) | hēnos(ha) | Henos (Enos) | 4:11 | CSCO510 p.23; nome de pessoa; etimologia não fixada |
-| ኖአም(ሃ) | noʾam(ha) | Noam | 4:13 | CSCO510 p.23; nome de pessoa; etimologia não fixada |
+| ኤኖኅ(ሃ) | ʾēnoḫ(hā) | Enoh (Enoque) | 4:9 | CSCO510 p.23/PDF40; nome de pessoa; etimologia não fixada. O impresso traz ኤ nas duas ocorrências do verso; a forma ሄኖኅ e o nome Henoh de 07/12 foram erro de leitura, anulados em 08/12/2026 |
+| ሄኖስ(ሃ) | hēnos(hā) | Henos (Enos) | 4:11 | CSCO510 p.23/PDF40; nome de pessoa; etimologia não fixada. Grafia com ሄ conferida no impresso |
+| ኤኖስ | ʾēnos | Enos | 4:13 | CSCO510 p.23/PDF40; a mesma pessoa de 4:11, escrita com ኤ no impresso. As duas grafias ficam como estão na fonte; não foram igualadas |
+| ኖአም(ሃ) | noʾam(hā) | Noam | 4:13 | CSCO510 p.23; nome de pessoa; etimologia não fixada |
 | ቃይናን | qāynān | Qaynan (Cainã) | 4:13 | CSCO510 p.23; nome de pessoa; etimologia não fixada |
-| ሙአሌሊት(ሃ) | muʾalēlīt(ha) | Mualelit | 4:14 | CSCO510 p.23-24; nome de pessoa; etimologia não fixada |
-| መላልኤል | malālʾēl | Melalel (Maalalel) | 4:14 | CSCO510 p.24; nome de pessoa; etimologia não fixada |
-| ዲና(ሃ) | dinā(ha) | Dina | 4:15 | CSCO510 p.24; nome de pessoa; etimologia não fixada |
+| ሙአሌሊት(ሃ) | muʾalēlit(hā) | Mualelit | 4:14 | CSCO510 p.23-24; nome de pessoa; etimologia não fixada |
+| መላልኤል | malālʾēl | Malalel (Maalalel) | 4:14 | CSCO510 p.24; nome de pessoa; etimologia não fixada. Forma anterior Melalel corrigida em 08/12/2026: መ é de primeira ordem |
+| ዲና(ሃ) | dinā(hā) | Dina | 4:15 | CSCO510 p.24; nome de pessoa; etimologia não fixada |
 | በራክኤል | barākʾēl | Barakel | 4:15 | CSCO510 p.24; nome de pessoa; etimologia não fixada |
-| ያሬድ(ሃ) | yārēd(ha) | Yared (Jarede) | 4:15 | CSCO510 p.24; nome de pessoa; etimologia não fixada |
-| ትጉሃነ / ትጉሃን | teguhan, formas de trabalho | Teguhan (Vigilantes) | 4:15 | CSCO510 p.24; vigilantes, denominação angélica; Leslau p.571/PDF623 aberto |
+| ያሬድ(ሃ) | yārēd(hā) | Yared (Jarede) | 4:15 | CSCO510 p.24; nome de pessoa; etimologia não fixada |
+| ትጉሃነ / ትጉሃን | təguhāna / təguhān | Teguhan (Vigilantes) | 4:15 | CSCO510 p.24; vigilantes, denominação angélica; Leslau p.571/PDF623 aberto |
 | ባረከ | bāraka | Baraka | 4:16 | CSCO510 p.24; nome de pessoa; etimologia não fixada |
-| ራሱእያል | rāsuʾeyāl | Rasueyal | 4:16 | CSCO510 p.24; nome de pessoa; etimologia não fixada |
+| ራሱእያል | rāsuʾəyāl | Rasueyal | 4:16 | CSCO510 p.24; nome de pessoa; etimologia não fixada |
 | ሄኖክ | hēnok | Henok (Enoque) | 4:16 | CSCO510 p.24; nome de pessoa; etimologia não fixada |
-| እድኒ | ʾedni | Edni | 4:20 | CSCO510 p.25; nome de pessoa; etimologia não fixada |
+| እድኒ | ʾədni | Edni | 4:20 | CSCO510 p.25; nome de pessoa; etimologia não fixada |
 | ዳንኤል | dānʾēl | Danel (Daniel) | 4:20 | CSCO510 p.25; nome de pessoa; etimologia não fixada |
 | ማቱሳላ | mātusālā | Matusala (Matusalém) | 4:20 | CSCO510 p.25; nome de pessoa; etimologia não fixada |
-| ቀትር | qatr / qətr | Qetr (Meio-dia) | 4:25 | CSCO510 p.26; meio-dia; Sul/incenso são outras hipóteses discutidas, não fixadas; Leslau p.452/PDF504 aberto |
-| ጽባሕ | ṣabḥ / ṣəbāḥ | Tsebah (Aurora) [?] | 4:26 | CSCO510 p.26; manhã/aurora/oriente, leitura geográfica pendente; Leslau p.545/PDF597 aberto |
-| እድና(ሃ) | ʾednā(ha) | Edna | 4:27 | CSCO510 p.27; nome de pessoa; etimologia não fixada |
-| እዝራኤል | ʾezrāʾēl | Ezrael | 4:27 | CSCO510 p.27; nome de pessoa; etimologia não fixada |
+| ቀትር | qatr | Qatr (Meio-dia) | 4:25 | CSCO510 p.26; forma anterior Qetr corrigida em 08/12/2026, ቀ é de primeira ordem; meio-dia; Sul/incenso são outras hipóteses discutidas, não fixadas; Leslau p.452/PDF504 aberto |
+| ጽባሕ | ṣəbāḥ | Tsebah (Aurora) [?] | 4:26 | CSCO510 p.26; manhã/aurora/oriente, leitura geográfica pendente; Leslau p.545/PDF597 aberto |
+| እድና(ሃ) | ʾədnā(hā) | Edna | 4:27 | CSCO510 p.27; nome de pessoa; etimologia não fixada |
+| እዝራኤል | ʾəzrāʾēl | Ezrael | 4:27 | CSCO510 p.27; nome de pessoa; etimologia não fixada |
 | ላሜክ | lāmēk | Lamek (Lameque) | 4:27 | CSCO510 p.27; nome de pessoa; etimologia não fixada |
-| ቤተኖስ | bētenos | Betenos | 4:28 | CSCO510 p.27; nome de pessoa; etimologia não fixada |
+| ቤተኖስ | bētanos | Betanos | 4:28 | CSCO510 p.27; nome de pessoa; etimologia não fixada. Forma anterior Betenos corrigida em 08/12/2026: ተ é de primeira ordem |
 | ኖኅ | noḫ | Noh (Noé) | 4:28 | CSCO510 p.27; nome de pessoa; etimologia não fixada |
-| ዕምዛራ | ʿemzārā | Emzara | 4:33 | CSCO510 p.28; nome de pessoa; etimologia não fixada |
+| ዕምዛራ | ʿəmzārā | Emzara | 4:33 | CSCO510 p.28; nome de pessoa; etimologia não fixada |
 | ራኪኤል | rākiʾēl | Rakiel | 4:33 | CSCO510 p.28; nome de pessoa; etimologia não fixada |
-| ሴም(ሃ) | sēm(ha) | Sem | 4:33 | CSCO510 p.28; nome de pessoa; etimologia não fixada |
-| ካም(ሃ) | kām(ha) | Kam (Cam) | 4:33 | CSCO510 p.28; nome de pessoa; etimologia não fixada |
-| ያፌት(ሃ) | yāfēt(ha) | Yafet (Jafé) | 4:33 | CSCO510 p.28; nome de pessoa; etimologia não fixada |
+| ሴም(ሃ) | sēm(hā) | Sem | 4:33 | CSCO510 p.28; nome de pessoa; etimologia não fixada |
+| ካም(ሃ) | kām(hā) | Kam (Cam) | 4:33 | CSCO510 p.28; nome de pessoa; etimologia não fixada |
+| ያፌት(ሃ) | yāfēt(hā) | Yafet (Jafé) | 4:33 | CSCO510 p.28; nome de pessoa; etimologia não fixada |
 
-Henoh, filho de Qayen, e Henok, filho de Yared: pessoas e finais diferentes, não uniformizados. Edni e Edna: pessoas/formas diferentes. Irmã do pai e irmã foram mantidas na genealogia contra a emenda irmão do apoio inglês; isso não aprova os parentescos historicamente. Noh é associado à consolação no próprio relato, nzz p.412/PDF464, sem etimologia ge’ez demonstrada do nome; Yared é associado à descida dos anjos, sem fazer de wrd etimologia do nome. Set é associado a suscitar outra semente, não uma etimologia ge’ez comprovada.
+Enoh, ኤኖኅ, filho de Qayan, e Henok, ሄኖክ, filho de Yared: pessoas diferentes, com inicial e final diferentes na fonte, não uniformizados. Henos em 4:11 e Enos em 4:13 são a mesma pessoa em duas grafias do impresso, também não uniformizadas. Edni e Edna: pessoas/formas diferentes. Irmã do pai e irmã foram mantidas na genealogia contra a emenda irmão do apoio inglês; isso não aprova os parentescos historicamente. Noh é associado à consolação no próprio relato, nzz p.412/PDF464, sem etimologia ge’ez demonstrada do nome; Yared é associado à descida dos anjos, sem fazer de wrd etimologia do nome. Set é associado a suscitar outra semente, não uma etimologia ge’ez comprovada.
 
-Escolhas lexicais: nūḫ, prolongamento [de vida] [?] em 4:4, Leslau p.409/PDF461; não fugitivo por memória. Saḥw, consumindo-se [de pesar] [?] em 4:7, p.495/PDF547, significado contextual ainda aberto. Subāʿēhōmu, a semana de seus jubileus [?] em 4:18: singular preservado, não ciclo de sete jubileus declarado certo. ʿĀlam, mundo [?] em 4:23, alternativas era/eternidade, p.61/PDF113. Maset, tarde, p.368/PDF420; saṭawa/tasaṭwa, aceitar, p.519/PDF571; nəway, instrumento, p.410/PDF462; ʾaḥadu, um/mesmo, p.12/PDF64; bahla, dizer, p.89/PDF141. As imagens foram abertas e as consultas/limites estão nos arquivos de trabalho. A expressão ʿagʷāla ʾamaḥəyāw, humanos, é literalmente prole da mãe dos vivos, p.11/PDF63; literal em nota, sentido idiomático no corpo. ʾAyḫ, dilúvio, p.49/PDF101.
+Escolhas lexicais: nūḫ, prolongamento [de vida] [?] em 4:4, Leslau p.409/PDF461; não fugitivo por memória. Lāḥawa, lamentar, em 4:7, forma ይላሕዉ, Leslau p.312/PDF364, imagem aberta em 08/12/2026. A indicação anterior saḥw, consumindo-se [de pesar] [?], p.495/PDF547, nasceu de uma letra trocada na transcrição recebida e está retirada junto com a dúvida. Təzmədd, linhagens, em 4:18, forma ትዝምደ, verbete zmd, p.638/PDF690; gerações fica reservado a ትውልድ, como em 4:19. Subāʿēhōmu, a semana de seus jubileus [?] em 4:18: singular preservado, não ciclo de sete jubileus declarado certo. ʿĀlam, mundo [?] em 4:23, alternativas era/eternidade, p.61/PDF113. Maset, tarde, p.368/PDF420; saṭawa/tasaṭwa, aceitar, p.519/PDF571; nəway, instrumento, p.410/PDF462; ʾaḥadu, um/mesmo, p.12/PDF64; bahla, dizer, p.89/PDF141. As imagens foram abertas e as consultas/limites estão nos arquivos de trabalho. A expressão ʿagʷāla ʾamaḥəyāw, humanos, é literalmente prole da mãe dos vivos, p.11/PDF63; literal em nota, sentido idiomático no corpo. ʾAyḫ, dilúvio, p.49/PDF101.

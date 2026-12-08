@@ -1,29 +1,29 @@
 {
   "livro": "መጽሐፈ ኩፋሌ (Livro das Divisões; Jubileus)",
   "capitulo": 4,
-  "data": "07/12/2026",
+  "data": "07/12/2026; revisto em 08/12/2026",
   "estado": "rascunho",
   "base_continua": "Ge’ez de VanderKam CSCO510 p.21-28/PDF38-45; Ran HaCohen F35, retificações em trabalho",
-  "limites": "Sobreposição selecionada com 11Q12, frag.1,1-11, Study Edition p.1204,1206/PDF1229,1231. Apoio CSCO511 p.22-31/PDF59-68 comparado depois do primeiro rascunho, exceto exposições declaradas. Parentescos, unidades e nomes não substituídos pelas emendas inglesas. Não é colação exaustiva.",
+  "limites": "Sobreposição selecionada com 11Q12, frag.1,1-11, Study Edition p.1204,1206/PDF1229,1231. Apoio CSCO511 p.22-31/PDF59-68 comparado depois do primeiro rascunho, exceto exposições declaradas. Parentescos, unidades e nomes não substituídos pelas emendas inglesas. Não é colação exaustiva. Texto ge’ez do capítulo relido inteiro contra o impresso CSCO510 em 08/12/2026.",
   "registros": [
     {
       "unidade": "4:1",
       "geez": "ወበሣልስ ፡ ሱባዔ ፡ በካልእ ፡ ኢዮቤልዉ ፡ ወለደቶ ፡ ለቃየን ፡ ወበራብዕ ፡ ወለደቶ ፡ ለአቤል ። ወበኃምስ ፡ ወለደታ ፡ ለአዋን ፡ ወለቱ ።",
-      "portugues": "E na terceira semana [de anos] do segundo jubileu ela deu à luz Qayen (Caim) para ele; na quarta, deu à luz Abel; e na quinta, deu à luz Awan, sua filha.",
+      "portugues": "E na terceira semana [de anos] do segundo jubileu ela deu à luz Qayan (Caim); na quarta, deu à luz Abel; e na quinta, deu à luz Awan, sua filha.",
       "nota_id": "J04-N01",
       "nota_titulo": "Nascimentos e unidade",
-      "nota": "CSCO510 p.21-28/PDF38-45, 4:1. Semanas [de anos] é esclarecimento do calendário, não palavra nova atribuída ao manuscrito. Só Awan é chamada sua filha. Não foram acrescentados anos absolutos calculados do apoio.",
+      "nota": "CSCO510 p.21-28/PDF38-45, 4:1. Semanas [de anos] é esclarecimento do calendário, não palavra nova atribuída ao manuscrito. Só Awan é chamada sua filha. Não foram acrescentados anos absolutos calculados do apoio. Revisão de 08/12/2026: retirado para ele do primeiro português. O sufixo de ወለደቶ só anuncia o objeto introduzido por ለ, como em ወለደቶ ፡ ለአቤል na mesma frase; não há um para ele na fonte.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.21-28/PDF38-45; Ran HaCohen F35, retificações em trabalho"
     },
     {
       "unidade": "4:2",
-      "geez": "ወበቀዳሚሁ ፡ ለኢዮቤልዉ ፡ ሣልስ ፡ ቀተሎ ፡ ቃየን ፡ ለአቤል ፡ እስመ ፡ ተወከፍነ ፡ እምእደሁ ፡ ቍርባኖ ፡ ወእምእደ ፡ ቃየን ፡ ኢተወከፍነ ።",
+      "geez": "ወበቀዳሚሁ ፡ ለኢዮቤልዉ ፡ ሣልስ ፡ ቀተሎ ፡ ቃየን ፡ ለአቤል ፡ እስመ ፡ ተወከፍነ ፡ እምእዴሁ ፡ ቍርባኖ ፡ ወእምእደ ፡ ቃየንሰ ፡ ኢተወከፍነ ።",
       "geez_recebido": "ወበቀዳሚሁ ፡ ለኢዮቤልዉ ፡ ሣልስ ፡ ቀተሎ ፡ ቃየን ፡ ወልደ ፡ በታስዕ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ቀዳሚ ፡ በሣልስ ፡ ዓመት ፡ በሱባዔሁ ፡ ለዝ ፡ ወጸውዐ ፡ ስሞ ፡ መላልኤል ።",
-      "portugues": "E no primeiro [período] do terceiro jubileu[?], Qayen matou Abel, pois aceitamos de sua mão a oferta dele, mas da mão de Qayen não aceitamos.",
+      "portugues": "E no primeiro [período] do terceiro jubileu[?], Qayan matou Abel, pois aceitamos de sua mão a oferta dele, mas da mão de Qayan não aceitamos.",
       "nota_id": "J04-N02",
       "nota_titulo": "Deslocamento e aceitamos",
-      "nota": "CSCO510 p.21-28/PDF38-45, 4:2. O recebido traz parte da genealogia de 4:14 após matou Qayen. Reposto de CSCO510 p.21-22/PDF38-39. Minha primeira transcrição manual também perdeu o -na dos dois verbos; a comparação apontou e a ampliação confirmou ተወከፍነ / ኢተወከፍነ: aceitamos/não aceitamos, primeira pessoa plural angélica. Primeiro português preservado, sem fingir que já estava correto. Primeiro do terceiro jubileu não explicita ano/semana; [período][?] conserva a dificuldade.",
+      "nota": "CSCO510 p.21-28/PDF38-45, 4:2. O recebido traz parte da genealogia de 4:14 após matou Qayan. Reposto de CSCO510 p.21-22/PDF38-39. Minha primeira transcrição manual também perdeu o -na dos dois verbos; a comparação apontou e a ampliação confirmou ተወከፍነ / ኢተወከፍነ: aceitamos/não aceitamos, primeira pessoa plural angélica. Primeiro português preservado, sem fingir que já estava correto. Primeiro do terceiro jubileu não explicita ano/semana; [período][?] conserva a dificuldade. Revisão de 08/12/2026: a cópia manual ainda diferia do impresso em duas formas, እምእዴሁ e ቃየንሰ, CSCO510 p.22/PDF39, linhas 1-2; corrigidas. A partícula -ሰ marca o contraste já expresso por mas.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.21-28/PDF38-45; Ran HaCohen F35, retificações em trabalho"
     },
@@ -42,7 +42,7 @@
       "unidade": "4:4",
       "geez": "ወዘለፎ ፡ እግዚአብሔር ፡ ለቃየን ፡ በእንተ ፡ አቤል ፡ በእንተ ፡ ዘቀተሎ ፡ ወገብረ ፡ ሎቱ ፡ ኑኅ ፡ ዲበ ፡ ምድር ፡ በእንተ ፡ ደመ ፡ እኁሁ ፡ ወረገሞ ፡ በዲበ ፡ ምድር ።",
       "geez_recebido": "ወዘለፎ ፡ እግዚአብሔር ፡ ለቃየን ፡ በእንተ ፡ አቤል ፡ በእንተ ፡ ዘቀተሎ ፡ ወገብረ ፡ ሎቱ ፡ ኑኅ ፡ ዲበ ፡ ምድር ፡ በእንተ ፡ ደመ ፡ እፓኑሁ ፡ ወረገሞ ፡ በዲበ ፡ ምድር ።",
-      "portugues": "E Egziabher (Deus) censurou Qayen por causa de Abel, porque o matou; concedeu-lhe prolongamento [de vida] sobre a terra[?], por causa do sangue de seu irmão, e o amaldiçoou sobre a terra.",
+      "portugues": "E Egziabher (Deus) censurou Qayan por causa de Abel, porque o matou; concedeu-lhe prolongamento [de vida] sobre a terra[?], por causa do sangue de seu irmão, e o amaldiçoou sobre a terra.",
       "nota_id": "J04-N04",
       "nota_titulo": "Duração, não fugitivo",
       "nota": "CSCO510 p.21-28/PDF38-45, 4:4. Nūḫ significa comprimento/duração: Leslau p.409/PDF461, imagem aberta. Prolongamento [de vida][?] marca a explicitação e a dificuldade contextual de concessão junto da maldição. A expectativa de fugitivo foi descartada como automatismo de Gênesis. CSCO511 p.22-23/PDF59-60 discute duração, adiamento e empréstimo hebraico; não afirmamos consulta direta aos autores que ele apenas cita. Irmão foi corrigido contra o impresso.",
@@ -73,11 +73,11 @@
     },
     {
       "unidade": "4:7",
-      "geez": "ወሀለዉ ፡ አዳም ፡ ወብእሲቱ ፡ እንዘ ፡ ይሳሕዉ ፡ በእንተ ፡ አቤል ፡ አርባዕተ ፡ ሱባዔ ፡ ዓመት ። ወበራብዕ ፡ ዓመት ፡ ዘሱባዔ ፡ ኃምስ ፡ ተፈሥሑ ። ወአእመራ ፡ ዳግመ ፡ ለብእሲቱ ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ ወሰመዮ ፡ ስሞ ፡ ሴት ፡ እስመ ፡ ይቤ ፡ አንሥአ ፡ ለነ ፡ እግዚአብሔር ፡ ዘርአ ፡ ውስተ ፡ ምድር ፡ ካልአ ፡ ህየንተ ፡ አቤል ፡ እስመ ፡ ቀተሎ ፡ ቃየን ።",
-      "portugues": "E Adam e sua mulher ficaram consumindo-se [de pesar][?] por Abel durante quatro semanas de anos. No quarto ano da quinta semana alegraram-se. Ele conheceu novamente sua mulher, e ela lhe deu à luz um filho. Chamou seu nome Set (Sete), pois disse: “Egziabher levantou para nós outra semente na terra em lugar de Abel, pois Qayen o matou”.",
+      "geez": "ወሀለዉ ፡ አዳም ፡ ወብእሲቱ ፡ እንዘ ፡ ይላሕዉ ፡ በእንተ ፡ አቤል ፡ አርባዕተ ፡ ሱባዔ ፡ ዓመት ። ወበራብዕ ፡ ዓመት ፡ ዘሱባዔ ፡ ኃምስ ፡ ተፈሥሑ ። ወአእመራ ፡ ዳግመ ፡ ለብእሲቱ ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ ወሰመዮ ፡ ስሞ ፡ ሴት ፡ እስመ ፡ ይቤ ፡ አንሥአ ፡ ለነ ፡ እግዚአብሔር ፡ ዘርአ ፡ ውስተ ፡ ምድር ፡ ካልአ ፡ ህየንተ ፡ አቤል ፡ እስመ ፡ ቀተሎ ፡ ቃየን ።",
+      "portugues": "E Adam e sua mulher ficaram lamentando por Abel durante quatro semanas de anos. No quarto ano da quinta semana alegraram-se. Ele conheceu novamente sua mulher, e ela lhe deu à luz um filho. Chamou seu nome Set (Sete), pois disse: “Egziabher levantou para nós outra semente na terra em lugar de Abel, pois Qayan o matou”.",
       "nota_id": "J04-N07",
       "nota_titulo": "Luto e Set",
-      "nota": "CSCO510 p.21-28/PDF38-45, 4:7. Saḥw, Leslau p.495/PDF547, inclui definhar/languir, além de extensão/dispersão. Consumindo-se [de pesar][?] é contextual, favorecido pelo contraste alegraram-se, sem prova isolada do verbete. 11Q12,1,4, p.1204/PDF1229, conserva על הבל ארבע שבועות, por Abel quatro semanas; o verbo de luto na reconstrução do editor não foi tratado como inteiro conservado. Set é associado pelo relato a levantar outra semente, não etimologizado automaticamente em ge’ez.",
+      "nota": "CSCO510 p.21-28/PDF38-45, 4:7. O impresso traz ይላሕዉ, CSCO510 p.22/PDF39, linha 12; a transcrição recebida trocou ላ por ሳ, a mesma falha já corrigida em ጽላተ e አምላክነ, e a troca não tinha sido percebida. Lāḥawa é lamentar, prantear, chorar por: Leslau p.312/PDF364, verbete aberto em imagem em 08/12/2026. O primeiro português consumindo-se [de pesar][?] foi construído sobre a letra errada, com saḥw p.495/PDF547, e está retirado junto com sua dúvida. Ficou lamentando. 11Q12,1,4, p.1204/PDF1229, conserva על הבל ארבע שבועות, por Abel quatro semanas; o verbo de luto na reconstrução do editor não foi tratado como inteiro conservado. Set é associado pelo relato a levantar outra semente, não etimologizado automaticamente em ge’ez.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.21-28/PDF38-45; Ran HaCohen F35, retificações em trabalho",
       "comparacoes": [
@@ -101,12 +101,12 @@
     },
     {
       "unidade": "4:9",
-      "geez": "ወነሥአ ፡ ቃየን ፡ ለአዋን ፡ እኅቱ ፡ ሎቱ ፡ ብእሲተ ፡ ወወለደት ፡ ሎቱ ፡ ሄኖኅሃ ፡ በፍጸሚ ፡ ራብዕ ፡ ኢዮቤልዉ ። ወበአሐዱ ፡ ዓመት ፡ ዘሱባዔ ፡ ቀዳሚ ፡ ኃምስ ፡ ኢዮቤልዉ ፡ ተሐንጹ ፡ አብያት ፡ ውስተ ፡ ምድር ፡ ወሐነጸ ፡ ቃየን ፡ ሀገረ ፡ ወሰመያ ፡ ስማ ፡ በስመ ፡ ወልዱ ፡ ሄኖኅ ።",
+      "geez": "ወነሥአ ፡ ቃየን ፡ ለአዋን ፡ እኅቱ ፡ ሎቱ ፡ ብእሲተ ፡ ወወለደት ፡ ሎቱ ፡ ኤኖኅሃ ፡ በፍጻሜ ፡ ራብዕ ፡ ኢዮቤልዉ ። ወበአሐዱ ፡ ዓመት ፡ ዘሱባዔ ፡ ቀዳሚ ፡ ኃምስ ፡ ኢዮቤልዉ ፡ ተሐንጹ ፡ አብያት ፡ ውስተ ፡ ምድር ፡ ወሐነጸ ፡ ቃየን ፡ ሀገረ ፡ ወሰመያ ፡ ስማ ፡ በስመ ፡ ወልዱ ፡ ኤኖኅ ።",
       "geez_recebido": "ወነሥአ ፡ ቃየን ፡ ለአዋን ፡ እኅቱ ፡ ሎቱ ፡ ብእሲተ ፡ ወወለደት ፡ ሎቱ ፡ ኡኖኅሃ ፡ በፍጸሚ ፡ ራብዕ ፡ ኢዮቤልዉ ። ወበአሐዱ ፡ ዓመት ፡ ዘሱባዔ ፡ ቀዳሚ ፡ ኃምስ ፡ ኢዮቤልዉ ፡ ተሐንጹ ፡ አብያት ፡ ውስተ ፡ ምድር ፡ ወሐነጸ ፡ ቃየን ፡ ሀገረ ፡ ወሰመያ ፡ ስማ ፡ በስመ ፡ ወልዱ ፡ ኡኖኅ ።",
-      "portugues": "E Qayen tomou Awan, sua irmã, por mulher para si, e ela lhe deu à luz Henoh (Enoque), ao fim do quarto jubileu. No primeiro ano da primeira semana do quinto jubileu foram edificadas casas na terra. Qayen edificou uma cidade e chamou seu nome pelo nome de seu filho Henoh.",
+      "portugues": "E Qayan tomou Awan, sua irmã, por mulher para si, e ela lhe deu à luz Enoh (Enoque), ao fim do quarto jubileu. No primeiro ano da primeira semana do quinto jubileu foram edificadas casas na terra. Qayan edificou uma cidade e chamou seu nome pelo nome de seu filho Enoh.",
       "nota_id": "J04-N09",
-      "nota_titulo": "Irmã e Henoh",
-      "nota": "CSCO510 p.21-28/PDF38-45, 4:9. Irmã foi mantido sem suavização. Proposta Henoh, ሄኖኅ, duas ocorrências na p.23/PDF40, inicial do recebido retificada. O final h difere do k de Henok em 4:16; são genealogias e pessoas distintas. 11Q12,1,8-11, p.1204,1206/PDF1229,1231, sobrepõe-se a esposa, jubileu, casas e nomeação; texto lacunoso, não frase inteira segura para cada ponto.",
+      "nota_titulo": "Irmã e Enoh",
+      "nota": "CSCO510 p.21-28/PDF38-45, 4:9. Irmã foi mantido sem suavização. O impresso traz ኤኖኅ nas duas ocorrências, CSCO510 p.23/PDF40, linhas 4 e 7, e o aparato dá ኤኖኅ como lema, com ሄ- só como variante de quatro manuscritos. O recebido trazia ኡ, falha da cópia digital para ኤ; a retificação de 07/12 para ሄኖኅ foi um palpite errado e está anulada. Proposta Enoh. A inicial e o final diferem de Henok, ሄኖክ, de 4:16; são genealogias e pessoas distintas. No mesmo verso foi corrigido በፍጻሜ, ao fim, contra a forma defeituosa do recebido. 11Q12,1,8-11, p.1204,1206/PDF1229,1231, sobrepõe-se a esposa, jubileu, casas e nomeação; texto lacunoso, não frase inteira segura para cada ponto.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.21-28/PDF38-45; Ran HaCohen F35, retificações em trabalho"
     },
@@ -122,12 +122,12 @@
     },
     {
       "unidade": "4:11",
-      "geez": "ወበሱባዔ ፡ ኃምስ ፡ ዘኃምስ ፡ ኢዮቤልዉ ፡ ነሥአ ፡ ሴት ፡ ለአዙራ ፡ እኅቱ ፡ ሎቱ ፡ ብእሲተ ፡ ወበራብዑ ፡ ሎቱ ፡ ወለደት ፡ ሎቱ ፡ ሄኖስሃ ፡",
+      "geez": "ወበሱባዔ ፡ ኃምስ ፡ ዘኃምስ ፡ ኢዮቤልዉ ፡ ነሠአ ፡ ሴት ፡ ለአዙራ ፡ እኅቱ ፡ ሎቱ ፡ ብእሲተ ፡ ወበራብዑ ፡ ሎቱ ፡ ወለደት ፡ ሎቱ ፡ ሄኖስሃ ፡",
       "geez_recebido": "ወበሱባዔ ፡ ኃምስ ፡ ዘኃምስ ፡ ኢዮቤልዉ ፡ ነሠአ ፡ ሴት ፡ ለአዙራ ፡ እኅቱ ፡ ሎቱ ፡ ብእሲተ ፡ ወበራብዑ ፡ ሎቱ ፡ ወለደት ፡ ሎቱ ፡ ሄኖስሃ ፡",
       "portugues": "E na quinta semana do quinto jubileu Set tomou Azura, sua irmã, por mulher para si. No quarto [ano] dela, ela lhe deu à luz Henos (Enos).",
       "nota_id": "J04-N11",
       "nota_titulo": "Quarto ano",
-      "nota": "CSCO510 p.21-28/PDF38-45, 4:11. [Ano] supre a elipse no quarto dela. A quinta semana é o antecedente; não se mudou para sexta por cálculo externo. Henos é proposta com as ocorrências 4:11/13 conferidas no impresso.",
+      "nota": "CSCO510 p.21-28/PDF38-45, 4:11. [Ano] supre a elipse no quarto dela. A quinta semana é o antecedente; não se mudou para sexta por cálculo externo. O impresso traz aqui ሄኖስሃ, Henos, e em 4:13 ኤኖስ, Enos; o aparato de CSCO510 p.23/PDF40 confirma os dois lemas. As duas grafias do impresso foram mantidas, cada uma em seu verso. O impresso também traz ነሠአ neste verso, com ነሥአ só como variante no aparato; a transcrição recebida estava certa e a retificação de 07/12 está anulada. O sentido, tomou, não muda.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.21-28/PDF38-45; Ran HaCohen F35, retificações em trabalho"
     },
@@ -143,12 +143,12 @@
     },
     {
       "unidade": "4:13",
-      "geez": "ወበሳብዕ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ሣልስ ፡ ነሥአ ፡ ሄኖስ ፡ ኖአምሃ ፡ እኅቶ ፡ ሎቱ ፡ ብእሲተ ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በሣልስ ፡ ዓመት ፡ ዘኃምስ ፡ ሱባዔ ፡ ወሰመዮ ፡ ስሞ ፡ ቃይናን ።",
+      "geez": "ወበሳብዕ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ሣልስ ፡ ነሥአ ፡ ኤኖስ ፡ ኖአምሃ ፡ እኅቶ ፡ ሎቱ ፡ ብእሲተ ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በሣልስ ፡ ዓመት ፡ ዘኃምስ ፡ ሱባዔ ፡ ወሰመዮ ፡ ስሞ ፡ ቃይናን ።",
       "geez_recebido": "ወበሳብዕ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ሣልስ ፡ ነሥአ ፡ ኡኖስ ፡ ኖአምሃ ፡ እኅቶ ፡ ሎቱ ፡ ብእሲተ ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በሣልስ ፡ ዓመት ፡ ዘኃምስ ፡ ሱባዔ ፡ ወሰመዮ ፡ ስሞ ፡ ቃይ ፡ ናን ።",
-      "portugues": "E no sétimo jubileu, na terceira semana, Henos tomou Noam, sua irmã, por mulher para si. Ela lhe deu à luz um filho no terceiro ano da quinta semana, e ele chamou seu nome Qaynan (Cainã).",
+      "portugues": "E no sétimo jubileu, na terceira semana, Enos tomou Noam, sua irmã, por mulher para si. Ela lhe deu à luz um filho no terceiro ano da quinta semana, e ele chamou seu nome Qaynan (Cainã).",
       "nota_id": "J04-N13",
-      "nota_titulo": "Henos e Qaynan",
-      "nota": "CSCO510 p.21-28/PDF38-45, 4:13. Inicial de Henos corrigida contra 4:11; Qaynan unido através da quebra de linha, confirmado em 4:14. Falhas digitais não viraram variantes manuscritas. Noam não foi identificada silenciosamente com outra mulher de nome parecido.",
+      "nota_titulo": "Enos e Qaynan",
+      "nota": "CSCO510 p.21-28/PDF38-45, 4:13. O impresso traz ኤኖስ, CSCO510 p.23/PDF40, linha 13, lema do aparato; o recebido trazia ኡ, falha da cópia digital para ኤ, e a retificação de 07/12 para ሄኖስ, copiada de 4:11, está anulada. Ficou Enos aqui e Henos em 4:11, como no impresso; Qaynan unido através da quebra de linha, confirmado em 4:14. Falhas digitais não viraram variantes manuscritas. Noam não foi identificada silenciosamente com outra mulher de nome parecido.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.21-28/PDF38-45; Ran HaCohen F35, retificações em trabalho"
     },
@@ -156,20 +156,20 @@
       "unidade": "4:14",
       "geez": "ወበፍጸሜ ፡ ሳምን ፡ ኢዮቤልዉ ፡ ነሥአ ፡ ሎቱ ፡ ቃይናን ፡ ብእሲተ ፡ ሙአሌሊትሃ ፡ እኅቶ ፡ ሎቱ ፡ ብእሲተ ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በታስዕ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ቀዳሚ ፡ በሣልስ ፡ ዓመት ፡ በሱባዔሁ ፡ ለዝ ፡ ወጸውዐ ፡ ስሞ ፡ መላልኤል ።",
       "geez_recebido": "ወበፍጸሜ ፡ ሳምን ፡ ኢዮቤልዉ ፡ ነሥአ ፡ ሎቱ ፡ ቃይናን ፡ ብእሲተ ፡ ሙአሌሊትሃ ፡ እኅቶ ፡ ሎቱ ፡ ብእሲተ ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በታስዕ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ቀዳሚ ፡ በሣልስ ፡ ዓመት ፡ በሱባዔሁ ፡ ለዝ ፡ ወጸውዐ ፡ ስሞ ፡ መሳልኡል ።",
-      "portugues": "E ao fim do oitavo jubileu Qaynan tomou para si uma mulher, Mualelit, sua irmã, por mulher para si. Ela lhe deu à luz um filho no nono jubileu, na primeira semana, no terceiro ano dessa semana; chamou seu nome Melalel (Maalalel).",
+      "portugues": "E ao fim do oitavo jubileu Qaynan tomou para si uma mulher, Mualelit, sua irmã, por mulher para si. Ela lhe deu à luz um filho no nono jubileu, na primeira semana, no terceiro ano dessa semana; chamou seu nome Malalel (Maalalel).",
       "nota_id": "J04-N14",
       "nota_titulo": "Por mulher para si",
-      "nota": "CSCO510 p.21-28/PDF38-45, 4:14. Repetição preservada depois da identificação da esposa. CSCO511 p.24-25/PDF61-62 declara que omite essas retomadas no inglês; o português as mantém. Melalel corrigido contra p.24/PDF41 e a repetição em 4:15.",
+      "nota": "CSCO510 p.21-28/PDF38-45, 4:14. Repetição preservada depois da identificação da esposa. CSCO511 p.24-25/PDF61-62 declara que omite essas retomadas no inglês; o português as mantém. Malalel corrigido contra p.24/PDF41 e a repetição em 4:15.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.21-28/PDF38-45; Ran HaCohen F35, retificações em trabalho"
     },
     {
       "unidade": "4:15",
-      "geez": "ወበካልእ ፡ ሱባዔ ፡ ዘዓሥር ፡ ኢዮቤልዉ ፡ ነሥአ ፡ ሎቱ ፡ መላልኤል ፡ ብእሲተ ፡ ዲናሃ ፡ ወለተ ፡ በራክኤል ፡ ወለተ ፡ እኅተ ፡ አቡሁ ፡ ሎቱ ፡ ብእሲተ ። ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በሱባዔ ፡ ሣልስ ፡ በሳድስ ፡ ዓመቱ ፡ ወጸውዐ ፡ ስሞ ፡ ያሬድሃ ፡ እስመ ፡ በመዋዕሊሁ ፡ ወረዱ ፡ መላእክተ ፡ እግዚአብሔር ፡ ውስተ ፡ ምድር ፡ እለ ፡ ተሰምዩ ፡ ትጉሃነ ፡ ከመ ፡ ይምሀርዎሙ ፡ ለደቂቀ ፡ እጓለ ፡ እመሕያው ፡ ወይገብሩ ፡ ፍትሐ ፡ ወርትዐ ፡ በዲበ ፡ ምድር ።",
-      "portugues": "E na segunda semana do décimo jubileu Melalel tomou para si uma mulher, Dina, filha de Barakel, filha da irmã de seu pai, por mulher para si. Ela lhe deu à luz um filho na terceira semana, no sexto ano dela; chamou seu nome Yared (Jarede), pois nos seus dias desceram à terra os anjos de Egziabher chamados Teguhan (Vigilantes), para ensinarem os filhos dos humanos e fazerem juízo e retidão sobre a terra[?].",
+      "geez": "ወበካልእ ፡ ሱባዔ ፡ ዘዓሥር ፡ ኢዮቤልዉ ፡ ነሥአ ፡ ሎቱ ፡ መላልኤል ፡ ብእሲተ ፡ ዲናሃ ፡ ወለተ ፡ በራክኤል ፡ ወለተ ፡ እኅተ ፡ አቡሁ ፡ ሎቱ ፡ ብእሲተ ። ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በሱባዔ ፡ ሣልስ ፡ በሳድስ ፡ ዓመቱ ፡ ወጸውዐ ፡ ስሞ ፡ ያሬድሃ ፡ እስመ ፡ በመዋዕሊሁ ፡ ወረዱ ፡ መላእክተ ፡ እግዚአብሔር ፡ ውስተ ፡ ምድር ፡ እለ ፡ ተሰምዩ ፡ ትጉሃነ ፡ ከመ ፡ ይምሀርዎሙ ፡ ለደቂቀ ፡ እጓለ ፡ እመሕያው ፡ ወይግበሩ ፡ ፍትሐ ፡ ወርትዐ ፡ በዲበ ፡ ምድር ።",
+      "portugues": "E na segunda semana do décimo jubileu Malalel tomou para si uma mulher, Dina, filha de Barakel, filha da irmã de seu pai, por mulher para si. Ela lhe deu à luz um filho na terceira semana, no sexto ano dela; chamou seu nome Yared (Jarede), pois nos seus dias desceram à terra os anjos de Egziabher chamados Teguhan (Vigilantes), para ensinarem os filhos dos humanos e fazerem juízo e retidão sobre a terra[?].",
       "nota_id": "J04-N15",
       "nota_titulo": "Irmã do pai e Teguhan",
-      "nota": "CSCO510 p.21-28/PDF38-45, 4:15. A base diz irmã do pai. CSCO511 p.25/PDF62 imprime irmão do pai por hipótese da passagem grego-etíope e listas paralelas; não foi adotado como palavra conservada. Teguhan, vigilantes, Leslau tagḥa/taguḥ p.571/PDF623 aberto. Yared é associado no relato à descida, sem etimologia ge’ez demonstrada. [?] conserva a ambiguidade do sujeito plural que fará juízo e retidão.",
+      "nota": "CSCO510 p.21-28/PDF38-45, 4:15. A base diz irmã do pai. CSCO511 p.25/PDF62 imprime irmão do pai por hipótese da passagem grego-etíope e listas paralelas; não foi adotado como palavra conservada. Teguhan, vigilantes, Leslau tagḥa/taguḥ p.571/PDF623 aberto. Yared é associado no relato à descida, sem etimologia ge’ez demonstrada. [?] conserva a ambiguidade do sujeito plural que fará juízo e retidão. Revisão de 08/12/2026: o impresso traz ወይግበሩ, CSCO510 p.24/PDF41, linha 8, forma dependente de para que, como ensinarem; o recebido trazia ወይገብሩ. O português para ensinarem e fazerem já correspondia.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.21-28/PDF38-45; Ran HaCohen F35, retificações em trabalho"
     },
@@ -179,28 +179,28 @@
       "portugues": "E no décimo primeiro jubileu Yared tomou para si uma mulher, e seu nome [era] Baraka, filha de Rasueyal, filha da irmã de seu pai, por mulher para si, na quarta semana deste jubileu. Ela lhe deu à luz um filho na quinta semana, no quarto ano do jubileu[?]; chamou seu nome Henok (Enoque).",
       "nota_id": "J04-N16",
       "nota_titulo": "Baraka e a data",
-      "nota": "CSCO510 p.21-28/PDF38-45, 4:16. Nomes segundo p.24/PDF41, sem etimologias fixadas. Irmã do pai mantido contra a emenda inglesa. Do jubileu depois do quarto ano cria ligação difícil com quinta semana: [?], sem ano absoluto 522 no corpo. Henok conserva k, diferente de Henoh.",
+      "nota": "CSCO510 p.21-28/PDF38-45, 4:16. Nomes segundo p.24/PDF41, sem etimologias fixadas. Irmã do pai mantido contra a emenda inglesa. Do jubileu depois do quarto ano cria ligação difícil com quinta semana: [?], sem ano absoluto 522 no corpo. Henok conserva a inicial h e o k final, diferente de Enoh, ኤኖኅ, de 4:9.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.21-28/PDF38-45; Ran HaCohen F35, retificações em trabalho"
     },
     {
       "unidade": "4:17",
-      "geez": "ውእቱ ፡ ቀዳሚ ፡ ተምህረ ፡ መጽሐፈ ፡ ወትምህርተ ፡ ወጥበበ ፡ እምእጓለ ፡ እመሕያው ፡ እምእለ ፡ ተወልዱ ፡ ዲበ ፡ ምድር ። ወዘጸሐፈ ፡ ተአምረ ፡ ሰማይ ፡ በከመ ፡ ሥረዓተ ፡ አውራኂሆሙ ፡ ውስተ ፡ መጽሐፍ ። ከመ ፡ ያእምሩ ፡ እጓለ ፡ እመሕያው ፡ ጊዜ ፡ ዓመታት ፡ በከመ ፡ ሥርዐታቲሆሙ ፡ ለለ ፡ ወርኆሙ ።",
+      "geez": "ውእቱ ፡ ቀዳሚ ፡ ተምህረ ፡ መጽሐፈ ፡ ወትምህርተ ፡ ወጥበበ ፡ እምእጓለ ፡ እመሕያው ፡ እምእለ ፡ ተወልዱ ፡ ዲበ ፡ ምድር ። ወዘጸሐፈ ፡ ተአምረ ፡ ሰማይ ፡ በከመ ፡ ሥርዓተ ፡ አውራኂሆሙ ፡ ውስተ ፡ መጽሐፍ ። ከመ ፡ ያእምሩ ፡ እጓለ ፡ እመሕያው ፡ ጊዜ ፡ ዓመታት ፡ በከመ ፡ ሥርዐታቲሆሙ ፡ ለለ ፡ ወርኆሙ ።",
       "portugues": "Ele [foi] o primeiro dentre os humanos nascidos sobre a terra a aprender escrita, instrução e sabedoria e a escrever os sinais do céu, segundo a ordenação de seus meses, em um livro, para que os humanos conhecessem os tempos dos anos segundo as ordenações de cada um de seus meses.",
       "nota_id": "J04-N17",
       "nota_titulo": "Aprender e escrever",
-      "nota": "CSCO510 p.21-28/PDF38-45, 4:17. Primeiro rege aprender e escrever, explicitado na revisão. ʿAgʷāla ʾamaḥəyāw é humanidade, literalmente prole da mãe dos vivos, Leslau p.11/PDF63 aberto. Não se inseriu esse literal completo como menção expressa a Eva a cada ocorrência. Escrita e livro são usos relacionados de ṣḥf; não se nomeou um livro de Henok que o verso não intitula.",
+      "nota": "CSCO510 p.21-28/PDF38-45, 4:17. Primeiro rege aprender e escrever, explicitado na revisão. ʿAgʷāla ʾamaḥəyāw é humanidade, literalmente prole da mãe dos vivos, Leslau p.11/PDF63 aberto. Não se inseriu esse literal completo como menção expressa a Eva a cada ocorrência. Escrita e livro são usos relacionados de ṣḥf; não se nomeou um livro de Henok que o verso não intitula. Revisão de 08/12/2026: ሥርዓተ conforme o impresso, CSCO510 p.24/PDF41, linha 16; o recebido trazia ሥረዓተ. O português não muda.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.21-28/PDF38-45; Ran HaCohen F35, retificações em trabalho"
     },
     {
       "unidade": "4:18",
-      "geez": "ውእቱ ፡ ቀዳሚ ፡ ጸሐፈ ፡ ስምዐ ፡ ወአስምዐ ፡ ለደቂቀ ፡ እጓለ ፡ እመሕያው ፡ ውስተ ፡ ትውልደ ፡ ምድር ፡ ወሱባዔሆሙ ፡ ለኢዮቤልዉሳት ፡ ነገረ ፡ ወመዋዕለ ፡ ዓመታት ፡ አይድዐ ፡ ወአውራኃተ ፡ ሠርዐ ፡ ወሰንበታተ ፡ ዓመታት ፡ ነገረ ፡ በከመ ፡ አይዳዕናሁ ፡",
+      "geez": "ውእቱ ፡ ቀዳሚ ፡ ጸሐፈ ፡ ስምዐ ፡ ወአስምዐ ፡ ለደቂቀ ፡ እጓለ ፡ እመሕያው ፡ ውስተ ፡ ትዝምደ ፡ ምድር ፡ ወሱባዔሆሙ ፡ ለኢዮቤልዉሳት ፡ ነገረ ፡ ወመዋዕለ ፡ ዓመታት ፡ አይድዐ ፡ ወአውራኃተ ፡ ሠርዐ ፡ ወሰንበታተ ፡ ዓመታት ፡ ነገረ ፡ በከመ ፡ አይዳዕናሁ ፡",
       "geez_recebido": "ውእቱ ፡ ቀዳሚ ፡ ጸሐፈ ፡ እምዐ ፡ ወአስምዐ ፡ ለደቂቀ ፡ እጓለ ፡ እመሕያው ፡ ውስተ ፡ ትዝምደ ፡ ምድር ፡ ወሱባዔሆሙ ፡ ለኢዮቤልዉሳት ፡ ነገረ ፡ ወመዋዕለ ፡ ዓመታት ፡ አይድዐ ፡ ወአውራኃተ ፡ ሠርዐ ፡ ወሰንበታተ ፡ ዓመታት ፡ ነገረ ፡ በከመ ፡ አይዳዕናሁ ፡",
-      "portugues": "Ele primeiro escreveu um testemunho e deu testemunho aos filhos dos humanos durante as gerações da terra. Relatou a semana de seus jubileus[?], fez conhecer os dias dos anos, ordenou os meses e relatou os sábados de anos, conforme nós lhe fizemos conhecer.",
+      "portugues": "Ele primeiro escreveu um testemunho e deu testemunho aos filhos dos humanos entre as linhagens da terra. Relatou a semana de seus jubileus[?], fez conhecer os dias dos anos, ordenou os meses e relatou os sábados de anos, conforme nós lhe fizemos conhecer.",
       "nota_id": "J04-N18",
       "nota_titulo": "Semana no singular",
-      "nota": "CSCO510 p.21-28/PDF38-45, 4:18. Corrigido o plural automático do primeiro português: subāʿēhōmu tem semana singular com possessivo plural. A semana de seus jubileus[?] fica no corpo. CSCO511 p.26/PDF63 reconhece a forma e discute fluidez de número e ciclo de sete jubileus; o singular sozinho não prova esse ciclo. Testemunho e gerações corrigidos contra p.25/PDF42.",
+      "nota": "CSCO510 p.21-28/PDF38-45, 4:18. Corrigido o plural automático do primeiro português: subāʿēhōmu tem semana singular com possessivo plural. A semana de seus jubileus[?] fica no corpo. CSCO511 p.26/PDF63 reconhece a forma e discute fluidez de número e ciclo de sete jubileus; o singular sozinho não prova esse ciclo. Testemunho, ስምዐ, corrigido contra p.25/PDF42. O impresso traz ትዝምደ ፡ ምድር, linha 4 da mesma página; a transcrição recebida estava certa e a retificação de 07/12 para ትውልደ, gerações, está anulada. Təzmədd é linhagem, família, raça, tribo: Leslau p.638/PDF690, verbete zmd aberto em imagem em 08/12/2026, com a linha de təzmədd lida na camada de texto da mesma página. Ficou entre as linhagens da terra; o ge’ez é um singular coletivo. Gerações fica reservado a ትውልድ, como em 4:19.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.21-28/PDF38-45; Ran HaCohen F35, retificações em trabalho"
     },
@@ -247,11 +247,11 @@
     },
     {
       "unidade": "4:23",
-      "geez": "ወተንሥአ ፡ እማእከለ ፡ ደቂቀ ፡ እጓለ ፡ እመሕያው ፡ ወወሰድናሁ ፡ ውስተ ፡ ገነተ ፡ ኤዶም ፡ ለዕበይ ፡ ወለክብር ። ወናሁ ፡ ውእቱ ፡ በህየ ፡ ይጽሕፍ ፡ ደይነ ፡ ወኵነኔ ፡ ዓለም ፡ ወኵሉ ፡ እከዮሙ ፡ ለደቂቀ ፡ እጓለ ፡ እመሕያው ።",
+      "geez": "ወተንሥአ ፡ እማእከለ ፡ ደቂቀ ፡ እጓለ ፡ እመሕያው ፡ ወወሰድናሁ ፡ ውስተ ፡ ገነተ ፡ ኤዶም ፡ ለዕበይ ፡ ወለክብር ። ወናሁ ፡ ውእቱ ፡ በህየ ፡ ይጽሕፍ ፡ ደይነ ፡ ወኵነኔ ፡ ዓለም ፡ ወኵሎ ፡ እከዮሙ ፡ ለደቂቀ ፡ እጓለ ፡ እመሕያው ።",
       "portugues": "E foi retirado[?] dentre os filhos dos humanos, e nós o levamos ao jardim de Edom, para grandeza e honra. Eis que ele ali escreve o juízo e o julgamento do mundo[?] e toda a maldade dos filhos dos humanos.",
       "nota_id": "J04-N23",
       "nota_titulo": "Retirado e mundo",
-      "nota": "CSCO510 p.21-28/PDF38-45, 4:23. Tanśəʾa: retirado/levantou-se, Leslau p.404/PDF456 já aberto, opção contextual [?]. Nós o levamos conserva a agência. ʿĀlam, mundo/era/eternidade, p.61/PDF113 aberto; mundo[?] mantém as alternativas julgamento eterno/da era em nota, sem equivalência única.",
+      "nota": "CSCO510 p.21-28/PDF38-45, 4:23. Tanśəʾa: retirado/levantou-se, Leslau p.404/PDF456 já aberto, opção contextual [?]. Nós o levamos conserva a agência. ʿĀlam, mundo/era/eternidade, p.61/PDF113 aberto; mundo[?] mantém as alternativas julgamento eterno/da era em nota, sem equivalência única. Revisão de 08/12/2026: ወኵሎ conforme o impresso, CSCO510 p.26/PDF43, linha 8; o recebido trazia ወኵሉ. O português não muda.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.21-28/PDF38-45; Ran HaCohen F35, retificações em trabalho"
     },
@@ -268,10 +268,10 @@
     {
       "unidade": "4:25",
       "geez": "ወውእቱ ፡ ዐጠነ ፡ ዕጣነ ፡ ምሴተ ፡ መቅደስ ፡ ዘይሰጠው ፡ ቅድመ ፡ እግዚአብሔር ፡ በደብረ ፡ ቀትር ።",
-      "portugues": "E ele queimou o incenso da tarde do santuário[?], que é aceito diante de Egziabher, no monte Qetr (Meio-dia).",
+      "portugues": "E ele queimou o incenso da tarde do santuário[?], que é aceito diante de Egziabher, no monte Qatr (Meio-dia).",
       "nota_id": "J04-N25",
-      "nota_titulo": "Qetr e incenso",
-      "nota": "CSCO510 p.21-28/PDF38-45, 4:25. Maset, tarde, Leslau p.368/PDF420; saṭawa/tasaṭwa, aceitar, p.519/PDF571, imagens abertas. Ligação ao santuário [?], sem inventar no santuário. Qetr, qatr, meio-dia, p.452/PDF504 aberto. CSCO511 p.28-29/PDF65-66 propõe incenso por empréstimo hebraico e registra Sul: hipóteses, não palavra ge’ez certa; nenhuma montanha atual identificada.",
+      "nota_titulo": "Qatr e incenso",
+      "nota": "CSCO510 p.21-28/PDF38-45, 4:25. Maset, tarde, Leslau p.368/PDF420; saṭawa/tasaṭwa, aceitar, p.519/PDF571, imagens abertas. Ligação ao santuário [?], sem inventar no santuário. Qatr, qatr, meio-dia, p.452/PDF504 aberto. CSCO511 p.28-29/PDF65-66 propõe incenso por empréstimo hebraico e registra Sul: hipóteses, não palavra ge’ez certa; nenhuma montanha atual identificada.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.21-28/PDF38-45; Ran HaCohen F35, retificações em trabalho"
     },
@@ -281,7 +281,7 @@
       "portugues": "Pois quatro lugares sobre a terra [pertencem] a Egziabher: o jardim de Edom, o monte Tsebah (Aurora)[?], este monte em que tu estás hoje, o monte Sina, e o monte Tseyon. [Este] será santificado na criação nova para a santificação da terra; por isso a terra será santificada de todo pecado e de sua impureza pelas gerações da eternidade.",
       "nota_id": "J04-N26",
       "nota_titulo": "Aurora ou Oriente",
-      "nota": "CSCO510 p.21-28/PDF38-45, 4:26. Ṣabḥ, manhã/aurora/oriente, Leslau p.545/PDF597 aberto; Tsebah (Aurora)[?] é proposta, Oriente alternativa geográfica. Não se unificou com Qetr. Tu em Sina dirige-se a Muse. [Este] supre o referente Tseyon na oração seguinte; não afirma pronome conservado.",
+      "nota": "CSCO510 p.21-28/PDF38-45, 4:26. Ṣabḥ, manhã/aurora/oriente, Leslau p.545/PDF597 aberto; Tsebah (Aurora)[?] é proposta, Oriente alternativa geográfica. Não se unificou com Qatr. Tu em Sina dirige-se a Muse. [Este] supre o referente Tseyon na oração seguinte; não afirma pronome conservado.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.21-28/PDF38-45; Ran HaCohen F35, retificações em trabalho"
     },
@@ -298,7 +298,7 @@
     {
       "unidade": "4:28",
       "geez": "ወበዓሥር ፡ ወኃምስ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ሣልስ ፡ ነሥአ ፡ ላሜክ ፡ ብእሲተ ፡ ወስማ ፡ ቤተኖስ ፡ ወለተ ፡ በራክኤል ፡ ወለተ ፡ እኅተ ፡ አቡሁ ፡ ሎቱ ፡ ብእሲተ ፡ ወበዝ ፡ ሱባዔ ፡ ወለደት ፡ ሎቱ ፡ ወልደ ፡ ወጸውዐ ፡ ስሞ ፡ ኖኅ ፡ እንዘ ፡ ይብል ፡ ዘይናዝዘኒ ፡ እምሐዘንየ ፡ ወእምኵሉ ፡ ግብርየ ፡ ወእምድር ፡ እንተ ፡ ረገማ ፡ እግዚአብሔር ።",
-      "portugues": "E no décimo quinto jubileu, na terceira semana, Lamek tomou uma mulher, e seu nome [era] Betenos, filha de Barakel, filha da irmã de seu pai, por mulher para si. Nesta semana ela lhe deu à luz um filho; chamou seu nome Noh (Noé), dizendo: “Aquele que me consolará de minha dor, de toda a minha obra e da terra que Egziabher amaldiçoou”.",
+      "portugues": "E no décimo quinto jubileu, na terceira semana, Lamek tomou uma mulher, e seu nome [era] Betanos, filha de Barakel, filha da irmã de seu pai, por mulher para si. Nesta semana ela lhe deu à luz um filho; chamou seu nome Noh (Noé), dizendo: “Aquele que me consolará de minha dor, de toda a minha obra e da terra que Egziabher amaldiçoou”.",
       "nota_id": "J04-N28",
       "nota_titulo": "Consolar-me",
       "nota": "CSCO510 p.21-28/PDF38-45, 4:28. Nazzaza, consolar, Leslau p.412/PDF464 aberto. Me/minha são singulares, sem harmonizar com nos/nossa de Gênesis. O relato associa Noh à consolação; não prova etimologia ge’ez. Aquele que é relativo, não demonstrativo trocado por este.",
@@ -317,31 +317,31 @@
     },
     {
       "unidade": "4:30",
-      "geez": "ወሰብዓ ፡ ዓመተ ፡ አሕጸጸ ፡ እምዐሠርቱ ፡ ምእት ፡ ዓም ፡ እስመ ፡ ዐሠርቱ ፡ ምእት ፡ ዓመት ፡ አሐቲ ፡ ዕለተ ፡ ውስተ ፡ ስምዐ ፡ ሰማያት ። በእንተ ፡ ዝንቱ ፡ ተጽሕፈ ፡ በእንተ ፡ ዕፅ ፡ አእምሮ ፡ እስመ ፡ በዕለተ ፡ ትበልዑ ፡ እምኔሁ ፡ ትመውቱ ። በእንተዝ ፡ ኢፈጸመ ፡ ዓመታተ ፡ ዛቲ ፡ ዕለት ፡ እስመ ፡ ባቲ ፡ ሞተ ።",
+      "geez": "ወሰብዓ ፡ ዓመተ ፡ አሕጸጸ ፡ እምዐሠርቱ ፡ ምእት ፡ ዓም ፡ እስመ ፡ ዐሠርቱ ፡ ምእት ፡ ዓመት ፡ አሐቲ ፡ ዕለት ፡ ውስተ ፡ ስምዐ ፡ ሰማያት ። በእንተ ፡ ዝንቱ ፡ ተጽሕፈ ፡ በእንተ ፡ ዕፀ ፡ አእምሮ ፡ እስመ ፡ በዕለተ ፡ ትበልዑ ፡ እምኔሁ ፡ ትመውቱ ። በእንተዝ ፡ ኢፈጸመ ፡ ዓመታተ ፡ ዛቲ ፡ ዕለት ፡ እስመ ፡ ባቲ ፡ ሞተ ።",
       "portugues": "E faltaram-lhe setenta anos das dez centenas de anos, pois dez centenas de anos [são] um dia no testemunho dos céus. Por isso está escrito a respeito da árvore do conhecimento: “No dia em que comerdes dela, morrereis”. Por isso não completou os anos deste dia, pois nele morreu.",
       "nota_id": "J04-N30",
       "nota_titulo": "Dez centenas",
-      "nota": "CSCO510 p.21-28/PDF38-45, 4:30. A fonte dá dez centenas e falta de setenta; 1000-70=930 é cálculo de conferência, não idade acrescentada. O dia celeste é argumento do relato, não duração científica validada. Comer/morrer são plurais na fala da base.",
+      "nota": "CSCO510 p.21-28/PDF38-45, 4:30. A fonte dá dez centenas e falta de setenta; 1000-70=930 é cálculo de conferência, não idade acrescentada. O dia celeste é argumento do relato, não duração científica validada. Comer/morrer são plurais na fala da base. Revisão de 08/12/2026: ዕለት e ዕፀ conforme o impresso, CSCO510 p.28/PDF45, linhas 1-2; o recebido trazia ዕለተ e ዕፅ. O português não muda.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.21-28/PDF38-45; Ran HaCohen F35, retificações em trabalho"
     },
     {
       "unidade": "4:31",
       "geez": "በተፍጻሜቱ ፡ ለዝንቱ ፡ ኢዮቤልዉ ፡ ተቀትለ ፡ ቃየን ፡ እምድኅሬሁ ፡ በአሐዱ ፡ ዓም ፡ ወወድቀ ፡ ቤቱ ፡ ላዕሌሁ ፡ ወሞተ ፡ በማእከለ ፡ ቤቱ ፡ ወተቀትለ ፡ በእበኒሃ ። እስመ ፡ በእብን ፡ ቀተሎ ፡ ለአቤል ፡ ወበእብን ፡ ተቀትለ ፡ በኵነኔ ፡ ጽድቅ ።",
-      "portugues": "Ao término deste jubileu, Qayen foi morto, um ano depois dele[?]. Sua casa caiu sobre ele, e morreu no meio de sua casa; foi morto pelas pedras dela. Pois com pedra matou Abel, e com pedra foi morto, em julgamento de justiça.",
+      "portugues": "Ao término deste jubileu, Qayan foi morto, um ano depois dele[?]. Sua casa caiu sobre ele, e morreu no meio de sua casa; foi morto pelas pedras dela. Pois com pedra matou Abel, e com pedra foi morto, em julgamento de justiça.",
       "nota_id": "J04-N31",
       "nota_titulo": "Um ou mesmo ano",
-      "nota": "CSCO510 p.21-28/PDF38-45, 4:31. ʾAḥadu admite um/mesmo, Leslau p.12/PDF64 reaberto. Um ano depois dele[?] é proposta; depois dele no mesmo ano, alternativa discutida em CSCO511 p.30/PDF67. Não se calculou data absoluta para decidir. Morte por casa/pedras mantida, sem outra história de Qayen.",
+      "nota": "CSCO510 p.21-28/PDF38-45, 4:31. ʾAḥadu admite um/mesmo, Leslau p.12/PDF64 reaberto. Um ano depois dele[?] é proposta; depois dele no mesmo ano, alternativa discutida em CSCO511 p.30/PDF67. Não se calculou data absoluta para decidir. Morte por casa/pedras mantida, sem outra história de Qayan.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.21-28/PDF38-45; Ran HaCohen F35, retificações em trabalho"
     },
     {
       "unidade": "4:32",
-      "geez": "በእንተዝ ፡ ተሠርዐ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ፡ በንዋይ ፡ ዘቀተለ ፡ ብእሲ ፡ ቢጾ ፡ ቦቱ ፡ ይትቀትል ፡ በከመ ፡ አቍሰሎ ፡ ከማሁ ፡ ይግበሩ ፡ ሎቱ ።",
+      "geez": "በእንተዝ ፡ ተሠርዐ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ፡ በንዋይ ፡ ዘቀተለ ፡ ብእሲ ፡ ቢጾ ፡ ቦቱ ፡ ይትቀተል ፡ በከመ ፡ አቍሰሎ ፡ ከማሁ ፡ ይግበሩ ፡ ሎቱ ።",
       "portugues": "Por isso foi ordenado nas tábuas do céu: com o instrumento com que um homem matou seu companheiro, com ele seja morto; conforme o feriu, assim lhe façam.",
       "nota_id": "J04-N32",
       "nota_titulo": "Instrumento e ferida",
-      "nota": "CSCO510 p.21-28/PDF38-45, 4:32. Nəway, instrumento/utensílio, Leslau p.410/PDF462 aberto. Não se especificou arma ausente. Ferir e matar permanecem distintos; façam-lhe tem agente plural indefinido.",
+      "nota": "CSCO510 p.21-28/PDF38-45, 4:32. Nəway, instrumento/utensílio, Leslau p.410/PDF462 aberto. Não se especificou arma ausente. Ferir e matar permanecem distintos; façam-lhe tem agente plural indefinido. Revisão de 08/12/2026: ይትቀተል conforme o impresso, CSCO510 p.28/PDF45, linha 9, forma de ordem, seja morto, já assim no português; o recebido trazia ይትቀትል.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.21-28/PDF38-45; Ran HaCohen F35, retificações em trabalho"
     },
@@ -424,10 +424,11 @@
     {
       "unidade": "4:9",
       "recebido": "ኡኖኅ",
-      "trabalho": "ሄኖኅ",
+      "trabalho": "ኤኖኅ",
       "fonte": "CSCO510 p.23, imagem aberta nesta sessão",
-      "motivo": "Nome Henoh no impresso, confrontado com a repetição do nome da cidade na mesma página.",
-      "limite": "Retificação apenas da cópia de trabalho; HTML/TXT/JSON recebido preservados."
+      "motivo": "Nome Enoh no impresso, confrontado com a repetição do nome da cidade na mesma página.",
+      "limite": "Retificação apenas da cópia de trabalho; HTML/TXT/JSON recebido preservados.",
+      "revisao_0812": "corrigida em 08/12/2026: o impresso e o lema do aparato trazem ኤኖኅ; a forma com ሄ de 07/12 era palpite"
     },
     {
       "unidade": "4:11",
@@ -435,15 +436,17 @@
       "trabalho": "ነሥአ",
       "fonte": "CSCO510 p.23, imagem aberta nesta sessão",
       "motivo": "Forma tomou no impresso.",
-      "limite": "Retificação apenas da cópia de trabalho; HTML/TXT/JSON recebido preservados."
+      "limite": "Retificação apenas da cópia de trabalho; HTML/TXT/JSON recebido preservados.",
+      "revisao_0812": "anulada em 08/12/2026: o impresso e, onde existe, o lema do aparato confirmam a forma recebida; o texto de trabalho voltou a ela"
     },
     {
       "unidade": "4:13",
       "recebido": "ኡኖስ",
-      "trabalho": "ሄኖስ",
+      "trabalho": "ኤኖስ",
       "fonte": "CSCO510 p.23, imagem aberta nesta sessão",
       "motivo": "Nome Henos no impresso, comparado à ocorrência de 4:11.",
-      "limite": "Retificação apenas da cópia de trabalho; HTML/TXT/JSON recebido preservados."
+      "limite": "Retificação apenas da cópia de trabalho; HTML/TXT/JSON recebido preservados.",
+      "revisao_0812": "corrigida em 08/12/2026: o impresso e o lema do aparato trazem ኤኖስ; a forma com ሄ de 07/12 era palpite"
     },
     {
       "unidade": "4:13",
@@ -458,7 +461,7 @@
       "recebido": "መሳልኡል",
       "trabalho": "መላልኤል",
       "fonte": "CSCO510 p.24, imagem aberta nesta sessão",
-      "motivo": "Nome Melalel no impresso, comparado à primeira palavra de 4:15.",
+      "motivo": "Nome Malalel no impresso, comparado à primeira palavra de 4:15.",
       "limite": "Retificação apenas da cópia de trabalho; HTML/TXT/JSON recebido preservados."
     },
     {
@@ -475,7 +478,8 @@
       "trabalho": "ትውልደ",
       "fonte": "CSCO510 p.25, imagem aberta nesta sessão",
       "motivo": "Gerações no impresso.",
-      "limite": "Retificação apenas da cópia de trabalho; HTML/TXT/JSON recebido preservados."
+      "limite": "Retificação apenas da cópia de trabalho; HTML/TXT/JSON recebido preservados.",
+      "revisao_0812": "anulada em 08/12/2026: o impresso e, onde existe, o lema do aparato confirmam a forma recebida; o texto de trabalho voltou a ela"
     },
     {
       "unidade": "4:20",
@@ -500,7 +504,71 @@
       "fonte": "CSCO510 p.22/PDF39, ampliação das duas linhas após a comparação",
       "motivo": "Minha primeira transcrição manual perdeu -na nos dois verbos: aceitamos/não aceitamos, primeira pessoa plural. Não é erro adicional do recebido nem variante antiga.",
       "limite": "Primeiro rascunho e análise inicial preservados; apenas trabalho final retificado."
+    },
+    {
+      "unidade": "4:2",
+      "recebido": "እምእደሁ / ቃየን (cópia manual do agente)",
+      "trabalho": "እምእዴሁ / ቃየንሰ",
+      "fonte": "CSCO510 p.22/PDF39, linhas 1-2",
+      "limite": "Segunda correção da cópia manual; não é falha do recebido.",
+      "revisao_0812": "acrescentada em 08/12/2026"
+    },
+    {
+      "unidade": "4:7",
+      "recebido": "ይሳሕዉ",
+      "trabalho": "ይላሕዉ",
+      "fonte": "CSCO510 p.22/PDF39, linha 12; Leslau p.312/PDF364",
+      "limite": "Falha do recebido não percebida em 07/12; mudou a tradução.",
+      "revisao_0812": "acrescentada em 08/12/2026"
+    },
+    {
+      "unidade": "4:9",
+      "recebido": "በፍጸሚ",
+      "trabalho": "በፍጻሜ",
+      "fonte": "CSCO510 p.23/PDF40, linha 4; lema do aparato",
+      "limite": "Falha do recebido; sem mudança de sentido.",
+      "revisao_0812": "acrescentada em 08/12/2026"
+    },
+    {
+      "unidade": "4:15",
+      "recebido": "ወይገብሩ",
+      "trabalho": "ወይግበሩ",
+      "fonte": "CSCO510 p.24/PDF41, linha 8",
+      "limite": "Falha do recebido; português já correspondia.",
+      "revisao_0812": "acrescentada em 08/12/2026"
+    },
+    {
+      "unidade": "4:17",
+      "recebido": "ሥረዓተ",
+      "trabalho": "ሥርዓተ",
+      "fonte": "CSCO510 p.24/PDF41, linha 16",
+      "limite": "Falha do recebido; sem mudança de sentido.",
+      "revisao_0812": "acrescentada em 08/12/2026"
+    },
+    {
+      "unidade": "4:23",
+      "recebido": "ወኵሉ",
+      "trabalho": "ወኵሎ",
+      "fonte": "CSCO510 p.26/PDF43, linha 8",
+      "limite": "Falha do recebido; sem mudança de sentido.",
+      "revisao_0812": "acrescentada em 08/12/2026"
+    },
+    {
+      "unidade": "4:30",
+      "recebido": "ዕለተ / ዕፅ",
+      "trabalho": "ዕለት / ዕፀ",
+      "fonte": "CSCO510 p.28/PDF45, linhas 1-2",
+      "limite": "Falhas do recebido; sem mudança de sentido.",
+      "revisao_0812": "acrescentada em 08/12/2026"
+    },
+    {
+      "unidade": "4:32",
+      "recebido": "ይትቀትል",
+      "trabalho": "ይትቀተል",
+      "fonte": "CSCO510 p.28/PDF45, linha 9",
+      "limite": "Falha do recebido; português já correspondia.",
+      "revisao_0812": "acrescentada em 08/12/2026"
     }
   ],
-  "termos_glossario": "Nomes e Teguhan propostos conforme o ge’ez; Qetr/Tsebah com sentidos e alternativas nas notas e glossário. Não é aprovação de etimologia ou genealogia."
+  "termos_glossario": "Nomes e Teguhan propostos conforme o ge’ez; Qatr/Tsebah com sentidos e alternativas nas notas e glossário. Não é aprovação de etimologia ou genealogia."
 }

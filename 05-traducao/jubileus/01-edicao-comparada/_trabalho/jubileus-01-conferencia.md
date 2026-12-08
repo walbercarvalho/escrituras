@@ -41,3 +41,5 @@ Foi aberta uma captura do HTML em navegador: início, cabeçalho, prólogo e pri
 Não houve validação linguística automática, revisão independente especializada ou aprovação de Walber. As dez dúvidas continuam abertas. A comparação de todos os testemunhos e a revisão onomástica integral não foram encerradas. A conferência estrutural deste documento não é o sistema futuro de validação da F28.
 
 O primeiro capítulo é entregue para ajuste de estilo. Nenhum capítulo seguinte traduzido; balanço final do livro ainda pendente.
+
+Revisão de 08/12/2026: este arquivo registra o estado de 07/12 e não foi reescrito. Formas repostas, correções, contagens novas e limites estão em [jubileus-01-04-revisao-0812-conferencia.md](jubileus-01-04-revisao-0812-conferencia.md).

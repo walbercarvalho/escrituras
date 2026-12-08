@@ -1,7 +1,7 @@
 {
   "livro": "መጽሐፈ ኩፋሌ (Livro das Divisões; Jubileus)",
   "capitulo": 2,
-  "data": "07/12/2026",
+  "data": "07/12/2026; revisto em 08/12/2026",
   "estado": "rascunho",
   "base_continua": "Ge’ez de VanderKam, CSCO510, p.7-15/PDF24-32; transcrição Ran HaCohen, F35",
   "limites": "Uma opção grega efetiva em 2:2, identificada. Conferência de 4Q216 V-VII por imagens apenas para localizar sobreposição, não colação exaustiva nem tradução integral do hebraico. Aprovação editorial e revisão futura pendentes.",
@@ -18,12 +18,12 @@
     },
     {
       "unidade": "2:2",
-      "geez": "እስመ ፡ በዕለት ፡ ቀዳሚት ፡ ፈጠረ ፡ ሰማያተ ፡ እለ ፡ መልዕልት ፡ ወምድረ ፡ ወማያተ ፡ ወኵሉ ፡ መንፈስ ፡ ዘይትለአክ ፡ ቅድሜሁ ፡ ወመላእክተ ፡ ገጽኒ ፡ ወመላእክተ ፡ ቅዳሴ ፡ ወመላእክተ ፡ መንፈሰ ፡ እሳት ፡ ወመላእክተ ፡ መንፈሰ ፡ እስትንፋስ ፡ ወመላእክተ ፡ መንፈሰ ፡ ደመናት ፡ ለጽልመት ፡ ወለኵሉ ፡ ወለበረድ ፡ ወለአስሐትያ ፡ ወመላእክተ ፡ ቃላት ፡ ወነጐድጓዳት ፡ ወለመባርቅት ፡ ወመላእክተ ፡ መናፍስት ፡ ለቍር ፡ ወለመውቄ ፡ ወለክረምት ፡ ወለመጸው ፡ ወለማእረር ፡ ወለሐጋይ ፡ ወለኵሉ ፡ መናፍስተ ፡ ተግባሩ ፡ ዘበሰማያት ፡ ወዘበምድር ፡ ወዘበኵሉ ፡ ቀላያት ፡ ወጽልመት ፡ ወብርሃን ፡ ወጎሕ ፡ ወምሴት ፡ ዘአስተዳለወ ፡ በአእምሮ ፡ ልቡ ።",
+      "geez": "እስመ ፡ በዕለት ፡ ቀዳሚት ፡ ፈጠረ ፡ ሰማያተ ፡ እለ ፡ መልዕልት ፡ ወምድረ ፡ ወማያተ ፡ ወኵሉ ፡ መንፈስ ፡ ዘይትለአክ ፡ ቅድሜሁ ፡ ወመላእክተ ፡ ገጽኒ ፡ ወመላእክተ ፡ ቅዳሴ ፡ ወመላእክተ ፡ መንፈሰ ፡ እሳት ፡ ወመላእክተ ፡ መንፈሰ ፡ እስትንፋስ ፡ ወመላእክተ ፡ መንፈሰ ፡ ደመናት ፡ ለጽልመት ፡ ወለኵሉ ፡ ወለበረድ ፡ ወለአስሐትያ ፡ ወመላእክተ ፡ ቃላት ፡ ወነጐድጓዳት ፡ ወለመባርቅት ፡ ወመላእክተ ፡ መናፍስት ፡ ለቍር ፡ ወለመርቄ ፡ ወለክረምት ፡ ወለመጸው ፡ ወለማእረር ፡ ወለሐጋይ ፡ ወለኵሉ ፡ መናፍስተ ፡ ተግባሩ ፡ ዘበሰማያት ፡ ወዘበምድር ፡ ወዘበኵሉ ፡ ቀላያት ፡ ወጽልመት ፡ ወብርሃን ፡ ወጎሕ ፡ ወምሴት ፡ ዘአስተዳለወ ፡ በአእምሮ ፡ ልቡ ።",
       "portugues": "Pois no primeiro dia criou os céus que [estão] acima, a terra, as águas e todo espírito que é enviado diante dele; os anjos da Presença, os anjos da santificação, os anjos do espírito do fogo, os anjos do espírito do sopro, os anjos do espírito das nuvens para a escuridão, para [neve][?], para o granizo e para a geada; os anjos das vozes, dos trovões e dos relâmpagos; os anjos dos espíritos do frio, do calor, do inverno, da primavera, da colheita e do verão; todos os espíritos de sua obra nos céus, na terra e em todos os abismos; a escuridão, a luz, a aurora e o entardecer, que preparou com o conhecimento de seu coração.",
       "geez_recebido": "እስመ ፡ በዕለት ፡ ቀዳሚት ፡ ፈጠረ ፡ ሰማያተ ፡ እለ ፡ መልዕልት ፡ ወምድረ ፡ ወማያተ ፡ ወኵሉ ፡ መንፈስ ፡ ዘይትለአክ ፡ ቅድሜሁ ፡ ወመላእክተ ፡ ገጽኒ ፡ ወመላእክተ ፡ ቅዳሴ ፡ ወመላእክተ ፡ መንፈሰ ፡ እሳት ፡ ወመላእክተ ፡ መንፈሰ ፡ እስትንፋስ ፡ ወመላእክተ ፡ መንፈሰ ፡ ደመናት ፡ ለጽልመት ፡ ወለኵሉ ፡ ወለበረድ ፡ ወለአስሐትያ ፡ ወመላእክተ ፡ ቃላት ፡ ወነጐድጓዳት ፡ ወለመባርቅት ፡ ወመላእክተ ፡ መናፍስት ፡ ለቍር ፡ ወለመርቄ ፡ ወለክረምት ፡ ወለመጸው ፡ ወለማእረር ፡ ወለሐጋይ ፡ ወለኵሉ ፡ መናፍስተ ፡ ተግባሩ ፡ ዘበሰማያት ፡ ወዘበምድር ፡ ወዘበኵሉ ፡ ቀላያት ፡ ወጽልመት ፡ ወብርሃን ፡ ወጎሕ ፡ ወምሴት ፡ ዘአስተዳለወ ፡ በአእምሮ ፡ ልቡ ።",
       "nota_id": "J02-N02",
       "nota_titulo": "Neve: opção de outro testemunho",
-      "nota": "CSCO510 p.7-8/PDF24-25: o ge’ez tem ወለኵሉ, e para tudo. Neste único ponto adotou-se provisoriamente [neve][?] da citação grega antiga de Epifânio, De mensuris et ponderibus 22, χιόνος, CSCO510 p.258/PDF275, efetivamente aberta. O grego é uma citação, não o original hebraico integral. Abbott-Smith χιών p.482/PDF496 aberto. É opção comparada autorizada pela F33, não correção silenciosa do etíope. O ge’ez acima continua mostrando tudo. A citação grega também tem glória no lugar de santificação e omite o grupo de fogo; esses pontos não foram substituídos. Na ordem das estações, mantidos maṣaw como primavera e maʾarar como colheita, com a distinção lexical registrada. Leslau p.42,103,228,292,331,375,443/PDF94,155,280,344,383,427,495. A transcrição calor foi retificada contra a imagem; arquivo recebido intacto. Abismos foi mantido ligado à enumeração ge’ez de espíritos, apesar da organização diferente do grego/apoio.",
+      "nota": "CSCO510 p.7-8/PDF24-25: o ge’ez tem ወለኵሉ, e para tudo. Neste único ponto adotou-se provisoriamente [neve][?] da citação grega antiga de Epifânio, De mensuris et ponderibus 22, χιόνος, CSCO510 p.258/PDF275, efetivamente aberta. O grego é uma citação, não o original hebraico integral. Abbott-Smith χιών p.482/PDF496 aberto. É opção comparada autorizada pela F33, não correção silenciosa do etíope. O ge’ez acima continua mostrando tudo. A citação grega também tem glória no lugar de santificação e omite o grupo de fogo; esses pontos não foram substituídos. Na ordem das estações, mantidos maṣaw como primavera e maʾarar como colheita, com a distinção lexical registrada. Leslau p.42,103,228,292,331,375,443/PDF94,155,280,344,383,427,495. O impresso traz ወለመርቄ, CSCO510 p.8/PDF25, linha 3; a transcrição recebida estava certa e a retificação de 07/12 para ወለመውቄ está anulada. Marqe é calor forte: Leslau p.473/PDF525, raqaya II, verbete aberto em imagem em 08/12/2026, com remissão na p.359/PDF411. Calor continua no português. Abismos foi mantido ligado à enumeração ge’ez de espíritos, apesar da organização diferente do grego/apoio.",
       "texto_base": "CSCO510 p.7-15/PDF24-32; Ran HaCohen, F35",
       "estado": "rascunho",
       "comparacoes": [
@@ -354,7 +354,8 @@
       "trabalho": "ወለመውቄ",
       "fonte": "CSCO510 p.8/PDF25, ampliação da linha 3; Leslau mwq p.375/PDF427",
       "motivo": "O segundo sinal é w, não r; calor na enumeração de frio/calor. Fonte digital intacta.",
-      "estado": "retificação de transcrição na cópia de trabalho"
+      "estado": "retificação de transcrição na cópia de trabalho",
+      "revisao_0812": "anulada em 08/12/2026: o impresso e, onde existe, o lema do aparato confirmam a forma recebida; o texto de trabalho voltou a ela"
     },
     {
       "unidade": "2:7",

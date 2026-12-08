@@ -36,7 +36,7 @@
     "verbete": "mwq / moqa; mawq",
     "pagina_impressa": 375,
     "pagina_pdf": 427,
-    "uso": "2:2; calor; imagem permite revisar መርቄ recebido",
+    "uso": "2:2; calor; imagem permite revisar መርቄ recebido. Revisão de 08/12/2026: a troca de መርቄ por uma forma de mawq foi erro e está anulada; ver marqe, p.473/PDF525.",
     "consulta": "Imagem aberta no verbete nesta sessão; contexto decide, dicionário não é prova isolada."
   },
   {
@@ -206,5 +206,13 @@
     "pagina_pdf": 694,
     "uso": "2:7; semear, semente, linhagem; distributivo bäbä antes de zarʾu conferido no PDF",
     "consulta": "Imagem aberta depois do primeiro rascunho."
+  },
+  {
+    "obra": "Leslau, Comparative Dictionary of Geʿez (1987)",
+    "verbete": "raqaya II; marqe",
+    "pagina_impressa": 473,
+    "pagina_pdf": 525,
+    "uso": "2:2; መርቄ, calor forte. Forma da transcrição recebida, igual ao impresso CSCO510 p.8/PDF25. Remissão na p.359/PDF411 vista só na camada de texto.",
+    "consulta": "Imagem aberta no verbete em 08/12/2026; a forma recebida foi procurada antes de qualquer troca. O dicionário não é prova isolada do sentido contextual."
   }
 ]

@@ -66,10 +66,11 @@
   {
     "unidade": "4:9",
     "recebido": "ኡኖኅ",
-    "trabalho": "ሄኖኅ",
+    "trabalho": "ኤኖኅ",
     "fonte": "CSCO510 p.23, imagem aberta nesta sessão",
-    "motivo": "Nome Henoh no impresso, confrontado com a repetição do nome da cidade na mesma página.",
-    "limite": "Retificação apenas da cópia de trabalho; HTML/TXT/JSON recebido preservados."
+    "motivo": "Nome Enoh no impresso, confrontado com a repetição do nome da cidade na mesma página.",
+    "limite": "Retificação apenas da cópia de trabalho; HTML/TXT/JSON recebido preservados.",
+    "revisao_0812": "corrigida em 08/12/2026: o impresso e o lema do aparato trazem ኤኖኅ; a forma com ሄ de 07/12 era palpite"
   },
   {
     "unidade": "4:11",
@@ -77,15 +78,17 @@
     "trabalho": "ነሥአ",
     "fonte": "CSCO510 p.23, imagem aberta nesta sessão",
     "motivo": "Forma tomou no impresso.",
-    "limite": "Retificação apenas da cópia de trabalho; HTML/TXT/JSON recebido preservados."
+    "limite": "Retificação apenas da cópia de trabalho; HTML/TXT/JSON recebido preservados.",
+    "revisao_0812": "anulada em 08/12/2026: o impresso e, onde existe, o lema do aparato confirmam a forma recebida; o texto de trabalho voltou a ela"
   },
   {
     "unidade": "4:13",
     "recebido": "ኡኖስ",
-    "trabalho": "ሄኖስ",
+    "trabalho": "ኤኖስ",
     "fonte": "CSCO510 p.23, imagem aberta nesta sessão",
     "motivo": "Nome Henos no impresso, comparado à ocorrência de 4:11.",
-    "limite": "Retificação apenas da cópia de trabalho; HTML/TXT/JSON recebido preservados."
+    "limite": "Retificação apenas da cópia de trabalho; HTML/TXT/JSON recebido preservados.",
+    "revisao_0812": "corrigida em 08/12/2026: o impresso e o lema do aparato trazem ኤኖስ; a forma com ሄ de 07/12 era palpite"
   },
   {
     "unidade": "4:13",
@@ -100,7 +103,7 @@
     "recebido": "መሳልኡል",
     "trabalho": "መላልኤል",
     "fonte": "CSCO510 p.24, imagem aberta nesta sessão",
-    "motivo": "Nome Melalel no impresso, comparado à primeira palavra de 4:15.",
+    "motivo": "Nome Malalel no impresso, comparado à primeira palavra de 4:15.",
     "limite": "Retificação apenas da cópia de trabalho; HTML/TXT/JSON recebido preservados."
   },
   {
@@ -117,7 +120,8 @@
     "trabalho": "ትውልደ",
     "fonte": "CSCO510 p.25, imagem aberta nesta sessão",
     "motivo": "Gerações no impresso.",
-    "limite": "Retificação apenas da cópia de trabalho; HTML/TXT/JSON recebido preservados."
+    "limite": "Retificação apenas da cópia de trabalho; HTML/TXT/JSON recebido preservados.",
+    "revisao_0812": "anulada em 08/12/2026: o impresso e, onde existe, o lema do aparato confirmam a forma recebida; o texto de trabalho voltou a ela"
   },
   {
     "unidade": "4:20",
@@ -142,5 +146,69 @@
     "fonte": "CSCO510 p.22/PDF39, ampliação das duas linhas após a comparação",
     "motivo": "Minha primeira transcrição manual perdeu -na nos dois verbos: aceitamos/não aceitamos, primeira pessoa plural. Não é erro adicional do recebido nem variante antiga.",
     "limite": "Primeiro rascunho e análise inicial preservados; apenas trabalho final retificado."
+  },
+  {
+    "unidade": "4:2",
+    "recebido": "እምእደሁ / ቃየን (cópia manual do agente)",
+    "trabalho": "እምእዴሁ / ቃየንሰ",
+    "fonte": "CSCO510 p.22/PDF39, linhas 1-2",
+    "limite": "Segunda correção da cópia manual; não é falha do recebido.",
+    "revisao_0812": "acrescentada em 08/12/2026"
+  },
+  {
+    "unidade": "4:7",
+    "recebido": "ይሳሕዉ",
+    "trabalho": "ይላሕዉ",
+    "fonte": "CSCO510 p.22/PDF39, linha 12; Leslau p.312/PDF364",
+    "limite": "Falha do recebido não percebida em 07/12; mudou a tradução.",
+    "revisao_0812": "acrescentada em 08/12/2026"
+  },
+  {
+    "unidade": "4:9",
+    "recebido": "በፍጸሚ",
+    "trabalho": "በፍጻሜ",
+    "fonte": "CSCO510 p.23/PDF40, linha 4; lema do aparato",
+    "limite": "Falha do recebido; sem mudança de sentido.",
+    "revisao_0812": "acrescentada em 08/12/2026"
+  },
+  {
+    "unidade": "4:15",
+    "recebido": "ወይገብሩ",
+    "trabalho": "ወይግበሩ",
+    "fonte": "CSCO510 p.24/PDF41, linha 8",
+    "limite": "Falha do recebido; português já correspondia.",
+    "revisao_0812": "acrescentada em 08/12/2026"
+  },
+  {
+    "unidade": "4:17",
+    "recebido": "ሥረዓተ",
+    "trabalho": "ሥርዓተ",
+    "fonte": "CSCO510 p.24/PDF41, linha 16",
+    "limite": "Falha do recebido; sem mudança de sentido.",
+    "revisao_0812": "acrescentada em 08/12/2026"
+  },
+  {
+    "unidade": "4:23",
+    "recebido": "ወኵሉ",
+    "trabalho": "ወኵሎ",
+    "fonte": "CSCO510 p.26/PDF43, linha 8",
+    "limite": "Falha do recebido; sem mudança de sentido.",
+    "revisao_0812": "acrescentada em 08/12/2026"
+  },
+  {
+    "unidade": "4:30",
+    "recebido": "ዕለተ / ዕፅ",
+    "trabalho": "ዕለት / ዕፀ",
+    "fonte": "CSCO510 p.28/PDF45, linhas 1-2",
+    "limite": "Falhas do recebido; sem mudança de sentido.",
+    "revisao_0812": "acrescentada em 08/12/2026"
+  },
+  {
+    "unidade": "4:32",
+    "recebido": "ይትቀትል",
+    "trabalho": "ይትቀተል",
+    "fonte": "CSCO510 p.28/PDF45, linha 9",
+    "limite": "Falha do recebido; português já correspondia.",
+    "revisao_0812": "acrescentada em 08/12/2026"
   }
 ]

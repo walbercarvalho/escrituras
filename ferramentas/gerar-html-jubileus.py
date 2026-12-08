@@ -48,7 +48,7 @@ for b in books:
 css = re.search(r"<style>(.*?)</style>", TARGET.read_text(encoding="utf-8"), re.S).group(1)
 marks = sum(r["portugues"].count("[?]") for r in rows)
 out = '<!doctype html>\n<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jubileus: capítulos ' + ", ".join(str(b["capitulo"]) for b in books) + ', rascunho comparado</title><style>' + css + "</style></head><body><main>"
-out += '<header><div class="kicker">መጽሐፈ ኩፋሌ</div><h1>Jubileus</h1><p class="meta">Livro das Divisões · Português do Brasil · 07/12/2026</p><div class="stats"><span class="draft">Rascunho</span><span>' + str(len(rows)-1) + ' versículos + prólogo</span><span>' + str(marks) + ' marcas de dúvida</span></div><p class="notice">Base contínua ge’ez de VanderKam (1989), transcrição Ran HaCohen autorizada. Comparações antigas ficam identificadas. Texto em elaboração: as dúvidas e a aprovação integral continuam pendentes.</p><nav>'
+out += '<header><div class="kicker">መጽሐፈ ኩፋሌ</div><h1>Jubileus</h1><p class="meta">Livro das Divisões · Português do Brasil · 07/12/2026, revisto em 08/12/2026</p><div class="stats"><span class="draft">Rascunho</span><span>' + str(len(rows)-1) + ' versículos + prólogo</span><span>' + str(marks) + ' marcas de dúvida</span></div><p class="notice">Base contínua ge’ez de VanderKam (1989), transcrição Ran HaCohen autorizada. Comparações antigas ficam identificadas. Texto em elaboração: as dúvidas e a aprovação integral continuam pendentes.</p><nav>'
 out += "".join(f'<a href="#capitulo-{b["capitulo"]}">Capítulo {b["capitulo"]}</a>' for b in books)
 out += '<a href="#notas">Notas</a><a href="../../../REVISAO-PENDENTE.md">Revisão futura</a></nav></header>'
 for b in books:

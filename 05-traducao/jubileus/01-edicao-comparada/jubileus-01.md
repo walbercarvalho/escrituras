@@ -2,7 +2,7 @@
 
 Capítulo: 1, com prólogo separado.
 Texto-base de trabalho: VanderKam, CSCO 510, 1989, p.1-7/PDF18-24; transcrição Ran HaCohen autorizada em F35.
-Data: 07/12/2026.
+Data: 07/12/2026; revisto em 08/12/2026.
 Estado: **rascunho**, conferido como proposta comparada; revisão filológica futura e aprovação de Walber pendentes.
 Comparação: Confronto de leituras selecionadas com Dillmann 1859 e 4Q216; não é colação exaustiva de todos os manuscritos. Nenhuma substituição hebraica foi incorporada ao corpo deste capítulo.
 Formato: ge'ez acima do português; colchetes marcam suplementos; [?] remete às notas e à revisão futura.
@@ -35,7 +35,7 @@ E Muse subiu ao monte de Egziabher, e a glória de Egziabher habitou no monte Si
 
 ወጸውዖ ፡ ለሙሴ ፡ በዕለተ ፡ ሳብዕት ፡ በማእከለ ፡ ደመና ፡ ወርእየ ፡ ስብሐተ ፡ እግዚአብሔር ፡ ከመ ፡ እሳት ፡ ዘይነድድ ፡ ውስተ ፡ ርእሰ ፡ ደብር ።
 
-E chamou Muse no sétimo dia, do meio da nuvem, e viu a glória de Egziabher como fogo que arde no cume do monte.
+E chamou Muse no sétimo dia, no meio da nuvem, e viu a glória de Egziabher como fogo que arde no cume do monte.
 
 [Nota N04](#n04)
 
@@ -57,9 +57,9 @@ E lhe disse: Põe teu coração em toda palavra que eu te disser neste monte e e
 
 ## 6
 
-ወይከውን ፡ ከመዝ ፡ አመ ፡ ይመጽእ ፡ ኵሉ ፡ ዝነገር ፡ ላዕሌሆሙ ፡ ወያአምሩ ፡ ከመ ፡ ጸደቅ ፡ እምኔሆሙ ፡ በኵሉ ፡ ፍትሖሙ ፡ ወበኵሉ ፡ ምግባሮሙ ፡ ወያአምሩ ፡ ከመ ፡ ህልወ ፡ ኮንኩ ፡ ምስሌሆሙ ።
+ወይከውን ፡ ከመዝ ፡ አመ ፡ ይመጽእ ፡ ኵሉ ፡ ዝነገር ፡ ላዕሌሆሙ ፡ ወያአምሩ ፡ ከመ ፡ ጸደቁ ፡ እምኔሆሙ ፡ በኵሉ ፡ ፍትሖሙ ፡ ወበኵሉ ፡ ምግባሮሙ ፡ ወያአምሩ ፡ ከመ ፡ ህልወ ፡ ኮንኩ ፡ ምስሌሆሙ ።
 
-E acontecerá assim: quando toda esta palavra vier sobre eles, saberão que [sou] mais justo do que eles [?], em todos os seus julgamentos e em todas as suas obras; e saberão que estive presente com eles.
+E acontecerá assim: quando toda esta palavra vier sobre eles, saberão que fui mais justo do que eles, em todos os seus julgamentos e em todas as suas obras; e saberão que estive presente com eles.
 
 [Nota N07](#n07)
 
@@ -75,7 +75,7 @@ E tu, escreve para ti toda a palavra que hoje te faço conhecer, pois conheço s
 
 ወይትመየጡ ፡ ኀበ ፡ አምላክ ፡ ነኪር ፡ ኀበ ፡ እለ ፡ ኢያድኅንዎሙ ፡ እምኵሉ ፡ ምንዳቤሆሙ ። ወትስማዕ ፡ ዛቲ ፡ ስምዕ ፡ ለስምዕ ፡
 
-e se voltarão para deuses estrangeiros, para aqueles que não os salvarão de toda a sua aflição. E este testemunho testemunhará [?],
+e se voltarão para deuses estrangeiros, para aqueles que não os salvarão de toda a sua aflição. E este testemunho testemunhará para testemunho [?],
 
 [Nota N09](#n09)
 
@@ -83,7 +83,7 @@ e se voltarão para deuses estrangeiros, para aqueles que não os salvarão de t
 
 እስመ ፡ ይረስዑ ፡ ኵሎ ፡ ትእዛዝየ ፡ ኵሎ ፡ ዘአነ ፡ እኤዝዞሙ ፡ ወየሐውሩ ፡ ድኅረ ፡ አሕዛብ ፡ ወድኅረ ፡ ርኵሶሙ ፡ ወድኅረ ፡ ኀሳሮሙ ፡ ወይትቀነዩ ፡ ለአማልክቲሆሙ ፡ ወይከውንዎሙ ፡ ማዕቀፈ ፡ ወለምንዳቤ ፡ ወለፃዕር ፡ ወለመሥገርት ፡
 
-pois esquecerão todos os meus mandamentos, tudo o que eu lhes ordeno, e andarão atrás das nações, atrás de sua impureza e atrás de sua desonra, e servirão a seus deuses, e [isso] lhes será tropeço, aflição, sofrimento e armadilha.
+pois esquecerão todos os meus mandamentos, tudo o que eu lhes ordeno, e andarão atrás das nações, atrás de sua impureza e atrás de sua desonra, e servirão a seus deuses, e lhes serão tropeço, aflição, sofrimento e armadilha.
 
 [Nota N10](#n10)
 
@@ -105,17 +105,17 @@ E fizeram para si lugares altos, uma árvore e uma imagem talhada; e cada um se 
 
 ## 12
 
-ወእፌኑ ፡ ኀቤሆሙ ፡ ሰማዕተ ፡ ከመ ፡ አስምዕ ፡ ሎሙ ፡ ወኢይሰምዑ ፡ ወሰማዕተኒ ፡ ይቀትሉ ፡ ወለእለሂ ፡ የኀሥሡ ፡ ሕገ ፡ ይሰደድዎሙ ፡ ወኵሎ ፡ ያፈርሱ ፡ ወይዌጥኑ ፡ ለገቢረ ፡ እኩይ ፡ በቅድመ ፡ አዕይንትየ ፡
+ወእፌኑ ፡ ኀቤሆሙ ፡ ሰማዕተ ፡ ከመ ፡ አስምዕ ፡ ሎሙ ፡ ወኢይሰምዑ ፡ ወሰማዕተኒ ፡ ይቀትሉ ፡ ወለእለሂ ፡ የኀሥሡ ፡ ሕገ ፡ ይሰድድዎሙ ፡ ወኵሎ ፡ ያፀርዑ ፡ ወይዌጥኑ ፡ ለገቢረ ፡ እኩይ ፡ በቅድመ ፡ አዕይንትየ ፡
 
-E lhes enviarei testemunhas para que eu lhes dê testemunho; e não ouvirão. Matarão também as testemunhas e perseguirão os que buscam a lei. Tudo destruirão e começarão a fazer o mal diante de meus olhos.
+E lhes enviarei testemunhas para que eu lhes dê testemunho; e não ouvirão. Matarão também as testemunhas e perseguirão os que buscam a lei. Tudo abolirão e começarão a fazer o mal diante de meus olhos.
 
 [Nota N13](#n13)
 
 ## 13
 
-ወአኀብእ ፡ ገጽየ ፡ እምኔሆሙ ፡ ወእሜጥዎሙ ፡ ውስተ ፡ እደ ፡ አሕዛብ ፡ ለፂዋዌ ፡ ወለሕብል ፡ ወለተበልዖ ። ወአፈልሶሙ ፡ እማእከለ ፡ ምድር ፡ ወእዘርዎሙ ፡ ማእከለ ፡ አሕዛብ ፡
+ወአኀብእ ፡ ገጽየ ፡ እምኔሆሙ ፡ ወእሜጥዎሙ ፡ ውስተ ፡ እደ ፡ አሕዛብ ፡ ለፂዋዌ ፡ ወለሕብል ፡ ወለተበልዖ ። ወአሴስሎሙ ፡ እማእከለ ፡ ምድር ፡ ወእዘርዎሙ ፡ ማእከለ ፡ አሕዛብ ፡
 
-E esconderei deles meu rosto e os entregarei nas mãos das nações, para o cativeiro, para o despojo e para serem devorados. Eu os retirarei do meio da terra e os espalharei entre as nações,
+E esconderei deles meu rosto e os entregarei nas mãos das nações, para o cativeiro, para o despojo e para serem devorados. Eu os removerei do meio da terra e os espalharei entre as nações,
 
 [Nota N14](#n14)
 
@@ -171,7 +171,7 @@ E Muse caiu sobre seu rosto, orou e disse: Egzio (እግዚኦ, "Senhor!"), meu 
 
 ይትለዐል ፡ እግዚኦ ፡ ምሕረትከ ፡ ላዕለ ፡ ሕዝብከ ፡ ወፍጥር ፡ ሎሙ ፡ መንፈሰ ፡ ርቱዐ ፡ ወኢይኰንኖሙ ፡ መንፈሰ ፡ ቤልሖር ፡ ለአስተዋድዮቶሙ ፡ ቅድሜከ ፡ ወለአዕቅጾቶሙ ፡ እምኵሉ ፡ ፍኖተ ፡ ጽድቅ ፡ ከመ ፡ ይትሐጐሉ ፡ እምቅድመ ፡ ገጽከ ።
 
-Seja engrandecida, Egzio, tua misericórdia sobre teu povo, e cria para eles um espírito reto. Que o espírito de Belhor (Belial) não os domine para acusá-los diante de ti e para desviá-los de todo caminho de justiça, de modo que pereçam de diante de teu rosto.
+Seja engrandecida, Egzio, tua misericórdia sobre teu povo, e cria para eles um espírito reto. Que o espírito de Belhor (Belial) não os domine para acusá-los diante de ti e para fazê-los tropeçar [para fora] de todo caminho de justiça, de modo que pereçam de diante de teu rosto.
 
 [Nota N21](#n21)
 
@@ -235,15 +235,15 @@ E disse ao anjo da Presença: Escreve para Muse desde o princípio da criação 
 
 ወያስተርኢ ፡ እግዚአብሔር ፡ ለዐይነ ፡ ኵሉ ፡ ወያአምር ፡ ኵሉ ፡ ከመ ፡ አነ ፡ አምላከ ፡ እስራኤል ፡ ወአብ ፡ ለኵሎሙ ፡ ደቂቀ ፡ ያዕቆብ ፡ ወንጉሥ ፡ በደብረ ፡ ጽዮን ፡ ለዓለመ ፡ ዓለም ፡ ወትከውን ፡ ጽዮን ፡ ወኢየሩሳሌም ፡ ቅድስት ።
 
-E Egziabher aparecerá aos olhos de todos, e todos saberão que eu [sou] o Amlak de Esrael [?], pai de todos os filhos de Yaaqob e rei no monte Tseyon (Sião) para todo o sempre; e Tseyon e Iyerusalem (Jerusalém) serão santas.
+E Egziabher aparecerá aos olhos de todos, e todos saberão que eu [sou] o Amlak de Esrael [?], pai de todos os filhos de Yaaqob e rei no monte Tseyon (Sião) para todo o sempre; e Tseyon e Iyarusalem (Jerusalém) serão santas.
 
 [Nota N29](#n29)
 
 ## 29
 
-ወነሥአ ፡ መልአከ ፡ ገጽ ፡ ዘየሐውር ፡ ቅድመ ፡ ተዓይኒሆሙ ፡ ለእስራኤል ፡ ጽላተ ፡ ዘኩፋሌ ፡ ዓመታት ፡ እምአመ ፡ ፍጥረተ ፡ ሕግ ፡ ወለስምዕ ፡ ለሱባዔሁ ፡ ለኢዮቤልዎን ፡ በበ ፡ ዓመት ፡ በኵሉ ፡ ኆልቆሙ ፡ ወኢዮቤልዎን ፡ እምዕለተ ፡ ፍጥረት ፡ ሐዳስ ፡ አመ ፡ ይትሐደስ ፡ ሰማያት ፡ ወምድር ፡ ወኵሉ ፡ ፍጥረቶሙ ፡ በከመ ፡ ኀይላቲሆሙ ፡ ለሰማይ ፡ ወበከመ ፡ ኵሉ ፡ ፍጥረተ ፡ ምድር ፡ እስከ ፡ አመ ፡ ይትፈጠር ፡ መቅደሰ ፡ እግዚአብሔር ፡ በኢየሩሳሌም ፡ በደብረ ፡ ጽዮን ። ወኵሉ ፡ ብርሃናት ፡ ይትሐደሱ ፡ ለፈውስ ፡ ወለሰላም ፡ ወለበረከት ፡ ለኵሎሙ ፡ ኅሩያነ ፡ እስራኤል ፡ ወከመ ፡ ይኩን ፡ ከማሁ ፡ እምይእቲ ፡ ዕለት ፡ ወእስከ ፡ ኵሉ ፡ መዋዕለ ፡ ምድር ።
+ወነሥአ ፡ መልአከ ፡ ገጽ ፡ ዘየሐውር ፡ ቅድመ ፡ ተዓይኒሆሙ ፡ ለእስራኤል ፡ ጽላተ ፡ ዘኩፋሌ ፡ ዓመታት ፡ እምአመ ፡ ፍጥረተ ፡ ሕግ ፡ ወለስምዕ ፡ ለሱባዔሁ ፡ ለኢዮቤልዎን ፡ በበ ፡ ዓመት ፡ በኵሉ ፡ ኆልቆሙ ፡ ወኢዮቤልዎን ፡ እምዕለተ ፡ ፍጥረት ፡ ሐዳስ ፡ አመ ፡ ይትሐደስ ፡ ሰማያት ፡ ወምድር ፡ ወኵሉ ፡ ፍጥረቶሙ ፡ በከመ ፡ ኀይላቲሆሙ ፡ ለሰማይ ፡ ወበከመ ፡ ኵሉ ፡ ፍጥረተ ፡ ምድር ፡ እስከ ፡ አመ ፡ ይትፈጠር ፡ መቅደሰ ፡ እግዚአብሔር ፡ በኢየሩሳሌም ፡ በደብረ ፡ ጽዮን ። ወኵሉ ፡ ብርሃናት ፡ ይትሔደሱ ፡ ለፈውስ ፡ ወለሰላም ፡ ወለበረከት ፡ ለኵሎሙ ፡ ኅሩያነ ፡ እስራኤል ፡ ወከመ ፡ ይኩን ፡ ከማሁ ፡ እምይእቲ ፡ ዕለት ፡ ወእስከ ፡ ኵሉ ፡ መዋዕለ ፡ ምድር ።
 
-E o anjo da Presença, que vai diante dos olhos de Esrael, tomou as tábuas das divisões dos anos desde a criação da lei e do testemunho, das semanas de seus jubileus, ano por ano, em toda a sua contagem, e dos jubileus desde o dia da criação nova [?], quando os céus, a terra e todas as suas criaturas se renovarem, conforme as forças do céu e conforme toda a criação da terra, até quando for criado o santuário de Egziabher em Iyerusalem, no monte Tseyon. E todos os luminares se renovarão para cura, para paz e para bênção de todos os eleitos de Esrael, e para que seja assim daquele dia por todos os tempos da terra.
+E o anjo da Presença, que vai diante dos acampamentos de Esrael, tomou as tábuas das divisões dos anos desde a criação da lei e do testemunho, das semanas de seus jubileus, ano por ano, em toda a sua contagem, e dos jubileus desde o dia da criação nova [?], quando os céus, a terra e todas as suas criaturas se renovarem, conforme as forças do céu e conforme toda a criação da terra, até quando for criado o santuário de Egziabher em Iyarusalem, no monte Tseyon. E todos os luminares se renovarão para cura, para paz e para bênção de todos os eleitos de Esrael, e para que seja assim daquele dia por todos os tempos da terra.
 
 [Nota N30](#n30)
 
@@ -267,7 +267,7 @@ O original termina com cobriu-o, sem substituir o sufixo pelo nome Muse. Ele pod
 <a id="n04"></a>
 ### N04: Viu, não apareceu
 
-Retificado o primeiro português: ወርእየ é leitura ativa de ver; ficou e viu a glória. Não se introduziu no corpo Muse como sujeito escrito, nem o povo como observador. A glória não é aqui sujeito de apareceu. A interpretação inicial errada permanece no arquivo de análise com retificação expressa; apoio posterior CSCO511 p.1-2/PDF38-39.
+Retificado o primeiro português: ወርእየ é leitura ativa de ver; ficou e viu a glória. Não se introduziu no corpo Muse como sujeito escrito, nem o povo como observador. A glória não é aqui sujeito de apareceu. A interpretação inicial errada permanece no arquivo de análise com retificação expressa; apoio posterior CSCO511 p.1-2/PDF38-39. Revisão de 08/12/2026: በማእከለ é no meio de; a preposição በ não indica procedência. O primeiro português do meio coincidia com Êxodo 24:16 e foi retirado, pela mesma regra de não harmonizar registrada em N03.
 
 <a id="n05"></a>
 ### N05: Tempos, lei e testemunho
@@ -282,7 +282,7 @@ Mantido ይርአዩ, vejam, do etíope. O primeiro rascunho propunha saibam pel
 <a id="n07"></a>
 ### N07: Predicação de justiça
 
-A transcrição recebida apresenta ጸደቁ. A imagem ampliada de CSCO510 p.2/PDF19 foi lida como ጸደቅ; essa é a leitura de trabalho exibida acima do português, com a primeira forma preservada no registro de correções. A família ṣdq está em Leslau p.548/PDF600. A análise inicial como um verbo plural produziu uma frase incoerente, retirada. Propõe-se [sou] mais justo, com a cópula/pessoa explicitada entre colchetes e [?] para a predicação e seus referentes. Atribuir seus julgamentos às decisões divinas sobre eles é possível; o português não substitui o sufixo por meus. O apoio inglês, CSCO511 p.2/PDF39, oferece primeira pessoa. Ainda requer revisão própria da forma e da sintaxe, não validação pelo apoio.
+O impresso traz ጸደቁ: CSCO510 p.2/PDF19, linha 8, e o lema do aparato na mesma página repete a forma. A transcrição recebida estava certa. A retificação de 07/12 para ጸደቅ foi erro de leitura da imagem e está anulada. A grafia admite duas leituras: eles foram justos, ou fui justo, com o k da primeira pessoa assimilado ao q anterior. O mesmo fenômeno aparece em 1:5, ኢኀደግዎሙ, não os abandonei, já traduzido em primeira pessoa. O comparativo do que eles, o paralelo estive presente e a variante ጸድቅ ፡ አነ, justo [sou] eu, de dois manuscritos no aparato pedem a primeira pessoa. Ficou fui mais justo do que eles, sem colchetes e sem [?]; a dúvida do primeiro português nascia da letra trocada. A família ṣdq está em Leslau p.548/PDF600. A regra da assimilação está em Dillmann, Ethiopic Grammar, §102, p.206/PDF243 da cópia digital já usada em 1:18, imagem aberta em 08/12/2026: as terminações da segunda pessoa e a da primeira pessoa do singular assimilam seu ከ a um ገ ou ቀ radical anterior, com o exemplo nadaqqemmu por nadaqkemmu. Uma busca na web tinha apontado a mesma regra em Tropper e Hasselbach-Andee, Classical Ethiopic, 2021; essa obra não está na pasta e não foi aberta. Atribuir seus julgamentos às decisões divinas sobre eles é possível; o português não substitui o sufixo por meus. O apoio inglês, CSCO511 p.2/PDF39, também traz primeira pessoa.
 
 <a id="n08"></a>
 ### N08: Pescoço, entrada e nomes
@@ -292,12 +292,12 @@ O literal da imagem de obstinação é pescoço seco; Leslau p.296/PDF348 e p.62
 <a id="n09"></a>
 ### N09: Testemunho que testemunha
 
-A repetição de smʿ foi conservada: testemunho/testemunhar. Leslau p.501/PDF553 inclui ouvir e dar testemunho na família. A tradição apresenta também uma leitura passiva, será ouvido, referida em CSCO511 p.3/PDF40 e no aparato etíope. A função exata da frase continua [?]; servir de prova é alternativa de sentido, não foi inserida como se fosse outra palavra da fonte. Deuses estrangeiros são substantivos de referente idólatra, distintos do título Amlak em 1:17; Leslau p.344/PDF396 e p.397/PDF449.
+A repetição de smʿ foi conservada: testemunho/testemunhar. Leslau p.501/PDF553 inclui ouvir e dar testemunho na família. A tradição apresenta também uma leitura passiva, será ouvido, referida em CSCO511 p.3/PDF40 e no aparato etíope. A função exata da frase continua [?]; servir de prova é alternativa de sentido, não foi inserida como se fosse outra palavra da fonte. Deuses estrangeiros são substantivos de referente idólatra, distintos do título Amlak em 1:17; Leslau p.344/PDF396 e p.397/PDF449. Revisão de 08/12/2026: ለስምዕ, para testemunho, tinha ficado sem tradução e foi reposto; a frase tem três palavras da mesma família e o português mostra as três. O aparato de CSCO510 p.2/PDF19 registra ታስምዕ em um manuscrito e a passiva ትሰማዕ em quatro; a base imprime ትስማዕ, forma que isolada se lê como ouça. A escolha entre ouvir, ser ouvido e testemunhar continua na dúvida [?].
 
 <a id="n10"></a>
 ### N10: Quatro consequências
 
-Mantidos tropeço, aflição, sofrimento e armadilha, sem reduzir a lista. O sujeito de será pode ser o serviço aos deuses ou o conjunto referido; [isso] é suplemento português com essa abertura, não identificação de um deus novo. Maʿqaf e formas de tropeço em Leslau p.67/PDF119. Não foi harmonizado com a lista de outra tradução bíblica.
+Mantidos tropeço, aflição, sofrimento e armadilha, sem reduzir a lista. Revisão de 08/12/2026: o verbo ወይከውንዎሙ é plural, e lhes serão; o sujeito natural são os deuses da oração anterior. O suplemento [isso] do primeiro português supunha verbo singular e foi retirado. O aparato de CSCO510 p.3/PDF20 registra o singular ይከውኖሙ em um só manuscrito. Maʿqaf e formas de tropeço em Leslau p.67/PDF119. Não foi harmonizado com a lista de outra tradução bíblica.
 
 <a id="n11"></a>
 ### N11: Ordens e lugares santos
@@ -312,12 +312,12 @@ Leslau p.168/PDF220 distingue a família de alegria e a entrada fśḥ II, que p
 <a id="n13"></a>
 ### N13: Correção na transcrição e testemunhas
 
-No HTML recebido lia-se ያፀርዑ. A imagem ampliada de CSCO510 p.3/PDF20 foi lida como ያፈርሱ, de frs; Leslau p.167/PDF219, destruir/demolir. A identificação inicial como ṣrʿ foi retirada. Ficou tudo destruirão, sem acrescentar leis como objeto expresso. O eu de para que eu lhes dê testemunho foi mantido; o paralelo hebraico 4Q216 II,12-14, Study Edition p.460/PDF485, conserva apenas parte da oração. Não se chamou de letra preservada aquilo que a edição reconstrói.
+O impresso traz ያፀርዑ: CSCO510 p.3/PDF20, linha 14. A transcrição recebida estava certa. A retificação de 07/12 para ያፈርሱ, destruir, foi erro de leitura da imagem e está anulada. A forma é de ʾaḍrəʿa, fazer cessar, abolir, anular, revogar: Leslau p.152/PDF204, verbete aberto em imagem em 08/12/2026. Ficou tudo abolirão, sem acrescentar leis como objeto expresso. No mesmo verso a transcrição recebida trazia ይሰደድዎሙ; o impresso e o lema do aparato trazem ይሰድድዎሙ, sem mudança de sentido, e o texto exibido segue o impresso. O eu de para que eu lhes dê testemunho foi mantido; o paralelo hebraico 4Q216 II,12-14, Study Edition p.460/PDF485, conserva apenas parte da oração. Não se chamou de letra preservada aquilo que a edição reconstrói.
 
 <a id="n14"></a>
 ### N14: Retirada, dispersão e despojo
 
-A imagem de CSCO510 p.3/PDF20, ampliada e comparada com 1:16 na p.4/PDF21, levou à leitura de trabalho አፈልሶሙ em lugar de አሴስሎሙ recebido. Fls, Leslau p.160/PDF212, admite afastar/transferir/exilar/transplantar. Aqui, do meio da terra motiva retirarei; em 1:16 a plantação motiva transplantarei. Esta variação foi registrada no glossário. Despojo mantém a dificuldade do termo ሕብል sem adotar silenciosamente uma emenda para o vocábulo português presa; aparato e apoio CSCO511 p.4/PDF41. Serem devorados não é transformado em metáfora suave.
+O impresso traz አሴስሎሙ: CSCO510 p.3/PDF20, no texto e no lema do aparato da mesma página. A transcrição recebida estava certa. A retificação de 07/12 para አፈልሶሙ, tirada da comparação com 1:16, foi erro e está anulada: são dois verbos diferentes. ʾAsassala é remover, tirar, expulsar: Leslau p.516/PDF568, verbete aberto em imagem em 08/12/2026. Ficou removerei. Fls, transplantar, pertence só a 1:16. Despojo mantém a dificuldade do termo ሕብል sem adotar silenciosamente uma emenda para o vocábulo português presa; aparato e apoio CSCO511 p.4/PDF41. Serem devorados não é transformado em metáfora suave.
 
 <a id="n15"></a>
 ### N15: Início do mês
@@ -332,7 +332,7 @@ A forma derivada de rkb pode ser entendida pelo encontro mútuo; Leslau p.469/PD
 <a id="n17"></a>
 ### N17: Plantação de retidão
 
-O mesmo fls de 1:13 tem aqui resultado de plantação; Leslau p.160/PDF212. [Como] explicita a relação predicativa em português. Não foi acrescentado um segundo verbo plantarei a partir de outro testemunho. Reto/retidão, rtʿ, p.475-476/PDF527-528. O texto tem meu coração e minha alma, não coração deles. Cabeça e cauda não foram trocadas por um resumo sobre prosperidade.
+Fls tem aqui resultado de plantação; Leslau p.160/PDF212. O verbo de 1:13 é outro, ʾasassala; ver N14. [Como] explicita a relação predicativa em português. Não foi acrescentado um segundo verbo plantarei a partir de outro testemunho. Reto/retidão, rtʿ, p.475-476/PDF527-528. O texto tem meu coração e minha alma, não coração deles. Cabeça e cauda não foram trocadas por um resumo sobre prosperidade.
 
 <a id="n18"></a>
 ### N18: Amlak e povo
@@ -352,7 +352,7 @@ O etíope tem uma negação adicional em e para que não os façam pecar. Mantid
 <a id="n21"></a>
 ### N21: Belhor, acusação e tropeço
 
-Conservada a grafia etíope Belhor, sem normalizar o corpo para Belial/Beliar; Leslau p.95/PDF147 registra formas relacionadas e uma proposta etimológica histórica, que não foi adotada como certeza. ʾAstawādaya, acusar, Leslau p.605/PDF657, confirma a escolha e permite retirar o [?] do primeiro rascunho. O segundo complemento vem da família de enredar/fazer tropeçar, p.68/PDF120. Espírito reto, rtʿ, p.475-476/PDF527-528. Não se deduz uma descrição doutrinária completa dessa oração.
+Conservada a grafia etíope Belhor, sem normalizar o corpo para Belial/Beliar; Leslau p.95/PDF147 registra formas relacionadas e uma proposta etimológica histórica, que não foi adotada como certeza. ʾAstawādaya, acusar, Leslau p.605/PDF657, confirma a escolha e permite retirar o [?] do primeiro rascunho. O segundo complemento vem da família de enredar/fazer tropeçar, p.68/PDF120. Espírito reto, rtʿ, p.475-476/PDF527-528. Não se deduz uma descrição doutrinária completa dessa oração. Revisão de 08/12/2026: ለአዕቅጾቶሙ e ኢይትዐቀጹ de 1:21 são da mesma família, p.68/PDF120; desviá-los foi trocado por fazê-los tropeçar para que a mesma palavra portuguesa apareça nos dois versos. [Para fora] explicita a preposição de afastamento.
 
 <a id="n22"></a>
 ### N22: Libertação e espírito santo
@@ -392,12 +392,12 @@ O original tem escreve para Muse. O inglês interpreta como ditar; isso não sub
 <a id="n29"></a>
 ### N29: Eu ou tu
 
-A base crítica imprime አነ, eu. Dillmann 1859 p.5/PDF19 traz አንተ, tu; o aparato de CSCO510 p.6/PDF23 também registra tu em muitos testemunhos. Foi mantido eu [?] da base de trabalho, com a alternativa tu expressa aqui. A troca muda a pessoa a quem Amlak/pai/rei se referem e não é só estilo. Não se resolve a variante pela doutrina sobre anjos ou pela quantidade de traduções modernas. O apoio CSCO511 p.6/PDF43 discute erro de cópia ou citação de outra passagem. Tseyon e Iyerusalem seguem as formas etíopes; santa no singular da fonte pode descrever a cidade ou o conjunto. A concordância portuguesa no plural não decide entre essas identificações.
+A base crítica imprime አነ, eu. Dillmann 1859 p.5/PDF19 traz አንተ, tu; o aparato de CSCO510 p.6/PDF23 também registra tu em muitos testemunhos. Foi mantido eu [?] da base de trabalho, com a alternativa tu expressa aqui. A troca muda a pessoa a quem Amlak/pai/rei se referem e não é só estilo. Não se resolve a variante pela doutrina sobre anjos ou pela quantidade de traduções modernas. O apoio CSCO511 p.6/PDF43 discute erro de cópia ou citação de outra passagem. Tseyon e Iyarusalem seguem as formas etíopes; santa no singular da fonte pode descrever a cidade ou o conjunto. A concordância portuguesa no plural não decide entre essas identificações.
 
 <a id="n30"></a>
 ### N30: Criação nova e correção do texto digital
 
-Mantido desde o dia da criação nova [?], leitura difícil da tradição etíope. A alternativa desde a criação até a criação nova exige correção/suplemento, discutido em CSCO511 p.6-7/PDF43-44; não foi inserida no texto como se todas essas palavras estivessem conservadas. A leitura é cronologicamente problemática e continua na revisão futura. O versículo prossegue em CSCO510 p.7/PDF24, antes de 2:1. A transcrição recebida trazia ይትሔደሱ; a imagem ampliada motivou ይትሐደሱ, renovarem-se, no texto de trabalho. Forças do céu conserva a expressão; exércitos celestes é alternativa contextual. Paz foi mantida para salam como em 1:15; bem-estar/saúde é outra possibilidade, sem alteração silenciosa. Não foram acrescentadas luzes ou eleitos de outro texto.
+Mantido desde o dia da criação nova [?], leitura difícil da tradição etíope. A alternativa desde a criação até a criação nova exige correção/suplemento, discutido em CSCO511 p.6-7/PDF43-44; não foi inserida no texto como se todas essas palavras estivessem conservadas. A leitura é cronologicamente problemática e continua na revisão futura. O versículo prossegue em CSCO510 p.7/PDF24, antes de 2:1. O impresso traz ይትሔደሱ, CSCO510 p.7/PDF24, linha 3; a transcrição recebida estava certa e a retificação de 07/12 para ይትሐደሱ está anulada. As duas grafias são do mesmo verbo renovar-se e o sentido não muda. Forças do céu conserva a expressão; exércitos celestes é alternativa contextual. Paz foi mantida para salam como em 1:15; bem-estar/saúde é outra possibilidade, sem alteração silenciosa. Não foram acrescentadas luzes ou eleitos de outro texto. Revisão de 08/12/2026: ተዓይኒሆሙ é acampamentos, plural de taʿayyənt, Leslau p.80/PDF132, verbete aberto em imagem; o aparato de CSCO510 p.6/PDF23 registra a variante ትዕይንቶሙ. O primeiro português olhos confundiu a palavra com ʿayn, olho, cujo plural aparece em 1:12 com outra forma.
 
 ## Termos e documentação
 

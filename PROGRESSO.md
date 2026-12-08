@@ -1,6 +1,6 @@
 # Progresso do projeto
 
-Em trabalho agora, 07/12/2026: Jubileus, edição comparada escolhida por Walber (F33). Prólogo e capítulo 1 em rascunho, com HTML para avaliar o estilo; 29 versículos, 30 notas e dez dúvidas em dez versículos. VanderKam CSCO510 e Leslau recebidos e usados. Aguardar ajuste de estilo antes de continuar. Ver o quadro atual no fim e a [preparação](05-traducao/jubileus/01-edicao-comparada/preparacao.md).
+Em trabalho agora, 08/12/2026: Jubileus, edição comparada escolhida por Walber (F33), estilo mantido pela F36. Capítulos 1 a 4 em rascunho, revistos em 08/12 (F37): 130 versículos e prólogo, 131 notas, 39 dúvidas em 35 versículos. Capítulos 5 e 6 do lote ainda por traduzir. Ver a seção de 08/12 no fim e a [preparação](05-traducao/jubileus/01-edicao-comparada/preparacao.md).
 
 ## 05/12/2026: Etapa 0
 
@@ -303,3 +303,9 @@ As indicações anteriores de parada por estilo são históricas e foram superad
 ## Jubileus 4, 07/12/2026
 
 Capítulos 1-4 em rascunho: 130 versículos e prólogo, 131 notas, 41 marcas [?] em 37 versículos. Capítulo 4: 33 versículos e 33 notas, quinze [?] em catorze versículos; dezoito registros de ajuste em onze versículos, incluindo correção de uma primeira transcrição manual do agente. Trinta e três novas propostas de nomes/termos, cinquenta no livro. HTML atualizado. No lote 2-6, 101 de 171 versículos com português; 5-6 ainda pendentes de análise/tradução/conferência. Revisão futura, aprovação integral, capítulos 7-50 e balanço final pendentes.
+
+## Jubileus 1-4: revisão de 08/12/2026
+
+Revisão pedida por Walber e correções autorizadas na F37. Nove retificações de 07/12 estavam erradas: sete anuladas, duas corrigidas. Nove registros novos de retificação, oito deles no capítulo 4, relido inteiro contra o impresso. Português corrigido em treze versículos: 1:3, 1:6, 1:8, 1:9, 1:12, 1:13, 1:20, 1:29, 4:1, 4:7, 4:9, 4:13 e 4:18. Cinco formas de nomes uniformizadas por regra única. Estado: 130 versículos e prólogo, 131 notas, 39 marcas [?] em 35 versículos; capítulo 1 com nove em nove, capítulo 2 com oito em sete, capítulo 3 com oito em seis, capítulo 4 com catorze em treze. Lições L042 a L051. Detalhes na [conferência da revisão](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-01-04-revisao-0812-conferencia.md).
+
+Pendente: releitura integral dos capítulos 1 a 3 contra o impresso; conferência dos capítulos 5 e 6 recebidos antes de traduzir; 39 dúvidas; aprovação dos nomes e do texto; capítulos 5 a 50; balanço final.

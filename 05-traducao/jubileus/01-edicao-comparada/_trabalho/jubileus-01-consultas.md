@@ -49,3 +49,17 @@ Hebraico: Klein, p.254-255/PDF270-271, imagens abertas; ידע, saber/conhecer, 
 Gramática: August Dillmann, segunda edição de Carl Bezold, tradução de James A. Crichton, Ethiopic Grammar, original inglês de 1907; cópia digital consultada em reimpressão, 632 páginas PDF. Imagens abertas p.38/PDF75, p.92-93/PDF129-130 e p.380/PDF417. A regra efetivamente usada foi §48.6, p.92: mudança da aspirada inicial para semivogal após negação, incluindo primeira pessoa. Ela corrigiu 1:18. A cópia foi obtida apenas para consulta em tmp/pdfs, fora de 01-fontes e sem substituir o texto de Jubileus. [Endereço consultado](https://www.ethiopianorthodox.org/amharic/archivee/historical/DILLMANN%27S%20ETHIOPIC%20GRAMMAR.pdf). Não se afirma que resultados de busca de outras gramáticas ou teses tenham sido consultados no original.
 
 A primeira análise e o primeiro português foram preservados. As correções posteriores estão no fim da análise e nas notas finais. Consultas negativas não são prova de ausência definitiva.
+
+## Revisão de 08/12/2026
+
+Três verbetes do Leslau abertos em imagem para formas que a transcrição recebida já trazia e que tinham sido trocadas por engano em 07/12:
+
+| Impressa | PDF | Entrada | Resultado usado e limite | Unidade |
+|---:|---:|---|---|---|
+| 152 | 204 | ʾaḍrəʿa | Fazer cessar, abolir, anular, revogar. Forma ያፀርዑ. | 1:12 |
+| 516 | 568 | ʾasassala | Remover, tirar, expulsar. Forma አሴስሎሙ. | 1:13 |
+| 80 | 132 | taʿayyənt, plural taʿāyən | Acampamento, acampamentos. Forma ተዓይኒሆሙ; não é ʿayn, olho. | 1:29 |
+
+Efeito sobre a tabela acima: a linha de falasa, p.160, vale só para 1:16; a linha de farasa, p.167, não serve mais de base para 1:12, porque a leitura ያፈርሱ foi erro de imagem; a linha de ṣadqa, p.548, continua, e a forma ጸደቁ de 1:6 é primeira pessoa.
+
+Gramática: Dillmann, Ethiopic Grammar, §102, p.206/PDF243 da mesma cópia digital, imagem aberta. As terminações da segunda pessoa e a da primeira pessoa do singular assimilam seu ከ a um ገ ou ቀ radical anterior. É o caso de ጸደቁ em 1:6. Tropper e Hasselbach-Andee, Classical Ethiopic, 2021, foi vista só em trecho de busca na web e não conta como consulta.

@@ -4,27 +4,39 @@
     "recebido": "ጸደቁ",
     "leitura_de_trabalho": "ጸደቅ",
     "fonte": "CSCO 510 p.2/PDF19, imagem ampliada",
-    "limite": "Leitura de trabalho; análise da predicação e da pessoa continua aberta em N07."
+    "limite": "Leitura de trabalho; análise da predicação e da pessoa continua aberta em N07.",
+    "revisao_0812": "anulada em 08/12/2026: o impresso e, onde existe, o lema do aparato confirmam a forma recebida; o texto de trabalho voltou a ela"
   },
   {
     "unidade": "1:12",
     "recebido": "ያፀርዑ",
     "leitura_de_trabalho": "ያፈርሱ",
     "fonte": "CSCO 510 p.3/PDF20, imagem ampliada; frs em Leslau p.167/PDF219",
-    "limite": "Retificada a identificação inicial equivocada como ṣrʿ."
+    "limite": "Retificada a identificação inicial equivocada como ṣrʿ.",
+    "revisao_0812": "anulada em 08/12/2026: o impresso e, onde existe, o lema do aparato confirmam a forma recebida; o texto de trabalho voltou a ela"
   },
   {
     "unidade": "1:13",
     "recebido": "አሴስሎሙ",
     "leitura_de_trabalho": "አፈልሶሙ",
     "fonte": "CSCO 510 p.3/PDF20, ampliado e comparado com 1:16 p.4/PDF21; fls em Leslau p.160/PDF212",
-    "limite": "A mesma família verbal tem sentidos contextuais diferentes nos dois lugares."
+    "limite": "A mesma família verbal tem sentidos contextuais diferentes nos dois lugares.",
+    "revisao_0812": "anulada em 08/12/2026: o impresso e, onde existe, o lema do aparato confirmam a forma recebida; o texto de trabalho voltou a ela"
   },
   {
     "unidade": "1:29",
     "recebido": "ይትሔደሱ",
     "leitura_de_trabalho": "ይትሐደሱ",
     "fonte": "CSCO 510 p.7/PDF24, imagem ampliada",
-    "limite": "Correção vocálica da transcrição; não foi proposta mudança de sentido."
+    "limite": "Correção vocálica da transcrição; não foi proposta mudança de sentido.",
+    "revisao_0812": "anulada em 08/12/2026: o impresso e, onde existe, o lema do aparato confirmam a forma recebida; o texto de trabalho voltou a ela"
+  },
+  {
+    "unidade": "1:12",
+    "recebido": "ይሰደድዎሙ",
+    "trabalho": "ይሰድድዎሙ",
+    "fonte": "CSCO510 p.3/PDF20, linha 14 e lema do aparato",
+    "limite": "Falha da transcrição recebida; sem mudança de sentido.",
+    "revisao_0812": "acrescentada em 08/12/2026"
   }
 ]

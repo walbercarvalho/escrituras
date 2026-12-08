@@ -55,14 +55,16 @@
       "pdf": 212,
       "entrada": "falasa/ʾaflasa",
       "resultado": "Transferir, retirar, exilar, transplantar; sentido depende do complemento.",
-      "unidades": "1:13,16"
+      "unidades": "1:16",
+      "revisao_0812": "1:13 retirado: o impresso traz አሴስሎሙ, verbo ʾasassala, p.516/PDF568."
     },
     {
       "impressa": 167,
       "pdf": 219,
       "entrada": "farasa/ʾafrasa",
       "resultado": "Destruir, demolir; leitura corrigida da transcrição.",
-      "unidades": "1:12"
+      "unidades": "1:12",
+      "revisao_0812": "Anulada como base de 1:12: o impresso traz ያፀርዑ, de ʾaḍrəʿa, p.152/PDF204. A leitura ያፈርሱ foi erro de imagem."
     },
     {
       "impressa": 168,
@@ -215,7 +217,7 @@
       "impressa": 548,
       "pdf": 600,
       "entrada": "ṣadqa/ṣadq",
-      "resultado": "Justiça/justo; a entrada não resolve a sintaxe de 1:6.",
+      "resultado": "Justiça/justo. Em 1:6 a forma ጸደቁ é primeira pessoa, fui justo, com q e k assimilados.",
       "unidades": "1:6,15,17,20,25"
     },
     {
@@ -252,5 +254,39 @@
     "sha256_copia_consultada": "28023d5fce909c879f29fe96cd5f3c736cde577965401c6d45901d9531c2f832",
     "regra": "§48.6 p.92/PDF129"
   },
-  "limite": "Não é prova de correção definitiva; consultas negativas e questões abertas no Markdown."
+  "limite": "Não é prova de correção definitiva; consultas negativas e questões abertas no Markdown.",
+  "revisao_0812": {
+    "data": "08/12/2026",
+    "paginas_abertas_em_imagem": [
+      {
+        "impressa": 152,
+        "pdf": 204,
+        "entrada": "ʾaḍrəʿa",
+        "resultado": "Fazer cessar, abolir, anular, revogar.",
+        "unidades": "1:12"
+      },
+      {
+        "impressa": 516,
+        "pdf": 568,
+        "entrada": "ʾasassala",
+        "resultado": "Remover, tirar, expulsar.",
+        "unidades": "1:13"
+      },
+      {
+        "impressa": 80,
+        "pdf": 132,
+        "entrada": "taʿayyənt, plural taʿāyən",
+        "resultado": "Acampamento, acampamentos.",
+        "unidades": "1:29"
+      }
+    ],
+    "limite": "As três páginas acima confirmam formas que a transcrição recebida já trazia e que tinham sido trocadas por engano em 07/12.",
+    "gramatica": {
+      "obra": "Dillmann, Ethiopic Grammar, 2a edição de Bezold, tradução de Crichton, 1907; mesma cópia digital e mesmo hash registrados acima",
+      "regra": "§102, p.206/PDF243",
+      "resultado": "As terminações da segunda pessoa e a da primeira pessoa do singular assimilam seu ከ a um ገ ou ቀ radical anterior; exemplo nadaqqemmu por nadaqkemmu. Explica ጸደቁ, fui justo, em 1:6.",
+      "consulta": "Imagem aberta em 08/12/2026.",
+      "nao_aberta": "Tropper e Hasselbach-Andee, Classical Ethiopic, 2021: vista só em trecho de busca na web; não conta como consulta."
+    }
+  }
 }
