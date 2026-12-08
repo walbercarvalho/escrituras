@@ -1,0 +1,92 @@
+[
+  {
+    "unidade": "6:1",
+    "recebido": "ወፅእ",
+    "trabalho": "ወፅአ",
+    "fonte": "CSCO510 p.34/PDF51, linha 14, ampliação; lema do aparato ወፅአ; Leslau wḍʾ p.605/PDF657",
+    "motivo": "Última letra አ, não እ: perfeito saiu.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "6:3",
+    "recebido": "ምሥዋአ",
+    "trabalho": "ምሥዋዕ",
+    "fonte": "CSCO510 p.35/PDF52, linha 5, ampliação; sem lema para esta ocorrência; Leslau məśwāʿ p.538/PDF590",
+    "motivo": "Última letra ዕ, não አ; a mesma palavra altar aparece com ዕ no mesmo verso.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "6:3",
+    "recebido": "ወይሠውይ",
+    "trabalho": "ወይሠውጥ",
+    "fonte": "CSCO510 p.35/PDF52, linha 7; lema do aparato ይሠውጥ; Leslau swṭ I, śawaṭa p.521/PDF573",
+    "motivo": "Última letra ጥ, não ይ: derramar. A forma recebida só daria śawaya, amadurecer grão, vista só na camada de texto da p.539/PDF591; sentido forçado.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "6:13",
+    "recebido": "አምላክነ ፡ መዋዕለ",
+    "trabalho": "አምላክነ ፡ ኵሎ ፡ መዋዕለ",
+    "fonte": "CSCO510 p.37/PDF54, linha 10; o aparato não trata desta palavra; Leslau kʷəll- p.281/PDF333",
+    "motivo": "Palavra pulada: todos os dias.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "6:18",
+    "recebido": "እሰከ",
+    "trabalho": "እስከ",
+    "fonte": "CSCO510 p.38/PDF55, linha 10, ampliação; sem lema no aparato; Leslau ʾəska p.42/PDF94",
+    "motivo": "Segunda letra ስ, não ሰ: até.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "6:20",
+    "recebido": "በዝ ፡ ይግበሩ",
+    "trabalho": "በዝ ፡ ወርኅ ፡ ይግበሩ",
+    "fonte": "CSCO510 p.38/PDF55, linha 16; o aparato não trata desta palavra; Leslau warḫ p.617/PDF669",
+    "motivo": "Palavra pulada: neste mês.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "6:22",
+    "recebido": "ወይገብርዋ",
+    "trabalho": "ወይግበርዋ",
+    "fonte": "CSCO510 p.39/PDF56, linha 7; lema do aparato ይግበርዋ, com a variante ይገብርዋ de um manuscrito; Leslau gabra p.178/PDF230",
+    "motivo": "Segunda letra ግ e terceira በ: o impresso escolhe a outra forma do verbo.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "6:23",
+    "recebido": "ራብዕ ፡ ወበሠርቀ ፡ ወርኅ ፡ ዓሥር",
+    "trabalho": "ራብዕ ፡ ወበሠርቀ ፡ ወርኅ ፡ ሳብዕ ፡ ወበሠርቀ ፡ ወርኅ ፡ ዓሥር",
+    "fonte": "CSCO510 p.39/PDF56, linha 10; o aparato numera a quarta ocorrência de ሠርቀ; Leslau sābəʿ p.482/PDF534",
+    "motivo": "Três palavras puladas: e no começo do sétimo mês. Sem elas o verso lista três dos quatro dias de memória.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "6:35",
+    "recebido": "አአምር ፡ አነ",
+    "trabalho": "እስመ ፡ አአምር ፡ አነ",
+    "fonte": "CSCO510 p.41/PDF58, linha 10; o aparato não trata desta palavra; Leslau ʾəsma p.43/PDF95",
+    "motivo": "Palavra pulada no início do verso: pois.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "6:37",
+    "recebido": "ርኵሰተ",
+    "trabalho": "ርኵስተ",
+    "fonte": "CSCO510 p.42/PDF59, linhas 3 e 4; lema do aparato ርኵስተ; Leslau rəkus p.470/PDF522",
+    "motivo": "Terceira letra ስ, não ሰ, nas duas ocorrências.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+  }
+]

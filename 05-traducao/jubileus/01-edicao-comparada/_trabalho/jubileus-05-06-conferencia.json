@@ -1,0 +1,35 @@
+{
+  "data": "08/12/2026",
+  "pedido": "Sim, conferir 5 e 6",
+  "paginas": {
+    "5": "CSCO510 p.28-34/PDF45-51",
+    "6": "CSCO510 p.34-42/PDF51-59"
+  },
+  "unidades": {
+    "5": 32,
+    "6": 38
+  },
+  "falhas": {
+    "5": 7,
+    "6": 10
+  },
+  "versiculos_corrigidos": 16,
+  "palavras_puladas": [
+    "5:9",
+    "6:13",
+    "6:20",
+    "6:23",
+    "6:35"
+  ],
+  "trechos_diferentes_recebido_trabalho": {
+    "5": 8,
+    "6": 11
+  },
+  "diferencas_sem_registro": 0,
+  "mantido_recebido_com_nota": [
+    "5:23 ወስተ no impresso",
+    "6:18 አስከ no impresso; mantido እስከ"
+  ],
+  "traducao": "não iniciada",
+  "limite": "Conferência de forma. Não é validação nem tradução."
+}

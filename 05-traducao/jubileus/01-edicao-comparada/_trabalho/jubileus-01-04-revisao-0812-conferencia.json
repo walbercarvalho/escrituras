@@ -58,7 +58,7 @@
   "releitura_integral_contra_o_impresso": {
     "capitulo_4": true,
     "capitulos_1_a_3": true,
-    "capitulos_5_e_6_recebidos": false
+    "capitulos_5_e_6_recebidos": true
   },
   "limite": "Conferência de arquivos e de formas. Não é validação da tradução nem aprovação dos nomes.",
   "releitura_1_a_3": {

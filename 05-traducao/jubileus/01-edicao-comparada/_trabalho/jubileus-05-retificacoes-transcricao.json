@@ -5,5 +5,68 @@
     "acao": "Excluir somente o prefixo duplicado do arquivo de trabalho; manter o registro completo seguinte de 5:27.",
     "fonte": "CSCO510 p.33-34/PDF50-51; 5:27 começa no fim da p.33 e continua na p.34.",
     "limite": "Não é versículo adicional. HTML, TXT e JSON recebido preservados."
+  },
+  {
+    "unidade": "5:2",
+    "recebido": "እኵይ",
+    "trabalho": "እኩይ",
+    "fonte": "CSCO510 p.29/PDF46, linha 12, ampliação; sem lema no aparato; Leslau ʾəkkuy p.17/PDF69",
+    "motivo": "Segunda letra ኩ, comparada com ኵ de ኵሎ na mesma linha. Adjetivo mau.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "5:3",
+    "recebido": "ኩሉ",
+    "trabalho": "ኵሉ",
+    "fonte": "CSCO510 p.29/PDF46, linha 14, ampliação; lema do aparato ኵሉ; Leslau kʷəll- p.281/PDF333",
+    "motivo": "Primeira letra ኵ, não ኩ. Todo.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "5:9",
+    "recebido": "ይቅትሉ ፡ አሐዱ ፡ ቢጾሙ",
+    "trabalho": "ይቅትሉ ፡ አሐዱ ፡ አሐዱ ፡ ቢጾሙ",
+    "fonte": "CSCO510 p.30/PDF47, linha 12; o aparato não trata da repetição; Leslau ʾaḥadu p.12/PDF64",
+    "motivo": "Palavra pulada: o impresso repete አሐዱ, cada um.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "5:23",
+    "recebido": "አፍኣሁ",
+    "trabalho": "አፍአሁ",
+    "fonte": "CSCO510 p.33/PDF50, linha 9, ampliação; lema do aparato አፍአሁ; Leslau ʾafʾā p.9/PDF61",
+    "motivo": "Terceira letra አ, igual à primeira letra da palavra; não ኣ.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "5:25",
+    "recebido": "ኩሉ",
+    "trabalho": "ኵሉ",
+    "fonte": "CSCO510 p.33/PDF50, linha 14, ampliação; lema do aparato ኵሉ; Leslau kʷəll- p.281/PDF333",
+    "motivo": "Primeira letra ኵ, não ኩ. Todo.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "5:26",
+    "recebido": "ወልህቅ",
+    "trabalho": "ወልህቀ",
+    "fonte": "CSCO510 p.33/PDF50, linha 14, ampliação; lema do aparato ልህቀ; Leslau ləhqa p.309/PDF361",
+    "motivo": "Última letra ቀ, não ቅ: perfeito cresceu.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "5:28",
+    "recebido": "እምአድባር",
+    "trabalho": "እምአድባረ",
+    "fonte": "CSCO510 p.34/PDF51, linha 4; lema do aparato አድባረ; Leslau dabr, plural ʾadbār, p.121/PDF173",
+    "motivo": "Última letra ረ, não ር: montes de, em construto.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 5-6 contra o impresso, antes da tradução"
   }
 ]

@@ -480,3 +480,15 @@ Conferência de F10 no lote V-VII: títulos divinos de II,VI,VII passaram a Mele
 - Conferência automática: dados, páginas dos capítulos e HTML iguais; toda diferença contra a transcrição recebida tem registro; 39 marcas [?] em 35 versículos, sem mudança; nenhum travessão longo. A comparação foi ajustada para aceitar a forma registrada dentro de palavra com prefixo ou sufixo; antes dava falso alarme em 1:13, 4:6 e 4:9.
 - Arquivos: dados, original de trabalho, pendências, retificações e consultas dos capítulos 2 e 3; páginas dos capítulos 2 e 3; HTML de leitura; GLOSSARIO.md; conferência da revisão de 08/12, .md e .json; DECISOES.md, F37; LICOES.md, L047 e L052; PROGRESSO.md. Os arquivos recebidos em 01-fontes não mudaram.
 - Pendências: capítulos 5 e 6 recebidos ainda sem conferência contra o impresso; 39 dúvidas abertas; nomes e texto sem aprovação; balanço do livro só no fim.
+
+## 08/12/2026: conferência integral de Jubileus 5-6 antes da tradução
+
+- Pedido de Walber: "Sim, conferir 5 e 6". Segunda aplicação da seção Correção de transcrição recebida do AGENTS.md, F37. Nenhuma tradução feita.
+- Leitura: capítulo 5 contra CSCO510 p.28-34/PDF45-51; capítulo 6 contra p.34-42/PDF51-59. Faixas de sete linhas ampliadas; achados ampliados de novo e comparados com a mesma letra na mesma linha; lema do aparato; verbete do Leslau aberto em imagem.
+- Resultado: dezessete falhas em dezesseis versículos, sete no capítulo 5 e dez no 6. Palavras puladas em 5:9 (a repetição de አሐዱ), 6:13 (ኵሎ), 6:20 (ወርኅ), 6:23 (ወበሠርቀ ፡ ወርኅ ፡ ሳብዕ, o sétimo mês, que faltava na lista dos quatro dias de memória) e 6:35 (እስመ). Letras trocadas em 5:2, 5:3, 5:23, 5:25, 5:26, 5:28, 6:1, 6:3 duas vezes, 6:18, 6:22 e 6:37 duas ocorrências. Em 6:3 a letra errada dava o verbo amadurecer grão em vez de derramar.
+- O aparato confirmou onze formas. Nas palavras puladas de 5:9, 6:13, 6:20 e 6:35 o aparato não trata da palavra; ela está no texto impresso.
+- Mantidos como recebidos, com nota para a tradução: 5:23 ወስተ, erro do próprio impresso que a transcrição segue; 6:18 እስከ, onde o impresso traz አስከ.
+- Leslau, imagens abertas: ʾəkkuy p.17/PDF69; kʷəll- p.281/PDF333; ʾafʾā p.9/PDF61; ləhqa p.309/PDF361; dabr p.121/PDF173; məśwāʿ p.538/PDF590; swṭ I p.521/PDF573; ʾəska p.42/PDF94; warḫ p.617/PDF669; sābəʿ p.482/PDF534; ʾəsma p.43/PDF95; rəkus p.470/PDF522. Já abertos antes: wḍʾ p.605/PDF657, gabra p.178/PDF230, ʾaḥadu p.12/PDF64. śawaya, p.539/PDF591, só na camada de texto.
+- Limites: o escaneado não distingue ኦ de አ nem ኀ de ኅ; ficaram as formas recebidas. Pontuação não comparada.
+- Arquivos: `jubileus-05-original.json` e `jubileus-06-original.json` de trabalho; retificações dos capítulos 5 e 6, a do 6 criada agora; [conferência dos capítulos 5-6](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-05-06-conferencia.md), .md e .json; conferência da revisão de 08/12; DECISOES.md, F37; LICOES.md, L053; PROGRESSO.md.
+- Pendências: tradução dos capítulos 5 e 6, que completa o lote 2-6 da F36; 39 dúvidas abertas em 1-4; nomes e texto sem aprovação; balanço do livro só no fim.

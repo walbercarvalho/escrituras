@@ -315,3 +315,9 @@ Pendente: releitura integral dos capítulos 1 a 3 contra o impresso; conferênci
 Capítulos 1 a 3 relidos inteiros contra CSCO510 p.1-21/PDF18-38. Capítulo 1 sem falha nova. Capítulos 2 e 3: nove falhas da transcrição em oito versículos, corrigidas e registradas: 2:21, 2:29, 3:13, 3:14, 3:18, 3:25, 3:26 e 3:28. Em 2:29 faltava uma palavra; o português de 2:29 e 2:30 mudou. Erro tipográfico do próprio impresso em 3:12, mantida a forma recebida. Estado: 130 versículos e prólogo, 131 notas, 39 marcas [?] em 35 versículos. Lição L052. Detalhes na [conferência da revisão](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-01-04-revisao-0812-conferencia.md).
 
 Pendente: conferência dos capítulos 5 e 6 recebidos antes de traduzir; 39 dúvidas; aprovação dos nomes e do texto; capítulos 5 a 50; balanço final.
+
+## Jubileus 5-6: transcrição conferida, 08/12/2026
+
+Capítulos 5 e 6 recebidos conferidos inteiros contra CSCO510 p.28-42/PDF45-59, antes da tradução. Dezessete falhas em dezesseis versículos, cinco delas palavras puladas, corrigidas no texto ge’ez de trabalho e registradas. Dois erros do próprio impresso mantidos com nota: 5:23 e 6:18. Tradução não iniciada. Lição L053. Detalhes na [conferência dos capítulos 5-6](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-05-06-conferencia.md).
+
+Pendente: traduzir 5 e 6; 39 dúvidas; aprovação dos nomes e do texto; capítulos 7 a 50; balanço final.

@@ -13,7 +13,7 @@ Origem: pedido de Walber para verificar a tradução e as transliterações de J
 
 - Capítulo 4: texto ge’ez relido inteiro, palavra por palavra, contra CSCO510 p.21-28/PDF38-45.
 - Capítulos 1 a 3: na primeira etapa, conferidos os pontos corrigidos e trechos das p.2, 3, 7, 8, 9, 16, 18 e 21. Depois, a pedido de Walber, relidos inteiros, palavra por palavra, contra CSCO510 p.1-21/PDF18-38. Ver a seção Releitura integral dos capítulos 1 a 3.
-- Capítulos 5 e 6, só recebidos: não conferidos.
+- Capítulos 5 e 6, só recebidos: conferidos inteiros depois, antes da tradução. Ver [jubileus-05-06-conferencia.md](jubileus-05-06-conferencia.md).
 
 ## Resultado
 
