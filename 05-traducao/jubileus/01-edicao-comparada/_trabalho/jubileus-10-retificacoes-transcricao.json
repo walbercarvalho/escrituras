@@ -1,0 +1,92 @@
+[
+  {
+    "unidade": "10:3",
+    "recebido": "ሐጉል",
+    "trabalho": "ሐጕል",
+    "fonte": "CSCO510 p.60/PDF77, linha 12, ampliação; sem lema para 10:3; lema ያሕጕልዎሙ em 10:1; Leslau hagʷl p.215/PDF267",
+    "motivo": "Segunda letra igual à de ወያሕጕልዎሙ em 10:1, diferente do ጉ de ወአንተጉ em 10:24: perdição.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "hagʷl p.215/PDF267"
+  },
+  {
+    "unidade": "10:7",
+    "recebido": "ኵሎ ።",
+    "trabalho": "ኵሎ ፡",
+    "fonte": "CSCO510 p.61/PDF78, linha 9, ampliação",
+    "motivo": "Pontuação: divisor de palavra no fim da linha, antes de 10:8.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "não se aplica: pontuação ou nome próprio"
+  },
+  {
+    "unidade": "10:8",
+    "recebido": "እግዚአኦ",
+    "trabalho": "እግዚኦ",
+    "fonte": "CSCO510 p.61/PDF78, linha 10, ampliação; lema do aparato de quatro letras; Leslau ʾəgziʾ p.210/PDF262; o recorte não mostra o vocativo",
+    "motivo": "O impresso tem quatro letras; a forma recebida tem uma a mais. Fica a última letra recebida, ኦ, porque o escaneado não separa ኦ de አ: vocativo Senhor. Limite registrado.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "ʾəgziʾ p.210/PDF262; o recorte não mostra o vocativo"
+  },
+  {
+    "unidade": "10:18",
+    "recebido": "ሰኖኦር",
+    "trabalho": "ሰናኦር",
+    "fonte": "CSCO510 p.63/PDF80, linha 10, ampliação; lema do aparato ሰናአር (ሲ- 20 25 44 47)",
+    "motivo": "Segunda letra ና, igual à de 10:19. A terceira fica como recebida (ኦ ou አ não se distinguem no escaneado). Nome próprio.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "não se aplica: pontuação ou nome próprio"
+  },
+  {
+    "unidade": "10:21",
+    "recebido": "ወዐሠርቱ ፡ ምዕራፍ",
+    "trabalho": "ወዐሠርቱ ፡ ወሠለስቱ ፡ ምዕራፍ",
+    "fonte": "CSCO510 p.64/PDF81, linha 4, ampliação; lema do aparato ዐሠርቱ ፡ ወሠለስቱ (፲፫ 38); Leslau śalās p.529/PDF581",
+    "motivo": "Palavra pulada: dez e três estádios.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "śalās p.529/PDF581"
+  },
+  {
+    "unidade": "10:26",
+    "recebido": "ማኅፈደ",
+    "trabalho": "ማኅፈድ",
+    "fonte": "CSCO510 p.65/PDF82, linha 2, ampliação; lema do aparato ማኅፈድ (ማኅፈደ 17); Leslau māḫəfad p.338/PDF390",
+    "motivo": "Última letra ድ, sexta ordem: torre. A forma recebida é a do manuscrito 17.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "māḫəfad p.338/PDF390"
+  },
+  {
+    "unidade": "10:26",
+    "recebido": "ድቀት ።",
+    "trabalho": "ድቀት ፡",
+    "fonte": "CSCO510 p.65/PDF82, linha 4, ampliação",
+    "motivo": "Pontuação: divisor de palavra antes de 10:27.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "não se aplica: pontuação ou nome próprio"
+  },
+  {
+    "unidade": "10:34",
+    "recebido": "ከናአን ።",
+    "trabalho": "ከናአን ፡",
+    "fonte": "CSCO510 p.66/PDF83, linha 9, ampliação",
+    "motivo": "Pontuação: divisor de palavra antes de 10:35.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "não se aplica: pontuação ou nome próprio"
+  },
+  {
+    "unidade": "10:36",
+    "recebido": "ውሉደ",
+    "trabalho": "ውሉዱ",
+    "fonte": "CSCO510 p.66/PDF83, linha 14, ampliação; lema do aparato ውሉዱ (ወልዱ 12); Leslau wald, plural wəlud, p.613/PDF665",
+    "motivo": "Última letra ዱ: os filhos dele.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "wald, plural wəlud, p.613/PDF665"
+  }
+]

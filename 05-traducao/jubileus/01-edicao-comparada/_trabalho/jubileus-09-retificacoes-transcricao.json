@@ -1,0 +1,42 @@
+[
+  {
+    "unidade": "9:5",
+    "recebido": "ጢግሮስ",
+    "trabalho": "ጢግሪስ",
+    "fonte": "CSCO510 p.58/PDF75, linha 4 do texto, ampliação; lema do aparato ጢግሪስ (-ሮስ 42 47 58 63)",
+    "motivo": "Terceira letra ሪ, igual à de ለጢግሪስ em 9:2. A forma recebida é a de outros manuscritos. Nome próprio.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "não se aplica: pontuação ou nome próprio"
+  },
+  {
+    "unidade": "9:6",
+    "recebido": "ውፅአ",
+    "trabalho": "ወፅአ",
+    "fonte": "CSCO510 p.58/PDF75, linha 6, ampliação; sem lema no aparato; Leslau wḍʾ p.605/PDF657, consulta do cap. 6",
+    "motivo": "Primeira letra ወ, igual à de ወለሉድ na mesma linha: saiu.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "wḍʾ p.605/PDF657, consulta do cap. 6"
+  },
+  {
+    "unidade": "9:6",
+    "recebido": "ጽባሕ",
+    "trabalho": "ጽባሐ",
+    "fonte": "CSCO510 p.58/PDF75, linha 8, ampliação; lema do aparato ጽባሐ (ጽባሕ 9 17 38 58); Leslau ṣbḥ p.545/PDF597",
+    "motivo": "Última letra ሐ, primeira ordem: forma de construto. A forma recebida é a de outros manuscritos.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "ṣbḥ p.545/PDF597"
+  },
+  {
+    "unidade": "9:12",
+    "recebido": "ወለስምክ",
+    "trabalho": "ወለምስክ",
+    "fonte": "CSCO510 p.59/PDF76, linha 5, ampliação; lema do aparato ምስክ",
+    "motivo": "Letras trocadas: ም vem antes de ስ. Nome próprio.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "não se aplica: pontuação ou nome próprio"
+  }
+]

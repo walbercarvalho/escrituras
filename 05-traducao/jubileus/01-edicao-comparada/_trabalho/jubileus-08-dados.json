@@ -1,0 +1,401 @@
+{
+  "livro": "መጽሐፈ ኩፋሌ (Livro das Divisões; Jubileus)",
+  "capitulo": 8,
+  "data": "08/12/2026",
+  "estado": "rascunho",
+  "base_continua": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho",
+  "limites": "Primeiro português escrito do ge’ez de trabalho antes de abrir o apoio; preservado em jubileus-08-primeiro-rascunho.json. Apoio CSCO511 p.50-56/PDF87-93 comparado depois. Ajustes feitos depois da comparação ou das consultas estão declarados nas notas. Emendas e suplementos do apoio inglês não entraram no texto. Não é colação exaustiva dos manuscritos. Texto ge’ez do capítulo conferido inteiro contra o impresso CSCO510 em 08/12/2026, antes da tradução. Verbetes que não foram localizados no Leslau nesta sessão ficam marcados [?] e listados nas notas.",
+  "retificacoes_transcricao": [
+    {
+      "unidade": "8:1",
+      "recebido": "በሱባዐዔ",
+      "trabalho": "በሱባዔ",
+      "fonte": "CSCO510 p.50/PDF67, linha 7, ampliação; sem lema no aparato; Leslau subāʿe p.482/PDF534",
+      "motivo": "Quatro letras, sem ዐ: na semana. A forma recebida tem uma letra a mais.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+      "leslau": "subāʿe p.482/PDF534"
+    },
+    {
+      "unidade": "8:3",
+      "recebido": "ኰኩሕ",
+      "trabalho": "ኰኵሕ",
+      "fonte": "CSCO510 p.50/PDF67, linha 13, ampliação; sem lema no aparato; Leslau kʷakʷəḥ p.280/PDF332",
+      "motivo": "Segunda letra igual ao ኵ de ኵሉ na mesma página, sem o gancho do ኩ: rocha.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+      "leslau": "kʷakʷəḥ p.280/PDF332"
+    },
+    {
+      "unidade": "8:7",
+      "recebido": "ዓመቱ ።",
+      "trabalho": "ዓመቱ ፡",
+      "fonte": "CSCO510 p.51/PDF68, linha 14, ampliação",
+      "motivo": "Pontuação: divisor de palavra antes de 8:8, comparado com o ። de ኔብሮድ na linha anterior.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+      "leslau": "não se aplica: pontuação ou nome próprio"
+    },
+    {
+      "unidade": "8:10",
+      "recebido": "ኀቤሆሙ ።",
+      "trabalho": "ኀቤሆሙ ፡",
+      "fonte": "CSCO510 p.52/PDF69, linha 6, ampliação",
+      "motivo": "Pontuação: divisor de palavra antes de 8:11.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+      "leslau": "não se aplica: pontuação ou nome próprio"
+    },
+    {
+      "unidade": "8:12",
+      "recebido": "ባሐር",
+      "trabalho": "ባሕር",
+      "fonte": "CSCO510 p.52/PDF69, linha 17, ampliação; sem lema para esta palavra; Leslau bāḥr p.91/PDF143",
+      "motivo": "Segunda letra ሕ, com o gancho, diferente do ሐ de ወተሐውር: mar.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+      "leslau": "bāḥr p.91/PDF143"
+    },
+    {
+      "unidade": "8:15",
+      "recebido": "ዐረብ",
+      "trabalho": "ዐረበ",
+      "fonte": "CSCO510 p.53/PDF70, linha 8, ampliação; lema do aparato ዐረበ (ዐረብ 9 17 21 38 39 47 48 58); Leslau ʿarab p.69/PDF121",
+      "motivo": "Última letra በ sem traço: forma de construto. A forma recebida é a de vários manuscritos, não a do texto impresso.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+      "leslau": "ʿarab p.69/PDF121"
+    },
+    {
+      "unidade": "8:24",
+      "recebido": "ለዓለም ።",
+      "trabalho": "ለዓለም ፡",
+      "fonte": "CSCO510 p.55/PDF72, linha 16, ampliação",
+      "motivo": "Pontuação: divisor de palavra antes de 8:25.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+      "leslau": "não se aplica: pontuação ou nome próprio"
+    },
+    {
+      "unidade": "8:28",
+      "recebido": "ለደቡብ ።",
+      "trabalho": "ለደቡብ ፡",
+      "fonte": "CSCO510 p.56/PDF73, linha 11, ampliação",
+      "motivo": "Pontuação: divisor de palavra antes de 8:29.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+      "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+      "leslau": "não se aplica: pontuação ou nome próprio"
+    }
+  ],
+  "termos_glossario": "Nomes da divisão da terra propostos conforme o impresso; ደቡብ norte e ሰሜን sul, língua (braço de mar), região e gelada registrados em GLOSSARIO.md. Não é aprovação.",
+  "registros": [
+    {
+      "unidade": "8:1",
+      "geez": "ወበዕሥራ ፡ ወተስዐቱ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ቀዳሚ ፡ በቀዳሚሁ ፡ ነሥአ ፡ ሎቱ ፡ አርፋክስድ ፡ ብእሲተ ፡ ወስማ ፡ ራሱእያ ፡ ወለተ ፡ ሱሰን ፡ ወለተ ፡ ኤላም ፡ ሎቱ ፡ ብእሲተ ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በዓመት ፡ ሣልስ ፡ ዘሱባዔ ፡ ዝንቱ ፡ ወጸውዐ ፡ ስሞ ፡ ቃይናም ።",
+      "geez_recebido": "ወበዕሥራ ፡ ወተስዐቱ ፡ ኢዮቤልዉ ፡ በሱባዐዔ ፡ ቀዳሚ ፡ በቀዳሚሁ ፡ ነሥአ ፡ ሎቱ ፡ አርፋክስድ ፡ ብእሲተ ፡ ወስማ ፡ ራሱእያ ፡ ወለተ ፡ ሱሰን ፡ ወለተ ፡ ኤላም ፡ ሎቱ ፡ ብእሲተ ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በዓመት ፡ ሣልስ ፡ ዘሱባዔ ፡ ዝንቱ ፡ ወጸውዐ ፡ ስሞ ፡ ቃይናም ።",
+      "portugues": "E no vigésimo nono jubileu, na primeira semana, no seu início, Arfaksed tomou para si uma mulher, e o nome dela [era] Rasueya, filha de Susan, filha de Elam, para ele como mulher. E ela lhe deu à luz um filho no terceiro ano desta semana, e ele chamou o nome dele Qaynam.",
+      "nota_id": "J08-N01",
+      "nota_titulo": "Qaynam",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:1. ቃይናም: Qaynam, nome como impresso; o apoio dá Kainan e nota que a geração a mais vem da tradição grega (CSCO511 p.50/PDF87). Rasueya, Susan: grafias do impresso. በሱባዔ: transcrição corrigida, ver abaixo. Transcrição corrigida contra o impresso: recebido በሱባዐዔ, impresso በሱባዔ; CSCO510 p.50/PDF67, linha 7, ampliação; sem lema no aparato; Leslau subāʿe p.482/PDF534. Quatro letras, sem ዐ: na semana. A forma recebida tem uma letra a mais.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:2",
+      "geez": "ወልህቀ ፡ ወልድ ፡ ወመሀሮ ፡ አቡሁ ፡ መጽሐፈ ፡ ወሖረ ፡ ይኅሥሥ ፡ ሎቱ ፡ መካነ ፡ ኀበ ፡ ይእኅዝ ፡ ሎቱ ፡ ሀገረ ።",
+      "portugues": "E o filho cresceu, e seu pai lhe ensinou a escrita. E ele foi buscar para si um lugar onde tomasse para si uma cidade.",
+      "nota_id": "J08-N02",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:2. Comparado com o apoio CSCO511 p.50-56/PDF87-93: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:3",
+      "geez": "ወረከበ ፡ መጽሐፈ ፡ ዘቈረፁ ፡ ቀደምት ፡ ውስተ ፡ ኰኵሕ ፡ ወአንበበ ፡ ዘውስቴታ ፡ ወአዕለዋ ፡ ወረስዐ ፡ እምውስቴታ ፡ ከመ ፡ ሀሎ ፡ ውስቴታ ፡ ትምህርት ፡ ዘትጉሃን ፡ በዘ ፡ ይሬእዩ ፡ ሰገለ ፡ ፀሓይ ፡ ወወርኅ ፡ ወከዋክብት ፡ ወውስተ ፡ ኵሉ ፡ ተአምረ ፡ ሰማይ ።",
+      "geez_recebido": "ወረከበ ፡ መጽሐፈ ፡ ዘቈረፁ ፡ ቀደምት ፡ ውስተ ፡ ኰኩሕ ፡ ወአንበበ ፡ ዘውስቴታ ፡ ወአዕለዋ ፡ ወረስዐ ፡ እምውስቴታ ፡ ከመ ፡ ሀሎ ፡ ውስቴታ ፡ ትምህርት ፡ ዘትጉሃን ፡ በዘ ፡ ይሬእዩ ፡ ሰገለ ፡ ፀሓይ ፡ ወወርኅ ፡ ወከዋክብት ፡ ወውስተ ፡ ኵሉ ፡ ተአምረ ፡ ሰማይ ።",
+      "portugues": "E achou um escrito que os antigos tinham gravado na rocha, e leu o que [havia] nele, e o copiou, e agiu impiamente[?] por causa dele, pois nele havia o ensino dos Teguhan (Vigilantes), com que observavam os presságios do sol, da lua e das estrelas, e todos os sinais do céu.",
+      "nota_id": "J08-N03",
+      "nota_titulo": "Copiou e agiu impiamente",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:3. ወአዕለዋ: copiou-o; Leslau, família ʿlw p.62/PDF114, imagem aberta, registra copy entre os sentidos. ወረስዐ: agiu impiamente [?]; Leslau rasʿa p.473/PDF525, imagem aberta: forget, overlook, be negligent, err, act impiously, become godless. O primeiro português pôs pecou[?], mas pecado está reservado a ኀጢአት; o sentido esquecer continua possível, como lembra o apoio (Goldmann). CSCO511 p.50-51/PDF87-88 mostra que a citação siríaca confirma o texto e traduz sinned. ሰገለ: presságios; Leslau sagal p.491/PDF543, imagem aberta: divination, magic, omen. Marcas de copiou e presságios retiradas. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ኰኩሕ, impresso ኰኵሕ; CSCO510 p.50/PDF67, linha 13, ampliação; sem lema no aparato; Leslau kʷakʷəḥ p.280/PDF332. Segunda letra igual ao ኵ de ኵሉ na mesma página, sem o gancho do ኩ: rocha.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:4",
+      "geez": "ወጸሐፈ ፡ ወኢነገረ ፡ በእንቲአሃ ፡ እስመ ፡ ይፈርሆ ፡ ለኖኅ ፡ ነጊረ ፡ በእንቲአሃ ፡ ከመ ፡ ኢይትመዓዕ ፡ ላዕሌሁ ፡ በእንቲአሃ ።",
+      "portugues": "E escreveu, e não falou a respeito dele, pois temia contar a Noh a respeito dele, para que não se irasse contra ele por causa dele.",
+      "nota_id": "J08-N04",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:4. Comparado com o apoio CSCO511 p.50-56/PDF87-93: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:5",
+      "geez": "ወአመ ፡ ሠላሳ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ካልእ ፡ በቀዳሚ ፡ ዓመቱ ፡ ነሥአ ፡ ሎቱ ፡ ብእሲተ ፡ ወስማ ፡ ሜልካ ፡ ወለተ ፡ አበዳይ ፡ ወልደ ፡ ያፌት ። ወበዓመት ፡ ራብዑ ፡ ሎቱ ፡ ወለደ ፡ ወልደ ፡ ወጸውዐ ፡ ስሞ ፡ ሳላ ፡ እስመ ፡ ይቤ ፡ ተፈንዎ ፡ ተፈነውኩ ።",
+      "portugues": "E no trigésimo jubileu, na segunda semana, no seu primeiro ano, tomou para si uma mulher, e o nome dela [era] Melka, filha de Abaday, filho de Yafet. E no seu quarto ano gerou um filho, e chamou o nome dele Sala, pois disse: Enviado, fui enviado.",
+      "nota_id": "J08-N05",
+      "nota_titulo": "Enviado, fui enviado",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:5. ተፈንዎ ፡ ተፈነውኩ: infinitivo com o verbo, enviado, fui enviado; o apoio traduz I have truly been sent. Repetição mantida. Melka, Abaday: grafias do impresso; o apoio lê Madai e diz que a forma etíope está errada.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:6",
+      "geez": "ወበዓመት ፡ ራብዕ ፡ ተወልደ ፡ ወልህቀ ፡ ሳላ ፡ ወነሥአ ፡ ሎቱ ፡ ብእሲተ ፡ ወስማ ፡ ሙአክ ፡ ወለተ ፡ ኬሴድ ፡ እኅወ ፡ አቡሁ ፡ ሎቱ ፡ ብእሲተ ። በዓመት ፡ ወበሠላሳ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ኃምስ ፡ በቀዳሚ ፡ ዓመቱ ፡",
+      "portugues": "E no quarto ano nasceu. E Sala cresceu e tomou para si uma mulher, e o nome dela [era] Muak, filha de Kesed, irmão de seu pai, para ele como mulher. No ano e no trigésimo jubileu[?], na quinta semana, no seu primeiro ano,",
+      "nota_id": "J08-N06",
+      "nota_titulo": "No ano e no trigésimo jubileu",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:6. በዓመት ፡ ወበሠላሳ ፡ ኢዮቤልዉ: no ano e no trigésimo jubileu [?], literal. CSCO511 p.51/PDF88 emenda para trigésimo primeiro, pela cronologia, e explica a palavra ano como erro do grego. A emenda não entrou no texto.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:7",
+      "geez": "ወለደት ፡ ሎቱ ፡ ወልደ ፡ በኃምስ ፡ ዓመቱ ፡ ወጸውዐ ፡ ስሞ ፡ ኤቤር ። ወነሥአ ፡ ሎቱ ፡ ብእሲተ ፡ ወስማ ፡ አዙራድ ፡ ወለተ ፡ ኔብሮድ ። በሠላሳ ፡ ወክልኤቱ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ሳብዕ ፡ በሣልስ ፡ ዓመቱ ፡",
+      "geez_recebido": "ወለደት ፡ ሎቱ ፡ ወልደ ፡ በኃምስ ፡ ዓመቱ ፡ ወጸውዐ ፡ ስሞ ፡ ኤቤር ። ወነሥአ ፡ ሎቱ ፡ ብእሲተ ፡ ወስማ ፡ አዙራድ ፡ ወለተ ፡ ኔብሮድ ። በሠላሳ ፡ ወክልኤቱ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ሳብዕ ፡ በሣልስ ፡ ዓመቱ ።",
+      "portugues": "ela lhe deu à luz um filho, no seu quinto ano, e ele chamou o nome dele Eber. E tomou para si uma mulher, e o nome dela [era] Azurad, filha de Nebrod. No trigésimo segundo jubileu, na sétima semana, no seu terceiro ano,",
+      "nota_id": "J08-N07",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:7. Comparado com o apoio CSCO511 p.50-56/PDF87-93: sem diferença de sentido que pedisse ajuste. Transcrição corrigida contra o impresso: recebido ዓመቱ ።, impresso ዓመቱ ፡; CSCO510 p.51/PDF68, linha 14, ampliação. Pontuação: divisor de palavra antes de 8:8, comparado com o ። de ኔብሮድ na linha anterior.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:8",
+      "geez": "ወበሳድስ ፡ ዓመት ፡ ወለደት ፡ ሎቱ ፡ ወልደ ፡ ወጸውዐ ፡ ስሞ ፡ ፋሌክ ። እስመ ፡ በመዋዕል ፡ ዘተወልደ ፡ አኀዙ ፡ ደቂቀ ፡ ኖኅ ፡ ይትካፈሉ ፡ ሎሙ ፡ ምድረ ፡ ወበእንተዝ ፡ ጸውዐ ፡ ስሞ ፡ ፋሌክ ፡",
+      "portugues": "e no sexto ano, ela lhe deu à luz um filho, e ele chamou o nome dele Falek; pois nos dias em que nasceu, os filhos de Noh começaram a dividir entre si a terra; e por isso chamou o nome dele Falek.",
+      "nota_id": "J08-N08",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:8. Comparado com o apoio CSCO511 p.50-56/PDF87-93: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:9",
+      "geez": "ወተካፈሉ ፡ በእኩይ ፡ በበይናቲሆሙ ፡ ወነገርዎ ፡ ለኖኅ ፡",
+      "portugues": "E dividiram-na de modo mau entre si e contaram a Noh.",
+      "nota_id": "J08-N09",
+      "nota_titulo": "De modo mau",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:9. በእኩይ: de modo mau; o apoio também (in a bad way) e rejeita o em segredo de Charles.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:10",
+      "geez": "ወኮነ ፡ በቀዳሚሁ ፡ ለሠላሳ ፡ ወሠለስቱ ፡ ኢዮቤልዉ ፡ ወከፈልዋ ፡ ለምድር ፡ ሠለስተ ፡ መክፈልተ ፡ ለሴም ፡ ወለካም ፡ ወለያፌት ፡ በበ ፡ ርስቱ ። በቀዳሚ ፡ ዓመት ፡ ዘአሐዱ ፡ ሱባዔ ፡ እንዘ ፡ ይነብር ፡ አሐዱ ፡ እምኔነ ፡ እለ ፡ ተፈኖነ ፡ ኀቤሆሙ ፡",
+      "geez_recebido": "ወኮነ ፡ በቀዳሚሁ ፡ ለሠላሳ ፡ ወሠለስቱ ፡ ኢዮቤልዉ ፡ ወከፈልዋ ፡ ለምድር ፡ ሠለስተ ፡ መክፈልተ ፡ ለሴም ፡ ወለካም ፡ ወለያፌት ፡ በበ ፡ ርስቱ ። በቀዳሚ ፡ ዓመት ፡ ዘአሐዱ ፡ ሱባዔ ፡ እንዘ ፡ ይነብር ፡ አሐዱ ፡ እምኔነ ፡ እለ ፡ ተፈኖነ ፡ ኀቤሆሙ ።",
+      "portugues": "E aconteceu no início do trigésimo terceiro jubileu: dividiram a terra em três partes, para Sem, para Kam e para Yafet, cada um em sua herança, no primeiro ano da primeira semana, enquanto um de nós, os que fomos enviados a eles, estava [com eles].",
+      "nota_id": "J08-N10",
+      "nota_titulo": "Um de nós",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:10. እንዘ ፡ ይነብር: enquanto estava; com eles suprido entre colchetes. ኀቤሆሙ pode ir com ተፈኖነ: os que fomos enviados a eles, como o apoio registra. Transcrição corrigida contra o impresso: recebido ኀቤሆሙ ።, impresso ኀቤሆሙ ፡; CSCO510 p.52/PDF69, linha 6, ampliação. Pontuação: divisor de palavra antes de 8:11.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:11",
+      "geez": "ወጸውዐ ፡ ደቂቆ ፡ ወቀርቡ ፡ ኀቤሁ ፡ እሙንቱ ፡ ወውሉዶሙ ፡ ወከፈለ ፡ ምድረ ፡ በዑፃዌ ፡ ዘይእኅዙ ፡ ሠለስቲሆሙ ፡ ውሉዱ ። ወሰፍሑ ፡ እደዊሆሙ ፡ ወነሥኡ ፡ መጽሐፈ ፡ እምሕፅነ ፡ ኖኅ ፡ አቡሆሙ ።",
+      "portugues": "E ele chamou seus filhos, e eles se aproximaram dele, eles e os filhos deles. E dividiu a terra pela sorte que os seus três filhos tomariam. E estenderam as suas mãos e tomaram o escrito do seio de Noh, seu pai.",
+      "nota_id": "J08-N11",
+      "nota_titulo": "Sorte",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:11. ዑፃዌ: sorte, sorteio; Leslau ʿəḍā p.57/PDF109, imagem aberta: lot; taʿāḍawa, lançar sortes. Marca retirada. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:12",
+      "geez": "ወወፅአ ፡ በመጽሐፍ ፡ ዕፃሁ ፡ ለሴም ፡ ማእከለ ፡ ምድር ፡ ዘይእኅዝ ፡ ለርስቱ ፡ ወለውሉዱ ፡ ለትውልድ ፡ ዘለዓለም ። እማእከለ ፡ ደብረ ፡ ራፋ ፡ እሙፃአ ፡ ማይ ፡ እምፈለገ ፡ ጢና ፡ ወየሐውር ፡ መክፈልቱ ፡ መንገለ ፡ ዐረብ ፡ እንተ ፡ ማእከሉ ፡ ለዝ ፡ ፈለግ ። ወየሐውሩ ፡ እስከ ፡ ሶበ ፡ ይቀርቡ ፡ ኀበ ፡ ማየ ፡ ቀላያት ፡ እምኀበ ፡ ይወፅእ ፡ ዝንቱ ፡ ፈለግ ፡ እምኔሃ ። ይወፅእ ፡ ዝንቱ ፡ ፈለግ ፡ ወይክዑ ፡ ማያቲሁ ፡ ውስተ ፡ ባሕረ ፡ ሜአት ፡ ወየሐውር ፡ ዝንቱ ፡ ፈለግ ፡ እስከ ፡ ባሕር ፡ ዐቢይ ። ወኵሉ ፡ ዘመንገለ ፡ ደቡብ ፡ ለያፌት ። ወኵሉ ፡ ዘመንገለ ፡ ገጸ ፡ ሰሜን ፡ ለሴም ።",
+      "geez_recebido": "ወወፅአ ፡ በመጽሐፍ ፡ ዕፃሁ ፡ ለሴም ፡ ማእከለ ፡ ምድር ፡ ዘይእኅዝ ፡ ለርስቱ ፡ ወለውሉዱ ፡ ለትውልድ ፡ ዘለዓለም ። እማእከለ ፡ ደብረ ፡ ራፋ ፡ እሙፃአ ፡ ማይ ፡ እምፈለገ ፡ ጢና ፡ ወየሐውር ፡ መክፈልቱ ፡ መንገለ ፡ ዐረብ ፡ እንተ ፡ ማእከሉ ፡ ለዝ ፡ ፈለግ ። ወየሐውሩ ፡ እስከ ፡ ሶበ ፡ ይቀርቡ ፡ ኀበ ፡ ማየ ፡ ቀላያት ፡ እምኀበ ፡ ይወፅእ ፡ ዝንቱ ፡ ፈለግ ፡ እምኔሃ ። ይወፅእ ፡ ዝንቱ ፡ ፈለግ ፡ ወይክዑ ፡ ማያቲሁ ፡ ውስተ ፡ ባሕረ ፡ ሜአት ፡ ወየሐውር ፡ ዝንቱ ፡ ፈለግ ፡ እስከ ፡ ባሐር ፡ ዐቢይ ። ወኵሉ ፡ ዘመንገለ ፡ ደቡብ ፡ ለያፌት ። ወኵሉ ፡ ዘመንገለ ፡ ገጸ ፡ ሰሜን ፡ ለሴም ።",
+      "portugues": "E saiu no escrito a sorte de Sem: o meio da terra, que ele tomará como sua herança e de seus filhos, para as gerações da eternidade. Do meio do monte Rafa, da saída da água, do rio Tina; e a sua parte vai para o ocidente pelo meio deste rio, e vão até chegarem às águas dos abismos, de onde este rio sai; este rio sai e derrama as suas águas no mar Meat, e este rio vai até o grande mar. E tudo o que [está] para o norte [é] de Yafet, e tudo o que [está] para a face do sul [é] de Sem.",
+      "nota_id": "J08-N12",
+      "nota_titulo": "Norte e sul em Jubileus",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:12. No ge’ez deste livro ደቡብ é o norte e ሰሜን o sul. Leslau dabub p.119/PDF171 e samen p.503/PDF555, imagens abertas, dão os dois sentidos a cada palavra; o contexto decide: a parte de Yafet fica ao norte e a de Sem ao sul, e o apoio CSCO511 p.52/PDF89 lê do mesmo modo. ወየሐውሩ ... እስከ ፡ ይቀርቡ: verbos no plural impessoal, vão até chegarem; o apoio dá one goes. Meat: grafia ሜአት; em 9:8 ሚአት. Transcrição corrigida contra o impresso: recebido ባሐር, impresso ባሕር; CSCO510 p.52/PDF69, linha 17, ampliação; sem lema para esta palavra; Leslau bāḥr p.91/PDF143. Segunda letra ሕ, com o gancho, diferente do ሐ de ወተሐውር: mar.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:13",
+      "geez": "ወየሐውር ፡ እስከ ፡ ሶበ ፡ ይቀርብ ፡ ካራስ ፡ ዝውእቱ ፡ ውስተ ፡ ሕፅነ ፡ ልሳን ፡ እንተ ፡ ትኔጽር ፡ መንገለ ፡ ሰሜን ፡",
+      "portugues": "E vai até chegar a Karas: este [está] no seio da língua que olha para o sul.",
+      "nota_id": "J08-N13",
+      "nota_titulo": "Língua",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:13. ልሳን: língua, literal; o apoio traduz branch e explica o termo geográfico (braço de mar). Mantido o literal, que o leitor entende como faixa de mar.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:14",
+      "geez": "ወየሐውር ፡ መክፈልቱ ፡ እንተ ፡ መንገለ ፡ ባሕር ፡ ዐቢይ ፡ ወየሐውር ፡ ርቱዐ ፡ እስከ ፡ ይቀርብ ፡ መንገለ ፡ ዐረቢሃ ፡ ለልሳን ፡ እንተ ፡ ትኔጽር ፡ መንገለ ፡ ሰሜን ። እስመ ፡ ዛቲ ፡ ባሕር ፡ ስማ ፡ ልሳነ ፡ ባሕረ ፡ ግብጽ ፡",
+      "portugues": "E a parte dele vai para o grande mar, e vai reto até chegar ao ocidente da língua que olha para o sul; pois este mar tem por nome a língua do mar de Gebts.",
+      "nota_id": "J08-N14",
+      "nota_titulo": "Mar de Gebts",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:14. ልሳነ ፡ ባሕረ ፡ ግብጽ: a língua do mar de Gebts (Egito); expressão de Is 11:15, segundo o apoio.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:15",
+      "geez": "ወትገምጽ ፡ እምህየ ፡ መንገለ ፡ ሰሜን ፡ መንገለ ፡ አፉሃ ፡ ለባሕር ፡ ዐቢይ ፡ ውስተ ፡ ከናፍረ ፡ ማያት ። ወተሐውር ፡ መንገለ ፡ ዐረበ ፡ ዐፍራ ፡ ወተሐውር ፡ እስከ ፡ ትቀርብ ፡ ኀበ ፡ ማየ ፡ ግዮን ፡ ፈለግ ። ወመንገለ ፡ ሰሜኑ ፡ ለማየ ፡ ግዮን ፡ መንገለ ፡ ድንጋጉ ፡ ለዝ ፡ ፈለግ ።",
+      "geez_recebido": "ወትገምጽ ፡ እምህየ ፡ መንገለ ፡ ሰሜን ፡ መንገለ ፡ አፉሃ ፡ ለባሕር ፡ ዐቢይ ፡ ውስተ ፡ ከናፍረ ፡ ማያት ። ወተሐውር ፡ መንገለ ፡ ዐረብ ፡ ዐፍራ ፡ ወተሐውር ፡ እስከ ፡ ትቀርብ ፡ ኀበ ፡ ማየ ፡ ግዮን ፡ ፈለግ ። ወመንገለ ፡ ሰሜኑ ፡ ለማየ ፡ ግዮን ፡ መንገለ ፡ ድንጋጉ ፡ ለዝ ፡ ፈለግ ።",
+      "portugues": "E volta-se[?] dali para o sul, para a boca do grande mar, nas margens das águas; e vai para o ocidente de Afra, e vai até chegar à água do rio Geyon; e para o sul da água do Geyon, para a ribanceira[?] deste rio.",
+      "nota_id": "J08-N15",
+      "nota_titulo": "Volta-se e ribanceira",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:15. ትገምጽ: volta-se [?]; ድንጋግ: ribanceira [?]. Os dois verbetes não foram localizados no Leslau nesta sessão; o apoio dá turns e along the banks. Marcas mantidas até a consulta. ሰሜን: sul, pela regra de 8:12. ዐረበ: transcrição corrigida, ver abaixo. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Nomes escritos pela regra única do glossário, primeira ordem a e sexta ordem pronunciada e, revista na finalização de 08/12/2026. Transcrição corrigida contra o impresso: recebido ዐረብ, impresso ዐረበ; CSCO510 p.53/PDF70, linha 8, ampliação; lema do aparato ዐረበ (ዐረብ 9 17 21 38 39 47 48 58); Leslau ʿarab p.69/PDF121. Última letra በ sem traço: forma de construto. A forma recebida é a de vários manuscritos, não a do texto impresso.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:16",
+      "geez": "ወተሐውር ፡ መንገለ ፡ ጽባሕ ፡ እስከ ፡ ሶበ ፡ ይቀርብ ፡ ኀበ ፡ ገነተ ፡ ኤዶም ፡ መንገለ ፡ ሰሜኑ ፡ ለሰሜን ። ወእምጽባሒሃ ፡ ለኵላ ፡ ምድረ ፡ ኤዶም ፡ ወለኵሉ ፡ ጽባሕ ። ወይትመየጥ ፡ ውስተ ፡ ጽባሕ ፡ ወይመጽእ ፡ እስከ ፡ ይቀርብ ፡ መንገለ ፡ ጽባሒሁ ፡ ለደብር ፡ ዘስሙ ፡ ራፋ ፡ ወይወርድ ፡ መንገለ ፡ ጽንፉ ፡ ለሙፃአ ፡ ጢና ፡ ፈለግ ።",
+      "portugues": "E vai para o oriente até chegar ao jardim de Edom, para o sul dele, do sul; e do oriente de toda a terra de Edom e de todo o oriente. E volta-se para o oriente e vem até chegar ao oriente do monte cujo nome [é] Rafa, e desce para a borda da saída do rio Tina.",
+      "nota_id": "J08-N16",
+      "nota_titulo": "Jardim de Edom",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:16. ገነተ ፡ ኤዶም: jardim de Edom, como no glossário. Rafa e Tina como no glossário de trabalho deste lote.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:17",
+      "geez": "ዛቲ ፡ መክፈልት ፡ ወፅአት ፡ በዕፁ ፡ ለሴም ፡ ወለውሉዱ ፡ ለእኂዞታ ፡ ለዓለም ፡ ለትውልዱ ፡ እስከ ፡ ለዓለም ።",
+      "portugues": "Esta parte saiu na sorte de Sem e de seus filhos, para possuí-la para sempre, para as suas gerações, até a eternidade.",
+      "nota_id": "J08-N17",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:17. Comparado com o apoio CSCO511 p.50-56/PDF87-93: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:18",
+      "geez": "ወተፈሥሐ ፡ ኖኅ ፡ እስመ ፡ ወፅአ ፡ ዝንቱ ፡ መክፈልት ፡ ለሴም ፡ ወለውሉዱ ። ወተዘከረ ፡ ኵሎ ፡ ዘነበበ ፡ በአፉሁ ፡ በትንቢት ፡ እስመ ፡ ይቤ ፡ ይትባረክ ፡ እግዚአብሔር ፡ አምላከ ፡ ሴም ፡ ወይኅድር ፡ እግዚአብሔር ፡ ውስተ ፡ መኃድሪሁ ፡ ለሴም ፡",
+      "portugues": "E Noh alegrou-se, porque esta parte saiu para Sem e para seus filhos. E lembrou-se de tudo o que falara com a sua boca em profecia, pois dissera: Bendito seja Egziabher, o Amlak de Sem; e habite Egziabher nas moradas de Sem.",
+      "nota_id": "J08-N18",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:18. Comparado com o apoio CSCO511 p.50-56/PDF87-93: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:19",
+      "geez": "ወአእመረ ፡ ከመ ፡ ገነተ ፡ ኤዶም ፡ ቅድስተ ፡ ቅዱሳን ፡ ወማኅደሩ ፡ ለእግዚአብሔር ፡ ውእቱ ፡ ወደብረ ፡ ሲና ፡ ማእከላ ፡ ለገዳም ፡ ወደብረ ፡ ጽዮን ፡ ማእከለ ፡ ሕንብርታ ፡ ለምድር ። ሠለስቲሆሙ ፡ ዝንቱ ፡ መንጸረ ፡ ዝንቱ ፡ ለቅድስት ፡ ተፈጥሩ ።",
+      "portugues": "E soube que o jardim de Edom [é] o santo dos santos e a morada de Egziabher; e o monte Sina, o meio do deserto; e o monte Tseyon, o meio do umbigo da terra. Os três, este diante deste, foram criados para a santidade.",
+      "nota_id": "J08-N19",
+      "nota_titulo": "Três lugares santos",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:19. Sina e Tseyon conforme o glossário. ማእከለ ፡ ሕንብርታ ፡ ለምድር: o meio do umbigo da terra, literal.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:20",
+      "geez": "ወባረኮ ፡ ለአምላከ ፡ አማልክት ፡ ዘወደየ ፡ ውስተ ፡ አፉሁ ፡ ንባበ ፡ እግዚአብሔር ፡ ወእግዚአብሔር ፡ እስከ ፡ ለዓለም ።",
+      "portugues": "E bendisse o Amlak dos amlaks, que pusera na sua boca a palavra de Egziabher, e Egziabher[?] para sempre.",
+      "nota_id": "J08-N20",
+      "nota_titulo": "E Egziabher para sempre",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:20. ወእግዚአብሔር ፡ ለዓለም: e Egziabher [?] para sempre, frase solta no fim do versículo. CSCO511 p.53/PDF90 supre (he blessed); Dillmann deixou em branco. O português não supre o verbo.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:21",
+      "geez": "ወአእመረ ፡ ከመ ፡ መክፈልተ ፡ በረከት ፡ ወቡሩክ ፡ በጽሐ ፡ ለሴም ፡ ወለውሉዱ ፡ ለትውልድ ፡ ዘለዓለም ፡ ኵላ ፡ ምድረ ፡ ኤዶም ፡ ወኵላ ፡ ምድረ ፡ ባሕረ ፡ ኤርትራ ፡ ወኵላ ፡ ምድረ ፡ ጽባሕ ፡ ወእንደኬ ፡ ወበኤርትራ ፡ ወአድባሪሁ ፡ ወኵላ ፡ ምድረ ፡ ባሳ ፡ ወኵላ ፡ ምድረ ፡ ሊባኖስ ፡ ወደሰያተ ፡ ክብቱር ። ወኵሎ ፡ ደብረ ፡ ሳኒር ፡ ወአማና ፡ ወደብረ ፡ አሱር ፡ ዘደቡብ ፡ ወኵላ ፡ ምድረ ፡ ኤላም ፡ አሱር ፡ ወባቤል ፡ ወሱሳን ፡ ወማዕዳይ ፡ ወኵላ ፡ አድባረ ፡ አራራት ፡ ወኵሎ ፡ ማዕዶተ ፡ ባሕር ፡ ዘማዕዶተ ፡ ደብረ ፡ አሱር ፡ ዘመንገለ ፡ ደቡብ ፡ ምድር ፡ ቡርክት ፡ ወስፍሕት ፡ ወኵሉ ፡ ውስቴታ ፡ ጥቀ ፡ ሠናይት ።",
+      "portugues": "E soube que uma parte de bênção e abençoada chegou a Sem e a seus filhos, para as gerações da eternidade: toda a terra de Edom, toda a terra do mar Ertra, toda a terra do oriente, Endake, e em Ertra e seus montes, toda a terra de Basa, toda a terra de Libanos e as ilhas de Kebtur, todo o monte Sanir e Amana, o monte Asur do norte, toda a terra de Elam, Asur, Babel, Susan e Maday, todos os montes de Ararat, e todo o além-mar que [está] além do monte Asur, para o norte; terra abençoada e larga, e tudo nela muito bom.",
+      "nota_id": "J08-N21",
+      "nota_titulo": "Parte de bênção e abençoada",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:21. መክፈልተ ፡ በረከት ፡ ወቡሩክ: literal. Nomes do impresso: Ertra (mar Eritreu), Endake, Basa, Libanos, Kebtur, Sanir, Amana, Babel. O apoio lê Babylon, India, Bashan, Caphtor. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Nomes escritos pela regra única do glossário, primeira ordem a e sexta ordem pronunciada e, revista na finalização de 08/12/2026.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:22",
+      "geez": "ወለካም ፡ ወፅአ ፡ መክፈልት ፡ ዘዳግም ፡ መንገለ ፡ ማዕዶተ ፡ ግዮን ፡ መንገለ ፡ ሰሜን ፡ በየማነ ፡ ገነት ፡ ወየሐውር ፡ መንገለ ፡ ሰሜን ፡ ወየሐውር ፡ ኵሎ ፡ አድባረ ፡ እሳት ። ወየሐውር ፡ መንገለ ፡ ዐረብ ፡ መንገለ ፡ ባሕረ ፡ አጤል ፡ ወየሐውር ፡ ዐረብ ፡ እስከ ፡ ይቀርብ ፡ ኀበ ፡ ባሕረ ፡ ማኡክ ፡ እንተ ፡ ይእቲ ፡ ዘኵሉ ፡ ይወርድ ፡ ውስቴታ ፡ ዘኢይትሐጐል ።",
+      "portugues": "E para Kam saiu a segunda parte, além do Geyon, para o sul, à direita do jardim; e vai para o sul, e vai por todos os montes de fogo; e vai para o ocidente, para o mar de Atel; e vai para o ocidente até chegar ao mar de Mauk, aquele em que desce tudo o que não perece[?].",
+      "nota_id": "J08-N22",
+      "nota_titulo": "O que não perece",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:22. ዘኢይትሐጐል: que não perece [?], literal. CSCO511 p.54-55/PDF91-92 explica que o sentido esperado é que perece, como em alguns manuscritos e na citação siríaca. A negação do impresso fica, com [?]. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Nomes escritos pela regra única do glossário, primeira ordem a e sexta ordem pronunciada e, revista na finalização de 08/12/2026.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:23",
+      "geez": "ወይመጽእ ፡ ውስተ ፡ ደቡብ ፡ ውስተ ፡ ጽንፈ ፡ ጋዲር ፡ ወይመጽእ ፡ ውስተ ፡ ከንፈረ ፡ ማየ ፡ ባሕር ፡ ውስተ ፡ ማያተ ፡ ባሕር ፡ ዐቢይ ፡ እስከ ፡ ሶበ ፡ ይቀርብ ፡ ፈለገ ፡ ግዮን ፡ ወየሐውር ፡ ግዮን ፡ ፈለግ ፡ እስከ ፡ ሶበ ፡ ይቀርብ ፡ በየማነ ፡ ገነተ ፡ ኤዶም ።",
+      "portugues": "E vem para o norte, à borda de Gadir, e vem à margem da água do mar, às águas do grande mar, até chegar ao rio Geyon; e o rio Geyon vai até chegar à direita do jardim de Edom.",
+      "nota_id": "J08-N23",
+      "nota_titulo": "Borda de Gadir",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:23. Gadir, como impresso; o apoio nota que a citação siríaca tem cabeça, ponta. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Nomes escritos pela regra única do glossário, primeira ordem a e sexta ordem pronunciada e, revista na finalização de 08/12/2026.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:24",
+      "geez": "ወዛቲ ፡ ምድር ፡ እንተ ፡ ወፅአት ፡ ለካም ፡ በመክፈልት ፡ ዘይእኅዝ ፡ ለዓለም ፡ ሎቱ ፡ ወለውሉዱ ፡ ለትዝምዶሙ ፡ እስከ ፡ ለዓለም ፡",
+      "geez_recebido": "ወዛቲ ፡ ምድር ፡ እንተ ፡ ወፅአት ፡ ለካም ፡ በመክፈልት ፡ ዘይእኅዝ ፡ ለዓለም ፡ ሎቱ ፡ ወለውሉዱ ፡ ለትዝምዶሙ ፡ እስከ ፡ ለዓለም ።",
+      "portugues": "E esta [é] a terra que saiu para Kam como parte, que ele possuirá para sempre, ele e seus filhos, para as suas linhagens, até a eternidade.",
+      "nota_id": "J08-N24",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:24. Comparado com o apoio CSCO511 p.50-56/PDF87-93: sem diferença de sentido que pedisse ajuste. Transcrição corrigida contra o impresso: recebido ለዓለም ።, impresso ለዓለም ፡; CSCO510 p.55/PDF72, linha 16, ampliação. Pontuação: divisor de palavra antes de 8:25.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:25",
+      "geez": "ወለያፌት ፡ ወፅአ ፡ መክፈልት ፡ ሣልስ ፡ ማዕዶተ ፡ ጢና ፡ ፈለግ ፡ መንገለ ፡ ደቡባቲሁ ፡ ለሙፃአ ፡ ማያቲሁ ፡ ወየሐውር ፡ መንገለ ፡ ጽባሕ ፡ ደቡብ ፡ ኵሎ ፡ ደወለ ፡ ጎግ ፡ ወኵሎ ፡ ጽባሓቲሆሙ ፡",
+      "portugues": "E para Yafet saiu a terceira parte, além do rio Tina, para os nortes da saída das suas águas; e vai para o nordeste, [por] toda a região de Gog e todos os orientes deles.",
+      "nota_id": "J08-N25",
+      "nota_titulo": "Região",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:25. ደወል: região; Leslau dawal p.145/PDF197, imagem aberta: region, territory, district, boundary. Marca retirada. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:26",
+      "geez": "ወየሐውር ፡ መንገለ ፡ ደቡብ ፡ ለደቡብ ፡ ወየሐውር ፡ መንገለ ፡ አድባረ ፡ ቄልጥ ፡ መንገለ ፡ ደቡብ ፡ ወመንገለ ፡ ባሕረ ፡ ማኡቅ ፡ ወይመጽእ ፡ መንገለ ፡ ጽባሑ ፡ ለጋዲር ፡ እስከ ፡ መንገለ ፡ እደ ፡ ማየ ፡ ባሕር ፡",
+      "portugues": "E vai para o norte, do norte, e vai para os montes de Qelt, para o norte, e para o mar de Mauq; e vem para o oriente de Gadir, até o lado da borda da água do mar.",
+      "nota_id": "J08-N26",
+      "nota_titulo": "Norte do norte",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:26. መንገለ ፡ ደቡብ ፡ ለደቡብ: para o norte, do norte, literal; o apoio dá due north.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:27",
+      "geez": "ወየሐውር ፡ እስከ ፡ ሶበ ፡ ይቀርብ ፡ መንገለ ፡ ዐረበ ፡ ፋራ ። ወይገብእ ፡ መንገለ ፡ አፌራግ ፡ ወየሐውር ፡ መንገለ ፡ ጽባሕ ፡ መንገለ ፡ ማየ ፡ ባሕረ ፡ ሜአት ፡",
+      "portugues": "E vai até chegar ao ocidente de Fara; e volta para Aferag, e vai para o oriente, para a água do mar Meat.",
+      "nota_id": "J08-N27",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:27. Comparado com o apoio CSCO511 p.50-56/PDF87-93: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:28",
+      "geez": "ወየሐውር ፡ መንገለ ፡ እደ ፡ ጢና ፡ ፈለግ ፡ መንገለ ፡ ጽባሐ ፡ ደቡብ ፡ እስከ ፡ ሶበ ፡ ይቀርብ ፡ እስከ ፡ ጽንፈ ፡ ማያቲሁ ፡ መንገለ ፡ ደብረ ፡ ራፋ ፡ ወየአውዳ ፡ ለደቡብ ፡",
+      "geez_recebido": "ወየሐውር ፡ መንገለ ፡ እደ ፡ ጢና ፡ ፈለግ ፡ መንገለ ፡ ጽባሐ ፡ ደቡብ ፡ እስከ ፡ ሶበ ፡ ይቀርብ ፡ እስከ ፡ ጽንፈ ፡ ማያቲሁ ፡ መንገለ ፡ ደብረ ፡ ራፋ ፡ ወየአውዳ ፡ ለደቡብ ።",
+      "portugues": "E vai para o lado da borda do rio Tina, para o oriente do norte, até chegar à extremidade das suas águas, para o monte Rafa, e contorna o norte.",
+      "nota_id": "J08-N28",
+      "nota_titulo": "Contorna",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:28. የአውዳ: contorna-a; Leslau ʿoda p.77/PDF129, imagem aberta: go around, encircle, surround. Marca retirada. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ለደቡብ ።, impresso ለደቡብ ፡; CSCO510 p.56/PDF73, linha 11, ampliação. Pontuação: divisor de palavra antes de 8:29.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:29",
+      "geez": "ዛቲ ፡ ምድር ፡ እንተ ፡ ወፅአት ፡ ለያፌት ፡ ወለውሉዱ ፡ በመክፈልተ ፡ ርስቱ ፡ ዘይእኅዝ ፡ ሎቱ ፡ ወለውሉዱ ፡ ለትዝምዶሙ ፡ እስከ ፡ ለዓለም ። ደሰያት ፡ ዐበይት ፡ ኃምስቱ ፡ ወምድር ፡ ዐባይ ፡ በደቡብ ፡",
+      "portugues": "Esta [é] a terra que saiu para Yafet e seus filhos como parte da sua herança, que ele possuirá, ele e seus filhos, para as suas linhagens, até a eternidade: cinco grandes ilhas e uma grande terra no norte.",
+      "nota_id": "J08-N29",
+      "nota_titulo": "Sem escolha difícil",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:29. Comparado com o apoio CSCO511 p.50-56/PDF87-93: sem diferença de sentido que pedisse ajuste.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "8:30",
+      "geez": "ወባሕቱ ፡ ቍሩር ፡ ይእቲ ፡ ወምድረ ፡ ካም ፡ መርቄ ፡ ይእቲ ፡ ወምድረ ፡ ሴምሰ ፡ ኢመርቄ ፡ ወኢደደክ ፡ እስመ ፡ ቱስሕት ፡ ይእቲ ፡ በቍር ፡ ወበሞቅ ።",
+      "portugues": "Mas ela é fria; e a terra de Kam é quente[?]; e a terra de Sem não é quente nem gelada, pois é misturada[?] de frio e de calor.",
+      "nota_id": "J08-N30",
+      "nota_titulo": "Frio, quente, misturada",
+      "nota": "CSCO510 p.50-57/PDF67-74, 8:30. ቍሩር: fria. ደደክ: gelada; Leslau dadak p.123/PDF175, imagem aberta: frost, cold; palavra diferente de ቍሩር, por isso outra forma portuguesa. መርቄ: quente [?] e ቱስሕት: misturada [?], verbetes não localizados no Leslau nesta sessão; o apoio dá hot e mixture. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.50-57/PDF67-74; Ran HaCohen F35, retificações em trabalho"
+    }
+  ]
+}

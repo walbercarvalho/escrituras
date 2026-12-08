@@ -1,0 +1,82 @@
+[
+  {
+    "unidade": "7:2",
+    "recebido": "ወወደዩ",
+    "trabalho": "ወወደዮ",
+    "fonte": "CSCO510 p.43/PDF60, linha 2, ampliação; lema do aparato ወደዮ (variante -የ 38 58); Leslau wadaya p.605/PDF657",
+    "motivo": "O traço fica no pé da haste direita, igual ao ዮ de ኢዮቤ na p.42; não é ዩ. Perfeito com sufixo: e o pôs.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "wadaya p.605/PDF657"
+  },
+  {
+    "unidade": "7:9",
+    "recebido": "ድኅሪተ ።",
+    "trabalho": "ድኅሪተ ፡",
+    "fonte": "CSCO510 p.44/PDF61, linha 8, ampliação; o aparato só trata da omissão de ድኅሪተ em 9",
+    "motivo": "Pontuação: o impresso tem divisor de palavra antes de 7:10, não ponto final.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "não se aplica: pontuação ou nome próprio"
+  },
+  {
+    "unidade": "7:17",
+    "recebido": "ወናኤልታ ፡ ማኡክ",
+    "trabalho": "ወናኤልታማኡክ",
+    "fonte": "CSCO510 p.45/PDF62, linhas 9 e 10; lema do aparato ናኤልታማኡክ (ናትኤል ፡ ተማኡክ 12)",
+    "motivo": "Uma só palavra partida no fim da linha, sem divisor; o lema a dá inteira. Nome próprio.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "não se aplica: pontuação ou nome próprio"
+  },
+  {
+    "unidade": "7:18",
+    "recebido": "ውሉድ",
+    "trabalho": "ወሉድ",
+    "fonte": "CSCO510 p.45/PDF62, linha 12, ampliação; lema do aparato ወሉድ (ሉደ 63; omitido em 12 44; ወልደ 9 17 20 38)",
+    "motivo": "Primeira letra ወ, comparada com o ው de ውሉደ logo depois, em 7:19: e Lud, nome do último filho de Sem na lista.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "não se aplica: pontuação ou nome próprio"
+  },
+  {
+    "unidade": "7:20",
+    "recebido": "ወትኵስ",
+    "trabalho": "ወርኵስ",
+    "fonte": "CSCO510 p.46/PDF63, linha 5, ampliação; lema do aparato ርኵስ (ርኵሰት 58); Leslau rəkus p.470/PDF522, consulta do cap. 6",
+    "motivo": "Segunda letra ር nítida: e impureza. A forma recebida não dá palavra.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "rəkus p.470/PDF522, consulta do cap. 6"
+  },
+  {
+    "unidade": "7:25",
+    "recebido": "ደም ፡ ማእከለ",
+    "trabalho": "ደም ፡ ዘከዐዉ ፡ ማእከለ",
+    "fonte": "CSCO510 p.47/PDF64, linha 3, ampliação; lema do aparato ከዐዉ (ከዐው 20 44 47 48 58; ተከዕወ 38 63); Leslau kaʿawa p.272/PDF324",
+    "motivo": "Palavra pulada: o sangue que derramaram.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "kaʿawa p.272/PDF324"
+  },
+  {
+    "unidade": "7:25",
+    "recebido": "ምድር ።",
+    "trabalho": "ምድር ፡",
+    "fonte": "CSCO510 p.47/PDF64, linha 3, ampliação",
+    "motivo": "Pontuação: o impresso tem divisor de palavra antes de 7:26, não ponto final.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "não se aplica: pontuação ou nome próprio"
+  },
+  {
+    "unidade": "7:29",
+    "recebido": "ዐዋግ",
+    "trabalho": "ፀዋግ",
+    "fonte": "CSCO510 p.48/PDF65, linha 4, ampliação; lema do aparato ፀዋግ (ወበዒዋዌ 38); Leslau ḍwg, ḍoga, ḍawwaga p.153/PDF205",
+    "motivo": "Primeira letra ፀ, com o traço interno, diferente do ዐ de ዘከዐዉ na p.47.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "ḍwg, ḍoga, ḍawwaga p.153/PDF205"
+  }
+]

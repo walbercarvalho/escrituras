@@ -178,7 +178,7 @@ Walber decidiu ordenar pela idade do manuscrito, do mais antigo para o mais rece
 | 6 | Códice Askew e Códice Bruce | datação discutida, entre os séculos IV e VI | Pistis Sophia; Livros de Jeú e o Texto sem Título | edições Brill | Copta só em imagem; buscar edição digital (F14) |
 | 7 | Manuscritos gregos das Sentenças de Sexto | séculos X e XIV (Patmiensis 263 e Vaticanus Graecus 742) | Sentenças de Sexto | Chadwick | OCR do grego a conferir |
 | 8 | Códice de Leningrado | 1008 ou 1009 d.C. | Tanakh completo, 39 livros | UXLC (Tanach.txt.zip) | Pronto |
-| 9 | Obras com fontes ainda a completar | variável | 1 Enoque completo, 2 Enoque, 3 Enoque, Sefer haYashar, Talmud Babilônico; Jubileus em preparação comparada (F33) | Jubileus: Dillmann 1859 em ge'ez e fragmentos hebraicos; demais obras conforme levantamento | Jubileus: capítulos 1-6 em rascunho e HTML, lote 2-6 da F36 traduzido em 08/12/2026; demais originais a buscar (F15) |
+| 9 | Obras com fontes ainda a completar | variável | 1 Enoque completo, 2 Enoque, 3 Enoque, Sefer haYashar, Talmud Babilônico; Jubileus em preparação comparada (F33) | Jubileus: Dillmann 1859 em ge'ez e fragmentos hebraicos; demais obras conforme levantamento | Jubileus: capítulos 1-11 em rascunho e HTML, lote 2-6 da F36 e lote 7-11 da F38 traduzidos em 08/12/2026; demais originais a buscar (F15) |
 
 Consequência da ordem escolhida: o trabalho começa pelos textos não bíblicos de Qumran, e o Gênesis do Códice de Leningrado fica perto do fim da fila. Para começar por texto bíblico no manuscrito mais antigo que existe, o caminho é o item 2.
 
@@ -387,3 +387,5 @@ F36 autoriza manter a apresentação e continuar. Prólogo e capítulos 1-3 disp
 
 
 Atualização de Jubileus em 07/12/2026, capítulo 4: [HTML de 1-4](05-traducao/jubileus/01-edicao-comparada/jubileus-leitura.html), 130 versículos mais prólogo, 131 notas e 41 [?] em 37 versículos; cinquenta propostas de nomes/termos. Capítulos 5-6 com fonte recebida, ainda sem português. Livro em rascunho, sem aprovação filológica final.
+
+Atualização de Jubileus em 08/12/2026, capítulos 7-11 (F38): transcrição conferida contra CSCO510 e traduzida em rascunho. [HTML de 1-11](05-traducao/jubileus/01-edicao-comparada/jubileus-leitura.html): 344 versículos mais prólogo, 345 notas e 93 [?] em 79 versículos. Capítulos 12-50 não traduzidos. Livro em rascunho, sem aprovação filológica final.

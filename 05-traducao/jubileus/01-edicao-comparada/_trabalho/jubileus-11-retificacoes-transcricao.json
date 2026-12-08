@@ -1,0 +1,82 @@
+[
+  {
+    "unidade": "11:4",
+    "recebido": "አሐዱ ፡ ለጣዖት",
+    "trabalho": "አሐዱ ፡ አሐዱ ፡ ለጣዖት",
+    "fonte": "CSCO510 p.67/PDF84, linhas 13 e 14, ampliação; sem lema no aparato; Leslau ʾaḥadu p.12/PDF64, consulta do cap. 4",
+    "motivo": "Palavra pulada: o impresso repete አሐዱ, cada um.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "ʾaḥadu p.12/PDF64, consulta do cap. 4"
+  },
+  {
+    "unidade": "11:5",
+    "recebido": "ወስቴማ",
+    "trabalho": "መስቴማ",
+    "fonte": "CSCO510 p.68/PDF85, linha 4, ampliação; sem lema no aparato",
+    "motivo": "Primeira letra መ, igual à de መኰንን na mesma linha; o nome volta como መስቴማ em 11:11. Nome próprio.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "não se aplica: pontuação ou nome próprio"
+  },
+  {
+    "unidade": "11:11",
+    "recebido": "ቋአት",
+    "trabalho": "ቋዓት",
+    "fonte": "CSCO510 p.69/PDF86, linha 9, ampliação; sem lema para esta ocorrência; lema ቋዓተ na primeira; Leslau qʷāʿ, plural qʷāʿāt, p.417/PDF469",
+    "motivo": "Segunda letra ዓ, igual à de ቋዓተ no mesmo verso: corvos.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "qʷāʿ, plural qʷāʿāt, p.417/PDF469"
+  },
+  {
+    "unidade": "11:12",
+    "recebido": "ጽውዐ",
+    "trabalho": "ጸውዐ",
+    "fonte": "CSCO510 p.69/PDF86, linha 9, ampliação; sem lema no aparato; Leslau ṣawwəʿa p.566/PDF618",
+    "motivo": "Primeira letra ጸ, igual ao ጸ final de እምገጸ na mesma linha: chamou.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "ṣawwəʿa p.566/PDF618"
+  },
+  {
+    "unidade": "11:12",
+    "recebido": "ዘርኦሙ",
+    "trabalho": "ዘርአሙ",
+    "fonte": "CSCO510 p.69/PDF86, linha 11, ampliação; lema do aparato ሎሙ ፡ ዘርአሙ (tr. 38) e acréscimo ዘርአሙ 12 em 11:13; Leslau zarʾ p.642/PDF694",
+    "motivo": "Terceira letra sem o anel de ኦ no texto e nos dois lemas do aparato. O sentido não muda: a semente deles.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "zarʾ p.642/PDF694"
+  },
+  {
+    "unidade": "11:17",
+    "recebido": "ወአኀዝ",
+    "trabalho": "ወአኀዘ",
+    "fonte": "CSCO510 p.70/PDF87, linha 8, ampliação; sem lema no aparato; Leslau ʾaḫaza p.14/PDF66",
+    "motivo": "Última letra ዘ sem o gancho, igual à de ወአኀዘ em 11:16: e começou.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "ʾaḫaza p.14/PDF66"
+  },
+  {
+    "unidade": "11:18",
+    "recebido": "ምሰለ",
+    "trabalho": "ምስለ",
+    "fonte": "CSCO510 p.70/PDF87, linha 13, ampliação; sem lema no aparato; Leslau masala, masla p.365/PDF417",
+    "motivo": "Segunda letra ስ, sexta ordem: com.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "masala, masla p.365/PDF417"
+  },
+  {
+    "unidade": "11:21",
+    "recebido": "ምደረ",
+    "trabalho": "ምድረ",
+    "fonte": "CSCO510 p.71/PDF88, linha 8, ampliação; lema do aparato ምድረ (ምድር 12); Leslau mədr p.330/PDF382",
+    "motivo": "Segunda letra ድ: terra de.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "mədr p.330/PDF382"
+  }
+]

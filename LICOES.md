@@ -380,4 +380,20 @@ Data: 08/12/2026. Em 6:31, a forma recebida ተቈርዐ não aparecia no Leslau
 
 Data: 08/12/2026. Ao traduzir 5-6, uma busca nos dados de 1-4 pelas mesmas palavras ge’ez mostrou três divergências: ዘያንሶሱ era se arrastam em 3:28 e ficou andam em 5:2; ሠርቀ ፡ ወርኅ era nascer do mês em 3:32 e início do mês em 1:14; አበሳ era pecado em 4:26, mas transgressão é a palavra que o distingue de ኀጢአት. A busca é rápida nos arquivos de dados e evita a variação silenciosa. Fazer antes de fixar cada termo novo e registrar no glossário a variação que o contexto exigir, como destruir para ʾamāsana e remitir para ḫadaga. Evidência: J03-N28, J03-N32, J04-N26 e a seção de Jubileus 5-6 do GLOSSARIO.md. Limite: a busca acha a mesma grafia; formas com outro prefixo ou sufixo precisam de busca pela raiz.
 
+### L056: Número de linha dado por leitor auxiliar precisa ser conferido na faixa
+
+Data: 08/12/2026. Na conferência de 7-11, os leitores auxiliares acertaram a letra, mas vários erraram a linha do impresso. Antes de registrar página e linha, a faixa ampliada foi aberta e a linha contada. Usar leitor auxiliar para achar a falha; a citação só entra depois de vista na imagem. Evidência: [conferência dos capítulos 7-11](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-07-11-conferencia.md). Limite: a contagem de linhas num impresso com aparato no pé da página ainda pode errar por uma.
+
+### L057: No Leslau, procurar pela glosa inglesa e só então abrir a imagem
+
+Data: 08/12/2026. A camada de texto do Leslau tem OCR ruim no ge’ez e na transliteração, mas as glosas inglesas saem legíveis. Procurar a glosa provável numa faixa de páginas acha o verbete; o recorte da coluna a partir da glosa, e não do cabeçalho da página, mostra o verbete certo. A consulta só vale depois que a imagem foi aberta. Página PDF = impressa + 52. Evidência: os 57 registros dos arquivos jubileus-07-consultas.json a jubileus-11-consultas.json e a entrada de 08/12/2026 do DIARIO.md. Limite: dez palavras não foram localizadas assim e ficaram com [?]; glosa rara ou forma derivada exige folhear pela raiz.
+
+### L058: O primeiro rascunho não pode seguir emenda
+
+Data: 08/12/2026. Ao comparar 7-11 com CSCO511, quatro versículos do primeiro português já traziam a emenda que o apoio faz: nasceu em 7:18, faça[-se] em 10:9, [ano] em 11:1 e um objeto acrescentado em 11:24. O texto voltou à letra impressa, com [?] e a leitura possível em nota. Quando a frase ge’ez não fecha, traduzir o que está escrito e marcar a dúvida; não completar com o que se espera ler. Evidência: J07-N18, J10-N09, J11-N01 e J11-N24. Limite: a lista vem da comparação; emendas que o apoio também não faz não aparecem por esse meio.
+
+### L059: Regra fixada vale para trás; nomes e direções se conferem por script
+
+Data: 08/12/2026. Mesmo com a regra única dos nomes (L051) e com ደቡብ = norte já fixado no capítulo 8, o primeiro português de 7-11 trazia 7:17 norte para ሰሜን e onze nomes fora da regra, como Indeke, Gihon e Megog, além de Senhor em 10:8, onde 1:19 tem Egzio. Ao fixar uma regra, varrer os capítulos já feitos pelas palavras que ela cobre; conferir cada nome contra a transliteração automática pela ordem das letras antes de fechar o lote. Evidência: J07-N17, J10-N08 e a seção Jubileus 7-11 do GLOSSARIO.md. Limite: 10:28 ምድረ ደቡብ fica como exceção marcada, porque ali o contexto pede sul.
+
 Referência: [conferência da revisão de 08/12/2026](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-01-04-revisao-0812-conferencia.md). O procedimento de L042, L044, L045, L046 e L047 virou regra geral em 08/12/2026, por decisão de Walber: seção Correção de transcrição recebida do AGENTS.md, F37. As demais lições não alteram regras gerais sem decisão dele.

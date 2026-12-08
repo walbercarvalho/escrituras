@@ -1,0 +1,46 @@
+{
+  "data": "08/12/2026",
+  "pedido": "Sim, 7 a 11 (F38). Conferência integral antes da tradução, pela seção Correção de transcrição recebida do AGENTS.md (F37).",
+  "paginas": "CSCO510 p.42-72/PDF59-89",
+  "unidades": {
+    "7": 39,
+    "8": 30,
+    "9": 15,
+    "10": 36,
+    "11": 24
+  },
+  "falhas": 37,
+  "versiculos_corrigidos": 33,
+  "palavras_puladas": [
+    "7:25",
+    "10:21",
+    "11:4"
+  ],
+  "pontuacao": [
+    "7:9",
+    "7:25",
+    "8:7",
+    "8:10",
+    "8:24",
+    "8:28",
+    "10:7",
+    "10:26",
+    "10:34"
+  ],
+  "trechos_diferentes_recebido_trabalho": 33,
+  "diferencas_sem_registro": [],
+  "mantido_recebido_com_nota": [
+    "7:3 e 7:4: ወበሐኰ. A letra do texto tem a mesma forma do lema do aparato, que distingue በሐኰ de በሐኮ (44). Dúvida baixa; fica ኰ.",
+    "7:22: ካልኦ. O escaneado não separa ኦ de አ; o aparato traz lema e variante iguais na imagem. Fica a forma recebida.",
+    "9:2 ዘምብሪ e 9:13 ዘከማቱሪ: o contorno da última letra coincide com o ሪ de ጢግሪስ, não com ረ. Lemas ምብሪ e ከማቱሪ. Ficam como recebidos.",
+    "9:8 ለጎሜር e ለመጎግ: ጎ diferente do ኃ de ኃምስ; lemas compatíveis. Ficam como recebidos.",
+    "9:9 የአኃዝ e 9:14 የአኀዝ: o escaneado não separa ኀ de ኃ. Ficam como recebidos.",
+    "10:4: ወንምልኣ. O pé da perna direita não se distingue com segurança; as variantes do aparato diferem justamente na forma do alef. Fica a forma recebida.",
+    "10:26: ሰሞ. O impresso traz ሰ, primeira ordem, onde em 10:18 traz ስሞ; não há lema. A transcrição segue o impresso. Provável erro tipográfico; a tradução deve anotá-lo sem trocar a forma.",
+    "10:18, 10:22, 10:26 e 10:35: ሲናኦር, ሰናኦር, ካልኦ, ወገፍትኦ, እኀወ e እኅወ. Pares ኦ/አ e ኀ/ኅ que o escaneado não distingue. Ficam como recebidos.",
+    "11:14 e 11:15: o impresso fecha a linha em ሎቱ sem divisor; o lema do aparato de 11:14 traz ሎቱ ፡ ብእሲተ. A transcrição recebida tem o divisor. Fica como recebida."
+  ],
+  "metodo": "Cinco leitores auxiliares, um por capítulo, compararam faixas do texto principal ampliadas quatro vezes com a transcrição, palavra por palavra e sinal por sinal, e procuraram o lema no aparato. Cada troca proposta foi revista pelo tradutor na imagem ampliada antes de ser aplicada; o verbete do Leslau foi aberto em imagem para as palavras comuns.",
+  "traducao": "nenhuma feita antes desta conferência",
+  "limite": "O escaneado não distingue ኦ de አ nem ኀ de ኅ. O aparato só foi lido onde havia achado ou suspeita, exceto nos capítulos 10 e 11, lidos por inteiro. Leitura auxiliar sujeita a erro: a revisão do tradutor cobriu as trocas, não a releitura integral de cada linha."
+}

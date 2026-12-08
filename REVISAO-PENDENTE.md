@@ -557,3 +557,35 @@ Capítulo 5: sete marcas [?] em cinco versículos. Capítulo 6: dezesseis marcas
 | 6:31 | Gravado e ultrapassagem | [J06-N31](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n31) |
 | 6:32 | Trezentos e sessenta e quatro | [J06-N32](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n32) |
 | 6:33 | Os anos se moverão | [J06-N33](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n33) |
+
+## Jubileus 7-11, 08/12/2026
+
+31 marcas [?] em 25 versículos. Original integral, português, motivo e nota nos índices de [7](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-07-pendencias.json), [8](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-08-pendencias.json), [9](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-09-pendencias.json), [10](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-10-pendencias.json), [11](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-11-pendencias.json). Parte das marcas fica porque o verbete não foi localizado no Leslau nesta sessão: volta-se, ribanceira, quente, misturada, partes interiores, dominem, cozeram, estádios, arrancado, armação e ponta. As demais são leitura difícil do próprio texto ou nome sem identificação segura.
+
+| Unidade | Motivo | Nota |
+|---|---|---|
+| 7:2 | Início do mês | [J07-N02](05-traducao/jubileus/01-edicao-comparada/jubileus-07.md#j07-n02) |
+| 7:18 | Esta é a geração | [J07-N18](05-traducao/jubileus/01-edicao-comparada/jubileus-07.md#j07-n18) |
+| 7:19 | Iyuayatobel | [J07-N19](05-traducao/jubileus/01-edicao-comparada/jubileus-07.md#j07-n19) |
+| 7:21 | Mandamento do seu julgamento | [J07-N21](05-traducao/jubileus/01-edicao-comparada/jubileus-07.md#j07-n21) |
+| 7:22 | Yarbeh e Nafidim | [J07-N22](05-traducao/jubileus/01-edicao-comparada/jubileus-07.md#j07-n22) |
+| 8:3 | Copiou e agiu impiamente | [J08-N03](05-traducao/jubileus/01-edicao-comparada/jubileus-08.md#j08-n03) |
+| 8:6 | No ano e no trigésimo jubileu | [J08-N06](05-traducao/jubileus/01-edicao-comparada/jubileus-08.md#j08-n06) |
+| 8:15 | Volta-se e ribanceira | [J08-N15](05-traducao/jubileus/01-edicao-comparada/jubileus-08.md#j08-n15) |
+| 8:20 | E Egziabher para sempre | [J08-N20](05-traducao/jubileus/01-edicao-comparada/jubileus-08.md#j08-n20) |
+| 8:22 | O que não perece | [J08-N22](05-traducao/jubileus/01-edicao-comparada/jubileus-08.md#j08-n22) |
+| 8:30 | Frio, quente, misturada | [J08-N30](05-traducao/jubileus/01-edicao-comparada/jubileus-08.md#j08-n30) |
+| 9:3 | Rio Dafa | [J09-N03](05-traducao/jubileus/01-edicao-comparada/jubileus-09.md#j09-n03) |
+| 9:8 | Partes interiores do norte | [J09-N08](05-traducao/jubileus/01-edicao-comparada/jubileus-09.md#j09-n08) |
+| 10:3 | Dominem | [J10-N03](05-traducao/jubileus/01-edicao-comparada/jubileus-10.md#j10-n03) |
+| 10:6 | Dominem e tenham poder | [J10-N06](05-traducao/jubileus/01-edicao-comparada/jubileus-10.md#j10-n06) |
+| 10:20 | Tijolo, barro, rebocar | [J10-N20](05-traducao/jubileus/01-edicao-comparada/jubileus-10.md#j10-n20) |
+| 10:21 | Medidas da torre | [J10-N21](05-traducao/jubileus/01-edicao-comparada/jubileus-10.md#j10-n21) |
+| 10:22 | Não se acabará; espalhemos | [J10-N22](05-traducao/jubileus/01-edicao-comparada/jubileus-10.md#j10-n22) |
+| 10:26 | Chamou o nome | [J10-N26](05-traducao/jubileus/01-edicao-comparada/jubileus-10.md#j10-n26) |
+| 10:28 | Terra do sul | [J10-N28](05-traducao/jubileus/01-edicao-comparada/jubileus-10.md#j10-n28) |
+| 10:30 | Sedição e arrancado | [J10-N30](05-traducao/jubileus/01-edicao-comparada/jubileus-10.md#j10-n30) |
+| 11:1 | Sétima semana | [J11-N01](05-traducao/jubileus/01-edicao-comparada/jubileus-11.md#j11-n01) |
+| 11:8 | Kaladawiyan | [J11-N08](05-traducao/jubileus/01-edicao-comparada/jubileus-11.md#j11-n08) |
+| 11:23 | Armação e ponta do arado | [J11-N23](05-traducao/jubileus/01-edicao-comparada/jubileus-11.md#j11-n23) |
+| 11:24 | Toda a terra fez | [J11-N24](05-traducao/jubileus/01-edicao-comparada/jubileus-11.md#j11-n24) |

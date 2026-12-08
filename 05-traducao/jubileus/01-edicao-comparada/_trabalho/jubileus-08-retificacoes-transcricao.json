@@ -1,0 +1,82 @@
+[
+  {
+    "unidade": "8:1",
+    "recebido": "በሱባዐዔ",
+    "trabalho": "በሱባዔ",
+    "fonte": "CSCO510 p.50/PDF67, linha 7, ampliação; sem lema no aparato; Leslau subāʿe p.482/PDF534",
+    "motivo": "Quatro letras, sem ዐ: na semana. A forma recebida tem uma letra a mais.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "subāʿe p.482/PDF534"
+  },
+  {
+    "unidade": "8:3",
+    "recebido": "ኰኩሕ",
+    "trabalho": "ኰኵሕ",
+    "fonte": "CSCO510 p.50/PDF67, linha 13, ampliação; sem lema no aparato; Leslau kʷakʷəḥ p.280/PDF332",
+    "motivo": "Segunda letra igual ao ኵ de ኵሉ na mesma página, sem o gancho do ኩ: rocha.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "kʷakʷəḥ p.280/PDF332"
+  },
+  {
+    "unidade": "8:7",
+    "recebido": "ዓመቱ ።",
+    "trabalho": "ዓመቱ ፡",
+    "fonte": "CSCO510 p.51/PDF68, linha 14, ampliação",
+    "motivo": "Pontuação: divisor de palavra antes de 8:8, comparado com o ። de ኔብሮድ na linha anterior.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "não se aplica: pontuação ou nome próprio"
+  },
+  {
+    "unidade": "8:10",
+    "recebido": "ኀቤሆሙ ።",
+    "trabalho": "ኀቤሆሙ ፡",
+    "fonte": "CSCO510 p.52/PDF69, linha 6, ampliação",
+    "motivo": "Pontuação: divisor de palavra antes de 8:11.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "não se aplica: pontuação ou nome próprio"
+  },
+  {
+    "unidade": "8:12",
+    "recebido": "ባሐር",
+    "trabalho": "ባሕር",
+    "fonte": "CSCO510 p.52/PDF69, linha 17, ampliação; sem lema para esta palavra; Leslau bāḥr p.91/PDF143",
+    "motivo": "Segunda letra ሕ, com o gancho, diferente do ሐ de ወተሐውር: mar.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "bāḥr p.91/PDF143"
+  },
+  {
+    "unidade": "8:15",
+    "recebido": "ዐረብ",
+    "trabalho": "ዐረበ",
+    "fonte": "CSCO510 p.53/PDF70, linha 8, ampliação; lema do aparato ዐረበ (ዐረብ 9 17 21 38 39 47 48 58); Leslau ʿarab p.69/PDF121",
+    "motivo": "Última letra በ sem traço: forma de construto. A forma recebida é a de vários manuscritos, não a do texto impresso.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "ʿarab p.69/PDF121"
+  },
+  {
+    "unidade": "8:24",
+    "recebido": "ለዓለም ።",
+    "trabalho": "ለዓለም ፡",
+    "fonte": "CSCO510 p.55/PDF72, linha 16, ampliação",
+    "motivo": "Pontuação: divisor de palavra antes de 8:25.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "não se aplica: pontuação ou nome próprio"
+  },
+  {
+    "unidade": "8:28",
+    "recebido": "ለደቡብ ።",
+    "trabalho": "ለደቡብ ፡",
+    "fonte": "CSCO510 p.56/PDF73, linha 11, ampliação",
+    "motivo": "Pontuação: divisor de palavra antes de 8:29.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha contada na página pelo script de ampliação, com o cabeçalho como linha 1.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 7-11 contra o impresso, antes da tradução",
+    "leslau": "não se aplica: pontuação ou nome próprio"
+  }
+]

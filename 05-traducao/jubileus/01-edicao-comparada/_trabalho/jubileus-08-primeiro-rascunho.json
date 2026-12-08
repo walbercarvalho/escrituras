@@ -1,0 +1,158 @@
+{
+  "capitulo": 8,
+  "data": "08/12/2026",
+  "estado": "primeiro rascunho",
+  "limite": "Primeiro português, escrito do ge’ez de trabalho antes de abrir o apoio CSCO511 destes capítulos. Preservado sem correção; o texto final está em dados.json.",
+  "registros": [
+    {
+      "unidade": "8:1",
+      "geez": "ወበዕሥራ ፡ ወተስዐቱ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ቀዳሚ ፡ በቀዳሚሁ ፡ ነሥአ ፡ ሎቱ ፡ አርፋክስድ ፡ ብእሲተ ፡ ወስማ ፡ ራሱእያ ፡ ወለተ ፡ ሱሰን ፡ ወለተ ፡ ኤላም ፡ ሎቱ ፡ ብእሲተ ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በዓመት ፡ ሣልስ ፡ ዘሱባዔ ፡ ዝንቱ ፡ ወጸውዐ ፡ ስሞ ፡ ቃይናም ።",
+      "portugues": "E no vigésimo nono jubileu, na primeira semana, no seu início, Arfaksed tomou para si uma mulher, e o nome dela [era] Rasueya, filha de Susan, filha de Elam, para ele como mulher. E ela lhe deu à luz um filho no terceiro ano desta semana, e ele chamou o nome dele Qaynam."
+    },
+    {
+      "unidade": "8:2",
+      "geez": "ወልህቀ ፡ ወልድ ፡ ወመሀሮ ፡ አቡሁ ፡ መጽሐፈ ፡ ወሖረ ፡ ይኅሥሥ ፡ ሎቱ ፡ መካነ ፡ ኀበ ፡ ይእኅዝ ፡ ሎቱ ፡ ሀገረ ።",
+      "portugues": "E o filho cresceu, e seu pai lhe ensinou a escrita. E ele foi buscar para si um lugar onde tomasse para si uma cidade."
+    },
+    {
+      "unidade": "8:3",
+      "geez": "ወረከበ ፡ መጽሐፈ ፡ ዘቈረፁ ፡ ቀደምት ፡ ውስተ ፡ ኰኵሕ ፡ ወአንበበ ፡ ዘውስቴታ ፡ ወአዕለዋ ፡ ወረስዐ ፡ እምውስቴታ ፡ ከመ ፡ ሀሎ ፡ ውስቴታ ፡ ትምህርት ፡ ዘትጉሃን ፡ በዘ ፡ ይሬእዩ ፡ ሰገለ ፡ ፀሓይ ፡ ወወርኅ ፡ ወከዋክብት ፡ ወውስተ ፡ ኵሉ ፡ ተአምረ ፡ ሰማይ ።",
+      "portugues": "E achou um escrito que os antigos tinham gravado na rocha, e leu o que [havia] nele, e o copiou[?], e pecou[?] por causa dele, pois nele havia o ensino dos Teguhan (Vigilantes), com que observavam os presságios[?] do sol, da lua e das estrelas, e todos os sinais do céu."
+    },
+    {
+      "unidade": "8:4",
+      "geez": "ወጸሐፈ ፡ ወኢነገረ ፡ በእንቲአሃ ፡ እስመ ፡ ይፈርሆ ፡ ለኖኅ ፡ ነጊረ ፡ በእንቲአሃ ፡ ከመ ፡ ኢይትመዓዕ ፡ ላዕሌሁ ፡ በእንቲአሃ ።",
+      "portugues": "E escreveu, e não falou a respeito dele, pois temia contar a Noh a respeito dele, para que não se irasse contra ele por causa dele."
+    },
+    {
+      "unidade": "8:5",
+      "geez": "ወአመ ፡ ሠላሳ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ካልእ ፡ በቀዳሚ ፡ ዓመቱ ፡ ነሥአ ፡ ሎቱ ፡ ብእሲተ ፡ ወስማ ፡ ሜልካ ፡ ወለተ ፡ አበዳይ ፡ ወልደ ፡ ያፌት ። ወበዓመት ፡ ራብዑ ፡ ሎቱ ፡ ወለደ ፡ ወልደ ፡ ወጸውዐ ፡ ስሞ ፡ ሳላ ፡ እስመ ፡ ይቤ ፡ ተፈንዎ ፡ ተፈነውኩ ።",
+      "portugues": "E no trigésimo jubileu, na segunda semana, no seu primeiro ano, tomou para si uma mulher, e o nome dela [era] Melka, filha de Abaday, filho de Yafet. E no seu quarto ano gerou um filho, e chamou o nome dele Sala, pois disse: Enviado, fui enviado."
+    },
+    {
+      "unidade": "8:6",
+      "geez": "ወበዓመት ፡ ራብዕ ፡ ተወልደ ፡ ወልህቀ ፡ ሳላ ፡ ወነሥአ ፡ ሎቱ ፡ ብእሲተ ፡ ወስማ ፡ ሙአክ ፡ ወለተ ፡ ኬሴድ ፡ እኅወ ፡ አቡሁ ፡ ሎቱ ፡ ብእሲተ ። በዓመት ፡ ወበሠላሳ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ኃምስ ፡ በቀዳሚ ፡ ዓመቱ ፡",
+      "portugues": "E no quarto ano nasceu. E Sala cresceu e tomou para si uma mulher, e o nome dela [era] Muak, filha de Kesed, irmão de seu pai, para ele como mulher. No ano e no trigésimo jubileu[?], na quinta semana, no seu primeiro ano,"
+    },
+    {
+      "unidade": "8:7",
+      "geez": "ወለደት ፡ ሎቱ ፡ ወልደ ፡ በኃምስ ፡ ዓመቱ ፡ ወጸውዐ ፡ ስሞ ፡ ኤቤር ። ወነሥአ ፡ ሎቱ ፡ ብእሲተ ፡ ወስማ ፡ አዙራድ ፡ ወለተ ፡ ኔብሮድ ። በሠላሳ ፡ ወክልኤቱ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ሳብዕ ፡ በሣልስ ፡ ዓመቱ ፡",
+      "portugues": "ela lhe deu à luz um filho, no seu quinto ano, e ele chamou o nome dele Eber. E tomou para si uma mulher, e o nome dela [era] Azurad, filha de Nebrod. No trigésimo segundo jubileu, na sétima semana, no seu terceiro ano,"
+    },
+    {
+      "unidade": "8:8",
+      "geez": "ወበሳድስ ፡ ዓመት ፡ ወለደት ፡ ሎቱ ፡ ወልደ ፡ ወጸውዐ ፡ ስሞ ፡ ፋሌክ ። እስመ ፡ በመዋዕል ፡ ዘተወልደ ፡ አኀዙ ፡ ደቂቀ ፡ ኖኅ ፡ ይትካፈሉ ፡ ሎሙ ፡ ምድረ ፡ ወበእንተዝ ፡ ጸውዐ ፡ ስሞ ፡ ፋሌክ ፡",
+      "portugues": "e no sexto ano, ela lhe deu à luz um filho, e ele chamou o nome dele Falek; pois nos dias em que nasceu, os filhos de Noh começaram a dividir entre si a terra; e por isso chamou o nome dele Falek."
+    },
+    {
+      "unidade": "8:9",
+      "geez": "ወተካፈሉ ፡ በእኩይ ፡ በበይናቲሆሙ ፡ ወነገርዎ ፡ ለኖኅ ፡",
+      "portugues": "E dividiram-na de modo mau entre si e contaram a Noh."
+    },
+    {
+      "unidade": "8:10",
+      "geez": "ወኮነ ፡ በቀዳሚሁ ፡ ለሠላሳ ፡ ወሠለስቱ ፡ ኢዮቤልዉ ፡ ወከፈልዋ ፡ ለምድር ፡ ሠለስተ ፡ መክፈልተ ፡ ለሴም ፡ ወለካም ፡ ወለያፌት ፡ በበ ፡ ርስቱ ። በቀዳሚ ፡ ዓመት ፡ ዘአሐዱ ፡ ሱባዔ ፡ እንዘ ፡ ይነብር ፡ አሐዱ ፡ እምኔነ ፡ እለ ፡ ተፈኖነ ፡ ኀቤሆሙ ፡",
+      "portugues": "E aconteceu no início do trigésimo terceiro jubileu: dividiram a terra em três partes, para Sem, para Kam e para Yafet, cada um em sua herança, no primeiro ano da primeira semana, enquanto um de nós, os que fomos enviados a eles, estava [com eles]."
+    },
+    {
+      "unidade": "8:11",
+      "geez": "ወጸውዐ ፡ ደቂቆ ፡ ወቀርቡ ፡ ኀቤሁ ፡ እሙንቱ ፡ ወውሉዶሙ ፡ ወከፈለ ፡ ምድረ ፡ በዑፃዌ ፡ ዘይእኅዙ ፡ ሠለስቲሆሙ ፡ ውሉዱ ። ወሰፍሑ ፡ እደዊሆሙ ፡ ወነሥኡ ፡ መጽሐፈ ፡ እምሕፅነ ፡ ኖኅ ፡ አቡሆሙ ።",
+      "portugues": "E ele chamou seus filhos, e eles se aproximaram dele, eles e os filhos deles. E dividiu a terra pela sorte[?] que os seus três filhos tomariam. E estenderam as suas mãos e tomaram o escrito do seio de Noh, seu pai."
+    },
+    {
+      "unidade": "8:12",
+      "geez": "ወወፅአ ፡ በመጽሐፍ ፡ ዕፃሁ ፡ ለሴም ፡ ማእከለ ፡ ምድር ፡ ዘይእኅዝ ፡ ለርስቱ ፡ ወለውሉዱ ፡ ለትውልድ ፡ ዘለዓለም ። እማእከለ ፡ ደብረ ፡ ራፋ ፡ እሙፃአ ፡ ማይ ፡ እምፈለገ ፡ ጢና ፡ ወየሐውር ፡ መክፈልቱ ፡ መንገለ ፡ ዐረብ ፡ እንተ ፡ ማእከሉ ፡ ለዝ ፡ ፈለግ ። ወየሐውሩ ፡ እስከ ፡ ሶበ ፡ ይቀርቡ ፡ ኀበ ፡ ማየ ፡ ቀላያት ፡ እምኀበ ፡ ይወፅእ ፡ ዝንቱ ፡ ፈለግ ፡ እምኔሃ ። ይወፅእ ፡ ዝንቱ ፡ ፈለግ ፡ ወይክዑ ፡ ማያቲሁ ፡ ውስተ ፡ ባሕረ ፡ ሜአት ፡ ወየሐውር ፡ ዝንቱ ፡ ፈለግ ፡ እስከ ፡ ባሕር ፡ ዐቢይ ። ወኵሉ ፡ ዘመንገለ ፡ ደቡብ ፡ ለያፌት ። ወኵሉ ፡ ዘመንገለ ፡ ገጸ ፡ ሰሜን ፡ ለሴም ።",
+      "portugues": "E saiu no escrito a sorte de Sem: o meio da terra, que ele tomará como sua herança e de seus filhos, para as gerações da eternidade. Do meio do monte Rafa, da saída da água, do rio Tina; e a sua parte vai para o ocidente pelo meio deste rio, e vão até chegarem às águas dos abismos, de onde este rio sai; este rio sai e derrama as suas águas no mar Meat, e este rio vai até o grande mar. E tudo o que [está] para o norte [é] de Yafet, e tudo o que [está] para a face do sul [é] de Sem."
+    },
+    {
+      "unidade": "8:13",
+      "geez": "ወየሐውር ፡ እስከ ፡ ሶበ ፡ ይቀርብ ፡ ካራስ ፡ ዝውእቱ ፡ ውስተ ፡ ሕፅነ ፡ ልሳን ፡ እንተ ፡ ትኔጽር ፡ መንገለ ፡ ሰሜን ፡",
+      "portugues": "E vai até chegar a Karas: este [está] no seio da língua que olha para o sul."
+    },
+    {
+      "unidade": "8:14",
+      "geez": "ወየሐውር ፡ መክፈልቱ ፡ እንተ ፡ መንገለ ፡ ባሕር ፡ ዐቢይ ፡ ወየሐውር ፡ ርቱዐ ፡ እስከ ፡ ይቀርብ ፡ መንገለ ፡ ዐረቢሃ ፡ ለልሳን ፡ እንተ ፡ ትኔጽር ፡ መንገለ ፡ ሰሜን ። እስመ ፡ ዛቲ ፡ ባሕር ፡ ስማ ፡ ልሳነ ፡ ባሕረ ፡ ግብጽ ፡",
+      "portugues": "E a parte dele vai para o grande mar, e vai reto até chegar ao ocidente da língua que olha para o sul; pois este mar tem por nome a língua do mar de Gebts."
+    },
+    {
+      "unidade": "8:15",
+      "geez": "ወትገምጽ ፡ እምህየ ፡ መንገለ ፡ ሰሜን ፡ መንገለ ፡ አፉሃ ፡ ለባሕር ፡ ዐቢይ ፡ ውስተ ፡ ከናፍረ ፡ ማያት ። ወተሐውር ፡ መንገለ ፡ ዐረበ ፡ ዐፍራ ፡ ወተሐውር ፡ እስከ ፡ ትቀርብ ፡ ኀበ ፡ ማየ ፡ ግዮን ፡ ፈለግ ። ወመንገለ ፡ ሰሜኑ ፡ ለማየ ፡ ግዮን ፡ መንገለ ፡ ድንጋጉ ፡ ለዝ ፡ ፈለግ ።",
+      "portugues": "E volta-se[?] dali para o sul, para a boca do grande mar, nas margens das águas; e vai para o ocidente de Afra, e vai até chegar à água do rio Gihon; e para o sul da água do Gihon, para a ribanceira[?] deste rio."
+    },
+    {
+      "unidade": "8:16",
+      "geez": "ወተሐውር ፡ መንገለ ፡ ጽባሕ ፡ እስከ ፡ ሶበ ፡ ይቀርብ ፡ ኀበ ፡ ገነተ ፡ ኤዶም ፡ መንገለ ፡ ሰሜኑ ፡ ለሰሜን ። ወእምጽባሒሃ ፡ ለኵላ ፡ ምድረ ፡ ኤዶም ፡ ወለኵሉ ፡ ጽባሕ ። ወይትመየጥ ፡ ውስተ ፡ ጽባሕ ፡ ወይመጽእ ፡ እስከ ፡ ይቀርብ ፡ መንገለ ፡ ጽባሒሁ ፡ ለደብር ፡ ዘስሙ ፡ ራፋ ፡ ወይወርድ ፡ መንገለ ፡ ጽንፉ ፡ ለሙፃአ ፡ ጢና ፡ ፈለግ ።",
+      "portugues": "E vai para o oriente até chegar ao jardim de Edom, para o sul dele, do sul; e do oriente de toda a terra de Edom e de todo o oriente. E volta-se para o oriente e vem até chegar ao oriente do monte cujo nome [é] Rafa, e desce para a borda da saída do rio Tina."
+    },
+    {
+      "unidade": "8:17",
+      "geez": "ዛቲ ፡ መክፈልት ፡ ወፅአት ፡ በዕፁ ፡ ለሴም ፡ ወለውሉዱ ፡ ለእኂዞታ ፡ ለዓለም ፡ ለትውልዱ ፡ እስከ ፡ ለዓለም ።",
+      "portugues": "Esta parte saiu na sorte de Sem e de seus filhos, para possuí-la para sempre, para as suas gerações, até a eternidade."
+    },
+    {
+      "unidade": "8:18",
+      "geez": "ወተፈሥሐ ፡ ኖኅ ፡ እስመ ፡ ወፅአ ፡ ዝንቱ ፡ መክፈልት ፡ ለሴም ፡ ወለውሉዱ ። ወተዘከረ ፡ ኵሎ ፡ ዘነበበ ፡ በአፉሁ ፡ በትንቢት ፡ እስመ ፡ ይቤ ፡ ይትባረክ ፡ እግዚአብሔር ፡ አምላከ ፡ ሴም ፡ ወይኅድር ፡ እግዚአብሔር ፡ ውስተ ፡ መኃድሪሁ ፡ ለሴም ፡",
+      "portugues": "E Noh alegrou-se, porque esta parte saiu para Sem e para seus filhos. E lembrou-se de tudo o que falara com a sua boca em profecia, pois dissera: Bendito seja Egziabher, o Amlak de Sem; e habite Egziabher nas moradas de Sem."
+    },
+    {
+      "unidade": "8:19",
+      "geez": "ወአእመረ ፡ ከመ ፡ ገነተ ፡ ኤዶም ፡ ቅድስተ ፡ ቅዱሳን ፡ ወማኅደሩ ፡ ለእግዚአብሔር ፡ ውእቱ ፡ ወደብረ ፡ ሲና ፡ ማእከላ ፡ ለገዳም ፡ ወደብረ ፡ ጽዮን ፡ ማእከለ ፡ ሕንብርታ ፡ ለምድር ። ሠለስቲሆሙ ፡ ዝንቱ ፡ መንጸረ ፡ ዝንቱ ፡ ለቅድስት ፡ ተፈጥሩ ።",
+      "portugues": "E soube que o jardim de Edom [é] o santo dos santos e a morada de Egziabher; e o monte Sina, o meio do deserto; e o monte Tseyon, o meio do umbigo da terra. Os três, este diante deste, foram criados para a santidade."
+    },
+    {
+      "unidade": "8:20",
+      "geez": "ወባረኮ ፡ ለአምላከ ፡ አማልክት ፡ ዘወደየ ፡ ውስተ ፡ አፉሁ ፡ ንባበ ፡ እግዚአብሔር ፡ ወእግዚአብሔር ፡ እስከ ፡ ለዓለም ።",
+      "portugues": "E bendisse o Amlak dos amlaks, que pusera na sua boca a palavra de Egziabher, e Egziabher[?] para sempre."
+    },
+    {
+      "unidade": "8:21",
+      "geez": "ወአእመረ ፡ ከመ ፡ መክፈልተ ፡ በረከት ፡ ወቡሩክ ፡ በጽሐ ፡ ለሴም ፡ ወለውሉዱ ፡ ለትውልድ ፡ ዘለዓለም ፡ ኵላ ፡ ምድረ ፡ ኤዶም ፡ ወኵላ ፡ ምድረ ፡ ባሕረ ፡ ኤርትራ ፡ ወኵላ ፡ ምድረ ፡ ጽባሕ ፡ ወእንደኬ ፡ ወበኤርትራ ፡ ወአድባሪሁ ፡ ወኵላ ፡ ምድረ ፡ ባሳ ፡ ወኵላ ፡ ምድረ ፡ ሊባኖስ ፡ ወደሰያተ ፡ ክብቱር ። ወኵሎ ፡ ደብረ ፡ ሳኒር ፡ ወአማና ፡ ወደብረ ፡ አሱር ፡ ዘደቡብ ፡ ወኵላ ፡ ምድረ ፡ ኤላም ፡ አሱር ፡ ወባቤል ፡ ወሱሳን ፡ ወማዕዳይ ፡ ወኵላ ፡ አድባረ ፡ አራራት ፡ ወኵሎ ፡ ማዕዶተ ፡ ባሕር ፡ ዘማዕዶተ ፡ ደብረ ፡ አሱር ፡ ዘመንገለ ፡ ደቡብ ፡ ምድር ፡ ቡርክት ፡ ወስፍሕት ፡ ወኵሉ ፡ ውስቴታ ፡ ጥቀ ፡ ሠናይት ።",
+      "portugues": "E soube que uma parte de bênção e abençoada chegou a Sem e a seus filhos, para as gerações da eternidade: toda a terra de Edom, toda a terra do mar Ertra, toda a terra do oriente, Indeke, e em Ertra e seus montes, toda a terra de Basa, toda a terra de Libanos e as ilhas de Kebtur, todo o monte Sanir e Amana, o monte Asur do norte, toda a terra de Elam, Asur, Babel, Susan e Maday, todos os montes de Ararat, e todo o além-mar que [está] além do monte Asur, para o norte; terra abençoada e larga, e tudo nela muito bom."
+    },
+    {
+      "unidade": "8:22",
+      "geez": "ወለካም ፡ ወፅአ ፡ መክፈልት ፡ ዘዳግም ፡ መንገለ ፡ ማዕዶተ ፡ ግዮን ፡ መንገለ ፡ ሰሜን ፡ በየማነ ፡ ገነት ፡ ወየሐውር ፡ መንገለ ፡ ሰሜን ፡ ወየሐውር ፡ ኵሎ ፡ አድባረ ፡ እሳት ። ወየሐውር ፡ መንገለ ፡ ዐረብ ፡ መንገለ ፡ ባሕረ ፡ አጤል ፡ ወየሐውር ፡ ዐረብ ፡ እስከ ፡ ይቀርብ ፡ ኀበ ፡ ባሕረ ፡ ማኡክ ፡ እንተ ፡ ይእቲ ፡ ዘኵሉ ፡ ይወርድ ፡ ውስቴታ ፡ ዘኢይትሐጐል ።",
+      "portugues": "E para Kam saiu a segunda parte, além do Gihon, para o sul, à direita do jardim; e vai para o sul, e vai por todos os montes de fogo; e vai para o ocidente, para o mar de Atel; e vai para o ocidente até chegar ao mar de Mauk, aquele em que desce tudo o que não perece[?]."
+    },
+    {
+      "unidade": "8:23",
+      "geez": "ወይመጽእ ፡ ውስተ ፡ ደቡብ ፡ ውስተ ፡ ጽንፈ ፡ ጋዲር ፡ ወይመጽእ ፡ ውስተ ፡ ከንፈረ ፡ ማየ ፡ ባሕር ፡ ውስተ ፡ ማያተ ፡ ባሕር ፡ ዐቢይ ፡ እስከ ፡ ሶበ ፡ ይቀርብ ፡ ፈለገ ፡ ግዮን ፡ ወየሐውር ፡ ግዮን ፡ ፈለግ ፡ እስከ ፡ ሶበ ፡ ይቀርብ ፡ በየማነ ፡ ገነተ ፡ ኤዶም ።",
+      "portugues": "E vem para o norte, à borda de Gadir, e vem à margem da água do mar, às águas do grande mar, até chegar ao rio Gihon; e o rio Gihon vai até chegar à direita do jardim de Edom."
+    },
+    {
+      "unidade": "8:24",
+      "geez": "ወዛቲ ፡ ምድር ፡ እንተ ፡ ወፅአት ፡ ለካም ፡ በመክፈልት ፡ ዘይእኅዝ ፡ ለዓለም ፡ ሎቱ ፡ ወለውሉዱ ፡ ለትዝምዶሙ ፡ እስከ ፡ ለዓለም ፡",
+      "portugues": "E esta [é] a terra que saiu para Kam como parte, que ele possuirá para sempre, ele e seus filhos, para as suas linhagens, até a eternidade."
+    },
+    {
+      "unidade": "8:25",
+      "geez": "ወለያፌት ፡ ወፅአ ፡ መክፈልት ፡ ሣልስ ፡ ማዕዶተ ፡ ጢና ፡ ፈለግ ፡ መንገለ ፡ ደቡባቲሁ ፡ ለሙፃአ ፡ ማያቲሁ ፡ ወየሐውር ፡ መንገለ ፡ ጽባሕ ፡ ደቡብ ፡ ኵሎ ፡ ደወለ ፡ ጎግ ፡ ወኵሎ ፡ ጽባሓቲሆሙ ፡",
+      "portugues": "E para Yafet saiu a terceira parte, além do rio Tina, para os nortes da saída das suas águas; e vai para o nordeste, [por] toda a região[?] de Gog e todos os orientes deles."
+    },
+    {
+      "unidade": "8:26",
+      "geez": "ወየሐውር ፡ መንገለ ፡ ደቡብ ፡ ለደቡብ ፡ ወየሐውር ፡ መንገለ ፡ አድባረ ፡ ቄልጥ ፡ መንገለ ፡ ደቡብ ፡ ወመንገለ ፡ ባሕረ ፡ ማኡቅ ፡ ወይመጽእ ፡ መንገለ ፡ ጽባሑ ፡ ለጋዲር ፡ እስከ ፡ መንገለ ፡ እደ ፡ ማየ ፡ ባሕር ፡",
+      "portugues": "E vai para o norte, do norte, e vai para os montes de Qelt, para o norte, e para o mar de Mauq; e vem para o oriente de Gadir, até o lado da borda da água do mar."
+    },
+    {
+      "unidade": "8:27",
+      "geez": "ወየሐውር ፡ እስከ ፡ ሶበ ፡ ይቀርብ ፡ መንገለ ፡ ዐረበ ፡ ፋራ ። ወይገብእ ፡ መንገለ ፡ አፌራግ ፡ ወየሐውር ፡ መንገለ ፡ ጽባሕ ፡ መንገለ ፡ ማየ ፡ ባሕረ ፡ ሜአት ፡",
+      "portugues": "E vai até chegar ao ocidente de Fara; e volta para Aferag, e vai para o oriente, para a água do mar Meat."
+    },
+    {
+      "unidade": "8:28",
+      "geez": "ወየሐውር ፡ መንገለ ፡ እደ ፡ ጢና ፡ ፈለግ ፡ መንገለ ፡ ጽባሐ ፡ ደቡብ ፡ እስከ ፡ ሶበ ፡ ይቀርብ ፡ እስከ ፡ ጽንፈ ፡ ማያቲሁ ፡ መንገለ ፡ ደብረ ፡ ራፋ ፡ ወየአውዳ ፡ ለደቡብ ፡",
+      "portugues": "E vai para o lado da borda do rio Tina, para o oriente do norte, até chegar à extremidade das suas águas, para o monte Rafa, e contorna[?] o norte."
+    },
+    {
+      "unidade": "8:29",
+      "geez": "ዛቲ ፡ ምድር ፡ እንተ ፡ ወፅአት ፡ ለያፌት ፡ ወለውሉዱ ፡ በመክፈልተ ፡ ርስቱ ፡ ዘይእኅዝ ፡ ሎቱ ፡ ወለውሉዱ ፡ ለትዝምዶሙ ፡ እስከ ፡ ለዓለም ። ደሰያት ፡ ዐበይት ፡ ኃምስቱ ፡ ወምድር ፡ ዐባይ ፡ በደቡብ ፡",
+      "portugues": "Esta [é] a terra que saiu para Yafet e seus filhos como parte da sua herança, que ele possuirá, ele e seus filhos, para as suas linhagens, até a eternidade: cinco grandes ilhas e uma grande terra no norte."
+    },
+    {
+      "unidade": "8:30",
+      "geez": "ወባሕቱ ፡ ቍሩር ፡ ይእቲ ፡ ወምድረ ፡ ካም ፡ መርቄ ፡ ይእቲ ፡ ወምድረ ፡ ሴምሰ ፡ ኢመርቄ ፡ ወኢደደክ ፡ እስመ ፡ ቱስሕት ፡ ይእቲ ፡ በቍር ፡ ወበሞቅ ።",
+      "portugues": "Mas ela é fria; e a terra de Kam é quente[?]; e a terra de Sem não é quente nem fria[?], pois é misturada[?] de frio e de calor."
+    }
+  ]
+}

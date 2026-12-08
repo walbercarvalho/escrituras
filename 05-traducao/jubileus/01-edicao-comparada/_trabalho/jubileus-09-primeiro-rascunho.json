@@ -1,0 +1,83 @@
+{
+  "capitulo": 9,
+  "data": "08/12/2026",
+  "estado": "primeiro rascunho",
+  "limite": "Primeiro português, escrito do ge’ez de trabalho antes de abrir o apoio CSCO511 destes capítulos. Preservado sem correção; o texto final está em dados.json.",
+  "registros": [
+    {
+      "unidade": "9:1",
+      "geez": "ወከፈለ ፡ ካም ፡ ማእከለ ፡ ውሉዱ ፡ ወወፅአ ፡ ቀዳሚ ፡ መክፈልት ፡ ለኵስ ፡ መንገለ ፡ ጽባሕ ፡ ወዐረቢሁ ፡ ለሜጽሬም ፡ ወዐረቢሁ ፡ ሎቱ ፡ ለፉድ ። ወዐረቢሁ ፡ ሎቱ ፡ ለከናአን ፡ ወመንገለ ፡ ዐረቡ ፡ ባሕር ።",
+      "portugues": "E Kam dividiu entre seus filhos; e a primeira parte saiu para Kus, para o oriente; e a oeste dele, para Metsrem; e a oeste dele, para Fud; e a oeste dele, para Kanaan; e a oeste dele [está] o mar."
+    },
+    {
+      "unidade": "9:2",
+      "geez": "ወሴምኒ ፡ ከፈለ ፡ ውእቱሂ ፡ ማእከለ ፡ ውሉዱ ፡ ወወፅአ ፡ መክፈልት ፡ ቀዳሚ ፡ ለኤላም ፡ ወለውሉዱ ፡ መንገለ ፡ ጽባሑ ፡ ለጢግሪስ ፡ ፈለግ ፡ እስከ ፡ ሶበ ፡ ይቀርብ ፡ መንገለ ፡ ጽባሐ ፡ ኵላ ፡ ምድረ ፡ እንደኬ ፡ ወበኤርትራ ፡ በእዴሁ ፡ ወማያተ ፡ ዴዳን ፡ ወኵሉ ፡ አድባር ፡ ዘምብሪ ፡ ወኤላ ፡ ወኵሉ ፡ ምድረ ፡ ሱሳን ፡ ወኵሉ ፡ ዘበእደ ፡ ፈርናክ ፡ እስከ ፡ ባሕረ ፡ ኤርትራ ፡ ወእስከ ፡ ጢና ፡ ፈለግ ፡",
+      "portugues": "E Sem também, ele também dividiu entre seus filhos; e a primeira parte saiu para Elam e seus filhos, a leste do rio Tigris, até chegar ao oriente de toda a terra de Indeke, e em Ertra, na sua borda, e as águas de Dedan, e todos os montes de Mebri e Ela, e toda a terra de Susan, e tudo o que [está] junto a Fernak, até o mar Ertra e até o rio Tina."
+    },
+    {
+      "unidade": "9:3",
+      "geez": "ወለአሱርኒ ፡ ወፅአ ፡ መክፈልት ፡ ካልእ ፡ ኵላ ፡ ምድረ ፡ አሱር ፡ ወነነዌ ፡ ወሲናአር ፡ ወሰክ ፡ እስከ ፡ ቅሩበ ፡ እንደኬ ፡ ወየዐርግ ፡ ወደፋ ፡ ፈለግ ፡",
+      "portugues": "E para Asur saiu a segunda parte: toda a terra de Asur, Nanawe, Sinaar e Sek, até perto de Indeke; e sobe, e o rio Defa[?]."
+    },
+    {
+      "unidade": "9:4",
+      "geez": "ወለአርፋክስድ ፡ ወፅአ ፡ መክፈልት ፡ ሣልስ ፡ ኵላ ፡ ምድረ ፡ ዘደወለ ፡ ከላዴዎን ፡ መንገለ ፡ ጽባሑ ፡ ለኤውፍራጢስ ፡ ዘቅሩብ ፡ ለባሕረ ፡ ኤርትራ ፡ ወኵሉ ፡ ማያተ ፡ ገዳም ፡ እስከ ፡ ቅሩብ ፡ ውስተ ፡ ልሳነ ፡ ባሕር ፡ እንተ ፡ ትኔጽር ፡ መንገለ ፡ ግብጽ ፡ ኵላ ፡ ምድረ ፡ ሊባኖስ ፡ ወሳኒር ፡ ወአማና ፡ እስከ ፡ ቅሩበ ፡ ኤውፍራጢስ ።",
+      "portugues": "E para Arfaksed saiu a terceira parte: toda a terra da região de Keladeon, a leste do Ewfratis, que [é] perto do mar Ertra, e todas as águas do deserto, até perto da língua do mar que olha para Gebts, toda a terra de Libanos, Sanir e Amana, até perto do Ewfratis."
+    },
+    {
+      "unidade": "9:5",
+      "geez": "ወለአራም ፡ ወፅአ ፡ መክፈልት ፡ ራብዕ ፡ ኵላ ፡ ምድረ ፡ ሜስጴጦምያ ፡ ማእከለ ፡ ጢግሪስ ፡ ወኤፍራጢስ ፡ መንገለ ፡ ደቡበ ፡ ከለዳውያን ፡ እስከ ፡ ቅሩበ ፡ ደብረ ፡ አሱር ፡ ወምድረ ፡ አራራ ።",
+      "portugues": "E para Aram saiu a quarta parte: toda a terra de Mespetomya, entre o Tigris e o Efratis, ao norte dos Keladawyan, até perto do monte Asur e da terra de Arara."
+    },
+    {
+      "unidade": "9:6",
+      "geez": "ወለሉድ ፡ ወፅአ ፡ መክፈልት ፡ ኃምስ ፡ ደብረ ፡ አሱር ፡ ወኵሉ ፡ ዘዚአሁ ፡ እስከ ፡ ይቀርብ ፡ ባሕረ ፡ ዐቢየ ፡ ወይቀርብ ፡ መንገለ ፡ ጽባሐ ፡ አሱር ፡ እኁሁ ።",
+      "portugues": "E para Lud saiu a quinta parte: o monte Asur e tudo o que [é] dele, até chegar ao grande mar e chegar ao oriente de Asur, seu irmão."
+    },
+    {
+      "unidade": "9:7",
+      "geez": "ወያፌት ፡ ውእቱሂ ፡ ከፈለ ፡ ምድረ ፡ ለርስት ፡ ማእከለ ፡ ውሉዱ ፡",
+      "portugues": "E Yafet, ele também, dividiu a terra como herança entre seus filhos."
+    },
+    {
+      "unidade": "9:8",
+      "geez": "ወወፅአ ፡ መክፈልት ፡ ቀዳሚ ፡ ለጎሜር ፡ መንገለ ፡ ጽባሕ ፡ እምገጸ ፡ ደቡብ ፡ እስከ ፡ ጢና ፡ ፈለግ ። ወበደቡቡ ፡ ለመጎግ ፡ ወፅአ ፡ ኵሉ ፡ ውሣጥያቲሁ ፡ ለደቡብ ፡ እስከ ፡ ይቀርብ ፡ መንገለ ፡ ባሕረ ፡ ሚአት ፡",
+      "portugues": "E a primeira parte saiu para Gomer, para o oriente, a partir da face do norte, até o rio Tina. E ao norte dele saíram para Megog todas as partes interiores[?] do norte, até chegar ao mar Miat."
+    },
+    {
+      "unidade": "9:9",
+      "geez": "ወለማዳይ ፡ ወፅአ ፡ መክፈልት ፡ ከመ ፡ የአኃዝ ፡ እምዐረብ ፡ ለክልኤሆሙ ፡ አኃዊሁ ፡ እስከ ፡ ደሰያት ፡ ወእስከ ፡ ጽነፊሆን ፡ ለደሰያት ፡",
+      "portugues": "E para Maday saiu uma parte, para que tomasse a oeste dos seus dois irmãos[?], até as ilhas e até as extremidades das ilhas."
+    },
+    {
+      "unidade": "9:10",
+      "geez": "ወለኢዮእዋን ፡ ወፅአ ፡ መክፈልት ፡ ራብዕ ፡ ኵሉ ፡ ደሴት ፡ ወደሰያት ፡ ዘመንገለ ፡ እደ ፡ ሉድ ።",
+      "portugues": "E para Iyoewan saiu a quarta parte: toda ilha, e as ilhas que [estão] para o lado de Lud."
+    },
+    {
+      "unidade": "9:11",
+      "geez": "ወለቶቤልሂ ፡ ወፅአ ፡ መክፈልት ፡ ኃምስ ፡ ማእከለ ፡ ልሳን ፡ እንተ ፡ ትቀርብ ፡ መንገለ ፡ እደ ፡ መክፈልተ ፡ ሉድ ፡ እስከ ፡ ልሳን ፡ ካልእት ፡ ወማዕዶታ ፡ ለልሳን ፡ ካልእት ፡ ውስተ ፡ ልሳን ፡ ሣልስት ።",
+      "portugues": "E para Tobel saiu a quinta parte: o meio da língua que chega ao lado da parte de Lud, até a segunda língua, e o além da segunda língua, até a terceira língua."
+    },
+    {
+      "unidade": "9:12",
+      "geez": "ወለምስክ ፡ ወፅአ ፡ መክፈልት ፡ ሳድስ ፡ ወኵሉ ፡ ማዕዶተ ፡ ልሳን ፡ ዘሣልስት ፡ እስከ ፡ ይቀርብ ፡ ጽባሒሁ ፡ ለጋዲር ።",
+      "portugues": "E para Mesek saiu a sexta parte: todo o além da terceira língua, até chegar ao oriente de Gadir."
+    },
+    {
+      "unidade": "9:13",
+      "geez": "ወለቲራስ ፡ ወፅአ ፡ መክፈልት ፡ ሳብዕ ፡ አርባዕቱ ፡ ደሰያት ፡ ዐበይት ፡ በማእከለ ፡ ባሕር ፡ እለ ፡ ይቀርባ ፡ ለመክፈልተ ፡ ካም ። ወደሰያት ፡ ዘከማቱሪ ፡ ለውሉደ ፡ አርፋክስድ ፡ ወፅአ ፡ በዑፃዌ ፡ ርስት ፡ ሎቱ ።",
+      "portugues": "E para Tiras saiu a sétima parte: quatro grandes ilhas no meio do mar, que chegam à parte de Kam. E as ilhas de Kamaturi saíram para os filhos de Arfaksed, por sorte, como herança para ele."
+    },
+    {
+      "unidade": "9:14",
+      "geez": "ወከመዝ ፡ ከፈሉ ፡ ውሉደ ፡ ኖኅ ፡ ለደቂቆሙ ፡ በቅድመ ፡ ኖኅ ፡ አቡሆሙ ። ወአምሐለ ፡ በመርገም ፡ ረጊሞ ፡ ለኵሉ ፡ በበ ፡ አሐዱ ፡ አሐዱ ፡ ዘፈቀደ ፡ የአኀዝ ፡ መክፈልተ ፡ ዘኢወፅአ ፡ በዑፃዌሁ ።",
+      "portugues": "E assim os filhos de Noh dividiram para os seus filhos, diante de Noh, seu pai. E ele [os] fez jurar com maldição, amaldiçoando todo aquele, cada um, que quisesse tomar uma parte que não saiu na sua sorte."
+    },
+    {
+      "unidade": "9:15",
+      "geez": "ወይቤሉ ፡ ኵሎሙ ፡ ለይኩን ፡ ወለይኩን ፡ ሎሙ ፡ ወለውሉዶሙ ፡ እስከ ፡ ለዓለም ፡ በትዝምዶሙ ፡ እስከ ፡ አመ ፡ ዕለተ ፡ ደይን ፡ በዘ ፡ ይኴንኖሙ ፡ እግዚአብሔር ፡ አምላክ ፡ በሰይፍ ፡ ወበእሳት ፡ በእንተ ፡ ኵሉ ፡ እከይ ፡ ዘርኵስ ፡ ዘጌጋዮሙ ፡ ዘመልእዋ ፡ ለምድር ፡ አበሳ ፡ ወርኵሰ ፡ ወዝሙተ ፡ ወኃጢአተ ።",
+      "portugues": "E todos disseram: Assim seja, e assim seja, para eles e para os seus filhos, até a eternidade, nas suas linhagens, até o dia do juízo, em que Egziabher Amlak os julgará com espada e com fogo, por todo o mal da impureza dos seus desvios, que encheram a terra de transgressão, impureza, fornicação e pecado."
+    }
+  ]
+}

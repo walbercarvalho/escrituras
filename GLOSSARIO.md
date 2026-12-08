@@ -500,3 +500,127 @@ Escolhas lexicais, com as imagens dos verbetes abertas em 08/12/2026; a lista co
 - በዓል ፡ ዘሱባዔ: festa da semana [?], 6:17, singular conservado; በዓለ ፡ ሱባዔያት: festa das semanas, 6:21. ክልኤ ፡ ዕፅፈት: dupla [?], 6:21, família ʿṣf, p.75/PDF127, cabeçalho do verbete não visto.
 - ኩፋሌሁ ፡ ለመዋዕል: a divisão dos tempos, 6:35, como no prólogo; መክፈልት, partes, 6:23. Leslau kafala p.276/PDF328.
 - ቍሩጽ e ተቈርፀ: gravado, 5:14, 6:21 e 6:31. Leslau qʷaraṣa p.444/PDF496.
+
+## Jubileus 7-11: propostas e escolhas de trabalho, 08/12/2026
+
+93 propostas de nomes, pela regra única da seção de Jubileus 1. Não são aprovação onomástica. Na finalização do lote, onze formas do primeiro português foram corrigidas por essa regra, porque liam a primeira ordem como e ou a sexta pronunciada como i: Endake, Farnak, Sak, Dafa, Kaladewon, Kaldewon, Kaladawyan, Kaladawiyan, Magog, Geyon e Egzio no vocativo de 10:8. Na transliteração de trabalho a sexta ordem final muda foi omitida. Os nomes em geral não recebem verbete no Leslau (p.XXII/PDF22).
+
+| Original | Transliteração de trabalho | Forma no texto | Primeira ocorrência | Evidência e sentido |
+|---|---|---|---|---|
+| ኵስ | kʷəs | Kus | 7:13 | CSCO510 p.42-50/PDF59-67; filho de Kam |
+| ምስጥሬም | məsəṭərēm | Mesterem | 7:13 | CSCO510 p.42-50/PDF59-67; filho de Kam; em 9:1 Metsrem |
+| ፉድ | fud | Fud | 7:13 | CSCO510 p.42-50/PDF59-67; filho de Kam |
+| ከናአን | kanāʾan | Kanaan | 7:13 | CSCO510 p.42-50/PDF59-67; filho de Kam |
+| ኔኤላተማኡክ | nēʾēlātamāʾuk | Neelatamauk | 7:14 | CSCO510 p.42-50/PDF59-67; mulher de Kam e cidade; em 7:17 Naeltamauk |
+| አደታኔሴስ | ʾadatānēsēs | Adataneses | 7:15 | CSCO510 p.42-50/PDF59-67; mulher de Yafet e cidade; em 7:17 Adateneses |
+| ሴዴቃቴልባብ | sēdēqātēləbāb | Sedeqatelbab | 7:16 | CSCO510 p.42-50/PDF59-67; mulher de Sem e cidade |
+| ኤላም | ʾēlām | Elam | 7:18 | CSCO510 p.42-50/PDF59-67; filho de Sem |
+| አሱር | ʾasur | Asur | 7:18 | CSCO510 p.42-50/PDF59-67; filho de Sem; também terra e monte |
+| አርፋክስድ | ʾarəfākəsəd | Arfaksed | 7:18 | CSCO510 p.42-50/PDF59-67; filho de Sem |
+| አራም | ʾarām | Aram | 7:18 | CSCO510 p.42-50/PDF59-67; filho de Sem |
+| ሉደ | luda | Lud | 7:18 | CSCO510 p.42-50/PDF59-67; filho de Sem |
+| ጎሜር | gomēr | Gomer | 7:19 | CSCO510 p.42-50/PDF59-67; filho de Yafet |
+| ማጉግ | māgug | Magug | 7:19 | CSCO510 p.42-50/PDF59-67; filho de Yafet; em 9:8 Magog |
+| ማዳይ | mādāy | Maday | 7:19 | CSCO510 p.42-50/PDF59-67; filho de Yafet |
+| ኢዩአያቶቤል | ʾiyuʾayātobēl | Iyuayatobel | 7:19 | CSCO510 p.42-50/PDF59-67; Yawan e Tobel fundidos nos manuscritos [?] |
+| ምስክ | məsək | Mesek | 7:19 | CSCO510 p.42-50/PDF59-67; filho de Yafet |
+| ቲራስ | tirās | Tiras | 7:19 | CSCO510 p.42-50/PDF59-67; filho de Yafet |
+| ናፊዲም | nāfidim | Nafidim | 7:22 | CSCO510 p.42-50/PDF59-67; filhos dos Teguhan |
+| ናፊል | nāfil | Nafil | 7:22 | CSCO510 p.42-50/PDF59-67; um dos Nafidim |
+| ኤልዮ | ʾēləyo | Elyo | 7:22 | CSCO510 p.42-50/PDF59-67; um dos Nafidim |
+| ያርብሕ | yārəbəḥ | Yarbeh | 7:22 | CSCO510 p.42-50/PDF59-67; o apoio traduz giant [?] |
+| ራሱእያ | rāsuʾəyā | Rasueya | 8:1 | CSCO510 p.50-57/PDF67-74; mulher de Arfaksed |
+| ሱሰን | susan | Susan | 8:1 | CSCO510 p.50-57/PDF67-74; pai de Rasueya; também terra |
+| ቃይናም | qāyənām | Qaynam | 8:1 | CSCO510 p.50-57/PDF67-74; filho de Arfaksed |
+| ሜልካ | mēləkā | Melka | 8:5 | CSCO510 p.50-57/PDF67-74; mulher de Qaynam; o mesmo nome em 11:7 |
+| አበዳይ | ʾabadāy | Abaday | 8:5 | CSCO510 p.50-57/PDF67-74; pai de Melka; o apoio lê Madai |
+| ሳላ | sālā | Sala | 8:5 | CSCO510 p.50-57/PDF67-74; filho de Qaynam; enviado |
+| ሙአክ | muʾak | Muak | 8:6 | CSCO510 p.50-57/PDF67-74; mulher de Sala |
+| ኬሴድ | kēsēd | Kesed | 8:6 | CSCO510 p.50-57/PDF67-74; pai de Muak |
+| ኤቤር | ʾēbēr | Eber | 8:7 | CSCO510 p.50-57/PDF67-74; filho de Sala |
+| አዙራድ | ʾazurād | Azurad | 8:7 | CSCO510 p.50-57/PDF67-74; mulher de Eber |
+| ኔብሮድ | nēbərod | Nebrod | 8:7 | CSCO510 p.50-57/PDF67-74; pai de Azurad |
+| ፋሌክ | fālēk | Falek | 8:8 | CSCO510 p.50-57/PDF67-74; filho de Eber; divisão |
+| ራፋ | rāfā | Rafa | 8:12 | CSCO510 p.50-57/PDF67-74; monte |
+| ጢና | ṭinā | Tina | 8:12 | CSCO510 p.50-57/PDF67-74; rio |
+| ሜአት | mēʾat | Meat | 8:12 | CSCO510 p.50-57/PDF67-74; mar; em 9:8 Miat |
+| ካራስ | kārās | Karas | 8:13 | CSCO510 p.50-57/PDF67-74; lugar |
+| ግብጽ | gəbəṣ | Gebts | 8:14 | CSCO510 p.50-57/PDF67-74; Egito |
+| ዐፍራ | ʿafərā | Afra | 8:15 | CSCO510 p.50-57/PDF67-74; terra |
+| ግዮን | gəyon | Geyon | 8:15 | CSCO510 p.50-57/PDF67-74; rio |
+| ኤርትራ | ʾērətərā | Ertra | 8:21 | CSCO510 p.50-57/PDF67-74; mar e terra (Eritreu) |
+| እንደኬ | ʾənədakē | Endake | 8:21 | CSCO510 p.50-57/PDF67-74; Índia |
+| ባሳ | bāsā | Basa | 8:21 | CSCO510 p.50-57/PDF67-74; terra |
+| ሊባኖስ | libānos | Libanos | 8:21 | CSCO510 p.50-57/PDF67-74; Líbano |
+| ክብቱር | kəbətur | Kebtur | 8:21 | CSCO510 p.50-57/PDF67-74; ilhas |
+| ሳኒር | sānir | Sanir | 8:21 | CSCO510 p.50-57/PDF67-74; monte |
+| አማና | ʾamānā | Amana | 8:21 | CSCO510 p.50-57/PDF67-74; monte |
+| ባቤል | bābēl | Babel | 8:21 | CSCO510 p.50-57/PDF67-74; terra; em 10:26 Babilon |
+| አጤል | ʾaṭēl | Atel | 8:22 | CSCO510 p.50-57/PDF67-74; mar |
+| ማኡክ | māʾuk | Mauk | 8:22 | CSCO510 p.50-57/PDF67-74; mar; em 8:26 Mauq |
+| ጋዲር | gādir | Gadir | 8:23 | CSCO510 p.50-57/PDF67-74; lugar |
+| ጎግ | gog | Gog | 8:25 | CSCO510 p.50-57/PDF67-74; região |
+| ቄልጥ | qēləṭ | Qelt | 8:26 | CSCO510 p.50-57/PDF67-74; montes |
+| ፋራ | fārā | Fara | 8:27 | CSCO510 p.50-57/PDF67-74; lugar |
+| አፌራግ | ʾafērāg | Aferag | 8:27 | CSCO510 p.50-57/PDF67-74; lugar |
+| ጢግሪስ | ṭigəris | Tigris | 9:2 | CSCO510 p.57-60/PDF74-77; rio |
+| ዴዳን | dēdān | Dedan | 9:2 | CSCO510 p.57-60/PDF74-77; águas |
+| ኤላ | ʾēlā | Ela | 9:2 | CSCO510 p.57-60/PDF74-77; montes |
+| ፈርናክ | farənāk | Farnak | 9:2 | CSCO510 p.57-60/PDF74-77; lugar |
+| ነነዌ | nanawē | Nanawe | 9:3 | CSCO510 p.57-60/PDF74-77; Nínive |
+| ሲናአር | sināʾar | Sinaar | 9:3 | CSCO510 p.57-60/PDF74-77; terra; em 10:18 Sinaor e Sanaor |
+| ሰክ | sak | Sak | 9:3 | CSCO510 p.57-60/PDF74-77; terra; o apoio lê Sak |
+| ደፋ | dafā | Dafa | 9:3 | CSCO510 p.57-60/PDF74-77; rio [?] |
+| ከላዴዎን | kalādēwon | Kaladewon | 9:4 | CSCO510 p.57-60/PDF74-77; região |
+| ኤውፍራጢስ | ʾēwəfərāṭis | Ewfratis | 9:4 | CSCO510 p.57-60/PDF74-77; rio; em 9:5 Efratis |
+| ሜስጴጦምያ | mēsəp̣ēṭoməyā | Mespetomya | 9:5 | CSCO510 p.57-60/PDF74-77; Mesopotâmia |
+| ከለዳውያን | kaladāwəyān | Kaladawyan | 9:5 | CSCO510 p.57-60/PDF74-77; caldeus |
+| አራራ | ʾarārā | Arara | 9:5 | CSCO510 p.57-60/PDF74-77; terra |
+| ኢዮእዋን | ʾiyoʾəwān | Iyoewan | 9:10 | CSCO510 p.57-60/PDF74-77; filho de Yafet |
+| ቶቤል | tobēl | Tobel | 9:11 | CSCO510 p.57-60/PDF74-77; filho de Yafet |
+| ከማቱሪ | kamāturi | Kamaturi | 9:13 | CSCO510 p.57-60/PDF74-77; ilhas |
+| መስቴማ | masətēmā | Mastema | 10:8 | CSCO510 p.60-66/PDF77-83; chefe dos espíritos |
+| ሰይጣን | sayəṭān | Saytan | 10:11 | CSCO510 p.60-66/PDF77-83; o adversário |
+| ኤኖክ | ʾēnok | Enok | 10:17 | CSCO510 p.60-66/PDF77-83; grafia de 10:17, distinta de Henok na mesma frase |
+| ሎምና | lomənā | Lomna | 10:18 | CSCO510 p.60-66/PDF77-83; mulher de Falek |
+| ሲናኦር | sināʾor | Sinaor | 10:18 | CSCO510 p.60-66/PDF77-83; pai de Lomna |
+| ራግው | rāgəw | Ragew | 10:18 | CSCO510 p.60-66/PDF77-83; filho de Falek |
+| ባቢሎን | bābilon | Babilon | 10:26 | CSCO510 p.60-66/PDF77-83; cidade |
+| ኤማት | ʾēmāt | Emat | 10:33 | CSCO510 p.60-66/PDF77-83; lugar |
+| ሜድቂን | mēdəqin | Medqin | 10:35 | CSCO510 p.60-66/PDF77-83; terra; em 10:36 Mediqin |
+| አራ | ʾarā | Ara | 11:1 | CSCO510 p.66-72/PDF83-89; mulher de Ragew; também cidade em 11:3 |
+| ኡር | ʾur | Ur | 11:1 | CSCO510 p.66-72/PDF83-89; pai de Ara; também cidade |
+| ሴሩግ | sērug | Serug | 11:1 | CSCO510 p.66-72/PDF83-89; filho de Ragew; em 11:6 Seruk |
+| ኡድ | ʾud | Ud | 11:3 | CSCO510 p.66-72/PDF83-89; o apoio lê Ur |
+| ከልዴዎን | kalədēwon | Kaldewon | 11:3 | CSCO510 p.66-72/PDF83-89; caldeus |
+| ካቤር | kābēr | Kaber | 11:7 | CSCO510 p.66-72/PDF83-89; pai de Melka |
+| ናኮርሃ | nākorəhā | Nakor | 11:8 | CSCO510 p.66-72/PDF83-89; filho de Serug |
+| ኢያስካ | ʾiyāsəkā | Iyaska | 11:9 | CSCO510 p.66-72/PDF83-89; mulher de Nakor |
+| ኔስታግ | nēsətāg | Nestag | 11:9 | CSCO510 p.66-72/PDF83-89; pai de Iyaska |
+| ታራሃ | tārāhā | Tara | 11:10 | CSCO510 p.66-72/PDF83-89; filho de Nakor |
+| ኤድና | ʾēdənā | Edna | 11:14 | CSCO510 p.66-72/PDF83-89; mulher de Tara |
+| አብራም | ʾabərām | Abram | 11:14 | CSCO510 p.66-72/PDF83-89; pai de Edna; filho de Tara em 11:15 |
+
+Escolhas lexicais do lote, com as imagens dos verbetes abertas em 08/12/2026; a lista completa está nos arquivos jubileus-07-consultas.json a jubileus-11-consultas.json:
+- Direções no ge’ez de Jubileus: ደቡብ, norte; ሰሜን, sul. Leslau dabub p.119/PDF171 e samen p.503/PDF555 dão os dois sentidos para cada palavra; decide o contexto da divisão da terra (8:12) e o apoio lê do mesmo modo. 7:17 foi corrigido de norte para sul. Exceção marcada em 10:28, ምድረ ፡ ደቡብ, terra do sul [?], porque a terra de Kam exige sul. ጽባሕ, oriente; ዐረብ, ocidente, p.69/PDF121; መንገለ ፡ ባሕር, para o lado do mar, literal, em 7:17.
+- ወይን: videira quando é a planta (7:1), vinho quando é a bebida (7:2, 7:5-6, 7:36).
+- ምጽዋት: caridade, 7:30; Leslau p.371/PDF423, almsgiving, alms, charity.
+- ቅኑየ ፡ ገብረ: servo submetido, 7:10.
+- ልሳን: língua; na geografia de 8:13-14 e 9:11-12 é a língua de mar, braço de mar; em 10:22-25, a língua falada.
+- ዕፃ, ዕፀው e ዑፃዌ: sorte, 8:11-12, 9:13-14, 10:30; Leslau ʿəḍā p.57/PDF109.
+- ደወል: região, 8:25; Leslau p.145/PDF197. ቍሩር: fria; ደደክ: gelada, 8:30, Leslau dadak p.123/PDF175; duas palavras, duas formas.
+- ረስዐ: agir impiamente [?], 8:3; Leslau rasʿa p.473/PDF525. Pecado continua reservado a ኀጢአት. ሰገል: presságios, 8:3, p.491/PDF543.
+- ሣህል: clemência, 10:3, distinta de ምሕረት, misericórdia.
+- መልአክ: chefe em 10:8, መልአከ ፡ መናፍስት; anjo nos demais lugares. Leslau malʾak p.303/PDF355 dá messenger, angel, governor, prince, chief.
+- Família kʷnn: ኵነኔ, julgamento, também em 7:21 [?], onde o sentido domínio fica em nota; ይኰንኑ, exercer poder, 10:11; መኰንን, governante, 10:32, 11:5 e 11:11. Leslau p.287/PDF339.
+- ሦጠ: transtornar, 10:24-25, objeto a fala e as línguas; derramar em 6:3. Leslau śoṭa p.521/PDF573: pour, spill, turn over, change.
+- ከዐወ: derramar, para o sangue (7:23-33) e para as águas do rio (8:12); espalhar em 10:22, ንክዐው ፡ ልሳናቲሆሙ. Leslau kaʿawa p.272/PDF324: pour, spill, spread, disperse.
+- ፀዋግ, ፀዋጋን e ይጸውጉ: cruel, cruéis, ser cruel, 7:29, 11:4 e 10:11; Leslau ḍwg p.153/PDF205.
+- ሰይጣን: Saytan (Satanás), 10:11. መስቴማ: Mastema, 10:8, 11:5, 11:11.
+- ግንፋል: tijolo; ፅቡር: barro; ስዝር: palmo; ምዕራፍ: estádio [?], 10:20-21. Leslau p.197/PDF249, p.546/PDF598 e p.523/PDF575.
+- ሀከክ: sedição, 10:30; Leslau hakaka p.216/PDF268.
+- ስብኮ e ስብከዋት: imagem fundida, imagens fundidas, Leslau p.484/PDF536; ግልፍ: imagem esculpida, p.190/PDF242; ጣዖት: ídolo; ምስል: figura. 11:4 e 11:16.
+- ንዋየ ፡ ሐቅል: armas, 11:2; literal instrumentos do campo; Leslau ḥaql p.239/PDF291.
+- ምናኔ: desprezo, 11:17; Leslau mannana p.350/PDF402.
+- ኤኖክ: Enok, 10:17, grafia distinta de ሄኖክ, Henok, na mesma frase, e de ኤኖኅ, Enoh, em 4:9. As três ficam como impressas.
+- እግዚኦ: Egzio, vocativo, em 10:8, como em 1:19.

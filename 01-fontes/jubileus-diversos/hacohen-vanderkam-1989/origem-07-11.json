@@ -1,0 +1,114 @@
+{
+  "data": "2026-12-08",
+  "autorizacoes": [
+    "F35",
+    "F36",
+    "F38"
+  ],
+  "fonte": "Ran HaCohen/Universidade de Tel Aviv, transcrição segundo VanderKam 1989",
+  "informacao": "https://www.tau.ac.il/~hacohen/Jubil/InformationVdK.html",
+  "condicoes": "Fonte declara fair use e anuência de VanderKam; não licença aberta geral; aparato extenso omitido. Somente texto etíope no TXT derivado.",
+  "extracao": "Entidades HTML decodificadas, marcas removidas; cada versículo é o número seguido do trecho etíope contínuo. O mesmo procedimento reproduz byte a byte os TXT já recebidos dos capítulos 5 e 6.",
+  "capitulos": [
+    {
+      "capitulo": 7,
+      "versiculos_distintos": 39,
+      "registros_recebidos": 39,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%207.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-07.html",
+          "bytes": 59819,
+          "sha256": "0b10937b59d566798e2326f581c0e8f8ef3dc29aec9e9bd743e3f4b4bf43f216"
+        },
+        {
+          "arquivo": "jubileus-07-geez.txt",
+          "bytes": 12367,
+          "sha256": "916800380be7117515219097648daba4d6755ec9c768a34a8a74daa6754008b4"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar."
+    },
+    {
+      "capitulo": 8,
+      "versiculos_distintos": 30,
+      "registros_recebidos": 30,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%208.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-08.html",
+          "bytes": 55888,
+          "sha256": "4241c6b0fb5b9854667faf1d1428489a8a7d636aad19162e9fd6d8447647ceb8"
+        },
+        {
+          "arquivo": "jubileus-08-geez.txt",
+          "bytes": 11445,
+          "sha256": "9dee22f5bda68e4469d9bc0b447d5fca78d20c0643d6aad721db6e12b7d12fab"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar."
+    },
+    {
+      "capitulo": 9,
+      "versiculos_distintos": 15,
+      "registros_recebidos": 15,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%209.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-09.html",
+          "bytes": 24450,
+          "sha256": "18e4042d98fe387e910b3173a67bd44eb5bfe4414a27b8c70f27bbe63841e99e"
+        },
+        {
+          "arquivo": "jubileus-09-geez.txt",
+          "bytes": 5002,
+          "sha256": "810a34b85a0cd86fc9bab37fc93cc01f138032dc582ea122b4aff81df4f60bfc"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar."
+    },
+    {
+      "capitulo": 10,
+      "versiculos_distintos": 36,
+      "registros_recebidos": 36,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2010.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-10.html",
+          "bytes": 56011,
+          "sha256": "022a529ec9f6aff6b7d8f85f44ecdd45221747ff0b35a3f9ed0b23cd0585b5f2"
+        },
+        {
+          "arquivo": "jubileus-10-geez.txt",
+          "bytes": 11487,
+          "sha256": "73d407879a515a59534a2559cc44faeffe387f93b0dc722561495a4315244349"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar."
+    },
+    {
+      "capitulo": 11,
+      "versiculos_distintos": 24,
+      "registros_recebidos": 24,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2011.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-11.html",
+          "bytes": 42843,
+          "sha256": "beafca852b7c7ecfea604b9527475a3e706c06a75a1ee028787b64bb1677fcf0"
+        },
+        {
+          "arquivo": "jubileus-11-geez.txt",
+          "bytes": 8619,
+          "sha256": "2b90e56d723f1ddbf9fec92e80ee9f53d60ff3dc675a6c51112f69275baebd20"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar."
+    }
+  ]
+}
