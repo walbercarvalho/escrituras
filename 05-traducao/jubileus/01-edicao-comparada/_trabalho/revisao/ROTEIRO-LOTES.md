@@ -13,7 +13,9 @@ Cada leitor recebe uma tarefa: **A** (releitura de UM capítulo, palavra por pal
 - `J/_trabalho/revisao/triagem-AA-BB.md`: triagem por script (palavras pequenas do ge’ez sem par aparente no português). Serve só como ordem de atenção: ela erra para mais e para menos. Leia todas as unidades.
 - `GLOSSARIO.md` (raiz): formas fixadas. Procure pela grafia ge’ez, não pela palavra portuguesa. Leia as seções "Jubileus: revisão da coerência dos termos, 09/12/2026" e "Jubileus: revisão do lote 1-5, 09/12/2026" e "Jubileus: revisão dos lotes 6-10 e 11-15, 09/12/2026". Não proponha voltar atrás no que elas fixaram. Os "pontos levantados e não decididos" do fim da seção do lote 1-5 (ካልእ, ኰነነ, ነገር/ነገረ, ordenado, estacte, profanar) ficam como estão: não proponha troca; se achar ocorrência relevante, registre como achado sem troca.
 - `LICOES.md` (raiz): L083, L084, L085 e L088, resumidas abaixo, e L089 (para a tarefa C: marca posta por verbete não localizado costuma fechar quando se procura a raiz sem prefixos e sufixos e com as letras fracas ወ, የ, አ dentro dela).
-- Exemplos dos lotes 6-10 e 11-15: `J/_trabalho/revisao/lote-06-10/RELATORIO.md` e `lote-11-15/RELATORIO.md`.
+- Exemplos dos lotes 6-10, 11-15, 16-20 e 21-25: `J/_trabalho/revisao/lote-NN-NN/RELATORIO.md`.
+- L090 (frente A): termo fixado no glossário se procura pela raiz com todas as grafias da letra (ሠ/ሤ/ሥ, ጸ/ፀ); arrancar por ሠረወ escapou em 20:4, 24:31 e 24:33. Nota que afirma a leitura do impresso não dispensa reabrir a imagem.
+- Conferência da sessão principal: `contar_e.py CAP...` aponta versículos com menos e que ወ conjunção; só sinal (números e ወ da raiz dão falso alarme).
 - `REVISAO-PENDENTE.md` (raiz): as dúvidas [?] registradas por capítulo.
 - Exemplo de propostas boas e de recusas: `J/_trabalho/revisao/lote-01-05/RELATORIO.md` e `J/_trabalho/revisao/lote-01-05/aceitas.json` (chave `recusadas`, com o motivo).
 

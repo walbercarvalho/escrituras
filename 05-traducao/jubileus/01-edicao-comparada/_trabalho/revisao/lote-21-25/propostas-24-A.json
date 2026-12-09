@@ -1,0 +1,178 @@
+[
+ {
+  "unidade": "24:1",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "Kebron, foi e habitou",
+  "novo": "Kebron, e foi e habitou",
+  "motivo": "F51: ወሖረ tem o seu e; o ge’ez tem ወተንሥአ ... ወሖረ ወኀደረ, três verbos, cada um com ወ.",
+  "evidencia": "ወተንሥአ ፡ እምኬብሮን ፡ ወሖረ ፡ ወኀደረ; CSCO510 p.132/PDF149 linhas 9-11, imagem aberta; aparato p.132/PDF149 sem lema que retire o ወ",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "24:1",
+  "frente": "A",
+  "tipo": "colchetes",
+  "campo": "portugues",
+  "antigo": "e ele levantou-se",
+  "novo": "e [ele] levantou-se",
+  "motivo": "ወተንሥአ não traz pronome; o ele foi acrescentado para firmar o sujeito (Yeshaq, não Egziabher) e tem de estar entre colchetes (regra 5; o projeto já usa [ele]).",
+  "evidencia": "ወተንሥአ ፡ እምኬብሮን; CSCO510 p.132/PDF149 linha 10, imagem aberta",
+  "confianca": "média"
+ },
+ {
+  "unidade": "24:4",
+  "frente": "A",
+  "tipo": "colchetes",
+  "campo": "portugues",
+  "antigo": "Dei-ta",
+  "novo": "Dei-te",
+  "motivo": "ወሀብኩከ traz só o sufixo ከ (te); o objeto dado não está no texto. Dei-ta mete um pronome (a) que o ge’ez não tem e que não está entre colchetes. Sem acréscimo: Dei-te. Se Walber preferir deixar o objeto claro, a saída é [-a] entre colchetes, mas fica pesada.",
+  "evidencia": "ወይቤሎ ፡ ለያዕቆብ ፡ ወሀብኩከ; CSCO510 p.133/PDF150 linha 4, imagem aberta",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "24:4",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "ወሀብኩከ: dei-ta, perfeito",
+  "novo": "ወሀብኩከ: dei-te, perfeito; o objeto dado (a primazia) não está dito no ge’ez",
+  "motivo": "Acompanha a troca do português em 24:4.",
+  "evidencia": "idem 24:4 (portugues)",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "24:7",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "e Esaw foi rebaixado",
+  "novo": "e Esaw, porém, foi rebaixado",
+  "motivo": "ወዔሳውሰ traz a partícula -ሰ, vertida porém no resto do livro (GLOSSARIO, revisão 6-15: ሴምሰ 8:30, ያፌትሰ 10:35, 15:32). A análise marcava o ሰ ([ele]) e o português o perdeu (L084).",
+  "evidencia": "ወዔሳውሰ ፡ ተትሕተ ፡ እምዕበዩ; CSCO510 p.133/PDF150 linha 9, imagem aberta; análise 24:7 (e Esaw, [ele])",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "24:8",
+  "frente": "A",
+  "tipo": "colchetes",
+  "campo": "portugues",
+  "antigo": "veio para descer",
+  "novo": "veio [para] descer",
+  "motivo": "ይረድ é imperfeito sem conjunção (ወመጽአ ይስሐቅ ይረድ ግብጽ); o para não é palavra do ge’ez. A análise já o punha entre colchetes ([para]); o português perdeu os colchetes (L084; regra 5).",
+  "evidencia": "ወመጽአ ፡ ይስሐቅ ፡ ይረድ ፡ ግብጽ; CSCO510 p.133/PDF150 linha 10, imagem aberta; análise 24:8",
+  "confianca": "média"
+ },
+ {
+  "unidade": "24:11",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": ", os meus mandamentos, as minhas leis, a minha ordenação e a minha aliança",
+  "novo": " e os meus mandamentos e as minhas leis e a minha ordenação e a minha aliança",
+  "motivo": "F51: ወትእዛዛትየ ፡ ወሕገጊየ ፡ ወሥርዓትየ ፡ ወኪዳንየ, os quatro membros têm ወ; só o último tinha e. Lista em polissíndeto, como nas propostas aceitas de 11:2 e 11:4.",
+  "evidencia": "ወዐቀበ ፡ ዑቃቤየ ፡ ወትእዛዛትየ ፡ ወሕገጊየ ፡ ወሥርዓትየ ፡ ወኪዳንየ; CSCO510 p.134/PDF151 linhas 4-5 (numeração da margem), imagem aberta; aparato p.134/PDF151 sem lema que retire os ወ",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "24:13",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "ou a qualquer coisa sua",
+  "novo": "e a tudo o que [é] dele",
+  "motivo": "ወለኵሉ ዘዚአሁ: o ወ é e, não ou; e ኵሉ ዘዚአሁ é a mesma expressão que no começo do versículo (tudo o que [era] dele), que o português vertia de outro modo. A nota N13 já diz tudo o que é dele. [é] entre colchetes: cópula não escrita.",
+  "evidencia": "ኵሉ ፡ ሰብእ ፡ ዘይለክፎ ፡ ወለኵሉ ፡ ዘዚአሁ; CSCO510 p.134/PDF151 linha 7, imagem aberta",
+  "confianca": "média"
+ },
+ {
+  "unidade": "24:14",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "bois, ovelhas, camelos e jumentos",
+  "novo": "bois e ovelhas e camelos e jumentos",
+  "motivo": "F51: አልህምት ፡ ወአባግዕ ፡ ወአግማል ፡ ወአእዱግ, três ወ de lista; só o último tinha e.",
+  "evidencia": "CSCO510 p.134/PDF151 linhas 8-9, imagem aberta; aparato sem lema que retire os ወ",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "24:14",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "e teve muitos bens",
+  "novo": "e houve para ele muitos bens",
+  "motivo": "L083: ወኮነ ሎቱ ጥሪት ብዙኅ traz o dativo ሎቱ; o livro verte ኮነ ሎቱ literalmente em 6:24 (houvesse para ele) e 41:25 (houve para ele perdão). Teve apaga o ሎቱ. Proposta de estilo literal: Walber pode preferir manter teve, que é português corrente.",
+  "evidencia": "ወኮነ ፡ ሎቱ ፡ ጥሪት ፡ ብዙኅ; CSCO510 p.134/PDF151 linha 8, imagem aberta",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "24:28",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "ao escárnio, à maldição, à ira e à cólera",
+  "novo": "ao escárnio e à maldição e à ira e à cólera",
+  "motivo": "F51: ለዝንጓጔ ፡ ወለመርገም ፡ ወለመዓት ፡ ወቍጥዓ, ወ antes de maldição, de ira e de cólera; só o último tinha e. A preposição repetida já está.",
+  "evidencia": "CSCO510 p.137/PDF154 linhas 2-3, imagem aberta; aparato p.137/PDF154 sem lema que retire os ወ",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "24:30",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "para a perdição, para a extirpação e para a remoção da terra",
+  "novo": "para a perdição e para a extirpação e para a remoção da terra",
+  "motivo": "F51: ለሐጕል ፡ ወለሥራዌ ፡ ወለሰስሎ, dois ወ; só o último tinha e.",
+  "evidencia": "CSCO510 p.137/PDF154 linhas 8-9, imagem aberta",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "24:31",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "dali o arrancará",
+  "novo": "dali o extirpará",
+  "motivo": "GLOSSARIO (revisão da coerência dos termos): ሠረወ = extirpar; arrancar saiu de 21:22 a 41:27. ይሤሮ é ሠረወ, como a análise diz; em 24:29 (ይሠርዎሙ) e 24:30 (ሥራዌ) já é extirpar. A troca ficou de fora por causa da grafia ሤ. Em ይትመላሕ (ተመልሐ) arrancado continua, outra raiz, no mesmo versículo.",
+  "evidencia": "እምህየ ፡ ይሤሮ; CSCO510 p.137/PDF154 linha 13, imagem aberta; Leslau śarrawa p.535/PDF587 col. b, imagem aberta (extirpate, eradicate, root out)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "24:31",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "ይሤሮ: o arrancará",
+  "novo": "ይሤሮ: o extirpará",
+  "motivo": "Acompanha a troca do português em 24:31.",
+  "evidencia": "idem",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "24:33",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "para arrancá-lo da terra",
+  "novo": "para extirpá-lo da terra",
+  "motivo": "ሠረወ = extirpar (GLOSSARIO); ከመ ፡ ይሠሮ é a mesma forma de 24:31, na grafia com ሠ.",
+  "evidencia": "ከመ ፡ ይሠሮ ፡ እምድር; CSCO510 p.138/PDF155 linha 6, imagem aberta; Leslau p.535/PDF587",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "24:16",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Achado sem troca. ደፈንዎ e ወመልእዎ (24:16, e ደፈንዎ em 24:18) trazem o sufixo -ዎ, de terceira pessoa masculino singular, e o português põe -nos (plural). O antecedente é ኵሎ ፡ ዐዘቃተ (todo, concordância no singular), o que pode justificar o plural; em 24:18 o mesmo texto usa ወጸውዖን (-ን, feminino plural) para os mesmos poços, e o português traduz -ዎ e -ን de modo diferente por isso. Fica como está; registrado para Walber.",
+  "evidencia": "ደፈንዎ ፡ ... ወመልእዎ; CSCO510 p.134/PDF151 linhas 12-14 e p.135/PDF152 linhas 1 e 5-6, imagem aberta",
+  "confianca": "baixa"
+ }
+]

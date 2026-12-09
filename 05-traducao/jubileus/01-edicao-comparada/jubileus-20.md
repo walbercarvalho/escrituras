@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወበአርብዓ ፡ ወክልኤቱ ፡ ኢዮቤልዉ ፡ በዓመት ፡ ቀዳሚ ፡ ዘሱባዔ ፡ ሳብዕ ፡ ጸውዐ ፡ አብርሃም ፡ ይስማዔልሃ ፡ ወዐሠርተ ፡ ወክልኤተ ፡ ደቂቆ ፡ ወይስሐቅሃ ፡ ወክልኤሆሙ ፡ ደቂቆ ፡ ወስድስተ ፡ ደቂቀ ፡ ኬጡራ ፡ ወውሉዶሙ ፡
 
-E no quadragésimo segundo jubileu, no primeiro ano da sétima semana, Abreham chamou Yesmael e os seus doze filhos, Yeshaq e os seus dois filhos, e os seis filhos de Ketura e os filhos deles.
+E no quadragésimo segundo jubileu, no primeiro ano da sétima semana, Abreham chamou Yesmael e os seus doze filhos, e Yeshaq e os seus dois filhos, e os seis filhos de Ketura e os filhos deles.
 
 [Nota J20-N01](#j20-n01)
 
@@ -35,7 +35,7 @@ que circuncidassem os seus filhos segundo a aliança que [Egziabher] pactuou com
 
 ወእመ ፡ ዘመወት ፡ ለክሙ ፡ ኵላ ፡ ብእሲት ፡ ወእመኒ ፡ ወለት ፡ አውዕይዋ ፡ በእሳት ፡ ወኢይዘምዋ ፡ ድኅረ ፡ አዕይንቲሆን ፡ ወልቦንሂ ፡ ከመ ፡ ይንሥኡ ፡ ሎሙ ፡ ብእሲተ ፡ እምነ ፡ አዋልደ ፡ ከናአን ፡ እስመ ፡ ይሤሮ ፡ ዘርአ ፡ ከናአን ፡ እምድር ።
 
-E se alguma mulher ou moça dentre vós fornicar, queimai-a no fogo; e não forniquem atrás dos olhos delas e do coração delas[?], para tomarem para si mulher dentre as filhas de Kanaan, pois a descendência de Kanaan será arrancada da terra.
+E se alguma mulher ou moça dentre vós fornicar, queimai-a no fogo; e não forniquem atrás dos olhos delas e também do coração delas[?], para tomarem para si mulher dentre as filhas de Kanaan, pois a descendência de Kanaan será extirpada da terra.
 
 [Nota J20-N04](#j20-n04)
 
@@ -43,7 +43,7 @@ E se alguma mulher ou moça dentre vós fornicar, queimai-a no fogo; e não forn
 
 ወነገሮሙ ፡ ኵነኔሆሙ ፡ ለረዐይት ፡ ወኵነኔ ፡ ሰዶም ፡ ከመ ፡ ተኰነኑ ፡ በእንተ ፡ እከዮሙ ፡ በእንተ ፡ ዝሙት ፡ ወርኵስ ፡ ወሙስና ፡ በበይናቲሆሙ ፡ በዝሙት ፡ ሞቱ ።
 
-E contou-lhes o julgamento dos gigantes e o julgamento de Sadom, como foram julgados por causa da sua maldade, por causa da fornicação, da impureza e da corrupção entre eles: em fornicação morreram.
+E contou-lhes o julgamento dos gigantes e o julgamento de Sadom, como foram julgados por causa da sua maldade, por causa da fornicação e da impureza e da corrupção entre eles: em fornicação morreram.
 
 [Nota J20-N05](#j20-n05)
 
@@ -67,7 +67,7 @@ Eu vos dou testemunho, meus filhos: amai o Amlak do céu e apegai-vos a todo o s
 
 ወአማልክተ ፡ ስብኮ ፡ ኢትግበሩ ፡ ለክሙ ፡ ወግልፈዋተ ፡ እስመ ፡ ከንቱ ፡ ውእቱ ። ወኢምንተኒ ፡ መንፈስ ፡ አልቦሙ ፡ እስመ ፡ ግብረ ፡ እደው ፡ እሙንቱ ፡ ወኵሎሙ ፡ እለ ፡ ይትዌከሉ ፡ ቦሙ ፡ ወኢበምንትኒ ፡ ኵሎሙ ፡ ተወከሉ ፡ ኢታምልክዎሙ ፡ ወኢትስግዱ ፡ ሎሙ ፡
 
-E não façais para vós deuses de metal fundido nem imagens esculpidas, pois isso [é] vão, e não têm espírito algum, pois são obra de mãos; e todos os que confiam neles, em coisa alguma todos confiaram. Não os adoreis nem vos prostreis diante deles.
+E não façais para vós deuses de metal fundido nem imagens esculpidas, pois isso [é] vão, e não têm espírito algum, pois são obra de mãos; e todos os que confiam neles, e em coisa alguma todos confiaram. Não os adoreis nem vos prostreis diante deles.
 
 [Nota J20-N08](#j20-n08)
 
@@ -75,7 +75,7 @@ E não façais para vós deuses de metal fundido nem imagens esculpidas, pois is
 
 አላ ፡ አምልኩ ፡ አምላከ ፡ ልዑለ ፡ ወስግዱ ፡ ሎቱ ፡ ወትረ ፡ ወተሰፈዉ ፡ ገጸ ፡ ዚአሁ ፡ በኵሉ ፡ ጊዜ ፡ ወግብሩ ፡ ጽድቀ ፡ ወርትዐ ፡ በቅድሜሁ ፡ ከመ ፡ ይፍተው ፡ ላዕሌክሙ ፡ ወየሀብክሙ ፡ ምሕረቶ ፡ ወያውርድ ፡ ለክሙ ፡ ዝናመ ፡ ነግህ ፡ ወሰርክ ። ወይባርክ ፡ ኵሎ ፡ ተግባረክሙ ፡ ኵሎ ፡ ዘተገበርክሙ ፡ በዲበ ፡ ምድር ፡ ወይባርክ ፡ እክለከ ፡ ወማየከ ፡ ወይባርክ ፡ ዘርአ ፡ ከርሥከ ፡ ወዘርአ ፡ ምድርከ ፡ ወመራዕየ ፡ አልህምቲከ ። ወመራዕየ ፡ አባግዒከ ፡
 
-Mas adorai o Amlak Altíssimo e prostrai-vos diante dele sempre, e esperai a face dele em todo tempo, e praticai justiça e retidão diante dele, para que se agrade de vós, vos dê a sua misericórdia e faça descer para vós a chuva da manhã e da tarde; e abençoe todas as vossas obras, tudo o que fizestes sobre a terra; e abençoe o teu pão e a tua água, e abençoe a descendência do teu ventre e a semente da tua terra, e os rebanhos dos teus bois e os rebanhos das tuas ovelhas.
+Mas adorai o Amlak Altíssimo e prostrai-vos diante dele sempre, e esperai a face dele em todo tempo, e praticai justiça e retidão diante dele, para que se agrade de vós, e vos dê a sua misericórdia e faça descer para vós a chuva da manhã e da tarde; e abençoe todas as vossas obras, tudo o que fizestes sobre a terra; e abençoe o teu pão e a tua água, e abençoe a descendência do teu ventre e a semente da tua terra, e os rebanhos dos teus bois e os rebanhos das tuas ovelhas.
 
 [Nota J20-N09](#j20-n09)
 
@@ -91,7 +91,7 @@ E serás para bênção sobre a terra, e todas as nações da terra vos desejar�
 
 ወወሀቦ ፡ ለይስማዔል ፡ ወለውሉዱ ፡ ወለውሉደ ፡ ኬጡራ ፡ ሀብተ ፡ ወፈነዎሙ ፡ እምይስሐቅ ፡ ወልዱ ፡ ወኵሎ ፡ ወሀቦ ፡ ለይስሐቅ ፡ ወልዱ ፡
 
-E deu dádivas a Yesmael, aos filhos dele e aos filhos de Ketura, e os enviou para longe de Yeshaq, seu filho; e deu tudo a Yeshaq, seu filho.
+E deu dádivas a Yesmael e aos filhos dele e aos filhos de Ketura, e os enviou para longe de Yeshaq, seu filho; e deu tudo a Yeshaq, seu filho.
 
 [Nota J20-N11](#j20-n11)
 
@@ -99,7 +99,7 @@ E deu dádivas a Yesmael, aos filhos dele e aos filhos de Ketura, e os enviou pa
 
 ወሖረ ፡ ይስማዔል ፡ ወውሉዱ ፡ ወውሉደ ፡ ኬጡራ ፡ ወውሉዶሙ ፡ ኅቡረ ፡ ወኀደሩ ፡ እምፋርሞን ፡ እስከ ፡ ምብዋአ ፡ ባቢሎን ፡ ውስተ ፡ ኵሉ ፡ ምድር ፡ እንተ ፡ ገጸ ፡ ጽባሕ ፡ አንጻረ ፡ ገዳም ።
 
-E Yesmael e os seus filhos, os filhos de Ketura e os filhos deles foram juntos e habitaram desde Farmon até a entrada de Babilon, em toda a terra que [está] para o lado do oriente, defronte do deserto.
+E Yesmael e os seus filhos e os filhos de Ketura e os filhos deles foram juntos e habitaram desde Farmon até a entrada de Babilon, em toda a terra que [está] para o lado do oriente, defronte do deserto.
 
 [Nota J20-N12](#j20-n12)
 
@@ -123,7 +123,7 @@ CSCO510 p.111-114/PDF128-131, 20:1. CSCO511 p.115/PDF152: o primeiro ano da sét
 
 ### J20-N02: Em toda guerra
 
-CSCO510 p.111-114/PDF128-131, 20:2. ፀብእ: guerra (Leslau ṣabʾ p.544/PDF596: warfare, battle). ቢጾ: o seu próximo (Leslau biṣ p.116/PDF168: companion, neighbor). ዲበ ፡ አሐዱ ፡ አሐዱ ፡ ላዕሌሆሙ: contra cada um contra eles, frase elíptica; o suprimento fica mínimo e entre colchetes. O segundo አሐዱ foi restituído contra o impresso. CSCO511 p.115-116/PDF152-153 lê o trecho em sentido militar; Charles emendou guerra para homens, e VanderKam recusa. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ዲበ ፡ አሐዱ ፡ ላዕሌሆሙ, impresso ዲበ ፡ አሐዱ ፡ አሐዱ ፡ ላዕሌሆሙ; CSCO510 p.111/PDF128, linha 9, ampliação; sem variante no aparato. Palavra pulada: cada um, distributivo, como na linha 8.
+CSCO510 p.111-114/PDF128-131, 20:2. ፀብእ: guerra (Leslau ṣabʾ p.544/PDF596: warfare, battle). ቢጾ: o seu próximo (Leslau biṣ p.116/PDF168: companion, neighbor). ዲበ ፡ አሐዱ ፡ አሐዱ ፡ ላዕሌሆሙ: contra cada um contra eles, frase elíptica; o suprimento fica mínimo e entre colchetes. Aparato do CSCO510 p.111/PDF128: ዲበ] om. 12 35 38 58; ለለ 44; ላዕሌሆሙ] እምኔሆሙ 44; + ዲበ ፡ ፩፩ 35 58. A leitura adotada é a de Dillmann (1851), citada no CSCO511 p.115/PDF152 (gegen jeden, der gegen sie sei), e a de VanderKam, CSCO511 p.116/PDF153 (against each one (who was) against them). O segundo አሐዱ foi restituído contra o impresso. CSCO511 p.115-116/PDF152-153 lê o trecho em sentido militar; Charles emendou guerra para homens, e VanderKam recusa. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ዲበ ፡ አሐዱ ፡ ላዕሌሆሙ, impresso ዲበ ፡ አሐዱ ፡ አሐዱ ፡ ላዕሌሆሙ; CSCO510 p.111/PDF128, linha 9, ampliação; sem variante no aparato. Palavra pulada: cada um, distributivo, como na linha 8.
 
 <a id="j20-n03"></a>
 
@@ -135,7 +135,7 @@ CSCO510 p.111-114/PDF128-131, 20:3. ተዐደወ: ultrapassar, desviar-se (Lesla
 
 ### J20-N04: Atrás dos olhos
 
-CSCO510 p.111-114/PDF128-131, 20:4. ወኢይዘምዋ ፡ ድኅረ ፡ አዕይንቲሆን ፡ ወልቦንሂ: duas leituras. CSCO511 p.116/PDF153 e Hartom: subjuntivo feminino plural, as mulheres não forniquem seguindo os seus olhos e o seu coração; Charles, Goldmann e Berger: masculino plural com objeto, não forniquem com ela. Fica [?]. አውዕይዋ: queimai-a (Leslau ʾawʿaya p.603/PDF655). ይሤሮ: será arrancada (Leslau śarrawa p.535/PDF587: extirpate, root out); forma ativa sem sujeito expresso. ከመ ፡ ይንሥኡ: para tomarem; CSCO511: os manuscritos mais antigos não têm a negação que outros acrescentam.
+CSCO510 p.111-114/PDF128-131, 20:4. ወኢይዘምዋ ፡ ድኅረ ፡ አዕይንቲሆን ፡ ወልቦንሂ: duas leituras. CSCO511 p.116/PDF153 e Hartom: subjuntivo feminino plural, as mulheres não forniquem seguindo os seus olhos e o seu coração; Charles, Goldmann e Berger: masculino plural com objeto, não forniquem com ela. Fica [?]. Aparato do CSCO510 p.112/PDF129: ኢ (om. 42t) ይዘምዋ (-ሙ 38; ትዘምዋ 12)] ይኢዘምዋ 47; አዕይንቲሆን] -ቲሁ 9 38; -ቲሆሙ 12 44; ልቦን (ልብነ 9; ልቦሙ 12 21) ሂ (om. 20)] ልቦሙ ፡ ኢየሐሊ 38c. Os manuscritos divergem também no gênero dos sufixos (masculino em 12, 21 e 44). አውዕይዋ: queimai-a (Leslau ʾawʿaya p.603/PDF655). ይሤሮ: será extirpada (Leslau śarrawa p.535/PDF587: extirpate, root out); forma ativa sem sujeito expresso. ከመ ፡ ይንሥኡ: para tomarem; CSCO511: os manuscritos mais antigos não têm a negação que outros acrescentam.
 
 <a id="j20-n05"></a>
 
@@ -147,7 +147,7 @@ CSCO510 p.111-114/PDF128-131, 20:5. ረዐይት: gigantes (Leslau raʿāyi, pl.
 
 ### J20-N06: Jactância
 
-CSCO510 p.111-114/PDF128-131, 20:6. ትምክሕት: jactância, glória (Leslau təmkəḥt p.339/PDF391: glory, vainglory, boasting); em 19:17 a mesma palavra é glória. O primeiro português pôs escárnio, sentido que a palavra não tem; corrigido. CSCO511 p.117/PDF154 traduz hissing, emenda de Charles pelo latim sibilus e por Jr 29:18; a melhor leitura etíope é ትምክሕት. Fica [?]. ግማኔ: contaminação (Leslau gəmmāne p.194/PDF246: pollution, contamination). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.111-114/PDF128-131, 20:6. ትምክሕት: jactância, glória (Leslau təmkəḥt p.339/PDF391: glory, vainglory, boasting); em 19:17 a mesma palavra é glória. O primeiro português pôs escárnio, sentido que a palavra não tem; corrigido. CSCO511 p.117/PDF154 traduz hissing, emenda de Charles pelo latim sibilus e por Jr 29:18; a melhor leitura etíope é ትምክሕት. Aparato do CSCO510 p.112/PDF129: ትምክሕት] ትእምክት 9; ትምክእት 12 20 21 39 58; ትምእክት 17. O CSCO511 p.117/PDF154 registra, com Berger, que ትምክእት, bem atestada, quer dizer ameaça. Leslau təmkəḥt p.339/PDF391, col. b: glory, vainglory, glorification, boasting, insolence, impudence. Fica [?]. ግማኔ: contaminação (Leslau gəmmāne p.194/PDF246: pollution, contamination). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j20-n07"></a>
 
@@ -159,7 +159,7 @@ CSCO510 p.111-114/PDF128-131, 20:7. ተፀመዱ: apegai-vos (Leslau taḍamda p
 
 ### J20-N08: Todos confiaram
 
-CSCO510 p.111-114/PDF128-131, 20:8. O segundo ኵሎሙ volta ao texto: e todos os que confiam neles, em coisa alguma todos confiaram. CSCO511 p.118/PDF155: o latim não tem essa palavra e Charles a omitiu. ስብኮ e ግልፈዋት: imagens fundidas e esculpidas, como em 11:4. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.111-114/PDF128-131, 20:8. O segundo ኵሎሙ volta ao texto: e todos os que confiam neles, e em coisa alguma todos confiaram. CSCO511 p.118/PDF155: o latim não tem essa palavra e Charles a omitiu. ስብኮ e ግልፈዋት: imagens fundidas e esculpidas, como em 11:4. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j20-n09"></a>
 

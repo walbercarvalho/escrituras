@@ -1,0 +1,112 @@
+[
+ {
+  "unidade": "20:1",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "filhos, Yeshaq",
+  "novo": "filhos, e Yeshaq",
+  "motivo": "O ወ de ወይስሐቅሃ não tem o seu e; os outros ወ do versículo estão vertidos.",
+  "evidencia": "ወይስሐቅሃ ፡ ወክልኤሆሙ; CSCO510 p.111/PDF128 linha 5, aberta em imagem; sem variante no aparato para esse ወ",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "20:4",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "será arrancada da terra",
+  "novo": "será extirpada da terra",
+  "motivo": "ሠረወ é extirpar no livro (GLOSSARIO, revisão da coerência dos termos; 6:12, 10:30, 15, 16, 21, 22); este versículo ficou fora da varredura.",
+  "evidencia": "ይሤሮ ፡ ዘርአ ፡ ከናአን; Leslau śarrawa p.535/PDF587 (extirpate, eradicate, root out), conforme GLOSSARIO, não reaberto nesta tarefa; CSCO510 p.112/PDF129 linhas 1-2",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "20:4",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "nota",
+  "antigo": "ይሤሮ: será arrancada (Leslau",
+  "novo": "ይሤሮ: será extirpada (Leslau",
+  "motivo": "Acompanha o português: o verbo é o mesmo da coerência dos termos.",
+  "evidencia": "nota J20-N04",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "20:4",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "e do coração delas",
+  "novo": "e também do coração delas",
+  "motivo": "ልቦንሂ: o -ሂ (também) não está vertido; a análise não o registra. Mexe só fora da marca [?].",
+  "evidencia": "ወልቦንሂ; CSCO510 p.112/PDF129 linha 1; aparato: ሂ (om. 20) variante só do ms. 20. Sentido de -ሂ não conferido em dicionário nesta tarefa",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "20:5",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "da fornicação, da impureza",
+  "novo": "da fornicação e da impureza",
+  "motivo": "ዝሙት ወርኵስ ወሙስና tem dois ወ; o português só tinha um e (F51).",
+  "evidencia": "በእንተ ፡ ዝሙት ፡ ወርኵስ ፡ ወሙስና; CSCO510 p.112/PDF129 linhas 3-4",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "20:8",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "neles, em coisa alguma",
+  "novo": "neles, e em coisa alguma",
+  "motivo": "O ወ de ወኢበምንትኒ não está vertido.",
+  "evidencia": "ወኵሎሙ ፡ እለ ፡ ይትዌከሉ ፡ ቦሙ ፡ ወኢበምንትኒ; CSCO510 p.112/PDF129 linhas 14-15; aparato: ወ(ኢበምንትኒ)—ተወከሉ om. só no ms. 38, o texto-base tem o ወ",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "20:8",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "nota",
+  "antigo": "confiam neles, em coisa alguma",
+  "novo": "confiam neles, e em coisa alguma",
+  "motivo": "A nota cita o português do versículo; acompanha a troca anterior.",
+  "evidencia": "nota J20-N08",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "20:9",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "se agrade de vós, vos dê",
+  "novo": "se agrade de vós, e vos dê",
+  "motivo": "O ወ de ወየሀብክሙ não está vertido; ወያውርድ logo depois tem o seu e.",
+  "evidencia": "ወየሀብክሙ ፡ ምሕረቶ; CSCO510 p.113/PDF130 linha 4, aberta em imagem",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "20:11",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "a Yesmael, aos filhos dele e aos",
+  "novo": "a Yesmael e aos filhos dele e aos",
+  "motivo": "O ወ de ወለውሉዱ não está vertido; a preposição repetida já está (ለ...ወለ..., L083).",
+  "evidencia": "ወወሀቦ ፡ ለይስማዔል ፡ ወለውሉዱ ፡ ወለውሉደ ፡ ኬጡራ; CSCO510 p.113/PDF130 linhas 11-12",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "20:12",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "os seus filhos, os filhos de Ketura e",
+  "novo": "os seus filhos e os filhos de Ketura e",
+  "motivo": "O ወ de ወውሉደ ፡ ኬጡራ não está vertido.",
+  "evidencia": "ወሖረ ፡ ይስማዔል ፡ ወውሉዱ ፡ ወውሉደ ፡ ኬጡራ ፡ ወውሉዶሙ; CSCO510 p.113/PDF130 linhas 13-14",
+  "confianca": "alta"
+ }
+]

@@ -1,0 +1,178 @@
+[
+ {
+  "unidade": "21:8",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "sobre as coxas[?],",
+  "novo": "sobre as coxas,",
+  "motivo": "O Leslau dá para manqəʿt, plural manāqəʿ (a forma do texto), thigh, thighbone, e o CSCO511 lê upper thighs. A diferença com os lombos de Lv 3 é do hebraico, não do ge’ez.",
+  "evidencia": "መናቅዕ; Leslau naqʿa p.399/PDF451 col. a: manqəʿt (pl. manāqəʿ) ... (D) articulation, heel, ankle, ... thigh, thighbone; CSCO511 p.122/PDF159 linha 4: upper thighs; CSCO510 p.115/PDF132 linhas 9-10 e aparato (መናቅዕ]ምቅናእ 21)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "21:8",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "Fica coxas[?]; CSCO511 p.122/PDF159 lê upper thighs, e Lv 3:14-17 tem os lombos.",
+  "novo": "O verbete registra o plural manāqəʿ, a forma do texto, e o CSCO511 p.122/PDF159 lê upper thighs; fica coxas. Lv 3:14-17 tem os lombos; a diferença fica nesta nota. Marca [?] de coxas retirada na revisão F49.",
+  "motivo": "Nota acompanha o português sem a marca.",
+  "evidencia": "Leslau p.399/PDF451; CSCO511 p.122/PDF159",
+  "confianca": "média"
+ },
+ {
+  "unidade": "21:8",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "envolto[?]: o sentido da palavra é certo (enveloped, rolled up), mas o próprio CSCO511 julga o etíope um erro de tradução do grego (περιαιρέω/περιειλέω) e o latim superior (separa, יסירנה de Lv 3:10). Dúvida de texto, não de dicionário; a nota já diz isso.",
+  "evidencia": "ጥብሉለ; CSCO510 p.115/PDF132 linha 10 e aparato (ጥብሉለ]-ሉል 21 38 58); CSCO511 p.122/PDF159 nota remove; Leslau ṭablala p.586/PDF638 vem da nota antiga, não reaberto",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "21:10",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "e não se diga mais[?].",
+  "novo": "e não se diga mais.",
+  "motivo": "O Leslau dá ao passivo tabəhla be spoken, be said, be mentioned, be named, e registra ʾi-verbo ʾənka como no longer, no more: a construção do texto. O sentido command, de que vem o commanded do CSCO511, só aparece no ativo.",
+  "evidencia": "ወኢይትበሀል ፡ እንከ; Leslau bəhla p.89/PDF141 col. b; Leslau ʾənka p.29/PDF81 col. b (ʾi-verb ʾənka 'no longer, no more'); CSCO510 p.116/PDF133 linha 2 e aparato (ይትበሀል]ትብላዕ 38; ይትበላዕ 58); CSCO511 p.123/PDF160",
+  "confianca": "média"
+ },
+ {
+  "unidade": "21:10",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "ወኢይትበሀል ፡ እንከ: e não se diga mais[?]; o complemento [aceita] do primeiro português foi retirado.",
+  "novo": "ወኢይትበሀል ፡ እንከ: e não se diga mais; o complemento [aceita] do primeiro português foi retirado. Leslau bəhla p.89/PDF141: tabəhla, passivo, be spoken, be said, be mentioned, be named; command só no ativo. Leslau ʾənka p.29/PDF81: ʾi-verbo ʾənka, no longer, no more. Marca [?] retirada na revisão F49.",
+  "motivo": "Nota com os dois verbetes que sustentam o português.",
+  "evidencia": "Leslau p.89/PDF141; p.29/PDF81",
+  "confianca": "média"
+ },
+ {
+  "unidade": "21:12",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "satarobilon[?],",
+  "novo": "satarobilon,",
+  "motivo": "O verbete identifica a palavra: saṭrobilon, pine, do grego strobilos, com a variante saṭarabelon ሰጠረቢሎን. A transliteração fica para não repetir pinheiro, como em 13:6 balan.",
+  "evidencia": "ሰጠሮቢሎን; Leslau p.519/PDF571 col. b; CSCO510 p.116/PDF133 linha 9; CSCO511 p.123/PDF160 (fir, transcrição de στρόβιλος)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "21:12",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "ሰጠሮቢሎን, satarobilon[?] (saṭrobilon p.519/PDF571: pine, do grego strobilos; o CSCO511 lê fir; fica transliterado porque pinheiro já traduz ጲጢን)",
+  "novo": "ሰጠሮቢሎን, satarobilon (saṭrobilon p.519/PDF571: pine, do grego strobilos, também saṭarabelon ሰጠረቢሎን; o CSCO511 lê fir; fica transliterado porque pinheiro já traduz ጲጢን; marca [?] retirada na revisão F49)",
+  "motivo": "Nota acompanha o português.",
+  "evidencia": "Leslau p.519/PDF571",
+  "confianca": "média"
+ },
+ {
+  "unidade": "21:12",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "ʾarbot p.37/PDF89: kind of tree;",
+  "novo": "ʾarbot, ʾarabot p.37/PDF89: kind of tree, lema na forma አርቦት, que é a dos manuscritos 39 42 47 48 58; o impresso tem አርባት, e o aparato dá ainda አርበት 9, አረበተ 17, አርባተ 38 44 (CSCO510 p.116/PDF133);",
+  "motivo": "arbat[?] continua: o verbete só diz kind of tree. A nota passa a mostrar que o lema do Leslau é a variante de cinco manuscritos.",
+  "evidencia": "Leslau p.37/PDF89 col. a; CSCO510 p.116/PDF133 aparato 21:12",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "21:12",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "burati[?]: o Leslau dá kind of tree, olive tree, do grego brathy, que traduz o hebraico bərōt; o CSCO511 lê juniper com Dillmann. Identificação incerta.",
+  "evidencia": "ቡራቲ; Leslau burāt p.108/PDF160; CSCO511 p.124/PDF161; CSCO510 p.116/PDF133 aparato (ቡራቲ]-ቲና 21; ቡራት 38; ...)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "21:12",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "tanak[?]: o Leslau dá planta cuja raiz serve à fermentação da cerveja (vertida em amárico também por sicômoro); o CSCO511 lê date por conjectura de Charles e acha a palavra um problema. Identificação incerta.",
+  "evidencia": "ታናክ; Leslau tānāk p.577/PDF629; CSCO511 p.124/PDF161; CSCO510 p.116/PDF133 aparato (ታናክ]ታናቅ 38; ቴናክ 39 58; ...)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "21:12",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "qedar[?]: o Leslau tem duas entradas com a grafia ቄዳር, citrus (do grego kitron) e cedar; o CSCO511 diz que a palavra claramente quer dizer cedro, e Charles a lia como kitrion. A lista já tem ቄድሮን, cedro. Fica a transliteração.",
+  "evidencia": "ቄዳር; Leslau qedār I e II p.422/PDF474; CSCO511 p.124/PDF161; CSCO510 p.116/PDF133 aparato (ቄዳር]ቀዳር 9 20 25 38)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "21:13",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "rewa[?]: o aparato não registra variante para ሬዋ (todos os manuscritos concordam), o Leslau não tem verbete nas raízes rw- e ry- (rawaya, p.478/PDF530, dá drink one's fill, be watered) e o CSCO511 traduz dark sem nota. Palavra rara, sem apoio no dicionário.",
+  "evidencia": "ሬዋ; CSCO510 p.116/PDF133 linha 13 e aparato 21:13; Leslau p.477-478/PDF529-530; CSCO511 p.125/PDF162",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "21:19",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "faz a terra pecar[?],",
+  "novo": "faz a terra pecar,",
+  "motivo": "O Leslau dá para o causativo ʾaḫṭəʾa bereave, cause to lack, deprive, cause to sin. Com ለምድር como único objeto, sem o እም da coisa tirada, o sentido é fazer pecar, como lê o CSCO511; a purificação da frase seguinte aponta no mesmo sentido. A grafia com ኀ ou ኅ não muda a raiz.",
+  "evidencia": "ያኀጥኣ ፡ ለምድር; Leslau ḫaṭʾa p.268/PDF320 col. a; CSCO510 p.118/PDF135 linha 1 (ampliação a 14x) e aparato em p.117/PDF134 (variantes de grafia do mesmo verbo em 21 42 47 e 20 38 44); CSCO511 p.125/PDF162",
+  "confianca": "média"
+ },
+ {
+  "unidade": "21:19",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "ያኀጥኣ ፡ ለምድር: faz a terra pecar[?]; o causativo ʾaḫṭaʾa admite fazer faltar, privar, e fazer pecar (Leslau p.268/PDF320); o CSCO511 lê makes the earth sin. A letra ኀ não se separa com segurança no escaneado.",
+  "novo": "ያኀጥኣ ፡ ለምድር: faz a terra pecar; o causativo ʾaḫṭəʾa dá bereave, cause to lack, deprive, cause to sin (Leslau ḫaṭʾa p.268/PDF320). Com ለምድር por único objeto, sem o እም da coisa tirada, fica fazer pecar, como lê o CSCO511 p.125/PDF162 (makes the earth sin); a purificação da frase seguinte aponta no mesmo sentido, e privar fica como leitura possível nesta nota. A letra ኀ não se separa com segurança no escaneado, mas o aparato (CSCO510 p.117/PDF134) só registra variantes de grafia do mesmo verbo, e ኀ ou ኅ não muda a raiz. Marca [?] retirada na revisão F49.",
+  "motivo": "Nota acompanha o português.",
+  "evidencia": "Leslau p.268/PDF320; CSCO510 p.117-118/PDF134-135; CSCO511 p.125/PDF162",
+  "confianca": "média"
+ },
+ {
+  "unidade": "21:19",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "e o sangue[?]: o impresso e todos os manuscritos repetem sangue; Dillmann propôs terra (Nm 35:33), e o feminino ኢትክል favorece a emenda. Escolha do texto contra a emenda; a nota já diz isso.",
+  "evidencia": "ወደም ፡ ኢትክል; CSCO510 p.118/PDF135 linha 1; CSCO511 p.125/PDF162 nota earth",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "21:20",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "CSCO511 p.126/PDF163: He will be the protection of the good, com ሠናይ pessoal, os bons. Fica [?].",
+  "novo": "CSCO511 p.126/PDF163: He will be the protection of the good, com ሠናይ pessoal, os bons. O aparato (CSCO510 p.118/PDF135) dá ዐቃቤሁ em 9 38 58 e ዐቀቢሁ em 21 42 44 47 (ዑቀቢሁ 17), formas próximas de ʿaqqābi, guardião, protetor (Leslau ʿaqaba p.66/PDF118), que favorecem a leitura pessoal: ele será o guardião. O impresso tem ዑቃቤሁ, a guarda dele. Fica [?].",
+  "motivo": "A dúvida continua (de quem é a guarda, e se ሠናይ é o bem ou os bons), mas o aparato e o verbete mostram de onde vem a leitura pessoal do apoio.",
+  "evidencia": "ዑቃቤሁ; CSCO510 p.118/PDF135 linha 4 e aparato 21:20 (ampliação); Leslau p.66/PDF118 col. b; CSCO511 p.126/PDF163",
+  "confianca": "alta"
+ }
+]

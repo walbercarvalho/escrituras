@@ -83,7 +83,7 @@ Juro eu, mãe, diante de ti, todos os dias da minha vida, que não tomarei para 
 
 ኢትፍርሂ ፡ እሙ ፡ ተአመኒ ፡ ከመ ፡ እገብር ፡ ፈቃደኪ ፡ ወበርቱዕ ፡ አሐውር ፡ ወኢያማስን ፡ ፍናውየ ፡ ለዓለም ፡
 
-Não temas, mãe; confia em mim, que farei a tua vontade, e andarei em retidão, e não corromperei os meus caminhos para sempre.
+Não temas, mãe; confia que farei a tua vontade, e andarei em retidão, e não corromperei os meus caminhos para sempre.
 
 [Nota J25-N10](#j25-n10)
 
@@ -251,7 +251,7 @@ CSCO510 p.138-143/PDF155-160, 25:9. Comparado com o apoio CSCO511 p.159-163/PDF1
 
 ### J25-N10: Em retidão
 
-CSCO510 p.138-143/PDF155-160, 25:10. ወበርቱዕ ፡ አሐውር: e andarei em retidão. A pontuação ። da transcrição foi trocada por ፡ contra o impresso. Transcrição corrigida contra o impresso: recebido ለዓለም ።, impresso ለዓለም ፡; CSCO510 p.140/PDF157, linha 10, ampliação. Pontuação: divisor de palavra no fim do versículo, como no impresso.
+CSCO510 p.138-143/PDF155-160, 25:10. ተአመኒ: confia, imperativo feminino (a mãe), como ኢትፍርሂ; sem sufixo de objeto, que seria ተአመነኒ. O primeiro português tinha em mim, que saiu (Leslau taʾamna p.24/PDF76: be confident, trust, have confidence; CSCO511 p.161/PDF198: be assured). ወበርቱዕ ፡ አሐውር: e andarei em retidão. A pontuação ። da transcrição foi trocada por ፡ contra o impresso. Transcrição corrigida contra o impresso: recebido ለዓለም ።, impresso ለዓለም ፡; CSCO510 p.140/PDF157, linha 10, ampliação. Pontuação: divisor de palavra no fim do versículo, como no impresso.
 
 <a id="j25-n11"></a>
 
@@ -275,13 +275,13 @@ CSCO510 p.138-143/PDF155-160, 25:13. እግዚኦ: Egzio, vocativo, como em 1:19
 
 ### J25-N14: O espírito
 
-CSCO510 p.138-143/PDF155-160, 25:14. ወረደ ፡ መንፈሰ ፡ ጽድቅ: desceu o espírito de justiça; መንፈሰ tem forma de acusativo, sem verbo que a peça, e a marca [?] foi posta junto de espírito, que é onde está a dúvida. CSCO511 p.161/PDF198 o toma como sujeito, sem nota. ወውእተ: retificado contra o impresso. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ወውእቱ, impresso ወውእተ; CSCO510 p.141/PDF158, linha 4, ampliação a 12x; lema do aparato ውእተ (ውእቱ 39; ይእተ 21). Última letra ተ, sem o traço de ቱ: e naquele tempo, acusativo. A forma recebida é a do ms. 39. Transcrição corrigida contra o impresso: recebido ወትቤ ።, impresso ወትቤ ፡; CSCO510 p.141/PDF158, linha 6, ampliação. Pontuação: divisor de palavra antes da fala de 25:15, como no impresso.
+CSCO510 p.138-143/PDF155-160, 25:14. ወረደ ፡ መንፈሰ ፡ ጽድቅ: desceu o espírito de justiça; መንፈሰ tem forma de acusativo, sem verbo que a peça, e a marca [?] foi posta junto de espírito, que é onde está a dúvida. CSCO511 p.161/PDF198 o toma como sujeito, sem nota. No aparato (CSCO510 p.141/PDF158), só o corretor do ms. 42 tem o nominativo መንፈስ ፡ ጽድቅ; 39 47 48 58 e o texto de 42 têm መንፈሰ ፡ ቅዱስ, também acusativo; 20 25 têm o verbo no feminino, ወረደት; 12 acrescenta ላዕሌሃ, sobre ela. ወውእተ: retificado contra o impresso. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ወውእቱ, impresso ወውእተ; CSCO510 p.141/PDF158, linha 4, ampliação a 12x; lema do aparato ውእተ (ውእቱ 39; ይእተ 21). Última letra ተ, sem o traço de ቱ: e naquele tempo, acusativo. A forma recebida é a do ms. 39. Transcrição corrigida contra o impresso: recebido ወትቤ ።, impresso ወትቤ ፡; CSCO510 p.141/PDF158, linha 6, ampliação. Pontuação: divisor de palavra antes da fala de 25:15, como no impresso.
 
 <a id="j25-n15"></a>
 
 ### J25-N15: A ti abençoe
 
-CSCO510 p.138-143/PDF155-160, 25:15. ወኪያከ ፡ ይባርክ ፡ እምኵሉ ፡ ትውልደ ፡ ሰብእ: e a ti abençoe [ele] mais que[?] todas as gerações dos humanos. Duas leituras: ti é Yaaqob, abençoado por Deus acima de todos, como lê o CSCO511 p.161/PDF198; ou ti é o Senhor, e እም vale dentre, e todas as gerações o bendizem (o ms. 38 omite እም). Rebqa fala ao Senhor e passa de repente a Yaaqob.
+CSCO510 p.138-143/PDF155-160, 25:15. አምላኮሙ ፡ ለዓለማት: Amlak das eras; o sufixo -ሙ antecipa ለዓለማት (literalmente o seu Amlak, o das eras) e não tem palavra própria no português; o ms. 21 omite ለ (aparato, CSCO510 p.141/PDF158). ወኪያከ ፡ ይባርክ ፡ እምኵሉ ፡ ትውልደ ፡ ሰብእ: e a ti abençoe [ele] mais que[?] todas as gerações dos humanos. Duas leituras: ti é Yaaqob, abençoado por Deus acima de todos, como lê o CSCO511 p.161/PDF198; ou ti é o Senhor, e እም vale dentre, e todas as gerações o bendizem (o ms. 38 omite እም). Rebqa fala ao Senhor e passa de repente a Yaaqob.
 
 <a id="j25-n16"></a>
 
@@ -329,7 +329,7 @@ CSCO510 p.138-143/PDF155-160, 25:22. Comparado com o apoio CSCO511 p.159-163/PDF
 
 ### J25-N23: Senhor do mundo; quem abençoa
 
-CSCO510 p.138-143/PDF155-160, 25:23. እግዚአ ፡ ዓለም: Senhor do mundo[?] ou Senhor eterno; ዓለም admite os dois sentidos, e o CSCO511 p.163/PDF200 escolhe eterno, contra Dillmann, Littmann, Charles e Berger. ይትሐሠይ ... ወይባርከከ: os dois verbos são masculinos singulares e têm o mesmo sujeito, o coração da tua mãe e a misericórdia dela, como lê o CSCO511; o primeiro português deu o segundo ao Senhor, e foi corrigido. Dillmann fez do Senhor o sujeito dos dois verbos; essa leitura fica registrada aqui. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.138-143/PDF155-160, 25:23. ያፍቅር ፡ ብከ: ame-te, literalmente ame em ti; o português usa te, como o CSCO511 (love you), e em ይትሐሠይ ፡ ብከ o mesmo ብከ vale em ti. እግዚአ ፡ ዓለም: Senhor do mundo[?] ou Senhor eterno; ዓለም admite os dois sentidos, e o CSCO511 p.163/PDF200 escolhe eterno, contra Dillmann, Littmann, Charles e Berger. ይትሐሠይ ... ወይባርከከ: os dois verbos são masculinos singulares e têm o mesmo sujeito, o coração da tua mãe e a misericórdia dela, como lê o CSCO511; o primeiro português deu o segundo ao Senhor, e foi corrigido. Dillmann fez do Senhor o sujeito dos dois verbos; essa leitura fica registrada aqui. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 ## Termos novos enviados ao glossário
 

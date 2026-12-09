@@ -1,0 +1,123 @@
+[
+ {
+  "unidade": "21:2",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "buscando com todo o meu coração fazer as suas vontades e endireitar o andar",
+  "novo": "buscando com todo o meu coração para fazer as suas vontades e para endireitar o andar",
+  "motivo": "ወእንዘ ፡ አኀሥሥ ፡ በኵሉ ፡ ልብየ ፡ ከመ ፡ እግበር ... ወከመ ፡ አርትዕ tem duas vezes ከመ (para que, a fim de), seguido de subjuntivo; o português deixa cair as duas conjunções e só mantém o infinitivo. Em 21:3 o mesmo ከመ + subjuntivo ficou como para. O ወ de ወከመ já tinha o seu e.",
+  "evidencia": "ge’ez de trabalho 21:2; CSCO510 p.114/PDF131, linhas 7-9 (imagem aberta); jubileus-21-analise.md 21:2; 21:3 no português; CSCO511 p.120/PDF157, tradução e nota a 21:2 (imagem aberta: Latin searched for him; wholeheartedly; walk a straight course)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "21:4",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "e é santo, fiel e justo acima de todos",
+  "novo": "e é santo e fiel e justo acima de todos",
+  "motivo": "ወቅዱስ ፡ ውእቱ ፡ ወምእመን ፡ ወጻድቅ ፡ ውእቱ: três ወ seguidos, e o português traz um só e (antes de justo) e uma vírgula no lugar do ወ de ወምእመን. F51: cada ወ tem o seu e.",
+  "evidencia": "ወቅዱስ ፡ ውእቱ ፡ ወምእመን ፡ ወጻድቅ, CSCO510 p.114/PDF131, linhas 11-12 (imagem aberta; o aparato anota variantes de ወውእቱ mas não omite ወምእመን)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "21:4",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ACHADO SEM TROCA. ወለእለ ፡ ይሜንኑ: o ለ de ወለእለ fica sem tradução (o português tem e os que). O primeiro ለ... é traduzido por contra (እምኵሎሙ ፡ እለ); o segundo ለእለ pode ser o mesmo contra repetido (VanderKam entende the exercise judgment against... and against...), ou um dativo. A frase portuguesa funciona com o contra de elipse, e o sentido do ለ não está fixado; não proponho troca. O aparato (ለ(እለ) om. 42c 44 58) mostra que o ለ é do texto-base.",
+  "evidencia": "ወለእለ ፡ ይሜንኑ ፡ ኪዳኖ, CSCO510 p.114/PDF131, linhas 14-15, e aparato p.114/PDF131 (imagem aberta); CSCO511 p.120/PDF157: a nota a exercises judgment só discute o latim judgment from all",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "21:5",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "o seu mandamento, a sua ordenação e o seu julgamento",
+  "novo": "o seu mandamento e a sua ordenação e o seu julgamento",
+  "motivo": "ትእዛዞ ፡ ወሥርዓቶ ፡ ወኵነኔሁ: dois ወ; o português põe uma vírgula no lugar do primeiro. F51.",
+  "evidencia": "ዕቀብ ፡ ትእዛዞ ፡ ወሥርዓቶ ፡ ወኵነኔሁ, CSCO510 p.114/PDF131, linhas 15-16 (imagem aberta)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "21:8",
+  "frente": "A",
+  "tipo": "análise não seguida",
+  "campo": "portugues",
+  "antigo": "e toda a gordura que [está] sobre eles e sobre as coxas[?]",
+  "novo": "e toda a gordura que [está] sobre eles e o que [está] sobre as coxas[?]",
+  "motivo": "ወኵሎ ፡ ስብሐ ፡ ዘዲቤሆሙ ፡ ወዘዲበ ፡ መናቅዕ: o segundo termo começa com ዘ (o que está), com o seu próprio ዲበ. A análise marcou e a que [está] sobre os lombos; o português estende o primeiro que [está] ao segundo membro e deixa cair o ዘ. A marca [?] fica como está (é da tarefa C).",
+  "evidencia": "ወዘዲበ ፡ መናቅዕ, CSCO510 p.115/PDF132, linhas 9-10 (imagem aberta; o aparato anota ወዘ(ዲበ) om. 38, de modo que o ዘ é do texto-base); jubileus-21-analise.md 21:8",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "21:12",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "cipreste, abeto, amendoeira, satarobilon[?], pinheiro, cedro, burati[?], tanak[?], madeira de oliveira, murta, loureiro, qedar[?], cujo nome [é] arbat[?], e balsameiro",
+  "novo": "cipreste, e abeto, e amendoeira, e satarobilon[?], e pinheiro, e cedro, e burati[?], e tanak[?], e madeira de oliveira, murta, e loureiro, e qedar[?], cujo nome [é] arbat[?], e balsameiro",
+  "motivo": "A lista tem onze ወ (ወዴፍራን ፡ ወሶጋድ ፡ ወሰጠሮቢሎን ፡ ወጲጢን ፡ ወቄድሮን ፡ ወቡራቲ ፡ ወታናክ ፡ ወዕፀ ፡ ዘይት ... ወድፍን ፡ ወቄዳር ... ወቤስም), e o português só traz o e final. Os mesmos e entram como nas listas de 13:6 (F51). ምርስኔ não tem ወ no impresso (o aparato dá + ወ para 44 58 depois de ዘይት, ou seja, é variante), por isso murta fica sem e. As marcas [?] ficam intactas.",
+  "evidencia": "ቄጳርሶን ፡ ወዴፍራን ... ወቤስም, CSCO510 p.116/PDF133, linhas 8-11 (imagem aberta; aparato 21:12 p.116/PDF133 anota + ወ 44 58 em ምርስኔ)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "21:20",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "bem[?], para que sejas guardado",
+  "novo": "bem[?], e para que sejas guardado",
+  "motivo": "ወከመ ፡ ትትዐቀብ ፡ እምኵሉ ፡ እኩይ ፡ ወከመ ፡ ያድኅንከ: dois ወከመ em paralelo; o português só traz e no segundo. A marca [?] não é tocada.",
+  "evidencia": "ወይከውን ፡ ዑቃቤሁ ፡ ለሠናይ ፡ ወከመ ፡ ትትዐቀብ ፡ እምኵሉ ፡ እኩይ ፡ ወከመ ፡ ያድኅንከ, CSCO510 p.118/PDF135, linhas 3-5 (imagem aberta; o aparato anota ወ(ከመ)] om. 58, sem separar qual dos dois)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "21:20",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ACHADO SEM TROCA. ትትዐቀብ (ተዐቀበ com ተ-) está vertido por passivo (sejas guardado). Em 21:3 a mesma raiz, em እትዓቀብ, ficou reflexivo (guardar-me), e em 21:12, 21:17, 21:22 o imperativo ተዐቀብ é toma cuidado. Com እም e sujeito igual ao de ያድኅንከ a leitura passiva é boa; a reflexiva (guardes-te de todo mal) também é possível. Não consultei o verbete ʿaqaba do Leslau nesta releitura; não proponho troca.",
+  "evidencia": "ወከመ ፡ ትትዐቀብ ፡ እምኵሉ ፡ እኩይ, CSCO510 p.118/PDF135, linha 4 (imagem aberta); Leslau não aberto",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "21:21",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "impureza, desprezo e contaminação",
+  "novo": "impureza e desprezo e contaminação",
+  "motivo": "ርኵስ ፡ ወምናኔ ፡ ወግማኔ: dois ወ; o português põe uma vírgula no lugar do primeiro. F51.",
+  "evidencia": "ግብሮሙ ፡ ርኵስ ፡ ወምናኔ ፡ ወግማኔ, CSCO510 p.118/PDF135, linhas 6-7 (imagem aberta)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "21:22",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "te entregará nas mãos da tua transgressão",
+  "novo": "te entregará na mão da tua transgressão",
+  "motivo": "ውስተ ፡ እደ ፡ አበሳከ: እደ é a forma de construto singular de እድ (mão; o plural é እደው, e o livro tem እዴከ, tua mão, em 21:16 e እደዊከ, tuas mãos, na mesma frase). O livro verte ውስተ ፡ እደ + nome singular por na mão em 26:12, 30:6, 35:16, 36:9, 48:9; só 1:10, 1:13 e 1:19 têm nas mãos, também com እደ. Aqui o português pôs o plural.",
+  "evidencia": "ውስተ ፡ እደ ፡ አበሳከ, CSCO510 p.118/PDF135, linhas 10-11 (imagem aberta); 21:16 (እዴከ, እደዊከ) e as ocorrências citadas, no ge’ez de trabalho",
+  "confianca": "média"
+ },
+ {
+  "unidade": "21:22",
+  "frente": "A",
+  "tipo": "análise não seguida",
+  "campo": "portugues",
+  "antigo": "nem pises nas pegadas deles",
+  "novo": "nem [no] pisar das pegadas deles",
+  "motivo": "ወለከይደ ፡ አሰሮሙ: ከይድ é nome (pisar; Leslau kayəd, trampling, como diz a nota) e vem com ለ; a análise o verteu como [no] pisar das pegadas e o português trocou o nome por um verbo no imperativo (pises), que dá ao ለ nenhuma tradução. A nota já traz o literal [no] pisar das pegadas deles.",
+  "evidencia": "ወለከይደ ፡ አሰሮሙ, CSCO510 p.118/PDF135, linhas 8-9 (imagem aberta; o aparato anota ወ(ለ) om. 38 e ለ(ከይደ) om. 39, de modo que o ለ é do texto-base); jubileus-21-analise.md 21:22",
+  "confianca": "baixa"
+ }
+]

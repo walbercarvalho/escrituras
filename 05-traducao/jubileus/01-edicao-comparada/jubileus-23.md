@@ -35,7 +35,7 @@ E Yaaqob despertou do seu sono, e eis que Abreham estava frio como granizo. E di
 
 ወተንሥአ ፡ እምሕፅኑ ፡ ወሮጸ ፡ ወነገራ ፡ ለርብቃ ፡ እሙ ። ወሖረት ፡ ርብቃ ፡ ኀበ ፡ ይስሐቅ ፡ ሌሊተ ፡ ወነገረቶ ፡ ወሖሩ ፡ ኅቡረ ፡ ወያዕቆብ ፡ ምስሌሆሙ ፡ ወማኅቶት ፡ ውስተ ፡ እዴሁ ፡ ወሐዊሮሙ ፡ ረከብዎ ፡ ለአብርሃም ፡ እንዘ ፡ ይሰክብ ፡ በድኖ ፡
 
-E levantou-se do seu seio, correu e contou a Rebqa, sua mãe. E Rebqa foi a Yeshaq de noite e contou-lhe; e foram juntos, e Yaaqob com eles, e uma lâmpada na sua mão; e, tendo ido, acharam Abreham jazendo, o seu cadáver.
+E levantou-se do seu seio, e correu e contou a Rebqa, sua mãe. E Rebqa foi a Yeshaq de noite e contou-lhe; e foram juntos, e Yaaqob com eles, e uma lâmpada na sua mão; e, tendo ido, acharam Abreham jazendo, o seu cadáver.
 
 [Nota J23-N04](#j23-n04)
 
@@ -83,7 +83,7 @@ Pois os dias dos antigos, esses [eram], para a vida deles, dezenove jubileus. E 
 
 እስመ ፡ አብርሃምሰ ፡ ፍጹም ፡ በኵሉ ፡ ምግባሪሁ ፡ ምስለ ፡ እግዚአብሔር ። ወእንዘ ፡ ያሠምር ፡ ዘበጽድቅ ፡ ኵሎ ፡ መዋዕለ ፡ ሕይወቱ ፡ ወናሁ ፡ ኢፈጸመ ፡ አርባዕተ ፡ ኢዮቤሉሳተ ፡ በሕይወቱ ፡ እስከ ፡ አመ ፡ ረስአ ፡ ቅድመ ፡ ገጸ ፡ እከይ ፡ ወጸግበ ፡ መዋዕላቲሁ ፡
 
-Pois Abreham [era] perfeito em todas as suas obras com Egziabher, e agradando em justiça todos os dias da sua vida; e eis que não completou quatro jubileus na sua vida, até que envelheceu diante da face do mal e se saciou dos seus dias.
+Pois Abreham, porém, [era] perfeito em todas as suas obras com Egziabher, e agradando em justiça todos os dias da sua vida; e eis que não completou quatro jubileus na sua vida, até que envelheceu diante da face do mal e se saciou dos seus dias.
 
 [Nota J23-N10](#j23-n10)
 
@@ -91,7 +91,7 @@ Pois Abreham [era] perfeito em todas as suas obras com Egziabher, e agradando em
 
 ወኵሉ ፡ ትውልድ ፡ ዘይትነሣእ ፡ እምይእዜ ፡ ወእስከ ፡ ዕለተ ፡ ደይን ፡ ዐባይ ፡ ይረስኡ ፡ ፍጡነ ፡ ዘእንበለ ፡ ይፈጽሙ ፡ ክልኤ ፡ ኢዮቤልዉ ። ወትከውን ፡ እንተ ፡ ተኀድጎሙ ፡ አእምሮቶሙ ፡ እምርስኦሙ ፡ ወተአትት ፡ ኵላ ፡ አእምሮቶሙ ፡
 
-E toda geração que se levantar desde agora até o grande dia do juízo envelhecerá depressa, antes de completarem dois jubileus. E será que o seu conhecimento os deixará por causa da sua velhice, e todo o seu conhecimento será retirado.
+E toda geração que se levantar desde agora e até o grande dia do juízo envelhecerão depressa, antes de completarem dois jubileus. E será que o seu conhecimento os abandonará por causa da sua velhice, e todo o seu conhecimento será retirado.
 
 [Nota J23-N11](#j23-n11)
 
@@ -99,7 +99,7 @@ E toda geração que se levantar desde agora até o grande dia do juízo envelhe
 
 ወበውእቱ ፡ መዋዕል ፡ እመ ፡ ሐይወ ፡ ብእሲ ፡ ኢዮቤልዉ ፡ ወመንፈቀ ፡ ዓመታት ፡ ይብሉ ፡ በእንቲአሁ ፡ አብዝኀ ፡ ሐይወ ፡ ወመብዝኅተ ፡ መዋዕሊሁ ፡ ሕማም ፡ ወስራሕ ፡ ወምንዳቤ ፡ ወአልቦ ፡ ሰላመ ፡
 
-E naqueles dias, se um homem viver um jubileu e meio de anos, dirão a respeito dele: Viveu muito; e a maior parte dos seus dias [é] sofrimento, fadiga e aflição, e não há paz.
+E naqueles dias, se um homem viver um jubileu e meio de anos, dirão a respeito dele: Viveu muito; e a maior parte dos seus dias [é] sofrimento, e fadiga, e aflição, e não há paz.
 
 [Nota J23-N12](#j23-n12)
 
@@ -107,7 +107,7 @@ E naqueles dias, se um homem viver um jubileu e meio de anos, dirão a respeito 
 
 እስመ ፡ መቅሠፍት ፡ ዲበ ፡ መቅሠፍት ፡ ወጽልዓን ፡ ዲበ ፡ ጽልዓን ፡ ወምንዳቤ ፡ ዲበ ፡ ምንዳቤ ፡ ወስምዓተ ፡ እኩይ ፡ ዲበ ፡ ስምዓተ ፡ እኩይ ፡ ወደዌ ፡ ዲበ ፡ ደዌ ፡ ወኵሉ ፡ ኵነኔ ፡ እኩይ ፡ ዘከማሁ ፡ ዝንቱ ፡ ምስለ ፡ ዝንቱ ፡ ደዌ ፡ ወገበጥባጥ ፡ ወአስሐትያ ፡ ወበረድ ፡ ወሐመዳ ፡ ወነበርጻው ፡ ወሰከሕካሕ ፡ ወሰዖዛዝ ፡ ወዐባር ፡ ወሞት ፡ ወመጥባሕት ፡ ወፂዋዌ ። ወኵሉ ፡ መቅሠፍት ፡ ወሕማም ።
 
-Pois flagelo sobre flagelo, e ódio[?] sobre ódio, e aflição sobre aflição, e más notícias sobre más notícias, e doença sobre doença, e todo julgamento mau como este, este com este: doença, mal do ventre, neve, granizo, geada, febre, sakahkah[?], entorpecimento, fome, morte, faca e cativeiro; e todo flagelo e sofrimento.
+Pois flagelo sobre flagelo, e ferida sobre ferida, e aflição sobre aflição, e más notícias sobre más notícias, e doença sobre doença, e todo julgamento mau como este, este com este: doença, e mal do ventre, e neve, e granizo, e geada, e febre, e sakahkah[?], e entorpecimento, e fome, e morte, e faca, e cativeiro; e todo flagelo e sofrimento.
 
 [Nota J23-N13](#j23-n13)
 
@@ -131,7 +131,7 @@ Então dirão: Os antigos, os dias deles [eram] muitos, até dez centenas de ano
 
 ወበይእቲ ፡ ትውልድ ፡ ይከውኑ ፡ ደቂቅ ፡ እንዘ ፡ ይዛለፉ ፡ አበዊሆሙ ፡ ወአዕሩጊሆሙ ፡ በእንተ ፡ ኀጢአት ፡ ወበእንተ ፡ ዐመፃ ፡ ወበእንተ ፡ ንባበ ፡ አፉሆሙ ፡ ወበእንተ ፡ እከያት ፡ ዐበይት ፡ ዘእሙንቱ ፡ ይገብሩ ። ወበእንተ ፡ ኀዲጎቶሙ ፡ ሥርዓተ ፡ ዘተካየደ ፡ እግዚአብሔር ። ማእከሎሙ ፡ ወማእከሎ ፡ ከመ ፡ ይዕቀቡ ፡ ወይግበሩ ፡ ኵሎ ፡ ትእዛዞ ፡ ወሥርዓቶ ፡ ወኵሎ ፡ ሕጎ ፡ ወአልቦ ፡ ተግኅሦ ፡ ፀጋመ ፡ ወየማነ ፡
 
-E naquela geração as crianças estarão repreendendo os seus pais e os seus anciãos, por causa do pecado e por causa da injustiça, e por causa da palavra da boca deles, e por causa das grandes maldades que eles fazem, e por terem abandonado a ordenação que Egziabher pactuou entre eles e ele, para que guardassem e fizessem todo o seu mandamento, a sua ordenação e toda a sua lei, sem desvio à esquerda nem à direita.
+E naquela geração as crianças estarão repreendendo os seus pais e os seus anciãos, por causa do pecado e por causa da injustiça, e por causa da palavra da boca deles, e por causa das grandes maldades que eles fazem, e por terem abandonado a ordenação que Egziabher pactuou entre eles e entre ele, para que guardassem e fizessem todo o seu mandamento, e a sua ordenação, e toda a sua lei, e sem desvio à esquerda nem à direita.
 
 [Nota J23-N16](#j23-n16)
 
@@ -139,7 +139,7 @@ E naquela geração as crianças estarão repreendendo os seus pais e os seus an
 
 እስመ ፡ ኵሎሙ ፡ አእከዩ ፡ ወኵሉ ፡ አፍ ፡ ይትናገር ፡ አበሳ ። ወኵሉ ፡ ግብሮሙ ፡ ርኩስ ፡ ወሰቆራር ፡ ወኵሉ ፡ ፍኖቶሙ ፡ ግማኔ ፡ ወርኵስ ፡ ወሙስና ።
 
-Pois todos fizeram o mal, e toda boca fala transgressão; e toda a obra deles [é] impura e abominação, e todo o seu caminho [é] contaminação, impureza e corrupção.
+Pois todos fizeram o mal, e toda boca fala transgressão; e toda a obra deles [é] impura e abominação, e todo o seu caminho [é] contaminação, e impureza, e corrupção.
 
 [Nota J23-N17](#j23-n17)
 
@@ -147,7 +147,7 @@ Pois todos fizeram o mal, e toda boca fala transgressão; e toda a obra deles [�
 
 ናሁ ፡ ምድር ፡ ትትሐጐል ፡ በእንተ ፡ ኵሉ ፡ ምግባሮሙ ፡ ወአልቦ ፡ ዘርአ ፡ ወይን ፡ ወአልቦ ፡ ቅብአ ፡ እስመ ፡ ኵሉ ፡ ካሕድ ፡ ምግባሪሆሙ ፡ ወኵሎሙ ፡ ይትሐጐሉ ፡ ኅቡረ ፡ አራዊት ፡ ወእንስሳ ፡ ወአዕዋፍ ። ወኵሉ ፡ ዓሣተ ፡ ባሕር ፡ እምቅድመ ፡ ውሉደ ፡ ሰብእ ፡
 
-Eis que a terra perecerá por causa de todas as obras deles; e não haverá semente de videira, e não haverá óleo, pois todas as obras deles [são] negação; e todos perecerão juntos, animais selvagens, animais domésticos e aves, e todos os peixes do mar, por causa[?] dos filhos dos humanos.
+Eis que a terra perecerá por causa de todas as obras deles; e não haverá semente de videira, e não haverá óleo, pois todas as obras deles [são] negação; e todos perecerão juntos, animais selvagens, e animais domésticos, e aves, e todos os peixes do mar, por causa dos filhos dos humanos.
 
 [Nota J23-N18](#j23-n18)
 
@@ -155,7 +155,7 @@ Eis que a terra perecerá por causa de todas as obras deles; e não haverá seme
 
 ወይትባአሱ ፡ እሉ ፡ ምስለ ፡ እሉ ፡ ወራዙት ፡ ምስለ ፡ ሊቃናት ፡ ወሊቃናት ፡ ምስለ ፡ ወራዙት ፡ ነዳይ ፡ ምስለ ፡ ባዕል ፡ ትሑት ፡ ምስለ ፡ ዐቢይ ፡ ወምስኪን ፡ ምስለ ፡ መኰንን ፡ በእንተ ፡ ሕግ ፡ ወበእንተ ፡ ኪዳን ፡ እስመ ፡ ረስዑ ፡ ትእዛዘ ፡ ወኪዳነ ፡ ወበዓለ ፡ ወወርኀ ፡ ወሰንበተ ፡ ወኢዮቤሌው ፡ ወኵሎ ፡ ኵነኔ ፡
 
-E contenderão estes com estes: os jovens com os anciãos, e os anciãos com os jovens; o pobre com o rico, o humilde com o grande, e o necessitado com o governante, por causa da lei e por causa da aliança; pois esqueceram mandamento, aliança, festa, mês, sábado, jubileu e todo julgamento.
+E contenderão estes com estes: os jovens com os anciãos, e os anciãos com os jovens; o pobre com o rico, o humilde com o grande, e o necessitado com o governante, por causa da lei e por causa da aliança; pois esqueceram mandamento, e aliança, e festa, e mês, e sábado, e jubileu, e todo julgamento.
 
 [Nota J23-N19](#j23-n19)
 
@@ -163,7 +163,7 @@ E contenderão estes com estes: os jovens com os anciãos, e os anciãos com os 
 
 ወይቀውሙ ፡ በአስይፍት ፡ ወበቀትል ፡ ከመ ፡ ይሚጥዎሙ ፡ ውስተ ፡ ፍኖት ፡ ወኢይትመየጡ ፡ እስከ ፡ ይትከዐው ፡ ደም ፡ ብዙኅ ፡ ዲበ ፡ ምድር ፡ እሉ ፡ በእሉ ፡
 
-E levantar-se-ão com espadas e com matança, para os fazer voltar ao caminho; e não se voltarão até que muito sangue seja derramado sobre a terra, estes por estes.
+E levantar-se-ão com espadas e com matança, para os fazerem voltar ao caminho; e não se voltarão até que muito sangue seja derramado sobre a terra, estes por estes.
 
 [Nota J23-N20](#j23-n20)
 
@@ -179,7 +179,7 @@ E os que escaparam não se voltarão da maldade deles para o caminho da justiça
 
 ወይከውን ፡ መቅሠፍት ፡ ዐቢይ ፡ ዲበ ፡ ግብረ ፡ ይእቲ ፡ ትውልድ ፡ እምኀበ ፡ እግዚአብሔር ፡ ወይሁቦሙ ፡ ለመጥባሕት ፡ ወለኵነኔ ፡ ወለፂዋዌ ፡ ወለሀይድ ፡ ወለብልዐት ።
 
-E haverá grande flagelo sobre a obra daquela geração da parte de Egziabher; e os entregará à faca, ao julgamento, ao cativeiro, ao despojo e a serem devorados.
+E haverá grande flagelo sobre a obra daquela geração da parte de Egziabher; e os entregará à faca, e ao julgamento, e ao cativeiro, e ao despojo, e a serem devorados.
 
 [Nota J23-N22](#j23-n22)
 
@@ -195,7 +195,7 @@ E despertará contra eles os pecadores das nações, que não têm para com eles
 
 በውእቱ ፡ መዋዕል ፡ ይጸርኁ ፡ ወይጼውዑ ፡ ወይጼልዩ ፡ ከመ ፡ ይድኀኑ ፡ እምእደ ፡ ኃጥኣን ፡ አሕዛብ ፡ ወአልቦ ፡ ዘያድኅን ፡
 
-Naqueles dias clamarão, chamarão e orarão para serem salvos da mão das nações pecadoras; e não haverá quem salve.
+Naqueles dias clamarão, e chamarão, e orarão para serem salvos da mão das nações pecadoras; e não haverá quem salve.
 
 [Nota J23-N24](#j23-n24)
 
@@ -219,7 +219,7 @@ E naqueles dias as crianças começarão a buscar as leis, e a buscar o mandamen
 
 ወይእኅዛ ፡ መዋዕል ፡ ይብዝኃ ፡ ወይልሀቃ ፡ ወውሉደ ፡ ሰብእ ፡ ትውልድ ፡ እምትውልድ ፡ ወዕለት ፡ እመዋዕል ፡ እስከ ፡ ሶበ ፡ ይቀርብ ፡ መዋዕሊሆሙ ፡ ለዐሠርቱ ፡ ምእት ፡ ዓመት ፡ ወለብዙኅ ፡ ዓመታት ፡ እምነ ፡ ብዙኅ ፡ መዋዕል ፡
 
-E os dias começarão a multiplicar-se e a crescer, e os filhos dos humanos, geração após geração e dia de dias[?], até que os seus dias se aproximem de dez centenas de anos, e de muitos anos, mais que muitos dias.
+E os dias começarão a multiplicar-se e a crescer, e os filhos dos humanos, geração após geração e dia após dias, até que os seus dias se aproximem de dez centenas de anos, e de muitos anos, mais que muitos dias.
 
 [Nota J23-N27](#j23-n27)
 
@@ -341,7 +341,7 @@ CSCO510 p.125-132/PDF142-149, 23:12. ስራሕ: fadiga (Leslau sərāḥ p.513/P
 
 ### J23-N13: Os males
 
-CSCO510 p.125-132/PDF142-149, 23:13. ጽልዓን: ódio (Leslau ṣəlʾān p.554/PDF606: hatred, hostility, strife). Fica com [?]: o CSCO511 p.141/PDF178 diz que aqui a palavra deve significar ferida, praga, com o latim uulnus super uulnus e Dillmann, Lexicon 1262; o 3Q5 1 tem um termo de sentido tumulto, aflição. ስምዓተ ፡ እኩይ: más notícias; o Leslau dá səmʿat, testemunho, fama, e səm(ə)ʿ, rumor, notícia (p.501/PDF553); a forma com ā não está impressa como lema. A série: ገበጥባጥ, mal do ventre (Leslau gabaṭbāṭ p.180/PDF232: stomach disease, hookworm; gabṭ, cólica); አስሐትያ, neve (ʾasḥatəyā p.42/PDF94: snow, frost, ice, hail); በረድ, granizo; ሐመዳ, geada (ḥamadā p.232/PDF284: snow, hoarfrost, frost); ነበርጻው, febre (nabarṣāw p.384/PDF436: heat, fever); ሰከሕካሕ, sakahkah[?], porque o Leslau só registra sakāḥkāḥ, palha (p.496/PDF548), sentido que não cabe na série, e o CSCO511 p.142/PDF179 traduz cold pelo latim, dizendo que a palavra não aparece em outro lugar; ሰዖዛዝ, entorpecimento, sentido tirado do verbo ʾasʿozaza (Leslau p.481/PDF533 e p.81/PDF133: become cramped, grow stiff, be benumbed), porque o substantivo não tem glosa própria; መጥባሕት, faca (maṭbāḥt p.585/PDF637: sword, dagger, knife), a palavra de 18:5, mantida para distinguir de ሰይፍ, espada; ፂዋዌ, cativeiro. Os seis transliterados do primeiro português foram trocados pelas glosas do Leslau, menos sakahkah. CSCO511 p.142/PDF179 lê na mesma ordem stomach pains, snow, hail, frost, fever, cold, numbness, sword. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.125-132/PDF142-149, 23:13. ጽልዓን: ferida. O impresso tem ዓ, da série de ዐ (ʿayin), a mesma letra de ዓመታት na linha 12 (CSCO510 p.127/PDF144, linha 15, ampliação); o aparato dá ጽልዕ em 21 38 39 44 48 58. A raiz é ṣlʿ: Leslau ṣalʿa p.554/PDF606, be wounded; ṣalʿ, ṣəlʿ, abscess, wound, ulcer, sore. O ṣəlʾān da mesma página (hatred, hostility, strife), que o primeiro português seguiu, é da raiz com ʾ. O CSCO511 p.141/PDF178 lê ferida, praga, com o latim uulnus super uulnus e Dillmann, Lexicon 1262, e observa que os manuscritos confundem as duas guturais (38 44 48 escrevem ጽልእ); o 3Q5 1 tem um termo de sentido tumulto, aflição. O Leslau não traz ṣəlʿān como lema; a forma em -ān segue o par ṣəlʾ, ṣəlʾān. Marca [?] retirada na revisão F49. ስምዓተ ፡ እኩይ: más notícias; o Leslau dá səmʿat, testemunho, fama, e səm(ə)ʿ, rumor, notícia (p.501/PDF553); a forma com ā não está impressa como lema. A série: ገበጥባጥ, mal do ventre (Leslau gabaṭbāṭ p.180/PDF232: stomach disease, hookworm; gabṭ, cólica); አስሐትያ, neve (ʾasḥatəyā p.42/PDF94: snow, frost, ice, hail); በረድ, granizo; ሐመዳ, geada (ḥamadā p.232/PDF284: snow, hoarfrost, frost); ነበርጻው, febre (nabarṣāw p.384/PDF436: heat, fever); ሰከሕካሕ, sakahkah[?], porque o Leslau só registra sakāḥkāḥ, palha (p.496/PDF548), sentido que não cabe na série, e o CSCO511 p.142/PDF179 traduz cold pelo latim, dizendo que a palavra não aparece em outro lugar; ሰዖዛዝ, entorpecimento, sentido tirado do verbo ʾasʿozaza (Leslau p.481/PDF533 e p.81/PDF133: become cramped, grow stiff, be benumbed), porque o substantivo não tem glosa própria; መጥባሕት, faca (maṭbāḥt p.585/PDF637: sword, dagger, knife), a palavra de 18:5, mantida para distinguir de ሰይፍ, espada; ፂዋዌ, cativeiro. Os seis transliterados do primeiro português foram trocados pelas glosas do Leslau, menos sakahkah. CSCO511 p.142/PDF179 lê na mesma ordem stomach pains, snow, hail, frost, fever, cold, numbness, sword. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j23-n14"></a>
 
@@ -371,7 +371,7 @@ CSCO510 p.125-132/PDF142-149, 23:17. ሰቆራር: abominação (Leslau saqorār
 
 ### J23-N18: Semente de videira; por causa
 
-CSCO510 p.125-132/PDF142-149, 23:18. ዘርአ ፡ ወይን: semente de videira, construto do ge’ez de trabalho. CSCO511 p.144/PDF181: o latim e os manuscritos 17 e 44 têm semente e vinho e óleo, que VanderKam julga a leitura original, com perda de um ወ no etíope. ካሕድ: negação (Leslau kāḥd p.279/PDF331: lack of faith, apostasy, impiety, denial, rebellion). ኵሉ pode ligar-se a obras ou a negação: completa negação; CSCO511 p.144-145/PDF181-182 prefere a segunda. እምቅድመ ፡ ውሉደ ፡ ሰብእ: literal de diante dos filhos dos humanos; por causa[?] segue o sentido que o CSCO511 p.145/PDF182 dá pela preposição hebraica por trás.
+CSCO510 p.125-132/PDF142-149, 23:18. ዘርአ ፡ ወይን: semente de videira, construto do ge’ez de trabalho. CSCO511 p.144/PDF181: o latim e os manuscritos 17 e 44 têm semente e vinho e óleo, que VanderKam julga a leitura original, com perda de um ወ no etíope. ካሕድ: negação (Leslau kāḥd p.279/PDF331: lack of faith, apostasy, impiety, denial, rebellion). ኵሉ pode ligar-se a obras ou a negação: completa negação; CSCO511 p.144-145/PDF181-182 prefere a segunda. እምቅድመ ፡ ውሉደ ፡ ሰብእ: literal de diante dos filhos dos humanos (Leslau qdm p.421/PDF473: ʾəmqədma, from before, from the presence of). Por causa é o sentido: o latim lê por causa do mal de, e o CSCO511 p.145/PDF182 supõe por trás o hebraico מפני. Marca [?] retirada na revisão F49.
 
 <a id="j23-n19"></a>
 
@@ -389,7 +389,7 @@ CSCO510 p.125-132/PDF142-149, 23:20. አስይፍት: espadas, plural de ሰይ�
 
 ### J23-N21: Serão chamados
 
-CSCO510 p.125-132/PDF142-149, 23:21. ወስመ ፡ ዐቢየ ፡ ይሰመዩ: e serão chamados [por] grande nome[?]. ይሰመዩ é passivo; o por não está no ge’ez e foi posto entre colchetes. CSCO511 p.145-146/PDF182-183 lê a forma ativa, quase idêntica, mencionarão o grande nome, com Charles, Littmann, Hartom, Berger e o latim; a frase seguinte, e não em verdade e não em justiça, combina melhor com essa leitura. Fica o passivo do impresso, com a dúvida marcada. በፍኖተ ፡ ጽድቅ: no caminho de justiça; a preposição በ deixa em aberto se é para onde não se voltam, e o português ficou com [?]. ትእግልት: extorsão (Leslau taʿ(ə)gəlt p.59/PDF111: fraud, extortion, robbery). ቅድሳተ ፡ ቅዱስ: as santidades do santo; o CSCO511 entende o santo dos santos. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.125-132/PDF142-149, 23:21. ወስመ ፡ ዐቢየ ፡ ይሰመዩ: e serão chamados [por] grande nome[?]. ይሰመዩ é passivo; o por não está no ge’ez e foi posto entre colchetes. CSCO511 p.145-146/PDF182-183 lê a forma ativa, quase idêntica, mencionarão o grande nome, com Charles, Littmann, Hartom, Berger e o latim; a frase seguinte, e não em verdade e não em justiça, combina melhor com essa leitura. Fica o passivo do impresso, com a dúvida marcada. O aparato (CSCO510 p.130/PDF147) dá ይወድዩ no ms. 9, e o 38 acrescenta ይወድዩ ፡ ወ antes do verbo; o 44 tem outra grafia, que parece ser a forma ativa, mas a imagem não dá certeza. O CSCO511 p.146/PDF183 diz que as duas formas são quase iguais na escrita. በፍኖተ ፡ ጽድቅ: no caminho de justiça; a preposição በ deixa em aberto se é para onde não se voltam, e o português ficou com [?]. ትእግልት: extorsão (Leslau taʿ(ə)gəlt p.59/PDF111: fraud, extortion, robbery). ቅድሳተ ፡ ቅዱስ: as santidades do santo; o CSCO511 entende o santo dos santos. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j23-n22"></a>
 
@@ -425,7 +425,7 @@ CSCO510 p.125-132/PDF142-149, 23:26. Comparado com o apoio CSCO511 p.135-149/PDF
 
 ### J23-N27: Dia após dias
 
-CSCO510 p.125-132/PDF142-149, 23:27. ትውልድ ፡ እምትውልድ ፡ ወዕለት ፡ እመዋዕል: geração após geração e dia após dias[?]; as duas expressões têm a mesma forma, e o primeiro português pôs dia de dias, corrigido para seguir o par. CSCO511 p.148/PDF185 traduz day by day. ይእኅዛ é feminino plural, com os dias por sujeito; os filhos dos humanos fica sem verbo próprio, e Charles emendou. O fim do versículo fica literal, como o CSCO511 recomenda.
+CSCO510 p.125-132/PDF142-149, 23:27. ትውልድ ፡ እምትውልድ ፡ ወዕለት ፡ እመዋዕል: geração após geração e dia após dias; as duas expressões têm a mesma forma, e o primeiro português pôs dia de dias, corrigido para seguir o par. CSCO511 p.148/PDF185 traduz day by day e trata ትውልድ ፡ እምትውልድ como expressão fixa. O aparato (CSCO510 p.131/PDF148) dá ዕለት no lugar de መዋዕል, dia após dia, em 39 42 47 48 58; o plural dias do impresso fica literal. Marca [?] retirada na revisão F49. ይእኅዛ é feminino plural, com os dias por sujeito; os filhos dos humanos fica sem verbo próprio, e Charles emendou. O fim do versículo fica literal, como o CSCO511 recomenda.
 
 <a id="j23-n28"></a>
 

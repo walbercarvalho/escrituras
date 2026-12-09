@@ -124,5 +124,13 @@
     "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
     "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
     "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 22-26 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "24:33",
+    "recebido": "ወተቈርዐ",
+    "trabalho": "ወተቈርፀ",
+    "fonte": "CSCO510 p.138/PDF155, linha 5, imagem ampliada 7x (sessão) e 18x (leitor C); lema do aparato da mesma página: ወ (+ ዘ 44) ተቈርፀ (ተቈጸረ 9 38); Leslau qaraṣa, qʷaraṣa p.444/PDF496, passivo taqʷarṣa, imagem aberta",
+    "motivo": "O impresso tem ፀ, com o traço horizontal por dentro, que falta no ዐ de ጸውዐት (linha 8); o lema do aparato tem a mesma letra. Passivo de ቈረጸ, incise, engrave, com ፀ por ጸ; a nota antiga, que lia ዐ, fica superada. O português gravado perde a marca [?].",
+    "limite": "Apenas arquivos de trabalho alterados; original recebido preservado. Revisão F49, 09/12/2026."
   }
 ]

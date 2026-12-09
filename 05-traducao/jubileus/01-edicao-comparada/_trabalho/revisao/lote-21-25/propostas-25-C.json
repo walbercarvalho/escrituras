@@ -1,0 +1,46 @@
+[
+ {
+  "unidade": "25:14",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "CSCO511 p.161/PDF198 o toma como sujeito, sem nota.",
+  "novo": "CSCO511 p.161/PDF198 o toma como sujeito, sem nota. No aparato (CSCO510 p.141/PDF158), só o corretor do ms. 42 tem o nominativo መንፈስ ፡ ጽድቅ; 39 47 48 58 e o texto de 42 têm መንፈሰ ፡ ቅዱስ, também acusativo; 20 25 têm o verbo no feminino, ወረደት; 12 acrescenta ላዕሌሃ, sobre ela.",
+  "motivo": "A dúvida continua; o aparato mostra que o acusativo é a leitura de quase todos e que só uma correção tardia o resolve.",
+  "evidencia": "መንፈሰ ፡ ጽድቅ; CSCO510 p.141/PDF158 linha 4 e aparato 25:14 (ampliação); CSCO511 p.161/PDF198 nota antiga, não reaberta nesta página",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "25:15",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "mais que[?]: እም pode ser mais que (Yaaqob abençoado acima de todos, CSCO511) ou dentre (o Senhor bendito por todas as gerações; o ms. 38 omite እም). Rebqa passa de falar ao Senhor a falar a Yaaqob; o ms. 12 acrescenta levantou-se e disse para suavizar (CSCO511). Ambiguidade do ge’ez.",
+  "evidencia": "ወኪያከ ፡ ይባርክ ፡ እምኵሉ; CSCO510 p.141/PDF158 linha 7 e aparato 25:15; CSCO511 p.161/PDF198 nota may he bless you",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "25:19",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "na tenda dela[?]: o aparato não registra variante para በሕይመታ; o CSCO511 traduz her lifetime sem discutir a forma, como se fosse ሕይወት. A leitura tenda é a do impresso e do Leslau (ḫaymat), mas o sentido na frase continua incerto.",
+  "evidencia": "በሕይመታ; CSCO510 p.142/PDF159 linha 2 e aparato 25:19; CSCO511 p.162/PDF199 nota her lifetime; Leslau p.269/PDF321 vem da nota antiga, não reaberto",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "25:23",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Senhor do mundo[?]: ዓለም admite mundo e eterno; o CSCO511 escolhe eternal e registra que Dillmann, Littmann, Charles e Berger leram world. Ambiguidade do ge’ez; a nota já diz isso.",
+  "evidencia": "እግዚአ ፡ ዓለም; CSCO511 p.163/PDF200 nota eternal",
+  "confianca": "alta"
+ }
+]

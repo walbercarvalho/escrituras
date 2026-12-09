@@ -1,0 +1,79 @@
+[
+ {
+  "unidade": "24:19",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "o aparato registra ፋንጋ e ፍንጋ.",
+  "novo": "o aparato registra ፋንጋ em 9 12 17 21 42 47 48 58 63 e ፍንጋ em 38 39 44; a forma com -ra- do impresso é a dos manuscritos que o aparato não lista aqui, e é ela que lembra o grego φάραγγα.",
+  "motivo": "A dúvida continua; a nota passa a dizer quantos manuscritos têm cada forma.",
+  "evidencia": "በፍራንጋ; CSCO510 p.135/PDF152 linha 8 e aparato 24:19; Leslau fəngā p.162/PDF214 col. b; CSCO511 p.153/PDF190 nota antiga, não reaberta",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "24:23",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "o primeiro[?] que",
+  "novo": "o anterior, que",
+  "motivo": "ዘቀዳሚ é locução registrada no Leslau, za-qadāmi, former, previous; o CSCO511 lê o altar que Abraham tinha construído antes, e os manuscritos 38 e 44, que mudam a palavra de lugar, leem o mesmo sentido. O primeiro que Abreham construíra afirmava um fato que o texto não diz.",
+  "evidencia": "ምሥዋዐ ፡ ዘቀዳሚ ፡ ዘሐነጸ; Leslau qdm p.421/PDF473 col. a ((za-qadāmi 'former, previous')); CSCO510 p.136/PDF153 linha 7 e aparato (ዘ (om. 21) ቀዳሚ] om. 38 44; ሐነጸ²] + ቀዳሚ 44; + ዘቀዳሚ 38); CSCO511 p.155/PDF192 texto e nota",
+  "confianca": "média"
+ },
+ {
+  "unidade": "24:23",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "ምሥዋዐ ፡ ዘቀዳሚ ፡ ዘሐነጸ: um altar, o primeiro[?] que Abreham construíra. O CSCO511 p.155/PDF192 lê o altar que Abraham tinha construído antes: Yeshaq reconstrói o altar de Abreham. As duas leituras ficam.",
+  "novo": "ምሥዋዐ ፡ ዘቀዳሚ ፡ ዘሐነጸ: um altar, o anterior, que Abreham construíra. ዘቀዳሚ é locução registrada no Leslau, za-qadāmi, former, previous (qdm p.421/PDF473). O CSCO511 p.155/PDF192 lê o altar que Abraham tinha construído antes: Yeshaq reconstrói o altar de Abreham. No aparato (CSCO510 p.136/PDF153), 44 põe ቀዳሚ depois do segundo ሐነጸ, e 38 põe ዘቀዳሚ depois de አቡሁ; as duas mudanças leem o mesmo sentido. O primeiro português tinha o primeiro[?]; marca retirada na revisão F49.",
+  "motivo": "Nota acompanha o português.",
+  "evidencia": "Leslau p.421/PDF473; CSCO510 p.136/PDF153; CSCO511 p.155/PDF192",
+  "confianca": "média"
+ },
+ {
+  "unidade": "24:27",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "sob opressão[?]: o impresso tem ግፉዕ, particípio (oprimido), e dez manuscritos ግፍዕ, opressão; o CSCO511 lê under pressure. Sob coação ou injustamente seguem possíveis. Variante e sentido em aberto; a nota já diz isso.",
+  "evidencia": "በግፉዕ; CSCO510 p.136/PDF153 linha 16 e aparato (ግፉዕ]ግፍዕ 9 21 35 39 42 44 47 48 58 63; ...); Leslau gafʿa p.183/PDF235 col. b; CSCO511 p.156/PDF193 nota under pressure",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "24:33",
+  "frente": "C",
+  "tipo": "achado de transcrição",
+  "campo": "geez",
+  "antigo": "",
+  "novo": "",
+  "motivo": "O impresso tem ወተቈርፀ, com ፀ, não ወተቈርዐ, a forma de trabalho. A letra tem o traço horizontal por dentro, que falta no ዐ de ጸውዐት (linha 8) e no ዕ de በዕለተ (linha 6); o lema do aparato tem a mesma letra, e 9 38 trazem ተቈጽረ, com ጸ. A forma faz sentido: passivo de qʷaraṣa, ቈረጸ, engrave, com ፀ por ጸ. A nota de 24:33 diz que o impresso reaberto tinha ዐ; esta leitura a contradiz. Troca da transcrição fica para a sessão principal, que deve reabrir a imagem.",
+  "evidencia": "CSCO510 p.138/PDF155 linha 5, ampliação a 18x, comparada com ጸውዐት linha 8 e በዕለተ linha 6; aparato 24:33 (ወ(+ ዘ 44) ተቈርፀ (ተቈጽረ 9 38)] om. 12 58); Leslau qaraṣa, qʷaraṣa p.444/PDF496 col. b",
+  "confianca": "média"
+ },
+ {
+  "unidade": "24:33",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "e gravado[?] a respeito",
+  "novo": "e gravado a respeito",
+  "motivo": "Com a letra ፀ do impresso, a palavra é o passivo de qʷaraṣa, ቈረጸ, incise, engrave, carve, e o CSCO511 lê inscribed. Depende do achado de transcrição acima.",
+  "evidencia": "ወተቈርፀ; Leslau p.444/PDF496 col. b (taqʷarṣa, passivo); CSCO510 p.138/PDF155 linha 5; CSCO511 p.159/PDF196",
+  "confianca": "média"
+ },
+ {
+  "unidade": "24:33",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "ወተቈርዐ: e gravado[?]. O Leslau não tem lema com qʷ-r-ʿ; os vizinhos qarʿa e kʷarʿa dão bater na cabeça (p.439/PDF491; p.289/PDF341), e engrave só aparece em qʷaraṣa, ቈረጸ, terminado em ጸ (p.444/PDF496). O impresso foi reaberto (CSCO510 p.138/PDF155, linha 5): a última letra é ዐ, comparada com ዕ de በዕለተ e com ፂ de ፂዋዌ na mesma página. Fica a forma impressa, e gravado vem do contexto, ao lado de escrito.",
+  "novo": "ወተቈርፀ: e gravado. O impresso tem ፀ (CSCO510 p.138/PDF155, linha 5, ampliação a 18x): a letra tem o traço horizontal por dentro, que falta no ዐ de ጸውዐት (linha 8) e no ዕ de በዕለተ (linha 6); o lema do aparato tem a mesma letra, e os manuscritos 9 e 38 trazem ተቈጽረ, com ጸ. É o passivo de qʷaraṣa, ቈረጸ, incise, engrave, carve (Leslau qaraṣa p.444/PDF496; passivo taqʷarṣa), com ፀ no lugar de ጸ. O CSCO511 p.159/PDF196 lê inscribed. A leitura anterior desta nota, ዐ, e a busca por qʷ-r-ʿ ficam superadas. Marca [?] retirada na revisão F49.",
+  "motivo": "Nota acompanha o português e o achado de transcrição.",
+  "evidencia": "CSCO510 p.138/PDF155; Leslau p.444/PDF496; CSCO511 p.159/PDF196",
+  "confianca": "média"
+ }
+]

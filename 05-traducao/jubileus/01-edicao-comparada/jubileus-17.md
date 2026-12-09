@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወበአሐዱ ፡ ዓመት ፡ ዘሱባዔ ፡ ኃምስ ፡ ኀደገ ፡ ጥበ ፡ ይስሐቅ ፡ በዝንቱ ፡ ኢዮቤልዉ ፡ ወገብረ ፡ አብርሃም ፡ ግዝአ ፡ ዐቢየ ፡ በወርኅ ፡ ሣልስ ፡ በዕለተ ፡ ኀደገ ፡ ጥበ ፡ ወልዱ ፡ ደስሐቅ ።
 
-E no primeiro ano da quinta semana Yeshaq deixou o peito, neste jubileu; e Abreham fez um grande banquete, no terceiro mês, no dia em que o seu filho Yeshaq[?] deixou o peito.
+E no primeiro ano da quinta semana Yeshaq deixou o peito, neste jubileu; e Abreham fez um grande banquete, no terceiro mês, no dia em que o seu filho Yeshaq deixou o peito.
 
 [Nota J17-N01](#j17-n01)
 
@@ -43,7 +43,7 @@ E Sara viu Yesmael brincando e dançando, e Abreham também alegrando-se com gra
 
 ወማሕዝን ፡ ቃሉ ፡ በቅድመ ፡ አዕይንተ ፡ አብርሃም ፡ በእንተ ፡ አመቱ ፡ ወበእንተ ፡ ወልዱ ፡ ከመ ፡ ይስድዶሙ ፡ እምኀቤሁ ።
 
-E a sua palavra foi aflitiva diante dos olhos de Abreham, por causa da sua serva e por causa do seu filho, que os expulsasse de junto de si.
+E a sua palavra [foi] aflitiva diante dos olhos de Abreham, por causa da sua serva e por causa do seu filho, que os expulsasse de junto de si.
 
 [Nota J17-N05](#j17-n05)
 
@@ -59,7 +59,7 @@ E Egziabher disse a Abreham: Não haja tristeza diante dos teus olhos por causa 
 
 ወበእንተ ፡ ወልዳሰ ፡ ለዛ ፡ ወለት ፡ ውስተ ፡ ዐቢይ ፡ ሕዝብ ፡ እሬስዮ ፡ እስመ ፡ እምዘርእከ ፡ ውእቱ ።
 
-E quanto ao filho desta moça, eu o farei grande povo, pois ele [é] da tua descendência.
+E quanto ao filho desta moça, eu o farei em grande povo, pois ele [é] da tua descendência.
 
 [Nota J17-N07](#j17-n07)
 
@@ -67,7 +67,7 @@ E quanto ao filho desta moça, eu o farei grande povo, pois ele [é] da tua desc
 
 ወጌሠ ፡ አብርሃም ፡ በነግህ ፡ ወነሥአ ፡ ሐባውዘ ፡ ወዝቀ ፡ ማይ ፡ ወአስከማ ፡ ለአጋር ፡ ወለሕፃን ፡ ወፈነዋ ፡
 
-E Abreham levantou-se cedo de manhã, tomou pães e um odre de água,[-os] sobre os ombros de Agar e do menino, e despediu-a.
+E Abreham levantou-se cedo de manhã, e tomou pães e um odre de água, e pôs[-os] sobre os ombros de Agar e do menino, e despediu-a.
 
 [Nota J17-N08](#j17-n08)
 
@@ -75,7 +75,7 @@ E Abreham levantou-se cedo de manhã, tomou pães e um odre de água,[-os] sobre
 
 ወሖረት ፡ ወታንጌጊ ፡ በገዳመ ፡ ቤርሳቦ ፡ ወተፈጸመ ፡ ማይ ፡ እምዝቅ ፡ ወጸምአ ፡ ሕፃን ፡ ወስእነ ፡ ሐዊረ ፡ ወወድቀ ።
 
-E ela foi e andava errante no deserto de Bersabo; e a água do odre acabou, e o menino teve sede, não pôde andar e caiu.
+E ela foi e andava errante no deserto de Bersabo; e a água do odre acabou, e o menino teve sede, e não pôde andar, e caiu.
 
 [Nota J17-N09](#j17-n09)
 
@@ -91,7 +91,7 @@ E a mãe dele o tomou, e, indo, lançou-o debaixo de uma oliveira; e foi e sento
 
 ወይቤላ ፡ መልአክ ፡ አምላክ ፡ አሐዱ ፡ እምቅዱሳን ፡ ምንተ ፡ ትበክዪ ፡ አንቲ ፡ አጋር ፡ ተንሢአኪ ፡ ንሥእዮ ፡ ለሕፃን ፡ ወአኀዝዮ ፡ በእዴኪ ፡ እስመ ፡ ሰምዐ ፡ እግዚአብሔር ፡ ቃለኪ ፡ ወርእዮ ፡ ለሕፃን ።
 
-E disse-lhe um anjo de Amlak, um dos santos: Por que choras, tu, Agar? Levanta-te, toma o menino e segura-o com a tua mão, pois Egziabher ouviu a tua voz e viu o menino.
+E disse-lhe um anjo de Amlak, um dos santos: Por que choras, tu, Agar? Levantando-te, toma o menino e segura-o com a tua mão, pois Egziabher ouviu a tua voz e viu o menino.
 
 [Nota J17-N11](#j17-n11)
 
@@ -99,7 +99,7 @@ E disse-lhe um anjo de Amlak, um dos santos: Por que choras, tu, Agar? Levanta-t
 
 ወከሠተት ፡ አዕይንቲሃ ፡ ወርእየት ፡ ዐዘቅተ ፡ ማይ ፡ ወሖረት ፡ ወመልአት ፡ ዝቃ ፡ ማየ ፡ ወአስተየት ፡ ሕፃና ። ወተንሥአት ፡ ወሖረት ፡ መንገለ ፡ በድወ ፡ ፍራም ።
 
-E ela abriu os seus olhos e viu um poço de água; e foi, encheu de água o seu odre e deu de beber ao seu menino. E levantou-se e foi em direção ao deserto de Feram.
+E ela abriu os seus olhos e viu um poço de água; e foi, e encheu de água o seu odre e deu de beber ao seu menino. E levantou-se e foi em direção ao deserto de Feram.
 
 [Nota J17-N12](#j17-n12)
 
@@ -139,7 +139,7 @@ E veio o governante Mastema e disse diante de Amlak: Eis que Abreham ama Yeshaq,
 
 ወእግዚአብሔር ፡ ያአምር ፡ ከመ ፡ መሃይምን ፡ አብርሃም ፡ በኵሉ ፡ ምንዳቤ ፡ ዘይቤሎ ፡ እስመ ፡ አመክሮ ፡ በምድሩ ፡ ወበዐባር ፡ ወአመክሮ ፡ በብዕለ ፡ ነገሥት ። ወአመክሮ ፡ ካዕበ ፡ በብእሲቱ ፡ እንዘ ፡ ትትሀየድ ፡ ወበክስበት ፡ ወአመክሮ ፡ በይስማዔል ፡ ወበአጋር ፡ አመቱ ፡ አመ ፡ ፈነዎሙ ።
 
-E Egziabher sabia que Abreham [era] crente em toda aflição que lhe dissera, pois o provara com a sua terra e com a fome, e o provara com a riqueza dos reis; e o provara outra vez com a sua mulher, quando foi arrebatada, e com a circuncisão; e o provara com Yesmael e com Agar, a sua serva, quando os despediu.
+E Egziabher sabia que Abreham [era] crente em toda aflição que lhe dissera, pois o provara com a sua terra e com a fome, e o provara com a riqueza dos reis; e o provara outra vez com a sua mulher, sendo arrebatada, e com a circuncisão; e o provara com Yesmael e com Agar, a sua serva, quando os despediu.
 
 [Nota J17-N17](#j17-n17)
 
@@ -157,7 +157,7 @@ E em tudo em que o provou foi achado fiel, e a sua alma não se impacientou, e n
 
 ### J17-N01: Deixou o peito; banquete
 
-CSCO510 p.99-102/PDF116-119, 17:1. ኀደገ ፡ ጥበ: deixou o peito, isto é, foi desmamado (Leslau ṭəb p.587/PDF639, que registra a locução ḫadaga ṭəb-a, be weaned, literal he abandoned the breast). ግዝአ: banquete (Leslau gəzʾ p.210/PDF262: banquet, feast). No fim do versículo o impresso traz ደስሐቅ, com ደ inicial; o lema do aparato é ወልዱ ፡ ይስሐቅ. Provável erro tipográfico do impresso; a forma impressa fica no texto ge’ez de trabalho e a tradução lê Yeshaq[?]. CSCO511 p.102/PDF139 lê Isaac, sem nota sobre a letra. Transcrição corrigida contra o impresso: recebido ኀድገ, impresso ኀደገ; CSCO510 p.99/PDF116, linha 3, ampliação; sem lema no aparato. Segunda letra ደ de primeira ordem, igual à de ኀደገ na linha 1: desmamou.
+CSCO510 p.99-102/PDF116-119, 17:1. ኀደገ ፡ ጥበ: deixou o peito, isto é, foi desmamado (Leslau ṭəb p.587/PDF639, que registra a locução ḫadaga ṭəb-a, be weaned, literal he abandoned the breast). ግዝአ: banquete (Leslau gəzʾ p.210/PDF262: banquet, feast). No fim do versículo o impresso traz ደስሐቅ, com ደ inicial; o lema do aparato é ወልዱ ፡ ይስሐቅ. Erro tipográfico do impresso: o lema do aparato na mesma página, ወልዱ ፡ ይስሐቅ] tr. 20, mostra que o texto editado é ይስሐቅ (CSCO510 p.99/PDF116, linha 3 e aparato, ampliação). A forma impressa fica no texto ge’ez de trabalho, conforme a F37, e a tradução lê Yeshaq. CSCO511 p.102/PDF139 lê Isaac, sem nota sobre a letra. Transcrição corrigida contra o impresso: recebido ኀድገ, impresso ኀደገ; CSCO510 p.99/PDF116, linha 3, ampliação; sem lema no aparato. Segunda letra ደ de primeira ordem, igual à de ኀደገ na linha 1: desmamou.
 
 <a id="j17-n02"></a>
 
@@ -217,7 +217,7 @@ CSCO510 p.99-102/PDF116-119, 17:10. ኤልያስ: oliveira (Leslau ʾelyās p.21
 
 ### J17-N11: Sem escolha difícil
 
-CSCO510 p.99-102/PDF116-119, 17:11. Comparado com o apoio CSCO511 p.102-105/PDF139-142: sem diferença de sentido que pedisse ajuste.
+CSCO510 p.99-102/PDF116-119, 17:11. Comparado com o apoio CSCO511 p.102-105/PDF139-142: sem diferença de sentido que pedisse ajuste, salvo a forma de ተንሢአኪ: gerúndio da segunda pessoa feminina, levantando-te. O apoio traz o imperativo (get up); o aparato registra o imperativo ተንሥኢ só nos manuscritos 21 e 38 (CSCO510 p.100/PDF117, aparato de 17:11).
 
 <a id="j17-n12"></a>
 
@@ -253,7 +253,7 @@ CSCO510 p.99-102/PDF116-119, 17:16. ያስተአድሞ: compraz-se nele, acha-o 
 
 ### J17-N17: As provas
 
-CSCO510 p.99-102/PDF116-119, 17:17. ዐባር: fome, carestia (Leslau ʿabār p.54/PDF106: drought, famine). ትትሀየድ: foi arrebatada (Leslau tahayda p.220/PDF272, passivo de heda: take by force, carry away by force). ክስበት: circuncisão (Leslau kəsbat p.295/PDF347). ብዕለ ፡ ነገሥት: riqueza dos reis; CSCO511 p.105/PDF142 registra que Goldmann e Hartom emendaram para dez reis, emenda que VanderKam recusa. Fica o ge’ez. As duas ocorrências de ወአመክሮ neste versículo foram retificadas contra o impresso (ver abaixo). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ወአመከሮ, impresso ወአመክሮ; CSCO510 p.101/PDF118, linha 16, ampliação; lema do aparato አመክሮ (-ከ- 48). Terceira letra ክ, igual à de አመክሮ na linha 15 e à de ዘታሜክሮ na linha 14. Transcrição corrigida contra o impresso: recebido ወአመከሮ, impresso ወአመክሮ; CSCO510 p.101/PDF118, linha 16, ampliação; lema do aparato na p.102 (-ከ- 48). Mesma letra das outras ocorrências.
+CSCO510 p.99-102/PDF116-119, 17:17. ዐባር: fome, carestia (Leslau ʿabār p.54/PDF106: drought, famine). እንዘ ፡ ትትሀየድ: sendo arrebatada (Leslau tahayda p.220/PDF272, passivo de heda: take by force, carry away by force). ክስበት: circuncisão (Leslau kəsbat p.295/PDF347). ብዕለ ፡ ነገሥት: riqueza dos reis; CSCO511 p.105/PDF142 registra que Goldmann e Hartom emendaram para dez reis, emenda que VanderKam recusa. Fica o ge’ez. As duas ocorrências de ወአመክሮ neste versículo foram retificadas contra o impresso (ver abaixo). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ወአመከሮ, impresso ወአመክሮ; CSCO510 p.101/PDF118, linha 16, ampliação; lema do aparato አመክሮ (-ከ- 48). Terceira letra ክ, igual à de አመክሮ na linha 15 e à de ዘታሜክሮ na linha 14. Transcrição corrigida contra o impresso: recebido ወአመከሮ, impresso ወአመክሮ; CSCO510 p.101/PDF118, linha 16, ampliação; lema do aparato na p.102 (-ከ- 48). Mesma letra das outras ocorrências.
 
 <a id="j17-n18"></a>
 

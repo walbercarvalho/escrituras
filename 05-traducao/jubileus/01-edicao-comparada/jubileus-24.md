@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወኮነ ፡ እምድኅረ ፡ ሞተ ፡ አብርሃም ፡ ባረኮ ፡ እግዚአብሔር ፡ ለይስሐቅ ፡ ወልዱ ፡ ወተንሥአ ፡ እምኬብሮን ፡ ወሖረ ፡ ወኀደረ ፡ ኀበ ፡ ዐዘቅተ ፡ ራእይ ፡ በዓመት ፡ አሐዱ ፡ ዘሣልስ ፡ ሱባዔ ፡ ዘዝ ፡ ኢዩቤሌዉ ፡ ሰብዐተ ፡ ዓመተ ፡
 
-E aconteceu, depois que Abreham morreu, [que] Egziabher abençoou Yeshaq, seu filho; e ele levantou-se de Kebron, foi e habitou junto ao Poço da Visão, no ano um da terceira semana deste jubileu, sete anos.
+E aconteceu, depois que Abreham morreu, [que] Egziabher abençoou Yeshaq, seu filho; e [ele] levantou-se de Kebron, e foi e habitou junto ao Poço da Visão, no ano um da terceira semana deste jubileu, sete anos.
 
 [Nota J24-N01](#j24-n01)
 
@@ -35,7 +35,7 @@ E Yaaqob cozinhou um cozido de lentilha, e Esaw veio do campo faminto e disse a 
 
 ወይቤ ፡ ዔሳው ፡ በልቡ ፡ አነ ፡ እመውት ፡ ለምንትዝ ፡ ቀዲመ ፡ ተወልዶ ፡ ወይቤሎ ፡ ለያዕቆብ ፡ ወሀብኩከ ።
 
-E Esaw disse no seu coração: Eu morrerei; para que [me serve] isto, o ter nascido primeiro? E disse a Yaaqob: Dei-ta.
+E Esaw disse no seu coração: Eu morrerei; para que [me serve] isto, o ter nascido primeiro? E disse a Yaaqob: Dei-te.
 
 [Nota J24-N04](#j24-n04)
 
@@ -59,7 +59,7 @@ E Yaaqob deu a seu irmão Esaw pão e cozido, e comeu até se saciar; e Esaw des
 
 ወልህቀ ፡ ያዕቆብ ፡ ወዔሳውሰ ፡ ተትሕተ ፡ እምዕበዩ ፡
 
-E Yaaqob cresceu, e Esaw foi rebaixado da sua grandeza.
+E Yaaqob cresceu, e Esaw, porém, foi rebaixado da sua grandeza.
 
 [Nota J24-N07](#j24-n07)
 
@@ -67,7 +67,7 @@ E Yaaqob cresceu, e Esaw foi rebaixado da sua grandeza.
 
 ወኮነ ፡ ዐባር ፡ ዲበ ፡ ምድር ፡ ወመጽአ ፡ ይስሐቅ ፡ ይረድ ፡ ግብጽ ፡ በካልእ ፡ ዓመት ፡ ዘዝ ፡ ሱባዔ ፡ ወሖረ ፡ ኀበ ፡ ንጉሠ ፡ ፍልስጥኤም ፡ ጌራሮሃ ፡ ኀበ ፡ አቤሜሌክ ።
 
-E houve fome sobre a terra, e Yeshaq veio para descer a Gebts, no segundo ano desta semana; e foi ao rei dos Felsteem, a Geraro, a Abemelek.
+E houve fome sobre a terra, e Yeshaq veio [para] descer a Gebts, no segundo ano desta semana; e foi ao rei dos Felsteem, a Geraro, a Abemelek.
 
 [Nota J24-N08](#j24-n08)
 
@@ -91,7 +91,7 @@ Pois a ti e à tua descendência darei toda esta terra, e confirmarei o meu jura
 
 ወይትባረኩ ፡ በዘርእከ ፡ ኵሎሙ ፡ አሕዛበ ፡ ምድር ፡ ህየንተ ፡ ሰምዐ ፡ አቡከ ፡ ቃለ ፡ ዚአየ ፡ ወዐቀበ ፡ ዑቃቤየ ፡ ወትእዛዛትየ ፡ ወሕገጊየ ፡ ወሥርዓትየ ፡ ወኪዳንየ ። ወይእዜኒ ፡ ስማዕ ፡ ቃልየ ፡ ወኅድር ፡ ውስተዛ ፡ ምድር ፡
 
-E serão abençoadas na tua descendência todas as nações da terra, porque o teu pai ouviu a voz minha e guardou a minha guarda, os meus mandamentos, as minhas leis, a minha ordenação e a minha aliança. E agora ouve a minha voz e habita nesta terra.
+E serão abençoadas na tua descendência todas as nações da terra, porque o teu pai ouviu a voz minha e guardou a minha guarda e os meus mandamentos e as minhas leis e a minha ordenação e a minha aliança. E agora ouve a minha voz e habita nesta terra.
 
 [Nota J24-N11](#j24-n11)
 
@@ -107,7 +107,7 @@ E habitou em Geraro três semanas de anos.
 
 ወአዘዘ ፡ አቤሜሌክ ፡ በእንቲአሁ ፡ ወበእንተ ፡ ኵሉ ፡ ዘዚአሁ ፡ እንዘ ፡ ይብል ፡ ኵሉ ፡ ሰብእ ፡ ዘይለክፎ ፡ ወለኵሉ ፡ ዘዚአሁ ፡ ሞተ ፡ ይሙት ።
 
-E Abemelek deu ordem a respeito dele e a respeito de tudo o que [era] dele, dizendo: Todo humano que o tocar, ou a qualquer coisa sua, morrerá de morte.
+E Abemelek deu ordem a respeito dele e a respeito de tudo o que [era] dele, dizendo: Todo humano que o tocar, e a tudo o que [é] dele, morrerá de morte.
 
 [Nota J24-N13](#j24-n13)
 
@@ -115,7 +115,7 @@ E Abemelek deu ordem a respeito dele e a respeito de tudo o que [era] dele, dize
 
 ወልህቀ ፡ ይስሐቅ ፡ በፍልስጥኤም ፡ ወኮነ ፡ ሎቱ ፡ ጥሪት ፡ ብዙኅ ፡ አልህምት ፡ ወአባግዕ ፡ ወአግማል ፡ ወአእዱግ ፡ ወጥሪት ፡ ብዙኅ ፡
 
-E Yeshaq cresceu entre os Felsteem, e teve muitos bens: bois, ovelhas, camelos e jumentos, e muitos bens.
+E Yeshaq cresceu entre os Felsteem, e houve para ele muitos bens: bois e ovelhas e camelos e jumentos, e muitos bens.
 
 [Nota J24-N14](#j24-n14)
 
@@ -187,7 +187,7 @@ E Egziabher apareceu-lhe naquela noite, no início do primeiro mês, e disse-lhe
 
 ወሐነጸ ፡ ህየ ፡ ምሥዋዐ ፡ ዘቀዳሚ ፡ ዘሐነጸ ፡ አብርሃም ፡ አቡሁ ። ወጸውዐ ፡ በስመ ፡ እግዚአብሔር ። ወሦዐ ፡ መሥዋዕተ ፡ ለአምላከ ፡ አብርሃም ፡ አቡሁ ፡
 
-E construiu ali um altar, o primeiro[?] que Abreham, seu pai, construíra; e invocou pelo nome de Egziabher, e ofereceu sacrifício ao Amlak de Abreham, seu pai.
+E construiu ali um altar, o anterior, que Abreham, seu pai, construíra; e invocou pelo nome de Egziabher, e ofereceu sacrifício ao Amlak de Abreham, seu pai.
 
 [Nota J24-N23](#j24-n23)
 
@@ -227,7 +227,7 @@ E Yeshaq soube naquele dia que jurara a eles sob opressão[?], para fazer paz co
 
 ወረገሞሙ ፡ ይስሐቅ ፡ በይእቲ ፡ ዕለት ፡ ለፍልስጥኤም ፡ ወይቤ ፡ ርጉም ፡ ፍልስጥኤም ፡ ለዕለተ ፡ መዓት ፡ ወቍጥዓ ፡ እማእከለ ፡ ኵሉ ፡ አሕዛብ ። የሀቦ ፡ እግዚአብሔር ፡ ለዝንጓጔ ፡ ወለመርገም ፡ ወለመዓት ፡ ወቍጥዓ ፡ በእደ ፡ ኃጥኣን ፡ አሕዛብ ፡ ወውስተ ፡ እደ ፡ ኬጥኤም ፡
 
-E Yeshaq amaldiçoou naquele dia os Felsteem, e disse: Maldito [seja] Felsteem para o dia da ira e da cólera, do meio de todas as nações; Egziabher o entregue ao escárnio, à maldição, à ira e à cólera, na mão das nações pecadoras e na mão dos Keteem.
+E Yeshaq amaldiçoou naquele dia os Felsteem, e disse: Maldito [seja] Felsteem para o dia da ira e da cólera, do meio de todas as nações; Egziabher o entregue ao escárnio e à maldição e à ira e à cólera, na mão das nações pecadoras e na mão dos Keteem.
 
 [Nota J24-N28](#j24-n28)
 
@@ -243,7 +243,7 @@ E quem escapar da espada do inimigo e dos Keteem, o povo justo os extirpará em 
 
 ወአልቦ ፡ ተኀድጎ ፡ ሎሙ ፡ ተረፈ ፡ ወዘይድኅን ፡ አመ ፡ ዕለተ ፡ መዓተ ፡ ኵነኔ ። እስመ ፡ ለሐጕል ፡ ወለሥራዌ ፡ ወለሰስሎ ፡ እምድር ፡ ኵሉ ፡ ዘርአ ፡ ፍልስጥኤም ፡ ወአልቦ ፡ እንከ ፡ ለኵሉ ፡ ክፍቱር ፡ ምንተኒ ፡ ስመ ፡ ዘተረፈ ፡ ወዘርአ ፡ በላዕለ ፡ ምድር ፡
 
-E não lhes será deixado resto nem quem escape no dia da ira do julgamento; pois para a perdição, para a extirpação e para a remoção da terra [é] toda a descendência dos Felsteem; e não haverá mais para todo Keftur nome algum que reste, nem descendência sobre a terra.
+E não lhes será deixado resto nem quem escape no dia da ira do julgamento; pois para a perdição e para a extirpação e para a remoção da terra [é] toda a descendência dos Felsteem; e não haverá mais para todo Keftur nome algum que reste, nem descendência sobre a terra.
 
 [Nota J24-N30](#j24-n30)
 
@@ -251,7 +251,7 @@ E não lhes será deixado resto nem quem escape no dia da ira do julgamento; poi
 
 እስመ ፡ እመኒ ፡ እስከ ፡ ሰማይ ፡ ዐርገ ፡ እምህየ ፡ ይወርድ ፡ ወእመኒ ፡ ጸንዐ ፡ ውስተ ፡ ምድር ፡ እምህየ ፡ ይትመላሕ ፡ ወእመኒ ፡ ተኀብአ ፡ ማእከለ ፡ አሕዛብ ፡ እምህየ ፡ ይሤሮ ፡ ወእመኒ ፡ ወረደ ፡ ውስተ ፡ ሲኦል ፡ በህየ ፡ ይበዝኅ ፡ ኵነኔሁ ። ወአልቦ ፡ ሎቱ ፡ በህየ ፡ ምንተኒ ፡ ሰላመ ፡
 
-Pois ainda que suba até o céu, dali descerá; e ainda que se firme na terra, dali será arrancado; e ainda que se esconda no meio das nações, dali o arrancará; e ainda que desça ao Siol, ali o seu julgamento se multiplicará, e não haverá para ele ali paz alguma.
+Pois ainda que suba até o céu, dali descerá; e ainda que se firme na terra, dali será arrancado; e ainda que se esconda no meio das nações, dali o extirpará; e ainda que desça ao Siol, ali o seu julgamento se multiplicará, e não haverá para ele ali paz alguma.
 
 [Nota J24-N31](#j24-n31)
 
@@ -265,9 +265,9 @@ E ainda que vá para o cativeiro, pela mão dos que buscam a sua alma, no meio d
 
 ## 33
 
-ወከመዝ ፡ ተጽሕፈ ፡ ወተቈርዐ ፡ በእንቲአሁ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ፡ ለገቢር ፡ ሎቱ ፡ በዕለተ ፡ ኵነኔ ፡ ከመ ፡ ይሠሮ ፡ እምድር ።
+ወከመዝ ፡ ተጽሕፈ ፡ ወተቈርፀ ፡ በእንቲአሁ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ፡ ለገቢር ፡ ሎቱ ፡ በዕለተ ፡ ኵነኔ ፡ ከመ ፡ ይሠሮ ፡ እምድር ።
 
-E assim foi escrito e gravado[?] a respeito dele nas tábuas do céu, para [o] fazer a ele no dia do julgamento, para arrancá-lo da terra.
+E assim foi escrito e gravado a respeito dele nas tábuas do céu, para [o] fazer a ele no dia do julgamento, para extirpá-lo da terra.
 
 [Nota J24-N33](#j24-n33)
 
@@ -295,7 +295,7 @@ CSCO510 p.132-138/PDF149-155, 24:3. ብርስን: lentilha (Leslau bərsən p.10
 
 ### J24-N04: O ter nascido primeiro
 
-CSCO510 p.132-138/PDF149-155, 24:4. ቀዲመ ፡ ተወልዶ: o ter nascido primeiro. ወሀብኩከ: dei-ta, perfeito. CSCO511 p.150/PDF187: E disse a Yaaqob: Dei-ta não está em Gn 25:32; o ms. 38 omite o trecho por salto.
+CSCO510 p.132-138/PDF149-155, 24:4. ቀዲመ ፡ ተወልዶ: o ter nascido primeiro. ወሀብኩከ: dei-te, perfeito; o objeto dado (a primazia) não está dito no ge’ez. CSCO511 p.150/PDF187: E disse a Yaaqob: Dei-ta não está em Gn 25:32; o ms. 38 omite o trecho por salto.
 
 <a id="j24-n05"></a>
 
@@ -385,7 +385,7 @@ CSCO510 p.132-138/PDF149-155, 24:18. ወተመዪጦሙ ፡ ከረዩ: tendo vol
 
 ### J24-N19: Feranga; Difícil
 
-CSCO510 p.132-138/PDF149-155, 24:19. በፍራንጋ: em Feranga[?]. O impresso traz mesmo በፍራንጋ (CSCO510 p.135/PDF152, conferido na leitura do apoio); o aparato registra ፋንጋ e ፍንጋ. O Leslau cita Jub 24:19 sob fəngā, ፍንጋ, com decayed, spoiled, fetid, e diz que Charles traduz valley (p.162/PDF214); não confirma nome de lugar. CSCO511 p.153/PDF190 traduz in the wadi, sem nota. Hipótese não confirmada no dicionário: empréstimo do grego φάραγγα, ravina, a palavra da LXX em Gn 26:17 e 26:19. Fica a transliteração com [?]. ተጋአዙ: disputaram (Leslau tagāʾaza p.174/PDF226: quarrel, dispute with one another). ዕጹብ ... ተዐጸቡ: Difícil ... foram difíceis, a mesma raiz (Leslau ʿəṣub e taʿaṣaba p.74/PDF126: hard, difficult; com sufixo, be hard for); o primeiro português pôs duros e perdeu o jogo, restituído. O massorético tem Eseq, contenda. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.132-138/PDF149-155, 24:19. በፍራንጋ: em Feranga[?]. O impresso traz mesmo በፍራንጋ (CSCO510 p.135/PDF152, conferido na leitura do apoio); o aparato registra ፋንጋ em 9 12 17 21 42 47 48 58 63 e ፍንጋ em 38 39 44; a forma com -ra- do impresso é a dos manuscritos que o aparato não lista aqui, e é ela que lembra o grego φάραγγα. O Leslau cita Jub 24:19 sob fəngā, ፍንጋ, com decayed, spoiled, fetid, e diz que Charles traduz valley (p.162/PDF214); não confirma nome de lugar. CSCO511 p.153/PDF190 traduz in the wadi, sem nota. Hipótese não confirmada no dicionário: empréstimo do grego φάραγγα, ravina, a palavra da LXX em Gn 26:17 e 26:19. Fica a transliteração com [?]. ተጋአዙ: disputaram (Leslau tagāʾaza p.174/PDF226: quarrel, dispute with one another). ዕጹብ ... ተዐጸቡ: Difícil ... foram difíceis, a mesma raiz (Leslau ʿəṣub e taʿaṣaba p.74/PDF126: hard, difficult; com sufixo, be hard for); o primeiro português pôs duros e perdeu o jogo, restituído. O massorético tem Eseq, contenda. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j24-n20"></a>
 
@@ -409,7 +409,7 @@ CSCO510 p.132-138/PDF149-155, 24:22. ወአብዝኆ ፡ አበዝኅ: multiplic
 
 ### J24-N23: O altar primeiro
 
-CSCO510 p.132-138/PDF149-155, 24:23. ምሥዋዐ ፡ ዘቀዳሚ ፡ ዘሐነጸ: um altar, o primeiro[?] que Abreham construíra. O CSCO511 p.155/PDF192 lê o altar que Abraham tinha construído antes: Yeshaq reconstrói o altar de Abreham. As duas leituras ficam. ምሥዋዐ foi retificado contra o impresso. Transcrição corrigida contra o impresso: recebido ምሥዋዕ, impresso ምሥዋዐ; CSCO510 p.136/PDF153, linha 7, ampliação; lema do aparato ምሥዋዐ (ምሥዋዕ ፡ በሀየ 12 38). Última letra ዐ, igual à de ወሦዐ na linha 8: acusativo, um altar. Transcrição corrigida contra o impresso: recebido አቡሁ ።, impresso አቡሁ ፡; CSCO510 p.136/PDF153, linha 9, ampliação. Pontuação: divisor de palavra no fim do versículo, como no impresso.
+CSCO510 p.132-138/PDF149-155, 24:23. ምሥዋዐ ፡ ዘቀዳሚ ፡ ዘሐነጸ: um altar, o anterior, que Abreham construíra. ዘቀዳሚ é locução registrada no Leslau, za-qadāmi, former, previous (qdm p.421/PDF473). O CSCO511 p.155/PDF192 lê o altar que Abraham tinha construído antes: Yeshaq reconstrói o altar de Abreham. No aparato (CSCO510 p.136/PDF153), 44 põe ቀዳሚ depois do segundo ሐነጸ, e 38 põe ዘቀዳሚ depois de አቡሁ; as duas mudanças leem o mesmo sentido. O primeiro português tinha o primeiro[?]; marca retirada na revisão F49. ምሥዋዐ foi retificado contra o impresso. Transcrição corrigida contra o impresso: recebido ምሥዋዕ, impresso ምሥዋዐ; CSCO510 p.136/PDF153, linha 7, ampliação; lema do aparato ምሥዋዐ (ምሥዋዕ ፡ በሀየ 12 38). Última letra ዐ, igual à de ወሦዐ na linha 8: acusativo, um altar. Transcrição corrigida contra o impresso: recebido አቡሁ ።, impresso አቡሁ ፡; CSCO510 p.136/PDF153, linha 9, ampliação. Pontuação: divisor de palavra no fim do versículo, como no impresso.
 
 <a id="j24-n24"></a>
 
@@ -443,7 +443,7 @@ CSCO510 p.132-138/PDF149-155, 24:28. ዝንጓጔ: escárnio (Leslau zangʷāgʷ
 
 <a id="j24-n29"></a>
 
-### J24-N29: Escapar; os arrancará
+### J24-N29: Escapar; os extirpará
 
 CSCO510 p.132-138/PDF149-155, 24:29. አምሠጠ: escapar (Leslau ʾamśaṭa p.369/PDF421). ይሠርዎሙ: os extirpará; a grafia serve também ao desejo, que os extirpe, leitura do CSCO511 p.157/PDF194, coerente com maldito [seja] e o entregue de 24:28. O latim omite o trecho entre os dois Kittim.
 
@@ -457,7 +457,7 @@ CSCO510 p.132-138/PDF149-155, 24:30. ክፍቱር: Keftur (Caftor, Am 9:7), terr
 
 ### J24-N31: Se multiplicará
 
-CSCO510 p.132-138/PDF149-155, 24:31. ይበዝኅ: se multiplicará, a raiz de multiplicar de 24:10 e 24:22; o primeiro português pôs será grande, que pertence a ዐብየ, corrigido. ይትመላሕ: será arrancado (Leslau tamalḥa p.343/PDF395: passive of malḥa, be thrown, uproot oneself). ይሤሮ: o arrancará, sem sujeito expresso. O latim tem e onde estiver fugindo por se firme na terra (CSCO511 p.158/PDF195). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.132-138/PDF149-155, 24:31. ይበዝኅ: se multiplicará, a raiz de multiplicar de 24:10 e 24:22; o primeiro português pôs será grande, que pertence a ዐብየ, corrigido. ይትመላሕ: será arrancado (Leslau tamalḥa p.343/PDF395: passive of malḥa, be thrown, uproot oneself). ይሤሮ: o extirpará, sem sujeito expresso. O latim tem e onde estiver fugindo por se firme na terra (CSCO511 p.158/PDF195). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j24-n32"></a>
 
@@ -469,7 +469,7 @@ CSCO510 p.132-138/PDF149-155, 24:32. በማእከለ ፡ ፍኖት ፡ ይቀት
 
 ### J24-N33: Gravado
 
-CSCO510 p.132-138/PDF149-155, 24:33. ወተቈርዐ: e gravado[?]. O Leslau não tem lema com qʷ-r-ʿ; os vizinhos qarʿa e kʷarʿa dão bater na cabeça (p.439/PDF491; p.289/PDF341), e engrave só aparece em qʷaraṣa, ቈረጸ, terminado em ጸ (p.444/PDF496). O impresso foi reaberto (CSCO510 p.138/PDF155, linha 5): a última letra é ዐ, comparada com ዕ de በዕለተ e com ፂ de ፂዋዌ na mesma página. Fica a forma impressa, e gravado vem do contexto, ao lado de escrito. በእንቲአሁ: a respeito dele; o latim tem contra ele (CSCO511 p.159/PDF196). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.132-138/PDF149-155, 24:33. ወተቈርፀ: e gravado. O impresso tem ፀ (CSCO510 p.138/PDF155, linha 5, ampliação a 18x): a letra tem o traço horizontal por dentro, que falta no ዐ de ጸውዐት (linha 8) e no ዕ de በዕለተ (linha 6); o lema do aparato tem a mesma letra, e os manuscritos 9 e 38 trazem ተቈጽረ, com ጸ. É o passivo de qʷaraṣa, ቈረጸ, incise, engrave, carve (Leslau qaraṣa p.444/PDF496; passivo taqʷarṣa), com ፀ no lugar de ጸ. O CSCO511 p.159/PDF196 lê inscribed. A leitura anterior desta nota, ዐ, e a busca por qʷ-r-ʿ ficam superadas. Marca [?] retirada na revisão F49. በእንቲአሁ: a respeito dele; o latim tem contra ele (CSCO511 p.159/PDF196). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 ## Termos novos enviados ao glossário
 

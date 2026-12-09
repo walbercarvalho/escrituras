@@ -1,0 +1,101 @@
+[
+  {
+    "unidade": "16:4",
+    "frente": "C",
+    "tipo": "[?] reformular",
+    "campo": "nota",
+    "antigo": "CSCO511 p.94/PDF131: at a specific time, sem nota.",
+    "novo": "Leslau gize p.210/PDF262, col. a: time, a time, season, hour, moment, period; saʿat p.481/PDF533, col. b: hour, time, moment, season. As duas palavras dizem tempo; a locução deve valer no tempo marcado, mas o Leslau não a registra, e por isso fica literal. Aparato do CSCO510 p.93/PDF110: አመ] አሜ 20; እመ (?) 58; ሰዓት] ሳብዕ 21 (sétimo); -ኒ] om. 21 25 38. CSCO511 p.94/PDF131: at a specific time, sem nota.",
+    "motivo": "A marca continua: as duas palavras são claras, a locução não. A nota passa a dar os verbetes abertos e a variante ሳብዕ do manuscrito 21.",
+    "evidencia": "በጊዜ ፡ ሰዓት; CSCO510 p.93/PDF110 linha 12 e aparato de 16:4 (ampliado); Leslau p.210/PDF262 col. a, p.481/PDF533 col. b; CSCO511 p.94/PDF131",
+    "confianca": "média"
+  },
+  {
+    "unidade": "16:18",
+    "frente": "C",
+    "tipo": "[?] reformular",
+    "campo": "nota",
+    "antigo": "aqui fica o ge’ez, com [?] pelo sentido incerto.",
+    "novo": "aqui fica o ge’ez, com [?] pelo sentido incerto. O Leslau dá a tərsit também glory, pomp, equipment (p.475/PDF527, col. a); nenhum desses sentidos fecha a frase. Aparato do CSCO510 p.96/PDF113: ትርሲት] -ተ 12 35; ርስተ 38 (herança); ሕዝበ] + ርስት 48. VanderKam (CSCO511 p.98/PDF135) julga ርስተ do manuscrito 38 corrupção de ትርሲት, e não leitura original, e tem ትርሲት por erro antigo em lugar de ጥሪት.",
+    "motivo": "A marca continua: o ge’ez diz adorno e o editor suspeita de erro antigo. A nota acrescenta o aparato (38 lê herança) e o juízo de VanderKam sobre essa variante.",
+    "evidencia": "ሕዝበ ፡ ትርሲት; CSCO510 p.96/PDF113 linha 3 e aparato de 16:18 (ampliado); Leslau p.475/PDF527 col. a; CSCO511 p.98/PDF135",
+    "confianca": "média"
+  },
+  {
+    "unidade": "16:24",
+    "frente": "C",
+    "tipo": "[?] reformular",
+    "campo": "nota",
+    "antigo": "ቅንአት e ማየ ፡ ልብን: gálbano[?] e estacte[?], formas do glossário (3:27).",
+    "novo": "ቅንአት e ማየ ፡ ልብን: gálbano[?] e estacte[?], formas do glossário (3:27). Leslau qannəʾat p.434/PDF486, col. a: oil of myrrh, galbanum, dois sentidos; māya ləbn p.376/PDF428, col. a: stacte, sem descrição da substância. Aparato do CSCO510 p.97/PDF114: ወቅንአተ (ቅንአት 20 21 47 48)] om. 38; ማየ] ማይ 9; ልብን] ልብነ 12.",
+    "motivo": "As duas marcas continuam, por coerência com 3:27 e com o glossário (estacte [?] está entre os pontos não decididos). Gálbano: o verbete dá dois sentidos. Estacte: o verbete só dá stacte. A nota passa a citar as páginas.",
+    "evidencia": "ወቅንአተ ፡ ወማየ ፡ ልብን; CSCO510 p.97/PDF114 linha 6 e aparato de 16:24 (ampliado); Leslau p.434/PDF486 col. a, p.376/PDF428 col. a",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "16:24",
+    "frente": "C",
+    "tipo": "[?] manter",
+    "campo": "portugues",
+    "antigo": "",
+    "novo": "",
+    "motivo": "Estacte[?]: o Leslau dá só stacte; a marca é a do glossário e de 3:27 e 42:20 e fica até decisão do Walber para o livro inteiro. A nota de gálbano, na proposta anterior, cobre as duas marcas.",
+    "evidencia": "ማየ ፡ ልብን; Leslau p.376/PDF428 col. a; GLOSSARIO.md, linha de ዐጠነ/ዕጣን e pontos não decididos do lote 1-5",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "16:28",
+    "frente": "C",
+    "tipo": "[?] fechar",
+    "campo": "portugues",
+    "antigo": "pois[?] fez",
+    "novo": "pois fez",
+    "motivo": "O impresso tem እስወ, que não é palavra; o aparato não tem lema nem variante, e a única leitura possível é እስመ, pois. A letra do impresso fica no ge’ez de trabalho (F37); só a marca do português sai.",
+    "evidencia": "እስወ; CSCO510 p.98/PDF115 linha 2 (ampliada) e aparato de 16:28; Leslau p.43/PDF95 col. b; CSCO511 p.101/PDF138",
+    "confianca": "média"
+  },
+  {
+    "unidade": "16:28",
+    "frente": "C",
+    "tipo": "[?] fechar",
+    "campo": "nota",
+    "antigo": "እስወ: forma do impresso, lida como እስመ, pois[?]. Ver a conferência de transcrição: a letra do impresso foi mantida. CSCO511 p.100/PDF137: because, sem nota.",
+    "novo": "እስወ: forma do impresso, lida como እስመ, pois. CSCO510 p.98/PDF115, linha 2, ampliação: a última letra é ወ, igual à de ወባረክናሁ na linha 1, e não መ, como em እስመ na linha 8. O aparato de 16:28 não tem lema nesta palavra, e o Leslau registra ʾəsma, because, since (p.43/PDF95, col. b), sem forma እስወ. Erro tipográfico do impresso; a letra fica no ge’ez de trabalho, conforme a F37, e o sentido não muda. CSCO511 p.101/PDF138: because, sem nota.",
+    "motivo": "Nota ajustada à marca fechada, com a página e a linha conferidas. A página do CSCO511 com 16:28 é p.101/PDF138, não p.100/PDF137.",
+    "evidencia": "እስወ; CSCO510 p.98/PDF115 linhas 1, 2 e 8 (ampliadas) e aparato; Leslau p.43/PDF95 col. b; CSCO511 p.101/PDF138",
+    "confianca": "média"
+  },
+  {
+    "unidade": "16:30",
+    "frente": "C",
+    "tipo": "[?] fechar",
+    "campo": "portugues",
+    "antigo": "habitem em[?] cabanas",
+    "novo": "habitem em cabanas",
+    "motivo": "O impresso tem ወስተ, sem o traço de ው; o aparato não tem lema nessa palavra, e a única leitura é ውስተ, em. A letra do impresso fica no ge’ez de trabalho (F37); só a marca do português sai.",
+    "evidencia": "ወስተ ፡ ምጽላል; CSCO510 p.98/PDF115 linha 10 (ampliada) e aparato de 16:30; Leslau p.620/PDF672 col. a; CSCO511 p.101/PDF138",
+    "confianca": "média"
+  },
+  {
+    "unidade": "16:30",
+    "frente": "C",
+    "tipo": "[?] fechar",
+    "campo": "nota",
+    "antigo": "ወስተ: forma do impresso, lida como ውስተ, em[?].",
+    "novo": "ወስተ: forma do impresso, lida como ውስተ, em. CSCO510 p.98/PDF115, linha 10, ampliação: primeira letra ወ, sem o traço que tem ውስተ em 16:29, linha 4. O aparato de 16:30 não tem lema nesta palavra, e o Leslau dá wəsta, in, into, inside (p.620/PDF672, col. a). Erro tipográfico do impresso; a letra fica no ge’ez de trabalho, conforme a F37, e o sentido não muda. CSCO511 p.101/PDF138: live in tents, sem nota.",
+    "motivo": "Nota ajustada à marca fechada, com página, linha e verbete.",
+    "evidencia": "ወስተ; CSCO510 p.98/PDF115 linhas 4 e 10 (ampliadas) e aparato; Leslau p.620/PDF672 col. a; CSCO511 p.101/PDF138",
+    "confianca": "média"
+  },
+  {
+    "unidade": "16:31",
+    "frente": "C",
+    "tipo": "[?] reformular",
+    "campo": "nota",
+    "antigo": "ልበ ፡ ፀበርት: literal coração de palma[?] (Leslau ḍabart p.546/PDF598: palm branch, palm).",
+    "novo": "ልበ ፡ ፀበርት: literal coração de palma[?] (Leslau ḍabart p.546/PDF598, col. b: palm branch, palm; ləbb p.304/PDF356, col. b: heart, mind, e também middle, como em ləbba bāḥr, meio do mar). O ge’ez admite também o meio da palmeira, isto é, os ramos de dentro; o sentido no contexto fica aberto. Aparato do CSCO510 p.98/PDF115: ልበ] om. 17; ልቦ 12; ፀበርት] -ተ 9 12.",
+    "motivo": "A marca continua: a locução é literal e o sentido em contexto é discutido (CSCO511 dá três explicações). A nota acrescenta o sentido middle do Leslau para ልብ e o aparato.",
+    "evidencia": "ልበ ፡ ፀበርት; CSCO510 p.98/PDF115 linha 12 e aparato de 16:31 (ampliados); Leslau p.546/PDF598 col. b, p.304/PDF356 col. b; CSCO511 p.101-102/PDF138-139",
+    "confianca": "média"
+  }
+]

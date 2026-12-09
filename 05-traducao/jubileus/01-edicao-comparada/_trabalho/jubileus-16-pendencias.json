@@ -4,8 +4,8 @@
     "testemunho": "Ge’ez CSCO510",
     "unidade": "16:4",
     "original": "ወአመ ፡ ገባእነ ፡ ኀቤሃ ፡ በጊዜ ፡ ሰዓት ፡ ወይእቲኒ ፡ ፀንሰት ፡ ወልደ ።",
-    "proposta": "E quando voltamos a ela no tempo da hora[?], ela também concebera um filho.",
-    "motivo": "CSCO510 p.93-98/PDF110-115, 16:4. በጊዜ ፡ ሰዓት: literal no tempo da hora[?]. CSCO511 p.94/PDF131: at a specific time, sem nota. ፀንሰት, perfeito: concebera. O apoio lê a oração como parte do que foi prometido a Sara; o ge’ez admite também a leitura narrativa adotada aqui. Ver 16:15.",
+    "proposta": "E quando voltamos a ela no tempo da hora[?], e ela também concebera um filho.",
+    "motivo": "CSCO510 p.93-98/PDF110-115, 16:4. በጊዜ ፡ ሰዓት: literal no tempo da hora[?]. Leslau gize p.210/PDF262, col. a: time, a time, season, hour, moment, period; saʿat p.481/PDF533, col. b: hour, time, moment, season. As duas palavras dizem tempo; a locução deve valer no tempo marcado, mas o Leslau não a registra, e por isso fica literal. Aparato do CSCO510 p.93/PDF110: አመ] አሜ 20; እመ (?) 58; ሰዓት] ሳብዕ 21 (sétimo); -ኒ] om. 21 25 38. CSCO511 p.94/PDF131: at a specific time, sem nota. ፀንሰት, perfeito: concebera. O apoio lê a oração como parte do que foi prometido a Sara; o ge’ez admite também a leitura narrativa adotada aqui. Ver 16:15.",
     "nota": "J16-N04"
   },
   {
@@ -14,7 +14,7 @@
     "unidade": "16:18",
     "original": "እስመ ፡ ለመክፈልተ ፡ ልዑል ፡ ይከውን ፡ ወውስተ ፡ ዘይመልክ ፡ አምላክ ፡ ወረደ ፡ ኵሉ ፡ ዘርኡ ፡ ከመ ፡ ይኩን ፡ ለእግዚአብሔር ፡ ሕዝበ ፡ ትርሲት ፡ እምኵሉ ፡ ሕዝብ ፡ ወከመ ፡ ይኩን ፡ መንግሥተ ፡ ወክህነተ ፡ ወሕዝበ ፡ ቅዱሰ ።",
     "proposta": "Pois será para a porção do Altíssimo, e no que Amlak possui caiu toda a sua descendência, para ser para Egziabher povo de adorno[?] dentre todos os povos, e para ser reino e sacerdócio e povo santo.",
-    "motivo": "CSCO510 p.93-98/PDF110-115, 16:18. ትርሲት: adorno (Leslau tərsit p.475/PDF527: ornament, adornment, glory). CSCO511 p.97-98/PDF134-135 traduz pela emenda de Charles (ጥሪት, posse, Êx 19:5) e confirma que o ge’ez diz adorno; aqui fica o ge’ez, com [?] pelo sentido incerto. መንግሥተ ፡ ወክህነተ ፡ ወሕዝበ: o segundo e estava omitido no primeiro português; CSCO511 nota que Êxodo 19:6 não o tem e Jubileus tem. ዘይመልክ: possui (Leslau malaka p.343/PDF395). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+    "motivo": "CSCO510 p.93-98/PDF110-115, 16:18. ትርሲት: adorno (Leslau tərsit p.475/PDF527: ornament, adornment, glory). CSCO511 p.97-98/PDF134-135 traduz pela emenda de Charles (ጥሪት, posse, Êx 19:5) e confirma que o ge’ez diz adorno; aqui fica o ge’ez, com [?] pelo sentido incerto. O Leslau dá a tərsit também glory, pomp, equipment (p.475/PDF527, col. a); nenhum desses sentidos fecha a frase. Aparato do CSCO510 p.96/PDF113: ትርሲት] -ተ 12 35; ርስተ 38 (herança); ሕዝበ] + ርስት 48. VanderKam (CSCO511 p.98/PDF135) julga ርስተ do manuscrito 38 corrupção de ትርሲት, e não leitura original, e tem ትርሲት por erro antigo em lugar de ጥሪት. መንግሥተ ፡ ወክህነተ ፡ ወሕዝበ: o segundo e estava omitido no primeiro português; CSCO511 nota que Êxodo 19:6 não o tem e Jubileus tem. ዘይመልክ: possui (Leslau malaka p.343/PDF395). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
     "nota": "J16-N18"
   },
   {
@@ -22,27 +22,9 @@
     "testemunho": "Ge’ez CSCO510",
     "unidade": "16:24",
     "original": "ወበጽባሕ ፡ ወሰርክሂ ፡ የዐጥን ፡ አፈወ ፡ ስኂን ፡ ወቅንአተ ፡ ወማየ ፡ ልብን ፡ ወናርዶስ ፡ ወከርቤ ፡ ወሰንብልተ ፡ ወቍስጠ ፡ ሰብዓቲሆሙ ፡ ዘንተ ፡ ኵሎ ፡ ይቄርብ ፡ ውጉአ ፡ ዕሩየ ፡ ተዐርዮ ፡ ድሙረ ፡ ንጹሐ ።",
-    "proposta": "E de manhã e também de tarde queimava incenso: perfume de incenso aromático, gálbano[?], estacte[?], nardo, mirra, planta aromática e costo; os sete deles, tudo isso ele oferecia batido, em partes iguais, misturado, puro.",
-    "motivo": "CSCO510 p.93-98/PDF110-115, 16:24. ቅንአት e ማየ ፡ ልብን: gálbano[?] e estacte[?], formas do glossário (3:27). አፈው: perfume (Leslau p.10/PDF62); ከርቤ: mirra (p.290/PDF342); ቍስጠ: costo (p.447/PDF499); ሰንበልት: planta aromática aqui, variação registrada no glossário; ውጉአ: batido (Leslau wagʾa p.607/PDF659); ዕሩየ: igual (p.72/PDF124). A forma ውጉአ foi retificada contra o impresso; ver abaixo. Transcrição corrigida contra o impresso: recebido ወጉአ, impresso ውጉአ; CSCO510 p.97/PDF114, linha 8, ampliação; sem lema no aparato. Primeira letra ው, igual à de ውእቱ na linha 10.",
+    "proposta": "E de manhã e também de tarde queimava incenso: perfume de incenso aromático, e gálbano[?], e estacte[?], e nardo, e mirra, e planta aromática, e costo; os sete deles, tudo isso ele oferecia batido, igualmente igualado, misturado, puro.",
+    "motivo": "CSCO510 p.93-98/PDF110-115, 16:24. ቅንአት e ማየ ፡ ልብን: gálbano[?] e estacte[?], formas do glossário (3:27). Leslau qannəʾat p.434/PDF486, col. a: oil of myrrh, galbanum, dois sentidos; māya ləbn p.376/PDF428, col. a: stacte, sem descrição da substância. Aparato do CSCO510 p.97/PDF114: ወቅንአተ (ቅንአት 20 21 47 48)] om. 38; ማየ] ማይ 9; ልብን] ልብነ 12. አፈው: perfume (Leslau p.10/PDF62); ከርቤ: mirra (p.290/PDF342); ቍስጠ: costo (p.447/PDF499); ሰንበልት: planta aromática aqui, variação registrada no glossário; ውጉአ: batido (Leslau wagʾa p.607/PDF659); ዕሩየ ፡ ተዐርዮ: igualmente igualado, figura etimológica (Leslau ʿarraya p.72/PDF124, imagem aberta: ʿaruy, igual; taʿarraya, ser igual); em partes iguais acrescentava partes, que o ge’ez não tem. A forma ውጉአ foi retificada contra o impresso; ver abaixo. Transcrição corrigida contra o impresso: recebido ወጉአ, impresso ውጉአ; CSCO510 p.97/PDF114, linha 8, ampliação; sem lema no aparato. Primeira letra ው, igual à de ውእቱ na linha 10.",
     "nota": "J16-N24"
-  },
-  {
-    "material": "Jubileus",
-    "testemunho": "Ge’ez CSCO510",
-    "unidade": "16:28",
-    "original": "ወባረክናሁ ፡ ለዓለም ፡ ወኵሎ ፡ ዘርአ ፡ ዘእምድኅሬሁ ፡ በኵሉ ፡ ትውልደ ፡ ምድር ፡ እስወ ፡ ገብረ ፡ ዘንተ ፡ በዓለ ፡ በጊዜሃ ፡ በከመ ፡ ስምዐ ፡ ጽላተ ፡ ሰማይ ።",
-    "proposta": "E o abençoamos para sempre, e toda a descendência que [vem] depois dele, em todas as gerações da terra, pois[?] fez esta festa no seu tempo, conforme o testemunho das tábuas do céu.",
-    "motivo": "CSCO510 p.93-98/PDF110-115, 16:28. እስወ: forma do impresso, lida como እስመ, pois[?]. Ver a conferência de transcrição: a letra do impresso foi mantida. CSCO511 p.100/PDF137: because, sem nota.",
-    "nota": "J16-N28"
-  },
-  {
-    "material": "Jubileus",
-    "testemunho": "Ge’ez CSCO510",
-    "unidade": "16:30",
-    "original": "ወአልቦ ፡ ለዝንቱ ፡ ወሰነ ፡ መዋዕል ፡ እስመ ፡ ለዓለም ፡ ውእቱ ፡ ሥሩዕ ፡ ላዕለ ፡ እስራኤል ፡ ከመ ፡ ይግበርዋ ፡ ወይንበሩ ፡ ወስተ ፡ ምጽላል ፡ ወከመ ፡ ያንብሩ ፡ አክሊላተ ፡ ዲበ ፡ ርእሶሙ ፡ ወከመ ፡ ይንሥኡ ፡ ዐጽቀ ፡ ቈጽል ፡ ወኲሐ ፡ እሙሐዝ ።",
-    "proposta": "E não há para isto limite de dias, pois é ordenado para sempre sobre Esrael que a façam e habitem em[?] cabanas, e que ponham coroas sobre a cabeça deles, e que tomem ramos de folhagem e salgueiro do ribeiro.",
-    "motivo": "CSCO510 p.93-98/PDF110-115, 16:30. ወስተ: forma do impresso, lida como ውስተ, em[?]. ምጽላል: cabanas. ዐጽቀ: ramos (Leslau p.75/PDF127); ቈጽል: folhagem (p.450/PDF502); ኲሐ: salgueiro (p.278/PDF330); ሙሐዝ: ribeiro (Leslau p.611/PDF663).",
-    "nota": "J16-N30"
   },
   {
     "material": "Jubileus",
@@ -50,7 +32,7 @@
     "unidade": "16:31",
     "original": "ወነሥአ ፡ አብርሃም ፡ ልበ ፡ ፀበርት ፡ ወፍሬ ፡ ዕፅ ፡ ሠናይ ፡ ወበኵሉ ፡ ዕለት ፡ እምዕለት ፡ ሀሎ ፡ እንዘ ፡ የአውድ ፡ ምሥዋዐ ፡ በአዕፁቅ ፡ ስብዕ ፡ ለዕለት ፡ በጽባሕ ፡ ይጼብሕ ፡ ወይገኒ ፡ ለአምላኩ ፡ ኵሎ ፡ ዘበፍሥሓ ።",
     "proposta": "E Abreham tomou coração de palma[?] e fruto de árvore boa; e em cada dia, de dia em dia, estava rodeando o altar com os ramos, sete [vezes] por dia, de manhã, ao amanhecer; e dava graças ao seu Amlak por tudo com alegria.",
-    "motivo": "CSCO510 p.93-98/PDF110-115, 16:31. ልበ ፡ ፀበርት: literal coração de palma[?] (Leslau ḍabart p.546/PDF598: palm branch, palm). CSCO511 p.101-102/PDF138-139 traduz palm branches e dá três explicações plausíveis. የአውድ: rodeando (Leslau ʿoda p.77/PDF129, imagem aberta: go around). ይጼብሕ: impresso conferido em CSCO510 p.98/PDF115, linha 14, e aparato (variantes com -ሐ final e ይጼባሕ): raiz amanhecer (Leslau ṣabḥa p.545/PDF597). CSCO511 traduz como verbo de louvor sem nota; fica ao amanhecer. ወይገኒ: dava graças (Leslau ganaya p.199/PDF251: thank, give thanks, praise); marca retirada. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+    "motivo": "CSCO510 p.93-98/PDF110-115, 16:31. ልበ ፡ ፀበርት: literal coração de palma[?] (Leslau ḍabart p.546/PDF598, col. b: palm branch, palm; ləbb p.304/PDF356, col. b: heart, mind, e também middle, como em ləbba bāḥr, meio do mar). O ge’ez admite também o meio da palmeira, isto é, os ramos de dentro; o sentido no contexto fica aberto. Aparato do CSCO510 p.98/PDF115: ልበ] om. 17; ልቦ 12; ፀበርት] -ተ 9 12. CSCO511 p.101-102/PDF138-139 traduz palm branches e dá três explicações plausíveis. የአውድ: rodeando (Leslau ʿoda p.77/PDF129, imagem aberta: go around). ይጼብሕ: impresso conferido em CSCO510 p.98/PDF115, linha 14, e aparato (variantes com -ሐ final e ይጼባሕ): raiz amanhecer (Leslau ṣabḥa p.545/PDF597). CSCO511 traduz como verbo de louvor sem nota; fica ao amanhecer. ወይገኒ: dava graças (Leslau ganaya p.199/PDF251: thank, give thanks, praise); marca retirada. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
     "nota": "J16-N31"
   }
 ]

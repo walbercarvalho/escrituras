@@ -1,0 +1,46 @@
+[
+ {
+  "unidade": "22:5",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "o que [era] bom[?]: a relativa ዘይሤኒ pode qualificar a oferta (latim, CSCO511) ou Yaaqob, que vem antes. O aparato nada traz sobre ዘይሤኒ. Ambiguidade do próprio ge’ez.",
+  "evidencia": "CSCO510 p.120/PDF137 linhas 6-7 e aparato 22:5; CSCO511 p.127/PDF164 nota excellent",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "22:13",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "ያዕርፍ: repouse, singular, com todas as bênçãos no plural; o sujeito provável são as bênçãos, como lê o CSCO511 p.130/PDF167 (May they come to rest), sem explicar a concordância. Fica repouse[?].",
+  "novo": "ያዕርፍ: repouse, singular, com todas as bênçãos no plural. Duas leituras. As bênçãos são o sujeito, como lê o CSCO511 p.130/PDF167 (May they come to rest) e como têm, com o verbo no plural, os manuscritos 9 12 17 39 42 47 48 58 (aparato CSCO510 p.121/PDF138; a imagem não separa ፉ de ፋ; 44 tem ይዕርፍ). Ou o sujeito é o Amlak Altíssimo do começo do versículo, que concorda com o singular, porque ʾaʿrafa também quer dizer make rest, give rest (Leslau ʿrf p.69/PDF121): e as faça repousar. Fica repouse[?].",
+  "motivo": "A marca continua, mas a nota ganha a segunda leitura, que resolve a concordância, e as variantes no plural que sustentam a primeira.",
+  "evidencia": "ያዕርፍ; Leslau ʿrf I, ʾaʿrafa p.69/PDF121 col. b ('rest, ... make rest, give rest'); CSCO510 p.121/PDF138 linha 15 e aparato (ampliação a 10x); CSCO511 p.130/PDF167",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "22:28",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "Fica [?] em Meu filho, porque a fala logo passa a Yaaqob na terceira pessoa (nele, sobre ele).",
+  "novo": "Fica [?] em Meu filho, porque a fala logo passa a Yaaqob na terceira pessoa (nele, sobre ele). Os manuscritos mostram a mesma dificuldade (aparato CSCO510 p.124/PDF141): 38 acrescenta ወይቤ, e disse, depois de Yaaqob; 17 21 48 63 têm አባርኮ, abençoá-lo-ei; 35 ባርክዎ e 58 ባርኮ, imperativo, abençoa-o; 21 omite ወልድየ. O CSCO511 p.134/PDF171 julga o ወይቤ do 38 quase certamente não original.",
+  "motivo": "A dúvida é de texto e continua; a nota passa a nomear as variantes.",
+  "evidencia": "CSCO510 p.124/PDF141 aparato 22:28 (ampliação); CSCO511 p.134/PDF171",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "22:28",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "longa[?]: o impresso tem ነዋኅ, adjetivo, sem o -a do advérbio; o Leslau dá long, high, elevated, tall, lofty, extended, e nawwāḫ-a, a long time. Longa (CSCO511, continue) e elevada (Charles, lift up) cabem. Ambiguidade de sentido.",
+  "evidencia": "ነዋኅ; Leslau nwḫ p.409/PDF461 col. b; CSCO510 p.124/PDF141 linha 15 e aparato (ነዋኅ] pr. ለነዋኅ 38; ነዋኀ 9 21 39 42 47 48 58); CSCO511 p.134/PDF171",
+  "confianca": "alta"
+ }
+]

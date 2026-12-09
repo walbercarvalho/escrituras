@@ -8,6 +8,16 @@ for c in range(a, b + 1):
     p = json.loads(pp.read_text(encoding="utf-8"))
     fora = [q["unidade"] for q in p if "[?]" not in d[q["unidade"]]["portugues"]]
     p = [q for q in p if q["unidade"] not in fora]
+    tem = {q["unidade"] for q in p}
+    novas = [u for u, r in d.items() if "[?]" in r["portugues"] and u not in tem]
+    for u in novas:
+        r = d[u]
+        p.append({"material": "Jubileus", "testemunho": "Ge’ez CSCO510", "unidade": u, "original": r["geez"],
+                  "proposta": r["portugues"], "motivo": r["nota"], "nota": r["nota_id"]})
+    if novas:
+        ordem = list(d)
+        p.sort(key=lambda q: ordem.index(q["unidade"]))
+        print(c, "novas", novas)
     dif = [(q["unidade"], k) for q in p for k, f in (("proposta", "portugues"), ("motivo", "nota"), ("original", "geez")) if q.get(k) != d[q["unidade"]][f]]
     for u, k in dif:
         q = next(x for x in p if x["unidade"] == u)

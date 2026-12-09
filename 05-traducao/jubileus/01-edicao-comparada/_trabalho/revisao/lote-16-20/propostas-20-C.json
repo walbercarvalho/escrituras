@@ -1,0 +1,35 @@
+[
+  {
+    "unidade": "20:2",
+    "frente": "C",
+    "tipo": "[?] reformular",
+    "campo": "nota",
+    "antigo": "ዲበ ፡ አሐዱ ፡ አሐዱ ፡ ላዕሌሆሙ: contra cada um contra eles, frase elíptica; o suprimento fica mínimo e entre colchetes.",
+    "novo": "ዲበ ፡ አሐዱ ፡ አሐዱ ፡ ላዕሌሆሙ: contra cada um contra eles, frase elíptica; o suprimento fica mínimo e entre colchetes. Aparato do CSCO510 p.111/PDF128: ዲበ] om. 12 35 38 58; ለለ 44; ላዕሌሆሙ] እምኔሆሙ 44; + ዲበ ፡ ፩፩ 35 58. A leitura adotada é a de Dillmann (1851), citada no CSCO511 p.115/PDF152 (gegen jeden, der gegen sie sei), e a de VanderKam, CSCO511 p.116/PDF153 (against each one (who was) against them).",
+    "motivo": "A marca continua: elipse do próprio texto, com variantes que a remendam. A nota acrescenta o aparato e mostra que a leitura adotada é a dos dois editores.",
+    "evidencia": "ከመ ፡ ይሖሩ ፡ ዲበ ፡ አሐዱ ፡ አሐዱ ፡ ላዕሌሆሙ; CSCO510 p.111/PDF128 linha 9 e aparato de 20:2 (ampliado); CSCO511 p.115-116/PDF152-153",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "20:4",
+    "frente": "C",
+    "tipo": "[?] reformular",
+    "campo": "nota",
+    "antigo": "Fica [?]. አውዕይዋ",
+    "novo": "Fica [?]. Aparato do CSCO510 p.112/PDF129: ኢ (om. 42t) ይዘምዋ (-ሙ 38; ትዘምዋ 12)] ይኢዘምዋ 47; አዕይንቲሆን] -ቲሁ 9 38; -ቲሆሙ 12 44; ልቦን (ልብነ 9; ልቦሙ 12 21) ሂ (om. 20)] ልቦሙ ፡ ኢየሐሊ 38c. Os manuscritos divergem também no gênero dos sufixos (masculino em 12, 21 e 44). አውዕይዋ",
+    "motivo": "A marca continua: forma verbal ambígua do próprio texto. A nota acrescenta o aparato, que mostra a mesma hesitação de gênero nos manuscritos.",
+    "evidencia": "ወኢይዘምዋ ፡ ድኅረ ፡ አዕይንቲሆን ፡ ወልቦንሂ; CSCO510 p.112/PDF129 linha 1 e aparato de 20:4 (ampliado); CSCO511 p.116/PDF153",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "20:6",
+    "frente": "C",
+    "tipo": "[?] reformular",
+    "campo": "nota",
+    "antigo": "a melhor leitura etíope é ትምክሕት. Fica [?].",
+    "novo": "a melhor leitura etíope é ትምክሕት. Aparato do CSCO510 p.112/PDF129: ትምክሕት] ትእምክት 9; ትምክእት 12 20 21 39 58; ትምእክት 17. O CSCO511 p.117/PDF154 registra, com Berger, que ትምክእት, bem atestada, quer dizer ameaça. Leslau təmkəḥt p.339/PDF391, col. b: glory, vainglory, glorification, boasting, insolence, impudence. Fica [?].",
+    "motivo": "A marca continua: o sentido da palavra é claro, o do conjunto não, e há variante forte (ameaça). A nota acrescenta o aparato e o verbete completo.",
+    "evidencia": "ለትምክሕት; CSCO510 p.112/PDF129 linha 8 e aparato de 20:6 (ampliado); Leslau p.339/PDF391 col. b; CSCO511 p.117/PDF154",
+    "confianca": "alta"
+  }
+]

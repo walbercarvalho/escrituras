@@ -131,7 +131,7 @@ E renove a sua aliança contigo, para que lhe sejas povo para a sua herança por
 
 ወአንተኒ ፡ ወልድየ ፡ ያዕቆብ ፡ ተዘከር ፡ ቃልየ ፡ ወዕቀብ ፡ ትእዛዛተ ፡ አብርሃም ፡ አቡከ ። ተፈለጥ ፡ እምአሕዛብ ፡ ወኢትብላዕ ፡ ምስሌሆሙ ፡ ወኢትግበር ፡ በከመ ፡ ምግባሪሆሙ ፡ ወኢትኩኖሙ ፡ ቢጸ ፡ እስመ ፡ ግብሮሙ ፡ ርኵስ ፡ ወኵሉ ፡ ፍናዊሆሙ ፡ ግሙን ፡ ወምናኔ ፡ ወሰቆራር ።
 
-E tu, meu filho Yaaqob, lembra-te da minha palavra e guarda os mandamentos de Abreham, teu pai. Separa-te das nações, e não comas com eles, e não faças segundo as obras deles, e não lhes sejas próximo; pois a obra deles [é] impureza, e todos os seus caminhos [são] contaminados, desprezo e abominação.
+E tu, meu filho Yaaqob, lembra-te da minha palavra e guarda os mandamentos de Abreham, teu pai. Separa-te das nações, e não comas com eles, e não faças segundo as obras deles, e não lhes sejas próximo; pois a obra deles [é] impureza, e todos os seus caminhos [são] contaminados e desprezo e abominação.
 
 [Nota J22-N16](#j22-n16)
 
@@ -179,7 +179,7 @@ Pois pela transgressão de Kam errou Kanaan, e toda a sua descendência será ap
 
 ወለኵሎሙ ፡ እለ ፡ ያመልኩ ፡ ጣዖተ ፡ ወለጽሉኣን ፡ አልቦሙ ፡ ምንተኒ ፡ ተስፋ ፡ በምድረ ፡ ሕያዋን ፡ እስመ ፡ ውስተ ፡ ሲኦል ፡ ይወርዱ ፡ ወውስተ ፡ መካነ ፡ ደይን ፡ የሐውሩ ። ወአልቦሙ ፡ ምንተኒ ፡ ዝክረ ፡ በዲበ ፡ ምድር ። ከመ ፡ ተንሥኡ ፡ ውሉደ ፡ ሰዶም ፡ እምድር ፡ ከማሁ ፡ ይትንሥኡ ፡ ኵሎሙ ፡ እለ ፡ ያመልኩ ፡ ጣዖተ ፡
 
-E para todos os que adoram ídolos e para os odiados não há esperança alguma na terra dos vivos; pois descerão ao Siol e irão ao lugar do juízo, e não têm memória alguma sobre a terra. Como os filhos de Sadom foram tirados da terra, assim serão tirados todos os que adoram ídolos.
+E para todos os que adoram ídolos e para os odiados não há esperança alguma na terra dos vivos; pois descerão ao Siol e irão ao lugar do juízo, e não têm memória alguma sobre a terra. Como os filhos de Sadom se levantaram[?] da terra, assim se levantarão todos os que adoram ídolos.
 
 [Nota J22-N22](#j22-n22)
 
@@ -235,7 +235,7 @@ E abençoou-o, a Yaaqob: Meu filho[?], com o que [há] em todo o meu coração e
 
 ወኢትኅድጎ ፡ ወኢትትሀየዮ ፡ እምይእዜ ፡ ወእስከ ፡ መዋዕል ፡ ዘለዓለም ። ወይኩና ፡ አዕይንቲከ ፡ ክሡታተ ፡ ላዕሌሁ ፡ ወላዕለ ፡ ዘርኡ ፡ ከመ ፡ ይዕቀብዎ ፡ ወከመ ፡ ትባርኮ ፡ ወከመ ፡ ትቀድሶ ፡ አንተ ፡ ለሕዝብ ፡ ዘለርስትከ ፡
 
-E não o deixes nem o negligencies, desde agora e até os dias eternos. E estejam os teus olhos abertos sobre ele e sobre a sua descendência, para que o guardem, e para que o abençoes e para que o santifiques tu, como povo que [é] para a tua herança.
+E não o abandones nem o negligencies, desde agora e até os dias eternos. E estejam os teus olhos abertos sobre ele e sobre a sua descendência, para que o guardem, e para que o abençoes e para que o santifiques tu, como povo que [é] para a tua herança.
 
 [Nota J22-N29](#j22-n29)
 
@@ -325,7 +325,7 @@ CSCO510 p.119-125/PDF136-142, 22:12. ወእንዘ ፡ ትሜብል ፡ ውስተ
 
 ### J22-N13: Repouse sobre a cabeça
 
-CSCO510 p.119-125/PDF136-142, 22:13. ያዕርፍ: repouse, singular, com todas as bênçãos no plural; o sujeito provável são as bênçãos, como lê o CSCO511 p.130/PDF167 (May they come to rest), sem explicar a concordância. Fica repouse[?]. ድማኅ: cabeça, alto da cabeça (Leslau dəmāḫ p.134/PDF186: head, crown of the head, skull); a marca [?] de cabeça foi retirada. ቅዳሴ: santificação (Leslau qəddāse p.423/PDF475: sanctification, holiness, consecration). A base é Gn 49:26, o alto da cabeça do consagrado; o hebraico pressuposto difere do massorético (CSCO511 p.130/PDF167). ድማኅ foi retificado contra o impresso. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ድማኀ, impresso ድማኅ; CSCO510 p.121/PDF138, linha 15, ampliação a 12x; lema do aparato ድማኅ (ድማኀ 42). Última letra ኅ, com a perna dobrada igual à de ለኖኅ na mesma linha; a forma recebida é a do ms. 42.
+CSCO510 p.119-125/PDF136-142, 22:13. ያዕርፍ: repouse, singular, com todas as bênçãos no plural. Duas leituras. As bênçãos são o sujeito, como lê o CSCO511 p.130/PDF167 (May they come to rest) e como têm, com o verbo no plural, os manuscritos 9 12 17 39 42 47 48 58 (aparato CSCO510 p.121/PDF138; a imagem não separa ፉ de ፋ; 44 tem ይዕርፍ). Ou o sujeito é o Amlak Altíssimo do começo do versículo, que concorda com o singular, porque ʾaʿrafa também quer dizer make rest, give rest (Leslau ʿrf p.69/PDF121): e as faça repousar. Fica repouse[?]. ድማኅ: cabeça, alto da cabeça (Leslau dəmāḫ p.134/PDF186: head, crown of the head, skull); a marca [?] de cabeça foi retirada. ቅዳሴ: santificação (Leslau qəddāse p.423/PDF475: sanctification, holiness, consecration). A base é Gn 49:26, o alto da cabeça do consagrado; o hebraico pressuposto difere do massorético (CSCO511 p.130/PDF167). ድማኅ foi retificado contra o impresso. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ድማኀ, impresso ድማኅ; CSCO510 p.121/PDF138, linha 15, ampliação a 12x; lema do aparato ድማኅ (ድማኀ 42). Última letra ኅ, com a perna dobrada igual à de ለኖኅ na mesma linha; a forma recebida é a do ms. 42.
 
 <a id="j22-n14"></a>
 
@@ -377,9 +377,9 @@ CSCO510 p.119-125/PDF136-142, 22:21. ይደምሰስ: será apagada (Leslau dams
 
 <a id="j22-n22"></a>
 
-### J22-N22: Odiados; tirados
+### J22-N22: Odiados; se levantaram
 
-CSCO510 p.119-125/PDF136-142, 22:22. ጽሉኣን: odiados (Leslau ṣəlu’ p.554/PDF606: hated, odious); CSCO511 p.132/PDF169 apoia o literal. ተንሥኡ ... ይትንሥኡ: foram tirados ... serão tirados; o mesmo verbo é o corrente de levantar-se e ressuscitar, e Berger, com o ms. 17, traduz não ressuscitarão, leitura que o CSCO511 p.132-133/PDF169-170 julga fraca. Transcrição corrigida contra o impresso: recebido ጣዖተ ።, impresso ጣዖተ ፡; CSCO510 p.123/PDF140, linha 14, ampliação. Pontuação: divisor de palavra no fim do versículo, como no impresso.
+CSCO510 p.119-125/PDF136-142, 22:22. ጽሉኣን: odiados (Leslau ṣəlu’ p.554/PDF606: hated, odious); CSCO511 p.132/PDF169 apoia o literal. ተንሥኡ ... ይትንሥኡ: se levantaram ... se levantarão, pela forma impressa: ተንሥኡ é tanśəʾa, levantar-se, ressuscitar (Leslau p.578/PDF630), e não o passivo de tomar (ተነሥአ). VanderKam e o primeiro português entendem foram tirados ... serão tirados, leitura que o sentido sugere mas que a forma não sustenta; o mesmo verbo é o corrente de levantar-se e ressuscitar, e Berger, com o ms. 17, traduz não ressuscitarão, leitura que o CSCO511 p.132-133/PDF169-170 julga fraca. Transcrição corrigida contra o impresso: recebido ጣዖተ ።, impresso ጣዖተ ፡; CSCO510 p.123/PDF140, linha 14, ampliação. Pontuação: divisor de palavra no fim do versículo, como no impresso.
 
 <a id="j22-n23"></a>
 
@@ -415,13 +415,13 @@ CSCO510 p.119-125/PDF136-142, 22:27. ዘከለዳዊያን: dos Kaladawiyan (cal
 
 ### J22-N28: Abençoou Yaaqob; longa
 
-CSCO510 p.119-125/PDF136-142, 22:28. ወባረኮ ፡ ለያዕቆብ: narração, como o ወባረኮ de 22:27, e ወልድየ abre a nova fala; assim lê o CSCO511 p.134/PDF171. O primeiro português fazia o verbo continuar a fala de 22:27, como Dillmann, cujo manuscrito não tinha imperativo. Fica [?] em Meu filho, porque a fala logo passa a Yaaqob na terceira pessoa (nele, sobre ele). በእለ ፡ እትፌሣሕ ፡ ቦቱ: com as quais me alegro nele; a primeira pessoa é só do ms. 38, a maioria tem a terceira; VanderKam supõe por trás de በእለ um hebraico de sentido felicidade (CSCO511 p.134-135/PDF171-172). ነዋኅ: longa[?]. O Leslau dá nawwāḫ, longo, alto, elevado, e nawwāḫ-a, por longo tempo (p.409/PDF461); o impresso tem ነዋኅ, sem a terminação de advérbio, que estava na forma recebida ነዋኀ. CSCO511 p.135/PDF172 entende por longo tempo, com Dillmann, Lexicon 674; Charles traduziu be lift up. ነዋኅ foi retificado contra o impresso. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ነዋኀ, impresso ነዋኅ; CSCO510 p.124/PDF141, linha 15, ampliação a 12x; lema do aparato ነዋኅ (ነዋኀ 9 21 39 42 47 48 58). Última letra ኅ, com a perna dobrada; a forma recebida é a de sete manuscritos.
+CSCO510 p.119-125/PDF136-142, 22:28. ወባረኮ ፡ ለያዕቆብ: narração, como o ወባረኮ de 22:27, e ወልድየ abre a nova fala; assim lê o CSCO511 p.134/PDF171. O primeiro português fazia o verbo continuar a fala de 22:27, como Dillmann, cujo manuscrito não tinha imperativo. Fica [?] em Meu filho, porque a fala logo passa a Yaaqob na terceira pessoa (nele, sobre ele). Os manuscritos mostram a mesma dificuldade (aparato CSCO510 p.124/PDF141): 38 acrescenta ወይቤ, e disse, depois de Yaaqob; 17 21 48 63 têm አባርኮ, abençoá-lo-ei; 35 ባርክዎ e 58 ባርኮ, imperativo, abençoa-o; 21 omite ወልድየ. O CSCO511 p.134/PDF171 julga o ወይቤ do 38 quase certamente não original. በእለ ፡ እትፌሣሕ ፡ ቦቱ: com as quais me alegro nele; a primeira pessoa é só do ms. 38, a maioria tem a terceira; VanderKam supõe por trás de በእለ um hebraico de sentido felicidade (CSCO511 p.134-135/PDF171-172). ነዋኅ: longa[?]. O Leslau dá nawwāḫ, longo, alto, elevado, e nawwāḫ-a, por longo tempo (p.409/PDF461); o impresso tem ነዋኅ, sem a terminação de advérbio, que estava na forma recebida ነዋኀ. CSCO511 p.135/PDF172 entende por longo tempo, com Dillmann, Lexicon 674; Charles traduziu be lift up. ነዋኅ foi retificado contra o impresso. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ነዋኀ, impresso ነዋኅ; CSCO510 p.124/PDF141, linha 15, ampliação a 12x; lema do aparato ነዋኅ (ነዋኀ 9 21 39 42 47 48 58). Última letra ኅ, com a perna dobrada; a forma recebida é a de sete manuscritos.
 
 <a id="j22-n29"></a>
 
 ### J22-N29: Negligencies
 
-CSCO510 p.119-125/PDF136-142, 22:29. ኢትትሀየዮ: não o negligencies (Leslau tahayyaya p.222/PDF274: be careless, disregard, overlook, forsake, be neglectful, esteem lightly); a marca [?] foi retirada. ይዕቀብዎ: para que o guardem, plural, com os olhos por sujeito (CSCO511 p.135/PDF172). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.119-125/PDF136-142, 22:29. ኢትኅድጎ: não o abandones (ኀደገ com pessoa por objeto, como manda o glossário). ኢትትሀየዮ: não o negligencies (Leslau tahayyaya p.222/PDF274: be careless, disregard, overlook, forsake, be neglectful, esteem lightly); a marca [?] foi retirada. ይዕቀብዎ: para que o guardem, plural, com os olhos por sujeito (CSCO511 p.135/PDF172). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j22-n30"></a>
 

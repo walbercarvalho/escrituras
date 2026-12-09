@@ -710,3 +710,16 @@ Conferência de F10 no lote V-VII: títulos divinos de II,VI,VII passaram a Mele
 - Livro gerado de novo; verificar.py: 1308 registros, 0 falhas.
 - Relatórios: [lote 6-10](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-06-10/RELATORIO.md) e [lote 11-15](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-11-15/RELATORIO.md). Lição L089.
 - Próximo: lotes 16-25, 26-35, 36-45 e 46-50, do mesmo modo.
+
+## 09/12/2026: revisão de Jubileus (F49), lotes 16-20 e 21-25; método F52
+
+- F52: Walber aprovou as três medidas contra os erros medidos nos lotes 1-15 (lista de conferência no passo 5, procura da raiz antes do [?], leitor independente por lote). O AGENTS.md ganhou os passos 5 a 9 do Método. A pedido dele, prompts para revisar no Codex o Gênesis Apócrifo e depois a Regra da Comunidade: 05-traducao/mar-morto/PROMPT-CODEX-REVISAO.md.
+- Dez leitores Sonnet (frente A) e dois Opus (frente C), em paralelo. Propostas: 79 em 16-20 e 103 em 21-25, mais 1 da sessão principal (título da nota de 24:29). Aplicadas: 76 e 74; recusadas 2 (21:22, literal já na nota; 23:32, -ኒ depois de pronome, ponto para Walber).
+- Conferência nova: contar_e.py conta, por versículo, os ወ conjunção e os e do português. Serviu para checar o leitor do capítulo 22, que achou só um e caído: a contagem confirmou que não havia outro. Depois das trocas, os 20 versículos apontados nos dois lotes eram falso alarme (números, ወ da raiz, ወስተ).
+- Correções de sentido: 16:24 igualmente igualado; 19:18 povo protetor[?]; 19:20 o amado[?]; 20:4, 24:31 e 24:33 extirpar (ሠረወ escrito com ሤ tinha escapado da frente B); 22:22 se levantaram[?] (era foram tirados; o impresso tem ተንሥኡ); 23:13 ferida (era ódio[?], outra raiz); 24:13 e a tudo o que [é] dele (era ou); 24:23 o anterior; 25:10 confia que farei.
+- Transcrição: 24:33, recebido ወተቈርዐ, impresso ወተቈርፀ. A nota antiga dizia que o impresso reaberto tinha ዐ; a sessão principal reabriu a imagem (CSCO510 p.138/PDF155, linha 5), viu o traço interno de ፀ, conferiu o lema do aparato e o Leslau p.444/PDF496, e retificou. 16:28, 16:30 e 17:1 são erros tipográficos do impresso: a letra fica, a nota dá a leitura.
+- Marcas [?]: 46 para 35 nos dois lotes, com uma nova em 22:22; no livro, 220 para 209. REVISAO-PENDENTE.md, pendências e GLOSSARIO.md atualizados (gloss_16_25.py, rp_16_25.py).
+- Livro e leitor gerados de novo; verificar.py: 1308 registros, 0 falhas.
+- Relatórios: [lote 16-20](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-16-20/RELATORIO.md) e [lote 21-25](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-21-25/RELATORIO.md). Lição L090.
+- Próximo: lotes 26-35, 36-45 e 46-50.
+

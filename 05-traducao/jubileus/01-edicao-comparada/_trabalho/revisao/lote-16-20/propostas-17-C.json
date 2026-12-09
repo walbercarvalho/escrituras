@@ -1,0 +1,24 @@
+[
+  {
+    "unidade": "17:1",
+    "frente": "C",
+    "tipo": "[?] fechar",
+    "campo": "portugues",
+    "antigo": "Yeshaq[?]",
+    "novo": "Yeshaq",
+    "motivo": "O lema do aparato na mesma página, ወልዱ ፡ ይስሐቅ] tr. 20, mostra que o texto editado é ይስሐቅ; ደስሐቅ é erro tipográfico do impresso. A forma impressa fica no ge’ez de trabalho; o nome é certo.",
+    "evidencia": "ደስሐቅ; CSCO510 p.99/PDF116 linha 3 e aparato de 17:1 (ampliados); CSCO511 p.102/PDF139",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "17:1",
+    "frente": "C",
+    "tipo": "[?] fechar",
+    "campo": "nota",
+    "antigo": "Provável erro tipográfico do impresso; a forma impressa fica no texto ge’ez de trabalho e a tradução lê Yeshaq[?].",
+    "novo": "Erro tipográfico do impresso: o lema do aparato na mesma página, ወልዱ ፡ ይስሐቅ] tr. 20, mostra que o texto editado é ይስሐቅ (CSCO510 p.99/PDF116, linha 3 e aparato, ampliação). A forma impressa fica no texto ge’ez de trabalho, conforme a F37, e a tradução lê Yeshaq.",
+    "motivo": "Nota ajustada à marca fechada, com a prova do lema.",
+    "evidencia": "ወልዱ ፡ ደስሐቅ; CSCO510 p.99/PDF116 linha 3 e aparato de 17:1 (ampliados)",
+    "confianca": "alta"
+  }
+]

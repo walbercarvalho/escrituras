@@ -1,0 +1,117 @@
+# Triagem 16-25
+
+113 unidades com sinal. Ordem: mais pontos primeiro. Sinal não é erro: é onde ler primeiro.
+
+- 23:13 (12): ወ- e: ge’ez 18, pt 8; poucas palavras: 51 pt para 40 ge’ez
+- 21:12 (10): ወ- e: ge’ez 12, pt 2
+- 23:19 (7): ወ- e: ge’ez 12, pt 5
+- 16:24 (5): ወ- e: ge’ez 8, pt 3
+- 19:10 (5): ወ- e: ge’ez 8, pt 3
+- 19:24 (5): ወ- e: ge’ez 8, pt 3
+- 17:4 (4): ወ- e: ge’ez 10, pt 6
+- 18:3 (4): ወ- e: ge’ez 9, pt 5
+- 18:8 (4): ወ- e: ge’ez 7, pt 3
+- 19:12 (4): ወ- e: ge’ez 6, pt 2
+- 20:11 (4): ወ- e: ge’ez 8, pt 4
+- 16:5 (3): ወ- e: ge’ez 12, pt 9
+- 18:2 (3): ወ- e: ge’ez 4, pt 3; ውስተ em: ge’ez 2, pt 0
+- 19:27 (3): ወ- e: ge’ez 8, pt 5
+- 20:1 (3): ወ- e: ge’ez 8, pt 5
+- 22:16 (3): ወ- e: ge’ez 9, pt 7; ከመ como/que: ge’ez 1, pt 0
+- 23:22 (3): ወ- e: ge’ez 6, pt 3
+- 24:11 (3): ወ- e: ge’ez 8, pt 5
+- 24:14 (3): ወ- e: ge’ez 6, pt 4; dativo ል-: ge’ez 1, pt 0
+- 16:1 (2): ወ- e: ge’ez 5, pt 3
+- 16:4 (2): ወ- e: ge’ez 3, pt 1
+- 16:13 (2): ወ- e: ge’ez 5, pt 3
+- 16:23 (2): ወ- e: ge’ez 6, pt 4
+- 16:30 (2): ወ- e: ge’ez 7, pt 5
+- 17:7 (2): ወ- e: ge’ez 3, pt 1
+- 17:8 (2): ወ- e: ge’ez 6, pt 4
+- 17:15 (2): ወ- e: ge’ez 5, pt 3
+- 18:6 (2): ወ- e: ge’ez 7, pt 5
+- 18:12 (2): ወ- e: ge’ez 9, pt 7
+- 19:13 (2): ወ- e: ge’ez 9, pt 7
+- 19:17 (2): ወ- e: ge’ez 5, pt 3
+- 19:26 (2): ወ- e: ge’ez 4, pt 2
+- 19:29 (2): ወ- e: ge’ez 5, pt 3
+- 20:4 (2): ወ- e: ge’ez 5, pt 3
+- 21:2 (2): ወ- e: ge’ez 7, pt 6; ከመ como/que: ge’ez 2, pt 1
+- 21:5 (2): ወ- e: ge’ez 7, pt 5
+- 21:21 (2): ወ- e: ge’ez 6, pt 4
+- 22:10 (2): ወ- e: ge’ez 10, pt 8
+- 22:23 (2): ወ- e: ge’ez 4, pt 2
+- 23:9 (2): ወ- e: ge’ez 7, pt 5
+- 23:16 (2): ወ- e: ge’ez 12, pt 10
+- 23:18 (2): ወ- e: ge’ez 7, pt 5
+- 24:1 (2): ወ- e: ge’ez 5, pt 3
+- 24:28 (2): ወ- e: ge’ez 7, pt 5
+- 25:1 (2): ወ- e: ge’ez 7, pt 5
+- 25:14 (2): ወ- e: ge’ez 4, pt 3; ውስተ em: ge’ez 2, pt 1
+- 16:10 (1): ወ- e: ge’ez 5, pt 4
+- 16:11 (1): ወ- e: ge’ez 3, pt 2
+- 16:12 (1): ወ- e: ge’ez 3, pt 2
+- 16:14 (1): ወ- e: ge’ez 2, pt 1
+- 16:15 (1): ወ- e: ge’ez 4, pt 3
+- 16:18 (1): ወ- e: ge’ez 5, pt 4
+- 16:20 (1): ወ- e: ge’ez 4, pt 3
+- 16:22 (1): ወ- e: ge’ez 3, pt 2
+- 17:1 (1): ወ- e: ge’ez 3, pt 2
+- 17:2 (1): ወ- e: ge’ez 5, pt 4
+- 17:3 (1): ወ- e: ge’ez 4, pt 3
+- 17:5 (1): ወ- e: ge’ez 3, pt 2
+- 17:6 (1): ወ- e: ge’ez 5, pt 4
+- 17:9 (1): ወ- e: ge’ez 6, pt 5
+- 17:12 (1): ወ- e: ge’ez 7, pt 6
+- 17:14 (1): ወ- e: ge’ez 3, pt 2
+- 17:16 (1): ወ- e: ge’ez 6, pt 5
+- 18:5 (1): ወ- e: ge’ez 6, pt 5
+- 18:7 (1): ወ- e: ge’ez 3, pt 2
+- 18:11 (1): ወ- e: ge’ez 4, pt 3
+- 18:15 (1): ወ- e: ge’ez 6, pt 5
+- 19:1 (1): ወ- e: ge’ez 3, pt 2
+- 19:5 (1): ወ- e: ge’ez 4, pt 3
+- 19:6 (1): ወ- e: ge’ez 5, pt 4
+- 19:7 (1): ወ- e: ge’ez 5, pt 4
+- 19:14 (1): ወ- e: ge’ez 7, pt 6
+- 19:19 (1): ወ- e: ge’ez 3, pt 2
+- 19:20 (1): ወ- e: ge’ez 3, pt 2
+- 19:25 (1): ወ- e: ge’ez 3, pt 2
+- 19:28 (1): ወ- e: ge’ez 3, pt 2
+- 20:5 (1): ወ- e: ge’ez 4, pt 3
+- 20:8 (1): ወ- e: ge’ez 6, pt 5
+- 20:9 (1): ወ- e: ge’ez 15, pt 14
+- 20:12 (1): ወ- e: ge’ez 5, pt 4
+- 21:1 (1): ወ- e: ge’ez 4, pt 3
+- 21:4 (1): ወ- e: ge’ez 7, pt 6
+- 21:13 (1): ወ- e: ge’ez 7, pt 6
+- 21:14 (1): ወ- e: ge’ez 2, pt 1
+- 21:15 (1): ወ- e: ge’ez 2, pt 1
+- 21:17 (1): ወ- e: ge’ez 3, pt 2
+- 21:20 (1): ወ- e: ge’ez 6, pt 5
+- 21:25 (1): ወ- e: ge’ez 3, pt 2
+- 22:1 (1): ወ- e: ge’ez 4, pt 3
+- 22:4 (1): ወ- e: ge’ez 6, pt 5
+- 22:7 (1): ወ- e: ge’ez 6, pt 5
+- 22:11 (1): ወ- e: ge’ez 7, pt 6
+- 22:19 (1): ወ- e: ge’ez 5, pt 4
+- 22:20 (1): ወ- e: ge’ez 1, pt 0
+- 22:28 (1): ወ- e: ge’ez 6, pt 5
+- 23:4 (1): ወ- e: ge’ez 9, pt 8
+- 23:6 (1): ወ- e: ge’ez 7, pt 6
+- 23:11 (1): ወ- e: ge’ez 4, pt 3
+- 23:12 (1): ወ- e: ge’ez 6, pt 5
+- 23:17 (1): ወ- e: ge’ez 6, pt 5
+- 23:24 (1): ወ- e: ge’ez 3, pt 2
+- 23:25 (1): ወ- e: ge’ez 5, pt 4
+- 24:4 (1): ወ- e: ge’ez 3, pt 2
+- 24:13 (1): ወ- e: ge’ez 3, pt 2
+- 24:21 (1): ወ- e: ge’ez 2, pt 1
+- 24:22 (1): ወ- e: ge’ez 5, pt 4
+- 24:30 (1): ወ- e: ge’ez 6, pt 5
+- 24:31 (1): ወ- e: ge’ez 5, pt 4
+- 25:2 (1): ወ- e: ge’ez 5, pt 4
+- 25:3 (1): ወ- e: ge’ez 8, pt 7
+- 25:12 (1): ወ- e: ge’ez 5, pt 4
+- 25:15 (1): ወ- e: ge’ez 3, pt 2
+- 25:18 (1): ወ- e: ge’ez 4, pt 3

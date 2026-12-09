@@ -1,0 +1,668 @@
+[
+  {
+    "cap": "21-A",
+    "indice": 0,
+    "unidade": "21:2",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "buscando com todo o meu coração fazer as suas vontades e endireitar o andar",
+    "novo": "buscando com todo o meu coração para fazer as suas vontades e para endireitar o andar"
+  },
+  {
+    "cap": "21-A",
+    "indice": 1,
+    "unidade": "21:4",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e é santo, fiel e justo acima de todos",
+    "novo": "e é santo e fiel e justo acima de todos"
+  },
+  {
+    "cap": "21-A",
+    "indice": 3,
+    "unidade": "21:5",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "o seu mandamento, a sua ordenação e o seu julgamento",
+    "novo": "o seu mandamento e a sua ordenação e o seu julgamento"
+  },
+  {
+    "cap": "21-A",
+    "indice": 4,
+    "unidade": "21:8",
+    "campo": "portugues",
+    "tipo": "análise não seguida",
+    "antigo": "e toda a gordura que [está] sobre eles e sobre as coxas[?]",
+    "novo": "e toda a gordura que [está] sobre eles e o que [está] sobre as coxas[?]"
+  },
+  {
+    "cap": "21-A",
+    "indice": 5,
+    "unidade": "21:12",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "cipreste, abeto, amendoeira, satarobilon[?], pinheiro, cedro, burati[?], tanak[?], madeira de oliveira, murta, loureiro, qedar[?], cujo nome [é] arbat[?], e balsameiro",
+    "novo": "cipreste, e abeto, e amendoeira, e satarobilon[?], e pinheiro, e cedro, e burati[?], e tanak[?], e madeira de oliveira, murta, e loureiro, e qedar[?], cujo nome [é] arbat[?], e balsameiro"
+  },
+  {
+    "cap": "21-A",
+    "indice": 6,
+    "unidade": "21:20",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "bem[?], para que sejas guardado",
+    "novo": "bem[?], e para que sejas guardado"
+  },
+  {
+    "cap": "21-A",
+    "indice": 8,
+    "unidade": "21:21",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "impureza, desprezo e contaminação",
+    "novo": "impureza e desprezo e contaminação"
+  },
+  {
+    "cap": "21-A",
+    "indice": 9,
+    "unidade": "21:22",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "te entregará nas mãos da tua transgressão",
+    "novo": "te entregará na mão da tua transgressão"
+  },
+  {
+    "cap": "22-A",
+    "indice": 0,
+    "unidade": "22:16",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "contaminados, desprezo e abominação",
+    "novo": "contaminados e desprezo e abominação"
+  },
+  {
+    "cap": "22-A",
+    "indice": 1,
+    "unidade": "22:29",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "não o deixes",
+    "novo": "não o abandones"
+  },
+  {
+    "cap": "22-A",
+    "indice": 2,
+    "unidade": "22:29",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "ኢትትሀየዮ: não o negligencies (Leslau",
+    "novo": "ኢትኅድጎ: não o abandones (ኀደገ com pessoa por objeto, como manda o glossário). ኢትትሀየዮ: não o negligencies (Leslau"
+  },
+  {
+    "cap": "22-A",
+    "indice": 3,
+    "unidade": "22:22",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "foram tirados da terra, assim serão tirados",
+    "novo": "se levantaram[?] da terra, assim se levantarão"
+  },
+  {
+    "cap": "22-A",
+    "indice": 4,
+    "unidade": "22:22",
+    "campo": "nota",
+    "tipo": "forma verbal",
+    "antigo": "foram tirados ... serão tirados; o mesmo verbo é o corrente de levantar-se e ressuscitar, e Berger",
+    "novo": "se levantaram ... se levantarão, pela forma impressa: ተንሥኡ é tanśəʾa, levantar-se, ressuscitar (Leslau p.578/PDF630), e não o passivo de tomar (ተነሥአ). VanderKam e o primeiro português entendem foram tirados ... serão tirados, leitura que o sentido sugere mas que a forma não sustenta; o mesmo verbo é o corrente de levantar-se e ressuscitar, e Berger"
+  },
+  {
+    "cap": "23-A",
+    "indice": 0,
+    "unidade": "23:4",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "do seu seio, correu e contou",
+    "novo": "do seu seio, e correu e contou"
+  },
+  {
+    "cap": "23-A",
+    "indice": 1,
+    "unidade": "23:10",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Pois Abreham [era] perfeito",
+    "novo": "Pois Abreham, porém, [era] perfeito"
+  },
+  {
+    "cap": "23-A",
+    "indice": 2,
+    "unidade": "23:11",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "desde agora até o grande dia",
+    "novo": "desde agora e até o grande dia"
+  },
+  {
+    "cap": "23-A",
+    "indice": 3,
+    "unidade": "23:11",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "envelhecerá depressa",
+    "novo": "envelhecerão depressa"
+  },
+  {
+    "cap": "23-A",
+    "indice": 4,
+    "unidade": "23:11",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "os deixará",
+    "novo": "os abandonará"
+  },
+  {
+    "cap": "23-A",
+    "indice": 5,
+    "unidade": "23:12",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "sofrimento, fadiga e aflição",
+    "novo": "sofrimento, e fadiga, e aflição"
+  },
+  {
+    "cap": "23-A",
+    "indice": 6,
+    "unidade": "23:13",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "doença, mal do ventre, neve, granizo, geada, febre,",
+    "novo": "doença, e mal do ventre, e neve, e granizo, e geada, e febre, e"
+  },
+  {
+    "cap": "23-A",
+    "indice": 7,
+    "unidade": "23:13",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": ", entorpecimento, fome, morte, faca e cativeiro",
+    "novo": ", e entorpecimento, e fome, e morte, e faca, e cativeiro"
+  },
+  {
+    "cap": "23-A",
+    "indice": 8,
+    "unidade": "23:16",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "entre eles e ele",
+    "novo": "entre eles e entre ele"
+  },
+  {
+    "cap": "23-A",
+    "indice": 9,
+    "unidade": "23:16",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "todo o seu mandamento, a sua ordenação e toda a sua lei, sem desvio",
+    "novo": "todo o seu mandamento, e a sua ordenação, e toda a sua lei, e sem desvio"
+  },
+  {
+    "cap": "23-A",
+    "indice": 10,
+    "unidade": "23:17",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "contaminação, impureza e corrupção",
+    "novo": "contaminação, e impureza, e corrupção"
+  },
+  {
+    "cap": "23-A",
+    "indice": 11,
+    "unidade": "23:18",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "animais selvagens, animais domésticos e aves",
+    "novo": "animais selvagens, e animais domésticos, e aves"
+  },
+  {
+    "cap": "23-A",
+    "indice": 12,
+    "unidade": "23:19",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "esqueceram mandamento, aliança, festa, mês, sábado, jubileu e todo julgamento",
+    "novo": "esqueceram mandamento, e aliança, e festa, e mês, e sábado, e jubileu, e todo julgamento"
+  },
+  {
+    "cap": "23-A",
+    "indice": 13,
+    "unidade": "23:20",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "para os fazer voltar",
+    "novo": "para os fazerem voltar"
+  },
+  {
+    "cap": "23-A",
+    "indice": 14,
+    "unidade": "23:22",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "à faca, ao julgamento, ao cativeiro, ao despojo e a serem devorados",
+    "novo": "à faca, e ao julgamento, e ao cativeiro, e ao despojo, e a serem devorados"
+  },
+  {
+    "cap": "23-A",
+    "indice": 15,
+    "unidade": "23:24",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "clamarão, chamarão e orarão",
+    "novo": "clamarão, e chamarão, e orarão"
+  },
+  {
+    "cap": "24-A",
+    "indice": 0,
+    "unidade": "24:1",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Kebron, foi e habitou",
+    "novo": "Kebron, e foi e habitou"
+  },
+  {
+    "cap": "24-A",
+    "indice": 1,
+    "unidade": "24:1",
+    "campo": "portugues",
+    "tipo": "colchetes",
+    "antigo": "e ele levantou-se",
+    "novo": "e [ele] levantou-se"
+  },
+  {
+    "cap": "24-A",
+    "indice": 2,
+    "unidade": "24:4",
+    "campo": "portugues",
+    "tipo": "colchetes",
+    "antigo": "Dei-ta",
+    "novo": "Dei-te"
+  },
+  {
+    "cap": "24-A",
+    "indice": 3,
+    "unidade": "24:4",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "ወሀብኩከ: dei-ta, perfeito",
+    "novo": "ወሀብኩከ: dei-te, perfeito; o objeto dado (a primazia) não está dito no ge’ez"
+  },
+  {
+    "cap": "24-A",
+    "indice": 4,
+    "unidade": "24:7",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e Esaw foi rebaixado",
+    "novo": "e Esaw, porém, foi rebaixado"
+  },
+  {
+    "cap": "24-A",
+    "indice": 5,
+    "unidade": "24:8",
+    "campo": "portugues",
+    "tipo": "colchetes",
+    "antigo": "veio para descer",
+    "novo": "veio [para] descer"
+  },
+  {
+    "cap": "24-A",
+    "indice": 6,
+    "unidade": "24:11",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": ", os meus mandamentos, as minhas leis, a minha ordenação e a minha aliança",
+    "novo": " e os meus mandamentos e as minhas leis e a minha ordenação e a minha aliança"
+  },
+  {
+    "cap": "24-A",
+    "indice": 7,
+    "unidade": "24:13",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "ou a qualquer coisa sua",
+    "novo": "e a tudo o que [é] dele"
+  },
+  {
+    "cap": "24-A",
+    "indice": 8,
+    "unidade": "24:14",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "bois, ovelhas, camelos e jumentos",
+    "novo": "bois e ovelhas e camelos e jumentos"
+  },
+  {
+    "cap": "24-A",
+    "indice": 9,
+    "unidade": "24:14",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e teve muitos bens",
+    "novo": "e houve para ele muitos bens"
+  },
+  {
+    "cap": "24-A",
+    "indice": 10,
+    "unidade": "24:28",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "ao escárnio, à maldição, à ira e à cólera",
+    "novo": "ao escárnio e à maldição e à ira e à cólera"
+  },
+  {
+    "cap": "24-A",
+    "indice": 11,
+    "unidade": "24:30",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "para a perdição, para a extirpação e para a remoção da terra",
+    "novo": "para a perdição e para a extirpação e para a remoção da terra"
+  },
+  {
+    "cap": "24-A",
+    "indice": 12,
+    "unidade": "24:31",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "dali o arrancará",
+    "novo": "dali o extirpará"
+  },
+  {
+    "cap": "24-A",
+    "indice": 13,
+    "unidade": "24:31",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "ይሤሮ: o arrancará",
+    "novo": "ይሤሮ: o extirpará"
+  },
+  {
+    "cap": "24-A",
+    "indice": 14,
+    "unidade": "24:33",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "para arrancá-lo da terra",
+    "novo": "para extirpá-lo da terra"
+  },
+  {
+    "cap": "24-S",
+    "indice": 0,
+    "unidade": "24:29",
+    "campo": "nota_titulo",
+    "tipo": "termo",
+    "antigo": "os arrancará",
+    "novo": "os extirpará"
+  },
+  {
+    "cap": "25-A",
+    "indice": 0,
+    "unidade": "25:10",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "confia em mim, que farei",
+    "novo": "confia que farei"
+  },
+  {
+    "cap": "25-A",
+    "indice": 1,
+    "unidade": "25:10",
+    "campo": "nota",
+    "tipo": "forma verbal",
+    "antigo": "CSCO510 p.138-143/PDF155-160, 25:10.",
+    "novo": "CSCO510 p.138-143/PDF155-160, 25:10. ተአመኒ: confia, imperativo feminino (a mãe), como ኢትፍርሂ; sem sufixo de objeto, que seria ተአመነኒ. O primeiro português tinha em mim, que saiu (Leslau taʾamna p.24/PDF76: be confident, trust, have confidence; CSCO511 p.161/PDF198: be assured)."
+  },
+  {
+    "cap": "25-A",
+    "indice": 2,
+    "unidade": "25:15",
+    "campo": "nota",
+    "tipo": "análise não seguida",
+    "antigo": "CSCO510 p.138-143/PDF155-160, 25:15.",
+    "novo": "CSCO510 p.138-143/PDF155-160, 25:15. አምላኮሙ ፡ ለዓለማት: Amlak das eras; o sufixo -ሙ antecipa ለዓለማት (literalmente o seu Amlak, o das eras) e não tem palavra própria no português; o ms. 21 omite ለ (aparato, CSCO510 p.141/PDF158)."
+  },
+  {
+    "cap": "25-A",
+    "indice": 3,
+    "unidade": "25:23",
+    "campo": "nota",
+    "tipo": "análise não seguida",
+    "antigo": "CSCO510 p.138-143/PDF155-160, 25:23.",
+    "novo": "CSCO510 p.138-143/PDF155-160, 25:23. ያፍቅር ፡ ብከ: ame-te, literalmente ame em ti; o português usa te, como o CSCO511 (love you), e em ይትሐሠይ ፡ ብከ o mesmo ብከ vale em ti."
+  },
+  {
+    "cap": "21-C",
+    "indice": 0,
+    "unidade": "21:8",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "sobre as coxas[?],",
+    "novo": "sobre as coxas,"
+  },
+  {
+    "cap": "21-C",
+    "indice": 1,
+    "unidade": "21:8",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "Fica coxas[?]; CSCO511 p.122/PDF159 lê upper thighs, e Lv 3:14-17 tem os lombos.",
+    "novo": "O verbete registra o plural manāqəʿ, a forma do texto, e o CSCO511 p.122/PDF159 lê upper thighs; fica coxas. Lv 3:14-17 tem os lombos; a diferença fica nesta nota. Marca [?] de coxas retirada na revisão F49."
+  },
+  {
+    "cap": "21-C",
+    "indice": 3,
+    "unidade": "21:10",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "e não se diga mais[?].",
+    "novo": "e não se diga mais."
+  },
+  {
+    "cap": "21-C",
+    "indice": 4,
+    "unidade": "21:10",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "ወኢይትበሀል ፡ እንከ: e não se diga mais[?]; o complemento [aceita] do primeiro português foi retirado.",
+    "novo": "ወኢይትበሀል ፡ እንከ: e não se diga mais; o complemento [aceita] do primeiro português foi retirado. Leslau bəhla p.89/PDF141: tabəhla, passivo, be spoken, be said, be mentioned, be named; command só no ativo. Leslau ʾənka p.29/PDF81: ʾi-verbo ʾənka, no longer, no more. Marca [?] retirada na revisão F49."
+  },
+  {
+    "cap": "21-C",
+    "indice": 5,
+    "unidade": "21:12",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "satarobilon[?],",
+    "novo": "satarobilon,"
+  },
+  {
+    "cap": "21-C",
+    "indice": 6,
+    "unidade": "21:12",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "ሰጠሮቢሎን, satarobilon[?] (saṭrobilon p.519/PDF571: pine, do grego strobilos; o CSCO511 lê fir; fica transliterado porque pinheiro já traduz ጲጢን)",
+    "novo": "ሰጠሮቢሎን, satarobilon (saṭrobilon p.519/PDF571: pine, do grego strobilos, também saṭarabelon ሰጠረቢሎን; o CSCO511 lê fir; fica transliterado porque pinheiro já traduz ጲጢን; marca [?] retirada na revisão F49)"
+  },
+  {
+    "cap": "21-C",
+    "indice": 7,
+    "unidade": "21:12",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "ʾarbot p.37/PDF89: kind of tree;",
+    "novo": "ʾarbot, ʾarabot p.37/PDF89: kind of tree, lema na forma አርቦት, que é a dos manuscritos 39 42 47 48 58; o impresso tem አርባት, e o aparato dá ainda አርበት 9, አረበተ 17, አርባተ 38 44 (CSCO510 p.116/PDF133);"
+  },
+  {
+    "cap": "21-C",
+    "indice": 12,
+    "unidade": "21:19",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "faz a terra pecar[?],",
+    "novo": "faz a terra pecar,"
+  },
+  {
+    "cap": "21-C",
+    "indice": 13,
+    "unidade": "21:19",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "ያኀጥኣ ፡ ለምድር: faz a terra pecar[?]; o causativo ʾaḫṭaʾa admite fazer faltar, privar, e fazer pecar (Leslau p.268/PDF320); o CSCO511 lê makes the earth sin. A letra ኀ não se separa com segurança no escaneado.",
+    "novo": "ያኀጥኣ ፡ ለምድር: faz a terra pecar; o causativo ʾaḫṭəʾa dá bereave, cause to lack, deprive, cause to sin (Leslau ḫaṭʾa p.268/PDF320). Com ለምድር por único objeto, sem o እም da coisa tirada, fica fazer pecar, como lê o CSCO511 p.125/PDF162 (makes the earth sin); a purificação da frase seguinte aponta no mesmo sentido, e privar fica como leitura possível nesta nota. A letra ኀ não se separa com segurança no escaneado, mas o aparato (CSCO510 p.117/PDF134) só registra variantes de grafia do mesmo verbo, e ኀ ou ኅ não muda a raiz. Marca [?] retirada na revisão F49."
+  },
+  {
+    "cap": "21-C",
+    "indice": 15,
+    "unidade": "21:20",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "CSCO511 p.126/PDF163: He will be the protection of the good, com ሠናይ pessoal, os bons. Fica [?].",
+    "novo": "CSCO511 p.126/PDF163: He will be the protection of the good, com ሠናይ pessoal, os bons. O aparato (CSCO510 p.118/PDF135) dá ዐቃቤሁ em 9 38 58 e ዐቀቢሁ em 21 42 44 47 (ዑቀቢሁ 17), formas próximas de ʿaqqābi, guardião, protetor (Leslau ʿaqaba p.66/PDF118), que favorecem a leitura pessoal: ele será o guardião. O impresso tem ዑቃቤሁ, a guarda dele. Fica [?]."
+  },
+  {
+    "cap": "22-C",
+    "indice": 1,
+    "unidade": "22:13",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "ያዕርፍ: repouse, singular, com todas as bênçãos no plural; o sujeito provável são as bênçãos, como lê o CSCO511 p.130/PDF167 (May they come to rest), sem explicar a concordância. Fica repouse[?].",
+    "novo": "ያዕርፍ: repouse, singular, com todas as bênçãos no plural. Duas leituras. As bênçãos são o sujeito, como lê o CSCO511 p.130/PDF167 (May they come to rest) e como têm, com o verbo no plural, os manuscritos 9 12 17 39 42 47 48 58 (aparato CSCO510 p.121/PDF138; a imagem não separa ፉ de ፋ; 44 tem ይዕርፍ). Ou o sujeito é o Amlak Altíssimo do começo do versículo, que concorda com o singular, porque ʾaʿrafa também quer dizer make rest, give rest (Leslau ʿrf p.69/PDF121): e as faça repousar. Fica repouse[?]."
+  },
+  {
+    "cap": "22-C",
+    "indice": 2,
+    "unidade": "22:28",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "Fica [?] em Meu filho, porque a fala logo passa a Yaaqob na terceira pessoa (nele, sobre ele).",
+    "novo": "Fica [?] em Meu filho, porque a fala logo passa a Yaaqob na terceira pessoa (nele, sobre ele). Os manuscritos mostram a mesma dificuldade (aparato CSCO510 p.124/PDF141): 38 acrescenta ወይቤ, e disse, depois de Yaaqob; 17 21 48 63 têm አባርኮ, abençoá-lo-ei; 35 ባርክዎ e 58 ባርኮ, imperativo, abençoa-o; 21 omite ወልድየ. O CSCO511 p.134/PDF171 julga o ወይቤ do 38 quase certamente não original."
+  },
+  {
+    "cap": "23-C",
+    "indice": 0,
+    "unidade": "23:13",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "e ódio[?] sobre ódio",
+    "novo": "e ferida sobre ferida"
+  },
+  {
+    "cap": "23-C",
+    "indice": 1,
+    "unidade": "23:13",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "ጽልዓን: ódio (Leslau ṣəlʾān p.554/PDF606: hatred, hostility, strife). Fica com [?]: o CSCO511 p.141/PDF178 diz que aqui a palavra deve significar ferida, praga, com o latim uulnus super uulnus e Dillmann, Lexicon 1262; o 3Q5 1 tem um termo de sentido tumulto, aflição.",
+    "novo": "ጽልዓን: ferida. O impresso tem ዓ, da série de ዐ (ʿayin), a mesma letra de ዓመታት na linha 12 (CSCO510 p.127/PDF144, linha 15, ampliação); o aparato dá ጽልዕ em 21 38 39 44 48 58. A raiz é ṣlʿ: Leslau ṣalʿa p.554/PDF606, be wounded; ṣalʿ, ṣəlʿ, abscess, wound, ulcer, sore. O ṣəlʾān da mesma página (hatred, hostility, strife), que o primeiro português seguiu, é da raiz com ʾ. O CSCO511 p.141/PDF178 lê ferida, praga, com o latim uulnus super uulnus e Dillmann, Lexicon 1262, e observa que os manuscritos confundem as duas guturais (38 44 48 escrevem ጽልእ); o 3Q5 1 tem um termo de sentido tumulto, aflição. O Leslau não traz ṣəlʿān como lema; a forma em -ān segue o par ṣəlʾ, ṣəlʾān. Marca [?] retirada na revisão F49."
+  },
+  {
+    "cap": "23-C",
+    "indice": 3,
+    "unidade": "23:18",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "por causa[?] dos filhos",
+    "novo": "por causa dos filhos"
+  },
+  {
+    "cap": "23-C",
+    "indice": 4,
+    "unidade": "23:18",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "እምቅድመ ፡ ውሉደ ፡ ሰብእ: literal de diante dos filhos dos humanos; por causa[?] segue o sentido que o CSCO511 p.145/PDF182 dá pela preposição hebraica por trás.",
+    "novo": "እምቅድመ ፡ ውሉደ ፡ ሰብእ: literal de diante dos filhos dos humanos (Leslau qdm p.421/PDF473: ʾəmqədma, from before, from the presence of). Por causa é o sentido: o latim lê por causa do mal de, e o CSCO511 p.145/PDF182 supõe por trás o hebraico מפני. Marca [?] retirada na revisão F49."
+  },
+  {
+    "cap": "23-C",
+    "indice": 6,
+    "unidade": "23:21",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "Fica o passivo do impresso, com a dúvida marcada.",
+    "novo": "Fica o passivo do impresso, com a dúvida marcada. O aparato (CSCO510 p.130/PDF147) dá ይወድዩ no ms. 9, e o 38 acrescenta ይወድዩ ፡ ወ antes do verbo; o 44 tem outra grafia, que parece ser a forma ativa, mas a imagem não dá certeza. O CSCO511 p.146/PDF183 diz que as duas formas são quase iguais na escrita."
+  },
+  {
+    "cap": "23-C",
+    "indice": 7,
+    "unidade": "23:27",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "dia de dias[?],",
+    "novo": "dia após dias,"
+  },
+  {
+    "cap": "23-C",
+    "indice": 8,
+    "unidade": "23:27",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "geração após geração e dia após dias[?]; as duas expressões têm a mesma forma, e o primeiro português pôs dia de dias, corrigido para seguir o par. CSCO511 p.148/PDF185 traduz day by day.",
+    "novo": "geração após geração e dia após dias; as duas expressões têm a mesma forma, e o primeiro português pôs dia de dias, corrigido para seguir o par. CSCO511 p.148/PDF185 traduz day by day e trata ትውልድ ፡ እምትውልድ como expressão fixa. O aparato (CSCO510 p.131/PDF148) dá ዕለት no lugar de መዋዕል, dia após dia, em 39 42 47 48 58; o plural dias do impresso fica literal. Marca [?] retirada na revisão F49."
+  },
+  {
+    "cap": "24-C",
+    "indice": 0,
+    "unidade": "24:19",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "o aparato registra ፋንጋ e ፍንጋ.",
+    "novo": "o aparato registra ፋንጋ em 9 12 17 21 42 47 48 58 63 e ፍንጋ em 38 39 44; a forma com -ra- do impresso é a dos manuscritos que o aparato não lista aqui, e é ela que lembra o grego φάραγγα."
+  },
+  {
+    "cap": "24-C",
+    "indice": 1,
+    "unidade": "24:23",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "o primeiro[?] que",
+    "novo": "o anterior, que"
+  },
+  {
+    "cap": "24-C",
+    "indice": 2,
+    "unidade": "24:23",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "ምሥዋዐ ፡ ዘቀዳሚ ፡ ዘሐነጸ: um altar, o primeiro[?] que Abreham construíra. O CSCO511 p.155/PDF192 lê o altar que Abraham tinha construído antes: Yeshaq reconstrói o altar de Abreham. As duas leituras ficam.",
+    "novo": "ምሥዋዐ ፡ ዘቀዳሚ ፡ ዘሐነጸ: um altar, o anterior, que Abreham construíra. ዘቀዳሚ é locução registrada no Leslau, za-qadāmi, former, previous (qdm p.421/PDF473). O CSCO511 p.155/PDF192 lê o altar que Abraham tinha construído antes: Yeshaq reconstrói o altar de Abreham. No aparato (CSCO510 p.136/PDF153), 44 põe ቀዳሚ depois do segundo ሐነጸ, e 38 põe ዘቀዳሚ depois de አቡሁ; as duas mudanças leem o mesmo sentido. O primeiro português tinha o primeiro[?]; marca retirada na revisão F49."
+  },
+  {
+    "cap": "24-C",
+    "indice": 5,
+    "unidade": "24:33",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "e gravado[?] a respeito",
+    "novo": "e gravado a respeito"
+  },
+  {
+    "cap": "24-C",
+    "indice": 6,
+    "unidade": "24:33",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "ወተቈርዐ: e gravado[?]. O Leslau não tem lema com qʷ-r-ʿ; os vizinhos qarʿa e kʷarʿa dão bater na cabeça (p.439/PDF491; p.289/PDF341), e engrave só aparece em qʷaraṣa, ቈረጸ, terminado em ጸ (p.444/PDF496). O impresso foi reaberto (CSCO510 p.138/PDF155, linha 5): a última letra é ዐ, comparada com ዕ de በዕለተ e com ፂ de ፂዋዌ na mesma página. Fica a forma impressa, e gravado vem do contexto, ao lado de escrito.",
+    "novo": "ወተቈርፀ: e gravado. O impresso tem ፀ (CSCO510 p.138/PDF155, linha 5, ampliação a 18x): a letra tem o traço horizontal por dentro, que falta no ዐ de ጸውዐት (linha 8) e no ዕ de በዕለተ (linha 6); o lema do aparato tem a mesma letra, e os manuscritos 9 e 38 trazem ተቈጽረ, com ጸ. É o passivo de qʷaraṣa, ቈረጸ, incise, engrave, carve (Leslau qaraṣa p.444/PDF496; passivo taqʷarṣa), com ፀ no lugar de ጸ. O CSCO511 p.159/PDF196 lê inscribed. A leitura anterior desta nota, ዐ, e a busca por qʷ-r-ʿ ficam superadas. Marca [?] retirada na revisão F49."
+  },
+  {
+    "cap": "25-C",
+    "indice": 0,
+    "unidade": "25:14",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "CSCO511 p.161/PDF198 o toma como sujeito, sem nota.",
+    "novo": "CSCO511 p.161/PDF198 o toma como sujeito, sem nota. No aparato (CSCO510 p.141/PDF158), só o corretor do ms. 42 tem o nominativo መንፈስ ፡ ጽድቅ; 39 47 48 58 e o texto de 42 têm መንፈሰ ፡ ቅዱስ, também acusativo; 20 25 têm o verbo no feminino, ወረደት; 12 acrescenta ላዕሌሃ, sobre ela."
+  }
+]

@@ -19,7 +19,7 @@ E no sexto ano da sétima semana deste jubileu, Abreham chamou Yeshaq, seu filho
 
 ወናሁ ፡ አነ ፡ ወልደ ፡ ምእት ፡ ወሰብዓ ፡ ወኀምስቱ ፡ ዓመት ፡ ወበኵሉ ፡ መዋዕለ ፡ ሕይወትየ ፡ ሀሎኩ ፡ እንዘ ፡ እዜከሮ ፡ ለእግዚአብሔር ፡ ወእንዘ ፡ አኀሥሥ ፡ በኵሉ ፡ ልብየ ፡ ከመ ፡ እግበር ፡ ፈቃዳቲሁ ፡ ወከመ ፡ አርትዕ ፡ ሐዊረ ፡ በኵሉ ፡ ፍናዊሁ ፡
 
-E eis que eu [sou] filho de cento e setenta e cinco anos; e em todos os dias da minha vida estive lembrando-me de Egziabher e buscando com todo o meu coração fazer as suas vontades e endireitar o andar em todos os seus caminhos.
+E eis que eu [sou] filho de cento e setenta e cinco anos; e em todos os dias da minha vida estive lembrando-me de Egziabher e buscando com todo o meu coração para fazer as suas vontades e para endireitar o andar em todos os seus caminhos.
 
 [Nota J21-N02](#j21-n02)
 
@@ -35,7 +35,7 @@ A minha alma odiou os ídolos, para guardar-me para fazer a vontade daquele que 
 
 እስመ ፡ አምላክ ፡ ሕያው ፡ ውእቱ ፡ ወቅዱስ ፡ ውእቱ ፡ ወምእመን ፡ ወጻድቅ ፡ ውእቱ ፡ እምኵሉ ፡ ወአልቦ ፡ በኀቤሁ ፡ ነሢአ ፡ ገጽ ፡ ወነሢአ ፡ ሕልያን ፡ እስመ ፡ አምላክ ፡ ጻድቅ ፡ ውእቱ ፡ ወገባሬ ፡ ኵነኔ ፡ ውእቱ ፡ እምኵሎሙ ፡ እለ ፡ ይትዐደዉ ፡ ትእዛዞ ፡ ወለእለ ፡ ይሜንኑ ፡ ኪዳኖ ።
 
-Pois ele [é] Amlak vivo, e é santo, fiel e justo acima de todos, e não há junto dele acepção de pessoa nem aceitação de suborno; pois ele [é] Amlak justo e executor de julgamento contra todos os que transgridem o seu mandamento e os que desprezam a sua aliança.
+Pois ele [é] Amlak vivo, e é santo e fiel e justo acima de todos, e não há junto dele acepção de pessoa nem aceitação de suborno; pois ele [é] Amlak justo e executor de julgamento contra todos os que transgridem o seu mandamento e os que desprezam a sua aliança.
 
 [Nota J21-N04](#j21-n04)
 
@@ -43,7 +43,7 @@ Pois ele [é] Amlak vivo, e é santo, fiel e justo acima de todos, e não há ju
 
 ወአንተኒ ፡ ወልድየ ፡ ዕቀብ ፡ ትእዛዞ ፡ ወሥርዓቶ ፡ ወኵነኔሁ ፡ ወኢትሖር ፡ ድኅሬሆሙ ፡ ለርኩሳን ፡ ወድኅሬሆሙ ፡ ለግልፎ ፡ ወድኅሬሆሙ ፡ ለስብኮ ፡
 
-E tu, meu filho, guarda o seu mandamento, a sua ordenação e o seu julgamento, e não andes atrás dos impuros, nem atrás das imagens esculpidas, nem atrás das imagens fundidas.
+E tu, meu filho, guarda o seu mandamento e a sua ordenação e o seu julgamento, e não andes atrás dos impuros, nem atrás das imagens esculpidas, nem atrás das imagens fundidas.
 
 [Nota J21-N05](#j21-n05)
 
@@ -67,7 +67,7 @@ E se imolares uma vítima para oferta queimada de paz que seja aceita, imolai-a,
 
 በከመ ፡ ስብሐ ፡ መሥዋዕተ ፡ መድኃኒት ፡ ታነብር ፡ ዲበ ፡ እሳት ፡ ዘዲበ ፡ መሥዋዕት ፡ በከመ ፡ ስብሕ ፡ ዘዲበ ፡ ከርሥ ፡ ወኵሎ ፡ ስብሐ ፡ ዘዲበ ፡ ንዋየ ፡ ውስጥ ፡ ወክልኤ ፡ ኵልያተ ፡ ወኵሎ ፡ ስብሐ ፡ ዘዲቤሆሙ ፡ ወዘዲበ ፡ መናቅዕ ፡ ወከብድ ፡ ምስለ ፡ ኵልያት ፡ ጥብሉለ ፡
 
-Como a gordura do sacrifício de salvação, porás sobre o fogo que [está] sobre o sacrifício, assim a gordura que [está] sobre o ventre, e toda a gordura que [está] sobre as entranhas, e os dois rins, e toda a gordura que [está] sobre eles e sobre as coxas[?], e o fígado com os rins, envolto[?].
+Como a gordura do sacrifício de salvação, porás sobre o fogo que [está] sobre o sacrifício, assim a gordura que [está] sobre o ventre, e toda a gordura que [está] sobre as entranhas, e os dois rins, e toda a gordura que [está] sobre eles e o que [está] sobre as coxas, e o fígado com os rins, envolto[?].
 
 [Nota J21-N08](#j21-n08)
 
@@ -83,7 +83,7 @@ E oferecerás tudo isto para aroma agradável que seja aceito diante de Egziabhe
 
 ወሥጋሁ ፡ ብላዕ ፡ በይእቲ ፡ ዕለት ፡ ወበሳኒታ ፡ ወኢይዕረብ ፡ ላዕሌሁ ፡ ፀሐይ ፡ ዘአመ ፡ ሳኒታ ፡ እስከ ፡ ሶበ ፡ ይትበላዕ ፡ ወኢይትርፍ ፡ ለዕለት ፡ ሣልስት ፡ እስመ ፡ ኢይሠጠዎ ፡ እስመ ፡ ኢኮነ ፡ ኅሩየ ፡ ወኢይትበሀል ፡ እንከ ። ወኵሎሙ ፡ እለ ፡ ይበልዕዎ ፡ ኀጢአተ ፡ ሎሙ ፡ ይነሥኡ ፡ እስመ ፡ ከመዝ ፡ ረከብኩ ፡ ጽሑፈ ፡ ውስተ ፡ መጽሐፈ ፡ አበዊየ ፡ ቀደምት ፡ ውስተ ፡ ነገረ ፡ ኤኖክ ፡ ወውስተ ፡ ነገረ ፡ ኖኅ ።
 
-E come a carne dela naquele dia e no dia seguinte, e não se ponha sobre ela o sol do dia seguinte até que seja comida; e não fique para o terceiro dia, pois não lhe é aceita, pois não é escolhida, e não se diga mais[?]. E todos os que a comerem tomam pecado para si. Pois assim achei escrito no livro dos meus primeiros pais, nas palavras de Enok e nas palavras de Noh.
+E come a carne dela naquele dia e no dia seguinte, e não se ponha sobre ela o sol do dia seguinte até que seja comida; e não fique para o terceiro dia, pois não lhe é aceita, pois não é escolhida, e não se diga mais. E todos os que a comerem tomam pecado para si. Pois assim achei escrito no livro dos meus primeiros pais, nas palavras de Enok e nas palavras de Noh.
 
 [Nota J21-N10](#j21-n10)
 
@@ -99,7 +99,7 @@ Em todos os teus altares porás sal, e não seja anulada a aliança do sal em to
 
 ወተዐቀብ ፡ በዕፀወ ፡ መሥዋዕት ፡ ከመ ፡ ኢታብእ ፡ ዕፀወ ፡ ዲበ ፡ ምሥዋዕ ፡ ዘንተ ፡ ክመ ፡ ቄጳርሶን ፡ ወዴፍራን ፡ ወሶጋድ ፡ ወሰጠሮቢሎን ፡ ወጲጢን ፡ ወቄድሮን ፡ ወቡራቲ ፡ ወታናክ ፡ ወዕፀ ፡ ዘይት ፡ ምርስኔ ፡ ወድፍን ፡ ወቄዳር ፡ ዘስሙ ፡ አርባት ፡ ወቤስም ፡
 
-E toma cuidado com as madeiras do sacrifício: que não tragas madeiras sobre o altar senão isto: cipreste, abeto, amendoeira, satarobilon[?], pinheiro, cedro, burati[?], tanak[?], madeira de oliveira, murta, loureiro, qedar[?], cujo nome [é] arbat[?], e balsameiro.
+E toma cuidado com as madeiras do sacrifício: que não tragas madeiras sobre o altar senão isto: cipreste, e abeto, e amendoeira, e satarobilon, e pinheiro, e cedro, e burati[?], e tanak[?], e madeira de oliveira, murta, e loureiro, e qedar[?], cujo nome [é] arbat[?], e balsameiro.
 
 [Nota J21-N12](#j21-n12)
 
@@ -155,7 +155,7 @@ E não comais mais sangue, pois o sangue é a alma; e não comas sangue algum.
 
 ወኢትንሣእ ፡ ሕልያነ ፡ ዲበ ፡ ኵሉ ፡ ደመ ፡ ሰብእ ፡ ከመ ፡ ኢይትከዐው ፡ በከ ፡ ዘእንበለ ፡ ኵነኔ ፡ እስመ ፡ ደም ፡ ውእቱ ፡ ዘይትከዐው ፡ ያኀጥኣ ፡ ለምድር ፡ ወደም ፡ ኢትክል ፡ ነጺሐ ፡ እምደመ ፡ ሰብእ ፡ ዘእንበለ ፡ በደመ ፡ ዘከዐዎ ።
 
-E não recebas suborno por nenhum sangue humano, para que não seja derramado em vão, sem julgamento; pois o sangue que é derramado faz a terra pecar[?], e o sangue[?] não pode ser purificado do sangue humano senão pelo sangue daquele que o derramou.
+E não recebas suborno por nenhum sangue humano, para que não seja derramado em vão, sem julgamento; pois o sangue que é derramado faz a terra pecar, e o sangue[?] não pode ser purificado do sangue humano senão pelo sangue daquele que o derramou.
 
 [Nota J21-N19](#j21-n19)
 
@@ -163,7 +163,7 @@ E não recebas suborno por nenhum sangue humano, para que não seja derramado em
 
 ወኢትንሣእ ፡ ሕልያነ ፡ ወአምኃ ፡ በደመ ፡ ሰብእ ፡ ደመ ፡ በደም ፡ ወይሠጠው ፡ ቅድመ ፡ አምላክ ፡ ልዑል ። ወይከውን ፡ ዑቃቤሁ ፡ ለሠናይ ፡ ወከመ ፡ ትትዐቀብ ፡ እምኵሉ ፡ እኩይ ፡ ወከመ ፡ ያድኅንከ ፡ እምኵሉ ፡ ሞት ።
 
-E não recebas suborno nem presente pelo sangue humano: sangue por sangue, e será aceito diante do Amlak Altíssimo. E a guarda dele será para o bem[?], para que sejas guardado de todo mal e para que te salve de toda morte.
+E não recebas suborno nem presente pelo sangue humano: sangue por sangue, e será aceito diante do Amlak Altíssimo. E a guarda dele será para o bem[?], e para que sejas guardado de todo mal e para que te salve de toda morte.
 
 [Nota J21-N20](#j21-n20)
 
@@ -171,7 +171,7 @@ E não recebas suborno nem presente pelo sangue humano: sangue por sangue, e ser
 
 እሬኢ ፡ አነ ፡ ወልድየ ፡ ኵሎ ፡ ግብረ ፡ እጓለ ፡ እመሕያው ፡ ከመ ፡ ኃጢአት ፡ ወእከይ ፡ ወኵሉ ፡ ግብሮሙ ፡ ርኵስ ፡ ወምናኔ ፡ ወግማኔ ። ወአልቦ ፡ ጽድቀ ፡ ምስሌሆሙ ፡
 
-Eu vejo, meu filho, toda a obra dos humanos: que [é] pecado e maldade, e toda a obra deles [é] impureza, desprezo e contaminação; e não há justiça com eles.
+Eu vejo, meu filho, toda a obra dos humanos: que [é] pecado e maldade, e toda a obra deles [é] impureza e desprezo e contaminação; e não há justiça com eles.
 
 [Nota J21-N21](#j21-n21)
 
@@ -179,7 +179,7 @@ Eu vejo, meu filho, toda a obra dos humanos: que [é] pecado e maldade, e toda a
 
 ተዐቀብ ፡ ኢትሖር ፡ ውስተ ፡ ፍኖቶሙ ፡ ወለከይደ ፡ አሰሮሙ ፡ ወኢትስሐት ፡ ስሕተተ ፡ ለሞት ፡ ቅድመ ፡ አምላክ ፡ ልዑል ። ወየኀብእ ፡ ገጾ ፡ እምኔከ ፡ ወያገብአከ ፡ ውስተ ፡ እደ ፡ አበሳከ ፡ ወይሤርወከ ፡ እምነ ፡ ምድር ፡ ወዘርአከኒ ፡ እምታሕተ ፡ ሰማይ ፡ ወይትሐጐል ፡ ስምከ ፡ ወዘርእከ ፡ እምኵሉ ፡ ምድር ።
 
-Toma cuidado: não andes no caminho deles, nem pises nas pegadas deles, e não erres um erro para a morte diante do Amlak Altíssimo; e ele esconderá a face de ti, e te entregará nas mãos da tua transgressão, e te extirpará da terra, e também a tua descendência de debaixo do céu; e perecerá o teu nome e a tua descendência de toda a terra.
+Toma cuidado: não andes no caminho deles, nem pises nas pegadas deles, e não erres um erro para a morte diante do Amlak Altíssimo; e ele esconderá a face de ti, e te entregará na mão da tua transgressão, e te extirpará da terra, e também a tua descendência de debaixo do céu; e perecerá o teu nome e a tua descendência de toda a terra.
 
 [Nota J21-N22](#j21-n22)
 
@@ -263,7 +263,7 @@ CSCO510 p.114-119/PDF131-136, 21:7. ኀረድከ ፡ ኅርድ: imolares uma ví
 
 ### J21-N08: Como, assim; envolto
 
-CSCO510 p.114-119/PDF131-136, 21:8. በከመ ... በከመ: como ... assim, construção correlativa (Dillmann, Ethiopic Grammar §206.2, citado no CSCO511 p.122/PDF159); o primeiro português pôs como ... como, corrigido. ዘዲበ ፡ መሥዋዕት: sobre o sacrifício, palavra do ge’ez mantida, como em 18:8; o sentido de altar fica nesta nota. ንዋየ ፡ ውስጥ: entranhas (Leslau nəwāya wəsṭ p.410/PDF462: bowels, intestines). ኵልያት: rins (Leslau kʷəlit p.284/PDF336). ከብድ: fígado (Leslau kabd p.273/PDF325). መናቅዕ: Leslau manqəʿt p.399/PDF451 dá articulation, thigh, thighbone, members of the body; não dá lombos. Fica coxas[?]; CSCO511 p.122/PDF159 lê upper thighs, e Lv 3:14-17 tem os lombos. ጥብሉለ: envolto (Leslau ṭablala p.586/PDF638: fold up, roll up, envelop, wrap; ṭəblul, particípio passivo). O primeiro português pôs separado, sentido do latim separa; corrigido para o sentido do ge’ez. CSCO511 p.122/PDF159 traduz remove, julga o latim superior (Lv 3:10 e o Rolo do Templo 11QT 23:14-17 têm יסירנה) e explica o etíope por confusão grega entre περιαιρέω e περιειλέω. Fica o ge’ez, com [?]. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.114-119/PDF131-136, 21:8. በከመ ... በከመ: como ... assim, construção correlativa (Dillmann, Ethiopic Grammar §206.2, citado no CSCO511 p.122/PDF159); o primeiro português pôs como ... como, corrigido. ዘዲበ ፡ መሥዋዕት: sobre o sacrifício, palavra do ge’ez mantida, como em 18:8; o sentido de altar fica nesta nota. ንዋየ ፡ ውስጥ: entranhas (Leslau nəwāya wəsṭ p.410/PDF462: bowels, intestines). ኵልያት: rins (Leslau kʷəlit p.284/PDF336). ከብድ: fígado (Leslau kabd p.273/PDF325). መናቅዕ: Leslau manqəʿt p.399/PDF451 dá articulation, thigh, thighbone, members of the body; não dá lombos. O verbete registra o plural manāqəʿ, a forma do texto, e o CSCO511 p.122/PDF159 lê upper thighs; fica coxas. Lv 3:14-17 tem os lombos; a diferença fica nesta nota. Marca [?] de coxas retirada na revisão F49. ጥብሉለ: envolto (Leslau ṭablala p.586/PDF638: fold up, roll up, envelop, wrap; ṭəblul, particípio passivo). O primeiro português pôs separado, sentido do latim separa; corrigido para o sentido do ge’ez. CSCO511 p.122/PDF159 traduz remove, julga o latim superior (Lv 3:10 e o Rolo do Templo 11QT 23:14-17 têm יסירנה) e explica o etíope por confusão grega entre περιαιρέω e περιειλέω. Fica o ge’ez, com [?]. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j21-n09"></a>
 
@@ -275,7 +275,7 @@ CSCO510 p.114-119/PDF131-136, 21:9. ኅብስት: pão (Leslau ḫəbəst p.257/
 
 ### J21-N10: Não se diga mais
 
-CSCO510 p.114-119/PDF131-136, 21:10. ኢይሠጠዎ: não lhe é aceita; o sufixo -ዎ volta ao texto (CSCO511 p.123/PDF160: not acceptable to him). ወኢይትበሀል ፡ እንከ: e não se diga mais[?]; o complemento [aceita] do primeiro português foi retirado. CSCO511 p.123/PDF160 lê ser ordenado (and is not therefore commanded); o manuscrito 38 tem uma forma de ser comido, seguida por Dillmann, Littmann e Berger, e o 58 outra forma de comer; Charles emendou para ser comido. ነገረ: palavras (Leslau nagar p.392/PDF444: word, saying, account); relato também cabe. ኤኖክ: Enok, grafia de 10:17. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.114-119/PDF131-136, 21:10. ኢይሠጠዎ: não lhe é aceita; o sufixo -ዎ volta ao texto (CSCO511 p.123/PDF160: not acceptable to him). ወኢይትበሀል ፡ እንከ: e não se diga mais; o complemento [aceita] do primeiro português foi retirado. Leslau bəhla p.89/PDF141: tabəhla, passivo, be spoken, be said, be mentioned, be named; command só no ativo. Leslau ʾənka p.29/PDF81: ʾi-verbo ʾənka, no longer, no more. Marca [?] retirada na revisão F49. CSCO511 p.123/PDF160 lê ser ordenado (and is not therefore commanded); o manuscrito 38 tem uma forma de ser comido, seguida por Dillmann, Littmann e Berger, e o 58 outra forma de comer; Charles emendou para ser comido. ነገረ: palavras (Leslau nagar p.392/PDF444: word, saying, account); relato também cabe. ኤኖክ: Enok, grafia de 10:17. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j21-n11"></a>
 
@@ -287,7 +287,7 @@ CSCO510 p.114-119/PDF131-136, 21:11. ትደይ: porás (Leslau wadaya p.605/PDF6
 
 ### J21-N12: As árvores
 
-CSCO510 p.114-119/PDF131-136, 21:12. ዕፀወ: madeiras, a mesma palavra de 21:13-14; o primeiro português pôs lenha aqui e madeiras depois, unificado. ዘንተ ፡ ክመ: senão isto. O impresso traz ክመ; o CSCO511 p.123/PDF160 lê ከመ com os manuscritos 9(?), 20 e 39, e depois de pronome ከመ vale somente, senão (Dillmann, Lexicon 830). O primeiro português traduziu a palavra duas vezes ([senão] e como[?]); corrigido. Árvores, pelo Leslau, com imagem aberta: ቄጳርሶን, cipreste (qepārson p.438/PDF490, do grego kyparissos); ዴፍራን, abeto (defrān p.125/PDF177: kind of fir tree; o siríaco tem zimbro); ሶጋድ, amendoeira (səgād p.491/PDF543; Charles recusou a identificação porque as outras seriam sempre-verdes, e VanderKam responde que o texto não diz isso, CSCO511 p.123/PDF160); ሰጠሮቢሎን, satarobilon[?] (saṭrobilon p.519/PDF571: pine, do grego strobilos; o CSCO511 lê fir; fica transliterado porque pinheiro já traduz ጲጢን); ጲጢን, pinheiro (p̣iṭon p.416/PDF468, do grego pitys); ቄድሮን, cedro (qedron p.422/PDF474); ቡራቲ, burati[?] (burāt p.108/PDF160: kind of tree, olive tree, do grego brathy; o CSCO511 lê zimbro); ታናክ, tanak[?] (tānāk p.577/PDF629: planta cuja raiz serve à fermentação da cerveja; o CSCO511 lê tamareira ou palmeira, identificação que o próprio VanderKam acha fraca); ዕፀ ፡ ዘይት, madeira de oliveira (zayt p.647/PDF699); ምርስኔ, murta (mərsəne p.360/PDF412, do grego myrsinē); ድፍን, loureiro (dəfn p.124/PDF176, do grego daphnē); ቄዳር ፡ ዘስሙ ፡ አርባት, qedar[?], cujo nome [é] arbat[?] (Leslau qedār I citrus e qedār II cedar, p.422/PDF474; ʾarbot p.37/PDF89: kind of tree; o CSCO511 p.124/PDF161 lê o cedro cujo nome é o zimbro, ἄρκευθος); ቤስም, balsameiro (bəsəm p.110/PDF162: balsam tree, do hebraico). A lista tem treze nomes; o CSCO511 p.124/PDF161 compara 1 Enoque 3, TLevi 9:12, o Levi aramaico e os Geoponica 11.1. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.114-119/PDF131-136, 21:12. ዕፀወ: madeiras, a mesma palavra de 21:13-14; o primeiro português pôs lenha aqui e madeiras depois, unificado. ዘንተ ፡ ክመ: senão isto. O impresso traz ክመ; o CSCO511 p.123/PDF160 lê ከመ com os manuscritos 9(?), 20 e 39, e depois de pronome ከመ vale somente, senão (Dillmann, Lexicon 830). O primeiro português traduziu a palavra duas vezes ([senão] e como[?]); corrigido. Árvores, pelo Leslau, com imagem aberta: ቄጳርሶን, cipreste (qepārson p.438/PDF490, do grego kyparissos); ዴፍራን, abeto (defrān p.125/PDF177: kind of fir tree; o siríaco tem zimbro); ሶጋድ, amendoeira (səgād p.491/PDF543; Charles recusou a identificação porque as outras seriam sempre-verdes, e VanderKam responde que o texto não diz isso, CSCO511 p.123/PDF160); ሰጠሮቢሎን, satarobilon (saṭrobilon p.519/PDF571: pine, do grego strobilos, também saṭarabelon ሰጠረቢሎን; o CSCO511 lê fir; fica transliterado porque pinheiro já traduz ጲጢን; marca [?] retirada na revisão F49); ጲጢን, pinheiro (p̣iṭon p.416/PDF468, do grego pitys); ቄድሮን, cedro (qedron p.422/PDF474); ቡራቲ, burati[?] (burāt p.108/PDF160: kind of tree, olive tree, do grego brathy; o CSCO511 lê zimbro); ታናክ, tanak[?] (tānāk p.577/PDF629: planta cuja raiz serve à fermentação da cerveja; o CSCO511 lê tamareira ou palmeira, identificação que o próprio VanderKam acha fraca); ዕፀ ፡ ዘይት, madeira de oliveira (zayt p.647/PDF699); ምርስኔ, murta (mərsəne p.360/PDF412, do grego myrsinē); ድፍን, loureiro (dəfn p.124/PDF176, do grego daphnē); ቄዳር ፡ ዘስሙ ፡ አርባት, qedar[?], cujo nome [é] arbat[?] (Leslau qedār I citrus e qedār II cedar, p.422/PDF474; ʾarbot, ʾarabot p.37/PDF89: kind of tree, lema na forma አርቦት, que é a dos manuscritos 39 42 47 48 58; o impresso tem አርባት, e o aparato dá ainda አርበት 9, አረበተ 17, አርባተ 38 44 (CSCO510 p.116/PDF133); o CSCO511 p.124/PDF161 lê o cedro cujo nome é o zimbro, ἄρκευθος); ቤስም, balsameiro (bəsəm p.110/PDF162: balsam tree, do hebraico). A lista tem treze nomes; o CSCO511 p.124/PDF161 compara 1 Enoque 3, TLevi 9:12, o Levi aramaico e os Geoponica 11.1. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j21-n13"></a>
 
@@ -329,13 +329,13 @@ CSCO510 p.114-119/PDF131-136, 21:18. እንከ: mais; CSCO511 p.125/PDF162 cita 
 
 ### J21-N19: E o sangue
 
-CSCO510 p.114-119/PDF131-136, 21:19. ወደም ፡ ኢትክል ፡ ነጺሐ: e o sangue não pode ser purificado. O primeiro português pôs a terra sem marca; corrigido para o ge’ez, com [?]. CSCO511 p.125/PDF162: os manuscritos repetem sangue; Dillmann propôs ler terra (Nm 35:33), seguido por Charles, Littmann, Goldmann e Hartom; Berger mantém o sangue. ኢትክል é feminino ou segunda pessoa (tu não podes); a concordância favorece a emenda, mas o texto fica. ያኀጥኣ ፡ ለምድር: faz a terra pecar[?]; o causativo ʾaḫṭaʾa admite fazer faltar, privar, e fazer pecar (Leslau p.268/PDF320); o CSCO511 lê makes the earth sin. A letra ኀ não se separa com segurança no escaneado. በከ: em vão (Leslau p.94/PDF146). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.114-119/PDF131-136, 21:19. ወደም ፡ ኢትክል ፡ ነጺሐ: e o sangue não pode ser purificado. O primeiro português pôs a terra sem marca; corrigido para o ge’ez, com [?]. CSCO511 p.125/PDF162: os manuscritos repetem sangue; Dillmann propôs ler terra (Nm 35:33), seguido por Charles, Littmann, Goldmann e Hartom; Berger mantém o sangue. ኢትክል é feminino ou segunda pessoa (tu não podes); a concordância favorece a emenda, mas o texto fica. ያኀጥኣ ፡ ለምድር: faz a terra pecar; o causativo ʾaḫṭəʾa dá bereave, cause to lack, deprive, cause to sin (Leslau ḫaṭʾa p.268/PDF320). Com ለምድር por único objeto, sem o እም da coisa tirada, fica fazer pecar, como lê o CSCO511 p.125/PDF162 (makes the earth sin); a purificação da frase seguinte aponta no mesmo sentido, e privar fica como leitura possível nesta nota. A letra ኀ não se separa com segurança no escaneado, mas o aparato (CSCO510 p.117/PDF134) só registra variantes de grafia do mesmo verbo, e ኀ ou ኅ não muda a raiz. Marca [?] retirada na revisão F49. በከ: em vão (Leslau p.94/PDF146). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j21-n20"></a>
 
 ### J21-N20: Para o bem
 
-CSCO510 p.114-119/PDF131-136, 21:20. አምኃ: presente (Leslau ʾamməḫā p.23/PDF75: gift offered out of respect, present). ዑቃቤ: guarda, proteção (Leslau ʿuqābe p.66/PDF118). ወይከውን ፡ ዑቃቤሁ ፡ ለሠናይ: a guarda dele será para o bem[?]; o sufixo pode remeter ao Amlak ou ao mandamento. CSCO511 p.126/PDF163: He will be the protection of the good, com ሠናይ pessoal, os bons. Fica [?].
+CSCO510 p.114-119/PDF131-136, 21:20. አምኃ: presente (Leslau ʾamməḫā p.23/PDF75: gift offered out of respect, present). ዑቃቤ: guarda, proteção (Leslau ʿuqābe p.66/PDF118). ወይከውን ፡ ዑቃቤሁ ፡ ለሠናይ: a guarda dele será para o bem[?]; o sufixo pode remeter ao Amlak ou ao mandamento. CSCO511 p.126/PDF163: He will be the protection of the good, com ሠናይ pessoal, os bons. O aparato (CSCO510 p.118/PDF135) dá ዐቃቤሁ em 9 38 58 e ዐቀቢሁ em 21 42 44 47 (ዑቀቢሁ 17), formas próximas de ʿaqqābi, guardião, protetor (Leslau ʿaqaba p.66/PDF118), que favorecem a leitura pessoal: ele será o guardião. O impresso tem ዑቃቤሁ, a guarda dele. Fica [?].
 
 <a id="j21-n21"></a>
 

@@ -35,7 +35,7 @@ E lhe dissemos o nome do filho dela, como está ordenado e escrito nas tábuas d
 
 ወአመ ፡ ገባእነ ፡ ኀቤሃ ፡ በጊዜ ፡ ሰዓት ፡ ወይእቲኒ ፡ ፀንሰት ፡ ወልደ ።
 
-E quando voltamos a ela no tempo da hora[?], ela também concebera um filho.
+E quando voltamos a ela no tempo da hora[?], e ela também concebera um filho.
 
 [Nota J16-N04](#j16-n04)
 
@@ -43,7 +43,7 @@ E quando voltamos a ela no tempo da hora[?], ela também concebera um filho.
 
 ወበዝ ፡ ወርኅ ፡ ገብረ ፡ እግዚአብሔር ፡ ኵነኔሆሙ ፡ ለሰዶም ፡ ወለገሞራ ፡ ወሶቦኤም ፡ ወለኵሉ ፡ አድያመ ፡ ዮርዳኖስ ፡ ወአውዓዮሙ ፡ በእሳት ፡ ወበተይ ፡ ወአጥፍኦሙ ፡ እስከ ፡ ዛቲ ፡ ዕለት ። በከመ ፡ ናሁ ፡ አይዳዕኩከ ፡ ኵሎ ፡ ምግባሮሙ ፡ ከመ ፡ ፀዋጋን ፡ ወኃጥኣን ፡ ጥቀ ፡ ወይትራኰሱ ፡ ወይዜምዉ ፡ በሥጋሆሙ ፡ ወይገብሩ ፡ ርኵሰ ፡ በዲበ ፡ ምድር ።
 
-E neste mês Egziabher fez o julgamento de Sadom, de Gamora, de Soboem e de toda a região do Yordanos, e os queimou com fogo e enxofre, e os destruiu até este dia, como eis que te fiz saber todas as obras deles: que [eram] cruéis e muito pecadores, e se contaminam uns aos outros, e fornicam na sua carne, e fazem impureza sobre a terra.
+E neste mês Egziabher fez o julgamento de Sadom, e de Gamora, e [de] Soboem, e de toda a região do Yordanos, e os queimou com fogo e enxofre, e os destruiu até este dia, como eis que te fiz saber todas as obras deles: que [eram] cruéis e muito pecadores, e se contaminam uns aos outros, e fornicam na sua carne, e fazem impureza sobre a terra.
 
 [Nota J16-N05](#j16-n05)
 
@@ -67,7 +67,7 @@ E a Lot salvamos, pois Egziabher se lembrou de Abreham, e o fez sair do meio da 
 
 ወገብረ ፡ ውእቱኒ ፡ ወአዋልዲሁኒ ፡ ኀጢአተ ፡ በዲበ ፡ ምድር ፡ ዘኢኮነ ፡ ዲበ ፡ ምድር ፡ እመዋዕለ ፡ አዳም ፡ እስከ ፡ አሜሁ ፡ እስመ ፡ ሰከበ ፡ ብእሲ ፡ ምስለ ፡ ወለቱ ፡
 
-E ele e também as suas filhas fizeram pecado sobre a terra, que não houvera sobre a terra desde os dias de Adam até então; pois o homem se deitou com a sua filha.
+E ele também e as suas filhas também fizeram pecado sobre a terra, que não houvera sobre a terra desde os dias de Adam até então; pois o homem se deitou com a sua filha.
 
 [Nota J16-N08](#j16-n08)
 
@@ -139,7 +139,7 @@ E voltamos no sétimo mês e achamos Sara grávida diante de nós; e a abençoam
 
 ወኵሉ ፡ ዘርአ ፡ ውሉዱ ፡ አሕዛበ ፡ ይከውኑ ፡ ወምስለ ፡ አሕዛብ ፡ ይትኌለቁ ። ወእምነ ፡ ውሉደ ፡ ይስሐቅሂ ፡ አሐዱ ፡ ይከውን ፡ ለዘርእ ፡ ቅዱስ ፡ ወውስተ ፡ አሕዛብኒ ፡ ኢይትኌለቍ ።
 
-E toda a descendência dos filhos dele serão nações, e com as nações serão contados; e dos filhos de Yeshaq um será para descendência santa, e entre as nações não será contado.
+E toda a descendência dos filhos dele serão nações, e com as nações serão contados; e dos filhos de Yeshaq também um será para descendência santa, e entre as nações também não será contado.
 
 [Nota J16-N17](#j16-n17)
 
@@ -163,7 +163,7 @@ E fomos o nosso caminho, e anunciamos a Sara tudo o que disséramos a ele; e os 
 
 ወሐነጸ ፡ ህየ ፡ ምሥዋዐ ፡ ለእግዚአብሔር ፡ ዘባልሖ ፡ ወለዘያስተፈሥሖ ፡ በምድረ ፡ ፍልሰቱ ። ወገብረ ፡ በዓለ ፡ ፍሥሓ ፡ በዝ ፡ ወርኅ ፡ ሰቡዐ ፡ መዋዕለ ፡ በቅሩበ ፡ ምሥዋዕ ፡ ዘሐነጸ ፡ ኀበ ፡ ዐዘቅተ ፡ መሐላ ፡
 
-E construiu ali um altar a Egziabher, que o libertara e que o alegrava na terra da sua peregrinação; e fez festa de alegria neste mês, sete dias, perto do altar que construíra junto ao Poço do Juramento.
+E construiu ali um altar a Egziabher, que o libertara, e àquele que o alegrava na terra da sua peregrinação; e fez festa de alegria neste mês, sete dias, perto do altar que construíra junto ao Poço do Juramento.
 
 [Nota J16-N20](#j16-n20)
 
@@ -179,7 +179,7 @@ E construiu cabanas para si e para os seus servos nesta festa; e ele primeiro fe
 
 ወበዝ ፡ ሰቡዕ ፡ መዋዕል ፡ ሀሎ ፡ ይቄርብ ፡ ኵሎ ፡ ዕለተ ፡ በበ ፡ ዕለት ፡ ውስተ ፡ ምሥዋዕ ፡ ጽንሐሐ ፡ ለእግዚአብሔር ፡ አልህምተ ፡ ክልኤተ ፡ ወአብሐኰ ፡ ክልኤተ ፡ አባግዐ ፡ ሰብዓተ ፡ መሐስአ ፡ ጠሊ ፡ አሐደ ፡ በእንተ ፡ ኃጢአት ፡ ከመ ፡ ያስተስሪ ፡ ቦቱ ፡ በእንቲአሁ ፡ ወበእንተ ፡ ዘርኡ ፡
 
-E nestes sete dias estava oferecendo cada dia, dia a dia, sobre o altar, oferta queimada a Egziabher: dois bois, dois carneiros, sete ovelhas, um cabrito pelo pecado, para fazer expiação com ele por si e pela sua descendência.
+E nestes sete dias estava oferecendo cada dia, dia a dia, sobre o altar, oferta queimada a Egziabher: dois bois, e dois carneiros, sete ovelhas, um cabrito pelo pecado, para fazer expiação com ele por si e pela sua descendência.
 
 [Nota J16-N22](#j16-n22)
 
@@ -187,7 +187,7 @@ E nestes sete dias estava oferecendo cada dia, dia a dia, sobre o altar, oferta 
 
 ወለመሥዋዕተ ፡ መድኃኒት ፡ አብሐኰ ፡ ሰብዓተ ፡ ወመሐስአ ፡ ሰብዓተ ፡ ወአባግዐ ፡ ሰብዓተ ፡ ወደቤላተ ፡ ሰብዓተ ፡ ወመሥዋዕቶሙሂ ፡ ወሞጻሕቶሙሂ ፡ ላዕለ ፡ ኵሉ ፡ ሥብሖሙ ፡ የዐጥን ። በዲበ ፡ ምሥዋዕ ፡ ጽንሐሐ ፡ ኅሩየ ፡ ለመዓዛ ፡ ሠናይ ።
 
-E para sacrifício de salvação: sete carneiros, sete cabritos, sete ovelhas e sete bodes, e também os sacrifícios deles e as libações deles; sobre toda a gordura deles queimava incenso, sobre o altar, oferta queimada escolhida, para bom aroma.
+E para sacrifício de salvação: sete carneiros, e sete cabritos, e sete ovelhas, e sete bodes, e também os sacrifícios deles e também as libações deles; sobre toda a gordura deles queimava incenso, sobre o altar, oferta queimada escolhida, para bom aroma.
 
 [Nota J16-N23](#j16-n23)
 
@@ -195,7 +195,7 @@ E para sacrifício de salvação: sete carneiros, sete cabritos, sete ovelhas e 
 
 ወበጽባሕ ፡ ወሰርክሂ ፡ የዐጥን ፡ አፈወ ፡ ስኂን ፡ ወቅንአተ ፡ ወማየ ፡ ልብን ፡ ወናርዶስ ፡ ወከርቤ ፡ ወሰንብልተ ፡ ወቍስጠ ፡ ሰብዓቲሆሙ ፡ ዘንተ ፡ ኵሎ ፡ ይቄርብ ፡ ውጉአ ፡ ዕሩየ ፡ ተዐርዮ ፡ ድሙረ ፡ ንጹሐ ።
 
-E de manhã e também de tarde queimava incenso: perfume de incenso aromático, gálbano[?], estacte[?], nardo, mirra, planta aromática e costo; os sete deles, tudo isso ele oferecia batido, em partes iguais, misturado, puro.
+E de manhã e também de tarde queimava incenso: perfume de incenso aromático, e gálbano[?], e estacte[?], e nardo, e mirra, e planta aromática, e costo; os sete deles, tudo isso ele oferecia batido, igualmente igualado, misturado, puro.
 
 [Nota J16-N24](#j16-n24)
 
@@ -227,7 +227,7 @@ E abençoou e alegrou-se, e chamou o nome desta festa: festa de Egziabher, alegr
 
 ወባረክናሁ ፡ ለዓለም ፡ ወኵሎ ፡ ዘርአ ፡ ዘእምድኅሬሁ ፡ በኵሉ ፡ ትውልደ ፡ ምድር ፡ እስወ ፡ ገብረ ፡ ዘንተ ፡ በዓለ ፡ በጊዜሃ ፡ በከመ ፡ ስምዐ ፡ ጽላተ ፡ ሰማይ ።
 
-E o abençoamos para sempre, e toda a descendência que [vem] depois dele, em todas as gerações da terra, pois[?] fez esta festa no seu tempo, conforme o testemunho das tábuas do céu.
+E o abençoamos para sempre, e toda a descendência que [vem] depois dele, em todas as gerações da terra, pois fez esta festa no seu tempo, conforme o testemunho das tábuas do céu.
 
 [Nota J16-N28](#j16-n28)
 
@@ -243,7 +243,7 @@ Por isso foi ordenado nas tábuas do céu sobre Esrael que sejam fazedores da fe
 
 ወአልቦ ፡ ለዝንቱ ፡ ወሰነ ፡ መዋዕል ፡ እስመ ፡ ለዓለም ፡ ውእቱ ፡ ሥሩዕ ፡ ላዕለ ፡ እስራኤል ፡ ከመ ፡ ይግበርዋ ፡ ወይንበሩ ፡ ወስተ ፡ ምጽላል ፡ ወከመ ፡ ያንብሩ ፡ አክሊላተ ፡ ዲበ ፡ ርእሶሙ ፡ ወከመ ፡ ይንሥኡ ፡ ዐጽቀ ፡ ቈጽል ፡ ወኲሐ ፡ እሙሐዝ ።
 
-E não há para isto limite de dias, pois é ordenado para sempre sobre Esrael que a façam e habitem em[?] cabanas, e que ponham coroas sobre a cabeça deles, e que tomem ramos de folhagem e salgueiro do ribeiro.
+E não há para isto limite de dias, pois é ordenado para sempre sobre Esrael que a façam e habitem em cabanas, e que ponham coroas sobre a cabeça deles, e que tomem ramos de folhagem e salgueiro do ribeiro.
 
 [Nota J16-N30](#j16-n30)
 
@@ -279,7 +279,7 @@ CSCO510 p.93-98/PDF110-115, 16:3. Comparado com o apoio CSCO511 p.94-102/PDF131-
 
 ### J16-N04: No tempo da hora
 
-CSCO510 p.93-98/PDF110-115, 16:4. በጊዜ ፡ ሰዓት: literal no tempo da hora[?]. CSCO511 p.94/PDF131: at a specific time, sem nota. ፀንሰት, perfeito: concebera. O apoio lê a oração como parte do que foi prometido a Sara; o ge’ez admite também a leitura narrativa adotada aqui. Ver 16:15.
+CSCO510 p.93-98/PDF110-115, 16:4. በጊዜ ፡ ሰዓት: literal no tempo da hora[?]. Leslau gize p.210/PDF262, col. a: time, a time, season, hour, moment, period; saʿat p.481/PDF533, col. b: hour, time, moment, season. As duas palavras dizem tempo; a locução deve valer no tempo marcado, mas o Leslau não a registra, e por isso fica literal. Aparato do CSCO510 p.93/PDF110: አመ] አሜ 20; እመ (?) 58; ሰዓት] ሳብዕ 21 (sétimo); -ኒ] om. 21 25 38. CSCO511 p.94/PDF131: at a specific time, sem nota. ፀንሰት, perfeito: concebera. O apoio lê a oração como parte do que foi prometido a Sara; o ge’ez admite também a leitura narrativa adotada aqui. Ver 16:15.
 
 <a id="j16-n05"></a>
 
@@ -363,7 +363,7 @@ CSCO510 p.93-98/PDF110-115, 16:17. Comparado com o apoio CSCO511 p.94-102/PDF131
 
 ### J16-N18: Povo de adorno
 
-CSCO510 p.93-98/PDF110-115, 16:18. ትርሲት: adorno (Leslau tərsit p.475/PDF527: ornament, adornment, glory). CSCO511 p.97-98/PDF134-135 traduz pela emenda de Charles (ጥሪት, posse, Êx 19:5) e confirma que o ge’ez diz adorno; aqui fica o ge’ez, com [?] pelo sentido incerto. መንግሥተ ፡ ወክህነተ ፡ ወሕዝበ: o segundo e estava omitido no primeiro português; CSCO511 nota que Êxodo 19:6 não o tem e Jubileus tem. ዘይመልክ: possui (Leslau malaka p.343/PDF395). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.93-98/PDF110-115, 16:18. ትርሲት: adorno (Leslau tərsit p.475/PDF527: ornament, adornment, glory). CSCO511 p.97-98/PDF134-135 traduz pela emenda de Charles (ጥሪት, posse, Êx 19:5) e confirma que o ge’ez diz adorno; aqui fica o ge’ez, com [?] pelo sentido incerto. O Leslau dá a tərsit também glory, pomp, equipment (p.475/PDF527, col. a); nenhum desses sentidos fecha a frase. Aparato do CSCO510 p.96/PDF113: ትርሲት] -ተ 12 35; ርስተ 38 (herança); ሕዝበ] + ርስት 48. VanderKam (CSCO511 p.98/PDF135) julga ርስተ do manuscrito 38 corrupção de ትርሲት, e não leitura original, e tem ትርሲት por erro antigo em lugar de ጥሪት. መንግሥተ ፡ ወክህነተ ፡ ወሕዝበ: o segundo e estava omitido no primeiro português; CSCO511 nota que Êxodo 19:6 não o tem e Jubileus tem. ዘይመልክ: possui (Leslau malaka p.343/PDF395). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j16-n19"></a>
 
@@ -399,7 +399,7 @@ CSCO510 p.93-98/PDF110-115, 16:23. Comparado com o apoio CSCO511 p.94-102/PDF131
 
 ### J16-N24: Incenso
 
-CSCO510 p.93-98/PDF110-115, 16:24. ቅንአት e ማየ ፡ ልብን: gálbano[?] e estacte[?], formas do glossário (3:27). አፈው: perfume (Leslau p.10/PDF62); ከርቤ: mirra (p.290/PDF342); ቍስጠ: costo (p.447/PDF499); ሰንበልት: planta aromática aqui, variação registrada no glossário; ውጉአ: batido (Leslau wagʾa p.607/PDF659); ዕሩየ: igual (p.72/PDF124). A forma ውጉአ foi retificada contra o impresso; ver abaixo. Transcrição corrigida contra o impresso: recebido ወጉአ, impresso ውጉአ; CSCO510 p.97/PDF114, linha 8, ampliação; sem lema no aparato. Primeira letra ው, igual à de ውእቱ na linha 10.
+CSCO510 p.93-98/PDF110-115, 16:24. ቅንአት e ማየ ፡ ልብን: gálbano[?] e estacte[?], formas do glossário (3:27). Leslau qannəʾat p.434/PDF486, col. a: oil of myrrh, galbanum, dois sentidos; māya ləbn p.376/PDF428, col. a: stacte, sem descrição da substância. Aparato do CSCO510 p.97/PDF114: ወቅንአተ (ቅንአት 20 21 47 48)] om. 38; ማየ] ማይ 9; ልብን] ልብነ 12. አፈው: perfume (Leslau p.10/PDF62); ከርቤ: mirra (p.290/PDF342); ቍስጠ: costo (p.447/PDF499); ሰንበልት: planta aromática aqui, variação registrada no glossário; ውጉአ: batido (Leslau wagʾa p.607/PDF659); ዕሩየ ፡ ተዐርዮ: igualmente igualado, figura etimológica (Leslau ʿarraya p.72/PDF124, imagem aberta: ʿaruy, igual; taʿarraya, ser igual); em partes iguais acrescentava partes, que o ge’ez não tem. A forma ውጉአ foi retificada contra o impresso; ver abaixo. Transcrição corrigida contra o impresso: recebido ወጉአ, impresso ውጉአ; CSCO510 p.97/PDF114, linha 8, ampliação; sem lema no aparato. Primeira letra ው, igual à de ውእቱ na linha 10.
 
 <a id="j16-n25"></a>
 
@@ -423,7 +423,7 @@ CSCO510 p.93-98/PDF110-115, 16:27. Comparado com o apoio CSCO511 p.94-102/PDF131
 
 ### J16-N28: Pois
 
-CSCO510 p.93-98/PDF110-115, 16:28. እስወ: forma do impresso, lida como እስመ, pois[?]. Ver a conferência de transcrição: a letra do impresso foi mantida. CSCO511 p.100/PDF137: because, sem nota.
+CSCO510 p.93-98/PDF110-115, 16:28. እስወ: forma do impresso, lida como እስመ, pois. CSCO510 p.98/PDF115, linha 2, ampliação: a última letra é ወ, igual à de ወባረክናሁ na linha 1, e não መ, como em እስመ na linha 8. O aparato de 16:28 não tem lema nesta palavra, e o Leslau registra ʾəsma, because, since (p.43/PDF95, col. b), sem forma እስወ. Erro tipográfico do impresso; a letra fica no ge’ez de trabalho, conforme a F37, e o sentido não muda. CSCO511 p.101/PDF138: because, sem nota.
 
 <a id="j16-n29"></a>
 
@@ -435,13 +435,13 @@ CSCO510 p.93-98/PDF110-115, 16:29. ዘይትወከፍ não marca gênero: o que 
 
 ### J16-N30: Em cabanas
 
-CSCO510 p.93-98/PDF110-115, 16:30. ወስተ: forma do impresso, lida como ውስተ, em[?]. ምጽላል: cabanas. ዐጽቀ: ramos (Leslau p.75/PDF127); ቈጽል: folhagem (p.450/PDF502); ኲሐ: salgueiro (p.278/PDF330); ሙሐዝ: ribeiro (Leslau p.611/PDF663).
+CSCO510 p.93-98/PDF110-115, 16:30. ወስተ: forma do impresso, lida como ውስተ, em. CSCO510 p.98/PDF115, linha 10, ampliação: primeira letra ወ, sem o traço que tem ውስተ em 16:29, linha 4. O aparato de 16:30 não tem lema nesta palavra, e o Leslau dá wəsta, in, into, inside (p.620/PDF672, col. a). Erro tipográfico do impresso; a letra fica no ge’ez de trabalho, conforme a F37, e o sentido não muda. CSCO511 p.101/PDF138: live in tents, sem nota. ምጽላል: cabanas. ዐጽቀ: ramos (Leslau p.75/PDF127); ቈጽል: folhagem (p.450/PDF502); ኲሐ: salgueiro (p.278/PDF330); ሙሐዝ: ribeiro (Leslau p.611/PDF663).
 
 <a id="j16-n31"></a>
 
 ### J16-N31: Coração de palma
 
-CSCO510 p.93-98/PDF110-115, 16:31. ልበ ፡ ፀበርት: literal coração de palma[?] (Leslau ḍabart p.546/PDF598: palm branch, palm). CSCO511 p.101-102/PDF138-139 traduz palm branches e dá três explicações plausíveis. የአውድ: rodeando (Leslau ʿoda p.77/PDF129, imagem aberta: go around). ይጼብሕ: impresso conferido em CSCO510 p.98/PDF115, linha 14, e aparato (variantes com -ሐ final e ይጼባሕ): raiz amanhecer (Leslau ṣabḥa p.545/PDF597). CSCO511 traduz como verbo de louvor sem nota; fica ao amanhecer. ወይገኒ: dava graças (Leslau ganaya p.199/PDF251: thank, give thanks, praise); marca retirada. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.93-98/PDF110-115, 16:31. ልበ ፡ ፀበርት: literal coração de palma[?] (Leslau ḍabart p.546/PDF598, col. b: palm branch, palm; ləbb p.304/PDF356, col. b: heart, mind, e também middle, como em ləbba bāḥr, meio do mar). O ge’ez admite também o meio da palmeira, isto é, os ramos de dentro; o sentido no contexto fica aberto. Aparato do CSCO510 p.98/PDF115: ልበ] om. 17; ልቦ 12; ፀበርት] -ተ 9 12. CSCO511 p.101-102/PDF138-139 traduz palm branches e dá três explicações plausíveis. የአውድ: rodeando (Leslau ʿoda p.77/PDF129, imagem aberta: go around). ይጼብሕ: impresso conferido em CSCO510 p.98/PDF115, linha 14, e aparato (variantes com -ሐ final e ይጼባሕ): raiz amanhecer (Leslau ṣabḥa p.545/PDF597). CSCO511 traduz como verbo de louvor sem nota; fica ao amanhecer. ወይገኒ: dava graças (Leslau ganaya p.199/PDF251: thank, give thanks, praise); marca retirada. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 ## Termos novos enviados ao glossário
 

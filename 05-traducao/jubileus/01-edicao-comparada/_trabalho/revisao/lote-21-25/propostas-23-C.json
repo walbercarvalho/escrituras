@@ -1,0 +1,101 @@
+[
+ {
+  "unidade": "23:13",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "e ódio[?] sobre ódio",
+  "novo": "e ferida sobre ferida",
+  "motivo": "O impresso tem ጽልዓን com ዓ, letra da série de ዐ (ʿayin): a raiz é ṣlʿ, ferir, que o Leslau registra com ṣalʿ, ṣəlʿ, abscess, wound, ulcer, sore. O verbete de hatred (ṣəlʾ, ṣəlʾān) é da raiz com ʾ, outra palavra. Cinco manuscritos têm ጽልዕ, também com ʿ. O CSCO511 lê ferida, praga, com o latim uulnus.",
+  "evidencia": "ወጽልዓን ፡ ዲበ ፡ ጽልዓን; CSCO510 p.127/PDF144 linha 15 (ampliação a 10x; ዓ igual ao de ዓመታት na linha 12) e aparato (ጽልዓን]ጽልዕ 21 38 39 44 48 58); Leslau ṣalʿa p.554/PDF606 col. b; ṣəlʾ, ṣəlʾān p.554/PDF606 col. a; CSCO511 p.141/PDF178",
+  "confianca": "média"
+ },
+ {
+  "unidade": "23:13",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "ጽልዓን: ódio (Leslau ṣəlʾān p.554/PDF606: hatred, hostility, strife). Fica com [?]: o CSCO511 p.141/PDF178 diz que aqui a palavra deve significar ferida, praga, com o latim uulnus super uulnus e Dillmann, Lexicon 1262; o 3Q5 1 tem um termo de sentido tumulto, aflição.",
+  "novo": "ጽልዓን: ferida. O impresso tem ዓ, da série de ዐ (ʿayin), a mesma letra de ዓመታት na linha 12 (CSCO510 p.127/PDF144, linha 15, ampliação); o aparato dá ጽልዕ em 21 38 39 44 48 58. A raiz é ṣlʿ: Leslau ṣalʿa p.554/PDF606, be wounded; ṣalʿ, ṣəlʿ, abscess, wound, ulcer, sore. O ṣəlʾān da mesma página (hatred, hostility, strife), que o primeiro português seguiu, é da raiz com ʾ. O CSCO511 p.141/PDF178 lê ferida, praga, com o latim uulnus super uulnus e Dillmann, Lexicon 1262, e observa que os manuscritos confundem as duas guturais (38 44 48 escrevem ጽልእ); o 3Q5 1 tem um termo de sentido tumulto, aflição. O Leslau não traz ṣəlʿān como lema; a forma em -ān segue o par ṣəlʾ, ṣəlʾān. Marca [?] retirada na revisão F49.",
+  "motivo": "Nota acompanha o português.",
+  "evidencia": "CSCO510 p.127/PDF144; Leslau p.554/PDF606; CSCO511 p.141/PDF178",
+  "confianca": "média"
+ },
+ {
+  "unidade": "23:13",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "sakahkah[?]: o Leslau registra só sakāḥkāḥ, chaff, e remete a kāḥkəḥa, mix, grind coarsely, break open (a seed), sem sentido de frio; o aparato só dá variantes de grafia (ሰሐከሕ 17; ሰከሕከሕ 35; ሳሕካሕ 44); o CSCO511 traduz cold pelo latim. Palavra rara.",
+  "evidencia": "ሰከሕካሕ; Leslau p.496/PDF548 col. a; Leslau kāḥkəḥa p.279/PDF331; CSCO510 p.128/PDF145 aparato 23:13; CSCO511 p.142/PDF179",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "23:18",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "por causa[?] dos filhos",
+  "novo": "por causa dos filhos",
+  "motivo": "O sentido por causa está sustentado pelo latim (por causa do mal de) e pelo hebraico suposto pelo CSCO511; o literal, que o Leslau registra como from before, from the presence of, já está na nota. É o caso de idiomatismo com sentido no texto e literal em nota.",
+  "evidencia": "እምቅድመ ፡ ውሉደ ፡ ሰብእ; Leslau qdm p.421/PDF473 col. a (ʾəmqədma 'from before, from the presence of, ... sooner than'); CSCO511 p.145/PDF182 nota because of; CSCO510 p.129/PDF146 linha 7 e aparato (ቅድመ]ኵሉ 21)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "23:18",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "እምቅድመ ፡ ውሉደ ፡ ሰብእ: literal de diante dos filhos dos humanos; por causa[?] segue o sentido que o CSCO511 p.145/PDF182 dá pela preposição hebraica por trás.",
+  "novo": "እምቅድመ ፡ ውሉደ ፡ ሰብእ: literal de diante dos filhos dos humanos (Leslau qdm p.421/PDF473: ʾəmqədma, from before, from the presence of). Por causa é o sentido: o latim lê por causa do mal de, e o CSCO511 p.145/PDF182 supõe por trás o hebraico מפני. Marca [?] retirada na revisão F49.",
+  "motivo": "Nota acompanha o português.",
+  "evidencia": "Leslau p.421/PDF473; CSCO511 p.145/PDF182",
+  "confianca": "média"
+ },
+ {
+  "unidade": "23:21",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "caminho da justiça[?]: a preposição በ não decide entre no caminho e para o caminho; o latim tem dois verbos (in uia ueritatis e a malitia sua), o que não resolve a preposição etíope (CSCO511 p.145/PDF182). Ambiguidade do ge’ez.",
+  "evidencia": "በፍኖተ ፡ ጽድቅ; CSCO510 p.129/PDF146 linha 15; CSCO511 p.145/PDF182 notas right e will not turn",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "23:21",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "Fica o passivo do impresso, com a dúvida marcada.",
+  "novo": "Fica o passivo do impresso, com a dúvida marcada. O aparato (CSCO510 p.130/PDF147) dá ይወድዩ no ms. 9, e o 38 acrescenta ይወድዩ ፡ ወ antes do verbo; o 44 tem outra grafia, que parece ser a forma ativa, mas a imagem não dá certeza. O CSCO511 p.146/PDF183 diz que as duas formas são quase iguais na escrita.",
+  "motivo": "A dúvida continua; a nota passa a mostrar o que os manuscritos trazem.",
+  "evidencia": "ይሰመዩ; CSCO510 p.130/PDF147 linha 3 e aparato 23:21 (ampliação a 9x); CSCO511 p.145-146/PDF182-183",
+  "confianca": "média"
+ },
+ {
+  "unidade": "23:27",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "dia de dias[?],",
+  "novo": "dia após dias,",
+  "motivo": "A nota já dá dia após dias como forma corrigida para seguir o par geração após geração, mas o português ficou com dia de dias[?]. O CSCO511 lê day by day, e cinco manuscritos têm ዕለት, dia após dia; o plural do impresso fica literal.",
+  "evidencia": "ወዕለት ፡ እመዋዕል; CSCO510 p.131/PDF148 linhas 5-6 e aparato (መዋዕል²]ዕለት 39 42 47 48 58; እ(መዋዕል²)] om. 44); CSCO511 p.148/PDF185",
+  "confianca": "média"
+ },
+ {
+  "unidade": "23:27",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "geração após geração e dia após dias[?]; as duas expressões têm a mesma forma, e o primeiro português pôs dia de dias, corrigido para seguir o par. CSCO511 p.148/PDF185 traduz day by day.",
+  "novo": "geração após geração e dia após dias; as duas expressões têm a mesma forma, e o primeiro português pôs dia de dias, corrigido para seguir o par. CSCO511 p.148/PDF185 traduz day by day e trata ትውልድ ፡ እምትውልድ como expressão fixa. O aparato (CSCO510 p.131/PDF148) dá ዕለት no lugar de መዋዕል, dia após dia, em 39 42 47 48 58; o plural dias do impresso fica literal. Marca [?] retirada na revisão F49.",
+  "motivo": "Nota acompanha o português.",
+  "evidencia": "CSCO510 p.131/PDF148; CSCO511 p.148/PDF185",
+  "confianca": "média"
+ }
+]

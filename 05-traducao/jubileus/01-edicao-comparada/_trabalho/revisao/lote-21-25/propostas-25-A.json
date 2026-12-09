@@ -1,0 +1,68 @@
+[
+ {
+  "unidade": "25:10",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "portugues",
+  "antigo": "confia em mim, que farei",
+  "novo": "confia que farei",
+  "motivo": "ተአመኒ é imperativo feminino de ተአመነ (a mãe, como ኢትፍርሂ antes), sem sufixo de objeto; com o sufixo de 1a pessoa seria ተአመነኒ. O 'em mim' do português não tem palavra no ge'ez e não está entre colchetes.",
+  "evidencia": "CSCO510 p.140/PDF157, linha 9: ኢትፍርሂ ፡ እሙ ፡ ተአመኒ ፡ ከመ ፡ እገብር; Leslau taʾamna p.24/PDF76: be confident, trust, have confidence; CSCO511 p.161/PDF198: Be assured that I will do. Análise 25:10 dizia confia em mim.",
+  "confianca": "média"
+ },
+ {
+  "unidade": "25:10",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "nota",
+  "antigo": "CSCO510 p.138-143/PDF155-160, 25:10.",
+  "novo": "CSCO510 p.138-143/PDF155-160, 25:10. ተአመኒ: confia, imperativo feminino (a mãe), como ኢትፍርሂ; sem sufixo de objeto, que seria ተአመነኒ. O primeiro português tinha em mim, que saiu (Leslau taʾamna p.24/PDF76: be confident, trust, have confidence; CSCO511 p.161/PDF198: be assured).",
+  "motivo": "Acompanha a troca do português: a nota registra por que 'em mim' saiu.",
+  "evidencia": "ተአመኒ, CSCO510 PDF157 linha 9; Leslau p.24/PDF76.",
+  "confianca": "média"
+ },
+ {
+  "unidade": "25:15",
+  "frente": "A",
+  "tipo": "análise não seguida",
+  "campo": "nota",
+  "antigo": "CSCO510 p.138-143/PDF155-160, 25:15.",
+  "novo": "CSCO510 p.138-143/PDF155-160, 25:15. አምላኮሙ ፡ ለዓለማት: Amlak das eras; o sufixo -ሙ antecipa ለዓለማት (literalmente o seu Amlak, o das eras) e não tem palavra própria no português; o ms. 21 omite ለ (aparato, CSCO510 p.141/PDF158).",
+  "motivo": "A análise marcou o sufixo pronominal antecipador (L084); nem o português nem a nota dizem por que ele não aparece.",
+  "evidencia": "Análise 25:15: sufixo antecipando ለዓለማት; CSCO510 p.141/PDF158, linha 6 e aparato de 25:15 (አምላኮሙ] pr. ወ ...; ለ] om. 21).",
+  "confianca": "média"
+ },
+ {
+  "unidade": "25:23",
+  "frente": "A",
+  "tipo": "análise não seguida",
+  "campo": "nota",
+  "antigo": "CSCO510 p.138-143/PDF155-160, 25:23.",
+  "novo": "CSCO510 p.138-143/PDF155-160, 25:23. ያፍቅር ፡ ብከ: ame-te, literalmente ame em ti; o português usa te, como o CSCO511 (love you), e em ይትሐሠይ ፡ ብከ o mesmo ብከ vale em ti.",
+  "motivo": "A análise marcou 'literal ame em ti'; o português dá te e a nota não diz por quê.",
+  "evidencia": "Análise 25:23; CSCO510 p.143/PDF160, linhas 1-2; CSCO511 p.163/PDF200: May the eternal Lord love you.",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "25:4",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Achado sem troca. Os verbos negados de 1a pessoa do discurso de Yaaqob têm prefixo ይ- (3a masc. sing. na forma): ኢየአምር, ኢይኄሊሂ (25:4), ኢይንሣእ (25:5, 25:9), ኢየአብስ e ኢይማስን (25:7), ኢይፈቅድ (25:8), ኢየአኪ (25:9), ኢያማስን (25:10), enquanto os afirmativos usam እ- (እንሣእ, እገብር, አሐውር). O português dá a 1a pessoa em todos, como o CSCO511. É o mesmo ponto já levantado em 10:8 (ኢይክል); fica como está, sem troca.",
+  "evidencia": "CSCO510 p.139-140/PDF156-157, linhas 7, 10, 15 e p.140 linhas 5-6, 8, 11; CSCO511 p.160/PDF197 (I have neither touched...).",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "25:19",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Achado sem troca. ትባርከ, ይባርክ e ያአኵቱ são imperfeitos sem marca de modo na escrita; o português os dá no indicativo (abençoa, abençoam, glorificam), e o CSCO511 p.162/PDF199 no optativo (may the womb ... bless you; my mouth ... praise you), o que combina com a bênção em ከመዝ ('assim') dos versículos vizinhos. A forma impressa não decide entre os dois; sem troca.",
+  "evidencia": "CSCO510 p.142/PDF159, linhas 2-4; CSCO511 p.162/PDF199.",
+  "confianca": "baixa"
+ }
+]

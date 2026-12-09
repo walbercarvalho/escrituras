@@ -751,12 +751,12 @@ Escolhas lexicais do lote, com as imagens dos verbetes abertas em 08/12/2026; a 
 - በርእስየ ፡ መሐልኩ: pela minha cabeça jurei, 18:15, idioma literal.
 - መሥዋዕት: sacrifício também onde o sentido é altar (18:8, 21:8, 21:16); o sentido vai em nota. ምሥዋዕ: altar.
 - ንባብ: palavra, 19:9. ትምክሕት: glória em 19:17, jactância [?] em 20:6 (Leslau təmkəḥt p.339/PDF391); variação por contexto.
-- ቃውም: duradouro [?], 19:18 (Leslau qāwm p.455/PDF507; qawāmi). ይመብሉ: dominem, 19:28 (mabbala p.328/PDF380).
+- ቃውም: protetor [?], 19:18 (Leslau qāwm p.455/PDF507: sponsor, patron, defender, protector; duradouro, da primeira versão, era sentido de qawāmi, outra palavra da página; revisto na revisão F49). ይመብሉ: dominem, 19:28 (mabbala p.328/PDF380).
 - ፀብእ: guerra, 20:2 (p.544/PDF596). ረዐይት: gigantes, 20:5, como ረዓይት em 5:1.
 - ዘርእ em 20:9: descendência do teu ventre e semente da tua terra, pela regra de ዘርእ.
-- በከመ ... በከመ: como ... assim, 21:8. መናቅዕ: coxas [?], 21:8 (manqəʿt p.399/PDF451). ጥብሉል: envolto [?], 21:8 (ṭablala p.586/PDF638).
+- በከመ ... በከመ: como ... assim, 21:8. መናቅዕ: coxas, 21:8 (manqəʿt, plural manāqəʿ, p.399/PDF451: thigh; marca retirada na revisão F49). ጥብሉል: envolto [?], 21:8 (ṭablala p.586/PDF638).
 - ይጸራዕ: seja anulada, 21:11 (ḍarʿa p.151/PDF203). ኢይትረመም: não serão silenciados, 21:24 (rmm III p.471/PDF523).
-- ዕፀው: madeiras, 21:12-14. Árvores de 21:12: cipreste (ቄጳርሶን), abeto (ዴፍራን), amendoeira (ሶጋድ), satarobilon [?] (ሰጠሮቢሎን, pinheiro no Leslau), pinheiro (ጲጢን), cedro (ቄድሮን), burati [?] (ቡራቲ), tanak [?] (ታናክ), murta (ምርስኔ), loureiro (ድፍን), qedar [?] (ቄዳር), arbat [?] (አርባት), balsameiro (ቤስም). Páginas na nota de 21:12.
+- ዕፀው: madeiras, 21:12-14. Árvores de 21:12: cipreste (ቄጳርሶን), abeto (ዴፍራን), amendoeira (ሶጋድ), satarobilon (ሰጠሮቢሎን, saṭrobilon p.519/PDF571: pine; transliterado porque pinheiro traduz ጲጢን; marca retirada na revisão F49), pinheiro (ጲጢን), cedro (ቄድሮን), burati [?] (ቡራቲ), tanak [?] (ታናክ), murta (ምርስኔ), loureiro (ድፍን), qedar [?] (ቄዳር), arbat [?] (አርባት), balsameiro (ቤስም). Páginas na nota de 21:12.
 - ሬዋ: rewa [?], 21:13, sem verbete no Leslau.
 
 ## Jubileus 22-26: propostas e escolhas de trabalho, 08/12/2026
@@ -787,13 +787,13 @@ Escolhas lexicais do lote, com as imagens dos verbetes abertas em 08/12/2026; a 
 - ሰቆራር: abominação, 22:16, 23:14 e 23:17 (Leslau saqorār p.444/PDF496). ግሙን: contaminados, 22:16, dedução da raiz gammana (p.194/PDF246). ግማኔ: contaminação.
 - ነዋኅ: longa [?], 22:28 (Leslau nawwāḫ p.409/PDF461; nawwāḫ-a, por longo tempo).
 - ልህቀ: crescer (24:7, 24:14, 24:20), envelhecer (23:8); o contexto decide (Leslau ləhqa p.309/PDF361). ልህቃን: ancianidade, 24:3 (seniority). ቅድመት: primazia, 24:6. Palavras distintas.
-- Males de 23:13: ገበጥባጥ, mal do ventre (p.180/PDF232); አስሐትያ, neve (p.42/PDF94); በረድ, granizo; ሐመዳ, geada (p.232/PDF284); ነበርጻው, febre (p.384/PDF436); ሰከሕካሕ, sakahkah [?] (Leslau só palha, p.496/PDF548); ሰዖዛዝ, entorpecimento (verbo ʾasʿozaza, p.81/PDF133); ጽልዓን, ódio [?] (p.554/PDF606; o CSCO511 lê ferida).
+- Males de 23:13: ገበጥባጥ, mal do ventre (p.180/PDF232); አስሐትያ, neve (p.42/PDF94); በረድ, granizo; ሐመዳ, geada (p.232/PDF284); ነበርጻው, febre (p.384/PDF436); ሰከሕካሕ, sakahkah [?] (Leslau só palha, p.496/PDF548); ሰዖዛዝ, entorpecimento (verbo ʾasʿozaza, p.81/PDF133); ጽልዓን, ferida (raiz ṣlʿ: Leslau ṣalʿa p.554/PDF606, wound; o ódio da primeira versão era ṣəlʾān, raiz com ʾ; revisto na revisão F49).
 - መጥባሕት: faca, também como arma (23:13, 23:22, 26:34), para distinguir de ሰይፍ, espada (Leslau maṭbāḥt p.585/PDF637: sword, dagger, knife).
 - ነተገ: diminuir; አኅጸጸ: reduzir, 23:9 (Leslau ʾaḥṣaṣa, raiz com ሐ, p.247/PDF299).
 - ዘለፈ, recíproco: repreender, 23:16 (p.636-637/PDF688-689). ተባአሰ: contender, 23:19 e 24:20. ተጋአዘ: disputar, 24:19 e 25:8.
 - ብርስን: lentilha; ተብሲል: cozido; ስርናይ: trigo, 24:3 e 24:6. ሰዊት: espiga, 24:15 (p.539/PDF591).
 - ተዐጸበ: ser difícil, com o nome ዕጹብ, 24:19. ዝንጓጔ: escárnio, 24:28 (p.640/PDF692). ቍጥዓ: cólera; መዓት: ira.
-- ወተቈርዐ: gravado [?], 24:33; sem lema qʷ-r-ʿ no Leslau, e o impresso reaberto confirma ዐ.
+- ወተቈርፀ: gravado, 24:33; passivo de ቈረጸ, engrave (Leslau qaraṣa p.444/PDF496), com ፀ por ጸ. Transcrição retificada na revisão F49: recebido ወተቈርዐ, impresso ፀ (CSCO510 p.138/PDF155, linha 5, e lema do aparato).
 - ምርዓት: lascívia, 25:1 e 25:7 (p.356/PDF408). ፈኀረ: ficar noivo, 25:4 (p.158/PDF210). ትዝምድ: linhagem, 25:5 (p.638/PDF690; revisto em 09/12/2026, F49, antes parentela).
 - ሕይመት: tenda [?], 25:19 (p.269/PDF321); ሕምሥ: ventre (p.234/PDF286).
 - ዘመድ: família em 25:3; classe em 2:15 e 3:3; variação por contexto.
@@ -1249,3 +1249,25 @@ Formas fixadas ou corrigidas na releitura dos capítulos 6 a 15 contra o impress
 Transcrição corrigida (F37): 6:18, recebido አማስኑ, impresso አማሰኑ (CSCO510 p.38/PDF55, linha 8, ampliação; lema do aparato አማሰኑ; Leslau māsana p.366/PDF418). O português não muda.
 
 Pontos levantados e não decididos, para Walber: ይክዑ no plural em 8:12 (derramam, sujeito incerto); ኢይክል, terceira pessoa, em 10:8 (não posso); ይትረፉ no plural em 10:9; o relativo እንተ sem par em 8:12 e 8:14; ቅሩብ ፡ ውስተ em 9:4.
+
+## Jubileus: revisão dos lotes 16-20 e 21-25, 09/12/2026 (F49, frentes A e C)
+
+Formas fixadas ou corrigidas na releitura dos capítulos 16 a 25 contra o impresso; páginas do Leslau abertas em imagem nesta revisão.
+
+- ሠረወ: extirpar, também em 20:4 (será extirpada), 24:31 e 24:33 (extirpá-lo), que tinham ficado arrancar por causa da grafia ሤ; título da nota de 24:29 acertado.
+- ኀደገ com pessoa por objeto: abandonar, também em 22:29 (não o abandones) e 23:11 (os abandonará), pela regra da revisão da coerência.
+- ተንሥአ: levantar-se, também em 22:22 (se levantaram[?] ... se levantarão), onde a primeira versão tinha foram tirados, que pediria ተነሥአ.
+- ፍቁር: amado, particípio (Leslau fəqur p.164/PDF216), 19:20, sobre ele, o amado[?]; não ፍቅር, amor, que é a leitura de manuscritos variantes.
+- ዘቀዳሚ: o anterior, 24:23 (za-qadāmi, former, previous, p.421/PDF473).
+- ተበህለ com ኢ ... እንከ: não se diga mais, 21:10 (p.89/PDF141 e p.29/PDF81).
+- አኅጥአ: fazer pecar, 21:19 (ʾaḫṭəʾa, cause to sin, p.268/PDF320); privar fica na nota.
+- እምቅድመ: por causa, 23:18, sentido no texto e literal de diante na nota (p.421/PDF473).
+- ዕሩየ ፡ ተዐርዮ: igualmente igualado, 16:24, figura etimológica (Leslau ʿarraya p.72/PDF124); partes saiu, porque não está no ge’ez.
+- ውስተ ፡ እደ com nome no singular: na mão, também em 21:22, como 26:12, 30:6, 35:16, 36:9 e 48:9.
+- ተአመነ: confiar; em 25:10, ተአመኒ, imperativo feminino sem objeto: confia que farei (o em mim da primeira versão não tinha palavra no ge’ez).
+- -ሰ: porém, também em 19:13, 19:14, 23:10 e 24:7. -ኒ e -ሂ: também, em 16:8, 16:17, 16:23 e 20:4, um para cada partícula.
+- እምይእዜ ፡ ወእስከ: de agora e até, também em 19:20, 19:28 e 23:11.
+
+Transcrição corrigida (F37): 24:33, recebido ወተቈርዐ, impresso ወተቈርፀ (CSCO510 p.138/PDF155, linha 5, ampliação; lema do aparato com a mesma letra; Leslau p.444/PDF496). Erros tipográficos do impresso lidos na nota, com a letra mantida no ge’ez de trabalho: 16:28 እስወ (እስመ), 16:30 ወስተ (ውስተ), 17:1 ደስሐቅ (ይስሐቅ, lema do aparato).
+
+Pontos levantados e não decididos, para Walber: -ኒ depois de pronome (E tu, ou E tu também, 23:32; o livro varia); ሊቃናት (23:19) e አዕሩግ (23:16), ambos anciãos; ይትኌለቁ no plural com descendência em 19:22, como 8:12 e 10:9; verbos negados de primeira pessoa com ይ- em 25:4-10, como 10:8.

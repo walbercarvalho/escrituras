@@ -1,0 +1,686 @@
+[
+  {
+    "cap": "16-A",
+    "indice": 0,
+    "unidade": "16:4",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "hora[?], ela também",
+    "novo": "hora[?], e ela também"
+  },
+  {
+    "cap": "16-A",
+    "indice": 1,
+    "unidade": "16:5",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "de Sadom, de Gamora, de Soboem e de toda a região",
+    "novo": "de Sadom, e de Gamora, e [de] Soboem, e de toda a região"
+  },
+  {
+    "cap": "16-A",
+    "indice": 2,
+    "unidade": "16:8",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "E ele e também as suas filhas",
+    "novo": "E ele também e as suas filhas também"
+  },
+  {
+    "cap": "16-A",
+    "indice": 3,
+    "unidade": "16:17",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e dos filhos de Yeshaq um será",
+    "novo": "e dos filhos de Yeshaq também um será"
+  },
+  {
+    "cap": "16-A",
+    "indice": 4,
+    "unidade": "16:17",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e entre as nações não será contado",
+    "novo": "e entre as nações também não será contado"
+  },
+  {
+    "cap": "16-A",
+    "indice": 5,
+    "unidade": "16:20",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "a Egziabher, que o libertara e que o alegrava",
+    "novo": "a Egziabher, que o libertara, e àquele que o alegrava"
+  },
+  {
+    "cap": "16-A",
+    "indice": 6,
+    "unidade": "16:22",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "dois bois, dois carneiros, sete ovelhas",
+    "novo": "dois bois, e dois carneiros, sete ovelhas"
+  },
+  {
+    "cap": "16-A",
+    "indice": 7,
+    "unidade": "16:23",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "sete carneiros, sete cabritos, sete ovelhas e sete bodes",
+    "novo": "sete carneiros, e sete cabritos, e sete ovelhas, e sete bodes"
+  },
+  {
+    "cap": "16-A",
+    "indice": 8,
+    "unidade": "16:23",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e também os sacrifícios deles e as libações deles",
+    "novo": "e também os sacrifícios deles e também as libações deles"
+  },
+  {
+    "cap": "16-A",
+    "indice": 9,
+    "unidade": "16:24",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "gálbano[?], estacte[?], nardo, mirra, planta aromática e costo",
+    "novo": "e gálbano[?], e estacte[?], e nardo, e mirra, e planta aromática, e costo"
+  },
+  {
+    "cap": "16-A",
+    "indice": 10,
+    "unidade": "16:24",
+    "campo": "portugues",
+    "tipo": "análise não seguida",
+    "antigo": "em partes iguais",
+    "novo": "igualmente igualado"
+  },
+  {
+    "cap": "16-A",
+    "indice": 11,
+    "unidade": "16:24",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "ዕሩየ: igual (p.72/PDF124)",
+    "novo": "ዕሩየ ፡ ተዐርዮ: igualmente igualado, figura etimológica (Leslau ʿarraya p.72/PDF124, imagem aberta: ʿaruy, igual; taʿarraya, ser igual); em partes iguais acrescentava partes, que o ge’ez não tem"
+  },
+  {
+    "cap": "17-A",
+    "indice": 0,
+    "unidade": "17:5",
+    "campo": "portugues",
+    "tipo": "colchetes",
+    "antigo": "E a sua palavra foi aflitiva",
+    "novo": "E a sua palavra [foi] aflitiva"
+  },
+  {
+    "cap": "17-A",
+    "indice": 1,
+    "unidade": "17:7",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "eu o farei grande povo",
+    "novo": "eu o farei em grande povo"
+  },
+  {
+    "cap": "17-A",
+    "indice": 2,
+    "unidade": "17:8",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "de manhã, tomou pães",
+    "novo": "de manhã, e tomou pães"
+  },
+  {
+    "cap": "17-A",
+    "indice": 3,
+    "unidade": "17:8",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "de água,[-os] sobre os ombros",
+    "novo": "de água, e pôs[-os] sobre os ombros"
+  },
+  {
+    "cap": "17-A",
+    "indice": 4,
+    "unidade": "17:9",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "o menino teve sede, não pôde andar e caiu",
+    "novo": "o menino teve sede, e não pôde andar, e caiu"
+  },
+  {
+    "cap": "17-A",
+    "indice": 5,
+    "unidade": "17:11",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "Levanta-te, toma o menino",
+    "novo": "Levantando-te, toma o menino"
+  },
+  {
+    "cap": "17-A",
+    "indice": 6,
+    "unidade": "17:11",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "sem diferença de sentido que pedisse ajuste.",
+    "novo": "sem diferença de sentido que pedisse ajuste, salvo a forma de ተንሢአኪ: gerúndio da segunda pessoa feminina, levantando-te. O apoio traz o imperativo (get up); o aparato registra o imperativo ተንሥኢ só nos manuscritos 21 e 38 (CSCO510 p.100/PDF117, aparato de 17:11)."
+  },
+  {
+    "cap": "17-A",
+    "indice": 7,
+    "unidade": "17:12",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e foi, encheu de água",
+    "novo": "e foi, e encheu de água"
+  },
+  {
+    "cap": "17-A",
+    "indice": 8,
+    "unidade": "17:17",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "a sua mulher, quando foi arrebatada,",
+    "novo": "a sua mulher, sendo arrebatada,"
+  },
+  {
+    "cap": "17-A",
+    "indice": 9,
+    "unidade": "17:17",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "ትትሀየድ: foi arrebatada",
+    "novo": "እንዘ ፡ ትትሀየድ: sendo arrebatada"
+  },
+  {
+    "cap": "18-A",
+    "indice": 0,
+    "unidade": "18:3",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "de madrugada, carregou",
+    "novo": "de madrugada, e carregou"
+  },
+  {
+    "cap": "18-A",
+    "indice": 1,
+    "unidade": "18:3",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "jumenta, tomou consigo",
+    "novo": "jumenta, e tomou consigo"
+  },
+  {
+    "cap": "18-A",
+    "indice": 2,
+    "unidade": "18:5",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "CSCO510 p.102-105/PDF119-122, 18:5. ",
+    "novo": "CSCO510 p.102-105/PDF119-122, 18:5. አስከሞ: pôs sobre o ombro (Leslau sakama, ʾaskama p.496/PDF548: place on the shoulders; carry on the shoulders); o ሞ é o sufixo de objeto, ʾaskama mais -o. "
+  },
+  {
+    "cap": "18-A",
+    "indice": 3,
+    "unidade": "18:6",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "o fogo, a faca e a lenha",
+    "novo": "o fogo e a faca e a lenha"
+  },
+  {
+    "cap": "18-A",
+    "indice": 4,
+    "unidade": "18:8",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "altar, pôs a lenha",
+    "novo": "altar, e pôs a lenha"
+  },
+  {
+    "cap": "18-A",
+    "indice": 5,
+    "unidade": "18:8",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "sacrifício, amarrou Yeshaq",
+    "novo": "sacrifício, e amarrou Yeshaq"
+  },
+  {
+    "cap": "18-A",
+    "indice": 6,
+    "unidade": "18:11",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "Não estendas a tua mão",
+    "novo": "Não envies a tua mão"
+  },
+  {
+    "cap": "18-A",
+    "indice": 7,
+    "unidade": "18:11",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "CSCO510 p.102-105/PDF119-122, 18:11. ",
+    "novo": "CSCO510 p.102-105/PDF119-122, 18:11. ኢትፈኑ: não envies a tua mão (Leslau fannawa p.163/PDF215: send, send forth); o ge’ez não diz estender, que seria ሰፍሐ ፡ እዴሁ como em 18:8; estender é a leitura corrente dos tradutores de Gênesis. "
+  },
+  {
+    "cap": "18-A",
+    "indice": 8,
+    "unidade": "18:12",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Abreham foi, tomou o carneiro",
+    "novo": "Abreham foi, e tomou o carneiro"
+  },
+  {
+    "cap": "18-A",
+    "indice": 9,
+    "unidade": "18:19",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "sobre a sua descendência: fazer esta festa",
+    "novo": "sobre a sua descendência: para fazer esta festa"
+  },
+  {
+    "cap": "19-A",
+    "indice": 0,
+    "unidade": "19:7",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "dois jubileus, quatro semanas e um ano",
+    "novo": "dois jubileus e quatro semanas e um ano"
+  },
+  {
+    "cap": "19-A",
+    "indice": 1,
+    "unidade": "19:12",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Zanbari, Yaksen, Maday, Madan, Iyazboq e Sehiya",
+    "novo": "Zanbari, e Yaksen, e Maday, e Madan, e Iyazboq, e Sehiya"
+  },
+  {
+    "cap": "19-A",
+    "indice": 2,
+    "unidade": "19:13",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "E Yaaqob [era] perfeito",
+    "novo": "E Yaaqob, porém, [era] perfeito"
+  },
+  {
+    "cap": "19-A",
+    "indice": 3,
+    "unidade": "19:13",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "homem duro, do campo e peludo",
+    "novo": "homem duro, e do campo, e peludo"
+  },
+  {
+    "cap": "19-A",
+    "indice": 4,
+    "unidade": "19:14",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "mas Esaw não aprendeu",
+    "novo": "e Esaw, porém, não aprendeu"
+  },
+  {
+    "cap": "19-A",
+    "indice": 5,
+    "unidade": "19:20",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "de agora até todas as gerações da eternidade",
+    "novo": "de agora e até todas as gerações da eternidade"
+  },
+  {
+    "cap": "19-A",
+    "indice": 6,
+    "unidade": "19:24",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Sem, Noh, Henok, Malalel, Henos, Set e Adam",
+    "novo": "Sem, e Noh, e Henok, e Malalel, e Henos, e Set, e Adam"
+  },
+  {
+    "cap": "19-A",
+    "indice": 7,
+    "unidade": "19:25",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "para fundar o céu, para firmar a terra e para renovar",
+    "novo": "para fundar o céu, e para firmar a terra, e para renovar"
+  },
+  {
+    "cap": "19-A",
+    "indice": 8,
+    "unidade": "19:26",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "mãe dele, beijou-o, abençoou-o e disse:",
+    "novo": "mãe dele, e beijou-o, e abençoou-o, e disse:"
+  },
+  {
+    "cap": "19-A",
+    "indice": 9,
+    "unidade": "19:27",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "com que abençoou Adam, Henok, Noh e Sem",
+    "novo": "com que abençoou Adam, e Henok, e Noh, e Sem"
+  },
+  {
+    "cap": "19-A",
+    "indice": 10,
+    "unidade": "19:28",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "de agora até sempre",
+    "novo": "de agora e até sempre"
+  },
+  {
+    "cap": "19-A",
+    "indice": 11,
+    "unidade": "19:1",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "o latim omite primeiro; Charles achou a data cronologicamente difícil.",
+    "novo": "o latim omite primeiro."
+  },
+  {
+    "cap": "19-A",
+    "indice": 12,
+    "unidade": "19:2",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "sem diferença de sentido que pedisse ajuste.",
+    "novo": "o latim omite primeiro e tem este onde o ge’ez tem a (terceira semana); Charles (1902) propunha ler segunda, pelo problema cronológico (CSCO511 p.109-110/PDF146-147). Ge’ez e latim concordam em terceira; fica o ge’ez."
+  },
+  {
+    "cap": "20-A",
+    "indice": 0,
+    "unidade": "20:1",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "filhos, Yeshaq",
+    "novo": "filhos, e Yeshaq"
+  },
+  {
+    "cap": "20-A",
+    "indice": 1,
+    "unidade": "20:4",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "será arrancada da terra",
+    "novo": "será extirpada da terra"
+  },
+  {
+    "cap": "20-A",
+    "indice": 2,
+    "unidade": "20:4",
+    "campo": "nota",
+    "tipo": "termo",
+    "antigo": "ይሤሮ: será arrancada (Leslau",
+    "novo": "ይሤሮ: será extirpada (Leslau"
+  },
+  {
+    "cap": "20-A",
+    "indice": 3,
+    "unidade": "20:4",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e do coração delas",
+    "novo": "e também do coração delas"
+  },
+  {
+    "cap": "20-A",
+    "indice": 4,
+    "unidade": "20:5",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "da fornicação, da impureza",
+    "novo": "da fornicação e da impureza"
+  },
+  {
+    "cap": "20-A",
+    "indice": 5,
+    "unidade": "20:8",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "neles, em coisa alguma",
+    "novo": "neles, e em coisa alguma"
+  },
+  {
+    "cap": "20-A",
+    "indice": 6,
+    "unidade": "20:8",
+    "campo": "nota",
+    "tipo": "palavra caída",
+    "antigo": "confiam neles, em coisa alguma",
+    "novo": "confiam neles, e em coisa alguma"
+  },
+  {
+    "cap": "20-A",
+    "indice": 7,
+    "unidade": "20:9",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "se agrade de vós, vos dê",
+    "novo": "se agrade de vós, e vos dê"
+  },
+  {
+    "cap": "20-A",
+    "indice": 8,
+    "unidade": "20:11",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "a Yesmael, aos filhos dele e aos",
+    "novo": "a Yesmael e aos filhos dele e aos"
+  },
+  {
+    "cap": "20-A",
+    "indice": 9,
+    "unidade": "20:12",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "os seus filhos, os filhos de Ketura e",
+    "novo": "os seus filhos e os filhos de Ketura e"
+  },
+  {
+    "cap": "16-C",
+    "indice": 0,
+    "unidade": "16:4",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "CSCO511 p.94/PDF131: at a specific time, sem nota.",
+    "novo": "Leslau gize p.210/PDF262, col. a: time, a time, season, hour, moment, period; saʿat p.481/PDF533, col. b: hour, time, moment, season. As duas palavras dizem tempo; a locução deve valer no tempo marcado, mas o Leslau não a registra, e por isso fica literal. Aparato do CSCO510 p.93/PDF110: አመ] አሜ 20; እመ (?) 58; ሰዓት] ሳብዕ 21 (sétimo); -ኒ] om. 21 25 38. CSCO511 p.94/PDF131: at a specific time, sem nota."
+  },
+  {
+    "cap": "16-C",
+    "indice": 1,
+    "unidade": "16:18",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "aqui fica o ge’ez, com [?] pelo sentido incerto.",
+    "novo": "aqui fica o ge’ez, com [?] pelo sentido incerto. O Leslau dá a tərsit também glory, pomp, equipment (p.475/PDF527, col. a); nenhum desses sentidos fecha a frase. Aparato do CSCO510 p.96/PDF113: ትርሲት] -ተ 12 35; ርስተ 38 (herança); ሕዝበ] + ርስት 48. VanderKam (CSCO511 p.98/PDF135) julga ርስተ do manuscrito 38 corrupção de ትርሲት, e não leitura original, e tem ትርሲት por erro antigo em lugar de ጥሪት."
+  },
+  {
+    "cap": "16-C",
+    "indice": 2,
+    "unidade": "16:24",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "ቅንአት e ማየ ፡ ልብን: gálbano[?] e estacte[?], formas do glossário (3:27).",
+    "novo": "ቅንአት e ማየ ፡ ልብን: gálbano[?] e estacte[?], formas do glossário (3:27). Leslau qannəʾat p.434/PDF486, col. a: oil of myrrh, galbanum, dois sentidos; māya ləbn p.376/PDF428, col. a: stacte, sem descrição da substância. Aparato do CSCO510 p.97/PDF114: ወቅንአተ (ቅንአት 20 21 47 48)] om. 38; ማየ] ማይ 9; ልብን] ልብነ 12."
+  },
+  {
+    "cap": "16-C",
+    "indice": 4,
+    "unidade": "16:28",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "pois[?] fez",
+    "novo": "pois fez"
+  },
+  {
+    "cap": "16-C",
+    "indice": 5,
+    "unidade": "16:28",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "እስወ: forma do impresso, lida como እስመ, pois[?]. Ver a conferência de transcrição: a letra do impresso foi mantida. CSCO511 p.100/PDF137: because, sem nota.",
+    "novo": "እስወ: forma do impresso, lida como እስመ, pois. CSCO510 p.98/PDF115, linha 2, ampliação: a última letra é ወ, igual à de ወባረክናሁ na linha 1, e não መ, como em እስመ na linha 8. O aparato de 16:28 não tem lema nesta palavra, e o Leslau registra ʾəsma, because, since (p.43/PDF95, col. b), sem forma እስወ. Erro tipográfico do impresso; a letra fica no ge’ez de trabalho, conforme a F37, e o sentido não muda. CSCO511 p.101/PDF138: because, sem nota."
+  },
+  {
+    "cap": "16-C",
+    "indice": 6,
+    "unidade": "16:30",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "habitem em[?] cabanas",
+    "novo": "habitem em cabanas"
+  },
+  {
+    "cap": "16-C",
+    "indice": 7,
+    "unidade": "16:30",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "ወስተ: forma do impresso, lida como ውስተ, em[?].",
+    "novo": "ወስተ: forma do impresso, lida como ውስተ, em. CSCO510 p.98/PDF115, linha 10, ampliação: primeira letra ወ, sem o traço que tem ውስተ em 16:29, linha 4. O aparato de 16:30 não tem lema nesta palavra, e o Leslau dá wəsta, in, into, inside (p.620/PDF672, col. a). Erro tipográfico do impresso; a letra fica no ge’ez de trabalho, conforme a F37, e o sentido não muda. CSCO511 p.101/PDF138: live in tents, sem nota."
+  },
+  {
+    "cap": "16-C",
+    "indice": 8,
+    "unidade": "16:31",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "ልበ ፡ ፀበርት: literal coração de palma[?] (Leslau ḍabart p.546/PDF598: palm branch, palm).",
+    "novo": "ልበ ፡ ፀበርት: literal coração de palma[?] (Leslau ḍabart p.546/PDF598, col. b: palm branch, palm; ləbb p.304/PDF356, col. b: heart, mind, e também middle, como em ləbba bāḥr, meio do mar). O ge’ez admite também o meio da palmeira, isto é, os ramos de dentro; o sentido no contexto fica aberto. Aparato do CSCO510 p.98/PDF115: ልበ] om. 17; ልቦ 12; ፀበርት] -ተ 9 12."
+  },
+  {
+    "cap": "17-C",
+    "indice": 0,
+    "unidade": "17:1",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "Yeshaq[?]",
+    "novo": "Yeshaq"
+  },
+  {
+    "cap": "17-C",
+    "indice": 1,
+    "unidade": "17:1",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "Provável erro tipográfico do impresso; a forma impressa fica no texto ge’ez de trabalho e a tradução lê Yeshaq[?].",
+    "novo": "Erro tipográfico do impresso: o lema do aparato na mesma página, ወልዱ ፡ ይስሐቅ] tr. 20, mostra que o texto editado é ይስሐቅ (CSCO510 p.99/PDF116, linha 3 e aparato, ampliação). A forma impressa fica no texto ge’ez de trabalho, conforme a F37, e a tradução lê Yeshaq."
+  },
+  {
+    "cap": "18-C",
+    "indice": 0,
+    "unidade": "18:12",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "A frase é estranha e fica literal, com [?].",
+    "novo": "A frase é estranha e fica literal, com [?]. Aparato do CSCO510 p.104/PDF121: እኁዝ] om. 21; ወ (om. 20) ይመጽእ ፡ በአቅርንቲሁ] አቅርንቲሁ ፡ በዕፀ ፡ ሳቤቅ ፡ ወይመጽእ (+ በአቅርንቲሁ 35) 35 58, isto é, preso [pelos] seus chifres na árvore sabeq, e vinha; አቅርንቲሁ ፡ ወይመጽእ 63. Para o CSCO511 p.107/PDF144, são tentativas dos copistas de dar sentido à frase. ይመጽእ: vinha (Leslau maṣʾa p.369/PDF421, col. b: come, happen to, come upon, arise)."
+  },
+  {
+    "cap": "19-C",
+    "indice": 0,
+    "unidade": "19:10",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "O texto fica como está.",
+    "novo": "O texto fica como está. Aparato do CSCO510 p.107/PDF124: ወለዶሙ] ወልደሙ 12 44; ለ(ባቱኤላዊያን)] om. 38t; ባቱኤላዊያን] ባኤላዊን 20; አቱኤላዊያን 35; ላባ ፡ ወለርብቃ 58 (gerou-os, Laba e Rebqa); + ወለዳን 35; + ወዳን 39 42 47 48. Nenhum manuscrito traz forma clara."
+  },
+  {
+    "cap": "19-C",
+    "indice": 1,
+    "unidade": "19:18",
+    "campo": "portugues",
+    "tipo": "[?] reformular",
+    "antigo": "povo duradouro[?]",
+    "novo": "povo protetor[?]"
+  },
+  {
+    "cap": "19-C",
+    "indice": 2,
+    "unidade": "19:18",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "ቃውም: Leslau qāwm p.455/PDF507: protector, patron, defender; os vizinhos qawāmi (stable, permanent) e qəwwum (settled, fixed).",
+    "novo": "ቃውም: Leslau qāwm p.455/PDF507, col. b: sponsor, patron, defender, protector, (T) leader, president, head, principal. Stable, permanent é sentido de qawāmi, particípio de qoma, e settled, fixed é de qəwwum, outras palavras da mesma página; por isso duradouro foi trocado por protetor. O CSCO511 p.114/PDF151 cita Dillmann para o mesmo sentido: protector, defensor, patronus."
+  },
+  {
+    "cap": "19-C",
+    "indice": 3,
+    "unidade": "19:18",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "Fica duradouro[?], do sentido de qawāmi, para revisão.",
+    "novo": "Aparato do CSCO510 p.108/PDF125: ቃውም] -መ 44; ቅውም 9; ቀዳሚ 12 21 63; ቀዊመ 17; ይቀውም 20 25; ዘቁም 38t; ዘዕቁም 38c; ወይቃውም 42c; ወይትቃወም 47. Fica protetor[?], para revisão."
+  },
+  {
+    "cap": "19-C",
+    "indice": 4,
+    "unidade": "19:19",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "CSCO511 p.114/PDF151: rightly, sem nota. Fica [?].",
+    "novo": "CSCO511 p.114/PDF151: rightly, sem nota. Aparato do CSCO510 p.109/PDF126: ጽድቅ] ጽድቀ 12, acusativo, que daria com justiça; ጻድቀ 21; ጻድቅ 35 39 42 44 47 58 63, justo, que daria amas o justo Yaaqob; መፍቀሪተ] መፍቀርተ 17; ያዕቆብሃ] pr. ለ 21 38; -ሃ] om. 35 39c 48 58 63. No texto-base ጽድቅ não tem a desinência do acusativo, o que pesa a favor de amante da justiça; a tradução atual segue a leitura de modo. Leslau mafqari p.164/PDF216, col. b: lover, friend (a forma do texto é feminina). Fica [?]."
+  },
+  {
+    "cap": "19-C",
+    "indice": 5,
+    "unidade": "19:20",
+    "campo": "portugues",
+    "tipo": "[?] reformular",
+    "antigo": "sobre ele com amor[?]",
+    "novo": "sobre ele, o amado[?]"
+  },
+  {
+    "cap": "19-C",
+    "indice": 6,
+    "unidade": "19:20",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "ለፍቁር: com amor[?]; também para o amado ou como amado (Leslau fəqur p.164/PDF216: loved, beloved). CSCO511 p.114/PDF151: lovingly.",
+    "novo": "ላዕሌሁ ፡ ለፍቁር: sobre ele, o amado[?]; também como amado. ፍቁር é particípio, loved, beloved, lover, friend (Leslau fəqur p.164/PDF216, col. b), e não o substantivo fəqr, love, da mesma página. A construção, sufixo seguido de ለ e nome, é a de 18:12 (ወነሥኦ ፡ ለበሐኵ) e de 19:10 (ወለዶሙ ፡ ለባቱኤላዊያን). Aparato do CSCO510 p.109/PDF126: ለፍቁር (ፍቅረ 9; ፍቅር 12 21 38 44)] በፍቅር 17: esses manuscritos trazem o substantivo amor, e o 17 com amor. CSCO511 p.114/PDF151: lovingly, sem nota, como as variantes."
+  },
+  {
+    "cap": "20-C",
+    "indice": 0,
+    "unidade": "20:2",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "ዲበ ፡ አሐዱ ፡ አሐዱ ፡ ላዕሌሆሙ: contra cada um contra eles, frase elíptica; o suprimento fica mínimo e entre colchetes.",
+    "novo": "ዲበ ፡ አሐዱ ፡ አሐዱ ፡ ላዕሌሆሙ: contra cada um contra eles, frase elíptica; o suprimento fica mínimo e entre colchetes. Aparato do CSCO510 p.111/PDF128: ዲበ] om. 12 35 38 58; ለለ 44; ላዕሌሆሙ] እምኔሆሙ 44; + ዲበ ፡ ፩፩ 35 58. A leitura adotada é a de Dillmann (1851), citada no CSCO511 p.115/PDF152 (gegen jeden, der gegen sie sei), e a de VanderKam, CSCO511 p.116/PDF153 (against each one (who was) against them)."
+  },
+  {
+    "cap": "20-C",
+    "indice": 1,
+    "unidade": "20:4",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "Fica [?]. አውዕይዋ",
+    "novo": "Fica [?]. Aparato do CSCO510 p.112/PDF129: ኢ (om. 42t) ይዘምዋ (-ሙ 38; ትዘምዋ 12)] ይኢዘምዋ 47; አዕይንቲሆን] -ቲሁ 9 38; -ቲሆሙ 12 44; ልቦን (ልብነ 9; ልቦሙ 12 21) ሂ (om. 20)] ልቦሙ ፡ ኢየሐሊ 38c. Os manuscritos divergem também no gênero dos sufixos (masculino em 12, 21 e 44). አውዕይዋ"
+  },
+  {
+    "cap": "20-C",
+    "indice": 2,
+    "unidade": "20:6",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "a melhor leitura etíope é ትምክሕት. Fica [?].",
+    "novo": "a melhor leitura etíope é ትምክሕት. Aparato do CSCO510 p.112/PDF129: ትምክሕት] ትእምክት 9; ትምክእት 12 20 21 39 58; ትምእክት 17. O CSCO511 p.117/PDF154 registra, com Berger, que ትምክእት, bem atestada, quer dizer ameaça. Leslau təmkəḥt p.339/PDF391, col. b: glory, vainglory, glorification, boasting, insolence, impudence. Fica [?]."
+  }
+]

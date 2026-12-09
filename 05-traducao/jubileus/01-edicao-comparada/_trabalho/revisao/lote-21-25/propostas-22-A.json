@@ -1,0 +1,79 @@
+[
+ {
+  "unidade": "22:16",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "contaminados, desprezo e abominação",
+  "novo": "contaminados e desprezo e abominação",
+  "motivo": "ግሙን ፡ ወምናኔ ፡ ወሰቆራር tem dois ወ entre os três termos; o português só tinha o segundo e. Critério F51.",
+  "evidencia": "ge’ez: ግሙን ፡ ወምናኔ ፡ ወሰቆራር (dados 22:16; triagem 22:16: ge’ez 9, pt 7, dos quais um ወልድየ é falso alarme; faltava este e)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "22:29",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "não o deixes",
+  "novo": "não o abandones",
+  "motivo": "ኢትኅድጎ: ኀደገ com pessoa por objeto (Yaaqob), no contexto de proteção e bênção; a regra do GLOSSARIO manda abandonar. Deixar fica para largar algo ou permitir.",
+  "evidencia": "ge’ez ወኢትኅድጎ ፡ ወኢትትሀየዮ; GLOSSARIO, revisão dos termos, regra de ኀደገ (Leslau p.258/PDF310, citado pelo glossário; a página não foi lida por mim nesta tarefa)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "22:29",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "ኢትትሀየዮ: não o negligencies (Leslau",
+  "novo": "ኢትኅድጎ: não o abandones (ኀደገ com pessoa por objeto, como manda o glossário). ኢትትሀየዮ: não o negligencies (Leslau",
+  "motivo": "A nota passa a dizer a escolha feita para ኢትኅድጎ.",
+  "evidencia": "ge’ez do versículo",
+  "confianca": "média"
+ },
+ {
+  "unidade": "22:22",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "portugues",
+  "antigo": "foram tirados da terra, assim serão tirados",
+  "novo": "se levantaram[?] da terra, assim se levantarão",
+  "motivo": "ተንሥኡ e ይትንሥኡ trazem ን (tanśəʾa, levantar-se, ressuscitar; Leslau p.578/PDF630: rise from the dead, rise up, set out, be set up; não dá ser tirado). Ser tirado seria ተነሥአ, passivo de tomar, como o glossário já distingue (lote 1-5). O sentido de fato duvidoso pede [?], como em 3:6 e 3:25. Se Walber preferir manter a leitura de VanderKam, recusar as duas propostas desta unidade.",
+  "evidencia": "CSCO510 p.123/PDF140, linhas 13 e 14, ampliação (ተንሥኡ, ይትንሥኡ; aparato de 22:22 só dá ይትንሥኡ] pr. ኢ 17c; + ወይከውኑ 38); Leslau p.578/PDF630, coluna a, aberta em imagem. Não consegui separar com certeza ን de ነ só pela forma da letra; a leitura segue a transcrição e a nota.",
+  "confianca": "média"
+ },
+ {
+  "unidade": "22:22",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "nota",
+  "antigo": "foram tirados ... serão tirados; o mesmo verbo é o corrente de levantar-se e ressuscitar, e Berger",
+  "novo": "se levantaram ... se levantarão, pela forma impressa: ተንሥኡ é tanśəʾa, levantar-se, ressuscitar (Leslau p.578/PDF630), e não o passivo de tomar (ተነሥአ). VanderKam e o primeiro português entendem foram tirados ... serão tirados, leitura que o sentido sugere mas que a forma não sustenta; o mesmo verbo é o corrente de levantar-se e ressuscitar, e Berger",
+  "motivo": "A nota acompanha a mudança do português e guarda a leitura anterior.",
+  "evidencia": "CSCO510 p.123/PDF140; Leslau p.578/PDF630",
+  "confianca": "média"
+ },
+ {
+  "unidade": "22:21",
+  "frente": "A",
+  "tipo": "achado de transcrição",
+  "campo": "nota",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Sem troca. A forma de trabalho ይደምሰስ (ም) parece, no impresso, ይደመሰስ (መ), e o lema do aparato de 22:21 também (ይደመሰስ]ይደመስስ 39 47). Na ampliação a 12x a terceira letra ficou parecida com a de እስመ e diferente do ም de እምድር na mesma linha, mas a diferença é pequena e não tenho certeza. Passos F37: ampliação feita; lema visto; dicionário (Leslau damsasa p.136/PDF188) não reaberto; linha anotada. Sem ተ a forma é ativa; o português é passivo (será apagada), como o nota diz; vale reabrir junto com a revisão de forma verbal.",
+  "evidencia": "CSCO510 p.123/PDF140, linha 7; aparato 22:21 no pé da mesma página",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "22:13",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Sem troca. ወአዳምሃ: o sufixo -ሃ não aparece no português (e Adam). O aparato do ms. 9 tem ሂ no lugar (-ሃ]ሂ 9), o que sugere partícula enclítica como -ሂ, também. Não verifiquei no Leslau; só registro.",
+  "evidencia": "CSCO510 p.121/PDF138, linha 15 e aparato de 22:13",
+  "confianca": "baixa"
+ }
+]

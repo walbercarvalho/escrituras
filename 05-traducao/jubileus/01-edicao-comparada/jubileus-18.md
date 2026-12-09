@@ -27,7 +27,7 @@ E disse-lhe: Toma o teu filho, o teu amado, que amas, Yeshaq, e vai à terra alt
 
 ወአሌለየ ፡ በነግህ ፡ ወጸዐነ ፡ አድግቶ ፡ ወክልኤተ ፡ ደቆ ፡ ነሥአ ፡ ምስሌሁ ፡ ወይስሐቅሃ ፡ ወልዶ ፡ ወዕፀወ ፡ መሥዋዕት ፡ ሠፀረ ፡ ወሖረ ፡ ወስተ ፡ መካን ፡ በሠሉስ ፡ ዕለት ። ወርእየ ፡ መካነ ፡ እምርሑቅ ፡
 
-E levantou-se de madrugada, carregou a sua jumenta, tomou consigo dois dos seus servos e Yeshaq, seu filho, e rachou a lenha do sacrifício; e foi ao lugar no terceiro dia. E viu o lugar de longe.
+E levantou-se de madrugada, e carregou a sua jumenta, e tomou consigo dois dos seus servos e Yeshaq, seu filho, e rachou a lenha do sacrifício; e foi ao lugar no terceiro dia. E viu o lugar de longe.
 
 [Nota J18-N03](#j18-n03)
 
@@ -51,7 +51,7 @@ E tomou a lenha do sacrifício e a pôs sobre o ombro de Yeshaq, seu filho, e to
 
 ወይቤ ፡ ይስሐቅ ፡ ለአቡሁ ፡ አባ ። ወይቤ ፡ ነየ ፡ አነ ፡ ወልድየ ። ወይቤሎ ፡ ናሁ ፡ እሳት ፡ ወመጥባሕት ፡ ወዕፀው ፡ ወአይቴ ፡ በግዕ ፡ ዘለጽንሓሕ ፡ አባ ።
 
-E Yeshaq disse a seu pai: Pai. E ele disse: Eis-me [aqui], meu filho. E ele lhe disse: Eis o fogo, a faca e a lenha; e onde [está] o cordeiro para a oferta queimada, pai?
+E Yeshaq disse a seu pai: Pai. E ele disse: Eis-me [aqui], meu filho. E ele lhe disse: Eis o fogo e a faca e a lenha; e onde [está] o cordeiro para a oferta queimada, pai?
 
 [Nota J18-N06](#j18-n06)
 
@@ -67,7 +67,7 @@ E ele disse: Egziabher verá para si um cordeiro para a oferta queimada, meu fil
 
 ወሐነጸ ፡ ምሥዋዐ ፡ ወአንበረ ፡ ዕፀወ ፡ ዲበ ፡ መሥዋዕት ፡ ወአሰረ ፡ ይስሐቅሃ ፡ ወልዶ ፡ ወአንበሮ ፡ ዲበ ፡ ዕፀው ፡ ዘመልዕልተ ፡ ምሥዋዕ ፡ ወሰፍሐ ፡ እዴሁ ፡ ይንሣእ ፡ መጥባሕተ ፡ ከመ ፡ ይዝብሖ ፡ ለይስሐቅ ፡ ወልዱ ፡
 
-E construiu um altar, pôs a lenha sobre o sacrifício, amarrou Yeshaq, seu filho, e o pôs sobre a lenha que [estava] em cima do altar; e estendeu a sua mão para tomar a faca, para degolar Yeshaq, seu filho.
+E construiu um altar, e pôs a lenha sobre o sacrifício, e amarrou Yeshaq, seu filho, e o pôs sobre a lenha que [estava] em cima do altar; e estendeu a sua mão para tomar a faca, para degolar Yeshaq, seu filho.
 
 [Nota J18-N08](#j18-n08)
 
@@ -91,7 +91,7 @@ Chamei-o do céu e disse-lhe: Abreham, Abreham. E ele se assustou e disse: Eis-m
 
 ወእቤሎ ፡ ኢትፈኑ ፡ እዴከ ፡ ዲበ ፡ ሕፃን ፡ ወኢትግበረ ፡ ምንተኒ ፡ ዲቤሁ ፡ እስመ ፡ ይእዜ ፡ አእመርኩ ፡ ከመ ፡ ፈራሄ ፡ እግዚአብሔር ፡ አንተ ፡ ወኢመሐከ ፡ ወልደከ ፡ በኵረከ ፡ እምኔየ ፡
 
-E disse-lhe: Não estendas a tua mão sobre o menino e não lhe faças coisa alguma, pois agora soube que tu [és] temente a Egziabher e não me retiveste o teu filho, o teu primogênito.
+E disse-lhe: Não envies a tua mão sobre o menino e não lhe faças coisa alguma, pois agora soube que tu [és] temente a Egziabher e não me retiveste o teu filho, o teu primogênito.
 
 [Nota J18-N11](#j18-n11)
 
@@ -99,7 +99,7 @@ E disse-lhe: Não estendas a tua mão sobre o menino e não lhe faças coisa alg
 
 ወተኀፍረ ፡ መኰንነ ፡ መስቴማ ፡ ወአንሥአ ፡ አብርሃም ፡ አዕይንቲሁ ፡ ወርእየ ፡ ወናሁ ፡ አሐዱ ፡ በሐኵ ፡ እኁዝ ፡ ወይመጽእ ፡ በአቅርንቲሁ ፡ ወሖረ ፡ አብርሃም ፡ ወነሥኦ ፡ ለበሐኵ ፡ ወአዕረጎ ፡ ለጽንሓሕ ፡ ህየንተ ፡ ወልዱ ።
 
-E o governante de Mastema envergonhou-se. E Abreham levantou os seus olhos e viu, e eis um carneiro preso, e vinha[?] pelos seus chifres. E Abreham foi, tomou o carneiro e o ofereceu como oferta queimada em lugar do seu filho.
+E o governante de Mastema envergonhou-se. E Abreham levantou os seus olhos e viu, e eis um carneiro preso, e vinha[?] pelos seus chifres. E Abreham foi, e tomou o carneiro e o ofereceu como oferta queimada em lugar do seu filho.
 
 [Nota J18-N12](#j18-n12)
 
@@ -155,7 +155,7 @@ E celebrava esta festa todos os anos, sete dias, com alegria, e chamou-a festa d
 
 ወከመዝ ፡ ሥሩዕ ፡ ውእቱ ፡ ወጽሑፍ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ፡ በእንተ ፡ እስራኤል ፡ ወዲበ ፡ ዘርኡ ፡ ለገቢረ ፡ ዛቲ ፡ በዓል ፡ ሰቡዐ ፡ ዕለተ ፡ በፍሥሓ ፡ በዓል ።
 
-E assim está ordenado e escrito nas tábuas do céu a respeito de Esrael e sobre a sua descendência: fazer esta festa sete dias, com alegria de festa.
+E assim está ordenado e escrito nas tábuas do céu a respeito de Esrael e sobre a sua descendência: para fazer esta festa sete dias, com alegria de festa.
 
 [Nota J18-N19](#j18-n19)
 
@@ -189,7 +189,7 @@ CSCO510 p.102-105/PDF119-122, 18:4. Comparado com o apoio CSCO511 p.105-109/PDF1
 
 ### J18-N05: Faca
 
-CSCO510 p.102-105/PDF119-122, 18:5. መጥባሕት: faca (Leslau maṭbāḥt p.585/PDF637: knife, sacrificial knife). እዴሁ: a sua mão, singular ou plural no ge’ez.
+CSCO510 p.102-105/PDF119-122, 18:5. አስከሞ: pôs sobre o ombro (Leslau sakama, ʾaskama p.496/PDF548: place on the shoulders; carry on the shoulders); o ሞ é o sufixo de objeto, ʾaskama mais -o. መጥባሕት: faca (Leslau maṭbāḥt p.585/PDF637: knife, sacrificial knife). እዴሁ: a sua mão, singular ou plural no ge’ez.
 
 <a id="j18-n06"></a>
 
@@ -225,13 +225,13 @@ CSCO510 p.102-105/PDF119-122, 18:10. O segundo አብርሃም foi restituído c
 
 ### J18-N11: Não retiveste
 
-CSCO510 p.102-105/PDF119-122, 18:11. መሐከ: poupar, reter (Leslau mahaka p.333/PDF385: spare, refrain, withhold). O primeiro português pôs recusaste; reter está no verbete e no sentido do texto. በኵር: primogênito (Leslau bakʷr p.94/PDF146); CSCO511 p.107-108/PDF144-145: leitura própria do etíope, julgada provavelmente original. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.102-105/PDF119-122, 18:11. ኢትፈኑ: não envies a tua mão (Leslau fannawa p.163/PDF215: send, send forth); o ge’ez não diz estender, que seria ሰፍሐ ፡ እዴሁ como em 18:8; estender é a leitura corrente dos tradutores de Gênesis. መሐከ: poupar, reter (Leslau mahaka p.333/PDF385: spare, refrain, withhold). O primeiro português pôs recusaste; reter está no verbete e no sentido do texto. በኵር: primogênito (Leslau bakʷr p.94/PDF146); CSCO511 p.107-108/PDF144-145: leitura própria do etíope, julgada provavelmente original. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j18-n12"></a>
 
 ### J18-N12: Preso, e vinha
 
-CSCO510 p.102-105/PDF119-122, 18:12. ወይመጽእ ፡ በአቅርንቲሁ: e vinha pelos seus chifres; ቀርን, chifre (Leslau qarn p.442/PDF494). A frase é estranha e fica literal, com [?]. CSCO511 p.107/PDF144: Charles emendou para no arbusto (Gn 22:13); VanderKam recusa e supõe dupla tradução do particípio grego preso, lido também como e vindo; o latim não tem as palavras. ተኀፍረ: envergonhou-se (Leslau taḫafra p.259/PDF311). መኰንነ: o governante de Mastema, como em 18:9. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.102-105/PDF119-122, 18:12. ወይመጽእ ፡ በአቅርንቲሁ: e vinha pelos seus chifres; ቀርን, chifre (Leslau qarn p.442/PDF494). A frase é estranha e fica literal, com [?]. Aparato do CSCO510 p.104/PDF121: እኁዝ] om. 21; ወ (om. 20) ይመጽእ ፡ በአቅርንቲሁ] አቅርንቲሁ ፡ በዕፀ ፡ ሳቤቅ ፡ ወይመጽእ (+ በአቅርንቲሁ 35) 35 58, isto é, preso [pelos] seus chifres na árvore sabeq, e vinha; አቅርንቲሁ ፡ ወይመጽእ 63. Para o CSCO511 p.107/PDF144, são tentativas dos copistas de dar sentido à frase. ይመጽእ: vinha (Leslau maṣʾa p.369/PDF421, col. b: come, happen to, come upon, arise). CSCO511 p.107/PDF144: Charles emendou para no arbusto (Gn 22:13); VanderKam recusa e supõe dupla tradução do particípio grego preso, lido também como e vindo; o latim não tem as palavras. ተኀፍረ: envergonhou-se (Leslau taḫafra p.259/PDF311). መኰንነ: o governante de Mastema, como em 18:9. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j18-n13"></a>
 

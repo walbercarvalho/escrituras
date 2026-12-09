@@ -1,0 +1,134 @@
+[
+ {
+  "unidade": "16:4",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "hora[?], ela também",
+  "novo": "hora[?], e ela também",
+  "motivo": "ወይእቲኒ abre a oração com ወ (apódose depois de ወአመ ... ); o e caiu (F51). A marca [?] não é tocada.",
+  "evidencia": "CSCO510 p.93/PDF110 linha 12: ወይእቲኒ ፡ ፀንሰት",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "16:5",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "de Sadom, de Gamora, de Soboem e de toda a região",
+  "novo": "de Sadom, e de Gamora, e [de] Soboem, e de toda a região",
+  "motivo": "Lista com ወ em cada membro: ለሰዶም ፡ ወለገሞራ ፡ ወሶቦኤም ፡ ወለኵሉ (como 13:6, 13:23, F51). ወሶቦኤም não repete o ለ: o de fica entre colchetes, que a lista distribui.",
+  "evidencia": "CSCO510 p.93/PDF110 linhas 13-14; sem ለ em ወሶቦኤም",
+  "confianca": "média"
+ },
+ {
+  "unidade": "16:8",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "E ele e também as suas filhas",
+  "novo": "E ele também e as suas filhas também",
+  "motivo": "ወገብረ ፡ ውእቱኒ ፡ ወአዋልዲሁኒ: há dois -ኒ (também), um em cada sujeito; o português fundiu os dois em um (L083).",
+  "evidencia": "CSCO510 p.94/PDF111 linha 7: ውእቱኒ ፡ ወአዋልዲሁኒ",
+  "confianca": "média"
+ },
+ {
+  "unidade": "16:17",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "e dos filhos de Yeshaq um será",
+  "novo": "e dos filhos de Yeshaq também um será",
+  "motivo": "ይስሐቅሂ: o -ሂ (também, ênfase) caiu (L083).",
+  "evidencia": "CSCO510 p.95/PDF112 linha 14: ይስሐቅሂ",
+  "confianca": "média"
+ },
+ {
+  "unidade": "16:17",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "e entre as nações não será contado",
+  "novo": "e entre as nações também não será contado",
+  "motivo": "አሕዛብኒ: o -ኒ caiu; paralelo ao -ሂ da oração anterior (L083). Depois de ኢ o sentido é também não, nem mesmo.",
+  "evidencia": "CSCO510 p.95/PDF112 linha 15: ውስተ ፡ አሕዛብኒ ፡ ኢይትኌለቍ",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "16:20",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "a Egziabher, que o libertara e que o alegrava",
+  "novo": "a Egziabher, que o libertara, e àquele que o alegrava",
+  "motivo": "ዘባልሖ ፡ ወለዘያስተፈሥሖ: o ወ e a preposição ለ repetida (e a quem) caíram; glossário dos lotes 6-15: a preposição repetida não cai (L083).",
+  "evidencia": "CSCO510 p.96/PDF113 linha 7: ወለዘያስተፈሥሖ",
+  "confianca": "média"
+ },
+ {
+  "unidade": "16:22",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "dois bois, dois carneiros, sete ovelhas",
+  "novo": "dois bois, e dois carneiros, sete ovelhas",
+  "motivo": "Em ወአብሐኰ ፡ ክልኤተ há um ወ que o português não traz (F51). Os demais membros não têm ወ (conferido no impresso; o aparato dá pr. ወ só em manuscritos para አባግዐ).",
+  "evidencia": "CSCO510 p.96/PDF113 linhas 13-14: አልህምተ ፡ ክልኤተ ፡ ወአብሐኰ ፡ ክልኤተ ፡ አባግዐ",
+  "confianca": "média"
+ },
+ {
+  "unidade": "16:23",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "sete carneiros, sete cabritos, sete ovelhas e sete bodes",
+  "novo": "sete carneiros, e sete cabritos, e sete ovelhas, e sete bodes",
+  "motivo": "Lista com ወ em cada membro depois do primeiro: ወመሐስአ ፡ ሰብዓተ ፡ ወአባግዐ ፡ ሰብዓተ ፡ ወደቤላተ (F51; como 13:6, 13:14).",
+  "evidencia": "CSCO510 p.97/PDF114 linhas 2-3",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "16:23",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "e também os sacrifícios deles e as libações deles",
+  "novo": "e também os sacrifícios deles e também as libações deles",
+  "motivo": "ወመሥዋዕቶሙሂ ፡ ወሞጻሕቶሙሂ: dois -ሂ; o português traz só o primeiro (L083).",
+  "evidencia": "CSCO510 p.97/PDF114 linhas 3-4",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "16:24",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "gálbano[?], estacte[?], nardo, mirra, planta aromática e costo",
+  "novo": "e gálbano[?], e estacte[?], e nardo, e mirra, e planta aromática, e costo",
+  "motivo": "Lista de sete: só o primeiro membro (ስኂን) não tem ወ; ወቅንአተ ፡ ወማየ ፡ ልብን ፡ ወናርዶስ ፡ ወከርቤ ፡ ወሰንብልተ ፡ ወቍስጠ (F51). As marcas [?] ficam como estão.",
+  "evidencia": "CSCO510 p.97/PDF114 linhas 6-8",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "16:24",
+  "frente": "A",
+  "tipo": "análise não seguida",
+  "campo": "portugues",
+  "antigo": "em partes iguais",
+  "novo": "igualmente igualado",
+  "motivo": "A análise marcou figura etimológica (ዕሩየ ፡ ተዐርዮ, igualmente igualado) e o português a desfez; além disso partes não está no ge’ez e não vem entre colchetes. Leslau ʿarraya p.72/PDF124 (imagem aberta): taʿarraya, ser igual; ʿaruy, igual, igualmente.",
+  "evidencia": "CSCO510 p.97/PDF114 linha 8; Leslau p.72/PDF124; análise 16:24",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "16:24",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "ዕሩየ: igual (p.72/PDF124)",
+  "novo": "ዕሩየ ፡ ተዐርዮ: igualmente igualado, figura etimológica (Leslau ʿarraya p.72/PDF124, imagem aberta: ʿaruy, igual; taʿarraya, ser igual); em partes iguais acrescentava partes, que o ge’ez não tem",
+  "motivo": "Nota ajustada à mudança do português em 16:24.",
+  "evidencia": "Leslau p.72/PDF124",
+  "confianca": "baixa"
+ }
+]

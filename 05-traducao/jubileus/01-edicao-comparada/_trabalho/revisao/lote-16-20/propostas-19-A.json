@@ -1,0 +1,156 @@
+[
+  {
+    "unidade": "19:7",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "dois jubileus, quatro semanas e um ano",
+    "novo": "dois jubileus e quatro semanas e um ano",
+    "motivo": "F51: cada ወ do ge’ez tem o seu e. ወአርባዕቱ ፡ ሱባዔ: o e antes de quatro semanas caiu.",
+    "evidencia": "CSCO510 p.106/PDF123 linha 14: ኢዮቤልዉ ፡ ወአርባዕቱ ፡ ሱባዔ ፡ ወዓመት ፡ አሐዱ (imagem aberta)",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "19:12",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "Zanbari, Yaksen, Maday, Madan, Iyazboq e Sehiya",
+    "novo": "Zanbari, e Yaksen, e Maday, e Madan, e Iyazboq, e Sehiya",
+    "motivo": "F51: cada ወ do ge’ez tem o seu e. Lista com ወ antes de cada nome depois do primeiro (cinco ወ, só um e no português).",
+    "evidencia": "CSCO510 p.107/PDF124 linhas 13-14: ዘንበሪሃ ፡ ወያክስንሃ ፡ ወማዳይሃ ፡ ወማዳንሃ ፡ ወኢያዝቦቅሃ ፡ ወሴሂያሃ (imagem aberta); mesma forma de lista de 13:6 e 13:14 (lote 11-15)",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "19:13",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "E Yaaqob [era] perfeito",
+    "novo": "E Yaaqob, porém, [era] perfeito",
+    "motivo": "L083: o -ሰ de ወያዕቆብሰ caiu. O glossário fixa -ሰ como porém (8:30, 10:35, 15:32), e aqui contrasta Yaaqob com Esaw.",
+    "evidencia": "ወያዕቆብሰ ፡ ፍጹም ፡ ወራትዕ; CSCO510 p.108/PDF125 linha 1 (imagem aberta); GLOSSARIO.md, seção dos lotes 6-10 e 11-15, -ሰ: porém",
+    "confianca": "média"
+  },
+  {
+    "unidade": "19:13",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "homem duro, do campo e peludo",
+    "novo": "homem duro, e do campo, e peludo",
+    "motivo": "F51: cada ወ do ge’ez tem o seu e. ወሐቃላዊ ፡ ወጸጓር: dois ወ na série, só um e no português.",
+    "evidencia": "CSCO510 p.108/PDF125 linha 2: ብእሲ ፡ ድሩክ ፡ ወሐቃላዊ ፡ ወጸጓር (imagem aberta)",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "19:14",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "mas Esaw não aprendeu",
+    "novo": "e Esaw, porém, não aprendeu",
+    "motivo": "ወዔሳውሰ tem ወ e -ሰ. O mas cobre os dois de forma solta; pela F51 volta o e, e o -ሰ vira porém como em 8:30, 10:35 e 15:32.",
+    "evidencia": "CSCO510 p.108/PDF125 linha 4: ወዔሳውሰ ፡ ኢተምህረ (imagem aberta)",
+    "confianca": "média"
+  },
+  {
+    "unidade": "19:20",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "de agora até todas as gerações da eternidade",
+    "novo": "de agora e até todas as gerações da eternidade",
+    "motivo": "F51: cada ወ do ge’ez tem o seu e. እምይእዜ ፡ ወእስከ: o e caiu. Mesma fórmula já tem e em 10:6, 12:24 e 15:7.",
+    "evidencia": "CSCO510 p.109/PDF126 linha 5 (imagem aberta); ge’ez de trabalho 19:20",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "19:24",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "Sem, Noh, Henok, Malalel, Henos, Set e Adam",
+    "novo": "Sem, e Noh, e Henok, e Malalel, e Henos, e Set, e Adam",
+    "motivo": "F51: cada ወ do ge’ez tem o seu e. Seis ወ na lista de nomes, um só e no português. O apoio confirma a conjunção antes de cada nome menos o primeiro.",
+    "evidencia": "CSCO510 p.109/PDF126 última linha de texto e p.110/PDF127 linha 1: ሴም ፡ ወኖኅ ፡ ወሄኖክ ፡ ወመላልኤል ፡ ወሄኖስ ፡ ወሴት ፡ ወአዳም (imagens abertas); CSCO511 p.114/PDF151 nota a 19:24 (lida na camada de texto): conjunção antes de cada nome menos o primeiro",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "19:25",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "para fundar o céu, para firmar a terra e para renovar",
+    "novo": "para fundar o céu, e para firmar a terra, e para renovar",
+    "motivo": "F51: cada ወ do ge’ez tem o seu e. ወለአጽንዖ ፡ ምድር ፡ ወለሐድሶ: dois ወ, um só e.",
+    "evidencia": "CSCO510 p.110/PDF127 linhas 1-2: ወለአጽንዖ ፡ ምድር ፡ ወለሐድሶ (imagem aberta)",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "19:26",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "mãe dele, beijou-o, abençoou-o e disse:",
+    "novo": "mãe dele, e beijou-o, e abençoou-o, e disse:",
+    "motivo": "F51: cada ወ do ge’ez tem o seu e. ወሰዐሞ ፡ ወባረኮ ፡ ወይቤ: três ወ, só um e.",
+    "evidencia": "CSCO510 p.110/PDF127 linhas 3-4 (imagem aberta)",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "19:27",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "com que abençoou Adam, Henok, Noh e Sem",
+    "novo": "com que abençoou Adam, e Henok, e Noh, e Sem",
+    "motivo": "F51: cada ወ do ge’ez tem o seu e. ለአዳም ፡ ወሄኖክሃ ፡ ወኖኅሃ ፡ ወሴምሃ: três ወ, só um e.",
+    "evidencia": "CSCO510 p.110/PDF127 linhas 6-7 (imagem aberta)",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "19:28",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "de agora até sempre",
+    "novo": "de agora e até sempre",
+    "motivo": "F51: cada ወ do ge’ez tem o seu e. እምይእዜ ፡ ወእስከ ፡ ለዓለም: o e caiu.",
+    "evidencia": "CSCO510 p.110/PDF127 linhas 11-12 (imagem aberta)",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "19:1",
+    "frente": "A",
+    "tipo": "nota",
+    "campo": "nota",
+    "antigo": "o latim omite primeiro; Charles achou a data cronologicamente difícil.",
+    "novo": "o latim omite primeiro.",
+    "motivo": "A observação de Charles sobre a cronologia, no apoio, é sobre a terceira semana de 19:2, não sobre 19:1; passa para a nota de 19:2.",
+    "evidencia": "CSCO511 p.109-110/PDF146-147 (camada de texto): 19:1 first: Latin lacks; 19:2 third week: ver Charles (1902) para o problema cronológico",
+    "confianca": "média"
+  },
+  {
+    "unidade": "19:2",
+    "frente": "A",
+    "tipo": "nota",
+    "campo": "nota",
+    "antigo": "sem diferença de sentido que pedisse ajuste.",
+    "novo": "o latim omite primeiro e tem este onde o ge’ez tem a (terceira semana); Charles (1902) propunha ler segunda, pelo problema cronológico (CSCO511 p.109-110/PDF146-147). Ge’ez e latim concordam em terceira; fica o ge’ez.",
+    "motivo": "O apoio tem duas notas a 19:2 que a nota atual não registra.",
+    "evidencia": "CSCO511 p.109-110/PDF146-147 (camada de texto): 19:2 first, the (third week), third week",
+    "confianca": "média"
+  },
+  {
+    "unidade": "19:22",
+    "frente": "A",
+    "tipo": "forma verbal",
+    "campo": "portugues",
+    "antigo": "",
+    "novo": "",
+    "motivo": "Achado sem troca: ይትኌለቁ é passivo de terceira pessoa do plural (final ቁ; o aparato dá -ቍ nas testemunhas), com sujeito coletivo ዘርኡ. O português tem será contada, singular. Plural coletivo igual ao de 8:12 e 10:9, já levantado como ponto não decidido; não proponho troca.",
+    "evidencia": "CSCO510 p.109/PDF126 linha 10, ampliação; aparato p.109/PDF126: ይትኌለቁ (ይትኈለቁ 9 25 ...; -ቍ 12 17 58 63)",
+    "confianca": "baixa"
+  }
+]

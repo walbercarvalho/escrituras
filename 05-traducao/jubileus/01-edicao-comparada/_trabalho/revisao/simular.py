@@ -8,7 +8,7 @@ for k, idx in ac.items():
     if k in ("ajustes", "recusadas"): continue
     c = k[:2]
     if c not in campos:
-        campos[c] = {(r["unidade"], f): r[f] for r in json.loads((T / f"jubileus-{c}-dados.json").read_text(encoding="utf-8"))["registros"] for f in ("portugues", "nota")}
+        campos[c] = {(r["unidade"], f): r[f] for r in json.loads((T / f"jubileus-{c}-dados.json").read_text(encoding="utf-8"))["registros"] for f in ("portugues", "nota", "nota_titulo")}
     props = json.loads((L / f"propostas-{k}.json").read_text(encoding="utf-8"))
     for i in idx:
         p = props[i]; key = (p["unidade"], p["campo"])

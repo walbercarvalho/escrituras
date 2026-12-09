@@ -59,7 +59,7 @@ E eles também lhe suplicavam, dizendo: Damos-te de graça. E ele não [a] tomou
 
 ወኮነ ፡ ኵሉ ፡ መዋዕለ ፡ ሕይወታ ፡ ለሳራ ፡ ምእት ፡ ወዕሥራ ፡ ወሰብዐቱ ፡ እሉ ፡ ዝክልኤ ፡ ኢዮቤልዉ ፡ ወአርባዕቱ ፡ ሱባዔ ፡ ወዓመት ፡ አሐዱ ፡ ዝንቱ ፡ መዋዕለ ፡ ዓመታተ ፡ ሕይወታ ፡ ለሳራ ፡
 
-E todos os dias da vida de Sara foram cento e vinte e sete [anos]: estes [são] dois jubileus, quatro semanas e um ano. Estes [são] os dias dos anos da vida de Sara.
+E todos os dias da vida de Sara foram cento e vinte e sete [anos]: estes [são] dois jubileus e quatro semanas e um ano. Estes [são] os dias dos anos da vida de Sara.
 
 [Nota J19-N07](#j19-n07)
 
@@ -99,7 +99,7 @@ E Abreham tomou para si uma terceira mulher, e o nome dela [era] Ketura, dentre 
 
 ወወለደት ፡ ሎቱ ፡ ውሉደ ፡ ስድስተ ፡ ዘንበሪሃ ፡ ወያክስንሃ ፡ ወማዳይሃ ፡ ወማዳንሃ ፡ ወኢያዝቦቅሃ ፡ ወሴሂያሃ ፡ በክልኤ ፡ ሱባዔ ፡ ዓመት ።
 
-E ela lhe deu à luz seis filhos: Zanbari, Yaksen, Maday, Madan, Iyazboq e Sehiya, em duas semanas de anos.
+E ela lhe deu à luz seis filhos: Zanbari, e Yaksen, e Maday, e Madan, e Iyazboq, e Sehiya, em duas semanas de anos.
 
 [Nota J19-N12](#j19-n12)
 
@@ -107,7 +107,7 @@ E ela lhe deu à luz seis filhos: Zanbari, Yaksen, Maday, Madan, Iyazboq e Sehiy
 
 ወበሱባዔ ፡ ሳድስ ፡ በካልእ ፡ ዓመቱ ፡ ወለደት ፡ ርብቃ ፡ ለይስሐቅ ፡ ክልኤ ፡ ደቂቀ ፡ ያዕቆብሃ ፡ ወዔሳውሃ ፡ ወያዕቆብሰ ፡ ፍጹም ፡ ወራትዕ ፡ ወዔሳው ፡ ውእቱ ፡ ብእሲ ፡ ድሩክ ፡ ወሐቃላዊ ፡ ወጸጓር ፡ ወያዕቆብ ፡ የኀድር ፡ ውስተ ፡ ምጽላላት ፡
 
-E na sexta semana, no seu segundo ano, Rebqa deu à luz para Yeshaq dois filhos, Yaaqob e Esaw. E Yaaqob [era] perfeito e reto; e Esaw era homem duro, do campo e peludo; e Yaaqob habitava em tendas.
+E na sexta semana, no seu segundo ano, Rebqa deu à luz para Yeshaq dois filhos, Yaaqob e Esaw. E Yaaqob, porém, [era] perfeito e reto; e Esaw era homem duro, e do campo, e peludo; e Yaaqob habitava em tendas.
 
 [Nota J19-N13](#j19-n13)
 
@@ -115,7 +115,7 @@ E na sexta semana, no seu segundo ano, Rebqa deu à luz para Yeshaq dois filhos,
 
 ወልህቁ ፡ ወራዙት ፡ ወተምህረ ፡ ያዕቆብ ፡ መጽሐፈ ፡ ወዔሳውሰ ፡ ኢተምህረ ፡ እስመ ፡ ብእሲ ፡ ሐቃላዊ ፡ ውእቱ ፡ ወነዓዊ ፡ ወተምህረ ፡ ፀብአ ፡ ወኵሉ ፡ ግብሩ ፡ ድሩክ ።
 
-E os jovens cresceram; e Yaaqob aprendeu a escrita, mas Esaw não aprendeu, pois era homem do campo e caçador, e aprendeu a guerra; e toda a sua obra [era] dura.
+E os jovens cresceram; e Yaaqob aprendeu a escrita, e Esaw, porém, não aprendeu, pois era homem do campo e caçador, e aprendeu a guerra; e toda a sua obra [era] dura.
 
 [Nota J19-N14](#j19-n14)
 
@@ -147,7 +147,7 @@ E disse-lhe: Minha filha, guarda o meu filho Yaaqob, pois ele será em meu lugar
 
 እስመ ፡ አአምር ፡ ከመ ፡ ኪያሁ ፡ የኀሪ ፡ እግዚአብሔር ፡ ሎቱ ፡ ለሕዝብ ፡ ቃውም ፡ እምኵሎሙ ፡ እለ ፡ ዲበ ፡ ገጸ ፡ ምድር ።
 
-Pois sei que a ele Egziabher escolherá para si por povo duradouro[?] dentre todos os que [estão] sobre a face da terra.
+Pois sei que a ele Egziabher escolherá para si por povo protetor[?] dentre todos os que [estão] sobre a face da terra.
 
 [Nota J19-N18](#j19-n18)
 
@@ -163,7 +163,7 @@ E eis que Yeshaq, meu filho, ama Esaw mais do que Yaaqob; e eu vejo que tu amas 
 
 ወስኪ ፡ ዓዲ ፡ አሠንዮ ፡ ላዕሌሁ ፡ ወይኩና ፡ አዕይንቲኪ ፡ ላዕሌሁ ፡ ለፍቁር ። እስመ ፡ ውእቱ ፡ ይከውነነ ፡ ለበረከት ፡ ዲበ ፡ ምድር ፡ እምይእዜ ፡ ወእስከ ፡ ኵሉ ፡ ትውልደ ፡ ዓለም ፡
 
-E acrescenta ainda o fazer-lhe bem, e estejam os teus olhos sobre ele com amor[?], pois ele nos será para bênção sobre a terra, de agora até todas as gerações da eternidade.
+E acrescenta ainda o fazer-lhe bem, e estejam os teus olhos sobre ele, o amado[?], pois ele nos será para bênção sobre a terra, de agora e até todas as gerações da eternidade.
 
 [Nota J19-N20](#j19-n20)
 
@@ -195,7 +195,7 @@ E todas as bênçãos com que Egziabher me abençoou, a mim e à minha descendê
 
 ወበዘርኡ ፡ ይትባረክ ፡ ስምየ ፡ ወስመ ፡ አበዊየ ፡ ሴም ፡ ወኖኅ ፡ ወሄኖክ ፡ ወመላልኤል ፡ ወሄኖስ ፡ ወሴት ፡ ወአዳም ፡
 
-E na sua descendência seja abençoado o meu nome e o nome dos meus pais, Sem, Noh, Henok, Malalel, Henos, Set e Adam.
+E na sua descendência seja abençoado o meu nome e o nome dos meus pais, Sem, e Noh, e Henok, e Malalel, e Henos, e Set, e Adam.
 
 [Nota J19-N24](#j19-n24)
 
@@ -203,7 +203,7 @@ E na sua descendência seja abençoado o meu nome e o nome dos meus pais, Sem, N
 
 ወእሙንቱ ፡ ይኩኑ ፡ ለሣርሮ ፡ ሰማይ ፡ ወለአጽንዖ ፡ ምድር ፡ ወለሐድሶ ፡ ኵሉ ፡ ብርሃናት ፡ ዘዲበ ፡ ምጽናዓት ።
 
-E eles sejam para fundar o céu, para firmar a terra e para renovar todos os luzeiros que [estão] sobre o firmamento.
+E eles sejam para fundar o céu, e para firmar a terra, e para renovar todos os luzeiros que [estão] sobre o firmamento.
 
 [Nota J19-N25](#j19-n25)
 
@@ -211,7 +211,7 @@ E eles sejam para fundar o céu, para firmar a terra e para renovar todos os luz
 
 ወጸውዖ ፡ ለያዕቆብ ፡ በቅድመ ፡ አዕይንቲሃ ፡ ለርብቃ ፡ እሙ ፡ ወሰዐሞ ፡ ወባረኮ ፡ ወይቤ ፡
 
-E chamou Yaaqob diante dos olhos de Rebqa, mãe dele, beijou-o, abençoou-o e disse:
+E chamou Yaaqob diante dos olhos de Rebqa, mãe dele, e beijou-o, e abençoou-o, e disse:
 
 [Nota J19-N26](#j19-n26)
 
@@ -219,7 +219,7 @@ E chamou Yaaqob diante dos olhos de Rebqa, mãe dele, beijou-o, abençoou-o e di
 
 ወልድየ ፡ ያዕቆብ ፡ ፍቁር ፡ ዘአፍቀረት ፡ ነፍስየ ፡ ይባርከ ፡ አምላክ ፡ እመልዕልተ ፡ ምጽናዓት ፡ ወየሀብከ ፡ ኵሎን ፡ በረከታተ ፡ እለ ፡ ባረኮ ፡ ለአዳም ፡ ወሄኖክሃ ፡ ወኖኅሃ ፡ ወሴምሃ ፡ ወኵሎ ፡ ዘመጠነ ፡ ተናገረኒ ። ወኵሎ ፡ ዘመጠነ ፡ ይቤ ፡ የሀበኒ ፡ ያጥግእ ፡ ላዕሌከ ፡ ወላዕለ ፡ ዘርእከ ፡ እስከ ፡ ለዓለም ፡ በከመ ፡ መዋዕለ ፡ ሰማይ ፡ ዲበ ፡ ምድር ፡
 
-Meu filho Yaaqob, amado, a quem a minha alma amou: Amlak te abençoe de cima do firmamento e te dê todas as bênçãos com que abençoou Adam, Henok, Noh e Sem; e tudo o que me falou e tudo o que disse que me daria faça aderir a ti e à tua descendência até sempre, como os dias do céu sobre a terra.
+Meu filho Yaaqob, amado, a quem a minha alma amou: Amlak te abençoe de cima do firmamento e te dê todas as bênçãos com que abençoou Adam, e Henok, e Noh, e Sem; e tudo o que me falou e tudo o que disse que me daria faça aderir a ti e à tua descendência até sempre, como os dias do céu sobre a terra.
 
 [Nota J19-N27](#j19-n27)
 
@@ -227,7 +227,7 @@ Meu filho Yaaqob, amado, a quem a minha alma amou: Amlak te abençoe de cima do 
 
 ወኢይመብሉ ፡ ላዕሌከ ፡ ወላዕለ ፡ ዘርእከ ፡ መናፍስተ ፡ መስቴማ ፡ ከመ ፡ ያርኅቁከ ፡ እምድኅረ ፡ እግዚአብሔር ፡ ዘውእቱ ፡ አምላክከ ፡ እምይእዜ ፡ ወእስከ ፡ ለዓለም ።
 
-E não dominem sobre ti e sobre a tua descendência os espíritos de Mastema, para te afastarem de seguir Egziabher, que é o teu Amlak, de agora até sempre.
+E não dominem sobre ti e sobre a tua descendência os espíritos de Mastema, para te afastarem de seguir Egziabher, que é o teu Amlak, de agora e até sempre.
 
 [Nota J19-N28](#j19-n28)
 
@@ -261,13 +261,13 @@ E Rebqa amou Yaaqob com todo o seu coração e com todo o seu espírito, muito, 
 
 ### J19-N01: Qariyatarbaq
 
-CSCO510 p.105-111/PDF122-128, 19:1. ቀሪያታርባቅ: Qariyatarbaq (Quiriate-Arba), escrito como uma só palavra; ኬብሮን: Kebron (Hebrom). CSCO511 p.109-110/PDF146-147: o latim omite primeiro; Charles achou a data cronologicamente difícil. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Nomes escritos pela regra única do glossário, primeira ordem a e sexta ordem pronunciada e, revista na finalização de 08/12/2026.
+CSCO510 p.105-111/PDF122-128, 19:1. ቀሪያታርባቅ: Qariyatarbaq (Quiriate-Arba), escrito como uma só palavra; ኬብሮን: Kebron (Hebrom). CSCO511 p.109-110/PDF146-147: o latim omite primeiro. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Nomes escritos pela regra única do glossário, primeira ordem a e sexta ordem pronunciada e, revista na finalização de 08/12/2026.
 
 <a id="j19-n02"></a>
 
 ### J19-N02: Sem escolha difícil
 
-CSCO510 p.105-111/PDF122-128, 19:2. Comparado com o apoio CSCO511 p.109-115/PDF146-152: sem diferença de sentido que pedisse ajuste.
+CSCO510 p.105-111/PDF122-128, 19:2. Comparado com o apoio CSCO511 p.109-115/PDF146-152: o latim omite primeiro e tem este onde o ge’ez tem a (terceira semana); Charles (1902) propunha ler segunda, pelo problema cronológico (CSCO511 p.109-110/PDF146-147). Ge’ez e latim concordam em terceira; fica o ge’ez.
 
 <a id="j19-n03"></a>
 
@@ -315,7 +315,7 @@ CSCO510 p.105-111/PDF122-128, 19:9. ንባብ: palavra, fala. O primeiro portugu
 
 ### J19-N10: Batuel gerou-os
 
-CSCO510 p.105-111/PDF122-128, 19:10. ወባቱኤል ፡ ወለዶሙ ፡ ለባቱኤላዊያን: literal e Batuel gerou-os, aos batuelawiyan[?]. CSCO511 p.111-112/PDF148-149: o latim não tem a oração e traz filha de Batuel duas vezes; Berger explica a palavra estranha como duas palavras gregas unidas (de Batuel e filha). O texto fica como está. ርብቃ: Rebqa (Rebeca); ባቱኤል: Batuel (Betuel); ላባ: Laba (Labão); ሜልከ: Melka (Milca), grafia distinta de ሜልካ de 8:5, outra pessoa; ናኮር: Nakor.
+CSCO510 p.105-111/PDF122-128, 19:10. ወባቱኤል ፡ ወለዶሙ ፡ ለባቱኤላዊያን: literal e Batuel gerou-os, aos batuelawiyan[?]. CSCO511 p.111-112/PDF148-149: o latim não tem a oração e traz filha de Batuel duas vezes; Berger explica a palavra estranha como duas palavras gregas unidas (de Batuel e filha). O texto fica como está. Aparato do CSCO510 p.107/PDF124: ወለዶሙ] ወልደሙ 12 44; ለ(ባቱኤላዊያን)] om. 38t; ባቱኤላዊያን] ባኤላዊን 20; አቱኤላዊያን 35; ላባ ፡ ወለርብቃ 58 (gerou-os, Laba e Rebqa); + ወለዳን 35; + ወዳን 39 42 47 48. Nenhum manuscrito traz forma clara. ርብቃ: Rebqa (Rebeca); ባቱኤል: Batuel (Betuel); ላባ: Laba (Labão); ሜልከ: Melka (Milca), grafia distinta de ሜልካ de 8:5, outra pessoa; ናኮር: Nakor.
 
 <a id="j19-n11"></a>
 
@@ -363,19 +363,19 @@ CSCO510 p.105-111/PDF122-128, 19:17. ወለኵሉ ፡ ዘርአ ፡ ሴም ፡ �
 
 ### J19-N18: Povo duradouro
 
-CSCO510 p.105-111/PDF122-128, 19:18. ቃውም: Leslau qāwm p.455/PDF507: protector, patron, defender; os vizinhos qawāmi (stable, permanent) e qəwwum (settled, fixed). A frase repete Dt 7:6, onde Israel é povo de propriedade (LXX περιούσιος). CSCO511 p.113-114/PDF150-151: Charles julgou corrompidas todas as leituras etíopes; o latim tem santo; o manuscrito 9 tem outra forma. Fica duradouro[?], do sentido de qawāmi, para revisão.
+CSCO510 p.105-111/PDF122-128, 19:18. ቃውም: Leslau qāwm p.455/PDF507, col. b: sponsor, patron, defender, protector, (T) leader, president, head, principal. Stable, permanent é sentido de qawāmi, particípio de qoma, e settled, fixed é de qəwwum, outras palavras da mesma página; por isso duradouro foi trocado por protetor. O CSCO511 p.114/PDF151 cita Dillmann para o mesmo sentido: protector, defensor, patronus. A frase repete Dt 7:6, onde Israel é povo de propriedade (LXX περιούσιος). CSCO511 p.113-114/PDF150-151: Charles julgou corrompidas todas as leituras etíopes; o latim tem santo; o manuscrito 9 tem outra forma. Aparato do CSCO510 p.108/PDF125: ቃውም] -መ 44; ቅውም 9; ቀዳሚ 12 21 63; ቀዊመ 17; ይቀውም 20 25; ዘቁም 38t; ዘዕቁም 38c; ወይቃውም 42c; ወይትቃወም 47. Fica protetor[?], para revisão.
 
 <a id="j19-n19"></a>
 
 ### J19-N19: Em justiça
 
-CSCO510 p.105-111/PDF122-128, 19:19. መፍቀሪተ ፡ ጽድቅ ፡ ያዕቆብሃ: literal amante de justiça, Yaaqob. Duas leituras: tu, amante da justiça, [amas] Yaaqob; ou tu amas Yaaqob com justiça. CSCO511 p.114/PDF151: rightly, sem nota. Fica [?].
+CSCO510 p.105-111/PDF122-128, 19:19. መፍቀሪተ ፡ ጽድቅ ፡ ያዕቆብሃ: literal amante de justiça, Yaaqob. Duas leituras: tu, amante da justiça, [amas] Yaaqob; ou tu amas Yaaqob com justiça. CSCO511 p.114/PDF151: rightly, sem nota. Aparato do CSCO510 p.109/PDF126: ጽድቅ] ጽድቀ 12, acusativo, que daria com justiça; ጻድቀ 21; ጻድቅ 35 39 42 44 47 58 63, justo, que daria amas o justo Yaaqob; መፍቀሪተ] መፍቀርተ 17; ያዕቆብሃ] pr. ለ 21 38; -ሃ] om. 35 39c 48 58 63. No texto-base ጽድቅ não tem a desinência do acusativo, o que pesa a favor de amante da justiça; a tradução atual segue a leitura de modo. Leslau mafqari p.164/PDF216, col. b: lover, friend (a forma do texto é feminina). Fica [?].
 
 <a id="j19-n20"></a>
 
 ### J19-N20: Com amor
 
-CSCO510 p.105-111/PDF122-128, 19:20. ወስኪ ፡ ዓዲ ፡ አሠንዮ: acrescenta ainda o fazer bem (Leslau ʾaśannaya p.531/PDF583: do good, treat well). ለፍቁር: com amor[?]; também para o amado ou como amado (Leslau fəqur p.164/PDF216: loved, beloved). CSCO511 p.114/PDF151: lovingly. ትውልደ ፡ ዓለም: gerações da eternidade, como em 4:26; o CSCO511 lê história da terra, porque ዓለም também é mundo.
+CSCO510 p.105-111/PDF122-128, 19:20. ወስኪ ፡ ዓዲ ፡ አሠንዮ: acrescenta ainda o fazer bem (Leslau ʾaśannaya p.531/PDF583: do good, treat well). ላዕሌሁ ፡ ለፍቁር: sobre ele, o amado[?]; também como amado. ፍቁር é particípio, loved, beloved, lover, friend (Leslau fəqur p.164/PDF216, col. b), e não o substantivo fəqr, love, da mesma página. A construção, sufixo seguido de ለ e nome, é a de 18:12 (ወነሥኦ ፡ ለበሐኵ) e de 19:10 (ወለዶሙ ፡ ለባቱኤላዊያን). Aparato do CSCO510 p.109/PDF126: ለፍቁር (ፍቅረ 9; ፍቅር 12 21 38 44)] በፍቅር 17: esses manuscritos trazem o substantivo amor, e o 17 com amor. CSCO511 p.114/PDF151: lovingly, sem nota, como as variantes. ትውልደ ፡ ዓለም: gerações da eternidade, como em 4:26; o CSCO511 lê história da terra, porque ዓለም também é mundo.
 
 <a id="j19-n21"></a>
 
