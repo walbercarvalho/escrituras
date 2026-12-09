@@ -32,7 +32,9 @@ Fora: nova conferência da transcrição (só quando uma dúvida pedir); obter o
 | 6 | Lote 11-15 (A + C) | Claude | 40 min | ~1 h, junto com 6-10 | ~1,4 milhão | Sonnet 5.5 (A), Opus 5.5 (C e conferência) | feita |
 | 7 | Lote 16-20 (A + C) | Claude | 40 min | ~25 min, junto com 21-25 | ~1,3 milhão | Sonnet 5.5 (A), Opus 5.5 (C e conferência) | feita |
 | 8 | Lote 21-25 (A + C) | Claude | 40 min | ~25 min, junto com 16-20 | ~1,5 milhão | Sonnet 5.5 (A), Opus 5.5 (C e conferência) | feita |
-| 9-13 | Lotes 26-30 a 46-50 (26-30 é a próxima; sessão nova recomendada) | Claude | 40 min cada (46-50: 35 min) | | 1,2–1,6 milhão cada | Sonnet 5.5 na releitura, Opus 5.5 nos [?] e na conferência (F50) | próxima: 26-30 |
+| 9 | Lote 26-30 (A + C) | Claude | 40 min | ~40 min, junto com 31-35 | ~1,4 milhão | Sonnet 5.5 (A), Opus 5.5 (C e conferência) | feita |
+| 10 | Lote 31-35 (A + C) | Claude | 40 min | ~40 min, junto com 26-30 | ~1,4 milhão | Sonnet 5.5 (A), Opus 5.5 (C e conferência) | feita |
+| 11-13 | Lotes 36-40 a 46-50 (36-40 é a próxima; sessão nova recomendada) | Claude | 40 min cada (46-50: 35 min) | | 1,2–1,6 milhão cada | Sonnet 5.5 na releitura, Opus 5.5 nos [?] e na conferência (F50) | próxima: 36-40 |
 | 14 | Nomes e Tosaka (D) | os dois | 1 h | | 100–200 mil | Opus 5.5 | pendente |
 | 15 | Revisão independente de amostra | Claude | 40 min | | 100–200 mil | Fable 5.2 | pendente |
 | 16 | Balanço, registro e commit final | Claude | 30 min | | 50–100 mil | Sonnet 5.5 | pendente |
@@ -51,4 +53,5 @@ Sessão nova recomendada nos lotes 21-25 e 36-40, ou antes se a conversa passar 
 - 09/12, termos: a varredura por raiz consonantal achou deriva real entre lotes (ተምዐ, ፈነወ, ሠረወ); a comparação forma por forma só dava ruído. Consultar o glossário pela grafia ge’ez durante a tradução e rodar a varredura ao fim de cada livro (L087).
 - 09/12, lote 1-5: cinco leitores independentes acharam erro de texto em 90 de 163 versículos e 3 erros de transcrição que a releitura de 08/12 não achou; 4 propostas recusadas na conferência (L088).
 - 09/12, lotes 6-15: 21 das 67 marcas [?] fecharam, quase todas postas por verbete não localizado; o leitor achou a raiz certa (L089). 231 trocas, só 2 recusadas.
+- 09/12, lotes 26-35: depois da aplicação, contar_e.py achou dois "e" caídos que os leitores deixaram passar (30:22, 33:16), e cinco títulos de nota ainda tinham a palavra trocada. Abrir cada aviso do contador no ge’ez e conferir os títulos (L092).
 - 09/12, lotes 16-25: ሠረወ escrito com ሤ escapou da varredura de termos (20:4, 24:31, 24:33); em 24:33 a nota dizia ዐ e a imagem mostrou ፀ (gravado). Varredura pela raiz com todas as grafias; nota não dispensa reabrir a imagem (L090). 150 trocas, 2 recusadas.

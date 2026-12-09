@@ -50,9 +50,9 @@ const TAREFAS = [
   lote("6", "Lote 11-15", "11-15", ["5"], {st: "feita", real: 60, realTxt: "~1 h, junto com 6-10", tok: "~1,4 milhão (5 leitores A + 1 C)", mod: "Sonnet 5.5 (A) e Opus 5.5 (C e conferência), feito"}),
   lote("7", "Lote 16-20", "16-20", ["6"], {st: "feita", real: 25, realTxt: "~25 min, junto com 21-25", tok: "~1,3 milhão (5 leitores A + 1 C)", mod: "Sonnet 5.5 (A) e Opus 5.5 (C e conferência), feito"}),
   lote("8", "Lote 21-25", "21-25", ["7"], {st: "feita", real: 25, realTxt: "~25 min, junto com 16-20", tok: "~1,5 milhão (5 leitores A + 1 C)", mod: "Sonnet 5.5 (A) e Opus 5.5 (C e conferência), feito"}),
-  lote("9", "Lote 26-30", "26-30", ["8"], {st: "proxima", sessao: "Sessão nova recomendada: contexto longo; Opus 5.5"}),
-  lote("10", "Lote 31-35", "31-35", ["9"]),
-  lote("11", "Lote 36-40", "36-40", ["10"], {sessao: "Sessão nova recomendada: contexto longo; Opus 5.5"}),
+  lote("9", "Lote 26-30", "26-30", ["8"], {st: "feita", real: 40, realTxt: "~40 min, junto com 31-35", tok: "~1,4 milhão (5 leitores A + 1 C)", mod: "Sonnet 5.5 (A) e Opus 5.5 (C e conferência), feito"}),
+  lote("10", "Lote 31-35", "31-35", ["9"], {st: "feita", real: 40, realTxt: "~40 min, junto com 26-30", tok: "~1,4 milhão (5 leitores A + 1 C)", mod: "Sonnet 5.5 (A) e Opus 5.5 (C e conferência), feito"}),
+  lote("11", "Lote 36-40", "36-40", ["10"], {st: "proxima", sessao: "Sessão nova recomendada: contexto longo; Opus 5.5"}),
   lote("12", "Lote 41-45", "41-45", ["11"]),
   lote("13", "Lote 46-50 (47-50 só [?] e termos)", "46-50", ["12"], {est: 35, estTxt: "35 min"}),
   {n: "14", nome: "Nomes e critério para Tosaka (D): lista e decisões de Walber", curto: "Nomes", quem: "b", st: "pendente", dep: ["13"], est: 60, estTxt: "1 h", tok: "100–200 mil", mod: "Opus 5.5", k: "opus", pq: "Perguntas uma por vez; aplicar as respostas nos 50 capítulos e na tabela da leitura fluida"},
@@ -77,6 +77,7 @@ const MUDANCAS = [
   {data: "09/12/2026", oque: "Escopo da revisão: A, B, C e D", porque: "Walber marcou as quatro opções; a recomendação era A + B", tipo: "Escopo", quem: "Walber", impacto: [{em: "Escopo", txt: "as 244 dúvidas [?] e os nomes entram nesta revisão", sentido: ""}, {em: "Tempo", txt: "cerca de 10 lotes em vez de uma releitura só", sentido: "pior"}]},
 ];
 const LICOES = [
+  {fase: "Lotes 26-35", data: "09/12", titulo: "O contador de e achou o que o leitor deixou passar", texto: "Depois da aplicação, contar_e.py achou dois e caídos (30:22 ወእመሰ, 33:16 primeiro membro de lista); cinco títulos de nota ainda tinham a palavra trocada.", mudou: "Depois de aplicar, abrir cada aviso do contador no ge’ez e procurar nos títulos as palavras que saíram (L092)."},
   {fase: "Lotes 16-25", data: "09/12", titulo: "Termo escrito com outra ordem da letra escapa da varredura", texto: "ሠረወ escrito ይሤሮ ficou arrancar em 20:4, 24:31 e 24:33; em 24:33 a nota dizia ዐ, e a imagem mostrou ፀ (gravado).", mudou: "Varredura pela raiz com todas as grafias da letra; nota de transcrição não dispensa reabrir a imagem (L090)."},
   {fase: "Lotes 6-15", data: "09/12", titulo: "Marca [?] por verbete não achado fecha quando se acha a raiz", texto: "21 das 67 marcas de 6-15 fecharam; quase todas diziam verbete não localizado. O leitor achou a raiz certa (ወ de wafaṭa, ś de śarrawa, mabbala). 137 + 94 trocas; só 2 recusadas.", mudou: "Antes de pôr [?] por falta de verbete, procurar a raiz sem afixos e com as letras fracas dentro dela (L089)."},
   {fase: "Lote 1-5", data: "09/12", titulo: "Leitor independente achou erro em 90 de 163 versículos", texto: "Cinco leitores com roteiro comum e imagens das fontes acharam palavra caída, forma verbal trocada e 3 erros de transcrição que a releitura de 08/12 não achou. 4 propostas recusadas na conferência.", mudou: "A releitura completa continua nos lotes seguintes; cada proposta só entra depois de conferida contra o ge’ez (L088)."},
