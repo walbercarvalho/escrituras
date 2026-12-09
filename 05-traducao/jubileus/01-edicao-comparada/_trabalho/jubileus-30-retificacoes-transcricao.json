@@ -1,0 +1,20 @@
+[
+  {
+    "unidade": "30:4",
+    "recebido": "እኅቶሙ ።",
+    "trabalho": "እኅቶሙ ፡",
+    "fonte": "CSCO510 p.164/PDF181, linha 6, ampliação a 6x",
+    "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 27-31 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "30:10",
+    "recebido": "ለአርኵሶቱ ።",
+    "trabalho": "ለአርኵሶቱ ፡",
+    "fonte": "CSCO510 p.165/PDF182, linha 11, ampliação a 6x",
+    "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 27-31 contra o impresso, antes da tradução"
+  }
+]

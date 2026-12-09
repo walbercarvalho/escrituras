@@ -1,0 +1,34 @@
+{
+  "data": "08/12/2026",
+  "pedido": "Sim, 27 a 31 (F42). Conferência integral antes da tradução, pela seção Correção de transcrição recebida do AGENTS.md (F37).",
+  "paginas": "CSCO510 p.149-175/PDF166-192",
+  "unidades": {
+    "27": 27,
+    "28": 30,
+    "29": 20,
+    "30": 26,
+    "31": 32
+  },
+  "falhas": 13,
+  "versiculos_corrigidos": 13,
+  "palavras_puladas": [
+    "27:14"
+  ],
+  "pontuacao": [
+    "27:7",
+    "30:4",
+    "30:10"
+  ],
+  "linha_sem_numero": "31:30: a transcrição recebida traz a segunda metade do versículo (ወሖረት ፡ ርብቃ ... ወበጽሑ ፡ ውስተ ፡ ቤቴል ።) numa linha da tabela sem número; no impresso o trecho vem em texto corrido depois de ያዕቆብ ፡ ወልድኪ ። (PDF191), dentro de 31:30. O trecho foi unido a 31:30 já na cópia para 01-fontes (origem-27-31.json); nenhuma palavra muda.",
+  "mantido_recebido_com_nota": [
+    "27:3 ዘመጠነ: a faixa sugeria ን; comparado com o ነ de ነገሮ (PDF166, linha 1) e com o aparato, é ነ, como na transcrição.",
+    "28:17 termina em ወልደ ፡ sem ።, e 28:24 tem ወወለደት ። ወልደ ። ወጸውዐት: pontuação incomum, igual no impresso (PDF174 e PDF175).",
+    "29:7 e 29:10: ኦ e አ quase não se distinguem nesta fonte; os dois casos foram decididos pelo aparato e ficam como recebidos.",
+    "31:2 ወኀብኦ e 31:14 ዘርኦሙ: ampliados 12x, com a cauda de ኦ; lemas do aparato iguais. Sem troca.",
+    "31:23 ወተኆለቆ e as formas com ኆ/ኈ: a fonte não separa as duas letras. Fica a forma recebida.",
+    "31:27 ሖር, ወትሖር e 31:30 ሖሪ, ወሖረት: sem o traço de ሑ, iguais ao recebido."
+  ],
+  "colchetes_do_editor": [
+    "Não há trechos entre colchetes do editor nos capítulos 27 a 31."
+  ]
+}

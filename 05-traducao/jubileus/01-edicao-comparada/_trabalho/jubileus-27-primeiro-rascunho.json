@@ -1,0 +1,143 @@
+{
+  "capitulo": 27,
+  "data": "08/12/2026",
+  "estado": "primeiro rascunho",
+  "limite": "Primeiro português, escrito do ge’ez de trabalho antes de abrir o apoio CSCO511 destes capítulos. Preservado sem correção; o texto final está em dados.json.",
+  "registros": [
+    {
+      "unidade": "27:1",
+      "geez": "ወተናገራ ፡ ለርብቃ ፡ በሕልም ፡ ነገሮ ፡ ለዔሳው ፡ ወልዳ ፡ ዘይልህቅ ። ወፈኒዋ ፡ ርብቃ ፡ ጸውዐት ፡ ያዕቆብሃ ፡ ወልዳ ፡ ዘይንእስ ፡ ወትቤሎ ፡",
+      "portugues": "E falou-lhe[?], a Rebqa, em sonho, a palavra de Esaw, seu filho mais velho; e, tendo enviado [alguém], Rebqa chamou Yaaqob, seu filho mais novo, e disse-lhe:"
+    },
+    {
+      "unidade": "27:2",
+      "geez": "ናሁ ፡ ዔሳው ፡ እኁከ ፡ ይትቄየመከ ፡ ከመ ፡ ይቅትልከ ።",
+      "portugues": "Eis que Esaw, teu irmão, guarda rancor contra ti para te matar."
+    },
+    {
+      "unidade": "27:3",
+      "geez": "ወይእዜኒ ፡ ወልድየ ፡ ስማዕ ፡ ቃልየ ፡ ተንሥእ ፡ ወጕየይ ፡ ኀበ ፡ ላባ ፡ እኁየ ፡ ከራንሃ ፡ ወንበር ፡ ምስሌሁ ፡ ኀዳጠ ፡ መዋዕለ ፡ እስከ ፡ ይትመየጥ ፡ መዐተ ፡ እኁከ ፡ ወየኀድግ ፡ መዐቶ ፡ እምኔከ ፡ ወይረስዕ ፡ ኵሎ ፡ ዘመጠነ ፡ ረሰይኮ ፡ ወፈኒውየ ፡ እትቄበለከ ፡ እምህየ ።",
+      "portugues": "E agora, meu filho, ouve a minha voz: levanta-te e foge para junto de Laba, meu irmão, a Karan, e habita com ele poucos dias, até que se desvie a ira do teu irmão e ele deixe a sua ira [longe] de ti e esqueça tudo quanto lhe fizeste; e, tendo enviado [alguém], eu te receberei de lá."
+    },
+    {
+      "unidade": "27:4",
+      "geez": "ወይቤ ፡ ያዕቆብ ፡ ኢይፈርህ ፡ እመ ፡ ፈቀደ ፡ ይቅትለኒ ፡ እቀትሎ ፡",
+      "portugues": "E Yaaqob disse: Não temo; se ele quiser matar-me, eu o matarei."
+    },
+    {
+      "unidade": "27:5",
+      "geez": "ወትቤሎ ፡ ከመ ፡ ኢይምክን ፡ እምክልኤቱ ፡ ውሉድየ ፡ በአሐቲ ፡ ዕለት ።",
+      "portugues": "E ela disse-lhe: [É] para que eu não fique privada dos meus dois filhos num só dia."
+    },
+    {
+      "unidade": "27:6",
+      "geez": "ወይቤላ ፡ ያዕቆብ ፡ ለርብቃ ፡ እሙ ፡ ናሁ ፡ ታአምሪ ፡ ከመ ፡ ረስአ ፡ አቡየ ፡ ወእሬኢ ፡ እስመ ፡ ከብዳ ፡ አዕይንቲሁ ፡ ወእመኒ ፡ ኀደግዎ ፡ እኩይ ፡ ውእቱ ፡ በቅድመ ፡ አዕይንቲሁ ፡ እስመ ፡ አኀድጎ ፡ ወአሐውር ፡ እምኔክሙ ። ወይትመዓዕ ፡ አቡየ ፡ ወይረግመኒ ፡ ኢየሐውር ፡ ወእመ ፡ ፈነወኒ ፡ ባሕቱ ፡ አሐውር ፡ አሜሃ ።",
+      "portugues": "E Yaaqob disse a Rebqa, sua mãe: Eis que sabes que o meu pai envelheceu[?], e vejo que os seus olhos se tornaram pesados; e se eu o deixar[?], [isso] é mau diante dos seus olhos, porque o deixo e vou de junto de vós; e o meu pai se irará e me amaldiçoará. Não irei; mas se ele me enviar, então irei."
+    },
+    {
+      "unidade": "27:7",
+      "geez": "ወትቤሎ ፡ ርብቃ ፡ ለያዕቆብ ፡ አነ ፡ እበውእ ፡ ወእነግሮ ፡ ወይፌንወከ ፡",
+      "portugues": "E Rebqa disse a Yaaqob: Eu entrarei e lhe direi, e ele te enviará."
+    },
+    {
+      "unidade": "27:8",
+      "geez": "ወቦአት ፡ ርብቃ ፡ ወትቤሎ ፡ ለይስሐቅ ፡ ግእዝኩ ፡ ሕይወትየ ፡ እምክልኤሆን ፡ አዋልደ ፡ ኬጥ ፡ እለ ፡ ነሥአ ፡ ዔሳው ፡ ሎቱ ፡ አንስትያ ። ወእመ ፡ ነሥአ ፡ ሎቱ ፡ ያዕቆብ ፡ ብእሲተ ፡ እምውስተ ፡ አዋልደ ፡ ምድር ፡ እለ ፡ ከመ ፡ እለ ፡ ለምንት ፡ ሊተ ፡ እንከ ፡ አሐዩ ፡ እስመ ፡ እኩያት ፡ አዋልደ ፡ ምድረ ፡ ከናአን ።",
+      "portugues": "E Rebqa entrou e disse a Yeshaq: Aborreci[?] a minha vida por causa das duas filhas de Ket que Esaw tomou para si [como] mulheres; e se Yaaqob tomar para si mulher dentre as filhas da terra que [são] como estas, para que mais eu viveria? Pois as filhas da terra de Kanaan [são] más."
+    },
+    {
+      "unidade": "27:9",
+      "geez": "ወጸውዐ ፡ ይስሐቅ ፡ ያዕቆብሃ ፡ ወልዶ ፡ ወባረኮ ፡ ወገሠጾ ፡ ወይቤሎ ፡",
+      "portugues": "E Yeshaq chamou Yaaqob, seu filho, e abençoou-o, e instruiu-o, e disse-lhe:"
+    },
+    {
+      "unidade": "27:10",
+      "geez": "ኢትንሣእ ፡ ለከ ፡ ብእሲተ ፡ እምኵሉ ፡ አዋልደ ፡ ከናአን ፡ ተንሥእ ፡ ሖር ፡ መስጴጦምያ ፡ ቤቶ ፡ ለባቱኤል ፡ አቡሃ ፡ ለእምከ ፡ ወንሣእ ፡ ለከ ፡ እምህየ ፡ ብእሲተ ፡ እምአዋልደ ፡ ላባ ፡ እኁሃ ፡ ለእምከ ።",
+      "portugues": "Não tomes para ti mulher dentre todas as filhas de Kanaan. Levanta-te, vai à Mesopotamia, à casa de Batuel, pai da tua mãe, e toma para ti de lá mulher dentre as filhas de Laba, irmão da tua mãe."
+    },
+    {
+      "unidade": "27:11",
+      "geez": "ወአምላከ ፡ ሰዳይ ፡ ይባርከ ፡ ያልህቀ ፡ ወያብዝኅከ ፡ ወኩን ፡ መክብበ ፡ አሕዛብ ፡ ወየሀብከ ፡ በረከታቲሁ ፡ ለአቡየ ፡ አብርሃም ፡ ለከ ፡ ወለዘርእከ ፡ እምድኅሬከ ፡ ከመ ፡ ትረስ ፡ ምድረ ፡ ፍልሰትከ ፡ ወኵላ ፡ ምድረ ፡ እንተ ፡ ወሀቦ ፡ እግዚአብሔር ፡ ለአብርሃም ፡ ሖር ፡ ወልድየ ፡ በሰላም ።",
+      "portugues": "E o Amlak Saday te abençoe, e te faça crescer[?] e te multiplique; e sê uma assembleia de nações; e te dê as bênçãos de meu pai Abreham, a ti e à tua descendência depois de ti, para que herdes a terra da tua peregrinação e toda a terra que Egziabher deu a Abreham. Vai, meu filho, em paz."
+    },
+    {
+      "unidade": "27:12",
+      "geez": "ወፈነዎ ፡ ይስሐቅ ፡ ለያዕቆብ ፡ ወሖረ ፡ መስጴጦምያ ፡ ኀበ ፡ ላባ ፡ ኀበ ፡ ወልደ ፡ ባቱኤል ፡ ሶርያዊ ፡ እኁሃ ፡ ለርብቃ ፡ እሙ ፡ ለያዕቆብ ።",
+      "portugues": "E Yeshaq enviou Yaaqob, e ele foi à Mesopotamia, para junto de Laba, junto ao filho de Batuel, o Soryawi, irmão de Rebqa, mãe de Yaaqob."
+    },
+    {
+      "unidade": "27:13",
+      "geez": "ወኮነ ፡ እምድኅረ ፡ ተንሥአ ፡ ያዕቆብ ፡ ለሐዊረ ፡ መስጴጦምያ ፡ ወሐዘነ ፡ መንፈሳ ፡ ለርብቃ ፡ ድኅረ ፡ ወልዳ ፡ ወትበኪ ።",
+      "portugues": "E aconteceu, depois que Yaaqob se levantou para ir à Mesopotamia, que o espírito de Rebqa se entristeceu atrás do seu filho, e ela chorava."
+    },
+    {
+      "unidade": "27:14",
+      "geez": "ወይቤላ ፡ ይስሐቅ ፡ ለርብቃ ፡ እኅትየ ፡ ኢትብኪዪ ፡ በእንተ ፡ ያዕቆብ ፡ ወልድየ ፡ እስመ ፡ በሰላም ፡ የሐውር ፡ ወበሰላም ፡ ይትመየጥ ፡",
+      "portugues": "E Yeshaq disse a Rebqa: Minha irmã, não chores por causa de Yaaqob, meu filho, pois em paz vai e em paz voltará."
+    },
+    {
+      "unidade": "27:15",
+      "geez": "አምላክ ፡ ልዑል ፡ የዐቅቦ ፡ እምኵሉ ፡ እኩይ ፡ ወይሄሉ ፡ ምስሌሁ ። እስመ ፡ ኢየኀድጎ ፡ ኵሎ ፡ መዋዕሊሁ ፡",
+      "portugues": "O Amlak Altíssimo o guardará de todo mal e estará com ele, pois não o deixará todos os seus dias."
+    },
+    {
+      "unidade": "27:16",
+      "geez": "እስመ ፡ እጤይቅ ፡ ከመ ፡ ይሤራሕ ፡ ፍናዊሁ ፡ በኵሉ ፡ ኀበ ፡ ሖረ ፡ እስከ ፡ አመ ፡ ይገብእ ፡ በሰላም ፡ ኀቤነ ፡ ወንሬእዮ ፡ በሰላም ።",
+      "portugues": "Pois sei com certeza que os seus caminhos serão prósperos em tudo aonde for, até que volte em paz para junto de nós e o vejamos em paz."
+    },
+    {
+      "unidade": "27:17",
+      "geez": "ኢትፍርሂ ፡ በእንቲአሁ ፡ እኅትየ ፡ እስመ ፡ ራትዕ ፡ በፍኖቱ ፡ ውእቱ ፡ ወፍጹም ፡ ውእቱ ፡ ብእሲ ፡ ምእመን ፡ ውእቱ ፡ ወኢይትገደፍ ፡ ኢትብክዪ ።",
+      "portugues": "Não temas por ele, minha irmã, pois ele [é] reto no seu caminho, e ele [é] perfeito; ele [é] homem fiel e não será abandonado. Não chores."
+    },
+    {
+      "unidade": "27:18",
+      "geez": "ወይናዝዛ ፡ ይስሐቅ ፡ ለርብቃ ፡ በእንተ ፡ ያዕቆብ ፡ ወልዳ ፡ ወባረኮ ።",
+      "portugues": "E Yeshaq consolava Rebqa por causa de Yaaqob, seu filho, e abençoou-o."
+    },
+    {
+      "unidade": "27:19",
+      "geez": "ወወፅአ ፡ ያዕቆብ ፡ እምዐዘቅተ ፡ መሐላ ፡ ከመ ፡ ይሖር ፡ ካራንሃ ፡ በዓመት ፡ ቀዳሚ ፡ ዘሱባዔ ፡ ካልእ ፡ ዘአርብዓ ፡ ወአርባዕቱ ፡ ኢዮቤሌዉ ፡ ወበጽሐ ፡ ወስተ ፡ ሉዛ ፡ እንተ ፡ ውስተ ፡ ደብር ፡ እንተ ፡ ይእቲ ፡ ቤቴል ፡ በሠርቀ ፡ ወርኅ ፡ ዘቀዳሚ ፡ ዘዝ ፡ ሱባዔ ፡ ወበጽሐ ፡ መካነ ፡ መሲዮ ፡ ወተግሕሠ ፡ እምፍኖተ ፡ ዐረቢሃ ፡ ለመንገድ ፡ በዛቲ ፡ ሌሊት ፡ ወኖመ ፡ ህየ ፡ እስመ ፡ ዐረበ ፡ ፀሐይ ።",
+      "portugues": "E Yaaqob saiu do Poço do Juramento para ir a Karan, no primeiro ano da segunda semana do quadragésimo quarto jubileu; e chegou a Luza, que [está] no monte, que é Betel, no início do primeiro mês[?] desta semana; e chegou ao lugar ao entardecer, e desviou-se do caminho para o ocidente da estrada, nesta noite, e dormiu ali, porque o sol se pusera."
+    },
+    {
+      "unidade": "27:20",
+      "geez": "ወነሥአ ፡ እምአእባነ ፡ ውእቱ ፡ መካን ፡ ወአንበሮ ፡ ታሕተ ፡ ውእቱ ፡ ዕፅ ፡ ወውእቱ ፡ ባሕቲቱ ፡ የሐውር ። ወኖመ ፡",
+      "portugues": "E tomou [uma] das pedras daquele lugar e pô-la debaixo daquela árvore; e ele ia sozinho. E dormiu."
+    },
+    {
+      "unidade": "27:21",
+      "geez": "ወሐለመ ፡ በይእቲ ፡ ሌሊት ፡ ወናሁ ፡ መዓርግ ፡ ትክልት ፡ ውስተ ፡ ምድር ፡ ወርእሳ ፡ ትለክፍ ፡ ውስተ ፡ ሰማይ ። ወናሁ ፡ መላእክተ ፡ እግዚአብሔር ፡ የዐርጉ ፡ ወይወርዱ ፡ ባቲ ፡ ወናሁ ፡ እግዚአብሔር ፡ ይቀውም ፡ ውስቴታ ።",
+      "portugues": "E sonhou naquela noite; e eis uma escada fincada na terra, e a sua cabeça tocava no céu; e eis os anjos de Egziabher subiam e desciam por ela; e eis que Egziabher estava de pé sobre ela."
+    },
+    {
+      "unidade": "27:22",
+      "geez": "ወተናገረ ፡ ምስለ ፡ ያዕቆብ ፡ ወይቤ ፡ አነ ፡ ውእቱ ፡ አምላከ ፡ አብርሃም ፡ አቡከ ፡ ወአምላከ ፡ ይስሐቅ ፡ ምድር ፡ እንተ ፡ ዲቤሃ ፡ ትነውም ፡ አንተ ፡ ለከ ፡ እሁባ ፡ ወለዘርእከ ፡ እምድኅሬከ ።",
+      "portugues": "E falou com Yaaqob e disse: Eu sou o Amlak de Abreham, teu pai, e o Amlak de Yeshaq. A terra sobre a qual tu dormes, a ti a darei, e à tua descendência depois de ti."
+    },
+    {
+      "unidade": "27:23",
+      "geez": "ወይከውን ፡ ዘርእከ ፡ ከመ ፡ ኆጻ ፡ ምድር ፡ ወትበዝኅ ፡ ውስተ ፡ ባሕር ፡ ወጽባሕ ፡ ወሰሜን ፡ ወደቡብ ። ወይትባረኩ ፡ ብከ ፡ ኵሎሙ ፡ በሓውርተ ፡ አሕዛብ ፡ ወበዘርእከ ፡",
+      "portugues": "E a tua descendência será como a areia da terra, e se multiplicará para o mar, o oriente, o norte e o sul; e serão abençoadas em ti todas as regiões das nações, e na tua descendência."
+    },
+    {
+      "unidade": "27:24",
+      "geez": "ወነየ ፡ አነ ፡ እሄሉ ፡ ምስሌከ ፡ ወአዐቅበከ ፡ በኵለሄ ፡ ወእደ ፡ ሖርከ ፡ ወአገብአከ ፡ ውስተ ፡ ዛምድር ፡ በሰላም ፡ እስመ ፡ ኢየኀድገከ ፡ እስከ ፡ ሶበ ፡ እገብር ፡ ኵሎ ፡ ዘእቤለከ ።",
+      "portugues": "E eis[?] que eu estarei contigo e te guardarei em toda parte por onde[?] fores, e te farei voltar a esta terra em paz; pois não te deixarei até que eu faça tudo o que te disse."
+    },
+    {
+      "unidade": "27:25",
+      "geez": "ወኖመ ፡ ያዕቆብ ፡ ንዋመ ፡ ወይቤ ፡ አማን ፡ ቤቱ ፡ ለእግዚአብሔር ፡ ዝመካን ፡ ወአነ ፡ ኢያእመርኩ ፡ ወፈርሀ ፡ ወይቤ ፡ ግሩም ፡ ዝንቱ ፡ መካን ፡ ዘኢኮነ ፡ ምንተኒ ፡ ዘእንበለ ፡ ቤተ ፡ እግዚአብሔር ፡ ወዛቲ ፡ አንቀጸ ፡ ሰማይ ።",
+      "portugues": "E Yaaqob dormiu[?] o sono, e disse: Verdadeiramente este lugar [é] casa de Egziabher, e eu não sabia. E temeu e disse: Temível [é] este lugar, que não é nada senão a casa de Egziabher, e esta [é] a porta do céu."
+    },
+    {
+      "unidade": "27:26",
+      "geez": "ወገዪሶ ፡ ያዕቆብ ፡ ነግሀ ፡ ነሥአ ፡ እብነ ፡ ዘአንበረ ፡ ዲበ ፡ ርእሱ ፡ ወአቀሞ ፡ ሐውልተ ፡ ለትእምርት ፡ ወከዐወ ፡ ቅብአ ፡ ዲበ ፡ ርእሱ ፡ ወሰመየ ፡ ስሞ ፡ ለውእቱ ፡ መካን ፡ ቤቴል ፡ ወቀዲሙሰ ፡ ባሕቱ ፡ ሉዛ ፡ ስመ ፡ ብሔሩ ።",
+      "portugues": "E Yaaqob, tendo madrugado de manhã, tomou a pedra que pusera sobre a sua cabeça e ergueu-a [como] coluna para sinal, e derramou óleo sobre a sua cabeça; e chamou o nome daquele lugar Betel; mas antes o nome da região [era] Luza."
+    },
+    {
+      "unidade": "27:27",
+      "geez": "ወጸለየ ፡ ያዕቆብ ፡ ጸሎተ ፡ ለእግዚአብሔር ፡ እንዘ ፡ ይብል ፡ እመ ፡ ሀሎ ፡ እግዚአብሔር ፡ ምስሌየ ፡ ወዐቀበኒ ፡ በዛቲ ፡ ፍኖት ፡ እንተ ፡ ባቲ ፡ አሐውር ፡ አነ ፡ ወወሀበኒ ፡ ኅብስተ ፡ እብላዕ ፡ ወልብሰ ፡ እልበስ ፡ ወእትመየጥ ፡ ቤተ ፡ አቡየ ፡ በሰላም ፡ ወይከውነኒ ፡ እግዚአብሔር ፡ አምላክ ። ወዝኒ ፡ እብን ፡ ዘአቀምኩ ፡ ሐውልተ ፡ ለትእምርት ፡ በዝ ፡ መካን ፡ ይኩን ፡ ቤተ ፡ እግዚአብሔር ፡ ወኵሎ ፡ ዘወሀብከኒ ፡ አዐሥሮ ፡ ለከ ፡ አምላኪየ ።",
+      "portugues": "E Yaaqob fez um voto a Egziabher, dizendo: Se Egziabher estiver comigo e me guardar neste caminho em que eu vou, e me der pão para comer e roupa para vestir, e eu voltar à casa de meu pai em paz, e Egziabher me for Amlak, também esta pedra que ergui [como] coluna para sinal neste lugar seja casa de Egziabher; e de tudo o que me deres eu te darei o dízimo, meu Amlak."
+    }
+  ]
+}

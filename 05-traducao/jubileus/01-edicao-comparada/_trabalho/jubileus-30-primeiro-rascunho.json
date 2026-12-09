@@ -1,0 +1,138 @@
+{
+  "capitulo": 30,
+  "data": "08/12/2026",
+  "estado": "primeiro rascunho",
+  "limite": "Primeiro português, escrito do ge’ez de trabalho antes de abrir o apoio CSCO511 destes capítulos. Preservado sem correção; o texto final está em dados.json.",
+  "registros": [
+    {
+      "unidade": "30:1",
+      "geez": "ወበቀዳሚ ፡ ዓመት ፡ ዘሱባዔ ፡ ሳድስ ፡ ዐርገ ፡ ሳሌምሃ ፡ ዘመንገለ ፡ ጽባሒሁ ፡ ለሰዊማ ፡ በሰላም ፡ በራብዕ ፡ ወርኅ ።",
+      "portugues": "E no primeiro ano da sexta semana subiu a Salem, que [está] para o lado do oriente de Sawima, em paz, no quarto mês."
+    },
+    {
+      "unidade": "30:2",
+      "geez": "ወበህየ ፡ መሠጥዋ ፡ ለዲና ፡ ለወለተ ፡ ያዕቆብ ፡ ውስተ ፡ ቤተ ፡ ሴኬም ፡ ወልደ ፡ ኤሞር ፡ ኤዋዊ ፡ መኰንነ ፡ ምድር ፡ ወሰከበ ፡ ምስሌሃ ፡ ወአርኰሳ ። ወይእቲሰ ፡ ንስቲት ፡ ወለተ ፡ ዐሠርቱ ፡ ወክልኤቱ ፡ ዓመት ።",
+      "portugues": "E ali arrebataram Dina, filha de Yaaqob, para a casa de Sekem, filho de Emor, o Ewawi, governante da terra; e ele deitou-se com ela e tornou-a impura; e ela [era] pequena, filha de doze anos."
+    },
+    {
+      "unidade": "30:3",
+      "geez": "ወአስተብቍዐ ፡ እምኀበ ፡ አቡሃ ፡ ትትወሀብ ፡ ሎቱ ፡ ብእሲተ ፡ ወእምኀበ ፡ አኃዊሃ ፡ ብእሲተ ፡ ሎቱ ። ወተምዕዐ ፡ ያዕቆብ ፡ ወውሉዱ ፡ በእንተ ፡ ዕደወ ፡ ሰቂማ ፡ እስመ ፡ አርኰስዋ ፡ ለዲና ፡ እኅቶሙ ፡ ወተናገሩ ፡ ምስሌሆሙ ፡ በእከይ ፡ ወሐብለይዎሙ ፡ ወአስፈጥዎሙ ።",
+      "portugues": "E ele rogou ao pai dela que lhe fosse dada [por] mulher, e aos irmãos dela, [por] mulher para ele. E Yaaqob e os seus filhos iraram-se por causa dos homens de Saqima, pois tornaram impura Dina, irmã deles; e falaram com eles com maldade, e enganaram-nos e seduziram-nos."
+    },
+    {
+      "unidade": "30:4",
+      "geez": "ወቦኡ ፡ ስምዖን ፡ ወሌዊ ፡ ሰዊማሃ ፡ ግብተ ፡ ወገብሩ ፡ ኵነኔ ፡ ላዕለ ፡ ኵሎሙ ፡ ዕደወ ፡ ሰቂሞን ፡ ወቀተሉ ፡ ኵሎ ፡ ብእሴ ፡ ዘረከቡ ፡ ውስቴታ ፡ ወኢያትረፉ ፡ ውስቴታ ፡ ወኢአሐደ ፡ ኵሎ ፡ ቀተሉ ፡ በጻዕር ፡ እስመ ፡ ገመኑ ፡ ዲናሃ ፡ እኅቶሙ ፡",
+      "portugues": "E Semon e Lewi entraram em Sawima de súbito e fizeram julgamento sobre todos os homens de Saqimon; e mataram todo homem que acharam nela, e não deixaram nela nem um: a todos mataram com tormento, pois contaminaram Dina, irmã deles."
+    },
+    {
+      "unidade": "30:5",
+      "geez": "ወከመዝ ፡ እንከ ፡ ኢይትገበር ፡ እምይእዜ ፡ ለአርኵሶ ፡ ወለተ ፡ እስራኤል ፡ እስመ ፡ በሰማይ ፡ ተሠርዐ ፡ ላዕሌሆሙ ፡ ኵነኔ ፡ ከመ ፡ ያጥፍእዎሙ ፡ በሰይፍ ፡ ለኵሎሙ ፡ ዕደወ ፡ ሰቂማ ፡ እስመ ፡ ገብሩ ፡ ኀፍረተ ፡ ውስተ ፡ እስራኤለ ፡",
+      "portugues": "E assim não se faça mais, desde agora, tornar impura uma filha de Esrael; pois no céu foi ordenado julgamento contra eles, que exterminassem pela espada todos os homens de Saqima, pois fizeram vergonha em Esrael."
+    },
+    {
+      "unidade": "30:6",
+      "geez": "ወመጠዎሙ ፡ እግዚአብሔር ፡ ውስተ ፡ እደ ፡ ውሉደ ፡ ያዕቆብ ፡ ከመ ፡ ይሠርውዎሙ ፡ በሰይፍ ፡ ወከመ ፡ ይግበሩ ፡ ላዕሌሆሙ ፡ ኵነኔ ። ወከመ ፡ ኢይኩን ፡ እንከ ፡ ከመዝ ፡ በውስተ ፡ እስራኤል ፡ ለአርኵሶ ፡ ድንግል ፡ እስራኤላዊት ።",
+      "portugues": "E Egziabher entregou-os na mão dos filhos de Yaaqob, para que os arrancassem pela espada e para que fizessem julgamento sobre eles, e para que não haja mais assim em Esrael tornar impura uma virgem esraelita."
+    },
+    {
+      "unidade": "30:7",
+      "geez": "ወብእሲ ፡ እመቦ ፡ ዘፈቀደ ፡ በውስተ ፡ እስራኤል ፡ የሀብ ፡ ወለቶ ፡ ወእመኒ ፡ እኅቶ ፡ ለኵሉ ፡ ብእሲ ፡ ዘእምዘርአ ፡ አሕዛብ ፡ ሞተ ፡ ይሙት ፡ ወበእብን ፡ ይውግርዎ ፡ እስመ ፡ ገብረ ፡ ኀፍረተ ፡ በውስተ ፡ እስራኤል ። ወለብእሲትሂ ፡ ያውዕይዋ ፡ በእሳት ፡ እስመ ፡ አርኰሰት ፡ ስመ ፡ ቤተ ፡ አቡሃ ፡ ወትሠረው ፡ እምእስራኤል ።",
+      "portugues": "E se há em Esrael homem que quis dar a sua filha ou a sua irmã a qualquer homem que [seja] da descendência das nações, morra de morte, e o apedrejem com pedra, pois fez vergonha em Esrael; e a mulher também a queimem com fogo, pois tornou impuro o nome da casa de seu pai, e seja arrancada de Esrael."
+    },
+    {
+      "unidade": "30:8",
+      "geez": "ወኢይትረከብ ፡ ዘማ ፡ ወርኩስ ፡ በውስተ ፡ እስራኤል ፡ ኵሎ ፡ መዋዕለ ፡ ትውልደ ፡ ምድር ፡ እስመ ፡ ቅዱስ ፡ እስራኤል ፡ ለእግዚአብሔር ። ወኵሉ ፡ ሰብእ ፡ ዘአርኰሰ ፡ ሞተ ፡ ለይሙት ፡ ወበእብን ፡ ይውግርዎ ፡",
+      "portugues": "E não se ache prostituição e impureza em Esrael todos os dias das gerações da terra, pois Esrael [é] santo para Egziabher. E todo ser humano que tornou impuro, morra de morte, e o apedrejem com pedra."
+    },
+    {
+      "unidade": "30:9",
+      "geez": "እስመ ፡ ከመዝ ፡ ተሠርዐ ፡ ወተጽሕፈ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ፡ በእንተ ፡ ኵሉ ፡ ዘርአ ፡ እስራኤል ፡ ዘያረኵስ ፡ ሞተ ፡ ለይሙት ፡ ወበእብን ፡ ይውግርዎ ።",
+      "portugues": "Pois assim foi ordenado e escrito nas tábuas do céu a respeito de toda a descendência de Esrael que torna impuro: morra de morte, e o apedrejem com pedra."
+    },
+    {
+      "unidade": "30:10",
+      "geez": "ወአልቦ ፡ ለዝ ፡ ሕግ ፡ ዐቅመ ፡ መዋዕል ፡ ወአልቦ ፡ ኅድገተ ፡ ወኵሎ ፡ ስርየተ ፡ ዘእንበለ ፡ ዳእሙ ፡ ይሠረው ፡ ብእሲ ፡ ዘአርኰሰ ፡ ወለቶ ፡ በማእከለ ፡ ኵሉ ፡ እስራኤል ፡ እስመ ፡ እምውስተ ፡ ዘርኡ ፡ ወሀቦ ፡ ለሞሎክ ፡ ወአበሰ ፡ ለአርኵሶቱ ፡",
+      "portugues": "E não há para esta lei limite de dias, e não há remissão nem perdão algum, senão que seja arrancado do meio de todo Esrael o homem que tornou impura a sua filha, pois da sua descendência deu a Molok e transgrediu, para torná-la impura."
+    },
+    {
+      "unidade": "30:11",
+      "geez": "ወአንተኒ ፡ ሙሴ ፡ አዝዞሙ ፡ ለደቂቀ ፡ እስራኤል ፡ ወአስምዕ ፡ ላዕሌሆሙ ፡ ከመ ፡ ኢየሀቡ ፡ እምነ ፡ አዋልዲሆሙ ፡ ለአሕዛብ ፡ ወከመ ፡ ኢይንሥኡ ፡ እምአዋልደ ፡ አሕዛብ ፡ እስመ ፡ ምኑን ፡ ውእቱ ፡ በቅድመ ፡ እግዚአብሔር ።",
+      "portugues": "E tu, Muse, ordena aos filhos de Esrael e testemunha contra eles que não deem das suas filhas às nações e que não tomem das filhas das nações, pois [isso] é desprezível diante de Egziabher."
+    },
+    {
+      "unidade": "30:12",
+      "geez": "በእንተዝ ፡ ጸሐፍኩ ፡ ለከ ፡ ውስተ ፡ ቃለ ፡ ሕግ ፡ ኵሎ ፡ ግብሮሙ ፡ ለሰቂማ ፡ ዘገብሩ ፡ ላዕለ ፡ ዲና ፡ ወዘከመ ፡ ተናገሩ ፡ ደቁ ፡ ለያዕቆብ ፡ እንዘ ፡ ይብሉ ፡ ኢንሁብ ፡ ወለተነ ፡ ለሰብእ ፡ ዘቦ ፡ ቍልፈተ ፡ እስመ ፡ ጽዕለት ፡ ውእቱ ፡ ለነ ፡",
+      "portugues": "Por isso escrevi para ti nas palavras da lei toda a obra dos de Saqima, que fizeram contra Dina, e como os filhos de Yaaqob falaram, dizendo: Não daremos a nossa filha a homem que tem prepúcio, pois [isso] é afronta para nós."
+    },
+    {
+      "unidade": "30:13",
+      "geez": "ወጽዕለት ፡ ውእቱ ፡ ለእስራኤል ፡ ለእለ ፡ ይሁቡ ፡ ወለእለ ፡ ይነሥኡ ፡ እምነ ፡ አዋልደ ፡ አሕዛብ ፡ እስመ ፡ ርኩስ ፡ ውእቱ ፡ ወምኑን ፡ ውእቱ ፡ እምእስራኤል ።",
+      "portugues": "E é afronta para Esrael, para os que dão e para os que tomam das filhas das nações, pois é impuro e é desprezível para[?] Esrael."
+    },
+    {
+      "unidade": "30:14",
+      "geez": "ወኢይነጽሕ ፡ እስራኤል ፡ እምዝ ፡ ርኵስ ፡ ዘቦ ፡ ብእሲተ ፡ እምነ ፡ አዋልደ ፡ አሕዛብ ። ወእመቦ ፡ እምአዋልዲሁ ፡ ዘወሀቦ ፡ ለብእሲ ፡ እምኵሉ ፡ አሕዛብ ፡",
+      "portugues": "E Esrael não será puro desta impureza: [quem] tem mulher das filhas das nações, ou se há quem deu das suas filhas a homem de todas as nações."
+    },
+    {
+      "unidade": "30:15",
+      "geez": "እስመ ፡ መቅሠፍት ፡ ላዕለ ፡ መቅሠፍት ፡ ውእቱ ፡ ወመርገም ፡ ላዕለ ፡ መርገም ፡ ወኵሉ ፡ ኵነኔ ፡ ወመቅሠፍት ፡ ወመርገም ፡ ይመጽእ ። ወለእመ ፡ ገብረ ፡ ዘቃለ ፡ ወለእመ ፡ ተዐወረ ፡ አዕይንቲሁ ፡ እምእሉ ፡ እለ ፡ ይገብሩ ፡ ርኵሰተ ፡ ወእለ ፡ ያረኵሱ ፡ መቅደሶ ፡ ለእግዚአብሔር ፡ ወእምእለ ፡ ይጌምኑ ፡ ስሞ ፡ ቅዱሰ ፡ ይትኴነን ፡ ኵሉ ፡ ሕዝብ ፡ ኀቡረ ፡ በእንተ ፡ ኵሉ ፡ ዝርኵስ ፡ ወግማኔ ፡ ዛቲ ።",
+      "portugues": "Pois é flagelo sobre flagelo, e maldição sobre maldição, e todo julgamento, flagelo e maldição virá. E se fizer essa coisa[?], e se fechar os seus olhos diante destes que fazem impureza, e dos que tornam impuro o santuário de Egziabher, e dos que contaminam o seu nome santo, todo o povo será julgado junto, por causa de toda esta impureza e contaminação."
+    },
+    {
+      "unidade": "30:16",
+      "geez": "ወአልቦ ፡ ነሢአ ፡ ገጽ ፡ ወአልቦ ፡ አድልዎ ፡ ለገጽ ፡ ወአልቦ ፡ ነሢአ ፡ እምእዴሁ ፡ ፍሬ ፡ ወመሥዋዕተ ፡ ወጽንሐሐ ፡ ወስብሐ ፡ ወተምዕዞ ፡ መዓዛ ፡ ሠናይ ፡ ከመ ፡ ይትወከፎ ። ወይኩን ፡ ኵሉ ፡ ብእሲ ፡ ወብእሲት ፡ በውስተ ፡ እስራኤል ፡ ዘያረኵስ ፡ መቅደሶ ።",
+      "portugues": "E não há acepção de pessoa, e não há favorecimento de pessoa, e não há receber da mão dele fruto, sacrifício, oferta queimada, gordura e perfume de bom aroma, para que o aceite. E assim seja [com] todo homem e mulher em Esrael que torna impuro o seu santuário."
+    },
+    {
+      "unidade": "30:17",
+      "geez": "በእንተዝ ፡ አዘዝኩከ ፡ እንዘ ፡ እብል ፡ አስምዕ ፡ ዛተ ፡ ስምዐ ፡ ላዕለ ፡ እስራኤል ። ርኢ ፡ ዘከመ ፡ ኮነ ፡ ለሰቂሞን ፡ ወለውሉዳ ፡ ዘከመ ፡ ተውህበት ፡ ውስተ ፡ እደ ፡ ክልኤሆሙ ፡ ደቂቀ ፡ ያዕቆብ ፡ ወቀተልዎሙ ፡ በጻዕር ፡ ወኮነቶሙ ፡ ጽድቀ ፡ ወተጽሕፎሙ ፡ ለጽድቅ ።",
+      "portugues": "Por isso te ordenei, dizendo: Testemunha este testemunho contra Esrael: vê como aconteceu a Saqimon e aos seus filhos, como foi entregue na mão dos dois filhos de Yaaqob, e mataram-nos com tormento; e foi-lhes justiça, e foi-lhes escrito para justiça."
+    },
+    {
+      "unidade": "30:18",
+      "geez": "ወተኀርየ ፡ ዘርአ ፡ ሌዊ ፡ ለክህነት ፡ ወለሌዋዊያን ፡ ከመ ፡ ይትለአኩ ፡ ቅድመ ፡ እግዚአብሔር ፡ ከመ ፡ ንሕነ ፡ በኵሉ ፡ መዋዕል ። ወይትባረክ ፡ ሌዊ ፡ ወውሉዱ ፡ ለዓለም ፡ እስመ ፡ ቀንአ ፡ ከመ ፡ ይግበር ፡ ጽድቀ ፡ ወኵነኔ ፡ ወበቀለ ፡ እምኵሎሙ ፡ እለ ፡ ይትነሥኡ ፡ ላዕለ ፡ እስራኤል ፡",
+      "portugues": "E a descendência de Lewi foi escolhida para o sacerdócio e para os Lewawiyan, para servirem diante de Egziabher como nós, todos os dias; e Lewi e os seus filhos são abençoados para sempre, pois teve zelo para fazer justiça, julgamento e vingança contra todos os que se levantam contra Esrael."
+    },
+    {
+      "unidade": "30:19",
+      "geez": "ወከመዝ ፡ ያዐርጉ ፡ ሎቱ ፡ በስምዕ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ፡ በረከተ ፡ ወጽድቀ ፡ ቅድሜሁ ፡ ለአምላከ ፡ ኵሉ ።",
+      "portugues": "E assim fazem subir para ele, em testemunho, nas tábuas do céu, bênção e justiça diante do Amlak de tudo."
+    },
+    {
+      "unidade": "30:20",
+      "geez": "ወንዜክር ፡ ንሕነ ፡ ጽድቀ ፡ ዘገብረ ፡ ሰብእ ፡ በሕይወቱ ፡ በኵሉ ፡ ጊዜያት ፡ ዘዓመት ፡ እስከ ፡ ዐሠርቱ ፡ ምእት ፡ ትውልድ ፡ ያዐርጉ ፡ ወይመጽእ ፡ ሎቱ ፡ ወለትውልዱ ፡ እምድኅሬሁ ፡ ወተጽሕፈ ፡ ዐርከ ፡ ወጻድቀ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ።",
+      "portugues": "E nós lembramos a justiça que o ser humano fez na sua vida, em todos os tempos do ano; até mil gerações fazem subir, e vem para ele e para as suas gerações depois dele; e foi escrito amigo e justo nas tábuas do céu."
+    },
+    {
+      "unidade": "30:21",
+      "geez": "ኵሎ ፡ ዘንተ ፡ ነገረ ፡ ጸሐፍኩ ፡ ለከ ፡ ወአዘዝኩከ ፡ ከመ ፡ ትንግር ፡ ለውሉደ ፡ እስራኤል ፡ ከመ ፡ ኢይግበሩ ፡ አበሳ ፡ ወኢይትዐደዉ ፡ ሥርዐተ ፡ ወኢይንሥቱ ፡ ኪዳነ ፡ እንተ ፡ ተሠርዐት ፡ ሎሙ ፡ ከመ ፡ ይግበርዋ ፡ ወይጸሐፉ ፡ አዕርክተ ፡",
+      "portugues": "Todo este relato escrevi para ti, e te ordenei que digas aos filhos de Esrael que não façam transgressão, e não transgridam a ordenação, e não rompam a aliança que foi ordenada para eles, para que a façam e sejam escritos amigos."
+    },
+    {
+      "unidade": "30:22",
+      "geez": "ወእመሰ ፡ ተዐደዉ ፡ ወገብሩ ፡ እምኵሉ ፡ ፍናዊሃ ፡ ለርኵስ ፡ ይጸሐፉ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ፡ ጸላእተ ፡ ወይደመሰሱ ፡ እመጽሐፈ ፡ ሕያዋን ፡ ወይጸሐፉ ፡ ውስተ ፡ መጽሐፈ ፡ እለ ፡ ይትሐጐሉ ፡ ወምስለ ፡ እለ ፡ ይሤረዉ ፡ እምውስተ ፡ ምድር ።",
+      "portugues": "Mas se transgredirem e fizerem de todos os caminhos da impureza, serão escritos nas tábuas do céu [como] inimigos, e serão apagados do livro dos vivos, e serão escritos no livro dos que perecem e com os que são arrancados da terra."
+    },
+    {
+      "unidade": "30:23",
+      "geez": "ወበዕለተ ፡ ቀተሉ ፡ ውሉደ ፡ ያዕቆብ ፡ ሰቂማሃ ፡ ዐርገ ፡ ሎሙ ፡ መጽሐፍ ፡ ውስተ ፡ ሰማይ ፡ ከመ ፡ ገብሩ ፡ ጽድቀ ፡ ወርትዐ ፡ ወበቀለ ፡ ላዕለ ፡ ኃጥኣን ፡ ወተጽሕፈ ፡ ለበረከት ።",
+      "portugues": "E no dia em que os filhos de Yaaqob mataram Saqima, subiu para eles um escrito ao céu, que fizeram justiça, retidão e vingança contra os pecadores, e foi escrito para bênção."
+    },
+    {
+      "unidade": "30:24",
+      "geez": "ወአውፅኡ ፡ ዲናሃ ፡ እኅቶሙ ፡ እምነ ፡ ቤተ ፡ ሴኬም ፡ ወፄወዉ ፡ ኵሎ ፡ ዘሀሎ ፡ ውስተ ፡ ሰቂሞን ፡ አባግዒሆሙ ፡ ወአልህምቲሆሙ ፡ ወአእዱጊሆሙ ፡ ወኵሎ ፡ ንዋዮሙ ፡ ወኵሎ ፡ መራዕዮሙ ፡ ወአምጽኡ ፡ ኵሎ ፡ ኀበ ፡ ያዕቆብ ፡ አቡሆሙ ።",
+      "portugues": "E tiraram Dina, irmã deles, da casa de Sekem, e levaram cativo tudo o que havia em Saqimon: as suas ovelhas, os seus bois e os seus jumentos, e todos os seus bens e todos os seus rebanhos; e trouxeram tudo a Yaaqob, seu pai."
+    },
+    {
+      "unidade": "30:25",
+      "geez": "ወተናገረ ፡ ምስሌሆሙ ፡ በእንተ ፡ ዘቀተሉ ፡ ሀገረ ፡ እስመ ፡ ፈርሀ ፡ እምእለ ፡ ይነብሩ ፡ ምድረ ፡ እምእለ ፡ ከነናዊያን ፡ ወፈሪዛዊያን ።",
+      "portugues": "E ele falou com eles por terem matado a cidade, pois temeu os que habitam a terra, os Kananawiyan e os Farizawiyan."
+    },
+    {
+      "unidade": "30:26",
+      "geez": "ወኮነ ፡ ግርማ ፡ እግዚአብሔር ፡ ውስተ ፡ ኵሎን ፡ አህጉር ፡ ዘአውዳ ፡ ለሰቂሞን ፡ ወኢተንሥኡ ፡ ለሰዲደ ፡ ውሉዶ ፡ ለያዕቆብ ፡ እስመ ፡ ድንጋፄ ፡ ወድቀ ፡ ላዕሌሆሙ ።",
+      "portugues": "E o pavor de Egziabher esteve em todas as cidades ao redor de Saqimon, e não se levantaram para perseguir os filhos de Yaaqob, pois espanto caiu sobre eles."
+    }
+  ]
+}

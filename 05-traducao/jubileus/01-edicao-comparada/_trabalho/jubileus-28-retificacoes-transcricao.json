@@ -1,0 +1,20 @@
+[
+  {
+    "unidade": "28:8",
+    "recebido": "ካልኣነ",
+    "trabalho": "ካልአነ",
+    "fonte": "CSCO510 p.155/PDF172, linha 6, ampliação a 12x; lema do aparato ካልአነ (ከልኤተ 9; ካልአተ 21 42 47)",
+    "motivo": "Letra አ simples, sem o pé de ኣ, como as demais da página.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 27-31 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "28:28",
+    "recebido": "ዘትእምርተ ፡ ለያዕቆብ",
+    "trabalho": "ዘትእምርት ፡ ለያዕቆብ",
+    "fonte": "CSCO510 p.159/PDF176, linha 2, ampliação a 8x; lema do aparato ትእምርት (-ተ 9; pr. በ 38)",
+    "motivo": "Última letra ት, de sexta ordem: a segunda ocorrência do versículo é nominativo; a forma recebida é a do ms. 9.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 27-31 contra o impresso, antes da tradução"
+  }
+]

@@ -670,3 +670,23 @@ Capítulo 5: sete marcas [?] em cinco versículos. Capítulo 6: dezesseis marcas
 | 26:22 | Fragrância | [J26-N22](05-traducao/jubileus/01-edicao-comparada/jubileus-26.md#j26-n22) |
 | 26:33 | A tua morada | [J26-N33](05-traducao/jubileus/01-edicao-comparada/jubileus-26.md#j26-n33) |
 | 26:34 | Inteiramente para a morte | [J26-N34](05-traducao/jubileus/01-edicao-comparada/jubileus-26.md#j26-n34) |
+
+## Jubileus 27-31, 08/12/2026
+
+16 marcas [?] em 13 versículos. Original integral, português, motivo e nota nos índices de [27](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-27-pendencias.json), [28](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-28-pendencias.json), [29](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-29-pendencias.json), [30](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-30-pendencias.json), [31](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-31-pendencias.json). As marcas cobrem a regra do glossário para início do mês (27:19, 28:14, 31:1), forma recebida que o impresso não separa (27:11 crescer), forma sem verbete no Leslau (28:3 criada, 28:27-28 kabo e kebo), sentido em que dicionário e apoio divergem (28:27-28 malhado), construção ambígua do ge’ez (27:6, 28:3 Rahel, 28:16, 30:13), palavra de leitura incerta (29:14 ame) e sentido que estranha o contexto (31:2 derreteram, 31:15 chefes).
+
+| Unidade | Motivo | Nota |
+|---|---|---|
+| 27:6 | Envelheceu; olhos pesados; se eu o deixar | [J27-N06](05-traducao/jubileus/01-edicao-comparada/jubileus-27.md#j27-n06) |
+| 27:11 | Saday; assembleia; peregrinação | [J27-N11](05-traducao/jubileus/01-edicao-comparada/jubileus-27.md#j27-n11) |
+| 27:19 | Luza; entardecer; caminho | [J27-N19](05-traducao/jubileus/01-edicao-comparada/jubileus-27.md#j27-n19) |
+| 28:3 | Banquete; Leya; Zalafa; [por] criada; supôs | [J28-N03](05-traducao/jubileus/01-edicao-comparada/jubileus-28.md#j28-n03) |
+| 28:14 | Lewi; início do mês | [J28-N14](05-traducao/jubileus/01-edicao-comparada/jubileus-28.md#j28-n14) |
+| 28:16 | Inveja; neguei; abandonei | [J28-N16](05-traducao/jubileus/01-edicao-comparada/jubileus-28.md#j28-n16) |
+| 28:27 | Combinaram; cores do rebanho | [J28-N27](05-traducao/jubileus/01-edicao-comparada/jubileus-28.md#j28-n27) |
+| 28:28 | Malhadas; multicolor; kebo | [J28-N28](05-traducao/jubileus/01-edicao-comparada/jubileus-28.md#j28-n28) |
+| 29:14 | Fahahat; Beta San; Dotaim; ame Aqrabit | [J29-N14](05-traducao/jubileus/01-edicao-comparada/jubileus-29.md#j29-n14) |
+| 30:13 | Desprezível para Esrael | [J30-N13](05-traducao/jubileus/01-edicao-comparada/jubileus-30.md#j30-n13) |
+| 31:1 | Purificai-vos; voto; removei | [J31-N01](05-traducao/jubileus/01-edicao-comparada/jubileus-31.md#j31-n01) |
+| 31:2 | Derreteram; despedaçou; carvalho | [J31-N02](05-traducao/jubileus/01-edicao-comparada/jubileus-31.md#j31-n02) |
+| 31:15 | Governantes, juízes e chefes | [J31-N15](05-traducao/jubileus/01-edicao-comparada/jubileus-31.md#j31-n15) |

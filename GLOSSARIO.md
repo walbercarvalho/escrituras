@@ -801,3 +801,80 @@ Escolhas lexicais do lote, com as imagens dos verbetes abertas em 08/12/2026; a 
 - መሓስአ ፡ ጠሊ: cabritos, 26:6-11, pela forma de 6:2. መሐከ: reter, 26:7, como em 18:11. ተመአከ: ameaçar, 26:35 (p.324/PDF376).
 - አስተአከየ: escarnecer [?], 26:8; a grafia não separa ʾastaʾakaya, fazer o mal, de ʾastaʾākaya, escarnecer (p.17/PDF69).
 - ሚጠት: reviravolta, 26:18 (p.377/PDF429). ዐዛ: fragrância [?], 26:22, sem verbete. መሥገርት: captura, 26:26, sentido; o Leslau dá laço, armadilha (p.527/PDF579). ንብረት: morada [?], 26:33 (p.384/PDF436). አዕቀጸ: suplantar, 26:30 (p.68/PDF120).
+
+## Jubileus 27-31: propostas e escolhas de trabalho, 08/12/2026
+
+49 propostas de nomes, pela regra única da seção de Jubileus 1. Não são aprovação onomástica. Os demais nomes do lote já estavam no glossário e seguem a forma registrada, entre eles Yeshaq, Rebqa, Yaaqob, Esaw, Laba, Abreham, Yesmael, Betel, Saqimon, Kebron, Amorewon, Kananawiyan e Saday.
+
+| Original | Transliteração de trabalho | Forma no texto | Primeira ocorrência | Evidência e sentido |
+|---|---|---|---|---|
+| ከራንሃ | karānhā | Karan | 27:3 | CSCO510 p.149-153/PDF166-170; a cidade de ካራን (Harã, 12:12) com ከ de primeira ordem e -ሃ de direção; a forma no texto é a registrada |
+| መስጴጦምያ | masṗēṭomyā | Maspetomya | 27:10 | CSCO510 p.149-153/PDF166-170; Mesopotâmia, grafia com መ de primeira ordem; distinta de ሜስጴጦምያ, Mespetomya (9:5); as duas ficam como impressas |
+| ሶርያዊ | soryāwi | Soryawi | 27:12 | CSCO510 p.149-153/PDF166-170; gentílico (o sírio, arameu), dito de Laba |
+| ሉዛ | luzā | Luza | 27:19 | CSCO510 p.149-153/PDF166-170; lugar, nome antigo de Betel |
+| ራሔል | rāḥēl | Rahel | 28:1 | CSCO510 p.153-159/PDF170-176; filha de Laba (Raquel) |
+| ልያ | ləyā | Leya | 28:3 | CSCO510 p.153-159/PDF170-176; filha mais velha de Laba (Lia) |
+| ዘለፋ | zalafā | Zalafa | 28:3 | CSCO510 p.153-159/PDF170-176; serva de Leya (Zilpa) |
+| ባላን | bālān | Balan | 28:9 | CSCO510 p.153-159/PDF170-176; serva de Rahel (Bila), grafia de 28:9 e 28:17; o glossário já tem ባላን, balan [?], árvore, em 13:6; mesma grafia, palavras distintas |
+| ባላ | bālā | Bala | 28:19 | CSCO510 p.153-159/PDF170-176; a mesma serva, grafia de 28:19; as duas formas ficam como impressas |
+| ሮቤል | robēl | Robel | 28:11 | CSCO510 p.153-159/PDF170-176; filho de Leya (Rúben); grafia como o siríaco e o Gênesis etíope |
+| ስምዖን | səmʿon | Semon | 28:13 | CSCO510 p.153-159/PDF170-176; filho de Leya (Simeão) |
+| ሌዊ | lēwi | Lewi | 28:14 | CSCO510 p.153-159/PDF170-176; filho de Leya (Levi); o nome é ligado a unido (ልጹቅ) em 31:16 |
+| ይሁዳ | yəhudā | Yehuda | 28:15 | CSCO510 p.153-159/PDF170-176; filho de Leya (Judá) |
+| ዳን | dān | Dan | 28:18 | CSCO510 p.153-159/PDF170-176; filho de Balan (Dã); a mesma grafia do lugar de 13:23 |
+| ንፍታሌም | nəftālēm | Neftalem | 28:19 | CSCO510 p.153-159/PDF170-176; filho de Bala (Naftali) |
+| ጋድ | gād | Gad | 28:20 | CSCO510 p.153-159/PDF170-176; filho de Zalafa (Gade) |
+| አሴር | ʾasēr | Aser | 28:21 | CSCO510 p.153-159/PDF170-176; filho de Zalafa (Aser) |
+| ይሳኮር | yəsākor | Yesakor | 28:22 | CSCO510 p.153-159/PDF170-176; filho de Leya (Issacar) |
+| ዛብሎን | zāblon | Zablon | 28:23 | CSCO510 p.153-159/PDF170-176; filho de Leya (Zebulom) |
+| ዲና | dinā | Dina | 28:23 | CSCO510 p.153-159/PDF170-176; filha de Leya (Diná) |
+| ዮሴፍ | yosēf | Yosef | 28:24 | CSCO510 p.153-159/PDF170-176; filho de Rahel (José) |
+| ገለአድ | galaʾad | Galaad | 29:4 | CSCO510 p.159-163/PDF176-180; monte e terra (Galaade) |
+| ራፋኤል | rāfāʾēl | Rafael | 29:9 | CSCO510 p.159-163/PDF176-180; terra dos gigantes, grafia do texto de trabalho; CSCO511 p.186/PDF223 lê Rafaem (Refaim), com mss. 35 58; o português segue o testemunho |
+| ራፋኤም | rāfāʾēm | Rafaem | 29:9 | CSCO510 p.159-163/PDF176-180; povo de gigantes (refains) |
+| አሞን | ʾamon | Amon | 29:10 | CSCO510 p.159-163/PDF176-180; terra (Amom) |
+| ኤርሞን | ʾērmon | Ermon | 29:10 | CSCO510 p.159-163/PDF176-180; monte (Hermom) |
+| ቀራናኤም | qarānāʾēm | Qaranaem | 29:10 | CSCO510 p.159-163/PDF176-180; cidade (Carnaim) |
+| አስጠሮስ | ʾasṭaros | Astaros | 29:10 | CSCO510 p.159-163/PDF176-180; cidade (Astarote) |
+| አድራኦ | ʾadrāʾo | Adrao | 29:10 | CSCO510 p.159-163/PDF176-180; cidade (Edrei) |
+| ሚሱር | misur | Misur | 29:10 | CSCO510 p.159-163/PDF176-180; cidade, unânime no etíope |
+| ቤዎን | bēwon | Bewon | 29:10 | CSCO510 p.159-163/PDF176-180; cidade (Beom), unânime no etíope |
+| ኢያቦክ | ʾiyābok | Iyabok | 29:13 | CSCO510 p.159-163/PDF176-180; rio (Jaboque); o latim tem iacob |
+| ሲኢር | siʾir | Siir | 29:13 | CSCO510 p.159-163/PDF176-180; terra (Seir), grafia de 29:13 |
+| ሲር | sir | Sir | 29:18 | CSCO510 p.159-163/PDF176-180; a mesma terra, grafia de 29:18; as duas ficam como impressas |
+| ፈሐሐት | faḥaḥat | Fahahat | 29:14 | CSCO510 p.159-163/PDF176-180; nome do texto de trabalho, nomen dubium para Dillmann; variante ፍሥሐት (montão); o latim tem mar Salgado; conjectura do editor: mar da Galileia |
+| ቤተ ፡ ሳን | bēta sān | Beta San | 29:14 | CSCO510 p.159-163/PDF176-180; cidade (Betsã) |
+| ዶታኢም | dotāʾim | Dotaim | 29:14 | CSCO510 p.159-163/PDF176-180; cidade (Dotã) |
+| አቅራቢት | ʾaqrābit | Aqrabit | 29:14 | CSCO510 p.159-163/PDF176-180; lugar (Acrabim), depois de ame [?] |
+| መኤሌት | maʾēlēt | Maelet | 29:18 | CSCO510 p.159-163/PDF176-180; filha de Yesmael, mulher de Esaw (Maalate), com መ de primeira ordem |
+| ሳሌም | sālēm | Salem | 30:1 | CSCO510 p.163-169/PDF180-186; cidade, perto de ሰላም, paz |
+| ሰዊማ | sawimā | Sawima | 30:1 | CSCO510 p.163-169/PDF180-186; a cidade de Saqimon (Siquém), grafia de 30:1 e 30:4 |
+| ሰቂማ | saqimā | Saqima | 30:3 | CSCO510 p.163-169/PDF180-186; a mesma cidade, grafia de 30:3-23; Saqimon (13:1) também aparece no capítulo; as três ficam como impressas |
+| ሴኬም | sēkēm | Sekem | 30:2 | CSCO510 p.163-169/PDF180-186; filho de Emor (Siquém, a pessoa) |
+| ኤሞር | ʾēmor | Emor | 30:2 | CSCO510 p.163-169/PDF180-186; pai de Sekem (Hamor) |
+| ኤዋዊ | ʾēwāwi | Ewawi | 30:2 | CSCO510 p.163-169/PDF180-186; gentílico (heveu); a LXX tem horeu |
+| ሞሎክ | molok | Molok | 30:10 | CSCO510 p.163-169/PDF180-186; Moloque; o latim tem estrangeiro |
+| ሌዋዊያን | lēwāwiyān | Lewawiyan | 30:18 | CSCO510 p.163-169/PDF180-186; os levitas |
+| ፈሪዛዊያን | farizāwiyān | Farizawiyan | 30:25 | CSCO510 p.163-169/PDF180-186; povo (ferezeus) |
+| ዲቦራ | dibora | Dibora | 31:30 | CSCO510 p.169-175/PDF186-192; ama de Rebqa (Débora) |
+
+Escolhas lexicais do lote, com as imagens dos verbetes abertas em 08/12/2026; a lista completa está nos arquivos jubileus-27-consultas.json a jubileus-31-consultas.json:
+- ጸሎት: voto em 27:27, 31:1, 31:26 e 31:29 (ጸለየ ፡ ጸሎተ, fazer um voto; Leslau ṣalot p.557/PDF609: prayer, vow); oração em 31:31, onde a palavra designa a bênção de Yeshaq. Variação por contexto.
+- ማሕፀን: madre (28:11, Leslau p.226/PDF278), distinta de ከርሥ, ventre (28:16).
+- ደቅ: meninos em 28:17 e 28:29; criados em 24:16; filhos, adultos, em 30:12. Variação por contexto.
+- ዐስብ: salário em 28:26, pelo contexto de trabalho; recompensa em 14:1.
+- ቀንአ: ter inveja em 28:16 e 28:30; ter zelo em 30:18, pelo contexto.
+- Cores do rebanho, 28:27-28: ሐመድ, cinza (p.231/PDF283); ከቦ e ክቦ, kabo[?] e kebo[?], sem sentido de cor no Leslau (só kəbo, esterco, p.272/PDF324); ጋስ, malhado[?] (p.204/PDF256); ጸዐዳ, branco (p.542/PDF594); ኰሳኵስ, multicolor (p.297/PDF349).
+- ፍሥሐት: montão, 29:8, três vezes (Leslau fəśḥat p.168/PDF220: heap of earth, mound); Montão do Testemunho corresponde a Galaad. Alegria é outra forma da mesma raiz.
+- ጸዐነ: carregar, 29:4, 31:26 e 31:27 (p.543/PDF595: load); o causativo አጽዐነ é fazer montar.
+- ጸዳይ: estação da colheita, 29:16 (p.548/PDF600); ሐጋይ: verão (p.228/PDF280); ክረምት: inverno.
+- ዘማ: fornicador, 30:8 (Leslau zammā p.640/PDF692 dá a pessoa); ዝሙት é o ato.
+- አርኰሰ: tornar impuro; ገመነ: contaminar; verbos distintos em 30:2-15, como em Lv 20:3.
+- ተምዕዞ: aspirar, 30:16, infinitivo (p.328/PDF380).
+- ድርዮስ: carvalho, 31:2 (Leslau dəryos p.144/PDF196, do grego); o glossário tem ድርስ, carvalho [?], em 13:1.
+- ጽላሌ: escuridão, 31:9 (p.555/PDF607), distinta de sombra.
+- ልጹቅ: unido, 31:16 (p.319/PDF371), jogo com o nome Lewi.
+- ተማኅፀነ: tomar sob guarda, 31:24, a forma de 12:29.
+- ጽድቅ: justiça, 31:20-25, inclusive em ዘበጽድቅ, o [que é] em justiça, 31:21.
+- ፀጋማዊ: esquerda, 31:12; o Leslau imprime só left-handed para ḍagāmāwi (p.149/PDF201).
+- ተሰቅለ: lançar-se ao pescoço, 31:8, sentido do idiomatismo; o literal, pendurar-se, fica na nota.

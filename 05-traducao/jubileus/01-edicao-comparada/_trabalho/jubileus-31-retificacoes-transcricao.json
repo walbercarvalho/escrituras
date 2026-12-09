@@ -1,0 +1,47 @@
+[
+  {
+    "unidade": "31:1",
+    "recebido": "ንጹሑ",
+    "trabalho": "ንጽሑ",
+    "fonte": "CSCO510 p.169/PDF186, linha 4, ampliação a 12x; sem lema",
+    "motivo": "Segunda letra ጽ, de sexta ordem, igual à de በጽሐ e ወበጽሑ: imperativo plural, purificai-vos.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 27-31 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "31:16",
+    "recebido": "ማዕዱ",
+    "trabalho": "ማእዱ",
+    "fonte": "CSCO510 p.172/PDF189, linha 5, ampliação a 5x; lema do aparato ማእዱ (pr. ወ 21; ማዕደ 63)",
+    "motivo": "Segunda letra እ, igual à de ማእድከ e ምልእተ nas linhas 6 e 7: a mesa dele.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 27-31 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "31:20",
+    "recebido": "ወይኩን",
+    "trabalho": "ወይኩኑ",
+    "fonte": "CSCO510 p.173/PDF190, linha 6, ampliação a 8x; lema do aparato ይኩኑ (ይከውኑ 58)",
+    "motivo": "Última letra ኑ: plural, sejam malditos.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 27-31 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "31:23",
+    "recebido": "ወአኖሙ",
+    "trabalho": "ወአኖመ",
+    "fonte": "CSCO510 p.173/PDF190, linha 11, ampliação a 6x; lema do aparato አኖመ (አቀመ 21 39 42 47 48 58 63)",
+    "motivo": "Última letra መ, sem o pé de ሙ: fez dormir.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 27-31 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "31:24",
+    "recebido": "ዐቢይ",
+    "trabalho": "ዐቢየ",
+    "fonte": "CSCO510 p.173/PDF190, linha 14, ampliação a 8x; lema do aparato ሣህለ ፡ ዐቢየ (ሣህል ፡ ዐቢይ 9)",
+    "motivo": "Última letra የ: acusativo, grande clemência. A forma recebida é a do ms. 9.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 27-31 contra o impresso, antes da tradução"
+  }
+]

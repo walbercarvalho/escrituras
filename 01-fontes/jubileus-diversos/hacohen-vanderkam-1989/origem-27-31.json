@@ -1,0 +1,115 @@
+{
+  "data": "2026-12-08",
+  "autorizacoes": [
+    "F35",
+    "F36",
+    "F42"
+  ],
+  "fonte": "Ran HaCohen/Universidade de Tel Aviv, transcrição segundo VanderKam 1989",
+  "informacao": "https://www.tau.ac.il/~hacohen/Jubil/InformationVdK.html",
+  "condicoes": "Fonte declara fair use e anuência de VanderKam; não licença aberta geral; aparato extenso omitido. Somente texto etíope no TXT derivado.",
+  "extracao": "Entidades HTML decodificadas, marcas removidas; cada versículo é o número seguido do trecho etíope contínuo, agora com os colchetes da transcrição mantidos dentro do trecho. O mesmo procedimento reproduz byte a byte os TXT já recebidos dos capítulos 7 a 11.",
+  "capitulos": [
+    {
+      "capitulo": 27,
+      "versiculos_distintos": 27,
+      "registros_recebidos": 27,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2027.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-27.html",
+          "bytes": 41586,
+          "sha256": "f92f001219e93b773c4920f804cb6f1a58e80cd0f6270023df2e4ce346f9b5de"
+        },
+        {
+          "arquivo": "jubileus-27-geez.txt",
+          "bytes": 8304,
+          "sha256": "5d793bd314049b956bacd0a0004dfecfd2a6eac087a6fc7e04ae973f2c88ba62"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar."
+    },
+    {
+      "capitulo": 28,
+      "versiculos_distintos": 30,
+      "registros_recebidos": 30,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2028.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-28.html",
+          "bytes": 49835,
+          "sha256": "53c2e4b93b8e5f9dcfa002f6f9e53aaaf9df9dce149bdc7124bacaeba9e493ba"
+        },
+        {
+          "arquivo": "jubileus-28-geez.txt",
+          "bytes": 10060,
+          "sha256": "5411c5e54ef4dfb5e8ea084b728eab44ef697c9933b4f8c7a1a2eab6b5d2e732"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar."
+    },
+    {
+      "capitulo": 29,
+      "versiculos_distintos": 20,
+      "registros_recebidos": 20,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2029.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-29.html",
+          "bytes": 32097,
+          "sha256": "407a704ce3a8c4388b6006ffa9e8e627e2c2b704980f2af97e23b9cb732a596a"
+        },
+        {
+          "arquivo": "jubileus-29-geez.txt",
+          "bytes": 6383,
+          "sha256": "1f5a9047d3b1e02a5648fadc0f27cd327c287b7f8644b1161447facc5e66569a"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar."
+    },
+    {
+      "capitulo": 30,
+      "versiculos_distintos": 26,
+      "registros_recebidos": 26,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2030.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-30.html",
+          "bytes": 44272,
+          "sha256": "1f13dbcfab3a615f547d38dce5ea717d426c7ddccd3b6182fa3ae4e1189ca4fc"
+        },
+        {
+          "arquivo": "jubileus-30-geez.txt",
+          "bytes": 9699,
+          "sha256": "2c6f4a70f123b05ee976ca7311de598c1edcde581d619983795a7ef544021cc6"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar."
+    },
+    {
+      "capitulo": 31,
+      "versiculos_distintos": 32,
+      "registros_recebidos": 32,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2031.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-31.html",
+          "bytes": 54355,
+          "sha256": "819d0804e7a77dc7f33a5a9130edbc810de229afbada4ddc7cc2880c5f913e03"
+        },
+        {
+          "arquivo": "jubileus-31-geez.txt",
+          "bytes": 10957,
+          "sha256": "36eb5e30c40fa95f9a3727bb283626a4fe7106883bab442f0d6a045b33e16aa2"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar.",
+      "continuacao_anexada": "31:30. Na página, o fim de 31:30 (de ወሖረት ፡ ርብቃ até ቤቴል ።) está numa nova linha da tabela, antes do número 31; o extrator o deixou sem número, e ele foi anexado ao registro 31:30 do TXT, como na coluna inglesa da página."
+    }
+  ]
+}

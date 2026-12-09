@@ -1,0 +1,38 @@
+[
+  {
+    "unidade": "27:1",
+    "recebido": "ወተናግራ",
+    "trabalho": "ወተናገራ",
+    "fonte": "CSCO510 p.149/PDF166, linha 1, ampliação a 14x; lema do aparato ተናገራ (ተናገርና 20)",
+    "motivo": "Quarta letra ገ, de primeira ordem, igual à de ነገሮ na mesma linha: falou-lhe.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 27-31 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "27:7",
+    "recebido": "ወይፌንወከ ።",
+    "trabalho": "ወይፌንወከ ፡",
+    "fonte": "CSCO510 p.149/PDF166, linha 16, ampliação",
+    "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 27-31 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "27:14",
+    "recebido": "በእንተ ፡ ወልድየ",
+    "trabalho": "በእንተ ፡ ያዕቆብ ፡ ወልድየ",
+    "fonte": "CSCO510 p.151/PDF168, linha 2, ampliação; sem variante no aparato",
+    "motivo": "Palavra pulada: por causa de Yaaqob, meu filho.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 27-31 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "27:27",
+    "recebido": "እልብስ",
+    "trabalho": "እልበስ",
+    "fonte": "CSCO510 p.153/PDF170, linha 6, ampliação a 12x; lema do aparato እልበስ (-ስ 9)",
+    "motivo": "Terceira letra በ, de primeira ordem, igual à de በሰላም na mesma linha: subjuntivo, que eu vista.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 27-31 contra o impresso, antes da tradução"
+  }
+]

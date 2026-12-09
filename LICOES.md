@@ -437,3 +437,19 @@ Data: 08/12/2026. A transcrição recebida do capítulo 26 tem 34 registros e o 
 ### L069: Página do dicionário se confere no cabeçalho da imagem
 
 Data: 08/12/2026. No Leslau, duas páginas do PDF trazem duas páginas impressas, e a conversão automática do número do PDF deu 637 por 636 e 132 por 131 nas consultas do capítulo 23. As páginas foram corrigidas antes da publicação. Ao registrar uma consulta, ler o número impresso no cabeçalho da imagem aberta, e não só calcular pelo deslocamento. Evidência: jubileus-23-consultas.json. Limite: o deslocamento PDF = impressa + 52 continua certo nas páginas simples.
+
+### L070: Palavra comum com segundo sentido no verbete
+
+Data: 08/12/2026. O primeiro português deu oração para ጸሎት em 31:1, 31:26 e 31:29, onde a fórmula ጸለየ ፡ ጸሎተ retoma o voto de Betel (27:27). O Leslau dá prayer e vow (p.557/PDF609), e o contexto escolhe o segundo. Quando a palavra conhecida aparece em fórmula que retoma outro passo, abrir o verbete inteiro e ler o passo retomado antes de fixar. A variação fica no glossário, como em 31:31, onde ጸሎት é a bênção. Evidência: J31-N01, J31-N26, J31-N29 e GLOSSARIO.md. Limite: o sentido vem do contexto; o verbete só mostra que ele existe.
+
+### L071: Conferir o tronco verbal antes de dar sentido causativo
+
+Data: 08/12/2026. ጸዐነ, tronco básico, é carregar; fazer montar é o causativo አጽዐነ (Leslau p.543/PDF595). O primeiro português deu o sentido causativo à forma básica em 29:4, 31:26 e 31:27. No Leslau, ler a forma exata do tronco, e não só o sentido geral da raiz. Evidência: J29-N04, J31-N26, J31-N27. Limite: em formas que o Leslau não imprime, o tronco fica deduzido, e a nota diz isso.
+
+### L072: Data com números se lê pelo par número e substantivo
+
+Data: 08/12/2026. Em 28:23 o primeiro português ligou os números às palavras erradas e marcou [?]. Lida a sequência como número seguido do seu substantivo (no sétimo [dia] do sétimo mês, no sexto ano da quarta semana), a data fecha com o ano de 28:22 e 28:24. Em datas de Jubileus, conferir o resultado com os versículos vizinhos antes de marcar dúvida. Evidência: J28-N23 e CSCO511 p.183/PDF220. Limite: a divisão continua uma leitura; a nota guarda a ordem palavra por palavra.
+
+### L073: Nome se procura no glossário pela grafia ge’ez
+
+Data: 08/12/2026. O primeiro português escreveu Mesopotamia e Meelet, formas conhecidas, em vez da leitura das letras: መስጴጦምያ é Maspetomya, diferente de ሜስጴጦምያ, Mespetomya (9:5), e መኤሌት é Maelet. O lote também tem grafias duplas do mesmo nome (Balan e Bala, Siir e Sir, Sawima, Saqima e Saqimon). Procurar o nome no glossário pela grafia ge’ez exata, letra por letra, e não pelo nome que se conhece; grafia diferente ganha entrada própria. Evidência: J27-N10, J29-N18 e GLOSSARIO.md. Limite: a escolha entre grafias do mesmo nome cabe a Walber na aprovação onomástica.
