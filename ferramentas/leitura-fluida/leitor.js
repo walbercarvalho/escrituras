@@ -277,12 +277,28 @@
     if (aberto()) { fechaPaineis(); return; }
     if (modoPag() && Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.4) { mostraMenu(false); if (dx < 0) proxima(); else anterior(); return; }
     if (Math.abs(dx) > 8 || Math.abs(dy) > 8) return;
-    if (D.body.classList.contains("chrome")) { mostraMenu(false); return; }
+    if (D.body.classList.contains("chrome") && e.pointerType !== "mouse") { mostraMenu(false); return; }
     var w = innerWidth;
     if (!modoPag()) { mostraMenu(true); return; }
     if (e.clientX < w * 0.28) anterior();
     else if (e.clientX > w * 0.62) proxima();
-    else mostraMenu(true);
+    else mostraMenu(!D.body.classList.contains("chrome"));
+  });
+
+  /* Com mouse, a barra de cima e o controle de baixo aparecem quando o ponteiro chega perto da borda
+     de cima ou de baixo, e somem sozinhos depois de um tempo parado longe deles. */
+  var tMenu = 0;
+  function agendaFecha(ms) {
+    clearTimeout(tMenu);
+    tMenu = setTimeout(function () {
+      if (aberto() || D.activeElement === $("#ctl-faixa") || $("#topo:hover, #controle:hover")) { agendaFecha(1500); return; }
+      mostraMenu(false);
+    }, ms || 2200);
+  }
+  D.addEventListener("pointermove", function (e) {
+    if (e.pointerType !== "mouse" || aberto()) return;
+    var perto = e.clientY < 90 || e.clientY > innerHeight - 120;
+    if (perto) { mostraMenu(true); agendaFecha(); }
   });
   D.addEventListener("pointercancel", function () { x0 = null; });
 
@@ -587,5 +603,8 @@
   var inicial = (hash && D.getElementById(hash)) || D.getElementById(ler("pos", "") || "capa") || secoes[0];
   if (inicial.tagName !== "SECTION" && !inicial.classList.contains("vs")) inicial = inicial.closest("section") || secoes[0];
   refaz(inicial);
+  /* ao abrir, mostra a barra por alguns segundos para o leitor saber onde ficam as opções */
+  mostraMenu(true);
+  agendaFecha(3500);
   if (D.fonts && D.fonts.ready) D.fonts.ready.then(function () { refaz(leitura); });
 })();
