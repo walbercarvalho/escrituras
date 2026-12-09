@@ -10,7 +10,7 @@
     {
       "numero": "1",
       "original": "הא באדין חשבת בלבי די מן עירין הריאתא ומן קדישין הריא ולנפיל[ין]",
-      "analise": "הא באדין, eis então; חשבת perfeito Peal primeira pessoa de חשב, pensei; בלבי, em meu coração; די introduz conteúdo: מן עירין, dos vigilantes, plural; הריאתה perfeito feminino grávida/concebeu, sujeito feminino implícito; מן קדישין dos santos e הריא concebeu; ולנפיל[ין], pertencimento a gigantes/nefilin com sufixo plural restaurado. Não converter uma suspeita do narrador em fato do livro.",
+      "analise": "הא באדין, eis então; חשבת, חשב, perfeito Peal de primeira pessoa singular; בלבי, ב e coração com sufixo de primeira pessoa; די introduz conteúdo. מן עירין e מן קדישין repetem de com nomes plurais. הריאתא e הריא são analisados aqui como nomes, concepção/gravidez, não como dois verbos femininos: correção já exigida por N1. ולנפיל[ין], ו e ל, aos nefilin, com ין restaurado; o possuído não está escrito. [Vinha] e [pertencia o menino] são suplementos portugueses; o referente final continua [?].",
       "portugues": "Eis, então pensei em meu coração que dos irin (עירין, vigilantes) [vinha] a concepção, e dos santos [vinha] a gravidez, e aos nefilin (נפיל[ין], gigantes) [pertencia o menino] [?]"
     },
     {
@@ -58,7 +58,7 @@
     {
       "numero": "9",
       "original": "ואמרת יא אחי ויא מרי דכרלך על עדינתי א…[…]",
-      "analise": "ואמרת: e disse, feminino; יא אחי ויא מרי: vocativos irmão meu e senhor meu, não nomes próprios; דכרלך, lembrar/lembrar-te, imperativo reflexivo a consultar; על continua em 10, não é complemento já escrito em 9.",
+      "analise": "ואמרת, ו e perfeito Peal de אמר, terceira pessoa feminina singular no contexto, e disse. יא אחי ויא מרי: vocativos com sufixo de primeira pessoa, ó meu irmão e ó meu senhor. דכרלך: imperativo dirigido ao interlocutor masculino, lembra-te, com לך de interesse/reflexivo, sem afirmar tema reflexivo só pelo pronome. על está nesta linha antes de עדינתי, meu prazer, e não no início de II,10; a preposição rege a lembrança, de em português.",
       "portugues": "e disse: “Ó meu irmão e ó meu senhor, lembra-te de meu prazer [...]"
     },
     {
@@ -70,7 +70,7 @@
     {
       "numero": "11",
       "original": "[…]… שגי לבי עלי אדין אשתני vacat",
-      "analise": "[…] שגי לבי עלי אדין אשתני: muito meu coração sobre mim então mudou; voz do narrador e/ou citação não marcada formalmente. לא harmonizar repetições das reações; vacat encerra a fala de 10 antes de 11 na disposição.",
+      "analise": "[…] שגי, muito; לבי, coração com sufixo de primeira pessoa; עלי, literalmente sobre mim, em mim idiomaticamente; אדין, então; אשתני, שני, perfeito reflexivo de terceira pessoa masculina singular, se alterou, distinto do particípio de II,2. O vacat está depois da reação em II,11 e antes de וכדי חזת em II,12, não entre II,10 e II,11. A lacuna não fixa sozinha os limites da citação.",
       "portugues": "[...] muito meu coração em mim então se alterou."
     },
     {
@@ -82,20 +82,20 @@
     {
       "numero": "13",
       "original": "באדין אנסת רוחהא ועמי תמלל ולי תאמר יא מרי ויא אחי [דכרלך]",
-      "analise": "באדין אנסת רוחהא ועמי תמלל ולי תאמר: retomou/fortaleceu seu sopro, raiz אנס a consultar; ruach com sufixo feminino, não doutrina. Falou e disse comigo, construção verbal do discurso.",
+      "analise": "באדין, então; אנסת, אנס, perfeito Peal de terceira pessoa feminina singular, conteve/forçou; não se mantém como análise fechada a antiga hipótese retomou/fortaleceu. רוחהא, רוח com sufixo feminino de terceira pessoa, sua ruach, estado interior ainda [?], N9. ועמי, e comigo; תמלל, מלל, imperfeito Pael de terceira pessoa feminina singular no contexto, fala; ולי, e a mim; תאמר, אמר, imperfeito Peal de terceira pessoa feminina singular, diz. יא מרי ויא אחי, ó meu senhor e ó meu irmão; [דכרלך] é restauração editorial do imperativo. Jastrow I p.86/PDF102 e II p.1458/PDF775, reabertos em imagem.",
       "portugues": "então conteve sua ruach (רוחהא, espírito dela) [?], e comigo fala e a mim diz: “Ó meu senhor e ó meu irmão, [lembra-te de]"
     },
     {
       "numero": "14",
       "original": "עדינתי יאמיא אנה לך בקדישא רבא במלך שמ[י]א …[…]",
-      "analise": "עדינתי יאמיא אנה לך: meu prazer/deleite, raiz עדן; jurarei/juro a ti, ימא Afel primeira pessoa com fórmula de juramento. בקדישא רבא במלך שמ[י]א, pelo grande santo, pelo rei dos céus, yod parcialmente restaurado.",
-      "portugues": "meu prazer. Juro-te pelo Qaddisha (קדישא, Santo) grande, pelo Melekh de [shamayin] [...]"
+      "analise": "עדינתי, nome da família עדן com sufixo de primeira pessoa, meu prazer. יאמיא é forma de juramento em primeira pessoa no contexto; tema específico não demonstrado pela consulta antiga, conforme N11. אנה explicita eu; לך, a ti. בקדישא רבא, ב e título singular enfático com adjetivo, pelo Qaddisha grande; במלך שמ[י]א, ב e construto, pelo Melekh dos céus, com yod restaurado. Eu te juro preserva o pronome escrito, sem fixar silenciosamente o tema.",
+      "portugues": "meu prazer. Eu te juro pelo Qaddisha (קדישא, Santo) grande, pelo Melekh de [shamayin] [...]"
     },
     {
       "numero": "15",
       "original": "די מנך זרעא דן ומנך הריונא דן ומנך נצבת פריא[ דן …]",
-      "analise": "די מנך זרעא דן ומנך הריונא דן ומנך נצבת פריא[ דן …]: oração nominal repetida: de ti esta semente, esta gravidez, esta plantação de fruto; palavra demonstrativa final reconstruída. Preserve três declarações, não trocar todas por criança.",
-      "portugues": "que de ti [é] esta semente, e de ti [é] esta gravidez, e de ti [é] a plantação [deste] fruto [...]"
+      "analise": "די introduz o conteúdo do juramento. מנך é מן com sufixo de segunda pessoa masculina singular, de ti; repete-se três vezes, com dois ו preservados. זרעא e הריונא são nomes enfáticos, esta semente e esta gravidez; נצבת é nome em construção, planta de, com פריא, fruto, e דן restaurado. A mesma família nominal de I,1 recebe planta, Jastrow II p.927/PDF244. Os três [é] suprem ligação nominal; [deste] marca o demonstrativo restaurado. Não fundir os três membros.",
+      "portugues": "que de ti [é] esta semente, e de ti [é] esta gravidez, e de ti [é] a planta [deste] fruto [...]"
     },
     {
       "numero": "16",
@@ -106,49 +106,49 @@
     {
       "numero": "17",
       "original": "אנפיך כדנא עליך שנא ושחת ורוחך כדן עליבא .[… ארי אנה]",
-      "analise": "אנפיך כדנא עליך שנא ושחת ורוחך כדן עליבא רטת: teu rosto mudou e se deformou, e teu sopro/espírito aflito treme, רטת supralinear; pessoa passou para segunda pessoa na fala. O acréscimo pertence a 17, não a 18.",
-      "portugues": "teu rosto assim em ti mudou e se desfigurou, e tua ruach assim [está] aflita? [... pois eu]"
+      "analise": "אנפיך, nome formalmente plural com sufixo de segunda pessoa masculina singular, teu rosto; כדנא e כדן, assim; עליך, literalmente sobre ti, em ti idiomaticamente. שנא, forma singular da família שני/שנא, alteração, agora se alterou como em II,12; ושחת, ו e forma de desfiguração, sem apagar o caráter resultativo. ורוחך, ו e ruach com sufixo de segunda pessoa; עליבא, estado aflito. Não há רטת nesta linha: a atribuição da análise inicial foi corrigida em 06/12 e a análise corrente só foi sincronizada em 09/12. [… ארי אנה], pois eu, é restauração editorial.",
+      "portugues": "teu rosto assim em ti se alterou e se desfigurou, e tua ruach assim [está] aflita? [... pois eu]"
     },
     {
       "numero": "18",
       "original": "בקושט ממללא עמך vacat […]",
-      "analise": "[ארי אנה] בקושט ממללא עמך vacat […] באדין אנה למך: pois eu reconstruído; falando verdade contigo, particípio feminino; termina a fala e recomeça então eu Lemekh. Separar transição, sem pôr nome na boca dela.",
+      "analise": "בקושט, ב e nome, em verdade; ממללא, particípio Pael feminino singular de מלל, falando; עמך, com sufixo de segunda pessoa masculina singular, contigo. [Estou] é suplemento português. O vacat e a lacuna separam esta fala da retomada do narrador em II,19; não trazer באדין אנה למך para dentro desta linha.",
       "portugues": "em verdade [estou] falando contigo”. [...]"
     },
     {
       "numero": "19",
       "original": "באדין אנה למך רטת על מתושלח אבי וכולא לה חו[ית … חנוך]",
-      "analise": "על מתושלח אבי וכולא לה חו[ית … חנוך]: fui/junto a Metushelach meu pai e tudo a ele revelei, חוי Afel com final restaurado; Chanokh restaurado continua como complemento de 20.",
+      "analise": "באדין אנה למך, então eu, Lemekh. רטת é inserção elevada nesta linha, já conferida e presente na transcrição antes desta revisão; análise provisória como perfeito Peal de primeira pessoa singular, corri [?], ligada à família רהט, N14. על מתושלח אבי, a/junto de Metushelach, meu pai; וכולא לה, e tudo a ele, dativo com sufixo de terceira pessoa masculina singular; חו[ית], perfeito Afel de חוי, primeira pessoa, com final restaurado. חנוך é restauração editorial que se liga a seu pai em II,20. Não introduzir fui nem atribuir a corrida a II,17.",
       "portugues": "Então eu, Lemekh, corri [?] a Metushelach (Matusalém), meu pai, e tudo a ele [revelei] [... Chanokh (Enoque)]"
     },
     {
       "numero": "20",
       "original": "אבוהי וכולא מנה ביצבא ינדע בדי הוא רחים ורעי[ אלהא ועם קדישיא]",
-      "analise": "אבוהי וכולא מנה ביצבא ינדע בדי הוא רחים ורעי[ אלהא ועם קדישיא]: seu pai; saberia tudo por sua vontade, ינדע imperfeito; é amado e companheiro de Elaha, nome restaurado, e com santos restaurado. Não afirmar que a edição conserva todas as letras dos títulos.",
-      "portugues": "seu pai, e tudo dele, se quisesse, saberia, porque ele [é] amado e amigo [de Elaha (אלהא, Deus), e com os santos]"
+      "analise": "אבוהי, seu pai, retoma o nome restaurado em II,19. וכולא מנה, e tudo dele, מן com sufixo masculino singular. ביצבא tem análise não resolvida: a hipótese condicional da família צבא/צבי agora é marcada [?], com יצב/יציב como alternativa a estudar, N16. ינדע, ידע, imperfeito Peal de terceira pessoa masculina singular; o valor saberá/saberia depende da construção. בדי, porque; הוא, ele; רחים ורעי, amado e amigo, predicados com ו. אלהא ועם קדישיא estão restaurados e continuam em II,21. Não usar a leitura inglesa para fechar ביצבא.",
+      "portugues": "seu pai, e tudo dele, se quisesse [?], saberia, porque ele [é] amado e amigo [de Elaha (אלהא, Deus), e com os santos]"
     },
     {
       "numero": "21",
       "original": "עדבה פליג ולה מחוין כולא vacat וכדי שמע מתושל[ח פתגמיא אלן]",
-      "analise": "עדבה פליג ולה מחוין כולא: seu lote foi dividido/partilhado; a ele revelam tudo, verbo חוי Afel participial plural, sujeito implícito. Vocabulário recorda 1QS, mas a análise e a língua são aramaicas.",
+      "analise": "עדבה, lote com sufixo de terceira pessoa masculina singular; פליג, particípio passivo masculino singular de פלג, partilhado, e não um perfeito foi dividido demonstrado pela forma. [É] é suplemento português. ולה מחוין כולא, ו e dativo a ele, מחוין particípio Afel ativo masculino plural de חוי, revelam, tudo; os agentes não são nomeados. וכדי שמע מתושל[ח פתגמיא אלן], ו e oração temporal, e quando ouviu Metushelach estas palavras; שמע perfeito Peal de terceira pessoa masculina singular, final do nome e palavras finais restaurados.",
       "portugues": "seu lote [é] partilhado, e a ele revelam tudo. E quando ouviu Metushelach [estas palavras]"
     },
     {
       "numero": "22",
       "original": "רט לחנוך אבוהי למנדע מנה כולא בקושטא …[…]",
-      "analise": "וכדי שמע מתושל[ח פתגמיא אלן] רט לחנוך אבוהי למנדע: quando ouviu Metushelach estas palavras reconstruídas, correu a Chanokh seu pai para saber; רט correr, não רטת tremer de 17. Não confundir grafia próxima.",
-      "portugues": "correu a Chanokh, seu pai, para saber dele tudo em verdade [...]"
+      "analise": "רט, análise provisória como perfeito Peal de terceira pessoa masculina singular da família breve relacionada a רהט, correu [?]; a mesma reserva de רטת em II,19. לחנוך אבוהי, ל e nome, a Chanokh, seu pai. למנדע, ל e infinitivo Peal de ידע, para saber; מנה, dele; כולא, tudo; בקושטא, ב e nome enfático, em verdade. A oração de tempo começa em II,21, sem acrescentar outro ו em II,22. A referência antiga a tremor em II,17 estava superada.",
+      "portugues": "correu [?] a Chanokh, seu pai, para saber dele tudo em verdade [...]"
     },
     {
       "numero": "23",
       "original": "רעותה ואזל לארקבת לפרוין ותמן אשכחה לחנוך [אבוהי …]",
-      "analise": "מנה כולא בקושטא …[…] רעותה ואזל לארקבת לפרוין ותמן אשכחה: saber dele tudo em verdade; sua vontade liga-se a um verbo perdido. Foi a Arqabat para Parwayin, topônimos não identificados sem consulta; lá o encontrou.",
-      "portugues": "sua vontade [...] [?], e foi a Arqabat [?], a Parwayin [?], e ali o encontrou, a Chanokh, [seu pai ...]"
+      "analise": "רעותה, רעותא com sufixo masculino de terceira pessoa, sua vontade; ligação anterior perdida, sem verbo inventado. ואזל, ו e perfeito Peal de אזל, foi. לארקבת לפרוין, dois ל conservados, categoria e identidade dos termos pendentes. ותמן אשכחה לחנוך, ו e ali; אשכחה, שכח no Afel, perfeito de terceira pessoa masculina singular com objeto sufixado, encontrou-o, retomado por a Chanokh; [אבוהי], seu pai, restaurado. Não chamar os dois termos incertos de topônimos demonstrados.",
+      "portugues": "sua vontade [...], e foi a Arqabat [?], a Parwayin [?], e ali o encontrou, a Chanokh, [seu pai ...]"
     },
     {
       "numero": "24",
       "original": "[ו]אמר לחנוך אבוהי יא אבי ויא מרי די אנה לך את[ית …]",
-      "analise": "לחנוך [אבוהי …] [ו]אמר לחנוך אבוהי יא אבי ויא מרי די אנה לך את[ית …]: a Chanokh seu pai, parte reconstruída; e disse parcialmente reconstruído; meu pai/meu senhor, porque vim a ti, verbo de vir com final perdido.",
+      "analise": "[ו]אמר, conjunção restaurada e perfeito Peal de אמר, terceira pessoa masculina singular, [E] disse; לחנוך אבוהי, a Chanokh, seu pai. יא אבי ויא מרי, dois vocativos com sufixo de primeira pessoa e ו conservado. די liga a fala; אנה לך את[ית], eu a ti [vim], perfeito Peal de primeira pessoa de אתי com final restaurado. A citação não começa com as palavras de II,23.",
       "portugues": "[E] disse a Chanokh, seu pai: “Ó meu pai e ó meu senhor, que eu a ti [vim] [...]"
     },
     {
@@ -180,12 +180,12 @@
     {
       "id": "N1",
       "linhas": "1",
-      "texto": "O pensamento é de Lemekh, não uma confirmação do narrador sobre a origem do menino. Após a comparação, a análise inicial verbal de הריאתא / הריא foi corrigida para nomes: concepção e gravidez. Jastrow I, p. 366-367 / PDF 382-383, família הרה / הריון, documenta conceber/concepção, mas não prova toda a formação qumrânica. A atribuição final aos nefilin tem referente implícito; menino é suplemento, ainda [?]. Jastrow II, p. 1075 / PDF 392, עיר, guardião/anjo, e p. 924 / PDF 241, נפיל/נפילא, gigante. O sufixo ין de נפילין está restaurado, não a palavra inteira."
+      "texto": "O pensamento é de Lemekh, não confirmação da origem do menino. הריאתא e הריא recebem aqui análise nominal, concepção/gravidez; a análise inicial que as chamava verbos não acompanhou a correção do primeiro rascunho e foi retificada nos dados em 09/12/2026. Jastrow I p. 366-367 / PDF 382-383, imagens reabertas, documenta a família הרה em outro corpus, sem comprovar todas as formações desta linha. [Vinha] e [pertencia o menino] são suplementos portugueses, não restaurações do editor. O último referente não está escrito, por isso permanece [?]. As formas irin e nefilin continuam propostas registradas; o original נפיל[ין] conserva a restauração parcial de ין."
     },
     {
       "id": "N2",
       "linhas": "2-3",
-      "texto": "משתני e אתבהלת distinguem alteração do coração e alarme. Lemekh, למך, e Batenosh, בתאנוש, são propostas de grafia a partir das consoantes; vogais convencionais, sem etimologia fixada. Busca visual de למך em Jastrow II p. 704 / PDF 21 sem verbete próprio; busca dos nomes nos índices extraídos sem confirmação. Bitenosh é o nome tradicional usado no apoio, não uma vocalização demonstrada pela fonte."
+      "texto": "משתני e אתבהלת distinguem alteração do coração e alarme. Lemekh, למך, e Batenosh, בתאנוש, são propostas de grafia a partir das consoantes; vogais convencionais, sem etimologia fixada. Busca visual de למך em Jastrow II p. 704 / PDF 21 sem verbete próprio; busca dos nomes nos índices extraídos sem confirmação. Bitenosh é o nome tradicional usado no apoio, não uma vocalização demonstrada pela fonte. Revisão de 09/12/2026: עלי, literalmente sobre mim, foi vertido idiomaticamente dentro de mim/em mim em II,2.11.12; o mesmo vale para עליך em II,17. משתני é particípio reflexivo masculino singular; אשתני é perfeito reflexivo; שנא em 17 preserva a alteração, agora com o mesmo verbo português. Família שני/שנא em Jastrow II p. 1606 / PDF 923, reaberta em imagem. As páginas onomásticas anteriores desta nota não foram reabertas nesta revisão."
     },
     {
       "id": "N3",
@@ -205,22 +205,22 @@
     {
       "id": "N6",
       "linhas": "8",
-      "texto": "בחַלץ תקיף: ímpeto forte [?] conserva proposta de disposição interior intensa. Jastrow I p. 473 / PDF 489 documenta חלצים, lombos, e חלץ, retirar, mas não confirma o sentido completo da expressão qumrânica. O apoio interpreta fala muito dura; isso não foi importado como equivalente inequívoco."
+      "texto": "בחַלץ תקיף: com ímpeto forte [?] continua proposta. Jastrow I p. 473 / PDF 489, imagem reaberta em 09/12/2026, traz חלץ e חלצים, retirar e lombos; não demonstra a expressão interior qumrânica. A busca pela raiz חלץ, sem ב, não resolve o emprego. O impresso p. 28 / PDF 53, II,8, conserva a expressão; a interpretação de fala dura no apoio não foi convertida em tradução lexical certa."
     },
     {
       "id": "N7",
       "linhas": "9-10",
-      "texto": "עדינתי deriva da família עדן, deleite/prazer, Jastrow II p. 1045 / PDF 362. O contexto é sexual, mas não foi inserido adjetivo ausente. חום: calor, Jastrow I p. 435 / PDF 451; ענתא: período/hora, Jastrow II p. 1067 / PDF 384, ענתא/עינתא. Calor da hora [?] mantém os elementos; calor da relação é interpretação contextual possível, adotada pelo apoio."
+      "texto": "עדינתי é meu prazer. Em בחום ענתא, a dúvida está no sentido contextual de ענתא: hora/momento ou relação sexual. A referência antiga a Jastrow II p. 1067 / PDF 384 foi conferida e não documenta esta forma: ali está a família עידן. O verbete correto ענתא está em II p. 1097 / PDF 414, imagem aberta em 09/12/2026: dever conjugal e tempo/momento. Mantido calor da hora [?], com calor da relação como alternativa contextual, sem fechar a ambiguidade apenas pelo verbete. O ב de בחום e o על que já está em II,9 foram conferidos na imagem p. 28 / PDF 53."
     },
     {
       "id": "N8",
       "linhas": "10",
-      "texto": "נשמתי foi revisto de alma para respiração no contexto da lembrança do prazer; bainha traduz נדנהא, com sufixo feminino. Jastrow II p. 879 / PDF 196, נדן/נדנא, bainha/estojo, registra metaforicamente o corpo como estojo da alma. O apoio explicita respiração ofegante no peito, sentido plausível, mas mais resolvido que a imagem aramaica. Mantida a imagem com [?]; [estava] é suplemento."
+      "texto": "נשמתי: minha respiração, com sufixo de primeira pessoa. לגו é para dentro/dentro; נדנהא conserva o sufixo feminino, sua bainha. Jastrow II p. 879 / PDF 196, נדן/נדנא, imagem reaberta em 09/12/2026, documenta bainha/estojo e a metáfora do corpo como estojo da alma. Isso confirma o vocábulo, sem determinar a imagem sexual desta passagem. Mantêm-se a bainha e [?], sem substituir silenciosamente por peito; [estava] é suplemento português. Não se restaura uma ação verbal ausente."
     },
     {
       "id": "N9",
       "linhas": "11-13",
-      "texto": "Não se fundiram as alterações do coração e do rosto. Em 13, אנסת é perfeito feminino de אנס; Jastrow I p. 86 / PDF 102 documenta pressionar/conter na entrada aramaica. Conteve sua ruach [?] é proposta: o apoio interpreta suprimiu sua raiva, mas espírito/sopro/estado interior permite mais de uma leitura. תמלל / תאמר são formas não passadas no discurso, preservadas como fala/diz."
+      "texto": "אנסת é perfeito de terceira pessoa feminina singular de אנס. Jastrow I p. 86 / PDF 102, entrada aramaica אנס, imagem reaberta em 09/12/2026, inclui forçar, pressionar e conter; não define sozinho o estado interior da personagem. Conteve sua ruach [?] permanece provisório, sem trocar ruach por raiva como certeza. O impresso p. 28 / PDF 53 mantém תמלל e תאמר no não passado: fala e diz, terceira pessoa feminina no contexto, com עמי, comigo, e לי, a mim. As reações do coração, do rosto e da ruach não foram fundidas."
     },
     {
       "id": "N10",
@@ -230,12 +230,12 @@
     {
       "id": "N11",
       "linhas": "14",
-      "texto": "יאמיא introduz juramento em primeira pessoa. Jastrow I p. 580 / PDF 596, ימא/ימי, jurar, e Afel causar juramento. A análise inicial chamou Afel a forma da linha; o verbete não confirma essa identificação específica: a classificação do tema fica em aberto, sem alterar a tradução juro-te. שמ[י]א contém uma só letra restaurada; [shamayin] no português marca restauração parcial, não perda de todo o nome aramaico. O título divino קדישא é preservado como Qaddisha, Santo, por F10; grande traduz רבא, adjetivo. Jastrow II p. 1315 / PDF 632, קדיש/קדישא, aramaico santo/sagrado. As ocorrências plurais dos santos não foram convertidas automaticamente no título singular divino."
+      "texto": "יאמיא introduz juramento em primeira pessoa. Jastrow I p. 580 / PDF 596, ימא/ימי, jurar, e Afel causar juramento. A análise inicial chamou Afel a forma da linha; o verbete não confirma essa identificação específica: a classificação do tema fica em aberto, sem alterar a tradução juro-te. שמ[י]א contém uma só letra restaurada; [shamayin] no português marca restauração parcial, não perda de todo o nome aramaico. O título divino קדישא é preservado como Qaddisha, Santo, por F10; grande traduz רבא, adjetivo. Jastrow II p. 1315 / PDF 632, קדיש/קדישא, aramaico santo/sagrado. As ocorrências plurais dos santos não foram convertidas automaticamente no título singular divino. Revisão de 09/12/2026: אנה está expresso e passa ao português como Eu te juro. A análise corrente deixa o tema de יאמיא em aberto, como a própria nota já exigia; não reafirma Afel como classificação demonstrada. A consulta antiga sobre jurar e a consulta do título divino não foram repetidas nesta revisão."
     },
     {
       "id": "N12",
       "linhas": "15-16",
-      "texto": "Repetidos de ti, semente, gravidez e plantação do fruto. נצבת continua a família de I,1, Jastrow II p. 927 / PDF 244. [Deste] corresponde a דן restaurado; [é] são suplementos nominais. A pergunta da linha 16 é restauração editorial e continua na linha seguinte; a fonte não conserva todas essas palavras."
+      "texto": "Mantidos os três de ti e os três membros: semente, gravidez e planta do fruto. נצבת é o nome em construção correspondente a נצבתא de I,1, vertido planta nesta revisão; Jastrow II p. 927 / PDF 244, imagem reaberta em 09/12/2026. [Deste] corresponde ao דן restaurado; [é] são suplementos portugueses das orações nominais, sem verbo expresso na fonte. A pergunta de II,16 é restauração editorial e continua em II,17. Não se tratou a restauração como texto integralmente conservado."
     },
     {
       "id": "N13",
@@ -245,7 +245,7 @@
     {
       "id": "N14",
       "linhas": "18-19",
-      "texto": "O vacat e a retomada Então eu, Lemekh separam a fala da mulher e a narração. A inserção רטת pertence a 19: primeira pessoa, corri, seguida de על, a/junto de. Corrigido [fui] do primeiro fechamento. Jastrow II p. 1454 / PDF 771, רהט aramaico, correr, oferece a família sem confirmar isoladamente a grafia breve qumrânica; permanece [?] nessa identificação morfológica. O apoio marca ran como intervenção. Não existe agora um verbo tremer em 17."
+      "texto": "O vacat em II,18 separa a fala e a narração. O impresso p. 30 / PDF 55, II,19, tem רטת elevado depois de Lemekh; não há nova retificação de transcrição nesta revisão, pois os dados já o colocavam aí. A análise antiga ainda o atribuía a II,17 e foi corrigida. Jastrow II p. 1454 / PDF 771, רהט, correr/ser rápido, reaberto em imagem em 09/12/2026, não fornece ali uma entrada própria para רטת. Conservado corri [?], primeira pessoa pelo ת no contexto. A mesma limitação passa a ser marcada em רט, correu [?], II,22; não se voltou à interpretação de tremor."
     },
     {
       "id": "N15",
@@ -255,22 +255,22 @@
     {
       "id": "N16",
       "linhas": "20",
-      "texto": "ביצבא é interpretado como construção condicional com צבא/צבי, querer. Consulta Jastrow II p. 1258 / PDF 575, צבא/צבי, escolher/desejar; grafia e segmentação qumrânicas não são demonstradas por esse verbete. Mantido se quisesse, conservando o caráter possível do saber e sem importar para a linha o certamente do apoio. Elaha, אלהא, está restaurado: Jastrow I p. 66-67 / PDF 82-83, אלה/אלהא, Deus. Também restaurados os santos que continuam em 21. Não se identifica aqui um cânon ou um relato externo."
+      "texto": "ביצבא: se quisesse [?] é mantido provisoriamente, agora com dúvida explícita. O impresso p. 30 / PDF 55, II,20, não apresenta uma partícula condicional isolada; a análise antiga atribuía toda a construção a צבא/צבי, querer, Jastrow II p. 1258 / PDF 575. Essa página e I p. 588-589 / PDF 604-605, יצב/יציב, firme/certo, foram abertas em imagem em 09/12/2026. A alternativa de expressão de certeza precisa de comprovação da grafia qumrânica; não se troca por certamente com base no inglês ou em semelhança. ינדע é imperfeito Peal de terceira pessoa masculina singular, saberá/saberia conforme a construção ainda discutida. Elaha e com os santos estão restaurados. A consulta histórica da família אלה não foi repetida nesta revisão."
     },
     {
       "id": "N17",
       "linhas": "21-22",
-      "texto": "פליג é particípio passivo da partilha do lote; מחוין, particípio ativo plural, revelam, sem completar os agentes. Corrigida a distribuição do primeiro rascunho: שמע, ouviu, é conservado antes de Metushelach; as palavras seguintes estão restauradas. רט, correu, pode representar forma breve/defectiva da família רהט, Jastrow II p. 1454 / PDF 771, correr/ser rápido. A mesma página não fornece uma entrada própria para a grafia exata רט; a identificação é contextual, em relação com a primeira pessoa רטת de 19, não com um verbo tremer de 17."
+      "texto": "פליג em II,21 é particípio passivo masculino singular: partilhado; [é] supre a ligação nominal. מחוין é particípio Afel ativo plural de חוי, revelam, sem sujeito expresso. שמע, ouviu, está antes de Metushelach; o final do nome e estas palavras são restaurados. Em II,22, רט recebe agora correu [?], pois foi relacionado à mesma família breve de רטת, II,19, mas a identificação não está comprovada por um verbete exato. Jastrow II p. 1454 / PDF 771, רהט, imagem reaberta em 09/12/2026. למנדע é infinitivo Peal de ידע, para saber. O ו de וכדי em II,21 permanece como e; רט inicia II,22 sem ו, portanto não recebe outro e."
     },
     {
       "id": "N18",
       "linhas": "23",
-      "texto": "Sua vontade depende de contexto perdido; não foi inventado o verbo que regia a expressão. Arqabat [?] preserva לארקבת, que o apoio interpreta nível superior, não necessariamente nome de local. A categoria e o sentido permanecem em aberto. Parwayin [?], פרוין, também tem vocalização e identificação geográfica incertas; busca visual em Jastrow II p. 1221 / PDF 538 não confirmou verbete exato. Não foi localizado um lugar moderno nem estabelecida etimologia."
+      "texto": "רעותה: sua vontade, com o nome רעותא e sufixo de terceira pessoa; Jastrow II p. 1486 / PDF 803, imagem aberta em 09/12/2026. Retirado o [?] dessa identificação lexical, sem recuperar a ligação com o trecho perdido nem inventar seu verbo. Arqabat [?] preserva ארקבת: sua categoria continua incerta. Jastrow I p. 121 / PDF 137 traz ארכבתא, camada superior, com outras consoantes e outra ordem; não é demonstração da forma recebida. Parwayin [?], פרוין, continua sem identificação: II p. 1221 / PDF 538 foi reaberta e não confirma ali o nome. As buscas pelas bases ארקב/ארכב e פרו não autorizam concluir ausência em todo o dicionário. Nenhum nome, vogal convencional ou localização recebeu aprovação nesta revisão."
     },
     {
       "id": "N19",
       "linhas": "24-26",
-      "texto": "Em 24 o início de ואמר e o final de אתית estão restaurados. [Vim] sinaliza restauração parcial. A linha 25 conserva letras partidas no fim, sem palavra portuguesa segura: foi retirada do rascunho a duplicação a ti para esse resto. דחיל em 26 pode ser nome/adjetivo ou forma participial sem sujeito conservado: temeroso diante de ti [?]. Jastrow I p. 292 / PDF 308, דחל/דחיל, temer/temeroso; o verbete não recompõe o sujeito perdido."
+      "texto": "Em II,24, [ו] e o final de את[ית] são restaurados; [E] e [vim] mantêm essa informação. Em II,25, אתית é perfeito de primeira pessoa, vim; אל תרגז é proibição dirigida à segunda pessoa, não te irrites. ואמר admite discussão de tempo na fala: a análise antiga dizia direi e o português diz digo-te; a revisão mantém o presente performativo, sem declarar que a forma seja inequivocamente futuro. As letras finais partidas continuam sem palavra inventada. Em II,26, דחיל pode ser adjetivo/particípio, temeroso, Jastrow I p. 292 / PDF 308, imagem reaberta em 09/12/2026. O sujeito e a ligação com לעליך continuam incertos; a família de entrada/ir a alguém, עלל, também foi conferida em II p. 1083-1084 / PDF 400-401. Temeroso diante de ti [?] permanece hipótese, sem concluir a regência pela existência do verbete de temor."
     },
     {
       "id": "N20",
@@ -286,5 +286,10 @@
   "apoio_paginas_pdf": [
     54,
     56
-  ]
+  ],
+  "revisao_2026_12_09": {
+    "lote": "I-II",
+    "estado": "rascunho revisto; aprovação de Walber pendente",
+    "relatorio": "revisao/lote-I-II/RELATORIO.md"
+  }
 }

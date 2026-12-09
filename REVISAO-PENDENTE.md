@@ -175,13 +175,14 @@ Acrescentados 32 itens em 25 linhas: VIII tem 18 marcadores em 14 linhas; IX, 14
 Acrescentados 34 itens em 29 linhas: X tem 15 ocorrências em 14 linhas; XI, 19 em 15. Os 89 itens anteriores continuam abertos. Total: 123 ocorrências em 106 linhas. Cada item novo tem original e proposta completos, posição do marcador, motivo e nota nos arquivos -revisao-pendente.json. Fonte: X, p. 94,96 / PDF 119,121; XI, p. 96,98 / PDF 121,123. O tratado está integral em rascunho; nenhuma dúvida foi validada pelo encerramento.
 
 
-## Gênesis Apócrifo, 1QapGen ar, I-II, 06/12/2026
+## Gênesis Apócrifo, 1QapGen ar, I-II: revisão de 09/12/2026
 
-18 ocorrências em 14 registros: I, sete em seis; II, onze em oito. Cada arquivo -revisao-pendente.json preserva original completo, proposta portuguesa, ocorrência, motivo e notas. As 123 pendências de 1QS permanecem abertas. Nenhum item foi validado.
+Estado atual: 18 marcas em 15 registros, sendo I seis em cinco e II doze em dez. Antes: 18 em 14 registros. Fecharam duas dúvidas lexicais: I,1, planta, e o primeiro marcador de II,23, sua vontade. Foram acrescentadas duas: II,20, se quisesse, e II,22, correu. As dezesseis marcas antigas restantes permanecem abertas; quatorze têm notas reformuladas e duas, I,10 e II,4, mantêm a nota anterior após a consulta. Isso não valida as passagens nem aprova os nomes.
 
-| ID | Passagem | Nota | Entrega |
+Original e proposta antiga das dúvidas fechadas: [fechadas.json](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-I-II/fechadas.json). Todas as marcas antigas e as novas: [auditoria das dúvidas](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-I-II/auditoria-duvidas.json). Os identificadores históricos de Arqabat e Parwayin foram preservados; seu número final não foi reaproveitado quando o primeiro marcador da linha fechou. O campo ocorrência informa a posição atual.
+
+| ID | Passagem atual | Notas | Entrega |
 |---|---|---|---|
-| 1QAPGEN-I-1-1 | I,1, marcador 1 | N1 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-I.md) |
 | 1QAPGEN-I-10-1 | I,10, marcador 1 | N5 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-I.md) |
 | 1QAPGEN-I-26-1 | I,26, marcador 1 | N7, N8 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-I.md) |
 | 1QAPGEN-I-26-2 | I,26, marcador 2 | N7, N8 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-I.md) |
@@ -195,9 +196,10 @@ Acrescentados 34 itens em 29 linhas: X tem 15 ocorrências em 14 linhas; XI, 19 
 | 1QAPGEN-II-10-2 | II,10, marcador 2 | N7, N8 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-II.md) |
 | 1QAPGEN-II-13-1 | II,13, marcador 1 | N9 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-II.md) |
 | 1QAPGEN-II-19-1 | II,19, marcador 1 | N14 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-II.md) |
-| 1QAPGEN-II-23-1 | II,23, marcador 1 | N18 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-II.md) |
-| 1QAPGEN-II-23-2 | II,23, marcador 2 | N18 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-II.md) |
-| 1QAPGEN-II-23-3 | II,23, marcador 3 | N18 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-II.md) |
+| 1QAPGEN-II-20-1 | II,20, marcador 1 | N16 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-II.md) |
+| 1QAPGEN-II-22-1 | II,22, marcador 1 | N17 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-II.md) |
+| 1QAPGEN-II-23-2 | II,23, marcador 1 | N18 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-II.md) |
+| 1QAPGEN-II-23-3 | II,23, marcador 2 | N18 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-II.md) |
 | 1QAPGEN-II-26-1 | II,26, marcador 1 | N19 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-II.md) |
 
 
@@ -821,3 +823,7 @@ Nova marca: 22:22, se levantaram[?] ... se levantarão (antes foram tirados ... 
 Notas ampliadas com o aparato e os verbetes, sem troca no texto: 16:4, 16:18, 16:24, 16:31, 18:12, 19:10, 19:19, 20:2, 20:4, 20:6, 21:12 (arbat), 21:20, 22:13, 22:28, 23:21, 24:19 e 25:14.
 
 Achados da releitura sem troca, para revisão futura: 19:22 ይትኌለቁ no plural (será contada); 21:4, o ለ de ወለእለ; 21:20 ትትዐቀብ, passivo ou reflexivo; 22:13, o -ሃ de ወአዳምሃ; 22:21 ይደምሰስ, talvez ይደመሰስ no impresso (dúvida de letra, F37 não concluída); 23:15 ለቀደምት; 23:16 ወየማነ, talvez ን no impresso; 23:22 ብልዐት, devoramento na análise; 23:25 [de anos] da análise; 24:16 e 24:18, sufixo singular -ዎ contra -nos; 25:4, verbos negados de primeira pessoa com ይ- (como 10:8); 25:19, indicativo ou optativo.
+
+## 1QapGen: resumo da revisão parcial de 09/12/2026
+
+I-II revistas, demais lotes aguardam o aval previsto na F53. No conjunto de 17 colunas e apêndice: 128 marcas em 103 registros, antes 128 em 102. As demais seções datadas acima registram os lotes do rascunho original; os totais parciais que elas citam são históricos. [Relatório atual](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-I-II/RELATORIO.md).

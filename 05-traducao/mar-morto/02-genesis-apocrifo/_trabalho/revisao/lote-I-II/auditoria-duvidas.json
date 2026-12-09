@@ -1,0 +1,256 @@
+[
+  {
+    "id": "1QAPGEN-I-1-1",
+    "unidade": "I,1",
+    "original": "[…]… ועם נצבתא",
+    "proposta_antes": "[...] e com a plantação [?]",
+    "proposta_depois": "[...] e com a planta",
+    "decisao": "fechada lexicalmente",
+    "paginas_abertas": [
+      "II:927/PDF244"
+    ],
+    "motivo": "Nome planta documentado; referente perdido conservado como lacuna."
+  },
+  {
+    "id": "1QAPGEN-I-10-1",
+    "unidade": "I,10",
+    "original": "[… ]מן קצת",
+    "proposta_antes": "[...] desde o fim [?]",
+    "proposta_depois": "[...] desde o fim [?]",
+    "decisao": "manter",
+    "paginas_abertas": [
+      "II:1409/PDF726"
+    ],
+    "motivo": "Fim e parte estão documentados; falta o complemento que decidiria o sentido."
+  },
+  {
+    "id": "1QAPGEN-I-26-1",
+    "unidade": "I,26",
+    "original": "[…]רה ובמשלהן לכון שלה הוא",
+    "proposta_antes": "[...] e no descanso deles [?], para vós [haverá] tranquilidade [?]",
+    "proposta_depois": "[...] e no descanso deles [?], para vós [haverá] tranquilidade [?]",
+    "decisao": "reformular",
+    "paginas_abertas": [
+      "II:855-856/PDF172-173",
+      "II:1582-1583/PDF899-900"
+    ],
+    "motivo": "Nem a análise integral de ובמשלהן nem a construção שלה הוא foi demonstrada; o futuro do suplemento é interpretativo."
+  },
+  {
+    "id": "1QAPGEN-I-26-2",
+    "unidade": "I,26",
+    "original": "[…]רה ובמשלהן לכון שלה הוא",
+    "proposta_antes": "[...] e no descanso deles [?], para vós [haverá] tranquilidade [?]",
+    "proposta_depois": "[...] e no descanso deles [?], para vós [haverá] tranquilidade [?]",
+    "decisao": "reformular",
+    "paginas_abertas": [
+      "II:855-856/PDF172-173",
+      "II:1582-1583/PDF899-900"
+    ],
+    "motivo": "Nem a análise integral de ובמשלהן nem a construção שלה הוא foi demonstrada; o futuro do suplemento é interpretativo."
+  },
+  {
+    "id": "1QAPGEN-I-27-1",
+    "unidade": "I,27",
+    "original": "[…]לארעא ולמחת להא …",
+    "proposta_antes": "[...] à terra e para descer a ela [?] [...]",
+    "proposta_depois": "[...] à terra e para descer a ela [?] [...]",
+    "decisao": "reformular",
+    "paginas_abertas": [
+      "II:897/PDF214",
+      "II:760/PDF77"
+    ],
+    "motivo": "Busca sem ל e mem infinitivo: נחת e מחא; não se fecha a formação e o contexto só pelo parentesco."
+  },
+  {
+    "id": "1QAPGEN-I-28-1",
+    "unidade": "I,28",
+    "original": "[… לא יד]עין מא למעבד אנשא לארעא",
+    "proposta_antes": "[...] [não sabem] o que fazer; humanos à terra [?]",
+    "proposta_depois": "[...] [não sabem] o que fazer; humanos à terra [?]",
+    "decisao": "manter",
+    "paginas_abertas": [
+      "II:1035/PDF352"
+    ],
+    "motivo": "O infinitivo de fazer é legível; a relação de humanos com à terra está perdida."
+  },
+  {
+    "id": "1QAPGEN-I-29-1",
+    "unidade": "I,29",
+    "original": "[…] להון עבד ואף לכול בשרא",
+    "proposta_antes": "[...] a eles fez [?], e também a toda carne",
+    "proposta_depois": "[...] a eles fez [?], e também a toda carne",
+    "decisao": "reformular",
+    "paginas_abertas": [
+      "II:1035/PDF352"
+    ],
+    "motivo": "Perfeito e particípio Peal coincidem nas consoantes; há ainda homografia nominal."
+  },
+  {
+    "id": "1QAPGEN-II-1-1",
+    "unidade": "II,1",
+    "original": "הא באדין חשבת בלבי די מן עירין הריאתא ומן קדישין הריא ולנפיל[ין]",
+    "proposta_antes": "Eis, então pensei em meu coração que dos irin (עירין, vigilantes) [vinha] a concepção, e dos santos [vinha] a gravidez, e aos nefilin (נפיל[ין], gigantes) [pertencia o menino] [?]",
+    "proposta_depois": "Eis, então pensei em meu coração que dos irin (עירין, vigilantes) [vinha] a concepção, e dos santos [vinha] a gravidez, e aos nefilin (נפיל[ין], gigantes) [pertencia o menino] [?]",
+    "decisao": "manter",
+    "paginas_abertas": [
+      "I:366-367/PDF382-383"
+    ],
+    "motivo": "Nomes de concepção/gravidez; o referente de pertencimento aos nefilin continua suprido."
+  },
+  {
+    "id": "1QAPGEN-II-4-1",
+    "unidade": "II,4",
+    "original": "[הא] אנה מועד בעליא במרה רבותא במלך כול ע[למים …]",
+    "proposta_antes": "[Eis], eu [te] adjuro [?] por Ilaya (עליא, Altíssimo), por Mareh (מרה, Senhor da) grandeza, pelo Melekh (מלך, Rei) de todas as [eternidades] [...]",
+    "proposta_depois": "[Eis], eu [te] adjuro [?] por Ilaya (עליא, Altíssimo), por Mareh (מרה, Senhor da) grandeza, pelo Melekh (מלך, Rei) de todas as [eternidades] [...]",
+    "decisao": "manter",
+    "paginas_abertas": [
+      "II:1048/PDF365"
+    ],
+    "motivo": "Busca de מועד por עוד: chamar por testemunha documentado em hebraico; a construção aramaica não fica provada."
+  },
+  {
+    "id": "1QAPGEN-II-8-1",
+    "unidade": "II,8",
+    "original": "אדין בתאנוש אנתתי בחלץ תקיף עמי מללת וב…[…]",
+    "proposta_antes": "Então Batenosh, minha mulher, com ímpeto forte [?] comigo falou, e [...]",
+    "proposta_depois": "Então Batenosh, minha mulher, com ímpeto forte [?] comigo falou, e [...]",
+    "decisao": "reformular",
+    "paginas_abertas": [
+      "I:473/PDF489"
+    ],
+    "motivo": "Busca de בחלץ por חלץ: lombos/retirar não demonstra ímpeto no contexto qumrânico."
+  },
+  {
+    "id": "1QAPGEN-II-10-1",
+    "unidade": "II,10",
+    "original": "בחום ענתא ונשמתי לגו נדנהא ואנה בקושט כולא אחוינך […]",
+    "proposta_antes": "no calor da hora [?], e minha respiração [estava] dentro de sua bainha [?]. E eu, em toda verdade, te revelarei [...]",
+    "proposta_depois": "no calor da hora [?], e minha respiração [estava] dentro de sua bainha [?]. E eu, em toda verdade, te revelarei [...]",
+    "decisao": "reformular",
+    "paginas_abertas": [
+      "II:1067/PDF384",
+      "II:1097/PDF414",
+      "II:879/PDF196"
+    ],
+    "motivo": "Verbete correto ענתא localizado; tempo e dever conjugal concorrem. Bainha é documentada, a metáfora continua aberta."
+  },
+  {
+    "id": "1QAPGEN-II-10-2",
+    "unidade": "II,10",
+    "original": "בחום ענתא ונשמתי לגו נדנהא ואנה בקושט כולא אחוינך […]",
+    "proposta_antes": "no calor da hora [?], e minha respiração [estava] dentro de sua bainha [?]. E eu, em toda verdade, te revelarei [...]",
+    "proposta_depois": "no calor da hora [?], e minha respiração [estava] dentro de sua bainha [?]. E eu, em toda verdade, te revelarei [...]",
+    "decisao": "reformular",
+    "paginas_abertas": [
+      "II:1067/PDF384",
+      "II:1097/PDF414",
+      "II:879/PDF196"
+    ],
+    "motivo": "Verbete correto ענתא localizado; tempo e dever conjugal concorrem. Bainha é documentada, a metáfora continua aberta."
+  },
+  {
+    "id": "1QAPGEN-II-13-1",
+    "unidade": "II,13",
+    "original": "באדין אנסת רוחהא ועמי תמלל ולי תאמר יא מרי ויא אחי [דכרלך]",
+    "proposta_antes": "então conteve sua ruach (רוחהא, espírito dela) [?], e comigo fala e a mim diz: “Ó meu senhor e ó meu irmão, [lembra-te de]",
+    "proposta_depois": "então conteve sua ruach (רוחהא, espírito dela) [?], e comigo fala e a mim diz: “Ó meu senhor e ó meu irmão, [lembra-te de]",
+    "decisao": "manter",
+    "paginas_abertas": [
+      "I:86/PDF102",
+      "II:1458/PDF775"
+    ],
+    "motivo": "אנס documenta conter/forçar; רוח admite espírito, disposição e sopro, sem equivalência automática com raiva."
+  },
+  {
+    "id": "1QAPGEN-II-19-1",
+    "unidade": "II,19",
+    "original": "באדין אנה למך רטת על מתושלח אבי וכולא לה חו[ית … חנוך]",
+    "proposta_antes": "Então eu, Lemekh, corri [?] a Metushelach (Matusalém), meu pai, e tudo a ele [revelei] [... Chanokh (Enoque)]",
+    "proposta_depois": "Então eu, Lemekh, corri [?] a Metushelach (Matusalém), meu pai, e tudo a ele [revelei] [... Chanokh (Enoque)]",
+    "decisao": "manter",
+    "paginas_abertas": [
+      "II:1454/PDF771"
+    ],
+    "motivo": "Busca de רטת por רהט; a entrada não comprova diretamente a forma curta."
+  },
+  {
+    "id": "1QAPGEN-II-23-1",
+    "unidade": "II,23",
+    "original": "רעותה ואזל לארקבת לפרוין ותמן אשכחה לחנוך [אבוהי …]",
+    "proposta_antes": "sua vontade [...] [?], e foi a Arqabat [?], a Parwayin [?], e ali o encontrou, a Chanokh, [seu pai ...]",
+    "proposta_depois": "sua vontade [...], e foi a Arqabat [?], a Parwayin [?], e ali o encontrou, a Chanokh, [seu pai ...]",
+    "decisao": "fechada lexicalmente",
+    "paginas_abertas": [
+      "II:1486/PDF803",
+      "I:121/PDF137",
+      "II:1221/PDF538"
+    ],
+    "motivo": "Fecha só vontade, רעותא com sufixo. ארכבתא tem consoantes diferentes de ארקבת; Parwayin permanece não identificado."
+  },
+  {
+    "id": "1QAPGEN-II-23-2",
+    "unidade": "II,23",
+    "original": "רעותה ואזל לארקבת לפרוין ותמן אשכחה לחנוך [אבוהי …]",
+    "proposta_antes": "sua vontade [...] [?], e foi a Arqabat [?], a Parwayin [?], e ali o encontrou, a Chanokh, [seu pai ...]",
+    "proposta_depois": "sua vontade [...], e foi a Arqabat [?], a Parwayin [?], e ali o encontrou, a Chanokh, [seu pai ...]",
+    "decisao": "fechar parcialmente",
+    "paginas_abertas": [
+      "II:1486/PDF803",
+      "I:121/PDF137",
+      "II:1221/PDF538"
+    ],
+    "motivo": "Fecha só vontade, רעותא com sufixo. ארכבתא tem consoantes diferentes de ארקבת; Parwayin permanece não identificado."
+  },
+  {
+    "id": "1QAPGEN-II-23-3",
+    "unidade": "II,23",
+    "original": "רעותה ואזל לארקבת לפרוין ותמן אשכחה לחנוך [אבוהי …]",
+    "proposta_antes": "sua vontade [...] [?], e foi a Arqabat [?], a Parwayin [?], e ali o encontrou, a Chanokh, [seu pai ...]",
+    "proposta_depois": "sua vontade [...], e foi a Arqabat [?], a Parwayin [?], e ali o encontrou, a Chanokh, [seu pai ...]",
+    "decisao": "fechar parcialmente",
+    "paginas_abertas": [
+      "II:1486/PDF803",
+      "I:121/PDF137",
+      "II:1221/PDF538"
+    ],
+    "motivo": "Fecha só vontade, רעותא com sufixo. ארכבתא tem consoantes diferentes de ארקבת; Parwayin permanece não identificado."
+  },
+  {
+    "id": "1QAPGEN-II-26-1",
+    "unidade": "II,26",
+    "original": "דחיל לעליך …[…]",
+    "proposta_antes": "temeroso diante de ti [?] [...]",
+    "proposta_depois": "temeroso diante de ti [?] [...]",
+    "decisao": "reformular",
+    "paginas_abertas": [
+      "I:292/PDF308",
+      "II:1083-1084/PDF400-401"
+    ],
+    "motivo": "דחל confirma temor, mas a ligação com לעליך continua discutível; consultada também a família de entrar."
+  },
+  {
+    "id": "1QAPGEN-II-20-1",
+    "unidade": "II,20",
+    "original": "אבוהי וכולא מנה ביצבא ינדע בדי הוא רחים ורעי[ אלהא ועם קדישיא]",
+    "proposta_depois": "seu pai, e tudo dele, se quisesse [?], saberia, porque ele [é] amado e amigo [de Elaha (אלהא, Deus), e com os santos]",
+    "decisao": "nova marca",
+    "paginas_abertas": [
+      "I:588-589/PDF604-605",
+      "II:1258/PDF575"
+    ],
+    "motivo": "ביצבא: se quisesse [?] é mantido provisoriamente, agora com dúvida explícita. O impresso p. 30 / PDF 55, II,20, não apresenta uma partícula condicional isolada; a análise antiga atribuía toda a construção a צבא/צבי, querer, Jastrow II p. 1258 / PDF 575. Essa página e I p. 588-589 / PDF 604-605, יצב/יציב, firme/certo, foram abertas em imagem em 09/12/2026. A alternativa de expressão de certeza precisa de comprovação da grafia qumrânica; não se troca por certamente com base no inglês ou em semelhança. ינדע é imperfeito Peal de terceira pessoa masculina singular, saberá/saberia conforme a construção ainda discutida. Elaha e com os santos estão restaurados. A consulta histórica da família אלה não foi repetida nesta revisão."
+  },
+  {
+    "id": "1QAPGEN-II-22-1",
+    "unidade": "II,22",
+    "original": "רט לחנוך אבוהי למנדע מנה כולא בקושטא …[…]",
+    "proposta_depois": "correu [?] a Chanokh, seu pai, para saber dele tudo em verdade [...]",
+    "decisao": "nova marca",
+    "paginas_abertas": [
+      "II:1454/PDF771"
+    ],
+    "motivo": "פליג em II,21 é particípio passivo masculino singular: partilhado; [é] supre a ligação nominal. מחוין é particípio Afel ativo plural de חוי, revelam, sem sujeito expresso. שמע, ouviu, está antes de Metushelach; o final do nome e estas palavras são restaurados. Em II,22, רט recebe agora correu [?], pois foi relacionado à mesma família breve de רטת, II,19, mas a identificação não está comprovada por um verbete exato. Jastrow II p. 1454 / PDF 771, רהט, imagem reaberta em 09/12/2026. למנדע é infinitivo Peal de ידע, para saber. O ו de וכדי em II,21 permanece como e; רט inicia II,22 sem ו, portanto não recebe outro e."
+  }
+]

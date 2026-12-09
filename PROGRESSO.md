@@ -403,3 +403,10 @@ Escopo A+B+C+D decidido por Walber (F49). [Plano da revisão](PLANO-REVISAO-JUBI
 - Lote 11-15 (frentes A e C): feito. 94 trocas, 45 de 142 versículos com o texto mudado, marcas [?] do lote de 25 para 16; no livro, 241 para 220. [Relatório](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-11-15/RELATORIO.md). Sem parada (F51).
 - Lote 16-20 (frentes A e C): feito. 76 trocas, 42 de 112 versículos com o texto mudado, marcas [?] do lote de 16 para 13. [Relatório](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-16-20/RELATORIO.md).
 - Lote 21-25 (frentes A e C): feito. 74 trocas, 39 de 144 versículos com o texto mudado, 1 retificação de transcrição (24:33), marcas [?] do lote de 30 para 22; no livro, 220 para 209. [Relatório](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-21-25/RELATORIO.md).
+
+## Gênesis Apócrifo: revisão parcial de I-II, 09/12/2026
+
+- Concluído neste lote: 39 registros editoriais relidos, 36 com palavras e três intervalos/vestígios sem palavra traduzível; 34 notas conferidas; 40 conjunções cotejadas. Foram registradas 49 propostas, aceitas 45 e recusadas quatro: sete trocas no português, vinte nas notas e dezoito nas análises. Não houve nova retificação da transcrição.
+- Dúvidas do lote: 18 em 14 registros antes; 18 em 15 agora. Duas lexicais fechadas, duas marcas novas; dezesseis antigas mantidas. No livro com apêndice: 128 em 103 registros. Nomes continuam pendentes.
+- Entregas: Markdown I-II, análises, consultas, conferências e pendências sincronizados; HTML de estudo e leitura fluida gerados novamente; estante regenerada. Tabela de nomes conferida, sem nova forma a alterar. Verificação: 350 registros e 207 notas correspondentes, zero falhas estruturais; integridade das três fontes preservada.
+- [Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-I-II/RELATORIO.md). Pendente: aval de Walber depois de ler este primeiro lote (F53); só então V-VII e os lotes seguintes. Nenhuma aprovação filológica ou conclusão da revisão integral foi declarada.

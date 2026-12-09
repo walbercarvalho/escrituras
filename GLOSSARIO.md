@@ -1271,3 +1271,18 @@ Formas fixadas ou corrigidas na releitura dos capítulos 16 a 25 contra o impres
 Transcrição corrigida (F37): 24:33, recebido ወተቈርዐ, impresso ወተቈርፀ (CSCO510 p.138/PDF155, linha 5, ampliação; lema do aparato com a mesma letra; Leslau p.444/PDF496). Erros tipográficos do impresso lidos na nota, com a letra mantida no ge’ez de trabalho: 16:28 እስወ (እስመ), 16:30 ወስተ (ውስተ), 17:1 ደስሐቅ (ይስሐቅ, lema do aparato).
 
 Pontos levantados e não decididos, para Walber: -ኒ depois de pronome (E tu, ou E tu também, 23:32; o livro varia); ሊቃናት (23:19) e አዕሩግ (23:16), ambos anciãos; ይትኌለቁ no plural com descendência em 19:22, como 8:12 e 10:9; verbos negados de primeira pessoa com ይ- em 25:4-10, como 10:8.
+
+## 1QapGen: revisão de 09/12/2026
+
+Revisão parcial, I-II. Não é aprovação onomástica nem decisão editorial nova de Walber.
+
+| Original/família | Escolha corrente e alcance | Evidência aberta nesta revisão | Limite |
+|---|---|---|---|
+| נצבתא / נצבת | planta em I,1 e II,15; substitui plantação nesses dois lugares | Jastrow II p.927/PDF244, planta/rebento; impresso p.28/PDF53 | referente de I,1 perdido; XII,13 é verbo, plantei; XIV,13 fica para o lote próprio |
+| שני / שנא | alterar-se em II,2.11.12.17, com a flexão do contexto | Jastrow II p.1606/PDF923; impresso p.28,30/PDF53,55 | o perfeito não foi confundido com o particípio |
+| רטת / רט | corri [?], II,19; correu [?], II,22 | Jastrow II p.1454/PDF771, família רהט; impresso p.30/PDF55 | o verbete não comprova diretamente as duas grafias curtas; marca nova em II,22 |
+| ענתא | hora [?], II,10; relação/dever conjugal em nota como alternativa | Jastrow II p.1097/PDF414 | corrige a referência antiga a p.1067/PDF384; a ambiguidade contextual continua |
+| רעותה | sua vontade, II,23, sem marcador lexical | Jastrow II p.1486/PDF803, רעותא; impresso p.30/PDF55 | a ligação perdida não foi recuperada; não confundir com pastores de XXI,5 |
+| ביצבא | se quisesse [?], II,20 | Jastrow II p.1258/PDF575, צבא/צבי; I p.588-589/PDF604-605, יצב/יציב | nova dúvida: a condicional não está demonstrada; certamente também não foi aplicado por aproximação |
+
+Pontos para Walber, sem decisão neste lote: categoria de Arqabat e identidade/vocalização de Parwayin; demais nomes e títulos continuam com as propostas anteriores. Jastrow I p.121/PDF137 documenta ארכבתא, camada superior, mas suas consoantes não são ארקבת; essa aproximação não autoriza mudar o original nem o nome. As escolhas de נחת e עבד em I,27.29, de descanso/segurança em I,26 e de ruach em II,13 permanecem provisórias. Relatório e busca por raiz em 05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-I-II/.

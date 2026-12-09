@@ -1,0 +1,14 @@
+{
+  "I": {
+    "registros": 12,
+    "notas": 13,
+    "marcas": 6,
+    "registros_com_duvida": 5
+  },
+  "II": {
+    "registros": 27,
+    "notas": 21,
+    "marcas": 12,
+    "registros_com_duvida": 10
+  }
+}

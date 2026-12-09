@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1QAPGEN-I-1-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "I",
+    "linha": "1",
+    "ocorrencia": 1,
+    "original": "[…]… ועם נצבתא",
+    "proposta_portuguesa": "[...] e com a plantação [?]",
+    "notas": [
+      "N1"
+    ],
+    "motivo": "נצבתא: plantação [?], ou planta/rebento, nome feminino enfático. Jastrow II p. 927 / PDF 244, נצב/נציב e נצבתא, imagem aberta. O referente perdeu-se; não foi transformado num nome de personagem nem completado por outro livro.",
+    "estado": "dúvida lexical fechada na revisão de 09/12/2026; não equivale à aprovação da passagem",
+    "proposta_atual": "[...] e com a planta",
+    "evidencia": [
+      "II:927/PDF244"
+    ],
+    "motivo_fechamento": "Nome planta documentado; referente perdido conservado como lacuna."
+  },
+  {
+    "id": "1QAPGEN-II-23-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "II",
+    "linha": "23",
+    "ocorrencia": 1,
+    "original": "רעותה ואזל לארקבת לפרוין ותמן אשכחה לחנוך [אבוהי …]",
+    "proposta_portuguesa": "sua vontade [...] [?], e foi a Arqabat [?], a Parwayin [?], e ali o encontrou, a Chanokh, [seu pai ...]",
+    "notas": [
+      "N18"
+    ],
+    "motivo": "Sua vontade depende de contexto perdido; não foi inventado o verbo que regia a expressão. Arqabat [?] preserva לארקבת, que o apoio interpreta nível superior, não necessariamente nome de local. A categoria e o sentido permanecem em aberto. Parwayin [?], פרוין, também tem vocalização e identificação geográfica incertas; busca visual em Jastrow II p. 1221 / PDF 538 não confirmou verbete exato. Não foi localizado um lugar moderno nem estabelecida etimologia.",
+    "estado": "dúvida lexical fechada na revisão de 09/12/2026; não equivale à aprovação da passagem",
+    "proposta_atual": "sua vontade [...], e foi a Arqabat [?], a Parwayin [?], e ali o encontrou, a Chanokh, [seu pai ...]",
+    "evidencia": [
+      "II:1486/PDF803",
+      "I:121/PDF137",
+      "II:1221/PDF538"
+    ],
+    "motivo_fechamento": "Fecha só vontade, רעותא com sufixo. ארכבתא tem consoantes diferentes de ארקבת; Parwayin permanece não identificado."
+  }
+]

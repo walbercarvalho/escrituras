@@ -217,3 +217,7 @@ Relido; dúvidas abertas nas notas.
 [...]
 
 Relido; dúvidas abertas nas notas.
+
+## Revisão de 09/12/2026
+
+27 registros relidos em duas passagens contra as imagens; original aramaico preservado. Auditoria por registro, propostas e segunda conferência em [revisao/lote-I-II](revisao/lote-I-II/RELATORIO.md). As análises antigas foram sincronizadas, inclusive a atribuição de רטת a II,19, já corrigida na transcrição antes desta revisão. Não houve nova retificação pela F37. Depois das propostas, o inglês foi lido somente nos segmentos I-II de PDF54 e PDF56 para conferir omissões; não gerou importação de leitura para o corpo. 12 marcas abertas em 10 registros. Aprovação de Walber pendente.

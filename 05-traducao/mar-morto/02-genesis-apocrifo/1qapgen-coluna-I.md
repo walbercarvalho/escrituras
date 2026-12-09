@@ -3,8 +3,8 @@
 - Nome antigo do livro: não conservado nesta transcrição; título tradicional Gênesis Apócrifo.
 - Texto-base: transcrição aramaica em García Martínez e Tigchelaar, The Dead Sea Scrolls Study Edition, segunda edição, 1999, p. 28; PDF 53.
 - Fonte: 01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf.
-- Data: 06/12/2026.
-- Estado: rascunho conferido; revisão futura e aprovação de Walber pendentes.
+- Data: 06/12/2026; revisão do lote I-II em 09/12/2026.
+- Estado: rascunho revisto no lote I-II; dúvidas abertas e aprovação de Walber pendentes.
 - Unidade: coluna I, 12 registros da numeração da edição; intervalos de lacuna e vestígios sem palavras são mantidos, sem inventar linhas traduzidas.
 - Convenções: original acima do português; [...] lacuna; [palavras] restauração editorial ou suplemento português, distinguido nas notas; [?] dúvida. vacat indica espaço. Correções editoriais e inserções são discutidas nas notas.
 - Análise anterior à tradução: [_trabalho/1qapgen-coluna-I-analise.md](_trabalho/1qapgen-coluna-I-analise.md). Primeiro rascunho, consultas e conferência preservados na mesma pasta.
@@ -15,7 +15,7 @@
 
 […]… ועם נצבתא
 
-[...] e com a plantação [?]
+[...] e com a planta
 
 **I,2**
 
@@ -87,7 +87,7 @@
 
 ### N1: I,1
 
-נצבתא: plantação [?], ou planta/rebento, nome feminino enfático. Jastrow II p. 927 / PDF 244, נצב/נציב e נצבתא, imagem aberta. O referente perdeu-se; não foi transformado num nome de personagem nem completado por outro livro.
+נצבתא: planta, também rebento. Jastrow II p. 927 / PDF 244, entrada נצבתא, reaberta em imagem em 09/12/2026. O substantivo está legível no impresso p. 28 / PDF 53, I,1. Na revisão, planta substitui plantação, com a mesma escolha em II,15; retirado o [?] lexical. O referente e a relação com o trecho perdido continuam desconhecidos. Não se identifica uma pessoa nem se restaura a oração.
 
 ### N2: I,2-3
 
@@ -111,23 +111,23 @@ A edição agrupa dois intervalos, 5-9 e 11-24, com lacunas e vestígios não tr
 
 ### N7: I,26
 
-ובמשלהן [?] foi revisto após comparar o apoio: descanso deles é hipótese da família שלה, estar tranquilo, Jastrow II p. 1582-1583 / PDF 899-900, imagens abertas depois do rascunho. Domínio deles, primeiro rascunho, vinha de משל, p. 855-856 / PDF 172-173; essa aproximação não comprovava a forma inteira. O prefixo mem e o sufixo ainda exigem análise contextual; a hipótese de repouso também não foi declarada certa.
+ובמשלהן [?]: mantém-se provisoriamente no descanso deles. Na revisão de 09/12/2026, a imagem p. 28 / PDF 53 confirma a forma recebida; não houve troca de letras. Jastrow II p. 855-856 / PDF 172-173 traz a família משל e derivados, e p. 1582-1583 / PDF 899-900 traz שלה/שלי e formas de repouso/segurança. Nenhuma dessas consultas demonstra a análise integral de ובמשלהן. Domínio deles e descanso deles continuam hipóteses; o mem e o sufixo não podem ser ignorados. O inglês não decide entre elas.
 
 ### N8: I,26
 
-לכון é a vós, plural. שלה הוא [?] foi relido pela família שלה, tranquilidade/estar seguro, Jastrow II p. 1582-1583 / PDF 899-900. Corrige dele é isso do primeiro rascunho, que separava שלה como possessivo sem apoio contextual suficiente. [Haverá] explicita provisoriamente a ligação verbal/copular de הוא, cuja construção não ficou resolvida. O apoio prefere estareis seguros; não uniformizei a frase como se todos os elementos fossem inequívocos.
+לכון é a vós, plural; שלה הוא [?] é uma ligação nominal de análise incerta. Jastrow II p. 1582-1583 / PDF 899-900, imagens reabertas em 09/12/2026, documenta a família de tranquilidade/segurança, sem resolver esta construção. [Haverá] é um suplemento interpretativo do rascunho: הוא não é por si uma forma verbal de futuro. A troca por [há] foi considerada, mas não aplicada porque a relação sintática permanece desconhecida. O futuro não deve ser tomado como informação gramatical certa do aramaico. Mantida a dúvida e registrada a alternativa, sem transformar a hipótese antiga em análise fechada.
 
 ### N9: I,27
 
-למחת [?]: Jastrow II נחת p. 897 / PDF 214 traz descer e o infinitivo com mem; מחא p. 760 / PDF 77 traz ferir. A forma favorece descer a ela, mas a lacuna e a sintaxe mantêm a alternativa de ação sobre a terra. Os verbetes não comprovam o contexto perdido.
+למחת [?]: Jastrow II p. 897 / PDF 214, נחת, documenta descer; p. 760 / PDF 77, מחא/מחי, ferir. As imagens foram reabertas em 09/12/2026 junto ao impresso p. 28 / PDF 53, I,27. A primeira identificação continua preferida, sem alterar a forma recebida. A brevidade do segmento e a relação perdida com a terra impedem declarar resolvida a passagem. Não se suprimiu o marcador só pela existência de uma raiz provável.
 
 ### N10: I,28
 
-Na imagem, os colchetes de [… לא יד]עין restauram a negativa e o começo de sabem; עין e as palavras seguintes estão escritos. [Não sabem] marca a palavra parcialmente restaurada como unidade portuguesa, sem colocar toda a frase conservada entre colchetes. Corrige a marcação excessiva do primeiro rascunho. Humanos à terra [?] continua sem regência segura: pode ser novo segmento ou ligar-se a fazer. Não completei o relato por um texto bíblico.
+O impresso p. 28 / PDF 53, I,28, restaura [… לא יד] e conserva עין: [não sabem] marca a palavra parcialmente restaurada como unidade portuguesa. O arquivo de análise inicial deslocava o colchete; a transcrição atual dos dados já corresponde ao impresso e não foi alterada nesta revisão. למעבד é infinitivo Peal de עבד, fazer, Jastrow II p. 1035 / PDF 352, imagem reaberta em 09/12/2026. Humanos à terra [?] permanece sem ligação sintática segura: a lacuna não autoriza acrescentar um verbo nem fundir os segmentos.
 
 ### N11: I,29
 
-עבד [?] foi lido como perfeito, fez, mas a falta de sujeito e de regência permite discutir outra ligação ou forma nominal. A eles e a toda carne permanecem como estão escritos. Não acrescentei vingança, juízo ou outro objeto vindo de memória. Consulta Jastrow II p. 1035 / PDF 352: עבד aramaico, fazer/agir, e nome עבדא, servo, na mesma página. O verbete confirma a homografia, sem suprir o contexto perdido.
+עבד [?] admite análise verbal Peal como perfeito de terceira pessoa masculina singular, fez, ou particípio ativo masculino singular, faz. A escrita sem vogais não escolhe entre essas formas; há ainda homografia com um nome de servo. Jastrow II p. 1035 / PDF 352, עבד verbal e nominal, reaberto em imagem em 09/12/2026. O português conserva fez [?], sem declarar fechado o aspecto. להון, a eles, e ואף לכול בשרא, e também a toda carne, foram conservados. Não se acrescenta objeto, juízo ou vingança à lacuna.
 
 ### N12: I,1-29
 
@@ -135,8 +135,8 @@ Texto-base: Study Edition p. 28 / PDF 53. A coluna é extremamente fragmentária
 
 ### N13: I,1-29
 
-Comparação posterior com o inglês da Study Edition, p. 29 / PDF 54, somente o trecho de I: mantidos conhecereis, futuro possível do imperfeito, e desde o fim [?], contra parte de; descer a ela [?] permanece com ferir como alternativa lexical. Reaberta a família שלה em 26 e corrigidos os colchetes de 28 pela imagem. As divergências não são prova de acerto automático. Nenhuma tradução de apoio de II foi lida nesta comparação.
+Registro histórico de 06/12/2026, anterior à revisão atual: Comparação posterior com o inglês da Study Edition, p. 29 / PDF 54, somente o trecho de I: mantidos conhecereis, futuro possível do imperfeito, e desde o fim [?], contra parte de; descer a ela [?] permanece com ferir como alternativa lexical. Reaberta a família שלה em 26 e corrigidos os colchetes de 28 pela imagem. As divergências não são prova de acerto automático. Nenhuma tradução de apoio de II foi lida nesta comparação.
 
 ## Termos enviados ao glossário
 
-Ver GLOSSARIO.md, seção 1QapGen I-II. Propostas sujeitas à revisão.
+Ver GLOSSARIO.md, seção 1QapGen: revisão de 09/12/2026. Formas dos nomes continuam propostas. [Relatório do lote](_trabalho/revisao/lote-I-II/RELATORIO.md).

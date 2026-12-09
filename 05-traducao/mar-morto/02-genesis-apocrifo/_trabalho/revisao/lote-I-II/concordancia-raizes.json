@@ -1,0 +1,573 @@
+{
+  "נצב": [
+    {
+      "u": "I,1",
+      "original": "[…]… ועם נצבתא",
+      "pt": "[...] e com a plantação [?]"
+    },
+    {
+      "u": "II,15",
+      "original": "די מנך זרעא דן ומנך הריונא דן ומנך נצבת פריא[ דן …]",
+      "pt": "que de ti [é] esta semente, e de ti [é] esta gravidez, e de ti [é] a plantação [deste] fruto [...]"
+    },
+    {
+      "u": "XII,13",
+      "original": "[ו]שרית אנה ובני כולהון למפלח בארעא ונצבת כרם רב בלובר טורא ולשנין ארבע עבד לי חמר",
+      "pt": "[E] comecei, eu e todos os meus filhos, a trabalhar na terra, e plantei uma grande vinha em Lubar, a montanha; e após quatro anos produziu-me vinho."
+    },
+    {
+      "u": "XIV,13",
+      "original": "[…]… יפוק לנצבת קושט לכול […]",
+      "pt": "[...] sairá para uma plantação de verdade, para todos [...]"
+    }
+  ],
+  "שלה": [
+    {
+      "u": "I,26",
+      "original": "[…]רה ובמשלהן לכון שלה הוא",
+      "pt": "[...] e no descanso deles [?], para vós [haverá] tranquilidade [?]"
+    }
+  ],
+  "רז": [
+    {
+      "u": "I,2",
+      "original": "[…]… אף רז רשעא די",
+      "pt": "[...] também o mistério da perversidade que"
+    },
+    {
+      "u": "I,3",
+      "original": "[…]… ורזא די",
+      "pt": "[...] e o mistério que"
+    },
+    {
+      "u": "V,20",
+      "original": "וכען לך אנה מחוה ברז …[…]",
+      "pt": "E agora a ti eu revelo em mistério [...]"
+    },
+    {
+      "u": "V,21",
+      "original": "ברך אחוי ברזא דנא …[…]",
+      "pt": "[A] teu filho revela [?] este mistério [...]"
+    },
+    {
+      "u": "V,25",
+      "original": "ועם למך ברה ברז מלל […]",
+      "pt": "e com Lemekh, seu filho, em mistério falou [...]"
+    },
+    {
+      "u": "VI,12",
+      "original": "[…]… וטמרת רזא דן בלבבי ולכול אנוש לא אחויתה vacat",
+      "pt": "[...] e escondi este mistério em meu coração e a nenhum humano o revelei."
+    },
+    {
+      "u": "XIII,10",
+      "original": "[…] פרזלא ולאילניא כולהון קצין ונסבין להון מנה חזה הוית לשמשא ולשהרא",
+      "pt": "[...] o ferro e todas as árvores cortavam e tomavam para si dela; eu via o sol e a lua,"
+    },
+    {
+      "u": "XIV,9",
+      "original": "[…]… ושמע אנתה הוא ארזא רב … קאם לקובלך בחלם על ראיש טורים",
+      "pt": "[...] e ouve: tu [és] o grande cedro [...] que estava diante de ti no sonho sobre o topo dos montes."
+    },
+    {
+      "u": "XIV,11",
+      "original": "… לחלפתא קדמיתא דבקא בגדם ארזא … ואעא מנה …[…]",
+      "pt": "[...] o primeiro broto [?], ligado ao tronco do cedro [...] e madeira dele [?] [...]"
+    },
+    {
+      "u": "XIV,14",
+      "original": "[…]… קאם לעלמים ודי חזיתא לחלפתא דבקא ב[גד]ם [ארזא …]",
+      "pt": "[...] permanece para as eternidades; e o que viste do broto [?] ligado ao [tronco do cedro ...]"
+    },
+    {
+      "u": "XIX,14",
+      "original": "vacat וחלמת אנה אברם חלם בלילה מעלי לארע מצרין וחזית בחלמי [וה]א ארז חד ותמרא",
+      "pt": "E sonhei, eu, Avram (Abrão), um sonho na noite de minha entrada [?] na terra de Mitsrayin, e vi em meu sonho: [e eis] um cedro e uma palmeira"
+    },
+    {
+      "u": "XIX,15",
+      "original": "חדא …[… ]וב[ני] אנוש אתו ובעון למקץ ולמעקר ל[א]רזא ולמשבק תמרתא בלחודיהה",
+      "pt": "[...] e [filhos de] humanos vieram e queriam cortar e arrancar o [cedro], e deixar a palmeira sozinha."
+    },
+    {
+      "u": "XIX,16",
+      "original": "ואכליאת תמרתא ואמרת אל תקוצו ל[א]רזא ארי תרינא מן שרש… …א ושביק ארזא בטלל תמרתא",
+      "pt": "E a palmeira clamou e disse: Não corteis o [cedro], pois nós dois [somos] de raiz [...] E o cedro foi deixado à sombra da palmeira"
+    }
+  ],
+  "רשע": [
+    {
+      "u": "I,2",
+      "original": "[…]… אף רז רשעא די",
+      "pt": "[...] também o mistério da perversidade que"
+    },
+    {
+      "u": "XI,14",
+      "original": "כול עבדי חמסא ורשעא ושקרא ופלט … בדילה vacat",
+      "pt": "todos os praticantes de violência e perversidade e mentira; e livrou [...] por causa dele [?]."
+    },
+    {
+      "u": "XV,12",
+      "original": "[… ]ורשעא ירמי על נורא כול פש[…]",
+      "pt": "[...] e perversidade [?]. Lançará no fogo todo [...]"
+    },
+    {
+      "u": "XXI,24",
+      "original": "הוא בין נהרין ועבדו קרב עם ברע מלך סודם ועם ברשע מלך עומרם ועם שנאב מלך אדמא",
+      "pt": "[está] entre os rios. E fizeram batalha contra Bera, rei de Sodom, e contra Birsha (Birsa), rei de Omeram (Gomorra), e contra Shenav (Senabe), rei de Adma (Admá),"
+    }
+  ],
+  "קצת": [
+    {
+      "u": "I,10",
+      "original": "[… ]מן קצת",
+      "pt": "[...] desde o fim [?]"
+    },
+    {
+      "u": "XIV,16",
+      "original": "?vacat … מן קצת נופהן עלל בגו נוף קדמיתא תרין ב[ני]ן …",
+      "pt": "[...] de parte dos ramos deles entraram [?] no primeiro ramo dois [filhos] [...]"
+    },
+    {
+      "u": "XIV,17",
+      "original": "[…]… מן [א]רעא … לשמאל … ודי חזית מן קצת נופהן עלל בגו נוף קדימיתא",
+      "pt": "[...] da [terra] [...] à esquerda [?] [...] e o que viste: de parte dos ramos deles entrou no primeiro ramo [...]"
+    }
+  ],
+  "נחת": [
+    {
+      "u": "I,27",
+      "original": "[…]לארעא ולמחת להא …",
+      "pt": "[...] à terra e para descer a ela [?] [...]"
+    },
+    {
+      "u": "X,12",
+      "original": "…[…]תבותא נחת חד מן טורי הוררט ונור עלמא",
+      "pt": "[...] a arca pousou [?] [sobre] um dos montes de Hurarat (Ararate), e fogo eterno [?]"
+    },
+    {
+      "u": "XII,8",
+      "original": "[…]… בטורי הוררט ומן בתר כן נחתת לשפולי טורא דן אנה ובני ובני בני",
+      "pt": "[...] nos montes de Hurarat. E depois disso desci para as partes baixas desta montanha, eu e meus filhos e os filhos de meus filhos."
+    },
+    {
+      "u": "XX,12",
+      "original": "בליליא דן צלית ובעית ואתחננת ואמרת באתעצבא ודמעי נחתן בריך אנתה אל עליון מרי לכול",
+      "pt": "Nesta noite orei, pedi e supliquei, e disse com tristeza, e minhas lágrimas desciam: Bendito [és] tu, El (אל, Deus) Elyon (עליון, Altíssimo), Mari (מרי, meu Senhor), por todas"
+    }
+  ],
+  "עבד": [
+    {
+      "u": "I,28",
+      "original": "[… לא יד]עין מא למעבד אנשא לארעא",
+      "pt": "[...] [não sabem] o que fazer; humanos à terra [?]"
+    },
+    {
+      "u": "I,29",
+      "original": "[…] להון עבד ואף לכול בשרא",
+      "pt": "[...] a eles fez [?], e também a toda carne"
+    },
+    {
+      "u": "V,18",
+      "original": "עבדין חמס שגי יעבדון עד די[ …]",
+      "pt": "fazem violência, muita farão, até que [...]"
+    },
+    {
+      "u": "XI,14",
+      "original": "כול עבדי חמסא ורשעא ושקרא ופלט … בדילה vacat",
+      "pt": "todos os praticantes de violência e perversidade e mentira; e livrou [...] por causa dele [?]."
+    },
+    {
+      "u": "XII,13",
+      "original": "[ו]שרית אנה ובני כולהון למפלח בארעא ונצבת כרם רב בלובר טורא ולשנין ארבע עבד לי חמר",
+      "pt": "[E] comecei, eu e todos os meus filhos, a trabalhar na terra, e plantei uma grande vinha em Lubar, a montanha; e após quatro anos produziu-me vinho."
+    },
+    {
+      "u": "XIX,20",
+      "original": "[די תעבדין עמי] בכול אתר די [נהך לה אמרי] עלי די אחי הוא ואחי בטליכי ותפלט נפשי בדיליכי",
+      "pt": "[que farás comigo]: em todo lugar onde [formos, diz] a meu respeito que ele [é] meu irmão; e viverei sob tua sombra, e minha vida escapará por tua causa."
+    },
+    {
+      "u": "XX,13",
+      "original": "עלמים די אנתה מרה ושליט על כולא ובכול מלכי ארעא אנתה שליט למעבד בכולהון דין וכען",
+      "pt": "as eternidades, pois tu [és] Mareh (מרה, Senhor) e Shallit (שליט, Soberano) sobre tudo, e sobre todos os reis da terra tu [és] Shallit, para fazer juízo contra todos eles. E agora"
+    },
+    {
+      "u": "XX,14",
+      "original": "קבלתך מרי על פרעו צען מלך מצרין די דברת אנתתי מני בתוקף עבד לי דין מנה ואחזי ידך רבתא",
+      "pt": "queixo-me a ti, Mari, contra Paro de Tsoan, rei de Mitsrayin, pois minha mulher foi levada de mim à força. Faze-me juízo contra ele e mostra tua grande mão"
+    },
+    {
+      "u": "XX,26",
+      "original": "ויתוך מנכה מכתשא דן ורוח שחלניא וקרא [מ]ל[כ]א לי ואמר לי מא עבדתה לי בדיל [שר]י ותאמר",
+      "pt": "e cessará [?] de ti este golpe e a ruach de chagas [?]. E o [rei] chamou-me e disse-me: Que me fizeste por causa de [Sarai], e disseste"
+    },
+    {
+      "u": "XXI,3",
+      "original": "אלהא ואודית תמן קודם אלהא על כול נכסיא וטבתא די יהב לי ודי עבד עמי טב ודי אתיבני",
+      "pt": "Elaha, e dei graças ali diante de Elaha por todos os bens e a bondade que me deu, e por ter feito bem comigo, e por me ter feito voltar"
+    },
+    {
+      "u": "XXI,24",
+      "original": "הוא בין נהרין ועבדו קרב עם ברע מלך סודם ועם ברשע מלך עומרם ועם שנאב מלך אדמא",
+      "pt": "[está] entre os rios. E fizeram batalha contra Bera, rei de Sodom, e contra Birsha (Birsa), rei de Omeram (Gomorra), e contra Shenav (Senabe), rei de Adma (Admá),"
+    },
+    {
+      "u": "XXII,6",
+      "original": "ובחר מן עבדוהי גברין בחירין לקרב תלת מאא ותמניאת עשר וערנם",
+      "pt": "e escolheu dentre seus servos homens escolhidos para a batalha, trezentos e dezoito. E Arnam"
+    },
+    {
+      "u": "XXII,28",
+      "original": "שלמא מן יום די נפקתה מן חרן תרתין עבדתה תנה ושבע במצרין וחדא",
+      "pt": "completados desde o dia em que saíste de Charan (Harã): dois fizeste aqui, sete em Mitsrayin, e um"
+    }
+  ],
+  "חלץ": [
+    {
+      "u": "II,8",
+      "original": "אדין בתאנוש אנתתי בחלץ תקיף עמי מללת וב…[…]",
+      "pt": "Então Batenosh, minha mulher, com ímpeto forte [?] comigo falou, e [...]"
+    }
+  ],
+  "נדן": [
+    {
+      "u": "II,10",
+      "original": "בחום ענתא ונשמתי לגו נדנהא ואנה בקושט כולא אחוינך […]",
+      "pt": "no calor da hora [?], e minha respiração [estava] dentro de sua bainha [?]. E eu, em toda verdade, te revelarei [...]"
+    }
+  ],
+  "ענת": [
+    {
+      "u": "II,10",
+      "original": "בחום ענתא ונשמתי לגו נדנהא ואנה בקושט כולא אחוינך […]",
+      "pt": "no calor da hora [?], e minha respiração [estava] dentro de sua bainha [?]. E eu, em toda verdade, te revelarei [...]"
+    }
+  ],
+  "אנס": [
+    {
+      "u": "II,13",
+      "original": "באדין אנסת רוחהא ועמי תמלל ולי תאמר יא מרי ויא אחי [דכרלך]",
+      "pt": "então conteve sua ruach (רוחהא, espírito dela) [?], e comigo fala e a mim diz: “Ó meu senhor e ó meu irmão, [lembra-te de]"
+    }
+  ],
+  "רוח": [
+    {
+      "u": "II,13",
+      "original": "באדין אנסת רוחהא ועמי תמלל ולי תאמר יא מרי ויא אחי [דכרלך]",
+      "pt": "então conteve sua ruach (רוחהא, espírito dela) [?], e comigo fala e a mim diz: “Ó meu senhor e ó meu irmão, [lembra-te de]"
+    },
+    {
+      "u": "II,17",
+      "original": "אנפיך כדנא עליך שנא ושחת ורוחך כדן עליבא .[… ארי אנה]",
+      "pt": "teu rosto assim em ti mudou e se desfigurou, e tua ruach assim [está] aflita? [... pois eu]"
+    },
+    {
+      "u": "XIII,16",
+      "original": "[ארבע ]רוחי שמיא נשבן בתקוף חבלא בזיתא דן ומענפן לה ויתברן לה לקדמין …",
+      "pt": "[Quatro] ruche (רוחי, ventos de) shamayin (שמיא, céus) sopravam com força de destruição contra esta oliveira, e arrancavam-lhe ramos e a quebravam. Primeiro, [...]"
+    },
+    {
+      "u": "XIII,17",
+      "original": "רוחא מערב וחבטתה ואתרת מן עלוהי ומן אנבה ובדרתה לרוחיא ובתרה …",
+      "pt": "a ruach (רוחא, vento) do oeste a golpeou, e arrancou de sua folhagem e de seu fruto [?], e a espalhou aos ventos; e depois dela [...]"
+    },
+    {
+      "u": "XX,16",
+      "original": "ארעא ובכית וחשית בליליא דן שלח לה אל עליון רוח מכדש למכתשה ולכול אנש ביתה רוח",
+      "pt": "da terra. E chorei e fiquei em silêncio. Nesta noite El Elyon enviou-lhe uma ruach (רוח, espírito) feridora [?], para feri-lo e a todos os homens de sua casa, uma ruach"
+    },
+    {
+      "u": "XX,20",
+      "original": "ביתה ולא יכלו כול אסיא ואשפיא וכול חכימיא למקם לאסיותה ארי הוא רוחא כתש לכולהון",
+      "pt": "sua casa. E não puderam todos os médicos e conjuradores e todos os sábios pôr-se a curá-lo, pois a ruach feria todos eles,"
+    },
+    {
+      "u": "XX,26",
+      "original": "ויתוך מנכה מכתשא דן ורוח שחלניא וקרא [מ]ל[כ]א לי ואמר לי מא עבדתה לי בדיל [שר]י ותאמר",
+      "pt": "e cessará [?] de ti este golpe e a ruach de chagas [?]. E o [rei] chamou-me e disse-me: Que me fizeste por causa de [Sarai], e disseste"
+    },
+    {
+      "u": "XX,28",
+      "original": "כול מדינת מצרין וכען צלי עלי ועל ביתי ותתגער מננה רוחא דא באישתא וצלית על [ד]י [ית]רפא",
+      "pt": "toda a província de Mitsrayin. E agora ora por mim e por minha casa, e que esta ruach má seja repreendida [e afastada] de nós. E orei para [que] [fosse curado]"
+    },
+    {
+      "u": "XX,29",
+      "original": "הו וסמכת ידי על [ראי]שה ואתפלי מנה מכתשא ואתגערת [מנה רוחא] באישתא וחי וקם ויהב",
+      "pt": "ele, e apoiei minha mão [?] sobre sua [cabeça], e o golpe afastou-se dele, e foi repreendida [e afastada dele a ruach] má, e ele viveu, e levantou-se, e deu"
+    },
+    {
+      "u": "XXII,8",
+      "original": "שרין בבקעת דן ורמה עליהון בליליא מן ארבע רוחיהון והווא קטל",
+      "pt": "acampados no vale de Dan, e lançou-se sobre eles de noite, desde seus quatro lados; e estava matando"
+    }
+  ],
+  "רהט/רט": [
+    {
+      "u": "II,19",
+      "original": "באדין אנה למך רטת על מתושלח אבי וכולא לה חו[ית … חנוך]",
+      "pt": "Então eu, Lemekh, corri [?] a Metushelach (Matusalém), meu pai, e tudo a ele [revelei] [... Chanokh (Enoque)]"
+    },
+    {
+      "u": "II,22",
+      "original": "רט לחנוך אבוהי למנדע מנה כולא בקושטא …[…]",
+      "pt": "correu a Chanokh, seu pai, para saber dele tudo em verdade [...]"
+    },
+    {
+      "u": "X,12",
+      "original": "…[…]תבותא נחת חד מן טורי הוררט ונור עלמא",
+      "pt": "[...] a arca pousou [?] [sobre] um dos montes de Hurarat (Ararate), e fogo eterno [?]"
+    },
+    {
+      "u": "XII,8",
+      "original": "[…]… בטורי הוררט ומן בתר כן נחתת לשפולי טורא דן אנה ובני ובני בני",
+      "pt": "[...] nos montes de Hurarat. E depois disso desci para as partes baixas desta montanha, eu e meus filhos e os filhos de meus filhos."
+    },
+    {
+      "u": "XXII,33",
+      "original": "כול אלן ואנה כדי אמות ערטלי אהך די לא בנין וחד מן בני ביתי ירתנני",
+      "pt": "todos estes? E eu, quando morrer, irei nu [?], pois [não tenho] filhos; e um dos filhos de minha casa me herdará."
+    }
+  ],
+  "רעות": [
+    {
+      "u": "II,23",
+      "original": "רעותה ואזל לארקבת לפרוין ותמן אשכחה לחנוך [אבוהי …]",
+      "pt": "sua vontade [...] [?], e foi a Arqabat [?], a Parwayin [?], e ali o encontrou, a Chanokh, [seu pai ...]"
+    },
+    {
+      "u": "XXI,5",
+      "original": "בתר יומא דן פרש לוט מן לואתי מן עובד רעותנא ואזל ויתב לה בבקעת ירדנא וכול נכסוהי",
+      "pt": "Depois deste dia Lot separou-se de junto de mim, por causa do assunto de nossos pastores [?], e foi e morou no vale de Yardena (Jordão), e todos os seus bens"
+    }
+  ],
+  "דחל": [
+    {
+      "u": "II,26",
+      "original": "דחיל לעליך …[…]",
+      "pt": "temeroso diante de ti [?] [...]"
+    },
+    {
+      "u": "V,7",
+      "original": "חזוה דחל למך ברך … […]",
+      "pt": "Lemekh, teu filho, temeu seu aspecto [?] [...]"
+    },
+    {
+      "u": "XI,15",
+      "original": "… מלל עמי ולי אמר אל תדחל יא נוח עמך אנה ועם בניך די להון כואתך לעלמים",
+      "pt": "[...] falou comigo e a mim disse: “Não temas, ó Noach; contigo [estou] eu, e com teus filhos que serão como tu [?], para as eternidades."
+    },
+    {
+      "u": "XI,17",
+      "original": "יהב לך ולבניך כולא למאכל בירקא ועשבא די ארעא ברם כול דם לא תאכלון אימתכון ודחלתכון",
+      "pt": "dou a ti e a teus filhos tudo como alimento, com [?] as verduras e a erva da terra. Mas nenhum sangue comereis. Vosso terror e vosso temor"
+    },
+    {
+      "u": "XIX,18",
+      "original": "חלמת [אנה וא]דחל [מן] חלמא דן ואמרת לי אשתעי לי חלמך ואנדע ושרית לאשתעיא לה חלמא דן",
+      "pt": "sonhei [eu, e] temo [por causa de] este sonho. E ela me disse: Conta-me teu sonho, e saberei. E comecei a contar-lhe este sonho"
+    },
+    {
+      "u": "XXII,30",
+      "original": "כול די נפקו עמך ביום מפקך מן חרן וכען אל תדחל אנה עמך ואהוה לך",
+      "pt": "tudo o que saiu contigo no dia de tua saída de Charan. E agora não temas: eu [estou] contigo, e serei para ti"
+    }
+  ],
+  "חוי": [
+    {
+      "u": "II,5",
+      "original": "[…]. בני שמין עד כולא בקושטא תחוינני הן[ …]",
+      "pt": "[...] filhos de shamayin (שמין, céus), que tudo em verdade me reveles, se [...]"
+    },
+    {
+      "u": "II,6",
+      "original": "[…] תחוינני ולא בכדבין הדא …[…]",
+      "pt": "[...] me reveles, e não com mentiras, isto [...]"
+    },
+    {
+      "u": "II,10",
+      "original": "בחום ענתא ונשמתי לגו נדנהא ואנה בקושט כולא אחוינך […]",
+      "pt": "no calor da hora [?], e minha respiração [estava] dentro de sua bainha [?]. E eu, em toda verdade, te revelarei [...]"
+    },
+    {
+      "u": "II,19",
+      "original": "באדין אנה למך רטת על מתושלח אבי וכולא לה חו[ית … חנוך]",
+      "pt": "Então eu, Lemekh, corri [?] a Metushelach (Matusalém), meu pai, e tudo a ele [revelei] [... Chanokh (Enoque)]"
+    },
+    {
+      "u": "II,21",
+      "original": "עדבה פליג ולה מחוין כולא vacat וכדי שמע מתושל[ח פתגמיא אלן]",
+      "pt": "seu lote [é] partilhado, e a ele revelam tudo. E quando ouviu Metushelach [estas palavras]"
+    },
+    {
+      "u": "V,9",
+      "original": "וכען לכ{א} אנה אמר ברי ולך אנה מחוה …[…]",
+      "pt": "E agora a ti eu digo, meu filho, e a ti eu revelo [...]"
+    },
+    {
+      "u": "V,20",
+      "original": "וכען לך אנה מחוה ברז …[…]",
+      "pt": "E agora a ti eu revelo em mistério [...]"
+    },
+    {
+      "u": "V,21",
+      "original": "ברך אחוי ברזא דנא …[…]",
+      "pt": "[A] teu filho revela [?] este mistério [...]"
+    },
+    {
+      "u": "VI,11",
+      "original": "[…] שמיא בחזיון חזית ואחואת ואודעת בעובד בני שמין ומא כול",
+      "pt": "[...] shamayin (שמיא, céus) numa visão vi, e fui mostrado [?] e informado acerca da obra dos filhos de shamayin, e o que todo"
+    },
+    {
+      "u": "VI,12",
+      "original": "[…]… וטמרת רזא דן בלבבי ולכול אנוש לא אחויתה vacat",
+      "pt": "[...] e escondi este mistério em meu coração e a nenhum humano o revelei."
+    },
+    {
+      "u": "VI,16",
+      "original": "[…] … וחשבת בי כול לכת בני ארעא ידעת וחוית כול[…]",
+      "pt": "[...] e pensei em mim: toda a conduta dos filhos da terra soube e revelei [?] tudo [...]"
+    },
+    {
+      "u": "XIX,19",
+      "original": "[וחוית] ל[ה פשר] חלמא [דן ו]אמ[רת] … די יבעון למקטלני ולכי למשבק [ב]רם דא כול טבותא",
+      "pt": "[e mostrei] [a ela a interpretação] [deste] sonho [e disse] [...] que desejarão matar-me e deixar-te; [porém] este [é] todo o bem"
+    },
+    {
+      "u": "XVI,11",
+      "original": "[ו]עבר תחומא דן מי ימא רבא עד די דבק לג[די]רא …",
+      "pt": "[E] esta fronteira atravessou as águas do grande mar [?] até que alcança [Gadira] [...]"
+    },
+    {
+      "u": "XVI,17",
+      "original": "[ל]ים מלחא רבא ואזל תחומא דן כעין מן …[…]",
+      "pt": "[ao] grande mar salgado, e vai esta fronteira como uma nascente [?] de [...]"
+    },
+    {
+      "u": "XXI,28",
+      "original": "חברוהי וסלקו ארחא די מדברא והווא מחין ובזין מן פורת נהרא ומחו לרפאיא די בעשתרא",
+      "pt": "os seus companheiros, e subiram o caminho do deserto, e estavam golpeando e saqueando desde Purat, o rio. E golpearam os Refaia (refains) que [estavam] em Ashtara (Astarote)"
+    },
+    {
+      "u": "XXI,30",
+      "original": "פרן די במדברה ותבו ומחו ל…[…] בחצצן תמר vacat",
+      "pt": "Paran (El-Parã), que [está] no deserto. E voltaram e golpearam [...] em Chatsatson Tamar (Hazazom-Tamar)."
+    },
+    {
+      "u": "XXI,34",
+      "original": "[עו]מר[ם ]…[…]… ושבו לוט בר אחוי",
+      "pt": "[Omeram] [...] e capturaram Lot, filho de seu irmão,"
+    },
+    {
+      "u": "XXII,3",
+      "original": "יתב בחברון וחויה די שבי לוט בר אחוהי וכול נכסוהי ולא קטיל ודי",
+      "pt": "morando em Chevron. E informou-lhe que Lot, filho de seu irmão, fora capturado, e todos os seus bens, e não fora morto; e que"
+    },
+    {
+      "u": "XXII,5",
+      "original": "למדינת דרמשק ובכא אברם על לוט בר אחוהי ואתחלם אברם וקם",
+      "pt": "para a província de Darmesheq (Damasco). E Avram chorou por Lot, filho de seu irmão. E Avram se fortaleceu [?] e levantou-se"
+    },
+    {
+      "u": "XXII,11",
+      "original": "וכול די בזו וכול טבתהון ואף ללוט בר אחוהי פצא וכול נכסוהי וכול",
+      "pt": "e tudo o que haviam saqueado e todos os seus bens; e também libertou Lot, filho de seu irmão, e todos os seus bens, e todo"
+    }
+  ],
+  "שני": [
+    {
+      "u": "II,2",
+      "original": "ולבי עלי משתני על עולימא דנא vacat",
+      "pt": "E meu coração se alterava dentro de mim acerca deste menino."
+    },
+    {
+      "u": "II,11",
+      "original": "[…]… שגי לבי עלי אדין אשתני vacat",
+      "pt": "[...] muito meu coração em mim então se alterou."
+    },
+    {
+      "u": "II,12",
+      "original": "וכדי חזת בתאנוש אנתתי די אשתני אנפי עלי …[…]",
+      "pt": "E quando Batenosh, minha mulher, viu que meu rosto se alterara em mim [...]"
+    },
+    {
+      "u": "II,17",
+      "original": "אנפיך כדנא עליך שנא ושחת ורוחך כדן עליבא .[… ארי אנה]",
+      "pt": "teu rosto assim em ti mudou e se desfigurou, e tua ruach assim [está] aflita? [... pois eu]"
+    },
+    {
+      "u": "XII,16",
+      "original": "[…]… ביומא דן קרית לבני ולבני בני ולנשי כולנא ולבנתהון ואתכנשנא כחדא ואזלנא",
+      "pt": "[...] naquele dia convoquei meus filhos e os filhos de meus filhos, e as mulheres de todos nós, e as filhas deles. E reunimo-nos juntos e fomos"
+    },
+    {
+      "u": "XVII,11",
+      "original": "בצפונא די מחען לשנא דן דעל ראיש תלתת חולקיא ליד ימא דן לארפכשד …",
+      "pt": "no norte do seio [?] deste braço [de mar] [?], que [está] sobre a cabeça de três partes, junto a este mar, a Arpakhshad [...]"
+    },
+    {
+      "u": "XVII,13",
+      "original": "… כול בקעאתא ומישריא די ביניהון ואיא די בגו לשנא …[…]",
+      "pt": "[...] todos os vales e as planícies que [estão] entre eles, e a ilha [?] no meio do braço [de mar] [?] [...]"
+    },
+    {
+      "u": "XVII,17",
+      "original": "למדי ובתרה ליואן כול נגאותא דיליד לוד ובין לשנא …",
+      "pt": "a Madai; e depois dele, a Yawan, todas as ilhas [?] junto a Lud [?] e entre o braço [de mar] [?] [...]"
+    },
+    {
+      "u": "XXI,24",
+      "original": "הוא בין נהרין ועבדו קרב עם ברע מלך סודם ועם ברשע מלך עומרם ועם שנאב מלך אדמא",
+      "pt": "[está] entre os rios. E fizeram batalha contra Bera, rei de Sodom, e contra Birsha (Birsa), rei de Omeram (Gomorra), e contra Shenav (Senabe), rei de Adma (Admá),"
+    },
+    {
+      "u": "XXII,17",
+      "original": "די סגר שנאיך בידך ויהב לה מעשר מן כול נכסיא די מלך עילם וחברוהי",
+      "pt": "que entregou teus inimigos em tua mão. E deu-lhe um décimo de todos os bens do rei de Elam e de seus companheiros."
+    }
+  ],
+  "מלל": [
+    {
+      "u": "II,7",
+      "original": "במלך כול עלמים עד בקושט עמי תמללין ולא בכדבין […]",
+      "pt": "pelo Melekh de todas as eternidades, que em verdade comigo fales, e não com mentiras [...]"
+    },
+    {
+      "u": "II,8",
+      "original": "אדין בתאנוש אנתתי בחלץ תקיף עמי מללת וב…[…]",
+      "pt": "Então Batenosh, minha mulher, com ímpeto forte [?] comigo falou, e [...]"
+    },
+    {
+      "u": "II,13",
+      "original": "באדין אנסת רוחהא ועמי תמלל ולי תאמר יא מרי ויא אחי [דכרלך]",
+      "pt": "então conteve sua ruach (רוחהא, espírito dela) [?], e comigo fala e a mim diz: “Ó meu senhor e ó meu irmão, [lembra-te de]"
+    },
+    {
+      "u": "II,18",
+      "original": "בקושט ממללא עמך vacat […]",
+      "pt": "em verdade [estou] falando contigo”. [...]"
+    },
+    {
+      "u": "V,25",
+      "original": "ועם למך ברה ברז מלל […]",
+      "pt": "e com Lemekh, seu filho, em mistério falou [...]"
+    },
+    {
+      "u": "VI,14",
+      "original": "[…]… ובחזיון עמי מלל ולקובלי קם …",
+      "pt": "[...] e numa visão comigo falou, e diante de mim se levantou [...]"
+    },
+    {
+      "u": "XI,15",
+      "original": "… מלל עמי ולי אמר אל תדחל יא נוח עמך אנה ועם בניך די להון כואתך לעלמים",
+      "pt": "[...] falou comigo e a mim disse: “Não temas, ó Noach; contigo [estou] eu, e com teus filhos que serão como tu [?], para as eternidades."
+    },
+    {
+      "u": "XX,8",
+      "original": "יאא וכדי שמע מלכא מלי חרקנוש ומלי תרין חברוהי די פם חד תלתהון ממללין שגי רחמה ושלח",
+      "pt": "[é] belo. E quando o rei ouviu as palavras de Chirqanosh (Hircano) e as palavras de seus dois companheiros, que falavam os três [com] uma só boca, amou-a muito, e enviou"
+    }
+  ]
+}

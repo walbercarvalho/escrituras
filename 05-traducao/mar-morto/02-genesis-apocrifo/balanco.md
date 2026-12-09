@@ -1,5 +1,7 @@
 # Balanço: Gênesis Apócrifo, 1QapGen ar
 
+**Atualização de 09/12/2026:** I-II passaram pela primeira revisão; os demais lotes ainda aguardam revisão. Há agora 128 marcas em 103 registros no conjunto, mantendo 350 registros e 207 notas. Os números abaixo descrevem o encerramento do rascunho em 07/12. [Relatório parcial](_trabalho/revisao/lote-I-II/RELATORIO.md). Aprovação de Walber pendente.
+
 ## 1. Material, alcance e estado
 
 Trabalho de 06-07/12/2026. Língua: aramaico do testemunho de Qumran transcrito na edição usada. Título antigo não conservado nesta transcrição; Gênesis Apócrifo é a designação editorial tradicional.

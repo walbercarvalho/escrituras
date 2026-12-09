@@ -11,8 +11,9 @@
     "notas": [
       "N1"
     ],
-    "motivo": "O pensamento é de Lemekh, não uma confirmação do narrador sobre a origem do menino. Após a comparação, a análise inicial verbal de הריאתא / הריא foi corrigida para nomes: concepção e gravidez. Jastrow I, p. 366-367 / PDF 382-383, família הרה / הריון, documenta conceber/concepção, mas não prova toda a formação qumrânica. A atribuição final aos nefilin tem referente implícito; menino é suplemento, ainda [?]. Jastrow II, p. 1075 / PDF 392, עיר, guardião/anjo, e p. 924 / PDF 241, נפיל/נפילא, gigante. O sufixo ין de נפילין está restaurado, não a palavra inteira.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "O pensamento é de Lemekh, não confirmação da origem do menino. הריאתא e הריא recebem aqui análise nominal, concepção/gravidez; a análise inicial que as chamava verbos não acompanhou a correção do primeiro rascunho e foi retificada nos dados em 09/12/2026. Jastrow I p. 366-367 / PDF 382-383, imagens reabertas, documenta a família הרה em outro corpus, sem comprovar todas as formações desta linha. [Vinha] e [pertencia o menino] são suplementos portugueses, não restaurações do editor. O último referente não está escrito, por isso permanece [?]. As formas irin e nefilin continuam propostas registradas; o original נפיל[ין] conserva a restauração parcial de ין.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026: dúvida mantida, com consulta e limites em auditoria-duvidas.json"
   },
   {
     "id": "1QAPGEN-II-4-1",
@@ -27,7 +28,8 @@
       "N3"
     ],
     "motivo": "מועד é particípio na fórmula de adjuração. Mantido adjuro [?], com [te] suprido. Consulta Jastrow II p. 1048 / PDF 365, עוד, inclui testemunhar, advertir e chamar por testemunha em hebraico; não confirma isoladamente a forma aramaica. O apoio adota adjuração; a hipótese permanece aberta.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026: dúvida mantida, com consulta e limites em auditoria-duvidas.json"
   },
   {
     "id": "1QAPGEN-II-8-1",
@@ -41,8 +43,9 @@
     "notas": [
       "N6"
     ],
-    "motivo": "בחַלץ תקיף: ímpeto forte [?] conserva proposta de disposição interior intensa. Jastrow I p. 473 / PDF 489 documenta חלצים, lombos, e חלץ, retirar, mas não confirma o sentido completo da expressão qumrânica. O apoio interpreta fala muito dura; isso não foi importado como equivalente inequívoco.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "בחַלץ תקיף: com ímpeto forte [?] continua proposta. Jastrow I p. 473 / PDF 489, imagem reaberta em 09/12/2026, traz חלץ e חלצים, retirar e lombos; não demonstra a expressão interior qumrânica. A busca pela raiz חלץ, sem ב, não resolve o emprego. O impresso p. 28 / PDF 53, II,8, conserva a expressão; a interpretação de fala dura no apoio não foi convertida em tradução lexical certa.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026: dúvida mantida, com consulta e limites em auditoria-duvidas.json"
   },
   {
     "id": "1QAPGEN-II-10-1",
@@ -57,8 +60,9 @@
       "N7",
       "N8"
     ],
-    "motivo": "עדינתי deriva da família עדן, deleite/prazer, Jastrow II p. 1045 / PDF 362. O contexto é sexual, mas não foi inserido adjetivo ausente. חום: calor, Jastrow I p. 435 / PDF 451; ענתא: período/hora, Jastrow II p. 1067 / PDF 384, ענתא/עינתא. Calor da hora [?] mantém os elementos; calor da relação é interpretação contextual possível, adotada pelo apoio. נשמתי foi revisto de alma para respiração no contexto da lembrança do prazer; bainha traduz נדנהא, com sufixo feminino. Jastrow II p. 879 / PDF 196, נדן/נדנא, bainha/estojo, registra metaforicamente o corpo como estojo da alma. O apoio explicita respiração ofegante no peito, sentido plausível, mas mais resolvido que a imagem aramaica. Mantida a imagem com [?]; [estava] é suplemento.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "עדינתי é meu prazer. Em בחום ענתא, a dúvida está no sentido contextual de ענתא: hora/momento ou relação sexual. A referência antiga a Jastrow II p. 1067 / PDF 384 foi conferida e não documenta esta forma: ali está a família עידן. O verbete correto ענתא está em II p. 1097 / PDF 414, imagem aberta em 09/12/2026: dever conjugal e tempo/momento. Mantido calor da hora [?], com calor da relação como alternativa contextual, sem fechar a ambiguidade apenas pelo verbete. O ב de בחום e o על que já está em II,9 foram conferidos na imagem p. 28 / PDF 53.\n\nנשמתי: minha respiração, com sufixo de primeira pessoa. לגו é para dentro/dentro; נדנהא conserva o sufixo feminino, sua bainha. Jastrow II p. 879 / PDF 196, נדן/נדנא, imagem reaberta em 09/12/2026, documenta bainha/estojo e a metáfora do corpo como estojo da alma. Isso confirma o vocábulo, sem determinar a imagem sexual desta passagem. Mantêm-se a bainha e [?], sem substituir silenciosamente por peito; [estava] é suplemento português. Não se restaura uma ação verbal ausente.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026: dúvida mantida, com consulta e limites em auditoria-duvidas.json"
   },
   {
     "id": "1QAPGEN-II-10-2",
@@ -73,8 +77,9 @@
       "N7",
       "N8"
     ],
-    "motivo": "עדינתי deriva da família עדן, deleite/prazer, Jastrow II p. 1045 / PDF 362. O contexto é sexual, mas não foi inserido adjetivo ausente. חום: calor, Jastrow I p. 435 / PDF 451; ענתא: período/hora, Jastrow II p. 1067 / PDF 384, ענתא/עינתא. Calor da hora [?] mantém os elementos; calor da relação é interpretação contextual possível, adotada pelo apoio. נשמתי foi revisto de alma para respiração no contexto da lembrança do prazer; bainha traduz נדנהא, com sufixo feminino. Jastrow II p. 879 / PDF 196, נדן/נדנא, bainha/estojo, registra metaforicamente o corpo como estojo da alma. O apoio explicita respiração ofegante no peito, sentido plausível, mas mais resolvido que a imagem aramaica. Mantida a imagem com [?]; [estava] é suplemento.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "עדינתי é meu prazer. Em בחום ענתא, a dúvida está no sentido contextual de ענתא: hora/momento ou relação sexual. A referência antiga a Jastrow II p. 1067 / PDF 384 foi conferida e não documenta esta forma: ali está a família עידן. O verbete correto ענתא está em II p. 1097 / PDF 414, imagem aberta em 09/12/2026: dever conjugal e tempo/momento. Mantido calor da hora [?], com calor da relação como alternativa contextual, sem fechar a ambiguidade apenas pelo verbete. O ב de בחום e o על que já está em II,9 foram conferidos na imagem p. 28 / PDF 53.\n\nנשמתי: minha respiração, com sufixo de primeira pessoa. לגו é para dentro/dentro; נדנהא conserva o sufixo feminino, sua bainha. Jastrow II p. 879 / PDF 196, נדן/נדנא, imagem reaberta em 09/12/2026, documenta bainha/estojo e a metáfora do corpo como estojo da alma. Isso confirma o vocábulo, sem determinar a imagem sexual desta passagem. Mantêm-se a bainha e [?], sem substituir silenciosamente por peito; [estava] é suplemento português. Não se restaura uma ação verbal ausente.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026: dúvida mantida, com consulta e limites em auditoria-duvidas.json"
   },
   {
     "id": "1QAPGEN-II-13-1",
@@ -88,8 +93,9 @@
     "notas": [
       "N9"
     ],
-    "motivo": "Não se fundiram as alterações do coração e do rosto. Em 13, אנסת é perfeito feminino de אנס; Jastrow I p. 86 / PDF 102 documenta pressionar/conter na entrada aramaica. Conteve sua ruach [?] é proposta: o apoio interpreta suprimiu sua raiva, mas espírito/sopro/estado interior permite mais de uma leitura. תמלל / תאמר são formas não passadas no discurso, preservadas como fala/diz.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "אנסת é perfeito de terceira pessoa feminina singular de אנס. Jastrow I p. 86 / PDF 102, entrada aramaica אנס, imagem reaberta em 09/12/2026, inclui forçar, pressionar e conter; não define sozinho o estado interior da personagem. Conteve sua ruach [?] permanece provisório, sem trocar ruach por raiva como certeza. O impresso p. 28 / PDF 53 mantém תמלל e תאמר no não passado: fala e diz, terceira pessoa feminina no contexto, com עמי, comigo, e לי, a mim. As reações do coração, do rosto e da ruach não foram fundidas.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026: dúvida mantida, com consulta e limites em auditoria-duvidas.json"
   },
   {
     "id": "1QAPGEN-II-19-1",
@@ -103,23 +109,41 @@
     "notas": [
       "N14"
     ],
-    "motivo": "O vacat e a retomada Então eu, Lemekh separam a fala da mulher e a narração. A inserção רטת pertence a 19: primeira pessoa, corri, seguida de על, a/junto de. Corrigido [fui] do primeiro fechamento. Jastrow II p. 1454 / PDF 771, רהט aramaico, correr, oferece a família sem confirmar isoladamente a grafia breve qumrânica; permanece [?] nessa identificação morfológica. O apoio marca ran como intervenção. Não existe agora um verbo tremer em 17.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "O vacat em II,18 separa a fala e a narração. O impresso p. 30 / PDF 55, II,19, tem רטת elevado depois de Lemekh; não há nova retificação de transcrição nesta revisão, pois os dados já o colocavam aí. A análise antiga ainda o atribuía a II,17 e foi corrigida. Jastrow II p. 1454 / PDF 771, רהט, correr/ser rápido, reaberto em imagem em 09/12/2026, não fornece ali uma entrada própria para רטת. Conservado corri [?], primeira pessoa pelo ת no contexto. A mesma limitação passa a ser marcada em רט, correu [?], II,22; não se voltou à interpretação de tremor.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026: dúvida mantida, com consulta e limites em auditoria-duvidas.json"
   },
   {
-    "id": "1QAPGEN-II-23-1",
+    "id": "1QAPGEN-II-20-1",
     "material": "Gênesis Apócrifo",
     "testemunho": "1QapGen ar",
     "coluna": "II",
-    "linha": "23",
+    "linha": "20",
     "ocorrencia": 1,
-    "original": "רעותה ואזל לארקבת לפרוין ותמן אשכחה לחנוך [אבוהי …]",
-    "proposta_portuguesa": "sua vontade [...] [?], e foi a Arqabat [?], a Parwayin [?], e ali o encontrou, a Chanokh, [seu pai ...]",
+    "original": "אבוהי וכולא מנה ביצבא ינדע בדי הוא רחים ורעי[ אלהא ועם קדישיא]",
+    "proposta_portuguesa": "seu pai, e tudo dele, se quisesse [?], saberia, porque ele [é] amado e amigo [de Elaha (אלהא, Deus), e com os santos]",
     "notas": [
-      "N18"
+      "N16"
     ],
-    "motivo": "Sua vontade depende de contexto perdido; não foi inventado o verbo que regia a expressão. Arqabat [?] preserva לארקבת, que o apoio interpreta nível superior, não necessariamente nome de local. A categoria e o sentido permanecem em aberto. Parwayin [?], פרוין, também tem vocalização e identificação geográfica incertas; busca visual em Jastrow II p. 1221 / PDF 538 não confirmou verbete exato. Não foi localizado um lugar moderno nem estabelecida etimologia.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "ביצבא: se quisesse [?] é mantido provisoriamente, agora com dúvida explícita. O impresso p. 30 / PDF 55, II,20, não apresenta uma partícula condicional isolada; a análise antiga atribuía toda a construção a צבא/צבי, querer, Jastrow II p. 1258 / PDF 575. Essa página e I p. 588-589 / PDF 604-605, יצב/יציב, firme/certo, foram abertas em imagem em 09/12/2026. A alternativa de expressão de certeza precisa de comprovação da grafia qumrânica; não se troca por certamente com base no inglês ou em semelhança. ינדע é imperfeito Peal de terceira pessoa masculina singular, saberá/saberia conforme a construção ainda discutida. Elaha e com os santos estão restaurados. A consulta histórica da família אלה não foi repetida nesta revisão.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026: nova marca da revisão"
+  },
+  {
+    "id": "1QAPGEN-II-22-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "II",
+    "linha": "22",
+    "ocorrencia": 1,
+    "original": "רט לחנוך אבוהי למנדע מנה כולא בקושטא …[…]",
+    "proposta_portuguesa": "correu [?] a Chanokh, seu pai, para saber dele tudo em verdade [...]",
+    "notas": [
+      "N17"
+    ],
+    "motivo": "פליג em II,21 é particípio passivo masculino singular: partilhado; [é] supre a ligação nominal. מחוין é particípio Afel ativo plural de חוי, revelam, sem sujeito expresso. שמע, ouviu, está antes de Metushelach; o final do nome e estas palavras são restaurados. Em II,22, רט recebe agora correu [?], pois foi relacionado à mesma família breve de רטת, II,19, mas a identificação não está comprovada por um verbete exato. Jastrow II p. 1454 / PDF 771, רהט, imagem reaberta em 09/12/2026. למנדע é infinitivo Peal de ידע, para saber. O ו de וכדי em II,21 permanece como e; רט inicia II,22 sem ו, portanto não recebe outro e.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026: nova marca da revisão"
   },
   {
     "id": "1QAPGEN-II-23-2",
@@ -127,14 +151,16 @@
     "testemunho": "1QapGen ar",
     "coluna": "II",
     "linha": "23",
-    "ocorrencia": 2,
+    "ocorrencia": 1,
     "original": "רעותה ואזל לארקבת לפרוין ותמן אשכחה לחנוך [אבוהי …]",
-    "proposta_portuguesa": "sua vontade [...] [?], e foi a Arqabat [?], a Parwayin [?], e ali o encontrou, a Chanokh, [seu pai ...]",
+    "proposta_portuguesa": "sua vontade [...], e foi a Arqabat [?], a Parwayin [?], e ali o encontrou, a Chanokh, [seu pai ...]",
     "notas": [
       "N18"
     ],
-    "motivo": "Sua vontade depende de contexto perdido; não foi inventado o verbo que regia a expressão. Arqabat [?] preserva לארקבת, que o apoio interpreta nível superior, não necessariamente nome de local. A categoria e o sentido permanecem em aberto. Parwayin [?], פרוין, também tem vocalização e identificação geográfica incertas; busca visual em Jastrow II p. 1221 / PDF 538 não confirmou verbete exato. Não foi localizado um lugar moderno nem estabelecida etimologia.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "רעותה: sua vontade, com o nome רעותא e sufixo de terceira pessoa; Jastrow II p. 1486 / PDF 803, imagem aberta em 09/12/2026. Retirado o [?] dessa identificação lexical, sem recuperar a ligação com o trecho perdido nem inventar seu verbo. Arqabat [?] preserva ארקבת: sua categoria continua incerta. Jastrow I p. 121 / PDF 137 traz ארכבתא, camada superior, com outras consoantes e outra ordem; não é demonstração da forma recebida. Parwayin [?], פרוין, continua sem identificação: II p. 1221 / PDF 538 foi reaberta e não confirma ali o nome. As buscas pelas bases ארקב/ארכב e פרו não autorizam concluir ausência em todo o dicionário. Nenhum nome, vogal convencional ou localização recebeu aprovação nesta revisão.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "ocorrencia_anterior": 2,
+    "revisao": "09/12/2026: dúvida mantida, com consulta e limites em auditoria-duvidas.json"
   },
   {
     "id": "1QAPGEN-II-23-3",
@@ -142,14 +168,16 @@
     "testemunho": "1QapGen ar",
     "coluna": "II",
     "linha": "23",
-    "ocorrencia": 3,
+    "ocorrencia": 2,
     "original": "רעותה ואזל לארקבת לפרוין ותמן אשכחה לחנוך [אבוהי …]",
-    "proposta_portuguesa": "sua vontade [...] [?], e foi a Arqabat [?], a Parwayin [?], e ali o encontrou, a Chanokh, [seu pai ...]",
+    "proposta_portuguesa": "sua vontade [...], e foi a Arqabat [?], a Parwayin [?], e ali o encontrou, a Chanokh, [seu pai ...]",
     "notas": [
       "N18"
     ],
-    "motivo": "Sua vontade depende de contexto perdido; não foi inventado o verbo que regia a expressão. Arqabat [?] preserva לארקבת, que o apoio interpreta nível superior, não necessariamente nome de local. A categoria e o sentido permanecem em aberto. Parwayin [?], פרוין, também tem vocalização e identificação geográfica incertas; busca visual em Jastrow II p. 1221 / PDF 538 não confirmou verbete exato. Não foi localizado um lugar moderno nem estabelecida etimologia.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "רעותה: sua vontade, com o nome רעותא e sufixo de terceira pessoa; Jastrow II p. 1486 / PDF 803, imagem aberta em 09/12/2026. Retirado o [?] dessa identificação lexical, sem recuperar a ligação com o trecho perdido nem inventar seu verbo. Arqabat [?] preserva ארקבת: sua categoria continua incerta. Jastrow I p. 121 / PDF 137 traz ארכבתא, camada superior, com outras consoantes e outra ordem; não é demonstração da forma recebida. Parwayin [?], פרוין, continua sem identificação: II p. 1221 / PDF 538 foi reaberta e não confirma ali o nome. As buscas pelas bases ארקב/ארכב e פרו não autorizam concluir ausência em todo o dicionário. Nenhum nome, vogal convencional ou localização recebeu aprovação nesta revisão.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "ocorrencia_anterior": 3,
+    "revisao": "09/12/2026: dúvida mantida, com consulta e limites em auditoria-duvidas.json"
   },
   {
     "id": "1QAPGEN-II-26-1",
@@ -163,7 +191,8 @@
     "notas": [
       "N19"
     ],
-    "motivo": "Em 24 o início de ואמר e o final de אתית estão restaurados. [Vim] sinaliza restauração parcial. A linha 25 conserva letras partidas no fim, sem palavra portuguesa segura: foi retirada do rascunho a duplicação a ti para esse resto. דחיל em 26 pode ser nome/adjetivo ou forma participial sem sujeito conservado: temeroso diante de ti [?]. Jastrow I p. 292 / PDF 308, דחל/דחיל, temer/temeroso; o verbete não recompõe o sujeito perdido.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "Em II,24, [ו] e o final de את[ית] são restaurados; [E] e [vim] mantêm essa informação. Em II,25, אתית é perfeito de primeira pessoa, vim; אל תרגז é proibição dirigida à segunda pessoa, não te irrites. ואמר admite discussão de tempo na fala: a análise antiga dizia direi e o português diz digo-te; a revisão mantém o presente performativo, sem declarar que a forma seja inequivocamente futuro. As letras finais partidas continuam sem palavra inventada. Em II,26, דחיל pode ser adjetivo/particípio, temeroso, Jastrow I p. 292 / PDF 308, imagem reaberta em 09/12/2026. O sujeito e a ligação com לעליך continuam incertos; a família de entrada/ir a alguém, עלל, também foi conferida em II p. 1083-1084 / PDF 400-401. Temeroso diante de ti [?] permanece hipótese, sem concluir a regência pela existência do verbete de temor.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026: dúvida mantida, com consulta e limites em auditoria-duvidas.json"
   }
 ]

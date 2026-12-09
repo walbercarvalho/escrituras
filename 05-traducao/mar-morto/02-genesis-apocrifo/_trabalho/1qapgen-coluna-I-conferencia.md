@@ -97,3 +97,7 @@ Estado: relido; dúvida aberta, N10.
 [...] a eles fez [?], e também a toda carne
 
 Estado: relido; dúvida aberta, N11.
+
+## Revisão de 09/12/2026
+
+12 registros relidos em duas passagens contra as imagens; original aramaico preservado. Auditoria por registro, propostas e segunda conferência em [revisao/lote-I-II](revisao/lote-I-II/RELATORIO.md). As análises antigas foram sincronizadas, inclusive a atribuição de רטת a II,19, já corrigida na transcrição antes desta revisão. Não houve nova retificação pela F37. Depois das propostas, o inglês foi lido somente nos segmentos I-II de PDF54 e PDF56 para conferir omissões; não gerou importação de leitura para o corpo. 6 marcas abertas em 5 registros. Aprovação de Walber pendente.

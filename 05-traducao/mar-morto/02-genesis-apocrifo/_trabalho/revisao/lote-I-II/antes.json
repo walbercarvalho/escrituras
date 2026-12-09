@@ -1,0 +1,16 @@
+{
+  "I": {
+    "registros": 12,
+    "notas": 13,
+    "marcas": 7,
+    "registros_com_duvida": 6,
+    "sha256": "a9c9d3fa07fdc500ee14189acf8ad28e9466b61fc3def3c94acafa4cb90a78d2"
+  },
+  "II": {
+    "registros": 27,
+    "notas": 21,
+    "marcas": 11,
+    "registros_com_duvida": 8,
+    "sha256": "be8e223554c3fd4d0edd1cbbd34d264ac64271a52480d299bad2efcff5bbb608"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "data": "09/12/2026",
+  "base_historica": "e420493120b617442fda2869626f0a9a607c75c4",
+  "registros": 350,
+  "notas": 207,
+  "marcas": 128,
+  "registros_com_duvida": 103,
+  "leitor_registros": 350,
+  "leitor_marcas": 128,
+  "trocas": 45,
+  "falhas": 0,
+  "teste_trecho_inexistente": "Primeira troca inválida recusada em aplicar.py; última troca inválida recusada neste script, sem mudar os arquivos nem os dados de entrada",
+  "verificacoes": [
+    "350 pares aramaico/português iguais aos dados no HTML",
+    "350 registros portugueses e 207 notas presentes nos Markdown",
+    "207 notas iguais aos dados no HTML",
+    "350 registros e 128 marcas no leitor",
+    "45 trocas reconstituem exatamente os dois dados atuais",
+    "originais e dados das demais colunas preservados",
+    "pendências correspondem aos marcadores atuais",
+    "sem U+2014 nas entregas",
+    "três fontes com hashes preservados"
+  ],
+  "limite": "Conferência estrutural, não validação filológica; não houve teste visual do HTML nem de celular."
+}

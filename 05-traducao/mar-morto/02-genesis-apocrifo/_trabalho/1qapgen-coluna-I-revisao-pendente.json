@@ -1,20 +1,5 @@
 [
   {
-    "id": "1QAPGEN-I-1-1",
-    "material": "Gênesis Apócrifo",
-    "testemunho": "1QapGen ar",
-    "coluna": "I",
-    "linha": "1",
-    "ocorrencia": 1,
-    "original": "[…]… ועם נצבתא",
-    "proposta_portuguesa": "[...] e com a plantação [?]",
-    "notas": [
-      "N1"
-    ],
-    "motivo": "נצבתא: plantação [?], ou planta/rebento, nome feminino enfático. Jastrow II p. 927 / PDF 244, נצב/נציב e נצבתא, imagem aberta. O referente perdeu-se; não foi transformado num nome de personagem nem completado por outro livro.",
-    "estado": "revisão futura em outro projeto; não validado"
-  },
-  {
     "id": "1QAPGEN-I-10-1",
     "material": "Gênesis Apócrifo",
     "testemunho": "1QapGen ar",
@@ -27,7 +12,8 @@
       "N5"
     ],
     "motivo": "קצת [?]: Jastrow II p. 1409 / PDF 726 distingue extremidade/fim e parte, inclusive a forma aramaica קצתא. Desde o fim é provisório, com desde uma parte como alternativa. O complemento da construção está perdido; não se restaurou tempo ou período.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026: dúvida mantida, com consulta e limites em auditoria-duvidas.json"
   },
   {
     "id": "1QAPGEN-I-26-1",
@@ -42,8 +28,9 @@
       "N7",
       "N8"
     ],
-    "motivo": "ובמשלהן [?] foi revisto após comparar o apoio: descanso deles é hipótese da família שלה, estar tranquilo, Jastrow II p. 1582-1583 / PDF 899-900, imagens abertas depois do rascunho. Domínio deles, primeiro rascunho, vinha de משל, p. 855-856 / PDF 172-173; essa aproximação não comprovava a forma inteira. O prefixo mem e o sufixo ainda exigem análise contextual; a hipótese de repouso também não foi declarada certa. לכון é a vós, plural. שלה הוא [?] foi relido pela família שלה, tranquilidade/estar seguro, Jastrow II p. 1582-1583 / PDF 899-900. Corrige dele é isso do primeiro rascunho, que separava שלה como possessivo sem apoio contextual suficiente. [Haverá] explicita provisoriamente a ligação verbal/copular de הוא, cuja construção não ficou resolvida. O apoio prefere estareis seguros; não uniformizei a frase como se todos os elementos fossem inequívocos.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "ובמשלהן [?]: mantém-se provisoriamente no descanso deles. Na revisão de 09/12/2026, a imagem p. 28 / PDF 53 confirma a forma recebida; não houve troca de letras. Jastrow II p. 855-856 / PDF 172-173 traz a família משל e derivados, e p. 1582-1583 / PDF 899-900 traz שלה/שלי e formas de repouso/segurança. Nenhuma dessas consultas demonstra a análise integral de ובמשלהן. Domínio deles e descanso deles continuam hipóteses; o mem e o sufixo não podem ser ignorados. O inglês não decide entre elas.\n\nלכון é a vós, plural; שלה הוא [?] é uma ligação nominal de análise incerta. Jastrow II p. 1582-1583 / PDF 899-900, imagens reabertas em 09/12/2026, documenta a família de tranquilidade/segurança, sem resolver esta construção. [Haverá] é um suplemento interpretativo do rascunho: הוא não é por si uma forma verbal de futuro. A troca por [há] foi considerada, mas não aplicada porque a relação sintática permanece desconhecida. O futuro não deve ser tomado como informação gramatical certa do aramaico. Mantida a dúvida e registrada a alternativa, sem transformar a hipótese antiga em análise fechada.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026: dúvida mantida, com consulta e limites em auditoria-duvidas.json"
   },
   {
     "id": "1QAPGEN-I-26-2",
@@ -58,8 +45,9 @@
       "N7",
       "N8"
     ],
-    "motivo": "ובמשלהן [?] foi revisto após comparar o apoio: descanso deles é hipótese da família שלה, estar tranquilo, Jastrow II p. 1582-1583 / PDF 899-900, imagens abertas depois do rascunho. Domínio deles, primeiro rascunho, vinha de משל, p. 855-856 / PDF 172-173; essa aproximação não comprovava a forma inteira. O prefixo mem e o sufixo ainda exigem análise contextual; a hipótese de repouso também não foi declarada certa. לכון é a vós, plural. שלה הוא [?] foi relido pela família שלה, tranquilidade/estar seguro, Jastrow II p. 1582-1583 / PDF 899-900. Corrige dele é isso do primeiro rascunho, que separava שלה como possessivo sem apoio contextual suficiente. [Haverá] explicita provisoriamente a ligação verbal/copular de הוא, cuja construção não ficou resolvida. O apoio prefere estareis seguros; não uniformizei a frase como se todos os elementos fossem inequívocos.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "ובמשלהן [?]: mantém-se provisoriamente no descanso deles. Na revisão de 09/12/2026, a imagem p. 28 / PDF 53 confirma a forma recebida; não houve troca de letras. Jastrow II p. 855-856 / PDF 172-173 traz a família משל e derivados, e p. 1582-1583 / PDF 899-900 traz שלה/שלי e formas de repouso/segurança. Nenhuma dessas consultas demonstra a análise integral de ובמשלהן. Domínio deles e descanso deles continuam hipóteses; o mem e o sufixo não podem ser ignorados. O inglês não decide entre elas.\n\nלכון é a vós, plural; שלה הוא [?] é uma ligação nominal de análise incerta. Jastrow II p. 1582-1583 / PDF 899-900, imagens reabertas em 09/12/2026, documenta a família de tranquilidade/segurança, sem resolver esta construção. [Haverá] é um suplemento interpretativo do rascunho: הוא não é por si uma forma verbal de futuro. A troca por [há] foi considerada, mas não aplicada porque a relação sintática permanece desconhecida. O futuro não deve ser tomado como informação gramatical certa do aramaico. Mantida a dúvida e registrada a alternativa, sem transformar a hipótese antiga em análise fechada.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026: dúvida mantida, com consulta e limites em auditoria-duvidas.json"
   },
   {
     "id": "1QAPGEN-I-27-1",
@@ -73,8 +61,9 @@
     "notas": [
       "N9"
     ],
-    "motivo": "למחת [?]: Jastrow II נחת p. 897 / PDF 214 traz descer e o infinitivo com mem; מחא p. 760 / PDF 77 traz ferir. A forma favorece descer a ela, mas a lacuna e a sintaxe mantêm a alternativa de ação sobre a terra. Os verbetes não comprovam o contexto perdido.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "למחת [?]: Jastrow II p. 897 / PDF 214, נחת, documenta descer; p. 760 / PDF 77, מחא/מחי, ferir. As imagens foram reabertas em 09/12/2026 junto ao impresso p. 28 / PDF 53, I,27. A primeira identificação continua preferida, sem alterar a forma recebida. A brevidade do segmento e a relação perdida com a terra impedem declarar resolvida a passagem. Não se suprimiu o marcador só pela existência de uma raiz provável.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026: dúvida mantida, com consulta e limites em auditoria-duvidas.json"
   },
   {
     "id": "1QAPGEN-I-28-1",
@@ -88,8 +77,9 @@
     "notas": [
       "N10"
     ],
-    "motivo": "Na imagem, os colchetes de [… לא יד]עין restauram a negativa e o começo de sabem; עין e as palavras seguintes estão escritos. [Não sabem] marca a palavra parcialmente restaurada como unidade portuguesa, sem colocar toda a frase conservada entre colchetes. Corrige a marcação excessiva do primeiro rascunho. Humanos à terra [?] continua sem regência segura: pode ser novo segmento ou ligar-se a fazer. Não completei o relato por um texto bíblico.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "O impresso p. 28 / PDF 53, I,28, restaura [… לא יד] e conserva עין: [não sabem] marca a palavra parcialmente restaurada como unidade portuguesa. O arquivo de análise inicial deslocava o colchete; a transcrição atual dos dados já corresponde ao impresso e não foi alterada nesta revisão. למעבד é infinitivo Peal de עבד, fazer, Jastrow II p. 1035 / PDF 352, imagem reaberta em 09/12/2026. Humanos à terra [?] permanece sem ligação sintática segura: a lacuna não autoriza acrescentar um verbo nem fundir os segmentos.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026: dúvida mantida, com consulta e limites em auditoria-duvidas.json"
   },
   {
     "id": "1QAPGEN-I-29-1",
@@ -103,7 +93,8 @@
     "notas": [
       "N11"
     ],
-    "motivo": "עבד [?] foi lido como perfeito, fez, mas a falta de sujeito e de regência permite discutir outra ligação ou forma nominal. A eles e a toda carne permanecem como estão escritos. Não acrescentei vingança, juízo ou outro objeto vindo de memória. Consulta Jastrow II p. 1035 / PDF 352: עבד aramaico, fazer/agir, e nome עבדא, servo, na mesma página. O verbete confirma a homografia, sem suprir o contexto perdido.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "עבד [?] admite análise verbal Peal como perfeito de terceira pessoa masculina singular, fez, ou particípio ativo masculino singular, faz. A escrita sem vogais não escolhe entre essas formas; há ainda homografia com um nome de servo. Jastrow II p. 1035 / PDF 352, עבד verbal e nominal, reaberto em imagem em 09/12/2026. O português conserva fez [?], sem declarar fechado o aspecto. להון, a eles, e ואף לכול בשרא, e também a toda carne, foram conservados. Não se acrescenta objeto, juízo ou vingança à lacuna.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026: dúvida mantida, com consulta e limites em auditoria-duvidas.json"
   }
 ]

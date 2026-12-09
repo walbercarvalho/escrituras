@@ -77,3 +77,39 @@ Sua vontade depende de contexto perdido; não foi inventado o verbo que regia a 
 ## N19
 
 Em 24 o início de ואמר e o final de אתית estão restaurados. [Vim] sinaliza restauração parcial. A linha 25 conserva letras partidas no fim, sem palavra portuguesa segura: foi retirada do rascunho a duplicação a ti para esse resto. דחיל em 26 pode ser nome/adjetivo ou forma participial sem sujeito conservado: temeroso diante de ti [?]. Jastrow I p. 292 / PDF 308, דחל/דחיל, temer/temeroso; o verbete não recompõe o sujeito perdido.
+
+## Revisão de 09/12/2026: consultas efetivamente reabertas
+
+### II,1
+
+I:366-367/PDF382-383. Nomes de concepção/gravidez; o referente de pertencimento aos nefilin continua suprido. Decisão: manter.
+
+### II,4
+
+II:1048/PDF365. Busca de מועד por עוד: chamar por testemunha documentado em hebraico; a construção aramaica não fica provada. Decisão: manter.
+
+### II,8
+
+I:473/PDF489. Busca de בחלץ por חלץ: lombos/retirar não demonstra ímpeto no contexto qumrânico. Decisão: reformular.
+
+### II,10
+
+II:1067/PDF384; II:1097/PDF414; II:879/PDF196. Verbete correto ענתא localizado; tempo e dever conjugal concorrem. Bainha é documentada, a metáfora continua aberta. Decisão: reformular.
+
+### II,13
+
+I:86/PDF102; II:1458/PDF775. אנס documenta conter/forçar; רוח admite espírito, disposição e sopro, sem equivalência automática com raiva. Decisão: manter.
+
+### II,19
+
+II:1454/PDF771. Busca de רטת por רהט; a entrada não comprova diretamente a forma curta. Decisão: manter.
+
+### II,23
+
+II:1486/PDF803; I:121/PDF137; II:1221/PDF538. Fecha só vontade, רעותא com sufixo. ארכבתא tem consoantes diferentes de ארקבת; Parwayin permanece não identificado. Decisão: fechar parcialmente.
+
+### II,26
+
+I:292/PDF308; II:1083-1084/PDF400-401. דחל confirma temor, mas a ligação com לעליך continua discutível; consultada também a família de entrar. Decisão: reformular.
+
+Novas dúvidas: II,20, Jastrow I p.588-589/PDF604-605 e II p.1258/PDF575; II,22, II p.1454/PDF771. Coerência de alterar: II p.1606/PDF923. Todas essas páginas foram abertas em imagem nesta tarefa. As referências onomásticas e as demais consultas antigas não listadas aqui são históricas e não foram repetidas.

@@ -1,0 +1,280 @@
+{
+  "I": [
+    {
+      "id": "1QAPGEN-I-1-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "I",
+      "linha": "1",
+      "ocorrencia": 1,
+      "original": "[…]… ועם נצבתא",
+      "proposta_portuguesa": "[...] e com a plantação [?]",
+      "notas": [
+        "N1"
+      ],
+      "motivo": "נצבתא: plantação [?], ou planta/rebento, nome feminino enfático. Jastrow II p. 927 / PDF 244, נצב/נציב e נצבתא, imagem aberta. O referente perdeu-se; não foi transformado num nome de personagem nem completado por outro livro.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-I-10-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "I",
+      "linha": "10",
+      "ocorrencia": 1,
+      "original": "[… ]מן קצת",
+      "proposta_portuguesa": "[...] desde o fim [?]",
+      "notas": [
+        "N5"
+      ],
+      "motivo": "קצת [?]: Jastrow II p. 1409 / PDF 726 distingue extremidade/fim e parte, inclusive a forma aramaica קצתא. Desde o fim é provisório, com desde uma parte como alternativa. O complemento da construção está perdido; não se restaurou tempo ou período.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-I-26-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "I",
+      "linha": "26",
+      "ocorrencia": 1,
+      "original": "[…]רה ובמשלהן לכון שלה הוא",
+      "proposta_portuguesa": "[...] e no descanso deles [?], para vós [haverá] tranquilidade [?]",
+      "notas": [
+        "N7",
+        "N8"
+      ],
+      "motivo": "ובמשלהן [?] foi revisto após comparar o apoio: descanso deles é hipótese da família שלה, estar tranquilo, Jastrow II p. 1582-1583 / PDF 899-900, imagens abertas depois do rascunho. Domínio deles, primeiro rascunho, vinha de משל, p. 855-856 / PDF 172-173; essa aproximação não comprovava a forma inteira. O prefixo mem e o sufixo ainda exigem análise contextual; a hipótese de repouso também não foi declarada certa. לכון é a vós, plural. שלה הוא [?] foi relido pela família שלה, tranquilidade/estar seguro, Jastrow II p. 1582-1583 / PDF 899-900. Corrige dele é isso do primeiro rascunho, que separava שלה como possessivo sem apoio contextual suficiente. [Haverá] explicita provisoriamente a ligação verbal/copular de הוא, cuja construção não ficou resolvida. O apoio prefere estareis seguros; não uniformizei a frase como se todos os elementos fossem inequívocos.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-I-26-2",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "I",
+      "linha": "26",
+      "ocorrencia": 2,
+      "original": "[…]רה ובמשלהן לכון שלה הוא",
+      "proposta_portuguesa": "[...] e no descanso deles [?], para vós [haverá] tranquilidade [?]",
+      "notas": [
+        "N7",
+        "N8"
+      ],
+      "motivo": "ובמשלהן [?] foi revisto após comparar o apoio: descanso deles é hipótese da família שלה, estar tranquilo, Jastrow II p. 1582-1583 / PDF 899-900, imagens abertas depois do rascunho. Domínio deles, primeiro rascunho, vinha de משל, p. 855-856 / PDF 172-173; essa aproximação não comprovava a forma inteira. O prefixo mem e o sufixo ainda exigem análise contextual; a hipótese de repouso também não foi declarada certa. לכון é a vós, plural. שלה הוא [?] foi relido pela família שלה, tranquilidade/estar seguro, Jastrow II p. 1582-1583 / PDF 899-900. Corrige dele é isso do primeiro rascunho, que separava שלה como possessivo sem apoio contextual suficiente. [Haverá] explicita provisoriamente a ligação verbal/copular de הוא, cuja construção não ficou resolvida. O apoio prefere estareis seguros; não uniformizei a frase como se todos os elementos fossem inequívocos.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-I-27-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "I",
+      "linha": "27",
+      "ocorrencia": 1,
+      "original": "[…]לארעא ולמחת להא …",
+      "proposta_portuguesa": "[...] à terra e para descer a ela [?] [...]",
+      "notas": [
+        "N9"
+      ],
+      "motivo": "למחת [?]: Jastrow II נחת p. 897 / PDF 214 traz descer e o infinitivo com mem; מחא p. 760 / PDF 77 traz ferir. A forma favorece descer a ela, mas a lacuna e a sintaxe mantêm a alternativa de ação sobre a terra. Os verbetes não comprovam o contexto perdido.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-I-28-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "I",
+      "linha": "28",
+      "ocorrencia": 1,
+      "original": "[… לא יד]עין מא למעבד אנשא לארעא",
+      "proposta_portuguesa": "[...] [não sabem] o que fazer; humanos à terra [?]",
+      "notas": [
+        "N10"
+      ],
+      "motivo": "Na imagem, os colchetes de [… לא יד]עין restauram a negativa e o começo de sabem; עין e as palavras seguintes estão escritos. [Não sabem] marca a palavra parcialmente restaurada como unidade portuguesa, sem colocar toda a frase conservada entre colchetes. Corrige a marcação excessiva do primeiro rascunho. Humanos à terra [?] continua sem regência segura: pode ser novo segmento ou ligar-se a fazer. Não completei o relato por um texto bíblico.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-I-29-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "I",
+      "linha": "29",
+      "ocorrencia": 1,
+      "original": "[…] להון עבד ואף לכול בשרא",
+      "proposta_portuguesa": "[...] a eles fez [?], e também a toda carne",
+      "notas": [
+        "N11"
+      ],
+      "motivo": "עבד [?] foi lido como perfeito, fez, mas a falta de sujeito e de regência permite discutir outra ligação ou forma nominal. A eles e a toda carne permanecem como estão escritos. Não acrescentei vingança, juízo ou outro objeto vindo de memória. Consulta Jastrow II p. 1035 / PDF 352: עבד aramaico, fazer/agir, e nome עבדא, servo, na mesma página. O verbete confirma a homografia, sem suprir o contexto perdido.",
+      "estado": "revisão futura em outro projeto; não validado"
+    }
+  ],
+  "II": [
+    {
+      "id": "1QAPGEN-II-1-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "II",
+      "linha": "1",
+      "ocorrencia": 1,
+      "original": "הא באדין חשבת בלבי די מן עירין הריאתא ומן קדישין הריא ולנפיל[ין]",
+      "proposta_portuguesa": "Eis, então pensei em meu coração que dos irin (עירין, vigilantes) [vinha] a concepção, e dos santos [vinha] a gravidez, e aos nefilin (נפיל[ין], gigantes) [pertencia o menino] [?]",
+      "notas": [
+        "N1"
+      ],
+      "motivo": "O pensamento é de Lemekh, não uma confirmação do narrador sobre a origem do menino. Após a comparação, a análise inicial verbal de הריאתא / הריא foi corrigida para nomes: concepção e gravidez. Jastrow I, p. 366-367 / PDF 382-383, família הרה / הריון, documenta conceber/concepção, mas não prova toda a formação qumrânica. A atribuição final aos nefilin tem referente implícito; menino é suplemento, ainda [?]. Jastrow II, p. 1075 / PDF 392, עיר, guardião/anjo, e p. 924 / PDF 241, נפיל/נפילא, gigante. O sufixo ין de נפילין está restaurado, não a palavra inteira.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-II-4-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "II",
+      "linha": "4",
+      "ocorrencia": 1,
+      "original": "[הא] אנה מועד בעליא במרה רבותא במלך כול ע[למים …]",
+      "proposta_portuguesa": "[Eis], eu [te] adjuro [?] por Ilaya (עליא, Altíssimo), por Mareh (מרה, Senhor da) grandeza, pelo Melekh (מלך, Rei) de todas as [eternidades] [...]",
+      "notas": [
+        "N3"
+      ],
+      "motivo": "מועד é particípio na fórmula de adjuração. Mantido adjuro [?], com [te] suprido. Consulta Jastrow II p. 1048 / PDF 365, עוד, inclui testemunhar, advertir e chamar por testemunha em hebraico; não confirma isoladamente a forma aramaica. O apoio adota adjuração; a hipótese permanece aberta.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-II-8-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "II",
+      "linha": "8",
+      "ocorrencia": 1,
+      "original": "אדין בתאנוש אנתתי בחלץ תקיף עמי מללת וב…[…]",
+      "proposta_portuguesa": "Então Batenosh, minha mulher, com ímpeto forte [?] comigo falou, e [...]",
+      "notas": [
+        "N6"
+      ],
+      "motivo": "בחַלץ תקיף: ímpeto forte [?] conserva proposta de disposição interior intensa. Jastrow I p. 473 / PDF 489 documenta חלצים, lombos, e חלץ, retirar, mas não confirma o sentido completo da expressão qumrânica. O apoio interpreta fala muito dura; isso não foi importado como equivalente inequívoco.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-II-10-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "II",
+      "linha": "10",
+      "ocorrencia": 1,
+      "original": "בחום ענתא ונשמתי לגו נדנהא ואנה בקושט כולא אחוינך […]",
+      "proposta_portuguesa": "no calor da hora [?], e minha respiração [estava] dentro de sua bainha [?]. E eu, em toda verdade, te revelarei [...]",
+      "notas": [
+        "N7",
+        "N8"
+      ],
+      "motivo": "עדינתי deriva da família עדן, deleite/prazer, Jastrow II p. 1045 / PDF 362. O contexto é sexual, mas não foi inserido adjetivo ausente. חום: calor, Jastrow I p. 435 / PDF 451; ענתא: período/hora, Jastrow II p. 1067 / PDF 384, ענתא/עינתא. Calor da hora [?] mantém os elementos; calor da relação é interpretação contextual possível, adotada pelo apoio. נשמתי foi revisto de alma para respiração no contexto da lembrança do prazer; bainha traduz נדנהא, com sufixo feminino. Jastrow II p. 879 / PDF 196, נדן/נדנא, bainha/estojo, registra metaforicamente o corpo como estojo da alma. O apoio explicita respiração ofegante no peito, sentido plausível, mas mais resolvido que a imagem aramaica. Mantida a imagem com [?]; [estava] é suplemento.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-II-10-2",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "II",
+      "linha": "10",
+      "ocorrencia": 2,
+      "original": "בחום ענתא ונשמתי לגו נדנהא ואנה בקושט כולא אחוינך […]",
+      "proposta_portuguesa": "no calor da hora [?], e minha respiração [estava] dentro de sua bainha [?]. E eu, em toda verdade, te revelarei [...]",
+      "notas": [
+        "N7",
+        "N8"
+      ],
+      "motivo": "עדינתי deriva da família עדן, deleite/prazer, Jastrow II p. 1045 / PDF 362. O contexto é sexual, mas não foi inserido adjetivo ausente. חום: calor, Jastrow I p. 435 / PDF 451; ענתא: período/hora, Jastrow II p. 1067 / PDF 384, ענתא/עינתא. Calor da hora [?] mantém os elementos; calor da relação é interpretação contextual possível, adotada pelo apoio. נשמתי foi revisto de alma para respiração no contexto da lembrança do prazer; bainha traduz נדנהא, com sufixo feminino. Jastrow II p. 879 / PDF 196, נדן/נדנא, bainha/estojo, registra metaforicamente o corpo como estojo da alma. O apoio explicita respiração ofegante no peito, sentido plausível, mas mais resolvido que a imagem aramaica. Mantida a imagem com [?]; [estava] é suplemento.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-II-13-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "II",
+      "linha": "13",
+      "ocorrencia": 1,
+      "original": "באדין אנסת רוחהא ועמי תמלל ולי תאמר יא מרי ויא אחי [דכרלך]",
+      "proposta_portuguesa": "então conteve sua ruach (רוחהא, espírito dela) [?], e comigo fala e a mim diz: “Ó meu senhor e ó meu irmão, [lembra-te de]",
+      "notas": [
+        "N9"
+      ],
+      "motivo": "Não se fundiram as alterações do coração e do rosto. Em 13, אנסת é perfeito feminino de אנס; Jastrow I p. 86 / PDF 102 documenta pressionar/conter na entrada aramaica. Conteve sua ruach [?] é proposta: o apoio interpreta suprimiu sua raiva, mas espírito/sopro/estado interior permite mais de uma leitura. תמלל / תאמר são formas não passadas no discurso, preservadas como fala/diz.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-II-19-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "II",
+      "linha": "19",
+      "ocorrencia": 1,
+      "original": "באדין אנה למך רטת על מתושלח אבי וכולא לה חו[ית … חנוך]",
+      "proposta_portuguesa": "Então eu, Lemekh, corri [?] a Metushelach (Matusalém), meu pai, e tudo a ele [revelei] [... Chanokh (Enoque)]",
+      "notas": [
+        "N14"
+      ],
+      "motivo": "O vacat e a retomada Então eu, Lemekh separam a fala da mulher e a narração. A inserção רטת pertence a 19: primeira pessoa, corri, seguida de על, a/junto de. Corrigido [fui] do primeiro fechamento. Jastrow II p. 1454 / PDF 771, רהט aramaico, correr, oferece a família sem confirmar isoladamente a grafia breve qumrânica; permanece [?] nessa identificação morfológica. O apoio marca ran como intervenção. Não existe agora um verbo tremer em 17.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-II-23-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "II",
+      "linha": "23",
+      "ocorrencia": 1,
+      "original": "רעותה ואזל לארקבת לפרוין ותמן אשכחה לחנוך [אבוהי …]",
+      "proposta_portuguesa": "sua vontade [...] [?], e foi a Arqabat [?], a Parwayin [?], e ali o encontrou, a Chanokh, [seu pai ...]",
+      "notas": [
+        "N18"
+      ],
+      "motivo": "Sua vontade depende de contexto perdido; não foi inventado o verbo que regia a expressão. Arqabat [?] preserva לארקבת, que o apoio interpreta nível superior, não necessariamente nome de local. A categoria e o sentido permanecem em aberto. Parwayin [?], פרוין, também tem vocalização e identificação geográfica incertas; busca visual em Jastrow II p. 1221 / PDF 538 não confirmou verbete exato. Não foi localizado um lugar moderno nem estabelecida etimologia.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-II-23-2",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "II",
+      "linha": "23",
+      "ocorrencia": 2,
+      "original": "רעותה ואזל לארקבת לפרוין ותמן אשכחה לחנוך [אבוהי …]",
+      "proposta_portuguesa": "sua vontade [...] [?], e foi a Arqabat [?], a Parwayin [?], e ali o encontrou, a Chanokh, [seu pai ...]",
+      "notas": [
+        "N18"
+      ],
+      "motivo": "Sua vontade depende de contexto perdido; não foi inventado o verbo que regia a expressão. Arqabat [?] preserva לארקבת, que o apoio interpreta nível superior, não necessariamente nome de local. A categoria e o sentido permanecem em aberto. Parwayin [?], פרוין, também tem vocalização e identificação geográfica incertas; busca visual em Jastrow II p. 1221 / PDF 538 não confirmou verbete exato. Não foi localizado um lugar moderno nem estabelecida etimologia.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-II-23-3",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "II",
+      "linha": "23",
+      "ocorrencia": 3,
+      "original": "רעותה ואזל לארקבת לפרוין ותמן אשכחה לחנוך [אבוהי …]",
+      "proposta_portuguesa": "sua vontade [...] [?], e foi a Arqabat [?], a Parwayin [?], e ali o encontrou, a Chanokh, [seu pai ...]",
+      "notas": [
+        "N18"
+      ],
+      "motivo": "Sua vontade depende de contexto perdido; não foi inventado o verbo que regia a expressão. Arqabat [?] preserva לארקבת, que o apoio interpreta nível superior, não necessariamente nome de local. A categoria e o sentido permanecem em aberto. Parwayin [?], פרוין, também tem vocalização e identificação geográfica incertas; busca visual em Jastrow II p. 1221 / PDF 538 não confirmou verbete exato. Não foi localizado um lugar moderno nem estabelecida etimologia.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-II-26-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "II",
+      "linha": "26",
+      "ocorrencia": 1,
+      "original": "דחיל לעליך …[…]",
+      "proposta_portuguesa": "temeroso diante de ti [?] [...]",
+      "notas": [
+        "N19"
+      ],
+      "motivo": "Em 24 o início de ואמר e o final de אתית estão restaurados. [Vim] sinaliza restauração parcial. A linha 25 conserva letras partidas no fim, sem palavra portuguesa segura: foi retirada do rascunho a duplicação a ti para esse resto. דחיל em 26 pode ser nome/adjetivo ou forma participial sem sujeito conservado: temeroso diante de ti [?]. Jastrow I p. 292 / PDF 308, דחל/דחיל, temer/temeroso; o verbete não recompõe o sujeito perdido.",
+      "estado": "revisão futura em outro projeto; não validado"
+    }
+  ]
+}

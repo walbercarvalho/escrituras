@@ -33,3 +33,30 @@
 ## N11
 
 עבד [?] foi lido como perfeito, fez, mas a falta de sujeito e de regência permite discutir outra ligação ou forma nominal. A eles e a toda carne permanecem como estão escritos. Não acrescentei vingança, juízo ou outro objeto vindo de memória. Consulta Jastrow II p. 1035 / PDF 352: עבד aramaico, fazer/agir, e nome עבדא, servo, na mesma página. O verbete confirma a homografia, sem suprir o contexto perdido.
+
+## Revisão de 09/12/2026: consultas efetivamente reabertas
+
+### I,1
+
+II:927/PDF244. Nome planta documentado; referente perdido conservado como lacuna. Decisão: fechar.
+
+### I,10
+
+II:1409/PDF726. Fim e parte estão documentados; falta o complemento que decidiria o sentido. Decisão: manter.
+
+### I,26
+
+II:855-856/PDF172-173; II:1582-1583/PDF899-900. Nem a análise integral de ובמשלהן nem a construção שלה הוא foi demonstrada; o futuro do suplemento é interpretativo. Decisão: reformular.
+
+### I,27
+
+II:897/PDF214; II:760/PDF77. Busca sem ל e mem infinitivo: נחת e מחא; não se fecha a formação e o contexto só pelo parentesco. Decisão: reformular.
+
+### I,28
+
+II:1035/PDF352. O infinitivo de fazer é legível; a relação de humanos com à terra está perdida. Decisão: manter.
+
+### I,29
+
+II:1035/PDF352. Perfeito e particípio Peal coincidem nas consoantes; há ainda homografia nominal. Decisão: reformular.
+
