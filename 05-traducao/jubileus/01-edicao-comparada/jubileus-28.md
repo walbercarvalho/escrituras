@@ -27,7 +27,7 @@ E no primeiro ano, na terceira semana, disse-lhe: Dá-me a minha mulher, por que
 
 ወገብረ ፡ ላባ ፡ ግዝአ ፡ ወነሥአ ፡ ልያሃ ፡ ወለቶ ፡ እንተ ፡ ትልህቅ ፡ ወወሀቦ ፡ ለያዕቆብ ፡ ብእሲተ ፡ ወወሀባ ፡ ዘለፋሃ ፡ አመቶ ፡ ለአኪተ ፡ ወያዕቆብሰ ፡ ኢያእመረ ፡ እስመ ፡ አምሰላ ፡ ያዕቆብ ፡ ዘራሔል ፡ ይእቲ ።
 
-E Laba fez um banquete, e tomou Leya, sua filha, a mais velha, e deu[-a] a Yaaqob [por] mulher, e deu-lhe Zalafa, sua serva, [por] criada[?]; e Yaaqob não soube, pois Yaaqob supôs que ela [era] Rahel[?].
+E Laba fez um banquete, e tomou Leya, sua filha, a mais velha, e deu[-a] a Yaaqob [por] mulher, e deu-lhe Zalafa, sua serva, [por] criada; e Yaaqob, porém, não soube, pois Yaaqob supôs que ela [era] Rahel.
 
 [Nota J28-N03](#j28-n03)
 
@@ -35,7 +35,7 @@ E Laba fez um banquete, e tomou Leya, sua filha, a mais velha, e deu[-a] a Yaaqo
 
 ወቦአ ፡ ኀቤሃ ፡ ወናሁ ፡ ይእቲሰ ፡ ልያ ። ወተምዕዐ ፡ ያዕቆብ ፡ ላዕለ ፡ ላባ ፡ ወይቤሎ ፡ ለምንት ፡ ገበርከ ፡ ከመዝ ፡ አኮኑ ፡ በእንተ ፡ ራሔል ፡ ተቀነይኩ ፡ ለከ ፡ ወአኮ ፡ በእንተ ፡ ልያ ፡ ለምንት ፡ ገፋዕከኒ ፡ ንሣእ ፡ ወለተከ ፡ ወአሐውር ፡ እስመ ፡ እኩየ ፡ ገበርከ ፡ ላዕሌየ ።
 
-E entrou até ela, e eis que ela [era] Leya. E Yaaqob irou-se contra Laba e disse-lhe: Por que fizeste assim? Não foi por Rahel que te servi, e não por Leya? Por que me fizeste injustiça? Toma a tua filha, e irei, pois fizeste mal contra mim.
+E entrou até ela, e eis que ela, porém, [era] Leya. E Yaaqob irou-se contra Laba e disse-lhe: Por que fizeste assim? Não foi por Rahel que te servi, e não por Leya? Por que me fizeste injustiça? Toma a tua filha, e irei, pois fizeste mal contra mim.
 
 [Nota J28-N04](#j28-n04)
 
@@ -75,7 +75,7 @@ E Laba disse a Yaaqob: Passem os sete dias do banquete desta, e te darei Rahel, 
 
 ወበመዋዕል ፡ አመ ፡ ኀለፈ ፡ ሰቡዕ ፡ ዕለት ፡ ዘግዝእ ፡ ዘልያ ፡ ወወሀቦ ፡ ላባ ፡ ራሔልሃ ፡ ለያዕቆብ ፡ ከመ ፡ ይትቀነይ ፡ ሎቱ ፡ ካልአተ ፡ ዓመተ ፡ ሰብዐተ ፡ ወወሀባ ፡ ባላንሃ ፡ እኅታ ፡ ለዘለፋ ፡ ላእኪተ ።
 
-E nos dias em que passaram os sete dias do banquete de Leya, Laba deu Rahel a Yaaqob, para que o servisse outros sete anos; e deu-lhe Balan, irmã de Zalafa, [por] criada.
+E nos dias em que passaram os sete dias do banquete de Leya, e Laba deu Rahel a Yaaqob, para que o servisse outros sete anos; e deu-lhe Balan, irmã de Zalafa, [por] criada.
 
 [Nota J28-N09](#j28-n09)
 
@@ -99,7 +99,7 @@ E Egziabher abriu a madre de Leya, e ela concebeu e deu à luz para Yaaqob um fi
 
 ወማሕፀናሰ ፡ ለራሔል ፡ ተጸፍቀ ፡ እስመ ፡ ርእየ ፡ እግዚአብሔር ፡ ከመ ፡ ትጸላእ ፡ ልያ ፡ ወራሔልሰ ፡ ትትፈቀር ።
 
-Mas a madre de Rahel estava fechada, pois Egziabher viu que Leya era odiada e Rahel era amada.
+E a madre de Rahel, porém, estava fechada, pois Egziabher viu que Leya era odiada e Rahel, porém, era amada.
 
 [Nota J28-N12](#j28-n12)
 
@@ -131,7 +131,7 @@ E tornou outra vez e entrou até ela, e ela deu à luz um quarto filho; e chamou
 
 ወበዝ ፡ ኵሉ ፡ ራሔል ፡ ትቀንእ ፡ በልያ ፡ እስመ ፡ ይእቲ ፡ ኢትወልድ ። ወትቤሎ ፡ ለያዕቆብ ፡ ሀበኒ ፡ ውሉደ ። ወይቤላ ፡ ያዕቆብ ፡ አነሁ ፡ ከላእኩ ፡ እምኔኪ ፡ ፍሬ ፡ ከርሥኪ ፡ አነሁ ፡ ኀደጉኪ ።
 
-E em tudo isto Rahel tinha inveja de Leya, pois ela não dava à luz. E disse a Yaaqob: Dá-me filhos. E Yaaqob disse-lhe: Acaso eu te neguei o fruto do teu ventre? Acaso eu te abandonei[?]?
+E em tudo isto Rahel tinha inveja de Leya, pois ela não dava à luz. E disse a Yaaqob: Dá-me filhos. E Yaaqob disse-lhe: Acaso eu te neguei o fruto do teu ventre? Acaso eu te abandonei?
 
 [Nota J28-N16](#j28-n16)
 
@@ -139,7 +139,7 @@ E em tudo isto Rahel tinha inveja de Leya, pois ela não dava à luz. E disse a 
 
 ወሶበ ፡ ርእየት ፡ ራሔል ፡ ከመ ፡ ወለደት ፡ ልያ ፡ ደቀ ፡ አርባዕተ ፡ ለያዕቆብ ፡ ሮቤልሃ ፡ ወስምዖንሃ ፡ ወሌዊሃ ፡ ወይሁዳሃ ። ወትቤሎ ፡ ባእ ፡ ኀበ ፡ ባላን ፡ አመትየ ፡ ወትፀንስ ፡ ወትወልድ ፡ ሊተ ፡ ወልደ ፡
 
-E quando Rahel viu que Leya dera à luz quatro meninos para Yaaqob, Robel, Semon, Lewi e Yehuda, disse-lhe: Entra até Balan, minha serva, e ela conceberá e dará à luz para mim um filho.
+E quando Rahel viu que Leya dera à luz quatro meninos para Yaaqob, Robel e Semon e Lewi e Yehuda, e disse-lhe: Entra até Balan, minha serva, e ela conceberá e dará à luz para mim um filho.
 
 [Nota J28-N17](#j28-n17)
 
@@ -235,7 +235,7 @@ E todas as ovelhas malhadas[?] davam à luz todo o [que tinha] sinal multicolor,
 
 ወበዝኀ ፡ ጥሪቱ ፡ ለያዕቆብ ፡ ጥቀ ፡ ወአጥረየ ፡ አልህምተ ፡ ወአባግዐ ፡ ወአእዱገ ፡ ወአግማለ ፡ ወደቀ ፡ ወአዋልደ ።
 
-E os bens de Yaaqob multiplicaram-se muito, e adquiriu bois, ovelhas, jumentos, camelos, meninos e meninas.
+E os bens de Yaaqob multiplicaram-se muito, e adquiriu bois e ovelhas e jumentos e camelos e meninos e meninas.
 
 [Nota J28-N29](#j28-n29)
 
@@ -265,7 +265,7 @@ CSCO510 p.153-159/PDF170-176, 28:2. ሀበኒ ፡ ብእሲትየ ... ሰብዐ�
 
 ### J28-N03: Banquete; Leya; Zalafa; [por] criada; supôs
 
-CSCO510 p.153-159/PDF170-176, 28:3. ግዝእ: banquete, como 17:1. ልያ: Leya; ዘለፋ: Zalafa, pela regra única. ለአኪተ: forma do impresso; três manuscritos do aparato têm ላእኪተ, a forma de 28:9 e 28:20. O Leslau não imprime ለአኪት nem ላእኪት; dá lāʾk, feminino lāʾəkt, servant (p.303/PDF355). O primeiro português pôs para serviço; ficou [por] criada, o sentido de 28:9, com a forma recebida mantida e [?] (F37). አምሰላ: supôs (Leslau ʾamsala p.365/PDF417: regard as, consider someone so and so, think). ዘራሔል: literal a de Rahel; o ዘ não tem explicação segura, e o português dá Rahel, com [?]; CSCO511 p.178/PDF215: Jacob thought she was Rachel. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.153-159/PDF170-176, 28:3. ግዝእ: banquete, como 17:1. ልያ: Leya; ዘለፋ: Zalafa, pela regra única. ለአኪተ: forma do impresso; três manuscritos do aparato têm ላእኪተ, a forma de 28:9 e 28:20. O Leslau dá lāʾk, feminino lāʾəkt, messenger, servant, attendant, e logo abaixo laʾāki, lāʾki, same (p.303/PDF355, col. b): ለአኪተ é o feminino de laʾāki. No aparato (CSCO510 p.154/PDF171), 9 58 63 têm ላእኪት, 12 39 48 ላእኪተ, 21 ልእክተ e 38 44 ተለአኪተ, de talaʾāki, servant (mesma página do Leslau): todas dizem serva. O primeiro português pôs para serviço; ficou [por] criada, o sentido de 28:9, com a forma recebida mantida (F37). Marca retirada na revisão F49. አምሰላ: supôs (Leslau ʾamsala p.365/PDF417: regard as, consider someone so and so, think). ዘራሔል: o ዘ é a conjunção que, depois de አምሰላ, supôs (Leslau za p.629/PDF681: the element za- is also used as a conjunction 'that'); o literal a de Rahel, com ዘ de genitivo, não fecha a frase. No aparato (CSCO510 p.154/PDF171), 44 47 58 omitem o ዘ, 12 omite ያዕቆብ ፡ ዘ, e 44 inverte ራሔል ፡ ይእቲ. CSCO511 p.178/PDF215: Jacob thought she was Rachel. Marca retirada na revisão F49. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j28-n04"></a>
 
@@ -343,7 +343,7 @@ CSCO510 p.153-159/PDF170-176, 28:15. ይሁዳ: Yehuda, pela regra única. ካ�
 
 ### J28-N16: Inveja; neguei; abandonei
 
-CSCO510 p.153-159/PDF170-176, 28:16. ትቀንእ: tinha inveja (ቀንአ, como 7:15). ከላእኩ: neguei (Leslau kalʾa p.281/PDF333: hold back, deprive, refuse); a 1ª pessoa é quase única; as versões de Gn 30:2 têm Deus como sujeito (CSCO511 p.180/PDF217). ኀደጉኪ: forma do impresso sem o -ኩ- da 1ª pessoa; o latim aut dereliqui e o inglês dão 1ª pessoa; a forma continua [?].
+CSCO510 p.153-159/PDF170-176, 28:16. ትቀንእ: tinha inveja (ቀንአ, como 7:15). ከላእኩ: neguei (Leslau kalʾa p.281/PDF333: hold back, deprive, refuse); a 1ª pessoa é quase única; as versões de Gn 30:2 têm Deus como sujeito (CSCO511 p.180/PDF217). ኀደጉኪ: forma do impresso (CSCO510 p.156/PDF173, linhas 13-14), sem o -ኩ- escrito; é 1ª pessoa: o k da terminação se assimila ao g da raiz e não se escreve (Dillmann, Ethiopic Grammar, §54, p.103/PDF140, e §102, p.206/PDF243), como ኀደግዎ em 27:6. A grafia serviria também à 3ª do plural, mas o አነሁ, acaso eu, que abre a pergunta, decide pela 1ª; o latim aut dereliqui e o inglês dão 1ª pessoa. No aparato, 58 63 têm a forma com አ inicial. Marca retirada na revisão F49.
 
 <a id="j28-n17"></a>
 
@@ -409,13 +409,13 @@ CSCO510 p.153-159/PDF170-176, 28:26. ዐስብ: salário; em 14:1 recompensa; aq
 
 ### J28-N27: Combinaram; cores do rebanho
 
-CSCO510 p.153-159/PDF170-176, 28:27. ተካሀሉ: combinaram (Leslau takāhala p.277/PDF329: come to an agreement). ጠሊ: cabras (Leslau ṭali p.590/PDF642: goat, kid). ሐመደ ፡ ከቦ: ሐመድ é cinza, substantivo (Leslau ḥamad p.231/PDF283: ashes, dust; a cor, ash-colored, é ḥamadāwi); em construto: cinza de ከቦ. ከቦ: kabo, transliterado; o Leslau só tem kəbo ክቦ, dry cow's dung (p.272/PDF324), sem sentido de cor; Berger o liga ao árabe kabd, escuro, e o CSCO511 p.183-184/PDF220-221 traduz ሐመደ ፡ ከቦ por a dark gray color. ጋስ: malhado (Leslau gās p.204/PDF256: animal that is spotted, speckled, or has a black and white coat); Dillmann o deu como obscuro, e o CSCO511 p.184/PDF221 traduz escuro. ጸዐዳ: branco (Leslau ṣāʿdā p.542/PDF594: white). O primeiro português marcou cinzento, gas e branco com [?]; ficaram kabo e malhado com [?]. O editor recusa as emendas em bloco de Charles e traduz o texto recebido como tentativa; o português faz o mesmo. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.153-159/PDF170-176, 28:27. ተካሀሉ: combinaram (Leslau takāhala p.277/PDF329: come to an agreement). ጠሊ: cabras (Leslau ṭali p.590/PDF642: goat, kid). ሐመደ ፡ ከቦ: ሐመድ é cinza, substantivo (Leslau ḥamad p.231/PDF283: ashes, dust; a cor, ash-colored, é ḥamadāwi); em construto: cinza de ከቦ. ከቦ: kabo, transliterado; o Leslau só tem kəbo ክቦ, dry cow's dung (p.272/PDF324), sem sentido de cor; Berger o liga ao árabe kabā, trübe, dunkel (turvo, escuro); no aparato (CSCO510 p.158/PDF175), 9 tem ከበ, 20 35 58 63 ክቦ, a grafia de 28:28, e 38 ገቦ, que Dillmann leu como latus, lado, e o CSCO511 julga corrupção; Charles emendou para ዘቦ; e o CSCO511 p.183-184/PDF220-221 traduz ሐመደ ፡ ከቦ por a dark gray color. ጋስ: malhado (Leslau gās p.204/PDF256: animal that is spotted, speckled, or has a black and white coat); Dillmann o deu como obscuro, e o CSCO511 p.184/PDF221 traduz escuro. ጸዐዳ: branco (Leslau ṣāʿdā p.542/PDF594: white). O primeiro português marcou cinzento, gas e branco com [?]; ficaram kabo e malhado com [?]. O editor recusa as emendas em bloco de Charles e traduz o texto recebido como tentativa; o português faz o mesmo. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j28-n28"></a>
 
 ### J28-N28: Malhadas; multicolor; kebo
 
-CSCO510 p.153-159/PDF170-176, 28:28. ጋስ: malhadas, no nominativo, qualifica as ovelhas que dão à luz, não o que elas geram (CSCO511 p.184/PDF221); o primeiro português o tomou como objeto, corrigido. ኰሳኵስ: multicolor (Leslau kʷaśakʷəś p.297/PDF349: speckled, variegated, multicolored, spotted). ዘቦ ፡ ኵሉ: que tinha de tudo, literal; o CSCO511 dá de toda espécie. ክቦ: kebo, a mesma palavra de ከቦ em 28:27, com outra grafia; o editor também a trata assim; a forma recebida fica. ትእምርት: sinal, forma do glossário; o inglês dá manchas. አርአያ: semelhança (Leslau ʾarʾayā p.459/PDF511: likeness, form, pattern). ዘትእምርት: forma do impresso. O editor diz que a frase é muito difícil e a tradução, tentativa. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ዘትእምርተ ፡ ለያዕቆብ, impresso ዘትእምርት ፡ ለያዕቆብ; CSCO510 p.159/PDF176, linha 2, ampliação a 8x; lema do aparato ትእምርት (-ተ 9; pr. በ 38). Última letra ት, de sexta ordem: a segunda ocorrência do versículo é nominativo; a forma recebida é a do ms. 9.
+CSCO510 p.153-159/PDF170-176, 28:28. ጋስ: malhadas, no nominativo, qualifica as ovelhas que dão à luz, não o que elas geram (CSCO511 p.184/PDF221); o primeiro português o tomou como objeto, corrigido. ኰሳኵስ: multicolor (Leslau kʷaśakʷəś p.297/PDF349: speckled, variegated, multicolored, spotted). ዘቦ ፡ ኵሉ: que tinha de tudo, literal; o CSCO511 dá de toda espécie. ክቦ: kebo, a mesma palavra de ከቦ em 28:27, com outra grafia; o editor também a trata assim; a forma recebida fica. No aparato (CSCO510 p.159/PDF176), 9 21 39 44 têm ከቦ, a grafia de 28:27, e 42 (texto, com dúvida do editor) 47 ገቦ; em 28:27, quatro manuscritos têm ክቦ: as duas grafias correm nos dois versos. ትእምርት: sinal, forma do glossário; o inglês dá manchas. አርአያ: semelhança (Leslau ʾarʾayā p.459/PDF511: likeness, form, pattern). ዘትእምርት: forma do impresso. O editor diz que a frase é muito difícil e a tradução, tentativa. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ዘትእምርተ ፡ ለያዕቆብ, impresso ዘትእምርት ፡ ለያዕቆብ; CSCO510 p.159/PDF176, linha 2, ampliação a 8x; lema do aparato ትእምርት (-ተ 9; pr. በ 38). Última letra ት, de sexta ordem: a segunda ocorrência do versículo é nominativo; a forma recebida é a do ms. 9.
 
 <a id="j28-n29"></a>
 

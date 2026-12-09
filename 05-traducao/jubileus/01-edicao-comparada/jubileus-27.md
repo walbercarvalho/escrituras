@@ -51,7 +51,7 @@ E ela disse-lhe: [É] para que eu não fique privada dos meus dois filhos num s�
 
 ወይቤላ ፡ ያዕቆብ ፡ ለርብቃ ፡ እሙ ፡ ናሁ ፡ ታአምሪ ፡ ከመ ፡ ረስአ ፡ አቡየ ፡ ወእሬኢ ፡ እስመ ፡ ከብዳ ፡ አዕይንቲሁ ፡ ወእመኒ ፡ ኀደግዎ ፡ እኩይ ፡ ውእቱ ፡ በቅድመ ፡ አዕይንቲሁ ፡ እስመ ፡ አኀድጎ ፡ ወአሐውር ፡ እምኔክሙ ። ወይትመዓዕ ፡ አቡየ ፡ ወይረግመኒ ፡ ኢየሐውር ፡ ወእመ ፡ ፈነወኒ ፡ ባሕቱ ፡ አሐውር ፡ አሜሃ ።
 
-E Yaaqob disse a Rebqa, sua mãe: Eis que sabes que o meu pai envelheceu, e vejo que os seus olhos se tornaram pesados; e se eu o deixar[?], [isso] é mau diante dos seus olhos, porque o deixo e vou de junto de vós; e o meu pai se irará e me amaldiçoará. Não irei; mas se ele me enviar, então irei.
+E Yaaqob disse a Rebqa, sua mãe: Eis que sabes que o meu pai envelheceu, e vejo que os seus olhos se tornaram pesados; e se eu o abandonar, [isso] é mau diante dos seus olhos, porque o abandono e vou de junto de vós; e o meu pai se irará e me amaldiçoará. Não irei; e se ele me enviar, só então irei.
 
 [Nota J27-N06](#j27-n06)
 
@@ -67,7 +67,7 @@ E Rebqa disse a Yaaqob: Eu entrarei e lhe direi, e ele te enviará.
 
 ወቦአት ፡ ርብቃ ፡ ወትቤሎ ፡ ለይስሐቅ ፡ ግእዝኩ ፡ ሕይወትየ ፡ እምክልኤሆን ፡ አዋልደ ፡ ኬጥ ፡ እለ ፡ ነሥአ ፡ ዔሳው ፡ ሎቱ ፡ አንስትያ ። ወእመ ፡ ነሥአ ፡ ሎቱ ፡ ያዕቆብ ፡ ብእሲተ ፡ እምውስተ ፡ አዋልደ ፡ ምድር ፡ እለ ፡ ከመ ፡ እለ ፡ ለምንት ፡ ሊተ ፡ እንከ ፡ አሐዩ ፡ እስመ ፡ እኩያት ፡ አዋልደ ፡ ምድረ ፡ ከናአን ።
 
-E Rebqa entrou e disse a Yeshaq: Aborreci a minha vida por causa das duas filhas de Ket que Esaw tomou para si [como] mulheres; e se Yaaqob tomar para si mulher dentre as filhas da terra que [são] como estas, para que mais eu viveria? Pois as filhas da terra de Kanaan [são] más.
+E Rebqa entrou e disse a Yeshaq: Aborreci a minha vida por causa das duas filhas de Ket que Esaw tomou para si [como] mulheres; e se Yaaqob tomar para si mulher dentre as filhas da terra que [são] como estas, para que, para mim, mais eu viveria? Pois as filhas da terra de Kanaan [são] más.
 
 [Nota J27-N08](#j27-n08)
 
@@ -91,7 +91,7 @@ Não tomes para ti mulher dentre todas as filhas de Kanaan. Levanta-te, vai à M
 
 ወአምላከ ፡ ሰዳይ ፡ ይባርከ ፡ ያልህቀ ፡ ወያብዝኅከ ፡ ወኩን ፡ መክብበ ፡ አሕዛብ ፡ ወየሀብከ ፡ በረከታቲሁ ፡ ለአቡየ ፡ አብርሃም ፡ ለከ ፡ ወለዘርእከ ፡ እምድኅሬከ ፡ ከመ ፡ ትረስ ፡ ምድረ ፡ ፍልሰትከ ፡ ወኵላ ፡ ምድረ ፡ እንተ ፡ ወሀቦ ፡ እግዚአብሔር ፡ ለአብርሃም ፡ ሖር ፡ ወልድየ ፡ በሰላም ።
 
-E o Amlak Saday te abençoe, e te faça crescer[?] e te multiplique; e sê uma assembleia de nações; e te dê as bênçãos de meu pai Abreham, a ti e à tua descendência depois de ti, para que herdes a terra da tua peregrinação e toda a terra que Egziabher deu a Abreham. Vai, meu filho, em paz.
+E o Amlak Saday te abençoe, [te] faça crescer e te multiplique; e sê uma assembleia de nações; e te dê as bênçãos de meu pai Abreham, a ti e à tua descendência depois de ti, para que herdes a terra da tua peregrinação e toda a terra que Egziabher deu a Abreham. Vai, meu filho, em paz.
 
 [Nota J27-N11](#j27-n11)
 
@@ -107,7 +107,7 @@ E Yeshaq enviou Yaaqob, e ele foi à Maspetomya, para junto de Laba, junto ao fi
 
 ወኮነ ፡ እምድኅረ ፡ ተንሥአ ፡ ያዕቆብ ፡ ለሐዊረ ፡ መስጴጦምያ ፡ ወሐዘነ ፡ መንፈሳ ፡ ለርብቃ ፡ ድኅረ ፡ ወልዳ ፡ ወትበኪ ።
 
-E aconteceu, depois que Yaaqob se levantou para ir à Maspetomya, que o espírito de Rebqa se entristeceu atrás do seu filho, e ela chorava.
+E aconteceu, depois que Yaaqob se levantou para ir à Maspetomya, e o espírito de Rebqa se entristeceu atrás do seu filho, e ela chorava.
 
 [Nota J27-N13](#j27-n13)
 
@@ -123,7 +123,7 @@ E Yeshaq disse a Rebqa: Minha irmã, não chores por causa de Yaaqob, meu filho,
 
 አምላክ ፡ ልዑል ፡ የዐቅቦ ፡ እምኵሉ ፡ እኩይ ፡ ወይሄሉ ፡ ምስሌሁ ። እስመ ፡ ኢየኀድጎ ፡ ኵሎ ፡ መዋዕሊሁ ፡
 
-O Amlak Altíssimo o guardará de todo mal e estará com ele, pois não o deixará todos os seus dias.
+O Amlak Altíssimo o guardará de todo mal e estará com ele, pois não o abandonará todos os seus dias.
 
 [Nota J27-N15](#j27-n15)
 
@@ -171,7 +171,7 @@ E tomou [uma] das pedras daquele lugar e pô-la debaixo daquela árvore; e ele i
 
 ወሐለመ ፡ በይእቲ ፡ ሌሊት ፡ ወናሁ ፡ መዓርግ ፡ ትክልት ፡ ውስተ ፡ ምድር ፡ ወርእሳ ፡ ትለክፍ ፡ ውስተ ፡ ሰማይ ። ወናሁ ፡ መላእክተ ፡ እግዚአብሔር ፡ የዐርጉ ፡ ወይወርዱ ፡ ባቲ ፡ ወናሁ ፡ እግዚአብሔር ፡ ይቀውም ፡ ውስቴታ ።
 
-E sonhou naquela noite; e eis uma escada fincada na terra, e a sua cabeça tocava no céu; e eis os anjos de Egziabher subiam e desciam por ela; e eis que Egziabher estava de pé sobre ela.
+E sonhou naquela noite; e eis uma escada fincada na terra, e a sua cabeça tocava no céu; e eis os anjos de Egziabher subiam e desciam por ela; e eis que Egziabher estava de pé nela.
 
 [Nota J27-N21](#j27-n21)
 
@@ -187,7 +187,7 @@ E falou com Yaaqob e disse: Eu sou o Amlak de Abreham, teu pai, e o Amlak de Yes
 
 ወይከውን ፡ ዘርእከ ፡ ከመ ፡ ኆጻ ፡ ምድር ፡ ወትበዝኅ ፡ ውስተ ፡ ባሕር ፡ ወጽባሕ ፡ ወሰሜን ፡ ወደቡብ ። ወይትባረኩ ፡ ብከ ፡ ኵሎሙ ፡ በሓውርተ ፡ አሕዛብ ፡ ወበዘርእከ ፡
 
-E a tua descendência será como a areia da terra, e te multiplicarás para o mar, o oriente, o norte e o sul; e serão abençoadas em ti todas as regiões das nações, e na tua descendência.
+E a tua descendência será como a areia da terra, e te multiplicarás para o mar e o oriente e o norte e o sul; e serão abençoadas em ti todas as regiões das nações, e na tua descendência.
 
 [Nota J27-N23](#j27-n23)
 
@@ -195,7 +195,7 @@ E a tua descendência será como a areia da terra, e te multiplicarás para o ma
 
 ወነየ ፡ አነ ፡ እሄሉ ፡ ምስሌከ ፡ ወአዐቅበከ ፡ በኵለሄ ፡ ወእደ ፡ ሖርከ ፡ ወአገብአከ ፡ ውስተ ፡ ዛምድር ፡ በሰላም ፡ እስመ ፡ ኢየኀድገከ ፡ እስከ ፡ ሶበ ፡ እገብር ፡ ኵሎ ፡ ዘእቤለከ ።
 
-E eis que eu estarei contigo e te guardarei em toda parte por onde fores, e te farei voltar a esta terra em paz; pois não te deixarei até que eu faça tudo o que te disse.
+E eis que eu estarei contigo e te guardarei em toda parte por onde fores, e te farei voltar a esta terra em paz; pois não te abandonarei até que eu faça tudo o que te disse.
 
 [Nota J27-N24](#j27-n24)
 
@@ -211,7 +211,7 @@ E Yaaqob dormiu o sono, e disse: Verdadeiramente este lugar [é] casa de Egziabh
 
 ወገዪሶ ፡ ያዕቆብ ፡ ነግሀ ፡ ነሥአ ፡ እብነ ፡ ዘአንበረ ፡ ዲበ ፡ ርእሱ ፡ ወአቀሞ ፡ ሐውልተ ፡ ለትእምርት ፡ ወከዐወ ፡ ቅብአ ፡ ዲበ ፡ ርእሱ ፡ ወሰመየ ፡ ስሞ ፡ ለውእቱ ፡ መካን ፡ ቤቴል ፡ ወቀዲሙሰ ፡ ባሕቱ ፡ ሉዛ ፡ ስመ ፡ ብሔሩ ።
 
-E Yaaqob, tendo madrugado de manhã, tomou a pedra que pusera sobre a sua cabeça e ergueu-a [como] coluna para sinal, e derramou óleo sobre a sua cabeça; e chamou o nome daquele lugar Betel; mas antes o nome da região [era] Luza.
+E Yaaqob, tendo madrugado de manhã, tomou a pedra que pusera sobre a sua cabeça e ergueu-a [como] coluna para sinal, e derramou óleo sobre a sua cabeça; e chamou o nome daquele lugar Betel; e antes, porém, contudo, o nome da região [era] Luza.
 
 [Nota J27-N26](#j27-n26)
 
@@ -219,7 +219,7 @@ E Yaaqob, tendo madrugado de manhã, tomou a pedra que pusera sobre a sua cabeç
 
 ወጸለየ ፡ ያዕቆብ ፡ ጸሎተ ፡ ለእግዚአብሔር ፡ እንዘ ፡ ይብል ፡ እመ ፡ ሀሎ ፡ እግዚአብሔር ፡ ምስሌየ ፡ ወዐቀበኒ ፡ በዛቲ ፡ ፍኖት ፡ እንተ ፡ ባቲ ፡ አሐውር ፡ አነ ፡ ወወሀበኒ ፡ ኅብስተ ፡ እብላዕ ፡ ወልብሰ ፡ እልበስ ፡ ወእትመየጥ ፡ ቤተ ፡ አቡየ ፡ በሰላም ፡ ወይከውነኒ ፡ እግዚአብሔር ፡ አምላክ ። ወዝኒ ፡ እብን ፡ ዘአቀምኩ ፡ ሐውልተ ፡ ለትእምርት ፡ በዝ ፡ መካን ፡ ይኩን ፡ ቤተ ፡ እግዚአብሔር ፡ ወኵሎ ፡ ዘወሀብከኒ ፡ አዐሥሮ ፡ ለከ ፡ አምላኪየ ።
 
-E Yaaqob fez um voto a Egziabher, dizendo: Se Egziabher estiver comigo e me guardar neste caminho em que eu vou, e me der pão para comer e roupa para vestir, e eu voltar à casa de meu pai em paz, e Egziabher me for Amlak, também esta pedra que ergui [como] coluna para sinal neste lugar seja casa de Egziabher; e de tudo o que me deste eu te darei o dízimo, meu Amlak.
+E Yaaqob fez um voto a Egziabher, dizendo: Se Egziabher estiver comigo e me guardar neste caminho em que eu vou, e me der pão para comer e roupa para vestir, e eu voltar à casa de meu pai em paz, e Egziabher me for Amlak, e também esta pedra que ergui [como] coluna para sinal neste lugar seja casa de Egziabher; e de tudo o que me deste eu te darei o dízimo, meu Amlak.
 
 [Nota J27-N27](#j27-n27)
 
@@ -257,9 +257,9 @@ CSCO510 p.149-153/PDF166-170, 27:5. ኢይምክን: não fique privada [de filh
 
 <a id="j27-n06"></a>
 
-### J27-N06: Envelheceu; olhos pesados; se eu o deixar
+### J27-N06: Envelheceu; olhos pesados; se eu o abandonar
 
-CSCO510 p.149-153/PDF166-170, 27:6. ረስአ: envelheceu, com ስ; o Leslau registra a grafia ረስአ como variante (T) dentro do verbete raśʾa, grow old (p.475/PDF527), e separa ረስዐ, esquecer (p.473/PDF525). A marca do primeiro português foi retirada. ከብዳ: tornaram-se pesados (Leslau kabda p.273/PDF325: be heavy), literal; CSCO511 p.171/PDF208 dá tem dificuldade de ver. ወእሬኢ: e vejo; mss. 20 25 35 58 leem e não vê, leitura que o editor rejeita (CSCO511 p.171/PDF208). ኀደግዎ: forma do impresso, sem o -ኩ- da 1ª pessoa; o sentido pede se eu o deixar, e o inglês dá 1ª pessoa sem nota; a dúvida da pessoa continua [?]. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.149-153/PDF166-170, 27:6. ረስአ: envelheceu, com ስ; o Leslau registra a grafia ረስአ como variante (T) dentro do verbete raśʾa, grow old (p.475/PDF527), e separa ረስዐ, esquecer (p.473/PDF525). A marca do primeiro português foi retirada. ከብዳ: tornaram-se pesados (Leslau kabda p.273/PDF325: be heavy), literal; CSCO511 p.171/PDF208 dá tem dificuldade de ver. ወእሬኢ: e vejo; mss. 20 25 35 58 leem e não vê, leitura que o editor rejeita (CSCO511 p.171/PDF208). ኀደግዎ: forma do impresso (CSCO510 p.149/PDF166, linha 12), sem o -ኩ- escrito; é 1ª pessoa: o k da terminação -ku se assimila ao g da raiz e não se escreve (Dillmann, Ethiopic Grammar, §54, p.103/PDF140, e §102, p.206/PDF243), como ኢኀደግዎሙ em 1:5; a mesma grafia serviria à 3ª do plural, mas a frase decide pela 1ª, com አኀድጎ logo depois; o sentido pede se eu o abandonar (ኀደገ com pessoa por objeto, regra do glossário), e o inglês dá 1ª pessoa sem nota. Marca retirada na revisão F49. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j27-n07"></a>
 
@@ -289,7 +289,7 @@ CSCO510 p.149-153/PDF166-170, 27:10. መስጴጦምያ: Maspetomya, Mesopotâmi
 
 ### J27-N11: Saday; assembleia; peregrinação
 
-CSCO510 p.149-153/PDF166-170, 27:11. አምላከ ፡ ሰዳይ: Amlak Saday, pela forma do glossário; CSCO511 p.172/PDF209 nota que Saday reflete o hebraico (El Shaddai, Gn 28:3) e que a variante meu Amlak de vários manuscritos é correção de copista. ያልህቀ: te faça crescer, sem o sufixo de objeto; o impresso não separa ሀ de ህ na sílaba; a forma recebida fica, com [?] (F37). መክበብ: assembleia (Leslau makbəb p.273/PDF325: circle, community, congregation, assembly). ፍልሰት: peregrinação (Leslau fəlsat p.160/PDF212: departure, wandering, migration, exile).
+CSCO510 p.149-153/PDF166-170, 27:11. አምላከ ፡ ሰዳይ: Amlak Saday, pela forma do glossário; CSCO511 p.172/PDF209 nota que Saday reflete o hebraico (El Shaddai, Gn 28:3) e que a variante meu Amlak de vários manuscritos é correção de copista. ያልህቀ: te faça crescer, sem o sufixo de objeto e sem ወ antes dele no texto-base (os mss. 20 21 35 38 39 42 47 48 58 63 acrescentam ወ, CSCO510 p.150/PDF167, aparato de 27:11); o verbo é ʾalhaqa, ʾalhəqa, bring up, rear, make grow (Leslau ləhqa p.309/PDF361), e o verbete tem as duas grafias do causativo; por isso a terceira letra do impresso, que não separa ሀ de ህ com segurança (CSCO510 p.150/PDF167, linha 9, e lema do aparato, ampliados), não muda o sentido, e a forma recebida fica (F37). Sem sufixo escrito, o te do português vai entre colchetes, pelo paralelo com ይባርከ e ያብዝኅከ. No aparato, 9 tem ያልህቅ, 21 ያልህቃ, e 58 troca a ordem com ያብዝኅከ e escreve ያልሕቅ; o CSCO511 p.172/PDF209 traduz may he make you increase, sem nota. Marca retirada na revisão F49. መክበብ: assembleia (Leslau makbəb p.273/PDF325: circle, community, congregation, assembly). ፍልሰት: peregrinação (Leslau fəlsat p.160/PDF212: departure, wandering, migration, exile).
 
 <a id="j27-n12"></a>
 
@@ -349,7 +349,7 @@ CSCO510 p.149-153/PDF166-170, 27:20. CSCO511 p.174-175/PDF211-212 acrescenta ent
 
 ### J27-N21: Escada
 
-CSCO510 p.149-153/PDF166-170, 27:21. መዓርግ: escada (Leslau māʾərəg p.70/PDF122: ascent, degree, ladder, step, stair). ትክልት: fincada. ቆሙ: de pé, com o hebraico; o latim tem reclinado (CSCO511 p.175/PDF212). ርእሳ: a sua cabeça, isto é, o topo, literal.
+CSCO510 p.149-153/PDF166-170, 27:21. መዓርግ: escada (Leslau māʾərəg p.70/PDF122: ascent, degree, ladder, step, stair). ትክልት: fincada. ይቀውም: de pé, com o hebraico; ውስቴታ: nela, literal (o CSCO511 p.175/PDF212 traduz on it); o latim tem reclinado (CSCO511 p.175/PDF212). ርእሳ: a sua cabeça, isto é, o topo, literal.
 
 <a id="j27-n22"></a>
 

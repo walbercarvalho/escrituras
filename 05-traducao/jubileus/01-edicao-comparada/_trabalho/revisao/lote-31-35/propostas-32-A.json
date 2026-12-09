@@ -1,0 +1,112 @@
+[
+ {
+  "unidade": "32:4",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "bois, vinte e oito",
+  "novo": "bois, e vinte e oito",
+  "motivo": "ወአብሐኰ tem o seu ወ conjunção (F51); em lista cada membro leva o e.",
+  "evidencia": "ወአብሐኰ ፡ ዕሥራ ፡ ወሰማኒተ; CSCO510 p.175/PDF192 linha 17 (aparato: ወ(አብሐኰ)] om. 38 39, logo o ወ é do texto)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "32:4",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "carneiros, quarenta e nove",
+  "novo": "carneiros, e quarenta e nove",
+  "motivo": "ወአባግዐ tem o seu ወ conjunção (F51).",
+  "evidencia": "ወአባግዐ ፡ አርብዓ ፡ ወተስዐተ; CSCO510 p.175/PDF192 linha 17 (aparato: ወ(አባግዐ)] om. 21 38)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "32:4",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "ovelhas, sessenta crias",
+  "novo": "ovelhas, e sessenta crias",
+  "motivo": "ወመሓስአ ፡ ስሳ tem o seu ወ conjunção (F51); o e de sessenta crias e vinte e nove cabritos já traduz o ወ de ወመሓስአ ፡ ጠሊ.",
+  "evidencia": "ወመሓስአ ፡ ስሳ ፡ ወመሓስአ ፡ ጠሊ; CSCO510 p.176/PDF193 linha 1 (aparato p.175/PDF192: ወመሓስአ om. 17 só em um manuscrito)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "32:6",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "dois touros, quatro carneiros, quatro ovelhas",
+  "novo": "dois touros, e quatro carneiros, e quatro ovelhas",
+  "motivo": "ወአብሐኰ e ወአባግዐ têm o seu ወ conjunção (F51); a lista já traz o e só antes de dois cabritos.",
+  "evidencia": "አስዋረ ፡ ክልኤተ ፡ ወአብሐኰ ፡ አርባዕተ ፡ ወአባግዐ ፡ አርባዕተ; CSCO510 p.176/PDF193 linhas 6-7 (aparato p.176: ወ(አባግዐ)] om. 42c 47 48 em outros)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "32:13",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "dele e envelhecer seja",
+  "novo": "dele e o que envelhecer seja",
+  "motivo": "ወዘይበሊ repete o relativo ዘ: tudo o que sobrar dele e o que envelhecer; sem o segundo 'o que' as duas condições viram uma só (o que sobrar e envelhecer).",
+  "evidencia": "ኵሉ ፡ ዘይተርፍ ፡ እምኔሁ ፡ ወዘይበሊ; CSCO510 p.177/PDF194 linha 13 (aparato: ዘይበሊ]ይበልዕ 17 58, o ዘ não é contestado)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "32:18",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "multiplicarei muitíssimo;",
+  "novo": "multiplicarei muitíssimo, muito;",
+  "motivo": "ፈድፋደ ፡ ጥቀ são dois advérbios; o português tinha um só. Como em 25:2 (muito, grandemente) e 36:23 (muitíssimo, muito), ፈድፋደ fica muitíssimo e ጥቀ, muito. VanderKam traz very much (CSCO511 p.213/PDF250), mas o ge'ez tem os dois.",
+  "evidencia": "ወአበዝኀከ ፡ ፈድፋደ ፡ ጥቀ; CSCO510 p.178/PDF195 linha 12, ampliação a 10x",
+  "confianca": "média"
+ },
+ {
+  "unidade": "32:31",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "carneiros, bodes e ovelhas",
+  "novo": "carneiros e bodes e ovelhas",
+  "motivo": "አብሐኰ ፡ ወደቤላተ ፡ ወአባግዐ tem dois ወ; o português tinha um só (F51, lista com o e em cada membro).",
+  "evidencia": "CSCO510 p.181/PDF198 linha 2 (aparato: ደቤላተ]ላት 9; ደቤላ 12, ወ(ደቤላተ) não contestado)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "32:33",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "mas o seu pai chamou",
+  "novo": "e o seu pai, porém, chamou",
+  "motivo": "ወአቡሁሰ tem o ወ e a partícula -ሰ; o glossário fixa -ሰ como porém (8:30, 10:35, 19:13, 23:10); o mas deixava cair o e e o porém.",
+  "evidencia": "ወአቡሁሰ ፡ ጸውዐ; CSCO510 p.181/PDF198 linha 6; GLOSSARIO -ሰ: porém, e '19:13, 19:14: Yaaqob, porém; e Esaw, porém'",
+  "confianca": "média"
+ },
+ {
+  "unidade": "32:10",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "ዳግመ: outra vez; com outra forma, em alguns manuscritos, um segundo dízimo",
+  "novo": "ካዕበ: outra vez; com a forma ዓሥራተ, acusativo, em alguns manuscritos (9 12 17 38), seria dar um segundo dízimo",
+  "motivo": "A nota cita ዳግመ, mas o texto de 32:10 tem ካዕበ (ዳግመ é de 32:9 e 32:11). A outra forma do aparato é ዓሥራተ, não uma variante da palavra de outra vez.",
+  "evidencia": "CSCO510 p.177/PDF194 linha 4 (texto ካዕበ) e aparato 32:10 (ዓሥራት (-ት 9 12 17 38)); CSCO511 p.211/PDF248, nota 32:10 (accusative form ዓሥራተ in mss. 9 12 17 38)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "32:18",
+  "frente": "A",
+  "tipo": "achado de transcrição",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Sem troca. No impresso a palavra aparece como አልሀቀከ, com ሀ (1ª ordem), e o lema do aparato também tem ሀ; o texto de trabalho tem አልህቀከ, com ህ (6ª ordem). Se for ሀ, a forma é perfeito (ʾalhaqa), e não o imperfeito 'te farei crescer'. Não apliquei os quatro passos até o fim (não consultei o Leslau) e a letra pequena não me permite jurar; VanderKam traduz no futuro (I will increase your numbers). Mesmo achado vale para 15:4, 15:8 e 15:20 se a grafia for a mesma (não abri).",
+  "evidencia": "CSCO510 p.178/PDF195 linha 12, ampliação a 10x; aparato 32:18 (lema አልሀቀከ); CSCO511 p.213/PDF250",
+  "confianca": "baixa"
+ }
+]

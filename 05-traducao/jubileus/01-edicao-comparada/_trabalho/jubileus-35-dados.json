@@ -84,7 +84,7 @@
     {
       "unidade": "35:1",
       "geez": "ወበቀዳሚ ፡ ዓመት ፡ ዘሱባዔ ፡ ቀዳሚ ፡ በዘ ፡ አርብዓ ፡ ወኃምስቱ ፡ ኢዮቤልዉ ፡ ጸውዐቶ ፡ ርብቃ ፡ ለያዕቆብ ፡ ወልዳ ፡ ወአዘዘቶ ፡ በእንተ ፡ አቡሁ ፡ ወበእንተ ፡ እኁሁ ፡ ከመ ፡ ያክብሮሙ ፡ ኵሎ ፡ መዋዕለ ፡ ሕይወቱ ፡ ለያዕቆብ ።",
-      "portugues": "E no primeiro ano da primeira semana do quadragésimo quinto jubileu, Rebqa chamou Yaaqob, seu filho, e deu-lhe ordem a respeito do seu pai e do seu irmão, que os honrasse todos os dias da vida dele, de Yaaqob.",
+      "portugues": "E no primeiro ano da primeira semana do quadragésimo quinto jubileu, Rebqa chamou Yaaqob, seu filho, e deu-lhe ordem a respeito do seu pai e a respeito do seu irmão, que os honrasse todos os dias da vida dele, de Yaaqob.",
       "nota_id": "J35-N01",
       "nota_titulo": "De Yaaqob",
       "nota": "CSCO510 p.190-196/PDF207-213, 35:1. ለያዕቆብ: de Yaaqob, no fim; desajeitado, mas diz de quem é a vida; Charles o tirou como glosa, e o CSCO511 p.230/PDF267 mantém.",
@@ -146,7 +146,7 @@
     {
       "unidade": "35:7",
       "geez": "ወሠሐቀ ፡ ያዕቆብ ፡ በእንተ ፡ ነገረ ፡ እሙ ፡ እስመ ፡ ትቤሎ ፡ እሙ ፡ ከመ ፡ ትመውት ፡ ወይእቲሰ ፡ ትነብር ፡ አንጻሪሁ ፡ ወኀይላ ፡ ላዕሌሃ ፡ ወኢደክመት ፡ እምኀይላ ፡ እስመ ፡ ትበውእ ፡ ወትወፅእ ፡ ወትሬኢ ፡ ወአስናኒሃኒ ፡ ጽኑዕ ፡ ወምንተኒ ፡ ሕማም ፡ ኢለከፋ ፡ ኵሎ ፡ መዋዕለ ፡ ሕይወታ ።",
-      "portugues": "E Yaaqob riu por causa da palavra da sua mãe, pois a sua mãe lhe disse que morreria; e ela estava sentada diante dele, e a sua força [estava] nela, e não enfraquecera da sua força, pois entrava e saía e via, e os seus dentes também firmes, e nenhuma doença a tocara todos os dias da sua vida.",
+      "portugues": "E Yaaqob riu por causa da palavra da sua mãe, pois a sua mãe lhe disse que morreria; e ela, porém, estava sentada diante dele, e a sua força [estava] nela, e não enfraquecera da sua força, pois entrava e saía e via, e os seus dentes também firmes, e nenhuma doença a tocara todos os dias da sua vida.",
       "nota_id": "J35-N07",
       "nota_titulo": "Dentes firmes",
       "nota": "CSCO510 p.190-196/PDF207-213, 35:7. ጽኑዕ: firmes, singular. O latim omite e via (CSCO511 p.232/PDF269).",
@@ -159,7 +159,7 @@
       "portugues": "E Yaaqob disse-lhe: Bem-aventurado [seria] eu, mãe, se os meus dias se aproximassem dos dias da tua vida, e a minha força estivesse em mim assim como a tua força. E não morrerás, pois em vão, à toa[?], falas comigo da tua morte.",
       "nota_id": "J35-N08",
       "nota_titulo": "Em vão, à toa",
-      "nota": "CSCO510 p.190-196/PDF207-213, 35:8. በከ: em vão (Leslau bakka p.94/PDF146: in vain, without cause). በጸው: à toa[?]; o Leslau não tem lema ጸው (o mais próximo é ṣew, sal, p.565/PDF617, sem relação); o CSCO511 p.233/PDF270 junta as duas palavras em jokingly spoken idle nonsense. Fica [?]. Um fragmento de Qumran (1Q18 1) confirma da tua morte.",
+      "nota": "CSCO510 p.190-196/PDF207-213, 35:8. በከ: em vão (Leslau bakka p.94/PDF146: in vain, without cause). በጸው: à toa[?]. O Leslau não tem lema ጸው nem ፀው: procurei pela raiz com as duas grafias da letra; o mais próximo é ṣew, ḍew, sal (p.565/PDF617 col. b), sem relação, e ṣawwəʿa, chamar (p.566/PDF618 col. a), que seria a raiz da variante ጸውዕ. O aparato (CSCO510 p.192/PDF209, ampliado) tem በጸወ em 12, በጸውዕ em 21 35c 39 48 58 e a terminação -ዓው em 38, e omite a palavra em 44t (?) e 63. O CSCO511 p.233/PDF270 junta as duas palavras em jokingly spoken idle nonsense; no latim, Rönsch leu frustra e Charles nugas. Fica [?]. Um fragmento de Qumran (1Q18 1) confirma da tua morte.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.190-196/PDF207-213; Ran HaCohen F35, retificações em trabalho"
     },
@@ -198,7 +198,7 @@
       "unidade": "35:12",
       "geez": "ወያመርር ፡ ላዕሌከ ፡ በእንተ ፡ ዘባረከ ፡ ያዕቆብሃ ፡ ወልደከ ፡ ፍጹማዊ ፡ ወራትዐ ፡ እስመ ፡ አልቦ ፡ እከየ ፡ ዘእንበለ ፡ ኂሩት ። ወእምአመ ፡ መጽአ ፡ እምካራን ፡ እስከ ፡ ዛቲ ፡ ዕለት ፡ ኢያኅፀፀ ፡ ለነ ፡ ወኢምንተኒ ፡ እስመ ፡ ኵሎ ፡ ያመጽእ ፡ ለነ ፡ በበ ፡ ጊዜሁ ፡ ኵሎ ፡ ዕለተ ፡ ወይትሬሣሕ ፡ በኵሉ ፡ ለቡ ፡ ሶበ ፡ ንነሥእ ፡ እምእዴሁ ፡ ወይባርከነ ። ወኢተፈልጠ ፡ እምኔነ ፡ እምአመ ፡ ዕለተ ፡ መጽአ ፡ እምካራን ። እስከ ፡ ዛቲ ፡ ዕለት ፡ ወውእቱ ፡ ይነብር ፡ ምስሌነ ፡ ዘልፈ ፡ ውስተ ፡ ቤት ፡ እንዘ ፡ ያከብረነ ።",
       "geez_recebido": "ወያመርር ፡ ላዕሌከ ፡ በእንተ ፡ ዘባረከ ፡ ያዕቆብሃ ፡ ወልደከ ፡ ፍጹማዊ ፡ ወራትዐ ፡ እስመ ፡ አልቦ ፡ እከየ ፡ ዘእንበለ ፡ ኂሩት ። ወእምአመ ፡ መጽአ ፡ ምእካራን ፡ እስከ ፡ ዛቲ ፡ ዕለት ፡ ኢያኅፀፀ ፡ ለነ ፡ ወኢምንተኒ ፡ እስመ ፡ ኵሎ ፡ ያመጽእ ፡ ለነ ፡ በበ ፡ ጊዜሁ ፡ ኵሎ ፡ ዕለተ ፡ ወይትሬሣሕ ፡ በኵሉ ፡ ለቡ ፡ ሶበ ፡ ንነሥእ ፡ እምእዴሁ ፡ ወይባርከነ ። ወኢተፈልጠ ፡ እምኔነ ፡ እምአመ ፡ ዕለተ ፡ መጽአ ፡ እምካራን ። እስከ ፡ ዛቲ ፡ ዕለት ፡ ወውእቱ ፡ ይነብር ፡ ምስሌነ ፡ ዘልፈ ፡ ውስተ ፡ ቤት ፡ እንዘ ፡ ያከብረነ ።",
-      "portugues": "E é amargo contra ti por teres abençoado Yaaqob, teu filho perfeito e reto, pois não há [nele] maldade, senão bondade. E desde que veio de Karan até este dia não nos deixou faltar coisa alguma, pois tudo nos traz a seu tempo, todo dia, e alegra-se com todo o seu coração quando recebemos da sua mão, e nos abençoa. E não se separou de nós desde o dia em que veio de Karan até este dia; e ele habita conosco sempre em casa, honrando-nos.",
+      "portugues": "E é amargo contra ti por teres abençoado Yaaqob, teu filho perfeito e reto, pois não há [nele] maldade, senão bondade. E desde que veio de Karan até este dia não nos deixou faltar nem coisa alguma, pois tudo nos traz a seu tempo, todo dia, e alegra-se com todo o seu coração quando recebemos da sua mão, e nos abençoa. E não se separou de nós desde o dia em que veio de Karan até este dia; e ele habita conosco sempre em casa, honrando-nos.",
       "nota_id": "J35-N12",
       "nota_titulo": "Amargo; perfeito e reto; coração",
       "nota": "CSCO510 p.190-196/PDF207-213, 35:12. ያመርር: é amargo, ou provoca (Leslau ʾamrara p.360/PDF412: embitter, provoke, become embittered); alguns manuscritos têm contra nós. ፍጹማዊ: perfeito; a forma não está no verbete, e o sentido vem de ፍጹም (Leslau fəṣṣum p.169/PDF221). ራትዐ: reto; também verdadeiro (CSCO511 p.234/PDF271: true). ኢያኅፀፀ: não deixou faltar (Leslau ʾaḥṣaṣa p.247/PDF299). ለቡ: o seu coração; o impresso traz ለቡ, provável erro tipográfico por ልቡ; fica a forma impressa. እምካራን: de Karan, forma do impresso (a transcrição tinha ምእካራን). እስመ ፡ ኵሎ: pois tudo; o CSCO511 lê mas, depois de negação. Transcrição corrigida contra o impresso: recebido ምእካራን, impresso እምካራን; CSCO510 p.193/PDF210, linha 3, ampliação a 6x; sem lema. Letras na ordem እም, como em እምካራን na linha 6: de Karan.",
@@ -218,7 +218,7 @@
     {
       "unidade": "35:14",
       "geez": "ወይእዜኒ ፡ ልብየ ፡ ይትሀወክ ፡ በእንተ ፡ ምግባራቲሁ ፡ ወኢኮነ ፡ ውእቱ ፡ ወዘርኡ ፡ ለድኂን ፡ እስመ ፡ እለ ፡ ይትሐጐሉ ፡ እሙንቱ ፡ እምነ ፡ ምድር ፡ ወእለ ፡ ይሤረዉ ፡ እሙንቱ ፡ እምታሕተ ፡ ሰማይ ። እስመ ፡ አምላከ ፡ አብርሃም ፡ ኀደገ ፡ ወሖረ ፡ ድኅረ ፡ አንስቲያሁ ፡ ድኅረ ፡ ርኵስ ፡ ወድኅረ ፡ ስሕተቶን ፡ ውእቱ ፡ ወውሉዱ ፡",
-      "portugues": "E agora o meu coração se perturba por causa das obras dele; e ele e a sua descendência não são para salvação, pois são dos que perecem da terra e dos que são extirpados de debaixo do céu. Pois abandonou o Amlak de Abreham e foi atrás das suas mulheres, atrás da impureza e atrás dos erros delas, ele e os seus filhos.",
+      "portugues": "E agora o meu coração se perturba por causa das obras dele; e ele e a sua descendência não são para salvação, pois são dos que perecem da terra e são dos que são extirpados de debaixo do céu. Pois abandonou o Amlak de Abreham e foi atrás das suas mulheres, atrás da impureza e atrás dos erros delas, ele e os seus filhos.",
       "nota_id": "J35-N14",
       "nota_titulo": "Perturba-se; salvação; erros delas",
       "nota": "CSCO510 p.190-196/PDF207-213, 35:14. ይትሀወክ: se perturba (Leslau tahawka p.220/PDF272). ለድኂን: para salvação (Leslau dəḫin p.128/PDF180: deliverance, salvation). ስሕተቶን: os erros delas, feminino plural, das mulheres.",
@@ -291,7 +291,7 @@
     {
       "unidade": "35:21",
       "geez": "ወይቤ ፡ አነ ፡ እገብር ፡ ኵሎ ፡ ዘትቤልኒ ፡ ወእቀብረኪ ፡ አመ ፡ ዕለተ ፡ ሞትኪ ፡ ቅሩበ ፡ ሳራ ፡ እሙ ፡ ለአቡየ ፡ በከመ ፡ አፍቀርኪ ፡ አዕጽምቲሃ ፡ ከመ ፡ የሀሉ ፡ ቅሩበ ፡ አዕጽምቲኪ ።",
-      "portugues": "E ele disse: Eu farei tudo o que me disseste, e te sepultarei no dia da tua morte perto de Sara, mãe do meu pai, como amaste os ossos dela, para que estejam perto dos teus ossos.",
+      "portugues": "E ele disse: Eu farei tudo o que me disseres, e te sepultarei no dia da tua morte perto de Sara, mãe do meu pai, como amaste os ossos dela, para que estejam perto dos teus ossos.",
       "nota_id": "J35-N21",
       "nota_titulo": "Os ossos dela",
       "nota": "CSCO510 p.190-196/PDF207-213, 35:21. በከመ ፡ አፍቀርኪ ፡ አዕጽምቲሃ ፡ ከመ ፡ የሀሉ: como amaste os ossos dela, para que estejam perto dos teus ossos; o CSCO511 p.236/PDF273 toma os ossos dela como objeto antecipado: como desejaste que os ossos dela estejam perto dos teus.",
@@ -301,7 +301,7 @@
     {
       "unidade": "35:22",
       "geez": "ወያዕቆብሃኒ ፡ እኅዋየ ፡ አነ ፡ አፈቅር ፡ እምኵሉ ፡ ዘሥጋ ፡ ወአልቦ ፡ ሊተ ፡ እኅወ ፡ በውስተ ፡ ኵሉ ፡ ምድር ፡ ዘእንበለ ፡ ውእቱ ፡ ባሕቲቱ ። ወአኮ ፡ ዐቢይ ፡ ዝንቱ ፡ ሊተ ፡ እመ ፡ አፍቀርክዎ ፡ እስመ ፡ እኁየ ፡ ውእቱ ፡ ወኅቡረ ፡ ተዘራእነ ፡ በማእከለ ፡ ከርሥኪ ፡ ወኅቡረ ፡ ወፃእነ ፡ እምሕረትኪ ፡ ወእመ ፡ ኢያፍቀርኩ ፡ እኅዋየ ፡ መነ ፡ አፈቅር ።",
-      "portugues": "E a Yaaqob, meu irmão, eu amo mais do que a toda carne, e não tenho irmão em toda a terra senão ele só. E não [é] grande coisa para mim se o amo, pois é meu irmão, e juntos fomos semeados dentro do teu ventre, e juntos saímos da tua misericórdia[?]. E se não amo o meu irmão, a quem amarei?",
+      "portugues": "E também a Yaaqob, meu irmão, eu amo mais do que a toda carne, e não tenho irmão em toda a terra senão ele só. E não [é] grande coisa para mim se o amo, pois é meu irmão, e juntos fomos semeados dentro do teu ventre, e juntos saímos da tua misericórdia[?]. E se não amo o meu irmão, a quem amarei?",
       "nota_id": "J35-N22",
       "nota_titulo": "Ventre; misericórdia",
       "nota": "CSCO510 p.190-196/PDF207-213, 35:22. ከርሥኪ: o teu ventre. እምሕረትኪ: da tua misericórdia[?]; é a leitura mais antiga e mais atestada; o Leslau não dá útero para ምሕረት, só a etimologia semítica (Leslau məḥrat p.336/PDF388), e a palavra comum para útero é ማሕፀን (p.226/PDF278). Littmann explica como tradução errada do hebraico reḥem, útero, tomado por raḥamim, compaixão; outros manuscritos corrigem para útero, umbigo, ventre ou morada (CSCO511 p.236/PDF273, que traduz your womb). O primeiro português pôs seio, corrigido para a palavra do texto, com [?] pelo sentido. ዘሥጋ: toda carne. ተዘራእነ: fomos semeados. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
@@ -345,14 +345,14 @@
       "portugues": "E ele disse: Eu farei a tua vontade; fia-te em mim[?] que não sairá de mim nem dos meus filhos mal contra Esaw; não serei o primeiro, senão só amor mútuo.",
       "nota_id": "J35-N26",
       "nota_titulo": "Fia-te em mim; não serei o primeiro",
-      "nota": "CSCO510 p.190-196/PDF207-213, 35:26. ሥምረት: vontade. ተሐበይኒ: fia-te em mim[?]; o Leslau dá para ተሐበየ ficar por fiador, garantir, cuidar de (Leslau taḥabaya p.225/PDF277), sem o sentido de confiar; o CSCO511 p.237/PDF274 lê trust me. É outro verbo que o ተአመኒ de 25:10, onde está confia em mim; o primeiro português repetia aquela forma; ajustado para fia-te, com [?]. ኢይቀድም: não serei o primeiro (Leslau qadama p.421/PDF473: precede, be first, begin), primeira pessoa; o primeiro português pôs não começarei[?]. ክመ: só. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "nota": "CSCO510 p.190-196/PDF207-213, 35:26. ሥምረት: vontade. ተሐበይኒ: fia-te em mim[?]; o Leslau dá para ተሐበየ have charge of, take care of, become surety, pledge oneself, stand as guarantor, vouch for (Leslau taḥabaya p.225/PDF277 col. a), sem o sentido de confiar; com o objeto -ኒ, o literal é sê fiadora de mim, responde por mim. O CSCO511 p.237/PDF274 lê trust me, sem nota. O aparato (CSCO510 p.196/PDF213, ampliado) tem ከመ ፡ ትትሐበይኒ, subjuntivo depois de ከመ, em 21 44, e ተሀብይኒ em 63. É outro verbo que o ተአመኒ de 25:10, onde está confia em mim; o primeiro português repetia aquela forma; ajustado para fia-te, com [?]. ኢይቀድም: não serei o primeiro (Leslau qadama p.421/PDF473: precede, be first, begin), primeira pessoa; o primeiro português pôs não começarei[?]. ክመ: só. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.190-196/PDF207-213; Ran HaCohen F35, retificações em trabalho"
     },
     {
       "unidade": "35:27",
       "geez": "ወበልዑ ፡ ወሰትዩ ፡ ይእቲ ፡ ወውሉዳ ፡ በይእቲ ፡ ሌሊት ። ወሞተት ፡ ወለተ ፡ ሠለስቱ ፡ ኢዮቤልዉ ፡ ወሱባዔ ፡ አሐዱ ፡ ወዓመት ፡ አሐዱ ፡ በዛቲ ፡ ሌሊት ፡ ወቀበርዋ ፡ ክልኤሆሙ ፡ ውሉዳ ፡ ዔሳው ፡ ወያዕቆብ ፡ ውስተ ፡ በአት ፡ ዘእንተ ፡ ክልኤ ፡ ቅሩበ ፡ ሳራ ፡ እመ ፡ አቡሆሙ ።",
-      "portugues": "E comeram e beberam, ela e os seus filhos, naquela noite. E morreu, filha de três jubileus, uma semana e um ano, nesta noite; e sepultaram-na os dois filhos dela, Esaw e Yaaqob, na caverna dupla, perto de Sara, mãe do pai deles.",
+      "portugues": "E comeram e beberam, ela e os seus filhos, naquela noite. E morreu, filha de três jubileus e uma semana e um ano, nesta noite; e sepultaram-na os dois filhos dela, Esaw e Yaaqob, na caverna dupla, perto de Sara, mãe do pai deles.",
       "nota_id": "J35-N27",
       "nota_titulo": "Filha de três jubileus; caverna dupla",
       "nota": "CSCO510 p.190-196/PDF207-213, 35:27. ወለተ ፡ ሠለስቱ ፡ ኢዮቤልዉ: filha de três jubileus, idade dada como filha de, literal; cento e cinquenta e cinco anos. በአት ፡ ዘእንተ ፡ ክልኤ: a caverna dupla, como 23:7.",

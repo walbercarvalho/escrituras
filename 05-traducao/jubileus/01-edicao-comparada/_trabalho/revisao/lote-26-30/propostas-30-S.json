@@ -1,0 +1,4 @@
+[
+  {"unidade": "30:22", "frente": "S", "tipo": "palavra caída", "campo": "portugues", "antigo": "Mas se transgredirem", "novo": "E se, porém, transgredirem", "motivo": "ወእመሰ tem o ወ e o -ሰ; o glossário fixa -ሰ como porém (F51; como 32:33). Achado da conferência contar_e depois da aplicação.", "evidencia": "texto de trabalho de 30:22; CSCO510 p.163-169/PDF180-186", "confianca": "alta"},
+  {"unidade": "30:22", "frente": "S", "tipo": "nota", "campo": "nota", "antigo": "30:22. ጸላእተ:", "novo": "30:22. ወእመሰ: e se, porém (ወ + እመ + -ሰ). ጸላእተ:", "motivo": "registra a análise da troca acima", "evidencia": "texto de trabalho de 30:22", "confianca": "alta"}
+]

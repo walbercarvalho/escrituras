@@ -19,7 +19,7 @@ E no primeiro ano da sexta semana subiu a Salem, que [está] para o lado do orie
 
 ወበህየ ፡ መሠጥዋ ፡ ለዲና ፡ ለወለተ ፡ ያዕቆብ ፡ ውስተ ፡ ቤተ ፡ ሴኬም ፡ ወልደ ፡ ኤሞር ፡ ኤዋዊ ፡ መኰንነ ፡ ምድር ፡ ወሰከበ ፡ ምስሌሃ ፡ ወአርኰሳ ። ወይእቲሰ ፡ ንስቲት ፡ ወለተ ፡ ዐሠርቱ ፡ ወክልኤቱ ፡ ዓመት ።
 
-E ali arrebataram Dina, filha de Yaaqob, para a casa de Sekem, filho de Emor, o Ewawi, governante da terra; e ele deitou-se com ela e tornou-a impura; e ela [era] pequena, filha de doze anos.
+E ali arrebataram Dina, filha de Yaaqob, para a casa de Sekem, filho de Emor, o Ewawi, governante da terra; e ele deitou-se com ela e tornou-a impura; e ela, porém, [era] pequena, filha de doze anos.
 
 [Nota J30-N02](#j30-n02)
 
@@ -107,7 +107,7 @@ Por isso escrevi para ti nas palavras da lei toda a obra dos de Saqima, que fize
 
 ወጽዕለት ፡ ውእቱ ፡ ለእስራኤል ፡ ለእለ ፡ ይሁቡ ፡ ወለእለ ፡ ይነሥኡ ፡ እምነ ፡ አዋልደ ፡ አሕዛብ ፡ እስመ ፡ ርኩስ ፡ ውእቱ ፡ ወምኑን ፡ ውእቱ ፡ እምእስራኤል ።
 
-E é afronta para Esrael, para os que dão e para os que tomam das filhas das nações, pois é impuro e é desprezível para[?] Esrael.
+E é afronta para Esrael, para os que dão e para os que tomam das filhas das nações, pois é impuro e é desprezível [demais] para[?] Esrael.
 
 [Nota J30-N13](#j30-n13)
 
@@ -115,7 +115,7 @@ E é afronta para Esrael, para os que dão e para os que tomam das filhas das na
 
 ወኢይነጽሕ ፡ እስራኤል ፡ እምዝ ፡ ርኵስ ፡ ዘቦ ፡ ብእሲተ ፡ እምነ ፡ አዋልደ ፡ አሕዛብ ። ወእመቦ ፡ እምአዋልዲሁ ፡ ዘወሀቦ ፡ ለብእሲ ፡ እምኵሉ ፡ አሕዛብ ፡
 
-E Esrael não será puro desta impureza: [quem] tem mulher das filhas das nações, ou se há quem deu das suas filhas a homem de todas as nações.
+E Esrael não será puro desta impureza: [quem] tem mulher das filhas das nações, e se há quem deu das suas filhas a homem de todas as nações.
 
 [Nota J30-N14](#j30-n14)
 
@@ -123,7 +123,7 @@ E Esrael não será puro desta impureza: [quem] tem mulher das filhas das naçõ
 
 እስመ ፡ መቅሠፍት ፡ ላዕለ ፡ መቅሠፍት ፡ ውእቱ ፡ ወመርገም ፡ ላዕለ ፡ መርገም ፡ ወኵሉ ፡ ኵነኔ ፡ ወመቅሠፍት ፡ ወመርገም ፡ ይመጽእ ። ወለእመ ፡ ገብረ ፡ ዘቃለ ፡ ወለእመ ፡ ተዐወረ ፡ አዕይንቲሁ ፡ እምእሉ ፡ እለ ፡ ይገብሩ ፡ ርኵሰተ ፡ ወእለ ፡ ያረኵሱ ፡ መቅደሶ ፡ ለእግዚአብሔር ፡ ወእምእለ ፡ ይጌምኑ ፡ ስሞ ፡ ቅዱሰ ፡ ይትኴነን ፡ ኵሉ ፡ ሕዝብ ፡ ኀቡረ ፡ በእንተ ፡ ኵሉ ፡ ዝርኵስ ፡ ወግማኔ ፡ ዛቲ ።
 
-Pois é flagelo sobre flagelo, e maldição sobre maldição, e todo julgamento, flagelo e maldição virá. E se fizer esta coisa, e se fechar os seus olhos diante destes que fazem impureza, e dos que tornam impuro o santuário de Egziabher, e dos que contaminam o seu nome santo, todo o povo será julgado junto, por causa de toda esta impureza e contaminação.
+Pois é flagelo sobre flagelo, e maldição sobre maldição, e todo julgamento e flagelo e maldição virá. E se fizer esta coisa, e se fechar os seus olhos diante destes que fazem impureza, e dos que tornam impuro o santuário de Egziabher, e dos que contaminam o seu nome santo, todo o povo será julgado junto, por causa de toda esta impureza e contaminação.
 
 [Nota J30-N15](#j30-n15)
 
@@ -131,7 +131,7 @@ Pois é flagelo sobre flagelo, e maldição sobre maldição, e todo julgamento,
 
 ወአልቦ ፡ ነሢአ ፡ ገጽ ፡ ወአልቦ ፡ አድልዎ ፡ ለገጽ ፡ ወአልቦ ፡ ነሢአ ፡ እምእዴሁ ፡ ፍሬ ፡ ወመሥዋዕተ ፡ ወጽንሐሐ ፡ ወስብሐ ፡ ወተምዕዞ ፡ መዓዛ ፡ ሠናይ ፡ ከመ ፡ ይትወከፎ ። ወይኩን ፡ ኵሉ ፡ ብእሲ ፡ ወብእሲት ፡ በውስተ ፡ እስራኤል ፡ ዘያረኵስ ፡ መቅደሶ ።
 
-E não há acepção de pessoa, e não há favorecimento de pessoa, e não há receber da mão dele fruto, sacrifício, oferta queimada e gordura, e aspirar aroma bom, para que o aceite. E [assim] seja [com] todo homem e mulher em Esrael que torna impuro o seu santuário.
+E não há acepção de pessoa, e não há favorecimento de pessoa, e não há receber da mão dele fruto e sacrifício e oferta queimada e gordura, e aspirar aroma bom, para que o aceite. E [assim] seja [com] todo homem e mulher em Esrael que torna impuro o seu santuário.
 
 [Nota J30-N16](#j30-n16)
 
@@ -147,7 +147,7 @@ Por isso te ordenei, dizendo: Testemunha este testemunho contra Esrael: vê como
 
 ወተኀርየ ፡ ዘርአ ፡ ሌዊ ፡ ለክህነት ፡ ወለሌዋዊያን ፡ ከመ ፡ ይትለአኩ ፡ ቅድመ ፡ እግዚአብሔር ፡ ከመ ፡ ንሕነ ፡ በኵሉ ፡ መዋዕል ። ወይትባረክ ፡ ሌዊ ፡ ወውሉዱ ፡ ለዓለም ፡ እስመ ፡ ቀንአ ፡ ከመ ፡ ይግበር ፡ ጽድቀ ፡ ወኵነኔ ፡ ወበቀለ ፡ እምኵሎሙ ፡ እለ ፡ ይትነሥኡ ፡ ላዕለ ፡ እስራኤል ፡
 
-E a descendência de Lewi foi escolhida para o sacerdócio e para os Lewawiyan, para servirem diante de Egziabher como nós, todos os dias; e Lewi e os seus filhos são abençoados para sempre, pois teve zelo para fazer justiça, julgamento e vingança contra todos os que se levantam contra Esrael.
+E a descendência de Lewi foi escolhida para o sacerdócio e para os Lewawiyan, para servirem diante de Egziabher como nós, todos os dias; e Lewi e os seus filhos são abençoados para sempre, pois teve zelo para fazer justiça e julgamento e vingança contra todos os que se levantam contra Esrael.
 
 [Nota J30-N18](#j30-n18)
 
@@ -179,7 +179,7 @@ Todo este relato escrevi para ti, e te ordenei que digas aos filhos de Esrael qu
 
 ወእመሰ ፡ ተዐደዉ ፡ ወገብሩ ፡ እምኵሉ ፡ ፍናዊሃ ፡ ለርኵስ ፡ ይጸሐፉ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ፡ ጸላእተ ፡ ወይደመሰሱ ፡ እመጽሐፈ ፡ ሕያዋን ፡ ወይጸሐፉ ፡ ውስተ ፡ መጽሐፈ ፡ እለ ፡ ይትሐጐሉ ፡ ወምስለ ፡ እለ ፡ ይሤረዉ ፡ እምውስተ ፡ ምድር ።
 
-Mas se transgredirem e fizerem de todos os caminhos da impureza, serão escritos nas tábuas do céu [como] inimigos, e serão apagados do livro dos vivos, e serão escritos no livro dos que perecem e com os que são extirpados da terra.
+E se, porém, transgredirem e fizerem de todos os caminhos da impureza, serão escritos nas tábuas do céu [como] inimigos, e serão apagados do livro dos vivos, e serão escritos no livro dos que perecem e com os que são extirpados da terra.
 
 [Nota J30-N22](#j30-n22)
 
@@ -187,7 +187,7 @@ Mas se transgredirem e fizerem de todos os caminhos da impureza, serão escritos
 
 ወበዕለተ ፡ ቀተሉ ፡ ውሉደ ፡ ያዕቆብ ፡ ሰቂማሃ ፡ ዐርገ ፡ ሎሙ ፡ መጽሐፍ ፡ ውስተ ፡ ሰማይ ፡ ከመ ፡ ገብሩ ፡ ጽድቀ ፡ ወርትዐ ፡ ወበቀለ ፡ ላዕለ ፡ ኃጥኣን ፡ ወተጽሕፈ ፡ ለበረከት ።
 
-E no dia em que os filhos de Yaaqob mataram Saqima, subiu para eles um escrito ao céu, que fizeram justiça, retidão e vingança contra os pecadores, e foi escrito para bênção.
+E no dia em que os filhos de Yaaqob mataram Saqima, subiu para eles um escrito ao céu, que fizeram justiça e retidão e vingança contra os pecadores, e foi escrito para bênção.
 
 [Nota J30-N23](#j30-n23)
 
@@ -195,7 +195,7 @@ E no dia em que os filhos de Yaaqob mataram Saqima, subiu para eles um escrito a
 
 ወአውፅኡ ፡ ዲናሃ ፡ እኅቶሙ ፡ እምነ ፡ ቤተ ፡ ሴኬም ፡ ወፄወዉ ፡ ኵሎ ፡ ዘሀሎ ፡ ውስተ ፡ ሰቂሞን ፡ አባግዒሆሙ ፡ ወአልህምቲሆሙ ፡ ወአእዱጊሆሙ ፡ ወኵሎ ፡ ንዋዮሙ ፡ ወኵሎ ፡ መራዕዮሙ ፡ ወአምጽኡ ፡ ኵሎ ፡ ኀበ ፡ ያዕቆብ ፡ አቡሆሙ ።
 
-E tiraram Dina, irmã deles, da casa de Sekem, e levaram cativo tudo o que havia em Saqimon: as suas ovelhas, os seus bois e os seus jumentos, e todos os seus bens e todos os seus rebanhos; e trouxeram tudo a Yaaqob, seu pai.
+E tiraram Dina, irmã deles, da casa de Sekem, e levaram cativo tudo o que havia em Saqimon: as suas ovelhas e os seus bois e os seus jumentos, e todos os seus bens e todos os seus rebanhos; e trouxeram tudo a Yaaqob, seu pai.
 
 [Nota J30-N24](#j30-n24)
 
@@ -291,9 +291,9 @@ CSCO510 p.163-169/PDF180-186, 30:12. ቍልፈት: prepúcio (Leslau qʷəlfat p
 
 <a id="j30-n13"></a>
 
-### J30-N13: Desprezível para Esrael
+### J30-N13: Desprezível [demais] para Esrael
 
-CSCO510 p.163-169/PDF180-186, 30:13. እምእስራኤል: com እም, o CSCO511 p.195/PDF232 lê comparação, impuro e desprezível demais para Israel; mss. 21 38 39 42 47 48 58 leem ለ, para Israel; outros omitem a preposição, e então Israel é desprezível. O texto de trabalho tem እም. O português dá para, com [?], e as três leituras ficam nesta nota.
+CSCO510 p.163-169/PDF180-186, 30:13. እምእስራኤል: com እም, o CSCO511 p.195/PDF232 lê comparação, impuro e desprezível demais para Israel; mss. 21 38 39 42 47 48 58 leem ለ, para Israel; outros omitem a preposição, e então Israel é desprezível. O texto de trabalho tem እም. O português segue o texto de trabalho, com a comparação de እም: desprezível [demais] para Esrael, como o CSCO511; o primeiro português dava só para, que é a tradução da variante ለ. A marca fica, e as três leituras ficam nesta nota.
 
 <a id="j30-n14"></a>
 
@@ -347,7 +347,7 @@ CSCO510 p.163-169/PDF180-186, 30:21. ኵሎ ፡ ዘንተ ፡ ነገረ: todo es
 
 ### J30-N22: Inimigos; livro dos vivos
 
-CSCO510 p.163-169/PDF180-186, 30:22. ጸላእተ: inimigos, como 22:8; [como] completa a frase. ይደመሰሱ: serão apagados, como 22:21. ሕያዋን: dos vivos; o ms. 12 e o latim têm da vida.
+CSCO510 p.163-169/PDF180-186, 30:22. ወእመሰ: e se, porém (ወ + እመ + -ሰ). ጸላእተ: inimigos, como 22:8; [como] completa a frase. ይደመሰሱ: serão apagados, como 22:21. ሕያዋን: dos vivos; o ms. 12 e o latim têm da vida.
 
 <a id="j30-n23"></a>
 

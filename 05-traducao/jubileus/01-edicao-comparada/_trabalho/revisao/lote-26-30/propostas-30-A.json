@@ -1,0 +1,123 @@
+[
+ {
+  "unidade": "30:2",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "e ela [era] pequena",
+  "novo": "e ela, porém, [era] pequena",
+  "motivo": "ወይእቲሰ tem -ሰ, partícula de contraste; o português não a traz. O glossário fixa -ሰ como porém (8:30, 10:35, 15:32, 19:13, 19:14, 23:10, 24:7).",
+  "evidencia": "ወይእቲሰ, CSCO510 p.163/PDF180 linha 14 (imagem aberta); GLOSSARIO, regra de -ሰ",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "30:14",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "ou se há quem deu",
+  "novo": "e se há quem deu",
+  "motivo": "ወእመቦ começa com ወ conjunção (F51: cada ወ tem o seu e). O ou não tem palavra no ge’ez; ወእመቦ é e se há, a segunda condição depois de ዘቦ ብእሲተ. Em 30:7, ወእመኒ é palavra diferente e o ou fica.",
+  "evidencia": "ወእመቦ ፡ እምአዋልዲሁ, CSCO510 p.166/PDF183 linha 6 (imagem aberta); aparato sem variante de ወ",
+  "confianca": "média"
+ },
+ {
+  "unidade": "30:15",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "julgamento, flagelo e maldição virá",
+  "novo": "julgamento e flagelo e maldição virá",
+  "motivo": "ወኵሉ ፡ ኵነኔ ፡ ወመቅሠፍት ፡ ወመርገም: dois ወ na série; o português tem um só e (L083, F51, como 22:16 e 23:12).",
+  "evidencia": "ወመቅሠፍት ፡ ወመርገም, CSCO510 p.166/PDF183 linhas 8-9 (imagem aberta); aparato: ወ(መርገም) om. 38 só",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "30:16",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "fruto, sacrifício, oferta queimada e gordura",
+  "novo": "fruto e sacrifício e oferta queimada e gordura",
+  "motivo": "ፍሬ ፡ ወመሥዋዕተ ፡ ወጽንሐሐ ፡ ወስብሐ: três ወ na série; o português tem um só e e perde dois (F51, como 22:16 e 23:12).",
+  "evidencia": "ወመሥዋዕተ ፡ ወጽንሐሐ ፡ ወስብሐ, CSCO510 p.166/PDF183 linhas 14-15 (imagem aberta); aparato: ወ(መሥዋዕተ) om. 35 só",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "30:18",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "para fazer justiça, julgamento e vingança",
+  "novo": "para fazer justiça e julgamento e vingança",
+  "motivo": "ይግበር ፡ ጽድቀ ፡ ወኵነኔ ፡ ወበቀለ: dois ወ; o português tem um e.",
+  "evidencia": "ወኵነኔ ፡ ወበቀለ, CSCO510 p.167/PDF184 linha 9 (imagem aberta); aparato sem variante de ወ",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "30:23",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "fizeram justiça, retidão e vingança",
+  "novo": "fizeram justiça e retidão e vingança",
+  "motivo": "ጽድቀ ፡ ወርትዐ ፡ ወበቀለ: dois ወ; o português tem um e.",
+  "evidencia": "ወርትዐ ፡ ወበቀለ, CSCO510 p.168/PDF185 linha 10 (imagem aberta); aparato sem variante de ወ",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "30:24",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "as suas ovelhas, os seus bois e os seus jumentos",
+  "novo": "as suas ovelhas e os seus bois e os seus jumentos",
+  "motivo": "አባግዒሆሙ ፡ ወአልህምቲሆሙ ፡ ወአእዱጊሆሙ: dois ወ; o português tem um e, antes de jumentos.",
+  "evidencia": "ወአልህምቲሆሙ ፡ ወአእዱጊሆሙ, CSCO510 p.168/PDF185 linha 13 (imagem aberta); aparato sem variante de ወ",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "30:5",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Achado sem troca. ያጥፍእዎሙ tem -ዎሙ e ለኵሎሙ ፡ ዕደወ ፡ ሰቂማ vem em seguida: o sufixo antecipa o objeto, como em አዝዞሙ ፡ ለደቂቀ (30:11) e ግብሮሙ ፡ ለሰቂማ (30:12). O português já faz do sintagma o objeto; não propus os exterminassem.",
+  "evidencia": "CSCO510 p.164/PDF181 linha 8 (imagem aberta)",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "30:11",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Achado sem troca. ወአንተኒ: o -ኒ depois de pronome não tem palavra no português (E tu, Muse). É o ponto -ኒ depois de pronome já pendente para Walber (23:32, 24:3); não propus também.",
+  "evidencia": "ወአንተኒ, CSCO510 p.165/PDF182 linha 11 (imagem aberta)",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "30:25",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Achado sem troca. O ge’ez tem ፈርሀ ፡ እምእለ ፡ ይነብሩ ፡ ምድረ ፡ እምእለ ፡ ከነናዊያን ፡ ወፈሪዛዊያን: dois እምእለ. O português tem os que habitam a terra, os Kananawiyan e os Farizawiyan, e não marca o segundo እለ (os que [são] Kananawiyan...). É provável apositiva; deixo para decisão. Aparato: እም² e እለ variam (om. 17; om. 20 25 35).",
+  "evidencia": "CSCO510 p.168/PDF185 linhas 16-17 e aparato 30:25 (imagem aberta)",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "30:8",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Achado sem troca. A nota cita Leslau zammā p.640/PDF692, mas consultas.md registra só zammawa p.639/PDF691. Abri as duas: o verbete começa na PDF691 (fornicate, adulterer, zammāwi) e zammā, harlot, prostitute, adulteress, está no alto da PDF692 (p.640). A citação da nota está certa; falta só a PDF692 em jubileus-30-consultas.md.",
+  "evidencia": "Leslau zammawa p.639/PDF691 e zammā p.640/PDF692 (imagens abertas)",
+  "confianca": "média"
+ }
+]

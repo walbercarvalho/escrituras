@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወበቀዳሚ ፡ ዓመት ፡ ዘሱባዔ ፡ ቀዳሚ ፡ በዘ ፡ አርብዓ ፡ ወኃምስቱ ፡ ኢዮቤልዉ ፡ ጸውዐቶ ፡ ርብቃ ፡ ለያዕቆብ ፡ ወልዳ ፡ ወአዘዘቶ ፡ በእንተ ፡ አቡሁ ፡ ወበእንተ ፡ እኁሁ ፡ ከመ ፡ ያክብሮሙ ፡ ኵሎ ፡ መዋዕለ ፡ ሕይወቱ ፡ ለያዕቆብ ።
 
-E no primeiro ano da primeira semana do quadragésimo quinto jubileu, Rebqa chamou Yaaqob, seu filho, e deu-lhe ordem a respeito do seu pai e do seu irmão, que os honrasse todos os dias da vida dele, de Yaaqob.
+E no primeiro ano da primeira semana do quadragésimo quinto jubileu, Rebqa chamou Yaaqob, seu filho, e deu-lhe ordem a respeito do seu pai e a respeito do seu irmão, que os honrasse todos os dias da vida dele, de Yaaqob.
 
 [Nota J35-N01](#j35-n01)
 
@@ -59,7 +59,7 @@ E ela lhe disse: Meu filho, em todos os meus dias não vi em ti obra perversa al
 
 ወሠሐቀ ፡ ያዕቆብ ፡ በእንተ ፡ ነገረ ፡ እሙ ፡ እስመ ፡ ትቤሎ ፡ እሙ ፡ ከመ ፡ ትመውት ፡ ወይእቲሰ ፡ ትነብር ፡ አንጻሪሁ ፡ ወኀይላ ፡ ላዕሌሃ ፡ ወኢደክመት ፡ እምኀይላ ፡ እስመ ፡ ትበውእ ፡ ወትወፅእ ፡ ወትሬኢ ፡ ወአስናኒሃኒ ፡ ጽኑዕ ፡ ወምንተኒ ፡ ሕማም ፡ ኢለከፋ ፡ ኵሎ ፡ መዋዕለ ፡ ሕይወታ ።
 
-E Yaaqob riu por causa da palavra da sua mãe, pois a sua mãe lhe disse que morreria; e ela estava sentada diante dele, e a sua força [estava] nela, e não enfraquecera da sua força, pois entrava e saía e via, e os seus dentes também firmes, e nenhuma doença a tocara todos os dias da sua vida.
+E Yaaqob riu por causa da palavra da sua mãe, pois a sua mãe lhe disse que morreria; e ela, porém, estava sentada diante dele, e a sua força [estava] nela, e não enfraquecera da sua força, pois entrava e saía e via, e os seus dentes também firmes, e nenhuma doença a tocara todos os dias da sua vida.
 
 [Nota J35-N07](#j35-n07)
 
@@ -99,7 +99,7 @@ E, quando suplicávamos, pedíamos-lhe o que [é] nosso, e ele agia como homem q
 
 ወያመርር ፡ ላዕሌከ ፡ በእንተ ፡ ዘባረከ ፡ ያዕቆብሃ ፡ ወልደከ ፡ ፍጹማዊ ፡ ወራትዐ ፡ እስመ ፡ አልቦ ፡ እከየ ፡ ዘእንበለ ፡ ኂሩት ። ወእምአመ ፡ መጽአ ፡ እምካራን ፡ እስከ ፡ ዛቲ ፡ ዕለት ፡ ኢያኅፀፀ ፡ ለነ ፡ ወኢምንተኒ ፡ እስመ ፡ ኵሎ ፡ ያመጽእ ፡ ለነ ፡ በበ ፡ ጊዜሁ ፡ ኵሎ ፡ ዕለተ ፡ ወይትሬሣሕ ፡ በኵሉ ፡ ለቡ ፡ ሶበ ፡ ንነሥእ ፡ እምእዴሁ ፡ ወይባርከነ ። ወኢተፈልጠ ፡ እምኔነ ፡ እምአመ ፡ ዕለተ ፡ መጽአ ፡ እምካራን ። እስከ ፡ ዛቲ ፡ ዕለት ፡ ወውእቱ ፡ ይነብር ፡ ምስሌነ ፡ ዘልፈ ፡ ውስተ ፡ ቤት ፡ እንዘ ፡ ያከብረነ ።
 
-E é amargo contra ti por teres abençoado Yaaqob, teu filho perfeito e reto, pois não há [nele] maldade, senão bondade. E desde que veio de Karan até este dia não nos deixou faltar coisa alguma, pois tudo nos traz a seu tempo, todo dia, e alegra-se com todo o seu coração quando recebemos da sua mão, e nos abençoa. E não se separou de nós desde o dia em que veio de Karan até este dia; e ele habita conosco sempre em casa, honrando-nos.
+E é amargo contra ti por teres abençoado Yaaqob, teu filho perfeito e reto, pois não há [nele] maldade, senão bondade. E desde que veio de Karan até este dia não nos deixou faltar nem coisa alguma, pois tudo nos traz a seu tempo, todo dia, e alegra-se com todo o seu coração quando recebemos da sua mão, e nos abençoa. E não se separou de nós desde o dia em que veio de Karan até este dia; e ele habita conosco sempre em casa, honrando-nos.
 
 [Nota J35-N12](#j35-n12)
 
@@ -115,7 +115,7 @@ E Yeshaq disse-lhe: Eu também conheço e vejo a obra de Yaaqob para conosco, qu
 
 ወይእዜኒ ፡ ልብየ ፡ ይትሀወክ ፡ በእንተ ፡ ምግባራቲሁ ፡ ወኢኮነ ፡ ውእቱ ፡ ወዘርኡ ፡ ለድኂን ፡ እስመ ፡ እለ ፡ ይትሐጐሉ ፡ እሙንቱ ፡ እምነ ፡ ምድር ፡ ወእለ ፡ ይሤረዉ ፡ እሙንቱ ፡ እምታሕተ ፡ ሰማይ ። እስመ ፡ አምላከ ፡ አብርሃም ፡ ኀደገ ፡ ወሖረ ፡ ድኅረ ፡ አንስቲያሁ ፡ ድኅረ ፡ ርኵስ ፡ ወድኅረ ፡ ስሕተቶን ፡ ውእቱ ፡ ወውሉዱ ፡
 
-E agora o meu coração se perturba por causa das obras dele; e ele e a sua descendência não são para salvação, pois são dos que perecem da terra e dos que são extirpados de debaixo do céu. Pois abandonou o Amlak de Abreham e foi atrás das suas mulheres, atrás da impureza e atrás dos erros delas, ele e os seus filhos.
+E agora o meu coração se perturba por causa das obras dele; e ele e a sua descendência não são para salvação, pois são dos que perecem da terra e são dos que são extirpados de debaixo do céu. Pois abandonou o Amlak de Abreham e foi atrás das suas mulheres, atrás da impureza e atrás dos erros delas, ele e os seus filhos.
 
 [Nota J35-N14](#j35-n14)
 
@@ -171,7 +171,7 @@ E ela lhe disse: Eu peço de ti, no dia em que eu morrer, que me leves e me sepu
 
 ወይቤ ፡ አነ ፡ እገብር ፡ ኵሎ ፡ ዘትቤልኒ ፡ ወእቀብረኪ ፡ አመ ፡ ዕለተ ፡ ሞትኪ ፡ ቅሩበ ፡ ሳራ ፡ እሙ ፡ ለአቡየ ፡ በከመ ፡ አፍቀርኪ ፡ አዕጽምቲሃ ፡ ከመ ፡ የሀሉ ፡ ቅሩበ ፡ አዕጽምቲኪ ።
 
-E ele disse: Eu farei tudo o que me disseste, e te sepultarei no dia da tua morte perto de Sara, mãe do meu pai, como amaste os ossos dela, para que estejam perto dos teus ossos.
+E ele disse: Eu farei tudo o que me disseres, e te sepultarei no dia da tua morte perto de Sara, mãe do meu pai, como amaste os ossos dela, para que estejam perto dos teus ossos.
 
 [Nota J35-N21](#j35-n21)
 
@@ -179,7 +179,7 @@ E ele disse: Eu farei tudo o que me disseste, e te sepultarei no dia da tua mort
 
 ወያዕቆብሃኒ ፡ እኅዋየ ፡ አነ ፡ አፈቅር ፡ እምኵሉ ፡ ዘሥጋ ፡ ወአልቦ ፡ ሊተ ፡ እኅወ ፡ በውስተ ፡ ኵሉ ፡ ምድር ፡ ዘእንበለ ፡ ውእቱ ፡ ባሕቲቱ ። ወአኮ ፡ ዐቢይ ፡ ዝንቱ ፡ ሊተ ፡ እመ ፡ አፍቀርክዎ ፡ እስመ ፡ እኁየ ፡ ውእቱ ፡ ወኅቡረ ፡ ተዘራእነ ፡ በማእከለ ፡ ከርሥኪ ፡ ወኅቡረ ፡ ወፃእነ ፡ እምሕረትኪ ፡ ወእመ ፡ ኢያፍቀርኩ ፡ እኅዋየ ፡ መነ ፡ አፈቅር ።
 
-E a Yaaqob, meu irmão, eu amo mais do que a toda carne, e não tenho irmão em toda a terra senão ele só. E não [é] grande coisa para mim se o amo, pois é meu irmão, e juntos fomos semeados dentro do teu ventre, e juntos saímos da tua misericórdia[?]. E se não amo o meu irmão, a quem amarei?
+E também a Yaaqob, meu irmão, eu amo mais do que a toda carne, e não tenho irmão em toda a terra senão ele só. E não [é] grande coisa para mim se o amo, pois é meu irmão, e juntos fomos semeados dentro do teu ventre, e juntos saímos da tua misericórdia[?]. E se não amo o meu irmão, a quem amarei?
 
 [Nota J35-N22](#j35-n22)
 
@@ -219,7 +219,7 @@ E ele disse: Eu farei a tua vontade; fia-te em mim[?] que não sairá de mim nem
 
 ወበልዑ ፡ ወሰትዩ ፡ ይእቲ ፡ ወውሉዳ ፡ በይእቲ ፡ ሌሊት ። ወሞተት ፡ ወለተ ፡ ሠለስቱ ፡ ኢዮቤልዉ ፡ ወሱባዔ ፡ አሐዱ ፡ ወዓመት ፡ አሐዱ ፡ በዛቲ ፡ ሌሊት ፡ ወቀበርዋ ፡ ክልኤሆሙ ፡ ውሉዳ ፡ ዔሳው ፡ ወያዕቆብ ፡ ውስተ ፡ በአት ፡ ዘእንተ ፡ ክልኤ ፡ ቅሩበ ፡ ሳራ ፡ እመ ፡ አቡሆሙ ።
 
-E comeram e beberam, ela e os seus filhos, naquela noite. E morreu, filha de três jubileus, uma semana e um ano, nesta noite; e sepultaram-na os dois filhos dela, Esaw e Yaaqob, na caverna dupla, perto de Sara, mãe do pai deles.
+E comeram e beberam, ela e os seus filhos, naquela noite. E morreu, filha de três jubileus e uma semana e um ano, nesta noite; e sepultaram-na os dois filhos dela, Esaw e Yaaqob, na caverna dupla, perto de Sara, mãe do pai deles.
 
 [Nota J35-N27](#j35-n27)
 
@@ -271,7 +271,7 @@ CSCO510 p.190-196/PDF207-213, 35:7. ጽኑዕ: firmes, singular. O latim omite e
 
 ### J35-N08: Em vão, à toa
 
-CSCO510 p.190-196/PDF207-213, 35:8. በከ: em vão (Leslau bakka p.94/PDF146: in vain, without cause). በጸው: à toa[?]; o Leslau não tem lema ጸው (o mais próximo é ṣew, sal, p.565/PDF617, sem relação); o CSCO511 p.233/PDF270 junta as duas palavras em jokingly spoken idle nonsense. Fica [?]. Um fragmento de Qumran (1Q18 1) confirma da tua morte.
+CSCO510 p.190-196/PDF207-213, 35:8. በከ: em vão (Leslau bakka p.94/PDF146: in vain, without cause). በጸው: à toa[?]. O Leslau não tem lema ጸው nem ፀው: procurei pela raiz com as duas grafias da letra; o mais próximo é ṣew, ḍew, sal (p.565/PDF617 col. b), sem relação, e ṣawwəʿa, chamar (p.566/PDF618 col. a), que seria a raiz da variante ጸውዕ. O aparato (CSCO510 p.192/PDF209, ampliado) tem በጸወ em 12, በጸውዕ em 21 35c 39 48 58 e a terminação -ዓው em 38, e omite a palavra em 44t (?) e 63. O CSCO511 p.233/PDF270 junta as duas palavras em jokingly spoken idle nonsense; no latim, Rönsch leu frustra e Charles nugas. Fica [?]. Um fragmento de Qumran (1Q18 1) confirma da tua morte.
 
 <a id="j35-n09"></a>
 
@@ -379,7 +379,7 @@ CSCO510 p.190-196/PDF207-213, 35:25. Comparado com o apoio CSCO511 p.230-237/PDF
 
 ### J35-N26: Fia-te em mim; não serei o primeiro
 
-CSCO510 p.190-196/PDF207-213, 35:26. ሥምረት: vontade. ተሐበይኒ: fia-te em mim[?]; o Leslau dá para ተሐበየ ficar por fiador, garantir, cuidar de (Leslau taḥabaya p.225/PDF277), sem o sentido de confiar; o CSCO511 p.237/PDF274 lê trust me. É outro verbo que o ተአመኒ de 25:10, onde está confia em mim; o primeiro português repetia aquela forma; ajustado para fia-te, com [?]. ኢይቀድም: não serei o primeiro (Leslau qadama p.421/PDF473: precede, be first, begin), primeira pessoa; o primeiro português pôs não começarei[?]. ክመ: só. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.190-196/PDF207-213, 35:26. ሥምረት: vontade. ተሐበይኒ: fia-te em mim[?]; o Leslau dá para ተሐበየ have charge of, take care of, become surety, pledge oneself, stand as guarantor, vouch for (Leslau taḥabaya p.225/PDF277 col. a), sem o sentido de confiar; com o objeto -ኒ, o literal é sê fiadora de mim, responde por mim. O CSCO511 p.237/PDF274 lê trust me, sem nota. O aparato (CSCO510 p.196/PDF213, ampliado) tem ከመ ፡ ትትሐበይኒ, subjuntivo depois de ከመ, em 21 44, e ተሀብይኒ em 63. É outro verbo que o ተአመኒ de 25:10, onde está confia em mim; o primeiro português repetia aquela forma; ajustado para fia-te, com [?]. ኢይቀድም: não serei o primeiro (Leslau qadama p.421/PDF473: precede, be first, begin), primeira pessoa; o primeiro português pôs não começarei[?]. ክመ: só. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j35-n27"></a>
 

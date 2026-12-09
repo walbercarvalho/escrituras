@@ -1,0 +1,123 @@
+[
+ {
+  "unidade": "28:3",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "[por] criada[?];",
+  "novo": "[por] criada;",
+  "motivo": "O Leslau registra laʾāki, lāʾki como o mesmo que lāʾk, messenger, servant, attendant: ለአኪተ é o feminino de laʾāki. Todas as variantes do aparato dizem serva (ላእኪት, ላእኪተ, ልእክተ, ተለአኪተ, de talaʾāki, servant).",
+  "evidencia": "ለአኪተ; Leslau laʾaka p.303/PDF355 col. b (laʾāki, lāʾki, same; talaʾāki 'servant, minister, deacon'); CSCO510 p.154/PDF171 linha 2 e aparato 28:3 (ለአኪተ] ላእኪት 9 58 63, ላእኪተ 12 39 48; ልእክተ 21; ተለአኪተ 38 44), ampliado a 7x; CSCO511 p.178/PDF215 (as a maid)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "28:3",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "O Leslau não imprime ለአኪት nem ላእኪት; dá lāʾk, feminino lāʾəkt, servant (p.303/PDF355). O primeiro português pôs para serviço; ficou [por] criada, o sentido de 28:9, com a forma recebida mantida e [?] (F37).",
+  "novo": "O Leslau dá lāʾk, feminino lāʾəkt, messenger, servant, attendant, e logo abaixo laʾāki, lāʾki, same (p.303/PDF355, col. b): ለአኪተ é o feminino de laʾāki. No aparato (CSCO510 p.154/PDF171), 9 58 63 têm ላእኪት, 12 39 48 ላእኪተ, 21 ልእክተ e 38 44 ተለአኪተ, de talaʾāki, servant (mesma página do Leslau): todas dizem serva. O primeiro português pôs para serviço; ficou [por] criada, o sentido de 28:9, com a forma recebida mantida (F37). Marca retirada na revisão F49.",
+  "motivo": "Nota acompanha o português.",
+  "evidencia": "Leslau p.303/PDF355; CSCO510 p.154/PDF171",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "28:3",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "que ela [era] Rahel[?].",
+  "novo": "que ela [era] Rahel.",
+  "motivo": "O ዘ é aqui a conjunção que, depois de አምሰላ, supôs; o Leslau registra esse uso de za-. Três manuscritos omitem o ዘ, com o mesmo sentido.",
+  "evidencia": "ዘራሔል ፡ ይእቲ; Leslau za p.629/PDF681 col. a (the element za-, fem. ʾənta, is also used as a conjunction 'that'); CSCO510 p.154/PDF171 linhas 2-3 e aparato 28:3 (ያዕቆብ ፡ ዘ (om. 44 47 58)] om. 12. ራሔል ፡ ይእቲ] tr. 44), ampliado; CSCO511 p.178/PDF215 (Jacob thought she was Rachel)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "28:3",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "ዘራሔል: literal a de Rahel; o ዘ não tem explicação segura, e o português dá Rahel, com [?]; CSCO511 p.178/PDF215: Jacob thought she was Rachel.",
+  "novo": "ዘራሔል: o ዘ é a conjunção que, depois de አምሰላ, supôs (Leslau za p.629/PDF681: the element za- is also used as a conjunction 'that'); o literal a de Rahel, com ዘ de genitivo, não fecha a frase. No aparato (CSCO510 p.154/PDF171), 44 47 58 omitem o ዘ, 12 omite ያዕቆብ ፡ ዘ, e 44 inverte ራሔል ፡ ይእቲ. CSCO511 p.178/PDF215: Jacob thought she was Rachel. Marca retirada na revisão F49.",
+  "motivo": "Nota acompanha o português.",
+  "evidencia": "Leslau p.629/PDF681; CSCO510 p.154/PDF171; CSCO511 p.178/PDF215",
+  "confianca": "média"
+ },
+ {
+  "unidade": "28:14",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Marca posta pela regra do glossário (ሠርቀ ፡ ወርኅ: início do mês [?], na primeira ocorrência de cada capítulo); não é dúvida de leitura.",
+  "evidencia": "GLOSSARIO.md linha 495; CSCO510 p.156/PDF173 linhas 7-8",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "28:16",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "abandonei[?]?",
+  "novo": "abandonei?",
+  "motivo": "ኀደጉኪ é 1ª pessoa: o k da terminação -ku se assimila ao g da raiz (Dillmann §54 e §102). A grafia também serviria à 3ª do plural, mas o አነሁ, acaso eu, que abre a pergunta, decide pela 1ª.",
+  "evidencia": "ኀደጉኪ; CSCO510 p.156/PDF173 linhas 13-14 e aparato 28:16 (58 63 com አ inicial); Dillmann, Ethiopic Grammar, §54, p.103/PDF140 e §102, p.206/PDF243",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "28:16",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "ኀደጉኪ: forma do impresso sem o -ኩ- da 1ª pessoa; o latim aut dereliqui e o inglês dão 1ª pessoa; a forma continua [?].",
+  "novo": "ኀደጉኪ: forma do impresso (CSCO510 p.156/PDF173, linhas 13-14), sem o -ኩ- escrito; é 1ª pessoa: o k da terminação se assimila ao g da raiz e não se escreve (Dillmann, Ethiopic Grammar, §54, p.103/PDF140, e §102, p.206/PDF243), como ኀደግዎ em 27:6. A grafia serviria também à 3ª do plural, mas o አነሁ, acaso eu, que abre a pergunta, decide pela 1ª; o latim aut dereliqui e o inglês dão 1ª pessoa. No aparato, 58 63 têm a forma com አ inicial. Marca retirada na revisão F49.",
+  "motivo": "Nota acompanha o português.",
+  "evidencia": "CSCO510 p.156/PDF173; Dillmann p.103/PDF140 e p.206/PDF243",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "28:27",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "Berger o liga ao árabe kabd, escuro,",
+  "novo": "Berger o liga ao árabe kabā, trübe, dunkel (turvo, escuro); no aparato (CSCO510 p.158/PDF175), 9 tem ከበ, 20 35 58 63 ክቦ, a grafia de 28:28, e 38 ገቦ, que Dillmann leu como latus, lado, e o CSCO511 julga corrupção; Charles emendou para ዘቦ;",
+  "motivo": "A dúvida continua (palavra sem verbete de cor); a nota corrige a forma árabe citada pelo CSCO511 (kabā, não kabd) e dá as variantes.",
+  "evidencia": "ሐመደ ፡ ከቦ; CSCO511 p.183-184/PDF220-221 (Berger ... adduces Arabic kabā which means «trübe, dunkel»), ampliado; CSCO510 p.158/PDF175 linha 15 e aparato 28:27 (ከቦ] ከበ 9; ክቦ 20 35 58 63; ገቦ 38), ampliado",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "28:27",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "malhado[?]: o Leslau dá gās, animal spotted, speckled, or with a black and white coat (fontes K e Lt), mas Dillmann o pôs entre as palavras obscuras, e Berger e o CSCO511 leem escuro; o aparato tem ጋሰ 9 12 21 58 e ገሳ 38. A dúvida é real.",
+  "evidencia": "Leslau gās p.204/PDF256 col. b; CSCO511 p.184/PDF221; CSCO510 p.158/PDF175 aparato 28:27",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "28:28",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "malhadas[?]: mesma palavra ጋስ de 28:27, com a mesma dúvida de sentido (malhado no Leslau, escuro em Berger e no CSCO511). O aparato tem ጋሰ 12 42 48 63 e ጋሶ 38.",
+  "evidencia": "CSCO510 p.159/PDF176 aparato 28:28 (ampliado); Leslau p.204/PDF256; CSCO511 p.184/PDF221",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "28:28",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "ክቦ: kebo, a mesma palavra de ከቦ em 28:27, com outra grafia; o editor também a trata assim; a forma recebida fica.",
+  "novo": "ክቦ: kebo, a mesma palavra de ከቦ em 28:27, com outra grafia; o editor também a trata assim; a forma recebida fica. No aparato (CSCO510 p.159/PDF176), 9 21 39 44 têm ከቦ, a grafia de 28:27, e 42 (texto, com dúvida do editor) 47 ገቦ; em 28:27, quatro manuscritos têm ክቦ: as duas grafias correm nos dois versos.",
+  "motivo": "A dúvida continua; a nota passa a dar as variantes que ligam as duas grafias.",
+  "evidencia": "CSCO510 p.159/PDF176 aparato 28:28 (ክቦ] ከቦ 9 21 (ከ-) 39 44; ገቦ 42t (?) 47), ampliado a 6x",
+  "confianca": "alta"
+ }
+]

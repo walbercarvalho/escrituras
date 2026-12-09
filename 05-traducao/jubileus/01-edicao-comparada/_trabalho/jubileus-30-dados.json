@@ -40,7 +40,7 @@
     {
       "unidade": "30:2",
       "geez": "ወበህየ ፡ መሠጥዋ ፡ ለዲና ፡ ለወለተ ፡ ያዕቆብ ፡ ውስተ ፡ ቤተ ፡ ሴኬም ፡ ወልደ ፡ ኤሞር ፡ ኤዋዊ ፡ መኰንነ ፡ ምድር ፡ ወሰከበ ፡ ምስሌሃ ፡ ወአርኰሳ ። ወይእቲሰ ፡ ንስቲት ፡ ወለተ ፡ ዐሠርቱ ፡ ወክልኤቱ ፡ ዓመት ።",
-      "portugues": "E ali arrebataram Dina, filha de Yaaqob, para a casa de Sekem, filho de Emor, o Ewawi, governante da terra; e ele deitou-se com ela e tornou-a impura; e ela [era] pequena, filha de doze anos.",
+      "portugues": "E ali arrebataram Dina, filha de Yaaqob, para a casa de Sekem, filho de Emor, o Ewawi, governante da terra; e ele deitou-se com ela e tornou-a impura; e ela, porém, [era] pequena, filha de doze anos.",
       "nota_id": "J30-N02",
       "nota_titulo": "Arrebataram; Sekem, Emor, Ewawi; tornou impura",
       "nota": "CSCO510 p.163-169/PDF180-186, 30:2. መሠጥዋ: arrebataram-na, plural indefinido (Leslau maśaṭa p.369/PDF421: seize and carry off by force, snatch away, kidnap). ሴኬም: Sekem; ኤሞር: Emor; ኤዋዊ: Ewawi (heveu, com o hebraico; a LXX tem horeu), pela regra única. አርኰሳ: tornou-a impura, da raiz de ርኵስ. ንስቲት: pequena.",
@@ -152,17 +152,17 @@
     {
       "unidade": "30:13",
       "geez": "ወጽዕለት ፡ ውእቱ ፡ ለእስራኤል ፡ ለእለ ፡ ይሁቡ ፡ ወለእለ ፡ ይነሥኡ ፡ እምነ ፡ አዋልደ ፡ አሕዛብ ፡ እስመ ፡ ርኩስ ፡ ውእቱ ፡ ወምኑን ፡ ውእቱ ፡ እምእስራኤል ።",
-      "portugues": "E é afronta para Esrael, para os que dão e para os que tomam das filhas das nações, pois é impuro e é desprezível para[?] Esrael.",
+      "portugues": "E é afronta para Esrael, para os que dão e para os que tomam das filhas das nações, pois é impuro e é desprezível [demais] para[?] Esrael.",
       "nota_id": "J30-N13",
-      "nota_titulo": "Desprezível para Esrael",
-      "nota": "CSCO510 p.163-169/PDF180-186, 30:13. እምእስራኤል: com እም, o CSCO511 p.195/PDF232 lê comparação, impuro e desprezível demais para Israel; mss. 21 38 39 42 47 48 58 leem ለ, para Israel; outros omitem a preposição, e então Israel é desprezível. O texto de trabalho tem እም. O português dá para, com [?], e as três leituras ficam nesta nota.",
+      "nota_titulo": "Desprezível [demais] para Esrael",
+      "nota": "CSCO510 p.163-169/PDF180-186, 30:13. እምእስራኤል: com እም, o CSCO511 p.195/PDF232 lê comparação, impuro e desprezível demais para Israel; mss. 21 38 39 42 47 48 58 leem ለ, para Israel; outros omitem a preposição, e então Israel é desprezível. O texto de trabalho tem እም. O português segue o texto de trabalho, com a comparação de እም: desprezível [demais] para Esrael, como o CSCO511; o primeiro português dava só para, que é a tradução da variante ለ. A marca fica, e as três leituras ficam nesta nota.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.163-169/PDF180-186; Ran HaCohen F35, retificações em trabalho"
     },
     {
       "unidade": "30:14",
       "geez": "ወኢይነጽሕ ፡ እስራኤል ፡ እምዝ ፡ ርኵስ ፡ ዘቦ ፡ ብእሲተ ፡ እምነ ፡ አዋልደ ፡ አሕዛብ ። ወእመቦ ፡ እምአዋልዲሁ ፡ ዘወሀቦ ፡ ለብእሲ ፡ እምኵሉ ፡ አሕዛብ ፡",
-      "portugues": "E Esrael não será puro desta impureza: [quem] tem mulher das filhas das nações, ou se há quem deu das suas filhas a homem de todas as nações.",
+      "portugues": "E Esrael não será puro desta impureza: [quem] tem mulher das filhas das nações, e se há quem deu das suas filhas a homem de todas as nações.",
       "nota_id": "J30-N14",
       "nota_titulo": "Tem mulher",
       "nota": "CSCO510 p.163-169/PDF180-186, 30:14. ዘቦ ፡ ብእሲተ: [quem] tem mulher; o inglês faz de Esrael o sujeito, enquanto tem uma das mulheres estrangeiras; as duas leituras cabem.",
@@ -172,7 +172,7 @@
     {
       "unidade": "30:15",
       "geez": "እስመ ፡ መቅሠፍት ፡ ላዕለ ፡ መቅሠፍት ፡ ውእቱ ፡ ወመርገም ፡ ላዕለ ፡ መርገም ፡ ወኵሉ ፡ ኵነኔ ፡ ወመቅሠፍት ፡ ወመርገም ፡ ይመጽእ ። ወለእመ ፡ ገብረ ፡ ዘቃለ ፡ ወለእመ ፡ ተዐወረ ፡ አዕይንቲሁ ፡ እምእሉ ፡ እለ ፡ ይገብሩ ፡ ርኵሰተ ፡ ወእለ ፡ ያረኵሱ ፡ መቅደሶ ፡ ለእግዚአብሔር ፡ ወእምእለ ፡ ይጌምኑ ፡ ስሞ ፡ ቅዱሰ ፡ ይትኴነን ፡ ኵሉ ፡ ሕዝብ ፡ ኀቡረ ፡ በእንተ ፡ ኵሉ ፡ ዝርኵስ ፡ ወግማኔ ፡ ዛቲ ።",
-      "portugues": "Pois é flagelo sobre flagelo, e maldição sobre maldição, e todo julgamento, flagelo e maldição virá. E se fizer esta coisa, e se fechar os seus olhos diante destes que fazem impureza, e dos que tornam impuro o santuário de Egziabher, e dos que contaminam o seu nome santo, todo o povo será julgado junto, por causa de toda esta impureza e contaminação.",
+      "portugues": "Pois é flagelo sobre flagelo, e maldição sobre maldição, e todo julgamento e flagelo e maldição virá. E se fizer esta coisa, e se fechar os seus olhos diante destes que fazem impureza, e dos que tornam impuro o santuário de Egziabher, e dos que contaminam o seu nome santo, todo o povo será julgado junto, por causa de toda esta impureza e contaminação.",
       "nota_id": "J30-N15",
       "nota_titulo": "Esta coisa; fechar os olhos",
       "nota": "CSCO510 p.163-169/PDF180-186, 30:15. ዘቃለ: esta coisa; ዘ é o acusativo de ዝ, este, concordando com ቃለ; por trás está provavelmente o hebraico davar, palavra, coisa (CSCO511 p.196/PDF233). O primeiro português marcou essa coisa com [?]; a forma está explicada, e a marca saiu. ተዐወረ ፡ አዕይንቲሁ: fechar os olhos (Leslau taʿawwara p.79/PDF131: become blind, show oneself blind to, overlook), de Lv 20:4. ያረኵሱ e ይጌምኑ: tornar impuro e contaminar, verbos distintos, como Lv 20:3. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
@@ -182,7 +182,7 @@
     {
       "unidade": "30:16",
       "geez": "ወአልቦ ፡ ነሢአ ፡ ገጽ ፡ ወአልቦ ፡ አድልዎ ፡ ለገጽ ፡ ወአልቦ ፡ ነሢአ ፡ እምእዴሁ ፡ ፍሬ ፡ ወመሥዋዕተ ፡ ወጽንሐሐ ፡ ወስብሐ ፡ ወተምዕዞ ፡ መዓዛ ፡ ሠናይ ፡ ከመ ፡ ይትወከፎ ። ወይኩን ፡ ኵሉ ፡ ብእሲ ፡ ወብእሲት ፡ በውስተ ፡ እስራኤል ፡ ዘያረኵስ ፡ መቅደሶ ።",
-      "portugues": "E não há acepção de pessoa, e não há favorecimento de pessoa, e não há receber da mão dele fruto, sacrifício, oferta queimada e gordura, e aspirar aroma bom, para que o aceite. E [assim] seja [com] todo homem e mulher em Esrael que torna impuro o seu santuário.",
+      "portugues": "E não há acepção de pessoa, e não há favorecimento de pessoa, e não há receber da mão dele fruto e sacrifício e oferta queimada e gordura, e aspirar aroma bom, para que o aceite. E [assim] seja [com] todo homem e mulher em Esrael que torna impuro o seu santuário.",
       "nota_id": "J30-N16",
       "nota_titulo": "Favorecimento; aspirar aroma bom; [assim]",
       "nota": "CSCO510 p.163-169/PDF180-186, 30:16. አድልዎ ፡ ለገጽ: favorecimento de pessoa (Leslau ʾadləwo p.132/PDF184: favoritism, partiality); o latim omite, por salto de olho, segundo o editor. ተምዕዞ: aspirar, infinitivo, como ነሢአ no começo da série (CSCO511 p.197/PDF234); o Leslau dá para tamaʿza inhale a smell, scent oneself (p.328/PDF380). O primeiro português pôs perfume, como substantivo, corrigido. ወይኩን: e seja, sem complemento; [assim] completa a frase, e o primeiro português o pusera sem colchetes, corrigido. መቅደሶ: o seu santuário. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
@@ -202,7 +202,7 @@
     {
       "unidade": "30:18",
       "geez": "ወተኀርየ ፡ ዘርአ ፡ ሌዊ ፡ ለክህነት ፡ ወለሌዋዊያን ፡ ከመ ፡ ይትለአኩ ፡ ቅድመ ፡ እግዚአብሔር ፡ ከመ ፡ ንሕነ ፡ በኵሉ ፡ መዋዕል ። ወይትባረክ ፡ ሌዊ ፡ ወውሉዱ ፡ ለዓለም ፡ እስመ ፡ ቀንአ ፡ ከመ ፡ ይግበር ፡ ጽድቀ ፡ ወኵነኔ ፡ ወበቀለ ፡ እምኵሎሙ ፡ እለ ፡ ይትነሥኡ ፡ ላዕለ ፡ እስራኤል ፡",
-      "portugues": "E a descendência de Lewi foi escolhida para o sacerdócio e para os Lewawiyan, para servirem diante de Egziabher como nós, todos os dias; e Lewi e os seus filhos são abençoados para sempre, pois teve zelo para fazer justiça, julgamento e vingança contra todos os que se levantam contra Esrael.",
+      "portugues": "E a descendência de Lewi foi escolhida para o sacerdócio e para os Lewawiyan, para servirem diante de Egziabher como nós, todos os dias; e Lewi e os seus filhos são abençoados para sempre, pois teve zelo para fazer justiça e julgamento e vingança contra todos os que se levantam contra Esrael.",
       "nota_id": "J30-N18",
       "nota_titulo": "Lewawiyan; zelo",
       "nota": "CSCO510 p.163-169/PDF180-186, 30:18. ሌዋዊያን: Lewawiyan (levitas), pela regra única. ቀንአ: teve zelo; inveja em 28:16; variação por contexto, registrada no glossário. ይትባረክ: são abençoados, indicativo, como o latim; Dillmann, Littmann e Berger leem subjuntivo (CSCO511 p.198/PDF235).",
@@ -242,17 +242,17 @@
     {
       "unidade": "30:22",
       "geez": "ወእመሰ ፡ ተዐደዉ ፡ ወገብሩ ፡ እምኵሉ ፡ ፍናዊሃ ፡ ለርኵስ ፡ ይጸሐፉ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ፡ ጸላእተ ፡ ወይደመሰሱ ፡ እመጽሐፈ ፡ ሕያዋን ፡ ወይጸሐፉ ፡ ውስተ ፡ መጽሐፈ ፡ እለ ፡ ይትሐጐሉ ፡ ወምስለ ፡ እለ ፡ ይሤረዉ ፡ እምውስተ ፡ ምድር ።",
-      "portugues": "Mas se transgredirem e fizerem de todos os caminhos da impureza, serão escritos nas tábuas do céu [como] inimigos, e serão apagados do livro dos vivos, e serão escritos no livro dos que perecem e com os que são extirpados da terra.",
+      "portugues": "E se, porém, transgredirem e fizerem de todos os caminhos da impureza, serão escritos nas tábuas do céu [como] inimigos, e serão apagados do livro dos vivos, e serão escritos no livro dos que perecem e com os que são extirpados da terra.",
       "nota_id": "J30-N22",
       "nota_titulo": "Inimigos; livro dos vivos",
-      "nota": "CSCO510 p.163-169/PDF180-186, 30:22. ጸላእተ: inimigos, como 22:8; [como] completa a frase. ይደመሰሱ: serão apagados, como 22:21. ሕያዋን: dos vivos; o ms. 12 e o latim têm da vida.",
+      "nota": "CSCO510 p.163-169/PDF180-186, 30:22. ወእመሰ: e se, porém (ወ + እመ + -ሰ). ጸላእተ: inimigos, como 22:8; [como] completa a frase. ይደመሰሱ: serão apagados, como 22:21. ሕያዋን: dos vivos; o ms. 12 e o latim têm da vida.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.163-169/PDF180-186; Ran HaCohen F35, retificações em trabalho"
     },
     {
       "unidade": "30:23",
       "geez": "ወበዕለተ ፡ ቀተሉ ፡ ውሉደ ፡ ያዕቆብ ፡ ሰቂማሃ ፡ ዐርገ ፡ ሎሙ ፡ መጽሐፍ ፡ ውስተ ፡ ሰማይ ፡ ከመ ፡ ገብሩ ፡ ጽድቀ ፡ ወርትዐ ፡ ወበቀለ ፡ ላዕለ ፡ ኃጥኣን ፡ ወተጽሕፈ ፡ ለበረከት ።",
-      "portugues": "E no dia em que os filhos de Yaaqob mataram Saqima, subiu para eles um escrito ao céu, que fizeram justiça, retidão e vingança contra os pecadores, e foi escrito para bênção.",
+      "portugues": "E no dia em que os filhos de Yaaqob mataram Saqima, subiu para eles um escrito ao céu, que fizeram justiça e retidão e vingança contra os pecadores, e foi escrito para bênção.",
       "nota_id": "J30-N23",
       "nota_titulo": "Foi escrito",
       "nota": "CSCO510 p.163-169/PDF180-186, 30:23. ወተጽሕፈ: e foi escrito, singular; o latim e vários manuscritos têm plural, com os dois irmãos por sujeito, e o editor acha que o plural pode ser o original (CSCO511 p.199-200/PDF236-237). O português segue o singular do texto. ርትዕ: retidão, como 25:10.",
@@ -262,7 +262,7 @@
     {
       "unidade": "30:24",
       "geez": "ወአውፅኡ ፡ ዲናሃ ፡ እኅቶሙ ፡ እምነ ፡ ቤተ ፡ ሴኬም ፡ ወፄወዉ ፡ ኵሎ ፡ ዘሀሎ ፡ ውስተ ፡ ሰቂሞን ፡ አባግዒሆሙ ፡ ወአልህምቲሆሙ ፡ ወአእዱጊሆሙ ፡ ወኵሎ ፡ ንዋዮሙ ፡ ወኵሎ ፡ መራዕዮሙ ፡ ወአምጽኡ ፡ ኵሎ ፡ ኀበ ፡ ያዕቆብ ፡ አቡሆሙ ።",
-      "portugues": "E tiraram Dina, irmã deles, da casa de Sekem, e levaram cativo tudo o que havia em Saqimon: as suas ovelhas, os seus bois e os seus jumentos, e todos os seus bens e todos os seus rebanhos; e trouxeram tudo a Yaaqob, seu pai.",
+      "portugues": "E tiraram Dina, irmã deles, da casa de Sekem, e levaram cativo tudo o que havia em Saqimon: as suas ovelhas e os seus bois e os seus jumentos, e todos os seus bens e todos os seus rebanhos; e trouxeram tudo a Yaaqob, seu pai.",
       "nota_id": "J30-N24",
       "nota_titulo": "Levaram cativo",
       "nota": "CSCO510 p.163-169/PDF180-186, 30:24. ፄወዉ: levaram cativo. ንዋይ: bens; መራዕይ: rebanhos; o latim tem terra.",

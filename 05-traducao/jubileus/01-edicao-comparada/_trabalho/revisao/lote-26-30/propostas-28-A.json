@@ -1,0 +1,90 @@
+[
+ {
+  "unidade": "28:3",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "e Yaaqob não soube",
+  "novo": "e Yaaqob, porém, não soube",
+  "motivo": "O -ሰ de ወያዕቆብሰ caiu; a convenção do livro é porém.",
+  "evidencia": "ወያዕቆብሰ ፡ ኢያእመረ; CSCO510 p.154/PDF171 linha 2; GLOSSARIO.md: -ሰ vale porém (19:13, 19:14, 23:10, 24:7)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "28:4",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "e eis que ela [era] Leya",
+  "novo": "e eis que ela, porém, [era] Leya",
+  "motivo": "O -ሰ de ይእቲሰ caiu.",
+  "evidencia": "ወናሁ ፡ ይእቲሰ ፡ ልያ; CSCO510 p.154/PDF171 linhas 3-4; GLOSSARIO.md: -ሰ vale porém (19:13, 19:14, 23:10, 24:7)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "28:9",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "banquete de Leya, Laba deu Rahel",
+  "novo": "banquete de Leya, e Laba deu Rahel",
+  "motivo": "ወ de apódose depois de oração temporal (F51; glossário: 6:1, 8:10, 15:22).",
+  "evidencia": "ወወሀቦ ፡ ላባ ፡ ራሔልሃ; CSCO510 p.155/PDF172 linha 8",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "28:12",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "Mas a madre de Rahel",
+  "novo": "E a madre de Rahel, porém,",
+  "motivo": "ወማሕፀናሰ tem ወ e -ሰ; o Mas sozinho deixava cair o ወ (F51) e deslocava o -ሰ.",
+  "evidencia": "ወማሕፀናሰ ፡ ለራሔል; CSCO510 p.156/PDF173 linha 1; GLOSSARIO.md: -ሰ vale porém (19:13, 19:14, 23:10, 24:7)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "28:12",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "e Rahel era amada",
+  "novo": "e Rahel, porém, era amada",
+  "motivo": "O -ሰ de ወራሔልሰ caiu.",
+  "evidencia": "ወራሔልሰ ፡ ትትፈቀር; CSCO510 p.156/PDF173 linha 2; GLOSSARIO.md: -ሰ vale porém (19:13, 19:14, 23:10, 24:7)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "28:17",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "Robel, Semon, Lewi e Yehuda",
+  "novo": "Robel e Semon e Lewi e Yehuda",
+  "motivo": "Lista com ወ em cada membro a partir do segundo (F51; lotes 16-20).",
+  "evidencia": "ሮቤልሃ ፡ ወስምዖንሃ ፡ ወሌዊሃ ፡ ወይሁዳሃ; CSCO510 p.156/PDF173 linha 15",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "28:17",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": ", disse-lhe: Entra",
+  "novo": ", e disse-lhe: Entra",
+  "motivo": "ወ de apódose de ወሶበ ... ወትቤሎ (F51).",
+  "evidencia": "ወትቤሎ ፡ ባእ; CSCO510 p.156/PDF173 linhas 15-16",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "28:29",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "bois, ovelhas, jumentos, camelos, meninos e meninas",
+  "novo": "bois e ovelhas e jumentos e camelos e meninos e meninas",
+  "motivo": "Lista com ወ em cada membro (F51): አልህምተ ፡ ወአባግዐ ፡ ወአእዱገ ፡ ወአግማለ ፡ ወደቀ ፡ ወአዋልደ.",
+  "evidencia": "CSCO510 p.159/PDF176 linhas 4-5",
+  "confianca": "alta"
+ }
+]

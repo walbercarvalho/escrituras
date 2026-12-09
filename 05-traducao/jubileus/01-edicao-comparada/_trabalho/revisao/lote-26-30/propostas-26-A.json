@@ -1,0 +1,189 @@
+[
+ {
+  "unidade": "26:2",
+  "frente": "A",
+  "tipo": "colchetes",
+  "campo": "portugues",
+  "antigo": "traze-ma",
+  "novo": "traze-me",
+  "motivo": "ወአምጽእ ፡ ሊተ não tem objeto no ge’ez; traze-ma acrescenta o pronome a sem colchetes. Em 26:5, ወአብእ ፡ ሊተ está vertido traze-me.",
+  "evidencia": "ወአምጽእ ፡ ሊተ, CSCO510 p.143-148/PDF160-165 (PDF160, linha 9 do impresso); 26:5 ወአብእ ፡ ሊተ",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "26:3",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "E Rebqa ouvia",
+  "novo": "E Rebqa, porém, ouvia",
+  "motivo": "O -ሰ de ወርብቃሰ marca contraste com Yeshaq falando; a análise o registrou e o português o deixou cair. Glossário: -ሰ é porém (8:30, 10:35, 15:32, 19:13, 23:10, 24:7).",
+  "evidencia": "ወርብቃሰ, análise 26:3; CSCO510 p.143/PDF160, linha 10, o -ሰ está no texto (aparato: -ሰ om. 12 17t 21 63)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "26:12",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "E deu o cozido",
+  "novo": "E deu-lhe o cozido",
+  "motivo": "ወወሀበቶ tem o sufixo -ቶ (ele deu-lhe); o objeto explícito (ተብሲለ ወኅብስተ) exclui que seja o complemento direto, então é o dativo e o português o perdeu. O CSCO511 (nota a 26:12) registra que o etíope tem o sufixo, ausente do latim e das versões de Gn 27:17 menos o Gênesis etíope. Em 26:10, ወገብረቶሙ, o sufixo foi vertido (fê-los).",
+  "evidencia": "ወወሀበቶ, CSCO510 p.143-148/PDF160-165 (PDF162, linha 5 do impresso, aparato 26:12 ገብረት]-ቶ 21); CSCO511 PDF202 nota a 26:12 (camada de texto, imagem não aberta)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "26:16",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "ou se não é [ele]",
+  "novo": "e se não é [ele]",
+  "motivo": "ወእመ ፡ ኢኮነሁ: o ወ está no ge’ez e o português o verteu por ou. F51 pede o e; o livro verte ወእመ por e se (23:15, 35:22, 37:21). Alternativa, se a sessão principal preferir o sentido: manter ou, com nota.",
+  "evidencia": "ወእመ ፡ ኢኮነሁ, CSCO510 p.143-148/PDF160-165 (PDF162, linha 12 do impresso)",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "26:16",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "ወእመ ፡ ኢኮነሁ: ou se não é [ele],",
+  "novo": "ወእመ ፡ ኢኮነሁ: e se não é [ele],",
+  "motivo": "Acompanha a troca do português em 26:16.",
+  "evidencia": "idem",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "26:20",
+  "frente": "A",
+  "tipo": "colchetes",
+  "campo": "portugues",
+  "antigo": "aproximou-lho",
+  "novo": "aproximou[-o] a ele",
+  "motivo": "አቀረበ é causativo (fez chegar) e não tem objeto no ge’ez (alguns manuscritos acrescentam መብልዐ, aparato 26:20 ሎቱ] + መብልዐ 38 39c 48). Lho acrescenta o sem colchetes; em 26:19 o mesmo causativo tem o objeto entre colchetes: Aproxima[-o].",
+  "evidencia": "ወአቅረበ ፡ ሎቱ, CSCO510 p.143-148/PDF160-165 (PDF163, linhas 3-4 do impresso e aparato 26:20); nota de 26:19",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "26:20",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "aproximou-lho.",
+  "novo": "aproximou[-o] a ele.",
+  "motivo": "Acompanha a troca do português em 26:20.",
+  "evidencia": "idem",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "26:22",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "ጼና: cheiro. ገዳም: campo;",
+  "novo": "ጼና: cheiro. ናሁ ፡ ጼና ፡ ወልድየ: eis o cheiro do meu filho; a análise registrou também a leitura eis, o cheiro, meu filho, que o português não segue. ገዳም: campo;",
+  "motivo": "A análise marcou a ambiguidade de ናሁ ፡ ጼና ፡ ወልድየ como mantida; a nota não a diz. A regra manda as leituras possíveis em nota.",
+  "evidencia": "análise 26:22 (linha de ናሁ ፡ ጼና ፡ ወልድየ)",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "26:25",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "e Esaw, seu irmão,",
+  "novo": "e Esaw, porém, seu irmão,",
+  "motivo": "O -ሰ de ወዔሳውሰ contrasta Esaw que chega com Yaaqob que se escondeu; o português o deixou cair. Glossário: -ሰ é porém.",
+  "evidencia": "ወዔሳውሰ, CSCO510 p.143-148/PDF160-165 (PDF164, linhas 2-3 do impresso: ወዔሳውሰ ፡ እኁሁ); aparato 26:25 não registra variante do -ሰ",
+  "confianca": "média"
+ },
+ {
+  "unidade": "26:28",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Achado sem troca. ቡሩከ ፡ ይኩን é subjuntivo/jussivo (ይኩን), não o imperfeito ይከውን; o português tem Abençoado será. O CSCO511 PDF205 vira are to be blessed. A forma é a mesma de ይኩና ፡ ለከ em 26:24 (sejam) e de ወይኩን ፡ እመ em 26:34, onde será é a fórmula de futuro. Deixo como ponto para a sessão principal.",
+  "evidencia": "ይኩን, CSCO510 p.143-148/PDF160-165 (PDF164, linha 10 do impresso); CSCO511 PDF205 (camada de texto)",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "26:31",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "de trigo, de vinho e de óleo",
+  "novo": "de trigo e de vinho e de óleo",
+  "motivo": "ወበብዝኀ ፡ ስርናይ ፡ ወወይን ፡ ወቅብእ: há ወ diante de ወይን (ወ conjunção + ወይን) e diante de ቅብእ; o português tem um só e. O livro verte cada ወ da lista por e (23:18, 23:19).",
+  "evidencia": "ወወይን ፡ ወቅብእ, CSCO510 p.143-148/PDF160-165 (PDF165, linha 4 do impresso)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "26:31",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "a LXX e o latim leram se.",
+  "novo": "a LXX e o latim leram se. ሤምክዎ ፡ ለከ: o constituí senhor sobre ti; o literal é para ti, com ለ, e o CSCO511 p.169/PDF206 verte as your lord.",
+  "motivo": "A análise marcou ለከ como literal para ti e o português diz sobre ti; a nota não explica a diferença.",
+  "evidencia": "análise 26:31 (ሤምክዎ ፡ ለከ); CSCO511 PDF206, camada de texto (imagem não aberta)",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "26:33",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Achado sem troca. ይኩን ፡ ንብረትከ: mesma forma jussiva de 26:28; o português tem será. O CSCO511 PDF206 vira is indeed to be. Ponto para a sessão principal; não toca a marca [?] de ንብረትከ (tarefa C).",
+  "evidencia": "ይኩን, CSCO510 p.143-148/PDF160-165 (PDF165, linha 9 do impresso)",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "26:34",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "[ele] arrancará",
+  "novo": "[ele] extirpará",
+  "motivo": "ይሤሮ é ሠረወ, fixado como extirpar na revisão da coerência (glossário, e 20:4, 24:31 com a mesma forma ይሤሮ). Os manuscritos 20 25 39 58 têm ይሤረዉ, da mesma raiz. O português estava arrancar, como na grafia ሤ que escapou em 20:4, 24:31 e 24:33 (L090). O CSCO511 PDF207 verte eradicated.",
+  "evidencia": "ይሤሮ, CSCO510 p.143-148/PDF160-165 (PDF165, linha 12 do impresso; aparato 26:34 ይሤሮ]ይሤረዉ 20 25 39 58); GLOSSARIO revisão 6-25 e 16-25",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "26:34",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "arrancará a tua descendência",
+  "novo": "extirpará a tua descendência",
+  "motivo": "Acompanha a troca do português em 26:34.",
+  "evidencia": "idem",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "26:34",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "será arrancada",
+  "novo": "será extirpada",
+  "motivo": "O CSCO511 PDF207 tem will be eradicated; extirpar é o termo fixado para ሠረወ.",
+  "evidencia": "CSCO511 PDF207 (camada de texto)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "26:7",
+  "frente": "A",
+  "tipo": "análise não seguida",
+  "campo": "nota",
+  "antigo": "ይለቡ: reconheça, perceba",
+  "novo": "ይለቡ: reconheça, perceba. O ኢ de ከመ ፡ ኢይለቡ não se traduz: depois de verbo de temor (እፈርህ) o português já traz o sentido negativo no que (temo que reconheça); o ወኢይፍቅድ seguinte vai pelo mesmo caminho: e queira",
+  "motivo": "A análise de 26:7 diz ኢ depois de verbo de temor, sem valor negativo em português; nota. A nota não o diz.",
+  "evidencia": "análise 26:7; CSCO510 p.143-148/PDF160-165 (PDF161, linha 7 do impresso)",
+  "confianca": "média"
+ }
+]

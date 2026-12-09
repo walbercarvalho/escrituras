@@ -19,7 +19,7 @@ E Yaaqob foi e habitou ao sul de Magdaladraef; e foi para junto do seu pai Yesha
 
 ወርእዮ ፡ ሮቤል ፡ ባላንሃ ፡ ለአኪተ ፡ ራሔል ፡ ዕቅብተ ፡ አቡሁ ፡ እንዘ ፡ ትትሐፀብ ፡ በማይ ፡ በኅቡእ ፡ አፍቀራ ፡
 
-E Robel viu Balan, criada de Rahel, concubina do seu pai, lavando-se em água, em segredo; e amou-a.
+E Robel, tendo visto Balan, criada de Rahel, concubina do seu pai, lavando-se em água, em segredo, amou-a.
 
 [Nota J33-N02](#j33-n02)
 
@@ -59,7 +59,7 @@ E ela se lamentava por causa desta coisa muitíssimo, e não [o] contou, nem a n
 
 ወሶበ ፡ መጽአ ፡ ያዕቆብ ፡ ወኀሠሣ ፡ ትቤሎ ፡ ኢኮንኩ ፡ ንጽሕተ ፡ ለከ ፡ እስመ ፡ ተገመንኩ ፡ እምኔከ ፡ እስመ ፡ አርኰሰኒ ፡ ሮቤል ፡ ወሰከበ ፡ ምስሌየ ፡ ሌሊተ ፡ ወአንሰ ፡ እነውም ፡ ወኢያእመርኩ ፡ እስከ ፡ ሶበ ፡ ከሠተ ፡ ክነፍየ ፡ ወሰከበ ፡ ምስሌየ ።
 
-E quando Yaaqob veio e a procurou, ela lhe disse: Não sou pura para ti, pois fui contaminada de ti, pois Robel me tornou impura e deitou-se comigo de noite; e eu dormia e não soube até que ele descobriu a minha borda e deitou-se comigo.
+E quando Yaaqob veio e a procurou, ela lhe disse: Não sou pura para ti, pois fui contaminada de ti, pois Robel me tornou impura e deitou-se comigo de noite; e eu, porém, dormia e não soube até que ele descobriu a minha borda e deitou-se comigo.
 
 [Nota J33-N07](#j33-n07)
 
@@ -75,7 +75,7 @@ E Yaaqob irou-se muito contra Robel, pois deitou-se com Balan, pois descobriu a 
 
 ወኢቀርባ ፡ እንከ ፡ ያዕቆብ ፡ እስመ ፡ አርኰሳ ፡ ሮቤል ። ወኵሉ ፡ ሰብእ ፡ ዘከሠተ ፡ ክድነተ ፡ አቡሁ ፡ እስመ ፡ እኩይ ፡ ነገሩ ፡ ጥቀ ፡ ወእስመ ፡ ምኑን ፡ ውእቱ ፡ በቅድመ ፡ እግዚአብሔር ።
 
-E Yaaqob não se aproximou mais dela, pois Robel a tornara impura. E todo ser humano que descobre a cobertura do seu pai: pois a sua coisa [é] muito má, e pois ele [é] desprezível diante de Egziabher.
+E Yaaqob não se aproximou mais dela, pois Robel a tornara impura. E todo ser humano que descobriu a cobertura do seu pai: pois a sua coisa [é] muito má, e pois ele [é] desprezível diante de Egziabher.
 
 [Nota J33-N09](#j33-n09)
 
@@ -123,7 +123,7 @@ Pois não lhe será [dado] viver um só dia sobre a terra, a todo ser humano que
 
 ወኢይበሉ ፡ ለሮቤል ፡ ኮነ ፡ ሐዩው ፡ ወስርየተ ፡ እምዘ ፡ ሰከበ ፡ ምስለ ፡ ዕቅብተ ፡ ብእሲተ ፡ አቡሁ ፡ ወይእቲኒ ፡ እንዘ ፡ ባቲ ፡ ምተ ፡ ወእንዘ ፡ ምታ ፡ ሕያው ፡ ያዕቆብ ፡ አቡሁ ።
 
-E não digam: A Robel houve vida[?] e perdão, depois que se deitou com a concubina, mulher do seu pai, e ela também, enquanto tinha marido, e enquanto o seu marido, Yaaqob, pai dele, [estava] vivo.
+E não digam: A Robel houve vida e perdão, depois que se deitou com a concubina, mulher do seu pai, e ela também, enquanto tinha marido, e enquanto o seu marido, Yaaqob, pai dele, [estava] vivo.
 
 [Nota J33-N15](#j33-n15)
 
@@ -131,7 +131,7 @@ E não digam: A Robel houve vida[?] e perdão, depois que se deitou com a concub
 
 እስመ ፡ ኢተከሥተ ፡ ሥርዓት ፡ ወኵነኔ ፡ ወሕግ ፡ እስከ ፡ አሜሃ ፡ ፍጹመ ፡ ለኵሉ ። እስመ ፡ በመዋዕሊከ ፡ ከመ ፡ ሕገ ፡ ጊዜ ፡ በመዋዕሉ ፡ ወሕግ ፡ ዘለዓለም ፡ ለትውልድ ፡ ዘለዓለም ፡
 
-Pois não tinha sido revelada a ordenança, o julgamento e a lei até então, completa para todos. Pois nos teus dias [é] como lei de tempo, nos seus dias, e lei eterna para as gerações eternas.
+Pois não tinha sido revelada a ordenança e o julgamento e a lei até então, completa para todos. Pois nos teus dias [é] como lei de tempo, nos seus dias, e lei eterna para as gerações eternas.
 
 [Nota J33-N16](#j33-n16)
 
@@ -155,7 +155,7 @@ E tu, Muse, escreve para Esrael, e guardem-na, e não façam como esta coisa, e 
 
 ወንግሮሙ ፡ ዘንተ ፡ ነገረ ፡ ሥርዓት ፡ ሎሙ ፡ ይስምዑ ፡ ወይትዐቀቡ ፡ ወይትናጸሩ ፡ እምኔሆሙ ፡ ወኢይትሐጐሉ ፡ ወኢይሠረዉ ፡ እምድር ። እስመ ፡ ርኩስ ፡ ወሰቆራር ፡ ወንክፈት ፡ ወግማኔ ፡ ኵሎሙ ፡ እለ ፡ ይገብርዋ ፡ በምድር ፡ በቅድመ ፡ አምላክነ ።
 
-E dize-lhes estas palavras da ordenança, a eles, que ouçam e se guardem e se acautelem[?] delas, e não pereçam nem sejam extirpados da terra. Pois [são] impureza, abominação, mancha e contaminação todos os que a fazem na terra, diante do nosso Amlak.
+E dize-lhes estas palavras da ordenança, a eles, que ouçam e se guardem e se acautelem[?] delas, e não pereçam nem sejam extirpados da terra. Pois [são] impureza e abominação e mancha e contaminação todos os que a fazem na terra, diante do nosso Amlak.
 
 [Nota J33-N19](#j33-n19)
 
@@ -281,7 +281,7 @@ CSCO510 p.181-185/PDF198-202, 33:14. ውእቱ: ele ou isso, o homem ou o ato (C
 
 ### J33-N15: Vida e perdão
 
-CSCO510 p.181-185/PDF198-202, 33:15. ሐዩው: vida[?]; a forma não está no Leslau, que tem ḥəyāw, vivo, e ḥəyəw, são (Leslau ḥaywa p.252/PDF304); o CSCO511 p.222/PDF259 lê was allowed to live. Fica [?] na forma. ወይእቲኒ: e ela também; Charles leu a ela também, e o CSCO511 recusa. ምት: marido.
+CSCO510 p.181-185/PDF198-202, 33:15. ሐዩው: vida. A forma não é lema do Leslau, que tem ḥayāw, vivo, e ḥəyəw, são (Leslau ḥaywa p.252/PDF304: live, be alive, be well); a raiz é certa. Em 33:14 o mesmo assunto usa o infinitivo ሐይወ, viver, com as variantes ሐይው (35 42 47 48 63) e ሐይዉ (39 58); aqui seis manuscritos têm ሐዩወ, no acusativo, em par com ስርየተ (CSCO510 p.183-184/PDF200-201, aparato): é provavelmente o mesmo infinitivo, o viver. O CSCO511 p.222/PDF259 lê was allowed to live. Marca [?] retirada na revisão F49; a vocalização exata continua sem verbete. ወይእቲኒ: e ela também; Charles leu a ela também, e o CSCO511 recusa. ምት: marido.
 
 <a id="j33-n16"></a>
 

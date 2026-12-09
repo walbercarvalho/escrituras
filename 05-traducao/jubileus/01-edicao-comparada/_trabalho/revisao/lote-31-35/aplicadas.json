@@ -1,0 +1,488 @@
+[
+  {
+    "cap": "33-A",
+    "indice": 0,
+    "unidade": "33:2",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "E Robel viu Balan",
+    "novo": "E Robel, tendo visto Balan"
+  },
+  {
+    "cap": "33-A",
+    "indice": 1,
+    "unidade": "33:2",
+    "campo": "portugues",
+    "tipo": "colchetes",
+    "antigo": "em segredo; e amou-a",
+    "novo": "em segredo, amou-a"
+  },
+  {
+    "cap": "33-A",
+    "indice": 2,
+    "unidade": "33:7",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e eu dormia",
+    "novo": "e eu, porém, dormia"
+  },
+  {
+    "cap": "33-A",
+    "indice": 3,
+    "unidade": "33:9",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "que descobre a cobertura",
+    "novo": "que descobriu a cobertura"
+  },
+  {
+    "cap": "33-A",
+    "indice": 4,
+    "unidade": "33:19",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "impureza, abominação, mancha e contaminação",
+    "novo": "impureza e abominação e mancha e contaminação"
+  },
+  {
+    "cap": "34-A",
+    "indice": 0,
+    "unidade": "34:3",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Yaaqob, Lewi, Yehuda e Yosef",
+    "novo": "Yaaqob, e Lewi, e Yehuda, e Yosef"
+  },
+  {
+    "cap": "34-A",
+    "indice": 1,
+    "unidade": "34:7",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "E matou Ares, Tafu, Saregan, Silo, Amanisakir e Gagaas.",
+    "novo": "E matou Ares, e Tafu, e Saregan, e Silo, e Amanisakir, e Gagaas."
+  },
+  {
+    "cap": "34-A",
+    "indice": 2,
+    "unidade": "34:13",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "da sua casa naquele dia;",
+    "novo": "da sua casa neste dia;"
+  },
+  {
+    "cap": "34-A",
+    "indice": 3,
+    "unidade": "34:13",
+    "campo": "nota",
+    "tipo": "termo",
+    "antigo": "ላሐ: luto (Leslau lāḥ p.312/PDF364).",
+    "novo": "ላሐ: luto (Leslau lāḥ p.312/PDF364). በዛቲ ፡ ዕለት: neste dia (ዛቲ, este); o CSCO511 p.228/PDF265 lê that day, como a ይእተ ፡ ዕለተ do fim do versículo."
+  },
+  {
+    "cap": "34-A",
+    "indice": 4,
+    "unidade": "34:17",
+    "campo": "nota",
+    "tipo": "análise não seguida",
+    "antigo": "በእንተ ፡ ወልድየ: por causa do meu filho.",
+    "novo": "ድኅሬሁ ፡ ለዮሴፍ: por Yosef; literal, atrás dele, de Yosef (o sufixo -ሁ e ለዮሴፍ dizem a mesma pessoa; o CSCO511 p.229/PDF266 lê mourning Joseph). በእንተ ፡ ወልድየ: por causa do meu filho."
+  },
+  {
+    "cap": "34-A",
+    "indice": 5,
+    "unidade": "34:2",
+    "campo": "nota",
+    "tipo": "análise não seguida",
+    "antigo": "CSCO510 p.186-190/PDF203-207, 34:2. ተኀቢኦሙ",
+    "novo": "CSCO510 p.186-190/PDF203-207, 34:2. ሰብዐቲሆሙ ፡ ነገሥተ: os sete reis; literal, os sete deles, reis; o sufixo vai com o numeral, como em ሠለስቲሆሙ ፡ ውሉዱ, os seus três filhos (34:6 e 8:11). ተኀቢኦሙ"
+  },
+  {
+    "cap": "31-A",
+    "indice": 0,
+    "unidade": "31:2",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "ele o queimou, despedaçou e arruinou",
+    "novo": "ele o queimou, e despedaçou, e arruinou"
+  },
+  {
+    "cap": "31-A",
+    "indice": 1,
+    "unidade": "31:3",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "onde dormira,",
+    "novo": "onde dormira ali,"
+  },
+  {
+    "cap": "31-A",
+    "indice": 2,
+    "unidade": "31:7",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Estes são os teus",
+    "novo": "Estes, porém, são os teus"
+  },
+  {
+    "cap": "31-A",
+    "indice": 3,
+    "unidade": "31:7",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "abraçou-os, beijou-os e abençoou-os",
+    "novo": "abraçou-os, e beijou-os, e abençoou-os"
+  },
+  {
+    "cap": "31-A",
+    "indice": 4,
+    "unidade": "31:8",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "onde ele se deitava,",
+    "novo": "onde ele se deitava ali,"
+  },
+  {
+    "cap": "31-A",
+    "indice": 5,
+    "unidade": "31:11",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "voltou-se, beijou-os e abraçou-os",
+    "novo": "voltou-se, e beijou-os, e abraçou-os"
+  },
+  {
+    "cap": "31-A",
+    "indice": 6,
+    "unidade": "31:14",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "para honra, grandeza e santificação",
+    "novo": "para honra, e para grandeza, e para santificação"
+  },
+  {
+    "cap": "31-A",
+    "indice": 7,
+    "unidade": "31:15",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "governantes, juízes e chefes",
+    "novo": "governantes, e juízes, e chefes"
+  },
+  {
+    "cap": "32-A",
+    "indice": 0,
+    "unidade": "32:4",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "bois, vinte e oito",
+    "novo": "bois, e vinte e oito"
+  },
+  {
+    "cap": "32-A",
+    "indice": 1,
+    "unidade": "32:4",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "carneiros, quarenta e nove",
+    "novo": "carneiros, e quarenta e nove"
+  },
+  {
+    "cap": "32-A",
+    "indice": 2,
+    "unidade": "32:4",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "ovelhas, sessenta crias",
+    "novo": "ovelhas, e sessenta crias"
+  },
+  {
+    "cap": "32-A",
+    "indice": 3,
+    "unidade": "32:6",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "dois touros, quatro carneiros, quatro ovelhas",
+    "novo": "dois touros, e quatro carneiros, e quatro ovelhas"
+  },
+  {
+    "cap": "32-A",
+    "indice": 4,
+    "unidade": "32:13",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "dele e envelhecer seja",
+    "novo": "dele e o que envelhecer seja"
+  },
+  {
+    "cap": "32-A",
+    "indice": 5,
+    "unidade": "32:18",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "multiplicarei muitíssimo;",
+    "novo": "multiplicarei muitíssimo, muito;"
+  },
+  {
+    "cap": "32-A",
+    "indice": 6,
+    "unidade": "32:31",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "carneiros, bodes e ovelhas",
+    "novo": "carneiros e bodes e ovelhas"
+  },
+  {
+    "cap": "32-A",
+    "indice": 7,
+    "unidade": "32:33",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "mas o seu pai chamou",
+    "novo": "e o seu pai, porém, chamou"
+  },
+  {
+    "cap": "32-A",
+    "indice": 8,
+    "unidade": "32:10",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "ዳግመ: outra vez; com outra forma, em alguns manuscritos, um segundo dízimo",
+    "novo": "ካዕበ: outra vez; com a forma ዓሥራተ, acusativo, em alguns manuscritos (9 12 17 38), seria dar um segundo dízimo"
+  },
+  {
+    "cap": "35-A",
+    "indice": 0,
+    "unidade": "35:1",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "a respeito do seu pai e do seu irmão",
+    "novo": "a respeito do seu pai e a respeito do seu irmão"
+  },
+  {
+    "cap": "35-A",
+    "indice": 1,
+    "unidade": "35:7",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e ela estava sentada",
+    "novo": "e ela, porém, estava sentada"
+  },
+  {
+    "cap": "35-A",
+    "indice": 2,
+    "unidade": "35:12",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "não nos deixou faltar coisa alguma",
+    "novo": "não nos deixou faltar nem coisa alguma"
+  },
+  {
+    "cap": "35-A",
+    "indice": 5,
+    "unidade": "35:14",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e dos que são extirpados",
+    "novo": "e são dos que são extirpados"
+  },
+  {
+    "cap": "35-A",
+    "indice": 6,
+    "unidade": "35:21",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "o que me disseste",
+    "novo": "o que me disseres"
+  },
+  {
+    "cap": "35-A",
+    "indice": 7,
+    "unidade": "35:22",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "E a Yaaqob, meu irmão, eu amo",
+    "novo": "E também a Yaaqob, meu irmão, eu amo"
+  },
+  {
+    "cap": "35-A",
+    "indice": 9,
+    "unidade": "35:27",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "filha de três jubileus, uma semana e um ano",
+    "novo": "filha de três jubileus e uma semana e um ano"
+  },
+  {
+    "cap": "31-C",
+    "indice": 1,
+    "unidade": "31:2",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "É a leitura da maioria dos manuscritos; Charles emendou",
+    "novo": "É a leitura do impresso (CSCO510 p.169/PDF186, linha 8) e da maioria dos manuscritos; o aparato dá ምስውዎሙ, imperativo, em 12 35, e መሰጥዎሙ, arrancaram-nos, em 38; nenhum manuscrito tem entregaram. Charles emendou"
+  },
+  {
+    "cap": "31-C",
+    "indice": 2,
+    "unidade": "31:15",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "chefes[?]",
+    "novo": "chefes"
+  },
+  {
+    "cap": "31-C",
+    "indice": 3,
+    "unidade": "31:15",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "መላእክት: chefes [?]; a mesma palavra é anjos em 31:14; Dillmann dá princeps, dux, o sentido mais provável aqui, mas Ml 2:7 chama o sacerdote de mensageiro do Senhor (CSCO511 p.204/PDF241).",
+    "novo": "መላእክት: chefes (Leslau malʾak p.303/PDF355 col. b: pl. malāʾəkt, messenger, angel, governor, prefect, prince, chief, captain, ruler, commander), como em 15:20 pelo glossário; a mesma palavra é anjos em 31:14. O CSCO511 p.204/PDF241 lê leaders, com Dillmann (princeps, praepositus, dux), e lembra que Ml 2:7 chama o sacerdote de mensageiro do Senhor. O aparato (CSCO510 p.171/PDF188) só traz a grafia መላእክት. Marca [?] retirada na revisão F49."
+  },
+  {
+    "cap": "32-C",
+    "indice": 0,
+    "unidade": "32:3",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "Fica [?] porque o sujeito e o sentido exato da contagem às avessas não estão no texto.",
+    "novo": "Fica [?] porque o sujeito e o sentido exato da contagem às avessas não estão no texto. O aparato (CSCO510 p.175/PDF192, ampliado) tem ላዕለ ፡ ሌዊ, sobre Lewi, sem o sufixo, em 39 42 47 48 58, e ያዕቆብሃ, com o -ሃ de objeto, em 21 39 42 47 48 63, o que faria de Yaaqob o objeto de contou. O CSCO511 p.209/PDF246 admite it (a sorte, a lista) como sujeito de subiu, com Rönsch, e não vê motivo para mudar o texto."
+  },
+  {
+    "cap": "32-C",
+    "indice": 1,
+    "unidade": "32:6",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "[cada manhã] que amanhecia[?]",
+    "novo": "ao amanhecer"
+  },
+  {
+    "cap": "32-C",
+    "indice": 2,
+    "unidade": "32:6",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "እንተ ፡ ጸብሐት: literal a que amanheceu (Leslau ṣabḥa p.545/PDF597: become morning, dawn; ṣəbḥat, dawning); o Leslau não registra a locução, e o CSCO511 p.210/PDF247 lê daily. O português põe [cada manhã] que amanhecia[?] e mantém a dúvida.",
+    "novo": "እንተ ፡ ጸብሐት: ao amanhecer, literal a que amanheceu. O Leslau registra a locução: ʾənta ṣəbḥat [K], at dawn, e ʾənta ṣabiḥo, at dawn, in the morning (Leslau ṣbḥ I, ṣabḥa p.545/PDF597 col. b: become morning, dawn; ṣəbḥat, dawning). O impresso escreve ጸ, de primeira ordem (CSCO510 p.176/PDF193, linha 9), e não ጽ, como a transliteração ṣəbḥat do Leslau; o aparato tem ጸብሐ, masculino, em 17t 25 39 42 47 48, ጸባሐት em 44 e ጸብሕ em 58. O CSCO511 p.210/PDF247 lê daily. A repetição por sete dias está no texto (ሰቡዐ ፡ መዋዕለ). O primeiro português e a primeira revisão punham [cada manhã] que amanhecia[?]; marca [?] retirada na revisão F49."
+  },
+  {
+    "cap": "32-C",
+    "indice": 3,
+    "unidade": "32:6",
+    "campo": "nota_titulo",
+    "tipo": "[?] fechar",
+    "antigo": "cada manhã",
+    "novo": "ao amanhecer"
+  },
+  {
+    "cap": "32-C",
+    "indice": 4,
+    "unidade": "32:12",
+    "campo": "portugues",
+    "tipo": "[?] reformular",
+    "antigo": "da colheita[?] da semente do ano",
+    "novo": "de colher[?] a semente do ano"
+  },
+  {
+    "cap": "32-C",
+    "indice": 5,
+    "unidade": "32:12",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "ሐሪፍ: colheita[?]; o Leslau dá legumes, semente de legumes, e sugere a origem o que se colhe cedo (Leslau ḥarif p.242/PDF294). Os manuscritos variam: ሐሪፍ, colher, em uns, e ኀሊፍ, passar, em outros; Dillmann, Goldmann, Hartom e Berger escolhem passar, e o CSCO511 p.211/PDF248 escolhe colher pelo contexto. O texto de trabalho tem ሐሪፍ, e fica [?].",
+    "novo": "ሐሪፍ ፡ ዘርአ ፡ ዓመት: de colher[?] a semente do ano; ሐሪፍ é infinitivo e ዘርአ é o seu objeto no acusativo (CSCO511 p.211/PDF248, contra a emenda de Charles para ሐረፈ). O Leslau tem ḥarif só como substantivo, legumes, semente de legumes, e sugere a origem o que se colhe cedo, com o árabe ḥarafa, colher fruta (Leslau ḥarif p.242/PDF294 col. a); o verbo ge’ez ḥarafa II é esmagar, moer, arrancar uma folha do alto (p.241/PDF293 col. b). O aparato (CSCO510 p.177/PDF194) tem ኀለፈ, passou, em 9 17 38 63, ቀዳሚ, primeiro, em 21 39c 42 47 48, e omite a palavra em 12 39t 58; Dillmann, Goldmann, Hartom e Berger escolhem passar, e o CSCO511 escolhe colher pelo contexto das colheitas. O texto de trabalho tem ሐሪፍ, e fica [?]."
+  },
+  {
+    "cap": "32-C",
+    "indice": 6,
+    "unidade": "32:12",
+    "campo": "nota_titulo",
+    "tipo": "[?] reformular",
+    "antigo": "Colheita",
+    "novo": "Colher"
+  },
+  {
+    "cap": "32-C",
+    "indice": 7,
+    "unidade": "32:18",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "O sujeito de pisou não está claro, e a [?] fica.",
+    "novo": "ኬደ: pisar (Leslau kyd I, keda p.301/PDF353 col. a: tread, tread down, trample; kidat, footstep). አሰረ termina em -a, que pode ser o acusativo (objeto: onde [alguém] pisou o rastro) ou o estado construto diante de ውሉደ ፡ ሰብእ (sujeito: onde o rastro dos filhos dos humanos pisou); o CSCO511 dá por literal the footsteps of mankind have trod, e Dillmann verteu calcaverit vestigium filiorum hominis. O aparato (CSCO510 p.178/PDF195) tem ኬዶ, pisou-o, em 38, e ወይከይዱ, e pisarão, em 21. O português deixa a mesma ambiguidade, e a [?] fica."
+  },
+  {
+    "cap": "33-C",
+    "indice": 1,
+    "unidade": "33:15",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "houve vida[?] e perdão",
+    "novo": "houve vida e perdão"
+  },
+  {
+    "cap": "33-C",
+    "indice": 2,
+    "unidade": "33:15",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "ሐዩው: vida[?]; a forma não está no Leslau, que tem ḥəyāw, vivo, e ḥəyəw, são (Leslau ḥaywa p.252/PDF304); o CSCO511 p.222/PDF259 lê was allowed to live. Fica [?] na forma.",
+    "novo": "ሐዩው: vida. A forma não é lema do Leslau, que tem ḥayāw, vivo, e ḥəyəw, são (Leslau ḥaywa p.252/PDF304: live, be alive, be well); a raiz é certa. Em 33:14 o mesmo assunto usa o infinitivo ሐይወ, viver, com as variantes ሐይው (35 42 47 48 63) e ሐይዉ (39 58); aqui seis manuscritos têm ሐዩወ, no acusativo, em par com ስርየተ (CSCO510 p.183-184/PDF200-201, aparato): é provavelmente o mesmo infinitivo, o viver. O CSCO511 p.222/PDF259 lê was allowed to live. Marca [?] retirada na revisão F49; a vocalização exata continua sem verbete."
+  },
+  {
+    "cap": "34-C",
+    "indice": 0,
+    "unidade": "34:5",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "e arrebataram[?] também",
+    "novo": "e arrebataram também"
+  },
+  {
+    "cap": "34-C",
+    "indice": 1,
+    "unidade": "34:5",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "O primeiro português pôs passivo; ajustado ao ativo pela forma, com [?], porque o passivo também se defende.",
+    "novo": "O primeiro português pôs passivo; ajustado ao ativo pela forma. O passivo é a leitura de 21 e 38, que têm ተመሥጡ (tamaśṭa); o impresso tem ተማሠጡ, com ā, na linha 15 (CSCO510 p.186/PDF203, aparato ampliado). Seis manuscritos (9 38 39 42 47 48) têm ከመ no lugar do ወ de ወመራዕዮሙሂ. Marca [?] retirada na revisão F49."
+  },
+  {
+    "cap": "34-C",
+    "indice": 2,
+    "unidade": "34:8",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "ኃምስተ pode ser grafia de cinco ou de quinta.",
+    "novo": "ኃምስተ pode ser grafia de cinco ou de quinta: com ā (ኃ, ampliado na linha 7 do CSCO510 p.187/PDF204), é a grafia exata de quinta (Leslau ḫammasa p.262/PDF314 col. b: ḫāməs, fem. ḫāməst, fifth; ḫamməstu, five). O CSCO511 p.227/PDF264 informa que ኀምስተ, cinco, está em 12 e 44 e o algarismo de cinco em 20 38 39 42 47 48, e que ፍሬ é masculino, o que pediria a forma masculina se fosse quinta parte; por isso segue cinco produtos, admitindo que um quinto dá sentido mais liso. O aparato do CSCO510 registra só a omissão de ኃምስተ ፡ ፍሬ em 58."
+  },
+  {
+    "cap": "35-C",
+    "indice": 0,
+    "unidade": "35:8",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "በጸው: à toa[?]; o Leslau não tem lema ጸው (o mais próximo é ṣew, sal, p.565/PDF617, sem relação); o CSCO511 p.233/PDF270 junta as duas palavras em jokingly spoken idle nonsense. Fica [?].",
+    "novo": "በጸው: à toa[?]. O Leslau não tem lema ጸው nem ፀው: procurei pela raiz com as duas grafias da letra; o mais próximo é ṣew, ḍew, sal (p.565/PDF617 col. b), sem relação, e ṣawwəʿa, chamar (p.566/PDF618 col. a), que seria a raiz da variante ጸውዕ. O aparato (CSCO510 p.192/PDF209, ampliado) tem በጸወ em 12, በጸውዕ em 21 35c 39 48 58 e a terminação -ዓው em 38, e omite a palavra em 44t (?) e 63. O CSCO511 p.233/PDF270 junta as duas palavras em jokingly spoken idle nonsense; no latim, Rönsch leu frustra e Charles nugas. Fica [?]."
+  },
+  {
+    "cap": "35-C",
+    "indice": 2,
+    "unidade": "35:26",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "o Leslau dá para ተሐበየ ficar por fiador, garantir, cuidar de (Leslau taḥabaya p.225/PDF277), sem o sentido de confiar; o CSCO511 p.237/PDF274 lê trust me.",
+    "novo": "o Leslau dá para ተሐበየ have charge of, take care of, become surety, pledge oneself, stand as guarantor, vouch for (Leslau taḥabaya p.225/PDF277 col. a), sem o sentido de confiar; com o objeto -ኒ, o literal é sê fiadora de mim, responde por mim. O CSCO511 p.237/PDF274 lê trust me, sem nota. O aparato (CSCO510 p.196/PDF213, ampliado) tem ከመ ፡ ትትሐበይኒ, subjuntivo depois de ከመ, em 21 44, e ተሀብይኒ em 63."
+  },
+  {
+    "cap": "33-S",
+    "indice": 0,
+    "unidade": "33:16",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "a ordenança, o julgamento e a lei",
+    "novo": "a ordenança e o julgamento e a lei"
+  }
+]

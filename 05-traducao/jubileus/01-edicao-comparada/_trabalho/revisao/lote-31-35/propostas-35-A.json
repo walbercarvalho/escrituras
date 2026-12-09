@@ -1,0 +1,112 @@
+[
+  {
+    "unidade": "35:1",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "a respeito do seu pai e do seu irmão",
+    "novo": "a respeito do seu pai e a respeito do seu irmão",
+    "motivo": "O ge’ez repete a preposição: በእንተ ፡ አቡሁ ፡ ወበእንተ ፡ እኁሁ. O português tem uma só e a segunda caiu (L083, preposição repetida continua repetida).",
+    "evidencia": "ወአዘዘቶ ፡ በእንተ ፡ አቡሁ ፡ ወበእንተ ፡ እኁሁ; CSCO510 p.190/PDF207 linha 11 (imagem aberta); analise 35:1",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "35:7",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "e ela estava sentada",
+    "novo": "e ela, porém, estava sentada",
+    "motivo": "ወይእቲሰ: o ge’ez traz a partícula -ሰ (porém), que o português não tem. O glossário fixa -ሰ como porém, e 14:21 verte ወይእቲሰ do mesmo modo (e ela, porém, não dava à luz).",
+    "evidencia": "ወይእቲሰ ፡ ትነብር; CSCO510 p.191/PDF208 linha 12 (imagem aberta; aparato 35:7 só registra ወ e -ሰ ausentes em poucos mss.); GLOSSARIO.md, seção dos lotes 16-20 e 21-25, -ሰ: porém; 14:21",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "35:12",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "não nos deixou faltar coisa alguma",
+    "novo": "não nos deixou faltar, e coisa alguma",
+    "motivo": "ወኢምንተኒ tem o seu ወ (F51) e ele não aparece no português. A tradução de 35:7 já vertia ወምንተኒ por e nenhuma, com o e. Só o ms. 21 omite a palavra (aparato). Fórmula literal; se Walber achar dura, a alternativa é registrar como exceção explicada em nota.",
+    "evidencia": "ኢያኅፀፀ ፡ ለነ ፡ ወኢምንተኒ; CSCO510 p.193/PDF210 linhas 3-4 (imagem aberta); aparato 35:12 (ወኢምንተ ኒ] om. 21); 35:7 ወምንተኒ ፡ ሕማም → e nenhuma doença",
+    "confianca": "baixa"
+  },
+  {
+    "unidade": "35:12",
+    "frente": "A",
+    "tipo": "forma verbal",
+    "campo": "portugues",
+    "antigo": "",
+    "novo": "",
+    "motivo": "Achado sem troca. O impresso traz ዘባረከ, perfeito de terceira pessoa (ele abençoou), e o português põe segunda pessoa (por teres abençoado). Quem fala é Rebqa a Yeshaq, e o contexto (ላዕሌከ, contra ti) pede Yeshaq como sujeito; CSCO511 p.234/PDF271 traduz you blessed sem comentar a forma, e o aparato não discute a pessoa (só dá variantes -ከ/-ኩ no verbo e a omissão de ዘ em alguns mss.). Pode ser haplografia de ባረክከ ou construção impessoal. A nota de 35:12 não diz nada sobre isso: sugiro acrescentar uma frase na nota, sem mexer no texto.",
+    "evidencia": "ዘባረከ ፡ ያዕቆብሃ; CSCO510 p.193/PDF210 linha 1 e aparato (ባረከ]-ኩ 9 12 21 38 44 58 63; zoom a 5x, leitura do sinal ከ/ኩ com reserva); CSCO511 p.234/PDF271",
+    "confianca": "baixa"
+  },
+  {
+    "unidade": "35:13",
+    "frente": "A",
+    "tipo": "análise não seguida",
+    "campo": "portugues",
+    "antigo": "",
+    "novo": "",
+    "motivo": "Achado sem troca. A análise marcou እስመ ፡ አብዝኀ ፡ አእክዮ ፡ ምግባሪሁ como literal multiplicou fazer mal as suas obras, e o português põe multiplicou o mal nas suas obras, com o e nas sem colchetes. O CSCO511 p.235/PDF272 verte has done so many bad things. Não proponho troca porque a leitura literal também é incerta (አብዝኀ pode ser advérbio, muito); fica para Walber decidir se a nota deve registrar o literal.",
+    "evidencia": "እስመ ፡ አብዝኀ ፡ አእክዮ ፡ ምግባሪሁ; CSCO510 p.193/PDF210 linha 12 (imagem aberta); analise 35:13; CSCO511 p.235/PDF272",
+    "confianca": "baixa"
+  },
+  {
+    "unidade": "35:14",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "e dos que são extirpados",
+    "novo": "e são dos que são extirpados",
+    "motivo": "O ge’ez repete o pronome-cópula nas duas orações: እለ ፡ ይትሐጐሉ ፡ እሙንቱ ... ወእለ ፡ ይሤረዉ ፡ እሙንቱ. O português tem um só são, para as duas. O CSCO511 p.235/PDF272 (nota a 35:14) registra literalmente they are those who will be destroyed ... they are those who will be uprooted.",
+    "evidencia": "ወእለ ፡ ይሤረዉ ፡ እሙንቱ; CSCO510 p.193/PDF210 linha 16 (imagem aberta); CSCO511 p.235/PDF272 nota 35:14",
+    "confianca": "média"
+  },
+  {
+    "unidade": "35:21",
+    "frente": "A",
+    "tipo": "forma verbal",
+    "campo": "portugues",
+    "antigo": "o que me disseste",
+    "novo": "o que me disseres",
+    "motivo": "ዘትቤልኒ é imperfeito (o que dizes/disseres), e não perfeito. É a mesma forma de 35:19, que o português já verte o que me disseres. O CSCO511 p.236/PDF273 traduz everything that you say to me.",
+    "evidencia": "ዘትቤልኒ; CSCO510 p.195/PDF212 linha 6 (imagem aberta; aparato 35:21 só traz variantes de sufixo); 35:19 ዘትቤልኒ → disseres; CSCO511 p.236/PDF273",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "35:22",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "E a Yaaqob, meu irmão, eu amo",
+    "novo": "E também a Yaaqob, meu irmão, eu amo",
+    "motivo": "ወያዕቆብሃኒ: o -ኒ (também) não aparece no português. O glossário fixa -ኒ como também, e 35:7 verte ወአስናኒሃኒ por e os seus dentes também.",
+    "evidencia": "ወያዕቆብሃኒ ፡ እኅዋየ; CSCO510 p.195/PDF212 linha 8 (imagem aberta; o aparato 35:22 só registra a omissão de -ኒ em 25 35 44); GLOSSARIO.md, -ኒ: também",
+    "confianca": "média"
+  },
+  {
+    "unidade": "35:26",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "nem dos meus filhos",
+    "novo": "e dos meus filhos",
+    "motivo": "O ge’ez tem ወእምነ ፡ ውሉድየ, e dos meus filhos, sem ኢ que justifique nem (diferente de 8:30, onde ወኢ é vertido nem). Pelo critério F51 o ወ pede o e. Se Walber aceitar nem como exceção (ወ depois de negação), recusar.",
+    "evidencia": "ወእምነ ፡ ውሉድየ; CSCO510 p.196/PDF213 linha 8 (imagem aberta); 8:30 ወኢ → nem",
+    "confianca": "baixa"
+  },
+  {
+    "unidade": "35:27",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "filha de três jubileus, uma semana e um ano",
+    "novo": "filha de três jubileus e uma semana e um ano",
+    "motivo": "O ge’ez tem dois ወ: ኢዮቤልዉ ፡ ወሱባዔ ፡ አሐዱ ፡ ወዓመት ፡ አሐዱ. O português tem um e só, e o primeiro caiu (F51). O contador da sessão principal já apontava 8 ወ contra 7 e neste versículo.",
+    "evidencia": "ሠለስቱ ፡ ኢዮቤልዉ ፡ ወሱባዔ ፡ አሐዱ ፡ ወዓመት ፡ አሐዱ; CSCO510 p.196/PDF213 linha 11 (imagem aberta); contar_e.py 35:27",
+    "confianca": "alta"
+  }
+]

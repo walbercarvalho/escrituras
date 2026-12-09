@@ -1,0 +1,46 @@
+[
+ {
+  "unidade": "33:1",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "No início do décimo mês[?] segue a regra do glossário (ሠርቀ ወርኅ, primeira ocorrência do capítulo; N15 pendente).",
+  "evidencia": "አመ ፡ ሠርቁ ፡ ለወርኅ ፡ ዓሥር; GLOSSARIO.md, ሠርቀ ወርኅ; sem página nova",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "33:15",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "houve vida[?] e perdão",
+  "novo": "houve vida e perdão",
+  "motivo": "O sentido viver é certo: ሐዩው é da raiz ḥaywa, e 33:14, no mesmo assunto, tem o infinitivo ሐይወ, viver, com as variantes ሐይው e ሐይዉ, quase a mesma grafia; aqui seis manuscritos têm ሐዩወ, no acusativo, em par com ስርየተ. Vida, vivo ou são dariam o mesmo português. O que fica sem verbete é só a vocalização.",
+  "evidencia": "ሐዩው; CSCO510 p.183/PDF200 linha 15 (ampliada a 7x: ዩ) e aparato p.184/PDF201 ampliado (ሐዩው]ሐዩወ 9 12 21 38 44 48; ይዉ 58); 33:14 ሐይወ]ሐይው 35 42 47 48 63; ሐይዉ 39 58 (CSCO510 p.183/PDF200 aparato); Leslau ḥaywa p.252/PDF304 col. a e b; CSCO511 p.222/PDF259",
+  "confianca": "média"
+ },
+ {
+  "unidade": "33:15",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "ሐዩው: vida[?]; a forma não está no Leslau, que tem ḥəyāw, vivo, e ḥəyəw, são (Leslau ḥaywa p.252/PDF304); o CSCO511 p.222/PDF259 lê was allowed to live. Fica [?] na forma.",
+  "novo": "ሐዩው: vida. A forma não é lema do Leslau, que tem ḥayāw, vivo, e ḥəyəw, são (Leslau ḥaywa p.252/PDF304: live, be alive, be well); a raiz é certa. Em 33:14 o mesmo assunto usa o infinitivo ሐይወ, viver, com as variantes ሐይው (35 42 47 48 63) e ሐይዉ (39 58); aqui seis manuscritos têm ሐዩወ, no acusativo, em par com ስርየተ (CSCO510 p.183-184/PDF200-201, aparato): é provavelmente o mesmo infinitivo, o viver. O CSCO511 p.222/PDF259 lê was allowed to live. Marca [?] retirada na revisão F49; a vocalização exata continua sem verbete.",
+  "motivo": "Nota acompanha o português.",
+  "evidencia": "CSCO510 p.183-184/PDF200-201; Leslau p.252/PDF304; CSCO511 p.222/PDF259",
+  "confianca": "média"
+ },
+ {
+  "unidade": "33:19",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "O Leslau dá para tanāṣara look at one another, be opposite, look at someone with animosity, be in opposition, be likened, sem acautelar-se; com እምኔሆሙ, delas, o sentido de guardar-se é dedução do contexto (o CSCO511 lê be careful about them, sem nota). O aparato só dá ኢ antes do verbo em 20 e -ሆን em 20 25 35 44. Dúvida real.",
+  "evidencia": "ወይትናጸሩ ፡ እምኔሆሙ; CSCO510 p.184/PDF201 linha 13 (ampliada) e aparato (ይትናጸሩ] pr. ኢ 20; እምኔሆሙ]-ሆን 20 25 35 44); Leslau naṣṣara p.406/PDF458 col. a; CSCO511 p.223/PDF260",
+  "confianca": "alta"
+ }
+]

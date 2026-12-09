@@ -27,7 +27,7 @@ E reuniram-se contra eles os sete reis dos Amorewon, para matá-los, escondidos 
 
 ወያዕቆብ ፡ ወሌዊ ፡ ወይሁዳ ፡ ወዮሴፍ ፡ ሀለዉ ፡ ውስተ ፡ ቤት ፡ ኀበ ፡ ይስሐቅ ፡ አቡሆሙ ፡ እስመ ፡ የሐዝኖ ፡ መንፈሱ ፡ ወስእኑ ፡ ኀዲጎቶ ፡ ወብንያም ፡ ውእቱ ፡ ዘይንእስ ፡ ወበእንተዝ ፡ ነበረ ፡ ኀቤሁ ።
 
-E Yaaqob, Lewi, Yehuda e Yosef estavam em casa, junto de Yeshaq, pai deles, pois o seu espírito estava triste por ele, e não puderam deixá-lo; e Benyam, ele [era] o mais novo, e por isso ficou junto dele.
+E Yaaqob, e Lewi, e Yehuda, e Yosef estavam em casa, junto de Yeshaq, pai deles, pois o seu espírito estava triste por ele, e não puderam deixá-lo; e Benyam, ele [era] o mais novo, e por isso ficou junto dele.
 
 [Nota J34-N03](#j34-n03)
 
@@ -43,7 +43,7 @@ E vieram os reis de Tafu, e os reis de Ares, e os reis de Seragan, e os reis de 
 
 ወዜነውዎ ፡ ለያዕቆብ ፡ እንዘ ፡ ይብሉ ፡ ከመ ፡ ናሁ ፡ ነገሥተ ፡ አሞሬዎን ፡ ዐገትዎሙ ፡ ለውሉድከ ፡ ወመራዕዮሙሂ ፡ ተማሠጡ ።
 
-E anunciaram a Yaaqob, dizendo: Eis que os reis dos Amorewon cercaram os teus filhos, e arrebataram[?] também os rebanhos deles.
+E anunciaram a Yaaqob, dizendo: Eis que os reis dos Amorewon cercaram os teus filhos, e arrebataram também os rebanhos deles.
 
 [Nota J34-N05](#j34-n05)
 
@@ -59,7 +59,7 @@ E levantou-se da sua casa, ele e os seus três filhos, e todos os criados do seu
 
 ወቀተሎሙ ፡ በውስተ ፡ ጺኦት ፡ ዘሰቂሞን ፡ ወዴገኑ ፡ እለ ፡ ጐዩ ፡ ወቀተሎሙ ፡ በአፈ ፡ ሰይፍ ። ወቀተሎ ፡ ለአሬስ ፡ ወለታፉ ፡ ወለሰሬጋን ፡ ወለሲሎ ፡ ወለአማኒሰኪር ፡ ወለጋጋአስ ፡
 
-E matou-os na pastagem de Saqimon, e perseguiram os que fugiram, e matou-os pela boca da espada. E matou Ares, Tafu, Saregan, Silo, Amanisakir e Gagaas.
+E matou-os na pastagem de Saqimon, e perseguiram os que fugiram, e matou-os pela boca da espada. E matou Ares, e Tafu, e Saregan, e Silo, e Amanisakir, e Gagaas.
 
 [Nota J34-N07](#j34-n07)
 
@@ -107,7 +107,7 @@ E os filhos de Yaaqob degolaram um bode das cabras, e mancharam a veste de Yosef
 
 ወለሐወ ፡ ኵላ ፡ ይእተ ፡ ሌሊተ ፡ እስመ ፡ ሰርከ ፡ አምጽኡ ፡ ሎቱ ፡ ኪያሁ ፡ ወፈፀነ ፡ በላሐ ፡ ሞቱ ፡ ወይቤ ፡ ከመ ፡ አርዌ ፡ ፀዋግ ፡ በልዖ ፡ ለዮሴፍ ፡ ወላሐዉ ፡ ምስሌሁ ፡ ኵሉ ፡ ሰብአ ፡ ቤቱ ፡ በዛቲ ፡ ዕለት ፡ ወሀለዉ ፡ እንዘ ፡ የሐምሙ ፡ ወይላሕዉ ፡ ምስሌሁ ፡ ኵላ ፡ ይእተ ፡ ዕለተ ።
 
-E lamentou-se toda aquela noite, pois à tarde lha trouxeram; e ficou febril pelo luto da morte dele, e disse: Um animal selvagem cruel devorou Yosef. E lamentaram com ele todas as pessoas da sua casa naquele dia; e estavam sofrendo e lamentando com ele todo aquele dia.
+E lamentou-se toda aquela noite, pois à tarde lha trouxeram; e ficou febril pelo luto da morte dele, e disse: Um animal selvagem cruel devorou Yosef. E lamentaram com ele todas as pessoas da sua casa neste dia; e estavam sofrendo e lamentando com ele todo aquele dia.
 
 [Nota J34-N13](#j34-n13)
 
@@ -187,7 +187,7 @@ CSCO510 p.186-190/PDF203-207, 34:1. ጺኦተ: pastagem (Leslau ḍiʾot, ṣiʾ
 
 ### J34-N02: Escondidos debaixo das árvores; tomar como presa
 
-CSCO510 p.186-190/PDF203-207, 34:2. ተኀቢኦሙ ፡ ታሕተ ፡ ኦም: escondidos debaixo das árvores; ኦም, árvore, bosque (Leslau ʿom p.62/PDF114: tree, grove, forest; a grafia com ኦ é a do tigrínia). O latim diz que esperaram no bosque, e Charles supôs que o ge’ez viesse de tendo-se sentado; o CSCO511 p.225/PDF262 acha plausível, mas nenhum manuscrito a traz. ይማህርኩ: tomar como presa (Leslau māhraka p.334/PDF386: take as booty, plunder); o primeiro português pôs capturar, ajustado. Vários manuscritos acrescentam e as mulheres deles. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.186-190/PDF203-207, 34:2. ሰብዐቲሆሙ ፡ ነገሥተ: os sete reis; literal, os sete deles, reis; o sufixo vai com o numeral, como em ሠለስቲሆሙ ፡ ውሉዱ, os seus três filhos (34:6 e 8:11). ተኀቢኦሙ ፡ ታሕተ ፡ ኦም: escondidos debaixo das árvores; ኦም, árvore, bosque (Leslau ʿom p.62/PDF114: tree, grove, forest; a grafia com ኦ é a do tigrínia). O latim diz que esperaram no bosque, e Charles supôs que o ge’ez viesse de tendo-se sentado; o CSCO511 p.225/PDF262 acha plausível, mas nenhum manuscrito a traz. ይማህርኩ: tomar como presa (Leslau māhraka p.334/PDF386: take as booty, plunder); o primeiro português pôs capturar, ajustado. Vários manuscritos acrescentam e as mulheres deles. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j34-n03"></a>
 
@@ -205,7 +205,7 @@ CSCO510 p.186-190/PDF203-207, 34:4. ነገሥተ: os reis, plural do texto nos q
 
 ### J34-N05: Os reis; cercaram; arrebataram
 
-CSCO510 p.186-190/PDF203-207, 34:5. ነገሥተ: os reis, forma do impresso (a transcrição tinha ነገሥቶ). ዐገትዎሙ: cercaram (Leslau ʿagata p.59/PDF111: surround, besiege). ዜነወ: anunciar (p.641/PDF693). ተማሠጡ: a forma com ā é a do verbo recíproco, arrebatar juntos (Leslau tamāśaṭa p.369/PDF421: seize violently, plunder together); o passivo, foram arrebatados, é outra forma do mesmo verbo (tamaśṭa). O CSCO511 p.226/PDF263 lê ativo, tendo os reis por sujeito e os rebanhos por objeto anteposto. O primeiro português pôs passivo; ajustado ao ativo pela forma, com [?], porque o passivo também se defende. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ነገሥቶ, impresso ነገሥተ; CSCO510 p.186/PDF203, linha 14, ampliação a 8x; lema do aparato ነገሥተ (ነገሥት 39). Última letra ተ, de primeira ordem, igual à de ነገሥተ nas linhas 9 e 10: os reis.
+CSCO510 p.186-190/PDF203-207, 34:5. ነገሥተ: os reis, forma do impresso (a transcrição tinha ነገሥቶ). ዐገትዎሙ: cercaram (Leslau ʿagata p.59/PDF111: surround, besiege). ዜነወ: anunciar (p.641/PDF693). ተማሠጡ: a forma com ā é a do verbo recíproco, arrebatar juntos (Leslau tamāśaṭa p.369/PDF421: seize violently, plunder together); o passivo, foram arrebatados, é outra forma do mesmo verbo (tamaśṭa). O CSCO511 p.226/PDF263 lê ativo, tendo os reis por sujeito e os rebanhos por objeto anteposto. O primeiro português pôs passivo; ajustado ao ativo pela forma. O passivo é a leitura de 21 e 38, que têm ተመሥጡ (tamaśṭa); o impresso tem ተማሠጡ, com ā, na linha 15 (CSCO510 p.186/PDF203, aparato ampliado). Seis manuscritos (9 38 39 42 47 48) têm ከመ no lugar do ወ de ወመራዕዮሙሂ. Marca [?] retirada na revisão F49. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ነገሥቶ, impresso ነገሥተ; CSCO510 p.186/PDF203, linha 14, ampliação a 8x; lema do aparato ነገሥተ (ነገሥት 39). Última letra ተ, de primeira ordem, igual à de ነገሥተ nas linhas 9 e 10: os reis.
 
 <a id="j34-n06"></a>
 
@@ -223,7 +223,7 @@ CSCO510 p.186-190/PDF203-207, 34:7. ጺኦት: pastagem, como 34:1. ዴገኑ: p
 
 ### J34-N08: Prevaleceu; tributo; cinco frutos; Robel e Tamnatares
 
-CSCO510 p.186-190/PDF203-207, 34:8. ዐብየ ፡ ላዕሌሆሙ: prevaleceu sobre eles (Leslau ʿabya p.55/PDF107: be great, prevail). ጸባሕት: tributo (Leslau ṣabbāḥt p.545/PDF597: taxes, tribute), raiz distinta da manhã. ኃምስተ ፡ ፍሬ: cinco frutos[?]; Littmann, Goldmann e Hartom leem um quinto; Charles, Berger e o CSCO511 p.227/PDF264 leem cinco produtos; ኃምስተ pode ser grafia de cinco ou de quinta. O primeiro português pôs cinco [partes], que não corresponde a nenhuma das leituras; ajustado à palavra do texto, com [?]. ሮቤል: Robel, aqui uma cidade (Arbela, segundo o CSCO511); ተምናታሬስ: Tamnatares (Timnat-Heres, Jz 2:9), nome novo. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.186-190/PDF203-207, 34:8. ዐብየ ፡ ላዕሌሆሙ: prevaleceu sobre eles (Leslau ʿabya p.55/PDF107: be great, prevail). ጸባሕት: tributo (Leslau ṣabbāḥt p.545/PDF597: taxes, tribute), raiz distinta da manhã. ኃምስተ ፡ ፍሬ: cinco frutos[?]; Littmann, Goldmann e Hartom leem um quinto; Charles, Berger e o CSCO511 p.227/PDF264 leem cinco produtos; ኃምስተ pode ser grafia de cinco ou de quinta: com ā (ኃ, ampliado na linha 7 do CSCO510 p.187/PDF204), é a grafia exata de quinta (Leslau ḫammasa p.262/PDF314 col. b: ḫāməs, fem. ḫāməst, fifth; ḫamməstu, five). O CSCO511 p.227/PDF264 informa que ኀምስተ, cinco, está em 12 e 44 e o algarismo de cinco em 20 38 39 42 47 48, e que ፍሬ é masculino, o que pediria a forma masculina se fosse quinta parte; por isso segue cinco produtos, admitindo que um quinto dá sentido mais liso. O aparato do CSCO510 registra só a omissão de ኃምስተ ፡ ፍሬ em 58. O primeiro português pôs cinco [partes], que não corresponde a nenhuma das leituras; ajustado à palavra do texto, com [?]. ሮቤል: Robel, aqui uma cidade (Arbela, segundo o CSCO511); ተምናታሬስ: Tamnatares (Timnat-Heres, Jz 2:9), nome novo. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j34-n09"></a>
 
@@ -253,7 +253,7 @@ CSCO510 p.186-190/PDF203-207, 34:12. ዘብሑ: degolaram (Leslau zabḥa p.631/
 
 ### J34-N13: Noite; febril; fera cruel
 
-CSCO510 p.186-190/PDF203-207, 34:13. ሌሊተ: noite; muitos manuscritos têm dia, e o CSCO511 p.228/PDF265 mantém noite e à tarde. ወፈፀነ: e ficou febril (Leslau faḍana, faṣana p.156/PDF208: be feverish, shiver), com as duas grafias no mesmo verbete; o primeiro português pôs consumiu-se[?], corrigido. ላሐ: luto (Leslau lāḥ p.312/PDF364). አርዌ ፡ ፀዋግ: animal selvagem cruel (Leslau ʾarwe p.40/PDF92); o CSCO511 não traduz cruel. የሐምሙ: sofrendo (Leslau ḥamma p.233/PDF285: be in pain, be afflicted). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.186-190/PDF203-207, 34:13. ሌሊተ: noite; muitos manuscritos têm dia, e o CSCO511 p.228/PDF265 mantém noite e à tarde. ወፈፀነ: e ficou febril (Leslau faḍana, faṣana p.156/PDF208: be feverish, shiver), com as duas grafias no mesmo verbete; o primeiro português pôs consumiu-se[?], corrigido. ላሐ: luto (Leslau lāḥ p.312/PDF364). በዛቲ ፡ ዕለት: neste dia (ዛቲ, este); o CSCO511 p.228/PDF265 lê that day, como a ይእተ ፡ ዕለተ do fim do versículo. አርዌ ፡ ፀዋግ: animal selvagem cruel (Leslau ʾarwe p.40/PDF92); o CSCO511 não traduz cruel. የሐምሙ: sofrendo (Leslau ḥamma p.233/PDF285: be in pain, be afflicted). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j34-n14"></a>
 
@@ -277,7 +277,7 @@ CSCO510 p.186-190/PDF203-207, 34:16. አንጸረ: defronte de (Leslau ʾanṣā
 
 ### J34-N17: Não sacudiu [o luto]; desça eu
 
-CSCO510 p.186-190/PDF203-207, 34:17. ወኢነገፈ: e não sacudiu [o luto]; ነገፈ é sacudir, e ነገፈ ፡ ላሐ, sacudir o luto, é consolar-se (Leslau nagafa p.391/PDF443); aqui a palavra luto está subentendida, e alguns manuscritos a acrescentam (CSCO511 p.229/PDF266: was not comforted). O primeiro português pôs não cessou[?], corrigido. እረድ: desça eu, subjuntivo de ወረደ; o primeiro português pôs descerei, futuro, corrigido (CSCO511: may I go down). በእንተ ፡ ወልድየ: por causa do meu filho. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.186-190/PDF203-207, 34:17. ወኢነገፈ: e não sacudiu [o luto]; ነገፈ é sacudir, e ነገፈ ፡ ላሐ, sacudir o luto, é consolar-se (Leslau nagafa p.391/PDF443); aqui a palavra luto está subentendida, e alguns manuscritos a acrescentam (CSCO511 p.229/PDF266: was not comforted). O primeiro português pôs não cessou[?], corrigido. እረድ: desça eu, subjuntivo de ወረደ; o primeiro português pôs descerei, futuro, corrigido (CSCO511: may I go down). ድኅሬሁ ፡ ለዮሴፍ: por Yosef; literal, atrás dele, de Yosef (o sufixo -ሁ e ለዮሴፍ dizem a mesma pessoa; o CSCO511 p.229/PDF266 lê mourning Joseph). በእንተ ፡ ወልድየ: por causa do meu filho. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j34-n18"></a>
 

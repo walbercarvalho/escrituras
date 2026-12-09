@@ -1,0 +1,758 @@
+[
+  {
+    "cap": "26-A",
+    "indice": 0,
+    "unidade": "26:2",
+    "campo": "portugues",
+    "tipo": "colchetes",
+    "antigo": "traze-ma",
+    "novo": "traze-me"
+  },
+  {
+    "cap": "26-A",
+    "indice": 1,
+    "unidade": "26:3",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "E Rebqa ouvia",
+    "novo": "E Rebqa, porém, ouvia"
+  },
+  {
+    "cap": "26-A",
+    "indice": 2,
+    "unidade": "26:12",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "E deu o cozido",
+    "novo": "E deu-lhe o cozido"
+  },
+  {
+    "cap": "26-A",
+    "indice": 3,
+    "unidade": "26:16",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "ou se não é [ele]",
+    "novo": "e se não é [ele]"
+  },
+  {
+    "cap": "26-A",
+    "indice": 4,
+    "unidade": "26:16",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "ወእመ ፡ ኢኮነሁ: ou se não é [ele],",
+    "novo": "ወእመ ፡ ኢኮነሁ: e se não é [ele],"
+  },
+  {
+    "cap": "26-A",
+    "indice": 5,
+    "unidade": "26:20",
+    "campo": "portugues",
+    "tipo": "colchetes",
+    "antigo": "aproximou-lho",
+    "novo": "aproximou[-o] a ele"
+  },
+  {
+    "cap": "26-A",
+    "indice": 6,
+    "unidade": "26:20",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "aproximou-lho.",
+    "novo": "aproximou[-o] a ele."
+  },
+  {
+    "cap": "26-A",
+    "indice": 7,
+    "unidade": "26:22",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "ጼና: cheiro. ገዳም: campo;",
+    "novo": "ጼና: cheiro. ናሁ ፡ ጼና ፡ ወልድየ: eis o cheiro do meu filho; a análise registrou também a leitura eis, o cheiro, meu filho, que o português não segue. ገዳም: campo;"
+  },
+  {
+    "cap": "26-A",
+    "indice": 8,
+    "unidade": "26:25",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e Esaw, seu irmão,",
+    "novo": "e Esaw, porém, seu irmão,"
+  },
+  {
+    "cap": "26-A",
+    "indice": 10,
+    "unidade": "26:31",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "de trigo, de vinho e de óleo",
+    "novo": "de trigo e de vinho e de óleo"
+  },
+  {
+    "cap": "26-A",
+    "indice": 11,
+    "unidade": "26:31",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "a LXX e o latim leram se.",
+    "novo": "a LXX e o latim leram se. ሤምክዎ ፡ ለከ: o constituí senhor sobre ti; o literal é para ti, com ለ, e o CSCO511 p.169/PDF206 verte as your lord."
+  },
+  {
+    "cap": "26-A",
+    "indice": 13,
+    "unidade": "26:34",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "[ele] arrancará",
+    "novo": "[ele] extirpará"
+  },
+  {
+    "cap": "26-A",
+    "indice": 14,
+    "unidade": "26:34",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "arrancará a tua descendência",
+    "novo": "extirpará a tua descendência"
+  },
+  {
+    "cap": "26-A",
+    "indice": 15,
+    "unidade": "26:34",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "será arrancada",
+    "novo": "será extirpada"
+  },
+  {
+    "cap": "26-A",
+    "indice": 16,
+    "unidade": "26:7",
+    "campo": "nota",
+    "tipo": "análise não seguida",
+    "antigo": "ይለቡ: reconheça, perceba",
+    "novo": "ይለቡ: reconheça, perceba. O ኢ de ከመ ፡ ኢይለቡ não se traduz: depois de verbo de temor (እፈርህ) o português já traz o sentido negativo no que (temo que reconheça); o ወኢይፍቅድ seguinte vai pelo mesmo caminho: e queira"
+  },
+  {
+    "cap": "27-A",
+    "indice": 0,
+    "unidade": "27:6",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "mas se ele me enviar, então irei",
+    "novo": "e se ele me enviar, só então irei"
+  },
+  {
+    "cap": "27-A",
+    "indice": 1,
+    "unidade": "27:6",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "e se eu o deixar",
+    "novo": "e se eu o abandonar"
+  },
+  {
+    "cap": "27-A",
+    "indice": 2,
+    "unidade": "27:6",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "porque o deixo e vou",
+    "novo": "porque o abandono e vou"
+  },
+  {
+    "cap": "27-A",
+    "indice": 3,
+    "unidade": "27:6",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "o sentido pede se eu o deixar",
+    "novo": "o sentido pede se eu o abandonar (ኀደገ com pessoa por objeto, regra do glossário)"
+  },
+  {
+    "cap": "27-A",
+    "indice": 4,
+    "unidade": "27:8",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "para que mais eu viveria",
+    "novo": "para que, para mim, mais eu viveria"
+  },
+  {
+    "cap": "27-A",
+    "indice": 5,
+    "unidade": "27:11",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "te abençoe, e te faça crescer",
+    "novo": "te abençoe, [te] faça crescer"
+  },
+  {
+    "cap": "27-A",
+    "indice": 6,
+    "unidade": "27:11",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "ያልህቀ: te faça crescer, sem o sufixo de objeto;",
+    "novo": "ያልህቀ: te faça crescer, sem o sufixo de objeto e sem ወ antes dele no texto-base (os mss. 20 21 35 38 39 42 47 48 58 63 acrescentam ወ, CSCO510 p.150/PDF167, aparato de 27:11);"
+  },
+  {
+    "cap": "27-A",
+    "indice": 7,
+    "unidade": "27:13",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Maspetomya, que o espírito de Rebqa",
+    "novo": "Maspetomya, e o espírito de Rebqa"
+  },
+  {
+    "cap": "27-A",
+    "indice": 8,
+    "unidade": "27:15",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "não o deixará todos os seus dias",
+    "novo": "não o abandonará todos os seus dias"
+  },
+  {
+    "cap": "27-A",
+    "indice": 9,
+    "unidade": "27:21",
+    "campo": "portugues",
+    "tipo": "análise não seguida",
+    "antigo": "estava de pé sobre ela",
+    "novo": "estava de pé nela"
+  },
+  {
+    "cap": "27-A",
+    "indice": 10,
+    "unidade": "27:21",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "ቆሙ: de pé, com o hebraico; o latim tem reclinado",
+    "novo": "ይቀውም: de pé, com o hebraico; ውስቴታ: nela, literal (o CSCO511 p.175/PDF212 traduz on it); o latim tem reclinado"
+  },
+  {
+    "cap": "27-A",
+    "indice": 11,
+    "unidade": "27:23",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "para o mar, o oriente, o norte e o sul",
+    "novo": "para o mar e o oriente e o norte e o sul"
+  },
+  {
+    "cap": "27-A",
+    "indice": 12,
+    "unidade": "27:26",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "mas antes o nome da região [era] Luza",
+    "novo": "e antes, porém, contudo, o nome da região [era] Luza"
+  },
+  {
+    "cap": "27-A",
+    "indice": 13,
+    "unidade": "27:27",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "também esta pedra",
+    "novo": "e também esta pedra"
+  },
+  {
+    "cap": "27-A",
+    "indice": 14,
+    "unidade": "27:24",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "não te deixarei até que",
+    "novo": "não te abandonarei até que"
+  },
+  {
+    "cap": "28-A",
+    "indice": 0,
+    "unidade": "28:3",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e Yaaqob não soube",
+    "novo": "e Yaaqob, porém, não soube"
+  },
+  {
+    "cap": "28-A",
+    "indice": 1,
+    "unidade": "28:4",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e eis que ela [era] Leya",
+    "novo": "e eis que ela, porém, [era] Leya"
+  },
+  {
+    "cap": "28-A",
+    "indice": 2,
+    "unidade": "28:9",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "banquete de Leya, Laba deu Rahel",
+    "novo": "banquete de Leya, e Laba deu Rahel"
+  },
+  {
+    "cap": "28-A",
+    "indice": 3,
+    "unidade": "28:12",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Mas a madre de Rahel",
+    "novo": "E a madre de Rahel, porém,"
+  },
+  {
+    "cap": "28-A",
+    "indice": 4,
+    "unidade": "28:12",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e Rahel era amada",
+    "novo": "e Rahel, porém, era amada"
+  },
+  {
+    "cap": "28-A",
+    "indice": 5,
+    "unidade": "28:17",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Robel, Semon, Lewi e Yehuda",
+    "novo": "Robel e Semon e Lewi e Yehuda"
+  },
+  {
+    "cap": "28-A",
+    "indice": 6,
+    "unidade": "28:17",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": ", disse-lhe: Entra",
+    "novo": ", e disse-lhe: Entra"
+  },
+  {
+    "cap": "28-A",
+    "indice": 7,
+    "unidade": "28:29",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "bois, ovelhas, jumentos, camelos, meninos e meninas",
+    "novo": "bois e ovelhas e jumentos e camelos e meninos e meninas"
+  },
+  {
+    "cap": "30-A",
+    "indice": 0,
+    "unidade": "30:2",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e ela [era] pequena",
+    "novo": "e ela, porém, [era] pequena"
+  },
+  {
+    "cap": "30-A",
+    "indice": 1,
+    "unidade": "30:14",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "ou se há quem deu",
+    "novo": "e se há quem deu"
+  },
+  {
+    "cap": "30-A",
+    "indice": 2,
+    "unidade": "30:15",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "julgamento, flagelo e maldição virá",
+    "novo": "julgamento e flagelo e maldição virá"
+  },
+  {
+    "cap": "30-A",
+    "indice": 3,
+    "unidade": "30:16",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "fruto, sacrifício, oferta queimada e gordura",
+    "novo": "fruto e sacrifício e oferta queimada e gordura"
+  },
+  {
+    "cap": "30-A",
+    "indice": 4,
+    "unidade": "30:18",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "para fazer justiça, julgamento e vingança",
+    "novo": "para fazer justiça e julgamento e vingança"
+  },
+  {
+    "cap": "30-A",
+    "indice": 5,
+    "unidade": "30:23",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "fizeram justiça, retidão e vingança",
+    "novo": "fizeram justiça e retidão e vingança"
+  },
+  {
+    "cap": "30-A",
+    "indice": 6,
+    "unidade": "30:24",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "as suas ovelhas, os seus bois e os seus jumentos",
+    "novo": "as suas ovelhas e os seus bois e os seus jumentos"
+  },
+  {
+    "cap": "29-A",
+    "indice": 0,
+    "unidade": "29:1",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Yosef, que Laba foi",
+    "novo": "Yosef, e Laba foi"
+  },
+  {
+    "cap": "29-A",
+    "indice": 1,
+    "unidade": "29:6",
+    "campo": "portugues",
+    "tipo": "colchetes",
+    "antigo": "contou[-o] a Yaaqob",
+    "novo": "contou a Yaaqob"
+  },
+  {
+    "cap": "29-A",
+    "indice": 2,
+    "unidade": "29:7",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "a Laba naquele dia",
+    "novo": "a Laba neste dia"
+  },
+  {
+    "cap": "29-A",
+    "indice": 3,
+    "unidade": "29:9",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "E antes chamavam",
+    "novo": "E antes, porém, chamavam"
+  },
+  {
+    "cap": "29-A",
+    "indice": 4,
+    "unidade": "29:10",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Qaranaem, Astaros, Adrao, Misur e Bewon",
+    "novo": "Qaranaem e Astaros e Adrao e Misur e Bewon"
+  },
+  {
+    "cap": "29-A",
+    "indice": 5,
+    "unidade": "29:13",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "e nesse dia Esaw",
+    "novo": "e neste dia Esaw"
+  },
+  {
+    "cap": "29-A",
+    "indice": 6,
+    "unidade": "29:13",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e Yaaqob habitou em cabanas",
+    "novo": "e Yaaqob, porém, habitou em cabanas"
+  },
+  {
+    "cap": "29-A",
+    "indice": 7,
+    "unidade": "29:14",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "neste jubileu,",
+    "novo": "neste jubileu, porém,"
+  },
+  {
+    "cap": "29-A",
+    "indice": 8,
+    "unidade": "29:15",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "alimento, carne",
+    "novo": "alimento e carne"
+  },
+  {
+    "cap": "29-A",
+    "indice": 9,
+    "unidade": "29:15",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "bebida, leite",
+    "novo": "bebida e leite"
+  },
+  {
+    "cap": "29-A",
+    "indice": 10,
+    "unidade": "29:16",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "dos meses, entre a lavra",
+    "novo": "dos meses, e entre a lavra"
+  },
+  {
+    "cap": "29-A",
+    "indice": 11,
+    "unidade": "29:16",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "a ceifa, entre a estação",
+    "novo": "a ceifa, e entre a estação"
+  },
+  {
+    "cap": "29-A",
+    "indice": 12,
+    "unidade": "29:18",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "e deixou Yeshaq, seu pai",
+    "novo": "e abandonou Yeshaq, seu pai"
+  },
+  {
+    "cap": "26-C",
+    "indice": 0,
+    "unidade": "26:8",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "como quem escarnece[?]",
+    "novo": "como quem faz o mal"
+  },
+  {
+    "cap": "26-C",
+    "indice": 1,
+    "unidade": "26:8",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "A grafia não decide; o português escolhe escarnece, que cabe em Gn 27:12, com [?].",
+    "novo": "O impresso tem አ breve, sem o traço do ኣ (CSCO510 p.144/PDF161, linha 10, ampliada), e no aparato 9 tem አስተአኪ e 63 አስተአከየኒ, também com አ: é a grafia de ʾastaʾakaya; a de ʾastaʾākaya pediria ኣ. O sentido fazer o mal casa com a oração seguinte, farei obra que ele não me ordenou, e com 25:9, não farei mal (ወኢየአኪ), da mesma raiz. O português fica como quem faz o mal; a marca, posta quando o português dava escarnece, foi retirada na revisão F49."
+  },
+  {
+    "cap": "26-C",
+    "indice": 2,
+    "unidade": "26:15",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "Berger seguiu o ms. 17, ajudou-me.",
+    "novo": "Berger seguiu o ms. 17, ajudou-me. No aparato (CSCO510 p.145/PDF162), o verbo varia: 12 21 44 63 têm ረድአኒ, ajudou-me; 17 አርድአኒ; 38 አርአየኒ, mostrou-me; 9 outra forma do mesmo grupo; e 44 acrescenta አምጻእኩ, trouxe, depois de ቅድሜየ. A dúvida continua na construção do ዘ, relativo ou introdução do discurso."
+  },
+  {
+    "cap": "26-C",
+    "indice": 3,
+    "unidade": "26:22",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "a fragrância[?] das",
+    "novo": "a fragrância das"
+  },
+  {
+    "cap": "26-C",
+    "indice": 4,
+    "unidade": "26:22",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "ዐዛ: fragrância[?]. O Leslau não tem entrada ʿazā: na seção ʿ, depois de ʿəyiyən vem ʿazzaba (imagem aberta). A forma mais próxima é maʿazā, aroma, sob məʿza (p.328/PDF380).",
+    "novo": "ዐዛ: fragrância. O Leslau não tem entrada ʿazā: na seção ʿ, depois de ʿəyiyən vem ʿazzaba (imagem aberta). O lema do aparato desta palavra é መዐዛ ፡ አልባሲሁ, e o ms. 58 lê አልባሲሁ ፡ ምዑዘ (CSCO510 p.146/PDF163, aparato de 26:22, ampliado): as duas formas são da raiz mʿz, maʿazā, scent, sweet odor, perfume, fragrance, e məʿuz, fragrant (Leslau məʿza p.328/PDF380). A linha do texto impresso tem ወዐዛ, sem o መ do lema; a diferença fica registrada, sem troca da forma recebida (F37). Marca retirada na revisão F49."
+  },
+  {
+    "cap": "26-C",
+    "indice": 6,
+    "unidade": "26:33",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "morada ou sustento, as duas cabem em Gn 27:39.",
+    "novo": "morada ou sustento, as duas cabem em Gn 27:39. No aparato (CSCO510 p.148/PDF165), 12 21 têm ንብረተከ, e 39 47 (texto) 58 63 têm በረከትከ, a tua bênção, como 47 corrigido, ንበረከትከ."
+  },
+  {
+    "cap": "26-C",
+    "indice": 7,
+    "unidade": "26:34",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "inteiramente para a morte[?]",
+    "novo": "inteiramente para a morte"
+  },
+  {
+    "cap": "26-C",
+    "indice": 8,
+    "unidade": "26:34",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "O primeiro português tinha a leitura adjetiva; ajustado, com [?] mantida.",
+    "novo": "O primeiro português tinha a leitura adjetiva; ajustado. O Leslau dá kʷəllo como advérbio, altogether, completely (p.281/PDF333). No aparato (CSCO510 p.148/PDF165), o ms. 58 põe ኵሎ antes de አበሳ e tem ዘ no lugar de ኵሎ: para ler o adjetivo foi preciso mudar a ordem. Marca retirada na revisão F49."
+  },
+  {
+    "cap": "27-C",
+    "indice": 0,
+    "unidade": "27:6",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "[?], [isso]",
+    "novo": ", [isso]"
+  },
+  {
+    "cap": "27-C",
+    "indice": 1,
+    "unidade": "27:6",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "ኀደግዎ: forma do impresso, sem o -ኩ- da 1ª pessoa;",
+    "novo": "ኀደግዎ: forma do impresso (CSCO510 p.149/PDF166, linha 12), sem o -ኩ- escrito; é 1ª pessoa: o k da terminação -ku se assimila ao g da raiz e não se escreve (Dillmann, Ethiopic Grammar, §54, p.103/PDF140, e §102, p.206/PDF243), como ኢኀደግዎሙ em 1:5; a mesma grafia serviria à 3ª do plural, mas a frase decide pela 1ª, com አኀድጎ logo depois;"
+  },
+  {
+    "cap": "27-C",
+    "indice": 2,
+    "unidade": "27:6",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "e o inglês dá 1ª pessoa sem nota; a dúvida da pessoa continua [?].",
+    "novo": "e o inglês dá 1ª pessoa sem nota. Marca retirada na revisão F49."
+  },
+  {
+    "cap": "27-C",
+    "indice": 3,
+    "unidade": "27:11",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "crescer[?]",
+    "novo": "crescer"
+  },
+  {
+    "cap": "27-C",
+    "indice": 4,
+    "unidade": "27:11",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "o impresso não separa ሀ de ህ na sílaba; a forma recebida fica, com [?] (F37).",
+    "novo": "o verbo é ʾalhaqa, ʾalhəqa, bring up, rear, make grow (Leslau ləhqa p.309/PDF361), e o verbete tem as duas grafias do causativo; por isso a terceira letra do impresso, que não separa ሀ de ህ com segurança (CSCO510 p.150/PDF167, linha 9, e lema do aparato, ampliados), não muda o sentido, e a forma recebida fica (F37). Sem sufixo escrito, o te do português vai entre colchetes, pelo paralelo com ይባርከ e ያብዝኅከ. No aparato, 9 tem ያልህቅ, 21 ያልህቃ, e 58 troca a ordem com ያብዝኅከ e escreve ያልሕቅ; o CSCO511 p.172/PDF209 traduz may he make you increase, sem nota. Marca retirada na revisão F49."
+  },
+  {
+    "cap": "28-C",
+    "indice": 0,
+    "unidade": "28:3",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "[por] criada[?];",
+    "novo": "[por] criada;"
+  },
+  {
+    "cap": "28-C",
+    "indice": 1,
+    "unidade": "28:3",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "O Leslau não imprime ለአኪት nem ላእኪት; dá lāʾk, feminino lāʾəkt, servant (p.303/PDF355). O primeiro português pôs para serviço; ficou [por] criada, o sentido de 28:9, com a forma recebida mantida e [?] (F37).",
+    "novo": "O Leslau dá lāʾk, feminino lāʾəkt, messenger, servant, attendant, e logo abaixo laʾāki, lāʾki, same (p.303/PDF355, col. b): ለአኪተ é o feminino de laʾāki. No aparato (CSCO510 p.154/PDF171), 9 58 63 têm ላእኪት, 12 39 48 ላእኪተ, 21 ልእክተ e 38 44 ተለአኪተ, de talaʾāki, servant (mesma página do Leslau): todas dizem serva. O primeiro português pôs para serviço; ficou [por] criada, o sentido de 28:9, com a forma recebida mantida (F37). Marca retirada na revisão F49."
+  },
+  {
+    "cap": "28-C",
+    "indice": 2,
+    "unidade": "28:3",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "que ela [era] Rahel[?].",
+    "novo": "que ela [era] Rahel."
+  },
+  {
+    "cap": "28-C",
+    "indice": 3,
+    "unidade": "28:3",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "ዘራሔል: literal a de Rahel; o ዘ não tem explicação segura, e o português dá Rahel, com [?]; CSCO511 p.178/PDF215: Jacob thought she was Rachel.",
+    "novo": "ዘራሔል: o ዘ é a conjunção que, depois de አምሰላ, supôs (Leslau za p.629/PDF681: the element za- is also used as a conjunction 'that'); o literal a de Rahel, com ዘ de genitivo, não fecha a frase. No aparato (CSCO510 p.154/PDF171), 44 47 58 omitem o ዘ, 12 omite ያዕቆብ ፡ ዘ, e 44 inverte ራሔል ፡ ይእቲ. CSCO511 p.178/PDF215: Jacob thought she was Rachel. Marca retirada na revisão F49."
+  },
+  {
+    "cap": "28-C",
+    "indice": 5,
+    "unidade": "28:16",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "abandonei[?]?",
+    "novo": "abandonei?"
+  },
+  {
+    "cap": "28-C",
+    "indice": 6,
+    "unidade": "28:16",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "ኀደጉኪ: forma do impresso sem o -ኩ- da 1ª pessoa; o latim aut dereliqui e o inglês dão 1ª pessoa; a forma continua [?].",
+    "novo": "ኀደጉኪ: forma do impresso (CSCO510 p.156/PDF173, linhas 13-14), sem o -ኩ- escrito; é 1ª pessoa: o k da terminação se assimila ao g da raiz e não se escreve (Dillmann, Ethiopic Grammar, §54, p.103/PDF140, e §102, p.206/PDF243), como ኀደግዎ em 27:6. A grafia serviria também à 3ª do plural, mas o አነሁ, acaso eu, que abre a pergunta, decide pela 1ª; o latim aut dereliqui e o inglês dão 1ª pessoa. No aparato, 58 63 têm a forma com አ inicial. Marca retirada na revisão F49."
+  },
+  {
+    "cap": "28-C",
+    "indice": 7,
+    "unidade": "28:27",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "Berger o liga ao árabe kabd, escuro,",
+    "novo": "Berger o liga ao árabe kabā, trübe, dunkel (turvo, escuro); no aparato (CSCO510 p.158/PDF175), 9 tem ከበ, 20 35 58 63 ክቦ, a grafia de 28:28, e 38 ገቦ, que Dillmann leu como latus, lado, e o CSCO511 julga corrupção; Charles emendou para ዘቦ;"
+  },
+  {
+    "cap": "28-C",
+    "indice": 10,
+    "unidade": "28:28",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "ክቦ: kebo, a mesma palavra de ከቦ em 28:27, com outra grafia; o editor também a trata assim; a forma recebida fica.",
+    "novo": "ክቦ: kebo, a mesma palavra de ከቦ em 28:27, com outra grafia; o editor também a trata assim; a forma recebida fica. No aparato (CSCO510 p.159/PDF176), 9 21 39 44 têm ከቦ, a grafia de 28:27, e 42 (texto, com dúvida do editor) 47 ገቦ; em 28:27, quatro manuscritos têm ክቦ: as duas grafias correm nos dois versos."
+  },
+  {
+    "cap": "29-C",
+    "indice": 0,
+    "unidade": "29:14",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "mss. 12 39 42 47 48 têm ዐመ, floresta, e o editor traduz a floresta de Acrabim; Dillmann e Berger leem só até.",
+    "novo": "mss. 12 39 42 47 48 têm ኣመ, com ā, que o CSCO511 p.188/PDF225 toma pela palavra floresta, igual a ዖም; o editor lê አመ como erro de cópia de ኣመ, as duas difíceis de distinguir em algumas mãos, e traduz a floresta de Acrabim; Littmann também leu Walde, floresta; Dillmann e Berger leem só até. O Leslau tem ʿom ዖም, tree, grove, forest, woodland (p.62/PDF114), e a busca por forest na camada de texto não achou ኣም; na imagem do aparato (CSCO510 p.162/PDF179) não se separa com segurança አ de ኣ. A antiga leitura ዐመ desta nota não se confirma."
+  },
+  {
+    "cap": "30-C",
+    "indice": 0,
+    "unidade": "30:13",
+    "campo": "portugues",
+    "tipo": "[?] reformular",
+    "antigo": "desprezível para[?] Esrael",
+    "novo": "desprezível [demais] para[?] Esrael"
+  },
+  {
+    "cap": "30-C",
+    "indice": 1,
+    "unidade": "30:13",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "O português dá para, com [?], e as três leituras ficam nesta nota.",
+    "novo": "O português segue o texto de trabalho, com a comparação de እም: desprezível [demais] para Esrael, como o CSCO511; o primeiro português dava só para, que é a tradução da variante ለ. A marca fica, e as três leituras ficam nesta nota."
+  },
+  {
+    "cap": "30-S",
+    "indice": 0,
+    "unidade": "30:22",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Mas se transgredirem",
+    "novo": "E se, porém, transgredirem"
+  },
+  {
+    "cap": "30-S",
+    "indice": 1,
+    "unidade": "30:22",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "30:22. ጸላእተ:",
+    "novo": "30:22. ወእመሰ: e se, porém (ወ + እመ + -ሰ). ጸላእተ:"
+  }
+]

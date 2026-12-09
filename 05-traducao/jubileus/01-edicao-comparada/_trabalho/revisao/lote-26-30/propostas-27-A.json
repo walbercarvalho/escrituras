@@ -1,0 +1,178 @@
+[
+ {
+  "unidade": "27:6",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "mas se ele me enviar, então irei",
+  "novo": "e se ele me enviar, porém então irei",
+  "motivo": "O ወ de ወእመ ፈነወኒ cai (F51) e ባሕቱ fica sem palavra própria: o mas do português traduz o ወ de ligação mal ou o ባሕቱ, nunca os dois. Sugestão: e para o ወ, porém para ባሕቱ (como 26:7).",
+  "evidencia": "ወእመ ፡ ፈነወኒ ፡ ባሕቱ ፡ አሐውር ፡ አሜሃ; CSCO510 p.149/PDF166 linha 14-15; aparato p.149/PDF166: ባሕቱ no texto, sem variante de ወ; CSCO511 p.171/PDF208: only then will I go",
+  "confianca": "média"
+ },
+ {
+  "unidade": "27:6",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "e se eu o deixar",
+  "novo": "e se eu o abandonar",
+  "motivo": "ኀደገ com pessoa por objeto (o pai) é abandonar pela regra do glossário (22:29, 23:11); aqui há censura (é mau diante dos seus olhos), então não vale a exceção de 3:7. A marca [?] que vem logo depois fica como está.",
+  "evidencia": "ኀደግዎ; GLOSSARIO.md, ኀደገ com pessoa por objeto; CSCO510 p.149/PDF166 linha 12",
+  "confianca": "média"
+ },
+ {
+  "unidade": "27:6",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "porque o deixo e vou",
+  "novo": "porque o abandono e vou",
+  "motivo": "Mesma raiz ኀደገ (አኀድጎ), objeto o pai: abandonar, em coerência com a proposta anterior.",
+  "evidencia": "እስመ ፡ አኀድጎ ፡ ወአሐውር; CSCO510 p.149/PDF166 linha 13",
+  "confianca": "média"
+ },
+ {
+  "unidade": "27:6",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "o sentido pede se eu o deixar",
+  "novo": "o sentido pede se eu o abandonar (ኀደገ com pessoa por objeto, regra do glossário)",
+  "motivo": "Acompanha a troca do português.",
+  "evidencia": "GLOSSARIO.md, ኀደገ",
+  "confianca": "média"
+ },
+ {
+  "unidade": "27:8",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "para que mais eu viveria",
+  "novo": "para que, para mim, mais eu viveria",
+  "motivo": "O dativo ሊተ de ለምንት ፡ ሊተ ፡ እንከ ፡ አሐዩ não tem palavra no português (o eu é do verbo አሐዩ). L083: pronomes e dativos não caem.",
+  "evidencia": "ለምንት ፡ ሊተ ፡ እንከ ፡ አሐዩ; CSCO510 p.150/PDF167 linha 4; análise 27:8 (a mim mais [que] eu viva)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "27:11",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "te abençoe, e te faça crescer",
+  "novo": "te abençoe, te faça crescer",
+  "motivo": "No texto-base não há ወ entre ይባርከ e ያልህቀ (ይባርከ ፡ ያልህቀ ፡ ወያብዝኅከ); o primeiro e do português é acréscimo sem colchetes. Os mss. 20 21 35 38 39 42 47 48 58 63 acrescentam ወ, mas o texto-base não. A marca [?] depois de crescer fica.",
+  "evidencia": "ይባርከ ፡ ያልህቀ ፡ ወያብዝኅከ; CSCO510 p.150/PDF167 linha 9-10 e aparato de 27:11 (ampliado)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "27:11",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "ያልህቀ: te faça crescer, sem o sufixo de objeto;",
+  "novo": "ያልህቀ: te faça crescer, sem o sufixo de objeto e sem ወ antes dele no texto-base (os mss. 20 21 35 38 39 42 47 48 58 63 acrescentam ወ, CSCO510 p.150/PDF167, aparato de 27:11);",
+  "motivo": "Registra a variante que explica a ausência do e no português.",
+  "evidencia": "CSCO510 p.150/PDF167, aparato 27:11",
+  "confianca": "média"
+ },
+ {
+  "unidade": "27:13",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "Maspetomya, que o espírito de Rebqa",
+  "novo": "Maspetomya, e o espírito de Rebqa",
+  "motivo": "O ወ de ወሐዘነ (apódose depois de ወኮነ ... እምድኅረ ...) cai e entra um que sem colchetes. F51: todo ወ tem o seu e, inclusive o de apódose. Os mss. 44 e 58 omitem esse ወ; o texto-base o tem.",
+  "evidencia": "ወኮነ ፡ እምድኅረ ፡ ተንሥአ ... ወሐዘነ ፡ መንፈሳ; CSCO510 p.150/PDF167 linhas 15-16; aparato p.150/PDF167: ወ(ሐዘነ)] om. 44 58",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "27:15",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "não o deixará todos os seus dias",
+  "novo": "não o abandonará todos os seus dias",
+  "motivo": "ኀደገ com pessoa por objeto (Deus não abandona Yaaqob): abandonar, como 22:29 e 23:11.",
+  "evidencia": "እስመ ፡ ኢየኀድጎ ፡ ኵሎ ፡ መዋዕሊሁ; CSCO510 p.151/PDF168 linha 4; GLOSSARIO.md, ኀደገ",
+  "confianca": "média"
+ },
+ {
+  "unidade": "27:21",
+  "frente": "A",
+  "tipo": "análise não seguida",
+  "campo": "portugues",
+  "antigo": "estava de pé sobre ela",
+  "novo": "estava de pé nela",
+  "motivo": "ውስቴታ é em/dentro dela, e a análise do capítulo escreve nela; o português tem sobre, que não está no ge’ez (o inglês de VanderKam põe on it). Em 3:12, 6:2 e 8:3 ውስቴታ é nele/nela. Ver a dúvida registrada na nota.",
+  "evidencia": "ውስቴታ; CSCO510 p.152/PDF169 linha 5-6; análise 27:21; CSCO511 p.175/PDF212 (standing on it)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "27:21",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "ቆሙ: de pé, com o hebraico; o latim tem reclinado",
+  "novo": "ይቀውም: de pé, com o hebraico; ውስቴታ: nela, literal (o CSCO511 p.175/PDF212 traduz on it); o latim tem reclinado",
+  "motivo": "A nota cita ቆሙ, forma que não existe no texto (o impresso tem ይቀውም), e não diz por que o português escolhe a preposição.",
+  "evidencia": "CSCO510 p.152/PDF169 linha 5; CSCO511 p.175/PDF212",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "27:23",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "para o mar, o oriente, o norte e o sul",
+  "novo": "para o mar e o oriente e o norte e o sul",
+  "motivo": "O ge’ez tem ወ antes de ጽባሕ, de ሰሜን e de ደቡብ (ውስተ ፡ ባሕር ፡ ወጽባሕ ፡ ወሰሜን ፡ ወደቡብ); o português só tem o e antes do sul. F51: todo ወ tem o seu e.",
+  "evidencia": "CSCO510 p.152/PDF169 linhas 9-10; sem variante de ወ nesses três no aparato de 27:23",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "27:26",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "mas antes o nome da região [era] Luza",
+  "novo": "e antes, porém, mas o nome da região [era] Luza",
+  "motivo": "ወቀዲሙሰ ፡ ባሕቱ: o ወ cai (F51) e o -ሰ, que o glossário traduz por porém (8:30, 10:35, 15:32, 19:13), também; o mas fica para ባሕቱ, lido pelo editor. Literal e duro; se a sessão principal preferir suavizar, perde-se ባሕቱ ou -ሰ.",
+  "evidencia": "ወቀዲሙሰ ፡ ባሕቱ ፡ ሉዛ; CSCO510 p.153/PDF170 linha 2 (ሰ com sinal sobre a letra no impresso); aparato p.153/PDF170: ባሕቱ no texto; GLOSSARIO.md, -ሰ",
+  "confianca": "média"
+ },
+ {
+  "unidade": "27:27",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "também esta pedra",
+  "novo": "e também esta pedra",
+  "motivo": "ወዝኒ: o ወ cai e ኒ vira também. F51: o ወ da apódose (depois de ... me for Amlak) tem o seu e.",
+  "evidencia": "ወዝኒ ፡ እብን; CSCO510 p.153/PDF170 linha 7",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "27:24",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "não te deixarei até que",
+  "novo": "não te abandonarei até que",
+  "motivo": "ኀደገ com pessoa por objeto (Deus não abandonará Yaaqob): abandonar, pela regra do glossário.",
+  "evidencia": "እስመ ፡ ኢየኀድገከ; CSCO510 p.152/PDF169 linha 13; GLOSSARIO.md, ኀደገ",
+  "confianca": "média"
+ },
+ {
+  "unidade": "27:6",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Achado sem troca: ወእመኒ ፡ ኀደግዎ. O -ኒ não tem palavra no português; nas outras ocorrências de እመኒ (24:31, 24:32, 35:15, 35:16) o projeto traduz ainda que, que aqui não encaixa bem. Fica para o ponto não decidido do -ኒ; sugestão de Walber: e se também.",
+  "evidencia": "CSCO510 p.149/PDF166 linha 12; GLOSSARIO.md, pontos não decididos do -ኒ",
+  "confianca": "baixa"
+ }
+]

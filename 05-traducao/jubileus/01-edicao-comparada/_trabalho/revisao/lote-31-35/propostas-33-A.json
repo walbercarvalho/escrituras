@@ -1,0 +1,57 @@
+[
+ {
+  "unidade": "33:2",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "portugues",
+  "antigo": "E Robel viu Balan",
+  "novo": "E Robel, tendo visto Balan",
+  "motivo": "ወርእዮ é gerúndio no texto-base (a nota N02 já diz 'gerúndio, tendo visto'); o português o vertia como verbo finito. O verbo principal é አፍቀራ, sem ወ. Mesmo tratamento de ወሐዊሮሙ em 33:23 ('tendo ido').",
+  "evidencia": "CSCO510 p.181/PDF198 linha 15: ወርእዮ ፡ ሮቤል ፡ ባላንሃ; aparato p.181: ርእዮ] ርእየ 17 21 35 42 47 58; ርእያ 38 (os que leem perfeito); nota N02 do próprio capítulo",
+  "confianca": "média"
+ },
+ {
+  "unidade": "33:2",
+  "frente": "A",
+  "tipo": "colchetes",
+  "campo": "portugues",
+  "antigo": "em segredo; e amou-a",
+  "novo": "em segredo, amou-a",
+  "motivo": "O 'e' antes de amou-a não tem ወ no texto-base: አፍቀራ vem sem conjunção (apódose do gerúndio). Só alguns manuscritos acrescentam ወ. Um 'e' sem ወ nem colchetes não é do texto. A ordem e a ambiguidade de 'em segredo' ficam como estão.",
+  "evidencia": "CSCO510 p.181/PDF198 linha 16: በኅቡእ ፡ አፍቀራ ፡; aparato p.181 (PDF198-b): አፍቀራ] pr. ወ 21 35 38 39c 58 63",
+  "confianca": "média"
+ },
+ {
+  "unidade": "33:7",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "e eu dormia",
+  "novo": "e eu, porém, dormia",
+  "motivo": "ወአንሰ tem a partícula de contraste -ሰ (L083), que caiu. O projeto verte ወአንሰ como 'E eu, porém' em 14:2.",
+  "evidencia": "CSCO510 p.182/PDF199 linha 9: ወአንሰ ፡ እነውም ፡; GLOSSARIO/14:2 (português já fixado)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "33:9",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "portugues",
+  "antigo": "que descobre a cobertura",
+  "novo": "que descobriu a cobertura",
+  "motivo": "ዘከሠተ é perfeito (ከሠተ), não imperfeito. O português pôs presente. Em 33:13 ዘገብረ foi vertido 'que fez'. Se a leitura genérica for preferida, a nota deve dizer.",
+  "evidencia": "CSCO510 p.182/PDF199 linha 13: ወኵሉ ፡ ሰብእ ፡ ዘከሠተ ፡ ክድነተ ፡ አቡሁ; aparato p.182: ዘ] እስመ 9 17 38 39 42 47 48 (sem variante na forma verbal)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "33:19",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "impureza, abominação, mancha e contaminação",
+  "novo": "impureza e abominação e mancha e contaminação",
+  "motivo": "F51: o texto tem ወ antes de cada um dos três últimos termos (ወሰቆራር ፡ ወንክፈት ፡ ወግማኔ); o português só mantém o último 'e'.",
+  "evidencia": "CSCO510 p.184/PDF201 linhas 14-15: ርኩስ ፡ ወሰቆራር ፡ ወንክፈት ፡ ወግማኔ",
+  "confianca": "alta"
+ }
+]

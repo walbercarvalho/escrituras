@@ -1,0 +1,90 @@
+[
+ {
+  "unidade": "32:3",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "Fica [?] porque o sujeito e o sentido exato da contagem às avessas não estão no texto.",
+  "novo": "Fica [?] porque o sujeito e o sentido exato da contagem às avessas não estão no texto. O aparato (CSCO510 p.175/PDF192, ampliado) tem ላዕለ ፡ ሌዊ, sobre Lewi, sem o sufixo, em 39 42 47 48 58, e ያዕቆብሃ, com o -ሃ de objeto, em 21 39 42 47 48 63, o que faria de Yaaqob o objeto de contou. O CSCO511 p.209/PDF246 admite it (a sorte, a lista) como sujeito de subiu, com Rönsch, e não vê motivo para mudar o texto.",
+  "motivo": "A dúvida é do próprio ge’ez (sujeito não expresso). A nota ganha as variantes que mudam o sentido.",
+  "evidencia": "ወዐርገ ፡ ወወረደ ፡ ላዕሌሁ ፡ ለሌዊ; CSCO510 p.175/PDF192 linhas 12-13 e aparato ampliado (ያዕቆብ] + -ሃ 21 39 42 47 48 63; ላዕሌሁ ፡ ለ] ላዕለ 39 42 47 48 58); CSCO511 p.209/PDF246",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "32:6",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "[cada manhã] que amanhecia[?]",
+  "novo": "ao amanhecer",
+  "motivo": "O Leslau registra a locução እንተ ጸብሐት, ʾənta ṣəbḥat, at dawn (com remissão a Kidāna Wald Kəfle), e também ʾənta ṣabiḥo, at dawn, in the morning. A nota antiga dizia que a locução não estava no verbete. Com ela, o português não precisa do acréscimo [cada manhã].",
+  "evidencia": "እንተ ፡ ጸብሐት; CSCO510 p.176/PDF193 linha 9 (ampliada) e aparato (ጸብሐት]ጸብሐ 17t 25 39 42 47 48; ጸባሐት 44; ጸብሕ 58); Leslau ṣbḥ I p.545/PDF597 col. b, ampliado; CSCO511 p.210/PDF247 (daily, sem nota)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "32:6",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "እንተ ፡ ጸብሐት: literal a que amanheceu (Leslau ṣabḥa p.545/PDF597: become morning, dawn; ṣəbḥat, dawning); o Leslau não registra a locução, e o CSCO511 p.210/PDF247 lê daily. O português põe [cada manhã] que amanhecia[?] e mantém a dúvida.",
+  "novo": "እንተ ፡ ጸብሐት: ao amanhecer, literal a que amanheceu. O Leslau registra a locução: ʾənta ṣəbḥat [K], at dawn, e ʾənta ṣabiḥo, at dawn, in the morning (Leslau ṣbḥ I, ṣabḥa p.545/PDF597 col. b: become morning, dawn; ṣəbḥat, dawning). O impresso escreve ጸ, de primeira ordem (CSCO510 p.176/PDF193, linha 9), e não ጽ, como a transliteração ṣəbḥat do Leslau; o aparato tem ጸብሐ, masculino, em 17t 25 39 42 47 48, ጸባሐት em 44 e ጸብሕ em 58. O CSCO511 p.210/PDF247 lê daily. A repetição por sete dias está no texto (ሰቡዐ ፡ መዋዕለ). O primeiro português e a primeira revisão punham [cada manhã] que amanhecia[?]; marca [?] retirada na revisão F49.",
+  "motivo": "Nota acompanha o português e corrige a afirmação de que o Leslau não registra a locução.",
+  "evidencia": "Leslau p.545/PDF597 col. b; CSCO510 p.176/PDF193; CSCO511 p.210/PDF247",
+  "confianca": "média"
+ },
+ {
+  "unidade": "32:6",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota_titulo",
+  "antigo": "cada manhã",
+  "novo": "ao amanhecer",
+  "motivo": "O título da nota acompanha o português. Campo nota_titulo: aplicar só se a sessão principal aceitar a troca do português.",
+  "evidencia": "título atual: Incenso; cada manhã",
+  "confianca": "média"
+ },
+ {
+  "unidade": "32:12",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "portugues",
+  "antigo": "da colheita[?] da semente do ano",
+  "novo": "de colher[?] a semente do ano",
+  "motivo": "ሐሪፍ é infinitivo (forma qatil) e rege ዘርአ ፡ ዓመት no acusativo: o CSCO511 diz isso ao recusar a emenda de Charles para ሐረፈ. Colher verte o infinitivo e o objeto; colheita mudava a classe da palavra. A marca fica: o Leslau não dá colher para ḥarafa em ge’ez, só por cognato árabe.",
+  "evidencia": "መዋዕለ ፡ ሐሪፍ ፡ ዘርአ ፡ ዓመት; CSCO510 p.177/PDF194 linha 11 (ampliada) e aparato ampliado (ሐሪፍ]ኀለፈ 9 17 38 63; ቀዳሚ 21 39c 42 47 48; om. 12 39t 58); Leslau ḥarif p.242/PDF294 col. a; ḥarafa II p.241/PDF293 col. b; CSCO511 p.211/PDF248",
+  "confianca": "média"
+ },
+ {
+  "unidade": "32:12",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "ሐሪፍ: colheita[?]; o Leslau dá legumes, semente de legumes, e sugere a origem o que se colhe cedo (Leslau ḥarif p.242/PDF294). Os manuscritos variam: ሐሪፍ, colher, em uns, e ኀሊፍ, passar, em outros; Dillmann, Goldmann, Hartom e Berger escolhem passar, e o CSCO511 p.211/PDF248 escolhe colher pelo contexto. O texto de trabalho tem ሐሪፍ, e fica [?].",
+  "novo": "ሐሪፍ ፡ ዘርአ ፡ ዓመት: de colher[?] a semente do ano; ሐሪፍ é infinitivo e ዘርአ é o seu objeto no acusativo (CSCO511 p.211/PDF248, contra a emenda de Charles para ሐረፈ). O Leslau tem ḥarif só como substantivo, legumes, semente de legumes, e sugere a origem o que se colhe cedo, com o árabe ḥarafa, colher fruta (Leslau ḥarif p.242/PDF294 col. a); o verbo ge’ez ḥarafa II é esmagar, moer, arrancar uma folha do alto (p.241/PDF293 col. b). O aparato (CSCO510 p.177/PDF194) tem ኀለፈ, passou, em 9 17 38 63, ቀዳሚ, primeiro, em 21 39c 42 47 48, e omite a palavra em 12 39t 58; Dillmann, Goldmann, Hartom e Berger escolhem passar, e o CSCO511 escolhe colher pelo contexto das colheitas. O texto de trabalho tem ሐሪፍ, e fica [?].",
+  "motivo": "Nota acompanha o português e corrige as variantes (a outra leitura é ኀለፈ, perfeito, e há uma terceira, ቀዳሚ).",
+  "evidencia": "CSCO510 p.177/PDF194; Leslau p.242/PDF294, p.241/PDF293; CSCO511 p.211/PDF248",
+  "confianca": "média"
+ },
+ {
+  "unidade": "32:12",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota_titulo",
+  "antigo": "Colheita",
+  "novo": "Colher",
+  "motivo": "O título da nota acompanha o português. Campo nota_titulo: aplicar só se a sessão principal aceitar a troca do português.",
+  "evidencia": "título atual: Colheita; quanto ao óleo",
+  "confianca": "média"
+ },
+ {
+  "unidade": "32:18",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "O sujeito de pisou não está claro, e a [?] fica.",
+  "novo": "ኬደ: pisar (Leslau kyd I, keda p.301/PDF353 col. a: tread, tread down, trample; kidat, footstep). አሰረ termina em -a, que pode ser o acusativo (objeto: onde [alguém] pisou o rastro) ou o estado construto diante de ውሉደ ፡ ሰብእ (sujeito: onde o rastro dos filhos dos humanos pisou); o CSCO511 dá por literal the footsteps of mankind have trod, e Dillmann verteu calcaverit vestigium filiorum hominis. O aparato (CSCO510 p.178/PDF195) tem ኬዶ, pisou-o, em 38, e ወይከይዱ, e pisarão, em 21. O português deixa a mesma ambiguidade, e a [?] fica.",
+  "motivo": "A dúvida é da construção do ge’ez. A nota ganha o verbete, a análise da terminação e as variantes.",
+  "evidencia": "ወእደ ፡ ኬደ ፡ አሰረ ፡ ውሉደ ፡ ሰብእ; CSCO510 p.178/PDF195 linhas 13-14 e aparato ampliado (ወእደ ፡ ኬደ (ኬዶ 38)] ወይከይዱ 21); Leslau p.301/PDF353 col. a; CSCO511 p.213/PDF250",
+  "confianca": "alta"
+ }
+]

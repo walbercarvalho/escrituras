@@ -19,7 +19,7 @@ E no sétimo ano desta semana Yeshaq chamou Esaw, seu filho mais velho, e disse-
 
 ወይእዜኒ ፡ ንሣእ ፡ ንዋየ ፡ ነዓዌከ ፡ ምጕንጳከ ፡ ወቀስተከ ፡ ወፃእ ፡ ሐቅለ ፡ ወነዐው ፡ ሊተ ፡ ወአኀዝ ፡ ሊተ ፡ ወልድየ ፡ ወግበር ፡ ሊተ ፡ መብልዐ ፡ ከመ ፡ ዘታፈቅር ፡ ነፍስየ ፡ ወአምጽእ ፡ ሊተ ፡ ከመ ፡ እብላዕ ፡ ወትባርከ ፡ ነፍስየ ፡ ዘእንበለ ፡ እሙት ።
 
-E agora toma os instrumentos da tua caça, a tua aljava e o teu arco, e sai ao campo, e caça para mim, e apanha para mim, meu filho, e faze-me comida como a que a minha alma ama, e traze-ma para que eu coma e a minha alma te abençoe antes que eu morra.
+E agora toma os instrumentos da tua caça, a tua aljava e o teu arco, e sai ao campo, e caça para mim, e apanha para mim, meu filho, e faze-me comida como a que a minha alma ama, e traze-me para que eu coma e a minha alma te abençoe antes que eu morra.
 
 [Nota J26-N02](#j26-n02)
 
@@ -27,7 +27,7 @@ E agora toma os instrumentos da tua caça, a tua aljava e o teu arco, e sai ao c
 
 ወርብቃሰ ፡ ትሰምዕ ፡ እንዘ ፡ ይነግሮ ፡ ለዔሳው ፡ ይስሐቅ ።
 
-E Rebqa ouvia enquanto Yeshaq falava a Esaw.
+E Rebqa, porém, ouvia enquanto Yeshaq falava a Esaw.
 
 [Nota J26-N03](#j26-n03)
 
@@ -67,7 +67,7 @@ E Yaaqob disse a Rebqa, sua mãe: Mãe, não reterei [nada] a respeito de tudo o
 
 ወአንቲ ፡ ታአምሪ ፡ ከመ ፡ አነ ፡ ልሙጽ ፡ ወዔሳው ፡ እኁየ ፡ ጸጓር ፡ ወእከውን ፡ ቅድመ ፡ አዕይንቲሁ ፡ ከመ ፡ ዘያስተአኪ ፡ ወእገብር ፡ ግብረ ፡ ዘኢአዘዘኒ ፡ ወይትመዐዐኒ ፡ ወአመጽእ ፡ ላዕሌየ ፡ መርገመ ፡ ወአኮ ፡ በረከተ ።
 
-E tu sabes que eu [sou] liso, e Esaw, meu irmão, peludo; e serei diante dos olhos dele como quem escarnece[?], e farei obra que ele não me ordenou, e irar-se-á contra mim, e trarei sobre mim maldição e não bênção.
+E tu sabes que eu [sou] liso, e Esaw, meu irmão, peludo; e serei diante dos olhos dele como quem faz o mal, e farei obra que ele não me ordenou, e irar-se-á contra mim, e trarei sobre mim maldição e não bênção.
 
 [Nota J26-N08](#j26-n08)
 
@@ -99,7 +99,7 @@ E Rebqa tomou as vestes do seu filho Esaw, o mais velho, as desejadas, que estav
 
 ወወሀበቶ ፡ ተብሲለ ፡ ወኅብስተ ፡ ዘገብረት ፡ ውስተ ፡ እደ ፡ ያዕቆብ ፡ ወልዳ ።
 
-E deu o cozido e o pão que fizera na mão de Yaaqob, seu filho.
+E deu-lhe o cozido e o pão que fizera na mão de Yaaqob, seu filho.
 
 [Nota J26-N12](#j26-n12)
 
@@ -131,7 +131,7 @@ E Yaaqob disse: O teu Amlak [é] quem me fez achar diante de mim[?].
 
 ወይቤሎ ፡ ይስሐቅ ፡ ቅረብ ፡ ወእግሥሥከ ፡ ወልድየ ፡ እመ ፡ አንተ ፡ ወልድየ ፡ ዔሳው ፡ ወእመ ፡ ኢኮነሁ ።
 
-E Yeshaq disse-lhe: Aproxima-te, e te apalparei, meu filho, se tu [és] o meu filho Esaw ou se não é [ele].
+E Yeshaq disse-lhe: Aproxima-te, e te apalparei, meu filho, se tu [és] o meu filho Esaw e se não é [ele].
 
 [Nota J26-N16](#j26-n16)
 
@@ -163,7 +163,7 @@ E disse: Tu [és] o meu filho Esaw? E disse: Eu [sou] o teu filho. E disse: Apro
 
 ወአቅረበ ፡ ሎቱ ፡ ወበልዐ ፡ ወአብአ ፡ ሎቱ ፡ ወይነ ፡ ወሰትየ ፡
 
-E aproximou-lho, e comeu; e trouxe-lhe vinho, e bebeu.
+E aproximou[-o] a ele, e comeu; e trouxe-lhe vinho, e bebeu.
 
 [Nota J26-N20](#j26-n20)
 
@@ -179,7 +179,7 @@ E Yeshaq, seu pai, disse-lhe: Aproxima-te e beija-me, meu filho. E aproximou-se 
 
 ወአጼነወ ፡ ጼና ፡ ወዐዛ ፡ አልባሲሁ ፡ ወባረኮ ፡ ወይቤ ፡ ናሁ ፡ ጼና ፡ ወልድየ ፡ ከመ ፡ ጼና ፡ ገዳም ፡ ዘባረኮ ፡ እግዚአብሔር ።
 
-E cheirou o cheiro e a fragrância[?] das suas vestes, e abençoou-o e disse: Eis o cheiro do meu filho, como o cheiro de um campo que Egziabher abençoou.
+E cheirou o cheiro e a fragrância das suas vestes, e abençoou-o e disse: Eis o cheiro do meu filho, como o cheiro de um campo que Egziabher abençoou.
 
 [Nota J26-N22](#j26-n22)
 
@@ -203,7 +203,7 @@ Sê senhor para os teus irmãos, e prostrem-se diante de ti os filhos da tua mã
 
 ወኮነ ፡ እምድኅረ ፡ አኅለቀ ፡ እንዘ ፡ ይባርኮ ፡ ይስሐቅ ፡ ለወልዱ ፡ ያዕቆብ ፡ ወኮነ ፡ እምድኅረ ፡ ወፅአ ፡ ወፂኦ ፡ ያዕቆብ ፡ እምይስሐቅ ፡ አቡሁ ፡ ተኀብአ ። ወዔሳውሰ ፡ እኁሁ ፡ በጽሐ ፡ እምነዐዊሁ ፡
 
-E aconteceu, depois que Yeshaq acabou de abençoar o seu filho Yaaqob, e aconteceu, depois que saiu, [que], tendo Yaaqob saído de junto de Yeshaq, seu pai, escondeu-se; e Esaw, seu irmão, chegou da sua caça.
+E aconteceu, depois que Yeshaq acabou de abençoar o seu filho Yaaqob, e aconteceu, depois que saiu, [que], tendo Yaaqob saído de junto de Yeshaq, seu pai, escondeu-se; e Esaw, porém, seu irmão, chegou da sua caça.
 
 [Nota J26-N25](#j26-n25)
 
@@ -251,7 +251,7 @@ E disse-lhe: O teu irmão veio com astúcia e tomou as tuas bênçãos. E disse:
 
 ወይቤ ፡ ኢያትረፍከኑ ፡ ሊተ ፡ በረከተ ፡ አባ ። ወአውሥአ ፡ ይስሐቅ ፡ ወይቤሎ ፡ ለዔሳው ፡ ናሁ ፡ እግዚአ ፡ ሤምክዎ ፡ ለከ ፡ ወኵሎሙ ፡ አኀዊሁ ፡ ወሀብክዎ ፡ ሎቱ ፡ ይኩንዎ ፡ አግብርተ ፡ ወበብዝኀ ፡ ስርናይ ፡ ወወይን ፡ ወቅብእ ፡ አጽናዕክዎ ፡ ወለከ ፡ ምንተ ፡ እሬሲ ፡ ለከ ፡ ይእዜ ፡ ወልድየ ።
 
-E disse: Não me reservaste bênção, pai? E Yeshaq respondeu e disse a Esaw: Eis que o constituí senhor sobre ti, e todos os seus irmãos dei-lhe, para que lhe sejam servos, e com abundância de trigo, de vinho e de óleo o fortaleci; e para ti, que farei para ti agora, meu filho?
+E disse: Não me reservaste bênção, pai? E Yeshaq respondeu e disse a Esaw: Eis que o constituí senhor sobre ti, e todos os seus irmãos dei-lhe, para que lhe sejam servos, e com abundância de trigo e de vinho e de óleo o fortaleci; e para ti, que farei para ti agora, meu filho?
 
 [Nota J26-N31](#j26-n31)
 
@@ -275,7 +275,7 @@ E Yeshaq respondeu e disse-lhe: Eis que do orvalho da terra será a tua morada[?
 
 ወበመጥባሕትከ ፡ ተሐዩ ፡ ወለእኁከ ፡ ትትቀነይ ። ወይኩን ፡ እመ ፡ ዐበይከ ፡ ወአሰሰልከ ፡ አርዑቶ ፡ እምክሳድከ ፡ አሜሃ ፡ ትኤብስ ፡ አበሳ ፡ ኵሎ ፡ ለሞት ፡ ወይሤሮ ፡ ዘርእከ ፡ እምታሕተ ፡ ሰማይ ።
 
-E pela tua faca viverás, e ao teu irmão servirás. E será que, se te tornares grande e tirares o jugo dele do teu pescoço, então transgredirás transgressão, inteiramente para a morte[?], e [ele] arrancará a tua descendência de debaixo do céu.
+E pela tua faca viverás, e ao teu irmão servirás. E será que, se te tornares grande e tirares o jugo dele do teu pescoço, então transgredirás transgressão, inteiramente para a morte, e [ele] extirpará a tua descendência de debaixo do céu.
 
 [Nota J26-N34](#j26-n34)
 
@@ -329,13 +329,13 @@ CSCO510 p.143-148/PDF160-165, 26:6. መሓስአ ፡ ጠሊ: cabritos, a forma f
 
 ### J26-N07: Não reterei
 
-CSCO510 p.143-148/PDF160-165, 26:7. ኢይምሕክ: não reterei [nada], pela forma do glossário para መሐከ (18:11; Leslau p.333/PDF385: spare, refrain, withhold); o primeiro português pôs recuso[?], corrigido, e a marca retirada. CSCO511 p.164/PDF201: I will not be sparing. ይለቡ: reconheça, perceba (Leslau labbawa p.306/PDF358: understand, perceive). ይግሥሠኒ: apalpar-me (Leslau gasasa p.204/PDF256: touch, feel, handle). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.143-148/PDF160-165, 26:7. ኢይምሕክ: não reterei [nada], pela forma do glossário para መሐከ (18:11; Leslau p.333/PDF385: spare, refrain, withhold); o primeiro português pôs recuso[?], corrigido, e a marca retirada. CSCO511 p.164/PDF201: I will not be sparing. ይለቡ: reconheça, perceba. O ኢ de ከመ ፡ ኢይለቡ não se traduz: depois de verbo de temor (እፈርህ) o português já traz o sentido negativo no que (temo que reconheça); o ወኢይፍቅድ seguinte vai pelo mesmo caminho: e queira (Leslau labbawa p.306/PDF358: understand, perceive). ይግሥሠኒ: apalpar-me (Leslau gasasa p.204/PDF256: touch, feel, handle). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j26-n08"></a>
 
-### J26-N08: Liso; como quem escarnece
+### J26-N08: Liso; como quem faz o mal
 
-CSCO510 p.143-148/PDF160-165, 26:8. ልሙጽ: liso (Leslau ləmuṣ p.316/PDF368: smooth). ዘያስተአኪ: o Leslau registra duas formas separadas só por uma vogal (p.17/PDF69): ʾastaʾakaya, tratar mal, fazer o mal, e ʾastaʾākaya, desprezar, escarnecer. A grafia não decide; o português escolhe escarnece, que cabe em Gn 27:12, com [?]. O primeiro português pôs engana, que vinha do Gênesis hebraico, não do ge’ez. CSCO511 p.164/PDF201: like someone who does what is wrong. Na mesma raiz, 25:9 tem não farei mal. ቅድመ ፡ አዕይንቲሁ: diante dos olhos dele, como Gn 27:12. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.143-148/PDF160-165, 26:8. ልሙጽ: liso (Leslau ləmuṣ p.316/PDF368: smooth). ዘያስተአኪ: o Leslau registra duas formas separadas só por uma vogal (p.17/PDF69): ʾastaʾakaya, tratar mal, fazer o mal, e ʾastaʾākaya, desprezar, escarnecer. O impresso tem አ breve, sem o traço do ኣ (CSCO510 p.144/PDF161, linha 10, ampliada), e no aparato 9 tem አስተአኪ e 63 አስተአከየኒ, também com አ: é a grafia de ʾastaʾakaya; a de ʾastaʾākaya pediria ኣ. O sentido fazer o mal casa com a oração seguinte, farei obra que ele não me ordenou, e com 25:9, não farei mal (ወኢየአኪ), da mesma raiz. O português fica como quem faz o mal; a marca, posta quando o português dava escarnece, foi retirada na revisão F49. O primeiro português pôs engana, que vinha do Gênesis hebraico, não do ge’ez. CSCO511 p.164/PDF201: like someone who does what is wrong. Na mesma raiz, 25:9 tem não farei mal. ቅድመ ፡ አዕይንቲሁ: diante dos olhos dele, como Gn 27:12. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j26-n09"></a>
 
@@ -377,13 +377,13 @@ CSCO510 p.143-148/PDF160-165, 26:14. ዘአፍጠንከ ፡ ረኪበ: que te ap
 
 ### J26-N15: Me fez achar
 
-CSCO510 p.143-148/PDF160-165, 26:15. ዘአርከበኒ ፡ አምላክከ ፡ ቅድሜየ: o teu Amlak [é] quem me fez achar diante de mim[?]. O ዘ pode só introduzir o discurso direto, como o hebraico כי. Dillmann deu outra leitura: quem me fez achar, o teu Deus, está diante de mim. Charles corrigiu o verbo pelo latim quod direxit, sem manuscrito; Berger seguiu o ms. 17, ajudou-me. O etíope é o único que não repete o nome divino (CSCO511 p.165-166/PDF202-203).
+CSCO510 p.143-148/PDF160-165, 26:15. ዘአርከበኒ ፡ አምላክከ ፡ ቅድሜየ: o teu Amlak [é] quem me fez achar diante de mim[?]. O ዘ pode só introduzir o discurso direto, como o hebraico כי. Dillmann deu outra leitura: quem me fez achar, o teu Deus, está diante de mim. Charles corrigiu o verbo pelo latim quod direxit, sem manuscrito; Berger seguiu o ms. 17, ajudou-me. No aparato (CSCO510 p.145/PDF162), o verbo varia: 12 21 44 63 têm ረድአኒ, ajudou-me; 17 አርድአኒ; 38 አርአየኒ, mostrou-me; 9 outra forma do mesmo grupo; e 44 acrescenta አምጻእኩ, trouxe, depois de ቅድሜየ. A dúvida continua na construção do ዘ, relativo ou introdução do discurso. O etíope é o único que não repete o nome divino (CSCO511 p.165-166/PDF202-203).
 
 <a id="j26-n16"></a>
 
 ### J26-N16: Se não é ele
 
-CSCO510 p.143-148/PDF160-165, 26:16. ወእመ ፡ ኢኮነሁ: ou se não é [ele], terceira pessoa (CSCO511 p.166/PDF203: literalmente ou se não é ele). Vários manuscritos têm a segunda pessoa, como o Gênesis etíope 27:21; o primeiro português traduziu essa variante, corrigido. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.143-148/PDF160-165, 26:16. ወእመ ፡ ኢኮነሁ: e se não é [ele], terceira pessoa (CSCO511 p.166/PDF203: literalmente ou se não é ele). Vários manuscritos têm a segunda pessoa, como o Gênesis etíope 27:21; o primeiro português traduziu essa variante, corrigido. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j26-n17"></a>
 
@@ -407,7 +407,7 @@ CSCO510 p.143-148/PDF160-165, 26:19. አቅርብ: causativo, faze chegar; o obj
 
 ### J26-N20: Trouxe-lhe vinho
 
-CSCO510 p.143-148/PDF160-165, 26:20. ወአብአ: e trouxe, restituído contra o impresso; o CSCO511 p.166/PDF203 também o tem. ወአቅረበ ፡ ሎቱ: aproximou-lho. Transcrição corrigida contra o impresso: recebido ወበልዐ ፡ ሎቱ, impresso ወበልዐ ፡ ወአብአ ፡ ሎቱ; CSCO510 p.146/PDF163, linha 4, ampliação; lemas do aparato አብአ (አብእ 25, አምጽአ 44) e ሎቱ² (om. 17t). Palavra pulada: e comeu, e trouxe-lhe vinho. Transcrição corrigida contra o impresso: recebido ወሰትየ ።, impresso ወሰትየ ፡; CSCO510 p.146/PDF163, linha 4, ampliação. Pontuação: divisor de palavra no fim do versículo, como no impresso.
+CSCO510 p.143-148/PDF160-165, 26:20. ወአብአ: e trouxe, restituído contra o impresso; o CSCO511 p.166/PDF203 também o tem. ወአቅረበ ፡ ሎቱ: aproximou[-o] a ele. Transcrição corrigida contra o impresso: recebido ወበልዐ ፡ ሎቱ, impresso ወበልዐ ፡ ወአብአ ፡ ሎቱ; CSCO510 p.146/PDF163, linha 4, ampliação; lemas do aparato አብአ (አብእ 25, አምጽአ 44) e ሎቱ² (om. 17t). Palavra pulada: e comeu, e trouxe-lhe vinho. Transcrição corrigida contra o impresso: recebido ወሰትየ ።, impresso ወሰትየ ፡; CSCO510 p.146/PDF163, linha 4, ampliação. Pontuação: divisor de palavra no fim do versículo, como no impresso.
 
 <a id="j26-n21"></a>
 
@@ -419,7 +419,7 @@ CSCO510 p.143-148/PDF160-165, 26:21. Comparado com o apoio CSCO511 p.163-170/PDF
 
 ### J26-N22: Fragrância
 
-CSCO510 p.143-148/PDF160-165, 26:22. ዐዛ: fragrância[?]. O Leslau não tem entrada ʿazā: na seção ʿ, depois de ʿəyiyən vem ʿazzaba (imagem aberta). A forma mais próxima é maʿazā, aroma, sob məʿza (p.328/PDF380). O CSCO511 p.166/PDF203 confirma que o etíope usa dois termos de cheiro e traduz the fragrant aroma. ጼና: cheiro. ገዳም: campo; o latim acrescenta cheio.
+CSCO510 p.143-148/PDF160-165, 26:22. ዐዛ: fragrância. O Leslau não tem entrada ʿazā: na seção ʿ, depois de ʿəyiyən vem ʿazzaba (imagem aberta). O lema do aparato desta palavra é መዐዛ ፡ አልባሲሁ, e o ms. 58 lê አልባሲሁ ፡ ምዑዘ (CSCO510 p.146/PDF163, aparato de 26:22, ampliado): as duas formas são da raiz mʿz, maʿazā, scent, sweet odor, perfume, fragrance, e məʿuz, fragrant (Leslau məʿza p.328/PDF380). A linha do texto impresso tem ወዐዛ, sem o መ do lema; a diferença fica registrada, sem troca da forma recebida (F37). Marca retirada na revisão F49. O CSCO511 p.166/PDF203 confirma que o etíope usa dois termos de cheiro e traduz the fragrant aroma. ጼና: cheiro. ናሁ ፡ ጼና ፡ ወልድየ: eis o cheiro do meu filho; a análise registrou também a leitura eis, o cheiro, meu filho, que o português não segue. ገዳም: campo; o latim acrescenta cheio.
 
 <a id="j26-n23"></a>
 
@@ -473,7 +473,7 @@ CSCO510 p.143-148/PDF160-165, 26:30. ሕብል: astúcia (Leslau ḥabl p.223/PD
 
 ### J26-N31: Respondeu
 
-CSCO510 p.143-148/PDF160-165, 26:31. ወአውሥአ: respondeu, retificado contra o impresso. ናሁ: eis, como o hebraico; a LXX e o latim leram se. ወወይን: vinho, que não está em 26:23. Transcrição corrigida contra o impresso: recebido ወአውስአ, impresso ወአውሥአ; CSCO510 p.148/PDF165, linha 2, ampliação a 10x; sem lema. Terceira letra ሥ, igual à de ነሥአ na linha 1 e à de ወአውሥአ em 26:33: respondeu.
+CSCO510 p.143-148/PDF160-165, 26:31. ወአውሥአ: respondeu, retificado contra o impresso. ናሁ: eis, como o hebraico; a LXX e o latim leram se. ሤምክዎ ፡ ለከ: o constituí senhor sobre ti; o literal é para ti, com ለ, e o CSCO511 p.169/PDF206 verte as your lord. ወወይን: vinho, que não está em 26:23. Transcrição corrigida contra o impresso: recebido ወአውስአ, impresso ወአውሥአ; CSCO510 p.148/PDF165, linha 2, ampliação a 10x; sem lema. Terceira letra ሥ, igual à de ነሥአ na linha 1 e à de ወአውሥአ em 26:33: respondeu.
 
 <a id="j26-n32"></a>
 
@@ -485,13 +485,13 @@ CSCO510 p.143-148/PDF160-165, 26:32. አሐቲኑ ፡ ክመ ፡ በረከትከ
 
 ### J26-N33: A tua morada
 
-CSCO510 p.143-148/PDF160-165, 26:33. ንብረትከ: a tua morada[?]. O Leslau dá nəbrat, dwelling, abode, e também existence, life, livelihood, manner of life (p.384/PDF436): morada ou sustento, as duas cabem em Gn 27:39. እምጠለ: do orvalho; እም pode ser origem, do orvalho, ou separação, longe do orvalho, que é a leitura do CSCO511 p.169/PDF206 (away). ጠል: orvalho, nas duas vezes, como o Gênesis etíope. Divisão: na transcrição recebida este versículo estava dentro de 26:32, sem número próprio; o impresso CSCO510 o numera, e o CSCO511 p.169/PDF206 também começa 26:33 em Isaac said in reply.
+CSCO510 p.143-148/PDF160-165, 26:33. ንብረትከ: a tua morada[?]. O Leslau dá nəbrat, dwelling, abode, e também existence, life, livelihood, manner of life (p.384/PDF436): morada ou sustento, as duas cabem em Gn 27:39. No aparato (CSCO510 p.148/PDF165), 12 21 têm ንብረተከ, e 39 47 (texto) 58 63 têm በረከትከ, a tua bênção, como 47 corrigido, ንበረከትከ. እምጠለ: do orvalho; እም pode ser origem, do orvalho, ou separação, longe do orvalho, que é a leitura do CSCO511 p.169/PDF206 (away). ጠል: orvalho, nas duas vezes, como o Gênesis etíope. Divisão: na transcrição recebida este versículo estava dentro de 26:32, sem número próprio; o impresso CSCO510 o numera, e o CSCO511 p.169/PDF206 também começa 26:33 em Isaac said in reply.
 
 <a id="j26-n34"></a>
 
 ### J26-N34: Inteiramente para a morte
 
-CSCO510 p.143-148/PDF160-165, 26:34. ኵሎ ፡ ለሞት: inteiramente para a morte, advérbio; se qualificasse transgressão viria antes dela (CSCO511 p.170/PDF207, com Berger; Charles e Littmann traduziram pecado completo). O primeiro português tinha a leitura adjetiva; ajustado, com [?] mantida. ዐበይከ: te tornares grande, como o samaritano. ይሤሮ ፡ ዘርእከ: arrancará a tua descendência; o sujeito não é dito, e [ele] não designa Yaaqob: o CSCO511 lê impessoal, será arrancada. መጥባሕት: faca, como em 23:13. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.143-148/PDF160-165, 26:34. ኵሎ ፡ ለሞት: inteiramente para a morte, advérbio; se qualificasse transgressão viria antes dela (CSCO511 p.170/PDF207, com Berger; Charles e Littmann traduziram pecado completo). O primeiro português tinha a leitura adjetiva; ajustado. O Leslau dá kʷəllo como advérbio, altogether, completely (p.281/PDF333). No aparato (CSCO510 p.148/PDF165), o ms. 58 põe ኵሎ antes de አበሳ e tem ዘ no lugar de ኵሎ: para ler o adjetivo foi preciso mudar a ordem. Marca retirada na revisão F49. ዐበይከ: te tornares grande, como o samaritano. ይሤሮ ፡ ዘርእከ: extirpará a tua descendência; o sujeito não é dito, e [ele] não designa Yaaqob: o CSCO511 lê impessoal, será extirpada. መጥባሕት: faca, como em 23:13. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j26-n35"></a>
 

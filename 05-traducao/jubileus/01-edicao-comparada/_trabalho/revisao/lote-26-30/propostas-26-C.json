@@ -1,0 +1,101 @@
+[
+ {
+  "unidade": "26:8",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "como quem escarnece[?]",
+  "novo": "como quem faz o mal",
+  "motivo": "O impresso tem ዘያስተአኪ com አ breve, a grafia de ʾastaʾakaya (hold as evil, treat badly, do evil), não de ʾastaʾākaya (despise, scorn), que pediria ኣ. O sentido fazer o mal casa com a oração seguinte (farei obra que ele não me ordenou) e com 25:9 (ወኢየአኪ, não farei mal).",
+  "evidencia": "ዘያስተአኪ; CSCO510 p.144/PDF161 linha 10, ampliada a 6x (አ sem o traço do ኣ); aparato 26:8: ያስተአኪ] አስተአኪ 9; አስተአከየኒ 63; Leslau ʾakaya p.17/PDF69 col. a; CSCO511 p.164/PDF201 (like someone who does what is wrong, sem nota sobre o verbo)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "26:8",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "A grafia não decide; o português escolhe escarnece, que cabe em Gn 27:12, com [?].",
+  "novo": "O impresso tem አ breve, sem o traço do ኣ (CSCO510 p.144/PDF161, linha 10, ampliada), e no aparato 9 tem አስተአኪ e 63 አስተአከየኒ, também com አ: é a grafia de ʾastaʾakaya; a de ʾastaʾākaya pediria ኣ. O sentido fazer o mal casa com a oração seguinte, farei obra que ele não me ordenou, e com 25:9, não farei mal (ወኢየአኪ), da mesma raiz. O português fica como quem faz o mal; a marca, posta quando o português dava escarnece, foi retirada na revisão F49.",
+  "motivo": "Nota acompanha o português.",
+  "evidencia": "CSCO510 p.144/PDF161; Leslau p.17/PDF69; CSCO511 p.164/PDF201",
+  "confianca": "média"
+ },
+ {
+  "unidade": "26:15",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "Berger seguiu o ms. 17, ajudou-me.",
+  "novo": "Berger seguiu o ms. 17, ajudou-me. No aparato (CSCO510 p.145/PDF162), o verbo varia: 12 21 44 63 têm ረድአኒ, ajudou-me; 17 አርድአኒ; 38 አርአየኒ, mostrou-me; 9 outra forma do mesmo grupo; e 44 acrescenta አምጻእኩ, trouxe, depois de ቅድሜየ. A dúvida continua na construção do ዘ, relativo ou introdução do discurso.",
+  "motivo": "A dúvida é real (construção do ዘ e verbo sem objeto); a nota passa a dar as variantes do verbo.",
+  "evidencia": "ዘአርከበኒ ፡ አምላክከ ፡ ቅድሜየ; CSCO510 p.145/PDF162 linhas 10-11 e aparato 26:15 (ampliado); CSCO511 p.165-166/PDF202-203",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "26:22",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "a fragrância[?] das",
+  "novo": "a fragrância das",
+  "motivo": "O lema do aparato é መዐዛ, da raiz mʿz; o Leslau dá maʿazā, scent, sweet odor, perfume, fragrance; o ms. 58 tem ምዑዘ, fragrant, da mesma raiz. O sentido fecha.",
+  "evidencia": "CSCO510 p.146/PDF163 linha 6 (ወዐዛ) e aparato 26:22 (መዐዛ ፡ አልባሲሁ] አልባሲሁ ፡ ምዑዘ 58), ampliados a 8x; Leslau məʿza p.328/PDF380 col. a; CSCO511 p.166/PDF203 (the fragrant aroma)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "26:22",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "ዐዛ: fragrância[?]. O Leslau não tem entrada ʿazā: na seção ʿ, depois de ʿəyiyən vem ʿazzaba (imagem aberta). A forma mais próxima é maʿazā, aroma, sob məʿza (p.328/PDF380).",
+  "novo": "ዐዛ: fragrância. O Leslau não tem entrada ʿazā: na seção ʿ, depois de ʿəyiyən vem ʿazzaba (imagem aberta). O lema do aparato desta palavra é መዐዛ ፡ አልባሲሁ, e o ms. 58 lê አልባሲሁ ፡ ምዑዘ (CSCO510 p.146/PDF163, aparato de 26:22, ampliado): as duas formas são da raiz mʿz, maʿazā, scent, sweet odor, perfume, fragrance, e məʿuz, fragrant (Leslau məʿza p.328/PDF380). A linha do texto impresso tem ወዐዛ, sem o መ do lema; a diferença fica registrada, sem troca da forma recebida (F37). Marca retirada na revisão F49.",
+  "motivo": "Nota acompanha o português.",
+  "evidencia": "CSCO510 p.146/PDF163; Leslau p.328/PDF380",
+  "confianca": "média"
+ },
+ {
+  "unidade": "26:22",
+  "frente": "C",
+  "tipo": "achado de transcrição",
+  "campo": "nota",
+  "antigo": "",
+  "novo": "",
+  "motivo": "O texto impresso (linha 6) tem ወዐዛ, como a transcrição recebida, mas o lema do aparato de 26:22 é መዐዛ ፡ አልባሲሁ. Um dos dois tem erro do impresso (texto sem o መ, ou lema com መ no lugar do ወ); não se troca a forma recebida (F37). A sessão principal decide se registra em retificações.",
+  "evidencia": "CSCO510 p.146/PDF163 linha 6 e aparato 26:22, ampliados a 8x",
+  "confianca": "média"
+ },
+ {
+  "unidade": "26:33",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "morada ou sustento, as duas cabem em Gn 27:39.",
+  "novo": "morada ou sustento, as duas cabem em Gn 27:39. No aparato (CSCO510 p.148/PDF165), 12 21 têm ንብረተከ, e 39 47 (texto) 58 63 têm በረከትከ, a tua bênção, como 47 corrigido, ንበረከትከ.",
+  "motivo": "A dúvida continua (morada ou sustento; origem ou separação em እም); a nota passa a dar a variante bênção, de quatro manuscritos.",
+  "evidencia": "ንብረትከ; CSCO510 p.148/PDF165 linhas 8-9 e aparato 26:33 (ampliado a 6x); Leslau nabara p.384/PDF436 col. a (nəbrat)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "26:34",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "inteiramente para a morte[?]",
+  "novo": "inteiramente para a morte",
+  "motivo": "O Leslau registra kʷəllo como advérbio, altogether, completely; a posição depois de አበሳ é a do advérbio, e o ms. 58, que quer o adjetivo, precisou pôr ኵሎ antes de አበሳ.",
+  "evidencia": "ኵሎ ፡ ለሞት; Leslau kʷəllu p.281/PDF333 col. b (kʷəllo (adv.) 'altogether, completely'); CSCO510 p.148/PDF165 linha 12 e aparato 26:34 (አበሳ] pr. ኵሎ 58. ኵሎ] ዘ 58), ampliado; CSCO511 p.170/PDF207",
+  "confianca": "média"
+ },
+ {
+  "unidade": "26:34",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "O primeiro português tinha a leitura adjetiva; ajustado, com [?] mantida.",
+  "novo": "O primeiro português tinha a leitura adjetiva; ajustado. O Leslau dá kʷəllo como advérbio, altogether, completely (p.281/PDF333). No aparato (CSCO510 p.148/PDF165), o ms. 58 põe ኵሎ antes de አበሳ e tem ዘ no lugar de ኵሎ: para ler o adjetivo foi preciso mudar a ordem. Marca retirada na revisão F49.",
+  "motivo": "Nota acompanha o português.",
+  "evidencia": "Leslau p.281/PDF333; CSCO510 p.148/PDF165; CSCO511 p.170/PDF207",
+  "confianca": "média"
+ }
+]

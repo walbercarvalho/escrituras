@@ -1,0 +1,24 @@
+[
+ {
+  "unidade": "30:13",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "portugues",
+  "antigo": "desprezível para[?] Esrael",
+  "novo": "desprezível [demais] para[?] Esrael",
+  "motivo": "O texto de trabalho tem እም, de comparação: desprezível demais para Esrael, como o CSCO511; só para é a tradução da variante ለ, que não é o texto-base. A marca fica, porque sete manuscritos têm ለ e outros omitem a preposição.",
+  "evidencia": "እምእስራኤል; CSCO510 p.166/PDF183 linha 4 e aparato 30:13 (እም] om. 9t 12 17 44 63; ለ 21 38 39 42 47 48 58), ampliado; CSCO511 p.195/PDF232 (If እም is accepted, as it is here, then a comparison is being made. ለ would require the translation: it is impure and despicable for Israel)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "30:13",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "O português dá para, com [?], e as três leituras ficam nesta nota.",
+  "novo": "O português segue o texto de trabalho, com a comparação de እም: desprezível [demais] para Esrael, como o CSCO511; o primeiro português dava só para, que é a tradução da variante ለ. A marca fica, e as três leituras ficam nesta nota.",
+  "motivo": "Nota acompanha o português.",
+  "evidencia": "CSCO510 p.166/PDF183; CSCO511 p.195/PDF232",
+  "confianca": "média"
+ }
+]

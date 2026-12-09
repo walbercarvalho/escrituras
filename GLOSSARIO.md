@@ -706,7 +706,7 @@ Escolhas lexicais do lote, com as imagens dos verbetes abertas em 08/12/2026; a 
 - ጠሌ, 14:9: cabra, nome comum da espécie (marca retirada na revisão F49); Leslau ṭali p.590/PDF642, goat, kid. መንጤጥ: rola.
 - ምክሳብ: prepúcio, 15:23 (Leslau maksab p.295/PDF347, foreskin; marca retirada na revisão F49), distinto de ቍልፈት, prepúcio, 15:11 e 15:14.
 - ነፍስት: sexo, 15:26, ሥጋ ፡ ነፍስቱ, a carne do seu sexo; Leslau p.389/PDF441, body, genitals. Distinto de ነፍስ, alma.
-- መላእክት: chefes, 15:20, como መልአክ em 10:8; anjo nos demais lugares.
+- መላእክት: chefes, 15:20 e 31:15 (Leslau malʾak p.303/PDF355: governor, prince, chief), como መልአክ em 10:8; anjo nos demais lugares.
 - ኅድገት: remissão; ስርየት: perdão, 15:34.
 - ዘርእ: descendência quando é prole (12:20, 14:18, 16:18 e outros); semente quando é o que se planta (11:12, 13:26, 15:1). Variação por contexto.
 - ናርዶስ: nardo, 16:24; por isso ሰንበልት fica planta aromática nesse versículo. ቍስጥ: costo.
@@ -799,8 +799,8 @@ Escolhas lexicais do lote, com as imagens dos verbetes abertas em 08/12/2026; a 
 - ዘመድ: família em 25:3; classe em 2:15 e 3:3; variação por contexto.
 - ሐቅል: campo (26:2, 24:3); ገዳም: campo (26:4, 26:22). Duas palavras ge’ez com a mesma portuguesa; o original fica visível no ge’ez de cada versículo.
 - መሓስአ ፡ ጠሊ: cabritos, 26:6-11, pela forma de 6:2. መሐከ: reter, 26:7, como em 18:11. ተመአከ: ameaçar, 26:35 (p.324/PDF376).
-- አስተአከየ: escarnecer [?], 26:8; a grafia não separa ʾastaʾakaya, fazer o mal, de ʾastaʾākaya, escarnecer (p.17/PDF69).
-- ሚጠት: reviravolta, 26:18 (p.377/PDF429). ዐዛ: fragrância [?], 26:22, sem verbete. መሥገርት: captura, 26:26, sentido; o Leslau dá laço, armadilha (p.527/PDF579). ንብረት: morada [?], 26:33 (p.384/PDF436). አዕቀጸ: suplantar, 26:30 (p.68/PDF120).
+- አስተአከየ: fazer o mal, 26:8; o impresso tem አ breve, grafia de ʾastaʾakaya, fazer o mal, e não de ʾastaʾākaya, escarnecer (p.17/PDF69; CSCO510 p.144/PDF161, linha 10, e aparato com 9 e 63 também com አ). Revisto na revisão F49; antes escarnecer [?].
+- ሚጠት: reviravolta, 26:18 (p.377/PDF429). ዐዛ: fragrância, 26:22; o lema do aparato é መዐዛ, de maʿazā, fragrance (Leslau p.328/PDF380); marca retirada na revisão F49. መሥገርት: captura, 26:26, sentido; o Leslau dá laço, armadilha (p.527/PDF579). ንብረት: morada [?], 26:33 (p.384/PDF436). አዕቀጸ: suplantar, 26:30 (p.68/PDF120).
 
 ## Jubileus 27-31: propostas e escolhas de trabalho, 08/12/2026
 
@@ -938,7 +938,7 @@ Escolhas lexicais do lote, com as imagens dos verbetes abertas em 08/12/2026; a 
 - ጸንቀቀ: manchar mergulhando, 34:12 (p.561/PDF613).
 - ፈፀነ: ficar febril, 34:13 (p.156/PDF208).
 - ነገፈ: sacudir; ኢነገፈ, não sacudiu [o luto], 34:17 (p.391/PDF443: nagafa lāḥa, consolar-se).
-- ተማሠጠ: arrebatar, 34:5, ativo pela forma com ā (p.369/PDF421), com [?].
+- ተማሠጠ: arrebatar, 34:5, ativo pela forma com ā (p.369/PDF421); o passivo ተመሥጡ é só dos mss. 21 e 38. Marca retirada na revisão F49.
 - ምሕረት: misericórdia, também em 35:22, onde o contexto pede útero; a palavra do texto fica, com [?] e nota.
 - ክመ: só depois de ዘእንበለ (35:20, 35:24, 35:26); mesmo logo depois do pronome (35:23). Variação por construção (Leslau kəmma p.285/PDF337).
 - ተሐበየ: fiar-se, 35:26, com [?] (Leslau taḥabaya p.225/PDF277: ficar por fiador); distinto de ተአመነ, confiar (25:10).
@@ -1286,3 +1286,25 @@ Revisão parcial, I-II. Não é aprovação onomástica nem decisão editorial n
 | ביצבא | se quisesse [?], II,20 | Jastrow II p.1258/PDF575, צבא/צבי; I p.588-589/PDF604-605, יצב/יציב | nova dúvida: a condicional não está demonstrada; certamente também não foi aplicado por aproximação |
 
 Pontos para Walber, sem decisão neste lote: categoria de Arqabat e identidade/vocalização de Parwayin; demais nomes e títulos continuam com as propostas anteriores. Jastrow I p.121/PDF137 documenta ארכבתא, camada superior, mas suas consoantes não são ארקבת; essa aproximação não autoriza mudar o original nem o nome. As escolhas de נחת e עבד em I,27.29, de descanso/segurança em I,26 e de ruach em II,13 permanecem provisórias. Relatório e busca por raiz em 05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-I-II/.
+
+## Jubileus: revisão dos lotes 26-30 e 31-35, 09/12/2026 (F49, frentes A e C)
+
+Formas fixadas ou corrigidas na releitura dos capítulos 26 a 35 contra o impresso; páginas abertas em imagem nesta revisão.
+
+- ሠረወ: extirpar, também em 26:34 (extirpará; a nota tinha arrancará), pela grafia ሤ (L090).
+- ኀደገ com pessoa por objeto: abandonar, também em 27:6, 27:15, 27:24 e 29:18. ኀደግዎ (27:6) e ኀደጉኪ (28:16) são primeira pessoa: o k da terminação se assimila ao g da raiz e não se escreve (Dillmann, Ethiopic Grammar, §54 p.103/PDF140 e §102 p.206/PDF243).
+- በዛቲ ፡ ዕለት e በዝ ፡ ዕለት: neste dia, também em 29:7, 29:13 e 34:13, como 2:30, 24:25, 34:19, 36:15, 36:18 e 50:9.
+- ባሕቱ: só, contudo (Leslau bāḥəttu p.92/PDF144: only, but, however): só então em 27:6; contudo em 27:26, como 35:6. ወባሕቱ no começo da oração segue a convenção do livro (mas, porém, contudo).
+- ውስቴታ: nela, 27:21, como 3:12, 6:2 e 8:3.
+- ፈድፋደ ፡ ጥቀ: muitíssimo, muito, 32:18, como 25:2 e 36:23.
+- እንተ ፡ ጸብሐት: ao amanhecer, 32:6 (Leslau ṣabḥa p.545/PDF597: ʾənta ṣəbḥat, at dawn).
+- ሐሪፍ ፡ ዘርአ: de colher[?] a semente, 32:12; ሐሪፍ é infinitivo com objeto.
+- ሐዩው: vida, 33:15, pela raiz ḥyw (Leslau ḥaywa p.252/PDF304); a vocalização exata não é lema.
+- እመ ... ወእመ: se ... e se, 26:16 e 30:14 (antes ou se).
+- -ሰ: porém, também em 26:3, 26:25, 29:9, 29:13, 29:14, 30:2, 30:22, 31:7, 32:33 e 35:7. -ኒ: também, em 27:27 e 35:22.
+- ዘ depois de አምሰለ, supor: a conjunção que, 28:3 (Leslau za p.629/PDF681).
+- ለአኪት: criada, 28:3, feminino de laʾāki (Leslau p.303/PDF355).
+
+Transcrição: 26:22, o impresso tem ወዐዛ na linha 6 e o lema do aparato tem መዐዛ (CSCO510 p.146/PDF163); a forma recebida fica (F37), e o sentido não muda.
+
+Pontos levantados e não decididos, para Walber: -ኒ depois de pronome também em 27:6 (ወእመኒ), 30:11, 35:15 e 35:17; ይኩን jussivo traduzido por será em 26:28 e 26:33; 32:18 አልህቀከ, talvez ሀ no impresso (perfeito), também em 15:4, 15:8 e 15:20; ሕዝብ singular com verbo plural em 31:17-18.

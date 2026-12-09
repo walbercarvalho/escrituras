@@ -19,7 +19,7 @@ E no início do mês[?], Yaaqob falou a todas as pessoas da sua casa, dizendo: P
 
 ወመሰውዎሙ ፡ ለአማልክተ ፡ ነኪር ፡ ወዘውስተ ፡ እዘኒሆሙ ፡ ወዘውስተ ፡ ክሳውዲሆሙ ፡ ወጣዖተ ፡ ዘሰረቀት ፡ ራሔል ፡ እምኀበ ፡ ላባ ፡ አቡሃ ፡ ወወሀበት ፡ ኵሎ ፡ ለያዕቆብ ፡ ወአውዐዮ ፡ ወጸተሞ ፡ ወአማስኖ ፡ ወኀብኦ ፡ ታሕተ ፡ ድርዮስ ፡ ዘሀሎ ፡ ውስተ ፡ ምድረ ፡ ሰቂሞን ።
 
-E derreteram[?] os deuses estrangeiros, e o que [estava] nas suas orelhas e o que [estava] nos seus pescoços, e os ídolos que Rahel roubou de junto de Laba, seu pai; e ela deu tudo a Yaaqob, e ele o queimou, despedaçou e arruinou, e escondeu-o debaixo do carvalho que está na terra de Saqimon.
+E derreteram[?] os deuses estrangeiros, e o que [estava] nas suas orelhas e o que [estava] nos seus pescoços, e os ídolos que Rahel roubou de junto de Laba, seu pai; e ela deu tudo a Yaaqob, e ele o queimou, e despedaçou, e arruinou, e escondeu-o debaixo do carvalho que está na terra de Saqimon.
 
 [Nota J31-N02](#j31-n02)
 
@@ -27,7 +27,7 @@ E derreteram[?] os deuses estrangeiros, e o que [estava] nas suas orelhas e o qu
 
 ወዐርገ ፡ አመ ፡ ሠርቀ ፡ ወርኅ ፡ ሳብዕ ፡ ውስተ ፡ ቤቴሌ ፡ ወሐነጸ ፡ ምሥዋዐ ፡ ውስተ ፡ መካን ፡ ኀበ ፡ ኖመ ፡ ህየ ፡ ወአቀመ ፡ ህየ ፡ ሐውልተ ። ወለአከ ፡ ኀበ ፡ አቡሁ ፡ ይስሐቅ ፡ ከመ ፡ ይምጻእ ፡ ኀቤሁ ፡ ውስተ ፡ መሥዋዕቱ ፡ ወኀበ ፡ እሙሂ ፡ ርብቃ ።
 
-E subiu no início do sétimo mês a Betel, e construiu um altar no lugar onde dormira, e levantou ali uma coluna; e mandou [recado] a seu pai Yeshaq que viesse até ele para o seu sacrifício, e também a sua mãe Rebqa.
+E subiu no início do sétimo mês a Betel, e construiu um altar no lugar onde dormira ali, e levantou ali uma coluna; e mandou [recado] a seu pai Yeshaq que viesse até ele para o seu sacrifício, e também a sua mãe Rebqa.
 
 [Nota J31-N03](#j31-n03)
 
@@ -59,7 +59,7 @@ E Rebqa saiu da torre à porta da torre para beijar Yaaqob e abraçá-lo, pois o
 
 ወርእየት ፡ ክልኤሆሙ ፡ ውሉዶ ። ወአእመረቶሙ ፡ ወትቤሎ ፡ እሉሰ ፡ ውሉድከኑ ፡ ወልድየ ። ወሐቀፈቶሙ ፡ ወሰዐመቶሙ ፡ ወባረከቶሙ ፡ እንዘ ፡ ትብል ፡ ብክሙ ፡ ይከብር ፡ ዘርአ ፡ አብርሃም ፡ ወአንትሙ ፡ ትከውኑ ፡ ለበረከት ፡ በዲበ ፡ ምድር ።
 
-E viu os dois filhos dele e reconheceu-os, e disse-lhe: Estes são os teus filhos, meu filho? E abraçou-os, beijou-os e abençoou-os, dizendo: Em vós será honrada a descendência de Abreham, e vós sereis para bênção sobre a terra.
+E viu os dois filhos dele e reconheceu-os, e disse-lhe: Estes, porém, são os teus filhos, meu filho? E abraçou-os, e beijou-os, e abençoou-os, dizendo: Em vós será honrada a descendência de Abreham, e vós sereis para bênção sobre a terra.
 
 [Nota J31-N07](#j31-n07)
 
@@ -67,7 +67,7 @@ E viu os dois filhos dele e reconheceu-os, e disse-lhe: Estes são os teus filho
 
 ወቦአ ፡ ያዕቆብ ፡ ኀበ ፡ ይስሐቅ ፡ አቡሁ ፡ ውስተ ፡ ጽርሑ ፡ ኀበ ፡ ይሰክብ ፡ ህየ ። ወክልኤቱ ፡ ደቂቁ ፡ ምስሌሁ ። ወአኀዘ ፡ እደ ፡ አቡሁ ፡ ወደኒኖ ፡ ሰዐሞ ፡ ወተሰቅለ ፡ ይስሐቅ ፡ ውስተ ፡ ክሳደ ፡ ያዕቆብ ፡ ወልዱ ፡ ወበከየ ፡ ዲበ ፡ ክሳዱ ፡
 
-E Yaaqob entrou até Yeshaq, seu pai, no seu quarto, onde ele se deitava, e os seus dois filhos com ele; e pegou a mão de seu pai e, inclinando-se, beijou-o; e Yeshaq lançou-se ao pescoço de Yaaqob, seu filho, e chorou sobre o seu pescoço.
+E Yaaqob entrou até Yeshaq, seu pai, no seu quarto, onde ele se deitava ali, e os seus dois filhos com ele; e pegou a mão de seu pai e, inclinando-se, beijou-o; e Yeshaq lançou-se ao pescoço de Yaaqob, seu filho, e chorou sobre o seu pescoço.
 
 [Nota J31-N08](#j31-n08)
 
@@ -91,7 +91,7 @@ E contou-lhe que verdadeiramente eles eram seus filhos: E de verdade viste que v
 
 ወቀርቡ ፡ ኀቤሁ ፡ ወተመይጠ ፡ ወሰዐሞሙ ፡ ወሐቀፎሙ ፡ ለኵሎሙ ፡ ኅቡረ ።
 
-E aproximaram-se dele, e ele voltou-se, beijou-os e abraçou-os a todos juntos.
+E aproximaram-se dele, e ele voltou-se, e beijou-os, e abraçou-os a todos juntos.
 
 [Nota J31-N11](#j31-n11)
 
@@ -115,7 +115,7 @@ E voltou-se primeiro para Lewi e começou a abençoá-lo primeiro, e disse-lhe: 
 
 ወየሀብከ ፡ እግዚአብሔር ፡ ለከ ፡ ወለዘርእከ ፡ ዕበየ ፡ ዐባየ ፡ ለክብር ፡ ወኪያከ ፡ ወዘርእከ ፡ ያቅርብ ፡ ኀቤሁ ፡ እምኵሉ ፡ ዘሥጋ ፡ ከመ ፡ ይትለአክ ፡ ውስተ ፡ መቅደሱ ፡ ከመ ፡ መላእክተ ፡ ገጽ ፡ ወከመ ፡ ቅዱሳን ። ከማሆሙ ፡ ይከውን ፡ ዘርኦሙ ፡ ለውሉድከ ፡ ለክብር ፡ ወለዕበይ ፡ ወለቅዳሴ ፡ ወያዕብዮሙ ፡ ውስተ ፡ ኵሉ ፡ ዓለማት ፡
 
-E Egziabher te dê, a ti e à tua descendência, grandeza grande para honra; e a ti e à tua descendência faça aproximar-se dele dentre toda carne, para servir no seu santuário como os anjos da face e como os santos. Como eles será a descendência dos teus filhos, para honra, grandeza e santificação, e os engrandeça por todas as eras.
+E Egziabher te dê, a ti e à tua descendência, grandeza grande para honra; e a ti e à tua descendência faça aproximar-se dele dentre toda carne, para servir no seu santuário como os anjos da face e como os santos. Como eles será a descendência dos teus filhos, para honra, e para grandeza, e para santificação, e os engrandeça por todas as eras.
 
 [Nota J31-N14](#j31-n14)
 
@@ -123,7 +123,7 @@ E Egziabher te dê, a ti e à tua descendência, grandeza grande para honra; e a
 
 ወመኳንንተ ፡ ወመሳፍንተ ፡ ወመላእክተ ፡ ይከውኑ ፡ ለኵሉ ፡ ዘርአ ፡ ውሉደ ፡ ያዕቆብ ፡ ቃሎ ፡ ለእግዚአብሔር ፡ በጽድቅ ፡ ይነግሩ ፡ ወኵሎ ፡ ኵነኔሁ ፡ በጽድቅ ፡ ይኴንኑ ። ወይነግሩ ፡ ፍናዊየ ፡ ለያዕቆብ ፡ ወአሰርየ ፡ ለእስራኤል ፡ በረከቱ ፡ ለእግዚአብሔር ፡ ይትወሀብ ፡ ውስተ ፡ አፉሆሙ ፡ ከመ ፡ ይባርኩ ፡ ኵሎ ፡ ዘርአ ፡ ለፍቁር ።
 
-E serão governantes, juízes e chefes[?] para toda a descendência dos filhos de Yaaqob; a palavra de Egziabher dirão com justiça, e todo o seu julgamento julgarão com justiça. E dirão os meus caminhos a Yaaqob e as minhas veredas a Esrael; a bênção de Egziabher será dada na boca deles, para abençoarem toda a descendência do amado.
+E serão governantes, e juízes, e chefes para toda a descendência dos filhos de Yaaqob; a palavra de Egziabher dirão com justiça, e todo o seu julgamento julgarão com justiça. E dirão os meus caminhos a Yaaqob e as minhas veredas a Esrael; a bênção de Egziabher será dada na boca deles, para abençoarem toda a descendência do amado.
 
 [Nota J31-N15](#j31-n15)
 
@@ -275,7 +275,7 @@ CSCO510 p.169-175/PDF186-192, 31:1. በሠርቀ ፡ ወርኅ: no início do m�
 
 ### J31-N02: Derreteram; despedaçou; carvalho
 
-CSCO510 p.169-175/PDF186-192, 31:2. ወመሰውዎሙ: derreteram-nos (Leslau masawa p.368/PDF420: melt, liquefy, dissolve). É a leitura da maioria dos manuscritos; Charles emendou para entregaram (መጠወ, Leslau maṭṭawa p.374/PDF426: hand over), com Gn 35:4, e o CSCO511 p.201/PDF238 traduz handed over, achando a emenda razoável, talvez por troca já no hebraico entre dar e derreter. O primeiro português seguiu a emenda; o texto de trabalho diz derreteram, e é o que fica, com [?] porque o sentido estranha o contexto. ጣዖት: ídolos (Leslau ṭāʿot p.584/PDF636). Os quatro verbos seguintes têm o mesmo sufixo -o, singular, que retoma ኵሎ, tudo; o primeiro português pôs os nos três primeiros, corrigido. ወጸተሞ: despedaçou (Leslau ṣatama I p.565/PDF617: break into pieces, crush). ወአማስኖ: arruinou (Leslau ʾamāsana p.366/PDF418: spoil, ruin, destroy); o editor nota que Yaaqob não destruiu tudo, pois ainda havia o que esconder; o primeiro português pôs destruiu, ajustado. ድርዮስ: carvalho (Leslau dəryos p.144/PDF196: oak, do grego drys, genitivo dryos), com o artigo do português; o glossário tem ድርስ, carvalho [?], em 13:1. O primeiro português transliterou diryos com [?]. ውስተ ፡ ምድረ ፡ ሰቂሞን: na terra de Saqimon, com a LXX de Gn 35:4. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.169-175/PDF186-192, 31:2. ወመሰውዎሙ: derreteram-nos (Leslau masawa p.368/PDF420: melt, liquefy, dissolve). É a leitura do impresso (CSCO510 p.169/PDF186, linha 8) e da maioria dos manuscritos; o aparato dá ምስውዎሙ, imperativo, em 12 35, e መሰጥዎሙ, arrancaram-nos, em 38; nenhum manuscrito tem entregaram. Charles emendou para entregaram (መጠወ, Leslau maṭṭawa p.374/PDF426: hand over), com Gn 35:4, e o CSCO511 p.201/PDF238 traduz handed over, achando a emenda razoável, talvez por troca já no hebraico entre dar e derreter. O primeiro português seguiu a emenda; o texto de trabalho diz derreteram, e é o que fica, com [?] porque o sentido estranha o contexto. ጣዖት: ídolos (Leslau ṭāʿot p.584/PDF636). Os quatro verbos seguintes têm o mesmo sufixo -o, singular, que retoma ኵሎ, tudo; o primeiro português pôs os nos três primeiros, corrigido. ወጸተሞ: despedaçou (Leslau ṣatama I p.565/PDF617: break into pieces, crush). ወአማስኖ: arruinou (Leslau ʾamāsana p.366/PDF418: spoil, ruin, destroy); o editor nota que Yaaqob não destruiu tudo, pois ainda havia o que esconder; o primeiro português pôs destruiu, ajustado. ድርዮስ: carvalho (Leslau dəryos p.144/PDF196: oak, do grego drys, genitivo dryos), com o artigo do português; o glossário tem ድርስ, carvalho [?], em 13:1. O primeiro português transliterou diryos com [?]. ውስተ ፡ ምድረ ፡ ሰቂሞን: na terra de Saqimon, com a LXX de Gn 35:4. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j31-n03"></a>
 
@@ -353,7 +353,7 @@ CSCO510 p.169-175/PDF186-192, 31:14. ዕበየ ፡ ዐባየ ፡ ለክብር: g
 
 ### J31-N15: Governantes, juízes e chefes
 
-CSCO510 p.169-175/PDF186-192, 31:15. መኳንንት: governantes; መሳፍንት: juízes (Leslau masfən p.488/PDF540: ruler, prince, judge); as duas podem ser príncipe ou juiz. መላእክት: chefes [?]; a mesma palavra é anjos em 31:14; Dillmann dá princeps, dux, o sentido mais provável aqui, mas Ml 2:7 chama o sacerdote de mensageiro do Senhor (CSCO511 p.204/PDF241). ፍናዊየ ... አሰርየ: os meus caminhos ... as minhas veredas, 1ª pessoa: fala de Egziabher dentro da bênção, literal. አሰር: vereda (Leslau ʾaśar p.45/PDF97: path, trace, track). ውስተ ፡ አፉሆሙ: na boca deles; o latim tem à descendência dele (CSCO511 p.204-205/PDF241-242). ፍቁር: o amado.
+CSCO510 p.169-175/PDF186-192, 31:15. መኳንንት: governantes; መሳፍንት: juízes (Leslau masfən p.488/PDF540: ruler, prince, judge); as duas podem ser príncipe ou juiz. መላእክት: chefes (Leslau malʾak p.303/PDF355 col. b: pl. malāʾəkt, messenger, angel, governor, prefect, prince, chief, captain, ruler, commander), como em 15:20 pelo glossário; a mesma palavra é anjos em 31:14. O CSCO511 p.204/PDF241 lê leaders, com Dillmann (princeps, praepositus, dux), e lembra que Ml 2:7 chama o sacerdote de mensageiro do Senhor. O aparato (CSCO510 p.171/PDF188) só traz a grafia መላእክት. Marca [?] retirada na revisão F49. ፍናዊየ ... አሰርየ: os meus caminhos ... as minhas veredas, 1ª pessoa: fala de Egziabher dentro da bênção, literal. አሰር: vereda (Leslau ʾaśar p.45/PDF97: path, trace, track). ውስተ ፡ አፉሆሙ: na boca deles; o latim tem à descendência dele (CSCO511 p.204-205/PDF241-242). ፍቁር: o amado.
 
 <a id="j31-n16"></a>
 

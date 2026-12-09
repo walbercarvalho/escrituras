@@ -1,0 +1,68 @@
+[
+ {
+  "unidade": "27:6",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "[?], [isso]",
+  "novo": ", [isso]",
+  "motivo": "ኀደግዎ é 1ª pessoa: o k da terminação -ku se assimila ao g da raiz e não se escreve (Dillmann §54 e §102), como em ኢኀደግዎሙ de 1:5. A grafia também serviria à 3ª do plural, mas a frase continua na 1ª (አኀድጎ, o deixo).",
+  "evidencia": "ኀደግዎ; CSCO510 p.149/PDF166 linha 12 (sem variante no aparato); Dillmann, Ethiopic Grammar, §54, p.103/PDF140 (ዐረገ por ዐረግከ) e §102, p.206/PDF243 (dillmann-gramatica-consulta.pdf); GLOSSARIO.md linha 389",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "27:6",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "ኀደግዎ: forma do impresso, sem o -ኩ- da 1ª pessoa;",
+  "novo": "ኀደግዎ: forma do impresso (CSCO510 p.149/PDF166, linha 12), sem o -ኩ- escrito; é 1ª pessoa: o k da terminação -ku se assimila ao g da raiz e não se escreve (Dillmann, Ethiopic Grammar, §54, p.103/PDF140, e §102, p.206/PDF243), como ኢኀደግዎሙ em 1:5; a mesma grafia serviria à 3ª do plural, mas a frase decide pela 1ª, com አኀድጎ logo depois;",
+  "motivo": "Nota acompanha o português; o trecho seguinte da nota (o sentido pede...) fica para a proposta A.",
+  "evidencia": "CSCO510 p.149/PDF166; Dillmann p.103/PDF140 e p.206/PDF243",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "27:6",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "e o inglês dá 1ª pessoa sem nota; a dúvida da pessoa continua [?].",
+  "novo": "e o inglês dá 1ª pessoa sem nota. Marca retirada na revisão F49.",
+  "motivo": "Nota acompanha o português.",
+  "evidencia": "Dillmann p.103/PDF140 e p.206/PDF243",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "27:11",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "crescer[?]",
+  "novo": "crescer",
+  "motivo": "O verbo está no Leslau (ʾalhaqa, ʾalhəqa, make grow, com as duas grafias), e a letra ሀ ou ህ não muda o sentido. O que falta no ge’ez é o sufixo de objeto: o te do português deveria ir entre colchetes, [te] faça crescer; como o trecho te abençoe, e te faça crescer é da proposta A de 27:11, a sessão principal põe os colchetes ao aplicá-la.",
+  "evidencia": "ያልህቀ; Leslau ləhqa p.309/PDF361 col. a; CSCO510 p.150/PDF167 linha 9 e aparato 27:11 (ያልህቀ (-ህቅ 9; -ቃ 21) / ያብዝኅከ] ያብዝኅከ / ያልሕቅ 58), ampliados; CSCO511 p.172/PDF209 (may he make you increase, sem nota)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "27:11",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "o impresso não separa ሀ de ህ na sílaba; a forma recebida fica, com [?] (F37).",
+  "novo": "o verbo é ʾalhaqa, ʾalhəqa, bring up, rear, make grow (Leslau ləhqa p.309/PDF361), e o verbete tem as duas grafias do causativo; por isso a terceira letra do impresso, que não separa ሀ de ህ com segurança (CSCO510 p.150/PDF167, linha 9, e lema do aparato, ampliados), não muda o sentido, e a forma recebida fica (F37). Sem sufixo escrito, o te do português vai entre colchetes, pelo paralelo com ይባርከ e ያብዝኅከ. No aparato, 9 tem ያልህቅ, 21 ያልህቃ, e 58 troca a ordem com ያብዝኅከ e escreve ያልሕቅ; o CSCO511 p.172/PDF209 traduz may he make you increase, sem nota. Marca retirada na revisão F49.",
+  "motivo": "Nota acompanha o português; o começo da nota (ያልህቀ: te faça crescer, sem o sufixo de objeto;) fica para a proposta A.",
+  "evidencia": "Leslau p.309/PDF361; CSCO510 p.150/PDF167; CSCO511 p.172/PDF209",
+  "confianca": "média"
+ },
+ {
+  "unidade": "27:19",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Marca posta pela regra do glossário (ሠርቀ ፡ ወርኅ: início do mês [?], na primeira ocorrência de cada capítulo); não é dúvida de leitura. Como 6:1 e 7:2 no lote 6-10.",
+  "evidencia": "GLOSSARIO.md linha 495; lote-06-10/propostas-C.md",
+  "confianca": "alta"
+ }
+]

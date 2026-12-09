@@ -1,0 +1,156 @@
+[
+ {
+  "unidade": "29:1",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "Yosef, que Laba foi",
+  "novo": "Yosef, e Laba foi",
+  "motivo": "O ወ de ወሖረ abre a oração principal depois da temporal (ወኮነ ... እምዘ ...); o que está no português é um que sem palavra própria no ge’ez. F51 e glossário: ወ de apódose é e.",
+  "evidencia": "CSCO510 p.159/PDF176 linhas 8-10 (imagem aberta): ወኮነ ፡ እምዘ ፡ ወለደት ፡ ራሔል ፡ ዮሴፍሃ ፡ ወሖረ ፡ ላባ; GLOSSARIO, regra do ወ de apódose (6:1, 8:10, 15:22)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "29:6",
+  "frente": "A",
+  "tipo": "colchetes",
+  "campo": "portugues",
+  "antigo": "contou[-o] a Yaaqob",
+  "novo": "contou a Yaaqob",
+  "motivo": "ነገሮ tem o sufixo -ኦ no texto, que antecipa ለያዕቆብ (como ልቦ ለላባ em 29:4); não há palavra acrescentada, então os colchetes marcam um acréscimo que não existe. 13:24 (ወነገሮ ለአብራም) está sem colchetes. O apoio inglês tem Laban told Jacob.",
+  "evidencia": "CSCO510 p.160/PDF177 linha 10-11 (imagem aberta): ወነገሮ ፡ ላባ ፡ ለያዕቆብ; CSCO511 p.185/PDF222 (imagem aberta)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "29:7",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "a Laba naquele dia",
+  "novo": "a Laba neste dia",
+  "motivo": "በዛቲ ፡ ዕለት tem o demonstrativo próximo ዛቲ; o livro verte por neste dia (2:30, 24:25, 34:19, 36:15, 36:18, 50:9). Naquele dia seria በይእቲ ፡ ዕለት.",
+  "evidencia": "CSCO510 p.160/PDF177 linha 13 (imagem aberta): ወመሐለ ፡ ያዕቆብ ፡ ለላባ ፡ በዛቲ ፡ ዕለት",
+  "confianca": "média"
+ },
+ {
+  "unidade": "29:9",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "E antes chamavam",
+  "novo": "E antes, porém, chamavam",
+  "motivo": "ወቀዲሙሰ: o -ሰ de contraste caiu; glossário: -ሰ é porém (8:30, 10:35, 15:32, 19:13, 23:10, 24:7), como em 27:26 (ወቀዲሙሰ ... mas antes).",
+  "evidencia": "CSCO510 p.161/PDF178 linha 1 do v.9 (imagem aberta): ወቀዲሙሰ ፡ ይጼውዕዎ",
+  "confianca": "média"
+ },
+ {
+  "unidade": "29:10",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "Qaranaem, Astaros, Adrao, Misur e Bewon",
+  "novo": "Qaranaem e Astaros e Adrao e Misur e Bewon",
+  "motivo": "Cada nome da lista tem o seu ወ no ge’ez (ወአስጠሮስ ፡ ወአድራኦ ፡ ወሚሱር ፡ ወቤዎን); só o último ficou com e. F51. Contagem do versículo: ወ 6, e 3.",
+  "evidencia": "CSCO510 p.161/PDF178 linhas 7-8 (imagem aberta): ቀራናኤም ፡ ወአስጠሮስ ፡ ወአድራኦ ፡ ወሚሱር ፡ ወቤዎን",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "29:13",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "e nesse dia Esaw",
+  "novo": "e neste dia Esaw",
+  "motivo": "በዝ ፡ ዕለት tem o demonstrativo próximo ዝ; mesma regra de 29:7 (neste dia).",
+  "evidencia": "CSCO510 p.162/PDF179 linha 1 (imagem aberta): ወበዝ ፡ ዕለት ፡ በጽሐ ፡ ኀቤሁ ፡ ዔሳው",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "29:13",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "e Yaaqob habitou em cabanas",
+  "novo": "e Yaaqob, porém, habitou em cabanas",
+  "motivo": "ወያዕቆብሰ: o -ሰ de contraste (Esaw foi para Siir, Yaaqob ficou) caiu; glossário: -ሰ é porém; em 28:3 o mesmo ወያዕቆብሰ.",
+  "evidencia": "CSCO510 p.162/PDF179 linhas 3-4 (imagem aberta): ወያዕቆብሰ ፡ ኀደረ ፡ በምጽላላት",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "29:14",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "neste jubileu,",
+  "novo": "neste jubileu, porém,",
+  "motivo": "A análise marcou በዝኢዮቤልውስ como ዝ + ኢዮቤልው + -ስ enfático, e o português não traz o -ስ. Pelo glossário, -ሰ é porém; o contraste aqui é fraco, por isso confiança baixa. Se Walber preferir não marcar, a nota deveria dizer que o -ስ não entra.",
+  "evidencia": "CSCO510 p.162/PDF179 linha 5 (imagem aberta): ዘኃምስ ፡ ሱባዔ ፡ በዝኢዮቤልውስ ፡ ዐደወ; analise.md 29:14",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "29:15",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "alimento, carne",
+  "novo": "alimento e carne",
+  "motivo": "ወሥጋ: o ወ caiu. A lista do ge’ez tem ወ antes de cada item (ወሲሲተ ፡ ወሥጋ ፡ ወስቴ ፡ ወሐሊበ ፡ ወቅብአ ፡ ወኀብስተ); o português agrupou em pares. F51; contagem: ወ 8, e 6.",
+  "evidencia": "CSCO510 p.162/PDF179 linhas 7-9 (imagem aberta): ልብሰ ፡ ወሲሲተ ፡ ወሥጋ ፡ ወስቴ",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "29:15",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "bebida, leite",
+  "novo": "bebida e leite",
+  "motivo": "ወሐሊበ: o ወ caiu (segunda queda da lista; não se sobrepõe à anterior).",
+  "evidencia": "CSCO510 p.162/PDF179 linhas 8-9 (imagem aberta): ወስቴ ፡ ወሐሊበ ፡ ወቅብአ",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "29:16",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "dos meses, entre a lavra",
+  "novo": "dos meses, e entre a lavra",
+  "motivo": "ወማእከለ ፡ ሐሪስ: o ወ que abre a segunda cláusula caiu. Contagem do versículo: ወ 7, e 5.",
+  "evidencia": "CSCO510 p.162/PDF179 linha 10 (imagem aberta, ampliada): ለአውራኅ ፡ ወማእከለ ፡ ሐሪስ ፡ ወለዐፂድ",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "29:16",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "a ceifa, entre a estação",
+  "novo": "a ceifa, e entre a estação",
+  "motivo": "ወማእከለ ፡ ጸዳይ: o ወ caiu (segunda queda do versículo).",
+  "evidencia": "CSCO510 p.162/PDF179 linha 11 (imagem aberta, ampliada): ወማእከለ ፡ ጸዳይ ፡ ወዝናም",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "29:18",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "e deixou Yeshaq, seu pai",
+  "novo": "e abandonou Yeshaq, seu pai",
+  "motivo": "ኀደገ com pessoa por objeto: abandonar (GLOSSARIO, regra da revisão da coerência; 22:29, 23:11). Aqui há desamparo: Esaw sobe a Sir e deixa o pai sozinho (ባሕቲቶ); não é o caso exceção de 3:7.",
+  "evidencia": "CSCO510 p.163/PDF180 linha 3-4 (imagem aberta): ወኀደገ ፡ ይስሐቅሃ ፡ አባሁ ፡ ውስተ ፡ ዐዘቅተ ፡ መሐላ ፡ ባሕቲቶ",
+  "confianca": "média"
+ },
+ {
+  "unidade": "29:6",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Achado sem troca: ከመ ፡ ያሕሥም (que fizesse mal) está vertido pelo infinitivo não o deixou fazer mal; a conjunção não aparece como palavra, mas o sentido (permitir que) está inteiro e a construção é corrente em português. A triagem apontou ከመ; não proponho troca.",
+  "evidencia": "CSCO510 p.160/PDF177 linhas 8-9 (imagem aberta): ወኢኀደጎ ፡ እግዚአብሔር ፡ ከመ ፡ ያሕሥም",
+  "confianca": "baixa"
+ }
+]

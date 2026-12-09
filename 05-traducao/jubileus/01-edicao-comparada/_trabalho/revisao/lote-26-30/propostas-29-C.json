@@ -1,0 +1,13 @@
+[
+ {
+  "unidade": "29:14",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "mss. 12 39 42 47 48 têm ዐመ, floresta, e o editor traduz a floresta de Acrabim; Dillmann e Berger leem só até.",
+  "novo": "mss. 12 39 42 47 48 têm ኣመ, com ā, que o CSCO511 p.188/PDF225 toma pela palavra floresta, igual a ዖም; o editor lê አመ como erro de cópia de ኣመ, as duas difíceis de distinguir em algumas mãos, e traduz a floresta de Acrabim; Littmann também leu Walde, floresta; Dillmann e Berger leem só até. O Leslau tem ʿom ዖም, tree, grove, forest, woodland (p.62/PDF114), e a busca por forest na camada de texto não achou ኣም; na imagem do aparato (CSCO510 p.162/PDF179) não se separa com segurança አ de ኣ. A antiga leitura ዐመ desta nota não se confirma.",
+  "motivo": "A dúvida continua; a nota corrigia a variante para ዐመ, mas o CSCO511 imprime ኣመ e o aparato não mostra ዐ.",
+  "evidencia": "ወእስከ ፡ አመ ፡ አቅራቢት; CSCO510 p.162/PDF179 linha 6 e aparato 29:14 (አመ] ኣመ 12 39 42 47 48; እም 58), ampliado a 14x; CSCO511 p.188/PDF225 (forest: ... a misspelling of the word ኣመ (forest [= ዖም])); Leslau ʿom p.62/PDF114 col. b",
+  "confianca": "média"
+ }
+]

@@ -35,7 +35,7 @@ E naqueles dias Rahel concebeu Benyam, seu filho; e Yaaqob contou a partir dele 
 
 ወአመ ፡ ዐሡሩ ፡ ወኀሙሱ ፡ ለዝ ፡ ወርኅ ፡ አብአ ፡ ውስተ ፡ ምሥዋዕ ፡ አስዋረ ፡ እምአልህምት ፡ ዐሠርተ ፡ ወአርባዕተ ፡ ወአብሐኰ ፡ ዕሥራ ፡ ወሰማኒተ ፡ ወአባግዐ ፡ አርብዓ ፡ ወተስዐተ ፡ ወመሓስአ ፡ ስሳ ፡ ወመሓስአ ፡ ጠሊ ፡ ዕሥራ ፡ ወተስዐተ ፡ ጽንሐሐ ፡ ውስተ ፡ ምሥዋዕ ፡ ወቍርባነ ፡ ሥሙረ ፡ ለመዓዛ ፡ ሠናይ ፡ ቅድመ ፡ አምላክ ።
 
-E no dia quinze deste mês trouxe ao altar catorze touros dentre os bois, vinte e oito carneiros, quarenta e nove ovelhas, sessenta crias e vinte e nove cabritos, oferta queimada sobre o altar e oferta agradável para bom aroma diante de Amlak.
+E no dia quinze deste mês trouxe ao altar catorze touros dentre os bois, e vinte e oito carneiros, e quarenta e nove ovelhas, e sessenta crias e vinte e nove cabritos, oferta queimada sobre o altar e oferta agradável para bom aroma diante de Amlak.
 
 [Nota J32-N04](#j32-n04)
 
@@ -51,7 +51,7 @@ Este [é] o seu dom, do voto que fizera, de dar o dízimo, com os sacrifícios d
 
 ወሶበ ፡ በልዖ ፡ እሳት ፡ የዐጥን ፡ ስኂነ ፡ ዲቤሁ ፡ ለእሳት ፡ መልዕልቶ ። ወለመሥዋዕተ ፡ መድኃኒት ፡ አስዋረ ፡ ክልኤተ ፡ ወአብሐኰ ፡ አርባዕተ ፡ ወአባግዐ ፡ አርባዕተ ፡ ዳቤላተ ፡ አርባዕተ ፡ አባግዐ ፡ ዘዘ ፡ ዓመት ፡ ክልኤተ ፡ ወመሓስአ ፡ ጠሊ ፡ ክልኤተ ። ከመዝ ፡ ይገብር ፡ እንተ ፡ ጸብሐት ፡ ሰቡዐ ፡ መዋዕለ ፡
 
-E quando o fogo o comeu, queimava incenso sobre o fogo, por cima dele. E para sacrifício de salvação: dois touros, quatro carneiros, quatro ovelhas, quatro bodes, duas ovelhas de um ano cada e dois cabritos. Assim fazia, [cada manhã] que amanhecia[?], sete dias.
+E quando o fogo o comeu, queimava incenso sobre o fogo, por cima dele. E para sacrifício de salvação: dois touros, e quatro carneiros, e quatro ovelhas, quatro bodes, duas ovelhas de um ano cada e dois cabritos. Assim fazia, ao amanhecer, sete dias.
 
 [Nota J32-N06](#j32-n06)
 
@@ -99,7 +99,7 @@ Essa ordenança [está] escrita, para cumpri-la ano após ano: comer o dízimo d
 
 እስመ ፡ በዓመቲሁ ፡ ይትበላዕ ፡ ዘርእ ፡ እስከ ፡ አመ ፡ መዋዕለ ፡ ሐሪፍ ፡ ዘርአ ፡ ዓመት ፡ ወወይን ፡ እስከ ፡ አመ ፡ መዋዕለ ፡ ወይን ፡ ወለዘይት ፡ እስከ ፡ አመ ፡ መዋዕለ ፡ ጊዜ ፡ መዋዕሊሁ ።
 
-Pois no seu ano se come a semente, até os dias da colheita[?] da semente do ano; e o vinho, até os dias do vinho; e quanto ao óleo, até os dias do tempo dos seus dias.
+Pois no seu ano se come a semente, até os dias de colher[?] a semente do ano; e o vinho, até os dias do vinho; e quanto ao óleo, até os dias do tempo dos seus dias.
 
 [Nota J32-N12](#j32-n12)
 
@@ -107,7 +107,7 @@ Pois no seu ano se come a semente, até os dias da colheita[?] da semente do ano
 
 ኵሉ ፡ ዘይተርፍ ፡ እምኔሁ ፡ ወዘይበሊ ፡ ይኩን ፡ ስኡበ ፡ በእሳት ፡ የዐይ ፡ እስመ ፡ ኮነ ፡ ርኩሰ ፡
 
-Tudo o que sobrar dele e envelhecer seja contaminado; seja queimado no fogo, pois tornou-se impuro.
+Tudo o que sobrar dele e o que envelhecer seja contaminado; seja queimado no fogo, pois tornou-se impuro.
 
 [Nota J32-N13](#j32-n13)
 
@@ -147,7 +147,7 @@ E Egziabher apareceu-lhe de noite, e abençoou-o e disse-lhe: Não se chamará o
 
 ወይቤሎ ፡ ካዕበ ፡ አነ ፡ ውእቱ ፡ እግዚአብሔር ፡ ዘፈጠርኩ ፡ ሰማየ ፡ ወምድረ ፡ ወአልህቀከ ፡ ወአበዝኀከ ፡ ፈድፋደ ፡ ጥቀ ፡ ወነገሥት ፡ እምኔከ ፡ ይከውኑ ፡ ወይኴንኑ ፡ በኵለሄ ፡ ወእደ ፡ ኬደ ፡ አሰረ ፡ ውሉደ ፡ ሰብእ ።
 
-E disse-lhe outra vez: Eu sou Egziabher, que criei o céu e a terra; e te farei crescer e te multiplicarei muitíssimo; e reis de ti haverá, e governarão em toda parte, onde pisou o rastro dos filhos dos humanos[?].
+E disse-lhe outra vez: Eu sou Egziabher, que criei o céu e a terra; e te farei crescer e te multiplicarei muitíssimo, muito; e reis de ti haverá, e governarão em toda parte, onde pisou o rastro dos filhos dos humanos[?].
 
 [Nota J32-N18](#j32-n18)
 
@@ -251,7 +251,7 @@ E de noite, no dia vinte e três deste mês, morreu Dibora, ama de Rebqa; e sepu
 
 ወሖረት ፡ ርብቃ ፡ ወገብአት ፡ ውስተ ፡ ቤት ፡ ኀበ ፡ አቡሁ ፡ ይስሐቅ ። ወፈነወ ፡ ያዕቆብ ፡ በእዴሃ ፡ አብሐኰ ፡ ወደቤላተ ፡ ወአባግዐ ፡ ከመ ፡ ትግበር ፡ ለአቡሁ ፡ መብልዐ ፡ ዘከመ ፡ ይፈቅድ ።
 
-E Rebqa foi e voltou para a casa, para junto do pai dele, Yeshaq. E Yaaqob enviou pela mão dela carneiros, bodes e ovelhas, para que ela fizesse para o pai dele comida como ele quer.
+E Rebqa foi e voltou para a casa, para junto do pai dele, Yeshaq. E Yaaqob enviou pela mão dela carneiros e bodes e ovelhas, para que ela fizesse para o pai dele comida como ele quer.
 
 [Nota J32-N31](#j32-n31)
 
@@ -267,7 +267,7 @@ E foi atrás da sua mãe até chegar perto da terra de Kabratan, e habitou ali.
 
 ወወለደት ፡ ራሔል ፡ በሌሊት ፡ ወልደ ፡ ወጸውዐት ፡ ስሞ ፡ ወልደ ፡ ሕማምየ ፡ እስመ ፡ ዐጸበት ፡ ሶበ ፡ ትወልዶ ፡ ወአቡሁሰ ፡ ጸውዐ ፡ ስሞ ፡ ብንያምሃ ። አመ ፡ ዐሡሩ ፡ ወአሚሩ ፡ ለወርኅ ፡ ሳምን ። በዓመት ፡ አሐዱ ፡ ዘሱባዔ ፡ ሳድስ ፡ ዘዝንቱ ፡ ኢዮቤልውን ።
 
-E Rahel deu à luz de noite um filho, e chamou o seu nome Filho da Minha Dor, pois teve dificuldade quando o dava à luz; mas o seu pai chamou o seu nome Benyam, no dia onze do oitavo mês, no primeiro ano da sexta semana deste jubileu.
+E Rahel deu à luz de noite um filho, e chamou o seu nome Filho da Minha Dor, pois teve dificuldade quando o dava à luz; e o seu pai, porém, chamou o seu nome Benyam, no dia onze do oitavo mês, no primeiro ano da sexta semana deste jubileu.
 
 [Nota J32-N33](#j32-n33)
 
@@ -297,7 +297,7 @@ CSCO510 p.175-181/PDF192-198, 32:2. ጌሰ: madrugou, como 26:4. ዐሠረ: deu 
 
 ### J32-N03: Contou; sobre Lewi; encheu as suas mãos
 
-CSCO510 p.175-181/PDF192-198, 32:3. ኆለቈ: contou (Leslau ḫwallaqwa p.261/PDF313: count, number, also consider). ወልዶ: o seu filho, singular do texto; o latim e o CSCO511 p.209/PDF246 leem os seus filhos, e VanderKam supõe erro de cópia. ወዐርገ ፡ ወወረደ ፡ ላዕሌሁ ፡ ለሌዊ: e subiu e desceu sobre ele, sobre Lewi[?]; o sujeito não está dito; o latim tem cecidit leuui in sortem dei, e ወረደ pode ser o verbo da sorte que cai: a contagem caiu sobre Lewi (CSCO511 p.209/PDF246, contra a emenda de Charles). Fica [?] porque o sujeito e o sentido exato da contagem às avessas não estão no texto. ወመልአ ፡ እደዊሁ: e encheu as suas mãos, expressão hebraica para consagrar sacerdote (Ex 28:41; 29:9); fica literal, com este sentido em nota.
+CSCO510 p.175-181/PDF192-198, 32:3. ኆለቈ: contou (Leslau ḫwallaqwa p.261/PDF313: count, number, also consider). ወልዶ: o seu filho, singular do texto; o latim e o CSCO511 p.209/PDF246 leem os seus filhos, e VanderKam supõe erro de cópia. ወዐርገ ፡ ወወረደ ፡ ላዕሌሁ ፡ ለሌዊ: e subiu e desceu sobre ele, sobre Lewi[?]; o sujeito não está dito; o latim tem cecidit leuui in sortem dei, e ወረደ pode ser o verbo da sorte que cai: a contagem caiu sobre Lewi (CSCO511 p.209/PDF246, contra a emenda de Charles). Fica [?] porque o sujeito e o sentido exato da contagem às avessas não estão no texto. O aparato (CSCO510 p.175/PDF192, ampliado) tem ላዕለ ፡ ሌዊ, sobre Lewi, sem o sufixo, em 39 42 47 48 58, e ያዕቆብሃ, com o -ሃ de objeto, em 21 39 42 47 48 63, o que faria de Yaaqob o objeto de contou. O CSCO511 p.209/PDF246 admite it (a sorte, a lista) como sujeito de subiu, com Rönsch, e não vê motivo para mudar o texto. ወመልአ ፡ እደዊሁ: e encheu as suas mãos, expressão hebraica para consagrar sacerdote (Ex 28:41; 29:9); fica literal, com este sentido em nota.
 
 <a id="j32-n04"></a>
 
@@ -313,9 +313,9 @@ CSCO510 p.175-181/PDF192-198, 32:5. መባእ: dom, oferenda (Leslau mabāʾ p.1
 
 <a id="j32-n06"></a>
 
-### J32-N06: Incenso; cada manhã
+### J32-N06: Incenso; ao amanhecer
 
-CSCO510 p.175-181/PDF192-198, 32:6. የዐጥን ፡ ስኂነ: queimava incenso, como 16:23; o latim omite. አስዋረ: touros, como 32:4. ዳቤላተ: bodes, grafia do texto. እንተ ፡ ጸብሐት: literal a que amanheceu (Leslau ṣabḥa p.545/PDF597: become morning, dawn; ṣəbḥat, dawning); o Leslau não registra a locução, e o CSCO511 p.210/PDF247 lê daily. O português põe [cada manhã] que amanhecia[?] e mantém a dúvida. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.175-181/PDF192-198, 32:6. የዐጥን ፡ ስኂነ: queimava incenso, como 16:23; o latim omite. አስዋረ: touros, como 32:4. ዳቤላተ: bodes, grafia do texto. እንተ ፡ ጸብሐት: ao amanhecer, literal a que amanheceu. O Leslau registra a locução: ʾənta ṣəbḥat [K], at dawn, e ʾənta ṣabiḥo, at dawn, in the morning (Leslau ṣbḥ I, ṣabḥa p.545/PDF597 col. b: become morning, dawn; ṣəbḥat, dawning). O impresso escreve ጸ, de primeira ordem (CSCO510 p.176/PDF193, linha 9), e não ጽ, como a transliteração ṣəbḥat do Leslau; o aparato tem ጸብሐ, masculino, em 17t 25 39 42 47 48, ጸባሐት em 44 e ጸብሕ em 58. O CSCO511 p.210/PDF247 lê daily. A repetição por sete dias está no texto (ሰቡዐ ፡ መዋዕለ). O primeiro português e a primeira revisão punham [cada manhã] que amanhecia[?]; marca [?] retirada na revisão F49. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j32-n07"></a>
 
@@ -339,7 +339,7 @@ CSCO510 p.175-181/PDF192-198, 32:9. ተክህነ: exerceu o sacerdócio (Leslau 
 
 ### J32-N10: Dízimo outra vez
 
-CSCO510 p.175-181/PDF192-198, 32:10. ዳግመ: outra vez; com outra forma, em alguns manuscritos, um segundo dízimo (CSCO511 p.211/PDF248). ዐቅም: limite, como no glossário.
+CSCO510 p.175-181/PDF192-198, 32:10. ካዕበ: outra vez; com a forma ዓሥራተ, acusativo, em alguns manuscritos (9 12 17 38), seria dar um segundo dízimo (CSCO511 p.211/PDF248). ዐቅም: limite, como no glossário.
 
 <a id="j32-n11"></a>
 
@@ -349,9 +349,9 @@ CSCO510 p.175-181/PDF192-198, 32:11. ውእቱ ፡ ሥርዐት ፡ ጽሑፍ: e
 
 <a id="j32-n12"></a>
 
-### J32-N12: Colheita; quanto ao óleo
+### J32-N12: Colher; quanto ao óleo
 
-CSCO510 p.175-181/PDF192-198, 32:12. ሐሪፍ: colheita[?]; o Leslau dá legumes, semente de legumes, e sugere a origem o que se colhe cedo (Leslau ḥarif p.242/PDF294). Os manuscritos variam: ሐሪፍ, colher, em uns, e ኀሊፍ, passar, em outros; Dillmann, Goldmann, Hartom e Berger escolhem passar, e o CSCO511 p.211/PDF248 escolhe colher pelo contexto. O texto de trabalho tem ሐሪፍ, e fica [?]. ወለዘይት: e quanto ao óleo, com o ለ de tópico; ዘይት é oliveira, azeitona e azeite; o primeiro português não verteu o ለ, corrigido. መዋዕለ ፡ ጊዜ ፡ መዋዕሊሁ: os dias do tempo dos seus dias, literal; o sentido é o tempo próprio do óleo. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.175-181/PDF192-198, 32:12. ሐሪፍ ፡ ዘርአ ፡ ዓመት: de colher[?] a semente do ano; ሐሪፍ é infinitivo e ዘርአ é o seu objeto no acusativo (CSCO511 p.211/PDF248, contra a emenda de Charles para ሐረፈ). O Leslau tem ḥarif só como substantivo, legumes, semente de legumes, e sugere a origem o que se colhe cedo, com o árabe ḥarafa, colher fruta (Leslau ḥarif p.242/PDF294 col. a); o verbo ge’ez ḥarafa II é esmagar, moer, arrancar uma folha do alto (p.241/PDF293 col. b). O aparato (CSCO510 p.177/PDF194) tem ኀለፈ, passou, em 9 17 38 63, ቀዳሚ, primeiro, em 21 39c 42 47 48, e omite a palavra em 12 39t 58; Dillmann, Goldmann, Hartom e Berger escolhem passar, e o CSCO511 escolhe colher pelo contexto das colheitas. O texto de trabalho tem ሐሪፍ, e fica [?]. ወለዘይት: e quanto ao óleo, com o ለ de tópico; ዘይት é oliveira, azeitona e azeite; o primeiro português não verteu o ለ, corrigido. መዋዕለ ፡ ጊዜ ፡ መዋዕሊሁ: os dias do tempo dos seus dias, literal; o sentido é o tempo próprio do óleo. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j32-n13"></a>
 
@@ -387,7 +387,7 @@ CSCO510 p.175-181/PDF192-198, 32:17. ባሕቲቶ: somente; Charles emendou para
 
 ### J32-N18: Onde pisou o rastro
 
-CSCO510 p.175-181/PDF192-198, 32:18. ወእደ ፡ ኬደ ፡ አሰረ ፡ ውሉደ ፡ ሰብእ: onde pisou o rastro dos filhos dos humanos[?]; o CSCO511 p.213/PDF250 traduz wherever mankind has set foot e dá em nota o mesmo literal; o latim tem uestigium pedum. O sujeito de pisou não está claro, e a [?] fica.
+CSCO510 p.175-181/PDF192-198, 32:18. ወእደ ፡ ኬደ ፡ አሰረ ፡ ውሉደ ፡ ሰብእ: onde pisou o rastro dos filhos dos humanos[?]; o CSCO511 p.213/PDF250 traduz wherever mankind has set foot e dá em nota o mesmo literal; o latim tem uestigium pedum. ኬደ: pisar (Leslau kyd I, keda p.301/PDF353 col. a: tread, tread down, trample; kidat, footstep). አሰረ termina em -a, que pode ser o acusativo (objeto: onde [alguém] pisou o rastro) ou o estado construto diante de ውሉደ ፡ ሰብእ (sujeito: onde o rastro dos filhos dos humanos pisou); o CSCO511 dá por literal the footsteps of mankind have trod, e Dillmann verteu calcaverit vestigium filiorum hominis. O aparato (CSCO510 p.178/PDF195) tem ኬዶ, pisou-o, em 38, e ወይከይዱ, e pisarão, em 21. O português deixa a mesma ambiguidade, e a [?] fica.
 
 <a id="j32-n19"></a>
 

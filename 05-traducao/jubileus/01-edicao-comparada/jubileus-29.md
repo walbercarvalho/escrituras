@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወኮነ ፡ እምዘ ፡ ወለደት ፡ ራሔል ፡ ዮሴፍሃ ፡ ወሖረ ፡ ላባ ፡ ይቅርጽ ፡ አባግዒሁ ፡ እስመ ፡ ርሑቅ ፡ ሀለዋ ፡ እምኀቤሁ ፡ ምሕዋረ ፡ ሠሉስ ፡ ዕለት ።
 
-E aconteceu, depois que Rahel deu à luz Yosef, que Laba foi tosquiar as suas ovelhas, pois elas estavam longe dele, caminho de três dias.
+E aconteceu, depois que Rahel deu à luz Yosef, e Laba foi tosquiar as suas ovelhas, pois elas estavam longe dele, caminho de três dias.
 
 [Nota J29-N01](#j29-n01)
 
@@ -51,7 +51,7 @@ E no sétimo ano da quarta semana Yaaqob voltou-se para Galaad, no primeiro mês
 
 ወኢኀደጎ ፡ እግዚአብሔር ፡ ከመ ፡ ያሕሥም ፡ ላዕለ ፡ ያዕቆብ ፡ እስመ ፡ አስተርአዮ ፡ በሕልም ፡ ሌሊተ ፡ ወነገሮ ፡ ላባ ፡ ለያዕቆብ ።
 
-E Egziabher não o deixou fazer mal contra Yaaqob, pois lhe apareceu em sonho de noite; e Laba contou[-o] a Yaaqob.
+E Egziabher não o deixou fazer mal contra Yaaqob, pois lhe apareceu em sonho de noite; e Laba contou a Yaaqob.
 
 [Nota J29-N06](#j29-n06)
 
@@ -59,7 +59,7 @@ E Egziabher não o deixou fazer mal contra Yaaqob, pois lhe apareceu em sonho de
 
 ወአመ ፡ ዐሡሩ ፡ ወሐሙሱ ፡ ለውእቱ ፡ መዋዕል ፡ ገብረ ፡ ያዕቆብ ፡ ግዝአ ፡ ለላባ ፡ ወለኵሎሙ ፡ እለ ፡ መጽኡ ፡ ምስሌሁ ፡ ወመሐለ ፡ ያዕቆብ ፡ ለላባ ፡ በዛቲ ፡ ዕለት ፡ ወላባሂ ፡ ለያዕቆብ ፡ ከመ ፡ ኢይትዐደው ፡ አሐዱ ፡ ካልኦ ፡ በእከይ ፡ በደብረ ፡ ገለአድ ።
 
-E no décimo quinto [dia] daqueles dias, Yaaqob fez um banquete para Laba e para todos os que vieram com ele; e Yaaqob jurou a Laba naquele dia, e Laba também a Yaaqob, que um não passasse contra o outro com maldade no monte Galaad.
+E no décimo quinto [dia] daqueles dias, Yaaqob fez um banquete para Laba e para todos os que vieram com ele; e Yaaqob jurou a Laba neste dia, e Laba também a Yaaqob, que um não passasse contra o outro com maldade no monte Galaad.
 
 [Nota J29-N07](#j29-n07)
 
@@ -75,7 +75,7 @@ E fez ali um montão para testemunho; por isso foi chamado o nome daquele lugar 
 
 ወቀዲሙሰ ፡ ይጼውዕዎ ፡ ለምድረ ፡ ገለአድ ፡ ምድረ ፡ ራፋኤል ፡ እስመ ፡ ምድረ ፡ ራፋኤም ፡ ይእቲ ። ወተወልዱ ፡ ራፋኤም ፡ ረዐይት ፡ እለ ፡ ዕሥር ፡ በእመት ፡ ወትስዕ ፡ በእመት ፡ ወስምን ፡ በእመት ፡ ወእስከ ፡ ስብዕ ፡ በእመት ፡ ውእቱ ፡ ኑኆሙ ።
 
-E antes chamavam a terra de Galaad terra de Rafael, pois ela é terra dos Rafaem; e os Rafaem nasceram gigantes, cuja altura era de dez côvados, e nove côvados, e oito côvados, e até sete côvados.
+E antes, porém, chamavam a terra de Galaad terra de Rafael, pois ela é terra dos Rafaem; e os Rafaem nasceram gigantes, cuja altura era de dez côvados, e nove côvados, e oito côvados, e até sete côvados.
 
 [Nota J29-N09](#j29-n09)
 
@@ -83,7 +83,7 @@ E antes chamavam a terra de Galaad terra de Rafael, pois ela é terra dos Rafaem
 
 ወመኃድሪሆሙ ፡ እምነ ፡ ምድረ ፡ ውሉደ ፡ አሞን ፡ እስከ ፡ ደብረ ፡ ኤርሞን ፡ ወቤተ ፡ መንግሥቶሙ ፡ ቀራናኤም ፡ ወአስጠሮስ ፡ ወአድራኦ ፡ ወሚሱር ፡ ወቤዎን ።
 
-E as suas moradas [iam] desde a terra dos filhos de Amon até o monte Ermon; e a casa do seu reino: Qaranaem, Astaros, Adrao, Misur e Bewon.
+E as suas moradas [iam] desde a terra dos filhos de Amon até o monte Ermon; e a casa do seu reino: Qaranaem e Astaros e Adrao e Misur e Bewon.
 
 [Nota J29-N10](#j29-n10)
 
@@ -107,7 +107,7 @@ E Yaaqob despediu Laba, e ele foi à Maspetomya, terra do oriente; e Yaaqob tamb
 
 ወተዐደወ ፡ ኢያቦክሃ ፡ በታስዕ ፡ ወርኅ ፡ አመ ፡ ዐሡሩ ፡ ወአሚሩ ። ወበዝ ፡ ዕለት ፡ በጽሐ ፡ ኀቤሁ ፡ ዔሳው ፡ እኁሁ ፡ ወተኳነኑ ፡ ወሖረ ፡ እምኀቤሁ ፡ ምድረ ፡ ሲኢር ፡ ወያዕቆብሰ ፡ ኀደረ ፡ በምጽላላት ።
 
-E atravessou o Iyabok no nono mês, no décimo primeiro [dia]; e nesse dia Esaw, seu irmão, chegou até ele, e reconciliaram-se; e ele foi de junto dele à terra de Siir, e Yaaqob habitou em cabanas.
+E atravessou o Iyabok no nono mês, no décimo primeiro [dia]; e neste dia Esaw, seu irmão, chegou até ele, e reconciliaram-se; e ele foi de junto dele à terra de Siir, e Yaaqob, porém, habitou em cabanas.
 
 [Nota J29-N13](#j29-n13)
 
@@ -115,7 +115,7 @@ E atravessou o Iyabok no nono mês, no décimo primeiro [dia]; e nesse dia Esaw,
 
 ወበዓመት ፡ ቀዳሚ ፡ ዘኃምስ ፡ ሱባዔ ፡ በዝኢዮቤልውስ ፡ ዐደወ ፡ ዮርዳኖስ ፡ ወኀደረ ፡ ማዕዶተ ፡ ዮርዳኖስ ፡ ወይሬዒ ፡ አባግዒሁ ፡ እምባሕረ ፡ ፈሐሐት ፡ እስከ ፡ ቤተ ፡ ሳን ፡ ወእስከ ፡ ዶታኢም ፡ ወእስከ ፡ አመ ፡ አቅራቢት ።
 
-E no primeiro ano da quinta semana, neste jubileu, atravessou o Yordanos e habitou além do Yordanos; e apascentava as suas ovelhas desde o mar de Fahahat até Beta San, e até Dotaim, e até ame[?] Aqrabit.
+E no primeiro ano da quinta semana, neste jubileu, porém, atravessou o Yordanos e habitou além do Yordanos; e apascentava as suas ovelhas desde o mar de Fahahat até Beta San, e até Dotaim, e até ame[?] Aqrabit.
 
 [Nota J29-N14](#j29-n14)
 
@@ -123,7 +123,7 @@ E no primeiro ano da quinta semana, neste jubileu, atravessou o Yordanos e habit
 
 ወይፌኑ ፡ ለአቡሁ ፡ ለይስሐቅ ፡ እምኵሉ ፡ ጥሪቱ ፡ ልብሰ ፡ ወሲሲተ ፡ ወሥጋ ፡ ወስቴ ፡ ወሐሊበ ፡ ወቅብአ ፡ ወኀብስተ ፡ ሐሊብ ፡ ወእምነ ፡ ተመርተ ፡ ቈላ ።
 
-E enviava a seu pai Yeshaq de todos os seus bens: roupa e alimento, carne e bebida, leite e óleo, e pão de leite, e das tâmaras do vale.
+E enviava a seu pai Yeshaq de todos os seus bens: roupa e alimento e carne e bebida e leite e óleo, e pão de leite, e das tâmaras do vale.
 
 [Nota J29-N15](#j29-n15)
 
@@ -131,7 +131,7 @@ E enviava a seu pai Yeshaq de todos os seus bens: roupa e alimento, carne e bebi
 
 ወለእሙሂ ፡ ለርብቃ ፡ ርብዕ ፡ ለዓመት ፡ ማእከለ ፡ ጊዜያቲሆሙ ፡ ለአውራኅ ፡ ወማእከለ ፡ ሐሪስ ፡ ወለዐፂድ ፡ ወማእከለ ፡ ጸዳይ ፡ ወዝናም ፡ ወማእከለ ፡ ክረምት ፡ ወሐጋይ ፡ ውስተ ፡ ማኅፈዱ ፡ ለአብርሃም ።
 
-E também para sua mãe Rebqa, quatro [vezes] por ano, entre os tempos dos meses, entre a lavra e a ceifa, entre a estação da colheita e a chuva, e entre o inverno e o verão, à torre de Abreham.
+E também para sua mãe Rebqa, quatro [vezes] por ano, entre os tempos dos meses, e entre a lavra e a ceifa, e entre a estação da colheita e a chuva, e entre o inverno e o verão, à torre de Abreham.
 
 [Nota J29-N16](#j29-n16)
 
@@ -147,7 +147,7 @@ Pois Yeshaq voltara do Poço do Juramento, e subira à torre de seu pai Abreham,
 
 እስመ ፡ በመዋዕለ ፡ ሖረ ፡ ያዕቆብ ፡ መስጴጦምያ ፡ ነሥአ ፡ ለርእሱ ፡ ዔሳው ፡ ብእሲተ ፡ መኤሌትሃ ፡ ወለተ ፡ ይስማዔል ፡ ወአስተጋብአ ፡ ኵሎ ፡ መርዔተ ፡ አቡሁ ፡ ወአንስቲያሁ ፡ ወዐርገ ፡ ወኀደረ ፡ ውስተ ፡ ደብረ ፡ ሲር ። ወኀደገ ፡ ይስሐቅሃ ፡ አባሁ ፡ ውስተ ፡ ዐዘቅተ ፡ መሐላ ፡ ባሕቲቶ ።
 
-Pois nos dias em que Yaaqob foi à Maspetomya, Esaw tomou para si [por] mulher Maelet, filha de Yesmael, e reuniu todo o rebanho de seu pai e as suas mulheres, e subiu e habitou no monte Sir; e deixou Yeshaq, seu pai, no Poço do Juramento, sozinho.
+Pois nos dias em que Yaaqob foi à Maspetomya, Esaw tomou para si [por] mulher Maelet, filha de Yesmael, e reuniu todo o rebanho de seu pai e as suas mulheres, e subiu e habitou no monte Sir; e abandonou Yeshaq, seu pai, no Poço do Juramento, sozinho.
 
 [Nota J29-N18](#j29-n18)
 
@@ -251,7 +251,7 @@ CSCO510 p.159-163/PDF176-180, 29:13. ኢያቦክ: Iyabok, pela regra única; o 
 
 ### J29-N14: Fahahat; Beta San; Dotaim; ame Aqrabit
 
-CSCO510 p.159-163/PDF176-180, 29:14. በዝኢዮቤልውስ: neste jubileu. ፈሐሐት: Fahahat, nome do texto de trabalho; Dillmann o chamou nomen dubium; vários manuscritos leem ፍሥሐት, montão (mss. 35 39 48); o latim tem mar Salgado. CSCO511 p.188/PDF225 tem o etíope por corrupto e propõe, como conjectura, mar da Galileia, com o hebraico galil confundido com gal, montão (29:8). ቤተ ፡ ሳን: Beta San (Betsã); ዶታኢም: Dotaim (Dotã); አቅራቢት: Aqrabit (Acrabim). አመ: quando, que não fecha aqui; mss. 12 39 42 47 48 têm ዐመ, floresta, e o editor traduz a floresta de Acrabim; Dillmann e Berger leem só até. A forma recebida fica transliterada, ame, com [?].
+CSCO510 p.159-163/PDF176-180, 29:14. በዝኢዮቤልውስ: neste jubileu. ፈሐሐት: Fahahat, nome do texto de trabalho; Dillmann o chamou nomen dubium; vários manuscritos leem ፍሥሐት, montão (mss. 35 39 48); o latim tem mar Salgado. CSCO511 p.188/PDF225 tem o etíope por corrupto e propõe, como conjectura, mar da Galileia, com o hebraico galil confundido com gal, montão (29:8). ቤተ ፡ ሳን: Beta San (Betsã); ዶታኢም: Dotaim (Dotã); አቅራቢት: Aqrabit (Acrabim). አመ: quando, que não fecha aqui; mss. 12 39 42 47 48 têm ኣመ, com ā, que o CSCO511 p.188/PDF225 toma pela palavra floresta, igual a ዖም; o editor lê አመ como erro de cópia de ኣመ, as duas difíceis de distinguir em algumas mãos, e traduz a floresta de Acrabim; Littmann também leu Walde, floresta; Dillmann e Berger leem só até. O Leslau tem ʿom ዖም, tree, grove, forest, woodland (p.62/PDF114), e a busca por forest na camada de texto não achou ኣም; na imagem do aparato (CSCO510 p.162/PDF179) não se separa com segurança አ de ኣ. A antiga leitura ዐመ desta nota não se confirma. A forma recebida fica transliterada, ame, com [?].
 
 <a id="j29-n15"></a>
 

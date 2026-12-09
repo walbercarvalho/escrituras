@@ -735,3 +735,18 @@ Conferência de F10 no lote V-VII: títulos divinos de II,VI,VII passaram a Mele
 - Entregas: Markdown I-II e seus arquivos de trabalho, propostas, decisões da segunda conferência, aplicação, auditorias, coerência, pendências e relatório. HTML de estudo e leitura fluida gerados de novo; estante regenerada; tabela de nomes conferida e conservada. Os arquivos das outras colunas permaneceram iguais ao histórico.
 - Conferência das entregas: 350 registros, 207 notas e 128 marcas em 103 registros no livro com apêndice; zero falhas no script. As três fontes conservaram os hashes do recebimento. Não houve inspeção visual do HTML nem teste de celular, e a conferência estrutural não é validação filológica.
 - Documentação: GLOSSARIO, REVISAO-PENDENTE, PROGRESSO, DECISOES e este diário atualizados; lição L091. [Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-I-II/RELATORIO.md). Pendente: mostrar o lote a Walber e aguardar seu aval antes de V-VII. O balanço do livro de 07/12 é histórico; a revisão integral ainda não terminou.
+
+## 09/12/2026: revisão F49 de Jubileus, lotes 26-30 e 31-35
+
+- Fonte: CSCO510, p.143-196 (PDF160-213), com o aparato; CSCO511 e Leslau nas páginas citadas nos relatórios.
+- Método: F50 e F52. Dez leitores Sonnet fizeram a frente A, um por capítulo, e dois leitores Opus a frente C, um por lote. A sessão principal julgou cada proposta contra o ge’ez.
+- Leslau aberto pela sessão em imagem: bāḥəttu, p.92/PDF144, para ባሕቱ em 27:6 e 27:26. ባሕቱ não tinha forma fixa no glossário.
+- Lote 26-30: 84 trocas, 46 de 138 versículos com o texto mudado, marcas [?] de 18 para 10.
+- Lote 31-35: 54 trocas, 31 de 137 versículos com o texto mudado, marcas [?] de 15 para 11; uma recusa (35:26, o ወ depois de negação fica "nem").
+- No livro, as marcas [?] passam de 209 para 197.
+- A conferência `contar_e.py` depois da aplicação achou dois "e" que os leitores deixaram passar: 30:22 (ወእመሰ, "E se, porém") e 33:16 (lista ሥርዓት ፡ ወኵነኔ ፡ ወሕግ). Foram corrigidos por propostas da sessão. Os outros 37 avisos eram falso alarme.
+- Cinco títulos de nota repetiam a palavra trocada: 26:8, 27:6, 30:13, 32:6 e 32:12. Foram acertados (L092).
+- Achado de transcrição sem troca: 26:22, ወዐዛ no texto e መዐዛ no lema (F37, forma recebida mantida).
+- Glossário e REVISAO-PENDENTE acertados por gloss_26_35.py e rp_26_35.py. Livro e leitor gerados de novo; verificar.py: 1308 registros, 0 falhas.
+- Relatórios: [lote 26-30](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-26-30/RELATORIO.md) e [lote 31-35](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-31-35/RELATORIO.md). Lição L092.
+- Próximo: lotes 36-40, 41-45 e 46-50.

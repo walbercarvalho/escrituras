@@ -1,0 +1,112 @@
+[
+  {
+    "unidade": "31:2",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "ele o queimou, despedaçou e arruinou",
+    "novo": "ele o queimou, e despedaçou, e arruinou",
+    "motivo": "F51, critério aplicado também às listas (precedente: 13:6, 13:14, 13:23, 13:26 do lote 11-15; 23:12 e seguintes). [lista] Os três verbos têm ወ (ወአውዐዮ ወጸተሞ ወአማስኖ) e o português só trazia o ወ do primeiro e o do último; faltava o de ወጸተሞ.",
+    "evidencia": "ge’ez 31:2 ወአውዐዮ ፡ ወጸተሞ ፡ ወአማስኖ; CSCO510 p.169/PDF186 linha 11, imagem aberta; contagem de ወ: ge’ez 9 (todos conjunção), português 8",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "31:3",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "onde dormira,",
+    "novo": "onde dormira ali,",
+    "motivo": "ኀበ ፡ ኖመ ፡ ህየ: o advérbio ህየ (ali) caiu; a análise de 31:3 escreve onde dormira ali, e 27:19 verte ወኖመ ፡ ህየ por dormiu ali. O ህየ seguinte (levantou ali) está no português.",
+    "evidencia": "ge’ez 31:3 ኀበ ፡ ኖመ ፡ ህየ ፡ ወአቀመ ፡ ህየ; análise 31:3 (onde dormira ali); CSCO510 p.169/PDF186 linha 14, imagem aberta (aparato: ህየ om. 20 38, sem outra variante que afete a posição)",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "31:7",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "Estes são os teus",
+    "novo": "Estes, porém, são os teus",
+    "motivo": "እሉሰ tem a partícula de contraste -ሰ, que caiu (L083). O livro a verte por porém (GLOSSARIO, revisão 6-15 e 16-25: 8:30, 10:35, 15:32, 19:13, 19:14, 23:10, 24:7). Confiança média porque aqui o -ሰ está numa pergunta e a análise de 31:7 não o marcou; em 31:9 a mesma pergunta vem sem -ሰ (ውሉድከሁ ፡ እሉ).",
+    "evidencia": "ge’ez 31:7 እሉሰ ፡ ውሉድከኑ; CSCO510 p.170/PDF187 linha 9, imagem aberta; aparato 31:7 (lema እሉ, variantes só ሉ 42¹ 47), sem omissão registrada do -ሰ",
+    "confianca": "média"
+  },
+  {
+    "unidade": "31:7",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "abraçou-os, beijou-os e abençoou-os",
+    "novo": "abraçou-os, e beijou-os, e abençoou-os",
+    "motivo": "F51, critério aplicado também às listas (precedente: 13:6, 13:14, 13:23, 13:26; 23:12 e seguintes). [lista] ወሐቀፈቶሙ ፡ ወሰዐመቶሙ ፡ ወባረከቶሙ: o ወ de ወሰዐመቶሙ não tinha seu e.",
+    "evidencia": "ge’ez 31:7 ወሐቀፈቶሙ ፡ ወሰዐመቶሙ ፡ ወባረከቶሙ; CSCO510 p.170/PDF187 linhas 9-10, imagem aberta; aparato: ወሐቀፈቶሙ om. 21 (o ወሰዐመቶሙ não é variante registrada)",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "31:8",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "onde ele se deitava,",
+    "novo": "onde ele se deitava ali,",
+    "motivo": "ኀበ ፡ ይሰክብ ፡ ህየ: o ህየ (ali) caiu; a análise de 31:8 escreve onde ele se deitava ali, como 27:19 (dormiu ali).",
+    "evidencia": "ge’ez 31:8 ኀበ ፡ ይሰክብ ፡ ህየ ።; análise 31:8; CSCO510 p.170/PDF187 linha 13, imagem aberta",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "31:11",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "voltou-se, beijou-os e abraçou-os",
+    "novo": "voltou-se, e beijou-os, e abraçou-os",
+    "motivo": "F51, critério aplicado também às listas (precedente: 13:6, 13:14, 13:23, 13:26; 23:12 e seguintes). [lista] ወተመይጠ ፡ ወሰዐሞሙ ፡ ወሐቀፎሙ: o ወ de ወሰዐሞሙ caiu.",
+    "evidencia": "ge’ez 31:11 ወተመይጠ ፡ ወሰዐሞሙ ፡ ወሐቀፎሙ; CSCO510 p.171/PDF188 linhas 1-2, imagem aberta",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "31:14",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "para honra, grandeza e santificação",
+    "novo": "para honra, e para grandeza, e para santificação",
+    "motivo": "F51 e L083: ለክብር ፡ ወለዕበይ ፡ ወለቅዳሴ tem a preposição ለ repetida e dois ወ; o português tinha um só e e uma só preposição. [lista] Se a sessão principal não quiser a repetição em lista, a parte essencial é o e e o para de cada membro.",
+    "evidencia": "ge’ez 31:14 ለክብር ፡ ወለዕበይ ፡ ወለቅዳሴ; CSCO510 p.171/PDF188 linhas 11-12, imagem aberta",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "31:15",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "governantes, juízes e chefes",
+    "novo": "governantes, e juízes, e chefes",
+    "motivo": "F51, critério aplicado também às listas (precedente: 13:6, 13:14, 13:23, 13:26; 23:12 e seguintes). [lista] ወመኳንንተ ፡ ወመሳፍንተ ፡ ወመላእክተ: os três nomes têm ወ; o de ወመሳፍንተ não tinha seu e. A marca [?] depois de chefes não foi tocada (é da tarefa C).",
+    "evidencia": "ge’ez 31:15 ወመኳንንተ ፡ ወመሳፍንተ ፡ ወመላእክተ; CSCO510 p.171/PDF188 linhas 13-14, imagem aberta",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "31:17",
+    "frente": "A",
+    "tipo": "forma verbal",
+    "campo": "portugues",
+    "antigo": "",
+    "novo": "",
+    "motivo": "Achado sem troca. ሕዝብ é singular, mas ዘይረግሙከ e ይኩኑ ፡ ርጉማነ estão no plural (concordância pelo sentido). O português tem todo povo que te amaldiçoa seja amaldiçoado, no singular. A análise registra o fato (singular com verbo plural). Vale também para 31:18 ወኵሉ ፡ ሕዝብ ፡ ይትሀወኩ (se perturbará). Não propus troca porque o plural em português com todo povo soa mal e a sessão principal decide; precedente de plural ad sensum em 23:11 (envelhecerão).",
+    "evidencia": "ge’ez 31:17 ዘይረግሙከ ፡ ይኩኑ ፡ ርጉማነ; CSCO510 p.172/PDF189 linha 9, imagem aberta; análise 31:17",
+    "confianca": "baixa"
+  },
+  {
+    "unidade": "31:28",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "",
+    "novo": "",
+    "motivo": "Achado sem troca. ከመሰ tem o -ሰ, que a nota chama de enfático e o português não traz (que por minha causa vieste). Não há precedente no livro para -ሰ enfático (o glossário só fixa porém, de contraste, que aqui não cabe). Sem troca: se a sessão quiser registrar a partícula, uma saída é de fato, mas seria acréscimo novo ao glossário.",
+    "evidencia": "ge’ez 31:28 ከመሰ ፡ በእንቲአየ ፡ መጻእከ; CSCO510 p.174/PDF191 linha 8, imagem aberta; nota J31-N28",
+    "confianca": "baixa"
+  }
+]

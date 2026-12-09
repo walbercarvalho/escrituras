@@ -1,0 +1,35 @@
+[
+ {
+  "unidade": "35:8",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "በጸው: à toa[?]; o Leslau não tem lema ጸው (o mais próximo é ṣew, sal, p.565/PDF617, sem relação); o CSCO511 p.233/PDF270 junta as duas palavras em jokingly spoken idle nonsense. Fica [?].",
+  "novo": "በጸው: à toa[?]. O Leslau não tem lema ጸው nem ፀው: procurei pela raiz com as duas grafias da letra; o mais próximo é ṣew, ḍew, sal (p.565/PDF617 col. b), sem relação, e ṣawwəʿa, chamar (p.566/PDF618 col. a), que seria a raiz da variante ጸውዕ. O aparato (CSCO510 p.192/PDF209, ampliado) tem በጸወ em 12, በጸውዕ em 21 35c 39 48 58 e a terminação -ዓው em 38, e omite a palavra em 44t (?) e 63. O CSCO511 p.233/PDF270 junta as duas palavras em jokingly spoken idle nonsense; no latim, Rönsch leu frustra e Charles nugas. Fica [?].",
+  "motivo": "A dúvida continua (palavra sem verbete, variantes discordes). A nota registra a busca pela raiz (L089, L090) e o aparato.",
+  "evidencia": "በከ ፡ በጸው; CSCO510 p.192/PDF209 linha 5 e aparato ampliado (በጸው ፡ (-ወ 12; -ውዕ 21 35c 39 48 58; -ዓው 38; om. 44t [?] 63)); Leslau p.565/PDF617 col. b; p.566/PDF618 col. a; ḍ p.152-153/PDF204-205 (sem ḍaw); CSCO511 p.233/PDF270",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "35:22",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ምሕረት é misericórdia (Leslau məḥrat p.336/PDF388 col. b); o sentido útero vem da raiz semítica rḥm, que o próprio Leslau cita. A nota já registra a explicação de Littmann e as correções dos manuscritos, que o aparato confirma (ማኀፀንኪ 21 44; ኀንብርትኪ 38; ከርሥኪ 39 48; ኅድረትኪ 63; om. 12). Dúvida de texto, real.",
+  "evidencia": "እምሕረትኪ; CSCO510 p.195/PDF212 linha 12 e aparato ampliado; Leslau p.336/PDF388 col. b; CSCO511 p.236/PDF273 (Dillmann, Lexicon 158: viscera mal traduzido por ምሕረት)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "35:26",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "o Leslau dá para ተሐበየ ficar por fiador, garantir, cuidar de (Leslau taḥabaya p.225/PDF277), sem o sentido de confiar; o CSCO511 p.237/PDF274 lê trust me.",
+  "novo": "o Leslau dá para ተሐበየ have charge of, take care of, become surety, pledge oneself, stand as guarantor, vouch for (Leslau taḥabaya p.225/PDF277 col. a), sem o sentido de confiar; com o objeto -ኒ, o literal é sê fiadora de mim, responde por mim. O CSCO511 p.237/PDF274 lê trust me, sem nota. O aparato (CSCO510 p.196/PDF213, ampliado) tem ከመ ፡ ትትሐበይኒ, subjuntivo depois de ከመ, em 21 44, e ተሀብይኒ em 63.",
+  "motivo": "A dúvida continua (o sentido confiar não está no verbete). A nota ganha os sentidos do verbete, o literal com o objeto e as variantes.",
+  "evidencia": "ተሐበይኒ; CSCO510 p.196/PDF213 linha 7 (ampliada) e aparato ampliado (ተሐበይኒ]ከመ ፡ ትትሐበይኒ 21 44; ተሀብይኒ 63); Leslau p.225/PDF277 col. a; CSCO511 p.237/PDF274",
+  "confianca": "alta"
+ }
+]

@@ -403,6 +403,8 @@ Escopo A+B+C+D decidido por Walber (F49). [Plano da revisão](PLANO-REVISAO-JUBI
 - Lote 11-15 (frentes A e C): feito. 94 trocas, 45 de 142 versículos com o texto mudado, marcas [?] do lote de 25 para 16; no livro, 241 para 220. [Relatório](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-11-15/RELATORIO.md). Sem parada (F51).
 - Lote 16-20 (frentes A e C): feito. 76 trocas, 42 de 112 versículos com o texto mudado, marcas [?] do lote de 16 para 13. [Relatório](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-16-20/RELATORIO.md).
 - Lote 21-25 (frentes A e C): feito. 74 trocas, 39 de 144 versículos com o texto mudado, 1 retificação de transcrição (24:33), marcas [?] do lote de 30 para 22; no livro, 220 para 209. [Relatório](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-21-25/RELATORIO.md).
+- Lote 26-30 (frentes A e C): feito. 84 trocas, 46 de 138 versículos com o texto mudado, marcas [?] do lote de 18 para 10. [Relatório](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-26-30/RELATORIO.md).
+- Lote 31-35 (frentes A e C): feito. 54 trocas, 31 de 137 versículos com o texto mudado, marcas [?] do lote de 15 para 11; no livro, 209 para 197. [Relatório](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-31-35/RELATORIO.md).
 
 ## Gênesis Apócrifo: revisão parcial de I-II, 09/12/2026
 

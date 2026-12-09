@@ -1,0 +1,46 @@
+[
+ {
+  "unidade": "31:1",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "No início do mês[?] segue a regra do glossário (ሠርቀ ወርኅ, marca na primeira ocorrência de cada capítulo; N15 pendente). Nada no texto ou no aparato decide a questão.",
+  "evidencia": "ወበሠርቀ ፡ ወርኅ; CSCO510 p.169/PDF186 linha 3 e aparato (sem variante para ሠርቀ ፡ ወርኅ); GLOSSARIO.md, ሠርቀ ወርኅ",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "31:2",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "É a leitura da maioria dos manuscritos; Charles emendou",
+  "novo": "É a leitura do impresso (CSCO510 p.169/PDF186, linha 8) e da maioria dos manuscritos; o aparato dá ምስውዎሙ, imperativo, em 12 35, e መሰጥዎሙ, arrancaram-nos, em 38; nenhum manuscrito tem entregaram. Charles emendou",
+  "motivo": "A dúvida continua: o ge’ez diz derreteram (Leslau masawa p.368/PDF420 col. a: melt, liquefy, dissolve) e o contexto pede entregaram. A nota ganha o aparato, que mostra que entregaram é só emenda.",
+  "evidencia": "ወመሰውዎሙ; CSCO510 p.169/PDF186 linha 8 e aparato ampliado (31:2 መሰውዎሙ]ምስውዎሙ 12 35; መሰጥዎሙ 38; መሰ[ ]ሙ 58); Leslau p.368/PDF420 col. a; CSCO511 p.201/PDF238 (nota handed over)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "31:15",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "chefes[?]",
+  "novo": "chefes",
+  "motivo": "መላእክት ao lado de governantes e juízes tem o sentido de chefe, que o Leslau registra para malʾak; o glossário já fixou chefes para o mesmo uso em 15:20 (e chefe em 10:8 e 47:12). O CSCO511 lê leaders.",
+  "evidencia": "ወመላእክተ; CSCO510 p.171/PDF188 linha 13 e aparato (só a grafia መላእክት em 9 12 21 38 39 48 63); Leslau malʾak p.303/PDF355 col. b; CSCO511 p.204/PDF241; GLOSSARIO.md, መላእክት 15:20",
+  "confianca": "média"
+ },
+ {
+  "unidade": "31:15",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "መላእክት: chefes [?]; a mesma palavra é anjos em 31:14; Dillmann dá princeps, dux, o sentido mais provável aqui, mas Ml 2:7 chama o sacerdote de mensageiro do Senhor (CSCO511 p.204/PDF241).",
+  "novo": "መላእክት: chefes (Leslau malʾak p.303/PDF355 col. b: pl. malāʾəkt, messenger, angel, governor, prefect, prince, chief, captain, ruler, commander), como em 15:20 pelo glossário; a mesma palavra é anjos em 31:14. O CSCO511 p.204/PDF241 lê leaders, com Dillmann (princeps, praepositus, dux), e lembra que Ml 2:7 chama o sacerdote de mensageiro do Senhor. O aparato (CSCO510 p.171/PDF188) só traz a grafia መላእክት. Marca [?] retirada na revisão F49.",
+  "motivo": "Nota acompanha o português.",
+  "evidencia": "Leslau p.303/PDF355; CSCO510 p.171/PDF188; CSCO511 p.204/PDF241",
+  "confianca": "média"
+ }
+]

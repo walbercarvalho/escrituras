@@ -1,0 +1,35 @@
+[
+ {
+  "unidade": "34:5",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "e arrebataram[?] também",
+  "novo": "e arrebataram também",
+  "motivo": "O impresso tem ተማሠጡ, com ā, que é tamāśaṭa, recíproco com o sentido de seize violently, plunder together; o passivo é outra forma (tamaśṭa) e é justamente a variante de 21 e 38, ተመሥጡ. O CSCO511 lê ativo. A forma impressa decide.",
+  "evidencia": "ተማሠጡ; CSCO510 p.186/PDF203 linha 15 (ampliada a 7x) e aparato ampliado (ተማሠጡ]ተመሥጡ 21 38); Leslau maśaṭa p.369/PDF421 col. a; CSCO511 p.226/PDF263",
+  "confianca": "média"
+ },
+ {
+  "unidade": "34:5",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "O primeiro português pôs passivo; ajustado ao ativo pela forma, com [?], porque o passivo também se defende.",
+  "novo": "O primeiro português pôs passivo; ajustado ao ativo pela forma. O passivo é a leitura de 21 e 38, que têm ተመሥጡ (tamaśṭa); o impresso tem ተማሠጡ, com ā, na linha 15 (CSCO510 p.186/PDF203, aparato ampliado). Seis manuscritos (9 38 39 42 47 48) têm ከመ no lugar do ወ de ወመራዕዮሙሂ. Marca [?] retirada na revisão F49.",
+  "motivo": "Nota acompanha o português.",
+  "evidencia": "CSCO510 p.186/PDF203; Leslau p.369/PDF421",
+  "confianca": "média"
+ },
+ {
+  "unidade": "34:8",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "ኃምስተ pode ser grafia de cinco ou de quinta.",
+  "novo": "ኃምስተ pode ser grafia de cinco ou de quinta: com ā (ኃ, ampliado na linha 7 do CSCO510 p.187/PDF204), é a grafia exata de quinta (Leslau ḫammasa p.262/PDF314 col. b: ḫāməs, fem. ḫāməst, fifth; ḫamməstu, five). O CSCO511 p.227/PDF264 informa que ኀምስተ, cinco, está em 12 e 44 e o algarismo de cinco em 20 38 39 42 47 48, e que ፍሬ é masculino, o que pediria a forma masculina se fosse quinta parte; por isso segue cinco produtos, admitindo que um quinto dá sentido mais liso. O aparato do CSCO510 registra só a omissão de ኃምስተ ፡ ፍሬ em 58.",
+  "motivo": "A dúvida é real e a nota já diz por quê; ganha o verbete que mostra que a grafia do impresso é a de quinta, e os argumentos de VanderKam para cinco.",
+  "evidencia": "ኃምስተ ፡ ፍሬ; CSCO510 p.187/PDF204 linha 7 (ampliada) e aparato (ኃምስተ ፡ ፍሬ] om. 58); Leslau p.262/PDF314 col. b; CSCO511 p.227/PDF264",
+  "confianca": "alta"
+ }
+]

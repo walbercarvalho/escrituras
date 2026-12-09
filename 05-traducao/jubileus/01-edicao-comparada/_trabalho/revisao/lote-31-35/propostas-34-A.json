@@ -1,0 +1,90 @@
+[
+  {
+    "unidade": "34:3",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "Yaaqob, Lewi, Yehuda e Yosef",
+    "novo": "Yaaqob, e Lewi, e Yehuda, e Yosef",
+    "motivo": "[lista] ወያዕቆብ ፡ ወሌዊ ፡ ወይሁዳ ፡ ወዮሴፍ: quatro ወ em série, e o português só traz o e inicial e o último. Mesmo critério das listas de nomes dos lotes anteriores (F51). Se a sessão principal preferir vírgula nas listas de nomes, recusar.",
+    "evidencia": "CSCO510 p.186/PDF203, linhas 5-6 (34:3), aberta em imagem; os quatro ወ estão no impresso",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "34:7",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "E matou Ares, Tafu, Saregan, Silo, Amanisakir e Gagaas.",
+    "novo": "E matou Ares, e Tafu, e Saregan, e Silo, e Amanisakir, e Gagaas.",
+    "motivo": "[lista] ወቀተሎ ፡ ለአሬስ ፡ ወለታፉ ፡ ወለሰሬጋን ፡ ወለሲሎ ፡ ወለአማኒሰኪር ፡ ወለጋጋአስ: cinco ወ depois do primeiro nome, e o português só traz o último e. O ለ de cada nome marca o objeto de ቀተለ (como ለአሬስ, sem ወ), não é preposição a repetir. Mesmo critério das listas de nomes (F51).",
+    "evidencia": "CSCO510 p.187/PDF204, linhas 4-5 (34:7), aberta em imagem",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "34:13",
+    "frente": "A",
+    "tipo": "termo",
+    "campo": "portugues",
+    "antigo": "da sua casa naquele dia;",
+    "novo": "da sua casa neste dia;",
+    "motivo": "በዛቲ ፡ ዕለት tem ዛቲ, este, e não ይእቲ, aquela; o livro vertia ዛቲ ፡ ዕለት por neste dia em 2:30, 24:25, 34:19, 36:15, 36:18 e 50:9. O CSCO511 lê that day (p.228/PDF265), e 29:7 tem o mesmo naquele dia para a mesma forma; por isso confiança baixa: a sessão principal decide se uniformiza (nesse caso, 29:7 também).",
+    "evidencia": "CSCO510 p.188/PDF205, linha 8 (34:13), aberta em imagem: በዛቲ ፡ ዕለት; aparato sem variante de ዛቲ; CSCO511 p.228/PDF265, aberta em imagem",
+    "confianca": "baixa"
+  },
+  {
+    "unidade": "34:13",
+    "frente": "A",
+    "tipo": "termo",
+    "campo": "nota",
+    "antigo": "ላሐ: luto (Leslau lāḥ p.312/PDF364).",
+    "novo": "ላሐ: luto (Leslau lāḥ p.312/PDF364). በዛቲ ፡ ዕለት: neste dia (ዛቲ, este); o CSCO511 p.228/PDF265 lê that day, como a ይእተ ፡ ዕለተ do fim do versículo.",
+    "motivo": "Acompanha a troca de naquele para neste dia; só entra se ela entrar.",
+    "evidencia": "CSCO511 p.228/PDF265",
+    "confianca": "baixa"
+  },
+  {
+    "unidade": "34:17",
+    "frente": "A",
+    "tipo": "análise não seguida",
+    "campo": "nota",
+    "antigo": "በእንተ ፡ ወልድየ: por causa do meu filho.",
+    "novo": "ድኅሬሁ ፡ ለዮሴፍ: por Yosef; literal, atrás dele, de Yosef (o sufixo -ሁ e ለዮሴፍ dizem a mesma pessoa; o CSCO511 p.229/PDF266 lê mourning Joseph). በእንተ ፡ ወልድየ: por causa do meu filho.",
+    "motivo": "A análise marcou ድኅሬሁ ፡ ለዮሴፍ como literal atrás dele, de Yosef; o português diz por Yosef e a nota não diz por quê (L084). O texto português fica como está; só a nota registra o literal.",
+    "evidencia": "análise 34:17; CSCO510 p.189/PDF206, linha 3, aberta em imagem; CSCO511 p.229/PDF266, aberta em imagem",
+    "confianca": "média"
+  },
+  {
+    "unidade": "34:2",
+    "frente": "A",
+    "tipo": "análise não seguida",
+    "campo": "nota",
+    "antigo": "CSCO510 p.186-190/PDF203-207, 34:2. ተኀቢኦሙ",
+    "novo": "CSCO510 p.186-190/PDF203-207, 34:2. ሰብዐቲሆሙ ፡ ነገሥተ: os sete reis; literal, os sete deles, reis; o sufixo vai com o numeral, como em ሠለስቲሆሙ ፡ ውሉዱ, os seus três filhos (34:6 e 8:11). ተኀቢኦሙ",
+    "motivo": "A análise marcou ሰብዐቲሆሙ como os sete deles; o português diz os sete reis, como 8:11 e 34:6 fazem com o numeral mais sufixo, e a nota não explica (L084). O texto fica; a nota registra o literal.",
+    "evidencia": "análise 34:2; CSCO510 p.186/PDF203, linhas 3-4, aberta em imagem",
+    "confianca": "baixa"
+  },
+  {
+    "unidade": "34:13",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "",
+    "novo": "",
+    "motivo": "SEM TROCA. ይቤ ፡ ከመ introduz discurso direto e o português o verte por dois-pontos (e dizendo: em 34:5, ይብሉ ፡ ከመ). Em 10:10 o mesmo ከመ ficou que, com discurso indireto. A triagem aponta o ከመ de 34:13; registro só para a sessão principal saber que a queda é de pontuação, não esquecimento. O CSCO511 p.228/PDF265 traz said that, com a nota de que se pode ler como citação direta.",
+    "evidencia": "CSCO510 p.188/PDF205, linha 7; CSCO511 p.228/PDF265",
+    "confianca": "baixa"
+  },
+  {
+    "unidade": "34:15",
+    "frente": "A",
+    "tipo": "forma verbal",
+    "campo": "portugues",
+    "antigo": "",
+    "novo": "",
+    "motivo": "SEM TROCA. ተሐጕለ é perfeito simples; o português traz perecera (mais-que-perfeito) depois de ouviu, e pereceu em ወእምድኅረ ፡ ተሐጕለ ፡ ዮሴፍ logo adiante. É concordância de tempo do português com ሰምዐት, e o CSCO511 traz had perished. Fica registrado para o caso de Walber querer perfeito simples nas duas.",
+    "evidencia": "CSCO510 p.188/PDF205, linhas 12-14 (34:15); CSCO511 p.229/PDF266",
+    "confianca": "baixa"
+  }
+]
