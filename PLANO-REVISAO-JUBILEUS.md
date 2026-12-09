@@ -26,9 +26,9 @@ Fora: nova conferência da transcrição (só quando uma dúvida pedir); obter o
 | 0 | Escopo, ordem e paradas (F49) | os dois | sem previsão | ~10 min | não medido | Opus 5.5 | feita |
 | 1 | Plano em etapas | Claude | 15 min | ~20 min (aprox.) | 30–60 mil | Sonnet 5.5 | feita |
 | 2 | Varredura de coerência dos termos (B) | Claude | 1 h 30 | ~2 h (aprox.) | 200–400 mil | Opus 5.5 | feita |
-| 3 | Lote 1-5 (A + C), com parada | Claude | 1 h 30 | | 300–500 mil | Opus 5.5 | próxima |
-| 4 | Walber ajusta o critério | Walber | 15 min | | ~10 mil | — | pendente |
-| 5-13 | Lotes 6-10 a 46-50 | Claude | 1 h 30 cada (46-50: 1 h 15) | | 300–500 mil cada | Opus 5.5 | pendente |
+| 3 | Lote 1-5 (A + C), com parada | Claude | 1 h 30 | ~30 min (5 leitores em paralelo) | ~1,5 milhão | Opus 5.5 | feita |
+| 4 | Walber ajusta o critério | Walber | 15 min | | ~10 mil | — | próxima |
+| 5-13 | Lotes 6-10 a 46-50 | Claude | 40 min cada (46-50: 35 min) | | 1,2–1,6 milhão cada | Sonnet 5.5 na releitura, Opus 5.5 nos [?] e na conferência (F50) | pendente |
 | 14 | Nomes e Tosaka (D) | os dois | 1 h | | 100–200 mil | Opus 5.5 | pendente |
 | 15 | Revisão independente de amostra | Claude | 40 min | | 100–200 mil | Fable 5.2 | pendente |
 | 16 | Balanço, registro e commit final | Claude | 30 min | | 50–100 mil | Sonnet 5.5 | pendente |
@@ -42,3 +42,8 @@ Sessão nova recomendada nos lotes 21-25 e 36-40, ou antes se a conversa passar 
 ## Lições
 
 - 09/12, termos: a varredura por raiz consonantal achou deriva real entre lotes (ተምዐ, ፈነወ, ሠረወ); a comparação forma por forma só dava ruído. Consultar o glossário pela grafia ge’ez durante a tradução e rodar a varredura ao fim de cada livro (L087).
+- 09/12, lote 1-5: cinco leitores independentes acharam erro de texto em 90 de 163 versículos e 3 erros de transcrição que a releitura de 08/12 não achou; 4 propostas recusadas na conferência (L088).
+
+## Mudanças
+
+- 09/12, F50: lotes com cinco leitores em paralelo, triagem por script e Sonnet na releitura. Motivo: Walber achou lentos os leitores e perguntou pelo servidor Ubuntu com Ollama; o servidor não tem Ollama nem GPU, e modelos abertos leem mal ge’ez. Impacto: lote de ~1 h 30 para ~40 min; ~1,5 milhão de tokens por lote.
