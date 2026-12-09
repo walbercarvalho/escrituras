@@ -298,27 +298,26 @@ As 21 formas abaixo não receberam etimologia nem aprovação filológica; as gr
 
 
 
-## 1QapGen XV-XVII, 06/12/2026
+## 1QapGen XV-XVI-XVII: revisão de 09/12/2026
 
-15 marcadores novos em nove registros: XV três, XVI quatro, XVII oito. Total atual: 84 marcadores em 66 registros de 1QapGen. A correção de serão em XI,15 conserva o mesmo ID e a revisão aberta da construção; não foi declarada validação. Originais, propostas e motivos atuais nos arquivos de pendências por coluna. As 123 dúvidas de 1QS continuam abertas.
+Estado atual: 14 marcas em 8 registros; antes 15 em 9. 1 marcas fechadas; 0 novas. Original, proposta e motivos nas pendências de cada coluna. [Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-XV-XVI-XVII/RELATORIO.md). Nenhuma aprovação filológica ou onomástica foi declarada. Identificadores históricos preservados; ocorrência indica a posição atual.
 
 | ID | Passagem | Notas | Entrega |
 |---|---|---|---|
-| 1QAPGEN-XV-9-1 | XV,9, marcador 1 | N2 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XV.md) |
-| 1QAPGEN-XV-9-2 | XV,9, marcador 2 | N2 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XV.md) |
-| 1QAPGEN-XV-12-1 | XV,12, marcador 1 | N4 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XV.md) |
-| 1QAPGEN-XVI-9-1 | XVI,9, marcador 1 | N2 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVI.md) |
-| 1QAPGEN-XVI-9-2 | XVI,9, marcador 2 | N2 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVI.md) |
-| 1QAPGEN-XVI-11-1 | XVI,11, marcador 1 | N3 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVI.md) |
-| 1QAPGEN-XVI-17-1 | XVI,17, marcador 1 | N5 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVI.md) |
-| 1QAPGEN-XVII-10-1 | XVII,10, marcador 1 | N3 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVII.md) |
-| 1QAPGEN-XVII-11-1 | XVII,11, marcador 1 | N4 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVII.md) |
-| 1QAPGEN-XVII-11-2 | XVII,11, marcador 2 | N4 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVII.md) |
-| 1QAPGEN-XVII-13-1 | XVII,13, marcador 1 | N6 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVII.md) |
-| 1QAPGEN-XVII-13-2 | XVII,13, marcador 2 | N6 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVII.md) |
-| 1QAPGEN-XVII-17-1 | XVII,17, marcador 1 | N8, N9 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVII.md) |
-| 1QAPGEN-XVII-17-2 | XVII,17, marcador 2 | N8, N9 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVII.md) |
-| 1QAPGEN-XVII-17-3 | XVII,17, marcador 3 | N8, N9 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVII.md) |
+| 1QAPGEN-XV-9-1 | XV,9, marcador 1 | N2 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XV.md) |
+| 1QAPGEN-XV-9-2 | XV,9, marcador 2 | N2 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XV.md) |
+| 1QAPGEN-XV-12-1 | XV,12, marcador 1 | N4 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XV.md) |
+| 1QAPGEN-XVI-9-1 | XVI,9, marcador 1 | N2 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVI.md) |
+| 1QAPGEN-XVI-9-2 | XVI,9, marcador 2 | N2 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVI.md) |
+| 1QAPGEN-XVI-17-1 | XVI,17, marcador 1 | N5 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVI.md) |
+| 1QAPGEN-XVII-10-1 | XVII,10, marcador 1 | N3 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVII.md) |
+| 1QAPGEN-XVII-11-1 | XVII,11, marcador 1 | N4 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVII.md) |
+| 1QAPGEN-XVII-11-2 | XVII,11, marcador 2 | N4 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVII.md) |
+| 1QAPGEN-XVII-13-1 | XVII,13, marcador 1 | N6 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVII.md) |
+| 1QAPGEN-XVII-13-2 | XVII,13, marcador 2 | N6 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVII.md) |
+| 1QAPGEN-XVII-17-1 | XVII,17, marcador 1 | N8, N9 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVII.md) |
+| 1QAPGEN-XVII-17-2 | XVII,17, marcador 2 | N8, N9 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVII.md) |
+| 1QAPGEN-XVII-17-3 | XVII,17, marcador 3 | N8, N9 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XVII.md) |
 
 Propostas onomásticas adicionais, sem etimologia validada; a identificação tradicional de Chiddeqel/Purat tem verbete, ao contrário de identidades geográficas não demonstradas:
 
@@ -330,6 +329,7 @@ Propostas onomásticas adicionais, sem etimologia validada; a identificação tr
 | 1QAPGEN-ONOMA-25 | תורא | Tura (Tauro) [?] | XVII,10 | nome/designação monte do touro, identidade ainda aberta; II p. 1656 / PDF 973, תורא, boi/touro; I p. 522 / PDF 538, Taurus Amanus em outra forma |
 | 1QAPGEN-ONOMA-26 | פורת | Purat (Eufrates) | XVII,12 | nome de rio; identificação tradicional Eufrates; II p. 1244 / PDF 561, פרת, Eufrates; grafia sem waw, distinta da fonte |
 | 1QAPGEN-ONOMA-27 | אמנא | Amana | XVII,14 | nome geográfico; classe e identificação moderna não fixadas; I p. 522 / PDF 538, Amanus, e p. 78 / PDF 94, Amanah/Abanah, não provam identidade desta ocorrência |
+
 
 
 ## 1QapGen XIX-XX, 07/12/2026

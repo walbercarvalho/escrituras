@@ -11,8 +11,9 @@
     "notas": [
       "N2"
     ],
-    "motivo": "יסורון: passarão [?], com alternativas afastar-se/remover ou correção por יסר. A análise inicial de afastar-se de seus erros foi retirada. משגיתהון: a maioria deles [?], proposta quantitativa, não pecado implicitamente corrigido. Família סגי/סגיא, Jastrow II p. 954-955 / PDF 271-272, quantidade/multidão, como hipótese para grafia com shin; verbete exato da forma não confirmado. Jastrow I p. 583 / PDF 599, יסר, castigar, foi consulta de alternativa; não prova o verbo exato. להון רשי עין: serão ímpios, construção futura, não simples pronome a eles. O apoio lê maioria ímpia; a morfologia rara permanece aberta.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "יסורון mantém passarão [?], com afastar-se/remover como alternativas de סור. Jastrow II p.969/PDF286, imagem aberta em 09/12/2026, documenta girar, afastar-se, passar e cessar; I p.583/PDF599 registra יסר, castigar, também aberto. A busca da forma completa e das bases sem י/ון não resolve a construção perdida. משגיתהון conserva a maioria deles [?]: סגי/סגיא em II p.954-955/PDF271-272, imagens consultadas no lote X-XIV, documenta quantidade, sem provar a grafia completa com shin. Procuradas משגיתהון/משגית/שגי/סגי, sem tratar ausência de OCR como prova lexical. להון é forma de הוי, serão, não pronome a eles: I p.338/PDF354, aberto no lote anterior. רשיעין é plural, ímpios. A análise inicial ficou superada e foi sincronizada.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XV-9-2",
@@ -26,8 +27,9 @@
     "notas": [
       "N2"
     ],
-    "motivo": "יסורון: passarão [?], com alternativas afastar-se/remover ou correção por יסר. A análise inicial de afastar-se de seus erros foi retirada. משגיתהון: a maioria deles [?], proposta quantitativa, não pecado implicitamente corrigido. Família סגי/סגיא, Jastrow II p. 954-955 / PDF 271-272, quantidade/multidão, como hipótese para grafia com shin; verbete exato da forma não confirmado. Jastrow I p. 583 / PDF 599, יסר, castigar, foi consulta de alternativa; não prova o verbo exato. להון רשי עין: serão ímpios, construção futura, não simples pronome a eles. O apoio lê maioria ímpia; a morfologia rara permanece aberta.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "יסורון mantém passarão [?], com afastar-se/remover como alternativas de סור. Jastrow II p.969/PDF286, imagem aberta em 09/12/2026, documenta girar, afastar-se, passar e cessar; I p.583/PDF599 registra יסר, castigar, também aberto. A busca da forma completa e das bases sem י/ון não resolve a construção perdida. משגיתהון conserva a maioria deles [?]: סגי/סגיא em II p.954-955/PDF271-272, imagens consultadas no lote X-XIV, documenta quantidade, sem provar a grafia completa com shin. Procuradas משגיתהון/משגית/שגי/סגי, sem tratar ausência de OCR como prova lexical. להון é forma de הוי, serão, não pronome a eles: I p.338/PDF354, aberto no lote anterior. רשיעין é plural, ímpios. A análise inicial ficou superada e foi sincronizada.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XV-12-1",
@@ -41,7 +43,8 @@
     "notas": [
       "N4"
     ],
-    "motivo": "ורשעא em 12 pode encerrar segmento anterior, perversidade [?], antes de lançará no fogo todo...; a primeira proposta de objeto explícito de lançar foi retirada, sem resolver a pontuação perdida. Jastrow II p. 1501 / PDF 818, רשע/רשעא, perversidade/ímpio: alternativas não eliminadas. יתה em 13 foi revisto de pronome a ele para virá por comparação com o mesmo verbo em 11 e pelo contexto; a separação diante de בין permanece. Não se completaram o que será lançado nem quem virá entre quem.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "ורשעא conserva perversidade [?], podendo ser nome de conduta ou qualificação de ímpio e terminar a oração anterior. Jastrow II p.1501/PDF818, רשע/רשעא, imagem aberta em 09/12/2026, não resolve essa função nem a pausa. ירמי é forma de lançar, terceira pessoa, sem sujeito ou objeto completados na lacuna. No fogo conserva regência portuguesa de lançar sobre/ao fogo, sem criar preposição nova no aramaico. יתה em 13 foi mantido virá, da família אתא: I p.132/PDF148, imagem aberta, documenta vir/chegar, com formas iniciadas por yod. A análise antiga a ele/ela foi corrigida; não se completou quem virá entre quem.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   }
 ]

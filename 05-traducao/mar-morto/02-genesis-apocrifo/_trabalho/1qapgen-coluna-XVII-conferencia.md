@@ -121,3 +121,7 @@ Relido; notas pertinentes: N8.
 [...] os filhos de Cham [...]
 
 Relido; notas pertinentes: N10.
+
+## Revisão de 09/12/2026, lote XV-XVI-XVII
+
+Releitura integral, propostas e segunda conferência em [lote-XV-XVI-XVII](revisao/lote-XV-XVI-XVII/RELATORIO.md). As imagens e limites constam das notas. Não se alega colação com outro testemunho. 15 registros; 8 marcas abertas. Fonte relida depois de salvar propostas. Apoio inglês PDF62,64, apenas XV-XVII, confrontado depois do aramaico. Sem colação de outro testemunho.

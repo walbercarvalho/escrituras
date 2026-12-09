@@ -1,0 +1,239 @@
+{
+  "fechadas": [
+    "1QAPGEN-XVI-11-1"
+  ],
+  "waw": {
+    "XV": {
+      "9": [
+        "ודי",
+        "ודי"
+      ],
+      "10": [
+        "ונורא"
+      ],
+      "12": [
+        "ורשעא"
+      ],
+      "13": [
+        "ויתה",
+        "ודי"
+      ]
+    },
+    "XVI": {
+      "9": [
+        "ו…"
+      ],
+      "11": [
+        "[ו]עבר"
+      ],
+      "12": [
+        "ולבנוהי"
+      ],
+      "14": [
+        "[ו]לשם",
+        "ולבנוהי"
+      ],
+      "17": [
+        "ואזל"
+      ],
+      "18": [
+        "ועבר"
+      ]
+    },
+    "XVII": {
+      "7": [
+        "[ו]שם",
+        "ונפל"
+      ],
+      "8": [
+        "וסחר",
+        "ובתרה"
+      ],
+      "10": [
+        "ועבר",
+        "ואזל"
+      ],
+      "12": [
+        "וכול"
+      ],
+      "13": [
+        "ומישריא",
+        "ואיא"
+      ],
+      "14": [
+        "ואמנא"
+      ],
+      "15": [
+        "ויהב"
+      ],
+      "16": [
+        "[ו]יפת",
+        "ובתרה",
+        "ובתרה"
+      ],
+      "17": [
+        "ובתרה",
+        "ובין"
+      ],
+      "18": [
+        "ולמשך"
+      ]
+    }
+  },
+  "paginas_por_registro": {
+    "XV,4-8": "Study Edition p.36/PDF61",
+    "XV,9": "Study Edition p.36/PDF61",
+    "XV,10": "Study Edition p.36/PDF61",
+    "XV,11": "Study Edition p.36/PDF61",
+    "XV,12": "Study Edition p.36/PDF61",
+    "XV,13": "Study Edition p.36/PDF61",
+    "XV,14": "Study Edition p.36/PDF61",
+    "XV,15-22": "Study Edition p.36/PDF61",
+    "XVI,1-8": "Study Edition p.36/PDF61",
+    "XVI,9": "Study Edition p.36/PDF61",
+    "XVI,10": "Study Edition p.36/PDF61",
+    "XVI,11": "Study Edition p.36/PDF61",
+    "XVI,12": "Study Edition p.36/PDF61",
+    "XVI,13": "Study Edition p.36/PDF61",
+    "XVI,14": "Study Edition p.36/PDF61",
+    "XVI,15": "Study Edition p.36/PDF61",
+    "XVI,16": "Study Edition p.36/PDF61",
+    "XVI,17": "Study Edition p.38/PDF63",
+    "XVI,18": "Study Edition p.38/PDF63",
+    "XVI,19": "Study Edition p.38/PDF63",
+    "XVI,20": "Study Edition p.38/PDF63",
+    "XVI,21-34": "Study Edition p.38/PDF63",
+    "XVII,1-5": "Study Edition p.38/PDF63",
+    "XVII,6": "Study Edition p.38/PDF63",
+    "XVII,7": "Study Edition p.38/PDF63",
+    "XVII,8": "Study Edition p.38/PDF63",
+    "XVII,9": "Study Edition p.38/PDF63",
+    "XVII,10": "Study Edition p.38/PDF63",
+    "XVII,11": "Study Edition p.38/PDF63",
+    "XVII,12": "Study Edition p.38/PDF63",
+    "XVII,13": "Study Edition p.38/PDF63",
+    "XVII,14": "Study Edition p.38/PDF63",
+    "XVII,15": "Study Edition p.38/PDF63",
+    "XVII,16": "Study Edition p.38/PDF63",
+    "XVII,17": "Study Edition p.38/PDF63",
+    "XVII,18": "Study Edition p.38/PDF63",
+    "XVII,19": "Study Edition p.38/PDF63"
+  },
+  "duvidas": [
+    {
+      "id": "1QAPGEN-XV-9-1",
+      "unidade": "XV,9",
+      "decisao": "manter, com consulta e limites",
+      "paginas_abertas": "I p.132,583/PDF148,599; II p.969,1501/PDF286,818. Quantidade: II p.954-955/PDF271-272 e הוי I p.338/PDF354, consultas do lote anterior.",
+      "motivo": "Conferida a forma recebida e a família sem afixos; ver nota N2. Sem alteração de original e sem fechamento automático pelo apoio."
+    },
+    {
+      "id": "1QAPGEN-XV-9-2",
+      "unidade": "XV,9",
+      "decisao": "manter, com consulta e limites",
+      "paginas_abertas": "I p.132,583/PDF148,599; II p.969,1501/PDF286,818. Quantidade: II p.954-955/PDF271-272 e הוי I p.338/PDF354, consultas do lote anterior.",
+      "motivo": "Conferida a forma recebida e a família sem afixos; ver nota N2. Sem alteração de original e sem fechamento automático pelo apoio."
+    },
+    {
+      "id": "1QAPGEN-XV-12-1",
+      "unidade": "XV,12",
+      "decisao": "manter, com consulta e limites",
+      "paginas_abertas": "I p.132,583/PDF148,599; II p.969,1501/PDF286,818. Quantidade: II p.954-955/PDF271-272 e הוי I p.338/PDF354, consultas do lote anterior.",
+      "motivo": "Conferida a forma recebida e a família sem afixos; ver nota N4. Sem alteração de original e sem fechamento automático pelo apoio."
+    },
+    {
+      "id": "1QAPGEN-XVI-9-1",
+      "unidade": "XVI,9",
+      "decisao": "manter, com consulta e limites",
+      "paginas_abertas": "II p.720,775,1072/PDF37,92,389.",
+      "motivo": "Conferida a forma recebida e a família sem afixos; ver nota N2. Sem alteração de original e sem fechamento automático pelo apoio."
+    },
+    {
+      "id": "1QAPGEN-XVI-9-2",
+      "unidade": "XVI,9",
+      "decisao": "manter, com consulta e limites",
+      "paginas_abertas": "II p.720,775,1072/PDF37,92,389.",
+      "motivo": "Conferida a forma recebida e a família sem afixos; ver nota N2. Sem alteração de original e sem fechamento automático pelo apoio."
+    },
+    {
+      "id": "1QAPGEN-XVI-11-1",
+      "unidade": "XVI,11",
+      "decisao": "fechar o léxico de águas",
+      "paginas_abertas": "II p.720,775,1072/PDF37,92,389.",
+      "motivo": "Conferida a forma recebida e a família sem afixos; ver nota N3. Sem alteração de original e sem fechamento automático pelo apoio."
+    },
+    {
+      "id": "1QAPGEN-XVI-17-1",
+      "unidade": "XVI,17",
+      "decisao": "manter, com consulta e limites",
+      "paginas_abertas": "II p.720,775,1072/PDF37,92,389.",
+      "motivo": "Conferida a forma recebida e a família sem afixos; ver nota N5. Sem alteração de original e sem fechamento automático pelo apoio."
+    },
+    {
+      "id": "1QAPGEN-XVII-10-1",
+      "unidade": "XVII,10",
+      "decisao": "manter, com consulta e limites",
+      "paginas_abertas": "I p.43-45/PDF59-61; II p.695,720,760,871,1656/PDF12,37,77,188,973.",
+      "motivo": "Conferida a forma recebida e a família sem afixos; ver nota N3. Sem alteração de original e sem fechamento automático pelo apoio."
+    },
+    {
+      "id": "1QAPGEN-XVII-11-1",
+      "unidade": "XVII,11",
+      "decisao": "manter, com consulta e limites",
+      "paginas_abertas": "I p.43-45/PDF59-61; II p.695,720,760,871,1656/PDF12,37,77,188,973.",
+      "motivo": "Conferida a forma recebida e a família sem afixos; ver nota N4. Sem alteração de original e sem fechamento automático pelo apoio."
+    },
+    {
+      "id": "1QAPGEN-XVII-11-2",
+      "unidade": "XVII,11",
+      "decisao": "manter, com consulta e limites",
+      "paginas_abertas": "I p.43-45/PDF59-61; II p.695,720,760,871,1656/PDF12,37,77,188,973.",
+      "motivo": "Conferida a forma recebida e a família sem afixos; ver nota N4. Sem alteração de original e sem fechamento automático pelo apoio."
+    },
+    {
+      "id": "1QAPGEN-XVII-13-1",
+      "unidade": "XVII,13",
+      "decisao": "manter, com consulta e limites",
+      "paginas_abertas": "I p.43-45/PDF59-61; II p.695,720,760,871,1656/PDF12,37,77,188,973.",
+      "motivo": "Conferida a forma recebida e a família sem afixos; ver nota N6. Sem alteração de original e sem fechamento automático pelo apoio."
+    },
+    {
+      "id": "1QAPGEN-XVII-13-2",
+      "unidade": "XVII,13",
+      "decisao": "manter, com consulta e limites",
+      "paginas_abertas": "I p.43-45/PDF59-61; II p.695,720,760,871,1656/PDF12,37,77,188,973.",
+      "motivo": "Conferida a forma recebida e a família sem afixos; ver nota N6. Sem alteração de original e sem fechamento automático pelo apoio."
+    },
+    {
+      "id": "1QAPGEN-XVII-17-1",
+      "unidade": "XVII,17",
+      "decisao": "manter, com consulta e limites",
+      "paginas_abertas": "I p.43-45/PDF59-61; II p.695,720,760,871,1656/PDF12,37,77,188,973.",
+      "motivo": "Conferida a forma recebida e a família sem afixos; ver nota N8,N9. Sem alteração de original e sem fechamento automático pelo apoio."
+    },
+    {
+      "id": "1QAPGEN-XVII-17-2",
+      "unidade": "XVII,17",
+      "decisao": "manter, com consulta e limites",
+      "paginas_abertas": "I p.43-45/PDF59-61; II p.695,720,760,871,1656/PDF12,37,77,188,973.",
+      "motivo": "Conferida a forma recebida e a família sem afixos; ver nota N8,N9. Sem alteração de original e sem fechamento automático pelo apoio."
+    },
+    {
+      "id": "1QAPGEN-XVII-17-3",
+      "unidade": "XVII,17",
+      "decisao": "manter, com consulta e limites",
+      "paginas_abertas": "I p.43-45/PDF59-61; II p.695,720,760,871,1656/PDF12,37,77,188,973.",
+      "motivo": "Conferida a forma recebida e a família sem afixos; ver nota N8,N9. Sem alteração de original e sem fechamento automático pelo apoio."
+    }
+  ],
+  "consultas": {
+    "XV": "Imagens abertas em 09/12/2026: Jastrow I p.132,583/PDF148,599; II p.969,1501/PDF286,818. Quantidade: II p.954-955/PDF271-272 e הוי I p.338/PDF354, consultas do lote anterior.\n\nAs notas identificam as consultas anteriores não repetidas, as bases procuradas e os limites do localizador OCR.",
+    "XVI": "Imagens abertas em 09/12/2026: Jastrow II p.720,775,1072/PDF37,92,389.\n\nAs notas identificam as consultas anteriores não repetidas, as bases procuradas e os limites do localizador OCR.",
+    "XVII": "Imagens abertas em 09/12/2026: Jastrow I p.43-45/PDF59-61; II p.695,720,760,871,1656/PDF12,37,77,188,973.\n\nAs notas identificam as consultas anteriores não repetidas, as bases procuradas e os limites do localizador OCR."
+  },
+  "conferencia_extra": {
+    "XV": "Fonte relida depois de salvar propostas. Apoio inglês PDF62,64, apenas XV-XVII, confrontado depois do aramaico. Sem colação de outro testemunho.",
+    "XVI": "Fonte relida depois de salvar propostas. Apoio inglês PDF62,64, apenas XV-XVII, confrontado depois do aramaico. Sem colação de outro testemunho.",
+    "XVII": "Fonte relida depois de salvar propostas. Apoio inglês PDF62,64, apenas XV-XVII, confrontado depois do aramaico. Sem colação de outro testemunho."
+  }
+}

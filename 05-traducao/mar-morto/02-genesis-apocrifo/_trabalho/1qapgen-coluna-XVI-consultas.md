@@ -17,3 +17,9 @@ Toda a terra do norte inteira conserva a redundância. מי ימא רבא: água
 ## N5, 15-17
 
 Tinah é a mesma forma de 9; nenhuma mudança silenciosa para um rio moderno. [Ao] em 17 restaura só a preposição. Grande mar salgado é descrição do texto: não substituída por Mar Morto. כעין: como uma nascente [?], alternativa como/tal como em vez de nome de fonte; a primeira proposta semelhante foi revista pelo contexto e pelo apoio. A relação com o segmento depois de מן está perdida, sem completar origem. A grafia com עין admite olho/fonte; não foi declarado um verbete específico da expressão qumrânica inteira. Consulta efetiva Jastrow II p. 1072 / PDF 389, עינא e formas de fonte/poço, sustenta a base lexical de nascente, sem resolver a expressão inteira כעין מן. A busca em p. 1073 / PDF 390 não é o verbete de fonte.
+
+## Revisão de 09/12/2026, lote XV-XVI-XVII
+
+Imagens abertas em 09/12/2026: Jastrow II p.720,775,1072/PDF37,92,389.
+
+As notas identificam as consultas anteriores não repetidas, as bases procuradas e os limites do localizador OCR.

@@ -4,7 +4,7 @@
 - Texto-base: transcrição aramaica da Study Edition, segunda edição, 1999, p. 36, 38; PDF 61, 63.
 - Fonte: 01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf.
 - Data: 06/12/2026.
-- Estado: rascunho conferido; revisão futura e aprovação de Walber pendentes.
+- Estado: rascunho revisto no lote XV-XVI-XVII, 09/12/2026; dúvidas e aprovação filológica pendentes.
 - Unidade: 14 registros da coluna XVI. Intervalos de lacuna e espaços não equivalem a linhas de conteúdo recuperado.
 - Convenções: original acima do português; [...] lacuna; [palavras] restauração editorial ou suplemento português, distinguido nas notas; [?] dúvida. vacat é espaço. Letras elevadas da edição são incorporadas à palavra correspondente, com explicação nas notas.
 - Análise anterior à tradução: [_trabalho/1qapgen-coluna-XVI-analise.md](_trabalho/1qapgen-coluna-XVI-analise.md). Consultas, rascunho independente e conferência na mesma pasta.
@@ -21,7 +21,7 @@
 
 לשנה די מן ביניהון ראיש מעין עד טינה נהרא ו… בעין …
 
-ao braço [de mar] [?], que [está] entre eles, a cabeceira da nascente [?], até Tinah, o rio, e [...] na fonte [...]
+[ao] braço [de mar] [?], que [é] de entre eles, a cabeceira da nascente [?], até Tinah, o rio, e [...] na fonte [...]
 
 **XVI,10**
 
@@ -33,7 +33,7 @@ toda a terra do norte, inteira, até que alcança [...]
 
 [ו]עבר תחומא דן מי ימא רבא עד די דבק לג[די]רא …
 
-[E] esta fronteira atravessou as águas do grande mar [?] até que alcança [Gadira] [...]
+[E] esta fronteira atravessou as águas do grande mar até que alcança [Gadira] [...]
 
 **XVI,12**
 
@@ -51,7 +51,7 @@ vacat
 
 [ו]לשם נפק עדבא תניאנא למירת לה ולבנוהי …
 
-[E] a Shem saiu o segundo lote, para herdar, para ele e seus filhos [...]
+[E] a Shem saiu o segundo lote, para herdar, para ele e para seus filhos [...]
 
 **XVI,15**
 
@@ -97,34 +97,34 @@ vacat
 
 ## Notas da coluna
 
-### N1: XVI,1-8
+### N1: 1-8
 
 Intervalo sem palavras traduzíveis. Nenhuma geografia foi recomposta antes da primeira linha conservada.
 
-### N2: XVI,9
+### N2: 9
 
-לשנה: braço [de mar] [?], literalmente língua; Jastrow II p. 720 / PDF 37, לשן/לשנא e extensões para faixa/cunha/entrada. O sentido geográfico pode referir entrada de água ou faixa de terra; a primeira proposta língua de terra foi revista, mantendo alternativa em nota. [De mar] é explicação suprida e não palavra conservada. Cabeceira da nascente [?], ראש מעין, tem nexo fragmentário com o braço e o rio; não foram unidos num mapa moderno. Tinah, טינה, ṭynh, nome de vogais convencionais, sem entrada própria de rio confirmada no Jastrow. Não identificada automaticamente ao Dom/Tanais.
+לשנה conserva braço [de mar] [?], literalmente língua, com faixa de terra como alternativa. Jastrow II p.720/PDF37, לשן/לשנא e extensões de forma, imagem aberta em 09/12/2026. A lamed inicial pertence à palavra: ao foi marcado [ao], ligação suprida no nexo cortado. A terminação recebida em he não foi normalizada nem tratada como preposição duplicada. מעין/עין: cabeceira da nascente [?] mantém o nexo incerto; II p.1072/PDF389, עינא e fonte/poço, também aberto, sustenta a família sem definir a relação com o rio. Tinah continua proposta de nome, sem identificação moderna ou etimologia nova.
 
-### N3: XVI,10-11
+### N3: 10-11
 
-Toda a terra do norte inteira conserva a redundância. מי ימא רבא: águas do grande mar [?], com alternativa de expressão desde o grande mar, ainda discutível na frase de atravessar. O apoio lê águas. Gadira, ג[די]רא, gdyrʾ, tem dalet/yod restaurados, representados por [Gadira] no português. Jastrow I p. 215 / PDF 231 traz Geder/Gadara, outro nome, que não foi usado como prova da identidade deste lugar. Sem identificação moderna nem etimologia fixada.
+Toda a terra do norte inteira conserva a repetição. מי ימא רבא: águas do grande mar, com מי construto de águas, documentado em Jastrow II p.775/PDF92, imagem aberta em 09/12/2026. Retirado [?] lexical: a antiga alternativa desde foi reconsiderada diante da forma construta e do verbo atravessar, sem identificar mar moderno ou declarar reconstruído o percurso. Gadira mantém dalet/yod restaurados e a proposta onomástica anterior. A comparação histórica com Geder/Gadara não foi repetida nem tomada como prova de identidade.
 
-### N4: XVI,12-14
+### N4: 12-14
 
-חלק בעדב: repartido por lote, com valor passivo proposto; o inglês usa agente ele repartiu, ausente da frase truncada. Jastrow II p. 1043 / PDF 360, עדב/עידבא, lote/parte; o verbete foi lido em imagem apesar da localização OCR deficiente. Herdar uma herança mantém a repetição. 13 é espaço vacat inteiro. A Shem saiu o segundo lote, sem completar a parte de outro filho na lacuna.
+חלק בעדב conserva a proposta passiva foi repartido por lote, sem converter automaticamente a forma não vocalizada em agente ele. A consulta histórica de עדב em II p.1043/PDF360 não foi repetida. Herdar uma herança mantém a repetição; 13 é vacat, espaço sem texto. Em 14, למירת לה ולבנוהי conserva para herdar, para ele e para seus filhos, com as duas preposições dativas. Não se preenche o lote de outro filho.
 
-### N5: XVI,15-17
+### N5: 15-17
 
-Tinah é a mesma forma de 9; nenhuma mudança silenciosa para um rio moderno. [Ao] em 17 restaura só a preposição. Grande mar salgado é descrição do texto: não substituída por Mar Morto. כעין: como uma nascente [?], alternativa como/tal como em vez de nome de fonte; a primeira proposta semelhante foi revista pelo contexto e pelo apoio. A relação com o segmento depois de מן está perdida, sem completar origem. A grafia com עין admite olho/fonte; não foi declarado um verbete específico da expressão qumrânica inteira. Consulta efetiva Jastrow II p. 1072 / PDF 389, עינא e formas de fonte/poço, sustenta a base lexical de nascente, sem resolver a expressão inteira כעין מן. A busca em p. 1073 / PDF 390 não é o verbete de fonte.
+Tinah mantém a proposta anterior; [ao] em 17 restaura só a preposição. Grande mar salgado é descrição, sem substituição por Mar Morto. כעין conserva como uma nascente [?], admitindo também expressão de semelhança em vez de fonte concreta. Jastrow II p.1072/PDF389, עינא e formas de fonte/poço, imagem reaberta em 09/12/2026. A busca da expressão inteira כעין מן, depois de כ e dos elementos separados, não documentou aqui um sentido único. O original foi relido, sem mudar letras. מן e seu complemento perdido não foram completados. A consulta confirma a base, não o nexo.
 
-### N6: XVI,18-34
+### N6: 18-34
 
 Conservadas as direções oeste e leste e os verbos voltar/passar/alcançar. Não preenchidos os destinos de fronteira rompidos. 21-34 é intervalo de vestígios, sem palavras traduzíveis.
 
-### N7: XVI,1-34
+### N7: 1-34
 
 06/12/2026: imagens aramaicas p. 36,38 / PDF 61,63 relidas; apoio p. 37,39 / PDF 62,64, somente XVI, depois do rascunho independente. Revistos braço [de mar] e nascente; limites antigos não foram apresentados como mapa comprovado. Sem colação de outro testemunho.
 
 ## Termos enviados ao glossário
 
-Ver GLOSSARIO.md para as propostas deste lote, suas páginas e limites. Formas ainda sujeitas à revisão filológica.
+Ver GLOSSARIO.md, revisão de 09/12/2026, lote XV-XVI-XVII. [Relatório](_trabalho/revisao/lote-XV-XVI-XVII/RELATORIO.md). Nomes continuam propostas.

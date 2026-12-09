@@ -29,3 +29,9 @@ Amana, אמנא, ʾmnʾ, nome geográfico de vogais convencionais, sem determina
 ## N9, 17
 
 נגאותא: ilhas [?], revista de costas; forma exata não confirmada no Jastrow. Busca visual II p. 871 / PDF 188, região de נגב/נגד, não documenta o vocábulo nem prova o sentido. A série territorial e o apoio favorecem ilhas, enquanto a leitura de costas/elevações fica aberta. Lud [?] é grafia לוד: o apoio identifica como Lydia/Lídia; a consulta anterior de Lod/Lydda, II p. 695 / PDF 12, não é prova dessa identificação nem da pessoa de XII. Braço [de mar] [?] conserva a dúvida geográfica anterior.
+
+## Revisão de 09/12/2026, lote XV-XVI-XVII
+
+Imagens abertas em 09/12/2026: Jastrow I p.43-45/PDF59-61; II p.695,720,760,871,1656/PDF12,37,77,188,973.
+
+As notas identificam as consultas anteriores não repetidas, as bases procuradas e os limites do localizador OCR.

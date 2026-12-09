@@ -1352,3 +1352,13 @@ Pontos levantados e não decididos, para Walber: numeral composto com ወ (ዐ�
 - נשיפא/פילא, כומרא e משגית continuam sem identificação exata demonstrada pelas famílias consultadas. O resultado do localizador não prova ausência de verbete.
 
 [Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-X-XI-XII-XIII-XIV/RELATORIO.md). Nomes e títulos continuam com as propostas anteriores, sem decisão nova de Walber.
+
+## 1QapGen: revisão de 09/12/2026, lote XV-XVI-XVII
+
+- מי ימא רבא, XVI,11: águas do grande mar, sem dúvida lexical, Jastrow II p.775/PDF92, forma construta מי; a mesma família conserva águas em XVI,15 e XVII,7.
+- לשן/לשנא: língua, proposta geográfica braço [de mar] [?], com faixa/entrada como alternativas, II p.720/PDF37. A lamed radical de XVI,9 não é uma preposição conservada; [ao] é suplemento.
+- יסורון, XV,9: passarão [?], alternativas de afastar-se/remover e correção, II p.969/PDF286 e I p.583/PDF599. משגיתהון mantém maioria [?], sem forma exata comprovada pela família quantitativa.
+- אתא/יתה, XV,11 e 13: vir, com forma prefixada, I p.132/PDF148. A análise de pronome acusativo não é a corrente.
+- מחען e נגאותא continuam sem identificação exata demonstrada; a ilha de XVII,13 continua proposta singular [?]. Não se fixou espécie de território nem nome moderno.
+
+[Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-XV-XVI-XVII/RELATORIO.md). Nomes e títulos continuam com as propostas anteriores, sem decisão nova de Walber.

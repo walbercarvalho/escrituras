@@ -17,3 +17,9 @@
 ## N5, 14
 
 מלאכין: quatro mensageiros. Jastrow II p. 786 / PDF 103, מלאך/מלאכא, mensageiro/anjo. O apoio adota anjos; a tradução preserva mensageiros, sem nomear seres ou classes ausentes na fonte.
+
+## Revisão de 09/12/2026, lote XV-XVI-XVII
+
+Imagens abertas em 09/12/2026: Jastrow I p.132,583/PDF148,599; II p.969,1501/PDF286,818. Quantidade: II p.954-955/PDF271-272 e הוי I p.338/PDF354, consultas do lote anterior.
+
+As notas identificam as consultas anteriores não repetidas, as bases procuradas e os limites do localizador OCR.

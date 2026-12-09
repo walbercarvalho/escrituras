@@ -27,8 +27,8 @@
     {
       "numero": "8",
       "original": "ש[מו]קא לראישה די בצפונא וסחר למערבא לאשור עד דבק לחדקל … ובתרה",
-      "analise": "ש[מו]קא לראישה די בצפונא וסחר למערבא לאשור: [vermelho], para sua cabeça ao norte e contornou para oeste para Ashur; ים nome na linha anterior; חדקל repetido sem נהרא, manter forma do nome. ובתרה depois dele, referente da sequência de lotes não fixado.",
-      "portugues": "[vermelho], em sua cabeça que [está] no norte; e contornou para oeste, para Ashur, até que alcança Chiddeqel [...] e depois dele,"
+      "analise": "ש[מו]קא continua o mar vermelho de 7 com restauração parcial. לראישה די בצפונא, ל e cabeça com sufixo, para sua cabeça que [está] no norte, sem converter ל em ב. וסחר למערבא לאשור, ו e contornou para oeste, para Ashur; עד דבק לחדקל, até que alcança Chiddeqel; ובתרה, e depois dele, referente da série de lotes ainda sem fixar.",
+      "portugues": "[vermelho], para sua cabeça que [está] no norte; e contornou para oeste, para Ashur, até que alcança Chiddeqel [...] e depois dele,"
     },
     {
       "numero": "9",
@@ -57,7 +57,7 @@
     {
       "numero": "13",
       "original": "… כול בקעאתא ומישריא די ביניהון ואיא די בגו לשנא …[…]",
-      "analise": "כול בקעאתא ומישריא די ביניהון ואיא די בגו לשנא: todos vales e planícies entre eles e ilhas no meio da língua de terra; não trocar ilhas por continente.",
+      "analise": "כול בקעאתא ומישריא די ביניהון, todos os vales e as planícies que [estão] entre eles; ואיא די בגו לשנא, ו, ilha [?], relativo e no meio do braço [de mar] [?]. A escolha singular substitui a análise histórica plural, mas a flexão continua por demonstrar. Não nomear ilha nem transformar braço em continente.",
       "portugues": "[...] todos os vales e as planícies que [estão] entre eles, e a ilha [?] no meio do braço [de mar] [?] [...]"
     },
     {
@@ -69,8 +69,8 @@
     {
       "numero": "15",
       "original": "… חולקא די פלג לה ויהב לה נוח אבוהי vacat",
-      "analise": "חולקא די פלג לה ויהב לה נוח אבוהי: parte que dividiu e deu a ele Noach seu pai, sujeito Noach depois dos dois verbos; não atribuir o ato ao filho por ordem portuguesa.",
-      "portugues": "[...] a parte que Noach, seu pai, repartiu e deu a ele."
+      "analise": "חולקא די פלג לה ויהב לה נוח אבוהי, parte, relativo, dois perfeitos singulares, dividir e dar, cada um com לה. Noach seu pai é sujeito posposto de ambos: repartiu-lhe e deu a ele. O primeiro dativo não desaparece pela presença do segundo.",
+      "portugues": "[...] a parte que Noach, seu pai, repartiu-lhe e deu a ele."
     },
     {
       "numero": "16",
@@ -81,8 +81,8 @@
     {
       "numero": "17",
       "original": "למדי ובתרה ליואן כול נגאותא דיליד לוד ובין לשנא …",
-      "analise": "למדי ובתרה ליואן כול נגאותא דליד לוד ובין לשנא: Madai depois Yawan, todas costas/elevações ליד Lud e entre língua de terra, נגאותא a consultar. Lud geográfico não automaticamente identificado ao pai da genealogia.",
-      "portugues": "a Madai; e depois dele, a Yawan, todas as ilhas [?] junto a Lud [?] e entre o braço [de mar] [?] [...]"
+      "analise": "למדי ובתרה ליואן, a Madai e depois dele a Yawan; כול נגאותא, todas as ilhas [?], forma lexical incerta. דיליד לוד, grafia recebida, די e ליד junto a Lud [?], relativo traduzido que [estão] junto a. ובין לשנא, e entre o braço [de mar] [?]. Corrigida a citação histórica דליד, sem mudar o original.",
+      "portugues": "a Madai; e depois dele, a Yawan, todas as ilhas [?] que [estão] junto a Lud [?] e entre o braço [de mar] [?] [...]"
     },
     {
       "numero": "18",
@@ -116,12 +116,12 @@
     {
       "id": "N3",
       "linhas": "9-10",
-      "texto": "Tura (Tauro) [?], תורא, twrʾ: nome ou designação monte do touro. Jastrow II p. 1656 / PDF 973, תור/תורא, boi/touro; I p. 522 / PDF 538 menciona Taurus Amanus em outra forma, não prova sozinho a identidade deste sintagma. Mantida dúvida de nome/designação. O trecho que vai de cabeça em 9 a coube em 10 é fragmentário, sem nova pontuação apresentada como certeza."
+      "texto": "תורא conserva Tura (Tauro) [?], nome possível ou designação de touro. Jastrow II p.1656/PDF973, תור/תורא, boi/touro, imagem aberta em 09/12/2026; não prova que a montanha se identifique automaticamente com Taurus. A referência anterior I p.522/PDF538 não foi reaberta. A grafia recebida está preservada; o fragmento de cabeça em 9 até coube em 10 não recebeu sujeito ou conexão reconstruídos."
     },
     {
       "id": "N4",
       "linhas": "11",
-      "texto": "מחען: do seio [?], proposta de parte interior da entrada, revista de onde alcança. O apoio adota seio; a busca da palavra exata no Jastrow não a confirmou. Consulta de família gráfica próxima מחא, II p. 760 / PDF 77, não sustenta esse sentido nem foi apresentada como prova. Mantida a hipótese contextual claramente marcada para exame futuro. Braço [de mar] [?] conserva a dúvida de לשנא, literalmente língua, Jastrow II p. 720 / PDF 37; faixa de terra é alternativa. Não se desenhou a reunião das três partes como mapa seguro."
+      "texto": "מחען conserva do seio [?], hipótese contextual ainda sem entrada exata demonstrada. Procuradas מחען e bases מחע/מחא, considerando possível prefixo מ; Jastrow II p.760/PDF77, imagem aberta em 09/12/2026, traz famílias próximas de golpear/ferida, não prova de seio. A imagem do original foi relida; não se substituiu letra para fabricar verbete. O apoio usa interior/seio, sem validar a etimologia. Braço [de mar] [?] mantém a alternativa de língua/faixa de terra; II p.720/PDF37, aberto neste lote. Não se desenha a reunião das três partes como mapa seguro."
     },
     {
       "id": "N5",
@@ -131,12 +131,12 @@
     {
       "id": "N6",
       "linhas": "13",
-      "texto": "איא: a ilha [?], corrigida a primeira proposta de plural. A forma enfática pode admitir discussão de número neste testemunho; o apoio lê singular. Não se afirmou consulta de verbete próprio para essa flexão que não foi localizado. Braço [de mar] [?] segue a proposta de 11, com língua literal/entrada/faixa em nota, sem inventar nome da ilha. Busca visual adicional Jastrow I p. 43-45 / PDF 59-61, na região de אי e formas próximas: não confirmou o substantivo com a flexão exata desta linha; consultas negativas não provam que o uso não exista."
+      "texto": "איא mantém a ilha [?]. A hipótese singular continua com número/flexão por conferir; a ausência de entrada exata não se resolve só pela tradução de apoio. Buscas אי/איא e base sem terminação; Jastrow I p.43-45/PDF59-61, imagens reabertas em 09/12/2026, trazem outras entradas e não confirmam o nome ilha nesta forma. Não são prova de inexistência do uso. O original foi reaberto, sem transcrição nova. Braço [de mar] [?] mantém a dúvida de לשנא, II p.720/PDF37, aberto neste lote, com língua/faixa/entrada como alternativas. Nenhum nome de ilha inventado."
     },
     {
       "id": "N7",
       "linhas": "14-15",
-      "texto": "Amana, אמנא, ʾmnʾ, nome geográfico de vogais convencionais, sem determinar ser monte/curso d’água. Jastrow I p. 522 / PDF 538 cita Amanus junto de Taurus; I p. 78 / PDF 94 cita Amanah/Abanah em outro contexto, não prova identidade desta ocorrência. A parte de 15 foi repartida e dada por Noach, seu pai: sujeito dos dois verbos, sem atribuí-los ao filho por engano."
+      "texto": "Amana conserva a proposta de nome geográfico, sem definir monte ou rio; as comparações históricas I p.522/PDF538 e p.78/PDF94 não foram repetidas. Em 15, Noach, seu pai, é o sujeito dos dois verbos. פלג לה ויהב לה conserva os dois complementos: repartiu-lhe e deu a ele. Não se atribui o ato ao filho nem se apaga o primeiro dativo."
     },
     {
       "id": "N8",
@@ -146,7 +146,7 @@
     {
       "id": "N9",
       "linhas": "17",
-      "texto": "נגאותא: ilhas [?], revista de costas; forma exata não confirmada no Jastrow. Busca visual II p. 871 / PDF 188, região de נגב/נגד, não documenta o vocábulo nem prova o sentido. A série territorial e o apoio favorecem ilhas, enquanto a leitura de costas/elevações fica aberta. Lud [?] é grafia לוד: o apoio identifica como Lydia/Lídia; a consulta anterior de Lod/Lydda, II p. 695 / PDF 12, não é prova dessa identificação nem da pessoa de XII. Braço [de mar] [?] conserva a dúvida geográfica anterior."
+      "texto": "נגאותא mantém ilhas [?], com costas/elevações como alternativas sem demonstração lexical exata. Procuradas נגאותא, נגא e נגע, considerando plural e final תא; Jastrow II p.871/PDF188, imagem reaberta em 09/12/2026, contém famílias próximas, não o vocábulo nesse sentido. Reaberto o original, sem mudar letras por analogia. Lud [?] mantém a grafia לוד e identificação geográfica não fechada. II p.695/PDF12, aberto neste lote, registra famílias de Lydian e Lod/Lydda, mas não demonstra a identidade deste lugar. דיליד foi preservado na análise: que [estão] junto a, com cópula suprida, sem omitir o relativo. Braço [de mar] [?] conserva a reserva de לשנא, II p.720/PDF37."
     },
     {
       "id": "N10",
@@ -161,5 +161,10 @@
   ],
   "apoio_paginas_pdf": [
     64
-  ]
+  ],
+  "revisao_2026_12_09": {
+    "lote": "XV-XVI-XVII",
+    "estado": "rascunho revisto; aprovação filológica pendente",
+    "relatorio": "revisao/lote-XV-XVI-XVII/RELATORIO.md"
+  }
 }

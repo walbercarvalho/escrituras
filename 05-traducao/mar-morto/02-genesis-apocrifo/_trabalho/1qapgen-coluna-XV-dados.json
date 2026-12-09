@@ -15,7 +15,7 @@
     {
       "numero": "9",
       "original": "… ודי חזיתא כולהון […]ן יסורון משגיתהון להון רשיעין ודי חזיתה",
-      "analise": "ודי חזיתא כולהון...יסורון משגיתהון להון רשיעין: e o que viste, todos eles, afastarão/serão afastados, ou corrigirão, יסר/סור a consultar; משגיתהון pode grandeza/erros deles ou מן + nome; להון, a eles; רשיעין, ímpios, plural. Não fixar arrependimento nem castigo sem nota.",
+      "analise": "ודי חזיתא, ו e o que viste; כולהון, todos eles, com sufixo plural e ligação truncada. יסורון, imperfeito plural, passarão [?], bases סור/יסר por distinguir. משגיתהון, a maioria deles [?], hipótese quantitativa não comprovada pela forma exata; sufixo plural. להון, forma prefixada de הוי, serão, não a eles. רשיעין, ímpios, predicativo plural; ודי חזיתה, e o que viste, nova sequência não preenchida. N2.",
       "portugues": "[...] e o que viste, todos eles [...] passarão [?]; a maioria deles [?] serão ímpios. E o que viste,"
     },
     {
@@ -27,7 +27,7 @@
     {
       "numero": "11",
       "original": "… הוא די יתה מן ימין ארעא […]…",
-      "analise": "הוא די יתה מן ימין ארעא: ele que veio/virá da direita da terra, יתה família אתא, tempo não resolvido pelo fragmento.",
+      "analise": "הוא די יתה מן ימין ארעא, ele, relativo e forma prefixada de אתא, vir/chegar, com de/desde a direita da terra. Vem conserva leitura de chegada, sem demonstrar perfeito como a análise inicial propunha. Sul é interpretação de orientação em nota, não nome escrito.",
       "portugues": "[...] ele que vem da direita da terra [...]"
     },
     {
@@ -39,7 +39,7 @@
     {
       "numero": "13",
       "original": "ויתה בין …[…] ודי חזיתה …[…]",
-      "analise": "ויתה בין... ודי חזיתה: e a ele/ela entre, se יתה é pronome acusativo, ou verbos próximos, fragmentos; manter a separação impressa. Não completar agente/objeto.",
+      "analise": "ויתה בין, ו e forma prefixada de אתא, virá entre, não pronome acusativo como a análise inicial; o complemento rompeu-se. ודי חזיתה, ו e relativo, e o que viste. Não suprir agente ou reconstruir os dois segmentos.",
       "portugues": "e virá entre [...] e o que viste [...]"
     },
     {
@@ -69,7 +69,7 @@
     {
       "id": "N2",
       "linhas": "9",
-      "texto": "יסורון: passarão [?], com alternativas afastar-se/remover ou correção por יסר. A análise inicial de afastar-se de seus erros foi retirada. משגיתהון: a maioria deles [?], proposta quantitativa, não pecado implicitamente corrigido. Família סגי/סגיא, Jastrow II p. 954-955 / PDF 271-272, quantidade/multidão, como hipótese para grafia com shin; verbete exato da forma não confirmado. Jastrow I p. 583 / PDF 599, יסר, castigar, foi consulta de alternativa; não prova o verbo exato. להון רשי עין: serão ímpios, construção futura, não simples pronome a eles. O apoio lê maioria ímpia; a morfologia rara permanece aberta."
+      "texto": "יסורון mantém passarão [?], com afastar-se/remover como alternativas de סור. Jastrow II p.969/PDF286, imagem aberta em 09/12/2026, documenta girar, afastar-se, passar e cessar; I p.583/PDF599 registra יסר, castigar, também aberto. A busca da forma completa e das bases sem י/ון não resolve a construção perdida. משגיתהון conserva a maioria deles [?]: סגי/סגיא em II p.954-955/PDF271-272, imagens consultadas no lote X-XIV, documenta quantidade, sem provar a grafia completa com shin. Procuradas משגיתהון/משגית/שגי/סגי, sem tratar ausência de OCR como prova lexical. להון é forma de הוי, serão, não pronome a eles: I p.338/PDF354, aberto no lote anterior. רשיעין é plural, ímpios. A análise inicial ficou superada e foi sincronizada."
     },
     {
       "id": "N3",
@@ -79,7 +79,7 @@
     {
       "id": "N4",
       "linhas": "12-13",
-      "texto": "ורשעא em 12 pode encerrar segmento anterior, perversidade [?], antes de lançará no fogo todo...; a primeira proposta de objeto explícito de lançar foi retirada, sem resolver a pontuação perdida. Jastrow II p. 1501 / PDF 818, רשע/רשעא, perversidade/ímpio: alternativas não eliminadas. יתה em 13 foi revisto de pronome a ele para virá por comparação com o mesmo verbo em 11 e pelo contexto; a separação diante de בין permanece. Não se completaram o que será lançado nem quem virá entre quem."
+      "texto": "ורשעא conserva perversidade [?], podendo ser nome de conduta ou qualificação de ímpio e terminar a oração anterior. Jastrow II p.1501/PDF818, רשע/רשעא, imagem aberta em 09/12/2026, não resolve essa função nem a pausa. ירמי é forma de lançar, terceira pessoa, sem sujeito ou objeto completados na lacuna. No fogo conserva regência portuguesa de lançar sobre/ao fogo, sem criar preposição nova no aramaico. יתה em 13 foi mantido virá, da família אתא: I p.132/PDF148, imagem aberta, documenta vir/chegar, com formas iniciadas por yod. A análise antiga a ele/ela foi corrigida; não se completou quem virá entre quem."
     },
     {
       "id": "N5",
@@ -99,5 +99,10 @@
   ],
   "apoio_paginas_pdf": [
     62
-  ]
+  ],
+  "revisao_2026_12_09": {
+    "lote": "XV-XVI-XVII",
+    "estado": "rascunho revisto; aprovação filológica pendente",
+    "relatorio": "revisao/lote-XV-XVI-XVII/RELATORIO.md"
+  }
 }

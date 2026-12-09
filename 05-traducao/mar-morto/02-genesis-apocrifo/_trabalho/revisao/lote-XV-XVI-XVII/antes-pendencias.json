@@ -1,0 +1,236 @@
+{
+  "XV": [
+    {
+      "id": "1QAPGEN-XV-9-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XV",
+      "linha": "9",
+      "ocorrencia": 1,
+      "original": "… ודי חזיתא כולהון […]ן יסורון משגיתהון להון רשיעין ודי חזיתה",
+      "proposta_portuguesa": "[...] e o que viste, todos eles [...] passarão [?]; a maioria deles [?] serão ímpios. E o que viste,",
+      "notas": [
+        "N2"
+      ],
+      "motivo": "יסורון: passarão [?], com alternativas afastar-se/remover ou correção por יסר. A análise inicial de afastar-se de seus erros foi retirada. משגיתהון: a maioria deles [?], proposta quantitativa, não pecado implicitamente corrigido. Família סגי/סגיא, Jastrow II p. 954-955 / PDF 271-272, quantidade/multidão, como hipótese para grafia com shin; verbete exato da forma não confirmado. Jastrow I p. 583 / PDF 599, יסר, castigar, foi consulta de alternativa; não prova o verbo exato. להון רשי עין: serão ímpios, construção futura, não simples pronome a eles. O apoio lê maioria ímpia; a morfologia rara permanece aberta.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XV-9-2",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XV",
+      "linha": "9",
+      "ocorrencia": 2,
+      "original": "… ודי חזיתא כולהון […]ן יסורון משגיתהון להון רשיעין ודי חזיתה",
+      "proposta_portuguesa": "[...] e o que viste, todos eles [...] passarão [?]; a maioria deles [?] serão ímpios. E o que viste,",
+      "notas": [
+        "N2"
+      ],
+      "motivo": "יסורון: passarão [?], com alternativas afastar-se/remover ou correção por יסר. A análise inicial de afastar-se de seus erros foi retirada. משגיתהון: a maioria deles [?], proposta quantitativa, não pecado implicitamente corrigido. Família סגי/סגיא, Jastrow II p. 954-955 / PDF 271-272, quantidade/multidão, como hipótese para grafia com shin; verbete exato da forma não confirmado. Jastrow I p. 583 / PDF 599, יסר, castigar, foi consulta de alternativa; não prova o verbo exato. להון רשי עין: serão ímpios, construção futura, não simples pronome a eles. O apoio lê maioria ímpia; a morfologia rara permanece aberta.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XV-12-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XV",
+      "linha": "12",
+      "ocorrencia": 1,
+      "original": "[… ]ורשעא ירמי על נורא כול פש[…]",
+      "proposta_portuguesa": "[...] e perversidade [?]. Lançará no fogo todo [...]",
+      "notas": [
+        "N4"
+      ],
+      "motivo": "ורשעא em 12 pode encerrar segmento anterior, perversidade [?], antes de lançará no fogo todo...; a primeira proposta de objeto explícito de lançar foi retirada, sem resolver a pontuação perdida. Jastrow II p. 1501 / PDF 818, רשע/רשעא, perversidade/ímpio: alternativas não eliminadas. יתה em 13 foi revisto de pronome a ele para virá por comparação com o mesmo verbo em 11 e pelo contexto; a separação diante de בין permanece. Não se completaram o que será lançado nem quem virá entre quem.",
+      "estado": "revisão futura em outro projeto; não validado"
+    }
+  ],
+  "XVI": [
+    {
+      "id": "1QAPGEN-XVI-9-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XVI",
+      "linha": "9",
+      "ocorrencia": 1,
+      "original": "לשנה די מן ביניהון ראיש מעין עד טינה נהרא ו… בעין …",
+      "proposta_portuguesa": "ao braço [de mar] [?], que [está] entre eles, a cabeceira da nascente [?], até Tinah, o rio, e [...] na fonte [...]",
+      "notas": [
+        "N2"
+      ],
+      "motivo": "לשנה: braço [de mar] [?], literalmente língua; Jastrow II p. 720 / PDF 37, לשן/לשנא e extensões para faixa/cunha/entrada. O sentido geográfico pode referir entrada de água ou faixa de terra; a primeira proposta língua de terra foi revista, mantendo alternativa em nota. [De mar] é explicação suprida e não palavra conservada. Cabeceira da nascente [?], ראש מעין, tem nexo fragmentário com o braço e o rio; não foram unidos num mapa moderno. Tinah, טינה, ṭynh, nome de vogais convencionais, sem entrada própria de rio confirmada no Jastrow. Não identificada automaticamente ao Dom/Tanais.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XVI-9-2",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XVI",
+      "linha": "9",
+      "ocorrencia": 2,
+      "original": "לשנה די מן ביניהון ראיש מעין עד טינה נהרא ו… בעין …",
+      "proposta_portuguesa": "ao braço [de mar] [?], que [está] entre eles, a cabeceira da nascente [?], até Tinah, o rio, e [...] na fonte [...]",
+      "notas": [
+        "N2"
+      ],
+      "motivo": "לשנה: braço [de mar] [?], literalmente língua; Jastrow II p. 720 / PDF 37, לשן/לשנא e extensões para faixa/cunha/entrada. O sentido geográfico pode referir entrada de água ou faixa de terra; a primeira proposta língua de terra foi revista, mantendo alternativa em nota. [De mar] é explicação suprida e não palavra conservada. Cabeceira da nascente [?], ראש מעין, tem nexo fragmentário com o braço e o rio; não foram unidos num mapa moderno. Tinah, טינה, ṭynh, nome de vogais convencionais, sem entrada própria de rio confirmada no Jastrow. Não identificada automaticamente ao Dom/Tanais.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XVI-11-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XVI",
+      "linha": "11",
+      "ocorrencia": 1,
+      "original": "[ו]עבר תחומא דן מי ימא רבא עד די דבק לג[די]רא …",
+      "proposta_portuguesa": "[E] esta fronteira atravessou as águas do grande mar [?] até que alcança [Gadira] [...]",
+      "notas": [
+        "N3"
+      ],
+      "motivo": "Toda a terra do norte inteira conserva a redundância. מי ימא רבא: águas do grande mar [?], com alternativa de expressão desde o grande mar, ainda discutível na frase de atravessar. O apoio lê águas. Gadira, ג[די]רא, gdyrʾ, tem dalet/yod restaurados, representados por [Gadira] no português. Jastrow I p. 215 / PDF 231 traz Geder/Gadara, outro nome, que não foi usado como prova da identidade deste lugar. Sem identificação moderna nem etimologia fixada.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XVI-17-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XVI",
+      "linha": "17",
+      "ocorrencia": 1,
+      "original": "[ל]ים מלחא רבא ואזל תחומא דן כעין מן …[…]",
+      "proposta_portuguesa": "[ao] grande mar salgado, e vai esta fronteira como uma nascente [?] de [...]",
+      "notas": [
+        "N5"
+      ],
+      "motivo": "Tinah é a mesma forma de 9; nenhuma mudança silenciosa para um rio moderno. [Ao] em 17 restaura só a preposição. Grande mar salgado é descrição do texto: não substituída por Mar Morto. כעין: como uma nascente [?], alternativa como/tal como em vez de nome de fonte; a primeira proposta semelhante foi revista pelo contexto e pelo apoio. A relação com o segmento depois de מן está perdida, sem completar origem. A grafia com עין admite olho/fonte; não foi declarado um verbete específico da expressão qumrânica inteira. Consulta efetiva Jastrow II p. 1072 / PDF 389, עינא e formas de fonte/poço, sustenta a base lexical de nascente, sem resolver a expressão inteira כעין מן. A busca em p. 1073 / PDF 390 não é o verbete de fonte.",
+      "estado": "revisão futura em outro projeto; não validado"
+    }
+  ],
+  "XVII": [
+    {
+      "id": "1QAPGEN-XVII-10-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XVII",
+      "linha": "10",
+      "ocorrencia": 1,
+      "original": "נפל טור תורא דן ועבר חולקא ואזל מערבה עד דבק למגוג … מדנחא",
+      "proposta_portuguesa": "coube este monte de Tura (Tauro) [?]; e passou a parte e foi a oeste até que alcança Magog [...] leste,",
+      "notas": [
+        "N3"
+      ],
+      "motivo": "Tura (Tauro) [?], תורא, twrʾ: nome ou designação monte do touro. Jastrow II p. 1656 / PDF 973, תור/תורא, boi/touro; I p. 522 / PDF 538 menciona Taurus Amanus em outra forma, não prova sozinho a identidade deste sintagma. Mantida dúvida de nome/designação. O trecho que vai de cabeça em 9 a coube em 10 é fragmentário, sem nova pontuação apresentada como certeza.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XVII-11-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XVII",
+      "linha": "11",
+      "ocorrencia": 1,
+      "original": "בצפונא די מחען לשנא דן דעל ראיש תלתת חולקיא ליד ימא דן לארפכשד …",
+      "proposta_portuguesa": "no norte do seio [?] deste braço [de mar] [?], que [está] sobre a cabeça de três partes, junto a este mar, a Arpakhshad [...]",
+      "notas": [
+        "N4"
+      ],
+      "motivo": "מחען: do seio [?], proposta de parte interior da entrada, revista de onde alcança. O apoio adota seio; a busca da palavra exata no Jastrow não a confirmou. Consulta de família gráfica próxima מחא, II p. 760 / PDF 77, não sustenta esse sentido nem foi apresentada como prova. Mantida a hipótese contextual claramente marcada para exame futuro. Braço [de mar] [?] conserva a dúvida de לשנא, literalmente língua, Jastrow II p. 720 / PDF 37; faixa de terra é alternativa. Não se desenhou a reunião das três partes como mapa seguro.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XVII-11-2",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XVII",
+      "linha": "11",
+      "ocorrencia": 2,
+      "original": "בצפונא די מחען לשנא דן דעל ראיש תלתת חולקיא ליד ימא דן לארפכשד …",
+      "proposta_portuguesa": "no norte do seio [?] deste braço [de mar] [?], que [está] sobre a cabeça de três partes, junto a este mar, a Arpakhshad [...]",
+      "notas": [
+        "N4"
+      ],
+      "motivo": "מחען: do seio [?], proposta de parte interior da entrada, revista de onde alcança. O apoio adota seio; a busca da palavra exata no Jastrow não a confirmou. Consulta de família gráfica próxima מחא, II p. 760 / PDF 77, não sustenta esse sentido nem foi apresentada como prova. Mantida a hipótese contextual claramente marcada para exame futuro. Braço [de mar] [?] conserva a dúvida de לשנא, literalmente língua, Jastrow II p. 720 / PDF 37; faixa de terra é alternativa. Não se desenhou a reunião das três partes como mapa seguro.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XVII-13-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XVII",
+      "linha": "13",
+      "ocorrencia": 1,
+      "original": "… כול בקעאתא ומישריא די ביניהון ואיא די בגו לשנא …[…]",
+      "proposta_portuguesa": "[...] todos os vales e as planícies que [estão] entre eles, e a ilha [?] no meio do braço [de mar] [?] [...]",
+      "notas": [
+        "N6"
+      ],
+      "motivo": "איא: a ilha [?], corrigida a primeira proposta de plural. A forma enfática pode admitir discussão de número neste testemunho; o apoio lê singular. Não se afirmou consulta de verbete próprio para essa flexão que não foi localizado. Braço [de mar] [?] segue a proposta de 11, com língua literal/entrada/faixa em nota, sem inventar nome da ilha. Busca visual adicional Jastrow I p. 43-45 / PDF 59-61, na região de אי e formas próximas: não confirmou o substantivo com a flexão exata desta linha; consultas negativas não provam que o uso não exista.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XVII-13-2",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XVII",
+      "linha": "13",
+      "ocorrencia": 2,
+      "original": "… כול בקעאתא ומישריא די ביניהון ואיא די בגו לשנא …[…]",
+      "proposta_portuguesa": "[...] todos os vales e as planícies que [estão] entre eles, e a ilha [?] no meio do braço [de mar] [?] [...]",
+      "notas": [
+        "N6"
+      ],
+      "motivo": "איא: a ilha [?], corrigida a primeira proposta de plural. A forma enfática pode admitir discussão de número neste testemunho; o apoio lê singular. Não se afirmou consulta de verbete próprio para essa flexão que não foi localizado. Braço [de mar] [?] segue a proposta de 11, com língua literal/entrada/faixa em nota, sem inventar nome da ilha. Busca visual adicional Jastrow I p. 43-45 / PDF 59-61, na região de אי e formas próximas: não confirmou o substantivo com a flexão exata desta linha; consultas negativas não provam que o uso não exista.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XVII-17-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XVII",
+      "linha": "17",
+      "ocorrencia": 1,
+      "original": "למדי ובתרה ליואן כול נגאותא דיליד לוד ובין לשנא …",
+      "proposta_portuguesa": "a Madai; e depois dele, a Yawan, todas as ilhas [?] junto a Lud [?] e entre o braço [de mar] [?] [...]",
+      "notas": [
+        "N8",
+        "N9"
+      ],
+      "motivo": "Nomes anteriores mantidos. גמר em 16 não tem waw de גומר de XII,12; mesma forma portuguesa Gomer, variante gráfica registrada. משך em 18 não tem waw de משוך de XII,12; mesma proposta Meshukh, sem alterar nenhuma das grafias originais para harmonizá-las. Não se considera que a ausência de uma mater lectionis crie por si outro personagem. נגאותא: ilhas [?], revista de costas; forma exata não confirmada no Jastrow. Busca visual II p. 871 / PDF 188, região de נגב/נגד, não documenta o vocábulo nem prova o sentido. A série territorial e o apoio favorecem ilhas, enquanto a leitura de costas/elevações fica aberta. Lud [?] é grafia לוד: o apoio identifica como Lydia/Lídia; a consulta anterior de Lod/Lydda, II p. 695 / PDF 12, não é prova dessa identificação nem da pessoa de XII. Braço [de mar] [?] conserva a dúvida geográfica anterior.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XVII-17-2",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XVII",
+      "linha": "17",
+      "ocorrencia": 2,
+      "original": "למדי ובתרה ליואן כול נגאותא דיליד לוד ובין לשנא …",
+      "proposta_portuguesa": "a Madai; e depois dele, a Yawan, todas as ilhas [?] junto a Lud [?] e entre o braço [de mar] [?] [...]",
+      "notas": [
+        "N8",
+        "N9"
+      ],
+      "motivo": "Nomes anteriores mantidos. גמר em 16 não tem waw de גומר de XII,12; mesma forma portuguesa Gomer, variante gráfica registrada. משך em 18 não tem waw de משוך de XII,12; mesma proposta Meshukh, sem alterar nenhuma das grafias originais para harmonizá-las. Não se considera que a ausência de uma mater lectionis crie por si outro personagem. נגאותא: ilhas [?], revista de costas; forma exata não confirmada no Jastrow. Busca visual II p. 871 / PDF 188, região de נגב/נגד, não documenta o vocábulo nem prova o sentido. A série territorial e o apoio favorecem ilhas, enquanto a leitura de costas/elevações fica aberta. Lud [?] é grafia לוד: o apoio identifica como Lydia/Lídia; a consulta anterior de Lod/Lydda, II p. 695 / PDF 12, não é prova dessa identificação nem da pessoa de XII. Braço [de mar] [?] conserva a dúvida geográfica anterior.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XVII-17-3",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XVII",
+      "linha": "17",
+      "ocorrencia": 3,
+      "original": "למדי ובתרה ליואן כול נגאותא דיליד לוד ובין לשנא …",
+      "proposta_portuguesa": "a Madai; e depois dele, a Yawan, todas as ilhas [?] junto a Lud [?] e entre o braço [de mar] [?] [...]",
+      "notas": [
+        "N8",
+        "N9"
+      ],
+      "motivo": "Nomes anteriores mantidos. גמר em 16 não tem waw de גומר de XII,12; mesma forma portuguesa Gomer, variante gráfica registrada. משך em 18 não tem waw de משוך de XII,12; mesma proposta Meshukh, sem alterar nenhuma das grafias originais para harmonizá-las. Não se considera que a ausência de uma mater lectionis crie por si outro personagem. נגאותא: ilhas [?], revista de costas; forma exata não confirmada no Jastrow. Busca visual II p. 871 / PDF 188, região de נגב/נגד, não documenta o vocábulo nem prova o sentido. A série territorial e o apoio favorecem ilhas, enquanto a leitura de costas/elevações fica aberta. Lud [?] é grafia לוד: o apoio identifica como Lydia/Lídia; a consulta anterior de Lod/Lydda, II p. 695 / PDF 12, não é prova dessa identificação nem da pessoa de XII. Braço [de mar] [?] conserva a dúvida geográfica anterior.",
+      "estado": "revisão futura em outro projeto; não validado"
+    }
+  ]
+}

@@ -796,3 +796,19 @@ Conferência de F10 no lote V-VII: títulos divinos de II,VI,VII passaram a Mele
 - Apoio inglês lido depois da releitura aramaica, apenas nos segmentos do lote, sem copiar notas ou adotar seus sentidos automaticamente.
 - Markdown, análises, consultas, conferências, pendências, HTML de estudo e leitor atualizados; estante regenerada; tabela de nomes conferida, sem forma nova a alterar. Verificação: 350 registros, 207 notas, 127 marcadores em 100 registros, zero falhas estruturais. Os dados das colunas fora do lote permaneceram iguais ao início.
 - Documentação atualizada; sem nova lição geral neste lote. [Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-X-XI-XII-XIII-XIV/RELATORIO.md). Próximo: XV-XVII, sem nova parada de avanço pela F54. Revisão integral e aprovação filológica ainda pendentes; HTML sem inspeção visual nesta revisão.
+
+## 09/12/2026: revisão de 1QapGen, lote XV-XVI-XVII
+
+- Continuidade autorizada pela resposta A, F54. Leitura dos registros atuais e das lições antes do lote.
+- Releitura integral de 37 registros, 25 notas e 30 conjunções contra as imagens indicadas em auditoria-linhas.json. As preposições, sufixos, formas verbais e suplementos foram confrontados; análises históricas preservadas com seção corrente.
+- 30 propostas escritas antes das trocas; segunda conferência na mesma sessão independente, sem outro agente. Aplicadas 28, recusadas 2. Correspondências únicas de todos os campos conferidas antes da escrita; ensaio com última troca inválida recusado.
+- - XVI,9: ao recebeu colchetes, porque a lamed é parte da raiz de língua; מן foi restituído em de entre eles, sem verbo de percurso inventado. Braço [de mar] e cabeceira da nascente continuam [?].
+  - XVI,11: fechada a dúvida lexical de águas do grande mar, com מי construto documentado em Jastrow II p.775/PDF92; isso não identifica o mar nem resolve o mapa.
+  - XVI,14 e XVII,8: preposição repetida para seus filhos e direção para sua cabeça restituídas. XVII,15 conserva os dois dativos de repartiu-lhe e deu a ele. XVII,17 conserva o relativo que [estão] junto a, sem alterar Lud.
+  - Análises de להון em XV,9 e יתה em XV,13, já superadas nas notas, foram sincronizadas. Ilha singular de XVII,13 e דיליד de XVII,17 foram atualizados só na análise, sem retificar original.
+  - Passarão, maioria, perversidade, seio, ilha/ilhas, braço e Tura mantêm as reservas documentadas. Reabertas as imagens e famílias do Jastrow indicadas nas notas; verbete semelhante ou falta de resultado OCR não valida a proposta.
+  - Recusadas afastar-se-ão como sentido obrigatório de XV,9 e do touro como substituição obrigatória de Tura. Apoio PDF62,64 confrontado depois do aramaico; nenhuma colação de outro testemunho.
+- Marcas: 15 em 9 registros para 14 em 8. As fechadas preservam original e proposta anterior em fechadas.json; novas e mantidas conservam motivos e páginas. Nomes não decididos.
+- Apoio inglês lido depois da releitura aramaica, apenas nos segmentos do lote, sem copiar notas ou adotar seus sentidos automaticamente.
+- Markdown, análises, consultas, conferências, pendências, HTML de estudo e leitor atualizados; estante regenerada; tabela de nomes conferida, sem forma nova a alterar. Verificação: 350 registros, 207 notas, 126 marcadores em 99 registros, zero falhas estruturais. Os dados das colunas fora do lote permaneceram iguais ao início.
+- Documentação atualizada; sem nova lição geral neste lote. [Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-XV-XVI-XVII/RELATORIO.md). Próximo: XIX-XX, sem nova parada de avanço pela F54. Revisão integral e aprovação filológica ainda pendentes; HTML sem inspeção visual nesta revisão.

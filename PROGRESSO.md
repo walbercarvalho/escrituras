@@ -421,3 +421,7 @@ Escopo A+B+C+D decidido por Walber (F49). [Plano da revisão](PLANO-REVISAO-JUBI
 ## Gênesis Apócrifo: revisão de X-XI-XII-XIII-XIV, 09/12/2026
 
 65 registros relidos, 54 com palavras, 46 notas. 75 propostas: 73 aplicadas e 2 recusadas; 23 trocas no português, 25 nas notas, 25 nas análises e 0 na transcrição. Marcas do lote: 30 em 23 registros para 31 em 23. Livro: 127 marcas em 100 registros. Entregas geradas novamente; 350 registros e 207 notas conferidos, zero falhas estruturais. [Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-X-XI-XII-XIII-XIV/RELATORIO.md). Continuidade autorizada na F54; próximo: XV-XVII. Aprovação filológica e nomes pendentes.
+
+## Gênesis Apócrifo: revisão de XV-XVI-XVII, 09/12/2026
+
+37 registros relidos, 30 com palavras, 25 notas. 30 propostas: 28 aplicadas e 2 recusadas; 7 trocas no português, 11 nas notas, 10 nas análises e 0 na transcrição. Marcas do lote: 15 em 9 registros para 14 em 8. Livro: 126 marcas em 99 registros. Entregas geradas novamente; 350 registros e 207 notas conferidos, zero falhas estruturais. [Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-XV-XVI-XVII/RELATORIO.md). Continuidade autorizada na F54; próximo: XIX-XX. Aprovação filológica e nomes pendentes.

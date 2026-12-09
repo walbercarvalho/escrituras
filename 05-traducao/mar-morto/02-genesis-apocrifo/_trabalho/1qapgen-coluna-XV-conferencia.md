@@ -65,3 +65,7 @@ Relido; notas pertinentes: N5.
 [...]
 
 Relido; notas pertinentes: .
+
+## Revisão de 09/12/2026, lote XV-XVI-XVII
+
+Releitura integral, propostas e segunda conferência em [lote-XV-XVI-XVII](revisao/lote-XV-XVI-XVII/RELATORIO.md). As imagens e limites constam das notas. Não se alega colação com outro testemunho. 8 registros; 3 marcas abertas. Fonte relida depois de salvar propostas. Apoio inglês PDF62,64, apenas XV-XVII, confrontado depois do aramaico. Sem colação de outro testemunho.

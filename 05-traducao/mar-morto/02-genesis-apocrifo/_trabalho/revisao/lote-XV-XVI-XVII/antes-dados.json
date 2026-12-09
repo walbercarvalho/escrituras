@@ -1,0 +1,412 @@
+{
+  "XV": {
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XV",
+    "paginas_pdf": [
+      61
+    ],
+    "linhas": [
+      {
+        "numero": "4-8",
+        "original": "…[…]",
+        "analise": "4-8: intervalo sem palavra traduzível; a seção não oferece 1-3 como linhas próprias. Não criar palavras para preencher a numeração.",
+        "portugues": "[...]"
+      },
+      {
+        "numero": "9",
+        "original": "… ודי חזיתא כולהון […]ן יסורון משגיתהון להון רשיעין ודי חזיתה",
+        "analise": "ודי חזיתא כולהון...יסורון משגיתהון להון רשיעין: e o que viste, todos eles, afastarão/serão afastados, ou corrigirão, יסר/סור a consultar; משגיתהון pode grandeza/erros deles ou מן + nome; להון, a eles; רשיעין, ímpios, plural. Não fixar arrependimento nem castigo sem nota.",
+        "portugues": "[...] e o que viste, todos eles [...] passarão [?]; a maioria deles [?] serão ímpios. E o que viste,"
+      },
+      {
+        "numero": "10",
+        "original": "לגברא אתה מן ימין ארעא מגלא בידה ונורא עמה …",
+        "analise": "לגברא אתה מן ימין ארעא מגלא בידה ונורא עמה: homem que veio da direita da terra, foice em sua mão e fogo com ele; אתה é particípio/pretérito de vir, não pronome tu neste encaixe; מגלא a consultar, não confundir com rolo.",
+        "portugues": "o homem que veio da direita da terra, uma foice em sua mão e fogo com ele [...]"
+      },
+      {
+        "numero": "11",
+        "original": "… הוא די יתה מן ימין ארעא […]…",
+        "analise": "הוא די יתה מן ימין ארעא: ele que veio/virá da direita da terra, יתה família אתא, tempo não resolvido pelo fragmento.",
+        "portugues": "[...] ele que vem da direita da terra [...]"
+      },
+      {
+        "numero": "12",
+        "original": "[… ]ורשעא ירמי על נורא כול פש[…]",
+        "analise": "ורשעא ירמי על נורא כול פש...: perversidade/ímpio e verbo lançar, רמי imperfeito3; על fogo; início פש de palavra perdida não vira transgressões completas. Papel de objeto ou sujeito aberto.",
+        "portugues": "[...] e perversidade [?]. Lançará no fogo todo [...]"
+      },
+      {
+        "numero": "13",
+        "original": "ויתה בין …[…] ודי חזיתה …[…]",
+        "analise": "ויתה בין... ודי חזיתה: e a ele/ela entre, se יתה é pronome acusativo, ou verbos próximos, fragmentos; manter a separação impressa. Não completar agente/objeto.",
+        "portugues": "e virá entre [...] e o que viste [...]"
+      },
+      {
+        "numero": "14",
+        "original": "[…]…[…]… ארבעא מלאכין […]",
+        "analise": "ארבעא מלאכין: quatro mensageiros, nome plural aramaico, não demonstrar identidade angélica só por um paralelo.",
+        "portugues": "[...] quatro mensageiros [...]"
+      },
+      {
+        "numero": "15-22",
+        "original": "[…]…[…]",
+        "analise": "15-22: intervalo sem palavra traduzível.",
+        "portugues": "[...]"
+      }
+    ],
+    "estado": "rascunho conferido contra o aramaico e comparado posteriormente com apoio; revisão futura, verificação onomástica e aprovação pendentes",
+    "fonte": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+    "paginas_impressas": [
+      36
+    ],
+    "notas": [
+      {
+        "id": "N1",
+        "linhas": "4-8",
+        "texto": "A transcrição começa com um intervalo 4-8, sem palavras traduzíveis. Não há linhas 1-3 recuperadas nesta seção; não foram criadas."
+      },
+      {
+        "id": "N2",
+        "linhas": "9",
+        "texto": "יסורון: passarão [?], com alternativas afastar-se/remover ou correção por יסר. A análise inicial de afastar-se de seus erros foi retirada. משגיתהון: a maioria deles [?], proposta quantitativa, não pecado implicitamente corrigido. Família סגי/סגיא, Jastrow II p. 954-955 / PDF 271-272, quantidade/multidão, como hipótese para grafia com shin; verbete exato da forma não confirmado. Jastrow I p. 583 / PDF 599, יסר, castigar, foi consulta de alternativa; não prova o verbo exato. להון רשי עין: serão ímpios, construção futura, não simples pronome a eles. O apoio lê maioria ímpia; a morfologia rara permanece aberta."
+      },
+      {
+        "id": "N3",
+        "linhas": "10-11",
+        "texto": "מגלא, foice, Jastrow II p. 728 / PDF 45, מגל/מגלא, foice e instrumento de cortar, distinto de מגלה, rolo, p. 729 / PDF 46. ימין ארעא, direita da terra, mantido literal; o apoio interpreta sul. Sem orientação conservada no fragmento, a explicação sul fica em nota, não como identificação nova no corpo. אתה e יתה são formas de vir, não o pronome tu tomado isoladamente."
+      },
+      {
+        "id": "N4",
+        "linhas": "12-13",
+        "texto": "ורשעא em 12 pode encerrar segmento anterior, perversidade [?], antes de lançará no fogo todo...; a primeira proposta de objeto explícito de lançar foi retirada, sem resolver a pontuação perdida. Jastrow II p. 1501 / PDF 818, רשע/רשעא, perversidade/ímpio: alternativas não eliminadas. יתה em 13 foi revisto de pronome a ele para virá por comparação com o mesmo verbo em 11 e pelo contexto; a separação diante de בין permanece. Não se completaram o que será lançado nem quem virá entre quem."
+      },
+      {
+        "id": "N5",
+        "linhas": "14",
+        "texto": "מלאכין: quatro mensageiros. Jastrow II p. 786 / PDF 103, מלאך/מלאכא, mensageiro/anjo. O apoio adota anjos; a tradução preserva mensageiros, sem nomear seres ou classes ausentes na fonte."
+      },
+      {
+        "id": "N6",
+        "linhas": "15-22",
+        "texto": "Intervalo sem palavra traduzível. A visão não foi completada a partir de tradição posterior."
+      },
+      {
+        "id": "N7",
+        "linhas": "4-22",
+        "texto": "06/12/2026: imagem aramaica p. 36 / PDF 61 relida; apoio p. 37 / PDF 62, somente XV, aberto após o rascunho independente. Revistos maioria/ímpios, posição de perversidade e o verbo virá; foice e direita foram mantidos com suas notas. Sem colação de outro testemunho."
+      }
+    ],
+    "apoio_paginas_pdf": [
+      62
+    ]
+  },
+  "XVI": {
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XVI",
+    "paginas_pdf": [
+      61,
+      63
+    ],
+    "linhas": [
+      {
+        "numero": "1-8",
+        "original": "[…]…",
+        "analise": "1-8: intervalo sem palavra traduzível.",
+        "portugues": "[...]"
+      },
+      {
+        "numero": "9",
+        "original": "לשנה די מן ביניהון ראיש מעין עד טינה נהרא ו… בעין …",
+        "analise": "לשנה די מן ביניהון ראיש מעין עד טינה נהרא: língua/faixa que desde entre eles, cabeça da nascente até rio Tinah; começa sem verbo conservado. לשנה pode língua de terra, não idioma neste contexto geográfico. מעין nascente, não atribuir nome próprio por memória.",
+        "portugues": "ao braço [de mar] [?], que [está] entre eles, a cabeceira da nascente [?], até Tinah, o rio, e [...] na fonte [...]"
+      },
+      {
+        "numero": "10",
+        "original": "כול ארע צפונא כולהא עד די דבק ל…",
+        "analise": "כול ארע צפונא כולהא עד די דבק ל...: toda terra do norte inteira até que chega a..., repetição toda/inteira, destino perdido. דבק perfeito/particípio na descrição de limite, não apego moral.",
+        "portugues": "toda a terra do norte, inteira, até que alcança [...]"
+      },
+      {
+        "numero": "11",
+        "original": "[ו]עבר תחומא דן מי ימא רבא עד די דבק לג[די]רא …",
+        "analise": "[ו]עבר תחומא דן מי ימא רבא עד די דבק לגדירא: e passou esta fronteira desde o grande mar até alcançar Gadira, nome parcialmente restaurado. מי pode forma de de/desde ou águas; não decidir mar moderno.",
+        "portugues": "[E] esta fronteira atravessou as águas do grande mar [?] até que alcança [Gadira] [...]"
+      },
+      {
+        "numero": "12",
+        "original": "חלק בעדב ליפת ולבנוהי למירת ירותת עלמים vacat",
+        "analise": "חלק בעדב ליפת ולבנוהי למירת ירותת עלמים: foi repartido por lote a Yefet e filhos para herdar herança eterna; חלק particípio/perfeito passivo; עדב lote. Não atribuir a um Estado moderno.",
+        "portugues": "foi repartido por lote a Yefet e a seus filhos, para herdar uma herança de eternidades."
+      },
+      {
+        "numero": "13",
+        "original": "vacat",
+        "analise": "vacat inteiro, espaço sem texto, distinto de lacuna.",
+        "portugues": "[espaço sem texto]"
+      },
+      {
+        "numero": "14",
+        "original": "[ו]לשם נפק עדבא תניאנא למירת לה ולבנוהי …",
+        "analise": "[ו]לשם נפק עדבא תניאנא למירת לה ולבנוהי: a Shem saiu segundo lote, herdar para ele e filhos. Ordem do número mantida; não preencher Ham no trecho perdido.",
+        "portugues": "[E] a Shem saiu o segundo lote, para herdar, para ele e seus filhos [...]"
+      },
+      {
+        "numero": "15",
+        "original": "[…]… מי טינה נהרא …[…]",
+        "analise": "מי טינה נהרא: de/desde rio Tinah, ou águas do rio, fragmento; mesma forma do nome de 9.",
+        "portugues": "[...] as águas de Tinah, o rio, [...]"
+      },
+      {
+        "numero": "16",
+        "original": "… נהרא …",
+        "analise": "נהרא, rio, com fragmentos de ambos os lados; não determinar qual.",
+        "portugues": "[...] rio [...]"
+      },
+      {
+        "numero": "17",
+        "original": "[ל]ים מלחא רבא ואזל תחומא דן כעין מן …[…]",
+        "analise": "[ל]ים מלחא רבא ואזל תחומא דן כעין מן: ao grande mar salgado, e foi esta fronteira como/semelhante a desde..., כעין a consultar; não identificar automaticamente Mar Morto.",
+        "portugues": "[ao] grande mar salgado, e vai esta fronteira como uma nascente [?] de [...]"
+      },
+      {
+        "numero": "18",
+        "original": "[…]… די פנה למערב ועבר […]",
+        "analise": "די פנה למערב ועבר: que se voltou para oeste e passou, פנה Peal3; sujeito provável fronteira mas perdido, não inserir um nome geográfico.",
+        "portugues": "[...] que se voltou para oeste e passou [...]"
+      },
+      {
+        "numero": "19",
+        "original": "… עד די דבק ל…",
+        "analise": "עד די דבק ל...: até que chegou a, complemento interrompido.",
+        "portugues": "[...] até que alcança [...]"
+      },
+      {
+        "numero": "20",
+        "original": "… למדנחא",
+        "analise": "למדנחא: para leste, literal direção do nascer, não nome de lugar. Não acrescentar sol ao corpo.",
+        "portugues": "[...] para leste"
+      },
+      {
+        "numero": "21-34",
+        "original": "…",
+        "analise": "21-34: vestígios sem palavra traduzível.",
+        "portugues": "[...]"
+      }
+    ],
+    "estado": "rascunho conferido contra o aramaico e comparado posteriormente com apoio; revisão futura, verificação onomástica e aprovação pendentes",
+    "fonte": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+    "paginas_impressas": [
+      36,
+      38
+    ],
+    "notas": [
+      {
+        "id": "N1",
+        "linhas": "1-8",
+        "texto": "Intervalo sem palavras traduzíveis. Nenhuma geografia foi recomposta antes da primeira linha conservada."
+      },
+      {
+        "id": "N2",
+        "linhas": "9",
+        "texto": "לשנה: braço [de mar] [?], literalmente língua; Jastrow II p. 720 / PDF 37, לשן/לשנא e extensões para faixa/cunha/entrada. O sentido geográfico pode referir entrada de água ou faixa de terra; a primeira proposta língua de terra foi revista, mantendo alternativa em nota. [De mar] é explicação suprida e não palavra conservada. Cabeceira da nascente [?], ראש מעין, tem nexo fragmentário com o braço e o rio; não foram unidos num mapa moderno. Tinah, טינה, ṭynh, nome de vogais convencionais, sem entrada própria de rio confirmada no Jastrow. Não identificada automaticamente ao Dom/Tanais."
+      },
+      {
+        "id": "N3",
+        "linhas": "10-11",
+        "texto": "Toda a terra do norte inteira conserva a redundância. מי ימא רבא: águas do grande mar [?], com alternativa de expressão desde o grande mar, ainda discutível na frase de atravessar. O apoio lê águas. Gadira, ג[די]רא, gdyrʾ, tem dalet/yod restaurados, representados por [Gadira] no português. Jastrow I p. 215 / PDF 231 traz Geder/Gadara, outro nome, que não foi usado como prova da identidade deste lugar. Sem identificação moderna nem etimologia fixada."
+      },
+      {
+        "id": "N4",
+        "linhas": "12-14",
+        "texto": "חלק בעדב: repartido por lote, com valor passivo proposto; o inglês usa agente ele repartiu, ausente da frase truncada. Jastrow II p. 1043 / PDF 360, עדב/עידבא, lote/parte; o verbete foi lido em imagem apesar da localização OCR deficiente. Herdar uma herança mantém a repetição. 13 é espaço vacat inteiro. A Shem saiu o segundo lote, sem completar a parte de outro filho na lacuna."
+      },
+      {
+        "id": "N5",
+        "linhas": "15-17",
+        "texto": "Tinah é a mesma forma de 9; nenhuma mudança silenciosa para um rio moderno. [Ao] em 17 restaura só a preposição. Grande mar salgado é descrição do texto: não substituída por Mar Morto. כעין: como uma nascente [?], alternativa como/tal como em vez de nome de fonte; a primeira proposta semelhante foi revista pelo contexto e pelo apoio. A relação com o segmento depois de מן está perdida, sem completar origem. A grafia com עין admite olho/fonte; não foi declarado um verbete específico da expressão qumrânica inteira. Consulta efetiva Jastrow II p. 1072 / PDF 389, עינא e formas de fonte/poço, sustenta a base lexical de nascente, sem resolver a expressão inteira כעין מן. A busca em p. 1073 / PDF 390 não é o verbete de fonte."
+      },
+      {
+        "id": "N6",
+        "linhas": "18-34",
+        "texto": "Conservadas as direções oeste e leste e os verbos voltar/passar/alcançar. Não preenchidos os destinos de fronteira rompidos. 21-34 é intervalo de vestígios, sem palavras traduzíveis."
+      },
+      {
+        "id": "N7",
+        "linhas": "1-34",
+        "texto": "06/12/2026: imagens aramaicas p. 36,38 / PDF 61,63 relidas; apoio p. 37,39 / PDF 62,64, somente XVI, depois do rascunho independente. Revistos braço [de mar] e nascente; limites antigos não foram apresentados como mapa comprovado. Sem colação de outro testemunho."
+      }
+    ],
+    "apoio_paginas_pdf": [
+      62,
+      64
+    ]
+  },
+  "XVII": {
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XVII",
+    "paginas_pdf": [
+      63
+    ],
+    "linhas": [
+      {
+        "numero": "1-5",
+        "original": "[…]…",
+        "analise": "1-5: lacuna e vestígios sem palavra traduzível.",
+        "portugues": "[...]"
+      },
+      {
+        "numero": "6",
+        "original": "[…]… vacat",
+        "analise": "6: lacuna e vacat, sem palavras.",
+        "portugues": "[...]"
+      },
+      {
+        "numero": "7",
+        "original": "[ו]שם פ[ל]ג [חו]לקה בין בנוהי ונפל לקדמין ל[עי]ל[ם] בצפונא ליד מי חדקל נהרא עד דדבק לימא",
+        "analise": "[ו]שם פלג חולקה בין בנוהי: Shem dividiu sua parte entre filhos, פלג Pael3; נפל לקדמין לעילם: coube primeiro a Elam; nomes e verbo parcialmente restaurados; בצפונא ליד מי חדקל נהרא: norte, junto às águas do rio Chiddeqel; até que atinge mar continua 8.",
+        "portugues": "[E] Shem [dividiu] [sua parte] entre seus filhos, e coube primeiro a [Elam], no norte, junto às águas de Chiddeqel (Tigre), o rio, até que alcança o mar"
+      },
+      {
+        "numero": "8",
+        "original": "ש[מו]קא לראישה די בצפונא וסחר למערבא לאשור עד דבק לחדקל … ובתרה",
+        "analise": "ש[מו]קא לראישה די בצפונא וסחר למערבא לאשור: [vermelho], para sua cabeça ao norte e contornou para oeste para Ashur; ים nome na linha anterior; חדקל repetido sem נהרא, manter forma do nome. ובתרה depois dele, referente da sequência de lotes não fixado.",
+        "portugues": "[vermelho], em sua cabeça que [está] no norte; e contornou para oeste, para Ashur, até que alcança Chiddeqel [...] e depois dele,"
+      },
+      {
+        "numero": "9",
+        "original": "לארם ארעא די בין תרין נהריא עד די דבק לראיש …",
+        "analise": "לארם ארעא די בין תרין נהריא עד די דבק לראיש: a Aram terra entre dois rios até que alcança cabeça de, frase continua em 10. Não dar nome extra aos rios ou chamar um país atual.",
+        "portugues": "a Aram, a terra que [está] entre os dois rios, até que alcança a cabeça [...]"
+      },
+      {
+        "numero": "10",
+        "original": "נפל טור תורא דן ועבר חולקא ואזל מערבה עד דבק למגוג … מדנחא",
+        "analise": "נפל טור תורא דן ועבר חולקא ואזל מערבה עד דבק למגוג...מדנחא: coube monte Tura, fronteira/parte passou e foi a oeste até Magog...leste. נפל pode continuar oração de cima; Tura pode nome ou touro, consultar.",
+        "portugues": "coube este monte de Tura (Tauro) [?]; e passou a parte e foi a oeste até que alcança Magog [...] leste,"
+      },
+      {
+        "numero": "11",
+        "original": "בצפונא די מחען לשנא דן דעל ראיש תלתת חולקיא ליד ימא דן לארפכשד …",
+        "analise": "בצפונא די מחען לשנא דן דעל ראיש תלתת חולקיא ליד ימא דן לארפכשד: no norte, que alcança/faixa? מחען incerto; língua de terra sobre cabeça de três porções junto ao mar; este para Arpakhshad. Não inventar linha de mapa no nexo quebrado.",
+        "portugues": "no norte do seio [?] deste braço [de mar] [?], que [está] sobre a cabeça de três partes, junto a este mar, a Arpakhshad [...]"
+      },
+      {
+        "numero": "12",
+        "original": "… די פנה לדרומא כול ארעא די משקה פורת וכול …[…]",
+        "analise": "די פנה לדרומא כול ארעא די משקה פורת: que se volta ao sul, toda terra que irriga Purat, nome do rio como sujeito ou objeto conforme construção; כול interrompido. Preservar nome פורת sem trocá-lo pela forma hebraica פרת.",
+        "portugues": "[...] que se volta para sul, toda a terra que Purat (Eufrates) irriga, e todo [...]"
+      },
+      {
+        "numero": "13",
+        "original": "… כול בקעאתא ומישריא די ביניהון ואיא די בגו לשנא …[…]",
+        "analise": "כול בקעאתא ומישריא די ביניהון ואיא די בגו לשנא: todos vales e planícies entre eles e ilhas no meio da língua de terra; não trocar ilhas por continente.",
+        "portugues": "[...] todos os vales e as planícies que [estão] entre eles, e a ilha [?] no meio do braço [de mar] [?] [...]"
+      },
+      {
+        "numero": "14",
+        "original": "… ואמנא …[…]…",
+        "analise": "ואמנא: e Amana, possível nome geográfico, não determinar ser monte ou rio a partir do fragmento.",
+        "portugues": "[...] e Amana [...]"
+      },
+      {
+        "numero": "15",
+        "original": "… חולקא די פלג לה ויהב לה נוח אבוהי vacat",
+        "analise": "חולקא די פלג לה ויהב לה נוח אבוהי: parte que dividiu e deu a ele Noach seu pai, sujeito Noach depois dos dois verbos; não atribuir o ato ao filho por ordem portuguesa.",
+        "portugues": "[...] a parte que Noach, seu pai, repartiu e deu a ele."
+      },
+      {
+        "numero": "16",
+        "original": "[ו]יפת פלג בין בנוהי לגמר יהב לקדמין בצפונא עד די דבק לטינה נהרא ובתרה למגוג ובתרה",
+        "analise": "[ו]יפת פלג בין בנוהי לגמר יהב לקדמין בצפונא עד די דבק לטינה נהרא: Yefet dividiu filhos, deu primeiro a Gomer no norte até rio Tinah; nome גמר sem waw, mesma forma portuguesa de XII,12 com variante registrada; depois Magog, depois...",
+        "portugues": "[E] Yefet dividiu entre seus filhos: a Gomer deu primeiro, no norte, até que alcança Tinah, o rio; e depois dele, a Magog; e depois dele,"
+      },
+      {
+        "numero": "17",
+        "original": "למדי ובתרה ליואן כול נגאותא דיליד לוד ובין לשנא …",
+        "analise": "למדי ובתרה ליואן כול נגאותא דליד לוד ובין לשנא: Madai depois Yawan, todas costas/elevações ליד Lud e entre língua de terra, נגאותא a consultar. Lud geográfico não automaticamente identificado ao pai da genealogia.",
+        "portugues": "a Madai; e depois dele, a Yawan, todas as ilhas [?] junto a Lud [?] e entre o braço [de mar] [?] [...]"
+      },
+      {
+        "numero": "18",
+        "original": "[…]… ולמשך …[…]…",
+        "analise": "ולמשך: Meshukh, grafia sem waw em comparação com משוך de XII,12; consoantes não foram trocadas no original. Sem fazer novo personagem por uma mater lectionis ausente.",
+        "portugues": "[...] e a Meshukh [...]"
+      },
+      {
+        "numero": "19",
+        "original": "[…]… בני חם … vacat",
+        "analise": "בני חם: filhos de Cham, fragmento com vacat; não completar seus nomes com a lista de XII.",
+        "portugues": "[...] os filhos de Cham [...]"
+      }
+    ],
+    "estado": "rascunho conferido contra o aramaico e comparado posteriormente com apoio; revisão futura, verificação onomástica e aprovação pendentes",
+    "fonte": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+    "paginas_impressas": [
+      38
+    ],
+    "notas": [
+      {
+        "id": "N1",
+        "linhas": "1-8",
+        "texto": "O original agrupa 1-5 e conserva 6 com lacuna/vacat; o apoio começa sua indicação em 5. Mantida a numeração do original. Em 7: [e], parte de dividiu/sua parte e Elam são restaurações inteiras ou parciais, explicitadas por colchetes no português. Vermelho em 8 é apenas parcialmente restaurado, sh[mu]qa, ligado ao mar de 7; não se afirma perda total da palavra. Não identificado esse mar com limites modernos."
+      },
+      {
+        "id": "N2",
+        "linhas": "7-8",
+        "texto": "חדקל: Chiddeqel (Tigre), consoantes ḥdql, vogais convencionais. Jastrow I p. 427 / PDF 443, חדקל, Hiddekel/Tigris, verbete próprio aberto. A identificação tradicional é lexical, sem impor um leito moderno a todos os limites da coluna. Ashur segue a forma da genealogia, sem trocar para Assíria no corpo."
+      },
+      {
+        "id": "N3",
+        "linhas": "9-10",
+        "texto": "Tura (Tauro) [?], תורא, twrʾ: nome ou designação monte do touro. Jastrow II p. 1656 / PDF 973, תור/תורא, boi/touro; I p. 522 / PDF 538 menciona Taurus Amanus em outra forma, não prova sozinho a identidade deste sintagma. Mantida dúvida de nome/designação. O trecho que vai de cabeça em 9 a coube em 10 é fragmentário, sem nova pontuação apresentada como certeza."
+      },
+      {
+        "id": "N4",
+        "linhas": "11",
+        "texto": "מחען: do seio [?], proposta de parte interior da entrada, revista de onde alcança. O apoio adota seio; a busca da palavra exata no Jastrow não a confirmou. Consulta de família gráfica próxima מחא, II p. 760 / PDF 77, não sustenta esse sentido nem foi apresentada como prova. Mantida a hipótese contextual claramente marcada para exame futuro. Braço [de mar] [?] conserva a dúvida de לשנא, literalmente língua, Jastrow II p. 720 / PDF 37; faixa de terra é alternativa. Não se desenhou a reunião das três partes como mapa seguro."
+      },
+      {
+        "id": "N5",
+        "linhas": "12",
+        "texto": "פורת: Purat (Eufrates), pwrt, vogais convencionais. Jastrow II p. 1244 / PDF 561, פרת, Eufrates, verbete próprio, grafia sem waw diferente da desta fonte. A forma portuguesa conserva proposta da grafia pwrt; não troca automaticamente por Perat hebraico. O rio é sujeito de irriga na construção contextual; não se completou a parte seguinte."
+      },
+      {
+        "id": "N6",
+        "linhas": "13",
+        "texto": "איא: a ilha [?], corrigida a primeira proposta de plural. A forma enfática pode admitir discussão de número neste testemunho; o apoio lê singular. Não se afirmou consulta de verbete próprio para essa flexão que não foi localizado. Braço [de mar] [?] segue a proposta de 11, com língua literal/entrada/faixa em nota, sem inventar nome da ilha. Busca visual adicional Jastrow I p. 43-45 / PDF 59-61, na região de אי e formas próximas: não confirmou o substantivo com a flexão exata desta linha; consultas negativas não provam que o uso não exista."
+      },
+      {
+        "id": "N7",
+        "linhas": "14-15",
+        "texto": "Amana, אמנא, ʾmnʾ, nome geográfico de vogais convencionais, sem determinar ser monte/curso d’água. Jastrow I p. 522 / PDF 538 cita Amanus junto de Taurus; I p. 78 / PDF 94 cita Amanah/Abanah em outro contexto, não prova identidade desta ocorrência. A parte de 15 foi repartida e dada por Noach, seu pai: sujeito dos dois verbos, sem atribuí-los ao filho por engano."
+      },
+      {
+        "id": "N8",
+        "linhas": "16-18",
+        "texto": "Nomes anteriores mantidos. גמר em 16 não tem waw de גומר de XII,12; mesma forma portuguesa Gomer, variante gráfica registrada. משך em 18 não tem waw de משוך de XII,12; mesma proposta Meshukh, sem alterar nenhuma das grafias originais para harmonizá-las. Não se considera que a ausência de uma mater lectionis crie por si outro personagem."
+      },
+      {
+        "id": "N9",
+        "linhas": "17",
+        "texto": "נגאותא: ilhas [?], revista de costas; forma exata não confirmada no Jastrow. Busca visual II p. 871 / PDF 188, região de נגב/נגד, não documenta o vocábulo nem prova o sentido. A série territorial e o apoio favorecem ilhas, enquanto a leitura de costas/elevações fica aberta. Lud [?] é grafia לוד: o apoio identifica como Lydia/Lídia; a consulta anterior de Lod/Lydda, II p. 695 / PDF 12, não é prova dessa identificação nem da pessoa de XII. Braço [de mar] [?] conserva a dúvida geográfica anterior."
+      },
+      {
+        "id": "N10",
+        "linhas": "19",
+        "texto": "Filhos de Cham, fragmento com espaço. Não se acrescentaram os nomes conservados em XII a esta lacuna. XVIII não tem coluna própria nesta seção da edição."
+      },
+      {
+        "id": "N11",
+        "linhas": "1-19",
+        "texto": "06/12/2026: imagem aramaica p. 38 / PDF 63 e recorte ampliado de מחען em 11 relidos. Apoio p. 39 / PDF 64, somente XVII, aberto após o rascunho independente. Corrigidos seio, número de ilha e ilhas de 17 com dúvidas expostas. Nenhum livro novo escolhido, nenhum território moderno fixado e nenhuma colação com outro testemunho alegada."
+      }
+    ],
+    "apoio_paginas_pdf": [
+      64
+    ]
+  }
+}

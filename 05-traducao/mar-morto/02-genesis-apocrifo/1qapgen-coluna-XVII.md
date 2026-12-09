@@ -4,7 +4,7 @@
 - Texto-base: transcrição aramaica da Study Edition, segunda edição, 1999, p. 38; PDF 63.
 - Fonte: 01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf.
 - Data: 06/12/2026.
-- Estado: rascunho conferido; revisão futura e aprovação de Walber pendentes.
+- Estado: rascunho revisto no lote XV-XVI-XVII, 09/12/2026; dúvidas e aprovação filológica pendentes.
 - Unidade: 15 registros da coluna XVII. Intervalos de lacuna e espaços não equivalem a linhas de conteúdo recuperado.
 - Convenções: original acima do português; [...] lacuna; [palavras] restauração editorial ou suplemento português, distinguido nas notas; [?] dúvida. vacat é espaço. Letras elevadas da edição são incorporadas à palavra correspondente, com explicação nas notas.
 - Análise anterior à tradução: [_trabalho/1qapgen-coluna-XVII-analise.md](_trabalho/1qapgen-coluna-XVII-analise.md). Consultas, rascunho independente e conferência na mesma pasta.
@@ -33,7 +33,7 @@
 
 ש[מו]קא לראישה די בצפונא וסחר למערבא לאשור עד דבק לחדקל … ובתרה
 
-[vermelho], em sua cabeça que [está] no norte; e contornou para oeste, para Ashur, até que alcança Chiddeqel [...] e depois dele,
+[vermelho], para sua cabeça que [está] no norte; e contornou para oeste, para Ashur, até que alcança Chiddeqel [...] e depois dele,
 
 **XVII,9**
 
@@ -75,7 +75,7 @@ no norte do seio [?] deste braço [de mar] [?], que [está] sobre a cabeça de t
 
 … חולקא די פלג לה ויהב לה נוח אבוהי vacat
 
-[...] a parte que Noach, seu pai, repartiu e deu a ele.
+[...] a parte que Noach, seu pai, repartiu-lhe e deu a ele.
 
 **XVII,16**
 
@@ -87,7 +87,7 @@ no norte do seio [?] deste braço [de mar] [?], que [está] sobre a cabeça de t
 
 למדי ובתרה ליואן כול נגאותא דיליד לוד ובין לשנא …
 
-a Madai; e depois dele, a Yawan, todas as ilhas [?] junto a Lud [?] e entre o braço [de mar] [?] [...]
+a Madai; e depois dele, a Yawan, todas as ilhas [?] que [estão] junto a Lud [?] e entre o braço [de mar] [?] [...]
 
 **XVII,18**
 
@@ -103,50 +103,50 @@ a Madai; e depois dele, a Yawan, todas as ilhas [?] junto a Lud [?] e entre o br
 
 ## Notas da coluna
 
-### N1: XVII,1-8
+### N1: 1-8
 
 O original agrupa 1-5 e conserva 6 com lacuna/vacat; o apoio começa sua indicação em 5. Mantida a numeração do original. Em 7: [e], parte de dividiu/sua parte e Elam são restaurações inteiras ou parciais, explicitadas por colchetes no português. Vermelho em 8 é apenas parcialmente restaurado, sh[mu]qa, ligado ao mar de 7; não se afirma perda total da palavra. Não identificado esse mar com limites modernos.
 
-### N2: XVII,7-8
+### N2: 7-8
 
 חדקל: Chiddeqel (Tigre), consoantes ḥdql, vogais convencionais. Jastrow I p. 427 / PDF 443, חדקל, Hiddekel/Tigris, verbete próprio aberto. A identificação tradicional é lexical, sem impor um leito moderno a todos os limites da coluna. Ashur segue a forma da genealogia, sem trocar para Assíria no corpo.
 
-### N3: XVII,9-10
+### N3: 9-10
 
-Tura (Tauro) [?], תורא, twrʾ: nome ou designação monte do touro. Jastrow II p. 1656 / PDF 973, תור/תורא, boi/touro; I p. 522 / PDF 538 menciona Taurus Amanus em outra forma, não prova sozinho a identidade deste sintagma. Mantida dúvida de nome/designação. O trecho que vai de cabeça em 9 a coube em 10 é fragmentário, sem nova pontuação apresentada como certeza.
+תורא conserva Tura (Tauro) [?], nome possível ou designação de touro. Jastrow II p.1656/PDF973, תור/תורא, boi/touro, imagem aberta em 09/12/2026; não prova que a montanha se identifique automaticamente com Taurus. A referência anterior I p.522/PDF538 não foi reaberta. A grafia recebida está preservada; o fragmento de cabeça em 9 até coube em 10 não recebeu sujeito ou conexão reconstruídos.
 
-### N4: XVII,11
+### N4: 11
 
-מחען: do seio [?], proposta de parte interior da entrada, revista de onde alcança. O apoio adota seio; a busca da palavra exata no Jastrow não a confirmou. Consulta de família gráfica próxima מחא, II p. 760 / PDF 77, não sustenta esse sentido nem foi apresentada como prova. Mantida a hipótese contextual claramente marcada para exame futuro. Braço [de mar] [?] conserva a dúvida de לשנא, literalmente língua, Jastrow II p. 720 / PDF 37; faixa de terra é alternativa. Não se desenhou a reunião das três partes como mapa seguro.
+מחען conserva do seio [?], hipótese contextual ainda sem entrada exata demonstrada. Procuradas מחען e bases מחע/מחא, considerando possível prefixo מ; Jastrow II p.760/PDF77, imagem aberta em 09/12/2026, traz famílias próximas de golpear/ferida, não prova de seio. A imagem do original foi relida; não se substituiu letra para fabricar verbete. O apoio usa interior/seio, sem validar a etimologia. Braço [de mar] [?] mantém a alternativa de língua/faixa de terra; II p.720/PDF37, aberto neste lote. Não se desenha a reunião das três partes como mapa seguro.
 
-### N5: XVII,12
+### N5: 12
 
 פורת: Purat (Eufrates), pwrt, vogais convencionais. Jastrow II p. 1244 / PDF 561, פרת, Eufrates, verbete próprio, grafia sem waw diferente da desta fonte. A forma portuguesa conserva proposta da grafia pwrt; não troca automaticamente por Perat hebraico. O rio é sujeito de irriga na construção contextual; não se completou a parte seguinte.
 
-### N6: XVII,13
+### N6: 13
 
-איא: a ilha [?], corrigida a primeira proposta de plural. A forma enfática pode admitir discussão de número neste testemunho; o apoio lê singular. Não se afirmou consulta de verbete próprio para essa flexão que não foi localizado. Braço [de mar] [?] segue a proposta de 11, com língua literal/entrada/faixa em nota, sem inventar nome da ilha. Busca visual adicional Jastrow I p. 43-45 / PDF 59-61, na região de אי e formas próximas: não confirmou o substantivo com a flexão exata desta linha; consultas negativas não provam que o uso não exista.
+איא mantém a ilha [?]. A hipótese singular continua com número/flexão por conferir; a ausência de entrada exata não se resolve só pela tradução de apoio. Buscas אי/איא e base sem terminação; Jastrow I p.43-45/PDF59-61, imagens reabertas em 09/12/2026, trazem outras entradas e não confirmam o nome ilha nesta forma. Não são prova de inexistência do uso. O original foi reaberto, sem transcrição nova. Braço [de mar] [?] mantém a dúvida de לשנא, II p.720/PDF37, aberto neste lote, com língua/faixa/entrada como alternativas. Nenhum nome de ilha inventado.
 
-### N7: XVII,14-15
+### N7: 14-15
 
-Amana, אמנא, ʾmnʾ, nome geográfico de vogais convencionais, sem determinar ser monte/curso d’água. Jastrow I p. 522 / PDF 538 cita Amanus junto de Taurus; I p. 78 / PDF 94 cita Amanah/Abanah em outro contexto, não prova identidade desta ocorrência. A parte de 15 foi repartida e dada por Noach, seu pai: sujeito dos dois verbos, sem atribuí-los ao filho por engano.
+Amana conserva a proposta de nome geográfico, sem definir monte ou rio; as comparações históricas I p.522/PDF538 e p.78/PDF94 não foram repetidas. Em 15, Noach, seu pai, é o sujeito dos dois verbos. פלג לה ויהב לה conserva os dois complementos: repartiu-lhe e deu a ele. Não se atribui o ato ao filho nem se apaga o primeiro dativo.
 
-### N8: XVII,16-18
+### N8: 16-18
 
 Nomes anteriores mantidos. גמר em 16 não tem waw de גומר de XII,12; mesma forma portuguesa Gomer, variante gráfica registrada. משך em 18 não tem waw de משוך de XII,12; mesma proposta Meshukh, sem alterar nenhuma das grafias originais para harmonizá-las. Não se considera que a ausência de uma mater lectionis crie por si outro personagem.
 
-### N9: XVII,17
+### N9: 17
 
-נגאותא: ilhas [?], revista de costas; forma exata não confirmada no Jastrow. Busca visual II p. 871 / PDF 188, região de נגב/נגד, não documenta o vocábulo nem prova o sentido. A série territorial e o apoio favorecem ilhas, enquanto a leitura de costas/elevações fica aberta. Lud [?] é grafia לוד: o apoio identifica como Lydia/Lídia; a consulta anterior de Lod/Lydda, II p. 695 / PDF 12, não é prova dessa identificação nem da pessoa de XII. Braço [de mar] [?] conserva a dúvida geográfica anterior.
+נגאותא mantém ilhas [?], com costas/elevações como alternativas sem demonstração lexical exata. Procuradas נגאותא, נגא e נגע, considerando plural e final תא; Jastrow II p.871/PDF188, imagem reaberta em 09/12/2026, contém famílias próximas, não o vocábulo nesse sentido. Reaberto o original, sem mudar letras por analogia. Lud [?] mantém a grafia לוד e identificação geográfica não fechada. II p.695/PDF12, aberto neste lote, registra famílias de Lydian e Lod/Lydda, mas não demonstra a identidade deste lugar. דיליד foi preservado na análise: que [estão] junto a, com cópula suprida, sem omitir o relativo. Braço [de mar] [?] conserva a reserva de לשנא, II p.720/PDF37.
 
-### N10: XVII,19
+### N10: 19
 
 Filhos de Cham, fragmento com espaço. Não se acrescentaram os nomes conservados em XII a esta lacuna. XVIII não tem coluna própria nesta seção da edição.
 
-### N11: XVII,1-19
+### N11: 1-19
 
 06/12/2026: imagem aramaica p. 38 / PDF 63 e recorte ampliado de מחען em 11 relidos. Apoio p. 39 / PDF 64, somente XVII, aberto após o rascunho independente. Corrigidos seio, número de ilha e ilhas de 17 com dúvidas expostas. Nenhum livro novo escolhido, nenhum território moderno fixado e nenhuma colação com outro testemunho alegada.
 
 ## Termos enviados ao glossário
 
-Ver GLOSSARIO.md para as propostas deste lote, suas páginas e limites. Formas ainda sujeitas à revisão filológica.
+Ver GLOSSARIO.md, revisão de 09/12/2026, lote XV-XVI-XVII. [Relatório](_trabalho/revisao/lote-XV-XVI-XVII/RELATORIO.md). Nomes continuam propostas.

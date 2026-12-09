@@ -1,0 +1,385 @@
+[
+  {
+    "unidade": "XV,4-8",
+    "original": "…[…]",
+    "portugues": "[...]",
+    "analise": "4-8: intervalo sem palavra traduzível; a seção não oferece 1-3 como linhas próprias. Não criar palavras para preencher a numeração.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XV,9",
+    "original": "… ודי חזיתא כולהון […]ן יסורון משגיתהון להון רשיעין ודי חזיתה",
+    "portugues": "[...] e o que viste, todos eles [...] passarão [?]; a maioria deles [?] serão ímpios. E o que viste,",
+    "analise": "ודי חזיתא, ו e o que viste; כולהון, todos eles, com sufixo plural e ligação truncada. יסורון, imperfeito plural, passarão [?], bases סור/יסר por distinguir. משגיתהון, a maioria deles [?], hipótese quantitativa não comprovada pela forma exata; sufixo plural. להון, forma prefixada de הוי, serão, não a eles. רשיעין, ímpios, predicativo plural; ודי חזיתה, e o que viste, nova sequência não preenchida. N2.",
+    "conjuncoes_conferidas": [
+      "ודי",
+      "ודי"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XV,10",
+    "original": "לגברא אתה מן ימין ארעא מגלא בידה ונורא עמה …",
+    "portugues": "o homem que veio da direita da terra, uma foice em sua mão e fogo com ele [...]",
+    "analise": "לגברא אתה מן ימין ארעא מגלא בידה ונורא עמה: homem que veio da direita da terra, foice em sua mão e fogo com ele; אתה é particípio/pretérito de vir, não pronome tu neste encaixe; מגלא a consultar, não confundir com rolo.",
+    "conjuncoes_conferidas": [
+      "ונורא"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XV,11",
+    "original": "… הוא די יתה מן ימין ארעא […]…",
+    "portugues": "[...] ele que vem da direita da terra [...]",
+    "analise": "הוא די יתה מן ימין ארעא, ele, relativo e forma prefixada de אתא, vir/chegar, com de/desde a direita da terra. Vem conserva leitura de chegada, sem demonstrar perfeito como a análise inicial propunha. Sul é interpretação de orientação em nota, não nome escrito.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XV,12",
+    "original": "[… ]ורשעא ירמי על נורא כול פש[…]",
+    "portugues": "[...] e perversidade [?]. Lançará no fogo todo [...]",
+    "analise": "ורשעא ירמי על נורא כול פש...: perversidade/ímpio e verbo lançar, רמי imperfeito3; על fogo; início פש de palavra perdida não vira transgressões completas. Papel de objeto ou sujeito aberto.",
+    "conjuncoes_conferidas": [
+      "ורשעא"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XV,13",
+    "original": "ויתה בין …[…] ודי חזיתה …[…]",
+    "portugues": "e virá entre [...] e o que viste [...]",
+    "analise": "ויתה בין, ו e forma prefixada de אתא, virá entre, não pronome acusativo como a análise inicial; o complemento rompeu-se. ודי חזיתה, ו e relativo, e o que viste. Não suprir agente ou reconstruir os dois segmentos.",
+    "conjuncoes_conferidas": [
+      "ויתה",
+      "ודי"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XV,14",
+    "original": "[…]…[…]… ארבעא מלאכין […]",
+    "portugues": "[...] quatro mensageiros [...]",
+    "analise": "ארבעא מלאכין: quatro mensageiros, nome plural aramaico, não demonstrar identidade angélica só por um paralelo.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XV,15-22",
+    "original": "[…]…[…]",
+    "portugues": "[...]",
+    "analise": "15-22: intervalo sem palavra traduzível.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XVI,1-8",
+    "original": "[…]…",
+    "portugues": "[...]",
+    "analise": "1-8: intervalo sem palavra traduzível.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XVI,9",
+    "original": "לשנה די מן ביניהון ראיש מעין עד טינה נהרא ו… בעין …",
+    "portugues": "[ao] braço [de mar] [?], que [é] de entre eles, a cabeceira da nascente [?], até Tinah, o rio, e [...] na fonte [...]",
+    "analise": "לשנה, família לשן, língua/braço geográfico [?], com ל pertencente à raiz; [ao] e [de mar] são suplementos. די מן ביניהון, relativo e מן com entre eles: que [é] de entre eles conserva a proveniência e a cópula suprida, sem inventar verbo de percurso. ראיש מעין, cabeceira de nascente [?]; עד טינה נהרא, até Tinah, o rio; ו… בעין, e [...] na fonte. Sujeitos e percurso não foram recompostos.",
+    "conjuncoes_conferidas": [
+      "ו…"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XVI,10",
+    "original": "כול ארע צפונא כולהא עד די דבק ל…",
+    "portugues": "toda a terra do norte, inteira, até que alcança [...]",
+    "analise": "כול ארע צפונא כולהא עד די דבק ל...: toda terra do norte inteira até que chega a..., repetição toda/inteira, destino perdido. דבק perfeito/particípio na descrição de limite, não apego moral.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XVI,11",
+    "original": "[ו]עבר תחומא דן מי ימא רבא עד די דבק לג[די]רא …",
+    "portugues": "[E] esta fronteira atravessou as águas do grande mar até que alcança [Gadira] [...]",
+    "analise": "[ו]עבר תחומא דן, e esta fronteira atravessou, ו restaurada e verbo de passar; מי ימא רבא, águas do grande mar, construto plural, não preposição desde demonstrada. עד די דבק לג[די]רא, até que alcança Gadira, nome parcialmente restaurado. A descrição não identifica mar moderno.",
+    "conjuncoes_conferidas": [
+      "[ו]עבר"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XVI,12",
+    "original": "חלק בעדב ליפת ולבנוהי למירת ירותת עלמים vacat",
+    "portugues": "foi repartido por lote a Yefet e a seus filhos, para herdar uma herança de eternidades.",
+    "analise": "חלק בעדב ליפת ולבנוהי למירת ירותת עלמים: foi repartido por lote a Yefet e filhos para herdar herança eterna; חלק particípio/perfeito passivo; עדב lote. Não atribuir a um Estado moderno.",
+    "conjuncoes_conferidas": [
+      "ולבנוהי"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XVI,13",
+    "original": "vacat",
+    "portugues": "[espaço sem texto]",
+    "analise": "vacat inteiro, espaço sem texto, distinto de lacuna.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XVI,14",
+    "original": "[ו]לשם נפק עדבא תניאנא למירת לה ולבנוהי …",
+    "portugues": "[E] a Shem saiu o segundo lote, para herdar, para ele e para seus filhos [...]",
+    "analise": "[ו]לשם נפק עדבא תניאנא, e a Shem saiu o segundo lote, נפק perfeito singular; למירת לה ולבנוהי, para herdar, para ele e para seus filhos, com ל repetido e ו. Não recuperar lote de terceiro filho na lacuna.",
+    "conjuncoes_conferidas": [
+      "[ו]לשם",
+      "ולבנוהי"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XVI,15",
+    "original": "[…]… מי טינה נהרא …[…]",
+    "portugues": "[...] as águas de Tinah, o rio, [...]",
+    "analise": "מי טינה נהרא: de/desde rio Tinah, ou águas do rio, fragmento; mesma forma do nome de 9.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XVI,16",
+    "original": "… נהרא …",
+    "portugues": "[...] rio [...]",
+    "analise": "נהרא, rio, com fragmentos de ambos os lados; não determinar qual.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XVI,17",
+    "original": "[ל]ים מלחא רבא ואזל תחומא דן כעין מן …[…]",
+    "portugues": "[ao] grande mar salgado, e vai esta fronteira como uma nascente [?] de [...]",
+    "analise": "[ל]ים מלחא רבא ואזל תחומא דן כעין מן: ao grande mar salgado, e foi esta fronteira como/semelhante a desde..., כעין a consultar; não identificar automaticamente Mar Morto.",
+    "conjuncoes_conferidas": [
+      "ואזל"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XVI,18",
+    "original": "[…]… די פנה למערב ועבר […]",
+    "portugues": "[...] que se voltou para oeste e passou [...]",
+    "analise": "די פנה למערב ועבר: que se voltou para oeste e passou, פנה Peal3; sujeito provável fronteira mas perdido, não inserir um nome geográfico.",
+    "conjuncoes_conferidas": [
+      "ועבר"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XVI,19",
+    "original": "… עד די דבק ל…",
+    "portugues": "[...] até que alcança [...]",
+    "analise": "עד די דבק ל...: até que chegou a, complemento interrompido.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XVI,20",
+    "original": "… למדנחא",
+    "portugues": "[...] para leste",
+    "analise": "למדנחא: para leste, literal direção do nascer, não nome de lugar. Não acrescentar sol ao corpo.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XVI,21-34",
+    "original": "…",
+    "portugues": "[...]",
+    "analise": "21-34: vestígios sem palavra traduzível.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XVII,1-5",
+    "original": "[…]…",
+    "portugues": "[...]",
+    "analise": "1-5: lacuna e vestígios sem palavra traduzível.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XVII,6",
+    "original": "[…]… vacat",
+    "portugues": "[...]",
+    "analise": "6: lacuna e vacat, sem palavras.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XVII,7",
+    "original": "[ו]שם פ[ל]ג [חו]לקה בין בנוהי ונפל לקדמין ל[עי]ל[ם] בצפונא ליד מי חדקל נהרא עד דדבק לימא",
+    "portugues": "[E] Shem [dividiu] [sua parte] entre seus filhos, e coube primeiro a [Elam], no norte, junto às águas de Chiddeqel (Tigre), o rio, até que alcança o mar",
+    "analise": "[ו]שם פלג חולקה בין בנוהי: Shem dividiu sua parte entre filhos, פלג Pael3; נפל לקדמין לעילם: coube primeiro a Elam; nomes e verbo parcialmente restaurados; בצפונא ליד מי חדקל נהרא: norte, junto às águas do rio Chiddeqel; até que atinge mar continua 8.",
+    "conjuncoes_conferidas": [
+      "[ו]שם",
+      "ונפל"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XVII,8",
+    "original": "ש[מו]קא לראישה די בצפונא וסחר למערבא לאשור עד דבק לחדקל … ובתרה",
+    "portugues": "[vermelho], para sua cabeça que [está] no norte; e contornou para oeste, para Ashur, até que alcança Chiddeqel [...] e depois dele,",
+    "analise": "ש[מו]קא continua o mar vermelho de 7 com restauração parcial. לראישה די בצפונא, ל e cabeça com sufixo, para sua cabeça que [está] no norte, sem converter ל em ב. וסחר למערבא לאשור, ו e contornou para oeste, para Ashur; עד דבק לחדקל, até que alcança Chiddeqel; ובתרה, e depois dele, referente da série de lotes ainda sem fixar.",
+    "conjuncoes_conferidas": [
+      "וסחר",
+      "ובתרה"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XVII,9",
+    "original": "לארם ארעא די בין תרין נהריא עד די דבק לראיש …",
+    "portugues": "a Aram, a terra que [está] entre os dois rios, até que alcança a cabeça [...]",
+    "analise": "לארם ארעא די בין תרין נהריא עד די דבק לראיש: a Aram terra entre dois rios até que alcança cabeça de, frase continua em 10. Não dar nome extra aos rios ou chamar um país atual.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XVII,10",
+    "original": "נפל טור תורא דן ועבר חולקא ואזל מערבה עד דבק למגוג … מדנחא",
+    "portugues": "coube este monte de Tura (Tauro) [?]; e passou a parte e foi a oeste até que alcança Magog [...] leste,",
+    "analise": "נפל טור תורא דן ועבר חולקא ואזל מערבה עד דבק למגוג...מדנחא: coube monte Tura, fronteira/parte passou e foi a oeste até Magog...leste. נפל pode continuar oração de cima; Tura pode nome ou touro, consultar.",
+    "conjuncoes_conferidas": [
+      "ועבר",
+      "ואזל"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XVII,11",
+    "original": "בצפונא די מחען לשנא דן דעל ראיש תלתת חולקיא ליד ימא דן לארפכשד …",
+    "portugues": "no norte do seio [?] deste braço [de mar] [?], que [está] sobre a cabeça de três partes, junto a este mar, a Arpakhshad [...]",
+    "analise": "בצפונא די מחען לשנא דן דעל ראיש תלתת חולקיא ליד ימא דן לארפכשד: no norte, que alcança/faixa? מחען incerto; língua de terra sobre cabeça de três porções junto ao mar; este para Arpakhshad. Não inventar linha de mapa no nexo quebrado.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XVII,12",
+    "original": "… די פנה לדרומא כול ארעא די משקה פורת וכול …[…]",
+    "portugues": "[...] que se volta para sul, toda a terra que Purat (Eufrates) irriga, e todo [...]",
+    "analise": "די פנה לדרומא כול ארעא די משקה פורת: que se volta ao sul, toda terra que irriga Purat, nome do rio como sujeito ou objeto conforme construção; כול interrompido. Preservar nome פורת sem trocá-lo pela forma hebraica פרת.",
+    "conjuncoes_conferidas": [
+      "וכול"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XVII,13",
+    "original": "… כול בקעאתא ומישריא די ביניהון ואיא די בגו לשנא …[…]",
+    "portugues": "[...] todos os vales e as planícies que [estão] entre eles, e a ilha [?] no meio do braço [de mar] [?] [...]",
+    "analise": "כול בקעאתא ומישריא די ביניהון, todos os vales e as planícies que [estão] entre eles; ואיא די בגו לשנא, ו, ilha [?], relativo e no meio do braço [de mar] [?]. A escolha singular substitui a análise histórica plural, mas a flexão continua por demonstrar. Não nomear ilha nem transformar braço em continente.",
+    "conjuncoes_conferidas": [
+      "ומישריא",
+      "ואיא"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XVII,14",
+    "original": "… ואמנא …[…]…",
+    "portugues": "[...] e Amana [...]",
+    "analise": "ואמנא: e Amana, possível nome geográfico, não determinar ser monte ou rio a partir do fragmento.",
+    "conjuncoes_conferidas": [
+      "ואמנא"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XVII,15",
+    "original": "… חולקא די פלג לה ויהב לה נוח אבוהי vacat",
+    "portugues": "[...] a parte que Noach, seu pai, repartiu-lhe e deu a ele.",
+    "analise": "חולקא די פלג לה ויהב לה נוח אבוהי, parte, relativo, dois perfeitos singulares, dividir e dar, cada um com לה. Noach seu pai é sujeito posposto de ambos: repartiu-lhe e deu a ele. O primeiro dativo não desaparece pela presença do segundo.",
+    "conjuncoes_conferidas": [
+      "ויהב"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XVII,16",
+    "original": "[ו]יפת פלג בין בנוהי לגמר יהב לקדמין בצפונא עד די דבק לטינה נהרא ובתרה למגוג ובתרה",
+    "portugues": "[E] Yefet dividiu entre seus filhos: a Gomer deu primeiro, no norte, até que alcança Tinah, o rio; e depois dele, a Magog; e depois dele,",
+    "analise": "[ו]יפת פלג בין בנוהי לגמר יהב לקדמין בצפונא עד די דבק לטינה נהרא: Yefet dividiu filhos, deu primeiro a Gomer no norte até rio Tinah; nome גמר sem waw, mesma forma portuguesa de XII,12 com variante registrada; depois Magog, depois...",
+    "conjuncoes_conferidas": [
+      "[ו]יפת",
+      "ובתרה",
+      "ובתרה"
+    ],
+    "quantidade_e_portugues": 3,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XVII,17",
+    "original": "למדי ובתרה ליואן כול נגאותא דיליד לוד ובין לשנא …",
+    "portugues": "a Madai; e depois dele, a Yawan, todas as ilhas [?] que [estão] junto a Lud [?] e entre o braço [de mar] [?] [...]",
+    "analise": "למדי ובתרה ליואן, a Madai e depois dele a Yawan; כול נגאותא, todas as ilhas [?], forma lexical incerta. דיליד לוד, grafia recebida, די e ליד junto a Lud [?], relativo traduzido que [estão] junto a. ובין לשנא, e entre o braço [de mar] [?]. Corrigida a citação histórica דליד, sem mudar o original.",
+    "conjuncoes_conferidas": [
+      "ובתרה",
+      "ובין"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XVII,18",
+    "original": "[…]… ולמשך …[…]…",
+    "portugues": "[...] e a Meshukh [...]",
+    "analise": "ולמשך: Meshukh, grafia sem waw em comparação com משוך de XII,12; consoantes não foram trocadas no original. Sem fazer novo personagem por uma mater lectionis ausente.",
+    "conjuncoes_conferidas": [
+      "ולמשך"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XVII,19",
+    "original": "[…]… בני חם … vacat",
+    "portugues": "[...] os filhos de Cham [...]",
+    "analise": "בני חם: filhos de Cham, fragmento com vacat; não completar seus nomes com a lista de XII.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.38/PDF63"
+  }
+]
