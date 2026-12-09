@@ -1,0 +1,535 @@
+{
+  "fechadas": [
+    "1QAPGEN-XXI-7-1",
+    "1QAPGEN-XXI-8-1",
+    "1QAPGEN-XXI-18-2",
+    "1QAPGEN-XXI-19-1",
+    "1QAPGEN-XXII-4-1",
+    "1QAPGEN-XXII-10-2",
+    "1QAPGEN-XXII-33-1"
+  ],
+  "waw": {
+    "XXI": {
+      "1": [
+        "ובניתה"
+      ],
+      "2": [
+        "[ו]אקרבת",
+        "ומנחה",
+        "וקרית",
+        "והללת",
+        "וברכת"
+      ],
+      "3": [
+        "ואודית",
+        "וטבתא",
+        "ודי",
+        "ודי"
+      ],
+      "5": [
+        "ואזל",
+        "ויתב",
+        "וכול"
+      ],
+      "6": [
+        "ואף",
+        "והוא",
+        "ודבק",
+        "וזבן"
+      ],
+      "7": [
+        "ויתב",
+        "ואנה",
+        "ובאש"
+      ],
+      "8": [
+        "ואתחזי",
+        "ואמר"
+      ],
+      "9": [
+        "ושקול",
+        "וחזי",
+        "ולמערבא",
+        "ולדרומא",
+        "ולצפונא",
+        "וחזי"
+      ],
+      "10": [
+        "ולזרעך",
+        "וסלקת",
+        "וחזית"
+      ],
+      "11": [
+        "ושניר",
+        "ומן",
+        "וכול",
+        "וכול"
+      ],
+      "12": [
+        "ושניר",
+        "ואמר",
+        "וירתונה"
+      ],
+      "13": [
+        "ואשגה",
+        "ואף",
+        "ואזל"
+      ],
+      "14": [
+        "וחזי",
+        "וכמן",
+        "ולזרעך"
+      ],
+      "15": [
+        "ואזלת",
+        "ולמחזה",
+        "ושרית",
+        "ואתית"
+      ],
+      "16": [
+        "וסחרת",
+        "ואזלת"
+      ],
+      "17": [
+        "וסחרת",
+        "והוית"
+      ],
+      "18": [
+        "וסחרת"
+      ],
+      "19": [
+        "ותבת",
+        "ואתית",
+        "ואשכחת",
+        "ואזלת",
+        "ויתבת"
+      ],
+      "20": [
+        "ובנית",
+        "ואסקת",
+        "ומנחא",
+        "ואכלת",
+        "ואשתית"
+      ],
+      "21": [
+        "וכול",
+        "ושלחת",
+        "ולערנם",
+        "ולאשכול",
+        "ואכלו"
+      ],
+      "22": [
+        "ואשתיו"
+      ],
+      "24": [
+        "ועבדו",
+        "ועם",
+        "ועם"
+      ],
+      "25": [
+        "ועם",
+        "ועם",
+        "ותקף"
+      ],
+      "26": [
+        "ומלכיא",
+        "ולכול",
+        "ושויו"
+      ],
+      "27": [
+        "ובשנת",
+        "ובשנת"
+      ],
+      "28": [
+        "וסלקו",
+        "והווא",
+        "ובזין",
+        "ומחו"
+      ],
+      "29": [
+        "ולזומזמיא",
+        "ולאימיא",
+        "ולחוריא"
+      ],
+      "30": [
+        "ותבו",
+        "ומחו"
+      ],
+      "31": [
+        "ונפק",
+        "ומלך",
+        "[ומ]לך",
+        "ומלך",
+        "ומלך"
+      ],
+      "32": [
+        "[ומלכיא]",
+        "ואתבר",
+        "וערק",
+        "ומלך"
+      ],
+      "33": [
+        "ובז",
+        "ודי"
+      ],
+      "34": [
+        "ושבו"
+      ]
+    },
+    "XXII": {
+      "1": [
+        "וכול",
+        "ואתה"
+      ],
+      "2": [
+        "ואברם"
+      ],
+      "3": [
+        "וחויה",
+        "וכול",
+        "ולא",
+        "ודי"
+      ],
+      "4": [
+        "ושבין",
+        "ובזין",
+        "ומחין",
+        "וקטלין",
+        "ואזלין"
+      ],
+      "5": [
+        "ובכא",
+        "ואתחלם",
+        "וקם"
+      ],
+      "6": [
+        "ובחר",
+        "ותמניאת",
+        "וערנם"
+      ],
+      "7": [
+        "ואשכול",
+        "וממרה",
+        "והוא",
+        "ואשכח"
+      ],
+      "8": [
+        "ורמה",
+        "והווא"
+      ],
+      "9": [
+        "ותבר",
+        "והוא",
+        "וכולהון"
+      ],
+      "10": [
+        "ואצל"
+      ],
+      "11": [
+        "וכול",
+        "וכול",
+        "ואף",
+        "וכול",
+        "וכול"
+      ],
+      "12": [
+        "ושמע"
+      ],
+      "13": [
+        "וכול",
+        "וסלק",
+        "ואתה",
+        "ואברם"
+      ],
+      "14": [
+        "והוא",
+        "ומלכיצדק"
+      ],
+      "15": [
+        "ומשתה",
+        "ולכול",
+        "והוא",
+        "וברך"
+      ],
+      "16": [
+        "ואמר",
+        "וארעא",
+        "ובריך"
+      ],
+      "17": [
+        "ויהב",
+        "וחברוהי"
+      ],
+      "18": [
+        "ואמר"
+      ],
+      "19": [
+        "ונכסיא"
+      ],
+      "21": [
+        "וארעא"
+      ],
+      "23": [
+        "וברא"
+      ],
+      "24": [
+        "ואתיב",
+        "וכול"
+      ],
+      "25": [
+        "ויהב",
+        "וכול"
+      ],
+      "26": [
+        "ושלח"
+      ],
+      "27": [
+        "ואמר"
+      ],
+      "28": [
+        "ושבע",
+        "וחדא"
+      ],
+      "29": [
+        "וכען",
+        "ומני",
+        "וחזי"
+      ],
+      "30": [
+        "וכען",
+        "ואהוה"
+      ],
+      "31": [
+        "ותקף",
+        "ואנה",
+        "ואספרך",
+        "ונכסיך"
+      ],
+      "32": [
+        "ואמר",
+        "ונכסין",
+        "ולמא"
+      ],
+      "33": [
+        "ואנה",
+        "וחד"
+      ],
+      "34": [
+        "ואמר"
+      ]
+    }
+  },
+  "paginas_por_registro": {
+    "XXI,1": "Study Edition p.42/PDF67",
+    "XXI,2": "Study Edition p.42/PDF67",
+    "XXI,3": "Study Edition p.44/PDF69",
+    "XXI,4": "Study Edition p.44/PDF69",
+    "XXI,5": "Study Edition p.44/PDF69",
+    "XXI,6": "Study Edition p.44/PDF69",
+    "XXI,7": "Study Edition p.44/PDF69",
+    "XXI,8": "Study Edition p.44/PDF69",
+    "XXI,9": "Study Edition p.44/PDF69",
+    "XXI,10": "Study Edition p.44/PDF69",
+    "XXI,11": "Study Edition p.44/PDF69",
+    "XXI,12": "Study Edition p.44/PDF69",
+    "XXI,13": "Study Edition p.44/PDF69",
+    "XXI,14": "Study Edition p.44/PDF69",
+    "XXI,15": "Study Edition p.44/PDF69",
+    "XXI,16": "Study Edition p.44/PDF69",
+    "XXI,17": "Study Edition p.44/PDF69",
+    "XXI,18": "Study Edition p.44/PDF69",
+    "XXI,19": "Study Edition p.44/PDF69",
+    "XXI,20": "Study Edition p.44/PDF69",
+    "XXI,21": "Study Edition p.44/PDF69",
+    "XXI,22": "Study Edition p.44/PDF69",
+    "XXI,23": "Study Edition p.44/PDF69",
+    "XXI,24": "Study Edition p.44/PDF69",
+    "XXI,25": "Study Edition p.44/PDF69",
+    "XXI,26": "Study Edition p.46/PDF71",
+    "XXI,27": "Study Edition p.46/PDF71",
+    "XXI,28": "Study Edition p.46/PDF71",
+    "XXI,29": "Study Edition p.46/PDF71",
+    "XXI,30": "Study Edition p.46/PDF71",
+    "XXI,31": "Study Edition p.46/PDF71",
+    "XXI,32": "Study Edition p.46/PDF71",
+    "XXI,33": "Study Edition p.46/PDF71",
+    "XXI,34": "Study Edition p.46/PDF71",
+    "XXII,1": "Study Edition p.46/PDF71",
+    "XXII,2": "Study Edition p.46/PDF71",
+    "XXII,3": "Study Edition p.46/PDF71",
+    "XXII,4": "Study Edition p.46/PDF71",
+    "XXII,5": "Study Edition p.46/PDF71",
+    "XXII,6": "Study Edition p.46/PDF71",
+    "XXII,7": "Study Edition p.46/PDF71",
+    "XXII,8": "Study Edition p.46/PDF71",
+    "XXII,9": "Study Edition p.46/PDF71",
+    "XXII,10": "Study Edition p.46/PDF71",
+    "XXII,11": "Study Edition p.46/PDF71",
+    "XXII,12": "Study Edition p.46/PDF71",
+    "XXII,13": "Study Edition p.46/PDF71",
+    "XXII,14": "Study Edition p.46/PDF71",
+    "XXII,15": "Study Edition p.46/PDF71",
+    "XXII,16": "Study Edition p.46/PDF71",
+    "XXII,17": "Study Edition p.48/PDF73",
+    "XXII,18": "Study Edition p.48/PDF73",
+    "XXII,19": "Study Edition p.48/PDF73",
+    "XXII,20": "Study Edition p.48/PDF73",
+    "XXII,21": "Study Edition p.48/PDF73",
+    "XXII,22": "Study Edition p.48/PDF73",
+    "XXII,23": "Study Edition p.48/PDF73",
+    "XXII,24": "Study Edition p.48/PDF73",
+    "XXII,25": "Study Edition p.48/PDF73",
+    "XXII,26": "Study Edition p.48/PDF73",
+    "XXII,27": "Study Edition p.48/PDF73",
+    "XXII,28": "Study Edition p.48/PDF73",
+    "XXII,29": "Study Edition p.48/PDF73",
+    "XXII,30": "Study Edition p.48/PDF73",
+    "XXII,31": "Study Edition p.48/PDF73",
+    "XXII,32": "Study Edition p.48/PDF73",
+    "XXII,33": "Study Edition p.48/PDF73",
+    "XXII,34": "Study Edition p.48/PDF73"
+  },
+  "duvidas": [
+    {
+      "id": "1QAPGEN-XXI-5-1",
+      "unidade": "XXI,5",
+      "decisao": "manter, com consulta e limites",
+      "paginas_abertas": "I p.67,135,663/PDF83,151,679; II p.967,1035-1036,1041-1042,1047,1486-1487/PDF284,352-353,358-359,364,803-804. Tura II p.1656/PDF973, língua II p.720/PDF37 e esquerda II p.1591/PDF908 foram abertos em lotes anteriores desta revisão.",
+      "motivo": "Forma recebida e bases sem afixos procuradas; ver notas N3,N4. Nenhuma transcrição alterada, nenhum nome aprovado por esta revisão."
+    },
+    {
+      "id": "1QAPGEN-XXI-7-1",
+      "unidade": "XXI,7",
+      "decisao": "fechar a dúvida lexical indicada na nota",
+      "paginas_abertas": "I p.67,135,663/PDF83,151,679; II p.967,1035-1036,1041-1042,1047,1486-1487/PDF284,352-353,358-359,364,803-804. Tura II p.1656/PDF973, língua II p.720/PDF37 e esquerda II p.1591/PDF908 foram abertos em lotes anteriores desta revisão.",
+      "motivo": "Forma recebida e bases sem afixos procuradas; ver notas N3,N4. Nenhuma transcrição alterada, nenhum nome aprovado por esta revisão."
+    },
+    {
+      "id": "1QAPGEN-XXI-8-1",
+      "unidade": "XXI,8",
+      "decisao": "fechar a dúvida lexical indicada na nota",
+      "paginas_abertas": "I p.67,135,663/PDF83,151,679; II p.967,1035-1036,1041-1042,1047,1486-1487/PDF284,352-353,358-359,364,803-804. Tura II p.1656/PDF973, língua II p.720/PDF37 e esquerda II p.1591/PDF908 foram abertos em lotes anteriores desta revisão.",
+      "motivo": "Forma recebida e bases sem afixos procuradas; ver notas N4,N5. Nenhuma transcrição alterada, nenhum nome aprovado por esta revisão."
+    },
+    {
+      "id": "1QAPGEN-XXI-16-1",
+      "unidade": "XXI,16",
+      "decisao": "manter, com consulta e limites",
+      "paginas_abertas": "I p.67,135,663/PDF83,151,679; II p.967,1035-1036,1041-1042,1047,1486-1487/PDF284,352-353,358-359,364,803-804. Tura II p.1656/PDF973, língua II p.720/PDF37 e esquerda II p.1591/PDF908 foram abertos em lotes anteriores desta revisão.",
+      "motivo": "Forma recebida e bases sem afixos procuradas; ver notas N8. Nenhuma transcrição alterada, nenhum nome aprovado por esta revisão."
+    },
+    {
+      "id": "1QAPGEN-XXI-18-1",
+      "unidade": "XXI,18",
+      "decisao": "manter, com consulta e limites",
+      "paginas_abertas": "I p.67,135,663/PDF83,151,679; II p.967,1035-1036,1041-1042,1047,1486-1487/PDF284,352-353,358-359,364,803-804. Tura II p.1656/PDF973, língua II p.720/PDF37 e esquerda II p.1591/PDF908 foram abertos em lotes anteriores desta revisão.",
+      "motivo": "Forma recebida e bases sem afixos procuradas; ver notas N8. Nenhuma transcrição alterada, nenhum nome aprovado por esta revisão."
+    },
+    {
+      "id": "1QAPGEN-XXI-18-2",
+      "unidade": "XXI,18",
+      "decisao": "fechar a dúvida lexical indicada na nota",
+      "paginas_abertas": "I p.67,135,663/PDF83,151,679; II p.967,1035-1036,1041-1042,1047,1486-1487/PDF284,352-353,358-359,364,803-804. Tura II p.1656/PDF973, língua II p.720/PDF37 e esquerda II p.1591/PDF908 foram abertos em lotes anteriores desta revisão.",
+      "motivo": "Forma recebida e bases sem afixos procuradas; ver notas N8. Nenhuma transcrição alterada, nenhum nome aprovado por esta revisão."
+    },
+    {
+      "id": "1QAPGEN-XXI-19-1",
+      "unidade": "XXI,19",
+      "decisao": "fechar a dúvida lexical indicada na nota",
+      "paginas_abertas": "I p.67,135,663/PDF83,151,679; II p.967,1035-1036,1041-1042,1047,1486-1487/PDF284,352-353,358-359,364,803-804. Tura II p.1656/PDF973, língua II p.720/PDF37 e esquerda II p.1591/PDF908 foram abertos em lotes anteriores desta revisão.",
+      "motivo": "Forma recebida e bases sem afixos procuradas; ver notas N9. Nenhuma transcrição alterada, nenhum nome aprovado por esta revisão."
+    },
+    {
+      "id": "1QAPGEN-XXI-20-1",
+      "unidade": "XXI,20",
+      "decisao": "manter, com consulta e limites",
+      "paginas_abertas": "I p.67,135,663/PDF83,151,679; II p.967,1035-1036,1041-1042,1047,1486-1487/PDF284,352-353,358-359,364,803-804. Tura II p.1656/PDF973, língua II p.720/PDF37 e esquerda II p.1591/PDF908 foram abertos em lotes anteriores desta revisão.",
+      "motivo": "Forma recebida e bases sem afixos procuradas; ver notas N9. Nenhuma transcrição alterada, nenhum nome aprovado por esta revisão."
+    },
+    {
+      "id": "1QAPGEN-XXI-23-1",
+      "unidade": "XXI,23",
+      "decisao": "manter, com consulta e limites",
+      "paginas_abertas": "I p.67,135,663/PDF83,151,679; II p.967,1035-1036,1041-1042,1047,1486-1487/PDF284,352-353,358-359,364,803-804. Tura II p.1656/PDF973, língua II p.720/PDF37 e esquerda II p.1591/PDF908 foram abertos em lotes anteriores desta revisão.",
+      "motivo": "Forma recebida e bases sem afixos procuradas; ver notas N10. Nenhuma transcrição alterada, nenhum nome aprovado por esta revisão."
+    },
+    {
+      "id": "1QAPGEN-XXI-33-1",
+      "unidade": "XXI,33",
+      "decisao": "manter, com consulta e limites",
+      "paginas_abertas": "I p.67,135,663/PDF83,151,679; II p.967,1035-1036,1041-1042,1047,1486-1487/PDF284,352-353,358-359,364,803-804. Tura II p.1656/PDF973, língua II p.720/PDF37 e esquerda II p.1591/PDF908 foram abertos em lotes anteriores desta revisão.",
+      "motivo": "Forma recebida e bases sem afixos procuradas; ver notas N13. Nenhuma transcrição alterada, nenhum nome aprovado por esta revisão."
+    },
+    {
+      "id": "1QAPGEN-XXII-4-1",
+      "unidade": "XXII,4",
+      "decisao": "fechar a dúvida lexical indicada na nota",
+      "paginas_abertas": "I p.95-97,457,464,468,471,615,659-660/PDF111-113,473,480,484,487,631,675-676; II p.729,872,1116,1690/PDF46,189,433,1007. Mão I p.563-564/PDF579-580, quantidade II p.954-955/PDF271-272, בר I p.188/PDF204 e esquerda II p.1591/PDF908, lotes anteriores deste dia.",
+      "motivo": "Forma recebida e bases sem afixos procuradas; ver notas N1. Nenhuma transcrição alterada, nenhum nome aprovado por esta revisão."
+    },
+    {
+      "id": "1QAPGEN-XXII-5-1",
+      "unidade": "XXII,5",
+      "decisao": "manter, com consulta e limites",
+      "paginas_abertas": "I p.95-97,457,464,468,471,615,659-660/PDF111-113,473,480,484,487,631,675-676; II p.729,872,1116,1690/PDF46,189,433,1007. Mão I p.563-564/PDF579-580, quantidade II p.954-955/PDF271-272, בר I p.188/PDF204 e esquerda II p.1591/PDF908, lotes anteriores deste dia.",
+      "motivo": "Forma recebida e bases sem afixos procuradas; ver notas N2. Nenhuma transcrição alterada, nenhum nome aprovado por esta revisão."
+    },
+    {
+      "id": "1QAPGEN-XXII-10-1",
+      "unidade": "XXII,10",
+      "decisao": "manter, com consulta e limites",
+      "paginas_abertas": "I p.95-97,457,464,468,471,615,659-660/PDF111-113,473,480,484,487,631,675-676; II p.729,872,1116,1690/PDF46,189,433,1007. Mão I p.563-564/PDF579-580, quantidade II p.954-955/PDF271-272, בר I p.188/PDF204 e esquerda II p.1591/PDF908, lotes anteriores deste dia.",
+      "motivo": "Forma recebida e bases sem afixos procuradas; ver notas N3,N4. Nenhuma transcrição alterada, nenhum nome aprovado por esta revisão."
+    },
+    {
+      "id": "1QAPGEN-XXII-10-2",
+      "unidade": "XXII,10",
+      "decisao": "fechar a dúvida lexical indicada na nota",
+      "paginas_abertas": "I p.95-97,457,464,468,471,615,659-660/PDF111-113,473,480,484,487,631,675-676; II p.729,872,1116,1690/PDF46,189,433,1007. Mão I p.563-564/PDF579-580, quantidade II p.954-955/PDF271-272, בר I p.188/PDF204 e esquerda II p.1591/PDF908, lotes anteriores deste dia.",
+      "motivo": "Forma recebida e bases sem afixos procuradas; ver notas N3,N4. Nenhuma transcrição alterada, nenhum nome aprovado por esta revisão."
+    },
+    {
+      "id": "1QAPGEN-XXII-21-1",
+      "unidade": "XXII,21",
+      "decisao": "manter, com consulta e limites",
+      "paginas_abertas": "I p.95-97,457,464,468,471,615,659-660/PDF111-113,473,480,484,487,631,675-676; II p.729,872,1116,1690/PDF46,189,433,1007. Mão I p.563-564/PDF579-580, quantidade II p.954-955/PDF271-272, בר I p.188/PDF204 e esquerda II p.1591/PDF908, lotes anteriores deste dia.",
+      "motivo": "Forma recebida e bases sem afixos procuradas; ver notas N8. Nenhuma transcrição alterada, nenhum nome aprovado por esta revisão."
+    },
+    {
+      "id": "1QAPGEN-XXII-29-1",
+      "unidade": "XXII,29",
+      "decisao": "manter, com consulta e limites",
+      "paginas_abertas": "I p.95-97,457,464,468,471,615,659-660/PDF111-113,473,480,484,487,631,675-676; II p.729,872,1116,1690/PDF46,189,433,1007. Mão I p.563-564/PDF579-580, quantidade II p.954-955/PDF271-272, בר I p.188/PDF204 e esquerda II p.1591/PDF908, lotes anteriores deste dia.",
+      "motivo": "Forma recebida e bases sem afixos procuradas; ver notas N11. Nenhuma transcrição alterada, nenhum nome aprovado por esta revisão."
+    },
+    {
+      "id": "1QAPGEN-XXII-31-1",
+      "unidade": "XXII,31",
+      "decisao": "manter, com consulta e limites",
+      "paginas_abertas": "I p.95-97,457,464,468,471,615,659-660/PDF111-113,473,480,484,487,631,675-676; II p.729,872,1116,1690/PDF46,189,433,1007. Mão I p.563-564/PDF579-580, quantidade II p.954-955/PDF271-272, בר I p.188/PDF204 e esquerda II p.1591/PDF908, lotes anteriores deste dia.",
+      "motivo": "Forma recebida e bases sem afixos procuradas; ver notas N11. Nenhuma transcrição alterada, nenhum nome aprovado por esta revisão."
+    },
+    {
+      "id": "1QAPGEN-XXII-31-2",
+      "unidade": "XXII,31",
+      "decisao": "manter, com consulta e limites",
+      "paginas_abertas": "I p.95-97,457,464,468,471,615,659-660/PDF111-113,473,480,484,487,631,675-676; II p.729,872,1116,1690/PDF46,189,433,1007. Mão I p.563-564/PDF579-580, quantidade II p.954-955/PDF271-272, בר I p.188/PDF204 e esquerda II p.1591/PDF908, lotes anteriores deste dia.",
+      "motivo": "Forma recebida e bases sem afixos procuradas; ver notas N11. Nenhuma transcrição alterada, nenhum nome aprovado por esta revisão."
+    },
+    {
+      "id": "1QAPGEN-XXII-33-1",
+      "unidade": "XXII,33",
+      "decisao": "fechar a dúvida lexical indicada na nota",
+      "paginas_abertas": "I p.95-97,457,464,468,471,615,659-660/PDF111-113,473,480,484,487,631,675-676; II p.729,872,1116,1690/PDF46,189,433,1007. Mão I p.563-564/PDF579-580, quantidade II p.954-955/PDF271-272, בר I p.188/PDF204 e esquerda II p.1591/PDF908, lotes anteriores deste dia.",
+      "motivo": "Forma recebida e bases sem afixos procuradas; ver notas N12. Nenhuma transcrição alterada, nenhum nome aprovado por esta revisão."
+    }
+  ],
+  "consultas": {
+    "XXI": "Imagens abertas em 09/12/2026: Jastrow I p.67,135,663/PDF83,151,679; II p.967,1035-1036,1041-1042,1047,1486-1487/PDF284,352-353,358-359,364,803-804. Tura II p.1656/PDF973, língua II p.720/PDF37 e esquerda II p.1591/PDF908 foram abertos em lotes anteriores desta revisão.\n\nNotas distinguem consultas atuais, páginas de localização inadequadas e referências anteriores. OCR usado para localizar, sem provar ausência de entrada.",
+    "XXII": "Imagens abertas em 09/12/2026: Jastrow I p.95-97,457,464,468,471,615,659-660/PDF111-113,473,480,484,487,631,675-676; II p.729,872,1116,1690/PDF46,189,433,1007. Mão I p.563-564/PDF579-580, quantidade II p.954-955/PDF271-272, בר I p.188/PDF204 e esquerda II p.1591/PDF908, lotes anteriores deste dia.\n\nNotas distinguem consultas atuais, páginas de localização inadequadas e referências anteriores. OCR usado para localizar, sem provar ausência de entrada."
+  },
+  "conferencia_extra": {
+    "XXI": "Segunda passagem pelo original depois do registro das propostas. Apoio inglês PDF68,70,72,74, apenas XXI-XXII, depois da releitura aramaica. Exposição prévia a XXI,1-3 declarada; não se alega cegamento.",
+    "XXII": "Segunda passagem pelo original depois do registro das propostas. Apoio inglês PDF68,70,72,74, apenas XXI-XXII, depois da releitura aramaica. Exposição prévia a XXI,1-3 declarada; não se alega cegamento."
+  }
+}

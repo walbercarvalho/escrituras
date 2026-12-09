@@ -855,3 +855,20 @@ Conferência de F10 no lote V-VII: títulos divinos de II,VI,VII passaram a Mele
 - Análises de 46, 48, 49 e 50 com adendo das leituras que valem agora (L091). Glossário e REVISAO-PENDENTE acertados por gloss_46_50.py e rp_46_50.py. Livro e leitor gerados de novo; verificar.py: 1308 registros, 0 falhas.
 - Relatório: [lote 46-50](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-46-50/RELATORIO.md). Sem lição nova.
 - Próximo: frente D (nomes e critério para Tosaka), revisor independente e balanço. Pendente de Walber: ampliar a frente A aos capítulos 47 a 50.
+
+## 09/12/2026: revisão de 1QapGen, lote XXI-XXII
+
+- Continuidade autorizada pela resposta A, F54. Leitura dos registros atuais e das lições antes do lote.
+- Releitura integral de 68 registros, 28 notas e 177 conjunções contra as imagens indicadas em auditoria-linhas.json. As preposições, sufixos, formas verbais e suplementos foram confrontados; análises históricas preservadas com seção corrente.
+- 64 propostas escritas antes das trocas; segunda conferência na mesma sessão independente, sem outro agente. Aplicadas 63, recusadas 1. Correspondências únicas de todos os campos conferidas antes da escrita; ensaio com última troca inválida recusado.
+- - Repostos os e das direções em XXI,9, dos aliados em XXI,21, das cinco ações em XXII,4 e dos anos em XXII,28. Dativos e relações locativas preservados em XXI,1-2,6,8,17,19,26.
+  - XXI,16: [junto] marca a dalet restaurada em לי[ד]. XXII,34: [me herdará] marca a restauração do prefixo verbal, não apenas o objeto me. XXII,33: a negativa não fica entre colchetes, só [tenho] é suplemento; o texto corrente foi conferido com לא conservado.
+  - XXII,11-12 e 24-25: todos os cativos corrige a concordância portuguesa, mantendo o coletivo aramaico. XXII,4 restitui o perfeito prosseguiram. XXII,29 tem cresceram, plural ativo, e מן comparativo de bens, com a dúvida de dobros/múltiplos ainda marcada.
+  - Sete marcas lexicais fechadas: foi mau para mim, esquerda em XXI e XXII, mar de juncos, carvalhos, grande vale e nu. Notas conservam alternativas de orientação, imagem figurativa e limites botânicos/geográficos; não se decidiram mapas ou nomes.
+  - Localizados os verbetes de כהן, sacerdote, I p.615/PDF631, e סוף II, junco, II p.967/PDF284, que as notas antigas diziam não ter encontrado. As referências foram corrigidas.
+  - Permanecem [?] nossos pastores, Tura, braço, nordeste, Kaftukh, poços, fortaleceu-se, Chelbon, mão/mãos, múltiplos, broquel e sua regência. Recusada a volta automática a recompensa em אספרך.
+  - Apoio PDF68,70,72,74 confrontado depois do aramaico; exposição prévia a XXI,1-3 declarada. Nenhuma letra recebida retificada; cancelamento e inserções elevadas preservados.
+- Marcas: 19 em 16 registros para 12 em 11. As fechadas preservam original e proposta anterior em fechadas.json; novas e mantidas conservam motivos e páginas. Nomes não decididos.
+- Apoio inglês lido depois da releitura aramaica, apenas nos segmentos do lote, sem copiar notas ou adotar seus sentidos automaticamente.
+- Markdown, análises, consultas, conferências, pendências, HTML de estudo e leitor atualizados; estante regenerada; tabela de nomes conferida, sem forma nova a alterar. Verificação: 350 registros, 207 notas, 120 marcadores em 94 registros, zero falhas estruturais. Os dados das colunas fora do lote permaneceram iguais ao início.
+- Documentação atualizada; sem nova lição geral neste lote. [Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-XXI-XXII/RELATORIO.md). Próximo: apêndice 1Q20, correção complementar de X,16 e encerramento da revisão integral, sem nova parada de avanço pela F54. Revisão integral e aprovação filológica ainda pendentes; HTML sem inspeção visual nesta revisão.

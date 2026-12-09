@@ -33,3 +33,9 @@ Ergo minha mão [?] conserva o gesto da fórmula de juramento; ידי pode admit
 ## N12, 32-34
 
 Mari Elaha segue os títulos de XX. ערטלי, nu [?], conserva a imagem ao lado da ausência de filhos; Jastrow II p. 1116 / PDF 433, ערטל e ערטילא, desnudez. Sem filhos é explícito na oração seguinte, mas o alcance de ir nu pode incluir morrer sem bens, não só falta de descendentes. Eliezer (אליעזר), Eliézer: Jastrow I p. 70 / PDF 86 tem nome próprio do servo de Abraham; o dicionário não permite completar o patronímico perdido em 34. בר [...] לד conserva letras sem leitura portuguesa segura, não foi reconstruído Damasco.
+
+## Revisão de 09/12/2026, lote XXI-XXII
+
+Imagens abertas em 09/12/2026: Jastrow I p.95-97,457,464,468,471,615,659-660/PDF111-113,473,480,484,487,631,675-676; II p.729,872,1116,1690/PDF46,189,433,1007. Mão I p.563-564/PDF579-580, quantidade II p.954-955/PDF271-272, בר I p.188/PDF204 e esquerda II p.1591/PDF908, lotes anteriores deste dia.
+
+Notas distinguem consultas atuais, páginas de localização inadequadas e referências anteriores. OCR usado para localizar, sem provar ausência de entrada.

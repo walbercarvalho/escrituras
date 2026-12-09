@@ -1411,3 +1411,14 @@ Formas fixadas ou corrigidas na revisão dos capítulos 46 a 50 contra o impress
 - ወ que abre numeral: e, também em 46:3 (E dezessete anos); o ወ interno do numeral segue a convenção atual.
 
 Pontos levantados e não decididos, para Walber: os capítulos 47 a 50 não tiveram frente A (F49), e contar_e.py aponta "e" caído de verdade neles (48:4, três ወላዕለ com um e; 50:5, lista de quatro ወ com um e); 48:10, -ሰ e -ኬ de እከየሰኬ e ወፈውሰ vertido mas a cura, contra o e ..., porém fixado; 48:18, ተቀንዩ, que o editor dá como passivo (they were made to work) e o português dá serviram; 46:1, 46:7, 46:13 e 46:15, achados do leitor A sem troca (እኅዋሁ plural, ele sem colchetes, ሕዝበ com verbo plural, ላዕሌሆሙ só pelo pronome).
+
+## 1QapGen: revisão de 09/12/2026, lote XXI-XXII
+
+- באש עלי, XXI,7: foi mau para mim, sem dúvida lexical; I p.135/PDF151, ser mau/desagradar. שמאל: esquerda em XXI,8 e XXII,10, sem obrigar norte; II p.1591/PDF908, aberto nesta revisão.
+- סוף II, XXI,18: junco; Yam Suf conserva mar de juncos, II p.967/PDF284. Não confundir com סוף fim/cessar nem identificar mar atual por essa glosa.
+- אלון, XXI,19: carvalho, I p.67/PDF83. חלתא, XXII,4: vale, I p.457/PDF473, forma sem yod documentada. ערטל/ערטלי, XXII,33: nu, II p.1116/PDF433; a palavra portuguesa preserva o alcance figurativo.
+- כהן/כהנא, XXII,15: sacerdote, I p.615/PDF631, corrigindo a antiga referência a כומר. Nenhuma forma preservada nova foi decidida.
+- שגיו e ישגון, XXII,29 e 32: cresceram/crescerão, plural ativo, com diferença de tempo; comparação de כפלין continua [?], I p.659-660/PDF675-676.
+- רעותנא, XXI,5: nossos pastores [?], com famílias de pastoreio e vontade comparadas em II p.1486-1487/PDF803-804; não converter automaticamente em vontade de II,23. אספרך, broquel [?], continua sem entrada exata demonstrada nas páginas consultadas.
+
+[Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-XXI-XXII/RELATORIO.md). Nomes e títulos continuam com as propostas anteriores, sem decisão nova de Walber.

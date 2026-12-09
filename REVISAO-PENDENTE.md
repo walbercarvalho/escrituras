@@ -373,31 +373,24 @@ Propostas onomásticas adicionais; páginas consultadas e limites no glossário 
 
 
 
-## 1QapGen XXI-XXII, 07/12/2026
+## 1QapGen XXI-XXII: revisão de 09/12/2026
 
-Originais, propostas integrais e motivos nos arquivos de revisão de cada coluna, com notas identificadas.
+Estado atual: 12 marcas em 11 registros; antes 19 em 16. 7 marcas fechadas; 0 novas. Original, proposta e motivos nas pendências de cada coluna. [Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-XXI-XXII/RELATORIO.md). Nenhuma aprovação filológica ou onomástica foi declarada. Identificadores históricos preservados; ocorrência indica a posição atual.
 
-| ID | Passagem | Nota | Entrega |
+| ID | Passagem | Notas | Entrega |
 |---|---|---|---|
-| 1QAPGEN-XXI-5-1 | XXI,5, marcador 1 | N3, N4 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXI.md) |
-| 1QAPGEN-XXI-7-1 | XXI,7, marcador 1 | N3, N4 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXI.md) |
-| 1QAPGEN-XXI-8-1 | XXI,8, marcador 1 | N4, N5 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXI.md) |
-| 1QAPGEN-XXI-16-1 | XXI,16, marcador 1 | N8 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXI.md) |
-| 1QAPGEN-XXI-18-1 | XXI,18, marcador 1 | N8 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXI.md) |
-| 1QAPGEN-XXI-18-2 | XXI,18, marcador 2 | N8 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXI.md) |
-| 1QAPGEN-XXI-19-1 | XXI,19, marcador 1 | N9 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXI.md) |
-| 1QAPGEN-XXI-20-1 | XXI,20, marcador 1 | N9 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXI.md) |
-| 1QAPGEN-XXI-23-1 | XXI,23, marcador 1 | N10 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXI.md) |
-| 1QAPGEN-XXI-33-1 | XXI,33, marcador 1 | N13 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXI.md) |
-| 1QAPGEN-XXII-4-1 | XXII,4, marcador 1 | N1 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXII.md) |
-| 1QAPGEN-XXII-5-1 | XXII,5, marcador 1 | N2 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXII.md) |
-| 1QAPGEN-XXII-10-1 | XXII,10, marcador 1 | N3, N4 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXII.md) |
-| 1QAPGEN-XXII-10-2 | XXII,10, marcador 2 | N3, N4 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXII.md) |
-| 1QAPGEN-XXII-21-1 | XXII,21, marcador 1 | N8 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXII.md) |
-| 1QAPGEN-XXII-29-1 | XXII,29, marcador 1 | N11 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXII.md) |
-| 1QAPGEN-XXII-31-1 | XXII,31, marcador 1 | N11 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXII.md) |
-| 1QAPGEN-XXII-31-2 | XXII,31, marcador 2 | N11 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXII.md) |
-| 1QAPGEN-XXII-33-1 | XXII,33, marcador 1 | N12 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXII.md) |
+| 1QAPGEN-XXI-5-1 | XXI,5, marcador 1 | N3, N4 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXI.md) |
+| 1QAPGEN-XXI-16-1 | XXI,16, marcador 1 | N8 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXI.md) |
+| 1QAPGEN-XXI-18-1 | XXI,18, marcador 1 | N8 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXI.md) |
+| 1QAPGEN-XXI-20-1 | XXI,20, marcador 1 | N9 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXI.md) |
+| 1QAPGEN-XXI-23-1 | XXI,23, marcador 1 | N10 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXI.md) |
+| 1QAPGEN-XXI-33-1 | XXI,33, marcador 1 | N13 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXI.md) |
+| 1QAPGEN-XXII-5-1 | XXII,5, marcador 1 | N2 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXII.md) |
+| 1QAPGEN-XXII-10-1 | XXII,10, marcador 1 | N3, N4 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXII.md) |
+| 1QAPGEN-XXII-21-1 | XXII,21, marcador 1 | N8 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXII.md) |
+| 1QAPGEN-XXII-29-1 | XXII,29, marcador 1 | N11 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXII.md) |
+| 1QAPGEN-XXII-31-1 | XXII,31, marcador 1 | N11 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXII.md) |
+| 1QAPGEN-XXII-31-2 | XXII,31, marcador 2 | N11 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XXII.md) |
 
 Propostas onomásticas deste lote. Todas conservam os limites da tabela do glossário e do arquivo de propostas; falta de verbete próprio não foi declarada resolvida.
 
@@ -453,6 +446,7 @@ Propostas onomásticas deste lote. Todas conservam os limites da tabela do gloss
 | 1QAPGEN-ONOMA-84 | מלכיצדק | Malkitsedeq (Melquisedeque) | XXII,14 | nome pessoal; rei e sacerdote na fonte; etimologia não fixada; II p. 790-791 / PDF 107-108, מלך, não verbete próprio exato |
 | 1QAPGEN-ONOMA-85 | חרן | Charan (Harã) | XXII,28 | nome de lugar; sentido não fixado; entrada própria exata não confirmada |
 | 1QAPGEN-ONOMA-86 | אליעזר | Eliezer (Eliézer) | XXII,34 | nome pessoal; patronímico perdido não recomposto; I p. 70 / PDF 86, nome do servo de Abraham |
+
 
 
 ## Apêndice 1Q20, 07/12/2026

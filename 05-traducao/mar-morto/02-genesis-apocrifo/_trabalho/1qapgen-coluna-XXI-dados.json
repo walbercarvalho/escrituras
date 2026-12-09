@@ -11,14 +11,14 @@
     {
       "numero": "1",
       "original": "[ב]כל אתר משריאתי עד די דבקת לבית אל לאתרא די בנית תמן בה מדבחא ובניתה תניאני",
-      "analise": "בכל אתר משריאתי: em todo lugar de meus acampamentos, preposição restaurada; עד די דבקת לבית אל: até alcancei Beit El, דבק perfeito1; בנית...ובניתה תניאני: construí altar e construí de novo, objetos e repetição, final altar-sufixo. Não inserir acampamentos antigos se não há antigo no original.",
-      "portugues": "[em] todos os lugares de meus acampamentos, até que alcancei Beit El (Betel), o lugar em que construí ali um altar, e o construí de novo."
+      "analise": "[ב]כל אתר משריאתי, em todos os lugares de meus acampamentos, somente ב restaurado; עד די דבקת לבית אל לאתרא, até que alcancei Beit El, ao lugar, com relação repetida. די בנית תמן בה מדבחא, onde construí ali, nele, um altar, תמן e בה distintos; ובניתה תניאני, e o construí de novo, objeto sufixado de terceira pessoa. Não acrescentar antigos.",
+      "portugues": "[em] todos os lugares de meus acampamentos, até que alcancei Beit El (Betel), ao lugar em que construí ali, nele, um altar, e o construí de novo."
     },
     {
       "numero": "2",
       "original": "[ו]אקרבת עלוהי עלואן ומנחה לאל עליון וקרית תמן בשם מרה עלמיא והללת לשם אלהא וברכת",
-      "analise": "ואקרבת...עלואן ומנחה: קרב Afel perfeito1, ofereci holocaustos e oferenda; לאל עליון: destinatário El Elyon; וקרית...בשם מרה עלמיא: invoquei nome de Mareh das eternidades; והללת...וברכת: perfeitos1 louvei/abençoei, terceiro nome אלהא, sujeito1, não omitir uma das ações.",
-      "portugues": "[E] ofereci sobre ele holocaustos e uma oferenda a El (אל, Deus) Elyon (עליון, Altíssimo); e invoquei ali o nome de Mareh (מרה, Senhor) das eternidades, e louvei o nome de Elaha (אלהא, Deus), e bendisse"
+      "analise": "[ו]אקרבת עלוהי עלואן ומנחה, ו restaurado, causativo de primeira pessoa ofereci, sobre ele holocaustos e oferenda; לאל עליון, a El Elyon. וקרית תמן בשם מרה עלמיא, e invoquei ali em nome de Mareh das eternidades, ב restituído. והללת לשם אלהא וברכת, e louvei o nome de Elaha e bendisse, dois predicados adicionais, com complemento continua 3.",
+      "portugues": "[E] ofereci sobre ele holocaustos e uma oferenda a El (אל, Deus) Elyon (עליון, Altíssimo); e invoquei ali em nome de Mareh (מרה, Senhor) das eternidades, e louvei o nome de Elaha (אלהא, Deus), e bendisse"
     },
     {
       "numero": "3",
@@ -41,26 +41,26 @@
     {
       "numero": "6",
       "original": "עמה ואף אנה אוספת לה על דילה שגי והוא רעה נכסוהי ודבק עד סודם וזבן לה בסודם בי",
-      "analise": "עמה ואף אנה אוספת לה...שגי: com ele, acrescentei-lhe muito ao seu; והוא רעה נכסוהי: apascentava seus bens/rebanhos, perifrase3; עד סודם וזבן...בי: chegou a Sodom e comprou casa, זבן perfeito3 e בי forma de בית, palavra seguinte morou confirma.",
-      "portugues": "com ele. E também eu acrescentei muito ao que [era] dele. E ele apascentava seus bens, e alcançou Sodom (Sodoma), e comprou para si em Sodom uma casa"
+      "analise": "עמה, com ele, referente Lot; ואף אנה אוספת לה על דילה שגי, e também eu acrescentei-lhe muito ao que era dele, dativo לה e relação sobre/o que dele distintos. והוא רעה נכסוהי, e ele apascentava seus bens, emprego contextual; ודבק עד סודם וזבן לה בסודם בי, e alcançou Sodom e comprou para si em Sodom uma casa, sufixo dativo preservado. Casa continua 7.",
+      "portugues": "com ele. E também eu acrescentei-lhe muito ao que [era] dele. E ele apascentava seus bens, e alcançou Sodom (Sodoma), e comprou para si em Sodom uma casa"
     },
     {
       "numero": "7",
       "original": "ויתב בה ואנה הוית יתב בטורא די בית אל ובאש עלי די פרש לוט בר אחי מן לואתי vacat",
       "analise": "ויתב בה: morou nela, feminino casa; ואנה הוית יתב בטורא די בית אל: eu morava monte Beit El, perífrase1; ובאש עלי די פרש לוט בר אחי: foi mal sobre mim separação do sobrinho, expressão tristeza; vacat.",
-      "portugues": "e morou nela. E eu morava na montanha de Beit El, e foi mau para mim [?] que Lot, filho de meu irmão, se separasse de junto de mim."
+      "portugues": "e morou nela. E eu morava na montanha de Beit El, e foi mau para mim que Lot, filho de meu irmão, se separasse de junto de mim."
     },
     {
       "numero": "8",
       "original": "vacat ואתחזי לי אלהא בחזוא די ליליא ואמר לי סלק לך לרמת חצור די על שמאל",
-      "analise": "ואתחזי לי אלהא בחזוא די ליליא: Ithpeel3 Deus apareceu em visão noturna; ואמר לי סלק לך לרמת חצור די על שמאל: imperativo subir para Ramat Chatsor que à esquerda/norte, direção ambígua mas contraposta quadrantes em9; não escolher silenciosamente norte.",
-      "portugues": "E Elaha apareceu-me numa visão da noite, e disse-me: Sobe a Ramat Chatsor (Ramat-Hazor), que [está] à esquerda [?]"
+      "analise": "ואתחזי לי אלהא בחזוא די ליליא, e Elaha apareceu-me em visão da noite, com dativo de primeira pessoa; ואמר לי, e disse-me; סלק לך לרמת חצור, sobe-te a Ramat Chatsor, imperativo e dativo de interesse da segunda pessoa; די על שמאל, que está à esquerda, com [está] suplemento e norte como orientação contextual em nota, sem dúvida lexical sobre שמאל.",
+      "portugues": "E Elaha apareceu-me numa visão da noite, e disse-me: Sobe-te a Ramat Chatsor (Ramat-Hazor), que [está] à esquerda"
     },
     {
       "numero": "9",
       "original": "ביתאל אתר די אנתה יתב ושקול עיניך וחזי למדנחא ולמערבא ולדרומא ולצפונא וחזי כול",
-      "analise": "ביתאל אתר די אנתה יתב: Beit El onde moras; ושקול עיניך וחזי: ergue olhos e vê, imperativos2; למדנחא ולמערבא ולדרומא ולצפונא: quatro direções leste/oeste/sul/norte; וחזי כול continua10.",
-      "portugues": "de Beit El, lugar em que moras, e ergue teus olhos e vê para o leste, para o oeste, para o sul e para o norte, e vê toda"
+      "analise": "ביתאל אתר די אנתה יתב, Beit El, lugar em que tu moras, particípio singular. ושקול עיניך וחזי, e ergue teus olhos e vê, imperativos. למדנחא ולמערבא ולדרומא ולצפונא, para leste e para oeste e para sul e para norte, quatro ל e três ו conservados. וחזי כול, e vê toda, objeto continua 10.",
+      "portugues": "de Beit El, lugar em que moras, e ergue teus olhos e vê para o leste e para o oeste e para o sul e para o norte, e vê toda"
     },
     {
       "numero": "10",
@@ -101,38 +101,38 @@
     {
       "numero": "16",
       "original": "דבקת לטור תורא וסחרת מן לי[ד ]ימא רבא דן די מלחא ואזלת ליד טור תורא למדנחא לפותי ארעא",
-      "analise": "דבקת לטור תורא וסחרת מן ליד ימא רבא דן די מלחא: alcancei monte Tura e contornei junto grande mar salgado; ואזלת...למדנחא לפותי ארעא: fui junto monte a leste na largura da terra; תורא nome/designação touro já proposta, não fixar identidade moderna.",
-      "portugues": "alcancei o monte Tura [?], e contornei desde junto deste grande mar de sal, e fui junto ao monte Tura para o leste, na largura da terra,"
+      "analise": "דבקת לטור תורא וסחרת, alcancei o monte Tura [?] e contornei, dois perfeitos de primeira pessoa. מן לי[ד ]ימא רבא דן די מלחא, desde junto deste grande mar de sal, com dalet de ליד restaurado: [junto]. ואזלת ליד טור תורא למדנחא לפותי ארעא, e fui junto ao monte Tura para leste na largura da terra, relações conservadas, sem identificar monte ou mar moderno.",
+      "portugues": "alcancei o monte Tura [?], e contornei desde [junto] deste grande mar de sal, e fui junto ao monte Tura para o leste, na largura da terra,"
     },
     {
       "numero": "17",
       "original": "עד די דבקת לפורת נהרא וסחרת ליד פורת עד די דבקת לימא שמוקא למדנחא והוית אתה לי ליד",
-      "analise": "עד די דבקת לפורת נהרא וסחרת ליד פורת עד די דבקת לימא שמוקא למדנחא: alcancei Purat e circundei até mar vermelho ao leste; והוית אתה לי ליד: vinha junto a..., perífrase1 e pronome ético; não identificar automaticamente um mar por cor.",
-      "portugues": "até que alcancei Purat, o rio, e contornei junto a Purat até que alcancei o mar vermelho, a leste; e vinha junto ao"
+      "analise": "עד די דבקת לפורת נהרא וסחרת ליד פורת עד די דבקת לימא שמוקא למדנחא, alcancei Purat o rio e contornei junto a Purat até mar vermelho a leste, repetições preservadas. והוית אתה לי ליד, e vinha-me junto ao, perífrase passada de primeira pessoa com dativo de interesse לי, não outro viajante ou destino novo.",
+      "portugues": "até que alcancei Purat, o rio, e contornei junto a Purat até que alcancei o mar vermelho, a leste; e vinha-me junto ao"
     },
     {
       "numero": "18",
       "original": "ימא שמוקא עד די דבקת ללשן ים סוף די נפק מן ימא שמוקא וסחרת לדרומא עד די דבקת גחון",
-      "analise": "ימא שמוקא עד די דבקת ללשן ים סוף די נפק מן ימא שמוקא: mar vermelho até língua de Yam Suf que sai do mar vermelho; וסחרת לדרומא...גחון: contornei para sul alcancei Gichon, grafia sem yod em18; braços/canais vsfaixa de terra, glosa em nota.",
-      "portugues": "mar vermelho, até que alcancei o braço [?] de Yam Suf (ים סוף, mar de juncos) [?], que sai do mar vermelho. E contornei para o sul, até que alcancei Gichon,"
+      "analise": "ימא שמוקא, mar vermelho, continua 17; עד די דבקת ללשן ים סוף די נפק מן ימא שמוקא, alcancei o braço [?] de Yam Suf, mar de juncos, que sai do mar vermelho. סוף II, junco, está documentado; não se confunde com fim e não fixa mar atual. וסחרת לדרומא עד די דבקת גחון, e contornei para sul até alcançar Gichon, grafia sem yod preservada.",
+      "portugues": "mar vermelho, até que alcancei o braço [?] de Yam Suf (ים סוף, mar de juncos), que sai do mar vermelho. E contornei para o sul, até que alcancei Gichon,"
     },
     {
       "numero": "19",
       "original": "נהרא ותבת ואתית לי לביתי בשלם ואשכחת כול אנשי שלם ואזלת ויתבת באלוני ממרה די בחברון",
-      "analise": "נהרא ותבת ואתית לי לביתי בשלם: rio, voltei e vim casa em paz; ואשכחת כל אנשי שלם: achei meus homens em paz, não nome Shalem nesta frase; ואזלת ויתבת באלוני ממרה די בחברון: fui/morei carvalhos de Mamreh em Chevron, אלוני nome comum com tradição vegetal a conferir.",
-      "portugues": "o rio, e voltei, e vim para minha casa em paz, e achei todos os meus homens em paz. E fui e morei nos carvalhos [?] de Mamreh (Manre), que [estão] em Chevron,"
+      "analise": "נהרא ותבת ואתית לי לביתי בשלם, o rio, e voltei e vim-me para minha casa em paz; לי dativo de interesse, além de minha casa. ואשכחת כול אנשי שלם, e achei todos os meus homens em paz; ואזלת ויתבת באלוני ממרה די בחברון, e fui e morei nos carvalhos de Mamreh, que estão em Chevron. Carvalho documentado em אלון, sem identificação botânica importada de אלה.",
+      "portugues": "o rio, e voltei, e vim-me para minha casa em paz, e achei todos os meus homens em paz. E fui e morei nos carvalhos de Mamreh (Manre), que [estão] em Chevron,"
     },
     {
       "numero": "20",
       "original": "כלמדנח צפון חברון ובנית תמן מדבח ואסקת עלוה[י] עלא ומנחא לאל עליון ואכלת ואשתית תמן",
-      "analise": "כלמדנח צפון חברון ובנית תמן מדבח ואסקת עלוהי עלא ומנחא לאל עליון: a leste/norte Chevron, construí altar, fiz subir holocausto/oferta para El Elyon; ואכלת ואשתית תמן: comi e bebi, sujeitos1continuam21.",
-      "portugues": "para o nordeste [?] de Chevron, e construí ali um altar e fiz subir sobre [ele] um holocausto e uma oferenda a El Elyon, e comi e bebi ali,"
+      "analise": "כלמדנח צפון חברון, כ e indicação leste/norte de Chevron, proposta como para o nordeste [?], sem perder a partícula aproximativa. ובנית תמן מדבח ואסקת עלוה[י] עלא ומנחא לאל עליון, e construí altar e fiz subir sobre ele holocausto e oferenda a El Elyon, sufixo de sobre ele parcialmente restaurado. ואכלת ואשתית תמן, e comi e bebi ali, dois perfeitos de primeira pessoa.",
+      "portugues": "como para o nordeste [?] de Chevron, e construí ali um altar e fiz subir sobre [ele] um holocausto e uma oferenda a El Elyon, e comi e bebi ali,"
     },
     {
       "numero": "21",
       "original": "אנה וכול אנש ביתי ושלחת קרית לממרה ולערנם ולאשכול תלתת אחיא אמוראא רחמי ואכלו כחדא",
-      "analise": "אנה וכל אנש ביתי ושלחת קרית לממרה ולערנם ולאשכול תלתת אחיא אמוראא רחמי: eu e casa, enviei/chamei três irmãos amorreus amigos, קרית perfeito1; lamed elevada completa תלתת, não prefixo de קרית. ואכלו כחדא continua22.",
-      "portugues": "eu e todos os homens de minha casa. E enviei, chamei Mamreh, Arnam (Aner) e Eshkol (Escol), os três irmãos amorreus, meus amigos, e comeram juntos"
+      "analise": "אנה וכול אנש ביתי, eu e todos os homens de minha casa; ושלחת קרית, e enviei, chamei, dois verbos sem ו novo entre eles. לממרה ולערנם ולאשכול, objetos pessoais e duas conjunções, Mamreh e Arnam e Eshkol. תלתת אחיא אמוראא רחמי, três irmãos amorreus meus amigos, lamed elevada já compõe o numeral. ואכלו כחדא, e comeram juntos, continua 22.",
+      "portugues": "eu e todos os homens de minha casa. E enviei, chamei Mamreh e Arnam (Aner) e Eshkol (Escol), os três irmãos amorreus, meus amigos, e comeram juntos"
     },
     {
       "numero": "22",
@@ -161,8 +161,8 @@
     {
       "numero": "26",
       "original": "עילם ומלכיא די עמה למלך סודם ולכול חברוהי ושויו עליהון מדא תרתי עשרה שנין הווא",
-      "analise": "עילם ומלכיא די עמה למלך סודם ולכול חברוהי: Elam e aliados prevaleceram contra rei Sodom/aliados; ושויו עליהון מדא: impuseram tributo; תרתי עשרה שנין הווא continua27: doze anos davam, não declarar doze novos reis.",
-      "portugues": "de Elam e os reis que [estavam] com ele contra o rei de Sodom e todos os seus companheiros, e impuseram-lhes tributo. Doze anos estavam"
+      "analise": "עילם ומלכיא די עמה, Elam e reis que com ele, completa sujeito de prevalecer em 25. למלך סודם ולכול חברוהי, contra rei de Sodom e contra todos os seus companheiros, ל repetido. ושויו עליהון מדא, e impuseram-lhes tributo, objeto e preposição com sufixo; תרתי עשרה שנין הווא, doze anos, auxiliar de perífrase completado pelo particípio plural em 27.",
+      "portugues": "de Elam e os reis que [estavam] com ele contra o rei de Sodom e contra todos os seus companheiros, e impuseram-lhes tributo. Doze anos estavam"
     },
     {
       "numero": "27",
@@ -218,7 +218,7 @@
     {
       "id": "N1",
       "linhas": "1-4",
-      "texto": "Houve exposição incidental prévia a XXI,1-3 na página inglesa PDF 68, ao conferir XX; esses três registros não são apresentados como rascunho independente. A análise própria seguiu o aramaico antes da redação portuguesa; a comparação completa veio depois. משריאתי, meus acampamentos: não há antigos, palavra do apoio. Os verbos oferecer, invocar, louvar, bendizer e agradecer foram conservados em sequência. נכסיא, bens, não foi sempre limitado a rebanhos; a função de pastorear em 6 restringe contextualmente o conjunto."
+      "texto": "Houve exposição prévia ao apoio inglês de XXI,1-3 na revisão anterior e nesta revisão de XX; não se alega leitura cega desses três registros. A releitura presente seguiu o aramaico. Em 1, לאתרא e תמן בה conservam ao lugar e ali, nele; o sufixo de ובניתה aparece em o construí. Em 2, בשם exige em nome: a preposição tinha caído, como em XIX,7. Oferecer, invocar, louvar, bendizer e agradecer continuam distintos. משריאתי não tem antigos. Bens não foi limitado a rebanhos em todo contexto."
     },
     {
       "id": "N2",
@@ -228,7 +228,7 @@
     {
       "id": "N3",
       "linhas": "5-7",
-      "texto": "עובד רעותנא: assunto de nossos pastores [?]; o apoio dá comportamento. Jastrow II p. 1035-1036 / PDF 352-353, עבד/עובד, fazer/ato/trabalho, sem resolver a expressão inteira. Não se acrescentou uma briga narrada de outro Gênesis. ובאש עלי, literalmente foi mau para mim [?], expressa pesar pela separação; alternativa portuguesa fiquei triste. O literal é compreensível, mas a construção e o alcance do pesar ficam para revisão."
+      "texto": "עובד רעותנא conserva assunto de nossos pastores [?]. Jastrow II p.1035-1036/PDF352-353, עבד/עובד, imagens abertas em 09/12/2026; p.1486-1487/PDF803-804 traz רעי/רעיא, pastores, e רעותא, vontade/desejo. A família de pastoreio foi localizada, mas a forma com sufixo e a homografia não foram fechadas pelo paralelo conhecido; não se muda automaticamente para vontade de II,23 nem se acrescenta briga. ובאש עלי conserva foi mau para mim, sem [?] lexical: I p.135/PDF151, imagem aberta, documenta ser mau, desagradar, ficar descontente; o literal mantém a expressão de pesar e sua relação com a separação."
     },
     {
       "id": "N4",
@@ -238,7 +238,7 @@
     {
       "id": "N5",
       "linhas": "8-11",
-      "texto": "שמאל, esquerda [?], em relação à posição de Beit El, também pode indicar norte, opção do apoio. Jastrow II p. 1591 / PDF 908, שמאל/שמאלא, esquerda. Direções leste/oeste/sul/norte em 9 foram preservadas uma a uma. O rio de Mitsrayin e o grande mar de 11 não receberam nomes modernos acrescentados."
+      "texto": "שמאל é esquerda, Jastrow II p.1591/PDF908, imagem aberta na revisão deste dia e confrontada novamente com a fonte: retirado [?] lexical, em coerência com XIV,17 e XXII,10. Norte continua a interpretação contextual do apoio, sem impor coordenadas modernas. סלק לך conserva o dativo de interesse: sobe-te, sem outro destinatário. Em 9, para leste e para oeste e para sul e para norte conserva cada ל e cada ו. O rio de Mitsrayin e o grande mar de 11 não receberam nomes atuais."
     },
     {
       "id": "N6",
@@ -248,22 +248,22 @@
     {
       "id": "N7",
       "linhas": "13-14",
-      "texto": "Nenhum filho de humano poderá contar conserva a negativa sobre todo o conjunto, em vez de ninguém não poder. Pó e descendência voltam na comparação, sem substituir silenciosamente pó por areia ou estrelas. Levanta-te, caminha, vai, vê mantém os quatro comandos nas respectivas linhas."
+      "texto": "Nenhum filho de humano poderá contar conserva a negativa sobre o conjunto. O objeto sufixado de לממניה retoma o pó, expresso em português pelo relativo que; não se inventou um novo objeto nem se acrescentou outro pronome só para repetir o mesmo papel. Pó e descendência continuam na comparação. קום הלך ואזל e וחזי preservam quatro comandos distintos nas linhas 13-14."
     },
     {
       "id": "N8",
       "linhas": "15-18",
-      "texto": "Gichon (גיחון/גחון, gyḥwn/gḥwn), Giom, conserva a variação de yod; não recebeu nome moderno de rio. Tura [?] mantém a alternativa monte do touro de XVII; Jastrow II p. 1656 / PDF 973, תורא, touro. A cor de mar vermelho não prova identidade com o atual mar Vermelho. לשן, braço [?], literalmente língua: Jastrow II p. 720 / PDF 37, língua/extensões de faixa. A leitura de margem/península também fica em nota. Yam Suf, ים סוף, mar de juncos [?], é proposta tradicional; Jastrow II p. 967-968 / PDF 284-285 confirmou fim/cessar e termos vizinhos, não o verbete exato de juncos nessa consulta. A proposta não foi declarada demonstrada pelo Jastrow."
+      "texto": "Gichon conserva גיחון/גחון, sem nome moderno imposto. Tura [?] mantém nome ou touro: II p.1656/PDF973, aberto no lote XV-XVII deste dia, não prova a identidade da montanha. Em לי[ד ] de 16, junto recebeu colchetes por dalet restaurado. לי em 17 e 19 é dativo de interesse do narrador: vinha-me/vim-me, sem destino novo. לשן, braço [?], mantém língua/faixa/entrada como alternativas, II p.720/PDF37, já aberto nesta revisão. Quanto a Yam Suf, a nota antiga dizia não ter encontrado o verbete de juncos; isso foi corrigido: II p.967/PDF284 contém סוף II, junco e ים סוף, e foi reaberto em imagem em 09/12/2026. Fecha-se a dúvida lexical de mar de juncos, sem identificar um mar moderno ou confundir com סוף de fim/cessar."
     },
     {
       "id": "N9",
       "linhas": "19-22",
-      "texto": "אלוני, carvalhos [?]: Jastrow I p. 67 / PDF 83, אלון, carvalho; o verbete não decide entre todas as identificações botânicas de אלה/אלון no lugar. A expressão nordeste [?] traduz מדנח צפון, leste/norte, sem fixar distância. Mamreh (ממרה), Arnam (ערנם), Eshkol (אשכול) conservam as consoantes da fonte; não se trocou Arnam por uma reconstrução hebraica Aner. Jastrow II p. 841 / PDF 158, setor מרח, não confirmou Mamreh; I p. 128 / PDF 144, אשכול, cacho, não prova a etimologia do nome pessoal. A lamed elevada do PDF 69 completa תלתת, três, em 21; retirou-se a letra solta antes de קרית. Comigo repete-se em 22."
+      "texto": "אלוני conserva carvalhos, sem [?] lexical: Jastrow I p.67/PDF83, אלון carvalho e plural, imagem aberta em 09/12/2026. A identificação científica das árvores ou o uso de אלה em outros textos não altera silenciosamente este nome. כלמדנח צפון conserva כ na proposta como para o nordeste [?]; o alcance aproximativo e a orientação composta continuam por conferir, sem distância calculada. Mamreh, Arnam e Eshkol mantêm propostas anteriores e agora os dois e da enumeração. A lamed elevada já compõe תלתת, sem nova retificação. Comigo repete-se em 22."
     },
     {
       "id": "N10",
       "linhas": "23-25",
-      "texto": "As formas de reis e cidades seguem a transcrição aramaica: Kedorlaomer, Amrafel, Aryokh, Kaftukh [?], Tidal, Goyim, Bera, Birsha, Omeram, Shenav, Adma, Shamiavd, Tsevoyin, Bela, Saddaya. Não há nome pessoal conservado para o rei de Bela. O apoio identifica Kaftukh com Capadócia; a identificação não foi transportada ao texto. Goyim é seguido da explicação entre os rios, não do nome moderno Mesopotâmia. Jastrow I p. 137 / PDF 153 confirma a família de Bavel/Babilônia; as entradas próprias dos outros nomes não foram confirmadas nas consultas locais. Nenhuma etimologia foi atribuída por decomposição especulativa."
+      "texto": "Nomes e cidades permanecem propostas anteriores, sem aprovação onomástica. Kaftukh [?], כפתוך, não será identificado com Capadócia pela tradução de apoio. Procurada a forma e a base כפת; I p.663/PDF679, imagem aberta em 09/12/2026, oferece כפת e outro etnônimo de Kaftor, sem provar este lugar ou justificar troca de kaf por qof, ou kaf final por resh. A página I p.652/PDF668, vista antes na localização, não é prova do nome. Goyim conserva a explicação entre os rios; não se acrescenta Mesopotâmia. O rei de Bela continua sem nome pessoal."
     },
     {
       "id": "N11",
@@ -278,7 +278,7 @@
     {
       "id": "N13",
       "linhas": "32-34",
-      "texto": "Caiu em poços [?], עגיאין: Jastrow II p. 1041-1042 / PDF 358-359 foi aberto na família עגל/עגא e palavras vizinhas, com vaso/arredondamento e prisão em outro verbete, sem comprovar poços nesta forma exata. O apoio lê poços; a proposta contextual continua duvidosa, não uma definição demonstrada. Não se afirmou que o rei morreu. Filho de seu irmão em 34 continua de Avram em XXII,1, sem fundir ou antecipar as linhas."
+      "texto": "עגיאין mantém poços [?]. As imagens II p.1041-1042/PDF358-359 foram reabertas em 09/12/2026; não documentam a palavra exata como poços. A busca da forma e das bases עגא/עגי/עוג encontrou em II p.1047/PDF364 עוגא, cavidade, e עוגיא, cavidade em torno de árvore. A comparação lexical é melhor que apenas uma página vizinha, mas não comprova a flexão nem um poço de água ou material de revestimento. O original foi reaberto, sem mudar letras. Não se converteu caiu em morreu, nem se completou a parte entre colchetes. A ligação de Lot ao irmão de Avram continua na coluna seguinte."
     },
     {
       "id": "N14",
@@ -293,5 +293,10 @@
     46
   ],
   "limite_independencia": "Exposição incidental prévia ao início de XXI,1-3 no rodapé inglês de PDF 68; esses registros não são declarados rascunho independente.",
-  "data_conferencia": "07/12/2026"
+  "data_conferencia": "07/12/2026",
+  "revisao_2026_12_09": {
+    "lote": "XXI-XXII",
+    "estado": "rascunho revisto; aprovação filológica pendente",
+    "relatorio": "revisao/lote-XXI-XXII/RELATORIO.md"
+  }
 }

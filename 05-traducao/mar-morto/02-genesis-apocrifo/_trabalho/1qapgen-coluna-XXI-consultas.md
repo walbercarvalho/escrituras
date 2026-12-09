@@ -41,3 +41,9 @@ Tributo por doze anos, rebelião no treze e campanha no catorze foram mantidos. 
 ## N13, 32-34
 
 Caiu em poços [?], עגיאין: Jastrow II p. 1041-1042 / PDF 358-359 foi aberto na família עגל/עגא e palavras vizinhas, com vaso/arredondamento e prisão em outro verbete, sem comprovar poços nesta forma exata. O apoio lê poços; a proposta contextual continua duvidosa, não uma definição demonstrada. Não se afirmou que o rei morreu. Filho de seu irmão em 34 continua de Avram em XXII,1, sem fundir ou antecipar as linhas.
+
+## Revisão de 09/12/2026, lote XXI-XXII
+
+Imagens abertas em 09/12/2026: Jastrow I p.67,135,663/PDF83,151,679; II p.967,1035-1036,1041-1042,1047,1486-1487/PDF284,352-353,358-359,364,803-804. Tura II p.1656/PDF973, língua II p.720/PDF37 e esquerda II p.1591/PDF908 foram abertos em lotes anteriores desta revisão.
+
+Notas distinguem consultas atuais, páginas de localização inadequadas e referências anteriores. OCR usado para localizar, sem provar ausência de entrada.

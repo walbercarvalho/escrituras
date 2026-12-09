@@ -1,20 +1,5 @@
 [
   {
-    "id": "1QAPGEN-XXII-4-1",
-    "material": "Gênesis Apócrifo",
-    "testemunho": "1QapGen ar",
-    "coluna": "XXII",
-    "linha": "4",
-    "ocorrencia": 1,
-    "original": "נגדו מלכיא ארחא חלתא רבתא למדיתון ושבין ובזין ומחין וקטלין ואזלין",
-    "proposta_portuguesa": "os reis prosseguiam pelo caminho do grande vale [?], para sua província, e capturavam, saqueavam, golpeavam, matavam e iam",
-    "notas": [
-      "N1"
-    ],
-    "motivo": "O sujeito inicial continua Lot, não Avram morando em Sodom. Rebanho, pastor fugitivo, tio avisado e sobrinho capturado são referentes distintos. Não morto não foi apagado nem transformado em fala sobre a morte de outro rei. חלתא רבתא, grande vale [?], substitui a hipótese de topônimo Chalta: Jastrow I p. 457 / PDF 473, חילתא/חלתא e formas de vale/cavidade, sustenta a leitura nominal; a falta de yod e o itinerário ainda merecem revisão. Grande foi preservado.",
-    "estado": "revisão futura em outro projeto; não validado"
-  },
-  {
     "id": "1QAPGEN-XXII-5-1",
     "material": "Gênesis Apócrifo",
     "testemunho": "1QapGen ar",
@@ -26,8 +11,9 @@
     "notas": [
       "N2"
     ],
-    "motivo": "Darmesheq (דרמשק, drmšq) preserva o resh da forma registrada; não foi normalizado para דמשק. Dar mesheq no primeiro arquivo era apenas separação gráfica e foi unido. ואתחלם, fortaleceu-se [?]: Jastrow I p. 468 / PDF 484, חלים, são/capaz de recuperar forças; p. 471 / PDF 487 registra também חלם sonhar. O contexto de levantar e escolher homens favorece força, mas a construção permanece marcada. Não foi inventado um sonho ausente. Trezentos e dezoito e os três aliados ficaram separados, sem recalcular o exército.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "Darmesheq conserva דרמשק, sem apagar resh. ואתחלם mantém fortaleceu-se [?]: I p.468/PDF484, חלים, são/capaz de recuperação, e p.471/PDF487, חלם, ficar são e sonhar, imagens reabertas em 09/12/2026. A família de força/saúde é sustentada, mas a forma reflexiva completa não foi tratada como confirmada só pelo adjetivo. A imagem original foi relida; a alternativa de sonho não virou narrativa inventada. Trezentos e dezoito e os três aliados continuam separados.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XXII-10-1",
@@ -37,29 +23,14 @@
     "linha": "10",
     "ocorrencia": 1,
     "original": "עד דבקו לחלבון די שימא על שמאל דרמשק ואצל מנהון כול די שבוא",
-    "proposta_portuguesa": "até que alcançaram Chelbon (Helbom) [?], que [está] situada à esquerda [?] de Darmesheq. E resgatou deles tudo o que haviam tomado cativo",
+    "proposta_portuguesa": "até que alcançaram Chelbon (Helbom) [?], que [está] situada à esquerda de Darmesheq. E resgatou deles tudo o que haviam tomado cativo",
     "notas": [
       "N3",
       "N4"
     ],
-    "motivo": "Dan (דן), Dã, e Chelbon (חלבון), Helbom [?], são as formas do testemunho; não se substituiu Chelbon pela Hobah de outro Gênesis. Jastrow I p. 464 / PDF 480 foi aberto: חלבון está na família clara de ovo, sem entrada geográfica exata confirmada. Essa homografia não prova o sentido do lugar. À esquerda [?] admite norte como no apoio; Jastrow II p. 1591 / PDF 908. Quatro lados traduz רוחותיהון, quadrantes, não quatro espíritos; o contexto muda o sentido da família רוח. Noite é repetida em 8-9. Matar, derrotar, perseguir, fugir, resgatar e devolver não foram condensados em uma vitória genérica. שביתא em 12 é coletivo de pessoas capturadas, por isso os cativos, em lugar do abstrato cativeiro do primeiro rascunho. O mesmo campo pode indicar situação de cativeiro em 2. A repetição cativos levados cativos conserva o cognato. נכסוהי é bens, mais amplo que rebanhos do apoio.",
-    "estado": "revisão futura em outro projeto; não validado"
-  },
-  {
-    "id": "1QAPGEN-XXII-10-2",
-    "material": "Gênesis Apócrifo",
-    "testemunho": "1QapGen ar",
-    "coluna": "XXII",
-    "linha": "10",
-    "ocorrencia": 2,
-    "original": "עד דבקו לחלבון די שימא על שמאל דרמשק ואצל מנהון כול די שבוא",
-    "proposta_portuguesa": "até que alcançaram Chelbon (Helbom) [?], que [está] situada à esquerda [?] de Darmesheq. E resgatou deles tudo o que haviam tomado cativo",
-    "notas": [
-      "N3",
-      "N4"
-    ],
-    "motivo": "Dan (דן), Dã, e Chelbon (חלבון), Helbom [?], são as formas do testemunho; não se substituiu Chelbon pela Hobah de outro Gênesis. Jastrow I p. 464 / PDF 480 foi aberto: חלבון está na família clara de ovo, sem entrada geográfica exata confirmada. Essa homografia não prova o sentido do lugar. À esquerda [?] admite norte como no apoio; Jastrow II p. 1591 / PDF 908. Quatro lados traduz רוחותיהון, quadrantes, não quatro espíritos; o contexto muda o sentido da família רוח. Noite é repetida em 8-9. Matar, derrotar, perseguir, fugir, resgatar e devolver não foram condensados em uma vitória genérica. שביתא em 12 é coletivo de pessoas capturadas, por isso os cativos, em lugar do abstrato cativeiro do primeiro rascunho. O mesmo campo pode indicar situação de cativeiro em 2. A repetição cativos levados cativos conserva o cognato. נכסוהי é bens, mais amplo que rebanhos do apoio.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "Dan e Chelbon continuam as formas do testemunho; Chelbon (Helbom) [?] não foi trocado por Hobah. Jastrow I p.464/PDF480, imagem aberta em 09/12/2026, contém חלבון na família de clara de ovo, não demonstra a identidade geográfica; não se usa essa homografia como etimologia do lugar. À esquerda não tem [?] lexical: II p.1591/PDF908, já aberto nesta revisão, documenta שמאל. Norte fica em nota como orientação contextual, sem substituir o literal. Quatro lados em 8 traduz רוחיהון, grafia recebida sem o tav que a análise antiga inseria; II p.1458/PDF775 registra também direção/lado, sem quatro espíritos novos.\n\nNoite repete-se em 8-9. Matar, derrotar, perseguir, fugir, resgatar e devolver continuam distintos. שביתא é coletivo; a opção portuguesa os cativos exige todos na linha 11, que antes dizia todo os cativos. A mesma correção foi feita na passagem 24-25. A repetição cativos levados cativos permanece. Bens não foi reduzido a rebanhos em toda ocorrência.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XXII-21-1",
@@ -73,8 +44,9 @@
     "notas": [
       "N8"
     ],
-    "motivo": "Ergo minha mão [?] conserva o gesto da fórmula de juramento; ידי pode admitir plural, como XX,22.29. A fonte tem duas condicionais com אן, literalmente se desde um fio...se eu tomar..., com a consequência imprecatória omitida. No texto, [Não tomarei] e [nem] tornam explícita a recusa do juramento em português; são suplementos, não letras restauradas. Retirou-se [...] do primeiro rascunho em 22: elipse da fórmula não é lacuna material. Jastrow II p. 1123 / PDF 440, ערקא, correia, sustenta a peça do calçado. Não se importou YHWH do paralelo hebraico. A mem elevada completa דלמא, para que não, em 22.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "ידי conserva minha mão [?], com mãos como alternativa de número: I p.563-564/PDF579-580, aberto no lote XIX-XX deste dia. A palavra e o gesto estão identificados, mas o testemunho sem vogais não fecha o número. As duas construções com אן são condicionais da fórmula de juramento; [Não tomarei] e [nem] explicitam a recusa elíptica, sem criar lacuna material. A consulta anterior II p.1123/PDF440, correia, não foi repetida. Nenhum YHWH foi importado. A mem de דלמא já estava incorporada, sem nova retificação.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XXII-29-1",
@@ -84,12 +56,13 @@
     "linha": "29",
     "ocorrencia": 1,
     "original": "מן די תבת מן מצרין וכען בקר ומני כול די איתי לך וחזי כמן כפלין שגיו מן",
-    "proposta_portuguesa": "desde que voltaste de Mitsrayin. E agora examina e conta tudo o que tens, e vê quantas vezes se multiplicou [?] desde",
+    "proposta_portuguesa": "desde que voltaste de Mitsrayin. E agora examina e conta tudo o que tens, e vê quantas vezes cresceram [?] em comparação com",
     "notas": [
       "N11"
     ],
-    "motivo": "כמן כפלין שגיו, quantas vezes se multiplicou [?], conserva a ideia de múltiplos, mas a construção admite leitura como crescimento ao dobro, opção do apoio; não é medição contábil estabelecida pelo tradutor. מגן, escudo/proteger, não autoriza fundir o termo seguinte אספרך. A hipótese inicial te recompensarei foi rejeitada: a forma parece nome de arma defensiva com sufixo, teu broquel [?]. Jastrow I p. 95-97 / PDF 111-113 foi aberto: nomes de equipamentos/espada e outras palavras אספ..., sem verbete exato que confirme broquel. Jastrow II p. 1017-1018 / PDF 334-335, ספר contar/escrever/cortar, não prova a interpretação recompensa; essa busca foi negativa para o contexto. לתקיף ברא מנך, contra o mais forte do que tu [?], e [sou] para ti completam a proposta de proteção, sem falsear uma confirmação lexical.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "כמן כפלין שגיו passa a quantas vezes cresceram [?]: שגיו é plural ativo, mesma família do crescerão de 32, não singular reflexivo demonstrado. מן compara com os bens que saíram de Charan: em comparação com, não um ponto de partida cronológico desde tudo. I p.659-660/PDF675-676, כפל dobrar/dobro, imagens abertas, sustenta múltiplos/dobros sem calcular uma taxa; a família quantitativa סגי foi aberta no lote X-XIV, II p.954-955/PDF271-272. מגן admite escudo/proteger: II p.729/PDF46, aberto neste lote. אספרך mantém teu broquel [?], sem entrada exata confirmada: I p.95-97/PDF111-113 reaberto, bases אספר/ספר procuradas, sem escolher espada só por palavra parecida ou retomar recompensa do paralelo conhecido. לתקיף ברא מנך mantém contra o mais forte do que tu [?]; II p.1690/PDF1007 documenta תקיף forte, e I p.188/PDF204, aberto no lote X-XIV, בר fora/exceto, sem provar o nexo inteiro. Reaberto o original, sem troca de letras.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XXII-31-1",
@@ -103,8 +76,9 @@
     "notas": [
       "N11"
     ],
-    "motivo": "כמן כפלין שגיו, quantas vezes se multiplicou [?], conserva a ideia de múltiplos, mas a construção admite leitura como crescimento ao dobro, opção do apoio; não é medição contábil estabelecida pelo tradutor. מגן, escudo/proteger, não autoriza fundir o termo seguinte אספרך. A hipótese inicial te recompensarei foi rejeitada: a forma parece nome de arma defensiva com sufixo, teu broquel [?]. Jastrow I p. 95-97 / PDF 111-113 foi aberto: nomes de equipamentos/espada e outras palavras אספ..., sem verbete exato que confirme broquel. Jastrow II p. 1017-1018 / PDF 334-335, ספר contar/escrever/cortar, não prova a interpretação recompensa; essa busca foi negativa para o contexto. לתקיף ברא מנך, contra o mais forte do que tu [?], e [sou] para ti completam a proposta de proteção, sem falsear uma confirmação lexical.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "כמן כפלין שגיו passa a quantas vezes cresceram [?]: שגיו é plural ativo, mesma família do crescerão de 32, não singular reflexivo demonstrado. מן compara com os bens que saíram de Charan: em comparação com, não um ponto de partida cronológico desde tudo. I p.659-660/PDF675-676, כפל dobrar/dobro, imagens abertas, sustenta múltiplos/dobros sem calcular uma taxa; a família quantitativa סגי foi aberta no lote X-XIV, II p.954-955/PDF271-272. מגן admite escudo/proteger: II p.729/PDF46, aberto neste lote. אספרך mantém teu broquel [?], sem entrada exata confirmada: I p.95-97/PDF111-113 reaberto, bases אספר/ספר procuradas, sem escolher espada só por palavra parecida ou retomar recompensa do paralelo conhecido. לתקיף ברא מנך mantém contra o mais forte do que tu [?]; II p.1690/PDF1007 documenta תקיף forte, e I p.188/PDF204, aberto no lote X-XIV, בר fora/exceto, sem provar o nexo inteiro. Reaberto o original, sem troca de letras.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XXII-31-2",
@@ -118,22 +92,8 @@
     "notas": [
       "N11"
     ],
-    "motivo": "כמן כפלין שגיו, quantas vezes se multiplicou [?], conserva a ideia de múltiplos, mas a construção admite leitura como crescimento ao dobro, opção do apoio; não é medição contábil estabelecida pelo tradutor. מגן, escudo/proteger, não autoriza fundir o termo seguinte אספרך. A hipótese inicial te recompensarei foi rejeitada: a forma parece nome de arma defensiva com sufixo, teu broquel [?]. Jastrow I p. 95-97 / PDF 111-113 foi aberto: nomes de equipamentos/espada e outras palavras אספ..., sem verbete exato que confirme broquel. Jastrow II p. 1017-1018 / PDF 334-335, ספר contar/escrever/cortar, não prova a interpretação recompensa; essa busca foi negativa para o contexto. לתקיף ברא מנך, contra o mais forte do que tu [?], e [sou] para ti completam a proposta de proteção, sem falsear uma confirmação lexical.",
-    "estado": "revisão futura em outro projeto; não validado"
-  },
-  {
-    "id": "1QAPGEN-XXII-33-1",
-    "material": "Gênesis Apócrifo",
-    "testemunho": "1QapGen ar",
-    "coluna": "XXII",
-    "linha": "33",
-    "ocorrencia": 1,
-    "original": "כול אלן ואנה כדי אמות ערטלי אהך די לא בנין וחד מן בני ביתי ירתנני",
-    "proposta_portuguesa": "todos estes? E eu, quando morrer, irei nu [?], pois [não tenho] filhos; e um dos filhos de minha casa me herdará.",
-    "notas": [
-      "N12"
-    ],
-    "motivo": "Mari Elaha segue os títulos de XX. ערטלי, nu [?], conserva a imagem ao lado da ausência de filhos; Jastrow II p. 1116 / PDF 433, ערטל e ערטילא, desnudez. Sem filhos é explícito na oração seguinte, mas o alcance de ir nu pode incluir morrer sem bens, não só falta de descendentes. Eliezer (אליעזר), Eliézer: Jastrow I p. 70 / PDF 86 tem nome próprio do servo de Abraham; o dicionário não permite completar o patronímico perdido em 34. בר [...] לד conserva letras sem leitura portuguesa segura, não foi reconstruído Damasco.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "כמן כפלין שגיו passa a quantas vezes cresceram [?]: שגיו é plural ativo, mesma família do crescerão de 32, não singular reflexivo demonstrado. מן compara com os bens que saíram de Charan: em comparação com, não um ponto de partida cronológico desde tudo. I p.659-660/PDF675-676, כפל dobrar/dobro, imagens abertas, sustenta múltiplos/dobros sem calcular uma taxa; a família quantitativa סגי foi aberta no lote X-XIV, II p.954-955/PDF271-272. מגן admite escudo/proteger: II p.729/PDF46, aberto neste lote. אספרך mantém teu broquel [?], sem entrada exata confirmada: I p.95-97/PDF111-113 reaberto, bases אספר/ספר procuradas, sem escolher espada só por palavra parecida ou retomar recompensa do paralelo conhecido. לתקיף ברא מנך mantém contra o mais forte do que tu [?]; II p.1690/PDF1007 documenta תקיף forte, e I p.188/PDF204, aberto no lote X-XIV, בר fora/exceto, sem provar o nexo inteiro. Reaberto o original, sem troca de letras.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   }
 ]

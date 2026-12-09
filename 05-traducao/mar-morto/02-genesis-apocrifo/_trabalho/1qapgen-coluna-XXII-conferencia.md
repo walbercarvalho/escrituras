@@ -273,3 +273,7 @@ Relido; notas pertinentes: N12.
 Eliezer (Eliézer), filho de [...] [...] [me] herdará. E disse-lhe: Este não te herdará, mas quem sair [...]
 
 Relido; notas pertinentes: N12, N13.
+
+## Revisão de 09/12/2026, lote XXI-XXII
+
+Releitura integral, propostas e segunda conferência em [lote-XXI-XXII](revisao/lote-XXI-XXII/RELATORIO.md). As imagens e limites constam das notas. Não se alega colação com outro testemunho. 34 registros; 6 marcas abertas. Segunda passagem pelo original depois do registro das propostas. Apoio inglês PDF68,70,72,74, apenas XXI-XXII, depois da releitura aramaica. Exposição prévia a XXI,1-3 declarada; não se alega cegamento.

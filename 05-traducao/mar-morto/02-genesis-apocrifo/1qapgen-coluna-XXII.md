@@ -4,7 +4,7 @@
 - Texto-base: transcrição aramaica da Study Edition, segunda edição, 1999, p. 46, 48; PDF 71, 73.
 - Fonte: 01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf.
 - Data: 07/12/2026.
-- Estado: rascunho conferido; revisão futura e aprovação de Walber pendentes.
+- Estado: rascunho revisto no lote XXI-XXII, 09/12/2026; dúvidas e aprovação filológica pendentes.
 - Unidade: 34 registros da coluna XXII. Intervalos de lacuna e espaços não equivalem a linhas de conteúdo recuperado.
 - Convenções: original acima do português; [...] lacuna; [palavras] restauração editorial ou suplemento português, distinguido nas notas; [?] dúvida. vacat é espaço. Letras elevadas da edição são incorporadas à palavra correspondente, com explicação nas notas.
 - Análise anterior à tradução: [_trabalho/1qapgen-coluna-XXII-analise.md](_trabalho/1qapgen-coluna-XXII-analise.md). Consultas, rascunho independente e conferência na mesma pasta.
@@ -33,7 +33,7 @@ morando em Chevron. E informou-lhe que Lot, filho de seu irmão, fora capturado,
 
 נגדו מלכיא ארחא חלתא רבתא למדיתון ושבין ובזין ומחין וקטלין ואזלין
 
-os reis prosseguiam pelo caminho do grande vale [?], para sua província, e capturavam, saqueavam, golpeavam, matavam e iam
+os reis prosseguiram pelo caminho do grande vale, para sua província, e capturavam e saqueavam e golpeavam e matavam e iam
 
 **XXII,5**
 
@@ -69,13 +69,13 @@ entre eles de noite, e derrotou-os, e perseguia-os, e todos fugiam de diante del
 
 עד דבקו לחלבון די שימא על שמאל דרמשק ואצל מנהון כול די שבוא
 
-até que alcançaram Chelbon (Helbom) [?], que [está] situada à esquerda [?] de Darmesheq. E resgatou deles tudo o que haviam tomado cativo
+até que alcançaram Chelbon (Helbom) [?], que [está] situada à esquerda de Darmesheq. E resgatou deles tudo o que haviam tomado cativo
 
 **XXII,11**
 
 וכול די בזו וכול טבתהון ואף ללוט בר אחוהי פצא וכול נכסוהי וכול
 
-e tudo o que haviam saqueado e todos os seus bens; e também libertou Lot, filho de seu irmão, e todos os seus bens, e todo
+e tudo o que haviam saqueado e todos os seus bens; e também libertou Lot, filho de seu irmão, e todos os seus bens, e todos
 
 **XXII,12**
 
@@ -153,7 +153,7 @@ Avram; exceto o que já comeram os jovens que [estão] comigo, e exceto a parte 
 
 אזלו עמי אנון שליטין בחולקהון למנתן לך ואתיב אברם כול נכסיא וכול
 
-foram comigo. Eles têm poder sobre sua parte, para dar a ti. E Avram devolveu todos os bens e todo
+foram comigo. Eles têm poder sobre sua parte, para dar a ti. E Avram devolveu todos os bens e todos
 
 **XXII,25**
 
@@ -177,13 +177,13 @@ Depois destas palavras Elaha (אלהא, Deus) apareceu a Avram em visão, e diss
 
 שלמא מן יום די נפקתה מן חרן תרתין עבדתה תנה ושבע במצרין וחדא
 
-completados desde o dia em que saíste de Charan (Harã): dois fizeste aqui, sete em Mitsrayin, e um
+completados desde o dia em que saíste de Charan (Harã): dois fizeste aqui e sete em Mitsrayin, e um
 
 **XXII,29**
 
 מן די תבת מן מצרין וכען בקר ומני כול די איתי לך וחזי כמן כפלין שגיו מן
 
-desde que voltaste de Mitsrayin. E agora examina e conta tudo o que tens, e vê quantas vezes se multiplicou [?] desde
+desde que voltaste de Mitsrayin. E agora examina e conta tudo o que tens, e vê quantas vezes cresceram [?] em comparação com
 
 **XXII,30**
 
@@ -207,72 +207,72 @@ crescerão muitíssimo. E Avram disse: Mari (מרי, meu Senhor), Elaha, muita r
 
 כול אלן ואנה כדי אמות ערטלי אהך די לא בנין וחד מן בני ביתי ירתנני
 
-todos estes? E eu, quando morrer, irei nu [?], pois [não tenho] filhos; e um dos filhos de minha casa me herdará.
+todos estes? E eu, quando morrer, irei nu, pois não [tenho] filhos; e um dos filhos de minha casa me herdará.
 
 **XXII,34**
 
 אליעזר בר[…]לד [י]רתני ואמר לה לא ירתנך דן להן די יפוק
 
-Eliezer (Eliézer), filho de [...] [...] [me] herdará. E disse-lhe: Este não te herdará, mas quem sair [...]
+Eliezer (Eliézer), filho de [...] [...] [me herdará]. E disse-lhe: Este não te herdará, mas quem sair [...]
 
 ## Notas da coluna
 
-### N1: XXII,1-4
+### N1: 1-4
 
-O sujeito inicial continua Lot, não Avram morando em Sodom. Rebanho, pastor fugitivo, tio avisado e sobrinho capturado são referentes distintos. Não morto não foi apagado nem transformado em fala sobre a morte de outro rei. חלתא רבתא, grande vale [?], substitui a hipótese de topônimo Chalta: Jastrow I p. 457 / PDF 473, חילתא/חלתא e formas de vale/cavidade, sustenta a leitura nominal; a falta de yod e o itinerário ainda merecem revisão. Grande foi preservado.
+O começo continua Lot, não Avram morando em Sodom. Pastor fugitivo e Avram avisado são referentes distintos. נגדו em 4 é perfeito plural: prosseguiram; a família de conduzir/passar em II p.871-872/PDF188-189 foi aberta nesta revisão, sem confundir com açoites. O contexto de XIX mantém sua nuance de viagem marcada, não uma raiz diferente inventada. חלתא רבתא é grande vale: I p.457/PDF473, imagem aberta em 09/12/2026, traz חילתא/חלתא, vale/cavidade, incluindo forma sem yod. Retirado [?] lexical; a consulta não reconstrói itinerário. Os cinco particípios seguintes mantêm cinco ações e os respectivos e.
 
-### N2: XXII,5-7
+### N2: 5-7
 
-Darmesheq (דרמשק, drmšq) preserva o resh da forma registrada; não foi normalizado para דמשק. Dar mesheq no primeiro arquivo era apenas separação gráfica e foi unido. ואתחלם, fortaleceu-se [?]: Jastrow I p. 468 / PDF 484, חלים, são/capaz de recuperar forças; p. 471 / PDF 487 registra também חלם sonhar. O contexto de levantar e escolher homens favorece força, mas a construção permanece marcada. Não foi inventado um sonho ausente. Trezentos e dezoito e os três aliados ficaram separados, sem recalcular o exército.
+Darmesheq conserva דרמשק, sem apagar resh. ואתחלם mantém fortaleceu-se [?]: I p.468/PDF484, חלים, são/capaz de recuperação, e p.471/PDF487, חלם, ficar são e sonhar, imagens reabertas em 09/12/2026. A família de força/saúde é sustentada, mas a forma reflexiva completa não foi tratada como confirmada só pelo adjetivo. A imagem original foi relida; a alternativa de sonho não virou narrativa inventada. Trezentos e dezoito e os três aliados continuam separados.
 
-### N3: XXII,7-10
+### N3: 7-10
 
-Dan (דן), Dã, e Chelbon (חלבון), Helbom [?], são as formas do testemunho; não se substituiu Chelbon pela Hobah de outro Gênesis. Jastrow I p. 464 / PDF 480 foi aberto: חלבון está na família clara de ovo, sem entrada geográfica exata confirmada. Essa homografia não prova o sentido do lugar. À esquerda [?] admite norte como no apoio; Jastrow II p. 1591 / PDF 908. Quatro lados traduz רוחותיהון, quadrantes, não quatro espíritos; o contexto muda o sentido da família רוח.
+Dan e Chelbon continuam as formas do testemunho; Chelbon (Helbom) [?] não foi trocado por Hobah. Jastrow I p.464/PDF480, imagem aberta em 09/12/2026, contém חלבון na família de clara de ovo, não demonstra a identidade geográfica; não se usa essa homografia como etimologia do lugar. À esquerda não tem [?] lexical: II p.1591/PDF908, já aberto nesta revisão, documenta שמאל. Norte fica em nota como orientação contextual, sem substituir o literal. Quatro lados em 8 traduz רוחיהון, grafia recebida sem o tav que a análise antiga inseria; II p.1458/PDF775 registra também direção/lado, sem quatro espíritos novos.
 
-### N4: XXII,8-12
+### N4: 8-12
 
-Noite é repetida em 8-9. Matar, derrotar, perseguir, fugir, resgatar e devolver não foram condensados em uma vitória genérica. שביתא em 12 é coletivo de pessoas capturadas, por isso os cativos, em lugar do abstrato cativeiro do primeiro rascunho. O mesmo campo pode indicar situação de cativeiro em 2. A repetição cativos levados cativos conserva o cognato. נכסוהי é bens, mais amplo que rebanhos do apoio.
+Noite repete-se em 8-9. Matar, derrotar, perseguir, fugir, resgatar e devolver continuam distintos. שביתא é coletivo; a opção portuguesa os cativos exige todos na linha 11, que antes dizia todo os cativos. A mesma correção foi feita na passagem 24-25. A repetição cativos levados cativos permanece. Bens não foi reduzido a rebanhos em toda ocorrência.
 
-### N5: XXII,13-15
+### N5: 13-15
 
 Shalem (שלם), Salém, é identificada pela própria fonte como Yerushalem (ירושלם), Jerusalém; a explicação não é acréscimo do tradutor. Shaveh (שוא), vale do Rei, e Beit Karma (בית כרמא) permanecem distintos na enumeração, sem impor geografia moderna. Malkitsedeq (מלכיצדק) é rei de Shalem e sacerdote de El Elyon; não recebeu títulos de outros livros. As entradas próprias exatas desses topônimos e do nome pessoal não foram confirmadas nas consultas do Jastrow; sem etimologia fixada.
 
-### N6: XXII,15-17
+### N6: 15-17
 
-Sacerdote traduz כהן como função humana, sem confundi-la com título divino. Jastrow I p. 621 / PDF 637 contém כומר, sacerdote, palavra relacionada funcionalmente mas não verbete de כהן: consulta negativa para a forma exata, não equivalência etimológica. El Elyon, Mareh e shamayin seguem o glossário. Entregou teus inimigos em tua mão conserva a imagem. ויהב לה, deu-lhe, não explicita o sujeito; o apoio acrescenta Avram entre parênteses. Não se acrescentou silenciosamente Avram nem Malkitsedeq ao português. A nun elevada em PDF 73 completa נכסיא, bens, em 17.
+כהן conserva sacerdote, função humana, sem nova decisão de nome preservado. A consulta anterior I p.621/PDF637 era כומר e não demonstrava o verbete exato. Agora foi aberto I p.615/PDF631, כהן e כהנא, sacerdote: a referência correta está identificada, sem equiparar raízes pela função. Títulos El Elyon, Mareh e shamayin mantêm o glossário. Deu-lhe em 17 não nomeia o sujeito; não se acrescenta Avram ou Malkitsedeq. A nun elevada de נכסיא já estava integrada.
 
-### N7: XXII,18-20
+### N7: 18-20
 
 Meu senhor dirigido a Avram é tratamento humano, em português; Mari da oração de 32 é preservado. נפשא em 19 designa pessoas no pedido dos cativos, não almas desencarnadas; o coletivo não foi convertido em um único indivíduo. A yod elevada completa איתי, que tenho/que me pertencem, não נפשא. Todos os bens deixados para Avram em 20 respondem ao pedido, não a uma doação já aceita por ele.
 
-### N8: XXII,20-23
+### N8: 20-23
 
-Ergo minha mão [?] conserva o gesto da fórmula de juramento; ידי pode admitir plural, como XX,22.29. A fonte tem duas condicionais com אן, literalmente se desde um fio...se eu tomar..., com a consequência imprecatória omitida. No texto, [Não tomarei] e [nem] tornam explícita a recusa do juramento em português; são suplementos, não letras restauradas. Retirou-se [...] do primeiro rascunho em 22: elipse da fórmula não é lacuna material. Jastrow II p. 1123 / PDF 440, ערקא, correia, sustenta a peça do calçado. Não se importou YHWH do paralelo hebraico. A mem elevada completa דלמא, para que não, em 22.
+ידי conserva minha mão [?], com mãos como alternativa de número: I p.563-564/PDF579-580, aberto no lote XIX-XX deste dia. A palavra e o gesto estão identificados, mas o testemunho sem vogais não fecha o número. As duas construções com אן são condicionais da fórmula de juramento; [Não tomarei] e [nem] explicitam a recusa elíptica, sem criar lacuna material. A consulta anterior II p.1123/PDF440, correia, não foi repetida. Nenhum YHWH foi importado. A mem de דלמא já estava incorporada, sem nova retificação.
 
-### N9: XXII,23-26
+### N9: 23-26
 
 As exceções da comida consumida pelos jovens e da parte dos três homens foram mantidas; eles têm controle de sua parte para dar, não se afirmou que Avram recusou também o que lhes cabia. שליטין é poder de pessoas humanas, traduzido; não título divino Shallit. Devolveu os bens, deu ao rei, deixou e enviou os cativos conserva a sequência e a libertação, sem propriedade privada acrescentada.
 
-### N10: XXII,27-28
+### N10: 27-28
 
 אתחזי{ו}: a waw cancelada da edição não produz apareceram nem outro sujeito; o original conserva o sinal, o português não a traduz. Dez anos completos, distribuídos em dois aqui, sete em Mitsrayin e um depois da volta, seguem este texto e não foram ajustados a cronologia de outro testemunho. Charan (חרן), Harã, forma convencional sem etimologia demonstrada.
 
-### N11: XXII,29-31
+### N11: 29-31
 
-כמן כפלין שגיו, quantas vezes se multiplicou [?], conserva a ideia de múltiplos, mas a construção admite leitura como crescimento ao dobro, opção do apoio; não é medição contábil estabelecida pelo tradutor. מגן, escudo/proteger, não autoriza fundir o termo seguinte אספרך. A hipótese inicial te recompensarei foi rejeitada: a forma parece nome de arma defensiva com sufixo, teu broquel [?]. Jastrow I p. 95-97 / PDF 111-113 foi aberto: nomes de equipamentos/espada e outras palavras אספ..., sem verbete exato que confirme broquel. Jastrow II p. 1017-1018 / PDF 334-335, ספר contar/escrever/cortar, não prova a interpretação recompensa; essa busca foi negativa para o contexto. לתקיף ברא מנך, contra o mais forte do que tu [?], e [sou] para ti completam a proposta de proteção, sem falsear uma confirmação lexical.
+כמן כפלין שגיו passa a quantas vezes cresceram [?]: שגיו é plural ativo, mesma família do crescerão de 32, não singular reflexivo demonstrado. מן compara com os bens que saíram de Charan: em comparação com, não um ponto de partida cronológico desde tudo. I p.659-660/PDF675-676, כפל dobrar/dobro, imagens abertas, sustenta múltiplos/dobros sem calcular uma taxa; a família quantitativa סגי foi aberta no lote X-XIV, II p.954-955/PDF271-272. מגן admite escudo/proteger: II p.729/PDF46, aberto neste lote. אספרך mantém teu broquel [?], sem entrada exata confirmada: I p.95-97/PDF111-113 reaberto, bases אספר/ספר procuradas, sem escolher espada só por palavra parecida ou retomar recompensa do paralelo conhecido. לתקיף ברא מנך mantém contra o mais forte do que tu [?]; II p.1690/PDF1007 documenta תקיף forte, e I p.188/PDF204, aberto no lote X-XIV, בר fora/exceto, sem provar o nexo inteiro. Reaberto o original, sem troca de letras.
 
-### N12: XXII,32-34
+### N12: 32-34
 
-Mari Elaha segue os títulos de XX. ערטלי, nu [?], conserva a imagem ao lado da ausência de filhos; Jastrow II p. 1116 / PDF 433, ערטל e ערטילא, desnudez. Sem filhos é explícito na oração seguinte, mas o alcance de ir nu pode incluir morrer sem bens, não só falta de descendentes. Eliezer (אליעזר), Eliézer: Jastrow I p. 70 / PDF 86 tem nome próprio do servo de Abraham; o dicionário não permite completar o patronímico perdido em 34. בר [...] לד conserva letras sem leitura portuguesa segura, não foi reconstruído Damasco.
+ערטלי conserva nu sem [?] lexical: II p.1116/PDF433, ערטל e formas de nudez, imagem aberta em 09/12/2026. A palavra portuguesa mantém a imagem e a ambiguidade entre nudez e despojamento; não se decide silenciosamente que significa apenas sem filhos ou sem bens. A falta de filhos está explícita na oração seguinte. לא é palavra conservada: pois não [tenho] filhos; somente o verbo possessivo é suprido. Mari Elaha e Eliezer mantêm formas anteriores, sem nova etimologia ou patronímico. Em [י]רתני de 34, a restauração atinge o prefixo verbal: [me herdará], não apenas [me] herdará. בר[...]לד não foi completado como Damasco.
 
-### N13: XXII,34
+### N13: 34
 
 A última fala para em quem sair. [...] no português assinala a interrupção do trecho disponível, não uma palavra acrescentada de memória; não se completou de tuas entranhas ou herdeiro futuro a partir de Gênesis 15. O final físico do livro não é recuperado nesta transcrição.
 
-### N14: XXII,1-34
+### N14: 1-34
 
 Primeiro português desta coluna salvo antes de abrir seu apoio. Conferência posterior: aramaico p. 46,48 / PDF 71,73; inglês p. 47,49 / PDF 72,74, interrompido antes de CTLevi, outro material. Releitura por linha das formas, lacunas, cancelamento, três inserções elevadas e limite final. Revisão futura das dúvidas e aprovação de Walber pendentes.
 
 ## Termos enviados ao glossário
 
-Ver GLOSSARIO.md para as propostas deste lote, suas páginas e limites. Formas ainda sujeitas à revisão filológica.
+Ver GLOSSARIO.md, revisão de 09/12/2026, lote XXI-XXII. [Relatório](_trabalho/revisao/lote-XXI-XXII/RELATORIO.md). Nomes continuam propostas.
