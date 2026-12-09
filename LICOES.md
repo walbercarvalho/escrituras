@@ -490,7 +490,7 @@ Data: 09/12/2026. Em 44:33 o primeiro português leu ሰብዓ ፡ ወኀምስ�
 
 ### L082: Ler o tema do verbo e a classe do numeral, não só a raiz
 
-Data: 09/12/2026. O primeiro português deu a ተጋአዘ (43:2) o sentido de repreender, que o Leslau dá ao radical simples; a forma tagāʾaza é recíproca, contender. Em 45:12 leu ራብዕተ, ordinal, como quatro, cardinal (አርባዕተ). Antes de traduzir, identificar o tema derivado (ta-, ʾa-, ʾasta-, tā-) e a classe do numeral, e procurar no dicionário o sentido daquela forma. Evidência: J43-N02, J45-N12, les4246/rel-43.md. Limite: o dicionário nem sempre separa os temas; quando não separa, a dúvida fica marcada.
+Data: 09/12/2026. O primeiro português deu a ተጋአዘ (43:2) o sentido de repreender, que o Leslau dá ao radical simples; a forma tagāʾaza é recíproca, contender. Em 45:12 leu ራብዕተ, ordinal, como quatro, cardinal (አርባዕተ). Antes de traduzir, identificar o tema derivado (ta-, ʾa-, ʾasta-, tā-) e a classe do numeral, e procurar no dicionário o sentido daquela forma. Evidência: J43-N02, J45-N12, 05-traducao/jubileus/01-edicao-comparada/_trabalho/leslau-relatorios/les4246-rel-43.md. Limite: o dicionário nem sempre separa os temas; quando não separa, a dúvida fica marcada.
 
 ### L083: Na releitura, contar as palavras pequenas
 
@@ -506,4 +506,4 @@ Data: 09/12/2026. Em 50:4 o texto de trabalho tem ያዐድው, causativo singul
 
 ### L086: Palavra que não se encaixa pode ser empréstimo grego
 
-Data: 09/12/2026. Em 48:2 o primeiro português leu አላቴ como preposição, junto a; o Leslau a registra como o grego ἐλάτη, abeto (p.21/PDF73), com grafia ligeiramente diferente. No mesmo lote, ፒሳ (pez), አስፋሊጦ (asfalto) e ጳስካ (Paska) também vêm do grego. Quando uma palavra não tem raiz semítica visível ou não cabe na frase, procurar no Leslau a origem grega antes de forçar um sentido. Evidência: J48-N02, J47-N04, J49-N02, les4750/rel-48.md. Limite: a origem grega explica a forma; o sentido no contexto continua decidido pelo texto, e a identificação fica com [?] quando o verbete diverge na grafia.
+Data: 09/12/2026. Em 48:2 o primeiro português leu አላቴ como preposição, junto a; o Leslau a registra como o grego ἐλάτη, abeto (p.21/PDF73), com grafia ligeiramente diferente. No mesmo lote, ፒሳ (pez), አስፋሊጦ (asfalto) e ጳስካ (Paska) também vêm do grego. Quando uma palavra não tem raiz semítica visível ou não cabe na frase, procurar no Leslau a origem grega antes de forçar um sentido. Evidência: J48-N02, J47-N04, J49-N02, 05-traducao/jubileus/01-edicao-comparada/_trabalho/leslau-relatorios/les4750-rel-48.md. Limite: a origem grega explica a forma; o sentido no contexto continua decidido pelo texto, e a identificação fica com [?] quando o verbete diverge na grafia.

@@ -1,0 +1,42 @@
+# Leslau, Comparative Dictionary of Geʿez (1987): consulta para Jubileus 21 (lista A)
+
+Todas as leituras abaixo foram feitas na imagem recortada da página (pasta `C:/Users/walbe/AppData/Local/Temp/claude/s/075003235430/scratchpad/les1721/`). Página PDF = impressa + 52. Nenhum arquivo do projeto foi alterado.
+
+| Palavra (ge'ez) | Ocorrência | Lema impresso | Página impressa/PDF | Recorte | Glosas lidas na imagem | Observação para o contexto |
+|---|---|---|---|---|---|---|
+| ረሳእኩ | 21:1 | raśʾa (yərśāʾ) ረሥአ, (KG) raśʿa, (T) rasʾa ረሰአ | 475 / 527 | c21_rasa.png | 'become aged, grow old (occasionally of things)'; rəśʾ 'old age, age' | Confirma "envelhecer". Leslau põe o lema com ś; a grafia com ሰ aparece como variante (T). |
+| ጸገብኩ | 21:1 | ṣagba (yəṣgab, yəṣgəb) ጸገበ | 549 / 601 | c21_sagba.png | 'be satiated, be satisfied, be saturated, be filled, feel nauseated from overeating' | Confirma "saciar-se". |
+| ሕልያን | 21:4, 21:19-20 | ḥəlyān ሕልያን (sob a raiz ḥly) | 231 / 283 | c21_helyan.png, c21_helyan2.png | ḥəlyān 'bribe, gratuity, gift, reward'; verbo ʾaḥlaya 'bribe, give a bribe, corrupt with a bribe'; taḥallaya 'be bribed, accept bribes' | Confirma "suborno". Leslau dá também 'gratuity, gift, reward'; o contexto (juízo, aceitar ḥəlyān) sustenta "suborno". |
+| ይሜንኑ | 21:4 | mannana መነነ | 350 / 402 | c21_mannana.png | 'despise, disdain, reject, repudiate, renounce, repel, cast aside, hold in contempt, belittle' | Confirma "desprezar"; "rejeitar" é igualmente da primeira linha do verbete. |
+| አርዌ | 21:6 | ʾarwe (pl. ʾarāwit, ʾarawit) አርዌ | 40 / 92 | c21_arwe.png | 'animal, wild animal, beast, wild beast, reptile' | Confirma "fera, animal selvagem". |
+| እንስሳ | 21:6 | ʾənsəsā እንስሳ | 31 / 83 | c21_ansasa.png | 'cattle, livestock, animals, beast' | Confirma "animal doméstico / gado"; oposto a ʾarwe no mesmo versículo. |
+| ይሰርር | 21:6 | sarara (yəsrər, yəsrar) ሰረረ, (L.T.Y) śarara ሠረረ | 514 / 566 | c21_sarara.png | 'fly, fly forth, flee, leap up in the air, leap upon, rush upon, spring forth...'; sarāri também 'winged creature'; sərur 'flying' | Confirma "voar" (o-que-voa = ave). |
+| ኀረድከ ፡ ኅርድ / ኅርድዎ | 21:7 | ḥarada (yəḥrəd) ሐረደ, (L) ḫarada ኀረደ | 241 / 293 | c21_harada2.png, c21_harada3.png | 'slaughter, sever, cut the throat, slay, destroy'; ḥərud pass. part.; ḥardat verbal noun | Confirma "abater, imolar" (verbo). Leslau registra o verbo sob ḥ com a variante ḫ (L). O substantivo ኅርድ (ḫərd, "vítima") NÃO aparece como derivado na parte do verbete lida: a lista de derivados termina em ḥardat e a coluna seguinte começa no SEMITIC. A leitura "vítima" fica sem apoio direto neste verbete. |
+| ይሰጠው / ይሠጠዎ | 21:7, 21:9-10, 21:20 | *saṭawa ሰጠወ (K.Y); see tasaṭwa | 519 / 571 | c21_tasatwa.png | tasaṭwa 'accept, receive, take, answer, respond, give heed, hearken, comply with'; səṭaw 'acceptable, accepted, pleasant'; səṭwat 'acceptance, approval' | Raiz confirmada (com s; o verbete não registra variante ś na parte lida). A forma verbal é tasaṭwa, ativa ("aceitar"); uma acepção passiva "ser aceito" não aparece nas linhas lidas. Se a forma do texto for passiva/impessoal, isso vem da gramática, não do verbete; o sentido "aceito" apoia-se em səṭaw. |
+| ትክዕዉ | 21:7 | kaʿawa (yəkʿaw) ከዐወ, (T) kaʾawa ከአወ | 272 / 324 | c21_kaawa.png | 'pour, pour out, spill, spread, disperse'; kəʿaw 'poured out, shed, spilled' | Confirma "derramar". |
+| ስብሕ | 21:7-8 | śabḥa (yəśbāḥ) ሠብሐ, (T.Y) sabḥa ሰብሐ | 525 / 577 | c21_sabh.png | śəbḥ 'fat (n.), fatness, obesity'; verbo 'be fat, grow fat' | Confirma "gordura". Lema com ś; grafia com ሰ como variante (T.Y). |
+| ስንዳሌ | 21:7 | səndāle ስንዳሌ | 506 / 558 | c21_sandale.png | 'fine flour, fine wheaten flour' | Confirma "flor de farinha". Leslau cita derivação proposta do grego semidalis. |
+| ልዉሰ | 21:7 | lws, losa, lośa (yəlus, yəluś) ሎሰ, ሎሠ | 321 / 373 | c21_lws.png | 'knead, mingle, mix'; ləwwus, ləwwəs 'kneaded, mingled' | Confirma "amassado" (particípio passivo ləwwus); "misturado" é a outra acepção do mesmo derivado. O lema não é lawasa, e sim lws/losa. |
+| ቅብእ | 21:7 | qabʾa (yəqbāʾ) ቀብአ, (T.K) qabʿa ቀብዐ | 418 / 470 | c21_qaba.png | qəbʾ 'ointment, oil, butter, unction'; (qəbʾa zayt 'olive oil') | Confirma "óleo"; Leslau dá também 'ointment, unction'. |
+| ሞጻሕቱ | 21:7, 21:9 | waṣḥa (yəṣāḥ) ወጽሐ; derivado moṣāḥ (K*), moṣāḥt (pl. mawāṣəḥ, mawāṣəḥt) | 621 / 673 | c21_mosaht.png | moṣāḥt 'drink-offering, pouring vessel, container used for libation (bowl, saucer)'; verbo waṣḥa 'pour out, drip'; ʾawṣəḥa 'pour out, let fall in drops, offer libation' | Confirma "libação" (oferta de bebida). Leslau também dá "vaso de libação"; o contexto (oferecer junto com a oblação) favorece "libação". |
+| ንዋየ ፡ ውስጥ | 21:8 | nəwāy ንዋይ; wəsṭ ውስጥ | 410 / 462 (nəwāy); 620 / 672 (wəsṭ) | c21_nwy3.png, c21_wst.png | (nəwāya wəsṭ, nəwāya karś 'bowels, intestines'); nəwāy 'vessel, utensil, instrument... goods'; wəsṭ 'interior, middle, inner part' | Confirma "entranhas": Leslau registra a expressão inteira nəwāya wəsṭ = 'bowels, intestines' (p. 410, coluna direita, topo). |
+| ኵልያት | 21:8 | kʷəlit (pl. kʷələyāt) ኵሊት | 284 / 336 | c21_kwalit.png | 'kidney' | Confirma "rins" (plural kʷələyāt). |
+| መናቅዕ | 21:8 | naqʿa (yənqāʿ) ነቅዐ; derivado manqəʿt (pl. manāqəʿ, manāqəʿt) | 399 / 451 | c21_naqa.png | manqəʿt 'crack, split, (T) spring, (D) articulation, heel, ankle, line (of neck), thigh, thighbone, (MA) armpit, (D) counterpart, (K.KG) opponent, (T) members of the body' | "Lombos" e "flancos" NÃO aparecem. As acepções anatômicas são 'articulation', 'thigh, thighbone', 'line (of neck)', 'members of the body'. Para a gordura junto aos rins, a acepção mais próxima do verbete é 'thigh/thighbone' ou 'articulation'; "lombos" fica sem apoio em Leslau. Marcar [?]. |
+| ከብድ | 21:8 | kabd ከብድ | 273 / 325 | c21_kabd.png | 'liver, stomach, belly'; (ḥəbra kabd 'purple', lit. 'color of the liver') | Confirma "fígado" (primeira acepção). |
+| ጥብሉለ | 21:8 | ṭablala ጠብለለ; derivado ṭəblul | 586 / 638 | c21_tbll.png, c21_tbll2.png | ṭablala 'fold up, roll up, wind, envelop, wrap, swathe'; ṭəblul 'pass. part. of ṭablala'; taṭablala 'passive; also coil oneself around' | Refuta "separado, tirado". A forma do texto corresponde ao particípio passivo ṭəblul ("envolvido, enrolado"). O sentido é algo como "[a gordura] envolta / enrolada" sobre o fígado, não "separada". |
+| ኅብስት | 21:9 | ḫəbəst (pl. ḫabāwəz), (T) ḫabəst, sob ḫabaza | 257 / 309 | c21_bbst.png | 'bread, piece of bread, loaf of bread, the consecrated bread...' | Confirma "pão". |
+| ትደይ | 21:11 | wadaya (yəday) ወደየ | 605 / 657 | c21_wadaya.png | 'put, put in, add, put on (adornments), put under, lay, place, set, throw, cast' | Confirma "pôr"; "acrescentar" (add) também é acepção do verbete e pode caber em "pôr sal". |
+| ፄው | 21:11 | ṣew ጼው, ḍew ፄው | 565 / 617 | c21_dew.png | 'salt, salty land, sterile land, (T) priest' | Confirma "sal". |
+| ይጸራዕ | 21:11 | ḍarʿa (yəḍrāʿ) ፀርዐ (Lt.M), ṣarʿa ጸርዐ (Y), ṣarʾa ጸርአ (T) | 151 / 203 | c21_darca.png | 'be annulled, be made of no effect, be idle'; ʾaḍrəʿa 'annul, leave aside, leave off, desist' | Confirma "ser anulado / abolido" ("ficar sem efeito"). Leslau põe o lema sob ḍ, com ṣarʿa como variante (Y). Em ṣ (p. 563 impressa) não há verbo ṣarʿa: só ṣərʿ 'Greece', ṣərʿe 'large intestine' e ṣarāʿt 'loins' (c21_x615L.png, conferido). |
+| ነገረ | 21:10 | nagara; nagar (pl. nagarāt, ʾangār) | 392 / 444 | c21_nagar.png, c21_nagar2.png | nagar 'speech, talk, word, language, saying, pronouncement, discourse, statement, thing, affair, subject, account, matter, situation' | Confirma as duas acepções: "palavra/fala" e "relato" ('account'), além de 'thing, matter'. Em "nagara Henok" (as palavras/o relato de Henok) cabem 'word(s)' ou 'account'; o verbete não decide entre elas. |
+
+## Não localizados
+
+Nenhum. Todos os 25 itens têm verbete lido na imagem.
+
+Ressalvas que merecem atenção na tradução:
+
+- Item 8: o verbo ḫarada está em Leslau (sob ḥarada, variante (L) ḫarada), mas o substantivo ኅርድ "vítima" não aparece entre os derivados lidos. Busquei também "slaugh" nas p. PDF 270-330; o único outro resultado é uma etimologia sob ḫaraṣa (p. 265 impressa), que não é este verbo.
+- Item 9: só a forma ativa tasaṭwa "aceitar" e o adjetivo səṭaw "aceito, aceitável" estão no verbete lido; "ser aceito" como verbo passivo não está registrado ali.
+- Item 18: manāqəʿ é plural de manqəʿt. Leslau não dá "lombos" nem "flancos"; dá 'articulation', 'thigh, thighbone', 'members of the body'.
+- Item 20: ṭəblul (ṭablala) significa "envolto, enrolado", não "separado".
