@@ -1,0 +1,123 @@
+{
+  "capitulo": 33,
+  "data": "08/12/2026",
+  "estado": "primeiro rascunho",
+  "limite": "Primeiro português, escrito do ge’ez de trabalho antes de abrir o apoio CSCO511 destes capítulos. Preservado sem correção; o texto final está em dados.json.",
+  "registros": [
+    {
+      "unidade": "33:1",
+      "geez": "ወሖረ ፡ ያዕቆብ ፡ ወኀደረ ፡ መንገለ ፡ ደቡበ ፡ መግደለድራኤፍ ፡ ወሖረ ፡ ኀበ ፡ አቡሁ ፡ ይስሐቅ ፡ ውእቱ ፡ ወልያ ፡ ብእሲቱ ፡ አመ ፡ ሠርቁ ፡ ለወርኅ ፡ ዓሥር ።",
+      "portugues": "E Yaaqob foi e habitou ao sul de Magdaladraef; e foi para junto do seu pai Yeshaq, ele e Leya, sua mulher, no início do décimo mês[?]."
+    },
+    {
+      "unidade": "33:2",
+      "geez": "ወርእዮ ፡ ሮቤል ፡ ባላንሃ ፡ ለአኪተ ፡ ራሔል ፡ ዕቅብተ ፡ አቡሁ ፡ እንዘ ፡ ትትሐፀብ ፡ በማይ ፡ በኅቡእ ፡ አፍቀራ ፡",
+      "portugues": "E Robel viu Balan, criada de Rahel, concubina do seu pai, lavando-se em água, em segredo; e amou-a."
+    },
+    {
+      "unidade": "33:3",
+      "geez": "ወተኀብአ ፡ በሌሊት ፡ ወቦአ ፡ ቤተ ፡ ባላን ፡ ሌሊተ ፡ ወረከባ ፡ እንዘ ፡ ትሰክብ ፡ ውስተ ፡ ዐራታ ፡ ባሕቲታ ፡ ወትነውም ፡ ውስተ ፡ ቤታ ፡",
+      "portugues": "E escondeu-se de noite, e entrou na casa de Balan de noite, e achou-a deitada na sua cama, sozinha, e dormindo na sua casa."
+    },
+    {
+      "unidade": "33:4",
+      "geez": "ወሰከበ ፡ ምስሌሃ ፡ ወነቅሀት ፡ ወርእየት ፡ ወናሁ ፡ ሮቤል ፡ ይሰክብ ፡ ምስሌሃ ፡ ውስተ ፡ ምስካብ ። ወከሠተት ፡ ክንፋ ፡ ወአኀዘቶ ፡ ወአውየወት ፡ ወአእመረት ፡ ከመ ፡ ሮቤል ፡ ውእቱ ፡",
+      "portugues": "E deitou-se com ela; e ela acordou e viu, e eis Robel deitado com ela no leito. E ela descobriu a sua borda, e agarrou-o, e gritou, e soube que era Robel."
+    },
+    {
+      "unidade": "33:5",
+      "geez": "ወተኀፈረት ፡ እምኔሁ ፡ ወኀደገት ፡ እዴሃ ፡ እምላዕሌሁ ፡ ወጐየ ።",
+      "portugues": "E ela envergonhou-se dele, e soltou a sua mão de sobre ele, e ele fugiu."
+    },
+    {
+      "unidade": "33:6",
+      "geez": "ወትላሑ ፡ በእንተዝ ፡ ነገር ፡ ፈድፋደ ፡ ወኢነገረት ፡ ወኢለመኑሂ ፡ ሰብእ ።",
+      "portugues": "E ela se lamentava por causa desta coisa muitíssimo, e não [o] contou a ninguém das pessoas."
+    },
+    {
+      "unidade": "33:7",
+      "geez": "ወሶበ ፡ መጽአ ፡ ያዕቆብ ፡ ወኀሠሣ ፡ ትቤሎ ፡ ኢኮንኩ ፡ ንጽሕተ ፡ ለከ ፡ እስመ ፡ ተገመንኩ ፡ እምኔከ ፡ እስመ ፡ አርኰሰኒ ፡ ሮቤል ፡ ወሰከበ ፡ ምስሌየ ፡ ሌሊተ ፡ ወአንሰ ፡ እነውም ፡ ወኢያእመርኩ ፡ እስከ ፡ ሶበ ፡ ከሠተ ፡ ክነፍየ ፡ ወሰከበ ፡ ምስሌየ ።",
+      "portugues": "E quando Yaaqob veio e a procurou, ela lhe disse: Não sou pura para ti, pois fui contaminada [e afastada] de ti, pois Robel me tornou impura e deitou-se comigo de noite; e eu dormia e não soube até que ele descobriu a minha borda e deitou-se comigo."
+    },
+    {
+      "unidade": "33:8",
+      "geez": "ወተምዐ ፡ ያዕቆብ ፡ ጥቀ ፡ ላዕለ ፡ ሮቤል ፡ እስመ ፡ ሰከበ ፡ ምስለ ፡ ባላን ፡ እስመ ፡ ከሠተ ፡ ክድነተ ፡ አቡሁ ፡",
+      "portugues": "E Yaaqob irou-se muito contra Robel, pois deitou-se com Balan, pois descobriu a cobertura do seu pai."
+    },
+    {
+      "unidade": "33:9",
+      "geez": "ወኢቀርባ ፡ እንከ ፡ ያዕቆብ ፡ እስመ ፡ አርኰሳ ፡ ሮቤል ። ወኵሉ ፡ ሰብእ ፡ ዘከሠተ ፡ ክድነተ ፡ አቡሁ ፡ እስመ ፡ እኩይ ፡ ነገሩ ፡ ጥቀ ፡ ወእስመ ፡ ምኑን ፡ ውእቱ ፡ በቅድመ ፡ እግዚአብሔር ።",
+      "portugues": "E Yaaqob não se aproximou mais dela, pois Robel a tornara impura. E todo ser humano que descobre a cobertura do seu pai: pois a sua coisa [é] muito má, e pois ele [é] desprezível diante de Egziabher."
+    },
+    {
+      "unidade": "33:10",
+      "geez": "በእንተዝ ፡ ጽሑፍ ፡ ወሥሩዕ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ፡ ከመ ፡ ኢይስክብ ፡ ብእሲ ፡ ምስለ ፡ ብእሲተ ፡ አቡሁ ፡ ወከመ ፡ ኢይክሥት ፡ ክድነተ ፡ አቡሁ ፡ እስመ ፡ ርኩስ ፡ ውእቱ ፡ ሞተ ፡ ይሙት ፡ ኅቡረ ፡ ብእሲ ፡ ዘይሰክብ ፡ ምስለ ፡ ብእሲተ ፡ አቡሁ ፡ ወብእሲትኒ ፡ እስመ ፡ ርኩሰ ፡ ገብሩ ፡ ውስተ ፡ ምድር ፡",
+      "portugues": "Por isso está escrito e ordenado nas tábuas do céu que o homem não se deite com a mulher do seu pai, e que não descubra a cobertura do seu pai, pois [isso] é impuro. Morra de morte juntamente o homem que se deita com a mulher do seu pai, e a mulher também, pois fizeram impureza na terra."
+    },
+    {
+      "unidade": "33:11",
+      "geez": "ወኢይኩን ፡ ርኵሰ ፡ ቅድመ ፡ አምላክነ ፡ በውስተ ፡ ሕዝብ ፡ ዘኀረየ ፡ ሎቱ ፡ ለምልካን ።",
+      "portugues": "E não haja impureza diante do nosso Amlak, no povo que escolheu para si por possessão[?]."
+    },
+    {
+      "unidade": "33:12",
+      "geez": "ወካዕበ ፡ ጽሑፍ ፡ ዳግመ ፡ ርጉመ ፡ ይከን ፡ ዘይሰክብ ፡ ምስለ ፡ ብእሲተ ፡ አቡሁ ፡ እስመ ፡ ከሠተ ፡ ኀፍረተ ፡ አቡሁ ፡ ወይቤሉ ፡ ኵሎሙ ፡ ቅዱሳኒሁ ፡ ለእግዚአብሔር ፡ ለይኩን ፡ ለይኩን ።",
+      "portugues": "E outra vez está escrito, segunda vez: Seja maldito quem se deita com a mulher do seu pai, pois descobriu a vergonha do seu pai. E todos os santos de Egziabher disseram: Seja, seja."
+    },
+    {
+      "unidade": "33:13",
+      "geez": "ወአንተኒ ፡ ሙሴ ፡ አዝዞሙ ፡ ለውሉደ ፡ እስራኤል ፡ ይዕቀቡ ፡ ዘንተ ፡ ቃለ ፡ እስመ ፡ ኵነኔ ፡ ሞት ፡ ውእቱ ፡ ወርኵስ ፡ ውእቱ ፡ ወአልቦ ፡ ስርየተ ፡ ለአስተስርዮ ፡ በእንተ ፡ ብእሲ ፡ ዘገብረ ፡ ዘንተ ፡ ለዓለም ፡ ዘእንበለ ፡ ለአምቶቱ ፡ ወለቀቲሎቱ ፡ ወለተወግሮቱ ፡ በእብን ፡ ወለተሠርዎቱ ፡ እማእከለ ፡ ሕዝበ ፡ አምላክነ ፡",
+      "portugues": "E tu, Muse, ordena aos filhos de Esrael que guardem esta palavra, pois é julgamento de morte e é impureza; e não há perdão para fazer expiação pelo homem que fez isto, para sempre, senão fazê-lo morrer, e matá-lo, e apedrejá-lo com pedra, e arrancá-lo do meio do povo do nosso Amlak."
+    },
+    {
+      "unidade": "33:14",
+      "geez": "እስመ ፡ ኢይከውኖ ፡ ሐይወ ፡ አሐተ ፡ ዕለተ ፡ ውስተ ፡ ምድር ፡ ኵሉ ፡ ሰብእ ፡ ዘይገብሮ ፡ በውስተ ፡ እስራኤል ፡ እስመ ፡ ምኑን ፡ ወርኩስ ፡ ውእቱ ።",
+      "portugues": "Pois não lhe será [dado] viver um só dia sobre a terra, a todo ser humano que o faz em Esrael, pois é desprezível e impuro."
+    },
+    {
+      "unidade": "33:15",
+      "geez": "ወኢይበሉ ፡ ለሮቤል ፡ ኮነ ፡ ሐዩው ፡ ወስርየተ ፡ እምዘ ፡ ሰከበ ፡ ምስለ ፡ ዕቅብተ ፡ ብእሲተ ፡ አቡሁ ፡ ወይእቲኒ ፡ እንዘ ፡ ባቲ ፡ ምተ ፡ ወእንዘ ፡ ምታ ፡ ሕያው ፡ ያዕቆብ ፡ አቡሁ ።",
+      "portugues": "E não digam: A Robel houve vida[?] e perdão, depois que se deitou com a concubina, mulher do seu pai, e ela também, enquanto tinha marido, e enquanto o seu marido, Yaaqob, pai dele, [estava] vivo."
+    },
+    {
+      "unidade": "33:16",
+      "geez": "እስመ ፡ ኢተከሥተ ፡ ሥርዓት ፡ ወኵነኔ ፡ ወሕግ ፡ እስከ ፡ አሜሃ ፡ ፍጹመ ፡ ለኵሉ ። እስመ ፡ በመዋዕሊከ ፡ ከመ ፡ ሕገ ፡ ጊዜ ፡ በመዋዕሉ ፡ ወሕግ ፡ ዘለዓለም ፡ ለትውልድ ፡ ዘለዓለም ፡",
+      "portugues": "Pois não tinha sido revelada a ordenança, o julgamento e a lei até então, completa para todos. Pois nos teus dias [é] como lei de tempo, nos seus dias[?], e lei eterna para as gerações eternas."
+    },
+    {
+      "unidade": "33:17",
+      "geez": "ወአልቦ ፡ ለዝ ፡ ሕግ ፡ ተውዳአ ፡ መዋዕል ፡ ወምንተኒ ፡ ስርየተ ፡ ሎቱ ፡ ዘእንበለ ፡ ከመ ፡ ይሠረዉ ፡ ክልኤሆሙ ፡ በማእከለ ፡ ሕዝብ ፡ በዕለት ፡ እንተ ፡ ባቲ ፡ ገብርዋ ፡ ይቅትልዎሙ ።",
+      "portugues": "E não há para esta lei fim de dias, nem perdão algum para ela, senão que sejam arrancados os dois do meio do povo; no dia em que a fizeram, os matem."
+    },
+    {
+      "unidade": "33:18",
+      "geez": "ወአነተኒ ፡ ሙሴ ፡ ጸሐፍ ፡ ለእስራኤል ፡ ወይዕቀብዋ ፡ ወኢይግበሩ ፡ ዘከመ ፡ ዝንቱ ፡ ነገር ፡ ወኢይስሐቱ ፡ ለአበሳ ፡ ሞት ፡ እስመ ፡ መኵንን ፡ እግዚአብሔር ፡ አምላክነ ፡ ዘውእቱ ፡ ኢይነሥእ ፡ ገጸ ፡ ወኢይነሥእ ፡ ሕልያነ ።",
+      "portugues": "E tu, Muse, escreve para Esrael, e guardem-na, e não façam como esta coisa, e não se desviem para transgressão de morte; pois Egziabher, nosso Amlak, [é] governante, que não faz acepção de pessoa e não aceita suborno."
+    },
+    {
+      "unidade": "33:19",
+      "geez": "ወንግሮሙ ፡ ዘንተ ፡ ነገረ ፡ ሥርዓት ፡ ሎሙ ፡ ይስምዑ ፡ ወይትዐቀቡ ፡ ወይትናጸሩ ፡ እምኔሆሙ ፡ ወኢይትሐጐሉ ፡ ወኢይሠረዉ ፡ እምድር ። እስመ ፡ ርኩስ ፡ ወሰቆራር ፡ ወንክፈት ፡ ወግማኔ ፡ ኵሎሙ ፡ እለ ፡ ይገብርዋ ፡ በምድር ፡ በቅድመ ፡ አምላክነ ።",
+      "portugues": "E dize-lhes estas palavras da ordenança, que ouçam e se guardem e se acautelem delas, e não pereçam nem sejam arrancados da terra. Pois [são] impureza, abominação, mancha[?] e contaminação todos os que a fazem na terra, diante do nosso Amlak."
+    },
+    {
+      "unidade": "33:20",
+      "geez": "ወአልቦ ፡ ኀጢአተ ፡ ዐባየ ፡ እምዝሙና ፡ ዘይዜምዉ ፡ ዲበ ፡ ምድር ፡ እስመ ፡ ሕዝብ ፡ ቅዱስ ፡ እስራኤል ፡ ለእግዚአብሔር ፡ አምላኩ ። ወሕዝበ ፡ ርስት ፡ ውእቱ ፡ ወሕዝበ ፡ ክህነት ፡ ውእቱ ፡ ወመንግሥተ ፡ ክህነት ፡ ውእቱ ፡ ወጥሪት ፡ ውእቱ ፡ ወአኮ ፡ ዘያስተርኢ ፡ ዘከመዝ ፡ ርኵስ ፡ በማእከለ ፡ ሕዝብ ፡ ቅዱስ ።",
+      "portugues": "E não há pecado maior que a fornicação que fornicam sobre a terra, pois Esrael [é] povo santo para Egziabher, seu Amlak; e é povo de herança, e é povo de sacerdócio, e é reino de sacerdócio, e é possessão; e não [convém][?] que apareça tal impureza no meio do povo santo."
+    },
+    {
+      "unidade": "33:21",
+      "geez": "ወበሣልስ ፡ ዓመት ፡ ዘሱባዔ ፡ ሳድስ ፡ ሀሎ ፡ እንዘ ፡ የሐውር ፡ ያዕቆብ ፡ ወኵሉ ፡ ውሉዱ ፡ ወኀደሩ ፡ ቤተ ፡ አብርሃም ፡ ቅሩበ ፡ ይስሐቅ ፡ አቡሁ ፡ ወእሙ ፡ ርብቃ ።",
+      "portugues": "E no terceiro ano da sexta semana, Yaaqob estava indo, e todos os seus filhos, e habitaram na casa de Abreham, perto de Yeshaq, seu pai, e de Rebqa, sua mãe."
+    },
+    {
+      "unidade": "33:22",
+      "geez": "ወዝንቱ ፡ አስማቲሆሙ ፡ ለውሉደ ፡ ያዕቆብ ፡ በኵሩ ፡ ሮቤል ። ስምዖን ፡ ሌዊ ። ይሁዳ ። ይሳኮር ። ዛብሎን ። ውሉዳ ፡ ለልያ ። ወውሉዳ ፡ ለራሔል ፡ ዮሴፍ ፡ ወብንያም ። ወውሉደ ፡ ባላን ፡ ዳን ፡ ወንፍታሌም ። ወውሉደ ፡ ዘለፋን ፡ ጋድ ፡ ወአሴር ። ወዲና ፡ ወለተ ፡ ልያ ፡ ባሕቲታ ፡ ወለተ ፡ ያዕቆብ ።",
+      "portugues": "E estes [são] os nomes dos filhos de Yaaqob: o seu primogênito, Robel; Semon, Lewi, Yehuda, Yesakor, Zablon, filhos de Leya; e os filhos de Rahel, Yosef e Benyam; e os filhos de Balan, Dan e Neftalem; e os filhos de Zalafan, Gad e Aser; e Dina, filha de Leya, a única filha de Yaaqob."
+    },
+    {
+      "unidade": "33:23",
+      "geez": "ወሐዊሮሙ ፡ ሰገዱ ፡ ለይስሐቅ ፡ ወለርብቃ ። ወሶበ ፡ ርእይዎሙ ፡ ባረክዎ ፡ ለያዕቆብ ፡ ወለኵሎሙ ፡ ውሉዱ ። ወተፈሥሐ ፡ ይስሐቅ ፡ ፈድፋደ ፡ እስመ ፡ ርእየ ፡ ውሉደ ፡ ያዕቆብ ፡ ወልዱ ፡ ዘይንእስ ፡ ወባረኮሙ ።",
+      "portugues": "E, tendo ido, prostraram-se diante de Yeshaq e de Rebqa. E quando os viram, abençoaram Yaaqob e todos os seus filhos. E Yeshaq alegrou-se muitíssimo, pois viu os filhos de Yaaqob, seu filho mais novo, e abençoou-os."
+    }
+  ]
+}

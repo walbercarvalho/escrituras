@@ -1,0 +1,113 @@
+{
+  "capitulo": 34,
+  "data": "08/12/2026",
+  "estado": "primeiro rascunho",
+  "limite": "Primeiro português, escrito do ge’ez de trabalho antes de abrir o apoio CSCO511 destes capítulos. Preservado sem correção; o texto final está em dados.json.",
+  "registros": [
+    {
+      "unidade": "34:1",
+      "geez": "ወበሳድስ ፡ ዓመቱ ፡ ለዝ ፡ ሱባዔ ፡ እምዝንቱ ፡ ዘአርብዓ ፡ ወአርባዕቱ ፡ ኢዮቤልዉ ። ፈነዎሙ ፡ ያዕቆብ ፡ ለውሉዱ ፡ ይርዐዩ ፡ አባግዒሆሙ ፡ ወአግብርቲሁኒ ፡ ምስሌሆሙ ፡ ውስተ ፡ ጺኦተ ፡ ሰቂሞን ።",
+      "portugues": "E no sexto ano desta semana, deste quadragésimo quarto jubileu, Yaaqob enviou os seus filhos [para] apascentarem as ovelhas deles, e os servos dele também com eles, na pastagem[?] de Saqimon."
+    },
+    {
+      "unidade": "34:2",
+      "geez": "ወተጋብኡ ፡ ላዕሌሆሙ ፡ ሰብዐቲሆሙ ፡ ነገሥተ ፡ አሞሬዎን ፡ ከመ ፡ ይቅትልዎሙ ፡ ተኀቢኦሙ ፡ ታሕተ ፡ ኦም ፡ ወከመ ፡ ይማህርኩ ፡ እንስሳሆሙ ።",
+      "portugues": "E reuniram-se contra eles os sete reis dos Amorewon, para matá-los, escondidos debaixo das árvores, e para capturar os animais deles."
+    },
+    {
+      "unidade": "34:3",
+      "geez": "ወያዕቆብ ፡ ወሌዊ ፡ ወይሁዳ ፡ ወዮሴፍ ፡ ሀለዉ ፡ ውስተ ፡ ቤት ፡ ኀበ ፡ ይስሐቅ ፡ አቡሆሙ ፡ እስመ ፡ የሐዝኖ ፡ መንፈሱ ፡ ወስእኑ ፡ ኀዲጎቶ ፡ ወብንያም ፡ ውእቱ ፡ ዘይንእስ ፡ ወበእንተዝ ፡ ነበረ ፡ ኀቤሁ ።",
+      "portugues": "E Yaaqob, Lewi, Yehuda e Yosef estavam em casa, junto de Yeshaq, pai deles, pois o seu espírito o entristecia, e não puderam deixá-lo; e Benyam, ele [era] o mais novo, e por isso ficou junto dele."
+    },
+    {
+      "unidade": "34:4",
+      "geez": "ወመጽኡ ፡ ነገሥተ ፡ ታፉ ፡ ወነገሥተ ፡ አሬስ ፡ ወነገሥተ ፡ ሴራጋን ፡ ወነገሥተ ፡ ሴሎ ፡ ወንጉሠ ፡ ጋአዝ ፡ ወንጉሠ ፡ ቤቶሮን ፡ ወንጉሠ ፡ ማአኒሳኪር ፡ ወኵሎሙ ፡ እለ ፡ ይነብሩ ፡ ውስተዝ ፡ ደብር ፡ እለ ፡ ይነብሩ ፡ ውስተ ፡ ኦመ ፡ ምድረ ፡ ከናአን ።",
+      "portugues": "E vieram os reis de Tafu, e os reis de Ares, e os reis de Seragan, e os reis de Selo, e o rei de Gaaz, e o rei de Betoron, e o rei de Maanisakir, e todos os que habitam neste monte, os que habitam nas árvores da terra de Kanaan."
+    },
+    {
+      "unidade": "34:5",
+      "geez": "ወዜነውዎ ፡ ለያዕቆብ ፡ እንዘ ፡ ይብሉ ፡ ከመ ፡ ናሁ ፡ ነገሥተ ፡ አሞሬዎን ፡ ዐገትዎሙ ፡ ለውሉድከ ፡ ወመራዕዮሙሂ ፡ ተማሠጡ ።",
+      "portugues": "E anunciaram a Yaaqob, dizendo: Eis que os reis dos Amorewon cercaram os teus filhos, e os rebanhos deles também foram arrebatados."
+    },
+    {
+      "unidade": "34:6",
+      "geez": "ወተንሥአ ፡ እምነ ፡ ቤቱ ፡ ውእቱ ፡ ወሠለስቲሆሙ ፡ ውሉዱ ፡ ወኵሎሙ ፡ ደቀ ፡ አቡሁ ፡ ወደቁ ፡ ወሖረ ፡ ላዕሌሆሙ ፡ በስሳ ፡ ምእት ፡ ዕድ ፡ እለ ፡ ይጸውሩ ፡ አስይፍተ ፡",
+      "portugues": "E levantou-se da sua casa, ele e os seus três filhos, e todos os criados do seu pai e os criados dele, e foi contra eles com sessenta centenas de homens que portavam espadas."
+    },
+    {
+      "unidade": "34:7",
+      "geez": "ወቀተሎሙ ፡ በውስተ ፡ ጺኦት ፡ ዘሰቂሞን ፡ ወዴገኑ ፡ እለ ፡ ጐዩ ፡ ወቀተሎሙ ፡ በአፈ ፡ ሰይፍ ። ወቀተሎ ፡ ለአሬስ ፡ ወለታፉ ፡ ወለሰሬጋን ፡ ወለሲሎ ፡ ወለአማኒሰኪር ፡ ወለጋጋአስ ፡",
+      "portugues": "E matou-os na pastagem[?] de Saqimon, e perseguiram os que fugiram, e matou-os pela boca da espada. E matou Ares, Tafu, Saregan, Silo, Amanisakir e Gagaas."
+    },
+    {
+      "unidade": "34:8",
+      "geez": "ወአስተጋብአ ፡ መራዕዪሁ ። ወዐብየ ፡ ላዕሌሆሙ ፡ ወሠርዐ ፡ ጸባሕተ ፡ ላዕሌሆሙ ፡ ከመ ፡ የሀብዎ ፡ ጸባሕተ ፡ ኃምስተ ፡ ፍሬ ፡ ምድሮሙ ። ወሐነጸ ፡ ሮቤልሃ ፡ ወተምናታሬስሃ ፡",
+      "portugues": "E recolheu os seus rebanhos. E prevaleceu sobre eles, e impôs tributo sobre eles, para que lhe dessem [como] tributo cinco [partes][?] do fruto da terra deles. E construiu Robel e Tamnatares."
+    },
+    {
+      "unidade": "34:9",
+      "geez": "ወተመይጠ ፡ በሰላም ። ወገብረ ፡ ምስሌሆሙ ፡ ሰላመ ፡ ወኮንዎ ፡ አግብርተ ፡ እስከ ፡ አመ ፡ ዕለተ ፡ ወረዱ ፡ ውእቱ ፡ ወውሉዱ ፡ ውስተ ፡ ግብጽ ።",
+      "portugues": "E voltou em paz. E fez com eles paz, e tornaram-se seus servos, até o dia em que desceram, ele e os seus filhos, ao Gebts."
+    },
+    {
+      "unidade": "34:10",
+      "geez": "ወበሳብዕ ፡ ዓመት ፡ ዘዝ ፡ ሱባዔ ፡ ፈነወ ፡ ዮሴፍሃ ። ከመ ፡ ያእምር ፡ ሰላሞሙ ፡ ለአኀዊሁ ፡ እምቤቱ ፡ ውስተ ፡ ምድረ ፡ ሰቂሞን ፡ ወረከቦሙ ፡ በምድረ ፡ ዶታኢም ።",
+      "portugues": "E no sétimo ano desta semana enviou Yosef, para saber da paz dos seus irmãos, da sua casa à terra de Saqimon; e achou-os na terra de Dotaim."
+    },
+    {
+      "unidade": "34:11",
+      "geez": "ወሐብለይዎ ፡ ወገብሩ ፡ ላዕሌሁ ፡ ምክረ ፡ ከመ ፡ ይቅትልዎ ። ወተመይጦሙ ፡ ሤጥዎ ፡ ለነጋዲተ ፡ እስማኤላዊያን ፡ ወአውረድዎ ፡ ግብጽ ፡ ወሤጥዎ ፡ ለፉጢፋራን ፡ ለኅፅወ ፡ ፈርዖን ፡ ሊቀ ፡ መብስላን ፡ ሣውዕ ፡ ዘሀገረ ፡ ኤሌው ።",
+      "portugues": "E enganaram-no, e fizeram contra ele conselho para matá-lo. E, voltando atrás, venderam-no a mercadores esmaelitas, e fizeram-no descer ao Gebts; e venderam-no a Futifaran, eunuco de Faron, chefe dos cozinheiros, sacrificador da cidade de Elew."
+    },
+    {
+      "unidade": "34:12",
+      "geez": "ወውሉደ ፡ ያዕቆብ ፡ ዘብሑ ፡ ደቤላ ፡ ጠሊ ፡ ወጸንቀቁ ፡ ልብሶ ፡ ለዮሴፍ ፡ በደሙ ፡ ወፈነዉ ፡ ኀበ ፡ ያዕቆብ ፡ አቡሆሙ ፡ አመ ፡ ዐሡሩ ፡ ለወርኅ ፡ ሳብዕ ።",
+      "portugues": "E os filhos de Yaaqob degolaram um bode das cabras, e mergulharam a veste de Yosef no sangue dele, e enviaram[-na] a Yaaqob, pai deles, no dia dez do sétimo mês."
+    },
+    {
+      "unidade": "34:13",
+      "geez": "ወለሐወ ፡ ኵላ ፡ ይእተ ፡ ሌሊተ ፡ እስመ ፡ ሰርከ ፡ አምጽኡ ፡ ሎቱ ፡ ኪያሁ ፡ ወፈፀነ ፡ በላሐ ፡ ሞቱ ፡ ወይቤ ፡ ከመ ፡ አርዌ ፡ ፀዋግ ፡ በልዖ ፡ ለዮሴፍ ፡ ወላሐዉ ፡ ምስሌሁ ፡ ኵሉ ፡ ሰብአ ፡ ቤቱ ፡ በዛቲ ፡ ዕለት ፡ ወሀለዉ ፡ እንዘ ፡ የሐምሙ ፡ ወይላሕዉ ፡ ምስሌሁ ፡ ኵላ ፡ ይእተ ፡ ዕለተ ።",
+      "portugues": "E lamentou-se toda aquela noite, pois à tarde lha trouxeram; e consumiu-se[?] pelo luto da morte dele, e disse: Uma fera cruel devorou Yosef. E lamentaram com ele todas as pessoas da sua casa naquele dia; e estavam sofrendo e lamentando com ele todo aquele dia."
+    },
+    {
+      "unidade": "34:14",
+      "geez": "ወተንሥኡ ፡ ውሉዱ ፡ ወወለቱ ፡ ከመ ፡ ይናዝዝዎ ፡ ወኢተናዘዘ ፡ በእንተ ፡ ወልዱ ።",
+      "portugues": "E levantaram-se os seus filhos e a sua filha para consolá-lo, e não se consolou por causa do seu filho."
+    },
+    {
+      "unidade": "34:15",
+      "geez": "ወበውእቱ ፡ ዕለት ፡ ሰምዐት ፡ ባላን ፡ ከመ ፡ ተሐጕለ ፡ ዮሴፍ ፡ ወእንዘ ፡ ትላሕዎ ፡ ሞተት ፡ ወይእቲ ፡ ሀለወት ፡ ትነብር ፡ ውስተ ፡ ቀፍራቴፋ ፡ ወዲናኒ ፡ ወለቱ ፡ ሞተት ፡ እምድኅረ ፡ ተሐጕለ ፡ ዮሴፍ ፡ ወበጽሖሙ ፡ ለእስራኤል ፡ ዝንቱ ፡ ሠለስቱ ፡ ላሕ ፡ በወርኅ ፡ አሐዱ ፡",
+      "portugues": "E naquele dia Balan ouviu que Yosef perecera; e, enquanto o lamentava, morreu; e ela estava habitando em Qafratefa. E Dina também, filha dele, morreu depois que Yosef pereceu. E chegaram a Esrael estes três lutos num só mês."
+    },
+    {
+      "unidade": "34:16",
+      "geez": "ወቀበርዋ ፡ ለባላን ፡ አንጸረ ፡ መቃብራ ፡ ለራሔል ፡ ወዲናሃኒ ፡ ወለቶ ፡ ቀበሩ ፡ ህየ ።",
+      "portugues": "E sepultaram Balan defronte do sepulcro de Rahel; e Dina também, filha dele, sepultaram ali."
+    },
+    {
+      "unidade": "34:17",
+      "geez": "ወሀሎ ፡ እንዘ ፡ ይላሑ ፡ ድኅሬሁ ፡ ለዮሴፍ ፡ ዓመተ ፡ አሐደ ፡ ወኢነገፈ ፡ እስመ ፡ ይቤ ፡ እረድ ፡ ውስተ ፡ መቃብር ፡ እንዘ ፡ እላሑ ፡ በእንተ ፡ ወልድየ ።",
+      "portugues": "E estava lamentando por Yosef um ano, e não cessou[?], pois disse: Descerei ao sepulcro lamentando por causa do meu filho."
+    },
+    {
+      "unidade": "34:18",
+      "geez": "በእንተዝ ፡ ተሠርዐ ፡ ዲበ ፡ ውሉደ ፡ እስራኤል ፡ ከመ ፡ ይሕመሙ ፡ በዐሡር ፡ ወርኅ ፡ በሳብዕ ፡ አመ ፡ ዕለተ ፡ በጽሐ ፡ ዘያበኪ ፡ ዮሴፍሃ ፡ ኀበ ፡ ያዕቆብ ፡ አቡሁ ፡ ከመ ፡ ያስተስሪ ፡ ባቲ ፡ ሎቱ ፡ በእጕለ ፡ አጣሊ ። አመ ፡ ዐሡሩ ፡ ለወርኅ ፡ ሳብዕ ፡ ምዕረ ፡ ለዓመት ፡ በእንተ ፡ ኀጢአቶሙ ፡ እስመ ፡ አሕዘኑ ፡ ምሕረተ ፡ አቡሆሙ ፡ በእንተ ፡ ዮሴፍ ፡ ወልዱ ።",
+      "portugues": "Por isso foi ordenado sobre os filhos de Esrael que sofram no dez do sétimo mês, no dia em que chegou a Yaaqob, pai dele, o [que] fazia chorar Yosef[?], para fazer expiação nele por si com um filhote das cabras, no dia dez do sétimo mês, uma vez por ano, por causa dos pecados deles, pois entristeceram a misericórdia do pai deles por causa de Yosef, seu filho."
+    },
+    {
+      "unidade": "34:19",
+      "geez": "ወተሠርዐት ፡ ዛቲ ፡ ዕለት ፡ ከመ ፡ ይሕዘኑ ፡ ባቲ ፡ በእንተ ፡ ኀጢአቶሙ ፡ ወበእንተ ፡ ኵሉ ፡ አበሳሆሙ ፡ ወበእንተ ፡ ኵሉ ፡ ስሕተቶሙ ፡ ከመ ፡ ያንጽሑ ፡ ርእሶሙ ፡ በዛቲ ፡ ዕለት ፡ ምዕረ ፡ ለዓመት ።",
+      "portugues": "E foi ordenado este dia para que se entristeçam nele por causa dos seus pecados, e por causa de todas as suas transgressões, e por causa de todos os seus erros, para que se purifiquem a si mesmos neste dia, uma vez por ano."
+    },
+    {
+      "unidade": "34:20",
+      "geez": "ወእምድኅረ ፡ ተሐጕለ ፡ ዮሴፍ ፡ ነሥኡ ፡ ለርእሶሙ ፡ ውሉደ ፡ ያዕቆብ ፡ አንስቲያ ። ስማ ፡ ለብእሲተ ፡ ሮቤል ፡ ኦዳ ። ወስማ ፡ ለብእሲተ ፡ ስምዖን ፡ አዴባአ ፡ ከነናዊት ። ወስማ ፡ ለብእሲተ ፡ ሌዊ ፡ ሜልካ ፡ እምአዋልደ ፡ አራም ፡ እምዘርአ ፡ ውሉደ ፡ ታራን ። ወስማ ፡ ለብእሲተ ፡ ይሁዳ ፡ ቤተሱኤል ፡ ከነናዊት ። ወስማ ፡ ለብእሲተ ፡ ይሳኮር ፡ ሔዘቃ ። ወስማ ፡ ለብእሲተ ፡ ዛብሎን ። [ኔኤማን ፡ ?] ወስማ ፡ ለብእሲተ ፡ ዳን ፡ ኤግላ ፡ ወስማ ፡ ለብእሲተ ፡ ንፍታሌም ፡ ራሱኡ ፡ እንተ ፡ መስጴጦምያ ። ወስማ ፡ ለብእሲተ ፡ ጋድ ፡ ማከ ። ወስማ ፡ ለብእሲተ ፡ አሴር ፡ ኢዮና ። ወስማ ፡ ለብእሲተ ፡ ዮሴፍ ፡ አስኔት ፡ ግብጻዊት ። ወስማ ፡ ለብእሲተ ፡ ብንያም ፡ ኢያስከ ፡",
+      "portugues": "E depois que Yosef pereceu, os filhos de Yaaqob tomaram para si mulheres. O nome da mulher de Robel, Oda; e o nome da mulher de Semon, Adebaa, kananawit; e o nome da mulher de Lewi, Melka, das filhas de Aram, da descendência dos filhos de Taran; e o nome da mulher de Yehuda, Betasuel, kananawit; e o nome da mulher de Yesakor, Hezaqa; e o nome da mulher de Zablon, [Neeman ?]; e o nome da mulher de Dan, Egla; e o nome da mulher de Neftalem, Rasuu, a de Maspetomya; e o nome da mulher de Gad, Maka; e o nome da mulher de Aser, Iyona; e o nome da mulher de Yosef, Asnet, gebtsawit; e o nome da mulher de Benyam, Iyaska."
+    },
+    {
+      "unidade": "34:21",
+      "geez": "ወተመይጦ ፡ ስምዖን ፡ ነሥአ ፡ ብእሲተ ፡ እምነ ፡ መስጴጦምያ ፡ ካልእተ ፡ ከመ ፡ አኀዊሁ ።",
+      "portugues": "E Semon, voltando atrás, tomou uma mulher de Maspetomya, outra, como os seus irmãos."
+    }
+  ]
+}

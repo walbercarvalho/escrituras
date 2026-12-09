@@ -1,0 +1,33 @@
+{
+  "data": "08/12/2026",
+  "pedido": "Sim, 32 a 36 (F43). Conferência integral antes da tradução, pela seção Correção de transcrição recebida do AGENTS.md (F37).",
+  "paginas": "CSCO510 p.175-201/PDF192-218",
+  "unidades": {
+    "32": 34,
+    "33": 23,
+    "34": 21,
+    "35": 27,
+    "36": 24
+  },
+  "falhas": 19,
+  "versiculos_corrigidos": 18,
+  "palavras_puladas": [
+    "36:10"
+  ],
+  "pontuacao": [
+    "32:29",
+    "34:20"
+  ],
+  "linha_sem_numero": "33:9: na transcrição, o fim de 33:9 (de ወኵሉ ፡ ሰብእ até እግዚአብሔር ።) vem numa linha da tabela sem número; no impresso (PDF199, linhas 13 a 15) ele corre dentro de 33:9, sem número novo. Foi unido a 33:9 já na cópia para 01-fontes (origem-32-36.json). Em 32:29 a página tinha um marcador solto lido como registro 32:16 repetido; o registro foi retirado na extração, sem mudar palavra etíope.",
+  "mantido_recebido_com_nota": [
+    "32:6 ስኂነ, 32:7 ባልሖ e ወሀቦ, 32:8 ወሀቦ (duas vezes), 32:25 እግዚኦ: ampliados e confirmados pelos lemas do aparato; sem troca.",
+    "33:12 ይከን: o texto principal traz ይከን (ampliação 10x, PDF200, linha 5), e o lema do aparato cita ይኩን; divergência interna da edição; fica a forma recebida, com nota.",
+    "33:18 ወአነተኒ: assim no impresso (PDF201, linha 8), onde se esperaria ወአንተኒ; fica, com nota.",
+    "34: ኦ e አ quase não se distinguem nesta fonte; comparados a 12x-16x com o lema ኦዳ do aparato, ficam como recebidos ጺኦተ, ተኀቢኦሙ, ኦም, ኦመ e os demais.",
+    "35:12 ለቡ: o impresso traz ለቡ (PDF210, linha 5), provável erro tipográfico por ልቡ, sem lema no aparato; fica a forma recebida, com nota.",
+    "36:6 ያብዝኅክሙ e ለብዝኅ, 36:8 ምግባሪክሙ, 36:9 ዘኀሠሠ: ampliados; sem troca."
+  ],
+  "colchetes_do_editor": [
+    "34:20 [ኔኤማን ፡ ?]: único colchete do editor no lote (PDF207, linha 3). O nome falta no texto-base; o editor pôs entre colchetes, com interrogação, a leitura dos mss. 42 47 48. A transcrição tinha um espaço depois de [ e um ፡ depois de ], corrigidos. A tradução mantém o colchete e a interrogação, com nota."
+  ]
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "unidade": "34:4",
+    "recebido": "ወንጉሥ",
+    "trabalho": "ወንጉሠ",
+    "fonte": "CSCO510 p.186/PDF203, linha 11, ampliação a 8x; lema do aparato ንጉሠ (ንጉሥ 47)",
+    "motivo": "Última letra ሠ, igual às outras duas ocorrências de ወንጉሠ na mesma linha: acusativo.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 32-36 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "34:5",
+    "recebido": "ነገሥቶ",
+    "trabalho": "ነገሥተ",
+    "fonte": "CSCO510 p.186/PDF203, linha 14, ampliação a 8x; lema do aparato ነገሥተ (ነገሥት 39)",
+    "motivo": "Última letra ተ, de primeira ordem, igual à de ነገሥተ nas linhas 9 e 10: os reis.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 32-36 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "34:20",
+    "recebido": "[ ኔኤማን ፡ ?] ፡ ወስማ",
+    "trabalho": "[ኔኤማን ፡ ?] ወስማ",
+    "fonte": "CSCO510 p.190/PDF207, linha 3, ampliação a 12x",
+    "motivo": "Pontuação: no impresso não há ፡ depois do colchete; o colchete é do editor, que insere a leitura dos mss. 42 47 48 com ponto de interrogação.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 32-36 contra o impresso, antes da tradução"
+  }
+]

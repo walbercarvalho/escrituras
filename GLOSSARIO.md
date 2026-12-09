@@ -878,3 +878,72 @@ Escolhas lexicais do lote, com as imagens dos verbetes abertas em 08/12/2026; a 
 - ጽድቅ: justiça, 31:20-25, inclusive em ዘበጽድቅ, o [que é] em justiça, 31:21.
 - ፀጋማዊ: esquerda, 31:12; o Leslau imprime só left-handed para ḍagāmāwi (p.149/PDF201).
 - ተሰቅለ: lançar-se ao pescoço, 31:8, sentido do idiomatismo; o literal, pendurar-se, fica na nota.
+
+## Jubileus 32-36: propostas e escolhas de trabalho, 08/12/2026
+
+42 propostas de nomes, pela regra única da seção de Jubileus 1. Não são aprovação onomástica. Os demais nomes do lote já estavam no glossário e seguem a forma registrada, entre eles Yeshaq, Rebqa, Yaaqob, Esaw, Lewi, Rahel, Leya, Dibora, Yosef, Betel, Saqimon, Kebron, Amorewon, Aram, Maspetomya, Edom e Sir.
+
+| Original | Transliteração de trabalho | Forma no texto | Primeira ocorrência | Evidência e sentido |
+|---|---|---|---|---|
+| ብንያም | bənyām | Benyam | 32:3 | CSCO510 p.175-181/PDF192-198; filho de Rahel (Benjamim); acusativo ብንያምሃ em 32:3 e 32:33 |
+| ቶሳከ | tosāka | Tosaka | 32:27 | CSCO510 p.175-181/PDF192-198; nome do dia acrescentado à festa; o texto o explica por ተወሰከት, foi acrescentado (32:27, 32:29); fica transliterado, e o critério para nomes que o próprio texto explica está pendente para Walber |
+| በላኖን | balānon | Balanon | 32:30 | CSCO510 p.175-181/PDF192-198; nome do lugar onde Dibora foi sepultada, Balanon do Luto de Dibora (Gn 35:8, Alom-Bacute); ligado a ባላን, balan, árvore, no mesmo versículo |
+| ከብራታን | kabrātān | Kabratan | 32:32 | CSCO510 p.175-181/PDF192-198; lugar; de Gn 35:16, onde a LXX leu como nome a expressão hebraica certa distância (CSCO511 p.217/PDF254) |
+| ኤፍራታ | ʾēfrātā | Efrata | 32:34 | CSCO510 p.175-181/PDF192-198; terra onde Rahel foi sepultada (Efrata) |
+| ቤተ ፡ ልሔም | bēta ləḥēm | Beta Lehem | 32:34 | CSCO510 p.175-181/PDF192-198; Belém, dita a mesma Efrata; as duas palavras ficam juntas no nome |
+| መግደለድራኤፍ | magdaladrāʾēf | Magdaladraef | 33:1 | CSCO510 p.181-185/PDF198-202; lugar; por trás está Migdal-Eder (Gn 35:21), talvez também Migdal-Efrata; grafias muito variadas nos manuscritos (CSCO511 p.218/PDF255) |
+| ዘለፋን | zalafān | Zalafan | 33:22 | CSCO510 p.181-185/PDF198-202; a serva Zalafa (28:3), com ን final nesta lista; fica como impressa |
+| ታፉ | tāfu | Tafu | 34:4 | CSCO510 p.186-190/PDF203-207; cidade de reis amorreus (Tapuah, segundo o CSCO511) |
+| አሬስ | ʾārēs | Ares | 34:4 | CSCO510 p.186-190/PDF203-207; cidade (Hazor ou Adasa, segundo o CSCO511) |
+| ሴራጋን | sērāgān | Seragan | 34:4 | CSCO510 p.186-190/PDF203-207; cidade; em 34:7 grafada ሰሬጋን, Saregan |
+| ሴሎ | sēlo | Selo | 34:4 | CSCO510 p.186-190/PDF203-207; cidade (Silo); em 34:7 grafada ሲሎ, Silo |
+| ጋአዝ | gāʾaz | Gaaz | 34:4 | CSCO510 p.186-190/PDF203-207; cidade (Gaash, segundo o CSCO511); em 34:7 grafada ጋጋአስ, Gagaas |
+| ቤቶሮን | bētoron | Betoron | 34:4 | CSCO510 p.186-190/PDF203-207; cidade (Bet-Horon) |
+| ማአኒሳኪር | māʾanisākir | Maanisakir | 34:4 | CSCO510 p.186-190/PDF203-207; cidade (Mahaneh Soker, segundo o CSCO511); em 34:7 grafada አማኒሰኪር, Amanisakir |
+| ሰሬጋን | sarēgān | Saregan | 34:7 | CSCO510 p.186-190/PDF203-207; a mesma Seragan de 34:4, outra grafia; as duas ficam como impressas |
+| ሲሎ | silo | Silo | 34:7 | CSCO510 p.186-190/PDF203-207; a mesma Selo de 34:4, outra grafia |
+| አማኒሰኪር | ʾamānisakir | Amanisakir | 34:7 | CSCO510 p.186-190/PDF203-207; a mesma Maanisakir de 34:4, outra grafia |
+| ጋጋአስ | gāgāʾas | Gagaas | 34:7 | CSCO510 p.186-190/PDF203-207; a mesma Gaaz de 34:4, outra grafia |
+| ሮቤል | robēl | Robel | 34:8 | CSCO510 p.186-190/PDF203-207; aqui cidade construída por Yaaqob (Arbela, segundo o CSCO511); a mesma grafia do filho de Leya (28:11) |
+| ተምናታሬስ | tamnātārēs | Tamnatares | 34:8 | CSCO510 p.186-190/PDF203-207; cidade (Timnat-Heres, Jz 2:9) |
+| ፉጢፋራን | fuṭifārān | Futifaran | 34:11 | CSCO510 p.186-190/PDF203-207; eunuco de Faron que comprou Yosef (Potifar) |
+| ኤሌው | ʾēlēw | Elew | 34:11 | CSCO510 p.186-190/PDF203-207; cidade de Futifaran; On ou Heliópolis (Gn 41:45): o texto traduz cidade e translitera Helios (CSCO511 p.228/PDF265) |
+| እስማኤላዊያን | ʾəsmāʾēlāwiyān | Esmaelawiyan | 34:11 | CSCO510 p.186-190/PDF203-207; o gentílico de 20:13, aqui com ኤ onde 20:13 tem ዔ; a forma no texto é a registrada |
+| ቀፍራቴፋ | qafrātēfā | Qafratefa | 34:15 | CSCO510 p.186-190/PDF203-207; lugar onde vivia Balan; o CSCO511 p.229/PDF266 prefere Kefira (Js 9:17) |
+| ኦዳ | ʾodā | Oda | 34:20 | CSCO510 p.186-190/PDF203-207; mulher de Robel; o aparato distingue ኦዳ de አዳ |
+| አዴባአ | ʾadēbāʾa | Adebaa | 34:20 | CSCO510 p.186-190/PDF203-207; mulher de Semon, Kananawit |
+| ሜልካ | mēləkā | Melka | 34:20 | CSCO510 p.186-190/PDF203-207; mulher de Lewi; a mesma grafia de 8:5, outra pessoa |
+| ታራን | tārān | Taran | 34:20 | CSCO510 p.186-190/PDF203-207; antepassado de Melka, dos filhos de Aram; distinto de ታራሃ, Tara (11:10) |
+| ቤተሱኤል | bētasuʾēl | Betasuel | 34:20 | CSCO510 p.186-190/PDF203-207; mulher de Yehuda, Kananawit (Bat-Shua, Gn 38:2) |
+| ሔዘቃ | ḥēzaqā | Hezaqa | 34:20 | CSCO510 p.186-190/PDF203-207; mulher de Yesakor |
+| ኔኤማን | nēʾēmān | Neeman | 34:20 | CSCO510 p.186-190/PDF203-207; mulher de Zablon, entre colchetes com interrogação do editor: o nome falta no texto-base e vem dos mss. 42 47 48 |
+| ኤግላ | ʾēglā | Egla | 34:20 | CSCO510 p.186-190/PDF203-207; mulher de Dan |
+| ራሱኡ | rāsuʾu | Rasuu | 34:20 | CSCO510 p.186-190/PDF203-207; mulher de Neftalem, a de Maspetomya |
+| ማከ | māka | Maka | 34:20 | CSCO510 p.186-190/PDF203-207; mulher de Gad |
+| ኢዮና | ʾiyonā | Iyona | 34:20 | CSCO510 p.186-190/PDF203-207; mulher de Aser |
+| አስኔት | ʾasnēt | Asnet | 34:20 | CSCO510 p.186-190/PDF203-207; mulher de Yosef, Gebtsawit (Asenate) |
+| ኢያስከ | ʾiyāsəka | Iyaska | 34:20 | CSCO510 p.186-190/PDF203-207; mulher de Benyam; grafia com ከ, distinta de ኢያስካ (11:9), outra pessoa; mesma forma portuguesa |
+| ከነናዊት | kananāwit | Kananawit | 34:20 | CSCO510 p.186-190/PDF203-207; gentílico feminino de Kananawiyan (14:7), cananeia |
+| ግብጻዊት | gəbṣāwit | Gebtsawit | 34:20 | CSCO510 p.186-190/PDF203-207; gentílico feminino de Gebts, egípcia |
+| ኤፍሮን | ʾēfron | Efron | 36:2 | CSCO510 p.196-201/PDF213-218; dono do campo da caverna dupla (Efrom) |
+| ኬጣዊ | kēṭāwi | Ketawi | 36:2 | CSCO510 p.196-201/PDF213-218; gentílico de Ket (19:4), heteu; transliterado como Soryawi (27:12); o Leslau não traz a forma |
+
+Escolhas lexicais do lote, com as imagens dos verbetes abertas em 08/12/2026; a lista completa está nos arquivos jubileus-32-consultas.json a jubileus-36-consultas.json:
+- ሶር, plural አስዋር: touro, 32:4 e 32:6 (Leslau sor p.511/PDF563: ox, bull); o primeiro português tinha novilho.
+- መሓስእ: crias, sozinho, em 32:4 (Leslau māḥsəʿ p.337/PDF389: young animal, kid); cabritos em 16:23 e, com ጠሊ, em 26:6. Variação por contexto: em 32:4 a palavra vem depois de carneiros e ovelhas, sem espécie.
+- ባላን: balan, 32:30; o glossário tinha balan [?] em 13:6; o Leslau dá balan, carvalho (p.96/PDF148), e a [?] cai neste versículo; a palavra fica transliterada.
+- ጺኦት: pastagem, 34:1 e 34:7 (Leslau ḍiʾot p.147/PDF199: meadow, pasture); não confundir com ṣiʾat, podridão (p.567/PDF619).
+- ነጋዲት: caravana, 34:11 (p.391/PDF443).
+- ኅፅው: eunuco, 34:11 (p.267/PDF319: eunuch, chamberlain).
+- ጸንቀቀ: manchar mergulhando, 34:12 (p.561/PDF613).
+- ፈፀነ: ficar febril, 34:13 (p.156/PDF208).
+- ነገፈ: sacudir; ኢነገፈ, não sacudiu [o luto], 34:17 (p.391/PDF443: nagafa lāḥa, consolar-se).
+- ተማሠጠ: arrebatar, 34:5, ativo pela forma com ā (p.369/PDF421), com [?].
+- ምሕረት: misericórdia, também em 35:22, onde o contexto pede útero; a palavra do texto fica, com [?] e nota.
+- ክመ: só depois de ዘእንበለ (35:20, 35:24, 35:26); mesmo logo depois do pronome (35:23). Variação por construção (Leslau kəmma p.285/PDF337).
+- ተሐበየ: fiar-se, 35:26, com [?] (Leslau taḥabaya p.225/PDF277: ficar por fiador); distinto de ተአመነ, confiar (25:10).
+- ሄደ: roubar, tomar à força, 35:10 (p.220/PDF272).
+- ዝኅር: monumento de sepultura, 36:2 (p.635/PDF687), distinto de ዝክር, memorial (p.636/PDF688).
+- ፁግ: perversidade, 36:15 (p.153/PDF205), da raiz de ፀዋግ, cruel.
+- ፍልሰት: peregrinação, 36:20, como no glossário.
+- ማኅፈድ: torre, 36:12, como no glossário.

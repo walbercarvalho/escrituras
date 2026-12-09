@@ -1,0 +1,178 @@
+{
+  "capitulo": 32,
+  "data": "08/12/2026",
+  "estado": "primeiro rascunho",
+  "limite": "Primeiro português, escrito do ge’ez de trabalho antes de abrir o apoio CSCO511 destes capítulos. Preservado sem correção; o texto final está em dados.json.",
+  "registros": [
+    {
+      "unidade": "32:1",
+      "geez": "ወኀደረ ፡ በይእቲ ፡ ሌሊት ፡ ውስተ ፡ ቤቴል ፡ ወሐለመ ፡ ሌዊ ፡ ከመ ፡ ሤምዎ ፡ ወረሰይዎ ፡ ለክህነት ፡ ለአምላክ ፡ ልዑል ፡ ኪያሁ ፡ ወውሉዶ ፡ እስከ ፡ ለዓለም ። ወነቅሀ ፡ እምንዋሙ ፡ ወባረኮ ፡ ለእግዚአብሔር ።",
+      "portugues": "E pernoitou naquela noite em Betel; e Lewi sonhou que o tinham constituído e feito para o sacerdócio do Amlak Altíssimo, a ele e aos seus filhos, para sempre. E acordou do seu sono e bendisse Egziabher."
+    },
+    {
+      "unidade": "32:2",
+      "geez": "ወጌሰ ፡ ያዕቆብ ፡ በነግህ ፡ አመ ፡ ዐሡሩ ፡ ወረቡዑ ፡ ለዝ ፡ ወርኅ ። ወዐሠረ ፡ እምኵሉ ፡ ዘመጽአ ፡ ምስሌሁ ፡ እምሰብእ ፡ እስከ ፡ እንስሳ ፡ እምወርቅ ፡ እስከ ፡ ኵሉ ፡ ንዋይ ፡ ወልብስ ፡ ወዐሠረ ፡ እምኵሉ ።",
+      "portugues": "E Yaaqob madrugou de manhã, no dia catorze deste mês, e deu o dízimo de tudo o que viera com ele, do ser humano até o animal, do ouro até todo utensílio e veste; e deu o dízimo de tudo."
+    },
+    {
+      "unidade": "32:3",
+      "geez": "ወበውእቶን ፡ መዋዕል ፡ ፀንሰት ፡ ይእቲ ፡ ራሔል ፡ ብንያምሃ ፡ ወልዳ ፡ ወኆለቈ ፡ እምኔሁ ፡ ያዕቆብ ፡ ወልዶ ። ወዐርገ ፡ ወወረደ ፡ ላዕሌሁ ፡ ለሌዊ ፡ በመክፈልተ ፡ እግዚአብሔር ፡ ወአልበሶ ፡ አቡሁ ፡ አልባሰ ፡ ክህነት ፡ ወመልአ ፡ እደዊሁ ።",
+      "portugues": "E naqueles dias Rahel concebeu Benyam, seu filho; e Yaaqob contou a partir dele o seu filho, e subiu e desceu sobre ele, sobre Lewi[?], na porção de Egziabher; e seu pai vestiu-o com as vestes do sacerdócio e encheu as suas mãos."
+    },
+    {
+      "unidade": "32:4",
+      "geez": "ወአመ ፡ ዐሡሩ ፡ ወኀሙሱ ፡ ለዝ ፡ ወርኅ ፡ አብአ ፡ ውስተ ፡ ምሥዋዕ ፡ አስዋረ ፡ እምአልህምት ፡ ዐሠርተ ፡ ወአርባዕተ ፡ ወአብሐኰ ፡ ዕሥራ ፡ ወሰማኒተ ፡ ወአባግዐ ፡ አርብዓ ፡ ወተስዐተ ፡ ወመሓስአ ፡ ስሳ ፡ ወመሓስአ ፡ ጠሊ ፡ ዕሥራ ፡ ወተስዐተ ፡ ጽንሐሐ ፡ ውስተ ፡ ምሥዋዕ ፡ ወቍርባነ ፡ ሥሙረ ፡ ለመዓዛ ፡ ሠናይ ፡ ቅድመ ፡ አምላክ ።",
+      "portugues": "E no dia quinze deste mês trouxe ao altar catorze novilhos dos bois, vinte e oito carneiros, quarenta e nove ovelhas, sessenta crias[?] e vinte e nove cabritos, oferta queimada sobre o altar e oferta agradável para bom aroma diante de Amlak."
+    },
+    {
+      "unidade": "32:5",
+      "geez": "ዝውእቱ ፡ መባኡ ፡ እምጸሎት ፡ እንተ ፡ ጸለየ ፡ ከመ ፡ የዐሥር ፡ ምስለ ፡ መሥዋዕቶሙ ፡ ወለሞጻሕቶሙ ።",
+      "portugues": "Este [é] o seu dom, do voto que fizera, de dar o dízimo, com os sacrifícios deles e as libações deles."
+    },
+    {
+      "unidade": "32:6",
+      "geez": "ወሶበ ፡ በልዖ ፡ እሳት ፡ የዐጥን ፡ ስኂነ ፡ ዲቤሁ ፡ ለእሳት ፡ መልዕልቶ ። ወለመሥዋዕተ ፡ መድኃኒት ፡ አስዋረ ፡ ክልኤተ ፡ ወአብሐኰ ፡ አርባዕተ ፡ ወአባግዐ ፡ አርባዕተ ፡ ዳቤላተ ፡ አርባዕተ ፡ አባግዐ ፡ ዘዘ ፡ ዓመት ፡ ክልኤተ ፡ ወመሓስአ ፡ ጠሊ ፡ ክልኤተ ። ከመዝ ፡ ይገብር ፡ እንተ ፡ ጸብሐት ፡ ሰቡዐ ፡ መዋዕለ ፡",
+      "portugues": "E quando o fogo o comeu, queimava incenso sobre o fogo, por cima dele. E para sacrifício de salvação: dois novilhos, quatro carneiros, quatro ovelhas, quatro bodes, duas ovelhas de um ano cada e dois cabritos. Assim fazia, [cada manhã] que amanhecia[?], sete dias."
+    },
+    {
+      "unidade": "32:7",
+      "geez": "ወሀሎ ፡ እንዘ ፡ ይበልዕ ፡ ውእቱ ፡ ወኵሎሙ ፡ ውሉዱ ፡ ወሰብኡ ፡ በፍሥሓ ፡ በህየ ፡ ሰቡዐ ፡ መዋዕለ ፡ ወይባርኮ ፡ ወያአኵቶ ፡ ለእግዚአብሔር ፡ ለዘ ፡ ባልሖ ፡ እምኵሉ ፡ ምንዳቤሁ ፡ ወለዘ ፡ ወሀቦ ፡ ጸሎቶ ።",
+      "portugues": "E estava comendo, ele e todos os seus filhos e a sua gente, com alegria, ali, sete dias; e bendizia e louvava Egziabher, que o livrara de toda a sua aflição e que lhe dera o seu voto[?]."
+    },
+    {
+      "unidade": "32:8",
+      "geez": "ወዐሠረ ፡ ኵሎ ፡ እንስሳ ፡ ንጹሐ ፡ ወገብሮ ፡ ጽንሐሐ ፡ ወእንስሳ ፡ ርኩሰ ፡ ወሀቦ ፡ ለሌዊ ፡ ወልዱ ፡ ወነፍሳተ ፡ ሰብእ ፡ ኵሎ ፡ ወሀቦ ።",
+      "portugues": "E deu o dízimo de todo animal puro e fê-lo oferta queimada; e o animal impuro deu-o a Lewi, seu filho; e as almas de seres humanos, todas, deu[-as a ele]."
+    },
+    {
+      "unidade": "32:9",
+      "geez": "ወተክህነ ፡ ሌዊ ፡ በቤቴል ፡ ቅድመ ፡ ያዕቆብ ፡ አቡሁ ፡ እምዐሠርቱ ፡ አኃዊሁ ፡ ወሀሎ ፡ ህየ ፡ ካህነ ። ወያዕቆብ ፡ ወሀበ ፡ ጸሎቶ ፡ ከመዝ ፡ ዐሠረ ፡ ዳግመ ፡ ዓሥራተ ፡ ለእግዚአብሔር ፡ ወቀደሶ ፡ ወኮነ ፡ ቅዱሰ ።",
+      "portugues": "E Lewi exerceu o sacerdócio em Betel, diante de Yaaqob, seu pai, dentre os seus dez irmãos, e estava ali [como] sacerdote. E Yaaqob deu o seu voto; assim deu outra vez dízimo a Egziabher, e santificou-o, e tornou-se santo."
+    },
+    {
+      "unidade": "32:10",
+      "geez": "ወበእንተዝ ፡ ሥሩዕ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ፡ ሕግ ፡ ለዐሥሮ ፡ ዓሥራት ፡ ካዕበ ፡ ለበሊዖቱ ፡ በቅድመ ፡ እግዚአብሔር ፡ በመካን ፡ በኀበ ፡ ተኀርየ ፡ ይኅድር ፡ ስሙ ፡ ላዕሌሁ ፡ ዓም ፡ እምዓም ። ወአልቦ ፡ ለዝ ፡ ሕግ ፡ ዐቅመ ፡ መዋዕል ፡ ለዓለም ፡",
+      "portugues": "E por isso está ordenado nas tábuas do céu, [como] lei, dar o dízimo outra vez, para comê-lo diante de Egziabher, no lugar que foi escolhido [para] o seu nome habitar sobre ele, ano após ano. E não há para esta lei limite de dias, para sempre."
+    },
+    {
+      "unidade": "32:11",
+      "geez": "ውእቱ ፡ ሥርዐት ፡ ጽሑፍ ፡ ለገቢሮቱ ፡ ዓመት ፡ እምዓመት ፡ ለበሊዐ ፡ ዓሥራት ፡ ዳግመ ፡ ቅድመ ፡ እግዚአብሔር ፡ በመካን ፡ በኀበ ፡ ተኀርየ ። ወአልቦ ፡ ለአትርፎ ፡ እምኔሁ ፡ እምዝ ፡ ዓመት ፡ ለዓመት ፡ ለዘ ፡ ይመጽእ ፡",
+      "portugues": "Esta ordenança [está] escrita, para cumpri-la ano após ano: comer o dízimo de novo diante de Egziabher, no lugar que foi escolhido. E não há [lugar] para deixar sobrar dele, deste ano para o ano que vem."
+    },
+    {
+      "unidade": "32:12",
+      "geez": "እስመ ፡ በዓመቲሁ ፡ ይትበላዕ ፡ ዘርእ ፡ እስከ ፡ አመ ፡ መዋዕለ ፡ ሐሪፍ ፡ ዘርአ ፡ ዓመት ፡ ወወይን ፡ እስከ ፡ አመ ፡ መዋዕለ ፡ ወይን ፡ ወለዘይት ፡ እስከ ፡ አመ ፡ መዋዕለ ፡ ጊዜ ፡ መዋዕሊሁ ።",
+      "portugues": "Pois no seu ano se come a semente, até os dias da colheita[?] da semente do ano; e o vinho, até os dias do vinho; e o óleo, até os dias do tempo dos seus dias."
+    },
+    {
+      "unidade": "32:13",
+      "geez": "ኵሉ ፡ ዘይተርፍ ፡ እምኔሁ ፡ ወዘይበሊ ፡ ይኩን ፡ ስኡበ ፡ በእሳት ፡ የዐይ ፡ እስመ ፡ ኮነ ፡ ርኩሰ ፡",
+      "portugues": "Tudo o que sobrar dele e envelhecer seja contaminado[?]; seja queimado no fogo, pois tornou-se impuro."
+    },
+    {
+      "unidade": "32:14",
+      "geez": "ወከማሁ ፡ ይብልዕዎ ፡ ኅቡረ ፡ በቤት ፡ ቅዱስ ፡ ወኢያብልይዎ ፡",
+      "portugues": "E assim o comam juntos, na casa santa, e não o deixem envelhecer."
+    },
+    {
+      "unidade": "32:15",
+      "geez": "ወኵሉ ፡ ዓሥራተ ፡ ላህም ፡ ወአባግዕ ፡ ቅዱስ ፡ ለእግዚአብሔር ፡ ወለካህናቲሁ ፡ ይኩን ፡ ዘይበልዑ ፡ በቅድሜሁ ፡ ዓመት ፡ እምዓመት ። እስመ ፡ ከማሁ ፡ ሥሩዕ ፡ ወቍሩጽ ፡ በእንተ ፡ ዓሥራት ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ።",
+      "portugues": "E todo dízimo de bois e de ovelhas [é] santo para Egziabher, e seja para os seus sacerdotes, que [o] comerão diante dele, ano após ano; pois assim está ordenado e gravado a respeito do dízimo nas tábuas do céu."
+    },
+    {
+      "unidade": "32:16",
+      "geez": "ወበሌሊት ፡ ካልእት ፡ አመ ፡ ዕሥራ ፡ ወሰኑዩ ፡ ለመዋዕለ ፡ ዝወርኅ ፡ መከረ ፡ ያዕቆብ ፡ ከመ ፡ ይሕንጽ ፡ ውእተ ፡ መካነ ፡ ወከመ ፡ ይጥቅም ፡ ዐጸደ ፡ ወይቀድሶ ፡ ወከመ ፡ ይግበሮ ፡ ቅዱሰ ፡ ዘለዓለም ፡ ሎቱ ፡ ወለውሉዱ ፡ እስከ ፡ ለዓለም ፡ እምድኅሬሁ ።",
+      "portugues": "E na noite seguinte, no dia vinte e dois dos dias deste mês, Yaaqob decidiu construir aquele lugar e cercar de muro o átrio, e santificá-lo, e fazê-lo santo eterno, para si e para os seus filhos, para sempre, depois dele."
+    },
+    {
+      "unidade": "32:17",
+      "geez": "ወአስተርአዮ ፡ እግዚአብሔር ፡ በሌሊት ፡ ወባረኮ ፡ ወይቤሎ ፡ ኢይጸዋዕ ፡ ስምከ ፡ ያዕቆብሃ ፡ ባሕቲቶ ፡ አላ ፡ እስራኤልሃ ፡ ይሰምዩ ፡ ስምከ ።",
+      "portugues": "E Egziabher apareceu-lhe de noite, e abençoou-o e disse-lhe: Não se chamará o teu nome Yaaqob somente, mas Esrael chamarão o teu nome."
+    },
+    {
+      "unidade": "32:18",
+      "geez": "ወይቤሎ ፡ ካዕበ ፡ አነ ፡ ውእቱ ፡ እግዚአብሔር ፡ ዘፈጠርኩ ፡ ሰማየ ፡ ወምድረ ፡ ወአልህቀከ ፡ ወአበዝኀከ ፡ ፈድፋደ ፡ ጥቀ ፡ ወነገሥት ፡ እምኔከ ፡ ይከውኑ ፡ ወይኴንኑ ፡ በኵለሄ ፡ ወእደ ፡ ኬደ ፡ አሰረ ፡ ውሉደ ፡ ሰብእ ።",
+      "portugues": "E disse-lhe outra vez: Eu sou Egziabher, que criei o céu e a terra; e te farei crescer e te multiplicarei muitíssimo; e reis de ti haverá, e governarão em toda parte, onde pisou o rastro dos filhos dos humanos[?]."
+    },
+    {
+      "unidade": "32:19",
+      "geez": "ወእሁብ ፡ ለዘርእከ ፡ ኵላ ፡ ምድረ ፡ ዘመትሕተ ፡ ሰማይ ፡ ወይኴንኑ ፡ ውስተ ፡ ኵሉ ፡ አሕዛብ ፡ በከመ ፡ ፈቀዱ ፡ ወእምድኅረዝ ፡ ያስተጋብኡ ፡ ኵላ ፡ ምድረ ፡ ወይወርስዋ ፡ ለዓለም ፡",
+      "portugues": "E darei à tua descendência toda a terra que [está] debaixo do céu; e governarão sobre todas as nações como quiserem; e depois disto ajuntarão toda a terra e a herdarão para sempre."
+    },
+    {
+      "unidade": "32:20",
+      "geez": "ወፈጸመ ፡ ተናገሮ ፡ ምስሌሁ ፡ ወዐርገ ፡ እምኀቤሁ ፡ ወይሬኢ ፡ ያዕቆብ ፡ እስከ ፡ ሶበ ፡ ዐርገ ፡ ውስተ ፡ ሰማይ ።",
+      "portugues": "E acabou de falar com ele e subiu de junto dele; e Yaaqob [o] via, até que subiu ao céu."
+    },
+    {
+      "unidade": "32:21",
+      "geez": "ወርእየ ፡ በራእየ ፡ ሌሊት ፡ ወናሁ ፡ መልአክ ፡ ይወርድ ፡ እምሰማይ ፡ ወሰብዑ ፡ ሰሌዳት ፡ ውስተ ፡ እደዊሁ ፡ ወወሀቦ ፡ ለያዕቆብ ፡ ወአንበቦን ፡ ወአንበበ ፡ ኵሎ ፡ ዘጽሑፍ ፡ ውስቴቶን ፡ ዘይከውን ፡ ሎቱ ፡ ወለውሉዱ ፡ በኵሉ ፡ ዓለማት ።",
+      "portugues": "E viu numa visão da noite, e eis um anjo descendo do céu, e sete placas nas suas mãos; e deu[-as] a Yaaqob, e ele as leu, e leu tudo o que estava escrito nelas, o que aconteceria a ele e aos seus filhos em todos os séculos."
+    },
+    {
+      "unidade": "32:22",
+      "geez": "ወአርአዮ ፡ ኵሎ ፡ ዘጽሑፍ ፡ ውስተ ፡ ሰሌዳት ፡ ወይቤሎ ፡ ኢትሕንጽ ፡ ዘንተ ፡ መካነ ፡ ወኢትግበሮ ፡ መቅደሰ ፡ ዘለዓለም ፡ ወኢትኅድር ፡ ዝየ ፡ እስመ ፡ አኮ ፡ ዝመካን ። ሖር ፡ ቤተ ፡ አብርሃም ፡ አቡከ ፡ ወኅድር ፡ ኀበ ፡ ይስሐቅ ፡ አቡከ ፡ ህየ ፡ እስከ ፡ አመ ፡ ዕለተ ፡ ሞቱ ፡ ለአቡከ ።",
+      "portugues": "E mostrou-lhe tudo o que estava escrito nas placas, e disse-lhe: Não construas este lugar, e não o faças santuário eterno, e não habites aqui, pois não [é] este o lugar. Vai à casa de Abreham, teu pai, e habita junto de Yeshaq, teu pai, ali, até o dia da morte do teu pai."
+    },
+    {
+      "unidade": "32:23",
+      "geez": "እስመ ፡ በግብጽ ፡ ትመውት ፡ በሰላም ፡ ወበዛ ፡ ምድር ፡ ትትቀበር ፡ በክብር ፡ ውስተ ፡ መቃብረ ፡ አበዊከ ፡ ምስለ ፡ አብርሃም ፡ ወይስሐቅ ።",
+      "portugues": "Pois no Gebts morrerás em paz, e nesta terra serás sepultado com honra, no sepulcro dos teus pais, com Abreham e Yeshaq."
+    },
+    {
+      "unidade": "32:24",
+      "geez": "ኢትፍራህ ፡ እስመ ፡ በከመ ፡ ርኢከ ፡ ወአንበብከ ፡ ከማሁ ፡ ይከውን ፡ ኵሉ ፡ ወአንተሂ ፡ ጸሐፍ ፡ ኵሎ ፡ ዘከመ ፡ ርኢከ ፡ ወአንበብከ ፡",
+      "portugues": "Não temas, pois como viste e leste, assim será tudo; e tu também escreve tudo como viste e leste."
+    },
+    {
+      "unidade": "32:25",
+      "geez": "ወይቤ ፡ ያዕቆብ ፡ እግዚኦ ፡ እፎ ፡ እዜከር ፡ ዘከመ ፡ አንበብኩ ፡ ወርኢኩ ፡ ኵሎ ። ወይቤሎ ፡ አነ ፡ አዜክረከ ፡ ኵሎ ።",
+      "portugues": "E Yaaqob disse: Egzio, como me lembrarei de tudo como li e vi? E disse-lhe: Eu te farei lembrar de tudo."
+    },
+    {
+      "unidade": "32:26",
+      "geez": "ወዐርገ ፡ እምኀቤሁ ። ወነቅሀ ፡ እምንዋሙ ፡ ወተዘከረ ፡ ኵሎ ፡ ዘአንበበ ፡ ወዘርእየ ፡ ወጸሐፈ ፡ ኵሎ ፡ ነገረ ፡ ዘአንበበ ፡ ወዘርእየ ፡",
+      "portugues": "E subiu de junto dele. E acordou do seu sono e lembrou-se de tudo o que lera e vira, e escreveu todas as palavras que lera e vira."
+    },
+    {
+      "unidade": "32:27",
+      "geez": "ወገብረ ፡ በህየ ፡ ዓዲ ፡ ዕለተ ፡ አሐተ ፡ ወሦዐ ፡ ባቲ ፡ በከመ ፡ ኵሉ ፡ ዘይሠውዕ ፡ በመዋዕለ ፡ ቀዳሚያት ፡ ወጸውዐ ፡ ስማ ፡ ቶሳከ ፡ እስመ ፡ ተወሰከት ፡ ይእቲ ፡ ዕለት ፡ ወለቀዳሚያት ፡ ጸውዖን ፡ በዓለ ።",
+      "portugues": "E fez ali ainda um dia, e sacrificou nele conforme tudo o que sacrificava nos dias anteriores; e chamou o seu nome Tosaka, pois aquele dia foi acrescentado; e aos anteriores chamou festa."
+    },
+    {
+      "unidade": "32:28",
+      "geez": "ወከመዝ ፡ ያስተርኢ ፡ ውእቱ ፡ ከመ ፡ ትኩን ፡ ወጽሑፍ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ። በእንተዝ ፡ ተከሥተ ፡ ሎቱ ፡ ከመ ፡ ይግበራ ፡ ወከመ ፡ ይወስክ ፡ ዲበ ፡ ሰብዑ ፡ መዋዕለ ፡ በዓል ፡ ኪያሃ ፡",
+      "portugues": "E assim se manifestou ele, que ela fosse; e [está] escrito nas tábuas do céu. Por isso lhe foi revelado que a fizesse e que a acrescentasse aos sete dias da festa."
+    },
+    {
+      "unidade": "32:29",
+      "geez": "ወተጸውዐ ፡ ስማ ፡ ቶሳከ ፡ እስመ ፡ እንተ ፡ ያዐርጉ ፡ ይእቲ ፡ በስምዐ ፡ መዋዕለ ፡ በዓል ፡ በከመ ፡ ኆልቈ ፡ መዋዕል ፡ ዘዓመት ፡",
+      "portugues": "E foi chamado o seu nome Tosaka, pois ela [é aquela] que fazem subir[?] no testemunho dos dias da festa, segundo o número dos dias do ano."
+    },
+    {
+      "unidade": "32:30",
+      "geez": "ወበሌሊት ፡ አመ ፡ ዕሥራ ፡ ወሠሉሱ ፡ ለዝ ፡ ወርኅ ፡ ሞተት ፡ ዲቦራ ፡ ሐፃኒተ ፡ ርብቃ ፡ ወቀበርዋ ፡ መትሕተ ፡ ሀገር ፡ ታሕተ ፡ ባላን ፡ ዘፈለግ ፡ ወጸውዐ ፡ ስሞ ፡ ለውእቱ ፡ መካን ፡ ፈለገ ፡ ዲቦራ ፡ ወበላኖንሃ ፡ በላኖን ፡ ለሐ ፡ ዲቦራ ።",
+      "portugues": "E de noite, no dia vinte e três deste mês, morreu Dibora, ama de Rebqa; e sepultaram-na abaixo da cidade, debaixo do balan[?] do rio; e chamou o nome daquele lugar Rio de Dibora, e o balanon, Balanon do Luto de Dibora."
+    },
+    {
+      "unidade": "32:31",
+      "geez": "ወሖረት ፡ ርብቃ ፡ ወገብአት ፡ ውስተ ፡ ቤት ፡ ኀበ ፡ አቡሁ ፡ ይስሐቅ ። ወፈነወ ፡ ያዕቆብ ፡ በእዴሃ ፡ አብሐኰ ፡ ወደቤላተ ፡ ወአባግዐ ፡ ከመ ፡ ትግበር ፡ ለአቡሁ ፡ መብልዐ ፡ ዘከመ ፡ ይፈቅድ ።",
+      "portugues": "E Rebqa foi e voltou para a casa, para junto do pai dele, Yeshaq. E Yaaqob enviou pela mão dela carneiros, bodes e ovelhas, para que ela fizesse para o pai dele comida como ele quer."
+    },
+    {
+      "unidade": "32:32",
+      "geez": "ወሖረ ፡ እምድኅሬሃ ፡ ለእሙ ፡ እስከ ፡ ቀርበ ፡ ምድረ ፡ ከብራታን ፡ ወኀደረ ፡ ህየ ።",
+      "portugues": "E foi atrás da sua mãe até chegar perto da terra de Kabratan, e habitou ali."
+    },
+    {
+      "unidade": "32:33",
+      "geez": "ወወለደት ፡ ራሔል ፡ በሌሊት ፡ ወልደ ፡ ወጸውዐት ፡ ስሞ ፡ ወልደ ፡ ሕማምየ ፡ እስመ ፡ ዐጸበት ፡ ሶበ ፡ ትወልዶ ፡ ወአቡሁሰ ፡ ጸውዐ ፡ ስሞ ፡ ብንያምሃ ። አመ ፡ ዐሡሩ ፡ ወአሚሩ ፡ ለወርኅ ፡ ሳምን ። በዓመት ፡ አሐዱ ፡ ዘሱባዔ ፡ ሳድስ ፡ ዘዝንቱ ፡ ኢዮቤልውን ።",
+      "portugues": "E Rahel deu à luz de noite um filho, e chamou o seu nome Filho da Minha Dor, pois teve dificuldade quando o dava à luz; mas o seu pai chamou o seu nome Benyam, no dia onze do oitavo mês, no primeiro ano da sexta semana deste jubileu."
+    },
+    {
+      "unidade": "32:34",
+      "geez": "ወሞተት ፡ በህየ ፡ ራሔል ፡ ወተቀብረት ፡ ውስተ ፡ ምድረ ፡ ኤፍራታ ፡ እንተ ፡ ይእቲ ፡ ቤተ ፡ ልሔም ። ወሐነጸ ፡ ያዕቆብ ፡ ውስተ ፡ መቃብረ ፡ ራሔል ፡ ሐውልተ ፡ ውስተ ፡ ፍኖት ፡ ላዕለ ፡ መቃብሪሃ ።",
+      "portugues": "E Rahel morreu ali e foi sepultada na terra de Efrata, que é Beta Lehem. E Yaaqob construiu sobre o sepulcro de Rahel uma coluna, no caminho, sobre o seu sepulcro."
+    }
+  ]
+}

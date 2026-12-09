@@ -1,0 +1,117 @@
+{
+  "data": "2026-12-08",
+  "autorizacoes": [
+    "F35",
+    "F36",
+    "F43"
+  ],
+  "fonte": "Ran HaCohen/Universidade de Tel Aviv, transcrição segundo VanderKam 1989",
+  "informacao": "https://www.tau.ac.il/~hacohen/Jubil/InformationVdK.html",
+  "condicoes": "Fonte declara fair use e anuência de VanderKam; não licença aberta geral; aparato extenso omitido. Somente texto etíope no TXT derivado.",
+  "extracao": "Entidades HTML decodificadas, marcas removidas; cada versículo é o número seguido do trecho etíope contínuo, agora com os colchetes da transcrição mantidos dentro do trecho. O mesmo procedimento reproduz byte a byte os TXT já recebidos dos capítulos 7 a 11.",
+  "capitulos": [
+    {
+      "capitulo": 32,
+      "versiculos_distintos": 34,
+      "registros_recebidos": 34,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2032.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-32.html",
+          "bytes": 52700,
+          "sha256": "61bbdd5cadb914e0a113cf96683a7e94ea857521e77fae55bd0f94d4375fbfc0"
+        },
+        {
+          "arquivo": "jubileus-32-geez.txt",
+          "bytes": 10892,
+          "sha256": "64efe8b82677469c80554dc73481e97c125fff98a89f4f5b6613809bfcf37c6e"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar.",
+      "ajuste_de_extracao": "Depois de 32:29 a página tem um marcador solto, 16 seguido de ።, antes da coluna inglesa; o extrator o leu como registro 32:16 repetido. O registro foi retirado; nenhuma palavra etíope muda."
+    },
+    {
+      "capitulo": 33,
+      "versiculos_distintos": 23,
+      "registros_recebidos": 23,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2033.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-33.html",
+          "bytes": 38243,
+          "sha256": "fe2fcaaab405f09c3509c3f3f5fee41f9fa01c37f14e192644f5d3ab8f6e4d34"
+        },
+        {
+          "arquivo": "jubileus-33-geez.txt",
+          "bytes": 7329,
+          "sha256": "65f9653563c9052c2214efb25a46852bea3c28b28f43aa7fe7ace12b91a600d0"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar.",
+      "continuacao_anexada": "33:9. Na página, o fim de 33:9 (de ወኵሉ ፡ ሰብእ até እግዚአብሔር ።) está numa nova linha da tabela, antes do número 10; o extrator o deixou sem número, e ele foi anexado ao registro 33:9 do TXT, como na coluna inglesa da página."
+    },
+    {
+      "capitulo": 34,
+      "versiculos_distintos": 21,
+      "registros_recebidos": 21,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2034.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-34.html",
+          "bytes": 36870,
+          "sha256": "7926b51683fe60d53d614e3eff5024202ee5106c1654a54d5a83c05ec338739a"
+        },
+        {
+          "arquivo": "jubileus-34-geez.txt",
+          "bytes": 7275,
+          "sha256": "d82f2090ffd0467267f221a345ee26f244d407f44b4f24080269ac7c981cebdc"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar.",
+      "ajuste_de_extracao": "34:20. A transcrição traz [ ኔኤማን ፡ ?] com ponto de interrogação; o extrator parou no ?, e o resto de 34:20 (até ኢያስከ ፡) foi anexado ao registro, com o colchete e o ? como estão na página."
+    },
+    {
+      "capitulo": 35,
+      "versiculos_distintos": 27,
+      "registros_recebidos": 27,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2035.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-35.html",
+          "bytes": 47292,
+          "sha256": "fd49e62c7090814770525e48756c9cf29c26f16aba8a58367721cec5feebbeaf"
+        },
+        {
+          "arquivo": "jubileus-35-geez.txt",
+          "bytes": 10547,
+          "sha256": "e269a178914a267978e0598877077be84a27aee3c429f19dbac93cf602a8dbb9"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar."
+    },
+    {
+      "capitulo": 36,
+      "versiculos_distintos": 24,
+      "registros_recebidos": 24,
+      "duplicacao_recebida": null,
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2036.html",
+      "arquivos": [
+        {
+          "arquivo": "jubileus-36.html",
+          "bytes": 39470,
+          "sha256": "6ebad577eccc37dcd3bff6e3f5d2c25e4e2df175f08eb6a04c64306e8d9c1056"
+        },
+        {
+          "arquivo": "jubileus-36-geez.txt",
+          "bytes": 8608,
+          "sha256": "f3229a7c2f0dc637f3e2fc7a6c57a22abcbb9bd938a93b90ee0f28b67be0ab58"
+        }
+      ],
+      "estado_ao_receber": "Extraído; conferência e análise por realizar."
+    }
+  ]
+}

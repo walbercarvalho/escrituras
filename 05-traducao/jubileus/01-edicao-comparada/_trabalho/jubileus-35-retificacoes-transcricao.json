@@ -1,0 +1,74 @@
+[
+  {
+    "unidade": "35:3",
+    "recebido": "ታአሞሪ",
+    "trabalho": "ታአምሪ",
+    "fonte": "CSCO510 p.190/PDF207, linha 15, ampliação a 6x; lema do aparato ታአምሪ (-ርኒ 9 17)",
+    "motivo": "Terceira letra ም, de sexta ordem, igual à de እምዕለተ na mesma linha: tu sabes.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 32-36 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "35:4",
+    "recebido": "ኢይግብር",
+    "trabalho": "ኢይገብር",
+    "fonte": "CSCO510 p.191/PDF208, linha 2, ampliação a 8x; lema do aparato ኢይገብር (እገብር 20)",
+    "motivo": "Letra ገ, de primeira ordem, igual à de ነገረ na mesma linha: imperfeito.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 32-36 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "35:9",
+    "recebido": "እምሕሎ",
+    "trabalho": "አምሕሎ",
+    "fonte": "CSCO510 p.192/PDF209, linha 7, ampliação a 6x; sem lema; a mesma forma em 35:15",
+    "motivo": "Primeira letra አ, igual à de አስተበቍዕ na mesma linha: faz jurar.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 32-36 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "35:12",
+    "recebido": "ምእካራን",
+    "trabalho": "እምካራን",
+    "fonte": "CSCO510 p.193/PDF210, linha 3, ampliação a 6x; sem lema",
+    "motivo": "Letras na ordem እም, como em እምካራን na linha 6: de Karan.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 32-36 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "35:17",
+    "recebido": "ወአንተኒ",
+    "trabalho": "ወአንቲኒ",
+    "fonte": "CSCO510 p.194/PDF211, linha 8, ampliação a 9x; sem lema",
+    "motivo": "Letra ቲ, igual à de ወአንቲኒ em 35:3 e 35:15: tu, feminino.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 32-36 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "35:18",
+    "recebido": "ወለአክት",
+    "trabalho": "ወለአከት",
+    "fonte": "CSCO510 p.194/PDF211, linha 10, ampliação a 9x; sem lema",
+    "motivo": "Letra ከ, de primeira ordem, igual à de ወክቡር na linha 9: e Rebqa mandou.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 32-36 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "35:20",
+    "recebido": "ላእሌክሙ",
+    "trabalho": "ላዕሌክሙ",
+    "fonte": "CSCO510 p.195/PDF212, linha 3, ampliação a 9x; lema do aparato ላዕሌክሙ",
+    "motivo": "Letra ዕ, igual à de ላዕሌየ: sobre vós.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 32-36 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "35:24",
+    "recebido": "መዋዕል",
+    "trabalho": "መዋዕለ",
+    "fonte": "CSCO510 p.196/PDF213, linha 3, ampliação a 7x; sem lema",
+    "motivo": "Última letra ለ, de primeira ordem, igual à de ልዑለ na linha 1: construto.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 32-36 contra o impresso, antes da tradução"
+  }
+]

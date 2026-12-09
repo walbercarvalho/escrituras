@@ -34,6 +34,8 @@ def vale(chave, cap, depois):
     regra = NOMES[chave][2]
     if chave == "Sala" and depois.startswith(" Sadimaw"):
         return False
+    if chave == "Robel" and cap == 34 and depois.startswith(" e Tamnatares"):
+        return False  # 34:8: Robel aqui é cidade, não o filho de Leya
     if not regra:
         return True
     if regra.startswith("<"):

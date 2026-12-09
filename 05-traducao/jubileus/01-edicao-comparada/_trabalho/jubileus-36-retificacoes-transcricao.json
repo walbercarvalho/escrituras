@@ -1,0 +1,29 @@
+[
+  {
+    "unidade": "36:1",
+    "recebido": "ክልዔሆሙ",
+    "trabalho": "ክልኤሆሙ",
+    "fonte": "CSCO510 p.196/PDF213, linha 15, ampliação a 10x; lema do aparato ክልኤሆሙ (ክልኤ 21; om. 38)",
+    "motivo": "Terceira letra ኤ, diferente do ዔ de ዔሳውሃ na mesma linha: os dois.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 32-36 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "36:2",
+    "recebido": "ገራህተ",
+    "trabalho": "ገራሀተ",
+    "fonte": "CSCO510 p.197/PDF214, linha 3, ampliação a 10x pelo leitor auxiliar; lema do aparato ገራሀተ (ገራሀት 58; ሀገረ 63)",
+    "motivo": "Terceira letra ሀ, de primeira ordem, igual à de ሀለዉ na linha 1: o campo.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 32-36 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "36:10",
+    "recebido": "ወበእሳት ፡ በላዒ",
+    "trabalho": "ወበእሳት ፡ ዘይነድድ ፡ በላዒ",
+    "fonte": "CSCO510 p.198/PDF215, linha 16, ampliação a 5x; lema do aparato ዘይነድድ ፡ /በላዒ (tr. 48)",
+    "motivo": "Palavra pulada: com fogo que arde, devorador.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 32-36 contra o impresso, antes da tradução"
+  }
+]

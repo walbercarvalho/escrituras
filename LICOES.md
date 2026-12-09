@@ -453,3 +453,19 @@ Data: 08/12/2026. Em 28:23 o primeiro português ligou os números às palavras 
 ### L073: Nome se procura no glossário pela grafia ge’ez
 
 Data: 08/12/2026. O primeiro português escreveu Mesopotamia e Meelet, formas conhecidas, em vez da leitura das letras: መስጴጦምያ é Maspetomya, diferente de ሜስጴጦምያ, Mespetomya (9:5), e መኤሌት é Maelet. O lote também tem grafias duplas do mesmo nome (Balan e Bala, Siir e Sir, Sawima, Saqima e Saqimon). Procurar o nome no glossário pela grafia ge’ez exata, letra por letra, e não pelo nome que se conhece; grafia diferente ganha entrada própria. Evidência: J27-N10, J29-N18 e GLOSSARIO.md. Limite: a escolha entre grafias do mesmo nome cabe a Walber na aprovação onomástica.
+
+### L074: Colchete fecha a frase; não escolhe leitura
+
+Data: 08/12/2026. O primeiro português pôs entre colchetes palavras que escolhiam uma interpretação: [e afastada] em 33:7, [convém][?] em 33:20 e [no juramento] em 35:15. Este último coincide com a leitura de um só manuscrito (38), posta no texto por Dillmann e Charles. Antes de abrir colchete, perguntar se a frase portuguesa fica de pé sem ele; se fica, a palavra vai para a nota com as leituras possíveis. Evidência: J33-N07, J33-N20, J35-N15 e CSCO511 p.220/PDF257, p.224/PDF261, p.235/PDF272. Limite: quando o português não fecha sem a palavra, o colchete continua necessário.
+
+### L075: A preposição do texto fica, mesmo quando o sentido esperado é outro
+
+Data: 08/12/2026. Em 33:17 o ge’ez tem በማእከለ, no meio, onde se esperaria እማእከለ, do meio; em 35:10 o primeiro português perdeu o እም de እምቅድመ. Nos dois casos o primeiro rascunho traduziu o sentido esperado sem dizer. A preposição escrita vai para o texto; o sentido esperado e quem o adotou vão para a nota. Evidência: J33-N17, J35-N10 e CSCO511 p.222/PDF259. Limite: lapso evidente do impresso segue a regra de transcrição da F37, e não esta.
+
+### L076: Antes de marcar dúvida na pessoa do verbo, lembrar ኢይ-
+
+Data: 08/12/2026. A análise marcou [?] na pessoa de ኢይገብር (35:4), ኢይትኀሠሥ (35:24) e ኢይቀድም (35:26). A negação ኢ com o prefixo da primeira pessoa እ se escreve ኢይ-, igual à terceira pessoa masculina. Nesses casos a forma não decide, e o contexto (quem fala, o que promete) decide; marcar [?] só quando o contexto também deixa as duas leituras. Evidência: J35-N04, J35-N24, J35-N26 e CSCO511 p.231/PDF268, p.237/PDF274. Limite: vale para o imperfeito; no perfeito a pessoa vem no sufixo.
+
+### L077: Gentílico segue o glossário também no feminino e na grafia variante
+
+Data: 08/12/2026. O primeiro português escreveu esmaelitas em 34:11, kananawit e gebtsawit em minúscula em 34:20 e keteu em 36:2, quando o glossário já fixara gentílicos transliterados com maiúscula (Esmaelawiyan em 20:13, Kananawiyan em 14:7, Soryawi em 27:12). Procurar o gentílico pela raiz no glossário, inclusive quando a grafia muda uma letra (እስማኤላዊያን, com ኤ, e እስማዔላዊያን, com ዔ) e quando a forma é feminina. Evidência: J34-N11, J34-N20, J36-N02 e GLOSSARIO.md. Limite: a forma portuguesa corrente desses gentílicos entra só na versão de leitura (F44).

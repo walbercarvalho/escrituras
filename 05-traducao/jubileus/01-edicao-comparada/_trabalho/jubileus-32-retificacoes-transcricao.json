@@ -1,0 +1,29 @@
+[
+  {
+    "unidade": "32:4",
+    "recebido": "ወሡሩ",
+    "trabalho": "ዐሡሩ",
+    "fonte": "CSCO510 p.175/PDF192, linha 15, ampliação a 8x; lema do aparato ዐሡሩ (ዐሠሩ 25)",
+    "motivo": "Primeira letra ዐ, igual à de ዐሡሩ em 32:2 e ዐሠርተ na linha 16: no dia quinze.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 32-36 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "32:21",
+    "recebido": "በኩሉ",
+    "trabalho": "በኵሉ",
+    "fonte": "CSCO510 p.179/PDF196, linha 6, ampliação a 14x; sem lema",
+    "motivo": "Letra ኵ, igual à de ኵሎ nas linhas 5 e 7: em todos os séculos.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 32-36 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "32:29",
+    "recebido": "ዘዓመት ።",
+    "trabalho": "ዘዓመት ፡",
+    "fonte": "CSCO510 p.180/PDF197, linha 10, ampliação a 10x",
+    "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 32-36 contra o impresso, antes da tradução"
+  }
+]

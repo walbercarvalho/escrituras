@@ -690,3 +690,24 @@ Capítulo 5: sete marcas [?] em cinco versículos. Capítulo 6: dezesseis marcas
 | 31:1 | Purificai-vos; voto; removei | [J31-N01](05-traducao/jubileus/01-edicao-comparada/jubileus-31.md#j31-n01) |
 | 31:2 | Derreteram; despedaçou; carvalho | [J31-N02](05-traducao/jubileus/01-edicao-comparada/jubileus-31.md#j31-n02) |
 | 31:15 | Governantes, juízes e chefes | [J31-N15](05-traducao/jubileus/01-edicao-comparada/jubileus-31.md#j31-n15) |
+
+## Jubileus 32-36, 08/12/2026
+
+15 marcas [?] em 14 versículos. Original integral, português, motivo e nota nos índices de [32](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-32-pendencias.json), [33](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-33-pendencias.json), [34](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-34-pendencias.json), [35](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-35-pendencias.json), [36](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-36-pendencias.json). As marcas cobrem a regra do glossário para início do mês (33:1), sujeito não dito ou construção ambígua do ge’ez (32:3, 32:18, 36:15, 36:20), forma ou locução sem verbete no Leslau (32:6 amanhecia, 33:15 vida, 35:8 à toa), sentido em que dicionário e apoio divergem (33:19 acautelar-se, 35:26 fiar-se), forma verbal que admite outra voz (34:5), número ou fração ambígua (34:8), leitura dos manuscritos dividida (32:12) e palavra do texto cujo sentido o contexto estranha (35:22 misericórdia).
+
+| Unidade | Motivo | Nota |
+|---|---|---|
+| 32:3 | Contou; sobre Lewi; encheu as suas mãos | [J32-N03](05-traducao/jubileus/01-edicao-comparada/jubileus-32.md#j32-n03) |
+| 32:6 | Incenso; cada manhã | [J32-N06](05-traducao/jubileus/01-edicao-comparada/jubileus-32.md#j32-n06) |
+| 32:12 | Colheita; quanto ao óleo | [J32-N12](05-traducao/jubileus/01-edicao-comparada/jubileus-32.md#j32-n12) |
+| 32:18 | Onde pisou o rastro | [J32-N18](05-traducao/jubileus/01-edicao-comparada/jubileus-32.md#j32-n18) |
+| 33:1 | Magdaladraef; início do mês | [J33-N01](05-traducao/jubileus/01-edicao-comparada/jubileus-33.md#j33-n01) |
+| 33:15 | Vida e perdão | [J33-N15](05-traducao/jubileus/01-edicao-comparada/jubileus-33.md#j33-n15) |
+| 33:19 | A eles; acautelem-se; mancha | [J33-N19](05-traducao/jubileus/01-edicao-comparada/jubileus-33.md#j33-n19) |
+| 34:5 | Os reis; cercaram; arrebataram | [J34-N05](05-traducao/jubileus/01-edicao-comparada/jubileus-34.md#j34-n05) |
+| 34:8 | Prevaleceu; tributo; cinco frutos; Robel e Tamnatares | [J34-N08](05-traducao/jubileus/01-edicao-comparada/jubileus-34.md#j34-n08) |
+| 35:8 | Em vão, à toa | [J35-N08](05-traducao/jubileus/01-edicao-comparada/jubileus-35.md#j35-n08) |
+| 35:22 | Ventre; misericórdia | [J35-N22](05-traducao/jubileus/01-edicao-comparada/jubileus-35.md#j35-n22) |
+| 35:26 | Fia-te em mim; não serei o primeiro | [J35-N26](05-traducao/jubileus/01-edicao-comparada/jubileus-35.md#j35-n26) |
+| 36:15 | Repouse a bênção; perversidade | [J36-N15](05-traducao/jubileus/01-edicao-comparada/jubileus-36.md#j36-n15) |
+| 36:20 | Monte de Kebron; mandamentos que aparecem; divisão | [J36-N20](05-traducao/jubileus/01-edicao-comparada/jubileus-36.md#j36-n20) |
