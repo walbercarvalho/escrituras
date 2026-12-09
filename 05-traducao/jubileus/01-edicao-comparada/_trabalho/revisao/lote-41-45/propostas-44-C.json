@@ -1,0 +1,123 @@
+[
+ {
+  "unidade": "44:1",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "de Karan[?]: a forma do impresso e do glossário; o aparato só tem transposições (ካራን com እስራኤል em 39 42 47 58 e 48; com ቤቱ em 38), nenhum manuscrito com Kebron. Nome pendente para Walber; sem evidência que feche.",
+  "evidencia": "እምካራን, CSCO510 p.229/PDF246 linha 1 e aparato de 44:1; CSCO511 citado na nota",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "44:1",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "no início do terceiro mês[?]: marca da regra do glossário (primeira ocorrência no capítulo); aparato: ካልእ por ሣልስ em 21, + በ em 58, + እምቤቱ depois de ወርኅ em 48.",
+  "evidencia": "በሠርቀ ፡ ሣልስ ፡ ወርኅ, CSCO510 p.229/PDF246 linhas 1-2 e aparato de 44:1",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "44:10",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "O português acrescenta entre colchetes o mínimo para a frase fechar.",
+  "novo": "O português acrescenta entre colchetes o mínimo para a frase fechar. Literal: e para os de animais também; o relativo sem antecedente diante de nome vale aquele de, aqueles de (Leslau za p.629/PDF681: za-lamṣ, leper, lit. that one of leprosy; ʾəlla é o plural, p.17/PDF69), e daí [donos de]. Outras leituras: Littmann, für alle und auch für das Vieh (para todos e também para o gado); o CSCO511 sugere ainda que ለእለ reproduza o grego αὐτῶν, o gado deles. Aparato (CSCO510 p.230/PDF247, ampliado): ለእለ] ለ em 9 38 58, እለ em 12 17 63, ለዕለ em 20, ለነ em 25, ለዘ em 44; ወለእለሂ omitido em 21 35.",
+  "motivo": "A dúvida é real (texto talvez corrompido); a nota passa a dizer o literal, de onde vem [donos de] e as outras leituras.",
+  "evidencia": "ወለእለሂ ፡ እንስሳ, CSCO510 p.230/PDF247 linha 10 (ampliada a 6x) e aparato ampliado a 4x; Leslau za p.629/PDF681 col. a, ʾəlla p.17/PDF69 col. b; CSCO511 p.290/PDF327",
+  "confianca": "média"
+ },
+ {
+  "unidade": "44:13",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "e o CSCO511 p.291/PDF328 recusa as duas emendas.",
+  "novo": "e o CSCO511 p.291/PDF328 recusa as duas emendas. O aparato (CSCO510 p.230/PDF247, ampliado) tem ፍኒሰዊት em 9, ፍኔሰዋተ em 12, ፍኒሰወተ em 17, ፍንሰዊት em 21, ፈኒሳዊት em 38, ፍንሰዋት e formas próximas em 39 48 58, ሲፍነዋት em 20 25 35 44 e ስፍንሰዋት em 42 47; o CSCO511 explica as formas com ሲ- pela troca de lugar de s e fn. Nenhuma traz a cananeia.",
+  "motivo": "O sentido (a fenícia) está na nota pelo CSCO511, mas o nome está pendente para Walber e a forma varia muito; a nota ganha o aparato.",
+  "evidencia": "ወልዳ ፡ ለፍኒሰወት, CSCO510 p.230/PDF247 linha 16 e aparato ampliado a 5x; CSCO511 p.291/PDF328",
+  "confianca": "média"
+ },
+ {
+  "unidade": "44:19",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "serva[?] de Leya",
+  "novo": "criada de Leya",
+  "motivo": "O ለ é da raiz (L089): ለአኪታ é ለአኪት, feminino de laʾāki, servant, com o sufixo -ā; o glossário fixou ለአኪት como criada em 28:3, e o livro usa a mesma palavra em 14:23, 28:20 e 33:2 (criada).",
+  "evidencia": "ለአኪታ, CSCO510 p.231/PDF248 linha 12 (ampliada a 6x) e aparato (ለአኪታ]ልእክታ 12 20 21 35); Leslau laʾaka p.303/PDF355 col. b; GLOSSARIO.md ለአኪት: criada, 28:3 (revisão dos lotes 26-35)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "44:19",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "ለአኪታ: serva[?]. O impresso traz ለአኪታ (PDF248, ampliação revista pelo tradutor), e o aparato registra a variante ልእክት nos manuscritos 12 20 21 35. O Leslau não tem verbete para a forma (buscas por handmaid, maidservant, slave girl e pela transliteração na letra ʾ), e a palavra corrente para serva é አመት (ʾamat p.26/PDF78). O sentido serva vem do contexto e da lista de 28:3; o inglês dá the maid, sem nota.",
+  "novo": "ለአኪታ: criada, como o glossário fixou para ለአኪት em 28:3, e como 14:23 (ለአኪታ), 28:20 (ላእኪታ) e 33:2 (ለአኪተ). O ለ é da raiz, não preposição: ለአኪት é o feminino de laʾāki (Leslau laʾaka p.303/PDF355, col. b: lāʾk, fem. lāʾəkt, messenger, servant, attendant; laʾāki, lāʾki, same), e -ā é o sufixo que antecipa ለልያ, como bet-u la-nəguś, a casa do rei (Leslau la, mesma página, col. a): a criada dela, de Leya. O impresso traz ለአኪታ (CSCO510 p.231/PDF248, linha 12, ampliada), e o aparato registra ልእክታ, da mesma raiz, em 12 20 21 35. Serva é outra palavra, አመት (ʾamat p.26/PDF78), e 28:3 usa as duas: Zalafa, sua serva, [por] criada. O inglês dá the maid.",
+  "motivo": "A marca vinha do verbete não achado; procurada a raiz com o ለ dentro (L089), a forma e o sentido fecham, e a nota corrige a variante (ልእክታ, não ልእክት).",
+  "evidencia": "Leslau p.303/PDF355 col. a (la) e col. b (laʾaka), ampliada a 4x; CSCO510 p.231/PDF248 linha 12 e aparato ampliado a 5x",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "44:19",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota_titulo",
+  "antigo": "Serva",
+  "novo": "Criada",
+  "motivo": "O título repetia a palavra trocada; aplicar só junto com a troca do português.",
+  "evidencia": "nota_titulo atual: Serva",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "44:27",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "serva[?] de Rahel",
+  "novo": "criada de Rahel",
+  "motivo": "Mesma forma de 44:19: ለአኪት, criada, pelo glossário (28:3) e pelo Leslau.",
+  "evidencia": "ለአኪታ, CSCO510 p.232/PDF249 linhas 12-13 e aparato (ለአኪታ]ላእክታ 12; ልእክታ 20 21 25 35, ላአኪታ 39 58); Leslau laʾaka p.303/PDF355 col. b",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "44:27",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "ለአኪታ: serva[?], como 44:19.",
+  "novo": "ለአኪታ: criada, como 44:19 (ለአኪት, feminino de laʾāki, Leslau p.303/PDF355). O aparato tem ላእክታ em 12, ልእክታ em 20 21 25 35 e ላአኪታ em 39 58, todas da raiz lʾk (CSCO510 p.232/PDF249, aparato de 44:27, ampliado).",
+  "motivo": "Acompanha o fechamento de 44:19, com o aparato desta unidade.",
+  "evidencia": "CSCO510 p.232/PDF249 aparato ampliado a 5x; Leslau p.303/PDF355 col. b",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "44:27",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota_titulo",
+  "antigo": "Serva",
+  "novo": "Criada",
+  "motivo": "O título repetia a palavra trocada; aplicar só junto com a troca do português.",
+  "evidencia": "nota_titulo atual: Serva",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "44:33",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "Fica [?].",
+  "novo": "O aparato (CSCO510 p.233/PDF250, ampliado) não decide: 44 omite o ወ antes de ኀምስቱ; 35 58 acrescentam ነፍስ depois de ኀምስቱ (35 também com ወ); 21 acrescenta ወ depois de ኀምስቱ; 20 omite a oração dos que morreram. Fica [?].",
+  "motivo": "A dúvida é real (setenta e cinco ou setenta, e cinco); a nota ganha o aparato, que mostra as duas construções sem resolver.",
+  "evidencia": "ሰብዓ ፡ ወኀምስቱ ፡ እለ ፡ ሞቱ, CSCO510 p.233/PDF250 linha 9 e aparato ampliado a 5x (ወ(ኀምስቱ)] om. 44. ኀምስቱ] + ወ 21; + ነፍስ (+ ወ 35) 35 58. እለ ... ግብጽ²] om. 20)",
+  "confianca": "alta"
+ }
+]

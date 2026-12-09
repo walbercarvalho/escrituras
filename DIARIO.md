@@ -812,3 +812,17 @@ Conferência de F10 no lote V-VII: títulos divinos de II,VI,VII passaram a Mele
 - Apoio inglês lido depois da releitura aramaica, apenas nos segmentos do lote, sem copiar notas ou adotar seus sentidos automaticamente.
 - Markdown, análises, consultas, conferências, pendências, HTML de estudo e leitor atualizados; estante regenerada; tabela de nomes conferida, sem forma nova a alterar. Verificação: 350 registros, 207 notas, 126 marcadores em 99 registros, zero falhas estruturais. Os dados das colunas fora do lote permaneceram iguais ao início.
 - Documentação atualizada; sem nova lição geral neste lote. [Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-XV-XVI-XVII/RELATORIO.md). Próximo: XIX-XX, sem nova parada de avanço pela F54. Revisão integral e aprovação filológica ainda pendentes; HTML sem inspeção visual nesta revisão.
+
+## 09/12/2026: revisão F49 de Jubileus, lote 41-45
+
+- Fonte: CSCO510, p.216-236 (PDF233-253), com o aparato; CSCO511 e Leslau nas páginas citadas no relatório.
+- Método: F50 e F52. Cinco leitores Sonnet fizeram a frente A, um por capítulo, e um leitor Opus a frente C. A sessão principal julgou cada proposta contra o ge’ez.
+- 67 trocas (43 no português, 19 nas notas, 5 em títulos), 36 de 127 versículos com o texto mudado; 1 recusa: 43:1, ወደየ é o verbo pôr, com o ወ da raiz.
+- Retificação F37: ዝየስ para ዝየሰ em 41:14 e 41:15 (CSCO510 p.218/PDF235, linhas 3 e 6, ampliação a 14x; lema "-ሰ] om. 38"; Leslau zəya p.646/PDF698). A partícula -ሰ, porém, estava escondida pela letra trocada.
+- Marcas [?]: de 14 para 11 no lote (43:2 disputa, como 24:19; 44:19 e 44:27 criada, ለአኪት com o ለ da raiz, como 28:3); no livro, de 196 para 193.
+- Termos que ainda escapavam: መበለ governar em 43:19 e 43:23; ተጋአዘ contender em 43:2; እምቅድመ diante em 42:17; -ሰ vertido por mas, com o "e" caído, em 42:4, 42:5, 43:15, 45:6 e 45:10.
+- `contar_e.py` depois da aplicação: 17 avisos, todos falso alarme. Dois títulos de nota repetiam a palavra trocada; acertados pela sessão (L092).
+- Glossário e REVISAO-PENDENTE acertados por gloss_41_45.py e rp_41_45.py. Livro e leitor gerados de novo; verificar.py: 1308 registros, 0 falhas.
+- Relatório: [lote 41-45](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-41-45/RELATORIO.md). Sem lição nova.
+- Próximo: lote 46-50, numa sessão nova.
+

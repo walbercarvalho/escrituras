@@ -52,5 +52,21 @@
     "motivo": "Palavra pulada: diante do nosso Amlak.",
     "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
     "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 37-41 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "41:14",
+    "recebido": "ዝየስ",
+    "trabalho": "ዝየሰ",
+    "fonte": "CSCO510 p.218/PDF235, linha 3, ampliação a 14x; lema do aparato de 41:15 (-ሰ] om. 38); Leslau zəya p.646/PDF698, col. b",
+    "motivo": "Última letra ሰ, igual à de ሰብአ na linha 5 e à de ዝየሰ na linha 6, e não ስ, como a de ተስእልኩ na linha 5: ዝየ, aqui, com a partícula -ሰ, porém; ዝየስ não é forma do dicionário.",
+    "limite": "Apenas arquivos de trabalho alterados; original recebido preservado. Revisão F49, 09/12/2026."
+  },
+  {
+    "unidade": "41:15",
+    "recebido": "ዝየስ",
+    "trabalho": "ዝየሰ",
+    "fonte": "CSCO510 p.218/PDF235, linha 6, ampliação a 14x; lema do aparato de 41:15 (-ሰ] om. 38); Leslau zəya p.646/PDF698, col. b",
+    "motivo": "Última letra ሰ, como em 41:14; o aparato registra a omissão do -ሰ só no ms. 38, o que confirma a partícula no texto-base.",
+    "limite": "Apenas arquivos de trabalho alterados; original recebido preservado. Revisão F49, 09/12/2026."
   }
 ]

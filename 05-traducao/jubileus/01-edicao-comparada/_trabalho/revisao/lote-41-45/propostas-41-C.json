@@ -1,0 +1,13 @@
+[
+ {
+  "unidade": "41:15",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "a emenda não entra no texto.",
+  "novo": "a emenda não entra no texto. O aparato mostra copistas que leram levanta-te e tentaram ajustá-lo ao contexto: acrescentam ንሑር, vamos, depois de ተንሥእ (42 47), ወንሑር (44), ou ንሑር ፡ ከመ depois de ከመ (39 48 58) (CSCO510 p.218/PDF235, aparato de 41:15, ampliado). Goldmann segue o texto; Littmann e Berger aceitam a emenda de Charles; o siríaco omite a ordem (CSCO511 p.272/PDF309). Nenhum manuscrito traz ትንሣእ; a dúvida é de sentido, e a marca fica.",
+  "motivo": "A dúvida é real (o próprio editor julga a forma quase impossível), mas a nota ganha o aparato e o estado da questão.",
+  "evidencia": "ተንሥእ, CSCO510 p.218/PDF235 linha 6 e aparato (ተንሥእ] + ንሑር 42 47; + ወንሑር 44. ከመ²] + ንሑር ፡ ከመ 39 48 58), ampliado a 4x; CSCO511 p.272/PDF309",
+  "confianca": "alta"
+ }
+]

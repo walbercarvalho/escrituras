@@ -56,11 +56,11 @@ Data: 08/12/2026. CSCO510 p.216-220/PDF233-237, imagens abertas na conferência 
 
 ## 41:14
 
-ወፈነወ ፡ ይሁዳ ፡ መሕስአ ፡ በእደ ፡ ኖላዊሁ ፡ አዶላማዊ, e Yehuda mandou o cabrito pela mão do seu pastor, o Adolamawi; ኖላዊ, pastor; አዶላማዊ, gentílico, adulamita, nome novo, Adolamawi. ወኀጥአ, e não [a] achou. ወተስእሎሙ ፡ ለሰብአ ፡ ብሔር, e perguntou aos homens do lugar; ብሔር, lugar, região. እንዘ ፡ ይብል ፡ አይቴ ፡ ሀለወት ፡ ዘማዊት ፡ እንተ ፡ ዝየ, dizendo: Onde está a fornicadora que [estava] aqui? ወይቤልዎ ፡ አልቦ ፡ ዝየስ ፡ ዘማዊት, e disseram-lhe: Não há aqui fornicadora. ወአልብነ ፡ ኀቤነ ፡ ዘማዊተ, e não temos entre nós fornicadora. Termina com ፡.
+ወፈነወ ፡ ይሁዳ ፡ መሕስአ ፡ በእደ ፡ ኖላዊሁ ፡ አዶላማዊ, e Yehuda mandou o cabrito pela mão do seu pastor, o Adolamawi; ኖላዊ, pastor; አዶላማዊ, gentílico, adulamita, nome novo, Adolamawi. ወኀጥአ, e não [a] achou. ወተስእሎሙ ፡ ለሰብአ ፡ ብሔር, e perguntou aos homens do lugar; ብሔር, lugar, região. እንዘ ፡ ይብል ፡ አይቴ ፡ ሀለወት ፡ ዘማዊት ፡ እንተ ፡ ዝየ, dizendo: Onde está a fornicadora que [estava] aqui? ወይቤልዎ ፡ አልቦ ፡ ዝየሰ ፡ ዘማዊት (ዝየሰ: aqui, porém; retificado na revisão F49, era ዝየሰ), e disseram-lhe: Não há aqui fornicadora. ወአልብነ ፡ ኀቤነ ፡ ዘማዊተ, e não temos entre nós fornicadora. Termina com ፡.
 
 ## 41:15
 
-ወገብአ ፡ ወአይድዖ ፡ ከመ ፡ ኀጥአ, e voltou e anunciou-lhe que não [a] achara. ወይቤሎ ፡ ተስእልኩ ፡ ሰብአ ፡ ብሔርኒ, e disse-lhe: Perguntei também aos homens do lugar. ወይቤሉኒ ፡ አልቦ ፡ ዝየስ ፡ ዘማዊተ, e disseram-me: Não há aqui fornicadora; ዘማዊተ, acusativo, como 41:14. ወይቤ ፡ ተንሥእ ፡ ከመ ፡ ኢንኩን ፡ ለስላቅ, e [Yehuda] disse: Levanta-te, para que não sejamos para escárnio; ስላቅ, escárnio, zombaria; ተንሥእ, levanta-te, ou: deixa-a; a conferir.
+ወገብአ ፡ ወአይድዖ ፡ ከመ ፡ ኀጥአ, e voltou e anunciou-lhe que não [a] achara. ወይቤሎ ፡ ተስእልኩ ፡ ሰብአ ፡ ብሔርኒ, e disse-lhe: Perguntei também aos homens do lugar. ወይቤሉኒ ፡ አልቦ ፡ ዝየሰ ፡ ዘማዊተ (retificado na revisão F49, era ዝየሰ), e disseram-me: Não há aqui fornicadora; ዘማዊተ, acusativo, como 41:14. ወይቤ ፡ ተንሥእ ፡ ከመ ፡ ኢንኩን ፡ ለስላቅ, e [Yehuda] disse: Levanta-te, para que não sejamos para escárnio; ስላቅ, escárnio, zombaria; ተንሥእ, levanta-te, ou: deixa-a; a conferir.
 
 ## 41:16
 

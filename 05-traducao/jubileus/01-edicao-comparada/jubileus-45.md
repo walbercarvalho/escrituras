@@ -27,7 +27,7 @@ E Yosef veio ao encontro do seu pai Yaaqob, na terra de Gesem, e abraçou o pesc
 
 ወይቤሎ ፡ እስራኤል ፡ ለዮሴፍ ፡ እሙት ፡ ይእዜሰ ፡ እምዘ ፡ ርኢኩከ ፡ ወይእዜኒ ፡ ይትባረክ ፡ እግዚአብሔር ፡ አምላከ ፡ እስራኤል ፡ ወአምላከ ፡ አብርሃም ፡ ወአምላከ ፡ ይስሐቅ ፡ ዘኢከልአ ፡ ምሕረቶ ፡ ወሣህሎ ፡ እምገብሩ ፡ ያዕቆብ ።
 
-E Esrael disse a Yosef: Morra eu agora, depois que te vi. E agora seja bendito Egziabher, Deus de Esrael, e Deus de Abreham, e Deus de Yeshaq, que não reteve a sua misericórdia e a sua clemência do seu servo Yaaqob.
+E Esrael disse a Yosef: Morra eu agora, porém, depois que te vi. E agora seja bendito Egziabher, Deus de Esrael, e Deus de Abreham, e Deus de Yeshaq, que não reteve a sua misericórdia e a sua clemência do seu servo Yaaqob.
 
 [Nota J45-N03](#j45-n03)
 
@@ -51,7 +51,7 @@ E Yosef e os seus irmãos comeram pão diante do pai deles e beberam vinho, e Ya
 
 ወወሀቦ ፡ ዮሴፍ ፡ ለአቡሁ ፡ ወለአኀዊሁ ፡ ሀብተ ፡ ከመ ፡ ይኅድሩ ፡ ምድረ ፡ ጌሤም ፡ ወውስተ ፡ ራሜሲኖ ፡ ወኵሎ ፡ አድያሚሃ ፡ ሎሙ ፡ ዘይኴንኑ ፡ በቅድሜሁ ፡ ለፈርዖን ። ወኀደረ ፡ እስራኤል ፡ ወውሉዱ ፡ ምድረ ፡ ጌሤም ፡ ምሥናዪሃ ፡ ለምድረ ፡ ግብጽ ፡ ወእስራኤልሰ ፡ ወልደ ፡ ምእት ፡ ወሠላሳ ፡ ዓመት ፡ አመ ፡ ቦአ ፡ ውስተ ፡ ግብጽ ፡
 
-E Yosef deu ao seu pai e aos seus irmãos, como dom, que habitassem a terra de Gesem, e em Ramesino, e todos os seus arredores, para eles, que governassem diante do Faron. E Esrael e os seus filhos habitaram a terra de Gesem, a melhor da terra do Gebts; e Esrael [era] filho de cento e trinta anos quando entrou no Gebts.
+E Yosef deu ao seu pai e aos seus irmãos, como dom, para que habitassem a terra de Gesem, e em Ramesino, e todos os seus arredores, para eles, que governassem diante do Faron. E Esrael e os seus filhos habitaram a terra de Gesem, a melhor da terra do Gebts; e Esrael, porém, [era] filho de cento e trinta anos quando entrou no Gebts.
 
 [Nota J45-N06](#j45-n06)
 
@@ -83,7 +83,7 @@ E completaram-se os anos de fome. E Yosef deu às nações que [estavam] na terr
 
 እስመ ፡ በሰብዓቱ ፡ ዓመታተ ፡ ዐባር ። ኢሰቀየ ፡ ዘእንበለ ፡ ውኁዳት ፡ መካን ፡ ኀበ ፡ ድንጋገ ፡ ፈለግ ፡ ወይእዜሰ ፡ መልአ ። ወዘርኡ ፡ ግብጽ ፡ ምድረ ፡ ወፈርየት ፡ ብዙኀ ፡ ሠናየ ፡ በውእቱ ፡ ዓመት ፡
 
-Pois nos sete anos de fome não regou senão poucos lugares junto à margem do rio; mas agora encheu. E [os do] Gebts semearam a terra, e ela frutificou muito bem naquele ano.
+Pois nos sete anos de fome não regou senão poucos lugares junto à margem do rio; e agora, porém, encheu. E [os do] Gebts semearam a terra, e ela frutificou muito bem naquele ano.
 
 [Nota J45-N10](#j45-n10)
 
@@ -115,7 +115,7 @@ E Esrael viveu na terra do Gebts dezessete anos, e todos os dias que viveu foram
 
 ወባረኮሙ ፡ እስራኤል ፡ ለውሉዱ ፡ ዘእንበለ ፡ ይሙት ፡ ወነገሮሙ ፡ ኵሎ ፡ ዘኮነ ፡ ይረክቦሙ ፡ በምድረ ፡ ግብጽ ፡ ወበደኃሪ ፡ መዋዕል ፡ ዘከመ ፡ ይመጽእ ፡ ላዕሌሆሙ ፡ አይድዖሙ ፡ ወባረኮሙ ። ወወሀቦ ፡ ለዮሴፍ ፡ ክልኤተ ፡ መክፈልተ ፡ በዲበ ፡ ምድር ፡
 
-E Esrael abençoou os seus filhos antes de morrer, e contou-lhes tudo o que lhes havia de acontecer na terra do Gebts; e nos últimos dias, como viria sobre eles, fez-lhes saber; e abençoou-os. E deu a Yosef duas partes na terra.
+E Esrael abençoou os seus filhos antes de morrer, e contou-lhes tudo o que lhes havia de acontecer na terra do Gebts; e nos últimos dias, como viria sobre eles, fez-lhes saber; e abençoou-os. E deu a Yosef duas partes sobre a terra.
 
 [Nota J45-N14](#j45-n14)
 
@@ -131,7 +131,7 @@ E dormiu com os seus pais, e foi sepultado na caverna dupla, na terra de Kanaan,
 
 ወወሀቦ ፡ ኵሎ ፡ መጻሕፍቲሁ ፡ ወመጻሕፍተ ፡ አበዊሁ ፡ ለሌዊ ፡ ወልዱ ፡ ከመ ፡ ይዕቀቦን ፡ ወከመ ፡ የሐድሶን ፡ ለውሉዱ ፡ እስከ ፡ ዛቲ ፡ ዕለት ።
 
-E deu todos os seus livros e os livros dos seus pais a Lewi, seu filho, para que os guardasse e os renovasse para os seus filhos até este dia.
+E deu todos os seus livros e os livros dos seus pais a Lewi, seu filho, para que os guardasse e para que os renovasse para os seus filhos até este dia.
 
 [Nota J45-N16](#j45-n16)
 
@@ -195,7 +195,7 @@ CSCO510 p.234-236/PDF251-253, 45:9. ፈለግ: rio (Leslau falag p.159/PDF211: r
 
 ### J45-N10: Regar; poucos; margem; frutificar muito bem
 
-CSCO510 p.234-236/PDF251-253, 45:10. ሰቀየ: regou (Leslau saqaya p.511/PDF563: irrigate, water). ውኁዳት: poucos (wəḫudāt p.611/PDF663: few in number). ድንጋገ ፡ ፈለግ: a margem do rio (dəngāg p.137/PDF189: edge, border, bank of a river). O latim abre o versículo com não tinha subido e, e o ge'ez tem a oração positiva mas agora encheu, que o latim não tem; o CSCO511 p.297/PDF334 deixa em aberto onde a oração estava. ብዙኀ ፡ ሠናየ: muito bem; os manuscritos 9 20 35 38 39 42 47 48 58 têm uma forma de trigo no lugar de ሠናየ, e o CSCO511 emenda para bom grão, supondo no hebraico bar ṭôb corrompido em rab ṭôb; o português segue o ge'ez. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.234-236/PDF251-253, 45:10. ሰቀየ: regou (Leslau saqaya p.511/PDF563: irrigate, water). ውኁዳት: poucos (wəḫudāt p.611/PDF663: few in number). ድንጋገ ፡ ፈለግ: a margem do rio (dəngāg p.137/PDF189: edge, border, bank of a river). O latim abre o versículo com não tinha subido e, e o ge'ez tem a oração positiva e agora, porém, encheu, que o latim não tem; o CSCO511 p.297/PDF334 deixa em aberto onde a oração estava. ብዙኀ ፡ ሠናየ: muito bem; os manuscritos 9 20 35 38 39 42 47 48 58 têm uma forma de trigo no lugar de ሠናየ, e o CSCO511 emenda para bom grão, supondo no hebraico bar ṭôb corrompido em rab ṭôb; o português segue o ge'ez. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j45-n11"></a>
 
@@ -207,7 +207,7 @@ CSCO510 p.234-236/PDF251-253, 45:11. ዘሱባዔ ፡ ራብዕ: da quarta seman
 
 ### J45-N12: Quinta parte; quarta parte; ordenança
 
-CSCO510 p.234-236/PDF251-253, 45:12. ኀምስቶ: a quinta [parte] dele, para o rei (Leslau ḫāməs p.262/PDF314: fifth; ḫams: five). እምእክል ፡ ዘዘርኡ: do mantimento que semearam, plural indefinido com valor passivo; o latim tem omnibus, tudo, e o CSCO511 p.298/PDF335 julga que Charles talvez tivesse razão ao emendar para ኵሉ. ራብዕተ ፡ እደ: a quarta parte[?], literal a quarta mão; ራብዕት é ordinal, e o cardinal seria አርባዕተ. O sentido da conta pede quatro partes, que o latim tem (quattuor partes) e o inglês adota com o número em itálico; o CSCO511 supõe que o ordinal entrou por influência de ኀምስቶ e que os algarismos de alguns manuscritos valem como ordinais. O primeiro português pôs quatro partes; o texto fica com o ge'ez, e a dúvida, aberta. ሥርዐት: ordenança (śərʿat p.533/PDF585: ordinance, rule, statute, law). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.234-236/PDF251-253, 45:12. ኀምስቶ: a quinta [parte] dele, para o rei (Leslau ḫāməs p.262/PDF314: fifth; ḫams: five). እምእክል ፡ ዘዘርኡ: do mantimento que semearam, plural indefinido com valor passivo; o latim tem omnibus, tudo, e o CSCO511 p.298/PDF335 julga que Charles talvez tivesse razão ao emendar para ኵሉ. ራብዕተ ፡ እደ: a quarta parte[?], literal a quarta mão; ራብዕት é ordinal, e o cardinal seria አርባዕተ. O sentido da conta pede quatro partes, que o latim tem (quattuor partes) e o inglês adota com o número em itálico; o CSCO511 supõe que o ordinal entrou por influência de ኀምስቶ e que os algarismos de alguns manuscritos valem como ordinais. O Leslau registra a locução: rābəʿta ʾəd, fourth part (rabbəʿa p.460/PDF512, col. b); o texto diz, portanto, um quarto, e a conta pede quatro partes. O aparato (CSCO510 p.235-236/PDF252-253, ampliado) tem ራብዕቱ em 21, እድ por እደ em 9 12 20 21 35 38, እደዊሁ em 44 e እደ omitido em 39 42 47 58, e acrescenta እደ depois de ኀምስቶ em 39c 48 58 (a quinta parte); nenhuma variante de ራብዕተ dá o cardinal. O primeiro português pôs quatro partes; o texto fica com o ge'ez, e a dúvida, aberta. ሥርዐት: ordenança (śərʿat p.533/PDF585: ordinance, rule, statute, law). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j45-n13"></a>
 

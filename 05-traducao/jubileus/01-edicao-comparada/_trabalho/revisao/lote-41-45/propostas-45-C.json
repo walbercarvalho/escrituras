@@ -1,0 +1,24 @@
+[
+ {
+  "unidade": "45:1",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "no início do quarto mês[?]: marca da regra do glossário (primeira ocorrência no capítulo); aparato: እም por አመ em 12, ወርኅ ፡ ራብዕ transposto em 42 47.",
+  "evidencia": "አመ ፡ ሠርቀ ፡ ወርኅ ፡ ራብዕ, CSCO510 p.234/PDF251 linha 2 e aparato de 45:1",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "45:12",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "O primeiro português pôs quatro partes; o texto fica com o ge'ez, e a dúvida, aberta.",
+  "novo": "O Leslau registra a locução: rābəʿta ʾəd, fourth part (rabbəʿa p.460/PDF512, col. b); o texto diz, portanto, um quarto, e a conta pede quatro partes. O aparato (CSCO510 p.235-236/PDF252-253, ampliado) tem ራብዕቱ em 21, እድ por እደ em 9 12 20 21 35 38, እደዊሁ em 44 e እደ omitido em 39 42 47 58, e acrescenta እደ depois de ኀምስቶ em 39c 48 58 (a quinta parte); nenhuma variante de ራብዕተ dá o cardinal. O primeiro português pôs quatro partes; o texto fica com o ge'ez, e a dúvida, aberta.",
+  "motivo": "A dúvida é real (ordinal no texto, cardinal pedido pela conta); a nota ganha o verbete da locução e o aparato.",
+  "evidencia": "ወራብዕተ ፡ እደ, CSCO510 p.236/PDF253 linha 1 e aparato (p.235-236/PDF252-253) ampliado a 4x; Leslau p.460/PDF512 col. b",
+  "confianca": "alta"
+ }
+]

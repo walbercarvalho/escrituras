@@ -19,7 +19,7 @@ E no primeiro ano da terceira semana do quadragésimo quinto jubileu, a fome com
 
 ወዐብረት ፡ ምድር ። ወበምድረ ፡ ግብጽ ፡ ባሕቱ ፡ ቦቱ ፡ ሲሲተ ፡ እስመ ፡ አስተጋብአ ፡ ዮሴፍ ፡ ዘርአ ፡ በምድር ፡ በሰብዐቱ ፡ ዓመት ፡ ዘሠምር ፡ ወዐቀቦ ፡
 
-E a terra secou. Mas na terra do Gebts havia alimento, pois Yosef ajuntara semente na terra nos sete anos de abundância e guardara-a.
+E a terra secou. E na terra do Gebts, porém, havia alimento, pois Yosef ajuntara semente na terra nos sete anos de abundância e guardara-a.
 
 [Nota J42-N02](#j42-n02)
 
@@ -35,7 +35,7 @@ E vieram [os do] Gebts a Yosef para que lhes desse alimento; e ele abriu os dep�
 
 ወሰምዐ ፡ ያዕቆብ ፡ ከመ ፡ ቦቱ ፡ ሲሲተ ፡ ውስተ ፡ ግብጽ ፡ ወፈነወ ፡ ዐሠርተ ፡ ደቆ ፡ ከመ ፡ ይንሥኡ ፡ ሎቱ ፡ ሲሲተ ፡ በግብጽ ፡ ወብንያምሃሰ ፡ ኢፈነወ ። ወበጽሑ ፡ ምስለ ፡ ዘየሐውር ፡
 
-E Yaaqob ouviu que havia alimento no Gebts, e enviou os seus dez filhos para que tomassem para ele alimento no Gebts; mas Benyam não enviou. E chegaram com os que iam.
+E Yaaqob ouviu que havia alimento no Gebts, e enviou os seus dez filhos para que tomassem para ele alimento no Gebts; e Benyam, porém, não enviou. E chegaram com os que iam.
 
 [Nota J42-N04](#j42-n04)
 
@@ -43,7 +43,7 @@ E Yaaqob ouviu que havia alimento no Gebts, e enviou os seus dez filhos para que
 
 ወአእመሮሙ ፡ ዮሴፍ ፡ ወእሙንቱሰ ፡ ኢያእመርዎ ። ወተናገረ ፡ ምስሌሆሙ ፡ ወተስእሎሙ ፡ ወይቤሎሙ ፡ አኮኑ ፡ ሰብአ ፡ ዐይን ፡ አንትሙ ፡ ወመጻእክሙ ፡ ታስተሐይጹ ፡ አሰረ ፡ ምድር ፡ ወዐጸዎሙ ።
 
-E Yosef reconheceu-os, mas eles não o reconheceram. E falou com eles, e interrogou-os, e disse-lhes: Não sois vós espiões, e viestes espreitar os rastos da terra? E encerrou-os.
+E Yosef reconheceu-os, e eles, porém, não o reconheceram. E falou com eles, e interrogou-os, e disse-lhes: Não sois vós espiões, e viestes espreitar os rastos da terra? E encerrou-os.
 
 [Nota J42-N05](#j42-n05)
 
@@ -59,7 +59,7 @@ E depois soltou-os, e reteve Semon só, e os nove irmãos dele enviou.
 
 ወመልአ ፡ አሕስሊሆሙ ፡ ሥርናየ ፡ ወወርቆሙሂ ፡ ወደየ ፡ ሎሙ ፡ ውስተ ፡ አሕስሊሆሙ ፡ ወኢያእመሩ ።
 
-E encheu os sacos deles de trigo, e o ouro deles também lhes pôs nos sacos deles, e eles não o souberam.
+E encheu os sacos deles de trigo, e o ouro deles também lhes pôs nos sacos deles, e eles não [o] souberam.
 
 [Nota J42-N07](#j42-n07)
 
@@ -83,7 +83,7 @@ E subiram da terra do Gebts e chegaram à terra de Kanaan, e contaram ao pai del
 
 ወይቤ ፡ ያዕቆብ ፡ አምከንክሙኒኬ ፡ ወዮሴፍኒ ፡ ኢሀሎ ፡ ወስምዖንሂ ፡ ኢሀሎ ፡ ወብንያምሃኒ ፡ ትነሥእዎ ፡ ላዕሌየኬ ፡ ኮነ ፡ እከይክሙ ።
 
-E Yaaqob disse: Então me deixastes sem filhos! Yosef não existe, e Semon não existe, e Benyam também tomareis! Sobre mim, então, veio a vossa maldade.
+E Yaaqob disse: Então me deixastes sem filhos! E Yosef também não existe, e Semon também não existe, e Benyam também tomareis! Sobre mim, então, veio a vossa maldade.
 
 [Nota J42-N10](#j42-n10)
 
@@ -123,7 +123,7 @@ E os homens do Gebts alimentaram-se dela no primeiro ano da fome.
 
 ወሶበ ፡ ርእየ ፡ እስራኤል ፡ ከመ ፡ ኀየለ ፡ ጥቀ ፡ ዐባር ፡ ውስተ ፡ ምድር ፡ ወአልቦ ፡ ድኂነ ፡ ወይቤ ፡ ለውሉዱ ፡ ሖሩ ፡ ግብኡ ፡ ወንሥኡ ፡ ለነ ፡ ሲሲተ ፡ ኢንሙት ፡
 
-E quando Esrael viu que a fome se fortalecera muito na terra e não havia salvação, disse aos seus filhos: Ide, voltai e tomai para nós alimento, não morramos.
+E quando Esrael viu que a fome se fortalecera muito na terra e não havia salvação, e disse aos seus filhos: Ide, voltai e tomai para nós alimento, não morramos.
 
 [Nota J42-N15](#j42-n15)
 
@@ -139,7 +139,7 @@ E disseram: Não iremos; se o nosso irmão, o menor, não vier conosco, não ire
 
 ወርእየ ፡ እስራኤል ፡ ከመ ፡ እመ ፡ ኢፈነዎ ፡ ምስሌሆሙ ፡ ይትሐጐሉ ፡ ኵሎሙ ፡ እምቅድመ ፡ ዐባር ።
 
-E Esrael viu que, se não o enviasse com eles, pereceriam todos diante da fome.
+E Esrael viu que, se não o enviasse com eles, pereceriam todos por causa da fome.
 
 [Nota J42-N17](#j42-n17)
 
@@ -279,7 +279,7 @@ CSCO510 p.220-224/PDF237-241, 42:11. ደወየ: adoeça (Leslau dawaya p.145/PDF
 
 ### J42-N12: Todo ou cada um; bolsa
 
-CSCO510 p.220-224/PDF237-241, 42:12. ኵሉ: todo, ou cada um. O primeiro português leu a palavra das duas maneiras ao mesmo tempo. O CSCO511 p.280-281/PDF317-318 liga ኵሉ ao sufixo singular de bolsa, cada um na sua bolsa, e lembra que Dillmann, Goldmann e Berger leram todo o dinheiro deles; Charles emendou para ለኵሉ. O texto fica com a ordem do ge'ez, com [?]. ዕቈር: bolsa (Leslau ʿəqʷər p.68/PDF120: bundle, sack, bag); sufixo singular, que só o latim muda para deles. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.220-224/PDF237-241, 42:12. ኵሉ: todo, ou cada um. O primeiro português leu a palavra das duas maneiras ao mesmo tempo. O CSCO511 p.280-281/PDF317-318 liga ኵሉ ao sufixo singular de bolsa, cada um na sua bolsa, e lembra que Dillmann, Goldmann e Berger leram todo o dinheiro deles; Charles emendou para ለኵሉ. O texto fica com a ordem do ge'ez, com [?]. O Leslau dá apoio às duas leituras: ኵሉ antes ou depois de um nome é all, the whole, every, each, e ኵሉ sozinho é everything, everybody (kʷəll- p.281/PDF333). O aparato não decide: ኵሎ em 9 17 39 44 48 (acusativo, ou o advérbio kʷəllo, altogether, completely, do mesmo verbete), ኵሎሙ, todos eles, em 58, omissão em 38, e ዕቈራሙ, a bolsa deles, em 38 (CSCO510 p.222/PDF239, aparato de 42:12, ampliado). ዕቈር: bolsa (Leslau ʿəqʷər p.68/PDF120: bundle, sack, bag); sufixo singular, que só o latim muda para deles. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j42-n13"></a>
 
@@ -307,9 +307,9 @@ CSCO510 p.220-224/PDF237-241, 42:16. Não iremos repetido no começo e no fim, c
 
 <a id="j42-n17"></a>
 
-### J42-N17: Sem escolha difícil
+### J42-N17: Por causa da fome
 
-CSCO510 p.220-224/PDF237-241, 42:17. Comparado com o apoio CSCO511 p.276-283/PDF313-320: sem diferença de sentido que pedisse ajuste.
+CSCO510 p.220-224/PDF237-241, 42:17. Comparado com o apoio CSCO511 p.276-283/PDF313-320: sem diferença de sentido que pedisse ajuste. እምቅድመ ፡ ዐባር: por causa da fome; literal de diante da fome, como 23:18 e 45:8.
 
 <a id="j42-n18"></a>
 

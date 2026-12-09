@@ -27,7 +27,7 @@ E Yaaqob lembrou-se do sonho que viu em Betel, e temeu descer ao Gebts.
 
 ወእንዘ ፡ ይኄሊ ፡ ይልአክ ፡ ለዮሴፍ ፡ ከመ ፡ ይምጻእ ፡ ኀቤሁ ፡ ወኢይረድ ፡ ውእቱ ። ወነበረ ፡ ህየ ፡ ሰቡዐ ፡ ዕለተ ፡ እመቦ ፡ ከመ ፡ ይርአይ ፡ ራእየ ፡ እመ ፡ ይነብር ፡ ወለእመ ፡ ይወርድ ።
 
-E enquanto pensava mandar [dizer] a Yosef que viesse a ele, e que ele não descesse, ficou ali sete dias, se acaso visse uma visão, se ficaria ou se desceria.
+E enquanto pensava mandar [dizer] a Yosef que viesse a ele, e que ele não descesse, e ficou ali sete dias, se acaso visse uma visão, se ficaria e se desceria.
 
 [Nota J44-N03](#j44-n03)
 
@@ -155,7 +155,7 @@ E estes [são] os filhos de Yaaqob e os filhos deles, que Leya deu à luz para Y
 
 ወውሉደ ፡ ዘለፋ ፡ ለአኪታ ፡ ለልያ ፡ ብእሲተ ፡ ያዕቆብ ፡ ዘወለደት ፡ ለያዕቆብ ፡ ጋድሃ ፡ ወአሴርሃ ።
 
-E os filhos de Zalafa, serva[?] de Leya, mulher de Yaaqob, que ela deu à luz para Yaaqob: Gad e Aser.
+E os filhos de Zalafa, criada de Leya, mulher de Yaaqob, que ela deu à luz para Yaaqob: Gad e Aser.
 
 [Nota J44-N19](#j44-n19)
 
@@ -219,7 +219,7 @@ E foram todas as almas de Rahel catorze.
 
 ወውሉደ ፡ ባላ ፡ ለአኪታ ፡ ለራሔል ፡ ብእሲቱ ፡ ለያዕቆብ ፡ ዘወለደት ፡ ለያዕቆብ ፡ ዳንሃ ፡ ወንፍታሌም ።
 
-E os filhos de Bala, serva[?] de Rahel, mulher de Yaaqob, que ela deu à luz para Yaaqob: Dan e Neftalem.
+E os filhos de Bala, criada de Rahel, mulher de Yaaqob, que ela deu à luz para Yaaqob: Dan e Neftalem.
 
 [Nota J44-N27](#j44-n27)
 
@@ -267,7 +267,7 @@ E foram todos os de Rahel vinte e seis.
 
 ወኵሉ ፡ መንፈስ ፡ ዘያዕቆብ ፡ ዘቦአ ፡ ውስተ ፡ ግብጽ ፡ ሰብዓ ፡ መንፈስ ። እሉ ፡ እንከ ፡ ውሉዱ ፡ ወውሉደ ፡ ውሉዱ ፡ ኵሎሙ ፡ ሰብዓ ፡ ወኀምስቱ ፡ እለ ፡ ሞቱ ፡ በግብጽ ፡ ዘእንበለ ፡ ያውስቡ ፡ ወውሉድኒ ፡ አልቦሙ ።
 
-E todo o espírito de Yaaqob que entrou no Gebts: setenta espíritos. Estes, pois, os seus filhos e os filhos dos seus filhos, todos eles setenta; e cinco[?] os que morreram no Gebts antes de casarem, e filhos não tinham.
+E todo o espírito de Yaaqob que entrou no Gebts: setenta espíritos. Estes, pois, os seus filhos e os filhos dos seus filhos, todos eles setenta; e cinco[?] os que morreram no Gebts antes de casarem, e filhos também não tinham.
 
 [Nota J44-N33](#j44-n33)
 
@@ -339,7 +339,7 @@ CSCO510 p.229-233/PDF246-250, 44:9. ወልዶ ፡ ይሁዳሃ: o seu filho Yehu
 
 ### J44-N10: A boa; animais
 
-CSCO510 p.229-233/PDF246-250, 44:10. ሠናይት: a boa, positivo do ge'ez; o inglês dá the best. ወለእለሂ ፡ እንስሳ: e para os [donos de] animais[?] também. O CSCO511 p.290/PDF327 julga o fim do versículo talvez corrompido: as leituras mais antigas seriam corrupção de ወኵሉ, e todo [o gado], e a forma do texto, ወለእለ, uma tentativa posterior de fazer par com ለኵሉ. Dillmann não traduziu o trecho. O português acrescenta entre colchetes o mínimo para a frase fechar.
+CSCO510 p.229-233/PDF246-250, 44:10. ሠናይት: a boa, positivo do ge'ez; o inglês dá the best. ወለእለሂ ፡ እንስሳ: e para os [donos de] animais[?] também. O CSCO511 p.290/PDF327 julga o fim do versículo talvez corrompido: as leituras mais antigas seriam corrupção de ወኵሉ, e todo [o gado], e a forma do texto, ወለእለ, uma tentativa posterior de fazer par com ለኵሉ. Dillmann não traduziu o trecho. O português acrescenta entre colchetes o mínimo para a frase fechar. Literal: e para os de animais também; o relativo sem antecedente diante de nome vale aquele de, aqueles de (Leslau za p.629/PDF681: za-lamṣ, leper, lit. that one of leprosy; ʾəlla é o plural, p.17/PDF69), e daí [donos de]. Outras leituras: Littmann, für alle und auch für das Vieh (para todos e também para o gado); o CSCO511 sugere ainda que ለእለ reproduza o grego αὐτῶν, o gado deles. Aparato (CSCO510 p.230/PDF247, ampliado): ለእለ] ለ em 9 38 58, እለ em 12 17 63, ለዕለ em 20, ለነ em 25, ለዘ em 44; ወለእለሂ omitido em 21 35.
 
 <a id="j44-n11"></a>
 
@@ -357,7 +357,7 @@ CSCO510 p.229-233/PDF246-250, 44:12. ኤኖክ: Enok, a grafia de 10:17; aqui o 
 
 ### J44-N13: Filhos de Semon; Fenisawat
 
-CSCO510 p.229-233/PDF246-250, 44:13. ኢያሙኤል: Iyamuel (Jemuel). ኢያሚን: Iyamin (Jamim). አዎት: Awot (Oade), calcado no Αωδ da LXX. ኢያኪም: Iyakim (Jaquim). ሳአር: Saar (Zoar), como o Σααρ da LXX. ሳውል: Sawl (Saul). ወልዳ ፡ ለፍኒሰወት: filho da Fenisawat[?]: a palavra é o gentílico a fenícia, leitura dos manuscritos mais antigos, que atualiza a cananeia de Gn 46:10; Charles a emendou para cananeia e depois para zefatita, e o CSCO511 p.291/PDF328 recusa as duas emendas. Pela regra do glossário o gentílico fica transliterado. ሰብዓቱ: sete, contando Semon.
+CSCO510 p.229-233/PDF246-250, 44:13. ኢያሙኤል: Iyamuel (Jemuel). ኢያሚን: Iyamin (Jamim). አዎት: Awot (Oade), calcado no Αωδ da LXX. ኢያኪም: Iyakim (Jaquim). ሳአር: Saar (Zoar), como o Σααρ da LXX. ሳውል: Sawl (Saul). ወልዳ ፡ ለፍኒሰወት: filho da Fenisawat[?]: a palavra é o gentílico a fenícia, leitura dos manuscritos mais antigos, que atualiza a cananeia de Gn 46:10; Charles a emendou para cananeia e depois para zefatita, e o CSCO511 p.291/PDF328 recusa as duas emendas. O aparato (CSCO510 p.230/PDF247, ampliado) tem ፍኒሰዊት em 9, ፍኔሰዋተ em 12, ፍኒሰወተ em 17, ፍንሰዊት em 21, ፈኒሳዊት em 38, ፍንሰዋት e formas próximas em 39 48 58, ሲፍነዋት em 20 25 35 44 e ስፍንሰዋት em 42 47; o CSCO511 explica as formas com ሲ- pela troca de lugar de s e fn. Nenhuma traz a cananeia. Pela regra do glossário o gentílico fica transliterado. ሰብዓቱ: sete, contando Semon.
 
 <a id="j44-n14"></a>
 
@@ -391,9 +391,9 @@ CSCO510 p.229-233/PDF246-250, 44:18. መስጴጦምያ: Maspetomya, como o glos
 
 <a id="j44-n19"></a>
 
-### J44-N19: Serva
+### J44-N19: Criada
 
-CSCO510 p.229-233/PDF246-250, 44:19. ለአኪታ: serva[?]. O impresso traz ለአኪታ (PDF248, ampliação revista pelo tradutor), e o aparato registra a variante ልእክት nos manuscritos 12 20 21 35. O Leslau não tem verbete para a forma (buscas por handmaid, maidservant, slave girl e pela transliteração na letra ʾ), e a palavra corrente para serva é አመት (ʾamat p.26/PDF78). O sentido serva vem do contexto e da lista de 28:3; o inglês dá the maid, sem nota. ጋድሃ ፡ ወአሴርሃ: Gad e Aser.
+CSCO510 p.229-233/PDF246-250, 44:19. ለአኪታ: criada, como o glossário fixou para ለአኪት em 28:3, e como 14:23 (ለአኪታ), 28:20 (ላእኪታ) e 33:2 (ለአኪተ). O ለ é da raiz, não preposição: ለአኪት é o feminino de laʾāki (Leslau laʾaka p.303/PDF355, col. b: lāʾk, fem. lāʾəkt, messenger, servant, attendant; laʾāki, lāʾki, same), e -ā é o sufixo que antecipa ለልያ, como bet-u la-nəguś, a casa do rei (Leslau la, mesma página, col. a): a criada dela, de Leya. O impresso traz ለአኪታ (CSCO510 p.231/PDF248, linha 12, ampliada), e o aparato registra ልእክታ, da mesma raiz, em 12 20 21 35. Serva é outra palavra, አመት (ʾamat p.26/PDF78), e 28:3 usa as duas: Zalafa, sua serva, [por] criada. O inglês dá the maid. ጋድሃ ፡ ወአሴርሃ: Gad e Aser.
 
 <a id="j44-n20"></a>
 
@@ -439,9 +439,9 @@ CSCO510 p.229-233/PDF246-250, 44:26. ዐሠርቱ ፡ ወአርባዕቱ: catorz
 
 <a id="j44-n27"></a>
 
-### J44-N27: Serva
+### J44-N27: Criada
 
-CSCO510 p.229-233/PDF246-250, 44:27. ለአኪታ: serva[?], como 44:19. ዳንሃ ፡ ወንፍታሌም: Dan e Neftalem.
+CSCO510 p.229-233/PDF246-250, 44:27. ለአኪታ: criada, como 44:19 (ለአኪት, feminino de laʾāki, Leslau p.303/PDF355). O aparato tem ላእክታ em 12, ልእክታ em 20 21 25 35 e ላአኪታ em 39 58, todas da raiz lʾk (CSCO510 p.232/PDF249, aparato de 44:27, ampliado). ዳንሃ ፡ ወንፍታሌም: Dan e Neftalem.
 
 <a id="j44-n28"></a>
 
@@ -477,7 +477,7 @@ CSCO510 p.229-233/PDF246-250, 44:32. ዕሥራ ፡ ወስድስቱ: vinte e seis
 
 ### J44-N33: Espírito; setenta e cinco
 
-CSCO510 p.229-233/PDF246-250, 44:33. መንፈስ: espírito, palavra diferente de ነፍስ, alma, dos outros totais do capítulo; o texto a usa duas vezes, e o português a mantém. ሰብዓ ፡ ወኀምስቱ: setenta e cinco, ou setenta, e cinco. A forma é a normal de 75, e o primeiro português leu assim; mas as contas do capítulo dão setenta (quarenta e quatro de Leya e vinte e seis de Rahel, como a frase anterior), e os cinco que morreram sem casar estão no texto: os quatro filhos de Dan (44:29) e Ew (44:31). O inglês lê 70, and five who died (CSCO511 p.294/PDF331). A LXX, o latim e o Gênesis etíope dão 75 em Gn 46:27, e Dillmann e Goldmann leram 75 aqui. Fica [?]. ያውስቡ: casarem (Leslau ʾawsaba p.619/PDF671: take a wife, marry). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.229-233/PDF246-250, 44:33. መንፈስ: espírito, palavra diferente de ነፍስ, alma, dos outros totais do capítulo; o texto a usa duas vezes, e o português a mantém. ሰብዓ ፡ ወኀምስቱ: setenta e cinco, ou setenta, e cinco. A forma é a normal de 75, e o primeiro português leu assim; mas as contas do capítulo dão setenta (quarenta e quatro de Leya e vinte e seis de Rahel, como a frase anterior), e os cinco que morreram sem casar estão no texto: os quatro filhos de Dan (44:29) e Ew (44:31). O inglês lê 70, and five who died (CSCO511 p.294/PDF331). A LXX, o latim e o Gênesis etíope dão 75 em Gn 46:27, e Dillmann e Goldmann leram 75 aqui. O aparato (CSCO510 p.233/PDF250, ampliado) não decide: 44 omite o ወ antes de ኀምስቱ; 35 58 acrescentam ነፍስ depois de ኀምስቱ (35 também com ወ); 21 acrescenta ወ depois de ኀምስቱ; 20 omite a oração dos que morreram. Fica [?]. ያውስቡ: casarem (Leslau ʾawsaba p.619/PDF671: take a wife, marry). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j44-n34"></a>
 

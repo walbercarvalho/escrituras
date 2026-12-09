@@ -1,0 +1,123 @@
+[
+  {
+    "unidade": "45:3",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "Morra eu agora, depois",
+    "novo": "Morra eu agora, porém, depois",
+    "motivo": "O -ሰ de ይእዜሰ (አሁን + ሰ) ficou sem par. Critério F51: -ሰ é porém, com vírgulas, como 26:3 (ወርብቃሰ, E Rebqa, porém) e 30:22.",
+    "evidencia": "CSCO510 p.234/PDF251 linha 5-6: እሙት ፡ ይእዜሰ ፡ እምዘ ፡ ርኢኩከ; analise.md 45:3 omite o -ሰ",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "45:6",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "e Esrael [era] filho",
+    "novo": "e Esrael, porém, [era] filho",
+    "motivo": "O -ሰ de ወእስራኤልሰ ficou sem par. Critério F51: -ሰ é porém (26:3, 30:22, 37:14).",
+    "evidencia": "CSCO510 p.235/PDF252 linha 3-4: ወእስራኤልሰ ፡ ወልደ ፡ ምእት",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "45:6",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "como dom, que habitassem",
+    "novo": "como dom, para que habitassem",
+    "motivo": "ከመ ፡ ይኅድሩ é oração final com subjuntivo; o livro verte ከመ por para que nesta mesma frase em 44:9 (ከመ ፡ ይኅድሩ ፡ ህየ, para que habitassem ali) e em 45:9 (ከመ ፡ ይዝርኡ, para que semeassem). Aqui o para caiu.",
+    "evidencia": "CSCO510 p.234/PDF251 linha 17: ሀብተ ፡ ከመ ፡ ይኅድሩ ፡ ምድረ ፡ ጌሤም; 44:9 no dados.json",
+    "confianca": "média"
+  },
+  {
+    "unidade": "45:10",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "mas agora encheu",
+    "novo": "e agora, porém, encheu",
+    "motivo": "ወይእዜሰ tem o ወ (e) e o -ሰ (porém); o português trocou os dois por mas. Critério F51: todo ወ é e, e -ሰ é porém (como 30:22, E se, porém).",
+    "evidencia": "CSCO510 p.235/PDF252 linha 14: ወይእዜሰ ፡ መልአ",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "45:10",
+    "frente": "A",
+    "tipo": "nota",
+    "campo": "nota",
+    "antigo": "a oração positiva mas agora encheu",
+    "novo": "a oração positiva e agora, porém, encheu",
+    "motivo": "Acompanha a troca do português de 45:10.",
+    "evidencia": "nota J45-N10",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "45:14",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "duas partes na terra",
+    "novo": "duas partes sobre a terra",
+    "motivo": "ዲበ ፡ ምድር com በ (በዲበ ፡ ምድር) não tem par. O livro verte በዲበ ፡ ምድር por sobre a terra nas outras ocorrências (4:4, 4:12, 4:15, 4:26, 16:5, 16:8, 16:21, 17:3, 20:2, 20:9, 20:10, 22:22, 22:24, 24:29, 31:7, 36:3, 36:4, 49:18). Aqui virou na terra.",
+    "evidencia": "CSCO510 p.236/PDF253 linha 10-11: ክልኤተ ፡ መክፈልተ ፡ በዲበ ፡ ምድር",
+    "confianca": "média"
+  },
+  {
+    "unidade": "45:16",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "guardasse e os renovasse",
+    "novo": "guardasse e para que os renovasse",
+    "motivo": "O ge'ez repete ከመ: ከመ ፡ ይዕቀቦን ፡ ወከመ ፡ የሐድሶን. A análise (45:16) já traz para que os guardasse e para que os renovasse; o português deixou cair o segundo para que. Conjunção repetida continua repetida.",
+    "evidencia": "CSCO510 p.236/PDF253 linha 15-16: ከመ ፡ ይዕቀቦን ፡ ወከመ ፡ የሐድሶን; aparato 45:16 anota ከመ]ወ 44 só para o primeiro; analise.md 45:16",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "45:3",
+    "frente": "A",
+    "tipo": "achado de transcrição",
+    "campo": "portugues",
+    "antigo": "",
+    "novo": "",
+    "motivo": "Achado sem troca, não é erro de transcrição: ወይእዜኒ ficou E agora, sem também. ይእዜኒ é advérbio fixo e o livro o traduz por agora nas ocorrências com ወ que conferi (10:22, 15:33, 22:7, 24:11, 25:3, 26:2, 27:3, 31:29, 35:14, 36:7, 37:4, 37:6, 40:4). Só o -ኒ depois de substantivo ou pronome vira também (45:7 ጥሪቶሙሂ, 45:8 ሰብአኒ e እንስሳሆሙኒ). Sugiro registrar a convenção para Walber, sem trocar.",
+    "evidencia": "CSCO510 p.234/PDF251 linha 6-7: ወይእዜኒ; dados.json de 10, 15, 22, 24-26, 31, 35-37, 40",
+    "confianca": "baixa"
+  },
+  {
+    "unidade": "45:8",
+    "frente": "A",
+    "tipo": "achado de transcrição",
+    "campo": "portugues",
+    "antigo": "",
+    "novo": "",
+    "motivo": "Achado sem troca: እምቅድመ ፡ ገጸ ፡ ዐባር está por causa da fome em 45:8 (com a nota explicando o literal) e diante da face da fome em 40:4 (mesma expressão, sem nota de idiomatismo). Pela regra do projeto (literal quando o leitor entende), a sessão pode querer uniformizar; não proponho troca.",
+    "evidencia": "CSCO510 p.235/PDF252 linha 7: እምቅድመ ፡ ገጸ ፡ ዐባር; 40:4 no dados.json",
+    "confianca": "baixa"
+  },
+  {
+    "unidade": "45:2",
+    "frente": "A",
+    "tipo": "achado de transcrição",
+    "campo": "portugues",
+    "antigo": "",
+    "novo": "",
+    "motivo": "Achado sem troca: ያዕቆብሃ tem um sufixo -ሃ que não aparece no português nem na análise. O mesmo -ሃ está em ያሬድሃ (4:15), ያዕቆብሃ (26:35) e ይሁዳሃ (44:9), todos sem par no português. Pelo impresso (p.234 linha 4) a forma é essa. Pode ser partícula ou marca de nome estrangeiro; não consultei o Leslau para -ሃ.",
+    "evidencia": "CSCO510 p.234/PDF251 linha 4: አባሁ ፡ ያዕቆብሃ",
+    "confianca": "baixa"
+  },
+  {
+    "unidade": "45:5",
+    "frente": "A",
+    "tipo": "achado de transcrição",
+    "campo": "portugues",
+    "antigo": "",
+    "novo": "",
+    "motivo": "Achado sem troca (ponto pendente de Walber): numeral composto com ወ, ዐሠርተ ፡ ወክልኤተ (45:5, doze), ዐሠርተ ፡ ወሰብዓተ (45:13, dezessete). Mantidos como estão, conforme a decisão do lote; também ምእት ፡ ወሠላሳ (45:6) e ምእት ፡ ወአርብዓ ፡ ወሰብዓቱ (45:13) e a ordem das casas (ordinais de 45:1, 45:11, 45:13) seguem a mesma convenção.",
+    "evidencia": "CSCO510 p.234/PDF251 linha 16; CSCO510 p.236/PDF253 linha 3-5",
+    "confianca": "baixa"
+  }
+]

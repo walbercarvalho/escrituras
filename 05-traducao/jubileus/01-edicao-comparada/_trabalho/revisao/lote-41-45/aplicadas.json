@@ -1,0 +1,605 @@
+[
+  {
+    "cap": "41-A",
+    "indice": 0,
+    "unidade": "41:1",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "jubileu, [na] segunda",
+    "novo": "jubileu, e [na] segunda"
+  },
+  {
+    "cap": "41-A",
+    "indice": 1,
+    "unidade": "41:2",
+    "campo": "portugues",
+    "tipo": "colchetes",
+    "antigo": "E ele a odiou",
+    "novo": "E ele [a] odiou"
+  },
+  {
+    "cap": "41-A",
+    "indice": 2,
+    "unidade": "41:5",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "não seria sua",
+    "novo": "não era sua"
+  },
+  {
+    "cap": "41-A",
+    "indice": 3,
+    "unidade": "41:7",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "não deixou Selom, seu filho, casar",
+    "novo": "não deixou que Selom, seu filho, casasse"
+  },
+  {
+    "cap": "41-A",
+    "indice": 4,
+    "unidade": "41:7",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "ያውስብ: casar (",
+    "novo": "ያውስብ: casasse, subjuntivo depois de ከመ ("
+  },
+  {
+    "cap": "41-A",
+    "indice": 5,
+    "unidade": "41:14",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Não há aqui fornicadora, e não temos",
+    "novo": "Não há aqui, porém, fornicadora, e não temos"
+  },
+  {
+    "cap": "41-A",
+    "indice": 7,
+    "unidade": "41:14",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "ወኀጥአ: e não [a] achou; o ge'ez não tem objeto.",
+    "novo": "ወኀጥአ: e não [a] achou; o ge'ez não tem objeto (Leslau ḫaṭʾa p.268/PDF320: lack, not find, miss, fail)."
+  },
+  {
+    "cap": "41-A",
+    "indice": 8,
+    "unidade": "41:15",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Não há aqui fornicadora.",
+    "novo": "Não há aqui, porém, fornicadora."
+  },
+  {
+    "cap": "41-A",
+    "indice": 9,
+    "unidade": "41:23",
+    "campo": "portugues",
+    "tipo": "colchetes",
+    "antigo": "e achou-o vergonhoso",
+    "novo": "e [o] achou vergonhoso"
+  },
+  {
+    "cap": "41-A",
+    "indice": 10,
+    "unidade": "41:23",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "achou-o vergonhoso (",
+    "novo": "achou [o] vergonhoso ("
+  },
+  {
+    "cap": "41-A",
+    "indice": 11,
+    "unidade": "41:24",
+    "campo": "portugues",
+    "tipo": "colchetes",
+    "antigo": "e não o fez mais",
+    "novo": "e não [o] fez mais"
+  },
+  {
+    "cap": "41-A",
+    "indice": 12,
+    "unidade": "41:26",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "ordena aos filhos de Esrael, e não haja impureza",
+    "novo": "ordena aos filhos de Esrael que não haja impureza"
+  },
+  {
+    "cap": "42-A",
+    "indice": 0,
+    "unidade": "42:2",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Mas na terra do Gebts havia",
+    "novo": "E na terra do Gebts, porém, havia"
+  },
+  {
+    "cap": "42-A",
+    "indice": 1,
+    "unidade": "42:4",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "mas Benyam não enviou",
+    "novo": "e Benyam, porém, não enviou"
+  },
+  {
+    "cap": "42-A",
+    "indice": 2,
+    "unidade": "42:5",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "mas eles não o reconheceram",
+    "novo": "e eles, porém, não o reconheceram"
+  },
+  {
+    "cap": "42-A",
+    "indice": 3,
+    "unidade": "42:10",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Yosef não existe",
+    "novo": "E Yosef também não existe"
+  },
+  {
+    "cap": "42-A",
+    "indice": 4,
+    "unidade": "42:10",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e Semon não existe",
+    "novo": "e Semon também não existe"
+  },
+  {
+    "cap": "42-A",
+    "indice": 5,
+    "unidade": "42:15",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "salvação, disse aos seus filhos",
+    "novo": "salvação, e disse aos seus filhos"
+  },
+  {
+    "cap": "42-A",
+    "indice": 6,
+    "unidade": "42:17",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "pereceriam todos diante da fome",
+    "novo": "pereceriam todos por causa da fome"
+  },
+  {
+    "cap": "42-A",
+    "indice": 7,
+    "unidade": "42:17",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "sem diferença de sentido que pedisse ajuste.",
+    "novo": "sem diferença de sentido que pedisse ajuste. እምቅድመ ፡ ዐባር: por causa da fome; literal de diante da fome, como 23:18 e 45:8."
+  },
+  {
+    "cap": "43-A",
+    "indice": 1,
+    "unidade": "43:4",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Não farão esta coisa",
+    "novo": "Não farão, porém, esta coisa"
+  },
+  {
+    "cap": "43-A",
+    "indice": 2,
+    "unidade": "43:5",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Eis: nós e os nossos sacos; examina",
+    "novo": "Eis: nós e os nossos sacos também; examina"
+  },
+  {
+    "cap": "43-A",
+    "indice": 3,
+    "unidade": "43:5",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e nós e os nossos jumentos seremos escravos",
+    "novo": "e nós e os nossos jumentos também seremos escravos"
+  },
+  {
+    "cap": "43-A",
+    "indice": 4,
+    "unidade": "43:6",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e vós, voltai em paz",
+    "novo": "e vós, porém, voltai em paz"
+  },
+  {
+    "cap": "43-A",
+    "indice": 5,
+    "unidade": "43:7",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "examinava os objetos deles",
+    "novo": "examinava nos objetos deles"
+  },
+  {
+    "cap": "43-A",
+    "indice": 6,
+    "unidade": "43:10",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Eu temo Egziabher",
+    "novo": "Eu, porém, temo Egziabher"
+  },
+  {
+    "cap": "43-A",
+    "indice": 7,
+    "unidade": "43:10",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "vós, ide às vossas casas",
+    "novo": "vós, porém, ide às vossas casas"
+  },
+  {
+    "cap": "43-A",
+    "indice": 8,
+    "unidade": "43:11",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "o teu servo, nosso pai, ama-o",
+    "novo": "o teu servo também, nosso pai, ama-o"
+  },
+  {
+    "cap": "43-A",
+    "indice": 9,
+    "unidade": "43:11",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e a alma dele está atada",
+    "novo": "e a alma dele também está atada"
+  },
+  {
+    "cap": "43-A",
+    "indice": 10,
+    "unidade": "43:15",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "mas eles não o reconheceram",
+    "novo": "e eles, porém, não o reconheceram"
+  },
+  {
+    "cap": "43-A",
+    "indice": 11,
+    "unidade": "43:15",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "Mas eles não o reconheceram está no impresso.",
+    "novo": "E eles, porém, não o reconheceram está no impresso."
+  },
+  {
+    "cap": "43-A",
+    "indice": 12,
+    "unidade": "43:16",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "enquanto os olhos do meu irmão Benyam também estão vendo",
+    "novo": "e enquanto os olhos do meu irmão Benyam também estão vendo"
+  },
+  {
+    "cap": "43-A",
+    "indice": 13,
+    "unidade": "43:19",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "como pai para o Faron",
+    "novo": "como pai do Faron"
+  },
+  {
+    "cap": "43-A",
+    "indice": 14,
+    "unidade": "43:19",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "eu governe na sua casa",
+    "novo": "eu domine na sua casa"
+  },
+  {
+    "cap": "43-A",
+    "indice": 15,
+    "unidade": "43:19",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "እመብል: governe, como o glossário (40:8).",
+    "novo": "እመብል: domine, como o glossário (40:8, 10:6 e 19:28)."
+  },
+  {
+    "cap": "43-A",
+    "indice": 16,
+    "unidade": "43:19",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "como, igual ao ὡς da LXX e ao sicut do latim (CSCO511 p.287/PDF324).",
+    "novo": "como, igual ao ὡς da LXX e ao sicut do latim (CSCO511 p.287/PDF324). አቡሁ ፡ ለፈርዖን: o pai do Faron, genitivo com sufixo, como ቤቶ ፡ ለዮሴፍ em 43:8; o inglês dá a father to the pharaoh (CSCO511 p.287/PDF324)."
+  },
+  {
+    "cap": "43-A",
+    "indice": 17,
+    "unidade": "43:23",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "e governa sobre toda a terra do Gebts",
+    "novo": "e domina sobre toda a terra do Gebts"
+  },
+  {
+    "cap": "44-A",
+    "indice": 0,
+    "unidade": "44:3",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "descesse, ficou ali",
+    "novo": "descesse, e ficou ali"
+  },
+  {
+    "cap": "44-A",
+    "indice": 1,
+    "unidade": "44:3",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "se ficaria ou se desceria",
+    "novo": "se ficaria e se desceria"
+  },
+  {
+    "cap": "44-A",
+    "indice": 2,
+    "unidade": "44:33",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e filhos não tinham",
+    "novo": "e filhos também não tinham"
+  },
+  {
+    "cap": "45-A",
+    "indice": 0,
+    "unidade": "45:3",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Morra eu agora, depois",
+    "novo": "Morra eu agora, porém, depois"
+  },
+  {
+    "cap": "45-A",
+    "indice": 1,
+    "unidade": "45:6",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e Esrael [era] filho",
+    "novo": "e Esrael, porém, [era] filho"
+  },
+  {
+    "cap": "45-A",
+    "indice": 2,
+    "unidade": "45:6",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "como dom, que habitassem",
+    "novo": "como dom, para que habitassem"
+  },
+  {
+    "cap": "45-A",
+    "indice": 3,
+    "unidade": "45:10",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "mas agora encheu",
+    "novo": "e agora, porém, encheu"
+  },
+  {
+    "cap": "45-A",
+    "indice": 4,
+    "unidade": "45:10",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "a oração positiva mas agora encheu",
+    "novo": "a oração positiva e agora, porém, encheu"
+  },
+  {
+    "cap": "45-A",
+    "indice": 5,
+    "unidade": "45:14",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "duas partes na terra",
+    "novo": "duas partes sobre a terra"
+  },
+  {
+    "cap": "45-A",
+    "indice": 6,
+    "unidade": "45:16",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "guardasse e os renovasse",
+    "novo": "guardasse e para que os renovasse"
+  },
+  {
+    "cap": "41-C",
+    "indice": 0,
+    "unidade": "41:15",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "a emenda não entra no texto.",
+    "novo": "a emenda não entra no texto. O aparato mostra copistas que leram levanta-te e tentaram ajustá-lo ao contexto: acrescentam ንሑር, vamos, depois de ተንሥእ (42 47), ወንሑር (44), ou ንሑር ፡ ከመ depois de ከመ (39 48 58) (CSCO510 p.218/PDF235, aparato de 41:15, ampliado). Goldmann segue o texto; Littmann e Berger aceitam a emenda de Charles; o siríaco omite a ordem (CSCO511 p.272/PDF309). Nenhum manuscrito traz ትንሣእ; a dúvida é de sentido, e a marca fica."
+  },
+  {
+    "cap": "42-C",
+    "indice": 0,
+    "unidade": "42:12",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "O texto fica com a ordem do ge'ez, com [?].",
+    "novo": "O texto fica com a ordem do ge'ez, com [?]. O Leslau dá apoio às duas leituras: ኵሉ antes ou depois de um nome é all, the whole, every, each, e ኵሉ sozinho é everything, everybody (kʷəll- p.281/PDF333). O aparato não decide: ኵሎ em 9 17 39 44 48 (acusativo, ou o advérbio kʷəllo, altogether, completely, do mesmo verbete), ኵሎሙ, todos eles, em 58, omissão em 38, e ዕቈራሙ, a bolsa deles, em 38 (CSCO510 p.222/PDF239, aparato de 42:12, ampliado)."
+  },
+  {
+    "cap": "43-C",
+    "indice": 0,
+    "unidade": "43:2",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "e contende com eles[?],",
+    "novo": "e disputa com eles,"
+  },
+  {
+    "cap": "43-C",
+    "indice": 1,
+    "unidade": "43:2",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "ወተጋአዞሙ: contende com eles[?]; o Leslau dá para a forma tagāʾaza quarrel, dispute with one another, contend, object, speak ill of, e o sentido de repreender para o radical simples gəʾza (p.174/PDF226); o inglês dá reprimand, e o CSCO511 p.283/PDF320 recusa a emenda de Charles para agarra-os.",
+    "novo": "ወተጋአዞሙ: disputa com eles, como o glossário fixou para ተጋአዘ em 24:19 (disputar; contender fica para ተባአሰ). O Leslau dá para a forma tagāʾaza quarrel, strive, dispute with one another, contend, object, argue, speak ill of, e o sentido de repreender (chide, reproach) para o radical simples gəʾza (p.174/PDF226, col. a). O aparato tem ተገአዞሙ em 20 35 44 58 63 (CSCO510 p.224/PDF241, aparato de 43:2, ampliado), forma que o mesmo verbete dá como passivo de gəʾza; o texto-base fica com ተጋአዞሙ. O inglês dá reprimand; o CSCO511 p.283/PDF320 recusa a emenda de Charles para agarra-os e diz que a leitura do texto faz bom sentido no contexto."
+  },
+  {
+    "cap": "43-C",
+    "indice": 2,
+    "unidade": "43:2",
+    "campo": "nota_titulo",
+    "tipo": "[?] fechar",
+    "antigo": "contender",
+    "novo": "disputar"
+  },
+  {
+    "cap": "44-C",
+    "indice": 2,
+    "unidade": "44:10",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "O português acrescenta entre colchetes o mínimo para a frase fechar.",
+    "novo": "O português acrescenta entre colchetes o mínimo para a frase fechar. Literal: e para os de animais também; o relativo sem antecedente diante de nome vale aquele de, aqueles de (Leslau za p.629/PDF681: za-lamṣ, leper, lit. that one of leprosy; ʾəlla é o plural, p.17/PDF69), e daí [donos de]. Outras leituras: Littmann, für alle und auch für das Vieh (para todos e também para o gado); o CSCO511 sugere ainda que ለእለ reproduza o grego αὐτῶν, o gado deles. Aparato (CSCO510 p.230/PDF247, ampliado): ለእለ] ለ em 9 38 58, እለ em 12 17 63, ለዕለ em 20, ለነ em 25, ለዘ em 44; ወለእለሂ omitido em 21 35."
+  },
+  {
+    "cap": "44-C",
+    "indice": 3,
+    "unidade": "44:13",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "e o CSCO511 p.291/PDF328 recusa as duas emendas.",
+    "novo": "e o CSCO511 p.291/PDF328 recusa as duas emendas. O aparato (CSCO510 p.230/PDF247, ampliado) tem ፍኒሰዊት em 9, ፍኔሰዋተ em 12, ፍኒሰወተ em 17, ፍንሰዊት em 21, ፈኒሳዊት em 38, ፍንሰዋት e formas próximas em 39 48 58, ሲፍነዋት em 20 25 35 44 e ስፍንሰዋት em 42 47; o CSCO511 explica as formas com ሲ- pela troca de lugar de s e fn. Nenhuma traz a cananeia."
+  },
+  {
+    "cap": "44-C",
+    "indice": 4,
+    "unidade": "44:19",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "serva[?] de Leya",
+    "novo": "criada de Leya"
+  },
+  {
+    "cap": "44-C",
+    "indice": 5,
+    "unidade": "44:19",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "ለአኪታ: serva[?]. O impresso traz ለአኪታ (PDF248, ampliação revista pelo tradutor), e o aparato registra a variante ልእክት nos manuscritos 12 20 21 35. O Leslau não tem verbete para a forma (buscas por handmaid, maidservant, slave girl e pela transliteração na letra ʾ), e a palavra corrente para serva é አመት (ʾamat p.26/PDF78). O sentido serva vem do contexto e da lista de 28:3; o inglês dá the maid, sem nota.",
+    "novo": "ለአኪታ: criada, como o glossário fixou para ለአኪት em 28:3, e como 14:23 (ለአኪታ), 28:20 (ላእኪታ) e 33:2 (ለአኪተ). O ለ é da raiz, não preposição: ለአኪት é o feminino de laʾāki (Leslau laʾaka p.303/PDF355, col. b: lāʾk, fem. lāʾəkt, messenger, servant, attendant; laʾāki, lāʾki, same), e -ā é o sufixo que antecipa ለልያ, como bet-u la-nəguś, a casa do rei (Leslau la, mesma página, col. a): a criada dela, de Leya. O impresso traz ለአኪታ (CSCO510 p.231/PDF248, linha 12, ampliada), e o aparato registra ልእክታ, da mesma raiz, em 12 20 21 35. Serva é outra palavra, አመት (ʾamat p.26/PDF78), e 28:3 usa as duas: Zalafa, sua serva, [por] criada. O inglês dá the maid."
+  },
+  {
+    "cap": "44-C",
+    "indice": 6,
+    "unidade": "44:19",
+    "campo": "nota_titulo",
+    "tipo": "[?] fechar",
+    "antigo": "Serva",
+    "novo": "Criada"
+  },
+  {
+    "cap": "44-C",
+    "indice": 7,
+    "unidade": "44:27",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "serva[?] de Rahel",
+    "novo": "criada de Rahel"
+  },
+  {
+    "cap": "44-C",
+    "indice": 8,
+    "unidade": "44:27",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "ለአኪታ: serva[?], como 44:19.",
+    "novo": "ለአኪታ: criada, como 44:19 (ለአኪት, feminino de laʾāki, Leslau p.303/PDF355). O aparato tem ላእክታ em 12, ልእክታ em 20 21 25 35 e ላአኪታ em 39 58, todas da raiz lʾk (CSCO510 p.232/PDF249, aparato de 44:27, ampliado)."
+  },
+  {
+    "cap": "44-C",
+    "indice": 9,
+    "unidade": "44:27",
+    "campo": "nota_titulo",
+    "tipo": "[?] fechar",
+    "antigo": "Serva",
+    "novo": "Criada"
+  },
+  {
+    "cap": "44-C",
+    "indice": 10,
+    "unidade": "44:33",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "Fica [?].",
+    "novo": "O aparato (CSCO510 p.233/PDF250, ampliado) não decide: 44 omite o ወ antes de ኀምስቱ; 35 58 acrescentam ነፍስ depois de ኀምስቱ (35 também com ወ); 21 acrescenta ወ depois de ኀምስቱ; 20 omite a oração dos que morreram. Fica [?]."
+  },
+  {
+    "cap": "45-C",
+    "indice": 1,
+    "unidade": "45:12",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "O primeiro português pôs quatro partes; o texto fica com o ge'ez, e a dúvida, aberta.",
+    "novo": "O Leslau registra a locução: rābəʿta ʾəd, fourth part (rabbəʿa p.460/PDF512, col. b); o texto diz, portanto, um quarto, e a conta pede quatro partes. O aparato (CSCO510 p.235-236/PDF252-253, ampliado) tem ራብዕቱ em 21, እድ por እደ em 9 12 20 21 35 38, እደዊሁ em 44 e እደ omitido em 39 42 47 58, e acrescenta እደ depois de ኀምስቶ em 39c 48 58 (a quinta parte); nenhuma variante de ራብዕተ dá o cardinal. O primeiro português pôs quatro partes; o texto fica com o ge'ez, e a dúvida, aberta."
+  },
+  {
+    "cap": "41-S",
+    "indice": 0,
+    "unidade": "41:14",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "lack, not find, miss, fail).",
+    "novo": "lack, not find, miss, fail). Transcrição corrigida contra o impresso: recebido ዝየስ, impresso ዝየሰ; CSCO510 p.218/PDF235, linhas 3 e 6, ampliação a 14x: a última letra é ሰ, como a de ሰብአ na linha 5, e não ስ, como a de ተስእልኩ; lema do aparato de 41:15, -ሰ] om. 38; ዝየ é aqui (Leslau zəya p.646/PDF698, col. b), e -ሰ é a partícula porém."
+  },
+  {
+    "cap": "41-S",
+    "indice": 1,
+    "unidade": "41:15",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+    "novo": "Pontuação: divisor de palavra no fim do versículo, como no impresso. Transcrição corrigida contra o impresso: recebido ዝየስ, impresso ዝየሰ; CSCO510 p.218/PDF235, linhas 3 e 6, ampliação a 14x: a última letra é ሰ, como a de ሰብአ na linha 5, e não ስ, como a de ተስእልኩ; lema do aparato de 41:15, -ሰ] om. 38; ዝየ é aqui (Leslau zəya p.646/PDF698, col. b), e -ሰ é a partícula porém."
+  },
+  {
+    "cap": "42-S",
+    "indice": 0,
+    "unidade": "42:7",
+    "campo": "portugues",
+    "tipo": "colchetes",
+    "antigo": "e eles não o souberam",
+    "novo": "e eles não [o] souberam"
+  },
+  {
+    "cap": "42-S",
+    "indice": 1,
+    "unidade": "42:17",
+    "campo": "nota_titulo",
+    "tipo": "nota",
+    "antigo": "Sem escolha difícil",
+    "novo": "Por causa da fome"
+  },
+  {
+    "cap": "43-S",
+    "indice": 0,
+    "unidade": "43:19",
+    "campo": "nota_titulo",
+    "tipo": "nota",
+    "antigo": "Como pai; governar",
+    "novo": "Como pai do Faron; dominar"
+  }
+]

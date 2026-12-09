@@ -1,0 +1,24 @@
+[
+  {
+    "unidade": "41:14",
+    "frente": "S",
+    "tipo": "nota",
+    "campo": "nota",
+    "antigo": "lack, not find, miss, fail).",
+    "novo": "lack, not find, miss, fail). Transcrição corrigida contra o impresso: recebido ዝየስ, impresso ዝየሰ; CSCO510 p.218/PDF235, linhas 3 e 6, ampliação a 14x: a última letra é ሰ, como a de ሰብአ na linha 5, e não ስ, como a de ተስእልኩ; lema do aparato de 41:15, -ሰ] om. 38; ዝየ é aqui (Leslau zəya p.646/PDF698, col. b), e -ሰ é a partícula porém.",
+    "motivo": "Registra a retificação F37 de ዝየሰ.",
+    "evidencia": "aplicadas.json do lote 41-45",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "41:15",
+    "frente": "S",
+    "tipo": "nota",
+    "campo": "nota",
+    "antigo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+    "novo": "Pontuação: divisor de palavra no fim do versículo, como no impresso. Transcrição corrigida contra o impresso: recebido ዝየስ, impresso ዝየሰ; CSCO510 p.218/PDF235, linhas 3 e 6, ampliação a 14x: a última letra é ሰ, como a de ሰብአ na linha 5, e não ስ, como a de ተስእልኩ; lema do aparato de 41:15, -ሰ] om. 38; ዝየ é aqui (Leslau zəya p.646/PDF698, col. b), e -ሰ é a partícula porém.",
+    "motivo": "Registra a retificação F37 de ዝየሰ.",
+    "evidencia": "aplicadas.json do lote 41-45",
+    "confianca": "alta"
+  }
+]

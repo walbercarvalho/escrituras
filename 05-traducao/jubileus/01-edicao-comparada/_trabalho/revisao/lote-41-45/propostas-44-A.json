@@ -1,0 +1,123 @@
+[
+ {
+  "unidade": "44:3",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "descesse, ficou ali",
+  "novo": "descesse, e ficou ali",
+  "motivo": "O ወ de ወነበረ abre a apódose depois de ወእንዘ (F51; como ወሖረ em 6:1 e 15:22) e não tem o seu e no português.",
+  "evidencia": "ወነበረ ፡ ህየ ፡ ሰቡዐ ፡ ዕለተ; CSCO510 p.229/PDF246 linha 6 (impresso, aberto em imagem); o aparato de 44:3 não registra variante sobre o ወ",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "44:3",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "se ficaria ou se desceria",
+  "novo": "se ficaria e se desceria",
+  "motivo": "ወለእመ ይወርድ tem o seu ወ: e se. Glossário (36-40): እመ ... ወለእመ é se ... e se, já aplicado em 38:11 (era ou se) e 37:22.",
+  "evidencia": "እመ ፡ ይነብር ፡ ወለእመ ፡ ይወርድ; CSCO510 p.229/PDF246 linhas 7-8 (impresso, aberto em imagem); GLOSSARIO.md, seção do lote 36-40",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "44:33",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "e filhos não tinham",
+  "novo": "e filhos também não tinham",
+  "motivo": "ወውሉድኒ: o -ኒ, que o critério fixa como também (como em ወለሰብእኒ, 44:4, e ሰብአ ብሔርኒ, 41:15), não tem par. O -ኒ é do texto-base (o aparato só registra omissão nos mss. 35 e 48). Em 42:10 (ዮሴፍኒ ኢሀሎ) o livro também deixou o -ኒ de uma frase negada sem par; se Walber preferir não marcar -ኒ em frase negada, a troca cai.",
+  "evidencia": "ወውሉድኒ ፡ አልቦሙ; CSCO510 p.233/PDF250 linha 10 e aparato de 44:33 (impresso, aberto em imagem)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "44:5",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ACHADO SEM TROCA. አነኬ: o -ኬ enfático não tem par em Eu sou o Deus. A nota já registra que o português não o marca. O livro o traduz por então em 42:10 e por mas em 48:10; não há forma fixada no glossário. Fica para Walber, junto com o -ኒ depois de pronome.",
+  "evidencia": "ወይቤሎ ፡ አነኬ ፡ አምላከ ፡ አበዊከ; CSCO510 p.229/PDF246 linha 14 (impresso, aberto em imagem)",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "44:10",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ACHADO SEM TROCA. ወይእቲኒ: -ኒ depois de pronome (E ela [era] a boa); ponto pendente para Walber (E tu ou E tu também, 23:32). O -ኒ é do texto-base (o aparato só registra omissão no ms. 44 e as variantes ይእዜኒ 21 e እንተአሁ 63).",
+  "evidencia": "ወይእቲኒ ፡ ሠናይት; CSCO510 p.230/PDF247 linha 9 e aparato de 44:10 (impresso, aberto em imagem)",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "44:23",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ACHADO SEM TROCA. ዘብእሲተ ፡ ያዕቆብ: o ዘ (relativo ou genitivo) fica absorvido na aposição a mulher de Yaaqob; mesmo padrão do achado de 36:20 (ዘ sem par). Sentido igual nas duas leituras, portanto sem troca.",
+  "evidencia": "ራሔል ፡ ዘብእሲተ ፡ ያዕቆብ; CSCO510 p.232/PDF249 linhas 5-6 (impresso, aberto em imagem)",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "44:31",
+  "frente": "A",
+  "tipo": "análise não seguida",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ACHADO SEM TROCA. A análise vai na ordem do ge'ez (e Ew morreu no Gebts; o que nasceu depois dos anos de fome), e o português põe a relativa logo depois de Ew (E Ew, o que nasceu depois dos anos de fome, morreu no Gebts). O sentido é o mesmo; é só ordem. Se Walber quiser a ordem do texto: E Ew morreu no Gebts, o que nasceu depois dos anos de fome.",
+  "evidencia": "ወሞተ ፡ ኤው ፡ በግብጽ ፡ ዘተወልደ ፡ እምድኅረ ፡ ዓመተ ፡ ዐባር; CSCO510 p.233/PDF250 linhas 5-6 (impresso, aberto em imagem)",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "44:19",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ACHADO SEM TROCA, fora da minha tarefa porque toca a marca [?]; é da frente C (serva[?], 44:19 e 44:27). ለአኪታ aparece sem marca em 14:23 (a sua criada) e em 28:3 e 33:2 (ለአኪተ, criada, glossário 28:3), e ላእኪታ em 28:20 (criada). Aqui está serva[?]: a palavra tem a mesma forma e o livro a traduz por criada. O Leslau tem o verbete: lāʾək (fem. lāʾəkt), lāʾāki, lāʾki, messenger, servant, attendant (p.303/PDF355, coluna b, aberto em imagem). Sugestão para a frente C: fechar a marca e usar criada, como 14:23 e 28:3; a nota de 44:19 precisa então perder a frase de que o Leslau não tem verbete.",
+  "evidencia": "ለአኪታ; CSCO510 p.231/PDF248 linhas 12-13 e aparato de 44:19 (ልእክት 12 20 21 35); Leslau lāʾək p.303/PDF355 (abertos em imagem); dados 14:23, 28:3, 28:20, 33:2",
+  "confianca": "média"
+ },
+ {
+  "unidade": "44:19",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ACHADO SEM TROCA. A nota diz que o Leslau não tem verbete para ለአኪታ. Tem: lāʾāki, lāʾki, lāʾək (fem. lāʾəkt), servant, messenger (p.303/PDF355). A nota de 28:3 do glossário já o cita. Ajuste junto com a decisão da frente C sobre a marca; o mesmo vale para a nota e o glossário de 44:27 e do bloco Escolhas lexicais de 42-46 (አኪታ: serva, com [?]).",
+  "evidencia": "Leslau p.303/PDF355 coluna b (aberto em imagem); GLOSSARIO.md, lote 26-35 (ለአኪት)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "44:27",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ACHADO SEM TROCA, como 44:19: ለአኪታ, serva[?], é a palavra de 14:23 e 28:20, traduzida por criada sem marca. Da frente C.",
+  "evidencia": "ለራሔል ፡ ብእሲቱ; ለአኪታ; CSCO510 p.232/PDF249 linhas 12-13 (impresso, aberto em imagem); Leslau p.303/PDF355",
+  "confianca": "média"
+ },
+ {
+  "unidade": "44:1",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ACHADO SEM TROCA, baixa importância. A nota diz que a sequência pede Kebron (ver 44:6 e 45:15). 44:6 não traz o nome Kebron; só diz nesta terra serás sepultado. 45:15 traz ኬብሮን. A referência a 44:6 vale como a razão do pedido, não como ocorrência; pode ser lida como a ocorrência e confundir.",
+  "evidencia": "ወበዛቲ ፡ ምድር ፡ ትትቀበር; CSCO510 p.229-230/PDF246-247 (impresso, aberto em imagem)",
+  "confianca": "baixa"
+ }
+]

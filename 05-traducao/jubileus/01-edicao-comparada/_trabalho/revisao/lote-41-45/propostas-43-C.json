@@ -1,0 +1,35 @@
+[
+ {
+  "unidade": "43:2",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "e contende com eles[?],",
+  "novo": "e disputa com eles,",
+  "motivo": "O glossário fixou ተጋአዘ como disputar (24:19; contender é de ተባአሰ), e o Leslau dá à forma tagāʾaza dispute, contend, argue; repreender é do radical simples. O CSCO511 diz que a leitura do texto faz bom sentido.",
+  "evidencia": "ወተጋአዞሙ, CSCO510 p.224/PDF241 linha 15 e aparato ampliado (ተጋአዞሙ]-ገ- 20 35 44 58 63); Leslau gəʾza p.174/PDF226 col. a; CSCO511 p.283/PDF320; GLOSSARIO.md ተጋአዘ: disputar, 24:19 (Jubileus 22-26)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "43:2",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "ወተጋአዞሙ: contende com eles[?]; o Leslau dá para a forma tagāʾaza quarrel, dispute with one another, contend, object, speak ill of, e o sentido de repreender para o radical simples gəʾza (p.174/PDF226); o inglês dá reprimand, e o CSCO511 p.283/PDF320 recusa a emenda de Charles para agarra-os.",
+  "novo": "ወተጋአዞሙ: disputa com eles, como o glossário fixou para ተጋአዘ em 24:19 (disputar; contender fica para ተባአሰ). O Leslau dá para a forma tagāʾaza quarrel, strive, dispute with one another, contend, object, argue, speak ill of, e o sentido de repreender (chide, reproach) para o radical simples gəʾza (p.174/PDF226, col. a). O aparato tem ተገአዞሙ em 20 35 44 58 63 (CSCO510 p.224/PDF241, aparato de 43:2, ampliado), forma que o mesmo verbete dá como passivo de gəʾza; o texto-base fica com ተጋአዞሙ. O inglês dá reprimand; o CSCO511 p.283/PDF320 recusa a emenda de Charles para agarra-os e diz que a leitura do texto faz bom sentido no contexto.",
+  "motivo": "A dúvida era entre o sentido da forma (disputar) e o do inglês (repreender); verbete, aparato e glossário fecham pela forma do texto.",
+  "evidencia": "Leslau gəʾza p.174/PDF226 col. a; CSCO510 p.224/PDF241 aparato ampliado a 4x; CSCO511 p.283/PDF320; GLOSSARIO.md linha de ተጋአዘ em Jubileus 22-26",
+  "confianca": "média"
+ },
+ {
+  "unidade": "43:2",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota_titulo",
+  "antigo": "contender",
+  "novo": "disputar",
+  "motivo": "O título repetia a palavra trocada; aplicar só junto com a troca do português.",
+  "evidencia": "nota_titulo atual: Madrugar; perseguir; contender; taça; tribunal",
+  "confianca": "média"
+ }
+]

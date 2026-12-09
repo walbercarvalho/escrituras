@@ -704,12 +704,9 @@ Capítulo 5: sete marcas [?] em cinco versículos. Capítulo 6: dezesseis marcas
 |---|---|---|
 | 42:12 | Todo ou cada um; bolsa | [J42-N12](05-traducao/jubileus/01-edicao-comparada/jubileus-42.md#j42-n12) |
 | 42:20 | Início do mês; presentes; estacte; amêndoas; terebinto; favo de mel | [J42-N20](05-traducao/jubileus/01-edicao-comparada/jubileus-42.md#j42-n20) |
-| 43:2 | Madrugar; perseguir; contender; taça; tribunal | [J43-N02](05-traducao/jubileus/01-edicao-comparada/jubileus-43.md#j43-n02) |
 | 44:1 | Karan; início do mês; Poço do Juramento; sacrificar | [J44-N01](05-traducao/jubileus/01-edicao-comparada/jubileus-44.md#j44-n01) |
 | 44:10 | A boa; animais | [J44-N10](05-traducao/jubileus/01-edicao-comparada/jubileus-44.md#j44-n10) |
 | 44:13 | Filhos de Semon; Fenisawat | [J44-N13](05-traducao/jubileus/01-edicao-comparada/jubileus-44.md#j44-n13) |
-| 44:19 | Serva | [J44-N19](05-traducao/jubileus/01-edicao-comparada/jubileus-44.md#j44-n19) |
-| 44:27 | Serva | [J44-N27](05-traducao/jubileus/01-edicao-comparada/jubileus-44.md#j44-n27) |
 | 44:33 | Espírito; setenta e cinco | [J44-N33](05-traducao/jubileus/01-edicao-comparada/jubileus-44.md#j44-n33) |
 | 45:1 | Entrar; início do mês | [J45-N01](05-traducao/jubileus/01-edicao-comparada/jubileus-45.md#j45-n01) |
 | 45:12 | Quinta parte; quarta parte; ordenança | [J45-N12](05-traducao/jubileus/01-edicao-comparada/jubileus-45.md#j45-n12) |
@@ -856,3 +853,18 @@ Reformuladas, com a marca mantida:
 Sem mudança: 36:15 (ት- de segunda pessoa masculina ou terceira feminina) e 40:9 (família de Yosef ou de Faron).
 
 Achados da releitura sem troca, para revisão futura: numeral composto com ወ (39:2 dezessete, 40:12 dezoito, 38:14 doze; 3:17 e 5:31 têm dez e sete); ክረምት anos em 40:11-12 e invernos em 13:12 e 22:7; 36:6 አነኒ sem também; 36:20 o ዘ de ዘመዋዕለ sem par; 37:3 ele e 38:1 nós sem par no ge’ez; 37:12 ይምርሖሙ, subjuntivo, vertido por gerúndio; 37:21 ወከመ ፡ ኢ depois de negação; 37:23 ይሠረዉ, ativo, traduzido sejam extirpados; 38:14 ዘ lido como relativo, com [puseram], ou como genitivo; 40:9 ግብድ no impresso (forma recebida mantida).
+
+## Jubileus 41-45: revisão F49, 09/12/2026
+
+Releitura dos capítulos 41 a 45 contra o impresso CSCO510, com o aparato e o Leslau em imagem (F49, frentes A e C; método F50 e F52). Marcas: eram 14; ficam 11. Relatório: [lote 41-45](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-41-45/RELATORIO.md).
+
+Retiradas, com a página aberta:
+
+- 43:2, disputa com eles (antes contende com eles[?]): ተጋአዘ como o glossário fixou em 24:19; Leslau tagāʾaza p.174/PDF226; o aparato tem o passivo ተገአዞሙ em 20 35 44 58 63 (CSCO510 p.224/PDF241).
+- 44:19 e 44:27, criada (antes serva[?]): ለአኪታ é ለአኪት com o ለ da raiz, feminino de laʾāki, servant (Leslau p.303/PDF355), como 28:3; o aparato tem ልእክታ (CSCO510 p.231/PDF248 e p.232/PDF249).
+
+Reformuladas, com a marca mantida (só a nota): 41:15 (aparato com os acréscimos de ንሑር; nenhum manuscrito tem ትንሣእ), 42:12 (Leslau kʷəll- p.281/PDF333 e aparato), 44:10 (literal os de animais; Leslau za p.629/PDF681), 44:13 (aparato de ፍኒሰወት), 44:33 (aparato), 45:12 (Leslau rābəʿta ʾəd, fourth part, p.460/PDF512).
+
+Sem mudança: 42:20 (início do mês e estacte), 44:1 (Karan e início do mês), 45:1 (início do mês).
+
+Achados da releitura sem troca, para revisão futura: ወይእዜኒ sem também (45:3); -ሂ e -ኒ depois de pronome (43:5, 44:10); -ኬ de 44:5 (አነኬ); እመቦ ፡ ከመ talvez em 42:11 e se acaso em 14:22 e 44:3; 40:4 diante da face da fome e 45:8 por causa da fome; 41:26 ኀደገ afastará; o -ሃ dos nomes próprios (45:2 ያዕቆብሃ); 43:11 e 43:13 ለነ depois de አቡነ; 43:9 com que sem colchetes; numeral composto com ወ; 37:2 ተጋአዘ ainda contenderam (fora do lote).

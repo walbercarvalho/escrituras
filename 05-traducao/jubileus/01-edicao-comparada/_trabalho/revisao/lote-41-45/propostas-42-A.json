@@ -1,0 +1,112 @@
+[
+ {
+  "unidade": "42:2",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "Mas na terra do Gebts havia",
+  "novo": "E na terra do Gebts, porém, havia",
+  "motivo": "O ወ de ወበምድረ ፡ ግብጽ ፡ ባሕቱ caiu: o português abre com Mas e perde o e. O livro põe e + porém quando a partícula adversativa vem depois do primeiro termo (ወሴምሰ 7:16, ወእነብር ፡ አነ ፡ ባሕቱ 43:13: E ficarei eu, porém); ባሕቱ fica como porém.",
+  "evidencia": "CSCO510 p.220/PDF237 última linha, 42:2 (ወበምድረ ፡ ግብጽ ፡ ባሕቱ ፡ ቦቱ ፡ ሲሲተ); glossário, ባሕቱ e -ሰ",
+  "confianca": "média"
+ },
+ {
+  "unidade": "42:4",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "mas Benyam não enviou",
+  "novo": "e Benyam, porém, não enviou",
+  "motivo": "ወብንያምሃሰ: o ወ caiu, porque -ሰ foi vertido por mas. Convenção do livro para ወX-ሰ: e X, porém (3:3, 7:16, 19:13, 26:25, 39:2, 39:5).",
+  "evidencia": "CSCO510 p.221/PDF238 linha 7 (ወብንያምሃሰ ፡ ኢፈነወ); glossário, -ሰ",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "42:5",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "mas eles não o reconheceram",
+  "novo": "e eles, porém, não o reconheceram",
+  "motivo": "ወእሙንቱሰ: o ወ caiu (mas no lugar de -ሰ). Mesma convenção de 42:4: e eles, porém.",
+  "evidencia": "CSCO510 p.221/PDF238 linha 8 (ወእሙንቱሰ ፡ ኢያእመርዎ); glossário, -ሰ",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "42:10",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "Yosef não existe",
+  "novo": "E Yosef também não existe",
+  "motivo": "ወዮሴፍኒ: o ወ e o -ኒ (também, depois de nome) caíram; no mesmo versículo ወብንያምሃኒ tem o também.",
+  "evidencia": "CSCO510 p.222/PDF239 linha 4 (ወዮሴፍኒ ፡ ኢሀሎ); glossário, -ኒ",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "42:10",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "e Semon não existe",
+  "novo": "e Semon também não existe",
+  "motivo": "ወስምዖንሂ: o -ሂ (também) caiu; o ወ está.",
+  "evidencia": "CSCO510 p.222/PDF239 linha 4 (ወስምዖንሂ ፡ ኢሀሎ); glossário, -ሂ",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "42:15",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "salvação, disse aos seus filhos",
+  "novo": "salvação, e disse aos seus filhos",
+  "motivo": "ወይቤ ፡ ለውሉዱ: o ወ de apódose, depois de oração temporal (ወሶበ ፡ ርእየ ... ወአልቦ ፡ ድኂነ), caiu. F51 (6:1, 15:22).",
+  "evidencia": "CSCO510 p.223/PDF240 linhas 1-2 (ወአልቦ ፡ ድኂነ ፡ ወይቤ ፡ ለውሉዱ)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "42:17",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "pereceriam todos diante da fome",
+  "novo": "pereceriam todos por causa da fome",
+  "motivo": "እምቅድመ ፡ ዐባር: o glossário fixa እምቅድመ como por causa, com o literal de diante na nota (23:18); 45:8 traz por causa da fome para a mesma expressão. Diante da fome perde o እም.",
+  "evidencia": "CSCO510 p.223/PDF240 linha 5 (እምቅድመ ፡ ዐባር); glossário, እምቅድመ 23:18",
+  "confianca": "média"
+ },
+ {
+  "unidade": "42:17",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "sem diferença de sentido que pedisse ajuste.",
+  "novo": "sem diferença de sentido que pedisse ajuste. እምቅድመ ፡ ዐባር: por causa da fome; literal de diante da fome, como 23:18 e 45:8.",
+  "motivo": "Acompanha a troca do português; o título da nota (Sem escolha difícil) passa a precisar de ajuste pela sessão principal, por exemplo Por causa da fome.",
+  "evidencia": "CSCO510 p.223/PDF240 linha 5; glossário, እምቅድመ",
+  "confianca": "média"
+ },
+ {
+  "unidade": "42:7",
+  "frente": "A",
+  "tipo": "colchetes",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ACHADO SEM TROCA. Em e eles não o souberam (ኢያእመሩ, sem sufixo) o o não tem par no ge'ez e não está entre colchetes; ኢያእመርዎ de 42:5, com sufixo, o tem. Mesma classe dos pronomes sem par em 37:3 e 38:1, já levados a Walber. Se ele quiser colchetes: não [o] souberam.",
+  "evidencia": "CSCO510 p.221/PDF238 linha 13 (ወኢያእመሩ)",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "42:11",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ACHADO SEM TROCA. እመቦ ፡ ከመ está vertido por talvez em 42:11 (duas vezes), e por se acaso em 14:22 e 44:3; a análise de 42:11 dizia se acaso. Não troquei porque se acaso + e me fareis descer ficaria lido como apódose; fica para decisão.",
+  "evidencia": "CSCO510 p.222/PDF239 linhas 5 e 8; análise 42:11",
+  "confianca": "baixa"
+ }
+]

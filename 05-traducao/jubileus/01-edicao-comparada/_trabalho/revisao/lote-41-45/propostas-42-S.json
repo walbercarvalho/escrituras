@@ -1,0 +1,24 @@
+[
+  {
+    "unidade": "42:7",
+    "frente": "S",
+    "tipo": "colchetes",
+    "campo": "portugues",
+    "antigo": "e eles não o souberam",
+    "novo": "e eles não [o] souberam",
+    "motivo": "ኢያእመሩ não tem sufixo de objeto (ኢያእመርዎ em 42:5 tem); o o acrescentado vai entre colchetes, como [a] odiou em 41:2.",
+    "evidencia": "aplicadas.json do lote 41-45",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "42:17",
+    "frente": "S",
+    "tipo": "nota",
+    "campo": "nota_titulo",
+    "antigo": "Sem escolha difícil",
+    "novo": "Por causa da fome",
+    "motivo": "A nota passou a explicar por causa da fome (እምቅድመ).",
+    "evidencia": "aplicadas.json do lote 41-45",
+    "confianca": "alta"
+  }
+]

@@ -1,0 +1,98 @@
+{
+  "41-A": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "42-A": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "43-A": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "44-A": [
+    0,
+    1,
+    2
+  ],
+  "45-A": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "41-C": [
+    0
+  ],
+  "42-C": [
+    0
+  ],
+  "43-C": [
+    0,
+    1,
+    2
+  ],
+  "44-C": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "45-C": [
+    1
+  ],
+  "ajustes": [
+    {
+      "cap": "43-A",
+      "indice": 12,
+      "novo": "e enquanto os olhos do meu irmão Benyam também estão vendo"
+    }
+  ],
+  "recusadas": [
+    {
+      "chave": "43-A",
+      "indice": 0,
+      "motivo": "ወደየ é o verbo pôr (Leslau wadaya), com o ወ da raiz, como ወደየ ፡ ሎሙ em 42:7 (pôs-lhes); os seis ወ contados incluem os dois da raiz, e o português já tem um e para cada ወ conjunção"
+    }
+  ]
+}

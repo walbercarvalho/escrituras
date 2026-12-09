@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወበአርብዓ ፡ ወኀምስቱ ፡ ኢዮቤልዉ ፡ ወዳግም ፡ ሱባዔ ፡ በዓመት ፡ ካልእ ፡ ነሥአ ፡ ይሁዳ ፡ ለዔር ፡ በኵሩ ፡ ብእሲተ ፡ እምነ ፡ አዋልደ ፡ አራም ፡ ወስማ ፡ ትዕማር ።
 
-E no quadragésimo quinto jubileu, [na] segunda semana, no ano segundo, Yehuda tomou para Er, o seu primogênito, uma mulher das filhas de Aram, e o nome dela, Temar.
+E no quadragésimo quinto jubileu, e [na] segunda semana, no ano segundo, Yehuda tomou para Er, o seu primogênito, uma mulher das filhas de Aram, e o nome dela, Temar.
 
 [Nota J41-N01](#j41-n01)
 
@@ -19,7 +19,7 @@ E no quadragésimo quinto jubileu, [na] segunda semana, no ano segundo, Yehuda t
 
 ወጸልአ ፡ ወኢሰከበ ፡ ምስሌሃ ፡ እስመ ፡ እምአዋልደ ፡ ከናአን ፡ እሙ ፡ ወፈቀደ ፡ ይንሣእ ፡ ሎቱ ፡ ብእሲተ ፡ እምነገደ ፡ እሙ ፡ ወኢአብሖ ፡ ይሁዳ ፡ አቡሁ ።
 
-E ele a odiou e não se deitou com ela, pois a sua mãe [era] das filhas de Kanaan; e quis tomar para si mulher da tribo da sua mãe, e Yehuda, seu pai, não lho permitiu.
+E ele [a] odiou e não se deitou com ela, pois a sua mãe [era] das filhas de Kanaan; e quis tomar para si mulher da tribo da sua mãe, e Yehuda, seu pai, não lho permitiu.
 
 [Nota J41-N02](#j41-n02)
 
@@ -43,7 +43,7 @@ E Yehuda disse a Awnan, irmão dele: Entra à mulher do teu irmão, e faze dela 
 
 ወአእመረ ፡ አውናን ፡ ከመ ፡ ኢኮነ ፡ ዘዚአሁ ፡ ዘርእ ፡ ክመ ፡ ዘእኁሁ ። ወቦአ ፡ ቤተ ፡ ብእሲተ ፡ እኁሁ ፡ ወከዐወ ፡ ዘርአ ፡ ውስተ ፡ ምድር ። ወእኩየ ፡ ኮነ ፡ በቅድመ ፡ አዕይንተ ፡ እግዚአብሔር ፡ ወቀተሎ ።
 
-E Awnan soube que a descendência não seria sua, senão só do seu irmão. E entrou na casa da mulher do seu irmão e derramou o sêmen na terra. E foi mau diante dos olhos de Egziabher, e matou-o.
+E Awnan soube que a descendência não era sua, senão só do seu irmão. E entrou na casa da mulher do seu irmão e derramou o sêmen na terra. E foi mau diante dos olhos de Egziabher, e matou-o.
 
 [Nota J41-N05](#j41-n05)
 
@@ -59,7 +59,7 @@ E Yehuda disse a Temar, sua nora: Fica na casa do teu pai, vivendo como viúva, 
 
 ወልህቀ ፡ ወኢኀደገት ፡ ቤድሱኤል ፡ ብእሲተ ፡ ይሁዳ ፡ ሴሎምሃ ፡ ወልዳ ፡ ከመ ፡ ያውስብ ። ወሞተት ፡ ቤድሱኤል ፡ ብእሲተ ፡ ይሁዳ ፡ በዓመት ፡ ኃምስ ፡ ዘዝ ፡ ሱባዔ ።
 
-E ele cresceu; e Bedsuel, mulher de Yehuda, não deixou Selom, seu filho, casar. E Bedsuel, mulher de Yehuda, morreu no quinto ano desta semana.
+E ele cresceu; e Bedsuel, mulher de Yehuda, não deixou que Selom, seu filho, casasse. E Bedsuel, mulher de Yehuda, morreu no quinto ano desta semana.
 
 [Nota J41-N07](#j41-n07)
 
@@ -113,17 +113,17 @@ E Yehuda foi para as suas ovelhas, e ela também foi para a casa do seu pai.
 
 ## 14
 
-ወፈነወ ፡ ይሁዳ ፡ መሕስአ ፡ በእደ ፡ ኖላዊሁ ፡ አዶላማዊ ፡ ወኀጥአ ፡ ወተስእሎሙ ፡ ለሰብአ ፡ ብሔር ፡ እንዘ ፡ ይብል ፡ አይቴ ፡ ሀለወት ፡ ዘማዊት ፡ እንተ ፡ ዝየ ፡ ወይቤልዎ ፡ አልቦ ፡ ዝየስ ፡ ዘማዊት ፡ ወአልብነ ፡ ኀቤነ ፡ ዘማዊተ ፡
+ወፈነወ ፡ ይሁዳ ፡ መሕስአ ፡ በእደ ፡ ኖላዊሁ ፡ አዶላማዊ ፡ ወኀጥአ ፡ ወተስእሎሙ ፡ ለሰብአ ፡ ብሔር ፡ እንዘ ፡ ይብል ፡ አይቴ ፡ ሀለወት ፡ ዘማዊት ፡ እንተ ፡ ዝየ ፡ ወይቤልዎ ፡ አልቦ ፡ ዝየሰ ፡ ዘማዊት ፡ ወአልብነ ፡ ኀቤነ ፡ ዘማዊተ ፡
 
-E Yehuda enviou o cabrito pela mão do seu pastor, o Adolamawi, e ele não [a] achou; e perguntou aos homens do lugar, dizendo: Onde está a fornicadora que [estava] aqui? E disseram-lhe: Não há aqui fornicadora, e não temos entre nós fornicadora.
+E Yehuda enviou o cabrito pela mão do seu pastor, o Adolamawi, e ele não [a] achou; e perguntou aos homens do lugar, dizendo: Onde está a fornicadora que [estava] aqui? E disseram-lhe: Não há aqui, porém, fornicadora, e não temos entre nós fornicadora.
 
 [Nota J41-N14](#j41-n14)
 
 ## 15
 
-ወገብአ ፡ ወአይድዖ ፡ ከመ ፡ ኀጥአ ፡ ወይቤሎ ፡ ተስእልኩ ፡ ሰብአ ፡ ብሔርኒ ፡ ወይቤሉኒ ፡ አልቦ ፡ ዝየስ ፡ ዘማዊተ ። ወይቤ ፡ ተንሥእ ፡ ከመ ፡ ኢንኩን ፡ ለስላቅ ፡
+ወገብአ ፡ ወአይድዖ ፡ ከመ ፡ ኀጥአ ፡ ወይቤሎ ፡ ተስእልኩ ፡ ሰብአ ፡ ብሔርኒ ፡ ወይቤሉኒ ፡ አልቦ ፡ ዝየሰ ፡ ዘማዊተ ። ወይቤ ፡ ተንሥእ ፡ ከመ ፡ ኢንኩን ፡ ለስላቅ ፡
 
-E voltou e anunciou-lhe que não [a] achara, e disse-lhe: Perguntei também aos homens do lugar, e disseram-me: Não há aqui fornicadora. E [Yehuda] disse: Levanta-te[?], para que não sejamos para escárnio.
+E voltou e anunciou-lhe que não [a] achara, e disse-lhe: Perguntei também aos homens do lugar, e disseram-me: Não há aqui, porém, fornicadora. E [Yehuda] disse: Levanta-te[?], para que não sejamos para escárnio.
 
 [Nota J41-N15](#j41-n15)
 
@@ -187,7 +187,7 @@ E então completaram-se os sete anos de abundância que Yosef dissera a Faron.
 
 ወአእመረ ፡ ይሁዳ ፡ ከመ ፡ እኩይ ፡ ግብር ፡ ዘገብረ ፡ እስመ ፡ ሰከበ ፡ ምስለ ፡ መርዓቱ ፡ ወአስተሐሠመ ፡ በቅድመ ፡ አዕይንቲሁ ፡ ወአእመረ ፡ ከመ ፡ አበሰ ፡ ወስሕተ ፡ እስመ ፡ ከሠተ ፡ ክድነተ ፡ ወልዱ ፡ ወአኀዘ ፡ ይላሑ ፡ ወይትመሐለል ፡ ቅድመ ፡ እግዚአብሔር ፡ በእንተ ፡ አበሳሁ ።
 
-E Yehuda soube que era má a obra que fizera, pois se deitara com a sua nora; e achou-o vergonhoso diante dos seus olhos, e soube que pecara e errara, pois descobrira a cobertura do seu filho; e começou a lamentar e a suplicar diante de Egziabher por causa do seu pecado.
+E Yehuda soube que era má a obra que fizera, pois se deitara com a sua nora; e [o] achou vergonhoso diante dos seus olhos, e soube que pecara e errara, pois descobrira a cobertura do seu filho; e começou a lamentar e a suplicar diante de Egziabher por causa do seu pecado.
 
 [Nota J41-N23](#j41-n23)
 
@@ -195,7 +195,7 @@ E Yehuda soube que era má a obra que fizera, pois se deitara com a sua nora; e 
 
 ወነገርናሁ ፡ በሕልም ፡ ከመ ፡ ይሰረይ ፡ ሎቱ ፡ እስመ ፡ ተማሕለለ ፡ ጥቀ ፡ ወእስመ ፡ ላሐወ ፡ ወኢገብረ ፡ እንከ ፡
 
-E nós lhe dissemos em sonho que lhe seria perdoado, pois suplicou muito, e pois lamentou, e não o fez mais.
+E nós lhe dissemos em sonho que lhe seria perdoado, pois suplicou muito, e pois lamentou, e não [o] fez mais.
 
 [Nota J41-N24](#j41-n24)
 
@@ -211,7 +211,7 @@ E houve para ele perdão, pois se voltou do seu pecado e da sua ignorância, poi
 
 ወአንተኒ ፡ አዝዞሙ ፡ ለውሉደ ፡ እስራኤል ፡ ወኢይኩን ፡ ርኵስ ፡ በማእከሎሙ ፡ እስመ ፡ ኵሉ ፡ ዘይሰክብ ፡ ምስለ ፡ መርዓቱ ፡ ወምስለ ፡ ሐማቱ ፡ ርኵሰ ፡ ገብረ ፡ በእሳት ፡ ያውዕዩ ፡ ብእሴ ፡ ዘሰከበ ፡ ምስሌሃ ፡ ወብእሲተኒ ፡ ወየኀድግ ፡ መዓተ ፡ ወመቅሠፍተ ፡ እምእስራኤል ።
 
-E tu também, ordena aos filhos de Esrael, e não haja impureza no meio deles, pois todo aquele que se deita com a sua nora e com a sua sogra fez impureza; no fogo queimem o homem que se deitou com ela, e a mulher também, e ele afastará a ira e o flagelo de Esrael.
+E tu também, ordena aos filhos de Esrael que não haja impureza no meio deles, pois todo aquele que se deita com a sua nora e com a sua sogra fez impureza; no fogo queimem o homem que se deitou com ela, e a mulher também, e ele afastará a ira e o flagelo de Esrael.
 
 [Nota J41-N26](#j41-n26)
 
@@ -273,7 +273,7 @@ CSCO510 p.216-220/PDF233-237, 41:6. መርዓት: nora (Leslau marʿāt p.356/PD
 
 ### J41-N07: Bedsuel; casar
 
-CSCO510 p.216-220/PDF233-237, 41:7. ቤድሱኤል: Bedsuel, grafia deste versículo, distinta de ቤተሱኤል, Betasuel (34:20); nenhuma versão de Gn 38:12 tem esta forma (CSCO511 p.268/PDF305). ያውስብ: casar (Leslau ʾawsaba p.619/PDF671: take a wife, marry), sem objeto no ge'ez; o latim e o siríaco pressupõem tomá-la. ዘዝ: assim no impresso.
+CSCO510 p.216-220/PDF233-237, 41:7. ቤድሱኤል: Bedsuel, grafia deste versículo, distinta de ቤተሱኤል, Betasuel (34:20); nenhuma versão de Gn 38:12 tem esta forma (CSCO511 p.268/PDF305). ያውስብ: casasse, subjuntivo depois de ከመ (Leslau ʾawsaba p.619/PDF671: take a wife, marry), sem objeto no ge'ez; o latim e o siríaco pressupõem tomá-la. ዘዝ: assim no impresso.
 
 <a id="j41-n08"></a>
 
@@ -315,13 +315,13 @@ CSCO510 p.216-220/PDF233-237, 41:13. O latim e o siríaco omitem e ela também f
 
 ### J41-N14: Adolamawi; pastor; lugar
 
-CSCO510 p.216-220/PDF233-237, 41:14. ኖላዊ: pastor (Leslau nolāwi p.398/PDF450: shepherd). አዶላማዊ: o Adolamawi, gentílico (adulamita), nome novo, transliterado como Soryawi (27:12); o etíope e o latim dizem seu pastor, como a LXX, e não seu amigo (CSCO511 p.271/PDF308). ብሔር: lugar (bəḥer p.91/PDF143: region, district, place). ወኀጥአ: e não [a] achou; o ge'ez não tem objeto.
+CSCO510 p.216-220/PDF233-237, 41:14. ኖላዊ: pastor (Leslau nolāwi p.398/PDF450: shepherd). አዶላማዊ: o Adolamawi, gentílico (adulamita), nome novo, transliterado como Soryawi (27:12); o etíope e o latim dizem seu pastor, como a LXX, e não seu amigo (CSCO511 p.271/PDF308). ብሔር: lugar (bəḥer p.91/PDF143: region, district, place). ወኀጥአ: e não [a] achou; o ge'ez não tem objeto (Leslau ḫaṭʾa p.268/PDF320: lack, not find, miss, fail). Transcrição corrigida contra o impresso: recebido ዝየስ, impresso ዝየሰ; CSCO510 p.218/PDF235, linhas 3 e 6, ampliação a 14x: a última letra é ሰ, como a de ሰብአ na linha 5, e não ስ, como a de ተስእልኩ; lema do aparato de 41:15, -ሰ] om. 38; ዝየ é aqui (Leslau zəya p.646/PDF698, col. b), e -ሰ é a partícula porém.
 
 <a id="j41-n15"></a>
 
 ### J41-N15: Levanta-te; escárnio
 
-CSCO510 p.216-220/PDF233-237, 41:15. ተንሥእ: levanta-te, a forma do texto, mantida com [?]; o CSCO511 p.272/PDF309 julga que a forma mal pode estar certa e segue a emenda de Charles para ትንሣእ, que ela tome (como o latim habeat e Gn 38:23); a emenda não entra no texto. ስላቅ: escárnio (Leslau səllāq p.500/PDF552: derision, laughingstock). [Yehuda]: o sujeito falta no ge'ez, talvez por homeoarcto (CSCO511). ለስላቅ ፡: pontuação do impresso. Transcrição corrigida contra o impresso: recebido ለስላቅ ።, impresso ለስላቅ ፡; CSCO510 p.218/PDF235, linha 7, ampliação a 7x. Pontuação: divisor de palavra no fim do versículo, como no impresso.
+CSCO510 p.216-220/PDF233-237, 41:15. ተንሥእ: levanta-te, a forma do texto, mantida com [?]; o CSCO511 p.272/PDF309 julga que a forma mal pode estar certa e segue a emenda de Charles para ትንሣእ, que ela tome (como o latim habeat e Gn 38:23); a emenda não entra no texto. O aparato mostra copistas que leram levanta-te e tentaram ajustá-lo ao contexto: acrescentam ንሑር, vamos, depois de ተንሥእ (42 47), ወንሑር (44), ou ንሑር ፡ ከመ depois de ከመ (39 48 58) (CSCO510 p.218/PDF235, aparato de 41:15, ampliado). Goldmann segue o texto; Littmann e Berger aceitam a emenda de Charles; o siríaco omite a ordem (CSCO511 p.272/PDF309). Nenhum manuscrito traz ትንሣእ; a dúvida é de sentido, e a marca fica. ስላቅ: escárnio (Leslau səllāq p.500/PDF552: derision, laughingstock). [Yehuda]: o sujeito falta no ge'ez, talvez por homeoarcto (CSCO511). ለስላቅ ፡: pontuação do impresso. Transcrição corrigida contra o impresso: recebido ለስላቅ ።, impresso ለስላቅ ፡; CSCO510 p.218/PDF235, linha 7, ampliação a 7x. Pontuação: divisor de palavra no fim do versículo, como no impresso. Transcrição corrigida contra o impresso: recebido ዝየስ, impresso ዝየሰ; CSCO510 p.218/PDF235, linhas 3 e 6, ampliação a 14x: a última letra é ሰ, como a de ሰብአ na linha 5, e não ስ, como a de ተስእልኩ; lema do aparato de 41:15, -ሰ] om. 38; ዝየ é aqui (Leslau zəya p.646/PDF698, col. b), e -ሰ é a partícula porém.
 
 <a id="j41-n16"></a>
 
@@ -369,7 +369,7 @@ CSCO510 p.216-220/PDF233-237, 41:22. ሰምር: abundância (Leslau samr p.503/P
 
 ### J41-N23: Vergonhoso; suplicar; cobertura do filho
 
-CSCO510 p.216-220/PDF233-237, 41:23. አስተሐሠመ: achou-o vergonhoso (Leslau ḥaśama, ʾastaḥaśama p.246/PDF298: consider disgraceful, hateful, ugly); o primeiro português pôs achou-o mau. ይትመሐለል: suplicar (tamāḥlala p.335/PDF387: beseech, supplicate). ይላሑ: lamentar (lāḥawa p.312/PDF364: mourn, lament). ክድነት: cobertura (kədnat p.275/PDF327: covering), como 33:8; descobrir a cobertura do filho é a fórmula de Lv 18:15 e 20:12. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.216-220/PDF233-237, 41:23. አስተሐሠመ: achou [o] vergonhoso (Leslau ḥaśama, ʾastaḥaśama p.246/PDF298: consider disgraceful, hateful, ugly); o primeiro português pôs achou-o mau. ይትመሐለል: suplicar (tamāḥlala p.335/PDF387: beseech, supplicate). ይላሑ: lamentar (lāḥawa p.312/PDF364: mourn, lament). ክድነት: cobertura (kədnat p.275/PDF327: covering), como 33:8; descobrir a cobertura do filho é a fórmula de Lv 18:15 e 20:12. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j41-n24"></a>
 

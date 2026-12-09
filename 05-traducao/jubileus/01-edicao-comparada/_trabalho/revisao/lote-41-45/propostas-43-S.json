@@ -1,0 +1,13 @@
+[
+  {
+    "unidade": "43:19",
+    "frente": "S",
+    "tipo": "nota",
+    "campo": "nota_titulo",
+    "antigo": "Como pai; governar",
+    "novo": "Como pai do Faron; dominar",
+    "motivo": "O português passou a como pai do Faron e domine (መበለ).",
+    "evidencia": "aplicadas.json do lote 41-45",
+    "confianca": "alta"
+  }
+]

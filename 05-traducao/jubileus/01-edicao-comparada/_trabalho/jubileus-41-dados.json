@@ -67,7 +67,7 @@
       "unidade": "41:1",
       "geez": "ወበአርብዓ ፡ ወኀምስቱ ፡ ኢዮቤልዉ ፡ ወዳግም ፡ ሱባዔ ፡ በዓመት ፡ ካልእ ፡ ነሥአ ፡ ይሁዳ ፡ ለዔር ፡ በኵሩ ፡ ብእሲተ ፡ እምነ ፡ አዋልደ ፡ አራም ፡ ወስማ ፡ ትዕማር ።",
       "geez_recebido": "ወበአርብ ፡ ወኀምስቱ ፡ ኢዮቤልዉ ፡ ወዳግም ፡ ሱባዔ ፡ በዓመት ፡ ካልእ ፡ ነሥአ ፡ ይሁዳ ፡ ለዔር ፡ በኵሩ ፡ ብእሲተ ፡ እምነ ፡ አዋልደ ፡ አራም ፡ ወስማ ፡ ትዕማር ።",
-      "portugues": "E no quadragésimo quinto jubileu, [na] segunda semana, no ano segundo, Yehuda tomou para Er, o seu primogênito, uma mulher das filhas de Aram, e o nome dela, Temar.",
+      "portugues": "E no quadragésimo quinto jubileu, e [na] segunda semana, no ano segundo, Yehuda tomou para Er, o seu primogênito, uma mulher das filhas de Aram, e o nome dela, Temar.",
       "nota_id": "J41-N01",
       "nota_titulo": "Quarenta e cinco; Er; Temar; filhas de Aram",
       "nota": "CSCO510 p.216-220/PDF233-237, 41:1. ወበአርብዓ: quarenta, forma do impresso; a transcrição recebida omitia o ዓ. ዔር: Er, nome novo. ትዕማር: Temar (Tamar), nome novo, pela regra única do glossário. አዋልደ ፡ አራም: das filhas de Aram; o inglês do CSCO511 p.267/PDF304 diz uma mulher aramaica. Transcrição corrigida contra o impresso: recebido ወበአርብ, impresso ወበአርብዓ; CSCO510 p.216/PDF233, linha 4, ampliação a 6x pelo leitor auxiliar e página inteira pelo tradutor; sem lema. Letra final ዓ omitida, igual ao ዓ de በዓመት na linha 5: quarenta.",
@@ -77,7 +77,7 @@
     {
       "unidade": "41:2",
       "geez": "ወጸልአ ፡ ወኢሰከበ ፡ ምስሌሃ ፡ እስመ ፡ እምአዋልደ ፡ ከናአን ፡ እሙ ፡ ወፈቀደ ፡ ይንሣእ ፡ ሎቱ ፡ ብእሲተ ፡ እምነገደ ፡ እሙ ፡ ወኢአብሖ ፡ ይሁዳ ፡ አቡሁ ።",
-      "portugues": "E ele a odiou e não se deitou com ela, pois a sua mãe [era] das filhas de Kanaan; e quis tomar para si mulher da tribo da sua mãe, e Yehuda, seu pai, não lho permitiu.",
+      "portugues": "E ele [a] odiou e não se deitou com ela, pois a sua mãe [era] das filhas de Kanaan; e quis tomar para si mulher da tribo da sua mãe, e Yehuda, seu pai, não lho permitiu.",
       "nota_id": "J41-N02",
       "nota_titulo": "Permitir; tribo",
       "nota": "CSCO510 p.216-220/PDF233-237, 41:2. አብሖ: lho permitiu (Leslau ʾabəḥa p.115/PDF167: permit, allow). ነገድ: tribo, povo.",
@@ -108,7 +108,7 @@
     {
       "unidade": "41:5",
       "geez": "ወአእመረ ፡ አውናን ፡ ከመ ፡ ኢኮነ ፡ ዘዚአሁ ፡ ዘርእ ፡ ክመ ፡ ዘእኁሁ ። ወቦአ ፡ ቤተ ፡ ብእሲተ ፡ እኁሁ ፡ ወከዐወ ፡ ዘርአ ፡ ውስተ ፡ ምድር ። ወእኩየ ፡ ኮነ ፡ በቅድመ ፡ አዕይንተ ፡ እግዚአብሔር ፡ ወቀተሎ ።",
-      "portugues": "E Awnan soube que a descendência não seria sua, senão só do seu irmão. E entrou na casa da mulher do seu irmão e derramou o sêmen na terra. E foi mau diante dos olhos de Egziabher, e matou-o.",
+      "portugues": "E Awnan soube que a descendência não era sua, senão só do seu irmão. E entrou na casa da mulher do seu irmão e derramou o sêmen na terra. E foi mau diante dos olhos de Egziabher, e matou-o.",
       "nota_id": "J41-N05",
       "nota_titulo": "Só; derramar; foi mau",
       "nota": "CSCO510 p.216-220/PDF233-237, 41:5. ክመ: senão só; o CSCO511 p.267/PDF304 dá a ክመ aqui o sentido de mas, senão, e lembra que muitos manuscritos trocaram a forma rara por ከመ; como 35:20. ከዐወ: derramou (Leslau kaʿawa p.272/PDF324: pour out, spill). እኩየ ፡ ኮነ: foi mau; pode ser ele era mau ou foi coisa má, ambiguidade que vem do hebraico de Gn 38:10; o português guarda as duas.",
@@ -128,10 +128,10 @@
     {
       "unidade": "41:7",
       "geez": "ወልህቀ ፡ ወኢኀደገት ፡ ቤድሱኤል ፡ ብእሲተ ፡ ይሁዳ ፡ ሴሎምሃ ፡ ወልዳ ፡ ከመ ፡ ያውስብ ። ወሞተት ፡ ቤድሱኤል ፡ ብእሲተ ፡ ይሁዳ ፡ በዓመት ፡ ኃምስ ፡ ዘዝ ፡ ሱባዔ ።",
-      "portugues": "E ele cresceu; e Bedsuel, mulher de Yehuda, não deixou Selom, seu filho, casar. E Bedsuel, mulher de Yehuda, morreu no quinto ano desta semana.",
+      "portugues": "E ele cresceu; e Bedsuel, mulher de Yehuda, não deixou que Selom, seu filho, casasse. E Bedsuel, mulher de Yehuda, morreu no quinto ano desta semana.",
       "nota_id": "J41-N07",
       "nota_titulo": "Bedsuel; casar",
-      "nota": "CSCO510 p.216-220/PDF233-237, 41:7. ቤድሱኤል: Bedsuel, grafia deste versículo, distinta de ቤተሱኤል, Betasuel (34:20); nenhuma versão de Gn 38:12 tem esta forma (CSCO511 p.268/PDF305). ያውስብ: casar (Leslau ʾawsaba p.619/PDF671: take a wife, marry), sem objeto no ge'ez; o latim e o siríaco pressupõem tomá-la. ዘዝ: assim no impresso.",
+      "nota": "CSCO510 p.216-220/PDF233-237, 41:7. ቤድሱኤል: Bedsuel, grafia deste versículo, distinta de ቤተሱኤል, Betasuel (34:20); nenhuma versão de Gn 38:12 tem esta forma (CSCO511 p.268/PDF305). ያውስብ: casasse, subjuntivo depois de ከመ (Leslau ʾawsaba p.619/PDF671: take a wife, marry), sem objeto no ge'ez; o latim e o siríaco pressupõem tomá-la. ዘዝ: assim no impresso.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.216-220/PDF233-237; Ran HaCohen F35, retificações em trabalho"
     },
@@ -198,22 +198,22 @@
     },
     {
       "unidade": "41:14",
-      "geez": "ወፈነወ ፡ ይሁዳ ፡ መሕስአ ፡ በእደ ፡ ኖላዊሁ ፡ አዶላማዊ ፡ ወኀጥአ ፡ ወተስእሎሙ ፡ ለሰብአ ፡ ብሔር ፡ እንዘ ፡ ይብል ፡ አይቴ ፡ ሀለወት ፡ ዘማዊት ፡ እንተ ፡ ዝየ ፡ ወይቤልዎ ፡ አልቦ ፡ ዝየስ ፡ ዘማዊት ፡ ወአልብነ ፡ ኀቤነ ፡ ዘማዊተ ፡",
-      "portugues": "E Yehuda enviou o cabrito pela mão do seu pastor, o Adolamawi, e ele não [a] achou; e perguntou aos homens do lugar, dizendo: Onde está a fornicadora que [estava] aqui? E disseram-lhe: Não há aqui fornicadora, e não temos entre nós fornicadora.",
+      "geez": "ወፈነወ ፡ ይሁዳ ፡ መሕስአ ፡ በእደ ፡ ኖላዊሁ ፡ አዶላማዊ ፡ ወኀጥአ ፡ ወተስእሎሙ ፡ ለሰብአ ፡ ብሔር ፡ እንዘ ፡ ይብል ፡ አይቴ ፡ ሀለወት ፡ ዘማዊት ፡ እንተ ፡ ዝየ ፡ ወይቤልዎ ፡ አልቦ ፡ ዝየሰ ፡ ዘማዊት ፡ ወአልብነ ፡ ኀቤነ ፡ ዘማዊተ ፡",
+      "portugues": "E Yehuda enviou o cabrito pela mão do seu pastor, o Adolamawi, e ele não [a] achou; e perguntou aos homens do lugar, dizendo: Onde está a fornicadora que [estava] aqui? E disseram-lhe: Não há aqui, porém, fornicadora, e não temos entre nós fornicadora.",
       "nota_id": "J41-N14",
       "nota_titulo": "Adolamawi; pastor; lugar",
-      "nota": "CSCO510 p.216-220/PDF233-237, 41:14. ኖላዊ: pastor (Leslau nolāwi p.398/PDF450: shepherd). አዶላማዊ: o Adolamawi, gentílico (adulamita), nome novo, transliterado como Soryawi (27:12); o etíope e o latim dizem seu pastor, como a LXX, e não seu amigo (CSCO511 p.271/PDF308). ብሔር: lugar (bəḥer p.91/PDF143: region, district, place). ወኀጥአ: e não [a] achou; o ge'ez não tem objeto.",
+      "nota": "CSCO510 p.216-220/PDF233-237, 41:14. ኖላዊ: pastor (Leslau nolāwi p.398/PDF450: shepherd). አዶላማዊ: o Adolamawi, gentílico (adulamita), nome novo, transliterado como Soryawi (27:12); o etíope e o latim dizem seu pastor, como a LXX, e não seu amigo (CSCO511 p.271/PDF308). ብሔር: lugar (bəḥer p.91/PDF143: region, district, place). ወኀጥአ: e não [a] achou; o ge'ez não tem objeto (Leslau ḫaṭʾa p.268/PDF320: lack, not find, miss, fail). Transcrição corrigida contra o impresso: recebido ዝየስ, impresso ዝየሰ; CSCO510 p.218/PDF235, linhas 3 e 6, ampliação a 14x: a última letra é ሰ, como a de ሰብአ na linha 5, e não ስ, como a de ተስእልኩ; lema do aparato de 41:15, -ሰ] om. 38; ዝየ é aqui (Leslau zəya p.646/PDF698, col. b), e -ሰ é a partícula porém.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.216-220/PDF233-237; Ran HaCohen F35, retificações em trabalho"
     },
     {
       "unidade": "41:15",
-      "geez": "ወገብአ ፡ ወአይድዖ ፡ ከመ ፡ ኀጥአ ፡ ወይቤሎ ፡ ተስእልኩ ፡ ሰብአ ፡ ብሔርኒ ፡ ወይቤሉኒ ፡ አልቦ ፡ ዝየስ ፡ ዘማዊተ ። ወይቤ ፡ ተንሥእ ፡ ከመ ፡ ኢንኩን ፡ ለስላቅ ፡",
+      "geez": "ወገብአ ፡ ወአይድዖ ፡ ከመ ፡ ኀጥአ ፡ ወይቤሎ ፡ ተስእልኩ ፡ ሰብአ ፡ ብሔርኒ ፡ ወይቤሉኒ ፡ አልቦ ፡ ዝየሰ ፡ ዘማዊተ ። ወይቤ ፡ ተንሥእ ፡ ከመ ፡ ኢንኩን ፡ ለስላቅ ፡",
       "geez_recebido": "ወገብአ ፡ ወአይድዖ ፡ ከመ ፡ ኀጥአ ፡ ወይቤሎ ፡ ተስእልኩ ፡ ሰብአ ፡ ብሔርኒ ፡ ወይቤሉኒ ፡ አልቦ ፡ ዝየስ ፡ ዘማዊተ ። ወይቤ ፡ ተንሥእ ፡ ከመ ፡ ኢንኩን ፡ ለስላቅ ።",
-      "portugues": "E voltou e anunciou-lhe que não [a] achara, e disse-lhe: Perguntei também aos homens do lugar, e disseram-me: Não há aqui fornicadora. E [Yehuda] disse: Levanta-te[?], para que não sejamos para escárnio.",
+      "portugues": "E voltou e anunciou-lhe que não [a] achara, e disse-lhe: Perguntei também aos homens do lugar, e disseram-me: Não há aqui, porém, fornicadora. E [Yehuda] disse: Levanta-te[?], para que não sejamos para escárnio.",
       "nota_id": "J41-N15",
       "nota_titulo": "Levanta-te; escárnio",
-      "nota": "CSCO510 p.216-220/PDF233-237, 41:15. ተንሥእ: levanta-te, a forma do texto, mantida com [?]; o CSCO511 p.272/PDF309 julga que a forma mal pode estar certa e segue a emenda de Charles para ትንሣእ, que ela tome (como o latim habeat e Gn 38:23); a emenda não entra no texto. ስላቅ: escárnio (Leslau səllāq p.500/PDF552: derision, laughingstock). [Yehuda]: o sujeito falta no ge'ez, talvez por homeoarcto (CSCO511). ለስላቅ ፡: pontuação do impresso. Transcrição corrigida contra o impresso: recebido ለስላቅ ።, impresso ለስላቅ ፡; CSCO510 p.218/PDF235, linha 7, ampliação a 7x. Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+      "nota": "CSCO510 p.216-220/PDF233-237, 41:15. ተንሥእ: levanta-te, a forma do texto, mantida com [?]; o CSCO511 p.272/PDF309 julga que a forma mal pode estar certa e segue a emenda de Charles para ትንሣእ, que ela tome (como o latim habeat e Gn 38:23); a emenda não entra no texto. O aparato mostra copistas que leram levanta-te e tentaram ajustá-lo ao contexto: acrescentam ንሑር, vamos, depois de ተንሥእ (42 47), ወንሑር (44), ou ንሑር ፡ ከመ depois de ከመ (39 48 58) (CSCO510 p.218/PDF235, aparato de 41:15, ampliado). Goldmann segue o texto; Littmann e Berger aceitam a emenda de Charles; o siríaco omite a ordem (CSCO511 p.272/PDF309). Nenhum manuscrito traz ትንሣእ; a dúvida é de sentido, e a marca fica. ስላቅ: escárnio (Leslau səllāq p.500/PDF552: derision, laughingstock). [Yehuda]: o sujeito falta no ge'ez, talvez por homeoarcto (CSCO511). ለስላቅ ፡: pontuação do impresso. Transcrição corrigida contra o impresso: recebido ለስላቅ ።, impresso ለስላቅ ፡; CSCO510 p.218/PDF235, linha 7, ampliação a 7x. Pontuação: divisor de palavra no fim do versículo, como no impresso. Transcrição corrigida contra o impresso: recebido ዝየስ, impresso ዝየሰ; CSCO510 p.218/PDF235, linhas 3 e 6, ampliação a 14x: a última letra é ሰ, como a de ሰብአ na linha 5, e não ስ, como a de ተስእልኩ; lema do aparato de 41:15, -ሰ] om. 38; ዝየ é aqui (Leslau zəya p.646/PDF698, col. b), e -ሰ é a partícula porém.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.216-220/PDF233-237; Ran HaCohen F35, retificações em trabalho"
     },
@@ -290,17 +290,17 @@
     {
       "unidade": "41:23",
       "geez": "ወአእመረ ፡ ይሁዳ ፡ ከመ ፡ እኩይ ፡ ግብር ፡ ዘገብረ ፡ እስመ ፡ ሰከበ ፡ ምስለ ፡ መርዓቱ ፡ ወአስተሐሠመ ፡ በቅድመ ፡ አዕይንቲሁ ፡ ወአእመረ ፡ ከመ ፡ አበሰ ፡ ወስሕተ ፡ እስመ ፡ ከሠተ ፡ ክድነተ ፡ ወልዱ ፡ ወአኀዘ ፡ ይላሑ ፡ ወይትመሐለል ፡ ቅድመ ፡ እግዚአብሔር ፡ በእንተ ፡ አበሳሁ ።",
-      "portugues": "E Yehuda soube que era má a obra que fizera, pois se deitara com a sua nora; e achou-o vergonhoso diante dos seus olhos, e soube que pecara e errara, pois descobrira a cobertura do seu filho; e começou a lamentar e a suplicar diante de Egziabher por causa do seu pecado.",
+      "portugues": "E Yehuda soube que era má a obra que fizera, pois se deitara com a sua nora; e [o] achou vergonhoso diante dos seus olhos, e soube que pecara e errara, pois descobrira a cobertura do seu filho; e começou a lamentar e a suplicar diante de Egziabher por causa do seu pecado.",
       "nota_id": "J41-N23",
       "nota_titulo": "Vergonhoso; suplicar; cobertura do filho",
-      "nota": "CSCO510 p.216-220/PDF233-237, 41:23. አስተሐሠመ: achou-o vergonhoso (Leslau ḥaśama, ʾastaḥaśama p.246/PDF298: consider disgraceful, hateful, ugly); o primeiro português pôs achou-o mau. ይትመሐለል: suplicar (tamāḥlala p.335/PDF387: beseech, supplicate). ይላሑ: lamentar (lāḥawa p.312/PDF364: mourn, lament). ክድነት: cobertura (kədnat p.275/PDF327: covering), como 33:8; descobrir a cobertura do filho é a fórmula de Lv 18:15 e 20:12. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "nota": "CSCO510 p.216-220/PDF233-237, 41:23. አስተሐሠመ: achou [o] vergonhoso (Leslau ḥaśama, ʾastaḥaśama p.246/PDF298: consider disgraceful, hateful, ugly); o primeiro português pôs achou-o mau. ይትመሐለል: suplicar (tamāḥlala p.335/PDF387: beseech, supplicate). ይላሑ: lamentar (lāḥawa p.312/PDF364: mourn, lament). ክድነት: cobertura (kədnat p.275/PDF327: covering), como 33:8; descobrir a cobertura do filho é a fórmula de Lv 18:15 e 20:12. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.216-220/PDF233-237; Ran HaCohen F35, retificações em trabalho"
     },
     {
       "unidade": "41:24",
       "geez": "ወነገርናሁ ፡ በሕልም ፡ ከመ ፡ ይሰረይ ፡ ሎቱ ፡ እስመ ፡ ተማሕለለ ፡ ጥቀ ፡ ወእስመ ፡ ላሐወ ፡ ወኢገብረ ፡ እንከ ፡",
-      "portugues": "E nós lhe dissemos em sonho que lhe seria perdoado, pois suplicou muito, e pois lamentou, e não o fez mais.",
+      "portugues": "E nós lhe dissemos em sonho que lhe seria perdoado, pois suplicou muito, e pois lamentou, e não [o] fez mais.",
       "nota_id": "J41-N24",
       "nota_titulo": "Nós; perdão",
       "nota": "CSCO510 p.216-220/PDF233-237, 41:24. ነገርናሁ: nós lhe dissemos; fala o anjo da presença que narra o livro, como em todo o livro.",
@@ -321,7 +321,7 @@
     {
       "unidade": "41:26",
       "geez": "ወአንተኒ ፡ አዝዞሙ ፡ ለውሉደ ፡ እስራኤል ፡ ወኢይኩን ፡ ርኵስ ፡ በማእከሎሙ ፡ እስመ ፡ ኵሉ ፡ ዘይሰክብ ፡ ምስለ ፡ መርዓቱ ፡ ወምስለ ፡ ሐማቱ ፡ ርኵሰ ፡ ገብረ ፡ በእሳት ፡ ያውዕዩ ፡ ብእሴ ፡ ዘሰከበ ፡ ምስሌሃ ፡ ወብእሲተኒ ፡ ወየኀድግ ፡ መዓተ ፡ ወመቅሠፍተ ፡ እምእስራኤል ።",
-      "portugues": "E tu também, ordena aos filhos de Esrael, e não haja impureza no meio deles, pois todo aquele que se deita com a sua nora e com a sua sogra fez impureza; no fogo queimem o homem que se deitou com ela, e a mulher também, e ele afastará a ira e o flagelo de Esrael.",
+      "portugues": "E tu também, ordena aos filhos de Esrael que não haja impureza no meio deles, pois todo aquele que se deita com a sua nora e com a sua sogra fez impureza; no fogo queimem o homem que se deitou com ela, e a mulher também, e ele afastará a ira e o flagelo de Esrael.",
       "nota_id": "J41-N26",
       "nota_titulo": "Ira e flagelo",
       "nota": "CSCO510 p.216-220/PDF233-237, 41:26. ወየኀድግ ፡ መዓተ ፡ ወመቅሠፍተ: e ele afastará a ira e o flagelo, com os dois nomes no acusativo, como no texto crítico; muitos bons manuscritos têm o nominativo, e então a ira e o flagelo se afastarão (CSCO511 p.275/PDF312).",

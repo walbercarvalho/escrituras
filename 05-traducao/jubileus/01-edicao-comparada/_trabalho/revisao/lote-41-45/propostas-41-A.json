@@ -1,0 +1,178 @@
+[
+ {
+  "unidade": "41:1",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "jubileu, [na] segunda",
+  "novo": "jubileu, e [na] segunda",
+  "motivo": "ወዳግም ፡ ሱባዔ: o ወ de ወዳግም liga a segunda semana ao jubileu e não tem o seu \"e\" no português (F51). O ወ de ወኀምስቱ, numeral composto, fica como está (ponto pendente para Walber).",
+  "evidencia": "ge’ez ወዳግም ፡ ሱባዔ; CSCO510 p.216/PDF233, linha 4; contar ወ: 4 no versículo, 2 \"e\" no português (um deles é o do numeral, pendente)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "41:2",
+  "frente": "A",
+  "tipo": "colchetes",
+  "campo": "portugues",
+  "antigo": "E ele a odiou",
+  "novo": "E ele [a] odiou",
+  "motivo": "ወጸልአ não tem sufixo de objeto: o \"a\" (ela) é palavra acrescentada e fica entre colchetes, como \"[a] achou\" em 41:14 e 41:15, onde ኀጥአ também não tem objeto.",
+  "evidencia": "ge’ez ወጸልአ ፡ ወኢሰከበ; CSCO510 p.216/PDF233, linha 6 (ampliado a 8x, sem sufixo); análise 41:2",
+  "confianca": "média"
+ },
+ {
+  "unidade": "41:5",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "portugues",
+  "antigo": "não seria sua",
+  "novo": "não era sua",
+  "motivo": "ኢኮነ é perfeito (ኮነ), sem prefixo de imperfeito nem de subjuntivo. \"Seria\" é futuro do pretérito e troca a forma; em 41:16 o perfeito depois de ከመ vira mais-que-perfeito (\"concebera\"), e aqui o perfeito de um verbo de estado vira imperfeito. Leitura do inglês (would not be) vem do CSCO511, não da forma do texto.",
+  "evidencia": "ge’ez ከመ ፡ ኢኮነ ፡ ዘዚአሁ ፡ ዘርእ; CSCO510 p.216/PDF233, linha 12; análise 41:5 (\"não seria sua\")",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "41:7",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "não deixou Selom, seu filho, casar",
+  "novo": "não deixou que Selom, seu filho, casasse",
+  "motivo": "ከመ ፡ ያውስብ: o ከመ caiu, e ያውስብ é subjuntivo (ya-), não infinitivo. Com ኀደገ no sentido de permitir (1:19 e a exceção do glossário), \"deixar que ... casasse\" segue as duas palavras.",
+  "evidencia": "ge’ez ከመ ፡ ያውስብ; CSCO510 p.217/PDF234, linha 3; Leslau ʾawsaba p.619/PDF671 (da nota); GLOSSARIO ኀደገ (deixar, permitir)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "41:7",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "ያውስብ: casar (",
+  "novo": "ያውስብ: casasse, subjuntivo depois de ከመ (",
+  "motivo": "Acompanha a troca do português em 41:7.",
+  "evidencia": "nota J41-N07",
+  "confianca": "média"
+ },
+ {
+  "unidade": "41:14",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "Não há aqui fornicadora, e não temos",
+  "novo": "Não há aqui, porém, fornicadora, e não temos",
+  "motivo": "ዝየሰ: o impresso tem o -ሰ enclítico (porém) em ዝየ; a transcrição recebida e o dados têm ዝየስ (ስ, U+1235), o que esconde a partícula (ver o achado de transcrição). Critério da F51: -ሰ é \"porém\". A proposta depende da leitura ሰ do impresso.",
+  "evidencia": "CSCO510 p.218/PDF235, linha 3, ampliado a 9x; comparado com ሰ de ወኢሰከበ (PDF233, linha 6) e ስ de ወስማ (PDF233, linha 5)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "41:14",
+  "frente": "A",
+  "tipo": "achado de transcrição",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "SEM TROCA. O dados traz ዝየስ (U+1235, ስ); no impresso a última letra tem a forma de ሰ (U+1230), igual à de ወኢሰከበ em 41:2, e diferente do ስ de ወስማ em 41:1. Passos da F37: ampliação a 9x feita; o aparato não tem lema para esta palavra; o -ሰ enclítico não foi aberto no Leslau por este leitor; linha 3 de CSCO510 p.218/PDF235. Confiança média: a resolução da imagem é baixa; a decisão de trocar a forma de trabalho é da sessão principal.",
+  "evidencia": "CSCO510 p.218/PDF235, linha 3 (41:14) e linha 6 (41:15)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "41:14",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "ወኀጥአ: e não [a] achou; o ge'ez não tem objeto.",
+  "novo": "ወኀጥአ: e não [a] achou; o ge'ez não tem objeto (Leslau ḫaṭʾa p.268/PDF320: lack, not find, miss, fail).",
+  "motivo": "A nota não cita verbete para ኀጥአ. O verbete foi aberto: \"not find, miss\" sustentam o português; página 268 pelo cabeçalho da imagem.",
+  "evidencia": "Leslau ḫaṭʾa p.268/PDF320, coluna esquerda, fim",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "41:15",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "Não há aqui fornicadora.",
+  "novo": "Não há aqui, porém, fornicadora.",
+  "motivo": "Mesma partícula de 41:14: ዝየሰ no impresso (linha 6), -ሰ porém, sem par no português.",
+  "evidencia": "CSCO510 p.218/PDF235, linha 6, ampliado a 9x",
+  "confianca": "média"
+ },
+ {
+  "unidade": "41:23",
+  "frente": "A",
+  "tipo": "colchetes",
+  "campo": "portugues",
+  "antigo": "e achou-o vergonhoso",
+  "novo": "e [o] achou vergonhoso",
+  "motivo": "ወአስተሐሠመ não tem sufixo de objeto: o \"o\" é palavra acrescentada e fica entre colchetes, como \"[a] achou\" em 41:14.",
+  "evidencia": "ge’ez ወአስተሐሠመ ፡ በቅድመ ፡ አዕይንቲሁ; CSCO510 p.219/PDF236, linhas 7-8; análise 41:23",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "41:23",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "achou-o vergonhoso (",
+  "novo": "achou [o] vergonhoso (",
+  "motivo": "Acompanha a troca do português em 41:23.",
+  "evidencia": "nota J41-N23",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "41:24",
+  "frente": "A",
+  "tipo": "colchetes",
+  "campo": "portugues",
+  "antigo": "e não o fez mais",
+  "novo": "e não [o] fez mais",
+  "motivo": "ወኢገብረ ፡ እንከ não tem objeto: o \"o\" é acrescentado e vai entre colchetes.",
+  "evidencia": "ge’ez ወኢገብረ ፡ እንከ; CSCO510 p.219/PDF236, linha 12",
+  "confianca": "média"
+ },
+ {
+  "unidade": "41:26",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "portugues",
+  "antigo": "ordena aos filhos de Esrael, e não haja impureza",
+  "novo": "ordena aos filhos de Esrael que não haja impureza",
+  "motivo": "ወኢይኩን é jussivo (ye-) que segue ordena; o critério fixado vira esse ወ por \"que\", como em 6:13 a 6:20 e 6:32 (\"ordena aos filhos de Esrael que guardem\"). \"E não haja\" deixa o jussivo solto como nova ordem do anjo.",
+  "evidencia": "ge’ez አዝዞሙ ፡ ለውሉደ ፡ እስራኤል ፡ ወኢይኩን; CSCO510 p.220/PDF237, linha 3; 6:20 e 6:32 no dados",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "41:26",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "SEM TROCA, achado. ኀደገ com objeto መዓተ ፡ ወመቅሠፍተ (ira e flagelo) e እም ፡ እስራኤል: o português tem \"afastará\", que não é nenhum dos três sentidos fixados no glossário (abandonar, deixar, remitir). Leslau ḫadaga p.258/PDF310 dá abandon, leave, forgive, forsake, let, allow. Pode ficar como está; fica registrado para quem fixar o termo.",
+  "evidencia": "CSCO510 p.220/PDF237, linha 5; Leslau p.258/PDF310; GLOSSARIO ኀደገ",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "41:7",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "SEM TROCA, achado. ኢኀደገት com pessoa por objeto (Selom) e ከመ ፡ ያውስብ: o sentido é permitir, não abandonar (como 1:19). Está de acordo com o glossário (deixar quando é permitir). Registro só para a conferência dos ኀደገ.",
+  "evidencia": "CSCO510 p.217/PDF234, linha 3; GLOSSARIO ኀደገ",
+  "confianca": "média"
+ },
+ {
+  "unidade": "41:1",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "SEM TROCA, achado. ወኀምስቱ ፡ ኢዮቤልዉ: numeral composto com ወ vertido \"quarenta e cinco\" no português; \"quadragésimo quinto\" já está sem \"e\". Ponto pendente para Walber (numeral composto), conforme o roteiro; sem proposta.",
+  "evidencia": "CSCO510 p.216/PDF233, linha 4",
+  "confianca": "média"
+ }
+]

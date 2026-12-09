@@ -1,0 +1,35 @@
+[
+ {
+  "unidade": "42:12",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "O texto fica com a ordem do ge'ez, com [?].",
+  "novo": "O texto fica com a ordem do ge'ez, com [?]. O Leslau dá apoio às duas leituras: ኵሉ antes ou depois de um nome é all, the whole, every, each, e ኵሉ sozinho é everything, everybody (kʷəll- p.281/PDF333). O aparato não decide: ኵሎ em 9 17 39 44 48 (acusativo, ou o advérbio kʷəllo, altogether, completely, do mesmo verbete), ኵሎሙ, todos eles, em 58, omissão em 38, e ዕቈራሙ, a bolsa deles, em 38 (CSCO510 p.222/PDF239, aparato de 42:12, ampliado).",
+  "motivo": "Ambiguidade do próprio ge'ez; a nota ganha o verbete e o aparato, que não resolvem.",
+  "evidencia": "ወርቆሙ ፡ ኵሉ ፡ በዕቈሪሁ, CSCO510 p.222/PDF239 linhas 9-10 e aparato ampliado a 4x (ኵሉ]-ሎ 9 17 39 44 48; -ሎሙ 58; om. 38. ዕቈሪሁ] ... ዕቈራሙ 38); Leslau kʷəll- p.281/PDF333 col. a e b",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "42:20",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "no início do mês[?]: marca da regra do glossário (ሠርቀ ወርኅ, primeira ocorrência no capítulo); o aparato só tem ዘ por በ em 12 e + አሥር depois de ወርኅ em 58.",
+  "evidencia": "በሠርቀ ፡ ወርኅ, CSCO510 p.223/PDF240 linha 11 e aparato de 42:20; GLOSSARIO.md ሠርቀ ወርኅ (Jubileus 5-6)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "42:20",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "estacte[?]: ponto não decidido do lote 1-5 (estacte [?] no livro todo); sem troca. Aparato sem variante para ማየ ፡ ልብን.",
+  "evidencia": "ማየ ፡ ልብን, CSCO510 p.223/PDF240 linha 13 e aparato de 42:20; GLOSSARIO.md, pontos não decididos do lote 1-5",
+  "confianca": "alta"
+ }
+]
