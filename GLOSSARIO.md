@@ -947,3 +947,86 @@ Escolhas lexicais do lote, com as imagens dos verbetes abertas em 08/12/2026; a 
 - ፁግ: perversidade, 36:15 (p.153/PDF205), da raiz de ፀዋግ, cruel.
 - ፍልሰት: peregrinação, 36:20, como no glossário.
 - ማኅፈድ: torre, 36:12, como no glossário.
+
+## Jubileus 37-41: propostas e escolhas de trabalho, 08/12/2026
+
+43 propostas de nomes, pela regra única da seção de Jubileus 1. Não são aprovação onomástica. Os demais nomes do lote já estavam no glossário e seguem a forma registrada, entre eles Yeshaq, Yaaqob, Esaw, Leya, Yehuda, Robel, Lewi, Yesakor, Zablon, Enok, Aram, Felsteem, Amon, Kebron, Edom, Siir, Yosef, Faron, Gebts, Futifaran, Elew, Saytan, Betasuel e Awnan.
+
+| Original | Transliteração de trabalho | Forma no texto | Primeira ocorrência | Evidência e sentido |
+|---|---|---|---|---|
+| ሞአብ | moʾab | Moab | 37:6 | CSCO510 p.201-206/PDF218-223; povo e terra (Moabe) |
+| አዱራም | ʾadurām | Aduram | 37:9 | CSCO510 p.201-206/PDF218-223; em 37:9, amigo do pai dos filhos de Esaw; em 38:8-9, lugar do outeiro; ver Aduran |
+| ኮሬውስ | korēwəs | Korews | 37:10 | CSCO510 p.201-206/PDF218-223; povo; o CSCO511 traduz the Horites (horeus), sem nota; grafia como Qenews (14:18); em 38:8 ኮሬዎን, Korewon |
+| ኬጤዎን | kēṭēwon | Ketewon | 37:10 | CSCO510 p.201-206/PDF218-223; povo; hititas (Dillmann, Littmann) ou Kittim (Charles, cf. 24:28), segundo o CSCO511 p.245/PDF282 |
+| አዱራን | ʾadurān | Aduran | 38:3 | CSCO510 p.206-210/PDF223-227; rei morto por Yehuda; acusativo አዱራንሃ; o CSCO511 p.251/PDF288 pensa em Adoram ou Hadoram e o liga a Aduram |
+| አራማዊ | ʾarāmāwi | Aramawi | 38:3 | CSCO510 p.206-210/PDF223-227; gentílico de Aram, arameu; acusativo አራማዌ; transliterado como Soryawi (27:12) |
+| ኮሬዎን | korēwon | Korewon | 38:8 | CSCO510 p.206-210/PDF223-227; o mesmo povo de 37:10, outra grafia; as duas ficam como impressas |
+| ባላቅ | bālāq | Balaq | 38:16 | CSCO510 p.206-210/PDF223-227; primeiro rei de Edom (Bela no hebraico de Gn 36:32; Balak na LXX) |
+| ቦኤር | boʾēr | Boer | 38:16 | CSCO510 p.206-210/PDF223-227; pai de Balaq (Beor) |
+| ደናባ | danābā | Danaba | 38:16 | CSCO510 p.206-210/PDF223-227; cidade de Balaq (Dinabá) |
+| ዮባብ | yobāb | Yobab | 38:17 | CSCO510 p.206-210/PDF223-227; rei de Edom (Jobabe) |
+| ዛራ | zārā | Zara | 38:17 | CSCO510 p.206-210/PDF223-227; pai de Yobab (Zerá); a mesma grafia em 41:21, outra pessoa, filho de Yehuda |
+| ቦሲር | bosir | Bosir | 38:17 | CSCO510 p.206-210/PDF223-227; cidade de Yobab (Bozra); mais perto do siríaco, segundo o CSCO511 p.255/PDF292 |
+| አሳም | ʾasām | Asam | 38:18 | CSCO510 p.206-210/PDF223-227; rei de Edom (Husão) |
+| ቴማን | tēmān | Teman | 38:18 | CSCO510 p.206-210/PDF223-227; terra de Asam, aqui monte (Temã) |
+| አዳት | ʾadāt | Adat | 38:19 | CSCO510 p.206-210/PDF223-227; dois reis de Edom (Hadade em 38:19; Hadar ou Hadade em 38:23) |
+| ባርድ | bārd | Bard | 38:19 | CSCO510 p.206-210/PDF223-227; pai de Adat (Bedade; Barad na LXX) |
+| መዕድያም | maʿədyām | Maedyam | 38:19 | CSCO510 p.206-210/PDF223-227; Midiã; acusativo መዕድያምሃ |
+| አውኡቱ | ʾawʾutu | Awutu | 38:19 | CSCO510 p.206-210/PDF223-227; cidade de Adat (Avite) |
+| ሰሎማን | salomān | Saloman | 38:20 | CSCO510 p.206-210/PDF223-227; rei de Edom (Samlá), com inversão de consoantes de manuscritos da LXX |
+| እማሴቃ | ʾəmāsēqā | Emaseqa | 38:20 | CSCO510 p.206-210/PDF223-227; cidade de Saloman (Masreca) |
+| ሳኡል | sāʾul | Saul | 38:21 | CSCO510 p.206-210/PDF223-227; rei de Edom (Saul de Reobote) |
+| ራአቦት | rāʾabot | Raabot | 38:21 | CSCO510 p.206-210/PDF223-227; Raabot do rio (Reobote, Gn 36:37) |
+| ብኤሉናን | bəʾēlunān | Beelunan | 38:22 | CSCO510 p.206-210/PDF223-227; rei de Edom (Baal-Hanã); em 38:23 በኤሉናን, Baelunan; as duas ficam como impressas |
+| በኤሉናን | baʾēlunān | Baelunan | 38:23 | CSCO510 p.206-210/PDF223-227; o mesmo Beelunan de 38:22, outra grafia |
+| አክቡር | ʾakbur | Akbur | 38:22 | CSCO510 p.206-210/PDF223-227; pai de Beelunan (Acbor) |
+| መይጠቢት | mayṭabit | Maytabit | 38:23 | CSCO510 p.206-210/PDF223-227; mulher de Adat (Meetabel) |
+| መጥሪት | maṭrit | Matrit | 38:23 | CSCO510 p.206-210/PDF223-227; mãe de Maytabit (Matrede) |
+| ሜተቤድዛአብ | mētabēdzāʾab | Metabedzaab | 38:23 | CSCO510 p.206-210/PDF223-227; avó de Maytabit (Me-Zaabe); conferido letra por letra no impresso |
+| ፋጢፋራን | fāṭifārān | Fatifaran | 39:2 | CSCO510 p.210-213/PDF227-230; o mesmo eunuco que 34:11 chama ፉጢፋራን, Futifaran; grafia deste versículo |
+| ግብጻዊ | gəbṣāwi | Gebtsawi | 39:3 | CSCO510 p.210-213/PDF227-230; gentílico masculino de Gebts, egípcio; o feminino Gebtsawit está em 34:20 |
+| ዕብራዊ | ʿəbrāwi | Ebrawi | 39:10 | CSCO510 p.210-213/PDF227-230; gentílico, hebreu (Leslau ʿəbrāwi p.55/PDF107); transliterado como Soryawi (27:12) |
+| ኢል | ʾil | Il | 40:7 | CSCO510 p.213-216/PDF230-233; palavra da proclamação ኢል ፡ ኢል ፡ ወአቢርር, no lugar do avrekh de Gn 41:43; Rönsch e Charles leram Deus; fica transliterada |
+| አቢርር | ʾabirər | Abirer | 40:7 | CSCO510 p.213-216/PDF230-233; segunda palavra da mesma proclamação; Rönsch e Charles leram o poderoso de Deus; fica transliterada |
+| ስፋንጢፋንስ | səfānṭifāns | Sefantifans | 40:10 | CSCO510 p.213-216/PDF230-233; nome dado a Yosef (Tsafenate-Paneia, Gn 41:45), com o -ti- da grafia samaritana |
+| ኢሊዮጰሊስ | ʾiliyopalis | Iliyopalis | 40:10 | CSCO510 p.213-216/PDF230-233; a forma grega de On (Heliópolis), a mesma cidade que 34:11 chama Elew |
+| ዔር | ʿēr | Er | 41:1 | CSCO510 p.216-220/PDF233-237; primogênito de Yehuda |
+| ትዕማር | təʿəmār | Temar | 41:1 | CSCO510 p.216-220/PDF233-237; mulher de Er (Tamar) |
+| ሴሎም | sēlom | Selom | 41:6 | CSCO510 p.216-220/PDF233-237; terceiro filho de Yehuda (Selá); grafia da LXX |
+| ቤድሱኤል | bēdsuʾēl | Bedsuel | 41:7 | CSCO510 p.216-220/PDF233-237; mulher de Yehuda; grafia deste versículo, distinta de ቤተሱኤል, Betasuel (34:20) |
+| ቴምናታ | tēmnātā | Temnata | 41:8 | CSCO510 p.216-220/PDF233-237; lugar da tosquia (Timna) |
+| አዶላማዊ | ʾadolāmāwi | Adolamawi | 41:14 | CSCO510 p.216-220/PDF233-237; gentílico, adulamita; transliterado como Soryawi (27:12) |
+| ፋሬስ | fārēs | Fares | 41:21 | CSCO510 p.216-220/PDF233-237; filho de Yehuda e Temar (Perez) |
+
+Escolhas lexicais do lote, com as imagens dos verbetes abertas em 08/12/2026; a lista completa está nos arquivos jubileus-37-consultas.json a jubileus-41-consultas.json:
+- አውናን: Awnan, 41:4, filho de Yehuda (Onã); a mesma grafia do aliado de Abram (13:29), outra pessoa; mesma forma portuguesa.
+- ዐሠርቱ ፡ ምእት: dez centenas, literal, 37:9-10, como as centenas de 34:6; o inglês dá 1000.
+- መስተባእስ: guerreiro; መስተቃትል: combatente, 37:9-15 (Leslau p.82/PDF134 e p.451/PDF503); uma palavra portuguesa para cada uma.
+- ይዳለጉ: sejam ousados, 37:6 (Leslau dalaga I p.131/PDF183: be bold, be ardent for battle); não é dalawa II, estar pronto (p.132/PDF184).
+- -አ final (partícula de citação), 37:15 e 41:18 (Leslau -ʾa p.1/PDF53: palavras exatas de uma fala citada); não tem palavra portuguesa.
+- ሀየል: cabra-montês, 37:20 (Leslau hayyal p.221/PDF273: ibex, mountain goat); não cervo.
+- ማኅፈር: achegado, 37:22 (Leslau māḫ(ə)far p.260/PDF312: friend, client, relative); distinto de ዐርክ, amigo, e de ካልእ, companheiro.
+- ራዛ: raza, transliterado, 37:23 (Leslau rāzā p.478/PDF530: large white bird which feeds on locusts).
+- ተዐገለ: forçar, 37:12 e 39:10; oprimir em 37:21, onde o objeto são cabritos (Leslau taʿaggala p.59/PDF111: oppress, force, mistreat). Variação por contexto.
+- አእከየ: fazer mal, 37:24 (Leslau ʾaʾkaya p.17/PDF69).
+- ምስክ (መሰከ): puxar o arco, 38:1; ወሰቀ: curvar o arco, 38:2 (Leslau masaka p.364/PDF416; wasaqa p.620/PDF672); duas palavras portuguesas para dois verbos.
+- ገደለ: abater, 38:2 (Leslau gadala II p.182/PDF234: kill, slaughter); distinto de ቀተለ, matar.
+- ደቅ: moços, 38:5 (Leslau daqq p.140/PDF192: little ones, children, servants); distinto de አግብርት, servos.
+- ነተገ: diminuir em 23:9; deixar, com እም, em 38:14 (Leslau nataga p.407/PDF459: cease, desist from). Variação por construção.
+- ትዝምድ: linhagem, 39:2 (Leslau zamad p.638/PDF690); ዘመድ: família, 40:9.
+- ንባብ: fala, 39:7 (Leslau nəbāb p.383/PDF435: speech); distinto de ቃላት, palavras.
+- ዐጠቀ: cingir, 39:9, com [?] (Leslau ʿaṭaqa p.76/PDF128: gird, fasten, restrain); o Leslau não dá abraçar.
+- ማዕፆ: fechadura, 39:9-11 (Leslau māʿəṣo p.75/PDF127: lock of a door, door, bolt); ኆኅት: porta.
+- ሞቅሕ: prisão, com ቤተ casa da prisão (Leslau moqəḥ p.354/PDF406: chain, fetter; beta moqəḥ, prison); ሙቁሓን: presos.
+- ረቀይት: encantadores, 40:1 (Leslau raqāyi p.473/PDF525: sorcerer, charmer).
+- ከያደ: debulhadores, 40:4, com [?]: a forma do impresso, da raiz de keda, pisar, debulhar (Leslau p.301/PDF353); o CSCO511 julga o texto errado e traduz overseers.
+- ዘገበ: armazenar, 40:4 (Leslau zagaba p.632/PDF684: store, hoard); distinto de አስተጋብአ, ajuntar (40:13).
+- አኰነነ: constituir governante, 40:6, de መኰንን; አመበለ: fazer governar, 40:7, e መበለ: governar, 40:8 (Leslau mabbala p.328/PDF380).
+- ማዕተብ: selo, 40:7 (Leslau māʿətab p.75/PDF127: seal); não anel de selo.
+- ባዝግና: colar, 40:7 (p.117/PDF169); ድጕልማ: colar, 41:11 (p.126/PDF178: necklace, bracelet). Duas palavras do original com a mesma portuguesa: as duas dizem colar, e o contexto não pede variar.
+- ሰምር: abundância, 41:22 (Leslau samr p.503/PDF555); distinto de ጽጋብ, fartura (40:3).
+- ኑዕልት: mulher de levirato, 41:4 (Leslau naʿult p.382/PDF434).
+- ዘማዊት: fornicadora, 41:10 e 41:15, da raiz de ዘማ, fornicador (30:8).
+- ደነስ: paga, 41:11 (Leslau dannasa II p.138/PDF190: reward, wages).
+- አስተሐሠመ: achar vergonhoso, 41:23 (Leslau ʾastaḥaśama p.246/PDF298: consider disgraceful).
+- ሐም: sogro; ሐማት: sogra, 41:8 e 41:25 (Leslau p.235/PDF287: também genro e nora; o contexto decide).

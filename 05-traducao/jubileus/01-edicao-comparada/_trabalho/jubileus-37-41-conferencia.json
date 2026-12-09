@@ -1,0 +1,44 @@
+{
+  "data": "08/12/2026",
+  "pedido": "Sim, 37 a 41 (F46). Conferência integral antes da tradução, pela seção Correção de transcrição recebida do AGENTS.md (F37).",
+  "paginas": "CSCO510 p.201-220/PDF218-237",
+  "unidades": {
+    "37": 25,
+    "38": 24,
+    "39": 18,
+    "40": 13,
+    "41": 28
+  },
+  "falhas": 28,
+  "versiculos_corrigidos": 24,
+  "palavras_puladas": [
+    "37:2",
+    "37:21",
+    "38:3",
+    "38:12",
+    "40:12",
+    "41:25"
+  ],
+  "pontuacao": [
+    "37:15",
+    "38:14",
+    "39:4",
+    "40:7",
+    "41:12",
+    "41:15"
+  ],
+  "linha_sem_numero": "Sem linha sem número nem trecho no versículo errado: os números 37:1 a 41:28 da transcrição coincidem com os do impresso, conferidos por capítulo.",
+  "mantido_recebido_com_nota": [
+    "37:12 እኀሁ: o texto principal traz ኀ (ampliação 14x, PDF221, linha 3), e o lema do aparato cita እኁሁ; divergência interna da edição; fica a forma recebida, com nota.",
+    "37:15 እስመ (antes de ያፈቅርዎ): o impresso traz እሰመ (PDF221, linha 13), sem lema no aparato; provável erro tipográfico, a mesma página traz እስመ na linha 14; fica a forma recebida, com nota.",
+    "37:15 e 41:18: o አ final de ናሁአ, እኁከአ, መጽአአ, ላዕሌከአ, ይትቃተልከአ e de አእምርአ, ዘመኑአ, ዝንቱአ, እስመአ, ሎቱአ, ፀነስኩአ está no impresso (PDF221 e PDF235, revistas pelo tradutor) e o aparato registra manuscritos que o omitem; fica, com nota.",
+    "37:6 ይዳለጉ e 37:17 አበስከ ፡ እመሐላ: iguais no impresso, conferidos na releitura; ficam, com nota sobre o sentido.",
+    "38:2 ይእተ ፡ ሶቤ, 38:22 ብኤሉናን ao lado de 38:23 በኤሉናን, 38:4 ተናፊቆሙ: assim no impresso; os nomes dos reis de Edom (38:16-24) foram conferidos letra por letra por dois leitores.",
+    "39:2 ኅፅዉ, ፋጢፋራን e 39:14 መበስላን ao lado de 39:2 መብስላን, 39:14 ኀበዝት e 39:16 ሐበዝት: assim no impresso; ficam, com nota onde a grafia muda.",
+    "40:9 ምድረ ፡ ግብድ: o impresso traz ግብድ (PDF232, linha 4, revista pelo tradutor), sem lema; fica a forma recebida, com nota.",
+    "41:2 ወኢአብሖ, 41:7 ዘዝ, 41:16 መርዐትከ: assim no impresso; o aparato confirma ዘዝ e አብሖ."
+  ],
+  "colchetes_do_editor": [
+    "41:12 [ወሀሎ ፡ ምስሌሃ ፡]: único colchete do editor no lote (PDF234, linha 16), sem lema no aparato. A transcrição tinha espaços dentro do colchete e o ፡ do lado de fora, corrigidos para a forma do impresso. A tradução mantém o colchete, com nota."
+  ]
+}

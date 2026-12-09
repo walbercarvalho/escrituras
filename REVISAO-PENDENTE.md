@@ -711,3 +711,19 @@ Capítulo 5: sete marcas [?] em cinco versículos. Capítulo 6: dezesseis marcas
 | 35:26 | Fia-te em mim; não serei o primeiro | [J35-N26](05-traducao/jubileus/01-edicao-comparada/jubileus-35.md#j35-n26) |
 | 36:15 | Repouse a bênção; perversidade | [J36-N15](05-traducao/jubileus/01-edicao-comparada/jubileus-36.md#j36-n15) |
 | 36:20 | Monte de Kebron; mandamentos que aparecem; divisão | [J36-N20](05-traducao/jubileus/01-edicao-comparada/jubileus-36.md#j36-n20) |
+
+## Jubileus 37-41, 08/12/2026
+
+9 marcas [?] em 9 versículos. Original integral, português, motivo e nota nos índices de [37](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-37-pendencias.json), [38](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-38-pendencias.json), [39](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-39-pendencias.json), [40](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-40-pendencias.json), [41](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-41-pendencias.json). As marcas cobrem expressão sem verbete que decida o sentido (37:18 a cada manhã), sentido obscuro que editores emendam (37:20 os seios), construção que admite proximidade ou pertença (38:1 junto de ti), pronome que não concorda (39:2 estas), verbo cujo sentido o dicionário não dá ao contexto (39:9 cingir), conjunção com leituras abertas (39:18 embora), forma do impresso que o editor julga errada (40:4 debulhadores; 41:15 levanta-te) e alcance incerto (40:9 a sua família).
+
+| Unidade | Motivo | Nota |
+|---|---|---|
+| 37:18 | Juramento de justiça; a cada manhã | [J37-N18](05-traducao/jubileus/01-edicao-comparada/jubileus-37.md#j37-n18) |
+| 37:20 | Porco; couro; cerdas como lã; amaciar; cabra-montês; os seios | [J37-N20](05-traducao/jubileus/01-edicao-comparada/jubileus-37.md#j37-n20) |
+| 38:1 | Puxa o arco; teu irmão; junto de ti; semelhança | [J38-N01](05-traducao/jubileus/01-edicao-comparada/jubileus-38.md#j38-n01) |
+| 39:2 | Estas; linhagem; comprar; Fatifaran | [J39-N02](05-traducao/jubileus/01-edicao-comparada/jubileus-39.md#j39-n02) |
+| 39:9 | Cingir; forçar; fechadura | [J39-N09](05-traducao/jubileus/01-edicao-comparada/jubileus-39.md#j39-n09) |
+| 39:18 | Embora; esquecer | [J39-N18](05-traducao/jubileus/01-edicao-comparada/jubileus-39.md#j39-n18) |
+| 40:4 | Debulhadores; armazenar; para a cidade na cidade | [J40-N04](05-traducao/jubileus/01-edicao-comparada/jubileus-40.md#j40-n04) |
+| 40:9 | Concórdia; família; Saytan e mal | [J40-N09](05-traducao/jubileus/01-edicao-comparada/jubileus-40.md#j40-n09) |
+| 41:15 | Levanta-te; escárnio | [J41-N15](05-traducao/jubileus/01-edicao-comparada/jubileus-41.md#j41-n15) |

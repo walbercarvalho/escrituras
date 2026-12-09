@@ -1,0 +1,65 @@
+[
+  {
+    "unidade": "37:2",
+    "recebido": "ወእንዘ ፡ ይንእስ",
+    "trabalho": "ወእንዘ ፡ ያዕቆብ ፡ ይንእስ",
+    "fonte": "CSCO510 p.202/PDF219, linha 3, ampliação a 4x; lema do aparato ያዕቆብ (+ ዘ 12 20 39)",
+    "motivo": "Palavra pulada: enquanto Yaaqob é o menor.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 37-41 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "37:9",
+    "recebido": "ወስተቃትላነ",
+    "trabalho": "መስተቃትላነ",
+    "fonte": "CSCO510 p.203/PDF220, linha 9, ampliação a 8x; lema do aparato መስተቃትላነ (-ላን 9 21)",
+    "motivo": "Primeira letra መ, igual à de መስተባእሳነ na mesma linha: combatentes.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 37-41 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "37:15",
+    "recebido": "ይትቃተል ፡ ከአ",
+    "trabalho": "ይትቃተልከአ",
+    "fonte": "CSCO510 p.204/PDF221, linhas 11 e 12, ampliação a 9x; lema do aparato ይትቃተልከ (-ቀ- 21; ይትቀትልከ 35)",
+    "motivo": "Pontuação: a palavra está partida no fim da linha 11, sem divisor; o sufixo -ከ é o objeto, lutar contigo.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 37-41 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "37:17",
+    "recebido": "ወበሰዓት",
+    "trabalho": "ወበሰዓተ",
+    "fonte": "CSCO510 p.205/PDF222, linha 4, ampliação a 20x pelo segundo leitor e a 5x pelo tradutor; lema do aparato በሰዓተ (ሰዓት 9 17 38 39 48)",
+    "motivo": "Última letra ተ, de primeira ordem, de haste reta, diferente do ት de ይሙት na mesma linha: na hora, construto; achada na releitura inteira do capítulo.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 37-41 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "37:18",
+    "recebido": "ወውእቱ",
+    "trabalho": "ወውእተ",
+    "fonte": "CSCO510 p.205/PDF222, linha 5, ampliação a 9x; lema do aparato ውእተ (ውእቱ 47)",
+    "motivo": "Última letra ተ, de primeira ordem, diferente do ቱ de ውእቱ na linha 3: naquela hora, como 37:25.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 37-41 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "37:21",
+    "recebido": "አልባቢሆሙ ፡ ወአሠንዮ",
+    "trabalho": "አልባቢሆሙ ፡ በላዕሌሆሙ ፡ ወአሠንዮ",
+    "fonte": "CSCO510 p.206/PDF223, linha 1, ampliação a 4x pelo leitor auxiliar e página inteira pelo tradutor; lema do aparato በ ላዕሌሆሙ (በ om. 17; ለ 21; tr. 21)",
+    "motivo": "Palavra pulada: os corações deles [estiverem] sobre eles.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 37-41 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "37:24",
+    "recebido": "ወነጊዜ",
+    "trabalho": "ወበጊዜ",
+    "fonte": "CSCO510 p.206/PDF223, linha 8, ampliação a 10x pelo leitor auxiliar e página inteira pelo tradutor; sem lema",
+    "motivo": "Segunda letra በ, igual à de በአርዑት e በውስተ na mesma página: e no tempo em que.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 37-41 contra o impresso, antes da tradução"
+  }
+]

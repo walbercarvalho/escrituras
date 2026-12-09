@@ -1,0 +1,133 @@
+{
+  "capitulo": 37,
+  "data": "08/12/2026",
+  "estado": "primeiro rascunho",
+  "limite": "Primeiro português, escrito do ge’ez de trabalho antes de abrir o apoio CSCO511 destes capítulos. Preservado sem correção; o texto final está em dados.json.",
+  "registros": [
+    {
+      "unidade": "37:1",
+      "geez": "ወበዕለተ ፡ ሞተ ፡ ይስሐቅ ፡ አቡሁ ፡ ለያዕቆብ ፡ ወለዔሳው ፡ ሰምዑ ፡ ውሉደ ፡ ዔሳው ፡ ከመ ፡ ወሀቦ ፡ ይስሐቅ ፡ ልህቃነ ፡ ለያዕቆብ ፡ ወልዱ ፡ ዘይንእስ ። ወተምዑ ፡ ፈድፋደ ፡",
+      "portugues": "E no dia em que morreu Yeshaq, pai de Yaaqob e de Esaw, os filhos de Esaw ouviram que Yeshaq dera a ancianidade a Yaaqob, seu filho, o menor, e irritaram-se muito."
+    },
+    {
+      "unidade": "37:2",
+      "geez": "ወተጋአዙ ፡ ምስለ ፡ አቡሆሙ ፡ እንዘ ፡ ይብሉ ፡ በእንተ ፡ ምንት ፡ እንዘ ፡ ሀሎከ ፡ አንተ ፡ ዘትልህቅ ፡ ወእንዘ ፡ ያዕቆብ ፡ ይንእስ ፡ ለያዕቆብ ፡ ወሀቦ ፡ አቡከ ፡ ልህቃነ ፡ ወኪያከ ፡ ኀደገ ።",
+      "portugues": "E contenderam[?] com o seu pai, dizendo: Por quê, estando tu, que és o mais velho, e sendo Yaaqob o menor, a Yaaqob o teu pai deu a ancianidade e a ti deixou?"
+    },
+    {
+      "unidade": "37:3",
+      "geez": "ወይቤሎሙ ፡ እስመ ፡ አነ ፡ ሤጥኩ ፡ ቅድመተ ፡ ልደትየ ፡ ለያዕቆብ ፡ በኅዳጥ ፡ ጸብሐ ፡ ብርስን ። ወበዕለተ ፡ ፈነወኒ ፡ አቡየ ፡ እንዐው ፡ ወአሥግር ፡ ወአምጽእ ፡ ሎቱ ፡ ከመ ፡ ይብላዕ ፡ ወይባርከኒ ፡ መጽአ ፡ በተጠብቦት ። ወአብአ ፡ ለአቡየ ፡ መብልዐ ፡ ወመስቴ ፡ ወባረኮ ፡ አቡየ ፡ ወኪያየ ፡ ረሰየኒ ፡ ታሕተ ፡ እዴሁ ።",
+      "portugues": "E disse-lhes: Pois eu vendi a primazia do meu nascimento a Yaaqob por um pouco de caldo[?] de lentilha. E no dia em que meu pai me mandou caçar e apanhar com laço e trazer-lhe para que comesse e me abençoasse, ele veio com astúcia e trouxe a meu pai comida e bebida, e meu pai o abençoou, e a mim me pôs debaixo da sua mão."
+    },
+    {
+      "unidade": "37:4",
+      "geez": "ወይእዜኒ ፡ አምሐለነ ፡ አቡነ ፡ ኪያየ ፡ ወኪያሁ ፡ ከመ ፡ ኢንትኃሠሥ ፡ በእከይ ፡ አሐዱ ፡ ላዕለ ፡ እኁሁ ፡ ወከመ ፡ ነሀሉ ፡ በተፋቅሮ ፡ ወበሰላም ፡ ብእሲ ፡ ምስለ ፡ እኁሁ ፡ ወኢናማስን ፡ ፍናዊነ ፡",
+      "portugues": "E agora o nosso pai nos fez jurar, a mim e a ele, que não buscássemos o mal, um contra o seu irmão, e que estivéssemos em amor mútuo e em paz, cada um com o seu irmão, e que não corrompêssemos os nossos caminhos."
+    },
+    {
+      "unidade": "37:5",
+      "geez": "ወይቤልዎ ፡ ኢንሰምዐከ ፡ ለገቢር ፡ ምስሌሁ ፡ ሰላመ ፡ እስመ ፡ ኀይለ ፡ ዚአነ ፡ ይጸንዕ ፡ እምኀይሉ ፡ ወንሕነ ፡ ንጸንዕ ፡ እምኔሁ ፡ ነሐውር ፡ ላዕሌሁ ፡ ወንቀትሎ ፡ ወናሐጕል ፡ ውሉዶ ፡ ወለእመ ፡ ኢተሐውር ፡ ምስሌነ ፡ ለከሂ ፡ ናሐስም ።",
+      "portugues": "E disseram-lhe: Não te ouviremos para fazer paz com ele, pois a nossa força é mais forte do que a força dele, e nós somos mais fortes do que ele. Iremos contra ele e o mataremos, e destruiremos os seus filhos; e, se não fores conosco, a ti também faremos mal."
+    },
+    {
+      "unidade": "37:6",
+      "geez": "ወይእዜኒ ፡ ስምዐነ ፡ ወንፈኑ ፡ ውስተ ፡ አራም ፡ ወውስተ ፡ ፍልስጥኤም ፡ ወውስተ ፡ ሞአብ ፡ ወውስተ ፡ አሞን ፡ ወንኅረይ ፡ ለርእስነ ፡ ኅሩያነ ፡ ሰብአ ፡ እለ ፡ ይዳለጉ ፡ ውስተ ፡ ቀትል ፡ ወንሖር ፡ ላዕሌሁ ፡ ወንትቃተል ፡ ምስሌሁ ፡ ወንሠርዎ ፡ እምድር ፡ እንበለ ፡ የአኀዝ ፡ ኀይለ ።",
+      "portugues": "E agora ouve-nos, e mandemos a Aram, e a Felsteem, e a Moab, e a Amon, e escolhamos para nós homens escolhidos que sejam aptos[?] para a batalha, e vamos contra ele e lutemos com ele, e arranquemo-lo da terra antes que tome força."
+    },
+    {
+      "unidade": "37:7",
+      "geez": "ወይቤሎሙ ፡ አቡሆሙ ፡ ኢትሖሩ ፡ ወኢትግበሩ ፡ ምስሌሁ ፡ ፀብአ ፡ ከመ ፡ ኢትደቁ ፡ ቅድሜሁ ።",
+      "portugues": "E o pai deles disse-lhes: Não vades e não façais guerra com ele, para que não caiais diante dele."
+    },
+    {
+      "unidade": "37:8",
+      "geez": "ወይቤልዎ ፡ ዝኑ ፡ ክመ ፡ ግብርከ ፡ ዘእምውርዙትከ ፡ እስከ ፡ ዛቲ ፡ ዕለት ፡ ወአንተ ፡ ታበውእ ፡ ክሳደከ ፡ ታሕተ ፡ አርዑቱ ፡ ኢንሰምዕ ፡ ንሕነሰ ፡ ዘንተ ፡ ነገረ ።",
+      "portugues": "E disseram-lhe: É este mesmo o teu proceder, desde a tua juventude até este dia, e tu metes o teu pescoço debaixo do jugo dele? Nós, porém, não ouviremos esta palavra."
+    },
+    {
+      "unidade": "37:9",
+      "geez": "ወፈነዉ ፡ ውስተ ፡ አራም ፡ ወኀበ ፡ አዱራም ፡ ኀበ ፡ ዐርከ ፡ አቡሆሙ ፡ ወተዓሰቡ ፡ ምስሌሆሙ ፡ ዐሠርተ ፡ ምእተ ፡ መስተባእሳነ ፡ ዕደወ ፡ መስተቃትላነ ፡ ኅሩያነ ።",
+      "portugues": "E mandaram a Aram e a Aduram, ao amigo do pai deles, e assalariaram com eles mil guerreiros, homens combatentes escolhidos."
+    },
+    {
+      "unidade": "37:10",
+      "geez": "ወመጽኡ ፡ ኀቤሆሙ ፡ እምነ ፡ ሞአብ ፡ ወእምኀበ ፡ ውሉደ ፡ አሞን ፡ እለ ፡ ተዓሰቡ ፡ ዐሠርቱ ፡ ምእት ፡ ኅሩያን ። ወእምነ ፡ ፍልስጥኤም ፡ ዐሠርቱ ፡ ምእት ፡ ኅሩያን ፡ መስተቃትላን ፡ ወእምኤዶም ፡ ወእምነ ፡ ኮሬውስ ፡ ዐሠርቱ ፡ ምእት ፡ ኅሩያን ፡ መስተባእሳን ፡ ወእምነ ፡ ኬጤዎን ፡ ዕደው ፡ ጽኑዓን ፡ መስተቃትላን ።",
+      "portugues": "E vieram a eles de Moab e dos filhos de Amon os que foram assalariados, mil escolhidos; e de Felsteem, mil escolhidos combatentes; e de Edom e de Koreus, mil escolhidos guerreiros; e de Ketewon, homens fortes combatentes."
+    },
+    {
+      "unidade": "37:11",
+      "geez": "ወይቤልዎ ፡ ለአቡሆሙ ፡ ፃእ ፡ ምርሖሙ ፡ ወእመአኮ ፡ ንቀትለከ ።",
+      "portugues": "E disseram ao pai deles: Sai, conduze-os; e, se não, matar-te-emos."
+    },
+    {
+      "unidade": "37:12",
+      "geez": "ወመልአ ፡ መዓተ ፡ ወቍጥዓ ፡ በጊዜ ፡ ርእየ ፡ ውሉዶ ፡ ከመ ፡ ይትኤገልዎ ፡ ከመ ፡ ይሖር ፡ ቅድመ ፡ ይምርሖሙ ፡ ኀበ ፡ ያዕቆብ ፡ እኀሁ ።",
+      "portugues": "E encheu-se de ira e de cólera quando viu que os seus filhos o forçavam[?] a ir à frente, conduzindo-os a Yaaqob, seu irmão."
+    },
+    {
+      "unidade": "37:13",
+      "geez": "ወእምዝ ፡ ተዘከረ ፡ ኵሎ ፡ እከየ ፡ እንተ ፡ ሀሎት ፡ ውስተ ፡ ልቡ ፡ ኅብእት ፡ ላዕለ ፡ ያዕቆብ ፡ እኁሁ ፡ ወኢተዘከረ ፡ መሐላ ፡ ዘመሐለ ፡ ለአቡሁ ፡ ወለእሙ ፡ ከመ ፡ ኢይትኃሠሥ ፡ ኵሎ ፡ እከየ ፡ ኵሎ ፡ መዋዕሊሁ ፡ ላዕለ ፡ ያዕቆብ ፡ እኁሁ ።",
+      "portugues": "E então lembrou-se de todo o mal que estava escondido no seu coração contra Yaaqob, seu irmão, e não se lembrou do juramento que jurou a seu pai e a sua mãe, de não buscar mal algum, todos os seus dias, contra Yaaqob, seu irmão."
+    },
+    {
+      "unidade": "37:14",
+      "geez": "ወበዝ ፡ ኵሉ ፡ ኢያእመረ ፡ ያዕቆብ ፡ ከመ ፡ እሙንቱ ፡ ይመጽኡ ፡ ኀቤሁ ፡ ለቀትል ። ወውእቱሰ ፡ ይላሑ ፡ ልያሃ ፡ ብእሲቶ ፡ እስከ ፡ ሶበ ፡ ቀርቡ ፡ ኀቤሁ ፡ ጥቃ ፡ ማኅፈድ ፡ በአርብዓ ፡ ምእት ፡ ብእሲ ፡ መስተቃትላን ፡ መስተባእሳን ፡ ኅሩያን ።",
+      "portugues": "E em tudo isso Yaaqob não sabia que eles vinham a ele para batalha, e ele chorava Leya, sua mulher, até que se aproximaram dele, junto à torre, com quarenta centenas de homens, combatentes, guerreiros, escolhidos."
+    },
+    {
+      "unidade": "37:15",
+      "geez": "ወለአኩ ፡ ኀቤሁ ፡ ሰብአ ፡ ኬብሮን ፡ እንዘ ፡ ይብሉ ፡ ናሁአ ፡ እኁከአ ፡ መጽአአ ፡ ላዕሌከአ ፡ ይትቃተልከአ ፡ በአርብዓ ፡ ምእት ፡ ብእሲ ፡ ቅኑታነ ፡ ሰይፍ ፡ ወይጸውሩ ፡ ወልታ ፡ ወንዋየ ፡ ሐቅል ፡ እስመ ፡ ያፈቅርዎ ፡ ለያዕቆብ ፡ እምዔሳው ፡ ነገርዎ ፡ እስመ ፡ ያዕቆብ ፡ ብእሲ ፡ ጸጋዊ ፡ ወመሓሪ ፡ ውእቱ ፡ እምነ ፡ ዔሳው ።",
+      "portugues": "E os homens de Kebron mandaram [dizer] a ele: Eis que o teu irmão veio contra ti para lutar contigo, com quarenta centenas de homens cingidos de espada, e levam escudo e armas do campo[?]. Pois amavam Yaaqob mais do que Esaw, [e] contaram-lhe; pois Yaaqob era homem generoso[?] e misericordioso, mais do que Esaw."
+    },
+    {
+      "unidade": "37:16",
+      "geez": "ወኢአምነ ፡ ያዕቆብ ፡ እስከ ፡ ሶበ ፡ ቀርቡ ፡ ጥቃ ፡ ማኅፈድ ፡",
+      "portugues": "E Yaaqob não creu, até que se aproximaram junto à torre."
+    },
+    {
+      "unidade": "37:17",
+      "geez": "ወዐጸወ ፡ አናቅጸ ፡ ማኅፈድ ። ወቆመ ፡ ውስተ ፡ ተድባብ ፡ ወተናገረ ፡ ምስለ ፡ እኁሁ ፡ ዔሳው ፡ ወይቤ ፡ ሠናየ ፡ ኑዛዜ ፡ መጻእከ ፡ ትናዝዘኒ ፡ በእንተ ፡ ብእሲትየ ፡ እንተ ፡ ሞተት ። ዝኑ ፡ ውእቱ ፡ መሐላ ፡ ዘመሐልከ ፡ ለአቡከ ፡ ወለእምከ ፡ ካዕበ ፡ ዘእንበለ ፡ ይሙት ፡ አበስከ ፡ እመሐላ ፡ ወበሰዓተ ፡ መሐልከ ፡ ለአቡከ ፡ ተኰነንከ ።",
+      "portugues": "E fechou as portas da torre, e ficou de pé sobre o terraço[?], e falou com seu irmão Esaw, e disse: Bela consolação vieste consolar-me por causa da minha mulher que morreu! É este o juramento que juraste a teu pai e a tua mãe duas vezes, antes que ele morresse? Pecaste contra o juramento[?], e na hora em que juraste a teu pai foste julgado."
+    },
+    {
+      "unidade": "37:18",
+      "geez": "ወውእተ ፡ ጊዜ ፡ አውሥአ ፡ ዔሳው ፡ ወይቤሎ ፡ አልቦ ፡ ለውሉደ ፡ ሰብእ ፡ ወለአራዊተ ፡ ምድር ፡ መሐላ ፡ ጽድቅ ፡ ዘመሐሉ ፡ ምሒሎሙ ፡ እስከ ፡ ለዓለም ። ወእንተ ፡ ጸብሐት ፡ የኀሥሡ ፡ ዝንቱ ፡ ለዝንቱ ፡ እኩየ ፡ ወከመ ፡ ይቅትል ፡ አሐዱ ፡ ጸላኢሁ ፡ ወፀረ ።",
+      "portugues": "E naquela hora Esaw respondeu e disse-lhe: Não há para os filhos dos homens nem para as feras da terra juramento de justiça que tenham jurado, jurando para sempre; e a cada manhã[?] buscam o mal um para o outro, e como um matará o seu inimigo e adversário."
+    },
+    {
+      "unidade": "37:19",
+      "geez": "ወትጸልአኒ ፡ አንተ ፡ ኪያየ ፡ ወውሉድየ ፡ እስከ ፡ ለዓለም ፡ ወአልቦ ፡ ገቢረ ፡ ምስሌከ ፡ ታእኃ ።",
+      "portugues": "E tu me odeias, a mim e aos meus filhos, para sempre, e não há fazer contigo irmandade."
+    },
+    {
+      "unidade": "37:20",
+      "geez": "ስማዕ ፡ ዘንተ ፡ ነገርየ ፡ ዘአነ ፡ እነግረከ ፡ እመ ፡ ይዌልጥ ፡ ሐራውያ ፡ ማእሶ ፡ ወጸጕሮሂ ፡ ከመ ፡ ፀምር ፡ ለእመ ፡ አድከመ ፡ ወእመ ፡ ወፅአ ፡ ዲበ ፡ ርእሱ ፡ አቅርንት ፡ ከመ ፡ አቅርንተ ፡ ሀየል ፡ ወአባግዕ ፡ አሜሃ ፡ እገብር ፡ ምስሌከ ፡ ታእኃ ። ተፈልጣ ፡ አጥባት ፡ እምእሞን ፡ እስመ ፡ ኢኮንከኒ ፡ እኅወ ።",
+      "portugues": "Ouve esta minha palavra que eu te digo: se o porco mudar o seu couro, e também as suas cerdas, como lã; se se amaciar[?]; e se lhe saírem sobre a cabeça chifres como chifres de cervo e de ovelhas, então farei contigo irmandade. Os seios foram separados da mãe deles[?], pois não me foste irmão."
+    },
+    {
+      "unidade": "37:21",
+      "geez": "ወእመ ፡ ገብሩ ፡ ተኵላት ፡ ሰላመ ፡ ምስለ ፡ መሐስዕ ፡ ከመ ፡ ኢይብልዕዎሙ ። ወከመ ፡ ኢይትአገልዎሙ ፡ ወእመ ፡ ኮነ ፡ አልባቢሆሙ ፡ በላዕሌሆሙ ፡ ወአሠንዮ ፡ አሜሃ ፡ ይከውን ፡ በውስተ ፡ ልብየ ፡ ላዕሌከ ፡ ሰላም ፡",
+      "portugues": "E se os lobos fizerem paz com os cabritos, para não os comerem e para não os oprimirem[?], e se os corações deles [estiverem] sobre eles para lhes fazer bem, então haverá no meu coração paz para contigo."
+    },
+    {
+      "unidade": "37:22",
+      "geez": "ወለእመ ፡ ኮነ ፡ አንበሳ ፡ ማኅፈሮ ፡ ለላህም ። ወለእመ ፡ ተፀምደ ፡ ምስሌሁ ፡ በአርዑት ፡ ወሐረሰ ፡ ምስሌሁ ፡ ወገብረ ፡ ሰላመ ፡ ምስሌሁ ፡ አሜሃ ፡ እገብር ፡ ሰላመ ፡ ምስሌከ ።",
+      "portugues": "E se o leão se tornar companheiro[?] do boi, e se for jungido com ele no jugo, e arar com ele, e fizer paz com ele, então farei paz contigo."
+    },
+    {
+      "unidade": "37:23",
+      "geez": "ወእመ ፡ ጻዕደወ ፡ ቋዓት ፡ ከመ ፡ ራዛ ፡ አሜሃ ፡ አእምር ፡ ከመ ፡ አፍቀርኩከ ፡ ወእገብር ፡ ምስሌከ ፡ ሰላመ ። ተሠረው ፡ አንተ ፡ ወይሠረዉ ፡ ውሉድከ ፡ ወኢይኩን ፡ ለከ ፡ ሰላም ።",
+      "portugues": "E se os corvos ficarem brancos como o raza[?], então sabe que te amei e farei contigo paz. Sê arrancado tu, e sejam arrancados os teus filhos, e não haja para ti paz."
+    },
+    {
+      "unidade": "37:24",
+      "geez": "ወበጊዜ ፡ ርእየ ፡ ያዕቆብ ፡ ከመ ፡ አእከየ ፡ እምልቡ ፡ ላዕሌሁ ፡ ወእምኵሉ ፡ ነፍሱ ፡ ከመ ፡ ይቅትሎ ። ወመጽአ ፡ እንዘ ፡ ያንፈርዕፅ ፡ ከመ ፡ መፍለስ ፡ ዘይመጽእ ፡ ውስተ ፡ ረምሕ ፡ ዘይረግዞ ፡ ወይቀትሎ ፡ ወኢይሴስል ፡ እምኔሁ ።",
+      "portugues": "E quando Yaaqob viu que ele tramava o mal[?] do seu coração contra ele, e de toda a sua alma, para matá-lo, e vinha saltando[?] como o javali[?] que vem contra a lança que o fere e o mata, e não se afasta dela,"
+    },
+    {
+      "unidade": "37:25",
+      "geez": "ውእተ ፡ ጊዜ ፡ ይቤ ፡ ለእሊአሁ ፡ ወለአግብርቲሁ ፡ ከመ ፡ ይሩድዎ ፡ ወለኵሎሙ ፡ ካልአኒሁ ።",
+      "portugues": "naquela hora disse aos seus e aos seus servos que o atacassem[?], a ele e a todos os seus companheiros."
+    }
+  ]
+}

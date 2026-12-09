@@ -469,3 +469,15 @@ Data: 08/12/2026. A análise marcou [?] na pessoa de ኢይገብር (35:4), ኢ
 ### L077: Gentílico segue o glossário também no feminino e na grafia variante
 
 Data: 08/12/2026. O primeiro português escreveu esmaelitas em 34:11, kananawit e gebtsawit em minúscula em 34:20 e keteu em 36:2, quando o glossário já fixara gentílicos transliterados com maiúscula (Esmaelawiyan em 20:13, Kananawiyan em 14:7, Soryawi em 27:12). Procurar o gentílico pela raiz no glossário, inclusive quando a grafia muda uma letra (እስማኤላዊያን, com ኤ, e እስማዔላዊያን, com ዔ) e quando a forma é feminina. Evidência: J34-N11, J34-N20, J36-N02 e GLOSSARIO.md. Limite: a forma portuguesa corrente desses gentílicos entra só na versão de leitura (F44).
+
+### L078: Glosa no primeiro português só a que o dicionário dá à forma
+
+Data: 09/12/2026. O primeiro português deu sentidos que o Leslau não registra para a forma do texto: aptos para ይዳለጉ (37:6), que é da raiz de ousar e não da de estar pronto; derrubou para ገደሎ (38:2), que é matar, abater; abraçou para ዐጠቀ (39:9), que é cingir, prender; pô-lo à frente para አመበለ (40:7), que é fazer governar; tramava para አእከየ (37:24), que é fazer mal. Em todos o contexto bíblico sugeria a glosa. Antes de escrever o primeiro português, separar o sentido que o contexto sugere do sentido que a forma tem; quando não se sabe a forma, marcar [?] e deixar a consulta decidir. Evidência: J37-N06, J37-N24, J38-N02, J39-N09, J40-N07 e os arquivos jubileus-37-consultas.json a jubileus-40-consultas.json. Limite: o dicionário também erra e não fecha o sentido contextual (F28).
+
+### L079: A palavra de Gênesis não substitui a do ge’ez
+
+Data: 09/12/2026. Jubileus 37-41 recontam Gn 36-41, e o primeiro português puxou palavras do relato bíblico: gerações (Gn 37:2) por ትዝምድ, linhagem (39:2); anel de selo (Gn 41:42) por ማዕተብ, selo (40:7); de cidade em cidade por ለሀገር ፡ ውስተ ፡ ሀገር, para a cidade na cidade (40:4, 40:13); cervo por ሀየል, cabra-montês (37:20). Quando o texto reconta a Bíblia, ler a palavra do ge’ez como se o paralelo não existisse; o paralelo vai para a nota. Evidência: J39-N02, J40-N04, J40-N07, J37-N20. Limite: o paralelo continua útil para identificar nomes e para explicar emendas dos editores.
+
+### L080: Nome com ው ou ዎ: procurar no glossário um precedente da mesma terminação
+
+Data: 09/12/2026. O primeiro rascunho escreveu Koreus (ኮሬውስ) e Koreon (ኮሬዎን), mas o glossário já tinha Qenews, Ferezews e Amorews (14:18) para a terminação -ēwəs, e a sétima ordem ዎ dá wo. Também escreveu Metebedzaab, quando ተ é de primeira ordem (Metabedzaab). Antes de propor um nome, procurar no glossário um nome com a mesma terminação ou a mesma letra e seguir a leitura registrada. Evidência: J37-N10, J38-N08, J38-N23 e GLOSSARIO.md, linhas de 14:18. Limite: a regra uniformiza a escrita e não afirma a pronúncia antiga.

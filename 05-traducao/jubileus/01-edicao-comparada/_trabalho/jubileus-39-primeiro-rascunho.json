@@ -1,0 +1,98 @@
+{
+  "capitulo": 39,
+  "data": "08/12/2026",
+  "estado": "primeiro rascunho",
+  "limite": "Primeiro português, escrito do ge’ez de trabalho antes de abrir o apoio CSCO511 destes capítulos. Preservado sem correção; o texto final está em dados.json.",
+  "registros": [
+    {
+      "unidade": "39:1",
+      "geez": "ወኀደረ ፡ ያዕቆብ ፡ በምድረ ፡ ፍልሰተ ፡ አቡሁ ፡ ምድረ ፡ ከናአን ፡",
+      "portugues": "E Yaaqob habitou na terra da peregrinação do seu pai, a terra de Kanaan."
+    },
+    {
+      "unidade": "39:2",
+      "geez": "እለ ፡ ትዝምደ ፡ ያዕቆብ ። ወዮሴፍሰ ፡ ወልደ ፡ ዐሠርቱ ፡ ወሰብዐቱ ፡ ዓመት ፡ አውረድዎ ፡ ውስተ ፡ ግብጽ ፡ ወተሣየጦ ፡ ፋጢፋራን ፡ ኅፅዉ ፡ ለፈርዖን ፡ ሊቀ ፡ መብስላን ።",
+      "portugues": "Estas [são] as gerações[?] de Yaaqob. E Yosef, filho de dezessete anos, fizeram-no descer ao Gebts; e comprou-o Fatifaran, eunuco de Faron, chefe dos cozinheiros."
+    },
+    {
+      "unidade": "39:3",
+      "geez": "ወሤሞ ፡ ለዮሴፍ ፡ ዲበ ፡ ኵሉ ፡ ቤቱ ። ወኮነት ፡ በረከተ ፡ እግዚአብሔር ፡ ውስተ ፡ ቤተ ፡ ግብጻዊ ፡ በእንተ ፡ ዮሴፍ ፡ ወኵሎ ፡ ዘገብረ ፡ እግዚአብሔር ፡ ይሴርሖ ።",
+      "portugues": "E pôs Yosef sobre toda a sua casa; e houve bênção de Egziabher na casa do Gebtsawi por causa de Yosef, e tudo o que fazia, Egziabher o fazia prosperar."
+    },
+    {
+      "unidade": "39:4",
+      "geez": "ወኀደገ ፡ ግብጻዊ ፡ ኵሎ ፡ ቅድሜሁ ፡ ለዮሴፍ ፡ እስመ ፡ ርእየ ፡ ከመ ፡ እግዚአብሔር ፡ ምስሌሁ ፡ ወኵሎ ፡ ዘገብረ ፡ እግዚአብሔር ፡ ይሴርሖ ፡",
+      "portugues": "E o Gebtsawi deixou tudo diante de Yosef, pois viu que Egziabher [estava] com ele, e tudo o que fazia, Egziabher o fazia prosperar."
+    },
+    {
+      "unidade": "39:5",
+      "geez": "ወዮሴፍሰ ፡ ሠናይ ፡ ራእዩ ፡ ወላሕይ ፡ ጥቀ ፡ ራእዩ ። ወአንሥአት ፡ አዕይንቲሃ ፡ ብእሲተ ፡ እግዚኡ ፡ ወርእየቶ ፡ ለዮሴፍ ፡ ወአፍቀረቶ ፡ ወአስተብቍዐቶ ፡ ከመ ፡ ይስክብ ፡ ምስሌሃ ፡",
+      "portugues": "E Yosef [era] bom de aspecto e muito belo de aspecto. E a mulher do seu senhor levantou os seus olhos e viu Yosef, e amou-o, e suplicou-lhe que se deitasse com ela."
+    },
+    {
+      "unidade": "39:6",
+      "geez": "ወኢመጠወ ፡ ነፍሶ ። ወተዘከሮ ፡ ለእግዚአብሔር ፡ ወቃላተ ፡ ዘያነብብ ፡ ያዕቆብ ፡ አቡሁ ፡ ዘእምውስተ ፡ ቃላተ ፡ አብርሃም ፡ ከመ ፡ አልቦ ፡ መነሂ ፡ ሰብእ ፡ ዘይዜሙ ፡ በብእሲት ፡ እንተ ፡ ባቲ ፡ ምተ ፡ ከመቦ ፡ ኵነኔ ፡ ሞት ፡ ዘተሠርዐ ፡ ሎቱ ፡ በሰማያት ፡ ቅድመ ፡ እግዚአብሔር ፡ ልዑል ። ወኀጢአት ፡ ተዐርግ ፡ በእንቲአሁ ፡ ውስተ ፡ መጻሕፍት ፡ ዘለዓለም ፡ በኵሉ ፡ መዋዕል ፡ ቅድመ ፡ እግዚአብሔር ።",
+      "portugues": "E ele não entregou a sua alma, e lembrou-se de Egziabher e das palavras que lia Yaaqob, seu pai, as que [vinham] das palavras de Abreham: que não há ninguém dos humanos que fornique com mulher que tem marido, que há para ele julgamento de morte que foi ordenado nos céus diante de Egziabher Altíssimo; e o pecado sobe a respeito dele aos livros eternos, em todos os dias, diante de Egziabher."
+    },
+    {
+      "unidade": "39:7",
+      "geez": "ወተዘከረ ፡ ዮሴፍ ፡ ዘንተ ፡ ንባበ ፡ ወኢፈቀደ ፡ ይስክብ ፡ ምስሌሃ ፡",
+      "portugues": "E Yosef lembrou-se destas palavras e não quis deitar-se com ela."
+    },
+    {
+      "unidade": "39:8",
+      "geez": "ወአስተብቍዐቶ ፡ ዓመተ ፡ አሐተ ፡ ወካልአ ፡ ወአበያ ፡ ሰሚዐ ፡",
+      "portugues": "E ela suplicou-lhe um ano e outro, e ele recusou ouvi-la."
+    },
+    {
+      "unidade": "39:9",
+      "geez": "ወዐጠቀቶ ፡ ወአኀዘቶ ፡ በቤት ፡ ከመ ፡ ትትባአሶ ፡ ይስክብ ፡ ምስሌሃ ። ወዐፀወት ፡ ኆኅተ ፡ ቤት ፡ ወአኀዘቶ ፡ ወኀደገ ፡ ልብሶ ፡ ውስተ ፡ እዴሃ ፡ ወሰበረ ፡ ማዕፆ ፡ ወጐየ ፡ አፍአ ፡ እምቅድመ ፡ ገጻ ።",
+      "portugues": "E ela o abraçou[?] e segurou-o em casa para forçá-lo[?] a deitar-se com ela; e fechou a porta da casa e segurou-o. E ele deixou a sua veste na mão dela, e quebrou a fechadura[?], e fugiu para fora de diante da face dela."
+    },
+    {
+      "unidade": "39:10",
+      "geez": "ወርእየት ፡ ይእቲ ፡ ብእሲት ፡ ከመ ፡ ኢይሰክብ ፡ ምስሌሃ ፡ ወጠቀለቶ ፡ ቅድመ ፡ እግዚኡ ፡ እንዘ ፡ ትብል ፡ ኪያየ ፡ ፈቀደ ፡ ገብርከ ፡ ዕብራዊ ፡ ዘታፈቅር ፡ ይትዐገለኒ ፡ ከመ ፡ ይስክብ ፡ ምስሌየ ። ወኮነ ፡ ሶበ ፡ አልዐልኩ ፡ ቃልየ ፡ ጐየ ፡ ወኀደገ ፡ ልብሶ ፡ ውስተ ፡ እዴየ ፡ በጊዜ ፡ እንተ ፡ አኀዝክዎ ፡ ወሰበረ ፡ ማዕፆ ።",
+      "portugues": "E aquela mulher viu que ele não se deitava com ela, e caluniou-o[?] diante do seu senhor, dizendo: A mim quis o teu servo, o Ebrawi, que amas, forçar-me[?] para se deitar comigo. E aconteceu que, quando levantei a minha voz, fugiu e deixou a sua veste na minha mão, na hora em que o segurei, e quebrou a fechadura."
+    },
+    {
+      "unidade": "39:11",
+      "geez": "ወርእየ ፡ ግብጻዊ ፡ ልብሰ ፡ ዮሴፍ ፡ ወማዕፆ ፡ ስቡረ ። ወሰምዐ ፡ ነገረ ፡ ብእሲቱ ፡ ወወደዮ ፡ ለዮሴፍ ፡ ቤተ ፡ ሞቅሕ ፡ ውስተ ፡ መካን ፡ ኀበ ፡ ይነብሩ ፡ ሙቁሓን ፡ እለ ፡ ሞቅሐ ፡ ንጉሥ ፡",
+      "portugues": "E o Gebtsawi viu a veste de Yosef e a fechadura quebrada, e ouviu a palavra da sua mulher, e lançou Yosef na casa da prisão, no lugar onde estavam os presos que o rei prendera."
+    },
+    {
+      "unidade": "39:12",
+      "geez": "ወሀሎ ፡ ህየ ፡ ውስተ ፡ ሞቅሕ ። ወወሀቦ ፡ እግዚአብሔር ፡ ሞገሰ ፡ ለዮሴፍ ፡ በቅድሜሁ ፡ ለሊቀ ፡ ዐቀብተ ፡ ሞቅሕ ፡ ወምሕረተ ፡ በቅድሜሁ ፡ እስመ ፡ ርእየ ፡ ከመ ፡ እግዚአብሔር ፡ ምስሌሁ ፡ ወኵሎ ፡ ዘገብረ ፡ እግዚአብሔር ፡ ይሴርሖ ።",
+      "portugues": "E esteve ali na prisão. E Egziabher deu a Yosef favor diante do chefe dos guardas da prisão, e misericórdia diante dele, pois viu que Egziabher [estava] com ele, e tudo o que fazia, Egziabher o fazia prosperar."
+    },
+    {
+      "unidade": "39:13",
+      "geez": "ወኀደገ ፡ ኵሎ ፡ ቅድሜሁ ፡ ወአልቦ ፡ ሊቀ ፡ ዐቀብተ ፡ ሞቅሕ ፡ ዘያአምር ፡ ምስሌሁ ፡ ምንተኒ ፡ እስመ ፡ ዮሴፍ ፡ ኵሎ ፡ ይገብር ፡ ወእግዚአብሔር ፡ ይፌጽም ፡ ወነበረ ፡ ህየ ፡ ክልኤተ ፡ ዓመተ ።",
+      "portugues": "E deixou tudo diante dele, e o chefe dos guardas da prisão não sabia com ele coisa alguma, pois Yosef fazia tudo, e Egziabher completava. E ficou ali dois anos."
+    },
+    {
+      "unidade": "39:14",
+      "geez": "ወበውእቱ ፡ መዋዕል ፡ ተምዕዐ ፡ ፈርዖን ፡ ንጉሠ ፡ ግብጽ ፡ ላዕለ ፡ ክልኤቱ ፡ ኅጽዋኒሁ ፡ ላዕለ ፡ ሊቀ ፡ መዘርት ፡ ወላዕለ ፡ ሊቀ ፡ ኀበዝት ፡ ወወደዮሙ ፡ ውስተ ፡ ሞቅሕ ፡ ውስተ ፡ ቤቱ ፡ ለሊቀ ፡ መበስላን ፡ ውስተ ፡ ሞቅሕ ፡ ኀበ ፡ ሀሎ ፡ ዮሴፍ ፡ እኁዝ ፡ ህየ ።",
+      "portugues": "E naqueles dias Faron, rei do Gebts, irou-se contra os seus dois eunucos, contra o chefe dos copeiros e contra o chefe dos padeiros, e lançou-os na prisão, na casa do chefe dos cozinheiros, na prisão onde Yosef estava preso ali."
+    },
+    {
+      "unidade": "39:15",
+      "geez": "ወሠርዖ ፡ ለዮሴፍ ፡ ሊቀ ፡ ዐቀብተ ፡ ሞቅሕ ፡ ከመ ፡ ይትለአኮሙ ፡ ወይትለአክ ፡ በቅድሜሁ ፡",
+      "portugues": "E o chefe dos guardas da prisão designou Yosef para servi-los, e ele servia diante dele."
+    },
+    {
+      "unidade": "39:16",
+      "geez": "ወሐለሙ ፡ ክልኤሆሙ ፡ ሕልመ ፡ ሊቀ ፡ መዘርት ፡ ወሊቀ ፡ ሐበዝት ፡ ወነገርዎ ፡ ለዮሴፍ ፡",
+      "portugues": "E os dois sonharam sonho, o chefe dos copeiros e o chefe dos padeiros, e contaram-no a Yosef."
+    },
+    {
+      "unidade": "39:17",
+      "geez": "ወበከመ ፡ ፈከረ ፡ ሎሙ ፡ ከማሁ ፡ ኮኖሙ ። ወለሊቀ ፡ መዘርት ፡ አግብኦ ፡ ፈርዖን ፡ ውስተ ፡ ግብሩ ፡ ወለሐባዚሰ ፡ ሰቀሎ ፡ በከመ ፡ ፈከረ ፡ ሎቱ ፡ ዮሴፍ ።",
+      "portugues": "E como lhes interpretou, assim lhes aconteceu. E ao chefe dos copeiros Faron fez voltar ao seu ofício, e o padeiro, porém, enforcou-o, como Yosef lhe interpretara."
+    },
+    {
+      "unidade": "39:18",
+      "geez": "ወረስዖ ፡ ሊቀ ፡ መዘርት ፡ ለዮሴፍ ፡ በቤተ ፡ ሞቅሕ ፡ እስመ ፡ አይድዖ ፡ ዘይከውኖ ፡ ወኢተዘከረ ፡ ከመ ፡ ያይድዕ ፡ ለፈርዖን ፡ ዘከመ ፡ ነገሮ ፡ ዮሴፍ ፡ እስመ ፡ ረስዐ ።",
+      "portugues": "E o chefe dos copeiros esqueceu Yosef na casa da prisão, embora[?] lhe tivesse anunciado o que lhe aconteceria; e não se lembrou de anunciar a Faron o que Yosef lhe dissera, pois esqueceu."
+    }
+  ]
+}

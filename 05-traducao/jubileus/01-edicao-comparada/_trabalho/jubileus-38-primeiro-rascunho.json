@@ -1,0 +1,128 @@
+{
+  "capitulo": 38,
+  "data": "08/12/2026",
+  "estado": "primeiro rascunho",
+  "limite": "Primeiro português, escrito do ge’ez de trabalho antes de abrir o apoio CSCO511 destes capítulos. Preservado sem correção; o texto final está em dados.json.",
+  "registros": [
+    {
+      "unidade": "38:1",
+      "geez": "ወእምዝ ፡ ተናገሮ ፡ ይሁዳ ፡ ለያዕቆብ ፡ አቡሁ ፡ ወይቤሎ ፡ ምስክ ፡ አባ ፡ ቀሥተከ ፡ ወፈኑ ፡ ሐጸከ ፡ ወንድፍ ፡ ጸላኤ ፡ ወቅትል ፡ ፀራዌ ፡ ወይኩን ፡ ለከ ፡ ኀይል ፡ እስመ ፡ ኢንቀትል ፡ እኅዋከ ፡ ወኀቤከ ፡ ውእቱ ፡ ወመምስልከ ፡ ውእቱ ፡ በኀቤነ ፡ ለክብር ።",
+      "portugues": "E então Yehuda falou a Yaaqob, seu pai, e disse-lhe: Estende[?], pai, o teu arco, e envia a tua flecha, e fere o inimigo, e mata o adversário; e haja para ti força, pois nós não mataremos o teu irmão; e junto de ti ele está[?], e semelhante a ti ele é, junto de nós, em honra."
+    },
+    {
+      "unidade": "38:2",
+      "geez": "ይእተ ፡ ሶቤ ፡ ወሰቀ ፡ ያዕቆብ ፡ ቀሥቶ ፡ ወፈነወ ፡ ሐጸ ፡ ወነደፎ ፡ ለዔሳው ፡ እኁሁ ፡ ወገደሎ ፡",
+      "portugues": "Naquela hora Yaaqob retesou[?] o seu arco, e enviou a flecha, e feriu Esaw, seu irmão, e derrubou-o."
+    },
+    {
+      "unidade": "38:3",
+      "geez": "ወደገመ ፡ ፈነወ ፡ ሐጸ ፡ ወሄጾ ፡ አዱራንሃ ፡ አራማዌ ፡ ጥቦ ፡ ፀጋማዌ ፡ ወሰደዶ ፡ ወቀተሎ ።",
+      "portugues": "E tornou a enviar flecha, e atingiu[?] Aduran, o Aramawi, no seu peito esquerdo, e perseguiu-o[?] e matou-o."
+    },
+    {
+      "unidade": "38:4",
+      "geez": "ወእምዝ ፡ ወፅኡ ፡ ውሉደ ፡ ያዕቆብ ፡ እሙንቱ ፡ ወአግብርቲሆሙ ፡ ተናፊቆሙ ፡ ውስተ ፡ መርብዕተ ፡ ማኅፈድ ።",
+      "portugues": "E então saíram os filhos de Yaaqob, eles e os seus servos, dividindo-se pelos quatro lados da torre."
+    },
+    {
+      "unidade": "38:5",
+      "geez": "ወወፅአ ፡ ይሁዳ ፡ ፍጽመ ፡ ወንፍታሌም ፡ ወጋድ ፡ ምስሌሁ ፡ ወኀምሳ ፡ ደቅ ፡ ምስሌሁ ፡ እንተ ፡ ገጸ ፡ ደቡብ ፡ ለማኅፈድ ፡ ወቀተሉ ፡ ኵሎ ፡ ዘረከቡ ፡ በቅድሜሆሙ ፡ ወአልቦ ፡ ዘአምሠጠ ፡ እምኔሆሙ ፡ ወኢአሐዱ ።",
+      "portugues": "E Yehuda saiu à frente, e Neftalem e Gad com ele, e cinquenta moços com ele, pelo lado sul da torre, e mataram todo o que encontraram diante deles, e não houve quem escapasse deles, nem um."
+    },
+    {
+      "unidade": "38:6",
+      "geez": "ወሌዊ ፡ ወዳን ፡ ወአሴር ፡ ወፅኡ ፡ እንተ ፡ ገጸ ፡ ጽባሑ ፡ ለማኅፈድ ፡ ወኀምሳ ፡ ምስሌሆሙ ፡ ወቀተሉ ፡ መስተቃትላኒሆሙ ፡ ለሞአብ ፡ ወለአሞን ።",
+      "portugues": "E Lewi, e Dan, e Aser saíram pelo lado oriente da torre, e cinquenta com eles, e mataram os combatentes de Moab e de Amon."
+    },
+    {
+      "unidade": "38:7",
+      "geez": "ወወፅኡ ፡ ሮቤል ፡ ወይሳኮር ፡ ወዛብሎን ፡ እንተ ፡ ገጸ ፡ ሰሜኑ ፡ ለማኅፈድ ፡ ወኀምሳ ፡ ምስሌሆሙ ፡ ወቀተሉ ፡ መስተባእሳኒሆሙ ፡ ለፍልስጥኤም ።",
+      "portugues": "E saíram Robel, e Yesakor, e Zablon pelo lado norte da torre, e cinquenta com eles, e mataram os guerreiros de Felsteem."
+    },
+    {
+      "unidade": "38:8",
+      "geez": "ወወፅኡ ፡ ስምዖን ፡ ወብንያም ፡ ወኤኖክ ፡ ወልደ ፡ ሮቤል ፡ እንተ ፡ ገጸ ፡ ዐረቢሁ ፡ ለማኅፈድ ፡ ወኀምሳ ፡ ምስሌሆሙ ፡ ወቀተሉ ፡ እምነ ፡ ኤዶም ፡ ወእምነ ፡ ኮሬዎን ፡ አርባዕተ ፡ ምእተ ፡ ዕደ ፡ ጽኑዓነ ፡ መስተቃትላነ ፡ ወስድስቱ ፡ ምእት ፡ ጐዩ ። ወአርባዕቲሆሙ ፡ ደቂቀ ፡ ዔሳው ፡ ጐዩ ፡ ምስሌሆሙ ፡ ወኀደጉ ፡ አባሆሙ ፡ ቅቱለ ፡ በከመ ፡ ወድቀ ፡ ውስተ ፡ ወግር ፡ ዘይእቲ ፡ ውስተ ፡ አዱራም ።",
+      "portugues": "E saíram Semon, e Benyam, e Enok, filho de Robel, pelo lado ocidente da torre, e cinquenta com eles, e mataram de Edom e de Koreon quatrocentos homens fortes combatentes, e seiscentos fugiram. E os quatro filhos de Esaw fugiram com eles, e deixaram o pai deles morto, como caiu, no outeiro[?] que está em Aduram."
+    },
+    {
+      "unidade": "38:9",
+      "geez": "ወሰደድዎሙ ፡ ውሉደ ፡ ያዕቆብ ፡ ድኅሬሆሙ ፡ እስከ ፡ ደብረ ፡ ሲኢር ። ወያዕቆብሰ ፡ ቀበረ ፡ እኅዋሁ ፡ ውስተ ፡ ወግር ፡ እንተ ፡ ይእቲ ፡ ውስተ ፡ አዱራም ፡ ወገብአ ፡ ውስተ ፡ ቤቱ ።",
+      "portugues": "E os filhos de Yaaqob perseguiram-nos atrás deles até o monte Siir. E Yaaqob, porém, sepultou o seu irmão no outeiro que está em Aduram, e voltou para a sua casa."
+    },
+    {
+      "unidade": "38:10",
+      "geez": "ወአመንደብዎሙ ፡ ውሉደ ፡ ያዕቆብ ፡ ለደቂቀ ፡ ዔሳው ፡ በደብረ ፡ ሲኢር ፡ ወአትሐቱ ፡ ክሳዶሙ ፡ ከመ ፡ ይኩኑ ፡ አግብርተ ፡ ለደቂቀ ፡ ያዕቆብ ።",
+      "portugues": "E os filhos de Yaaqob afligiram os filhos de Esaw no monte Siir, e abaixaram o pescoço deles, para que fossem servos dos filhos de Yaaqob."
+    },
+    {
+      "unidade": "38:11",
+      "geez": "ወለአኩ ፡ ኀበ ፡ አቡሆሙ ፡ እመ ፡ ይገብሩ ፡ ሰላመ ፡ ምስሌሆሙ ፡ ወለእመ ፡ ይቀትልዎሙ ።",
+      "portugues": "E mandaram [dizer] ao pai deles se fariam paz com eles ou se os matariam."
+    },
+    {
+      "unidade": "38:12",
+      "geez": "ወለአከ ፡ ያዕቆብ ፡ ኀበ ፡ ውሉዱ ፡ ከመ ፡ ይግበሩ ፡ ሰላመ ፡ ወገብሩ ፡ ምስሌሆሙ ፡ ሰላመ ፡ ወአንበሩ ፡ አርዑተ ፡ ቅኔ ፡ ላዕሌሆሙ ፡ ከመ ፡ ይጸብሑ ፡ ለያዕቆብ ፡ ወለውሉዱ ፡ ኵሎ ፡ መዋዕለ ፡",
+      "portugues": "E Yaaqob mandou [dizer] aos seus filhos que fizessem paz; e fizeram com eles paz, e puseram jugo de servidão sobre eles, para que pagassem tributo a Yaaqob e aos seus filhos todos os dias."
+    },
+    {
+      "unidade": "38:13",
+      "geez": "ወነበሩ ፡ እንዘ ፡ ይጼብሑ ፡ ለያዕቆብ ፡ እስከ ፡ አመ ፡ ዕለተ ፡ ወረደ ፡ ያዕቆብ ፡ ውስተ ፡ ግብጽ ።",
+      "portugues": "E continuaram pagando tributo a Yaaqob até o dia em que Yaaqob desceu ao Gebts."
+    },
+    {
+      "unidade": "38:14",
+      "geez": "ወኢነተጉ ፡ ውሉደ ፡ ኤዶም ፡ እምአርዑተ ፡ ቅኔ ፡ ዘዐሠርቱ ፡ ወክልኤቱ ፡ ውሉደ ፡ ያዕቆብ ፡ ላዕሌሆሙ ፡ እስከ ፡ ዛቲ ፡ ዕለት ፡",
+      "portugues": "E os filhos de Edom não se livraram[?] do jugo de servidão que os doze filhos de Yaaqob [puseram] sobre eles, até este dia."
+    },
+    {
+      "unidade": "38:15",
+      "geez": "ወእሉ ፡ ነገሥት ፡ እለ ፡ ነግሡ ፡ በኤዶም ፡ ዘእንበለ ፡ ይንግሥ ፡ ንጉሥ ፡ ለውሉደ ፡ እስራኤል ፡ እስከ ፡ ዛቲ ፡ ዕለት ፡ በምድረ ፡ ኤዶም ።",
+      "portugues": "E estes [são] os reis que reinaram em Edom antes que reinasse rei para os filhos de Esrael, até este dia, na terra de Edom."
+    },
+    {
+      "unidade": "38:16",
+      "geez": "ወነግሠ ፡ በኤዶም ፡ ባላቅ ፡ ወልደ ፡ ቦኤር ፡ ወስመ ፡ ሀገሩ ፡ ደናባ ።",
+      "portugues": "E reinou em Edom Balaq, filho de Boer, e o nome da sua cidade, Danaba."
+    },
+    {
+      "unidade": "38:17",
+      "geez": "ወሞተ ፡ ባላቅ ፡ ወነግሠ ፡ ህየንቴሁ ፡ ዮባብ ፡ ወልደ ፡ ዛራ ፡ ዘእምነ ፡ ቦሲር ።",
+      "portugues": "E Balaq morreu, e reinou em seu lugar Yobab, filho de Zara, o de Bosir."
+    },
+    {
+      "unidade": "38:18",
+      "geez": "ወሞተ ፡ ዮባብ ፡ ወነግሠ ፡ ህየንቴሁ ፡ አሳም ፡ ዘእምነ ፡ ደብረ ፡ ቴማን ።",
+      "portugues": "E Yobab morreu, e reinou em seu lugar Asam, o do monte Teman."
+    },
+    {
+      "unidade": "38:19",
+      "geez": "ወሞተ ፡ አሳም ፡ ወነግሠ ፡ ህየንቴሁ ፡ አዳት ፡ ወልደ ፡ ባርድ ፡ ዘቀተለ ፡ መዕድያምሃ ፡ በሐቅለ ፡ ሞአብ ፡ ወስመ ፡ ሀገሩ ፡ አውኡቱ ።",
+      "portugues": "E Asam morreu, e reinou em seu lugar Adat, filho de Bard, que matou Maedyam no campo de Moab, e o nome da sua cidade, Awutu."
+    },
+    {
+      "unidade": "38:20",
+      "geez": "ወሞተ ፡ አዳት ፡ ወነግሠ ፡ ህየንቴሁ ፡ ሰሎማን ፡ ዘእምነ ፡ እማሴቃ ።",
+      "portugues": "E Adat morreu, e reinou em seu lugar Saloman, o de Emaseqa."
+    },
+    {
+      "unidade": "38:21",
+      "geez": "ወሞተ ፡ ሰሎማን ፡ ወነግሠ ፡ ህየንቴሁ ፡ ሳኡል ፡ ዘእምነ ፡ ራአቦት ፡ ፈለግ ፡",
+      "portugues": "E Saloman morreu, e reinou em seu lugar Saul, o de Raabot do rio."
+    },
+    {
+      "unidade": "38:22",
+      "geez": "ወሞተ ፡ ሳኡል ፡ ወነግሠ ፡ ህየንቴሁ ፡ ብኤሉናን ፡ ወልደ ፡ አክቡር ፡",
+      "portugues": "E Saul morreu, e reinou em seu lugar Beelunan, filho de Akbur."
+    },
+    {
+      "unidade": "38:23",
+      "geez": "ወሞተ ፡ በኤሉናን ፡ ወልደ ፡ አክቡር ፡ ወነግሠ ፡ ህየንቴሁ ፡ አዳት ፡ ወስመ ፡ ብእሲቱ ፡ መይጠቢት ፡ ወለተ ፡ መጥሪት ፡ ወለተ ፡ ሜተቤድዛአብ ።",
+      "portugues": "E Baelunan, filho de Akbur, morreu, e reinou em seu lugar Adat; e o nome da sua mulher, Maytabit, filha de Matrit, filha de Metebedzaab."
+    },
+    {
+      "unidade": "38:24",
+      "geez": "እሉ ፡ ነገሥት ፡ እለ ፡ ነግሡ ፡ በምድረ ፡ ኤዶም ።",
+      "portugues": "Estes [são] os reis que reinaram na terra de Edom."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "unidade": "40:7",
+    "recebido": "ባሕቲቶ ።",
+    "trabalho": "ባሕቲቶ ፡",
+    "fonte": "CSCO510 p.214/PDF231, linha 15, ampliação a 6x pelo leitor auxiliar e página inteira pelo tradutor",
+    "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 37-41 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "40:8",
+    "recebido": "ወአፍቅርዎ",
+    "trabalho": "ወአፍቀርዎ",
+    "fonte": "CSCO510 p.214/PDF231, linha 16, ampliação a 14x; sem lema",
+    "motivo": "Quarta letra ቀ, de primeira ordem, sem o traço do ቅ de ወርቅ (linha 11): e amaram-no.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 37-41 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "40:12",
+    "recebido": "ምድረ ፡ ብዙኀ",
+    "trabalho": "ምድረ ፡ ግብጽ ፡ ብዙኀ",
+    "fonte": "CSCO510 p.215/PDF232, linha 16, ampliação a 8x pelo leitor auxiliar e página inteira pelo tradutor; lema do aparato ምድረ ፡ (ግብጽ²) (om. 63)",
+    "motivo": "Palavra pulada: a terra do Gebts.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 37-41 contra o impresso, antes da tradução"
+  }
+]

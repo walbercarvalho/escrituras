@@ -372,3 +372,9 @@ Pendente: 195 dúvidas; aprovação dos nomes e do texto; critério para Tosaka;
 F45. Gerador único em ferramentas/leitura-fluida/gerar.py, com ficha e tabela de nomes por livro. Versões de leitura de Jubileus (36 capítulos), Regra da Comunidade (1QS, 11 colunas) e Gênesis Apócrifo (17 colunas e 1Q20), e a estante em 05-traducao/estante.html. Testado no Playwright em 400 e 1400 px.
 
 Pendente: conferência de Walber; Enoque e Nag Hammadi entram quando forem traduzidos, com ficha e tabela.
+
+## Jubileus 37-41: tradução, 08-09/12/2026
+
+Lote da F46. Transcrição dos capítulos 37 a 41 conferida inteira contra CSCO510 antes da tradução: 28 falhas em 24 versículos, seis palavras puladas, corrigidas e registradas; capítulos 37 e 38 relidos inteiros. Capítulos traduzidos em rascunho: 108 versículos e 108 notas, 9 marcas [?] em 9 versículos. 36 versículos ajustados depois da comparação com CSCO511 e das 168 consultas ao Leslau. 43 propostas novas de nomes no GLOSSARIO.md. Livro: 1125 versículos e prólogo, 1126 notas, 204 marcas [?] em 175 versículos. Lições L078 a L080. Leitura fluida gerada de novo com os capítulos 37 a 41. Detalhes na [conferência da transcrição](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-37-41-conferencia.md) e na [conferência da tradução](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-37-41-traducao-conferencia.md).
+
+Pendente: 204 dúvidas; aprovação dos nomes e do texto; critério para Tosaka; decisão de Walber sobre o próximo lote, capítulos 42 a 46 (faltam 42 a 50); balanço final do livro.

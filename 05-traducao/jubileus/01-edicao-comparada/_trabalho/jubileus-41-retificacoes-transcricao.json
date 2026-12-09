@@ -1,0 +1,56 @@
+[
+  {
+    "unidade": "41:1",
+    "recebido": "ወበአርብ",
+    "trabalho": "ወበአርብዓ",
+    "fonte": "CSCO510 p.216/PDF233, linha 4, ampliação a 6x pelo leitor auxiliar e página inteira pelo tradutor; sem lema",
+    "motivo": "Letra final ዓ omitida, igual ao ዓ de በዓመት na linha 5: quarenta.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 37-41 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "41:4",
+    "recebido": "እኁሁ",
+    "trabalho": "እኁከ",
+    "fonte": "CSCO510 p.216/PDF233, linha 11, ampliação a 3,5x pelo leitor auxiliar e página inteira pelo tradutor; lema do aparato እኁከ² (+ ይኩን 12)",
+    "motivo": "Letra final ከ, igual à de ለእኁከ na mesma linha: a mulher do teu irmão.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 37-41 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "41:12",
+    "recebido": "[ ወሀሎ ፡ ምስሌሃ ] ፡",
+    "trabalho": "[ወሀሎ ፡ ምስሌሃ ፡]",
+    "fonte": "CSCO510 p.217/PDF234, linha 16, ampliação a 6x; sem lema",
+    "motivo": "Pontuação: no impresso o divisor fica dentro do colchete do editor, sem espaços internos.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 37-41 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "41:12",
+    "recebido": "ወጸንሰት",
+    "trabalho": "ወፀንሰት",
+    "fonte": "CSCO510 p.217/PDF234, linha 16, ampliação a 6x; lema do aparato ፀንሰት (ፀነሰት 47)",
+    "motivo": "Letra ፀ, igual à de ፀንሰት em 41:16: e concebeu.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 37-41 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "41:15",
+    "recebido": "ለስላቅ ።",
+    "trabalho": "ለስላቅ ፡",
+    "fonte": "CSCO510 p.218/PDF235, linha 7, ampliação a 7x",
+    "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 37-41 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "41:25",
+    "recebido": "አበሳ ፡ አምላክነ",
+    "trabalho": "አበሳ ፡ በቅድመ ፡ አምላክነ",
+    "fonte": "CSCO510 p.219/PDF236, linha 14, ampliação a 3,5x; lema do aparato በ(ቅድመ) (om. 38)",
+    "motivo": "Palavra pulada: diante do nosso Amlak.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 37-41 contra o impresso, antes da tradução"
+  }
+]
