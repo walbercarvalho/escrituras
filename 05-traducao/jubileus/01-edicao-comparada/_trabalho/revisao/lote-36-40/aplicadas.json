@@ -1,0 +1,560 @@
+[
+  {
+    "cap": "36-A",
+    "indice": 0,
+    "unidade": "36:1",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "vou pelo caminho dos meus pais, para a casa eterna",
+    "novo": "vou para o caminho dos meus pais, para a casa eterna"
+  },
+  {
+    "cap": "36-A",
+    "indice": 1,
+    "unidade": "36:8",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "de agora e para sempre",
+    "novo": "de agora e até sempre"
+  },
+  {
+    "cap": "36-A",
+    "indice": 2,
+    "unidade": "36:9",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "será arrancado da terra dos vivos",
+    "novo": "será extirpado da terra dos vivos"
+  },
+  {
+    "cap": "36-A",
+    "indice": 3,
+    "unidade": "36:9",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "Comparado com o apoio CSCO511 p.237-242/PDF274-279: sem diferença de sentido que pedisse ajuste.",
+    "novo": "Comparado com o apoio CSCO511 p.237-242/PDF274-279: sem diferença de sentido que pedisse ajuste. ይሤሮ: será extirpado (ሠረወ, como ዘኢይሤረው em 36:6); o aparato dá ይሠረው no ms. 38 (CSCO510 p.198/PDF215)."
+  },
+  {
+    "cap": "36-A",
+    "indice": 4,
+    "unidade": "36:9",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "houver de vós quem busque o mal",
+    "novo": "houver de vós quem tenha buscado o mal"
+  },
+  {
+    "cap": "36-A",
+    "indice": 5,
+    "unidade": "36:12",
+    "campo": "portugues",
+    "tipo": "colchetes",
+    "antigo": "e a torre e tudo o que [está] ao redor dela",
+    "novo": "e a torre [e] tudo o que [está] ao redor dela"
+  },
+  {
+    "cap": "36-A",
+    "indice": 6,
+    "unidade": "36:12",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "ማኅፈድ: torre, como 10:19.",
+    "novo": "ማኅፈድ: torre, como 10:19. ወማኅፈደ ፡ ኵሎ ፡ ዘአውዳ: o texto base não tem ወ antes de ኵሎ, e o e do português vai entre colchetes; vários manuscritos antepõem ወ (CSCO510 p.199/PDF216, aparato)."
+  },
+  {
+    "cap": "36-A",
+    "indice": 7,
+    "unidade": "36:14",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Vendi a Yaaqob e dei",
+    "novo": "Vendi a ele, a Yaaqob, e dei"
+  },
+  {
+    "cap": "36-A",
+    "indice": 8,
+    "unidade": "36:20",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "O CSCO511 emenda para ፍልጠት, divisão, com o latim (a divisão dos tempos da sua geração); o texto de trabalho fica sem a emenda, com [?].",
+    "novo": "O CSCO511 emenda para ፍልጠት, divisão, com o latim (a divisão dos tempos da sua geração); o texto de trabalho fica sem a emenda, com [?]. O ዘ antes de መዋዕለ não tem par no português: o aparato dá በ em 20 25 35 e omite a palavra em 42 44 47 48 58 (CSCO510 p.201/PDF218), e o texto base fica com ዘ; a marca [?] cobre também esta construção."
+  },
+  {
+    "cap": "36-A",
+    "indice": 9,
+    "unidade": "36:23",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e paz, retidão e honra [havia] nela",
+    "novo": "e paz, e retidão, e honra [havia] nela"
+  },
+  {
+    "cap": "37-A",
+    "indice": 0,
+    "unidade": "37:1",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "e irritaram-se muito",
+    "novo": "e iraram-se muito"
+  },
+  {
+    "cap": "37-A",
+    "indice": 1,
+    "unidade": "37:1",
+    "campo": "nota",
+    "tipo": "termo",
+    "antigo": "e irritaram-se, de",
+    "novo": "e iraram-se, de"
+  },
+  {
+    "cap": "37-A",
+    "indice": 2,
+    "unidade": "37:2",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "e a ti deixou?",
+    "novo": "e a ti abandonou?"
+  },
+  {
+    "cap": "37-A",
+    "indice": 3,
+    "unidade": "37:2",
+    "campo": "nota",
+    "tipo": "termo",
+    "antigo": "ኀደገ: deixou; o inglês diz",
+    "novo": "ኀደገ: abandonou (pessoa por objeto, como no glossário); o inglês diz"
+  },
+  {
+    "cap": "37-A",
+    "indice": 4,
+    "unidade": "37:6",
+    "campo": "nota",
+    "tipo": "termo",
+    "antigo": "ንሠርዎ: arranquemo-lo (",
+    "novo": "ንሠርዎ: extirpemo-lo ("
+  },
+  {
+    "cap": "37-A",
+    "indice": 5,
+    "unidade": "37:7",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Não vades e não façais guerra com ele",
+    "novo": "Não vades nem façais guerra com ele"
+  },
+  {
+    "cap": "37-A",
+    "indice": 6,
+    "unidade": "37:14",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e ele chorava Leya",
+    "novo": "e ele, porém, chorava Leya"
+  },
+  {
+    "cap": "37-A",
+    "indice": 7,
+    "unidade": "37:14",
+    "campo": "nota",
+    "tipo": "palavra caída",
+    "antigo": "ወውእቱሰ: e ele; o -ሰ",
+    "novo": "ወውእቱሰ: e ele, porém; o -ሰ"
+  },
+  {
+    "cap": "37-A",
+    "indice": 8,
+    "unidade": "37:20",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "da mãe deles[?]",
+    "novo": "da mãe delas[?]"
+  },
+  {
+    "cap": "37-A",
+    "indice": 9,
+    "unidade": "37:20",
+    "campo": "nota",
+    "tipo": "forma verbal",
+    "antigo": "os seios foram separados da mãe deles[?]; ተፈልጣ",
+    "novo": "os seios foram separados da mãe delas[?]; ተፈልጣ"
+  },
+  {
+    "cap": "37-A",
+    "indice": 10,
+    "unidade": "37:21",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "sobre eles para lhes fazer bem",
+    "novo": "sobre eles e para lhes fazer bem"
+  },
+  {
+    "cap": "37-A",
+    "indice": 11,
+    "unidade": "37:21",
+    "campo": "nota",
+    "tipo": "palavra caída",
+    "antigo": "ወአሠንዮ: para lhes fazer bem (",
+    "novo": "ወአሠንዮ: e para lhes fazer bem ("
+  },
+  {
+    "cap": "38-A",
+    "indice": 0,
+    "unidade": "38:4",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "dividindo-se pelos quatro lados",
+    "novo": "dividindo-se nos quatro lados"
+  },
+  {
+    "cap": "38-A",
+    "indice": 1,
+    "unidade": "38:8",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "e deixaram o pai deles morto",
+    "novo": "e abandonaram o pai deles morto"
+  },
+  {
+    "cap": "38-A",
+    "indice": 2,
+    "unidade": "38:11",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "ou se os matariam",
+    "novo": "e se os matariam"
+  },
+  {
+    "cap": "38-A",
+    "indice": 3,
+    "unidade": "38:11",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "O latim omite ou se os matariam",
+    "novo": "O latim omite e se os matariam"
+  },
+  {
+    "cap": "38-A",
+    "indice": 4,
+    "unidade": "38:14",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "o colchete supre o verbo que ላዕሌሆሙ pressupõe.",
+    "novo": "o colchete supre o verbo que ላዕሌሆሙ pressupõe, se ዘ é lido como relativo. Lido como genitivo, a frase não pede verbo: o jugo de servidão dos doze filhos de Yaaqob, sobre eles. O ge’ez não decide entre as duas leituras."
+  },
+  {
+    "cap": "39-A",
+    "indice": 0,
+    "unidade": "39:2",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "E Yosef, filho",
+    "novo": "E Yosef, porém, filho"
+  },
+  {
+    "cap": "39-A",
+    "indice": 2,
+    "unidade": "39:5",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "E Yosef [era] bom",
+    "novo": "E Yosef, porém, [era] bom"
+  },
+  {
+    "cap": "39-A",
+    "indice": 3,
+    "unidade": "39:6",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "que há para ele julgamento de morte que foi ordenado nos céus",
+    "novo": "que há julgamento de morte que foi ordenado para ele nos céus"
+  },
+  {
+    "cap": "39-A",
+    "indice": 4,
+    "unidade": "39:6",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "as que [vinham] das palavras de Abreham",
+    "novo": "as que [vinham] dentre as palavras de Abreham"
+  },
+  {
+    "cap": "39-A",
+    "indice": 5,
+    "unidade": "39:18",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "o que Yosef lhe dissera",
+    "novo": "como Yosef lhe dissera"
+  },
+  {
+    "cap": "40-A",
+    "indice": 0,
+    "unidade": "40:3",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "fartura sobre toda a terra do Gebts",
+    "novo": "fartura em toda a terra do Gebts"
+  },
+  {
+    "cap": "40-A",
+    "indice": 1,
+    "unidade": "40:6",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "governante sobre todo o Gebts",
+    "novo": "governante em todo o Gebts"
+  },
+  {
+    "cap": "40-A",
+    "indice": 2,
+    "unidade": "40:7",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "fê-lo governar",
+    "novo": "fê-lo dominar"
+  },
+  {
+    "cap": "40-A",
+    "indice": 3,
+    "unidade": "40:7",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "ወአመበሎ: fê-lo governar, causativo de መበለ",
+    "novo": "ወአመበሎ: fê-lo dominar, causativo de መበለ, como ወኢይመብሉ em 10:6 e 19:28"
+  },
+  {
+    "cap": "40-A",
+    "indice": 4,
+    "unidade": "40:6",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "que ficou para አመበለ em 40:7",
+    "novo": "que ficou para አመበለ em 40:7 até a revisão F49, que o trocou por fê-lo dominar (መበለ: dominar, como 10:6 e 19:28)"
+  },
+  {
+    "cap": "40-A",
+    "indice": 5,
+    "unidade": "40:8",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "Yosef governou",
+    "novo": "Yosef dominou"
+  },
+  {
+    "cap": "40-A",
+    "indice": 6,
+    "unidade": "40:8",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "sobre toda a terra do Gebts",
+    "novo": "em toda a terra do Gebts"
+  },
+  {
+    "cap": "40-A",
+    "indice": 7,
+    "unidade": "40:8",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "ወመበለ: governou (Leslau mabbala p.328/PDF380)",
+    "novo": "ወመበለ: dominou, como 10:6 e 19:28 (Leslau mabbala p.328/PDF380)"
+  },
+  {
+    "cap": "36-C",
+    "indice": 1,
+    "unidade": "36:20",
+    "campo": "portugues",
+    "tipo": "[?] reformular",
+    "antigo": "os mandamentos que [lhe] aparecem[?]",
+    "novo": "os mandamentos que aparecem[?]"
+  },
+  {
+    "cap": "36-C",
+    "indice": 2,
+    "unidade": "36:20",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "ትእዛዛት ፡ ዘያስተርኢ: os mandamentos que aparecem[?]; o verbo está no singular;",
+    "novo": "ትእዛዛት ፡ ዘያስተርኢ: os mandamentos que aparecem[?]; o verbo está no singular, e nenhum manuscrito o põe no plural (ያስተሬኢ 9; CSCO510 p.200-201/PDF217-218, aparato); o Leslau registra ዘያስተርኢ como locução, zayāstarʾi, visible (raʾya p.459/PDF511), o que explicaria o singular; no livro, o mesmo ዘያስተርኢ é o que convinha em 3:15, não cabe em 2:29 e o que aparece em 2:21 e 33:20; o português não acrescenta [lhe], que escolheria a leitura revelados a ele;"
+  },
+  {
+    "cap": "36-C",
+    "indice": 3,
+    "unidade": "36:20",
+    "campo": "portugues",
+    "tipo": "[?] reformular",
+    "antigo": "conforme ele dividiu os dias da sua geração[?]",
+    "novo": "conforme ele dividiu[?] os dias da sua geração"
+  },
+  {
+    "cap": "36-C",
+    "indice": 4,
+    "unidade": "36:20",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "በከመ ፡ ፈለጠ ፡ ዘመዋዕለ ፡ ልደቱ: conforme ele dividiu os dias da sua geração[?]; ፈለጠ é separar, dividir (Leslau falaṭa p.161/PDF213); o sujeito não está dito.",
+    "novo": "በከመ ፡ ፈለጠ ፡ ዘመዋዕለ ፡ ልደቱ: conforme ele dividiu[?] os dias da sua geração; ፈለጠ é separar, dividir, e também determinar, fixar (Leslau falaṭa p.161/PDF213: separate, divide, set apart, determine, settle); o sujeito não está dito. A dúvida está no verbo: 20 25 35 omitem በከመ ፡ ፈለጠ, 21 38 leem ዘከመ, e 39 42 47 48 58 omitem ፈለጠ (CSCO510 p.201/PDF218, aparato). ልደት: geração (Leslau walada p.613/PDF665: lədat, birth, nativity, generation)."
+  },
+  {
+    "cap": "37-C",
+    "indice": 0,
+    "unidade": "37:18",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "e a cada manhã[?] buscam",
+    "novo": "e ao amanhecer buscam"
+  },
+  {
+    "cap": "37-C",
+    "indice": 1,
+    "unidade": "37:18",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "ወእንተ ፡ ጸብሐት: a cada manhã[?]; literal e a que amanheceu; ጸብሐ é amanhecer (Leslau ṣabḥa p.545/PDF597: become morning, dawn); o inglês diz everyday.",
+    "novo": "ወእንተ ፡ ጸብሐት: e ao amanhecer, como 32:6; o Leslau registra a locução, ʾənta ṣəbḥat, at dawn, e ṣəbḥat, dawning (ṣabḥa p.545/PDF597); o impresso tem ጸ onde o Leslau translitera ṣə (ጽ), como em 32:6; o aparato só registra a falta do ወ em 21 (CSCO510 p.205/PDF222). O inglês diz everyday, sem nota (CSCO511 p.247/PDF284). Marca [?] retirada na revisão F49."
+  },
+  {
+    "cap": "37-C",
+    "indice": 2,
+    "unidade": "37:20",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "o siríaco não tem a linha (CSCO511 p.248/PDF285). O português segue o texto.",
+    "novo": "o siríaco não tem a linha (CSCO511 p.248/PDF285). O aparato mostra que os copistas tropeçaram na linha: ተፈልጠ, no singular, em 17 20 38 47 48 63; ተፈለጥነ, fomos separados, em 44, que lê também እምነ por እምእሞን; conjunções antes do verbo em 38, 39c 42 47 58, 48 e 44 (CSCO510 p.205/PDF222); o CSCO511 julga essas conjunções tardias. Nenhuma variante dá sentido claro. O português segue o texto."
+  },
+  {
+    "cap": "37-C",
+    "indice": 3,
+    "unidade": "37:18",
+    "campo": "nota_titulo",
+    "tipo": "[?] fechar",
+    "antigo": "a cada manhã",
+    "novo": "ao amanhecer"
+  },
+  {
+    "cap": "38-C",
+    "indice": 0,
+    "unidade": "38:1",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "e lembra que Littmann achou o fim do versículo corrompido.",
+    "novo": "e lembra que Littmann achou o fim do versículo corrompido. Há uma terceira leitura, como tu (Berger, wie du; Charles, such as thou), pelo paralelo com ወመምስልከ na oração seguinte; o Leslau dá a ኀበ também in reference to, in comparison with (ḫaba p.255/PDF307). O aparato só registra በ antes de ኀቤከ em 44 (CSCO510 p.207/PDF224). As três leituras ficam abertas."
+  },
+  {
+    "cap": "39-C",
+    "indice": 0,
+    "unidade": "39:2",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "እለ: o pronome relativo plural, sem sentido no contexto; Charles pensou num demonstrativo feminino plural, concordando com ትዝምድ, e o CSCO511 p.256/PDF293 não vê outra solução; o português dá estas, com [?];",
+    "novo": "እለ: o pronome relativo plural, sem sentido no contexto (Leslau ʾəlla p.17/PDF69: relative pronoun, plural); Charles pensou num demonstrativo feminino plural, concordando com ትዝምድ, e o CSCO511 p.256/PDF293 não vê outra solução; o Leslau dá esse demonstrativo como እላ, ʾəllā, e o masculino como እሉ, ʾəllu, these (p.17/PDF69); só o ms. 38 tem እሉ, a leitura de Dillmann e de Charles, 21 tem ለ e 63 omite (CSCO510 p.210/PDF227, aparato); 38:24, logo antes, usa os dois, Estes [são] os reis que reinaram (እሉ ... እለ); o português dá estas, com [?], porque o texto-base tem o relativo;"
+  },
+  {
+    "cap": "39-C",
+    "indice": 1,
+    "unidade": "39:9",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "o CSCO511 p.257/PDF294 entende o causativo, fê-lo chegar a si, e cita o Testamento de José 8:3.",
+    "novo": "o CSCO511 p.257/PDF294 entende o causativo, fê-lo chegar a si, e cita o Testamento de José 8:3. A variante አጠየቀቶ (12 38 44 63; com ዘእንበለ ፡ ኃፍረት em 35 58) não ajuda: ʾaṭayyaqa é certificar, informar (Leslau ṭayyaqa p.600/PDF652); 21 tem ጣቀቶ, corrigido para ጣቀለቶ (CSCO510 p.211/PDF228, aparato). Cingiu fica com o sentido do verbete, e o [?] marca que abraçar ou prender vem só do contexto."
+  },
+  {
+    "cap": "39-C",
+    "indice": 2,
+    "unidade": "39:18",
+    "campo": "portugues",
+    "tipo": "[?] reformular",
+    "antigo": "embora[?] lhe tivesse anunciado",
+    "novo": "pois[?] lhe tinha anunciado"
+  },
+  {
+    "cap": "39-C",
+    "indice": 3,
+    "unidade": "39:18",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "እስመ: embora[?]; a palavra é pois, porque; o CSCO511 p.262/PDF299 supõe por trás o hebraico ki, que pode ser quando e porque, e traduz although; Charles trocou a conjunção. As leituras pois, quando e embora ficam abertas.",
+    "novo": "እስመ: pois[?]; o Leslau dá because, since, in that, that is, namely, indeed, in fact, sem sentido concessivo nem temporal (ʾəsma p.43/PDF95), e o aparato não tem variante da palavra (CSCO510 p.213/PDF230); o CSCO511 p.262/PDF299 supõe por trás o hebraico ki, que pode ser quando e porque, e traduz although; Charles trocou a conjunção por እመ, talvez erro de impressão por ከመ, o cum do latim. O português segue a palavra do texto; as leituras quando e embora ficam abertas. O português anterior tinha embora[?]."
+  },
+  {
+    "cap": "39-C",
+    "indice": 4,
+    "unidade": "39:18",
+    "campo": "nota_titulo",
+    "tipo": "[?] reformular",
+    "antigo": "Embora",
+    "novo": "Pois"
+  },
+  {
+    "cap": "40-C",
+    "indice": 0,
+    "unidade": "40:4",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "o português segue a palavra do texto, debulhadores, com [?].",
+    "novo": "o português segue a palavra do texto, debulhadores, com [?]. A variante da maioria dos manuscritos, ምክያደ ou ምከያደ, é o lugar do pisar: o Leslau dá məkyād, tramping-ground, threshing floor, winepress (p.301/PDF353), e o CSCO511 p.264/PDF301 cita Dillmann, locus pedibus calcatus; ela daria eiras, não pessoas. ከያድ não é lema do Leslau nem, segundo o CSCO511, do Dillmann; ኪያደ 12, ከየደ 20 25 (CSCO510 p.214/PDF231, aparato). A raiz foi procurada com o የ dentro (kyd I, II e III); só kayādi, o que pisa, é nome de pessoa."
+  },
+  {
+    "cap": "37-S",
+    "indice": 0,
+    "unidade": "37:1",
+    "campo": "nota_titulo",
+    "tipo": "nota",
+    "antigo": "irritar-se",
+    "novo": "irar-se"
+  },
+  {
+    "cap": "37-S",
+    "indice": 1,
+    "unidade": "37:2",
+    "campo": "nota_titulo",
+    "tipo": "nota",
+    "antigo": "deixar",
+    "novo": "abandonar"
+  },
+  {
+    "cap": "37-S",
+    "indice": 2,
+    "unidade": "37:6",
+    "campo": "nota_titulo",
+    "tipo": "nota",
+    "antigo": "arrancar",
+    "novo": "extirpar"
+  },
+  {
+    "cap": "37-S",
+    "indice": 3,
+    "unidade": "37:14",
+    "campo": "nota_titulo",
+    "tipo": "nota",
+    "antigo": "ele, por sua vez",
+    "novo": "ele, porém"
+  },
+  {
+    "cap": "37-S",
+    "indice": 4,
+    "unidade": "37:18",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "O siríaco omite de e a cada até adversário.",
+    "novo": "O siríaco omite de e ao amanhecer até adversário."
+  },
+  {
+    "cap": "40-S",
+    "indice": 0,
+    "unidade": "40:7",
+    "campo": "nota_titulo",
+    "tipo": "nota",
+    "antigo": "fazer governar",
+    "novo": "fazer dominar"
+  },
+  {
+    "cap": "40-S",
+    "indice": 1,
+    "unidade": "40:8",
+    "campo": "nota_titulo",
+    "tipo": "nota",
+    "antigo": "Governar; amar",
+    "novo": "Dominar; amar"
+  }
+]

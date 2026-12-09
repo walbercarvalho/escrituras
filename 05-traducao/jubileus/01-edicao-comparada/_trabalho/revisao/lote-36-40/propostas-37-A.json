@@ -1,0 +1,211 @@
+[
+ {
+  "unidade": "37:1",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "e irritaram-se muito",
+  "novo": "e iraram-se muito",
+  "motivo": "ተምዑ é ተምዐ, irar-se: o glossário fixou irar-se e o livro todo traduz irou-se, iraram-se (3:23, 5:6, 12:8, 28:4, 30:3, 33:8, 39:14, 47:12). Irritar-se só aparece aqui.",
+  "evidencia": "ወተምዑ ፡ ፈድፋደ; GLOSSARIO.md, revisão da coerência dos termos (ተምዐ: irar-se, Leslau p.325/PDF377, citado pelo glossário); CSCO510 p.201/PDF218 linhas 14-15 e p.202/PDF219 linha 1 (imagem aberta)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "37:1",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "nota",
+  "antigo": "e irritaram-se, de",
+  "novo": "e iraram-se, de",
+  "motivo": "Acompanha a troca do português; a nota dizia irritaram-se.",
+  "evidencia": "mesma da proposta anterior; o título da nota (J37-N01, Ancianidade; irritar-se) também diz irritar-se, mas é campo à parte e fica para a sessão principal",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "37:2",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "e a ti deixou?",
+  "novo": "e a ti abandonou?",
+  "motivo": "ኀደገ com pessoa por objeto (ኪያከ, a ti) é abandonar pela regra fixada na revisão da coerência e aplicada em 22:29, 23:11, 27:6 etc.; deixar é para largar algo ou permitir. O inglês diz neglected you, que também não é deixar no sentido de largar. O contexto é de desamparo e censura (o pai deu a ancianidade só a Yaaqob).",
+  "evidencia": "ወኪያከ ፡ ኀደገ, CSCO510 p.202/PDF219 linha 4 (imagem aberta); GLOSSARIO.md, ኀደገ (Leslau p.258/PDF310: abandon, leave, forgive, forsake, let, allow; citado pelo glossário)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "37:2",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "nota",
+  "antigo": "ኀደገ: deixou; o inglês diz",
+  "novo": "ኀደገ: abandonou (pessoa por objeto, como no glossário); o inglês diz",
+  "motivo": "Acompanha a troca do português. O título da nota (J37-N02, Contender; deixar) é campo à parte.",
+  "evidencia": "mesma da proposta anterior",
+  "confianca": "média"
+ },
+ {
+  "unidade": "37:6",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "nota",
+  "antigo": "ንሠርዎ: arranquemo-lo (",
+  "novo": "ንሠርዎ: extirpemo-lo (",
+  "motivo": "O português já diz extirpemo-lo (ሠረወ: extirpar, glossário, L090), mas a nota ainda diz arranquemo-lo. O título da nota (J37-N06, Ousados na batalha; arrancar) também fala em arrancar; é campo à parte.",
+  "evidencia": "ንሠርዎ, CSCO510 p.203/PDF220 linha 2 (imagem aberta); Leslau śarrawa p.535/PDF587 (citado pela nota e pelo glossário)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "37:7",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "Não vades e não façais guerra com ele",
+  "novo": "Não vades nem façais guerra com ele",
+  "motivo": "ኢትሖሩ ወኢትግበሩ: o ወ vem depois de verbo negado e liga outra negação; pelo critério da F51 vale nem, como em 37:18 (nem para os animais selvagens).",
+  "evidencia": "ኢትሖሩ ፡ ወኢትግበሩ ፡ ምስሌሁ ፡ ፀብአ, CSCO510 p.203/PDF220 linha 4 (imagem aberta; aparato 37:7: ወኢ² om. 63, sem variante para este ponto)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "37:14",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "e ele chorava Leya",
+  "novo": "e ele, porém, chorava Leya",
+  "motivo": "ወውእቱሰ: o -ሰ é porém (F51) e não tem palavra no português; a nota 37:14 até explica o contraste (He, for his part) mas o texto não o marca. A conjunção e já está.",
+  "evidencia": "ወውእቱሰ ፡ ይላሑ, CSCO510 p.204/PDF221 linha 8 (imagem aberta); jubileus-37-analise.md, 37:14 (ወውእቱሰ ፡ ይላሑ, e ele chorava)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "37:14",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "nota",
+  "antigo": "ወውእቱሰ: e ele; o -ሰ",
+  "novo": "ወውእቱሰ: e ele, porém; o -ሰ",
+  "motivo": "Acompanha a troca do português.",
+  "evidencia": "mesma da proposta anterior",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "37:20",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "portugues",
+  "antigo": "da mãe deles[?]",
+  "novo": "da mãe delas[?]",
+  "motivo": "እሞን tem o sufixo -ን, feminino plural (a análise do capítulo o diz: da mãe delas), concorda com አጥባት e com o verbo feminino ተፈልጣ. O português pôs deles, masculino, sem motivo no ge’ez; a marca [?] fica como está (é da tarefa C).",
+  "evidencia": "ተፈልጣ ፡ አጥባት ፡ እምእሞን, CSCO510 p.205/PDF222 linha 14, ampliada a 5x (imagem aberta; a última letra é ን; o aparato anota እምእሞን (አሞን 58), mesma terminação); jubileus-37-analise.md, 37:20",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "37:20",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "nota",
+  "antigo": "os seios foram separados da mãe deles[?]; ተፈልጣ",
+  "novo": "os seios foram separados da mãe delas[?]; ተፈልጣ",
+  "motivo": "Acompanha a troca do português.",
+  "evidencia": "mesma da proposta anterior",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "37:21",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "sobre eles para lhes fazer bem",
+  "novo": "sobre eles e para lhes fazer bem",
+  "motivo": "ወአሠንዮ: o ወ de ወአሠንዮ ficou sem e (L092). O ge’ez liga o infinitivo à oração anterior com ወ: ... sobre eles e para lhes fazer bem. O contador acusa 4 ወ e 3 e neste versículo; os outros três têm o seu e.",
+  "evidencia": "ወእመ ፡ ኮነ ፡ አልባቢሆሙ ፡ በላዕሌሆሙ ፡ ወአሠንዮ, CSCO510 p.206/PDF223 linha 1 (imagem aberta; aparato 37:21 não anota variante para este ወ)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "37:21",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "nota",
+  "antigo": "ወአሠንዮ: para lhes fazer bem (",
+  "novo": "ወአሠንዮ: e para lhes fazer bem (",
+  "motivo": "Acompanha a troca do português.",
+  "evidencia": "mesma da proposta anterior",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "37:21",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Achado sem troca: ወከመ ፡ ኢይትአገልዎሙ vem depois de ከመ ፡ ኢይብልዕዎሙ, também negado. O português tem e para não os oprimirem. O ወ aqui liga ከመ ... ኢ, não verbo negado direto (ወኢ), por isso não propus nem; fica para a sessão principal decidir se a regra depois de negação alcança ወከመ ኢ.",
+  "evidencia": "CSCO510 p.205/PDF222 linha 16 e p.206/PDF223 linha 1 (imagens abertas)",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "37:12",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Achado sem troca (triagem: ከመ, 2 no ge’ez, 1 no português): ከመ ፡ ይትኤገልዎ ፡ ከመ ፡ ይሖር ፡ ቅድመ ፡ ይምርሖሙ. O segundo ከመ está vertido por a (a ir à frente) e ይምርሖሙ, subjuntivo de terceira pessoa sem ወ, por gerúndio (conduzindo-os). Não é queda de palavra; a tradução em gerúndio perde o subjuntivo. Não propus troca por falta de forma portuguesa boa que o mantenha sem acrescentar palavra.",
+  "evidencia": "CSCO510 p.204/PDF221 linhas 1-3 (imagem aberta)",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "37:18",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Achado sem troca, para a tarefa C: o glossário (lotes 26-35) fixa እንተ ፡ ጸብሐት como ao amanhecer, com Leslau ʾənta ṣəbḥat, at dawn (32:6); aqui o português traz a cada manhã[?]. A marca [?] é da tarefa C e não foi tocada.",
+  "evidencia": "ወእንተ ፡ ጸብሐት, CSCO510 p.205/PDF222 linha 7 (imagem aberta); GLOSSARIO.md, revisão dos lotes 26-30 e 31-35",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "37:8",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Achado sem troca: ዘእምውርዙትከ ... ዘ relativo liga ao proceder (o teu proceder, o que é desde a tua juventude); o português o dissolve em desde a tua juventude, sem que ou colchete. Não propus troca por ser construção que o português fecha sem acrescentar palavra.",
+  "evidencia": "CSCO510 p.203/PDF220 linhas 5-6 (imagem aberta)",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "37:23",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Achado sem troca: ይሠረዉ ፡ ውሉድከ, sem ተ-, é forma ativa (3ª plural); o português lê como jussivo passivo (sejam extirpados), pelo paralelismo com ተሠረው e pelo inglês (may your children be uprooted, CSCO511 p.249/PDF286, imagem aberta). O aparato dá ይሠረዉ] -ረው 12 20 39 44 48 63; ይሤረው 9; ይሤረዉ 42 47 58 (CSCO510 p.206/PDF223, imagem aberta), sem forma com ተ. A leitura impessoal (que extirpem os teus filhos) é possível; a nota não a registra.",
+  "evidencia": "CSCO510 p.206/PDF223 linha 7 e aparato 37:23",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "37:3",
+  "frente": "A",
+  "tipo": "colchetes",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Achado sem troca: ele veio com astúcia traz o pronome ele, que o ge’ez não tem (a nota já diz que o sujeito não está no ge’ez). O ele fica sem colchete, como pronome sujeito corrente; registrado para a sessão principal, caso se queira o colchete ou a supressão.",
+  "evidencia": "መጽአ ፡ በተጠብቦት, CSCO510 p.202/PDF219 linha 7 (imagem aberta)",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "37:12",
+  "frente": "A",
+  "tipo": "achado de transcrição",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Achado sem troca: o impresso (CSCO510 p.204/PDF221 linha 3, ampliado a 12x) e a linha 4 (37:13, እኁሁ) mostram para mim a mesma forma na letra do meio; não consegui distinguir ኀ de ኁ nesta resolução. A forma recebida fica (F37, já registrada na nota 37:12); nada a trocar.",
+  "evidencia": "CSCO510 p.204/PDF221 linhas 3-4",
+  "confianca": "baixa"
+ }
+]

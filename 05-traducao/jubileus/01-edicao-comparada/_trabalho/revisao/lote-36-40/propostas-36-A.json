@@ -1,0 +1,112 @@
+[
+ {
+  "unidade": "36:1",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "vou pelo caminho dos meus pais, para a casa eterna",
+  "novo": "vou para o caminho dos meus pais, para a casa eterna",
+  "motivo": "ውስተ (duas vezes, ፍኖተ e ቤት) está vertido uma vez por pelo e outra por para. O glossário fixa ውስተ como em/para e diz que o Leslau não dá por (6:7); em 23:26 ውስተ ፍኖተ é voltar ao caminho. Repete-se a mesma preposição nos dois membros.",
+  "evidencia": "ውስተ ፡ ፍኖተ ፡ አበዊየ ፡ ውስተ ፡ ቤት, CSCO510 p.196/PDF213 linha 16 e p.197/PDF214 linha 1; GLOSSARIO.md, revisão 6-10 e 11-15 (ውስተ)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "36:8",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "de agora e para sempre",
+  "novo": "de agora e até sempre",
+  "motivo": "ወእስከ ፡ ለዓለም: o እስከ some em e para sempre. O glossário fixa እምይእዜ ፡ ወእስከ como de agora e até (19:20, 19:28, 23:11), e 19:28 traz a mesma sequência com ለዓለም: de agora e até sempre. O ወ já está no português.",
+  "evidencia": "እምይእዜ ፡ ወእስከ ፡ ለዓለም, CSCO510 p.198/PDF215 linha 9; GLOSSARIO.md, revisão 16-20 e 21-25 (እምይእዜ ፡ ወእስከ); 19:28",
+  "confianca": "média"
+ },
+ {
+  "unidade": "36:9",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "será arrancado da terra dos vivos",
+  "novo": "será extirpado da terra dos vivos",
+  "motivo": "ይሤሮ (grafia ሤ) é da raiz ሠረወ, fixada como extirpar (revisão da coerência; L090). O aparato dá ይሠረው (ms. 38) para a mesma palavra, e 36:6 já traz ዘኢይሤረው como extirpada. Arrancar escapou pela grafia.",
+  "evidencia": "ወይሤሮ ፡ እምድረ ፡ ሕያዋን, CSCO510 p.198/PDF215 linha 14; aparato 36:9 (ይሤሮ]ይሠረው 38), p.198/PDF215 pé; GLOSSARIO.md, revisão da coerência (ሠረወ)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "36:9",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "Comparado com o apoio CSCO511 p.237-242/PDF274-279: sem diferença de sentido que pedisse ajuste.",
+  "novo": "Comparado com o apoio CSCO511 p.237-242/PDF274-279: sem diferença de sentido que pedisse ajuste. ይሤሮ: será extirpado (ሠረወ, como ዘኢይሤረው em 36:6); o aparato dá ይሠረው no ms. 38 (CSCO510 p.198/PDF215).",
+  "motivo": "Acompanha a troca de arrancado por extirpado no português; a nota não registrava a escolha.",
+  "evidencia": "CSCO510 p.198/PDF215, aparato 36:9",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "36:9",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "portugues",
+  "antigo": "houver de vós quem busque o mal",
+  "novo": "houver de vós quem tenha buscado o mal",
+  "motivo": "ዘኀሠሠ é perfeito (ኀሠሠ), diferente do imperfeito ዘየኀሥሥ do mesmo versículo, vertido busca. O português põe o subjuntivo presente busque e apaga a diferença entre as duas formas. Em 30:7 o perfeito de ዘፈቀደ depois de እመቦ ficou quis. Proposta de baixa confiança: a leitura de VanderKam (aims at) também tem o presente; fica para a sessão principal decidir se o perfeito deve aparecer.",
+  "evidencia": "ዘኀሠሠ, CSCO510 p.198/PDF215 linha 12; sem variante no aparato; 30:7 (እመቦ ፡ ዘፈቀደ, quis); CSCO511 p.238/PDF275 (leitura inglesa, só pela camada de texto)",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "36:12",
+  "frente": "A",
+  "tipo": "colchetes",
+  "campo": "portugues",
+  "antigo": "e a torre e tudo o que [está] ao redor dela",
+  "novo": "e a torre [e] tudo o que [está] ao redor dela",
+  "motivo": "O texto base traz ወማኅፈደ ፡ ኵሎ ፡ ዘአውዳ sem ወ antes do segundo ኵሎ. O português traz um e sem par no ge’ez. O aparato mostra que ኵሎ² recebe ወ em vários manuscritos (20 21 25 35 42 44 47 58), isto é, o e é leitura de outros testemunhos. Palavra acrescentada vai entre colchetes (e VanderKam traduz a torre, tudo ao redor dela, sem conjunção).",
+  "evidencia": "CSCO510 p.199/PDF216 linha 11-12 (ወማኅፈደ ፡ ኵሎ ፡ ዘአውዳ ።) e aparato 36:12 (ኵሎ²] pr. ወ 20 21 25 35 42 44 47 58), p.199/PDF216 pé; CSCO511 p.239/PDF276 (imagem: the tower, everything around it)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "36:12",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "ማኅፈድ: torre, como 10:19.",
+  "novo": "ማኅፈድ: torre, como 10:19. ወማኅፈደ ፡ ኵሎ ፡ ዘአውዳ: o texto base não tem ወ antes de ኵሎ, e o e do português vai entre colchetes; vários manuscritos antepõem ወ (CSCO510 p.199/PDF216, aparato).",
+  "motivo": "Acompanha o colchete posto no e.",
+  "evidencia": "CSCO510 p.199/PDF216, aparato 36:12",
+  "confianca": "média"
+ },
+ {
+  "unidade": "36:14",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "Vendi a Yaaqob e dei",
+  "novo": "Vendi a ele, a Yaaqob, e dei",
+  "motivo": "ሤጥኩ ፡ ሎቱ ፡ ለያዕቆብ: o dativo ሎቱ caiu (L083). O livro o conserva em construção igual: ሎቱ ፡ ለፉድ, para ele, para Fud (9:1); ሎቱ ፡ ለበዓላት, para si (6:24, 6:28). Em ወወሀብኩ ፡ ልህቃንየ ፡ ለያዕቆብ, logo depois, não há ሎቱ.",
+  "evidencia": "ሤጥኩ ፡ ሎቱ ፡ ለያዕቆብ, CSCO510 p.199/PDF216 linha 14; 9:1, 6:24 e 6:28 (ሎቱ ፡ ለ + nome ou festas)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "36:20",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "O CSCO511 emenda para ፍልጠት, divisão, com o latim (a divisão dos tempos da sua geração); o texto de trabalho fica sem a emenda, com [?].",
+  "novo": "O CSCO511 emenda para ፍልጠት, divisão, com o latim (a divisão dos tempos da sua geração); o texto de trabalho fica sem a emenda, com [?]. O ዘ antes de መዋዕለ não tem par no português: o aparato dá በ em 20 25 35 e omite a palavra em 42 44 47 48 58 (CSCO510 p.201/PDF218), e o texto base fica com ዘ; a marca [?] cobre também esta construção.",
+  "motivo": "Palavra do texto sem par no português dentro de versículo com [?]; a marca não é mexida, a nota passa a dizer que o ዘ foi visto e não foi vertido.",
+  "evidencia": "በከመ ፡ ፈለጠ ፡ ዘመዋዕለ ፡ ልደቱ, CSCO510 p.200/PDF217 linha 17 e p.201/PDF218 linha 1; aparato 36:20, p.201/PDF218 pé (ዘ(መዋዕለ)] በ 20 25 35; om. 42 44 47 48¹ 58)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "36:23",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "e paz, retidão e honra [havia] nela",
+  "novo": "e paz, e retidão, e honra [havia] nela",
+  "motivo": "ወሰላመ ፡ ወርትዐ ፡ ወክብረ: três ወ, três e. O português tem dois (e paz, retidão e honra): o e de ወርትዐ caiu no meio da lista (L092, 'e' de membro de lista).",
+  "evidencia": "እስመ ፡ የዋሂት ፡ ወሰላመ ፡ ወርትዐ ፡ ወክብረ ፡ ባቲ, CSCO510 p.201/PDF218 linha 9-11 (margem 10); aparato 36:23 (ወ(+ ሰላም ፡ ወ 58) ክብረ), p.201/PDF218 pé",
+  "confianca": "alta"
+ }
+]

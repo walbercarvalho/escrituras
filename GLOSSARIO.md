@@ -1019,9 +1019,9 @@ Escolhas lexicais do lote, com as imagens dos verbetes abertas em 08/12/2026; a 
 - ማዕፆ: fechadura, 39:9-11 (Leslau māʿəṣo p.75/PDF127: lock of a door, door, bolt); ኆኅት: porta.
 - ሞቅሕ: prisão, com ቤተ casa da prisão (Leslau moqəḥ p.354/PDF406: chain, fetter; beta moqəḥ, prison); ሙቁሓን: presos.
 - ረቀይት: encantadores, 40:1 (Leslau raqāyi p.473/PDF525: sorcerer, charmer).
-- ከያደ: debulhadores, 40:4, com [?]: a forma do impresso, da raiz de keda, pisar, debulhar (Leslau p.301/PDF353); o CSCO511 julga o texto errado e traduz overseers.
+- ከያደ: debulhadores, 40:4, com [?]: a forma do impresso, da raiz de keda, pisar, debulhar (Leslau p.301/PDF353); o CSCO511 julga o texto errado e traduz overseers. A variante da maioria dos manuscritos, ምክያደ ou ምከያደ, é məkyād, threshing floor (p.301/PDF353), e daria eiras (revisão F49).
 - ዘገበ: armazenar, 40:4 (Leslau zagaba p.632/PDF684: store, hoard); distinto de አስተጋብአ, ajuntar (40:13).
-- አኰነነ: constituir governante, 40:6, de መኰንን; አመበለ: fazer governar, 40:7, e መበለ: governar, 40:8 (Leslau mabbala p.328/PDF380).
+- አኰነነ: constituir governante, 40:6, de መኰንን; አመበለ: fazer dominar, 40:7, e መበለ: dominar, 40:8 (Leslau mabbala p.328/PDF380), como 10:3, 10:6 e 19:28. Antes fazer governar e governar; trocados na revisão F49.
 - ማዕተብ: selo, 40:7 (Leslau māʿətab p.75/PDF127: seal); não anel de selo.
 - ባዝግና: colar, 40:7 (p.117/PDF169); ድጕልማ: colar, 41:11 (p.126/PDF178: necklace, bracelet). Duas palavras do original com a mesma portuguesa: as duas dizem colar, e o contexto não pede variar.
 - ሰምር: abundância, 41:22 (Leslau samr p.503/PDF555); distinto de ጽጋብ, fartura (40:3).
@@ -1297,7 +1297,7 @@ Formas fixadas ou corrigidas na releitura dos capítulos 26 a 35 contra o impres
 - ባሕቱ: só, contudo (Leslau bāḥəttu p.92/PDF144: only, but, however): só então em 27:6; contudo em 27:26, como 35:6. ወባሕቱ no começo da oração segue a convenção do livro (mas, porém, contudo).
 - ውስቴታ: nela, 27:21, como 3:12, 6:2 e 8:3.
 - ፈድፋደ ፡ ጥቀ: muitíssimo, muito, 32:18, como 25:2 e 36:23.
-- እንተ ፡ ጸብሐት: ao amanhecer, 32:6 (Leslau ṣabḥa p.545/PDF597: ʾənta ṣəbḥat, at dawn).
+- እንተ ፡ ጸብሐት: ao amanhecer, 32:6 e 37:18 (Leslau ṣabḥa p.545/PDF597: ʾənta ṣəbḥat, at dawn); em 37:18 era a cada manhã[?].
 - ሐሪፍ ፡ ዘርአ: de colher[?] a semente, 32:12; ሐሪፍ é infinitivo com objeto.
 - ሐዩው: vida, 33:15, pela raiz ḥyw (Leslau ḥaywa p.252/PDF304); a vocalização exata não é lema.
 - እመ ... ወእመ: se ... e se, 26:16 e 30:14 (antes ou se).
@@ -1320,3 +1320,24 @@ Pontos levantados e não decididos, para Walber: -ኒ depois de pronome também 
 - שפי e קוה, VI,19: tranquilo [?] e esperei continuam propostas, com verter e reunir como alternativas lexicais; II p.1615,1326/PDF932,643. חזין, VI,4, recebeu marcador, sem substituir a forma da fonte por חזיון.
 
 [Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-V-VI-VII/RELATORIO.md). Nomes e títulos continuam com as propostas anteriores, sem decisão nova de Walber.
+
+## Jubileus: revisão do lote 36-40, 09/12/2026 (F49, frentes A e C)
+
+Formas fixadas ou corrigidas na releitura dos capítulos 36 a 40 contra o impresso; páginas abertas em imagem nesta revisão.
+
+- ሠረወ: extirpar, também em 36:9 (ይሤሮ, será extirpado; era arrancado), pela grafia ሤ (L090).
+- ኀደገ com pessoa por objeto: abandonar, também em 37:2 (a ti abandonou) e 38:8 (abandonaram o pai deles morto).
+- ተምዐ: irar-se, também em 37:1 (era irritar-se).
+- መበለ e አመበለ: dominar e fazer dominar, 40:7 e 40:8, como 10:6 e 19:28.
+- ውስተ: em, também em 38:4, 40:3, 40:6 e 40:8 (eram pelos e sobre); para, nos dois membros de 36:1 (vou para o caminho dos meus pais, para a casa eterna).
+- እምውስተ: dentre, 39:6, como 27:8 (Leslau wəsta p.620/PDF672: ʾəm-wəsta, from within).
+- እምይእዜ ፡ ወእስከ ፡ ለዓለም: de agora e até sempre, também em 36:8.
+- እመ ... ወለእመ: se ... e se, também em 38:11 (era ou se), como 37:22.
+- ወ depois de verbo negado: nem, 37:7 (Não vades nem façais).
+- -ሰ: porém, também em 37:14, 39:2 e 39:5.
+- ዘከመ: como, também em 39:18 (como Yosef lhe dissera), como 40:12.
+- ሎቱ ፡ ለ + nome: a ele, a Yaaqob, 36:14, como 9:1.
+- እስመ: pois[?], 39:18 (era embora[?]); o Leslau só dá sentidos causais e explicativos (ʾəsma p.43/PDF95); quando e embora ficam na nota.
+- ዘያስተርኢ: os mandamentos que aparecem[?], 36:20, sem o [lhe]; o Leslau registra a locução zayāstarʾi, visible (raʾya p.459/PDF511). A marca de 36:20 passou de geração para dividiu (ፈለጠ, instável no aparato).
+
+Pontos levantados e não decididos, para Walber: numeral composto com ወ (ዐሠርቱ ፡ ወሰብዐቱ): o livro tem dez e sete em 3:17 e 5:31 e dezessete, doze e dezoito em 30:2, 38, 39:2 e 40:12; ክረምት como anos em 40:11-12 e invernos em 13:12 e 22:7; -ኒ depois de pronome em 36:6 (አነኒ); 37:23 ይሠረዉ, ativo plural, traduzido sejam extirpados; 37:12 o subjuntivo ይምርሖሙ vertido por gerúndio; 37:3 ele e 38:1 nós, pronomes sem par no ge’ez e sem colchetes; 37:21 ወከመ ፡ ኢ depois de negação (e para não).

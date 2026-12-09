@@ -1,0 +1,46 @@
+[
+ {
+  "unidade": "37:18",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "e a cada manhã[?] buscam",
+  "novo": "e ao amanhecer buscam",
+  "motivo": "O Leslau registra a locução እንተ ፡ ጸብሐት, ʾənta ṣəbḥat, at dawn, e o glossário já a fixou como ao amanhecer em 32:6. O aparato não tem variante da locução (só a falta do ወ em 21). A cada manhã vinha do everyday do inglês, que o CSCO511 não explica.",
+  "evidencia": "ወእንተ ፡ ጸብሐት; CSCO510 p.205/PDF222 linha 7 (ampliada a 5x) e aparato ampliado (ወ(እንተ)] om. 21); Leslau ṣabḥa p.545/PDF597 col. b, ampliada (ṣəbḥat, dawning; ʾənta ṣəbḥat [K], at dawn); CSCO511 p.247/PDF284; GLOSSARIO.md, revisão dos lotes 26-35",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "37:18",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "ወእንተ ፡ ጸብሐት: a cada manhã[?]; literal e a que amanheceu; ጸብሐ é amanhecer (Leslau ṣabḥa p.545/PDF597: become morning, dawn); o inglês diz everyday.",
+  "novo": "ወእንተ ፡ ጸብሐት: e ao amanhecer, como 32:6; o Leslau registra a locução, ʾənta ṣəbḥat, at dawn, e ṣəbḥat, dawning (ṣabḥa p.545/PDF597); o impresso tem ጸ onde o Leslau translitera ṣə (ጽ), como em 32:6; o aparato só registra a falta do ወ em 21 (CSCO510 p.205/PDF222). O inglês diz everyday, sem nota (CSCO511 p.247/PDF284). Marca [?] retirada na revisão F49.",
+  "motivo": "Nota acompanha o português.",
+  "evidencia": "CSCO510 p.205/PDF222; Leslau p.545/PDF597; CSCO511 p.247/PDF284",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "37:20",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "o siríaco não tem a linha (CSCO511 p.248/PDF285). O português segue o texto.",
+  "novo": "o siríaco não tem a linha (CSCO511 p.248/PDF285). O aparato mostra que os copistas tropeçaram na linha: ተፈልጠ, no singular, em 17 20 38 47 48 63; ተፈለጥነ, fomos separados, em 44, que lê também እምነ por እምእሞን; conjunções antes do verbo em 38, 39c 42 47 58, 48 e 44 (CSCO510 p.205/PDF222); o CSCO511 julga essas conjunções tardias. Nenhuma variante dá sentido claro. O português segue o texto.",
+  "motivo": "A dúvida continua (sentido obscuro, emendas de editores); a nota ganha o aparato, que mostra que os manuscritos não resolvem.",
+  "evidencia": "ተፈልጣ ፡ አጥባት ፡ እምእሞን; CSCO510 p.205/PDF222 linha 14 e aparato ampliado a 7x (ተፈልጣ]-ጠ 17 20 38 47 48 63; ተፈለጥነ 44; pr. ወ 38; pr. ወእመ 39c 42 47 58; pr. ... 48; pr. እስመ 44. አጥባት]-ተ 12 44; pr. እም 44. እምእሞን (አሞን 58)] እምነ 44); CSCO511 p.248/PDF285",
+  "confianca": "média"
+ },
+ {
+  "unidade": "37:18",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota_titulo",
+  "antigo": "a cada manhã",
+  "novo": "ao amanhecer",
+  "motivo": "O título repetia a palavra trocada; aplicar só junto com a troca do português.",
+  "evidencia": "jubileus-37-dados.json, nota_titulo",
+  "confianca": "alta"
+ }
+]

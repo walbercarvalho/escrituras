@@ -40,7 +40,7 @@
       "unidade": "36:1",
       "geez": "ወበሳድስ ፡ ዓመት ፡ ዘዝ ፡ ሱበዔ ፡ ጸውዐ ፡ ይስሐቅ ፡ ክልኤሆሙ ፡ ውሉዶ ፡ ዔሳውሃ ፡ ወያዕቆብሃ ፡ ወመጽኡ ፡ ኀቤሁ ፡ ወይቤሎሙ ፡ አነ ፡ ደቂቅየ ፡ አሐውር ፡ ውስተ ፡ ፍኖተ ፡ አበዊየ ፡ ውስተ ፡ ቤት ፡ ዘለዓለም ፡ ኀበ ፡ ሀለዉ ፡ ህየ ፡ አበዊየ ።",
       "geez_recebido": "ወበሳድስ ፡ ዓመት ፡ ዘዝ ፡ ሱበዔ ፡ ጸውዐ ፡ ይስሐቅ ፡ ክልዔሆሙ ፡ ውሉዶ ፡ ዔሳውሃ ፡ ወያዕቆብሃ ፡ ወመጽኡ ፡ ኀቤሁ ፡ ወይቤሎሙ ፡ አነ ፡ ደቂቅየ ፡ አሐውር ፡ ውስተ ፡ ፍኖተ ፡ አበዊየ ፡ ውስተ ፡ ቤት ፡ ዘለዓለም ፡ ኀበ ፡ ሀለዉ ፡ ህየ ፡ አበዊየ ።",
-      "portugues": "E no sexto ano desta semana, Yeshaq chamou os seus dois filhos, Esaw e Yaaqob, e vieram a ele; e disse-lhes: Eu, meus filhos, vou pelo caminho dos meus pais, para a casa eterna, onde estão ali os meus pais.",
+      "portugues": "E no sexto ano desta semana, Yeshaq chamou os seus dois filhos, Esaw e Yaaqob, e vieram a ele; e disse-lhes: Eu, meus filhos, vou para o caminho dos meus pais, para a casa eterna, onde estão ali os meus pais.",
       "nota_id": "J36-N01",
       "nota_titulo": "Ancianidade adiante; meus filhos; casa eterna",
       "nota": "CSCO510 p.196-201/PDF213-218, 36:1. ክልኤሆሙ: os dois, forma do impresso. ደቂቅየ: meus filhos; ደቂቅ é a palavra dos filhos pequenos, distinta de ውሉድ, mas aqui é o tratamento de um pai que se despede, e o português fica com meus filhos, com esta nota. ቤት ፡ ዘለዓለም: a casa eterna, o sepulcro. ሱበዔ: grafia do impresso por ሱባዔ. Transcrição corrigida contra o impresso: recebido ክልዔሆሙ, impresso ክልኤሆሙ; CSCO510 p.196/PDF213, linha 15, ampliação a 10x; lema do aparato ክልኤሆሙ (ክልኤ 21; om. 38). Terceira letra ኤ, diferente do ዔ de ዔሳውሃ na mesma linha: os dois.",
@@ -111,7 +111,7 @@
     {
       "unidade": "36:8",
       "geez": "ወእንዘ ፡ ያፈቅር ፡ አሐዱ ፡ አሐዱ ፡ እኅዋሁ ፡ በምሕረት ፡ ወበጽድቅ ፡ ወኢይፍቅድ ፡ ብእሲ ፡ እኩየ ፡ ለእኁሁ ፡ እምይእዜ ፡ ወእስከ ፡ ለዓለም ፡ ኵሎ ፡ መዋዕለ ፡ ሕይወትክሙ ፡ ከመ ፡ ትስርሑ ፡ በኵሉ ፡ ምግባሪክሙ ፡ ወኢትትሐጐሉ ።",
-      "portugues": "e amando cada um o seu irmão com misericórdia e com justiça, e não queira ninguém o mal para o seu irmão, de agora e para sempre, todos os dias da vossa vida, para que prospereis em todas as vossas obras e não pereçais.",
+      "portugues": "e amando cada um o seu irmão com misericórdia e com justiça, e não queira ninguém o mal para o seu irmão, de agora e até sempre, todos os dias da vossa vida, para que prospereis em todas as vossas obras e não pereçais.",
       "nota_id": "J36-N08",
       "nota_titulo": "Sem escolha difícil",
       "nota": "CSCO510 p.196-201/PDF213-218, 36:8. Comparado com o apoio CSCO511 p.237-242/PDF274-279: sem diferença de sentido que pedisse ajuste.",
@@ -121,10 +121,10 @@
     {
       "unidade": "36:9",
       "geez": "ወእመቦ ፡ ዘኀሠሠ ፡ እምኔክሙ ፡ እኩየ ፡ ለእኁሁ ፡ አእምሩ ፡ እምይእዜ ፡ ከመ ፡ ኵሉ ፡ ዘየኀሥሥ ፡ እኩየ ፡ ለእኁሁ ፡ ውስተ ፡ እዴሁ ፡ ይወድቅ ፡ ወይሤሮ ፡ እምድረ ፡ ሕያዋን ፡ ወዘርኡሂ ፡ ይትሐጐል ፡ እምታሕተ ፡ ሰማይ ።",
-      "portugues": "E se houver de vós quem busque o mal para o seu irmão, sabei desde agora que todo aquele que busca o mal para o seu irmão cairá na mão dele, e será arrancado da terra dos vivos, e a sua descendência também perecerá de debaixo do céu.",
+      "portugues": "E se houver de vós quem tenha buscado o mal para o seu irmão, sabei desde agora que todo aquele que busca o mal para o seu irmão cairá na mão dele, e será extirpado da terra dos vivos, e a sua descendência também perecerá de debaixo do céu.",
       "nota_id": "J36-N09",
       "nota_titulo": "Sem escolha difícil",
-      "nota": "CSCO510 p.196-201/PDF213-218, 36:9. Comparado com o apoio CSCO511 p.237-242/PDF274-279: sem diferença de sentido que pedisse ajuste.",
+      "nota": "CSCO510 p.196-201/PDF213-218, 36:9. Comparado com o apoio CSCO511 p.237-242/PDF274-279: sem diferença de sentido que pedisse ajuste. ይሤሮ: será extirpado (ሠረወ, como ዘኢይሤረው em 36:6); o aparato dá ይሠረው no ms. 38 (CSCO510 p.198/PDF215).",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.196-201/PDF213-218; Ran HaCohen F35, retificações em trabalho"
     },
@@ -152,10 +152,10 @@
     {
       "unidade": "36:12",
       "geez": "ወከፈለ ፡ ኵሎ ፡ ዘቦ ፡ ጥሪቶ ፡ ለክልኤሆሙ ፡ በይእቲ ፡ ዕለት ፡ ወወሀበ ፡ ዕበየ ፡ ለብእሲ ፡ ዘውእቱ ፡ ቀደመ ፡ ተወልዶ ፡ ወማኅፈደ ፡ ኵሎ ፡ ዘአውዳ ። ወኵሎ ፡ ዘአጥረየ ፡ አብርሃም ፡ በኀበ ፡ ዐዘቅተ ፡ መሐላ ፡",
-      "portugues": "E dividiu todos os seus bens entre os dois naquele dia, e deu a maior [parte] ao homem que nasceu primeiro, e a torre e tudo o que [está] ao redor dela, e tudo o que Abreham adquirira junto ao Poço do Juramento.",
+      "portugues": "E dividiu todos os seus bens entre os dois naquele dia, e deu a maior [parte] ao homem que nasceu primeiro, e a torre [e] tudo o que [está] ao redor dela, e tudo o que Abreham adquirira junto ao Poço do Juramento.",
       "nota_id": "J36-N12",
       "nota_titulo": "A maior [parte]; torre",
-      "nota": "CSCO510 p.196-201/PDF213-218, 36:12. ዕበየ: a maior [parte]; ዕበይ é grandeza (35:2), e aqui é a porção maior da herança; [parte] vai entre colchetes. ማኅፈድ: torre, como 10:19. ዐዘቅተ ፡ መሐላ: Poço do Juramento, como 16:11. O CSCO511 p.239/PDF276 não aceita a identificação de um fragmento de Qumran (1Q18 3) com este versículo.",
+      "nota": "CSCO510 p.196-201/PDF213-218, 36:12. ዕበየ: a maior [parte]; ዕበይ é grandeza (35:2), e aqui é a porção maior da herança; [parte] vai entre colchetes. ማኅፈድ: torre, como 10:19. ወማኅፈደ ፡ ኵሎ ፡ ዘአውዳ: o texto base não tem ወ antes de ኵሎ, e o e do português vai entre colchetes; vários manuscritos antepõem ወ (CSCO510 p.199/PDF216, aparato). ዐዘቅተ ፡ መሐላ: Poço do Juramento, como 16:11. O CSCO511 p.239/PDF276 não aceita a identificação de um fragmento de Qumran (1Q18 3) com este versículo.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.196-201/PDF213-218; Ran HaCohen F35, retificações em trabalho"
     },
@@ -172,7 +172,7 @@
     {
       "unidade": "36:14",
       "geez": "ወይቤ ፡ ዔሳው ፡ ሤጥኩ ፡ ሎቱ ፡ ለያዕቆብ ፡ ወወሀብኩ ፡ ልህቃንየ ፡ ለያዕቆብ ፡ ይትወሀብ ፡ ሎቱ ፡ ወአልብየ ፡ ዘእብል ፡ በእንቲአሃ ፡ ምንተኒ ፡ ቃለ ፡ እስመ ፡ ኀቤሁ ፡ ሀለወት ።",
-      "portugues": "E Esaw disse: Vendi a Yaaqob e dei a minha ancianidade a Yaaqob; seja-lhe dada, e não tenho nada a dizer a respeito dela, palavra alguma, pois está com ele.",
+      "portugues": "E Esaw disse: Vendi a ele, a Yaaqob, e dei a minha ancianidade a Yaaqob; seja-lhe dada, e não tenho nada a dizer a respeito dela, palavra alguma, pois está com ele.",
       "nota_id": "J36-N14",
       "nota_titulo": "Ancianidade",
       "nota": "CSCO510 p.196-201/PDF213-218, 36:14. ልህቃንየ: a minha ancianidade, como 24:3, a primazia do primogênito que Esaw vendeu (24:6). ሀለወት: está, feminino, retomando ልህቃን.",
@@ -232,10 +232,10 @@
     {
       "unidade": "36:20",
       "geez": "ወያዕቆብ ፡ ኀደረ ፡ ውስተ ፡ ደብረ ፡ ኬብሮን ፡ ውስተ ፡ ማኅፈድ ፡ ዘምድረ ፡ ፍልሰተ ፡ አቡሁ ፡ አብርሃም ። ወአምለኮ ፡ ለእግዚአብሔር ፡ በኵሉ ፡ ልቡ ፡ ወበከመ ፡ ትእዛዛት ፡ ዘያስተርኢ ፡ በከመ ፡ ፈለጠ ፡ ዘመዋዕለ ፡ ልደቱ ።",
-      "portugues": "E Yaaqob habitou no monte de Kebron, na torre da terra da peregrinação do seu pai Abreham; e adorou Egziabher com todo o seu coração e conforme os mandamentos que [lhe] aparecem[?], conforme ele dividiu os dias da sua geração[?].",
+      "portugues": "E Yaaqob habitou no monte de Kebron, na torre da terra da peregrinação do seu pai Abreham; e adorou Egziabher com todo o seu coração e conforme os mandamentos que aparecem[?], conforme ele dividiu[?] os dias da sua geração.",
       "nota_id": "J36-N20",
       "nota_titulo": "Monte de Kebron; mandamentos que aparecem; divisão",
-      "nota": "CSCO510 p.196-201/PDF213-218, 36:20. ደብረ ፡ ኬብሮን: monte de Kebron; muitos manuscritos leem ምድረ, terra (CSCO511 p.240/PDF277). ፍልሰት: peregrinação (Leslau fəlsat p.160/PDF212: departure, wandering, migration). ትእዛዛት ፡ ዘያስተርኢ: os mandamentos que aparecem[?]; o verbo está no singular; o latim tem praecepta uisibilia, e o CSCO511 p.240-241/PDF277-278 lê the visible commands, ligando-os às tábuas que o anjo mostrou a Yaaqob (32:21-26); outros entendem revelados ou apropriados. በከመ ፡ ፈለጠ ፡ ዘመዋዕለ ፡ ልደቱ: conforme ele dividiu os dias da sua geração[?]; ፈለጠ é separar, dividir (Leslau falaṭa p.161/PDF213); o sujeito não está dito. O CSCO511 emenda para ፍልጠት, divisão, com o latim (a divisão dos tempos da sua geração); o texto de trabalho fica sem a emenda, com [?].",
+      "nota": "CSCO510 p.196-201/PDF213-218, 36:20. ደብረ ፡ ኬብሮን: monte de Kebron; muitos manuscritos leem ምድረ, terra (CSCO511 p.240/PDF277). ፍልሰት: peregrinação (Leslau fəlsat p.160/PDF212: departure, wandering, migration). ትእዛዛት ፡ ዘያስተርኢ: os mandamentos que aparecem[?]; o verbo está no singular, e nenhum manuscrito o põe no plural (ያስተሬኢ 9; CSCO510 p.200-201/PDF217-218, aparato); o Leslau registra ዘያስተርኢ como locução, zayāstarʾi, visible (raʾya p.459/PDF511), o que explicaria o singular; no livro, o mesmo ዘያስተርኢ é o que convinha em 3:15, não cabe em 2:29 e o que aparece em 2:21 e 33:20; o português não acrescenta [lhe], que escolheria a leitura revelados a ele; o latim tem praecepta uisibilia, e o CSCO511 p.240-241/PDF277-278 lê the visible commands, ligando-os às tábuas que o anjo mostrou a Yaaqob (32:21-26); outros entendem revelados ou apropriados. በከመ ፡ ፈለጠ ፡ ዘመዋዕለ ፡ ልደቱ: conforme ele dividiu[?] os dias da sua geração; ፈለጠ é separar, dividir, e também determinar, fixar (Leslau falaṭa p.161/PDF213: separate, divide, set apart, determine, settle); o sujeito não está dito. A dúvida está no verbo: 20 25 35 omitem በከመ ፡ ፈለጠ, 21 38 leem ዘከመ, e 39 42 47 48 58 omitem ፈለጠ (CSCO510 p.201/PDF218, aparato). ልደት: geração (Leslau walada p.613/PDF665: lədat, birth, nativity, generation). O CSCO511 emenda para ፍልጠት, divisão, com o latim (a divisão dos tempos da sua geração); o texto de trabalho fica sem a emenda, com [?]. O ዘ antes de መዋዕለ não tem par no português: o aparato dá በ em 20 25 35 e omite a palavra em 42 44 47 48 58 (CSCO510 p.201/PDF218), e o texto base fica com ዘ; a marca [?] cobre também esta construção.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.196-201/PDF213-218; Ran HaCohen F35, retificações em trabalho"
     },
@@ -262,7 +262,7 @@
     {
       "unidade": "36:23",
       "geez": "እስመ ፡ ያፈቅራ ፡ ፈድፋደ ፡ ጥቀ ፡ እምአመ ፡ ሞተት ፡ ራሔል ፡ እኅታ ፡ እስመ ፡ ፍጽምት ፡ ወራትዕት ፡ ይእቲ ፡ በኵሉ ፡ ፍናዊሃ ፡ ወታከብሮ ፡ ለያዕቆብ ። ወበኵሉ ፡ መዋዕል ፡ ዘሐይወት ፡ ምስሌሁ ፡ ኢሰምዐ ፡ እምአፉሃ ፡ ቃለ ፡ ድሩከ ፡ እስመ ፡ የዋሂት ፡ ወሰላመ ፡ ወርትዐ ፡ ወክብረ ፡ ባቲ ፡",
-      "portugues": "Pois a amava muitíssimo, muito, desde que morreu Rahel, irmã dela, pois ela [era] perfeita e reta em todos os seus caminhos, e honrava Yaaqob. E em todos os dias em que viveu com ele, não ouviu da sua boca palavra dura, pois [era] mansa, e paz, retidão e honra [havia] nela.",
+      "portugues": "Pois a amava muitíssimo, muito, desde que morreu Rahel, irmã dela, pois ela [era] perfeita e reta em todos os seus caminhos, e honrava Yaaqob. E em todos os dias em que viveu com ele, não ouviu da sua boca palavra dura, pois [era] mansa, e paz, e retidão, e honra [havia] nela.",
       "nota_id": "J36-N23",
       "nota_titulo": "Perfeita e reta; mansa",
       "nota": "CSCO510 p.196-201/PDF213-218, 36:23. ፍጽምት ፡ ወራትዕት: perfeita e reta, femininos de ፍጹም e ርቱዕ (19:13). ድሩክ: dura, como 19:13. የዋሂት: mansa (Leslau yawwāhi p.628/PDF680: gentle, meek). ሰላመ ፡ ወርትዐ ፡ ወክብረ: paz, retidão e honra; um manuscrito e o latim leem ela era pacífica (CSCO511 p.241-242/PDF278-279).",

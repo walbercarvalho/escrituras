@@ -767,3 +767,16 @@ Conferência de F10 no lote V-VII: títulos divinos de II,VI,VII passaram a Mele
 - Apoio inglês lido depois da releitura aramaica, apenas nos segmentos do lote, sem copiar notas ou adotar seus sentidos automaticamente.
 - Markdown, análises, consultas, conferências, pendências, HTML de estudo e leitor atualizados; estante regenerada; tabela de nomes conferida, sem forma nova a alterar. Verificação: 350 registros, 207 notas, 126 marcadores em 100 registros, zero falhas estruturais. Os dados das colunas fora do lote permaneceram iguais ao início.
 - Documentação atualizada; L093. [Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-V-VI-VII/RELATORIO.md). Próximo: X-XIV, sem nova parada de avanço pela F54. Revisão integral e aprovação filológica ainda pendentes; HTML sem inspeção visual nesta revisão.
+
+## 09/12/2026: revisão F49 de Jubileus, lote 36-40
+
+- Fonte: CSCO510, p.196-216 (PDF213-233), com o aparato; CSCO511 e Leslau nas páginas citadas no relatório.
+- Método: F50 e F52. Cinco leitores Sonnet fizeram a frente A, um por capítulo, e um leitor Opus a frente C. A sessão principal julgou cada proposta contra o ge’ez.
+- 62 trocas (30 no português, 24 nas notas, 8 em títulos), 25 de 104 versículos com o texto mudado; 3 recusas: dois numerais compostos (39:2, 40:12), que ficam para Walber, e o ለ genitivo de 40:9.
+- Marcas [?]: de 11 para 10 no lote (37:18 fechou: ao amanhecer, como 32:6); no livro, de 197 para 196.
+- Termos que ainda escapavam: ሠረወ com ሤ em 36:9; ተምዐ irritar-se em 37:1; ኀደገ deixar em 37:2 e 38:8; መበለ governar em 40:7-8 (o glossário de tradução dizia governar e foi corrigido); ውስተ sobre ou pelos em 38:4, 40:3, 40:6 e 40:8.
+- `contar_e.py` depois da aplicação: 11 avisos, todos falso alarme. Seis títulos de nota e uma nota repetiam a palavra trocada; acertados pela sessão (L092).
+- Glossário e REVISAO-PENDENTE acertados por gloss_36_40.py e rp_36_40.py. Livro e leitor gerados de novo; verificar.py: 1308 registros, 0 falhas.
+- Relatório: [lote 36-40](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-36-40/RELATORIO.md). Sem lição nova.
+- Próximo: lotes 41-45 e 46-50, cada um numa sessão nova.
+

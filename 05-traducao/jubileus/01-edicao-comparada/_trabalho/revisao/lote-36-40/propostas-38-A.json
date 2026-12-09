@@ -1,0 +1,57 @@
+[
+ {
+  "unidade": "38:4",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "dividindo-se pelos quatro lados",
+  "novo": "dividindo-se nos quatro lados",
+  "motivo": "ውስተ é em (glossário 6-15: ውስተ: em, onde por foi trocado); o português tem pelos, que não é a preposição do ge’ez.",
+  "evidencia": "ውስተ ፡ መርብዕተ ፡ ማኅፈድ; CSCO510 p.207/PDF224 linha 7 (impresso, página aberta em imagem); Leslau wəsta p.620/PDF672 (da revisão 6-15, não aberto nesta tarefa)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "38:8",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "e deixaram o pai deles morto",
+  "novo": "e abandonaram o pai deles morto",
+  "motivo": "ኀደገ com pessoa por objeto é abandonar (revisão da coerência e lotes 26-30/31-35; cf. 29:18, ኀደገ ፡ ይስሐቅሃ ፡ አባሁ, abandonou Yeshaq, seu pai). Aqui os filhos de Esaw fogem e largam o pai morto.",
+  "evidencia": "ወኀደጉ ፡ አባሆሙ ፡ ቅቱለ, 3ª pessoa plural do perfeito; CSCO510 p.208/PDF225 linhas 4-5 (impresso, aberto em imagem); GLOSSARIO.md, seção da coerência dos termos (Leslau p.258/PDF310, citado de lá, não reaberto)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "38:11",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "ou se os matariam",
+  "novo": "e se os matariam",
+  "motivo": "ወለእመ tem o seu ወ: e se (F51; glossário 26-35: እመ ... ወእመ, se ... e se, antes ou se). Mesmo padrão já fixado em 37:22 (ወለእመ, E se).",
+  "evidencia": "ወለእመ ፡ ይቀትልዎሙ; CSCO510 p.208/PDF225 linha 12 (impresso, aberto em imagem); o aparato de 38:11 lema ለእመ, sem variante sobre o ወ no texto",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "38:11",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "O latim omite ou se os matariam",
+  "novo": "O latim omite e se os matariam",
+  "motivo": "Acompanha a troca de ou por e no português.",
+  "evidencia": "ver a proposta anterior de 38:11",
+  "confianca": "média"
+ },
+ {
+  "unidade": "38:14",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "o colchete supre o verbo que ላዕሌሆሙ pressupõe.",
+  "novo": "o colchete supre o verbo que ላዕሌሆሙ pressupõe, se ዘ é lido como relativo. Lido como genitivo, a frase não pede verbo: o jugo de servidão dos doze filhos de Yaaqob, sobre eles. O ge’ez não decide entre as duas leituras.",
+  "motivo": "A análise diz que ዘ liga o jugo aos doze filhos; ዘ é relativo e também marca de genitivo, e a leitura sem verbo suprido é possível. Ambiguidade do original fica registrada em nota, sem trocar o texto.",
+  "evidencia": "ዘዐሠርቱ ፡ ወክልኤቱ ፡ ውሉደ ፡ ያዕቆብ ፡ ላዕሌሆሙ; CSCO510 p.209/PDF226 linhas 1-2 (impresso, aberto em imagem); analise.md 38:14; gramática de ዘ de memória, não conferida em página nesta tarefa",
+  "confianca": "baixa"
+ }
+]

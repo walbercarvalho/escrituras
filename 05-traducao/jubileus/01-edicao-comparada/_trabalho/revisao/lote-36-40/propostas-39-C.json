@@ -1,0 +1,57 @@
+[
+ {
+  "unidade": "39:2",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "እለ: o pronome relativo plural, sem sentido no contexto; Charles pensou num demonstrativo feminino plural, concordando com ትዝምድ, e o CSCO511 p.256/PDF293 não vê outra solução; o português dá estas, com [?];",
+  "novo": "እለ: o pronome relativo plural, sem sentido no contexto (Leslau ʾəlla p.17/PDF69: relative pronoun, plural); Charles pensou num demonstrativo feminino plural, concordando com ትዝምድ, e o CSCO511 p.256/PDF293 não vê outra solução; o Leslau dá esse demonstrativo como እላ, ʾəllā, e o masculino como እሉ, ʾəllu, these (p.17/PDF69); só o ms. 38 tem እሉ, a leitura de Dillmann e de Charles, 21 tem ለ e 63 omite (CSCO510 p.210/PDF227, aparato); 38:24, logo antes, usa os dois, Estes [são] os reis que reinaram (እሉ ... እለ); o português dá estas, com [?], porque o texto-base tem o relativo;",
+  "motivo": "A dúvida continua: o texto-base tem o relativo, e estas segue a conjectura. A nota ganha o verbete do demonstrativo, a variante do ms. 38 e o contraste de 38:24.",
+  "evidencia": "እለ ፡ ትዝምደ; CSCO510 p.210/PDF227 linha 5 (ampliada a 6x) e aparato ampliado (እለ]ለ 21; እሉ 38; om. 63), linha 3 (38:24 እሉ ፡ ነገሥት ፡ እለ ፡ ነግሡ); Leslau p.17/PDF69 col. b, ampliada (ʾəlla; ʾəllu, ʾəllā); CSCO511 p.256/PDF293",
+  "confianca": "média"
+ },
+ {
+  "unidade": "39:9",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "o CSCO511 p.257/PDF294 entende o causativo, fê-lo chegar a si, e cita o Testamento de José 8:3.",
+  "novo": "o CSCO511 p.257/PDF294 entende o causativo, fê-lo chegar a si, e cita o Testamento de José 8:3. A variante አጠየቀቶ (12 38 44 63; com ዘእንበለ ፡ ኃፍረት em 35 58) não ajuda: ʾaṭayyaqa é certificar, informar (Leslau ṭayyaqa p.600/PDF652); 21 tem ጣቀቶ, corrigido para ጣቀለቶ (CSCO510 p.211/PDF228, aparato). Cingiu fica com o sentido do verbete, e o [?] marca que abraçar ou prender vem só do contexto.",
+  "motivo": "A dúvida continua (o verbete dá cingir, apertar, prender; abraçar vem do contexto). A nota ganha o aparato e a busca da raiz da variante (L089).",
+  "evidencia": "ወዐጠቀቶ; CSCO510 p.211/PDF228 linha 8 (ampliada a 6x) e aparato ampliado (ዐጠቀቶ]አጠየቀቶ 12 38 44 63; ጣቀቶ 21t, ጣቀለቶ 21c; አጠየቀቶ ፡ ዘእንበለ ፡ ኃፍረት 35 58); Leslau ʿaṭaqa p.76/PDF128 col. b; ṭayyaqa p.600/PDF652 col. b; CSCO511 p.257/PDF294",
+  "confianca": "média"
+ },
+ {
+  "unidade": "39:18",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "portugues",
+  "antigo": "embora[?] lhe tivesse anunciado",
+  "novo": "pois[?] lhe tinha anunciado",
+  "motivo": "O Leslau dá a እስመ because, since, in that, that is, namely, indeed, in fact, sem sentido concessivo nem temporal, e o aparato não tem variante da palavra. Embora vinha do although do CSCO511, que supõe o hebraico ki por trás. Pela regra de não suavizar, o texto leva a palavra do ge'ez, com [?], e quando e embora ficam na nota. Se Walber preferir manter embora[?], basta recusar este par.",
+  "evidencia": "እስመ ፡ አይድዖ; CSCO510 p.213/PDF230 linha 4 (ampliada a 5x) e aparato ampliado (sem lema para እስመ); Leslau ʾəsma p.43/PDF95 col. b; CSCO511 p.262/PDF299",
+  "confianca": "média"
+ },
+ {
+  "unidade": "39:18",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "እስመ: embora[?]; a palavra é pois, porque; o CSCO511 p.262/PDF299 supõe por trás o hebraico ki, que pode ser quando e porque, e traduz although; Charles trocou a conjunção. As leituras pois, quando e embora ficam abertas.",
+  "novo": "እስመ: pois[?]; o Leslau dá because, since, in that, that is, namely, indeed, in fact, sem sentido concessivo nem temporal (ʾəsma p.43/PDF95), e o aparato não tem variante da palavra (CSCO510 p.213/PDF230); o CSCO511 p.262/PDF299 supõe por trás o hebraico ki, que pode ser quando e porque, e traduz although; Charles trocou a conjunção por እመ, talvez erro de impressão por ከመ, o cum do latim. O português segue a palavra do texto; as leituras quando e embora ficam abertas. O português anterior tinha embora[?].",
+  "motivo": "Nota acompanha o português.",
+  "evidencia": "CSCO510 p.213/PDF230; Leslau p.43/PDF95; CSCO511 p.262/PDF299",
+  "confianca": "média"
+ },
+ {
+  "unidade": "39:18",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota_titulo",
+  "antigo": "Embora",
+  "novo": "Pois",
+  "motivo": "O título repetia a palavra trocada; aplicar só junto com a troca do português.",
+  "evidencia": "jubileus-39-dados.json, nota_titulo",
+  "confianca": "média"
+ }
+]

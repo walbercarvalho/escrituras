@@ -1,0 +1,57 @@
+[
+ {
+  "unidade": "36:15",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ኢትግበር tem o prefixo ት-, comum à segunda pessoa do masculino singular e à terceira do feminino singular; a forma não decide. O aparato não tem variante de pessoa: só a omissão de ከመ ፡ ኢትግበር e ፁጋ por ፁገ, ambas no ms. 21. O CSCO511 lê lest you do, sem nota. Dúvida de gramática do próprio ge'ez; a nota já explica.",
+  "evidencia": "ከመ ፡ ኢትግበር ፡ በእንቲአሃ ፡ ፁገ; CSCO510 p.200/PDF217 linhas 3-4 (ampliada a 5x) e aparato ampliado (ከመ ፡ ኢትግበር] om. 21. ፁገ]ፁጋ 21); CSCO511 p.240/PDF277 linhas 4-7",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "36:20",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "portugues",
+  "antigo": "os mandamentos que [lhe] aparecem[?]",
+  "novo": "os mandamentos que aparecem[?]",
+  "motivo": "O suplemento [lhe] escolhe uma das leituras em disputa (revelados a ele); o ge'ez não tem pronome. A dúvida continua: o Leslau registra ዘያስተርኢ como locução, visível, o que explicaria o verbo no singular e concorda com o latim; mas o livro usa o mesmo ዘያስተርኢ para o que convém (3:15, 2:29) e para o que aparece (2:21, 33:20). Fica a marca; sai o [lhe].",
+  "evidencia": "ትእዛዛት ፡ ዘያስተርኢ; CSCO510 p.200/PDF217 linha 17 (ampliada a 5x) e aparato (ትእዛዛት]-ተ 12 17 38; ትእዛዙት 47. ያስተርኢ]ያስተሬኢ 9, na p.201/PDF218); Leslau raʾya p.458-459/PDF510-511 (ʾastarʾaya: become visible, be seen, seem; zayāstarʾi, visible); CSCO511 p.240/PDF277",
+  "confianca": "média"
+ },
+ {
+  "unidade": "36:20",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "ትእዛዛት ፡ ዘያስተርኢ: os mandamentos que aparecem[?]; o verbo está no singular;",
+  "novo": "ትእዛዛት ፡ ዘያስተርኢ: os mandamentos que aparecem[?]; o verbo está no singular, e nenhum manuscrito o põe no plural (ያስተሬኢ 9; CSCO510 p.200-201/PDF217-218, aparato); o Leslau registra ዘያስተርኢ como locução, zayāstarʾi, visible (raʾya p.459/PDF511), o que explicaria o singular; no livro, o mesmo ዘያስተርኢ é o que convinha em 3:15, não cabe em 2:29 e o que aparece em 2:21 e 33:20; o português não acrescenta [lhe], que escolheria a leitura revelados a ele;",
+  "motivo": "Nota acompanha o português e registra o verbete e o aparato.",
+  "evidencia": "CSCO510 p.200-201/PDF217-218; Leslau p.459/PDF511; 3:15, 2:21, 2:29, 33:20 nos dados",
+  "confianca": "média"
+ },
+ {
+  "unidade": "36:20",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "portugues",
+  "antigo": "conforme ele dividiu os dias da sua geração[?]",
+  "novo": "conforme ele dividiu[?] os dias da sua geração",
+  "motivo": "A dúvida está no verbo ፈለጠ (sujeito não dito; o CSCO511 emenda para o nome ፍልጠት, divisão), não em geração: ልደት é nascimento e também generation no Leslau. O aparato mostra o verbo instável: 20 25 35 omitem በከመ ፡ ፈለጠ, e 39 42 47 48 58 omitem ፈለጠ. A marca passa para dividiu.",
+  "evidencia": "በከመ ፡ ፈለጠ ፡ ዘመዋዕለ ፡ ልደቱ; CSCO510 p.200/PDF217 linha 17 e p.201/PDF218 linha 1, aparato p.201/PDF218 ampliado (በከመ ፡ (ዘከመ 21 38) ፈለጠ (om. 39 42 47 48 58)] om. 20 25 35); Leslau falaṭa p.161/PDF213; walada p.613/PDF665 (lədat: birth, nativity, generation); CSCO511 p.240-241/PDF277-278",
+  "confianca": "média"
+ },
+ {
+  "unidade": "36:20",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "በከመ ፡ ፈለጠ ፡ ዘመዋዕለ ፡ ልደቱ: conforme ele dividiu os dias da sua geração[?]; ፈለጠ é separar, dividir (Leslau falaṭa p.161/PDF213); o sujeito não está dito.",
+  "novo": "በከመ ፡ ፈለጠ ፡ ዘመዋዕለ ፡ ልደቱ: conforme ele dividiu[?] os dias da sua geração; ፈለጠ é separar, dividir, e também determinar, fixar (Leslau falaṭa p.161/PDF213: separate, divide, set apart, determine, settle); o sujeito não está dito. A dúvida está no verbo: 20 25 35 omitem በከመ ፡ ፈለጠ, 21 38 leem ዘከመ, e 39 42 47 48 58 omitem ፈለጠ (CSCO510 p.201/PDF218, aparato). ልደት: geração (Leslau walada p.613/PDF665: lədat, birth, nativity, generation).",
+  "motivo": "Nota acompanha o português e registra o aparato do verbo.",
+  "evidencia": "CSCO510 p.201/PDF218; Leslau p.161/PDF213, p.613/PDF665",
+  "confianca": "média"
+ }
+]

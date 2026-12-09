@@ -1,0 +1,106 @@
+{
+  "36-A": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "37-A": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "38-A": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "39-A": [
+    0,
+    2,
+    3,
+    4,
+    5
+  ],
+  "40-A": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "36-C": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "37-C": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "38-C": [
+    0
+  ],
+  "39-C": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "40-C": [
+    0
+  ],
+  "ajustes": [
+    {
+      "cap": "39-A",
+      "indice": 4,
+      "novo": "as que [vinham] dentre as palavras de Abreham"
+    },
+    {
+      "cap": "40-A",
+      "indice": 4,
+      "novo": "que ficou para አመበለ em 40:7 até a revisão F49, que o trocou por fê-lo dominar (መበለ: dominar, como 10:6 e 19:28)"
+    }
+  ],
+  "recusadas": [
+    {
+      "chave": "39-A",
+      "indice": 1,
+      "motivo": "numeral composto: dez e sete fica dezessete, como doze (ዐሠርቱ ፡ ወክልኤቱ) em 30:2 e 38, mantido na revisão; a convenção dos numerais (3:17 e 5:31 têm dez e sete) vai a Walber"
+    },
+    {
+      "chave": "40-A",
+      "indice": 8,
+      "motivo": "o ለ de ወለእለ marca o genitivo regido por በቅድመ (diante de ... e dos que), como በቅድሜሁ ፡ ለፈርዖን no mesmo versículo; para os que mudaria a construção"
+    },
+    {
+      "chave": "40-A",
+      "indice": 9,
+      "motivo": "numeral composto, como 39:2 #1; dezoito centenas fica até Walber decidir a convenção"
+    }
+  ]
+}

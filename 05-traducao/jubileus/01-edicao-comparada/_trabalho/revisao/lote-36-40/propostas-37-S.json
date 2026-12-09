@@ -1,0 +1,57 @@
+[
+  {
+    "unidade": "37:1",
+    "frente": "S",
+    "tipo": "nota",
+    "campo": "nota_titulo",
+    "antigo": "irritar-se",
+    "novo": "irar-se",
+    "motivo": "O português passou a iraram-se (ተምዐ, glossário).",
+    "evidencia": "aplicadas.json do lote 36-40",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "37:2",
+    "frente": "S",
+    "tipo": "nota",
+    "campo": "nota_titulo",
+    "antigo": "deixar",
+    "novo": "abandonar",
+    "motivo": "O português passou a abandonou (ኀደገ com pessoa por objeto).",
+    "evidencia": "aplicadas.json do lote 36-40",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "37:6",
+    "frente": "S",
+    "tipo": "nota",
+    "campo": "nota_titulo",
+    "antigo": "arrancar",
+    "novo": "extirpar",
+    "motivo": "O português e a nota têm extirpemo-lo (ሠረወ).",
+    "evidencia": "aplicadas.json do lote 36-40",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "37:14",
+    "frente": "S",
+    "tipo": "nota",
+    "campo": "nota_titulo",
+    "antigo": "ele, por sua vez",
+    "novo": "ele, porém",
+    "motivo": "O português passou a e ele, porém (-ሰ, F51).",
+    "evidencia": "aplicadas.json do lote 36-40",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "37:18",
+    "frente": "S",
+    "tipo": "nota",
+    "campo": "nota",
+    "antigo": "O siríaco omite de e a cada até adversário.",
+    "novo": "O siríaco omite de e ao amanhecer até adversário.",
+    "motivo": "O português passou a ao amanhecer.",
+    "evidencia": "aplicadas.json do lote 36-40",
+    "confianca": "alta"
+  }
+]

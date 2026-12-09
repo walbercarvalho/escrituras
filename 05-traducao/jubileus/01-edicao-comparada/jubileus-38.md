@@ -35,7 +35,7 @@ E tornou a enviar flecha, e atingiu Aduran, o Aramawi, no seu peito esquerdo, e 
 
 ወእምዝ ፡ ወፅኡ ፡ ውሉደ ፡ ያዕቆብ ፡ እሙንቱ ፡ ወአግብርቲሆሙ ፡ ተናፊቆሙ ፡ ውስተ ፡ መርብዕተ ፡ ማኅፈድ ።
 
-E então saíram os filhos de Yaaqob, eles e os seus servos, dividindo-se pelos quatro lados da torre.
+E então saíram os filhos de Yaaqob, eles e os seus servos, dividindo-se nos quatro lados da torre.
 
 [Nota J38-N04](#j38-n04)
 
@@ -67,7 +67,7 @@ E saíram Robel, e Yesakor, e Zablon pelo lado norte da torre, e cinquenta com e
 
 ወወፅኡ ፡ ስምዖን ፡ ወብንያም ፡ ወኤኖክ ፡ ወልደ ፡ ሮቤል ፡ እንተ ፡ ገጸ ፡ ዐረቢሁ ፡ ለማኅፈድ ፡ ወኀምሳ ፡ ምስሌሆሙ ፡ ወቀተሉ ፡ እምነ ፡ ኤዶም ፡ ወእምነ ፡ ኮሬዎን ፡ አርባዕተ ፡ ምእተ ፡ ዕደ ፡ ጽኑዓነ ፡ መስተቃትላነ ፡ ወስድስቱ ፡ ምእት ፡ ጐዩ ። ወአርባዕቲሆሙ ፡ ደቂቀ ፡ ዔሳው ፡ ጐዩ ፡ ምስሌሆሙ ፡ ወኀደጉ ፡ አባሆሙ ፡ ቅቱለ ፡ በከመ ፡ ወድቀ ፡ ውስተ ፡ ወግር ፡ ዘይእቲ ፡ ውስተ ፡ አዱራም ።
 
-E saíram Semon, e Benyam, e Enok, filho de Robel, pelo lado ocidente da torre, e cinquenta com eles, e mataram de Edom e de Korewon quatrocentos homens fortes combatentes, e seiscentos fugiram. E os quatro filhos de Esaw fugiram com eles, e deixaram o pai deles morto, como caiu, no outeiro que está em Aduram.
+E saíram Semon, e Benyam, e Enok, filho de Robel, pelo lado ocidente da torre, e cinquenta com eles, e mataram de Edom e de Korewon quatrocentos homens fortes combatentes, e seiscentos fugiram. E os quatro filhos de Esaw fugiram com eles, e abandonaram o pai deles morto, como caiu, no outeiro que está em Aduram.
 
 [Nota J38-N08](#j38-n08)
 
@@ -91,7 +91,7 @@ E os filhos de Yaaqob afligiram os filhos de Esaw no monte Siir, e abaixaram o p
 
 ወለአኩ ፡ ኀበ ፡ አቡሆሙ ፡ እመ ፡ ይገብሩ ፡ ሰላመ ፡ ምስሌሆሙ ፡ ወለእመ ፡ ይቀትልዎሙ ።
 
-E mandaram [dizer] ao pai deles se fariam paz com eles ou se os matariam.
+E mandaram [dizer] ao pai deles se fariam paz com eles e se os matariam.
 
 [Nota J38-N11](#j38-n11)
 
@@ -205,7 +205,7 @@ Estes [são] os reis que reinaram na terra de Edom.
 
 ### J38-N01: Puxa o arco; teu irmão; junto de ti; semelhança
 
-CSCO510 p.206-210/PDF223-227, 38:1. ምስክ: puxa, imperativo de መሰከ (Leslau masaka I p.364/PDF416: drag, draw, bend (a bow), render taut by pulling); o primeiro português pôs estende[?]. ቀሥት: arco (qast p.447/PDF499, com a grafia em ሥ como variante). ሐጽ: flecha (ḥaṣṣ p.247/PDF299). ንድፍ: fere, imperativo de ነደፈ (nadafa p.386/PDF438: shoot with bow and arrow, strike, pierce). ፀራዌ: o adversário, acusativo de ፀራዊ (ḍarāwi p.152/PDF204: hostile, enemy). እኅዋከ: o teu irmão, singular; o Leslau explica a base ʾəḫʷa- do acusativo com sufixo (ʾəḫəw p.13/PDF65). ወኀቤከ ፡ ውእቱ: literal e junto de ti ele [está]; fica com [?], porque o CSCO511 p.250/PDF287 registra duas leituras, proximidade (since he is near to you) e pertença (ele te pertence, Dillmann), e lembra que Littmann achou o fim do versículo corrompido. መምስልከ: o Leslau dá o substantivo (mamsəl p.366/PDF418: that which is similar, likeness); literal e a tua semelhança ele [é]; o português diz semelhante a ti. በኀቤነ: junto de nós; o CSCO511 entende a nosso ver e rejeita a emenda de Charles pelo latim. O siríaco tem outra ordem e não traz haja para ti força. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.206-210/PDF223-227, 38:1. ምስክ: puxa, imperativo de መሰከ (Leslau masaka I p.364/PDF416: drag, draw, bend (a bow), render taut by pulling); o primeiro português pôs estende[?]. ቀሥት: arco (qast p.447/PDF499, com a grafia em ሥ como variante). ሐጽ: flecha (ḥaṣṣ p.247/PDF299). ንድፍ: fere, imperativo de ነደፈ (nadafa p.386/PDF438: shoot with bow and arrow, strike, pierce). ፀራዌ: o adversário, acusativo de ፀራዊ (ḍarāwi p.152/PDF204: hostile, enemy). እኅዋከ: o teu irmão, singular; o Leslau explica a base ʾəḫʷa- do acusativo com sufixo (ʾəḫəw p.13/PDF65). ወኀቤከ ፡ ውእቱ: literal e junto de ti ele [está]; fica com [?], porque o CSCO511 p.250/PDF287 registra duas leituras, proximidade (since he is near to you) e pertença (ele te pertence, Dillmann), e lembra que Littmann achou o fim do versículo corrompido. Há uma terceira leitura, como tu (Berger, wie du; Charles, such as thou), pelo paralelo com ወመምስልከ na oração seguinte; o Leslau dá a ኀበ também in reference to, in comparison with (ḫaba p.255/PDF307). O aparato só registra በ antes de ኀቤከ em 44 (CSCO510 p.207/PDF224). As três leituras ficam abertas. መምስልከ: o Leslau dá o substantivo (mamsəl p.366/PDF418: that which is similar, likeness); literal e a tua semelhança ele [é]; o português diz semelhante a ti. በኀቤነ: junto de nós; o CSCO511 entende a nosso ver e rejeita a emenda de Charles pelo latim. O siríaco tem outra ordem e não traz haja para ti força. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j38-n02"></a>
 
@@ -265,7 +265,7 @@ CSCO510 p.206-210/PDF223-227, 38:10. ሲኢር e ይኩኑ: formas do impresso; 
 
 ### J38-N11: Paz
 
-CSCO510 p.206-210/PDF223-227, 38:11. ሰላመ: paz, acusativo, forma do impresso; a transcrição recebida tinha ሰላም. O latim omite ou se os matariam e o começo de 38:12 (CSCO511 p.254/PDF291). Transcrição corrigida contra o impresso: recebido ሰላም, impresso ሰላመ; CSCO510 p.208/PDF225, linha 12, ampliação a 7x; sem lema próprio (o ms. 21 acrescenta ሰላመ na mesma forma). Última letra መ, de primeira ordem, igual à de ሰላመ em 38:12 (linhas 14 e 15): acusativo.
+CSCO510 p.206-210/PDF223-227, 38:11. ሰላመ: paz, acusativo, forma do impresso; a transcrição recebida tinha ሰላም. O latim omite e se os matariam e o começo de 38:12 (CSCO511 p.254/PDF291). Transcrição corrigida contra o impresso: recebido ሰላም, impresso ሰላመ; CSCO510 p.208/PDF225, linha 12, ampliação a 7x; sem lema próprio (o ms. 21 acrescenta ሰላመ na mesma forma). Última letra መ, de primeira ordem, igual à de ሰላመ em 38:12 (linhas 14 e 15): acusativo.
 
 <a id="j38-n12"></a>
 
@@ -283,7 +283,7 @@ CSCO510 p.206-210/PDF223-227, 38:13. ይጼብሑ: a mesma raiz de 38:12, com �
 
 ### J38-N14: Deixar o jugo; os doze filhos
 
-CSCO510 p.206-210/PDF223-227, 38:14. ውሉደ: construto, forma do impresso; a transcrição recebida tinha ውሉዱ. ኢነተጉ: não deixaram (Leslau nataga p.407/PDF459: cease, desist from, become less, decrease); em 23:9 a mesma raiz ficou diminuir; aqui, com እም, o sentido é desistir de, deixar, e a variação fica registrada no glossário; o primeiro português pôs se livraram[?]. ዘዐሠርቱ ፡ ወክልኤቱ ፡ ውሉደ ፡ ያዕቆብ: que os doze filhos de Yaaqob [puseram]; o colchete supre o verbo que ላዕሌሆሙ pressupõe. O CSCO511 p.254-255/PDF291-292 segue o latim (que os filhos de Yaaqob puseram) e o ms. 44, e julga que doze nasceu de um verbo mal lido como dez, a que um copista juntou e dois; o português segue o texto editado, com esta nota. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ውሉዱ, impresso ውሉደ; CSCO510 p.208/PDF225, linha 17, ampliação a 14x; lema do aparato ውሉደ² (ደቂቀ 12; -ዱ 21). Última letra ደ, sem o gancho do ዱ de ውሉዱ em 38:12 (linha 13): construto, os filhos de Edom. Transcrição corrigida contra o impresso: recebido ዕለት ።, impresso ዕለት ፡; CSCO510 p.209/PDF226, linha 2, ampliação a 7x. Pontuação: divisor de palavra no fim do versículo, como no impresso.
+CSCO510 p.206-210/PDF223-227, 38:14. ውሉደ: construto, forma do impresso; a transcrição recebida tinha ውሉዱ. ኢነተጉ: não deixaram (Leslau nataga p.407/PDF459: cease, desist from, become less, decrease); em 23:9 a mesma raiz ficou diminuir; aqui, com እም, o sentido é desistir de, deixar, e a variação fica registrada no glossário; o primeiro português pôs se livraram[?]. ዘዐሠርቱ ፡ ወክልኤቱ ፡ ውሉደ ፡ ያዕቆብ: que os doze filhos de Yaaqob [puseram]; o colchete supre o verbo que ላዕሌሆሙ pressupõe, se ዘ é lido como relativo. Lido como genitivo, a frase não pede verbo: o jugo de servidão dos doze filhos de Yaaqob, sobre eles. O ge’ez não decide entre as duas leituras. O CSCO511 p.254-255/PDF291-292 segue o latim (que os filhos de Yaaqob puseram) e o ms. 44, e julga que doze nasceu de um verbo mal lido como dez, a que um copista juntou e dois; o português segue o texto editado, com esta nota. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ውሉዱ, impresso ውሉደ; CSCO510 p.208/PDF225, linha 17, ampliação a 14x; lema do aparato ውሉደ² (ደቂቀ 12; -ዱ 21). Última letra ደ, sem o gancho do ዱ de ውሉዱ em 38:12 (linha 13): construto, os filhos de Edom. Transcrição corrigida contra o impresso: recebido ዕለት ።, impresso ዕለት ፡; CSCO510 p.209/PDF226, linha 2, ampliação a 7x. Pontuação: divisor de palavra no fim do versículo, como no impresso.
 
 <a id="j38-n15"></a>
 

@@ -1,0 +1,68 @@
+[
+  {
+    "unidade": "39:2",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "E Yosef, filho",
+    "novo": "E Yosef, porém, filho",
+    "motivo": "O ge’ez tem ወዮሴፍሰ: o -ሰ é \"porém\" (F51) e não está no português. Mesmo padrão de 39:17 (ወለሐባዚሰ, \"o padeiro, porém\").",
+    "evidencia": "ወዮሴፍሰ ፡ ወልደ ፡ ዐሠርቱ; CSCO510 p.210/PDF227 linha 5 (aberta em imagem); o aparato do mesmo versículo traz \"-ሰ] om. 9 12 17 38 63\", isto é, -ሰ é lema do texto; glossário, seção 26-35: -ሰ porém",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "39:2",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "dezessete anos",
+    "novo": "dez e sete anos",
+    "motivo": "O ge’ez tem ወሰብዐቱ, \"e sete\" (F51: todo ወ é e). O livro escreve a dezena e a unidade separadas com e: \"dez e sete\" em 3:17 e 5:31, \"dez e quatro\" em 11:18, \"dez e nove jubileus\" em 10:16.",
+    "evidencia": "ወልደ ፡ ዐሠርቱ ፡ ወሰብዐቱ ፡ ዓመት; CSCO510 p.210/PDF227 linhas 5-6 (aberta em imagem); português de 3:17, 5:31, 10:16, 11:18",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "39:5",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "E Yosef [era] bom",
+    "novo": "E Yosef, porém, [era] bom",
+    "motivo": "O ge’ez tem ወዮሴፍሰ: o -ሰ é \"porém\" (F51) e não está no português.",
+    "evidencia": "ወዮሴፍሰ ፡ ሠናይ ፡ ራእዩ; CSCO510 p.210/PDF227 linha 13 (aberta em imagem); aparato \"39:5 -ሰ] om. 12 17 44\": -ሰ é lema do texto",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "39:6",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "que há para ele julgamento de morte que foi ordenado nos céus",
+    "novo": "que há julgamento de morte que foi ordenado para ele nos céus",
+    "motivo": "O ሎቱ (\"para ele\") está dentro da oração relativa ዘተሠርዐ ፡ ሎቱ, \"que foi ordenado para ele\"; o português o põe depois de há (ከመቦ), onde o ge’ez não tem dativo (ቦ é só o existencial, como diz a análise). O inglês do CSCO511 também liga \"for him\" a ordained. O sentido quase não muda, mas o dativo fica no lugar errado.",
+    "evidencia": "ከመቦ ፡ ኵነኔ ፡ ሞት ፡ ዘተሠርዐ ፡ ሎቱ; CSCO510 p.211/PDF228 linha 3 (aberta em imagem); análise: \"ከመቦ, ከመ com ቦ, há\"; CSCO511 p.257/PDF294 (aberta em imagem): \"there is a death penalty which has been ordained for him in heaven\"",
+    "confianca": "média"
+  },
+  {
+    "unidade": "39:6",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "as que [vinham] das palavras de Abreham",
+    "novo": "as que [vinham] de dentro das palavras de Abreham",
+    "motivo": "ዘእምውስተ ፡ ቃላተ é እም + ውስተ: o ውስተ não aparece no português (L083, preposição composta). O livro verte a mesma preposição como \"dentre\" em 27:8 (እምውስተ ፡ አዋልደ). Sentido pouco alterado; ponto de fidelidade.",
+    "evidencia": "ዘእምውስተ ፡ ቃላተ ፡ አብርሃም; CSCO510 p.211/PDF228 linha 1 (aberta em imagem); Leslau wəsta p.620/PDF672 (aberta em imagem): ʾəm-wəsta \"out of, from, down from, from within\"",
+    "confianca": "baixa"
+  },
+  {
+    "unidade": "39:18",
+    "frente": "A",
+    "tipo": "termo",
+    "campo": "portugues",
+    "antigo": "o que Yosef lhe dissera",
+    "novo": "como Yosef lhe dissera",
+    "motivo": "ዘከመ está fixado como \"como, de que modo\" (glossário, 4:19); o livro o verte \"como\" em 30:12, 30:17, 31:24, 32:24-25, 35:2 e 40:12. Em 40:12 a mesma sequência ዘከመ ፡ ነገሮ ፡ ዮሴፍ... ዘከመ ፡ ነገሮ está \"como lhe dissera\". Aqui o português tem \"o que\", sem par no ge’ez.",
+    "evidencia": "ወኢተዘከረ ፡ ከመ ፡ ያይድዕ ፡ ለፈርዖን ፡ ዘከመ ፡ ነገሮ ፡ ዮሴፍ; CSCO510 p.213/PDF230 linha 5 (aberta em imagem); glossário, seção 1-5: ዘከመ, como, de que modo",
+    "confianca": "média"
+  }
+]

@@ -1,0 +1,24 @@
+[
+ {
+  "unidade": "40:4",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "o português segue a palavra do texto, debulhadores, com [?].",
+  "novo": "o português segue a palavra do texto, debulhadores, com [?]. A variante da maioria dos manuscritos, ምክያደ ou ምከያደ, é o lugar do pisar: o Leslau dá məkyād, tramping-ground, threshing floor, winepress (p.301/PDF353), e o CSCO511 p.264/PDF301 cita Dillmann, locus pedibus calcatus; ela daria eiras, não pessoas. ከያድ não é lema do Leslau nem, segundo o CSCO511, do Dillmann; ኪያደ 12, ከየደ 20 25 (CSCO510 p.214/PDF231, aparato). A raiz foi procurada com o የ dentro (kyd I, II e III); só kayādi, o que pisa, é nome de pessoa.",
+  "motivo": "A dúvida continua (forma sem verbete; o editor julga o texto errado). A nota ganha o sentido da variante majoritária e a busca da raiz (L089).",
+  "evidencia": "ከያደ; CSCO510 p.214/PDF231 linha 2 (ampliada a 6x) e aparato ampliado (ከያደ]ምክያደ 9 38; ምከያደ 21 35 39 42 47 48 58; ኪያደ 12; ከየደ 20 25); Leslau kyd I-III p.301/PDF353 col. a e b; CSCO511 p.263-264/PDF300-301",
+  "confianca": "média"
+ },
+ {
+  "unidade": "40:9",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ላዕለ ፡ ኵሎሙ ፡ ዘመዱ: o sufixo -ዱ pode ser de Yosef ou de Faron, e a família de Yosef ainda não está no Gebts; zamad é kin, family, kinsman, relative, race, tribe no Leslau, sem decidir o referente. O aparato não tem variante nessas palavras, e o CSCO511 lê for all his family, sem nota. Dúvida de referência do próprio ge'ez; a nota já explica.",
+  "evidencia": "ላዕለ ፡ ኵሎሙ ፡ ዘመዱ; CSCO510 p.215/PDF232 linha 6 e aparato ampliado (sem lema para ኵሎሙ ፡ ዘመዱ); Leslau zamad p.638/PDF690 col. a; CSCO511 p.266/PDF303",
+  "confianca": "alta"
+ }
+]

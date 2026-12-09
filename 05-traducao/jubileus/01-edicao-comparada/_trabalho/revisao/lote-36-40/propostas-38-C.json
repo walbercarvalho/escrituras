@@ -1,0 +1,13 @@
+[
+ {
+  "unidade": "38:1",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "e lembra que Littmann achou o fim do versículo corrompido.",
+  "novo": "e lembra que Littmann achou o fim do versículo corrompido. Há uma terceira leitura, como tu (Berger, wie du; Charles, such as thou), pelo paralelo com ወመምስልከ na oração seguinte; o Leslau dá a ኀበ também in reference to, in comparison with (ḫaba p.255/PDF307). O aparato só registra በ antes de ኀቤከ em 44 (CSCO510 p.207/PDF224). As três leituras ficam abertas.",
+  "motivo": "A dúvida é real (proximidade, pertença ou comparação); a nota ganha a terceira leitura, o verbete e o aparato.",
+  "evidencia": "ወኀቤከ ፡ ውእቱ ፡ ወመምስልከ ፡ ውእቱ; CSCO510 p.207/PDF224 linhas 1-2 (ampliadas a 5x) e aparato ampliado (ኀቤከ] pr. በ 44); Leslau ḫaba p.255/PDF307 col. a; CSCO511 p.250/PDF287",
+  "confianca": "média"
+ }
+]

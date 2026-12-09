@@ -685,12 +685,11 @@ Capítulo 5: sete marcas [?] em cinco versículos. Capítulo 6: dezesseis marcas
 
 | Unidade | Motivo | Nota |
 |---|---|---|
-| 37:18 | Juramento de justiça; a cada manhã | [J37-N18](05-traducao/jubileus/01-edicao-comparada/jubileus-37.md#j37-n18) |
 | 37:20 | Porco; couro; cerdas como lã; amaciar; cabra-montês; os seios | [J37-N20](05-traducao/jubileus/01-edicao-comparada/jubileus-37.md#j37-n20) |
 | 38:1 | Puxa o arco; teu irmão; junto de ti; semelhança | [J38-N01](05-traducao/jubileus/01-edicao-comparada/jubileus-38.md#j38-n01) |
 | 39:2 | Estas; linhagem; comprar; Fatifaran | [J39-N02](05-traducao/jubileus/01-edicao-comparada/jubileus-39.md#j39-n02) |
 | 39:9 | Cingir; forçar; fechadura | [J39-N09](05-traducao/jubileus/01-edicao-comparada/jubileus-39.md#j39-n09) |
-| 39:18 | Embora; esquecer | [J39-N18](05-traducao/jubileus/01-edicao-comparada/jubileus-39.md#j39-n18) |
+| 39:18 | Pois; esquecer | [J39-N18](05-traducao/jubileus/01-edicao-comparada/jubileus-39.md#j39-n18) |
 | 40:4 | Debulhadores; armazenar; para a cidade na cidade | [J40-N04](05-traducao/jubileus/01-edicao-comparada/jubileus-40.md#j40-n04) |
 | 40:9 | Concórdia; família; Saytan e mal | [J40-N09](05-traducao/jubileus/01-edicao-comparada/jubileus-40.md#j40-n09) |
 | 41:15 | Levanta-te; escárnio | [J41-N15](05-traducao/jubileus/01-edicao-comparada/jubileus-41.md#j41-n15) |
@@ -835,3 +834,23 @@ Retiradas, com a página aberta:
 Reformuladas, com a marca mantida: 26:15, 26:33, 28:27 (kabo; o árabe de Berger é kabā), 28:28, 29:14 (a variante é ኣመ, não ዐመ), 30:13 (desprezível [demais] para[?] Esrael, pela comparação de እም), 31:2, 32:3, 32:12 (de colher[?] a semente), 32:18, 34:8, 35:8 e 35:26. Sem mudança: 27:19, 28:14, 31:1 e 33:1 (início do mês, regra do glossário), 33:19 e 35:22.
 
 Achados da releitura sem troca, para revisão futura: 26:22 ወዐዛ no texto e መዐዛ no lema (F37, forma recebida mantida); 26:28 e 26:33 ይኩን jussivo traduzido por será; 27:6 ወእመኒ sem par para o -ኒ; 29:6 ከመ vertido pelo infinitivo; 30:5 o sufixo -ዎሙ; 30:25 o segundo እምእለ; 31:17-18 ሕዝብ singular com verbos plurais; 31:28 o -ሰ de ከመሰ; 32:18 አልህቀከ, talvez ሀ no impresso; 34:13 ከመ vertido por dois-pontos; 35:12 ዘባረከ de terceira pessoa com teres abençoado; 35:13 multiplicou o mal nas suas obras, com palavras sem colchetes.
+
+## Jubileus 36-40: revisão F49, 09/12/2026
+
+Releitura dos capítulos 36 a 40 contra o impresso CSCO510, com o aparato e o Leslau em imagem (F49, frentes A e C; método F50 e F52). Marcas: eram 11; ficam 10. Relatório: [lote 36-40](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-36-40/RELATORIO.md).
+
+Retirada, com a página aberta: 37:18, ao amanhecer (antes a cada manhã[?]): ʾənta ṣəbḥat, at dawn (Leslau p.545/PDF597), como 32:6; o aparato não tem variante da locução (CSCO510 p.205/PDF222).
+
+Reformuladas, com a marca mantida:
+
+- 36:20, os mandamentos que aparecem[?], sem o [lhe] (Leslau zayāstarʾi, visible, p.459/PDF511); a segunda marca passou de geração para dividiu[?], porque o verbo ፈለጠ falta em vários manuscritos (CSCO510 p.201/PDF218).
+- 37:20, a nota ganhou o aparato de ተፈልጣ; o português passou a da mãe delas[?], pelo sufixo feminino de እምእሞን.
+- 38:1, terceira leitura, como tu (ኀበ, in comparison with, Leslau p.255/PDF307).
+- 39:2, demonstrativo እላ ou እሉ (Leslau p.17/PDF69); só o ms. 38 tem እሉ.
+- 39:9, a variante አጠየቀቶ é ʾaṭayyaqa, certificar (Leslau p.600/PDF652), e não ajuda.
+- 39:18, pois[?] (antes embora[?]): o Leslau só dá a እስመ sentidos causais (p.43/PDF95); quando e embora ficam na nota.
+- 40:4, a variante majoritária ምክያደ é məkyād, eira (Leslau p.301/PDF353).
+
+Sem mudança: 36:15 (ት- de segunda pessoa masculina ou terceira feminina) e 40:9 (família de Yosef ou de Faron).
+
+Achados da releitura sem troca, para revisão futura: numeral composto com ወ (39:2 dezessete, 40:12 dezoito, 38:14 doze; 3:17 e 5:31 têm dez e sete); ክረምት anos em 40:11-12 e invernos em 13:12 e 22:7; 36:6 አነኒ sem também; 36:20 o ዘ de ዘመዋዕለ sem par; 37:3 ele e 38:1 nós sem par no ge’ez; 37:12 ይምርሖሙ, subjuntivo, vertido por gerúndio; 37:21 ወከመ ፡ ኢ depois de negação; 37:23 ይሠረዉ, ativo, traduzido sejam extirpados; 38:14 ዘ lido como relativo, com [puseram], ou como genitivo; 40:9 ግብድ no impresso (forma recebida mantida).

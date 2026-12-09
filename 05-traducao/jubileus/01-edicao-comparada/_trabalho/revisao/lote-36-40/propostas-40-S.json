@@ -1,0 +1,24 @@
+[
+  {
+    "unidade": "40:7",
+    "frente": "S",
+    "tipo": "nota",
+    "campo": "nota_titulo",
+    "antigo": "fazer governar",
+    "novo": "fazer dominar",
+    "motivo": "O português passou a fê-lo dominar (መበለ).",
+    "evidencia": "aplicadas.json do lote 36-40",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "40:8",
+    "frente": "S",
+    "tipo": "nota",
+    "campo": "nota_titulo",
+    "antigo": "Governar; amar",
+    "novo": "Dominar; amar",
+    "motivo": "O português passou a dominou (መበለ).",
+    "evidencia": "aplicadas.json do lote 36-40",
+    "confianca": "alta"
+  }
+]

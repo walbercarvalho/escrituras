@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወበሳድስ ፡ ዓመት ፡ ዘዝ ፡ ሱበዔ ፡ ጸውዐ ፡ ይስሐቅ ፡ ክልኤሆሙ ፡ ውሉዶ ፡ ዔሳውሃ ፡ ወያዕቆብሃ ፡ ወመጽኡ ፡ ኀቤሁ ፡ ወይቤሎሙ ፡ አነ ፡ ደቂቅየ ፡ አሐውር ፡ ውስተ ፡ ፍኖተ ፡ አበዊየ ፡ ውስተ ፡ ቤት ፡ ዘለዓለም ፡ ኀበ ፡ ሀለዉ ፡ ህየ ፡ አበዊየ ።
 
-E no sexto ano desta semana, Yeshaq chamou os seus dois filhos, Esaw e Yaaqob, e vieram a ele; e disse-lhes: Eu, meus filhos, vou pelo caminho dos meus pais, para a casa eterna, onde estão ali os meus pais.
+E no sexto ano desta semana, Yeshaq chamou os seus dois filhos, Esaw e Yaaqob, e vieram a ele; e disse-lhes: Eu, meus filhos, vou para o caminho dos meus pais, para a casa eterna, onde estão ali os meus pais.
 
 [Nota J36-N01](#j36-n01)
 
@@ -67,7 +67,7 @@ E agora eu vos faço jurar com grande juramento, pois não há juramento maior d
 
 ወእንዘ ፡ ያፈቅር ፡ አሐዱ ፡ አሐዱ ፡ እኅዋሁ ፡ በምሕረት ፡ ወበጽድቅ ፡ ወኢይፍቅድ ፡ ብእሲ ፡ እኩየ ፡ ለእኁሁ ፡ እምይእዜ ፡ ወእስከ ፡ ለዓለም ፡ ኵሎ ፡ መዋዕለ ፡ ሕይወትክሙ ፡ ከመ ፡ ትስርሑ ፡ በኵሉ ፡ ምግባሪክሙ ፡ ወኢትትሐጐሉ ።
 
-e amando cada um o seu irmão com misericórdia e com justiça, e não queira ninguém o mal para o seu irmão, de agora e para sempre, todos os dias da vossa vida, para que prospereis em todas as vossas obras e não pereçais.
+e amando cada um o seu irmão com misericórdia e com justiça, e não queira ninguém o mal para o seu irmão, de agora e até sempre, todos os dias da vossa vida, para que prospereis em todas as vossas obras e não pereçais.
 
 [Nota J36-N08](#j36-n08)
 
@@ -75,7 +75,7 @@ e amando cada um o seu irmão com misericórdia e com justiça, e não queira ni
 
 ወእመቦ ፡ ዘኀሠሠ ፡ እምኔክሙ ፡ እኩየ ፡ ለእኁሁ ፡ አእምሩ ፡ እምይእዜ ፡ ከመ ፡ ኵሉ ፡ ዘየኀሥሥ ፡ እኩየ ፡ ለእኁሁ ፡ ውስተ ፡ እዴሁ ፡ ይወድቅ ፡ ወይሤሮ ፡ እምድረ ፡ ሕያዋን ፡ ወዘርኡሂ ፡ ይትሐጐል ፡ እምታሕተ ፡ ሰማይ ።
 
-E se houver de vós quem busque o mal para o seu irmão, sabei desde agora que todo aquele que busca o mal para o seu irmão cairá na mão dele, e será arrancado da terra dos vivos, e a sua descendência também perecerá de debaixo do céu.
+E se houver de vós quem tenha buscado o mal para o seu irmão, sabei desde agora que todo aquele que busca o mal para o seu irmão cairá na mão dele, e será extirpado da terra dos vivos, e a sua descendência também perecerá de debaixo do céu.
 
 [Nota J36-N09](#j36-n09)
 
@@ -99,7 +99,7 @@ Eu vos digo e dou testemunho contra vós, meus filhos, conforme o julgamento que
 
 ወከፈለ ፡ ኵሎ ፡ ዘቦ ፡ ጥሪቶ ፡ ለክልኤሆሙ ፡ በይእቲ ፡ ዕለት ፡ ወወሀበ ፡ ዕበየ ፡ ለብእሲ ፡ ዘውእቱ ፡ ቀደመ ፡ ተወልዶ ፡ ወማኅፈደ ፡ ኵሎ ፡ ዘአውዳ ። ወኵሎ ፡ ዘአጥረየ ፡ አብርሃም ፡ በኀበ ፡ ዐዘቅተ ፡ መሐላ ፡
 
-E dividiu todos os seus bens entre os dois naquele dia, e deu a maior [parte] ao homem que nasceu primeiro, e a torre e tudo o que [está] ao redor dela, e tudo o que Abreham adquirira junto ao Poço do Juramento.
+E dividiu todos os seus bens entre os dois naquele dia, e deu a maior [parte] ao homem que nasceu primeiro, e a torre [e] tudo o que [está] ao redor dela, e tudo o que Abreham adquirira junto ao Poço do Juramento.
 
 [Nota J36-N12](#j36-n12)
 
@@ -115,7 +115,7 @@ E disse: Esta maior [parte] engrandeço para o homem que nasceu primeiro.
 
 ወይቤ ፡ ዔሳው ፡ ሤጥኩ ፡ ሎቱ ፡ ለያዕቆብ ፡ ወወሀብኩ ፡ ልህቃንየ ፡ ለያዕቆብ ፡ ይትወሀብ ፡ ሎቱ ፡ ወአልብየ ፡ ዘእብል ፡ በእንቲአሃ ፡ ምንተኒ ፡ ቃለ ፡ እስመ ፡ ኀቤሁ ፡ ሀለወት ።
 
-E Esaw disse: Vendi a Yaaqob e dei a minha ancianidade a Yaaqob; seja-lhe dada, e não tenho nada a dizer a respeito dela, palavra alguma, pois está com ele.
+E Esaw disse: Vendi a ele, a Yaaqob, e dei a minha ancianidade a Yaaqob; seja-lhe dada, e não tenho nada a dizer a respeito dela, palavra alguma, pois está com ele.
 
 [Nota J36-N14](#j36-n14)
 
@@ -163,7 +163,7 @@ E Esaw foi à terra de Edom, ao monte Sir, e habitou ali.
 
 ወያዕቆብ ፡ ኀደረ ፡ ውስተ ፡ ደብረ ፡ ኬብሮን ፡ ውስተ ፡ ማኅፈድ ፡ ዘምድረ ፡ ፍልሰተ ፡ አቡሁ ፡ አብርሃም ። ወአምለኮ ፡ ለእግዚአብሔር ፡ በኵሉ ፡ ልቡ ፡ ወበከመ ፡ ትእዛዛት ፡ ዘያስተርኢ ፡ በከመ ፡ ፈለጠ ፡ ዘመዋዕለ ፡ ልደቱ ።
 
-E Yaaqob habitou no monte de Kebron, na torre da terra da peregrinação do seu pai Abreham; e adorou Egziabher com todo o seu coração e conforme os mandamentos que [lhe] aparecem[?], conforme ele dividiu os dias da sua geração[?].
+E Yaaqob habitou no monte de Kebron, na torre da terra da peregrinação do seu pai Abreham; e adorou Egziabher com todo o seu coração e conforme os mandamentos que aparecem[?], conforme ele dividiu[?] os dias da sua geração.
 
 [Nota J36-N20](#j36-n20)
 
@@ -187,7 +187,7 @@ E vieram todos os filhos dela e os filhos dele para chorarem Leya, mulher dele, 
 
 እስመ ፡ ያፈቅራ ፡ ፈድፋደ ፡ ጥቀ ፡ እምአመ ፡ ሞተት ፡ ራሔል ፡ እኅታ ፡ እስመ ፡ ፍጽምት ፡ ወራትዕት ፡ ይእቲ ፡ በኵሉ ፡ ፍናዊሃ ፡ ወታከብሮ ፡ ለያዕቆብ ። ወበኵሉ ፡ መዋዕል ፡ ዘሐይወት ፡ ምስሌሁ ፡ ኢሰምዐ ፡ እምአፉሃ ፡ ቃለ ፡ ድሩከ ፡ እስመ ፡ የዋሂት ፡ ወሰላመ ፡ ወርትዐ ፡ ወክብረ ፡ ባቲ ፡
 
-Pois a amava muitíssimo, muito, desde que morreu Rahel, irmã dela, pois ela [era] perfeita e reta em todos os seus caminhos, e honrava Yaaqob. E em todos os dias em que viveu com ele, não ouviu da sua boca palavra dura, pois [era] mansa, e paz, retidão e honra [havia] nela.
+Pois a amava muitíssimo, muito, desde que morreu Rahel, irmã dela, pois ela [era] perfeita e reta em todos os seus caminhos, e honrava Yaaqob. E em todos os dias em que viveu com ele, não ouviu da sua boca palavra dura, pois [era] mansa, e paz, e retidão, e honra [havia] nela.
 
 [Nota J36-N23](#j36-n23)
 
@@ -253,7 +253,7 @@ CSCO510 p.196-201/PDF213-218, 36:8. Comparado com o apoio CSCO511 p.237-242/PDF2
 
 ### J36-N09: Sem escolha difícil
 
-CSCO510 p.196-201/PDF213-218, 36:9. Comparado com o apoio CSCO511 p.237-242/PDF274-279: sem diferença de sentido que pedisse ajuste.
+CSCO510 p.196-201/PDF213-218, 36:9. Comparado com o apoio CSCO511 p.237-242/PDF274-279: sem diferença de sentido que pedisse ajuste. ይሤሮ: será extirpado (ሠረወ, como ዘኢይሤረው em 36:6); o aparato dá ይሠረው no ms. 38 (CSCO510 p.198/PDF215).
 
 <a id="j36-n10"></a>
 
@@ -271,7 +271,7 @@ CSCO510 p.196-201/PDF213-218, 36:11. Comparado com o apoio CSCO511 p.237-242/PDF
 
 ### J36-N12: A maior [parte]; torre
 
-CSCO510 p.196-201/PDF213-218, 36:12. ዕበየ: a maior [parte]; ዕበይ é grandeza (35:2), e aqui é a porção maior da herança; [parte] vai entre colchetes. ማኅፈድ: torre, como 10:19. ዐዘቅተ ፡ መሐላ: Poço do Juramento, como 16:11. O CSCO511 p.239/PDF276 não aceita a identificação de um fragmento de Qumran (1Q18 3) com este versículo.
+CSCO510 p.196-201/PDF213-218, 36:12. ዕበየ: a maior [parte]; ዕበይ é grandeza (35:2), e aqui é a porção maior da herança; [parte] vai entre colchetes. ማኅፈድ: torre, como 10:19. ወማኅፈደ ፡ ኵሎ ፡ ዘአውዳ: o texto base não tem ወ antes de ኵሎ, e o e do português vai entre colchetes; vários manuscritos antepõem ወ (CSCO510 p.199/PDF216, aparato). ዐዘቅተ ፡ መሐላ: Poço do Juramento, como 16:11. O CSCO511 p.239/PDF276 não aceita a identificação de um fragmento de Qumran (1Q18 3) com este versículo.
 
 <a id="j36-n13"></a>
 
@@ -319,7 +319,7 @@ CSCO510 p.196-201/PDF213-218, 36:19. ኤዶም: aqui a terra de Esaw (24:6), dis
 
 ### J36-N20: Monte de Kebron; mandamentos que aparecem; divisão
 
-CSCO510 p.196-201/PDF213-218, 36:20. ደብረ ፡ ኬብሮን: monte de Kebron; muitos manuscritos leem ምድረ, terra (CSCO511 p.240/PDF277). ፍልሰት: peregrinação (Leslau fəlsat p.160/PDF212: departure, wandering, migration). ትእዛዛት ፡ ዘያስተርኢ: os mandamentos que aparecem[?]; o verbo está no singular; o latim tem praecepta uisibilia, e o CSCO511 p.240-241/PDF277-278 lê the visible commands, ligando-os às tábuas que o anjo mostrou a Yaaqob (32:21-26); outros entendem revelados ou apropriados. በከመ ፡ ፈለጠ ፡ ዘመዋዕለ ፡ ልደቱ: conforme ele dividiu os dias da sua geração[?]; ፈለጠ é separar, dividir (Leslau falaṭa p.161/PDF213); o sujeito não está dito. O CSCO511 emenda para ፍልጠት, divisão, com o latim (a divisão dos tempos da sua geração); o texto de trabalho fica sem a emenda, com [?].
+CSCO510 p.196-201/PDF213-218, 36:20. ደብረ ፡ ኬብሮን: monte de Kebron; muitos manuscritos leem ምድረ, terra (CSCO511 p.240/PDF277). ፍልሰት: peregrinação (Leslau fəlsat p.160/PDF212: departure, wandering, migration). ትእዛዛት ፡ ዘያስተርኢ: os mandamentos que aparecem[?]; o verbo está no singular, e nenhum manuscrito o põe no plural (ያስተሬኢ 9; CSCO510 p.200-201/PDF217-218, aparato); o Leslau registra ዘያስተርኢ como locução, zayāstarʾi, visible (raʾya p.459/PDF511), o que explicaria o singular; no livro, o mesmo ዘያስተርኢ é o que convinha em 3:15, não cabe em 2:29 e o que aparece em 2:21 e 33:20; o português não acrescenta [lhe], que escolheria a leitura revelados a ele; o latim tem praecepta uisibilia, e o CSCO511 p.240-241/PDF277-278 lê the visible commands, ligando-os às tábuas que o anjo mostrou a Yaaqob (32:21-26); outros entendem revelados ou apropriados. በከመ ፡ ፈለጠ ፡ ዘመዋዕለ ፡ ልደቱ: conforme ele dividiu[?] os dias da sua geração; ፈለጠ é separar, dividir, e também determinar, fixar (Leslau falaṭa p.161/PDF213: separate, divide, set apart, determine, settle); o sujeito não está dito. A dúvida está no verbo: 20 25 35 omitem በከመ ፡ ፈለጠ, 21 38 leem ዘከመ, e 39 42 47 48 58 omitem ፈለጠ (CSCO510 p.201/PDF218, aparato). ልደት: geração (Leslau walada p.613/PDF665: lədat, birth, nativity, generation). O CSCO511 emenda para ፍልጠት, divisão, com o latim (a divisão dos tempos da sua geração); o texto de trabalho fica sem a emenda, com [?]. O ዘ antes de መዋዕለ não tem par no português: o aparato dá በ em 20 25 35 e omite a palavra em 42 44 47 48 58 (CSCO510 p.201/PDF218), e o texto base fica com ዘ; a marca [?] cobre também esta construção.
 
 <a id="j36-n21"></a>
 

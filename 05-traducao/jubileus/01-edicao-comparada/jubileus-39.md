@@ -19,7 +19,7 @@ E Yaaqob habitou na terra da peregrinação do seu pai, a terra de Kanaan.
 
 እለ ፡ ትዝምደ ፡ ያዕቆብ ። ወዮሴፍሰ ፡ ወልደ ፡ ዐሠርቱ ፡ ወሰብዐቱ ፡ ዓመት ፡ አውረድዎ ፡ ውስተ ፡ ግብጽ ፡ ወተሣየጦ ፡ ፋጢፋራን ፡ ኅፅዉ ፡ ለፈርዖን ፡ ሊቀ ፡ መብስላን ።
 
-Estas[?] [são] a linhagem de Yaaqob. E Yosef, filho de dezessete anos, fizeram-no descer ao Gebts; e comprou-o Fatifaran, eunuco de Faron, chefe dos cozinheiros.
+Estas[?] [são] a linhagem de Yaaqob. E Yosef, porém, filho de dezessete anos, fizeram-no descer ao Gebts; e comprou-o Fatifaran, eunuco de Faron, chefe dos cozinheiros.
 
 [Nota J39-N02](#j39-n02)
 
@@ -43,7 +43,7 @@ E o Gebtsawi deixou tudo diante de Yosef, pois viu que Egziabher [estava] com el
 
 ወዮሴፍሰ ፡ ሠናይ ፡ ራእዩ ፡ ወላሕይ ፡ ጥቀ ፡ ራእዩ ። ወአንሥአት ፡ አዕይንቲሃ ፡ ብእሲተ ፡ እግዚኡ ፡ ወርእየቶ ፡ ለዮሴፍ ፡ ወአፍቀረቶ ፡ ወአስተብቍዐቶ ፡ ከመ ፡ ይስክብ ፡ ምስሌሃ ፡
 
-E Yosef [era] bom de aspecto e muito belo de aspecto. E a mulher do seu senhor levantou os seus olhos e viu Yosef, e amou-o, e suplicou-lhe que se deitasse com ela.
+E Yosef, porém, [era] bom de aspecto e muito belo de aspecto. E a mulher do seu senhor levantou os seus olhos e viu Yosef, e amou-o, e suplicou-lhe que se deitasse com ela.
 
 [Nota J39-N05](#j39-n05)
 
@@ -51,7 +51,7 @@ E Yosef [era] bom de aspecto e muito belo de aspecto. E a mulher do seu senhor l
 
 ወኢመጠወ ፡ ነፍሶ ። ወተዘከሮ ፡ ለእግዚአብሔር ፡ ወቃላተ ፡ ዘያነብብ ፡ ያዕቆብ ፡ አቡሁ ፡ ዘእምውስተ ፡ ቃላተ ፡ አብርሃም ፡ ከመ ፡ አልቦ ፡ መነሂ ፡ ሰብእ ፡ ዘይዜሙ ፡ በብእሲት ፡ እንተ ፡ ባቲ ፡ ምተ ፡ ከመቦ ፡ ኵነኔ ፡ ሞት ፡ ዘተሠርዐ ፡ ሎቱ ፡ በሰማያት ፡ ቅድመ ፡ እግዚአብሔር ፡ ልዑል ። ወኀጢአት ፡ ተዐርግ ፡ በእንቲአሁ ፡ ውስተ ፡ መጻሕፍት ፡ ዘለዓለም ፡ በኵሉ ፡ መዋዕል ፡ ቅድመ ፡ እግዚአብሔር ።
 
-E ele não entregou a sua alma, e lembrou-se de Egziabher e das palavras que lia Yaaqob, seu pai, as que [vinham] das palavras de Abreham: que não há ninguém dos humanos que fornique com mulher que tem marido, que há para ele julgamento de morte que foi ordenado nos céus diante de Egziabher Altíssimo; e o pecado sobe a respeito dele aos livros eternos, em todos os dias, diante de Egziabher.
+E ele não entregou a sua alma, e lembrou-se de Egziabher e das palavras que lia Yaaqob, seu pai, as que [vinham] dentre as palavras de Abreham: que não há ninguém dos humanos que fornique com mulher que tem marido, que há julgamento de morte que foi ordenado para ele nos céus diante de Egziabher Altíssimo; e o pecado sobe a respeito dele aos livros eternos, em todos os dias, diante de Egziabher.
 
 [Nota J39-N06](#j39-n06)
 
@@ -147,7 +147,7 @@ E como lhes interpretou, assim lhes aconteceu. E ao chefe dos copeiros Faron fez
 
 ወረስዖ ፡ ሊቀ ፡ መዘርት ፡ ለዮሴፍ ፡ በቤተ ፡ ሞቅሕ ፡ እስመ ፡ አይድዖ ፡ ዘይከውኖ ፡ ወኢተዘከረ ፡ ከመ ፡ ያይድዕ ፡ ለፈርዖን ፡ ዘከመ ፡ ነገሮ ፡ ዮሴፍ ፡ እስመ ፡ ረስዐ ።
 
-E o chefe dos copeiros esqueceu Yosef na casa da prisão, embora[?] lhe tivesse anunciado o que lhe aconteceria; e não se lembrou de anunciar a Faron o que Yosef lhe dissera, pois esqueceu.
+E o chefe dos copeiros esqueceu Yosef na casa da prisão, pois[?] lhe tinha anunciado o que lhe aconteceria; e não se lembrou de anunciar a Faron como Yosef lhe dissera, pois esqueceu.
 
 [Nota J39-N18](#j39-n18)
 
@@ -163,7 +163,7 @@ CSCO510 p.210-213/PDF227-230, 39:1. ፍልሰት: peregrinação, como o glossá
 
 ### J39-N02: Estas; linhagem; comprar; Fatifaran
 
-CSCO510 p.210-213/PDF227-230, 39:2. እለ: o pronome relativo plural, sem sentido no contexto; Charles pensou num demonstrativo feminino plural, concordando com ትዝምድ, e o CSCO511 p.256/PDF293 não vê outra solução; o português dá estas, com [?]; as versões de Gn 37:2 têm demonstrativo. ትዝምደ: linhagem (Leslau zamad, ʾazmād p.638/PDF690: kin, family, race, lineage); o primeiro português pôs gerações[?], que é a palavra de Gn 37:2, não a do ge'ez. ተሣየጦ: comprou-o; o Leslau dá para taśāyaṭa buy back, trade (p.540/PDF592), e comprar vem do contexto. ፋጢፋራን: Fatifaran, grafia deste versículo, distinta de ፉጢፋራን, Futifaran (34:11, 40:10); é o mesmo homem. ኅፅዉ: eunuco, como 34:11. ሊቀ ፡ መብስላን: chefe dos cozinheiros; o CSCO511 rejeita a emenda de Charles para chefe dos guardas: o tradutor seguiu a LXX (archimageiros). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.210-213/PDF227-230, 39:2. እለ: o pronome relativo plural, sem sentido no contexto (Leslau ʾəlla p.17/PDF69: relative pronoun, plural); Charles pensou num demonstrativo feminino plural, concordando com ትዝምድ, e o CSCO511 p.256/PDF293 não vê outra solução; o Leslau dá esse demonstrativo como እላ, ʾəllā, e o masculino como እሉ, ʾəllu, these (p.17/PDF69); só o ms. 38 tem እሉ, a leitura de Dillmann e de Charles, 21 tem ለ e 63 omite (CSCO510 p.210/PDF227, aparato); 38:24, logo antes, usa os dois, Estes [são] os reis que reinaram (እሉ ... እለ); o português dá estas, com [?], porque o texto-base tem o relativo; as versões de Gn 37:2 têm demonstrativo. ትዝምደ: linhagem (Leslau zamad, ʾazmād p.638/PDF690: kin, family, race, lineage); o primeiro português pôs gerações[?], que é a palavra de Gn 37:2, não a do ge'ez. ተሣየጦ: comprou-o; o Leslau dá para taśāyaṭa buy back, trade (p.540/PDF592), e comprar vem do contexto. ፋጢፋራን: Fatifaran, grafia deste versículo, distinta de ፉጢፋራን, Futifaran (34:11, 40:10); é o mesmo homem. ኅፅዉ: eunuco, como 34:11. ሊቀ ፡ መብስላን: chefe dos cozinheiros; o CSCO511 rejeita a emenda de Charles para chefe dos guardas: o tradutor seguiu a LXX (archimageiros). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j39-n03"></a>
 
@@ -205,7 +205,7 @@ CSCO510 p.210-213/PDF227-230, 39:8. ወካልአ: e outro, a leitura do texto do
 
 ### J39-N09: Cingir; forçar; fechadura
 
-CSCO510 p.210-213/PDF227-230, 39:9. ወዐጠቀቶ: forma do impresso; a transcrição recebida tinha ወለጠቀቶ. O Leslau dá ʿaṭaqa, gird, gird about firmly, fasten, restrain (p.76/PDF128), sem abraçar; o português diz cingiu, com [?]; o CSCO511 p.257/PDF294 entende o causativo, fê-lo chegar a si, e cita o Testamento de José 8:3. ትትባአሶ: forçá-lo (tabāʾasa p.82/PDF134: struggle, use force, do violence). ማዕፆ: fechadura (māʿəṣo p.75/PDF127: lock of a door, door, bolt); o inglês e o latim (ostium) leem porta; vale para 39:10 e 39:11. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ወለጠቀቶ, impresso ወዐጠቀቶ; CSCO510 p.211/PDF228, linha 8, ampliação a 6x; lema do aparato ዐጠቀቶ (አጠየቀቶ 12 38 44 63). Segunda letra ዐ, igual à de ሰሚዐ na mesma linha.
+CSCO510 p.210-213/PDF227-230, 39:9. ወዐጠቀቶ: forma do impresso; a transcrição recebida tinha ወለጠቀቶ. O Leslau dá ʿaṭaqa, gird, gird about firmly, fasten, restrain (p.76/PDF128), sem abraçar; o português diz cingiu, com [?]; o CSCO511 p.257/PDF294 entende o causativo, fê-lo chegar a si, e cita o Testamento de José 8:3. A variante አጠየቀቶ (12 38 44 63; com ዘእንበለ ፡ ኃፍረት em 35 58) não ajuda: ʾaṭayyaqa é certificar, informar (Leslau ṭayyaqa p.600/PDF652); 21 tem ጣቀቶ, corrigido para ጣቀለቶ (CSCO510 p.211/PDF228, aparato). Cingiu fica com o sentido do verbete, e o [?] marca que abraçar ou prender vem só do contexto. ትትባአሶ: forçá-lo (tabāʾasa p.82/PDF134: struggle, use force, do violence). ማዕፆ: fechadura (māʿəṣo p.75/PDF127: lock of a door, door, bolt); o inglês e o latim (ostium) leem porta; vale para 39:10 e 39:11. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ወለጠቀቶ, impresso ወዐጠቀቶ; CSCO510 p.211/PDF228, linha 8, ampliação a 6x; lema do aparato ዐጠቀቶ (አጠየቀቶ 12 38 44 63). Segunda letra ዐ, igual à de ሰሚዐ na mesma linha.
 
 <a id="j39-n10"></a>
 
@@ -257,9 +257,9 @@ CSCO510 p.210-213/PDF227-230, 39:17. ሰቀሎ: enforcou-o (Leslau saqala p.509/
 
 <a id="j39-n18"></a>
 
-### J39-N18: Embora; esquecer
+### J39-N18: Pois; esquecer
 
-CSCO510 p.210-213/PDF227-230, 39:18. እስመ: embora[?]; a palavra é pois, porque; o CSCO511 p.262/PDF299 supõe por trás o hebraico ki, que pode ser quando e porque, e traduz although; Charles trocou a conjunção. As leituras pois, quando e embora ficam abertas. ረስዖ, ረስዐ: esqueceu (Leslau rasʿa p.473/PDF525); a forma ረስዖ é leitura de Dillmann, que a emendou pelo contexto.
+CSCO510 p.210-213/PDF227-230, 39:18. እስመ: pois[?]; o Leslau dá because, since, in that, that is, namely, indeed, in fact, sem sentido concessivo nem temporal (ʾəsma p.43/PDF95), e o aparato não tem variante da palavra (CSCO510 p.213/PDF230); o CSCO511 p.262/PDF299 supõe por trás o hebraico ki, que pode ser quando e porque, e traduz although; Charles trocou a conjunção por እመ, talvez erro de impressão por ከመ, o cum do latim. O português segue a palavra do texto; as leituras quando e embora ficam abertas. O português anterior tinha embora[?]. ረስዖ, ረስዐ: esqueceu (Leslau rasʿa p.473/PDF525); a forma ረስዖ é leitura de Dillmann, que a emendou pelo contexto.
 
 ## Termos novos enviados ao glossário
 

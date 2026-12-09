@@ -27,7 +27,7 @@ E então o chefe dos copeiros lembrou-se de Yosef e falou dele ao rei; e tiraram
 
 ወይቤ ፡ በቅድሜሁ ፡ ለፈርዖን ፡ ከመ ፡ ክልኤሆሙ ፡ ሕለሚሁ ፡ አሐዱ ፡ እሙንቱ ። ወይቤሎ ፡ ሰብዐቱ ፡ ዓመት ፡ ይመጽእ ፡ ጽጋብ ፡ ውስተ ፡ ኵሉ ፡ ምድረ ፡ ግብጽ ፡ ወእምድኅረዝ ፡ ሰብዐቱ ፡ ዓመተ ፡ ዐባር ፡ ዘኢኮነ ፡ ከማሁ ፡ ዐባር ፡ ውስተ ፡ ኵሉ ፡ ምድር ።
 
-E [Yosef] disse diante de Faron que os seus dois sonhos são um. E disse-lhe: Sete anos virá fartura sobre toda a terra do Gebts, e depois disto sete anos de fome, como a qual não houve fome em toda a terra.
+E [Yosef] disse diante de Faron que os seus dois sonhos são um. E disse-lhe: Sete anos virá fartura em toda a terra do Gebts, e depois disto sete anos de fome, como a qual não houve fome em toda a terra.
 
 [Nota J40-N03](#j40-n03)
 
@@ -51,7 +51,7 @@ E Egziabher deu a Yosef favor e misericórdia diante dos olhos de Faron. E Faron
 
 ወሤሞ ፡ ዳግመ ፡ ውስተ ፡ ኵሉ ፡ መንግሥቱ ፡ ወአኰነኖ ፡ ውስተ ፡ ኵሉ ፡ ግብጽ ፡ ወአጽዐኖ ፡ ዲበ ፡ ሰረገላሁ ፡ ካዕብ ፡ ዘፈርዖን ፡
 
-E pô-lo [como] segundo em todo o seu reino, e constituiu-o governante sobre todo o Gebts, e fê-lo montar no seu carro, o segundo, de Faron.
+E pô-lo [como] segundo em todo o seu reino, e constituiu-o governante em todo o Gebts, e fê-lo montar no seu carro, o segundo, de Faron.
 
 [Nota J40-N06](#j40-n06)
 
@@ -59,7 +59,7 @@ E pô-lo [como] segundo em todo o seu reino, e constituiu-o governante sobre tod
 
 ወአልበሶ ፡ ልብሰ ፡ ቢሶስ ፡ ወአዕነቆ ፡ ባዝግና ፡ ወርቅ ፡ ውስተ ፡ ክሳዱ ። ወሰበከ ፡ በቅድሜሁ ፡ ወይቤ ፡ ኢል ፡ ኢል ፡ ወአቢርር ፡ ወወሀቦ ፡ ማዕተበ ፡ ውስተ ፡ እዴሁ ፡ ወአመበሎ ፡ ዲበ ፡ ኵሉ ፡ ቤቱ ፡ ወአዕበዮ ። ወይቤሎ ፡ ኢየዐቢ ፡ እምኔከ ፡ ዘእንበለ ፡ መንበር ፡ ባሕቲቶ ፡
 
-E vestiu-o com veste de bisso, e pôs-lhe ao pescoço um colar de ouro; e proclamou diante dele, e disse: Il, Il, e Abirer. E deu-lhe o selo na sua mão, e fê-lo governar sobre toda a sua casa, e engrandeceu-o. E disse-lhe: Não serei maior do que tu, senão no trono somente.
+E vestiu-o com veste de bisso, e pôs-lhe ao pescoço um colar de ouro; e proclamou diante dele, e disse: Il, Il, e Abirer. E deu-lhe o selo na sua mão, e fê-lo dominar sobre toda a sua casa, e engrandeceu-o. E disse-lhe: Não serei maior do que tu, senão no trono somente.
 
 [Nota J40-N07](#j40-n07)
 
@@ -67,7 +67,7 @@ E vestiu-o com veste de bisso, e pôs-lhe ao pescoço um colar de ouro; e procla
 
 ወመበለ ፡ ዮሴፍ ፡ ውስተ ፡ ኵሉ ፡ ምድረ ፡ ግብጽ ፡ ወአፍቀርዎ ፡ ኵሎሙ ፡ መኳንንቲሁ ፡ ለፈርዖን ፡ ወኵሎሙ ፡ ላእካኒሁ ፡ ወኵሎሙ ፡ እለ ፡ ይገብሩ ፡ ግብረ ፡ ንጉሥ ። እስመ ፡ በርትዕ ፡ የሐውር ፡ ወአልቦ ፡ ትዕቢተ ፡ ወአዕብዮ ፡ ልብ ፡ ወነሢአ ፡ ገጽ ፡ ወአልቦ ፡ ነሢአ ፡ ሕልያን ፡ እስመ ፡ በርትዕ ፡ ይኴንን ፡ ለኵሉ ፡ አሕዛበ ፡ ምድር ።
 
-E Yosef governou sobre toda a terra do Gebts; e amaram-no todos os governantes de Faron, e todos os seus servidores, e todos os que faziam a obra do rei, pois andava em retidão; e não [havia nele] soberba, nem altivez de coração, nem acepção de pessoa, e não [havia] recebimento de suborno, pois em retidão julgava todas as nações da terra.
+E Yosef dominou em toda a terra do Gebts; e amaram-no todos os governantes de Faron, e todos os seus servidores, e todos os que faziam a obra do rei, pois andava em retidão; e não [havia nele] soberba, nem altivez de coração, nem acepção de pessoa, e não [havia] recebimento de suborno, pois em retidão julgava todas as nações da terra.
 
 [Nota J40-N08](#j40-n08)
 
@@ -135,7 +135,7 @@ CSCO510 p.213-216/PDF230-233, 40:3. ጽጋብ: fartura (Leslau ṣəgāb p.549/P
 
 ### J40-N04: Debulhadores; armazenar; para a cidade na cidade
 
-CSCO510 p.213-216/PDF230-233, 40:4. ከያደ: o impresso traz ከያደ (PDF231, linha 2, revista na ampliação), e o aparato a tem como lema, com as variantes ምክያደ (mss. 9 38) e ምከያደ (mss. 21 35 39 42 47 48 58), entre outras. O Leslau não tem a forma com sentido de oficial: a raiz kyd dá keda, pisar, debulhar, e kayādi, o que pisa (p.301/PDF353); o português segue a palavra do texto, debulhadores, com [?]. O CSCO511 p.263-264/PDF300-301 julga o etíope evidentemente errado e traduz overseers, porque Gn 41:34 e o latim (speculatores) falam de oficiais; Rönsch e Charles explicam o erro por confusão no grego ou no hebraico. ይዝግቡ: armazenem (Leslau zagaba p.632/PDF684: collect, store, hoard); o primeiro português pôs ajuntem, a mesma palavra que traduz አስተጋብአ em 40:13; o CSCO511 nota que o latim (colligant) e o etíope diferem. ሲሲተ ፡ ለሀገር ፡ ውስተ ፡ ሀገር: alimento para a cidade na cidade, literal; o primeiro português pôs de cidade em cidade, que muda a imagem (Gn 41:48: o alimento de cada cidade guardado nela). ሲሲት: alimento (sisit p.517/PDF569). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.213-216/PDF230-233, 40:4. ከያደ: o impresso traz ከያደ (PDF231, linha 2, revista na ampliação), e o aparato a tem como lema, com as variantes ምክያደ (mss. 9 38) e ምከያደ (mss. 21 35 39 42 47 48 58), entre outras. O Leslau não tem a forma com sentido de oficial: a raiz kyd dá keda, pisar, debulhar, e kayādi, o que pisa (p.301/PDF353); o português segue a palavra do texto, debulhadores, com [?]. A variante da maioria dos manuscritos, ምክያደ ou ምከያደ, é o lugar do pisar: o Leslau dá məkyād, tramping-ground, threshing floor, winepress (p.301/PDF353), e o CSCO511 p.264/PDF301 cita Dillmann, locus pedibus calcatus; ela daria eiras, não pessoas. ከያድ não é lema do Leslau nem, segundo o CSCO511, do Dillmann; ኪያደ 12, ከየደ 20 25 (CSCO510 p.214/PDF231, aparato). A raiz foi procurada com o የ dentro (kyd I, II e III); só kayādi, o que pisa, é nome de pessoa. O CSCO511 p.263-264/PDF300-301 julga o etíope evidentemente errado e traduz overseers, porque Gn 41:34 e o latim (speculatores) falam de oficiais; Rönsch e Charles explicam o erro por confusão no grego ou no hebraico. ይዝግቡ: armazenem (Leslau zagaba p.632/PDF684: collect, store, hoard); o primeiro português pôs ajuntem, a mesma palavra que traduz አስተጋብአ em 40:13; o CSCO511 nota que o latim (colligant) e o etíope diferem. ሲሲተ ፡ ለሀገር ፡ ውስተ ፡ ሀገር: alimento para a cidade na cidade, literal; o primeiro português pôs de cidade em cidade, que muda a imagem (Gn 41:48: o alimento de cada cidade guardado nela). ሲሲት: alimento (sisit p.517/PDF569). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j40-n05"></a>
 
@@ -147,19 +147,19 @@ CSCO510 p.213-216/PDF230-233, 40:5. ሞገሰ ፡ ወምሕረተ: favor e miser
 
 ### J40-N06: Segundo; governante; carro; fazer montar
 
-CSCO510 p.213-216/PDF230-233, 40:6. ዳግመ: segundo, acusativo adverbial; [como] é colchete do português. ወአኰነኖ: constituiu-o governante, de መኰንን, governante, como o glossário; o primeiro português pôs fê-lo governar, que ficou para አመበለ em 40:7. ሰረገላ: carro (Leslau saragallā p.512/PDF564: chariot). ካዕብ: segundo (kāʿəb p.271/PDF323). አጽዐኖ: fê-lo montar (ʾaṣʿana p.543/PDF595: make ride). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.213-216/PDF230-233, 40:6. ዳግመ: segundo, acusativo adverbial; [como] é colchete do português. ወአኰነኖ: constituiu-o governante, de መኰንን, governante, como o glossário; o primeiro português pôs fê-lo governar, que ficou para አመበለ em 40:7 até a revisão F49, que o trocou por fê-lo dominar (መበለ: dominar, como 10:6 e 19:28). ሰረገላ: carro (Leslau saragallā p.512/PDF564: chariot). ካዕብ: segundo (kāʿəb p.271/PDF323). አጽዐኖ: fê-lo montar (ʾaṣʿana p.543/PDF595: make ride). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j40-n07"></a>
 
-### J40-N07: Bisso; colar; proclamou; Il, Il, e Abirer; selo; fazer governar
+### J40-N07: Bisso; colar; proclamou; Il, Il, e Abirer; selo; fazer dominar
 
-CSCO510 p.213-216/PDF230-233, 40:7. ቢሶስ: bisso (Leslau bisos p.110/PDF162: fine linen, do grego byssos). አዕነቆ: pôs-lhe ao pescoço (ʾaʿnaqa p.65/PDF117). ባዝግና: colar (bazgənā p.117/PDF169: necklace, collar); o primeiro português pôs colar[?]. ወሰበከ: proclamou, ativo e singular, sem sujeito dito; o primeiro português pôs proclamou-se; o CSCO511 p.265/PDF302 defende o singular contra o plural do latim. ኢል ፡ ኢል ፡ ወአቢርር: Il, Il, e Abirer, transliterado; no lugar do avrekh de Gn 41:43; o latim tem elel et habirel; Rönsch e Charles leram Deus, Deus, o poderoso de Deus, hipótese registrada pelo CSCO511, não adotada. ማዕተብ: selo (māʿətab p.75/PDF127: seal); o primeiro português pôs anel de selo, leitura de Gn 41:42. ወአመበሎ: fê-lo governar, causativo de መበለ (mabbala p.328/PDF380: rule, exercise authority); o primeiro português pôs pô-lo à frente[?]. ኢየዐቢ: primeira pessoa, como L076. ባሕቲቶ ፡: pontuação do impresso. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ባሕቲቶ ።, impresso ባሕቲቶ ፡; CSCO510 p.214/PDF231, linha 15, ampliação a 6x pelo leitor auxiliar e página inteira pelo tradutor. Pontuação: divisor de palavra no fim do versículo, como no impresso.
+CSCO510 p.213-216/PDF230-233, 40:7. ቢሶስ: bisso (Leslau bisos p.110/PDF162: fine linen, do grego byssos). አዕነቆ: pôs-lhe ao pescoço (ʾaʿnaqa p.65/PDF117). ባዝግና: colar (bazgənā p.117/PDF169: necklace, collar); o primeiro português pôs colar[?]. ወሰበከ: proclamou, ativo e singular, sem sujeito dito; o primeiro português pôs proclamou-se; o CSCO511 p.265/PDF302 defende o singular contra o plural do latim. ኢል ፡ ኢል ፡ ወአቢርር: Il, Il, e Abirer, transliterado; no lugar do avrekh de Gn 41:43; o latim tem elel et habirel; Rönsch e Charles leram Deus, Deus, o poderoso de Deus, hipótese registrada pelo CSCO511, não adotada. ማዕተብ: selo (māʿətab p.75/PDF127: seal); o primeiro português pôs anel de selo, leitura de Gn 41:42. ወአመበሎ: fê-lo dominar, causativo de መበለ, como ወኢይመብሉ em 10:6 e 19:28 (mabbala p.328/PDF380: rule, exercise authority); o primeiro português pôs pô-lo à frente[?]. ኢየዐቢ: primeira pessoa, como L076. ባሕቲቶ ፡: pontuação do impresso. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ባሕቲቶ ።, impresso ባሕቲቶ ፡; CSCO510 p.214/PDF231, linha 15, ampliação a 6x pelo leitor auxiliar e página inteira pelo tradutor. Pontuação: divisor de palavra no fim do versículo, como no impresso.
 
 <a id="j40-n08"></a>
 
-### J40-N08: Governar; amar; suborno; julgar
+### J40-N08: Dominar; amar; suborno; julgar
 
-CSCO510 p.213-216/PDF230-233, 40:8. ወመበለ: governou (Leslau mabbala p.328/PDF380). ወአፍቀርዎ: forma do impresso; a transcrição recebida tinha ወአፍቅርዎ. ሕልያን: suborno (ḥəlyān p.231/PDF283: bribe, gift), como 21:4. ይኴንን: julgava; o CSCO511 p.266/PDF303 traduz governava, com julgava em nota; ኰነነ tem os dois sentidos. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ወአፍቅርዎ, impresso ወአፍቀርዎ; CSCO510 p.214/PDF231, linha 16, ampliação a 14x; sem lema. Quarta letra ቀ, de primeira ordem, sem o traço do ቅ de ወርቅ (linha 11): e amaram-no.
+CSCO510 p.213-216/PDF230-233, 40:8. ወመበለ: dominou, como 10:6 e 19:28 (Leslau mabbala p.328/PDF380). ወአፍቀርዎ: forma do impresso; a transcrição recebida tinha ወአፍቅርዎ. ሕልያን: suborno (ḥəlyān p.231/PDF283: bribe, gift), como 21:4. ይኴንን: julgava; o CSCO511 p.266/PDF303 traduz governava, com julgava em nota; ኰነነ tem os dois sentidos. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ወአፍቅርዎ, impresso ወአፍቀርዎ; CSCO510 p.214/PDF231, linha 16, ampliação a 14x; sem lema. Quarta letra ቀ, de primeira ordem, sem o traço do ቅ de ወርቅ (linha 11): e amaram-no.
 
 <a id="j40-n09"></a>
 

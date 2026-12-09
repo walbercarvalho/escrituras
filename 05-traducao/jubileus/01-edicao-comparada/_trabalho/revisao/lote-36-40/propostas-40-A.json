@@ -1,0 +1,134 @@
+[
+ {
+  "unidade": "40:3",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "fartura sobre toda a terra do Gebts",
+  "novo": "fartura em toda a terra do Gebts",
+  "motivo": "ውስተ é em (GLOSSARIO, revisão 6-15, ውስተ: em, não por; 6:7). Aqui o português pôs sobre, que é de ዲበ (40:1, 40:7).",
+  "evidencia": "ውስተ ፡ ኵሉ ፡ ምድረ ፡ ግብጽ, CSCO510 p.213/PDF230 linha 16; 40:4 e 40:12 já traduzem a mesma sequência por em toda a terra do Gebts",
+  "confianca": "média"
+ },
+ {
+  "unidade": "40:6",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "governante sobre todo o Gebts",
+  "novo": "governante em todo o Gebts",
+  "motivo": "ውስተ ፡ ኵሉ ፡ ግብጽ é em todo o Gebts; sobre seria ዲበ. Mesmo critério do glossário (ውስተ: em).",
+  "evidencia": "ወአኰነኖ ፡ ውስተ ፡ ኵሉ ፡ ግብጽ, CSCO510 p.214/PDF231 linhas 9-10",
+  "confianca": "média"
+ },
+ {
+  "unidade": "40:7",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "fê-lo governar",
+  "novo": "fê-lo dominar",
+  "motivo": "ወአመበሎ é causativo de መበለ, que o GLOSSARIO (revisão 6-15) fixa como dominar, raiz distinta de ኰነነ (governar, governante). Em 40:6-8 governar/governante já traduzem አኰነነ e መኰንን; fê-lo governar apaga a distinção. Sobre toda a sua casa (ዲበ) fica.",
+  "evidencia": "ወአመበሎ ፡ ዲበ ፡ ኵሉ ፡ ቤቱ, CSCO510 p.214/PDF231 linhas 13-14; GLOSSARIO: መበለ: dominar, 10:3, 10:6, 19:28 (Leslau mabbala p.328/PDF380, da nota, não aberto por mim)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "40:7",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "ወአመበሎ: fê-lo governar, causativo de መበለ",
+  "novo": "ወአመበሎ: fê-lo dominar, causativo de መበለ, como ወኢይመብሉ em 10:6 e 19:28",
+  "motivo": "Acompanha a troca do português em 40:7 (dominar, pelo glossário).",
+  "evidencia": "mesma da proposta de 40:7 portugues",
+  "confianca": "média"
+ },
+ {
+  "unidade": "40:6",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "que ficou para አመበለ em 40:7",
+  "novo": "que ficou para አመበለ em 40:7 e depois passou a dominar (revisão F49, como መበለ em 10:6 e 19:28)",
+  "motivo": "Sem este ajuste a nota de 40:6 diria que fê-lo governar ficou em 40:7, o que deixa de ser verdade se a proposta de 40:7 entrar.",
+  "evidencia": "mesma da proposta de 40:7 portugues",
+  "confianca": "média"
+ },
+ {
+  "unidade": "40:8",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "Yosef governou",
+  "novo": "Yosef dominou",
+  "motivo": "ወመበለ é a mesma raiz de ወአመበሎ (40:7), dominar no glossário (10:3, 10:6, 19:28). No mesmo versículo governantes é መኳንንት (ኰነነ) e julgava é ይኴንን; governou para መበለ mistura as duas raízes.",
+  "evidencia": "ወመበለ ፡ ዮሴፍ, CSCO510 p.214/PDF231 linha 15; GLOSSARIO: መበለ: dominar, raiz distinta de ኰነነ",
+  "confianca": "média"
+ },
+ {
+  "unidade": "40:8",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "sobre toda a terra do Gebts",
+  "novo": "em toda a terra do Gebts",
+  "motivo": "ውስተ ፡ ኵሉ ፡ ምድረ ፡ ግብጽ: em, como no glossário e em 40:4 e 40:12. Independente da troca de governou por dominou.",
+  "evidencia": "CSCO510 p.214/PDF231 linha 15",
+  "confianca": "média"
+ },
+ {
+  "unidade": "40:8",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "ወመበለ: governou (Leslau mabbala p.328/PDF380)",
+  "novo": "ወመበለ: dominou, como 10:6 e 19:28 (Leslau mabbala p.328/PDF380)",
+  "motivo": "Acompanha a troca de governou por dominou em 40:8.",
+  "evidencia": "mesma da proposta de 40:8 governou/dominou",
+  "confianca": "média"
+ },
+ {
+  "unidade": "40:9",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "e dos que ouviam",
+  "novo": "e para os que ouviam",
+  "motivo": "ወለእለ: o ለ, preposição, não tem palavra própria; dos herda o de de diante de todos (በቅድመ), que é outra preposição. Para os que mantém o ለ. Se o leitor principal julgar que ለ aqui só repete o sentido de diante, fica como está.",
+  "evidencia": "ወለእለ ፡ ይሰምዑ, CSCO510 p.215/PDF232 linha 7; aparato 40:9 ለ(እለ²)] om. 21 42 44 47 58, isto é, o ለ está no texto-base",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "40:12",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "dezoito centenas",
+  "novo": "dez e oito centenas",
+  "motivo": "ዐሠርተ ፡ ወሰማኒተ: o ወ entre as dezenas e as unidades tem o seu e (F51). O livro traduz assim em 5:26 (dez e cinco côvados) e 10:16 (dez e nove jubileus); em 45:13 e 46:3 está dezessete. Convenção dos numerais não decidida: ponto para Walber se a proposta não entrar.",
+  "evidencia": "ዐሠርተ ፡ ወሰማኒተ ፡ ምእተ ፡ መሳፍረ, CSCO510 p.216/PDF233 linha 1 (a linha 16 de p.215/PDF232 termina em መስፈርት); contar_e.py 40 aponta 40:12 (5 ወ, 4 e)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "40:9",
+  "frente": "A",
+  "tipo": "achado de transcrição",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ግብድ no impresso, onde se esperaria ግብጽ (40:3, 40:4, 40:8 e 40:12 trazem ግብጽ). Confirmo a forma na imagem; sem lema no aparato de 40:9. Já está na nota e na conferência; sem troca, regra F37.",
+  "evidencia": "CSCO510 p.215/PDF232 linha 4 (aberto em imagem); aparato 40:9 sem lema para ግብድ",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "40:11",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ክረምት: o livro traduz invernos em 13:12 (em sete invernos) e 22:7 (cento e setenta e cinco invernos), e GLOSSARIO linha 870 dá inverno; 40:11 (filho de trinta anos) e 40:12 (sete anos de fartura) põem anos. A nota de 40:11 diz aqui ano, como em outras idades, mas 22:7 diz invernos. Leslau k(ə)ramt p.292/PDF344, aberto por mim: rainy season, rains, winter, year, portanto os dois sentidos têm base. Além disso, em 40:12 ክረምት e ዓመት (40:12 nesse ano; 40:3 ዓመት) ficam ambos anos. Sem troca: decisão de Walber (invernos em todo o livro, ou anos para idade e contagem).",
+  "evidencia": "ወልደ ፡ ሠላሳ ፡ ክረምት, CSCO510 p.215/PDF232 linha 12; ሰብዐቱ ፡ ክረምት, linha 15; Leslau karama p.292/PDF344",
+  "confianca": "média"
+ }
+]
