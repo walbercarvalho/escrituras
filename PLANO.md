@@ -37,8 +37,8 @@ Pronto quando:
 | 6 | Leitor do Gênesis Apócrifo, com 1Q20 | feita | Sonnet 5.5 | 30 min | ~10 min | 60–100 mil | Claude |
 | 7 | Estante (em paralelo, depois da 1) | feita | Sonnet 5.5 | 30 min | ~10 min | 40–80 mil | Claude |
 | 8 | Teste em celular e computador e revisão independente | feita | Fable 5.2 no revisor | 40 min | ~30 min, com o revisor | 80–150 mil | Claude |
-| 9 | Walber confere no Chrome | próxima | | 15 min | | ~10 mil | Walber |
-| 10 | Registro e commit | | Sonnet 5.5 | 15 min | | 30–50 mil | Claude |
+| 9 | Walber confere no Chrome | feita | | 15 min | ~10 min | ~10 mil | Walber |
+| 10 | Registro e commit | feita | Sonnet 5.5 | 15 min | ~15 min | 30–50 mil | Claude |
 
 ## Mudanças
 
