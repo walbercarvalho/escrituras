@@ -38,12 +38,9 @@ Sessão nova recomendada nos lotes 21-25 e 36-40, ou antes se a conversa passar 
 ## Mudanças
 
 - 09/12/2026, Walber: escopo A, B, C e D (recomendação era A + B). As 244 dúvidas e os nomes entram; cerca de dez lotes em vez de uma releitura só.
+- 09/12, F50: lotes com cinco leitores em paralelo, triagem por script e Sonnet na releitura. Motivo: Walber achou lentos os leitores e perguntou pelo servidor Ubuntu com Ollama; o servidor não tem Ollama nem GPU, e modelos abertos leem mal ge’ez. Impacto: lote de ~1 h 30 para ~40 min; ~1,5 milhão de tokens por lote.
 
 ## Lições
 
 - 09/12, termos: a varredura por raiz consonantal achou deriva real entre lotes (ተምዐ, ፈነወ, ሠረወ); a comparação forma por forma só dava ruído. Consultar o glossário pela grafia ge’ez durante a tradução e rodar a varredura ao fim de cada livro (L087).
 - 09/12, lote 1-5: cinco leitores independentes acharam erro de texto em 90 de 163 versículos e 3 erros de transcrição que a releitura de 08/12 não achou; 4 propostas recusadas na conferência (L088).
-
-## Mudanças
-
-- 09/12, F50: lotes com cinco leitores em paralelo, triagem por script e Sonnet na releitura. Motivo: Walber achou lentos os leitores e perguntou pelo servidor Ubuntu com Ollama; o servidor não tem Ollama nem GPU, e modelos abertos leem mal ge’ez. Impacto: lote de ~1 h 30 para ~40 min; ~1,5 milhão de tokens por lote.
