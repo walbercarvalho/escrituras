@@ -1,0 +1,47 @@
+[
+  {
+    "unidade": "47:1",
+    "recebido": "ኢዩቤልዉ",
+    "trabalho": "ኢዩቤሌዉ",
+    "fonte": "CSCO510 p.240/PDF257, linha 1, ampliação a 7x pelo leitor auxiliar e revista pelo tradutor na faixa a 3,5x; sem lema",
+    "motivo": "Quarta letra ሌ, de quinta ordem, com o anel no pé, como em ኢዮቤሌዎን na linha 3; as duas grafias do livro ficam como impressas.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 47-50 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "47:3",
+    "recebido": "በእንቲሃ",
+    "trabalho": "በእንቲአሃ",
+    "fonte": "CSCO510 p.240/PDF257, linha 8, ampliação a 5x; lema do aparato በእንቲአሃ (-አሁ 20; -አከ 38)",
+    "motivo": "Letra አ omitida: por causa dela.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 47-50 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "47:7",
+    "recebido": "እኅርከ",
+    "trabalho": "እኅትከ",
+    "fonte": "CSCO510 p.241/PDF258, linha 1, ampliação a 5x; lema do aparato እኅትከ (እኅተከ 12 21)",
+    "motivo": "Terceira letra ት, igual ao ት de ወትቤላ na mesma linha: a tua irmã.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 47-50 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "47:7",
+    "recebido": "[ ወትቤላ ፡ ሑሪ ። ] ፡",
+    "trabalho": "[ወትቤላ ፡ ሑሪ ።]",
+    "fonte": "CSCO510 p.241/PDF258, linha 3, ampliação a 5x; aparato: ሕፃን] + ወትቤ ፡ ሑሪ 38",
+    "motivo": "Pontuação: no impresso o colchete do editor fecha colado em ሑሪ ። e não há divisor depois dele.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 47-50 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "47:8",
+    "recebido": "ወሐፀነተከ ።",
+    "trabalho": "ወሐፀነተከ ፡",
+    "fonte": "CSCO510 p.241/PDF258, linha 4, ampliação a 5x",
+    "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 47-50 contra o impresso, antes da tradução"
+  }
+]

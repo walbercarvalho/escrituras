@@ -1,0 +1,68 @@
+{
+  "capitulo": 47,
+  "data": "09/12/2026",
+  "estado": "primeiro rascunho",
+  "limite": "Primeiro português, escrito do ge’ez de trabalho antes de abrir o apoio CSCO511 destes capítulos. Preservado sem correção; o texto final está em dados.json.",
+  "registros": [
+    {
+      "unidade": "47:1",
+      "geez": "ወበሱባዔ ፡ ሳብዕ ፡ በሳብዕ ፡ ዓመት ፡ በዘ ፡ አርብዓ ፡ ወሰብዓቱ ፡ ኢዩቤሌዉ ፡ መጽአ ፡ አቡከ ፡ እምድረ ፡ ከናአን ፡ ወተወለድከ ፡ በራብዕ ፡ ሱባዔ ፡ በሳድስ ፡ ዓመቱ ፡ በዘ ፡ አርብዓ ፡ ወሰማኒቱ ፡ ኢዮቤሌዎን ፡ ዘውእቱ ፡ መዋዕለ ፡ ምንዳቤ ፡ ላዕለ ፡ ውሉደ ፡ እስራኤል ።",
+      "portugues": "E na sétima semana, no sétimo ano, no quadragésimo sétimo jubileu, o teu pai veio da terra de Kanaan; e tu nasceste na quarta semana, no sexto ano dela, no quadragésimo oitavo jubileu, que [foram] os dias de aflição sobre os filhos de Esrael."
+    },
+    {
+      "unidade": "47:2",
+      "geez": "ወአዘዘ ፡ ንጉሠ ፡ ግብጽ ፡ ፈርዖን ፡ ትእዛዘ ፡ ላዕሌሆሙ ፡ ከመ ፡ ይግድፉ ፡ ውሉዶሙ ፡ ኵሎ ፡ ሮሰ ፡ ዘተወልደ ፡ ውስተ ፡ ፈለግ ፡",
+      "portugues": "E o rei do Gebts, o Faron, deu uma ordem acerca deles: que lançassem os seus filhos, todo macho[?] que nascesse, no rio."
+    },
+    {
+      "unidade": "47:3",
+      "geez": "ወነበሩ ፡ እንዘ ፡ ይገድፉ ፡ ሰብዐተ ፡ ወርኀ ፡ እስከ ፡ አመ ፡ ዕለተ ፡ ተወለድከ ። ወኀብአተከ ፡ እምከ ፡ ሠለስተ ፡ አውራኀ ፡ ወነገሩ ፡ በእንቲአሃ ።",
+      "portugues": "E continuaram lançando[-os] sete meses, até o dia em que tu nasceste. E a tua mãe te escondeu três meses, e falaram[?] a respeito dela."
+    },
+    {
+      "unidade": "47:4",
+      "geez": "ወገብረት ፡ ለከ ፡ ነፍቀ ፡ ወለበጠታ ፡ ፒሳ ፡ ወአስፋሊጦ ፡ ወአንበረቶ ፡ ውስተ ፡ ሣዕር ፡ ኀበ ፡ ድንጋገ ፡ ፈለግ ፡ ወአንበረተከ ፡ ውስቴታ ፡ ሰቡዐ ፡ መዋዕለ ። ወእምከ ፡ ትመጽእ ፡ በሌሊት ፡ ወታጠብወከ ፡ ወመዓልተ ፡ ተዐቅበከ ፡ ማርያ ፡ እኅትከ ፡ እምነ ፡ አዕዋፍ ፡",
+      "portugues": "E ela fez para ti uma arca[?], e revestiu-a de pez e de asfalto, e pô-la na erva, junto à margem do rio, e pôs-te nela sete dias. E a tua mãe vinha de noite e te amamentava, e de dia Marya, a tua irmã, te guardava das aves."
+    },
+    {
+      "unidade": "47:5",
+      "geez": "ወበውእቱ ፡ መዋዕል ፡ ወፅአት ፡ ተርሙት ፡ ወለተ ፡ ፈርዖን ፡ ከመ ፡ ትትኀፀብ ፡ በውስተ ፡ ፈለግ ፡ ወሰምዐት ፡ ቃለከ ፡ እንዘ ፡ ትበኪ ፡ ወትቤ ፡ ለዕብራዊያቲሃ ፡ ከመ ፡ ያምጽአከ ፡ ወአምጽአከ ፡ ኀቤሃ ፡",
+      "portugues": "E naqueles dias saiu Tarmut, filha do Faron, para se banhar no rio, e ouviu a tua voz enquanto choravas, e disse às suas Ebrawiyat que te trouxesse; e trouxe-te a ela."
+    },
+    {
+      "unidade": "47:6",
+      "geez": "ወአውፅአተከ ፡ እምነፍቅ ፡ ወምሕረተከ ።",
+      "portugues": "E tirou-te da arca[?], e teve misericórdia de ti."
+    },
+    {
+      "unidade": "47:7",
+      "geez": "ወትቤላ ፡ እኅትከ ፡ እሖርኑ ፡ ወእጸውዕ ፡ ለኪ ፡ አሐተ ፡ እምዕብራዊያት ፡ እንተ ፡ ተሐፅኖ ፡ ወታጠብዎ ፡ ለኪ ፡ ለዝ ፡ ሕፃን ። [ወትቤላ ፡ ሑሪ ።]",
+      "portugues": "E a tua irmã disse-lhe: Irei eu e chamarei para ti uma das Ebrawiyat, que crie e amamente para ti este menino? [E disse-lhe: Vai.]"
+    },
+    {
+      "unidade": "47:8",
+      "geez": "ወሖረት ፡ ወጸውዐታ ፡ ለእምከ ፡ ለኢዮክቤት ፡ ወወሀበታ ፡ ዐስበ ፡ ወሐፀነተከ ፡",
+      "portugues": "E foi e chamou a tua mãe, Iyokbet; e ela deu-lhe paga, e ela te criou."
+    },
+    {
+      "unidade": "47:9",
+      "geez": "ወእምዝ ፡ ልሂቀከ ፡ ወሰዱከ ፡ ቤተ ፡ ፈርዖን ፡ ወኮንከ ፡ ውሉዳ ፡ ወመሀረከ ፡ ዕብራን ፡ አቡከ ፡ መጽሐፈ ፡ ወእምዘ ፡ ፈጸምከ ፡ ሠለስተ ፡ ሱባዔ ፡ አብአከ ፡ ውስተ ፡ ዐጸደ ፡ መንግሥት ።",
+      "portugues": "E depois, quando cresceste, levaram-te à casa do Faron, e tornaste-te filho dela; e Ebran, o teu pai, ensinou-te a escrita; e depois que completaste três semanas, levou-te para o átrio do reino."
+    },
+    {
+      "unidade": "47:10",
+      "geez": "ወሀለውከ ፡ ውስተ ፡ ዐጸድ ፡ ሠለስተ ፡ ሱባዔ ፡ ዓመት ፡ እስከ ፡ መዋዕል ፡ አመ ፡ ወፃእከ ፡ እምዐጸደ ፡ መንግሥት ። ወርኢኮ ፡ ለግብጻዊ ፡ እንዘ ፡ ይዘብጦ ፡ ለካልእከ ፡ ዘእምነ ፡ ውሉደ ፡ እስራኤል ፡ ወቀተልኮ ፡ ወኀባእኮ ፡ ውስተ ፡ ኆጻ ።",
+      "portugues": "E estiveste no átrio três semanas de anos, até os dias em que saíste do átrio do reino. E viste o Gebtsawi espancando o teu companheiro, dos filhos de Esrael, e mataste-o e escondeste-o na areia."
+    },
+    {
+      "unidade": "47:11",
+      "geez": "ወበሳኒታ ፡ ዕለት ፡ ረከብከ ፡ ክልኤተ ፡ እንዘ ፡ ይትባአሱ ፡ እምውሉደ ፡ እስራኤል ፡ ወትቤሎ ፡ ለዘይትዔገል ፡ ለምንት ፡ ትዘብጥ ፡ እኅዋከ ፡",
+      "portugues": "E no dia seguinte achaste dois dos filhos de Esrael brigando, e disseste àquele que oprimia: Por que espancas o teu irmão?"
+    },
+    {
+      "unidade": "47:12",
+      "geez": "ወተምዕዐ ፡ ወተቈጥዐ ፡ ወይቤ ፡ መኑ ፡ ሤመከ ፡ ላዕሌነ ፡ መልአከ ፡ ወመኰንነ ፡ ትቅትለኒኑ ፡ ትፈቅድ ፡ በከመ ፡ ቀተልኮ ፡ ለግብጻዊ ፡ ወፈራህከ ፡ ወጐየይከ ፡ እምቅድመ ፡ ዝንቱ ፡ ነገር ።",
+      "portugues": "E ele irou-se e indignou-se, e disse: Quem te pôs sobre nós por chefe[?] e governante? Queres matar-me como mataste o Gebtsawi? E temeste e fugiste por causa desta palavra."
+    }
+  ]
+}

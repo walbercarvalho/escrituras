@@ -1,0 +1,192 @@
+{
+  "livro": "መጽሐፈ ኩፋሌ (Livro das Divisões; Jubileus)",
+  "capitulo": 50,
+  "data": "09/12/2026",
+  "estado": "rascunho",
+  "base_continua": "Ge’ez de VanderKam CSCO510 p.251-255/PDF268-272; Ran HaCohen F35, retificações em trabalho",
+  "limites": "Primeiro português escrito do ge’ez de trabalho antes de abrir o apoio; preservado em jubileus-50-primeiro-rascunho.json. Apoio CSCO511 p.325-327/PDF362-364 comparado depois. Ajustes feitos depois da comparação ou das consultas estão declarados nas notas. Emendas e suplementos do apoio inglês não entraram no texto. Não é colação exaustiva dos manuscritos. Texto ge’ez do capítulo conferido inteiro contra o impresso CSCO510 em 09/12/2026, antes da tradução. Verbetes que não foram localizados no Leslau nesta sessão ficam marcados [?] e listados nas notas.",
+  "retificacoes_transcricao": [
+    {
+      "unidade": "50:6",
+      "recebido": "ወኵሉ",
+      "trabalho": "ወኵሎ",
+      "fonte": "CSCO510 p.253/PDF270, linha 3, ampliação a 5x; lema do aparato ወኵሎ (-ሉ 12 25 38 42 47)",
+      "motivo": "Última letra ሎ, de sétima ordem, como em ሎቱ na linha 1; a forma recebida é a variante de cinco manuscritos.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 47-50 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "50:9",
+      "recebido": "ኢትግበሩ ፡ ሰንበት",
+      "trabalho": "ኢትግበሩ ፡ በዕለተ ፡ ሰንበት",
+      "fonte": "CSCO510 p.253/PDF270, linha 14, ampliação a 5x; lema do aparato በዕለተ ፡ ሰንበት (ባቲ ፡ ወኢ 38)",
+      "motivo": "Palavra pulada: no dia de sábado.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 47-50 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "50:9",
+      "recebido": "ዕለት ፡ በዓል",
+      "trabalho": "ዕለተ ፡ በዓል",
+      "fonte": "CSCO510 p.254/PDF271, linha 4, ampliação a 5x; a numeração dos lemas ዕለተ⁴ e ዕለተ⁵ do aparato só fecha com esta forma",
+      "motivo": "Última letra ተ, igual à de ወዕለተ na mesma linha e diferente do ት de ቅድስት.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 47-50 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "50:11",
+      "recebido": "ተአዘዝከ ።",
+      "trabalho": "ተአዘዝከ ፡",
+      "fonte": "CSCO510 p.254/PDF271, linha 15, ampliação a 5x",
+      "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 47-50 contra o impresso, antes da tradução"
+    },
+    {
+      "unidade": "50:12",
+      "recebido": "ወእመኒ",
+      "trabalho": "ወእመሂ",
+      "fonte": "CSCO510 p.255/PDF272, linha 4, ampliação a 5x e 10x; aparato: እመሂ³ om. 20",
+      "motivo": "Última letra ሂ, igual a እመሂ ፡ አርዌ na mesma linha e diferente do ኒ de ዘወሀበኒ (linhas 8 e 9).",
+      "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+      "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 47-50 contra o impresso, antes da tradução"
+    }
+  ],
+  "termos_glossario": "Elim proposto; para além (ማዕዶት), regras (ፍትሕ), trabalho (ምግባር), comércio (ተሣየጠ), campo (ወፍር) e o fecho do livro registrados em GLOSSARIO.md. Não é aprovação.",
+  "registros": [
+    {
+      "unidade": "50:1",
+      "geez": "ወእምድኅረዝ ፡ ሕግ ፡ አይዳዕኩከ ፡ መዋዕለ ፡ ሰንበታት ፡ በገዳመ ፡ ሲና ፡ እንተ ፡ ይእቲ ፡ ማእከለ ፡ ኤሊም ፡ ወሲና ፡",
+      "portugues": "E depois desta lei eu te fiz saber os dias dos sábados no deserto de Sina, que está entre Elim e Sina.",
+      "nota_id": "J50-N01",
+      "nota_titulo": "Depois desta lei; deserto de Sina; Elim",
+      "nota": "CSCO510 p.251-255/PDF268-272, 50:1. ወእምድኅረዝ ፡ ሕግ: depois desta lei; também se pode ler depois disto, a lei, com ሕግ como objeto. አይድዐ: fazer saber (Leslau ʾaydəʿa p.626/PDF678). ገዳመ ፡ ሲና: deserto de Sina, como todos os manuscritos; o editor emenda para Sin, por Êx 16:1, com Charles, Hartom e Berger, porque o deserto fica entre Elim e Sina (CSCO511 p.325/PDF362). O português segue o ge'ez e deixa a dificuldade à vista. ኤሊም: Elim, nome novo no glossário. ሰንበት: sábado, como 2:9.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.251-255/PDF268-272; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "50:2",
+      "geez": "ወሰንበታተ ፡ ምድርኒ ፡ ነገርኩከ ፡ በደብረ ፡ ሲና ፡ ወዓመታተ ፡ ኢዮቤሌዎኒ ፡ ውስተ ፡ ሰንበታተ ፡ ዓመታት ፡ ወዓመቶሰ ፡ ኢነገርናከ ፡ እስከ ፡ አመ ፡ ትበውኡ ፡ ውስተ ፡ ምድር ፡ እንተ ፡ ትእኅዙ ፡",
+      "portugues": "E também os sábados da terra eu te contei no monte Sina, e também os anos dos jubileus nos sábados de anos; mas o ano dele não te contamos, até que entreis na terra que possuireis.",
+      "nota_id": "J50-N02",
+      "nota_titulo": "Sábados da terra; sábados de anos",
+      "nota": "CSCO510 p.251-255/PDF268-272, 50:2. ሰንበታተ ፡ ምድር: os sábados da terra; ሰንበታተ ፡ ዓመታት: sábados de anos, como 2:9. ዓመቶሰ: mas o ano dele, com -ሰ de contraste; ኢነገርናከ: primeira pessoa plural, não te contamos.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.251-255/PDF268-272; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "50:3",
+      "geez": "ወታሰነብት ፡ ምድርኒ ፡ ሰንበታቲሃ ፡ በነቢሮቶሙ ፡ ዲቤሃ ፡ ወዓመቶ ፡ ለኢዮቤል ፡ ያእምሩ ።",
+      "portugues": "E a terra também guardará os seus sábados quando eles habitarem sobre ela, e [que] conheçam o ano do jubileu.",
+      "nota_id": "J50-N03",
+      "nota_titulo": "Guardar os sábados; conheçam",
+      "nota": "CSCO510 p.251-255/PDF268-272, 50:3. አሰንበተ: guardar sábado (Leslau ʾasanbata p.506/PDF558: keep, observe the Sabbath); o Leslau registra também sábado da terra como ano de descanso. ያእምሩ: subjuntivo, [que] conheçam, a forma mais atestada; Dillmann e Charles leram o indicativo (CSCO511 p.325/PDF362); o primeiro português tinha conhecerão. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.251-255/PDF268-272; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "50:4",
+      "geez": "በእንተዝ ፡ ሠራዕኩ ፡ ለከ ፡ ሱባዔ ፡ ዓመታት ፡ ወኢዮቤሌዎታተ ፡ አርብዓ ፡ ወተስዐቱ ፡ ኢዮቤሌዎታት ፡ እምነ ፡ መዋዕሊሁ ፡ ለአዳም ፡ እስከ ፡ ዛቲ ፡ ዕለት ፡ ወሱባዔ ፡ አሐዱ ፡ ወክልኤ ፡ ዓመታት ፡ ወዓዲ ፡ አርብዓ ፡ ዓመት ፡ ርሑቅ ፡ ለአእምሮ ፡ ትእዛዛተ ፡ እግዚአብሔር ፡ እስከ ፡ አመ ፡ ያዐድው ፡ ማዕዶተ ፡ ምድረ ፡ ከናአን ፡ ዐዲዎሙ ፡ ዮርዳኖስ ፡ ገጸ ፡ ዐረቢሁ ፡",
+      "portugues": "Por isso eu te ordenei as semanas de anos e os jubileus: quarenta e nove jubileus desde os dias de Adam até este dia, e uma semana e dois anos; e ainda quarenta anos [estão] longe, para aprender os mandamentos de Egziabher, até que [ele os] faça atravessar para além, [para] a terra de Kanaan, tendo eles atravessado o Yordanos para o lado ocidental dele.",
+      "nota_id": "J50-N04",
+      "nota_titulo": "Ordenei; longe; fazer atravessar para além",
+      "nota": "CSCO510 p.251-255/PDF268-272, 50:4. ሠርዐ: ordenar, raiz de ሥርዐት. ሱባዔ ፡ ዓመታት: semanas de anos, como 46:1. ርሑቅ: longe (Leslau rəḥuq p.467/PDF519); o primeiro português tinha faltam. ያዐድው: causativo singular, faça atravessar, com sujeito Egziabher subentendido; é a forma dos manuscritos 12 20 25 e a do texto de trabalho; outros têm o simples, atravessem, que Dillmann, Charles e todos os tradutores escolheram (CSCO511 p.325/PDF362); o primeiro português seguia essa leitura. ማዕዶተ: para além, acusativo adverbial (Leslau māʿədota p.56/PDF108: across, beyond, to the opposite side). ዐዲዎሙ: tendo eles atravessado, infinitivo com sufixo. ገጸ ፡ ዐረቢሁ: o lado ocidental dele. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.251-255/PDF268-272; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "50:5",
+      "geez": "ወኢዮቤሌዎታት ፡ የኀልፉ ፡ እስከ ፡ አመ ፡ ይነጽሕ ፡ እስራኤል ፡ እምኵሉ ፡ አበሳ ፡ ዝሙት ፡ ወርኵስ ፡ ወግማኔ ፡ ወኀጢአት ፡ ወጌጋይ ፡ ወየኀድር ፡ ውስተ ፡ ኵሉ ፡ ምድር ፡ እንዘ ፡ ይትአመን ፡ ወአልቦ ፡ እንከ ፡ ሎቱ ፡ መነሂ ፡ ሰይጣነ ፡ ወአልቦ ፡ መነሂ ፡ እኩየ ፡ ወትነጽሕ ፡ ምድር ፡ እምውእቱ ፡ ጊዜ ፡ እስከ ፡ ኵሉ ፡ መዋዕል ።",
+      "portugues": "E os jubileus passarão até que Esrael seja puro de toda transgressão de fornicação, impureza, contaminação, pecado e desvio, e habite em toda a terra confiando; e não haverá mais para ele nenhum Saytan, e não haverá nenhum mau; e a terra será pura daquele tempo até todos os dias.",
+      "nota_id": "J50-N05",
+      "nota_titulo": "Seja puro; os cinco nomes da falta; confiando; Saytan",
+      "nota": "CSCO510 p.251-255/PDF268-272, 50:5. ይነጽሕ e ትነጽሕ: seja puro e será pura, o mesmo verbo. አበሳ, transgressão; ዝሙት, fornicação; ርኵስ, impureza; ግማኔ, contaminação; ኀጢአት, pecado; ጌጋይ, desvio: as formas do glossário. ይትአመን: confiando (Leslau taʾamna p.24/PDF76: trust, live in confidence, be safe); o verbete dá também estar em segurança. ሰይጣን: Saytan, como o glossário; o inglês dá satan com minúscula. እስከ ፡ ኵሉ ፡ መዋዕል: até todos os dias, literal. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.251-255/PDF268-272; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "50:6",
+      "geez": "ወናሁ ፡ ትእዛዘ ፡ ሰንበታትኒ ፡ ጸሐፍኩ ፡ ለከ ፡ ወኵሎ ፡ ፍትሐተ ፡ ሕገጊሁ ፡",
+      "geez_recebido": "ወናሁ ፡ ትእዛዘ ፡ ሰንበታትኒ ፡ ጸሐፍኩ ፡ ለከ ፡ ወኵሉ ፡ ፍትሐተ ፡ ሕገጊሁ ፡",
+      "portugues": "E eis que também o mandamento dos sábados eu te escrevi, e todas as regras das suas leis.",
+      "nota_id": "J50-N06",
+      "nota_titulo": "Mandamento dos sábados; regras das leis",
+      "nota": "CSCO510 p.251-255/PDF268-272, 50:6. ትእዛዝ: mandamento, singular. ፍትሐተ ፡ ሕገጊሁ: as regras das suas leis; ፍትሕ, regra, como ፍትሐ ፡ ሕግ em 3:31 (Leslau fətḥ p.170/PDF222: precept, law, judgment); ሕገግ, plural de ሕግ, como 23:26. ወኵሎ pelo impresso (ver a conferência). Transcrição corrigida contra o impresso: recebido ወኵሉ, impresso ወኵሎ; CSCO510 p.253/PDF270, linha 3, ampliação a 5x; lema do aparato ወኵሎ (-ሉ 12 25 38 42 47). Última letra ሎ, de sétima ordem, como em ሎቱ na linha 1; a forma recebida é a variante de cinco manuscritos.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.251-255/PDF268-272; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "50:7",
+      "geez": "ሰዱሰ ፡ ዕለተ ፡ ትገብር ፡ ግብረ ፡ ወአመ ፡ ሳብዕት ፡ ዕለት ፡ ሰንበት ፡ ዘእግዚአብሔር ፡ አምላክክሙ ፡ ኢትግበሩ ፡ ባቲ ፡ ኵሎ ፡ ግብረ ፡ አንትሙ ፡ ወውሉድክሙ ፡ ወአግብርቲክሙ ፡ ወአእማቲክሙ ፡ ወኵሉ ፡ እንስሳክሙ ፡ ወነኪርኒ ፡ ዘኀቤክሙ ።",
+      "portugues": "Seis dias farás trabalho, e no sétimo dia [é] o sábado de Egziabher, vosso Amlak. Não façais nele trabalho algum, vós, os vossos filhos, os vossos servos e as vossas servas, e todo o vosso gado, e também o estrangeiro que [está] convosco.",
+      "nota_id": "J50-N07",
+      "nota_titulo": "Seis dias; vós; estrangeiro",
+      "nota": "CSCO510 p.251-255/PDF268-272, 50:7. ሰዱሰ ፡ ዕለተ: seis dias, acusativo de tempo. ወአመ ፡ ሳብዕት ፡ ዕለት: e no sétimo dia, com preposição, como a LXX e o Êxodo etíope de 20:10; o plural vosso e os verbos no plural só concordam com um targum (CSCO511 p.325-326/PDF362-363). አመት: serva. ነኪር: estrangeiro, como 1:8.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.251-255/PDF268-272; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "50:8",
+      "geez": "ወሰብእ ፡ ዘይገብር ፡ ምንተሂ ፡ ግብረ ፡ ባቲ ፡ ይሙት ፡ ኵሉ ፡ ብእሲ ፡ ዘይጌምና ፡ ለዛ ፡ ዕለት ፡ ዘይሰክብ ፡ ምስለ ፡ ብእሲት ፡ ወዘሂ ፡ ይትናገር ፡ ነገረ ፡ ምግባር ፡ ባቲ ፡ ከመ ፡ ይግበር ፡ ባቲ ፡ ገዪሶ ፡ ወበእንተኒ ፡ ኵሉ ፡ ሠዪጥ ፡ ወተሣይጦ ፡ ወዘሂ ፡ ማየ ፡ ይቀድሕ ፡ ባቲ ፡ ዘኢያስተዳለወ ፡ ሎቱ ፡ በዕለተ ፡ ሳድስት ፡ ወዘኒ ፡ አንሥአ ፡ ዘይጸውር ፡ ኵሎ ፡ ከመ ፡ ያውፅእ ፡ እምደብተራሁ ፡ ወእመኒ ፡ እምቤቱ ፡ ይሙት ።",
+      "portugues": "E o homem que fizer nele qualquer trabalho, morra. Todo homem que contaminar este dia, que se deitar com mulher, e quem falar nele palavra de trabalho, que vai fazer nele viagem[?], e também acerca de toda venda e comércio, e quem tirar nele água que não preparou para si no sexto dia, e quem levantar aquilo que carrega, qualquer [coisa], para tirá-lo da sua tenda ou da sua casa: morra.",
+      "nota_id": "J50-N08",
+      "nota_titulo": "Contaminar; palavra de trabalho; viagem; comércio; carregar",
+      "nota": "CSCO510 p.251-255/PDF268-272, 50:8. ገመነ: contaminar, raiz de ግማኔ (Leslau gammana p.194/PDF246: pollute, profane, contaminate). ነገረ ፡ ምግባር: palavra de trabalho; ምግባር, obra, trabalho, ocupação, também negócio (məgbār p.178/PDF230), da raiz de ግብር, trabalho, deste capítulo; os manuscritos 20 25 35 44 58 têm o substantivo, os outros um verbo (CSCO511 p.326/PDF363). O primeiro português tinha negócio com [?]. ከመ: que, declarativo, o conteúdo da palavra. ገዪሶ: viagem [?]; o Leslau dá como sentido principal madrugar, fazer as coisas cedo, e viajar só como exemplo, e gays, jornada (gesa p.208/PDF260); o inglês dá set out on a trip. ሠዪጥ ፡ ወተሣይጦ: venda e comércio (śeṭa, vender; taśāyaṭa, comerciar, vender entre si p.540/PDF592); o primeiro português tinha compra, que o verbete não dá; a ordem é a do texto. ቀድሐ: tirar água (qadḥa p.420/PDF472). አስተዳለወ: preparar. ዘይጸውር: aquilo que carrega, oração relativa, objeto de levantar (ṣora p.567/PDF619); o primeiro português a lia como finalidade. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.251-255/PDF268-272; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "50:9",
+      "geez": "ኢትግበሩ ፡ በዕለተ ፡ ሰንበት ፡ ምንተሂ ፡ ግብረ ፡ ዘኢያስተዳለውክምዎ ፡ ለክሙ ፡ በዕለተ ፡ ሳድስት ፡ ለበሊዕ ፡ ወለሰቲይ ፡ ወለአዕርፎ ፡ ወለአሰንብቶ ፡ እምኵሉ ፡ ግብር ፡ በዛቲ ፡ ዕለት ፡ ወለባርኮ ፡ እግዚአብሔር ፡ አምላክክሙ ። ዘወሀበክሙ ፡ ዕለተ ፡ በዓል ፡ ወዕለተ ፡ ቅድስተ ፡ ወዕለተ ፡ መንግሥት ፡ ቅድስት ፡ ለኵሉ ፡ እስራኤል ፡ ዛቲ ፡ ዕለት ፡ በመዋዕሊሆሙ ፡ በኵሉ ፡ መዋዕል ፡",
+      "geez_recebido": "ኢትግበሩ ፡ ሰንበት ፡ ምንተሂ ፡ ግብረ ፡ ዘኢያስተዳለውክምዎ ፡ ለክሙ ፡ በዕለተ ፡ ሳድስት ፡ ለበሊዕ ፡ ወለሰቲይ ፡ ወለአዕርፎ ፡ ወለአሰንብቶ ፡ እምኵሉ ፡ ግብር ፡ በዛቲ ፡ ዕለት ፡ ወለባርኮ ፡ እግዚአብሔር ፡ አምላክክሙ ። ዘወሀበክሙ ፡ ዕለት ፡ በዓል ፡ ወዕለተ ፡ ቅድስተ ፡ ወዕለተ ፡ መንግሥት ፡ ቅድስት ፡ ለኵሉ ፡ እስራኤል ፡ ዛቲ ፡ ዕለት ፡ በመዋዕሊሆሙ ፡ በኵሉ ፡ መዋዕል ፡",
+      "portugues": "Não façais no dia de sábado trabalho algum que não preparastes para vós no sexto dia, para comer, beber, repousar e guardar o sábado de todo trabalho neste dia, e para bendizer Egziabher, vosso Amlak, que vos deu dia de festa e dia santo; e dia de reino santo[?] para todo Esrael é este dia, nos seus dias, em todos os dias.",
+      "nota_id": "J50-N09",
+      "nota_titulo": "Palavra pulada; repousar; reino santo",
+      "nota": "CSCO510 p.251-255/PDF268-272, 50:9. በዕለተ: restaurado da página impressa; a transcrição recebida o tinha pulado (ver a conferência). አዕረፈ: repousar; አሰንበተ: guardar sábado, como 50:3. ወዕለተ ፡ መንግሥት ፡ ቅድስት: dia de reino santo ou dia santo do reino; ቅድስት concorda com መንግሥት ou com ዕለት (CSCO511 p.326/PDF363, que traduz day of the holy kingdom). Fica [?]. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ኢትግበሩ ፡ ሰንበት, impresso ኢትግበሩ ፡ በዕለተ ፡ ሰንበት; CSCO510 p.253/PDF270, linha 14, ampliação a 5x; lema do aparato በዕለተ ፡ ሰንበት (ባቲ ፡ ወኢ 38). Palavra pulada: no dia de sábado. Transcrição corrigida contra o impresso: recebido ዕለት ፡ በዓል, impresso ዕለተ ፡ በዓል; CSCO510 p.254/PDF271, linha 4, ampliação a 5x; a numeração dos lemas ዕለተ⁴ e ዕለተ⁵ do aparato só fecha com esta forma. Última letra ተ, igual à de ወዕለተ na mesma linha e diferente do ት de ቅድስት.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.251-255/PDF268-272; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "50:10",
+      "geez": "እስመ ፡ ዐባይ ፡ ክብር ፡ እንተ ፡ ወሀበ ፡ እግዚአብሔር ፡ ለእስራኤል ፡ ለበሊዕ ፡ ወለሰቲይ ፡ ወለጸጊብ ፡ በዛቲ ፡ ዕለተ ፡ በዓል ፡ ወለአዕርፎ ፡ ባቲ ፡ እምኵሉ ፡ ግብር ፡ ዘእምግብረ ፡ እጓለ ፡ እመሕያው ፡ ዘእንበለ ፡ ዐጢነ ፡ ዕጣን ፡ ወለአብኦ ፡ ቍርባን ፡ ወመሥዋዕት ፡ ቅድመ ፡ እግዚአብሔር ፡ ለመዋዕል ፡ ወለሰንበታት ፡",
+      "portugues": "Porque [é] grande honra que Egziabher deu a Esrael comer, beber e saciar-se neste dia de festa, e repousar nele de todo trabalho que é do trabalho dos humanos, exceto queimar incenso e trazer oferta e sacrifício diante de Egziabher para os dias e para os sábados.",
+      "nota_id": "J50-N10",
+      "nota_titulo": "Grande honra; saciar-se; humanos",
+      "nota": "CSCO510 p.251-255/PDF268-272, 50:10. ክብር: honra. ጸግበ: saciar-se (Leslau ṣagba p.549/PDF601). እጓለ ፡ እመሕያው: os humanos, como 21. ዐጢነ ፡ ዕጣን: queimar incenso, como o glossário. ለአብኦ: ኦ/አ indistinto no impresso (ver a conferência). ቍርባን ፡ ወመሥዋዕት: oferta e sacrifício, como o glossário.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.251-255/PDF268-272; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "50:11",
+      "geez": "ዝግብር ፡ ባሕቲቱ ፡ ይትገበር ፡ በመዋዕለ ፡ ሰንበታት ፡ በቤተ ፡ መቅደሱ ፡ ለእግዚአብሔር ፡ አምላክክሙ ፡ ከመ ፡ ያስተስርዩ ፡ ዲበ ፡ እስራኤል ፡ መባአ ፡ ወትረ ፡ ዕለተ ፡ እምዕለት ፡ ለተዝካር ፡ ዘይሠጠው ፡ ቅድመ ፡ እግዚአብሔር ፡ ወይትወከፎሙ ፡ ለዓለም ፡ ዕለተ ፡ እምዕለት ፡ በከመ ፡ ተአዘዝከ ፡",
+      "geez_recebido": "ዝግብር ፡ ባሕቲቱ ፡ ይትገበር ፡ በመዋዕለ ፡ ሰንበታት ፡ በቤተ ፡ መቅደሱ ፡ ለእግዚአብሔር ፡ አምላክክሙ ፡ ከመ ፡ ያስተስርዩ ፡ ዲበ ፡ እስራኤል ፡ መባአ ፡ ወትረ ፡ ዕለተ ፡ እምዕለት ፡ ለተዝካር ፡ ዘይሠጠው ፡ ቅድመ ፡ እግዚአብሔር ፡ ወይትወከፎሙ ፡ ለዓለም ፡ ዕለተ ፡ እምዕለት ፡ በከመ ፡ ተአዘዝከ ።",
+      "portugues": "Só este trabalho seja feito nos dias de sábados, na casa do santuário de Egziabher, vosso Amlak, para que façam expiação por Esrael com oferenda, continuamente, dia após dia, para memória que seja aceita[?] diante de Egziabher; e ele os receba para sempre, dia após dia, como te foi ordenado.",
+      "nota_id": "J50-N11",
+      "nota_titulo": "Expiação; continuamente; aceita",
+      "nota": "CSCO510 p.251-255/PDF268-272, 50:11. አስተስረየ: fazer expiação (Leslau ʾastasraya p.515/PDF567: make atonement, intercede). መባእ: oferenda, como 32. ወትረ: continuamente, advérbio; o primeiro português o fazia adjetivo. ዘይሠጠው: que seja aceita; o Leslau registra a raiz com ሰ, tasaṭwa, accept, e səṭəw, acceptable (p.519/PDF571), e não há entrada com ሠ; a equivalência das duas letras não está no verbete. Fica [?]. ተወከፈ: receber (tawakfa p.611/PDF663). በከመ ፡ ተአዘዝከ: como te foi ordenado; divisor final pelo impresso (ver a conferência). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ተአዘዝከ ።, impresso ተአዘዝከ ፡; CSCO510 p.254/PDF271, linha 15, ampliação a 5x. Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.251-255/PDF268-272; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "50:12",
+      "geez": "ወኵሉ ፡ ሰብእ ፡ ዘይገብር ፡ ግብረ ፡ ወዘሂ ፡ የሐውር ፡ መንገደ ፡ ወዘሂ ፡ ይትቀነይ ፡ ወፍረ ፡ ወእመሂ ፡ በቤቱ ፡ ወእመሂ ፡ በኵሉ ፡ መካን ። ወዘሂ ፡ ያነድድ ፡ እሳተ ፡ ወዘሂ ፡ ይጼዐን ፡ ዲበ ፡ ኵሉ ፡ እንስሳ ። ወዘሂ ፡ ይነግድ ፡ በሐመር ፡ ባሕረ ፡ ወኵሉ ፡ ሰብእ ፡ ዘይዘብጥ ፡ ወይቀትል ፡ ምንተሂ ፡ ወዘሂ ፡ የሐርድ ፡ እንስሳ ፡ ወዖፈ ፡ ወዘሂ ፡ አሥገረ ፡ እመሂ ፡ አርዌ ፡ ወዖፈ ፡ ወእመሂ ፡ ዓሣ ፡ ወዘሂ ፡ ይጸውም ፡ ወይገብር ፡ ፀብአ ፡ በዕለተ ፡ ሰንበት ፡",
+      "geez_recebido": "ወኵሉ ፡ ሰብእ ፡ ዘይገብር ፡ ግብረ ፡ ወዘሂ ፡ የሐውር ፡ መንገደ ፡ ወዘሂ ፡ ይትቀነይ ፡ ወፍረ ፡ ወእመሂ ፡ በቤቱ ፡ ወእመሂ ፡ በኵሉ ፡ መካን ። ወዘሂ ፡ ያነድድ ፡ እሳተ ፡ ወዘሂ ፡ ይጼዐን ፡ ዲበ ፡ ኵሉ ፡ እንስሳ ። ወዘሂ ፡ ይነግድ ፡ በሐመር ፡ ባሕረ ፡ ወኵሉ ፡ ሰብእ ፡ ዘይዘብጥ ፡ ወይቀትል ፡ ምንተሂ ፡ ወዘሂ ፡ የሐርድ ፡ እንስሳ ፡ ወዖፈ ፡ ወዘሂ ፡ አሥገረ ፡ እመሂ ፡ አርዌ ፡ ወዖፈ ፡ ወእመኒ ፡ ዓሣ ፡ ወዘሂ ፡ ይጸውም ፡ ወይገብር ፡ ፀብአ ፡ በዕለተ ፡ ሰንበት ፡",
+      "portugues": "E todo homem que fizer trabalho, e quem andar em viagem, e quem trabalhar o campo, seja na sua casa, seja em qualquer lugar; e quem acender fogo, e quem montar sobre qualquer animal, e quem viajar de navio pelo mar; e todo homem que bater e matar qualquer coisa, e quem abater animal e ave, e quem capturar, seja fera e ave, seja peixe, e quem jejuar e fizer guerra no dia de sábado:",
+      "nota_id": "J50-N12",
+      "nota_titulo": "Trabalhos proibidos no sábado",
+      "nota": "CSCO510 p.251-255/PDF268-272, 50:12. ይትቀነይ ፡ ወፍረ: trabalhar o campo (Leslau wafr p.606/PDF658: field, farmland); ተቀንየ, servir, como 48:18. ወእመሂ pelo impresso (ver a conferência). ይጼዐን: montar; o Leslau dá montar e embarcar à forma reflexiva taṣaʿna, e carregar à forma simples (ṣaʿana p.543/PDF595); com ዲበ ፡ ኵሉ ፡ እንስሳ, sobre qualquer animal, a forma é a de montar. ሐመር: navio (ḥamar p.234/PDF286). ሐረደ: abater, degolar (ḥarada p.241/PDF293). አሥገረ: capturar, como 26:4; አርዌ: fera (ʾarwe p.40/PDF92). ጾመ: jejuar (ṣoma p.566/PDF618). ፀብእ: guerra, como 20:2. O versículo não tem verbo principal: a sentença está em 50:13. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ወእመኒ, impresso ወእመሂ; CSCO510 p.255/PDF272, linha 4, ampliação a 5x e 10x; aparato: እመሂ³ om. 20. Última letra ሂ, igual a እመሂ ፡ አርዌ na mesma linha e diferente do ኒ de ዘወሀበኒ (linhas 8 e 9).",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.251-255/PDF268-272; Ran HaCohen F35, retificações em trabalho"
+    },
+    {
+      "unidade": "50:13",
+      "geez": "ወሰብእ ፡ ዘይገብር ፡ ኵሎ ፡ ዘእምዝ ፡ በዕለተ ፡ ሰንበት ፡ ይሙት ። ከመ ፡ ይኩኑ ፡ ውሉደ ፡ እስራኤል ፡ እንዘ ፡ ያሰነብቱ ፡ በከመ ፡ ትእዛዛተ ፡ ሰንበታተ ፡ ምድር ፡ በከመ ፡ ተጽሕፈ ፡ እምውስተ ፡ ጽላት ፡ ዘወሀበኒ ፡ ውስተ ፡ እደዊየ ፡ ከመ ፡ እጽሐፍ ፡ ለከ ፡ ሕገገ ፡ ጊዜ ፡ ወጊዜ ፡ በበ ፡ ኩፋሌ ፡ መዋዕሊሁ ።",
+      "portugues": "E o homem que fizer qualquer coisa destas no dia de sábado, morra; para que os filhos de Esrael estejam guardando o sábado segundo os mandamentos dos sábados da terra, como foi escrito nas tábuas que ele me deu nas minhas mãos, para que eu te escrevesse as leis de cada tempo, segundo cada divisão dos seus tempos.",
+      "nota_id": "J50-N13",
+      "nota_titulo": "Guardar o sábado; as tábuas; fecho do livro",
+      "nota": "CSCO510 p.251-255/PDF268-272, 50:13. ከመ ፡ ይኩኑ ... እንዘ ፡ ያሰነብቱ: que estejam guardando o sábado, continuidade, como 49:10. ጽላት: tábuas, como ጽላተ ፡ ሰማይ; እምውስተ, literal de dentro de. ሕገገ ፡ ጊዜ ፡ ወጊዜ: as leis de cada tempo, literal de tempo e tempo. በበ ፡ ኩፋሌ ፡ መዋዕሊሁ: segundo cada divisão dos seus tempos; ኩፋሌ, divisão (Leslau kufāle p.276/PDF328, que registra o título do livro), como 6:35 e o prólogo. Fecho do livro: depois deste versículo, sem número, o impresso CSCO510 p.255/PDF272 traz ተፈጸመ ፡ በዝየ ፡ ነገር፡ ዘኩፋሌ ፡ መዋዕል, acabou-se aqui a palavra da Divisão dos Tempos (ፈጸመ, completar, tafaṣṣama passivo, p.169/PDF221). O fecho falta nos manuscritos 20 25 63 (ver a conferência). Vários manuscritos continuam com material que não pertence ao livro: louvor a Deus (17 35 38), comentário sobre a escrita do livro (42), oração (39 47 48) e páginas de interpretação (47 58); o CSCO511 p.327/PDF364 não o inclui, e o português também não. O fecho não tem unidade própria nesta tradução; fica registrado aqui e no balanço do livro. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "estado": "rascunho",
+      "texto_base": "Ge’ez de VanderKam CSCO510 p.251-255/PDF268-272; Ran HaCohen F35, retificações em trabalho"
+    }
+  ]
+}

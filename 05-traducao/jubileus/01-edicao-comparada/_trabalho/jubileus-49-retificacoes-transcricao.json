@@ -1,0 +1,38 @@
+[
+  {
+    "unidade": "49:1",
+    "recebido": "ዐሡር",
+    "trabalho": "ዐሡሩ",
+    "fonte": "CSCO510 p.245/PDF262, linha 15, ampliação a 3,5x; lema do aparato ዐሡሩ (ዐሡር 25 35 44)",
+    "motivo": "Última letra ሩ, como em ዐሡሩ de 49:10 (PDF265, linha 6); a forma recebida é a variante de três manuscritos.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 47-50 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "49:6",
+    "recebido": "እኪት ።",
+    "trabalho": "እኪት ፡",
+    "fonte": "CSCO510 p.247/PDF264, linha 6, ampliação a 8x",
+    "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 47-50 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "49:9",
+    "recebido": "ወይሠረዉ",
+    "trabalho": "ወይሠረው",
+    "fonte": "CSCO510 p.248/PDF265, linha 2, ampliação a 10x; lema do aparato ይሠረው (ይሠርዎ 21 38; -ዉ 58)",
+    "motivo": "Última letra ው, igual ao ው de ውእቱ ao lado; a forma recebida é a variante do manuscrito 58.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 47-50 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "49:13",
+    "recebido": "ዐጽም ።",
+    "trabalho": "ዐጽም ፡",
+    "fonte": "CSCO510 p.249/PDF266, linha 3, ampliação a 8x",
+    "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 47-50 contra o impresso, antes da tradução"
+  }
+]

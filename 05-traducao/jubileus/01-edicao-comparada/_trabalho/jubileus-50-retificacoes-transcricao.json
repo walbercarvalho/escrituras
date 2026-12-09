@@ -1,0 +1,47 @@
+[
+  {
+    "unidade": "50:6",
+    "recebido": "ወኵሉ",
+    "trabalho": "ወኵሎ",
+    "fonte": "CSCO510 p.253/PDF270, linha 3, ampliação a 5x; lema do aparato ወኵሎ (-ሉ 12 25 38 42 47)",
+    "motivo": "Última letra ሎ, de sétima ordem, como em ሎቱ na linha 1; a forma recebida é a variante de cinco manuscritos.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 47-50 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "50:9",
+    "recebido": "ኢትግበሩ ፡ ሰንበት",
+    "trabalho": "ኢትግበሩ ፡ በዕለተ ፡ ሰንበት",
+    "fonte": "CSCO510 p.253/PDF270, linha 14, ampliação a 5x; lema do aparato በዕለተ ፡ ሰንበት (ባቲ ፡ ወኢ 38)",
+    "motivo": "Palavra pulada: no dia de sábado.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 47-50 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "50:9",
+    "recebido": "ዕለት ፡ በዓል",
+    "trabalho": "ዕለተ ፡ በዓል",
+    "fonte": "CSCO510 p.254/PDF271, linha 4, ampliação a 5x; a numeração dos lemas ዕለተ⁴ e ዕለተ⁵ do aparato só fecha com esta forma",
+    "motivo": "Última letra ተ, igual à de ወዕለተ na mesma linha e diferente do ት de ቅድስት.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 47-50 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "50:11",
+    "recebido": "ተአዘዝከ ።",
+    "trabalho": "ተአዘዝከ ፡",
+    "fonte": "CSCO510 p.254/PDF271, linha 15, ampliação a 5x",
+    "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 47-50 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "50:12",
+    "recebido": "ወእመኒ",
+    "trabalho": "ወእመሂ",
+    "fonte": "CSCO510 p.255/PDF272, linha 4, ampliação a 5x e 10x; aparato: እመሂ³ om. 20",
+    "motivo": "Última letra ሂ, igual a እመሂ ፡ አርዌ na mesma linha e diferente do ኒ de ዘወሀበኒ (linhas 8 e 9).",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 47-50 contra o impresso, antes da tradução"
+  }
+]

@@ -1124,3 +1124,54 @@ Escolhas lexicais do lote, com as imagens dos verbetes abertas em 09/12/2026; a 
 - አሕመመ: afligir, 46:12-13 (Leslau ʾaḥmama p.233/PDF285: afflict, torment), da raiz de ሐመ (45:8).
 - ተጣበበ: ser astuto, 46:13 (Leslau taṭababa p.585/PDF637: be cunning, deal craftily).
 - አስተራኰሰ: ter por impuro, 46:16 (Leslau ʾastarākʷasa p.470/PDF522: pollute, abhor, consider impure).
+
+## Jubileus 47-50: propostas e escolhas de trabalho, 09/12/2026
+
+9 propostas de nomes, pela regra única da seção de Jubileus 1. Não são aprovação onomástica. Os demais nomes do lote já estavam no glossário e seguem a forma registrada, entre eles Muse, Faron, Gebts, Gebtsawi, Esrael, Kanaan, Abreham, Mastema, Sina, Sur, Yordanos, Adam, Egziabher, Amlak e Saytan.
+
+| Original | Transliteração de trabalho | Forma no texto | Primeira ocorrência | Evidência e sentido |
+|---|---|---|---|---|
+| ማርያ | māryā | Marya | 47:4 | CSCO510 p.239-241/PDF256-258; irmã de Muse (Miriã); o texto não dá o nome em Êx 2:4, Jubileus dá |
+| ተርሙት | tarmut | Tarmut | 47:5 | CSCO510 p.239-241/PDF256-258; filha do Faron; o latim tem termot (CSCO511 p.306/PDF343) |
+| ዕብራዊያት | ʿəbrāwiyāt | Ebrawiyat | 47:5 | CSCO510 p.239-241/PDF256-258; plural feminino de Ebrawi (39:10), hebreias; em 47:5 com sufixo, ለዕብራዊያቲሃ; onde o Êxodo tem servas (Leslau ʿəbrāwi p.55/PDF107) |
+| ኢዮክቤት | ʾiyokbēt | Iyokbet | 47:8 | CSCO510 p.239-241/PDF256-258; mãe de Muse (Joquebede) |
+| ዕብራን | ʿəbrān | Ebran | 47:9 | CSCO510 p.239-241/PDF256-258; pai de Muse (Anrão); grafia rara, outros manuscritos se aproximam de Amram (CSCO511 p.308/PDF345); 46:10 tem Abram no impresso |
+| ግብጻዊያን | gəbṣāwiyān | Gebtsawiyan | 48:3 | CSCO510 p.242-245/PDF259-262; plural de Gebtsawi (39:3), egípcios |
+| ፋሲካ | fāsikā | Fasika | 49:1 | CSCO510 p.245-251/PDF262-268; a Páscoa, só aqui (Leslau fāsikā p.168/PDF220: Passover) |
+| ጳስካ | pāskā | Paska | 49:2 | CSCO510 p.245-251/PDF262-268; a Páscoa, forma grega do nome, usada no resto de 49 (Leslau pāskā p.416/PDF468); grafias ጳስከ e ጰስከ, mesma forma portuguesa |
+| ኤሊም | ʾēlim | Elim | 50:1 | CSCO510 p.251-255/PDF268-272; lugar do deserto (Êx 15:27; 16:1) |
+
+Os dois nomes da Páscoa ficam como o texto os registra: Fasika em 49:1 e Paska no resto do capítulo. Sina, em 50:1, nomeia o deserto e o monte, como todos os manuscritos; o editor emenda o deserto para Sin (CSCO511 p.325/PDF362), e o português não emenda.
+
+Escolhas lexicais do lote, com as imagens dos verbetes abertas em 09/12/2026; a lista completa está nos arquivos jubileus-47-consultas.json a jubileus-50-consultas.json:
+- ሮስ: macho, 47:2 (Leslau ros p.477/PDF529: male, child); a palavra corrente é ተባዕት (p.569/PDF621).
+- ነፍቅ: arca, 47:4 e 47:6 (Leslau nafq p.389/PDF441: box, chest, ark).
+- ፒሳ: pez e አስፋሊጦ: asfalto, 47:4 (Leslau pesā, pisā p.413/PDF465; ʾasfāliṭo p.41/PDF93), as duas do grego.
+- ሐፀነ: criar, 47:7-8 (Leslau ḥaḍana p.226/PDF278), ao lado de አጥበወ, amamentar (p.587/PDF639).
+- መልአክ: chefe, 47:12 (Leslau malʾak p.303/PDF355: governor, chief, ruler); fora deste uso, anjo.
+- አላቴ: abeto, 48:2, com [?] (Leslau ʾilāṭe p.21/PDF73: fir, do grego ἐλάτη).
+- ምጽላል: abrigo, 48:2 (Leslau məṣlāl p.555/PDF607: shelter, booth); em 16:30 a mesma palavra é cabanas, pela festa; aqui o contexto é um pouso no caminho.
+- ዕንጰዕንጴ: pústulas, 48:5 (Leslau ʾənpaʾənpe p.30/PDF82: ulcers, pustules).
+- ፀዋግ: cruel, 48:7 (Leslau ḍawwāg p.153/PDF205: malignant, fierce).
+- ሥራይ: feitiçaria, 48:9, com [?] no plural (Leslau śərāy p.536/PDF588); o feiticeiro seria ዘሥራይ.
+- አሕጐለ: privar, 48:11 (Leslau ʾahgʷala p.215/PDF267: cause to lose, destroy).
+- ይዳለጉ: ousados, 48:14, com [?] (Leslau dalaga p.131/PDF183); a forma do texto não está impressa no verbete.
+- እልፍ: miríade, 48:14, com [?] (Leslau ʾəlf p.19/PDF71: mil e dez mil).
+- ብርት: cobre, 48:18 (Leslau bərt p.108/PDF160: copper, brass).
+- ሣልስት: o terço, 49:10, 49:12, 49:19 (Leslau śāləst p.529/PDF581); a variante ትሥልስት em 49:19.
+- ከሐ: além, 49:12 (Leslau kahā p.278/PDF330: yonder, beyond).
+- አስተኃለፈ: transferir, 49:7 (Leslau ʾastaḫālafa p.260/PDF312: transfer, adjourn).
+- ቍሩጽ: gravada, 49:8 (Leslau qəruṣ p.444/PDF496).
+- በአስተሐምሞ: com cuidado, 49:13 (Leslau ʾastaḥāmama p.233/PDF285).
+- ሠራዊት: hostes, 49:18 (Leslau sarwe p.515/PDF567: army, host); o latim tem tribo.
+- ምክያድ: base, 49:20, com [?] (Leslau p.301/PDF353: məkyād, threshold; makayad, base of an altar).
+- ውልዋሌ: agitação, 49:23, com [?] (Leslau wəlwāle p.615/PDF667: perturbation, agitation); o dicionário não dá pressa.
+- ናእት: ázimos, 49:22 (Leslau nāʾt p.382/PDF434: unleavened bread).
+- ማዕዶት: para além, 50:4, acusativo adverbial (Leslau māʿədota p.56/PDF108: across, beyond).
+- ፍትሕ: regra, 50:6, como ፍትሐ ፡ ሕግ em 3:31 (Leslau fətḥ p.170/PDF222: precept, law, judgment).
+- ምግባር: trabalho, 50:8 (Leslau məgbār p.178/PDF230: work, deed, occupation, business).
+- ገዪሶ: viagem, 50:8, com [?] (Leslau gesa p.208/PDF260: o sentido principal é madrugar; gays, jornada).
+- ተሣየጠ: comerciar, 50:8, em venda e comércio (Leslau taśāyaṭa p.540/PDF592: trade, sell among themselves); o verbete não dá comprar.
+- ወፍር: campo, 50:12 (Leslau wafr p.606/PDF658: field, farmland).
+- ይሠጠው: ser aceita, 50:11, com [?] (Leslau tasaṭwa p.519/PDF571, grafado com ሰ).
+- ኩፋሌ ፡ መዋዕል: divisão dos tempos, 50:13 e o fecho do livro (Leslau kufāle p.276/PDF328, que registra o título do livro).

@@ -103,6 +103,8 @@ Depois, acrescentar aqui um resumo das novas lições com um identificador, data
 
 Regra da Comunidade, 1QS: rascunho integral I-XI traduzido e conferido em 06/12/2026, 283 linhas textuais e dois espaços adicionais, 250 notas e 123 marcadores de dúvida em 106 linhas. Estilo de I aprovado na F26; revisão filológica e aprovação integral pendentes. [Balanço do rascunho](05-traducao/mar-morto/01-regra-da-comunidade/balanco.md). O encerramento não valida as dúvidas de F28.
 
+Jubileus, texto crítico etíope de VanderKam (CSCO510), pela transcrição de Ran HaCohen conferida contra o impresso: rascunho integral do prólogo e dos capítulos 1 a 50 traduzido e conferido entre 07 e 09/12/2026, 1307 versículos, 1308 notas e 244 marcas [?] em 208 unidades. Estilo do capítulo 1 aprovado na F36; revisão filológica, nomes e aprovação integral pendentes. Lições L042 a L086. [Balanço do rascunho](05-traducao/jubileus/01-edicao-comparada/balanco.md). O encerramento não valida as dúvidas de F28.
+
 
 ## Lições verificadas no lote 1QS II-III
 
@@ -493,3 +495,15 @@ Data: 09/12/2026. O primeiro português deu a ተጋአዘ (43:2) o sentido de r
 ### L083: Na releitura, contar as palavras pequenas
 
 Data: 09/12/2026. A comparação achou palavras do ge’ez que o primeiro português deixou cair: o dativo ሊተ em 42:11, o segundo ወእምከመ em 43:12, በከመ em 43:15, o verbo አቅደመ em 43:18, a preposição እም de እምቅድመ ፡ ገጸ em 45:8. Nenhuma foi achada na releitura do próprio tradutor. Na releitura contra a fonte, percorrer o versículo palavra por palavra e conferir conjunções, preposições e verbos auxiliares, que são os que mais caem. Evidência: J42-N11, J43-N12, J43-N15, J43-N18, J45-N08. Limite: idiomatismo pode justificar a forma portuguesa, desde que o literal fique em nota.
+
+### L084: O primeiro português tem de levar ao texto tudo o que a análise marcou
+
+Data: 09/12/2026. Em 49:10, 49:18 e 50:13 a análise tinha a perífrase de continuidade (ይኩኑ ... እለ, ይኩኑ ... እንዘ: sejam os que vêm, estejam guardando); o primeiro português a trocou por um verbo simples. Em 50:3 a análise tinha o subjuntivo, em 50:11 o advérbio ወትረ, em 50:12 o primeiro እመሂ; o primeiro português não seguiu nenhum dos três. Depois de escrever o versículo, conferir item por item a análise contra o português, e não só o português contra o ge’ez. Evidência: cmp-50, itens A1, A4, A5, A6, e J49-N10, J49-N18, J50-N13 nas notas. Limite: a análise também pode errar (50:8 ዘይጸውር foi lido como finalidade nos dois), e a conferência com a fonte continua necessária.
+
+### L085: A leitura dos tradutores anteriores não substitui a forma do texto de trabalho
+
+Data: 09/12/2026. Em 50:4 o texto de trabalho tem ያዐድው, causativo singular, faça atravessar, com Egziabher como sujeito; o primeiro português deu atravessem, a leitura de Dillmann, Charles e todos os tradutores anteriores, que vem de outros manuscritos. Em 49:12 e 49:19 o modo do verbo (indicativo, subjuntivo) também tinha sido trocado. Antes de traduzir, ler prefixo e desinência do verbo na forma impressa; a leitura corrente entra em nota como variante. Evidência: cmp-50 A2; J50-N04; J49-N12; J49-N19. Limite: quando a forma é ambígua no próprio ge’ez, ela fica marcada, sem escolha silenciosa.
+
+### L086: Palavra que não se encaixa pode ser empréstimo grego
+
+Data: 09/12/2026. Em 48:2 o primeiro português leu አላቴ como preposição, junto a; o Leslau a registra como o grego ἐλάτη, abeto (p.21/PDF73), com grafia ligeiramente diferente. No mesmo lote, ፒሳ (pez), አስፋሊጦ (asfalto) e ጳስካ (Paska) também vêm do grego. Quando uma palavra não tem raiz semítica visível ou não cabe na frase, procurar no Leslau a origem grega antes de forçar um sentido. Evidência: J48-N02, J47-N04, J49-N02, les4750/rel-48.md. Limite: a origem grega explica a forma; o sentido no contexto continua decidido pelo texto, e a identificação fica com [?] quando o verbete diverge na grafia.

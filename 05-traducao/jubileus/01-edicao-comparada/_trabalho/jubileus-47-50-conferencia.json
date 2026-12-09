@@ -1,0 +1,37 @@
+{
+  "data": "09/12/2026",
+  "pedido": "Sim, 47 a 50 (F48). Conferência integral antes da tradução, pela seção Correção de transcrição recebida do AGENTS.md (F37).",
+  "paginas": "CSCO510 p.239-255/PDF256-272",
+  "unidades": {
+    "47": 12,
+    "48": 19,
+    "49": 23,
+    "50": 13
+  },
+  "falhas": 18,
+  "versiculos_corrigidos": 16,
+  "palavras_puladas": [
+    "50:9"
+  ],
+  "pontuacao": [
+    "47:8",
+    "48:12",
+    "48:14",
+    "49:6",
+    "49:13",
+    "50:11"
+  ],
+  "linha_sem_numero": "Os números 47:1 a 50:13 da transcrição coincidem com os do impresso, conferidos por capítulo; nenhum trecho está no versículo errado.",
+  "fecho": "Depois de 50:13, o impresso traz no texto principal, sem número e fora da numeração de linhas (PDF272), o fecho ተፈጸመ ፡ በዝየ ፡ ነገር፡ ዘኩፋሌ ፡ መዋዕል ።, igual ao da página de HaCohen, que não o pôs na lista de versículos. Aparato: falta em 20, 25 e 63; ordem ተፈጸመ ፡ / በዝየ invertida em 38 e 47; 35 omite በዝየ; ነገረ em 12 21 44; መጽሐፈ em 35 38; ዘ omitido em 21 35 38 44; መዋዕለ em 21; መዋዕል omitido em 35 38. O fecho entra na nota de 50:13 e no balanço do livro, com tradução, sem unidade própria.",
+  "mantido_recebido_com_nota": [
+    "48:7 ግብድ: assim no impresso (PDF260, linha 8), sem lema no aparato; provável erro tipográfico por ግብጽ, como em 40:9. Fica a forma recebida, com nota.",
+    "48:13 ወአውፅኦሙ, 49:9 ለአብኦ e 50:10 ወለአብኦ: nesta fonte ኦ e አ quase não se distinguem; em 49:9 a ampliação a 12x mostra o traço do o. A gramática pede ኦ; ficam as formas recebidas.",
+    "49:12 ሌሊት ፡ ወከሐ: no impresso as duas palavras estão sem divisor (PDF265, linha 13), mas o aparato as trata como lemas separados; provável lapso tipográfico. Fica o divisor da transcrição recebida.",
+    "49:21 ወስቴቱ: assim no impresso (PDF268, linha 4), sem lema no aparato; talvez lapso por ውስቴቱ. Fica a forma recebida, com nota.",
+    "49:10 ጰስከ e 49:18 ጳስከ: as duas grafias estão no impresso; 49:13 ምንተኒ e ምንተሂ, também.",
+    "48:5 ዕንጰዕንጴ e ወበቈርነነዓት, 48:10 እከየሰኬ (uma palavra no impresso), 47:4 እምነ, 47:10 ዘእምነ: conferidos em ampliação e iguais ao impresso."
+  ],
+  "colchetes_do_editor": [
+    "47:7 [ወትቤላ ፡ ሑሪ ።]: o único colchete do editor no lote (PDF258, linha 3). Pelo aparato, só o manuscrito 38 traz a frase, na forma ወትቤ ፡ ሑሪ. A transcrição tinha espaços dentro do colchete e um ፡ depois dele, corrigidos para a forma do impresso. A tradução mantém os colchetes, com nota."
+  ]
+}

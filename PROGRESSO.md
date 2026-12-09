@@ -384,3 +384,11 @@ Pendente: 204 dúvidas; aprovação dos nomes e do texto; critério para Tosaka;
 Lote da F47. Transcrição dos capítulos 42 a 46 conferida inteira contra CSCO510 antes da tradução: 19 falhas em 17 versículos, três palavras puladas, corrigidas e registradas; capítulo 44 relido inteiro. Capítulos traduzidos em rascunho: 115 versículos e 115 notas, 19 marcas [?] em 16 versículos. 34 versículos ajustados depois da comparação com CSCO511 e das 101 consultas ao Leslau. 55 propostas novas de nomes no GLOSSARIO.md. Livro: 1240 versículos e prólogo, 1241 notas, 223 marcas [?] em 191 versículos. Lições L081 a L083. Leitura fluida gerada de novo com os capítulos 42 a 46. Detalhes na [conferência da transcrição](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-42-46-conferencia.md) e na [conferência da tradução](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-42-46-traducao-conferencia.md).
 
 Pendente: 223 dúvidas; aprovação dos nomes e do texto; critério para Tosaka; decisão de Walber sobre o último lote, capítulos 47 a 50; balanço final do livro.
+
+## Jubileus 47-50: tradução e encerramento do rascunho, 09/12/2026
+
+Lote da F48, o último do livro. Transcrição dos capítulos 47 a 50 conferida inteira contra CSCO510 antes da tradução: 18 falhas em 16 versículos, uma palavra pulada, corrigidas e registradas. Capítulos traduzidos em rascunho: 67 versículos e 67 notas, 21 marcas [?] em 17 versículos. 36 versículos ajustados depois da comparação com CSCO511 e das 126 consultas ao Leslau. Nove propostas novas de nomes no GLOSSARIO.md. Lições L084 a L086. Leitura fluida gerada de novo.
+
+Livro completo em rascunho: prólogo e capítulos 1 a 50, 1307 versículos, 1308 notas, 244 marcas [?] em 208 unidades, 297 retificações vigentes da transcrição, 1258 registros de consulta ao Leslau. [Balanço do livro](05-traducao/jubileus/01-edicao-comparada/balanco.md).
+
+Pendente: aprovação de Walber; 244 dúvidas reservadas para a revisão (F28); aprovação dos nomes; critério para Tosaka.

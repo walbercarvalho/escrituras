@@ -750,3 +750,27 @@ Capítulo 5: sete marcas [?] em cinco versículos. Capítulo 6: dezesseis marcas
 | 46:10 | Poucos; Abram teu pai | [J46-N10](05-traducao/jubileus/01-edicao-comparada/jubileus-46.md#j46-n10) |
 | 46:14 | Chefes de trabalhadores; cidades fortes; Pito e Ramse; muralha e muro | [J46-N14](05-traducao/jubileus/01-edicao-comparada/jubileus-46.md#j46-n14) |
 | 46:15 | Violência; maltratar | [J46-N15](05-traducao/jubileus/01-edicao-comparada/jubileus-46.md#j46-n15) |
+
+## Jubileus 47-50, 09/12/2026
+
+21 marcas [?] em 17 versículos. Original integral, português, motivo e nota nos índices de [47](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-47-pendencias.json), [48](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-48-pendencias.json), [49](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-49-pendencias.json), [50](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-50-pendencias.json). As marcas cobrem palavra grega no texto etíope (48:2 abeto), oração que o editor liga de outro modo (48:6), plural de feitiçaria com sujeito pessoal (48:9), forma que o dicionário não tem (48:10 males, 49:15 ferir), números e forma verbal de 48:14, conjunção sem nome antes (48:18 quando), leitura da enumeração (49:13 cabeça), preposições que sofreram na transmissão (49:14), o ወ de 49:16, base ou soleira do altar (49:20), lapso provável do impresso (49:21 nela), sentido de dia entre os dias (49:22), agitação onde o contexto pede pressa e pessoa verbal de atravessastes (49:23), viagem onde o verbete dá madrugar (50:8), concordância de santo (50:9) e raiz com ሠ que o dicionário registra com ሰ (50:11).
+
+| Unidade | Motivo | Nota |
+|---|---|---|
+| 48:2 | O que te falou; o abeto do abrigo | [J48-N02](05-traducao/jubileus/01-edicao-comparada/jubileus-48.md#j48-n02) |
+| 48:6 | Antes que fosse feito | [J48-N06](05-traducao/jubileus/01-edicao-comparada/jubileus-48.md#j48-n06) |
+| 48:9 | Levantar-se contra; cair na mão; feitiçarias | [J48-N09](05-traducao/jubileus/01-edicao-comparada/jubileus-48.md#j48-n09) |
+| 48:10 | Os males; a cura | [J48-N10](05-traducao/jubileus/01-edicao-comparada/jubileus-48.md#j48-n10) |
+| 48:14 | Por baixo; cem miríades; os ousados; lactente | [J48-N14](05-traducao/jubileus/01-edicao-comparada/jubileus-48.md#j48-n14) |
+| 48:18 | Décimo quarto; cobre; serviram, quando | [J48-N18](05-traducao/jubileus/01-edicao-comparada/jubileus-48.md#j48-n18) |
+| 49:13 | Cru, assado, cozido; com cuidado; ossos | [J49-N13](05-traducao/jubileus/01-edicao-comparada/jubileus-49.md#j49-n13) |
+| 49:14 | Dia ordenado; passagem; porque | [J49-N14](05-traducao/jubileus/01-edicao-comparada/jubileus-49.md#j49-n14) |
+| 49:15 | Memória; flagelo para ferir | [J49-N15](05-traducao/jubileus/01-edicao-comparada/jubileus-49.md#j49-n15) |
+| 49:16 | Não mais; diante da casa do santuário | [J49-N16](05-traducao/jubileus/01-edicao-comparada/jubileus-49.md#j49-n16) |
+| 49:20 | Base do altar; gordura; subjuntivos | [J49-N20](05-traducao/jubileus/01-edicao-comparada/jubileus-49.md#j49-n20) |
+| 49:21 | Região alguma; nela; seguir | [J49-N21](05-traducao/jubileus/01-edicao-comparada/jubileus-49.md#j49-n21) |
+| 49:22 | Guardem; o seu dia, dos dias; ázimos | [J49-N22](05-traducao/jubileus/01-edicao-comparada/jubileus-49.md#j49-n22) |
+| 49:23 | Agitação; atravessastes; completar | [J49-N23](05-traducao/jubileus/01-edicao-comparada/jubileus-49.md#j49-n23) |
+| 50:8 | Contaminar; palavra de trabalho; viagem; comércio; carregar | [J50-N08](05-traducao/jubileus/01-edicao-comparada/jubileus-50.md#j50-n08) |
+| 50:9 | Palavra pulada; repousar; reino santo | [J50-N09](05-traducao/jubileus/01-edicao-comparada/jubileus-50.md#j50-n09) |
+| 50:11 | Expiação; continuamente; aceita | [J50-N11](05-traducao/jubileus/01-edicao-comparada/jubileus-50.md#j50-n11) |
