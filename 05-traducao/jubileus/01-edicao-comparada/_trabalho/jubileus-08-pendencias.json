@@ -4,7 +4,7 @@
     "testemunho": "Ge’ez CSCO510",
     "unidade": "8:3",
     "original": "ወረከበ ፡ መጽሐፈ ፡ ዘቈረፁ ፡ ቀደምት ፡ ውስተ ፡ ኰኵሕ ፡ ወአንበበ ፡ ዘውስቴታ ፡ ወአዕለዋ ፡ ወረስዐ ፡ እምውስቴታ ፡ ከመ ፡ ሀሎ ፡ ውስቴታ ፡ ትምህርት ፡ ዘትጉሃን ፡ በዘ ፡ ይሬእዩ ፡ ሰገለ ፡ ፀሓይ ፡ ወወርኅ ፡ ወከዋክብት ፡ ወውስተ ፡ ኵሉ ፡ ተአምረ ፡ ሰማይ ።",
-    "proposta": "E achou um escrito que os antigos tinham gravado na rocha, e leu o que [havia] nele, e o copiou, e agiu impiamente[?] por causa dele, pois nele havia o ensino dos Teguhan (Vigilantes), com que observavam os presságios do sol, da lua e das estrelas, e todos os sinais do céu.",
+    "proposta": "E achou um escrito que os antigos tinham gravado na rocha, e leu o que [havia] nele, e o copiou, e agiu impiamente[?] por causa dele, pois nele havia o ensino dos Teguhan (Vigilantes), com que observavam os presságios do sol e da lua e das estrelas, e em todos os sinais do céu.",
     "motivo": "CSCO510 p.50-57/PDF67-74, 8:3. ወአዕለዋ: copiou-o; Leslau, família ʿlw p.62/PDF114, imagem aberta, registra copy entre os sentidos. ወረስዐ: agiu impiamente [?]; Leslau rasʿa p.473/PDF525, imagem aberta: forget, overlook, be negligent, err, act impiously, become godless. O primeiro português pôs pecou[?], mas pecado está reservado a ኀጢአት; o sentido esquecer continua possível, como lembra o apoio (Goldmann). CSCO511 p.50-51/PDF87-88 mostra que a citação siríaca confirma o texto e traduz sinned. ሰገለ: presságios; Leslau sagal p.491/PDF543, imagem aberta: divination, magic, omen. Marcas de copiou e presságios retiradas. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ኰኩሕ, impresso ኰኵሕ; CSCO510 p.50/PDF67, linha 13, ampliação; sem lema no aparato; Leslau kʷakʷəḥ p.280/PDF332. Segunda letra igual ao ኵ de ኵሉ na mesma página, sem o gancho do ኩ: rocha.",
     "nota": "J08-N03"
   },
@@ -14,17 +14,8 @@
     "unidade": "8:6",
     "original": "ወበዓመት ፡ ራብዕ ፡ ተወልደ ፡ ወልህቀ ፡ ሳላ ፡ ወነሥአ ፡ ሎቱ ፡ ብእሲተ ፡ ወስማ ፡ ሙአክ ፡ ወለተ ፡ ኬሴድ ፡ እኅወ ፡ አቡሁ ፡ ሎቱ ፡ ብእሲተ ። በዓመት ፡ ወበሠላሳ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ኃምስ ፡ በቀዳሚ ፡ ዓመቱ ፡",
     "proposta": "E no quarto ano nasceu. E Sala cresceu e tomou para si uma mulher, e o nome dela [era] Muak, filha de Kesed, irmão de seu pai, para ele como mulher. No ano e no trigésimo jubileu[?], na quinta semana, no seu primeiro ano,",
-    "motivo": "CSCO510 p.50-57/PDF67-74, 8:6. በዓመት ፡ ወበሠላሳ ፡ ኢዮቤልዉ: no ano e no trigésimo jubileu [?], literal. CSCO511 p.51/PDF88 emenda para trigésimo primeiro, pela cronologia, e explica a palavra ano como erro do grego. A emenda não entrou no texto.",
+    "motivo": "CSCO510 p.50-57/PDF67-74, 8:6. በዓመት ፡ ወበሠላሳ ፡ ኢዮቤልዉ: no ano e no trigésimo jubileu [?], literal. CSCO511 p.51/PDF88 emenda para trigésimo primeiro, pela cronologia, e explica a palavra ano como erro do grego. A emenda não entrou no texto. O aparato, CSCO510 p.51/PDF68, mostra a mesma dificuldade nos manuscritos: ሠላሳ ፡ ወ፩, trigésimo primeiro, em 58; ፩ depois de በዓመት em 35c; በዓመት omitido em 44.",
     "nota": "J08-N06"
-  },
-  {
-    "material": "Jubileus",
-    "testemunho": "Ge’ez CSCO510",
-    "unidade": "8:15",
-    "original": "ወትገምጽ ፡ እምህየ ፡ መንገለ ፡ ሰሜን ፡ መንገለ ፡ አፉሃ ፡ ለባሕር ፡ ዐቢይ ፡ ውስተ ፡ ከናፍረ ፡ ማያት ። ወተሐውር ፡ መንገለ ፡ ዐረበ ፡ ዐፍራ ፡ ወተሐውር ፡ እስከ ፡ ትቀርብ ፡ ኀበ ፡ ማየ ፡ ግዮን ፡ ፈለግ ። ወመንገለ ፡ ሰሜኑ ፡ ለማየ ፡ ግዮን ፡ መንገለ ፡ ድንጋጉ ፡ ለዝ ፡ ፈለግ ።",
-    "proposta": "E volta-se[?] dali para o sul, para a boca do grande mar, nas margens das águas; e vai para o ocidente de Afra, e vai até chegar à água do rio Geyon; e para o sul da água do Geyon, para a ribanceira[?] deste rio.",
-    "motivo": "CSCO510 p.50-57/PDF67-74, 8:15. ትገምጽ: volta-se [?]; ድንጋግ: ribanceira [?]. Os dois verbetes não foram localizados no Leslau nesta sessão; o apoio dá turns e along the banks. Marcas mantidas até a consulta. ሰሜን: sul, pela regra de 8:12. ዐረበ: transcrição corrigida, ver abaixo. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Nomes escritos pela regra única do glossário, primeira ordem a e sexta ordem pronunciada e, revista na finalização de 08/12/2026. Transcrição corrigida contra o impresso: recebido ዐረብ, impresso ዐረበ; CSCO510 p.53/PDF70, linha 8, ampliação; lema do aparato ዐረበ (ዐረብ 9 17 21 38 39 47 48 58); Leslau ʿarab p.69/PDF121. Última letra በ sem traço: forma de construto. A forma recebida é a de vários manuscritos, não a do texto impresso.",
-    "nota": "J08-N15"
   },
   {
     "material": "Jubileus",
@@ -32,7 +23,7 @@
     "unidade": "8:20",
     "original": "ወባረኮ ፡ ለአምላከ ፡ አማልክት ፡ ዘወደየ ፡ ውስተ ፡ አፉሁ ፡ ንባበ ፡ እግዚአብሔር ፡ ወእግዚአብሔር ፡ እስከ ፡ ለዓለም ።",
     "proposta": "E bendisse o Amlak dos deuses, que pusera na sua boca a palavra de Egziabher, e Egziabher[?] para sempre.",
-    "motivo": "CSCO510 p.50-57/PDF67-74, 8:20. ወእግዚአብሔር ፡ ለዓለም: e Egziabher [?] para sempre, frase solta no fim do versículo. CSCO511 p.53/PDF90 supre (he blessed); Dillmann deixou em branco. O português não supre o verbo.",
+    "motivo": "CSCO510 p.50-57/PDF67-74, 8:20. ወእግዚአብሔር ፡ ለዓለም: e Egziabher [?] para sempre, frase solta no fim do versículo. CSCO511 p.53/PDF90 supre (he blessed); Dillmann deixou em branco. O português não supre o verbo. O aparato, CSCO510 p.54/PDF71, registra a omissão de ወእግዚአብሔር em 12 21 38 39 42t 48 58 e o acréscimo ምስሌሁ, com ele, em 63.",
     "nota": "J08-N20"
   },
   {
@@ -43,14 +34,5 @@
     "proposta": "E para Kam saiu a segunda parte, além do Geyon, para o sul, à direita do jardim; e vai para o sul, e vai por todos os montes de fogo; e vai para o ocidente, para o mar de Atel; e vai para o ocidente até chegar ao mar de Mauk, aquele em que desce tudo o que não perece[?].",
     "motivo": "CSCO510 p.50-57/PDF67-74, 8:22. ዘኢይትሐጐል: que não perece [?], literal. CSCO511 p.54-55/PDF91-92 explica que o sentido esperado é que perece, como em alguns manuscritos e na citação siríaca. A negação do impresso fica, com [?]. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Nomes escritos pela regra única do glossário, primeira ordem a e sexta ordem pronunciada e, revista na finalização de 08/12/2026.",
     "nota": "J08-N22"
-  },
-  {
-    "material": "Jubileus",
-    "testemunho": "Ge’ez CSCO510",
-    "unidade": "8:30",
-    "original": "ወባሕቱ ፡ ቍሩር ፡ ይእቲ ፡ ወምድረ ፡ ካም ፡ መርቄ ፡ ይእቲ ፡ ወምድረ ፡ ሴምሰ ፡ ኢመርቄ ፡ ወኢደደክ ፡ እስመ ፡ ቱስሕት ፡ ይእቲ ፡ በቍር ፡ ወበሞቅ ።",
-    "proposta": "Mas ela é fria; e a terra de Kam é quente[?]; e a terra de Sem não é quente nem gelada, pois é misturada[?] de frio e de calor.",
-    "motivo": "CSCO510 p.50-57/PDF67-74, 8:30. ቍሩር: fria. ደደክ: gelada; Leslau dadak p.123/PDF175, imagem aberta: frost, cold; palavra diferente de ቍሩር, por isso outra forma portuguesa. መርቄ: quente [?] e ቱስሕት: misturada [?], verbetes não localizados no Leslau nesta sessão; o apoio dá hot e mixture. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
-    "nota": "J08-N30"
   }
 ]

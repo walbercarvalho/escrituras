@@ -1,0 +1,35 @@
+[
+ {
+  "unidade": "9:3",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ወደፋ continua lido como conjunção e nome (Dafa) ou nome inteiro (Wadafa, apoio); o aparato dá እስከ ፡ ደፈ em 17, ደፈ em 21 e omissão em 58. Sem evidência que decida.",
+  "evidencia": "ወየዐርግ ፡ ወደፋ ፡ ፈለግ; CSCO510 p.57/PDF74 linha 12 e aparato; CSCO511 p.56-57/PDF93-94",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "9:8",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "todas as partes interiores[?] do norte",
+  "novo": "todas as partes interiores do norte",
+  "motivo": "ውሣጥያት é plural de ውሣጤ; o Leslau dá wəsāṭe, plural wəsāṭəyāt, interior, inside, middle, innermost, recess, e registra a grafia com ś. Partes interiores está confirmado.",
+  "evidencia": "ውሣጥያቲሁ; Leslau wəsṭ p.620/PDF672 col. b; CSCO510 p.58/PDF75 linha 12 e aparato (ውሣጥያቲሁ]ውሣጥጥያቲሁ 25); CSCO511 p.57/PDF94 (central parts)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "9:8",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "ውሣጥያት: partes interiores [?], verbete não localizado no Leslau nesta sessão; o apoio dá central parts.",
+  "novo": "ውሣጥያት: partes interiores; Leslau wəsṭ p.620/PDF672, imagem aberta: wəsāṭe, plural wəsāṭəyāt, interior, inside, middle, innermost, recess; o verbete registra também a grafia com ś, ውሥጥ. O apoio dá central parts.",
+  "motivo": "Nota ajustada ao fechamento.",
+  "evidencia": "Leslau p.620/PDF672",
+  "confianca": "média"
+ }
+]

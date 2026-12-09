@@ -1,0 +1,134 @@
+[
+ {
+  "unidade": "14:2",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "E eu vou sem filhos",
+  "novo": "E eu, porém, vou sem filhos",
+  "motivo": "ወአንሰ tem a partícula de contraste -ሰ (a análise a marcou como ênfase), que caiu. Convenção do lote 1-5: pronome + -ሰ vira ele, porém (3:3).",
+  "evidencia": "ወአንሰ ፡ አሐውር; CSCO510 p.83/PDF100 linha 9 (imagem aberta); análise 14:2 (-ስ, ênfase); lote-01-05/RELATORIO.md",
+  "confianca": "média"
+ },
+ {
+  "unidade": "14:9",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "um novilho de três anos, uma cabra[?] de três anos, uma ovelha de três anos, uma rola e uma pomba",
+  "novo": "um novilho de três anos, e uma cabra[?] de três anos, e uma ovelha de três anos, e uma rola e uma pomba",
+  "motivo": "Três ወ entre os animais caíram: ወጠሌ, ወበግዐ, ወመንጤተ. O ወ de ወርግበ já tem o seu e. A marca [?] fica onde está.",
+  "evidencia": "ጠዕዋ ፡ ዘሠለስቱ ፡ ዓመት ፡ ወጠሌ ... ወበግዐ ... ወመንጤተ ፡ ወርግበ; CSCO510 p.84/PDF101 linhas 5-7 (imagem aberta)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "14:11",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "e as aves não despedaçou",
+  "novo": "e as aves, porém, não despedaçou",
+  "motivo": "ወአዕዋፍሰ tem -ሰ de contraste (as peças partidas, as aves não). Caiu; o aparato registra -ሰ do texto (variante -ኒ em 21, omissão em 47 e 58).",
+  "evidencia": "ወአዕዋፍሰ ፡ ኢነተፈ; CSCO510 p.84/PDF101 linha 11 e aparato de 14:11 (imagens abertas)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "14:18",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "os Qenews, os Qenezews, os Qedmonews, os Ferezews, os Rafeyan, os Fakarews, os Ewews, os Amorews, os Kananews, os Gergesews e os Iyabusews",
+  "novo": "os Qenews, e os Qenezews, e os Qedmonews, e os Ferezews, e os Rafeyan, e os Fakarews, e os Ewews, e os Amorews, e os Kananews, e os Gergesews, e os Iyabusews",
+  "motivo": "Dez dos onze nomes vêm com ወለ-: só o primeiro (ለቄኔውስ) não tem ወ. Pelo critério F51 cada ወ ganha o seu e; no português só o último tinha.",
+  "evidencia": "ለቄኔውስ ፡ ወለቄኔዜውስ ፡ ወለቅድሞኔውስ ... ወለኢየቡሴውስ; CSCO510 p.85/PDF102 linhas 14-15 e p.86/PDF103 linha 1 (imagens abertas); aparato p.85/PDF102 só registra omissões e grafias, nenhuma de ወ",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "14:19",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "os estendidos[?], as aves, o sacrifício deles e a libação deles",
+  "novo": "os estendidos[?], e as aves, e o sacrifício deles, e a libação deles",
+  "motivo": "ወአዕዋፈ e ወመሥዋዕቶሙ perderam o e; ወሞጻሕቶሙ já o tinha. O aparato de 14:19 trata esses ወ como parte do texto (ወ(መሥዋዕቶሙ) om. 21; ወ(በልዖ) om. 12).",
+  "evidencia": "ስፍሐተ ፡ ወአዕዋፈ ፡ ወመሥዋዕቶሙ ፡ ወሞጻሕቶሙ; CSCO510 p.86/PDF103 linhas 1-3 e aparato de 14:19 (imagens abertas)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "14:21",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "e ela não dava à luz",
+  "novo": "e ela, porém, não dava à luz",
+  "motivo": "ወይእቲሰ tem -ሰ de contraste (Abram creu; ela, porém, não gerava). Caiu. CSCO511 p.86/PDF123 lê but she continued not to have a child.",
+  "evidencia": "ወይእቲሰ ፡ ኢትወልድ; CSCO510 p.86/PDF103 linha 8 (imagem aberta); CSCO511 p.86/PDF123",
+  "confianca": "média"
+ },
+ {
+  "unidade": "14:23",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "O aparato de CSCO510 (imagem ampliada) apoia criada dela; o texto não foi trocado.",
+  "novo": "Aparato de CSCO510 p.86/PDF103, 14:23: ለአኪታ aparece como ለአኪት (9), ልእክታ (20, 35), ልእክተ (21), ላእኪታ (38, 39, 44, 48) e ለአኪተ (42, 47); em 14:22, onde o texto tem ልእክትየ, vários manuscritos (9, 12, 39, 44, 48, 58, 63) leem ለአኪትየ. A forma parece variante gráfica de ልእክት, criada, com o sufixo -ha (ልእክታ, a criada dela); não foi conferida no Leslau. O texto não foi trocado.",
+  "motivo": "A nota dizia só que o aparato apoia criada dela; a análise tinha marcado ለአኪታ [?]. A evidência do aparato fica registrada com a página, o que sustenta que o português não leve [?] aqui.",
+  "evidencia": "CSCO510 p.86/PDF103, aparato de 14:22 e 14:23 (imagens ampliadas); análise 14:23",
+  "confianca": "média"
+ },
+ {
+  "unidade": "14:18",
+  "frente": "A",
+  "tipo": "análise não seguida",
+  "campo": "",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Sem troca. A análise (14:18) lia ኪዳን como sujeito de ተካየደ (foi pactuada a aliança de Egziabher); o português e J14-N18 leem Egziabher como sujeito (Egziabher pactuou aliança), como CSCO511 (the Lord concluded a covenant). A nota explica por quê; só falta alinhar a análise, que é arquivo de trabalho.",
+  "evidencia": "análise 14:18; J14-N18; CSCO510 p.85/PDF102 linha 11 e aparato (ኪዳን ፡ እግዚአብሔር, tr. 20 21); CSCO511 p.86/PDF123",
+  "confianca": "média"
+ },
+ {
+  "unidade": "14:18",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Sem troca. Cada nome vem com ለ-: ለቄኔውስ ፡ ወለቄኔዜውስ ... O português não o traduz, e CSCO511 também lista os povos em aposição (the Kenites, the Kenizzites...). O ለ- pode ser genitivo ([a terra] dos Qenews) ou aposição marcada; não há evidência aberta que escolha. Fica registrado para Walber; os manuscritos 12 17 39 42 47 48 58 63 têm ለዛቲ ፡ ምድር antes da lista (aparato p.85/PDF102).",
+  "evidencia": "CSCO510 p.85/PDF102 linhas 14-15 e aparato de 14:18; CSCO511 p.86/PDF123",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "14:12",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Sem troca. ይከልኦሙ tem -omu (masculino plural) e ይልክፍዎን tem -on (feminino plural); o português dá as para os dois, o que apaga a diferença de gênero. J14-N12 já diz que o referente do segundo é incerto. Só registro.",
+  "evidencia": "CSCO510 p.84/PDF101 linha 12-13 (imagem aberta); J14-N12",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "14:20",
+  "frente": "A",
+  "tipo": "análise não seguida",
+  "campo": "",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Sem troca. A análise lia ሐደሳ ፡ ለበዓል ፡ ወለሥርዓት como renovou-a como festa e como ordenação; o português e J14-N20 leem renovou a festa e a ordenação (-ha antecipando o objeto), como CSCO511 p.86 (renewed the festival and the ordinance). A nota explica a troca. No aparato, ሥርዓት tem a variante መሥዋዕት em vários manuscritos (9 12 17 21 38 44 63) e ሐደሳ tem -ሰ (9) e -ሰ (12 58), sem -ha.",
+  "evidencia": "CSCO510 p.86/PDF103 linha 4-5 e aparato de 14:20; CSCO511 p.86/PDF123",
+  "confianca": "média"
+ },
+ {
+  "unidade": "14:16",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Sem troca. ኃጢአቶሙ ፡ ለአሞሬዎን tem o sufixo -omu antecipando o possuidor (o pecado deles, dos Amorewon); o português diz o pecado dos Amorewon. Mesma construção que J14-N20 descreve para -ha; poderia entrar em nota, mas não muda o sentido.",
+  "evidencia": "CSCO510 p.85/PDF102 linha 8 (imagem aberta)",
+  "confianca": "baixa"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "unidade": "15:19",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ወትጼውዕ serve à 2ª pessoa masculina e à 3ª feminina; o aparato tem ትጼውዖ 12 21 e ትጸውዕ 47, que não resolvem. Ambiguidade da própria forma (L085, limite).",
+  "evidencia": "ወትጼውዕ; CSCO510 p.89/PDF106 linha 11 e aparato de 15:19; CSCO511 p.90/PDF127",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "15:23",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "prepúcio[?]",
+  "novo": "prepúcio",
+  "motivo": "Leslau registra maksab, foreskin, ao lado de kəsbat, circumcision; o manuscrito 35 troca a palavra por ቍልፈቶሙ, prepúcio, e a fórmula carne do prepúcio está em 15:14.",
+  "evidencia": "ምክሳቦሙ; Leslau kasaba I p.295/PDF347 col. b: kəsbat circumcision; maksab (K*) foreskin; CSCO510 p.90/PDF107 linha 7 e aparato (ምክሳቦሙ]ወከሠቦሙ 9 38; ክስበቱ 12; ቍልፈቶሙ 35; ሞክሳቦሙ 42 48; ካዕበቶሙ 58); CSCO511 p.91/PDF128",
+  "confianca": "média"
+ },
+ {
+  "unidade": "15:23",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "ምክሳቦሙ, de ምክሳብ, distinto de ቍልፈት de 15:11 e 15:14: prepúcio[?]. CSCO511 p.91/PDF128 traduz foreskins, mas nota que o termo etíope significa, de fato, circuncisão. Fica [?].",
+  "novo": "ምክሳቦሙ, de ምክሳብ, distinto de ቍልፈት de 15:11 e 15:14: prepúcio. Leslau kasaba I p.295/PDF347, col. b: maksab (K*), foreskin, ao lado de kəsbat, circumcision. CSCO511 p.91/PDF128 traduz foreskins, mas nota que o termo etíope significa, de fato, circuncisão. Aparato CSCO510 p.90/PDF107: ምክሳቦሙ]ወከሠቦሙ 9 38; ክስበቱ 12; ቍልፈቶሙ 35; ሞክሳቦሙ 42 48; ካዕበቶሙ 58; o 35 põe a palavra de 15:11 e 15:14. Pelo verbete e pela fórmula carne do prepúcio de 15:14, fica prepúcio; marca retirada na revisão de 09/12/2026.",
+  "motivo": "Nota acompanha o fechamento e registra a opinião contrária do apoio.",
+  "evidencia": "Leslau p.295/PDF347; CSCO510 p.90/PDF107; CSCO511 p.91/PDF128",
+  "confianca": "média"
+ },
+ {
+  "unidade": "15:25",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "CSCO511 p.91/PDF128 traduz igual; a versão latina omite a oração por haplografia, e alguns manuscritos trazem variante com sentido de fechamento. Fica [?].",
+  "novo": "CSCO511 p.91/PDF128 traduz igual, there is no circumcising of days; a versão latina omite a oração por haplografia. Aparato CSCO510 p.90/PDF107: ክስበተ]ክትረተ 9 12 17 21 35c 42c 44 63; ካዕበት ፡ ዘ 58. O apoio registra que Charles entende ክትረት como fechamento e que Berger adota essa variante, que desfaz o jogo de palavras com circuncidar. O sentido de circuncisão de dias não está fixado. Fica [?].",
+  "motivo": "Português sem troca; a nota nomeia as variantes que antes eram só mencionadas.",
+  "evidencia": "ክስበተ ፡ መዋዕል; CSCO510 p.90/PDF107 linha 10 e aparato de 15:25; CSCO511 p.91/PDF128 nota a 15:25",
+  "confianca": "média"
+ },
+ {
+  "unidade": "15:32",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "Fica mandamentos[?].",
+  "novo": "Leslau ʾazzaza p.53/PDF105, col. b: təʾzāz, commandment, decree, command, edict, law, ordinance, order, precept; o verbete não dá poder. Aparato CSCO510 p.92/PDF109: ወኵሉ ፡ ትእዛዛቲሁ] om. 12; ይዕቀቦሙ]ይዕቀቡ 20 25 35 39 42 44 47 48 58, que eles guardem, a leitura dos copistas que entenderam mandamentos. Fica mandamentos[?].",
+  "motivo": "Português sem troca; a nota mostra que o Leslau não sustenta poderes e cita o aparato.",
+  "evidencia": "ወኵሉ ፡ ትእዛዛቲሁ; Leslau p.53/PDF105 col. b; CSCO510 p.92/PDF109 linha 6 e aparato de 15:32; CSCO511 p.93-94/PDF130-131",
+  "confianca": "média"
+ },
+ {
+  "unidade": "15:33",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "deixarão [sobra][?] na circuncisão",
+  "novo": "deixarão sobrar na circuncisão",
+  "motivo": "መትርፍ é particípio de አትረፈ, causativo de sobrar: o verbo já diz deixar sobrar, sem suplemento; da carne é partitivo.",
+  "evidencia": "ይከውኑ ፡ መትርፋነ; Leslau tarfa p.579/PDF631 col. a (ʾatrafa, caus. of tarfa, leave behind, spare, reserve) e col. b (matrəf, part. of ʾatrafa); CSCO510 p.92/PDF109 linha 10 e aparato; CSCO511 p.94/PDF131 leave some of the flesh",
+  "confianca": "média"
+ },
+ {
+  "unidade": "15:33",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "Deixarão [sobra][?] na circuncisão.",
+  "novo": "ይከውኑ ፡ መትርፋነ, literal serão os que deixam sobrar: o verbo ser com o particípio plural de አትረፈ, causativo de ተርፈ, sobrar (Leslau p.579/PDF631: ʾatrafa, col. a, leave behind, spare, reserve; matrəf, col. b, particípio de ʾatrafa). O causativo já diz deixar sobrar; o suplemento [sobra] saiu e a marca foi retirada na revisão de 09/12/2026. Da carne é partitivo. Aparato CSCO510 p.92/PDF109: መትርፋነ]-ፋን 9; መተርፋነ 17; መታርፋነ 44; ምትሮ ፡ አነ 58.",
+  "motivo": "Nota acompanha o fechamento e guarda o literal da perífrase.",
+  "evidencia": "Leslau p.579/PDF631; CSCO510 p.92/PDF109",
+  "confianca": "média"
+ },
+ {
+  "unidade": "15:34",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "desta [ordenação] eterna[?]",
+  "novo": "desta [ordenação] eterna",
+  "motivo": "O demonstrativo feminino ዛቲ é o de በዛቲ ፡ ሥርዓት em 15:33; ትእምርት leva o masculino ለዝ no mesmo versículo e ሕግ também (ዝሕግ). O suplemento fica entre colchetes; a dúvida sobre o referente fecha.",
+  "evidencia": "ለስሕተተ ፡ ዛቲ ፡ ዘለዓለም; 15:33 በዛቲ ፡ ሥርዓት; 15:34 ለዝ ፡ ትእምርት; 15:25 ሥርዓት ፡ ዘለዓለም; CSCO510 p.93/PDF110 linhas 3-4 e aparato (sem variante de ዛቲ); CSCO511 p.94/PDF131",
+  "confianca": "média"
+ },
+ {
+  "unidade": "15:34",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "O suplemento ordenação segue ሥርዓት do mesmo versículo e fica [?].",
+  "novo": "O suplemento ordenação segue ሥርዓት do mesmo versículo: o demonstrativo feminino ዛቲ é o de በዛቲ ፡ ሥርዓት, esta ordenação, em 15:33, enquanto ትእምርት, sinal, leva o masculino ለዝ neste versículo, e ሕግ também é masculino (ዝሕግ, 15:25 e 15:33); ሥርዓት ፡ ዘለዓለም, ordenação eterna, está em 15:25. O apoio também supre ordinance. Aparato CSCO510 p.93/PDF110: sem variante para ዛቲ. Marca retirada na revisão de 09/12/2026; os colchetes continuam.",
+  "motivo": "Nota acompanha o fechamento.",
+  "evidencia": "CSCO510 p.92-93/PDF109-110; CSCO511 p.94/PDF131",
+  "confianca": "média"
+ }
+]

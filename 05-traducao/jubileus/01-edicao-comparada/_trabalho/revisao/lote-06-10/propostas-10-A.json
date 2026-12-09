@@ -1,0 +1,178 @@
+[
+ {
+  "unidade": "10:1",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": ", a enlouquecê-los e a fazê-los",
+  "novo": ", e a enlouquecê-los e a fazê-los",
+  "motivo": "O ge’ez tem dois ወ: ወያዕብድዎሙ ወያሕጕልዎሙ. O português tinha um só e, para os dois verbos.",
+  "evidencia": "ወያዕብድዎሙ ፡ ወያሕጕልዎሙ; CSCO510 p.60/PDF77, 10:1, linhas 4-6, imagem aberta; análise 10:1",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "10:2",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "desviavam, cegavam e matavam",
+  "novo": "desviavam e cegavam e matavam",
+  "motivo": "Três verbos ligados por ወ: ያስሕቱ ወይጼልሉ ወይቀትሉ. O português tinha uma vírgula no lugar do primeiro e.",
+  "evidencia": "ወያስሕቱ ፡ ወይጼልሉ ፡ ወይቀትሉ; CSCO510 p.60/PDF77, 10:2, linhas 6-8, imagem aberta",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "10:3",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "me salvaste, a mim e a meus filhos",
+  "novo": "me salvaste e também a meus filhos",
+  "motivo": "O ge’ez é ወአድኀንከኒ ወውሉድየሂ: me salvaste e meus filhos também; -ሂ, também, caía. O \"a mim\" do português não tem palavra no ge’ez (não há ኪያየ aqui, ao contrário de 10:4) e não estava entre colchetes; sai, porque ኒ já é o me.",
+  "evidencia": "ወውሉድየሂ; CSCO510 p.60/PDF77, 10:3, linha 10-11, imagem aberta; GLOSSARIO lote 1-5 (-ሂ também, 3:23, 5:15, 5:25)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "10:4",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "para que cresçamos, nos multipliquemos e enchamos a terra",
+  "novo": "para que cresçamos e nos multipliquemos e enchamos a terra",
+  "motivo": "Três subjuntivos ligados por ወ: ንልሀቅ ወንብዛኅ ወንምልኣ. Faltava o e do primeiro par.",
+  "evidencia": "ንልሀቅ ፡ ወንብዛኅ ፡ ወንምልኣ; CSCO510 p.60/PDF77, 10:4, linhas 15-16, imagem aberta",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "10:11",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "toda a sua palavra: todos os maus",
+  "novo": "toda a sua palavra; e todos os maus",
+  "motivo": "ወኵሎ ፡ እኩያነ começa nova oração com ወ; o português a ligava só por dois-pontos, sem o e.",
+  "evidencia": "ወገበርነ ፡ በከመ ፡ ኵሉ ፡ ቃሉ ፡ ወኵሎ ፡ እኩያነ; CSCO510 p.62/PDF79, 10:11, linhas 3-4, imagem aberta",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "10:17",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "toda obra, a geração de gerações",
+  "novo": "toda obra para a geração de gerações",
+  "motivo": "ለትውልደ ፡ ትውልድ tem a preposição ለ (dativo: para a geração de gerações); o português deixava \"a geração de gerações\" solto, sem preposição, e com vírgula que o separava do verbo.",
+  "evidencia": "ከመ ፡ ይንግር ፡ ኵሎ ፡ ግብረ ፡ ለትውልደ ፡ ትውልድ; CSCO510 p.63/PDF80, 10:17, linhas 2-3, imagem aberta",
+  "confianca": "média"
+ },
+ {
+  "unidade": "10:20",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "na quarta semana ",
+  "novo": "na quarta semana, e ",
+  "motivo": "O ge’ez tem dois ወ seguidos: ወበሱባዔ ፡ ራብዕ ፡ ወፈጡ ፡ በእሳት. O segundo ወ (antes do verbo) caía. O aparato (10:20) dá \"ወ (om. 12)\" junto à variante de ፈጡ, o que mostra o ወ como palavra separável. Não toco no verbo nem na marca [?], que são da tarefa C.",
+  "evidencia": "ወበሱባዔ ፡ ራብዕ ፡ ወፈጡ; CSCO510 p.63/PDF80, 10:20, linha 13; aparato p.63/PDF80b, 10:20, imagem aberta",
+  "confianca": "média"
+ },
+ {
+  "unidade": "10:22",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "nos disse: Eis um só povo",
+  "novo": "nos disse, a nós: Eis um só povo",
+  "motivo": "O ge’ez repete o dativo: ወይቤለነ ... አምላክነ ፡ ለነ ፡ ናሁ. A análise (10:22) marca \"a nós, repetido\" e o português não a seguia. O ms 58 lê ላዕሌነ no lugar de ለነ (aparato), o que confirma que ለነ está no texto. Repetição do original fica repetida.",
+  "evidencia": "ለነ ፡ ናሁ ፡ ሕዝብ; CSCO510 p.64/PDF81, 10:22, linha 3-4 e aparato 10:22, imagem aberta; analise-10 item 10:22",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "10:22",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "O apoio dá confuse.",
+  "novo": "O apoio dá confuse. ለነ: o impresso repete ለነ depois de ይቤለነ (o ms 58 lê ላዕሌነ, aparato de 10:22, CSCO510 p.64/PDF81); o português mantém a repetição.",
+  "motivo": "Acompanha a proposta de 10:22 no campo português; se aquela for recusada, esta também.",
+  "evidencia": "CSCO510 p.64/PDF81, aparato 10:22, imagem aberta",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "10:30",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "tu e teus filhos caireis",
+  "novo": "tu e também teus filhos caireis",
+  "motivo": "O ge’ez tem -ሂ nos dois termos: አንተሂ ወደቂቅከሂ, tanto tu como teus filhos (assim também o apoio: both you and your children, CSCO511 p.63/PDF100). O -ሂ do segundo termo, também, caía. O do primeiro, realce de pronome, fica sem tradução, como na recusa de 1:7.",
+  "evidencia": "አንተሂ ፡ ወደቂቅከሂ (ge’ez de trabalho, a página 82 do PDF não foi aberta); CSCO511 p.63/PDF100, imagem aberta",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "10:31",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "para Sem e seus filhos",
+  "novo": "para Sem e para seus filhos",
+  "motivo": "Preposição repetida: ለሴም ፡ ወለውሉዱ.",
+  "evidencia": "እስመ ፡ ለሴም ፡ ወለውሉዱ; CSCO510 p.66/PDF83, 10:31, linha 1-2, imagem aberta",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "10:35",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "E Yafet e seus filhos foram",
+  "novo": "E Yafet, porém, e seus filhos foram",
+  "motivo": "O ge’ez é ወያፌትሰ, com -ሰ (porém), como em 3:3, 3:35 e 5:10 do lote 1-5.",
+  "evidencia": "ወያፌትሰ ፡ ወውሉዱ; CSCO510 p.66/PDF83, 10:35, linha 7, imagem aberta",
+  "confianca": "média"
+ },
+ {
+  "unidade": "10:35",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "e ela não lhe agradou;",
+  "novo": "e ela não lhe agradou diante dele;",
+  "motivo": "ወኢአደመቶ ፡ በቅድሜሁ: o complemento በቅድሜሁ, diante dele, caía.",
+  "evidencia": "ወኢአደመቶ ፡ በቅድሜሁ; CSCO510 p.66/PDF83, 10:35, linhas 9-10, imagem aberta",
+  "confianca": "média"
+ },
+ {
+  "unidade": "10:35",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "a Elam, a Asur e a Arfaksed",
+  "novo": "a Elam e a Asur e a Arfaksed",
+  "motivo": "O ge’ez tem ወ antes de አሱር e antes de አርፋክስድ: ኤላም ፡ ወአሱር ፡ ወአርፋክስድ. Faltava um e.",
+  "evidencia": "እምኀበ ፡ ኤላም ፡ ወአሱር ፡ ወአርፋክስድ; CSCO510 p.66/PDF83, 10:35, linhas 10-11, imagem aberta",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "10:8",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ኢይክል é imperfeito de terceira pessoa masculino singular (prefixo ይ), e o português diz \"não posso\" (primeira pessoa). A leitura \"I will not be able\" é a dos tradutores; a forma impressa admite também o impessoal (\"não se pode exercer\"). O aparato de 10:8 só traz ይግበር do ms 47 em lugar de ይክል, nenhuma forma de primeira pessoa. Achado, sem troca; fica para decisão de Walber.",
+  "evidencia": "ኢይክል ፡ ገቢረ ፡ ስልጣነ; CSCO510 p.61/PDF78, 10:8, linha 12, e aparato 10:8, imagem aberta e ampliada",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "10:9",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ይትረፉ tem a desinência -ዉ de plural (3mp), e o português diz \"Que fique\" (singular), com \"a décima parte\". O aparato de 10:9 dá variantes de ይትረፍ/ይትረፈ (singular) em mss como 38, 47 e 63, que eu não consigo ler com segurança na resolução. CSCO511 p.59/PDF96 (nota de 10:9) fala em \"the verb\" no plural e lê a frase como discurso indireto. Achado, sem troca: não há como concordar \"fiquem\" com \"a décima parte\" sem mudar a construção.",
+  "evidencia": "ይትረፉ ፡ ቅድሜሁ ፡ ዐሥራቶሙ; CSCO510 p.61/PDF78, 10:9, linha 15, e aparato 10:9; CSCO511 p.59/PDF96, nota 10:9, imagem aberta",
+  "confianca": "baixa"
+ }
+]

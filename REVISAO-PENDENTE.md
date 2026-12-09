@@ -546,11 +546,10 @@ Capítulo 5: sete marcas [?] em cinco versículos. Capítulo 6: dezesseis marcas
 | 6:2 | Apareceu ou fez expiação | [J06-N02](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n02) |
 | 6:5 | Bênção no meio de quê | [J06-N05](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n05) |
 | 6:7 | Sangue e alma | [J06-N07](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n07) |
-| 6:11 | Quem falou | [J06-N11](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n11) |
 | 6:14 | Todo dia e dia | [J06-N14](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n14) |
-| 6:17 | Festa da semana e renovação | [J06-N17](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n17) |
+| 6:17 | Festa da semana e nova aliança | [J06-N17](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n17) |
 | 6:19 | Renovei | [J06-N19](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n19) |
-| 6:21 | Dupla e a sua celebração | [J06-N21](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n21) |
+| 6:21 | A sua celebração | [J06-N21](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n21) |
 | 6:22 | Livro da primeira lei | [J06-N22](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n22) |
 | 6:23 | Dias de memória | [J06-N23](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n23) |
 | 6:31 | Gravado e ultrapassagem | [J06-N31](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n31) |
@@ -570,24 +569,16 @@ Capítulo 5: sete marcas [?] em cinco versículos. Capítulo 6: dezesseis marcas
 | 7:22 | Yarbeh e Nafidim | [J07-N22](05-traducao/jubileus/01-edicao-comparada/jubileus-07.md#j07-n22) |
 | 8:3 | Copiou e agiu impiamente | [J08-N03](05-traducao/jubileus/01-edicao-comparada/jubileus-08.md#j08-n03) |
 | 8:6 | No ano e no trigésimo jubileu | [J08-N06](05-traducao/jubileus/01-edicao-comparada/jubileus-08.md#j08-n06) |
-| 8:15 | Volta-se e ribanceira | [J08-N15](05-traducao/jubileus/01-edicao-comparada/jubileus-08.md#j08-n15) |
 | 8:20 | E Egziabher para sempre | [J08-N20](05-traducao/jubileus/01-edicao-comparada/jubileus-08.md#j08-n20) |
 | 8:22 | O que não perece | [J08-N22](05-traducao/jubileus/01-edicao-comparada/jubileus-08.md#j08-n22) |
-| 8:30 | Frio, quente, misturada | [J08-N30](05-traducao/jubileus/01-edicao-comparada/jubileus-08.md#j08-n30) |
 | 9:3 | Rio Dafa | [J09-N03](05-traducao/jubileus/01-edicao-comparada/jubileus-09.md#j09-n03) |
-| 9:8 | Partes interiores do norte | [J09-N08](05-traducao/jubileus/01-edicao-comparada/jubileus-09.md#j09-n08) |
-| 10:3 | Dominem | [J10-N03](05-traducao/jubileus/01-edicao-comparada/jubileus-10.md#j10-n03) |
-| 10:6 | Dominem e tenham poder | [J10-N06](05-traducao/jubileus/01-edicao-comparada/jubileus-10.md#j10-n06) |
 | 10:20 | Tijolo, barro, rebocar | [J10-N20](05-traducao/jubileus/01-edicao-comparada/jubileus-10.md#j10-n20) |
 | 10:21 | Medidas da torre | [J10-N21](05-traducao/jubileus/01-edicao-comparada/jubileus-10.md#j10-n21) |
 | 10:22 | Não se acabará; espalhemos | [J10-N22](05-traducao/jubileus/01-edicao-comparada/jubileus-10.md#j10-n22) |
 | 10:26 | Chamou o nome | [J10-N26](05-traducao/jubileus/01-edicao-comparada/jubileus-10.md#j10-n26) |
 | 10:28 | Terra do sul | [J10-N28](05-traducao/jubileus/01-edicao-comparada/jubileus-10.md#j10-n28) |
-| 10:30 | Sedição e arrancado | [J10-N30](05-traducao/jubileus/01-edicao-comparada/jubileus-10.md#j10-n30) |
 | 11:1 | Sétima semana | [J11-N01](05-traducao/jubileus/01-edicao-comparada/jubileus-11.md#j11-n01) |
 | 11:8 | Kaladawiyan | [J11-N08](05-traducao/jubileus/01-edicao-comparada/jubileus-11.md#j11-n08) |
-| 11:23 | Armação e ponta do arado | [J11-N23](05-traducao/jubileus/01-edicao-comparada/jubileus-11.md#j11-n23) |
-| 11:24 | Toda a terra fez | [J11-N24](05-traducao/jubileus/01-edicao-comparada/jubileus-11.md#j11-n24) |
 
 ## Jubileus 12-16, 08/12/2026
 
@@ -596,24 +587,19 @@ Capítulo 5: sete marcas [?] em cinco versículos. Capítulo 6: dezesseis marcas
 | Unidade | Motivo | Nota |
 |---|---|---|
 | 12:27 | Repetir | [J12-N27](05-traducao/jubileus/01-edicao-comparada/jubileus-12.md#j12-n27) |
-| 13:1 | Carvalho alto | [J13-N01](05-traducao/jubileus/01-edicao-comparada/jubileus-13.md#j13-n01) |
 | 13:6 | Árvores da terra | [J13-N06](05-traducao/jubileus/01-edicao-comparada/jubileus-13.md#j13-n06) |
 | 13:8 | Altar já construído | [J13-N08](05-traducao/jubileus/01-edicao-comparada/jubileus-13.md#j13-n08) |
 | 13:10 | Lot entrou | [J13-N10](05-traducao/jubileus/01-edicao-comparada/jubileus-13.md#j13-n10) |
 | 13:13 | Para si | [J13-N13](05-traducao/jubileus/01-edicao-comparada/jubileus-13.md#j13-n13) |
 | 13:15 | Altar de Age | [J13-N15](05-traducao/jubileus/01-edicao-comparada/jubileus-13.md#j13-n15) |
 | 13:22 | Sala Sadimaw | [J13-N22](05-traducao/jubileus/01-edicao-comparada/jubileus-13.md#j13-n22) |
-| 14:9 | Cabra e rola | [J14-N09](05-traducao/jubileus/01-edicao-comparada/jubileus-14.md#j14-n09) |
 | 14:12 | Estendido | [J14-N12](05-traducao/jubileus/01-edicao-comparada/jubileus-14.md#j14-n12) |
 | 14:14 | Julgar o povo | [J14-N14](05-traducao/jubileus/01-edicao-comparada/jubileus-14.md#j14-n14) |
 | 14:17 | Estendido | [J14-N17](05-traducao/jubileus/01-edicao-comparada/jubileus-14.md#j14-n17) |
 | 14:19 | Estendidos | [J14-N19](05-traducao/jubileus/01-edicao-comparada/jubileus-14.md#j14-n19) |
 | 15:19 | Chamarás | [J15-N19](05-traducao/jubileus/01-edicao-comparada/jubileus-15.md#j15-n19) |
-| 15:23 | Prepúcio | [J15-N23](05-traducao/jubileus/01-edicao-comparada/jubileus-15.md#j15-n23) |
 | 15:25 | Circuncisão de dias | [J15-N25](05-traducao/jubileus/01-edicao-comparada/jubileus-15.md#j15-n25) |
 | 15:32 | Mandamentos | [J15-N32](05-traducao/jubileus/01-edicao-comparada/jubileus-15.md#j15-n32) |
-| 15:33 | Sobra | [J15-N33](05-traducao/jubileus/01-edicao-comparada/jubileus-15.md#j15-n33) |
-| 15:34 | Erro desta ordenação | [J15-N34](05-traducao/jubileus/01-edicao-comparada/jubileus-15.md#j15-n34) |
 | 16:4 | No tempo da hora | [J16-N04](05-traducao/jubileus/01-edicao-comparada/jubileus-16.md#j16-n04) |
 | 16:18 | Povo de adorno | [J16-N18](05-traducao/jubileus/01-edicao-comparada/jubileus-16.md#j16-n18) |
 | 16:24 | Incenso | [J16-N24](05-traducao/jubileus/01-edicao-comparada/jubileus-16.md#j16-n24) |
@@ -790,3 +776,29 @@ Nova:
 - 3:25, da qual te levantaste[?]: ተንሣእከ é tanśəʾa, como ተንሥአት de 3:6; foste retirado seguia Gênesis. O sentido de origem e a leitura passiva continuam em aberto, como em 3:6. [J03-N25](05-traducao/jubileus/01-edicao-comparada/jubileus-03.md#j03-n25).
 
 Reformuladas no texto, com a marca mantida: 1:4 (e da lei e do testemunho), 1:8 (que testemunhe), 1:24 (em todos os meus mandamentos), 3:1 (nos seis dias, forma plural da base), 3:6 (se levantou), 4:29 (foi sepultado primeiro). As demais tiveram só a nota ampliada com o aparato e o apoio.
+
+## Jubileus 6-15: revisão F49, 09/12/2026
+
+Releitura dos capítulos 6 a 15 contra o impresso CSCO510, com o aparato e o Leslau em imagem (F49, frentes A e C). Marcas: eram 67 (42 em 6-10, 25 em 11-15); ficam 46 (30 e 16). Relatórios: [lote 6-10](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-06-10/RELATORIO.md) e [lote 11-15](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-11-15/RELATORIO.md).
+
+Retiradas, com o verbete aberto:
+
+- 6:11, ele te falou: ተናገረከ, perfeito de terceira pessoa com sufixo de segunda; o sujeito não expresso fica ele, indeterminado como no ge’ez. [J06-N11](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n11).
+- 6:21, dupla: Leslau ʿaṣafa p.74/PDF126, kəlʾe ʿəṣufāt, twofold. A marca de a sua celebração continua.
+- 8:15, inclina-se (antes volta-se) e ribanceira: Leslau gamaṣa p.195/PDF247 e dəngāg p.137/PDF189. [J08-N15](05-traducao/jubileus/01-edicao-comparada/jubileus-08.md#j08-n15).
+- 8:30, quente e mistura (antes misturada): Leslau marqe p.473/PDF525 e tusəḥt p.581/PDF633. [J08-N30](05-traducao/jubileus/01-edicao-comparada/jubileus-08.md#j08-n30).
+- 9:8, partes interiores: Leslau wəsāṭe p.620/PDF672. [J09-N08](05-traducao/jubileus/01-edicao-comparada/jubileus-09.md#j09-n08).
+- 10:3 e 10:6, dominem: Leslau mabbala p.328/PDF380. [J10-N03](05-traducao/jubileus/01-edicao-comparada/jubileus-10.md#j10-n03).
+- 10:20, cozeram: Leslau wafaṭa p.607/PDF659. A marca de rebocavam continua.
+- 10:21, estádios: Leslau maʿarāf p.69/PDF121, medida de comprimento. As marcas do tijolo e da altura continuam.
+- 10:30, serás extirpado (antes arrancado): mesmo verbo de 6:12, ሠረወ, extirpar no glossário; Leslau śərw p.535/PDF587. [J10-N30](05-traducao/jubileus/01-edicao-comparada/jubileus-10.md#j10-n30).
+- 11:23 e 11:24, viga do arado (antes armação) e ponta do arado: Leslau dəgʷr p.127/PDF179 e katamā p.298/PDF350. [J11-N23](05-traducao/jubileus/01-edicao-comparada/jubileus-11.md#j11-n23).
+- 13:1, carvalho, e 13:6, balan: Leslau p.144/PDF196 e balan p.96/PDF148; balan fica transliterado para não se confundir com ድርስ no mesmo versículo, como em 32:30. A marca de libanos continua.
+- 14:9, cabra: Leslau ṭali p.590/PDF642.
+- 15:23, prepúcio: Leslau maksab p.295/PDF347.
+- 15:33, deixarão sobrar (antes deixarão [sobra]): መትርፍ, particípio de አትረፈ; Leslau p.579/PDF631. [J15-N33](05-traducao/jubileus/01-edicao-comparada/jubileus-15.md#j15-n33).
+- 15:34, desta [ordenação] eterna: o demonstrativo feminino ዛቲ é o de በዛቲ ፡ ሥርዓት em 15:33; os colchetes continuam.
+
+Reformuladas no texto, com a marca mantida: 6:7 (em vossas almas, antes por vossas almas) e 6:17 (para a nova aliança, antes renovação da aliança). Notas ampliadas com o aparato e o apoio, sem troca no texto: 6:2, 6:14, 6:17, 6:19, 6:23, 6:32, 8:6, 8:20, 10:26, 11:1, 11:8, 13:6, 13:8, 13:13, 13:15, 14:14, 14:17, 15:25 e 15:32. Em 13:13 a nota antiga dizia que o sufixo podia antecipar Soray, o que a concordância não permite; em 14:17 a nota citava ስፍሕ, e o impresso tem ስፋሔ.
+
+Achados da releitura sem troca, para revisão futura: 8:12 ወይክዑ no plural (derramam, sujeito incerto); 8:12 e 8:14, o relativo እንተ sem par no português; 9:4 ቅሩብ ፡ ውስተ; 10:8 ኢይክል, terceira pessoa, contra não posso; 10:9 ይትረፉ no plural com a décima parte; 10:26 ሰሞ, falta procurar a forma no dicionário (F37).

@@ -1,0 +1,189 @@
+[
+  {
+    "unidade": "15:2",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "um boi, um carneiro e uma ovelha",
+    "novo": "um boi, e um carneiro, e uma ovelha",
+    "motivo": "A lista tem dois ወ: ላህመ ፡ ወበሐኰ ፡ ወበግዐ (boi, e carneiro, e ovelha). O português tinha só um e, antes de uma ovelha (F51).",
+    "evidencia": "ላህመ ፡ ወበሐኰ ፡ ወበግዐ; CSCO510 p.87/PDF104 linha 5 (imagem aberta)",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "15:3",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "Saday. Sê agradável diante de mim e sê íntegro;",
+    "novo": "Saday. E sê agradável diante de mim e sê íntegro;",
+    "motivo": "ወአሥምር ፡ በቅድሜየ abre com ወ e o português começou sem e. A análise já traz e sê agradável (F51).",
+    "evidencia": "ወአሥምር; analise.md 15:3 (e sê agradável); CSCO510 p.87/PDF104 linha 9 (imagem aberta)",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "15:20",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "o abençoarei, o farei crescer e o multiplicarei muito",
+    "novo": "o abençoarei, e o farei crescer, e o multiplicarei muito",
+    "motivo": "Os três verbos abrem com ወ: ወናሁ ፡ እባርኮ ፡ ወአልህቆ ፡ ወአበዝኆ. Caiu o e antes de o farei crescer (ወአልህቆ). O ወ de ዓሠርተ ፡ ወክልኤተ (dez e dois) fica coberto por doze e não é proposto como queda.",
+    "evidencia": "ወአልህቆ; CSCO510 p.89/PDF106 linha 14 (imagem aberta)",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "15:22",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "com ele, Egziabher subiu",
+    "novo": "com ele, e Egziabher subiu",
+    "motivo": "ወዐርገ ፡ እግዚአብሔር tem ወ próprio, distinto do ወ de ወፈጺሞ; o português só traz o primeiro e (F51). Se a sessão principal preferir tratar como ወ de apódose que o português já marca pela oração participial, a exceção pede nota que hoje não existe.",
+    "evidencia": "ወዐርገ; CSCO510 p.90/PDF107 linha 3 (imagem aberta)",
+    "confianca": "média"
+  },
+  {
+    "unidade": "15:26",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "para ser destruído, para perecer da terra e para ser extirpado da terra",
+    "novo": "para ser destruído, e para perecer da terra, e para ser extirpado da terra",
+    "motivo": "Os três infinitivos com ለ são ligados por dois ወ: ለአማስኖ ፡ ወለተሐጕሎ ... ወለተሠርዎ. Faltava o e antes de para perecer.",
+    "evidencia": "ወለተሐጕሎ ፡ እምነ ፡ ምድር ፡ ወለተሠርዎ; CSCO510 p.91/PDF108 linhas 2-3 (imagem aberta)",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "15:30",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "Pois Yesmael, os filhos dele, os irmãos dele e Esaw,",
+    "novo": "Pois Yesmael, e os filhos dele, e os irmãos dele, e Esaw,",
+    "motivo": "A série tem três ወ: ይስማዔልሃ ፡ ወውሉዶ ፡ ወአኃዊሁ ፡ ወዔሳውሃ. O português só trazia o último e.",
+    "evidencia": "ወውሉዶ ፡ ወአኃዊሁ ፡ ወዔሳውሃ; CSCO510 p.91/PDF108 linhas 12-13 (imagem aberta)",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "15:30",
+    "frente": "A",
+    "tipo": "análise não seguida",
+    "campo": "nota",
+    "antigo": "sem diferença de sentido que pedisse ajuste.",
+    "novo": "sem diferença de sentido que pedisse ajuste. ኢያቅረቦ tem o sufixo de objeto no singular (-ቦ, o), enquanto ወኢኀረየ ፡ ቦሙ traz o plural (-ሙ, os); a análise marcou o singular e o português usa os nos dois verbos, para retomar a lista de nomes. CSCO511 p.93/PDF130 traz a lista como objeto único de did not draw near to himself.",
+    "motivo": "L084: a análise marca o sufixo singular e nem o português nem a nota o registravam.",
+    "evidencia": "ኢያቅረቦ ፡ ኀቤሁ; CSCO510 p.91/PDF108 linha 13 (imagem aberta); CSCO511 p.93/PDF130 (imagem aberta)",
+    "confianca": "média"
+  },
+  {
+    "unidade": "15:32",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "Mas sobre Esrael não deu poder a ninguém, nem anjo nem espírito",
+    "novo": "E sobre Esrael, porém, não deu poder, nem a ninguém, anjo nem espírito",
+    "motivo": "ወዲበ ፡ እስራኤልሰ: o ወ abre a frase e -ሰ é porém (precedente 5:10, E os pais deles, porém); o português tinha Mas. Depois, ወኢመነሂ ፡ መልአከ ፡ ወመንፈሰ tem dois ወ e um só nome sem ወ (መልአከ): nem a ninguém, anjo nem espírito segue a ordem do ge’ez, como o nem de 5:14. Se a sessão preferir menos mudança, a parte essencial é E ... porém no início.",
+    "evidencia": "ወዲበ ፡ እስራኤልሰ ፡ ኢያስለጠ ፡ ወኢመነሂ ፡ መልአከ ፡ ወመንፈሰ; CSCO510 p.92/PDF109 linhas 2-3 (imagem aberta)",
+    "confianca": "média"
+  },
+  {
+    "unidade": "15:32",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "da mão dos seus anjos, dos seus espíritos e da mão de todos",
+    "novo": "da mão dos seus anjos, e dos seus espíritos, e da mão de todos",
+    "motivo": "Três membros, cada um com ወ e a preposição repetida: ወእምነ ፡ መናፍስቲሁ ፡ ወእምእደ ፡ ኵሉ. Faltava o e antes de dos seus espíritos.",
+    "evidencia": "ወእምነ ፡ መናፍስቲሁ ፡ ወእምእደ ፡ ኵሉ; CSCO510 p.92/PDF109 linha 5 (imagem aberta)",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "15:34",
+    "frente": "A",
+    "tipo": "forma verbal",
+    "campo": "portugues",
+    "antigo": "para que seja perdoado e sejam remitidos de todo pecado",
+    "novo": "para que perdoe e sejam remitidos de todo pecado",
+    "motivo": "ይስረይ é ativo, 3ª masculino singular, sem ተ (yəsri); o passivo é tasarya. O português lia passivo, como VanderKam. O sujeito não vem expresso; ele é o Egziabher da frase anterior (ira da parte de Egziabher), e ይትኀደጉ, com ተ, é o passivo plural que vem depois. Confiança média porque o ge’ez admite sujeito impessoal. Vem com a proposta de nota de 15:34.",
+    "evidencia": "ከመ ፡ ይስረይ ፡ ወይትኀደጉ; CSCO510 p.93/PDF110 linha 3 (imagem aberta); Leslau p.515/PDF567 saraya (yəsray, yəsri) pardon, forgive; tasarya, passive (imagem aberta); CSCO511 p.94/PDF131 (passivo)",
+    "confianca": "média"
+  },
+  {
+    "unidade": "15:34",
+    "frente": "A",
+    "tipo": "nota",
+    "campo": "nota",
+    "antigo": "diferente do ኩ de ይኩን.",
+    "novo": "diferente do ኩ de ይኩን. ይስረይ: forma ativa, 3ª pessoa do singular (Leslau saraya p.515/PDF567: yəsri; o passivo é tasarya), sem sujeito expresso: para que perdoe; CSCO511 p.94/PDF131 traduz o passivo, should be pardoned. ይትኀደጉ, com ተ, é o passivo plural.",
+    "motivo": "Acompanha a troca de para que seja perdoado por para que perdoe; só entra com ela.",
+    "evidencia": "Leslau p.515/PDF567 saraya (imagem aberta); CSCO510 p.93/PDF110 linha 3 (imagem aberta); CSCO511 p.94/PDF131",
+    "confianca": "média"
+  },
+  {
+    "unidade": "15:3",
+    "frente": "A",
+    "tipo": "nota",
+    "campo": "nota",
+    "antigo": "sem diferença de sentido que pedisse ajuste.",
+    "novo": "sem diferença de sentido que pedisse ajuste. Forma impressa da quarta palavra: እምላከ, com እ inicial (CSCO510 p.87/PDF104, linha 8, ampliação, comparada com o እ de እግዚአብሔር na mesma linha); o lema do aparato e a forma recebida têm አምላከ; fica a forma recebida, como no Amlak do glossário.",
+    "motivo": "A análise de 15:3 já registrava a divergência entre o impresso e o texto de trabalho, mas a nota do capítulo não a registra.",
+    "evidencia": "CSCO510 p.87/PDF104 linha 8 e aparato 15:3 (imagem aberta)",
+    "confianca": "média"
+  },
+  {
+    "unidade": "15:33",
+    "frente": "A",
+    "tipo": "nota",
+    "campo": "nota",
+    "antigo": "ይሔስዉ: negarão (Leslau ḥassawa p.245/PDF297).",
+    "novo": "ይሔስዉ: negarão (Leslau ḥassawa p.245/PDF297). O ge’ez traz ከመ ፡ በዛቲ ፡ ሥርዓት, literal mentirão nesta ordenação (análise); negarão esta ordenação resume o verbo com a preposição በ; CSCO511 p.94/PDF131 traduz prove false to this ordinance.",
+    "motivo": "L083/L084: a preposição በ e a leitura literal marcada na análise (mentirão nesta ordenação) não aparecem na nota.",
+    "evidencia": "ከመ ፡ በዛቲ ፡ ሥርዓት ፡ ይሔስዉ; analise.md 15:33; CSCO510 p.92/PDF109 linha 8 (imagem aberta); CSCO511 p.94/PDF131 (imagem aberta)",
+    "confianca": "baixa"
+  },
+  {
+    "unidade": "15:33",
+    "frente": "A",
+    "tipo": "análise não seguida",
+    "campo": "nota",
+    "antigo": "ቤልአር: Belar, como impresso (Leslau bəryāl p.108/PDF160).",
+    "novo": "ቤልአር: Belar, como impresso (Leslau bəryāl p.108/PDF160). ይከውኑ ፡ መትርፋነ é perífrase de ኮነ com particípio (serão os que deixam, na análise); o português usa o futuro simples deixarão. O trecho [sobra][?] segue na nota anterior.",
+    "motivo": "L084: perífrase marcada na análise (serão os que deixam [sobra]) que o português simplifica sem a nota dizer. Não toca a marca [?], que é da tarefa C.",
+    "evidencia": "ይከውኑ ፡ መትርፋነ; analise.md 15:33; CSCO510 p.92/PDF109 linha 10 (imagem aberta)",
+    "confianca": "baixa"
+  },
+  {
+    "unidade": "15:3",
+    "frente": "A",
+    "tipo": "achado de transcrição",
+    "campo": "portugues",
+    "antigo": "",
+    "novo": "",
+    "motivo": "Sem troca. O texto impresso tem እምላከ (እ inicial) e o ge’ez de trabalho tem አምላከ. O lema do aparato tem አምላከ e a análise de 08/12 já decidiu manter a forma recebida (F37, dúvida fica com a recebida). Registrado aqui só porque nem a nota nem as retificações do capítulo o dizem; ver a proposta de nota de 15:3.",
+    "evidencia": "CSCO510 p.87/PDF104 linha 8 (imagem ampliada, 4x) e aparato 15:3, segunda linha; não consultado: Leslau ʾəmlak/ʾamlāk",
+    "confianca": "média"
+  },
+  {
+    "unidade": "15:11",
+    "frente": "A",
+    "tipo": "forma verbal",
+    "campo": "portugues",
+    "antigo": "",
+    "novo": "",
+    "motivo": "Sem troca. ተከሰቡ é forma com ተ (Leslau p.295/PDF347: takasaba passive, reflexive) e traz objeto em acusativo (ኵሎ ፡ ሮስክሙ, ቍልፈተክሙ). O português dá circuncidai, ativo, nos dois. Pelo mesmo padrão ተከስበ + objeto (15:14) o rascunho já leu reflexivo com objeto; a sessão pode querer registrar em nota que ተ não aparece no português.",
+    "evidencia": "ተከሰቡ ፡ ኵሎ ፡ ሮስክሙ ፡ ወተከሰቡ ፡ ቍልፈተክሙ; CSCO510 p.88/PDF105 linha 9 (imagem aberta); Leslau p.295/PDF347 (imagem aberta)",
+    "confianca": "baixa"
+  },
+  {
+    "unidade": "15:26",
+    "frente": "A",
+    "tipo": "forma verbal",
+    "campo": "portugues",
+    "antigo": "",
+    "novo": "",
+    "motivo": "Sem troca. ለአማስኖ é o infinitivo do causativo (ʾamāsana, destruir, Leslau p.366/PDF418, imagem aberta), enquanto ለተሐጕሎ e ለተሠርዎ são de formas com ተ. O português põe o primeiro no passivo (para ser destruído), como se fosse ተ. VanderKam traduz o primeiro como for destruction e os outros como for being destroyed, for being uprooted (CSCO511 p.92/PDF129). Alternativa: para a destruição. Não proposto porque o infinitivo com ለ é indiferente à voz.",
+    "evidencia": "እስመ ፡ ለአማስኖ ፡ ወለተሐጕሎ ፡ ወለተሠርዎ; CSCO510 p.91/PDF108 linhas 2-3; Leslau p.366/PDF418; CSCO511 p.92/PDF129",
+    "confianca": "baixa"
+  }
+]

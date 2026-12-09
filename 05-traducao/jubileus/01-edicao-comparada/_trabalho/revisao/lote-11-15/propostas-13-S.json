@@ -1,0 +1,46 @@
+[
+  {
+    "unidade": "13:6",
+    "frente": "S",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "videiras, figueiras, romãzeiras, árvore de balan[?], carvalho, terebinto, árvores de oliva, cedro, cipreste, libanos[?] e todas",
+    "novo": "videiras, e figueiras, e romãzeiras, árvore de balan[?], e carvalho, e terebinto, e árvores de oliva, e cedro, e cipreste, e libanos[?], e todas",
+    "motivo": "F51: cada ወ da lista tem o seu e; ዕፀ ፡ ባላን não tem ወ.",
+    "evidencia": "ge’ez de trabalho 13:6, conferido contra CSCO510 p.78/PDF95 na retificação de 08/12",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "13:14",
+    "frente": "S",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "em ovelhas, em bois, em jumentos, em cavalos, em camelos, em servos, em servas, em prata e em ouro",
+    "novo": "em ovelhas, e em bois, e em jumentos, e em cavalos, e em camelos, e em servos, e em servas, e em prata, e em ouro",
+    "motivo": "F51: ወበ em cada membro depois do primeiro.",
+    "evidencia": "ge’ez de trabalho 13:14",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "13:23",
+    "frente": "S",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "Sadom, Adama e Seboem",
+    "novo": "Sadom, e Adama, e Seboem",
+    "motivo": "F51: ወአዳማሃ ፡ ወሴቦኤም.",
+    "evidencia": "ge’ez de trabalho 13:23",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "13:26",
+    "frente": "S",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "da semente, do vinho, do azeite, dos bois e das ovelhas",
+    "novo": "da semente, e do vinho, e do azeite, e dos bois, e das ovelhas",
+    "motivo": "F51: ወእም em cada membro depois do primeiro.",
+    "evidencia": "ge’ez de trabalho 13:26",
+    "confianca": "alta"
+  }
+]

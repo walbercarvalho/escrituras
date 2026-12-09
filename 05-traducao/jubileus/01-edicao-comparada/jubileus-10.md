@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወበሱባዔ ፡ ሣልስ ፡ ዘኢዮቤልዉ ፡ ዝንቱ ፡ አኀዙ ፡ አጋንንት ፡ ርኩሳን ፡ ያስሕትዎሙ ፡ ለደቂቀ ፡ ውሉደ ፡ ኖኅ ፡ ወያዕብድዎሙ ፡ ወያሕጕልዎሙ ።
 
-E na terceira semana deste jubileu, demônios impuros começaram a desviar os filhos dos filhos de Noh, a enlouquecê-los e a fazê-los perecer.
+E na terceira semana deste jubileu, demônios impuros começaram a desviar os filhos dos filhos de Noh, e a enlouquecê-los e a fazê-los perecer.
 
 [Nota J10-N01](#j10-n01)
 
@@ -19,7 +19,7 @@ E na terceira semana deste jubileu, demônios impuros começaram a desviar os fi
 
 ወመጽኡ ፡ ውሉደ ፡ ኖኅ ፡ ኀበ ፡ ኖኅ ፡ አቡሆሙ ፡ ወነገርዎ ፡ በእንተ ፡ አጋንንት ፡ እለ ፡ ያስሕቱ ፡ ወይጼልሉ ፡ ወይቀትሉ ፡ ውሉደ ፡ ውሉዱ ።
 
-E os filhos de Noh vieram a Noh, seu pai, e lhe contaram a respeito dos demônios que desviavam, cegavam e matavam os filhos de seus filhos.
+E os filhos de Noh vieram a Noh, seu pai, e lhe contaram a respeito dos demônios que desviavam e cegavam e matavam os filhos de seus filhos.
 
 [Nota J10-N02](#j10-n02)
 
@@ -27,7 +27,7 @@ E os filhos de Noh vieram a Noh, seu pai, e lhe contaram a respeito dos demônio
 
 ወጸለየ ፡ ቅድመ ፡ እግዚአብሔር ፡ አምላኩ ፡ ወይቤ ፡ አምላከ ፡ መናፍስት ፡ ዘውስተ ፡ ኵሉ ፡ ዘሥጋ ፡ ዘገበርከ ፡ ምስሌየ ፡ ምሕረተ ፡ ወአድኀንከኒ ፡ ወውሉድየሂ ፡ እምነ ፡ ማየ ፡ አይኅ ፡ ወኢገበርከኒ ፡ ከመ ፡ እኅለቅ ፡ ከመ ፡ ገበርከ ፡ ለውሉደ ፡ ሐጕል ፡ እስመ ፡ ዐቢይ ፡ ሣህልከ ፡ ላዕሌየ ፡ ወዐብየት ፡ ምሕረትከ ፡ ላዕለ ፡ ነፍስየ ። ይትለዐል ፡ ሣህልከ ፡ ላዕለ ፡ ውሉደ ፡ ውሉድከ ። ወኢይመብሉ ፡ መናፍስት ፡ እኩያን ፡ ላዕሌሆሙ ፡ ከመ ፡ ኢያማስንዎሙ ፡ እምነ ፡ ምድር ።
 
-E ele orou diante de Egziabher, seu Amlak, e disse: Amlak dos espíritos que [estão] em todo [o que é] de carne, que fizeste comigo misericórdia, e me salvaste, a mim e a meus filhos, da água do dilúvio, e não me fizeste perecer como fizeste aos filhos da perdição: pois grande [é] a tua clemência para comigo, e grande foi a tua misericórdia sobre a minha alma. Seja elevada a tua clemência sobre os filhos dos teus filhos, e não dominem[?] sobre eles os espíritos maus, para que não os destruam da terra.
+E ele orou diante de Egziabher, seu Amlak, e disse: Amlak dos espíritos que [estão] em todo [o que é] de carne, que fizeste comigo misericórdia, e me salvaste e também a meus filhos, da água do dilúvio, e não me fizeste perecer como fizeste aos filhos da perdição: pois grande [é] a tua clemência para comigo, e grande foi a tua misericórdia sobre a minha alma. Seja elevada a tua clemência sobre os filhos dos teus filhos, e não dominem sobre eles os espíritos maus, para que não os destruam da terra.
 
 [Nota J10-N03](#j10-n03)
 
@@ -35,7 +35,7 @@ E ele orou diante de Egziabher, seu Amlak, e disse: Amlak dos espíritos que [es
 
 ወአንተ ፡ ባርከኒ ፡ ኪያየ ፡ ወውሉድየ ፡ ንልሀቅ ፡ ወንብዛኅ ፡ ወንምልኣ ፡ ለምድር ።
 
-E tu, abençoa-me, a mim e aos meus filhos, para que cresçamos, nos multipliquemos e enchamos a terra.
+E tu, abençoa-me, a mim e aos meus filhos, para que cresçamos e nos multipliquemos e enchamos a terra.
 
 [Nota J10-N04](#j10-n04)
 
@@ -51,7 +51,7 @@ E tu sabes como agiram os teus Teguhan (Vigilantes), os pais destes espíritos, 
 
 ወኢይመብሉ ፡ በመንፈሰ ፡ ሕያዋን ፡ እስመ ፡ አንተ ፡ ባሕቲትከ ፡ ታአምር ፡ ኵነኔሆሙ ፡ ወኢይትባውሑ ፡ ላዕለ ፡ ውሉደ ፡ ጻድቃን ፡ እምይእዜ ፡ ወእስከ ፡ ለዓለም ።
 
-E não dominem[?] sobre o espírito dos vivos, pois só tu conheces o julgamento deles; e não tenham poder sobre os filhos dos justos, de agora e até a eternidade.
+E não dominem sobre o espírito dos vivos, pois só tu conheces o julgamento deles; e não tenham poder sobre os filhos dos justos, de agora e até a eternidade.
 
 [Nota J10-N06](#j10-n06)
 
@@ -91,7 +91,7 @@ E a um de nós disse que ensinássemos a Noh todas as curas deles, pois sabia qu
 
 ወገበርነ ፡ በከመ ፡ ኵሉ ፡ ቃሉ ፡ ወኵሎ ፡ እኩያነ ፡ እለ ፡ ይጸውጉ ፡ አሰርነ ፡ ውስተ ፡ መካነ ፡ ደይን ፡ ወዐሥራቶሙ ፡ አትረፍነ ፡ ከመ ፡ ይኰንኑ ፡ ቅድመ ፡ ሰይጣን ፡ ዲበ ፡ ምድር ።
 
-E fizemos conforme toda a sua palavra: todos os maus, que eram cruéis, amarramos no lugar do juízo, e a décima parte deles deixamos, para que exercessem poder diante de Saytan (Satanás) sobre a terra.
+E fizemos conforme toda a sua palavra; e todos os maus, que eram cruéis, amarramos no lugar do juízo, e a décima parte deles deixamos, para que exercessem poder diante de Saytan (Satanás) sobre a terra.
 
 [Nota J10-N11](#j10-n11)
 
@@ -139,7 +139,7 @@ Novecentos e cinquenta anos completou em sua vida: dez e nove jubileus e duas se
 
 ዘአፈድፈደ ፡ ሐዪወ ፡ ዲበ ፡ ምድር ፡ እምውሉደ ፡ ሰብእ ፡ በእንተ ፡ ጽድቁ ፡ ዘባቲ ፡ ፍጹም ፡ በጽድቁ ፡ ዘእንበለ ፡ ኤኖክ ። እስመ ፡ ግብሩ ፡ ለሄኖክ ፡ ፍጥረት ፡ ውእቱ ፡ ለስምዕ ፡ ለትዝምደ ፡ ዓለም ፡ ከመ ፡ ይንግር ፡ ኵሎ ፡ ግብረ ፡ ለትውልደ ፡ ትውልድ ፡ በዕለተ ፡ ደይን ።
 
-ele, que excedeu em viver sobre a terra os filhos dos humanos, por causa da sua justiça, na qual [foi] perfeito, na sua justiça, exceto Enok. Pois a obra de Henok é criação para testemunho para as linhagens da eternidade, para que conte toda obra, a geração de gerações, no dia do juízo.
+ele, que excedeu em viver sobre a terra os filhos dos humanos, por causa da sua justiça, na qual [foi] perfeito, na sua justiça, exceto Enok. Pois a obra de Henok é criação para testemunho para as linhagens da eternidade, para que conte toda obra para a geração de gerações, no dia do juízo.
 
 [Nota J10-N17](#j10-n17)
 
@@ -163,7 +163,7 @@ Pois emigraram da terra de Ararat para o oriente, para Sanaor; pois nos dias del
 
 ወአኀዙ ፡ ይሕንጹ ፡ ወበሱባዔ ፡ ራብዕ ፡ ወፈጡ ፡ በእሳት ፡ ወኮኖሙ ፡ ግንፋል ፡ ከመ ፡ እብን ፡ ወፅቡር ፡ በዘ ፡ ይመርዩ ፡ ቦቱ ፡ አስፋሊጦስ ፡ ዘይወፅእ ፡ እምነ ፡ ባሕር ፡ ወእምአንቅዕተ ፡ ማያት ፡ በምድረ ፡ ሰናኦር ፡
 
-E começaram a construir. E na quarta semana cozeram[?] ao fogo, e o tijolo foi para eles como pedra; e o barro com que rebocavam[?] [era] asfalto, que sai do mar e das fontes de águas na terra de Sanaor.
+E começaram a construir. E na quarta semana, e cozeram ao fogo, e o tijolo foi para eles como pedra; e o barro com que rebocavam[?] [era] asfalto, que sai do mar e das fontes de águas na terra de Sanaor.
 
 [Nota J10-N20](#j10-n20)
 
@@ -171,7 +171,7 @@ E começaram a construir. E na quarta semana cozeram[?] ao fogo, e o tijolo foi 
 
 ወሐነጽዎ ፡ አርብዓ ፡ ዓመተ ፡ ወሠለስተ ፡ ዓመተ ፡ ሀለዉ ፡ የሐንጽዎ ፡ ግንፋለ ፡ ፍጹመ ፡ ሠለስተ ፡ ወዐሠርተ ፡ ውስቴቱ ፡ ወሣልስተ ፡ አሐቲ ፡ ለኑኁ ፡ ኀምሳ ፡ ምእት ፡ ወአርባዕቱ ፡ ምእት ፡ ወሠላሳ ፡ ወሠላስ ፡ በእመት ፡ ዐርገ ፡ ኑኁ ። ወክልኤ ፡ ስዝር ፡ ወዐሠርቱ ፡ ወሠለስቱ ፡ ምዕራፍ ።
 
-E construíram-na quarenta anos e três anos; estiveram construindo-a. Tijolo completo[?]: três e dez nele, e a terça [parte] de um para a sua altura[?]; cinquenta centenas e quatro centenas e trinta e três, em côvados, subiu a sua altura, e dois palmos; e dez e três estádios[?].
+E construíram-na quarenta anos e três anos; estiveram construindo-a. Tijolo completo[?]: três e dez nele, e a terça [parte] de um para a sua altura[?]; cinquenta centenas e quatro centenas e trinta e três, em côvados, subiu a sua altura, e dois palmos; e dez e três estádios.
 
 [Nota J10-N21](#j10-n21)
 
@@ -179,7 +179,7 @@ E construíram-na quarenta anos e três anos; estiveram construindo-a. Tijolo co
 
 ወይቤለነ ፡ እግዚአብሔር ፡ አምላክነ ፡ ለነ ፡ ናሁ ፡ ሕዝብ ፡ አሐዱ ፡ ወወጠነ ፡ ይግበር ፡ ወይእዜኒ ፡ ኢየሐልቅ ፡ እምኔሆሙ ። ንዑ ፡ ንረድ ፡ ወንክዐው ፡ ልሳናቲሆሙ ፡ ወኢይስማዕ ፡ አሐዱ ፡ ካልኦ ። ወይዘረዉ ፡ ውስተ ፡ አህጉር ፡ ወውስተ ፡ አሕዛብ ፡ ወኢትንበር ፡ እንከ ፡ አሐቲ ፡ ምክር ፡ ላዕሌሆሙ ፡ እስከ ፡ አመ ፡ ዕለተ ፡ ደይን ፡
 
-E Egziabher, nosso Amlak, nos disse: Eis um só povo; e começou a fazer, e agora não se acabará da parte deles[?]. Vinde, desçamos e espalhemos as suas línguas, e não ouça um ao outro; e sejam dispersos em cidades e em nações, e não permaneça mais um só conselho sobre eles até o dia do juízo.
+E Egziabher, nosso Amlak, nos disse, a nós: Eis um só povo; e começou a fazer, e agora não se acabará da parte deles[?]. Vinde, desçamos e espalhemos as suas línguas, e não ouça um ao outro; e sejam dispersos em cidades e em nações, e não permaneça mais um só conselho sobre eles até o dia do juízo.
 
 [Nota J10-N22](#j10-n22)
 
@@ -243,7 +243,7 @@ E Kanaan viu que a terra de Libanos, até a torrente de Gebts, era muito boa; e 
 
 ወይቤሎ ፡ ካም ፡ አቡሁ ፡ ወኵስ ፡ ወመጽሬም ፡ አኃዊሁ ፡ እስመ ፡ ኀደርከ ፡ ውስተ ፡ ምድር ፡ እንተ ፡ ኢኮነት ፡ እንቲአከ ፡ ወኢወፅአ ፡ ለነ ፡ በዕፀው ፡ ኢትግበር ፡ ከመዝ ። እስመ ፡ ለእመ ፡ ከመዝ ፡ ገበርከ ፡ አንተሂ ፡ ወደቂቅከሂ ፡ ትወድቁ ፡ ውስተ ፡ ምድር ፡ ወርጉማን ፡ በሀከክ ፡ እስመ ፡ በሀከክ ፡ ኀደርክሙ ፡ ወበሀከክ ፡ ይወድቁ ፡ ደቂቅከ ፡ ወትሤሮ ፡ ለዓለም ፡
 
-E Kam, seu pai, e Kus e Metsrem, seus irmãos, lhe disseram: Porque habitaste numa terra que não era tua e que não saiu para nós na sorte, não faças assim; pois, se fizeres assim, tu e teus filhos caireis na terra e [sereis] malditos por sedição; pois por sedição habitastes, e por sedição cairão os teus filhos, e serás arrancado[?] para sempre.
+E Kam, seu pai, e Kus e Metsrem, seus irmãos, lhe disseram: Porque habitaste numa terra que não era tua e que não saiu para nós na sorte, não faças assim; pois, se fizeres assim, tu e também teus filhos caireis na terra e [sereis] malditos por sedição; pois por sedição habitastes, e por sedição cairão os teus filhos, e serás extirpado para sempre.
 
 [Nota J10-N30](#j10-n30)
 
@@ -251,7 +251,7 @@ E Kam, seu pai, e Kus e Metsrem, seus irmãos, lhe disseram: Porque habitaste nu
 
 ኢትኅድር ፡ ውስተ ፡ ማኅደረ ፡ ሴም ። እስመ ፡ ለሴም ፡ ወለውሉዱ ፡ ወፅአ ፡ በዕፆሙ ፡
 
-Não habites na morada de Sem, pois para Sem e seus filhos saiu na sorte deles.
+Não habites na morada de Sem, pois para Sem e para seus filhos saiu na sorte deles.
 
 [Nota J10-N31](#j10-n31)
 
@@ -283,7 +283,7 @@ E por isso aquela terra foi chamada terra de Kanaan.
 
 ወያፌትሰ ፡ ወውሉዱ ፡ ሖሩ ፡ መንገለ ፡ ባሕር ፡ ወኀደሩ ፡ ውስተ ፡ ምድረ ፡ መክፈልቶሙ ፡ ወርእየ ፡ ማዳይ ፡ ምድረ ፡ ባሕር ፡ ወኢአደመቶ ፡ በቅድሜሁ ፡ ወአስተብቍዐ ፡ እምኀበ ፡ ኤላም ፡ ወአሱር ፡ ወአርፋክስድ ፡ እምኀበ ፡ እኀወ ፡ ብእሲቱ ፡ ወኀደረ ፡ ውስተ ፡ ምድረ ፡ ሜድቂን ፡ ቅሩበ ፡ ኀበ ፡ እኅወ ፡ ብእሲቱ ፡ እስከ ፡ ዛቲ ፡ ዕለት ፡
 
-E Yafet e seus filhos foram para o mar e habitaram na terra da sua parte. E Maday viu a terra do mar, e ela não lhe agradou; e suplicou a Elam, a Asur e a Arfaksed, ao irmão de sua mulher, e habitou na terra de Medqin, perto do irmão de sua mulher, até este dia.
+E Yafet, porém, e seus filhos foram para o mar e habitaram na terra da sua parte. E Maday viu a terra do mar, e ela não lhe agradou diante dele; e suplicou a Elam e a Asur e a Arfaksed, ao irmão de sua mulher, e habitou na terra de Medqin, perto do irmão de sua mulher, até este dia.
 
 [Nota J10-N35](#j10-n35)
 
@@ -313,7 +313,7 @@ CSCO510 p.60-66/PDF77-83, 10:2. ይጼልሉ: Leslau ṣallala p.555/PDF607, ima
 
 ### J10-N03: Dominem
 
-CSCO510 p.60-66/PDF77-83, 10:3. ይመብሉ: dominem [?]; verbete não localizado no Leslau nesta sessão; o apoio dá rule. ሣህል: clemência, termo novo, distinto de ምሕረት, misericórdia. ሐጕል: transcrição corrigida, ver abaixo. Transcrição corrigida contra o impresso: recebido ሐጉል, impresso ሐጕል; CSCO510 p.60/PDF77, linha 12, ampliação; sem lema para 10:3; lema ያሕጕልዎሙ em 10:1; Leslau hagʷl p.215/PDF267. Segunda letra igual à de ወያሕጕልዎሙ em 10:1, diferente do ጉ de ወአንተጉ em 10:24: perdição.
+CSCO510 p.60-66/PDF77-83, 10:3. ይመብሉ: dominem, de mabbala; Leslau p.328/PDF380, imagem aberta: rule, domineer, exercise authority, wield power; o apoio dá rule. Raiz distinta de ኰነነ. ሣህል: clemência, termo novo, distinto de ምሕረት, misericórdia. ሐጕል: transcrição corrigida, ver abaixo. Transcrição corrigida contra o impresso: recebido ሐጉል, impresso ሐጕል; CSCO510 p.60/PDF77, linha 12, ampliação; sem lema para 10:3; lema ያሕጕልዎሙ em 10:1; Leslau hagʷl p.215/PDF267. Segunda letra igual à de ወያሕጕልዎሙ em 10:1, diferente do ጉ de ወአንተጉ em 10:24: perdição.
 
 <a id="j10-n04"></a>
 
@@ -331,7 +331,7 @@ CSCO510 p.60-66/PDF77-83, 10:5. Comparado com o apoio CSCO511 p.58-64/PDF95-101:
 
 ### J10-N06: Dominem e tenham poder
 
-CSCO510 p.60-66/PDF77-83, 10:6. ይመብሉ: dominem [?], como em 10:3. ይትባውሑ: tenham poder; Leslau tabawḥa p.115/PDF167, imagem aberta: have power, be master, have authority. Charles emendou a primeira oração; o apoio mantém o texto. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.60-66/PDF77-83, 10:6. ይመብሉ: dominem, como em 10:3 (mabbala, Leslau p.328/PDF380, imagem aberta: rule, domineer). ይትባውሑ: tenham poder; Leslau tabawḥa p.115/PDF167, imagem aberta: have power, be master, have authority. Charles emendou a primeira oração; o apoio mantém o texto. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j10-n07"></a>
 
@@ -415,19 +415,19 @@ CSCO510 p.60-66/PDF77-83, 10:19. Comparado com o apoio CSCO511 p.58-64/PDF95-101
 
 ### J10-N20: Tijolo, barro, rebocar
 
-CSCO510 p.60-66/PDF77-83, 10:20. ወፈጡ: cozeram [?] ao fogo, verbete não localizado no Leslau nesta sessão; o apoio diz literalmente queimaram, cozeram no fogo. ግንፋል: tijolo, Leslau ganfal p.197/PDF249, imagem aberta: brick, baked clay. ፅቡር: barro, Leslau ṣəbur p.546/PDF598, imagem aberta: mud, mire, clay, mortar. ይመርዩ: rebocavam [?]; Leslau maraga p.357/PDF409, imagem aberta, dá plaster, cement together, mas com ጉ, não com ዩ; a forma impressa fica, com [?]. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.60-66/PDF77-83, 10:20. ወፈጡ: cozeram ao fogo, de wafaṭa, em que o ወ é da raiz; Leslau p.607/PDF659, imagem aberta: burn, ignite, cook, e mafaṭ, forno, cova para queimar cerâmica. O apoio diz literalmente queimaram, cozeram no fogo. Variante ፈለጡ em 12 21 25 39 63, que o apoio julga erro de cópia (CSCO510 p.63/PDF80, aparato; CSCO511 p.61/PDF98). ግንፋል: tijolo, Leslau ganfal p.197/PDF249, imagem aberta: brick, baked clay. ፅቡር: barro, Leslau ṣəbur p.546/PDF598, imagem aberta: mud, mire, clay, mortar. ይመርዩ: rebocavam [?]; Leslau maraga p.357/PDF409, imagem aberta, dá plaster, cement together, mas com ጉ, não com ዩ; a forma impressa fica, com [?]. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j10-n21"></a>
 
 ### J10-N21: Medidas da torre
 
-CSCO510 p.60-66/PDF77-83, 10:21. CSCO511 p.61-62/PDF98-99 considera o versículo deturpado na transmissão. ግንፋለ ፡ ፍጹመ: tijolo completo [?]; Charles emenda para a sua largura. ወሣልስተ ፡ አሐቲ ፡ ለኑኁ: a terça [parte] de um para a sua altura [?]; o primeiro português separava ለኑኁ desta oração, corrigido depois da comparação. ስዝር: palmo, Leslau sazr p.523/PDF575, imagem aberta: span. ምዕራፍ: estádios [?], verbete não localizado; o apoio dá stades e suspeita de que falta a palavra muro. ወሠለስቱ: acrescentado na conferência, ver abaixo. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ወዐሠርቱ ፡ ምዕራፍ, impresso ወዐሠርቱ ፡ ወሠለስቱ ፡ ምዕራፍ; CSCO510 p.64/PDF81, linha 4, ampliação; lema do aparato ዐሠርቱ ፡ ወሠለስቱ (፲፫ 38); Leslau śalās p.529/PDF581. Palavra pulada: dez e três estádios.
+CSCO510 p.60-66/PDF77-83, 10:21. CSCO511 p.61-62/PDF98-99 considera o versículo deturpado na transmissão. ግንፋለ ፡ ፍጹመ: tijolo completo [?]; Charles emenda para a sua largura. ወሣልስተ ፡ አሐቲ ፡ ለኑኁ: a terça [parte] de um para a sua altura [?]; o primeiro português separava ለኑኁ desta oração, corrigido depois da comparação. ስዝር: palmo, Leslau sazr p.523/PDF575, imagem aberta: span. ምዕራፍ: estádios; Leslau ʾaʿrafa p.69/PDF121, imagem aberta: maʿarāf, lugar de repouso e também medida de comprimento. O apoio, CSCO511 p.62/PDF99, dá stades, lembra que Jerônimo achou a palavra no relato da torre com o sentido de estádio e suspeita de que falta a palavra muro, porque estádios não cabem como última medida da altura. ወሠለስቱ: acrescentado na conferência, ver abaixo. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ወዐሠርቱ ፡ ምዕራፍ, impresso ወዐሠርቱ ፡ ወሠለስቱ ፡ ምዕራፍ; CSCO510 p.64/PDF81, linha 4, ampliação; lema do aparato ዐሠርቱ ፡ ወሠለስቱ (፲፫ 38); Leslau śalās p.529/PDF581. Palavra pulada: dez e três estádios.
 
 <a id="j10-n22"></a>
 
 ### J10-N22: Não se acabará; espalhemos
 
-CSCO510 p.60-66/PDF77-83, 10:22. ኢየሐልቅ ፡ እምኔሆሙ: não se acabará da parte deles [?], literal; o apoio dá nothing will elude them e anota literalmente come to an end, disappear. O primeiro português pôs nada lhe faltará[?], mais longe do ge’ez. ንክዐው: espalhemos; Leslau kaʿawa p.272/PDF324, imagem aberta: pour, spill, spread, disperse. O apoio dá confuse. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.60-66/PDF77-83, 10:22. ኢየሐልቅ ፡ እምኔሆሙ: não se acabará da parte deles [?], literal; o apoio dá nothing will elude them e anota literalmente come to an end, disappear. O primeiro português pôs nada lhe faltará[?], mais longe do ge’ez. ንክዐው: espalhemos; Leslau kaʿawa p.272/PDF324, imagem aberta: pour, spill, spread, disperse. O apoio dá confuse. ለነ: o impresso repete ለነ depois de ይቤለነ (o ms 58 lê ላዕሌነ, aparato de 10:22, CSCO510 p.64/PDF81); o português mantém a repetição. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j10-n23"></a>
 
@@ -451,7 +451,7 @@ CSCO510 p.60-66/PDF77-83, 10:25. ሦጠ: transtornou, como em 10:24. ባቤል: 
 
 ### J10-N26: Chamou o nome
 
-CSCO510 p.60-66/PDF77-83, 10:26. ወጸውዐ ፡ ሰሞ ፡ ድቀት: chamou o seu nome [?] Queda. O impresso tem ሰሞ, que não é palavra; lido como erro por ስሞ, nome, e mantido na transcrição (ver conferência). ማኅፈድ: torre, transcrição corrigida, ver abaixo. Transcrição corrigida contra o impresso: recebido ማኅፈደ, impresso ማኅፈድ; CSCO510 p.65/PDF82, linha 2, ampliação; lema do aparato ማኅፈድ (ማኅፈደ 17); Leslau māḫəfad p.338/PDF390. Última letra ድ, sexta ordem: torre. A forma recebida é a do manuscrito 17. Transcrição corrigida contra o impresso: recebido ድቀት ።, impresso ድቀት ፡; CSCO510 p.65/PDF82, linha 4, ampliação. Pontuação: divisor de palavra antes de 10:27.
+CSCO510 p.60-66/PDF77-83, 10:26. ወጸውዐ ፡ ሰሞ ፡ ድቀት: chamou o seu nome [?] Queda. O impresso tem ሰሞ, conferido na ampliação (CSCO510 p.65/PDF82, linha 3), sem lema no aparato; a mesma frase em 10:18, ወጸውዐ ፡ ስሞ (p.63/PDF80, linha 7), tem ስሞ, nome, e CSCO511 p.63/PDF100 traduz He named it. Lido como erro por ስሞ e mantido na transcrição (ver conferência). [?] até a consulta da forma ሰሞ no dicionário, passo que falta pela F37. ማኅፈድ: torre, transcrição corrigida, ver abaixo. Transcrição corrigida contra o impresso: recebido ማኅፈደ, impresso ማኅፈድ; CSCO510 p.65/PDF82, linha 2, ampliação; lema do aparato ማኅፈድ (ማኅፈደ 17); Leslau māḫəfad p.338/PDF390. Última letra ድ, sexta ordem: torre. A forma recebida é a do manuscrito 17. Transcrição corrigida contra o impresso: recebido ድቀት ።, impresso ድቀት ፡; CSCO510 p.65/PDF82, linha 4, ampliação. Pontuação: divisor de palavra antes de 10:27.
 
 <a id="j10-n27"></a>
 
@@ -475,7 +475,7 @@ CSCO510 p.60-66/PDF77-83, 10:29. ሊባኖስ: Libanos, como impresso; o apoio r
 
 ### J10-N30: Sedição e arrancado
 
-CSCO510 p.60-66/PDF77-83, 10:30. ሀከክ: sedição; Leslau hakaka p.216/PDF268, imagem aberta: quarrel, cause insurrection, agitate. O apoio dá rebellion. ትሤሮ: serás arrancado [?]; verbete não localizado no Leslau nesta sessão; o apoio dá uprooted. ዕፀው: sorte, forma de ዕፃ. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.60-66/PDF77-83, 10:30. ሀከክ: sedição; Leslau hakaka p.216/PDF268, imagem aberta: quarrel, cause insurrection, agitate. O apoio dá rebellion. ትሤሮ: serás extirpado; segunda pessoa do verbo de 6:12, ይሠሮ, que tem a grafia ይሤሮ em 9 17 20 21 38c 44 63 (CSCO510 p.37/PDF54, aparato). Leslau śərw p.535/PDF587, imagem aberta: śarrawa, extirpate, eradicate, root out; taśarrawa, be eradicated. Extirpar, como fixado no glossário para ሠረወ. O apoio dá uprooted (CSCO511 p.63/PDF100) e toma os filhos como sujeito; o prefixo ት- dá segunda pessoa do singular, tu, ou terceira feminina. ዕፀው: sorte, forma de ዕፃ. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j10-n31"></a>
 

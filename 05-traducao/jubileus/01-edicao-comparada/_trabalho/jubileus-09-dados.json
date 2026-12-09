@@ -52,17 +52,17 @@
     {
       "unidade": "9:1",
       "geez": "ወከፈለ ፡ ካም ፡ ማእከለ ፡ ውሉዱ ፡ ወወፅአ ፡ ቀዳሚ ፡ መክፈልት ፡ ለኵስ ፡ መንገለ ፡ ጽባሕ ፡ ወዐረቢሁ ፡ ለሜጽሬም ፡ ወዐረቢሁ ፡ ሎቱ ፡ ለፉድ ። ወዐረቢሁ ፡ ሎቱ ፡ ለከናአን ፡ ወመንገለ ፡ ዐረቡ ፡ ባሕር ።",
-      "portugues": "E Kam dividiu entre seus filhos; e a primeira parte saiu para Kus, para o oriente; e a oeste dele, para Metsrem; e a oeste dele, para Fud; e a oeste dele, para Kanaan; e a oeste dele [está] o mar.",
+      "portugues": "E Kam dividiu entre seus filhos; e a primeira parte saiu para Kus, para o oriente; e a oeste dele, para Metsrem; e a oeste dele, para ele, para Fud; e a oeste dele, para ele, para Kanaan; e a oeste dele [está] o mar.",
       "nota_id": "J09-N01",
       "nota_titulo": "Partes de Kam",
-      "nota": "CSCO510 p.57-60/PDF74-77, 9:1. Metsrem e Fud: grafias do impresso; em 7:13 Mesterem. ዐረብ: ocidente, Leslau ʿarab p.69/PDF121.",
+      "nota": "CSCO510 p.57-60/PDF74-77, 9:1. Metsrem e Fud: grafias do impresso; em 7:13 Mesterem. ዐረብ: ocidente, Leslau ʿarab p.69/PDF121 (da nota anterior, não reaberto). ሎቱ ፡ ለፉድ e ሎቱ ፡ ለከናአን: o dativo vem dobrado, para ele, para Fud; mantido como está no impresso.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.57-60/PDF74-77; Ran HaCohen F35, retificações em trabalho"
     },
     {
       "unidade": "9:2",
       "geez": "ወሴምኒ ፡ ከፈለ ፡ ውእቱሂ ፡ ማእከለ ፡ ውሉዱ ፡ ወወፅአ ፡ መክፈልት ፡ ቀዳሚ ፡ ለኤላም ፡ ወለውሉዱ ፡ መንገለ ፡ ጽባሑ ፡ ለጢግሪስ ፡ ፈለግ ፡ እስከ ፡ ሶበ ፡ ይቀርብ ፡ መንገለ ፡ ጽባሐ ፡ ኵላ ፡ ምድረ ፡ እንደኬ ፡ ወበኤርትራ ፡ በእዴሁ ፡ ወማያተ ፡ ዴዳን ፡ ወኵሉ ፡ አድባር ፡ ዘምብሪ ፡ ወኤላ ፡ ወኵሉ ፡ ምድረ ፡ ሱሳን ፡ ወኵሉ ፡ ዘበእደ ፡ ፈርናክ ፡ እስከ ፡ ባሕረ ፡ ኤርትራ ፡ ወእስከ ፡ ጢና ፡ ፈለግ ፡",
-      "portugues": "E Sem também, ele também dividiu entre seus filhos; e a primeira parte saiu para Elam e seus filhos, a leste do rio Tigris, até chegar ao oriente de toda a terra de Endake, e em Ertra, na sua borda, e as águas de Dedan, e todos os montes de Mebri e Ela, e toda a terra de Susan, e tudo o que [está] junto a Farnak, até o mar Ertra e até o rio Tina.",
+      "portugues": "E Sem também, ele também dividiu entre seus filhos; e a primeira parte saiu para Elam e para seus filhos, a leste do rio Tigris, até chegar ao oriente de toda a terra de Endake, e em Ertra, na sua borda, e as águas de Dedan, e todos os montes de Mebri e Ela, e toda a terra de Susan, e tudo o que [está] junto a Farnak, até o mar Ertra e até o rio Tina.",
       "nota_id": "J09-N02",
       "nota_titulo": "Elam",
       "nota": "CSCO510 p.57-60/PDF74-77, 9:2. Nomes do impresso: Tigris, Endake, Ertra, Dedan, Mebri, Ela, Susan, Farnak. ጢግሪስ: transcrição corrigida em 9:5. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Nomes escritos pela regra única do glossário, primeira ordem a e sexta ordem pronunciada e, revista na finalização de 08/12/2026.",
@@ -72,7 +72,7 @@
     {
       "unidade": "9:3",
       "geez": "ወለአሱርኒ ፡ ወፅአ ፡ መክፈልት ፡ ካልእ ፡ ኵላ ፡ ምድረ ፡ አሱር ፡ ወነነዌ ፡ ወሲናአር ፡ ወሰክ ፡ እስከ ፡ ቅሩበ ፡ እንደኬ ፡ ወየዐርግ ፡ ወደፋ ፡ ፈለግ ፡",
-      "portugues": "E para Asur saiu a segunda parte: toda a terra de Asur, Nanawe, Sinaar e Sak, até perto de Endake; e sobe, e o rio Dafa[?].",
+      "portugues": "E para Asur também saiu a segunda parte: toda a terra de Asur e Nanawe e Sinaar e Sak, até perto de Endake; e sobe, e o rio Dafa[?].",
       "nota_id": "J09-N03",
       "nota_titulo": "Rio Dafa",
       "nota": "CSCO510 p.57-60/PDF74-77, 9:3. ወየዐርግ ፡ ወደፋ ፡ ፈለግ: e sobe, e o rio Dafa [?]. CSCO511 p.56-57/PDF93-94 lê a palavra inteira como nome, Wadafa, e entende onde nasce o rio. Aqui o ወ inicial foi lido como conjunção; as duas leituras ficam. ወሰክ: e Sak; o apoio identifica Sak com a terra dos citas. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Nomes escritos pela regra única do glossário, primeira ordem a e sexta ordem pronunciada e, revista na finalização de 08/12/2026.",
@@ -82,7 +82,7 @@
     {
       "unidade": "9:4",
       "geez": "ወለአርፋክስድ ፡ ወፅአ ፡ መክፈልት ፡ ሣልስ ፡ ኵላ ፡ ምድረ ፡ ዘደወለ ፡ ከላዴዎን ፡ መንገለ ፡ ጽባሑ ፡ ለኤውፍራጢስ ፡ ዘቅሩብ ፡ ለባሕረ ፡ ኤርትራ ፡ ወኵሉ ፡ ማያተ ፡ ገዳም ፡ እስከ ፡ ቅሩብ ፡ ውስተ ፡ ልሳነ ፡ ባሕር ፡ እንተ ፡ ትኔጽር ፡ መንገለ ፡ ግብጽ ፡ ኵላ ፡ ምድረ ፡ ሊባኖስ ፡ ወሳኒር ፡ ወአማና ፡ እስከ ፡ ቅሩበ ፡ ኤውፍራጢስ ።",
-      "portugues": "E para Arfaksed saiu a terceira parte: toda a terra da região de Kaladewon, a leste do Ewfratis, que [é] perto do mar Ertra, e todas as águas do deserto, até perto da língua do mar que olha para Gebts, toda a terra de Libanos, Sanir e Amana, até perto do Ewfratis.",
+      "portugues": "E para Arfaksed saiu a terceira parte: toda a terra da região de Kaladewon, a leste do Ewfratis, que [é] perto do mar Ertra, e todas as águas do deserto, até perto da língua do mar que olha para Gebts, toda a terra de Libanos e Sanir e Amana, até perto do Ewfratis.",
       "nota_id": "J09-N04",
       "nota_titulo": "Kaladewon",
       "nota": "CSCO510 p.57-60/PDF74-77, 9:4. Kaladewon e Ewfratis como impressos; o apoio dá Chaldean e Euphrates. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Nomes escritos pela regra única do glossário, primeira ordem a e sexta ordem pronunciada e, revista na finalização de 08/12/2026.",
@@ -124,20 +124,20 @@
     {
       "unidade": "9:8",
       "geez": "ወወፅአ ፡ መክፈልት ፡ ቀዳሚ ፡ ለጎሜር ፡ መንገለ ፡ ጽባሕ ፡ እምገጸ ፡ ደቡብ ፡ እስከ ፡ ጢና ፡ ፈለግ ። ወበደቡቡ ፡ ለመጎግ ፡ ወፅአ ፡ ኵሉ ፡ ውሣጥያቲሁ ፡ ለደቡብ ፡ እስከ ፡ ይቀርብ ፡ መንገለ ፡ ባሕረ ፡ ሚአት ፡",
-      "portugues": "E a primeira parte saiu para Gomer, para o oriente, a partir da face do norte, até o rio Tina. E ao norte dele saíram para Magog todas as partes interiores[?] do norte, até chegar ao mar Miat.",
+      "portugues": "E a primeira parte saiu para Gomer, para o oriente, a partir da face do norte, até o rio Tina. E ao norte dele saíram para Magog todas as partes interiores do norte, até chegar ao mar Miat.",
       "nota_id": "J09-N08",
       "nota_titulo": "Partes interiores do norte",
-      "nota": "CSCO510 p.57-60/PDF74-77, 9:8. ውሣጥያት: partes interiores [?], verbete não localizado no Leslau nesta sessão; o apoio dá central parts. ደቡብ: norte, regra de 8:12. ለጎሜር e ለመጎግ mantidos como recebidos, ver conferência. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Nomes escritos pela regra única do glossário, primeira ordem a e sexta ordem pronunciada e, revista na finalização de 08/12/2026.",
+      "nota": "CSCO510 p.57-60/PDF74-77, 9:8. ውሣጥያት: partes interiores; Leslau wəsṭ p.620/PDF672, imagem aberta: wəsāṭe, plural wəsāṭəyāt, interior, inside, middle, innermost, recess; o verbete registra também a grafia com ś, ውሥጥ. O apoio dá central parts. ደቡብ: norte, regra de 8:12. ለጎሜር e ለመጎግ mantidos como recebidos, ver conferência. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Nomes escritos pela regra única do glossário, primeira ordem a e sexta ordem pronunciada e, revista na finalização de 08/12/2026.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.57-60/PDF74-77; Ran HaCohen F35, retificações em trabalho"
     },
     {
       "unidade": "9:9",
       "geez": "ወለማዳይ ፡ ወፅአ ፡ መክፈልት ፡ ከመ ፡ የአኃዝ ፡ እምዐረብ ፡ ለክልኤሆሙ ፡ አኃዊሁ ፡ እስከ ፡ ደሰያት ፡ ወእስከ ፡ ጽነፊሆን ፡ ለደሰያት ፡",
-      "portugues": "E para Maday saiu uma parte, para que tomasse a oeste dos seus dois irmãos, até as ilhas e até as extremidades das ilhas.",
+      "portugues": "E para Maday saiu uma parte, para que tomasse a partir do ocidente dos seus dois irmãos, até as ilhas e até as extremidades das ilhas.",
       "nota_id": "J09-N09",
       "nota_titulo": "A oeste dos irmãos",
-      "nota": "CSCO510 p.57-60/PDF74-77, 9:9. CSCO511 p.57/PDF94 lê do mesmo modo; marca retirada depois da comparação. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "nota": "CSCO510 p.57-60/PDF74-77, 9:9. CSCO511 p.57/PDF94 traduz on the west of, sem o from; marca retirada depois da comparação. እምዐረብ: a partir do ocidente, com እም, como em 9:8. Leitura alternativa, da análise: tomar a oeste, para os dois irmãos. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.57-60/PDF74-77; Ran HaCohen F35, retificações em trabalho"
     },
@@ -154,7 +154,7 @@
     {
       "unidade": "9:11",
       "geez": "ወለቶቤልሂ ፡ ወፅአ ፡ መክፈልት ፡ ኃምስ ፡ ማእከለ ፡ ልሳን ፡ እንተ ፡ ትቀርብ ፡ መንገለ ፡ እደ ፡ መክፈልተ ፡ ሉድ ፡ እስከ ፡ ልሳን ፡ ካልእት ፡ ወማዕዶታ ፡ ለልሳን ፡ ካልእት ፡ ውስተ ፡ ልሳን ፡ ሣልስት ።",
-      "portugues": "E para Tobel saiu a quinta parte: o meio da língua que chega ao lado da parte de Lud, até a segunda língua, e o além da segunda língua, até a terceira língua.",
+      "portugues": "E para Tobel também saiu a quinta parte: o meio da língua que chega ao lado da parte de Lud, até a segunda língua, e o além da segunda língua, até a terceira língua.",
       "nota_id": "J09-N11",
       "nota_titulo": "Sem escolha difícil",
       "nota": "CSCO510 p.57-60/PDF74-77, 9:11. Comparado com o apoio CSCO511 p.56-58/PDF93-95: sem diferença de sentido que pedisse ajuste.",
@@ -165,10 +165,10 @@
       "unidade": "9:12",
       "geez": "ወለምስክ ፡ ወፅአ ፡ መክፈልት ፡ ሳድስ ፡ ወኵሉ ፡ ማዕዶተ ፡ ልሳን ፡ ዘሣልስት ፡ እስከ ፡ ይቀርብ ፡ ጽባሒሁ ፡ ለጋዲር ።",
       "geez_recebido": "ወለስምክ ፡ ወፅአ ፡ መክፈልት ፡ ሳድስ ፡ ወኵሉ ፡ ማዕዶተ ፡ ልሳን ፡ ዘሣልስት ፡ እስከ ፡ ይቀርብ ፡ ጽባሒሁ ፡ ለጋዲር ።",
-      "portugues": "E para Mesek saiu a sexta parte: todo o além da terceira língua, até chegar ao oriente de Gadir.",
+      "portugues": "E para Mesek saiu a sexta parte, e todo o além da terceira língua, até chegar ao oriente de Gadir.",
       "nota_id": "J09-N12",
       "nota_titulo": "Sem escolha difícil",
-      "nota": "CSCO510 p.57-60/PDF74-77, 9:12. Comparado com o apoio CSCO511 p.56-58/PDF93-95: sem diferença de sentido que pedisse ajuste. Transcrição corrigida contra o impresso: recebido ወለስምክ, impresso ወለምስክ; CSCO510 p.59/PDF76, linha 5, ampliação; lema do aparato ምስክ. Letras trocadas: ም vem antes de ስ. Nome próprio.",
+      "nota": "CSCO510 p.57-60/PDF74-77, 9:12. Comparado com o apoio CSCO511 p.56-58/PDF93-95: sem diferença de sentido que pedisse ajuste. ወኵሉ ፡ ማዕዶተ: o ወ está no impresso e só o ms 12 o omite (CSCO511 p.57/PDF94, nota de 9:12, que o verte por namely); fica e. Transcrição corrigida contra o impresso: recebido ወለስምክ, impresso ወለምስክ; CSCO510 p.59/PDF76, linha 5, ampliação; lema do aparato ምስክ. Letras trocadas: ም vem antes de ስ. Nome próprio.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.57-60/PDF74-77; Ran HaCohen F35, retificações em trabalho"
     },
@@ -178,7 +178,7 @@
       "portugues": "E para Tiras saiu a sétima parte: quatro grandes ilhas no meio do mar, que chegam à parte de Kam. E as ilhas de Kamaturi saíram para os filhos de Arfaksed, por sorte, como herança para ele.",
       "nota_id": "J09-N13",
       "nota_titulo": "Kamaturi",
-      "nota": "CSCO510 p.57-60/PDF74-77, 9:13. ዘከማቱሪ mantido como recebido, ver conferência; o apoio lê Kamaturi.",
+      "nota": "CSCO510 p.57-60/PDF74-77, 9:13. ዘከማቱሪ mantido como recebido, ver conferência; o apoio lê Kamaturi. ወፅአ ፡ በዑፃዌ ፡ ርስት ፡ ሎቱ: o verbo e ሎቱ estão no singular, com sujeito plural (ደሰያት); o português concorda o verbo no plural, saíram, e traz ሎቱ como está, para ele. Os mss 12 17 21 63 trazem o plural, que se esperaria; o apoio julga o singular textualmente duvidoso (CSCO511 p.57/PDF94, nota de 9:13).",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.57-60/PDF74-77; Ran HaCohen F35, retificações em trabalho"
     },
@@ -188,17 +188,17 @@
       "portugues": "E assim os filhos de Noh dividiram para os seus filhos, diante de Noh, seu pai. E ele [os] fez jurar com maldição, amaldiçoando todo aquele, cada um, que quisesse tomar uma parte que não saiu na sua sorte.",
       "nota_id": "J09-N14",
       "nota_titulo": "Juramento",
-      "nota": "CSCO510 p.57-60/PDF74-77, 9:14. Abaixo, a nota da conferência sobre ኃ e ኀ.",
+      "nota": "CSCO510 p.59/PDF76, linhas 10-13 do texto, imagem ampliada nesta revisão. ወአምሐለ: causativo, fez jurar. በመርገም ፡ ረጊሞ: com maldição, amaldiçoando. የአኀዝ: o impresso traz ኀ aqui e ኃ em 9:9 (የአኃዝ); o aparato registra ይእኀዝ como variante nos dois lugares (p.58/PDF75 e p.59/PDF76). Grafias do mesmo verbo, sem efeito no sentido.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.57-60/PDF74-77; Ran HaCohen F35, retificações em trabalho"
     },
     {
       "unidade": "9:15",
       "geez": "ወይቤሉ ፡ ኵሎሙ ፡ ለይኩን ፡ ወለይኩን ፡ ሎሙ ፡ ወለውሉዶሙ ፡ እስከ ፡ ለዓለም ፡ በትዝምዶሙ ፡ እስከ ፡ አመ ፡ ዕለተ ፡ ደይን ፡ በዘ ፡ ይኴንኖሙ ፡ እግዚአብሔር ፡ አምላክ ፡ በሰይፍ ፡ ወበእሳት ፡ በእንተ ፡ ኵሉ ፡ እከይ ፡ ዘርኵስ ፡ ዘጌጋዮሙ ፡ ዘመልእዋ ፡ ለምድር ፡ አበሳ ፡ ወርኵሰ ፡ ወዝሙተ ፡ ወኃጢአተ ።",
-      "portugues": "E todos disseram: Assim seja, e assim seja, para eles e para os seus filhos, até a eternidade, nas suas linhagens, até o dia do juízo, em que Egziabher Amlak os julgará com espada e com fogo, por todo o mal da impureza dos seus desvios, que encheram a terra de transgressão, impureza, fornicação e pecado.",
+      "portugues": "E todos disseram: Assim seja, e assim seja, para eles e para os seus filhos, até a eternidade, nas suas linhagens, até o dia do juízo, em que Egziabher Amlak os julgará com espada e com fogo, por todo o mal da impureza dos seus desvios, que encheram a terra de transgressão e impureza e fornicação e pecado.",
       "nota_id": "J09-N15",
       "nota_titulo": "Sem escolha difícil",
-      "nota": "CSCO510 p.57-60/PDF74-77, 9:15. Comparado com o apoio CSCO511 p.56-58/PDF93-95: sem diferença de sentido que pedisse ajuste.",
+      "nota": "CSCO510 p.57-60/PDF74-77, 9:15. Comparado com o apoio CSCO511 p.56-58/PDF93-95: sem diferença de sentido que pedisse ajuste. ለይኩን ፡ ወለይኩን: jussivo, literalmente seja, e seja; assim seja é o sentido da fórmula, como no apoio (CSCO511 p.58/PDF95: So be it). ሎሙ: para eles.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.57-60/PDF74-77; Ran HaCohen F35, retificações em trabalho"
     }

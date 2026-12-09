@@ -1,0 +1,112 @@
+[
+ {
+  "unidade": "8:3",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ረስዐ tem no Leslau esquecer, negligenciar, errar, agir impiamente; não há variante, e o apoio e a citação siríaca confirmam o texto, mas o sentido (agir impiamente ou esquecer, este em 6:19) continua aberto.",
+  "evidencia": "ወረስዐ ፡ እምውስቴታ; CSCO510 p.50/PDF67 linha 13 e aparato (sem lema para ረስዐ); Leslau rasʿa p.473/PDF525 col. b; CSCO511 p.50/PDF87",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "8:6",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "A emenda não entrou no texto.",
+  "novo": "A emenda não entrou no texto. O aparato, CSCO510 p.51/PDF68, mostra a mesma dificuldade nos manuscritos: ሠላሳ ፡ ወ፩, trigésimo primeiro, em 58; ፩ depois de በዓመት em 35c; በዓመት omitido em 44.",
+  "motivo": "A marca fica (a base diz trigésimo); a nota passa a registrar que um manuscrito tem trigésimo primeiro.",
+  "evidencia": "በዓመት ፡ ወበሠላሳ ፡ ኢዮቤልዉ; CSCO510 p.51/PDF68 linha 9 e aparato; CSCO511 p.51/PDF88, nota a 8:6",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "8:15",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "E volta-se[?] dali",
+  "novo": "E inclina-se dali",
+  "motivo": "ትገምጽ é imperfeito de gamaṣa I, que o Leslau dá como incline, bend, be bent, bow down. Inclina-se segue o primeiro sentido do verbete; volta-se vinha do turns do apoio.",
+  "evidencia": "ወትገምጽ; Leslau gamaṣa I p.195/PDF247 col. b; CSCO510 p.53/PDF70 linha 5 e aparato (ትገምጽ]ትደምጽ 38); CSCO511 p.52/PDF89 (turns)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "8:15",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "para a ribanceira[?] deste rio",
+  "novo": "para a ribanceira deste rio",
+  "motivo": "ድንጋጉ é dəngāg com sufixo; o Leslau dá edge, border, boundary, rim, brink, bank of a river, seashore, margin. Ribanceira fica (margens já traduz ከናፍረ no mesmo versículo).",
+  "evidencia": "ድንጋጉ; Leslau dangaga p.137/PDF189 col. a; CSCO510 p.53/PDF70 linha 9 e aparato (ድንጋጉ]ድንጋግ 47; ዝ ፡ ድንጋግ 58)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "8:15",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "ትገምጽ: volta-se [?]; ድንጋግ: ribanceira [?]. Os dois verbetes não foram localizados no Leslau nesta sessão; o apoio dá turns e along the banks. Marcas mantidas até a consulta.",
+  "novo": "ትገምጽ: inclina-se; Leslau gamaṣa I p.195/PDF247, imagem aberta: incline, bend, be bent, bow down; o apoio dá turns. ድንጋጉ: a sua ribanceira, com o sufixo que antecipa ለዝ ፡ ፈለግ; Leslau dangaga p.137/PDF189, imagem aberta: dəngāg, edge, border, boundary, rim, brink, bank of a river; o apoio dá along the banks. Variantes ትደምጽ em 38 e ድንጋግ em 47 (CSCO510 p.53/PDF70, aparato).",
+  "motivo": "Nota ajustada ao fechamento das duas marcas.",
+  "evidencia": "Leslau p.195/PDF247 e p.137/PDF189; CSCO510 p.53/PDF70",
+  "confianca": "média"
+ },
+ {
+  "unidade": "8:20",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "O português não supre o verbo.",
+  "novo": "O português não supre o verbo. O aparato, CSCO510 p.54/PDF71, registra a omissão de ወእግዚአብሔር em 12 21 38 39 42t 48 58 e o acréscimo ምስሌሁ, com ele, em 63.",
+  "motivo": "A frase solta continua; a nota ganha o aparato, que mostra os copistas tropeçando no mesmo ponto.",
+  "evidencia": "ወእግዚአብሔር ፡ እስከ ፡ ለዓለም; CSCO510 p.54/PDF71 linhas 9-10 e aparato; CSCO511 p.53/PDF90",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "8:22",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "A negação ኢ está na base e falta em 35 39 42 47 48 58; o apoio prefere o sentido sem negação, apoiado na citação siríaca. A base fica, com a marca.",
+  "evidencia": "ዘኢይትሐጐል; CSCO510 p.55/PDF72 linha 9 e aparato (ኢ] om. 35 39 42 47 48 58); CSCO511 p.54-55/PDF91-92",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "8:30",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "é quente[?];",
+  "novo": "é quente;",
+  "motivo": "መርቄ é no Leslau oppressive heat, desert heat, torrid region; o sentido está confirmado (é a mesma palavra de 6:4, frio e calor). Como predicado ficou o adjetivo, como gelada para ደደክ no mesmo versículo.",
+  "evidencia": "መርቄ; Leslau raqaya II p.473/PDF525 col. b; CSCO510 p.56/PDF73 linha 14 e aparato (መርቄ] pr. ወ 47); CSCO510 p.35/PDF52 linha 11 (6:4, ደደክ ፡ ወመርቄ)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "8:30",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "pois é misturada[?] de frio",
+  "novo": "pois é mistura de frio",
+  "motivo": "ቱስሕት é nome no Leslau, tusəḥt, mixing, mingling, composition, temper. Mistura segue a classe da palavra; o apoio dá a mixture.",
+  "evidencia": "ቱስሕት; Leslau tosḥa p.581/PDF633 col. a; CSCO510 p.56/PDF73 linha 14 e aparato (ቱስሕት]ቱሱሕት 44; -ቱ 47 58); CSCO511 p.56/PDF93 (mixture)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "8:30",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "መርቄ: quente [?] e ቱስሕት: misturada [?], verbetes não localizados no Leslau nesta sessão; o apoio dá hot e mixture.",
+  "novo": "መርቄ: quente; Leslau raqaya II p.473/PDF525, imagem aberta: marqe, oppressive heat, desert heat, torrid region. É nome, o mesmo de 6:4 (frio e calor); aqui, como predicado, ficou o adjetivo, como gelada para ደደክ. ቱስሕት: mistura; Leslau tosḥa p.581/PDF633, imagem aberta: tusəḥt, mixing, mingling, composition, temper; variante ቱሱሕት em 44 (CSCO510 p.56/PDF73, aparato). O apoio dá hot e mixture.",
+  "motivo": "Nota ajustada ao fechamento das duas marcas.",
+  "evidencia": "Leslau p.473/PDF525 e p.581/PDF633; CSCO510 p.56/PDF73",
+  "confianca": "média"
+ }
+]

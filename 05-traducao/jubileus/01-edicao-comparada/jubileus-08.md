@@ -27,7 +27,7 @@ E o filho cresceu, e seu pai lhe ensinou a escrita. E ele foi buscar para si um 
 
 ወረከበ ፡ መጽሐፈ ፡ ዘቈረፁ ፡ ቀደምት ፡ ውስተ ፡ ኰኵሕ ፡ ወአንበበ ፡ ዘውስቴታ ፡ ወአዕለዋ ፡ ወረስዐ ፡ እምውስቴታ ፡ ከመ ፡ ሀሎ ፡ ውስቴታ ፡ ትምህርት ፡ ዘትጉሃን ፡ በዘ ፡ ይሬእዩ ፡ ሰገለ ፡ ፀሓይ ፡ ወወርኅ ፡ ወከዋክብት ፡ ወውስተ ፡ ኵሉ ፡ ተአምረ ፡ ሰማይ ።
 
-E achou um escrito que os antigos tinham gravado na rocha, e leu o que [havia] nele, e o copiou, e agiu impiamente[?] por causa dele, pois nele havia o ensino dos Teguhan (Vigilantes), com que observavam os presságios do sol, da lua e das estrelas, e todos os sinais do céu.
+E achou um escrito que os antigos tinham gravado na rocha, e leu o que [havia] nele, e o copiou, e agiu impiamente[?] por causa dele, pois nele havia o ensino dos Teguhan (Vigilantes), com que observavam os presságios do sol e da lua e das estrelas, e em todos os sinais do céu.
 
 [Nota J08-N03](#j08-n03)
 
@@ -43,7 +43,7 @@ E escreveu, e não falou a respeito dele, pois temia contar a Noh a respeito del
 
 ወአመ ፡ ሠላሳ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ካልእ ፡ በቀዳሚ ፡ ዓመቱ ፡ ነሥአ ፡ ሎቱ ፡ ብእሲተ ፡ ወስማ ፡ ሜልካ ፡ ወለተ ፡ አበዳይ ፡ ወልደ ፡ ያፌት ። ወበዓመት ፡ ራብዑ ፡ ሎቱ ፡ ወለደ ፡ ወልደ ፡ ወጸውዐ ፡ ስሞ ፡ ሳላ ፡ እስመ ፡ ይቤ ፡ ተፈንዎ ፡ ተፈነውኩ ።
 
-E no trigésimo jubileu, na segunda semana, no seu primeiro ano, tomou para si uma mulher, e o nome dela [era] Melka, filha de Abaday, filho de Yafet. E no seu quarto ano gerou um filho, e chamou o nome dele Sala, pois disse: Enviado, fui enviado.
+E no trigésimo jubileu, na segunda semana, no seu primeiro ano, tomou para si uma mulher, e o nome dela [era] Melka, filha de Abaday, filho de Yafet. E no seu quarto ano gerou para si um filho, e chamou o nome dele Sala, pois disse: Enviado, fui enviado.
 
 [Nota J08-N05](#j08-n05)
 
@@ -75,7 +75,7 @@ e no sexto ano, ela lhe deu à luz um filho, e ele chamou o nome dele Falek; poi
 
 ወተካፈሉ ፡ በእኩይ ፡ በበይናቲሆሙ ፡ ወነገርዎ ፡ ለኖኅ ፡
 
-E dividiram-na de modo mau entre si e contaram a Noh.
+E dividiram[-na] de modo mau entre si e contaram a Noh.
 
 [Nota J08-N09](#j08-n09)
 
@@ -83,7 +83,7 @@ E dividiram-na de modo mau entre si e contaram a Noh.
 
 ወኮነ ፡ በቀዳሚሁ ፡ ለሠላሳ ፡ ወሠለስቱ ፡ ኢዮቤልዉ ፡ ወከፈልዋ ፡ ለምድር ፡ ሠለስተ ፡ መክፈልተ ፡ ለሴም ፡ ወለካም ፡ ወለያፌት ፡ በበ ፡ ርስቱ ። በቀዳሚ ፡ ዓመት ፡ ዘአሐዱ ፡ ሱባዔ ፡ እንዘ ፡ ይነብር ፡ አሐዱ ፡ እምኔነ ፡ እለ ፡ ተፈኖነ ፡ ኀቤሆሙ ፡
 
-E aconteceu no início do trigésimo terceiro jubileu: dividiram a terra em três partes, para Sem, para Kam e para Yafet, cada um em sua herança, no primeiro ano da primeira semana, enquanto um de nós, os que fomos enviados a eles, estava [com eles].
+E aconteceu no início do trigésimo terceiro jubileu, e dividiram a terra em três partes, para Sem e para Kam e para Yafet, cada um em sua herança, no primeiro ano da primeira semana, enquanto um de nós, os que fomos enviados a eles, estava [com eles].
 
 [Nota J08-N10](#j08-n10)
 
@@ -91,7 +91,7 @@ E aconteceu no início do trigésimo terceiro jubileu: dividiram a terra em trê
 
 ወጸውዐ ፡ ደቂቆ ፡ ወቀርቡ ፡ ኀቤሁ ፡ እሙንቱ ፡ ወውሉዶሙ ፡ ወከፈለ ፡ ምድረ ፡ በዑፃዌ ፡ ዘይእኅዙ ፡ ሠለስቲሆሙ ፡ ውሉዱ ። ወሰፍሑ ፡ እደዊሆሙ ፡ ወነሥኡ ፡ መጽሐፈ ፡ እምሕፅነ ፡ ኖኅ ፡ አቡሆሙ ።
 
-E ele chamou seus filhos, e eles se aproximaram dele, eles e os filhos deles. E dividiu a terra pela sorte que os seus três filhos tomariam. E estenderam as suas mãos e tomaram o escrito do seio de Noh, seu pai.
+E ele chamou seus filhos, e eles se aproximaram dele, eles e os filhos deles. E dividiu a terra pela sorte que os seus três filhos possuiriam. E estenderam as suas mãos e tomaram o escrito do seio de Noh, seu pai.
 
 [Nota J08-N11](#j08-n11)
 
@@ -99,7 +99,7 @@ E ele chamou seus filhos, e eles se aproximaram dele, eles e os filhos deles. E 
 
 ወወፅአ ፡ በመጽሐፍ ፡ ዕፃሁ ፡ ለሴም ፡ ማእከለ ፡ ምድር ፡ ዘይእኅዝ ፡ ለርስቱ ፡ ወለውሉዱ ፡ ለትውልድ ፡ ዘለዓለም ። እማእከለ ፡ ደብረ ፡ ራፋ ፡ እሙፃአ ፡ ማይ ፡ እምፈለገ ፡ ጢና ፡ ወየሐውር ፡ መክፈልቱ ፡ መንገለ ፡ ዐረብ ፡ እንተ ፡ ማእከሉ ፡ ለዝ ፡ ፈለግ ። ወየሐውሩ ፡ እስከ ፡ ሶበ ፡ ይቀርቡ ፡ ኀበ ፡ ማየ ፡ ቀላያት ፡ እምኀበ ፡ ይወፅእ ፡ ዝንቱ ፡ ፈለግ ፡ እምኔሃ ። ይወፅእ ፡ ዝንቱ ፡ ፈለግ ፡ ወይክዑ ፡ ማያቲሁ ፡ ውስተ ፡ ባሕረ ፡ ሜአት ፡ ወየሐውር ፡ ዝንቱ ፡ ፈለግ ፡ እስከ ፡ ባሕር ፡ ዐቢይ ። ወኵሉ ፡ ዘመንገለ ፡ ደቡብ ፡ ለያፌት ። ወኵሉ ፡ ዘመንገለ ፡ ገጸ ፡ ሰሜን ፡ ለሴም ።
 
-E saiu no escrito a sorte de Sem: o meio da terra, que ele tomará como sua herança e de seus filhos, para as gerações da eternidade. Do meio do monte Rafa, da saída da água, do rio Tina; e a sua parte vai para o ocidente pelo meio deste rio, e vão até chegarem às águas dos abismos, de onde este rio sai; este rio sai e derrama as suas águas no mar Meat, e este rio vai até o grande mar. E tudo o que [está] para o norte [é] de Yafet, e tudo o que [está] para a face do sul [é] de Sem.
+E saiu no escrito a sorte de Sem: o meio da terra, que ele possuirá como sua herança e para seus filhos, para as gerações da eternidade. Do meio do monte Rafa, da saída da água, do rio Tina; e a sua parte vai para o ocidente pelo meio deste rio, e vão até chegarem às águas dos abismos, de onde este rio sai; este rio sai e derrama as suas águas no mar Meat, e este rio vai até o grande mar. E tudo o que [está] para o norte [é] de Yafet, e tudo o que [está] para a face do sul [é] de Sem.
 
 [Nota J08-N12](#j08-n12)
 
@@ -123,7 +123,7 @@ E a parte dele vai para o grande mar, e vai reto até chegar ao ocidente da lín
 
 ወትገምጽ ፡ እምህየ ፡ መንገለ ፡ ሰሜን ፡ መንገለ ፡ አፉሃ ፡ ለባሕር ፡ ዐቢይ ፡ ውስተ ፡ ከናፍረ ፡ ማያት ። ወተሐውር ፡ መንገለ ፡ ዐረበ ፡ ዐፍራ ፡ ወተሐውር ፡ እስከ ፡ ትቀርብ ፡ ኀበ ፡ ማየ ፡ ግዮን ፡ ፈለግ ። ወመንገለ ፡ ሰሜኑ ፡ ለማየ ፡ ግዮን ፡ መንገለ ፡ ድንጋጉ ፡ ለዝ ፡ ፈለግ ።
 
-E volta-se[?] dali para o sul, para a boca do grande mar, nas margens das águas; e vai para o ocidente de Afra, e vai até chegar à água do rio Geyon; e para o sul da água do Geyon, para a ribanceira[?] deste rio.
+E inclina-se dali para o sul, para a boca do grande mar, nas margens das águas; e vai para o ocidente de Afra, e vai até chegar à água do rio Geyon; e para o sul da água do Geyon, para a ribanceira deste rio.
 
 [Nota J08-N15](#j08-n15)
 
@@ -171,7 +171,7 @@ E bendisse o Amlak dos deuses, que pusera na sua boca a palavra de Egziabher, e 
 
 ወአእመረ ፡ ከመ ፡ መክፈልተ ፡ በረከት ፡ ወቡሩክ ፡ በጽሐ ፡ ለሴም ፡ ወለውሉዱ ፡ ለትውልድ ፡ ዘለዓለም ፡ ኵላ ፡ ምድረ ፡ ኤዶም ፡ ወኵላ ፡ ምድረ ፡ ባሕረ ፡ ኤርትራ ፡ ወኵላ ፡ ምድረ ፡ ጽባሕ ፡ ወእንደኬ ፡ ወበኤርትራ ፡ ወአድባሪሁ ፡ ወኵላ ፡ ምድረ ፡ ባሳ ፡ ወኵላ ፡ ምድረ ፡ ሊባኖስ ፡ ወደሰያተ ፡ ክብቱር ። ወኵሎ ፡ ደብረ ፡ ሳኒር ፡ ወአማና ፡ ወደብረ ፡ አሱር ፡ ዘደቡብ ፡ ወኵላ ፡ ምድረ ፡ ኤላም ፡ አሱር ፡ ወባቤል ፡ ወሱሳን ፡ ወማዕዳይ ፡ ወኵላ ፡ አድባረ ፡ አራራት ፡ ወኵሎ ፡ ማዕዶተ ፡ ባሕር ፡ ዘማዕዶተ ፡ ደብረ ፡ አሱር ፡ ዘመንገለ ፡ ደቡብ ፡ ምድር ፡ ቡርክት ፡ ወስፍሕት ፡ ወኵሉ ፡ ውስቴታ ፡ ጥቀ ፡ ሠናይት ።
 
-E soube que uma parte de bênção e abençoada chegou a Sem e a seus filhos, para as gerações da eternidade: toda a terra de Edom, toda a terra do mar Ertra, toda a terra do oriente, Endake, e em Ertra e seus montes, toda a terra de Basa, toda a terra de Libanos e as ilhas de Kebtur, todo o monte Sanir e Amana, o monte Asur do norte, toda a terra de Elam, Asur, Babel, Susan e Maday, todos os montes de Ararat, e todo o além-mar que [está] além do monte Asur, para o norte; terra abençoada e larga, e tudo nela muito bom.
+E soube que uma parte de bênção e abençoada chegou a Sem e a seus filhos, para as gerações da eternidade: toda a terra de Edom, e toda a terra do mar Ertra, e toda a terra do oriente, e Endake, e em Ertra e seus montes, e toda a terra de Basa, e toda a terra de Libanos e as ilhas de Kebtur, e todo o monte Sanir e Amana, e o monte Asur do norte, e toda a terra de Elam, Asur e Babel e Susan e Maday, e todos os montes de Ararat, e todo o além-mar que [está] além do monte Asur, para o norte; terra abençoada e larga, e tudo nela muito bom.
 
 [Nota J08-N21](#j08-n21)
 
@@ -195,7 +195,7 @@ E vem para o norte, à borda de Gadir, e vem à margem da água do mar, às águ
 
 ወዛቲ ፡ ምድር ፡ እንተ ፡ ወፅአት ፡ ለካም ፡ በመክፈልት ፡ ዘይእኅዝ ፡ ለዓለም ፡ ሎቱ ፡ ወለውሉዱ ፡ ለትዝምዶሙ ፡ እስከ ፡ ለዓለም ፡
 
-E esta [é] a terra que saiu para Kam como parte, que ele possuirá para sempre, ele e seus filhos, para as suas linhagens, até a eternidade.
+E esta [é] a terra que saiu para Kam como parte, que ele possuirá para sempre, para si e para seus filhos, para as suas linhagens, até a eternidade.
 
 [Nota J08-N24](#j08-n24)
 
@@ -235,7 +235,7 @@ E vai para o lado da borda do rio Tina, para o oriente do norte, até chegar à 
 
 ዛቲ ፡ ምድር ፡ እንተ ፡ ወፅአት ፡ ለያፌት ፡ ወለውሉዱ ፡ በመክፈልተ ፡ ርስቱ ፡ ዘይእኅዝ ፡ ሎቱ ፡ ወለውሉዱ ፡ ለትዝምዶሙ ፡ እስከ ፡ ለዓለም ። ደሰያት ፡ ዐበይት ፡ ኃምስቱ ፡ ወምድር ፡ ዐባይ ፡ በደቡብ ፡
 
-Esta [é] a terra que saiu para Yafet e seus filhos como parte da sua herança, que ele possuirá, ele e seus filhos, para as suas linhagens, até a eternidade: cinco grandes ilhas e uma grande terra no norte.
+Esta [é] a terra que saiu para Yafet e para seus filhos como parte da sua herança, que ele possuirá, para si e para seus filhos, para as suas linhagens, até a eternidade: cinco grandes ilhas e uma grande terra no norte.
 
 [Nota J08-N29](#j08-n29)
 
@@ -243,7 +243,7 @@ Esta [é] a terra que saiu para Yafet e seus filhos como parte da sua herança, 
 
 ወባሕቱ ፡ ቍሩር ፡ ይእቲ ፡ ወምድረ ፡ ካም ፡ መርቄ ፡ ይእቲ ፡ ወምድረ ፡ ሴምሰ ፡ ኢመርቄ ፡ ወኢደደክ ፡ እስመ ፡ ቱስሕት ፡ ይእቲ ፡ በቍር ፡ ወበሞቅ ።
 
-Mas ela é fria; e a terra de Kam é quente[?]; e a terra de Sem não é quente nem gelada, pois é misturada[?] de frio e de calor.
+Mas ela é fria; e a terra de Kam é quente; e a terra de Sem, porém, não é quente nem gelada, pois é mistura de frio e de calor.
 
 [Nota J08-N30](#j08-n30)
 
@@ -283,7 +283,7 @@ CSCO510 p.50-57/PDF67-74, 8:5. ተፈንዎ ፡ ተፈነውኩ: infinitivo com 
 
 ### J08-N06: No ano e no trigésimo jubileu
 
-CSCO510 p.50-57/PDF67-74, 8:6. በዓመት ፡ ወበሠላሳ ፡ ኢዮቤልዉ: no ano e no trigésimo jubileu [?], literal. CSCO511 p.51/PDF88 emenda para trigésimo primeiro, pela cronologia, e explica a palavra ano como erro do grego. A emenda não entrou no texto.
+CSCO510 p.50-57/PDF67-74, 8:6. በዓመት ፡ ወበሠላሳ ፡ ኢዮቤልዉ: no ano e no trigésimo jubileu [?], literal. CSCO511 p.51/PDF88 emenda para trigésimo primeiro, pela cronologia, e explica a palavra ano como erro do grego. A emenda não entrou no texto. O aparato, CSCO510 p.51/PDF68, mostra a mesma dificuldade nos manuscritos: ሠላሳ ፡ ወ፩, trigésimo primeiro, em 58; ፩ depois de በዓመት em 35c; በዓመት omitido em 44.
 
 <a id="j08-n07"></a>
 
@@ -337,7 +337,7 @@ CSCO510 p.50-57/PDF67-74, 8:14. ልሳነ ፡ ባሕረ ፡ ግብጽ: a língua
 
 ### J08-N15: Volta-se e ribanceira
 
-CSCO510 p.50-57/PDF67-74, 8:15. ትገምጽ: volta-se [?]; ድንጋግ: ribanceira [?]. Os dois verbetes não foram localizados no Leslau nesta sessão; o apoio dá turns e along the banks. Marcas mantidas até a consulta. ሰሜን: sul, pela regra de 8:12. ዐረበ: transcrição corrigida, ver abaixo. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Nomes escritos pela regra única do glossário, primeira ordem a e sexta ordem pronunciada e, revista na finalização de 08/12/2026. Transcrição corrigida contra o impresso: recebido ዐረብ, impresso ዐረበ; CSCO510 p.53/PDF70, linha 8, ampliação; lema do aparato ዐረበ (ዐረብ 9 17 21 38 39 47 48 58); Leslau ʿarab p.69/PDF121. Última letra በ sem traço: forma de construto. A forma recebida é a de vários manuscritos, não a do texto impresso.
+CSCO510 p.50-57/PDF67-74, 8:15. ትገምጽ: inclina-se; Leslau gamaṣa I p.195/PDF247, imagem aberta: incline, bend, be bent, bow down; o apoio dá turns. ድንጋጉ: a sua ribanceira, com o sufixo que antecipa ለዝ ፡ ፈለግ; Leslau dangaga p.137/PDF189, imagem aberta: dəngāg, edge, border, boundary, rim, brink, bank of a river; o apoio dá along the banks. Variantes ትደምጽ em 38 e ድንጋግ em 47 (CSCO510 p.53/PDF70, aparato). ሰሜን: sul, pela regra de 8:12. ዐረበ: transcrição corrigida, ver abaixo. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Nomes escritos pela regra única do glossário, primeira ordem a e sexta ordem pronunciada e, revista na finalização de 08/12/2026. Transcrição corrigida contra o impresso: recebido ዐረብ, impresso ዐረበ; CSCO510 p.53/PDF70, linha 8, ampliação; lema do aparato ዐረበ (ዐረብ 9 17 21 38 39 47 48 58); Leslau ʿarab p.69/PDF121. Última letra በ sem traço: forma de construto. A forma recebida é a de vários manuscritos, não a do texto impresso.
 
 <a id="j08-n16"></a>
 
@@ -367,7 +367,7 @@ CSCO510 p.50-57/PDF67-74, 8:19. Sina e Tseyon conforme o glossário. ማእከ�
 
 ### J08-N20: E Egziabher para sempre
 
-CSCO510 p.50-57/PDF67-74, 8:20. ወእግዚአብሔር ፡ ለዓለም: e Egziabher [?] para sempre, frase solta no fim do versículo. CSCO511 p.53/PDF90 supre (he blessed); Dillmann deixou em branco. O português não supre o verbo.
+CSCO510 p.50-57/PDF67-74, 8:20. ወእግዚአብሔር ፡ ለዓለም: e Egziabher [?] para sempre, frase solta no fim do versículo. CSCO511 p.53/PDF90 supre (he blessed); Dillmann deixou em branco. O português não supre o verbo. O aparato, CSCO510 p.54/PDF71, registra a omissão de ወእግዚአብሔር em 12 21 38 39 42t 48 58 e o acréscimo ምስሌሁ, com ele, em 63.
 
 <a id="j08-n21"></a>
 
@@ -427,7 +427,7 @@ CSCO510 p.50-57/PDF67-74, 8:29. Comparado com o apoio CSCO511 p.50-56/PDF87-93: 
 
 ### J08-N30: Frio, quente, misturada
 
-CSCO510 p.50-57/PDF67-74, 8:30. ቍሩር: fria. ደደክ: gelada; Leslau dadak p.123/PDF175, imagem aberta: frost, cold; palavra diferente de ቍሩር, por isso outra forma portuguesa. መርቄ: quente [?] e ቱስሕት: misturada [?], verbetes não localizados no Leslau nesta sessão; o apoio dá hot e mixture. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.50-57/PDF67-74, 8:30. ቍሩር: fria. ሴምሰ: a partícula -ሰ, porém, como em 3:3, 3:16 e 3:35. ደደክ: gelada; Leslau dadak p.123/PDF175, imagem aberta: frost, cold; palavra diferente de ቍሩር, por isso outra forma portuguesa. መርቄ: quente; Leslau raqaya II p.473/PDF525, imagem aberta: marqe, oppressive heat, desert heat, torrid region. É nome, o mesmo de 6:4 (frio e calor); aqui, como predicado, ficou o adjetivo, como gelada para ደደክ. ቱስሕት: mistura; Leslau tosḥa p.581/PDF633, imagem aberta: tusəḥt, mixing, mingling, composition, temper; variante ቱሱሕት em 44 (CSCO510 p.56/PDF73, aparato). O apoio dá hot e mixture. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 ## Termos novos enviados ao glossário
 

@@ -1,0 +1,134 @@
+[
+ {
+  "unidade": "12:6",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "portugues",
+  "antigo": "que me ordenou servir",
+  "novo": "que me ordenaram servir",
+  "motivo": "አዘዙኒ tem a desinência -u de terceira pessoa do plural, concordando com እለ e com o -ሆሙ de ቅድሜሆሙ; o português tinha o singular.",
+  "evidencia": "ወይቤሎ ፡ አነሂ ፡ አአምር ... እለ ፡ አዘዙኒ ፡ እትለአክ ፡ ቅድሜሆሙ; CSCO510 p.73/PDF90, linhas 3-4; o aparato só traz variante igualmente plural (ረሰዩኒ).",
+  "confianca": "média"
+ },
+ {
+  "unidade": "12:19",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "E orou naquela noite",
+  "novo": "E orou nesta noite",
+  "motivo": "በዛቲ ፡ ሌሊት é com o demonstrativo próximo ዛቲ (nesta); o aparato só traz ይእቲ (aquela) no manuscrito 38. O livro traduz ዛቲ ፡ ሌሊት por nesta noite em 14:20, 27:19 e 49:2.",
+  "evidencia": "ወጸለየ ፡ በዛቲ ፡ ሌሊት; CSCO510 p.75/PDF92, linha 2; aparato p.75/PDF92: በዛቲ (ይእቲ 38). CSCO511 p.72/PDF109 dá that night (leitura do inglês, não do ge’ez).",
+  "confianca": "média"
+ },
+ {
+  "unidade": "12:21",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "portugues",
+  "antigo": "e que eu não ande no erro",
+  "novo": "e que [ele] não ande no erro",
+  "motivo": "ወኢይሖር é terceira pessoa do singular, como ይግበር na oração anterior (que o português já traz com [ele]); o sujeito é ገብርከ, o servo, isto é, Abram falando de si. O português passava para a primeira pessoa só na segunda oração.",
+  "evidencia": "ይግበር ፡ ወኢይሖር ፡ በስሕተተ ፡ ልብየ; CSCO510 p.75/PDF92, linhas 12-13; aparato p.75/PDF92 (12:21): ይግበር] ይግር 12; ይግብር 38. ይሖር] ሖር 20, sem forma de primeira pessoa. CSCO511 p.72/PDF109: May I not proceed (leitura do inglês).",
+  "confianca": "média"
+ },
+ {
+  "unidade": "12:21",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "o ። está depois de ወጸልዮ, na linha seguinte.",
+  "novo": "o ። está depois de ወጸልዮ, na linha seguinte. ወኢይሖር: terceira pessoa, como ይግበር; o sujeito é o servo, isto é, Abram falando de si. CSCO511 p.72/PDF109 traduz May I not proceed, em primeira pessoa; o impresso não traz essa forma (aparato de 12:21, CSCO510 p.75/PDF92).",
+  "motivo": "Nota de 12:21 passa a registrar a pessoa de ወኢይሖር, ligada à troca no português.",
+  "evidencia": "CSCO510 p.75/PDF92, linhas 12-13 e aparato; CSCO511 p.72/PDF109, imagem aberta.",
+  "confianca": "média"
+ },
+ {
+  "unidade": "12:22",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "orar, eis que a palavra",
+  "novo": "orar, e eis que a palavra",
+  "motivo": "ወናሁ: o ወ de abertura da oração (depois do ። do ge’ez) caiu; F51.",
+  "evidencia": "ወጸልዮ ። ወናሁ ፡ ቃለ; CSCO510 p.75/PDF92, linha 14.",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "12:22",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "da tua terra, da tua linhagem e da casa de teu pai",
+  "novo": "da tua terra, e da tua linhagem, e da casa de teu pai",
+  "motivo": "ወእምነ ፡ ትዝምድከ ፡ ወእምነ ፡ ቤተ: dois ወ com preposição repetida; só o último tinha o e (F51; mesmo padrão de 1:9 e 5:2).",
+  "evidencia": "እምድርከ ፡ ወእምነ ፡ ትዝምድከ ፡ ወእምነ ፡ ቤተ ፡ አቡከ; CSCO510 p.76/PDF93, linhas 1-2.",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "12:24",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "para ti, para teu filho, para o filho de teu filho e para toda a tua descendência",
+  "novo": "para ti, e para teu filho, e para o filho de teu filho, e para toda a tua descendência",
+  "motivo": "ለከ ፡ ወለወልድከ ፡ ወለወልደ ፡ ወልድከ ፡ ወለኵሉ: ለ repetido com ወ três vezes; o português tinha só um e (L083, F51; como 1:9 e 2:2).",
+  "evidencia": "ወእከውነከ ፡ ለከ ፡ ወለወልድከ ፡ ወለወልደ ፡ ወልድከ ፡ ወለኵሉ ፡ ዘርእከ; CSCO510 p.76/PDF93, linhas 6-7. A variante de plural (ወለወልድከ ... ወልደ) é do aparato, CSCO511 p.73/PDF110 prefere o singular; o texto fica como está.",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "12:26",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "a boca dele, os ouvidos dele e os lábios dele",
+  "novo": "a boca dele e os ouvidos dele e os lábios dele",
+  "motivo": "ወፈታሕኩ ፡ አፉሁ ፡ ወእዘኒሁ ፡ ወከናፍሪሁ: o ወ de ወእዘኒሁ caiu; em 12:25 o mesmo par já tem o e.",
+  "evidencia": "CSCO510 p.76/PDF93, linhas 12-13; aparato p.76/PDF93 (12:26): ወእዘኒሁ] om. 38, variante isolada.",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "12:29",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "clemência, misericórdia e favor",
+  "novo": "clemência e misericórdia e favor",
+  "motivo": "ሣህለ ፡ ወምሕረተ ፡ ወሞገሰ: o ወ de ወምሕረተ caiu (F51).",
+  "evidencia": "ወየሀብ ፡ ላዕሌከ ፡ ሣህለ ፡ ወምሕረተ ፡ ወሞገሰ; CSCO510 p.77/PDF94, linha 7; aparato p.77/PDF94 (12:29): ወምሕረተ ... om. só em 21.",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "12:31",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Achado sem troca: ኅድግ ፡ ኀቤየ (imperativo de ኀደገ, objeto Nakor): deixa junto a mim, sentido de deixar (largar, permitir ficar), não abandonar. Entra nos pontos não decididos do ኀደገ; nenhuma troca.",
+  "evidencia": "CSCO510 p.77/PDF94, linha 12; GLOSSARIO, revisão da coerência dos termos (ኀደገ).",
+  "confianca": "média"
+ },
+ {
+  "unidade": "12:29",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Achado sem troca: ኢይኰንንከ (ኰነነ) é o único ኰነነ do capítulo; exerça poder sobre ti. O GLOSSARIO (pontos não decididos do lote 1-5) cita 12:20 para ኰነነ dominar, mas em 12:20 a palavra é ይሴለጡ, outra raiz; a citação parece ser a 12:29.",
+  "evidencia": "CSCO510 p.77/PDF94, linha 8; p.75/PDF92, linha 6 (ይሴለጡ).",
+  "confianca": "média"
+ },
+ {
+  "unidade": "12:8",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Achado sem troca: ወነገረ ፡ ዘንተ ፡ ነገረ (figura etimológica, verbo e objeto da mesma raiz): E disse esta palavra. Cai no ponto não decidido ነገር/ነገረ; nenhuma troca.",
+  "evidencia": "CSCO510 p.73/PDF90, linha 7.",
+  "confianca": "baixa"
+ }
+]

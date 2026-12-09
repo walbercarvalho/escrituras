@@ -19,7 +19,7 @@ E no quinto ano da quarta semana deste jubileu, no terceiro mês, na metade do m
 
 ወአዕረገ ፡ መሥዋዕተ ፡ ሐዲሰ ፡ ዲበ ፡ ምሥዋዕ ፡ ቀዳሜ ፡ እክል ፡ ለእግዚአብሔር ። ላህመ ፡ ወበሐኰ ፡ ወበግዐ ፡ ዲበ ፡ ምሥዋዕ ፡ ጽንሓሐ ፡ ለእግዚአብሔር ፡ ወመሥዋዕቶሙ ፡ ወሞጻሕቶሙ ፡ አዕረገ ፡ ኵሎ ፡ ዲበ ፡ ምሥዋዕ ፡ ምስለ ፡ ስኂን ።
 
-E ofereceu um sacrifício novo sobre o altar, primícias do grão para Egziabher: um boi, um carneiro e uma ovelha, sobre o altar, oferta queimada para Egziabher; e os sacrifícios deles e as libações deles, ofereceu tudo sobre o altar com incenso aromático.
+E ofereceu um sacrifício novo sobre o altar, primícias do grão para Egziabher: um boi, e um carneiro, e uma ovelha, sobre o altar, oferta queimada para Egziabher; e os sacrifícios deles e as libações deles, ofereceu tudo sobre o altar com incenso aromático.
 
 [Nota J15-N02](#j15-n02)
 
@@ -27,7 +27,7 @@ E ofereceu um sacrifício novo sobre o altar, primícias do grão para Egziabher
 
 ወአስተርአዮ ፡ እግዚአብሔር ፡ ወይቤሎ ፡ እግዚአብሔር ፡ ለአብራም ፡ አነ ፡ አምላከ ፡ ሰዳይ ፡ ወአሥምር ፡ በቅድሜየ ፡ ወኩን ፡ ፍጹመ ፡
 
-E Egziabher apareceu-lhe, e Egziabher disse a Abram: Eu [sou] o Amlak Saday. Sê agradável diante de mim e sê íntegro;
+E Egziabher apareceu-lhe, e Egziabher disse a Abram: Eu [sou] o Amlak Saday. E sê agradável diante de mim e sê íntegro;
 
 [Nota J15-N03](#j15-n03)
 
@@ -163,7 +163,7 @@ E Egziabher disse: Sim. E Sara também te dará à luz um filho, e chamarás[?] 
 
 ወበእንተ ፡ ይስማዔልሂ ፡ ሰማዕኩከ ፡ ወናሁ ፡ እባርኮ ፡ ወአልህቆ ፡ ወአበዝኆ ፡ ጥቀ ። ወዓሠርተ ፡ ወክልኤተ ፡ መላእክተ ፡ ይወልድ ፡ ወእሰይሞ ፡ ውስተ ፡ ሕዝብ ፡ ዐቢይ ።
 
-E quanto a Yesmael também, eu te ouvi; e eis que o abençoarei, o farei crescer e o multiplicarei muito. E doze chefes gerará, e o porei por grande povo.
+E quanto a Yesmael também, eu te ouvi; e eis que o abençoarei, e o farei crescer, e o multiplicarei muito. E doze chefes gerará, e o porei por grande povo.
 
 [Nota J15-N20](#j15-n20)
 
@@ -179,7 +179,7 @@ E a minha aliança estabelecerei com Yeshaq, que Sara te dará à luz nestes dia
 
 ወፈጺሞ ፡ እንዘ ፡ ይትናገር ፡ ምስሌሁ ፡ ወዐርገ ፡ እግዚአብሔር ፡ እመልዕልተ ፡ አብርሃም ።
 
-E, tendo acabado de falar com ele, Egziabher subiu de sobre Abreham.
+E, tendo acabado de falar com ele, e Egziabher subiu de sobre Abreham.
 
 [Nota J15-N22](#j15-n22)
 
@@ -187,7 +187,7 @@ E, tendo acabado de falar com ele, Egziabher subiu de sobre Abreham.
 
 ወገብረ ፡ አብርሃም ፡ በከመ ፡ ይቤሎ ፡ እግዚአብሔር ፡ ወነሥአ ፡ ይስማዔልሃ ፡ ወልዶ ፡ ወኵሎ ፡ ልደ ፡ ቤቱ ፡ ወዘሂ ፡ በወርቅ ፡ ተሣየጠ ፡ ኵሎ ፡ ሮሰ ፡ ዘውስተ ፡ ቤቱ ፡ ወከሰበ ፡ ሥጋ ፡ ምክሳቦሙ ።
 
-E Abreham fez como Egziabher lhe dissera; e tomou Yesmael, seu filho, e todos os nascidos da sua casa, e também o que comprara com ouro, todo macho que [havia] na sua casa, e circuncidou a carne do prepúcio[?] deles.
+E Abreham fez como Egziabher lhe dissera; e tomou Yesmael, seu filho, e todos os nascidos da sua casa, e também o que comprara com ouro, todo macho que [havia] na sua casa, e circuncidou a carne do prepúcio deles.
 
 [Nota J15-N23](#j15-n23)
 
@@ -211,7 +211,7 @@ E esta lei [é] para todas as gerações, eterna, e não há circuncisão de dia
 
 ወኵሉ ፡ ዘተወልደ ፡ ዘኢተከስበ ፡ ሥጋ ፡ ነፍስቱ ፡ እስከ ፡ ሰሙን ፡ ዕለት ፡ ኢኮነ ፡ እምውሉደ ፡ ሥርዓት ፡ ዘተካየደ ፡ እግዚአብሔር ፡ ለአብርሃም ፡ እስመ ፡ እምነ ፡ ውሉደ ፡ ሙስና ። ወአልቦ ፡ እንከ ፡ ትእምርተ ፡ ላዕሌሁ ፡ ከመ ፡ ይኩን ፡ ለእግዚአብሔር ፡ እስመ ፡ ለአማስኖ ፡ ወለተሐጕሎ ፡ እምነ ፡ ምድር ፡ ወለተሠርዎ ፡ እምነ ፡ ምድር ፡ እስመ ፡ ኪዳኖ ፡ ለእግዚአብሔር ፡ አምላክነ ፡ ነሠተ ፡
 
-E todo o que nasceu, cuja carne do seu sexo não foi circuncidada até o oitavo dia, não é dos filhos da ordenação que Egziabher pactuou com Abreham, pois [é] dos filhos da corrupção. E não há mais sinal sobre ele de que seja de Egziabher, pois [é] para ser destruído, para perecer da terra e para ser extirpado da terra, pois violou a aliança de Egziabher, nosso Amlak.
+E todo o que nasceu, cuja carne do seu sexo não foi circuncidada até o oitavo dia, não é dos filhos da ordenação que Egziabher pactuou com Abreham, pois [é] dos filhos da corrupção. E não há mais sinal sobre ele de que seja de Egziabher, pois [é] para ser destruído, e para perecer da terra, e para ser extirpado da terra, pois violou a aliança de Egziabher, nosso Amlak.
 
 [Nota J15-N26](#j15-n26)
 
@@ -243,7 +243,7 @@ Pois o mandamento foi ordenado para a aliança, para que o guardem para sempre, 
 
 እስመ ፡ ይስማዔልሃ ፡ ወውሉዶ ፡ ወአኃዊሁ ፡ ወዔሳውሃ ፡ ኢያቅረቦ ፡ ኀቤሁ ፡ እግዚአብሔር ፡ ወኢኀረየ ፡ ቦሙ ፡ እስመ ፡ እምውሉደ ፡ አብርሃም ፡ እሙንቱ ፡ እስመ ፡ አእመሮሙ ፡ ወእስራኤልሃ ፡ ኀረየ ፡ ይኩንዎ ፡ ሕዝበ ፡
 
-Pois Yesmael, os filhos dele, os irmãos dele e Esaw, Egziabher não os fez achegar a si, e não os escolheu, pois são dos filhos de Abreham; pois os conhecia. E escolheu Esrael para que lhe sejam povo.
+Pois Yesmael, e os filhos dele, e os irmãos dele, e Esaw, Egziabher não os fez achegar a si, e não os escolheu, pois são dos filhos de Abreham; pois os conhecia. E escolheu Esrael para que lhe sejam povo.
 
 [Nota J15-N30](#j15-n30)
 
@@ -259,7 +259,7 @@ E o santificou e o reuniu dentre todos os filhos dos humanos. Pois muitas [são]
 
 ወዲበ ፡ እስራኤልሰ ፡ ኢያስለጠ ፡ ወኢመነሂ ፡ መልአከ ፡ ወመንፈሰ ። እስመ ፡ ውእቱ ፡ ባሕቲቱ ፡ መኰንኖሙ ፡ ወውእቱ ፡ የዐቅቦሙ ፡ ወይትኀሠሦሙ ፡ እምእደ ፡ መላእክቲሁ ፡ ወእምነ ፡ መናፍስቲሁ ፡ ወእምእደ ፡ ኵሉ ፡ ወኵሉ ፡ ትእዛዛቲሁ ፡ ከመ ፡ ይዕቀቦሙ ፡ ወይባርኮሙ ፡ ወይኩንዎ ፡ ሎቱ ፡ ወውእቱ ፡ ይኩኖሙ ፡ ሎሙ ፡ እምይእዜ ፡ ወእስከ ፡ ለዓለም ።
 
-Mas sobre Esrael não deu poder a ninguém, nem anjo nem espírito; pois só ele [é] o governante deles, e ele os guarda e os requer da mão dos seus anjos, dos seus espíritos e da mão de todos, e todos os seus mandamentos[?], para que os guarde e os abençoe, e sejam dele, e ele seja deles, desde agora e para sempre.
+E sobre Esrael, porém, não deu poder a ninguém, nem anjo nem espírito; pois só ele [é] o governante deles, e ele os guarda e os requer da mão dos seus anjos, e dos seus espíritos, e da mão de todos, e todos os seus mandamentos[?], para que os guarde e os abençoe, e sejam dele, e ele seja deles, desde agora e para sempre.
 
 [Nota J15-N32](#j15-n32)
 
@@ -267,7 +267,7 @@ Mas sobre Esrael não deu poder a ninguém, nem anjo nem espírito; pois só ele
 
 ወይእዜኒ ፡ አነ ፡ እዜንወከ ፡ ከመ ፡ በዛቲ ፡ ሥርዓት ፡ ይሔስዉ ፡ ውሉደ ፡ እስራኤል ፡ ወኢይከስቡ ፡ ውሉዶሙ ፡ በከመ ፡ ኵሉ ፡ ዝሕግ ፡ እስመ ፡ እምሥጋ ፡ ክስበቶሙ ፡ ይከውኑ ፡ መትርፋነ ፡ ውስተ ፡ ክስበተ ፡ ውሉዶሙ ፡ ወኵሎሙ ፡ ውሉደ ፡ ቤልአር ፡ የኀድጉ ፡ ውሉዶሙ ፡ ዘእንበለ ፡ ክስበት ፡ በከመ ፡ ተወልዱ ።
 
-E agora eu te anuncio que os filhos de Esrael negarão esta ordenação e não circuncidarão os seus filhos conforme toda esta lei; pois da carne da sua circuncisão deixarão [sobra][?] na circuncisão dos seus filhos. E todos os filhos de Belar deixarão os seus filhos sem circuncisão, como nasceram.
+E agora eu te anuncio que os filhos de Esrael negarão esta ordenação e não circuncidarão os seus filhos conforme toda esta lei; pois da carne da sua circuncisão deixarão sobrar na circuncisão dos seus filhos. E todos os filhos de Belar deixarão os seus filhos sem circuncisão, como nasceram.
 
 [Nota J15-N33](#j15-n33)
 
@@ -275,7 +275,7 @@ E agora eu te anuncio que os filhos de Esrael negarão esta ordenação e não c
 
 ወትከውን ፡ መዓት ፡ ላዕለ ፡ ውሉደ ፡ እስራኤል ፡ ዐባይ ፡ እምኀበ ፡ እግዚአብሔር ፡ እስመ ፡ ኀደጉ ፡ ኪዳኖ ፡ ወእምቃሉ ፡ ተግኅሡ ፡ ወወሐኩ ፡ ወፀረፉ ፡ በከመ ፡ ኢገብሩ ፡ ሥርዓቶ ፡ ለዝ ፡ ትእምርት ። እስመ ፡ ገብሩ ፡ ነፍሳቲሆሙ ፡ ከመ ፡ አሕዛብ ፡ ለሰስሎ ፡ ወለተሠርዎ ፡ እምድር ፡ ወአልቦ ፡ እንከ ፡ ሎሙ ፡ ኅድገተ ፡ ወስርየተ ፡ ከመ ፡ ይስረይ ፡ ወይትኀደጉ ፡ እምኵሉ ፡ ኀጢአት ፡ ለስሕተተ ፡ ዛቲ ፡ ዘለዓለም ።
 
-E haverá grande ira sobre os filhos de Esrael da parte de Egziabher, porque abandonaram a sua aliança, e se afastaram da sua palavra, e provocaram e blasfemaram, porque não fizeram a ordenação deste sinal. Pois fizeram as suas almas como as nações, para serem removidos e extirpados da terra; e não há mais para eles remissão nem perdão, para que seja perdoado e sejam remitidos de todo pecado, pelo erro desta [ordenação] eterna[?].
+E haverá grande ira sobre os filhos de Esrael da parte de Egziabher, porque abandonaram a sua aliança, e se afastaram da sua palavra, e provocaram e blasfemaram, porque não fizeram a ordenação deste sinal. Pois fizeram as suas almas como as nações, para serem removidos e extirpados da terra; e não há mais para eles remissão nem perdão, para que perdoe e sejam remitidos de todo pecado, pelo erro desta [ordenação] eterna.
 
 [Nota J15-N34](#j15-n34)
 
@@ -297,7 +297,7 @@ CSCO510 p.87-93/PDF104-110, 15:2. Comparado com o apoio CSCO511 p.87-94/PDF124-1
 
 ### J15-N03: Sem escolha difícil
 
-CSCO510 p.87-93/PDF104-110, 15:3. Comparado com o apoio CSCO511 p.87-94/PDF124-131: sem diferença de sentido que pedisse ajuste.
+CSCO510 p.87-93/PDF104-110, 15:3. Comparado com o apoio CSCO511 p.87-94/PDF124-131: sem diferença de sentido que pedisse ajuste. Forma impressa da quarta palavra: እምላከ, com እ inicial (CSCO510 p.87/PDF104, linha 8, ampliação, comparada com o እ de እግዚአብሔር na mesma linha); o lema do aparato e a forma recebida têm አምላከ; fica a forma recebida, como no Amlak do glossário.
 
 <a id="j15-n04"></a>
 
@@ -417,7 +417,7 @@ CSCO510 p.87-93/PDF104-110, 15:22. Comparado com o apoio CSCO511 p.87-94/PDF124-
 
 ### J15-N23: Prepúcio
 
-CSCO510 p.87-93/PDF104-110, 15:23. ምክሳቦሙ, de ምክሳብ, distinto de ቍልፈት de 15:11 e 15:14: prepúcio[?]. CSCO511 p.91/PDF128 traduz foreskins, mas nota que o termo etíope significa, de fato, circuncisão. Fica [?].
+CSCO510 p.87-93/PDF104-110, 15:23. ምክሳቦሙ, de ምክሳብ, distinto de ቍልፈት de 15:11 e 15:14: prepúcio. Leslau kasaba I p.295/PDF347, col. b: maksab (K*), foreskin, ao lado de kəsbat, circumcision. CSCO511 p.91/PDF128 traduz foreskins, mas nota que o termo etíope significa, de fato, circuncisão. Aparato CSCO510 p.90/PDF107: ምክሳቦሙ]ወከሠቦሙ 9 38; ክስበቱ 12; ቍልፈቶሙ 35; ሞክሳቦሙ 42 48; ካዕበቶሙ 58; o 35 põe a palavra de 15:11 e 15:14. Pelo verbete e pela fórmula carne do prepúcio de 15:14, fica prepúcio; marca retirada na revisão de 09/12/2026.
 
 <a id="j15-n24"></a>
 
@@ -429,7 +429,7 @@ CSCO510 p.87-93/PDF104-110, 15:24. ተከስበ, singular, tem Abreham por sujei
 
 ### J15-N25: Circuncisão de dias
 
-CSCO510 p.87-93/PDF104-110, 15:25. ክስበተ ፡ መዋዕል: literal circuncisão de dias. CSCO511 p.91/PDF128 traduz igual; a versão latina omite a oração por haplografia, e alguns manuscritos trazem variante com sentido de fechamento. Fica [?]. ተዐድዎ: ultrapassar (Leslau p.56/PDF108).
+CSCO510 p.87-93/PDF104-110, 15:25. ክስበተ ፡ መዋዕል: literal circuncisão de dias. CSCO511 p.91/PDF128 traduz igual, there is no circumcising of days; a versão latina omite a oração por haplografia. Aparato CSCO510 p.90/PDF107: ክስበተ]ክትረተ 9 12 17 21 35c 42c 44 63; ካዕበት ፡ ዘ 58. O apoio registra que Charles entende ክትረት como fechamento e que Berger adota essa variante, que desfaz o jogo de palavras com circuncidar. O sentido de circuncisão de dias não está fixado. Fica [?]. ተዐድዎ: ultrapassar (Leslau p.56/PDF108).
 
 <a id="j15-n26"></a>
 
@@ -459,7 +459,7 @@ CSCO510 p.87-93/PDF104-110, 15:29. Comparado com o apoio CSCO511 p.87-94/PDF124-
 
 ### J15-N30: Sem escolha difícil
 
-CSCO510 p.87-93/PDF104-110, 15:30. Comparado com o apoio CSCO511 p.87-94/PDF124-131: sem diferença de sentido que pedisse ajuste.
+CSCO510 p.87-93/PDF104-110, 15:30. Comparado com o apoio CSCO511 p.87-94/PDF124-131: sem diferença de sentido que pedisse ajuste. ኢያቅረቦ tem o sufixo de objeto no singular (-ቦ, o), enquanto ወኢኀረየ ፡ ቦሙ traz o plural (-ሙ, os); a análise marcou o singular e o português usa os nos dois verbos, para retomar a lista de nomes. CSCO511 p.93/PDF130 traz a lista como objeto único de did not draw near to himself.
 
 <a id="j15-n31"></a>
 
@@ -471,19 +471,19 @@ CSCO510 p.87-93/PDF104-110, 15:31. ከመ ፡ ያስሕቶሙ: verbo no singular
 
 ### J15-N32: Mandamentos
 
-CSCO510 p.87-93/PDF104-110, 15:32. ወኵሉ ፡ ትእዛዛቲሁ: e todos os seus mandamentos, ligação incerta com a frase. CSCO511 p.93-94/PDF130-131 traduz his powers, com Dillmann, Lexicon 793-94; os manuscritos que entenderam mandamentos puseram o verbo no plural. Fica mandamentos[?].
+CSCO510 p.87-93/PDF104-110, 15:32. ወኵሉ ፡ ትእዛዛቲሁ: e todos os seus mandamentos, ligação incerta com a frase. CSCO511 p.93-94/PDF130-131 traduz his powers, com Dillmann, Lexicon 793-94; os manuscritos que entenderam mandamentos puseram o verbo no plural. Leslau ʾazzaza p.53/PDF105, col. b: təʾzāz, commandment, decree, command, edict, law, ordinance, order, precept; o verbete não dá poder. Aparato CSCO510 p.92/PDF109: ወኵሉ ፡ ትእዛዛቲሁ] om. 12; ይዕቀቦሙ]ይዕቀቡ 20 25 35 39 42 44 47 48 58, que eles guardem, a leitura dos copistas que entenderam mandamentos. Fica mandamentos[?].
 
 <a id="j15-n33"></a>
 
 ### J15-N33: Sobra
 
-CSCO510 p.87-93/PDF104-110, 15:33. መትርፋነ: Leslau matrəf p.579/PDF631, particípio de ʾatrafa, deixar sobrar. Deixarão [sobra][?] na circuncisão. CSCO511 p.93/PDF130: leave some of the flesh. ይሔስዉ: negarão (Leslau ḥassawa p.245/PDF297). ቤልአር: Belar, como impresso (Leslau bəryāl p.108/PDF160).
+CSCO510 p.87-93/PDF104-110, 15:33. መትርፋነ: Leslau matrəf p.579/PDF631, particípio de ʾatrafa, deixar sobrar. ይከውኑ ፡ መትርፋነ, literal serão os que deixam sobrar: o verbo ser com o particípio plural de አትረፈ, causativo de ተርፈ, sobrar (Leslau p.579/PDF631: ʾatrafa, col. a, leave behind, spare, reserve; matrəf, col. b, particípio de ʾatrafa). O causativo já diz deixar sobrar; o suplemento [sobra] saiu e a marca foi retirada na revisão de 09/12/2026. Da carne é partitivo. Aparato CSCO510 p.92/PDF109: መትርፋነ]-ፋን 9; መተርፋነ 17; መታርፋነ 44; ምትሮ ፡ አነ 58. CSCO511 p.93/PDF130: leave some of the flesh. ይሔስዉ: negarão (Leslau ḥassawa p.245/PDF297). O ge’ez traz ከመ ፡ በዛቲ ፡ ሥርዓት, literal mentirão nesta ordenação (análise); negarão esta ordenação resume o verbo com a preposição በ; CSCO511 p.94/PDF131 traduz prove false to this ordinance. ቤልአር: Belar, como impresso (Leslau bəryāl p.108/PDF160). ይከውኑ ፡ መትርፋነ é perífrase de ኮነ com particípio (serão os que deixam, na análise); o português usa o futuro simples deixarão. O trecho [sobra][?] segue na nota anterior.
 
 <a id="j15-n34"></a>
 
 ### J15-N34: Erro desta ordenação
 
-CSCO510 p.87-93/PDF104-110, 15:34. ለስሕተተ ፡ ዛቲ ፡ ዘለዓለም: ስሕተተ está em construto com o demonstrativo feminino: erro desta [coisa] que é eterna. O primeiro português pôs erro eterno; corrigido. O suplemento ordenação segue ሥርዓት do mesmo versículo e fica [?]. CSCO511 p.94/PDF131: literally the violation of this which is forever. ነፍሳቲሆሙ: suas almas, plural de ነፍስ; o apoio nota, com Dillmann, que não é o plural de ነፍስት. Leslau registra nafsāt (L) também como corpo; ver 15:26. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ትእምርተ, impresso ትእምርት; CSCO510 p.93/PDF110, linha 1, ampliação; lema do aparato ትእምርት (-ተ 12). Última letra ት, igual à do início da palavra; a forma recebida é a do manuscrito 12. Transcrição corrigida contra o impresso: recebido እምኩሉ, impresso እምኵሉ; CSCO510 p.93/PDF110, linha 3, ampliação; sem lema no aparato. Terceira letra ኵ, igual à de ኵሉ no capítulo, diferente do ኩ de ይኩን.
+CSCO510 p.87-93/PDF104-110, 15:34. ለስሕተተ ፡ ዛቲ ፡ ዘለዓለም: ስሕተተ está em construto com o demonstrativo feminino: erro desta [coisa] que é eterna. O primeiro português pôs erro eterno; corrigido. O suplemento ordenação segue ሥርዓት do mesmo versículo: o demonstrativo feminino ዛቲ é o de በዛቲ ፡ ሥርዓት, esta ordenação, em 15:33, enquanto ትእምርት, sinal, leva o masculino ለዝ neste versículo, e ሕግ também é masculino (ዝሕግ, 15:25 e 15:33); ሥርዓት ፡ ዘለዓለም, ordenação eterna, está em 15:25. O apoio também supre ordinance. Aparato CSCO510 p.93/PDF110: sem variante para ዛቲ. Marca retirada na revisão de 09/12/2026; os colchetes continuam. CSCO511 p.94/PDF131: literally the violation of this which is forever. ነፍሳቲሆሙ: suas almas, plural de ነፍስ; o apoio nota, com Dillmann, que não é o plural de ነፍስት. Leslau registra nafsāt (L) também como corpo; ver 15:26. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ትእምርተ, impresso ትእምርት; CSCO510 p.93/PDF110, linha 1, ampliação; lema do aparato ትእምርት (-ተ 12). Última letra ት, igual à do início da palavra; a forma recebida é a do manuscrito 12. Transcrição corrigida contra o impresso: recebido እምኩሉ, impresso እምኵሉ; CSCO510 p.93/PDF110, linha 3, ampliação; sem lema no aparato. Terceira letra ኵ, igual à de ኵሉ no capítulo, diferente do ኩ de ይኩን. ይስረይ: forma ativa, 3ª pessoa do singular (Leslau saraya p.515/PDF567: yəsri; o passivo é tasarya), sem sujeito expresso: para que perdoe; CSCO511 p.94/PDF131 traduz o passivo, should be pardoned. ይትኀደጉ, com ተ, é o passivo plural.
 
 ## Termos novos enviados ao glossário
 

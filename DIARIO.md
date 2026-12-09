@@ -698,3 +698,15 @@ Conferência de F10 no lote V-VII: títulos divinos de II,VI,VII passaram a Mele
 - Walber perguntou se a revisão vale a pena; o lote mediu mais de um erro de texto a cada dois versículos, o que justifica a releitura completa.
 - Relatório: [lote-01-05/RELATORIO.md](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-01-05/RELATORIO.md). Lição L088.
 - Próximo: parada para Walber (F49, pergunta 3); depois lotes 6-10 a 46-50.
+
+## 09/12/2026: revisão de Jubileus (F49), lotes 6-10 e 11-15
+
+- F51: Walber decidiu repor sempre o ወ, e, inclusive no início de frase; os lotes 6-50 seguem sem nova parada. Roteiro comum dos lotes: [ROTEIRO-LOTES.md](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/ROTEIRO-LOTES.md).
+- Pela F50, dez leitores Sonnet (frente A, um por capítulo) e dois leitores Opus (frente C, as marcas [?] de cada lote) trabalharam em paralelo. Só escreveram propostas, com página e linha: 287 ao todo, mais 6 da sessão principal (11:15 e listas do capítulo 13).
+- A sessão principal conferiu cada proposta contra o ge’ez da unidade, simulou a aplicação (simular.py, nenhum choque) e aplicou: 137 trocas em 6-10 e 94 em 11-15; recusadas só 2 (8:12, derramam). Critério novo: o ወ de apódose, depois de oração temporal ou de gerúndio, também ganha o seu e (6:1, 8:10, 15:22); fica a exceção do ወ jussivo traduzido por que (6:20, 6:32).
+- Correções de sentido: 6:7 em vossas almas; 6:17 nova aliança; 8:11-12 possuir; 8:24 e 8:29 para si e para seus filhos; 9:9 a partir do ocidente; 10:3 me salvaste e também a meus filhos; 10:30 serás extirpado; 11:15 antes que fosse concebido o filho de sua filha; 11:23-24 viga do arado; 15:33 deixarão sobrar; e outras nos relatórios.
+- Transcrição: 6:18, recebido አማስኑ, impresso አማሰኑ, conferido nos quatro passos da F37 (CSCO510 p.38/PDF55, linha 8; aparato; Leslau p.366/PDF418).
+- Marcas [?]: 67 para 46 nos dois lotes; no livro, 241 para 220. Fecharam 21, quase todas porque o verbete do Leslau, antes dado como não localizado, foi aberto. REVISAO-PENDENTE.md, pendências e GLOSSARIO.md atualizados; no glossário, corrigida a citação de ኰነነ (12:29, não 12:20 nem 19:28).
+- Livro gerado de novo; verificar.py: 1308 registros, 0 falhas.
+- Relatórios: [lote 6-10](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-06-10/RELATORIO.md) e [lote 11-15](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-11-15/RELATORIO.md). Lição L089.
+- Próximo: lotes 16-25, 26-35, 36-45 e 46-50, do mesmo modo.

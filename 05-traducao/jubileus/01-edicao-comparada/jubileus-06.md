@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወአመ ፡ ሠርቁ ፡ ለወርኅ ፡ ሣልስ ፡ ወፅአ ፡ እምነ ፡ ታቦት ። ወሐነጸ ፡ ምሥዋዐ ፡ ውስተ ፡ ዝንቱ ፡ ደብር ፡
 
-E no início do terceiro mês[?] saiu da arca. E construiu um altar sobre este monte.
+E no início do terceiro mês[?], e saiu da arca. E construiu um altar neste monte.
 
 [Nota J06-N01](#j06-n01)
 
@@ -27,7 +27,7 @@ E apareceu[?] sobre a terra. E tomou um cabrito e fez expiação com o sangue de
 
 ወአዕረገ ፡ ስብሐ ፡ ዲበ ፡ ምሥዋዕ ፡ ወነሥአ ፡ ላህመ ፡ ወበሐኰ ፡ ወበግዐ ፡ ወአጣሌ ፡ ወፄወ ፡ ወመንጤጠ ፡ ወእጓለ ፡ ርግብ ። ወአዕረገ ፡ ጽንሐሐ ፡ ውስተ ፡ ምሥዋዕ ፡ ወይሠውጥ ፡ ላዕሌሆን ፡ መሥዋዕተ ፡ ልዉስ ፡ በቅብእ ። ወነዝሐ ፡ ወይነ ፡ ወወደየ ፡ ላዕለ ፡ ኵሉ ፡ ስሒነ ፡ ወአዕረገ ፡ መዓዛ ፡ ሠናየ ፡ ዘይሠምር ፡ ቅድመ ፡ እግዚአብሔር ።
 
-E fez subir gordura sobre o altar. E tomou um boi, um carneiro, uma ovelha, cabritos, sal, uma rola e um filhote de pomba, e fez subir uma oferta queimada sobre o altar, e derramava sobre elas um sacrifício amassado com óleo. E aspergiu vinho, pôs sobre tudo incenso aromático e fez subir um bom aroma, que agrada diante de Egziabher.
+E fez subir gordura sobre o altar. E tomou um boi, e um carneiro, e uma ovelha, e cabritos, e sal, e uma rola, e um filhote de pomba, e fez subir uma oferta queimada no altar, e derramava sobre elas um sacrifício amassado com óleo. E aspergiu vinho, e pôs sobre tudo incenso aromático e fez subir um bom aroma, que agrada diante de Egziabher.
 
 [Nota J06-N03](#j06-n03)
 
@@ -35,7 +35,7 @@ E fez subir gordura sobre o altar. E tomou um boi, um carneiro, uma ovelha, cabr
 
 ወአጼነወ ፡ እግዚአብሔር ፡ መዓዛ ፡ ሠናየ ፡ ወተካየደ ፡ ምስሌሁ ፡ ኪዳነ ፡ ከመ ፡ ኢይኩን ፡ ማየ ፡ አይኅ ፡ ዘያማስን ፡ ምድረ ፡ ኵሎ ፡ መዋዕለ ፡ ምድር ፡ ዘርእ ፡ ወማእረር ፡ ኢይትነተግ ፡ ደደክ ፡ ወመርቄ ፡ ሐጋይ ፡ ወክረምት ፡ ወመዓልት ፡ ወሌሊት ፡ ኢይወልጡ ፡ ሥርዓቶሙ ፡ ወኢይንተጉ ፡ ለዓለም ።
 
-E Egziabher sentiu o bom aroma e fez com ele uma aliança, de que não haja água do dilúvio que destrua a terra. Todos os dias da terra, semente e colheita não cessarão; frio e calor, verão e inverno, dia e noite não mudarão sua ordenação e não cessarão para sempre.
+E Egziabher sentiu o bom aroma e fez com ele uma aliança, de que não haja água do dilúvio que destrua a terra. Todos os dias da terra, semente e colheita não cessarão; frio e calor, verão e inverno, e dia e noite não mudarão sua ordenação e não cessarão para sempre.
 
 [Nota J06-N04](#j06-n04)
 
@@ -43,7 +43,7 @@ E Egziabher sentiu o bom aroma e fez com ele uma aliança, de que não haja águ
 
 ወአንትሙኒ ፡ ለሀቁ ፡ ወተባዝኁ ፡ ውስተ ፡ ምድር ፡ ወብዝኁ ፡ ላዕሌሃ ፡ ወኩኑ ፡ ለበረከት ፡ ማእከለ ፡ ፍርሃትክሙ ፡ ወረዓድክሙ ። እሁብ ፡ ዲበ ፡ ኵሉ ፡ ዘውስተ ፡ ምድር ፡ ወዘውስተ ፡ ባሕር ፡
 
-E vós, crescei e multiplicai-vos na terra, sede numerosos sobre ela e sede para bênção no meio [dela][?]. O vosso temor e o vosso tremor darei sobre tudo o que [há] na terra e no mar.
+E vós, crescei e multiplicai-vos na terra e sede numerosos sobre ela e sede para bênção no meio [dela][?]. O vosso temor e o vosso tremor darei sobre tudo o que [há] na terra e o que [há] no mar.
 
 [Nota J06-N05](#j06-n05)
 
@@ -51,7 +51,7 @@ E vós, crescei e multiplicai-vos na terra, sede numerosos sobre ela e sede para
 
 ወናሁ ፡ ወሀብኩክሙ ፡ ኵሎ ፡ አራዊተ ፡ ወኵሎ ፡ እንስሳ ፡ ወኵሎ ፡ ዘይሰርር ፡ ወኵሎ ፡ ዘይትሐወስ ፡ ውስተ ፡ ምድር ፡ ወውስተ ፡ ማያት ፡ ዓሣተ ፡ ወኵሎ ፡ ለሲሲት ፡ ከመ ፡ ሐምለ ፡ ሣዕር ፡ ወሀብኩክሙ ፡ ኵሎ ፡ ትብልዑ ።
 
-E eis que vos dei todos os animais selvagens, todos os animais domésticos, tudo o que voa, tudo o que se move na terra e, nas águas, os peixes, e tudo para alimento; como a verdura da erva, vos dei tudo para comerdes.
+E eis que vos dei todos os animais selvagens, e todos os animais domésticos, e tudo o que voa, e tudo o que se move na terra e, nas águas, os peixes, e tudo para alimento; como a verdura da erva, vos dei tudo para comerdes.
 
 [Nota J06-N06](#j06-n06)
 
@@ -59,7 +59,7 @@ E eis que vos dei todos os animais selvagens, todos os animais domésticos, tudo
 
 ወባሕቱ ፡ ሥጋ ፡ ዘምስለ ፡ መንፈሱ ፡ ምስለ ፡ ደም ፡ ኢትብልዑ ፡ እስመ ፡ ነፍሰ ፡ ኵሉ ፡ ዘሥጋ ፡ ውስተ ፡ ደም ፡ ውእቱ ፡ ከመ ፡ ኢይትኃሠሥ ፡ ደምክሙ ፡ ውስተ ፡ ነፍሳቲክሙ ፡ እምውስተ ፡ እደ ፡ ኵሉ ፡ ሰብእ ፡ እምእደ ፡ ኵሉ ፡ አኀሥሦ ፡ ለደመ ፡ ሰብእ ።
 
-Mas carne que [está] com seu espírito, com sangue, não comereis, pois a alma de tudo o que [é] de carne está no sangue; para que o vosso sangue não seja requerido por vossas almas[?]. Da mão de todo ser humano, da mão de todos, requererei o sangue do ser humano.
+Mas carne que [está] com seu espírito, com sangue, não comereis, pois a alma de tudo o que [é] de carne está no sangue; para que o vosso sangue não seja requerido em vossas almas[?]. Da mão de todo ser humano, da mão de todos, requererei o sangue do ser humano.
 
 [Nota J06-N07](#j06-n07)
 
@@ -91,7 +91,7 @@ E Noh e seus filhos juraram que não comeriam nenhum sangue que [há] em toda ca
 
 በእንተ ፡ ዝንቱ ፡ ተናገረከ ፡ ትትካየድ ፡ ኪዳነ ፡ አንተኒ ፡ ምስለ ፡ ደቂቀ ፡ እስራኤል ፡ በዝ ፡ ወርኅ ፡ በዲበ ፡ ደብር ፡ ምስለ ፡ መሐላ ። ወትነዝኅ ፡ ላዕሌሆሙ ፡ ደመ ፡ በእንተ ፡ ኵሉ ፡ ነገረ ፡ ኪዳን ፡ ዘይትካየድ ፡ እግዚአብሔር ፡ ምስሌሆሙ ፡ ለኵሉ ፡ መዋዕል ።
 
-Por isso ele te falou[?] para fazeres aliança, também tu, com os filhos de Esrael, neste mês, sobre o monte, com juramento. E aspergirás sangue sobre eles por causa de todas as palavras da aliança que Egziabher faz com eles para todos os dias.
+Por isso ele te falou para fazeres aliança, também tu, com os filhos de Esrael, neste mês, sobre o monte, com juramento. E aspergirás sangue sobre eles por causa de todas as palavras da aliança que Egziabher faz com eles para todos os dias.
 
 [Nota J06-N11](#j06-n11)
 
@@ -99,7 +99,7 @@ Por isso ele te falou[?] para fazeres aliança, também tu, com os filhos de Esr
 
 ወጽሕፍት ፡ ዛቲ ፡ ስምዕ ፡ ላዕሌክሙ ፡ ከመ ፡ ትዕቀብዋ ፡ ኵሎ ፡ መዋዕለ ፡ ከመ ፡ ኢትብልዑ ፡ በኵሉ ፡ መዋዕል ፡ ኵሎ ፡ ደመ ፡ አራዊት ፡ ወአዕዋፍ ፡ ኵሎ ፡ መዋዕለ ፡ ምድር ። ወሰብእ ፡ ዘበልዐ ፡ ደመ ፡ አርዌ ፡ ወዘእንስሳ ፡ ወዘአዕዋፍ ፡ በኵሉ ፡ መዋዕለ ፡ ምድር ፡ ይሠሮ ፡ ውእቱ ፡ ወዘርኡ ፡ እምድር ።
 
-E este testemunho está escrito a vosso respeito, para que o guardeis todos os dias, para que não comais, em todos os dias, nenhum sangue de animais selvagens e de aves, todos os dias da terra. E o ser humano que comer sangue de animal selvagem, de animal doméstico ou de ave, em todos os dias da terra, será extirpado, ele e sua semente, da terra.
+E este testemunho está escrito a vosso respeito, para que o guardeis todos os dias, para que não comais, em todos os dias, nenhum sangue de animais selvagens e de aves, todos os dias da terra. E o ser humano que comer sangue de animal selvagem e de animal doméstico e de ave, em todos os dias da terra, será extirpado, ele e sua semente, da terra.
 
 [Nota J06-N12](#j06-n12)
 
@@ -123,7 +123,7 @@ E não há para esta lei limite de dias, pois [é] para sempre. Guardem-na pelas
 
 ወወሀቦ ፡ ለኖኅ ፡ ወለደቂቁ ፡ ትእምርተ ፡ ከመ ፡ ኢይኩን ፡ ዳግመ ፡ አይኅ ፡ ዲበ ፡ ምድር ፡
 
-E deu a Noh e a seus filhos um sinal de que não haveria outra vez dilúvio sobre a terra.
+E deu a Noh e a seus filhos um sinal de que não haja outra vez dilúvio sobre a terra.
 
 [Nota J06-N15](#j06-n15)
 
@@ -139,15 +139,15 @@ Pôs seu arco na nuvem como sinal da aliança eterna, de que não haja mais águ
 
 በእንተዝ ፡ ተሠርዐ ፡ ወተጽሕፈ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ፡ ከመ ፡ ይኩኑ ፡ ገበርተ ፡ በዓል ፡ ዘሱባዔ ፡ በዝ ፡ ወርኅ ፡ ምዕረ ፡ ለዓመት ፡ ለሐዲስ ፡ ኪዳን ፡ በኵሉ ፡ ዓም ፡ ወዓመት ።
 
-Por isso foi ordenado e escrito nas tábuas do céu que celebrem a festa da semana[?] neste mês, uma vez por ano, para a renovação da aliança[?], em todo ano e ano.
+Por isso foi ordenado e escrito nas tábuas do céu que celebrem a festa da semana[?] neste mês, uma vez por ano, para a nova aliança[?], em todo ano e ano.
 
 [Nota J06-N17](#j06-n17)
 
 ## 18
 
-ወኮነት ፡ ኵላ ፡ ዛቲ ፡ በዓል ፡ እንዘ ፡ ትትገበር ፡ በሰማይ ፡ እምዕለተ ፡ ፍጥረት ፡ እስከ ፡ መዋዕለ ፡ ኖኅ ፡ ዕሥራ ፡ ወስድስቱ ፡ ኢዮቤልዉ ፡ ወሱባዔ ፡ ዓመት ፡ ኃምስተ ፡ ወዐቀብዋ ፡ ኖኅ ፡ ወደቂቁ ፡ ሰብዓተ ፡ ኢዮቤልዉ ፡ ወሱባዔ ፡ ዓመታት ፡ አሐተ ፡ እስከ ፡ አመሞቱ ፡ ለኖኅ ፡ ወእምዕለተ ፡ ሞቱ ፡ ለኖኅ ፡ አማስኑ ፡ ውሉዱ ፡ እስከ ፡ አመ ፡ መዋዕለ ፡ አብርሃም ፡ ወይበልዑ ፡ ደመ ።
+ወኮነት ፡ ኵላ ፡ ዛቲ ፡ በዓል ፡ እንዘ ፡ ትትገበር ፡ በሰማይ ፡ እምዕለተ ፡ ፍጥረት ፡ እስከ ፡ መዋዕለ ፡ ኖኅ ፡ ዕሥራ ፡ ወስድስቱ ፡ ኢዮቤልዉ ፡ ወሱባዔ ፡ ዓመት ፡ ኃምስተ ፡ ወዐቀብዋ ፡ ኖኅ ፡ ወደቂቁ ፡ ሰብዓተ ፡ ኢዮቤልዉ ፡ ወሱባዔ ፡ ዓመታት ፡ አሐተ ፡ እስከ ፡ አመሞቱ ፡ ለኖኅ ፡ ወእምዕለተ ፡ ሞቱ ፡ ለኖኅ ፡ አማሰኑ ፡ ውሉዱ ፡ እስከ ፡ አመ ፡ መዋዕለ ፡ አብርሃም ፡ ወይበልዑ ፡ ደመ ።
 
-E toda esta festa foi celebrada no céu desde o dia da criação até os dias de Noh: vinte e seis jubileus e cinco semanas de anos. E Noh e seus filhos a guardaram por sete jubileus e uma semana de anos, até o dia da morte de Noh. E desde o dia da morte de Noh seus filhos [a] corromperam, até os dias de Abreham, e comiam sangue.
+E toda esta festa foi sendo celebrada no céu desde o dia da criação até os dias de Noh: vinte e seis jubileus e cinco semanas de anos. E Noh e seus filhos a guardaram por sete jubileus e uma semana de anos, até o dia da morte de Noh. E desde o dia da morte de Noh seus filhos [a] corromperam, até os dias de Abreham, e comiam sangue.
 
 [Nota J06-N18](#j06-n18)
 
@@ -171,7 +171,7 @@ E tu também, ordena aos filhos de Esrael que guardem esta festa em todas as sua
 
 እስመ ፡ በዓለ ፡ ሱባዔያት ፡ ይእቲ ፡ ወበዓለ ፡ ቀዳሜ ፡ ፍሬ ፡ ይእቲ ፡ ክልኤ ፡ ዕፅፈት ፡ ይእቲ ፡ ወለክልኤ ፡ ዘመድ ፡ ዛቲ ፡ በዓል ፡ በከመ ፡ ጽሑፍ ፡ ወቍሩጽ ፡ በእንቲአሃ ፡ ግብራ ፡
 
-Pois ela é a festa das semanas, e ela é a festa dos primeiros frutos; ela é dupla[?], e de dois tipos [é] esta festa, como está escrito e gravado a respeito dela: a sua celebração[?].
+Pois ela é a festa das semanas, e ela é a festa dos primeiros frutos; ela é dupla, e de dois tipos [é] esta festa, como está escrito e gravado a respeito dela: a sua celebração[?].
 
 [Nota J06-N21](#j06-n21)
 
@@ -187,7 +187,7 @@ Pois escrevi no livro da primeira lei[?], naquilo que escrevi para ti, que a cel
 
 ወበሠርቀ ፡ ወርኅ ፡ ቀዳሚ ፡ ወበሠርቀ ፡ ወርኀ ፡ ራብዕ ፡ ወበሠርቀ ፡ ወርኅ ፡ ሳብዕ ፡ ወበሠርቀ ፡ ወርኅ ፡ ዓሥር ፡ ዕለታተ ፡ ተዝካር ፡ እማንቱ ፡ ወዕለታተ ፡ ጊዜ ፡ እማንቱ ። ውስተ ፡ አርባዕቱ ፡ መክፈልተ ፡ ዓመት ፡ ጽሑፋት ፡ እማንቱ ፡ ወሥሩዓት ፡ ለስምዐ ፡ ዓለም ።
 
-E o início do primeiro mês, o início do quarto mês, o início do sétimo mês e o início do décimo mês são dias de memória e são dias de tempo[?]. Nas quatro partes do ano estão escritos e ordenados para testemunho da eternidade.
+E o início do primeiro mês, e o início do quarto mês, e o início do sétimo mês, e o início do décimo mês são dias de memória e são dias de tempo[?]. Nas quatro partes do ano estão escritos e ordenados para testemunho da eternidade.
 
 [Nota J06-N23](#j06-n23)
 
@@ -235,7 +235,7 @@ Por isso ele os ordenou para si como festas de memória para sempre; e assim ela
 
 ወያዐርግዎን ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ። ዓሥሩ ፡ ወሠላስ ፡ ሰንበታት ፡ አሐተ ፡ አሐተ ፡ እምኔሆን ፡ እምዛቲ ፡ ውስተ ፡ ዛቲ ፡ ተዝካሮን ፡ እምቀዳሚት ፡ እስከ ፡ ካልእት ፡ ወእምካልእት ፡ እስከ ፡ ሣልስት ፡ ወእምሣልስት ፡ እስከ ፡ ራብዕት ።
 
-E as fazem subir às tábuas do céu. Dez e três sábados [há em] cada uma delas, desta até esta, sua memória: da primeira até a segunda, da segunda até a terceira e da terceira até a quarta.
+E as fazem subir às tábuas do céu. Dez e três sábados [há em] cada uma delas, desta até esta, sua memória: da primeira até a segunda, e da segunda até a terceira e da terceira até a quarta.
 
 [Nota J06-N29](#j06-n29)
 
@@ -251,7 +251,7 @@ E todos os dias dos mandamentos serão cinquenta e dois sábados de dias; e todo
 
 ከመዝ ፡ ተቈርፀ ፡ ወተሠርዐ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ። ወአልቦ ፡ ተዐድዎ ፡ አሐተ ፡ ዓመተ ፡ ዓመ ፡ ወዓመተ ።
 
-Assim foi gravado e ordenado nas tábuas do céu; e não há ultrapassagem [em] um só ano, ano a ano[?].
+Assim foi gravado e ordenado nas tábuas do céu; e não há ultrapassagem [em] um só ano, ano e ano[?].
 
 [Nota J06-N31](#j06-n31)
 
@@ -267,7 +267,7 @@ E tu, ordena aos filhos de Esrael que guardem os anos neste número: trezentos e
 
 ወለእመ ፡ ተዐደዉ ፡ ወኢገብርዎን ፡ በከመ ፡ ትእዛዙ ፡ ሎቱ ፡ አሜሃ ፡ ኵሎሙ ፡ ያማስኑ ፡ ጊዜያቲሆሙ ፡ ወዓመታትኒ ፡ ይትሐወሱ ፡ ዘእምውስተዝ ፡ ወጊዜያትሂ ፡ ያማስኑ ፡ ወዓመታትሂ ፡ ይትሐወሱ ፡ ወይትዐደዉ ፡ ሥርዓቶሙ ።
 
-E se ultrapassarem e não as fizerem conforme o mandamento dele, então todos eles corromperão seus tempos, e os anos se moverão a partir disto[?]; e os tempos também corromperão, e os anos se moverão, e ultrapassarão suas ordenações.
+E se ultrapassarem e não as fizerem conforme o mandamento dele, então todos eles corromperão seus tempos, e os anos também se moverão a partir disto[?]; e os tempos também corromperão, e os anos também se moverão, e ultrapassarão suas ordenações.
 
 [Nota J06-N33](#j06-n33)
 
@@ -275,7 +275,7 @@ E se ultrapassarem e não as fizerem conforme o mandamento dele, então todos el
 
 ወኵሎሙ ፡ ውሉደ ፡ እስራኤል ፡ ይረስዑ ፡ ወኢይረክቡ ፡ ፍኖተ ፡ ዓመታት ። ወይረስዑ ፡ ሠርቀ ፡ ወጊዜ ፡ ወሰንበተ ፡ ወኵሎ ፡ ሥርዓተ ፡ ዘዓመታት ፡ ይጌግዩ ፡
 
-E todos os filhos de Esrael esquecerão e não acharão o caminho dos anos; e esquecerão o início [do mês], o tempo e o sábado, e em toda a ordenação dos anos se desviarão.
+E todos os filhos de Esrael esquecerão e não acharão o caminho dos anos; e esquecerão o início [do mês], e o tempo, e o sábado, e em toda a ordenação dos anos se desviarão.
 
 [Nota J06-N34](#j06-n34)
 
@@ -299,7 +299,7 @@ E haverá os que observarão a lua com observação de lua, pois ela corrompe os
 
 በእንተዝ ፡ ይመጽእ ፡ ዓመታት ፡ ሎሙ ፡ እንዘ ፡ ያማስኑ ፡ ወይገብሩ ፡ ዕለተ ፡ ስምዕ ፡ ምንንተ ። ወዕለተ ፡ ርኵስተ ፡ በዓለ ፡ ወኵሉ ፡ ይዴምር ፡ ወመዋዕለ ፡ ቅዱሳተ ፡ ርኩሰ ፡ ወዕለተ ፡ ርኵስተ ፡ ለዕለት ፡ ቅድስት ። እስመ ፡ ይስሕቱ ፡ አውራኀ ፡ ወሰንበታተ ፡ ወበዓላተ ፡ ወኢዮቤለ ።
 
-Por isso lhes virão anos em que corromperão e farão do dia de testemunho [coisa] desprezada, e do dia impuro, festa; e cada um juntará os dias santos [como] impuro e o dia impuro ao dia santo. Pois errarão [quanto] aos meses, aos sábados, às festas e ao jubileu.
+Por isso lhes virão anos em que corromperão e farão do dia de testemunho [coisa] desprezada, e do dia impuro, festa; e cada um juntará os dias santos [como] impuro e o dia impuro ao dia santo. Pois errarão [quanto] aos meses, e aos sábados, e às festas, e ao jubileu.
 
 [Nota J06-N37](#j06-n37)
 
@@ -307,7 +307,7 @@ Por isso lhes virão anos em que corromperão e farão do dia de testemunho [coi
 
 በእንተዝ ፡ አነ ፡ እኤዝዘከ ፡ ወአሰምዕ ፡ ለከ ፡ ከመ ፡ ታስምዕ ፡ ሎሙ ፡ እስመ ፡ እምድኅረ ፡ ሞትከ ፡ ያማስኑ ፡ ውሉድከ ፡ ከመ ፡ ኢይግበሩ ፡ ዓመተ ፡ ሠለስተ ፡ ምእተ ፡ ወስሳ ፡ ወረቡዐ ፡ ባሕቲቶን ። በእንተዝ ፡ ይስሕቱ ፡ ሠርቀ ፡ ወጊዜ ፡ ወሰንበተ ፡ ወበዓላተ ፡ ወይበልዑ ፡ ኵሎ ፡ ደመ ፡ ምስለ ፡ ኵሉ ፡ ዘሥጋ ።
 
-Por isso eu te ordeno e te dou testemunho, para que lhes dês testemunho; pois depois da tua morte teus filhos corromperão, de modo que não farão o ano de trezentos e sessenta e quatro [dias] somente. Por isso errarão [quanto] ao início [do mês], ao tempo, ao sábado e às festas, e comerão todo sangue com tudo o que [é] de carne.
+Por isso eu te ordeno e te dou testemunho, para que lhes dês testemunho; pois depois da tua morte teus filhos corromperão, de modo que não farão o ano de trezentos e sessenta e quatro [dias] somente. Por isso errarão [quanto] ao início [do mês], e ao tempo, e ao sábado, e às festas, e comerão todo sangue com tudo o que [é] de carne.
 
 [Nota J06-N38](#j06-n38)
 
@@ -317,13 +317,13 @@ Por isso eu te ordeno e te dou testemunho, para que lhes dês testemunho; pois d
 
 ### J06-N01: Saída e altar
 
-CSCO510 p.34-42/PDF51-59, 6:1. ሠርቁ ፡ ለወርኅ: início do mês [?], primeira ocorrência do capítulo, com a dúvida fixada no glossário (alternativa lua nova). ምሥዋዕ, altar: Leslau məśwāʿ p.538/PDF590. CSCO511 p.36/PDF73 compara o fim de Gênesis 8:19 em alguns testemunhos. ውስተ ፡ ዝንቱ ፡ ደብር, sobre este monte, onde Muse está. Transcrição corrigida contra o impresso: recebido ወፅእ, impresso ወፅአ; CSCO510 p.34/PDF51, linha 14, ampliação; lema do aparato ወፅአ; Leslau wḍʾ p.605/PDF657. Última letra አ, não እ: perfeito saiu.
+CSCO510 p.34-42/PDF51-59, 6:1. ሠርቁ ፡ ለወርኅ: início do mês [?], primeira ocorrência do capítulo, com a dúvida fixada no glossário (alternativa lua nova). ምሥዋዕ, altar: Leslau məśwāʿ p.538/PDF590. CSCO511 p.36/PDF73 compara o fim de Gênesis 8:19 em alguns testemunhos. ውስተ ፡ ዝንቱ ፡ ደብር, neste monte, onde Muse está. Transcrição corrigida contra o impresso: recebido ወፅእ, impresso ወፅአ; CSCO510 p.34/PDF51, linha 14, ampliação; lema do aparato ወፅአ; Leslau wḍʾ p.605/PDF657. Última letra አ, não እ: perfeito saiu.
 
 <a id="j06-n02"></a>
 
 ### J06-N02: Apareceu ou fez expiação
 
-CSCO510 p.34-42/PDF51-59, 6:2. ወአስተርአየ: tornar-se visível, aparecer, Leslau ʾastarʾaya p.459/PDF511, imagem aberta. O aparato de CSCO510 registra a variante አስተስረየ, fez expiação, nos manuscritos 25 e 44; CSCO511 p.36/PDF73 discute a preferência de Charles por ela. Ficou o texto impresso, com [?]. ማሕስአ ፡ ጠሊ, filhote de cabra: Leslau māḥsəʿ p.337/PDF389 e ṭali p.590/PDF642, imagens abertas; cabrito. ወአስተስረየ, fez expiação: Leslau saraya p.515/PDF567, forma ʾastasraya, fazer expiação, imagem aberta. አበሳ, transgressão.
+CSCO510 p.34-42/PDF51-59, 6:2. ወአስተርአየ: tornar-se visível, aparecer, Leslau ʾastarʾaya p.459/PDF511, imagem aberta. O aparato de CSCO510 registra a variante አስተስረየ, fez expiação, nos manuscritos 25 e 44; CSCO511 p.36/PDF73 discute a preferência de Charles por ela e observa que አስተርአየ tem o melhor apoio dos manuscritos, mas que 1QapGen 10:13 torna provável que seja corrupção de um original አስተስረየ. Ficou o texto impresso, com [?]. ማሕስአ ፡ ጠሊ, filhote de cabra: Leslau māḥsəʿ p.337/PDF389 e ṭali p.590/PDF642, imagens abertas; cabrito. ወአስተስረየ, fez expiação: Leslau saraya p.515/PDF567, forma ʾastasraya, fazer expiação, imagem aberta. አበሳ, transgressão.
 
 <a id="j06-n03"></a>
 
@@ -353,7 +353,7 @@ CSCO510 p.34-42/PDF51-59, 6:6. ሲሲት, alimento: Leslau sisāy p.517/PDF569, 
 
 ### J06-N07: Sangue e alma
 
-CSCO510 p.34-42/PDF51-59, 6:7. ውስተ ፡ ነፍሳቲክሙ, literalmente em vossas almas; CSCO511 p.38/PDF75 também toma a expressão ao pé da letra. O português por vossas almas segue Gênesis 9:5 no sentido de pelas vossas vidas; [?], porque a preposição admite em e por. ኢይትኃሠሥ e አኀሥሦ, requerer, buscar, mesma raiz, mesmo verbo português. ሥጋ ፡ ዘምስለ ፡ መንፈሱ ፡ ምስለ ፡ ደም: CSCO511 p.38/PDF75 compara Gênesis 9:4.
+CSCO510 p.34-42/PDF51-59, 6:7. ውስተ ፡ ነፍሳቲክሙ, literalmente em vossas almas; CSCO511 p.38/PDF75 também toma a expressão ao pé da letra. O português segue a letra, em vossas almas: Leslau wəsta p.620/PDF672, imagem aberta, dá in, into, inside, upon, on, to, at, toward, among, e não por. [?], porque a expressão pode qualificar o sangue (o vosso sangue, que está em vossas almas) ou o requerer; o apoio julga que ውስተ tenta reproduzir o ל de Gênesis 9:5 e traduz with your vital forces. O manuscrito 35 tem ምስለ, com, e 12 antepõe በ (CSCO510 p.36/PDF53, aparato). ኢይትኃሠሥ e አኀሥሦ, requerer, buscar, mesma raiz, mesmo verbo português. ሥጋ ፡ ዘምስለ ፡ መንፈሱ ፡ ምስለ ፡ ደም: CSCO511 p.38/PDF75 compara Gênesis 9:4.
 
 <a id="j06-n08"></a>
 
@@ -377,7 +377,7 @@ CSCO510 p.34-42/PDF51-59, 6:10. ኵሎ ፡ ደመ com negação: nenhum sangue. 
 
 ### J06-N11: Quem falou
 
-CSCO510 p.34-42/PDF51-59, 6:11. ተናገረከ, falou-te, sem sujeito expresso; CSCO511 p.39/PDF76 traduz ele te disse. Pode ser Egziabher; o texto não diz. [?]. ትነዝኅ, aspergirás: o mesmo verbo de 6:3, ali grafado ነዝሐ; o mesmo português.
+CSCO510 p.34-42/PDF51-59, 6:11. ተናገረከ, falou-te, sem sujeito expresso; CSCO511 p.39/PDF76 traduz ele te disse. Pode ser Egziabher; o texto não diz, e ele conserva no português a mesma indeterminação. Variantes no aparato, CSCO510 p.36/PDF53: ተናገርከ, falaste, em 9 20 25 35 38; ተናገርኩ, falei, em 63; ነገረ em 17. Ficou a base. ትነዝኅ, aspergirás: o mesmo verbo de 6:3, ali grafado ነዝሐ; o mesmo português.
 
 <a id="j06-n12"></a>
 
@@ -395,7 +395,7 @@ CSCO510 p.34-42/PDF51-59, 6:13. ኵሎ ፡ መዋዕለ, todos os dias, palavra 
 
 ### J06-N14: Todo dia e dia
 
-CSCO510 p.34-42/PDF51-59, 6:14. በኵሉ ፡ ዕለት ፡ ወዕለተ ፡ ነግህ ፡ ወሰርክ: literalmente em todo dia e dia de manhã e tarde. CSCO511 p.39/PDF76 explica sua tradução como tentativa e registra variantes em ነግህ, uma delas ሰዓት; Charles entendeu na hora da manhã. A ligação entre dia e manhã fica com [?]. ይትመሀለሉ, suplicar: Leslau tamāḥlala p.335/PDF387, imagem aberta. ያስተስርዩ, fazendo expiação, como em 6:2. ዐቅመ ፡ መዋዕል, limite de dias.
+CSCO510 p.34-42/PDF51-59, 6:14. በኵሉ ፡ ዕለት ፡ ወዕለተ ፡ ነግህ ፡ ወሰርክ: literalmente em todo dia e dia de manhã e tarde. CSCO511 p.39/PDF76 chama sua tradução de tentativa. As variantes não estão em ነግህ, e sim em ዕለተ: ሰዓት, hora (ሰዓተ em 25), em 20 25 35, e ወዕለተ omitido em 17 42c 44 (CSCO510 p.37/PDF54, aparato); Charles leu ሰዓተ, na hora da manhã. A ligação entre dia e manhã fica com [?]. ይትመሀለሉ, suplicar: Leslau tamāḥlala p.335/PDF387, imagem aberta. ያስተስርዩ, fazendo expiação, como em 6:2. ዐቅመ ፡ መዋዕል, limite de dias.
 
 <a id="j06-n15"></a>
 
@@ -413,7 +413,7 @@ CSCO510 p.34-42/PDF51-59, 6:16. ቀስት, arco: Leslau qast p.447/PDF499, image
 
 ### J06-N17: Festa da semana e renovação
 
-CSCO510 p.34-42/PDF51-59, 6:17. በዓል ፡ ዘሱባዔ, festa da semana, no singular; em 6:21 o texto diz festa das semanas, ሱባዔያት. CSCO511 p.40/PDF77 traduz pela festa conhecida. O singular fica, com [?]. ለሐዲስ ፡ ኪዳን: ሐዲስ pode ser o adjetivo novo, para a aliança nova, ou nome, renovação; Leslau ḥaddasa p.225/PDF277, imagem aberta. Escolheu-se renovação por causa de 6:19, renovei; [?]. በኵሉ ፡ ዓም ፡ ወዓመት, em todo ano e ano, literal.
+CSCO510 p.34-42/PDF51-59, 6:17. ከመ ፡ ይኩኑ ፡ ገበርተ ፡ በዓል, que celebrem: a análise marca perífrase, literalmente que sejam fazedores da festa; o português a resume no verbo celebrar. በዓል ፡ ዘሱባዔ, festa da semana, no singular; em 6:21 o texto diz festa das semanas, ሱባዔያት. CSCO511 p.39/PDF76 traduz pela festa conhecida, festival of weeks. O aparato, CSCO510 p.38/PDF55, dá o plural ሱባዔያት em 35c 39 42 47 48 58 63 e ሱባዓት em 9 17. O singular da base fica, com [?]: pode ser coletivo. ለሐዲስ ፡ ኪዳን: no Leslau, ḥaddasa p.225-226/PDF277-278, imagens abertas, ሐዲስ (ḥaddis) é o adjetivo novo, que também forma Novo Testamento, e renovação é ḥəddāse ou ḥaddəso. Por isso para a nova aliança. O manuscrito 35 tem ሐድሶ, renovação, e 58 ሐዳሰ (CSCO510 p.38/PDF55, aparato); o apoio, CSCO511 p.39/PDF76, traduz to renew the covenant, e 6:19 diz renovei. [?] pela leitura verbal. በኵሉ ፡ ዓም ፡ ወዓመት, em todo ano e ano, literal.
 
 <a id="j06-n18"></a>
 
@@ -425,19 +425,19 @@ CSCO510 p.34-42/PDF51-59, 6:18. ኮነት ... እንዘ ፡ ትትገበር, foi
 
 ### J06-N19: Renovei
 
-CSCO510 p.34-42/PDF51-59, 6:19. ሐደስክዎሙ, primeira pessoa com objeto masculino plural: renovei-os. CSCO511 p.40/PDF77 entende renovei [a festa] para eles. O objeto do original são eles; ficou eu os renovei, com [?]. Leslau ḥaddasa p.225/PDF277, imagem aberta. O apoio registra para ባሕቲቱ, só, uma variante bem atestada; ficou o impresso.
+CSCO510 p.34-42/PDF51-59, 6:19. ሐደስክዎሙ, primeira pessoa com objeto masculino plural: renovei-os. CSCO511 p.40/PDF77 entende renovei [a festa] para eles. O objeto do original são eles; o sufixo pode ser objeto ou dativo (para eles), e o manuscrito 17 tem ሐደስክዎ, renovei-o (CSCO510 p.38/PDF55, aparato). Ficou eu os renovei, com [?]. Leslau ḥaddasa p.225/PDF277, imagem aberta. O apoio registra para ባሕቲቱ, só, uma variante bem atestada; ficou o impresso.
 
 <a id="j06-n20"></a>
 
 ### J06-N20: Um dia no ano
 
-CSCO510 p.34-42/PDF51-59, 6:20. በዝ ፡ ወርኅ, neste mês: ወርኅ foi pulado pela transcrição recebida e reposto pelo impresso (ver abaixo). ባቲ, nele, feminino, retoma o dia, ዕለት. CSCO511 p.40/PDF77 comenta uma proposta de Charles sobre no ano. Transcrição corrigida contra o impresso: recebido በዝ ፡ ይግበሩ, impresso በዝ ፡ ወርኅ ፡ ይግበሩ; CSCO510 p.38/PDF55, linha 16; o aparato não trata desta palavra; Leslau warḫ p.617/PDF669. Palavra pulada: neste mês.
+CSCO510 p.34-42/PDF51-59, 6:20. ወይዕቀብዋ: o ወ liga o jussivo à ordem አዝዞሙ; o português marca a ligação com que (ordena ... que guardem), sem e. በዝ ፡ ወርኅ, neste mês: ወርኅ foi pulado pela transcrição recebida e reposto pelo impresso (ver abaixo). ባቲ, nele, feminino, retoma o dia, ዕለት. CSCO511 p.40/PDF77 comenta uma proposta de Charles sobre no ano. Transcrição corrigida contra o impresso: recebido በዝ ፡ ይግበሩ, impresso በዝ ፡ ወርኅ ፡ ይግበሩ; CSCO510 p.38/PDF55, linha 16; o aparato não trata desta palavra; Leslau warḫ p.617/PDF669. Palavra pulada: neste mês.
 
 <a id="j06-n21"></a>
 
 ### J06-N21: Dupla e a sua celebração
 
-CSCO510 p.34-42/PDF51-59, 6:21. ክልኤ ፡ ዕፅፈት, duas dobras: dupla, da família ʿṣf, dobrar; Leslau p.75/PDF127, imagem aberta só da continuação da família; o cabeçalho do verbete, p.74, não foi visto. [?]. ለክልኤ ፡ ዘመድ, de dois tipos: Leslau zmd p.638/PDF690. ግብራ, última palavra: nome com sufixo, a sua celebração, ou imperativo, celebra-a; CSCO511 p.40/PDF77 toma o imperativo. Ficou o nome, que fecha a frase de como está escrito; [?]. ቍሩጽ, gravado, como em 5:14.
+CSCO510 p.34-42/PDF51-59, 6:21. ክልኤ ፡ ዕፅፈት, duas dobras: dupla, da família ʿṣf, dobrar; Leslau ʿaṣafa p.74/PDF126, imagem aberta: bend, fold up, double; ʿəṣuf, double, e a locução kəlʾe ʿəṣufāt, twofold. Variantes ዕፅፍት em 9 12 21 38 63 e ዕረፍት em 17 (CSCO510 p.39/PDF56, aparato); a base fica. ለክልኤ ፡ ዘመድ, de dois tipos: Leslau zmd p.638/PDF690. ግብራ, última palavra: nome com sufixo, a sua celebração, ou imperativo, celebra-a; CSCO511 p.40/PDF77 toma o imperativo. Ficou o nome, que fecha a frase de como está escrito; [?]. ቍሩጽ, gravado, como em 5:14.
 
 <a id="j06-n22"></a>
 
@@ -449,7 +449,7 @@ CSCO510 p.34-42/PDF51-59, 6:22. መጽሐፈ ፡ ሕግ ፡ ዘቀዳሚ: ዘቀ
 
 ### J06-N23: Dias de memória
 
-CSCO510 p.34-42/PDF51-59, 6:23. ተዝካር, memória, memorial: Leslau təzkār p.636/PDF688, imagem aberta. ዕለታተ ፡ ጊዜ, dias de tempo: ጊዜ é tempo no glossário; CSCO511 p.40/PDF77 entende estações. Ficou tempo, com [?]. መክፈልት, partes, divisões: Leslau kafala p.276/PDF328, imagem aberta. ለስምዐ ፡ ዓለም, testemunho da eternidade, construto. O sétimo mês tinha sido pulado pela transcrição recebida; reposto pelo impresso (ver abaixo). Transcrição corrigida contra o impresso: recebido ራብዕ ፡ ወበሠርቀ ፡ ወርኅ ፡ ዓሥር, impresso ራብዕ ፡ ወበሠርቀ ፡ ወርኅ ፡ ሳብዕ ፡ ወበሠርቀ ፡ ወርኅ ፡ ዓሥር; CSCO510 p.39/PDF56, linha 10; o aparato numera a quarta ocorrência de ሠርቀ; Leslau sābəʿ p.482/PDF534. Três palavras puladas: e no começo do sétimo mês. Sem elas o verso lista três dos quatro dias de memória.
+CSCO510 p.34-42/PDF51-59, 6:23. ተዝካር, memória, memorial: Leslau təzkār p.636/PDF688, imagem aberta. ዕለታተ ፡ ጊዜ, dias de tempo: ጊዜ é tempo no glossário; Leslau gize p.210/PDF262, imagem aberta, dá time, a time, season, hour, moment, period; CSCO511 p.40/PDF77 entende estações. Ficou tempo, com [?], porque estação também cabe no verbete e no calendário das quatro partes do ano. መክፈልት, partes, divisões: Leslau kafala p.276/PDF328, imagem aberta. ለስምዐ ፡ ዓለም, testemunho da eternidade, construto. O sétimo mês tinha sido pulado pela transcrição recebida; reposto pelo impresso (ver abaixo). Transcrição corrigida contra o impresso: recebido ራብዕ ፡ ወበሠርቀ ፡ ወርኅ ፡ ዓሥር, impresso ራብዕ ፡ ወበሠርቀ ፡ ወርኅ ፡ ሳብዕ ፡ ወበሠርቀ ፡ ወርኅ ፡ ዓሥር; CSCO510 p.39/PDF56, linha 10; o aparato numera a quarta ocorrência de ሠርቀ; Leslau sābəʿ p.482/PDF534. Três palavras puladas: e no começo do sétimo mês. Sem elas o verso lista três dos quatro dias de memória.
 
 <a id="j06-n24"></a>
 
@@ -503,7 +503,7 @@ CSCO510 p.34-42/PDF51-59, 6:31. ተቈርፀ, foi gravado: Leslau qʷaraṣa p.4
 
 ### J06-N32: Trezentos e sessenta e quatro
 
-CSCO510 p.34-42/PDF51-59, 6:32. ወኢያዐርፉ ፡ ዕለተ: causativo de ʿrf, fazer repousar, fazer cessar; Leslau ʾaʿrafa p.69/PDF121, imagem aberta. CSCO511 p.42/PDF79 entende omitir um dia. Ficou fazer cessar, com [?]. ወኢያማስን, 3ms, sujeito não expresso, provavelmente o ano. ይበጽሕ, chegará.
+CSCO510 p.34-42/PDF51-59, 6:32. ወይዕቀቡ: o ወ liga o jussivo à ordem አዝዞሙ; o português marca a ligação com que (ordena ... que guardem), sem e, como em 6:20. ወኢያዐርፉ ፡ ዕለተ: ʾaʿrafa, Leslau p.69/PDF121, imagem aberta: rest, come to rest, cease, make rest, give rest; o verbo tem sentido intransitivo e transitivo, e com o objeto ዕለተ ficou o transitivo, fazer cessar. CSCO511 p.42/PDF79 entende omitir um dia. Variantes no aparato, CSCO510 p.41/PDF58: ያትርፉ em 35, ያተርፉ em 58 e ያኀልፉ em 42 47 (sentidos não conferidos no Leslau nesta revisão). Ficou fazer cessar, com [?]. ወኢያማስን, 3ms, sujeito não expresso, provavelmente o ano. ይበጽሕ, chegará.
 
 <a id="j06-n33"></a>
 

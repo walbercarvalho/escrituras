@@ -497,7 +497,7 @@ Escolhas lexicais, com as imagens dos verbetes abertas em 08/12/2026; a lista co
 - ዓለም: eternidade; ለዓለም, para sempre; ዘለዓለም, eterno, eterna, em 2:33, 6:16 e 6:24; mundo em ኵሉ ፡ ዓለም, 5:25, como em 4:23.
 - ዘርእ: semente, também em 6:4, semente e colheita.
 - ተዝካር: memória, 6:23-29; ዝኩር: lembrado, 6:22. Leslau p.636/PDF688.
-- በዓል ፡ ዘሱባዔ: festa da semana [?], 6:17, singular conservado; በዓለ ፡ ሱባዔያት: festa das semanas, 6:21. ክልኤ ፡ ዕፅፈት: dupla [?], 6:21, família ʿṣf, p.75/PDF127, cabeçalho do verbete não visto.
+- በዓል ፡ ዘሱባዔ: festa da semana [?], 6:17, singular conservado; በዓለ ፡ ሱባዔያት: festa das semanas, 6:21. ክልኤ ፡ ዕፅፈት: dupla, 6:21; Leslau ʿaṣafa p.74/PDF126: kəlʾe ʿəṣufāt, twofold (marca retirada na revisão F49).
 - ኩፋሌሁ ፡ ለመዋዕል: a divisão dos tempos, 6:35, como no prólogo; መክፈልት, partes, 6:23. Leslau kafala p.276/PDF328.
 - ቍሩጽ e ተቈርፀ: gravado, 5:14, 6:21 e 6:31. Leslau qʷaraṣa p.444/PDF496.
 
@@ -617,7 +617,7 @@ Escolhas lexicais do lote, com as imagens dos verbetes abertas em 08/12/2026; a 
 - ከዐወ: derramar, para o sangue (7:23-33) e para as águas do rio (8:12); espalhar em 10:22, ንክዐው ፡ ልሳናቲሆሙ. Leslau kaʿawa p.272/PDF324: pour, spill, spread, disperse.
 - ፀዋግ, ፀዋጋን e ይጸውጉ: cruel, cruéis, ser cruel, 7:29, 11:4 e 10:11; Leslau ḍwg p.153/PDF205.
 - ሰይጣን: Saytan (Satanás), 10:11. መስቴማ: Mastema, 10:8, 11:5, 11:11.
-- ግንፋል: tijolo; ፅቡር: barro; ስዝር: palmo; ምዕራፍ: estádio [?], 10:20-21. Leslau p.197/PDF249, p.546/PDF598 e p.523/PDF575.
+- ግንፋል: tijolo; ፅቡር: barro; ስዝር: palmo; ምዕራፍ: estádio, 10:21 (Leslau maʿarāf p.69/PDF121, medida de comprimento; marca retirada na revisão F49). Leslau p.197/PDF249, p.546/PDF598 e p.523/PDF575.
 - ሀከክ: sedição, 10:30; Leslau hakaka p.216/PDF268.
 - ስብኮ e ስብከዋት: imagem fundida, imagens fundidas, Leslau p.484/PDF536; ግልፍ: imagem esculpida, p.190/PDF242; ጣዖት: ídolo; ምስል: figura. 11:4 e 11:16.
 - ንዋየ ፡ ሐቅል: armas, 11:2; literal instrumentos do campo; Leslau ḥaql p.239/PDF291.
@@ -697,14 +697,14 @@ Escolhas lexicais do lote, com as imagens dos verbetes abertas em 08/12/2026; a 
 - ተአምር: sinais, plural de ትእምርት, 12:17; Leslau p.25/PDF77. መለኮት: divindade, 12:19, p.344/PDF396.
 - ደገመ: repetir [?], 12:27, p.126/PDF178; o verbete não dá copiar.
 - ተማኅፀነ: tomar sob guarda, 12:29, p.335/PDF387.
-- ድርስ: carvalho [?], 13:1 e 13:6, p.144/PDF196; ባላን: balan [?], transliterado, p.96/PDF148.
+- ድርስ: carvalho, 13:1 e 13:6, p.144/PDF196 (em 13:6 está ao lado das oliveiras, o que exclui olive tree); ባላን: balan, transliterado, p.96/PDF148, para não se confundir com ድርስ no mesmo versículo (marcas retiradas na revisão F49).
 - ዓሥራተ ፡ ቀዳሚ: dízimo das primícias, 13:25, como ቀዳሚ ፡ ማእረር, primícias da colheita, 16:13.
 - ቀሠፈ, መቅሠፍት: flagelar, flagelo, 13:13, p.448/PDF500. ሜጠ: fazer voltar, 13:15.
 - ሊባ: sul, 13:19, do grego liba, p.304/PDF356. Na mesma lista ሰሜን fica norte; ver a regra do capítulo 8.
 - ልእክት: criada, 14:23; distinta de አመት, serva, 14:2. ተካየደ: pactuar; em 14:18 Egziabher é o sujeito.
 - ስፍሕ, ስፍሐት: estendido [?], 14:12, 14:17, 14:19; Leslau safḥa p.487/PDF539.
-- ጠሌ, 14:9: cabra [?]; Leslau ṭali p.590/PDF642, goat, kid. መንጤጥ: rola.
-- ምክሳብ: prepúcio [?], 15:23, distinto de ቍልፈት, prepúcio, 15:11 e 15:14.
+- ጠሌ, 14:9: cabra, nome comum da espécie (marca retirada na revisão F49); Leslau ṭali p.590/PDF642, goat, kid. መንጤጥ: rola.
+- ምክሳብ: prepúcio, 15:23 (Leslau maksab p.295/PDF347, foreskin; marca retirada na revisão F49), distinto de ቍልፈት, prepúcio, 15:11 e 15:14.
 - ነፍስት: sexo, 15:26, ሥጋ ፡ ነፍስቱ, a carne do seu sexo; Leslau p.389/PDF441, body, genitals. Distinto de ነፍስ, alma.
 - መላእክት: chefes, 15:20, como መልአክ em 10:8; anjo nos demais lugares.
 - ኅድገት: remissão; ስርየት: perdão, 15:34.
@@ -871,7 +871,7 @@ Escolhas lexicais do lote, com as imagens dos verbetes abertas em 08/12/2026; a 
 - ዘማ: fornicador, 30:8 (Leslau zammā p.640/PDF692 dá a pessoa); ዝሙት é o ato.
 - አርኰሰ: tornar impuro; ገመነ: contaminar; verbos distintos em 30:2-15, como em Lv 20:3.
 - ተምዕዞ: aspirar, 30:16, infinitivo (p.328/PDF380).
-- ድርዮስ: carvalho, 31:2 (Leslau dəryos p.144/PDF196, do grego); o glossário tem ድርስ, carvalho [?], em 13:1.
+- ድርዮስ: carvalho, 31:2 (Leslau dəryos p.144/PDF196, do grego); o glossário tem ድርስ, carvalho, em 13:1.
 - ጽላሌ: escuridão, 31:9 (p.555/PDF607), distinta de sombra.
 - ልጹቅ: unido, 31:16 (p.319/PDF371), jogo com o nome Lewi.
 - ተማኅፀነ: tomar sob guarda, 31:24, a forma de 12:29.
@@ -1222,4 +1222,30 @@ Formas fixadas ou corrigidas na releitura dos capítulos 1 a 5 contra o impresso
 - አርኰሰ: tornar impuro, e ገመነ: contaminar, também no capítulo 2 (2:25-27), onde as duas estavam como profanar.
 - ኀደገ em 3:7 (deixa seu pai e sua mãe): deixar, exceção à regra de abandonar com objeto pessoa, porque não há desamparo nem censura. Aguarda confirmação de Walber.
 
-Pontos levantados e não decididos, para Walber: ካልእ como próximo (4:5) ou companheiro (glossário); ኰነነ como dominar em 1:19-20, 12:20 e 19:28; ነገር como palavra ou relato e ነገረ como contar ou relatar; እዙዝ e ሥሩዕ ambos ordenado em 5:19; estacte [?] no livro todo; profanar ainda em 50.
+Pontos levantados e não decididos, para Walber: ካልእ como próximo (4:5) ou companheiro (glossário); ኰነነ como dominar em 1:19-20 e 12:29 (corrigido na revisão de 6-15: 12:20 tem ይሴለጡ e 19:28 tem ይመብሉ, de መበለ, outras raízes); ነገር como palavra ou relato e ነገረ como contar ou relatar; እዙዝ e ሥሩዕ ambos ordenado em 5:19; estacte [?] no livro todo; profanar ainda em 50.
+
+## Jubileus: revisão dos lotes 6-10 e 11-15, 09/12/2026 (F49, frentes A e C)
+
+Formas fixadas ou corrigidas na releitura dos capítulos 6 a 15 contra o impresso; páginas do Leslau abertas em imagem nesta revisão.
+
+- ውስተ: em, também em 6:7 (em vossas almas[?], antes por vossas almas, que seguia Gênesis 9:5); Leslau wəsta p.620/PDF672 não dá por.
+- ሐዲስ: novo, adjetivo (Leslau ḥaddis p.225/PDF277); em 6:17, para a nova aliança[?]; renovação seria ḥəddāse ou ḥaddəso (p.226/PDF278). A marca fica pela leitura verbal do apoio e por renovei em 6:19.
+- ገምጸ: inclinar-se, 8:15 (Leslau gamaṣa I p.195/PDF247: incline, bend). Antes volta-se, do apoio.
+- ድንጋግ: ribanceira em 8:15, onde margens já traduz ከናፍረ no mesmo versículo; margem em 45:10. Variação por contexto.
+- መርቄ: quente, 8:30, como predicado (Leslau marqe p.473/PDF525: oppressive heat); calor em 6:4.
+- ቱስሕት: mistura, 8:30 (Leslau tusəḥt p.581/PDF633), nome; antes misturada.
+- ውሣጤ, plural ውሣጥያት: partes interiores, 9:8 (Leslau wəsāṭe p.620/PDF672).
+- ወፈጠ: cozer ao fogo, 10:20 (Leslau wafaṭa p.607/PDF659); o ወ é da raiz.
+- መበለ: dominar, também em 10:3 e 10:6 (p.328/PDF380), como 19:28. Raiz distinta de ኰነነ.
+- ሠረወ: extirpar, também em 10:30 (ትሤሮ, serás extirpado, antes arrancado), como 6:12.
+- ድጕር ፡ ዕርፍ: viga do arado, 11:23 e 11:24 (Leslau dəgʷr p.127/PDF179: plough beam). ከተማ ፡ ዕርፍ: ponta do arado, 11:23 (katamā p.298/PDF350). ዕርፍ: arado (ʿərf p.70/PDF122).
+- መትርፍ, particípio de አትረፈ: deixar sobrar, 15:33 (Leslau p.579/PDF631); o suplemento [sobra] saiu.
+- ተናገረ com sufixo de segunda pessoa: ele te falou, 6:11, sujeito não expresso conservado.
+- አኀዘ: começar, com outro verbo (10:1, 10:20); possuir na fórmula de herança ዘይእኅዝ (8:11, 8:12, 8:17, 8:24, 8:29), como o apoio permite (possess); tomar em 8:2 (tomar para si uma cidade), 9:9 e 9:14 (tomar uma parte). Ponto para Walber: unificar tomar e possuir nas partes da terra.
+- ሎቱ ፡ ወለውሉዱ e ለሴም ፡ ወለውሉዱ: para si e para seus filhos, para Sem e para seus filhos; a preposição repetida não cai (L083).
+- -ሰ: porém, também em 8:30 (ሴምሰ), 10:35 (ያፌትሰ) e 15:32.
+- ወ de apódose, depois de oração temporal ou de gerúndio: e (6:1, 8:10, 15:22). Exceção já registrada: ወ jussivo depois de ordem, que (6:20, 6:32).
+
+Transcrição corrigida (F37): 6:18, recebido አማስኑ, impresso አማሰኑ (CSCO510 p.38/PDF55, linha 8, ampliação; lema do aparato አማሰኑ; Leslau māsana p.366/PDF418). O português não muda.
+
+Pontos levantados e não decididos, para Walber: ይክዑ no plural em 8:12 (derramam, sujeito incerto); ኢይክል, terceira pessoa, em 10:8 (não posso); ይትረፉ no plural em 10:9; o relativo እንተ sem par em 8:12 e 8:14; ቅሩብ ፡ ውስተ em 9:4.

@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወከፈለ ፡ ካም ፡ ማእከለ ፡ ውሉዱ ፡ ወወፅአ ፡ ቀዳሚ ፡ መክፈልት ፡ ለኵስ ፡ መንገለ ፡ ጽባሕ ፡ ወዐረቢሁ ፡ ለሜጽሬም ፡ ወዐረቢሁ ፡ ሎቱ ፡ ለፉድ ። ወዐረቢሁ ፡ ሎቱ ፡ ለከናአን ፡ ወመንገለ ፡ ዐረቡ ፡ ባሕር ።
 
-E Kam dividiu entre seus filhos; e a primeira parte saiu para Kus, para o oriente; e a oeste dele, para Metsrem; e a oeste dele, para Fud; e a oeste dele, para Kanaan; e a oeste dele [está] o mar.
+E Kam dividiu entre seus filhos; e a primeira parte saiu para Kus, para o oriente; e a oeste dele, para Metsrem; e a oeste dele, para ele, para Fud; e a oeste dele, para ele, para Kanaan; e a oeste dele [está] o mar.
 
 [Nota J09-N01](#j09-n01)
 
@@ -19,7 +19,7 @@ E Kam dividiu entre seus filhos; e a primeira parte saiu para Kus, para o orient
 
 ወሴምኒ ፡ ከፈለ ፡ ውእቱሂ ፡ ማእከለ ፡ ውሉዱ ፡ ወወፅአ ፡ መክፈልት ፡ ቀዳሚ ፡ ለኤላም ፡ ወለውሉዱ ፡ መንገለ ፡ ጽባሑ ፡ ለጢግሪስ ፡ ፈለግ ፡ እስከ ፡ ሶበ ፡ ይቀርብ ፡ መንገለ ፡ ጽባሐ ፡ ኵላ ፡ ምድረ ፡ እንደኬ ፡ ወበኤርትራ ፡ በእዴሁ ፡ ወማያተ ፡ ዴዳን ፡ ወኵሉ ፡ አድባር ፡ ዘምብሪ ፡ ወኤላ ፡ ወኵሉ ፡ ምድረ ፡ ሱሳን ፡ ወኵሉ ፡ ዘበእደ ፡ ፈርናክ ፡ እስከ ፡ ባሕረ ፡ ኤርትራ ፡ ወእስከ ፡ ጢና ፡ ፈለግ ፡
 
-E Sem também, ele também dividiu entre seus filhos; e a primeira parte saiu para Elam e seus filhos, a leste do rio Tigris, até chegar ao oriente de toda a terra de Endake, e em Ertra, na sua borda, e as águas de Dedan, e todos os montes de Mebri e Ela, e toda a terra de Susan, e tudo o que [está] junto a Farnak, até o mar Ertra e até o rio Tina.
+E Sem também, ele também dividiu entre seus filhos; e a primeira parte saiu para Elam e para seus filhos, a leste do rio Tigris, até chegar ao oriente de toda a terra de Endake, e em Ertra, na sua borda, e as águas de Dedan, e todos os montes de Mebri e Ela, e toda a terra de Susan, e tudo o que [está] junto a Farnak, até o mar Ertra e até o rio Tina.
 
 [Nota J09-N02](#j09-n02)
 
@@ -27,7 +27,7 @@ E Sem também, ele também dividiu entre seus filhos; e a primeira parte saiu pa
 
 ወለአሱርኒ ፡ ወፅአ ፡ መክፈልት ፡ ካልእ ፡ ኵላ ፡ ምድረ ፡ አሱር ፡ ወነነዌ ፡ ወሲናአር ፡ ወሰክ ፡ እስከ ፡ ቅሩበ ፡ እንደኬ ፡ ወየዐርግ ፡ ወደፋ ፡ ፈለግ ፡
 
-E para Asur saiu a segunda parte: toda a terra de Asur, Nanawe, Sinaar e Sak, até perto de Endake; e sobe, e o rio Dafa[?].
+E para Asur também saiu a segunda parte: toda a terra de Asur e Nanawe e Sinaar e Sak, até perto de Endake; e sobe, e o rio Dafa[?].
 
 [Nota J09-N03](#j09-n03)
 
@@ -35,7 +35,7 @@ E para Asur saiu a segunda parte: toda a terra de Asur, Nanawe, Sinaar e Sak, at
 
 ወለአርፋክስድ ፡ ወፅአ ፡ መክፈልት ፡ ሣልስ ፡ ኵላ ፡ ምድረ ፡ ዘደወለ ፡ ከላዴዎን ፡ መንገለ ፡ ጽባሑ ፡ ለኤውፍራጢስ ፡ ዘቅሩብ ፡ ለባሕረ ፡ ኤርትራ ፡ ወኵሉ ፡ ማያተ ፡ ገዳም ፡ እስከ ፡ ቅሩብ ፡ ውስተ ፡ ልሳነ ፡ ባሕር ፡ እንተ ፡ ትኔጽር ፡ መንገለ ፡ ግብጽ ፡ ኵላ ፡ ምድረ ፡ ሊባኖስ ፡ ወሳኒር ፡ ወአማና ፡ እስከ ፡ ቅሩበ ፡ ኤውፍራጢስ ።
 
-E para Arfaksed saiu a terceira parte: toda a terra da região de Kaladewon, a leste do Ewfratis, que [é] perto do mar Ertra, e todas as águas do deserto, até perto da língua do mar que olha para Gebts, toda a terra de Libanos, Sanir e Amana, até perto do Ewfratis.
+E para Arfaksed saiu a terceira parte: toda a terra da região de Kaladewon, a leste do Ewfratis, que [é] perto do mar Ertra, e todas as águas do deserto, até perto da língua do mar que olha para Gebts, toda a terra de Libanos e Sanir e Amana, até perto do Ewfratis.
 
 [Nota J09-N04](#j09-n04)
 
@@ -67,7 +67,7 @@ E Yafet, ele também, dividiu a terra como herança entre seus filhos.
 
 ወወፅአ ፡ መክፈልት ፡ ቀዳሚ ፡ ለጎሜር ፡ መንገለ ፡ ጽባሕ ፡ እምገጸ ፡ ደቡብ ፡ እስከ ፡ ጢና ፡ ፈለግ ። ወበደቡቡ ፡ ለመጎግ ፡ ወፅአ ፡ ኵሉ ፡ ውሣጥያቲሁ ፡ ለደቡብ ፡ እስከ ፡ ይቀርብ ፡ መንገለ ፡ ባሕረ ፡ ሚአት ፡
 
-E a primeira parte saiu para Gomer, para o oriente, a partir da face do norte, até o rio Tina. E ao norte dele saíram para Magog todas as partes interiores[?] do norte, até chegar ao mar Miat.
+E a primeira parte saiu para Gomer, para o oriente, a partir da face do norte, até o rio Tina. E ao norte dele saíram para Magog todas as partes interiores do norte, até chegar ao mar Miat.
 
 [Nota J09-N08](#j09-n08)
 
@@ -75,7 +75,7 @@ E a primeira parte saiu para Gomer, para o oriente, a partir da face do norte, a
 
 ወለማዳይ ፡ ወፅአ ፡ መክፈልት ፡ ከመ ፡ የአኃዝ ፡ እምዐረብ ፡ ለክልኤሆሙ ፡ አኃዊሁ ፡ እስከ ፡ ደሰያት ፡ ወእስከ ፡ ጽነፊሆን ፡ ለደሰያት ፡
 
-E para Maday saiu uma parte, para que tomasse a oeste dos seus dois irmãos, até as ilhas e até as extremidades das ilhas.
+E para Maday saiu uma parte, para que tomasse a partir do ocidente dos seus dois irmãos, até as ilhas e até as extremidades das ilhas.
 
 [Nota J09-N09](#j09-n09)
 
@@ -91,7 +91,7 @@ E para Iyoewan saiu a quarta parte: toda ilha, e as ilhas que [estão] para o la
 
 ወለቶቤልሂ ፡ ወፅአ ፡ መክፈልት ፡ ኃምስ ፡ ማእከለ ፡ ልሳን ፡ እንተ ፡ ትቀርብ ፡ መንገለ ፡ እደ ፡ መክፈልተ ፡ ሉድ ፡ እስከ ፡ ልሳን ፡ ካልእት ፡ ወማዕዶታ ፡ ለልሳን ፡ ካልእት ፡ ውስተ ፡ ልሳን ፡ ሣልስት ።
 
-E para Tobel saiu a quinta parte: o meio da língua que chega ao lado da parte de Lud, até a segunda língua, e o além da segunda língua, até a terceira língua.
+E para Tobel também saiu a quinta parte: o meio da língua que chega ao lado da parte de Lud, até a segunda língua, e o além da segunda língua, até a terceira língua.
 
 [Nota J09-N11](#j09-n11)
 
@@ -99,7 +99,7 @@ E para Tobel saiu a quinta parte: o meio da língua que chega ao lado da parte d
 
 ወለምስክ ፡ ወፅአ ፡ መክፈልት ፡ ሳድስ ፡ ወኵሉ ፡ ማዕዶተ ፡ ልሳን ፡ ዘሣልስት ፡ እስከ ፡ ይቀርብ ፡ ጽባሒሁ ፡ ለጋዲር ።
 
-E para Mesek saiu a sexta parte: todo o além da terceira língua, até chegar ao oriente de Gadir.
+E para Mesek saiu a sexta parte, e todo o além da terceira língua, até chegar ao oriente de Gadir.
 
 [Nota J09-N12](#j09-n12)
 
@@ -123,7 +123,7 @@ E assim os filhos de Noh dividiram para os seus filhos, diante de Noh, seu pai. 
 
 ወይቤሉ ፡ ኵሎሙ ፡ ለይኩን ፡ ወለይኩን ፡ ሎሙ ፡ ወለውሉዶሙ ፡ እስከ ፡ ለዓለም ፡ በትዝምዶሙ ፡ እስከ ፡ አመ ፡ ዕለተ ፡ ደይን ፡ በዘ ፡ ይኴንኖሙ ፡ እግዚአብሔር ፡ አምላክ ፡ በሰይፍ ፡ ወበእሳት ፡ በእንተ ፡ ኵሉ ፡ እከይ ፡ ዘርኵስ ፡ ዘጌጋዮሙ ፡ ዘመልእዋ ፡ ለምድር ፡ አበሳ ፡ ወርኵሰ ፡ ወዝሙተ ፡ ወኃጢአተ ።
 
-E todos disseram: Assim seja, e assim seja, para eles e para os seus filhos, até a eternidade, nas suas linhagens, até o dia do juízo, em que Egziabher Amlak os julgará com espada e com fogo, por todo o mal da impureza dos seus desvios, que encheram a terra de transgressão, impureza, fornicação e pecado.
+E todos disseram: Assim seja, e assim seja, para eles e para os seus filhos, até a eternidade, nas suas linhagens, até o dia do juízo, em que Egziabher Amlak os julgará com espada e com fogo, por todo o mal da impureza dos seus desvios, que encheram a terra de transgressão e impureza e fornicação e pecado.
 
 [Nota J09-N15](#j09-n15)
 
@@ -133,7 +133,7 @@ E todos disseram: Assim seja, e assim seja, para eles e para os seus filhos, at�
 
 ### J09-N01: Partes de Kam
 
-CSCO510 p.57-60/PDF74-77, 9:1. Metsrem e Fud: grafias do impresso; em 7:13 Mesterem. ዐረብ: ocidente, Leslau ʿarab p.69/PDF121.
+CSCO510 p.57-60/PDF74-77, 9:1. Metsrem e Fud: grafias do impresso; em 7:13 Mesterem. ዐረብ: ocidente, Leslau ʿarab p.69/PDF121 (da nota anterior, não reaberto). ሎቱ ፡ ለፉድ e ሎቱ ፡ ለከናአን: o dativo vem dobrado, para ele, para Fud; mantido como está no impresso.
 
 <a id="j09-n02"></a>
 
@@ -175,13 +175,13 @@ CSCO510 p.57-60/PDF74-77, 9:7. Comparado com o apoio CSCO511 p.56-58/PDF93-95: s
 
 ### J09-N08: Partes interiores do norte
 
-CSCO510 p.57-60/PDF74-77, 9:8. ውሣጥያት: partes interiores [?], verbete não localizado no Leslau nesta sessão; o apoio dá central parts. ደቡብ: norte, regra de 8:12. ለጎሜር e ለመጎግ mantidos como recebidos, ver conferência. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Nomes escritos pela regra única do glossário, primeira ordem a e sexta ordem pronunciada e, revista na finalização de 08/12/2026.
+CSCO510 p.57-60/PDF74-77, 9:8. ውሣጥያት: partes interiores; Leslau wəsṭ p.620/PDF672, imagem aberta: wəsāṭe, plural wəsāṭəyāt, interior, inside, middle, innermost, recess; o verbete registra também a grafia com ś, ውሥጥ. O apoio dá central parts. ደቡብ: norte, regra de 8:12. ለጎሜር e ለመጎግ mantidos como recebidos, ver conferência. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Nomes escritos pela regra única do glossário, primeira ordem a e sexta ordem pronunciada e, revista na finalização de 08/12/2026.
 
 <a id="j09-n09"></a>
 
 ### J09-N09: A oeste dos irmãos
 
-CSCO510 p.57-60/PDF74-77, 9:9. CSCO511 p.57/PDF94 lê do mesmo modo; marca retirada depois da comparação. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.57-60/PDF74-77, 9:9. CSCO511 p.57/PDF94 traduz on the west of, sem o from; marca retirada depois da comparação. እምዐረብ: a partir do ocidente, com እም, como em 9:8. Leitura alternativa, da análise: tomar a oeste, para os dois irmãos. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j09-n10"></a>
 
@@ -199,25 +199,25 @@ CSCO510 p.57-60/PDF74-77, 9:11. Comparado com o apoio CSCO511 p.56-58/PDF93-95: 
 
 ### J09-N12: Sem escolha difícil
 
-CSCO510 p.57-60/PDF74-77, 9:12. Comparado com o apoio CSCO511 p.56-58/PDF93-95: sem diferença de sentido que pedisse ajuste. Transcrição corrigida contra o impresso: recebido ወለስምክ, impresso ወለምስክ; CSCO510 p.59/PDF76, linha 5, ampliação; lema do aparato ምስክ. Letras trocadas: ም vem antes de ስ. Nome próprio.
+CSCO510 p.57-60/PDF74-77, 9:12. Comparado com o apoio CSCO511 p.56-58/PDF93-95: sem diferença de sentido que pedisse ajuste. ወኵሉ ፡ ማዕዶተ: o ወ está no impresso e só o ms 12 o omite (CSCO511 p.57/PDF94, nota de 9:12, que o verte por namely); fica e. Transcrição corrigida contra o impresso: recebido ወለስምክ, impresso ወለምስክ; CSCO510 p.59/PDF76, linha 5, ampliação; lema do aparato ምስክ. Letras trocadas: ም vem antes de ስ. Nome próprio.
 
 <a id="j09-n13"></a>
 
 ### J09-N13: Kamaturi
 
-CSCO510 p.57-60/PDF74-77, 9:13. ዘከማቱሪ mantido como recebido, ver conferência; o apoio lê Kamaturi.
+CSCO510 p.57-60/PDF74-77, 9:13. ዘከማቱሪ mantido como recebido, ver conferência; o apoio lê Kamaturi. ወፅአ ፡ በዑፃዌ ፡ ርስት ፡ ሎቱ: o verbo e ሎቱ estão no singular, com sujeito plural (ደሰያት); o português concorda o verbo no plural, saíram, e traz ሎቱ como está, para ele. Os mss 12 17 21 63 trazem o plural, que se esperaria; o apoio julga o singular textualmente duvidoso (CSCO511 p.57/PDF94, nota de 9:13).
 
 <a id="j09-n14"></a>
 
 ### J09-N14: Juramento
 
-CSCO510 p.57-60/PDF74-77, 9:14. Abaixo, a nota da conferência sobre ኃ e ኀ.
+CSCO510 p.59/PDF76, linhas 10-13 do texto, imagem ampliada nesta revisão. ወአምሐለ: causativo, fez jurar. በመርገም ፡ ረጊሞ: com maldição, amaldiçoando. የአኀዝ: o impresso traz ኀ aqui e ኃ em 9:9 (የአኃዝ); o aparato registra ይእኀዝ como variante nos dois lugares (p.58/PDF75 e p.59/PDF76). Grafias do mesmo verbo, sem efeito no sentido.
 
 <a id="j09-n15"></a>
 
 ### J09-N15: Sem escolha difícil
 
-CSCO510 p.57-60/PDF74-77, 9:15. Comparado com o apoio CSCO511 p.56-58/PDF93-95: sem diferença de sentido que pedisse ajuste.
+CSCO510 p.57-60/PDF74-77, 9:15. Comparado com o apoio CSCO511 p.56-58/PDF93-95: sem diferença de sentido que pedisse ajuste. ለይኩን ፡ ወለይኩን: jussivo, literalmente seja, e seja; assim seja é o sentido da fórmula, como no apoio (CSCO511 p.58/PDF95: So be it). ሎሙ: para eles.
 
 ## Termos novos enviados ao glossário
 

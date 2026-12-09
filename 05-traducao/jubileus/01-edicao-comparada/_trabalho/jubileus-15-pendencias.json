@@ -11,19 +11,10 @@
   {
     "material": "Jubileus",
     "testemunho": "Ge’ez CSCO510",
-    "unidade": "15:23",
-    "original": "ወገብረ ፡ አብርሃም ፡ በከመ ፡ ይቤሎ ፡ እግዚአብሔር ፡ ወነሥአ ፡ ይስማዔልሃ ፡ ወልዶ ፡ ወኵሎ ፡ ልደ ፡ ቤቱ ፡ ወዘሂ ፡ በወርቅ ፡ ተሣየጠ ፡ ኵሎ ፡ ሮሰ ፡ ዘውስተ ፡ ቤቱ ፡ ወከሰበ ፡ ሥጋ ፡ ምክሳቦሙ ።",
-    "proposta": "E Abreham fez como Egziabher lhe dissera; e tomou Yesmael, seu filho, e todos os nascidos da sua casa, e também o que comprara com ouro, todo macho que [havia] na sua casa, e circuncidou a carne do prepúcio[?] deles.",
-    "motivo": "CSCO510 p.87-93/PDF104-110, 15:23. ምክሳቦሙ, de ምክሳብ, distinto de ቍልፈት de 15:11 e 15:14: prepúcio[?]. CSCO511 p.91/PDF128 traduz foreskins, mas nota que o termo etíope significa, de fato, circuncisão. Fica [?].",
-    "nota": "J15-N23"
-  },
-  {
-    "material": "Jubileus",
-    "testemunho": "Ge’ez CSCO510",
     "unidade": "15:25",
     "original": "ወዝሕግ ፡ ለኵሉ ፡ ትውልድ ፡ ዘለዓለም ፡ ወአልቦ ፡ ክስበተ ፡ መዋዕል ። ወአልቦ ፡ ተዐድዎ ፡ አሐተ ፡ ዕለተ ፡ እምሰማኒ ፡ መዋዕል ፡ እስመ ፡ ሥርዓት ፡ ዘለዓለም ፡ ውእቱ ፡ ሥሩዕ ፡ ወጽሑፍ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ።",
     "proposta": "E esta lei [é] para todas as gerações, eterna, e não há circuncisão de dias[?]; e não há ultrapassar um dia dos oito dias, pois é ordenação eterna, ordenada e escrita nas tábuas do céu.",
-    "motivo": "CSCO510 p.87-93/PDF104-110, 15:25. ክስበተ ፡ መዋዕል: literal circuncisão de dias. CSCO511 p.91/PDF128 traduz igual; a versão latina omite a oração por haplografia, e alguns manuscritos trazem variante com sentido de fechamento. Fica [?]. ተዐድዎ: ultrapassar (Leslau p.56/PDF108).",
+    "motivo": "CSCO510 p.87-93/PDF104-110, 15:25. ክስበተ ፡ መዋዕል: literal circuncisão de dias. CSCO511 p.91/PDF128 traduz igual, there is no circumcising of days; a versão latina omite a oração por haplografia. Aparato CSCO510 p.90/PDF107: ክስበተ]ክትረተ 9 12 17 21 35c 42c 44 63; ካዕበት ፡ ዘ 58. O apoio registra que Charles entende ክትረት como fechamento e que Berger adota essa variante, que desfaz o jogo de palavras com circuncidar. O sentido de circuncisão de dias não está fixado. Fica [?]. ተዐድዎ: ultrapassar (Leslau p.56/PDF108).",
     "nota": "J15-N25"
   },
   {
@@ -31,26 +22,8 @@
     "testemunho": "Ge’ez CSCO510",
     "unidade": "15:32",
     "original": "ወዲበ ፡ እስራኤልሰ ፡ ኢያስለጠ ፡ ወኢመነሂ ፡ መልአከ ፡ ወመንፈሰ ። እስመ ፡ ውእቱ ፡ ባሕቲቱ ፡ መኰንኖሙ ፡ ወውእቱ ፡ የዐቅቦሙ ፡ ወይትኀሠሦሙ ፡ እምእደ ፡ መላእክቲሁ ፡ ወእምነ ፡ መናፍስቲሁ ፡ ወእምእደ ፡ ኵሉ ፡ ወኵሉ ፡ ትእዛዛቲሁ ፡ ከመ ፡ ይዕቀቦሙ ፡ ወይባርኮሙ ፡ ወይኩንዎ ፡ ሎቱ ፡ ወውእቱ ፡ ይኩኖሙ ፡ ሎሙ ፡ እምይእዜ ፡ ወእስከ ፡ ለዓለም ።",
-    "proposta": "Mas sobre Esrael não deu poder a ninguém, nem anjo nem espírito; pois só ele [é] o governante deles, e ele os guarda e os requer da mão dos seus anjos, dos seus espíritos e da mão de todos, e todos os seus mandamentos[?], para que os guarde e os abençoe, e sejam dele, e ele seja deles, desde agora e para sempre.",
-    "motivo": "CSCO510 p.87-93/PDF104-110, 15:32. ወኵሉ ፡ ትእዛዛቲሁ: e todos os seus mandamentos, ligação incerta com a frase. CSCO511 p.93-94/PDF130-131 traduz his powers, com Dillmann, Lexicon 793-94; os manuscritos que entenderam mandamentos puseram o verbo no plural. Fica mandamentos[?].",
+    "proposta": "E sobre Esrael, porém, não deu poder a ninguém, nem anjo nem espírito; pois só ele [é] o governante deles, e ele os guarda e os requer da mão dos seus anjos, e dos seus espíritos, e da mão de todos, e todos os seus mandamentos[?], para que os guarde e os abençoe, e sejam dele, e ele seja deles, desde agora e para sempre.",
+    "motivo": "CSCO510 p.87-93/PDF104-110, 15:32. ወኵሉ ፡ ትእዛዛቲሁ: e todos os seus mandamentos, ligação incerta com a frase. CSCO511 p.93-94/PDF130-131 traduz his powers, com Dillmann, Lexicon 793-94; os manuscritos que entenderam mandamentos puseram o verbo no plural. Leslau ʾazzaza p.53/PDF105, col. b: təʾzāz, commandment, decree, command, edict, law, ordinance, order, precept; o verbete não dá poder. Aparato CSCO510 p.92/PDF109: ወኵሉ ፡ ትእዛዛቲሁ] om. 12; ይዕቀቦሙ]ይዕቀቡ 20 25 35 39 42 44 47 48 58, que eles guardem, a leitura dos copistas que entenderam mandamentos. Fica mandamentos[?].",
     "nota": "J15-N32"
-  },
-  {
-    "material": "Jubileus",
-    "testemunho": "Ge’ez CSCO510",
-    "unidade": "15:33",
-    "original": "ወይእዜኒ ፡ አነ ፡ እዜንወከ ፡ ከመ ፡ በዛቲ ፡ ሥርዓት ፡ ይሔስዉ ፡ ውሉደ ፡ እስራኤል ፡ ወኢይከስቡ ፡ ውሉዶሙ ፡ በከመ ፡ ኵሉ ፡ ዝሕግ ፡ እስመ ፡ እምሥጋ ፡ ክስበቶሙ ፡ ይከውኑ ፡ መትርፋነ ፡ ውስተ ፡ ክስበተ ፡ ውሉዶሙ ፡ ወኵሎሙ ፡ ውሉደ ፡ ቤልአር ፡ የኀድጉ ፡ ውሉዶሙ ፡ ዘእንበለ ፡ ክስበት ፡ በከመ ፡ ተወልዱ ።",
-    "proposta": "E agora eu te anuncio que os filhos de Esrael negarão esta ordenação e não circuncidarão os seus filhos conforme toda esta lei; pois da carne da sua circuncisão deixarão [sobra][?] na circuncisão dos seus filhos. E todos os filhos de Belar deixarão os seus filhos sem circuncisão, como nasceram.",
-    "motivo": "CSCO510 p.87-93/PDF104-110, 15:33. መትርፋነ: Leslau matrəf p.579/PDF631, particípio de ʾatrafa, deixar sobrar. Deixarão [sobra][?] na circuncisão. CSCO511 p.93/PDF130: leave some of the flesh. ይሔስዉ: negarão (Leslau ḥassawa p.245/PDF297). ቤልአር: Belar, como impresso (Leslau bəryāl p.108/PDF160).",
-    "nota": "J15-N33"
-  },
-  {
-    "material": "Jubileus",
-    "testemunho": "Ge’ez CSCO510",
-    "unidade": "15:34",
-    "original": "ወትከውን ፡ መዓት ፡ ላዕለ ፡ ውሉደ ፡ እስራኤል ፡ ዐባይ ፡ እምኀበ ፡ እግዚአብሔር ፡ እስመ ፡ ኀደጉ ፡ ኪዳኖ ፡ ወእምቃሉ ፡ ተግኅሡ ፡ ወወሐኩ ፡ ወፀረፉ ፡ በከመ ፡ ኢገብሩ ፡ ሥርዓቶ ፡ ለዝ ፡ ትእምርት ። እስመ ፡ ገብሩ ፡ ነፍሳቲሆሙ ፡ ከመ ፡ አሕዛብ ፡ ለሰስሎ ፡ ወለተሠርዎ ፡ እምድር ፡ ወአልቦ ፡ እንከ ፡ ሎሙ ፡ ኅድገተ ፡ ወስርየተ ፡ ከመ ፡ ይስረይ ፡ ወይትኀደጉ ፡ እምኵሉ ፡ ኀጢአት ፡ ለስሕተተ ፡ ዛቲ ፡ ዘለዓለም ።",
-    "proposta": "E haverá grande ira sobre os filhos de Esrael da parte de Egziabher, porque abandonaram a sua aliança, e se afastaram da sua palavra, e provocaram e blasfemaram, porque não fizeram a ordenação deste sinal. Pois fizeram as suas almas como as nações, para serem removidos e extirpados da terra; e não há mais para eles remissão nem perdão, para que seja perdoado e sejam remitidos de todo pecado, pelo erro desta [ordenação] eterna[?].",
-    "motivo": "CSCO510 p.87-93/PDF104-110, 15:34. ለስሕተተ ፡ ዛቲ ፡ ዘለዓለም: ስሕተተ está em construto com o demonstrativo feminino: erro desta [coisa] que é eterna. O primeiro português pôs erro eterno; corrigido. O suplemento ordenação segue ሥርዓት do mesmo versículo e fica [?]. CSCO511 p.94/PDF131: literally the violation of this which is forever. ነፍሳቲሆሙ: suas almas, plural de ነፍስ; o apoio nota, com Dillmann, que não é o plural de ነፍስት. Leslau registra nafsāt (L) também como corpo; ver 15:26. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ትእምርተ, impresso ትእምርት; CSCO510 p.93/PDF110, linha 1, ampliação; lema do aparato ትእምርት (-ተ 12). Última letra ት, igual à do início da palavra; a forma recebida é a do manuscrito 12. Transcrição corrigida contra o impresso: recebido እምኩሉ, impresso እምኵሉ; CSCO510 p.93/PDF110, linha 3, ampliação; sem lema no aparato. Terceira letra ኵ, igual à de ኵሉ no capítulo, diferente do ኩ de ይኩን.",
-    "nota": "J15-N34"
   }
 ]

@@ -1,0 +1,848 @@
+[
+  {
+    "cap": "11-A",
+    "indice": 0,
+    "unidade": "11:2",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "irmão, a derramar",
+    "novo": "irmão, e a derramar"
+  },
+  {
+    "cap": "11-A",
+    "indice": 1,
+    "unidade": "11:2",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "terra, a comer",
+    "novo": "terra, e a comer"
+  },
+  {
+    "cap": "11-A",
+    "indice": 2,
+    "unidade": "11:2",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "sangue, a construir cidades fortes, muralha e torre",
+    "novo": "sangue, e a construir cidades fortes e muralha e torre"
+  },
+  {
+    "cap": "11-A",
+    "indice": 3,
+    "unidade": "11:2",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": ", a exaltar-se um homem",
+    "novo": ", e a exaltar-se um homem"
+  },
+  {
+    "cap": "11-A",
+    "indice": 4,
+    "unidade": "11:2",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": ", a estabelecer o começo",
+    "novo": ", e a estabelecer o começo"
+  },
+  {
+    "cap": "11-A",
+    "indice": 5,
+    "unidade": "11:2",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "o mal, para adquirir armas",
+    "novo": "o mal e para adquirir armas"
+  },
+  {
+    "cap": "11-A",
+    "indice": 6,
+    "unidade": "11:2",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "ጥቅም: muralha. O apoio dá weapons.",
+    "novo": "ጥቅም: muralha; o apoio dá walls (CSCO511 p.64/PDF101, aberto nesta revisão: fortified cities, walls, and towers; weapons é ንዋየ ፡ ሐቅል)."
+  },
+  {
+    "cap": "11-A",
+    "indice": 7,
+    "unidade": "11:3",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "e chamou o nome dela",
+    "novo": "e nomeou o nome dela"
+  },
+  {
+    "cap": "11-A",
+    "indice": 8,
+    "unidade": "11:4",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "imagem esculpida, figura e impureza",
+    "novo": "imagem esculpida e figura e impureza"
+  },
+  {
+    "cap": "11-A",
+    "indice": 9,
+    "unidade": "11:4",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "transgressões, impureza e transgressão",
+    "novo": "transgressões e impureza e transgressão"
+  },
+  {
+    "cap": "11-A",
+    "indice": 10,
+    "unidade": "11:4",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "A repetição transgressões, impureza e transgressão fica.",
+    "novo": "A repetição transgressões e impureza e transgressão fica."
+  },
+  {
+    "cap": "11-A",
+    "indice": 11,
+    "unidade": "11:5",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "todo desvio, pecado e toda transgressão",
+    "novo": "todo desvio e pecado e toda transgressão"
+  },
+  {
+    "cap": "11-A",
+    "indice": 12,
+    "unidade": "11:5",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "para destruir, para fazer perecer e para derramar",
+    "novo": "para destruir e para fazer perecer e para derramar"
+  },
+  {
+    "cap": "11-A",
+    "indice": 13,
+    "unidade": "11:8",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "para adivinhar e tirar presságios",
+    "novo": "para adivinhar e para tirar presságios"
+  },
+  {
+    "cap": "11-A",
+    "indice": 14,
+    "unidade": "11:13",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "se conseguiam salvar",
+    "novo": "se conseguiram salvar"
+  },
+  {
+    "cap": "11-A",
+    "indice": 15,
+    "unidade": "11:21",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "corvos se voltavam",
+    "novo": "corvos se voltaram"
+  },
+  {
+    "cap": "11-A",
+    "indice": 16,
+    "unidade": "11:23",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "não temeram mais a face",
+    "novo": "não temiam mais a face"
+  },
+  {
+    "cap": "11-A",
+    "indice": 17,
+    "unidade": "11:24",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "não temeram mais as aves",
+    "novo": "não temiam mais as aves"
+  },
+  {
+    "cap": "11-S",
+    "indice": 0,
+    "unidade": "11:15",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "antes que a sua filha concebesse um filho",
+    "novo": "antes que fosse concebido o filho de sua filha"
+  },
+  {
+    "cap": "11-S",
+    "indice": 1,
+    "unidade": "11:15",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "sem diferença de sentido que pedisse ajuste.",
+    "novo": "sem diferença de sentido que pedisse ajuste. Revisão de 09/12/2026: ይፀነስ é o imperfeito de taḍansa, ser concebido (Leslau ḍansa p.151/PDF203, imagem aberta), 3ª pessoa masculina; o sujeito é ወልደ ፡ ወለቱ, o filho da filha dele, como no apoio (before his daughter's son was conceived). O rascunho dizia antes que a sua filha concebesse um filho, leitura de Gênesis e do ms. 38, que tem ትፀነስ (aparato de CSCO510 p.70/PDF87)."
+  },
+  {
+    "cap": "12-A",
+    "indice": 0,
+    "unidade": "12:6",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "que me ordenou servir",
+    "novo": "que me ordenaram servir"
+  },
+  {
+    "cap": "12-A",
+    "indice": 1,
+    "unidade": "12:19",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "E orou naquela noite",
+    "novo": "E orou nesta noite"
+  },
+  {
+    "cap": "12-A",
+    "indice": 2,
+    "unidade": "12:21",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "e que eu não ande no erro",
+    "novo": "e que [ele] não ande no erro"
+  },
+  {
+    "cap": "12-A",
+    "indice": 3,
+    "unidade": "12:21",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "o ። está depois de ወጸልዮ, na linha seguinte.",
+    "novo": "o ። está depois de ወጸልዮ, na linha seguinte. ወኢይሖር: terceira pessoa, como ይግበር; o sujeito é o servo, isto é, Abram falando de si. CSCO511 p.72/PDF109 traduz May I not proceed, em primeira pessoa; o impresso não traz essa forma (aparato de 12:21, CSCO510 p.75/PDF92)."
+  },
+  {
+    "cap": "12-A",
+    "indice": 4,
+    "unidade": "12:22",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "orar, eis que a palavra",
+    "novo": "orar, e eis que a palavra"
+  },
+  {
+    "cap": "12-A",
+    "indice": 5,
+    "unidade": "12:22",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "da tua terra, da tua linhagem e da casa de teu pai",
+    "novo": "da tua terra, e da tua linhagem, e da casa de teu pai"
+  },
+  {
+    "cap": "12-A",
+    "indice": 6,
+    "unidade": "12:24",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "para ti, para teu filho, para o filho de teu filho e para toda a tua descendência",
+    "novo": "para ti, e para teu filho, e para o filho de teu filho, e para toda a tua descendência"
+  },
+  {
+    "cap": "12-A",
+    "indice": 7,
+    "unidade": "12:26",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "a boca dele, os ouvidos dele e os lábios dele",
+    "novo": "a boca dele e os ouvidos dele e os lábios dele"
+  },
+  {
+    "cap": "12-A",
+    "indice": 8,
+    "unidade": "12:29",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "clemência, misericórdia e favor",
+    "novo": "clemência e misericórdia e favor"
+  },
+  {
+    "cap": "13-A",
+    "indice": 0,
+    "unidade": "13:6",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "árvores de balan[?]",
+    "novo": "árvore de balan[?]"
+  },
+  {
+    "cap": "13-A",
+    "indice": 1,
+    "unidade": "13:8",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "neste monte, que o invocou",
+    "novo": "neste monte, e o invocou"
+  },
+  {
+    "cap": "13-A",
+    "indice": 2,
+    "unidade": "13:12",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "sete invernos depois de Kebron",
+    "novo": "em sete invernos depois de Kebron"
+  },
+  {
+    "cap": "13-A",
+    "indice": 3,
+    "unidade": "13:15",
+    "campo": "portugues",
+    "tipo": "colchetes",
+    "antigo": "E ele foi ao lugar",
+    "novo": "E [ele] foi ao lugar"
+  },
+  {
+    "cap": "13-A",
+    "indice": 4,
+    "unidade": "13:16",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "Duas palavras puladas na repetição: tu, Egziabher.",
+    "novo": "Duas palavras puladas na repetição: tu, Egziabher. አርብዓ ፡ ወአሐዱ ፡ ኢዮቤልዎን: cardinal com plural no ge’ez (quarenta e um jubileus); o português dá o ordinal singular, quadragésimo primeiro jubileu, como CSCO511 p.78/PDF115 (this forty-first jubilee; a nota de VanderKam lê o ዝ de በዝ como artigo grego)."
+  },
+  {
+    "cap": "13-A",
+    "indice": 5,
+    "unidade": "13:18",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "E pesou-lhe no seu coração que o filho de seu irmão se separasse dele, pois não tinha filhos.",
+    "novo": "E pesou-lhe no seu coração porque o filho de seu irmão se separou dele, pois não tinha filhos."
+  },
+  {
+    "cap": "13-A",
+    "indice": 6,
+    "unidade": "13:20",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "da terra, também a tua descendência",
+    "novo": "da terra, e também a tua descendência"
+  },
+  {
+    "cap": "13-A",
+    "indice": 7,
+    "unidade": "13:28",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "chegou a ele, prostrou-se diante dele e disse",
+    "novo": "chegou a ele, e prostrou-se diante dele e disse"
+  },
+  {
+    "cap": "13-A",
+    "indice": 8,
+    "unidade": "13:28",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e o despojo seja teu",
+    "novo": "e o despojo, porém, seja teu"
+  },
+  {
+    "cap": "13-A",
+    "indice": 9,
+    "unidade": "13:28",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "sem diferença de sentido que pedisse ajuste.",
+    "novo": "sem diferença de sentido que pedisse ajuste. ወምህርካሁሰ: -ሰ, porém (como 3:35). O sufixo -ሁ de ምህርካሁ (dele; o ms. 17 tem -ካሁሙ, deles, e o 21 tem -ካ, segundo o aparato de CSCO510 p.82/PDF99) não tem referente claro no versículo e não foi traduzido; CSCO511 p.83/PDF120 dá their booty."
+  },
+  {
+    "cap": "13-A",
+    "indice": 10,
+    "unidade": "13:29",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "E Abram lhe disse: Levanto",
+    "novo": "E Abram lhe disse a ele: Levanto"
+  },
+  {
+    "cap": "13-A",
+    "indice": 11,
+    "unidade": "13:29",
+    "campo": "portugues",
+    "tipo": "análise não seguida",
+    "antigo": "para que não digas: Eu enriqueci Abram",
+    "novo": "para que não estejas dizendo: Eu enriqueci Abram"
+  },
+  {
+    "cap": "13-A",
+    "indice": 12,
+    "unidade": "13:25",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "Posição do colchete: o divisor fica dentro do trecho suprido.",
+    "novo": "Posição do colchete: o divisor fica dentro do trecho suprido. ከመ ፡ የአኀዝዋ: o sufixo é feminino (-ዋ) e o referente não está claro; o português dá o possuam, sem marcar o gênero. O aparato de CSCO510 p.82/PDF99 registra variantes do sufixo (entre elas -ዎ, masculino, nos mss. 35 39 58; leitura do aparato sem segurança total na imagem)."
+  },
+  {
+    "cap": "13-S",
+    "indice": 0,
+    "unidade": "13:6",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "videiras, figueiras, romãzeiras, árvore de balan[?], carvalho, terebinto, árvores de oliva, cedro, cipreste, libanos[?] e todas",
+    "novo": "videiras, e figueiras, e romãzeiras, árvore de balan[?], e carvalho, e terebinto, e árvores de oliva, e cedro, e cipreste, e libanos[?], e todas"
+  },
+  {
+    "cap": "13-S",
+    "indice": 1,
+    "unidade": "13:14",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "em ovelhas, em bois, em jumentos, em cavalos, em camelos, em servos, em servas, em prata e em ouro",
+    "novo": "em ovelhas, e em bois, e em jumentos, e em cavalos, e em camelos, e em servos, e em servas, e em prata, e em ouro"
+  },
+  {
+    "cap": "13-S",
+    "indice": 2,
+    "unidade": "13:23",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Sadom, Adama e Seboem",
+    "novo": "Sadom, e Adama, e Seboem"
+  },
+  {
+    "cap": "13-S",
+    "indice": 3,
+    "unidade": "13:26",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "da semente, do vinho, do azeite, dos bois e das ovelhas",
+    "novo": "da semente, e do vinho, e do azeite, e dos bois, e das ovelhas"
+  },
+  {
+    "cap": "14-A",
+    "indice": 0,
+    "unidade": "14:2",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "E eu vou sem filhos",
+    "novo": "E eu, porém, vou sem filhos"
+  },
+  {
+    "cap": "14-A",
+    "indice": 1,
+    "unidade": "14:9",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "um novilho de três anos, uma cabra[?] de três anos, uma ovelha de três anos, uma rola e uma pomba",
+    "novo": "um novilho de três anos, e uma cabra[?] de três anos, e uma ovelha de três anos, e uma rola e uma pomba"
+  },
+  {
+    "cap": "14-A",
+    "indice": 2,
+    "unidade": "14:11",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e as aves não despedaçou",
+    "novo": "e as aves, porém, não despedaçou"
+  },
+  {
+    "cap": "14-A",
+    "indice": 3,
+    "unidade": "14:18",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "os Qenews, os Qenezews, os Qedmonews, os Ferezews, os Rafeyan, os Fakarews, os Ewews, os Amorews, os Kananews, os Gergesews e os Iyabusews",
+    "novo": "os Qenews, e os Qenezews, e os Qedmonews, e os Ferezews, e os Rafeyan, e os Fakarews, e os Ewews, e os Amorews, e os Kananews, e os Gergesews, e os Iyabusews"
+  },
+  {
+    "cap": "14-A",
+    "indice": 4,
+    "unidade": "14:19",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "os estendidos[?], as aves, o sacrifício deles e a libação deles",
+    "novo": "os estendidos[?], e as aves, e o sacrifício deles, e a libação deles"
+  },
+  {
+    "cap": "14-A",
+    "indice": 5,
+    "unidade": "14:21",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e ela não dava à luz",
+    "novo": "e ela, porém, não dava à luz"
+  },
+  {
+    "cap": "14-A",
+    "indice": 6,
+    "unidade": "14:23",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "O aparato de CSCO510 (imagem ampliada) apoia criada dela; o texto não foi trocado.",
+    "novo": "Aparato de CSCO510 p.86/PDF103, 14:23: ለአኪታ aparece como ለአኪት (9), ልእክታ (20, 35), ልእክተ (21), ላእኪታ (38, 39, 44, 48) e ለአኪተ (42, 47); em 14:22, onde o texto tem ልእክትየ, vários manuscritos (9, 12, 39, 44, 48, 58, 63) leem ለአኪትየ. A forma parece variante gráfica de ልእክት, criada, com o sufixo -ha (ልእክታ, a criada dela); não foi conferida no Leslau. O texto não foi trocado."
+  },
+  {
+    "cap": "15-A",
+    "indice": 0,
+    "unidade": "15:2",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "um boi, um carneiro e uma ovelha",
+    "novo": "um boi, e um carneiro, e uma ovelha"
+  },
+  {
+    "cap": "15-A",
+    "indice": 1,
+    "unidade": "15:3",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Saday. Sê agradável diante de mim e sê íntegro;",
+    "novo": "Saday. E sê agradável diante de mim e sê íntegro;"
+  },
+  {
+    "cap": "15-A",
+    "indice": 2,
+    "unidade": "15:20",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "o abençoarei, o farei crescer e o multiplicarei muito",
+    "novo": "o abençoarei, e o farei crescer, e o multiplicarei muito"
+  },
+  {
+    "cap": "15-A",
+    "indice": 3,
+    "unidade": "15:22",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "com ele, Egziabher subiu",
+    "novo": "com ele, e Egziabher subiu"
+  },
+  {
+    "cap": "15-A",
+    "indice": 4,
+    "unidade": "15:26",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "para ser destruído, para perecer da terra e para ser extirpado da terra",
+    "novo": "para ser destruído, e para perecer da terra, e para ser extirpado da terra"
+  },
+  {
+    "cap": "15-A",
+    "indice": 5,
+    "unidade": "15:30",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Pois Yesmael, os filhos dele, os irmãos dele e Esaw,",
+    "novo": "Pois Yesmael, e os filhos dele, e os irmãos dele, e Esaw,"
+  },
+  {
+    "cap": "15-A",
+    "indice": 6,
+    "unidade": "15:30",
+    "campo": "nota",
+    "tipo": "análise não seguida",
+    "antigo": "sem diferença de sentido que pedisse ajuste.",
+    "novo": "sem diferença de sentido que pedisse ajuste. ኢያቅረቦ tem o sufixo de objeto no singular (-ቦ, o), enquanto ወኢኀረየ ፡ ቦሙ traz o plural (-ሙ, os); a análise marcou o singular e o português usa os nos dois verbos, para retomar a lista de nomes. CSCO511 p.93/PDF130 traz a lista como objeto único de did not draw near to himself."
+  },
+  {
+    "cap": "15-A",
+    "indice": 7,
+    "unidade": "15:32",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Mas sobre Esrael não deu poder a ninguém, nem anjo nem espírito",
+    "novo": "E sobre Esrael, porém, não deu poder a ninguém, nem anjo nem espírito"
+  },
+  {
+    "cap": "15-A",
+    "indice": 8,
+    "unidade": "15:32",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "da mão dos seus anjos, dos seus espíritos e da mão de todos",
+    "novo": "da mão dos seus anjos, e dos seus espíritos, e da mão de todos"
+  },
+  {
+    "cap": "15-A",
+    "indice": 9,
+    "unidade": "15:34",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "para que seja perdoado e sejam remitidos de todo pecado",
+    "novo": "para que perdoe e sejam remitidos de todo pecado"
+  },
+  {
+    "cap": "15-A",
+    "indice": 10,
+    "unidade": "15:34",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "diferente do ኩ de ይኩን.",
+    "novo": "diferente do ኩ de ይኩን. ይስረይ: forma ativa, 3ª pessoa do singular (Leslau saraya p.515/PDF567: yəsri; o passivo é tasarya), sem sujeito expresso: para que perdoe; CSCO511 p.94/PDF131 traduz o passivo, should be pardoned. ይትኀደጉ, com ተ, é o passivo plural."
+  },
+  {
+    "cap": "15-A",
+    "indice": 11,
+    "unidade": "15:3",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "sem diferença de sentido que pedisse ajuste.",
+    "novo": "sem diferença de sentido que pedisse ajuste. Forma impressa da quarta palavra: እምላከ, com እ inicial (CSCO510 p.87/PDF104, linha 8, ampliação, comparada com o እ de እግዚአብሔር na mesma linha); o lema do aparato e a forma recebida têm አምላከ; fica a forma recebida, como no Amlak do glossário."
+  },
+  {
+    "cap": "15-A",
+    "indice": 12,
+    "unidade": "15:33",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "ይሔስዉ: negarão (Leslau ḥassawa p.245/PDF297).",
+    "novo": "ይሔስዉ: negarão (Leslau ḥassawa p.245/PDF297). O ge’ez traz ከመ ፡ በዛቲ ፡ ሥርዓት, literal mentirão nesta ordenação (análise); negarão esta ordenação resume o verbo com a preposição በ; CSCO511 p.94/PDF131 traduz prove false to this ordinance."
+  },
+  {
+    "cap": "15-A",
+    "indice": 13,
+    "unidade": "15:33",
+    "campo": "nota",
+    "tipo": "análise não seguida",
+    "antigo": "ቤልአር: Belar, como impresso (Leslau bəryāl p.108/PDF160).",
+    "novo": "ቤልአር: Belar, como impresso (Leslau bəryāl p.108/PDF160). ይከውኑ ፡ መትርፋነ é perífrase de ኮነ com particípio (serão os que deixam, na análise); o português usa o futuro simples deixarão. O trecho [sobra][?] segue na nota anterior."
+  },
+  {
+    "cap": "11-C",
+    "indice": 0,
+    "unidade": "11:1",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "O primeiro português supria [ano], que é a emenda de Dillmann e Charles; CSCO511 p.64/PDF101 diz que semana dificilmente está certo. Volta o literal.",
+    "novo": "O primeiro português supria [ano], que é a emenda de Dillmann e Charles; CSCO511 p.64/PDF101 diz que semana dificilmente está certo. Volta o literal. Revisão de 09/12/2026: o aparato, CSCO510 p.67/PDF84, não tem nenhum manuscrito com ዓመት, ano; as variantes são ሳብዕ om. 38, ሱባዔሁ]ሱባዔ 12 20 21 e ለዝ ፡ ሱባዔ om. 21 35t 58. A emenda não tem apoio nos manuscritos etíopes e o texto, como está, não dá sentido claro; a marca continua."
+  },
+  {
+    "cap": "11-C",
+    "indice": 1,
+    "unidade": "11:8",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "forma do impresso; o apoio lê in the one that is the Ur of the Chaldeans e defende o texto longo.",
+    "novo": "forma do impresso, CSCO510 p.68/PDF85, linha 14. A dúvida é a construção ዘእለ, com o nome em aposição, e não a grafia do nome. Aparato da mesma página: de ውስተ² a ኡር²] om. 48; ውስተ ፡ ዘእንበለ ፡ ኡር 39t; ዘ 39c; ውስተ²] om. 12 21 35 38 39c 48 58; እለ ፡ ኡር] om. 12 21 35 38 48 58. Os manuscritos 12 21 35 38 58 ficam, assim, com em Ur dos Kaladawiyan, sem a construção. O apoio, CSCO511 p.65/PDF102, lê in the one that is the Ur of the Chaldeans e defende o texto longo, contra Dillmann e Charles, que o omitiram."
+  },
+  {
+    "cap": "11-C",
+    "indice": 2,
+    "unidade": "11:23",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "em frente da armação[?] do arado",
+    "novo": "em frente da viga do arado"
+  },
+  {
+    "cap": "11-C",
+    "indice": 3,
+    "unidade": "11:23",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "para a ponta[?] do arado",
+    "novo": "para a ponta do arado"
+  },
+  {
+    "cap": "11-C",
+    "indice": 4,
+    "unidade": "11:23",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "ድጕር ፡ ዕርፍ: armação [?] do arado, e ከተማ ፡ ዕርፍ: ponta [?] do arado; verbetes não consultados nesta sessão; o apoio dá plow beam e end of the plow. Marcas mantidas.",
+    "novo": "ድጕር ፡ ዕርፍ: viga do arado; Leslau dəgʷr p.127/PDF179, col. a: plough beam, com o árabe daǧr, madeira do arado em que se prende a relha. ዕርፍ: arado; Leslau ʿərf p.70/PDF122, col. a: spoon, handle of a plough, plough. ከተማ ፡ ዕርፍ: ponta do arado; Leslau katamā p.298/PDF350, col. a: extremity, utmost, tip, top, summit. O apoio, CSCO511 p.68/PDF105, dá plow beam e end of the plow. Aparato CSCO510 p.71/PDF88: para ድጕር só variantes de grafia (-ረ 17 39 44 63; -ሮ 35; ጽጕረ 42 47; ጽጓረ 48); para ከተማ, nenhuma. Marcas retiradas na revisão de 09/12/2026."
+  },
+  {
+    "cap": "11-C",
+    "indice": 5,
+    "unidade": "11:24",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "sobre toda armação[?] de arado",
+    "novo": "sobre toda viga de arado"
+  },
+  {
+    "cap": "11-C",
+    "indice": 6,
+    "unidade": "11:24",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "ድጕረ ፡ ዕርፍ: armação [?] do arado, como em 11:23.",
+    "novo": "ድጕረ ፡ ዕርፍ: viga do arado, como em 11:23 (Leslau dəgʷr p.127/PDF179: plough beam)."
+  },
+  {
+    "cap": "13-C",
+    "indice": 0,
+    "unidade": "13:1",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "junto ao carvalho[?] alto",
+    "novo": "junto ao carvalho alto"
+  },
+  {
+    "cap": "13-C",
+    "indice": 1,
+    "unidade": "13:1",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "Leslau dərs p.144/PDF196: oak, do grego drys; logo acima, dars (Lt), dərs (T) olive tree. A grafia serve às duas; fica carvalho[?].",
+    "novo": "Leslau p.144/PDF196, col. a, tem duas entradas com esta grafia: dars (Lt), dərs (T), olive tree, só nessas duas fontes; e dərs, (M) dərus, oak, do grego drys, a mesma origem de ድርዮስ, carvalho, em 31:2 (col. b). Fica carvalho: em 13:6 o texto põe ድርስ ao lado de ዕፀወ ፡ ዘይት, árvores de oliva, o que exclui oliveira ali, e o apoio, CSCO511 p.75/PDF112, traduz tall oak. O aparato, CSCO510 p.78/PDF95, tem muitas formas corrompidas da expressão ኀበ ፡ ድርስ (ኒቤድርስ 9; ኒብድሮስ 12; ኒቤድሮስ 17 63; ነቤድርሳ 20 25 35; ኔብ ፡ ድርስ 42t 47 48, entre outras), nenhuma com outra palavra para a árvore. Marca retirada na revisão de 09/12/2026."
+  },
+  {
+    "cap": "13-C",
+    "indice": 2,
+    "unidade": "13:6",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "balan[?]",
+    "novo": "balan"
+  },
+  {
+    "cap": "13-C",
+    "indice": 3,
+    "unidade": "13:6",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "ባላን: Leslau balan p.96/PDF148: oak tree, (T) acacia; do grego balanos, bolota; a forma fica transliterada, balan[?].",
+    "novo": "ባላን: Leslau balan p.96/PDF148, col. b: oak tree, (T) acacia tree, do grego balanos, bolota. Fica transliterado, balan, porque ድርስ, carvalho, está no mesmo versículo e as duas palavras têm de continuar distintas; o apoio, CSCO511 p.75-76/PDF112-113, também as distingue (oak trees, holm oaks). A marca cai, como em 32:30 (glossário). Aparato CSCO510 p.78/PDF95: ባላን]ባለን 58."
+  },
+  {
+    "cap": "13-C",
+    "indice": 4,
+    "unidade": "13:6",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "ሊባኖስ: transliterado, libanos[?]; CSCO511 p.75/PDF112 traduz incense trees e nota que a palavra falta em cinco manuscritos.",
+    "novo": "ሊባኖስ: transliterado, libanos[?]. Leslau, Additions, p.649/PDF701, col. a: libānos, cedar, frankincense, do grego libanos; cedro já está no versículo (ቄድሮስ), e a outra leitura é árvore de incenso. CSCO511 p.75/PDF112 traduz incense trees e nota que a palavra falta em cinco manuscritos; aparato CSCO510 p.78/PDF95: ወሊባኖስ (ቢበኖስ 12)] om. 9 20 25 35 38, e 9 38 a trazem logo depois de ቄድሮስ. A marca continua: o sentido e a presença da palavra no texto são incertos."
+  },
+  {
+    "cap": "13-C",
+    "indice": 5,
+    "unidade": "13:8",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "Fica [?] porque o ge’ez também admite o em que (mês) primeiro.",
+    "novo": "Fica [?] porque o ge’ez também admite o em que (mês) primeiro: Leslau qadāmi p.421/PDF473, col. a, dá first, previous, ancient e também at first, formerly, before, previously, e za-qadāmi, former, previous. Aparato CSCO510 p.79/PDF96: በ(ዘ)] om. 39 42 47 48 58; ቀዳሚ ፡ ሐነጸ]ቀደመ ፡ ኀነጸ 12, construíra antes; ቀዲሙ 21, no princípio. Os manuscritos 12 e 21 tornam explícito o sentido adverbial, que o apoio adota; mas o altar anterior do texto, 13:4, é de antes da ida ao monte de Betel (13:5), e a dúvida continua."
+  },
+  {
+    "cap": "13-C",
+    "indice": 7,
+    "unidade": "13:13",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "O sufixo pode antecipar o objeto; fica para si[?].",
+    "novo": "O sufixo -o é masculino e não pode antecipar ሶራይ, que é feminino; Charles emendou para o feminino, e o aparato, CSCO510 p.79/PDF96, não tem variante para ሄዶ. Restam duas leituras: para si, a do apoio, que diz que o sufixo parece ter esse sentido; ou dele, de Abram, porque ሄደ admite a pessoa despojada (Leslau heda p.220/PDF272, col. b: rob, take by force, wrong; tahayādi, who was robbed): quando Faron o despojou de Soray. Fica para si[?]."
+  },
+  {
+    "cap": "13-C",
+    "indice": 8,
+    "unidade": "13:15",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "ወባሕር: e o mar, que no uso semítico é o ocidente; fica [?] porque a ligação com o resto da frase não é clara.",
+    "novo": "ወባሕር: e o mar, que no uso semítico é o ocidente; fica [?] porque a ligação com o resto da frase não é clara. Aparato CSCO510 p.80/PDF97: ወባሕር (ሖረ 9 38)] om. 12 39 42 47; os manuscritos 9 e 38 leem ወሖረ, e foi, e quatro omitem a palavra."
+  },
+  {
+    "cap": "14-C",
+    "indice": 0,
+    "unidade": "14:9",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "cabra[?]",
+    "novo": "cabra"
+  },
+  {
+    "cap": "14-C",
+    "indice": 1,
+    "unidade": "14:9",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "Fica cabra[?], porque o português não tem palavra que cubra o genérico sem marcar sexo ou idade.",
+    "novo": "Fica cabra, nome comum da espécie em português; o ge’ez também não marca o sexo. Aparato CSCO510 p.84/PDF101: ጠሌ]ጠሊ 9 21 42 44 47 58 63, a forma de 6:2 e 7:3; é a mesma palavra em outra grafia. Marca retirada na revisão de 09/12/2026."
+  },
+  {
+    "cap": "14-C",
+    "indice": 3,
+    "unidade": "14:14",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "እለ ፡ ይትቀነዩ: a que servirem, ou que servem; a relativa admite as duas leituras, por isso [?].",
+    "novo": "እለ ፡ ይትቀነዩ: a que servirem, ou que servem; a relativa admite as duas leituras, por isso [?]. Leslau p.437/PDF489, col. a: ተቀንየ é o passivo de ቀነየ, subjugar, e também serve, be in bondage, be subject to. Aparato CSCO510 p.85/PDF102: ይትቀነዩ]ይቀንይዎሙ 12 21 44, que os subjugarem; + ሎሙ 39 42 47 48 58, com pronome de retomada, a quem servirem. Os copistas resolveram a ambiguidade de dois modos."
+  },
+  {
+    "cap": "14-C",
+    "indice": 4,
+    "unidade": "14:17",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "ስፍሕ: ver 14:12.",
+    "novo": "ስፋሔ, forma do impresso (CSCO510 p.85/PDF102, linha 11, ampliação), da raiz de ስፍሕ de 14:12; ver 14:12. Aparato da mesma página: ስፋሔ]ስፍሐ 9 39 42 47 48; ስፍሐት 21 58; ስፍሑ 35; ስፍሕ 38. O Leslau não registra ስፋሔ; o mais próximo é sufāḥe, ሱፋሔ, sacrifice, offering, só nas fontes T e M (p.488/PDF540, col. a)."
+  },
+  {
+    "cap": "15-C",
+    "indice": 1,
+    "unidade": "15:23",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "prepúcio[?]",
+    "novo": "prepúcio"
+  },
+  {
+    "cap": "15-C",
+    "indice": 2,
+    "unidade": "15:23",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "ምክሳቦሙ, de ምክሳብ, distinto de ቍልፈት de 15:11 e 15:14: prepúcio[?]. CSCO511 p.91/PDF128 traduz foreskins, mas nota que o termo etíope significa, de fato, circuncisão. Fica [?].",
+    "novo": "ምክሳቦሙ, de ምክሳብ, distinto de ቍልፈት de 15:11 e 15:14: prepúcio. Leslau kasaba I p.295/PDF347, col. b: maksab (K*), foreskin, ao lado de kəsbat, circumcision. CSCO511 p.91/PDF128 traduz foreskins, mas nota que o termo etíope significa, de fato, circuncisão. Aparato CSCO510 p.90/PDF107: ምክሳቦሙ]ወከሠቦሙ 9 38; ክስበቱ 12; ቍልፈቶሙ 35; ሞክሳቦሙ 42 48; ካዕበቶሙ 58; o 35 põe a palavra de 15:11 e 15:14. Pelo verbete e pela fórmula carne do prepúcio de 15:14, fica prepúcio; marca retirada na revisão de 09/12/2026."
+  },
+  {
+    "cap": "15-C",
+    "indice": 3,
+    "unidade": "15:25",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "CSCO511 p.91/PDF128 traduz igual; a versão latina omite a oração por haplografia, e alguns manuscritos trazem variante com sentido de fechamento. Fica [?].",
+    "novo": "CSCO511 p.91/PDF128 traduz igual, there is no circumcising of days; a versão latina omite a oração por haplografia. Aparato CSCO510 p.90/PDF107: ክስበተ]ክትረተ 9 12 17 21 35c 42c 44 63; ካዕበት ፡ ዘ 58. O apoio registra que Charles entende ክትረት como fechamento e que Berger adota essa variante, que desfaz o jogo de palavras com circuncidar. O sentido de circuncisão de dias não está fixado. Fica [?]."
+  },
+  {
+    "cap": "15-C",
+    "indice": 4,
+    "unidade": "15:32",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "Fica mandamentos[?].",
+    "novo": "Leslau ʾazzaza p.53/PDF105, col. b: təʾzāz, commandment, decree, command, edict, law, ordinance, order, precept; o verbete não dá poder. Aparato CSCO510 p.92/PDF109: ወኵሉ ፡ ትእዛዛቲሁ] om. 12; ይዕቀቦሙ]ይዕቀቡ 20 25 35 39 42 44 47 48 58, que eles guardem, a leitura dos copistas que entenderam mandamentos. Fica mandamentos[?]."
+  },
+  {
+    "cap": "15-C",
+    "indice": 5,
+    "unidade": "15:33",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "deixarão [sobra][?] na circuncisão",
+    "novo": "deixarão sobrar na circuncisão"
+  },
+  {
+    "cap": "15-C",
+    "indice": 6,
+    "unidade": "15:33",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "Deixarão [sobra][?] na circuncisão.",
+    "novo": "ይከውኑ ፡ መትርፋነ, literal serão os que deixam sobrar: o verbo ser com o particípio plural de አትረፈ, causativo de ተርፈ, sobrar (Leslau p.579/PDF631: ʾatrafa, col. a, leave behind, spare, reserve; matrəf, col. b, particípio de ʾatrafa). O causativo já diz deixar sobrar; o suplemento [sobra] saiu e a marca foi retirada na revisão de 09/12/2026. Da carne é partitivo. Aparato CSCO510 p.92/PDF109: መትርፋነ]-ፋን 9; መተርፋነ 17; መታርፋነ 44; ምትሮ ፡ አነ 58."
+  },
+  {
+    "cap": "15-C",
+    "indice": 7,
+    "unidade": "15:34",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "desta [ordenação] eterna[?]",
+    "novo": "desta [ordenação] eterna"
+  },
+  {
+    "cap": "15-C",
+    "indice": 8,
+    "unidade": "15:34",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "O suplemento ordenação segue ሥርዓት do mesmo versículo e fica [?].",
+    "novo": "O suplemento ordenação segue ሥርዓት do mesmo versículo: o demonstrativo feminino ዛቲ é o de በዛቲ ፡ ሥርዓት, esta ordenação, em 15:33, enquanto ትእምርት, sinal, leva o masculino ለዝ neste versículo, e ሕግ também é masculino (ዝሕግ, 15:25 e 15:33); ሥርዓት ፡ ዘለዓለም, ordenação eterna, está em 15:25. O apoio também supre ordinance. Aparato CSCO510 p.93/PDF110: sem variante para ዛቲ. Marca retirada na revisão de 09/12/2026; os colchetes continuam."
+  }
+]

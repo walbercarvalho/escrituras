@@ -1,0 +1,178 @@
+[
+ {
+  "unidade": "10:3",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "e não dominem[?] sobre eles",
+  "novo": "e não dominem sobre eles",
+  "motivo": "ይመብሉ é de mabbala, que o Leslau dá como rule, domineer, exercise authority, wield power. Dominem está confirmado.",
+  "evidencia": "ወኢይመብሉ; Leslau mabbala p.328/PDF380 col. b; CSCO510 p.60/PDF77 linha 14 e aparato (sem lema); CSCO511 p.58/PDF95 (rule)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "10:3",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "ይመብሉ: dominem [?]; verbete não localizado no Leslau nesta sessão; o apoio dá rule.",
+  "novo": "ይመብሉ: dominem, de mabbala; Leslau p.328/PDF380, imagem aberta: rule, domineer, exercise authority, wield power; o apoio dá rule. Raiz distinta de ኰነነ.",
+  "motivo": "Nota ajustada ao fechamento.",
+  "evidencia": "Leslau p.328/PDF380",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "10:6",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "E não dominem[?] sobre",
+  "novo": "E não dominem sobre",
+  "motivo": "O mesmo verbo de 10:3, mabbala: rule, domineer. Sem variante no aparato.",
+  "evidencia": "ወኢይመብሉ; Leslau mabbala p.328/PDF380 col. b; CSCO510 p.61/PDF78 linha 5 e aparato (በ] + ላዕለ 63)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "10:6",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "ይመብሉ: dominem [?], como em 10:3.",
+  "novo": "ይመብሉ: dominem, como em 10:3 (mabbala, Leslau p.328/PDF380, imagem aberta: rule, domineer).",
+  "motivo": "Nota ajustada ao fechamento.",
+  "evidencia": "Leslau p.328/PDF380",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "10:20",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "cozeram[?] ao fogo",
+  "novo": "cozeram ao fogo",
+  "motivo": "ወፈጡ é perfeito de wafaṭa, com o ወ da raiz: burn, ignite, cook, e mafaṭ, cova para queimar cerâmica. Cozeram está confirmado; o apoio diz literalmente burned/baked in fire.",
+  "evidencia": "ወፈጡ; Leslau wafaṭa p.607/PDF659 col. a; CSCO510 p.63/PDF80 linha 13 e aparato (ወፈጡ] ወ (om. 12) ፈለጡ (ፈውስ 58) 21 25 39t (?) 63); CSCO511 p.61/PDF98",
+  "confianca": "média"
+ },
+ {
+  "unidade": "10:20",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "ወፈጡ: cozeram [?] ao fogo, verbete não localizado no Leslau nesta sessão; o apoio diz literalmente queimaram, cozeram no fogo.",
+  "novo": "ወፈጡ: cozeram ao fogo, de wafaṭa, em que o ወ é da raiz; Leslau p.607/PDF659, imagem aberta: burn, ignite, cook, e mafaṭ, forno, cova para queimar cerâmica. O apoio diz literalmente queimaram, cozeram no fogo. Variante ፈለጡ em 12 21 25 39 63, que o apoio julga erro de cópia (CSCO510 p.63/PDF80, aparato; CSCO511 p.61/PDF98).",
+  "motivo": "Nota ajustada ao fechamento.",
+  "evidencia": "Leslau p.607/PDF659; CSCO510 p.63/PDF80; CSCO511 p.61/PDF98",
+  "confianca": "média"
+ },
+ {
+  "unidade": "10:20",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Rebocavam [?]: o impresso tem ይመርዩ (ampliação, linha 14), sem lema no aparato; o Leslau só tem maraga, com ገ (plaster, cement together), e nenhuma raiz mry ao lado. A forma impressa fica, com a marca.",
+  "evidencia": "ይመርዩ; CSCO510 p.63/PDF80 linha 14, ampliação, e aparato; Leslau maraga p.357/PDF409 col. b",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "10:21",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Tijolo completo [?]: o apoio considera o versículo deturpado; Charles emenda para a sua largura, Berger lê ፍጹመ como advérbio. Sem variante que decida (o aparato só dá ፍጹም em 21 e omissão em 12).",
+  "evidencia": "ግንፋለ ፡ ፍጹመ; CSCO510 p.63-64/PDF80-81 e aparato; CSCO511 p.61-62/PDF98-99",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "10:21",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "A terça [parte] de um para a sua altura [?]: parte da mesma passagem deturpada; nenhuma evidência nova.",
+  "evidencia": "ወሣልስተ ፡ አሐቲ ፡ ለኑኁ; CSCO510 p.64/PDF81 linha 1 e aparato (ወሣልስተ: ሠለስተ 9 12 20 [ሣ-]; ሣልስ 17; ሣልስት 35 63); CSCO511 p.62/PDF99",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "10:21",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "estádios[?]",
+  "novo": "estádios",
+  "motivo": "ምዕራፍ é no Leslau lugar de repouso e também medida de comprimento; o apoio lembra que Jerônimo leu a palavra no relato da torre com o sentido de estádio. O problema da passagem (estádios como última medida da altura) é do texto e fica na nota.",
+  "evidencia": "ምዕራፍ; Leslau ʾaʿrafa p.69/PDF121 col. b (maʿarāf 'resting place ... also a measure of length'); CSCO510 p.64/PDF81 linha 3 e aparato (ምዕራፍ]-ፋ 12; -ፈ 21); CSCO511 p.62/PDF99",
+  "confianca": "média"
+ },
+ {
+  "unidade": "10:21",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "ምዕራፍ: estádios [?], verbete não localizado; o apoio dá stades e suspeita de que falta a palavra muro.",
+  "novo": "ምዕራፍ: estádios; Leslau ʾaʿrafa p.69/PDF121, imagem aberta: maʿarāf, lugar de repouso e também medida de comprimento. O apoio, CSCO511 p.62/PDF99, dá stades, lembra que Jerônimo achou a palavra no relato da torre com o sentido de estádio e suspeita de que falta a palavra muro, porque estádios não cabem como última medida da altura.",
+  "motivo": "Nota ajustada ao fechamento; o problema textual continua dito.",
+  "evidencia": "Leslau p.69/PDF121; CSCO511 p.62/PDF99",
+  "confianca": "média"
+ },
+ {
+  "unidade": "10:22",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ኢየሐልቅ ፡ እምኔሆሙ: o literal não se acabará da parte deles tem sentido incerto (o apoio: nothing will elude them, literalmente come to an end); o aparato só traz grafias do verbo (ይኀልቅ 12; ያ- 17 35 63; ያልህቅ 47; ያሕልቅ 42 48; ይልሕቅ 58).",
+  "evidencia": "ኢየሐልቅ ፡ እምኔሆሙ; CSCO510 p.64/PDF81 linha 5 e aparato; CSCO511 p.62/PDF99",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "10:26",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "chamou o seu nome [?] Queda. O impresso tem ሰሞ, que não é palavra; lido como erro por ስሞ, nome, e mantido na transcrição (ver conferência).",
+  "novo": "chamou o seu nome [?] Queda. O impresso tem ሰሞ, conferido na ampliação (CSCO510 p.65/PDF82, linha 3), sem lema no aparato; a mesma frase em 10:18, ወጸውዐ ፡ ስሞ (p.63/PDF80, linha 7), tem ስሞ, nome, e CSCO511 p.63/PDF100 traduz He named it. Lido como erro por ስሞ e mantido na transcrição (ver conferência). [?] até a consulta da forma ሰሞ no dicionário, passo que falta pela F37.",
+  "motivo": "A marca fica: dos quatro passos da F37 falta procurar ሰሞ no Leslau. A nota ganha a ampliação, a ausência de lema e o paralelo de 10:18.",
+  "evidencia": "ሰሞ; CSCO510 p.65/PDF82 linha 3, ampliação, e aparato (sem lema); CSCO510 p.63/PDF80 linha 7 (10:18, ስሞ); CSCO511 p.63/PDF100",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "10:28",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "A marca é a exceção fixada no glossário (direções: ደቡብ norte, exceção marcada em 10:28) e não se desfaz nesta revisão. O Leslau, dabub p.119/PDF171, imagem aberta, dá north, south, o que confirma a leitura sul; o apoio lê southern country. Sem variante para ደቡብ.",
+  "evidencia": "ምድረ ፡ ደቡብ; CSCO510 p.65/PDF82 linha 7 e aparato (ምድረ]ምድር 9 12); Leslau dabub p.119/PDF171 col. b; CSCO511 p.63/PDF100; GLOSSARIO.md, direções",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "10:30",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "serás arrancado[?] para sempre",
+  "novo": "serás extirpado para sempre",
+  "motivo": "ትሤሮ é a segunda pessoa do verbo de 6:12 (ይሠሮ, com a variante ይሤሮ em vários manuscritos), da família de ሠረወ, extirpar. O glossário (frente B) fixou extirpar para ሠረወ e tirou arrancar do livro.",
+  "evidencia": "ወትሤሮ; CSCO510 p.65/PDF82 linha 16, ampliação, e aparato (+ እምድር 20; variante de 47); CSCO510 p.37/PDF54 aparato a 6:12 (ይሠሮ (ይሤሮ 9 17 20 21 38c 44 63)); Leslau śərw p.535/PDF587 col. b (śarrawa 'extirpate, eradicate', taśarrawa 'be eradicated'); CSCO511 p.39/PDF76 (Gt e Dt com o mesmo sentido); GLOSSARIO.md, frente B (ሠረወ)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "10:30",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "ትሤሮ: serás arrancado [?]; verbete não localizado no Leslau nesta sessão; o apoio dá uprooted.",
+  "novo": "ትሤሮ: serás extirpado; segunda pessoa do verbo de 6:12, ይሠሮ, que tem a grafia ይሤሮ em 9 17 20 21 38c 44 63 (CSCO510 p.37/PDF54, aparato). Leslau śərw p.535/PDF587, imagem aberta: śarrawa, extirpate, eradicate, root out; taśarrawa, be eradicated. Extirpar, como fixado no glossário para ሠረወ. O apoio dá uprooted (CSCO511 p.63/PDF100) e toma os filhos como sujeito; o prefixo ት- dá segunda pessoa do singular, tu, ou terceira feminina.",
+  "motivo": "Nota ajustada ao fechamento.",
+  "evidencia": "CSCO510 p.37/PDF54 e p.65/PDF82; Leslau p.535/PDF587; CSCO511 p.63/PDF100",
+  "confianca": "média"
+ }
+]

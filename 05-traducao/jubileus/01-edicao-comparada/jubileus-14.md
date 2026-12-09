@@ -19,7 +19,7 @@ E depois desta palavra, no quarto ano desta semana, no início do terceiro mês,
 
 ወይቤ ፡ እግዚኦ ፡ እግዚኦ ፡ ምንተ ፡ ትሁበኒ ፡ ወአንሰ ፡ አሐውር ፡ ዘእንበለ ፡ ውሉድ ፡ ወወልደ ፡ ማሴቅ ፡ ወልደ ፡ አመትየ ፡ ውእቱ ፡ ደማስቆስ ፡ ኤሌኤዜር ፡ ውእቱ ፡ ይወርሰኒ ፡ ወሊተ ፡ ኢወሀብከኒ ፡ ዘርአ ፡ ሀበኒ ፡ ዘርአ ።
 
-E disse: Egzio, Egzio, que me darás? E eu vou sem filhos; e o filho de Maseq, o filho da minha serva, ele [é] Damasqos Eleezer: ele me herdará. E a mim não me deste descendência; dá-me descendência.
+E disse: Egzio, Egzio, que me darás? E eu, porém, vou sem filhos; e o filho de Maseq, o filho da minha serva, ele [é] Damasqos Eleezer: ele me herdará. E a mim não me deste descendência; dá-me descendência.
 
 [Nota J14-N02](#j14-n02)
 
@@ -75,7 +75,7 @@ E disse: Egzio, Egzio, em que saberei que herdarei?
 
 ወይቤሎ ፡ ንሣእ ፡ ሊተ ፡ ጠዕዋ ፡ ዘሠለስቱ ፡ ዓመት ፡ ወጠሌ ፡ ዘሠለስቱ ፡ ዓመት ፡ ወበግዐ ፡ ዘሠለስቱ ፡ ዓመት ፡ ወመንጤተ ፡ ወርግበ ።
 
-E disse-lhe: Toma para mim um novilho de três anos, uma cabra[?] de três anos, uma ovelha de três anos, uma rola e uma pomba.
+E disse-lhe: Toma para mim um novilho de três anos, e uma cabra de três anos, e uma ovelha de três anos, e uma rola e uma pomba.
 
 [Nota J14-N09](#j14-n09)
 
@@ -91,7 +91,7 @@ E tomou tudo isso na metade do mês; e ele morava junto ao carvalho de Mamri, qu
 
 ወሐነጸ ፡ ምሥዋዐ ፡ ህየ ፡ ወዘብሐ ፡ ዘንተ ፡ ኵሎ ፡ ወከዐወ ፡ ደሞሙ ፡ ውስተ ፡ ምሥዋዕ ፡ ወነፈቆሙ ፡ እማእከል ፡ ወአንበሮሙ ፡ አንጸራቲሆሙ ፡ በበ ፡ ገጾሙ ፡ ወአዕዋፍሰ ፡ ኢነተፈ ፡
 
-E construiu ali um altar, e degolou tudo isso, e derramou o sangue deles sobre o altar; e partiu-os pelo meio e os pôs defronte uns dos outros, cada qual na sua face; e as aves não despedaçou.
+E construiu ali um altar, e degolou tudo isso, e derramou o sangue deles sobre o altar; e partiu-os pelo meio e os pôs defronte uns dos outros, cada qual na sua face; e as aves, porém, não despedaçou.
 
 [Nota J14-N11](#j14-n11)
 
@@ -147,7 +147,7 @@ E despertou do sono e levantou-se; e o sol se pôs, e houve chama. E eis um forn
 
 ወበይእቲ ፡ ዕለት ፡ ተካየደ ፡ ኪዳን ፡ እግዚአብሔር ፡ ምስለ ፡ አብራም ፡ እንዘ ፡ ይብል ፡ ለዘርእከ ፡ እሁብ ፡ ዛተ ፡ ምድረ ፡ እምፈለገ ፡ ግብጽ ፡ እስከ ፡ ፈለግ ፡ ዐቢይ ፡ ፈለገ ፡ ኤውፍራጢስ ፡ ለቄኔውስ ፡ ወለቄኔዜውስ ፡ ወለቅድሞኔውስ ፡ ወለፌሬዜውስ ፡ ወለረፌእያን ፡ ወለፈከሬውስ ፡ ወለኤዌውስ ። ወለአሞሬውስ ። ወለከናኔውስ ፡ ወለጌርጌሴውስ ፡ ወለኢየቡሴውስ ።
 
-E naquele dia Egziabher pactuou aliança com Abram, dizendo: À tua descendência darei esta terra, desde o rio de Gebts até o rio grande, o rio Ewfratis: os Qenews, os Qenezews, os Qedmonews, os Ferezews, os Rafeyan, os Fakarews, os Ewews, os Amorews, os Kananews, os Gergesews e os Iyabusews.
+E naquele dia Egziabher pactuou aliança com Abram, dizendo: À tua descendência darei esta terra, desde o rio de Gebts até o rio grande, o rio Ewfratis: os Qenews, e os Qenezews, e os Qedmonews, e os Ferezews, e os Rafeyan, e os Fakarews, e os Ewews, e os Amorews, e os Kananews, e os Gergesews, e os Iyabusews.
 
 [Nota J14-N18](#j14-n18)
 
@@ -155,7 +155,7 @@ E naquele dia Egziabher pactuou aliança com Abram, dizendo: À tua descendênci
 
 ወኀለፈ ፡ ወአዕረገ ። አብራም ፡ ስፍሐተ ፡ ወአዕዋፈ ፡ ወመሥዋዕቶሙ ፡ ወሞጻሕቶሙ ፡ ወበልዖ ፡ እሳት ።
 
-E passou; e Abram ofereceu os estendidos[?], as aves, o sacrifício deles e a libação deles; e o fogo o comeu.
+E passou; e Abram ofereceu os estendidos[?], e as aves, e o sacrifício deles, e a libação deles; e o fogo o comeu.
 
 [Nota J14-N19](#j14-n19)
 
@@ -171,7 +171,7 @@ E nesta noite pactuamos aliança com Abram, conforme a aliança que pactuamos ne
 
 ወተፈሥሐ ፡ አብራም ፡ ወአይድዐ ፡ ዘንተ ፡ ነገረ ፡ ኵሎ ፡ ለሰራይ ፡ ብእሲቱ ። ወአምነ ፡ ከመ ፡ ይከውኖ ፡ ዘርእ ፡ ወይእቲሰ ፡ ኢትወልድ ።
 
-E Abram alegrou-se e fez saber toda esta palavra a Saray, sua mulher; e creu que lhe haveria descendência, e ela não dava à luz.
+E Abram alegrou-se e fez saber toda esta palavra a Saray, sua mulher; e creu que lhe haveria descendência, e ela, porém, não dava à luz.
 
 [Nota J14-N21](#j14-n21)
 
@@ -253,7 +253,7 @@ CSCO510 p.83-86/PDF100-103, 14:8. Comparado com o apoio CSCO511 p.83-87/PDF120-1
 
 ### J14-N09: Cabra e rola
 
-CSCO510 p.83-86/PDF100-103, 14:9. ወጠሌ: o impresso tem ጠሌ, não ጠሊ de 6:2 e 7:3; Leslau ṭali p.590/PDF642: goat, kid; o feminino ṭalit (she-goat) não é a forma do texto. Fica cabra[?], porque o português não tem palavra que cubra o genérico sem marcar sexo ou idade. ወመንጤተ: rola, como መንጤጥ no glossário (Leslau p.352). CSCO511 p.84/PDF121: goat, turtledove, sem nota. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.83-86/PDF100-103, 14:9. ወጠሌ: o impresso tem ጠሌ, não ጠሊ de 6:2 e 7:3; Leslau ṭali p.590/PDF642: goat, kid; o feminino ṭalit (she-goat) não é a forma do texto. Fica cabra, nome comum da espécie em português; o ge’ez também não marca o sexo. Aparato CSCO510 p.84/PDF101: ጠሌ]ጠሊ 9 21 42 44 47 58 63, a forma de 6:2 e 7:3; é a mesma palavra em outra grafia. Marca retirada na revisão de 09/12/2026. ወመንጤተ: rola, como መንጤጥ no glossário (Leslau p.352). CSCO511 p.84/PDF121: goat, turtledove, sem nota. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j14-n10"></a>
 
@@ -283,7 +283,7 @@ CSCO510 p.83-86/PDF100-103, 14:13. Comparado com o apoio CSCO511 p.83-87/PDF120-
 
 ### J14-N14: Julgar o povo
 
-CSCO510 p.83-86/PDF100-103, 14:14. ወለሕዝብኒ ... አነ ፡ እፈትሕ ፡ ሎሙ: o ለ- antecipa o objeto e ሎሙ o retoma: eu os julgarei. O primeiro português pôs julgarei por eles, que inverte o sentido; corrigido depois da comparação (CSCO511 p.85/PDF122: I will judge the nation whom they serve). እለ ፡ ይትቀነዩ: a que servirem, ou que servem; a relativa admite as duas leituras, por isso [?]. Leslau taqanya p.437/PDF489: serve, be in bondage, be subject to. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido እምህየ ፡ ጥሪት, impresso እምህየ ፡ ምስለ ፡ ጥሪት; CSCO510 p.85/PDF102, linha 5, ampliação; sem lema para esta palavra. Palavra pulada: com muitos bens.
+CSCO510 p.83-86/PDF100-103, 14:14. ወለሕዝብኒ ... አነ ፡ እፈትሕ ፡ ሎሙ: o ለ- antecipa o objeto e ሎሙ o retoma: eu os julgarei. O primeiro português pôs julgarei por eles, que inverte o sentido; corrigido depois da comparação (CSCO511 p.85/PDF122: I will judge the nation whom they serve). እለ ፡ ይትቀነዩ: a que servirem, ou que servem; a relativa admite as duas leituras, por isso [?]. Leslau p.437/PDF489, col. a: ተቀንየ é o passivo de ቀነየ, subjugar, e também serve, be in bondage, be subject to. Aparato CSCO510 p.85/PDF102: ይትቀነዩ]ይቀንይዎሙ 12 21 44, que os subjugarem; + ሎሙ 39 42 47 48 58, com pronome de retomada, a quem servirem. Os copistas resolveram a ambiguidade de dois modos. Leslau taqanya p.437/PDF489: serve, be in bondage, be subject to. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido እምህየ ፡ ጥሪት, impresso እምህየ ፡ ምስለ ፡ ጥሪት; CSCO510 p.85/PDF102, linha 5, ampliação; sem lema para esta palavra. Palavra pulada: com muitos bens.
 
 <a id="j14-n15"></a>
 
@@ -301,7 +301,7 @@ CSCO510 p.83-86/PDF100-103, 14:16. O primeiro português acrescentou ainda sem c
 
 ### J14-N17: Estendido
 
-CSCO510 p.83-86/PDF100-103, 14:17. ስፍሕ: ver 14:12. እቶን: forno (Leslau p.46/PDF98); ጠየሰ: fumegar (Leslau p.600-601/PDF652-653); Fica estendido[?]. Transcrição corrigida contra o impresso: recebido ወነቅህ, impresso ወነቅሀ; CSCO510 p.85/PDF102, linha 9, ampliação; sem lema no aparato. Última letra ሀ de primeira ordem, de hastes retas, diferente do ህ de እምህየ na p.85: e despertou.
+CSCO510 p.83-86/PDF100-103, 14:17. ስፋሔ, forma do impresso (CSCO510 p.85/PDF102, linha 11, ampliação), da raiz de ስፍሕ de 14:12; ver 14:12. Aparato da mesma página: ስፋሔ]ስፍሐ 9 39 42 47 48; ስፍሐት 21 58; ስፍሑ 35; ስፍሕ 38. O Leslau não registra ስፋሔ; o mais próximo é sufāḥe, ሱፋሔ, sacrifice, offering, só nas fontes T e M (p.488/PDF540, col. a). እቶን: forno (Leslau p.46/PDF98); ጠየሰ: fumegar (Leslau p.600-601/PDF652-653); Fica estendido[?]. Transcrição corrigida contra o impresso: recebido ወነቅህ, impresso ወነቅሀ; CSCO510 p.85/PDF102, linha 9, ampliação; sem lema no aparato. Última letra ሀ de primeira ordem, de hastes retas, diferente do ህ de እምህየ na p.85: e despertou.
 
 <a id="j14-n18"></a>
 
@@ -337,7 +337,7 @@ CSCO510 p.83-86/PDF100-103, 14:22. Comparado com o apoio CSCO511 p.83-87/PDF120-
 
 ### J14-N23: Criada
 
-CSCO510 p.83-86/PDF100-103, 14:23. አጋርሃ ፡ ለአኪታ: Agar com o sufixo -ha, dela, seguido de ለአኪታ, forma rara. O aparato de CSCO510 (imagem ampliada) apoia criada dela; o texto não foi trocado. ልእክት: criada (Leslau p.303/PDF355), distinta de አመት, serva, em 14:2. CSCO511 p.86/PDF123: her Egyptian slave-girl Hagar. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.83-86/PDF100-103, 14:23. አጋርሃ ፡ ለአኪታ: Agar com o sufixo -ha, dela, seguido de ለአኪታ, forma rara. Aparato de CSCO510 p.86/PDF103, 14:23: ለአኪታ aparece como ለአኪት (9), ልእክታ (20, 35), ልእክተ (21), ላእኪታ (38, 39, 44, 48) e ለአኪተ (42, 47); em 14:22, onde o texto tem ልእክትየ, vários manuscritos (9, 12, 39, 44, 48, 58, 63) leem ለአኪትየ. A forma parece variante gráfica de ልእክት, criada, com o sufixo -ha (ልእክታ, a criada dela); não foi conferida no Leslau. O texto não foi trocado. ልእክት: criada (Leslau p.303/PDF355), distinta de አመት, serva, em 14:2. CSCO511 p.86/PDF123: her Egyptian slave-girl Hagar. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j14-n24"></a>
 

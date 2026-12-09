@@ -19,7 +19,7 @@ E no trigésimo quinto jubileu, na terceira semana, no seu ano um, Ragew tomou p
 
 ወበዝ ፡ ኢዮቤልዉ ፡ ወጠኑ ፡ ውሉደ ፡ ኖኅ ፡ ይትቃተሉ ፡ ለፄውዎ ፡ ወለቀቲል ፡ አሐዱ ፡ አሐዱ ፡ እኅዋሁ ፡ ወለክዒወ ፡ ደመ ፡ ሰብእ ፡ ዲበ ፡ ምድር ፡ ወለበሊዐ ፡ ደም ፡ ወለሐኒጸ ፡ አህጉር ፡ ጽኑዓት ፡ ወጥቅም ፡ ወማኅፈድ ፡ ወለተልዕሎ ፡ ብእሲ ፡ ላዕለ ፡ ሕዝብ ፡ ወለሰዪመ ፡ መቅድመ ፡ መንግሥት ። ወለሐዊረ ፡ ፀብእ ፡ ሕዝብ ፡ ቅድመ ፡ ሕዝብ ፡ ወአሕዛብ ፡ ቅድመ ፡ አሕዛብ ። ወሀገር ፡ ቅድመ ፡ ሀገር ፡ ወኵሉ ፡ ለአእክዮ ፡ ወለአጥርዮ ፡ ንዋየ ፡ ሐቅል ፡ ወለምህሮ ፡ ውሉዶሙ ፡ ጸብአ ። ወአኀዙ ፡ ይፄውዉ ፡ ሀገር ፡ ለሀገር ፡ ወለሠዪጦ ፡ ለግብርና ፡ ወለአመትና ።
 
-E neste jubileu os filhos de Noh começaram a combater-se, a levar cativos e a matar cada um o seu irmão, a derramar sangue de ser humano sobre a terra, a comer sangue, a construir cidades fortes, muralha e torre, a exaltar-se um homem sobre o povo, a estabelecer o começo do reino, e a ir à guerra, povo contra povo, nações contra nações e cidade contra cidade; e todos para fazer o mal, para adquirir armas e para ensinar a guerra a seus filhos. E começaram a capturar cidade a cidade e a vender para a servidão de servos e de servas.
+E neste jubileu os filhos de Noh começaram a combater-se, a levar cativos e a matar cada um o seu irmão, e a derramar sangue de ser humano sobre a terra, e a comer sangue, e a construir cidades fortes e muralha e torre, e a exaltar-se um homem sobre o povo, e a estabelecer o começo do reino, e a ir à guerra, povo contra povo, nações contra nações e cidade contra cidade; e todos para fazer o mal e para adquirir armas e para ensinar a guerra a seus filhos. E começaram a capturar cidade a cidade e a vender para a servidão de servos e de servas.
 
 [Nota J11-N02](#j11-n02)
 
@@ -27,7 +27,7 @@ E neste jubileu os filhos de Noh começaram a combater-se, a levar cativos e a m
 
 ወሐነጸ ፡ ኡድ ፡ ወልደ ፡ ኬሴድ ፡ ሀገረ ፡ አራሃ ፡ እንተ ፡ ከልዴዎን ፡ ወሰመየ ፡ ስማ ፡ በስመ ፡ ዚአሁ ፡ ወበስመ ፡ አቡሁ ፡
 
-E Ud, filho de Kesed, construiu a cidade de Ara, de Kaldewon, e chamou o nome dela pelo nome dele e pelo nome de seu pai.
+E Ud, filho de Kesed, construiu a cidade de Ara, de Kaldewon, e nomeou o nome dela pelo nome dele e pelo nome de seu pai.
 
 [Nota J11-N03](#j11-n03)
 
@@ -35,7 +35,7 @@ E Ud, filho de Kesed, construiu a cidade de Ara, de Kaldewon, e chamou o nome de
 
 ወገብሩ ፡ ሎሙ ፡ ስብከዋተ ፡ ወይሰግድ ፡ አሐዱ ፡ አሐዱ ፡ ለጣዖት ፡ ዘገብረ ፡ ለርእሱ ፡ ስብኮ ። ወወጠኑ ፡ ይግበሩ ፡ ግልፎ ፡ ወምስለ ፡ ወርኵሰ ፡ ወመናፍስተ ፡ ፀዋጋን ፡ ይረድኡ ፡ ወያስሕቱ ፡ ከመ ፡ ይግበሩ ፡ አበሳተ ፡ ወርኵሰ ፡ ወአበሳ ።
 
-E fizeram para si imagens fundidas, e cada um se prostrava ao ídolo, a imagem fundida que fizera para si. E começaram a fazer imagem esculpida, figura e impureza; e espíritos cruéis ajudavam e desviavam, para que cometessem transgressões, impureza e transgressão.
+E fizeram para si imagens fundidas, e cada um se prostrava ao ídolo, a imagem fundida que fizera para si. E começaram a fazer imagem esculpida e figura e impureza; e espíritos cruéis ajudavam e desviavam, para que cometessem transgressões e impureza e transgressão.
 
 [Nota J11-N04](#j11-n04)
 
@@ -43,7 +43,7 @@ E fizeram para si imagens fundidas, e cada um se prostrava ao ídolo, a imagem f
 
 ወመኰንን ፡ መስቴማ ፡ ይኄይል ፡ ለግብረ ፡ ዝንቱ ፡ ኵሉ ፡ ወይፌኑ ፡ በእደ ፡ መናፍስት ፡ ለእለ ፡ ተውህቡ ፡ ታሕተ ፡ እዴሁ ፡ ለገቢረ ፡ ኵሉ ፡ ጌጋይ ፡ ወኃጢአት ፡ ወኵሉ ፡ አበሳ ፡ ለአማስኖ ፡ ወለአሕጕሎ ፡ ወለክዒወ ፡ ደም ፡ ዲበ ፡ ምድር ።
 
-E o governante Mastema era forte para fazer tudo isto, e enviava, pela mão dos espíritos, os que foram dados sob a sua mão, para fazer todo desvio, pecado e toda transgressão, para destruir, para fazer perecer e para derramar sangue sobre a terra.
+E o governante Mastema era forte para fazer tudo isto, e enviava, pela mão dos espíritos, os que foram dados sob a sua mão, para fazer todo desvio e pecado e toda transgressão, para destruir e para fazer perecer e para derramar sangue sobre a terra.
 
 [Nota J11-N05](#j11-n05)
 
@@ -67,7 +67,7 @@ E ele cresceu e habitou em Ur de Kaladewon, perto do pai da mãe de sua mulher, 
 
 ወወለደት ፡ ሎቱ ፡ ናኮርሃ ፡ በዓመት ፡ ቀዳሚሁ ፡ ለዝ ፡ ሱባዔ ፡ ወልህቀ ፡ ወኀደረ ፡ ውስተ ፡ ኡር ፡ ውስተ ፡ ዘእለ ፡ ኡር ፡ ከለዳዊያን ፡ ወመሀሮ ፡ አቡሁ ፡ ኁሣሤሆሙ ፡ ለከለዳዊያን ፡ ለተማርዮ ፡ ወለተሰግሎ ፡ በተአምረ ፡ ሰማይ ።
 
-E ela lhe deu à luz Nakor, no primeiro ano desta semana. E ele cresceu e habitou em Ur, na [terra] dos de Ur dos Kaladawiyan[?]; e seu pai lhe ensinou as investigações dos Kaladawiyan, para adivinhar e tirar presságios pelos sinais do céu.
+E ela lhe deu à luz Nakor, no primeiro ano desta semana. E ele cresceu e habitou em Ur, na [terra] dos de Ur dos Kaladawiyan[?]; e seu pai lhe ensinou as investigações dos Kaladawiyan, para adivinhar e para tirar presságios pelos sinais do céu.
 
 [Nota J11-N08](#j11-n08)
 
@@ -107,7 +107,7 @@ Por isso chamou o nome dele Tara, pois os corvos e as aves os empobreciam e lhes
 
 ወአኀዙ ፡ ዓመታት ፡ ይዕበሩ ፡ እምቅድመ ፡ ገጾሙ ፡ ለአዕዋፍ ፡ ወኵሎ ፡ ፍሬ ፡ ዕፅ ፡ ይበልዑ ፡ እምአእዋም ፡ በኃይል ፡ ዐቢይ ፡ እመ ፡ ክህሉ ፡ አድኅኖ ፡ ኅዳጠ ፡ እምኵሉ ፡ ፍሬ ፡ ምድር ፡ በመዋዕሊሆሙ ።
 
-E os anos começaram a ser estéreis por causa das aves; e comiam todo fruto de árvore, das árvores. Com grande esforço, se conseguiam salvar um pouco de todo fruto da terra nos seus dias.
+E os anos começaram a ser estéreis por causa das aves; e comiam todo fruto de árvore, das árvores. Com grande esforço, se conseguiram salvar um pouco de todo fruto da terra nos seus dias.
 
 [Nota J11-N13](#j11-n13)
 
@@ -123,7 +123,7 @@ E neste trigésimo nono jubileu, na segunda semana, no primeiro ano, Tara tomou 
 
 ወበዓመት ፡ ሳብዕ ፡ ለዝ ፡ ሱባዔ ፡ ወለደት ፡ ሎቱ ፡ ወልደ ። ወጸውዐ ፡ ስሞ ፡ አብራም ፡ በስመ ፡ አቡሃ ፡ ለእሙ ፡ እስመ ፡ ሞተ ፡ ዘእንበለ ፡ ይፀነስ ፡ ወልደ ፡ ወለቱ ።
 
-E no sétimo ano desta semana ela lhe deu à luz um filho, e ele chamou o nome dele Abram, pelo nome do pai de sua mãe, pois ele morreu antes que a sua filha concebesse um filho.
+E no sétimo ano desta semana ela lhe deu à luz um filho, e ele chamou o nome dele Abram, pelo nome do pai de sua mãe, pois ele morreu antes que fosse concebido o filho de sua filha.
 
 [Nota J11-N15](#j11-n15)
 
@@ -171,7 +171,7 @@ E fez [isso] naquele dia à nuvem de corvos setenta [vezes]; e de todos os corvo
 
 ወይሬእይዎ ፡ ኵሎሙ ፡ እለ ፡ ምስሌሁ ፡ ውስተ ፡ ኵሉ ፡ ገራውህ ፡ እንዘ ፡ ይኬልሕ ፡ ወኵሉ ፡ ቋዓት ፡ ተመይጡ ። ወዐብየ ፡ ስሙ ፡ በኵሉ ፡ ምድረ ፡ ከለዴዎን ።
 
-E todos os que estavam com ele em todos os campos o viam gritar, e todos os corvos se voltavam. E o nome dele tornou-se grande em toda a terra de Kaladewon.
+E todos os que estavam com ele em todos os campos o viam gritar, e todos os corvos se voltaram. E o nome dele tornou-se grande em toda a terra de Kaladewon.
 
 [Nota J11-N21](#j11-n21)
 
@@ -187,7 +187,7 @@ E vieram a ele, neste ano, todos os que semeavam, e ele ia com eles até que aca
 
 ወበዓመት ፡ አሐዱ ፡ ዘሱባዔ ፡ ኃምስ ፡ መሀረ ፡ አብራም ፡ ለእለ ፡ ይገብሩ ፡ ንዋየ ፡ አልህምት ፡ ለኬነተ ፡ ዕፅ ፡ ወገብሩ ፡ ንዋየ ፡ በመልዕልተ ፡ ምድር ፡ በአንጻረ ፡ ድጕር ፡ ዕርፍ ፡ ከመ ፡ ያንብር ፡ ላዕሌሁ ፡ ዘርአ ፡ ወይወርድ ፡ እምውስቴቱ ፡ ዘርእ ፡ ውስተ ፡ ከተማ ፡ ዕርፍ ፡ ወይትኀባእ ፡ ውስተ ፡ ምድር ፡ ወኢይፈርሁ ፡ እንከ ፡ እምገጸ ፡ ቋዓት ፡
 
-E no ano um da quinta semana, Abram ensinou os que faziam os instrumentos dos bois, os artífices de madeira; e fizeram um instrumento acima do chão, em frente da armação[?] do arado, para pôr sobre ele a semente; e a semente descia dele para a ponta[?] do arado e se escondia na terra; e não temeram mais a face dos corvos.
+E no ano um da quinta semana, Abram ensinou os que faziam os instrumentos dos bois, os artífices de madeira; e fizeram um instrumento acima do chão, em frente da viga do arado, para pôr sobre ele a semente; e a semente descia dele para a ponta do arado e se escondia na terra; e não temiam mais a face dos corvos.
 
 [Nota J11-N23](#j11-n23)
 
@@ -195,7 +195,7 @@ E no ano um da quinta semana, Abram ensinou os que faziam os instrumentos dos bo
 
 ወገብሩ ፡ ከመዝ ፡ ላዕለ ፡ ኵሉ ፡ ድጕረ ፡ ዕርፍ ፡ መልዕልተ ፡ ምድር ፡ ወዘርኡ ፡ ወገብሩ ፡ ኵሉ ፡ ምድር ፡ ዘከመ ፡ አዘዞሙ ፡ አብራም ፡ ወኢይፈርሁ ፡ እንከ ፡ እምአዕዋፍ ።
 
-E fizeram assim sobre toda armação[?] de arado, acima do chão; e semearam; e toda a terra fez como Abram lhes ordenou; e não temeram mais as aves.
+E fizeram assim sobre toda viga de arado, acima do chão; e semearam; e toda a terra fez como Abram lhes ordenou; e não temiam mais as aves.
 
 [Nota J11-N24](#j11-n24)
 
@@ -205,13 +205,13 @@ E fizeram assim sobre toda armação[?] de arado, acima do chão; e semearam; e 
 
 ### J11-N01: Sétima semana
 
-CSCO510 p.66-72/PDF83-89, 11:1. በሳብዕ ፡ ሱባዔሁ ፡ ለዝ ፡ ሱባዔ: na sua sétima semana [?] desta semana, literal. O primeiro português supria [ano], que é a emenda de Dillmann e Charles; CSCO511 p.64/PDF101 diz que semana dificilmente está certo. Volta o literal. ሎቱ ፡ ነሥአ ፡ ሎቱ: o dativo repetido foi traduzido uma vez, tomou para si. Ara, Ur, Serug: grafias do impresso. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.66-72/PDF83-89, 11:1. በሳብዕ ፡ ሱባዔሁ ፡ ለዝ ፡ ሱባዔ: na sua sétima semana [?] desta semana, literal. O primeiro português supria [ano], que é a emenda de Dillmann e Charles; CSCO511 p.64/PDF101 diz que semana dificilmente está certo. Volta o literal. Revisão de 09/12/2026: o aparato, CSCO510 p.67/PDF84, não tem nenhum manuscrito com ዓመት, ano; as variantes são ሳብዕ om. 38, ሱባዔሁ]ሱባዔ 12 20 21 e ለዝ ፡ ሱባዔ om. 21 35t 58. A emenda não tem apoio nos manuscritos etíopes e o texto, como está, não dá sentido claro; a marca continua. ሎቱ ፡ ነሥአ ፡ ሎቱ: o dativo repetido foi traduzido uma vez, tomou para si. Ara, Ur, Serug: grafias do impresso. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j11-n02"></a>
 
 ### J11-N02: Armas
 
-CSCO510 p.66-72/PDF83-89, 11:2. ንዋየ ፡ ሐቅል: armas. Literal instrumentos do campo; Leslau ḥaql p.239/PDF291, imagem aberta, registra a expressão nəwāya ḥaql com o sentido weapon. O primeiro português pôs armas do campo[?]. ጥቅም: muralha. O apoio dá weapons. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.66-72/PDF83-89, 11:2. ንዋየ ፡ ሐቅል: armas. Literal instrumentos do campo; Leslau ḥaql p.239/PDF291, imagem aberta, registra a expressão nəwāya ḥaql com o sentido weapon. O primeiro português pôs armas do campo[?]. ጥቅም: muralha; o apoio dá walls (CSCO511 p.64/PDF101, aberto nesta revisão: fortified cities, walls, and towers; weapons é ንዋየ ፡ ሐቅል). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j11-n03"></a>
 
@@ -223,7 +223,7 @@ CSCO510 p.66-72/PDF83-89, 11:3. ኡድ: Ud, como impresso; o apoio lê Ur e expl
 
 ### J11-N04: Imagens fundidas e esculpidas
 
-CSCO510 p.66-72/PDF83-89, 11:4. ስብከዋተ: imagens fundidas; Leslau sabaka p.484/PDF536, imagem aberta: səbko, plural səbkawāt, molten image, molten statue. ግልፎ: imagem esculpida; Leslau galafa p.190/PDF242, imagem aberta: carve a statue, an idol. ወምስለ: e figura. Marca retirada. A repetição transgressões, impureza e transgressão fica. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido አሐዱ ፡ ለጣዖት, impresso አሐዱ ፡ አሐዱ ፡ ለጣዖት; CSCO510 p.67/PDF84, linhas 13 e 14, ampliação; sem lema no aparato; Leslau ʾaḥadu p.12/PDF64, consulta do cap. 4. Palavra pulada: o impresso repete አሐዱ, cada um.
+CSCO510 p.66-72/PDF83-89, 11:4. ስብከዋተ: imagens fundidas; Leslau sabaka p.484/PDF536, imagem aberta: səbko, plural səbkawāt, molten image, molten statue. ግልፎ: imagem esculpida; Leslau galafa p.190/PDF242, imagem aberta: carve a statue, an idol. ወምስለ: e figura. Marca retirada. A repetição transgressões e impureza e transgressão fica. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido አሐዱ ፡ ለጣዖት, impresso አሐዱ ፡ አሐዱ ፡ ለጣዖት; CSCO510 p.67/PDF84, linhas 13 e 14, ampliação; sem lema no aparato; Leslau ʾaḥadu p.12/PDF64, consulta do cap. 4. Palavra pulada: o impresso repete አሐዱ, cada um.
 
 <a id="j11-n05"></a>
 
@@ -247,7 +247,7 @@ CSCO510 p.66-72/PDF83-89, 11:7. Comparado com o apoio CSCO511 p.64-69/PDF101-106
 
 ### J11-N08: Kaladawiyan
 
-CSCO510 p.66-72/PDF83-89, 11:8. ውስተ ፡ ዘእለ ፡ ኡር ፡ ከለዳዊያን: na [terra] dos de Ur, Kaladawiyan [?], forma do impresso; o apoio lê in the one that is the Ur of the Chaldeans e defende o texto longo. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Nomes escritos pela regra única do glossário, primeira ordem a e sexta ordem pronunciada e, revista na finalização de 08/12/2026.
+CSCO510 p.66-72/PDF83-89, 11:8. ውስተ ፡ ዘእለ ፡ ኡር ፡ ከለዳዊያን: na [terra] dos de Ur, Kaladawiyan [?], forma do impresso, CSCO510 p.68/PDF85, linha 14. A dúvida é a construção ዘእለ, com o nome em aposição, e não a grafia do nome. Aparato da mesma página: de ውስተ² a ኡር²] om. 48; ውስተ ፡ ዘእንበለ ፡ ኡር 39t; ዘ 39c; ውስተ²] om. 12 21 35 38 39c 48 58; እለ ፡ ኡር] om. 12 21 35 38 48 58. Os manuscritos 12 21 35 38 58 ficam, assim, com em Ur dos Kaladawiyan, sem a construção. O apoio, CSCO511 p.65/PDF102, lê in the one that is the Ur of the Chaldeans e defende o texto longo, contra Dillmann e Charles, que o omitiram. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Nomes escritos pela regra única do glossário, primeira ordem a e sexta ordem pronunciada e, revista na finalização de 08/12/2026.
 
 <a id="j11-n09"></a>
 
@@ -289,7 +289,7 @@ CSCO510 p.66-72/PDF83-89, 11:14. Edna e Abram como impressos. ወበዝ: e neste
 
 ### J11-N15: Sem escolha difícil
 
-CSCO510 p.66-72/PDF83-89, 11:15. Comparado com o apoio CSCO511 p.64-69/PDF101-106: sem diferença de sentido que pedisse ajuste.
+CSCO510 p.66-72/PDF83-89, 11:15. Comparado com o apoio CSCO511 p.64-69/PDF101-106: sem diferença de sentido que pedisse ajuste. Revisão de 09/12/2026: ይፀነስ é o imperfeito de taḍansa, ser concebido (Leslau ḍansa p.151/PDF203, imagem aberta), 3ª pessoa masculina; o sujeito é ወልደ ፡ ወለቱ, o filho da filha dele, como no apoio (before his daughter's son was conceived). O rascunho dizia antes que a sua filha concebesse um filho, leitura de Gênesis e do ms. 38, que tem ትፀነስ (aparato de CSCO510 p.70/PDF87).
 
 <a id="j11-n16"></a>
 
@@ -337,13 +337,13 @@ CSCO510 p.66-72/PDF83-89, 11:22. እክለ ፡ እኩለ: grão suficiente, jogo
 
 ### J11-N23: Armação e ponta do arado
 
-CSCO510 p.66-72/PDF83-89, 11:23. ድጕር ፡ ዕርፍ: armação [?] do arado, e ከተማ ፡ ዕርፍ: ponta [?] do arado; verbetes não consultados nesta sessão; o apoio dá plow beam e end of the plow. Marcas mantidas.
+CSCO510 p.66-72/PDF83-89, 11:23. ድጕር ፡ ዕርፍ: viga do arado; Leslau dəgʷr p.127/PDF179, col. a: plough beam, com o árabe daǧr, madeira do arado em que se prende a relha. ዕርፍ: arado; Leslau ʿərf p.70/PDF122, col. a: spoon, handle of a plough, plough. ከተማ ፡ ዕርፍ: ponta do arado; Leslau katamā p.298/PDF350, col. a: extremity, utmost, tip, top, summit. O apoio, CSCO511 p.68/PDF105, dá plow beam e end of the plow. Aparato CSCO510 p.71/PDF88: para ድጕር só variantes de grafia (-ረ 17 39 44 63; -ሮ 35; ጽጕረ 42 47; ጽጓረ 48); para ከተማ, nenhuma. Marcas retiradas na revisão de 09/12/2026.
 
 <a id="j11-n24"></a>
 
 ### J11-N24: Toda a terra fez
 
-CSCO510 p.66-72/PDF83-89, 11:24. ወገብሩ ፡ ኵሉ ፡ ምድር: ኵሉ ፡ ምድር está no nominativo e é o sujeito: toda a terra fez, isto é, todos. O primeiro português fazia de toda a terra o objeto; CSCO511 p.69/PDF106 mostra que só manuscritos piores têm o acusativo. Corrigido. ድጕረ ፡ ዕርፍ: armação [?] do arado, como em 11:23. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.66-72/PDF83-89, 11:24. ወገብሩ ፡ ኵሉ ፡ ምድር: ኵሉ ፡ ምድር está no nominativo e é o sujeito: toda a terra fez, isto é, todos. O primeiro português fazia de toda a terra o objeto; CSCO511 p.69/PDF106 mostra que só manuscritos piores têm o acusativo. Corrigido. ድጕረ ፡ ዕርፍ: viga do arado, como em 11:23 (Leslau dəgʷr p.127/PDF179: plough beam). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 ## Termos novos enviados ao glossário
 

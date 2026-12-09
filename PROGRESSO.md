@@ -399,3 +399,5 @@ Escopo A+B+C+D decidido por Walber (F49). [Plano da revisão](PLANO-REVISAO-JUBI
 
 - Frente B, coerência dos termos: feita. 112 trocas em 75 versículos, 11 verbetes do Leslau abertos, glossário atualizado, livro gerado de novo; conferência com 1308 registros e 0 falhas. [Relatório](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/revisao-b-termos.md).
 - Lote 1-5 (frentes A e C): feito. 204 trocas em 90 de 163 versículos, 3 retificações de transcrição, marcas [?] do livro de 244 para 241. [Relatório](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-01-05/RELATORIO.md). Parada para Walber.
+- Lote 6-10 (frentes A e C): feito. 137 trocas, 72 de 158 versículos com o texto mudado, 1 retificação de transcrição (6:18), marcas [?] do lote de 42 para 30. [Relatório](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-06-10/RELATORIO.md).
+- Lote 11-15 (frentes A e C): feito. 94 trocas, 45 de 142 versículos com o texto mudado, marcas [?] do lote de 25 para 16; no livro, 241 para 220. [Relatório](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-11-15/RELATORIO.md). Sem parada (F51).

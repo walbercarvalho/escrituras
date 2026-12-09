@@ -1,0 +1,57 @@
+[
+ {
+  "unidade": "7:2",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Início do mês [?]: marca na primeira ocorrência do capítulo, regra fixada no glossário (Jubileus 5-6).",
+  "evidencia": "ሠርቀ ፡ ወርኅ; GLOSSARIO.md, Jubileus 5-6",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "7:18",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Todos os manuscritos têm ትውልድ (o aparato não traz variante) e o apoio considera que o texto assim faz pouco sentido; a emenda de Charles não entra. A marca do literal fica.",
+  "evidencia": "ዝንቱ ፡ ትውልድ; CSCO510 p.45/PDF62 linha 10 e aparato (sem lema para ትውልድ); CSCO511 p.46/PDF83",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "7:19",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Nome fundido nos manuscritos; só 44 separa (ኢዩአ ፡ ወቶቤል, aparato). Fica como impresso, com a marca.",
+  "evidencia": "ወኢዩአያቶቤል; CSCO510 p.45/PDF62 linha 12 e aparato (ኢዩአያቶቤል]-ቶቤ 20 25 35t; ኢዩአ ፡ ወቶቤል 44); CSCO511 p.46/PDF83",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "7:21",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ኵነኔ: julgamento (glossário) ou domínio (Leslau kʷənnāne, rule, domain; apoio mandate of their authority). O uso de ኰነነ como dominar está entre os pontos não decididos do lote 1-5; não se propõe troca.",
+  "evidencia": "እምትእዛዘ ፡ ኵነኔሆሙ; CSCO510 p.46/PDF63 linha 6 e aparato (ኵነኔሆሙ]ኵነኔ 63); GLOSSARIO.md, revisão do lote 1-5",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "7:22",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "Nome como impresso, sem variante (o aparato só registra inversão em 17); o apoio explica giant pelo grego de 1 Henok. A marca fica.",
+  "evidencia": "ያርብሕ; CSCO510 p.46/PDF63 linha 10 e aparato (ቀተሎ ፡ ያርብሕ] tr. 17); CSCO511 p.47/PDF84",
+  "confianca": "alta"
+ }
+]

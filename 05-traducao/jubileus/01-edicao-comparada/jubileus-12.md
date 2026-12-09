@@ -51,7 +51,7 @@ Por que vós adorais os que não têm espírito sobre si? Pois são obra de mão
 
 ወይቤሎ ፡ አነሂ ፡ አአምር ፡ ወልድየ ፡ ምንተ ፡ እሬሲ ፡ ለሕዝብ ፡ እለ ፡ አዘዙኒ ፡ እትለአክ ፡ ቅድሜሆሙ ፡
 
-E disse-lhe: Também eu sei, meu filho. Que farei ao povo que me ordenou servir diante deles?
+E disse-lhe: Também eu sei, meu filho. Que farei ao povo que me ordenaram servir diante deles?
 
 [Nota J12-N06](#j12-n06)
 
@@ -155,7 +155,7 @@ Se quiser, faz chover de manhã e à tarde; e, se quiser, não [a] faz descer; e
 
 ወጸለየ ፡ በዛቲ ፡ ሌሊት ፡ ወይቤ ፡ አምላኪየ ፡ አምላኪየ ፡ አምላክ ፡ ልዑል ፡ አንተ ፡ ባሕቲትከ ፡ ሊተ ፡ አምላክ ፡ ወአንተ ፡ ኵሎ ፡ ፈጠርከ ፡ ወግብረ ፡ እደዊከ ፡ ኵሉ ፡ ኮነ ፡ ወሀለወ ፡ ወኪያከ ፡ ወመለኮትከ ፡ ኀረይኩ ።
 
-E orou naquela noite e disse: Meu Amlak, meu Amlak, Amlak Altíssimo, tu somente [és] para mim Amlak; e tu criaste tudo, e obra de tuas mãos [é] tudo o que foi e o que é; e a ti e à tua divindade escolhi.
+E orou nesta noite e disse: Meu Amlak, meu Amlak, Amlak Altíssimo, tu somente [és] para mim Amlak; e tu criaste tudo, e obra de tuas mãos [é] tudo o que foi e o que é; e a ti e à tua divindade escolhi.
 
 [Nota J12-N19](#j12-n19)
 
@@ -171,7 +171,7 @@ Salva-me da mão dos espíritos maus que dominam o pensamento do coração do se
 
 ወይቤ ፡ እመ ፡ እገብእሁ ፡ ውስተ ፡ ኡር ፡ ዘከለዳዊያን ፡ እለ ፡ እሙንቱ ፡ የኀሥሡ ፡ ገጽየ ፡ ከመ ፡ እግባእ ፡ ኀቤሆሙ ፡ ወሚመ ፡ እንበር ፡ ዝየ ፡ በዝ ፡ መካን ፡ ፍኖተ ፡ ርቱዐ ፡ ቅድሜከ ፡ ኪያሃ ፡ ሰርሕ ፡ በእደ ፡ ገብርከ ፡ ይግበር ፡ ወኢይሖር ፡ በስሕተተ ፡ ልብየ ፡ አምላኪየ ፡
 
-E disse: Voltarei para Ur dos Kaladawiyan, que buscam o meu rosto para que eu volte a eles, ou ficarei aqui, neste lugar? O caminho reto diante de ti, faze-o prosperar pela mão do teu servo, para que [ele] o faça; e que eu não ande no erro do meu coração, meu Amlak.
+E disse: Voltarei para Ur dos Kaladawiyan, que buscam o meu rosto para que eu volte a eles, ou ficarei aqui, neste lugar? O caminho reto diante de ti, faze-o prosperar pela mão do teu servo, para que [ele] o faça; e que [ele] não ande no erro do meu coração, meu Amlak.
 
 [Nota J12-N21](#j12-n21)
 
@@ -179,7 +179,7 @@ E disse: Voltarei para Ur dos Kaladawiyan, que buscam o meu rosto para que eu vo
 
 ወውእቱ ፡ ሶበ ፡ ፈጸመ ፡ ተናግሮ ፡ ወጸልዮ ። ወናሁ ፡ ቃለ ፡ እግዚአብሔር ፡ ተፈነወ ፡ ኀቤሁ ፡ በእዴየ ፡ እንዘ ፡ ይብል ፡ ነዓ ፡ አንተ ፡ እምድርከ ፡ ወእምነ ፡ ትዝምድከ ፡ ወእምነ ፡ ቤተ ፡ አቡከ ፡ ውስተ ፡ ምድር ፡ እንተ ፡ አርእየከ ። ወእሬስየከ ፡ ሕዝበ ፡ ዐቢየ ፡ ወብዙኀ ፡
 
-E ele, quando acabou de falar e de orar, eis que a palavra de Egziabher lhe foi enviada pela minha mão, dizendo: Vem tu, da tua terra, da tua linhagem e da casa de teu pai, para a terra que te mostrarei; e farei de ti um povo grande e numeroso.
+E ele, quando acabou de falar e de orar, e eis que a palavra de Egziabher lhe foi enviada pela minha mão, dizendo: Vem tu, da tua terra, e da tua linhagem, e da casa de teu pai, para a terra que te mostrarei; e farei de ti um povo grande e numeroso.
 
 [Nota J12-N22](#j12-n22)
 
@@ -195,7 +195,7 @@ E te abençoarei e engrandecerei o teu nome, e serás abençoado na terra; e em 
 
 ወእከውነከ ፡ ለከ ፡ ወለወልድከ ፡ ወለወልደ ፡ ወልድከ ፡ ወለኵሉ ፡ ዘርእከ ፡ አምላከ ፡ ኢትፍራህ ፡ እምይእዜ ፡ ወእስከ ፡ ኵሉ ፡ ትዝምደ ፡ ምድር ፡ አነ ፡ አምላክከ ።
 
-E serei, para ti, para teu filho, para o filho de teu filho e para toda a tua descendência, Amlak. Não temas: desde agora e até todas as linhagens da terra, eu [sou] teu Amlak.
+E serei, para ti, e para teu filho, e para o filho de teu filho, e para toda a tua descendência, Amlak. Não temas: desde agora e até todas as linhagens da terra, eu [sou] teu Amlak.
 
 [Nota J12-N24](#j12-n24)
 
@@ -211,7 +211,7 @@ E Egziabher Amlak me disse: Abre a boca dele e os ouvidos dele, [para que] ouça
 
 ወፈታሕኩ ፡ አፉሁ ፡ ወእዘኒሁ ፡ ወከናፍሪሁ ፡ ወአኀዝኩ ፡ እትናገር ፡ ምስሌሁ ፡ ዕብራይስጥ ፡ በልሳነ ፡ ፍጥረት ።
 
-E abri a boca dele, os ouvidos dele e os lábios dele, e comecei a falar com ele [em] hebraico, na língua da criação.
+E abri a boca dele e os ouvidos dele e os lábios dele, e comecei a falar com ele [em] hebraico, na língua da criação.
 
 [Nota J12-N26](#j12-n26)
 
@@ -235,7 +235,7 @@ E aconteceu, no sétimo ano da sexta semana, que falou com seu pai e lhe fez sab
 
 ወይቤሎ ፡ ታራ ፡ አቡሁ ፡ ሖር ፡ በሰላም ፡ አምላከ ፡ ዓለም ፡ ያርትዕ ፡ ፍኖተከ ፡ ወእግዚአብሔር ፡ ምስሌከ ፡ ወይትማኅፀንከ ፡ እምኵሉ ፡ እኩይ ። ወየሀብ ፡ ላዕሌከ ፡ ሣህለ ፡ ወምሕረተ ፡ ወሞገሰ ፡ በቅድመ ፡ እለ ፡ ይሬእዩከ ፡ ወኢይኰንንከ ፡ ኵሉ ፡ ውሉደ ፡ ሰብእ ፡ ለአእክዮ ፡ ዲቤከ ፡ ሖር ፡ በሰላም ።
 
-E Tara, seu pai, lhe disse: Vai em paz. O Amlak da eternidade endireite o teu caminho, e Egziabher [esteja] contigo e te tome sob a sua guarda de todo mal; e ponha sobre ti clemência, misericórdia e favor diante dos que te virem; e que nenhum dos filhos dos humanos exerça poder sobre ti para fazer mal contra ti. Vai em paz.
+E Tara, seu pai, lhe disse: Vai em paz. O Amlak da eternidade endireite o teu caminho, e Egziabher [esteja] contigo e te tome sob a sua guarda de todo mal; e ponha sobre ti clemência e misericórdia e favor diante dos que te virem; e que nenhum dos filhos dos humanos exerça poder sobre ti para fazer mal contra ti. Vai em paz.
 
 [Nota J12-N29](#j12-n29)
 
@@ -381,7 +381,7 @@ CSCO510 p.72-77/PDF89-94, 12:20. Comparado com o apoio CSCO511 p.69-75/PDF106-11
 
 ### J12-N21: Pergunta
 
-CSCO510 p.72-77/PDF89-94, 12:21. ወይቤ, terceira pessoa, como impresso; CSCO511 p.72/PDF109 nota que a maioria dos melhores manuscritos tem a primeira pessoa. እገብእሁ: o sufixo -hu é estranho; a oração é lida como pergunta (Voltarei...?), como no apoio. ሰርሕ: faze prosperar (Leslau śarrəḥa p.533/PDF585). Transcrição corrigida contra o impresso: recebido አምላኪየ ።, impresso አምላኪየ ፡; CSCO510 p.75/PDF92, linha 13, ampliação. Pontuação: divisor de palavra antes de 12:22; o ። está depois de ወጸልዮ, na linha seguinte.
+CSCO510 p.72-77/PDF89-94, 12:21. ወይቤ, terceira pessoa, como impresso; CSCO511 p.72/PDF109 nota que a maioria dos melhores manuscritos tem a primeira pessoa. እገብእሁ: o sufixo -hu é estranho; a oração é lida como pergunta (Voltarei...?), como no apoio. ሰርሕ: faze prosperar (Leslau śarrəḥa p.533/PDF585). Transcrição corrigida contra o impresso: recebido አምላኪየ ።, impresso አምላኪየ ፡; CSCO510 p.75/PDF92, linha 13, ampliação. Pontuação: divisor de palavra antes de 12:22; o ። está depois de ወጸልዮ, na linha seguinte. ወኢይሖር: terceira pessoa, como ይግበር; o sujeito é o servo, isto é, Abram falando de si. CSCO511 p.72/PDF109 traduz May I not proceed, em primeira pessoa; o impresso não traz essa forma (aparato de 12:21, CSCO510 p.75/PDF92).
 
 <a id="j12-n22"></a>
 
