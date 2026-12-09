@@ -1,0 +1,167 @@
+[
+ {
+  "unidade": "48:2",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "Fica [?] em abeto.",
+  "novo": "Fica [?] em abeto: o verbete fecha a palavra, não o sentido do lugar no episódio. O Leslau registra ʾilāṭe e ʾeleṭe (ኢላጤ, ኤሌጤ) e ʾelāṭe (ኤላጤ), fir (p.21/PDF73). Aparato (CSCO510 p.242/PDF259, ampliado): በኤሌቴ em 12; በአልቴ em 21; በአላተ em 35 44; በዓላቲ em 47 63, com interrogação do editor; ምጽላል] ምጸልል em 12, መጽላል em 21.",
+  "motivo": "abeto[?]: a palavra está no Leslau, mas a passagem é tida por corrompida (pousada de Êx 4:24, festa das cabanas, carvalho); a dúvida é de texto e de sentido. A marca fica; a nota ganha o verbete aberto e o aparato.",
+  "evidencia": "በአላቴ ፡ ምጽላል, CSCO510 p.242/PDF259 linhas 6-7 e aparato de 48:2 (imagens abertas); Leslau ʾilāṭe p.21/PDF73 col. a (imagem aberta)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "48:6",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "(CSCO511 p.312/PDF349). Fica [?].",
+  "novo": "(CSCO511 p.312/PDF349). ዘእንበለ também admite outros sentidos: o Leslau dá a ʾənbala, e a zaʾənbala, same, without, save, before, except, so that not (p.27/PDF79), de modo que sem que [o] fosse feito é leitura possível. Aparato (CSCO510 p.243/PDF260, ampliado): + በቃለ depois de ትግበር em 20; + ዘኢትገብረ depois de ይትገበር em 42c 44. Fica [?].",
+  "motivo": "antes que fosse feito[?]: a dúvida é de construção (emenda de Charles, leitura de Berger) e a conjunção tem mais de um sentido no dicionário. A marca fica; a nota ganha o verbete e o aparato.",
+  "evidencia": "ከመ ፡ ትግበር ፡ ዘእንበለ ፡ ይትገበር, CSCO510 p.243/PDF260 linha 5 e aparato de 48:6 (imagens abertas); Leslau ʾənbala p.27/PDF79 col. a (imagem aberta)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "48:9",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "feitiçarias[?]",
+  "novo": "feitiçarias",
+  "motivo": "ሥራያት é o plural em -āt de ሥራይ, feitiçaria; o feiticeiro, no Leslau, é outra forma, za-śərāy. O eles seguinte retoma os do Gebts, que o sufixo -ሆሙ e ለግብጽ já nomeiam; não é preciso fazer da feitiçaria uma pessoa. O magicians do inglês é interpretação sem nota.",
+  "evidencia": "ሥራያቲሆሙ ፡ ለግብጽ, CSCO510 p.243/PDF260 linha 13 e aparato de 48:9 (ሥርያቲሆሙ 58; de ፈርዖን a ሥራያቲሆሙ om. 38), imagens abertas; Leslau śaraya I p.536/PDF588 col. a (imagem aberta): śərāy, incantation, magic, witchcraft, sorcery; za-śərāy, pl. ʾəlla śərāy, sabʾa śərāy, sorcerer, magician; CSCO511 p.312/PDF349 (imagem aberta): He would help the Egyptian magicians",
+  "confianca": "média"
+ },
+ {
+  "unidade": "48:9",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "o plural não está impresso no verbete, e o inglês dá magicians; o eles que segue pede pessoas. Fica [?].",
+  "novo": "o plural em -āt não está impresso no verbete, que dá para feiticeiro outra forma, za-śərāy, plural ʾəlla śərāy, sabʾa śərāy (p.536/PDF588); ሥራያት é, pela forma, feitiçarias, não feiticeiros. O inglês dá magicians, sem nota (CSCO511 p.312/PDF349). O eles que segue retoma os do Gebts, que o sufixo -ሆሙ e ለግብጽ já nomeiam. Aparato (CSCO510 p.243/PDF260, ampliado): ሥርያቲሆሙ em 58; de ፈርዖን a ሥራያቲሆሙ omitido em 38.",
+  "motivo": "Acompanha o fechamento da marca.",
+  "evidencia": "Leslau p.536/PDF588; CSCO511 p.312/PDF349; CSCO510 p.243/PDF260 (imagens abertas nesta tarefa)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "48:10",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "Os males[?] deixamo-los fazer",
+  "novo": "O mal deixamo-los fazer",
+  "motivo": "L089: እከየሰኬ é እከየ, acusativo de እከይ, ʾəkay, o mal, mais as partículas -ሰ e -ኬ. O aparato confirma a divisão (lema እከየ e lema -ኬ, separados), e o Leslau tem o nome. O ge'ez está no singular; os males vinha do evil things do inglês.",
+  "evidencia": "እከየሰኬ, CSCO510 p.243/PDF260 linha 14 e aparato de 48:10 (እከየ] እከይ 12; እኩየ 17 21 38 63; pr ወ 21. -ኬ] om. 25 35 63), imagens abertas; Leslau ʾakaya p.17/PDF69 col. a (imagem aberta): ʾəkay, same as ʾəkkuy (n.), misfortune, evil thing, wickedness, malice, calamity; CSCO511 p.313/PDF350 (imagem aberta)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "48:10",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "እከየሰኬ: assim no impresso; o Leslau não tem a forma (raiz ʾky p.17/PDF69 conferida). O CSCO511 p.313/PDF350 anota que as partículas -ኬ e -ሰ funcionam como o μέν ... δέ grego (Dillmann, Lexicon 811); daí a leitura እከየ, os males, com partículas de contraste que respondem a ወፈውሰ, mas a cura. Essa divisão é dedução da nota, não lida no Dillmann; fica [?].",
+  "novo": "እከየሰኬ: እከየ, acusativo de እከይ, ʾəkay, o mal, mais as partículas -ሰ e -ኬ (L089). O Leslau dá ʾəkay, same as ʾəkkuy (n.), misfortune, evil thing, wickedness, malice, calamity (p.17/PDF69). O aparato separa as partes: lema እከየ, com እከይ em 12, እኩየ em 17 21 38 63 e ወ antes em 21; lema -ኬ, omitido em 25 35 63 (CSCO510 p.243/PDF260, ampliado). O CSCO511 p.313/PDF350 anota que -ኬ e -ሰ funcionam como o μέν ... δέ grego (Dillmann, Lexicon 811), em contraste com ወፈውሰ, a cura; o inglês dá evil things, no plural; o ge'ez tem o singular.",
+  "motivo": "Acompanha o fechamento da marca.",
+  "evidencia": "Leslau p.17/PDF69; CSCO510 p.243/PDF260; CSCO511 p.313/PDF350 (imagens abertas nesta tarefa)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "48:10",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota_titulo",
+  "antigo": "Os males",
+  "novo": "O mal",
+  "motivo": "O título repete a palavra trocada; aplicar só junto com a troca do português.",
+  "evidencia": "nota_titulo de 48:10",
+  "confianca": "média"
+ },
+ {
+  "unidade": "48:14",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "Charles leu beneath (CSCO511 p.313-314/PDF350-351). Fica [?].",
+  "novo": "Charles leu beneath (CSCO511 p.313-314/PDF350-351), tradução que o editor julga possível, mas pouco provável. O Leslau só dá a tāḥ(ə)ta below, under, beneath, underneath, e ba-tāḥ(ə)ta, under (p.572/PDF624); em lugar de é leitura do contexto, não do verbete. Aparato (CSCO510 p.244/PDF261, ampliado): እሐቲሆሙ em 63. Fica [?].",
+  "motivo": "por baixo[?]: o verbete sustenta o literal, e os editores leem em lugar de pelo contexto; a dúvida é de sentido. A marca fica; a nota ganha o verbete e o aparato.",
+  "evidencia": "በታሕቴሆሙ, CSCO510 p.244/PDF261 linha 12 e aparato de 48:14 (imagens abertas); Leslau tāḥ(ə)ta p.572/PDF624 col. b (imagem aberta); CSCO511 p.313/PDF350 (imagem aberta): a possible translation ... but not a very likely one",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "48:14",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "cem miríades[?]",
+  "novo": "cem miríades",
+  "motivo": "O Leslau dá a እልፍ thousand, ten thousand, myriad; o mesmo versículo escreve mil como ዐሠርቱ ፡ ምእት, dez centenas, e não como እልፍ, de modo que aqui እልፍ é a miríade, como o glossário fixou e o editor conta (1.000.000).",
+  "evidencia": "ምእተ ፡ እልፈ, CSCO510 p.244/PDF261 linha 13, e ወዐሠርቱ ፡ ምእት, linha 14 (imagem aberta); Leslau ʾəlf p.19/PDF71 col. a (imagem aberta)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "48:14",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "o Leslau dá a እልፍ mil e também dez mil (ʾəlf p.19/PDF71); o editor conta 1.000.000; com mil seriam 100.000. Fica [?].",
+  "novo": "o Leslau dá a እልፍ thousand, ten thousand, myriad (ʾəlf p.19/PDF71); o editor conta 1.000.000. O mesmo versículo diz mil por ዐሠርቱ ፡ ምእት, dez centenas, e não por እልፍ: aqui እልፍ é a miríade. No aparato (CSCO510 p.244/PDF261, ampliado), ምእተ tem variantes de grafia ou corrupções em 12 17 20 25 63; nenhuma dá outro número.",
+  "motivo": "Acompanha o fechamento da marca de cem miríades.",
+  "evidencia": "Leslau p.19/PDF71; CSCO510 p.244/PDF261 (imagens abertas nesta tarefa)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "48:14",
+  "frente": "C",
+  "tipo": "[?] manter",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "três[?]: ሠለስተ está no impresso; falta em 12 21 38 (aparato conferido em imagem), e o editor, com Berger, o toma por tradução errada do prefixo grego τρισ-. A dúvida é de texto; a nota antiga já diz isso.",
+  "evidencia": "ወእለሂ ፡ ሠለስተ ፡ ይዳለጉ, CSCO510 p.244/PDF261 linha 14 e aparato de 48:14 (ሠለስተ] om. 12 21 38; ወእለሂ] እለ 12); CSCO511 p.314/PDF351 (imagem aberta)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "48:14",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "ousados[?]",
+  "novo": "ousados",
+  "motivo": "L089: ይዳለጉ é da raiz de dalaga I, be bold, be ardent for battle; o livro traduz a mesma forma por ousados em 37:6, depois da revisão daquele lote, e o editor dá very brave.",
+  "evidencia": "ይዳለጉ, CSCO510 p.244/PDF261 linha 14 e aparato (-ዱ- 17 21 58; ይዴለጉ 35 39), imagens abertas; Leslau dalaga I p.131/PDF183 col. a (imagem aberta); 37:6 em jubileus-37-dados.json; CSCO511 p.314/PDF351 (imagem aberta)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "48:14",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "ይዳለጉ não está impresso no Leslau, que dá dalaga, ser ousado, ardente para a luta, e tadālaga (p.131/PDF183); a ligação é análise da forma.",
+  "novo": "ይዳለጉ é da raiz de dalaga I, be violent, be bold, be spirited, be ardent for battle (Leslau p.131/PDF183); a vogal longa da forma impressa é a de tadālaga, que o Leslau dá, de fontes modernas, com sentido recíproco (boast one to another). O livro já traduz a mesma forma por ousados em 37:6, e o editor dá very brave (CSCO511 p.314/PDF351). Aparato (CSCO510 p.244/PDF261, ampliado): -ዱ- em 17 21 58; ይዴለጉ em 35 39.",
+  "motivo": "Acompanha o fechamento da marca de ousados.",
+  "evidencia": "Leslau p.131/PDF183; CSCO511 p.314/PDF351; CSCO510 p.244/PDF261 (imagens abertas nesta tarefa)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "48:14",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "Ficam [?] em três e ousados.",
+  "novo": "Fica [?] em três.",
+  "motivo": "Acompanha o fechamento da marca de ousados; a de três fica.",
+  "evidencia": "nota de 48:14",
+  "confianca": "média"
+ },
+ {
+  "unidade": "48:18",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "Fica [?] em quando.",
+  "novo": "O dieweil de Dillmann, que o editor segue, vale enquanto ou visto que, e o editor traduz ተቀንዩ por they were made to work (CSCO511 p.315/PDF352). Aparato (CSCO510 p.245/PDF262, ampliado): ተቀንዮ em 39 42 44 48 58 63; ተቀንዩ omitido em 17; + ዘ depois de ህየንተ em 21 25 35; + ወህየንተ depois de ተቀንዩ em 25; ቀነይዎ em 48. Fica [?] em quando.",
+  "motivo": "quando[?]: com a forma finita, እንተ fica sem nome, e os tradutores lhe dão sentidos diferentes (quando, enquanto, visto que); a dúvida é de construção. A marca fica; a nota ganha o aparato e o sentido de dieweil.",
+  "evidencia": "ህየንተ ፡ ተቀንዩ ፡ እንተ ፡ ቀነይዎሙ ፡ በግፍዕ, CSCO510 p.245/PDF262 linha 12 e aparato de 48:18 (imagens abertas); CSCO511 p.314-315/PDF351-352 (imagens abertas)",
+  "confianca": "alta"
+ }
+]

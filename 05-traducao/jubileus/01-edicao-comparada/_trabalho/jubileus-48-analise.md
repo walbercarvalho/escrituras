@@ -77,3 +77,11 @@ Data: 09/12/2026. CSCO510 p.242-245/PDF259-262, imagens abertas na conferência 
 ## 48:19
 
 ወኢያውፃእናሆሙ ፡ ለውሉደ ፡ እስራኤል ፡ እምግብጽ ፡ ዕራቆሙ, e não fizemos sair os filhos de Esrael do Gebts nus; ዕራቅ, nu, vazio; aqui de mãos vazias.
+
+## Revisão F49, 09/12/2026: leituras que valem agora
+
+O texto acima é a análise feita antes da tradução e fica como histórico. Onde ele diverge, valem estas leituras ([relatório do lote 46-50](revisao/lote-46-50/RELATORIO.md)):
+
+- 48:9: ሥራያቲሆሙ, as feitiçarias deles: ሥራያት é plural de ሥራይ, feitiçaria; o feiticeiro é za-śərāy (Leslau p.536/PDF588). Não as pessoas.
+- 48:10: እከየሰኬ é እከየ, acusativo de እከይ, o mal (singular), com -ሰ e -ኬ (Leslau ʾəkay p.17/PDF69); o aparato separa os lemas.
+- 48:14: ምእተ ፡ እልፈ, cem miríades (Leslau ʾəlf p.19/PDF71: myriad); ይዳለጉ, ousados, de dalaga I, be bold (p.131/PDF183), como 37:6. Fica [?] em três e em por baixo.

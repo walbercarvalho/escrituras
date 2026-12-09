@@ -53,3 +53,9 @@ Data: 09/12/2026. CSCO510 p.251-255/PDF268-272, imagens abertas na conferência 
 ## 50:13
 
 ወሰብእ ፡ ዘይገብር ፡ ኵሎ ፡ ዘእምዝ ፡ በዕለተ ፡ ሰንበት ፡ ይሙት, e o homem que fizer qualquer coisa destas no dia de sábado, morra. ከመ ፡ ይኩኑ ፡ ውሉደ ፡ እስራኤል ፡ እንዘ ፡ ያሰነብቱ, para que os filhos de Esrael estejam guardando o sábado. በከመ ፡ ትእዛዛተ ፡ ሰንበታተ ፡ ምድር, segundo os mandamentos dos sábados da terra. በከመ ፡ ተጽሕፈ ፡ እምውስተ ፡ ጽላት, como foi escrito nas tábuas; ጽላት, tábuas, como ጽላተ ፡ ሰማይ. ዘወሀበኒ ፡ ውስተ ፡ እደዊየ, que ele me deu nas minhas mãos; fala o anjo. ከመ ፡ እጽሐፍ ፡ ለከ ፡ ሕገገ ፡ ጊዜ ፡ ወጊዜ, para que eu te escrevesse as leis de cada tempo; ጊዜ ፡ ወጊዜ, tempo e tempo, distributivo. በበ ፡ ኩፋሌ ፡ መዋዕሊሁ, segundo cada divisão dos seus tempos; በበ, distributivo; ኩፋሌ ፡ መዋዕል, divisão dos tempos, como 6:35 e o prólogo. Depois deste versículo, o impresso traz sem número o fecho do livro: ተፈጸመ ፡ በዝየ ፡ ነገር፡ ዘኩፋሌ ፡ መዋዕል, acabou-se aqui a palavra da Divisão dos Tempos; ተፈጸመ, completar-se; ነገር, palavra, assunto. Ele vai em nota, sem unidade própria.
+
+## Revisão F49, 09/12/2026: leituras que valem agora
+
+O texto acima é a análise feita antes da tradução e fica como histórico. Onde ele diverge, valem estas leituras ([relatório do lote 46-50](revisao/lote-46-50/RELATORIO.md)):
+
+- 50:11: ይሠጠው, que seja aceita: tasaṭwa, com ሰ no Leslau (p.519/PDF571); o manuscrito 20 tem ይሰጠው. Sem [?].

@@ -65,3 +65,13 @@ Data: 09/12/2026. CSCO510 p.237-239/PDF254-256, imagens abertas na conferência 
 ## 46:16
 
 ወያስተራኵስዎሙ ፡ ሰብአ ፡ ግብጽ ፡ ለውሉደ ፡ እስራኤል, e os homens do Gebts tinham por impuros os filhos de Esrael; አስተራኰሰ, considerar impuro, abominar, de ርኩስ, impuro; a conferir.
+
+## Revisão F49, 09/12/2026: leituras que valem agora
+
+O texto acima é a análise feita antes da tradução e fica como histórico. Onde ele diverge, valem estas leituras ([relatório do lote 46-50](revisao/lote-46-50/RELATORIO.md)):
+
+- 46:3: ወዐሠርተ ፡ ወሰብዐተ, E dezessete: o primeiro ወ é conjunção e tem o seu e; o ወ interno do numeral segue a convenção do livro.
+- 46:5: በመዋዕል ፡ አመ, nos dias em que, como 28:9 e 49:19 (era no tempo em que).
+- 46:6: በዕለት, no dia[?], literal; durante o dia seria maʿālta (Leslau ʿəlat p.603/PDF655).
+- 46:13: ወእመ ፡ አኮሰ, e, se não, porém: o -ሰ é a partícula porém.
+- 46:14: ሊቃነ ፡ ገባር, chefes de trabalhadores, locução do Leslau (liqa gabbār p.178/PDF230); sem [?].

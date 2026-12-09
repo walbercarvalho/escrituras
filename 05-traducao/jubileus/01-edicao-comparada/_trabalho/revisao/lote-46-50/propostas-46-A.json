@@ -1,0 +1,90 @@
+[
+  {
+    "unidade": "46:3",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "Dezessete anos ficou",
+    "novo": "E dezessete anos ficou",
+    "motivo": "O ወ que abre ወዐሠርተ ፡ ወሰብዐተ ፡ ዓመተ ፡ ነበረ é conjunção (liga à série: ficou 17 anos, e dez, e três, e oitenta) e não tem par no português; só o ወ interno do numeral composto (dez e sete, dezessete) segue a convenção do livro e não é tocado. Contagem em 46:3: 5 ወ de conjunção no ge’ez, 4 e no português (os demais ወ são do numeral 110 e do numeral 17, e o de ወልደ, da raiz).",
+    "evidencia": "ወዐሠርተ ፡ ወሰብዐተ ፡ ዓመተ ፡ ነበረ ፡ ምድረ ፡ ከናአን; CSCO510 p.237/PDF254 linhas 10-11 do impresso (imagem aberta); a análise 46:3 traz e dezessete anos ficou; aparato 46:3 ኣ(ዐሠርተ) om. em vários mss., o texto tem o ወ",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "46:5",
+    "frente": "A",
+    "tipo": "termo",
+    "campo": "portugues",
+    "antigo": "no tempo em que saíssem",
+    "novo": "nos dias em que saíssem",
+    "motivo": "በመዋዕል ፡ አመ é, literalmente, nos dias em que (መዋዕል, plural de ዕለት). O livro verte በመዋዕል assim em 8:8, 16:13, 28:9 e 49:19 (nos dias em que, nos dias que) e 10:5 (nos meus dias); no tempo em que, em 46:5, é a única exceção e perde o plural do ge’ez.",
+    "evidencia": "በመዋዕል ፡ አመ ፡ ይወፅኡ ፡ እምድረ ፡ ግብጽ; CSCO510 p.237/PDF254 linhas 16-17 do impresso (imagem aberta); ocorrências comparadas nos jubileus-NN-dados.json 8, 10, 16, 28 e 49; CSCO511 p.301/PDF338 linha 8 (at the time when, imagem aberta)",
+    "confianca": "média"
+  },
+  {
+    "unidade": "46:1",
+    "frente": "A",
+    "tipo": "forma verbal",
+    "campo": "portugues",
+    "antigo": "",
+    "novo": "",
+    "motivo": "ACHADO SEM TROCA, baixa. ከመ ፡ ያፍቅር ፡ እኅው ፡ እኅዋሁ: o segundo termo tem forma de plural com sufixo (os irmãos dele), em paralelo distributivo com o primeiro (o irmão ... os seus irmãos); o português dá o seu irmão. O CSCO511 p.300/PDF337 (nota each one loved the other) diz que o latim usa o plural (each one loved his brothers) e que o etíope lê o singular em እኅው, sem tratar de እኅዋሁ. Não abri o Leslau para esta forma; deixo à sessão, sem troca.",
+    "evidencia": "ከመ ፡ ያፍቅር ፡ እኅው ፡ እኅዋሁ; CSCO510 p.237/PDF254 linha 3 do impresso e aparato 46:1 (imagens abertas); CSCO511 p.300/PDF337 (imagem aberta)",
+    "confianca": "baixa"
+  },
+  {
+    "unidade": "46:2",
+    "frente": "A",
+    "tipo": "análise não seguida",
+    "campo": "portugues",
+    "antigo": "",
+    "novo": "",
+    "motivo": "ACHADO SEM TROCA, baixa. እለ ፡ ሐይወ: እለ é o relativo plural e concordaria com መዋዕለ (os dias que ele viveu depois do pai); o português, com que viveu, deixa o relativo preso a Yosef. O CSCO511 p.301/PDF338 verte that he lived, do mesmo modo. O aparato 46:2 tem várias variantes nesta oração (ዘሐይወ, ለሐይወ, ሕያው). Sem troca.",
+    "evidencia": "ኵሎ ፡ መዋዕለ ፡ ሕይወቱ ፡ ለዮሴፍ ፡ እለ ፡ ሐይወ; CSCO510 p.237/PDF254 linhas 6-7 e aparato 46:2 (imagens abertas); CSCO511 p.301/PDF338 (imagem aberta)",
+    "confianca": "baixa"
+  },
+  {
+    "unidade": "46:7",
+    "frente": "A",
+    "tipo": "colchetes",
+    "campo": "portugues",
+    "antigo": "",
+    "novo": "",
+    "motivo": "ACHADO SEM TROCA. e ele voltou à terra de Kanaan: o ge’ez tem só ወገብአ (o sujeito está na forma do verbo), e o ele marca a troca de sujeito (o rei de Kanaan, depois do novo rei do Gebts); fica sem colchetes, no mesmo caso dos pronomes pendentes de 37:3 e 38:1 (glossário, lote 36-40).",
+    "evidencia": "ወኀየለ ፡ እምኔሁ ፡ ወገብአ ፡ ምድረ ፡ ከናአን; CSCO510 p.238/PDF255 linha 6 do impresso (imagem aberta)",
+    "confianca": "baixa"
+  },
+  {
+    "unidade": "46:13",
+    "frente": "A",
+    "tipo": "forma verbal",
+    "campo": "portugues",
+    "antigo": "",
+    "novo": "",
+    "motivo": "ACHADO SEM TROCA, pendente de Walber (como ሕዝብ singular com verbo plural, 31:17-18). ሕዝበ ፡ ውሉደ ፡ እስራኤል ፡ ልህቁ ፡ ወበዝኁ: os dois verbos são plurais (3ª pessoa do plural), e o português põe o povo ... cresceu e multiplicou-se, no singular. Se ሕዝበ ፡ ውሉደ ፡ እስራኤል for lido como aposição (o povo, os filhos de Esrael, cresceram e multiplicaram-se), o plural se explica; se for construto (o povo dos filhos de Esrael), o verbo plural concorda por sentido. Sem troca.",
+    "evidencia": "ናሁ ፡ ሕዝበ ፡ ውሉደ ፡ እስራኤል ፡ ልህቁ ፡ ወበዝኁ; CSCO510 p.239/PDF256 linha 5 do impresso (imagem aberta); aparato 46:13 (ሕዝበ] ሕዝብ 20 21 35 38 42 47)",
+    "confianca": "baixa"
+  },
+  {
+    "unidade": "46:13",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "",
+    "novo": "",
+    "motivo": "ACHADO SEM TROCA. -ኒ depois de pronome (ወእሙንቱኒ, duas vezes: e antes que eles também nos ataquem; se não, eles também se juntarão) já está vertido por também nos dois casos. O caso de -ኒ depois de pronome está pendente de Walber; registro só para a sessão ver que 46:13 já traz a partícula.",
+    "evidencia": "ወእሙንቱኒ ፡ ዘእንበለ ፡ ይፅብኡነ ፡ ወእመ ፡ አኮሰ ፡ እሙንቱኒ ፡ ይዴመሩ; CSCO510 p.239/PDF256 linhas 7-8 do impresso (imagem aberta)",
+    "confianca": "média"
+  },
+  {
+    "unidade": "46:15",
+    "frente": "A",
+    "tipo": "palavra caída",
+    "campo": "portugues",
+    "antigo": "",
+    "novo": "",
+    "motivo": "ACHADO SEM TROCA, baixa. ያሐስሙ ፡ ላዕሌሆሙ: ላዕሌሆሙ (sobre eles) está vertido só pelo pronome de objeto os (os maltratavam); a análise registra o mesmo. O português não tem preposição natural aqui sem peso; sem troca.",
+    "evidencia": "ወመጠነ ፡ ያሐስሙ ፡ ላዕሌሆሙ; CSCO510 p.239/PDF256 linha 13 do impresso (imagem aberta)",
+    "confianca": "baixa"
+  }
+]

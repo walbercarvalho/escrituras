@@ -713,9 +713,8 @@ Capítulo 5: sete marcas [?] em cinco versículos. Capítulo 6: dezesseis marcas
 | 45:1 | Entrar; início do mês | [J45-N01](05-traducao/jubileus/01-edicao-comparada/jubileus-45.md#j45-n01) |
 | 45:12 | Quinta parte; quarta parte; ordenança | [J45-N12](05-traducao/jubileus/01-edicao-comparada/jubileus-45.md#j45-n12) |
 | 46:1 | Concordes; ajudar-se; crescer; dez semanas de anos | [J46-N01](05-traducao/jubileus/01-edicao-comparada/jubileus-46.md#j46-n01) |
-| 46:6 | Fazer jurar; de dia; Makamaron; vale; Ermon | [J46-N06](05-traducao/jubileus/01-edicao-comparada/jubileus-46.md#j46-n06) |
+| 46:6 | Fazer jurar; no dia; Makamaron; vale; Ermon | [J46-N06](05-traducao/jubileus/01-edicao-comparada/jubileus-46.md#j46-n06) |
 | 46:10 | Poucos; Abram teu pai | [J46-N10](05-traducao/jubileus/01-edicao-comparada/jubileus-46.md#j46-n10) |
-| 46:14 | Chefes de trabalhadores; cidades fortes; Pito e Ramse; muralha e muro | [J46-N14](05-traducao/jubileus/01-edicao-comparada/jubileus-46.md#j46-n14) |
 | 46:15 | Violência; maltratar | [J46-N15](05-traducao/jubileus/01-edicao-comparada/jubileus-46.md#j46-n15) |
 
 ## Jubileus 47-50, 09/12/2026
@@ -726,21 +725,16 @@ Capítulo 5: sete marcas [?] em cinco versículos. Capítulo 6: dezesseis marcas
 |---|---|---|
 | 48:2 | O que te falou; o abeto do abrigo | [J48-N02](05-traducao/jubileus/01-edicao-comparada/jubileus-48.md#j48-n02) |
 | 48:6 | Antes que fosse feito | [J48-N06](05-traducao/jubileus/01-edicao-comparada/jubileus-48.md#j48-n06) |
-| 48:9 | Levantar-se contra; cair na mão; feitiçarias | [J48-N09](05-traducao/jubileus/01-edicao-comparada/jubileus-48.md#j48-n09) |
-| 48:10 | Os males; a cura | [J48-N10](05-traducao/jubileus/01-edicao-comparada/jubileus-48.md#j48-n10) |
 | 48:14 | Por baixo; cem miríades; os ousados; lactente | [J48-N14](05-traducao/jubileus/01-edicao-comparada/jubileus-48.md#j48-n14) |
 | 48:18 | Décimo quarto; cobre; serviram, quando | [J48-N18](05-traducao/jubileus/01-edicao-comparada/jubileus-48.md#j48-n18) |
 | 49:13 | Cru, assado, cozido; com cuidado; ossos | [J49-N13](05-traducao/jubileus/01-edicao-comparada/jubileus-49.md#j49-n13) |
 | 49:14 | Dia ordenado; passagem; porque | [J49-N14](05-traducao/jubileus/01-edicao-comparada/jubileus-49.md#j49-n14) |
-| 49:15 | Memória; flagelo para ferir | [J49-N15](05-traducao/jubileus/01-edicao-comparada/jubileus-49.md#j49-n15) |
 | 49:16 | Não mais; diante da casa do santuário | [J49-N16](05-traducao/jubileus/01-edicao-comparada/jubileus-49.md#j49-n16) |
 | 49:20 | Base do altar; gordura; subjuntivos | [J49-N20](05-traducao/jubileus/01-edicao-comparada/jubileus-49.md#j49-n20) |
-| 49:21 | Região alguma; nela; seguir | [J49-N21](05-traducao/jubileus/01-edicao-comparada/jubileus-49.md#j49-n21) |
 | 49:22 | Guardem; o seu dia, dos dias; ázimos | [J49-N22](05-traducao/jubileus/01-edicao-comparada/jubileus-49.md#j49-n22) |
-| 49:23 | Agitação; atravessastes; completar | [J49-N23](05-traducao/jubileus/01-edicao-comparada/jubileus-49.md#j49-n23) |
+| 49:23 | Agitação; atravessaram; completar | [J49-N23](05-traducao/jubileus/01-edicao-comparada/jubileus-49.md#j49-n23) |
 | 50:8 | Contaminar; palavra de trabalho; viagem; comércio; carregar | [J50-N08](05-traducao/jubileus/01-edicao-comparada/jubileus-50.md#j50-n08) |
 | 50:9 | Palavra pulada; repousar; reino santo | [J50-N09](05-traducao/jubileus/01-edicao-comparada/jubileus-50.md#j50-n09) |
-| 50:11 | Expiação; continuamente; aceita | [J50-N11](05-traducao/jubileus/01-edicao-comparada/jubileus-50.md#j50-n11) |
 
 ## Jubileus 1-5: revisão F49, 09/12/2026
 
@@ -870,3 +864,23 @@ Reformuladas, com a marca mantida (só a nota): 41:15 (aparato com os acréscimo
 Sem mudança: 42:20 (início do mês e estacte), 44:1 (Karan e início do mês), 45:1 (início do mês).
 
 Achados da releitura sem troca, para revisão futura: ወይእዜኒ sem também (45:3); -ሂ e -ኒ depois de pronome (43:5, 44:10); -ኬ de 44:5 (አነኬ); እመቦ ፡ ከመ talvez em 42:11 e se acaso em 14:22 e 44:3; 40:4 diante da face da fome e 45:8 por causa da fome; 41:26 ኀደገ afastará; o -ሃ dos nomes próprios (45:2 ያዕቆብሃ); 43:11 e 43:13 ለነ depois de አቡነ; 43:9 com que sem colchetes; numeral composto com ወ; 37:2 ተጋአዘ ainda contenderam (fora do lote).
+
+## Jubileus 46-50: revisão F49, 09/12/2026
+
+Frente A (releitura palavra por palavra) só no capítulo 46, como a F49 delimita; frente C nas marcas [?] dos capítulos 46 a 50, contra o impresso CSCO510, com o aparato e o Leslau em imagem (método F50 e F52). Marcas: eram 27; ficam 19. No livro: 193 para 185. Relatório: [lote 46-50](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-46-50/RELATORIO.md).
+
+Retiradas, com a página aberta:
+
+- 46:14, chefes de trabalhadores: a locução liqa gabbār, taskmaster (Leslau p.178/PDF230); ግብር só em 48 58 (CSCO510 p.239/PDF256).
+- 48:9, feitiçarias: ሥራያት, plural de ሥራይ; o feiticeiro é za-śərāy (Leslau p.536/PDF588).
+- 48:10, O mal (antes Os males[?]): እከየ, acusativo de እከይ, com -ሰ e -ኬ; o aparato separa os lemas (CSCO510 p.243/PDF260); Leslau ʾəkay p.17/PDF69.
+- 48:14, cem miríades e ousados: እልፍ, myriad (Leslau p.19/PDF71), e o versículo diz mil por ዐሠርቱ ፡ ምእት; ይዳለጉ de dalaga I, be bold (p.131/PDF183), como 37:6. A marca de três fica.
+- 49:15, para ferir: ምሕፀት em 12 17 44 47 63 (CSCO510 p.249/PDF266), nome verbal de maḥaṣa, smite, injure (Leslau p.337/PDF389).
+- 49:21, nela: ወስቴቱ lido como ውስቴቱ, como ወስተ de 16:30; o aparato não tem lema (CSCO510 p.251/PDF268).
+- 50:11, que seja aceita: tasaṭwa com ሰ (Leslau p.519/PDF571); ይሰጠው no manuscrito 20 (CSCO510 p.254/PDF271).
+
+Reformuladas, com a marca mantida: 46:6 (de dia passou a no dia[?]; Leslau ʿəlat p.603/PDF655), 49:23 (atravessastes passou a atravessaram[?], a pessoa do texto; Leslau p.56/PDF108); só a nota em 46:1, 46:6 (Ermon), 46:10, 46:15, 48:2, 48:6, 48:14 (por baixo), 48:18, 49:13, 49:14, 49:16, 49:20, 49:22, 49:23 (agitação), 50:8 e 50:9.
+
+Sem mudança: 48:14 (três).
+
+Achados sem troca, para revisão futura: 47 a 50 sem frente A, com "e" caído de verdade apontado pelo contador (48:4, 50:5 e outros); 48:10 -ሰ e -ኬ de እከየሰኬ e ወፈውሰ mas a cura; 48:18 ተቀንዩ passivo no inglês e serviram no português; 46:1 እኅዋሁ plural; 46:7 ele sem colchetes; 46:13 ሕዝበ com verbo plural; 46:15 ላዕሌሆሙ só pelo pronome.

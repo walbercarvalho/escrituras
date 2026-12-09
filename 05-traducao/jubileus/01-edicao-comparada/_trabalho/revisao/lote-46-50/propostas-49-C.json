@@ -1,0 +1,145 @@
+[
+ {
+  "unidade": "49:13",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "As duas leituras ficam com [?].",
+  "novo": "As duas leituras ficam com [?]. O Leslau registra a locução baʾastaḥammo, carefully, eagerly, ao lado de ʾastaḥammo(t), care, e dá ao verbo também take care of, look after (ʾastaḥāmama p.233/PDF285): a gramática admite as duas construções. O aparato (CSCO510 p.249/PDF266, ampliado) tem ርእሶ em 12 35 39 42 44 48 58, ርእሱ em 21, ርእሰ em 63 e ርእዮ em 38; o texto-base, ርእስ, sem sufixo nem desinência de acusativo, não decide.",
+  "motivo": "A dúvida é de construção (com cuidado, a cabeça; ou cuidado da cabeça) e continua; a nota ganha o verbete e o aparato, que não resolvem.",
+  "evidencia": "በአስተሐምሞ ፡ ርእስ, CSCO510 p.248/PDF265 linha 15 e p.249/PDF266 linha 1 (ampliadas a 4x); aparato de 49:13, p.248/PDF265 e p.249/PDF266 (ርእስ]ርእሶ ...); Leslau p.233/PDF285 col. a e b (ampliadas)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "49:14",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "O sentido é que a festa não sai do seu dia nem do seu mês. Fica [?].",
+  "novo": "O sentido é que a festa não sai do seu dia nem do seu mês. O aparato (CSCO510 p.249/PDF266, ampliado) mostra copistas mexendo nas mesmas palavras: ውስቴታ, feminino, em 20, que se referiria a ዕለት; ዕለት por ዕለተ³ em 12 21 58 63; no segundo ወርኅ, ለወርኅ em 12 21 35 44 e እምወርኅ em 20; ተዐድዎተ em 25 e ተዐድዎት em 44. Nenhuma variante resolve a construção. Fica [?].",
+  "motivo": "A dúvida é de construção (preposições e antecedente de እምውስቴቱ) e continua; a nota ganha o aparato.",
+  "evidencia": "ወአልቦ ፡ ተዐድዎ ፡ እምውስቴቱ ፡ ዕለተ ፡ እምዕለት ፡ ወእምወርኅ ፡ ወርኅ, CSCO510 p.249/PDF266 linhas 7-8 e aparato de 49:14 (ampliado a 4x e 7x); Leslau ʿadawa p.56/PDF108 col. b (taʿadawa, taʿadwa: go beyond, step over, pass over)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "49:15",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "para ferir[?]",
+  "novo": "para ferir",
+  "motivo": "ማኅፀት não é lema no Leslau, mas cinco manuscritos têm ምሕፀት, que o Leslau registra como nome verbal de maḥaṣa (grafado também maḥaḍa, məḥḍa, com ፀ): smite, injure. O sentido ferir fica confirmado; a letra do texto fica.",
+  "evidencia": "ወለማኅፀት, CSCO510 p.249/PDF266 linha 12 e aparato de 49:15 (ማኅፀት]ምሕፀት 12 17 44 47 63; ሕፀት 58), ampliados a 4x; Leslau maḥaṣa I p.337/PDF389 col. a (ampliada)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "49:15",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "ማኅፀት: ferir; o Leslau não tem a forma (procurada nas raízes ḫḍ e mḫ); o editor diz que traduz ao pé da letra o quando eu ferir de Êx 12:13, enquanto o latim exterminet lembra a primeira parte, o destruidor (CSCO511 p.321/PDF358). Fica [?].",
+  "novo": "ማኅፀት: ferir. A forma do texto não é lema no Leslau, mas o aparato (CSCO510 p.249/PDF266, ampliado) tem ምሕፀት em 12 17 44 47 63 e ሕፀት em 58; ምሕፀት é o nome verbal de maḥaṣa, grafado também maḥaḍa, məḥḍa, com ፀ: smite, cut, pierce through, injure (Leslau maḥaṣa I p.337/PDF389: məḥṣat, verbal noun of maḥaṣa). ማኅፀት difere pela gutural ኅ no lugar de ሐ e pela vogal da primeira sílaba; a letra do texto fica (F37). O editor diz que a palavra traduz ao pé da letra o quando eu ferir de Êx 12:13, enquanto o latim exterminet lembra a primeira parte, o destruidor (CSCO511 p.321/PDF358).",
+  "motivo": "A marca vinha do verbete não achado; a busca pela forma das variantes (L093) achou o nome verbal no verbete de maḥaṣa.",
+  "evidencia": "CSCO510 p.249/PDF266 aparato de 49:15 ampliado a 4x; Leslau p.337/PDF389 col. a, ampliada a 3,2x",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "49:16",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "o ወ só se encaixa como contraste, [senão], como o but do inglês; fica [?].",
+  "novo": "o ወ só se encaixa como contraste, [senão], como o but do inglês. O aparato (CSCO510 p.249/PDF266, ampliado) mostra copistas diante da mesma dificuldade: 21 35 têm ዘእንበለ ፡ በውስተ, senão em, no lugar de እምቤተ, e 58 tem ዘእንበለ ፡ ውስተ no lugar de እም; 38 63 omitem a oração inteira, de ወበአንጸረ até o segundo እግዚአብሔር; 12 tem አንቀጸ por አንጸረ; 20 25 põem ቅድመ antes do segundo ቤተ. O texto-base fica, e a ligação continua incerta; fica [?].",
+  "motivo": "A dúvida é real (ligação da segunda oração com a negação) e continua; a nota ganha o aparato, que mostra as tentativas dos copistas.",
+  "evidencia": "ወበአንጸረ ፡ ቤተ ፡ መቅደሱ, CSCO510 p.249/PDF266 linhas 14-15 e aparato de 49:16 (እም(ዘእንበለ ፡ ውስተ 58) ቤተ]ዘእንበለ ፡ በውስተ 21 35; ወ² ... እግዚአብሔር²] om. 38 63; አንጸረ]አንቀጸ 12; ቤተ²] pr. ቅድመ 20 25), ampliados a 4x",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "49:20",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "o inglês tem base. Fica [?].",
+  "novo": "o inglês tem base. O aparato (CSCO510 p.250/PDF267, ampliado) traz nessa palavra a forma a que o Leslau dá base of an altar: መከየዳ em 20 e, com outra letra no meio, em 25; መከየዱ em 35; 58 tem ምክያደ. As duas formas são da raiz kyd, pisar (keda, tread); o texto-base fica com ምክያዳ. Fica [?].",
+  "motivo": "A dúvida lexical continua (o Leslau dá base a makayad, não a məkyād); a nota ganha o aparato, em que três manuscritos têm a forma com base of an altar.",
+  "evidencia": "ውስተ ፡ ምክያዳ ፡ ለምሥዋዕ, CSCO510 p.250/PDF267 linha 15 e aparato de 49:20 (ምክያዳ]-ደ 58; መከየዳ 20 (-ከ- 25); መከየዱ 35), ampliados a 4x e 9x; Leslau kyd I p.301/PDF353 col. a (ampliada)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "49:21",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "nela[?]",
+  "novo": "nela",
+  "motivo": "Na imagem ampliada o impresso tem mesmo ወ na primeira letra, e o aparato de 49:21 não registra a palavra; a única leitura que faz sentido é ውስቴቱ, nela, pronome que retoma ኀበ, como o glossário fez com o erro tipográfico ወስተ de 16:30.",
+  "evidencia": "ወስቴቱ, CSCO510 p.251/PDF268 linha 4 (ampliada a 9x: a primeira letra é igual à de ወኢይስሕቱ ao lado, sem o anel de ው de ውስተ em 49:20) e aparato de 49:21, sem lema para a palavra; GLOSSARIO.md, revisão dos lotes 16-20 e 21-25 (16:30 ወስተ)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "49:21",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "ወስቴቱ: assim no impresso, talvez lapso por ውስቴቱ, nela (ver a conferência); fica [?].",
+  "novo": "ወስቴቱ: assim no impresso (CSCO510 p.251/PDF268, linha 4, ampliada: a primeira letra é ወ, igual à de ወኢይስሕቱ ao lado), e o aparato de 49:21 não tem lema para a palavra. Lida como ውስቴቱ, nela, pronome que retoma ኀበ, onde, como o glossário fez com o erro tipográfico ወስተ de 16:30; a letra fica no ge'ez de trabalho (F37). O inglês não traduz o pronome.",
+  "motivo": "Acompanha o fechamento; a nota diz o que a imagem e o aparato mostram.",
+  "evidencia": "CSCO510 p.251/PDF268 linha 4 e aparato de 49:21, ampliados",
+  "confianca": "média"
+ },
+ {
+  "unidade": "49:22",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "o latim tempore sugere tempo em geral (CSCO511 p.324/PDF361); fica [?].",
+  "novo": "o latim tempore sugere tempo em geral (CSCO511 p.324/PDF361). O aparato (CSCO510 p.251/PDF268, ampliado) não decide: ዕለት por ዕለቶ em 21; ለለ por ለ em 20 44, o que daria dia após dia, como ዓመቶ ፡ ለለ ፡ ዓመት logo antes; ወ por ለ em 39 48; ዕለታተ em 17 e ዕለት em 20 58; 38 omite ወዕለቶ ፡ ለዕለታት, e 42 47 omitem ለዕለታት. Fica [?].",
+  "motivo": "A dúvida é real (ለ partitivo ou genitivo) e continua; a nota ganha o aparato, em que 20 44 leem ለለ, como na expressão do ano.",
+  "evidencia": "ወዕለቶ ፡ ለዕለታት, CSCO510 p.251/PDF268 linha 7 e aparato de 49:22 (ወዕለቶ ፡ (ዕለት 21) ለ (ለለ 20 44; ወ 39 48) ዕለታት (-ታተ 17; ዕለት 20 58)] om. 38. ለዕለታት] om. 42 47), ampliados a 4x",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "49:23",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "o dicionário não dá pressa, que é o sentido de Êx 12:11 e do inglês hastily (CSCO511 p.325/PDF362); fica [?].",
+  "novo": "o dicionário não dá pressa, que é o sentido de Êx 12:11 e do inglês hastily (CSCO511 p.325/PDF362). No verbete, wəlwāle é dado como igual a wəlwəl, perturbation, agitation, commotion, confusion, trepidation, e só o causativo ʾastawalāwala tem move hastily (Leslau walwala p.615/PDF667); a pressa fica perto, mas o nome não a registra. O aparato tem ወልዋሌ em 44 (CSCO510 p.251/PDF268). Fica [?].",
+  "motivo": "A dúvida é real (sentido do dicionário contra o sentido de Êxodo) e continua; a nota ganha o verbete inteiro e o aparato.",
+  "evidencia": "በውልዋሌ, CSCO510 p.251/PDF268 linha 11 e aparato de 49:23 (ውልዋሌ]ወልዋሌ 44), ampliados a 4x; Leslau walwala p.615/PDF667 col. a (ampliada)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "49:23",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "portugues",
+  "antigo": "até que atravessastes[?] o mar",
+  "novo": "até que atravessaram[?] o mar",
+  "motivo": "ተዐድዉ é terceira pessoa do plural do perfeito (taʿadwa, forma que o Leslau registra ao lado de taʿadawa); a segunda pessoa seria ተዐደውክሙ, como ገበርክምዋ e ሰለጥክምዋ. O português passa a seguir a forma do texto (regra do método, passo 5); a marca fica porque a troca de pessoa pode ser falha da transmissão.",
+  "evidencia": "ተዐድዉ, CSCO510 p.251/PDF268 linha 12 (ampliada a 9x e 20x) e aparato de 49:23 (ተዐድዉ]-ድው 20; ተዐደዉ 25 58; ተዐደው 48 63); Leslau ʿadawa p.56/PDF108 col. b",
+  "confianca": "média"
+ },
+ {
+  "unidade": "49:23",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "ተዐድዉ: a forma não tem a desinência da segunda pessoa plural dos verbos vizinhos; Charles leu entrastes, sem apoio de manuscrito, e o manuscrito 25 tem ተዐደዉ, atravessaram; fica [?].",
+  "novo": "ተዐድዉ: atravessaram. É a terceira pessoa do plural do perfeito de taʿadwa, forma que o Leslau registra ao lado de taʿadawa (go beyond, step over, pass over, p.56/PDF108); a segunda pessoa seria ተዐደውክሙ, com a desinência de ገበርክምዋ e ሰለጥክምዋ, os verbos vizinhos. O português segue a forma do texto; o primeiro português e o inglês tinham atravessastes. A troca de pessoa pode ser falha da transmissão, mas nenhum manuscrito tem a segunda pessoa: o aparato (CSCO510 p.251/PDF268, ampliado) dá ተዐድው em 20, ተዐደዉ em 25 58 e ተዐደው em 48 63. Charles leu entrastes, sem apoio de manuscrito. Fica [?].",
+  "motivo": "Acompanha a troca do português; corrige a nota antiga, que dava ተዐደዉ só em 25 (o aparato tem 25 58).",
+  "evidencia": "CSCO510 p.251/PDF268 aparato de 49:23 ampliado a 4x e 10x; Leslau p.56/PDF108 col. b",
+  "confianca": "média"
+ },
+ {
+  "unidade": "49:23",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota_titulo",
+  "antigo": "atravessastes",
+  "novo": "atravessaram",
+  "motivo": "O título repetia a palavra trocada; aplicar só junto com a troca do português.",
+  "evidencia": "nota_titulo atual: Agitação; atravessastes; completar",
+  "confianca": "média"
+ }
+]

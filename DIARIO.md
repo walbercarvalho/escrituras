@@ -843,3 +843,15 @@ Conferência de F10 no lote V-VII: títulos divinos de II,VI,VII passaram a Mele
 - Apoio inglês lido depois da releitura aramaica, apenas nos segmentos do lote, sem copiar notas ou adotar seus sentidos automaticamente.
 - Markdown, análises, consultas, conferências, pendências, HTML de estudo e leitor atualizados; estante regenerada; tabela de nomes conferida, sem forma nova a alterar. Verificação: 350 registros, 207 notas, 127 marcadores em 99 registros, zero falhas estruturais. Os dados das colunas fora do lote permaneceram iguais ao início.
 - Documentação atualizada; L094. [Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-XIX-XX/RELATORIO.md). Próximo: XXI-XXII; correção complementar de X,16 registrada para depois dos lotes principais, sem nova parada de avanço pela F54. Revisão integral e aprovação filológica ainda pendentes; HTML sem inspeção visual nesta revisão.
+
+## 09/12/2026: revisão F49 de Jubileus, lote 46-50
+
+- Escopo pela F49: frente A só no capítulo 46; frente C nas marcas [?] de 46 a 50.
+- Fonte: CSCO510, p.237-255 (PDF254-272), com o aparato; CSCO511 e Leslau nas páginas citadas no relatório.
+- Método: F50 e F52. Um leitor Sonnet fez a frente A do 46; a frente C ficou com dois leitores Opus (46 e 48; 49 e 50), depois que o primeiro leitor C travou sem gravar nada. A sessão principal julgou cada proposta contra o ge’ez.
+- 43 trocas (13 no português, 27 nas notas, 3 em títulos), 12 de 83 versículos com o texto mudado; nenhuma recusa. A sessão achou o -ሰ de ወእመ ፡ አኮሰ em 46:13 (e, se não, porém), que o leitor A não apontou.
+- Marcas [?]: de 27 para 19 no lote (fecharam 46:14 chefes de trabalhadores, 48:9 feitiçarias, 48:10 O mal, 48:14 cem miríades e ousados, 49:15 para ferir, 49:21 nela, 50:11 que seja aceita); no livro, de 193 para 185.
+- `contar_e.py 46`: três avisos, todos de numeral. Rodado também em 47-50, só como sinal: 30 avisos, e 48:4 e 50:5 têm "e" caído de verdade. Os capítulos 47 a 50 não tiveram frente A; ficou como ponto para Walber.
+- Análises de 46, 48, 49 e 50 com adendo das leituras que valem agora (L091). Glossário e REVISAO-PENDENTE acertados por gloss_46_50.py e rp_46_50.py. Livro e leitor gerados de novo; verificar.py: 1308 registros, 0 falhas.
+- Relatório: [lote 46-50](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-46-50/RELATORIO.md). Sem lição nova.
+- Próximo: frente D (nomes e critério para Tosaka), revisor independente e balanço. Pendente de Walber: ampliar a frente A aos capítulos 47 a 50.

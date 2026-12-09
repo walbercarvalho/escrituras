@@ -1,0 +1,101 @@
+[
+ {
+  "unidade": "46:1",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "A conjunção está em quase todos os manuscritos; Charles a suprimiu.",
+  "novo": "A conjunção está em quase todos os manuscritos; Charles a suprimiu. Aparato (CSCO510 p.237/PDF254, ampliado): ወ antes de ዐሠርተ omitido em 35 58; ዐሠርቱ, nominativo, em 12 48; ኵሉ, nominativo, em 39 42 47 48 63, e ወ antes de ኵሎ em 12; + ዓመታት depois de ኵሎ em 47; መዋዕሊሁ por መዋዕለ ፡ ሕይወቱ em 44. O texto-base tem os dois acusativos, ዐሠርተ e ኵሎ, que sustentam a duração; os nominativos de parte dos manuscritos sustentam a oração nominal. A conta com os anos de 46:3 continua sem explicação no próprio texto.",
+  "motivo": "dez semanas de anos[?]: a dúvida é de construção e de cronologia, não de palavra; o aparato mostra copistas divididos entre acusativo (duração) e nominativo (oração nominal). A marca fica; a nota ganha o aparato.",
+  "evidencia": "ወዐሠርተ ፡ ሱባዔ ፡ ዓመታት ፡ ኵሎ ፡ መዋዕለ, CSCO510 p.237/PDF254 linha 5 e aparato de 46:1, ampliados (imagem aberta nesta tarefa); CSCO511 p.300/PDF337 citado pela nota antiga",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "46:6",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "portugues",
+  "antigo": "sepultá-lo de dia[?]",
+  "novo": "sepultá-lo no dia[?]",
+  "motivo": "de dia, em português, é durante o dia; o Leslau dá esse sentido a outra palavra, maʿālta, e a ʿəlat dá day, time. No dia é o literal de በዕለት e deixa aberto qual dia; a marca fica.",
+  "evidencia": "በዕ|ለት, CSCO510 p.237/PDF254 última linha e p.238/PDF255 linha 1 (imagens abertas); Leslau ʿəlat p.603/PDF655 col. a (imagem aberta): day, time, space of time; baʿəlatu, the very day; maʿālta, during the day",
+  "confianca": "média"
+ },
+ {
+  "unidade": "46:6",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "በዕለት: de dia[?], ou naquele dia; o inglês dá on the day, sem nota.",
+  "novo": "በዕለት: no dia[?], literal. O Leslau dá a ʿəlat day, time, space of time, e baʿəlatu, com sufixo, the very day; durante o dia é outra palavra, maʿālta (p.603/PDF655). O texto pode dizer o dia da morte, o mesmo dia ou naquele dia; o inglês dá on the day, sem nota. Aparato (CSCO510 p.238/PDF255, ampliado): ዕለተ em 12; ካዕበ, de novo, em 21 35; በዕለት omitido em 38; ወቀቢሮቶ e በዕለት em ordem inversa em 39.",
+  "motivo": "Acompanha a troca de de dia por no dia e registra o verbete e o aparato.",
+  "evidencia": "Leslau p.603/PDF655 col. a; CSCO510 p.238/PDF255 aparato de 46:6 (imagens abertas nesta tarefa)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "46:6",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota_titulo",
+  "antigo": "de dia",
+  "novo": "no dia",
+  "motivo": "O título repete a palavra trocada; aplicar só junto com a troca do português.",
+  "evidencia": "nota_titulo de 46:6",
+  "confianca": "média"
+ },
+ {
+  "unidade": "46:6",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "A forma fica; a identificação fica em aberto.",
+  "novo": "A forma fica; a identificação fica em aberto. Aparato (CSCO510 p.238/PDF255, ampliado): ኤሬሞን em 21, ኤሎሞን em 39, ኤሮሞን em 48 63.",
+  "motivo": "Ermon[?]: o nome é a forma do impresso e a identificação (monte ou cidade do Egito) não se resolve pelo aparato, que só traz grafias próximas. A marca fica; a nota ganha o aparato.",
+  "evidencia": "ኤርሞን, CSCO510 p.238/PDF255 linha 4 e aparato de 46:6 (imagens abertas); CSCO511 p.301/PDF338 citado pela nota antiga",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "46:10",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "A forma do impresso fica, com [?].",
+  "novo": "Aparato (CSCO510 p.238/PDF255, ampliado): ዐብራም em 12 17, ዕብራም em 20, ዕንባርም em 21, ዕንበረም em 35 (38 com አ-), ዕብራን em 58; 35 e 38 têm a forma de Amram, e 21 uma forma próxima. A forma do impresso fica, com [?].",
+  "motivo": "Abram[?]: o impresso tem አብራም e o contexto pede Amram; o aparato mostra que só três manuscritos trazem Amram ou forma próxima. A forma do texto-base fica (F37); a nota ganha o aparato.",
+  "evidencia": "አብራም ፡ አቡከ, CSCO510 p.239/PDF256 linha 1 e aparato de 46:10 em p.238/PDF255 (imagens abertas nesta tarefa)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "46:14",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "chefes de trabalhadores[?]",
+  "novo": "chefes de trabalhadores",
+  "motivo": "O Leslau registra a própria locução, liqa gabbār, taskmaster, foreman; ሊቃነ é o plural de ሊቅ. O texto-base tem ገባር; ግብር, obras, é leitura de 48 58 e emenda de Charles. O sentido fecha sem emenda; o português literal fica.",
+  "evidencia": "ሊቃነ ፡ ገባር, CSCO510 p.239/PDF256 linha 10 e aparato de 46:14 (ገባር] ግብር 48 58; ሊቃነ] ሊቃናተ 21 35 38 39 42 47 48 58), imagens abertas; Leslau gabbār p.178/PDF230 col. b (imagem aberta)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "46:14",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "o CSCO511 p.303-304/PDF340-341 mantém ገባር.",
+  "novo": "o CSCO511 p.303-304/PDF340-341 mantém ገባር. A leitura ግብር está nos manuscritos 48 58 (CSCO510 p.239/PDF256, aparato ampliado); o texto-base tem ገባር, e a locução liqa gabbār está no Leslau, de modo que o sentido fecha sem emenda.",
+  "motivo": "Acompanha o fechamento da marca.",
+  "evidencia": "CSCO510 p.239/PDF256 aparato; Leslau p.178/PDF230 (imagens abertas nesta tarefa)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "46:15",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "A leitura oprimidos, ligada ao objeto, fica possível.",
+  "novo": "A leitura oprimidos, ligada ao objeto, fica possível. O Leslau (p.183/PDF235) registra o uso adverbial do nome, ba-gəfʿ e gəfʿa, unrighteously, wrongfully, e não o do particípio gəfuʿ; no aparato (CSCO510 p.239/PDF256, ampliado), ግፍዕ está em 35 38 58 e በ antes da palavra em 12 35 38 58: copistas que leram advérbio, como em በግፍዕ de 48:18. A marca fica.",
+  "motivo": "com violência[?]: a forma impressa é o particípio passivo (oprimido), e o advérbio documentado é o do nome; a dúvida entre advérbio e predicativo do objeto continua. A nota ganha o verbete e o aparato.",
+  "evidencia": "ግፉዐ, CSCO510 p.239/PDF256 linha 13 e aparato de 46:15 (imagens abertas); Leslau gafʿa p.183/PDF235 col. b (imagem aberta): gəfuʿ, pass. part., who is suffering wrong; gəfʿ, oppression, violence; ba-gəfʿ, gəfʿa, unrighteously",
+  "confianca": "alta"
+ }
+]

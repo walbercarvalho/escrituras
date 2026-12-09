@@ -1,0 +1,46 @@
+[
+ {
+  "unidade": "50:8",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "ገዪሶ: viagem [?]; o Leslau dá como sentido principal madrugar, fazer as coisas cedo, e viajar só como exemplo, e gays, jornada (gesa p.208/PDF260); o inglês dá set out on a trip.",
+  "novo": "ገዪሶ: viagem [?]; o Leslau dá como sentido principal madrugar, fazer as coisas cedo, e viajar só como exemplo, e gays, jornada (gesa p.208/PDF260); o inglês dá set out on a trip. ገዪሶ é o infinitivo de gesa, com a forma de ሠዪጥ, vender, no mesmo versículo; o verbete dá ainda gayyasa (Lt), hurry in the morning, e, nas línguas vizinhas, o tigré gesa, walk, travel, e o tigrínia gesä, travel to a foreign country. O aparato (CSCO510 p.253/PDF270, ampliado) tem ገዪሰ em 21 35 38 63; 12 omite de ከመ até ገዪሶ, e 39 42 47 omitem de ከመ até o terceiro ባቲ. Fica [?]: o ge'ez não separa madrugar de partir.",
+  "motivo": "A dúvida é real (sentido principal madrugar, viajar só como exemplo) e continua; a nota ganha a forma (infinitivo), o resto do verbete e o aparato.",
+  "evidencia": "ገዪሶ, CSCO510 p.253/PDF270 linha 10 e aparato de 50:8 (ገዪሶ]-ሰ 21 35 38 63; ከመ ... ገዪሶ] om. 12; ከመ ... ባቲ³] om. 39 42 47), ampliados a 4x; Leslau gys, gesa p.208/PDF260 col. b (ampliada)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "50:9",
+  "frente": "C",
+  "tipo": "[?] reformular",
+  "campo": "nota",
+  "antigo": "(CSCO511 p.326/PDF363, que traduz day of the holy kingdom). Fica [?].",
+  "novo": "(CSCO511 p.326/PDF363, que traduz day of the holy kingdom). No texto-base, ቅድስተ depois do primeiro ወዕለተ tem a desinência do acusativo, e ቅድስት depois de መንግሥት não, o que inclina para reino santo; mas o aparato (CSCO510 p.254/PDF271, ampliado) tira a força do argumento: 20 21 25 42 47 48 58 têm ቅድስት também depois do primeiro ዕለተ, e 12 17 têm መንግሥተ ፡ ቅድስተ, 35 só መንግሥተ; 38 omite ቅድስተ ፡ ወዕለተ e acrescenta ወለዕለት e ወቅድስተ; 63 omite de ወዕለተ até ቅድስት. Fica [?].",
+  "motivo": "A ambiguidade da concordância é real e continua; a nota ganha o argumento da desinência e o aparato, que o enfraquece.",
+  "evidencia": "ወዕለተ ፡ መንግሥት ፡ ቅድስት, CSCO510 p.254/PDF271 linha 4 e aparato de 50:9 (ቅድስተ ፡ (-ድስት 20 21 25 42 47 48 58) ወዕለተ (ዕለት 58)] om. 38; ወ(ዕለተ⁵) ... ቅድስት] om. 63; መንግሥት]-ተ 12 17 35; + ወለዕለት 38; ቅድስት]-ተ 12 17; + ወቅድስተ 38), ampliados a 4x",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "50:11",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "portugues",
+  "antigo": "que seja aceita[?]",
+  "novo": "que seja aceita",
+  "motivo": "A marca vinha só da letra (ሠ no texto, ሰ no Leslau); o manuscrito 20 tem a mesma palavra com ሰ, ይሰጠው, e o livro já aceita a troca das duas letras em ሠራዊት (49:18, Leslau sarwe).",
+  "evidencia": "ዘይሠጠው, CSCO510 p.254/PDF271 linha 13 e aparato de 50:11 (ይሠጠው]-ዉ 17 58; ይሰጠው 20; ሠጠው 21), ampliados a 4x; Leslau *saṭawa, tasaṭwa p.519/PDF571 col. b (ampliada)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "50:11",
+  "frente": "C",
+  "tipo": "[?] fechar",
+  "campo": "nota",
+  "antigo": "ዘይሠጠው: que seja aceita; o Leslau registra a raiz com ሰ, tasaṭwa, accept, e səṭəw, acceptable (p.519/PDF571), e não há entrada com ሠ; a equivalência das duas letras não está no verbete. Fica [?].",
+  "novo": "ዘይሠጠው: que seja aceita. O Leslau registra a raiz com ሰ: *saṭawa (K.Y), see tasaṭwa; tasaṭwa, accept, receive; səṭəw, acceptable, accepted, pleasant; səṭwat, acceptance, approval (p.519/PDF571); não há entrada com ሠ. O aparato (CSCO510 p.254/PDF271, ampliado) traz ይሰጠው, com ሰ, no manuscrito 20, ይሠጠዉ em 17 58 e ሠጠው em 21; a mesma troca de letra está em ሠራዊት (49:18), que o Leslau registra como sarwe. A letra do texto fica (F37). A forma exata do verbo não é lema; que seja aceita segue o sentido da família (acceptable) e o inglês acceptable.",
+  "motivo": "Acompanha o fechamento; a nota diz a evidência e o limite (a forma verbal exata).",
+  "evidencia": "CSCO510 p.254/PDF271 aparato de 50:11 ampliado a 4x; Leslau p.519/PDF571 col. b ampliada a 3x",
+  "confianca": "média"
+ }
+]

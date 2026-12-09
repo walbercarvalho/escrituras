@@ -93,3 +93,11 @@ Data: 09/12/2026. CSCO510 p.245-251/PDF262-268, imagens abertas na conferência 
 ## 49:23
 
 እስመ ፡ ዛተ ፡ በዓለ ፡ በውልዋሌ ፡ ገበርክምዋ, porque esta festa fizestes com pressa; ውልዋሌ, pressa, agitação; a conferir. አመ ፡ ትወፅኡ ፡ እምግብጽ, quando saíeis do Gebts. እስከ ፡ አመ ፡ ተዐድዉ ፡ ባሕረ ፡ ውስተ ፡ ገዳመ ፡ ሱር, até que atravessastes o mar para o deserto de Sur; ሱር, como o glossário (13:1); ገዳም, deserto. እስመ ፡ በኀበ ፡ ድንጋገ ፡ ባሕር ፡ ሰለጥክምዋ, porque junto à margem do mar a completastes; ሰለጠ, completar, a conferir; ድንጋግ, margem, como 47:4.
+
+## Revisão F49, 09/12/2026: leituras que valem agora
+
+O texto acima é a análise feita antes da tradução e fica como histórico. Onde ele diverge, valem estas leituras ([relatório do lote 46-50](revisao/lote-46-50/RELATORIO.md)):
+
+- 49:15: ማኅፀት, ferir: o aparato tem ምሕፀት, nome verbal de maḥaṣa, smite, injure (Leslau p.337/PDF389).
+- 49:21: ወስቴቱ lido como ውስቴቱ, nela, como ወስተ de 16:30; a letra do impresso fica.
+- 49:23: ተዐድዉ, atravessaram[?], terceira pessoa do plural do perfeito (Leslau taʿadwa p.56/PDF108); a análise acima dava atravessastes.

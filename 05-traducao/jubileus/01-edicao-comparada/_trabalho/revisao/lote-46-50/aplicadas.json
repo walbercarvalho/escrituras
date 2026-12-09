@@ -1,0 +1,389 @@
+[
+  {
+    "cap": "46-A",
+    "indice": 0,
+    "unidade": "46:3",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Dezessete anos ficou",
+    "novo": "E dezessete anos ficou"
+  },
+  {
+    "cap": "46-A",
+    "indice": 1,
+    "unidade": "46:5",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "no tempo em que saíssem",
+    "novo": "nos dias em que saíssem"
+  },
+  {
+    "cap": "46-C",
+    "indice": 0,
+    "unidade": "46:1",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "A conjunção está em quase todos os manuscritos; Charles a suprimiu.",
+    "novo": "A conjunção está em quase todos os manuscritos; Charles a suprimiu. Aparato (CSCO510 p.237/PDF254, ampliado): ወ antes de ዐሠርተ omitido em 35 58; ዐሠርቱ, nominativo, em 12 48; ኵሉ, nominativo, em 39 42 47 48 63, e ወ antes de ኵሎ em 12; + ዓመታት depois de ኵሎ em 47; መዋዕሊሁ por መዋዕለ ፡ ሕይወቱ em 44. O texto-base tem os dois acusativos, ዐሠርተ e ኵሎ, que sustentam a duração; os nominativos de parte dos manuscritos sustentam a oração nominal. A conta com os anos de 46:3 continua sem explicação no próprio texto."
+  },
+  {
+    "cap": "46-C",
+    "indice": 1,
+    "unidade": "46:6",
+    "campo": "portugues",
+    "tipo": "[?] reformular",
+    "antigo": "sepultá-lo de dia[?]",
+    "novo": "sepultá-lo no dia[?]"
+  },
+  {
+    "cap": "46-C",
+    "indice": 2,
+    "unidade": "46:6",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "በዕለት: de dia[?], ou naquele dia; o inglês dá on the day, sem nota.",
+    "novo": "በዕለት: no dia[?], literal. O Leslau dá a ʿəlat day, time, space of time, e baʿəlatu, com sufixo, the very day; durante o dia é outra palavra, maʿālta (p.603/PDF655). O texto pode dizer o dia da morte, o mesmo dia ou naquele dia; o inglês dá on the day, sem nota. Aparato (CSCO510 p.238/PDF255, ampliado): ዕለተ em 12; ካዕበ, de novo, em 21 35; በዕለት omitido em 38; ወቀቢሮቶ e በዕለት em ordem inversa em 39."
+  },
+  {
+    "cap": "46-C",
+    "indice": 3,
+    "unidade": "46:6",
+    "campo": "nota_titulo",
+    "tipo": "[?] reformular",
+    "antigo": "de dia",
+    "novo": "no dia"
+  },
+  {
+    "cap": "46-C",
+    "indice": 4,
+    "unidade": "46:6",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "A forma fica; a identificação fica em aberto.",
+    "novo": "A forma fica; a identificação fica em aberto. Aparato (CSCO510 p.238/PDF255, ampliado): ኤሬሞን em 21, ኤሎሞን em 39, ኤሮሞን em 48 63."
+  },
+  {
+    "cap": "46-C",
+    "indice": 5,
+    "unidade": "46:10",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "A forma do impresso fica, com [?].",
+    "novo": "Aparato (CSCO510 p.238/PDF255, ampliado): ዐብራም em 12 17, ዕብራም em 20, ዕንባርም em 21, ዕንበረም em 35 (38 com አ-), ዕብራን em 58; 35 e 38 têm a forma de Amram, e 21 uma forma próxima. A forma do impresso fica, com [?]."
+  },
+  {
+    "cap": "46-C",
+    "indice": 6,
+    "unidade": "46:14",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "chefes de trabalhadores[?]",
+    "novo": "chefes de trabalhadores"
+  },
+  {
+    "cap": "46-C",
+    "indice": 7,
+    "unidade": "46:14",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "o CSCO511 p.303-304/PDF340-341 mantém ገባር.",
+    "novo": "o CSCO511 p.303-304/PDF340-341 mantém ገባር. A leitura ግብር está nos manuscritos 48 58 (CSCO510 p.239/PDF256, aparato ampliado); o texto-base tem ገባር, e a locução liqa gabbār está no Leslau, de modo que o sentido fecha sem emenda."
+  },
+  {
+    "cap": "46-C",
+    "indice": 8,
+    "unidade": "46:15",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "A leitura oprimidos, ligada ao objeto, fica possível.",
+    "novo": "A leitura oprimidos, ligada ao objeto, fica possível. O Leslau (p.183/PDF235) registra o uso adverbial do nome, ba-gəfʿ e gəfʿa, unrighteously, wrongfully, e não o do particípio gəfuʿ; no aparato (CSCO510 p.239/PDF256, ampliado), ግፍዕ está em 35 38 58 e በ antes da palavra em 12 35 38 58: copistas que leram advérbio, como em በግፍዕ de 48:18. A marca fica."
+  },
+  {
+    "cap": "48-C",
+    "indice": 0,
+    "unidade": "48:2",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "Fica [?] em abeto.",
+    "novo": "Fica [?] em abeto: o verbete fecha a palavra, não o sentido do lugar no episódio. O Leslau registra ʾilāṭe e ʾeleṭe (ኢላጤ, ኤሌጤ) e ʾelāṭe (ኤላጤ), fir (p.21/PDF73). Aparato (CSCO510 p.242/PDF259, ampliado): በኤሌቴ em 12; በአልቴ em 21; በአላተ em 35 44; በዓላቲ em 47 63, com interrogação do editor; ምጽላል] ምጸልል em 12, መጽላል em 21."
+  },
+  {
+    "cap": "48-C",
+    "indice": 1,
+    "unidade": "48:6",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "(CSCO511 p.312/PDF349). Fica [?].",
+    "novo": "(CSCO511 p.312/PDF349). ዘእንበለ também admite outros sentidos: o Leslau dá a ʾənbala, e a zaʾənbala, same, without, save, before, except, so that not (p.27/PDF79), de modo que sem que [o] fosse feito é leitura possível. Aparato (CSCO510 p.243/PDF260, ampliado): + በቃለ depois de ትግበር em 20; + ዘኢትገብረ depois de ይትገበር em 42c 44. Fica [?]."
+  },
+  {
+    "cap": "48-C",
+    "indice": 2,
+    "unidade": "48:9",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "feitiçarias[?]",
+    "novo": "feitiçarias"
+  },
+  {
+    "cap": "48-C",
+    "indice": 3,
+    "unidade": "48:9",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "o plural não está impresso no verbete, e o inglês dá magicians; o eles que segue pede pessoas. Fica [?].",
+    "novo": "o plural em -āt não está impresso no verbete, que dá para feiticeiro outra forma, za-śərāy, plural ʾəlla śərāy, sabʾa śərāy (p.536/PDF588); ሥራያት é, pela forma, feitiçarias, não feiticeiros. O inglês dá magicians, sem nota (CSCO511 p.312/PDF349). O eles que segue retoma os do Gebts, que o sufixo -ሆሙ e ለግብጽ já nomeiam. Aparato (CSCO510 p.243/PDF260, ampliado): ሥርያቲሆሙ em 58; de ፈርዖን a ሥራያቲሆሙ omitido em 38."
+  },
+  {
+    "cap": "48-C",
+    "indice": 4,
+    "unidade": "48:10",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "Os males[?] deixamo-los fazer",
+    "novo": "O mal deixamo-los fazer"
+  },
+  {
+    "cap": "48-C",
+    "indice": 5,
+    "unidade": "48:10",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "እከየሰኬ: assim no impresso; o Leslau não tem a forma (raiz ʾky p.17/PDF69 conferida). O CSCO511 p.313/PDF350 anota que as partículas -ኬ e -ሰ funcionam como o μέν ... δέ grego (Dillmann, Lexicon 811); daí a leitura እከየ, os males, com partículas de contraste que respondem a ወፈውሰ, mas a cura. Essa divisão é dedução da nota, não lida no Dillmann; fica [?].",
+    "novo": "እከየሰኬ: እከየ, acusativo de እከይ, ʾəkay, o mal, mais as partículas -ሰ e -ኬ (L089). O Leslau dá ʾəkay, same as ʾəkkuy (n.), misfortune, evil thing, wickedness, malice, calamity (p.17/PDF69). O aparato separa as partes: lema እከየ, com እከይ em 12, እኩየ em 17 21 38 63 e ወ antes em 21; lema -ኬ, omitido em 25 35 63 (CSCO510 p.243/PDF260, ampliado). O CSCO511 p.313/PDF350 anota que -ኬ e -ሰ funcionam como o μέν ... δέ grego (Dillmann, Lexicon 811), em contraste com ወፈውሰ, a cura; o inglês dá evil things, no plural; o ge'ez tem o singular."
+  },
+  {
+    "cap": "48-C",
+    "indice": 6,
+    "unidade": "48:10",
+    "campo": "nota_titulo",
+    "tipo": "[?] fechar",
+    "antigo": "Os males",
+    "novo": "O mal"
+  },
+  {
+    "cap": "48-C",
+    "indice": 7,
+    "unidade": "48:14",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "Charles leu beneath (CSCO511 p.313-314/PDF350-351). Fica [?].",
+    "novo": "Charles leu beneath (CSCO511 p.313-314/PDF350-351), tradução que o editor julga possível, mas pouco provável. O Leslau só dá a tāḥ(ə)ta below, under, beneath, underneath, e ba-tāḥ(ə)ta, under (p.572/PDF624); em lugar de é leitura do contexto, não do verbete. Aparato (CSCO510 p.244/PDF261, ampliado): እሐቲሆሙ em 63. Fica [?]."
+  },
+  {
+    "cap": "48-C",
+    "indice": 8,
+    "unidade": "48:14",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "cem miríades[?]",
+    "novo": "cem miríades"
+  },
+  {
+    "cap": "48-C",
+    "indice": 9,
+    "unidade": "48:14",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "o Leslau dá a እልፍ mil e também dez mil (ʾəlf p.19/PDF71); o editor conta 1.000.000; com mil seriam 100.000. Fica [?].",
+    "novo": "o Leslau dá a እልፍ thousand, ten thousand, myriad (ʾəlf p.19/PDF71); o editor conta 1.000.000. O mesmo versículo diz mil por ዐሠርቱ ፡ ምእት, dez centenas, e não por እልፍ: aqui እልፍ é a miríade. No aparato (CSCO510 p.244/PDF261, ampliado), ምእተ tem variantes de grafia ou corrupções em 12 17 20 25 63; nenhuma dá outro número."
+  },
+  {
+    "cap": "48-C",
+    "indice": 11,
+    "unidade": "48:14",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "ousados[?]",
+    "novo": "ousados"
+  },
+  {
+    "cap": "48-C",
+    "indice": 12,
+    "unidade": "48:14",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "ይዳለጉ não está impresso no Leslau, que dá dalaga, ser ousado, ardente para a luta, e tadālaga (p.131/PDF183); a ligação é análise da forma.",
+    "novo": "ይዳለጉ é da raiz de dalaga I, be violent, be bold, be spirited, be ardent for battle (Leslau p.131/PDF183); a vogal longa da forma impressa é a de tadālaga, que o Leslau dá, de fontes modernas, com sentido recíproco (boast one to another). O livro já traduz a mesma forma por ousados em 37:6, e o editor dá very brave (CSCO511 p.314/PDF351). Aparato (CSCO510 p.244/PDF261, ampliado): -ዱ- em 17 21 58; ይዴለጉ em 35 39."
+  },
+  {
+    "cap": "48-C",
+    "indice": 13,
+    "unidade": "48:14",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "Ficam [?] em três e ousados.",
+    "novo": "Fica [?] em três."
+  },
+  {
+    "cap": "48-C",
+    "indice": 14,
+    "unidade": "48:18",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "Fica [?] em quando.",
+    "novo": "O dieweil de Dillmann, que o editor segue, vale enquanto ou visto que, e o editor traduz ተቀንዩ por they were made to work (CSCO511 p.315/PDF352). Aparato (CSCO510 p.245/PDF262, ampliado): ተቀንዮ em 39 42 44 48 58 63; ተቀንዩ omitido em 17; + ዘ depois de ህየንተ em 21 25 35; + ወህየንተ depois de ተቀንዩ em 25; ቀነይዎ em 48. Fica [?] em quando."
+  },
+  {
+    "cap": "49-C",
+    "indice": 0,
+    "unidade": "49:13",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "As duas leituras ficam com [?].",
+    "novo": "As duas leituras ficam com [?]. O Leslau registra a locução baʾastaḥammo, carefully, eagerly, ao lado de ʾastaḥammo(t), care, e dá ao verbo também take care of, look after (ʾastaḥāmama p.233/PDF285): a gramática admite as duas construções. O aparato (CSCO510 p.249/PDF266, ampliado) tem ርእሶ em 12 35 39 42 44 48 58, ርእሱ em 21, ርእሰ em 63 e ርእዮ em 38; o texto-base, ርእስ, sem sufixo nem desinência de acusativo, não decide."
+  },
+  {
+    "cap": "49-C",
+    "indice": 1,
+    "unidade": "49:14",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "O sentido é que a festa não sai do seu dia nem do seu mês. Fica [?].",
+    "novo": "O sentido é que a festa não sai do seu dia nem do seu mês. O aparato (CSCO510 p.249/PDF266, ampliado) mostra copistas mexendo nas mesmas palavras: ውስቴታ, feminino, em 20, que se referiria a ዕለት; ዕለት por ዕለተ³ em 12 21 58 63; no segundo ወርኅ, ለወርኅ em 12 21 35 44 e እምወርኅ em 20; ተዐድዎተ em 25 e ተዐድዎት em 44. Nenhuma variante resolve a construção. Fica [?]."
+  },
+  {
+    "cap": "49-C",
+    "indice": 2,
+    "unidade": "49:15",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "para ferir[?]",
+    "novo": "para ferir"
+  },
+  {
+    "cap": "49-C",
+    "indice": 3,
+    "unidade": "49:15",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "ማኅፀት: ferir; o Leslau não tem a forma (procurada nas raízes ḫḍ e mḫ); o editor diz que traduz ao pé da letra o quando eu ferir de Êx 12:13, enquanto o latim exterminet lembra a primeira parte, o destruidor (CSCO511 p.321/PDF358). Fica [?].",
+    "novo": "ማኅፀት: ferir. A forma do texto não é lema no Leslau, mas o aparato (CSCO510 p.249/PDF266, ampliado) tem ምሕፀት em 12 17 44 47 63 e ሕፀት em 58; ምሕፀት é o nome verbal de maḥaṣa, grafado também maḥaḍa, məḥḍa, com ፀ: smite, cut, pierce through, injure (Leslau maḥaṣa I p.337/PDF389: məḥṣat, verbal noun of maḥaṣa). ማኅፀት difere pela gutural ኅ no lugar de ሐ e pela vogal da primeira sílaba; a letra do texto fica (F37). O editor diz que a palavra traduz ao pé da letra o quando eu ferir de Êx 12:13, enquanto o latim exterminet lembra a primeira parte, o destruidor (CSCO511 p.321/PDF358)."
+  },
+  {
+    "cap": "49-C",
+    "indice": 4,
+    "unidade": "49:16",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "o ወ só se encaixa como contraste, [senão], como o but do inglês; fica [?].",
+    "novo": "o ወ só se encaixa como contraste, [senão], como o but do inglês. O aparato (CSCO510 p.249/PDF266, ampliado) mostra copistas diante da mesma dificuldade: 21 35 têm ዘእንበለ ፡ በውስተ, senão em, no lugar de እምቤተ, e 58 tem ዘእንበለ ፡ ውስተ no lugar de እም; 38 63 omitem a oração inteira, de ወበአንጸረ até o segundo እግዚአብሔር; 12 tem አንቀጸ por አንጸረ; 20 25 põem ቅድመ antes do segundo ቤተ. O texto-base fica, e a ligação continua incerta; fica [?]."
+  },
+  {
+    "cap": "49-C",
+    "indice": 5,
+    "unidade": "49:20",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "o inglês tem base. Fica [?].",
+    "novo": "o inglês tem base. O aparato (CSCO510 p.250/PDF267, ampliado) traz nessa palavra a forma a que o Leslau dá base of an altar: መከየዳ em 20 e, com outra letra no meio, em 25; መከየዱ em 35; 58 tem ምክያደ. As duas formas são da raiz kyd, pisar (keda, tread); o texto-base fica com ምክያዳ. Fica [?]."
+  },
+  {
+    "cap": "49-C",
+    "indice": 6,
+    "unidade": "49:21",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "nela[?]",
+    "novo": "nela"
+  },
+  {
+    "cap": "49-C",
+    "indice": 7,
+    "unidade": "49:21",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "ወስቴቱ: assim no impresso, talvez lapso por ውስቴቱ, nela (ver a conferência); fica [?].",
+    "novo": "ወስቴቱ: assim no impresso (CSCO510 p.251/PDF268, linha 4, ampliada: a primeira letra é ወ, igual à de ወኢይስሕቱ ao lado), e o aparato de 49:21 não tem lema para a palavra. Lida como ውስቴቱ, nela, pronome que retoma ኀበ, onde, como o glossário fez com o erro tipográfico ወስተ de 16:30; a letra fica no ge'ez de trabalho (F37). O inglês não traduz o pronome."
+  },
+  {
+    "cap": "49-C",
+    "indice": 8,
+    "unidade": "49:22",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "o latim tempore sugere tempo em geral (CSCO511 p.324/PDF361); fica [?].",
+    "novo": "o latim tempore sugere tempo em geral (CSCO511 p.324/PDF361). O aparato (CSCO510 p.251/PDF268, ampliado) não decide: ዕለት por ዕለቶ em 21; ለለ por ለ em 20 44, o que daria dia após dia, como ዓመቶ ፡ ለለ ፡ ዓመት logo antes; ወ por ለ em 39 48; ዕለታተ em 17 e ዕለት em 20 58; 38 omite ወዕለቶ ፡ ለዕለታት, e 42 47 omitem ለዕለታት. Fica [?]."
+  },
+  {
+    "cap": "49-C",
+    "indice": 9,
+    "unidade": "49:23",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "o dicionário não dá pressa, que é o sentido de Êx 12:11 e do inglês hastily (CSCO511 p.325/PDF362); fica [?].",
+    "novo": "o dicionário não dá pressa, que é o sentido de Êx 12:11 e do inglês hastily (CSCO511 p.325/PDF362). No verbete, wəlwāle é dado como igual a wəlwəl, perturbation, agitation, commotion, confusion, trepidation, e só o causativo ʾastawalāwala tem move hastily (Leslau walwala p.615/PDF667); a pressa fica perto, mas o nome não a registra. O aparato tem ወልዋሌ em 44 (CSCO510 p.251/PDF268). Fica [?]."
+  },
+  {
+    "cap": "49-C",
+    "indice": 10,
+    "unidade": "49:23",
+    "campo": "portugues",
+    "tipo": "[?] reformular",
+    "antigo": "até que atravessastes[?] o mar",
+    "novo": "até que atravessaram[?] o mar"
+  },
+  {
+    "cap": "49-C",
+    "indice": 11,
+    "unidade": "49:23",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "ተዐድዉ: a forma não tem a desinência da segunda pessoa plural dos verbos vizinhos; Charles leu entrastes, sem apoio de manuscrito, e o manuscrito 25 tem ተዐደዉ, atravessaram; fica [?].",
+    "novo": "ተዐድዉ: atravessaram. É a terceira pessoa do plural do perfeito de taʿadwa, forma que o Leslau registra ao lado de taʿadawa (go beyond, step over, pass over, p.56/PDF108); a segunda pessoa seria ተዐደውክሙ, com a desinência de ገበርክምዋ e ሰለጥክምዋ, os verbos vizinhos. O português segue a forma do texto; o primeiro português e o inglês tinham atravessastes. A troca de pessoa pode ser falha da transmissão, mas nenhum manuscrito tem a segunda pessoa: o aparato (CSCO510 p.251/PDF268, ampliado) dá ተዐድው em 20, ተዐደዉ em 25 58 e ተዐደው em 48 63. Charles leu entrastes, sem apoio de manuscrito. Fica [?]."
+  },
+  {
+    "cap": "49-C",
+    "indice": 12,
+    "unidade": "49:23",
+    "campo": "nota_titulo",
+    "tipo": "[?] reformular",
+    "antigo": "atravessastes",
+    "novo": "atravessaram"
+  },
+  {
+    "cap": "50-C",
+    "indice": 0,
+    "unidade": "50:8",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "ገዪሶ: viagem [?]; o Leslau dá como sentido principal madrugar, fazer as coisas cedo, e viajar só como exemplo, e gays, jornada (gesa p.208/PDF260); o inglês dá set out on a trip.",
+    "novo": "ገዪሶ: viagem [?]; o Leslau dá como sentido principal madrugar, fazer as coisas cedo, e viajar só como exemplo, e gays, jornada (gesa p.208/PDF260); o inglês dá set out on a trip. ገዪሶ é o infinitivo de gesa, com a forma de ሠዪጥ, vender, no mesmo versículo; o verbete dá ainda gayyasa (Lt), hurry in the morning, e, nas línguas vizinhas, o tigré gesa, walk, travel, e o tigrínia gesä, travel to a foreign country. O aparato (CSCO510 p.253/PDF270, ampliado) tem ገዪሰ em 21 35 38 63; 12 omite de ከመ até ገዪሶ, e 39 42 47 omitem de ከመ até o terceiro ባቲ. Fica [?]: o ge'ez não separa madrugar de partir."
+  },
+  {
+    "cap": "50-C",
+    "indice": 1,
+    "unidade": "50:9",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "(CSCO511 p.326/PDF363, que traduz day of the holy kingdom). Fica [?].",
+    "novo": "(CSCO511 p.326/PDF363, que traduz day of the holy kingdom). No texto-base, ቅድስተ depois do primeiro ወዕለተ tem a desinência do acusativo, e ቅድስት depois de መንግሥት não, o que inclina para reino santo; mas o aparato (CSCO510 p.254/PDF271, ampliado) tira a força do argumento: 20 21 25 42 47 48 58 têm ቅድስት também depois do primeiro ዕለተ, e 12 17 têm መንግሥተ ፡ ቅድስተ, 35 só መንግሥተ; 38 omite ቅድስተ ፡ ወዕለተ e acrescenta ወለዕለት e ወቅድስተ; 63 omite de ወዕለተ até ቅድስት. Fica [?]."
+  },
+  {
+    "cap": "50-C",
+    "indice": 2,
+    "unidade": "50:11",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "que seja aceita[?]",
+    "novo": "que seja aceita"
+  },
+  {
+    "cap": "50-C",
+    "indice": 3,
+    "unidade": "50:11",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "ዘይሠጠው: que seja aceita; o Leslau registra a raiz com ሰ, tasaṭwa, accept, e səṭəw, acceptable (p.519/PDF571), e não há entrada com ሠ; a equivalência das duas letras não está no verbete. Fica [?].",
+    "novo": "ዘይሠጠው: que seja aceita. O Leslau registra a raiz com ሰ: *saṭawa (K.Y), see tasaṭwa; tasaṭwa, accept, receive; səṭəw, acceptable, accepted, pleasant; səṭwat, acceptance, approval (p.519/PDF571); não há entrada com ሠ. O aparato (CSCO510 p.254/PDF271, ampliado) traz ይሰጠው, com ሰ, no manuscrito 20, ይሠጠዉ em 17 58 e ሠጠው em 21; a mesma troca de letra está em ሠራዊት (49:18), que o Leslau registra como sarwe. A letra do texto fica (F37). A forma exata do verbo não é lema; que seja aceita segue o sentido da família (acceptable) e o inglês acceptable."
+  },
+  {
+    "cap": "46-S",
+    "indice": 0,
+    "unidade": "46:13",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e, se não, eles também",
+    "novo": "e, se não, porém, eles também"
+  }
+]
