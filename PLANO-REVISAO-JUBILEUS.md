@@ -35,7 +35,8 @@ Fora: nova conferência da transcrição (só quando uma dúvida pedir); obter o
 | 9 | Lote 26-30 (A + C) | Claude | 40 min | ~40 min, junto com 31-35 | ~1,4 milhão | Sonnet 5.5 (A), Opus 5.5 (C e conferência) | feita |
 | 10 | Lote 31-35 (A + C) | Claude | 40 min | ~40 min, junto com 26-30 | ~1,4 milhão | Sonnet 5.5 (A), Opus 5.5 (C e conferência) | feita |
 | 11 | Lote 36-40 (A + C) | Claude | 40 min | ~30 min, em sessão nova | ~1,5 milhão | Sonnet 5.5 (A), Opus 5.5 (C e conferência) | feita |
-| 12-13 | Lotes 41-45 e 46-50 (41-45 é a próxima; uma sessão nova por lote) | Claude | 40 min cada (46-50: 35 min) | | 1,2–1,6 milhão cada | Sonnet 5.5 na releitura, Opus 5.5 nos [?] e na conferência (F50) | próxima: 41-45 |
+| 12 | Lote 41-45 (A + C) | Claude | 40 min | ~50 min, em sessão nova | ~1,5 milhão | Sonnet 5.5 (A), Opus 5.5 (C e conferência) | feita |
+| 13 | Lote 46-50 (47-50 só [?] e termos; sessão nova) | Claude | 35 min | | 1,2–1,6 milhão | Sonnet 5.5 na releitura, Opus 5.5 nos [?] e na conferência (F50) | próxima |
 | 14 | Nomes e Tosaka (D) | os dois | 1 h | | 100–200 mil | Opus 5.5 | pendente |
 | 15 | Revisão independente de amostra | Claude | 40 min | | 100–200 mil | Fable 5.2 | pendente |
 | 16 | Balanço, registro e commit final | Claude | 30 min | | 50–100 mil | Sonnet 5.5 | pendente |
