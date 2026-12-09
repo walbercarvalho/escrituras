@@ -826,3 +826,20 @@ Conferência de F10 no lote V-VII: títulos divinos de II,VI,VII passaram a Mele
 - Relatório: [lote 41-45](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-41-45/RELATORIO.md). Sem lição nova.
 - Próximo: lote 46-50, numa sessão nova.
 
+## 09/12/2026: revisão de 1QapGen, lote XIX-XX
+
+- Continuidade autorizada pela resposta A, F54. Leitura dos registros atuais e das lições antes do lote.
+- Releitura integral de 57 registros, 30 notas e 158 conjunções contra as imagens indicadas em auditoria-linhas.json. As preposições, sufixos, formas verbais e suplementos foram confrontados; análises históricas preservadas com seção corrente.
+- 56 propostas escritas antes das trocas; segunda conferência na mesma sessão independente, sem outro agente. Aplicadas 54, recusadas 2. Correspondências únicas de todos os campos conferidas antes da escrita; ensaio com última troca inválida recusado.
+- - XIX,7: restituído em de ב[שם]. XIX,24-25 e XX,12: relações repetidas e conjunções preservadas; XVII não foi reaberto para alterar dados neste lote.
+  - XIX,12,18,23,24 e XX,31: marcadas palavras dependentes de letras restauradas, incluindo passei, temo, muito, Mitsrayin e ouro. Toda a coluna XIX foi relida por esse padrão repetido. Nenhuma letra de fonte recebida foi retificada.
+  - O numeral חדא foi restituído em XIX,15, mantendo a quebra palmeira / uma entre 14 e 15. XIX,23 conserva em si mesma; XX,20 explicita a retomada pronominal do espírito e XX,25 o objeto na, a Sarai.
+  - XX,7: corrigida a segmentação ודלידיהא para e o que [é] de suas mãos. A nota anterior afirmava erroneamente que mãos não estava escrito. Jastrow I p.563-564/PDF579-580 foi aberto; retirado tudo, que não corresponde a כול nesta expressão, e fechada a marca sem acrescentar fazem.
+  - XIX,8 recebeu marca para a pessoa de דבקתה; XX,9 recebeu marca para לעובע, não identificado pela família pesquisada. Passar a não alcançaste e interpretar ויתוך como desprender-se foram propostas recusadas por baixa confiança.
+  - Análises e notas foram sincronizadas, inclusive clamou, benefício, silêncio e formas citadas de maneira diferente da transcrição. Os termos de doença e mão/mãos continuam marcados quando a consulta não fecha a forma ou o contexto.
+  - Apoio PDF64,66,68 confrontado depois do aramaico. Há exposição incidental ao início de XXI no final de PDF68, também declarada no rascunho anterior; não se alegará leitura cega dessa coluna.
+  - O quadro de conjunções registra todos os e conferidos, incluindo dois e já supridos em colchetes em XX,28-29, identificados expressamente como suplementos sem ו próprio. Eles não foram tratados como palavras conservadas no aramaico.
+- Marcas: 17 em 14 registros para 18 em 14. As fechadas preservam original e proposta anterior em fechadas.json; novas e mantidas conservam motivos e páginas. Nomes não decididos.
+- Apoio inglês lido depois da releitura aramaica, apenas nos segmentos do lote, sem copiar notas ou adotar seus sentidos automaticamente.
+- Markdown, análises, consultas, conferências, pendências, HTML de estudo e leitor atualizados; estante regenerada; tabela de nomes conferida, sem forma nova a alterar. Verificação: 350 registros, 207 notas, 127 marcadores em 99 registros, zero falhas estruturais. Os dados das colunas fora do lote permaneceram iguais ao início.
+- Documentação atualizada; L094. [Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-XIX-XX/RELATORIO.md). Próximo: XXI-XXII; correção complementar de X,16 registrada para depois dos lotes principais, sem nova parada de avanço pela F54. Revisão integral e aprovação filológica ainda pendentes; HTML sem inspeção visual nesta revisão.

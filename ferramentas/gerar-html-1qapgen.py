@@ -57,7 +57,7 @@ nav a {padding: .25rem .75rem; border: 1px solid #c9c0b1; border-radius: .3rem}
 <p class="source">Projeto Escrituras · versão de leitura · 09/12/2026</p>
 <h1>Gênesis Apócrifo</h1>
 <p>Testemunho 1QapGen ar · colunas I a IX</p>
-<p class="status"><strong>Rascunho: revisão parcial.</strong> Colunas revistas em 09/12/2026: I, II, V, VI, VII, X, XI, XII, XIII, XIV, XV, XVI, XVII. As demais colunas e o apêndice aguardam esta revisão. Aprovação filológica de Walber e dúvidas assinaladas pendentes.</p>
+<p class="status"><strong>Rascunho: revisão parcial.</strong> Colunas revistas em 09/12/2026: I, II, V, VI, VII, X, XI, XII, XIII, XIV, XV, XVI, XVII, XIX, XX. As demais colunas e o apêndice aguardam esta revisão. Aprovação filológica de Walber e dúvidas assinaladas pendentes.</p>
 <p>Original aramaico acima do português, com a numeração de coluna e linha do manuscrito. As notas ficam ao fim de cada coluna.</p>
 <p class="conventions"><strong>Convenções:</strong> [...] indica lacuna; [palavras], restauração editorial ou suplemento português, distinguido nas notas; <span class="doubt">[?]</span>, dúvida para revisão. Cancelamentos e sinais editoriais do original são explicados nas notas. A numeração conserva intervalos de lacuna e vestígios sem palavras traduzíveis. As colunas III, IV, VIII, IX e XVIII não têm unidade própria nesta seção da edição. Esta página reúne as 17 colunas principais disponíveis nesta edição e o apêndice fragmentário 1Q20. A cobertura do texto disponível está concluída em rascunho; o original perdido não foi reconstruído.</p>
 <nav aria-label="Escolher coluna">"""]

@@ -1,6 +1,6 @@
 # Balanço: Gênesis Apócrifo, 1QapGen ar
 
-**Atualização de 09/12/2026:** colunas revistas: I, II, V, VI, VII, X, XI, XII, XIII, XIV, XV, XVI, XVII. As demais colunas e o apêndice aguardam esta revisão. Há 126 marcas em 99 registros no conjunto; 350 registros e 207 notas. Os números abaixo descrevem o encerramento do rascunho em 07/12. [Último relatório parcial](_trabalho/revisao/lote-XV-XVI-XVII/RELATORIO.md). Aprovação filológica e onomástica pendentes.
+**Atualização de 09/12/2026:** colunas revistas: I, II, V, VI, VII, X, XI, XII, XIII, XIV, XV, XVI, XVII, XIX, XX. As demais colunas e o apêndice aguardam esta revisão. Há 127 marcas em 99 registros no conjunto; 350 registros e 207 notas. Os números abaixo descrevem o encerramento do rascunho em 07/12. [Último relatório parcial](_trabalho/revisao/lote-XIX-XX/RELATORIO.md). Aprovação filológica e onomástica pendentes.
 
 ## 1. Material, alcance e estado
 

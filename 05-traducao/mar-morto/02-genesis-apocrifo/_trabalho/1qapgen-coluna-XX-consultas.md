@@ -49,3 +49,9 @@ O juramento está truncado: não se afirmou que o rei jurou nunca ter tocado Sar
 ## N15, 32
 
 Hagar (הגר, hgr), Agar: Jastrow I p. 332 / PDF 348, verbete próprio Hagar. A descrição de serva de Sarah no dicionário não foi acrescentada à linha, que conserva apenas o nome e a entrega. Não se escolheu uma etimologia do nome. Entregou-a depende de shin restaurada; o trecho da escolta continua quebrado.
+
+## Revisão de 09/12/2026, lote XIX-XX
+
+Imagens abertas em 09/12/2026: Jastrow I p.86-88,563-564,683/PDF102-104,579-580,699; II p.929,944-945,1046,1181,1458,1548,1630,1646-1647,1667-1668/PDF246,261-262,363,498,775,865,947,963-964,984-985. הוי I p.338/PDF354, lote anterior.
+
+As notas distinguem referências históricas de páginas reabertas. Pesquisa OCR serviu apenas para localizar páginas, não para provar verbetes. Nenhum original retificado.

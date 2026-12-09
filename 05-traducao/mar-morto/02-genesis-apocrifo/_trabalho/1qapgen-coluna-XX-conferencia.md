@@ -273,3 +273,7 @@ Relido; notas pertinentes: N16.
 filho de meu irmão, comigo. E também Lot adquiriu para si muitos bens e tomou para si uma mulher dentre as filhas de [Mitsrayin], e eu [acampei com ele] [?].
 
 Relido; notas pertinentes: N16.
+
+## Revisão de 09/12/2026, lote XIX-XX
+
+Releitura integral, propostas e segunda conferência em [lote-XIX-XX](revisao/lote-XIX-XX/RELATORIO.md). As imagens e limites constam das notas. Não se alega colação com outro testemunho. 34 registros; 11 marcas abertas. Fonte relida integralmente e segunda passagem depois das propostas. Em XIX, mais de três omissões de restauração parcial exigiram nova atenção a toda a coluna. Apoio PDF64,66,68 nos segmentos XIX-XX depois do aramaico; início de XXI exposto antes nesta revisão e já no rascunho anterior, declarado no lote seguinte.

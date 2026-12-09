@@ -185,3 +185,7 @@ Relido; notas pertinentes: N12.
 [...]
 
 Relido; notas pertinentes: .
+
+## Revisão de 09/12/2026, lote XIX-XX
+
+Releitura integral, propostas e segunda conferência em [lote-XIX-XX](revisao/lote-XIX-XX/RELATORIO.md). As imagens e limites constam das notas. Não se alega colação com outro testemunho. 23 registros; 7 marcas abertas. Fonte relida integralmente e segunda passagem depois das propostas. Em XIX, mais de três omissões de restauração parcial exigiram nova atenção a toda a coluna. Apoio PDF64,66,68 nos segmentos XIX-XX depois do aramaico; início de XXI exposto antes nesta revisão e já no rascunho anterior, declarado no lote seguinte.

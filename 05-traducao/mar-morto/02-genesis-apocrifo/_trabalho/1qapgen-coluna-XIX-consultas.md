@@ -33,3 +33,9 @@ Sarai (שרי, śry), não Sarah/Sara: Jastrow II p. 1628-1629 / PDF 945-946 dis
 ## N10, 22
 
 שרי permite a leitura verbal começou [?] e o nome próprio Sarai. O apoio apresenta Sarai antes de ir a Tsoan; a lacuna impede fixar o sujeito e o nexo. A proposta verbal é provisória, não uma correção da fonte. Paro (פרעו, prʿw), faraó, e Tsoan (צען, ṣʿn), Zoã, são propostas de forma simples. Consultas negativas para verbetes próprios exatos: Jastrow II p. 1235 / PDF 552, família פרע, e p. 1285 / PDF 602, região alfabética de צעל; essas páginas não confirmam os nomes nem uma localização moderna.
+
+## Revisão de 09/12/2026, lote XIX-XX
+
+Imagens abertas em 09/12/2026: Jastrow I p.63-64,277-278/PDF79-80,293-294; II p.1630/PDF947; II p.1437,1050/PDF754,367, ראש e עול. נגד II p.871/PDF188 foi aberto no lote anterior.
+
+As notas distinguem referências históricas de páginas reabertas. Pesquisa OCR serviu apenas para localizar páginas, não para provar verbetes. Nenhum original retificado.

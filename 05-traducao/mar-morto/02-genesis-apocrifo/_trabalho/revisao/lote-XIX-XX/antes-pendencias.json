@@ -1,0 +1,266 @@
+{
+  "XIX": [
+    {
+      "id": "1QAPGEN-XIX-8-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XIX",
+      "linha": "8",
+      "ocorrencia": 1,
+      "original": "אל[הי א]ל[ה ע]ל[מיא …[…]… עד כען לא דבקתה לטורא קדישא ונגדת",
+      "proposta_portuguesa": "[Elahi] (אלהי, meu Deus), [Elah] (אלה, Deus de) [eternidades] [...] Até agora não alcancei a montanha santa, e prossegui [?]",
+      "notas": [
+        "N1",
+        "N2"
+      ],
+      "motivo": "O começo está lacunoso. Nome e parte de Elaha em 7 e Elahi/Elah/eternidades em 8 são restaurações da edição, por isso as palavras portuguesas correspondentes estão entre colchetes. Elahi é a forma com sufixo meu, Elah a forma ligada ao complemento; não foram substituídas pelo hebraico Elohai/Elohim. Jastrow I p. 66-67 / PDF 82-83, אלה/אלהא, família Deus, já consultada em imagem; o verbete não certifica todas as flexões e vogais qumrânicas. קדישא em montanha santa é adjetivo, não título divino. נגדת: proposta prossegui [?], verbo de deslocamento ligado à família נגד. Jastrow II p. 871 / PDF 188 registra puxar, conduzir, fluir e extensões, mas não resolve sozinho o emprego de viagem desta forma. O apoio entende partir; a nuance permanece aberta, sem importar o sentido de flagelar de outra construção.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XIX-10-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XIX",
+      "linha": "10",
+      "ocorrencia": 1,
+      "original": "[תרתין שנין ת]מן vacat והוא כפנא בארעא דא כולא ושמעת די ע[בו]רא ה[וא] במצרין ונגדת",
+      "proposta_portuguesa": "[dois anos] [ali]. E houve fome nesta terra inteira, e ouvi que [havia] [cereal] em Mitsrayin, e prossegui [?]",
+      "notas": [
+        "N2",
+        "N3"
+      ],
+      "motivo": "נגדת: proposta prossegui [?], verbo de deslocamento ligado à família נגד. Jastrow II p. 871 / PDF 188 registra puxar, conduzir, fluir e extensões, mas não resolve sozinho o emprego de viagem desta forma. O apoio entende partir; a nuance permanece aberta, sem importar o sentido de flagelar de outra construção. Chevron (חברון, ḥbrwn), identificação tradicional Hebrom: Jastrow I p. 422 / PDF 438 tem verbete próprio. A etimologia do nome não foi fixada. A construção da cidade e os dois anos têm letras restauradas; traduziu-se toda palavra dependente dessas letras entre colchetes, sem reconstruir a história ausente.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XIX-12-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XIX",
+      "linha": "12",
+      "ocorrencia": 1,
+      "original": "ראשי נהרא …[…]כען אנחנא … ארענא [וח]לפת שבעת ראשי נהרא דן די",
+      "proposta_portuguesa": "braços [?] do rio [...] agora nós [...] nossa terra [e] passei os sete braços [?] deste rio que",
+      "notas": [
+        "N4"
+      ],
+      "motivo": "Karmona (כרמונא, krmwnʾ) é o rio nomeado no original. Consulta negativa para entrada própria exata em Jastrow I p. 671 / PDF 687: כרם, כרמונא, Carmel e Carmi não comprovam identidade com este rio. ראשי, literalmente cabeças de, foi traduzido braços [?] na rede fluvial, duas vezes; cabeceiras continua alternativa. Não foi acrescentado Nilo nem um mapa moderno.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XIX-12-2",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XIX",
+      "linha": "12",
+      "ocorrencia": 2,
+      "original": "ראשי נהרא …[…]כען אנחנא … ארענא [וח]לפת שבעת ראשי נהרא דן די",
+      "proposta_portuguesa": "braços [?] do rio [...] agora nós [...] nossa terra [e] passei os sete braços [?] deste rio que",
+      "notas": [
+        "N4"
+      ],
+      "motivo": "Karmona (כרמונא, krmwnʾ) é o rio nomeado no original. Consulta negativa para entrada própria exata em Jastrow I p. 671 / PDF 687: כרם, כרמונא, Carmel e Carmi não comprovam identidade com este rio. ראשי, literalmente cabeças de, foi traduzido braços [?] na rede fluvial, duas vezes; cabeceiras continua alternativa. Não foi acrescentado Nilo nem um mapa moderno.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XIX-14-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XIX",
+      "linha": "14",
+      "ocorrencia": 1,
+      "original": "vacat וחלמת אנה אברם חלם בלילה מעלי לארע מצרין וחזית בחלמי [וה]א ארז חד ותמרא",
+      "proposta_portuguesa": "E sonhei, eu, Avram (Abrão), um sonho na noite de minha entrada [?] na terra de Mitsrayin, e vi em meu sonho: [e eis] um cedro e uma palmeira",
+      "notas": [
+        "N5"
+      ],
+      "motivo": "Avram (אברם, ʾbrm), forma distinta de Avraham/Abraão, identificação tradicional Abrão. Jastrow I p. 9 / PDF 25 foi consultado no setor אבר, sem verbete próprio do nome confirmado nessa página; não se declarou uma etimologia. מעלי: minha entrada, com a alternativa antes de minha entrada; a expressão temporal permanece [?], embora o apoio leia noite da entrada. Sonhei um sonho conserva o objeto repetido.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XIX-22-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XIX",
+      "linha": "22",
+      "ocorrencia": 1,
+      "original": "[…]…[…] ופרעו צ[ען …] שרי למפנה לצען",
+      "proposta_portuguesa": "[...] e Paro (faraó) [de Tsoan (Zoã)] [...] começou [?] a retornar a Tsoan.",
+      "notas": [
+        "N10"
+      ],
+      "motivo": "שרי permite a leitura verbal começou [?] e o nome próprio Sarai. O apoio apresenta Sarai antes de ir a Tsoan; a lacuna impede fixar o sujeito e o nexo. A proposta verbal é provisória, não uma correção da fonte. Paro (פרעו, prʿw), faraó, e Tsoan (צען, ṣʿn), Zoã, são propostas de forma simples. Consultas negativas para verbetes próprios exatos: Jastrow II p. 1235 / PDF 552, família פרע, e p. 1285 / PDF 602, região alfabética de צעל; essas páginas não confirmam os nomes nem uma localização moderna.",
+      "estado": "revisão futura em outro projeto; não validado"
+    }
+  ],
+  "XX": [
+    {
+      "id": "1QAPGEN-XX-3-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XX",
+      "linha": "3",
+      "ocorrencia": 1,
+      "original": "[נ]עים וכמא רקיק לה שער ראישה כמא יאין להון לה עיניהא ומא רגג הוא לה אנפהא וכול נץ",
+      "proposta_portuguesa": "[agradável], e quão fino [é] o cabelo de sua cabeça, quão belos [são] seus olhos, e quão desejável [é] seu rosto [?], e todo o esplendor [?]",
+      "notas": [
+        "N1"
+      ],
+      "motivo": "Vestígios sem palavras em 1. A descrição começa quebrada em 2; não foi inventado seu sujeito. אנפהא pode ser lido na descrição como rosto [?] ou nariz, opção do apoio. Jastrow I p. 87-88 / PDF 103-104 foi aberto: remissões de אנפי e palavras vizinhas, sem definição exata suficiente para decidir esta ocorrência. נץ é esplendor [?], imagem de flor/brilho; Jastrow II p. 929 / PDF 246, נץ, florescer/brilhar; p. 1279 / PDF 596, ציץ/flor, cognato e remissões, não prova isolada da forma qumrânica. Alternativa literal florescência em nota, sem converter a comparação em anatomia adicional.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XX-3-2",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XX",
+      "linha": "3",
+      "ocorrencia": 2,
+      "original": "[נ]עים וכמא רקיק לה שער ראישה כמא יאין להון לה עיניהא ומא רגג הוא לה אנפהא וכול נץ",
+      "proposta_portuguesa": "[agradável], e quão fino [é] o cabelo de sua cabeça, quão belos [são] seus olhos, e quão desejável [é] seu rosto [?], e todo o esplendor [?]",
+      "notas": [
+        "N1"
+      ],
+      "motivo": "Vestígios sem palavras em 1. A descrição começa quebrada em 2; não foi inventado seu sujeito. אנפהא pode ser lido na descrição como rosto [?] ou nariz, opção do apoio. Jastrow I p. 87-88 / PDF 103-104 foi aberto: remissões de אנפי e palavras vizinhas, sem definição exata suficiente para decidir esta ocorrência. נץ é esplendor [?], imagem de flor/brilho; Jastrow II p. 929 / PDF 246, נץ, florescer/brilhar; p. 1279 / PDF 596, ציץ/flor, cognato e remissões, não prova isolada da forma qumrânica. Alternativa literal florescência em nota, sem converter a comparação em anatomia adicional.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XX-7-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XX",
+      "linha": "7",
+      "ocorrencia": 1,
+      "original": "נשין שופר שפרה ועליא שפרהא לעלא מן כולהן ועם כול שפרא דן חכמא שגיא עמהא ודלידיהא",
+      "proposta_portuguesa": "as mulheres sua beleza [é] bela, e sua beleza [é] elevada acima de todas elas. E com toda esta beleza [há] muita sabedoria com ela; e tudo que [é] dela [?]",
+      "notas": [
+        "N2"
+      ],
+      "motivo": "חדיה: seios, Jastrow I p. 426 / PDF 442, חדי/חדיא, peito/seio. Mantidos brancura, braços, mãos, palmas, dedos, pés e pernas, sem omissão do corpo. A leitura coxas para שקים aparece no apoio; pernas preserva a designação ampla do membro, sem harmonizar outra descrição poética. גנון, câmara nupcial, conserva o contexto matrimonial, sem supor idade infantil. עליא em 7 é elevada, adjetivo da beleza, não título Ilaya. וכל דלידיהא em 7-8, tudo que é dela [?], tem nexo incerto; o apoio amplia para tudo que fazem suas mãos, mas mãos não está escrito nessa expressão.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XX-10-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XX",
+      "linha": "10",
+      "ocorrencia": 1,
+      "original": "למלכא דאחי הוא כדי הוית מתגר על דילהא ושביקת אנה אברם בדילהא ולא קטילת ובכית אנה",
+      "proposta_portuguesa": "ao rei que ele [é] meu irmão, para que eu obtivesse benefício [?] por causa dela. E fui deixado, eu, Avram, por causa dela, e não fui morto. E chorei, eu,",
+      "notas": [
+        "N3",
+        "N4"
+      ],
+      "motivo": "Chirqanosh (חרקנוש, ḥrqnwš), identificação tradicional Hircano, conserva as consoantes registradas; não identifica um personagem histórico específico. Jastrow I p. 506 / PDF 522, setor חרק, não confirmou entrada própria exata do nome. Uma só boca foi mantida, imagem compreensível de concordância. O rei toma Sarai por mulher e deseja matar Avram; não se suavizou o relato. מתגר: a hipótese inicial sendo hostilizado foi abandonada. Jastrow II p. 1646 / PDF 963, תגר, viajar/comerciar e extensão lucrar/ser beneficiado, favorece obter benefício [?] no nexo כדי; p. 1647 / PDF 964 contém outros homógrafos de disputa. A sintaxe foi revista para a finalidade assim eu obteria benefício por causa dela, de acordo com a declaração da irmã; nuance da construção continua marcada. Não se confundiu a forma com מתגרה da família גרה.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XX-16-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XX",
+      "linha": "16",
+      "ocorrencia": 1,
+      "original": "ארעא ובכית וחשית בליליא דן שלח לה אל עליון רוח מכדש למכתשה ולכול אנש ביתה רוח",
+      "proposta_portuguesa": "da terra. E chorei e fiquei em silêncio. Nesta noite El Elyon enviou-lhe uma ruach (רוח, espírito) feridora [?], para feri-lo e a todos os homens de sua casa, uma ruach",
+      "notas": [
+        "N8"
+      ],
+      "motivo": "חשית: fiquei em silêncio. A hipótese fiquei triste foi corrigida após consulta: Jastrow I p. 509-510 / PDF 525-526, חוש/חוש e חשא, calar/silêncio, com sentido de sofrer em outro emprego. O nexo chorar e calar é conservado. מכדש, feridora [?], parece metátese da família כתש/כדש; Jastrow I p. 683 / PDF 699, כתש, golpear/afligir e formas aramaicas. A página confirma a família de golpear, não prova sozinha a metátese exata. A letra inicial é kaf, não qof: não é מקדש, templo. Repetiu-se ruach antes e depois do complemento.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XX-17-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XX",
+      "linha": "17",
+      "ocorrencia": 1,
+      "original": "באישא והואת כתשא לה ולכול אנש ביתה ולא יכל למקרב בהא ואף לא ידעהא והוא עמה",
+      "proposta_portuguesa": "má; e ela feria a ele e a todos os homens de sua casa; e ele não podia aproximar-se dela, e também não a conheceu. E ele esteve com ela [?]",
+      "notas": [
+        "N9"
+      ],
+      "motivo": "ידע, conheceu-a, é expressão de relação sexual no contexto da aproximação impedida; conservou-se o literal compreensível e explicou-se aqui. Jastrow I p. 565 / PDF 581, ידע, conhecer e eufemismo sexual na seção hebraica, com formas aramaicas no verbete. Não se afirmou que houve relação. והוא עמה: ele esteve com ela [?], antecedente provável o rei; a redação inicial invertia o pronome e foi corrigida. A grafia permite discussão do valor verbal/pronominal, mantida aberta. Dois anos aparece duas vezes, sem condensação.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XX-22-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XX",
+      "linha": "22",
+      "ocorrencia": 1,
+      "original": "מלכא ואסמוך ידי עלוהי ויחת ארי ב[ח]לם חז[ני] ואמר לה לוט לא יכול אברם דדי לצליא על",
+      "proposta_portuguesa": "rei, e apoiasse minha mão [?] sobre ele, e ele viveria, pois em sonho [me viu]. E Lot lhe disse: Avram, meu tio, não pode orar pelo",
+      "notas": [
+        "N11"
+      ],
+      "motivo": "ידי, minha mão [?], também admite minhas mãos; a escrita consonantal não decide o número. A mesma proposta singular aparece em 29; o apoio escolhe mãos, alternativa mantida. Não se inferiu um rito a partir dessa escolha. דדי, meu tio, acompanha o parentesco explícito filho de meu irmão em 11 e 34; não é só querido. A condição de devolver Sarai antecede a oração.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XX-26-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XX",
+      "linha": "26",
+      "ocorrencia": 1,
+      "original": "ויתוך מנכה מכתשא דן ורוח שחלניא וקרא [מ]ל[כ]א לי ואמר לי מא עבדתה לי בדיל [שר]י ותאמר",
+      "proposta_portuguesa": "e cessará [?] de ti este golpe e a ruach de chagas [?]. E o [rei] chamou-me e disse-me: Que me fizeste por causa de [Sarai], e disseste",
+      "notas": [
+        "N12",
+        "N13"
+      ],
+      "motivo": "A fala de Chirqanosh repete golpes/flagelos e nomeia Sarai mulher de Avram. ויתוך, cessará [?]: Jastrow II p. 944 / PDF 261, נתך, derreter/reduzir/fluir, é uma comparação lexical possível, não confirmação da forma inteira; p. 1667-1668 / PDF 984-985, תך/תוך e palavras vizinhas, não resolveu o verbo. רוח שחלניא, ruach de chagas [?], permanece hipótese; Jastrow II p. 1548 / PDF 865, שחל e família de descascar/retirar, não traz definição inequívoca de males repugnantes/úlceras desta forma. A interpretação pestilências do apoio fica como alternativa, sem falsa certeza lexical. O rei pergunta pelo engano sobre irmã/mulher, manda sair e pede oração. גער, repreender, permanece no texto; [e afastada] é suplemento português para o complemento de separação, não outro verbo aramaico. Em 28-29, para que fosse curado ele respeita a quebra da linha, sem fundir unidades. Em 29 preservaram-se viveu, levantou-se e deu; o sujeito contínuo é o rei, sem trocar levantou-se por começo de nova cena. Cabeça e parte de ruach foram restauradas pela edição.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XX-26-2",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XX",
+      "linha": "26",
+      "ocorrencia": 2,
+      "original": "ויתוך מנכה מכתשא דן ורוח שחלניא וקרא [מ]ל[כ]א לי ואמר לי מא עבדתה לי בדיל [שר]י ותאמר",
+      "proposta_portuguesa": "e cessará [?] de ti este golpe e a ruach de chagas [?]. E o [rei] chamou-me e disse-me: Que me fizeste por causa de [Sarai], e disseste",
+      "notas": [
+        "N12",
+        "N13"
+      ],
+      "motivo": "A fala de Chirqanosh repete golpes/flagelos e nomeia Sarai mulher de Avram. ויתוך, cessará [?]: Jastrow II p. 944 / PDF 261, נתך, derreter/reduzir/fluir, é uma comparação lexical possível, não confirmação da forma inteira; p. 1667-1668 / PDF 984-985, תך/תוך e palavras vizinhas, não resolveu o verbo. רוח שחלניא, ruach de chagas [?], permanece hipótese; Jastrow II p. 1548 / PDF 865, שחל e família de descascar/retirar, não traz definição inequívoca de males repugnantes/úlceras desta forma. A interpretação pestilências do apoio fica como alternativa, sem falsa certeza lexical. O rei pergunta pelo engano sobre irmã/mulher, manda sair e pede oração. גער, repreender, permanece no texto; [e afastada] é suplemento português para o complemento de separação, não outro verbo aramaico. Em 28-29, para que fosse curado ele respeita a quebra da linha, sem fundir unidades. Em 29 preservaram-se viveu, levantou-se e deu; o sujeito contínuo é o rei, sem trocar levantou-se por começo de nova cena. Cabeça e parte de ruach foram restauradas pela edição.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XX-29-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XX",
+      "linha": "29",
+      "ocorrencia": 1,
+      "original": "הו וסמכת ידי על [ראי]שה ואתפלי מנה מכתשא ואתגערת [מנה רוחא] באישתא וחי וקם ויהב",
+      "proposta_portuguesa": "ele, e apoiei minha mão [?] sobre sua [cabeça], e o golpe afastou-se dele, e foi repreendida [e afastada dele a ruach] má, e ele viveu, e levantou-se, e deu",
+      "notas": [
+        "N13"
+      ],
+      "motivo": "O rei pergunta pelo engano sobre irmã/mulher, manda sair e pede oração. גער, repreender, permanece no texto; [e afastada] é suplemento português para o complemento de separação, não outro verbo aramaico. Em 28-29, para que fosse curado ele respeita a quebra da linha, sem fundir unidades. Em 29 preservaram-se viveu, levantou-se e deu; o sujeito contínuo é o rei, sem trocar levantou-se por começo de nova cena. Cabeça e parte de ruach foram restauradas pela edição.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XX-34-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XX",
+      "linha": "34",
+      "ocorrencia": 1,
+      "original": "בר אחי עמי ואף לוט קנה לה נכסין שגיאין ונסב לה אנתה מן בנת [מצרין] והוית ש[רא עמה]",
+      "proposta_portuguesa": "filho de meu irmão, comigo. E também Lot adquiriu para si muitos bens e tomou para si uma mulher dentre as filhas de [Mitsrayin], e eu [acampei com ele] [?].",
+      "notas": [
+        "N16"
+      ],
+      "motivo": "נכסין, bens, não foi limitado a gado/rebanhos, como o apoio. O casamento explicitamente atribuído é de Lot. והוית ש[רא עמה]: e eu [acampei com ele] [?], primeira pessoa provável de הוית, com שרא עמה restaurado; o início de XXI continua os lugares de acampamento. A hipótese feminina ela morava com ele do rascunho foi corrigida, mas a morfologia e o sufixo continuam documentados para revisão. Não se atribuiu outra esposa a Avram.",
+      "estado": "revisão futura em outro projeto; não validado"
+    }
+  ]
+}

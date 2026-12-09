@@ -1384,3 +1384,14 @@ Formas fixadas ou corrigidas na releitura dos capítulos 41 a 45 contra o impres
 - Objeto acrescentado sem sufixo no ge’ez: entre colchetes, 41:2 ([a] odiou), 41:23 ([o] achou), 41:24 (não [o] fez), 42:7 (não [o] souberam).
 
 Pontos levantados e não decididos, para Walber: ወይእዜኒ fica E agora, sem também, em 45:3 e no livro todo; -ሂ e -ኒ depois de pronome em 43:5 (ንሕነሂ, ወንሕነሂ) e 44:10 (ወይእቲኒ); -ኬ enfático de 44:5 (አነኬ) sem forma fixada (então em 42:10, mas em 48:10); እመቦ ፡ ከመ talvez em 42:11 e se acaso em 14:22 e 44:3; እምቅድመ ፡ ገጸ ፡ ዐባር diante da face da fome em 40:4 e por causa da fome em 45:8; ኀደገ afastará em 41:26 (a ira e o flagelo); o -ሃ de nome próprio (ያዕቆብሃ 45:2, ፋሬስሃ, ሴሎምሃ) sem par no português; ለነ depois de አቡነ em 43:11 e 43:13 sem par; 43:9 com que nos defenderemos, com sem colchetes; numeral composto com ወ (41:1, 42:1, 44 e 45).
+
+## 1QapGen: revisão de 09/12/2026, lote XIX-XX
+
+- ודלידיהא, XX,7: e o que [é] de suas mãos, segmentação ו + ד + ל + ידיהא, sem כול e sem verbo fazem. Jastrow I p.563-564/PDF579-580, imagens abertas. A marca dessa expressão fechou.
+- יד/ידי, XX,22 e 29: mão [?], com mãos como alternativa de número, mesmas páginas. O reconhecimento da família não resolve a grafia do número nesta passagem.
+- ראשי, XIX,12: braços [?] do rio, com cabeceiras como alternativa, II p.1437/PDF754, cabeça/ponta/início. עול, entrar, II p.1050/PDF367, sustenta a base de minha entrada [?], não o nexo temporal inteiro.
+- שרי: começar em XIX,22 [?] e acampar em XX,34 [?], II p.1630/PDF947. O nome Sarai é homógrafo, sem identidade lexical com o verbo.
+- תגר, XX,10: obter benefício [?], II p.1646-1647/PDF963-964, distinguindo o homógrafo de disputa. מכדש, ויתוך e שחלניא permanecem propostas lexicais não comprovadas na forma exata pelas famílias consultadas.
+- דבקתה, XIX,8: pessoa em aberto; a grafia não foi alterada. לעובע, XX,9: hipótese procurar trazê-la [?], com nota de que דברהא também admite verbo finito.
+
+[Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-XIX-XX/RELATORIO.md). Nomes e títulos continuam com as propostas anteriores, sem decisão nova de Walber.

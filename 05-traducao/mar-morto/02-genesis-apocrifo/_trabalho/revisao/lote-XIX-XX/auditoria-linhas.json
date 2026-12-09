@@ -1,0 +1,726 @@
+[
+  {
+    "unidade": "XIX,6",
+    "original": "…[…]…[…]…",
+    "portugues": "[...]",
+    "analise": "6: vestígios e lacunas, sem palavra traduzível; o trecho anterior não foi recomposto.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XIX,7",
+    "original": "…[…]. וקרית תמן ב[שם ]אל[הא] ואמרת אנתה הוא",
+    "portugues": "[...] e invoquei ali em [nome de] [Elaha] (אלהא, Deus), e disse: Tu [és]",
+    "analise": "וקרית תמן ב[שם ]אל[הא] ואמרת, ו, perfeitos de primeira pessoa de קרא/אמר, com ali e ב conservado em em [nome de] [Elaha]. אנתה הוא, cópula pronominal tu [és], suplemento português visível. Não nomear o narrador por memória antes de 14.",
+    "conjuncoes_conferidas": [
+      "וקרית",
+      "ואמרת"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XIX,8",
+    "original": "אל[הי א]ל[ה ע]ל[מיא …[…]… עד כען לא דבקתה לטורא קדישא ונגדת",
+    "portugues": "[Elahi] (אלהי, meu Deus), [Elah] (אלה, Deus de) [eternidades] [...] Até agora não alcancei [?] a montanha santa, e prossegui [?]",
+    "analise": "אל[הי א]ל[ה ע]ל[מיא], títulos e complemento parcialmente restaurados, com sufixo meu em Elahi. עד כען לא דבקתה לטורא קדישא, até agora, negação, דבקתה com terminação תה: não alcancei [?] permanece proposta; segunda pessoa é alternativa não aplicada. לטורא קדישא, a montanha santa, adjetivo. ונגדת, ו e perfeito com ת, prossegui [?], nuance de viagem não comprovada pela forma exata.",
+    "conjuncoes_conferidas": [
+      "ונגדת"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XIX,9",
+    "original": "ל… והוית אזל לדרומא … ואתית עד די דבקת לחברון ול[ה זמנא] אתב[נ]יאת חברון ויתבת",
+    "portugues": "para [...] e andava para o sul [...] e vim até alcançar Chevron (Hebrom), e [naquele tempo] Chevron foi [construída], e morei",
+    "analise": "והוית אזל לדרומא, ו e perífrase de primeira pessoa, andava para sul; ואתית עד די דבקת לחברון, ו, vim até alcançar Chevron. ול[ה זמנא] אתב[נ]יאת חברון, e complemento temporal restaurado com construção passiva/reflexiva feminina, Chevron foi construída, verbo parcialmente restaurado. ויתבת, ו e perfeito de primeira pessoa de יתב, morei, não וישבת como na análise histórica.",
+    "conjuncoes_conferidas": [
+      "והוית",
+      "ואתית",
+      "ול[ה זמנא]",
+      "ויתבת"
+    ],
+    "quantidade_e_portugues": 4,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XIX,10",
+    "original": "[תרתין שנין ת]מן vacat והוא כפנא בארעא דא כולא ושמעת די ע[בו]רא ה[וא] במצרין ונגדת",
+    "portugues": "[dois anos] [ali]. E houve fome nesta terra inteira, e ouvi que [havia] [cereal] em Mitsrayin, e prossegui [?]",
+    "analise": "תרתין שנין תמן: dois anos ali, restauração; והוא כפנא בארעא דא כולה: houve fome nesta terra inteira; ושמעת די עבורא הוא במצרין: ouvi que cereal havia em Mitsrayin, שמ ע perfeito1; ונגדת continua em11. Não trocar cereal por toda comida genericamente.",
+    "conjuncoes_conferidas": [
+      "והוא",
+      "ושמעת",
+      "ונגדת"
+    ],
+    "quantidade_e_portugues": 3,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XIX,11",
+    "original": "ל[מעל] לארע מצרין […]…[… עד די דבק]ת לכרמונא נהרא חד מן",
+    "portugues": "para [entrar] na terra de Mitsrayin [...] [até que alcancei] Karmona, o rio, um dos",
+    "analise": "למעל לארע מצרין: para entrar na terra de Mitsrayin, עלל infinitivo restaurado; עד די דבקת לכרמונא נהרא חד מן: até alcançar Karmona, o rio, um de...; nome sem equivalente moderno fixado. A frase continua 12, não acrescentar Nilo à linha.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XIX,12",
+    "original": "ראשי נהרא …[…]כען אנחנא … ארענא [וח]לפת שבעת ראשי נהרא דן די",
+    "portugues": "braços [?] do rio [...] agora nós [...] nossa terra [e passei] os sete braços [?] deste rio que",
+    "analise": "ראשי נהרא, plural construto, cabeças/braços do rio [?]; כען אנחנא, agora nós; ארענא, nossa terra, nexo perdido. [וח]לפת, ו e início de חלף restaurados, [e passei]; שבעת ראשי נהרא דן, sete braços/cabeceiras deste rio [?]; די, relativo conservado no fim. Não completar rota.",
+    "conjuncoes_conferidas": [
+      "[וח]לפת"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XIX,13",
+    "original": "…[…]א כען חלפנא ארענא ועלנא לארע בני חם לארע מצרין",
+    "portugues": "[...] agora passamos nossa terra e entramos na terra dos filhos de Cham, na terra de Mitsrayin.",
+    "analise": "כע ן חלפנא ארענא ועלנא לארע בני חם לארע מצרין: agora passamos nossa terra e entramos na terra dos filhos de Cham, terra de Mitsrayin; dois perfeitos1plural. Conjunção e começo perdidos não permitem preencher a migração.",
+    "conjuncoes_conferidas": [
+      "ועלנא"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XIX,14",
+    "original": "vacat וחלמת אנה אברם חלם בלילה מעלי לארע מצרין וחזית בחלמי [וה]א ארז חד ותמרא",
+    "portugues": "E sonhei, eu, Avram (Abrão), um sonho na noite de minha entrada [?] na terra de Mitsrayin, e vi em meu sonho: [e eis] um cedro e palmeira",
+    "analise": "וחלמת אנה אברם חלם בלילה מעלי לארע מצרין: sonhei eu Avram um sonho na noite da minha entrada/antes de entrar, חלם perfeito1 + objeto cognato; וחזית בחלמי: vi em meu sonho, חזי perfeito1; והא ארז חד ותמרא: eis um cedro e uma palmeira, frase continua15. Nome אברם, não אברהם.",
+    "conjuncoes_conferidas": [
+      "וחלמת",
+      "וחזית",
+      "[וה]א",
+      "ותמרא"
+    ],
+    "quantidade_e_portugues": 4,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XIX,15",
+    "original": "חדא …[… ]וב[ני] אנוש אתו ובעון למקץ ולמעקר ל[א]רזא ולמשבק תמרתא בלחודיהה",
+    "portugues": "uma [...] e [filhos de] humanos vieram e queriam cortar e arrancar o [cedro], e deixar a palmeira sozinha.",
+    "analise": "חדא, numeral feminino uma, completa palmeira de 14 e agora está traduzido nesta linha. וב[ני] אנוש אתו ובעון, ו, filhos de humanos parcialmente restaurado, vieram e queriam; למקץ ולמעקר ל[א]רזא, cortar e arrancar o cedro, ו e infinitivos distintos. ולמשבק תמרתא בלחודיהה, e deixar a palmeira sozinha, com sufixo feminino. A tav elevada já está incorporada, sem nova retificação.",
+    "conjuncoes_conferidas": [
+      "וב[ני]",
+      "ובעון",
+      "ולמעקר",
+      "ולמשבק"
+    ],
+    "quantidade_e_portugues": 4,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XIX,16",
+    "original": "ואכליאת תמרתא ואמרת אל תקוצו ל[א]רזא ארי תרינא מן שרש… …א ושביק ארזא בטלל תמרתא",
+    "portugues": "E a palmeira clamou e disse: Não corteis o [cedro], pois nós dois [somos] de raiz [...] E o cedro foi deixado à sombra da palmeira",
+    "analise": "ואכליאת תמרתא ואמרת, dois ו e verbos de clamar/dizer, terceira pessoa feminina; אכלי, forma causativa de כלי, não alterou-se como análise corrente. אל תקוצו, proibição com imperfeito plural, não cortar cedro. ארי תרינא מן שרש, pois nós dois de raiz..., [somos] suplemento; ושביק ארזא בטלל תמרתא, ו e passiva do cedro deixado à sombra da palmeira. Não completar a raiz truncada.",
+    "conjuncoes_conferidas": [
+      "ואכליאת",
+      "ואמרת",
+      "ושביק"
+    ],
+    "quantidade_e_portugues": 3,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XIX,17",
+    "original": "ולא [אתקץ] vacat ואתעירת בליליא מן שנתי ואמרת לשרי אנתתי חלם",
+    "portugues": "e não [foi cortado]. E acordei de noite de meu sono, e disse a Sarai, minha mulher: Um sonho",
+    "analise": "ולא אתקץ: não foi cortado, reflexivo/passivo de קצץ restaurado; ואתעירת בליליא מן שנתי: acordei de noite do meu sono, perfeito1; ואמרת לשרי אנתתי: disse a Sarai minha mulher; חלם continua em18. Não identificar esposa como irmã ainda.",
+    "conjuncoes_conferidas": [
+      "ולא",
+      "ואתעירת",
+      "ואמרת"
+    ],
+    "quantidade_e_portugues": 3,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XIX,18",
+    "original": "חלמת [אנה וא]דחל [מן] חלמא דן ואמרת לי אשתעי לי חלמך ואנדע ושרית לאשתעיא לה חלמא דן",
+    "portugues": "sonhei [eu, e temo] [por causa de] este sonho. E ela me disse: Conta-me teu sonho, e saberei. E comecei a contar-lhe este sonho",
+    "analise": "חלמת [אנה וא]דחל [מן] חלמא דן, sonhei [eu, e temo] [por causa de] este sonho: a restauração cobre o aleph do verbo e a preposição. ואמרת לי אשתעי לי חלמך ואנדע, ela disse-me, conta-me teu sonho e saberei, terceira feminina, imperativo e primeira pessoa. ושרית לאשתעיא לה חלמא דן, e comecei a contar-lhe este sonho, verbo e dativo sem fusão das falas.",
+    "conjuncoes_conferidas": [
+      "[וא]דחל",
+      "ואמרת",
+      "ואנדע",
+      "ושרית"
+    ],
+    "quantidade_e_portugues": 4,
+    "evidencia": "Study Edition p.38/PDF63"
+  },
+  {
+    "unidade": "XIX,19",
+    "original": "[וחוית] ל[ה פשר] חלמא [דן ו]אמ[רת] … די יבעון למקטלני ולכי למשבק [ב]רם דא כול טבותא",
+    "portugues": "[e mostrei] [a ela a interpretação] [deste] sonho [e disse] [...] que desejarão matar-me e deixar-te; [porém] este [é] todo o bem",
+    "analise": "וחוית לה פשר חלמא דן ואמרת: revelei interpretação do sonho e disse, vários segmentos restaurados; יבעון למקטלני ולכי למשבק: desejarão matar-me e a ti deixar, בעא impf3plural + infinitivos, sufixos eu/tu feminina; ברם דא כול טבותא: porém este todo bem..., frase continua20.",
+    "conjuncoes_conferidas": [
+      "[וחוית]",
+      "[ו]אמ[רת]",
+      "ולכי"
+    ],
+    "quantidade_e_portugues": 3,
+    "evidencia": "Study Edition p.40/PDF65"
+  },
+  {
+    "unidade": "XIX,20",
+    "original": "[די תעבדין עמי] בכול אתר די [נהך לה אמרי] עלי די אחי הוא ואחי בטליכי ותפלט נפשי בדיליכי",
+    "portugues": "[que farás comigo]: em todo lugar onde [formos, diz] a meu respeito que ele [é] meu irmão; e viverei sob tua sombra, e minha vida escapará por tua causa.",
+    "analise": "די תעבדין עמי...די נהך לה אמרי עלי די אחי הוא: benefício que farás comigo, todo lugar onde iremos, diz de mim meu irmão ele é, verbos femininos2 e imperativo; ואחי בטליכי ותפלט נפשי בדיליכי: viverei sob tua sombra, minha vida escapará por tua causa, futuro1 e נפשי sujeito3f.",
+    "conjuncoes_conferidas": [
+      "ואחי",
+      "ותפלט"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.40/PDF65"
+  },
+  {
+    "unidade": "XIX,21",
+    "original": "[… יבעון] לאע[ד]יותכי מני ולמקטלני ובכת שרי על מלי בליליא דן",
+    "portugues": "[...] [desejarão] [retirar-te] de mim e matar-me. E Sarai chorou por minhas palavras nesta noite.",
+    "analise": "יבעון לאעדיותכי מני ולמקטלני: desejarão retirar-te de mim e matar-me, sufixo2f e1; ובכת שרי על מלי בליליא דן: chorou Sarai por minhas palavras nesta noite. Não suavizar o projeto de matar nem a mentira de parentesco.",
+    "conjuncoes_conferidas": [
+      "ולמקטלני",
+      "ובכת"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.40/PDF65"
+  },
+  {
+    "unidade": "XIX,22",
+    "original": "[…]…[…] ופרעו צ[ען …] שרי למפנה לצען",
+    "portugues": "[...] e Paro (faraó) [de Tsoan (Zoã)] [...] começou [?] a retornar a Tsoan.",
+    "analise": "ופרעו צען שרי למפנה לצען: Paro de Tsoan, começou a retornar a Tsoan, ou Sarai sujeito? שרי homógrafo do nome e verbo começar; contexto a consultar, não fixar simultaneamente os dois sentidos.",
+    "conjuncoes_conferidas": [
+      "ופרעו"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.40/PDF65"
+  },
+  {
+    "unidade": "XIX,23",
+    "original": "[עמי והסתמרת י]תירא בנפשה די לא יחזנה כול [אנש חמש שני]ן ולסוף חמש שניא אלן",
+    "portugues": "[comigo, e guardou-se muito] em si mesma, para que nenhum [homem] a visse [durante cinco anos]. E no fim destes cinco anos",
+    "analise": "[עמי והסתמרת י]תירא בנפשה, comigo e guardou-se muito parcialmente restaurados, também o início do advérbio; בנפשה, em si mesma, sufixo feminino conservado além do reflexivo. די לא יחזנה כול [אנש חמש שני]ן, para que nenhum homem a visse cinco anos, restaurações parciais e totais. ולסוף חמש שניא אלן, e no fim destes cinco anos. Não inventar sujeito perdido.",
+    "conjuncoes_conferidas": [
+      "[והסתמרת]",
+      "ולסוף"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.40/PDF65"
+  },
+  {
+    "unidade": "XIX,24",
+    "original": "[… אתו] תלתת גברין מן רברבי מצרי[ן …] די פרע[ו] צע[ן] על מל[י] ועל אנתתי והווא יהבין",
+    "portugues": "[...] [vieram] três homens dos grandes de [Mitsrayin] [...] de [Paro] [de Tsoan], por causa de [minhas palavras] e por causa de minha mulher, e davam",
+    "analise": "[אתו] תלתת גברין מן רברבי מצרי[ן], vieram três homens dentre os grandes, com verbo e parte de Mitsrayin restaurados. די פרע[ו] צע[ן] על מל[י] ועל אנתתי, nomes parciais e duas relações על: por causa de minhas palavras e por causa de minha mulher. והווא יהבין, ו e auxiliar graficamente singular com particípio plural, davam, não afirmar auxiliar plural na análise.",
+    "conjuncoes_conferidas": [
+      "ועל",
+      "והווא"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.40/PDF65"
+  },
+  {
+    "unidade": "XIX,25",
+    "original": "[לי מתן שגיאן ובעו] ל[י] ל[אודעא] טבתא וחכמתא וקושטא וקרית קודמיהון ל[כתב] מלי חנוך",
+    "portugues": "[a mim muitos presentes, e pediram] [a mim] para [dar a conhecer] bondade e sabedoria e verdade; e li diante deles o [escrito] das palavras de Chanokh",
+    "analise": "[לי מתן שגיאן ובעו] ל[י] ל[אודעא], presentes e pedido parcialmente restaurados; infinitivo causativo de ידע, dar a conhecer, não simples conhecer. טבתא וחכמתא וקושטא, bondade e sabedoria e verdade, dois ו. וקרית קודמיהון ל[כתב] מלי חנוך, e li diante deles o escrito das palavras de Chanokh, escrito restaurado, sem identificar conteúdo por outro livro.",
+    "conjuncoes_conferidas": [
+      "[ובעו]",
+      "וחכמתא",
+      "וקושטא",
+      "וקרית"
+    ],
+    "quantidade_e_portugues": 4,
+    "evidencia": "Study Edition p.40/PDF65"
+  },
+  {
+    "unidade": "XIX,26",
+    "original": "[…] בכפנא די […]… ולא …ין למקם עד די … מלי",
+    "portugues": "[...] na fome que [...] e não [...] pôr-se de pé até que [...] minhas palavras",
+    "analise": "בכפנא די... ולא...ין למקם עד די...מלי: na fome que...não... levantar/permanecer...até que...palavras. Palavras quebradas não viram frases completas ou títulos.",
+    "conjuncoes_conferidas": [
+      "ולא"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.40/PDF65"
+  },
+  {
+    "unidade": "XIX,27",
+    "original": "[…]ל[…]במאכל שגי ובמשתה[ … ]חמרא",
+    "portugues": "[...] com muita comida e com bebida [...] vinho.",
+    "analise": "במאכל שגי ובמשתה חמרא: com muita comida e bebida de vinho, segmento inicial e conector perdidos; não acrescentar festa formal.",
+    "conjuncoes_conferidas": [
+      "ובמשתה"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.40/PDF65"
+  },
+  {
+    "unidade": "XIX,28-30",
+    "original": "[…]…[…]",
+    "portugues": "[...]",
+    "analise": "28-30: intervalo sem palavra traduzível.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.40/PDF65"
+  },
+  {
+    "unidade": "XX,1",
+    "original": "…[…]…",
+    "portugues": "[...]",
+    "analise": "1: vestígios e lacunas, sem palavra traduzível.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.40/PDF65"
+  },
+  {
+    "unidade": "XX,2",
+    "original": "…[…] כמה … ושפיר לה צלם אנפיהא וכמא",
+    "portugues": "[...] quão [...] e bela [é] a forma de seu rosto, e quão",
+    "analise": "כמה ושפיר לה צלם אנפיהא וכמא: quanto e belo a imagem de seu rosto; fórmula exclamativa, não pergunta real; pronomes femininos; conectores perdidos antes de quanto não recompostos.",
+    "conjuncoes_conferidas": [
+      "ושפיר",
+      "וכמא"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.40/PDF65"
+  },
+  {
+    "unidade": "XX,3",
+    "original": "[נ]עים וכמא רקיק לה שער ראישה כמא יאין להון לה עיניהא ומא רגג הוא לה אנפהא וכול נץ",
+    "portugues": "[agradável], e quão fino [é] o cabelo de sua cabeça, quão belos [são] seus olhos, e quão desejável [é] seu rosto [?], e todo o esplendor [?]",
+    "analise": "נעים...רקיק לה שער ראישה: agradável/delicado cabelo da cabeça; כמה יאין עיניהא: quão belos seus olhos; ומה רגג הוא לה אנפהא וכול נץ: quanto desejável rosto e todo florescimento..., final continua4. Adjetivos e exclamações repetidos, raiz רגג a consultar.",
+    "conjuncoes_conferidas": [
+      "וכמא",
+      "ומא",
+      "וכול"
+    ],
+    "quantidade_e_portugues": 3,
+    "evidencia": "Study Edition p.40/PDF65"
+  },
+  {
+    "unidade": "XX,4",
+    "original": "אנפיהא … כמא יאא לה חדיה וכמא שפיר לה כול לבנהא דרעיהא מא שפירן וידיהא כמא",
+    "portugues": "de seu rosto [...] quão belos [são] seus seios, e quão bela [é] toda a sua brancura. Seus braços, quão belos, e suas mãos, quão",
+    "analise": "אנפיהא...יאא לה חדיה: rosto, belo seio/peito dela; שפר כול לבנהא: beleza/brancura dela toda, לבן; דרעיהא מא שפירן וידיהא כמא: braços belos e mãos como..., feminino plural, final continua5. Não omitir peito por pudor.",
+    "conjuncoes_conferidas": [
+      "וכמא",
+      "וידיהא"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.40/PDF65"
+  },
+  {
+    "unidade": "XX,5",
+    "original": "כלילן וחמיד כול מחזה יד[י]הא כמא יאין כפיהא ומא אריכן וקטינן כול אצבעת ידיהא רגליהא",
+    "portugues": "perfeitas; e desejável [é] todo o aspecto de suas [mãos]; quão belas [são] suas palmas, e quão longos e finos [são] todos os dedos de suas mãos. Seus pés,",
+    "analise": "כלילן וחמיד כול מחזה ידיהא: perfeitas e desejável todo aspecto de mãos; כמה יאין כפיהא: belas palmas; אריכן וקטינן כול אצבעת ידיהא: longos e finos dedos; רגליהא continua6. Yod de ידיהא parcialmente restaurado.",
+    "conjuncoes_conferidas": [
+      "וחמיד",
+      "ומא",
+      "וקטינן"
+    ],
+    "quantidade_e_portugues": 3,
+    "evidencia": "Study Edition p.40/PDF65"
+  },
+  {
+    "unidade": "XX,6",
+    "original": "כמא שפירן וכמא שלמא להן לה שקיהא וכל בתולן וכלאן די יעלן לגנון לא ישפרן מנהא ועל כול",
+    "portugues": "quão belos, e quão perfeitas [são] suas pernas. E todas as virgens e noivas que entram na câmara nupcial não são mais belas do que ela; e acima de todas",
+    "analise": "כמה שפירן...שלמא להן לה שקיהא: pés belos, pernas harmoniosas, dois grupos, não fundir; וכל בתולן וכל אן די יעלן לגנון לא ישפרן מנהא: virgens/noivas que entram na câmara nupcial não mais belas que ela; כל אן pode noivas, a consultar; numeral noivo não inventado.",
+    "conjuncoes_conferidas": [
+      "וכמא",
+      "וכל",
+      "וכלאן",
+      "ועל"
+    ],
+    "quantidade_e_portugues": 4,
+    "evidencia": "Study Edition p.40/PDF65"
+  },
+  {
+    "unidade": "XX,7",
+    "original": "נשין שופר שפרה ועליא שפרהא לעלא מן כולהן ועם כול שפרא דן חכמא שגיא עמהא ודלידיהא",
+    "portugues": "as mulheres sua beleza [é] bela, e sua beleza [é] elevada acima de todas elas. E com toda esta beleza [há] muita sabedoria com ela; e o que [é] de suas mãos",
+    "analise": "נשין, mulheres, completa 6; שופר שפרה, beleza bela dela; ועליא שפרהא לעלא מן כולהן, ו e elevada é sua beleza acima de todas, עליא adjetivo. ועם כול שפרא דן חכמא שגיא עמהא, e com toda esta beleza muita sabedoria com ela, [há] suplemento. ודלידיהא, ו + ד + ל + ידיהא, e o que [é] de suas mãos, não tudo que é dela nem expressão sem mãos. יאא em 8 completa belo.",
+    "conjuncoes_conferidas": [
+      "ועליא",
+      "ועם",
+      "ודלידיהא"
+    ],
+    "quantidade_e_portugues": 3,
+    "evidencia": "Study Edition p.40/PDF65"
+  },
+  {
+    "unidade": "XX,8",
+    "original": "יאא וכדי שמע מלכא מלי חרקנוש ומלי תרין חברוהי די פם חד תלתהון ממללין שגי רחמה ושלח",
+    "portugues": "[é] belo. E quando o rei ouviu as palavras de Chirqanosh (Hircano) e as palavras de seus dois companheiros, que falavam os três [com] uma só boca, amou-a muito, e enviou",
+    "analise": "יאא: belo, completa7; וכדי שמע מלכא מלי חרקנוש ומלי תרין חברוהי די פם חד תלתהון ממללין: rei ouviu Chirqanosh e dois companheiros, os três falando uma boca; שגי רחמה ושלח: muito a amou, enviou, dois perfeitos3.",
+    "conjuncoes_conferidas": [
+      "וכדי",
+      "ומלי",
+      "ושלח"
+    ],
+    "quantidade_e_portugues": 3,
+    "evidencia": "Study Edition p.40/PDF65"
+  },
+  {
+    "unidade": "XX,9",
+    "original": "לעובע דברהא וחזהא ואתמה על כול שפרהא ונסבהא לה לאנתא ובעא למקטלני ואמרת שרי",
+    "portugues": "para procurar trazê-la [?], e viu-a e admirou-se de toda a sua beleza, e tomou-a para si por mulher, e desejou matar-me; e Sarai disse",
+    "analise": "לעובע דברהא, forma inicial não identificada com segurança e conduzir com objeto feminino. Procurar trazê-la [?] é hipótese, com possibilidade de דברהא finito conduziu-a não apagada da nota. וחזהא ואתמה על כול שפרהא, viu-a e admirou-se de toda sua beleza; ונסבהא לה לאנתא, tomou-a para si por mulher; ובעא למקטלני, desejou matar-me; ואמרת שרי, Sarai disse, terceira feminina. Nenhuma letra recebida retificada.",
+    "conjuncoes_conferidas": [
+      "וחזהא",
+      "ואתמה",
+      "ונסבהא",
+      "ובעא",
+      "ואמרת"
+    ],
+    "quantidade_e_portugues": 5,
+    "evidencia": "Study Edition p.40/PDF65"
+  },
+  {
+    "unidade": "XX,10",
+    "original": "למלכא דאחי הוא כדי הוית מתגר על דילהא ושביקת אנה אברם בדילהא ולא קטילת ובכית אנה",
+    "portugues": "ao rei que ele [é] meu irmão, para que eu obtivesse benefício [?] por causa dela. E fui deixado, eu, Avram, por causa dela, e não fui morto. E chorei, eu,",
+    "analise": "למלכא דאחי הוא, ao rei que ele [é] meu irmão, pronome e cópula nominal; כדי הוית מתגר על דילהא, ligação temporal/final e perífrase passada de תגר, obter benefício [?], não hostilizado como análise corrente. ושביקת אנה אברם בדילהא ולא קטילת, e fui deixado eu Avram por causa dela e não fui morto, passivas propostas de primeira pessoa. ובכית אנה, e chorei eu, continua 11.",
+    "conjuncoes_conferidas": [
+      "ושביקת",
+      "ולא",
+      "ובכית"
+    ],
+    "quantidade_e_portugues": 3,
+    "evidencia": "Study Edition p.40/PDF65"
+  },
+  {
+    "unidade": "XX,11",
+    "original": "אברם בכי תקיף אנה ולוט בר אחי עמי בליליא כדי דבירת מני שרי באונס vacat",
+    "portugues": "Avram, um choro forte, eu e Lot (Ló), filho de meu irmão, comigo, de noite, quando Sarai foi levada de mim à força.",
+    "analise": "אברם בכי תקיף אנה ולוט בר אחי עמי בליליא: Avram chorou choro forte, com Lot filho de irmão; כדי דבירת מני שרי באונס: quando levada de mim à força, דביר passivo, אונס coação. Repetição eu preservada, não esconder violência.",
+    "conjuncoes_conferidas": [
+      "ולוט"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.40/PDF65"
+  },
+  {
+    "unidade": "XX,12",
+    "original": "בליליא דן צלית ובעית ואתחננת ואמרת באתעצבא ודמעי נחתן בריך אנתה אל עליון מרי לכול",
+    "portugues": "Nesta noite orei e pedi e supliquei, e disse com tristeza, e minhas lágrimas desciam: Bendito [és] tu, El (אל, Deus) Elyon (עליון, Altíssimo), Mari (מרי, meu Senhor), por todas",
+    "analise": "בליליא דן צלית ובעית ואתחננת ואמרת, nesta noite orei e pedi e supliquei e disse, quatro verbos de primeira pessoa, ו preservado em cada sequência. באתעצבא ודמעי נחתן, com tristeza e minhas lágrimas desciam, particípio feminino plural. בריך אנתה אל עליון מרי לכול, bendito tu El Elyon Mari por todas, [és] suplemento; títulos e sufixo meu preservados, complemento continua 13.",
+    "conjuncoes_conferidas": [
+      "ובעית",
+      "ואתחננת",
+      "ואמרת",
+      "ודמעי"
+    ],
+    "quantidade_e_portugues": 4,
+    "evidencia": "Study Edition p.40/PDF65"
+  },
+  {
+    "unidade": "XX,13",
+    "original": "עלמים די אנתה מרה ושליט על כולא ובכול מלכי ארעא אנתה שליט למעבד בכולהון דין וכען",
+    "portugues": "as eternidades, pois tu [és] Mareh (מרה, Senhor) e Shallit (שליט, Soberano) sobre tudo, e sobre todos os reis da terra tu [és] Shallit, para fazer juízo contra todos eles. E agora",
+    "analise": "עלמים די אנתה מרה ושליט על כולא: eternidades, tu Senhor/soberano sobre tudo; ובכול מלכי ארעא אנתה שליט למעבד בכלהון דין: tens domínio em/sobre reis para fazer juízo neles; וכען: agora, continua14. שליט como título/adjetivo divino a preservar F10.",
+    "conjuncoes_conferidas": [
+      "ושליט",
+      "ובכול",
+      "וכען"
+    ],
+    "quantidade_e_portugues": 3,
+    "evidencia": "Study Edition p.40/PDF65"
+  },
+  {
+    "unidade": "XX,14",
+    "original": "קבלתך מרי על פרעו צען מלך מצרין די דברת אנתתי מני בתוקף עבד לי דין מנה ואחזי ידך רבתא",
+    "portugues": "queixo-me a ti, Mari, contra Paro de Tsoan, rei de Mitsrayin, pois minha mulher foi levada de mim à força. Faze-me juízo contra ele e mostra tua grande mão",
+    "analise": "קבלתך מרי על פרעו צען מלך מצרין: queixa a ti contra Paro de Tsoan rei de Mitsrayin, קבל primeira pessoa+obj2; דברת אנתתי מני בתוקף: levou mulher de mim pela força; עבד לי דין מנה ואחזי ידך רבתא: faze juízo e mostra tua grande mão, imperativos, continua15.",
+    "conjuncoes_conferidas": [
+      "ואחזי"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.40/PDF65"
+  },
+  {
+    "unidade": "XX,15",
+    "original": "בה ובכול ביתה ואל ישלט בליליא דן לטמיא אנתתי מני וינדעוך מרי די אנתה מרה לכול מלכי",
+    "portugues": "nele e em toda a sua casa, e que não tenha poder nesta noite para tornar impura minha mulher, [tirada] de mim; e que te conheçam, Mari, pois tu [és] Mareh de todos os reis",
+    "analise": "בה ובכול ביתה ואל ישלט בליליא דן לטמיא אנתתי מני: nele/casa, não tenha poder de tornar impura minha mulher, tirada de mim implícito, טמא; וינדעוך מרי די אנתה מרה לכל מלכי: que te conheçam, Mari, tu Senhor dos reis. Nun elevada inserida entre yod e dalet no verbo de conhecer, não palavra solta antes dele.",
+    "conjuncoes_conferidas": [
+      "ובכול",
+      "ואל",
+      "וינדעוך"
+    ],
+    "quantidade_e_portugues": 3,
+    "evidencia": "Study Edition p.40/PDF65"
+  },
+  {
+    "unidade": "XX,16",
+    "original": "ארעא ובכית וחשית בליליא דן שלח לה אל עליון רוח מכדש למכתשה ולכול אנש ביתה רוח",
+    "portugues": "da terra. E chorei e fiquei em silêncio. Nesta noite El Elyon enviou-lhe uma ruach (רוח, espírito) feridora [?], para feri-lo e a todos os homens de sua casa, uma ruach",
+    "analise": "ארעא ובכית וחשית, da terra e chorei e fiquei em silêncio, não me afligi como análise corrente. בליליא דן שלח לה אל עליון רוח מכדש, nesta noite El Elyon enviou-lhe uma ruach feridora [?], forma rara כדש não normalizada para כתש. למכתשה ולכול אנש ביתה רוח, para feri-lo e a todos os homens de sua casa, e repete רוח antes da continuação. Não confundir kaf com qof nem criar templo.",
+    "conjuncoes_conferidas": [
+      "ובכית",
+      "וחשית",
+      "ולכול"
+    ],
+    "quantidade_e_portugues": 3,
+    "evidencia": "Study Edition p.42/PDF67"
+  },
+  {
+    "unidade": "XX,17",
+    "original": "באישא והואת כתשא לה ולכול אנש ביתה ולא יכל למקרב בהא ואף לא ידעהא והוא עמה",
+    "portugues": "má; e ela feria a ele e a todos os homens de sua casa; e ele não podia aproximar-se dela, e também não a conheceu. E ele esteve com ela [?]",
+    "analise": "באישא והואת כתשא לה ולכול אנש ביתה: ruach má tornou-se ferida/golpe para rei e casa; ולא יכל למקרב בהא ואף לא ידעהא: não pôde aproximar-se e não a conheceu, expressão sexual a explicar; והוא עמה: estava com ele, pronome feminino/masculino depende do nexo, a analisar.",
+    "conjuncoes_conferidas": [
+      "והואת",
+      "ולכול",
+      "ולא",
+      "ואף",
+      "והוא"
+    ],
+    "quantidade_e_portugues": 5,
+    "evidencia": "Study Edition p.42/PDF67"
+  },
+  {
+    "unidade": "XX,18",
+    "original": "תרתין שנין ולסוף תרתין שנין תקפו וגברו עלוהי מכתשיא ונגדיא ועל כול אנש ביתה ושלח",
+    "portugues": "dois anos. E no fim de dois anos fortaleceram-se e cresceram sobre ele os golpes e os flagelos, e sobre todos os homens de sua casa. E mandou",
+    "analise": "תרתין שנין ולסוף תרתין שנין תקפו וגברו עלוהי מכתשיא ונגדיא ועל כל אנש ביתה ושלח: dois anos, fim de dois anos golpes/flagelos se fortaleceram sobre ele e todos; enviou, sujeitos plurais da aflição distintos do rei singular.",
+    "conjuncoes_conferidas": [
+      "ולסוף",
+      "וגברו",
+      "ונגדיא",
+      "ועל",
+      "ושלח"
+    ],
+    "quantidade_e_portugues": 5,
+    "evidencia": "Study Edition p.42/PDF67"
+  },
+  {
+    "unidade": "XX,19",
+    "original": "קרא לכול חכימ[י] מצרין ולכול אשפיא עם כול אסי מצרין הן יכולון לאסיותה מן מכתשה דן ולאנש",
+    "portugues": "chamar todos os [sábios] de Mitsrayin, e todos os conjuradores, com todos os médicos de Mitsrayin, [para ver] se podiam curá-lo deste golpe, e aos homens de",
+    "analise": "קרא לכל חכימי מצרין ולכל אשפיא עם כל אסי מצרין: chamou sábios, conjuradores, médicos, três grupos repetidos; הן יכולון לאסיותה מן מכתשה דן ולאנש: se podem curar do golpe e os homens..., família אסי, final continua20.",
+    "conjuncoes_conferidas": [
+      "ולכול",
+      "ולאנש"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.42/PDF67"
+  },
+  {
+    "unidade": "XX,20",
+    "original": "ביתה ולא יכלו כול אסיא ואשפיא וכול חכימיא למקם לאסיותה ארי הוא רוחא כתש לכולהון",
+    "portugues": "sua casa. E não puderam todos os médicos e conjuradores e todos os sábios pôr-se a curá-lo, pois ela, a ruach, feria todos eles,",
+    "analise": "ביתה ולא יכלו כול אסיא ואשפיא וכול חכימיא למקם לאסיותה, sua casa e não puderam todos os médicos e conjuradores e todos os sábios pôr-se a curá-lo, infinitivos e grupos distintos. ארי הוא רוחא כתש לכולהון, pois ela, a ruach, feria todos eles, הוא retomado como pronome do agente, כתש predicado singular. Não racionalizar o espírito como diagnóstico.",
+    "conjuncoes_conferidas": [
+      "ולא",
+      "ואשפיא",
+      "וכול"
+    ],
+    "quantidade_e_portugues": 3,
+    "evidencia": "Study Edition p.42/PDF67"
+  },
+  {
+    "unidade": "XX,21",
+    "original": "וערקו vacat באדין אתה עלי חרקנוש ובעא מני די אתה ואצלה על",
+    "portugues": "e fugiram. Então Chirqanosh veio a mim e pediu-me que viesse e orasse pelo",
+    "analise": "וערקו באדין אתה עלי חרקנוש ובעא מני די אתה ואצלה על: fugiram, então Chirqanosh veio e pediu que eu venha e ore pelo..., primeira pessoa narrador restaurada pela flexão, não pelo inglês.",
+    "conjuncoes_conferidas": [
+      "וערקו",
+      "ובעא",
+      "ואצלה"
+    ],
+    "quantidade_e_portugues": 3,
+    "evidencia": "Study Edition p.42/PDF67"
+  },
+  {
+    "unidade": "XX,22",
+    "original": "מלכא ואסמוך ידי עלוהי ויחת ארי ב[ח]לם חז[ני] ואמר לה לוט לא יכול אברם דדי לצליא על",
+    "portugues": "rei, e apoiasse minha mão [?] sobre ele, e ele viveria, pois em sonho [me viu]. E Lot lhe disse: Avram, meu tio, não pode orar pelo",
+    "analise": "מלכא ואסמוך ידי עלוהי ויחת ארי בחלם חזני: orar rei e apoiar minha mão/mãos sobre ele, סמך; para viver pois em sonho me viu, segmentos restaurados; Lot disse: לא יכול אברם דדי לצליא על: Avram meu tio não pode orar..., דדי não mero amado neste parentesco.",
+    "conjuncoes_conferidas": [
+      "ואסמוך",
+      "ויחת",
+      "ואמר"
+    ],
+    "quantidade_e_portugues": 3,
+    "evidencia": "Study Edition p.42/PDF67"
+  },
+  {
+    "unidade": "XX,23",
+    "original": "מלכא ושרי אנתתה עמה וכען אזל אמר למלכא וישלח אנתתה מנה לבעלהא ויצלה עלוהו ויחה",
+    "portugues": "rei enquanto Sarai, sua mulher, [está] com ele. E agora vai, diz ao rei, e que envie de junto dele a mulher a seu marido, e ele orará por ele e viverá.",
+    "analise": "מלכא ושרי אנתתה עמה וכען אזל אמר למלכא וישלח אנתתה מנה לבעלהא ויצלה עלוהו ויחה: rei enquanto Sarai sua mulher com ele; vai/diz e devolver esposa ao marido, ore/viva; séries de imperativos e jussivos, não afirmar coito.",
+    "conjuncoes_conferidas": [
+      "וכען",
+      "וישלח",
+      "ויצלה",
+      "ויחה"
+    ],
+    "quantidade_e_portugues": 4,
+    "evidencia": "Study Edition p.42/PDF67"
+  },
+  {
+    "unidade": "XX,24",
+    "original": "vacat וכדי שמע חרקנוש מלי לוט אזל אמר למלכא כול מכתשיא ונגדיא",
+    "portugues": "E quando Chirqanosh ouviu as palavras de Lot, foi, disse ao rei: Todos os golpes e flagelos",
+    "analise": "וכדי שמע חרקנוש מלי לוט אזל אמר למלכא כול מכתשיא ונגדיא: ouviu Lot, foi e disse todos golpes/flagelos ao rei, frase continua25. Não acrescentar uma fala nova antes do período.",
+    "conjuncoes_conferidas": [
+      "וכדי",
+      "ונגדיא"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.42/PDF67"
+  },
+  {
+    "unidade": "XX,25",
+    "original": "אלן די מתכתש ומתנגד מרי מלכא בדיל שרי אנתת אברם יתיבו נה לשרי לאברם בעלה",
+    "portugues": "estes com que meu senhor, o rei, é ferido e flagelado, [são] por causa de Sarai, mulher de Avram. Devolvam-na, a Sarai a Avram, seu marido,",
+    "analise": "אלן די מתכתש ומתנגד מרי מלכא בדיל שרי אנתת אברם, estes com que meu senhor rei é ferido e flagelado por causa de Sarai mulher de Avram, dois predicados passivos/reflexivos. יתיבו נה לשרי לאברם בעלה, verbo prefixado plural, valor jussivo proposto, Devolvam-na, a Sarai, a Avram seu marido; objeto נה e retomada nominal preservados. Não chamar a forma aramaica imperativo inequívoco. Senhor humano traduzido, sem título divino.",
+    "conjuncoes_conferidas": [
+      "ומתנגד"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.42/PDF67"
+  },
+  {
+    "unidade": "XX,26",
+    "original": "ויתוך מנכה מכתשא דן ורוח שחלניא וקרא [מ]ל[כ]א לי ואמר לי מא עבדתה לי בדיל [שר]י ותאמר",
+    "portugues": "e cessará [?] de ti este golpe e a ruach de chagas [?]. E o [rei] chamou-me e disse-me: Que me fizeste por causa de [Sarai], e disseste",
+    "analise": "ויתוך מנכה מכתשא דן ורוח שחלניא: cessará/deixará de ti golpe e ruach de chagas?, palavras a consultar; וקרא מלכא לי ואמר: rei chamou-me disse, rei parcialmente restaurado; מא עבדתה לי בדיל שרי ותאמר: que fizeste por Sarai e me disseste..., continua27.",
+    "conjuncoes_conferidas": [
+      "ויתוך",
+      "ורוח",
+      "וקרא",
+      "ואמר",
+      "ותאמר"
+    ],
+    "quantidade_e_portugues": 5,
+    "evidencia": "Study Edition p.42/PDF67"
+  },
+  {
+    "unidade": "XX,27",
+    "original": "לי די אחתי היא והיא הואת אנתתך ונסבתהא לי לאנתה הא אנתתך דברה אזל ועדי לך מן",
+    "portugues": "a mim que ela [é] minha irmã, e ela era tua mulher, e tomei-a para mim por mulher? Eis tua mulher, leva-a, vai, e retira-te de",
+    "analise": "די אחתי היא והיא ה ו ואת אנתתך ונסבתהא לי לאנתה: disseste irmã, era esposa, tomei para mulher; הא אנתתך דברה אזל ועדי לך מן: eis tua esposa, leva-a vai e afasta-te de..., imperativos2ms, sem suavizar exclusão do país.",
+    "conjuncoes_conferidas": [
+      "והיא",
+      "ונסבתהא",
+      "ועדי"
+    ],
+    "quantidade_e_portugues": 3,
+    "evidencia": "Study Edition p.42/PDF67"
+  },
+  {
+    "unidade": "XX,28",
+    "original": "כול מדינת מצרין וכען צלי עלי ועל ביתי ותתגער מננה רוחא דא באישתא וצלית על [ד]י [ית]רפא",
+    "portugues": "toda a província de Mitsrayin. E agora ora por mim e por minha casa, e que esta ruach má seja repreendida [e afastada] de nós. E orei para [que] [fosse curado]",
+    "analise": "כול מדינת מצרין וכען צלי עלי ועל ביתי ותתגע ר מננה רוחא דא באישתא: toda província de Mitsrayin; ora sobre mim/casa e seja repreendida de nós esta ruach má; וצ לית על די יתרפא: orei para ele se curar, verbo parcialmente restaurado; não transformar exorcismo em diagnóstico moderno.",
+    "conjuncoes_conferidas": [
+      "וכען",
+      "ועל",
+      "ותתגער",
+      "וצלית",
+      "[e afastada]: conjunção suprida no português, sem ו próprio"
+    ],
+    "quantidade_e_portugues": 5,
+    "evidencia": "Study Edition p.42/PDF67"
+  },
+  {
+    "unidade": "XX,29",
+    "original": "הו וסמכת ידי על [ראי]שה ואתפלי מנה מכתשא ואתגערת [מנה רוחא] באישתא וחי וקם ויהב",
+    "portugues": "ele, e apoiei minha mão [?] sobre sua [cabeça], e o golpe afastou-se dele, e foi repreendida [e afastada dele a ruach] má, e ele viveu, e levantou-se, e deu",
+    "analise": "הו וסמכת ידי על ראישה ואתפלי מנה מכתשא ואתגערת מנה רוחא באישתא וחי וקם ויהב: pus mão/mãos em cabeça, golpe afastou-se e ruach repreendida; viveu/recuperou, levantou e deu, três ações; palavras restauradas distintas de suplementos portugueses.",
+    "conjuncoes_conferidas": [
+      "וסמכת",
+      "ואתפלי",
+      "ואתגערת",
+      "וחי",
+      "וקם",
+      "ויהב",
+      "[e afastada]: conjunção suprida no português, sem ו próprio"
+    ],
+    "quantidade_e_portugues": 7,
+    "evidencia": "Study Edition p.42/PDF67"
+  },
+  {
+    "unidade": "XX,30",
+    "original": "לי מלכא ב[יומא] דנא מנתנ[ן] שגיאן וימא לי מלכא במומה די לא …[…]הא ואתיב לי",
+    "portugues": "a mim o rei neste [dia] muitos [presentes]. E o rei jurou-me com juramento que não [...] e devolveu-me",
+    "analise": "לי מלכא ב[יומא] דנא מנתנ[ן] שגיאן, a mim o rei neste dia muitos presentes, com dia e final de presentes restaurados; conservar מנתנ[ן], não a citação histórica מתנן. וימא לי מלכא במומה, e o rei jurou-me com juramento; די לא …הא, negação e fragmento de complemento não recuperado; ואתיב לי, e devolveu-me. Não completar o juramento.",
+    "conjuncoes_conferidas": [
+      "וימא",
+      "ואתיב"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.42/PDF67"
+  },
+  {
+    "unidade": "XX,31",
+    "original": "לשרי ויהב לה מלכא [כסף וד]הב שגיא ולבוש שגי די בוץ וארגואן ו[…]",
+    "portugues": "Sarai, e o rei deu-lhe muita [prata e ouro] e muitas roupas de linho fino e púrpura, e [...]",
+    "analise": "לשרי ויהב לה מלכא [כסף וד]הב שגיא, Sarai e o rei deu-lhe muita prata e ouro, ambos nomes portugueses entre colchetes por restauração total/parcial. ולבוש שגי די בוץ וארגואן ו[…], e muitas roupas de linho fino e púrpura e lacuna, três ו conservados. Não transferir presentes a outra pessoa.",
+    "conjuncoes_conferidas": [
+      "ויהב",
+      "[וד]הב",
+      "ולבוש",
+      "וארגואן",
+      "ו[…]"
+    ],
+    "quantidade_e_portugues": 5,
+    "evidencia": "Study Edition p.42/PDF67"
+  },
+  {
+    "unidade": "XX,32",
+    "original": "קודמיהא ואף להגר וא[ש]למה לי ומני עמי אנוש די ינפקונני ול… מן מצרין vacat",
+    "portugues": "diante dela, e também Hagar (Agar), e [entregou-a] a mim. E designou comigo homens que me fizessem sair e [...] de Mitsrayin.",
+    "analise": "קודמיהא ואף להגר ואשלמה לי: diante dela, também Hagar, entregou-a a mim, nomes/verbos específicos; ומני עמי אנוש די ינפקונני ו...מן מצרין: designou comigo homens para me tirar de Mitsrayin, objeto1, nexo rompido não reconstruído.",
+    "conjuncoes_conferidas": [
+      "ואף",
+      "וא[ש]למה",
+      "ומני",
+      "ול…"
+    ],
+    "quantidade_e_portugues": 4,
+    "evidencia": "Study Edition p.42/PDF67"
+  },
+  {
+    "unidade": "XX,33",
+    "original": "vacat ואזלת אנה אברם בנכסין שגיאין לחדא ואף בכסף ודהב וסלקת מן [מצרי]ן [ולוט]",
+    "portugues": "E fui, eu, Avram, com muitíssimos bens, e também com prata e ouro; e subi de [Mitsrayin], [e Lot],",
+    "analise": "ואזלת אנה אברם בנכסין שגיאין לחדא ואף בכסף ודהב וסלקת מן מצרין ולוט: fui eu Avram com muitíssimos bens, prata/ouro, subi de Mitsrayin, e Lot, nomes restaurados no final. Não anunciar mudança de nome para Avraham.",
+    "conjuncoes_conferidas": [
+      "ואזלת",
+      "ואף",
+      "ודהב",
+      "וסלקת",
+      "[ולוט]"
+    ],
+    "quantidade_e_portugues": 5,
+    "evidencia": "Study Edition p.42/PDF67"
+  },
+  {
+    "unidade": "XX,34",
+    "original": "בר אחי עמי ואף לוט קנה לה נכסין שגיאין ונסב לה אנתה מן בנת [מצרין] והוית ש[רא עמה]",
+    "portugues": "filho de meu irmão, comigo. E também Lot adquiriu para si muitos bens e tomou para si uma mulher dentre as filhas de [Mitsrayin], e eu [acampei com ele] [?].",
+    "analise": "בר אחי עמי ואף לוט קנה לה נכסין שגיאין ונסב לה אנתה מן בנת מצרין והוית שרא עמה: filho do irmão comigo, Lot adquiriu bens/tomou mulher dentre filhas de Mitsrayin, verbos3; e eu morava com ela ou sujeito Lot era morador?, הוית primeira/3f dependente do contexto a consultar. Não completar casamento do próprio narrador por parentesco conhecido.",
+    "conjuncoes_conferidas": [
+      "ואף",
+      "ונסב",
+      "והוית"
+    ],
+    "quantidade_e_portugues": 3,
+    "evidencia": "Study Edition p.42/PDF67"
+  }
+]

@@ -11,8 +11,9 @@
     "notas": [
       "N1"
     ],
-    "motivo": "Vestígios sem palavras em 1. A descrição começa quebrada em 2; não foi inventado seu sujeito. אנפהא pode ser lido na descrição como rosto [?] ou nariz, opção do apoio. Jastrow I p. 87-88 / PDF 103-104 foi aberto: remissões de אנפי e palavras vizinhas, sem definição exata suficiente para decidir esta ocorrência. נץ é esplendor [?], imagem de flor/brilho; Jastrow II p. 929 / PDF 246, נץ, florescer/brilhar; p. 1279 / PDF 596, ציץ/flor, cognato e remissões, não prova isolada da forma qumrânica. Alternativa literal florescência em nota, sem converter a comparação em anatomia adicional.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "אנפהא conserva rosto [?], com nariz como alternativa contextual. Além das antigas remissões I p.87-88/PDF103-104, foram abertas I p.86/PDF102, אנף/אנפא, face/frente: a consulta lexical agora é identificada, sem resolver por si a escolha na descrição. רגג mantém desejável, sem criar anatomia nova. נץ mantém esplendor [?], admitindo florescimento/brilho; II p.929/PDF246, נץ, imagem aberta em 09/12/2026, documenta florescer/brilhar e formas aramaicas, mas não obriga uma paráfrase da imagem do rosto. A referência anterior a ציץ não foi reaberta.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XX-3-2",
@@ -26,23 +27,25 @@
     "notas": [
       "N1"
     ],
-    "motivo": "Vestígios sem palavras em 1. A descrição começa quebrada em 2; não foi inventado seu sujeito. אנפהא pode ser lido na descrição como rosto [?] ou nariz, opção do apoio. Jastrow I p. 87-88 / PDF 103-104 foi aberto: remissões de אנפי e palavras vizinhas, sem definição exata suficiente para decidir esta ocorrência. נץ é esplendor [?], imagem de flor/brilho; Jastrow II p. 929 / PDF 246, נץ, florescer/brilhar; p. 1279 / PDF 596, ציץ/flor, cognato e remissões, não prova isolada da forma qumrânica. Alternativa literal florescência em nota, sem converter a comparação em anatomia adicional.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "אנפהא conserva rosto [?], com nariz como alternativa contextual. Além das antigas remissões I p.87-88/PDF103-104, foram abertas I p.86/PDF102, אנף/אנפא, face/frente: a consulta lexical agora é identificada, sem resolver por si a escolha na descrição. רגג mantém desejável, sem criar anatomia nova. נץ mantém esplendor [?], admitindo florescimento/brilho; II p.929/PDF246, נץ, imagem aberta em 09/12/2026, documenta florescer/brilhar e formas aramaicas, mas não obriga uma paráfrase da imagem do rosto. A referência anterior a ציץ não foi reaberta.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
-    "id": "1QAPGEN-XX-7-1",
+    "id": "1QAPGEN-XX-9-1",
     "material": "Gênesis Apócrifo",
     "testemunho": "1QapGen ar",
     "coluna": "XX",
-    "linha": "7",
+    "linha": "9",
     "ocorrencia": 1,
-    "original": "נשין שופר שפרה ועליא שפרהא לעלא מן כולהן ועם כול שפרא דן חכמא שגיא עמהא ודלידיהא",
-    "proposta_portuguesa": "as mulheres sua beleza [é] bela, e sua beleza [é] elevada acima de todas elas. E com toda esta beleza [há] muita sabedoria com ela; e tudo que [é] dela [?]",
+    "original": "לעובע דברהא וחזהא ואתמה על כול שפרהא ונסבהא לה לאנתא ובעא למקטלני ואמרת שרי",
+    "proposta_portuguesa": "para procurar trazê-la [?], e viu-a e admirou-se de toda a sua beleza, e tomou-a para si por mulher, e desejou matar-me; e Sarai disse",
     "notas": [
-      "N2"
+      "N3"
     ],
-    "motivo": "חדיה: seios, Jastrow I p. 426 / PDF 442, חדי/חדיא, peito/seio. Mantidos brancura, braços, mãos, palmas, dedos, pés e pernas, sem omissão do corpo. A leitura coxas para שקים aparece no apoio; pernas preserva a designação ampla do membro, sem harmonizar outra descrição poética. גנון, câmara nupcial, conserva o contexto matrimonial, sem supor idade infantil. עליא em 7 é elevada, adjetivo da beleza, não título Ilaya. וכל דלידיהא em 7-8, tudo que é dela [?], tem nexo incerto; o apoio amplia para tudo que fazem suas mãos, mas mãos não está escrito nessa expressão.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "Chirqanosh conserva a proposta de nome anterior; a consulta onomástica não foi repetida. Uma só boca mantém a imagem de concordância. לעובע דברהא, em 9, recebeu [?]: procurar trazê-la continua hipótese, mas לעובע não foi identificado de modo seguro. Procuradas a forma e as bases עובע/עבע sem ל; II p.1046/PDF363, aberto em imagem, traz עובא seio e famílias próximas, não confirma esse infinitivo. A imagem foi reaberta, sem normalizar letras ou segmentação para fabricar palavra conhecida. דברהא admite conduziu-a como verbo finito, alternativa que a estrutura para procurar trazê-la ainda não representa plenamente. O rei vê, admira-se, toma por mulher e deseja matar: esses predicados não foram omitidos.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XX-10-1",
@@ -57,8 +60,9 @@
       "N3",
       "N4"
     ],
-    "motivo": "Chirqanosh (חרקנוש, ḥrqnwš), identificação tradicional Hircano, conserva as consoantes registradas; não identifica um personagem histórico específico. Jastrow I p. 506 / PDF 522, setor חרק, não confirmou entrada própria exata do nome. Uma só boca foi mantida, imagem compreensível de concordância. O rei toma Sarai por mulher e deseja matar Avram; não se suavizou o relato. מתגר: a hipótese inicial sendo hostilizado foi abandonada. Jastrow II p. 1646 / PDF 963, תגר, viajar/comerciar e extensão lucrar/ser beneficiado, favorece obter benefício [?] no nexo כדי; p. 1647 / PDF 964 contém outros homógrafos de disputa. A sintaxe foi revista para a finalidade assim eu obteria benefício por causa dela, de acordo com a declaração da irmã; nuance da construção continua marcada. Não se confundiu a forma com מתגרה da família גרה.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "Chirqanosh conserva a proposta de nome anterior; a consulta onomástica não foi repetida. Uma só boca mantém a imagem de concordância. לעובע דברהא, em 9, recebeu [?]: procurar trazê-la continua hipótese, mas לעובע não foi identificado de modo seguro. Procuradas a forma e as bases עובע/עבע sem ל; II p.1046/PDF363, aberto em imagem, traz עובא seio e famílias próximas, não confirma esse infinitivo. A imagem foi reaberta, sem normalizar letras ou segmentação para fabricar palavra conhecida. דברהא admite conduziu-a como verbo finito, alternativa que a estrutura para procurar trazê-la ainda não representa plenamente. O rei vê, admira-se, toma por mulher e deseja matar: esses predicados não foram omitidos.\n\nמתגר mantém obtivesse benefício [?]. Jastrow II p.1646-1647/PDF963-964, imagens reabertas em 09/12/2026, תגר viajar/comerciar, Ithpael lucrar/ser beneficiado e homógrafos de disputa. A proposta não exige substituir por sendo hostilizado. הוית com particípio conserva predicação de passado; o valor final de כדי e sua relação com o tempo/modalidade continuam por examinar, sem declarar o subjuntivo português uma flexão diretamente demonstrada. A hipótese do apoio não fecha a sintaxe.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XX-16-1",
@@ -72,8 +76,9 @@
     "notas": [
       "N8"
     ],
-    "motivo": "חשית: fiquei em silêncio. A hipótese fiquei triste foi corrigida após consulta: Jastrow I p. 509-510 / PDF 525-526, חוש/חוש e חשא, calar/silêncio, com sentido de sofrer em outro emprego. O nexo chorar e calar é conservado. מכדש, feridora [?], parece metátese da família כתש/כדש; Jastrow I p. 683 / PDF 699, כתש, golpear/afligir e formas aramaicas. A página confirma a família de golpear, não prova sozinha a metátese exata. A letra inicial é kaf, não qof: não é מקדש, templo. Repetiu-se ruach antes e depois do complemento.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "חשית conserva fiquei em silêncio; a consulta I p.509-510/PDF525-526 é anterior e não foi repetida. מכדש mantém feridora [?], forma rara com kaf, não מקדש templo. Jastrow I p.683/PDF699, כתש, imagem aberta em 09/12/2026, confirma golpear/afligir, sem demonstrar a metátese כדש nesta formação. Procuradas מכדש e כדש/כתש sem מ. Reaberta a imagem, sem trocar letras para eliminar a dúvida. רוח aparece duas vezes e ambos os termos estão no português.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XX-17-1",
@@ -87,8 +92,9 @@
     "notas": [
       "N9"
     ],
-    "motivo": "ידע, conheceu-a, é expressão de relação sexual no contexto da aproximação impedida; conservou-se o literal compreensível e explicou-se aqui. Jastrow I p. 565 / PDF 581, ידע, conhecer e eufemismo sexual na seção hebraica, com formas aramaicas no verbete. Não se afirmou que houve relação. והוא עמה: ele esteve com ela [?], antecedente provável o rei; a redação inicial invertia o pronome e foi corrigida. A grafia permite discussão do valor verbal/pronominal, mantida aberta. Dois anos aparece duas vezes, sem condensação.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "ידע, conhecer, conserva o eufemismo sexual, sem afirmar relação consumada; a consulta de I p.565/PDF581 já aberta em lote anterior não foi repetida aqui. והוא עמה mantém ele esteve com ela [?], sem inverter os referentes só pela versão de apoio; valor auxiliar/pronominal e referência continuam abertos. הוי, I p.338/PDF354, e רוח, II p.1458/PDF775, consultados em imagem nesta revisão, não resolvem sozinhos o par. A mesma família de רוח admite vento, espírito e direção, sem diagnóstico moderno. Dois anos repete-se em 18.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XX-22-1",
@@ -102,8 +108,9 @@
     "notas": [
       "N11"
     ],
-    "motivo": "ידי, minha mão [?], também admite minhas mãos; a escrita consonantal não decide o número. A mesma proposta singular aparece em 29; o apoio escolhe mãos, alternativa mantida. Não se inferiu um rito a partir dessa escolha. דדי, meu tio, acompanha o parentesco explícito filho de meu irmão em 11 e 34; não é só querido. A condição de devolver Sarai antecede a oração.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "ידי em 22 e 29 mantém minha mão [?], com minhas mãos como alternativa na grafia sem vogais. Jastrow I p.563-564/PDF579-580, יד/ידא e formas singulares/plurais, imagens abertas em 09/12/2026; a página não resolve sozinha a flexão deste testemunho. Não se deduziu um rito da opção singular nem se trocou pelo apoio sem prova. דדי, meu tio, conserva o parentesco da narrativa. Em 23, a oração e a vida envolvem sujeitos retomados sem nome expresso: não supor que a mesma pessoa é sujeito de todos os verbos; a devolução de Sarai antecede a cura.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XX-26-1",
@@ -118,8 +125,9 @@
       "N12",
       "N13"
     ],
-    "motivo": "A fala de Chirqanosh repete golpes/flagelos e nomeia Sarai mulher de Avram. ויתוך, cessará [?]: Jastrow II p. 944 / PDF 261, נתך, derreter/reduzir/fluir, é uma comparação lexical possível, não confirmação da forma inteira; p. 1667-1668 / PDF 984-985, תך/תוך e palavras vizinhas, não resolveu o verbo. רוח שחלניא, ruach de chagas [?], permanece hipótese; Jastrow II p. 1548 / PDF 865, שחל e família de descascar/retirar, não traz definição inequívoca de males repugnantes/úlceras desta forma. A interpretação pestilências do apoio fica como alternativa, sem falsa certeza lexical. O rei pergunta pelo engano sobre irmã/mulher, manda sair e pede oração. גער, repreender, permanece no texto; [e afastada] é suplemento português para o complemento de separação, não outro verbo aramaico. Em 28-29, para que fosse curado ele respeita a quebra da linha, sem fundir unidades. Em 29 preservaram-se viveu, levantou-se e deu; o sujeito contínuo é o rei, sem trocar levantou-se por começo de nova cena. Cabeça e parte de ruach foram restauradas pela edição.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "ויתוך conserva cessará [?]. Procuradas a forma completa, תוך e נתך com perda possível de nun; Jastrow II p.944-945/PDF261-262 e p.1667-1668/PDF984-985, imagens abertas em 09/12/2026. Derreter/fluir, romper e homógrafos próximos não demonstram o sentido exato da forma; não confundir kaf e qof entre נתך e נתק. רוח שחלניא mantém de chagas [?]: II p.1548/PDF865, שחל e homógrafos, aberto, não comprova essa formação como úlceras ou pestilência. Procurada שחלניא/שחל sem sufixos, sem retificar para שחין. Reaberta a imagem. Em 25, יתיבו נה tem pronome objeto e retomada לשרי: Devolvam-na, a Sarai. A flexão prefixada pode ser jussiva, não deve ser descrita como imperativo aramaico inequívoco.\n\nO rei pergunta pelo engano sobre irmã/mulher e pede oração; não se harmonizam os pronomes da fala. גער conserva repreender; [e afastada] é suplemento explícito do português, não um segundo verbo na fonte. Em 29, ואתפלי permite a proposta afastou-se, de separar/abrir: II p.1181/PDF498, פלי, imagem aberta em 09/12/2026, sem trocar original. ידי continua minha mão [?] ou minhas mãos, com consulta atual I p.563-564/PDF579-580 e reserva em N11. Mantidos viveu, levantou-se e deu, três predicados. Cabeça e parte de ruach são restaurações editoriais.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XX-26-2",
@@ -134,8 +142,9 @@
       "N12",
       "N13"
     ],
-    "motivo": "A fala de Chirqanosh repete golpes/flagelos e nomeia Sarai mulher de Avram. ויתוך, cessará [?]: Jastrow II p. 944 / PDF 261, נתך, derreter/reduzir/fluir, é uma comparação lexical possível, não confirmação da forma inteira; p. 1667-1668 / PDF 984-985, תך/תוך e palavras vizinhas, não resolveu o verbo. רוח שחלניא, ruach de chagas [?], permanece hipótese; Jastrow II p. 1548 / PDF 865, שחל e família de descascar/retirar, não traz definição inequívoca de males repugnantes/úlceras desta forma. A interpretação pestilências do apoio fica como alternativa, sem falsa certeza lexical. O rei pergunta pelo engano sobre irmã/mulher, manda sair e pede oração. גער, repreender, permanece no texto; [e afastada] é suplemento português para o complemento de separação, não outro verbo aramaico. Em 28-29, para que fosse curado ele respeita a quebra da linha, sem fundir unidades. Em 29 preservaram-se viveu, levantou-se e deu; o sujeito contínuo é o rei, sem trocar levantou-se por começo de nova cena. Cabeça e parte de ruach foram restauradas pela edição.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "ויתוך conserva cessará [?]. Procuradas a forma completa, תוך e נתך com perda possível de nun; Jastrow II p.944-945/PDF261-262 e p.1667-1668/PDF984-985, imagens abertas em 09/12/2026. Derreter/fluir, romper e homógrafos próximos não demonstram o sentido exato da forma; não confundir kaf e qof entre נתך e נתק. רוח שחלניא mantém de chagas [?]: II p.1548/PDF865, שחל e homógrafos, aberto, não comprova essa formação como úlceras ou pestilência. Procurada שחלניא/שחל sem sufixos, sem retificar para שחין. Reaberta a imagem. Em 25, יתיבו נה tem pronome objeto e retomada לשרי: Devolvam-na, a Sarai. A flexão prefixada pode ser jussiva, não deve ser descrita como imperativo aramaico inequívoco.\n\nO rei pergunta pelo engano sobre irmã/mulher e pede oração; não se harmonizam os pronomes da fala. גער conserva repreender; [e afastada] é suplemento explícito do português, não um segundo verbo na fonte. Em 29, ואתפלי permite a proposta afastou-se, de separar/abrir: II p.1181/PDF498, פלי, imagem aberta em 09/12/2026, sem trocar original. ידי continua minha mão [?] ou minhas mãos, com consulta atual I p.563-564/PDF579-580 e reserva em N11. Mantidos viveu, levantou-se e deu, três predicados. Cabeça e parte de ruach são restaurações editoriais.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XX-29-1",
@@ -149,8 +158,9 @@
     "notas": [
       "N13"
     ],
-    "motivo": "O rei pergunta pelo engano sobre irmã/mulher, manda sair e pede oração. גער, repreender, permanece no texto; [e afastada] é suplemento português para o complemento de separação, não outro verbo aramaico. Em 28-29, para que fosse curado ele respeita a quebra da linha, sem fundir unidades. Em 29 preservaram-se viveu, levantou-se e deu; o sujeito contínuo é o rei, sem trocar levantou-se por começo de nova cena. Cabeça e parte de ruach foram restauradas pela edição.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "O rei pergunta pelo engano sobre irmã/mulher e pede oração; não se harmonizam os pronomes da fala. גער conserva repreender; [e afastada] é suplemento explícito do português, não um segundo verbo na fonte. Em 29, ואתפלי permite a proposta afastou-se, de separar/abrir: II p.1181/PDF498, פלי, imagem aberta em 09/12/2026, sem trocar original. ידי continua minha mão [?] ou minhas mãos, com consulta atual I p.563-564/PDF579-580 e reserva em N11. Mantidos viveu, levantou-se e deu, três predicados. Cabeça e parte de ruach são restaurações editoriais.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XX-34-1",
@@ -164,7 +174,8 @@
     "notas": [
       "N16"
     ],
-    "motivo": "נכסין, bens, não foi limitado a gado/rebanhos, como o apoio. O casamento explicitamente atribuído é de Lot. והוית ש[רא עמה]: e eu [acampei com ele] [?], primeira pessoa provável de הוית, com שרא עמה restaurado; o início de XXI continua os lugares de acampamento. A hipótese feminina ela morava com ele do rascunho foi corrigida, mas a morfologia e o sufixo continuam documentados para revisão. Não se atribuiu outra esposa a Avram.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "נכסין continua bens, sem restringir a rebanhos. והוית ש[רא עמה] mantém e eu [acampei com ele] [?]: הוית é primeira pessoa provável no relato, mas a forma e a restauração não se validam pelo contexto conhecido. I p.338/PDF354, הוי, já aberto no lote X-XIV, e II p.1630/PDF947, שרי habitar/acampar e começar, aberto neste lote, permitem as famílias, não fecham o sufixo e a forma inteira restaurada. A hipótese anterior ela morava não foi retomada só por haver mulher na frase. XXI continua os acampamentos; nenhum casamento novo de Avram foi criado.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   }
 ]
