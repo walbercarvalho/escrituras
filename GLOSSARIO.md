@@ -1308,3 +1308,15 @@ Formas fixadas ou corrigidas na releitura dos capítulos 26 a 35 contra o impres
 Transcrição: 26:22, o impresso tem ወዐዛ na linha 6 e o lema do aparato tem መዐዛ (CSCO510 p.146/PDF163); a forma recebida fica (F37), e o sentido não muda.
 
 Pontos levantados e não decididos, para Walber: -ኒ depois de pronome também em 27:6 (ወእመኒ), 30:11, 35:15 e 35:17; ይኩን jussivo traduzido por será em 26:28 e 26:33; 32:18 አልህቀከ, talvez ሀ no impresso (perfeito), também em 15:4, 15:8 e 15:20; ሕዝብ singular com verbo plural em 31:17-18.
+
+## 1QapGen: revisão de 09/12/2026, lote V-VI-VII
+
+- מהימן, V,8: fiel/confiável, dúvida lexical fechada. Jastrow I p.347/PDF363 documenta a própria forma; a referência geral a אמן não bastava para afirmar ausência do lema.
+- נור, V,13: fogo, dúvida lexical fechada; II p.890/PDF207. A imagem permanece literal e a continuação perdida não foi completada.
+- ברתה, VI,7: filha dele, dúvida lexical fechada; I p.198/PDF214. O pai continua sem antecedente conservado.
+- חוי: revelar no discurso de mistério; em VI,11 a hipótese de recepção de uma demonstração visual passa a foi-me mostrado, com a voz do par de verbos ainda [?]. I p.432/PDF448; ידע em I p.565/PDF581. A diferença contextual não foi tomada como licença para trocar a voz de VI,16 por memória do inglês.
+- ברזא, V,21: neste mistério, com ב preservado, como em mistério de V,20. O objeto do imperativo continua em aberto.
+- שלם, VII,5: retribuir; acepção aramaica específica em II p.1586/PDF903, corrigindo a referência que acabava em p.1585.
+- שפי e קוה, VI,19: tranquilo [?] e esperei continuam propostas, com verter e reunir como alternativas lexicais; II p.1615,1326/PDF932,643. חזין, VI,4, recebeu marcador, sem substituir a forma da fonte por חזיון.
+
+[Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-V-VI-VII/RELATORIO.md). Nomes e títulos continuam com as propostas anteriores, sem decisão nova de Walber.

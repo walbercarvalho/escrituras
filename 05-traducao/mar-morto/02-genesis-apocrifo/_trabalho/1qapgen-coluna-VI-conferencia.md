@@ -201,3 +201,7 @@ Relido; notas pertinentes: N15.
 [...]
 
 Relido; notas pertinentes: N15.
+
+## Revisão de 09/12/2026, lote V-VI-VII
+
+Releitura integral, propostas e segunda conferência em [lote-V-VI-VII](revisao/lote-V-VI-VII/RELATORIO.md). As imagens e limites constam das notas. Não se alega colação com outro testemunho. 25 registros; 13 marcas abertas. Inclusão de עד די ק em VI,19 registrada nos quatro passos F37; nenhum arquivo de 01-fontes foi alterado.

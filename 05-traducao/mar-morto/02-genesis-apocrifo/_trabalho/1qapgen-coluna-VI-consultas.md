@@ -45,3 +45,22 @@ Preservadas as relações: mulheres dentre as filhas do irmão; filhas dadas aos
 ## N14, 19
 
 עד די ק elevado pertence depois de וקוית em 19, não a 18, conforme recorte ampliado PDF 57. Até que corresponde a עד די; qof isolado não sustenta palavra. שפית e קוית não fundidos: fiquei tranquilo [?] e esperei. Jastrow II p. 1615 / PDF 932, שפי/שפא, estar tranquilo; p. 1326 / PDF 643, קוה, esperar ou reunir; não demonstram isoladamente os perfeitos desta passagem. O apoio não explicita separadamente o primeiro verbo de quietude. Relação com o sangue continua aberta. נפיליא, plural enfático da família נפיל, Jastrow II p. 924 / PDF 241: mantida forma portuguesa nefilin, com flexão da fonte registrada.
+
+## Revisão de 09/12/2026, lote V-VI-VII
+
+Consultas em imagem de 09/12/2026, por passagem:
+
+- VI,1: Jastrow II p.1050/PDF367; I p.625,583/PDF641,599. Ver a nota corrente e auditoria-duvidas.json para o alcance.
+- VI,2: Jastrow I p.278/PDF294. Ver a nota corrente e auditoria-duvidas.json para o alcance.
+- VI,3: Jastrow I p.41/PDF57; II p.897/PDF214. Ver a nota corrente e auditoria-duvidas.json para o alcance.
+- VI,4: Jastrow I p.443/PDF459; II p.815/PDF132. Ver a nota corrente e auditoria-duvidas.json para o alcance.
+- VI,7: Jastrow I p.198/PDF214. Ver a nota corrente e auditoria-duvidas.json para o alcance.
+- VI,11: Jastrow I p.432,565/PDF448,581. Ver a nota corrente e auditoria-duvidas.json para o alcance.
+- VI,13: Jastrow II p.1075,1281,855/PDF392,598,172. Ver a nota corrente e auditoria-duvidas.json para o alcance.
+- VI,15: Jastrow II p.855/PDF172. Ver a nota corrente e auditoria-duvidas.json para o alcance.
+- VI,16: Jastrow I p.432/PDF448. Ver a nota corrente e auditoria-duvidas.json para o alcance.
+- VI,17: Jastrow II p.1283/PDF600. Ver a nota corrente e auditoria-duvidas.json para o alcance.
+- VI,18: Jastrow II p.1510,1031-1032/PDF827,348-349. Ver a nota corrente e auditoria-duvidas.json para o alcance.
+- VI,19: Jastrow II p.1615,1326,1042/PDF932,643,359. Ver a nota corrente e auditoria-duvidas.json para o alcance.
+
+VII,5: II p.1584-1586/PDF901-903; VII,7: II p.1266/PDF583. As referências onomásticas históricas não listadas não foram reabertas.

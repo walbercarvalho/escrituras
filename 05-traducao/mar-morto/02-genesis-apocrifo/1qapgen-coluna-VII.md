@@ -4,7 +4,7 @@
 - Texto-base: transcrição aramaica da Study Edition, segunda edição, 1999, p. 32; PDF 57.
 - Fonte: 01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf.
 - Data: 06/12/2026.
-- Estado: rascunho conferido; revisão futura e aprovação de Walber pendentes.
+- Estado: rascunho revisto no lote V-VI-VII, 09/12/2026; dúvidas e aprovação filológica pendentes.
 - Unidade: 7 registros da coluna VII. Intervalos de lacuna e espaços não equivalem a linhas de conteúdo recuperado.
 - Convenções: original acima do português; [...] lacuna; [palavras] restauração editorial ou suplemento português, distinguido nas notas; [?] dúvida. vacat é espaço. Letras elevadas da edição são incorporadas à palavra correspondente, com explicação nas notas.
 - Análise anterior à tradução: [_trabalho/1qapgen-coluna-VII-analise.md](_trabalho/1qapgen-coluna-VII-analise.md). Consultas, rascunho independente e conferência na mesma pasta.
@@ -21,7 +21,7 @@
 
 […]…דא כול מזלת שמיא שמשא שהרא וכוכביא ועיריא
 
-[...] todas as constelações de shamayin (שמיא, céus), o sol, a lua, as estrelas e os irin (עיריא, vigilantes) [...]
+[...] todas as constelações de shamayin (שמיא, céus), o sol, a lua, e as estrelas e os irin (עיריא, vigilantes) [...]
 
 **VII,3-4**
 
@@ -55,30 +55,30 @@
 
 ## Notas da coluna
 
-### N1: VII,1
+### N1: 1
 
 Começo perdido: sobre eles, a terra e tudo que sobre ela; [está] é suplemento. Não se inventou verbo de destruir/salvar. Mares e montanhas são plurais enfáticos.
 
-### N2: VII,2
+### N2: 2
 
-מזלת, constelações: Jastrow II p. 755 / PDF 72, מזל/מזלא, constelação/planeta, não sorte automaticamente. Sol, lua e estrelas em série. עיריא é plural enfático, irin na forma portuguesa fixada, Jastrow II p. 1075 / PDF 392, guardião/anjo. A relação com a frase perdida fica aberta. שמיא é forma enfática dos céus; shamayin é a forma portuguesa aramaica adotada.
+מזלת conserva constelações, Jastrow II p.755/PDF72, e עיריא conserva irin, II p.1075/PDF392, imagens reabertas em 09/12/2026. Reposto o e de וכוכביא: o sol, a lua, e as estrelas e os irin. A sequência incompleta …דא não foi convertida em demonstrativo completo por certeza inventada: pode ser fim de palavra perdida. A proposta esta ficou como achado recusado. A relação com a frase anterior segue perdida; nomes e vogais não foram decididos.
 
-### N3: VII,3-6
+### N3: 3-6
 
-3-4 sem palavras traduzíveis; 6 tem lacuna e espaço. משלם לך em 5, particípio Pael: eu te retribuo. Jastrow II p. 1584-1585 / PDF 901-902, família שלם, completar/pagar. O apoio adota darei; mantida retribuição sem inventar objeto. O contexto perdido poderia dar valor futuro ao particípio.
+אנה משלם לך: eu te retribuo, particípio Pael com sujeito expresso. Jastrow II p.1584-1586/PDF901-903, imagens abertas em 09/12/2026: a acepção aramaica de compensar/pagar aparece especificamente em p.1586/PDF903. A referência antiga terminava uma página antes. Não se acrescenta objeto nem se converte o particípio para darei só pelo inglês. O valor temporal futuro permanece possível no contexto cortado.
 
-### N4: VII,7
+### N4: 7
 
-חדית, alegrei-me: Jastrow I p. 426 / PDF 442, חדי/חדא, alegrar-se. Mareh, מרה, Senhor de, Jastrow II p. 834 / PDF 151. O último verbo é ואציחת, com ח, não ואצית: corrigido escutei para clamei. Jastrow II p. 1266 / PDF 583, צוח/צווח, clamar/gritar e causativo; p. 1272 / PDF 589, צות, ouvir/obedecer, foi consulta da hipótese descartada. Não foi omitida a letra ח para sustentar a primeira interpretação. F10: Qaddisha preserva o título קדישא, com sentido na primeira ocorrência da coluna; Jastrow II p. 1315 / PDF 632, santo/sagrado. Grande traduz רבא.
+חדית conserva alegrei-me; Mareh e Qaddisha permanecem nas formas propostas. O último verbo é ואציחת, com ח, já correto nos dados e no português: a análise antiga ainda dizia ואצית, ouvir, e foi sincronizada. Jastrow II p.1266/PDF583, צוח/צווח, clamar/gritar e formas causativas, reaberto em imagem em 09/12/2026. A forma com aleph e ת recebe análise causativa de primeira pessoa, sem omitir a chet para voltar a escutei. Não se fez nova retificação da transcrição nem nova consulta onomástica nesta linha.
 
-### N5: VII,8-23
+### N5: 8-23
 
 Intervalo com vestígios e lacuna, não dezesseis linhas de conteúdo traduzido. VIII-IX não têm unidade própria nesta seção da edição.
 
-### N6: VII,1-23
+### N6: 1-23
 
 06/12/2026: imagem aramaica p. 32 / PDF 57 relida; comparação posterior restrita ao segmento VII do inglês p. 33 / PDF 58, depois do rascunho independente salvo. Corrigido verbo final; retribuo mantido e explicado. Sem importação de colunas ausentes nem colação de outro testemunho.
 
 ## Termos enviados ao glossário
 
-Ver GLOSSARIO.md para as propostas deste lote, suas páginas e limites. Formas ainda sujeitas à revisão filológica.
+Ver GLOSSARIO.md, revisão de 09/12/2026, lote V-VI-VII. [Relatório](_trabalho/revisao/lote-V-VI-VII/RELATORIO.md). Nomes continuam propostas.

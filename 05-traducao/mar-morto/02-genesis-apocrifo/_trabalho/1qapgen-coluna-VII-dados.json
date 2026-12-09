@@ -15,8 +15,8 @@
     {
       "numero": "2",
       "original": "[…]…דא כול מזלת שמיא שמשא שהרא וכוכביא ועיריא",
-      "analise": "כול מזלת שמיא: todas as constelações dos céus, מזל precisa consulta; שמשא שהרא וכוכביא ועיריא: sol, lua, estrelas e vigilantes, nomes plurais e singular, עיריא pode outra leitura, a consultar.",
-      "portugues": "[...] todas as constelações de shamayin (שמיא, céus), o sol, a lua, as estrelas e os irin (עיריא, vigilantes) [...]"
+      "analise": "Fragmento inicial …דא sem palavra seguramente delimitada, não convertido automaticamente em demonstrativo. כול מזלת שמיא, todas as constelações dos céus; שמשא שהרא, o sol, a lua, nomes enfáticos; וכוכביא ועיריא, dois ו e nomes plurais enfáticos, e as estrelas e os irin. עיריא é a flexão da fonte, sem aprovar nova vocalização do termo preservado.",
+      "portugues": "[...] todas as constelações de shamayin (שמיא, céus), o sol, a lua, e as estrelas e os irin (עיריא, vigilantes) [...]"
     },
     {
       "numero": "3-4",
@@ -39,7 +39,7 @@
     {
       "numero": "7",
       "original": "[…] קדישא רבא וחדית למלי מרה שמיא ואציחת",
-      "analise": "קדישא רבא: grande santo; וחדית למלי: alegrei-me pelas palavras, חדי perfeito1; מרה שמיא, Mareh dos céus; ואצית: inclinei ouvido/obedeci, צות Afel1, consultar sentido.",
+      "analise": "קדישא רבא, título singular enfático e adjetivo; וחדית, ו e perfeito de primeira pessoa de חדי, e alegrei-me. למלי מרה שמיא, ל e construto plural, pelas palavras do Senhor dos céus. ואציחת contém ח: forma de primeira pessoa com aleph, da família causativa de צוח/צווח, clamei, não ואצית de ouvir. A grafia corrente já estava correta; corrige-se a análise antiga, sem nova troca de letra nem agente inventado.",
       "portugues": "[...] Qaddisha (קדישא, Santo) grande. E alegrei-me pelas palavras de Mareh (מרה, Senhor de) shamayin e clamei."
     },
     {
@@ -63,17 +63,17 @@
     {
       "id": "N2",
       "linhas": "2",
-      "texto": "מזלת, constelações: Jastrow II p. 755 / PDF 72, מזל/מזלא, constelação/planeta, não sorte automaticamente. Sol, lua e estrelas em série. עיריא é plural enfático, irin na forma portuguesa fixada, Jastrow II p. 1075 / PDF 392, guardião/anjo. A relação com a frase perdida fica aberta. שמיא é forma enfática dos céus; shamayin é a forma portuguesa aramaica adotada."
+      "texto": "מזלת conserva constelações, Jastrow II p.755/PDF72, e עיריא conserva irin, II p.1075/PDF392, imagens reabertas em 09/12/2026. Reposto o e de וכוכביא: o sol, a lua, e as estrelas e os irin. A sequência incompleta …דא não foi convertida em demonstrativo completo por certeza inventada: pode ser fim de palavra perdida. A proposta esta ficou como achado recusado. A relação com a frase anterior segue perdida; nomes e vogais não foram decididos."
     },
     {
       "id": "N3",
       "linhas": "3-6",
-      "texto": "3-4 sem palavras traduzíveis; 6 tem lacuna e espaço. משלם לך em 5, particípio Pael: eu te retribuo. Jastrow II p. 1584-1585 / PDF 901-902, família שלם, completar/pagar. O apoio adota darei; mantida retribuição sem inventar objeto. O contexto perdido poderia dar valor futuro ao particípio."
+      "texto": "אנה משלם לך: eu te retribuo, particípio Pael com sujeito expresso. Jastrow II p.1584-1586/PDF901-903, imagens abertas em 09/12/2026: a acepção aramaica de compensar/pagar aparece especificamente em p.1586/PDF903. A referência antiga terminava uma página antes. Não se acrescenta objeto nem se converte o particípio para darei só pelo inglês. O valor temporal futuro permanece possível no contexto cortado."
     },
     {
       "id": "N4",
       "linhas": "7",
-      "texto": "חדית, alegrei-me: Jastrow I p. 426 / PDF 442, חדי/חדא, alegrar-se. Mareh, מרה, Senhor de, Jastrow II p. 834 / PDF 151. O último verbo é ואציחת, com ח, não ואצית: corrigido escutei para clamei. Jastrow II p. 1266 / PDF 583, צוח/צווח, clamar/gritar e causativo; p. 1272 / PDF 589, צות, ouvir/obedecer, foi consulta da hipótese descartada. Não foi omitida a letra ח para sustentar a primeira interpretação. F10: Qaddisha preserva o título קדישא, com sentido na primeira ocorrência da coluna; Jastrow II p. 1315 / PDF 632, santo/sagrado. Grande traduz רבא."
+      "texto": "חדית conserva alegrei-me; Mareh e Qaddisha permanecem nas formas propostas. O último verbo é ואציחת, com ח, já correto nos dados e no português: a análise antiga ainda dizia ואצית, ouvir, e foi sincronizada. Jastrow II p.1266/PDF583, צוח/צווח, clamar/gritar e formas causativas, reaberto em imagem em 09/12/2026. A forma com aleph e ת recebe análise causativa de primeira pessoa, sem omitir a chet para voltar a escutei. Não se fez nova retificação da transcrição nem nova consulta onomástica nesta linha."
     },
     {
       "id": "N5",
@@ -88,5 +88,10 @@
   ],
   "apoio_paginas_pdf": [
     58
-  ]
+  ],
+  "revisao_2026_12_09": {
+    "lote": "V-VI-VII",
+    "estado": "rascunho revisto; aprovação filológica pendente",
+    "relatorio": "revisao/lote-V-VI-VII/RELATORIO.md"
+  }
 }

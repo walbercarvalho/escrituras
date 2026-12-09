@@ -750,3 +750,20 @@ Conferência de F10 no lote V-VII: títulos divinos de II,VI,VII passaram a Mele
 - Glossário e REVISAO-PENDENTE acertados por gloss_26_35.py e rp_26_35.py. Livro e leitor gerados de novo; verificar.py: 1308 registros, 0 falhas.
 - Relatórios: [lote 26-30](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-26-30/RELATORIO.md) e [lote 31-35](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-31-35/RELATORIO.md). Lição L092.
 - Próximo: lotes 36-40, 41-45 e 46-50.
+
+## 09/12/2026: revisão de 1QapGen, lote V-VI-VII
+
+- Continuidade autorizada pela resposta A, F54. Leitura dos registros atuais e das lições antes do lote.
+- Releitura integral de 61 registros, 35 notas e 51 conjunções contra as imagens indicadas em auditoria-linhas.json. As preposições, sufixos, formas verbais e suplementos foram confrontados; análises históricas preservadas com seção corrente.
+- 55 propostas escritas antes das trocas; segunda conferência na mesma sessão independente, sem outro agente. Aplicadas 52, recusadas 3. Correspondências únicas de todos os campos conferidas antes da escrita; ensaio com última troca inválida recusado.
+- - V,8: fiel/confiável fechou com o próprio מהימן em Jastrow I p.347/PDF363, além da família de p.77-78/PDF93-94. V,13: fogo fechou com נור/נורא em II p.890/PDF207. VI,7: filha dele fechou com ברת/ברתא, I p.198/PDF214; a identidade do pai não foi recuperada.
+  - V,21: neste mistério repõe ב; VI,6: fortaleci-me em repõe ב antes da lacuna; VII,2: e as estrelas repõe ו. VI,2: [na] torna visível a preposição suprida na hipótese adverbial, sem eliminar a alternativa transitiva ainda discutida.
+  - VI,11: fui mostrado passou a foi-me mostrado, distinguindo receber uma demonstração de ser exibido; dois predicados preservados, com [?] abrangendo a análise de voz do par. A forma rara não foi declarada resolvida pelos verbetes de חוי, I p.432/PDF448, e ידע, I p.565/PDF581.
+  - VI,4: nova marca em visão [?], porque I p.443/PDF459 não documenta diretamente חזין; manto tem verbete em II p.815/PDF132, mas a ligação do trecho continua marcada.
+  - VI,19: incluídas nos dados e no original.txt de trabalho as palavras elevadas עד די e a qof isolada, já descritas na nota antiga e visíveis em p.32/PDF57. Até que já estava no português. Os quatro passos F37 estão em retificacoes.json; o PDF recebido não mudou. שפי admite também verter lentamente, além de ficar tranquilo, e קוה admite esperar/reunir, II p.1615,1326/PDF932,643: as alternativas contextuais continuam abertas.
+  - VII,5: a referência de retribuir foi ampliada até II p.1586/PDF903, onde está a acepção aramaica de compensar/pagar. VII,7: a análise antiga ouvir foi substituída pela análise de ואציחת com chet, já correta nos dados e no português; II p.1266/PDF583. Isso não é nova troca de transcrição.
+  - אוחת, VI,3, e a regência de לאנפוהי נסבא בי, V,12, não fecharam. As tentativas novas de sentido ficaram recusadas, com a proposta antiga ainda [?]. A sequência inicial …דא de VII,2 não foi convertida em demonstrativo seguro.
+- Marcas: 21 em 20 registros para 19 em 17. As fechadas preservam original e proposta anterior em fechadas.json; novas e mantidas conservam motivos e páginas. Nomes não decididos.
+- Apoio inglês lido depois da releitura aramaica, apenas nos segmentos do lote, sem copiar notas ou adotar seus sentidos automaticamente.
+- Markdown, análises, consultas, conferências, pendências, HTML de estudo e leitor atualizados; estante regenerada; tabela de nomes conferida, sem forma nova a alterar. Verificação: 350 registros, 207 notas, 126 marcadores em 100 registros, zero falhas estruturais. Os dados das colunas fora do lote permaneceram iguais ao início.
+- Documentação atualizada; L093. [Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-V-VI-VII/RELATORIO.md). Próximo: X-XIV, sem nova parada de avanço pela F54. Revisão integral e aprovação filológica ainda pendentes; HTML sem inspeção visual nesta revisão.

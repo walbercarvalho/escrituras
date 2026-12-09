@@ -11,8 +11,9 @@
     "notas": [
       "N1"
     ],
-    "motivo": "כתב pode ser forma verbal ou nominal; escreveu [?] em 1, sem sujeito recomposto. Nomes de II mantidos, sem repetir formas tradicionais. Menino este atravessa 2-3; a negação parcialmente restaurada opõe filhos de shamayin a Lemekh. Não completados os elos perdidos de III-IV.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "כתב admite forma verbal e nome: em V,1 conserva-se escreveu [?], perfeito Peal de terceira pessoa masculina singular se verbal; não é um imperfeito de terceira pessoa demonstrado pela grafia. Jastrow I p.679/PDF695, כתב verbal e כתב/כתבא nominal, aberto em imagem em 09/12/2026. A mesma homografia exige reserva no cabeçalho proposto de V,29. Nomes e lacunas de 2-4 foram mantidos; não foram preenchidas III-IV nem repetidas as formas tradicionais.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-V-7-1",
@@ -27,22 +28,8 @@
       "N4"
     ],
     "motivo": "חזוה é aspecto/visão com sufixo. דחל é Peal, não causativo explícito: corrigido assustou para temeu, com objeto antecipado no original e ordem portuguesa ajustada para evitar ambiguidade de sujeito. O nexo continua [?]. Jastrow I p. 292 / PDF 308, דחל, temer.",
-    "estado": "revisão futura em outro projeto; não validado"
-  },
-  {
-    "id": "1QAPGEN-V-8-1",
-    "material": "Gênesis Apócrifo",
-    "testemunho": "1QapGen ar",
-    "coluna": "V",
-    "linha": "8",
-    "ocorrencia": 1,
-    "original": "בקושט מהימן די … vacat […]",
-    "proposta_portuguesa": "em verdade fiel [?], que [...]",
-    "notas": [
-      "N5"
-    ],
-    "motivo": "קושט מהימן: em verdade fiel [?] conserva a qualificação sem transformá-la em simples reforço. Jastrow I p. 77-78 / PDF 93-94, família אמן: firme, confiável, confiar. Não confirma isoladamente a expressão qumrânica inteira. קושטא em II p. 1344 / PDF 661.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-V-12-1",
@@ -56,23 +43,9 @@
     "notas": [
       "N7"
     ],
-    "motivo": "נסבא, família נסב: Jastrow II p. 915 / PDF 232, levantar/carregar, tomar e casar. Corrigida aceitação para seu rosto ergueu-se para mim [?]; a flexão e a construção com אנפוהי e בי continuam difíceis. דנח, Jastrow I p. 315 / PDF 331, brilhar. כש[משא], como o sol, é restauração parcial, assinalada como [o sol] no português.",
-    "estado": "revisão futura em outro projeto; não validado"
-  },
-  {
-    "id": "1QAPGEN-V-13-1",
-    "material": "Gênesis Apócrifo",
-    "testemunho": "1QapGen ar",
-    "coluna": "V",
-    "linha": "13",
-    "ocorrencia": 1,
-    "original": "עולימא דן נור והוא ל…[…]",
-    "proposta_portuguesa": "este menino [é] fogo [?], e ele [...]",
-    "notas": [
-      "N8"
-    ],
-    "motivo": "נור, fogo, Jastrow II p. 890 / PDF 207, נור/נורא. Fogo [?] fica nominal, com [é] como suplemento; o apoio adota chama. Construção fragmentária, sem fixar a que se liga este menino.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "נסבא, família נסב, Jastrow II p.915/PDF232, aberto em imagem em 09/12/2026, permite tomar, carregar e favorecer, sem demonstrar a construção לאנפוהי נסבא בי. A proposta seu rosto ergueu-se para mim [?] continua provisória: ל marca relação com o rosto e בי contém ב, de modo que não se deve tomar essa redação como uma análise sintática demonstrada. Não se escolheu uma nova tradução de baixa confiança. דנח pertence à família de brilhar; a consulta histórica de p.315/PDF331 não foi repetida. כש[משא] tem restauração parcial, marcada no português. A relação do trecho com o menino permanece aberta.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-V-17-1",
@@ -86,8 +59,9 @@
     "notas": [
       "N9"
     ],
-    "motivo": "14-15 sem palavra traduzível. אשתבשון é reflexivo plural de שבש, perturbados/confundidos, Jastrow II p. 1518 / PDF 835, sem nomear o sujeito perdido. עלמא em 17 pode ser mundo ou eternidade: eternidade [?] dão mantém a dificuldade sintática; Jastrow II p. 1085 / PDF 402, continuação de עולם, mundo e casa da eternidade. Em 18 conservados fazem e farão; muita qualifica violência.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "14-15 sem palavra traduzível. אשתבשון é forma reflexiva plural de שבש, perturbados/confundidos, com sujeito perdido; sua consulta histórica não foi repetida. עלמא em V,17 mantém eternidade [?], com mundo como alternativa: Jastrow II p.1085/PDF402, imagem aberta em 09/12/2026, continua os usos de mundo e casa da eternidade, sem fechar a oração fragmentária. יהבין é particípio ativo plural, dão. Em V,18, עבדין é particípio plural, fazem, e יעבדון é imperfeito plural, farão; a repetição foi preservada e não se acrescentou uma medida de tempo.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-V-21-1",
@@ -97,12 +71,13 @@
     "linha": "21",
     "ocorrencia": 1,
     "original": "ברך אחוי ברזא דנא …[…]",
-    "proposta_portuguesa": "[A] teu filho revela [?] este mistério [...]",
+    "proposta_portuguesa": "[A] teu filho revela [?] neste mistério [...]",
     "notas": [
       "N10"
     ],
-    "motivo": "רז/רזא, mistério, como em I,2-3. Em 21, ברך pode ser objeto do imperativo ou continuação perdida; [a] é suplemento, [?] registra o nexo incerto. Em 23, מברך é particípio Pael, abençoando, ao contrário do imperativo do apoio. Mareh, מרה, Senhor de, Jastrow II p. 834 / PDF 151; tudo é seu complemento.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "רז/רזא continua mistério. Em V,21, ברך pode ligar-se ao trecho anterior ou ao imperativo אחוי; [a] é suplemento e [?] conserva essa dúvida. O ב de ברזא foi reposto: neste mistério, correspondente a em mistério em V,20. Não se fechou silenciosamente se o mistério é o objeto do que se deve revelar. Jastrow I p.432/PDF448, חוי, Pael e Afel de mostrar/contar, aberto em imagem em 09/12/2026. Em V,23, מברך é particípio Pael, abençoando, não ordem. Mareh mantém a forma e a consulta histórica já registradas, sem nova decisão onomástica.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-V-29-1",
@@ -116,7 +91,8 @@
     "notas": [
       "N12"
     ],
-    "motivo": "28: vacat, espaço, não palavras perdidas. 29: possível cabeçalho Escrito das palavras de Noach [?]; função nominal de כתב ainda aberta. Noach (Noé), נוח: Jastrow II p. 893 / PDF 210, nome נח, Noah. O waw da fonte foi preservado; o verbete não prova sozinho vocalização aramaica nem etimologia contextual. 30 tem vestígios sem palavra traduzível.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "V,28 é vacat, espaço sem texto. Em V,29, Escrito das palavras de Noach [?] continua proposta de cabeçalho: Jastrow I p.679/PDF695 documenta כתב nominal, escrito/documento, mas também a homografia verbal. A oração fragmentária não fecha a categoria. A forma נוח foi preservada; Jastrow II p.893/PDF210 foi reaberto em imagem em 09/12/2026, sem converter a grafia נח do verbete em nova grafia da fonte nem aprovar as vogais do nome. V,30 só conserva vestígios.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   }
 ]

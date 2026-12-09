@@ -1,0 +1,635 @@
+[
+  {
+    "unidade": "V,1",
+    "original": "וכתב …[…]",
+    "portugues": "e escreveu [?] [...]",
+    "analise": "וכתב: ו e כתב sem vogais, perfeito Peal de terceira pessoa masculina singular se verbal, escreveu, ou forma nominal de escrito; a lacuna não fecha a categoria. Não há prefixo de imperfeito de terceira pessoa que demonstre escreverá. A proposta escreveu continua [?], N1.",
+    "conjuncoes_conferidas": [
+      "וכתב"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,2",
+    "original": "vacat ולך מתושלח ב[רי …]ל די עולימא",
+    "portugues": "E a ti, Metushelach, [meu filho ...] [...] que o menino",
+    "analise": "ולך: a ti; מתושלח, nome já registrado; ב[רי], filho meu, resto restaurado; די עולימא, relativo acerca do menino. Não completar o nexo perdido.",
+    "conjuncoes_conferidas": [
+      "ולך"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,3",
+    "original": "דן הא כדי אנה חנוך …[… ו]ל[א ]מן בני",
+    "portugues": "este, eis quando eu, Chanokh [...] [e não] dos filhos de",
+    "analise": "דן continua menino este de 2; הא כדִי, eis/quando; אנה חנוך, eu Chanokh; ו]ל[א] negativa parcialmente restaurada; מן בני, dos filhos de, construto.",
+    "conjuncoes_conferidas": [
+      "ו]ל[א"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,4",
+    "original": "שמין להן מן למך ברך […]",
+    "portugues": "shamayin (שמין, céus), mas de Lemekh, teu filho, [...]",
+    "analise": "שמין completa filhos dos céus; להן, mas/senão; מן למך ברך, de Lemekh teu filho. Oposição de origem, não substituir por identidade doutrinária.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,5",
+    "original": "ומדמא לא הווא […]",
+    "portugues": "e não se assemelhava [...]",
+    "analise": "ומדמא, ו e particípio de דמא/דמי, assemelhar-se/comparar; לא negativa e הווא, perfeito, constituem perífrase passada: e não se assemelhava. Jastrow I p.313/PDF329, aberto em imagem. O complemento da comparação foi perdido; não se conserva a hipótese nominal semelhante não era como análise corrente.",
+    "conjuncoes_conferidas": [
+      "ומדמא"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,6",
+    "original": "…[… מן]",
+    "portugues": "[...] [de]",
+    "analise": "Somente מן restaurado, preposição de; nenhum outro vocábulo. Se traduzido de deve ficar entre colchetes.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,7",
+    "original": "חזוה דחל למך ברך … […]",
+    "portugues": "Lemekh, teu filho, temeu seu aspecto [?] [...]",
+    "analise": "חזוה, aspecto/visão com sufixo; דחל, temeu/assustou, possível verbo ou adjetivo; למך ברך, Lemekh teu filho. Pessoa/objeto requer consulta.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,8",
+    "original": "בקושט מהימן די … vacat […]",
+    "portugues": "em verdade fiel, que [...]",
+    "analise": "בקושט, ב e nome, em verdade; מהימן, particípio passivo lexicalizado, fiel/confiável, Jastrow I p.347/PDF363; די, relativo. O referente perdeu-se, mas o próprio termo foi localizado e sua dúvida lexical fecha. Não completar o predicado perdido.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,9",
+    "original": "וכען לכ{א} אנה אמר ברי ולך אנה מחוה …[…]",
+    "portugues": "E agora a ti eu digo, meu filho, e a ti eu revelo [...]",
+    "analise": "וכען, e agora; לך com א cancelado; אנה אמר, eu digo, particípio; ברי meu filho; מחוה, Afel particípio de חוי, revelo. Não traduzir aleph cancelado.",
+    "conjuncoes_conferidas": [
+      "וכען",
+      "ולך"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,10",
+    "original": "אזל אמר ללמך ברך …[…]",
+    "portugues": "Vai, diz a Lemekh, teu filho, [...]",
+    "analise": "אזל אמר: dois imperativos masculinos singulares, vai, diz; ללמך ברך, a Lemekh teu filho. Não narrar que já foi.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,11",
+    "original": "[..]מוהי בארעא וכול עובד …[…]",
+    "portugues": "[...] na terra e toda obra [...]",
+    "analise": "[..]מוהי: palavra truncada, sufixo não permite fixar o nome; בארעא, na terra; וכול עובד, e toda obra/ação, nome de עבד.",
+    "conjuncoes_conferidas": [
+      "וכול"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,12",
+    "original": "לאנפוהי נסבא בי ודנחא עינוהי כש[משא …]",
+    "portugues": "seu rosto ergueu-se para mim [?], e brilham seus olhos como [o sol ...]",
+    "analise": "לאנפוהי, ל e rosto com sufixo de terceira pessoa masculina singular; נסבא, família נסב, forma e função ainda incertas; בי, ב e sufixo de primeira pessoa. Não declarar demonstrada a conversão do primeiro grupo em sujeito de ergueu-se. ודנחא עינוהי, ו e forma de brilhar/nascer com olhos e sufixo; a concordância está ligada à análise ainda difícil. כש[משא], כ e sol parcialmente restaurado. A hipótese portuguesa continua [?], N7.",
+    "conjuncoes_conferidas": [
+      "ודנחא"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,13",
+    "original": "עולימא דן נור והוא ל…[…]",
+    "portugues": "este menino [é] fogo, e ele [...]",
+    "analise": "עולימא דן, nome enfático com demonstrativo, este menino; נור, fogo, Jastrow II p.890/PDF207. [É] supre ligação nominal. והוא ל…, ו e pronome ele com início de continuação perdida; não se completou a lamed como uma palavra de sentido seguro. A dificuldade do trecho perdido não torna ausente o verbete de fogo.",
+    "conjuncoes_conferidas": [
+      "והוא"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,14-15",
+    "original": "…[…]",
+    "portugues": "[...]",
+    "analise": "Intervalo 14-15 com vestígios, sem palavra segura.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,16",
+    "original": "הא באדין אשתבשון …[…]",
+    "portugues": "Eis, então foram perturbados [...]",
+    "analise": "הא באדין אשתבשון: eis então foram confundidos/perturbados, reflexivo plural שׁבשׁ; sujeito perdido, não nomear anjos.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,17",
+    "original": "עלמא יהבין …[…]",
+    "portugues": "eternidade [?] dão [...]",
+    "analise": "עלמא יהבין: mundo/eternidade, dão, particípio plural de יהב. Contexto perdido não permite completar o que se dá.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,18",
+    "original": "עבדין חמס שגי יעבדון עד די[ …]",
+    "portugues": "fazem violência, muita farão, até que [...]",
+    "analise": "עבדין חמס שגי יעבדון: fazem/farão muita violência, repetição dos verbos עבד; עד די, até que. Conservar ambos os predicados.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,19",
+    "original": "… וכול שבילי …[…]",
+    "portugues": "[...] e todos os caminhos [...]",
+    "analise": "וכול שבילי: e todos os caminhos de, construto; começo e complemento perdidos.",
+    "conjuncoes_conferidas": [
+      "וכול"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,20",
+    "original": "וכען לך אנה מחוה ברז …[…]",
+    "portugues": "E agora a ti eu revelo em mistério [...]",
+    "analise": "וכען לך אנה מחוה ברז: e agora a ti eu revelo em mistério. Particípio de חוי e nome רז, sem memória de revelação perdida.",
+    "conjuncoes_conferidas": [
+      "וכען"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,21",
+    "original": "ברך אחוי ברזא דנא …[…]",
+    "portugues": "[A] teu filho revela [?] neste mistério [...]",
+    "analise": "ברך, teu filho; אחוי, imperativo masculino singular de חוי, forma causativa de mostrar/revelar; ברזא דנא, ב e nome enfático com demonstrativo, neste mistério. A regência de teu filho e o objeto do imperativo permanecem incertos; [a] é suplemento. O ב foi preservado no português, como em V,20. Não apagar o marcador do nexo só por localizar a raiz.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,22",
+    "original": "…[…]",
+    "portugues": "[...]",
+    "analise": "Vestígios sem palavra traduzível.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,23",
+    "original": "מברך למרה כולא …[…]",
+    "portugues": "abençoando a Mareh (מרה, Senhor de) tudo [...]",
+    "analise": "מברך: particípio Pael de ברך, abençoando; למרה כולא, a Mareh de tudo, título construto, não nome novo.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,24",
+    "original": "וכדי שמע מתושלח ל[…]",
+    "portugues": "E quando ouviu Metushelach [...]",
+    "analise": "וכדי שמע מתושלח: e quando ouviu Metushelach, perfeito Peal; lamed isolado de palavra perdida não recebe equivalente.",
+    "conjuncoes_conferidas": [
+      "וכדי"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,25",
+    "original": "ועם למך ברה ברז מלל […]",
+    "portugues": "e com Lemekh, seu filho, em mistério falou [...]",
+    "analise": "ועם למך ברה ברז מלל: e com Lemekh seu filho falou em mistério, מלל Pael perfeito. Pessoa distinta do narrador da linha seguinte.",
+    "conjuncoes_conferidas": [
+      "ועם"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,26",
+    "original": "וכדי אנה למך …[…]",
+    "portugues": "E quando eu, Lemekh, [...]",
+    "analise": "וכדי אנה למך: e quando eu Lemekh; nenhum verbo conservado.",
+    "conjuncoes_conferidas": [
+      "וכדי"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,27",
+    "original": "… די מני אנפיק …[…]",
+    "portugues": "[...] que de mim fez sair [...]",
+    "analise": "די מני אנפיק: que de mim fez sair, Afel de נפק; sujeito perdido. Pode referir o filho, mas não nomeá-lo.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,28",
+    "original": "vacat",
+    "portugues": "[espaço sem texto]",
+    "analise": "vacat, espaço sem texto, não lacuna verbal a completar.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,29",
+    "original": "[…] כתב מלי נוח[ …]",
+    "portugues": "[...] Escrito das palavras de Noach (Noé) [?] [...]",
+    "analise": "כתב מלי נוח, escrito das palavras de Noach, possível cabeçalho nominal; כתב também admite forma verbal sem vogais. מלי é construto plural, palavras de. A ausência do contexto mantém [?] na função do trecho, não aprova a onomástica nem autoriza trocar a waw do nome.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "V,30",
+    "original": "[…]…[…]",
+    "portugues": "[...]",
+    "analise": "Vestígios sem palavra traduzível.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "VI,1",
+    "original": "מן עול ובכור הורתי יעית לקושט וכדי נפקת מן מעי אמי לקושט נציבת",
+    "portugues": "da injustiça, e no cadinho da que me concebeu [?] brotei para a verdade; e quando saí das entranhas de minha mãe, para a verdade fui plantado,",
+    "analise": "מן עול, da injustiça, distinto do homógrafo infante; ובכור הורתי, ו e ב com cadinho e complemento de concepção ainda [?], sem restaurar mãe antes de אמי. יעית, יעא, perfeito de primeira pessoa, brotei; לקושט, para a verdade. וכדי נפקת, ו, oração temporal e perfeito Peal de primeira pessoa de נפק, e quando saí; מן מעי אמי, das entranhas de minha mãe; לקושט נציבת, para a verdade, forma passiva de primeira pessoa de נצב, fui plantado. A análise inicial infância/destinação foi superada e não descreve o texto atual.",
+    "conjuncoes_conferidas": [
+      "ובכור",
+      "וכדי"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "VI,2",
+    "original": "וקושטא כול יומי דברת והוית מהלך בשבילי אמת עלמא ועמי קדי[ש…]…",
+    "portugues": "e [na] verdade todos os meus dias conduzi [?], e andava nos caminhos da verdade eterna, e comigo santo [...]",
+    "analise": "וקושטא, ו e nome enfático sem ב: e a verdade, ou emprego adverbial interpretado e [na] verdade; כול יומי, todos os meus dias. דברת, perfeito de primeira pessoa da família aramaica דבר, conduzi/procedi [?], sem importar falar do hebraico. והוית מהלך, ו e perfeito de הוי de primeira pessoa com particípio de הלך, andava. בשבילי אמת עלמא, ב e construto de caminhos com verdade eterna. ועמי, e comigo, com resto קדי[ש…]; não completar a palavra nem o predicado.",
+    "conjuncoes_conferidas": [
+      "וקושטא",
+      "והוית",
+      "ועמי"
+    ],
+    "quantidade_e_portugues": 3,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "VI,3",
+    "original": "במסלי אוחת קושט ולאזהרותני מן נתיב שקר די אזלן לחשוך …[…]",
+    "portugues": "nos meus caminhos a verdade se apressou [?], e para advertir-me do caminho de mentira que vão à escuridão [...]",
+    "analise": "במסלי, ב e caminhos com sufixo de primeira pessoa, nos meus caminhos; אוחת, forma verbal não identificada com segurança, não confundir com אורח, caminho. קושט, verdade; a hipótese se apressou continua [?]. ולאזהרותני, ו, ל e infinitivo causativo de זהר com objeto de primeira pessoa, e para advertir-me. מן נתיב שקר, do caminho da mentira; די אזלן לחשוך, relativo, forma plural de אזל e ל com escuridão. A discordância singular/plural fica explícita.",
+    "conjuncoes_conferidas": [
+      "ולאזהרותני"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "VI,4",
+    "original": "[…]… וחצי אסרת בחזין קושטא וחכמתא במעיל …[…]",
+    "portugues": "[...] e meus lombos cingi na visão [?] da verdade e da sabedoria. Em um manto [?] [...]",
+    "analise": "וחצי אסרת, ו, lombos com sufixo de primeira pessoa e perfeito de primeira pessoa de אסר, cingi. בחזין, ב e forma nominal ainda discutida, visão [?], sem comprovação exata na entrada חזיון. קושטא וחכמתא, verdade e sabedoria, ו preservado. במעיל, ב e manto, com ligação cortada [?]; não restaurar verbo de vestir. N4 distingue as duas dúvidas.",
+    "conjuncoes_conferidas": [
+      "וחצי",
+      "וחכמתא"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "VI,5",
+    "original": "[…]כול שבילי חמס vacat",
+    "portugues": "[...] todos os caminhos de violência.",
+    "analise": "כול שבילי חמס: todos os caminhos de violência; lacuna inicial não autoriza acrescentar rejeitei.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "VI,6",
+    "original": "ב[אדי]ן הוית אנה נוח גבר ואחדת בקושטא ואתקפת ב…[…]",
+    "portugues": "[Então] tornei-me eu, Noach, homem, e agarrei a verdade e fortaleci-me em [...]",
+    "analise": "ב[אדי]ן, então parcialmente restaurado; הוית אנה נוח גבר, perfeito de primeira pessoa, pronome eu expresso, Noach e homem. ואחדת בקושטא, ו, perfeito de primeira pessoa e ב, agarrei a verdade. ואתקפת ב…, ו e forma reflexiva de תקף, primeira pessoa, fortaleci-me em; o ב conservado recebeu equivalente antes da lacuna. O complemento não foi reconstruído.",
+    "conjuncoes_conferidas": [
+      "ואחדת",
+      "ואתקפת"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "VI,7",
+    "original": "… ולאמזרע ברתה לי לאנתה נסבת והרת מני וילדת לי בנין ת[לת]ה[ …]",
+    "portugues": "[...] e Amizra (Emzara), filha dele, tomei para mim por mulher, e concebeu de mim, e deu-me [três] filhos [...]",
+    "analise": "ולאמזרע ברתה לי לאנתה נסבת, ו, nome próprio introduzido por ל, filha dele, dativo para mim e por mulher, com perfeito de primeira pessoa de נסב, tomei. ברתה contém nome filha e sufixo, sem antecedente do pai conservado. והרת מני, ו, perfeito de terceira pessoa feminina de הרה e מן com primeira pessoa, concebeu de mim. וילדת לי בנין ת[לת]ה, ו, perfeito feminino de ילד, deu-me filhos, com três parcialmente restaurado.",
+    "conjuncoes_conferidas": [
+      "ולאמזרע",
+      "והרת",
+      "וילדת"
+    ],
+    "quantidade_e_portugues": 3,
+    "evidencia": "Study Edition p.30/PDF55"
+  },
+  {
+    "unidade": "VI,8",
+    "original": "… לבני נשין נסבת מן בנת אחי ובנתי לבני אחי יהבת כדת חוק עלמא",
+    "portugues": "[...] para meus filhos tomei mulheres dentre as filhas de meu irmão, e minhas filhas aos filhos de meu irmão dei, segundo a regra da lei eterna",
+    "analise": "לבני נשין נסבת מן בנת אחי: para meus filhos tomei mulheres dentre as filhas de meu irmão; ובנתי לבני אחי יהבת: minhas filhas dei aos filhos de meu irmão; כדת חוק עלמא, segundo a regra/lei eterna, não inserir parentes ausentes.",
+    "conjuncoes_conferidas": [
+      "ובנתי"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "VI,9",
+    "original": "[…]ה עליא לבני אנשא vacat וביומי כדי שלמו לי לחשבון די חשבת",
+    "portugues": "[...] Ilaya (עליא, Altíssimo) aos filhos dos humanos. E em meus dias, quando se completaram para mim, segundo o cálculo que calculei,",
+    "analise": "[...]ה עליא לבני אנשא: fragmento, Ilaya para os filhos dos humanos, verbo perdido; וביומי כדי שלמו לי לחשבון די חשבת: nos meus dias quando se completaram para mim segundo cálculo que calculei, raiz חשב repetida.",
+    "conjuncoes_conferidas": [
+      "וביומי"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "VI,10",
+    "original": "[…]… יובלין עשרה באדין שלם לבני למסב להון נשין ל…",
+    "portugues": "[...] dez jubileus; então completou-se para meus filhos tomar para si mulheres [...]",
+    "analise": "יובלין עשרה: dez jubileus, número conservado; באדין שלם לבני למסב להון נשין: então completou-se para meus filhos tomar para si mulheres; final ל... cortado, letra isolada não vira lexema.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "VI,11",
+    "original": "[…] שמיא בחזיון חזית ואחואת ואודעת בעובד בני שמין ומא כול",
+    "portugues": "[...] shamayin (שמיא, céus) numa visão vi, e foi-me mostrado e fui informado [?] acerca da obra dos filhos de shamayin, e o que todo",
+    "analise": "שמיא בחזיון חזית, céus, ב com visão e perfeito de primeira pessoa de חזה, vi. ואחואת e ואודעת são duas formas com ו, aleph e ת de primeira pessoa; a proposta passiva do par continua [?], com a vocalização e o tema não demonstrados pelos verbetes gerais. O português foi-me mostrado evita o sentido de ter sido exibido; fui informado conserva o segundo predicado. בעובד בני שמין, ב e construto, acerca da obra dos filhos dos céus; ומא כול, ו e início de nova ligação perdida. Não fundir os verbos.",
+    "conjuncoes_conferidas": [
+      "ואחואת",
+      "ואודעת",
+      "ומא"
+    ],
+    "quantidade_e_portugues": 3,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "VI,12",
+    "original": "[…]… וטמרת רזא דן בלבבי ולכול אנוש לא אחויתה vacat",
+    "portugues": "[...] e escondi este mistério em meu coração e a nenhum humano o revelei.",
+    "analise": "וטמרת רזא דן בלבבי: e escondi este mistério no coração, טמר Peal perfeito1; ולכול אנוש לא אחויתה, e a nenhum humano o revelei, חוי Afel1 objeto3. Pequena letra ע solta na extração deve ser confrontada com a imagem antes de incluí-la na tradução.",
+    "conjuncoes_conferidas": [
+      "וטמרת",
+      "ולכול"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "VI,13",
+    "original": "[…]… עלי בעירא רבא עלי בציר ובמשלחת קדישא …",
+    "portugues": "[...] sobre mim, por um grande ir (עירא, vigilante), sobre mim, por um mensageiro, e por missão de Qaddisha (קדישא, Santo) [?] [...]",
+    "analise": "עלי בעירא רבא עלי בציר, dois עלי, sobre mim, por um grande ir, por um mensageiro; o segundo não é לי. ב marca os dois termos e é preservado como por; עירא singular enfático e ציר nome de mensageiro, sem novo termo betsir. ובמשלחת קדישא, ו, ב e missão do Santo [?], com nome em construção; missão e enviado pessoal não foram confundidos silenciosamente. Não inventar o verbo perdido.",
+    "conjuncoes_conferidas": [
+      "ובמשלחת"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "VI,14",
+    "original": "[…]… ובחזיון עמי מלל ולקובלי קם …",
+    "portugues": "[...] e numa visão comigo falou, e diante de mim se levantou [...]",
+    "analise": "ובחזיון עמי מלל ולקובלי קם: e em visão falou comigo e diante de mim levantou-se, מלל Pael3, קום Peal3; fragmento inicial e final.",
+    "conjuncoes_conferidas": [
+      "ובחזיון",
+      "ולקובלי"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "VI,15",
+    "original": "[… מ]שלחת קדישא רבא לי קל אשמע לך אמרין יא נוח",
+    "portugues": "[...] [missão] de Qaddisha grande [?]; a mim uma voz fez ouvir: “A ti dizem, ó Noach,",
+    "analise": "[מ]שלחת קדישא רבא לי קל אשמע: [enviado/missão] do grande santo, a mim voz fez ouvir, Afel de שמע; לך אמרין יא נוח: a ti dizem, ó Noach. Plural impessoal possível; não trocar automaticamente por singular disse.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "VI,16",
+    "original": "[…] … וחשבת בי כול לכת בני ארעא ידעת וחוית כול[…]",
+    "portugues": "[...] e pensei em mim: toda a conduta dos filhos da terra soube e revelei [?] tudo [...]",
+    "analise": "וחשבת בי כול לכת בני ארעא ידעת: pensei em mim, toda a conduta dos filhos da terra soube, לכת pode caminho/ida; וחוית כול..., revelei tudo ou fui informado, forma sem vogais; consultar antes de escolher a voz.",
+    "conjuncoes_conferidas": [
+      "וחשבת",
+      "וחוית"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "VI,17",
+    "original": "[…]… קל יצלחון …",
+    "portugues": "[...] voz [...] prosperarão [?] [...]",
+    "analise": "קל יצלחון: voz, prosperarão/avançarão, צלח imperfeito3plural, possível ultrapassar; contexto perdido não justifica juízo de prosperidade.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "VI,18",
+    "original": "[…] שבועין תרין ובאדין מסתם …[…]",
+    "portugues": "[...] duas semanas [?], e então selado [?] [...]",
+    "analise": "שבועין תרין, nome plural e numeral, duas semanas/setenas [?]; ובאדין, ו e então. מסתם, forma participial da família סתם, selado [?] na proposta, com voz não fechada pela escrita sem vogais e objeto perdido. As palavras elevadas עד די não pertencem a esta linha.",
+    "conjuncoes_conferidas": [
+      "ובאדין"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "VI,19",
+    "original": "[…] … דמא די אשדו נפיליא שפית וקוית עד די ק[…]",
+    "portugues": "[...] o sangue que derramaram os nefilin (נפיליא, gigantes). Fiquei tranquilo [?] e esperei até que [...]",
+    "analise": "דמא די אשדו נפיליא, sangue com relativo, forma verbal plural interpretada como derramaram e nome plural enfático dos gigantes; não identificar o sujeito além do que está escrito. שפית וקוית, primeira pessoa na proposta, com ו entre dois predicados: fiquei tranquilo [?] e esperei; a família שפי permite também verter e קוה permite esperar/reunir. עד די ק é inserção elevada ao final desta linha, até que seguido de qof isolada; a nota antiga já a registrava, e a transcrição corrente agora a incorpora pelos quatro passos F37.",
+    "conjuncoes_conferidas": [
+      "וקוית"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "VI,20",
+    "original": "[…] … קדישין די עם בנת אנו[שא …]",
+    "portugues": "[...] santos que com as filhas dos [humanos] [...]",
+    "analise": "קדישין די עם בנת אנו[שא]: santos que com filhas dos humanos, final restaurado; verbo da ligação perdido.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "VI,21-22",
+    "original": "[…]…[…]",
+    "portugues": "[...]",
+    "analise": "Intervalo 21-22 de vestígios sem palavra segura.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "VI,23",
+    "original": "[… ואש]כחת אנה נוח חן …[…]",
+    "portugues": "[...] [e encontrei] eu, Noach, favor [...]",
+    "analise": "[ואש]כחת אנה נוח חן: [e encontrei] eu Noach favor, verbo parcialmente restaurado; não inserir diante de quem na lacuna.",
+    "conjuncoes_conferidas": [
+      "[ואש]כחת"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "VI,24-25",
+    "original": "[…]…[…]",
+    "portugues": "[...]",
+    "analise": "Intervalo 24-25 de vestígios sem palavra segura.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "VI,26",
+    "original": "[…]… לאנשא ולבעירא ולחיותא לעופא ו[…]",
+    "portugues": "[...] para os humanos e para o gado, e para os animais, para as aves e [...]",
+    "analise": "לאנשא ולבעירא ולחיותא לעופא: para humanos, gado, animais, aves; não fundir os quatro grupos; waw final quebrado não completa outro grupo.",
+    "conjuncoes_conferidas": [
+      "ולבעירא",
+      "ולחיותא",
+      "ו[…]"
+    ],
+    "quantidade_e_portugues": 3,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "VI,27",
+    "original": "[…]…[…]",
+    "portugues": "[...]",
+    "analise": "Vestígios sem palavra traduzível.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "VII,1",
+    "original": "…[…] עליהון ארעא וכול די עליהא בימיא ובטוריא",
+    "portugues": "[...] sobre eles a terra e tudo que sobre ela [está], nos mares e nas montanhas",
+    "analise": "עליהון ארעא וכול די עליהא: sobre eles a terra e tudo que sobre ela, referente e verbo perdidos; בימיא ובטוריא: nos mares e nas montanhas, plurais enfáticos. Não compor uma oração de destruição sem verbo.",
+    "conjuncoes_conferidas": [
+      "וכול",
+      "ובטוריא"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "VII,2",
+    "original": "[…]…דא כול מזלת שמיא שמשא שהרא וכוכביא ועיריא",
+    "portugues": "[...] todas as constelações de shamayin (שמיא, céus), o sol, a lua, e as estrelas e os irin (עיריא, vigilantes) [...]",
+    "analise": "Fragmento inicial …דא sem palavra seguramente delimitada, não convertido automaticamente em demonstrativo. כול מזלת שמיא, todas as constelações dos céus; שמשא שהרא, o sol, a lua, nomes enfáticos; וכוכביא ועיריא, dois ו e nomes plurais enfáticos, e as estrelas e os irin. עיריא é a flexão da fonte, sem aprovar nova vocalização do termo preservado.",
+    "conjuncoes_conferidas": [
+      "וכוכביא",
+      "ועיריא"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "VII,3-4",
+    "original": "[…]…",
+    "portugues": "[...]",
+    "analise": "Intervalo 3-4 sem palavras seguras.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "VII,5",
+    "original": "[…]… אנה משלם לך",
+    "portugues": "[...] eu te retribuo [...]",
+    "analise": "אנה משלם לך: eu te pago/retribuo, שלם Pael particípio1contextual; sujeito explícito eu, não identificar o locutor perdido.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "VII,6",
+    "original": "[…] vacat",
+    "portugues": "[...]",
+    "analise": "vacat e lacuna; sem palavra traduzível.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "VII,7",
+    "original": "[…] קדישא רבא וחדית למלי מרה שמיא ואציחת",
+    "portugues": "[...] Qaddisha (קדישא, Santo) grande. E alegrei-me pelas palavras de Mareh (מרה, Senhor de) shamayin e clamei.",
+    "analise": "קדישא רבא, título singular enfático e adjetivo; וחדית, ו e perfeito de primeira pessoa de חדי, e alegrei-me. למלי מרה שמיא, ל e construto plural, pelas palavras do Senhor dos céus. ואציחת contém ח: forma de primeira pessoa com aleph, da família causativa de צוח/צווח, clamei, não ואצית de ouvir. A grafia corrente já estava correta; corrige-se a análise antiga, sem nova troca de letra nem agente inventado.",
+    "conjuncoes_conferidas": [
+      "וחדית",
+      "ואציחת"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "VII,8-23",
+    "original": "[…]…",
+    "portugues": "[...]",
+    "analise": "Intervalo 8-23 sem palavra traduzível.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.32/PDF57"
+  }
+]

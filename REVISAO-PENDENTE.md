@@ -203,33 +203,31 @@ Original e proposta antiga das dúvidas fechadas: [fechadas.json](05-traducao/ma
 | 1QAPGEN-II-26-1 | II,26, marcador 1 | N19 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-II.md) |
 
 
-## 1QapGen V-VII, 06/12/2026
+## 1QapGen V-VI-VII: revisão de 09/12/2026
 
-21 ocorrências novas: oito em V e treze em VI; VII não tem marcador no português, mas suas notas conservam limites e a correção do último verbo. Total atual de 1QapGen: 39 marcadores em 34 registros. As 123 dúvidas de 1QS continuam abertas. Nenhum item foi validado. Original, proposta, ocorrência, motivo e notas preservados nos respectivos -revisao-pendente.json.
+Estado atual: 19 marcas em 17 registros; antes 21 em 20. 3 marcas fechadas; 1 novas. Original, proposta e motivos nas pendências de cada coluna. [Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-V-VI-VII/RELATORIO.md). Nenhuma aprovação filológica ou onomástica foi declarada. Identificadores históricos preservados; ocorrência indica a posição atual.
 
 | ID | Passagem | Notas | Entrega |
 |---|---|---|---|
-| 1QAPGEN-V-1-1 | V,1, marcador 1 | N1 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-V.md) |
-| 1QAPGEN-V-7-1 | V,7, marcador 1 | N4 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-V.md) |
-| 1QAPGEN-V-8-1 | V,8, marcador 1 | N5 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-V.md) |
-| 1QAPGEN-V-12-1 | V,12, marcador 1 | N7 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-V.md) |
-| 1QAPGEN-V-13-1 | V,13, marcador 1 | N8 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-V.md) |
-| 1QAPGEN-V-17-1 | V,17, marcador 1 | N9 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-V.md) |
-| 1QAPGEN-V-21-1 | V,21, marcador 1 | N10 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-V.md) |
-| 1QAPGEN-V-29-1 | V,29, marcador 1 | N12 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-V.md) |
-| 1QAPGEN-VI-1-1 | VI,1, marcador 1 | N1 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
-| 1QAPGEN-VI-2-1 | VI,2, marcador 1 | N2 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
-| 1QAPGEN-VI-3-1 | VI,3, marcador 1 | N3 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
-| 1QAPGEN-VI-4-1 | VI,4, marcador 1 | N4 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
-| 1QAPGEN-VI-7-1 | VI,7, marcador 1 | N6 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
-| 1QAPGEN-VI-11-1 | VI,11, marcador 1 | N8 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
-| 1QAPGEN-VI-13-1 | VI,13, marcador 1 | N9, N10 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
-| 1QAPGEN-VI-15-1 | VI,15, marcador 1 | N10 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
-| 1QAPGEN-VI-16-1 | VI,16, marcador 1 | N11 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
-| 1QAPGEN-VI-17-1 | VI,17, marcador 1 | N12 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
-| 1QAPGEN-VI-18-1 | VI,18, marcador 1 | N13 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
-| 1QAPGEN-VI-18-2 | VI,18, marcador 2 | N13 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
-| 1QAPGEN-VI-19-1 | VI,19, marcador 1 | N14 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
+| 1QAPGEN-V-1-1 | V,1, marcador 1 | N1 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-V.md) |
+| 1QAPGEN-V-7-1 | V,7, marcador 1 | N4 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-V.md) |
+| 1QAPGEN-V-12-1 | V,12, marcador 1 | N7 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-V.md) |
+| 1QAPGEN-V-17-1 | V,17, marcador 1 | N9 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-V.md) |
+| 1QAPGEN-V-21-1 | V,21, marcador 1 | N10 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-V.md) |
+| 1QAPGEN-V-29-1 | V,29, marcador 1 | N12 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-V.md) |
+| 1QAPGEN-VI-1-1 | VI,1, marcador 1 | N1 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
+| 1QAPGEN-VI-2-1 | VI,2, marcador 1 | N2 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
+| 1QAPGEN-VI-3-1 | VI,3, marcador 1 | N3 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
+| 1QAPGEN-VI-4-2 | VI,4, marcador 1 | N4 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
+| 1QAPGEN-VI-4-1 | VI,4, marcador 2 | N4 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
+| 1QAPGEN-VI-11-1 | VI,11, marcador 1 | N8 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
+| 1QAPGEN-VI-13-1 | VI,13, marcador 1 | N9, N10 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
+| 1QAPGEN-VI-15-1 | VI,15, marcador 1 | N10 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
+| 1QAPGEN-VI-16-1 | VI,16, marcador 1 | N11 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
+| 1QAPGEN-VI-17-1 | VI,17, marcador 1 | N12 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
+| 1QAPGEN-VI-18-1 | VI,18, marcador 1 | N13 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
+| 1QAPGEN-VI-18-2 | VI,18, marcador 2 | N13 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
+| 1QAPGEN-VI-19-1 | VI,19, marcador 1 | N14 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-VI.md) |
 
 
 ## 1QapGen X-XIV, 06/12/2026

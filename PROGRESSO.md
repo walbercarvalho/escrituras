@@ -412,3 +412,7 @@ Escopo A+B+C+D decidido por Walber (F49). [Plano da revisão](PLANO-REVISAO-JUBI
 - Dúvidas do lote: 18 em 14 registros antes; 18 em 15 agora. Duas lexicais fechadas, duas marcas novas; dezesseis antigas mantidas. No livro com apêndice: 128 em 103 registros. Nomes continuam pendentes.
 - Entregas: Markdown I-II, análises, consultas, conferências e pendências sincronizados; HTML de estudo e leitura fluida gerados novamente; estante regenerada. Tabela de nomes conferida, sem nova forma a alterar. Verificação: 350 registros e 207 notas correspondentes, zero falhas estruturais; integridade das três fontes preservada.
 - [Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-I-II/RELATORIO.md). Pendente: aval de Walber depois de ler este primeiro lote (F53); só então V-VII e os lotes seguintes. Nenhuma aprovação filológica ou conclusão da revisão integral foi declarada.
+
+## Gênesis Apócrifo: revisão de V-VI-VII, 09/12/2026
+
+61 registros relidos, 51 com palavras, 35 notas. 55 propostas: 52 aplicadas e 3 recusadas; 9 trocas no português, 23 nas notas, 19 nas análises e 1 na transcrição. Marcas do lote: 21 em 20 registros para 19 em 17. Livro: 126 marcas em 100 registros. Entregas geradas novamente; 350 registros e 207 notas conferidos, zero falhas estruturais. [Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-V-VI-VII/RELATORIO.md). Continuidade autorizada na F54; próximo: X-XIV. Aprovação filológica e nomes pendentes.

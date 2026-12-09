@@ -9,7 +9,7 @@
     {
       "numero": "1",
       "original": "וכתב …[…]",
-      "analise": "וכתב: כתב, forma verbal sem sujeito/pessoa determinados sem contexto; escreveu ou escreverá. Restos não recuperam complemento.",
+      "analise": "וכתב: ו e כתב sem vogais, perfeito Peal de terceira pessoa masculina singular se verbal, escreveu, ou forma nominal de escrito; a lacuna não fecha a categoria. Não há prefixo de imperfeito de terceira pessoa que demonstre escreverá. A proposta escreveu continua [?], N1.",
       "portugues": "e escreveu [?] [...]"
     },
     {
@@ -33,7 +33,7 @@
     {
       "numero": "5",
       "original": "ומדמא לא הווא […]",
-      "analise": "ומדמא: raiz דמה com mem, semelhança ou comparação? לא הווא, não era/havia, perfeito; falta o referente. Consultar a forma.",
+      "analise": "ומדמא, ו e particípio de דמא/דמי, assemelhar-se/comparar; לא negativa e הווא, perfeito, constituem perífrase passada: e não se assemelhava. Jastrow I p.313/PDF329, aberto em imagem. O complemento da comparação foi perdido; não se conserva a hipótese nominal semelhante não era como análise corrente.",
       "portugues": "e não se assemelhava [...]"
     },
     {
@@ -51,8 +51,8 @@
     {
       "numero": "8",
       "original": "בקושט מהימן די … vacat […]",
-      "analise": "בקושט, em verdade; מהימן, particípio da família אמן, fiel/confiável; די relativo. Nenhum complemento seguro na lacuna.",
-      "portugues": "em verdade fiel [?], que [...]"
+      "analise": "בקושט, ב e nome, em verdade; מהימן, particípio passivo lexicalizado, fiel/confiável, Jastrow I p.347/PDF363; די, relativo. O referente perdeu-se, mas o próprio termo foi localizado e sua dúvida lexical fecha. Não completar o predicado perdido.",
+      "portugues": "em verdade fiel, que [...]"
     },
     {
       "numero": "9",
@@ -75,14 +75,14 @@
     {
       "numero": "12",
       "original": "לאנפוהי נסבא בי ודנחא עינוהי כש[משא …]",
-      "analise": "לאנפוהי נסבא בי: para seu rosto/favor, aceitação ou tomada, difícil; ודנחא עינוהי, e brilham seus olhos, דנח; כש[משא], como o sol parcialmente restaurado. Não inventar beleza do menino.",
+      "analise": "לאנפוהי, ל e rosto com sufixo de terceira pessoa masculina singular; נסבא, família נסב, forma e função ainda incertas; בי, ב e sufixo de primeira pessoa. Não declarar demonstrada a conversão do primeiro grupo em sujeito de ergueu-se. ודנחא עינוהי, ו e forma de brilhar/nascer com olhos e sufixo; a concordância está ligada à análise ainda difícil. כש[משא], כ e sol parcialmente restaurado. A hipótese portuguesa continua [?], N7.",
       "portugues": "seu rosto ergueu-se para mim [?], e brilham seus olhos como [o sol ...]"
     },
     {
       "numero": "13",
       "original": "עולימא דן נור והוא ל…[…]",
-      "analise": "עולימא דן נור: este menino [é] fogo/luz, נור exige consulta; והוא ל..., e ele para..., nexo truncado.",
-      "portugues": "este menino [é] fogo [?], e ele [...]"
+      "analise": "עולימא דן, nome enfático com demonstrativo, este menino; נור, fogo, Jastrow II p.890/PDF207. [É] supre ligação nominal. והוא ל…, ו e pronome ele com início de continuação perdida; não se completou a lamed como uma palavra de sentido seguro. A dificuldade do trecho perdido não torna ausente o verbete de fogo.",
+      "portugues": "este menino [é] fogo, e ele [...]"
     },
     {
       "numero": "14-15",
@@ -123,8 +123,8 @@
     {
       "numero": "21",
       "original": "ברך אחוי ברזא דנא …[…]",
-      "analise": "ברך אחוי ברזא דנא: teu filho, revela, imperativo Afel de חוי, com este mistério. Ligação de ברך a oração anterior ou objeto de אחוי incerta.",
-      "portugues": "[A] teu filho revela [?] este mistério [...]"
+      "analise": "ברך, teu filho; אחוי, imperativo masculino singular de חוי, forma causativa de mostrar/revelar; ברזא דנא, ב e nome enfático com demonstrativo, neste mistério. A regência de teu filho e o objeto do imperativo permanecem incertos; [a] é suplemento. O ב foi preservado no português, como em V,20. Não apagar o marcador do nexo só por localizar a raiz.",
+      "portugues": "[A] teu filho revela [?] neste mistério [...]"
     },
     {
       "numero": "22",
@@ -171,7 +171,7 @@
     {
       "numero": "29",
       "original": "[…] כתב מלי נוח[ …]",
-      "analise": "כתב מלי נוח: escrito/livro das palavras de Noach ou escreveu as palavras, כתב ambíguo; título narrativo possível, a consultar. Nome נח/נוח.",
+      "analise": "כתב מלי נוח, escrito das palavras de Noach, possível cabeçalho nominal; כתב também admite forma verbal sem vogais. מלי é construto plural, palavras de. A ausência do contexto mantém [?] na função do trecho, não aprova a onomástica nem autoriza trocar a waw do nome.",
       "portugues": "[...] Escrito das palavras de Noach (Noé) [?] [...]"
     },
     {
@@ -190,7 +190,7 @@
     {
       "id": "N1",
       "linhas": "1-4",
-      "texto": "כתב pode ser forma verbal ou nominal; escreveu [?] em 1, sem sujeito recomposto. Nomes de II mantidos, sem repetir formas tradicionais. Menino este atravessa 2-3; a negação parcialmente restaurada opõe filhos de shamayin a Lemekh. Não completados os elos perdidos de III-IV."
+      "texto": "כתב admite forma verbal e nome: em V,1 conserva-se escreveu [?], perfeito Peal de terceira pessoa masculina singular se verbal; não é um imperfeito de terceira pessoa demonstrado pela grafia. Jastrow I p.679/PDF695, כתב verbal e כתב/כתבא nominal, aberto em imagem em 09/12/2026. A mesma homografia exige reserva no cabeçalho proposto de V,29. Nomes e lacunas de 2-4 foram mantidos; não foram preenchidas III-IV nem repetidas as formas tradicionais."
     },
     {
       "id": "N2",
@@ -210,7 +210,7 @@
     {
       "id": "N5",
       "linhas": "8",
-      "texto": "קושט מהימן: em verdade fiel [?] conserva a qualificação sem transformá-la em simples reforço. Jastrow I p. 77-78 / PDF 93-94, família אמן: firme, confiável, confiar. Não confirma isoladamente a expressão qumrânica inteira. קושטא em II p. 1344 / PDF 661."
+      "texto": "מהימן: fiel/confiável. Além da família אמן de Jastrow I p.77-78/PDF93-94, foi localizado o próprio particípio מהימן em I p.347/PDF363, nas imagens abertas em 09/12/2026. Fecha-se a dúvida lexical, preservando a frase cortada em em verdade fiel, que [...]. Não se identifica quem recebe a qualificação nem se transforma קושט em um reforço acrescentado. A falta do referente não foi tratada como ausência do verbete."
     },
     {
       "id": "N6",
@@ -220,22 +220,22 @@
     {
       "id": "N7",
       "linhas": "12",
-      "texto": "נסבא, família נסב: Jastrow II p. 915 / PDF 232, levantar/carregar, tomar e casar. Corrigida aceitação para seu rosto ergueu-se para mim [?]; a flexão e a construção com אנפוהי e בי continuam difíceis. דנח, Jastrow I p. 315 / PDF 331, brilhar. כש[משא], como o sol, é restauração parcial, assinalada como [o sol] no português."
+      "texto": "נסבא, família נסב, Jastrow II p.915/PDF232, aberto em imagem em 09/12/2026, permite tomar, carregar e favorecer, sem demonstrar a construção לאנפוהי נסבא בי. A proposta seu rosto ergueu-se para mim [?] continua provisória: ל marca relação com o rosto e בי contém ב, de modo que não se deve tomar essa redação como uma análise sintática demonstrada. Não se escolheu uma nova tradução de baixa confiança. דנח pertence à família de brilhar; a consulta histórica de p.315/PDF331 não foi repetida. כש[משא] tem restauração parcial, marcada no português. A relação do trecho com o menino permanece aberta."
     },
     {
       "id": "N8",
       "linhas": "13",
-      "texto": "נור, fogo, Jastrow II p. 890 / PDF 207, נור/נורא. Fogo [?] fica nominal, com [é] como suplemento; o apoio adota chama. Construção fragmentária, sem fixar a que se liga este menino."
+      "texto": "נור, fogo, Jastrow II p.890/PDF207, נור/נורא aramaico, imagem aberta em 09/12/2026. Retirado o marcador lexical de fogo; conserva-se a imagem, sem converter em luz nem deduzir doutrina. [É] é suplemento de ligação nominal. A sequência והוא ל… não recupera seu complemento e a lamed isolada não virou uma palavra portuguesa completa. Isso não declara reconstruída a oração perdida."
     },
     {
       "id": "N9",
       "linhas": "14-18",
-      "texto": "14-15 sem palavra traduzível. אשתבשון é reflexivo plural de שבש, perturbados/confundidos, Jastrow II p. 1518 / PDF 835, sem nomear o sujeito perdido. עלמא em 17 pode ser mundo ou eternidade: eternidade [?] dão mantém a dificuldade sintática; Jastrow II p. 1085 / PDF 402, continuação de עולם, mundo e casa da eternidade. Em 18 conservados fazem e farão; muita qualifica violência."
+      "texto": "14-15 sem palavra traduzível. אשתבשון é forma reflexiva plural de שבש, perturbados/confundidos, com sujeito perdido; sua consulta histórica não foi repetida. עלמא em V,17 mantém eternidade [?], com mundo como alternativa: Jastrow II p.1085/PDF402, imagem aberta em 09/12/2026, continua os usos de mundo e casa da eternidade, sem fechar a oração fragmentária. יהבין é particípio ativo plural, dão. Em V,18, עבדין é particípio plural, fazem, e יעבדון é imperfeito plural, farão; a repetição foi preservada e não se acrescentou uma medida de tempo."
     },
     {
       "id": "N10",
       "linhas": "19-23",
-      "texto": "רז/רזא, mistério, como em I,2-3. Em 21, ברך pode ser objeto do imperativo ou continuação perdida; [a] é suplemento, [?] registra o nexo incerto. Em 23, מברך é particípio Pael, abençoando, ao contrário do imperativo do apoio. Mareh, מרה, Senhor de, Jastrow II p. 834 / PDF 151; tudo é seu complemento."
+      "texto": "רז/רזא continua mistério. Em V,21, ברך pode ligar-se ao trecho anterior ou ao imperativo אחוי; [a] é suplemento e [?] conserva essa dúvida. O ב de ברזא foi reposto: neste mistério, correspondente a em mistério em V,20. Não se fechou silenciosamente se o mistério é o objeto do que se deve revelar. Jastrow I p.432/PDF448, חוי, Pael e Afel de mostrar/contar, aberto em imagem em 09/12/2026. Em V,23, מברך é particípio Pael, abençoando, não ordem. Mareh mantém a forma e a consulta histórica já registradas, sem nova decisão onomástica."
     },
     {
       "id": "N11",
@@ -245,7 +245,7 @@
     {
       "id": "N12",
       "linhas": "28-30",
-      "texto": "28: vacat, espaço, não palavras perdidas. 29: possível cabeçalho Escrito das palavras de Noach [?]; função nominal de כתב ainda aberta. Noach (Noé), נוח: Jastrow II p. 893 / PDF 210, nome נח, Noah. O waw da fonte foi preservado; o verbete não prova sozinho vocalização aramaica nem etimologia contextual. 30 tem vestígios sem palavra traduzível."
+      "texto": "V,28 é vacat, espaço sem texto. Em V,29, Escrito das palavras de Noach [?] continua proposta de cabeçalho: Jastrow I p.679/PDF695 documenta כתב nominal, escrito/documento, mas também a homografia verbal. A oração fragmentária não fecha a categoria. A forma נוח foi preservada; Jastrow II p.893/PDF210 foi reaberto em imagem em 09/12/2026, sem converter a grafia נח do verbete em nova grafia da fonte nem aprovar as vogais do nome. V,30 só conserva vestígios."
     },
     {
       "id": "N13",
@@ -255,5 +255,10 @@
   ],
   "apoio_paginas_pdf": [
     56
-  ]
+  ],
+  "revisao_2026_12_09": {
+    "lote": "V-VI-VII",
+    "estado": "rascunho revisto; aprovação filológica pendente",
+    "relatorio": "revisao/lote-V-VI-VII/RELATORIO.md"
+  }
 }

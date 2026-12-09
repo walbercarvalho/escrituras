@@ -57,3 +57,7 @@ Relido; notas pertinentes: N4.
 [...]
 
 Relido; notas pertinentes: .
+
+## Revisão de 09/12/2026, lote V-VI-VII
+
+Releitura integral, propostas e segunda conferência em [lote-V-VI-VII](revisao/lote-V-VI-VII/RELATORIO.md). As imagens e limites constam das notas. Não se alega colação com outro testemunho. 7 registros; 0 marcas abertas. 

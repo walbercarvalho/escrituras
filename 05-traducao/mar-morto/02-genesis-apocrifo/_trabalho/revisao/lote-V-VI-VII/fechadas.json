@@ -1,0 +1,53 @@
+[
+  {
+    "id": "1QAPGEN-V-8-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "V",
+    "linha": "8",
+    "ocorrencia": 1,
+    "original": "בקושט מהימן די … vacat […]",
+    "proposta_portuguesa": "em verdade fiel [?], que [...]",
+    "notas": [
+      "N5"
+    ],
+    "motivo": "קושט מהימן: em verdade fiel [?] conserva a qualificação sem transformá-la em simples reforço. Jastrow I p. 77-78 / PDF 93-94, família אמן: firme, confiável, confiar. Não confirma isoladamente a expressão qumrânica inteira. קושטא em II p. 1344 / PDF 661.",
+    "estado": "dúvida fechada lexicalmente; passagem sem aprovação filológica",
+    "proposta_atual": "em verdade fiel, que [...]",
+    "revisao": "09/12/2026"
+  },
+  {
+    "id": "1QAPGEN-V-13-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "V",
+    "linha": "13",
+    "ocorrencia": 1,
+    "original": "עולימא דן נור והוא ל…[…]",
+    "proposta_portuguesa": "este menino [é] fogo [?], e ele [...]",
+    "notas": [
+      "N8"
+    ],
+    "motivo": "נור, fogo, Jastrow II p. 890 / PDF 207, נור/נורא. Fogo [?] fica nominal, com [é] como suplemento; o apoio adota chama. Construção fragmentária, sem fixar a que se liga este menino.",
+    "estado": "dúvida fechada lexicalmente; passagem sem aprovação filológica",
+    "proposta_atual": "este menino [é] fogo, e ele [...]",
+    "revisao": "09/12/2026"
+  },
+  {
+    "id": "1QAPGEN-VI-7-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "VI",
+    "linha": "7",
+    "ocorrencia": 1,
+    "original": "… ולאמזרע ברתה לי לאנתה נסבת והרת מני וילדת לי בנין ת[לת]ה[ …]",
+    "proposta_portuguesa": "[...] e Amizra (Emzara), filha dele [?], tomei para mim por mulher, e concebeu de mim, e deu-me [três] filhos [...]",
+    "notas": [
+      "N6"
+    ],
+    "motivo": "אמזרע: Amizra (Emzara), proposta das consoantes ʾmzrʿ, sem vogais conservadas. Busca do nome e imagem Jastrow I p. 74 / PDF 90 não confirmaram verbete próprio nem etimologia. O apoio usa Amzara, não prova essa vocalização. ברתה, filha dele [?], deixa o pai sem antecedente conservado; não substituir por filha de meu irmão por genealogia externa. ת[לת]ה, três, parcialmente restaurado, vai como [três].",
+    "estado": "dúvida fechada lexicalmente; passagem sem aprovação filológica",
+    "proposta_atual": "[...] e Amizra (Emzara), filha dele, tomei para mim por mulher, e concebeu de mim, e deu-me [três] filhos [...]",
+    "revisao": "09/12/2026"
+  }
+]

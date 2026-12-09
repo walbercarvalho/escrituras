@@ -1,0 +1,606 @@
+{
+  "V": {
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "V",
+    "paginas_pdf": [
+      55
+    ],
+    "linhas": [
+      {
+        "numero": "1",
+        "original": "וכתב …[…]",
+        "analise": "וכתב: כתב, forma verbal sem sujeito/pessoa determinados sem contexto; escreveu ou escreverá. Restos não recuperam complemento.",
+        "portugues": "e escreveu [?] [...]"
+      },
+      {
+        "numero": "2",
+        "original": "vacat ולך מתושלח ב[רי …]ל די עולימא",
+        "analise": "ולך: a ti; מתושלח, nome já registrado; ב[רי], filho meu, resto restaurado; די עולימא, relativo acerca do menino. Não completar o nexo perdido.",
+        "portugues": "E a ti, Metushelach, [meu filho ...] [...] que o menino"
+      },
+      {
+        "numero": "3",
+        "original": "דן הא כדי אנה חנוך …[… ו]ל[א ]מן בני",
+        "analise": "דן continua menino este de 2; הא כדִי, eis/quando; אנה חנוך, eu Chanokh; ו]ל[א] negativa parcialmente restaurada; מן בני, dos filhos de, construto.",
+        "portugues": "este, eis quando eu, Chanokh [...] [e não] dos filhos de"
+      },
+      {
+        "numero": "4",
+        "original": "שמין להן מן למך ברך […]",
+        "analise": "שמין completa filhos dos céus; להן, mas/senão; מן למך ברך, de Lemekh teu filho. Oposição de origem, não substituir por identidade doutrinária.",
+        "portugues": "shamayin (שמין, céus), mas de Lemekh, teu filho, [...]"
+      },
+      {
+        "numero": "5",
+        "original": "ומדמא לא הווא […]",
+        "analise": "ומדמא: raiz דמה com mem, semelhança ou comparação? לא הווא, não era/havia, perfeito; falta o referente. Consultar a forma.",
+        "portugues": "e não se assemelhava [...]"
+      },
+      {
+        "numero": "6",
+        "original": "…[… מן]",
+        "analise": "Somente מן restaurado, preposição de; nenhum outro vocábulo. Se traduzido de deve ficar entre colchetes.",
+        "portugues": "[...] [de]"
+      },
+      {
+        "numero": "7",
+        "original": "חזוה דחל למך ברך … […]",
+        "analise": "חזוה, aspecto/visão com sufixo; דחל, temeu/assustou, possível verbo ou adjetivo; למך ברך, Lemekh teu filho. Pessoa/objeto requer consulta.",
+        "portugues": "Lemekh, teu filho, temeu seu aspecto [?] [...]"
+      },
+      {
+        "numero": "8",
+        "original": "בקושט מהימן די … vacat […]",
+        "analise": "בקושט, em verdade; מהימן, particípio da família אמן, fiel/confiável; די relativo. Nenhum complemento seguro na lacuna.",
+        "portugues": "em verdade fiel [?], que [...]"
+      },
+      {
+        "numero": "9",
+        "original": "וכען לכ{א} אנה אמר ברי ולך אנה מחוה …[…]",
+        "analise": "וכען, e agora; לך com א cancelado; אנה אמר, eu digo, particípio; ברי meu filho; מחוה, Afel particípio de חוי, revelo. Não traduzir aleph cancelado.",
+        "portugues": "E agora a ti eu digo, meu filho, e a ti eu revelo [...]"
+      },
+      {
+        "numero": "10",
+        "original": "אזל אמר ללמך ברך …[…]",
+        "analise": "אזל אמר: dois imperativos masculinos singulares, vai, diz; ללמך ברך, a Lemekh teu filho. Não narrar que já foi.",
+        "portugues": "Vai, diz a Lemekh, teu filho, [...]"
+      },
+      {
+        "numero": "11",
+        "original": "[..]מוהי בארעא וכול עובד …[…]",
+        "analise": "[..]מוהי: palavra truncada, sufixo não permite fixar o nome; בארעא, na terra; וכול עובד, e toda obra/ação, nome de עבד.",
+        "portugues": "[...] na terra e toda obra [...]"
+      },
+      {
+        "numero": "12",
+        "original": "לאנפוהי נסבא בי ודנחא עינוהי כש[משא …]",
+        "analise": "לאנפוהי נסבא בי: para seu rosto/favor, aceitação ou tomada, difícil; ודנחא עינוהי, e brilham seus olhos, דנח; כש[משא], como o sol parcialmente restaurado. Não inventar beleza do menino.",
+        "portugues": "seu rosto ergueu-se para mim [?], e brilham seus olhos como [o sol ...]"
+      },
+      {
+        "numero": "13",
+        "original": "עולימא דן נור והוא ל…[…]",
+        "analise": "עולימא דן נור: este menino [é] fogo/luz, נור exige consulta; והוא ל..., e ele para..., nexo truncado.",
+        "portugues": "este menino [é] fogo [?], e ele [...]"
+      },
+      {
+        "numero": "14-15",
+        "original": "…[…]",
+        "analise": "Intervalo 14-15 com vestígios, sem palavra segura.",
+        "portugues": "[...]"
+      },
+      {
+        "numero": "16",
+        "original": "הא באדין אשתבשון …[…]",
+        "analise": "הא באדין אשתבשון: eis então foram confundidos/perturbados, reflexivo plural שׁבשׁ; sujeito perdido, não nomear anjos.",
+        "portugues": "Eis, então foram perturbados [...]"
+      },
+      {
+        "numero": "17",
+        "original": "עלמא יהבין …[…]",
+        "analise": "עלמא יהבין: mundo/eternidade, dão, particípio plural de יהב. Contexto perdido não permite completar o que se dá.",
+        "portugues": "eternidade [?] dão [...]"
+      },
+      {
+        "numero": "18",
+        "original": "עבדין חמס שגי יעבדון עד די[ …]",
+        "analise": "עבדין חמס שגי יעבדון: fazem/farão muita violência, repetição dos verbos עבד; עד די, até que. Conservar ambos os predicados.",
+        "portugues": "fazem violência, muita farão, até que [...]"
+      },
+      {
+        "numero": "19",
+        "original": "… וכול שבילי …[…]",
+        "analise": "וכול שבילי: e todos os caminhos de, construto; começo e complemento perdidos.",
+        "portugues": "[...] e todos os caminhos [...]"
+      },
+      {
+        "numero": "20",
+        "original": "וכען לך אנה מחוה ברז …[…]",
+        "analise": "וכען לך אנה מחוה ברז: e agora a ti eu revelo em mistério. Particípio de חוי e nome רז, sem memória de revelação perdida.",
+        "portugues": "E agora a ti eu revelo em mistério [...]"
+      },
+      {
+        "numero": "21",
+        "original": "ברך אחוי ברזא דנא …[…]",
+        "analise": "ברך אחוי ברזא דנא: teu filho, revela, imperativo Afel de חוי, com este mistério. Ligação de ברך a oração anterior ou objeto de אחוי incerta.",
+        "portugues": "[A] teu filho revela [?] este mistério [...]"
+      },
+      {
+        "numero": "22",
+        "original": "…[…]",
+        "analise": "Vestígios sem palavra traduzível.",
+        "portugues": "[...]"
+      },
+      {
+        "numero": "23",
+        "original": "מברך למרה כולא …[…]",
+        "analise": "מברך: particípio Pael de ברך, abençoando; למרה כולא, a Mareh de tudo, título construto, não nome novo.",
+        "portugues": "abençoando a Mareh (מרה, Senhor de) tudo [...]"
+      },
+      {
+        "numero": "24",
+        "original": "וכדי שמע מתושלח ל[…]",
+        "analise": "וכדי שמע מתושלח: e quando ouviu Metushelach, perfeito Peal; lamed isolado de palavra perdida não recebe equivalente.",
+        "portugues": "E quando ouviu Metushelach [...]"
+      },
+      {
+        "numero": "25",
+        "original": "ועם למך ברה ברז מלל […]",
+        "analise": "ועם למך ברה ברז מלל: e com Lemekh seu filho falou em mistério, מלל Pael perfeito. Pessoa distinta do narrador da linha seguinte.",
+        "portugues": "e com Lemekh, seu filho, em mistério falou [...]"
+      },
+      {
+        "numero": "26",
+        "original": "וכדי אנה למך …[…]",
+        "analise": "וכדי אנה למך: e quando eu Lemekh; nenhum verbo conservado.",
+        "portugues": "E quando eu, Lemekh, [...]"
+      },
+      {
+        "numero": "27",
+        "original": "… די מני אנפיק …[…]",
+        "analise": "די מני אנפיק: que de mim fez sair, Afel de נפק; sujeito perdido. Pode referir o filho, mas não nomeá-lo.",
+        "portugues": "[...] que de mim fez sair [...]"
+      },
+      {
+        "numero": "28",
+        "original": "vacat",
+        "analise": "vacat, espaço sem texto, não lacuna verbal a completar.",
+        "portugues": "[espaço sem texto]"
+      },
+      {
+        "numero": "29",
+        "original": "[…] כתב מלי נוח[ …]",
+        "analise": "כתב מלי נוח: escrito/livro das palavras de Noach ou escreveu as palavras, כתב ambíguo; título narrativo possível, a consultar. Nome נח/נוח.",
+        "portugues": "[...] Escrito das palavras de Noach (Noé) [?] [...]"
+      },
+      {
+        "numero": "30",
+        "original": "[…]…[…]",
+        "analise": "Vestígios sem palavra traduzível.",
+        "portugues": "[...]"
+      }
+    ],
+    "estado": "rascunho conferido contra o aramaico e comparado posteriormente com apoio; revisão futura e aprovação pendentes",
+    "fonte": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+    "paginas_impressas": [
+      30
+    ],
+    "notas": [
+      {
+        "id": "N1",
+        "linhas": "1-4",
+        "texto": "כתב pode ser forma verbal ou nominal; escreveu [?] em 1, sem sujeito recomposto. Nomes de II mantidos, sem repetir formas tradicionais. Menino este atravessa 2-3; a negação parcialmente restaurada opõe filhos de shamayin a Lemekh. Não completados os elos perdidos de III-IV."
+      },
+      {
+        "id": "N2",
+        "linhas": "5",
+        "texto": "מדמא, família דמה, particípio em perífrase com הווא: não se assemelhava, corrigido de semelhante não era. Jastrow I p. 313 / PDF 329, דמה/דמי e aramaico דמא: assemelhar, imaginar/comparar. Falta o termo da comparação."
+      },
+      {
+        "id": "N3",
+        "linhas": "6",
+        "texto": "מן é restauração editorial isolada: [de], não palavra inteiramente conservada."
+      },
+      {
+        "id": "N4",
+        "linhas": "7",
+        "texto": "חזוה é aspecto/visão com sufixo. דחל é Peal, não causativo explícito: corrigido assustou para temeu, com objeto antecipado no original e ordem portuguesa ajustada para evitar ambiguidade de sujeito. O nexo continua [?]. Jastrow I p. 292 / PDF 308, דחל, temer."
+      },
+      {
+        "id": "N5",
+        "linhas": "8",
+        "texto": "קושט מהימן: em verdade fiel [?] conserva a qualificação sem transformá-la em simples reforço. Jastrow I p. 77-78 / PDF 93-94, família אמן: firme, confiável, confiar. Não confirma isoladamente a expressão qumrânica inteira. קושטא em II p. 1344 / PDF 661."
+      },
+      {
+        "id": "N6",
+        "linhas": "9-11",
+        "texto": "O א entre chaves está cancelado e não recebe tradução. אזל אמר em 10 são imperativos: vai, diz. Em 11, a palavra truncada antes de מוהי não foi reconstruída; o sufixo não autoriza nomear seu referente."
+      },
+      {
+        "id": "N7",
+        "linhas": "12",
+        "texto": "נסבא, família נסב: Jastrow II p. 915 / PDF 232, levantar/carregar, tomar e casar. Corrigida aceitação para seu rosto ergueu-se para mim [?]; a flexão e a construção com אנפוהי e בי continuam difíceis. דנח, Jastrow I p. 315 / PDF 331, brilhar. כש[משא], como o sol, é restauração parcial, assinalada como [o sol] no português."
+      },
+      {
+        "id": "N8",
+        "linhas": "13",
+        "texto": "נור, fogo, Jastrow II p. 890 / PDF 207, נור/נורא. Fogo [?] fica nominal, com [é] como suplemento; o apoio adota chama. Construção fragmentária, sem fixar a que se liga este menino."
+      },
+      {
+        "id": "N9",
+        "linhas": "14-18",
+        "texto": "14-15 sem palavra traduzível. אשתבשון é reflexivo plural de שבש, perturbados/confundidos, Jastrow II p. 1518 / PDF 835, sem nomear o sujeito perdido. עלמא em 17 pode ser mundo ou eternidade: eternidade [?] dão mantém a dificuldade sintática; Jastrow II p. 1085 / PDF 402, continuação de עולם, mundo e casa da eternidade. Em 18 conservados fazem e farão; muita qualifica violência."
+      },
+      {
+        "id": "N10",
+        "linhas": "19-23",
+        "texto": "רז/רזא, mistério, como em I,2-3. Em 21, ברך pode ser objeto do imperativo ou continuação perdida; [a] é suplemento, [?] registra o nexo incerto. Em 23, מברך é particípio Pael, abençoando, ao contrário do imperativo do apoio. Mareh, מרה, Senhor de, Jastrow II p. 834 / PDF 151; tudo é seu complemento."
+      },
+      {
+        "id": "N11",
+        "linhas": "24-27",
+        "texto": "Transições preservadas: quando ouviu Metushelach; quando eu, Lemekh. אנפיק em 27 é Afel de נפק, fez sair; de mim não omitido. O sujeito/referente não foi recomposto."
+      },
+      {
+        "id": "N12",
+        "linhas": "28-30",
+        "texto": "28: vacat, espaço, não palavras perdidas. 29: possível cabeçalho Escrito das palavras de Noach [?]; função nominal de כתב ainda aberta. Noach (Noé), נוח: Jastrow II p. 893 / PDF 210, nome נח, Noah. O waw da fonte foi preservado; o verbete não prova sozinho vocalização aramaica nem etimologia contextual. 30 tem vestígios sem palavra traduzível."
+      },
+      {
+        "id": "N13",
+        "linhas": "1-30",
+        "texto": "06/12/2026: imagem aramaica p. 30 / PDF 55 relida. Apoio p. 31 / PDF 56, somente V, aberto depois de salvar o rascunho independente. Corrigidos assemelhava, aspecto temeu, rosto ergueu-se e eternidade. Divergências mantidas e anotadas. Sem colação com outro testemunho e sem completar lacunas de memória."
+      }
+    ],
+    "apoio_paginas_pdf": [
+      56
+    ]
+  },
+  "VI": {
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "VI",
+    "paginas_pdf": [
+      55,
+      57
+    ],
+    "linhas": [
+      {
+        "numero": "1",
+        "original": "מן עול ובכור הורתי יעית לקושט וכדי נפקת מן מעי אמי לקושט נציבת",
+        "analise": "מן עול: desde pequeno/infância; ובכור הורתי, e no ventre da que me concebeu, כור também forno, metáfora incerta; יעית, conselho/destinação? forma rara a consultar; לקושט, para verdade; נפקת perfeito primeira pessoa saí; נציבת, נצב passivo fui plantado para verdade. Não reduzir a uma ideia única.",
+        "portugues": "da injustiça, e no cadinho da que me concebeu [?] brotei para a verdade; e quando saí das entranhas de minha mãe, para a verdade fui plantado,"
+      },
+      {
+        "numero": "2",
+        "original": "וקושטא כול יומי דברת והוית מהלך בשבילי אמת עלמא ועמי קדי[ש…]…",
+        "analise": "וקושטא כול יומי דברת: e na verdade todos meus dias conduzi, דבר forma verbal; והוית מהלך: era caminhante/andava, perífrase perfeito+particípio; בשבילי אמת עלמא, nos caminhos da verdade eterna; ועמי קדי[ש...], e comigo santo..., final parcial. A letra ב supralinear pertence à linha 3, não ao fim de 2.",
+        "portugues": "e na verdade todos os meus dias conduzi [?], e andava nos caminhos da verdade eterna, e comigo santo [...]"
+      },
+      {
+        "numero": "3",
+        "original": "במסלי אוחת קושט ולאזהרותני מן נתיב שקר די אזלן לחשוך …[…]",
+        "analise": "במסלי אוחת קושט: nos caminhos de veredas de verdade, formas de via; ולאזהרותני: e para advertir-me, זהר Afel infinitivo com objeto; מן נתיב שקר די אזלן לחשוך: do caminho de mentira que vão para escuridão. Plural אזלן não harmonizado silenciosamente ao singular.",
+        "portugues": "nos meus caminhos a verdade se apressou [?], e para advertir-me do caminho de mentira que vão à escuridão [...]"
+      },
+      {
+        "numero": "4",
+        "original": "[…]… וחצי אסרת בחזין קושטא וחכמתא במעיל …[…]",
+        "analise": "וחצי אסרת: e meus lombos cingi, אסר perfeito primeira pessoa; בחזין קושטא: em visão/visões da verdade ou cintos, a consultar; וחכמתא במעיל, e sabedoria em manto. Imagem das vestes, sem completar verbos perdidos.",
+        "portugues": "[...] e meus lombos cingi na visão da verdade e da sabedoria. Em um manto [?] [...]"
+      },
+      {
+        "numero": "5",
+        "original": "[…]כול שבילי חמס vacat",
+        "analise": "כול שבילי חמס: todos os caminhos de violência; lacuna inicial não autoriza acrescentar rejeitei.",
+        "portugues": "[...] todos os caminhos de violência."
+      },
+      {
+        "numero": "6",
+        "original": "ב[אדי]ן הוית אנה נוח גבר ואחדת בקושטא ואתקפת ב…[…]",
+        "analise": "ב[אדי]ן: então parcialmente restaurado; הוית אנה נוח גבר: tornei-me eu Noach homem; ואחדת בקושטא, agarrei a verdade, אחד perfeito1; ואתקפת ב..., fortaleci-me em, forma reflexiva. Final cortado.",
+        "portugues": "[Então] tornei-me eu, Noach, homem, e agarrei a verdade e fortaleci-me [...]"
+      },
+      {
+        "numero": "7",
+        "original": "… ולאמזרע ברתה לי לאנתה נסבת והרת מני וילדת לי בנין ת[לת]ה[ …]",
+        "analise": "ולאמזרע ברתה לי לאנתה נסבת: e Amizra, filha dele, tomei para mim por mulher; והרת מני וילדת לי: concebeu de mim e deu à luz para mim; בנין ת[לת]ה, três filhos, parcialmente restaurado. Nome feminino sem vogais, não confundir com semeadura sem discussão.",
+        "portugues": "[...] e Amizra (Emzara), filha dele [?], tomei para mim por mulher, e concebeu de mim, e deu-me [três] filhos [...]"
+      },
+      {
+        "numero": "8",
+        "original": "… לבני נשין נסבת מן בנת אחי ובנתי לבני אחי יהבת כדת חוק עלמא",
+        "analise": "לבני נשין נסבת מן בנת אחי: para meus filhos tomei mulheres dentre as filhas de meu irmão; ובנתי לבני אחי יהבת: minhas filhas dei aos filhos de meu irmão; כדת חוק עלמא, segundo a regra/lei eterna, não inserir parentes ausentes.",
+        "portugues": "[...] para meus filhos tomei mulheres dentre as filhas de meu irmão, e minhas filhas aos filhos de meu irmão dei, segundo a regra da lei eterna"
+      },
+      {
+        "numero": "9",
+        "original": "[…]ה עליא לבני אנשא vacat וביומי כדי שלמו לי לחשבון די חשבת",
+        "analise": "[...]ה עליא לבני אנשא: fragmento, Ilaya para os filhos dos humanos, verbo perdido; וביומי כדי שלמו לי לחשבון די חשבת: nos meus dias quando se completaram para mim segundo cálculo que calculei, raiz חשב repetida.",
+        "portugues": "[...] Ilaya (עליא, Altíssimo) aos filhos dos humanos. E em meus dias, quando se completaram para mim, segundo o cálculo que calculei,"
+      },
+      {
+        "numero": "10",
+        "original": "[…]… יובלין עשרה באדין שלם לבני למסב להון נשין ל…",
+        "analise": "יובלין עשרה: dez jubileus, número conservado; באדין שלם לבני למסב להון נשין: então completou-se para meus filhos tomar para si mulheres; final ל... cortado, letra isolada não vira lexema.",
+        "portugues": "[...] dez jubileus; então completou-se para meus filhos tomar para si mulheres [...]"
+      },
+      {
+        "numero": "11",
+        "original": "[…] שמיא בחזיון חזית ואחואת ואודעת בעובד בני שמין ומא כול",
+        "analise": "שמיא בחזיון חזית: céus numa visão vi, חזה perfeito1; ואחואת, letra ת elevada na impressão, fui mostrado/informado, flexão a conferir; ואודעת: e fui informado ou fiz saber, ידע; בעובד בני שמין, acerca da obra dos filhos dos céus; ומא כול, e o que todo...",
+        "portugues": "[...] shamayin (שמיא, céus) numa visão vi, e fui mostrado [?] e informado acerca da obra dos filhos de shamayin, e o que todo"
+      },
+      {
+        "numero": "12",
+        "original": "[…]… וטמרת רזא דן בלבבי ולכול אנוש לא אחויתה vacat",
+        "analise": "וטמרת רזא דן בלבבי: e escondi este mistério no coração, טמר Peal perfeito1; ולכול אנוש לא אחויתה, e a nenhum humano o revelei, חוי Afel1 objeto3. Pequena letra ע solta na extração deve ser confrontada com a imagem antes de incluí-la na tradução.",
+        "portugues": "[...] e escondi este mistério em meu coração e a nenhum humano o revelei."
+      },
+      {
+        "numero": "13",
+        "original": "[…]… עלי בעירא רבא עלי בציר ובמשלחת קדישא …",
+        "analise": "עלי בעירא רבא לי בציר: sobre mim, em vigília? um grande..., sequência muito incerta; ובמשלחת קדישא: e na missão/sending do santo, משלחת construto. Não completar uma visita angélica só pelo enredo.",
+        "portugues": "[...] sobre mim, por um grande ir (עירא, vigilante), sobre mim, por um mensageiro, e por missão de Qaddisha (קדישא, Santo) [?] [...]"
+      },
+      {
+        "numero": "14",
+        "original": "[…]… ובחזיון עמי מלל ולקובלי קם …",
+        "analise": "ובחזיון עמי מלל ולקובלי קם: e em visão falou comigo e diante de mim levantou-se, מלל Pael3, קום Peal3; fragmento inicial e final.",
+        "portugues": "[...] e numa visão comigo falou, e diante de mim se levantou [...]"
+      },
+      {
+        "numero": "15",
+        "original": "[… מ]שלחת קדישא רבא לי קל אשמע לך אמרין יא נוח",
+        "analise": "[מ]שלחת קדישא רבא לי קל אשמע: [enviado/missão] do grande santo, a mim voz fez ouvir, Afel de שמע; לך אמרין יא נוח: a ti dizem, ó Noach. Plural impessoal possível; não trocar automaticamente por singular disse.",
+        "portugues": "[...] [missão] de Qaddisha grande [?]; a mim uma voz fez ouvir: “A ti dizem, ó Noach,"
+      },
+      {
+        "numero": "16",
+        "original": "[…] … וחשבת בי כול לכת בני ארעא ידעת וחוית כול[…]",
+        "analise": "וחשבת בי כול לכת בני ארעא ידעת: pensei em mim, toda a conduta dos filhos da terra soube, לכת pode caminho/ida; וחוית כול..., revelei tudo ou fui informado, forma sem vogais; consultar antes de escolher a voz.",
+        "portugues": "[...] e pensei em mim: toda a conduta dos filhos da terra soube e revelei [?] tudo [...]"
+      },
+      {
+        "numero": "17",
+        "original": "[…]… קל יצלחון …",
+        "analise": "קל יצלחון: voz, prosperarão/avançarão, צלח imperfeito3plural, possível ultrapassar; contexto perdido não justifica juízo de prosperidade.",
+        "portugues": "[...] voz [...] prosperarão [?] [...]"
+      },
+      {
+        "numero": "18",
+        "original": "[…] שבועין תרין ובאדין מסתם …[…]",
+        "analise": "שבועין תרין: duas semanas/setenas; ובאדין עד די... מסתם: então até que... completado/fechado, particípio e letras isoladas incertas. Não converter a anos sem referência contextual preservada.",
+        "portugues": "[...] duas semanas [?], e então selado [?] [...]"
+      },
+      {
+        "numero": "19",
+        "original": "[…] … דמא די אשדו נפיליא שפית וקוית […]",
+        "analise": "דמא די אשדו נפיליא: o sangue que derramaram os gigantes, שדי perfeito3plural; שפית וקוית: verbos de apaziguar/derramar/esperar? hipóteses a consultar, sem traduzir homicídio por memória.",
+        "portugues": "[...] o sangue que derramaram os nefilin (נפיליא, gigantes). Fiquei tranquilo [?] e esperei até que [...]"
+      },
+      {
+        "numero": "20",
+        "original": "[…] … קדישין די עם בנת אנו[שא …]",
+        "analise": "קדישין די עם בנת אנו[שא]: santos que com filhas dos humanos, final restaurado; verbo da ligação perdido.",
+        "portugues": "[...] santos que com as filhas dos [humanos] [...]"
+      },
+      {
+        "numero": "21-22",
+        "original": "[…]…[…]",
+        "analise": "Intervalo 21-22 de vestígios sem palavra segura.",
+        "portugues": "[...]"
+      },
+      {
+        "numero": "23",
+        "original": "[… ואש]כחת אנה נוח חן …[…]",
+        "analise": "[ואש]כחת אנה נוח חן: [e encontrei] eu Noach favor, verbo parcialmente restaurado; não inserir diante de quem na lacuna.",
+        "portugues": "[...] [e encontrei] eu, Noach, favor [...]"
+      },
+      {
+        "numero": "24-25",
+        "original": "[…]…[…]",
+        "analise": "Intervalo 24-25 de vestígios sem palavra segura.",
+        "portugues": "[...]"
+      },
+      {
+        "numero": "26",
+        "original": "[…]… לאנשא ולבעירא ולחיותא לעופא ו[…]",
+        "analise": "לאנשא ולבעירא ולחיותא לעופא: para humanos, gado, animais, aves; não fundir os quatro grupos; waw final quebrado não completa outro grupo.",
+        "portugues": "[...] para os humanos e para o gado, e para os animais, para as aves e [...]"
+      },
+      {
+        "numero": "27",
+        "original": "[…]…[…]",
+        "analise": "Vestígios sem palavra traduzível.",
+        "portugues": "[...]"
+      }
+    ],
+    "estado": "rascunho conferido contra o aramaico e comparado posteriormente com apoio; revisão futura e aprovação pendentes",
+    "fonte": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+    "paginas_impressas": [
+      30,
+      32
+    ],
+    "notas": [
+      {
+        "id": "N1",
+        "linhas": "1",
+        "texto": "עול foi inicialmente tomado por infância; corrigido para injustiça, pela oposição a verdade e Jastrow II p. 1050 / PDF 367, עול, perversão/falta, ao lado do homógrafo infante. כור, cadinho [?], Jastrow I p. 625 / PDF 641, כור II, pote de fundição/forno, e III, designação sexual suposta: não prova ventre como equivalente neutro em Qumran. Conservada a metáfora; ventre é alternativa em nota. יעית é primeira pessoa da família יעא, brotar/surgir, Jastrow I p. 583 / PDF 599: corrigido fui destinado. A que me concebeu não foi substituído por mãe antes de אמי explícito."
+      },
+      {
+        "id": "N2",
+        "linhas": "2",
+        "texto": "דברת, família דבר, conduzir/portar-se: conduzi [?], alternativa procedi. Não se tomou automaticamente pelo hebraico falar. הוית מהלך, era caminhante/andava, perífrase. אמת עלמא, verdade eterna, não fundido com קושטא. O termo santo está incompleto na fonte."
+      },
+      {
+        "id": "N3",
+        "linhas": "3",
+        "texto": "ב elevada pertence a במסלי de 3, retirada de 2. אוחת não é אורח, caminho: a análise inicial confundiu formas próximas. Corrigido para a verdade se apressou [?], por contexto e apoio; buscas visuais Jastrow I p. 19,23,41 / PDF 35,39,57 não confirmaram verbete exato com esse sentido. Não se alegou confirmação lexical. מסלי: meus caminhos/trilhas. Mantida a discordância formal caminho singular / vão plural."
+      },
+      {
+        "id": "N4",
+        "linhas": "4-5",
+        "texto": "חצי, lombos; אסרת, cingi; בחזין קושטא וחכמתא, na visão da verdade e da sabedoria. Corrigida a ligação inicial de sabedoria a manto. Jastrow I p. 443 / PDF 459, חזה/חזי e חזיון, ver/visão; não confirma isoladamente a grafia חזין. Em um manto [?], במעיל, fica fragmentário, sem verbo novo de vestir. A lacuna de 5 não foi preenchida com rejeitei."
+      },
+      {
+        "id": "N5",
+        "linhas": "6",
+        "texto": "Noach segue V,29, sem repetir Noé. ב[אדי]ן tem restauração parcial, representada por [Então]. Agarrei a verdade e fortaleci-me conservam dois predicados, sem completar o segundo objeto."
+      },
+      {
+        "id": "N6",
+        "linhas": "7",
+        "texto": "אמזרע: Amizra (Emzara), proposta das consoantes ʾmzrʿ, sem vogais conservadas. Busca do nome e imagem Jastrow I p. 74 / PDF 90 não confirmaram verbete próprio nem etimologia. O apoio usa Amzara, não prova essa vocalização. ברתה, filha dele [?], deixa o pai sem antecedente conservado; não substituir por filha de meu irmão por genealogia externa. ת[לת]ה, três, parcialmente restaurado, vai como [três]."
+      },
+      {
+        "id": "N7",
+        "linhas": "8-10",
+        "texto": "Preservadas as relações: mulheres dentre as filhas do irmão; filhas dadas aos filhos do irmão. Ilaya de 9 segue II,4 e suas consultas. Repetição cálculo que calculei mantida. יובלין עשרה, dez jubileus: Jastrow I p. 567 / PDF 583, יובל/יובלא, ciclo jubilar. Não expandido para total de anos nem harmonizado com cronologia bíblica."
+      },
+      {
+        "id": "N8",
+        "linhas": "11-12",
+        "texto": "ת menor é final de ואחואת de 11, retirada da extração de 10 para não duplicar. חזית, vi; ואחואת, fui mostrado [?], forma passiva da família חוי, no sentido de receber uma demonstração/revelação, não de ser exibido a terceiros; redação portuguesa continua difícil. ואודעת, fui informado, família ידע; Jastrow I p. 565 / PDF 581, conhecer/fazer conhecer e temas passivos. Dois verbos não fundidos por parecerem sinônimos. Em 12, טמרת, escondi; אחויתה, revelei-o, com sufixo do mistério."
+      },
+      {
+        "id": "N9",
+        "linhas": "13",
+        "texto": "ע elevada é do segundo עלי de 13, não de 12. Conservados os dois sobre mim; o inglês adapta o segundo para a mim. בעירא é ב + עירא, por um ir, não gado/vigília neste encaixe; Jastrow II p. 1075 / PDF 392, עיר, guardião/anjo. בציר é ב + ציר, por um mensageiro: retirado betsir e a associação inicial a menor, de Jastrow I p. 184 / PDF 200. Jastrow II p. 1281 / PDF 598, ציר IV, mensageiro/agente, documenta a base, mas a entrada hebraica não prova isoladamente todo o emprego aramaico."
+      },
+      {
+        "id": "N10",
+        "linhas": "13-15",
+        "texto": "משלחת, missão/envio, Jastrow II p. 855 / PDF 172, missão/mensagem e visitação. Missão do Santo [?] conserva o nome; enviado/delegação pessoal, como no apoio, é alternativa contextual. Em 15 só o mem está restaurado: [missão]. רבא liga-se ao Santo, não à missão. לך אמרין, a ti dizem, plural impessoal, conservado. F10: Qaddisha preserva o título קדישא; grande traduz o adjetivo רבא em 15. Jastrow II p. 1315 / PDF 632, קדישא, santo/sagrado, aberto em imagem."
+      },
+      {
+        "id": "N11",
+        "linhas": "16",
+        "texto": "לכת, conduta/andar; ידעת, soube; וחוית, revelei [?], voz e ligação discutíveis. Mantida proposta ativa depois do apoio que adota demonstrar, sem declarar eliminadas outras leituras do original sem vogais."
+      },
+      {
+        "id": "N12",
+        "linhas": "17",
+        "texto": "יצלחון: prosperarão [?], imperfeito plural de צלח. Jastrow II p. 1283 / PDF 600, aramaico passar através, ter sucesso/prosperar. Contexto truncado não decide o alcance. קל, voz, não virou sujeito plural inventado."
+      },
+      {
+        "id": "N13",
+        "linhas": "18",
+        "texto": "שבועין תרין, duas semanas [?]. Jastrow II p. 1510 / PDF 827, שבוע/שבועא, semana e setênio; a passagem não resolve a duração. Não transportar septênios de 1QS hebraico. מסתם, selado [?], família סתם, fechar/selar, Jastrow II p. 1031-1032 / PDF 348-349, incluindo aramaico. Corrigido completado; objeto perdido."
+      },
+      {
+        "id": "N14",
+        "linhas": "19",
+        "texto": "עד די ק elevado pertence depois de וקוית em 19, não a 18, conforme recorte ampliado PDF 57. Até que corresponde a עד די; qof isolado não sustenta palavra. שפית e קוית não fundidos: fiquei tranquilo [?] e esperei. Jastrow II p. 1615 / PDF 932, שפי/שפא, estar tranquilo; p. 1326 / PDF 643, קוה, esperar ou reunir; não demonstram isoladamente os perfeitos desta passagem. O apoio não explicita separadamente o primeiro verbo de quietude. Relação com o sangue continua aberta. נפיליא, plural enfático da família נפיל, Jastrow II p. 924 / PDF 241: mantida forma portuguesa nefilin, com flexão da fonte registrada."
+      },
+      {
+        "id": "N15",
+        "linhas": "20-27",
+        "texto": "20: santos com as filhas dos humanos, final restaurado, sem verbo que defina a relação. 21-22,24-25 e 27: sem palavra traduzível. Em 23 o início de ואשכחת foi restaurado; [e encontrei] marca perda parcial. Não se completou diante de quem encontrou favor. Em 26 preservados quatro grupos: humanos, gado, animais, aves, sem inventar outro após a conjunção."
+      },
+      {
+        "id": "N16",
+        "linhas": "1-27",
+        "texto": "06/12/2026: releitura p. 30,32 / PDF 55,57; recortes ampliados VI,1-7;8-15;10-11;12-13;18-19. Análise e rascunho salvos antes dos segmentos VI do apoio p. 31,33 / PDF 56,58. Correções registradas, inclusive destinação para brotar, אוחת, בציר e posição de עד די. Sem colação com outro testemunho; não completado por Gênesis. Análises iniciais preservam hipóteses depois corrigidas; consultar estas notas para o estado atual."
+      }
+    ],
+    "apoio_paginas_pdf": [
+      56,
+      58
+    ]
+  },
+  "VII": {
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "VII",
+    "paginas_pdf": [
+      57
+    ],
+    "linhas": [
+      {
+        "numero": "1",
+        "original": "…[…] עליהון ארעא וכול די עליהא בימיא ובטוריא",
+        "analise": "עליהון ארעא וכול די עליהא: sobre eles a terra e tudo que sobre ela, referente e verbo perdidos; בימיא ובטוריא: nos mares e nas montanhas, plurais enfáticos. Não compor uma oração de destruição sem verbo.",
+        "portugues": "[...] sobre eles a terra e tudo que sobre ela [está], nos mares e nas montanhas"
+      },
+      {
+        "numero": "2",
+        "original": "[…]…דא כול מזלת שמיא שמשא שהרא וכוכביא ועיריא",
+        "analise": "כול מזלת שמיא: todas as constelações dos céus, מזל precisa consulta; שמשא שהרא וכוכביא ועיריא: sol, lua, estrelas e vigilantes, nomes plurais e singular, עיריא pode outra leitura, a consultar.",
+        "portugues": "[...] todas as constelações de shamayin (שמיא, céus), o sol, a lua, as estrelas e os irin (עיריא, vigilantes) [...]"
+      },
+      {
+        "numero": "3-4",
+        "original": "[…]…",
+        "analise": "Intervalo 3-4 sem palavras seguras.",
+        "portugues": "[...]"
+      },
+      {
+        "numero": "5",
+        "original": "[…]… אנה משלם לך",
+        "analise": "אנה משלם לך: eu te pago/retribuo, שלם Pael particípio1contextual; sujeito explícito eu, não identificar o locutor perdido.",
+        "portugues": "[...] eu te retribuo [...]"
+      },
+      {
+        "numero": "6",
+        "original": "[…] vacat",
+        "analise": "vacat e lacuna; sem palavra traduzível.",
+        "portugues": "[...]"
+      },
+      {
+        "numero": "7",
+        "original": "[…] קדישא רבא וחדית למלי מרה שמיא ואציחת",
+        "analise": "קדישא רבא: grande santo; וחדית למלי: alegrei-me pelas palavras, חדי perfeito1; מרה שמיא, Mareh dos céus; ואצית: inclinei ouvido/obedeci, צות Afel1, consultar sentido.",
+        "portugues": "[...] Qaddisha (קדישא, Santo) grande. E alegrei-me pelas palavras de Mareh (מרה, Senhor de) shamayin e clamei."
+      },
+      {
+        "numero": "8-23",
+        "original": "[…]…",
+        "analise": "Intervalo 8-23 sem palavra traduzível.",
+        "portugues": "[...]"
+      }
+    ],
+    "estado": "rascunho conferido contra o aramaico e comparado posteriormente com apoio; revisão futura e aprovação pendentes",
+    "fonte": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+    "paginas_impressas": [
+      32
+    ],
+    "notas": [
+      {
+        "id": "N1",
+        "linhas": "1",
+        "texto": "Começo perdido: sobre eles, a terra e tudo que sobre ela; [está] é suplemento. Não se inventou verbo de destruir/salvar. Mares e montanhas são plurais enfáticos."
+      },
+      {
+        "id": "N2",
+        "linhas": "2",
+        "texto": "מזלת, constelações: Jastrow II p. 755 / PDF 72, מזל/מזלא, constelação/planeta, não sorte automaticamente. Sol, lua e estrelas em série. עיריא é plural enfático, irin na forma portuguesa fixada, Jastrow II p. 1075 / PDF 392, guardião/anjo. A relação com a frase perdida fica aberta. שמיא é forma enfática dos céus; shamayin é a forma portuguesa aramaica adotada."
+      },
+      {
+        "id": "N3",
+        "linhas": "3-6",
+        "texto": "3-4 sem palavras traduzíveis; 6 tem lacuna e espaço. משלם לך em 5, particípio Pael: eu te retribuo. Jastrow II p. 1584-1585 / PDF 901-902, família שלם, completar/pagar. O apoio adota darei; mantida retribuição sem inventar objeto. O contexto perdido poderia dar valor futuro ao particípio."
+      },
+      {
+        "id": "N4",
+        "linhas": "7",
+        "texto": "חדית, alegrei-me: Jastrow I p. 426 / PDF 442, חדי/חדא, alegrar-se. Mareh, מרה, Senhor de, Jastrow II p. 834 / PDF 151. O último verbo é ואציחת, com ח, não ואצית: corrigido escutei para clamei. Jastrow II p. 1266 / PDF 583, צוח/צווח, clamar/gritar e causativo; p. 1272 / PDF 589, צות, ouvir/obedecer, foi consulta da hipótese descartada. Não foi omitida a letra ח para sustentar a primeira interpretação. F10: Qaddisha preserva o título קדישא, com sentido na primeira ocorrência da coluna; Jastrow II p. 1315 / PDF 632, santo/sagrado. Grande traduz רבא."
+      },
+      {
+        "id": "N5",
+        "linhas": "8-23",
+        "texto": "Intervalo com vestígios e lacuna, não dezesseis linhas de conteúdo traduzido. VIII-IX não têm unidade própria nesta seção da edição."
+      },
+      {
+        "id": "N6",
+        "linhas": "1-23",
+        "texto": "06/12/2026: imagem aramaica p. 32 / PDF 57 relida; comparação posterior restrita ao segmento VII do inglês p. 33 / PDF 58, depois do rascunho independente salvo. Corrigido verbo final; retribuo mantido e explicado. Sem importação de colunas ausentes nem colação de outro testemunho."
+      }
+    ],
+    "apoio_paginas_pdf": [
+      58
+    ]
+  }
+}

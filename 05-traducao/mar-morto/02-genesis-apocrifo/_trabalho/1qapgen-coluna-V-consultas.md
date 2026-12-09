@@ -33,3 +33,18 @@
 ## N12, 28-30
 
 28: vacat, espaço, não palavras perdidas. 29: possível cabeçalho Escrito das palavras de Noach [?]; função nominal de כתב ainda aberta. Noach (Noé), נוח: Jastrow II p. 893 / PDF 210, nome נח, Noah. O waw da fonte foi preservado; o verbete não prova sozinho vocalização aramaica nem etimologia contextual. 30 tem vestígios sem palavra traduzível.
+
+## Revisão de 09/12/2026, lote V-VI-VII
+
+Consultas em imagem de 09/12/2026, por passagem:
+
+- V,1: Jastrow I p.679/PDF695. Ver a nota corrente e auditoria-duvidas.json para o alcance.
+- V,7: Jastrow I p.292/PDF308. Ver a nota corrente e auditoria-duvidas.json para o alcance.
+- V,8: Jastrow I p.347/PDF363. Ver a nota corrente e auditoria-duvidas.json para o alcance.
+- V,12: Jastrow II p.915/PDF232. Ver a nota corrente e auditoria-duvidas.json para o alcance.
+- V,13: Jastrow II p.890/PDF207. Ver a nota corrente e auditoria-duvidas.json para o alcance.
+- V,17: Jastrow II p.1085/PDF402. Ver a nota corrente e auditoria-duvidas.json para o alcance.
+- V,21: Jastrow I p.432/PDF448. Ver a nota corrente e auditoria-duvidas.json para o alcance.
+- V,29: Jastrow I p.679/PDF695; II p.893/PDF210. Ver a nota corrente e auditoria-duvidas.json para o alcance.
+
+VII,5: II p.1584-1586/PDF901-903; VII,7: II p.1266/PDF583. As referências onomásticas históricas não listadas não foram reabertas.

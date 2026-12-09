@@ -13,3 +13,11 @@
 ## N4, 7
 
 חדית, alegrei-me: Jastrow I p. 426 / PDF 442, חדי/חדא, alegrar-se. Mareh, מרה, Senhor de, Jastrow II p. 834 / PDF 151. O último verbo é ואציחת, com ח, não ואצית: corrigido escutei para clamei. Jastrow II p. 1266 / PDF 583, צוח/צווח, clamar/gritar e causativo; p. 1272 / PDF 589, צות, ouvir/obedecer, foi consulta da hipótese descartada. Não foi omitida a letra ח para sustentar a primeira interpretação. F10: Qaddisha preserva o título קדישא, com sentido na primeira ocorrência da coluna; Jastrow II p. 1315 / PDF 632, santo/sagrado. Grande traduz רבא.
+
+## Revisão de 09/12/2026, lote V-VI-VII
+
+Consultas em imagem de 09/12/2026, por passagem:
+
+
+
+VII,5: II p.1584-1586/PDF901-903; VII,7: II p.1266/PDF583. As referências onomásticas históricas não listadas não foram reabertas.

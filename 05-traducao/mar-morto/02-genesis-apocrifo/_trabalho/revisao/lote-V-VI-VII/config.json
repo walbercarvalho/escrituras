@@ -1,0 +1,385 @@
+{
+  "fechadas": [
+    "1QAPGEN-V-8-1",
+    "1QAPGEN-V-13-1",
+    "1QAPGEN-VI-7-1"
+  ],
+  "waw": {
+    "V": {
+      "1": [
+        "וכתב"
+      ],
+      "2": [
+        "ולך"
+      ],
+      "3": [
+        "ו]ל[א"
+      ],
+      "5": [
+        "ומדמא"
+      ],
+      "9": [
+        "וכען",
+        "ולך"
+      ],
+      "11": [
+        "וכול"
+      ],
+      "12": [
+        "ודנחא"
+      ],
+      "13": [
+        "והוא"
+      ],
+      "19": [
+        "וכול"
+      ],
+      "20": [
+        "וכען"
+      ],
+      "24": [
+        "וכדי"
+      ],
+      "25": [
+        "ועם"
+      ],
+      "26": [
+        "וכדי"
+      ]
+    },
+    "VI": {
+      "1": [
+        "ובכור",
+        "וכדי"
+      ],
+      "2": [
+        "וקושטא",
+        "והוית",
+        "ועמי"
+      ],
+      "3": [
+        "ולאזהרותני"
+      ],
+      "4": [
+        "וחצי",
+        "וחכמתא"
+      ],
+      "6": [
+        "ואחדת",
+        "ואתקפת"
+      ],
+      "7": [
+        "ולאמזרע",
+        "והרת",
+        "וילדת"
+      ],
+      "8": [
+        "ובנתי"
+      ],
+      "9": [
+        "וביומי"
+      ],
+      "11": [
+        "ואחואת",
+        "ואודעת",
+        "ומא"
+      ],
+      "12": [
+        "וטמרת",
+        "ולכול"
+      ],
+      "13": [
+        "ובמשלחת"
+      ],
+      "14": [
+        "ובחזיון",
+        "ולקובלי"
+      ],
+      "16": [
+        "וחשבת",
+        "וחוית"
+      ],
+      "18": [
+        "ובאדין"
+      ],
+      "19": [
+        "וקוית"
+      ],
+      "23": [
+        "[ואש]כחת"
+      ],
+      "26": [
+        "ולבעירא",
+        "ולחיותא",
+        "ו[…]"
+      ]
+    },
+    "VII": {
+      "1": [
+        "וכול",
+        "ובטוריא"
+      ],
+      "2": [
+        "וכוכביא",
+        "ועיריא"
+      ],
+      "7": [
+        "וחדית",
+        "ואציחת"
+      ]
+    }
+  },
+  "paginas_por_registro": {
+    "V,1": "Study Edition p.30/PDF55",
+    "V,2": "Study Edition p.30/PDF55",
+    "V,3": "Study Edition p.30/PDF55",
+    "V,4": "Study Edition p.30/PDF55",
+    "V,5": "Study Edition p.30/PDF55",
+    "V,6": "Study Edition p.30/PDF55",
+    "V,7": "Study Edition p.30/PDF55",
+    "V,8": "Study Edition p.30/PDF55",
+    "V,9": "Study Edition p.30/PDF55",
+    "V,10": "Study Edition p.30/PDF55",
+    "V,11": "Study Edition p.30/PDF55",
+    "V,12": "Study Edition p.30/PDF55",
+    "V,13": "Study Edition p.30/PDF55",
+    "V,14-15": "Study Edition p.30/PDF55",
+    "V,16": "Study Edition p.30/PDF55",
+    "V,17": "Study Edition p.30/PDF55",
+    "V,18": "Study Edition p.30/PDF55",
+    "V,19": "Study Edition p.30/PDF55",
+    "V,20": "Study Edition p.30/PDF55",
+    "V,21": "Study Edition p.30/PDF55",
+    "V,22": "Study Edition p.30/PDF55",
+    "V,23": "Study Edition p.30/PDF55",
+    "V,24": "Study Edition p.30/PDF55",
+    "V,25": "Study Edition p.30/PDF55",
+    "V,26": "Study Edition p.30/PDF55",
+    "V,27": "Study Edition p.30/PDF55",
+    "V,28": "Study Edition p.30/PDF55",
+    "V,29": "Study Edition p.30/PDF55",
+    "V,30": "Study Edition p.30/PDF55",
+    "VI,1": "Study Edition p.30/PDF55",
+    "VI,2": "Study Edition p.30/PDF55",
+    "VI,3": "Study Edition p.30/PDF55",
+    "VI,4": "Study Edition p.30/PDF55",
+    "VI,5": "Study Edition p.30/PDF55",
+    "VI,6": "Study Edition p.30/PDF55",
+    "VI,7": "Study Edition p.30/PDF55",
+    "VI,8": "Study Edition p.32/PDF57",
+    "VI,9": "Study Edition p.32/PDF57",
+    "VI,10": "Study Edition p.32/PDF57",
+    "VI,11": "Study Edition p.32/PDF57",
+    "VI,12": "Study Edition p.32/PDF57",
+    "VI,13": "Study Edition p.32/PDF57",
+    "VI,14": "Study Edition p.32/PDF57",
+    "VI,15": "Study Edition p.32/PDF57",
+    "VI,16": "Study Edition p.32/PDF57",
+    "VI,17": "Study Edition p.32/PDF57",
+    "VI,18": "Study Edition p.32/PDF57",
+    "VI,19": "Study Edition p.32/PDF57",
+    "VI,20": "Study Edition p.32/PDF57",
+    "VI,21-22": "Study Edition p.32/PDF57",
+    "VI,23": "Study Edition p.32/PDF57",
+    "VI,24-25": "Study Edition p.32/PDF57",
+    "VI,26": "Study Edition p.32/PDF57",
+    "VI,27": "Study Edition p.32/PDF57",
+    "VII,1": "Study Edition p.32/PDF57",
+    "VII,2": "Study Edition p.32/PDF57",
+    "VII,3-4": "Study Edition p.32/PDF57",
+    "VII,5": "Study Edition p.32/PDF57",
+    "VII,6": "Study Edition p.32/PDF57",
+    "VII,7": "Study Edition p.32/PDF57",
+    "VII,8-23": "Study Edition p.32/PDF57"
+  },
+  "duvidas": [
+    {
+      "id": "1QAPGEN-V-1-1",
+      "unidade": "V,1",
+      "decisao": "manter ou reformular; contexto e forma não fechados",
+      "paginas_abertas": "I p.679/PDF695",
+      "motivo": "Ver notas atuais da ocorrência; verbete não é prova isolada da construção."
+    },
+    {
+      "id": "1QAPGEN-V-7-1",
+      "unidade": "V,7",
+      "decisao": "manter ou reformular; contexto e forma não fechados",
+      "paginas_abertas": "I p.292/PDF308",
+      "motivo": "Ver notas atuais da ocorrência; verbete não é prova isolada da construção."
+    },
+    {
+      "id": "1QAPGEN-V-8-1",
+      "unidade": "V,8",
+      "decisao": "fechar léxico",
+      "paginas_abertas": "I p.347/PDF363",
+      "motivo": "Ver notas atuais da ocorrência; verbete não é prova isolada da construção."
+    },
+    {
+      "id": "1QAPGEN-V-12-1",
+      "unidade": "V,12",
+      "decisao": "manter ou reformular; contexto e forma não fechados",
+      "paginas_abertas": "II p.915/PDF232",
+      "motivo": "Ver notas atuais da ocorrência; verbete não é prova isolada da construção."
+    },
+    {
+      "id": "1QAPGEN-V-13-1",
+      "unidade": "V,13",
+      "decisao": "fechar léxico",
+      "paginas_abertas": "II p.890/PDF207",
+      "motivo": "Ver notas atuais da ocorrência; verbete não é prova isolada da construção."
+    },
+    {
+      "id": "1QAPGEN-V-17-1",
+      "unidade": "V,17",
+      "decisao": "manter ou reformular; contexto e forma não fechados",
+      "paginas_abertas": "II p.1085/PDF402",
+      "motivo": "Ver notas atuais da ocorrência; verbete não é prova isolada da construção."
+    },
+    {
+      "id": "1QAPGEN-V-21-1",
+      "unidade": "V,21",
+      "decisao": "manter ou reformular; contexto e forma não fechados",
+      "paginas_abertas": "I p.432/PDF448",
+      "motivo": "Ver notas atuais da ocorrência; verbete não é prova isolada da construção."
+    },
+    {
+      "id": "1QAPGEN-V-29-1",
+      "unidade": "V,29",
+      "decisao": "manter ou reformular; contexto e forma não fechados",
+      "paginas_abertas": "I p.679/PDF695; II p.893/PDF210",
+      "motivo": "Ver notas atuais da ocorrência; verbete não é prova isolada da construção."
+    },
+    {
+      "id": "1QAPGEN-VI-1-1",
+      "unidade": "VI,1",
+      "decisao": "manter ou reformular; contexto e forma não fechados",
+      "paginas_abertas": "II p.1050/PDF367; I p.625,583/PDF641,599",
+      "motivo": "Ver notas atuais da ocorrência; verbete não é prova isolada da construção."
+    },
+    {
+      "id": "1QAPGEN-VI-2-1",
+      "unidade": "VI,2",
+      "decisao": "manter ou reformular; contexto e forma não fechados",
+      "paginas_abertas": "I p.278/PDF294",
+      "motivo": "Ver notas atuais da ocorrência; verbete não é prova isolada da construção."
+    },
+    {
+      "id": "1QAPGEN-VI-3-1",
+      "unidade": "VI,3",
+      "decisao": "manter ou reformular; contexto e forma não fechados",
+      "paginas_abertas": "I p.41/PDF57; II p.897/PDF214",
+      "motivo": "Ver notas atuais da ocorrência; verbete não é prova isolada da construção."
+    },
+    {
+      "id": "1QAPGEN-VI-4-1",
+      "unidade": "VI,4",
+      "decisao": "manter ou reformular; contexto e forma não fechados",
+      "paginas_abertas": "I p.443/PDF459; II p.815/PDF132",
+      "motivo": "Ver notas atuais da ocorrência; verbete não é prova isolada da construção."
+    },
+    {
+      "id": "1QAPGEN-VI-7-1",
+      "unidade": "VI,7",
+      "decisao": "fechar léxico",
+      "paginas_abertas": "I p.198/PDF214",
+      "motivo": "Ver notas atuais da ocorrência; verbete não é prova isolada da construção."
+    },
+    {
+      "id": "1QAPGEN-VI-11-1",
+      "unidade": "VI,11",
+      "decisao": "manter ou reformular; contexto e forma não fechados",
+      "paginas_abertas": "I p.432,565/PDF448,581",
+      "motivo": "Ver notas atuais da ocorrência; verbete não é prova isolada da construção."
+    },
+    {
+      "id": "1QAPGEN-VI-13-1",
+      "unidade": "VI,13",
+      "decisao": "manter ou reformular; contexto e forma não fechados",
+      "paginas_abertas": "II p.1075,1281,855/PDF392,598,172",
+      "motivo": "Ver notas atuais da ocorrência; verbete não é prova isolada da construção."
+    },
+    {
+      "id": "1QAPGEN-VI-15-1",
+      "unidade": "VI,15",
+      "decisao": "manter ou reformular; contexto e forma não fechados",
+      "paginas_abertas": "II p.855/PDF172",
+      "motivo": "Ver notas atuais da ocorrência; verbete não é prova isolada da construção."
+    },
+    {
+      "id": "1QAPGEN-VI-16-1",
+      "unidade": "VI,16",
+      "decisao": "manter ou reformular; contexto e forma não fechados",
+      "paginas_abertas": "I p.432/PDF448",
+      "motivo": "Ver notas atuais da ocorrência; verbete não é prova isolada da construção."
+    },
+    {
+      "id": "1QAPGEN-VI-17-1",
+      "unidade": "VI,17",
+      "decisao": "manter ou reformular; contexto e forma não fechados",
+      "paginas_abertas": "II p.1283/PDF600",
+      "motivo": "Ver notas atuais da ocorrência; verbete não é prova isolada da construção."
+    },
+    {
+      "id": "1QAPGEN-VI-18-1",
+      "unidade": "VI,18",
+      "decisao": "manter ou reformular; contexto e forma não fechados",
+      "paginas_abertas": "II p.1510,1031-1032/PDF827,348-349",
+      "motivo": "Ver notas atuais da ocorrência; verbete não é prova isolada da construção."
+    },
+    {
+      "id": "1QAPGEN-VI-18-2",
+      "unidade": "VI,18",
+      "decisao": "manter ou reformular; contexto e forma não fechados",
+      "paginas_abertas": "II p.1510,1031-1032/PDF827,348-349",
+      "motivo": "Ver notas atuais da ocorrência; verbete não é prova isolada da construção."
+    },
+    {
+      "id": "1QAPGEN-VI-19-1",
+      "unidade": "VI,19",
+      "decisao": "manter ou reformular; contexto e forma não fechados",
+      "paginas_abertas": "II p.1615,1326,1042/PDF932,643,359",
+      "motivo": "Ver notas atuais da ocorrência; verbete não é prova isolada da construção."
+    },
+    {
+      "id": "1QAPGEN-VI-4-2",
+      "unidade": "VI,4",
+      "decisao": "nova marca em visão",
+      "paginas_abertas": "I p.443/PDF459; II p.815/PDF132",
+      "motivo": "A forma חזין não está diretamente documentada na entrada de חזיון."
+    }
+  ],
+  "ordem_pendencias": {
+    "VI,4": [
+      "1QAPGEN-VI-4-2",
+      "1QAPGEN-VI-4-1"
+    ]
+  },
+  "novas_pendencias": {
+    "1QAPGEN-VI-4-2": [
+      "N4"
+    ]
+  },
+  "consultas": {
+    "V": "Consultas em imagem de 09/12/2026, por passagem:\n\n- V,1: Jastrow I p.679/PDF695. Ver a nota corrente e auditoria-duvidas.json para o alcance.\n- V,7: Jastrow I p.292/PDF308. Ver a nota corrente e auditoria-duvidas.json para o alcance.\n- V,8: Jastrow I p.347/PDF363. Ver a nota corrente e auditoria-duvidas.json para o alcance.\n- V,12: Jastrow II p.915/PDF232. Ver a nota corrente e auditoria-duvidas.json para o alcance.\n- V,13: Jastrow II p.890/PDF207. Ver a nota corrente e auditoria-duvidas.json para o alcance.\n- V,17: Jastrow II p.1085/PDF402. Ver a nota corrente e auditoria-duvidas.json para o alcance.\n- V,21: Jastrow I p.432/PDF448. Ver a nota corrente e auditoria-duvidas.json para o alcance.\n- V,29: Jastrow I p.679/PDF695; II p.893/PDF210. Ver a nota corrente e auditoria-duvidas.json para o alcance.\n\nVII,5: II p.1584-1586/PDF901-903; VII,7: II p.1266/PDF583. As referências onomásticas históricas não listadas não foram reabertas.",
+    "VI": "Consultas em imagem de 09/12/2026, por passagem:\n\n- VI,1: Jastrow II p.1050/PDF367; I p.625,583/PDF641,599. Ver a nota corrente e auditoria-duvidas.json para o alcance.\n- VI,2: Jastrow I p.278/PDF294. Ver a nota corrente e auditoria-duvidas.json para o alcance.\n- VI,3: Jastrow I p.41/PDF57; II p.897/PDF214. Ver a nota corrente e auditoria-duvidas.json para o alcance.\n- VI,4: Jastrow I p.443/PDF459; II p.815/PDF132. Ver a nota corrente e auditoria-duvidas.json para o alcance.\n- VI,7: Jastrow I p.198/PDF214. Ver a nota corrente e auditoria-duvidas.json para o alcance.\n- VI,11: Jastrow I p.432,565/PDF448,581. Ver a nota corrente e auditoria-duvidas.json para o alcance.\n- VI,13: Jastrow II p.1075,1281,855/PDF392,598,172. Ver a nota corrente e auditoria-duvidas.json para o alcance.\n- VI,15: Jastrow II p.855/PDF172. Ver a nota corrente e auditoria-duvidas.json para o alcance.\n- VI,16: Jastrow I p.432/PDF448. Ver a nota corrente e auditoria-duvidas.json para o alcance.\n- VI,17: Jastrow II p.1283/PDF600. Ver a nota corrente e auditoria-duvidas.json para o alcance.\n- VI,18: Jastrow II p.1510,1031-1032/PDF827,348-349. Ver a nota corrente e auditoria-duvidas.json para o alcance.\n- VI,19: Jastrow II p.1615,1326,1042/PDF932,643,359. Ver a nota corrente e auditoria-duvidas.json para o alcance.\n\nVII,5: II p.1584-1586/PDF901-903; VII,7: II p.1266/PDF583. As referências onomásticas históricas não listadas não foram reabertas.",
+    "VII": "Consultas em imagem de 09/12/2026, por passagem:\n\n\n\nVII,5: II p.1584-1586/PDF901-903; VII,7: II p.1266/PDF583. As referências onomásticas históricas não listadas não foram reabertas."
+  },
+  "conferencia_extra": {
+    "VI": "Inclusão de עד די ק em VI,19 registrada nos quatro passos F37; nenhum arquivo de 01-fontes foi alterado."
+  },
+  "retificacoes": [
+    {
+      "coluna": "VI",
+      "linha": "19",
+      "forma_recebida": "[…] … דמא די אשדו נפיליא שפית וקוית […]",
+      "forma_trabalho": "[…] … דמא די אשדו נפיליא שפית וקוית עד די ק[…]",
+      "paginas": "p.32/PDF57, VI,19",
+      "passos_F37": [
+        "Imagem ampliada: עד comparado ao ayin de עשרה em VI,10 e dalet de די na própria VI,19; qof isolada comparada ao qof de וקוית. As duas palavras estão elevadas depois do verbo, não na linha 18.",
+        "A edição não oferece aqui um aparato por palavra. A inserção é o próprio tipo elevado no texto impresso; posição comparada na imagem completa e no recorte, sem atribuir um lema inexistente ao aparato.",
+        "Forma recebida וקוית examinada pela família קוה, Jastrow II p.1326/PDF643; עד, até, em II p.1042/PDF359. Imagens abertas. A letra ק solta não recebeu complemento português.",
+        "Registrados p.32/PDF57, VI,19; original dos dados e original.txt de trabalho serão sincronizados. Até que já estava no português; a fonte PDF permanece somente leitura."
+      ]
+    }
+  ]
+}
