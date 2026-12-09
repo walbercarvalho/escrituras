@@ -51,7 +51,7 @@ E assim não se faça mais, desde agora, tornar impura uma filha de Esrael; pois
 
 ወመጠዎሙ ፡ እግዚአብሔር ፡ ውስተ ፡ እደ ፡ ውሉደ ፡ ያዕቆብ ፡ ከመ ፡ ይሠርውዎሙ ፡ በሰይፍ ፡ ወከመ ፡ ይግበሩ ፡ ላዕሌሆሙ ፡ ኵነኔ ። ወከመ ፡ ኢይኩን ፡ እንከ ፡ ከመዝ ፡ በውስተ ፡ እስራኤል ፡ ለአርኵሶ ፡ ድንግል ፡ እስራኤላዊት ።
 
-E Egziabher entregou-os na mão dos filhos de Yaaqob, para que os arrancassem pela espada e para que fizessem julgamento sobre eles, e para que não haja mais assim em Esrael tornar impura uma virgem esraelita.
+E Egziabher entregou-os na mão dos filhos de Yaaqob, para que os extirpassem pela espada e para que fizessem julgamento sobre eles, e para que não haja mais assim em Esrael tornar impura uma virgem esraelita.
 
 [Nota J30-N06](#j30-n06)
 
@@ -59,7 +59,7 @@ E Egziabher entregou-os na mão dos filhos de Yaaqob, para que os arrancassem pe
 
 ወብእሲ ፡ እመቦ ፡ ዘፈቀደ ፡ በውስተ ፡ እስራኤል ፡ የሀብ ፡ ወለቶ ፡ ወእመኒ ፡ እኅቶ ፡ ለኵሉ ፡ ብእሲ ፡ ዘእምዘርአ ፡ አሕዛብ ፡ ሞተ ፡ ይሙት ፡ ወበእብን ፡ ይውግርዎ ፡ እስመ ፡ ገብረ ፡ ኀፍረተ ፡ በውስተ ፡ እስራኤል ። ወለብእሲትሂ ፡ ያውዕይዋ ፡ በእሳት ፡ እስመ ፡ አርኰሰት ፡ ስመ ፡ ቤተ ፡ አቡሃ ፡ ወትሠረው ፡ እምእስራኤል ።
 
-E se há em Esrael homem que quis dar a sua filha ou a sua irmã a qualquer homem que [seja] da descendência das nações, morra de morte, e o apedrejem com pedra, pois fez vergonha em Esrael; e a mulher também a queimem com fogo, pois tornou impuro o nome da casa de seu pai, e seja arrancada de Esrael.
+E se há em Esrael homem que quis dar a sua filha ou a sua irmã a qualquer homem que [seja] da descendência das nações, morra de morte, e o apedrejem com pedra, pois fez vergonha em Esrael; e a mulher também a queimem com fogo, pois tornou impuro o nome da casa de seu pai, e seja extirpada de Esrael.
 
 [Nota J30-N07](#j30-n07)
 
@@ -83,7 +83,7 @@ Pois assim foi ordenado e escrito nas tábuas do céu a respeito de toda a desce
 
 ወአልቦ ፡ ለዝ ፡ ሕግ ፡ ዐቅመ ፡ መዋዕል ፡ ወአልቦ ፡ ኅድገተ ፡ ወኵሎ ፡ ስርየተ ፡ ዘእንበለ ፡ ዳእሙ ፡ ይሠረው ፡ ብእሲ ፡ ዘአርኰሰ ፡ ወለቶ ፡ በማእከለ ፡ ኵሉ ፡ እስራኤል ፡ እስመ ፡ እምውስተ ፡ ዘርኡ ፡ ወሀቦ ፡ ለሞሎክ ፡ ወአበሰ ፡ ለአርኵሶቱ ፡
 
-E não há para esta lei limite de dias, e não há remissão nem perdão algum, senão que seja arrancado do meio de todo Esrael o homem que tornou impura a sua filha, pois da sua descendência deu a Molok e transgrediu, para torná-lo impuro.
+E não há para esta lei limite de dias, e não há remissão nem perdão algum, senão que seja extirpado do meio de todo Esrael o homem que tornou impura a sua filha, pois da sua descendência deu a Molok e transgrediu, para torná-lo impuro.
 
 [Nota J30-N10](#j30-n10)
 
@@ -179,7 +179,7 @@ Todo este relato escrevi para ti, e te ordenei que digas aos filhos de Esrael qu
 
 ወእመሰ ፡ ተዐደዉ ፡ ወገብሩ ፡ እምኵሉ ፡ ፍናዊሃ ፡ ለርኵስ ፡ ይጸሐፉ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ፡ ጸላእተ ፡ ወይደመሰሱ ፡ እመጽሐፈ ፡ ሕያዋን ፡ ወይጸሐፉ ፡ ውስተ ፡ መጽሐፈ ፡ እለ ፡ ይትሐጐሉ ፡ ወምስለ ፡ እለ ፡ ይሤረዉ ፡ እምውስተ ፡ ምድር ።
 
-Mas se transgredirem e fizerem de todos os caminhos da impureza, serão escritos nas tábuas do céu [como] inimigos, e serão apagados do livro dos vivos, e serão escritos no livro dos que perecem e com os que são arrancados da terra.
+Mas se transgredirem e fizerem de todos os caminhos da impureza, serão escritos nas tábuas do céu [como] inimigos, e serão apagados do livro dos vivos, e serão escritos no livro dos que perecem e com os que são extirpados da terra.
 
 [Nota J30-N22](#j30-n22)
 
@@ -251,7 +251,7 @@ CSCO510 p.163-169/PDF180-186, 30:5. ኀፍረት: vergonha. ገብሩ: fizeram, 
 
 ### J30-N06: Arrancassem
 
-CSCO510 p.163-169/PDF180-186, 30:6. ይሠርውዎሙ: os arrancassem, como 20:4. እስራኤላዊት: esraelita.
+CSCO510 p.163-169/PDF180-186, 30:6. ይሠርውዎሙ: os extirpassem, como 20:4. እስራኤላዊት: esraelita.
 
 <a id="j30-n07"></a>
 

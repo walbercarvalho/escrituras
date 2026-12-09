@@ -1,0 +1,3 @@
+- 38:2 [ገደሎ]: Naquela mesma hora Yaaqob curvou o seu arco, e enviou a flecha, e feriu Esaw, seu irmão, e abateu-o.
+- 43:12 [ንቀጽዕ]: E será: quando formos ao teu servo, nosso pai, e quando o jovem não estiver conosco, ele morrerá, e abateremos o nosso pai em tristeza até a morte.
+- 50:12 [የሐርድ]: E todo homem que fizer trabalho, e quem andar em viagem, e quem trabalhar o campo, seja na sua casa, seja em qualquer lugar; e quem acender fogo, e quem montar sobre qualquer animal, e quem viajar de navio pelo mar; e to

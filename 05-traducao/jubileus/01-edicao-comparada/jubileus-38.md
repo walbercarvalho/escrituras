@@ -43,7 +43,7 @@ E então saíram os filhos de Yaaqob, eles e os seus servos, dividindo-se pelos 
 
 ወወፅአ ፡ ይሁዳ ፡ ፍጽመ ፡ ወንፍታሌም ፡ ወጋድ ፡ ምስሌሁ ፡ ወኀምሳ ፡ ደቅ ፡ ምስሌሁ ፡ እንተ ፡ ገጸ ፡ ደቡብ ፡ ለማኅፈድ ፡ ወቀተሉ ፡ ኵሎ ፡ ዘረከቡ ፡ በቅድሜሆሙ ፡ ወአልቦ ፡ ዘአምሠጠ ፡ እምኔሆሙ ፡ ወኢአሐዱ ።
 
-E Yehuda saiu à frente, e Neftalem e Gad com ele, e cinquenta moços com ele, pelo lado sul da torre, e mataram todo o que encontraram diante deles, e não houve quem escapasse deles, nem um.
+E Yehuda saiu à frente, e Neftalem e Gad com ele, e cinquenta moços com ele, pelo lado sul da torre, e mataram todo o que acharam diante deles, e não houve quem escapasse deles, nem um.
 
 [Nota J38-N05](#j38-n05)
 

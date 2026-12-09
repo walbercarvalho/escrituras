@@ -131,7 +131,7 @@ E no sexto ano da quarta semana viemos a Abreham, ao Poço do Juramento, e apare
 
 ወተመየጥነ ፡ በወርኅ ፡ ሳብዕ ፡ ወረከብናሃ ፡ ለሳራ ፡ ፅንስተ ፡ ቅድሜነ ፡ ወባረክናሃ ፡ ወዜነውናሃ ፡ ኵሎ ፡ ዘተአዘዘ ፡ ሎቱ ፡ ከመ ፡ ኢይመውት ፡ ዓዲ ፡ እስከ ፡ ይወልድ ፡ ስድስተ ፡ ውሉደ ፡ ወይሬኢ ፡ ዘእንበለ ፡ ይሙት ። ወበይስሐቅ ፡ ይጼዋዕ ፡ ሎቱ ፡ ስም ፡ ወዘርእ ፡
 
-E voltamos no sétimo mês e encontramos Sara grávida diante de nós; e a abençoamos e lhe anunciamos tudo o que foi ordenado para ele: que não morreria ainda até gerar seis filhos, e [os] veria antes de morrer; e em Yeshaq lhe seria chamado nome e descendência.
+E voltamos no sétimo mês e achamos Sara grávida diante de nós; e a abençoamos e lhe anunciamos tudo o que foi ordenado para ele: que não morreria ainda até gerar seis filhos, e [os] veria antes de morrer; e em Yeshaq lhe seria chamado nome e descendência.
 
 [Nota J16-N16](#j16-n16)
 

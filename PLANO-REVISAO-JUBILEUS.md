@@ -1,0 +1,44 @@
+# Plano: revisão do rascunho de Jubileus (F49)
+
+Página do plano: https://claude.ai/artifact/7YfC3Um2bWKR8K36KPfWtC (privada). Dados em plano/revisao-jubileus/dados.js; montagem com `montar_plano.py` do modelo em C:/Users/walbe/.claude/modelos/.
+
+## Objetivo
+
+Revisar o rascunho integral de Jubileus (prólogo e capítulos 1 a 50, traduzido do ge’ez de VanderKam) para corrigir o que as lições posteriores mostraram, deixar os termos coerentes entre capítulos, fechar as dúvidas [?] que a evidência permitir e levar os nomes à decisão de Walber.
+
+Pronto quando:
+
+- a varredura de coerência dos termos estiver feita nos 50 capítulos, com cada variação corrigida ou justificada no glossário;
+- os capítulos 1 a 46 estiverem relidos com L083 a L085, e as 244 dúvidas [?] reabertas com imagem, aparato e Leslau; as que não fecharem continuam [?] com nota;
+- os nomes e o critério para Tosaka estiverem decididos por Walber;
+- dados, jubileus-NN.md, HTML de estudo e leitura fluida estiverem gerados de novo, com DIARIO, PROGRESSO, LICOES, REVISAO-PENDENTE e balanço atualizados e commit por lote.
+
+## Escopo
+
+Dentro: B, varredura dos termos e leitura corrida; A, releitura de 1 a 46 com L083, L084 e L085; C, as 244 marcas [?], antecipando para Jubileus a etapa da F28; D, nomes e Tosaka para decisão de Walber; regeneração e documentação por lote.
+
+Fora: nova conferência da transcrição (só quando uma dúvida pedir); obter outro dicionário (só pela F14 e F25); colação de outros manuscritos além do aparato; sistema de validação (F28); mudanças no leitor ou na estante.
+
+## Etapas
+
+| Nº | Etapa | Quem | Previsto | Real | Tokens | Modelo | Estado |
+|---|---|---|---|---|---|---|---|
+| 0 | Escopo, ordem e paradas (F49) | os dois | sem previsão | ~10 min | não medido | Opus 5.5 | feita |
+| 1 | Plano em etapas | Claude | 15 min | | 30–60 mil | Sonnet 5.5 | próxima |
+| 2 | Varredura de coerência dos termos (B) | Claude | 1 h 30 | | 200–400 mil | Opus 5.5 | pendente |
+| 3 | Lote 1-5 (A + C), com parada | Claude | 1 h 30 | | 300–500 mil | Opus 5.5 | pendente |
+| 4 | Walber ajusta o critério | Walber | 15 min | | ~10 mil | — | pendente |
+| 5-13 | Lotes 6-10 a 46-50 | Claude | 1 h 30 cada (46-50: 1 h 15) | | 300–500 mil cada | Opus 5.5 | pendente |
+| 14 | Nomes e Tosaka (D) | os dois | 1 h | | 100–200 mil | Opus 5.5 | pendente |
+| 15 | Revisão independente de amostra | Claude | 40 min | | 100–200 mil | Fable 5.2 | pendente |
+| 16 | Balanço, registro e commit final | Claude | 30 min | | 50–100 mil | Sonnet 5.5 | pendente |
+
+Sessão nova recomendada nos lotes 21-25 e 36-40, ou antes se a conversa passar de ~500 mil tokens; a sessão nova começa por este arquivo e pelo DIARIO.md.
+
+## Mudanças
+
+- 09/12/2026, Walber: escopo A, B, C e D (recomendação era A + B). As 244 dúvidas e os nomes entram; cerca de dez lotes em vez de uma releitura só.
+
+## Lições
+
+Nenhuma ainda.

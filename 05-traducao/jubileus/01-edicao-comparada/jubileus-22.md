@@ -163,7 +163,7 @@ E tu, meu filho Yaaqob, o Amlak Altíssimo te ajude, e o Amlak do céu te abenç
 
 ተዐቀብ ፡ ወልድየ ፡ ያዕቆብ ፡ ከመ ፡ ኢትንሣእ ፡ ብእሲተ ፡ እምነ ፡ ኵሉ ፡ ዘርአ ፡ አዋልደ ፡ ከናአን ። እስመ ፡ ኵሉ ፡ ዘርኡ ፡ ለሥራዌ ፡ እምድር ፡
 
-Toma cuidado, meu filho Yaaqob, para não tomares mulher de toda a descendência das filhas de Kanaan, pois toda a sua descendência [é] para ser arrancada da terra.
+Toma cuidado, meu filho Yaaqob, para não tomares mulher de toda a descendência das filhas de Kanaan, pois toda a sua descendência [é] para ser extirpada da terra.
 
 [Nota J22-N20](#j22-n20)
 

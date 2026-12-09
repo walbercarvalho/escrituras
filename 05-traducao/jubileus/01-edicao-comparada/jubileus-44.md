@@ -35,7 +35,7 @@ E enquanto pensava mandar [dizer] a Yosef que viesse a ele, e que ele não desce
 
 ወገብረ ፡ በዓለ ፡ ማእረር ፡ ቀዳሜ ፡ ፍሬ ፡ ስርናይ ፡ እምስርናይ ፡ ብሉይ ፡ እስመ ፡ አልቦ ፡ ውስተ ፡ ኵሉ ፡ ምድረ ፡ ከናአን ፡ ምልአ ፡ እድ ፡ ምንተሂ ፡ ዘርአ ፡ ውስተ ፡ ምድር ፡ እስመ ፡ ዐባር ፡ ውእቱ ፡ ኮነ ፡ ለኵሉ ፡ አራዊት ፡ ወለእንስሳ ፡ ወለአዕዋፍ ፡ ወለሰብእኒ ፡
 
-E celebrou a festa da colheita, as primícias do trigo, do trigo velho, pois não havia em toda a terra de Kanaan um punhado de semente alguma na terra, pois a fome era para todas as feras, e para os animais, e para as aves, e para os homens também.
+E celebrou a festa da colheita, as primícias do trigo, do trigo velho, pois não havia em toda a terra de Kanaan um punhado de semente alguma na terra, pois a fome era para todos os animais selvagens, e para os animais domésticos, e para as aves, e para os homens também.
 
 [Nota J44-N04](#j44-n04)
 
@@ -75,7 +75,7 @@ E Esrael partiu do Poço do Juramento no décimo sexto dia deste terceiro mês, 
 
 ወፈነወ ፡ እስራኤል ፡ ቅድሜሁ ፡ ኀበ ፡ ዮሴፍ ፡ ወልዶ ፡ ይሁዳሃ ፡ ከመ ፡ ያስተሐይጽ ፡ ምድረ ፡ ጌሤም ፡ እስመ ፡ ህየ ፡ ይቤሎሙ ፡ ዮሴፍ ፡ ለአኀዊሁ ፡ ይምጽኡ ፡ ከመ ፡ ይኅድሩ ፡ ህየ ፡ ከመ ፡ ይኩኑ ፡ ቅሩባነ ፡ ዚአሁ ።
 
-E Esrael mandou adiante de si, a Yosef, o seu filho Yehuda, para que examinasse a terra de Gesem, pois ali Yosef dissera aos seus irmãos que viessem, para que habitassem ali, para que estivessem perto dele.
+E Esrael enviou adiante de si, a Yosef, o seu filho Yehuda, para que examinasse a terra de Gesem, pois ali Yosef dissera aos seus irmãos que viessem, para que habitassem ali, para que estivessem perto dele.
 
 [Nota J44-N09](#j44-n09)
 

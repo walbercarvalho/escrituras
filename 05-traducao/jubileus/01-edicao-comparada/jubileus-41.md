@@ -83,7 +83,7 @@ E ela pôs de lado as vestes da sua viuvez, e vestiu um véu, e enfeitou-se, e s
 
 ወእንዘ ፡ የሐውር ፡ ይሁዳ ፡ ረከባ ፡ ወተሐዘባ ፡ ከመ ፡ ዘማዊት ፡ ወይቤላ ፡ እባእ ፡ ኀቤኪ ፡ ወትቤሎ ፡ ባእ ፡ ወቦአ ።
 
-E, indo Yehuda, encontrou-a e tomou-a por fornicadora, e disse-lhe: Entre eu a ti. E ela disse-lhe: Entra. E entrou.
+E, indo Yehuda, achou-a e tomou-a por fornicadora, e disse-lhe: Entre eu a ti. E ela disse-lhe: Entra. E entrou.
 
 [Nota J41-N10](#j41-n10)
 
@@ -115,7 +115,7 @@ E Yehuda foi para as suas ovelhas, e ela também foi para a casa do seu pai.
 
 ወፈነወ ፡ ይሁዳ ፡ መሕስአ ፡ በእደ ፡ ኖላዊሁ ፡ አዶላማዊ ፡ ወኀጥአ ፡ ወተስእሎሙ ፡ ለሰብአ ፡ ብሔር ፡ እንዘ ፡ ይብል ፡ አይቴ ፡ ሀለወት ፡ ዘማዊት ፡ እንተ ፡ ዝየ ፡ ወይቤልዎ ፡ አልቦ ፡ ዝየስ ፡ ዘማዊት ፡ ወአልብነ ፡ ኀቤነ ፡ ዘማዊተ ፡
 
-E Yehuda mandou o cabrito pela mão do seu pastor, o Adolamawi, e ele não [a] achou; e perguntou aos homens do lugar, dizendo: Onde está a fornicadora que [estava] aqui? E disseram-lhe: Não há aqui fornicadora, e não temos entre nós fornicadora.
+E Yehuda enviou o cabrito pela mão do seu pastor, o Adolamawi, e ele não [a] achou; e perguntou aos homens do lugar, dizendo: Onde está a fornicadora que [estava] aqui? E disseram-lhe: Não há aqui fornicadora, e não temos entre nós fornicadora.
 
 [Nota J41-N14](#j41-n14)
 
@@ -147,7 +147,7 @@ E Yehuda foi à casa do pai dela, e disse ao pai dela e aos irmãos dela: Tirai-
 
 ወኮነ ፡ ሶበ ፡ አውፅእዋ ፡ ከመ ፡ ያውዕይዋ ፡ ፈነወት ፡ ለሐሙሃ ፡ ሕልቀተ ፡ ወድጕልማ ፡ ወበትረ ፡ ወትቤ ፡ አእምርአ ፡ ዘመኑአ ፡ ዝንቱአ ፡ እስመአ ፡ ሎቱአ ፡ ፀነስኩአ ።
 
-E aconteceu que, quando a tiraram para queimá-la, ela mandou ao seu sogro o anel, e o colar, e o cajado, e disse: Reconhece de quem é isto, pois dele concebi.
+E aconteceu que, quando a tiraram para queimá-la, ela enviou ao seu sogro o anel, e o colar, e o cajado, e disse: Reconhece de quem é isto, pois dele concebi.
 
 [Nota J41-N18](#j41-n18)
 
@@ -219,7 +219,7 @@ E tu também, ordena aos filhos de Esrael, e não haja impureza no meio deles, p
 
 ወለይሁዳኒ ፡ ነገርናሁ ፡ ከመ ፡ ኢሰከቡ ፡ ምስሌሃ ፡ ክልኤሆሙ ፡ ደቂቁ ። በእንተዝ ፡ ቆመ ፡ ዘርኡ ፡ ለካልእ ፡ ነገድ ። ወኢይሤረዉ ፡
 
-E a Yehuda também dissemos que os seus dois filhos não se deitaram com ela; por isso a sua descendência permaneceu para outra geração, e não serão arrancados.
+E a Yehuda também dissemos que os seus dois filhos não se deitaram com ela; por isso a sua descendência permaneceu para outra geração, e não serão extirpados.
 
 [Nota J41-N27](#j41-n27)
 
@@ -393,7 +393,7 @@ CSCO510 p.216-220/PDF233-237, 41:26. ወየኀድግ ፡ መዓተ ፡ ወመቅ
 
 ### J41-N27: Ser arrancado; outra geração
 
-CSCO510 p.216-220/PDF233-237, 41:27. ኢይሤረዉ: não serão arrancados (Leslau taśarrawa p.535/PDF587: be eradicated); a passagem do singular ao plural é do texto. ካልእ ፡ ነገድ: outra geração; ነገድ é tribo em 41:2; aqui o sentido é geração.
+CSCO510 p.216-220/PDF233-237, 41:27. ኢይሤረዉ: não serão extirpados (Leslau taśarrawa p.535/PDF587: be eradicated); a passagem do singular ao plural é do texto. ካልእ ፡ ነገድ: outra geração; ነገድ é tribo em 41:2; aqui o sentido é geração.
 
 <a id="j41-n28"></a>
 

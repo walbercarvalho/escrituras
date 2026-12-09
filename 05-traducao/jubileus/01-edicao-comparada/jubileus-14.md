@@ -179,7 +179,7 @@ E Abram alegrou-se e fez saber toda esta palavra a Saray, sua mulher; e creu que
 
 ወአምከረቶ ፡ ሰራይ ፡ ለአብራም ፡ ምታ ፡ ወትቤሎ ፡ ባእ ፡ ኀበ ፡ አጋር ፡ ልእክትየ ፡ ግብጻዊት ፡ እመቦ ፡ ከመ ፡ አሐንጽ ፡ ለከ ፡ እምኔሃ ፡ ዘርአ ፡
 
-E Saray aconselhou Abram, seu marido, e disse-lhe: Entra a Agar, minha criada, a de Gebts; se acaso eu edificar para ti descendência por ela.
+E Saray aconselhou Abram, seu marido, e disse-lhe: Entra a Agar, minha criada, a de Gebts; se acaso eu construir para ti descendência por ela.
 
 [Nota J14-N22](#j14-n22)
 

@@ -27,7 +27,7 @@ E contenderam com o seu pai, dizendo: Por quê, estando tu, que és o mais velho
 
 ወይቤሎሙ ፡ እስመ ፡ አነ ፡ ሤጥኩ ፡ ቅድመተ ፡ ልደትየ ፡ ለያዕቆብ ፡ በኅዳጥ ፡ ጸብሐ ፡ ብርስን ። ወበዕለተ ፡ ፈነወኒ ፡ አቡየ ፡ እንዐው ፡ ወአሥግር ፡ ወአምጽእ ፡ ሎቱ ፡ ከመ ፡ ይብላዕ ፡ ወይባርከኒ ፡ መጽአ ፡ በተጠብቦት ። ወአብአ ፡ ለአቡየ ፡ መብልዐ ፡ ወመስቴ ፡ ወባረኮ ፡ አቡየ ፡ ወኪያየ ፡ ረሰየኒ ፡ ታሕተ ፡ እዴሁ ።
 
-E disse-lhes: Pois eu vendi a primazia do meu nascimento a Yaaqob por um pouco de caldo de lentilha. E no dia em que meu pai me mandou caçar e apanhar com laço e trazer-lhe para que comesse e me abençoasse, ele veio com astúcia e trouxe a meu pai comida e bebida, e meu pai o abençoou, e a mim me pôs debaixo da sua mão.
+E disse-lhes: Pois eu vendi a primazia do meu nascimento a Yaaqob por um pouco de caldo de lentilha. E no dia em que meu pai me enviou a caçar e apanhar com laço e trazer-lhe para que comesse e me abençoasse, ele veio com astúcia e trouxe a meu pai comida e bebida, e meu pai o abençoou, e a mim me pôs debaixo da sua mão.
 
 [Nota J37-N03](#j37-n03)
 
@@ -51,7 +51,7 @@ E disseram-lhe: Não te ouviremos para fazer paz com ele, pois a nossa força é
 
 ወይእዜኒ ፡ ስምዐነ ፡ ወንፈኑ ፡ ውስተ ፡ አራም ፡ ወውስተ ፡ ፍልስጥኤም ፡ ወውስተ ፡ ሞአብ ፡ ወውስተ ፡ አሞን ፡ ወንኅረይ ፡ ለርእስነ ፡ ኅሩያነ ፡ ሰብአ ፡ እለ ፡ ይዳለጉ ፡ ውስተ ፡ ቀትል ፡ ወንሖር ፡ ላዕሌሁ ፡ ወንትቃተል ፡ ምስሌሁ ፡ ወንሠርዎ ፡ እምድር ፡ እንበለ ፡ የአኀዝ ፡ ኀይለ ።
 
-E agora ouve-nos, e mandemos a Aram, e a Felsteem, e a Moab, e a Amon, e escolhamos para nós homens escolhidos que sejam ousados na batalha, e vamos contra ele e lutemos com ele, e arranquemo-lo da terra antes que tome força.
+E agora ouve-nos, e enviemos a Aram, e a Felsteem, e a Moab, e a Amon, e escolhamos para nós homens escolhidos que sejam ousados na batalha, e vamos contra ele e lutemos com ele, e extirpemo-lo da terra antes que tome força.
 
 [Nota J37-N06](#j37-n06)
 
@@ -75,7 +75,7 @@ E disseram-lhe: É este mesmo o teu proceder, desde a tua juventude até este di
 
 ወፈነዉ ፡ ውስተ ፡ አራም ፡ ወኀበ ፡ አዱራም ፡ ኀበ ፡ ዐርከ ፡ አቡሆሙ ፡ ወተዓሰቡ ፡ ምስሌሆሙ ፡ ዐሠርተ ፡ ምእተ ፡ መስተባእሳነ ፡ ዕደወ ፡ መስተቃትላነ ፡ ኅሩያነ ።
 
-E mandaram a Aram e a Aduram, ao amigo do pai deles, e assalariaram com eles dez centenas de guerreiros, homens combatentes escolhidos.
+E enviaram a Aram e a Aduram, ao amigo do pai deles, e assalariaram com eles dez centenas de guerreiros, homens combatentes escolhidos.
 
 [Nota J37-N09](#j37-n09)
 
@@ -147,7 +147,7 @@ E fechou as portas da torre, e ficou de pé sobre o terraço, e falou com seu ir
 
 ወውእተ ፡ ጊዜ ፡ አውሥአ ፡ ዔሳው ፡ ወይቤሎ ፡ አልቦ ፡ ለውሉደ ፡ ሰብእ ፡ ወለአራዊተ ፡ ምድር ፡ መሐላ ፡ ጽድቅ ፡ ዘመሐሉ ፡ ምሒሎሙ ፡ እስከ ፡ ለዓለም ። ወእንተ ፡ ጸብሐት ፡ የኀሥሡ ፡ ዝንቱ ፡ ለዝንቱ ፡ እኩየ ፡ ወከመ ፡ ይቅትል ፡ አሐዱ ፡ ጸላኢሁ ፡ ወፀረ ።
 
-E naquela hora Esaw respondeu e disse-lhe: Não há para os filhos dos homens nem para as feras da terra juramento de justiça que tenham jurado, jurando para sempre; e a cada manhã[?] buscam o mal um para o outro, e como um matará o seu inimigo e adversário.
+E naquela hora Esaw respondeu e disse-lhe: Não há para os filhos dos homens nem para os animais selvagens da terra juramento de justiça que tenham jurado, jurando para sempre; e a cada manhã[?] buscam o mal um para o outro, e como um matará o seu inimigo e adversário.
 
 [Nota J37-N18](#j37-n18)
 
@@ -187,7 +187,7 @@ E se o leão se tornar achegado do boi, e se for jungido com ele no jugo, e arar
 
 ወእመ ፡ ጻዕደወ ፡ ቋዓት ፡ ከመ ፡ ራዛ ፡ አሜሃ ፡ አእምር ፡ ከመ ፡ አፍቀርኩከ ፡ ወእገብር ፡ ምስሌከ ፡ ሰላመ ። ተሠረው ፡ አንተ ፡ ወይሠረዉ ፡ ውሉድከ ፡ ወኢይኩን ፡ ለከ ፡ ሰላም ።
 
-E se os corvos ficarem brancos como o raza, então sabe que te amei e farei contigo paz. Sê arrancado tu, e sejam arrancados os teus filhos, e não haja para ti paz.
+E se os corvos ficarem brancos como o raza, então sabe que te amei e farei contigo paz. Sê extirpado tu, e sejam extirpados os teus filhos, e não haja para ti paz.
 
 [Nota J37-N23](#j37-n23)
 
@@ -345,7 +345,7 @@ CSCO510 p.201-206/PDF218-223, 37:22. ማኅፈሮ: achegado (Leslau māḫ(ə)fa
 
 ### J37-N23: Corvos; raza; te amei; ser arrancado
 
-CSCO510 p.201-206/PDF218-223, 37:23. ቋዓት: os corvos; o Leslau registra qʷāʿāt como plural de qʷāʿ, raven, crow (p.417/PDF469), e o português mantém o plural; o verbo ጻዕደወ (ficar branco, ṣāʿdawa p.542/PDF594) está no singular, e o inglês lê o singular, the raven; o siríaco tem nome e verbo no plural (CSCO511 p.249/PDF286). ራዛ: raza, transliterado; o Leslau define large white bird which feeds on locusts e cita esta passagem, pela nota de Charles, contra o arroz de Dillmann (p.478/PDF530); Littmann pensou em cegonha, e o siríaco tem pelicanos. አፍቀርኩከ: te amei, perfeito; o inglês diz I love you. ተሠረው: sê arrancado, imperativo (taśarrawa p.535/PDF587: be eradicated); o CSCO511 confirma a leitura imperativa, que quase todos os tradutores verteram como futuro. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.201-206/PDF218-223, 37:23. ቋዓት: os corvos; o Leslau registra qʷāʿāt como plural de qʷāʿ, raven, crow (p.417/PDF469), e o português mantém o plural; o verbo ጻዕደወ (ficar branco, ṣāʿdawa p.542/PDF594) está no singular, e o inglês lê o singular, the raven; o siríaco tem nome e verbo no plural (CSCO511 p.249/PDF286). ራዛ: raza, transliterado; o Leslau define large white bird which feeds on locusts e cita esta passagem, pela nota de Charles, contra o arroz de Dillmann (p.478/PDF530); Littmann pensou em cegonha, e o siríaco tem pelicanos. አፍቀርኩከ: te amei, perfeito; o inglês diz I love you. ተሠረው: sê extirpado, imperativo (taśarrawa p.535/PDF587: be eradicated); o CSCO511 confirma a leitura imperativa, que quase todos os tradutores verteram como futuro. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j37-n24"></a>
 

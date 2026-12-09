@@ -99,7 +99,7 @@ Egziabher os feriu com ferida má, e não puderam opor-se, porque os privamos de
 
 ወበኵሉ ፡ ተአምር ፡ ወመንክር ፡ ኢኀፈረ ፡ መኰንነ ፡ መስቴማ ፡ እስከ ፡ ሶበ ፡ ኀየለ ፡ ወጸርኀ ፡ ሎሙ ፡ ለግብጽ ፡ ከመ ፡ ይዴግኑ ፡ ድኅሬከ ፡ በኵሉ ፡ ኀይሎሙ ፡ ለግብጽ ፡ በሰረገላቲሆሙ ፡ ወአፍራሲሆሙ ፡ ወበኵሉ ፡ ብዝኆሙ ፡ ለአሕዛበ ፡ ግብጽ ፡
 
-E, apesar de todo sinal e maravilha, o governante de Mastema não se envergonhou, até que se fortaleceu e clamou [aos do] Gebts que perseguissem atrás de ti, com toda a força [dos do] Gebts, com os seus carros e os seus cavalos, e com toda a multidão dos povos do Gebts.
+E, apesar de todo sinal e maravilha, o governante de Mastema não se envergonhou, até que se fortaleceu e clamou [aos do] Gebts que perseguissem atrás de ti, com toda a força [dos do] Gebts, com os seus carros e os seus cavalos, e com toda a multidão das nações do Gebts.
 
 [Nota J48-N12](#j48-n12)
 
@@ -231,7 +231,7 @@ CSCO510 p.242-245/PDF259-262, 48:11. ስእነ: não poder (Leslau səʾna p.480
 
 ### J48-N12: Não se envergonhou; perseguir; carros
 
-CSCO510 p.242-245/PDF259-262, 48:12. ኢኀፈረ: não se envergonhou, com a negação de todos os manuscritos (Leslau ḫafara p.259/PDF311); Charles a tirou em 1895 e a repôs em 1902 (CSCO511 p.313/PDF350). ኀየለ: fortalecer-se, ou tomar coragem. ዴገነ: perseguir (degana p.126/PDF178). ለግብጽ: [dos do] Gebts, com ለ, como os manuscritos 12 17 38 44. ሰረገላ: carro, como 40:7. ለአሕዛበ ፡ ግብጽ: dos povos do Gebts, plural; o inglês tem singular. Transcrição corrigida contra o impresso: recebido ግብጽ ።, impresso ግብጽ ፡; CSCO510 p.244/PDF261, linha 5, ampliação a 12x. Pontuação: divisor de palavra no fim do versículo, como no impresso.
+CSCO510 p.242-245/PDF259-262, 48:12. ኢኀፈረ: não se envergonhou, com a negação de todos os manuscritos (Leslau ḫafara p.259/PDF311); Charles a tirou em 1895 e a repôs em 1902 (CSCO511 p.313/PDF350). ኀየለ: fortalecer-se, ou tomar coragem. ዴገነ: perseguir (degana p.126/PDF178). ለግብጽ: [dos do] Gebts, com ለ, como os manuscritos 12 17 38 44. ሰረገላ: carro, como 40:7. ለአሕዛበ ፡ ግብጽ: das nações do Gebts, plural, como em todo o livro; o inglês tem singular. Transcrição corrigida contra o impresso: recebido ግብጽ ።, impresso ግብጽ ፡; CSCO510 p.244/PDF261, linha 5, ampliação a 12x. Pontuação: divisor de palavra no fim do versículo, como no impresso.
 
 <a id="j48-n13"></a>
 

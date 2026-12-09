@@ -43,7 +43,7 @@ E depois disto Yaaqob falou com Rebqa, sua mãe, e disse-lhe: Eis que eu, mãe, 
 
 እስመ ፡ እዜከር ፡ አነ ፡ እሙ ፡ ነገረ ፡ አብርሃም ፡ አቡነ ፡ ምንተ ፡ አዘዘኒ ፡ ከመ ፡ ኢይንሣእ ፡ ብእሲተ ፡ እምኵሉ ፡ ዘርአ ፡ ቤተ ፡ ከናአን ፡ እስመ ፡ እምዘርአ ፡ ቤተ ፡ አቡየ ፡ እነሥእ ፡ ሊተ ፡ ብእሲተ ፡ ወእምትዝምድየ ፡
 
-Pois eu lembro, mãe, a palavra de Abreham, nosso pai, o que me ordenou: que não tomasse mulher de toda a descendência da casa de Kanaan; pois da descendência da casa do meu pai tomarei para mim mulher, e da minha parentela.
+Pois eu lembro, mãe, a palavra de Abreham, nosso pai, o que me ordenou: que não tomasse mulher de toda a descendência da casa de Kanaan; pois da descendência da casa do meu pai tomarei para mim mulher, e da minha linhagem.
 
 [Nota J25-N05](#j25-n05)
 
@@ -171,7 +171,7 @@ E cresce e derrama-te sobre a terra, e a tua descendência seja perfeita em todo
 
 ስምከ ፡ ወዘርእከ ፡ እስከ ፡ ኵሉ ፡ ዓለማት ፡ ይቁም ። አምላክ ፡ ልዑል ፡ ሎሙ ፡ አምላከ ፡ ወአምላከ ፡ ጽድቅ ፡ ምስሌሆሙ ፡ ይኅድር ፡ ወቦሙ ፡ ይትሐነጽ ፡ መቅደሱ ፡ ውስተ ፡ ኵሉ ፡ ዓለማት ፡
 
-O teu nome e a tua descendência permaneçam até todas as eras. O Amlak Altíssimo [seja] para eles Amlak, e o Amlak de justiça habite com eles, e neles seja edificado o seu santuário, por todas as eras.
+O teu nome e a tua descendência permaneçam até todas as eras. O Amlak Altíssimo [seja] para eles Amlak, e o Amlak de justiça habite com eles, e neles seja construído o seu santuário, por todas as eras.
 
 [Nota J25-N21](#j25-n21)
 
@@ -221,7 +221,7 @@ CSCO510 p.138-143/PDF155-160, 25:4. ፈኀርኩ: fiquei noivo (Leslau faḫara 
 
 ### J25-N05: O que me ordenou; parentela
 
-CSCO510 p.138-143/PDF155-160, 25:5. ምንተ ፡ አዘዘኒ: o que me ordenou, literal; os mss. 12 e 38 leem porque (CSCO511 p.160/PDF197). እነሥእ: tomarei, indicativo, frase nova. ትዝምድ: parentela (Leslau təzmədd p.638/PDF690: race, family, relationship).
+CSCO510 p.138-143/PDF155-160, 25:5. ምንተ ፡ አዘዘኒ: o que me ordenou, literal; os mss. 12 e 38 leem porque (CSCO511 p.160/PDF197). እነሥእ: tomarei, indicativo, frase nova. ትዝምድ: linhagem, como 4:18 e 39:2 (Leslau təzmədd p.638/PDF690: race, family, relationship).
 
 <a id="j25-n06"></a>
 

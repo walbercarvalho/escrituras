@@ -27,7 +27,7 @@ E a terra secou. Mas na terra do Gebts havia alimento, pois Yosef ajuntara semen
 
 ወመጽኡ ፡ ግብጽ ፡ ኀበ ፡ ዮሴፍ ፡ ከመ ፡ የሀቦሙ ፡ ሲሲተ ፡ ወከሠተ ፡ መዛግብተ ፡ ኀበ ፡ ሀሎ ፡ ሥርናይ ፡ ዘቀዳሚ ፡ ዓመት ፡ ወሤጠ ፡ ለአሕዛበ ፡ ምድር ፡ በወርቅ ።
 
-E vieram [os do] Gebts a Yosef para que lhes desse alimento; e ele abriu os depósitos onde estava o trigo do primeiro ano e vendeu aos povos da terra por ouro.
+E vieram [os do] Gebts a Yosef para que lhes desse alimento; e ele abriu os depósitos onde estava o trigo do primeiro ano e vendeu às nações da terra por ouro.
 
 [Nota J42-N03](#j42-n03)
 
@@ -35,7 +35,7 @@ E vieram [os do] Gebts a Yosef para que lhes desse alimento; e ele abriu os dep�
 
 ወሰምዐ ፡ ያዕቆብ ፡ ከመ ፡ ቦቱ ፡ ሲሲተ ፡ ውስተ ፡ ግብጽ ፡ ወፈነወ ፡ ዐሠርተ ፡ ደቆ ፡ ከመ ፡ ይንሥኡ ፡ ሎቱ ፡ ሲሲተ ፡ በግብጽ ፡ ወብንያምሃሰ ፡ ኢፈነወ ። ወበጽሑ ፡ ምስለ ፡ ዘየሐውር ፡
 
-E Yaaqob ouviu que havia alimento no Gebts, e mandou os seus dez filhos para que tomassem para ele alimento no Gebts; mas Benyam não mandou. E chegaram com os que iam.
+E Yaaqob ouviu que havia alimento no Gebts, e enviou os seus dez filhos para que tomassem para ele alimento no Gebts; mas Benyam não enviou. E chegaram com os que iam.
 
 [Nota J42-N04](#j42-n04)
 
@@ -51,7 +51,7 @@ E Yosef reconheceu-os, mas eles não o reconheceram. E falou com eles, e interro
 
 ወእምዝ ፡ ፈትሖሙ ፡ ወአቀመ ፡ ስምዖንሃ ፡ ባሕቲቶ ፡ ወተስዐተ ፡ አኀዊሁ ፡ ፈነወ ፡
 
-E depois soltou-os, e reteve Semon só, e os nove irmãos dele mandou.
+E depois soltou-os, e reteve Semon só, e os nove irmãos dele enviou.
 
 [Nota J42-N06](#j42-n06)
 
@@ -99,7 +99,7 @@ E disse: O meu filho não irá convosco; talvez adoeça. Pois dois deu à luz a 
 
 እስመ ፡ ርእየ ፡ ከመ ፡ ገብአ ፡ ወርቆሙ ፡ ኵሉ ፡ በዕቈሪሁ ፡ ወበዝ ፡ ፈርሀ ፡ ፈንዎቶ ።
 
-Pois viu que o ouro deles voltara todo[?] na sua bolsa, e por isso temeu mandá-lo.
+Pois viu que o ouro deles voltara todo[?] na sua bolsa, e por isso temeu enviá-lo.
 
 [Nota J42-N12](#j42-n12)
 
@@ -139,7 +139,7 @@ E disseram: Não iremos; se o nosso irmão, o menor, não vier conosco, não ire
 
 ወርእየ ፡ እስራኤል ፡ ከመ ፡ እመ ፡ ኢፈነዎ ፡ ምስሌሆሙ ፡ ይትሐጐሉ ፡ ኵሎሙ ፡ እምቅድመ ፡ ዐባር ።
 
-E Esrael viu que, se não o mandasse com eles, pereceriam todos diante da fome.
+E Esrael viu que, se não o enviasse com eles, pereceriam todos diante da fome.
 
 [Nota J42-N17](#j42-n17)
 
@@ -155,7 +155,7 @@ E Robel disse: Dá-mo na minha mão; e, se não to fizer voltar, mata os meus do
 
 ወቀርበ ፡ ይሁዳ ፡ ወይቤ ፡ ፈንዎ ፡ ምስሌነ ፡ ወለእመ ፡ ኢያግባእክዎ ፡ ለከ ፡ እቡሰ ፡ እኩን ፡ በቅድሜከ ፡ ኵሎ ፡ መዋዕለ ፡ ሕይወትየ ።
 
-E Yehuda aproximou-se e disse: Manda-o conosco; e, se não to fizer voltar, transgressor seja eu diante de ti todos os dias da minha vida.
+E Yehuda aproximou-se e disse: Envia-o conosco; e, se não to fizer voltar, transgressor seja eu diante de ti todos os dias da minha vida.
 
 [Nota J42-N19](#j42-n19)
 
@@ -163,7 +163,7 @@ E Yehuda aproximou-se e disse: Manda-o conosco; e, se não to fizer voltar, tran
 
 ወፈነዎ ፡ ምስሌሆሙ ፡ በካልእ ፡ ዓመት ፡ ዘዝ ፡ ሱባዔ ፡ በሠርቀ ፡ ወርኅ ፡ ወበጽሑ ፡ ብሔረ ፡ ግብጽ ፡ ምስለ ፡ ኵሎሙ ፡ እለ ፡ የሐውሩ ፡ ወአምኃሆሙ ፡ ውስተ ፡ እደዊሆሙ ፡ ማየ ፡ ልብን ፡ ወከርካዕ ፡ ወጤሬቤንቶስ ፡ ወጸቃውዐ ፡ መዓር ፡
 
-E mandou-o com eles no segundo ano desta semana, no início do mês[?], e chegaram à região do Gebts com todos os que iam, e os presentes deles nas mãos deles: estacte[?], e amêndoas, e terebinto, e favo de mel.
+E enviou-o com eles no segundo ano desta semana, no início do mês[?], e chegaram à região do Gebts com todos os que iam, e os presentes deles nas mãos deles: estacte[?], e amêndoas, e terebinto, e favo de mel.
 
 [Nota J42-N20](#j42-n20)
 
@@ -179,7 +179,7 @@ E chegaram e ficaram de pé diante de Yosef, e ele viu Benyam, seu irmão, e rec
 
 ወፈነዎ ፡ ውስተ ፡ ቤቱ ፡ ወስምዖንሃኒ ፡ አውጽአ ፡ ሎሙ ። ወገብረ ፡ ሎሙ ፡ ምሳሐ ፡ ወአቅረቡ ፡ ሎቱ ፡ አመኃሁ ፡ ዘአምጽኡ ፡ በእደዊሆሙ ።
 
-E mandou-o para a sua casa, e Semon também lhes fez sair. E fez-lhes um banquete, e apresentaram-lhe os presentes dele, que trouxeram nas mãos deles.
+E enviou-o para a sua casa, e Semon também lhes fez sair. E fez-lhes um banquete, e apresentaram-lhe os presentes dele, que trouxeram nas mãos deles.
 
 [Nota J42-N22](#j42-n22)
 
@@ -203,7 +203,7 @@ E comeram e beberam, e levantaram-se, e pernoitaram junto aos seus jumentos.
 
 ወኀለየ ፡ ዮሴፍ ፡ ኅሊና ፡ በዘ ፡ ያአምር ፡ ኅሊናሆሙ ፡ እመቦ ፡ ኅሊና ፡ ሰላም ፡ በበይናቲሆሙ ። ወይቤሎ ፡ ለብእሲ ፡ ዘላዕለ ፡ ቤቱ ፡ ምላእ ፡ ሎሙ ፡ ኵሎ ፡ አሕስሊሆሙ ፡ እክለ ፡ ወወርቆሙኒ ፡ አግብእ ፡ ሎሙ ፡ ማእከለ ፡ መዋዲቶሙ ፡ ወኮራ ፡ በዘ ፡ እሰቲ ፡ ደይ ፡ ውስተ ፡ ሐስለ ፡ ዘይንእስ ፡ ኮራ ፡ ብሩር ፡ ወፈንዎሙ ።
 
-E Yosef pensou um pensamento pelo qual conhecesse o pensamento deles, se havia pensamento de paz entre eles. E disse ao homem que [estava] sobre a sua casa: Enche-lhes todos os sacos deles de mantimento, e o ouro deles também faze-lhes voltar no meio das suas vasilhas, e a taça em que eu bebo põe no saco do menor, a taça de prata; e manda-os.
+E Yosef pensou um pensamento pelo qual conhecesse o pensamento deles, se havia pensamento de paz entre eles. E disse ao homem que [estava] sobre a sua casa: Enche-lhes todos os sacos deles de mantimento, e o ouro deles também faze-lhes voltar no meio das suas vasilhas, e a taça em que eu bebo põe no saco do menor, a taça de prata; e envia-os.
 
 [Nota J42-N25](#j42-n25)
 
@@ -243,7 +243,7 @@ CSCO510 p.220-224/PDF237-241, 42:5. ወአእመሮሙ: reconheceu-os, forma do 
 
 ### J42-N06: Soltou-os; reteve Semon
 
-CSCO510 p.220-224/PDF237-241, 42:6. ፈትሖሙ: soltou-os, o texto etíope. O latim lê mandando, chamou-os, e o CSCO511 p.278/PDF315 propõe que o etíope venha de dois erros gregos (soltar por chamar, e a perda de mandou); a hipótese não entra no texto. O latim acrescenta que Yosef amarrou Semon, como Gn 42:24.
+CSCO510 p.220-224/PDF237-241, 42:6. ፈትሖሙ: soltou-os, o texto etíope. O latim lê mandando, chamou-os, e o CSCO511 p.278/PDF315 propõe que o etíope venha de dois erros gregos (soltar por chamar, e a perda de enviou); a hipótese não entra no texto. O latim acrescenta que Yosef amarrou Semon, como Gn 42:24.
 
 <a id="j42-n07"></a>
 

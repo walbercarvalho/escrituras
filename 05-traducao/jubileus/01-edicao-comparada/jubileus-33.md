@@ -107,7 +107,7 @@ E outra vez está escrito, segunda vez: Seja maldito quem se deita com a mulher 
 
 ወአንተኒ ፡ ሙሴ ፡ አዝዞሙ ፡ ለውሉደ ፡ እስራኤል ፡ ይዕቀቡ ፡ ዘንተ ፡ ቃለ ፡ እስመ ፡ ኵነኔ ፡ ሞት ፡ ውእቱ ፡ ወርኵስ ፡ ውእቱ ፡ ወአልቦ ፡ ስርየተ ፡ ለአስተስርዮ ፡ በእንተ ፡ ብእሲ ፡ ዘገብረ ፡ ዘንተ ፡ ለዓለም ፡ ዘእንበለ ፡ ለአምቶቱ ፡ ወለቀቲሎቱ ፡ ወለተወግሮቱ ፡ በእብን ፡ ወለተሠርዎቱ ፡ እማእከለ ፡ ሕዝበ ፡ አምላክነ ፡
 
-E tu, Muse, ordena aos filhos de Esrael que guardem esta palavra, pois é julgamento de morte e é impureza; e não há perdão para fazer expiação pelo homem que fez isto, para sempre, senão fazê-lo morrer, e matá-lo, e apedrejá-lo com pedra, e arrancá-lo do meio do povo do nosso Amlak.
+E tu, Muse, ordena aos filhos de Esrael que guardem esta palavra, pois é julgamento de morte e é impureza; e não há perdão para fazer expiação pelo homem que fez isto, para sempre, senão fazê-lo morrer, e matá-lo, e apedrejá-lo com pedra, e extirpá-lo do meio do povo do nosso Amlak.
 
 [Nota J33-N13](#j33-n13)
 
@@ -139,7 +139,7 @@ Pois não tinha sido revelada a ordenança, o julgamento e a lei até então, co
 
 ወአልቦ ፡ ለዝ ፡ ሕግ ፡ ተውዳአ ፡ መዋዕል ፡ ወምንተኒ ፡ ስርየተ ፡ ሎቱ ፡ ዘእንበለ ፡ ከመ ፡ ይሠረዉ ፡ ክልኤሆሙ ፡ በማእከለ ፡ ሕዝብ ፡ በዕለት ፡ እንተ ፡ ባቲ ፡ ገብርዋ ፡ ይቅትልዎሙ ።
 
-E não há para esta lei fim de dias, nem perdão algum para ela, senão que sejam arrancados os dois no meio do povo; no dia em que a fizeram, os matem.
+E não há para esta lei fim de dias, nem perdão algum para ela, senão que sejam extirpados os dois no meio do povo; no dia em que a fizeram, os matem.
 
 [Nota J33-N17](#j33-n17)
 
@@ -155,7 +155,7 @@ E tu, Muse, escreve para Esrael, e guardem-na, e não façam como esta coisa, e 
 
 ወንግሮሙ ፡ ዘንተ ፡ ነገረ ፡ ሥርዓት ፡ ሎሙ ፡ ይስምዑ ፡ ወይትዐቀቡ ፡ ወይትናጸሩ ፡ እምኔሆሙ ፡ ወኢይትሐጐሉ ፡ ወኢይሠረዉ ፡ እምድር ። እስመ ፡ ርኩስ ፡ ወሰቆራር ፡ ወንክፈት ፡ ወግማኔ ፡ ኵሎሙ ፡ እለ ፡ ይገብርዋ ፡ በምድር ፡ በቅድመ ፡ አምላክነ ።
 
-E dize-lhes estas palavras da ordenança, a eles, que ouçam e se guardem e se acautelem[?] delas, e não pereçam nem sejam arrancados da terra. Pois [são] impureza, abominação, mancha e contaminação todos os que a fazem na terra, diante do nosso Amlak.
+E dize-lhes estas palavras da ordenança, a eles, que ouçam e se guardem e se acautelem[?] delas, e não pereçam nem sejam extirpados da terra. Pois [são] impureza, abominação, mancha e contaminação todos os que a fazem na terra, diante do nosso Amlak.
 
 [Nota J33-N19](#j33-n19)
 
@@ -269,7 +269,7 @@ CSCO510 p.181-185/PDF198-202, 33:12. ይከን: seja, forma do texto principal; 
 
 ### J33-N13: Julgamento de morte; expiação
 
-CSCO510 p.181-185/PDF198-202, 33:13. ኵነኔ ፡ ሞት: julgamento de morte; ኵነኔ também pode ser o crime que pede a pena (CSCO511 p.222/PDF259: capital offence). ለአስተስርዮ: para fazer expiação. ለተሠርዎቱ: arrancá-lo, como 30:6.
+CSCO510 p.181-185/PDF198-202, 33:13. ኵነኔ ፡ ሞት: julgamento de morte; ኵነኔ também pode ser o crime que pede a pena (CSCO511 p.222/PDF259: capital offence). ለአስተስርዮ: para fazer expiação. ለተሠርዎቱ: extirpá-lo, como 30:6.
 
 <a id="j33-n14"></a>
 

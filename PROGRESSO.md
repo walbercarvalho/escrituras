@@ -392,3 +392,10 @@ Lote da F48, o último do livro. Transcrição dos capítulos 47 a 50 conferida 
 Livro completo em rascunho: prólogo e capítulos 1 a 50, 1307 versículos, 1308 notas, 244 marcas [?] em 208 unidades, 297 retificações vigentes da transcrição, 1258 registros de consulta ao Leslau. [Balanço do livro](05-traducao/jubileus/01-edicao-comparada/balanco.md).
 
 Pendente: aprovação de Walber; 244 dúvidas reservadas para a revisão (F28); aprovação dos nomes; critério para Tosaka.
+
+## Jubileus: revisão F49, 09/12/2026
+
+Escopo A+B+C+D decidido por Walber (F49). [Plano da revisão](PLANO-REVISAO-JUBILEUS.md).
+
+- Frente B, coerência dos termos: feita. 112 trocas em 75 versículos, 11 verbetes do Leslau abertos, glossário atualizado, livro gerado de novo; conferência com 1308 registros e 0 falhas. [Relatório](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/revisao-b-termos.md).
+- Próximo: lote 1-5 (releitura e dúvidas), com parada para Walber.

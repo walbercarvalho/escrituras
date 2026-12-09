@@ -115,7 +115,7 @@ Com circuncisão será circuncidado o nascido da tua casa, e os que compraste co
 
 ወዘኢኮነ ፡ ክሱበ ፡ ሮስ ፡ ዘኢተከስበ ፡ ሥጋ ፡ ቍልፈቱ ፡ በዕለተ ፡ ሳምንት ፡ ትሤሮ ፡ ይእቲ ፡ ነፍስ ፡ እምዘመዳ ፡ እስመ ፡ ኪዳንየ ፡ ነሠተ ።
 
-E o macho que não for circuncidado, que não tiver circuncidada a carne do seu prepúcio no oitavo dia, aquela alma será extirpada da sua parentela, pois violou a minha aliança.
+E o macho que não for circuncidado, que não tiver circuncidada a carne do seu prepúcio no oitavo dia, aquela alma será extirpada da sua família, pois violou a minha aliança.
 
 [Nota J15-N14](#j15-n14)
 

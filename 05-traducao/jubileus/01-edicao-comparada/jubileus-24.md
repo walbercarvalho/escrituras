@@ -187,7 +187,7 @@ E Egziabher apareceu-lhe naquela noite, no início do primeiro mês, e disse-lhe
 
 ወሐነጸ ፡ ህየ ፡ ምሥዋዐ ፡ ዘቀዳሚ ፡ ዘሐነጸ ፡ አብርሃም ፡ አቡሁ ። ወጸውዐ ፡ በስመ ፡ እግዚአብሔር ። ወሦዐ ፡ መሥዋዕተ ፡ ለአምላከ ፡ አብርሃም ፡ አቡሁ ፡
 
-E edificou ali um altar, o primeiro[?] que Abreham, seu pai, edificara; e invocou pelo nome de Egziabher, e ofereceu sacrifício ao Amlak de Abreham, seu pai.
+E construiu ali um altar, o primeiro[?] que Abreham, seu pai, construíra; e invocou pelo nome de Egziabher, e ofereceu sacrifício ao Amlak de Abreham, seu pai.
 
 [Nota J24-N23](#j24-n23)
 
@@ -235,7 +235,7 @@ E Yeshaq amaldiçoou naquele dia os Felsteem, e disse: Maldito [seja] Felsteem p
 
 ወዘአምሠጠ ፡ እምሰይፈ ፡ ፀር ፡ ወእምነ ፡ ኬጥኤም ፡ ይሠርዎሙ ፡ ሕዝብ ፡ ጻድቅ ፡ በኵነኔ ፡ እምታሕተ ፡ ሰማይ ፡ እስመ ፡ ፀረ ፡ ወጸላእተ ፡ ይከውኑ ፡ ለውሉድየ ፡ በመዋዕሊሆሙ ፡ በዲበ ፡ ምድር ፡
 
-E quem escapar da espada do inimigo e dos Keteem, o povo justo os arrancará em julgamento de debaixo do céu; pois serão inimigos e adversários para os meus filhos, nos seus dias sobre a terra.
+E quem escapar da espada do inimigo e dos Keteem, o povo justo os extirpará em julgamento de debaixo do céu; pois serão inimigos e adversários para os meus filhos, nos seus dias sobre a terra.
 
 [Nota J24-N29](#j24-n29)
 
@@ -243,7 +243,7 @@ E quem escapar da espada do inimigo e dos Keteem, o povo justo os arrancará em 
 
 ወአልቦ ፡ ተኀድጎ ፡ ሎሙ ፡ ተረፈ ፡ ወዘይድኅን ፡ አመ ፡ ዕለተ ፡ መዓተ ፡ ኵነኔ ። እስመ ፡ ለሐጕል ፡ ወለሥራዌ ፡ ወለሰስሎ ፡ እምድር ፡ ኵሉ ፡ ዘርአ ፡ ፍልስጥኤም ፡ ወአልቦ ፡ እንከ ፡ ለኵሉ ፡ ክፍቱር ፡ ምንተኒ ፡ ስመ ፡ ዘተረፈ ፡ ወዘርአ ፡ በላዕለ ፡ ምድር ፡
 
-E não lhes será deixado resto nem quem escape no dia da ira do julgamento; pois para a perdição, para o arrancamento e para a remoção da terra [é] toda a descendência dos Felsteem; e não haverá mais para todo Keftur nome algum que reste, nem descendência sobre a terra.
+E não lhes será deixado resto nem quem escape no dia da ira do julgamento; pois para a perdição, para a extirpação e para a remoção da terra [é] toda a descendência dos Felsteem; e não haverá mais para todo Keftur nome algum que reste, nem descendência sobre a terra.
 
 [Nota J24-N30](#j24-n30)
 
@@ -409,7 +409,7 @@ CSCO510 p.132-138/PDF149-155, 24:22. ወአብዝኆ ፡ አበዝኅ: multiplic
 
 ### J24-N23: O altar primeiro
 
-CSCO510 p.132-138/PDF149-155, 24:23. ምሥዋዐ ፡ ዘቀዳሚ ፡ ዘሐነጸ: um altar, o primeiro[?] que Abreham edificara. O CSCO511 p.155/PDF192 lê o altar que Abraham tinha edificado antes: Yeshaq reconstrói o altar de Abreham. As duas leituras ficam. ምሥዋዐ foi retificado contra o impresso. Transcrição corrigida contra o impresso: recebido ምሥዋዕ, impresso ምሥዋዐ; CSCO510 p.136/PDF153, linha 7, ampliação; lema do aparato ምሥዋዐ (ምሥዋዕ ፡ በሀየ 12 38). Última letra ዐ, igual à de ወሦዐ na linha 8: acusativo, um altar. Transcrição corrigida contra o impresso: recebido አቡሁ ።, impresso አቡሁ ፡; CSCO510 p.136/PDF153, linha 9, ampliação. Pontuação: divisor de palavra no fim do versículo, como no impresso.
+CSCO510 p.132-138/PDF149-155, 24:23. ምሥዋዐ ፡ ዘቀዳሚ ፡ ዘሐነጸ: um altar, o primeiro[?] que Abreham construíra. O CSCO511 p.155/PDF192 lê o altar que Abraham tinha construído antes: Yeshaq reconstrói o altar de Abreham. As duas leituras ficam. ምሥዋዐ foi retificado contra o impresso. Transcrição corrigida contra o impresso: recebido ምሥዋዕ, impresso ምሥዋዐ; CSCO510 p.136/PDF153, linha 7, ampliação; lema do aparato ምሥዋዐ (ምሥዋዕ ፡ በሀየ 12 38). Última letra ዐ, igual à de ወሦዐ na linha 8: acusativo, um altar. Transcrição corrigida contra o impresso: recebido አቡሁ ።, impresso አቡሁ ፡; CSCO510 p.136/PDF153, linha 9, ampliação. Pontuação: divisor de palavra no fim do versículo, como no impresso.
 
 <a id="j24-n24"></a>
 
@@ -445,7 +445,7 @@ CSCO510 p.132-138/PDF149-155, 24:28. ዝንጓጔ: escárnio (Leslau zangʷāgʷ
 
 ### J24-N29: Escapar; os arrancará
 
-CSCO510 p.132-138/PDF149-155, 24:29. አምሠጠ: escapar (Leslau ʾamśaṭa p.369/PDF421). ይሠርዎሙ: os arrancará; a grafia serve também ao desejo, que os arranque, leitura do CSCO511 p.157/PDF194, coerente com maldito [seja] e o entregue de 24:28. O latim omite o trecho entre os dois Kittim.
+CSCO510 p.132-138/PDF149-155, 24:29. አምሠጠ: escapar (Leslau ʾamśaṭa p.369/PDF421). ይሠርዎሙ: os extirpará; a grafia serve também ao desejo, que os extirpe, leitura do CSCO511 p.157/PDF194, coerente com maldito [seja] e o entregue de 24:28. O latim omite o trecho entre os dois Kittim.
 
 <a id="j24-n30"></a>
 

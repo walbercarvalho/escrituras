@@ -1,0 +1,684 @@
+[
+ {
+  "unidade": "3:26",
+  "campo": "portugues",
+  "antes": "e os mandou embora do jardim",
+  "depois": "e os despediu do jardim"
+ },
+ {
+  "unidade": "3:26",
+  "campo": "nota",
+  "antes": "Mandou embora mantém fnw",
+  "depois": "Despediu mantém fnw (send away, Leslau fannawa p.163/PDF215), como 17:8"
+ },
+ {
+  "unidade": "3:29",
+  "campo": "portugues",
+  "antes": "E mandou embora do jardim",
+  "depois": "E despediu do jardim"
+ },
+ {
+  "unidade": "37:3",
+  "campo": "portugues",
+  "antes": "meu pai me mandou caçar",
+  "depois": "meu pai me enviou a caçar"
+ },
+ {
+  "unidade": "37:6",
+  "campo": "portugues",
+  "antes": "e mandemos a Aram",
+  "depois": "e enviemos a Aram"
+ },
+ {
+  "unidade": "37:9",
+  "campo": "portugues",
+  "antes": "E mandaram a Aram",
+  "depois": "E enviaram a Aram"
+ },
+ {
+  "unidade": "41:14",
+  "campo": "portugues",
+  "antes": "E Yehuda mandou o cabrito",
+  "depois": "E Yehuda enviou o cabrito"
+ },
+ {
+  "unidade": "41:18",
+  "campo": "portugues",
+  "antes": "ela mandou ao seu sogro",
+  "depois": "ela enviou ao seu sogro"
+ },
+ {
+  "unidade": "42:4",
+  "campo": "portugues",
+  "antes": "e mandou os seus dez filhos",
+  "depois": "e enviou os seus dez filhos"
+ },
+ {
+  "unidade": "42:4",
+  "campo": "portugues",
+  "antes": "mas Benyam não mandou",
+  "depois": "mas Benyam não enviou"
+ },
+ {
+  "unidade": "42:6",
+  "campo": "portugues",
+  "antes": "os nove irmãos dele mandou",
+  "depois": "os nove irmãos dele enviou"
+ },
+ {
+  "unidade": "42:6",
+  "campo": "nota",
+  "antes": "a perda de mandou",
+  "depois": "a perda de enviou"
+ },
+ {
+  "unidade": "42:12",
+  "campo": "portugues",
+  "antes": "temeu mandá-lo",
+  "depois": "temeu enviá-lo",
+  "pendencia": "jubileus-42-pendencias.json"
+ },
+ {
+  "unidade": "42:17",
+  "campo": "portugues",
+  "antes": "se não o mandasse com eles",
+  "depois": "se não o enviasse com eles"
+ },
+ {
+  "unidade": "42:19",
+  "campo": "portugues",
+  "antes": "Manda-o conosco",
+  "depois": "Envia-o conosco"
+ },
+ {
+  "unidade": "42:20",
+  "campo": "portugues",
+  "antes": "E mandou-o com eles",
+  "depois": "E enviou-o com eles",
+  "pendencia": "jubileus-42-pendencias.json"
+ },
+ {
+  "unidade": "42:22",
+  "campo": "portugues",
+  "antes": "E mandou-o para a sua casa",
+  "depois": "E enviou-o para a sua casa"
+ },
+ {
+  "unidade": "42:25",
+  "campo": "portugues",
+  "antes": "e manda-os",
+  "depois": "e envia-os"
+ },
+ {
+  "unidade": "43:18",
+  "campo": "portugues",
+  "antes": "Egziabher mandou-me primeiro",
+  "depois": "Egziabher enviou-me primeiro"
+ },
+ {
+  "unidade": "43:18",
+  "campo": "nota",
+  "antes": "mandou-me primeiro, literal",
+  "depois": "enviou-me primeiro, literal"
+ },
+ {
+  "unidade": "43:22",
+  "campo": "portugues",
+  "antes": "também mandou vestes",
+  "depois": "também enviou vestes"
+ },
+ {
+  "unidade": "43:22",
+  "campo": "portugues",
+  "antes": "e mandou-os",
+  "depois": "e enviou-os"
+ },
+ {
+  "unidade": "43:24",
+  "campo": "portugues",
+  "antes": "os carros que Yosef mandara",
+  "depois": "os carros que Yosef enviara"
+ },
+ {
+  "unidade": "44:9",
+  "campo": "portugues",
+  "antes": "E Esrael mandou adiante",
+  "depois": "E Esrael enviou adiante"
+ },
+ {
+  "unidade": "3:5",
+  "campo": "portugues",
+  "antes": "Edificou carne no lugar dela e edificou a mulher",
+  "depois": "Construiu carne no lugar dela e construiu a mulher"
+ },
+ {
+  "unidade": "3:5",
+  "campo": "nota",
+  "antes": "Mantido edificou nas duas ocorrências",
+  "depois": "Mantido construiu nas duas ocorrências, como ሐነጸ em todo o livro"
+ },
+ {
+  "unidade": "4:9",
+  "campo": "portugues",
+  "antes": "foram edificadas casas",
+  "depois": "foram construídas casas"
+ },
+ {
+  "unidade": "4:9",
+  "campo": "portugues",
+  "antes": "Qayan edificou uma cidade",
+  "depois": "Qayan construiu uma cidade"
+ },
+ {
+  "unidade": "14:22",
+  "campo": "portugues",
+  "antes": "se acaso eu edificar para ti",
+  "depois": "se acaso eu construir para ti"
+ },
+ {
+  "unidade": "24:23",
+  "campo": "portugues",
+  "antes": "E edificou ali um altar",
+  "depois": "E construiu ali um altar",
+  "pendencia": "jubileus-24-pendencias.json"
+ },
+ {
+  "unidade": "24:23",
+  "campo": "portugues",
+  "antes": "seu pai, edificara",
+  "depois": "seu pai, construíra",
+  "pendencia": "jubileus-24-pendencias.json"
+ },
+ {
+  "unidade": "24:23",
+  "campo": "nota",
+  "antes": "que Abreham edificara",
+  "depois": "que Abreham construíra"
+ },
+ {
+  "unidade": "24:23",
+  "campo": "nota",
+  "antes": "que Abraham tinha edificado antes",
+  "depois": "que Abraham tinha construído antes"
+ },
+ {
+  "unidade": "25:21",
+  "campo": "portugues",
+  "antes": "seja edificado o seu santuário",
+  "depois": "seja construído o seu santuário"
+ },
+ {
+  "unidade": "2:31",
+  "campo": "portugues",
+  "antes": "todos os povos e nações",
+  "depois": "todo povo e nações",
+  "pendencia": "jubileus-02-pendencias.json"
+ },
+ {
+  "unidade": "40:8",
+  "campo": "portugues",
+  "antes": "julgava todos os povos da terra",
+  "depois": "julgava todas as nações da terra"
+ },
+ {
+  "unidade": "42:3",
+  "campo": "portugues",
+  "antes": "vendeu aos povos da terra",
+  "depois": "vendeu às nações da terra"
+ },
+ {
+  "unidade": "43:23",
+  "campo": "portugues",
+  "antes": "para todos os povos da terra",
+  "depois": "para todas as nações da terra"
+ },
+ {
+  "unidade": "45:9",
+  "campo": "portugues",
+  "antes": "E Yosef deu aos povos que",
+  "depois": "E Yosef deu às nações que"
+ },
+ {
+  "unidade": "45:9",
+  "campo": "nota",
+  "antes": "ለአሕዛብ: aos povos, plural",
+  "depois": "ለአሕዛብ: às nações, plural, como em todo o livro"
+ },
+ {
+  "unidade": "48:12",
+  "campo": "portugues",
+  "antes": "multidão dos povos do Gebts",
+  "depois": "multidão das nações do Gebts"
+ },
+ {
+  "unidade": "48:12",
+  "campo": "nota",
+  "antes": "dos povos do Gebts, plural",
+  "depois": "das nações do Gebts, plural, como em todo o livro"
+ },
+ {
+  "unidade": "21:22",
+  "campo": "portugues",
+  "antes": "e te arrancará da terra",
+  "depois": "e te extirpará da terra"
+ },
+ {
+  "unidade": "22:20",
+  "campo": "portugues",
+  "antes": "[é] para ser arrancada da terra",
+  "depois": "[é] para ser extirpada da terra"
+ },
+ {
+  "unidade": "24:29",
+  "campo": "portugues",
+  "antes": "o povo justo os arrancará",
+  "depois": "o povo justo os extirpará"
+ },
+ {
+  "unidade": "24:29",
+  "campo": "nota",
+  "antes": "ይሠርዎሙ: os arrancará",
+  "depois": "ይሠርዎሙ: os extirpará"
+ },
+ {
+  "unidade": "24:29",
+  "campo": "nota",
+  "antes": "que os arranque, leitura",
+  "depois": "que os extirpe, leitura"
+ },
+ {
+  "unidade": "24:30",
+  "campo": "portugues",
+  "antes": "para o arrancamento e",
+  "depois": "para a extirpação e"
+ },
+ {
+  "unidade": "30:6",
+  "campo": "portugues",
+  "antes": "para que os arrancassem pela espada",
+  "depois": "para que os extirpassem pela espada"
+ },
+ {
+  "unidade": "30:6",
+  "campo": "nota",
+  "antes": "ይሠርውዎሙ: os arrancassem",
+  "depois": "ይሠርውዎሙ: os extirpassem"
+ },
+ {
+  "unidade": "30:7",
+  "campo": "portugues",
+  "antes": "e seja arrancada de Esrael",
+  "depois": "e seja extirpada de Esrael"
+ },
+ {
+  "unidade": "30:10",
+  "campo": "portugues",
+  "antes": "senão que seja arrancado do meio",
+  "depois": "senão que seja extirpado do meio"
+ },
+ {
+  "unidade": "30:22",
+  "campo": "portugues",
+  "antes": "os que são arrancados da terra",
+  "depois": "os que são extirpados da terra"
+ },
+ {
+  "unidade": "31:17",
+  "campo": "portugues",
+  "antes": "sejam arrancados e pereçam; quem",
+  "depois": "sejam extirpados e pereçam; quem"
+ },
+ {
+  "unidade": "31:17",
+  "campo": "nota",
+  "antes": "sejam arrancados e pereçam; o mesmo par",
+  "depois": "sejam extirpados e pereçam; o mesmo par"
+ },
+ {
+  "unidade": "31:20",
+  "campo": "portugues",
+  "antes": "sejam arrancados e pereçam da terra",
+  "depois": "sejam extirpados e pereçam da terra"
+ },
+ {
+  "unidade": "33:13",
+  "campo": "portugues",
+  "antes": "e arrancá-lo do meio",
+  "depois": "e extirpá-lo do meio"
+ },
+ {
+  "unidade": "33:13",
+  "campo": "nota",
+  "antes": "ለተሠርዎቱ: arrancá-lo",
+  "depois": "ለተሠርዎቱ: extirpá-lo"
+ },
+ {
+  "unidade": "33:17",
+  "campo": "portugues",
+  "antes": "que sejam arrancados os dois",
+  "depois": "que sejam extirpados os dois"
+ },
+ {
+  "unidade": "33:19",
+  "campo": "portugues",
+  "antes": "nem sejam arrancados da terra",
+  "depois": "nem sejam extirpados da terra",
+  "pendencia": "jubileus-33-pendencias.json"
+ },
+ {
+  "unidade": "35:14",
+  "campo": "portugues",
+  "antes": "dos que são arrancados de debaixo",
+  "depois": "dos que são extirpados de debaixo"
+ },
+ {
+  "unidade": "36:6",
+  "campo": "portugues",
+  "antes": "que não será arrancada por",
+  "depois": "que não será extirpada por"
+ },
+ {
+  "unidade": "37:6",
+  "campo": "portugues",
+  "antes": "e arranquemo-lo da terra",
+  "depois": "e extirpemo-lo da terra"
+ },
+ {
+  "unidade": "37:23",
+  "campo": "portugues",
+  "antes": "Sê arrancado tu, e sejam arrancados os teus filhos",
+  "depois": "Sê extirpado tu, e sejam extirpados os teus filhos"
+ },
+ {
+  "unidade": "37:23",
+  "campo": "nota",
+  "antes": "ተሠረው: sê arrancado",
+  "depois": "ተሠረው: sê extirpado"
+ },
+ {
+  "unidade": "41:27",
+  "campo": "portugues",
+  "antes": "e não serão arrancados",
+  "depois": "e não serão extirpados"
+ },
+ {
+  "unidade": "41:27",
+  "campo": "nota",
+  "antes": "ኢይሤረዉ: não serão arrancados",
+  "depois": "ኢይሤረዉ: não serão extirpados"
+ },
+ {
+  "unidade": "49:9",
+  "campo": "portugues",
+  "antes": "seja desarraigado esse homem",
+  "depois": "seja extirpado esse homem"
+ },
+ {
+  "unidade": "49:9",
+  "campo": "nota",
+  "antes": "ይሠረው: seja desarraigado",
+  "depois": "ይሠረው: seja extirpado"
+ },
+ {
+  "unidade": "3:3",
+  "campo": "portugues",
+  "antes": "e não encontrou para si",
+  "depois": "e não achou para si"
+ },
+ {
+  "unidade": "3:3",
+  "campo": "nota",
+  "antes": "ele não encontrou para si",
+  "depois": "ele não achou para si"
+ },
+ {
+  "unidade": "3:3",
+  "campo": "nota",
+  "antes": "não havia quem encontrasse",
+  "depois": "não havia quem achasse"
+ },
+ {
+  "unidade": "3:3",
+  "campo": "nota",
+  "antes": "lê-se não encontrou ninguém",
+  "depois": "lê-se não achou ninguém"
+ },
+ {
+  "unidade": "16:16",
+  "campo": "portugues",
+  "antes": "e encontramos Sara grávida",
+  "depois": "e achamos Sara grávida"
+ },
+ {
+  "unidade": "21:10",
+  "campo": "portugues",
+  "antes": "Pois assim encontrei escrito",
+  "depois": "Pois assim achei escrito",
+  "pendencia": "jubileus-21-pendencias.json"
+ },
+ {
+  "unidade": "23:4",
+  "campo": "portugues",
+  "antes": "tendo ido, encontraram Abreham",
+  "depois": "tendo ido, acharam Abreham"
+ },
+ {
+  "unidade": "23:4",
+  "campo": "nota",
+  "antes": "encontraram o cadáver",
+  "depois": "acharam o cadáver"
+ },
+ {
+  "unidade": "38:5",
+  "campo": "portugues",
+  "antes": "todo o que encontraram diante",
+  "depois": "todo o que acharam diante"
+ },
+ {
+  "unidade": "41:10",
+  "campo": "portugues",
+  "antes": "encontrou-a e tomou-a",
+  "depois": "achou-a e tomou-a"
+ },
+ {
+  "unidade": "3:23",
+  "campo": "portugues",
+  "antes": "e se indignou com ela para sempre. Também se indignou com a mulher",
+  "depois": "e irou-se contra ela para sempre. Também se irou contra a mulher"
+ },
+ {
+  "unidade": "3:23",
+  "campo": "nota",
+  "antes": "tamaʿʿa é indignar-se",
+  "depois": "tamaʿʿa é irar-se, como o nome መዓት, ira"
+ },
+ {
+  "unidade": "5:6",
+  "campo": "portugues",
+  "antes": "indignou-se muito",
+  "depois": "irou-se muito",
+  "pendencia": "jubileus-05-pendencias.json"
+ },
+ {
+  "unidade": "47:12",
+  "campo": "portugues",
+  "antes": "E ele irou-se e indignou-se",
+  "depois": "E ele irou-se e encolerizou-se"
+ },
+ {
+  "unidade": "47:12",
+  "campo": "nota",
+  "antes": "irou-se e indignou-se, dois verbos",
+  "depois": "irou-se e encolerizou-se, dois verbos"
+ },
+ {
+  "unidade": "1:27",
+  "campo": "portugues",
+  "antes": "pelos séculos dos séculos",
+  "depois": "pelas eras das eras"
+ },
+ {
+  "unidade": "31:13",
+  "campo": "portugues",
+  "antes": "o Senhor de todos os séculos, a ti e a teus filhos, por todos os séculos",
+  "depois": "o Senhor de todas as eras, a ti e a teus filhos, por todas as eras"
+ },
+ {
+  "unidade": "31:13",
+  "campo": "nota",
+  "antes": "ዓለማት: séculos",
+  "depois": "ዓለማት: eras"
+ },
+ {
+  "unidade": "31:13",
+  "campo": "nota",
+  "antes": "e o português dá séculos nas duas",
+  "depois": "e o português dá eras nas duas, como em 2:1 e 22:9"
+ },
+ {
+  "unidade": "31:14",
+  "campo": "portugues",
+  "antes": "por todos os séculos",
+  "depois": "por todas as eras"
+ },
+ {
+  "unidade": "31:16",
+  "campo": "portugues",
+  "antes": "por todos os séculos",
+  "depois": "por todas as eras"
+ },
+ {
+  "unidade": "32:21",
+  "campo": "portugues",
+  "antes": "em todos os séculos",
+  "depois": "em todas as eras"
+ },
+ {
+  "unidade": "32:21",
+  "campo": "nota",
+  "antes": "em todos os séculos",
+  "depois": "em todas as eras"
+ },
+ {
+  "unidade": "34:13",
+  "campo": "portugues",
+  "antes": "Uma fera cruel devorou",
+  "depois": "Um animal selvagem cruel devorou"
+ },
+ {
+  "unidade": "34:13",
+  "campo": "nota",
+  "antes": "fera cruel (Leslau",
+  "depois": "animal selvagem cruel (Leslau"
+ },
+ {
+  "unidade": "37:18",
+  "campo": "portugues",
+  "antes": "nem para as feras da terra",
+  "depois": "nem para os animais selvagens da terra",
+  "pendencia": "jubileus-37-pendencias.json"
+ },
+ {
+  "unidade": "44:4",
+  "campo": "portugues",
+  "antes": "para todas as feras, e para os animais,",
+  "depois": "para todos os animais selvagens, e para os animais domésticos,"
+ },
+ {
+  "unidade": "50:12",
+  "campo": "portugues",
+  "antes": "seja fera e ave",
+  "depois": "seja animal selvagem e ave"
+ },
+ {
+  "unidade": "50:12",
+  "campo": "nota",
+  "antes": "አርዌ: fera (ʾarwe",
+  "depois": "አርዌ: animal selvagem (ʾarwe"
+ },
+ {
+  "unidade": "49:1",
+  "campo": "portugues",
+  "antes": "que o imoles antes",
+  "depois": "que o abatas antes"
+ },
+ {
+  "unidade": "49:1",
+  "campo": "nota",
+  "antes": "ጠብሐ: imolar",
+  "depois": "ጠብሐ: abater, como 7:30 e 22:3"
+ },
+ {
+  "unidade": "49:12",
+  "campo": "portugues",
+  "antes": "E não convém imolá-la",
+  "depois": "E não convém abatê-la"
+ },
+ {
+  "unidade": "49:12",
+  "campo": "nota",
+  "antes": "o seu imolar",
+  "depois": "o seu abater"
+ },
+ {
+  "unidade": "49:18",
+  "campo": "portugues",
+  "antes": "e imolem-na diante",
+  "depois": "e abatam-na diante"
+ },
+ {
+  "unidade": "49:19",
+  "campo": "portugues",
+  "antes": "e imolem a Paska",
+  "depois": "e abatam a Paska"
+ },
+ {
+  "unidade": "49:19",
+  "campo": "nota",
+  "antes": "vão e imolem",
+  "depois": "vão e abatam"
+ },
+ {
+  "unidade": "43:12",
+  "campo": "portugues",
+  "antes": "e abateremos o nosso pai",
+  "depois": "e prostraremos o nosso pai"
+ },
+ {
+  "unidade": "43:12",
+  "campo": "nota",
+  "antes": "ንቀጽዕ: abateremos",
+  "depois": "ንቀጽዕ: prostraremos"
+ },
+ {
+  "unidade": "15:14",
+  "campo": "portugues",
+  "antes": "extirpada da sua parentela",
+  "depois": "extirpada da sua família"
+ },
+ {
+  "unidade": "25:5",
+  "campo": "portugues",
+  "antes": "e da minha parentela",
+  "depois": "e da minha linhagem"
+ },
+ {
+  "unidade": "25:5",
+  "campo": "nota",
+  "antes": "ትዝምድ: parentela",
+  "depois": "ትዝምድ: linhagem, como 4:18 e 39:2"
+ },
+ {
+  "unidade": "8:20",
+  "campo": "portugues",
+  "antes": "o Amlak dos amlaks",
+  "depois": "o Amlak dos deuses",
+  "pendencia": "jubileus-08-pendencias.json"
+ },
+ {
+  "unidade": "23:1",
+  "campo": "portugues",
+  "antes": "o Amlak dos amlaks",
+  "depois": "o Amlak dos deuses"
+ }
+]

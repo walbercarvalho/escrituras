@@ -68,7 +68,7 @@
     {
       "unidade": "42:3",
       "geez": "ወመጽኡ ፡ ግብጽ ፡ ኀበ ፡ ዮሴፍ ፡ ከመ ፡ የሀቦሙ ፡ ሲሲተ ፡ ወከሠተ ፡ መዛግብተ ፡ ኀበ ፡ ሀሎ ፡ ሥርናይ ፡ ዘቀዳሚ ፡ ዓመት ፡ ወሤጠ ፡ ለአሕዛበ ፡ ምድር ፡ በወርቅ ።",
-      "portugues": "E vieram [os do] Gebts a Yosef para que lhes desse alimento; e ele abriu os depósitos onde estava o trigo do primeiro ano e vendeu aos povos da terra por ouro.",
+      "portugues": "E vieram [os do] Gebts a Yosef para que lhes desse alimento; e ele abriu os depósitos onde estava o trigo do primeiro ano e vendeu às nações da terra por ouro.",
       "nota_id": "J42-N03",
       "nota_titulo": "Depósitos; ouro",
       "nota": "CSCO510 p.220-224/PDF237-241, 42:3. መዛግብት: depósitos (Leslau mazgab p.633/PDF685: treasury, storehouse, granary, barn), da raiz de ዘገበ, armazenar (40:4). ወርቅ: ouro, também dinheiro; o inglês dá money (CSCO511 p.277/PDF314); o português mantém ouro, como nos capítulos anteriores. ግብጽ como sujeito plural: [os do] Gebts.",
@@ -78,7 +78,7 @@
     {
       "unidade": "42:4",
       "geez": "ወሰምዐ ፡ ያዕቆብ ፡ ከመ ፡ ቦቱ ፡ ሲሲተ ፡ ውስተ ፡ ግብጽ ፡ ወፈነወ ፡ ዐሠርተ ፡ ደቆ ፡ ከመ ፡ ይንሥኡ ፡ ሎቱ ፡ ሲሲተ ፡ በግብጽ ፡ ወብንያምሃሰ ፡ ኢፈነወ ። ወበጽሑ ፡ ምስለ ፡ ዘየሐውር ፡",
-      "portugues": "E Yaaqob ouviu que havia alimento no Gebts, e mandou os seus dez filhos para que tomassem para ele alimento no Gebts; mas Benyam não mandou. E chegaram com os que iam.",
+      "portugues": "E Yaaqob ouviu que havia alimento no Gebts, e enviou os seus dez filhos para que tomassem para ele alimento no Gebts; mas Benyam não enviou. E chegaram com os que iam.",
       "nota_id": "J42-N04",
       "nota_titulo": "Ouviu; filhos; com os que iam",
       "nota": "CSCO510 p.220-224/PDF237-241, 42:4. ሰምዐ: ouviu; só a Bíblia etíope de Gn 42:1 tem ouvir, e o latim audiuit mostra que a leitura já estava no grego de Jubileus (CSCO511 p.277/PDF314). ደቆ: os seus filhos (Leslau daqq p.140/PDF192: little ones, children, sons, servant(s)); variação por contexto já registrada no glossário (filhos em 30:12, moços em 38:5). O latim abre o versículo com uma frase sobre a fome em Kanaan (cf. Gn 41:57b), que Charles inseriu no etíope; o texto de trabalho não a tem. ዘየሐውር: os que iam, singular coletivo como nos manuscritos. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
@@ -99,10 +99,10 @@
     {
       "unidade": "42:6",
       "geez": "ወእምዝ ፡ ፈትሖሙ ፡ ወአቀመ ፡ ስምዖንሃ ፡ ባሕቲቶ ፡ ወተስዐተ ፡ አኀዊሁ ፡ ፈነወ ፡",
-      "portugues": "E depois soltou-os, e reteve Semon só, e os nove irmãos dele mandou.",
+      "portugues": "E depois soltou-os, e reteve Semon só, e os nove irmãos dele enviou.",
       "nota_id": "J42-N06",
       "nota_titulo": "Soltou-os; reteve Semon",
-      "nota": "CSCO510 p.220-224/PDF237-241, 42:6. ፈትሖሙ: soltou-os, o texto etíope. O latim lê mandando, chamou-os, e o CSCO511 p.278/PDF315 propõe que o etíope venha de dois erros gregos (soltar por chamar, e a perda de mandou); a hipótese não entra no texto. O latim acrescenta que Yosef amarrou Semon, como Gn 42:24.",
+      "nota": "CSCO510 p.220-224/PDF237-241, 42:6. ፈትሖሙ: soltou-os, o texto etíope. O latim lê mandando, chamou-os, e o CSCO511 p.278/PDF315 propõe que o etíope venha de dois erros gregos (soltar por chamar, e a perda de enviou); a hipótese não entra no texto. O latim acrescenta que Yosef amarrou Semon, como Gn 42:24.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.220-224/PDF237-241; Ran HaCohen F35, retificações em trabalho"
     },
@@ -159,7 +159,7 @@
     {
       "unidade": "42:12",
       "geez": "እስመ ፡ ርእየ ፡ ከመ ፡ ገብአ ፡ ወርቆሙ ፡ ኵሉ ፡ በዕቈሪሁ ፡ ወበዝ ፡ ፈርሀ ፡ ፈንዎቶ ።",
-      "portugues": "Pois viu que o ouro deles voltara todo[?] na sua bolsa, e por isso temeu mandá-lo.",
+      "portugues": "Pois viu que o ouro deles voltara todo[?] na sua bolsa, e por isso temeu enviá-lo.",
       "nota_id": "J42-N12",
       "nota_titulo": "Todo ou cada um; bolsa",
       "nota": "CSCO510 p.220-224/PDF237-241, 42:12. ኵሉ: todo, ou cada um. O primeiro português leu a palavra das duas maneiras ao mesmo tempo. O CSCO511 p.280-281/PDF317-318 liga ኵሉ ao sufixo singular de bolsa, cada um na sua bolsa, e lembra que Dillmann, Goldmann e Berger leram todo o dinheiro deles; Charles emendou para ለኵሉ. O texto fica com a ordem do ge'ez, com [?]. ዕቈር: bolsa (Leslau ʿəqʷər p.68/PDF120: bundle, sack, bag); sufixo singular, que só o latim muda para deles. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
@@ -210,7 +210,7 @@
     {
       "unidade": "42:17",
       "geez": "ወርእየ ፡ እስራኤል ፡ ከመ ፡ እመ ፡ ኢፈነዎ ፡ ምስሌሆሙ ፡ ይትሐጐሉ ፡ ኵሎሙ ፡ እምቅድመ ፡ ዐባር ።",
-      "portugues": "E Esrael viu que, se não o mandasse com eles, pereceriam todos diante da fome.",
+      "portugues": "E Esrael viu que, se não o enviasse com eles, pereceriam todos diante da fome.",
       "nota_id": "J42-N17",
       "nota_titulo": "Sem escolha difícil",
       "nota": "CSCO510 p.220-224/PDF237-241, 42:17. Comparado com o apoio CSCO511 p.276-283/PDF313-320: sem diferença de sentido que pedisse ajuste.",
@@ -230,7 +230,7 @@
     {
       "unidade": "42:19",
       "geez": "ወቀርበ ፡ ይሁዳ ፡ ወይቤ ፡ ፈንዎ ፡ ምስሌነ ፡ ወለእመ ፡ ኢያግባእክዎ ፡ ለከ ፡ እቡሰ ፡ እኩን ፡ በቅድሜከ ፡ ኵሎ ፡ መዋዕለ ፡ ሕይወትየ ።",
-      "portugues": "E Yehuda aproximou-se e disse: Manda-o conosco; e, se não to fizer voltar, transgressor seja eu diante de ti todos os dias da minha vida.",
+      "portugues": "E Yehuda aproximou-se e disse: Envia-o conosco; e, se não to fizer voltar, transgressor seja eu diante de ti todos os dias da minha vida.",
       "nota_id": "J42-N19",
       "nota_titulo": "Transgressor",
       "nota": "CSCO510 p.220-224/PDF237-241, 42:19. እቡሰ: transgressor (Leslau ʾəbbus p.5/PDF57: wicked, criminal, who acts wrongly, sinner), da família de አበሰ, transgredir, como o glossário; o inglês dá let me be guilty. ምስሌነ: conosco; manuscritos tardios trazem comigo, como Gn 43:8 (CSCO511 p.282/PDF319).",
@@ -241,7 +241,7 @@
       "unidade": "42:20",
       "geez": "ወፈነዎ ፡ ምስሌሆሙ ፡ በካልእ ፡ ዓመት ፡ ዘዝ ፡ ሱባዔ ፡ በሠርቀ ፡ ወርኅ ፡ ወበጽሑ ፡ ብሔረ ፡ ግብጽ ፡ ምስለ ፡ ኵሎሙ ፡ እለ ፡ የሐውሩ ፡ ወአምኃሆሙ ፡ ውስተ ፡ እደዊሆሙ ፡ ማየ ፡ ልብን ፡ ወከርካዕ ፡ ወጤሬቤንቶስ ፡ ወጸቃውዐ ፡ መዓር ፡",
       "geez_recebido": "ወፈነዎ ፡ ምስሌሆሙ ፡ በካልእ ፡ ዓመት ፡ ዘዝ ፡ ሱባዔ ፡ በሠርቀ ፡ ወርኅ ፡ ወበጽሑ ፡ ብሔረ ፡ ግብጽ ፡ ምስለ ፡ ኵሎሙ ፡ እለ ፡ የሐውሩ ፡ ወአምኃሆሙ ፡ ውስተ ፡ እደዊሆሙ ፡ ማየ ፡ ልብን ፡ ወከርካዕ ፡ ወጤሬቤንቶስ ፡ ወጸቃውዐ ፡ መዓር ።",
-      "portugues": "E mandou-o com eles no segundo ano desta semana, no início do mês[?], e chegaram à região do Gebts com todos os que iam, e os presentes deles nas mãos deles: estacte[?], e amêndoas, e terebinto, e favo de mel.",
+      "portugues": "E enviou-o com eles no segundo ano desta semana, no início do mês[?], e chegaram à região do Gebts com todos os que iam, e os presentes deles nas mãos deles: estacte[?], e amêndoas, e terebinto, e favo de mel.",
       "nota_id": "J42-N20",
       "nota_titulo": "Início do mês; presentes; estacte; amêndoas; terebinto; favo de mel",
       "nota": "CSCO510 p.220-224/PDF237-241, 42:20. በሠርቀ ፡ ወርኅ: no início do mês[?], com a marca do glossário. አምኃ: presentes (Leslau ʾamməḫā p.23/PDF75: gift offered out of respect, present). ማየ ፡ ልብን: estacte[?], como o glossário; a mesma expressão está em 3:27 e 16:24 (CSCO511 p.282/PDF319). ከርካዕ: amêndoas (Leslau karkāʿ p.291/PDF343: almond, walnut, nut; almond vem primeiro). ጤሬቤንቶስ: terebinto (ṭarbentos e variantes p.597/PDF649: terebinth, do grego terebinthos); o inglês entende o fruto, terebinth nuts. ጸቃውዐ ፡ መዓር: favo de mel (ṣaqāwəʿ p.562/PDF614: honey dropped from the comb, honeycomb; ṣaqāwəʿa maʿār, honeycomb); o inglês dá pure honey, e o CSCO511 diz que a palavra tem matiz de algo puro, que escorre, sem paralelo em Gn 43:11. Divisor final pelo impresso. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido መዓር ።, impresso መዓር ፡; CSCO510 p.223/PDF240, linha 13, ampliação a 7x. Pontuação: divisor de palavra no fim do versículo, como no impresso.",
@@ -261,7 +261,7 @@
     {
       "unidade": "42:22",
       "geez": "ወፈነዎ ፡ ውስተ ፡ ቤቱ ፡ ወስምዖንሃኒ ፡ አውጽአ ፡ ሎሙ ። ወገብረ ፡ ሎሙ ፡ ምሳሐ ፡ ወአቅረቡ ፡ ሎቱ ፡ አመኃሁ ፡ ዘአምጽኡ ፡ በእደዊሆሙ ።",
-      "portugues": "E mandou-o para a sua casa, e Semon também lhes fez sair. E fez-lhes um banquete, e apresentaram-lhe os presentes dele, que trouxeram nas mãos deles.",
+      "portugues": "E enviou-o para a sua casa, e Semon também lhes fez sair. E fez-lhes um banquete, e apresentaram-lhe os presentes dele, que trouxeram nas mãos deles.",
       "nota_id": "J42-N22",
       "nota_titulo": "Banquete; presentes dele",
       "nota": "CSCO510 p.220-224/PDF237-241, 42:22. ምሳሐ: banquete (Leslau məsāḥ p.364/PDF416: meal, midday meal, dinner, banquet). አመኃሁ: os presentes dele, sufixo masculino singular, os presentes destinados a Yosef; grafia com መ do አምኃ de 42:20. ወስምዖንሃኒ: e Semon também. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
@@ -292,7 +292,7 @@
       "unidade": "42:25",
       "geez": "ወኀለየ ፡ ዮሴፍ ፡ ኅሊና ፡ በዘ ፡ ያአምር ፡ ኅሊናሆሙ ፡ እመቦ ፡ ኅሊና ፡ ሰላም ፡ በበይናቲሆሙ ። ወይቤሎ ፡ ለብእሲ ፡ ዘላዕለ ፡ ቤቱ ፡ ምላእ ፡ ሎሙ ፡ ኵሎ ፡ አሕስሊሆሙ ፡ እክለ ፡ ወወርቆሙኒ ፡ አግብእ ፡ ሎሙ ፡ ማእከለ ፡ መዋዲቶሙ ፡ ወኮራ ፡ በዘ ፡ እሰቲ ፡ ደይ ፡ ውስተ ፡ ሐስለ ፡ ዘይንእስ ፡ ኮራ ፡ ብሩር ፡ ወፈንዎሙ ።",
       "geez_recebido": "ወኀለየ ፡ ዮሴፍ ፡ ኅሊና ፡ በዘ ፡ ያአምር ፡ ኅሊናሆሙ ፡ እመቦ ፡ ኅሊና ፡ ሰላም ፡ በበይናቲሆሙ ። ወይቤሎ ፡ ለብእሲ ፡ ዘላዕለ ፡ ቤቱ ፡ ምላእ ፡ ሎሙ ፡ ኵሎ ፡ አሕስሊሆሙ ፡ እክለ ፡ ወወርቆሙኒ ፡ አግብእ ፡ ሎሙ ፡ ማእከለ ፡ መዋዲቶሙ ፡ ወኮራ ፡ በዘ ፡ እሰቲ ፡ ደይ ፡ ውስተ ፡ ዘይንእስ ፡ ብሩር ፡ ወፈንዎሙ ።",
-      "portugues": "E Yosef pensou um pensamento pelo qual conhecesse o pensamento deles, se havia pensamento de paz entre eles. E disse ao homem que [estava] sobre a sua casa: Enche-lhes todos os sacos deles de mantimento, e o ouro deles também faze-lhes voltar no meio das suas vasilhas, e a taça em que eu bebo põe no saco do menor, a taça de prata; e manda-os.",
+      "portugues": "E Yosef pensou um pensamento pelo qual conhecesse o pensamento deles, se havia pensamento de paz entre eles. E disse ao homem que [estava] sobre a sua casa: Enche-lhes todos os sacos deles de mantimento, e o ouro deles também faze-lhes voltar no meio das suas vasilhas, e a taça em que eu bebo põe no saco do menor, a taça de prata; e envia-os.",
       "nota_id": "J42-N25",
       "nota_titulo": "Pensamento; mantimento; vasilhas; taça",
       "nota": "CSCO510 p.220-224/PDF237-241, 42:25. ኀለየ ፡ ኅሊና: pensou um pensamento, verbo e nome da mesma raiz, repetidos três vezes no versículo como no ge'ez. እክል: mantimento (Leslau ʾəkl p.15/PDF67: food, bread, corn, grain). መዋዲቶሙ: as suas vasilhas (mawādit, plural de mudāy, p.605/PDF657: vase, receptacle, vessel, box, basket); o primeiro português pôs cargas[?]. ኮራ: taça (korā p.289/PDF341: cup, bowl, jar). ሐስለ e o segundo ኮራ estão no impresso; a transcrição recebida os omitia. A forma sem sufixo de ኮራ é a dos manuscritos 20 25 42 47 58, que o CSCO511 p.283/PDF320 julga original. Em que eu bebo não tem paralelo em Gn 44:2. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ውስተ ፡ ዘይንእስ ፡ ብሩር, impresso ውስተ ፡ ሐስለ ፡ ዘይንእስ ፡ ኮራ ፡ ብሩር; CSCO510 p.224/PDF241, linha 9, ampliação a 5x pelo leitor auxiliar e a 4x pelo tradutor; lemas do aparato ሐስለ (አሕስለ 20; ሐስል 38 58) e ኮራ² (om. 20 25). Duas palavras puladas, ambas lemas do aparato.",

@@ -1,0 +1,959 @@
+<meta charset="utf-8">
+<title>Plano da revisão de Jubileus</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&family=Poppins:wght@400;500;600&display=swap">
+<style>
+/* Modelo "Plano em etapas" do Walber (CLAUDE.md global). Para um projeto novo, troque só o bloco DADOS no script.
+   Layout: uma coluna; resumo, linha do tempo em escala (previsto e real), filtros, tabela, otimizações, lições.
+   Identidade do Claude: fundo claro quente, texto quase preto, laranja de acento, azul e verde de apoio. */
+:root {
+  --bg: #faf9f5;
+  --surface: #ffffff;
+  --sunk: #f0eee6;
+  --line: #e8e6dc;
+  --fg: #141413;
+  --muted: #6e6c64;
+  --faint: #b0aea5;
+  --claude: #d97757;
+  --walber: #6a9bcc;
+  --both: #788c5d;
+  --soft: #f6e4dc;
+  --over: #b8572f;
+  --under: #5f7346;
+  --l0: #d97757; --l1: #e3a817; --l2: #8b63b5; --l3: #2f8f73;
+  --ink: #141413; --pin: #d43d3d; --mapa: #fdfcf9;
+  --map: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --ui: "Poppins", Arial, system-ui, sans-serif;
+  --text: "Lora", Georgia, serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #141413; --surface: #1d1d1b; --sunk: #232320; --line: #34332f; --fg: #faf9f5; --muted: #b0aea5;
+    --faint: #6e6c64; --claude: #e08766; --walber: #7fa9d6; --both: #8fa372; --soft: #3a2a23;
+    --over: #ec9a78; --under: #a5bb84; --l0: #e08766; --l1: #f0bd3c; --l2: #a885d0; --l3: #4fb393; --ink: #0d0d0c; --pin: #ef5b52; --mapa: #191917; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #141413; --surface: #1d1d1b; --sunk: #232320; --line: #34332f; --fg: #faf9f5; --muted: #b0aea5;
+  --faint: #6e6c64; --claude: #e08766; --walber: #7fa9d6; --both: #8fa372; --soft: #3a2a23;
+  --over: #ec9a78; --under: #a5bb84; --l0: #e08766; --l1: #f0bd3c; --l2: #a885d0; --l3: #4fb393; --ink: #0d0d0c; --pin: #ef5b52; --mapa: #191917; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--fg); font-family: var(--text); font-size: 16px; line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 40px 64px;
+}
+main { max-width: 1120px; margin: 0 auto; display: grid; gap: 36px; }
+h1, h2, h3 { font-family: var(--ui); }
+.kicker { font-family: var(--ui); font-size: 13px; font-weight: 500; color: var(--claude); }
+.topo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; }
+.tema { display: inline-flex; background: var(--sunk); border: 1px solid var(--line); border-radius: 99px; padding: 3px; gap: 2px; }
+.tema button { border: 0; background: transparent; color: var(--muted); width: 34px; height: 30px; border-radius: 99px; cursor: pointer; display: grid; place-items: center; padding: 0; }
+.tema svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.tema svg .cheio { fill: currentColor; stroke: none; }
+.tema button:hover { color: var(--fg); }
+.tema button[aria-pressed="true"] { background: var(--surface); color: var(--fg); box-shadow: 0 1px 2px rgba(20, 20, 19, .12); }
+.tema button:focus-visible { outline: 2px solid var(--claude); outline-offset: 1px; }
+h1 { font-size: clamp(28px, 4.2vw, 40px); font-weight: 600; line-height: 1.15; margin: 6px 0 10px; text-wrap: balance; letter-spacing: -.01em; }
+h2 { font-size: 20px; font-weight: 600; margin: 0; }
+.lede { color: var(--muted); max-width: 64ch; margin: 0; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; display: grid; gap: 2px; align-content: start; }
+.card b { font-family: var(--ui); font-size: 24px; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
+.card span { font-family: var(--ui); font-size: 13px; color: var(--muted); }
+.card.accent b { color: var(--claude); }
+.block { display: grid; gap: 16px; min-width: 0; }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; }
+.hint { font-family: var(--ui); font-size: 13px; color: var(--muted); margin: 0; }
+.toolbar { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; }
+.group { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.group > span { font-family: var(--ui); font-size: 12px; color: var(--muted); margin-right: 4px; }
+.chip {
+  font-family: var(--ui); font-size: 13px; padding: 6px 12px; border-radius: 99px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--surface); color: var(--fg); display: inline-flex; align-items: center; gap: 7px;
+}
+.chip:hover { border-color: var(--faint); }
+.chip[aria-pressed="true"] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.chip:focus-visible, .seg:focus-visible, tr:focus-visible { outline: 2px solid var(--claude); outline-offset: 2px; }
+.dot { width: 10px; height: 10px; border-radius: 3px; display: inline-block; flex: none; }
+.d-c { background: var(--claude); } .d-w { background: var(--walber); } .d-b { background: var(--both); }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 18px 18px 10px; min-width: 0; }
+.scroll { overflow-x: auto; }
+#linha { display: block; min-width: 980px; width: 100%; height: auto; }
+#linha .ponto { fill: var(--line); }
+#linha .tick { fill: var(--muted); font-family: var(--ui); font-size: 11px; }
+#linha .grid { stroke: var(--line); stroke-width: 1; stroke-dasharray: 2 6; }
+#linha .rot { fill: var(--fg); font-family: var(--map); font-size: 13px; font-weight: 700; }
+#linha .bullet-linha { fill: #ffffff; font-family: var(--map); font-size: 17px; font-weight: 700; }
+#linha .trilho { stroke-width: 13; stroke-linecap: round; }
+#linha .ramal { fill: none; stroke-width: 13; stroke-linecap: round; stroke-linejoin: round; }
+#linha .ramal.feita, #linha .seg.feita .trilho { opacity: .3; }
+#linha .espera { stroke-width: 4; stroke-dasharray: 1 7; stroke-linecap: round; opacity: .7; }
+#linha .estacao, .legenda .estacao { fill: #ffffff; stroke: var(--ink); stroke-width: 3; }
+#linha .pilula, .legenda .pilula { fill: #ffffff; stroke: var(--ink); stroke-width: 3; }
+#linha .pilula.feita { opacity: .55; }
+#linha .terminal { fill: var(--ink); }
+#linha .terminal-miolo { fill: #ffffff; }
+#linha .fim-txt { fill: var(--fg); font-family: var(--map); font-size: 14px; font-weight: 700; }
+#linha .anel, .legenda .anel { fill: none; stroke: var(--claude); stroke-width: 2.2; stroke-dasharray: 3 3; }
+#linha .bullet { stroke: var(--surface); stroke-width: 1.5; }
+#linha .bullet-num, .legenda .bullet-num { fill: #ffffff; font-family: var(--map); font-size: 9.5px; font-weight: 700; }
+#linha .lbl { fill: var(--fg); font-family: var(--map); font-size: 12.5px; font-weight: 700; }
+#linha .lbl .tm { fill: var(--muted); font-weight: 400; font-size: 11.5px; }
+#linha .seg { cursor: pointer; transition: opacity .15s; }
+#linha .seg.feita .rotulo { opacity: .55; }
+#linha .seg.next .estacao { stroke: var(--claude); stroke-width: 3.5; }
+#linha .dim { opacity: .12; }
+#linha .hot .trilho { stroke-width: 17; }
+#linha .hot .lbl { fill: var(--claude); }
+#linha .agora { stroke: var(--pin); stroke-width: 1.5; stroke-dasharray: 3 4; opacity: .6; }
+#linha .pin-gota, .legenda .pin-gota { fill: var(--pin); }
+#linha .pin-miolo, .legenda .pin-miolo { fill: #ffffff; }
+#linha .pin-pulso { fill: none; stroke: var(--pin); stroke-width: 2; transform-box: fill-box; transform-origin: center; animation: pulso 2.4s ease-out infinite; }
+#linha .aqui { fill: var(--pin); font-family: var(--map); font-size: 12.5px; font-weight: 700; }
+@keyframes pulso { 0% { transform: scale(.6); opacity: .9; } 100% { transform: scale(2.4); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { #linha .pin-pulso { animation: none; opacity: .5; } }
+.mapa-painel { background: var(--mapa); }
+.legenda { list-style: none; margin: 6px 0 4px; padding: 12px 4px 0; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 8px 22px; font-family: var(--ui); font-size: 12.5px; color: var(--muted); }
+.legenda li { display: inline-flex; align-items: center; gap: 8px; }
+.legenda svg { width: 34px; height: 22px; flex: none; overflow: visible; }
+.tip {
+  font-family: var(--ui); font-size: 13px; background: var(--sunk); border: 1px solid var(--line); border-radius: 12px;
+  padding: 10px 14px; min-height: 64px; display: grid; gap: 2px; color: var(--muted);
+}
+.tip b { color: var(--fg); font-weight: 600; font-size: 14px; }
+table { border-collapse: separate; border-spacing: 0; width: 100%; min-width: 1040px; font-size: 14.5px; }
+th { font-family: var(--ui); font-size: 12px; font-weight: 500; color: var(--muted); text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+td { padding: 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+tbody tr { transition: background .12s; }
+tbody tr.hot { background: var(--soft); }
+td.n { font-family: var(--ui); color: var(--muted); font-variant-numeric: tabular-nums; }
+td.task { font-weight: 500; min-width: 210px; }
+td.t, td.k { font-family: var(--ui); font-size: 13px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+td.pq { color: var(--muted); font-size: 14px; min-width: 200px; }
+.pill { font-family: var(--ui); font-size: 12px; padding: 2px 9px; border-radius: 99px; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; border: 1px solid var(--line); }
+.st-feita { color: var(--muted); }
+.st-andamento { border-color: var(--claude); color: var(--claude); }
+.st-proxima { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.st-pendente { color: var(--muted); }
+.model { font-family: var(--ui); font-size: 13px; }
+.model.opus { color: var(--claude); font-weight: 600; }
+.model.fable { color: var(--both); font-weight: 600; }
+.desvio { font-family: var(--ui); font-size: 12px; font-weight: 600; white-space: nowrap; }
+.desvio.mais { color: var(--over); } .desvio.menos { color: var(--under); }
+tr.feita td.task { color: var(--muted); }
+.grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; }
+.grid3 article { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; display: grid; gap: 6px; align-content: start; }
+.grid3 h3 { font-size: 15px; font-weight: 600; margin: 0; line-height: 1.35; }
+.grid3 p { margin: 0; color: var(--muted); font-size: 14.5px; }
+.tag { font-family: var(--ui); font-size: 12px; color: var(--both); font-weight: 500; }
+.licao .tag { color: var(--claude); }
+.licao .mudou { color: var(--fg); font-size: 14px; }
+.licao .mudou::before { content: "O que mudou: "; font-family: var(--ui); font-size: 12px; font-weight: 600; color: var(--both); }
+.vazio { font-family: var(--ui); font-size: 14px; color: var(--muted); background: var(--sunk); border: 1px dashed var(--line); border-radius: 14px; padding: 16px 18px; margin: 0; }
+code { font-family: Consolas, "Courier New", monospace; font-size: .9em; background: var(--sunk); padding: 1px 5px; border-radius: 5px; }
+footer { font-family: var(--ui); font-size: 12.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 16px; }
+.sessao { font-family: var(--ui); font-size: 11.5px; color: var(--claude); border: 1px dashed var(--claude); border-radius: 99px; padding: 0 8px; margin-left: 6px; white-space: nowrap; font-weight: 500; }
+.etapas { display: flex; flex-wrap: wrap; gap: 4px; }
+.etapas span { font-family: var(--ui); font-size: 12px; background: var(--sunk); border: 1px solid var(--line); border-radius: 6px; padding: 0 6px; font-variant-numeric: tabular-nums; }
+.tipo { font-family: var(--ui); font-size: 12px; color: var(--muted); white-space: nowrap; }
+td.ferr { font-weight: 500; white-space: nowrap; }
+.reco .tag { color: var(--walber); }
+.reco .como { color: var(--fg); font-size: 14px; }
+.reco .como::before { content: "Como: "; font-family: var(--ui); font-size: 12px; font-weight: 600; color: var(--walber); }
+.resumo { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
+.rc { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; display: grid; gap: 12px; align-content: start; min-width: 0; }
+.rc-tempo { grid-column: span 4; } .rc-quem { grid-column: span 2; }
+.rc-prog { grid-column: span 2; } .rc-tok { grid-column: span 4; }
+@media (max-width: 860px) { .rc-tempo, .rc-quem, .rc-prog, .rc-tok { grid-column: span 6; } }
+.rc-cab { display: flex; align-items: center; gap: 10px; }
+.rc-ico { width: 32px; height: 32px; border-radius: 10px; background: var(--soft); color: var(--claude); display: grid; place-items: center; flex: none; }
+.rc-ico svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.rc-tit { font-family: var(--ui); font-size: 13.5px; font-weight: 500; color: var(--muted); }
+.rc-big { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.rc-big b { font-family: var(--ui); font-size: 30px; font-weight: 600; letter-spacing: -.02em; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.rc-tempo .rc-big b { color: var(--claude); }
+.rc-big span { font-family: var(--ui); font-size: 13px; color: var(--muted); }
+.rc-linha { display: grid; grid-template-columns: 88px minmax(0, 1fr) 64px; align-items: center; gap: 10px; }
+.rc-rot, .rc-val { font-family: var(--ui); font-size: 12.5px; color: var(--muted); }
+.rc-val { text-align: right; color: var(--fg); font-weight: 500; font-variant-numeric: tabular-nums; }
+.rc-trilho { height: 12px; background: var(--sunk); border-radius: 99px; overflow: hidden; }
+.rc-barra { height: 100%; border-radius: 99px; }
+.b-acc { background: var(--claude); } .b-mut { background: var(--faint); }
+.rc-badge { justify-self: start; font-family: var(--ui); font-size: 12px; font-weight: 500; padding: 3px 10px; border-radius: 99px; background: var(--sunk); color: var(--muted); }
+.rc-badge.ok { color: var(--under); background: color-mix(in srgb, var(--under) 14%, transparent); }
+.rc-badge.alerta { color: var(--over); background: color-mix(in srgb, var(--over) 14%, transparent); }
+.rc-quem-corpo { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; }
+.rc-roda { position: relative; width: 116px; height: 116px; flex: none; }
+.rc-rosca { width: 100%; height: 100%; }
+.rc-rosca circle { fill: none; stroke-width: 13; }
+.rosca-fundo { stroke: var(--sunk); }
+.rosca-c { stroke: var(--claude); } .rosca-w { stroke: var(--walber); } .rosca-b { stroke: var(--both); }
+.rc-meio { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; }
+.rc-meio b { font-family: var(--ui); font-size: 17px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.rc-meio span { font-family: var(--ui); font-size: 10.5px; color: var(--muted); }
+.rc-leg { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-family: var(--ui); font-size: 12.5px; }
+.rc-leg li { display: grid; grid-template-columns: 12px auto auto; align-items: center; gap: 8px; }
+.rc-leg b { font-weight: 500; font-variant-numeric: tabular-nums; }
+.rc-leg span { color: var(--muted); }
+.rc-leg-lin { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.rc-pips { display: flex; flex-wrap: wrap; gap: 5px; }
+.pip { width: 14px; height: 14px; border-radius: 4px; border: 1.5px solid var(--line); background: transparent; }
+.pip.feita.q-c { background: var(--claude); border-color: var(--claude); }
+.pip.feita.q-w { background: var(--walber); border-color: var(--walber); }
+.pip.feita.q-b { background: var(--both); border-color: var(--both); }
+.pip.proxima, .pip.andamento { border: 2px solid var(--fg); }
+.rc-nota { margin: 0; font-family: var(--ui); font-size: 12.5px; color: var(--muted); }
+.rc-pilha { display: flex; height: 18px; border-radius: 99px; overflow: hidden; background: var(--sunk); gap: 2px; }
+.pz { height: 100%; }
+.m-opus { background: var(--claude); } .m-sonnet { background: var(--walber); } .m-haiku { background: var(--faint); }
+.m-fable { background: var(--both); } .m-nada { background: var(--line); }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+.objetivo { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 16px 20px; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 22px 24px; }
+.obj-ico { width: 44px; height: 44px; border-radius: 14px; background: var(--soft); color: var(--claude); display: grid; place-items: center; }
+.obj-ico svg, .esc-ico svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.obj-ico svg .cheio { fill: currentColor; stroke: none; }
+.obj-corpo { display: grid; gap: 10px; min-width: 0; }
+.obj-texto { margin: 0; font-family: var(--text); font-size: clamp(18px, 2.2vw, 21px); line-height: 1.5; max-width: 62ch; text-wrap: pretty; }
+.pronto { display: grid; gap: 8px; }
+.pronto-tit { font-family: var(--ui); font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+.pronto ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.pronto li { font-family: var(--ui); font-size: 13px; background: var(--sunk); border: 1px solid var(--line); border-radius: 99px; padding: 5px 12px 5px 30px; position: relative; }
+.pronto li::before { content: ""; position: absolute; left: 11px; top: 50%; width: 11px; height: 11px; margin-top: -6px; border: 1.8px solid var(--claude); border-radius: 50%; }
+@media (max-width: 560px) { .objetivo { grid-template-columns: 1fr; } }
+.escopo { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
+.esc { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; display: grid; gap: 12px; align-content: start; }
+.esc h3 { margin: 0; font-size: 15px; font-weight: 600; display: flex; align-items: center; gap: 10px; }
+.esc-ico { width: 30px; height: 30px; border-radius: 10px; display: grid; place-items: center; }
+.esc-ico svg { width: 18px; height: 18px; stroke-width: 2.4; }
+.dentro .esc-ico { background: color-mix(in srgb, var(--under) 16%, transparent); color: var(--under); }
+.fora .esc-ico { background: color-mix(in srgb, var(--over) 14%, transparent); color: var(--over); }
+.esc ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.esc li { position: relative; padding-left: 22px; font-size: 15px; line-height: 1.5; }
+.esc li::before { position: absolute; left: 2px; top: 0; font-family: var(--ui); font-weight: 700; }
+.dentro li::before { content: "✓"; color: var(--under); }
+.fora li::before { content: "×"; color: var(--over); font-size: 18px; line-height: 1.3; }
+.fora li { color: var(--muted); }
+.mudancas { list-style: none; margin: 0; padding: 0 0 0 26px; display: grid; gap: 12px; position: relative; }
+.mudancas::before { content: ""; position: absolute; left: 9px; top: 10px; bottom: 10px; width: 2px; background: var(--line); border-radius: 2px; }
+.mud { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; display: grid; gap: 8px; }
+.mud::before { content: ""; position: absolute; left: -23px; top: 18px; width: 12px; height: 12px; border-radius: 50%; background: var(--surface); border: 3px solid var(--claude); }
+.mud-topo { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; font-family: var(--ui); font-size: 12px; color: var(--muted); }
+.mud-tipo { font-weight: 600; padding: 2px 9px; border-radius: 99px; background: var(--soft); color: var(--claude); }
+.mud h3 { margin: 0; font-size: 15px; font-weight: 600; line-height: 1.4; }
+.mud .porque { margin: 0; color: var(--muted); font-size: 14.5px; }
+.mud .porque b { font-family: var(--ui); font-size: 12px; font-weight: 600; color: var(--fg); margin-right: 4px; }
+.impactos { display: flex; flex-wrap: wrap; gap: 6px; }
+.imp { font-family: var(--ui); font-size: 12px; padding: 3px 10px; border-radius: 99px; border: 1px solid var(--line); background: var(--sunk); }
+.imp b { font-weight: 600; margin-right: 4px; }
+.imp.pior { color: var(--over); border-color: color-mix(in srgb, var(--over) 35%, transparent); background: color-mix(in srgb, var(--over) 10%, transparent); }
+.imp.melhor { color: var(--under); border-color: color-mix(in srgb, var(--under) 35%, transparent); background: color-mix(in srgb, var(--under) 10%, transparent); }
+/* ---------- Animações (todas param com "reduzir movimento" do sistema) ---------- */
+/* Cada animação de entrada parte de um quadro visível em repouso: sem animação, a página fica completa. */
+@keyframes desenha { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes surge { from { transform: scale(0); } 70% { transform: scale(1.25); } to { transform: scale(1); } }
+@keyframes aparece { from { opacity: 0; } to { opacity: 1; } }
+@keyframes quica { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+@keyframes sobe { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@keyframes cresce { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes rosca { from { stroke-dasharray: 0 400; } }
+@keyframes pip { from { transform: scale(0); opacity: 0; } 70% { transform: scale(1.3); } to { transform: scale(1); opacity: 1; } }
+@keyframes farol { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
+#linha .desenha { stroke-dasharray: 1; stroke-dashoffset: 0; animation: desenha .9s cubic-bezier(.3, .7, .2, 1) var(--d, 0s) backwards; }
+#linha .surge { transform-box: fill-box; transform-origin: center; animation: surge .45s ease-out calc(var(--d, 0s) + .35s) backwards; }
+#linha .aparece { animation: aparece .6s ease-out calc(var(--d, 0s) + .45s) backwards; }
+#linha .pin-pula { animation: quica 2.6s ease-in-out 1.6s infinite; }
+#linha .pin { animation: aparece .5s ease-out 1.3s backwards; }
+#linha .prox-pulso { fill: none; stroke: var(--claude); stroke-width: 2.5; transform-box: fill-box; transform-origin: center; animation: pulso 2s ease-out .8s infinite; }
+#linha .trem-carro { fill: #ffffff; stroke-width: 3.5; }
+#linha .trem { animation: farol 2.8s ease-in-out infinite; }
+.rc, .objetivo, .esc { animation: sobe .6s cubic-bezier(.2, .7, .2, 1) backwards; }
+.esc.fora { animation-delay: .1s; }
+.mud { animation: sobe .5s ease-out backwards; }
+.pronto li { animation: pip .35s ease-out backwards; }
+.rc:nth-child(2) { animation-delay: .08s; } .rc:nth-child(3) { animation-delay: .16s; } .rc:nth-child(4) { animation-delay: .24s; }
+.rc-barra { transform-origin: left center; animation: cresce 1s cubic-bezier(.2, .7, .2, 1) .35s backwards; }
+.b-mut { animation-delay: .5s; }
+.pz { transform-origin: left center; animation: cresce .7s ease-out var(--d, .3s) backwards; }
+.rc-rosca .gira { animation: rosca .9s ease-out var(--d, .2s) backwards; }
+.pip { animation: pip .35s ease-out var(--d, .3s) backwards; }
+.rc-ico { transition: transform .25s ease; }
+.rc:hover .rc-ico { transform: rotate(-8deg) scale(1.08); }
+.rc { transition: transform .2s ease, box-shadow .2s ease; }
+.rc:hover { transform: translateY(-2px); box-shadow: 0 6px 20px -12px rgba(20, 20, 19, .35); }
+.chip { transition: transform .15s ease, background .15s ease, border-color .15s ease; }
+.chip:hover { transform: translateY(-1px); }
+.tema button svg { transition: transform .35s ease; }
+.tema button[aria-pressed="true"] svg { transform: rotate(20deg); }
+.grid3 article { transition: transform .2s ease, border-color .2s ease; }
+.grid3 article:hover { transform: translateY(-2px); border-color: var(--faint); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  #linha .trem { display: none; }
+}
+</style>
+
+<main>
+  <header>
+    <div class="topo">
+      <div class="kicker" id="kicker"></div>
+      <div class="tema" role="group" aria-label="Aparência">
+        <button type="button" data-tema="" aria-pressed="true" aria-label="Automático, segue o sistema" title="Automático (segue o sistema)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" class="cheio"/></svg>
+        </button>
+        <button type="button" data-tema="light" aria-pressed="false" aria-label="Claro" title="Claro">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>
+        </button>
+        <button type="button" data-tema="dark" aria-pressed="false" aria-label="Escuro" title="Escuro">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        </button>
+      </div>
+    </div>
+    <h1 id="titulo"></h1>
+  </header>
+
+  <section class="objetivo" aria-labelledby="t-obj">
+    <span class="obj-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5.2"/><circle cx="12" cy="12" r="1.6" class="cheio"/></svg></span>
+    <div class="obj-corpo">
+      <h2 id="t-obj">Objetivo</h2>
+      <p class="obj-texto" id="objetivo"></p>
+      <div class="pronto" id="pronto-bloco">
+        <span class="pronto-tit">Pronto quando</span>
+        <ul id="pronto"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="t-escopo">
+    <div class="head"><h2 id="t-escopo">Escopo</h2><p class="hint">Onde este trabalho atua e onde não atua</p></div>
+    <div class="escopo">
+      <div class="esc dentro"><h3><span class="esc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Dentro do escopo</h3><ul id="dentro"></ul></div>
+      <div class="esc fora"><h3><span class="esc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg></span>Fora do escopo</h3><ul id="fora"></ul></div>
+    </div>
+  </section>
+
+  <div class="resumo" aria-label="Resumo" id="cards"></div>
+
+  <section class="block" aria-labelledby="t-linha">
+    <div class="head">
+      <h2 id="t-linha">Mapa das etapas</h2>
+      <p class="hint">Em escala, como um mapa de metrô: cada estação é o início de uma etapa; as linhas se separam onde o trabalho anda em paralelo e se juntam onde uma etapa depende da outra. O trecho já percorrido fica mais claro. Passe o mouse ou toque numa estação para ver os detalhes; os filtros valem para o mapa e para a tabela.</p>
+    </div>
+    <div class="toolbar">
+      <div class="group" role="group" aria-label="Filtrar por quem faz">
+        <span>Quem</span>
+        <button class="chip" data-f="quem" data-v="" aria-pressed="true">Todos</button>
+        <button class="chip" data-f="quem" data-v="c" aria-pressed="false"><i class="dot d-c"></i>Claude</button>
+        <button class="chip" data-f="quem" data-v="w" aria-pressed="false"><i class="dot d-w"></i>Walber</button>
+        <button class="chip" data-f="quem" data-v="b" aria-pressed="false"><i class="dot d-b"></i>Juntos</button>
+      </div>
+      <div class="group" role="group" aria-label="Filtrar por modelo">
+        <span>Modelo</span>
+        <button class="chip" data-f="mod" data-v="" aria-pressed="true">Todos</button>
+        <button class="chip" data-f="mod" data-v="opus" aria-pressed="false">Opus</button>
+        <button class="chip" data-f="mod" data-v="sonnet" aria-pressed="false">Sonnet</button>
+        <button class="chip" data-f="mod" data-v="haiku" aria-pressed="false">Haiku</button>
+        <button class="chip" data-f="mod" data-v="fable" aria-pressed="false">Fable</button>
+      </div>
+    </div>
+    <div class="panel mapa-painel">
+      <div class="scroll"><svg id="linha" role="img" aria-label="Mapa das etapas em escala de tempo, com as linhas em paralelo"></svg></div>
+      <ul class="legenda" id="legenda" aria-label="Legenda do mapa"></ul>
+    </div>
+    <div class="tip" id="tip" aria-live="polite"></div>
+  </section>
+
+  <section class="block" aria-labelledby="t-tab">
+    <div class="head">
+      <h2 id="t-tab">Etapas</h2>
+      <p class="hint" id="contagem"></p>
+    </div>
+    <div class="panel scroll">
+      <table>
+        <thead><tr><th>#</th><th>Etapa</th><th>Situação</th><th>Modelo</th><th>Previsto</th><th>Real</th><th>Desvio</th><th>Tokens</th><th>Quem</th><th>Por quê</th></tr></thead>
+        <tbody id="tab"></tbody>
+      </table>
+    </div>
+    <p class="hint" id="nota-tabela"></p>
+  </section>
+
+  <section class="block" aria-labelledby="t-econ">
+    <div class="head"><h2 id="t-econ">Otimizações</h2><p class="hint" id="econ-nota"></p></div>
+    <div class="grid3" id="econ"></div>
+  </section>
+
+  <section class="block" aria-labelledby="t-ferr">
+    <div class="head"><h2 id="t-ferr">Skills, conectores e programas</h2><p class="hint">O que cada etapa usa, quando e por quê</p></div>
+    <div class="panel scroll">
+      <table class="tab-ferr">
+        <thead><tr><th>Ferramenta</th><th>Tipo</th><th>Etapas</th><th>Quando</th><th>Por quê</th></tr></thead>
+        <tbody id="ferr"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="t-reco">
+    <div class="head"><h2 id="t-reco">Recomendo instalar</h2><p class="hint">Instalação de skill, plugin ou conector só com o OK do Walber</p></div>
+    <div class="grid3" id="reco"></div>
+  </section>
+
+  <section class="block" aria-labelledby="t-mud">
+    <div class="head"><h2 id="t-mud">Registro de mudanças</h2><p class="hint" id="mud-resumo">O que mudou em relação ao plano original, por quê e com que impacto</p></div>
+    <ol class="mudancas" id="mudancas"></ol>
+  </section>
+
+  <section class="block" aria-labelledby="t-licoes">
+    <div class="head"><h2 id="t-licoes">Lições aprendidas</h2><p class="hint">O que deu errado ou surpreendeu, e o que mudou para não repetir</p></div>
+    <div class="grid3" id="licoes"></div>
+  </section>
+
+  <footer id="rodape"></footer>
+</main>
+
+<script>
+// ============================ DADOS (troque só este bloco) ============================
+// Plano da revisão de Jubileus (F49), projeto Escrituras, a partir do modelo C:/Users/walbe/.claude/modelos/plano-em-etapas.html.
+// Campos explicados no LEIA-ME do modelo (C:/Users/walbe/.claude/modelos/LEIA-ME-plano-em-etapas.md).
+const CONFIG = {
+  kicker: "Projeto Escrituras · revisão de Jubileus (F49) · plano em etapas",
+  titulo: "Revisão do rascunho de Jubileus",
+  objetivo: {
+    texto: "Revisar o rascunho integral de Jubileus (prólogo e capítulos 1 a 50, traduzido do ge'ez de VanderKam) para corrigir o que as lições posteriores mostraram, deixar os termos coerentes entre capítulos, fechar as dúvidas [?] que a evidência permitir e levar os nomes à decisão de Walber.",
+    pronto: [
+      "Varredura de coerência dos termos feita nos 50 capítulos, com cada variação corrigida ou justificada no glossário",
+      "Capítulos 1 a 46 relidos com L083 a L085, e as 244 dúvidas [?] reabertas com imagem, aparato e Leslau; as que não fecharem continuam [?] com nota",
+      "Nomes e critério para Tosaka decididos por Walber",
+      "Dados, jubileus-NN.md, HTML de estudo e leitura fluida gerados de novo; DIARIO, PROGRESSO, LICOES, REVISAO-PENDENTE e balanço atualizados; commit por lote",
+    ],
+  },
+  escopo: {
+    dentro: [
+      "B: varredura por script da mesma palavra ge'ez com a mesma palavra portuguesa, e leitura corrida do português",
+      "A: releitura dos capítulos 1 a 46 com as lições L083 (palavras pequenas), L084 (análise que não chegou ao texto) e L085 (forma do texto de trabalho)",
+      "C: as 244 marcas [?], antecipando para Jubileus a etapa que a F28 reservava ao outro projeto",
+      "D: propostas de nomes e critério para nomes que o texto explica (Tosaka, 32:27), para decisão de Walber",
+      "Regeneração dos arquivos e documentação por lote",
+    ],
+    fora: [
+      "Nova conferência da transcrição contra o impresso: já feita capítulo a capítulo; só se reabre quando uma dúvida pedir (AGENTS.md, Correção de transcrição recebida)",
+      "Obter o Lexicon de Dillmann ou outro dicionário: se alguma dúvida pedir, segue a F14 e a F25, com pedido a Walber",
+      "Colação de outros manuscritos etíopes ou de Qumran além do aparato: fora da F33 para esta etapa",
+      "Sistema de validação: a F28 o deixa para depois",
+      "Mudar o leitor ou a estante: só se gera de novo",
+    ],
+  },
+  linhas: ["Principal", "Em paralelo"],
+  notaTabela: "Modelo sugerido pela matriz canônica do vault (nota 11), sempre com a versão: Opus 5.5 no julgamento, Sonnet 5.5 na execução, Haiku 5.5 no que é mecânico e dá para conferir, Fable 5.2 como revisor independente. Desvio = real menos previsto.",
+  econNota: "Propostas neste plano, 09/12/2026",
+  otimizacoes: [
+    {tag: "Tempo", titulo: "Termos antes dos lotes", texto: "A varredura por script dá a lista do que conferir; cada capítulo é aberto uma vez só para releitura e [?] (F49, pergunta 2)."},
+    {tag: "Tokens", titulo: "Sessão nova a cada dois ou três lotes", texto: "Cada lote abre imagens do impresso e do Leslau; a sessão começa pelo PLANO.md e pelo DIARIO.md, não pelo histórico."},
+    {tag: "Qualidade", titulo: "Revisor num modelo diferente", texto: "Amostra final revista em Fable 5.2, sem herdar a leitura de quem revisou."},
+  ],
+  rodape: "Estimativas de ordem de grandeza, tiradas dos lotes de tradução de Jubileus (07 a 09/12/2026). O tempo real vem dos horários dos arquivos e da conversa. Versão em Markdown: PLANO-REVISAO-JUBILEUS.md na pasta do projeto.",
+};
+const lote = (n, nome, curto, dep, extra) => Object.assign({n, nome, curto, quem: "c", st: "pendente", dep, est: 90, estTxt: "1 h 30", tok: "300–500 mil", mod: "Opus 5.5", k: "opus", pq: "Julgamento filológico: imagem do impresso, aparato e Leslau em cada [?]"}, extra || {});
+const TAREFAS = [
+  {n: "0", nome: "Escopo, ordem e paradas da revisão (F49)", curto: "Decisões", quem: "b", st: "feita", est: 0, estTxt: "sem previsão", real: 10, realTxt: "~10 min", tok: "não medido", mod: "Opus 5.5 (feito)", k: "opus", pq: "Três perguntas, uma por vez; respostas na F49"},
+  {n: "1", nome: "Plano em etapas da revisão", curto: "Plano", quem: "c", st: "proxima", dep: ["0"], est: 15, estTxt: "15 min", tok: "30–60 mil", mod: "Sonnet 5.5", k: "sonnet", pq: "Modelo pronto; só dados"},
+  {n: "2", nome: "Varredura de coerência dos termos nos 50 capítulos (B)", curto: "Termos", quem: "c", st: "pendente", dep: ["1"], est: 90, estTxt: "1 h 30", tok: "200–400 mil", mod: "Opus 5.5", k: "opus", pq: "O script acha as variações; decidir se o contexto obriga a variar é julgamento"},
+  lote("3", "Lote 1-5: releitura (A) e dúvidas [?] (C), com parada para Walber", "1-5", ["2"]),
+  {n: "4", nome: "Walber ajusta o critério da revisão", curto: "Ajuste", quem: "w", st: "pendente", dep: ["3"], est: 15, estTxt: "15 min", tok: "~10 mil", mod: "—", k: "", pq: "Parada da F49, pergunta 3"},
+  lote("5", "Lote 6-10", "6-10", ["4"], {sessao: "Sessão nova a partir daqui se a conversa passar de ~500 mil tokens; Opus 5.5"}),
+  lote("6", "Lote 11-15", "11-15", ["5"]),
+  lote("7", "Lote 16-20", "16-20", ["6"]),
+  lote("8", "Lote 21-25", "21-25", ["7"], {sessao: "Sessão nova recomendada: contexto longo; Opus 5.5"}),
+  lote("9", "Lote 26-30", "26-30", ["8"]),
+  lote("10", "Lote 31-35", "31-35", ["9"]),
+  lote("11", "Lote 36-40", "36-40", ["10"], {sessao: "Sessão nova recomendada: contexto longo; Opus 5.5"}),
+  lote("12", "Lote 41-45", "41-45", ["11"]),
+  lote("13", "Lote 46-50 (47-50 só [?] e termos)", "46-50", ["12"], {est: 75, estTxt: "1 h 15"}),
+  {n: "14", nome: "Nomes e critério para Tosaka (D): lista e decisões de Walber", curto: "Nomes", quem: "b", st: "pendente", dep: ["13"], est: 60, estTxt: "1 h", tok: "100–200 mil", mod: "Opus 5.5", k: "opus", pq: "Perguntas uma por vez; aplicar as respostas nos 50 capítulos e na tabela da leitura fluida"},
+  {n: "15", nome: "Revisão independente de uma amostra", curto: "Revisor", quem: "c", st: "pendente", dep: ["14"], est: 40, estTxt: "40 min", tok: "100–200 mil", mod: "Fable 5.2", k: "fable", pq: "Leitura sem a conversa de quem revisou; acha o que a mesma cabeça deixa passar"},
+  {n: "16", nome: "Balanço atualizado, registro e commit final", curto: "Registro", quem: "c", st: "pendente", dep: ["15"], est: 30, estTxt: "30 min", tok: "50–100 mil", mod: "Sonnet 5.5", k: "sonnet", pq: "Documentação pedida pela F21"},
+];
+const FERRAMENTAS = [
+  {nome: "Python 3.14 com PyMuPDF", tipo: "Programa", etapas: ["2", "3", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14"], quando: "Varredura, imagens das páginas, geração", porque: "Ge'ez só por script em UTF-8, nunca pelo terminal"},
+  {nome: "CSCO510, CSCO511, Leslau (PDF em 01-fontes)", tipo: "Fonte", etapas: ["3", "5", "6", "7", "8", "9", "10", "11", "12", "13"], quando: "Cada [?] e cada correção", porque: "Imagem aberta e página citada (AGENTS.md)"},
+  {nome: "Geradores gerar-html-jubileus.py e leitura-fluida/gerar.py", tipo: "Programa", etapas: ["3", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14"], quando: "Fim de cada lote", porque: "Markdown, HTML e leitor saem dos dados"},
+  {nome: "Agentes (subagentes)", tipo: "Ferramenta do Claude", etapas: ["15"], quando: "Revisão independente", porque: "Outro modelo, sem a conversa de quem revisou"},
+  {nome: "plano-em-etapas", tipo: "Skill", etapas: ["1", "16"], quando: "Ao fim de cada etapa", porque: "Mantém este plano"},
+];
+const RECOMENDADAS = [
+  {nome: "Nada novo a instalar", tipo: "Avaliado", para: "Todo o plano", porque: "Python, PyMuPDF, as fontes e as skills já estão nesta máquina.", como: "Nada a fazer."},
+  {nome: "Lexicon Linguae Aethiopicae de Dillmann (1865)", tipo: "Fonte possível", para: "Dúvidas sem verbete no Leslau", porque: "O balanço aponta formas sem verbete; só se alguma dúvida pedir.", como: "Pedido a Walber pela F14 e F25 antes de baixar."},
+];
+const MUDANCAS = [
+  {data: "09/12/2026", oque: "Escopo da revisão: A, B, C e D", porque: "Walber marcou as quatro opções; a recomendação era A + B", tipo: "Escopo", quem: "Walber", impacto: [{em: "Escopo", txt: "as 244 dúvidas [?] e os nomes entram nesta revisão", sentido: ""}, {em: "Tempo", txt: "cerca de 10 lotes em vez de uma releitura só", sentido: "pior"}]},
+];
+const LICOES = [];
+// ======================================================================================
+
+// Aparência: Automático (segue o sistema), Claro ou Escuro; a escolha fica guardada neste navegador
+{
+  const raiz = document.documentElement;
+  const botoes = document.querySelectorAll(".tema button");
+  const aplicaTema = v => {
+    if (v) raiz.setAttribute("data-theme", v); else raiz.removeAttribute("data-theme");
+    botoes.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.tema === v)));
+  };
+  let salvo = "";
+  try { salvo = localStorage.getItem("plano-tema") || ""; } catch (e) {}
+  if (salvo) aplicaTema(salvo);
+  botoes.forEach(b => b.addEventListener("click", () => {
+    aplicaTema(b.dataset.tema);
+    try { localStorage.setItem("plano-tema", b.dataset.tema); } catch (e) {}
+  }));
+}
+
+const QUEM = {c: "Claude", w: "Walber", b: "Juntos"};
+const ST = {feita: "Feita", andamento: "Em andamento", proxima: "Próxima", pendente: "A fazer"};
+const fmt = m => { m = Math.round(m); const h = Math.floor(m / 60), r = m % 60; if (!h) return r + " min"; return h + " h" + (r ? " " + String(r).padStart(2, "0") : ""); };
+const $ = id => document.getElementById(id);
+const txt = (tag, cls, s) => { const e = document.createElement(tag); if (cls) e.className = cls; e.textContent = s; return e; };
+$("kicker").textContent = CONFIG.kicker; $("titulo").textContent = CONFIG.titulo;
+// Objetivo e escopo
+{
+  const ob = CONFIG.objetivo || {};
+  $("objetivo").textContent = ob.texto || "Defina aqui onde o trabalho precisa chegar.";
+  const pr = ob.pronto || [];
+  if (!pr.length) $("pronto-bloco").hidden = true;
+  pr.forEach((x, k) => { const li = txt("li", "", x); li.style.animationDelay = (0.3 + k * 0.08).toFixed(2) + "s"; $("pronto").append(li); });
+  const es = CONFIG.escopo || {};
+  for (const lado of ["dentro", "fora"]) {
+    const lista = es[lado] || [];
+    if (!lista.length) $(lado).append(txt("li", "", "A definir"));
+    lista.forEach(x => $(lado).append(txt("li", "", x)));
+  }
+}
+$("nota-tabela").textContent = CONFIG.notaTabela; $("econ-nota").textContent = CONFIG.econNota; $("rodape").textContent = CONFIG.rodape;
+TAREFAS.forEach((t, i) => { t.i = i; t.st = t.st || "pendente"; t.linha = t.linha || 0; });
+
+// Agenda: cada etapa começa quando terminam as dependências e a etapa anterior da mesma linha.
+// Etapas feitas contam o tempo real; as que faltam, o previsto.
+const porN = {};
+const dur = t => (t.st === "feita" && t.real != null) ? t.real : t.est;
+{
+  const fimLinha = {};
+  for (const t of TAREFAS) {
+    const deps = (t.dep || []).map(n => porN[n]).filter(Boolean);
+    t.ini = Math.max(fimLinha[t.linha] || 0, ...deps.map(d => d.fim));
+    t.fim = t.ini + dur(t);
+    if (dur(t) > 0) fimLinha[t.linha] = t.fim;
+    porN[t.n] = t;
+  }
+}
+const fimTotal = Math.max(1, ...TAREFAS.map(t => t.fim));
+const agora = Math.max(0, ...TAREFAS.filter(t => t.st === "feita").map(t => t.fim));
+
+// Resumo em infográficos: tempo até o fim, quem faz o que falta, progresso e tokens por modelo
+{
+  const resta = TAREFAS.filter(t => t.st !== "feita");
+  const feitas = TAREFAS.filter(t => t.st === "feita" && t.real != null);
+  const fila = resta.reduce((a, t) => a + t.est, 0);
+  const paralelo = fimTotal - agora;
+  const real = feitas.reduce((a, t) => a + t.real, 0);
+  const prev = feitas.reduce((a, t) => a + t.est, 0);
+  const porQuem = {c: 0, w: 0, b: 0};
+  resta.forEach(t => { porQuem[t.quem] += t.est; });
+  const walber = porQuem.w + porQuem.b;
+  const NS2 = "http://www.w3.org/2000/svg";
+  const el = (tag, attrs = {}, kids = []) => {
+    const svgTags = ["svg", "circle", "path", "rect", "line", "polyline", "g"];
+    const e = svgTags.includes(tag) ? document.createElementNS(NS2, tag) : document.createElement(tag);
+    for (const k in attrs) { if (k === "text") e.textContent = attrs[k]; else e.setAttribute(k, attrs[k]); }
+    kids.forEach(c => e.append(c)); return e;
+  };
+  const ICONE = {
+    relogio: '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9.5 2.5h5M12 2.5V5"/>',
+    pessoas: '<circle cx="9" cy="8" r="3.2"/><path d="M3 19.5c.6-3.3 3-5 6-5s5.4 1.7 6 5"/><circle cx="17" cy="9.5" r="2.6"/><path d="M16.2 14.6c2.6.2 4.3 1.8 4.8 4.9"/>',
+    check: '<circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.7 2.7L16.2 9.5"/>',
+    chip: '<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9.5 9.5h5v5h-5zM9 2.5V6M15 2.5V6M9 18v3.5M15 18v3.5M2.5 9H6M2.5 15H6M18 9h3.5M18 15h3.5"/>',
+  };
+  const cab = (icone, titulo) => {
+    const h = el("div", {class: "rc-cab"});
+    const i = el("span", {class: "rc-ico"}); i.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${ICONE[icone]}</svg>`;
+    h.append(i, el("span", {class: "rc-tit", text: titulo})); return h;
+  };
+  const box = $("cards");
+
+  // 1. Tempo até o fim: paralelo x fila
+  {
+    const c = el("article", {class: "rc rc-tempo"});
+    c.append(cab("relogio", "Tempo até o fim"));
+    const big = el("div", {class: "rc-big"}, [el("b", {text: fmt(paralelo), "data-min": paralelo}), el("span", {text: "com as etapas em paralelo"})]);
+    c.append(big);
+    const max = Math.max(fila, paralelo, 1);
+    const barra = (rot, v, cls) => el("div", {class: "rc-linha"}, [
+      el("span", {class: "rc-rot", text: rot}),
+      el("div", {class: "rc-trilho"}, [el("div", {class: "rc-barra " + cls, style: `width:${(100 * v / max).toFixed(1)}%`})]),
+      el("span", {class: "rc-val", text: fmt(v), "data-min": v})]);
+    c.append(barra("Em paralelo", paralelo, "b-acc"), barra("Em fila", fila, "b-mut"));
+    if (fila > paralelo) c.append(el("span", {class: "rc-badge ok", text: `${fmt(fila - paralelo)} a menos com o paralelo`}));
+    box.append(c);
+  }
+
+  // 2. Quem faz o que falta: rosca
+  {
+    const c = el("article", {class: "rc rc-quem"});
+    c.append(cab("pessoas", "Quem faz o que falta"));
+    const tot = porQuem.c + porQuem.w + porQuem.b || 1;
+    const R = 38, C = 2 * Math.PI * R;
+    const svg = el("svg", {viewBox: "0 0 100 100", class: "rc-rosca", role: "img", "aria-label": `Do tempo que falta: Claude ${fmt(porQuem.c)}, Walber ${fmt(porQuem.w)}, juntos ${fmt(porQuem.b)}`});
+    svg.append(el("circle", {cx: 50, cy: 50, r: R, class: "rosca-fundo"}));
+    let acc = 0;
+    for (const q of ["c", "w", "b"]) {
+      const frac = porQuem[q] / tot; if (!frac) continue;
+      svg.append(el("circle", {cx: 50, cy: 50, r: R, class: "rosca-" + q,
+        "stroke-dasharray": `${(frac * C - 1.5).toFixed(2)} ${C.toFixed(2)}`, "stroke-dashoffset": (-acc * C).toFixed(2), transform: "rotate(-90 50 50)",
+        class: "rosca-" + q + " gira", style: `--d:${(0.25 + acc * 0.9).toFixed(2)}s`}));
+      acc += frac;
+    }
+    const meio = el("div", {class: "rc-meio"}, [el("b", {text: fmt(walber), "data-min": walber}), el("span", {text: "com o Walber"})]);
+    const roda = el("div", {class: "rc-roda"}, [svg, meio]);
+    const leg = el("ul", {class: "rc-leg"});
+    for (const [q, nome] of [["c", "Claude"], ["w", "Walber"], ["b", "Juntos"]]) {
+      if (!porQuem[q]) continue;
+      leg.append(el("li", {}, [el("i", {class: "dot d-" + q}), el("span", {text: nome}), el("b", {text: fmt(porQuem[q]), "data-min": porQuem[q]})]));
+    }
+    c.append(el("div", {class: "rc-quem-corpo"}, [roda, leg]));
+    box.append(c);
+  }
+
+  // 3. Progresso: uma pastilha por etapa e o real contra o previsto
+  {
+    const c = el("article", {class: "rc rc-prog"});
+    c.append(cab("check", "Progresso"));
+    const nFeitas = TAREFAS.filter(t => t.st === "feita").length;
+    c.append(el("div", {class: "rc-big"}, [el("b", {text: `${nFeitas} de ${TAREFAS.length}`}), el("span", {text: "etapas feitas"})]));
+    const pips = el("div", {class: "rc-pips", "aria-hidden": "true"});
+    TAREFAS.forEach((t, k) => pips.append(el("i", {class: `pip ${t.st} q-${t.quem}`, title: `${t.n}. ${t.curto}`, style: `--d:${(0.3 + k * 0.045).toFixed(2)}s`})));
+    c.append(pips);
+    if (feitas.length) {
+      const dif = real - (prev || real);
+      const linhaTxt = prev ? `${fmt(real)} de trabalho real, contra ${fmt(prev)} previstos` : `${fmt(real)} de trabalho real`;
+      c.append(el("p", {class: "rc-nota", text: linhaTxt}));
+      if (prev && dif) c.append(el("span", {class: "rc-badge " + (dif < 0 ? "ok" : "alerta"), text: `${dif < 0 ? "−" : "+"}${fmt(Math.abs(dif))} no que já foi feito`}));
+    }
+    box.append(c);
+  }
+
+  // 4. Tokens do que falta, por modelo
+  {
+    const num = s => {
+      if (!s) return 0;
+      const m = s.replace(/~/g, "").replace(/,/g, ".").match(/([\d.]+)\s*(?:[–-]\s*([\d.]+))?\s*(mil|mi)\b/);
+      if (!m) return 0;
+      const a = parseFloat(m[1]), b = m[2] ? parseFloat(m[2]) : a;
+      return (a + b) / 2 * (m[3] === "mi" ? 1e6 : 1e3);
+    };
+    const MOD = [["opus", "Opus 5.5"], ["sonnet", "Sonnet 5.5"], ["haiku", "Haiku 5.5"], ["fable", "Fable 5.2"], ["", "Sem modelo"]];
+    const soma = {}; let tot = 0;
+    resta.forEach(t => { const v = num(t.tok); soma[t.k] = (soma[t.k] || 0) + v; tot += v; });
+    const c = el("article", {class: "rc rc-tok"});
+    c.append(cab("chip", "Tokens do que falta"));
+    const fmtTok = v => v >= 1e6 ? (v / 1e6).toFixed(1).replace(".", ",") + " mi" : Math.round(v / 1e3) + " mil";
+    c.append(el("div", {class: "rc-big"}, [el("b", {text: "≈ " + fmtTok(tot)}), el("span", {text: `por modelo (total estimado do projeto: ${CONFIG.tokens})`})]));
+    const pilha = el("div", {class: "rc-pilha", role: "img", "aria-label": "Tokens estimados do que falta, por modelo"});
+    const leg = el("ul", {class: "rc-leg rc-leg-lin"});
+    for (const [k, nome] of MOD) {
+      const v = soma[k] || 0; if (!v) continue;
+      pilha.append(el("div", {class: "pz m-" + (k || "nada"), style: `width:${(100 * v / tot).toFixed(1)}%;--d:${(0.35 + pilha.childElementCount * 0.15).toFixed(2)}s`, title: `${nome}: ${fmtTok(v)}`}));
+      leg.append(el("li", {}, [el("i", {class: "dot m-" + (k || "nada")}), el("span", {text: nome}), el("b", {text: fmtTok(v)})]));
+    }
+    c.append(pilha, leg);
+    box.append(c);
+  }
+
+  for (const o of CONFIG.otimizacoes) { const a = document.createElement("article"); a.append(txt("span", "tag", o.tag), txt("h3", "", o.titulo), txt("p", "", o.texto)); $("econ").append(a); }
+  // Registro de mudanças
+  const MUD = typeof MUDANCAS !== "undefined" ? MUDANCAS : [];
+  if (!MUD.length) $("mudancas").append(txt("p", "vazio", "Nenhuma mudança em relação ao plano original até agora."));
+  else $("mud-resumo").textContent = `${MUD.length} mudança${MUD.length === 1 ? "" : "s"} em relação ao plano original, com o porquê e o impacto`;
+  MUD.forEach((m, k) => {
+    const li = document.createElement("li"); li.className = "mud"; li.style.animationDelay = (k * 0.05).toFixed(2) + "s";
+    const topo = txt("div", "mud-topo", "");
+    topo.append(txt("span", "mud-tipo", m.tipo || "Mudança"), txt("span", "", m.data || ""));
+    if (m.quem) topo.append(txt("span", "", "· pedida por " + m.quem));
+    li.append(topo, txt("h3", "", m.oque));
+    const pq = document.createElement("p"); pq.className = "porque"; pq.append(txt("b", "", "Por quê"), document.createTextNode(m.porque || "")); li.append(pq);
+    if (m.impacto && m.impacto.length) {
+      const im = txt("div", "impactos", "");
+      for (const i of m.impacto) { const c = txt("span", "imp " + (i.sentido || ""), ""); c.append(txt("b", "", i.em), document.createTextNode(i.txt)); im.append(c); }
+      li.append(im);
+    }
+    $("mudancas").append(li);
+  });
+  if (!LICOES.length) $("licoes").append(txt("p", "vazio", "Nenhuma lição registrada ainda. Ao fim de cada etapa, anote aqui o que deu errado ou surpreendeu e o que mudou."));
+  for (const l of LICOES) {
+    const a = document.createElement("article"); a.className = "licao";
+    a.append(txt("span", "tag", `${l.fase} · ${l.data}`), txt("h3", "", l.titulo), txt("p", "", l.texto));
+    if (l.mudou) a.append(txt("p", "mudou", l.mudou));
+    $("licoes").append(a);
+  }
+}
+
+// Ferramentas e recomendações
+const ferrDa = {};
+for (const f of FERRAMENTAS) {
+  const tr = document.createElement("tr");
+  tr.append(txt("td", "ferr", f.nome), txt("td", "tipo", f.tipo));
+  const c = document.createElement("td"); const box = txt("div", "etapas", "");
+  for (const n of f.etapas) { box.append(txt("span", "", n)); (ferrDa[n] = ferrDa[n] || []).push(f.nome); }
+  c.append(box); tr.append(c, txt("td", "", f.quando), txt("td", "pq", f.porque));
+  $("ferr").append(tr);
+}
+if (!RECOMENDADAS.length) $("reco").append(txt("p", "vazio", "Nada a instalar por enquanto."));
+for (const r of RECOMENDADAS) {
+  const a = document.createElement("article"); a.className = "reco";
+  a.append(txt("span", "tag", `${r.tipo} · ${r.para}`), txt("h3", "", r.nome), txt("p", "", r.porque));
+  if (r.como) a.append(txt("p", "como", r.como));
+  $("reco").append(a);
+}
+
+// Tabela
+const linhas = [];
+for (const t of TAREFAS) {
+  const tr = document.createElement("tr"); tr.tabIndex = 0; if (t.st === "feita") tr.className = "feita";
+  const td = (cls, s) => tr.append(txt("td", cls, s));
+  td("n", t.n);
+  const ct = txt("td", "task", t.nome);
+  if (t.sessao) { const sp = txt("span", "sessao", "sessão nova"); sp.title = t.sessao; ct.append(sp); }
+  tr.append(ct);
+  const c1 = document.createElement("td"); c1.append(txt("span", "pill st-" + t.st, ST[t.st])); tr.append(c1);
+  const c2 = document.createElement("td"); const p = txt("span", "pill", ""); const d = document.createElement("i"); d.className = "dot d-" + t.quem;
+  p.append(d, document.createTextNode(QUEM[t.quem])); c2.append(p);
+  tr.append(txt("td", "model" + (t.k === "opus" || t.k === "fable" ? " " + t.k : ""), t.mod));
+  td("t", t.est ? t.estTxt : "—");
+  td("t", t.real != null ? (t.realTxt || fmt(t.real)) : (t.st === "andamento" ? "em curso" : "—"));
+  const c3 = document.createElement("td");
+  if (t.real != null && t.est) {
+    const dif = t.real - t.est;
+    c3.append(txt("span", "desvio " + (dif > 0 ? "mais" : dif < 0 ? "menos" : ""), dif === 0 ? "no previsto" : (dif > 0 ? "+" : "−") + fmt(Math.abs(dif))));
+  } else c3.append(txt("span", "desvio", "—"));
+  tr.append(c3);
+  td("k", t.tok);
+  tr.append(c2);
+  td("pq", t.pq);
+  $("tab").append(tr); linhas[t.i] = tr;
+}
+
+// Mapa no estilo de um mapa de metrô (inspirado no de Nova York): cada linha de trabalho é uma linha
+// colorida e grossa, com o "bullet" dela no começo; cada etapa é uma estação (bolinha branca de contorno
+// escuro); onde as linhas se encontram no mesmo instante, a baldeação é uma pílula branca; as ligações
+// em outro instante descem a 45°. O nome de cada estação vem com o número da etapa num bullet da cor de
+// quem faz. Em escala: a posição horizontal é o tempo desde o início do projeto.
+const NS = "http://www.w3.org/2000/svg";
+const svg = $("linha");
+const add = (parent, tag, attrs, s) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (s != null) e.textContent = s; parent.append(e); return e; };
+const nLin = Math.max(...TAREFAS.map(t => t.linha)) + 1;
+const corLinha = ln => `var(--l${ln % 4})`;
+const X0 = 168, W = 840, PAD_R = 200, ESP = 96;
+const TOPO = nLin > 1 ? 214 : 86;
+const YM = TOPO + (nLin - 1) * ESP;
+const H = YM + 210;
+const yL = ln => YM - ln * ESP;
+const xT = m => X0 + W * m / fimTotal;
+svg.setAttribute("viewBox", `0 0 ${X0 + W + PAD_R} ${H}`);
+const defs = add(svg, "defs", {});
+const pat = add(defs, "pattern", {id: "pontos", width: 18, height: 18, patternUnits: "userSpaceOnUse"});
+add(pat, "circle", {cx: 2, cy: 2, r: 1, class: "ponto"});
+add(svg, "rect", {x: 0, y: 0, width: X0 + W + PAD_R, height: H, fill: "url(#pontos)"});
+const fundo = add(svg, "g", {}), ligacoes = add(svg, "g", {}), trilhos = add(svg, "g", {}), estacoes = add(svg, "g", {}), rotulos = add(svg, "g", {});
+
+// Relógio (horas) em cima, discreto
+const passoH = fimTotal > 1200 ? 120 : 60;
+for (let m = 0; m <= fimTotal + 1; m += passoH) {
+  const x = xT(m);
+  add(fundo, "line", {x1: x, x2: x, y1: 30, y2: H - 12, class: "grid"});
+  add(fundo, "text", {x, y: 18, "text-anchor": "middle", class: "tick"}, m === 0 ? "início" : (m / 60) + " h");
+}
+
+// Bullet de cada linha, à esquerda
+for (let ln = 0; ln < nLin; ln++) {
+  const nome = (CONFIG.linhas && CONFIG.linhas[ln]) || `Linha ${ln + 1}`;
+  const y = yL(ln);
+  if (ln === 0) add(trilhos, "line", {x1: X0 - 34, x2: X0, y1: y, y2: y, class: "trilho", stroke: corLinha(ln)});
+  add(fundo, "circle", {cx: X0 - 46, cy: y, r: 17, fill: corLinha(ln)});
+  add(fundo, "text", {x: X0 - 46, y: y + 6, "text-anchor": "middle", class: "bullet-linha"}, nome[0].toUpperCase());
+  add(fundo, "text", {x: X0 - 72, y: y + 4, "text-anchor": "end", class: "rot"}, nome);
+}
+
+const segs = {};
+const guarda = (g, t) => { (segs[t.i] = segs[t.i] || []).push(g); };
+const ultimaDaLinha = {};
+const pilulas = {};      // x arredondado -> {x, ymin, ymax}
+const corQuem = {c: "var(--claude)", w: "var(--walber)", b: "var(--both)"};
+const atraso = x => (0.15 + 1.1 * (x - X0) / W).toFixed(2) + "s";
+for (const t of TAREFAS) {
+  if (dur(t) <= 0) continue;
+  const y = yL(t.linha), x1 = xT(t.ini), x2 = xT(t.fim), feita = t.st === "feita";
+  const g = add(trilhos, "g", {class: `seg${feita ? " feita" : ""}${t.st === "proxima" || t.st === "andamento" ? " next" : ""}`,
+    tabindex: 0, role: "button", "aria-label": `${t.n}. ${t.nome}, ${QUEM[t.quem]}, ${feita ? "levou " + (t.realTxt || fmt(t.real)) : "previsto " + t.estTxt}`});
+  // espera dentro da mesma linha
+  const ant = ultimaDaLinha[t.linha];
+  if (ant && t.ini > ant.fim) add(ligacoes, "line", {x1: xT(ant.fim), x2: x1, y1: y, y2: y, class: "espera", stroke: corLinha(t.linha)});
+  ultimaDaLinha[t.linha] = t;
+  add(g, "line", {x1, x2, y1: y, y2: y, class: "trilho desenha", stroke: corLinha(t.linha), pathLength: 1, style: `--d:${atraso(x1)}`});
+  // ligações vindas de outra linha
+  let temPilula = false;
+  for (const n of t.dep || []) {
+    const d = porN[n];
+    if (!d || d.linha === t.linha || dur(d) <= 0) continue;
+    const xa = xT(d.fim), ya = yL(d.linha), dy = Math.abs(y - ya), dx = x1 - xa;
+    if (dx < 6) {
+      const k = Math.round(x1);
+      const p = pilulas[k] || (pilulas[k] = {x: x1, ymin: y, ymax: y, feita: true});
+      p.ymin = Math.min(p.ymin, y, ya); p.ymax = Math.max(p.ymax, y, ya); p.feita = p.feita && feita;
+      temPilula = true;
+    } else {
+      const pts = dx >= dy ? `${xa},${ya} ${x1 - dy},${ya} ${x1},${y}` : `${xa},${ya} ${x1},${y}`;
+      add(ligacoes, "polyline", {points: pts, class: "ramal desenha" + (feita ? " feita" : ""), stroke: corLinha(d.linha), pathLength: 1, style: `--d:${atraso(xa)}`});
+    }
+  }
+  if (!temPilula) {
+    if (t.sessao) add(g, "circle", {cx: x1, cy: y, r: 13, class: "anel"});
+    add(g, "circle", {cx: x1, cy: y, r: 6.5, class: "estacao surge", style: `--d:${atraso(x1)}`});
+  } else if (t.sessao) add(g, "circle", {cx: x1, cy: y, r: 13, class: "anel"});
+  // rótulo: bullet com o número (cor de quem faz) + nome, a 45°
+  const cima = t.linha === nLin - 1 && nLin > 1;
+  const meio = !cima && t.linha > 0;
+  if (t.st === "proxima" || t.st === "andamento") add(g, "circle", {cx: x1, cy: y, r: 10, class: "prox-pulso"});
+  if (!meio) {
+    const ly = cima ? y - 22 : y + 22;
+    const lx = (x1 + x2) / 2;
+    const r0 = add(g, "g", {transform: `translate(${lx} ${ly}) rotate(${cima ? -45 : 45})`});
+    const r = add(r0, "g", {class: "rotulo aparece", style: `--d:${(0.15 + 1.1 * (lx - X0) / W).toFixed(2)}s`});
+    add(r, "circle", {cx: 0, cy: 0, r: 9.5, fill: corQuem[t.quem], class: "bullet"});
+    add(r, "text", {x: 0, y: 3.4, "text-anchor": "middle", class: "bullet-num"}, t.n);
+    const tx = add(r, "text", {x: 15, y: 4.5, class: "lbl"});
+    add(tx, "tspan", {}, t.curto + " ");
+    add(tx, "tspan", {class: "tm"}, feita ? `levou ${t.realTxt || fmt(t.real)}` : t.estTxt);
+  }
+  guarda(g, t);
+}
+// pílulas de baldeação (onde as linhas se separam ou se juntam no mesmo instante)
+for (const k in pilulas) {
+  const p = pilulas[k];
+  add(estacoes, "rect", {x: p.x - 9, y: p.ymin - 9, width: 18, height: p.ymax - p.ymin + 18, rx: 9, class: "pilula surge" + (p.feita ? " feita" : ""), style: `--d:${atraso(p.x)}`});
+}
+// terminal
+{
+  const x = xT(fimTotal);
+  add(estacoes, "circle", {cx: x, cy: YM, r: 11, class: "terminal surge", style: `--d:${atraso(x)}`});
+  add(estacoes, "circle", {cx: x, cy: YM, r: 4.5, class: "terminal-miolo"});
+  add(estacoes, "text", {x: x + 18, y: YM + 5, class: "fim-txt"}, "Fim");
+}
+// você está aqui
+if (agora > 0 && agora < fimTotal) {
+  const x = xT(agora), y = YM;
+  add(fundo, "line", {x1: x, x2: x, y1: 30, y2: H - 12, class: "agora"});
+  const pin = add(estacoes, "g", {class: "pin", transform: `translate(${x} ${y - 12})`});
+  add(pin, "circle", {cx: 0, cy: 12, r: 10, class: "pin-pulso"});
+  const pula = add(pin, "g", {class: "pin-pula"});
+  add(pula, "path", {d: "M0 0 C-9 -9 -11 -15 -11 -20 A11 11 0 1 1 11 -20 C11 -15 9 -9 0 0Z", class: "pin-gota"});
+  add(pula, "circle", {cx: 0, cy: -20, r: 4.2, class: "pin-miolo"});
+  add(estacoes, "text", {x: x - 16, y: y - 40, "text-anchor": "end", class: "aqui"}, "Você está aqui");
+}
+
+// Trens: um em cada linha, rodando devagar pelo trecho que ainda falta
+for (let ln = 0; ln < nLin; ln++) {
+  const pend = TAREFAS.filter(t => t.linha === ln && t.st !== "feita" && dur(t) > 0);
+  if (!pend.length) continue;
+  const a = xT(Math.min(...pend.map(t => t.ini))), b = xT(Math.max(...pend.map(t => t.fim))), y = yL(ln);
+  const trem = add(estacoes, "g", {class: "trem"});
+  const carro = add(trem, "rect", {x: a - 11, y: y - 5.5, width: 22, height: 11, rx: 5.5, class: "trem-carro", stroke: corLinha(ln)});
+  add(carro, "animate", {attributeName: "x", values: `${a - 11};${b - 11}`, dur: `${Math.max(7, (b - a) / 55).toFixed(1)}s`,
+    begin: `${(1.8 + ln * 1.7).toFixed(1)}s`, repeatCount: "indefinite"});
+}
+
+// Legenda
+{
+  const L = $("legenda");
+  const item = (svgInner, texto) => {
+    const li = document.createElement("li");
+    li.innerHTML = `<svg viewBox="0 0 34 22" aria-hidden="true">${svgInner}</svg>`;
+    li.append(document.createTextNode(texto)); L.append(li);
+  };
+  for (let ln = 0; ln < nLin; ln++) {
+    const nome = (CONFIG.linhas && CONFIG.linhas[ln]) || `Linha ${ln + 1}`;
+    item(`<line x1="2" x2="32" y1="11" y2="11" stroke="${corLinha(ln)}" stroke-width="8" stroke-linecap="round"/>`, `Linha ${nome.toLowerCase()}`);
+  }
+  item('<line x1="2" x2="32" y1="11" y2="11" stroke="var(--faint)" stroke-width="8" stroke-linecap="round"/><circle cx="17" cy="11" r="5" class="estacao"/>', "Estação: início de uma etapa");
+  item('<rect x="11" y="1" width="12" height="20" rx="6" class="pilula"/>', "Baldeação: as linhas se separam ou se juntam");
+  item('<circle cx="17" cy="11" r="9" fill="var(--claude)"/><text x="17" y="14.5" text-anchor="middle" class="bullet-num">3</text>', "Número da etapa, na cor de quem faz");
+  item('<circle cx="17" cy="11" r="9" class="anel"/><circle cx="17" cy="11" r="4.5" class="estacao"/>', "Começa numa sessão nova");
+  item('<path d="M17 20 C10 13 8 9 8 6 A9 9 0 1 1 26 6 C26 9 24 13 17 20Z" class="pin-gota"/><circle cx="17" cy="6" r="3" class="pin-miolo"/>', "Você está aqui");
+}
+
+// Interação
+const tip = $("tip");
+const prox = TAREFAS.find(t => t.st === "andamento") || TAREFAS.find(t => t.st === "proxima");
+const nomeLinha = t => (CONFIG.linhas && CONFIG.linhas[t.linha]) || `Linha ${t.linha + 1}`;
+function padrao() {
+  tip.replaceChildren();
+  if (prox) tip.append(txt("b", "", `${ST[prox.st]}: ${prox.n}. ${prox.nome}`), txt("span", "", `${QUEM[prox.quem]} · previsto ${prox.est ? prox.estTxt : "—"} · ${prox.mod}`));
+  else tip.append(txt("span", "", "Passe o mouse ou toque numa etapa para ver os detalhes."));
+}
+function mostra(i) {
+  for (const k in segs) segs[k].forEach(g => g.classList.toggle("hot", +k === i));
+  linhas.forEach((tr, k) => tr.classList.toggle("hot", k === i));
+  const t = TAREFAS[i];
+  if (!t) return padrao();
+  const real = t.real != null ? ` · levou ${t.realTxt || fmt(t.real)}` : "";
+  const dep = t.dep && t.dep.length ? ` · depois de ${t.dep.join(", ")}` : "";
+  const usa = ferrDa[t.n] ? ` · usa ${ferrDa[t.n].join(", ")}` : "";
+  const ses = t.sessao ? ` · ${t.sessao}` : "";
+  tip.replaceChildren(txt("b", "", `${t.n}. ${t.nome}`),
+    txt("span", "", `${QUEM[t.quem]} · ${nomeLinha(t)} · começa em ${fmt(t.ini)}${dep} · previsto ${t.est ? t.estTxt : "—"}${real} · ${t.tok} tokens · ${t.mod}${usa}${ses}`));
+}
+const eventos = (el, i) => {
+  el.addEventListener("mouseenter", () => mostra(i)); el.addEventListener("focus", () => mostra(i));
+  el.addEventListener("mouseleave", () => mostra(-1)); el.addEventListener("blur", () => mostra(-1));
+};
+for (const k in segs) for (const g of segs[k]) {
+  const i = +k; eventos(g, i);
+  const vai = () => { linhas[i].scrollIntoView({behavior: "smooth", block: "center"}); linhas[i].focus({preventScroll: true}); };
+  g.addEventListener("click", vai);
+  g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); vai(); } });
+}
+linhas.forEach((tr, i) => eventos(tr, i));
+padrao();
+
+// Filtros
+const filtro = {quem: "", mod: ""};
+function aplica() {
+  let n = 0, m = 0;
+  for (const t of TAREFAS) {
+    const ok = (!filtro.quem || t.quem === filtro.quem) && (!filtro.mod || t.k === filtro.mod);
+    linhas[t.i].hidden = !ok;
+    (segs[t.i] || []).forEach(g => g.classList.toggle("dim", !ok));
+    if (ok) { n++; if (t.st !== "feita") m += t.est; }
+  }
+  $("contagem").textContent = `${n} etapa${n === 1 ? "" : "s"}` + (m ? ` · ${fmt(m)} restantes` : "");
+}
+document.querySelectorAll(".chip").forEach(c => c.addEventListener("click", () => {
+  filtro[c.dataset.f] = c.dataset.v;
+  document.querySelectorAll(`.chip[data-f="${c.dataset.f}"]`).forEach(o => o.setAttribute("aria-pressed", String(o === c)));
+  aplica();
+}));
+aplica();
+
+// Números do resumo contam até o valor ao abrir a página (sem animação com "reduzir movimento")
+try {
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    document.querySelectorAll("[data-min]").forEach((elx, k) => {
+      const alvo = +elx.dataset.min; if (!alvo) return;
+      const t0 = performance.now() + 250 + k * 40;
+      const passo = agoraMs => {
+        const p = Math.max(0, Math.min(1, (agoraMs - t0) / 1100));
+        elx.textContent = fmt(alvo * (1 - Math.pow(1 - p, 3)));
+        if (p < 1) requestAnimationFrame(passo); else elx.textContent = fmt(alvo);
+      };
+      requestAnimationFrame(passo);
+    });
+  }
+} catch (e) {}
+</script>

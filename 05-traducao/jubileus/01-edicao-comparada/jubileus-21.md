@@ -83,7 +83,7 @@ E oferecerás tudo isto para aroma agradável que seja aceito diante de Egziabhe
 
 ወሥጋሁ ፡ ብላዕ ፡ በይእቲ ፡ ዕለት ፡ ወበሳኒታ ፡ ወኢይዕረብ ፡ ላዕሌሁ ፡ ፀሐይ ፡ ዘአመ ፡ ሳኒታ ፡ እስከ ፡ ሶበ ፡ ይትበላዕ ፡ ወኢይትርፍ ፡ ለዕለት ፡ ሣልስት ፡ እስመ ፡ ኢይሠጠዎ ፡ እስመ ፡ ኢኮነ ፡ ኅሩየ ፡ ወኢይትበሀል ፡ እንከ ። ወኵሎሙ ፡ እለ ፡ ይበልዕዎ ፡ ኀጢአተ ፡ ሎሙ ፡ ይነሥኡ ፡ እስመ ፡ ከመዝ ፡ ረከብኩ ፡ ጽሑፈ ፡ ውስተ ፡ መጽሐፈ ፡ አበዊየ ፡ ቀደምት ፡ ውስተ ፡ ነገረ ፡ ኤኖክ ፡ ወውስተ ፡ ነገረ ፡ ኖኅ ።
 
-E come a carne dela naquele dia e no dia seguinte, e não se ponha sobre ela o sol do dia seguinte até que seja comida; e não fique para o terceiro dia, pois não lhe é aceita, pois não é escolhida, e não se diga mais[?]. E todos os que a comerem tomam pecado para si. Pois assim encontrei escrito no livro dos meus primeiros pais, nas palavras de Enok e nas palavras de Noh.
+E come a carne dela naquele dia e no dia seguinte, e não se ponha sobre ela o sol do dia seguinte até que seja comida; e não fique para o terceiro dia, pois não lhe é aceita, pois não é escolhida, e não se diga mais[?]. E todos os que a comerem tomam pecado para si. Pois assim achei escrito no livro dos meus primeiros pais, nas palavras de Enok e nas palavras de Noh.
 
 [Nota J21-N10](#j21-n10)
 
@@ -179,7 +179,7 @@ Eu vejo, meu filho, toda a obra dos humanos: que [é] pecado e maldade, e toda a
 
 ተዐቀብ ፡ ኢትሖር ፡ ውስተ ፡ ፍኖቶሙ ፡ ወለከይደ ፡ አሰሮሙ ፡ ወኢትስሐት ፡ ስሕተተ ፡ ለሞት ፡ ቅድመ ፡ አምላክ ፡ ልዑል ። ወየኀብእ ፡ ገጾ ፡ እምኔከ ፡ ወያገብአከ ፡ ውስተ ፡ እደ ፡ አበሳከ ፡ ወይሤርወከ ፡ እምነ ፡ ምድር ፡ ወዘርአከኒ ፡ እምታሕተ ፡ ሰማይ ፡ ወይትሐጐል ፡ ስምከ ፡ ወዘርእከ ፡ እምኵሉ ፡ ምድር ።
 
-Toma cuidado: não andes no caminho deles, nem pises nas pegadas deles, e não erres um erro para a morte diante do Amlak Altíssimo; e ele esconderá a face de ti, e te entregará nas mãos da tua transgressão, e te arrancará da terra, e também a tua descendência de debaixo do céu; e perecerá o teu nome e a tua descendência de toda a terra.
+Toma cuidado: não andes no caminho deles, nem pises nas pegadas deles, e não erres um erro para a morte diante do Amlak Altíssimo; e ele esconderá a face de ti, e te entregará nas mãos da tua transgressão, e te extirpará da terra, e também a tua descendência de debaixo do céu; e perecerá o teu nome e a tua descendência de toda a terra.
 
 [Nota J21-N22](#j21-n22)
 

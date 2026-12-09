@@ -227,7 +227,7 @@ E tu, escreve para ti todo este relato que te faço conhecer neste monte: o que 
 
 ወይቤሎ ፡ ለመልአከ ፡ ገጽ ፡ ጸሐፍ ፡ ለሙሴ ፡ እምቀዳሚ ፡ ፍጥረት ፡ እስከ ፡ አመ ፡ ይትሐነጽ ፡ መቅደስየ ፡ በማእከሎሙ ፡ ለዓለመ ፡ ዓለማት ።
 
-E disse ao anjo da Presença: Escreve para Muse desde o princípio da criação até quando meu santuário for construído no meio deles, pelos séculos dos séculos.
+E disse ao anjo da Presença: Escreve para Muse desde o princípio da criação até quando meu santuário for construído no meio deles, pelas eras das eras.
 
 [Nota N28](#n28)
 

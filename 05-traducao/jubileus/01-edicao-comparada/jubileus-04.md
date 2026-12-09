@@ -77,7 +77,7 @@ Na sexta semana [de anos], gerou Azura, sua filha.
 
 ወነሥአ ፡ ቃየን ፡ ለአዋን ፡ እኅቱ ፡ ሎቱ ፡ ብእሲተ ፡ ወወለደት ፡ ሎቱ ፡ ኤኖኅሃ ፡ በፍጻሜ ፡ ራብዕ ፡ ኢዮቤልዉ ። ወበአሐዱ ፡ ዓመት ፡ ዘሱባዔ ፡ ቀዳሚ ፡ ኃምስ ፡ ኢዮቤልዉ ፡ ተሐንጹ ፡ አብያት ፡ ውስተ ፡ ምድር ፡ ወሐነጸ ፡ ቃየን ፡ ሀገረ ፡ ወሰመያ ፡ ስማ ፡ በስመ ፡ ወልዱ ፡ ኤኖኅ ።
 
-E Qayan tomou Awan, sua irmã, por mulher para si, e ela lhe deu à luz Enoh (Enoque), ao fim do quarto jubileu. No primeiro ano da primeira semana do quinto jubileu foram edificadas casas na terra. Qayan edificou uma cidade e chamou seu nome pelo nome de seu filho Enoh.
+E Qayan tomou Awan, sua irmã, por mulher para si, e ela lhe deu à luz Enoh (Enoque), ao fim do quarto jubileu. No primeiro ano da primeira semana do quinto jubileu foram construídas casas na terra. Qayan construiu uma cidade e chamou seu nome pelo nome de seu filho Enoh.
 
 [Nota J04-N09](#j04-n09)
 

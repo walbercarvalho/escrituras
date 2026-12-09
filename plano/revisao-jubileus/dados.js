@@ -1,0 +1,77 @@
+// ============================ DADOS (troque só este bloco) ============================
+// Plano da revisão de Jubileus (F49), projeto Escrituras, a partir do modelo C:/Users/walbe/.claude/modelos/plano-em-etapas.html.
+// Campos explicados no LEIA-ME do modelo (C:/Users/walbe/.claude/modelos/LEIA-ME-plano-em-etapas.md).
+const CONFIG = {
+  kicker: "Projeto Escrituras · revisão de Jubileus (F49) · plano em etapas",
+  titulo: "Revisão do rascunho de Jubileus",
+  objetivo: {
+    texto: "Revisar o rascunho integral de Jubileus (prólogo e capítulos 1 a 50, traduzido do ge'ez de VanderKam) para corrigir o que as lições posteriores mostraram, deixar os termos coerentes entre capítulos, fechar as dúvidas [?] que a evidência permitir e levar os nomes à decisão de Walber.",
+    pronto: [
+      "Varredura de coerência dos termos feita nos 50 capítulos, com cada variação corrigida ou justificada no glossário",
+      "Capítulos 1 a 46 relidos com L083 a L085, e as 244 dúvidas [?] reabertas com imagem, aparato e Leslau; as que não fecharem continuam [?] com nota",
+      "Nomes e critério para Tosaka decididos por Walber",
+      "Dados, jubileus-NN.md, HTML de estudo e leitura fluida gerados de novo; DIARIO, PROGRESSO, LICOES, REVISAO-PENDENTE e balanço atualizados; commit por lote",
+    ],
+  },
+  escopo: {
+    dentro: [
+      "B: varredura por script da mesma palavra ge'ez com a mesma palavra portuguesa, e leitura corrida do português",
+      "A: releitura dos capítulos 1 a 46 com as lições L083 (palavras pequenas), L084 (análise que não chegou ao texto) e L085 (forma do texto de trabalho)",
+      "C: as 244 marcas [?], antecipando para Jubileus a etapa que a F28 reservava ao outro projeto",
+      "D: propostas de nomes e critério para nomes que o texto explica (Tosaka, 32:27), para decisão de Walber",
+      "Regeneração dos arquivos e documentação por lote",
+    ],
+    fora: [
+      "Nova conferência da transcrição contra o impresso: já feita capítulo a capítulo; só se reabre quando uma dúvida pedir (AGENTS.md, Correção de transcrição recebida)",
+      "Obter o Lexicon de Dillmann ou outro dicionário: se alguma dúvida pedir, segue a F14 e a F25, com pedido a Walber",
+      "Colação de outros manuscritos etíopes ou de Qumran além do aparato: fora da F33 para esta etapa",
+      "Sistema de validação: a F28 o deixa para depois",
+      "Mudar o leitor ou a estante: só se gera de novo",
+    ],
+  },
+  linhas: ["Principal", "Em paralelo"],
+  notaTabela: "Modelo sugerido pela matriz canônica do vault (nota 11), sempre com a versão: Opus 5.5 no julgamento, Sonnet 5.5 na execução, Haiku 5.5 no que é mecânico e dá para conferir, Fable 5.2 como revisor independente. Desvio = real menos previsto.",
+  econNota: "Propostas neste plano, 09/12/2026",
+  otimizacoes: [
+    {tag: "Tempo", titulo: "Termos antes dos lotes", texto: "A varredura por script dá a lista do que conferir; cada capítulo é aberto uma vez só para releitura e [?] (F49, pergunta 2)."},
+    {tag: "Tokens", titulo: "Sessão nova a cada dois ou três lotes", texto: "Cada lote abre imagens do impresso e do Leslau; a sessão começa pelo PLANO.md e pelo DIARIO.md, não pelo histórico."},
+    {tag: "Qualidade", titulo: "Revisor num modelo diferente", texto: "Amostra final revista em Fable 5.2, sem herdar a leitura de quem revisou."},
+  ],
+  rodape: "Estimativas de ordem de grandeza, tiradas dos lotes de tradução de Jubileus (07 a 09/12/2026). O tempo real vem dos horários dos arquivos e da conversa. Versão em Markdown: PLANO-REVISAO-JUBILEUS.md na pasta do projeto.",
+};
+const lote = (n, nome, curto, dep, extra) => Object.assign({n, nome, curto, quem: "c", st: "pendente", dep, est: 90, estTxt: "1 h 30", tok: "300–500 mil", mod: "Opus 5.5", k: "opus", pq: "Julgamento filológico: imagem do impresso, aparato e Leslau em cada [?]"}, extra || {});
+const TAREFAS = [
+  {n: "0", nome: "Escopo, ordem e paradas da revisão (F49)", curto: "Decisões", quem: "b", st: "feita", est: 0, estTxt: "sem previsão", real: 10, realTxt: "~10 min", tok: "não medido", mod: "Opus 5.5 (feito)", k: "opus", pq: "Três perguntas, uma por vez; respostas na F49"},
+  {n: "1", nome: "Plano em etapas da revisão", curto: "Plano", quem: "c", st: "proxima", dep: ["0"], est: 15, estTxt: "15 min", tok: "30–60 mil", mod: "Sonnet 5.5", k: "sonnet", pq: "Modelo pronto; só dados"},
+  {n: "2", nome: "Varredura de coerência dos termos nos 50 capítulos (B)", curto: "Termos", quem: "c", st: "pendente", dep: ["1"], est: 90, estTxt: "1 h 30", tok: "200–400 mil", mod: "Opus 5.5", k: "opus", pq: "O script acha as variações; decidir se o contexto obriga a variar é julgamento"},
+  lote("3", "Lote 1-5: releitura (A) e dúvidas [?] (C), com parada para Walber", "1-5", ["2"]),
+  {n: "4", nome: "Walber ajusta o critério da revisão", curto: "Ajuste", quem: "w", st: "pendente", dep: ["3"], est: 15, estTxt: "15 min", tok: "~10 mil", mod: "—", k: "", pq: "Parada da F49, pergunta 3"},
+  lote("5", "Lote 6-10", "6-10", ["4"], {sessao: "Sessão nova a partir daqui se a conversa passar de ~500 mil tokens; Opus 5.5"}),
+  lote("6", "Lote 11-15", "11-15", ["5"]),
+  lote("7", "Lote 16-20", "16-20", ["6"]),
+  lote("8", "Lote 21-25", "21-25", ["7"], {sessao: "Sessão nova recomendada: contexto longo; Opus 5.5"}),
+  lote("9", "Lote 26-30", "26-30", ["8"]),
+  lote("10", "Lote 31-35", "31-35", ["9"]),
+  lote("11", "Lote 36-40", "36-40", ["10"], {sessao: "Sessão nova recomendada: contexto longo; Opus 5.5"}),
+  lote("12", "Lote 41-45", "41-45", ["11"]),
+  lote("13", "Lote 46-50 (47-50 só [?] e termos)", "46-50", ["12"], {est: 75, estTxt: "1 h 15"}),
+  {n: "14", nome: "Nomes e critério para Tosaka (D): lista e decisões de Walber", curto: "Nomes", quem: "b", st: "pendente", dep: ["13"], est: 60, estTxt: "1 h", tok: "100–200 mil", mod: "Opus 5.5", k: "opus", pq: "Perguntas uma por vez; aplicar as respostas nos 50 capítulos e na tabela da leitura fluida"},
+  {n: "15", nome: "Revisão independente de uma amostra", curto: "Revisor", quem: "c", st: "pendente", dep: ["14"], est: 40, estTxt: "40 min", tok: "100–200 mil", mod: "Fable 5.2", k: "fable", pq: "Leitura sem a conversa de quem revisou; acha o que a mesma cabeça deixa passar"},
+  {n: "16", nome: "Balanço atualizado, registro e commit final", curto: "Registro", quem: "c", st: "pendente", dep: ["15"], est: 30, estTxt: "30 min", tok: "50–100 mil", mod: "Sonnet 5.5", k: "sonnet", pq: "Documentação pedida pela F21"},
+];
+const FERRAMENTAS = [
+  {nome: "Python 3.14 com PyMuPDF", tipo: "Programa", etapas: ["2", "3", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14"], quando: "Varredura, imagens das páginas, geração", porque: "Ge'ez só por script em UTF-8, nunca pelo terminal"},
+  {nome: "CSCO510, CSCO511, Leslau (PDF em 01-fontes)", tipo: "Fonte", etapas: ["3", "5", "6", "7", "8", "9", "10", "11", "12", "13"], quando: "Cada [?] e cada correção", porque: "Imagem aberta e página citada (AGENTS.md)"},
+  {nome: "Geradores gerar-html-jubileus.py e leitura-fluida/gerar.py", tipo: "Programa", etapas: ["3", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14"], quando: "Fim de cada lote", porque: "Markdown, HTML e leitor saem dos dados"},
+  {nome: "Agentes (subagentes)", tipo: "Ferramenta do Claude", etapas: ["15"], quando: "Revisão independente", porque: "Outro modelo, sem a conversa de quem revisou"},
+  {nome: "plano-em-etapas", tipo: "Skill", etapas: ["1", "16"], quando: "Ao fim de cada etapa", porque: "Mantém este plano"},
+];
+const RECOMENDADAS = [
+  {nome: "Nada novo a instalar", tipo: "Avaliado", para: "Todo o plano", porque: "Python, PyMuPDF, as fontes e as skills já estão nesta máquina.", como: "Nada a fazer."},
+  {nome: "Lexicon Linguae Aethiopicae de Dillmann (1865)", tipo: "Fonte possível", para: "Dúvidas sem verbete no Leslau", porque: "O balanço aponta formas sem verbete; só se alguma dúvida pedir.", como: "Pedido a Walber pela F14 e F25 antes de baixar."},
+];
+const MUDANCAS = [
+  {data: "09/12/2026", oque: "Escopo da revisão: A, B, C e D", porque: "Walber marcou as quatro opções; a recomendação era A + B", tipo: "Escopo", quem: "Walber", impacto: [{em: "Escopo", txt: "as 244 dúvidas [?] e os nomes entram nesta revisão", sentido: ""}, {em: "Tempo", txt: "cerca de 10 lotes em vez de uma releitura só", sentido: "pior"}]},
+];
+const LICOES = [];
+// ======================================================================================

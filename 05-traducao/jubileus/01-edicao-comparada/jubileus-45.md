@@ -75,7 +75,7 @@ E a terra do Gebts sofreu por causa da fome. E Yosef ajuntou toda a terra do Geb
 
 ወተፈጸመ ፡ ዓመታተ ፡ ዐባር ። ወወሀበ ፡ ዮሴፍ ፡ ለአሕዛብ ፡ ዘውስተ ፡ ምድር ፡ ዘርአ ፡ ወሲሲተ ፡ ከመ ፡ ይዝርኡ ፡ በሳምን ፡ ዓመት ፡ እስመ ፡ መልአ ፡ ፈለግ ፡ ዲበ ፡ ኵላ ፡ ምድረ ፡ ግብጽ ፡
 
-E completaram-se os anos de fome. E Yosef deu aos povos que [estavam] na terra semente e alimento, para que semeassem no oitavo ano, pois o rio encheu sobre toda a terra do Gebts.
+E completaram-se os anos de fome. E Yosef deu às nações que [estavam] na terra semente e alimento, para que semeassem no oitavo ano, pois o rio encheu sobre toda a terra do Gebts.
 
 [Nota J45-N09](#j45-n09)
 
@@ -189,7 +189,7 @@ CSCO510 p.234-236/PDF251-253, 45:8. ሐመት: sofreu (Leslau ḥamama p.233/PDF
 
 ### J45-N09: Rio; encher; semear
 
-CSCO510 p.234-236/PDF251-253, 45:9. ፈለግ: rio (Leslau falag p.159/PDF211: river, brook). መልአ: encheu, literal; o inglês dá had overflowed. ለአሕዛብ: aos povos, plural; o latim tem populo terrae. O latim acrescenta sete anos e terra depois de semear (CSCO511 p.296-297/PDF333-334).
+CSCO510 p.234-236/PDF251-253, 45:9. ፈለግ: rio (Leslau falag p.159/PDF211: river, brook). መልአ: encheu, literal; o inglês dá had overflowed. ለአሕዛብ: às nações, plural, como em todo o livro; o latim tem populo terrae. O latim acrescenta sete anos e terra depois de semear (CSCO511 p.296-297/PDF333-334).
 
 <a id="j45-n10"></a>
 

@@ -115,7 +115,7 @@ E Yeshaq disse-lhe: Eu também conheço e vejo a obra de Yaaqob para conosco, qu
 
 ወይእዜኒ ፡ ልብየ ፡ ይትሀወክ ፡ በእንተ ፡ ምግባራቲሁ ፡ ወኢኮነ ፡ ውእቱ ፡ ወዘርኡ ፡ ለድኂን ፡ እስመ ፡ እለ ፡ ይትሐጐሉ ፡ እሙንቱ ፡ እምነ ፡ ምድር ፡ ወእለ ፡ ይሤረዉ ፡ እሙንቱ ፡ እምታሕተ ፡ ሰማይ ። እስመ ፡ አምላከ ፡ አብርሃም ፡ ኀደገ ፡ ወሖረ ፡ ድኅረ ፡ አንስቲያሁ ፡ ድኅረ ፡ ርኵስ ፡ ወድኅረ ፡ ስሕተቶን ፡ ውእቱ ፡ ወውሉዱ ፡
 
-E agora o meu coração se perturba por causa das obras dele; e ele e a sua descendência não são para salvação, pois são dos que perecem da terra e dos que são arrancados de debaixo do céu. Pois abandonou o Amlak de Abreham e foi atrás das suas mulheres, atrás da impureza e atrás dos erros delas, ele e os seus filhos.
+E agora o meu coração se perturba por causa das obras dele; e ele e a sua descendência não são para salvação, pois são dos que perecem da terra e dos que são extirpados de debaixo do céu. Pois abandonou o Amlak de Abreham e foi atrás das suas mulheres, atrás da impureza e atrás dos erros delas, ele e os seus filhos.
 
 [Nota J35-N14](#j35-n14)
 

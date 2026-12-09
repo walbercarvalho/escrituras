@@ -51,7 +51,7 @@ E só Noh achou graça diante de seus olhos.
 
 ወዲበ ፡ መላእክቲሁ ፡ እለ ፡ ፈነወ ፡ ውስተ ፡ ምድር ፡ ተምዐ ፡ ፈድፋደ ፡ ይሠርዎሙ ፡ እምኵሉ ፡ ሥልጣኖሙ ። ወይቤለነ ፡ ከመ ፡ ንእስሮሙ ፡ ውስተ ፡ መዓምቅቲሃ ፡ ለምድር ። ወናሁ ፡ እሙንቱ ፡ እሱራን ፡ ማእከሎሙ ፡ ወብሕትዋን ።
 
-E contra seus anjos, que ele enviara à terra, indignou-se muito; ele os extirparia de todo o seu domínio. E disse-nos que os amarrássemos nas profundezas da terra; e eis que eles estão amarrados no meio deles[?] e isolados.
+E contra seus anjos, que ele enviara à terra, irou-se muito; ele os extirparia de todo o seu domínio. E disse-nos que os amarrássemos nas profundezas da terra; e eis que eles estão amarrados no meio deles[?] e isolados.
 
 [Nota J05-N06](#j05-n06)
 

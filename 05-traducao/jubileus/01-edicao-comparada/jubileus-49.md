@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ተዘከር ፡ ትእዛዘ ፡ ዘአዘዘከ ፡ እግዚአብሔር ፡ በእንተ ፡ ፋሲካ ፡ ከመ ፡ ትግበር ፡ በጊዜሁ ፡ አመ ፡ ዐሡሩ ፡ ወረቡዑ ፡ ለወርኅ ፡ ቀዳማዊ ፡ ከመ ፡ ትጥብሖ ፡ ዘእንበለ ፡ ይምሰይ ፡ ወከመ ፡ ይብልዕዎ ፡ በሌሊት ፡ አመ ፡ ምሴት ፡ ዘዐሡር ፡ ወኀሙስ ፡ እምጊዜ ፡ ዕርበተ ፡ ፀሐይ ፡
 
-Lembra-te do mandamento que Egziabher te ordenou acerca da Fasika: que a faças no seu tempo, no décimo quarto [dia] do primeiro mês; que o imoles antes que anoiteça, e que o comam de noite, na tarde do décimo quinto, desde a hora do pôr do sol.
+Lembra-te do mandamento que Egziabher te ordenou acerca da Fasika: que a faças no seu tempo, no décimo quarto [dia] do primeiro mês; que o abatas antes que anoiteça, e que o comam de noite, na tarde do décimo quinto, desde a hora do pôr do sol.
 
 [Nota J49-N01](#j49-n01)
 
@@ -75,7 +75,7 @@ Porque é ordenança eterna e gravada nas tábuas do céu para os filhos de Esra
 
 ወብእሲ ፡ እንዘ ፡ ንጹሕ ፡ ውእቱ ፡ ወኢመጽአ ፡ ይግበሮ ፡ በጊዜ ፡ ዕለቱ ፡ ለአብኦ ፡ ቍርባን ፡ ዘይሠምር ፡ ቅድመ ፡ እግዚአብሔር ፡ ወለበሊዕ ፡ ወለሰቲይ ፡ በቅድመ ፡ እግዚአብሔር ፡ በዕለተ ፡ በዓሉ ፡ ወይሠረው ፡ ውእቱ ፡ ብእሲ ፡ ዘንጹሕ ፡ ወቅሩብ ፡ እስመ ፡ ቍርባነ ፡ እግዚአብሔር ፡ ኢያብአ ፡ በጊዜሁ ፡ ወኀጢአተ ፡ ይነሥእ ፡ ውእቱ ፡ ብእሲ ፡ ለርእሱ ፡
 
-E o homem que está puro e não veio fazê-la no tempo do seu dia, para trazer oferta agradável diante de Egziabher e para comer e beber diante de Egziabher no dia da sua festa: seja desarraigado esse homem que é puro e está perto, porque não trouxe a oferta de Egziabher no seu tempo; esse homem tomará o pecado sobre si mesmo.
+E o homem que está puro e não veio fazê-la no tempo do seu dia, para trazer oferta agradável diante de Egziabher e para comer e beber diante de Egziabher no dia da sua festa: seja extirpado esse homem que é puro e está perto, porque não trouxe a oferta de Egziabher no seu tempo; esse homem tomará o pecado sobre si mesmo.
 
 [Nota J49-N09](#j49-n09)
 
@@ -99,7 +99,7 @@ Isto é o que Egziabher te ordenou: que a faças entre as tardes.
 
 ወኢይከውን ፡ ጠቢሖቱ ፡ በኵሉ ፡ ጊዜ ፡ ብርሃን ፡ ዘእንበለ ፡ ጊዜ ፡ ወሰነ ፡ ምሴት ፡ ወይበልዕዎ ፡ በጊዜ ፡ ምሴት ፡ እስከ ፡ ሣልስተ ፡ ሌሊት ፡ ወዘተርፈ ፡ እምኵሉ ፡ ሥጋሁ ፡ እምሣልስተ ፡ ሌሊት ፡ ወከሐ ፡ በእሳት ፡ ያውዕይዎ ።
 
-E não convém imolá-la em nenhum tempo da luz, senão no tempo do limite da tarde; e a comerão no tempo da tarde até o terço da noite; e o que sobrar de toda a sua carne desde o terço da noite e além, queimem-no no fogo.
+E não convém abatê-la em nenhum tempo da luz, senão no tempo do limite da tarde; e a comerão no tempo da tarde até o terço da noite; e o que sobrar de toda a sua carne desde o terço da noite e além, queimem-no no fogo.
 
 [Nota J49-N12](#j49-n12)
 
@@ -147,7 +147,7 @@ Todo homem que vier no seu dia coma-a na casa do santuário do vosso Amlak, dian
 
 ወእምከመ ፡ ቦኡ ፡ ውሉደ ፡ እስራኤል ፡ ውስተ ፡ ምድር ፡ እንተ ፡ ይእኅዙ ፡ ውስተ ፡ ምድረ ፡ ከናአን ፡ ወይተክሉ ፡ ደብተራ ፡ እግዚአብሔር ፡ ማእከለ ፡ ምድር ፡ ውስተ ፡ አሐዱ ፡ እምነ ፡ ሠራዊቶሙ ፡ እስከ ፡ አመ ፡ ይትሐነጽ ፡ መቅደሱ ፡ ለእግዚአብሔር ፡ በዲበ ፡ ምድር ። ወይኩኑ ፡ እንዘ ፡ ይመጽኡ ፡ ወይገብሩ ፡ ጳስከ ፡ በማእከለ ፡ ደብተራሁ ፡ ለእግዚአብሔር ፡ ወይጠብሕዎ ፡ በቅድመ ፡ እግዚአብሔር ፡ እምዓመት ፡ በዓመት ።
 
-E quando os filhos de Esrael entrarem na terra que possuirão, na terra de Kanaan, e armarem a tenda de Egziabher no meio da terra, em uma das suas hostes, até que seja construído o santuário de Egziabher sobre a terra, estejam vindo e fazendo a Paska no meio da tenda de Egziabher, e imolem-na diante de Egziabher de ano em ano.
+E quando os filhos de Esrael entrarem na terra que possuirão, na terra de Kanaan, e armarem a tenda de Egziabher no meio da terra, em uma das suas hostes, até que seja construído o santuário de Egziabher sobre a terra, estejam vindo e fazendo a Paska no meio da tenda de Egziabher, e abatam-na diante de Egziabher de ano em ano.
 
 [Nota J49-N18](#j49-n18)
 
@@ -155,7 +155,7 @@ E quando os filhos de Esrael entrarem na terra que possuirão, na terra de Kanaa
 
 ወበመዋዕል ፡ አመ ፡ ተሐንጸ ፡ ቤት ፡ በስመ ፡ እግዚአብሔር ፡ በምድረ ፡ ርስቶሙ ፡ ህየ ፡ ይሖሩ ፡ ወይጥብሑ ፡ ጳስካ ፡ ምሴተ ፡ እንዘ ፡ የዐርብ ፡ ፀሐይ ፡ በትሥልስታ ፡ ለዕለት ፡
 
-E nos dias em que for construída a casa no nome de Egziabher na terra da sua herança, ali vão e imolem a Paska à tarde, quando o sol se põe, no terço do dia.
+E nos dias em que for construída a casa no nome de Egziabher na terra da sua herança, ali vão e abatam a Paska à tarde, quando o sol se põe, no terço do dia.
 
 [Nota J49-N19](#j49-n19)
 
@@ -197,7 +197,7 @@ Porque esta festa fizestes com agitação[?] quando saíeis do Gebts, até que a
 
 ### J49-N01: Fasika; décimo quarto; imolar
 
-CSCO510 p.245-251/PDF262-268, 49:1. ፋሲካ: Fasika (Páscoa), nome novo no glossário (Leslau fāsikā p.168/PDF220: Passover, do grego paskha); em 49:2 e no resto do capítulo o texto usa a outra forma, ጳስካ, Paska, mantida como está. ትእዛዝ: mandamento, singular; o inglês tem plural. ዐሡሩ ፡ ወረቡዑ: décimo quarto [dia], ordinal de data; ዐሡሩ pelo impresso (ver a conferência). ጠብሐ: imolar (Leslau ṭabḥa p.585/PDF637: slaughter, sacrifice). መሰየ: entardecer (masya p.368/PDF420). ዕርበት: ocaso (ʿərbat p.69/PDF121). Transcrição corrigida contra o impresso: recebido ዐሡር, impresso ዐሡሩ; CSCO510 p.245/PDF262, linha 15, ampliação a 3,5x; lema do aparato ዐሡሩ (ዐሡር 25 35 44). Última letra ሩ, como em ዐሡሩ de 49:10 (PDF265, linha 6); a forma recebida é a variante de três manuscritos.
+CSCO510 p.245-251/PDF262-268, 49:1. ፋሲካ: Fasika (Páscoa), nome novo no glossário (Leslau fāsikā p.168/PDF220: Passover, do grego paskha); em 49:2 e no resto do capítulo o texto usa a outra forma, ጳስካ, Paska, mantida como está. ትእዛዝ: mandamento, singular; o inglês tem plural. ዐሡሩ ፡ ወረቡዑ: décimo quarto [dia], ordinal de data; ዐሡሩ pelo impresso (ver a conferência). ጠብሐ: abater, como 7:30 e 22:3 (Leslau ṭabḥa p.585/PDF637: slaughter, sacrifice). መሰየ: entardecer (masya p.368/PDF420). ዕርበት: ocaso (ʿərbat p.69/PDF121). Transcrição corrigida contra o impresso: recebido ዐሡር, impresso ዐሡሩ; CSCO510 p.245/PDF262, linha 15, ampliação a 3,5x; lema do aparato ዐሡሩ (ዐሡር 25 35 44). Última letra ሩ, como em ዐሡሩ de 49:10 (PDF265, linha 6); a forma recebida é a variante de três manuscritos.
 
 <a id="j49-n02"></a>
 
@@ -245,7 +245,7 @@ CSCO510 p.245-251/PDF262-268, 49:8. ሥርዐት ፡ ዘለዓለም: ordenança
 
 ### J49-N09: Puro e perto; desarraigado; pecado
 
-CSCO510 p.245-251/PDF262-268, 49:9. ለአብኦ: ኦ/አ indistinto no impresso (ver a conferência). ቍርባን: oferta, como o glossário. ይሠረው: seja desarraigado (Leslau śarrawa p.535/PDF587: root out, extirpate); a forma é passiva, ይሠረው pelo impresso (ver a conferência). ቅሩብ: perto (qərub p.440/PDF492). O latim tem não saberá em lugar de não veio, e imundo por puro, erro (CSCO511 p.317/PDF354). በዕለተ ፡ በዓሉ: da festa dele ou dela. ርእስ: cabeça, aqui reflexivo, sobre si mesmo. Transcrição corrigida contra o impresso: recebido ወይሠረዉ, impresso ወይሠረው; CSCO510 p.248/PDF265, linha 2, ampliação a 10x; lema do aparato ይሠረው (ይሠርዎ 21 38; -ዉ 58). Última letra ው, igual ao ው de ውእቱ ao lado; a forma recebida é a variante do manuscrito 58.
+CSCO510 p.245-251/PDF262-268, 49:9. ለአብኦ: ኦ/አ indistinto no impresso (ver a conferência). ቍርባን: oferta, como o glossário. ይሠረው: seja extirpado (Leslau śarrawa p.535/PDF587: root out, extirpate); a forma é passiva, ይሠረው pelo impresso (ver a conferência). ቅሩብ: perto (qərub p.440/PDF492). O latim tem não saberá em lugar de não veio, e imundo por puro, erro (CSCO511 p.317/PDF354). በዕለተ ፡ በዓሉ: da festa dele ou dela. ርእስ: cabeça, aqui reflexivo, sobre si mesmo. Transcrição corrigida contra o impresso: recebido ወይሠረዉ, impresso ወይሠረው; CSCO510 p.248/PDF265, linha 2, ampliação a 10x; lema do aparato ይሠረው (ይሠርዎ 21 38; -ዉ 58). Última letra ው, igual ao ው de ውእቱ ao lado; a forma recebida é a variante do manuscrito 58.
 
 <a id="j49-n10"></a>
 
@@ -263,7 +263,7 @@ CSCO510 p.245-251/PDF262-268, 49:11. በማእከለ ፡ ምሴታት: entre as 
 
 ### J49-N12: Imolação; comerão; e além
 
-CSCO510 p.245-251/PDF262-268, 49:12. ጠቢሖቱ: o seu imolar, infinitivo de ጠብሐ (Leslau ṭabḥa p.585/PDF637); ኢይከውን, literal não será, não convém. ጊዜ: tempo, também hora. ወይበልዕዎ: indicativo, a comerão, como a maioria dos manuscritos; o latim e quatro manuscritos têm subjuntivo (CSCO511 p.318/PDF355); o primeiro português tinha comam-na. ወከሐ: e além (Leslau kahā p.278/PDF330: yonder, farther on, beyond); o primeiro português o deixava sem tradução, com [?]. O CSCO511 p.319/PDF356 lê and beyond e explica o hoc do latim por confusão de duas palavras hebraicas. እምሣልስተ: desde o terço, com እም; o primeiro português tinha depois do. A falta de divisor entre ሌሊት e ወከሐ no impresso está na conferência. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.245-251/PDF262-268, 49:12. ጠቢሖቱ: o seu abater, infinitivo de ጠብሐ (Leslau ṭabḥa p.585/PDF637); ኢይከውን, literal não será, não convém. ጊዜ: tempo, também hora. ወይበልዕዎ: indicativo, a comerão, como a maioria dos manuscritos; o latim e quatro manuscritos têm subjuntivo (CSCO511 p.318/PDF355); o primeiro português tinha comam-na. ወከሐ: e além (Leslau kahā p.278/PDF330: yonder, farther on, beyond); o primeiro português o deixava sem tradução, com [?]. O CSCO511 p.319/PDF356 lê and beyond e explica o hoc do latim por confusão de duas palavras hebraicas. እምሣልስተ: desde o terço, com እም; o primeiro português tinha depois do. A falta de divisor entre ሌሊት e ወከሐ no impresso está na conferência. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j49-n13"></a>
 
@@ -305,7 +305,7 @@ CSCO510 p.245-251/PDF262-268, 49:18. ተከለ: armar a tenda; literal plantar (
 
 ### J49-N19: Herança; subjuntivos; o terço
 
-CSCO510 p.245-251/PDF262-268, 49:19. ርስት: herança. ይሖሩ ፡ ወይጥብሑ: subjuntivos, vão e imolem (CSCO511 p.323/PDF360); o primeiro português tinha futuros. ትሥልስት: o terço, variante de ሣልስት, como 49:10. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.245-251/PDF262-268, 49:19. ርስት: herança. ይሖሩ ፡ ወይጥብሑ: subjuntivos, vão e abatam (CSCO511 p.323/PDF360); o primeiro português tinha futuros. ትሥልስት: o terço, variante de ሣልስት, como 49:10. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j49-n20"></a>
 

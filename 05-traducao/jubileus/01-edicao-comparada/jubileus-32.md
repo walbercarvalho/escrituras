@@ -171,7 +171,7 @@ E acabou de falar com ele e subiu de junto dele; e Yaaqob [o] via, até que subi
 
 ወርእየ ፡ በራእየ ፡ ሌሊት ፡ ወናሁ ፡ መልአክ ፡ ይወርድ ፡ እምሰማይ ፡ ወሰብዑ ፡ ሰሌዳት ፡ ውስተ ፡ እደዊሁ ፡ ወወሀቦ ፡ ለያዕቆብ ፡ ወአንበቦን ፡ ወአንበበ ፡ ኵሎ ፡ ዘጽሑፍ ፡ ውስቴቶን ፡ ዘይከውን ፡ ሎቱ ፡ ወለውሉዱ ፡ በኵሉ ፡ ዓለማት ።
 
-E viu numa visão da noite, e eis um anjo descendo do céu, e sete placas nas suas mãos; e deu[-as] a Yaaqob, e ele as leu, e leu tudo o que estava escrito nelas, o que aconteceria a ele e aos seus filhos em todos os séculos.
+E viu numa visão da noite, e eis um anjo descendo do céu, e sete placas nas suas mãos; e deu[-as] a Yaaqob, e ele as leu, e leu tudo o que estava escrito nelas, o que aconteceria a ele e aos seus filhos em todas as eras.
 
 [Nota J32-N21](#j32-n21)
 
@@ -405,7 +405,7 @@ CSCO510 p.175-181/PDF192-198, 32:20. Comparado com o apoio CSCO511 p.208-218/PDF
 
 ### J32-N21: Placas; leu e leu
 
-CSCO510 p.175-181/PDF192-198, 32:21. ሰሌዳት: placas (Leslau saledā I p.499/PDF551: tablet, board, thin metal plate), do grego; palavra distinta de ጽላት, tábuas (do céu). ወአንበበ ... ወአንበበ: e leu ... e leu; o latim tem no segundo cognouit, e o CSCO511 p.213/PDF250 julga o segundo verbo provável erro por confusão grega entre leu e soube. O português segue o texto. በኵሉ: em todos, forma do impresso. Transcrição corrigida contra o impresso: recebido በኩሉ, impresso በኵሉ; CSCO510 p.179/PDF196, linha 6, ampliação a 14x; sem lema. Letra ኵ, igual à de ኵሎ nas linhas 5 e 7: em todos os séculos.
+CSCO510 p.175-181/PDF192-198, 32:21. ሰሌዳት: placas (Leslau saledā I p.499/PDF551: tablet, board, thin metal plate), do grego; palavra distinta de ጽላት, tábuas (do céu). ወአንበበ ... ወአንበበ: e leu ... e leu; o latim tem no segundo cognouit, e o CSCO511 p.213/PDF250 julga o segundo verbo provável erro por confusão grega entre leu e soube. O português segue o texto. በኵሉ: em todos, forma do impresso. Transcrição corrigida contra o impresso: recebido በኩሉ, impresso በኵሉ; CSCO510 p.179/PDF196, linha 6, ampliação a 14x; sem lema. Letra ኵ, igual à de ኵሎ nas linhas 5 e 7: em todas as eras.
 
 <a id="j32-n22"></a>
 

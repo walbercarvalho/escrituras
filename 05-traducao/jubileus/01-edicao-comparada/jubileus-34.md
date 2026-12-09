@@ -107,7 +107,7 @@ E os filhos de Yaaqob degolaram um bode das cabras, e mancharam a veste de Yosef
 
 ወለሐወ ፡ ኵላ ፡ ይእተ ፡ ሌሊተ ፡ እስመ ፡ ሰርከ ፡ አምጽኡ ፡ ሎቱ ፡ ኪያሁ ፡ ወፈፀነ ፡ በላሐ ፡ ሞቱ ፡ ወይቤ ፡ ከመ ፡ አርዌ ፡ ፀዋግ ፡ በልዖ ፡ ለዮሴፍ ፡ ወላሐዉ ፡ ምስሌሁ ፡ ኵሉ ፡ ሰብአ ፡ ቤቱ ፡ በዛቲ ፡ ዕለት ፡ ወሀለዉ ፡ እንዘ ፡ የሐምሙ ፡ ወይላሕዉ ፡ ምስሌሁ ፡ ኵላ ፡ ይእተ ፡ ዕለተ ።
 
-E lamentou-se toda aquela noite, pois à tarde lha trouxeram; e ficou febril pelo luto da morte dele, e disse: Uma fera cruel devorou Yosef. E lamentaram com ele todas as pessoas da sua casa naquele dia; e estavam sofrendo e lamentando com ele todo aquele dia.
+E lamentou-se toda aquela noite, pois à tarde lha trouxeram; e ficou febril pelo luto da morte dele, e disse: Um animal selvagem cruel devorou Yosef. E lamentaram com ele todas as pessoas da sua casa naquele dia; e estavam sofrendo e lamentando com ele todo aquele dia.
 
 [Nota J34-N13](#j34-n13)
 
@@ -253,7 +253,7 @@ CSCO510 p.186-190/PDF203-207, 34:12. ዘብሑ: degolaram (Leslau zabḥa p.631/
 
 ### J34-N13: Noite; febril; fera cruel
 
-CSCO510 p.186-190/PDF203-207, 34:13. ሌሊተ: noite; muitos manuscritos têm dia, e o CSCO511 p.228/PDF265 mantém noite e à tarde. ወፈፀነ: e ficou febril (Leslau faḍana, faṣana p.156/PDF208: be feverish, shiver), com as duas grafias no mesmo verbete; o primeiro português pôs consumiu-se[?], corrigido. ላሐ: luto (Leslau lāḥ p.312/PDF364). አርዌ ፡ ፀዋግ: fera cruel (Leslau ʾarwe p.40/PDF92); o CSCO511 não traduz cruel. የሐምሙ: sofrendo (Leslau ḥamma p.233/PDF285: be in pain, be afflicted). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.186-190/PDF203-207, 34:13. ሌሊተ: noite; muitos manuscritos têm dia, e o CSCO511 p.228/PDF265 mantém noite e à tarde. ወፈፀነ: e ficou febril (Leslau faḍana, faṣana p.156/PDF208: be feverish, shiver), com as duas grafias no mesmo verbete; o primeiro português pôs consumiu-se[?], corrigido. ላሐ: luto (Leslau lāḥ p.312/PDF364). አርዌ ፡ ፀዋግ: animal selvagem cruel (Leslau ʾarwe p.40/PDF92); o CSCO511 não traduz cruel. የሐምሙ: sofrendo (Leslau ḥamma p.233/PDF285: be in pain, be afflicted). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j34-n14"></a>
 

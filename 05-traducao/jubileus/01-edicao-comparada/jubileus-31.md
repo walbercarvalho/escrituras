@@ -107,7 +107,7 @@ E o espírito de profecia desceu à sua boca, e pegou Lewi pela sua mão direita
 
 ወተመይጠ ፡ ኀበ ፡ ሌዊ ፡ ቅድመ ፡ ወአኀዘ ፡ ይባርኮ ፡ መቅድመ ፡ ወይቤሎ ፡ ይባርከ ፡ እግዚአ ፡ ኵሉ ፡ ውእቱ ፡ እግዚአ ፡ ኵሉ ፡ ዓለማት ። ኪያከ ፡ ወውሉደከ ፡ ለኵሉ ፡ ዓለማት ።
 
-E voltou-se primeiro para Lewi e começou a abençoá-lo primeiro, e disse-lhe: Abençoe-te o Senhor de tudo, ele, o Senhor de todos os séculos, a ti e a teus filhos, por todos os séculos.
+E voltou-se primeiro para Lewi e começou a abençoá-lo primeiro, e disse-lhe: Abençoe-te o Senhor de tudo, ele, o Senhor de todas as eras, a ti e a teus filhos, por todas as eras.
 
 [Nota J31-N13](#j31-n13)
 
@@ -115,7 +115,7 @@ E voltou-se primeiro para Lewi e começou a abençoá-lo primeiro, e disse-lhe: 
 
 ወየሀብከ ፡ እግዚአብሔር ፡ ለከ ፡ ወለዘርእከ ፡ ዕበየ ፡ ዐባየ ፡ ለክብር ፡ ወኪያከ ፡ ወዘርእከ ፡ ያቅርብ ፡ ኀቤሁ ፡ እምኵሉ ፡ ዘሥጋ ፡ ከመ ፡ ይትለአክ ፡ ውስተ ፡ መቅደሱ ፡ ከመ ፡ መላእክተ ፡ ገጽ ፡ ወከመ ፡ ቅዱሳን ። ከማሆሙ ፡ ይከውን ፡ ዘርኦሙ ፡ ለውሉድከ ፡ ለክብር ፡ ወለዕበይ ፡ ወለቅዳሴ ፡ ወያዕብዮሙ ፡ ውስተ ፡ ኵሉ ፡ ዓለማት ፡
 
-E Egziabher te dê, a ti e à tua descendência, grandeza grande para honra; e a ti e à tua descendência faça aproximar-se dele dentre toda carne, para servir no seu santuário como os anjos da face e como os santos. Como eles será a descendência dos teus filhos, para honra, grandeza e santificação, e os engrandeça por todos os séculos.
+E Egziabher te dê, a ti e à tua descendência, grandeza grande para honra; e a ti e à tua descendência faça aproximar-se dele dentre toda carne, para servir no seu santuário como os anjos da face e como os santos. Como eles será a descendência dos teus filhos, para honra, grandeza e santificação, e os engrandeça por todas as eras.
 
 [Nota J31-N14](#j31-n14)
 
@@ -131,7 +131,7 @@ E serão governantes, juízes e chefes[?] para toda a descendência dos filhos d
 
 ኪያከ ፡ ጸውዐት ፡ እምከ ፡ ስመከ ፡ ሌዊሃ ፡ ወበአማን ፡ ጸውዐት ፡ ስመከ ፡ ልጹቆ ፡ ለእግዚአብሔር ፡ ትከውን ፡ ወሱታፌ ፡ ኵሎሙ ፡ ውሉደ ፡ ያዕቆብ ። ማእዱ ፡ ለከ ፡ ትኩን ፡ ወአንተ ፡ ወውሉድከ ፡ ብልዕዋ ፡ ወለኵሉ ፡ ትውልድ ፡ ትኩን ፡ ማእድከ ፡ ምልእተ ፡ ወኢይሕጽጽ ፡ እክልከ ፡ ለኵሉ ፡ ዓለማት ፡
 
-A ti, a tua mãe chamou o teu nome Lewi, e verdadeiramente chamou o teu nome: unido a Egziabher serás, e companheiro de todos os filhos de Yaaqob. A mesa dele seja tua, e tu e os teus filhos comei-a; e por todas as gerações seja a tua mesa cheia, e não falte o teu alimento por todos os séculos.
+A ti, a tua mãe chamou o teu nome Lewi, e verdadeiramente chamou o teu nome: unido a Egziabher serás, e companheiro de todos os filhos de Yaaqob. A mesa dele seja tua, e tu e os teus filhos comei-a; e por todas as gerações seja a tua mesa cheia, e não falte o teu alimento por todas as eras.
 
 [Nota J31-N16](#j31-n16)
 
@@ -139,7 +139,7 @@ A ti, a tua mãe chamou o teu nome Lewi, e verdadeiramente chamou o teu nome: un
 
 ወኵሎሙ ፡ እለ ፡ ይጸልኡከ ፡ ቅድሜከ ፡ ይደቁ ፡ ወኵሎሙ ፡ ፀርከ ፡ ይሠረዉ ፡ ወይትሐጐሉ ፡ ዘይባርከከ ፡ ቡሩክ ፡ ወኵሉ ፡ ሕዝብ ፡ ዘይረግሙከ ፡ ይኩኑ ፡ ርጉማነ ።
 
-E todos os que te odeiam caiam diante de ti, e todos os teus adversários sejam arrancados e pereçam; quem te abençoa [seja] abençoado, e todo povo que te amaldiçoa seja amaldiçoado.
+E todos os que te odeiam caiam diante de ti, e todos os teus adversários sejam extirpados e pereçam; quem te abençoa [seja] abençoado, e todo povo que te amaldiçoa seja amaldiçoado.
 
 [Nota J31-N17](#j31-n17)
 
@@ -163,7 +163,7 @@ Em ti esteja o auxílio de Yaaqob, e em ti se ache a salvação de Esrael.
 
 ወአመ ፡ ዕለተ ፡ ትነብር ፡ ውስተ ፡ መንበረ ፡ ክብረ ፡ ጽድቅከ ፡ ትከውን ፡ ዐባይ ፡ ሰላም ፡ ለኵሉ ፡ ዘርአ ፡ ውሉዱ ፡ ለፍቁር ። ዘይባርከከ ፡ ቡሩክ ፡ ወኵሎሙ ፡ እለ ፡ ይጸልኡከ ፡ ወይሠቅዩከ ፡ ወእለሂ ፡ ይረግሙከ ፡ ይሤረዉ ፡ ወይትሐጐሉ ፡ እምድር ፡ ወይኩኑ ፡ ርጉማነ ።
 
-E no dia em que te sentares no trono da honra da tua justiça, haverá grande paz para toda a descendência dos filhos do amado. Quem te abençoa [seja] abençoado; e todos os que te odeiam e te afligem, e também os que te amaldiçoam, sejam arrancados e pereçam da terra, e sejam amaldiçoados.
+E no dia em que te sentares no trono da honra da tua justiça, haverá grande paz para toda a descendência dos filhos do amado. Quem te abençoa [seja] abençoado; e todos os que te odeiam e te afligem, e também os que te amaldiçoam, sejam extirpados e pereçam da terra, e sejam amaldiçoados.
 
 [Nota J31-N20](#j31-n20)
 
@@ -341,7 +341,7 @@ CSCO510 p.169-175/PDF186-192, 31:12. ትንቢት: profecia (Leslau tənbit p.38
 
 ### J31-N13: Primeiro; Senhor de tudo; séculos
 
-CSCO510 p.169-175/PDF186-192, 31:13. መቅድመ: primeiro, em primeiro lugar (Leslau maqdəma p.421/PDF473). እግዚአ ፡ ኵሉ: o Senhor de tudo, sem -ብሔር. ዓለማት: séculos, plural de ዓለም; a palavra também é mundos; o CSCO511 p.203/PDF240 dá ages nas duas ocorrências, e o português dá séculos nas duas. A marca do primeiro português foi retirada. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.169-175/PDF186-192, 31:13. መቅድመ: primeiro, em primeiro lugar (Leslau maqdəma p.421/PDF473). እግዚአ ፡ ኵሉ: o Senhor de tudo, sem -ብሔር. ዓለማት: eras, plural de ዓለም; a palavra também é mundos; o CSCO511 p.203/PDF240 dá ages nas duas ocorrências, e o português dá eras nas duas, como em 2:1 e 22:9. A marca do primeiro português foi retirada. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j31-n14"></a>
 
@@ -365,7 +365,7 @@ CSCO510 p.169-175/PDF186-192, 31:16. ልጹቅ: unido (Leslau ləṣuq p.319/PDF
 
 ### J31-N17: Caiam; adversários
 
-CSCO510 p.169-175/PDF186-192, 31:17. ይደቁ: caiam; o lema é wadqa, imperfeito yədaq (Leslau p.604/PDF656: fall, fall down). ፀር: adversário. ይሠረዉ ፡ ወይትሐጐሉ: sejam arrancados e pereçam; o mesmo par em 15:28, 16:9, 30:10 e 49:9 (CSCO511 p.205/PDF242).
+CSCO510 p.169-175/PDF186-192, 31:17. ይደቁ: caiam; o lema é wadqa, imperfeito yədaq (Leslau p.604/PDF656: fall, fall down). ፀር: adversário. ይሠረዉ ፡ ወይትሐጐሉ: sejam extirpados e pereçam; o mesmo par em 15:28, 16:9, 30:10 e 49:9 (CSCO511 p.205/PDF242).
 
 <a id="j31-n18"></a>
 

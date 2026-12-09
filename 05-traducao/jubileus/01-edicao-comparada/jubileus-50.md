@@ -99,7 +99,7 @@ Só este trabalho seja feito nos dias de sábados, na casa do santuário de Egzi
 
 ወኵሉ ፡ ሰብእ ፡ ዘይገብር ፡ ግብረ ፡ ወዘሂ ፡ የሐውር ፡ መንገደ ፡ ወዘሂ ፡ ይትቀነይ ፡ ወፍረ ፡ ወእመሂ ፡ በቤቱ ፡ ወእመሂ ፡ በኵሉ ፡ መካን ። ወዘሂ ፡ ያነድድ ፡ እሳተ ፡ ወዘሂ ፡ ይጼዐን ፡ ዲበ ፡ ኵሉ ፡ እንስሳ ። ወዘሂ ፡ ይነግድ ፡ በሐመር ፡ ባሕረ ፡ ወኵሉ ፡ ሰብእ ፡ ዘይዘብጥ ፡ ወይቀትል ፡ ምንተሂ ፡ ወዘሂ ፡ የሐርድ ፡ እንስሳ ፡ ወዖፈ ፡ ወዘሂ ፡ አሥገረ ፡ እመሂ ፡ አርዌ ፡ ወዖፈ ፡ ወእመሂ ፡ ዓሣ ፡ ወዘሂ ፡ ይጸውም ፡ ወይገብር ፡ ፀብአ ፡ በዕለተ ፡ ሰንበት ፡
 
-E todo homem que fizer trabalho, e quem andar em viagem, e quem trabalhar o campo, seja na sua casa, seja em qualquer lugar; e quem acender fogo, e quem montar sobre qualquer animal, e quem viajar de navio pelo mar; e todo homem que bater e matar qualquer coisa, e quem abater animal e ave, e quem capturar, seja fera e ave, seja peixe, e quem jejuar e fizer guerra no dia de sábado:
+E todo homem que fizer trabalho, e quem andar em viagem, e quem trabalhar o campo, seja na sua casa, seja em qualquer lugar; e quem acender fogo, e quem montar sobre qualquer animal, e quem viajar de navio pelo mar; e todo homem que bater e matar qualquer coisa, e quem abater animal e ave, e quem capturar, seja animal selvagem e ave, seja peixe, e quem jejuar e fizer guerra no dia de sábado:
 
 [Nota J50-N12](#j50-n12)
 
@@ -183,7 +183,7 @@ CSCO510 p.251-255/PDF268-272, 50:11. አስተስረየ: fazer expiação (Lesla
 
 ### J50-N12: Trabalhos proibidos no sábado
 
-CSCO510 p.251-255/PDF268-272, 50:12. ይትቀነይ ፡ ወፍረ: trabalhar o campo (Leslau wafr p.606/PDF658: field, farmland); ተቀንየ, servir, como 48:18. ወእመሂ pelo impresso (ver a conferência). ይጼዐን: montar; o Leslau dá montar e embarcar à forma reflexiva taṣaʿna, e carregar à forma simples (ṣaʿana p.543/PDF595); com ዲበ ፡ ኵሉ ፡ እንስሳ, sobre qualquer animal, a forma é a de montar. ሐመር: navio (ḥamar p.234/PDF286). ሐረደ: abater, degolar (ḥarada p.241/PDF293). አሥገረ: capturar, como 26:4; አርዌ: fera (ʾarwe p.40/PDF92). ጾመ: jejuar (ṣoma p.566/PDF618). ፀብእ: guerra, como 20:2. O versículo não tem verbo principal: a sentença está em 50:13. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ወእመኒ, impresso ወእመሂ; CSCO510 p.255/PDF272, linha 4, ampliação a 5x e 10x; aparato: እመሂ³ om. 20. Última letra ሂ, igual a እመሂ ፡ አርዌ na mesma linha e diferente do ኒ de ዘወሀበኒ (linhas 8 e 9).
+CSCO510 p.251-255/PDF268-272, 50:12. ይትቀነይ ፡ ወፍረ: trabalhar o campo (Leslau wafr p.606/PDF658: field, farmland); ተቀንየ, servir, como 48:18. ወእመሂ pelo impresso (ver a conferência). ይጼዐን: montar; o Leslau dá montar e embarcar à forma reflexiva taṣaʿna, e carregar à forma simples (ṣaʿana p.543/PDF595); com ዲበ ፡ ኵሉ ፡ እንስሳ, sobre qualquer animal, a forma é a de montar. ሐመር: navio (ḥamar p.234/PDF286). ሐረደ: abater, degolar (ḥarada p.241/PDF293). አሥገረ: capturar, como 26:4; አርዌ: animal selvagem (ʾarwe p.40/PDF92). ጾመ: jejuar (ṣoma p.566/PDF618). ፀብእ: guerra, como 20:2. O versículo não tem verbo principal: a sentença está em 50:13. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ወእመኒ, impresso ወእመሂ; CSCO510 p.255/PDF272, linha 4, ampliação a 5x e 10x; aparato: እመሂ³ om. 20. Última letra ሂ, igual a እመሂ ፡ አርዌ na mesma linha e diferente do ኒ de ዘወሀበኒ (linhas 8 e 9).
 
 <a id="j50-n13"></a>
 

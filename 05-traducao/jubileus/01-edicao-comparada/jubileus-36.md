@@ -51,7 +51,7 @@ E a respeito da coisa dos ídolos, eu vos admoesto que os desprezeis e lhes seja
 
 ተዘከርዎ ፡ ውሉድየ ፡ ለእግዚአብሔር ፡ ለአምላከ ፡ አብርሃም ፡ አቡክሙ ፡ ወእምዝ ፡ አነኒ ፡ አምለክዎ ፡ ወተቀነይኩ ፡ ሎቱ ፡ ዘበ ፡ ጽድቅ ፡ ወበስፉሕ ፡ ከመ ፡ ያብዝኅክሙ ፡ ወያልህቅ ፡ ዘርእክሙ ፡ ከመ ፡ ከዋክብተ ፡ ሰማይ ፡ ለብዝኅ ፡ ወይትክልክሙ ፡ ውስተ ፡ ምድር ፡ ተክለ ፡ ጽድቅ ፡ ዘኢይሤረው ፡ ለኵሉ ፡ ትውልድ ፡ ዘለዓለም ።
 
-Lembrai-vos, meus filhos, de Egziabher, o Amlak de Abreham, vosso pai, e depois eu também o adorei e o servi em justiça e com largueza, para que vos multiplique e faça crescer a vossa descendência como as estrelas do céu em multidão, e vos plante na terra [como] planta de justiça, que não será arrancada por todas as gerações eternas.
+Lembrai-vos, meus filhos, de Egziabher, o Amlak de Abreham, vosso pai, e depois eu também o adorei e o servi em justiça e com largueza, para que vos multiplique e faça crescer a vossa descendência como as estrelas do céu em multidão, e vos plante na terra [como] planta de justiça, que não será extirpada por todas as gerações eternas.
 
 [Nota J36-N06](#j36-n06)
 

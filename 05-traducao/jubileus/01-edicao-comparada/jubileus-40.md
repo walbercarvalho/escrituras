@@ -67,7 +67,7 @@ E vestiu-o com veste de bisso, e pôs-lhe ao pescoço um colar de ouro; e procla
 
 ወመበለ ፡ ዮሴፍ ፡ ውስተ ፡ ኵሉ ፡ ምድረ ፡ ግብጽ ፡ ወአፍቀርዎ ፡ ኵሎሙ ፡ መኳንንቲሁ ፡ ለፈርዖን ፡ ወኵሎሙ ፡ ላእካኒሁ ፡ ወኵሎሙ ፡ እለ ፡ ይገብሩ ፡ ግብረ ፡ ንጉሥ ። እስመ ፡ በርትዕ ፡ የሐውር ፡ ወአልቦ ፡ ትዕቢተ ፡ ወአዕብዮ ፡ ልብ ፡ ወነሢአ ፡ ገጽ ፡ ወአልቦ ፡ ነሢአ ፡ ሕልያን ፡ እስመ ፡ በርትዕ ፡ ይኴንን ፡ ለኵሉ ፡ አሕዛበ ፡ ምድር ።
 
-E Yosef governou sobre toda a terra do Gebts; e amaram-no todos os governantes de Faron, e todos os seus servidores, e todos os que faziam a obra do rei, pois andava em retidão; e não [havia nele] soberba, nem altivez de coração, nem acepção de pessoa, e não [havia] recebimento de suborno, pois em retidão julgava todos os povos da terra.
+E Yosef governou sobre toda a terra do Gebts; e amaram-no todos os governantes de Faron, e todos os seus servidores, e todos os que faziam a obra do rei, pois andava em retidão; e não [havia nele] soberba, nem altivez de coração, nem acepção de pessoa, e não [havia] recebimento de suborno, pois em retidão julgava todas as nações da terra.
 
 [Nota J40-N08](#j40-n08)
 

@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወአንበረ ፡ ክልኤሆን ፡ አጻብዐ ፡ ያዕቆብ ፡ ዲበ ፡ አዕይንቲሁ ፡ ወባረኮ ፡ ለአምላከ ፡ አማልክት ፡ ወከደነ ፡ ገጾ ፡ ወሰፍሐ ፡ እገሪሁ ፡ ወኖመ ፡ ንዋመ ፡ ዘለዓለም ። ወተጋብአ ፡ ኀበ ፡ አበዊሁ ።
 
-E pôs os dois dedos de Yaaqob sobre os seus olhos, e bendisse o Amlak dos amlaks; e cobriu a sua face e estendeu os seus pés, e dormiu o sono eterno, e foi reunido junto aos seus pais.
+E pôs os dois dedos de Yaaqob sobre os seus olhos, e bendisse o Amlak dos deuses; e cobriu a sua face e estendeu os seus pés, e dormiu o sono eterno, e foi reunido junto aos seus pais.
 
 [Nota J23-N01](#j23-n01)
 
@@ -35,7 +35,7 @@ E Yaaqob despertou do seu sono, e eis que Abreham estava frio como granizo. E di
 
 ወተንሥአ ፡ እምሕፅኑ ፡ ወሮጸ ፡ ወነገራ ፡ ለርብቃ ፡ እሙ ። ወሖረት ፡ ርብቃ ፡ ኀበ ፡ ይስሐቅ ፡ ሌሊተ ፡ ወነገረቶ ፡ ወሖሩ ፡ ኅቡረ ፡ ወያዕቆብ ፡ ምስሌሆሙ ፡ ወማኅቶት ፡ ውስተ ፡ እዴሁ ፡ ወሐዊሮሙ ፡ ረከብዎ ፡ ለአብርሃም ፡ እንዘ ፡ ይሰክብ ፡ በድኖ ፡
 
-E levantou-se do seu seio, correu e contou a Rebqa, sua mãe. E Rebqa foi a Yeshaq de noite e contou-lhe; e foram juntos, e Yaaqob com eles, e uma lâmpada na sua mão; e, tendo ido, encontraram Abreham jazendo, o seu cadáver.
+E levantou-se do seu seio, correu e contou a Rebqa, sua mãe. E Rebqa foi a Yeshaq de noite e contou-lhe; e foram juntos, e Yaaqob com eles, e uma lâmpada na sua mão; e, tendo ido, acharam Abreham jazendo, o seu cadáver.
 
 [Nota J23-N04](#j23-n04)
 
@@ -287,7 +287,7 @@ CSCO510 p.125-132/PDF142-149, 23:3. ቈረ: ficou frio. በረድ: granizo, como
 
 ### J23-N04: O seu cadáver
 
-CSCO510 p.125-132/PDF142-149, 23:4. በድኖ: o seu cadáver, com sufixo e acusativo; ficou como aposto de Abreham. CSCO511 p.136/PDF173 supõe que a preposição antes de Abreham serve aos dois termos: encontraram o cadáver de Abreham jazendo.
+CSCO510 p.125-132/PDF142-149, 23:4. በድኖ: o seu cadáver, com sufixo e acusativo; ficou como aposto de Abreham. CSCO511 p.136/PDF173 supõe que a preposição antes de Abreham serve aos dois termos: acharam o cadáver de Abreham jazendo.
 
 <a id="j23-n05"></a>
 

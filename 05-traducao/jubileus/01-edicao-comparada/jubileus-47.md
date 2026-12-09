@@ -99,7 +99,7 @@ E no dia seguinte achaste dois dos filhos de Esrael brigando, e disseste àquele
 
 ወተምዕዐ ፡ ወተቈጥዐ ፡ ወይቤ ፡ መኑ ፡ ሤመከ ፡ ላዕሌነ ፡ መልአከ ፡ ወመኰንነ ፡ ትቅትለኒኑ ፡ ትፈቅድ ፡ በከመ ፡ ቀተልኮ ፡ ለግብጻዊ ፡ ወፈራህከ ፡ ወጐየይከ ፡ እምቅድመ ፡ ዝንቱ ፡ ነገር ።
 
-E ele irou-se e indignou-se, e disse: Quem te pôs sobre nós por chefe e governante? Queres matar-me como mataste o Gebtsawi? E temeste e fugiste por causa desta palavra.
+E ele irou-se e encolerizou-se, e disse: Quem te pôs sobre nós por chefe e governante? Queres matar-me como mataste o Gebtsawi? E temeste e fugiste por causa desta palavra.
 
 [Nota J47-N12](#j47-n12)
 
@@ -175,7 +175,7 @@ CSCO510 p.239-241/PDF256-258, 47:11. ተባአሰ: brigar um com o outro (Leslau
 
 ### J47-N12: Irar-se; chefe e governante; fugir
 
-CSCO510 p.239-241/PDF256-258, 47:12. ተምዕዐ ፡ ወተቈጥዐ: irou-se e indignou-se, dois verbos de ira (Leslau tamaʿəʿa p.325/PDF377; taqʷaṭṭəʿa p.453/PDF505). መልአከ: chefe (Leslau malʾak p.303/PDF355: messenger, angel, governor, chief, ruler); o Êxodo etíope usa a mesma palavra para o príncipe de Êx 2:14 (CSCO511 p.308/PDF345). መኰንን: governante, como o glossário; o inglês dá judge. ጐየ: fugir (gʷayya p.209/PDF261). እምቅድመ ፡ ዝንቱ ፡ ነገር: por causa desta palavra; ነገር, palavra, assunto. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.239-241/PDF256-258, 47:12. ተምዕዐ ፡ ወተቈጥዐ: irou-se e encolerizou-se, dois verbos de ira (Leslau tamaʿəʿa p.325/PDF377; taqʷaṭṭəʿa p.453/PDF505). መልአከ: chefe (Leslau malʾak p.303/PDF355: messenger, angel, governor, chief, ruler); o Êxodo etíope usa a mesma palavra para o príncipe de Êx 2:14 (CSCO511 p.308/PDF345). መኰንን: governante, como o glossário; o inglês dá judge. ጐየ: fugir (gʷayya p.209/PDF261). እምቅድመ ፡ ዝንቱ ፡ ነገር: por causa desta palavra; ነገር, palavra, assunto. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 ## Termos novos enviados ao glossário
 

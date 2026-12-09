@@ -29,7 +29,7 @@ E Adam nomeou todos eles, cada qual com seu nome. Conforme os chamou, assim se t
 
 ወበኃምስ ፡ እላ ፡ መዋዕል ፡ ሀለወ ፡ አዳም ፡ እንዘ ፡ ይሬኢ ፡ ዘንተ ፡ ኵሎ ፡ ተባዕተ ፡ ወአንስተ ፡ በኵሉ ፡ ዘመድ ፡ ዘበምድር ፡ ወውእቱሰ ፡ ሀሎ ፡ ባሕቲቱ ፡ ወአልቦ ፡ ዘረከበ ፡ ሎቱ ፡ ዘይረድኦ ፡ ዘከማሁ ።
 
-E durante estes cinco dias Adam ficou vendo tudo isso, machos e fêmeas em toda classe que [há] na terra. Ele, porém, estava sozinho e não encontrou para si quem o ajudasse, que [fosse] como ele.
+E durante estes cinco dias Adam ficou vendo tudo isso, machos e fêmeas em toda classe que [há] na terra. Ele, porém, estava sozinho e não achou para si quem o ajudasse, que [fosse] como ele.
 
 [Nota J03-N03](#j03-n03)
 
@@ -45,7 +45,7 @@ E Egziabher disse-nos, a nós: “Não [é] bom que o homem esteja sozinho; faç
 
 ወወደየ ፡ እግዚአብሔር ፡ አምላክነ ፡ ሕድመተ ፡ ላዕሌሁ ፡ ወኖመ ። ወነሥአ ፡ ለብእሲት ፡ እማእከለ ፡ አዕጽምቲሁ ፡ ዐጽመ ፡ አሐደ ፡ ወይእቲ ፡ ገቦ ፡ ፍጥረታ ፡ ለብእሲት ፡ እማእከለ ፡ አዕጽምቲሁ ፡ ወሐነጸ ፡ ሥጋ ፡ ህየንቴሃ ። ወሐነጸ ፡ ብእሲተ ፡
 
-E Egziabher, nosso Amlak (Deus), pôs sobre ele um sono profundo, e dormiu. Tomou, dentre os seus ossos, um osso para [fazer] uma mulher. Essa costela [foi] a origem da mulher dentre os seus ossos. Edificou carne no lugar dela e edificou a mulher.
+E Egziabher, nosso Amlak (Deus), pôs sobre ele um sono profundo, e dormiu. Tomou, dentre os seus ossos, um osso para [fazer] uma mulher. Essa costela [foi] a origem da mulher dentre os seus ossos. Construiu carne no lugar dela e construiu a mulher.
 
 [Nota J03-N05](#j03-n05)
 
@@ -189,7 +189,7 @@ E tomou folhas de figueira, costurou e fez para si um avental, e cobriu sua verg
 
 ወረገሞ ፡ እግዚአብሔር ፡ ለአርዌ ፡ ምድር ፡ ወተምዕዎ ፡ ለዓለም ። ወለብእሲትሂ ፡ ተምዕዓ ፡ እስመ ፡ ሰምዐት ፡ ቃለ ፡ አርዌ ፡ ምድር ፡ ወበልዐት ። ወይቤላ ፡
 
-E Egziabher amaldiçoou a serpente da terra e se indignou com ela para sempre. Também se indignou com a mulher, pois ouviu a voz da serpente da terra e comeu. Disse-lhe:
+E Egziabher amaldiçoou a serpente da terra e irou-se contra ela para sempre. Também se irou contra a mulher, pois ouviu a voz da serpente da terra e comeu. Disse-lhe:
 
 [Nota J03-N23](#j03-n23)
 
@@ -213,7 +213,7 @@ E também a Adam disse: “Porque ouviste tua mulher e comeste daquela árvore d
 
 ወገብረ ፡ ሎሙ ፡ አልባሰ ፡ ዘማእስ ፡ ወአልበሶሙ ፡ ወፈነዎሙ ፡ እምገነተ ፡ ኤዶም ።
 
-E fez para eles roupas de pele, vestiu-os e os mandou embora do jardim de Edom.
+E fez para eles roupas de pele, vestiu-os e os despediu do jardim de Edom.
 
 [Nota J03-N26](#j03-n26)
 
@@ -237,7 +237,7 @@ E naquele dia cessou a boca de todos os animais selvagens, dos animais doméstic
 
 ወፈነወ ፡ እምገነተ ፡ ኤዶም ፡ ኵሎ ፡ ዘሥጋ ፡ ዘሀሎ ፡ ውስተ ፡ ገነተ ፡ ኤዶም ፡ ወተዘርዉ ፡ ኵሉ ፡ ዘሥጋ ፡ በበ ፡ ዘመዶሙ ፡ ወበበ ፡ ፍጥረቶሙ ፡ ውስተ ፡ መካን ፡ ዘተፈጥረ ፡ ሎሙ ።
 
-E mandou embora do jardim de Edom toda carne que estava no jardim de Edom. Toda carne se dispersou, cada qual segundo sua classe e sua natureza, para os lugares que foram criados para eles.
+E despediu do jardim de Edom toda carne que estava no jardim de Edom. Toda carne se dispersou, cada qual segundo sua classe e sua natureza, para os lugares que foram criados para eles.
 
 [Nota J03-N29](#j03-n29)
 
@@ -307,7 +307,7 @@ CSCO510 p.15-21/PDF32-38, 3:2. Bäbä distribui os nomes. Não se introduziu uma
 
 ### J03-N03: Ajudante que fosse como ele
 
-CSCO510 p.15-21/PDF32-38, 3:3. O ativo rkb foi preservado: ele não encontrou para si. A construção portuguesa não havia quem encontrasse pode parecer um sujeito indeterminado; lê-se não encontrou ninguém para si. Ajuste de clareza abaixo não altera a agência. Rkb: Leslau p.469/PDF521, consulta já feita no capítulo 1.
+CSCO510 p.15-21/PDF32-38, 3:3. O ativo rkb foi preservado: ele não achou para si. A construção portuguesa não havia quem achasse pode parecer um sujeito indeterminado; lê-se não achou ninguém para si. Ajuste de clareza abaixo não altera a agência. Rkb: Leslau p.469/PDF521, consulta já feita no capítulo 1.
 
 <a id="j03-n04"></a>
 
@@ -319,7 +319,7 @@ CSCO510 p.15-21/PDF32-38, 3:4. A fala contém primeira pessoa plural, e também 
 
 ### J03-N05: Osso, costela, edificar
 
-CSCO510 p.15-21/PDF32-38, 3:5. ʿAṣm, osso, Leslau p.58/PDF110; gabo, lado/costela, p.176/PDF228; sono profundo, p.214/PDF266: imagens abertas. O contexto de um osso permite costela, mas a palavra tem também lado. Mantido edificou nas duas ocorrências; fechou seria substituição por outra redação de Gênesis.
+CSCO510 p.15-21/PDF32-38, 3:5. ʿAṣm, osso, Leslau p.58/PDF110; gabo, lado/costela, p.176/PDF228; sono profundo, p.214/PDF266: imagens abertas. O contexto de um osso permite costela, mas a palavra tem também lado. Mantido construiu nas duas ocorrências, como ሐነጸ em todo o livro; fechou seria substituição por outra redação de Gênesis.
 
 <a id="j03-n06"></a>
 
@@ -427,7 +427,7 @@ CSCO510 p.15-21/PDF32-38, 3:22. Ṭaqaba, costurar, Leslau p.595/PDF647; moraʾ,
 
 ### J03-N23: Maldição e ira
 
-CSCO510 p.15-21/PDF32-38, 3:23. Rgm é amaldiçoar; tamaʿʿa é indignar-se, família mʿʿ, com t de forma derivada, não raiz tmʿ. Corrigida a atribuição inicial de raiz na análise. Leslau p.325/PDF377 aberto, raiva/indignação. Não se acrescentaram quatro pernas para a serpente a partir de atribuições antigas discutíveis.
+CSCO510 p.15-21/PDF32-38, 3:23. Rgm é amaldiçoar; tamaʿʿa é irar-se, como o nome መዓት, ira, família mʿʿ, com t de forma derivada, não raiz tmʿ. Corrigida a atribuição inicial de raiz na análise. Leslau p.325/PDF377 aberto, raiva/indignação. Não se acrescentaram quatro pernas para a serpente a partir de atribuições antigas discutíveis.
 
 <a id="j03-n24"></a>
 
@@ -445,7 +445,7 @@ CSCO510 p.15-21/PDF32-38, 3:25. A fonte repete mədr, terra, inclusive tu és te
 
 ### J03-N26: Roupas de pele
 
-CSCO510 p.15-21/PDF32-38, 3:26. Maʾs, pele, Leslau p.324/PDF376 aberto. Não há nome de espécie animal nem indicação de sacrifício para produzir as vestes. Mandou embora mantém fnw, diferente de fazer entrar. Ge’ez corrigido em 08/12/2026, releitura integral: a transcrição recebida tem ወአልቦሶሙ; o impresso, CSCO510 p.20/PDF37, linha 9, tem ወአልበሶሙ, e o lema do aparato da mesma página é ወአልበሶሙ. Leslau labsa, causativo ʾalbasa, vestir, p.305/PDF357, imagem aberta. O português vestiu-os não muda.
+CSCO510 p.15-21/PDF32-38, 3:26. Maʾs, pele, Leslau p.324/PDF376 aberto. Não há nome de espécie animal nem indicação de sacrifício para produzir as vestes. Despediu mantém fnw (send away, Leslau fannawa p.163/PDF215), como 17:8, diferente de fazer entrar. Ge’ez corrigido em 08/12/2026, releitura integral: a transcrição recebida tem ወአልቦሶሙ; o impresso, CSCO510 p.20/PDF37, linha 9, tem ወአልበሶሙ, e o lema do aparato da mesma página é ወአልበሶሙ. Leslau labsa, causativo ʾalbasa, vestir, p.305/PDF357, imagem aberta. O português vestiu-os não muda.
 
 <a id="j03-n27"></a>
 

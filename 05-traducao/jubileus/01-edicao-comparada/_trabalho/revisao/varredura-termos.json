@@ -1,0 +1,3914 @@
+[
+ {
+  "geez": "ወተፈሥሐ",
+  "versiculos": 15,
+  "portugues": "alegrou-se",
+  "com": 14,
+  "dice": 0.97,
+  "outras": [],
+  "sem_a_palavra": [
+   "6:27"
+  ]
+ },
+ {
+  "geez": "ወኖመ",
+  "versiculos": 10,
+  "portugues": "dormiu",
+  "com": 9,
+  "dice": 0.95,
+  "outras": [],
+  "sem_a_palavra": [
+   "10:15"
+  ]
+ },
+ {
+  "geez": "ወርኅ",
+  "versiculos": 72,
+  "portugues": "mê",
+  "com": 69,
+  "dice": 0.94,
+  "outras": [
+   [
+    "início",
+    23,
+    0.45
+   ]
+  ],
+  "sem_a_palavra": [
+   "6:36",
+   "8:3",
+   "12:17"
+  ]
+ },
+ {
+  "geez": "ፀንሰት",
+  "versiculos": 18,
+  "portugues": "concebeu",
+  "com": 16,
+  "dice": 0.94,
+  "outras": [],
+  "sem_a_palavra": [
+   "16:4",
+   "16:15"
+  ]
+ },
+ {
+  "geez": "እግዚኦ",
+  "versiculos": 9,
+  "portugues": "egzio",
+  "com": 8,
+  "dice": 0.94,
+  "outras": [],
+  "sem_a_palavra": [
+   "43:11"
+  ]
+ },
+ {
+  "geez": "ዘይትሐወስ",
+  "versiculos": 9,
+  "portugues": "move",
+  "com": 8,
+  "dice": 0.94,
+  "outras": [
+   [
+    "selvagen",
+    7,
+    0.7
+   ],
+   [
+    "doméstico",
+    6,
+    0.55
+   ],
+   [
+    "animal",
+    8,
+    0.52
+   ]
+  ],
+  "sem_a_palavra": [
+   "3:28"
+  ]
+ },
+ {
+  "geez": "ዕሥራ",
+  "versiculos": 14,
+  "portugues": "vinte",
+  "com": 13,
+  "dice": 0.93,
+  "outras": [],
+  "sem_a_palavra": [
+   "28:13"
+  ]
+ },
+ {
+  "geez": "ሰማንያ",
+  "versiculos": 7,
+  "portugues": "oitenta",
+  "com": 6,
+  "dice": 0.92,
+  "outras": [],
+  "sem_a_palavra": [
+   "3:9"
+  ]
+ },
+ {
+  "geez": "ነሥአ",
+  "versiculos": 50,
+  "portugues": "tomou",
+  "com": 49,
+  "dice": 0.91,
+  "outras": [],
+  "sem_a_palavra": [
+   "29:4"
+  ]
+ },
+ {
+  "geez": "ኀደረ",
+  "versiculos": 30,
+  "portugues": "habitou",
+  "com": 26,
+  "dice": 0.91,
+  "outras": [],
+  "sem_a_palavra": [
+   "29:11",
+   "29:17",
+   "32:1",
+   "45:6"
+  ]
+ },
+ {
+  "geez": "ወድቀ",
+  "versiculos": 11,
+  "portugues": "caiu",
+  "com": 10,
+  "dice": 0.91,
+  "outras": [],
+  "sem_a_palavra": [
+   "46:14"
+  ]
+ },
+ {
+  "geez": "መጽኡ",
+  "versiculos": 11,
+  "portugues": "vieram",
+  "com": 10,
+  "dice": 0.91,
+  "outras": [],
+  "sem_a_palavra": [
+   "11:19"
+  ]
+ },
+ {
+  "geez": "ነየ",
+  "versiculos": 6,
+  "portugues": "eis-me",
+  "com": 5,
+  "dice": 0.91,
+  "outras": [
+   [
+    "aqui",
+    4,
+    0.53
+   ]
+  ],
+  "sem_a_palavra": [
+   "27:24"
+  ]
+ },
+ {
+  "geez": "ቦኡ",
+  "versiculos": 6,
+  "portugues": "entraram",
+  "com": 5,
+  "dice": 0.91,
+  "outras": [],
+  "sem_a_palavra": [
+   "49:18"
+  ]
+ },
+ {
+  "geez": "ወይቤልዎ",
+  "versiculos": 6,
+  "portugues": "disseram-lhe",
+  "com": 5,
+  "dice": 0.91,
+  "outras": [],
+  "sem_a_palavra": [
+   "37:11"
+  ]
+ },
+ {
+  "geez": "ዐርገ",
+  "versiculos": 16,
+  "portugues": "subiu",
+  "com": 14,
+  "dice": 0.9,
+  "outras": [],
+  "sem_a_palavra": [
+   "24:31",
+   "29:17"
+  ]
+ },
+ {
+  "geez": "ህየ",
+  "versiculos": 51,
+  "portugues": "ali",
+  "com": 41,
+  "dice": 0.89,
+  "outras": [],
+  "sem_a_palavra": [
+   "8:15",
+   "14:14",
+   "16:11",
+   "24:17",
+   "24:21",
+   "27:3",
+   "27:10",
+   "29:20",
+   "31:8",
+   "43:2"
+  ]
+ },
+ {
+  "geez": "አሕዛብ",
+  "versiculos": 33,
+  "portugues": "nação",
+  "com": 32,
+  "dice": 0.89,
+  "outras": [],
+  "sem_a_palavra": [
+   "45:9"
+  ]
+ },
+ {
+  "geez": "አዳም",
+  "versiculos": 23,
+  "portugues": "adam",
+  "com": 20,
+  "dice": 0.89,
+  "outras": [],
+  "sem_a_palavra": [
+   "3:20",
+   "12:30",
+   "13:2"
+  ]
+ },
+ {
+  "geez": "ቦአ",
+  "versiculos": 22,
+  "portugues": "entrou",
+  "com": 20,
+  "dice": 0.89,
+  "outras": [],
+  "sem_a_palavra": [
+   "28:13",
+   "28:21"
+  ]
+ },
+ {
+  "geez": "ኀምሳ",
+  "versiculos": 9,
+  "portugues": "cinquenta",
+  "com": 8,
+  "dice": 0.89,
+  "outras": [
+   [
+    "mataram",
+    4,
+    0.5
+   ]
+  ],
+  "sem_a_palavra": [
+   "48:1"
+  ]
+ },
+ {
+  "geez": "ተረክበ",
+  "versiculos": 5,
+  "portugues": "achado",
+  "com": 4,
+  "dice": 0.89,
+  "outras": [],
+  "sem_a_palavra": [
+   "43:7"
+  ]
+ },
+ {
+  "geez": "ወፅአ",
+  "versiculos": 31,
+  "portugues": "saiu",
+  "com": 30,
+  "dice": 0.88,
+  "outras": [],
+  "sem_a_palavra": [
+   "37:20"
+  ]
+ },
+ {
+  "geez": "ይቀርብ",
+  "versiculos": 12,
+  "portugues": "chegar",
+  "com": 11,
+  "dice": 0.88,
+  "outras": [],
+  "sem_a_palavra": [
+   "23:27"
+  ]
+ },
+ {
+  "geez": "አኀዘ",
+  "versiculos": 11,
+  "portugues": "começou",
+  "com": 10,
+  "dice": 0.87,
+  "outras": [],
+  "sem_a_palavra": [
+   "31:8"
+  ]
+ },
+ {
+  "geez": "አልቦሙ",
+  "versiculos": 8,
+  "portugues": "têm",
+  "com": 6,
+  "dice": 0.86,
+  "outras": [],
+  "sem_a_palavra": [
+   "44:33",
+   "44:34"
+  ]
+ },
+ {
+  "geez": "ሀበኒ",
+  "versiculos": 8,
+  "portugues": "dá-me",
+  "com": 6,
+  "dice": 0.86,
+  "outras": [],
+  "sem_a_palavra": [
+   "41:12",
+   "43:20"
+  ]
+ },
+ {
+  "geez": "ቀተሉ",
+  "versiculos": 7,
+  "portugues": "mataram",
+  "com": 6,
+  "dice": 0.86,
+  "outras": [
+   [
+    "cinquenta",
+    4,
+    0.5
+   ]
+  ],
+  "sem_a_palavra": [
+   "30:25"
+  ]
+ },
+ {
+  "geez": "አስምዕ",
+  "versiculos": 4,
+  "portugues": "testemunha",
+  "com": 3,
+  "dice": 0.86,
+  "outras": [],
+  "sem_a_palavra": [
+   "7:31"
+  ]
+ },
+ {
+  "geez": "ይስሕቱ",
+  "versiculos": 4,
+  "portugues": "errarão",
+  "com": 3,
+  "dice": 0.86,
+  "outras": [],
+  "sem_a_palavra": [
+   "22:18"
+  ]
+ },
+ {
+  "geez": "ቀደምት",
+  "versiculos": 4,
+  "portugues": "antigo",
+  "com": 3,
+  "dice": 0.86,
+  "outras": [],
+  "sem_a_palavra": [
+   "21:10"
+  ]
+ },
+ {
+  "geez": "ቀርቡ",
+  "versiculos": 4,
+  "portugues": "aproximaram",
+  "com": 3,
+  "dice": 0.86,
+  "outras": [],
+  "sem_a_palavra": [
+   "31:11"
+  ]
+ },
+ {
+  "geez": "ይወፅኡ",
+  "versiculos": 4,
+  "portugues": "sairão",
+  "com": 3,
+  "dice": 0.86,
+  "outras": [],
+  "sem_a_palavra": [
+   "46:5"
+  ]
+ },
+ {
+  "geez": "ኀለፈ",
+  "versiculos": 4,
+  "portugues": "passou",
+  "com": 3,
+  "dice": 0.86,
+  "outras": [],
+  "sem_a_palavra": [
+   "28:9"
+  ]
+ },
+ {
+  "geez": "ይፈቅድ",
+  "versiculos": 4,
+  "portugues": "quer",
+  "com": 3,
+  "dice": 0.86,
+  "outras": [],
+  "sem_a_palavra": [
+   "48:9"
+  ]
+ },
+ {
+  "geez": "ታሕተ",
+  "versiculos": 16,
+  "portugues": "debaixo",
+  "com": 14,
+  "dice": 0.85,
+  "outras": [],
+  "sem_a_palavra": [
+   "11:5",
+   "46:3"
+  ]
+ },
+ {
+  "geez": "አበሳ",
+  "versiculos": 15,
+  "portugues": "transgressão",
+  "com": 14,
+  "dice": 0.85,
+  "outras": [],
+  "sem_a_palavra": [
+   "41:25"
+  ]
+ },
+ {
+  "geez": "ሐነጸ",
+  "versiculos": 18,
+  "portugues": "construiu",
+  "com": 13,
+  "dice": 0.84,
+  "outras": [],
+  "sem_a_palavra": [
+   "3:5",
+   "4:9",
+   "13:8",
+   "24:23",
+   "31:26"
+  ]
+ },
+ {
+  "geez": "ወልህቀ",
+  "versiculos": 9,
+  "portugues": "cresceu",
+  "com": 8,
+  "dice": 0.84,
+  "outras": [],
+  "sem_a_palavra": [
+   "5:26"
+  ]
+ },
+ {
+  "geez": "ፈጠረ",
+  "versiculos": 11,
+  "portugues": "criou",
+  "com": 10,
+  "dice": 0.83,
+  "outras": [],
+  "sem_a_palavra": [
+   "5:4"
+  ]
+ },
+ {
+  "geez": "ይቤለነ",
+  "versiculos": 7,
+  "portugues": "disse-no",
+  "com": 5,
+  "dice": 0.83,
+  "outras": [],
+  "sem_a_palavra": [
+   "10:7",
+   "10:22"
+  ]
+ },
+ {
+  "geez": "ተካየደ",
+  "versiculos": 7,
+  "portugues": "pactuou",
+  "com": 5,
+  "dice": 0.83,
+  "outras": [],
+  "sem_a_palavra": [
+   "6:4",
+   "6:10"
+  ]
+ },
+ {
+  "geez": "አስተርአዮ",
+  "versiculos": 7,
+  "portugues": "apareceu-lhe",
+  "com": 5,
+  "dice": 0.83,
+  "outras": [],
+  "sem_a_palavra": [
+   "13:4",
+   "29:6"
+  ]
+ },
+ {
+  "geez": "ተክለ",
+  "versiculos": 6,
+  "portugues": "planta",
+  "com": 5,
+  "dice": 0.83,
+  "outras": [],
+  "sem_a_palavra": [
+   "1:16"
+  ]
+ },
+ {
+  "geez": "ለበሊዕ",
+  "versiculos": 6,
+  "portugues": "beber",
+  "com": 5,
+  "dice": 0.83,
+  "outras": [
+   [
+    "comer",
+    6,
+    0.71
+   ]
+  ],
+  "sem_a_palavra": [
+   "3:20"
+  ]
+ },
+ {
+  "geez": "ሰብእ",
+  "versiculos": 62,
+  "portugues": "humano",
+  "com": 50,
+  "dice": 0.82,
+  "outras": [],
+  "sem_a_palavra": [
+   "12:12",
+   "16:9",
+   "19:22",
+   "30:12",
+   "33:6",
+   "37:18",
+   "48:5",
+   "49:4",
+   "49:17",
+   "50:8",
+   "50:12",
+   "50:13"
+  ]
+ },
+ {
+  "geez": "ህየንቴሁ",
+  "versiculos": 8,
+  "portugues": "reinou",
+  "com": 7,
+  "dice": 0.82,
+  "outras": [
+   [
+    "adat",
+    3,
+    0.55
+   ]
+  ],
+  "sem_a_palavra": [
+   "43:13"
+  ]
+ },
+ {
+  "geez": "ብእሲ",
+  "versiculos": 35,
+  "portugues": "homem",
+  "com": 31,
+  "dice": 0.81,
+  "outras": [],
+  "sem_a_palavra": [
+   "36:8",
+   "37:4",
+   "37:14",
+   "43:14"
+  ]
+ },
+ {
+  "geez": "መልአ",
+  "versiculos": 8,
+  "portugues": "encheu",
+  "com": 6,
+  "dice": 0.8,
+  "outras": [],
+  "sem_a_palavra": [
+   "37:12",
+   "43:1"
+  ]
+ },
+ {
+  "geez": "ኡር",
+  "versiculos": 8,
+  "portugues": "kaladawiyan",
+  "com": 6,
+  "dice": 0.8,
+  "outras": [],
+  "sem_a_palavra": [
+   "11:1",
+   "11:7"
+  ]
+ },
+ {
+  "geez": "ወቀበርዎ",
+  "versiculos": 6,
+  "portugues": "sepultaram-no",
+  "com": 4,
+  "dice": 0.8,
+  "outras": [],
+  "sem_a_palavra": [
+   "4:29",
+   "12:14"
+  ]
+ },
+ {
+  "geez": "ለአማስኖ",
+  "versiculos": 6,
+  "portugues": "destruir",
+  "com": 4,
+  "dice": 0.8,
+  "outras": [],
+  "sem_a_palavra": [
+   "11:11",
+   "15:26"
+  ]
+ },
+ {
+  "geez": "ኢትብልዑ",
+  "versiculos": 5,
+  "portugues": "comal",
+  "com": 4,
+  "dice": 0.8,
+  "outras": [],
+  "sem_a_palavra": [
+   "6:7"
+  ]
+ },
+ {
+  "geez": "ተዐቀብ",
+  "versiculos": 5,
+  "portugues": "cuidado",
+  "com": 4,
+  "dice": 0.8,
+  "outras": [],
+  "sem_a_palavra": [
+   "21:23"
+  ]
+ },
+ {
+  "geez": "አርብዓ",
+  "versiculos": 30,
+  "portugues": "quadragésimo",
+  "com": 19,
+  "dice": 0.78,
+  "outras": [
+   [
+    "quarenta",
+    12,
+    0.57
+   ]
+  ],
+  "sem_a_palavra": [
+   "1:4",
+   "3:9",
+   "5:25",
+   "10:21",
+   "19:5",
+   "23:7",
+   "32:4",
+   "37:14",
+   "37:15",
+   "44:22",
+   "50:4"
+  ]
+ },
+ {
+  "geez": "ኢይኩን",
+  "versiculos": 8,
+  "portugues": "haja",
+  "com": 7,
+  "dice": 0.78,
+  "outras": [],
+  "sem_a_palavra": [
+   "6:15"
+  ]
+ },
+ {
+  "geez": "አባግዐ",
+  "versiculos": 8,
+  "portugues": "carneiro",
+  "com": 7,
+  "dice": 0.78,
+  "outras": [
+   [
+    "cabrito",
+    6,
+    0.52
+   ],
+   [
+    "bode",
+    3,
+    0.5
+   ],
+   [
+    "ovelha",
+    8,
+    0.46
+   ]
+  ],
+  "sem_a_palavra": [
+   "28:29"
+  ]
+ },
+ {
+  "geez": "ርእየ",
+  "versiculos": 39,
+  "portugues": "viu",
+  "com": 34,
+  "dice": 0.77,
+  "outras": [],
+  "sem_a_palavra": [
+   "12:20",
+   "19:23",
+   "29:3",
+   "31:26",
+   "32:26"
+  ]
+ },
+ {
+  "geez": "ቀርበ",
+  "versiculos": 8,
+  "portugues": "aproximou-se",
+  "com": 5,
+  "dice": 0.77,
+  "outras": [],
+  "sem_a_palavra": [
+   "3:17",
+   "32:32",
+   "35:8"
+  ]
+ },
+ {
+  "geez": "ወረደ",
+  "versiculos": 7,
+  "portugues": "desceu",
+  "com": 5,
+  "dice": 0.77,
+  "outras": [],
+  "sem_a_palavra": [
+   "16:18",
+   "24:31"
+  ]
+ },
+ {
+  "geez": "እንስሳ",
+  "versiculos": 15,
+  "portugues": "animal",
+  "com": 14,
+  "dice": 0.76,
+  "outras": [
+   [
+    "doméstico",
+    10,
+    0.71
+   ],
+   [
+    "selvagen",
+    6,
+    0.46
+   ]
+  ],
+  "sem_a_palavra": [
+   "49:4"
+  ]
+ },
+ {
+  "geez": "ይቤ",
+  "versiculos": 95,
+  "portugues": "disse",
+  "com": 92,
+  "dice": 0.75,
+  "outras": [],
+  "sem_a_palavra": [
+   "5:16",
+   "8:18",
+   "16:12"
+  ]
+ },
+ {
+  "geez": "ፍሬ",
+  "versiculos": 13,
+  "portugues": "fruto",
+  "com": 12,
+  "dice": 0.75,
+  "outras": [],
+  "sem_a_palavra": [
+   "44:4"
+  ]
+ },
+ {
+  "geez": "ደቡብ",
+  "versiculos": 12,
+  "portugues": "norte",
+  "com": 9,
+  "dice": 0.75,
+  "outras": [],
+  "sem_a_palavra": [
+   "10:28",
+   "13:10",
+   "38:5"
+  ]
+ },
+ {
+  "geez": "አፈ",
+  "versiculos": 5,
+  "portugues": "cessou",
+  "com": 3,
+  "dice": 0.75,
+  "outras": [],
+  "sem_a_palavra": [
+   "34:7",
+   "43:21"
+  ]
+ },
+ {
+  "geez": "ኃጥኣን",
+  "versiculos": 5,
+  "portugues": "pecadora",
+  "com": 3,
+  "dice": 0.75,
+  "outras": [],
+  "sem_a_palavra": [
+   "16:5",
+   "30:23"
+  ]
+ },
+ {
+  "geez": "አየድዐከ",
+  "versiculos": 4,
+  "portugues": "faço",
+  "com": 3,
+  "dice": 0.75,
+  "outras": [
+   [
+    "conhecer",
+    3,
+    0.5
+   ]
+  ],
+  "sem_a_palavra": [
+   "18:2"
+  ]
+ },
+ {
+  "geez": "ዓሥራተ",
+  "versiculos": 4,
+  "portugues": "sacerdote",
+  "com": 3,
+  "dice": 0.75,
+  "outras": [
+   [
+    "dízimo",
+    4,
+    0.57
+   ]
+  ],
+  "sem_a_palavra": [
+   "13:26"
+  ]
+ },
+ {
+  "geez": "ትልህቅ",
+  "versiculos": 4,
+  "portugues": "velha",
+  "com": 3,
+  "dice": 0.75,
+  "outras": [],
+  "sem_a_palavra": [
+   "37:2"
+  ]
+ },
+ {
+  "geez": "ከመዝ",
+  "versiculos": 35,
+  "portugues": "assim",
+  "com": 31,
+  "dice": 0.74,
+  "outras": [],
+  "sem_a_palavra": [
+   "26:14",
+   "29:8",
+   "33:20",
+   "40:5"
+  ]
+ },
+ {
+  "geez": "ተወልደ",
+  "versiculos": 9,
+  "portugues": "nasceu",
+  "com": 7,
+  "dice": 0.74,
+  "outras": [],
+  "sem_a_palavra": [
+   "28:27",
+   "47:2"
+  ]
+ },
+ {
+  "geez": "ቅድመ",
+  "versiculos": 99,
+  "portugues": "diante",
+  "com": 87,
+  "dice": 0.73,
+  "outras": [],
+  "sem_a_palavra": [
+   "5:19",
+   "7:4",
+   "10:27",
+   "11:2",
+   "11:13",
+   "19:11",
+   "23:18",
+   "24:3",
+   "31:13",
+   "37:12",
+   "45:8",
+   "47:12"
+  ]
+ },
+ {
+  "geez": "ቀተሎ",
+  "versiculos": 12,
+  "portugues": "matou",
+  "com": 8,
+  "dice": 0.73,
+  "outras": [
+   [
+    "matou-o",
+    5,
+    0.56
+   ],
+   [
+    "abel",
+    4,
+    0.47
+   ]
+  ],
+  "sem_a_palavra": [
+   "38:3",
+   "41:3",
+   "41:5",
+   "46:6"
+  ]
+ },
+ {
+  "geez": "አሐውር",
+  "versiculos": 7,
+  "portugues": "vou",
+  "com": 4,
+  "dice": 0.73,
+  "outras": [
+   [
+    "irei",
+    3,
+    0.55
+   ]
+  ],
+  "sem_a_palavra": [
+   "25:10",
+   "28:4",
+   "28:25"
+  ]
+ },
+ {
+  "geez": "እምንዋሙ",
+  "versiculos": 6,
+  "portugues": "despertou",
+  "com": 4,
+  "dice": 0.73,
+  "outras": [
+   [
+    "sono",
+    6,
+    0.67
+   ]
+  ],
+  "sem_a_palavra": [
+   "32:1",
+   "32:26"
+  ]
+ },
+ {
+  "geez": "ትወልድ",
+  "versiculos": 6,
+  "portugues": "dará",
+  "com": 4,
+  "dice": 0.73,
+  "outras": [],
+  "sem_a_palavra": [
+   "3:10",
+   "3:13"
+  ]
+ },
+ {
+  "geez": "ሞገሰ",
+  "versiculos": 6,
+  "portugues": "favor",
+  "com": 4,
+  "dice": 0.73,
+  "outras": [],
+  "sem_a_palavra": [
+   "5:5",
+   "19:5"
+  ]
+ },
+ {
+  "geez": "ክረምት",
+  "versiculos": 6,
+  "portugues": "inverno",
+  "com": 4,
+  "dice": 0.73,
+  "outras": [],
+  "sem_a_palavra": [
+   "40:11",
+   "40:12"
+  ]
+ },
+ {
+  "geez": "ወነቅሀ",
+  "versiculos": 6,
+  "portugues": "despertou",
+  "com": 4,
+  "dice": 0.73,
+  "outras": [
+   [
+    "sono",
+    6,
+    0.67
+   ]
+  ],
+  "sem_a_palavra": [
+   "32:1",
+   "32:26"
+  ]
+ },
+ {
+  "geez": "ይትመየጡ",
+  "versiculos": 5,
+  "portugues": "voltarão",
+  "com": 4,
+  "dice": 0.73,
+  "outras": [],
+  "sem_a_palavra": [
+   "5:18"
+  ]
+ },
+ {
+  "geez": "ወኀደሩ",
+  "versiculos": 5,
+  "portugues": "habitaram",
+  "com": 4,
+  "dice": 0.73,
+  "outras": [],
+  "sem_a_palavra": [
+   "42:24"
+  ]
+ },
+ {
+  "geez": "ማእረር",
+  "versiculos": 5,
+  "portugues": "primícia",
+  "com": 4,
+  "dice": 0.73,
+  "outras": [
+   [
+    "colheita",
+    5,
+    0.71
+   ]
+  ],
+  "sem_a_palavra": [
+   "6:4"
+  ]
+ },
+ {
+  "geez": "መጽአ",
+  "versiculos": 23,
+  "portugues": "veio",
+  "com": 18,
+  "dice": 0.72,
+  "outras": [],
+  "sem_a_palavra": [
+   "31:26",
+   "32:2",
+   "37:24",
+   "48:7",
+   "49:17"
+  ]
+ },
+ {
+  "geez": "ስሕተተ",
+  "versiculos": 10,
+  "portugues": "erro",
+  "com": 9,
+  "dice": 0.72,
+  "outras": [],
+  "sem_a_palavra": [
+   "1:11"
+  ]
+ },
+ {
+  "geez": "ሕያው",
+  "versiculos": 10,
+  "portugues": "vivo",
+  "com": 9,
+  "dice": 0.72,
+  "outras": [],
+  "sem_a_palavra": [
+   "7:29"
+  ]
+ },
+ {
+  "geez": "ጠሊ",
+  "versiculos": 10,
+  "portugues": "cabrito",
+  "com": 9,
+  "dice": 0.72,
+  "outras": [],
+  "sem_a_palavra": [
+   "34:12"
+  ]
+ },
+ {
+  "geez": "ጸውዐ",
+  "versiculos": 41,
+  "portugues": "chamou",
+  "com": 39,
+  "dice": 0.71,
+  "outras": [],
+  "sem_a_palavra": [
+   "13:16",
+   "24:23"
+  ]
+ },
+ {
+  "geez": "አእመረ",
+  "versiculos": 14,
+  "portugues": "soube",
+  "com": 11,
+  "dice": 0.71,
+  "outras": [],
+  "sem_a_palavra": [
+   "4:19",
+   "41:19",
+   "46:6"
+  ]
+ },
+ {
+  "geez": "ዓለማት",
+  "versiculos": 11,
+  "portugues": "era",
+  "com": 6,
+  "dice": 0.71,
+  "outras": [
+   [
+    "século",
+    5,
+    0.62
+   ]
+  ],
+  "sem_a_palavra": [
+   "1:27",
+   "31:13",
+   "31:14",
+   "31:16",
+   "32:21"
+  ]
+ },
+ {
+  "geez": "ፈቀደ",
+  "versiculos": 10,
+  "portugues": "qui",
+  "com": 6,
+  "dice": 0.71,
+  "outras": [],
+  "sem_a_palavra": [
+   "9:14",
+   "12:18",
+   "27:4",
+   "35:16"
+  ]
+ },
+ {
+  "geez": "ሰከበ",
+  "versiculos": 9,
+  "portugues": "deitou-se",
+  "com": 5,
+  "dice": 0.71,
+  "outras": [
+   [
+    "descobriu",
+    3,
+    0.46
+   ],
+   [
+    "deitou",
+    3,
+    0.46
+   ]
+  ],
+  "sem_a_palavra": [
+   "16:8",
+   "33:15",
+   "41:23",
+   "41:26"
+  ]
+ },
+ {
+  "geez": "ብርሃን",
+  "versiculos": 7,
+  "portugues": "escuridão",
+  "com": 5,
+  "dice": 0.71,
+  "outras": [],
+  "sem_a_palavra": [
+   "49:10",
+   "49:12"
+  ]
+ },
+ {
+  "geez": "ጽልመት",
+  "versiculos": 7,
+  "portugues": "escuridão",
+  "com": 5,
+  "dice": 0.71,
+  "outras": [],
+  "sem_a_palavra": [
+   "7:29",
+   "14:13"
+  ]
+ },
+ {
+  "geez": "ንጹሐ",
+  "versiculos": 6,
+  "portugues": "puro",
+  "com": 5,
+  "dice": 0.71,
+  "outras": [],
+  "sem_a_palavra": [
+   "7:23"
+  ]
+ },
+ {
+  "geez": "ዓለም",
+  "versiculos": 98,
+  "portugues": "sempre",
+  "com": 54,
+  "dice": 0.7,
+  "outras": [],
+  "sem_a_palavra": [
+   "prologo",
+   "2:33",
+   "4:23",
+   "4:26",
+   "5:25",
+   "6:16",
+   "6:23",
+   "6:24",
+   "8:12",
+   "8:21",
+   "8:29",
+   "9:15",
+   "10:6",
+   "10:17",
+   "12:29",
+   "13:8",
+   "13:26",
+   "15:9",
+   "15:11",
+   "15:13",
+   "15:19",
+   "15:25",
+   "15:28",
+   "15:34",
+   "16:26",
+   "16:29",
+   "19:20",
+   "21:25",
+   "22:29",
+   "22:30",
+   "23:1",
+   "23:32",
+   "24:32",
+   "25:17",
+   "25:20",
+   "25:23",
+   "31:32",
+   "32:22",
+   "33:16",
+   "36:1",
+   "36:6",
+   "36:10",
+   "36:18",
+   "39:6"
+  ]
+ },
+ {
+  "geez": "ሞተ",
+  "versiculos": 35,
+  "portugues": "morreu",
+  "com": 25,
+  "dice": 0.7,
+  "outras": [],
+  "sem_a_palavra": [
+   "2:25",
+   "2:27",
+   "3:19",
+   "23:2",
+   "23:3",
+   "24:13",
+   "30:7",
+   "30:8",
+   "30:9",
+   "33:10"
+  ]
+ },
+ {
+  "geez": "ጥቀ",
+  "versiculos": 32,
+  "portugues": "muito",
+  "com": 31,
+  "dice": 0.7,
+  "outras": [],
+  "sem_a_palavra": [
+   "32:18"
+  ]
+ },
+ {
+  "geez": "ኃምስ",
+  "versiculos": 29,
+  "portugues": "quinta",
+  "com": 16,
+  "dice": 0.7,
+  "outras": [
+   [
+    "quinto",
+    15,
+    0.5
+   ]
+  ],
+  "sem_a_palavra": [
+   "3:3",
+   "4:9",
+   "4:28",
+   "7:37",
+   "8:7",
+   "14:24",
+   "15:1",
+   "16:11",
+   "22:7",
+   "28:21",
+   "28:22",
+   "36:21",
+   "41:7"
+  ]
+ },
+ {
+  "geez": "ገብሩ",
+  "versiculos": 22,
+  "portugues": "fizeram",
+  "com": 16,
+  "dice": 0.7,
+  "outras": [],
+  "sem_a_palavra": [
+   "10:5",
+   "30:22",
+   "31:25",
+   "37:21",
+   "45:3",
+   "49:15"
+  ]
+ },
+ {
+  "geez": "ኀደገ",
+  "versiculos": 9,
+  "portugues": "deixou",
+  "com": 7,
+  "dice": 0.7,
+  "outras": [],
+  "sem_a_palavra": [
+   "35:14",
+   "45:12"
+  ]
+ },
+ {
+  "geez": "ካዕበ",
+  "versiculos": 9,
+  "portugues": "outra",
+  "com": 8,
+  "dice": 0.7,
+  "outras": [
+   [
+    "vez",
+    8,
+    0.55
+   ]
+  ],
+  "sem_a_palavra": [
+   "37:17"
+  ]
+ },
+ {
+  "geez": "ያዐርጉ",
+  "versiculos": 8,
+  "portugues": "subir",
+  "com": 7,
+  "dice": 0.7,
+  "outras": [
+   [
+    "fazem",
+    5,
+    0.48
+   ]
+  ],
+  "sem_a_palavra": [
+   "7:36"
+  ]
+ },
+ {
+  "geez": "ሳብዕ",
+  "versiculos": 36,
+  "portugues": "sétimo",
+  "com": 25,
+  "dice": 0.69,
+  "outras": [
+   [
+    "sétima",
+    13,
+    0.53
+   ]
+  ],
+  "sem_a_palavra": [
+   "4:20",
+   "4:29",
+   "7:39",
+   "8:7",
+   "9:13",
+   "11:1",
+   "13:8",
+   "17:15",
+   "20:1",
+   "21:1",
+   "24:17"
+  ]
+ },
+ {
+  "geez": "ገብረ",
+  "versiculos": 66,
+  "portugues": "fez",
+  "com": 50,
+  "dice": 0.68,
+  "outras": [],
+  "sem_a_palavra": [
+   "4:4",
+   "7:1",
+   "7:10",
+   "11:4",
+   "16:8",
+   "22:3",
+   "30:15",
+   "31:24",
+   "37:22",
+   "39:3",
+   "39:4",
+   "39:12",
+   "41:23",
+   "43:6",
+   "43:13",
+   "44:4"
+  ]
+ },
+ {
+  "geez": "ስሞ",
+  "versiculos": 40,
+  "portugues": "chamou",
+  "com": 37,
+  "dice": 0.68,
+  "outras": [
+   [
+    "luz",
+    29,
+    0.55
+   ],
+   [
+    "nome",
+    40,
+    0.5
+   ]
+  ],
+  "sem_a_palavra": [
+   "15:19",
+   "16:3",
+   "30:15"
+  ]
+ },
+ {
+  "geez": "ርኵስ",
+  "versiculos": 21,
+  "portugues": "impureza",
+  "com": 20,
+  "dice": 0.68,
+  "outras": [
+   [
+    "fornicação",
+    9,
+    0.55
+   ]
+  ],
+  "sem_a_palavra": [
+   "25:1"
+  ]
+ },
+ {
+  "geez": "አሜሃ",
+  "versiculos": 16,
+  "portugues": "então",
+  "com": 14,
+  "dice": 0.68,
+  "outras": [],
+  "sem_a_palavra": [
+   "13:10",
+   "13:12"
+  ]
+ },
+ {
+  "geez": "ጽባሕ",
+  "versiculos": 19,
+  "portugues": "oriente",
+  "com": 14,
+  "dice": 0.67,
+  "outras": [],
+  "sem_a_palavra": [
+   "3:27",
+   "4:26",
+   "16:24",
+   "16:31",
+   "43:2"
+  ]
+ },
+ {
+  "geez": "ዘይንእስ",
+  "versiculos": 13,
+  "portugues": "menor",
+  "com": 7,
+  "dice": 0.67,
+  "outras": [
+   [
+    "novo",
+    6,
+    0.48
+   ]
+  ],
+  "sem_a_palavra": [
+   "7:10",
+   "7:13",
+   "26:11",
+   "27:1",
+   "33:23",
+   "34:3"
+  ]
+ },
+ {
+  "geez": "ተናገረ",
+  "versiculos": 12,
+  "portugues": "falou",
+  "com": 10,
+  "dice": 0.67,
+  "outras": [],
+  "sem_a_palavra": [
+   "29:3",
+   "42:9"
+  ]
+ },
+ {
+  "geez": "ፍጹመ",
+  "versiculos": 10,
+  "portugues": "completo",
+  "com": 5,
+  "dice": 0.67,
+  "outras": [],
+  "sem_a_palavra": [
+   "15:3",
+   "19:6",
+   "21:13",
+   "25:20",
+   "33:16"
+  ]
+ },
+ {
+  "geez": "ገጽ",
+  "versiculos": 9,
+  "portugues": "presença",
+  "com": 5,
+  "dice": 0.67,
+  "outras": [
+   [
+    "anjo",
+    6,
+    0.48
+   ]
+  ],
+  "sem_a_palavra": [
+   "21:4",
+   "30:16",
+   "31:14",
+   "40:8"
+  ]
+ },
+ {
+  "geez": "ይትባረክ",
+  "versiculos": 9,
+  "portugues": "bendito",
+  "com": 5,
+  "dice": 0.67,
+  "outras": [],
+  "sem_a_palavra": [
+   "19:21",
+   "19:24",
+   "22:27",
+   "30:18"
+  ]
+ },
+ {
+  "geez": "ወይነ",
+  "versiculos": 7,
+  "portugues": "vinho",
+  "com": 6,
+  "dice": 0.67,
+  "outras": [
+   [
+    "guardou",
+    3,
+    0.5
+   ]
+  ],
+  "sem_a_palavra": [
+   "7:1"
+  ]
+ },
+ {
+  "geez": "ምሕረተ",
+  "versiculos": 7,
+  "portugues": "favor",
+  "com": 4,
+  "dice": 0.67,
+  "outras": [
+   [
+    "misericórdia",
+    7,
+    0.47
+   ]
+  ],
+  "sem_a_palavra": [
+   "10:3",
+   "23:23",
+   "34:18"
+  ]
+ },
+ {
+  "geez": "ሐይወ",
+  "versiculos": 7,
+  "portugues": "viveu",
+  "com": 4,
+  "dice": 0.67,
+  "outras": [
+   [
+    "viver",
+    3,
+    0.5
+   ]
+  ],
+  "sem_a_palavra": [
+   "23:15",
+   "31:6",
+   "33:14"
+  ]
+ },
+ {
+  "geez": "ጸለየ",
+  "versiculos": 6,
+  "portugues": "orou",
+  "com": 3,
+  "dice": 0.67,
+  "outras": [
+   [
+    "voto",
+    3,
+    0.46
+   ]
+  ],
+  "sem_a_palavra": [
+   "27:27",
+   "31:26",
+   "32:5"
+  ]
+ },
+ {
+  "geez": "ተፈልጠ",
+  "versiculos": 6,
+  "portugues": "separou-se",
+  "com": 3,
+  "dice": 0.67,
+  "outras": [],
+  "sem_a_palavra": [
+   "13:18",
+   "13:19",
+   "17:3"
+  ]
+ },
+ {
+  "geez": "አባግዒሁ",
+  "versiculos": 6,
+  "portugues": "tosquiar",
+  "com": 3,
+  "dice": 0.67,
+  "outras": [],
+  "sem_a_palavra": [
+   "28:30",
+   "29:14",
+   "41:13"
+  ]
+ },
+ {
+  "geez": "ነኪር",
+  "versiculos": 5,
+  "portugues": "estrangeiro",
+  "com": 4,
+  "dice": 0.67,
+  "outras": [
+   [
+    "deuse",
+    3,
+    0.46
+   ]
+  ],
+  "sem_a_palavra": [
+   "14:13"
+  ]
+ },
+ {
+  "geez": "ርጉም",
+  "versiculos": 5,
+  "portugues": "maldito",
+  "com": 4,
+  "dice": 0.67,
+  "outras": [],
+  "sem_a_palavra": [
+   "4:5"
+  ]
+ },
+ {
+  "geez": "ይብላዕ",
+  "versiculos": 5,
+  "portugues": "comesse",
+  "com": 3,
+  "dice": 0.67,
+  "outras": [
+   [
+    "comida",
+    3,
+    0.5
+   ]
+  ],
+  "sem_a_palavra": [
+   "26:6",
+   "26:26"
+  ]
+ },
+ {
+  "geez": "ጸሎተ",
+  "versiculos": 5,
+  "portugues": "voto",
+  "com": 4,
+  "dice": 0.67,
+  "outras": [],
+  "sem_a_palavra": [
+   "31:31"
+  ]
+ },
+ {
+  "geez": "አንብር",
+  "versiculos": 4,
+  "portugues": "põe",
+  "com": 3,
+  "dice": 0.67,
+  "outras": [],
+  "sem_a_palavra": [
+   "22:24"
+  ]
+ },
+ {
+  "geez": "ተወልዱ",
+  "versiculos": 4,
+  "portugues": "nasceram",
+  "com": 3,
+  "dice": 0.67,
+  "outras": [],
+  "sem_a_palavra": [
+   "4:17"
+  ]
+ },
+ {
+  "geez": "ነዋኅ",
+  "versiculos": 4,
+  "portugues": "alto",
+  "com": 3,
+  "dice": 0.67,
+  "outras": [],
+  "sem_a_palavra": [
+   "22:28"
+  ]
+ },
+ {
+  "geez": "ሕማም",
+  "versiculos": 4,
+  "portugues": "sofrimento",
+  "com": 3,
+  "dice": 0.67,
+  "outras": [],
+  "sem_a_palavra": [
+   "35:7"
+  ]
+ },
+ {
+  "geez": "ራብዕ",
+  "versiculos": 41,
+  "portugues": "quarto",
+  "com": 27,
+  "dice": 0.66,
+  "outras": [
+   [
+    "quarta",
+    20,
+    0.62
+   ]
+  ],
+  "sem_a_palavra": [
+   "4:1",
+   "9:5",
+   "9:10",
+   "10:20",
+   "14:16",
+   "16:15",
+   "24:2",
+   "28:19",
+   "28:20",
+   "28:21",
+   "28:23",
+   "29:5",
+   "45:11",
+   "47:1"
+  ]
+ },
+ {
+  "geez": "ቀዳሚ",
+  "versiculos": 58,
+  "portugues": "primeiro",
+  "com": 44,
+  "dice": 0.65,
+  "outras": [],
+  "sem_a_palavra": [
+   "1:4",
+   "1:26",
+   "1:27",
+   "2:24",
+   "4:14",
+   "6:22",
+   "8:1",
+   "9:1",
+   "9:2",
+   "9:8",
+   "13:25",
+   "16:13",
+   "22:1",
+   "28:8"
+  ]
+ },
+ {
+  "geez": "ማእከለ",
+  "versiculos": 41,
+  "portugues": "meio",
+  "com": 27,
+  "dice": 0.65,
+  "outras": [],
+  "sem_a_palavra": [
+   "2:8",
+   "2:10",
+   "9:1",
+   "9:2",
+   "9:5",
+   "9:7",
+   "10:26",
+   "15:9",
+   "16:10",
+   "29:16",
+   "35:22",
+   "49:10",
+   "49:11",
+   "50:1"
+  ]
+ },
+ {
+  "geez": "ሣልስ",
+  "versiculos": 38,
+  "portugues": "terceiro",
+  "com": 22,
+  "dice": 0.65,
+  "outras": [
+   [
+    "terceira",
+    18,
+    0.6
+   ]
+  ],
+  "sem_a_palavra": [
+   "4:1",
+   "4:15",
+   "4:27",
+   "4:28",
+   "8:25",
+   "9:4",
+   "10:1",
+   "11:1",
+   "19:2",
+   "24:1",
+   "28:2",
+   "28:11",
+   "28:18",
+   "42:1",
+   "45:1",
+   "48:1"
+  ]
+ },
+ {
+  "geez": "ይብል",
+  "versiculos": 16,
+  "portugues": "dizendo",
+  "com": 15,
+  "dice": 0.65,
+  "outras": [],
+  "sem_a_palavra": [
+   "11:19"
+  ]
+ },
+ {
+  "geez": "መኰንነ",
+  "versiculos": 11,
+  "portugues": "governante",
+  "com": 10,
+  "dice": 0.65,
+  "outras": [
+   [
+    "mastema",
+    6,
+    0.52
+   ]
+  ],
+  "sem_a_palavra": [
+   "5:16"
+  ]
+ },
+ {
+  "geez": "ተንሥአ",
+  "versiculos": 14,
+  "portugues": "levantou-se",
+  "com": 8,
+  "dice": 0.64,
+  "outras": [],
+  "sem_a_palavra": [
+   "3:6",
+   "4:23",
+   "5:19",
+   "27:13",
+   "44:1",
+   "44:8"
+  ]
+ },
+ {
+  "geez": "አራዊት",
+  "versiculos": 9,
+  "portugues": "doméstico",
+  "com": 7,
+  "dice": 0.64,
+  "outras": [
+   [
+    "selvagen",
+    6,
+    0.6
+   ],
+   [
+    "animal",
+    9,
+    0.58
+   ],
+   [
+    "ave",
+    7,
+    0.47
+   ]
+  ],
+  "sem_a_palavra": [
+   "7:24",
+   "44:4"
+  ]
+ },
+ {
+  "geez": "ነግህ",
+  "versiculos": 8,
+  "portugues": "manhã",
+  "com": 7,
+  "dice": 0.64,
+  "outras": [],
+  "sem_a_palavra": [
+   "18:3"
+  ]
+ },
+ {
+  "geez": "አምላክ",
+  "versiculos": 36,
+  "portugues": "altíssimo",
+  "com": 19,
+  "dice": 0.63,
+  "outras": [
+   [
+    "amlak",
+    35,
+    0.51
+   ]
+  ],
+  "sem_a_palavra": [
+   "1:8",
+   "1:25",
+   "2:1",
+   "4:21",
+   "6:10",
+   "9:15",
+   "10:25",
+   "12:25",
+   "17:11",
+   "17:16",
+   "19:27",
+   "19:29",
+   "21:4",
+   "22:24",
+   "25:12",
+   "27:27",
+   "32:4"
+  ]
+ },
+ {
+  "geez": "በዝ",
+  "versiculos": 28,
+  "portugues": "neste",
+  "com": 20,
+  "dice": 0.62,
+  "outras": [],
+  "sem_a_palavra": [
+   "4:28",
+   "10:18",
+   "23:2",
+   "28:16",
+   "29:13",
+   "37:14",
+   "42:12",
+   "43:10"
+  ]
+ },
+ {
+  "geez": "ሠላሳ",
+  "versiculos": 11,
+  "portugues": "trinta",
+  "com": 5,
+  "dice": 0.62,
+  "outras": [
+   [
+    "trigésimo",
+    6,
+    0.57
+   ]
+  ],
+  "sem_a_palavra": [
+   "8:5",
+   "8:7",
+   "8:10",
+   "10:27",
+   "11:7",
+   "11:14"
+  ]
+ },
+ {
+  "geez": "መላእክተ",
+  "versiculos": 10,
+  "portugues": "anjo",
+  "com": 8,
+  "dice": 0.62,
+  "outras": [],
+  "sem_a_palavra": [
+   "15:20",
+   "31:15"
+  ]
+ },
+ {
+  "geez": "ህየንተ",
+  "versiculos": 9,
+  "portugues": "troca",
+  "com": 4,
+  "dice": 0.62,
+  "outras": [],
+  "sem_a_palavra": [
+   "4:7",
+   "18:12",
+   "24:11",
+   "42:18",
+   "43:2"
+  ]
+ },
+ {
+  "geez": "ቃልየ",
+  "versiculos": 9,
+  "portugues": "ouve",
+  "com": 5,
+  "dice": 0.62,
+  "outras": [
+   [
+    "voz",
+    8,
+    0.59
+   ]
+  ],
+  "sem_a_palavra": [
+   "10:8",
+   "22:16",
+   "26:7",
+   "39:10"
+  ]
+ },
+ {
+  "geez": "ይሰክብ",
+  "versiculos": 9,
+  "portugues": "deita",
+  "com": 4,
+  "dice": 0.62,
+  "outras": [],
+  "sem_a_palavra": [
+   "23:2",
+   "23:4",
+   "31:8",
+   "33:4",
+   "50:8"
+  ]
+ },
+ {
+  "geez": "ሞቱ",
+  "versiculos": 8,
+  "portugues": "morreram",
+  "com": 4,
+  "dice": 0.62,
+  "outras": [],
+  "sem_a_palavra": [
+   "6:18",
+   "7:39",
+   "32:22",
+   "34:13"
+  ]
+ },
+ {
+  "geez": "ይኅድር",
+  "versiculos": 5,
+  "portugues": "habite",
+  "com": 4,
+  "dice": 0.62,
+  "outras": [],
+  "sem_a_palavra": [
+   "32:10"
+  ]
+ },
+ {
+  "geez": "ወእምድኅረዝ",
+  "versiculos": 5,
+  "portugues": "disto",
+  "com": 4,
+  "dice": 0.62,
+  "outras": [],
+  "sem_a_palavra": [
+   "50:1"
+  ]
+ },
+ {
+  "geez": "ዐረበ",
+  "versiculos": 5,
+  "portugues": "ocidente",
+  "com": 4,
+  "dice": 0.62,
+  "outras": [],
+  "sem_a_palavra": [
+   "14:17"
+  ]
+ },
+ {
+  "geez": "ቤተ",
+  "versiculos": 37,
+  "portugues": "casa",
+  "com": 35,
+  "dice": 0.61,
+  "outras": [],
+  "sem_a_palavra": [
+   "29:14",
+   "32:34"
+  ]
+ },
+ {
+  "geez": "ሳድስ",
+  "versiculos": 29,
+  "portugues": "sexto",
+  "com": 18,
+  "dice": 0.61,
+  "outras": [
+   [
+    "sexta",
+    12,
+    0.59
+   ]
+  ],
+  "sem_a_palavra": [
+   "4:8",
+   "4:33",
+   "9:12",
+   "11:9",
+   "12:1",
+   "12:16",
+   "12:28",
+   "19:13",
+   "30:1",
+   "32:33",
+   "33:21"
+  ]
+ },
+ {
+  "geez": "ባቲ",
+  "versiculos": 26,
+  "portugues": "nele",
+  "com": 18,
+  "dice": 0.61,
+  "outras": [],
+  "sem_a_palavra": [
+   "10:17",
+   "27:21",
+   "27:27",
+   "31:28",
+   "33:15",
+   "33:17",
+   "36:23",
+   "39:6"
+  ]
+ },
+ {
+  "geez": "ይዕቀቡ",
+  "versiculos": 11,
+  "portugues": "guardem",
+  "com": 7,
+  "dice": 0.61,
+  "outras": [
+   [
+    "ordena",
+    5,
+    0.45
+   ]
+  ],
+  "sem_a_palavra": [
+   "7:20",
+   "11:18",
+   "20:2",
+   "23:16"
+  ]
+ },
+ {
+  "geez": "ገጸ",
+  "versiculos": 30,
+  "portugues": "face",
+  "com": 20,
+  "dice": 0.6,
+  "outras": [],
+  "sem_a_palavra": [
+   "5:16",
+   "20:12",
+   "23:9",
+   "33:18",
+   "38:5",
+   "38:6",
+   "38:7",
+   "38:8",
+   "45:8",
+   "50:4"
+  ]
+ },
+ {
+  "geez": "መንገለ",
+  "versiculos": 30,
+  "portugues": "oriente",
+  "com": 16,
+  "dice": 0.6,
+  "outras": [
+   [
+    "mar",
+    17,
+    0.53
+   ],
+   [
+    "sul",
+    10,
+    0.47
+   ],
+   [
+    "chegar",
+    10,
+    0.47
+   ]
+  ],
+  "sem_a_palavra": [
+   "8:12",
+   "8:13",
+   "8:14",
+   "8:15",
+   "8:22",
+   "9:4",
+   "9:5",
+   "9:10",
+   "9:11",
+   "10:35",
+   "13:10",
+   "17:12",
+   "33:1",
+   "41:9"
+  ]
+ },
+ {
+  "geez": "ጊዜ",
+  "versiculos": 27,
+  "portugues": "tempo",
+  "com": 20,
+  "dice": 0.6,
+  "outras": [],
+  "sem_a_palavra": [
+   "25:2",
+   "31:6",
+   "37:12",
+   "37:18",
+   "37:24",
+   "37:25",
+   "39:10"
+  ]
+ },
+ {
+  "geez": "ሠለስተ",
+  "versiculos": 15,
+  "portugues": "trê",
+  "com": 13,
+  "dice": 0.6,
+  "outras": [],
+  "sem_a_palavra": [
+   "6:32",
+   "6:38"
+  ]
+ },
+ {
+  "geez": "ይሙት",
+  "versiculos": 15,
+  "portugues": "morra",
+  "com": 9,
+  "dice": 0.6,
+  "outras": [
+   [
+    "qualquer",
+    6,
+    0.48
+   ]
+  ],
+  "sem_a_palavra": [
+   "16:16",
+   "22:4",
+   "24:13",
+   "37:17",
+   "45:14",
+   "46:5"
+  ]
+ },
+ {
+  "geez": "ይበልዑ",
+  "versiculos": 7,
+  "portugues": "comiam",
+  "com": 3,
+  "dice": 0.6,
+  "outras": [
+   [
+    "comerão",
+    3,
+    0.5
+   ]
+  ],
+  "sem_a_palavra": [
+   "1:7",
+   "6:38",
+   "22:17",
+   "32:15"
+  ]
+ },
+ {
+  "geez": "መሐለ",
+  "versiculos": 7,
+  "portugues": "jurou",
+  "com": 3,
+  "dice": 0.6,
+  "outras": [],
+  "sem_a_palavra": [
+   "24:5",
+   "24:27",
+   "35:15",
+   "35:24"
+  ]
+ },
+ {
+  "geez": "ከሠተ",
+  "versiculos": 6,
+  "portugues": "descobriu",
+  "com": 3,
+  "dice": 0.6,
+  "outras": [
+   [
+    "cobertura",
+    3,
+    0.6
+   ]
+  ],
+  "sem_a_palavra": [
+   "33:9",
+   "41:23",
+   "42:3"
+  ]
+ },
+ {
+  "geez": "ርእሰ",
+  "versiculos": 5,
+  "portugues": "cume",
+  "com": 3,
+  "dice": 0.6,
+  "outras": [],
+  "sem_a_palavra": [
+   "1:16",
+   "25:14"
+  ]
+ },
+ {
+  "geez": "ረከበ",
+  "versiculos": 5,
+  "portugues": "achou",
+  "com": 3,
+  "dice": 0.6,
+  "outras": [],
+  "sem_a_palavra": [
+   "3:3",
+   "10:28"
+  ]
+ },
+ {
+  "geez": "ተረፈ",
+  "versiculos": 5,
+  "portugues": "resto",
+  "com": 3,
+  "dice": 0.6,
+  "outras": [],
+  "sem_a_palavra": [
+   "43:11",
+   "46:10"
+  ]
+ },
+ {
+  "geez": "እንበለ",
+  "versiculos": 62,
+  "portugues": "ante",
+  "com": 30,
+  "dice": 0.59,
+  "outras": [
+   [
+    "senão",
+    20,
+    0.47
+   ]
+  ],
+  "sem_a_palavra": [
+   "2:31",
+   "6:2",
+   "10:17",
+   "12:5",
+   "13:29",
+   "14:2",
+   "14:3",
+   "15:33",
+   "17:2",
+   "21:14",
+   "21:19",
+   "23:9",
+   "24:2",
+   "25:3",
+   "27:25",
+   "30:10",
+   "33:13",
+   "33:17",
+   "35:12",
+   "35:15",
+   "35:20",
+   "35:22",
+   "35:24",
+   "35:26",
+   "40:7",
+   "41:11",
+   "42:13",
+   "45:10",
+   "46:9",
+   "49:12",
+   "49:21",
+   "50:10"
+  ]
+ },
+ {
+  "geez": "ወለተ",
+  "versiculos": 28,
+  "portugues": "filha",
+  "com": 27,
+  "dice": 0.59,
+  "outras": [],
+  "sem_a_palavra": [
+   "17:4"
+  ]
+ },
+ {
+  "geez": "መካን",
+  "versiculos": 27,
+  "portugues": "lugar",
+  "com": 24,
+  "dice": 0.59,
+  "outras": [],
+  "sem_a_palavra": [
+   "3:29",
+   "4:26",
+   "45:10"
+  ]
+ },
+ {
+  "geez": "ተመይጠ",
+  "versiculos": 12,
+  "portugues": "voltou-se",
+  "com": 5,
+  "dice": 0.59,
+  "outras": [
+   [
+    "voltou",
+    5,
+    0.45
+   ]
+  ],
+  "sem_a_palavra": [
+   "11:6",
+   "13:25",
+   "18:18",
+   "19:1",
+   "29:17",
+   "34:9",
+   "41:25"
+  ]
+ },
+ {
+  "geez": "ዘመደ",
+  "versiculos": 6,
+  "portugues": "classe",
+  "com": 5,
+  "dice": 0.59,
+  "outras": [],
+  "sem_a_palavra": [
+   "25:3"
+  ]
+ },
+ {
+  "geez": "ኮነ",
+  "versiculos": 56,
+  "portugues": "aconteceu",
+  "com": 23,
+  "dice": 0.57,
+  "outras": [],
+  "sem_a_palavra": [
+   "2:15",
+   "2:23",
+   "3:2",
+   "6:24",
+   "7:7",
+   "7:21",
+   "11:7",
+   "12:19",
+   "13:10",
+   "14:1",
+   "14:17",
+   "17:13",
+   "19:7",
+   "24:2",
+   "24:8",
+   "24:14",
+   "24:25",
+   "30:26",
+   "32:9",
+   "32:13",
+   "33:15",
+   "36:17",
+   "37:21",
+   "37:22",
+   "40:12",
+   "41:5",
+   "41:25",
+   "42:10",
+   "44:4",
+   "44:22",
+   "44:26",
+   "45:14",
+   "49:5"
+  ]
+ },
+ {
+  "geez": "ባረኮ",
+  "versiculos": 26,
+  "portugues": "abençoou",
+  "com": 13,
+  "dice": 0.57,
+  "outras": [],
+  "sem_a_palavra": [
+   "8:20",
+   "17:2",
+   "19:26",
+   "22:6",
+   "22:27",
+   "22:28",
+   "23:1",
+   "27:9",
+   "27:18",
+   "31:31",
+   "32:1",
+   "32:17",
+   "45:5"
+  ]
+ },
+ {
+  "geez": "ተሠርዐ",
+  "versiculos": 15,
+  "portugues": "ordenado",
+  "com": 14,
+  "dice": 0.57,
+  "outras": [],
+  "sem_a_palavra": [
+   "3:13"
+  ]
+ },
+ {
+  "geez": "ደቀ",
+  "versiculos": 8,
+  "portugues": "cavaram",
+  "com": 4,
+  "dice": 0.57,
+  "outras": [
+   [
+    "criado",
+    5,
+    0.5
+   ]
+  ],
+  "sem_a_palavra": [
+   "28:17",
+   "28:29",
+   "34:6",
+   "41:21"
+  ]
+ },
+ {
+  "geez": "ዝየ",
+  "versiculos": 5,
+  "portugues": "aqui",
+  "com": 4,
+  "dice": 0.57,
+  "outras": [],
+  "sem_a_palavra": [
+   "14:16"
+  ]
+ },
+ {
+  "geez": "አርባዕቱ",
+  "versiculos": 14,
+  "portugues": "quatro",
+  "com": 10,
+  "dice": 0.56,
+  "outras": [],
+  "sem_a_palavra": [
+   "10:27",
+   "27:19",
+   "34:1",
+   "44:26"
+  ]
+ },
+ {
+  "geez": "መጽሐፈ",
+  "versiculos": 11,
+  "portugues": "escrita",
+  "com": 5,
+  "dice": 0.56,
+  "outras": [],
+  "sem_a_palavra": [
+   "6:22",
+   "8:3",
+   "8:11",
+   "21:10",
+   "30:22",
+   "36:10"
+  ]
+ },
+ {
+  "geez": "አዕረገ",
+  "versiculos": 10,
+  "portugues": "ofereceu",
+  "com": 5,
+  "dice": 0.56,
+  "outras": [
+   [
+    "queimada",
+    7,
+    0.47
+   ]
+  ],
+  "sem_a_palavra": [
+   "6:3",
+   "7:4",
+   "7:5",
+   "22:3",
+   "24:15"
+  ]
+ },
+ {
+  "geez": "አአምር",
+  "versiculos": 9,
+  "portugues": "sei",
+  "com": 5,
+  "dice": 0.56,
+  "outras": [
+   [
+    "conheço",
+    3,
+    0.46
+   ]
+  ],
+  "sem_a_palavra": [
+   "1:7",
+   "1:22",
+   "14:8",
+   "35:13"
+  ]
+ },
+ {
+  "geez": "ምእት",
+  "versiculos": 21,
+  "portugues": "cento",
+  "com": 9,
+  "dice": 0.55,
+  "outras": [
+   [
+    "centena",
+    9,
+    0.55
+   ]
+  ],
+  "sem_a_palavra": [
+   "4:30",
+   "10:21",
+   "23:15",
+   "23:25",
+   "23:27",
+   "30:20",
+   "34:6",
+   "37:10",
+   "37:14",
+   "37:15",
+   "38:8",
+   "48:14"
+  ]
+ },
+ {
+  "geez": "ፈነወ",
+  "versiculos": 18,
+  "portugues": "enviou",
+  "com": 8,
+  "dice": 0.55,
+  "outras": [],
+  "sem_a_palavra": [
+   "3:29",
+   "5:6",
+   "29:12",
+   "38:3",
+   "41:14",
+   "42:4",
+   "42:6",
+   "43:22",
+   "43:24",
+   "44:9"
+  ]
+ },
+ {
+  "geez": "አርዌ",
+  "versiculos": 8,
+  "portugues": "serpente",
+  "com": 3,
+  "dice": 0.55,
+  "outras": [
+   [
+    "selvagem",
+    3,
+    0.46
+   ]
+  ],
+  "sem_a_palavra": [
+   "6:12",
+   "7:30",
+   "21:6",
+   "34:13",
+   "50:12"
+  ]
+ },
+ {
+  "geez": "አስተጋብአ",
+  "versiculos": 8,
+  "portugues": "recolheu",
+  "com": 3,
+  "dice": 0.55,
+  "outras": [],
+  "sem_a_palavra": [
+   "15:31",
+   "29:18",
+   "40:13",
+   "42:2",
+   "45:8"
+  ]
+ },
+ {
+  "geez": "መናፍስት",
+  "versiculos": 7,
+  "portugues": "destruir",
+  "com": 3,
+  "dice": 0.55,
+  "outras": [],
+  "sem_a_palavra": [
+   "2:2",
+   "10:3",
+   "10:13",
+   "12:20"
+  ]
+ },
+ {
+  "geez": "ግብሮሙ",
+  "versiculos": 7,
+  "portugues": "abominação",
+  "com": 3,
+  "dice": 0.55,
+  "outras": [],
+  "sem_a_palavra": [
+   "21:21",
+   "22:17",
+   "22:18",
+   "30:12"
+  ]
+ },
+ {
+  "geez": "አድባረ",
+  "versiculos": 6,
+  "portugues": "ararat",
+  "com": 3,
+  "dice": 0.55,
+  "outras": [],
+  "sem_a_palavra": [
+   "8:22",
+   "8:26",
+   "16:10"
+  ]
+ },
+ {
+  "geez": "ተውህበ",
+  "versiculos": 5,
+  "portugues": "dado",
+  "com": 3,
+  "dice": 0.55,
+  "outras": [],
+  "sem_a_palavra": [
+   "4:24",
+   "49:10"
+  ]
+ },
+ {
+  "geez": "መሥዋዕቶሙ",
+  "versiculos": 5,
+  "portugues": "libação",
+  "com": 3,
+  "dice": 0.55,
+  "outras": [],
+  "sem_a_palavra": [
+   "7:5",
+   "22:17"
+  ]
+ },
+ {
+  "geez": "ወቍሩጽ",
+  "versiculos": 4,
+  "portugues": "gravado",
+  "com": 3,
+  "dice": 0.55,
+  "outras": [],
+  "sem_a_palavra": [
+   "49:8"
+  ]
+ },
+ {
+  "geez": "ግብጻዊት",
+  "versiculos": 4,
+  "portugues": "agar",
+  "com": 3,
+  "dice": 0.55,
+  "outras": [],
+  "sem_a_palavra": [
+   "34:20"
+  ]
+ },
+ {
+  "geez": "ገዳመ",
+  "versiculos": 4,
+  "portugues": "deserto",
+  "com": 3,
+  "dice": 0.55,
+  "outras": [],
+  "sem_a_palavra": [
+   "26:4"
+  ]
+ },
+ {
+  "geez": "በከ",
+  "versiculos": 4,
+  "portugues": "vão",
+  "com": 3,
+  "dice": 0.55,
+  "outras": [],
+  "sem_a_palavra": [
+   "19:6"
+  ]
+ },
+ {
+  "geez": "ማየ",
+  "versiculos": 21,
+  "portugues": "água",
+  "com": 18,
+  "dice": 0.54,
+  "outras": [],
+  "sem_a_palavra": [
+   "3:27",
+   "16:24",
+   "42:20"
+  ]
+ },
+ {
+  "geez": "ወአንተኒ",
+  "versiculos": 15,
+  "portugues": "ordena",
+  "com": 7,
+  "dice": 0.54,
+  "outras": [],
+  "sem_a_palavra": [
+   "1:7",
+   "15:11",
+   "21:5",
+   "22:10",
+   "22:16",
+   "22:19",
+   "23:32",
+   "49:7"
+  ]
+ },
+ {
+  "geez": "ሊተ",
+  "versiculos": 33,
+  "portugues": "mim",
+  "com": 25,
+  "dice": 0.53,
+  "outras": [],
+  "sem_a_palavra": [
+   "24:3",
+   "24:5",
+   "26:31",
+   "27:8",
+   "28:8",
+   "41:12",
+   "42:11",
+   "43:2"
+  ]
+ },
+ {
+  "geez": "ፈጸመ",
+  "versiculos": 11,
+  "portugues": "completou",
+  "com": 5,
+  "dice": 0.53,
+  "outras": [],
+  "sem_a_palavra": [
+   "12:22",
+   "23:8",
+   "29:11",
+   "32:20",
+   "36:17",
+   "43:7"
+  ]
+ },
+ {
+  "geez": "ሖር",
+  "versiculos": 11,
+  "portugues": "vai",
+  "com": 10,
+  "dice": 0.53,
+  "outras": [],
+  "sem_a_palavra": [
+   "24:17"
+  ]
+ },
+ {
+  "geez": "ወይን",
+  "versiculos": 5,
+  "portugues": "óleo",
+  "com": 4,
+  "dice": 0.53,
+  "outras": [
+   [
+    "vinho",
+    4,
+    0.5
+   ]
+  ],
+  "sem_a_palavra": [
+   "7:6"
+  ]
+ },
+ {
+  "geez": "ገብአ",
+  "versiculos": 5,
+  "portugues": "voltou",
+  "com": 4,
+  "dice": 0.53,
+  "outras": [],
+  "sem_a_palavra": [
+   "42:12"
+  ]
+ },
+ {
+  "geez": "ይቤሎ",
+  "versiculos": 67,
+  "portugues": "disse-lhe",
+  "com": 35,
+  "dice": 0.52,
+  "outras": [],
+  "sem_a_palavra": [
+   "prologo",
+   "1:5",
+   "1:22",
+   "1:27",
+   "3:25",
+   "10:30",
+   "12:29",
+   "13:3",
+   "13:29",
+   "15:3",
+   "15:11",
+   "15:15",
+   "15:18",
+   "15:23",
+   "16:13",
+   "17:6",
+   "17:17",
+   "18:6",
+   "24:4",
+   "24:17",
+   "26:14",
+   "26:26",
+   "26:29",
+   "26:31",
+   "28:6",
+   "28:26",
+   "31:18",
+   "41:22",
+   "42:25",
+   "43:1",
+   "43:2",
+   "45:3"
+  ]
+ },
+ {
+  "geez": "ካልእ",
+  "versiculos": 28,
+  "portugues": "segunda",
+  "com": 13,
+  "dice": 0.52,
+  "outras": [
+   [
+    "segundo",
+    17,
+    0.48
+   ]
+  ],
+  "sem_a_palavra": [
+   "3:17",
+   "4:1",
+   "5:23",
+   "5:31",
+   "15:21",
+   "19:13",
+   "22:1",
+   "24:8",
+   "25:1",
+   "41:27",
+   "42:20",
+   "43:17",
+   "45:1",
+   "46:7",
+   "46:8"
+  ]
+ },
+ {
+  "geez": "ይመጽእ",
+  "versiculos": 17,
+  "portugues": "virá",
+  "com": 6,
+  "dice": 0.52,
+  "outras": [],
+  "sem_a_palavra": [
+   "1:6",
+   "1:26",
+   "6:37",
+   "8:16",
+   "8:23",
+   "8:26",
+   "18:12",
+   "30:20",
+   "32:11",
+   "37:24",
+   "45:14"
+  ]
+ },
+ {
+  "geez": "ሠናይ",
+  "versiculos": 17,
+  "portugues": "bom",
+  "com": 8,
+  "dice": 0.52,
+  "outras": [
+   [
+    "aroma",
+    7,
+    0.48
+   ]
+  ],
+  "sem_a_palavra": [
+   "14:15",
+   "16:31",
+   "21:7",
+   "21:9",
+   "21:20",
+   "23:15",
+   "28:5",
+   "35:24",
+   "43:14"
+  ]
+ },
+ {
+  "geez": "መጠነ",
+  "versiculos": 9,
+  "portugues": "quanto",
+  "com": 6,
+  "dice": 0.52,
+  "outras": [],
+  "sem_a_palavra": [
+   "17:10",
+   "19:27",
+   "43:20"
+  ]
+ },
+ {
+  "geez": "ዕፅ",
+  "versiculos": 9,
+  "portugues": "árvore",
+  "com": 7,
+  "dice": 0.52,
+  "outras": [],
+  "sem_a_palavra": [
+   "11:23",
+   "22:18"
+  ]
+ },
+ {
+  "geez": "አልባሰ",
+  "versiculos": 7,
+  "portugues": "veste",
+  "com": 6,
+  "dice": 0.52,
+  "outras": [],
+  "sem_a_palavra": [
+   "3:26"
+  ]
+ },
+ {
+  "geez": "ድኅረ",
+  "versiculos": 33,
+  "portugues": "depoi",
+  "com": 23,
+  "dice": 0.51,
+  "outras": [],
+  "sem_a_palavra": [
+   "1:9",
+   "6:35",
+   "7:21",
+   "11:16",
+   "11:17",
+   "19:28",
+   "20:4",
+   "20:7",
+   "35:14",
+   "49:21"
+  ]
+ },
+ {
+  "geez": "ምንተኒ",
+  "versiculos": 24,
+  "portugues": "alguma",
+  "com": 11,
+  "dice": 0.51,
+  "outras": [
+   [
+    "algum",
+    10,
+    0.48
+   ]
+  ],
+  "sem_a_palavra": [
+   "12:3",
+   "21:6",
+   "21:13",
+   "21:18",
+   "24:30",
+   "27:25",
+   "33:17",
+   "35:7",
+   "42:1",
+   "43:4",
+   "43:5",
+   "46:2",
+   "49:13"
+  ]
+ },
+ {
+  "geez": "ጽድቀ",
+  "versiculos": 19,
+  "portugues": "justiça",
+  "com": 18,
+  "dice": 0.51,
+  "outras": [],
+  "sem_a_palavra": [
+   "35:6"
+  ]
+ },
+ {
+  "geez": "በበ",
+  "versiculos": 15,
+  "portugues": "cada",
+  "com": 12,
+  "dice": 0.51,
+  "outras": [],
+  "sem_a_palavra": [
+   "1:29",
+   "29:20",
+   "35:12"
+  ]
+ },
+ {
+  "geez": "አምላከ",
+  "versiculos": 37,
+  "portugues": "amlak",
+  "com": 34,
+  "dice": 0.5,
+  "outras": [],
+  "sem_a_palavra": [
+   "44:1",
+   "44:5",
+   "45:3"
+  ]
+ },
+ {
+  "geez": "አርባዕተ",
+  "versiculos": 10,
+  "portugues": "quatro",
+  "com": 8,
+  "dice": 0.5,
+  "outras": [],
+  "sem_a_palavra": [
+   "14:13",
+   "32:4"
+  ]
+ },
+ {
+  "geez": "ተፈጸመ",
+  "versiculos": 9,
+  "portugues": "completaram-se",
+  "com": 3,
+  "dice": 0.5,
+  "outras": [],
+  "sem_a_palavra": [
+   "3:9",
+   "3:28",
+   "5:29",
+   "6:26",
+   "17:9",
+   "23:7"
+  ]
+ },
+ {
+  "geez": "ሰብዐቱ",
+  "versiculos": 9,
+  "portugues": "fartura",
+  "com": 3,
+  "dice": 0.5,
+  "outras": [],
+  "sem_a_palavra": [
+   "19:7",
+   "39:2",
+   "41:22",
+   "42:2",
+   "45:7",
+   "46:9"
+  ]
+ },
+ {
+  "geez": "ይትሐጐሉ",
+  "versiculos": 8,
+  "portugues": "pereçam",
+  "com": 3,
+  "dice": 0.5,
+  "outras": [],
+  "sem_a_palavra": [
+   "1:10",
+   "23:18",
+   "30:22",
+   "35:14",
+   "42:17"
+  ]
+ },
+ {
+  "geez": "ይብልዑ",
+  "versiculos": 7,
+  "portugues": "comam",
+  "com": 4,
+  "dice": 0.5,
+  "outras": [],
+  "sem_a_palavra": [
+   "7:36",
+   "11:11",
+   "11:19"
+  ]
+ },
+ {
+  "geez": "ነገርዎ",
+  "versiculos": 7,
+  "portugues": "contaram",
+  "com": 3,
+  "dice": 0.5,
+  "outras": [],
+  "sem_a_palavra": [
+   "37:15",
+   "39:16",
+   "41:16",
+   "42:8"
+  ]
+ },
+ {
+  "geez": "ኪያከ",
+  "versiculos": 7,
+  "portugues": "século",
+  "com": 3,
+  "dice": 0.5,
+  "outras": [],
+  "sem_a_palavra": [
+   "12:19",
+   "25:15",
+   "25:19",
+   "37:2"
+  ]
+ },
+ {
+  "geez": "መልአከ",
+  "versiculos": 6,
+  "portugues": "presença",
+  "com": 3,
+  "dice": 0.5,
+  "outras": [],
+  "sem_a_palavra": [
+   "10:8",
+   "15:32",
+   "47:12"
+  ]
+ },
+ {
+  "geez": "ቀዳሜ",
+  "versiculos": 6,
+  "portugues": "primícia",
+  "com": 3,
+  "dice": 0.5,
+  "outras": [],
+  "sem_a_palavra": [
+   "6:21",
+   "7:36",
+   "49:2"
+  ]
+ },
+ {
+  "geez": "ኢትንሣእ",
+  "versiculos": 6,
+  "portugues": "tome",
+  "com": 3,
+  "dice": 0.5,
+  "outras": [],
+  "sem_a_palavra": [
+   "21:19",
+   "21:20",
+   "22:20"
+  ]
+ },
+ {
+  "geez": "እኅቶሙ",
+  "versiculos": 5,
+  "portugues": "dina",
+  "com": 4,
+  "dice": 0.5,
+  "outras": [],
+  "sem_a_palavra": [
+   "44:21"
+  ]
+ },
+ {
+  "geez": "እባርኮ",
+  "versiculos": 4,
+  "portugues": "abençoarei",
+  "com": 3,
+  "dice": 0.5,
+  "outras": [],
+  "sem_a_palavra": [
+   "25:13"
+  ]
+ },
+ {
+  "geez": "ግብረ",
+  "versiculos": 26,
+  "portugues": "obra",
+  "com": 20,
+  "dice": 0.49,
+  "outras": [],
+  "sem_a_palavra": [
+   "prologo",
+   "11:5",
+   "50:7",
+   "50:8",
+   "50:9",
+   "50:12"
+  ]
+ },
+ {
+  "geez": "እንዘ",
+  "versiculos": 94,
+  "portugues": "dizendo",
+  "com": 30,
+  "dice": 0.48,
+  "outras": [],
+  "sem_a_palavra": [
+   "2:17",
+   "3:3",
+   "3:15",
+   "3:16",
+   "3:27",
+   "4:3",
+   "4:7",
+   "6:14",
+   "6:18",
+   "6:37",
+   "7:7",
+   "7:39",
+   "8:10",
+   "11:21",
+   "15:22",
+   "16:25",
+   "16:31",
+   "17:4",
+   "17:17",
+   "21:2",
+   "21:26",
+   "22:12",
+   "22:25",
+   "23:4",
+   "23:10",
+   "23:16",
+   "26:3",
+   "26:25",
+   "32:7",
+   "33:2",
+   "33:3",
+   "33:15",
+   "33:21",
+   "34:13",
+   "34:15",
+   "34:17",
+   "35:11",
+   "35:12",
+   "36:4",
+   "36:8",
+   "36:10",
+   "36:17",
+   "36:18",
+   "37:24",
+   "38:13",
+   "41:6",
+   "41:10",
+   "43:7",
+   "43:16",
+   "44:3",
+   "45:4",
+   "45:5",
+   "46:3",
+   "46:6",
+   "47:3",
+   "47:5",
+   "47:10",
+   "47:11",
+   "49:6",
+   "49:9",
+   "49:18",
+   "49:19",
+   "50:5",
+   "50:13"
+  ]
+ },
+ {
+  "geez": "እደ",
+  "versiculos": 35,
+  "portugues": "mão",
+  "com": 25,
+  "dice": 0.48,
+  "outras": [],
+  "sem_a_palavra": [
+   "7:16",
+   "8:26",
+   "8:28",
+   "9:2",
+   "9:10",
+   "9:11",
+   "10:29",
+   "27:24",
+   "32:18",
+   "45:12"
+  ]
+ },
+ {
+  "geez": "የሐውር",
+  "versiculos": 23,
+  "portugues": "vai",
+  "com": 12,
+  "dice": 0.48,
+  "outras": [],
+  "sem_a_palavra": [
+   "11:22",
+   "12:28",
+   "22:2",
+   "24:32",
+   "27:20",
+   "29:2",
+   "33:21",
+   "40:8",
+   "41:10",
+   "42:4",
+   "50:12"
+  ]
+ },
+ {
+  "geez": "ድኅሬሆሙ",
+  "versiculos": 9,
+  "portugues": "atrá",
+  "com": 7,
+  "dice": 0.48,
+  "outras": [],
+  "sem_a_palavra": [
+   "10:13",
+   "48:15"
+  ]
+ },
+ {
+  "geez": "ነበረ",
+  "versiculos": 8,
+  "portugues": "ficou",
+  "com": 5,
+  "dice": 0.48,
+  "outras": [],
+  "sem_a_palavra": [
+   "7:16",
+   "12:16",
+   "36:19"
+  ]
+ },
+ {
+  "geez": "ሰብአ",
+  "versiculos": 16,
+  "portugues": "homen",
+  "com": 9,
+  "dice": 0.47,
+  "outras": [],
+  "sem_a_palavra": [
+   "2:14",
+   "13:17",
+   "15:24",
+   "23:7",
+   "31:1",
+   "34:13",
+   "42:5"
+  ]
+ },
+ {
+  "geez": "ጽሑፍ",
+  "versiculos": 14,
+  "portugues": "escrito",
+  "com": 12,
+  "dice": 0.47,
+  "outras": [],
+  "sem_a_palavra": [
+   "15:25",
+   "32:11"
+  ]
+ },
+ {
+  "geez": "ሠለስቱ",
+  "versiculos": 10,
+  "portugues": "trê",
+  "com": 9,
+  "dice": 0.47,
+  "outras": [],
+  "sem_a_palavra": [
+   "10:18"
+  ]
+ },
+ {
+  "geez": "ዓሥር",
+  "versiculos": 9,
+  "portugues": "décimo",
+  "com": 8,
+  "dice": 0.47,
+  "outras": [],
+  "sem_a_palavra": [
+   "19:8"
+  ]
+ },
+ {
+  "geez": "አንሥአ",
+  "versiculos": 8,
+  "portugues": "levantou",
+  "com": 4,
+  "dice": 0.47,
+  "outras": [],
+  "sem_a_palavra": [
+   "13:5",
+   "13:10",
+   "24:20",
+   "50:8"
+  ]
+ },
+ {
+  "geez": "ባሕቲቶ",
+  "versiculos": 7,
+  "portugues": "somente",
+  "com": 4,
+  "dice": 0.47,
+  "outras": [],
+  "sem_a_palavra": [
+   "29:18",
+   "42:6",
+   "43:6"
+  ]
+ },
+ {
+  "geez": "ይልህቅ",
+  "versiculos": 7,
+  "portugues": "velho",
+  "com": 4,
+  "dice": 0.47,
+  "outras": [],
+  "sem_a_palavra": [
+   "2:10",
+   "41:6",
+   "43:7"
+  ]
+ },
+ {
+  "geez": "ፍጥረቶሙ",
+  "versiculos": 5,
+  "portugues": "criação",
+  "com": 4,
+  "dice": 0.47,
+  "outras": [],
+  "sem_a_palavra": [
+   "3:29"
+  ]
+ },
+ {
+  "geez": "ዘዝ",
+  "versiculos": 16,
+  "portugues": "desta",
+  "com": 13,
+  "dice": 0.46,
+  "outras": [],
+  "sem_a_palavra": [
+   "19:2",
+   "24:1",
+   "44:8"
+  ]
+ },
+ {
+  "geez": "ገቢረ",
+  "versiculos": 15,
+  "portugues": "fazer",
+  "com": 13,
+  "dice": 0.46,
+  "outras": [],
+  "sem_a_palavra": [
+   "10:8",
+   "25:9"
+  ]
+ },
+ {
+  "geez": "ሥርዓት",
+  "versiculos": 10,
+  "portugues": "ordenação",
+  "com": 8,
+  "dice": 0.46,
+  "outras": [],
+  "sem_a_palavra": [
+   "33:16",
+   "33:19"
+  ]
+ },
+ {
+  "geez": "ይበልዕ",
+  "versiculos": 9,
+  "portugues": "comendo",
+  "com": 3,
+  "dice": 0.46,
+  "outras": [],
+  "sem_a_palavra": [
+   "3:16",
+   "7:22",
+   "7:28",
+   "7:29",
+   "7:31",
+   "26:7"
+  ]
+ },
+ {
+  "geez": "ንዋየ",
+  "versiculos": 9,
+  "portugues": "objeto",
+  "com": 3,
+  "dice": 0.46,
+  "outras": [],
+  "sem_a_palavra": [
+   "11:2",
+   "11:23",
+   "21:8",
+   "26:2",
+   "37:15",
+   "49:13"
+  ]
+ },
+ {
+  "geez": "ወግበር",
+  "versiculos": 6,
+  "portugues": "faze",
+  "com": 3,
+  "dice": 0.46,
+  "outras": [],
+  "sem_a_palavra": [
+   "26:2",
+   "26:5",
+   "31:29"
+  ]
+ },
+ {
+  "geez": "ትግበር",
+  "versiculos": 6,
+  "portugues": "fizesse",
+  "com": 3,
+  "dice": 0.46,
+  "outras": [],
+  "sem_a_palavra": [
+   "48:3",
+   "48:4",
+   "49:1"
+  ]
+ },
+ {
+  "geez": "አዕዋፈ",
+  "versiculos": 5,
+  "portugues": "move",
+  "com": 3,
+  "dice": 0.46,
+  "outras": [],
+  "sem_a_palavra": [
+   "11:11",
+   "14:19"
+  ]
+ },
+ {
+  "geez": "ርቱዐ",
+  "versiculos": 4,
+  "portugues": "reto",
+  "com": 3,
+  "dice": 0.46,
+  "outras": [],
+  "sem_a_palavra": [
+   "35:6"
+  ]
+ },
+ {
+  "geez": "ቢጾ",
+  "versiculos": 4,
+  "portugues": "companheiro",
+  "com": 3,
+  "dice": 0.46,
+  "outras": [],
+  "sem_a_palavra": [
+   "20:2"
+  ]
+ },
+ {
+  "geez": "በድኖ",
+  "versiculos": 4,
+  "portugues": "morto",
+  "com": 3,
+  "dice": 0.46,
+  "outras": [],
+  "sem_a_palavra": [
+   "23:4"
+  ]
+ }
+]

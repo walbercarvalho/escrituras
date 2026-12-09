@@ -163,7 +163,7 @@ E soube que o jardim de Edom [é] o santo dos santos e a morada de Egziabher; e 
 
 ወባረኮ ፡ ለአምላከ ፡ አማልክት ፡ ዘወደየ ፡ ውስተ ፡ አፉሁ ፡ ንባበ ፡ እግዚአብሔር ፡ ወእግዚአብሔር ፡ እስከ ፡ ለዓለም ።
 
-E bendisse o Amlak dos amlaks, que pusera na sua boca a palavra de Egziabher, e Egziabher[?] para sempre.
+E bendisse o Amlak dos deuses, que pusera na sua boca a palavra de Egziabher, e Egziabher[?] para sempre.
 
 [Nota J08-N20](#j08-n20)
 

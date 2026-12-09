@@ -253,7 +253,7 @@ E não levem para fora nem tragam para dentro de casa em casa neste dia, pois el
 
 ወባረከ ፡ ፈጣሬ ፡ ኵሉ ፡ ወኢቀደሰ ፡ ኵሎ ፡ ሕዝበ ፡ ወአሕዛበ ፡ ለአሰንብቶ ፡ ባቲ ፡ ዘእንበለ ፡ እስራኤልሃ ፡ ባሕቲቶ ፡ ሎቱ ፡ ለባሕቲቱ ፡ ወሀቦ ፡ ይብልዑ ፡ ወይስተዩ ፡ ወለአሰንብቶ ፡ ባቲ ፡ ዲበ ፡ ምድር ።
 
-E o criador de tudo abençoou, e não santificou todos os povos e nações para que nele descansassem, senão somente Esrael[?]. A ele só o deu para que comam, bebam e nele descansem sobre a terra.
+E o criador de tudo abençoou, e não santificou todo povo e nações para que nele descansassem, senão somente Esrael[?]. A ele só o deu para que comam, bebam e nele descansem sobre a terra.
 
 [Nota J02-N31](#j02-n31)
 

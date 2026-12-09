@@ -99,7 +99,7 @@ E Yehuda disse: Sobre mim, senhor! Fale eu, o teu servo, uma palavra ao ouvido d
 
 ወይከውን ፡ እምከመ ፡ ሖርነ ፡ ኀበ ፡ ገብርከ ፡ አቡነ ፡ ወእምከመ ፡ ኢሀሎ ፡ ምስሌነ ፡ ወሬዛ ፡ ይመውት ፡ ወንቀጽዕ ፡ አባነ ፡ በሐዘን ፡ እስከ ፡ ለመዊት ፡
 
-E será: quando formos ao teu servo, nosso pai, e quando o jovem não estiver conosco, ele morrerá, e abateremos o nosso pai em tristeza até a morte.
+E será: quando formos ao teu servo, nosso pai, e quando o jovem não estiver conosco, ele morrerá, e prostraremos o nosso pai em tristeza até a morte.
 
 [Nota J43-N12](#j43-n12)
 
@@ -147,7 +147,7 @@ Pois eis: este é o segundo ano da fome, e ainda há cinco anos, e não há colh
 
 ፍጡነ ፡ ረዱ ፡ አንትሙ ፡ ወአብያቲክሙ ፡ ወኢትትሐጐሉ ፡ በዐባር ፡ ወኢትተክዙ ፡ በእንተ ፡ ጥሪትክሙ ፡ እስመ ፡ ለሠሪዕ ፡ አቅደመ ፡ ፈንዎትየ ፡ እግዚአብሔር ፡ ቅድሜክሙ ፡ ከመ ፡ ይሕየዉ ፡ ሕዝብ ፡ ብዙኃን ።
 
-Depressa descei, vós e as vossas casas, e não pereçais na fome, e não vos entristeçais por causa dos vossos bens, pois para ordenar Egziabher mandou-me primeiro adiante de vós, para que viva muito povo.
+Depressa descei, vós e as vossas casas, e não pereçais na fome, e não vos entristeçais por causa dos vossos bens, pois para ordenar Egziabher enviou-me primeiro adiante de vós, para que viva muito povo.
 
 [Nota J43-N18](#j43-n18)
 
@@ -179,7 +179,7 @@ E deu-lhes, pela palavra da boca do Faron, carros e provisões para o caminho; e
 
 ወለአቡሆሙኒ ፡ ፈነወ ፡ አልባሰ ፡ ወብሩረ ፡ ወዐሠርተ ፡ አእዱገ ፡ ዘይወስዱ ፡ ስርናየ ፡ ወፈነዎሙ ፡
 
-E ao pai deles também mandou vestes e prata, e dez jumentos que levassem trigo; e mandou-os.
+E ao pai deles também enviou vestes e prata, e dez jumentos que levassem trigo; e enviou-os.
 
 [Nota J43-N22](#j43-n22)
 
@@ -187,7 +187,7 @@ E ao pai deles também mandou vestes e prata, e dez jumentos que levassem trigo;
 
 ወዐርጉ ፡ ወዜነዉ ፡ ለአቡሆሙ ። ከመ ፡ ዮሴፍ ፡ ሕያው ፡ ወከመ ፡ ውእቱ ፡ ያሰፍር ፡ ስርናየ ፡ ለኵሉ ፡ አሕዛበ ፡ ምድር ፡ ወይሜብል ፡ ዲበ ፡ ኵሉ ፡ ምድረ ፡ ግብጽ ።
 
-E subiram e anunciaram ao pai deles que Yosef está vivo, e que ele mede trigo para todos os povos da terra e governa sobre toda a terra do Gebts.
+E subiram e anunciaram ao pai deles que Yosef está vivo, e que ele mede trigo para todas as nações da terra e governa sobre toda a terra do Gebts.
 
 [Nota J43-N23](#j43-n23)
 
@@ -195,7 +195,7 @@ E subiram e anunciaram ao pai deles que Yosef está vivo, e que ele mede trigo p
 
 ወኢአምነ ፡ አቡሆሙ ፡ እስመ ፡ ደንገፀ ፡ በኅሊናሁ ። ወእምዝ ፡ ርእየ ፡ ሰረገላተ ፡ ዘፈነወ ፡ ዮሴፍ ፡ ወተሐደሰት ፡ ወሐይወት ፡ መንፈሱ ፡ ወይቤ ፡ ዐቢይ ፡ ውእቱ ፡ ሊተ ፡ እስመ ፡ ዮሴፍ ፡ ሕያው ፡ እረድ ፡ ወእርአዮ ፡ ዘእንበለ ፡ እሙት ።
 
-E o pai deles não acreditou, pois ficou atônito no seu pensamento. E depois viu os carros que Yosef mandara, e renovou-se e reviveu o seu espírito, e disse: Grande é isto para mim, que Yosef está vivo; descerei e o verei antes que eu morra.
+E o pai deles não acreditou, pois ficou atônito no seu pensamento. E depois viu os carros que Yosef enviara, e renovou-se e reviveu o seu espírito, e disse: Grande é isto para mim, que Yosef está vivo; descerei e o verei antes que eu morra.
 
 [Nota J43-N24](#j43-n24)
 
@@ -271,7 +271,7 @@ CSCO510 p.224-228/PDF241-245, 43:11. ላዕሌየ: sobre mim, literal; Charles e
 
 ### J43-N12: Quando; abater
 
-CSCO510 p.224-228/PDF241-245, 43:12. ወእምከመ: e quando, repetido no ge'ez; o primeiro português o deixou cair. O inglês dá if, e o CSCO511 p.286/PDF323 remete ao léxico de Dillmann para os dois sentidos. ንቀጽዕ: abateremos (Leslau qaṣʿa p.449/PDF501: humiliate, bend, make fall to the ground, overthrow, crush); o primeiro português pôs faremos perecer[?]. A primeira pessoa do plural tem paralelo no Gênesis etíope de 44:31, com outro verbo. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.224-228/PDF241-245, 43:12. ወእምከመ: e quando, repetido no ge'ez; o primeiro português o deixou cair. O inglês dá if, e o CSCO511 p.286/PDF323 remete ao léxico de Dillmann para os dois sentidos. ንቀጽዕ: prostraremos (Leslau qaṣʿa p.449/PDF501: humiliate, bend, make fall to the ground, overthrow, crush); o primeiro português pôs faremos perecer[?]. A primeira pessoa do plural tem paralelo no Gênesis etíope de 44:31, com outro verbo. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j43-n13"></a>
 
@@ -307,7 +307,7 @@ CSCO510 p.224-228/PDF241-245, 43:17. ዓም: ano, forma breve. ማእረረ: col
 
 ### J43-N18: Entristecer-se; bens; ordenar; mandar primeiro; muito povo
 
-CSCO510 p.224-228/PDF241-245, 43:18. ኢትተክዙ: não vos entristeçais (Leslau takkaza p.574/PDF626: be sad, be anxious, be concerned). ጥሪት: bens (ṭərit p.597/PDF649: possessions, wealth, goods). ለሠሪዕ: para ordenar (śarʿa p.532/PDF584: set in order, establish, arrange); o inglês dá to arrange matters. አቅደመ ፡ ፈንዎትየ: mandou-me primeiro, literal antecipou o meu envio; o primeiro português perdeu o verbo. ሕዝብ ፡ ብዙኃን: muito povo, singular coletivo com adjetivo plural; o primeiro português pôs muitos povos, que em ge'ez seria አሕዛብ (43:23). A oração vem de Gn 50:20 (CSCO511 p.287/PDF324). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.224-228/PDF241-245, 43:18. ኢትተክዙ: não vos entristeçais (Leslau takkaza p.574/PDF626: be sad, be anxious, be concerned). ጥሪት: bens (ṭərit p.597/PDF649: possessions, wealth, goods). ለሠሪዕ: para ordenar (śarʿa p.532/PDF584: set in order, establish, arrange); o inglês dá to arrange matters. አቅደመ ፡ ፈንዎትየ: enviou-me primeiro, literal antecipou o meu envio; o primeiro português perdeu o verbo. ሕዝብ ፡ ብዙኃን: muito povo, singular coletivo com adjetivo plural; o primeiro português pôs muitos povos, que em ge'ez seria አሕዛብ (43:23). A oração vem de Gn 50:20 (CSCO511 p.287/PDF324). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j43-n19"></a>
 
