@@ -481,3 +481,15 @@ Data: 09/12/2026. Jubileus 37-41 recontam Gn 36-41, e o primeiro português puxo
 ### L080: Nome com ው ou ዎ: procurar no glossário um precedente da mesma terminação
 
 Data: 09/12/2026. O primeiro rascunho escreveu Koreus (ኮሬውስ) e Koreon (ኮሬዎን), mas o glossário já tinha Qenews, Ferezews e Amorews (14:18) para a terminação -ēwəs, e a sétima ordem ዎ dá wo. Também escreveu Metebedzaab, quando ተ é de primeira ordem (Metabedzaab). Antes de propor um nome, procurar no glossário um nome com a mesma terminação ou a mesma letra e seguir a leitura registrada. Evidência: J37-N10, J38-N08, J38-N23 e GLOSSARIO.md, linhas de 14:18. Limite: a regra uniformiza a escrita e não afirma a pronúncia antiga.
+
+### L081: Conferir as contas do próprio texto antes de juntar dois números
+
+Data: 09/12/2026. Em 44:33 o primeiro português leu ሰብዓ ፡ ወኀምስቱ como setenta e cinco e fez todos morrerem solteiros no Gebts. As somas do capítulo (44 de Leya, 26 de Rahel) dão setenta, e os cinco mortos sem filhos estão nomeados em 44:28-31. Em listas e genealogias, somar os números parciais do próprio capítulo antes de fixar um total; quando a forma admite as duas leituras, ficar com a que o texto sustenta e marcar [?] com nota. Evidência: J44-N33 e cmp-44 nas notas do apoio. Limite: a soma não autoriza emendar um número do ge’ez; em 44:21 o texto diz cinco e o total pede seis, e o português mantém cinco, com nota.
+
+### L082: Ler o tema do verbo e a classe do numeral, não só a raiz
+
+Data: 09/12/2026. O primeiro português deu a ተጋአዘ (43:2) o sentido de repreender, que o Leslau dá ao radical simples; a forma tagāʾaza é recíproca, contender. Em 45:12 leu ራብዕተ, ordinal, como quatro, cardinal (አርባዕተ). Antes de traduzir, identificar o tema derivado (ta-, ʾa-, ʾasta-, tā-) e a classe do numeral, e procurar no dicionário o sentido daquela forma. Evidência: J43-N02, J45-N12, les4246/rel-43.md. Limite: o dicionário nem sempre separa os temas; quando não separa, a dúvida fica marcada.
+
+### L083: Na releitura, contar as palavras pequenas
+
+Data: 09/12/2026. A comparação achou palavras do ge’ez que o primeiro português deixou cair: o dativo ሊተ em 42:11, o segundo ወእምከመ em 43:12, በከመ em 43:15, o verbo አቅደመ em 43:18, a preposição እም de እምቅድመ ፡ ገጸ em 45:8. Nenhuma foi achada na releitura do próprio tradutor. Na releitura contra a fonte, percorrer o versículo palavra por palavra e conferir conjunções, preposições e verbos auxiliares, que são os que mais caem. Evidência: J42-N11, J43-N12, J43-N15, J43-N18, J45-N08. Limite: idiomatismo pode justificar a forma portuguesa, desde que o literal fique em nota.

@@ -1,0 +1,74 @@
+[
+  {
+    "unidade": "44:4",
+    "recebido": "ወለሰብእኒ ።",
+    "trabalho": "ወለሰብእኒ ፡",
+    "fonte": "CSCO510 p.229/PDF246, linha 12, ampliação a 6x",
+    "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 42-46 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "44:20",
+    "recebido": "[ ወዔዲስ ] ፡",
+    "trabalho": "[ወዔዲስ ፡]",
+    "fonte": "CSCO510 p.232/PDF249, linha 1, ampliação a 7x; sem lema",
+    "motivo": "Pontuação: no impresso o divisor fica dentro do colchete do editor, sem espaços.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 42-46 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "44:21",
+    "recebido": "[ ወይኡኤል ] ፡",
+    "trabalho": "[ወይኡኤል ፡]",
+    "fonte": "CSCO510 p.232/PDF249, linha 3, ampliação a 7x; sem lema",
+    "motivo": "Pontuação: no impresso o divisor fica dentro do colchete do editor, sem espaços.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 42-46 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "44:22",
+    "recebido": "አርባዓ",
+    "trabalho": "አርብዓ",
+    "fonte": "CSCO510 p.232/PDF249, linha 5, ampliação a 16x; sem lema",
+    "motivo": "Terceira letra ብ, igual ao ብ de ግብጽ na linha 7 e diferente do ባ de ወአርባዕቱ na mesma linha: quarenta.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 42-46 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "44:24",
+    "recebido": "ፉጢራዕ",
+    "trabalho": "ፉጢፋራ",
+    "fonte": "CSCO510 p.232/PDF249, linha 8, ampliação a 8x; lema do aparato ፉጢፋራ (-ፋራ- 12 39 42 47 48 58; -ፌ 17; ጢፋራ 38c; ፌጢፋሬ 63)",
+    "motivo": "Sílaba ፋ omitida e última letra trocada: Futifara, como no lema do aparato.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 42-46 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "44:25",
+    "recebido": "ወአፊም",
+    "trabalho": "ወአፌም",
+    "fonte": "CSCO510 p.232/PDF249, linha 10, ampliação a 20x; lema do aparato አፌም",
+    "motivo": "Terceira letra ፌ, de quinta ordem, com o anel no pé, como o ሴ de ምነሴሃ na linha 8.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 42-46 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "44:30",
+    "recebido": "ወጋሂኒ",
+    "trabalho": "ወጋሃኒ",
+    "fonte": "CSCO510 p.233/PDF250, linha 4, ampliação a 24x, na releitura integral do capítulo; lema do aparato ጋሃኒ (ጋሐን 21 39 42 47 48 58)",
+    "motivo": "Terceira letra ሃ, em forma de Y, como em ጋድሃ (PDF248, linha 13): Gahani, como no lema do aparato.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 42-46 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "44:32",
+    "recebido": "ወስድስቱ ።",
+    "trabalho": "ወስድስቱ ፡",
+    "fonte": "CSCO510 p.233/PDF250, linha 7, ampliação a 7x",
+    "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 42-46 contra o impresso, antes da tradução"
+  }
+]

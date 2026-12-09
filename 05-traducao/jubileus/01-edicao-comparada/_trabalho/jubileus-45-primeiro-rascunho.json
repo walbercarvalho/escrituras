@@ -1,0 +1,88 @@
+{
+  "capitulo": 45,
+  "data": "09/12/2026",
+  "estado": "primeiro rascunho",
+  "limite": "Primeiro português, escrito do ge’ez de trabalho antes de abrir o apoio CSCO511 destes capítulos. Preservado sem correção; o texto final está em dados.json.",
+  "registros": [
+    {
+      "unidade": "45:1",
+      "geez": "ወቦአ ፡ እስራኤል ፡ ውስተ ፡ ብሔረ ፡ ግብጽ ፡ ውስተ ፡ ምድረ ፡ ጌሤም ፡ አመ ፡ ሠርቀ ፡ ወርኅ ፡ ራብዕ ፡ በካልእ ፡ ዓመት ፡ ዘሱባዔ ፡ ሣልስ ፡ ዘአርብዓ ፡ ወኀምስቱ ፡ ኢዮቤልው ።",
+      "portugues": "E Esrael entrou na região do Gebts, na terra de Gesem, no início do quarto mês[?], no segundo ano da terceira semana do quadragésimo quinto jubileu."
+    },
+    {
+      "unidade": "45:2",
+      "geez": "ወመጽአ ፡ ዮሴፍ ፡ ይትቀበል ፡ አባሁ ፡ ያዕቆብሃ ፡ ውስተ ፡ ምድረ ፡ ጌሤም ፡ ወሐቀፈ ፡ ክሳደ ፡ አቡሁ ፡ ወበከየ ።",
+      "portugues": "E Yosef veio ao encontro do seu pai Yaaqob, na terra de Gesem, e abraçou o pescoço do seu pai e chorou."
+    },
+    {
+      "unidade": "45:3",
+      "geez": "ወይቤሎ ፡ እስራኤል ፡ ለዮሴፍ ፡ እሙት ፡ ይእዜሰ ፡ እምዘ ፡ ርኢኩከ ፡ ወይእዜኒ ፡ ይትባረክ ፡ እግዚአብሔር ፡ አምላከ ፡ እስራኤል ፡ ወአምላከ ፡ አብርሃም ፡ ወአምላከ ፡ ይስሐቅ ፡ ዘኢከልአ ፡ ምሕረቶ ፡ ወሣህሎ ፡ እምገብሩ ፡ ያዕቆብ ።",
+      "portugues": "E Esrael disse a Yosef: Morra eu agora, depois que te vi. E agora seja bendito Egziabher, Deus de Esrael, e Deus de Abreham, e Deus de Yeshaq, que não retirou a sua misericórdia e a sua clemência do seu servo Yaaqob."
+    },
+    {
+      "unidade": "45:4",
+      "geez": "ዐቢይ ፡ ሊተ ፡ ዘርኢኩ ፡ ገጸከ ፡ እንዘ ፡ ሕያው ፡ አነ ፡ እስመ ፡ አማን ፡ ህልው ፡ ራእይ ፡ ዘርኢኩ ፡ በቤቴል ፡ ይትባረክ ፡ እግዚአብሔር ፡ አምላኪየ ፡ ለዓለመ ፡ ዓለም ፡ ወቡሩክ ፡ ስሙ ።",
+      "portugues": "Grande [é] para mim ter visto o teu rosto enquanto estou vivo, pois verdadeiramente é real[?] a visão que vi em Betel. Seja bendito Egziabher, meu Deus, para todo o sempre, e bendito o seu nome."
+    },
+    {
+      "unidade": "45:5",
+      "geez": "ወበልዑ ፡ ዮሴፍ ፡ ወአኀዊሁ ፡ በቅድመ ፡ አቡሆሙ ፡ ኅብስተ ፡ ወሰትዩ ፡ ወይነ ፡ ወተፈሥሐ ፡ ያዕቆብ ፡ ፍሥሓ ፡ ዐቢየ ፡ ጥቀ ። እስመ ፡ ርእዮ ፡ ለዮሴፍ ፡ እንዘ ፡ ይበልዕ ፡ ምስለ ፡ አኀዊሁ ፡ ወይሰቲ ፡ በቅድሜሁ ። ወባረኮ ፡ ለፈጣሬ ፡ ኵሉ ፡ ዘዐቀቦ ፡ ወዐቀበ ፡ ሎቱ ፡ ዐሠርተ ፡ ወክልኤተ ፡ ውሉዶ ።",
+      "portugues": "E Yosef e os seus irmãos comeram pão diante do pai deles e beberam vinho, e Yaaqob alegrou-se com alegria muito grande, pois viu Yosef comendo com os seus irmãos e bebendo diante dele; e bendisse o Criador de tudo, que o guardou e lhe guardou os seus doze filhos."
+    },
+    {
+      "unidade": "45:6",
+      "geez": "ወወሀቦ ፡ ዮሴፍ ፡ ለአቡሁ ፡ ወለአኀዊሁ ፡ ሀብተ ፡ ከመ ፡ ይኅድሩ ፡ ምድረ ፡ ጌሤም ፡ ወውስተ ፡ ራሜሲኖ ፡ ወኵሎ ፡ አድያሚሃ ፡ ሎሙ ፡ ዘይኴንኑ ፡ በቅድሜሁ ፡ ለፈርዖን ። ወኀደረ ፡ እስራኤል ፡ ወውሉዱ ፡ ምድረ ፡ ጌሤም ፡ ምሥናዪሃ ፡ ለምድረ ፡ ግብጽ ፡ ወእስራኤልሰ ፡ ወልደ ፡ ምእት ፡ ወሠላሳ ፡ ዓመት ፡ አመ ፡ ቦአ ፡ ውስተ ፡ ግብጽ ፡",
+      "portugues": "E Yosef deu ao seu pai e aos seus irmãos, como dom, que habitassem a terra de Gesem, e em Ramesino e todos os seus arredores, que [lhes pertencessem] para governar[?] diante do Faron. E Esrael e os seus filhos habitaram a terra de Gesem, a melhor da terra do Gebts; e Esrael [era] filho de cento e trinta anos quando entrou no Gebts."
+    },
+    {
+      "unidade": "45:7",
+      "geez": "ወሴሰዮሙ ፡ ዮሴፍ ፡ ለአቡሁ ፡ ወለአኀዊሁ ፡ ወጥሪቶሙሂ ፡ ኀባውዘ ፡ በከመ ፡ የአክሎሙ ፡ ለሰብዐቱ ፡ ዓመታተ ፡ ዐባር ፡",
+      "portugues": "E Yosef sustentou o seu pai e os seus irmãos, e também o gado deles, [com] pão[?], quanto lhes bastava para os sete anos de fome."
+    },
+    {
+      "unidade": "45:8",
+      "geez": "ወሐመት ፡ ምድረ ፡ ግብጽ ፡ እምቅድመ ፡ ገጸ ፡ ዐባር ። ወአስተጋብአ ፡ ዮሴፍ ፡ ኵለንታሃ ፡ ምድረ ፡ ግብጽ ፡ ለፈርዖን ፡ በእክል ፡ ወሰብአኒ ፡ ወእንስሳሆሙኒ ፡ ወኵሎ ፡ አጥረየ ፡ ፈርዖን ፡",
+      "portugues": "E a terra do Gebts definhou[?] diante da face da fome. E Yosef ajuntou toda a terra do Gebts para o Faron por mantimento, e os homens também e os seus animais também, e tudo adquiriu o Faron."
+    },
+    {
+      "unidade": "45:9",
+      "geez": "ወተፈጸመ ፡ ዓመታተ ፡ ዐባር ። ወወሀበ ፡ ዮሴፍ ፡ ለአሕዛብ ፡ ዘውስተ ፡ ምድር ፡ ዘርአ ፡ ወሲሲተ ፡ ከመ ፡ ይዝርኡ ፡ በሳምን ፡ ዓመት ፡ እስመ ፡ መልአ ፡ ፈለግ ፡ ዲበ ፡ ኵላ ፡ ምድረ ፡ ግብጽ ፡",
+      "portugues": "E completaram-se os anos de fome. E Yosef deu aos povos que [estavam] na terra semente e alimento, para que semeassem no oitavo ano, pois o rio encheu sobre toda a terra do Gebts."
+    },
+    {
+      "unidade": "45:10",
+      "geez": "እስመ ፡ በሰብዓቱ ፡ ዓመታተ ፡ ዐባር ። ኢሰቀየ ፡ ዘእንበለ ፡ ውኁዳት ፡ መካን ፡ ኀበ ፡ ድንጋገ ፡ ፈለግ ፡ ወይእዜሰ ፡ መልአ ። ወዘርኡ ፡ ግብጽ ፡ ምድረ ፡ ወፈርየት ፡ ብዙኀ ፡ ሠናየ ፡ በውእቱ ፡ ዓመት ፡",
+      "portugues": "Pois nos sete anos de fome não regou senão poucos lugares junto à margem[?] do rio; mas agora encheu. E [os do] Gebts semearam a terra, e ela frutificou muito bem naquele ano."
+    },
+    {
+      "unidade": "45:11",
+      "geez": "ወውእቱ ፡ ዓመት ፡ ቀዳሚ ፡ ዘሱባዔ ፡ ራብዕ ፡ ዘአርብዓ ፡ ወኀምስቱ ፡ ኢዮቤሌው ።",
+      "portugues": "E esse ano [era] o primeiro da quarta semana do quadragésimo quinto jubileu."
+    },
+    {
+      "unidade": "45:12",
+      "geez": "ወነሥአ ፡ ዮሴፍ ፡ እምእክል ፡ ዘዘርኡ ፡ ኀምስቶ ፡ ለንጉሥ ፡ ወራብዕተ ፡ እደ ፡ ኀደገ ፡ ሎሙ ፡ ለሲሲት ፡ ወለዘርእ ፡ ወረሰዮ ፡ ዮሴፍ ፡ ሥርዐተ ፡ ለምድረ ፡ ግብጽ ፡ እስከ ፡ ዛቲ ፡ ዕለት ።",
+      "portugues": "E Yosef tomou do mantimento que semearam a quinta [parte] para o rei, e quatro partes deixou-lhes para alimento e para semente. E Yosef fez disso uma ordenança para a terra do Gebts até este dia."
+    },
+    {
+      "unidade": "45:13",
+      "geez": "ወሐይወ ፡ እስራኤል ፡ በምድረ ፡ ግብጽ ፡ ዐሠርተ ፡ ወሰብዓተ ፡ ዓመተ ። ወኮና ፡ ኵሎን ፡ መዋዕል ፡ እለ ፡ ሐይወ ፡ ሠለስቱ ፡ ኢዩቤልውስ ፡ ምእት ፡ ወአርብዓ ፡ ወሰብዓቱ ፡ ዓመት ፡ ወሞተ ፡ በዓመት ፡ ራብዕ ፡ ዘሱባዔ ፡ ኃምስ ፡ ዘአርብዓ ፡ ወኀምስቱ ፡ ኢዩቤልውስ ።",
+      "portugues": "E Esrael viveu na terra do Gebts dezessete anos, e todos os dias que viveu foram três jubileus, cento e quarenta e sete anos; e morreu no quarto ano da quinta semana do quadragésimo quinto jubileu."
+    },
+    {
+      "unidade": "45:14",
+      "geez": "ወባረኮሙ ፡ እስራኤል ፡ ለውሉዱ ፡ ዘእንበለ ፡ ይሙት ፡ ወነገሮሙ ፡ ኵሎ ፡ ዘኮነ ፡ ይረክቦሙ ፡ በምድረ ፡ ግብጽ ፡ ወበደኃሪ ፡ መዋዕል ፡ ዘከመ ፡ ይመጽእ ፡ ላዕሌሆሙ ፡ አይድዖሙ ፡ ወባረኮሙ ። ወወሀቦ ፡ ለዮሴፍ ፡ ክልኤተ ፡ መክፈልተ ፡ በዲበ ፡ ምድር ፡",
+      "portugues": "E Esrael abençoou os seus filhos antes de morrer, e contou-lhes tudo o que lhes havia de acontecer na terra do Gebts; e nos últimos dias, como viria sobre eles, fez-lhes saber; e abençoou-os. E deu a Yosef duas partes na terra."
+    },
+    {
+      "unidade": "45:15",
+      "geez": "ወኖመ ፡ ምስለ ፡ አበዊሁ ፡ ወተቀብረ ፡ ውስተ ፡ በአት ፡ ዘካዕበት ፡ በምድረ ፡ ከናአን ፡ ቅሩበ ፡ አብርሃም ፡ አቡሁ ፡ ውስተ ፡ መቃብር ፡ ዘከረየ ፡ ለርእሱ ፡ ውስተ ፡ በአተ ፡ ካዕበት ፡ በምድረ ፡ ኬብሮን ።",
+      "portugues": "E dormiu com os seus pais, e foi sepultado na caverna dupla, na terra de Kanaan, perto de Abreham, seu pai, no sepulcro que cavou para si, na caverna dupla, na terra de Kebron."
+    },
+    {
+      "unidade": "45:16",
+      "geez": "ወወሀቦ ፡ ኵሎ ፡ መጻሕፍቲሁ ፡ ወመጻሕፍተ ፡ አበዊሁ ፡ ለሌዊ ፡ ወልዱ ፡ ከመ ፡ ይዕቀቦን ፡ ወከመ ፡ የሐድሶን ፡ ለውሉዱ ፡ እስከ ፡ ዛቲ ፡ ዕለት ።",
+      "portugues": "E deu todos os seus livros e os livros dos seus pais a Lewi, seu filho, para que os guardasse e os renovasse para os seus filhos até este dia."
+    }
+  ]
+}

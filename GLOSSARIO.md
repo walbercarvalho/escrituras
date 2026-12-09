@@ -1030,3 +1030,97 @@ Escolhas lexicais do lote, com as imagens dos verbetes abertas em 08/12/2026; a 
 - ደነስ: paga, 41:11 (Leslau dannasa II p.138/PDF190: reward, wages).
 - አስተሐሠመ: achar vergonhoso, 41:23 (Leslau ʾastaḥaśama p.246/PDF298: consider disgraceful).
 - ሐም: sogro; ሐማት: sogra, 41:8 e 41:25 (Leslau p.235/PDF287: também genro e nora; o contexto decide).
+
+## Jubileus 42-46: propostas e escolhas de trabalho, 09/12/2026
+
+55 propostas de nomes, pela regra única da seção de Jubileus 1. Não são aprovação onomástica. Os demais nomes do lote já estavam no glossário e seguem a forma registrada, entre eles Yaaqob, Yosef, Benyam, Semon, Robel, Yehuda, Lewi, Yesakor, Zablon, Dan, Neftalem, Gad, Aser, Leya, Rahel, Zalafa, Bala, Dina, Kanaan, Kebron, Betel, Karan, Enok, Selom, Fares, Zara, Sara, Er, Awnan, Ermon, Asur, Abram e Futifaran.
+
+| Original | Transliteração de trabalho | Forma no texto | Primeira ocorrência | Evidência e sentido |
+|---|---|---|---|---|
+| ጌሤም | gēśēm | Gesem | 44:9 | CSCO510 p.229-233/PDF246-250; terra de Gósen; a grafia lembra o Γεσεμ da LXX, segundo o CSCO511 p.290/PDF327 |
+| ፋሉስ | fālus | Falus | 44:12 | CSCO510 p.229-233/PDF246-250; filho de Robel (Palu), com -s final como a LXX e Josefo |
+| ኤስሮም | ʾēsrom | Esrom | 44:12 | CSCO510 p.229-233/PDF246-250; filho de Robel (Hezrom) |
+| ከራሚ | karāmi | Karami | 44:12 | CSCO510 p.229-233/PDF246-250; filho de Robel (Carmi) |
+| ኢያሙኤል | ʾiyāmuʾēl | Iyamuel | 44:13 | CSCO510 p.229-233/PDF246-250; filho de Semon (Jemuel) |
+| ኢያሚን | ʾiyāmin | Iyamin | 44:13 | CSCO510 p.229-233/PDF246-250; filho de Semon (Jamim) |
+| አዎት | ʾawot | Awot | 44:13 | CSCO510 p.229-233/PDF246-250; filho de Semon (Oade) |
+| ኢያኪም | ʾiyākim | Iyakim | 44:13 | CSCO510 p.229-233/PDF246-250; filho de Semon (Jaquim) |
+| ሳአር | sāʾar | Saar | 44:13 | CSCO510 p.229-233/PDF246-250; filho de Semon (Zoar); em 44:17 a mesma grafia para o filho de Zablon (Serede) |
+| ሳውል | sāwl | Sawl | 44:13 | CSCO510 p.229-233/PDF246-250; filho de Semon (Saul) |
+| ፍኒሰወት | fənisawat | Fenisawat | 44:13 | CSCO510 p.229-233/PDF246-250; a fenícia, gentílico que o texto usa como designação da mãe de Sawl; com [?]; Gn 46:10 diz a cananeia |
+| ጌድሶን | gēdson | Gedson | 44:14 | CSCO510 p.229-233/PDF246-250; filho de Lewi (Gérson) |
+| ቃዓድ | qāʿād | Qaad | 44:14 | CSCO510 p.229-233/PDF246-250; filho de Lewi (Coate) |
+| ሚራሪ | mirāri | Mirari | 44:14 | CSCO510 p.229-233/PDF246-250; filho de Lewi (Merari) |
+| ቶላ | tolā | Tola | 44:16 | CSCO510 p.229-233/PDF246-250; filho de Yesakor |
+| ፉአ | fuʾā | Fua | 44:16 | CSCO510 p.229-233/PDF246-250; filho de Yesakor (Puva) |
+| ኢያሱብ | ʾiyāsub | Iyasub | 44:16 | CSCO510 p.229-233/PDF246-250; filho de Yesakor (Jó em Gn 46:13; Jasube em Nm 26:24) |
+| ሳምሮም | sāmrom | Samrom | 44:16 | CSCO510 p.229-233/PDF246-250; filho de Yesakor (Sinrom) |
+| ኤሎን | ʾēlon | Elon | 44:17 | CSCO510 p.229-233/PDF246-250; filho de Zablon (Elom) |
+| ኢያሊኤል | ʾiyāliʾēl | Iyaliel | 44:17 | CSCO510 p.229-233/PDF246-250; filho de Zablon (Jaleel) |
+| ሴፍዮን | sēfyon | Sefyon | 44:20 | CSCO510 p.229-233/PDF246-250; filho de Gad (Zifiom) |
+| አጋቲ | ʾagāti | Agati | 44:20 | CSCO510 p.229-233/PDF246-250; filho de Gad (Hagi), forma só de Jubileus |
+| ሱኒ | suni | Suni | 44:20 | CSCO510 p.229-233/PDF246-250; filho de Gad |
+| አሲቦን | ʾasibon | Asibon | 44:20 | CSCO510 p.229-233/PDF246-250; filho de Gad (Esbom) |
+| ዔዲስ | ʿēdis | Edis | 44:20 | CSCO510 p.229-233/PDF246-250; nome restaurado pelo editor, entre colchetes, pelo Ἀηδίς da LXX (Eri) |
+| አሪሊ | ʾarili | Arili | 44:20 | CSCO510 p.229-233/PDF246-250; filho de Gad (Areli) |
+| አሩዲ | ʾarudi | Arudi | 44:20 | CSCO510 p.229-233/PDF246-250; filho de Gad (Arodi) |
+| ኢዮምና | ʾiyomnā | Iyomna | 44:21 | CSCO510 p.229-233/PDF246-250; filho de Aser (Imna) |
+| ይሱአ | yəsuʾā | Yesua | 44:21 | CSCO510 p.229-233/PDF246-250; filho de Aser (Isvá) |
+| ይኡኤል | yəʾuʾēl | Yeuel | 44:21 | CSCO510 p.229-233/PDF246-250; nome restaurado pelo editor, entre colchetes, pelo Ιεουλ da LXX (Isvi) |
+| ቤርያ | bēryā | Berya | 44:21 | CSCO510 p.229-233/PDF246-250; filho de Aser (Berias) |
+| ኢሊዮጳሊስ | ʾiliyopālis | Iliyopalis | 44:24 | CSCO510 p.229-233/PDF246-250; Heliópolis, grafia com ጳ; 40:10 tem ኢሊዮጰሊስ, mesma forma portuguesa |
+| ምነሴ | mənasē | Menese | 44:24 | CSCO510 p.229-233/PDF246-250; filho de Yosef (Manassés); acusativo ምነሴሃ |
+| ኤፍሬም | ʾēfrēm | Efrem | 44:24 | CSCO510 p.229-233/PDF246-250; filho de Yosef (Efraim); acusativo ኤፍሬምሃ |
+| ባኮር | bākor | Bakor | 44:25 | CSCO510 p.229-233/PDF246-250; filho de Benyam (Bequer) |
+| አስቢል | ʾasbil | Asbil | 44:25 | CSCO510 p.229-233/PDF246-250; filho de Benyam (Asbel) |
+| ጉአድ | guʾad | Guad | 44:25 | CSCO510 p.229-233/PDF246-250; filho de Benyam (Gera) |
+| ንኤማን | nəʾēmān | Neeman | 44:25 | CSCO510 p.229-233/PDF246-250; filho de Benyam (Naamã) |
+| አብዮድ | ʾabyod | Abyod | 44:25 | CSCO510 p.229-233/PDF246-250; filho de Benyam (Eí) |
+| ሰናኒም | sanānim | Sananim | 44:25 | CSCO510 p.229-233/PDF246-250; filho de Benyam (Mupim) |
+| አፌም | ʾafēm | Afem | 44:25 | CSCO510 p.229-233/PDF246-250; filho de Benyam (Hupim) |
+| ጋአም | gāʾam | Gaam | 44:25 | CSCO510 p.229-233/PDF246-250; filho de Benyam (Arde) |
+| ኩሲም | kusim | Kusim | 44:28 | CSCO510 p.229-233/PDF246-250; filho de Dan (Husim) |
+| ሳሞን | sāmon | Samon | 44:28 | CSCO510 p.229-233/PDF246-250; filho de Dan, ausente do Gênesis; morreu no ano da chegada (44:29) |
+| አሱዲ | ʾasudi | Asudi | 44:28 | CSCO510 p.229-233/PDF246-250; filho de Dan, ausente do Gênesis |
+| ኢያከ | ʾiyāka | Iyaka | 44:28 | CSCO510 p.229-233/PDF246-250; filho de Dan, ausente do Gênesis |
+| ሰሎሞን | salomon | Salomon | 44:28 | CSCO510 p.229-233/PDF246-250; filho de Dan, ausente do Gênesis |
+| ኢያሲኤል | ʾiyāsiʾēl | Iyasiel | 44:30 | CSCO510 p.229-233/PDF246-250; filho de Neftalem (Jazeel) |
+| ጋሃኒ | gāhāni | Gahani | 44:30 | CSCO510 p.229-233/PDF246-250; filho de Neftalem (Guni) |
+| አሰአር | ʾasaʾar | Asaar | 44:30 | CSCO510 p.229-233/PDF246-250; filho de Neftalem (Jezer) |
+| ሰሉም | salum | Salum | 44:30 | CSCO510 p.229-233/PDF246-250; filho de Neftalem (Silém) |
+| ራሜሲኖ | rāmēsino | Ramesino | 45:6 | CSCO510 p.234-236/PDF251-253; Ramessés, território distinto de Gesem aqui |
+| ማከማሮን | mākamāron | Makamaron | 46:6 | CSCO510 p.237-239/PDF254-256; rei de Kanaan, sem paralelo bíblico |
+| ጲቶ | pito | Pito | 46:14 | CSCO510 p.237-239/PDF254-256; cidade (Pitom); acusativo ጲቶሃ |
+| ራምሴ | rāmsē | Ramse | 46:14 | CSCO510 p.237-239/PDF254-256; cidade (Ramessés); acusativo ራምሴሃ; distinta da grafia ራሜሲኖ de 45:6 |
+
+Mesma grafia, outra pessoa: Bala (ባላ) é a serva de Rahel e, em 44:25, o filho de Benyam (Belá); Sara (ሳራ), de 15:15, é em 44:21 a filha de Aser (Sera); Enok (ኤኖክ), em 44:12, o filho de Robel (Hanoque); Saar (ሳአር) nomeia dois filhos (44:13 e 44:17). Variantes gráficas com a mesma forma portuguesa: ፉጢፋራ (44:24) e ፉጢፋራን (34:11), Futifara; ኤር (44:34) e ዔር (41:1), Er; ኣውናን (44:34) e አውናን (41:4), Awnan.
+
+Escolhas lexicais do lote, com as imagens dos verbetes abertas em 09/12/2026; a lista completa está nos arquivos jubileus-42-consultas.json a jubileus-46-consultas.json:
+- መዛግብት: depósitos, 42:3 (Leslau mazgab p.633/PDF685: treasury, storehouse); ligado a ዘገበ, armazenar (40:4).
+- ዕቈር: bolsa, 42:12 (Leslau ʿəqʷər p.68/PDF120: bundle, sack, bag); distinto de ሐስል, saco (p.245/PDF297).
+- ዐጸብጺበ: duramente, 42:9 (Leslau ʿaṣabṣib p.74/PDF126: very hard).
+- አምከነ: deixar sem filhos, 42:10 (Leslau ʾamkana p.339/PDF391: be childless, deprive of children).
+- እቡስ: transgressor, 42:19 (Leslau ʾəbbus p.5/PDF57), da raiz de አበሰ, transgredir.
+- አምኃ: presentes, 42:20 e 42:22 (Leslau ʾamməḫā p.23/PDF75); ከርካዕ: amêndoas (p.291/PDF343).
+- ምሳሐ: banquete, 42:22 (Leslau məsāḥ p.364/PDF416).
+- እክል: mantimento, 42:25 e 45:8-12 (Leslau ʾəkl p.15/PDF67: food, grain); distinto de ሲሲት, alimento.
+- ተጋአዘ: contender, 43:2, com [?] (Leslau tagāʾaza p.174/PDF226: quarrel, dispute, contend); o sentido de repreender é do radical simples.
+- ምኵናን: tribunal, 43:2 (Leslau məkʷənnān p.287/PDF339: court of justice, tribunal, government).
+- ጽዋዕ: taça, 43:2 (Leslau ṣəwwāʿ p.566/PDF618); ኮራ: taça, 42:25 e 43:1. Duas palavras do original com a mesma portuguesa, porque as duas designam o mesmo objeto.
+- ቀጽዐ: abater, 43:12 (Leslau qaṣʿa p.449/PDF501: humiliate, overthrow, crush).
+- ዕሩይ: igual, 43:14 (Leslau ʿəruy p.72/PDF124: equal, the same); no plural, ዕሩያን, concordes, em 46:1, onde o contexto é o coração.
+- ጥሪት: bens, 43:18 e 45:7 (Leslau ṭərit p.597/PDF649: possessions, goods); em 45:7 os bens são animais, segundo o CSCO511, e o português mantém bens.
+- ሣውዕ: sacrificador, 44:24 (Leslau śāwəʿ p.538/PDF590: sacrificer, (idolatrous) priest), da raiz de ሦዐ, sacrificar (44:1).
+- አኪታ: serva, 44:19 e 44:27, com [?]: o Leslau não tem a forma; o aparato registra ልእክት nos manuscritos 12 20 21 35; o sentido vem do contexto. Palavra corrente para serva: አመት (p.26/PDF78).
+- መንፈስ: espírito, 44:33, nos totais onde o capítulo usa ነፍስ, alma; mantido como no original.
+- ሀብት: dom, 45:6 (Leslau habt p.609/PDF661: gift, donation).
+- ኀባውዝ: pães, 45:7, plural de ኅብስት (Leslau ḫəbəst p.257/PDF309).
+- ሐመ: sofrer, 45:8 (Leslau ḥamama p.233/PDF285: be in pain, suffer distress); não definhar.
+- ድንጋግ: margem, 45:10 (Leslau dəngāg p.137/PDF189: bank of a river).
+- ራብዕተ ፡ እደ: a quarta parte, 45:12, com [?]: ordinal no ge'ez, onde a conta pede quatro partes.
+- ተራድአ: ajudar-se, 46:1 (Leslau tarādəʾa p.462/PDF514: help one another).
+- አምሐለ: fazer jurar, 46:6 (Leslau ʾamḥala p.335/PDF387: adjure, compel to swear).
+- ሞአ: vencer, 46:11 (Leslau moʾa p.374/PDF426: conquer, defeat).
+- አሕመመ: afligir, 46:12-13 (Leslau ʾaḥmama p.233/PDF285: afflict, torment), da raiz de ሐመ (45:8).
+- ተጣበበ: ser astuto, 46:13 (Leslau taṭababa p.585/PDF637: be cunning, deal craftily).
+- አስተራኰሰ: ter por impuro, 46:16 (Leslau ʾastarākʷasa p.470/PDF522: pollute, abhor, consider impure).

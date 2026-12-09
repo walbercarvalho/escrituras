@@ -16,7 +16,8 @@ Tabela de nomes (TSV, uma linha por forma do texto de estudo):
   portugues   forma portuguesa corrente; em maiúsculas (SENHOR) sai em versalete
   original    escrita original, mostrada entre parênteses na primeira vez de cada capítulo ou coluna
   capitulos   vazio (sempre), "N" (só no N), "<N" (antes do N) ou ">=N" (do N em diante)
-  excecao     não troca quando o nome vem seguido deste texto; "N|texto" vale só no capítulo N;
+  excecao     não troca quando o nome vem seguido deste texto (depois de um espaço, ou colado
+              quando o texto começa por vírgula ou outro sinal); "N|texto" vale só no capítulo N;
               várias separadas por ";"
   artigo      "sim" quando a forma portuguesa pede artigo (o Senhor, do Senhor, ao Senhor)
 """
@@ -67,7 +68,7 @@ class Nomes:
     def linha_de(self, chave, cap, depois):
         """A linha da tabela que vale para esta ocorrência, ou None quando o nome fica como está."""
         for n in self.t[chave]:
-            if any((c is None or c == cap) and (not txt or depois.startswith(" " + txt)) for c, txt in n["exc"]):
+            if any((c is None or c == cap) and (not txt or depois.startswith(txt if txt[:1] in ",;:." else " " + txt)) for c, txt in n["exc"]):
                 continue
             r = n["regra"]
             if (not r or (r.startswith("<") and cap < int(r[1:])) or (r.startswith(">=") and cap >= int(r[2:]))

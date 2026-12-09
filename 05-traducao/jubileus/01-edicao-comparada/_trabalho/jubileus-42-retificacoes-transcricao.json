@@ -1,0 +1,38 @@
+[
+  {
+    "unidade": "42:5",
+    "recebido": "ወአእመሮ",
+    "trabalho": "ወአእመሮሙ",
+    "fonte": "CSCO510 p.221/PDF238, linhas 7 e 8, palavra partida no fim da linha 7, ampliação a 8x; sem lema",
+    "motivo": "Última letra ሙ, igual à de ሎሙ na mesma linha: e Yosef os reconheceu.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 42-46 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "42:14",
+    "recebido": "ዘዐባር ።",
+    "trabalho": "ዘዐባር ፡",
+    "fonte": "CSCO510 p.222/PDF239, linha 16, ampliação a 10x",
+    "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 42-46 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "42:20",
+    "recebido": "መዓር ።",
+    "trabalho": "መዓር ፡",
+    "fonte": "CSCO510 p.223/PDF240, linha 13, ampliação a 7x",
+    "motivo": "Pontuação: divisor de palavra no fim do versículo, como no impresso.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 42-46 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "42:25",
+    "recebido": "ውስተ ፡ ዘይንእስ ፡ ብሩር",
+    "trabalho": "ውስተ ፡ ሐስለ ፡ ዘይንእስ ፡ ኮራ ፡ ብሩር",
+    "fonte": "CSCO510 p.224/PDF241, linha 9, ampliação a 5x pelo leitor auxiliar e a 4x pelo tradutor; lemas do aparato ሐስለ (አሕስለ 20; ሐስል 38 58) e ኮራ² (om. 20 25)",
+    "motivo": "Duas palavras puladas, ambas lemas do aparato.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 42-46 contra o impresso, antes da tradução"
+  }
+]

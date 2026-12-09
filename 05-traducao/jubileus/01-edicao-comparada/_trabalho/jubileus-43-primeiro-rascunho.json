@@ -1,0 +1,128 @@
+{
+  "capitulo": 43,
+  "data": "09/12/2026",
+  "estado": "primeiro rascunho",
+  "limite": "Primeiro português, escrito do ge’ez de trabalho antes de abrir o apoio CSCO511 destes capítulos. Preservado sem correção; o texto final está em dados.json.",
+  "registros": [
+    {
+      "unidade": "43:1",
+      "geez": "ወገብረ ፡ በከመ ፡ ይቤሎ ፡ ዮሴፍ ፡ ወመልአ ፡ ሎሙ ፡ አሕስሊሆሙ ፡ ኵሎ ፡ ሲሲተ ፡ ወወርቆሙኒ ፡ ወደየ ፡ ውስተ ፡ አሕስሊሆሙ ፡ ወኮራ ፡ ወደየ ፡ ውስተ ፡ ሐስለ ፡ ብንያም ።",
+      "portugues": "E ele fez como Yosef lhe dissera, e encheu-lhes todos os sacos deles de alimento, e o ouro deles também pôs nos sacos deles, e a taça pôs no saco de Benyam."
+    },
+    {
+      "unidade": "43:2",
+      "geez": "ወነግሀ ፡ በጽባሕ ፡ ሖሩ ፡ ወኮነ ፡ ሶበ ፡ ወፅኡ ፡ እምህየ ፡ ይቤሎ ፡ ዮሴፍ ፡ ለብእሴ ፡ ቤቱ ፡ ዴግኖሙ ፡ ሩጽ ፡ ወተጋአዞሙ ፡ እንዘ ፡ ትብል ፡ ህየንተ ፡ ሠናይት ፡ ዐሰይክሙኒ ፡ እኩየ ፡ ሰረቅሙኒ ፡ ጽዋዐ ፡ ብሩር ፡ በዘይሰቲ ፡ እግዚእየ ፡ ወአግብኦ ፡ ሊተ ፡ ለእኁሆሙ ፡ ዘይንእስ ፡ ወፍጡነ ፡ አምጽኦ ፡ ዘእንበለ ፡ እፃእ ፡ ውስተ ፡ ምኵናንየ ፡",
+      "portugues": "E de manhã madrugaram [e] foram. E aconteceu, quando saíram dali, Yosef disse ao homem da sua casa: Persegue-os, corre, e repreende-os[?], dizendo: Em lugar do bem me pagastes o mal; roubastes-me a taça de prata em que bebe o meu senhor. E faze-me voltar o irmão deles, o menor, e depressa trá-lo, antes que eu saia para o meu tribunal[?]."
+    },
+    {
+      "unidade": "43:3",
+      "geez": "ወሮጸ ፡ ድኅሬሆሙ ። ወይቤሎሙ ፡ በከመ ፡ ዝንቱ ፡ ነገር ፡",
+      "portugues": "E ele correu atrás deles e disse-lhes conforme esta palavra."
+    },
+    {
+      "unidade": "43:4",
+      "geez": "ወይቤልዎ ፡ ሐሰ ፡ ሎሙ ፡ ለአግብርቲከ ፡ ኢይገብሩ ፡ ዘንተሰ ፡ ነገረ ፡ ወኢይሰርቁ ፡ እምቤተ ፡ እግዚእከ ፡ ምንተኒ ፡ ንዋየ ። ወወርቀኒ ፡ ዘረከብነ ፡ ቀዲሙ ፡ ውስተ ፡ አሕስሊነ ፡ አሶጥነ ፡ ደቅከ ፡ እምድረ ፡ ከናአን ፡",
+      "portugues": "E disseram-lhe: Longe dos teus servos! Não farão esta coisa, e não roubarão da casa do teu senhor objeto algum. E o ouro também, que achamos antes nos nossos sacos, nós, os teus servos[?], o trouxemos de volta da terra de Kanaan."
+    },
+    {
+      "unidade": "43:5",
+      "geez": "እፎ ፡ እንከ ፡ ንሰርቅ ፡ ምንተኒ ፡ ንዋየ ። ናሁ ፡ ንሕነሂ ፡ ወአሕስሊነሂ ፡ ፍትን ፡ ወበኀበ ፡ ረከብከ ፡ ጽዋዐ ፡ ውስተ ፡ ሐስለ ፡ አሐዱ ፡ ብእሲ ፡ እምኔነ ፡ ይትቀተል ፡ ወንሕነሂ ፡ ወአእዱጊነሂ ፡ ንትቀነይ ፡ ለእግዚእከ ፡",
+      "portugues": "Como, pois, roubaríamos objeto algum? Eis: a nós e aos nossos sacos examina, e onde achares a taça, no saco de um homem dentre nós, seja ele morto; e nós e os nossos jumentos seremos escravos do teu senhor."
+    },
+    {
+      "unidade": "43:6",
+      "geez": "ወይቤሎሙ ፡ አኮ ፡ ከማሁ ፡ በኀበ ፡ ብእሲ ፡ ዘረከብክዎ ፡ ኪያሁ ፡ ባሕቲቶ ፡ እነሥእ ፡ ገብረ ፡ ወአንትሙሰ ፡ ተአትዉ ፡ በሰላም ፡ ቤተክሙ ፡",
+      "portugues": "E disse-lhes: Não assim; o homem com quem eu a achar, a ele só tomarei como servo; e vós, voltai em paz à vossa casa."
+    },
+    {
+      "unidade": "43:7",
+      "geez": "ወእንዘ ፡ ይፈትን ፡ ውስተ ፡ ንዋዮሙ ፡ እምዘ ፡ ይልህቅ ፡ ቀደመ ፡ ወፈጸመ ፡ በኀበ ፡ ዘይንእስ ፡ ወተረክበ ፡ ውስተ ፡ ሐስለ ፡ ብንያም ፡",
+      "portugues": "E enquanto examinava os objetos deles, do maior começou e terminou no menor, e foi achada no saco de Benyam."
+    },
+    {
+      "unidade": "43:8",
+      "geez": "ወሠጠጡ ፡ አልባሲሆሙ ፡ ወጸዐኑ ፡ ዲበ ፡ አእዱጊሆሙ ፡ ወተመይጡ ፡ ሀገረ ፡ ወበጽሑ ፡ ቤቶ ፡ ለዮሴፍ ፡ ወሰገዱ ፡ ሎቱ ፡ ኵሎሙ ፡ በገጾሙ ፡ ውስተ ፡ ምድር ።",
+      "portugues": "E rasgaram as suas vestes, e carregaram sobre os seus jumentos, e voltaram à cidade, e chegaram à casa de Yosef, e todos se prostraram diante dele com o rosto em terra."
+    },
+    {
+      "unidade": "43:9",
+      "geez": "ወይቤሎሙ ፡ ዮሴፍ ፡ እኩየ ፡ ገበርክሙ ፡ ወይቤሉ ፡ ምንተ ፡ ንበል ፡ ወምንተ ፡ ንትዋቀሥ ፡ እግዚእነ ፡ ረከበ ፡ አበሳሆሙ ፡ ለአግብርቲሁ ፡ ነየነ ፡ ንሕነ ፡ አግብርቱ ፡ ለእግዚእነ ፡ ወአእዱጊነሂ ።",
+      "portugues": "E Yosef disse-lhes: Mal fizestes. E disseram: Que diremos, e com que nos defenderemos[?]? O nosso senhor achou a transgressão dos seus servos; eis-nos: nós somos servos do nosso senhor, e os nossos jumentos também."
+    },
+    {
+      "unidade": "43:10",
+      "geez": "ወይቤሎሙ ፡ ዮሴፍ ፡ እግዚአብሔር ፡ አንሰ ፡ እፈርህ ፡ አንትሙሰ ፡ ሖሩ ፡ አብያቲክሙ ፡ ወእኁክሙ ፡ ከመ ፡ ይኩን ፡ ቅኑየ ፡ እስመ ፡ እኩየ ፡ ገበርክሙ ፡ ኢታአምሩኑ ፡ ከመ ፡ ያስተአድም ፡ ብእሲ ፡ ጽዋዖ ፡ በከመ ፡ አነ ፡ በዝ ፡ ጽዋዕ ፡ ወኪያሁ ፡ ሰረቅሙኒ ።",
+      "portugues": "E Yosef disse-lhes: Eu temo Egziabher; vós, ide às vossas casas, e o vosso irmão, que seja escravo, pois mal fizestes. Não sabeis que um homem se deleita[?] na sua taça, como eu nesta taça? E a ela me roubastes."
+    },
+    {
+      "unidade": "43:11",
+      "geez": "ወይቤ ፡ ይሁዳ ፡ ላዕሌየ ፡ እግዚኦ ፡ እትናገር ፡ ገብርከ ፡ ቃለ ፡ ውስተ ፡ እዝነ ፡ እግዚእየ ። ክልኤተ ፡ አኀወ ፡ ወለደት ፡ እሙ ፡ ለገብርከ ፡ ለአቡነ ፡ ለነ ፡ አሐዱ ፡ ወፅአ ፡ ወተገድፈ ፡ ወአልቦ ፡ ዘረከቦ ፡ ወውእቱ ፡ ባሕቲቱ ፡ ተረፈ ፡ ለእሙ ። ወገብርከኒ ፡ አቡነ ፡ ያፈቅሮ ፡ ወነፍሱኒ ፡ እስርት ፡ እምነፍሰዝ ፡",
+      "portugues": "E Yehuda disse: Sobre mim, senhor! Fale o teu servo uma palavra aos ouvidos do meu senhor. Dois irmãos deu à luz a mãe do teu servo, nosso pai; um saiu e foi lançado fora[?], e não há quem o achou, e ele só ficou à mãe dele; e o teu servo, nosso pai, ama-o, e a alma dele está atada à alma deste."
+    },
+    {
+      "unidade": "43:12",
+      "geez": "ወይከውን ፡ እምከመ ፡ ሖርነ ፡ ኀበ ፡ ገብርከ ፡ አቡነ ፡ ወእምከመ ፡ ኢሀሎ ፡ ምስሌነ ፡ ወሬዛ ፡ ይመውት ፡ ወንቀጽዕ ፡ አባነ ፡ በሐዘን ፡ እስከ ፡ ለመዊት ፡",
+      "portugues": "E será: quando formos ao teu servo, nosso pai, e o jovem não estiver conosco, ele morrerá, e faremos perecer[?] o nosso pai em tristeza até a morte."
+    },
+    {
+      "unidade": "43:13",
+      "geez": "ወእነብር ፡ አነ ፡ ባሕቱ ፡ ገብርከ ፡ ህየንቴሁ ፡ ለሕፃን ፡ ገብረ ፡ ለእግዚእየ ። ወይሖር ፡ ወሬዛ ፡ ምስለ ፡ አኀዊሁ ፡ እስመ ፡ ተሐበይክዎ ፡ እምእዴሁ ፡ ለገብርከ ፡ አቡነ ፡ ለነ ፡ ወለእመ ፡ ኢያግባእክዎ ፡ ይኤብስ ፡ ገብርከ ፡ ለአቡነ ፡ ኵሎን ፡ መዋዕለ ፡",
+      "portugues": "E ficarei eu, porém, o teu servo, em lugar do menino, [como] servo do meu senhor; e vá o jovem com os seus irmãos, pois fiquei por fiador dele da mão do teu servo, nosso pai; e, se não o fizer voltar, transgrida o teu servo contra o nosso pai todos os dias."
+    },
+    {
+      "unidade": "43:14",
+      "geez": "ወርእየ ፡ ዮሴፍ ፡ ከመ ፡ ልበ ፡ ኵሎሙ ፡ ዕሩይ ፡ ብእሲ ፡ ምስለ ፡ ካልኡ ፡ ለሠናይ ፡ ወስእነ ፡ ተዐግሦ ፡ ወነገሮሙ ፡ ከመ ፡ ውእቱ ፡ ዮሴፍ ፡",
+      "portugues": "E Yosef viu que o coração de todos eles [era] concorde, cada um com o outro, para o bem, e não pôde conter-se, e contou-lhes que ele [era] Yosef."
+    },
+    {
+      "unidade": "43:15",
+      "geez": "ወተናገረ ፡ ምስሌሆሙ ፡ በከመ ፡ ልሳነ ፡ ዕብራይስጥ ። ወሐቀፈ ፡ ክሳውዲሆሙ ፡ ወበከየ ፡ ወእሙንቱሰ ፡ ኢያእመርዎ ፡ ወአኀዙ ፡ ይብክዩ ።",
+      "portugues": "E falou com eles na língua hebraica, e abraçou os pescoços deles e chorou; mas eles não o reconheceram, e começaram a chorar."
+    },
+    {
+      "unidade": "43:16",
+      "geez": "ወይቤሎሙ ፡ ኢትብክዩ ፡ ላዕሌየ ፡ አፍጥኑ ፡ ወአምጽእዎ ፡ ለአቡየ ፡ ኀቤየ ፡ ወእርአዮ ፡ ዘእንበለ ፡ እሙት ፡ ወአዕይንቲሁኒ ፡ ለእኁየ ፡ ብንያም ፡ እንዘ ፡ ይሬእያ ።",
+      "portugues": "E disse-lhes: Não choreis sobre mim; apressai-vos e trazei o meu pai a mim, e que eu o veja antes que eu morra, enquanto os olhos do meu irmão Benyam também estão vendo."
+    },
+    {
+      "unidade": "43:17",
+      "geez": "እስመ ፡ ናሁ ፡ ዝንቱ ፡ ካልእ ፡ ዓም ፡ ዘዐባር ፡ ወዓዲ ፡ ኀምስቱ ፡ ዓመት ፡ ሀሎ ፡ ወአልቦ ፡ ማእረረ ፡ ወአልቦ ፡ ፍሬ ፡ ዕፅ ፡ ወአልቦ ፡ ሐሪሰ ፡",
+      "portugues": "Pois eis: este é o segundo ano da fome, e ainda há cinco anos, e não há colheita, e não há fruto de árvore, e não há lavra."
+    },
+    {
+      "unidade": "43:18",
+      "geez": "ፍጡነ ፡ ረዱ ፡ አንትሙ ፡ ወአብያቲክሙ ፡ ወኢትትሐጐሉ ፡ በዐባር ፡ ወኢትተክዙ ፡ በእንተ ፡ ጥሪትክሙ ፡ እስመ ፡ ለሠሪዕ ፡ አቅደመ ፡ ፈንዎትየ ፡ እግዚአብሔር ፡ ቅድሜክሙ ፡ ከመ ፡ ይሕየዉ ፡ ሕዝብ ፡ ብዙኃን ።",
+      "portugues": "Depressa descei, vós e as vossas casas, e não pereçais na fome, e não vos entristeçais por causa dos vossos bens, pois para ordenar[?] Egziabher mandou-me adiante de vós, para que vivam muitos povos."
+    },
+    {
+      "unidade": "43:19",
+      "geez": "ወዜንውዎ ፡ ለአቡየ ፡ ከመ ፡ ዓዲ ፡ ሕያው ፡ አነ ፡ ወአንትሙኒ ፡ ናሁ ፡ ትሬእዩ ፡ ከመ ፡ ሠርዐኒ ፡ እግዚአብሔር ፡ ከመ ፡ እንተ ፡ አቡሁ ፡ ለፈርዖን ፡ ወከመ ፡ እመብል ፡ ውስተ ፡ ቤቱ ፡ ወዲበ ፡ ኵሉ ፡ ምድረ ፡ ግብጽ ፡",
+      "portugues": "E anunciai ao meu pai que ainda estou vivo; e vós também, eis que vedes que Egziabher me estabeleceu como pai para o Faron, e para que eu governe na sua casa e sobre toda a terra do Gebts."
+    },
+    {
+      "unidade": "43:20",
+      "geez": "ወዜንውዎ ፡ ለአቡየ ፡ ኵሎ ፡ ክብርየ ፡ ወኵሎ ፡ ዘመጠነ ፡ ወሀበኒ ፡ እግዚአብሔር ፡ ብዕለ ፡ ወክብረ ።",
+      "portugues": "E anunciai ao meu pai toda a minha glória, e tudo o que Egziabher me deu de riqueza e de glória."
+    },
+    {
+      "unidade": "43:21",
+      "geez": "ወወሀቦሙ ፡ በቃለ ፡ አፈ ፡ ፈርዖን ፡ ሰረገላተ ፡ ወሥንቀ ፡ ለፍኖት ፡ ወወሀቦሙ ፡ ለኵሎሙ ፡ አልባሰ ፡ ሕብር ፡ ወብሩረ ።",
+      "portugues": "E deu-lhes, pela palavra da boca do Faron, carros e provisões para o caminho; e deu a todos eles vestes de cor[?] e prata."
+    },
+    {
+      "unidade": "43:22",
+      "geez": "ወለአቡሆሙኒ ፡ ፈነወ ፡ አልባሰ ፡ ወብሩረ ፡ ወዐሠርተ ፡ አእዱገ ፡ ዘይወስዱ ፡ ስርናየ ፡ ወፈነዎሙ ፡",
+      "portugues": "E ao pai deles também mandou vestes e prata, e dez jumentos que levassem trigo; e mandou-os."
+    },
+    {
+      "unidade": "43:23",
+      "geez": "ወዐርጉ ፡ ወዜነዉ ፡ ለአቡሆሙ ። ከመ ፡ ዮሴፍ ፡ ሕያው ፡ ወከመ ፡ ውእቱ ፡ ያሰፍር ፡ ስርናየ ፡ ለኵሉ ፡ አሕዛበ ፡ ምድር ፡ ወይሜብል ፡ ዲበ ፡ ኵሉ ፡ ምድረ ፡ ግብጽ ።",
+      "portugues": "E subiram e anunciaram ao pai deles que Yosef está vivo, e que ele mede trigo para todos os povos da terra e governa sobre toda a terra do Gebts."
+    },
+    {
+      "unidade": "43:24",
+      "geez": "ወኢአምነ ፡ አቡሆሙ ፡ እስመ ፡ ደንገፀ ፡ በኅሊናሁ ። ወእምዝ ፡ ርእየ ፡ ሰረገላተ ፡ ዘፈነወ ፡ ዮሴፍ ፡ ወተሐደሰት ፡ ወሐይወት ፡ መንፈሱ ፡ ወይቤ ፡ ዐቢይ ፡ ውእቱ ፡ ሊተ ፡ እስመ ፡ ዮሴፍ ፡ ሕያው ፡ እረድ ፡ ወእርአዮ ፡ ዘእንበለ ፡ እሙት ።",
+      "portugues": "E o pai deles não acreditou, pois ficou atônito no seu pensamento. E depois viu os carros que Yosef mandara, e renovou-se e reviveu o seu espírito, e disse: Grande é isto para mim, que Yosef está vivo; descerei e o verei antes que eu morra."
+    }
+  ]
+}

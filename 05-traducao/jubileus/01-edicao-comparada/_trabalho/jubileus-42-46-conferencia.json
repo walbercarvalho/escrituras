@@ -1,0 +1,37 @@
+{
+  "data": "09/12/2026",
+  "pedido": "Sim, 42 a 46 (F47). Conferência integral antes da tradução, pela seção Correção de transcrição recebida do AGENTS.md (F37).",
+  "paginas": "CSCO510 p.220-239/PDF237-256",
+  "unidades": {
+    "42": 25,
+    "43": 24,
+    "44": 34,
+    "45": 16,
+    "46": 16
+  },
+  "falhas": 18,
+  "versiculos_corrigidos": 17,
+  "palavras_puladas": [
+    "42:25",
+    "43:6"
+  ],
+  "pontuacao": [
+    "42:14",
+    "42:20",
+    "44:4",
+    "44:32",
+    "45:7"
+  ],
+  "linha_sem_numero": "Sem linha sem número nem trecho no versículo errado: os números 42:1 a 46:16 da transcrição coincidem com os do impresso, conferidos por capítulo.",
+  "mantido_recebido_com_nota": [
+    "44:34 ወኣውናን: a segunda letra parece ኣ na ampliação de 14x (PDF250, linha 11), mas a diferença entre ኣ e አ não é segura nesta digitalização, e o lema do aparato (ኣውናን, variante አውኖን 58) não decide; fica a forma recebida, com nota.",
+    "45:1 ኢዮቤልው, 45:11 ኢዮቤሌው, 45:13 ኢዩቤልውስ (duas vezes), 46:8 ኢዮቤልዉ e 46:9 ኢዮቤሌዉ (esta corrigida para o impresso): cada grafia de jubileu está assim no impresso; nenhuma foi uniformizada.",
+    "45:5 ፍሥሓ, 45:6 ራሜሲኖ e ምሥናዪሃ, 45:7 ለሰብዐቱ ao lado de 45:10 በሰብዓቱ, 45:10 ድንጋገ: conferidos em ampliação e iguais ao impresso; o aparato confirma ራሜሲኖ, ምሥናዪሃ e ድንጋገ.",
+    "46:6 የኀድር, 46:10 ወኅዳጣን, 46:12 ወኀለየ ፡ ኅሊና: ኀ e ኅ não se distinguem nesta digitalização; ficam as formas recebidas.",
+    "46:10 አብራም ፡ አቡከ: assim no impresso (PDF256, linha 2, ampliação a 5x revista pelo tradutor); o pai do destinatário, pela sequência, é Amram; a tradução mantém Abram, com nota.",
+    "42:11 ፈፀነ, 42:13 ዘርኦሙ, 42:15 ሖሩ e ድኂነ, 42:20 ዘዝ, 44:2 e 44:5 ወሪደ, 44:12 ወፋሉስ, 46:14 ጲቶሃ e ወራምሴሃ: conferidos em ampliação e iguais ao impresso."
+  ],
+  "colchetes_do_editor": [
+    "44:20 [ወዔዲስ ፡] e 44:21 [ወይኡኤል ፡]: os dois colchetes do editor no lote (PDF249, linhas 1 e 3), sem lema no aparato. A transcrição tinha espaços dentro do colchete e o ፡ do lado de fora, corrigidos para a forma do impresso. A tradução mantém os colchetes, com nota."
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "unidade": "43:6",
+    "recebido": "ዘረከብክዎ ፡ ባሕቲቶ",
+    "trabalho": "ዘረከብክዎ ፡ ኪያሁ ፡ ባሕቲቶ",
+    "fonte": "CSCO510 p.225/PDF242, linha 12, ampliação a 7x; sem lema (nenhum manuscrito omite)",
+    "motivo": "Palavra pulada: o pronome de objeto, a ele.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 42-46 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "43:11",
+    "recebido": "እምነፍዝ",
+    "trabalho": "እምነፍሰዝ",
+    "fonte": "CSCO510 p.226/PDF243, linha 15, ampliação a 7x; lema do aparato ነፍሰ (መንፈሰ 9 38)",
+    "motivo": "Letra ሰ omitida, igual ao ሰ de እስርት na mesma linha: da alma deste.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 42-46 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "43:13",
+    "recebido": "ወእገብር",
+    "trabalho": "ወእነብር",
+    "fonte": "CSCO510 p.227/PDF244, linha 3, ampliação a 8x; lema do aparato እነብር (እገብር 39 42 47 48)",
+    "motivo": "Segunda letra ነ, igual à de ለአቡነ na linha 5; a forma recebida é a variante de quatro manuscritos: e ficarei eu.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 42-46 contra o impresso, antes da tradução"
+  },
+  {
+    "unidade": "43:13",
+    "recebido": "ገበርከ",
+    "trabalho": "ገብርከ",
+    "fonte": "CSCO510 p.227/PDF244, linha 6, ampliação a 8x; sem lema",
+    "motivo": "Segunda letra ብ, de sexta ordem, igual à de ገብርከ nas linhas 3 e 5: o teu servo.",
+    "limite": "Apenas arquivo de trabalho alterado; original recebido preservado. Linha pela numeração da margem do impresso (5, 10, 15), conferida na faixa ampliada.",
+    "revisao_0912": "acrescentada em 09/12/2026, conferência integral dos capítulos 42-46 contra o impresso, antes da tradução"
+  }
+]

@@ -25,6 +25,7 @@ Yared	Jarede	ያሬድ
 Teguhan	Vigilantes	ትጉሃነ / ትጉሃን			
 Henok	Enoque	ሄኖክ			
 Enok	Hanoque	ኤኖክ	38		
+Enok	Hanoque	ኤኖክ	44		
 Enok	Enoque	ኤኖክ			
 Danel	Daniel	ዳንኤል			
 Matusala	Matusalém	ማቱሳላ			
@@ -82,7 +83,7 @@ Serug	Serugue	ሴሩግ
 Seruk	Serugue	ሴሩክ			
 Nakor	Naor	ናኮርሃ			
 Tara	Terá	ታራሃ			
-Abram	Abrão	አብራም			
+Abram	Abrão	አብራም		46|	
 Sora	Sarai	ሶራ			
 Soray	Sarai	ሶራይ			
 Saray	Sarai	ሰራይ			
@@ -108,6 +109,7 @@ Selasar	Elasar	ሴለሳር
 Tergal	Tidal	ቴርጋል			
 Malka Tsedeq	Melquisedeque	መልከ ፡ ጼዴቅ			
 Awnan	Onã	አውናን	41		
+Awnan	Onã	ኣውናን	44		
 Awnan	Aner	አውናን			
 Eskal	Escol	ኤስከል			
 Mamri	Manre	መምሪ			
@@ -166,6 +168,7 @@ Rahel	Raquel	ራሔል
 Leya	Lia	ልያ			
 Zalafa	Zilpa	ዘለፋ			
 Balan	Bila	ባላን	>=28		
+Bala	Belá	ባላ	44	44|, serva	
 Bala	Bila	ባላ			
 Robel	Rúben	ሮቤል		34|e Tamnatares	
 Semon	Simeão	ስምዖን			
@@ -180,7 +183,7 @@ Yosef	José	ዮሴፍ
 Galaad	Galaade	ገለአድ			
 Rafaem	refains	ራፋኤም			
 Amon	Amom	አሞን			
-Ermon	Hermom	ኤርሞን			
+Ermon	Hermom	ኤርሞን		46|	
 Qaranaem	Carnaim	ቀራናኤም			
 Astaros	Astarote	አስጠሮስ			
 Adrao	Edrei	አድራኦ			
@@ -245,9 +248,60 @@ Fatifaran	Potifar	ፋጢፋራን
 Gebtsawi	egípcio	ግብጻዊ			
 Ebrawi	hebreu	ዕብራዊ			
 Sefantifans	Zafenate-Paneia	ስፋንጢፋንስ			
+Iliyopalis	Heliópolis	ኢሊዮጳሊስ	44		
 Iliyopalis	Heliópolis	ኢሊዮጰሊስ			
 Temar	Tamar	ትዕማር			
 Selom	Selá	ሴሎም			
 Temnata	Timna	ቴምናታ			
 Adolamawi	adulamita	አዶላማዊ			
 Fares	Perez	ፋሬስ			
+Saar	Zoar	ሳአር	44	44|, e Elon	
+Saar	Serede	ሳአር	44		
+Sara	Sera	ሳራ	44		
+Gesem	Gósen	ጌሤም			
+Futifara	Potífera	ፉጢፋራ			
+Menese	Manassés	ምነሴ			
+Efrem	Efraim	ኤፍሬም			
+Ramesino	Ramessés	ራሜሲኖ			
+Pito	Pitom	ጲቶ			
+Ramse	Ramessés	ራምሴ			
+Falus	Palu	ፋሉስ	44		
+Esrom	Hezrom	ኤስሮም	44		
+Karami	Carmi	ከራሚ	44		
+Iyamuel	Jemuel	ኢያሙኤል	44		
+Iyamin	Jamim	ኢያሚን	44		
+Awot	Oade	አዎት	44		
+Iyakim	Jaquim	ኢያኪም	44		
+Sawl	Saul	ሳውል	44		
+Gedson	Gérson	ጌድሶን	44		
+Qaad	Coate	ቃዓድ	44		
+Mirari	Merari	ሚራሪ	44		
+Fua	Puva	ፉአ	44		
+Iyasub	Jasube	ኢያሱብ	44		
+Samrom	Sinrom	ሳምሮም	44		
+Elon	Elom	ኤሎን	44		
+Iyaliel	Jaleel	ኢያሊኤል	44		
+Sefyon	Zifiom	ሴፍዮን	44		
+Agati	Hagi	አጋቲ	44		
+Asibon	Esbom	አሲቦን	44		
+Edis	Eri	ዔዲስ	44		
+Arili	Areli	አሪሊ	44		
+Arudi	Arodi	አሩዲ	44		
+Iyomna	Imna	ኢዮምና	44		
+Yesua	Isvá	ይሱአ	44		
+Yeuel	Isvi	ይኡኤል	44		
+Berya	Berias	ቤርያ	44		
+Bakor	Bequer	ባኮር	44		
+Asbil	Asbel	አስቢል	44		
+Guad	Gera	ጉአድ	44		
+Neeman	Naamã	ንኤማን	44		
+Abyod	Eí	አብዮድ	44		
+Rae	Rôs	ራኤ	44		
+Sananim	Mupim	ሰናኒም	44		
+Afem	Hupim	አፌም	44		
+Gaam	Arde	ጋአም	44		
+Kusim	Husim	ኩሲም	44		
+Iyasiel	Jazeel	ኢያሲኤል	44		
+Gahani	Guni	ጋሃኒ	44		
+Asaar	Jezer	አሰአር	44		
+Salum	Silém	ሰሉም	44		

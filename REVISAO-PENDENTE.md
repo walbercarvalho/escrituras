@@ -727,3 +727,26 @@ Capítulo 5: sete marcas [?] em cinco versículos. Capítulo 6: dezesseis marcas
 | 40:4 | Debulhadores; armazenar; para a cidade na cidade | [J40-N04](05-traducao/jubileus/01-edicao-comparada/jubileus-40.md#j40-n04) |
 | 40:9 | Concórdia; família; Saytan e mal | [J40-N09](05-traducao/jubileus/01-edicao-comparada/jubileus-40.md#j40-n09) |
 | 41:15 | Levanta-te; escárnio | [J41-N15](05-traducao/jubileus/01-edicao-comparada/jubileus-41.md#j41-n15) |
+
+## Jubileus 42-46, 09/12/2026
+
+19 marcas [?] em 16 versículos. Original integral, português, motivo e nota nos índices de [42](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-42-pendencias.json), [43](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-43-pendencias.json), [44](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-44-pendencias.json), [45](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-45-pendencias.json), [46](05-traducao/jubileus/01-edicao-comparada/_trabalho/jubileus-46-pendencias.json). As marcas cobrem a fórmula do início do mês (42:20, 44:1, 45:1), alcance de todo (42:12), especiaria sem equivalente seguro (42:20 estacte), verbo cuja forma derivada não dá o sentido de repreender (43:2 contende), nome do impresso que o contexto e os tradutores leem Kebron (44:1 Karan), trecho que o editor julga corrompido (44:10), gentílico usado como nome (44:13 Fenisawat), palavra sem verbete no dicionário (44:19 e 44:27 serva), número que se lê setenta e cinco ou setenta, e cinco, conforme as contas do capítulo (44:33), ordinal onde a conta pede quatro partes (45:12), o total de anos de 46:1, expressão de tempo (46:6 de dia), lugar que a LXX chama Heroonpolis (46:6 Ermon), nome do impresso onde se espera Amram (46:10 Abram), título de cargo (46:14 chefes de trabalhadores) e modo da opressão (46:15 com violência).
+
+| Unidade | Motivo | Nota |
+|---|---|---|
+| 42:12 | Todo ou cada um; bolsa | [J42-N12](05-traducao/jubileus/01-edicao-comparada/jubileus-42.md#j42-n12) |
+| 42:20 | Início do mês; presentes; estacte; amêndoas; terebinto; favo de mel | [J42-N20](05-traducao/jubileus/01-edicao-comparada/jubileus-42.md#j42-n20) |
+| 43:2 | Madrugar; perseguir; contender; taça; tribunal | [J43-N02](05-traducao/jubileus/01-edicao-comparada/jubileus-43.md#j43-n02) |
+| 44:1 | Karan; início do mês; Poço do Juramento; sacrificar | [J44-N01](05-traducao/jubileus/01-edicao-comparada/jubileus-44.md#j44-n01) |
+| 44:10 | A boa; animais | [J44-N10](05-traducao/jubileus/01-edicao-comparada/jubileus-44.md#j44-n10) |
+| 44:13 | Filhos de Semon; Fenisawat | [J44-N13](05-traducao/jubileus/01-edicao-comparada/jubileus-44.md#j44-n13) |
+| 44:19 | Serva | [J44-N19](05-traducao/jubileus/01-edicao-comparada/jubileus-44.md#j44-n19) |
+| 44:27 | Serva | [J44-N27](05-traducao/jubileus/01-edicao-comparada/jubileus-44.md#j44-n27) |
+| 44:33 | Espírito; setenta e cinco | [J44-N33](05-traducao/jubileus/01-edicao-comparada/jubileus-44.md#j44-n33) |
+| 45:1 | Entrar; início do mês | [J45-N01](05-traducao/jubileus/01-edicao-comparada/jubileus-45.md#j45-n01) |
+| 45:12 | Quinta parte; quarta parte; ordenança | [J45-N12](05-traducao/jubileus/01-edicao-comparada/jubileus-45.md#j45-n12) |
+| 46:1 | Concordes; ajudar-se; crescer; dez semanas de anos | [J46-N01](05-traducao/jubileus/01-edicao-comparada/jubileus-46.md#j46-n01) |
+| 46:6 | Fazer jurar; de dia; Makamaron; vale; Ermon | [J46-N06](05-traducao/jubileus/01-edicao-comparada/jubileus-46.md#j46-n06) |
+| 46:10 | Poucos; Abram teu pai | [J46-N10](05-traducao/jubileus/01-edicao-comparada/jubileus-46.md#j46-n10) |
+| 46:14 | Chefes de trabalhadores; cidades fortes; Pito e Ramse; muralha e muro | [J46-N14](05-traducao/jubileus/01-edicao-comparada/jubileus-46.md#j46-n14) |
+| 46:15 | Violência; maltratar | [J46-N15](05-traducao/jubileus/01-edicao-comparada/jubileus-46.md#j46-n15) |
