@@ -25,3 +25,9 @@
 ## N8, 16
 
 [ארבע] é restauração inteira de quatro. רוחי שמיא, ventos dos céus: ruche, plural construto aramaico proposto, distinto de ruchot hebraico; shamayin, forma portuguesa do plural de céus. Jastrow II p. 1458 / PDF 775, רוח/רוחא e ventos/espírito; vocalização do construto convencional. חבלא, destruição, Jastrow I p. 420 / PDF 436, חבל e חבלא, dano/ruína, além do homógrafo corda. O contexto de quebrar/arrancar ramos favorece destruição.
+
+## Revisão de 09/12/2026, lote X-XI-XII-XIII-XIV
+
+Imagens abertas em 09/12/2026: Jastrow I p.116,162,328/PDF132,178,344; II p.954-955,967-968,1034,1080,1099,1609,1613/PDF271-272,284-285,351,397,416,926,930.
+
+Notas correntes indicam resultado, forma procurada e limites; referências históricas são identificadas como anteriores. OCR foi apenas localizador. Nenhuma retificação de original neste lote.

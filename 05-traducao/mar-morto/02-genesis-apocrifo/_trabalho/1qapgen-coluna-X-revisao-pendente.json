@@ -1,5 +1,21 @@
 [
   {
+    "id": "1QAPGEN-X-1-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "X",
+    "linha": "1",
+    "ocorrencia": 1,
+    "original": "רבא vacat באדין … כולא די בני מן …[…]",
+    "proposta_portuguesa": "grande. Então [...] tudo que os filhos de [?] [...]",
+    "notas": [
+      "N1"
+    ],
+    "motivo": "Fragmentos, sem recompor o que veio antes de grande. בני pode ser filhos de ou meus filhos, e מן conserva início de relação cujo complemento se perdeu. A proposta filhos de recebeu [?] em 09/12/2026 para que a alternativa já reconhecida não fique só na nota. Jastrow I p.188-189/PDF204-205, בר/ברא e uso poético בן, foi aberto como comparação lexical: não resolve esta segmentação qumrânica. לנוח, a Noach [?], continua também compatível com ligação a repousar em outra sintaxe; as páginas II p.894-895/PDF211-212 não decidiram essa função. O nome foi consultado no lote anterior em II p.893/PDF210. Não se aprovou nome nem referente.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
+  },
+  {
     "id": "1QAPGEN-X-2-1",
     "material": "Gênesis Apócrifo",
     "testemunho": "1QapGen ar",
@@ -11,8 +27,9 @@
     "notas": [
       "N1"
     ],
-    "motivo": "Fragmentos, sem recompor o que veio antes de grande. בני pode filhos de ou meus filhos conforme a segmentação; conservada a construção de filhos de, sem suprir meu. לנוח, a Noach [?], pode também admitir ligação com repousar em outra sintaxe. Noach segue o nome de V,29, Jastrow II p. 893 / PDF 210; a consulta do nome não decide o referente desta linha.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "Fragmentos, sem recompor o que veio antes de grande. בני pode ser filhos de ou meus filhos, e מן conserva início de relação cujo complemento se perdeu. A proposta filhos de recebeu [?] em 09/12/2026 para que a alternativa já reconhecida não fique só na nota. Jastrow I p.188-189/PDF204-205, בר/ברא e uso poético בן, foi aberto como comparação lexical: não resolve esta segmentação qumrânica. לנוח, a Noach [?], continua também compatível com ligação a repousar em outra sintaxe; as páginas II p.894-895/PDF211-212 não decidiram essa função. O nome foi consultado no lote anterior em II p.893/PDF210. Não se aprovou nome nem referente.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-X-8-1",
@@ -26,8 +43,9 @@
     "notas": [
       "N2"
     ],
-    "motivo": "4-7: intervalo sem palavras. הללו ושבחו, 8: formas podem ser imperativos plurais ou perfeitos de terceira pessoa. Lamentação não foi inventada. Mantidos louvai e exaltai [?], em relação possível com todos vós de 9; inglês escolhe passado. Jastrow I p. 353 / PDF 369, הלל, louvar, não decide o tempo sem contexto. מרכון, vosso Senhor: Mareh é a forma portuguesa da família מר, Jastrow II p. 834 / PDF 151; sufixo plural expresso em vosso. Melekh em 10 segue II,4, Jastrow II p. 791 / PDF 108. Não eliminadas as expressões repetidas de duração.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "4-7: intervalo sem palavras. הללו ושבחו, 8: imperativos masculinos plurais ou perfeitos de terceira pessoa plural. Conservados louvai e exaltai [?], em relação possível com todos vós de 9; o apoio escolhe passado. Jastrow I p.353/PDF369, הלל, imagem reaberta em 09/12/2026, confirma louvar, sem decidir o tempo ou modo. Lamentação não foi inventada. מרכון contém sufixo plural, vosso, e Melekh conserva o título; consultas onomásticas anteriores não foram repetidas. As expressões de duração de 10 permanecem distintas.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-X-12-1",
@@ -37,12 +55,13 @@
     "linha": "12",
     "ocorrencia": 1,
     "original": "…[…]תבותא נחת חד מן טורי הוררט ונור עלמא",
-    "proposta_portuguesa": "[...] a arca pousou [?] [sobre] um dos montes de Hurarat (Ararate), e fogo eterno [?]",
+    "proposta_portuguesa": "[...] a arca desceu [?] [sobre] um dos montes de Hurarat (Ararate), e fogo eterno [?]",
     "notas": [
       "N3"
     ],
-    "motivo": "נחת: Jastrow II p. 897 / PDF 214, aramaico descer. Pousou [?] é proposta contextual para a arca e os montes; [sobre] é suplemento, não preposição conservada. Morfologia e construção ficam abertas. Hurarat, הוררט, hwrrṭ em consoantes, com vogais convencionais e Ararate como nome tradicional; busca no índice do Jastrow sem entrada própria confirmada. Não identificada montanha moderna nem etimologia. נור עלמא admite fogo eterno [?] ou fogo do mundo; עלמא, mundo/eternidade, Jastrow II p. 1084-1085 / PDF 401-402. A hipótese temporal do apoio foi mantida sem eliminar a alternativa do construto.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "נחת: a consulta de Jastrow II p.897/PDF214, já aberta no lote V-VII, documenta descer. Em 09/12/2026, desceu [?] substitui pousou [?], em coerência com XII,8, sem fechar a morfologia ou a ligação com a arca. [Sobre] continua suplemento: a preposição não está conservada. Hurarat mantém a proposta gráfica anterior, sem nova identificação moderna ou etimologia. נור עלמא admite fogo eterno [?] ou fogo do mundo; a consulta de עולם em II p.1084-1085/PDF401-402 é histórica, com PDF402 aberto no lote anterior. O contexto perdido não elimina a alternativa nominal.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-X-12-2",
@@ -52,12 +71,13 @@
     "linha": "12",
     "ocorrencia": 2,
     "original": "…[…]תבותא נחת חד מן טורי הוררט ונור עלמא",
-    "proposta_portuguesa": "[...] a arca pousou [?] [sobre] um dos montes de Hurarat (Ararate), e fogo eterno [?]",
+    "proposta_portuguesa": "[...] a arca desceu [?] [sobre] um dos montes de Hurarat (Ararate), e fogo eterno [?]",
     "notas": [
       "N3"
     ],
-    "motivo": "נחת: Jastrow II p. 897 / PDF 214, aramaico descer. Pousou [?] é proposta contextual para a arca e os montes; [sobre] é suplemento, não preposição conservada. Morfologia e construção ficam abertas. Hurarat, הוררט, hwrrṭ em consoantes, com vogais convencionais e Ararate como nome tradicional; busca no índice do Jastrow sem entrada própria confirmada. Não identificada montanha moderna nem etimologia. נור עלמא admite fogo eterno [?] ou fogo do mundo; עלמא, mundo/eternidade, Jastrow II p. 1084-1085 / PDF 401-402. A hipótese temporal do apoio foi mantida sem eliminar a alternativa do construto.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "נחת: a consulta de Jastrow II p.897/PDF214, já aberta no lote V-VII, documenta descer. Em 09/12/2026, desceu [?] substitui pousou [?], em coerência com XII,8, sem fechar a morfologia ou a ligação com a arca. [Sobre] continua suplemento: a preposição não está conservada. Hurarat mantém a proposta gráfica anterior, sem nova identificação moderna ou etimologia. נור עלמא admite fogo eterno [?] ou fogo do mundo; a consulta de עולם em II p.1084-1085/PDF401-402 é histórica, com PDF402 aberto no lote anterior. O contexto perdido não elimina a alternativa nominal.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-X-16-1",
@@ -71,8 +91,9 @@
     "notas": [
       "N6"
     ],
-    "motivo": "סולת: farinha fina, Jastrow II p. 998 / PDF 315, סולת e aramaico סולתא. נשיפא e פילא têm propostas pura [?] e misturada [?] em óleo, ainda sem verbetes exatos confirmados. Buscas visuais Jastrow II p. 939-940 / PDF 256-257, e p. 1182,1184 / PDF 499,501, não confirmam os dois qualificadores; as entradas vistas são outras. O contexto farinha/óleo e o apoio favorecem mistura, sem validar a formação. O português mantém dois qualificadores, em vez de omitir um deles. Oferta de alimento distingue מנחא de קרבנא, oferta geral; não se impôs terminologia hebraica de outro testemunho.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "סולת conserva farinha fina; a consulta II p.998/PDF315 é anterior e não foi repetida. נשיפא, pura [?], e פילא, misturada [?], continuam hipóteses sem entrada exata confirmada. Em 09/12/2026 abriram-se II p.939-940/PDF256-257, com נשיפה na família de soprar, e p.1182,1184/PDF499,501, com outras famílias de פלל e formas semelhantes. Buscar a palavra inteira e as bases נשף/נשב e פיל/פלל não demonstrou esses qualificadores; a falta de resultado do localizador não prova inexistência. A imagem do original foi relida, sem mudar letras por analogia com farinha e óleo. O apoio favorece a hipótese, mas não a valida. Mantidos os dois termos e os dois [?]. מנחא e קרבנא continuam distintos.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-X-16-2",
@@ -86,7 +107,8 @@
     "notas": [
       "N6"
     ],
-    "motivo": "סולת: farinha fina, Jastrow II p. 998 / PDF 315, סולת e aramaico סולתא. נשיפא e פילא têm propostas pura [?] e misturada [?] em óleo, ainda sem verbetes exatos confirmados. Buscas visuais Jastrow II p. 939-940 / PDF 256-257, e p. 1182,1184 / PDF 499,501, não confirmam os dois qualificadores; as entradas vistas são outras. O contexto farinha/óleo e o apoio favorecem mistura, sem validar a formação. O português mantém dois qualificadores, em vez de omitir um deles. Oferta de alimento distingue מנחא de קרבנא, oferta geral; não se impôs terminologia hebraica de outro testemunho.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "סולת conserva farinha fina; a consulta II p.998/PDF315 é anterior e não foi repetida. נשיפא, pura [?], e פילא, misturada [?], continuam hipóteses sem entrada exata confirmada. Em 09/12/2026 abriram-se II p.939-940/PDF256-257, com נשיפה na família de soprar, e p.1182,1184/PDF499,501, com outras famílias de פלל e formas semelhantes. Buscar a palavra inteira e as bases נשף/נשב e פיל/פלל não demonstrou esses qualificadores; a falta de resultado do localizador não prova inexistência. A imagem do original foi relida, sem mudar letras por analogia com farinha e óleo. O apoio favorece a hipótese, mas não a valida. Mantidos os dois termos e os dois [?]. מנחא e קרבנא continuam distintos.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   }
 ]

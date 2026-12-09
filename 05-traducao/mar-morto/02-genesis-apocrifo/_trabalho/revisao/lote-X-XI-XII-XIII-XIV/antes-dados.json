@@ -1,0 +1,728 @@
+{
+  "X": {
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "X",
+    "paginas_pdf": [
+      57,
+      59
+    ],
+    "linhas": [
+      {
+        "numero": "1",
+        "original": "רבא vacat באדין … כולא די בני מן …[…]",
+        "analise": "רבא: grande, adjetivo de referente perdido; באדין então, כולא tudo, די בני מן relativo filhos de..., não inventar oração na lacuna.",
+        "portugues": "grande. Então [...] tudo que os filhos de [...]"
+      },
+      {
+        "numero": "2",
+        "original": "לנוח …[…]",
+        "analise": "לנוח: a Noach, nome próprio, ou infinitivo repousar da família נוח; referente perdido exige nota.",
+        "portugues": "a Noach [?] [...]"
+      },
+      {
+        "numero": "3",
+        "original": "בליליא …[…]",
+        "analise": "בליליא: de/noite, nome enfático com preposição ב. Não determinar uma noite histórica pela narrativa conhecida.",
+        "portugues": "de noite [...]"
+      },
+      {
+        "numero": "4-7",
+        "original": "…[…]",
+        "analise": "4-7: intervalo de vestígios sem palavra traduzível.",
+        "portugues": "[...]"
+      },
+      {
+        "numero": "8",
+        "original": "… והללו ושבחו …",
+        "analise": "והללו ושבחו: dois imperativos masculinos plurais, louvai e exaltai, famílias הלל e שבח. Não fundir ações.",
+        "portugues": "[...] e louvai e exaltai [?] [...]"
+      },
+      {
+        "numero": "9",
+        "original": "… כולכון למרכון …",
+        "analise": "כולכון למרכון: todos vós, ao vosso Senhor, מר com sufixo plural. Título divino terá forma do glossário, sufixo expresso em português.",
+        "portugues": "[...] todos vós, ao vosso Mareh (מרכון, Senhor de vós) [...]"
+      },
+      {
+        "numero": "10",
+        "original": "למלך כול עלמיא לעלם ולעד עד כול עלמים vacat",
+        "analise": "למלך כול עלמיא לעלם ולעד עד כול עלמים: ao Rei de todas as eternidades, repetição de duração; מלך é título preservado Melekh. Não eliminar dupla construção até/para sempre.",
+        "portugues": "ao Melekh (מלך, Rei) de todas as eternidades, para sempre e perpetuamente, até todas as eternidades."
+      },
+      {
+        "numero": "11",
+        "original": "באדין … ונסב מן …",
+        "analise": "באדין ונסב מן: então e tomou de, נסב Peal perfeito3; sujeito e objeto não conservados.",
+        "portugues": "Então [...] e tomou de [...]"
+      },
+      {
+        "numero": "12",
+        "original": "…[…]תבותא נחת חד מן טורי הוררט ונור עלמא",
+        "analise": "תבותא נחת חד מן טורי הוררט: arca, desceu um de montes de Hurarat, relação com um incompleta; ונור עלמא: e fogo eterno ou fogo do mundo. Não substituir pelo nome moderno Ararate sem indicar nome tradicional.",
+        "portugues": "[...] a arca pousou [?] [sobre] um dos montes de Hurarat (Ararate), e fogo eterno [?]"
+      },
+      {
+        "numero": "13",
+        "original": "…[… ]ועל כול ארעא כולהא כפרת …",
+        "analise": "ועל כול ארעא כולהא כפרת: e por toda a terra inteira fiz expiação, כפר perfeito1. Preserve redundância toda/inteira.",
+        "portugues": "[...] e por toda a terra inteira fiz expiação [...]"
+      },
+      {
+        "numero": "14",
+        "original": "[…]… לקדמין …[…]… ותרבא על נורא אקטרת ותניאנא …",
+        "analise": "לקדמין: primeiro; ותרבא על נורא אקטרת: e a gordura sobre fogo fiz fumegar, קטר causativo1; ותנינא: e segundo, ordinal. Aleph menor pertence a לאיסוד de 15, não a 14.",
+        "portugues": "[...] primeiro [...] e a gordura no fogo fiz fumegar; e, segundo, [...]"
+      },
+      {
+        "numero": "15",
+        "original": "… דמהון לאיסוד מדבחא … וכול בשרהון על מדבחא אקטרת ותליתי לבני שפנינא",
+        "analise": "דמהון לאיסוד מדבחא: sangue deles na base do altar, a consultar; וכול בשרהון sobre altar fiz fumegar, carnes deles; ותליתי לבני שפנינא: e terceiro para filhotes de rolas, não verbo pendurar. Não inventar número de aves.",
+        "portugues": "[...] o sangue deles, à base do altar [...] e toda a carne deles sobre o altar fiz fumegar; e, terceiro, os filhotes de rolas"
+      },
+      {
+        "numero": "16",
+        "original": "… על מדבחא קרבנא …הון עליה יהבת סולת נשיפא פילא במשח עם לבונא למנחא",
+        "analise": "קרבנא, oferta; עליה יהבת: sobre ele dei; סולת נשיפא פילא במשח: farinha fina, seca/umedecida? dois qualificadores a consultar; עם לבונא למנחא: com incenso para oferta/oblação. Não pressupor nomes de rito hebraico sem fonte.",
+        "portugues": "[...] sobre o altar, oferta [...] deles; sobre ela pus farinha fina, pura [?], misturada [?] com óleo, junto com incenso, como oferta de alimento,"
+      },
+      {
+        "numero": "17",
+        "original": "… בכלהון מלחא הוית יהב ורח מקטורתי ל[ש]מיא סלק vacat",
+        "analise": "בכלהון מלחא הוית יהב: em todos eles sal eu estava dando, perífrase1; ורח מקטורתי לשמיא סלק: aroma de minha queima aos céus subiu, סלק perfeito3; shin parcialmente restaurado.",
+        "portugues": "[...] em todos eles sal eu punha, e o aroma da minha queima a [shamayin] ([ש]מיא, céus) subiu."
+      },
+      {
+        "numero": "18",
+        "original": "באדין עליא …[…]",
+        "analise": "באדין עליא: então Ilaya; verbo perdido. Yod pequeno da extração pertence a תיבותא em XI,1, não a esta linha.",
+        "portugues": "Então Ilaya (עליא, Altíssimo) [...]"
+      }
+    ],
+    "estado": "rascunho conferido contra o aramaico e comparado posteriormente com apoio; revisão futura, verificação onomástica e aprovação pendentes",
+    "fonte": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+    "paginas_impressas": [
+      32,
+      34
+    ],
+    "notas": [
+      {
+        "id": "N1",
+        "linhas": "1-3",
+        "texto": "Fragmentos, sem recompor o que veio antes de grande. בני pode filhos de ou meus filhos conforme a segmentação; conservada a construção de filhos de, sem suprir meu. לנוח, a Noach [?], pode também admitir ligação com repousar em outra sintaxe. Noach segue o nome de V,29, Jastrow II p. 893 / PDF 210; a consulta do nome não decide o referente desta linha."
+      },
+      {
+        "id": "N2",
+        "linhas": "4-11",
+        "texto": "4-7: intervalo sem palavras. הללו ושבחו, 8: formas podem ser imperativos plurais ou perfeitos de terceira pessoa. Lamentação não foi inventada. Mantidos louvai e exaltai [?], em relação possível com todos vós de 9; inglês escolhe passado. Jastrow I p. 353 / PDF 369, הלל, louvar, não decide o tempo sem contexto. מרכון, vosso Senhor: Mareh é a forma portuguesa da família מר, Jastrow II p. 834 / PDF 151; sufixo plural expresso em vosso. Melekh em 10 segue II,4, Jastrow II p. 791 / PDF 108. Não eliminadas as expressões repetidas de duração."
+      },
+      {
+        "id": "N3",
+        "linhas": "12",
+        "texto": "נחת: Jastrow II p. 897 / PDF 214, aramaico descer. Pousou [?] é proposta contextual para a arca e os montes; [sobre] é suplemento, não preposição conservada. Morfologia e construção ficam abertas. Hurarat, הוררט, hwrrṭ em consoantes, com vogais convencionais e Ararate como nome tradicional; busca no índice do Jastrow sem entrada própria confirmada. Não identificada montanha moderna nem etimologia. נור עלמא admite fogo eterno [?] ou fogo do mundo; עלמא, mundo/eternidade, Jastrow II p. 1084-1085 / PDF 401-402. A hipótese temporal do apoio foi mantida sem eliminar a alternativa do construto."
+      },
+      {
+        "id": "N4",
+        "linhas": "13",
+        "texto": "כפרת, primeira pessoa, fiz expiação por toda a terra inteira. Jastrow I p. 661-662 / PDF 677-678, כפר: expiar e formas aramaicas. Toda/inteira conserva a redundância. Não se explicitou pecados nem rito ausente na linha."
+      },
+      {
+        "id": "N5",
+        "linhas": "14-15",
+        "texto": "אקטרת é causativo de קטר: fiz fumegar, Jastrow II p. 1352-1353 / PDF 669-670, queimar/fazer subir fumaça ou incenso. Aves e gordura não foram transformadas em incenso material. O א elevado de PDF 57 integra לאיסוד em 15, não a linha 14; normalização registrada, sem duplicação. ותנינא e ותליתי são segundo/terceiro, não pendurei. בני שפנינא: filhotes de rolas, Jastrow II p. 1618 / PDF 935, שפנינא, rola. Não acrescentado número de aves."
+      },
+      {
+        "id": "N6",
+        "linhas": "16",
+        "texto": "סולת: farinha fina, Jastrow II p. 998 / PDF 315, סולת e aramaico סולתא. נשיפא e פילא têm propostas pura [?] e misturada [?] em óleo, ainda sem verbetes exatos confirmados. Buscas visuais Jastrow II p. 939-940 / PDF 256-257, e p. 1182,1184 / PDF 499,501, não confirmam os dois qualificadores; as entradas vistas são outras. O contexto farinha/óleo e o apoio favorecem mistura, sem validar a formação. O português mantém dois qualificadores, em vez de omitir um deles. Oferta de alimento distingue מנחא de קרבנא, oferta geral; não se impôs terminologia hebraica de outro testemunho."
+      },
+      {
+        "id": "N7",
+        "linhas": "17-18",
+        "texto": "הוית יהב é perífrase: eu punha sal, não ação isolada reduzida sem nota. מקטורתי: minha queima, família קטר, não novo objeto de incenso. ל[ש]מיא restaura somente shin: [shamayin] indica perda parcial, e o original em parênteses conserva [ש]מיא; forma aramaica enfática, Jastrow II p. 1595 / PDF 912. A yod menor de PDF 59 integra תיבותא em XI,1, retirada de X,18. Ilaya segue o título de II,4; nenhum verbo foi criado após então."
+      },
+      {
+        "id": "N8",
+        "linhas": "1-18",
+        "texto": "06/12/2026. Aramaico p. 32 / PDF 57 relido; recorte ampliado inclui inserção de 15. Apoio p. 33 / PDF 58, somente X, aberto depois do rascunho independente. Revistos pousou e a ambiguidade temporal de 8, limites das restaurações e letras elevadas. Não feita colação de outro testemunho; não completado o sacrifício com Gênesis."
+      }
+    ],
+    "apoio_paginas_pdf": [
+      58,
+      60
+    ]
+  },
+  "XI": {
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XI",
+    "paginas_pdf": [
+      59
+    ],
+    "linhas": [
+      {
+        "numero": "1",
+        "original": "[…] אנה נוח הוית בתרע תיבותא …",
+        "analise": "אנה נוח הוית בתרע תיבותא: eu Noach estava à porta da arca; תיבותא inclui yod elevado em PDF 59. Não deixar a letra no fim de X.",
+        "portugues": "[...] eu, Noach, estava à porta da arca [...]"
+      },
+      {
+        "numero": "2-10",
+        "original": "[…]…[…]",
+        "analise": "2-10: intervalo sem palavra traduzível, não nove versos recompostos.",
+        "portugues": "[...]"
+      },
+      {
+        "numero": "11",
+        "original": "[אדין אנ]ה נוח נפקת והלכת בארעא לאורכהא ולפותיהא […]",
+        "analise": "[אדין אנה] נוח נפקת והלכת: então eu parcialmente restaurado, Noach saí e andei, dois perfeitos1; בארעא לאורכהא ולפותיהא: na terra por comprimento/largura. Não completar viagem específica.",
+        "portugues": "[Então eu], Noach, saí e andei pela terra, por seu comprimento e por sua largura [...]"
+      },
+      {
+        "numero": "12",
+        "original": "… עליהא עדן בעליהון ובאנבהון וארעא כולהא מליא דתא ועשב ועבור אדין ברכת למרה",
+        "analise": "עליהא עדן בעליהון ובאנבהון: sobre ela, deleite/embelezar, folhas/frutos deles, ligação truncada; וארעא כולהא מליא דתא ועשב ועבור: terra cheia de vegetação, erva e cereal; ברכת למרה: abençoei a seu Senhor, título.",
+        "portugues": "[...] sobre ela, deleite [?] em suas folhas e em seus frutos; e a terra inteira cheia de vegetação, erva e cereal. Então abençoei a Mareh (מרה, Senhor de)"
+      },
+      {
+        "numero": "13",
+        "original": "[…]… לעלם הוא ולה תשבחתא ותבת וברכת די רחם על ארעא ודי אעדי ואבד מנהא",
+        "analise": "לעלם הוא ולה תשבחתא: eternamente ele, e a ele o louvor, orações nominais sem verbo; ותבת וברכת: voltei e abençoei, תוב perfeito1; רחם על ארעא: teve compaixão da terra; אעדי ואבד: removeu e destruiu, temas causativos.",
+        "portugues": "[...] para sempre ele [é], e a ele o louvor; e voltei [?] e abençoei, porque teve compaixão da terra e porque removeu e destruiu dela"
+      },
+      {
+        "numero": "14",
+        "original": "כול עבדי חמסא ורשעא ושקרא ופלט … בדילה vacat",
+        "analise": "כול עבדי חמסא ורשעא ושקרא: todos os praticantes de violência, perversidade e mentira; ופלט...בדילה: livrou por causa dele, referente não nomeado por memória.",
+        "portugues": "todos os praticantes de violência e perversidade e mentira; e livrou [...] por causa dele [?]."
+      },
+      {
+        "numero": "15",
+        "original": "… מלל עמי ולי אמר אל תדחל יא נוח עמך אנה ועם בניך די להון כואתך לעלמים",
+        "analise": "מלל עמי ולי אמר: falou comigo e me disse; אל תדחל: imperativo negativo não temas; עמך אנה ועם בניך: contigo eu, e filhos teus; די להון כואתך: que a eles como tu, ligação que exige consulta. Não substituir por descendentes infinitos.",
+        "portugues": "[...] falou comigo e a mim disse: “Não temas, ó Noach; contigo [estou] eu, e com teus filhos que serão como tu [?], para as eternidades."
+      },
+      {
+        "numero": "16",
+        "original": "… ארעא ושלט בכולהון …יהא ובמדבריהא ובטוריהא ובכול די בהון והא אנה",
+        "analise": "ארעא ושלט בכולהון: terra, governa sobre todos, possível imperativo; ובמדבריהא ובטוריהא: desertos/montes e tudo neles; והא אנה: eis eu continua em 17.",
+        "portugues": "[...] terra, e governa sobre todos [...] seus desertos e suas montanhas e tudo que neles [está]. E eis, eu"
+      },
+      {
+        "numero": "17",
+        "original": "יהב לך ולבניך כולא למאכל בירקא ועשבא די ארעא ברם כול דם לא תאכלון אימתכון ודחלתכון",
+        "analise": "יהב לך ולבניך כולא למאכל: dou a ti e teus filhos tudo para alimento; בירקא ועשבא: com verduras/como verduras e erva, ב ambíguo; ברם כול דם לא תאכלון: mas nenhum sangue comereis, segunda pessoa plural; אימתכון ודחלתכון: vosso terror/vosso temor, não completar verbo da sequência.",
+        "portugues": "dou a ti e a teus filhos tudo como alimento, com [?] as verduras e a erva da terra. Mas nenhum sangue comereis. Vosso terror e vosso temor"
+      },
+      {
+        "numero": "18-24",
+        "original": "[…]…",
+        "analise": "18-24: intervalo final de lacuna, explicitado na imagem mesmo sem texto no agrupamento preliminar.",
+        "portugues": "[...]"
+      }
+    ],
+    "estado": "rascunho conferido contra o aramaico e comparado posteriormente com apoio; revisão futura, verificação onomástica e aprovação pendentes",
+    "fonte": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+    "paginas_impressas": [
+      34
+    ],
+    "notas": [
+      {
+        "id": "N1",
+        "linhas": "1-10",
+        "texto": "תיבותא em 1 inclui yod elevada no PDF 59; não é letra perdida no fim de X. À porta da arca, sem localização acrescentada. 2-10: intervalo sem palavras traduzíveis."
+      },
+      {
+        "id": "N2",
+        "linhas": "11",
+        "texto": "[אדין אנה] tem restauração parcial de eu, representada por [Então eu]. Saí e andei são dois perfeitos distintos. Comprimento e largura não autorizam reconstruir itinerário perdido."
+      },
+      {
+        "id": "N3",
+        "linhas": "12",
+        "texto": "עליהא, sobre ela, não identifica antecedente perdido. עדן: deleite [?], família de prazer, Jastrow II p. 1045 / PDF 362; a construção nominal com folhas/frutos continua fragmentária. עלא, folha, Jastrow II p. 1080 / PDF 397, consulta anterior da família; não interpretar todos os על como preposição. דתא, עשב, עבור: vegetação, erva, cereal, três termos mantidos. Mareh com complemento perdido permanece incompleto na passagem seguinte."
+      },
+      {
+        "id": "N4",
+        "linhas": "13",
+        "texto": "ותבת foi conservado voltei [?], mas também pode ser advérbio verbal de repetição, voltei a/novamente. Jastrow II p. 1649-1650 / PDF 966-967, תוב, retornar e novamente. O inglês expressa voltei a abençoar; não se afirmou deslocamento geográfico. Orações nominais ele [é] e a ele o louvor não foram fundidas. Removeu e destruiu conservados como dois verbos."
+      },
+      {
+        "id": "N5",
+        "linhas": "14",
+        "texto": "בדילה: por causa dele [?]. O referente está perdido: pode remeter a Noach ou outro antecedente; o inglês também deixa pronome. Não se resolveu a referência por doutrina. רשעא, perversidade, segue Jastrow II p. 1501 / PDF 818; o verbo livrar não apaga os três grupos de conduta."
+      },
+      {
+        "id": "N6",
+        "linhas": "15-16",
+        "texto": "להון כואתך: serão como tu [?], futuro/contexto e forma pronominal ainda discutíveis. Jastrow I p. 626 / PDF 642, כוות, como/semelhante a, documenta a família, não toda a sequência qumrânica. [Estou] é suplemento português. Correção no lote XV-XVII: להון é forma futura de ser, comparável ao mesmo verbo em XV,9; retirados os colchetes indevidos de serão. A forma verbal está conservada, embora a construção completa continue em revisão. שלט em 16 foi entendido como imperativo governa; objeto preservado sem completar a palavra rompida antes de desertos."
+      },
+      {
+        "id": "N7",
+        "linhas": "17-24",
+        "texto": "בירקא: com [?] as verduras, podendo admitir leitura comparativa/locativa ou alimento entre vegetação; a frase perdida impede fixar o alcance. O apoio adota comer das verduras, sem validar automaticamente a sintaxe. Mas nenhum sangue comereis mantém a proibição absoluta, sem harmonização. Vosso terror e vosso temor ficam sem verbo, que não foi recomposto. 18-24: intervalo de lacuna na imagem, recuperado como registro onde o agrupamento preliminar tinha texto vazio."
+      },
+      {
+        "id": "N8",
+        "linhas": "1-24",
+        "texto": "06/12/2026. Imagem aramaica p. 34 / PDF 59 relida, com yod elevada de 1. Apoio p. 35 / PDF 60, segmento XI, aberto após o rascunho independente. Verificadas fronteiras de linhas e intervalos. Sem colação com outro testemunho; o discurso não foi completado por memória de Gênesis."
+      }
+    ],
+    "apoio_paginas_pdf": [
+      60
+    ]
+  },
+  "XII": {
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XII",
+    "paginas_pdf": [
+      59
+    ],
+    "linhas": [
+      {
+        "numero": "1",
+        "original": "[…]…[…]… והואת לי לאת בעננה ולמ…",
+        "analise": "והואת לי לאת בעננה: foi para mim sinal na nuvem; ולמ... preposição de palavra perdida, não completar arco pela narrativa conhecida.",
+        "portugues": "[...] e foi para mim como sinal na nuvem, e [...]"
+      },
+      {
+        "numero": "2",
+        "original": "[…]… [א]רעא",
+        "analise": "[א]רעא: terra, aleph restaurado; indicar restauração parcial em português.",
+        "portugues": "[...] [terra]"
+      },
+      {
+        "numero": "3",
+        "original": "[…]… אתחזיאת לי",
+        "analise": "אתחזיאת לי: apareceu a mim, perfeito reflexivo de חזה, terceira pessoa feminina; sujeito perdido.",
+        "portugues": "[...] apareceu-me"
+      },
+      {
+        "numero": "4-5",
+        "original": "[…]…",
+        "analise": "4-5: vestígios, sem palavra.",
+        "portugues": "[...]"
+      },
+      {
+        "numero": "6",
+        "original": "[…]. vacat",
+        "analise": "6: vestígios e vacat, sem palavra.",
+        "portugues": "[...]"
+      },
+      {
+        "numero": "7",
+        "original": "[…]…",
+        "analise": "7: vestígios sem palavra.",
+        "portugues": "[...]"
+      },
+      {
+        "numero": "8",
+        "original": "[…]… בטורי הוררט ומן בתר כן נחתת לשפולי טורא דן אנה ובני ובני בני",
+        "analise": "בטורי הוררט: nos montes de Hurarat; ומן בתר כן נחתת: depois disso desci, perfeito1; לשפולי טורא דן: para partes baixas desta montanha; אנה ובני ובני בני: eu, filhos, filhos dos filhos, sem fundir gerações.",
+        "portugues": "[...] nos montes de Hurarat. E depois disso desci para as partes baixas desta montanha, eu e meus filhos e os filhos de meus filhos."
+      },
+      {
+        "numero": "9",
+        "original": "[…] ארו צדיתא הואת שגיא בארעא ויל[ידו ]ל[… ב]נן מן בתר מבולא",
+        "analise": "ארו צדיתא הואת שגיא בארעא: eis desolação? era grande na terra, צדיתא a consultar; וילידו... בנן: geraram/foram geradas filhas, verbo parcialmente restaurado. מן בתר מבולא: depois do dilúvio.",
+        "portugues": "[...] Eis, a desolação [era] grande na terra, e [geraram] [...] [filhas] [?] depois do dilúvio."
+      },
+      {
+        "numero": "10",
+        "original": "[לשם ברי ]רבא יליד לה בר לקדמין ארפכשד תרתין שנין בתר מבולא [והוו]א כול בני שם כולהון",
+        "analise": "[לשם ברי] רבא יליד לה בר לקדמין: a Shem meu filho maior, nasceu primeiro um filho; nome inicial restaurado; ארפכשד, Arpakhshad; תרתין שנין: dois anos após dilúvio; [והוא] כל בני שם: todos os filhos de Shem continuam em 11.",
+        "portugues": "[A Shem (Sem), meu filho] maior, nasceu primeiro um filho, Arpakhshad (Arfaxade), dois anos depois do dilúvio; [e eram] todos os filhos de Shem, todos eles:"
+      },
+      {
+        "numero": "11",
+        "original": "[עילם ואש]ור ארפכשד לוד וארם ובנן נקבן חמש vacat ו[בני חם כוש ומצרי]ן ופוט וכנען ובנן",
+        "analise": "[עילם ואש]ור ארפכשד לוד וארם: lista de cinco nomes masculinos, primeiros restaurados no todo ou em parte; ובנן נקבן חמש: cinco filhas femininas, não filhos; [בני חם כוש ומצרי]ן ופוט וכנען: filhos de Cham, parcialmente restaurados, mais nomes conservados.",
+        "portugues": "[Elam (Elão) e Ashur (Assur)], Arpakhshad, Lud (Lude) e Aram (Arã), e cinco filhas femininas. [E os filhos de Cham (Cam): Kush (Cuxe) e Mitsrayin (Egito)], e Put (Pute) e Kenaan (Canaã), e filhas"
+      },
+      {
+        "numero": "12",
+        "original": "נקבן שבע vacat ובנ[י] יפת גומר ומגוג ומדי ויואן ותובל ומשוך ותירס ובנן נקבן ארבע vacat",
+        "analise": "נקבן שבע: sete filhas, continua 11; ובני יפת גומר ומגוג ומדי ויואן ותובל ומשוך ותירס: sete nomes de filhos de Yefet, grafias específicas, sobretudo יואן e משוך; ובנן נקבן ארבע: quatro filhas. Não trocar por genealogia de outro testemunho.",
+        "portugues": "femininas, sete. E os [filhos] de Yefet (Jafé): Gomer (Gômer), Magog (Magogue), Madai (Madai), Yawan (Javã), Tuval (Tubal), Meshukh (Meseque) e Tiras (Tiras), e quatro filhas femininas."
+      },
+      {
+        "numero": "13",
+        "original": "[ו]שרית אנה ובני כולהון למפלח בארעא ונצבת כרם רב בלובר טורא ולשנין ארבע עבד לי חמר",
+        "analise": "[ו]שרית אנה ובני למפלח בארעא: e comecei eu e filhos a trabalhar na terra; ונצבת כרם רב בלובר טורא: plantei vinha grande em Lubar, a montanha; ולשנין ארבע עבד לי חמר: após quatro anos produziu vinho para mim. Não fixar localização moderna do topônimo sem evidência.",
+        "portugues": "[E] comecei, eu e todos os meus filhos, a trabalhar na terra, e plantei uma grande vinha em Lubar, a montanha; e após quatro anos produziu-me vinho."
+      },
+      {
+        "numero": "14",
+        "original": "… כול … vacat וכדי … רגלא קדמיא ביום חד לרגלא קדמיא די בחודשא",
+        "analise": "כול וכדי...רגלא קדמיא ביום חד לרגלא קדמיא די בחודשא: fragmentos, festa primeira, dia um da primeira festa no mês. Não identificar automaticamente Pessach ou mês por um calendário externo.",
+        "portugues": "[...] todo [...] e quando [...] a primeira festa, no dia um da primeira festa que [é] no mês [...]"
+      },
+      {
+        "numero": "15",
+        "original": "[…]… די כרמי כומרא דן פתחת ושרית למשתיה ביום חד לשתא חמישיתא",
+        "analise": "די כרמי כומרא דן פתחת: de minha vinha, este kumra, abri; כומרא termo incerto a consultar, não igualar ao hebraico sacerdote. ושרית למשתיה: comecei a beber, yod elevado pertence a este verbo, retirado do início da linha; ביום חד לשתא חמישיתא: dia um do quinto ano.",
+        "portugues": "[...] de minha vinha este jarro [?] abri, e comecei a beber no dia um do quinto ano."
+      },
+      {
+        "numero": "16",
+        "original": "[…]… ביומא דן קרית לבני ולבני בני ולנשי כולנא ולבנתהון ואתכנשנא כחדא ואזלנא",
+        "analise": "ביומא דן קרית לבני ולבני בני ולנשי כולנא ולבנתהון: nesse dia convoquei filhos, netos, mulheres de todos nós e filhas deles; ואתכנשנא כחדא ואזלנא: reunimo-nos juntos e fomos, perfeitos1plural. Não converter filhas deles em esposas dos filhos.",
+        "portugues": "[...] naquele dia convoquei meus filhos e os filhos de meus filhos, e as mulheres de todos nós, e as filhas deles. E reunimo-nos juntos e fomos"
+      },
+      {
+        "numero": "17",
+        "original": "[…]…א והוית מברך למרה שמיא לאל עליון לקדישא רבא די פלטנא מן אבדנא",
+        "analise": "והוית מברך למרה שמיא לאל עליון לקדישא רבא: eu abençoava Senhor dos céus, El Elyon, Santo grande; títulos preservados F10, El/Elyon seguem glossário existente, não forçar Ilaya quando a grafia é עליון. די פלטנא מן אבדנא: que nos livrou da destruição, sufixo1plural.",
+        "portugues": "[...] e eu abençoava a Mareh (מרה, Senhor de) shamayin (שמיא, céus), a El (אל, Deus) Elyon (עליון, Altíssimo), a Qaddisha (קדישא, Santo) grande, que nos livrou da destruição."
+      },
+      {
+        "numero": "18-35",
+        "original": "[…]…[…]",
+        "analise": "18-35: intervalo sem palavras traduzíveis.",
+        "portugues": "[...]"
+      }
+    ],
+    "estado": "rascunho conferido contra o aramaico e comparado posteriormente com apoio; revisão futura, verificação onomástica e aprovação pendentes",
+    "fonte": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+    "paginas_impressas": [
+      34
+    ],
+    "notas": [
+      {
+        "id": "N1",
+        "linhas": "1-7",
+        "texto": "Sinal na nuvem, não completado como arco se a palavra não está conservada. [Terra] em 2 marca somente aleph restaurado, não perda de toda a palavra. אתחזיאת em 3 é forma feminina de aparecer/ser revelado, família חזה, Jastrow I p. 443 / PDF 459. 4-5,6,7 não têm palavras traduzíveis, incluindo vacat de 6."
+      },
+      {
+        "id": "N2",
+        "linhas": "8-9",
+        "texto": "Hurarat segue X,12; não nova identificação geográfica. Partes baixas desta montanha conserva o plural שפולי e o singular טורא. צדיתא, desolação, Jastrow II p. 1262 / PDF 579, צדא e צדיאתא/צדיותא, desolar/desolação. Em 9, verbo de gerar e filhas são parcialmente restaurados: [geraram] [...] [filhas] [?] mantém o nexo truncado e a voz em aberto; o apoio prefere nascimento passivo."
+      },
+      {
+        "id": "N3",
+        "linhas": "10-12",
+        "texto": "Nomes transcritos das consoantes desta fonte, com vogais convencionais; não foram recompostas listas de outro manuscrito. Shem meu filho está restaurado; de Ashur resta só parte, e Elam inteiro está restaurado. Kush e quase todo Mitsrayin estão restaurados; de filhos de Yefet foi restaurado o yod da forma construta. O português marca o nome/palavra parcialmente perdido por colchetes, sem afirmar perda integral de todos esses vocábulos."
+      },
+      {
+        "id": "N4",
+        "linhas": "10-12",
+        "texto": "Consultas onomásticas efetivas: Jastrow II p. 1590 / PDF 907, שם I, Shem filho de Noach; I p. 475 / PDF 491, חם I, Cham filho de Noach; I p. 122 / PDF 138, ארם, Aram filho de Shem; I p. 626 / PDF 642, כוש II, Kush filho de Cham. Entradas identificam os nomes, sem provar etimologias do testemunho aramaico. I p. 133 / PDF 149, família aramaica de Assíria, não verbete pessoal exato de Ashur; II p. 695 / PDF 12 remete a Lod/Lydda, não prova identidade do Lud desta genealogia. II p. 1084-1085 / PDF 401-402, Elam e família, não etimologia pessoal segura. II p. 1140 / PDF 457, Put/Puti de outros contextos, e p. 734 / PDF 51, Madai/família, não estabelecem seus sentidos pessoais aqui."
+      },
+      {
+        "id": "N5",
+        "linhas": "10-12",
+        "texto": "Para Arpakhshad, Mitsrayin, Kenaan, Yefet, Gomer, Magog, Yawan, Tuval, Meshukh e Tiras: buscas no localizador do Jastrow não confirmaram entradas próprias. O arquivo -nomes-localizador.json registra coincidências, não consultas de verbetes nem prova de ausência. Formas propostas das letras conservadas, sentidos/etimologias não estabelecidos e verificação onomástica pendente. יואן mantém aleph, מצרין termina em nun (Mitsrayin, não Mitsrayim) e משוך conserva waw (Meshukh, não normalização silenciosa para Meshekh). As formas tradicionais entre parênteses identificam o nome, sem substituir o original."
+      },
+      {
+        "id": "N6",
+        "linhas": "11-13",
+        "texto": "בנן נקבן explicita descendência feminina: filhas femininas, cinco/sete/quatro, conservando a qualificação redundante; o número sete continua na linha 12. Vinha grande, quatro anos, produziu vinho: não convertidos em calendário absoluto. Lubar, לובר, lwbr, topônimo de vogais convencionais, sem entrada própria confirmada no Jastrow e sem identificação moderna ou etimologia fixada."
+      },
+      {
+        "id": "N7",
+        "linhas": "14-15",
+        "texto": "רגלא: festa, Jastrow II p. 1449 / PDF 766, רגל/רגלא, pé e festa/peregrinação. Não determinado o mês ou o nome da primeira festa por paralelo bíblico. כומרא, jarro [?], revisa a preservação inicial kumra: contexto abri/bebi favorece recipiente, como o apoio, mas as imagens de Jastrow I p. 646-647 / PDF 662-663, כמר e remissões, não confirmaram a entrada exata nesse sentido. Limite mantido em vez de declarar confirmação inexistente. A yod elevada integra למשתיה, beber, retirada da posição isolada anterior de 15."
+      },
+      {
+        "id": "N8",
+        "linhas": "16",
+        "texto": "Convocados filhos, filhos dos filhos, mulheres de todos nós e filhas deles: os grupos não foram fundidos, nem se substituíram filhas por esposas. Reunimo-nos juntos conserva a repetição."
+      },
+      {
+        "id": "N9",
+        "linhas": "17",
+        "texto": "Títulos divinos preservados F10. Mareh, Jastrow II p. 834 / PDF 151; shamayin, II p. 1595 / PDF 912; Qaddisha, II p. 1315 / PDF 632, grande é adjetivo português. A fonte escreve אל עליון, El Elyon, não אלהא עליא: mantidas as formas gráficas já presentes no glossário para esses títulos, sem as trocar por Elaha/Ilaya. Família de superioridade consultada em Jastrow II p. 1082-1083 / PDF 399-400; essa consulta não vocaliza o original. El segue a entrada anterior do glossário, sem nova etimologia."
+      },
+      {
+        "id": "N10",
+        "linhas": "18-35",
+        "texto": "Intervalo sem palavra traduzível. Não são dezoito linhas de genealogia recuperada."
+      },
+      {
+        "id": "N11",
+        "linhas": "1-35",
+        "texto": "06/12/2026. Aramaico p. 34 / PDF 59 relido, com yod de 15; apoio p. 35 / PDF 60 aberto depois do rascunho independente. Revistos recipiente e distribuição das qualificações femininas, limites dos nomes restaurados e formas próprias. A revisão onomástica especializada continua pendente; não se afirmou consulta de verbetes não localizados. Sem colação de outro testemunho e sem completar genealogia por Gênesis."
+      }
+    ],
+    "apoio_paginas_pdf": [
+      60
+    ]
+  },
+  "XIII": {
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XIII",
+    "paginas_pdf": [
+      59,
+      61
+    ],
+    "linhas": [
+      {
+        "numero": "1-7",
+        "original": "…[…]",
+        "analise": "1-7: intervalo sem palavra traduzível.",
+        "portugues": "[...]"
+      },
+      {
+        "numero": "8",
+        "original": "[…]… וחיות ברא … ורחש יבישתא …",
+        "analise": "וחיות ברא ורחש יבישתא: e animais do campo e rastejantes do solo seco, lista em fragmentos; não inventar verbo nem simbolismo.",
+        "portugues": "[...] e animais do campo [...] e rastejantes da terra seca [...]"
+      },
+      {
+        "numero": "9",
+        "original": "[…] אבניא וחספיא הווא קצין ונסבין להון מנה חזה הוית לדהביא ולכס[פי]א",
+        "analise": "אבניא וחספיא: pedras e cacos/barro; הווא קצין ונסבין להון מנה: estavam cortando e tomando para si dela, perífraseplural; חזה הוית לדהביא ולכספיא: eu estava vendo ouro e prata como objetos com lamed, prata parcialmente restaurada.",
+        "portugues": "[...] pedras e cacos, estavam cortando e tomando para si dela; eu via o ouro e a [prata],"
+      },
+      {
+        "numero": "10",
+        "original": "[…] פרזלא ולאילניא כולהון קצין ונסבין להון מנה חזה הוית לשמשא ולשהרא",
+        "analise": "פרזלא ולאילניא כולהון: ferro e todas árvores; קצין ונסבין repetidos, sujeitos não nomeados; חזה הוית לשמשא ולשהרא: vi o sol e a lua. Não excluir árvore por estranheza da série.",
+        "portugues": "[...] o ferro e todas as árvores cortavam e tomavam para si dela; eu via o sol e a lua,"
+      },
+      {
+        "numero": "11",
+        "original": "ולכוכביא קצין ונסבין להון מנה חזה הוית עד די אסיפוהי שרץ ארעא ושרץ מיא וסף",
+        "analise": "ולכוכביא קצין ונסבין...: estrelas, cortam e tomam para si dela; חזה הוית עד די אסיפוהי: estava vendo até que o consumiram/reuniram, אסף/sוף e sufixo a consultar; שרץ ארעא ושרץ מיא וסף: seres da terra e água, e cessou/fim/junco, leitura incerta.",
+        "portugues": "e as estrelas cortavam e tomavam para si dela. Eu via até que o consumiram [?] os rastejantes da terra e os rastejantes da água, e cessou [?]"
+      },
+      {
+        "numero": "12",
+        "original": "מיא וסף vacat",
+        "analise": "מיא וסף: água e fim/cessou/junco, repete fim da linha anterior; não eliminar aparente repetição.",
+        "portugues": "a água e cessou [?]."
+      },
+      {
+        "numero": "13",
+        "original": "ואתפנית למחזה זיתא וארו הא זיתא גבר ברומא ושען שגיאן ועוב עופיאן שגיאן … הא",
+        "analise": "אתפנית למחזה זיתא: voltei-me para ver oliveira; זיתא גבר ברומא: oliveira cresceu em altura; ושען שגיאן: apoios/raízes? expressão a consultar; ועוב עופיאן שגיאן: espessura de muitos ramos, morfologia e encaixe incertos.",
+        "portugues": "E voltei-me para ver uma oliveira; e eis, a oliveira cresceu em altura, e muitas horas [?], e espessura de muitos ramos [?] [...] eis,"
+      },
+      {
+        "numero": "14",
+        "original": "אנ[ב]ין ברב … ומתחזה בהן מתבונך הוית בזיתא דן וארו משגית עלוהי …",
+        "analise": "אנבין ברב: frutos em grandeza, bet parcialmente restaurado; ומת חזה בהן: e visão nelas? מת חזה pode forma verbal; מתבונך הוית: estava contemplando, grafia final ך estranha, não corrigir silenciosamente; משגית עלוהי: aumentava ou olhava sobre ela, forma a consultar.",
+        "portugues": "[frutos] em abundância [...] e aparecia neles [?]. Eu contemplava [?] esta oliveira, e eis, abundância [?] de sua folhagem [...]"
+      },
+      {
+        "numero": "15",
+        "original": "… קשרן בה והוית תמה על זיתא דן ועלוהי שגי לחדא תמהת …",
+        "analise": "קשרן בה: prendiam-se/atavam-se a ela, feminino plural; והוית תמה: estava espantado; ועלוהי שגי לחדא תמהת: por ela muito, intensamente me espantei. Não eliminar repetição.",
+        "portugues": "[...] prendiam-se a ela; e eu estava espantado com esta oliveira, e com sua folhagem [?] muito, intensamente me espantei [...]"
+      },
+      {
+        "numero": "16",
+        "original": "[ארבע ]רוחי שמיא נשבן בתקוף חבלא בזיתא דן ומענפן לה ויתברן לה לקדמין …",
+        "analise": "[ארבע] רוחי שמיא נשבן: quatro ventos dos céus sopravam, numeral restaurado e verbo feminino plural; בתקוף חבלא: com força de destruição; ומענפן לה ויתברן לה: arrancando ramos e quebrando-a, dois predicados; לקדמין: primeiro continua17.",
+        "portugues": "[Quatro] ruche (רוחי, ventos de) shamayin (שמיא, céus) sopravam com força de destruição contra esta oliveira, e arrancavam-lhe ramos e a quebravam. Primeiro, [...]"
+      },
+      {
+        "numero": "17",
+        "original": "רוחא מערב וחבטתה ואתרת מן עלוהי ומן אנבה ובדרתה לרוחיא ובתרה …",
+        "analise": "רוחא מערב וחבטתה: vento oeste a golpeou, sufixo feminino; ואתרת מן עלוהי ומן אנבה: retirou sua folhagem e fruto ou de sobre ela, leitura ambígua; ובדרתה לרוחיא: espalhou-a aos ventos; ובתרה: e depois dela, sem nomear outro vento.",
+        "portugues": "a ruach (רוחא, vento) do oeste a golpeou, e arrancou de sua folhagem e de seu fruto [?], e a espalhou aos ventos; e depois dela [...]"
+      },
+      {
+        "numero": "18-34",
+        "original": "[…]…",
+        "analise": "18-34: intervalo sem palavra traduzível.",
+        "portugues": "[...]"
+      }
+    ],
+    "estado": "rascunho conferido contra o aramaico e comparado posteriormente com apoio; revisão futura, verificação onomástica e aprovação pendentes",
+    "fonte": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+    "paginas_impressas": [
+      34,
+      36
+    ],
+    "notas": [
+      {
+        "id": "N1",
+        "linhas": "1-8",
+        "texto": "1-7 sem palavra traduzível; animais do campo e rastejantes da terra seca são fragmentos sem verbo recomposto. Não interpretados como símbolos de povos sem texto conservado."
+      },
+      {
+        "id": "N2",
+        "linhas": "9-10",
+        "texto": "אבניא וחספיא: pedras e cacos/barro, Jastrow I p. 489 / PDF 505, חסף/חספא, argila grosseira/vaso/caco; cacos é proposta de objeto, barro é alternativa. Perífrases estavam cortando/tomando conservadas, inclusive séries de ouro, prata, ferro e árvores. Prata é parcialmente restaurada. A distribuição dos sujeitos entre as séries não foi completada de memória."
+      },
+      {
+        "id": "N3",
+        "linhas": "11-12",
+        "texto": "אסיפוהי: o consumiram [?], causativo de סוף com sufixo; Jastrow II p. 967 / PDF 284, סוף aramaico terminar/destruir, não apenas reunir. סף pode ser grafia breve de cessar/acabar, sem waw: cessou [?], repetido nas duas linhas sem eliminar a repetição. O nome água no início de 12 completa a oração iniciada no fim de 11. As linhas devem ser lidas em sequência; a morfologia da grafia curta continua aberta."
+      },
+      {
+        "id": "N4",
+        "linhas": "13",
+        "texto": "שען שגיאן: muitas horas [?], corrigido de apoios. Jastrow II p. 1609 / PDF 926, שעה, hora, e p. 1613 / PDF 930, שעתא e plurais aramaicos שעין/שעיא. O crescimento da oliveira não esclarece a ligação temporal, também duvidosa no apoio. A consulta de שען, apoio, II p. 1611 / PDF 928, foi hipótese descartada, não prova de raízes. עופיאן: ramos, Jastrow II p. 1099 / PDF 416, עפי, ramificação/folhagem; espessura de muitos ramos [?] conserva עוב e deixa o encaixe aberto."
+      },
+      {
+        "id": "N5",
+        "linhas": "14",
+        "texto": "אנ[ב]ין: [frutos] marca uma letra restaurada, bet, não perda integral. מתחזה é forma de aparecer, não substantivo visão separado; corrigido para aparecia neles [?], com referente aberto. מתבונך foi mantido no original como aparece na transcrição: final ך estranho em relação à forma esperada de contemplar; eu contemplava [?], Jastrow I p. 162 / PDF 178, בין/בון e reflexivos discernir/refletir. Não foi corrigido silenciosamente o original para מתבונן."
+      },
+      {
+        "id": "N6",
+        "linhas": "14",
+        "texto": "משגית עלוהי: abundância [?] de sua folhagem, revisto de detive-me sobre ela. Família סגי/סגיא de grandeza/quantidade em Jastrow II p. 954-955 / PDF 271-272; a grafia com shin e a forma completa משגית não são provadas por essa família. As buscas II p. 1521,1523 / PDF 838,840 também não confirmaram a palavra exata. O apoio lê abundância de folhas; mantida a hipótese contextual com dúvida, não uma definição inventada do verbete."
+      },
+      {
+        "id": "N7",
+        "linhas": "15",
+        "texto": "Folhagem [?] para עלוהי mantém a alternativa de sobre ela/ele. O contexto vegetal e a repetição em 17 favorecem folhas, sem eliminar a ambiguidade formal. Não retiradas as duas expressões de espanto: estava espantado e intensamente me espantei."
+      },
+      {
+        "id": "N8",
+        "linhas": "16",
+        "texto": "[ארבע] é restauração inteira de quatro. רוחי שמיא, ventos dos céus: ruche, plural construto aramaico proposto, distinto de ruchot hebraico; shamayin, forma portuguesa do plural de céus. Jastrow II p. 1458 / PDF 775, רוח/רוחא e ventos/espírito; vocalização do construto convencional. חבלא, destruição, Jastrow I p. 420 / PDF 436, חבל e חבלא, dano/ruína, além do homógrafo corda. O contexto de quebrar/arrancar ramos favorece destruição."
+      },
+      {
+        "id": "N9",
+        "linhas": "17",
+        "texto": "Ruach é singular enfático da mesma família: vento do oeste. עלוהי e אנבה: folhagem/fruto com relações de remoção parcialmente ambíguas, mantido [?]. Não se completou o próximo vento após e depois dela. Nomes de ventos não foram transformados em personagens."
+      },
+      {
+        "id": "N10",
+        "linhas": "18-34",
+        "texto": "Intervalo sem palavra traduzível. Não reconstruído o restante da visão a partir de outra narrativa."
+      },
+      {
+        "id": "N11",
+        "linhas": "1-34",
+        "texto": "06/12/2026. Aramaico p. 34,36 / PDF 59,61 relido; apoio p. 35,37 / PDF 60,62, segmentos XIII, aberto após o rascunho independente. Corrigidos horas, o verbo aparecer e abundância/folhagem; ambiguidades expostas. Sem colação com outro testemunho; a visão não foi explicada no corpo português."
+      }
+    ],
+    "apoio_paginas_pdf": [
+      60,
+      62
+    ]
+  },
+  "XIV": {
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XIV",
+    "paginas_pdf": [
+      61
+    ],
+    "linhas": [
+      {
+        "numero": "1-8",
+        "original": "[…]…",
+        "analise": "1-8: intervalo sem palavra traduzível.",
+        "portugues": "[...]"
+      },
+      {
+        "numero": "9",
+        "original": "[…]… ושמע אנתה הוא ארזא רב … קאם לקובלך בחלם על ראיש טורים",
+        "analise": "ושמע אנתה: e ouve tu, imperativo2; הוא ארזא רב: aquele grande cedro; קאם לקובלך בחלם על ראיש טורים: estava diante de ti no sonho, sobre topo de montes. Não harmonizar cedro com oliveira de XIII.",
+        "portugues": "[...] e ouve: tu [és] o grande cedro [...] que estava diante de ti no sonho sobre o topo dos montes."
+      },
+      {
+        "numero": "10",
+        "original": "[…]… חלפא די נפקא מנה וראמא עד רמה תלתת ב[ני]ן …",
+        "analise": "חלפא די נפקא מנה וראמא עד רמה: broto que saiu dele elevou-se até altura, חלפא a consultar; תלתת בנין: três filhos, parcialmente restaurado, não substituir filhos por ramos sem nota.",
+        "portugues": "[...] o broto [?] que saiu dele e se elevou até uma altura: três [filhos] [...]"
+      },
+      {
+        "numero": "11",
+        "original": "… לחלפתא קדמיתא דבקא בגדם ארזא … ואעא מנה …[…]",
+        "analise": "לחלפתא קדמיתא דבקא בגדם ארזא: primeiro broto aderido ao tronco do cedro; ואעא מנה: e madeira dele ou fez surgir, truncado, a consultar.",
+        "portugues": "[...] o primeiro broto [?], ligado ao tronco do cedro [...] e madeira dele [?] [...]"
+      },
+      {
+        "numero": "12",
+        "original": "[…]… כול יומוהי לא יפרש מנך ובזרעה יתקרה ש[מ]ך …",
+        "analise": "כול יומוהי לא יפרש מנך ובזרעה יתקרא שמך: todos seus dias não se apartará de ti; em sua semente será chamado teu nome, futuro/passivo; nome parcialmente restaurado. Referentes de pronomes não resolvidos.",
+        "portugues": "[...] todos os seus dias não se apartará de ti, e em sua semente será chamado [teu nome] [...]"
+      },
+      {
+        "numero": "13",
+        "original": "[…]… יפוק לנצבת קושט לכול […]",
+        "analise": "יפוק לנצבת קושט לכול: sairá para plantação de verdade a todos..., futuroPeal; נצבת mesma família de I,1, não inventar personagem.",
+        "portugues": "[...] sairá para uma plantação de verdade, para todos [...]"
+      },
+      {
+        "numero": "14",
+        "original": "[…]… קאם לעלמים ודי חזיתא לחלפתא דבקא ב[גד]ם [ארזא …]",
+        "analise": "קאם לעלמים ודי חזיתא לחלפתא דבקא בגד ם ארזא: permanece para eternidades e o que viste do broto ligado ao tronco, parte restaurada; não completar explicação perdida.",
+        "portugues": "[...] permanece para as eternidades; e o que viste do broto [?] ligado ao [tronco do cedro ...]"
+      },
+      {
+        "numero": "15",
+        "original": "[…]… ודי חזיתה לחלפתא …[…]",
+        "analise": "ודי חזיתה לחלפתא: e o que viste do broto, mesma família e repetição, final perdido.",
+        "portugues": "[...] e o que viste do broto [?] [...]"
+      },
+      {
+        "numero": "16",
+        "original": "?vacat … מן קצת נופהן עלל בגו נוף קדמיתא תרין ב[ני]ן …",
+        "analise": "מן קצת נופהן עלל בגו נוף קדמיתא תרין בנין: de parte/extremo dos ramos deles entraram dentro do primeiro ramo dois filhos, sintaxe e gênero difíceis; não converter filhos em ramos pela imagem do sonho.",
+        "portugues": "[...] de parte dos ramos deles entraram [?] no primeiro ramo dois [filhos] [...]"
+      },
+      {
+        "numero": "17",
+        "original": "[…]… מן [א]רעא … לשמאל … ודי חזית מן קצת נופהן עלל בגו נוף קדימיתא",
+        "analise": "מן ארעא לשמאל ודי חזית מן קצת נופהן עלל בגו נוף קדימיתא: da terra...à esquerda, e o que viste da parte dos ramos entrou no primeiro ramo. Ordem sem completar membros perdidos; grafia קדימיתא difere de קדמיתא, manter fonte.",
+        "portugues": "[...] da [terra] [...] à esquerda [?] [...] e o que viste: de parte dos ramos deles entrou no primeiro ramo [...]"
+      },
+      {
+        "numero": "18-34",
+        "original": "[…]…",
+        "analise": "18-34: intervalo sem palavra traduzível.",
+        "portugues": "[...]"
+      }
+    ],
+    "estado": "rascunho conferido contra o aramaico e comparado posteriormente com apoio; revisão futura, verificação onomástica e aprovação pendentes",
+    "fonte": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+    "paginas_impressas": [
+      36
+    ],
+    "notas": [
+      {
+        "id": "N1",
+        "linhas": "1-9",
+        "texto": "1-8 sem palavra traduzível. אנתה הוא: tu [és], construção pronominal de cópula; corrigida a análise inicial que separava ouve tu e aquele cedro. [És] é suplemento português, não verbo conservado. Cedro de XIV não foi harmonizado com a oliveira de XIII."
+      },
+      {
+        "id": "N2",
+        "linhas": "10-11",
+        "texto": "חלפא/חלפתא: broto [?], Jastrow I p. 472 / PDF 488, חלף II, broto que sai da raiz, e חלפתא, espécie de salgueiro; apoio adota salgueiro. A família lexical e a saída do tronco admitem broto, mas a identidade vegetal no sonho não é certa. A dúvida reaparece nas outras ocorrências da coluna. תלתת ב[ני]ן: três [filhos], restauração parcial; não substituídos por ramos para facilitar alegoria."
+      },
+      {
+        "id": "N3",
+        "linhas": "11",
+        "texto": "גדם, tronco/toco, Jastrow I p. 213 / PDF 229, גדם, cortar e stump, formas aramaicas; mantém a imagem de parte cortada. אעא, madeira dele [?], Jastrow I p. 99 / PDF 115, אעא/אעין, madeira/lenho; o encadeamento fragmentário não resolve se há verbo omitido antes."
+      },
+      {
+        "id": "N4",
+        "linhas": "12-13",
+        "texto": "ש[מ]ך, [teu nome], restaura só mem. Pronomes de 12 não foram identificados por genealogia externa. Plantação de verdade conserva נצבת קושט, família נצב e קושט já consultadas em I-II, sem inserir um justo nomeado."
+      },
+      {
+        "id": "N5",
+        "linhas": "14-15",
+        "texto": "Repetido broto [?] ligado ao [tronco do cedro], com restauração parcial de tronco e total de cedro. Permanece para as eternidades pode continuar o segmento anterior, sem sujeito novo inventado. O que viste do broto em 15 não foi completado por equivalência simbólica."
+      },
+      {
+        "id": "N6",
+        "linhas": "16-17",
+        "texto": "קצת, parte/extremidade, Jastrow II p. 1409 / PDF 726: parte dos ramos deles, sem resolver número de grupos. Dois [filhos] conserva o substantivo restaurado parcialmente, não ramos. Entraram [?] em 16 propõe ligação de עלל com os dois filhos, embora a forma e a frase sejam truncadas; inglês faz da entrada do ramo uma imagem separada. Em 17, לשמאל, à esquerda [?], Jastrow II p. 1591 / PDF 908, שמאל e aramaico שמאלא, lado esquerdo. O apoio interpreta norte; orientação espacial não demonstrada pela frase perdida, por isso mantido literal com alternativa."
+      },
+      {
+        "id": "N7",
+        "linhas": "18-34",
+        "texto": "Intervalo sem palavra traduzível; não reconstruída a explicação perdida do sonho."
+      },
+      {
+        "id": "N8",
+        "linhas": "1-34",
+        "texto": "06/12/2026. Imagem aramaica p. 36 / PDF 61 relida; apoio p. 37 / PDF 62, somente XIV, aberto após o primeiro rascunho. Corrigida a cópula em 9; conservados broto [?] e esquerda [?] com alternativas, filhos em lugar de ramos por conformidade ao substantivo. Sem colação com outro testemunho."
+      }
+    ],
+    "apoio_paginas_pdf": [
+      62
+    ]
+  }
+}

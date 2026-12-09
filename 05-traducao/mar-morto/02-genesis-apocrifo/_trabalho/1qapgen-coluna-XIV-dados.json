@@ -15,32 +15,32 @@
     {
       "numero": "9",
       "original": "[…]… ושמע אנתה הוא ארזא רב … קאם לקובלך בחלם על ראיש טורים",
-      "analise": "ושמע אנתה: e ouve tu, imperativo2; הוא ארזא רב: aquele grande cedro; קאם לקובלך בחלם על ראיש טורים: estava diante de ti no sonho, sobre topo de montes. Não harmonizar cedro com oliveira de XIII.",
-      "portugues": "[...] e ouve: tu [és] o grande cedro [...] que estava diante de ti no sonho sobre o topo dos montes."
+      "analise": "ושמע, ו e imperativo de segunda pessoa, e ouve; אנתה הוא, tu [és], cópula pronominal e não aquele. ארזא רב, grande cedro. קאם לקובלך בחלם על ראיש טורים, particípio de קום, de pé diante de ti no sonho sobre topo dos montes. Que estava de pé exprime relação adnominal e tempo pelo contexto, sem fundir cedro e oliveira.",
+      "portugues": "[...] e ouve: tu [és] o grande cedro [...] que estava de pé diante de ti no sonho sobre o topo dos montes."
     },
     {
       "numero": "10",
       "original": "[…]… חלפא די נפקא מנה וראמא עד רמה תלתת ב[ני]ן …",
-      "analise": "חלפא די נפקא מנה וראמא עד רמה: broto que saiu dele elevou-se até altura, חלפא a consultar; תלתת בנין: três filhos, parcialmente restaurado, não substituir filhos por ramos sem nota.",
+      "analise": "חלפא, broto [?] ou espécie de salgueiro, família com formas femininas; די נפקא מנה וראמא עד רמה, relativo, saída e elevação com dele e até altura. נפקא pode ser particípio feminino, ראמא adjetivo/particípio de alto; a forma recebida não demonstra só perfeito. O português mantém saiu e se elevou como escolha narrativa provisória; alternativa saía/alta em N2. תלתת ב[ני]ן, três filhos parcialmente restaurados.",
       "portugues": "[...] o broto [?] que saiu dele e se elevou até uma altura: três [filhos] [...]"
     },
     {
       "numero": "11",
       "original": "… לחלפתא קדמיתא דבקא בגדם ארזא … ואעא מנה …[…]",
-      "analise": "לחלפתא קדמיתא דבקא בגדם ארזא: primeiro broto aderido ao tronco do cedro; ואעא מנה: e madeira dele ou fez surgir, truncado, a consultar.",
-      "portugues": "[...] o primeiro broto [?], ligado ao tronco do cedro [...] e madeira dele [?] [...]"
+      "analise": "לחלפתא קדמיתא, ל e primeiro broto [?], ao, com regente perdido; דבקא בגדם ארזא, ligado ao tronco do cedro. ואעא מנה, ו e madeira dele, substantivo documentado, sem verbo novo nem [?] lexical. N2 conserva a dúvida botânica, N3 distingue nexo perdido de vocábulo reconhecido.",
+      "portugues": "[...] ao primeiro broto [?], ligado ao tronco do cedro [...] e madeira dele [...]"
     },
     {
       "numero": "12",
       "original": "[…]… כול יומוהי לא יפרש מנך ובזרעה יתקרה ש[מ]ך …",
-      "analise": "כול יומוהי לא יפרש מנך ובזרעה יתקרא שמך: todos seus dias não se apartará de ti; em sua semente será chamado teu nome, futuro/passivo; nome parcialmente restaurado. Referentes de pronomes não resolvidos.",
+      "analise": "כול יומוהי, todos os seus dias; לא יפרש מנך, negação e imperfeito singular, não se apartará de ti. ובזרעה יתקרה ש[מ]ך, ו, ב, semente com sufixo, e forma passiva proposta será chamado teu nome. Manter יתקרה com he final e mem restaurado, sem copiar יתקרא da análise histórica. Referentes não identificados.",
       "portugues": "[...] todos os seus dias não se apartará de ti, e em sua semente será chamado [teu nome] [...]"
     },
     {
       "numero": "13",
       "original": "[…]… יפוק לנצבת קושט לכול […]",
-      "analise": "יפוק לנצבת קושט לכול: sairá para plantação de verdade a todos..., futuroPeal; נצבת mesma família de I,1, não inventar personagem.",
-      "portugues": "[...] sairá para uma plantação de verdade, para todos [...]"
+      "analise": "יפוק, imperfeito Peal singular de נפק, sairá; לנצבת קושט, ל e nome construto planta de verdade, mesma escolha de I,1/II,15. לכול, para todos, fim cortado. Distinguir nome de planta e verbo plantei de XII,13; não criar personagem na lacuna.",
+      "portugues": "[...] sairá para uma planta de verdade, para todos [...]"
     },
     {
       "numero": "14",
@@ -57,14 +57,14 @@
     {
       "numero": "16",
       "original": "?vacat … מן קצת נופהן עלל בגו נוף קדמיתא תרין ב[ני]ן …",
-      "analise": "מן קצת נופהן עלל בגו נוף קדמיתא תרין בנין: de parte/extremo dos ramos deles entraram dentro do primeiro ramo dois filhos, sintaxe e gênero difíceis; não converter filhos em ramos pela imagem do sonho.",
-      "portugues": "[...] de parte dos ramos deles entraram [?] no primeiro ramo dois [filhos] [...]"
+      "analise": "מן קצת נופהן, de parte dos ramos deles; עלל, forma singular de entrar, perfeito ou particípio conforme a análise, não entraram plural. בגו נוף קדמיתא, dentro do primeiro ramo; תרין ב[ני]ן, dois filhos parcialmente restaurados, ligação perdida. Entrou [?] e pausa antes de dois preservam a reserva sem impor sujeito plural.",
+      "portugues": "[...] de parte dos ramos deles entrou [?] no primeiro ramo; dois [filhos] [...]"
     },
     {
       "numero": "17",
       "original": "[…]… מן [א]רעא … לשמאל … ודי חזית מן קצת נופהן עלל בגו נוף קדימיתא",
-      "analise": "מן ארעא לשמאל ודי חזית מן קצת נופהן עלל בגו נוף קדימיתא: da terra...à esquerda, e o que viste da parte dos ramos entrou no primeiro ramo. Ordem sem completar membros perdidos; grafia קדימיתא difere de קדמיתא, manter fonte.",
-      "portugues": "[...] da [terra] [...] à esquerda [?] [...] e o que viste: de parte dos ramos deles entrou no primeiro ramo [...]"
+      "analise": "מן [א]רעא, da terra parcialmente restaurada; לשמאל, à esquerda, literalmente, sem marcador lexical. ודי חזית, e o que viste; מן קצת נופהן עלל בגו נוף קדימיתא, de parte dos ramos deles entrou no primeiro ramo. קדימיתא difere graficamente de קדמיתא de 16: preservar a fonte. A construção não identifica norte geográfico.",
+      "portugues": "[...] da [terra] [...] à esquerda [...] e o que viste: de parte dos ramos deles entrou no primeiro ramo [...]"
     },
     {
       "numero": "18-34",
@@ -82,22 +82,22 @@
     {
       "id": "N1",
       "linhas": "1-9",
-      "texto": "1-8 sem palavra traduzível. אנתה הוא: tu [és], construção pronominal de cópula; corrigida a análise inicial que separava ouve tu e aquele cedro. [És] é suplemento português, não verbo conservado. Cedro de XIV não foi harmonizado com a oliveira de XIII."
+      "texto": "1-8 sem palavra traduzível. אנתה הוא: tu [és], cópula pronominal, com suplemento português visível; a análise inicial aquele cedro foi sincronizada. קאם, particípio de קום, recebe estava de pé, postura diante do interlocutor. Jastrow II p.1330-1331/PDF647-648, imagens abertas em 09/12/2026. A mesma família permite permanece em 14 com expressão de duração; a diferença contextual fica explícita. Cedro não foi harmonizado com a oliveira de XIII."
     },
     {
       "id": "N2",
       "linhas": "10-11",
-      "texto": "חלפא/חלפתא: broto [?], Jastrow I p. 472 / PDF 488, חלף II, broto que sai da raiz, e חלפתא, espécie de salgueiro; apoio adota salgueiro. A família lexical e a saída do tronco admitem broto, mas a identidade vegetal no sonho não é certa. A dúvida reaparece nas outras ocorrências da coluna. תלתת ב[ני]ן: três [filhos], restauração parcial; não substituídos por ramos para facilitar alegoria."
+      "texto": "חלפא/חלפתא conserva broto [?], com salgueiro como alternativa. Jastrow I p.472/PDF488, חלף II e חלפתא, imagem aberta em 09/12/2026: broto e espécie de salgueiro não são equivalentes automaticamente. A análise feminina de נפקא/ראמא pode favorecer outra identificação, mas não autoriza trocar a espécie nem converter aspecto sem ressalva. Jastrow II p.1460/PDF777, רום, aberto, documenta subir/ser alto e altura, sem resolver a sequência truncada. Mantidos saiu e se elevou, com análise participial como alternativa nas notas. תלתת ב[ני]ן é três [filhos], não ramos. Em 11, ao primeiro broto restitui ל sem inventar o regente."
     },
     {
       "id": "N3",
       "linhas": "11",
-      "texto": "גדם, tronco/toco, Jastrow I p. 213 / PDF 229, גדם, cortar e stump, formas aramaicas; mantém a imagem de parte cortada. אעא, madeira dele [?], Jastrow I p. 99 / PDF 115, אעא/אעין, madeira/lenho; o encadeamento fragmentário não resolve se há verbo omitido antes."
+      "texto": "אעא é madeira/lenho, Jastrow I p.99/PDF115, imagem aberta em 09/12/2026. Retirado [?] de madeira dele; o dicionário não documenta aqui a antiga hipótese fez surgir na mesma forma. A relação da madeira com o trecho perdido continua incompleta, sem acrescentar verbo. גדם conserva tronco/toco; a consulta I p.213/PDF229 é histórica e não foi repetida. Não há retificação da transcrição."
     },
     {
       "id": "N4",
       "linhas": "12-13",
-      "texto": "ש[מ]ך, [teu nome], restaura só mem. Pronomes de 12 não foram identificados por genealogia externa. Plantação de verdade conserva נצבת קושט, família נצב e קושט já consultadas em I-II, sem inserir um justo nomeado."
+      "texto": "ש[מ]ך restaura somente mem; [teu nome]. יתקרה mantém he final como recebido, sem normalizar para יתקרא na análise. Os pronomes não foram resolvidos por genealogia externa. נצבת קושט passa a planta de verdade, como a escolha revista em I,1 e II,15. Jastrow II p.927/PDF244, נצב e nome de planta/brotos, imagem aberta em 09/12/2026. Plantação coletiva é possibilidade lexical mais ampla, mas o contexto não exige variar silenciosamente. O verbo plantei de XII,13 permanece distinto da forma nominal."
     },
     {
       "id": "N5",
@@ -107,7 +107,7 @@
     {
       "id": "N6",
       "linhas": "16-17",
-      "texto": "קצת, parte/extremidade, Jastrow II p. 1409 / PDF 726: parte dos ramos deles, sem resolver número de grupos. Dois [filhos] conserva o substantivo restaurado parcialmente, não ramos. Entraram [?] em 16 propõe ligação de עלל com os dois filhos, embora a forma e a frase sejam truncadas; inglês faz da entrada do ramo uma imagem separada. Em 17, לשמאל, à esquerda [?], Jastrow II p. 1591 / PDF 908, שמאל e aramaico שמאלא, lado esquerdo. O apoio interpreta norte; orientação espacial não demonstrada pela frase perdida, por isso mantido literal com alternativa."
+      "texto": "קצת, parte/extremidade, mantém a consulta anterior II p.1409/PDF726. עלל é forma singular de entrar, não plural demonstrado: entrou [?] no primeiro ramo; dois [filhos] [...]. Jastrow II p.1083/PDF400, consulta em imagem indicada no registro deste lote, documenta entrar e construções com בגו. A pausa não reconstrói o referente nem a ligação dos dois filhos. Em 17, לשמאל é à esquerda, sem [?] lexical: Jastrow II p.1591/PDF908, imagem aberta em 09/12/2026. Norte permanece interpretação contextual do apoio, sem demonstração pela frase fragmentária. Nenhuma direção foi convertida em nome próprio."
     },
     {
       "id": "N7",
@@ -122,5 +122,10 @@
   ],
   "apoio_paginas_pdf": [
     62
-  ]
+  ],
+  "revisao_2026_12_09": {
+    "lote": "X-XI-XII-XIII-XIV",
+    "estado": "rascunho revisto; aprovação filológica pendente",
+    "relatorio": "revisao/lote-X-XI-XII-XIII-XIV/RELATORIO.md"
+  }
 }

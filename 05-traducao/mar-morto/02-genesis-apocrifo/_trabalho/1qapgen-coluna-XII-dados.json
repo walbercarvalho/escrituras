@@ -51,14 +51,14 @@
     {
       "numero": "9",
       "original": "[…] ארו צדיתא הואת שגיא בארעא ויל[ידו ]ל[… ב]נן מן בתר מבולא",
-      "analise": "ארו צדיתא הואת שגיא בארעא: eis desolação? era grande na terra, צדיתא a consultar; וילידו... בנן: geraram/foram geradas filhas, verbo parcialmente restaurado. מן בתר מבולא: depois do dilúvio.",
-      "portugues": "[...] Eis, a desolação [era] grande na terra, e [geraram] [...] [filhas] [?] depois do dilúvio."
+      "analise": "ארו, eis; צדיתא הואת שגיא בארעא, a desolação era grande na terra, com הואת finito feminino, sem colchetes de suplemento. ויל[ידו ]ל[… ב]נן, verbo de nascimento parcialmente restaurado e ligação perdida; proposta passiva [nasceram] [...] [filhas] [?], comparável a יליד de 10, sem fechar voz e nexo. מן בתר מבולא, depois do dilúvio.",
+      "portugues": "[...] Eis, a desolação era grande na terra, e [nasceram] [...] [filhas] [?] depois do dilúvio."
     },
     {
       "numero": "10",
       "original": "[לשם ברי ]רבא יליד לה בר לקדמין ארפכשד תרתין שנין בתר מבולא [והוו]א כול בני שם כולהון",
-      "analise": "[לשם ברי] רבא יליד לה בר לקדמין: a Shem meu filho maior, nasceu primeiro um filho; nome inicial restaurado; ארפכשד, Arpakhshad; תרתין שנין: dois anos após dilúvio; [והוא] כל בני שם: todos os filhos de Shem continuam em 11.",
-      "portugues": "[A Shem (Sem), meu filho] maior, nasceu primeiro um filho, Arpakhshad (Arfaxade), dois anos depois do dilúvio; [e eram] todos os filhos de Shem, todos eles:"
+      "analise": "[לשם ברי] רבא, a Shem meu filho maior, dativo inicial restaurado; יליד לה בר לקדמין, nasceu-lhe primeiro um filho, com לה preservado. ארפכשד, nome próprio; תרתין שנין בתר מבולא, dois anos depois do dilúvio. [והוו]א é a grafia recebida no início da enumeração coletiva; não substituí-la por [והוא] ou alterar o original. כול בני שם כולהון, todos os filhos de Shem, todos eles.",
+      "portugues": "[A Shem (Sem), meu filho] maior, nasceu-lhe primeiro um filho, Arpakhshad (Arfaxade), dois anos depois do dilúvio; [e eram] todos os filhos de Shem, todos eles:"
     },
     {
       "numero": "11",
@@ -69,8 +69,8 @@
     {
       "numero": "12",
       "original": "נקבן שבע vacat ובנ[י] יפת גומר ומגוג ומדי ויואן ותובל ומשוך ותירס ובנן נקבן ארבע vacat",
-      "analise": "נקבן שבע: sete filhas, continua 11; ובני יפת גומר ומגוג ומדי ויואן ותובל ומשוך ותירס: sete nomes de filhos de Yefet, grafias específicas, sobretudo יואן e משוך; ובנן נקבן ארבע: quatro filhas. Não trocar por genealogia de outro testemunho.",
-      "portugues": "femininas, sete. E os [filhos] de Yefet (Jafé): Gomer (Gômer), Magog (Magogue), Madai (Madai), Yawan (Javã), Tuval (Tubal), Meshukh (Meseque) e Tiras (Tiras), e quatro filhas femininas."
+      "analise": "נקבן שבע continua as sete filhas femininas de 11. ובנ[י] יפת, e os filhos de Yefet, yod restaurado; Gomer sem ו próprio, seguido de ומגוג ומדי ויואן ותובל ומשוך ותירס, cada ו com e. ובנן נקבן ארבע, e quatro filhas femininas. Oito conjunções nesta linha, sem alteração de nomes.",
+      "portugues": "femininas, sete. E os [filhos] de Yefet (Jafé): Gomer (Gômer), e Magog (Magogue), e Madai (Madai), e Yawan (Javã), e Tuval (Tubal), e Meshukh (Meseque) e Tiras (Tiras), e quatro filhas femininas."
     },
     {
       "numero": "13",
@@ -87,8 +87,8 @@
     {
       "numero": "15",
       "original": "[…]… די כרמי כומרא דן פתחת ושרית למשתיה ביום חד לשתא חמישיתא",
-      "analise": "די כרמי כומרא דן פתחת: de minha vinha, este kumra, abri; כומרא termo incerto a consultar, não igualar ao hebraico sacerdote. ושרית למשתיה: comecei a beber, yod elevado pertence a este verbo, retirado do início da linha; ביום חד לשתא חמישיתא: dia um do quinto ano.",
-      "portugues": "[...] de minha vinha este jarro [?] abri, e comecei a beber no dia um do quinto ano."
+      "analise": "די כרמי, de minha vinha; כומרא דן, este jarro [?], vocábulo exato não confirmado. פתחת, perfeito de primeira pessoa, abri. ושרית למשתיה, e comecei a beber; proposta com objeto ה, bebê-lo [?], considerando também grafia ampliada de infinitivo. ביום חד לשתא חמישיתא, no dia um do quinto ano. A yod elevada já está na transcrição recebida, sem retificação nova.",
+      "portugues": "[...] de minha vinha este jarro [?] abri, e comecei a bebê-lo [?] no dia um do quinto ano."
     },
     {
       "numero": "16",
@@ -123,12 +123,12 @@
     {
       "id": "N2",
       "linhas": "8-9",
-      "texto": "Hurarat segue X,12; não nova identificação geográfica. Partes baixas desta montanha conserva o plural שפולי e o singular טורא. צדיתא, desolação, Jastrow II p. 1262 / PDF 579, צדא e צדיאתא/צדיותא, desolar/desolação. Em 9, verbo de gerar e filhas são parcialmente restaurados: [geraram] [...] [filhas] [?] mantém o nexo truncado e a voz em aberto; o apoio prefere nascimento passivo."
+      "texto": "Hurarat segue X,12, sem identificação geográfica nova. שפולי טורא דן: partes baixas desta montanha, plural e singular distintos. צדיתא, desolação, confrontado com a família צדא e os nomes de desolação em Jastrow II p.1262/PDF579, imagem aberta em 09/12/2026. הואת é verbo escrito: retirados os colchetes de era. ויל[ידו ]ל[… ב]נן conserva nascimento e ligação rompida; [nasceram] substitui [geraram], aproximando a forma de יליד da linha 10. Jastrow I p.578/PDF594, ילד e passivos de nascer, aberto em imagem. O [?] continua: restauração parcial, voz e relação das filhas não estão integralmente demonstradas. Não preencher pais nem filhas por outra genealogia."
     },
     {
       "id": "N3",
       "linhas": "10-12",
-      "texto": "Nomes transcritos das consoantes desta fonte, com vogais convencionais; não foram recompostas listas de outro manuscrito. Shem meu filho está restaurado; de Ashur resta só parte, e Elam inteiro está restaurado. Kush e quase todo Mitsrayin estão restaurados; de filhos de Yefet foi restaurado o yod da forma construta. O português marca o nome/palavra parcialmente perdido por colchetes, sem afirmar perda integral de todos esses vocábulos."
+      "texto": "Nomes e restaurações seguem as consoantes desta fonte, sem recompor listas de outro manuscrito. [לשם ברי] restaura a Shem, meu filho. יליד לה בר conserva também לה: nasceu-lhe um filho, mesmo depois do dativo inicial. A análise inicial omitia esse pronome. [והוו]א é a forma recebida, não a grafia abreviada que a análise citava: a construção da enumeração fica tratada de modo coletivo, sem retificar letras. Ashur e Mitsrayin são parciais, Elam e Kush restaurados; o yod de filhos de Yefet é restaurado. Em XII,12, repostos os cinco e omitidos antes de Magog, Madai, Yawan, Tuval e Meshukh. Não se acrescentou conjunção onde a fonte não a traz nem se decidiram as propostas onomásticas."
     },
     {
       "id": "N4",
@@ -148,7 +148,7 @@
     {
       "id": "N7",
       "linhas": "14-15",
-      "texto": "רגלא: festa, Jastrow II p. 1449 / PDF 766, רגל/רגלא, pé e festa/peregrinação. Não determinado o mês ou o nome da primeira festa por paralelo bíblico. כומרא, jarro [?], revisa a preservação inicial kumra: contexto abri/bebi favorece recipiente, como o apoio, mas as imagens de Jastrow I p. 646-647 / PDF 662-663, כמר e remissões, não confirmaram a entrada exata nesse sentido. Limite mantido em vez de declarar confirmação inexistente. A yod elevada integra למשתיה, beber, retirada da posição isolada anterior de 15."
+      "texto": "רגלא, festa, mantém a consulta histórica II p.1449/PDF766; não determina mês ou Pessach. כומרא, jarro [?], continua hipótese contextual: Jastrow I p.646-647/PDF662-663, imagens reabertas em 09/12/2026, não confirmou o vocábulo nesse sentido. Procuraram-se כומרא/כמר/כמרה e as remissões, sem tratar o resultado OCR como prova de ausência. O original foi reaberto e não se trocou a grafia pela de um recipiente parecido. למשתיה contém yod elevada já incorporada. Jastrow II p.1637/PDF954, שתא/שתי, imagem aberta, documenta infinitivo למשתִי. O ה final pode ser objeto masculino singular, bebê-lo [?]; uma grafia ampliada do infinitivo continua alternativa, sem certeza inventada. A dúvida nova fica separada da dúvida do recipiente."
     },
     {
       "id": "N8",
@@ -173,5 +173,10 @@
   ],
   "apoio_paginas_pdf": [
     60
-  ]
+  ],
+  "revisao_2026_12_09": {
+    "lote": "X-XI-XII-XIII-XIV",
+    "estado": "rascunho revisto; aprovação filológica pendente",
+    "relatorio": "revisao/lote-X-XI-XII-XIII-XIV/RELATORIO.md"
+  }
 }

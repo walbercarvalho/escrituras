@@ -13,3 +13,9 @@
 ## N6, 16-17
 
 קצת, parte/extremidade, Jastrow II p. 1409 / PDF 726: parte dos ramos deles, sem resolver número de grupos. Dois [filhos] conserva o substantivo restaurado parcialmente, não ramos. Entraram [?] em 16 propõe ligação de עלל com os dois filhos, embora a forma e a frase sejam truncadas; inglês faz da entrada do ramo uma imagem separada. Em 17, לשמאל, à esquerda [?], Jastrow II p. 1591 / PDF 908, שמאל e aramaico שמאלא, lado esquerdo. O apoio interpreta norte; orientação espacial não demonstrada pela frase perdida, por isso mantido literal com alternativa.
+
+## Revisão de 09/12/2026, lote X-XI-XII-XIII-XIV
+
+Imagens abertas em 09/12/2026: Jastrow I p.99,472/PDF115,488; II p.927,1083,1330-1331,1460,1591/PDF244,400,647-648,777,908.
+
+Notas correntes indicam resultado, forma procurada e limites; referências históricas são identificadas como anteriores. OCR foi apenas localizador. Nenhuma retificação de original neste lote.

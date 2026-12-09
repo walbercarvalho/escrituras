@@ -11,8 +11,9 @@
     "notas": [
       "N3"
     ],
-    "motivo": "אסיפוהי: o consumiram [?], causativo de סוף com sufixo; Jastrow II p. 967 / PDF 284, סוף aramaico terminar/destruir, não apenas reunir. סף pode ser grafia breve de cessar/acabar, sem waw: cessou [?], repetido nas duas linhas sem eliminar a repetição. O nome água no início de 12 completa a oração iniciada no fim de 11. As linhas devem ser lidas em sequência; a morfologia da grafia curta continua aberta.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "אסיפוהי mantém o consumiram [?], proposta causativa de סוף com objeto de terceira pessoa. Jastrow II p.967-968/PDF284-285, imagens abertas em 09/12/2026, traz terminar/destruir, formas causativas e o homógrafo junco. A grafia, a vogal inicial não marcada e a ligação com os seres da terra e água não ficam provadas pela definição. Procuradas a forma inteira, אסיף e סוף, sem mudar letras para אסף. סף continua cessou [?], repetido em 11 e 12; a forma curta e o encaixe de מיא ainda admitem dúvida. Não se apaga a repetição nem se escolhe junco só pela homografia.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XIII-11-2",
@@ -26,8 +27,9 @@
     "notas": [
       "N3"
     ],
-    "motivo": "אסיפוהי: o consumiram [?], causativo de סוף com sufixo; Jastrow II p. 967 / PDF 284, סוף aramaico terminar/destruir, não apenas reunir. סף pode ser grafia breve de cessar/acabar, sem waw: cessou [?], repetido nas duas linhas sem eliminar a repetição. O nome água no início de 12 completa a oração iniciada no fim de 11. As linhas devem ser lidas em sequência; a morfologia da grafia curta continua aberta.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "אסיפוהי mantém o consumiram [?], proposta causativa de סוף com objeto de terceira pessoa. Jastrow II p.967-968/PDF284-285, imagens abertas em 09/12/2026, traz terminar/destruir, formas causativas e o homógrafo junco. A grafia, a vogal inicial não marcada e a ligação com os seres da terra e água não ficam provadas pela definição. Procuradas a forma inteira, אסיף e סוף, sem mudar letras para אסף. סף continua cessou [?], repetido em 11 e 12; a forma curta e o encaixe de מיא ainda admitem dúvida. Não se apaga a repetição nem se escolhe junco só pela homografia.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XIII-12-1",
@@ -41,8 +43,25 @@
     "notas": [
       "N3"
     ],
-    "motivo": "אסיפוהי: o consumiram [?], causativo de סוף com sufixo; Jastrow II p. 967 / PDF 284, סוף aramaico terminar/destruir, não apenas reunir. סף pode ser grafia breve de cessar/acabar, sem waw: cessou [?], repetido nas duas linhas sem eliminar a repetição. O nome água no início de 12 completa a oração iniciada no fim de 11. As linhas devem ser lidas em sequência; a morfologia da grafia curta continua aberta.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "אסיפוהי mantém o consumiram [?], proposta causativa de סוף com objeto de terceira pessoa. Jastrow II p.967-968/PDF284-285, imagens abertas em 09/12/2026, traz terminar/destruir, formas causativas e o homógrafo junco. A grafia, a vogal inicial não marcada e a ligação com os seres da terra e água não ficam provadas pela definição. Procuradas a forma inteira, אסיף e סוף, sem mudar letras para אסף. סף continua cessou [?], repetido em 11 e 12; a forma curta e o encaixe de מיא ainda admitem dúvida. Não se apaga a repetição nem se escolhe junco só pela homografia.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
+  },
+  {
+    "id": "1QAPGEN-XIII-13-3",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XIII",
+    "linha": "13",
+    "ocorrencia": 1,
+    "original": "ואתפנית למחזה זיתא וארו הא זיתא גבר ברומא ושען שגיאן ועוב עופיאן שגיאן … הא",
+    "proposta_portuguesa": "E voltei-me para ver uma oliveira; e eis, eis [?], a oliveira cresceu em altura, e muitas horas [?], e espessura de muitos ramos [?] [...] eis,",
+    "notas": [
+      "N4"
+    ],
+    "motivo": "שען שגיאן mantém muitas horas [?]. Jastrow II p.1609,1613/PDF926,930, imagens abertas em 09/12/2026, documenta שעה e שעתא, hora/momento e plurais aramaicos; não resolve a ligação com o crescimento. A análise antiga apoios/raízes não é a corrente. עפי e formas de ramos/folhagem, II p.1099/PDF416, e עוב, espessura, II p.1034/PDF351, também abertos; espessura de muitos ramos [?] não tem nexo sintático completo. ארו הא tem duas palavras: I p.116/PDF132, ארו eis, e p.328/PDF344, הא eis ou demonstrativo. Reposto o segundo elemento: e eis, eis [?], a oliveira. Esta oliveira é alternativa do segundo termo, sem escolha silenciosa ou nova forma original.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XIII-13-1",
@@ -50,14 +69,15 @@
     "testemunho": "1QapGen ar",
     "coluna": "XIII",
     "linha": "13",
-    "ocorrencia": 1,
+    "ocorrencia": 2,
     "original": "ואתפנית למחזה זיתא וארו הא זיתא גבר ברומא ושען שגיאן ועוב עופיאן שגיאן … הא",
-    "proposta_portuguesa": "E voltei-me para ver uma oliveira; e eis, a oliveira cresceu em altura, e muitas horas [?], e espessura de muitos ramos [?] [...] eis,",
+    "proposta_portuguesa": "E voltei-me para ver uma oliveira; e eis, eis [?], a oliveira cresceu em altura, e muitas horas [?], e espessura de muitos ramos [?] [...] eis,",
     "notas": [
       "N4"
     ],
-    "motivo": "שען שגיאן: muitas horas [?], corrigido de apoios. Jastrow II p. 1609 / PDF 926, שעה, hora, e p. 1613 / PDF 930, שעתא e plurais aramaicos שעין/שעיא. O crescimento da oliveira não esclarece a ligação temporal, também duvidosa no apoio. A consulta de שען, apoio, II p. 1611 / PDF 928, foi hipótese descartada, não prova de raízes. עופיאן: ramos, Jastrow II p. 1099 / PDF 416, עפי, ramificação/folhagem; espessura de muitos ramos [?] conserva עוב e deixa o encaixe aberto.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "שען שגיאן mantém muitas horas [?]. Jastrow II p.1609,1613/PDF926,930, imagens abertas em 09/12/2026, documenta שעה e שעתא, hora/momento e plurais aramaicos; não resolve a ligação com o crescimento. A análise antiga apoios/raízes não é a corrente. עפי e formas de ramos/folhagem, II p.1099/PDF416, e עוב, espessura, II p.1034/PDF351, também abertos; espessura de muitos ramos [?] não tem nexo sintático completo. ארו הא tem duas palavras: I p.116/PDF132, ארו eis, e p.328/PDF344, הא eis ou demonstrativo. Reposto o segundo elemento: e eis, eis [?], a oliveira. Esta oliveira é alternativa do segundo termo, sem escolha silenciosa ou nova forma original.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XIII-13-2",
@@ -65,14 +85,15 @@
     "testemunho": "1QapGen ar",
     "coluna": "XIII",
     "linha": "13",
-    "ocorrencia": 2,
+    "ocorrencia": 3,
     "original": "ואתפנית למחזה זיתא וארו הא זיתא גבר ברומא ושען שגיאן ועוב עופיאן שגיאן … הא",
-    "proposta_portuguesa": "E voltei-me para ver uma oliveira; e eis, a oliveira cresceu em altura, e muitas horas [?], e espessura de muitos ramos [?] [...] eis,",
+    "proposta_portuguesa": "E voltei-me para ver uma oliveira; e eis, eis [?], a oliveira cresceu em altura, e muitas horas [?], e espessura de muitos ramos [?] [...] eis,",
     "notas": [
       "N4"
     ],
-    "motivo": "שען שגיאן: muitas horas [?], corrigido de apoios. Jastrow II p. 1609 / PDF 926, שעה, hora, e p. 1613 / PDF 930, שעתא e plurais aramaicos שעין/שעיא. O crescimento da oliveira não esclarece a ligação temporal, também duvidosa no apoio. A consulta de שען, apoio, II p. 1611 / PDF 928, foi hipótese descartada, não prova de raízes. עופיאן: ramos, Jastrow II p. 1099 / PDF 416, עפי, ramificação/folhagem; espessura de muitos ramos [?] conserva עוב e deixa o encaixe aberto.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "שען שגיאן mantém muitas horas [?]. Jastrow II p.1609,1613/PDF926,930, imagens abertas em 09/12/2026, documenta שעה e שעתא, hora/momento e plurais aramaicos; não resolve a ligação com o crescimento. A análise antiga apoios/raízes não é a corrente. עפי e formas de ramos/folhagem, II p.1099/PDF416, e עוב, espessura, II p.1034/PDF351, também abertos; espessura de muitos ramos [?] não tem nexo sintático completo. ארו הא tem duas palavras: I p.116/PDF132, ארו eis, e p.328/PDF344, הא eis ou demonstrativo. Reposto o segundo elemento: e eis, eis [?], a oliveira. Esta oliveira é alternativa do segundo termo, sem escolha silenciosa ou nova forma original.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XIII-14-1",
@@ -87,8 +108,9 @@
       "N5",
       "N6"
     ],
-    "motivo": "אנ[ב]ין: [frutos] marca uma letra restaurada, bet, não perda integral. מתחזה é forma de aparecer, não substantivo visão separado; corrigido para aparecia neles [?], com referente aberto. מתבונך foi mantido no original como aparece na transcrição: final ך estranho em relação à forma esperada de contemplar; eu contemplava [?], Jastrow I p. 162 / PDF 178, בין/בון e reflexivos discernir/refletir. Não foi corrigido silenciosamente o original para מתבונן. משגית עלוהי: abundância [?] de sua folhagem, revisto de detive-me sobre ela. Família סגי/סגיא de grandeza/quantidade em Jastrow II p. 954-955 / PDF 271-272; a grafia com shin e a forma completa משגית não são provadas por essa família. As buscas II p. 1521,1523 / PDF 838,840 também não confirmaram a palavra exata. O apoio lê abundância de folhas; mantida a hipótese contextual com dúvida, não uma definição inventada do verbete.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "אנ[ב]ין restaura somente bet: [frutos]. מתחזה é forma reflexiva/participial de aparecer, não substantivo visão separado; aparecia neles [?] continua com referente e alcance abertos. A consulta de חזה em I p.443/PDF459 foi aberta no lote anterior, não repetida neste lote. מתבונך permanece com kaf final, que não será trocada pela nun esperada por mera analogia. I p.162/PDF178, בין/בון e formas de refletir, imagem aberta em 09/12/2026, não prova esta forma exata; eu contemplava [?] é hipótese ainda documentada, não transcrição corrigida.\n\nמשגית עלוהי conserva abundância [?] de sua folhagem. Jastrow II p.954-955/PDF271-272, סגי/סגיא, imagens abertas em 09/12/2026, oferece quantidade/grandeza, sem comprovar משגית. Procuradas a palavra completa e as bases שגי/סגי, considerando prefixo מ e final ת; não se retificou shin para samekh. A leitura da imagem não demonstrou nova palavra. O apoio favorece abundância, mas não é prova lexical. עלוהי também admite sobre ela/ele: II p.1080/PDF397, aberto neste lote, registra preposição e folhagem; conserva-se a reserva sobre toda a relação.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XIII-14-2",
@@ -103,8 +125,9 @@
       "N5",
       "N6"
     ],
-    "motivo": "אנ[ב]ין: [frutos] marca uma letra restaurada, bet, não perda integral. מתחזה é forma de aparecer, não substantivo visão separado; corrigido para aparecia neles [?], com referente aberto. מתבונך foi mantido no original como aparece na transcrição: final ך estranho em relação à forma esperada de contemplar; eu contemplava [?], Jastrow I p. 162 / PDF 178, בין/בון e reflexivos discernir/refletir. Não foi corrigido silenciosamente o original para מתבונן. משגית עלוהי: abundância [?] de sua folhagem, revisto de detive-me sobre ela. Família סגי/סגיא de grandeza/quantidade em Jastrow II p. 954-955 / PDF 271-272; a grafia com shin e a forma completa משגית não são provadas por essa família. As buscas II p. 1521,1523 / PDF 838,840 também não confirmaram a palavra exata. O apoio lê abundância de folhas; mantida a hipótese contextual com dúvida, não uma definição inventada do verbete.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "אנ[ב]ין restaura somente bet: [frutos]. מתחזה é forma reflexiva/participial de aparecer, não substantivo visão separado; aparecia neles [?] continua com referente e alcance abertos. A consulta de חזה em I p.443/PDF459 foi aberta no lote anterior, não repetida neste lote. מתבונך permanece com kaf final, que não será trocada pela nun esperada por mera analogia. I p.162/PDF178, בין/בון e formas de refletir, imagem aberta em 09/12/2026, não prova esta forma exata; eu contemplava [?] é hipótese ainda documentada, não transcrição corrigida.\n\nמשגית עלוהי conserva abundância [?] de sua folhagem. Jastrow II p.954-955/PDF271-272, סגי/סגיא, imagens abertas em 09/12/2026, oferece quantidade/grandeza, sem comprovar משגית. Procuradas a palavra completa e as bases שגי/סגי, considerando prefixo מ e final ת; não se retificou shin para samekh. A leitura da imagem não demonstrou nova palavra. O apoio favorece abundância, mas não é prova lexical. עלוהי também admite sobre ela/ele: II p.1080/PDF397, aberto neste lote, registra preposição e folhagem; conserva-se a reserva sobre toda a relação.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XIII-14-3",
@@ -119,8 +142,9 @@
       "N5",
       "N6"
     ],
-    "motivo": "אנ[ב]ין: [frutos] marca uma letra restaurada, bet, não perda integral. מתחזה é forma de aparecer, não substantivo visão separado; corrigido para aparecia neles [?], com referente aberto. מתבונך foi mantido no original como aparece na transcrição: final ך estranho em relação à forma esperada de contemplar; eu contemplava [?], Jastrow I p. 162 / PDF 178, בין/בון e reflexivos discernir/refletir. Não foi corrigido silenciosamente o original para מתבונן. משגית עלוהי: abundância [?] de sua folhagem, revisto de detive-me sobre ela. Família סגי/סגיא de grandeza/quantidade em Jastrow II p. 954-955 / PDF 271-272; a grafia com shin e a forma completa משגית não são provadas por essa família. As buscas II p. 1521,1523 / PDF 838,840 também não confirmaram a palavra exata. O apoio lê abundância de folhas; mantida a hipótese contextual com dúvida, não uma definição inventada do verbete.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "אנ[ב]ין restaura somente bet: [frutos]. מתחזה é forma reflexiva/participial de aparecer, não substantivo visão separado; aparecia neles [?] continua com referente e alcance abertos. A consulta de חזה em I p.443/PDF459 foi aberta no lote anterior, não repetida neste lote. מתבונך permanece com kaf final, que não será trocada pela nun esperada por mera analogia. I p.162/PDF178, בין/בון e formas de refletir, imagem aberta em 09/12/2026, não prova esta forma exata; eu contemplava [?] é hipótese ainda documentada, não transcrição corrigida.\n\nמשגית עלוהי conserva abundância [?] de sua folhagem. Jastrow II p.954-955/PDF271-272, סגי/סגיא, imagens abertas em 09/12/2026, oferece quantidade/grandeza, sem comprovar משגית. Procuradas a palavra completa e as bases שגי/סגי, considerando prefixo מ e final ת; não se retificou shin para samekh. A leitura da imagem não demonstrou nova palavra. O apoio favorece abundância, mas não é prova lexical. עלוהי também admite sobre ela/ele: II p.1080/PDF397, aberto neste lote, registra preposição e folhagem; conserva-se a reserva sobre toda a relação.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XIII-15-1",
@@ -134,8 +158,9 @@
     "notas": [
       "N7"
     ],
-    "motivo": "Folhagem [?] para עלוהי mantém a alternativa de sobre ela/ele. O contexto vegetal e a repetição em 17 favorecem folhas, sem eliminar a ambiguidade formal. Não retiradas as duas expressões de espanto: estava espantado e intensamente me espantei.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "עלוהי conserva folhagem [?], com sobre ela/ele como alternativa. Jastrow II p.1080/PDF397, על preposição e nome de folhas, imagem aberta em 09/12/2026; a consulta não decide o referente nem o nexo após a repetição de espanto. על זיתא דן e ועלוהי continuam dois complementos. שגי לחדא conserva muito, intensamente, sem eliminar estava espantado e me espantei.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XIII-17-1",
@@ -145,11 +170,12 @@
     "linha": "17",
     "ocorrencia": 1,
     "original": "רוחא מערב וחבטתה ואתרת מן עלוהי ומן אנבה ובדרתה לרוחיא ובתרה …",
-    "proposta_portuguesa": "a ruach (רוחא, vento) do oeste a golpeou, e arrancou de sua folhagem e de seu fruto [?], e a espalhou aos ventos; e depois dela [...]",
+    "proposta_portuguesa": "a ruach (רוחא, vento) do oeste, e a golpeou, e arrancou de sua folhagem e de seu fruto [?], e a espalhou aos ventos; e depois dela [...]",
     "notas": [
       "N9"
     ],
-    "motivo": "Ruach é singular enfático da mesma família: vento do oeste. עלוהי e אנבה: folhagem/fruto com relações de remoção parcialmente ambíguas, mantido [?]. Não se completou o próximo vento após e depois dela. Nomes de ventos não foram transformados em personagens.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "רוחא מערב mantém a ruach do oeste. Reposto o e de וחבטתה: do oeste, e a golpeou, mesmo com a quebra da construção. אתרת conserva arrancou, sem impor número novo ao fruto. עלוהי e אנבה mantêm sufixos e relações de remoção parcialmente ambíguas, [?]. A família de folhas/preposição foi reaberta em II p.1080/PDF397; não decide sozinha de sua folhagem ou de sobre ela. Não se completou o vento seguinte após e depois dela.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   }
 ]

@@ -1,0 +1,548 @@
+{
+  "fechadas": [
+    "1QAPGEN-XIV-11-2",
+    "1QAPGEN-XIV-17-1"
+  ],
+  "waw": {
+    "X": {
+      "8": [
+        "והללו",
+        "ושבחו"
+      ],
+      "10": [
+        "ולעד"
+      ],
+      "11": [
+        "ונסב"
+      ],
+      "12": [
+        "ונור"
+      ],
+      "13": [
+        "ועל"
+      ],
+      "14": [
+        "ותרבא",
+        "ותניאנא"
+      ],
+      "15": [
+        "וכול",
+        "ותליתי"
+      ],
+      "17": [
+        "ורח"
+      ]
+    },
+    "XI": {
+      "11": [
+        "והלכת",
+        "ולפותיהא"
+      ],
+      "12": [
+        "ובאנבהון",
+        "וארעא",
+        "ועשב",
+        "ועבור"
+      ],
+      "13": [
+        "ולה",
+        "ותבת",
+        "וברכת",
+        "ודי",
+        "ואבד"
+      ],
+      "14": [
+        "ורשעא",
+        "ושקרא",
+        "ופלט"
+      ],
+      "15": [
+        "ולי",
+        "ועם"
+      ],
+      "16": [
+        "ושלט",
+        "ובמדבריהא",
+        "ובטוריהא",
+        "ובכול",
+        "והא"
+      ],
+      "17": [
+        "ולבניך",
+        "ועשבא",
+        "ודחלתכון"
+      ]
+    },
+    "XII": {
+      "1": [
+        "והואת",
+        "ולמ…"
+      ],
+      "8": [
+        "ומן",
+        "ובני",
+        "ובני"
+      ],
+      "9": [
+        "ויל[ידו ]"
+      ],
+      "10": [
+        "[והוו]א"
+      ],
+      "11": [
+        "[ואש]ור",
+        "וארם",
+        "ובנן",
+        "ו[בני",
+        "[ומצרי]ן",
+        "ופוט",
+        "וכנען",
+        "ובנן"
+      ],
+      "12": [
+        "ובנ[י]",
+        "ומגוג",
+        "ומדי",
+        "ויואן",
+        "ותובל",
+        "ומשוך",
+        "ותירס",
+        "ובנן"
+      ],
+      "13": [
+        "[ו]שרית",
+        "ובני",
+        "ונצבת",
+        "ולשנין"
+      ],
+      "14": [
+        "וכדי"
+      ],
+      "15": [
+        "ושרית"
+      ],
+      "16": [
+        "ולבני",
+        "ולנשי",
+        "ולבנתהון",
+        "ואתכנשנא",
+        "ואזלנא"
+      ],
+      "17": [
+        "והוית"
+      ]
+    },
+    "XIII": {
+      "8": [
+        "וחיות",
+        "ורחש"
+      ],
+      "9": [
+        "וחספיא",
+        "ונסבין",
+        "ולכס[פי]א"
+      ],
+      "10": [
+        "ולאילניא",
+        "ונסבין",
+        "ולשהרא"
+      ],
+      "11": [
+        "ולכוכביא",
+        "ונסבין",
+        "ושרץ",
+        "וסף"
+      ],
+      "12": [
+        "וסף"
+      ],
+      "13": [
+        "ואתפנית",
+        "וארו",
+        "ושען",
+        "ועוב"
+      ],
+      "14": [
+        "ומתחזה",
+        "וארו"
+      ],
+      "15": [
+        "והוית",
+        "ועלוהי"
+      ],
+      "16": [
+        "ומענפן",
+        "ויתברן"
+      ],
+      "17": [
+        "וחבטתה",
+        "ואתרת",
+        "ומן",
+        "ובדרתה",
+        "ובתרה"
+      ]
+    },
+    "XIV": {
+      "9": [
+        "ושמע"
+      ],
+      "10": [
+        "וראמא"
+      ],
+      "11": [
+        "ואעא"
+      ],
+      "12": [
+        "ובזרעה"
+      ],
+      "14": [
+        "ודי"
+      ],
+      "15": [
+        "ודי"
+      ],
+      "17": [
+        "ודי"
+      ]
+    }
+  },
+  "paginas_por_registro": {
+    "X,1": "Study Edition p.32/PDF57",
+    "X,2": "Study Edition p.32/PDF57",
+    "X,3": "Study Edition p.32/PDF57",
+    "X,4-7": "Study Edition p.32/PDF57",
+    "X,8": "Study Edition p.32/PDF57",
+    "X,9": "Study Edition p.32/PDF57",
+    "X,10": "Study Edition p.32/PDF57",
+    "X,11": "Study Edition p.32/PDF57",
+    "X,12": "Study Edition p.32/PDF57",
+    "X,13": "Study Edition p.32/PDF57",
+    "X,14": "Study Edition p.32/PDF57",
+    "X,15": "Study Edition p.32/PDF57",
+    "X,16": "Study Edition p.32/PDF57",
+    "X,17": "Study Edition p.32/PDF57",
+    "X,18": "Study Edition p.32/PDF57",
+    "XI,1": "Study Edition p.34/PDF59",
+    "XI,2-10": "Study Edition p.34/PDF59",
+    "XI,11": "Study Edition p.34/PDF59",
+    "XI,12": "Study Edition p.34/PDF59",
+    "XI,13": "Study Edition p.34/PDF59",
+    "XI,14": "Study Edition p.34/PDF59",
+    "XI,15": "Study Edition p.34/PDF59",
+    "XI,16": "Study Edition p.34/PDF59",
+    "XI,17": "Study Edition p.34/PDF59",
+    "XI,18-24": "Study Edition p.34/PDF59",
+    "XII,1": "Study Edition p.34/PDF59",
+    "XII,2": "Study Edition p.34/PDF59",
+    "XII,3": "Study Edition p.34/PDF59",
+    "XII,4-5": "Study Edition p.34/PDF59",
+    "XII,6": "Study Edition p.34/PDF59",
+    "XII,7": "Study Edition p.34/PDF59",
+    "XII,8": "Study Edition p.34/PDF59",
+    "XII,9": "Study Edition p.34/PDF59",
+    "XII,10": "Study Edition p.34/PDF59",
+    "XII,11": "Study Edition p.34/PDF59",
+    "XII,12": "Study Edition p.34/PDF59",
+    "XII,13": "Study Edition p.34/PDF59",
+    "XII,14": "Study Edition p.34/PDF59",
+    "XII,15": "Study Edition p.34/PDF59",
+    "XII,16": "Study Edition p.34/PDF59",
+    "XII,17": "Study Edition p.34/PDF59",
+    "XII,18-35": "Study Edition p.34/PDF59",
+    "XIII,1-7": "Study Edition p.34/PDF59",
+    "XIII,8": "Study Edition p.34/PDF59",
+    "XIII,9": "Study Edition p.34/PDF59",
+    "XIII,10": "Study Edition p.34/PDF59",
+    "XIII,11": "Study Edition p.36/PDF61",
+    "XIII,12": "Study Edition p.36/PDF61",
+    "XIII,13": "Study Edition p.36/PDF61",
+    "XIII,14": "Study Edition p.36/PDF61",
+    "XIII,15": "Study Edition p.36/PDF61",
+    "XIII,16": "Study Edition p.36/PDF61",
+    "XIII,17": "Study Edition p.36/PDF61",
+    "XIII,18-34": "Study Edition p.36/PDF61",
+    "XIV,1-8": "Study Edition p.36/PDF61",
+    "XIV,9": "Study Edition p.36/PDF61",
+    "XIV,10": "Study Edition p.36/PDF61",
+    "XIV,11": "Study Edition p.36/PDF61",
+    "XIV,12": "Study Edition p.36/PDF61",
+    "XIV,13": "Study Edition p.36/PDF61",
+    "XIV,14": "Study Edition p.36/PDF61",
+    "XIV,15": "Study Edition p.36/PDF61",
+    "XIV,16": "Study Edition p.36/PDF61",
+    "XIV,17": "Study Edition p.36/PDF61",
+    "XIV,18-34": "Study Edition p.36/PDF61"
+  },
+  "duvidas": [
+    {
+      "id": "1QAPGEN-X-2-1",
+      "unidade": "X,2",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.188-189,353/PDF204-205,369; II p.894-895,939-940,1182,1184/PDF211-212,256-257,499,501. נחת e עולם: consultas no lote anterior, indicadas em N3.",
+      "motivo": "Ver nota corrente N1; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-X-8-1",
+      "unidade": "X,8",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.188-189,353/PDF204-205,369; II p.894-895,939-940,1182,1184/PDF211-212,256-257,499,501. נחת e עולם: consultas no lote anterior, indicadas em N3.",
+      "motivo": "Ver nota corrente N2; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-X-12-1",
+      "unidade": "X,12",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.188-189,353/PDF204-205,369; II p.894-895,939-940,1182,1184/PDF211-212,256-257,499,501. נחת e עולם: consultas no lote anterior, indicadas em N3.",
+      "motivo": "Ver nota corrente N3; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-X-12-2",
+      "unidade": "X,12",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.188-189,353/PDF204-205,369; II p.894-895,939-940,1182,1184/PDF211-212,256-257,499,501. נחת e עולם: consultas no lote anterior, indicadas em N3.",
+      "motivo": "Ver nota corrente N3; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-X-16-1",
+      "unidade": "X,16",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.188-189,353/PDF204-205,369; II p.894-895,939-940,1182,1184/PDF211-212,256-257,499,501. נחת e עולם: consultas no lote anterior, indicadas em N3.",
+      "motivo": "Ver nota corrente N6; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-X-16-2",
+      "unidade": "X,16",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.188-189,353/PDF204-205,369; II p.894-895,939-940,1182,1184/PDF211-212,256-257,499,501. נחת e עולם: consultas no lote anterior, indicadas em N3.",
+      "motivo": "Ver nota corrente N6; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-XI-12-1",
+      "unidade": "XI,12",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.140,338,597,626/PDF156,354,613,642; II p.1045,1080,1649-1650/PDF362,397,966-967.",
+      "motivo": "Ver nota corrente N3; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-XI-13-1",
+      "unidade": "XI,13",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.140,338,597,626/PDF156,354,613,642; II p.1045,1080,1649-1650/PDF362,397,966-967.",
+      "motivo": "Ver nota corrente N4; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-XI-14-1",
+      "unidade": "XI,14",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.140,338,597,626/PDF156,354,613,642; II p.1045,1080,1649-1650/PDF362,397,966-967.",
+      "motivo": "Ver nota corrente N5; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-XI-15-1",
+      "unidade": "XI,15",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.140,338,597,626/PDF156,354,613,642; II p.1045,1080,1649-1650/PDF362,397,966-967.",
+      "motivo": "Ver nota corrente N6; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-XI-17-1",
+      "unidade": "XI,17",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.140,338,597,626/PDF156,354,613,642; II p.1045,1080,1649-1650/PDF362,397,966-967.",
+      "motivo": "Ver nota corrente N7; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-XII-9-1",
+      "unidade": "XII,9",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.578,646-647/PDF594,662-663; II p.1262,1637/PDF579,954.",
+      "motivo": "Ver nota corrente N2; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-XII-15-1",
+      "unidade": "XII,15",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.578,646-647/PDF594,662-663; II p.1262,1637/PDF579,954.",
+      "motivo": "Ver nota corrente N7; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-XIII-11-1",
+      "unidade": "XIII,11",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.116,162,328/PDF132,178,344; II p.954-955,967-968,1034,1080,1099,1609,1613/PDF271-272,284-285,351,397,416,926,930.",
+      "motivo": "Ver nota corrente N3; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-XIII-11-2",
+      "unidade": "XIII,11",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.116,162,328/PDF132,178,344; II p.954-955,967-968,1034,1080,1099,1609,1613/PDF271-272,284-285,351,397,416,926,930.",
+      "motivo": "Ver nota corrente N3; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-XIII-12-1",
+      "unidade": "XIII,12",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.116,162,328/PDF132,178,344; II p.954-955,967-968,1034,1080,1099,1609,1613/PDF271-272,284-285,351,397,416,926,930.",
+      "motivo": "Ver nota corrente N3; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-XIII-13-1",
+      "unidade": "XIII,13",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.116,162,328/PDF132,178,344; II p.954-955,967-968,1034,1080,1099,1609,1613/PDF271-272,284-285,351,397,416,926,930.",
+      "motivo": "Ver nota corrente N4; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-XIII-13-2",
+      "unidade": "XIII,13",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.116,162,328/PDF132,178,344; II p.954-955,967-968,1034,1080,1099,1609,1613/PDF271-272,284-285,351,397,416,926,930.",
+      "motivo": "Ver nota corrente N4; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-XIII-14-1",
+      "unidade": "XIII,14",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.116,162,328/PDF132,178,344; II p.954-955,967-968,1034,1080,1099,1609,1613/PDF271-272,284-285,351,397,416,926,930.",
+      "motivo": "Ver nota corrente N5,N6; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-XIII-14-2",
+      "unidade": "XIII,14",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.116,162,328/PDF132,178,344; II p.954-955,967-968,1034,1080,1099,1609,1613/PDF271-272,284-285,351,397,416,926,930.",
+      "motivo": "Ver nota corrente N5,N6; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-XIII-14-3",
+      "unidade": "XIII,14",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.116,162,328/PDF132,178,344; II p.954-955,967-968,1034,1080,1099,1609,1613/PDF271-272,284-285,351,397,416,926,930.",
+      "motivo": "Ver nota corrente N5,N6; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-XIII-15-1",
+      "unidade": "XIII,15",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.116,162,328/PDF132,178,344; II p.954-955,967-968,1034,1080,1099,1609,1613/PDF271-272,284-285,351,397,416,926,930.",
+      "motivo": "Ver nota corrente N7; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-XIII-17-1",
+      "unidade": "XIII,17",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.116,162,328/PDF132,178,344; II p.954-955,967-968,1034,1080,1099,1609,1613/PDF271-272,284-285,351,397,416,926,930.",
+      "motivo": "Ver nota corrente N9; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-XIV-10-1",
+      "unidade": "XIV,10",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.99,472/PDF115,488; II p.927,1083,1330-1331,1460,1591/PDF244,400,647-648,777,908.",
+      "motivo": "Ver nota corrente N2; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-XIV-11-1",
+      "unidade": "XIV,11",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.99,472/PDF115,488; II p.927,1083,1330-1331,1460,1591/PDF244,400,647-648,777,908.",
+      "motivo": "Ver nota corrente N2,N3; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-XIV-11-2",
+      "unidade": "XIV,11",
+      "decisao": "fechar lexicalmente",
+      "paginas_abertas": "I p.99,472/PDF115,488; II p.927,1083,1330-1331,1460,1591/PDF244,400,647-648,777,908.",
+      "motivo": "Ver nota corrente N2,N3; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-XIV-14-1",
+      "unidade": "XIV,14",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.99,472/PDF115,488; II p.927,1083,1330-1331,1460,1591/PDF244,400,647-648,777,908.",
+      "motivo": "Ver nota corrente N5; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-XIV-15-1",
+      "unidade": "XIV,15",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.99,472/PDF115,488; II p.927,1083,1330-1331,1460,1591/PDF244,400,647-648,777,908.",
+      "motivo": "Ver nota corrente N5; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-XIV-16-1",
+      "unidade": "XIV,16",
+      "decisao": "manter com nota revista",
+      "paginas_abertas": "I p.99,472/PDF115,488; II p.927,1083,1330-1331,1460,1591/PDF244,400,647-648,777,908.",
+      "motivo": "Ver nota corrente N6; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-XIV-17-1",
+      "unidade": "XIV,17",
+      "decisao": "fechar lexicalmente",
+      "paginas_abertas": "I p.99,472/PDF115,488; II p.927,1083,1330-1331,1460,1591/PDF244,400,647-648,777,908.",
+      "motivo": "Ver nota corrente N6; a consulta documenta o termo ou sua família, sem resolver por si o contexto fragmentário. Busca da forma e bases sem afixos considerada; nenhuma grafia recebida alterada."
+    },
+    {
+      "id": "1QAPGEN-X-1-1",
+      "unidade": "X,1",
+      "decisao": "nova dúvida visível",
+      "paginas_abertas": "I p.188-189,353/PDF204-205,369; II p.894-895,939-940,1182,1184/PDF211-212,256-257,499,501. נחת e עולם: consultas no lote anterior, indicadas em N3.",
+      "motivo": "Alternativa morfológica/lexical explicitada em N1, sem fechamento pelo apoio."
+    },
+    {
+      "id": "1QAPGEN-XII-15-2",
+      "unidade": "XII,15",
+      "decisao": "nova dúvida visível",
+      "paginas_abertas": "I p.578,646-647/PDF594,662-663; II p.1262,1637/PDF579,954.",
+      "motivo": "Alternativa morfológica/lexical explicitada em N7, sem fechamento pelo apoio."
+    },
+    {
+      "id": "1QAPGEN-XIII-13-3",
+      "unidade": "XIII,13",
+      "decisao": "nova dúvida visível",
+      "paginas_abertas": "I p.116,162,328/PDF132,178,344; II p.954-955,967-968,1034,1080,1099,1609,1613/PDF271-272,284-285,351,397,416,926,930.",
+      "motivo": "Alternativa morfológica/lexical explicitada em N4, sem fechamento pelo apoio."
+    }
+  ],
+  "ordem_pendencias": {
+    "X,1": [
+      "1QAPGEN-X-1-1"
+    ],
+    "XII,15": [
+      "1QAPGEN-XII-15-1",
+      "1QAPGEN-XII-15-2"
+    ],
+    "XIII,13": [
+      "1QAPGEN-XIII-13-3",
+      "1QAPGEN-XIII-13-1",
+      "1QAPGEN-XIII-13-2"
+    ]
+  },
+  "novas_pendencias": {
+    "1QAPGEN-X-1-1": [
+      "N1"
+    ],
+    "1QAPGEN-XII-15-2": [
+      "N7"
+    ],
+    "1QAPGEN-XIII-13-3": [
+      "N4"
+    ]
+  },
+  "consultas": {
+    "X": "Imagens abertas em 09/12/2026: Jastrow I p.188-189,353/PDF204-205,369; II p.894-895,939-940,1182,1184/PDF211-212,256-257,499,501. נחת e עולם: consultas no lote anterior, indicadas em N3.\n\nNotas correntes indicam resultado, forma procurada e limites; referências históricas são identificadas como anteriores. OCR foi apenas localizador. Nenhuma retificação de original neste lote.",
+    "XI": "Imagens abertas em 09/12/2026: Jastrow I p.140,338,597,626/PDF156,354,613,642; II p.1045,1080,1649-1650/PDF362,397,966-967.\n\nNotas correntes indicam resultado, forma procurada e limites; referências históricas são identificadas como anteriores. OCR foi apenas localizador. Nenhuma retificação de original neste lote.",
+    "XII": "Imagens abertas em 09/12/2026: Jastrow I p.578,646-647/PDF594,662-663; II p.1262,1637/PDF579,954.\n\nNotas correntes indicam resultado, forma procurada e limites; referências históricas são identificadas como anteriores. OCR foi apenas localizador. Nenhuma retificação de original neste lote.",
+    "XIII": "Imagens abertas em 09/12/2026: Jastrow I p.116,162,328/PDF132,178,344; II p.954-955,967-968,1034,1080,1099,1609,1613/PDF271-272,284-285,351,397,416,926,930.\n\nNotas correntes indicam resultado, forma procurada e limites; referências históricas são identificadas como anteriores. OCR foi apenas localizador. Nenhuma retificação de original neste lote.",
+    "XIV": "Imagens abertas em 09/12/2026: Jastrow I p.99,472/PDF115,488; II p.927,1083,1330-1331,1460,1591/PDF244,400,647-648,777,908.\n\nNotas correntes indicam resultado, forma procurada e limites; referências históricas são identificadas como anteriores. OCR foi apenas localizador. Nenhuma retificação de original neste lote."
+  },
+  "conferencia_extra": {
+    "X": "Segunda passagem pelas imagens originais depois do registro das propostas. Apoio inglês somente nos segmentos X-XIV, PDF58,60,62, depois da análise aramaica. Ver relatório e recusadas.",
+    "XI": "Segunda passagem pelas imagens originais depois do registro das propostas. Apoio inglês somente nos segmentos X-XIV, PDF58,60,62, depois da análise aramaica. Ver relatório e recusadas.",
+    "XII": "Segunda passagem pelas imagens originais depois do registro das propostas. Apoio inglês somente nos segmentos X-XIV, PDF58,60,62, depois da análise aramaica. Ver relatório e recusadas.",
+    "XIII": "Segunda passagem pelas imagens originais depois do registro das propostas. Apoio inglês somente nos segmentos X-XIV, PDF58,60,62, depois da análise aramaica. Ver relatório e recusadas.",
+    "XIV": "Segunda passagem pelas imagens originais depois do registro das propostas. Apoio inglês somente nos segmentos X-XIV, PDF58,60,62, depois da análise aramaica. Ver relatório e recusadas."
+  }
+}

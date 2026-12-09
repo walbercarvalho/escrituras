@@ -29,3 +29,9 @@ Para Arpakhshad, Mitsrayin, Kenaan, Yefet, Gomer, Magog, Yawan, Tuval, Meshukh e
 ## N9, 17
 
 Títulos divinos preservados F10. Mareh, Jastrow II p. 834 / PDF 151; shamayin, II p. 1595 / PDF 912; Qaddisha, II p. 1315 / PDF 632, grande é adjetivo português. A fonte escreve אל עליון, El Elyon, não אלהא עליא: mantidas as formas gráficas já presentes no glossário para esses títulos, sem as trocar por Elaha/Ilaya. Família de superioridade consultada em Jastrow II p. 1082-1083 / PDF 399-400; essa consulta não vocaliza o original. El segue a entrada anterior do glossário, sem nova etimologia.
+
+## Revisão de 09/12/2026, lote X-XI-XII-XIII-XIV
+
+Imagens abertas em 09/12/2026: Jastrow I p.578,646-647/PDF594,662-663; II p.1262,1637/PDF579,954.
+
+Notas correntes indicam resultado, forma procurada e limites; referências históricas são identificadas como anteriores. OCR foi apenas localizador. Nenhuma retificação de original neste lote.

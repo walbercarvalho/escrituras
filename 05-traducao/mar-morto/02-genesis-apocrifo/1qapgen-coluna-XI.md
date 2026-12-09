@@ -4,7 +4,7 @@
 - Texto-base: transcrição aramaica da Study Edition, segunda edição, 1999, p. 34; PDF 59.
 - Fonte: 01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf.
 - Data: 06/12/2026.
-- Estado: rascunho conferido; revisão futura e aprovação de Walber pendentes.
+- Estado: rascunho revisto no lote X-XI-XII-XIII-XIV, 09/12/2026; dúvidas e aprovação filológica pendentes.
 - Unidade: 10 registros da coluna XI. Intervalos de lacuna e espaços não equivalem a linhas de conteúdo recuperado.
 - Convenções: original acima do português; [...] lacuna; [palavras] restauração editorial ou suplemento português, distinguido nas notas; [?] dúvida. vacat é espaço. Letras elevadas da edição são incorporadas à palavra correspondente, com explicação nas notas.
 - Análise anterior à tradução: [_trabalho/1qapgen-coluna-XI-analise.md](_trabalho/1qapgen-coluna-XI-analise.md). Consultas, rascunho independente e conferência na mesma pasta.
@@ -33,7 +33,7 @@
 
 … עליהא עדן בעליהון ובאנבהון וארעא כולהא מליא דתא ועשב ועבור אדין ברכת למרה
 
-[...] sobre ela, deleite [?] em suas folhas e em seus frutos; e a terra inteira cheia de vegetação, erva e cereal. Então abençoei a Mareh (מרה, Senhor de)
+[...] sobre ela, deleite [?] em suas folhas e em seus frutos; e a terra inteira cheia de vegetação e erva e cereal. Então abençoei a Mareh (מרה, Senhor de)
 
 **XI,13**
 
@@ -57,7 +57,7 @@ todos os praticantes de violência e perversidade e mentira; e livrou [...] por 
 
 … ארעא ושלט בכולהון …יהא ובמדבריהא ובטוריהא ובכול די בהון והא אנה
 
-[...] terra, e governa sobre todos [...] seus desertos e suas montanhas e tudo que neles [está]. E eis, eu
+[...] terra, e governa sobre todos [...] e sobre seus desertos e sobre suas montanhas e sobre tudo que neles [está]. E eis, eu
 
 **XI,17**
 
@@ -73,38 +73,38 @@ dou a ti e a teus filhos tudo como alimento, com [?] as verduras e a erva da ter
 
 ## Notas da coluna
 
-### N1: XI,1-10
+### N1: 1-10
 
 תיבותא em 1 inclui yod elevada no PDF 59; não é letra perdida no fim de X. À porta da arca, sem localização acrescentada. 2-10: intervalo sem palavras traduzíveis.
 
-### N2: XI,11
+### N2: 11
 
 [אדין אנה] tem restauração parcial de eu, representada por [Então eu]. Saí e andei são dois perfeitos distintos. Comprimento e largura não autorizam reconstruir itinerário perdido.
 
-### N3: XI,12
+### N3: 12
 
-עליהא, sobre ela, não identifica antecedente perdido. עדן: deleite [?], família de prazer, Jastrow II p. 1045 / PDF 362; a construção nominal com folhas/frutos continua fragmentária. עלא, folha, Jastrow II p. 1080 / PDF 397, consulta anterior da família; não interpretar todos os על como preposição. דתא, עשב, עבור: vegetação, erva, cereal, três termos mantidos. Mareh com complemento perdido permanece incompleto na passagem seguinte.
+עליהא, sobre ela, não identifica antecedente. עדן conserva deleite [?]: Jastrow II p.1045/PDF362, aberto em imagem em 09/12/2026, documenta prazer/deleite e formas verbais, mas não fecha a função nesta frase cortada. על, folhagem/folha, II p.1080/PDF397, também aberto: não converter todo על em preposição. Os sufixos plurais de folhas e frutos não foram transformados em singular para resolver referentes. דתא ועשב ועבור mantém três termos: vegetação e erva e cereal, com os dois e. Mareh conserva complemento interrompido.
 
-### N4: XI,13
+### N4: 13
 
-ותבת foi conservado voltei [?], mas também pode ser advérbio verbal de repetição, voltei a/novamente. Jastrow II p. 1649-1650 / PDF 966-967, תוב, retornar e novamente. O inglês expressa voltei a abençoar; não se afirmou deslocamento geográfico. Orações nominais ele [é] e a ele o louvor não foram fundidas. Removeu e destruiu conservados como dois verbos.
+ותבת continua voltei [?], com novamente/voltei a como alternativa de repetição. Jastrow II p.1649-1650/PDF966-967, imagens abertas em 09/12/2026, documenta retorno e uso adverbial; a forma verbal com ת não autoriza simplesmente apagá-la nem comprova deslocamento. O apoio adota repetição. Ele [é] e a ele o louvor permanecem orações distintas; removeu e destruiu, dois predicados.
 
-### N5: XI,14
+### N5: 14
 
-בדילה: por causa dele [?]. O referente está perdido: pode remeter a Noach ou outro antecedente; o inglês também deixa pronome. Não se resolveu a referência por doutrina. רשעא, perversidade, segue Jastrow II p. 1501 / PDF 818; o verbo livrar não apaga os três grupos de conduta.
+בדילה conserva por causa dele [?]. בדיל, por causa de, está documentado em Jastrow I p.140/PDF156, imagem aberta em 09/12/2026; a consulta não identifica o antecedente nem resolve por si a referência masculina/feminina do sufixo na escrita recebida. Mantida a proposta, com dele/dela como reserva para o referente perdido. Não se escolheram Noach ou a terra por memória da narrativa. Os três nomes de conduta e as conjunções permanecem. A referência anterior a רשעא não foi reaberta.
 
-### N6: XI,15-16
+### N6: 15-16
 
-להון כואתך: serão como tu [?], futuro/contexto e forma pronominal ainda discutíveis. Jastrow I p. 626 / PDF 642, כוות, como/semelhante a, documenta a família, não toda a sequência qumrânica. [Estou] é suplemento português. Correção no lote XV-XVII: להון é forma futura de ser, comparável ao mesmo verbo em XV,9; retirados os colchetes indevidos de serão. A forma verbal está conservada, embora a construção completa continue em revisão. שלט em 16 foi entendido como imperativo governa; objeto preservado sem completar a palavra rompida antes de desertos.
+להון é forma verbal da família הוי, não combinação de preposição e pronome. A análise antiga estava defasada. Serão como tu [?] continua proposta, sem reduzir toda forma prefixada com ל a futuro inequívoco: modalidade e oração relativa também exigem o contexto. Jastrow I p.338/PDF354, הוי, e p.626/PDF642, כוות, imagens abertas em 09/12/2026, documentam as famílias, não toda a sintaxe qumrânica. [Estou] é suplemento de oração nominal. אל תדחל é proibição com imperfeito, não forma morfológica de imperativo. Em 16, governa conserva a interpretação de ordem. Repostos o e e os três complementos com ב: e sobre seus desertos e sobre suas montanhas e sobre tudo. A palavra rompida antes deles não foi completada.
 
-### N7: XI,17-24
+### N7: 17-24
 
-בירקא: com [?] as verduras, podendo admitir leitura comparativa/locativa ou alimento entre vegetação; a frase perdida impede fixar o alcance. O apoio adota comer das verduras, sem validar automaticamente a sintaxe. Mas nenhum sangue comereis mantém a proibição absoluta, sem harmonização. Vosso terror e vosso temor ficam sem verbo, que não foi recomposto. 18-24: intervalo de lacuna na imagem, recuperado como registro onde o agrupamento preliminar tinha texto vazio.
+בירקא mantém com [?] as verduras: ב admite ligação instrumental, locativa ou comparativa, que o trecho não fecha. Jastrow I p.597/PDF613, ירק, imagem aberta em 09/12/2026, documenta a família de verde/verduras; não decide a preposição. A página I p.136/PDF152, vista na procura do prefixo ב, contém outras entradas e não foi usada como prova gramatical. O apoio come das verduras, sem autoridade para fechar a sintaxe. כול דם לא תאכלון conserva nenhum sangue comereis, segunda pessoa plural. Vosso terror e vosso temor mantêm os dois sufixos e nenhum verbo suprido. 18-24 permanece lacuna.
 
-### N8: XI,1-24
+### N8: 1-24
 
 06/12/2026. Imagem aramaica p. 34 / PDF 59 relida, com yod elevada de 1. Apoio p. 35 / PDF 60, segmento XI, aberto após o rascunho independente. Verificadas fronteiras de linhas e intervalos. Sem colação com outro testemunho; o discurso não foi completado por memória de Gênesis.
 
 ## Termos enviados ao glossário
 
-Ver GLOSSARIO.md para as propostas deste lote, suas páginas e limites. Formas ainda sujeitas à revisão filológica.
+Ver GLOSSARIO.md, revisão de 09/12/2026, lote X-XI-XII-XIII-XIV. [Relatório](_trabalho/revisao/lote-X-XI-XII-XIII-XIV/RELATORIO.md). Nomes continuam propostas.

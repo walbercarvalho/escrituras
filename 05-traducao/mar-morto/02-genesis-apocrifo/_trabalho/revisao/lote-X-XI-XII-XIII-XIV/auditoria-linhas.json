@@ -1,0 +1,735 @@
+[
+  {
+    "unidade": "X,1",
+    "original": "רבא vacat באדין … כולא די בני מן …[…]",
+    "portugues": "grande. Então [...] tudo que os filhos de [?] [...]",
+    "analise": "רבא é adjetivo grande, referente perdido; באדין, então; כולא, tudo; די relativo. בני permite filhos de/meus filhos e מן introduz relação truncada. A escolha filhos de agora tem [?], sem reconstruir oração. N1.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,2",
+    "original": "לנוח …[…]",
+    "portugues": "a Noach [?] [...]",
+    "analise": "לנוח: a Noach, nome próprio, ou infinitivo repousar da família נוח; referente perdido exige nota.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,3",
+    "original": "בליליא …[…]",
+    "portugues": "de noite [...]",
+    "analise": "בליליא: de/noite, nome enfático com preposição ב. Não determinar uma noite histórica pela narrativa conhecida.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,4-7",
+    "original": "…[…]",
+    "portugues": "[...]",
+    "analise": "4-7: intervalo de vestígios sem palavra traduzível.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,8",
+    "original": "… והללו ושבחו …",
+    "portugues": "[...] e louvai e exaltai [?] [...]",
+    "analise": "והללו ושבחו: dois ו e formas masculinas plurais de הלל e שבח, imperativos ou perfeitos de terceira pessoa. Louvai e exaltai [?] é hipótese pelo כולכון de 9, sem excluir passado. Dois predicados conservados.",
+    "conjuncoes_conferidas": [
+      "והללו",
+      "ושבחו"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,9",
+    "original": "… כולכון למרכון …",
+    "portugues": "[...] todos vós, ao vosso Mareh (מרכון, Senhor de vós) [...]",
+    "analise": "כולכון למרכון: todos vós, ao vosso Senhor, מר com sufixo plural. Título divino terá forma do glossário, sufixo expresso em português.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,10",
+    "original": "למלך כול עלמיא לעלם ולעד עד כול עלמים vacat",
+    "portugues": "ao Melekh (מלך, Rei) de todas as eternidades, para sempre e perpetuamente, até todas as eternidades.",
+    "analise": "למלך כול עלמיא לעלם ולעד עד כול עלמים: ao Rei de todas as eternidades, repetição de duração; מלך é título preservado Melekh. Não eliminar dupla construção até/para sempre.",
+    "conjuncoes_conferidas": [
+      "ולעד"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,11",
+    "original": "באדין … ונסב מן …",
+    "portugues": "Então [...] e tomou de [...]",
+    "analise": "באדין ונסב מן: então e tomou de, נסב Peal perfeito3; sujeito e objeto não conservados.",
+    "conjuncoes_conferidas": [
+      "ונסב"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,12",
+    "original": "…[…]תבותא נחת חד מן טורי הוררט ונור עלמא",
+    "portugues": "[...] a arca desceu [?] [sobre] um dos montes de Hurarat (Ararate), e fogo eterno [?]",
+    "analise": "תבותא, arca; נחת, família de descer, proposta desceu [?], com pessoa/concordância e sintaxe abertas. חד מן טורי הוררט, um dos montes de Hurarat; [sobre] supre ligação. ונור עלמא, ו e construto de fogo com mundo/eternidade, mantém fogo eterno [?].",
+    "conjuncoes_conferidas": [
+      "ונור"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,13",
+    "original": "…[… ]ועל כול ארעא כולהא כפרת …",
+    "portugues": "[...] e por toda a terra inteira fiz expiação [...]",
+    "analise": "ועל כול ארעא כולהא כפרת: e por toda a terra inteira fiz expiação, כפר perfeito1. Preserve redundância toda/inteira.",
+    "conjuncoes_conferidas": [
+      "ועל"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,14",
+    "original": "[…]… לקדמין …[…]… ותרבא על נורא אקטרת ותניאנא …",
+    "portugues": "[...] primeiro [...] e a gordura sobre o fogo fiz fumegar; e, segundo, [...]",
+    "analise": "לקדמין, primeiro; ותרבא על נורא אקטרת, ו, gordura, על sobre o fogo e causativo de primeira pessoa, fiz fumegar. ותניאנא, e segundo, conservando a grafia da fonte. Não há verbo pendurar. A inserção de לאיסוד pertence a 15.",
+    "conjuncoes_conferidas": [
+      "ותרבא",
+      "ותניאנא"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,15",
+    "original": "… דמהון לאיסוד מדבחא … וכול בשרהון על מדבחא אקטרת ותליתי לבני שפנינא",
+    "portugues": "[...] o sangue deles, à base do altar [...] e toda a carne deles sobre o altar fiz fumegar; e, terceiro, para os filhotes de rolas",
+    "analise": "דמהון, sangue com sufixo deles; לאיסוד מדבחא, à base do altar; וכול בשרהון, e toda a carne deles, coletivo. על מדבחא אקטרת, sobre o altar fiz fumegar; ותליתי לבני שפנינא, e terceiro para os filhotes de rolas. ל conservada, sem criar número ou verbo perdido.",
+    "conjuncoes_conferidas": [
+      "וכול",
+      "ותליתי"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,16",
+    "original": "… על מדבחא קרבנא …הון עליה יהבת סולת נשיפא פילא במשח עם לבונא למנחא",
+    "portugues": "[...] sobre o altar, oferta [...] deles; sobre ela pus farinha fina, pura [?], misturada [?] com óleo, junto com incenso, como oferta de alimento,",
+    "analise": "על מדבחא קרבנא, sobre o altar, oferta; …הון, fim de forma com sufixo deles não reconstruída. עליה יהבת, sobre ela pus, perfeito de primeira pessoa com sufixo de terceira pessoa. סולת נשיפא פילא במשח, farinha fina, pura [?], misturada [?] com óleo: as duas qualificações não têm identificação exata demonstrada. עם לבונא למנחא, junto com incenso, como oferta de alimento. N6.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,17",
+    "original": "… בכלהון מלחא הוית יהב ורח מקטורתי ל[ש]מיא סלק vacat",
+    "portugues": "[...] em todos eles sal eu punha, e o aroma da minha queima a [shamayin] ([ש]מיא, céus) subiu.",
+    "analise": "בכלהון מלחא הוית יהב: em todos eles sal eu estava dando, perífrase1; ורח מקטורתי לשמיא סלק: aroma de minha queima aos céus subiu, סלק perfeito3; shin parcialmente restaurado.",
+    "conjuncoes_conferidas": [
+      "ורח"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,18",
+    "original": "באדין עליא …[…]",
+    "portugues": "Então Ilaya (עליא, Altíssimo) [...]",
+    "analise": "באדין עליא: então Ilaya; verbo perdido. Yod pequeno da extração pertence a תיבותא em XI,1, não a esta linha.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "XI,1",
+    "original": "[…] אנה נוח הוית בתרע תיבותא …",
+    "portugues": "[...] eu, Noach, estava à porta da arca [...]",
+    "analise": "אנה נוח הוית בתרע תיבותא: eu Noach estava à porta da arca; תיבותא inclui yod elevado em PDF 59. Não deixar a letra no fim de X.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XI,2-10",
+    "original": "[…]…[…]",
+    "portugues": "[...]",
+    "analise": "2-10: intervalo sem palavra traduzível, não nove versos recompostos.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XI,11",
+    "original": "[אדין אנ]ה נוח נפקת והלכת בארעא לאורכהא ולפותיהא […]",
+    "portugues": "[Então eu], Noach, saí e andei pela terra, por seu comprimento e por sua largura [...]",
+    "analise": "[אדין אנה] נוח נפקת והלכת: então eu parcialmente restaurado, Noach saí e andei, dois perfeitos1; בארעא לאורכהא ולפותיהא: na terra por comprimento/largura. Não completar viagem específica.",
+    "conjuncoes_conferidas": [
+      "והלכת",
+      "ולפותיהא"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XI,12",
+    "original": "… עליהא עדן בעליהון ובאנבהון וארעא כולהא מליא דתא ועשב ועבור אדין ברכת למרה",
+    "portugues": "[...] sobre ela, deleite [?] em suas folhas e em seus frutos; e a terra inteira cheia de vegetação e erva e cereal. Então abençoei a Mareh (מרה, Senhor de)",
+    "analise": "עליהא, sobre ela, sufixo singular; עדן, deleite [?] ou forma verbal; בעליהון ובאנבהון, ב repetido e sufixos plurais, folhas/frutos deles, referentes perdidos. וארעא כולהא מליא דתא ועשב ועבור, terra inteira cheia de vegetação e erva e cereal, três ו preservados no conjunto. אדין ברכת למרה, então abençoei, primeira pessoa Pael, título com complemento interrompido.",
+    "conjuncoes_conferidas": [
+      "ובאנבהון",
+      "וארעא",
+      "ועשב",
+      "ועבור"
+    ],
+    "quantidade_e_portugues": 4,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XI,13",
+    "original": "[…]… לעלם הוא ולה תשבחתא ותבת וברכת די רחם על ארעא ודי אעדי ואבד מנהא",
+    "portugues": "[...] para sempre ele [é], e a ele o louvor; e voltei [?] e abençoei, porque teve compaixão da terra e porque removeu e destruiu dela",
+    "analise": "לעלם הוא ולה תשבחתא: eternamente ele, e a ele o louvor, orações nominais sem verbo; ותבת וברכת: voltei e abençoei, תוב perfeito1; רחם על ארעא: teve compaixão da terra; אעדי ואבד: removeu e destruiu, temas causativos.",
+    "conjuncoes_conferidas": [
+      "ולה",
+      "ותבת",
+      "וברכת",
+      "ודי",
+      "ואבד"
+    ],
+    "quantidade_e_portugues": 5,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XI,14",
+    "original": "כול עבדי חמסא ורשעא ושקרא ופלט … בדילה vacat",
+    "portugues": "todos os praticantes de violência e perversidade e mentira; e livrou [...] por causa dele [?].",
+    "analise": "כול עבדי חמסא ורשעא ושקרא: todos os praticantes de violência, perversidade e mentira; ופלט...בדילה: livrou por causa dele, referente não nomeado por memória.",
+    "conjuncoes_conferidas": [
+      "ורשעא",
+      "ושקרא",
+      "ופלט"
+    ],
+    "quantidade_e_portugues": 3,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XI,15",
+    "original": "… מלל עמי ולי אמר אל תדחל יא נוח עמך אנה ועם בניך די להון כואתך לעלמים",
+    "portugues": "[...] falou comigo e a mim disse: “Não temas, ó Noach; contigo [estou] eu, e com teus filhos que serão como tu [?], para as eternidades.",
+    "analise": "מלל עמי ולי אמר, falou comigo e a mim disse, com ו e complementos distintos. אל תדחל, proibição por imperfeito de segunda pessoa. יא נוח, vocativo. עמך אנה ועם בניך, contigo eu e com teus filhos, sem cópula verbal; [estou] suplemento. די להון כואתך, relativo, forma de הוי com prefixo ל e como tu, serão como tu [?]; não analisar להון como a eles. Valor modal/futuro depende do contexto. לעלמים, para as eternidades.",
+    "conjuncoes_conferidas": [
+      "ולי",
+      "ועם"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XI,16",
+    "original": "… ארעא ושלט בכולהון …יהא ובמדבריהא ובטוריהא ובכול די בהון והא אנה",
+    "portugues": "[...] terra, e governa sobre todos [...] e sobre seus desertos e sobre suas montanhas e sobre tudo que neles [está]. E eis, eu",
+    "analise": "ארעא ושלט בכולהון, terra e governa sobre todos, ordem contextual. …יהא é fim de palavra perdida. ובמדבריהא ובטוריהא ובכול די בהון: três ו/ב, e sobre seus desertos e sobre suas montanhas e sobre tudo que neles [está]. והא אנה, e eis, eu, continua em 17. Sufixos não se confundem com novo sujeito.",
+    "conjuncoes_conferidas": [
+      "ושלט",
+      "ובמדבריהא",
+      "ובטוריהא",
+      "ובכול",
+      "והא"
+    ],
+    "quantidade_e_portugues": 5,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XI,17",
+    "original": "יהב לך ולבניך כולא למאכל בירקא ועשבא די ארעא ברם כול דם לא תאכלון אימתכון ודחלתכון",
+    "portugues": "dou a ti e a teus filhos tudo como alimento, com [?] as verduras e a erva da terra. Mas nenhum sangue comereis. Vosso terror e vosso temor",
+    "analise": "יהב לך ולבניך כולא למאכל: dou a ti e teus filhos tudo para alimento; בירקא ועשבא: com verduras/como verduras e erva, ב ambíguo; ברם כול דם לא תאכלון: mas nenhum sangue comereis, segunda pessoa plural; אימתכון ודחלתכון: vosso terror/vosso temor, não completar verbo da sequência.",
+    "conjuncoes_conferidas": [
+      "ולבניך",
+      "ועשבא",
+      "ודחלתכון"
+    ],
+    "quantidade_e_portugues": 3,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XI,18-24",
+    "original": "[…]…",
+    "portugues": "[...]",
+    "analise": "18-24: intervalo final de lacuna, explicitado na imagem mesmo sem texto no agrupamento preliminar.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XII,1",
+    "original": "[…]…[…]… והואת לי לאת בעננה ולמ…",
+    "portugues": "[...] e foi para mim como sinal na nuvem, e [...]",
+    "analise": "והואת לי לאת בעננה: foi para mim sinal na nuvem; ולמ... preposição de palavra perdida, não completar arco pela narrativa conhecida.",
+    "conjuncoes_conferidas": [
+      "והואת",
+      "ולמ…"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XII,2",
+    "original": "[…]… [א]רעא",
+    "portugues": "[...] [terra]",
+    "analise": "[א]רעא: terra, aleph restaurado; indicar restauração parcial em português.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XII,3",
+    "original": "[…]… אתחזיאת לי",
+    "portugues": "[...] apareceu-me",
+    "analise": "אתחזיאת לי: apareceu a mim, perfeito reflexivo de חזה, terceira pessoa feminina; sujeito perdido.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XII,4-5",
+    "original": "[…]…",
+    "portugues": "[...]",
+    "analise": "4-5: vestígios, sem palavra.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XII,6",
+    "original": "[…]. vacat",
+    "portugues": "[...]",
+    "analise": "6: vestígios e vacat, sem palavra.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XII,7",
+    "original": "[…]…",
+    "portugues": "[...]",
+    "analise": "7: vestígios sem palavra.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XII,8",
+    "original": "[…]… בטורי הוררט ומן בתר כן נחתת לשפולי טורא דן אנה ובני ובני בני",
+    "portugues": "[...] nos montes de Hurarat. E depois disso desci para as partes baixas desta montanha, eu e meus filhos e os filhos de meus filhos.",
+    "analise": "בטורי הוררט: nos montes de Hurarat; ומן בתר כן נחתת: depois disso desci, perfeito1; לשפולי טורא דן: para partes baixas desta montanha; אנה ובני ובני בני: eu, filhos, filhos dos filhos, sem fundir gerações.",
+    "conjuncoes_conferidas": [
+      "ומן",
+      "ובני",
+      "ובני"
+    ],
+    "quantidade_e_portugues": 3,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XII,9",
+    "original": "[…] ארו צדיתא הואת שגיא בארעא ויל[ידו ]ל[… ב]נן מן בתר מבולא",
+    "portugues": "[...] Eis, a desolação era grande na terra, e [nasceram] [...] [filhas] [?] depois do dilúvio.",
+    "analise": "ארו, eis; צדיתא הואת שגיא בארעא, a desolação era grande na terra, com הואת finito feminino, sem colchetes de suplemento. ויל[ידו ]ל[… ב]נן, verbo de nascimento parcialmente restaurado e ligação perdida; proposta passiva [nasceram] [...] [filhas] [?], comparável a יליד de 10, sem fechar voz e nexo. מן בתר מבולא, depois do dilúvio.",
+    "conjuncoes_conferidas": [
+      "ויל[ידו ]"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XII,10",
+    "original": "[לשם ברי ]רבא יליד לה בר לקדמין ארפכשד תרתין שנין בתר מבולא [והוו]א כול בני שם כולהון",
+    "portugues": "[A Shem (Sem), meu filho] maior, nasceu-lhe primeiro um filho, Arpakhshad (Arfaxade), dois anos depois do dilúvio; [e eram] todos os filhos de Shem, todos eles:",
+    "analise": "[לשם ברי] רבא, a Shem meu filho maior, dativo inicial restaurado; יליד לה בר לקדמין, nasceu-lhe primeiro um filho, com לה preservado. ארפכשד, nome próprio; תרתין שנין בתר מבולא, dois anos depois do dilúvio. [והוו]א é a grafia recebida no início da enumeração coletiva; não substituí-la por [והוא] ou alterar o original. כול בני שם כולהון, todos os filhos de Shem, todos eles.",
+    "conjuncoes_conferidas": [
+      "[והוו]א"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XII,11",
+    "original": "[עילם ואש]ור ארפכשד לוד וארם ובנן נקבן חמש vacat ו[בני חם כוש ומצרי]ן ופוט וכנען ובנן",
+    "portugues": "[Elam (Elão) e Ashur (Assur)], Arpakhshad, Lud (Lude) e Aram (Arã), e cinco filhas femininas. [E os filhos de Cham (Cam): Kush (Cuxe) e Mitsrayin (Egito)], e Put (Pute) e Kenaan (Canaã), e filhas",
+    "analise": "[עילם ואש]ור ארפכשד לוד וארם: lista de cinco nomes masculinos, primeiros restaurados no todo ou em parte; ובנן נקבן חמש: cinco filhas femininas, não filhos; [בני חם כוש ומצרי]ן ופוט וכנען: filhos de Cham, parcialmente restaurados, mais nomes conservados.",
+    "conjuncoes_conferidas": [
+      "[ואש]ור",
+      "וארם",
+      "ובנן",
+      "ו[בני",
+      "[ומצרי]ן",
+      "ופוט",
+      "וכנען",
+      "ובנן"
+    ],
+    "quantidade_e_portugues": 8,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XII,12",
+    "original": "נקבן שבע vacat ובנ[י] יפת גומר ומגוג ומדי ויואן ותובל ומשוך ותירס ובנן נקבן ארבע vacat",
+    "portugues": "femininas, sete. E os [filhos] de Yefet (Jafé): Gomer (Gômer), e Magog (Magogue), e Madai (Madai), e Yawan (Javã), e Tuval (Tubal), e Meshukh (Meseque) e Tiras (Tiras), e quatro filhas femininas.",
+    "analise": "נקבן שבע continua as sete filhas femininas de 11. ובנ[י] יפת, e os filhos de Yefet, yod restaurado; Gomer sem ו próprio, seguido de ומגוג ומדי ויואן ותובל ומשוך ותירס, cada ו com e. ובנן נקבן ארבע, e quatro filhas femininas. Oito conjunções nesta linha, sem alteração de nomes.",
+    "conjuncoes_conferidas": [
+      "ובנ[י]",
+      "ומגוג",
+      "ומדי",
+      "ויואן",
+      "ותובל",
+      "ומשוך",
+      "ותירס",
+      "ובנן"
+    ],
+    "quantidade_e_portugues": 8,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XII,13",
+    "original": "[ו]שרית אנה ובני כולהון למפלח בארעא ונצבת כרם רב בלובר טורא ולשנין ארבע עבד לי חמר",
+    "portugues": "[E] comecei, eu e todos os meus filhos, a trabalhar na terra, e plantei uma grande vinha em Lubar, a montanha; e após quatro anos produziu-me vinho.",
+    "analise": "[ו]שרית אנה ובני למפלח בארעא: e comecei eu e filhos a trabalhar na terra; ונצבת כרם רב בלובר טורא: plantei vinha grande em Lubar, a montanha; ולשנין ארבע עבד לי חמר: após quatro anos produziu vinho para mim. Não fixar localização moderna do topônimo sem evidência.",
+    "conjuncoes_conferidas": [
+      "[ו]שרית",
+      "ובני",
+      "ונצבת",
+      "ולשנין"
+    ],
+    "quantidade_e_portugues": 4,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XII,14",
+    "original": "… כול … vacat וכדי … רגלא קדמיא ביום חד לרגלא קדמיא די בחודשא",
+    "portugues": "[...] todo [...] e quando [...] a primeira festa, no dia um da primeira festa que [é] no mês [...]",
+    "analise": "כול וכדי...רגלא קדמיא ביום חד לרגלא קדמיא די בחודשא: fragmentos, festa primeira, dia um da primeira festa no mês. Não identificar automaticamente Pessach ou mês por um calendário externo.",
+    "conjuncoes_conferidas": [
+      "וכדי"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XII,15",
+    "original": "[…]… די כרמי כומרא דן פתחת ושרית למשתיה ביום חד לשתא חמישיתא",
+    "portugues": "[...] de minha vinha este jarro [?] abri, e comecei a bebê-lo [?] no dia um do quinto ano.",
+    "analise": "די כרמי, de minha vinha; כומרא דן, este jarro [?], vocábulo exato não confirmado. פתחת, perfeito de primeira pessoa, abri. ושרית למשתיה, e comecei a beber; proposta com objeto ה, bebê-lo [?], considerando também grafia ampliada de infinitivo. ביום חד לשתא חמישיתא, no dia um do quinto ano. A yod elevada já está na transcrição recebida, sem retificação nova.",
+    "conjuncoes_conferidas": [
+      "ושרית"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XII,16",
+    "original": "[…]… ביומא דן קרית לבני ולבני בני ולנשי כולנא ולבנתהון ואתכנשנא כחדא ואזלנא",
+    "portugues": "[...] naquele dia convoquei meus filhos e os filhos de meus filhos, e as mulheres de todos nós, e as filhas deles. E reunimo-nos juntos e fomos",
+    "analise": "ביומא דן קרית לבני ולבני בני ולנשי כולנא ולבנתהון: nesse dia convoquei filhos, netos, mulheres de todos nós e filhas deles; ואתכנשנא כחדא ואזלנא: reunimo-nos juntos e fomos, perfeitos1plural. Não converter filhas deles em esposas dos filhos.",
+    "conjuncoes_conferidas": [
+      "ולבני",
+      "ולנשי",
+      "ולבנתהון",
+      "ואתכנשנא",
+      "ואזלנא"
+    ],
+    "quantidade_e_portugues": 5,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XII,17",
+    "original": "[…]…א והוית מברך למרה שמיא לאל עליון לקדישא רבא די פלטנא מן אבדנא",
+    "portugues": "[...] e eu abençoava a Mareh (מרה, Senhor de) shamayin (שמיא, céus), a El (אל, Deus) Elyon (עליון, Altíssimo), a Qaddisha (קדישא, Santo) grande, que nos livrou da destruição.",
+    "analise": "והוית מברך למרה שמיא לאל עליון לקדישא רבא: eu abençoava Senhor dos céus, El Elyon, Santo grande; títulos preservados F10, El/Elyon seguem glossário existente, não forçar Ilaya quando a grafia é עליון. די פלטנא מן אבדנא: que nos livrou da destruição, sufixo1plural.",
+    "conjuncoes_conferidas": [
+      "והוית"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XII,18-35",
+    "original": "[…]…[…]",
+    "portugues": "[...]",
+    "analise": "18-35: intervalo sem palavras traduzíveis.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XIII,1-7",
+    "original": "…[…]",
+    "portugues": "[...]",
+    "analise": "1-7: intervalo sem palavra traduzível.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XIII,8",
+    "original": "[…]… וחיות ברא … ורחש יבישתא …",
+    "portugues": "[...] e animais do campo [...] e rastejantes da terra seca [...]",
+    "analise": "וחיות ברא ורחש יבישתא: e animais do campo e rastejantes do solo seco, lista em fragmentos; não inventar verbo nem simbolismo.",
+    "conjuncoes_conferidas": [
+      "וחיות",
+      "ורחש"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XIII,9",
+    "original": "[…] אבניא וחספיא הווא קצין ונסבין להון מנה חזה הוית לדהביא ולכס[פי]א",
+    "portugues": "[...] pedras e cacos, estavam cortando e tomando para si dela; eu via o ouro e a [prata],",
+    "analise": "אבניא וחספיא, pedras e cacos; הווא קצין ונסבין, auxiliar graficamente singular com particípios plurais, predicação passada traduzida estavam cortando e tomando, sem afirmar auxiliar plural. להון מנה, para si dela, dois sufixos. חזה הוית, particípio e auxiliar de primeira pessoa, eu via; לדהביא ולכס[פי]א, objetos, ouro e prata parcialmente restaurada.",
+    "conjuncoes_conferidas": [
+      "וחספיא",
+      "ונסבין",
+      "ולכס[פי]א"
+    ],
+    "quantidade_e_portugues": 3,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XIII,10",
+    "original": "[…] פרזלא ולאילניא כולהון קצין ונסבין להון מנה חזה הוית לשמשא ולשהרא",
+    "portugues": "[...] o ferro e todas as árvores cortavam e tomavam para si dela; eu via o sol e a lua,",
+    "analise": "פרזלא ולאילניא כולהון, ferro e todas as árvores; קצין ונסבין להון מנה, particípios plurais e e com para si dela. חזה הוית, particípio de ver com perfeito de primeira pessoa de הוי, eu via, não simples perfeito vi. לשמשא ולשהרא, objetos sol e lua com ו preservado.",
+    "conjuncoes_conferidas": [
+      "ולאילניא",
+      "ונסבין",
+      "ולשהרא"
+    ],
+    "quantidade_e_portugues": 3,
+    "evidencia": "Study Edition p.34/PDF59"
+  },
+  {
+    "unidade": "XIII,11",
+    "original": "ולכוכביא קצין ונסבין להון מנה חזה הוית עד די אסיפוהי שרץ ארעא ושרץ מיא וסף",
+    "portugues": "e as estrelas cortavam e tomavam para si dela. Eu via até que o consumiram [?] os rastejantes da terra e os rastejantes da água, e cessou [?]",
+    "analise": "ולכוכביא קצין ונסבין...: estrelas, cortam e tomam para si dela; חזה הוית עד די אסיפוהי: estava vendo até que o consumiram/reuniram, אסף/sוף e sufixo a consultar; שרץ ארעא ושרץ מיא וסף: seres da terra e água, e cessou/fim/junco, leitura incerta.",
+    "conjuncoes_conferidas": [
+      "ולכוכביא",
+      "ונסבין",
+      "ושרץ",
+      "וסף"
+    ],
+    "quantidade_e_portugues": 4,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XIII,12",
+    "original": "מיא וסף vacat",
+    "portugues": "a água e cessou [?].",
+    "analise": "מיא וסף: água e fim/cessou/junco, repete fim da linha anterior; não eliminar aparente repetição.",
+    "conjuncoes_conferidas": [
+      "וסף"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XIII,13",
+    "original": "ואתפנית למחזה זיתא וארו הא זיתא גבר ברומא ושען שגיאן ועוב עופיאן שגיאן … הא",
+    "portugues": "E voltei-me para ver uma oliveira; e eis, eis [?], a oliveira cresceu em altura, e muitas horas [?], e espessura de muitos ramos [?] [...] eis,",
+    "analise": "ואתפנית למחזה זיתא, ו e reflexivo de primeira pessoa, voltei-me para ver oliveira. וארו הא זיתא, ו, eis e הא, segundo eis [?] ou demonstrativo esta. גבר ברומא, cresceu em altura; ושען שגיאן, e muitas horas [?], não apoios/raízes como análise corrente; ועוב עופיאן שגיאן, e espessura de muitos ramos [?]. הא final, eis, preservado. N4.",
+    "conjuncoes_conferidas": [
+      "ואתפנית",
+      "וארו",
+      "ושען",
+      "ועוב"
+    ],
+    "quantidade_e_portugues": 4,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XIII,14",
+    "original": "אנ[ב]ין ברב … ומתחזה בהן מתבונך הוית בזיתא דן וארו משגית עלוהי …",
+    "portugues": "[frutos] em abundância [...] e aparecia neles [?]. Eu contemplava [?] esta oliveira, e eis, abundância [?] de sua folhagem [...]",
+    "analise": "אנ[ב]ין ברב, frutos em abundância, bet restaurado. ומתחזה בהן, ו e forma participial reflexiva de aparecer com nelas/neles, proposta aparecia neles [?], não substantivo visão segmentado. מתבונך הוית, eu contemplava [?], com kaf final conservada e formação incerta; não corrigir para nun esperada. בזיתא דן, esta oliveira como complemento. וארו משגית עלוהי, e eis, abundância [?] de sua folhagem; a família quantitativa não demonstra a forma exata nem exclui sobre ela para עלוהי.",
+    "conjuncoes_conferidas": [
+      "ומתחזה",
+      "וארו"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XIII,15",
+    "original": "… קשרן בה והוית תמה על זיתא דן ועלוהי שגי לחדא תמהת …",
+    "portugues": "[...] prendiam-se a ela; e eu estava espantado com esta oliveira, e com sua folhagem [?] muito, intensamente me espantei [...]",
+    "analise": "קשרן בה: prendiam-se/atavam-se a ela, feminino plural; והוית תמה: estava espantado; ועלוהי שגי לחדא תמהת: por ela muito, intensamente me espantei. Não eliminar repetição.",
+    "conjuncoes_conferidas": [
+      "והוית",
+      "ועלוהי"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XIII,16",
+    "original": "[ארבע ]רוחי שמיא נשבן בתקוף חבלא בזיתא דן ומענפן לה ויתברן לה לקדמין …",
+    "portugues": "[Quatro] ruche (רוחי, ventos de) shamayin (שמיא, céus) sopravam com força de destruição contra esta oliveira, e arrancavam-lhe ramos e a quebravam. Primeiro, [...]",
+    "analise": "[ארבע] רוחי שמיא נשבן: quatro ventos dos céus sopravam, numeral restaurado e verbo feminino plural; בתקוף חבלא: com força de destruição; ומענפן לה ויתברן לה: arrancando ramos e quebrando-a, dois predicados; לקדמין: primeiro continua17.",
+    "conjuncoes_conferidas": [
+      "ומענפן",
+      "ויתברן"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XIII,17",
+    "original": "רוחא מערב וחבטתה ואתרת מן עלוהי ומן אנבה ובדרתה לרוחיא ובתרה …",
+    "portugues": "a ruach (רוחא, vento) do oeste, e a golpeou, e arrancou de sua folhagem e de seu fruto [?], e a espalhou aos ventos; e depois dela [...]",
+    "analise": "רוחא מערב, vento do oeste; וחבטתה, ו e golpeou com objeto feminino, e a golpeou, conjunção antes omitida. ואתרת מן עלוהי ומן אנבה, ו, retirou de sua folhagem e de seu fruto [?], מן repetido e sufixos; sobre ela permanece alternativa de עלוהי. ובדרתה לרוחיא, e a espalhou aos ventos; ובתרה, e depois dela, sem completar o próximo vento.",
+    "conjuncoes_conferidas": [
+      "וחבטתה",
+      "ואתרת",
+      "ומן",
+      "ובדרתה",
+      "ובתרה"
+    ],
+    "quantidade_e_portugues": 5,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XIII,18-34",
+    "original": "[…]…",
+    "portugues": "[...]",
+    "analise": "18-34: intervalo sem palavra traduzível.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XIV,1-8",
+    "original": "[…]…",
+    "portugues": "[...]",
+    "analise": "1-8: intervalo sem palavra traduzível.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XIV,9",
+    "original": "[…]… ושמע אנתה הוא ארזא רב … קאם לקובלך בחלם על ראיש טורים",
+    "portugues": "[...] e ouve: tu [és] o grande cedro [...] que estava de pé diante de ti no sonho sobre o topo dos montes.",
+    "analise": "ושמע, ו e imperativo de segunda pessoa, e ouve; אנתה הוא, tu [és], cópula pronominal e não aquele. ארזא רב, grande cedro. קאם לקובלך בחלם על ראיש טורים, particípio de קום, de pé diante de ti no sonho sobre topo dos montes. Que estava de pé exprime relação adnominal e tempo pelo contexto, sem fundir cedro e oliveira.",
+    "conjuncoes_conferidas": [
+      "ושמע"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XIV,10",
+    "original": "[…]… חלפא די נפקא מנה וראמא עד רמה תלתת ב[ני]ן …",
+    "portugues": "[...] o broto [?] que saiu dele e se elevou até uma altura: três [filhos] [...]",
+    "analise": "חלפא, broto [?] ou espécie de salgueiro, família com formas femininas; די נפקא מנה וראמא עד רמה, relativo, saída e elevação com dele e até altura. נפקא pode ser particípio feminino, ראמא adjetivo/particípio de alto; a forma recebida não demonstra só perfeito. O português mantém saiu e se elevou como escolha narrativa provisória; alternativa saía/alta em N2. תלתת ב[ני]ן, três filhos parcialmente restaurados.",
+    "conjuncoes_conferidas": [
+      "וראמא"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XIV,11",
+    "original": "… לחלפתא קדמיתא דבקא בגדם ארזא … ואעא מנה …[…]",
+    "portugues": "[...] ao primeiro broto [?], ligado ao tronco do cedro [...] e madeira dele [...]",
+    "analise": "לחלפתא קדמיתא, ל e primeiro broto [?], ao, com regente perdido; דבקא בגדם ארזא, ligado ao tronco do cedro. ואעא מנה, ו e madeira dele, substantivo documentado, sem verbo novo nem [?] lexical. N2 conserva a dúvida botânica, N3 distingue nexo perdido de vocábulo reconhecido.",
+    "conjuncoes_conferidas": [
+      "ואעא"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XIV,12",
+    "original": "[…]… כול יומוהי לא יפרש מנך ובזרעה יתקרה ש[מ]ך …",
+    "portugues": "[...] todos os seus dias não se apartará de ti, e em sua semente será chamado [teu nome] [...]",
+    "analise": "כול יומוהי, todos os seus dias; לא יפרש מנך, negação e imperfeito singular, não se apartará de ti. ובזרעה יתקרה ש[מ]ך, ו, ב, semente com sufixo, e forma passiva proposta será chamado teu nome. Manter יתקרה com he final e mem restaurado, sem copiar יתקרא da análise histórica. Referentes não identificados.",
+    "conjuncoes_conferidas": [
+      "ובזרעה"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XIV,13",
+    "original": "[…]… יפוק לנצבת קושט לכול […]",
+    "portugues": "[...] sairá para uma planta de verdade, para todos [...]",
+    "analise": "יפוק, imperfeito Peal singular de נפק, sairá; לנצבת קושט, ל e nome construto planta de verdade, mesma escolha de I,1/II,15. לכול, para todos, fim cortado. Distinguir nome de planta e verbo plantei de XII,13; não criar personagem na lacuna.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XIV,14",
+    "original": "[…]… קאם לעלמים ודי חזיתא לחלפתא דבקא ב[גד]ם [ארזא …]",
+    "portugues": "[...] permanece para as eternidades; e o que viste do broto [?] ligado ao [tronco do cedro ...]",
+    "analise": "קאם לעלמים ודי חזיתא לחלפתא דבקא בגד ם ארזא: permanece para eternidades e o que viste do broto ligado ao tronco, parte restaurada; não completar explicação perdida.",
+    "conjuncoes_conferidas": [
+      "ודי"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XIV,15",
+    "original": "[…]… ודי חזיתה לחלפתא …[…]",
+    "portugues": "[...] e o que viste do broto [?] [...]",
+    "analise": "ודי חזיתה לחלפתא: e o que viste do broto, mesma família e repetição, final perdido.",
+    "conjuncoes_conferidas": [
+      "ודי"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XIV,16",
+    "original": "?vacat … מן קצת נופהן עלל בגו נוף קדמיתא תרין ב[ני]ן …",
+    "portugues": "[...] de parte dos ramos deles entrou [?] no primeiro ramo; dois [filhos] [...]",
+    "analise": "מן קצת נופהן, de parte dos ramos deles; עלל, forma singular de entrar, perfeito ou particípio conforme a análise, não entraram plural. בגו נוף קדמיתא, dentro do primeiro ramo; תרין ב[ני]ן, dois filhos parcialmente restaurados, ligação perdida. Entrou [?] e pausa antes de dois preservam a reserva sem impor sujeito plural.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XIV,17",
+    "original": "[…]… מן [א]רעא … לשמאל … ודי חזית מן קצת נופהן עלל בגו נוף קדימיתא",
+    "portugues": "[...] da [terra] [...] à esquerda [...] e o que viste: de parte dos ramos deles entrou no primeiro ramo [...]",
+    "analise": "מן [א]רעא, da terra parcialmente restaurada; לשמאל, à esquerda, literalmente, sem marcador lexical. ודי חזית, e o que viste; מן קצת נופהן עלל בגו נוף קדימיתא, de parte dos ramos deles entrou no primeiro ramo. קדימיתא difere graficamente de קדמיתא de 16: preservar a fonte. A construção não identifica norte geográfico.",
+    "conjuncoes_conferidas": [
+      "ודי"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.36/PDF61"
+  },
+  {
+    "unidade": "XIV,18-34",
+    "original": "[…]…",
+    "portugues": "[...]",
+    "analise": "18-34: intervalo sem palavra traduzível.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.36/PDF61"
+  }
+]

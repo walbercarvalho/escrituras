@@ -11,8 +11,9 @@
     "notas": [
       "N2"
     ],
-    "motivo": "חלפא/חלפתא: broto [?], Jastrow I p. 472 / PDF 488, חלף II, broto que sai da raiz, e חלפתא, espécie de salgueiro; apoio adota salgueiro. A família lexical e a saída do tronco admitem broto, mas a identidade vegetal no sonho não é certa. A dúvida reaparece nas outras ocorrências da coluna. תלתת ב[ני]ן: três [filhos], restauração parcial; não substituídos por ramos para facilitar alegoria.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "חלפא/חלפתא conserva broto [?], com salgueiro como alternativa. Jastrow I p.472/PDF488, חלף II e חלפתא, imagem aberta em 09/12/2026: broto e espécie de salgueiro não são equivalentes automaticamente. A análise feminina de נפקא/ראמא pode favorecer outra identificação, mas não autoriza trocar a espécie nem converter aspecto sem ressalva. Jastrow II p.1460/PDF777, רום, aberto, documenta subir/ser alto e altura, sem resolver a sequência truncada. Mantidos saiu e se elevou, com análise participial como alternativa nas notas. תלתת ב[ני]ן é três [filhos], não ramos. Em 11, ao primeiro broto restitui ל sem inventar o regente.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XIV-11-1",
@@ -22,29 +23,14 @@
     "linha": "11",
     "ocorrencia": 1,
     "original": "… לחלפתא קדמיתא דבקא בגדם ארזא … ואעא מנה …[…]",
-    "proposta_portuguesa": "[...] o primeiro broto [?], ligado ao tronco do cedro [...] e madeira dele [?] [...]",
+    "proposta_portuguesa": "[...] ao primeiro broto [?], ligado ao tronco do cedro [...] e madeira dele [...]",
     "notas": [
       "N2",
       "N3"
     ],
-    "motivo": "חלפא/חלפתא: broto [?], Jastrow I p. 472 / PDF 488, חלף II, broto que sai da raiz, e חלפתא, espécie de salgueiro; apoio adota salgueiro. A família lexical e a saída do tronco admitem broto, mas a identidade vegetal no sonho não é certa. A dúvida reaparece nas outras ocorrências da coluna. תלתת ב[ני]ן: três [filhos], restauração parcial; não substituídos por ramos para facilitar alegoria. גדם, tronco/toco, Jastrow I p. 213 / PDF 229, גדם, cortar e stump, formas aramaicas; mantém a imagem de parte cortada. אעא, madeira dele [?], Jastrow I p. 99 / PDF 115, אעא/אעין, madeira/lenho; o encadeamento fragmentário não resolve se há verbo omitido antes.",
-    "estado": "revisão futura em outro projeto; não validado"
-  },
-  {
-    "id": "1QAPGEN-XIV-11-2",
-    "material": "Gênesis Apócrifo",
-    "testemunho": "1QapGen ar",
-    "coluna": "XIV",
-    "linha": "11",
-    "ocorrencia": 2,
-    "original": "… לחלפתא קדמיתא דבקא בגדם ארזא … ואעא מנה …[…]",
-    "proposta_portuguesa": "[...] o primeiro broto [?], ligado ao tronco do cedro [...] e madeira dele [?] [...]",
-    "notas": [
-      "N2",
-      "N3"
-    ],
-    "motivo": "חלפא/חלפתא: broto [?], Jastrow I p. 472 / PDF 488, חלף II, broto que sai da raiz, e חלפתא, espécie de salgueiro; apoio adota salgueiro. A família lexical e a saída do tronco admitem broto, mas a identidade vegetal no sonho não é certa. A dúvida reaparece nas outras ocorrências da coluna. תלתת ב[ני]ן: três [filhos], restauração parcial; não substituídos por ramos para facilitar alegoria. גדם, tronco/toco, Jastrow I p. 213 / PDF 229, גדם, cortar e stump, formas aramaicas; mantém a imagem de parte cortada. אעא, madeira dele [?], Jastrow I p. 99 / PDF 115, אעא/אעין, madeira/lenho; o encadeamento fragmentário não resolve se há verbo omitido antes.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "חלפא/חלפתא conserva broto [?], com salgueiro como alternativa. Jastrow I p.472/PDF488, חלף II e חלפתא, imagem aberta em 09/12/2026: broto e espécie de salgueiro não são equivalentes automaticamente. A análise feminina de נפקא/ראמא pode favorecer outra identificação, mas não autoriza trocar a espécie nem converter aspecto sem ressalva. Jastrow II p.1460/PDF777, רום, aberto, documenta subir/ser alto e altura, sem resolver a sequência truncada. Mantidos saiu e se elevou, com análise participial como alternativa nas notas. תלתת ב[ני]ן é três [filhos], não ramos. Em 11, ao primeiro broto restitui ל sem inventar o regente.\n\nאעא é madeira/lenho, Jastrow I p.99/PDF115, imagem aberta em 09/12/2026. Retirado [?] de madeira dele; o dicionário não documenta aqui a antiga hipótese fez surgir na mesma forma. A relação da madeira com o trecho perdido continua incompleta, sem acrescentar verbo. גדם conserva tronco/toco; a consulta I p.213/PDF229 é histórica e não foi repetida. Não há retificação da transcrição.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XIV-14-1",
@@ -59,7 +45,8 @@
       "N5"
     ],
     "motivo": "Repetido broto [?] ligado ao [tronco do cedro], com restauração parcial de tronco e total de cedro. Permanece para as eternidades pode continuar o segmento anterior, sem sujeito novo inventado. O que viste do broto em 15 não foi completado por equivalência simbólica.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XIV-15-1",
@@ -74,7 +61,8 @@
       "N5"
     ],
     "motivo": "Repetido broto [?] ligado ao [tronco do cedro], com restauração parcial de tronco e total de cedro. Permanece para as eternidades pode continuar o segmento anterior, sem sujeito novo inventado. O que viste do broto em 15 não foi completado por equivalência simbólica.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XIV-16-1",
@@ -84,26 +72,12 @@
     "linha": "16",
     "ocorrencia": 1,
     "original": "?vacat … מן קצת נופהן עלל בגו נוף קדמיתא תרין ב[ני]ן …",
-    "proposta_portuguesa": "[...] de parte dos ramos deles entraram [?] no primeiro ramo dois [filhos] [...]",
+    "proposta_portuguesa": "[...] de parte dos ramos deles entrou [?] no primeiro ramo; dois [filhos] [...]",
     "notas": [
       "N6"
     ],
-    "motivo": "קצת, parte/extremidade, Jastrow II p. 1409 / PDF 726: parte dos ramos deles, sem resolver número de grupos. Dois [filhos] conserva o substantivo restaurado parcialmente, não ramos. Entraram [?] em 16 propõe ligação de עלל com os dois filhos, embora a forma e a frase sejam truncadas; inglês faz da entrada do ramo uma imagem separada. Em 17, לשמאל, à esquerda [?], Jastrow II p. 1591 / PDF 908, שמאל e aramaico שמאלא, lado esquerdo. O apoio interpreta norte; orientação espacial não demonstrada pela frase perdida, por isso mantido literal com alternativa.",
-    "estado": "revisão futura em outro projeto; não validado"
-  },
-  {
-    "id": "1QAPGEN-XIV-17-1",
-    "material": "Gênesis Apócrifo",
-    "testemunho": "1QapGen ar",
-    "coluna": "XIV",
-    "linha": "17",
-    "ocorrencia": 1,
-    "original": "[…]… מן [א]רעא … לשמאל … ודי חזית מן קצת נופהן עלל בגו נוף קדימיתא",
-    "proposta_portuguesa": "[...] da [terra] [...] à esquerda [?] [...] e o que viste: de parte dos ramos deles entrou no primeiro ramo [...]",
-    "notas": [
-      "N6"
-    ],
-    "motivo": "קצת, parte/extremidade, Jastrow II p. 1409 / PDF 726: parte dos ramos deles, sem resolver número de grupos. Dois [filhos] conserva o substantivo restaurado parcialmente, não ramos. Entraram [?] em 16 propõe ligação de עלל com os dois filhos, embora a forma e a frase sejam truncadas; inglês faz da entrada do ramo uma imagem separada. Em 17, לשמאל, à esquerda [?], Jastrow II p. 1591 / PDF 908, שמאל e aramaico שמאלא, lado esquerdo. O apoio interpreta norte; orientação espacial não demonstrada pela frase perdida, por isso mantido literal com alternativa.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "קצת, parte/extremidade, mantém a consulta anterior II p.1409/PDF726. עלל é forma singular de entrar, não plural demonstrado: entrou [?] no primeiro ramo; dois [filhos] [...]. Jastrow II p.1083/PDF400, consulta em imagem indicada no registro deste lote, documenta entrar e construções com בגו. A pausa não reconstrói o referente nem a ligação dos dois filhos. Em 17, לשמאל é à esquerda, sem [?] lexical: Jastrow II p.1591/PDF908, imagem aberta em 09/12/2026. Norte permanece interpretação contextual do apoio, sem demonstração pela frase fragmentária. Nenhuma direção foi convertida em nome próprio.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   }
 ]

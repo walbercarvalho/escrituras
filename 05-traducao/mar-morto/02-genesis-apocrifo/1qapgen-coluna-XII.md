@@ -4,7 +4,7 @@
 - Texto-base: transcrição aramaica da Study Edition, segunda edição, 1999, p. 34; PDF 59.
 - Fonte: 01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf.
 - Data: 06/12/2026.
-- Estado: rascunho conferido; revisão futura e aprovação de Walber pendentes.
+- Estado: rascunho revisto no lote X-XI-XII-XIII-XIV, 09/12/2026; dúvidas e aprovação filológica pendentes.
 - Unidade: 17 registros da coluna XII. Intervalos de lacuna e espaços não equivalem a linhas de conteúdo recuperado.
 - Convenções: original acima do português; [...] lacuna; [palavras] restauração editorial ou suplemento português, distinguido nas notas; [?] dúvida. vacat é espaço. Letras elevadas da edição são incorporadas à palavra correspondente, com explicação nas notas.
 - Análise anterior à tradução: [_trabalho/1qapgen-coluna-XII-analise.md](_trabalho/1qapgen-coluna-XII-analise.md). Consultas, rascunho independente e conferência na mesma pasta.
@@ -57,13 +57,13 @@
 
 […] ארו צדיתא הואת שגיא בארעא ויל[ידו ]ל[… ב]נן מן בתר מבולא
 
-[...] Eis, a desolação [era] grande na terra, e [geraram] [...] [filhas] [?] depois do dilúvio.
+[...] Eis, a desolação era grande na terra, e [nasceram] [...] [filhas] [?] depois do dilúvio.
 
 **XII,10**
 
 [לשם ברי ]רבא יליד לה בר לקדמין ארפכשד תרתין שנין בתר מבולא [והוו]א כול בני שם כולהון
 
-[A Shem (Sem), meu filho] maior, nasceu primeiro um filho, Arpakhshad (Arfaxade), dois anos depois do dilúvio; [e eram] todos os filhos de Shem, todos eles:
+[A Shem (Sem), meu filho] maior, nasceu-lhe primeiro um filho, Arpakhshad (Arfaxade), dois anos depois do dilúvio; [e eram] todos os filhos de Shem, todos eles:
 
 **XII,11**
 
@@ -75,7 +75,7 @@
 
 נקבן שבע vacat ובנ[י] יפת גומר ומגוג ומדי ויואן ותובל ומשוך ותירס ובנן נקבן ארבע vacat
 
-femininas, sete. E os [filhos] de Yefet (Jafé): Gomer (Gômer), Magog (Magogue), Madai (Madai), Yawan (Javã), Tuval (Tubal), Meshukh (Meseque) e Tiras (Tiras), e quatro filhas femininas.
+femininas, sete. E os [filhos] de Yefet (Jafé): Gomer (Gômer), e Magog (Magogue), e Madai (Madai), e Yawan (Javã), e Tuval (Tubal), e Meshukh (Meseque) e Tiras (Tiras), e quatro filhas femininas.
 
 **XII,13**
 
@@ -93,7 +93,7 @@ femininas, sete. E os [filhos] de Yefet (Jafé): Gomer (Gômer), Magog (Magogue)
 
 […]… די כרמי כומרא דן פתחת ושרית למשתיה ביום חד לשתא חמישיתא
 
-[...] de minha vinha este jarro [?] abri, e comecei a beber no dia um do quinto ano.
+[...] de minha vinha este jarro [?] abri, e comecei a bebê-lo [?] no dia um do quinto ano.
 
 **XII,16**
 
@@ -115,50 +115,50 @@ femininas, sete. E os [filhos] de Yefet (Jafé): Gomer (Gômer), Magog (Magogue)
 
 ## Notas da coluna
 
-### N1: XII,1-7
+### N1: 1-7
 
 Sinal na nuvem, não completado como arco se a palavra não está conservada. [Terra] em 2 marca somente aleph restaurado, não perda de toda a palavra. אתחזיאת em 3 é forma feminina de aparecer/ser revelado, família חזה, Jastrow I p. 443 / PDF 459. 4-5,6,7 não têm palavras traduzíveis, incluindo vacat de 6.
 
-### N2: XII,8-9
+### N2: 8-9
 
-Hurarat segue X,12; não nova identificação geográfica. Partes baixas desta montanha conserva o plural שפולי e o singular טורא. צדיתא, desolação, Jastrow II p. 1262 / PDF 579, צדא e צדיאתא/צדיותא, desolar/desolação. Em 9, verbo de gerar e filhas são parcialmente restaurados: [geraram] [...] [filhas] [?] mantém o nexo truncado e a voz em aberto; o apoio prefere nascimento passivo.
+Hurarat segue X,12, sem identificação geográfica nova. שפולי טורא דן: partes baixas desta montanha, plural e singular distintos. צדיתא, desolação, confrontado com a família צדא e os nomes de desolação em Jastrow II p.1262/PDF579, imagem aberta em 09/12/2026. הואת é verbo escrito: retirados os colchetes de era. ויל[ידו ]ל[… ב]נן conserva nascimento e ligação rompida; [nasceram] substitui [geraram], aproximando a forma de יליד da linha 10. Jastrow I p.578/PDF594, ילד e passivos de nascer, aberto em imagem. O [?] continua: restauração parcial, voz e relação das filhas não estão integralmente demonstradas. Não preencher pais nem filhas por outra genealogia.
 
-### N3: XII,10-12
+### N3: 10-12
 
-Nomes transcritos das consoantes desta fonte, com vogais convencionais; não foram recompostas listas de outro manuscrito. Shem meu filho está restaurado; de Ashur resta só parte, e Elam inteiro está restaurado. Kush e quase todo Mitsrayin estão restaurados; de filhos de Yefet foi restaurado o yod da forma construta. O português marca o nome/palavra parcialmente perdido por colchetes, sem afirmar perda integral de todos esses vocábulos.
+Nomes e restaurações seguem as consoantes desta fonte, sem recompor listas de outro manuscrito. [לשם ברי] restaura a Shem, meu filho. יליד לה בר conserva também לה: nasceu-lhe um filho, mesmo depois do dativo inicial. A análise inicial omitia esse pronome. [והוו]א é a forma recebida, não a grafia abreviada que a análise citava: a construção da enumeração fica tratada de modo coletivo, sem retificar letras. Ashur e Mitsrayin são parciais, Elam e Kush restaurados; o yod de filhos de Yefet é restaurado. Em XII,12, repostos os cinco e omitidos antes de Magog, Madai, Yawan, Tuval e Meshukh. Não se acrescentou conjunção onde a fonte não a traz nem se decidiram as propostas onomásticas.
 
-### N4: XII,10-12
+### N4: 10-12
 
 Consultas onomásticas efetivas: Jastrow II p. 1590 / PDF 907, שם I, Shem filho de Noach; I p. 475 / PDF 491, חם I, Cham filho de Noach; I p. 122 / PDF 138, ארם, Aram filho de Shem; I p. 626 / PDF 642, כוש II, Kush filho de Cham. Entradas identificam os nomes, sem provar etimologias do testemunho aramaico. I p. 133 / PDF 149, família aramaica de Assíria, não verbete pessoal exato de Ashur; II p. 695 / PDF 12 remete a Lod/Lydda, não prova identidade do Lud desta genealogia. II p. 1084-1085 / PDF 401-402, Elam e família, não etimologia pessoal segura. II p. 1140 / PDF 457, Put/Puti de outros contextos, e p. 734 / PDF 51, Madai/família, não estabelecem seus sentidos pessoais aqui.
 
-### N5: XII,10-12
+### N5: 10-12
 
 Para Arpakhshad, Mitsrayin, Kenaan, Yefet, Gomer, Magog, Yawan, Tuval, Meshukh e Tiras: buscas no localizador do Jastrow não confirmaram entradas próprias. O arquivo -nomes-localizador.json registra coincidências, não consultas de verbetes nem prova de ausência. Formas propostas das letras conservadas, sentidos/etimologias não estabelecidos e verificação onomástica pendente. יואן mantém aleph, מצרין termina em nun (Mitsrayin, não Mitsrayim) e משוך conserva waw (Meshukh, não normalização silenciosa para Meshekh). As formas tradicionais entre parênteses identificam o nome, sem substituir o original.
 
-### N6: XII,11-13
+### N6: 11-13
 
 בנן נקבן explicita descendência feminina: filhas femininas, cinco/sete/quatro, conservando a qualificação redundante; o número sete continua na linha 12. Vinha grande, quatro anos, produziu vinho: não convertidos em calendário absoluto. Lubar, לובר, lwbr, topônimo de vogais convencionais, sem entrada própria confirmada no Jastrow e sem identificação moderna ou etimologia fixada.
 
-### N7: XII,14-15
+### N7: 14-15
 
-רגלא: festa, Jastrow II p. 1449 / PDF 766, רגל/רגלא, pé e festa/peregrinação. Não determinado o mês ou o nome da primeira festa por paralelo bíblico. כומרא, jarro [?], revisa a preservação inicial kumra: contexto abri/bebi favorece recipiente, como o apoio, mas as imagens de Jastrow I p. 646-647 / PDF 662-663, כמר e remissões, não confirmaram a entrada exata nesse sentido. Limite mantido em vez de declarar confirmação inexistente. A yod elevada integra למשתיה, beber, retirada da posição isolada anterior de 15.
+רגלא, festa, mantém a consulta histórica II p.1449/PDF766; não determina mês ou Pessach. כומרא, jarro [?], continua hipótese contextual: Jastrow I p.646-647/PDF662-663, imagens reabertas em 09/12/2026, não confirmou o vocábulo nesse sentido. Procuraram-se כומרא/כמר/כמרה e as remissões, sem tratar o resultado OCR como prova de ausência. O original foi reaberto e não se trocou a grafia pela de um recipiente parecido. למשתיה contém yod elevada já incorporada. Jastrow II p.1637/PDF954, שתא/שתי, imagem aberta, documenta infinitivo למשתִי. O ה final pode ser objeto masculino singular, bebê-lo [?]; uma grafia ampliada do infinitivo continua alternativa, sem certeza inventada. A dúvida nova fica separada da dúvida do recipiente.
 
-### N8: XII,16
+### N8: 16
 
 Convocados filhos, filhos dos filhos, mulheres de todos nós e filhas deles: os grupos não foram fundidos, nem se substituíram filhas por esposas. Reunimo-nos juntos conserva a repetição.
 
-### N9: XII,17
+### N9: 17
 
 Títulos divinos preservados F10. Mareh, Jastrow II p. 834 / PDF 151; shamayin, II p. 1595 / PDF 912; Qaddisha, II p. 1315 / PDF 632, grande é adjetivo português. A fonte escreve אל עליון, El Elyon, não אלהא עליא: mantidas as formas gráficas já presentes no glossário para esses títulos, sem as trocar por Elaha/Ilaya. Família de superioridade consultada em Jastrow II p. 1082-1083 / PDF 399-400; essa consulta não vocaliza o original. El segue a entrada anterior do glossário, sem nova etimologia.
 
-### N10: XII,18-35
+### N10: 18-35
 
 Intervalo sem palavra traduzível. Não são dezoito linhas de genealogia recuperada.
 
-### N11: XII,1-35
+### N11: 1-35
 
 06/12/2026. Aramaico p. 34 / PDF 59 relido, com yod de 15; apoio p. 35 / PDF 60 aberto depois do rascunho independente. Revistos recipiente e distribuição das qualificações femininas, limites dos nomes restaurados e formas próprias. A revisão onomástica especializada continua pendente; não se afirmou consulta de verbetes não localizados. Sem colação de outro testemunho e sem completar genealogia por Gênesis.
 
 ## Termos enviados ao glossário
 
-Ver GLOSSARIO.md para as propostas deste lote, suas páginas e limites. Formas ainda sujeitas à revisão filológica.
+Ver GLOSSARIO.md, revisão de 09/12/2026, lote X-XI-XII-XIII-XIV. [Relatório](_trabalho/revisao/lote-X-XI-XII-XIII-XIV/RELATORIO.md). Nomes continuam propostas.

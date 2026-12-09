@@ -4,7 +4,7 @@
 - Texto-base: transcrição aramaica da Study Edition, segunda edição, 1999, p. 36; PDF 61.
 - Fonte: 01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf.
 - Data: 06/12/2026.
-- Estado: rascunho conferido; revisão futura e aprovação de Walber pendentes.
+- Estado: rascunho revisto no lote X-XI-XII-XIII-XIV, 09/12/2026; dúvidas e aprovação filológica pendentes.
 - Unidade: 11 registros da coluna XIV. Intervalos de lacuna e espaços não equivalem a linhas de conteúdo recuperado.
 - Convenções: original acima do português; [...] lacuna; [palavras] restauração editorial ou suplemento português, distinguido nas notas; [?] dúvida. vacat é espaço. Letras elevadas da edição são incorporadas à palavra correspondente, com explicação nas notas.
 - Análise anterior à tradução: [_trabalho/1qapgen-coluna-XIV-analise.md](_trabalho/1qapgen-coluna-XIV-analise.md). Consultas, rascunho independente e conferência na mesma pasta.
@@ -21,7 +21,7 @@
 
 […]… ושמע אנתה הוא ארזא רב … קאם לקובלך בחלם על ראיש טורים
 
-[...] e ouve: tu [és] o grande cedro [...] que estava diante de ti no sonho sobre o topo dos montes.
+[...] e ouve: tu [és] o grande cedro [...] que estava de pé diante de ti no sonho sobre o topo dos montes.
 
 **XIV,10**
 
@@ -33,7 +33,7 @@
 
 … לחלפתא קדמיתא דבקא בגדם ארזא … ואעא מנה …[…]
 
-[...] o primeiro broto [?], ligado ao tronco do cedro [...] e madeira dele [?] [...]
+[...] ao primeiro broto [?], ligado ao tronco do cedro [...] e madeira dele [...]
 
 **XIV,12**
 
@@ -45,7 +45,7 @@
 
 […]… יפוק לנצבת קושט לכול […]
 
-[...] sairá para uma plantação de verdade, para todos [...]
+[...] sairá para uma planta de verdade, para todos [...]
 
 **XIV,14**
 
@@ -63,13 +63,13 @@
 
 ?vacat … מן קצת נופהן עלל בגו נוף קדמיתא תרין ב[ני]ן …
 
-[...] de parte dos ramos deles entraram [?] no primeiro ramo dois [filhos] [...]
+[...] de parte dos ramos deles entrou [?] no primeiro ramo; dois [filhos] [...]
 
 **XIV,17**
 
 […]… מן [א]רעא … לשמאל … ודי חזית מן קצת נופהן עלל בגו נוף קדימיתא
 
-[...] da [terra] [...] à esquerda [?] [...] e o que viste: de parte dos ramos deles entrou no primeiro ramo [...]
+[...] da [terra] [...] à esquerda [...] e o que viste: de parte dos ramos deles entrou no primeiro ramo [...]
 
 **XIV,18-34**
 
@@ -79,38 +79,38 @@
 
 ## Notas da coluna
 
-### N1: XIV,1-9
+### N1: 1-9
 
-1-8 sem palavra traduzível. אנתה הוא: tu [és], construção pronominal de cópula; corrigida a análise inicial que separava ouve tu e aquele cedro. [És] é suplemento português, não verbo conservado. Cedro de XIV não foi harmonizado com a oliveira de XIII.
+1-8 sem palavra traduzível. אנתה הוא: tu [és], cópula pronominal, com suplemento português visível; a análise inicial aquele cedro foi sincronizada. קאם, particípio de קום, recebe estava de pé, postura diante do interlocutor. Jastrow II p.1330-1331/PDF647-648, imagens abertas em 09/12/2026. A mesma família permite permanece em 14 com expressão de duração; a diferença contextual fica explícita. Cedro não foi harmonizado com a oliveira de XIII.
 
-### N2: XIV,10-11
+### N2: 10-11
 
-חלפא/חלפתא: broto [?], Jastrow I p. 472 / PDF 488, חלף II, broto que sai da raiz, e חלפתא, espécie de salgueiro; apoio adota salgueiro. A família lexical e a saída do tronco admitem broto, mas a identidade vegetal no sonho não é certa. A dúvida reaparece nas outras ocorrências da coluna. תלתת ב[ני]ן: três [filhos], restauração parcial; não substituídos por ramos para facilitar alegoria.
+חלפא/חלפתא conserva broto [?], com salgueiro como alternativa. Jastrow I p.472/PDF488, חלף II e חלפתא, imagem aberta em 09/12/2026: broto e espécie de salgueiro não são equivalentes automaticamente. A análise feminina de נפקא/ראמא pode favorecer outra identificação, mas não autoriza trocar a espécie nem converter aspecto sem ressalva. Jastrow II p.1460/PDF777, רום, aberto, documenta subir/ser alto e altura, sem resolver a sequência truncada. Mantidos saiu e se elevou, com análise participial como alternativa nas notas. תלתת ב[ני]ן é três [filhos], não ramos. Em 11, ao primeiro broto restitui ל sem inventar o regente.
 
-### N3: XIV,11
+### N3: 11
 
-גדם, tronco/toco, Jastrow I p. 213 / PDF 229, גדם, cortar e stump, formas aramaicas; mantém a imagem de parte cortada. אעא, madeira dele [?], Jastrow I p. 99 / PDF 115, אעא/אעין, madeira/lenho; o encadeamento fragmentário não resolve se há verbo omitido antes.
+אעא é madeira/lenho, Jastrow I p.99/PDF115, imagem aberta em 09/12/2026. Retirado [?] de madeira dele; o dicionário não documenta aqui a antiga hipótese fez surgir na mesma forma. A relação da madeira com o trecho perdido continua incompleta, sem acrescentar verbo. גדם conserva tronco/toco; a consulta I p.213/PDF229 é histórica e não foi repetida. Não há retificação da transcrição.
 
-### N4: XIV,12-13
+### N4: 12-13
 
-ש[מ]ך, [teu nome], restaura só mem. Pronomes de 12 não foram identificados por genealogia externa. Plantação de verdade conserva נצבת קושט, família נצב e קושט já consultadas em I-II, sem inserir um justo nomeado.
+ש[מ]ך restaura somente mem; [teu nome]. יתקרה mantém he final como recebido, sem normalizar para יתקרא na análise. Os pronomes não foram resolvidos por genealogia externa. נצבת קושט passa a planta de verdade, como a escolha revista em I,1 e II,15. Jastrow II p.927/PDF244, נצב e nome de planta/brotos, imagem aberta em 09/12/2026. Plantação coletiva é possibilidade lexical mais ampla, mas o contexto não exige variar silenciosamente. O verbo plantei de XII,13 permanece distinto da forma nominal.
 
-### N5: XIV,14-15
+### N5: 14-15
 
 Repetido broto [?] ligado ao [tronco do cedro], com restauração parcial de tronco e total de cedro. Permanece para as eternidades pode continuar o segmento anterior, sem sujeito novo inventado. O que viste do broto em 15 não foi completado por equivalência simbólica.
 
-### N6: XIV,16-17
+### N6: 16-17
 
-קצת, parte/extremidade, Jastrow II p. 1409 / PDF 726: parte dos ramos deles, sem resolver número de grupos. Dois [filhos] conserva o substantivo restaurado parcialmente, não ramos. Entraram [?] em 16 propõe ligação de עלל com os dois filhos, embora a forma e a frase sejam truncadas; inglês faz da entrada do ramo uma imagem separada. Em 17, לשמאל, à esquerda [?], Jastrow II p. 1591 / PDF 908, שמאל e aramaico שמאלא, lado esquerdo. O apoio interpreta norte; orientação espacial não demonstrada pela frase perdida, por isso mantido literal com alternativa.
+קצת, parte/extremidade, mantém a consulta anterior II p.1409/PDF726. עלל é forma singular de entrar, não plural demonstrado: entrou [?] no primeiro ramo; dois [filhos] [...]. Jastrow II p.1083/PDF400, consulta em imagem indicada no registro deste lote, documenta entrar e construções com בגו. A pausa não reconstrói o referente nem a ligação dos dois filhos. Em 17, לשמאל é à esquerda, sem [?] lexical: Jastrow II p.1591/PDF908, imagem aberta em 09/12/2026. Norte permanece interpretação contextual do apoio, sem demonstração pela frase fragmentária. Nenhuma direção foi convertida em nome próprio.
 
-### N7: XIV,18-34
+### N7: 18-34
 
 Intervalo sem palavra traduzível; não reconstruída a explicação perdida do sonho.
 
-### N8: XIV,1-34
+### N8: 1-34
 
 06/12/2026. Imagem aramaica p. 36 / PDF 61 relida; apoio p. 37 / PDF 62, somente XIV, aberto após o primeiro rascunho. Corrigida a cópula em 9; conservados broto [?] e esquerda [?] com alternativas, filhos em lugar de ramos por conformidade ao substantivo. Sem colação com outro testemunho.
 
 ## Termos enviados ao glossário
 
-Ver GLOSSARIO.md para as propostas deste lote, suas páginas e limites. Formas ainda sujeitas à revisão filológica.
+Ver GLOSSARIO.md, revisão de 09/12/2026, lote X-XI-XII-XIII-XIV. [Relatório](_trabalho/revisao/lote-X-XI-XII-XIII-XIV/RELATORIO.md). Nomes continuam propostas.

@@ -1341,3 +1341,14 @@ Formas fixadas ou corrigidas na releitura dos capítulos 36 a 40 contra o impres
 - ዘያስተርኢ: os mandamentos que aparecem[?], 36:20, sem o [lhe]; o Leslau registra a locução zayāstarʾi, visible (raʾya p.459/PDF511). A marca de 36:20 passou de geração para dividiu (ፈለጠ, instável no aparato).
 
 Pontos levantados e não decididos, para Walber: numeral composto com ወ (ዐሠርቱ ፡ ወሰብዐቱ): o livro tem dez e sete em 3:17 e 5:31 e dezessete, doze e dezoito em 30:2, 38, 39:2 e 40:12; ክረምት como anos em 40:11-12 e invernos em 13:12 e 22:7; -ኒ depois de pronome em 36:6 (አነኒ); 37:23 ይሠረዉ, ativo plural, traduzido sejam extirpados; 37:12 o subjuntivo ይምርሖሙ vertido por gerúndio; 37:3 ele e 38:1 nós, pronomes sem par no ge’ez e sem colchetes; 37:21 ወከመ ፡ ኢ depois de negação (e para não).
+
+## 1QapGen: revisão de 09/12/2026, lote X-XI-XII-XIII-XIV
+
+- נחת, X,12: desceu [?], aproximando de desci em XII,8; a dúvida recai na construção/concordância, não se declara forma resolvida.
+- נצבת, XIV,13: planta, como I,1/II,15, Jastrow II p.927/PDF244. נצבת verbal de XII,13 continua plantei; classe de palavra distingue os usos.
+- אעא, XIV,11: madeira, dúvida lexical fechada, I p.99/PDF115. שמאל, XIV,17: esquerda, II p.1591/PDF908; norte permanece interpretação não imposta.
+- קאם: estava de pé em XIV,9 e permanece em XIV,14, pela diferença de complemento espacial e duração; II p.1330-1331/PDF647-648.
+- ארו הא: dois termos em XIII,13, eis, eis [?], com esta como alternativa de הא, I p.116,328/PDF132,344. Não converter a alternativa em regra geral.
+- נשיפא/פילא, כומרא e משגית continuam sem identificação exata demonstrada pelas famílias consultadas. O resultado do localizador não prova ausência de verbete.
+
+[Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-X-XI-XII-XIII-XIV/RELATORIO.md). Nomes e títulos continuam com as propostas anteriores, sem decisão nova de Walber.

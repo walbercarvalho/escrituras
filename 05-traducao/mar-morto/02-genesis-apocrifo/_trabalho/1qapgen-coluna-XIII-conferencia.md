@@ -97,3 +97,7 @@ Relido; notas pertinentes: N9.
 [...]
 
 Relido; notas pertinentes: .
+
+## Revisão de 09/12/2026, lote X-XI-XII-XIII-XIV
+
+Releitura integral, propostas e segunda conferência em [lote-X-XI-XII-XIII-XIV](revisao/lote-X-XI-XII-XIII-XIV/RELATORIO.md). As imagens e limites constam das notas. Não se alega colação com outro testemunho. 12 registros; 11 marcas abertas. Segunda passagem pelas imagens originais depois do registro das propostas. Apoio inglês somente nos segmentos X-XIV, PDF58,60,62, depois da análise aramaica. Ver relatório e recusadas.

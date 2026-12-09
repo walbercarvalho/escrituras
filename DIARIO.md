@@ -780,3 +780,19 @@ Conferência de F10 no lote V-VII: títulos divinos de II,VI,VII passaram a Mele
 - Relatório: [lote 36-40](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-36-40/RELATORIO.md). Sem lição nova.
 - Próximo: lotes 41-45 e 46-50, cada um numa sessão nova.
 
+## 09/12/2026: revisão de 1QapGen, lote X-XI-XII-XIII-XIV
+
+- Continuidade autorizada pela resposta A, F54. Leitura dos registros atuais e das lições antes do lote.
+- Releitura integral de 65 registros, 46 notas e 105 conjunções contra as imagens indicadas em auditoria-linhas.json. As preposições, sufixos, formas verbais e suplementos foram confrontados; análises históricas preservadas com seção corrente.
+- 75 propostas escritas antes das trocas; segunda conferência na mesma sessão independente, sem outro agente. Aplicadas 73, recusadas 2. Correspondências únicas de todos os campos conferidas antes da escrita; ensaio com última troca inválida recusado.
+- - Repostos os e de XI,12, XI,16, cinco nomes de XII,12 e XIII,17; preposições de X,14-15, XI,16 e XIV,11 e o pronome lhe de XII,10. Nenhuma forma onomástica alterada.
+  - XII,9: era saiu dos colchetes porque הואת está escrito. A proposta de nascimento passivo conserva a lacuna e [?]; XII,15 explicita possível objeto bebê-lo [?], com alternativa de infinitivo ampliado.
+  - XIV,11 e 17: fechadas apenas as dúvidas lexicais madeira e à esquerda, Jastrow I p.99/PDF115 e II p.1591/PDF908. Não se recuperam nexos ou orientação geográfica perdidos.
+  - X,12: desceu [?] fica mais próximo de נחת que pousou; XIV,13 usa planta como I,1/II,15. XIV,16 restitui o singular entrou [?], sem fazer dos dois filhos um sujeito plural demonstrado.
+  - X,1 ganhou marca para filhos de/meus filhos. XIII,13 conserva duas partículas ארו הא como eis, eis [?], admitindo também eis esta. Não se apagou uma palavra para alisar a frase.
+  - נשיפא/פילא, כומרא, מתבונך, משגית e as construções da visão permanecem duvidosas; as buscas exatas e por bases, imagens e limites estão nas notas. Nenhuma transcrição foi retificada.
+  - Análises defasadas foram sincronizadas. Recusadas a conversão obrigatória de aspecto em XIV,10 e a leitura única esta de XIII,13. Apoio p.33,35,37/PDF58,60,62 confrontado depois do aramaico, sem harmonizar a genealogia.
+- Marcas: 30 em 23 registros para 31 em 23. As fechadas preservam original e proposta anterior em fechadas.json; novas e mantidas conservam motivos e páginas. Nomes não decididos.
+- Apoio inglês lido depois da releitura aramaica, apenas nos segmentos do lote, sem copiar notas ou adotar seus sentidos automaticamente.
+- Markdown, análises, consultas, conferências, pendências, HTML de estudo e leitor atualizados; estante regenerada; tabela de nomes conferida, sem forma nova a alterar. Verificação: 350 registros, 207 notas, 127 marcadores em 100 registros, zero falhas estruturais. Os dados das colunas fora do lote permaneceram iguais ao início.
+- Documentação atualizada; sem nova lição geral neste lote. [Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-X-XI-XII-XIII-XIV/RELATORIO.md). Próximo: XV-XVII, sem nova parada de avanço pela F54. Revisão integral e aprovação filológica ainda pendentes; HTML sem inspeção visual nesta revisão.

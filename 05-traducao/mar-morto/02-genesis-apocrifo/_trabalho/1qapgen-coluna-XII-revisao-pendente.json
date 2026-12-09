@@ -7,12 +7,13 @@
     "linha": "9",
     "ocorrencia": 1,
     "original": "[…] ארו צדיתא הואת שגיא בארעא ויל[ידו ]ל[… ב]נן מן בתר מבולא",
-    "proposta_portuguesa": "[...] Eis, a desolação [era] grande na terra, e [geraram] [...] [filhas] [?] depois do dilúvio.",
+    "proposta_portuguesa": "[...] Eis, a desolação era grande na terra, e [nasceram] [...] [filhas] [?] depois do dilúvio.",
     "notas": [
       "N2"
     ],
-    "motivo": "Hurarat segue X,12; não nova identificação geográfica. Partes baixas desta montanha conserva o plural שפולי e o singular טורא. צדיתא, desolação, Jastrow II p. 1262 / PDF 579, צדא e צדיאתא/צדיותא, desolar/desolação. Em 9, verbo de gerar e filhas são parcialmente restaurados: [geraram] [...] [filhas] [?] mantém o nexo truncado e a voz em aberto; o apoio prefere nascimento passivo.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "Hurarat segue X,12, sem identificação geográfica nova. שפולי טורא דן: partes baixas desta montanha, plural e singular distintos. צדיתא, desolação, confrontado com a família צדא e os nomes de desolação em Jastrow II p.1262/PDF579, imagem aberta em 09/12/2026. הואת é verbo escrito: retirados os colchetes de era. ויל[ידו ]ל[… ב]נן conserva nascimento e ligação rompida; [nasceram] substitui [geraram], aproximando a forma de יליד da linha 10. Jastrow I p.578/PDF594, ילד e passivos de nascer, aberto em imagem. O [?] continua: restauração parcial, voz e relação das filhas não estão integralmente demonstradas. Não preencher pais nem filhas por outra genealogia.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   },
   {
     "id": "1QAPGEN-XII-15-1",
@@ -22,11 +23,28 @@
     "linha": "15",
     "ocorrencia": 1,
     "original": "[…]… די כרמי כומרא דן פתחת ושרית למשתיה ביום חד לשתא חמישיתא",
-    "proposta_portuguesa": "[...] de minha vinha este jarro [?] abri, e comecei a beber no dia um do quinto ano.",
+    "proposta_portuguesa": "[...] de minha vinha este jarro [?] abri, e comecei a bebê-lo [?] no dia um do quinto ano.",
     "notas": [
       "N7"
     ],
-    "motivo": "רגלא: festa, Jastrow II p. 1449 / PDF 766, רגל/רגלא, pé e festa/peregrinação. Não determinado o mês ou o nome da primeira festa por paralelo bíblico. כומרא, jarro [?], revisa a preservação inicial kumra: contexto abri/bebi favorece recipiente, como o apoio, mas as imagens de Jastrow I p. 646-647 / PDF 662-663, כמר e remissões, não confirmaram a entrada exata nesse sentido. Limite mantido em vez de declarar confirmação inexistente. A yod elevada integra למשתיה, beber, retirada da posição isolada anterior de 15.",
-    "estado": "revisão futura em outro projeto; não validado"
+    "motivo": "רגלא, festa, mantém a consulta histórica II p.1449/PDF766; não determina mês ou Pessach. כומרא, jarro [?], continua hipótese contextual: Jastrow I p.646-647/PDF662-663, imagens reabertas em 09/12/2026, não confirmou o vocábulo nesse sentido. Procuraram-se כומרא/כמר/כמרה e as remissões, sem tratar o resultado OCR como prova de ausência. O original foi reaberto e não se trocou a grafia pela de um recipiente parecido. למשתיה contém yod elevada já incorporada. Jastrow II p.1637/PDF954, שתא/שתי, imagem aberta, documenta infinitivo למשתִי. O ה final pode ser objeto masculino singular, bebê-lo [?]; uma grafia ampliada do infinitivo continua alternativa, sem certeza inventada. A dúvida nova fica separada da dúvida do recipiente.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
+  },
+  {
+    "id": "1QAPGEN-XII-15-2",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XII",
+    "linha": "15",
+    "ocorrencia": 2,
+    "original": "[…]… די כרמי כומרא דן פתחת ושרית למשתיה ביום חד לשתא חמישיתא",
+    "proposta_portuguesa": "[...] de minha vinha este jarro [?] abri, e comecei a bebê-lo [?] no dia um do quinto ano.",
+    "notas": [
+      "N7"
+    ],
+    "motivo": "רגלא, festa, mantém a consulta histórica II p.1449/PDF766; não determina mês ou Pessach. כומרא, jarro [?], continua hipótese contextual: Jastrow I p.646-647/PDF662-663, imagens reabertas em 09/12/2026, não confirmou o vocábulo nesse sentido. Procuraram-se כומרא/כמר/כמרה e as remissões, sem tratar o resultado OCR como prova de ausência. O original foi reaberto e não se trocou a grafia pela de um recipiente parecido. למשתיה contém yod elevada já incorporada. Jastrow II p.1637/PDF954, שתא/שתי, imagem aberta, documenta infinitivo למשתִי. O ה final pode ser objeto masculino singular, bebê-lo [?]; uma grafia ampliada do infinitivo continua alternativa, sem certeza inventada. A dúvida nova fica separada da dúvida do recipiente.",
+    "estado": "revisão futura em outro projeto; não validado",
+    "revisao": "09/12/2026"
   }
 ]

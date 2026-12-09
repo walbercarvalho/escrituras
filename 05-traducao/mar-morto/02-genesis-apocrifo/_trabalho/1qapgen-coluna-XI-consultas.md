@@ -17,3 +17,9 @@
 ## N6, 15-16
 
 להון כואתך: serão como tu [?], futuro/contexto e forma pronominal ainda discutíveis. Jastrow I p. 626 / PDF 642, כוות, como/semelhante a, documenta a família, não toda a sequência qumrânica. [Estou] é suplemento português. Correção no lote XV-XVII: להון é forma futura de ser, comparável ao mesmo verbo em XV,9; retirados os colchetes indevidos de serão. A forma verbal está conservada, embora a construção completa continue em revisão. שלט em 16 foi entendido como imperativo governa; objeto preservado sem completar a palavra rompida antes de desertos.
+
+## Revisão de 09/12/2026, lote X-XI-XII-XIII-XIV
+
+Imagens abertas em 09/12/2026: Jastrow I p.140,338,597,626/PDF156,354,613,642; II p.1045,1080,1649-1650/PDF362,397,966-967.
+
+Notas correntes indicam resultado, forma procurada e limites; referências históricas são identificadas como anteriores. OCR foi apenas localizador. Nenhuma retificação de original neste lote.

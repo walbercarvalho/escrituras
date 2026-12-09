@@ -22,13 +22,13 @@
     {
       "numero": "9",
       "original": "[…] אבניא וחספיא הווא קצין ונסבין להון מנה חזה הוית לדהביא ולכס[פי]א",
-      "analise": "אבניא וחספיא: pedras e cacos/barro; הווא קצין ונסבין להון מנה: estavam cortando e tomando para si dela, perífraseplural; חזה הוית לדהביא ולכספיא: eu estava vendo ouro e prata como objetos com lamed, prata parcialmente restaurada.",
+      "analise": "אבניא וחספיא, pedras e cacos; הווא קצין ונסבין, auxiliar graficamente singular com particípios plurais, predicação passada traduzida estavam cortando e tomando, sem afirmar auxiliar plural. להון מנה, para si dela, dois sufixos. חזה הוית, particípio e auxiliar de primeira pessoa, eu via; לדהביא ולכס[פי]א, objetos, ouro e prata parcialmente restaurada.",
       "portugues": "[...] pedras e cacos, estavam cortando e tomando para si dela; eu via o ouro e a [prata],"
     },
     {
       "numero": "10",
       "original": "[…] פרזלא ולאילניא כולהון קצין ונסבין להון מנה חזה הוית לשמשא ולשהרא",
-      "analise": "פרזלא ולאילניא כולהון: ferro e todas árvores; קצין ונסבין repetidos, sujeitos não nomeados; חזה הוית לשמשא ולשהרא: vi o sol e a lua. Não excluir árvore por estranheza da série.",
+      "analise": "פרזלא ולאילניא כולהון, ferro e todas as árvores; קצין ונסבין להון מנה, particípios plurais e e com para si dela. חזה הוית, particípio de ver com perfeito de primeira pessoa de הוי, eu via, não simples perfeito vi. לשמשא ולשהרא, objetos sol e lua com ו preservado.",
       "portugues": "[...] o ferro e todas as árvores cortavam e tomavam para si dela; eu via o sol e a lua,"
     },
     {
@@ -46,13 +46,13 @@
     {
       "numero": "13",
       "original": "ואתפנית למחזה זיתא וארו הא זיתא גבר ברומא ושען שגיאן ועוב עופיאן שגיאן … הא",
-      "analise": "אתפנית למחזה זיתא: voltei-me para ver oliveira; זיתא גבר ברומא: oliveira cresceu em altura; ושען שגיאן: apoios/raízes? expressão a consultar; ועוב עופיאן שגיאן: espessura de muitos ramos, morfologia e encaixe incertos.",
-      "portugues": "E voltei-me para ver uma oliveira; e eis, a oliveira cresceu em altura, e muitas horas [?], e espessura de muitos ramos [?] [...] eis,"
+      "analise": "ואתפנית למחזה זיתא, ו e reflexivo de primeira pessoa, voltei-me para ver oliveira. וארו הא זיתא, ו, eis e הא, segundo eis [?] ou demonstrativo esta. גבר ברומא, cresceu em altura; ושען שגיאן, e muitas horas [?], não apoios/raízes como análise corrente; ועוב עופיאן שגיאן, e espessura de muitos ramos [?]. הא final, eis, preservado. N4.",
+      "portugues": "E voltei-me para ver uma oliveira; e eis, eis [?], a oliveira cresceu em altura, e muitas horas [?], e espessura de muitos ramos [?] [...] eis,"
     },
     {
       "numero": "14",
       "original": "אנ[ב]ין ברב … ומתחזה בהן מתבונך הוית בזיתא דן וארו משגית עלוהי …",
-      "analise": "אנבין ברב: frutos em grandeza, bet parcialmente restaurado; ומת חזה בהן: e visão nelas? מת חזה pode forma verbal; מתבונך הוית: estava contemplando, grafia final ך estranha, não corrigir silenciosamente; משגית עלוהי: aumentava ou olhava sobre ela, forma a consultar.",
+      "analise": "אנ[ב]ין ברב, frutos em abundância, bet restaurado. ומתחזה בהן, ו e forma participial reflexiva de aparecer com nelas/neles, proposta aparecia neles [?], não substantivo visão segmentado. מתבונך הוית, eu contemplava [?], com kaf final conservada e formação incerta; não corrigir para nun esperada. בזיתא דן, esta oliveira como complemento. וארו משגית עלוהי, e eis, abundância [?] de sua folhagem; a família quantitativa não demonstra a forma exata nem exclui sobre ela para עלוהי.",
       "portugues": "[frutos] em abundância [...] e aparecia neles [?]. Eu contemplava [?] esta oliveira, e eis, abundância [?] de sua folhagem [...]"
     },
     {
@@ -70,8 +70,8 @@
     {
       "numero": "17",
       "original": "רוחא מערב וחבטתה ואתרת מן עלוהי ומן אנבה ובדרתה לרוחיא ובתרה …",
-      "analise": "רוחא מערב וחבטתה: vento oeste a golpeou, sufixo feminino; ואתרת מן עלוהי ומן אנבה: retirou sua folhagem e fruto ou de sobre ela, leitura ambígua; ובדרתה לרוחיא: espalhou-a aos ventos; ובתרה: e depois dela, sem nomear outro vento.",
-      "portugues": "a ruach (רוחא, vento) do oeste a golpeou, e arrancou de sua folhagem e de seu fruto [?], e a espalhou aos ventos; e depois dela [...]"
+      "analise": "רוחא מערב, vento do oeste; וחבטתה, ו e golpeou com objeto feminino, e a golpeou, conjunção antes omitida. ואתרת מן עלוהי ומן אנבה, ו, retirou de sua folhagem e de seu fruto [?], מן repetido e sufixos; sobre ela permanece alternativa de עלוהי. ובדרתה לרוחיא, e a espalhou aos ventos; ובתרה, e depois dela, sem completar o próximo vento.",
+      "portugues": "a ruach (רוחא, vento) do oeste, e a golpeou, e arrancou de sua folhagem e de seu fruto [?], e a espalhou aos ventos; e depois dela [...]"
     },
     {
       "numero": "18-34",
@@ -100,27 +100,27 @@
     {
       "id": "N3",
       "linhas": "11-12",
-      "texto": "אסיפוהי: o consumiram [?], causativo de סוף com sufixo; Jastrow II p. 967 / PDF 284, סוף aramaico terminar/destruir, não apenas reunir. סף pode ser grafia breve de cessar/acabar, sem waw: cessou [?], repetido nas duas linhas sem eliminar a repetição. O nome água no início de 12 completa a oração iniciada no fim de 11. As linhas devem ser lidas em sequência; a morfologia da grafia curta continua aberta."
+      "texto": "אסיפוהי mantém o consumiram [?], proposta causativa de סוף com objeto de terceira pessoa. Jastrow II p.967-968/PDF284-285, imagens abertas em 09/12/2026, traz terminar/destruir, formas causativas e o homógrafo junco. A grafia, a vogal inicial não marcada e a ligação com os seres da terra e água não ficam provadas pela definição. Procuradas a forma inteira, אסיף e סוף, sem mudar letras para אסף. סף continua cessou [?], repetido em 11 e 12; a forma curta e o encaixe de מיא ainda admitem dúvida. Não se apaga a repetição nem se escolhe junco só pela homografia."
     },
     {
       "id": "N4",
       "linhas": "13",
-      "texto": "שען שגיאן: muitas horas [?], corrigido de apoios. Jastrow II p. 1609 / PDF 926, שעה, hora, e p. 1613 / PDF 930, שעתא e plurais aramaicos שעין/שעיא. O crescimento da oliveira não esclarece a ligação temporal, também duvidosa no apoio. A consulta de שען, apoio, II p. 1611 / PDF 928, foi hipótese descartada, não prova de raízes. עופיאן: ramos, Jastrow II p. 1099 / PDF 416, עפי, ramificação/folhagem; espessura de muitos ramos [?] conserva עוב e deixa o encaixe aberto."
+      "texto": "שען שגיאן mantém muitas horas [?]. Jastrow II p.1609,1613/PDF926,930, imagens abertas em 09/12/2026, documenta שעה e שעתא, hora/momento e plurais aramaicos; não resolve a ligação com o crescimento. A análise antiga apoios/raízes não é a corrente. עפי e formas de ramos/folhagem, II p.1099/PDF416, e עוב, espessura, II p.1034/PDF351, também abertos; espessura de muitos ramos [?] não tem nexo sintático completo. ארו הא tem duas palavras: I p.116/PDF132, ארו eis, e p.328/PDF344, הא eis ou demonstrativo. Reposto o segundo elemento: e eis, eis [?], a oliveira. Esta oliveira é alternativa do segundo termo, sem escolha silenciosa ou nova forma original."
     },
     {
       "id": "N5",
       "linhas": "14",
-      "texto": "אנ[ב]ין: [frutos] marca uma letra restaurada, bet, não perda integral. מתחזה é forma de aparecer, não substantivo visão separado; corrigido para aparecia neles [?], com referente aberto. מתבונך foi mantido no original como aparece na transcrição: final ך estranho em relação à forma esperada de contemplar; eu contemplava [?], Jastrow I p. 162 / PDF 178, בין/בון e reflexivos discernir/refletir. Não foi corrigido silenciosamente o original para מתבונן."
+      "texto": "אנ[ב]ין restaura somente bet: [frutos]. מתחזה é forma reflexiva/participial de aparecer, não substantivo visão separado; aparecia neles [?] continua com referente e alcance abertos. A consulta de חזה em I p.443/PDF459 foi aberta no lote anterior, não repetida neste lote. מתבונך permanece com kaf final, que não será trocada pela nun esperada por mera analogia. I p.162/PDF178, בין/בון e formas de refletir, imagem aberta em 09/12/2026, não prova esta forma exata; eu contemplava [?] é hipótese ainda documentada, não transcrição corrigida."
     },
     {
       "id": "N6",
       "linhas": "14",
-      "texto": "משגית עלוהי: abundância [?] de sua folhagem, revisto de detive-me sobre ela. Família סגי/סגיא de grandeza/quantidade em Jastrow II p. 954-955 / PDF 271-272; a grafia com shin e a forma completa משגית não são provadas por essa família. As buscas II p. 1521,1523 / PDF 838,840 também não confirmaram a palavra exata. O apoio lê abundância de folhas; mantida a hipótese contextual com dúvida, não uma definição inventada do verbete."
+      "texto": "משגית עלוהי conserva abundância [?] de sua folhagem. Jastrow II p.954-955/PDF271-272, סגי/סגיא, imagens abertas em 09/12/2026, oferece quantidade/grandeza, sem comprovar משגית. Procuradas a palavra completa e as bases שגי/סגי, considerando prefixo מ e final ת; não se retificou shin para samekh. A leitura da imagem não demonstrou nova palavra. O apoio favorece abundância, mas não é prova lexical. עלוהי também admite sobre ela/ele: II p.1080/PDF397, aberto neste lote, registra preposição e folhagem; conserva-se a reserva sobre toda a relação."
     },
     {
       "id": "N7",
       "linhas": "15",
-      "texto": "Folhagem [?] para עלוהי mantém a alternativa de sobre ela/ele. O contexto vegetal e a repetição em 17 favorecem folhas, sem eliminar a ambiguidade formal. Não retiradas as duas expressões de espanto: estava espantado e intensamente me espantei."
+      "texto": "עלוהי conserva folhagem [?], com sobre ela/ele como alternativa. Jastrow II p.1080/PDF397, על preposição e nome de folhas, imagem aberta em 09/12/2026; a consulta não decide o referente nem o nexo após a repetição de espanto. על זיתא דן e ועלוהי continuam dois complementos. שגי לחדא conserva muito, intensamente, sem eliminar estava espantado e me espantei."
     },
     {
       "id": "N8",
@@ -130,7 +130,7 @@
     {
       "id": "N9",
       "linhas": "17",
-      "texto": "Ruach é singular enfático da mesma família: vento do oeste. עלוהי e אנבה: folhagem/fruto com relações de remoção parcialmente ambíguas, mantido [?]. Não se completou o próximo vento após e depois dela. Nomes de ventos não foram transformados em personagens."
+      "texto": "רוחא מערב mantém a ruach do oeste. Reposto o e de וחבטתה: do oeste, e a golpeou, mesmo com a quebra da construção. אתרת conserva arrancou, sem impor número novo ao fruto. עלוהי e אנבה mantêm sufixos e relações de remoção parcialmente ambíguas, [?]. A família de folhas/preposição foi reaberta em II p.1080/PDF397; não decide sozinha de sua folhagem ou de sobre ela. Não se completou o vento seguinte após e depois dela."
     },
     {
       "id": "N10",
@@ -146,5 +146,10 @@
   "apoio_paginas_pdf": [
     60,
     62
-  ]
+  ],
+  "revisao_2026_12_09": {
+    "lote": "X-XI-XII-XIII-XIV",
+    "estado": "rascunho revisto; aprovação filológica pendente",
+    "relatorio": "revisao/lote-X-XI-XII-XIII-XIV/RELATORIO.md"
+  }
 }

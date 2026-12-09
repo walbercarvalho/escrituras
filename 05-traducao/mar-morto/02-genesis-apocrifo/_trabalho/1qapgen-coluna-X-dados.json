@@ -10,8 +10,8 @@
     {
       "numero": "1",
       "original": "רבא vacat באדין … כולא די בני מן …[…]",
-      "analise": "רבא: grande, adjetivo de referente perdido; באדין então, כולא tudo, די בני מן relativo filhos de..., não inventar oração na lacuna.",
-      "portugues": "grande. Então [...] tudo que os filhos de [...]"
+      "analise": "רבא é adjetivo grande, referente perdido; באדין, então; כולא, tudo; די relativo. בני permite filhos de/meus filhos e מן introduz relação truncada. A escolha filhos de agora tem [?], sem reconstruir oração. N1.",
+      "portugues": "grande. Então [...] tudo que os filhos de [?] [...]"
     },
     {
       "numero": "2",
@@ -34,7 +34,7 @@
     {
       "numero": "8",
       "original": "… והללו ושבחו …",
-      "analise": "והללו ושבחו: dois imperativos masculinos plurais, louvai e exaltai, famílias הלל e שבח. Não fundir ações.",
+      "analise": "והללו ושבחו: dois ו e formas masculinas plurais de הלל e שבח, imperativos ou perfeitos de terceira pessoa. Louvai e exaltai [?] é hipótese pelo כולכון de 9, sem excluir passado. Dois predicados conservados.",
       "portugues": "[...] e louvai e exaltai [?] [...]"
     },
     {
@@ -58,8 +58,8 @@
     {
       "numero": "12",
       "original": "…[…]תבותא נחת חד מן טורי הוררט ונור עלמא",
-      "analise": "תבותא נחת חד מן טורי הוררט: arca, desceu um de montes de Hurarat, relação com um incompleta; ונור עלמא: e fogo eterno ou fogo do mundo. Não substituir pelo nome moderno Ararate sem indicar nome tradicional.",
-      "portugues": "[...] a arca pousou [?] [sobre] um dos montes de Hurarat (Ararate), e fogo eterno [?]"
+      "analise": "תבותא, arca; נחת, família de descer, proposta desceu [?], com pessoa/concordância e sintaxe abertas. חד מן טורי הוררט, um dos montes de Hurarat; [sobre] supre ligação. ונור עלמא, ו e construto de fogo com mundo/eternidade, mantém fogo eterno [?].",
+      "portugues": "[...] a arca desceu [?] [sobre] um dos montes de Hurarat (Ararate), e fogo eterno [?]"
     },
     {
       "numero": "13",
@@ -70,19 +70,19 @@
     {
       "numero": "14",
       "original": "[…]… לקדמין …[…]… ותרבא על נורא אקטרת ותניאנא …",
-      "analise": "לקדמין: primeiro; ותרבא על נורא אקטרת: e a gordura sobre fogo fiz fumegar, קטר causativo1; ותנינא: e segundo, ordinal. Aleph menor pertence a לאיסוד de 15, não a 14.",
-      "portugues": "[...] primeiro [...] e a gordura no fogo fiz fumegar; e, segundo, [...]"
+      "analise": "לקדמין, primeiro; ותרבא על נורא אקטרת, ו, gordura, על sobre o fogo e causativo de primeira pessoa, fiz fumegar. ותניאנא, e segundo, conservando a grafia da fonte. Não há verbo pendurar. A inserção de לאיסוד pertence a 15.",
+      "portugues": "[...] primeiro [...] e a gordura sobre o fogo fiz fumegar; e, segundo, [...]"
     },
     {
       "numero": "15",
       "original": "… דמהון לאיסוד מדבחא … וכול בשרהון על מדבחא אקטרת ותליתי לבני שפנינא",
-      "analise": "דמהון לאיסוד מדבחא: sangue deles na base do altar, a consultar; וכול בשרהון sobre altar fiz fumegar, carnes deles; ותליתי לבני שפנינא: e terceiro para filhotes de rolas, não verbo pendurar. Não inventar número de aves.",
-      "portugues": "[...] o sangue deles, à base do altar [...] e toda a carne deles sobre o altar fiz fumegar; e, terceiro, os filhotes de rolas"
+      "analise": "דמהון, sangue com sufixo deles; לאיסוד מדבחא, à base do altar; וכול בשרהון, e toda a carne deles, coletivo. על מדבחא אקטרת, sobre o altar fiz fumegar; ותליתי לבני שפנינא, e terceiro para os filhotes de rolas. ל conservada, sem criar número ou verbo perdido.",
+      "portugues": "[...] o sangue deles, à base do altar [...] e toda a carne deles sobre o altar fiz fumegar; e, terceiro, para os filhotes de rolas"
     },
     {
       "numero": "16",
       "original": "… על מדבחא קרבנא …הון עליה יהבת סולת נשיפא פילא במשח עם לבונא למנחא",
-      "analise": "קרבנא, oferta; עליה יהבת: sobre ele dei; סולת נשיפא פילא במשח: farinha fina, seca/umedecida? dois qualificadores a consultar; עם לבונא למנחא: com incenso para oferta/oblação. Não pressupor nomes de rito hebraico sem fonte.",
+      "analise": "על מדבחא קרבנא, sobre o altar, oferta; …הון, fim de forma com sufixo deles não reconstruída. עליה יהבת, sobre ela pus, perfeito de primeira pessoa com sufixo de terceira pessoa. סולת נשיפא פילא במשח, farinha fina, pura [?], misturada [?] com óleo: as duas qualificações não têm identificação exata demonstrada. עם לבונא למנחא, junto com incenso, como oferta de alimento. N6.",
       "portugues": "[...] sobre o altar, oferta [...] deles; sobre ela pus farinha fina, pura [?], misturada [?] com óleo, junto com incenso, como oferta de alimento,"
     },
     {
@@ -108,32 +108,32 @@
     {
       "id": "N1",
       "linhas": "1-3",
-      "texto": "Fragmentos, sem recompor o que veio antes de grande. בני pode filhos de ou meus filhos conforme a segmentação; conservada a construção de filhos de, sem suprir meu. לנוח, a Noach [?], pode também admitir ligação com repousar em outra sintaxe. Noach segue o nome de V,29, Jastrow II p. 893 / PDF 210; a consulta do nome não decide o referente desta linha."
+      "texto": "Fragmentos, sem recompor o que veio antes de grande. בני pode ser filhos de ou meus filhos, e מן conserva início de relação cujo complemento se perdeu. A proposta filhos de recebeu [?] em 09/12/2026 para que a alternativa já reconhecida não fique só na nota. Jastrow I p.188-189/PDF204-205, בר/ברא e uso poético בן, foi aberto como comparação lexical: não resolve esta segmentação qumrânica. לנוח, a Noach [?], continua também compatível com ligação a repousar em outra sintaxe; as páginas II p.894-895/PDF211-212 não decidiram essa função. O nome foi consultado no lote anterior em II p.893/PDF210. Não se aprovou nome nem referente."
     },
     {
       "id": "N2",
       "linhas": "4-11",
-      "texto": "4-7: intervalo sem palavras. הללו ושבחו, 8: formas podem ser imperativos plurais ou perfeitos de terceira pessoa. Lamentação não foi inventada. Mantidos louvai e exaltai [?], em relação possível com todos vós de 9; inglês escolhe passado. Jastrow I p. 353 / PDF 369, הלל, louvar, não decide o tempo sem contexto. מרכון, vosso Senhor: Mareh é a forma portuguesa da família מר, Jastrow II p. 834 / PDF 151; sufixo plural expresso em vosso. Melekh em 10 segue II,4, Jastrow II p. 791 / PDF 108. Não eliminadas as expressões repetidas de duração."
+      "texto": "4-7: intervalo sem palavras. הללו ושבחו, 8: imperativos masculinos plurais ou perfeitos de terceira pessoa plural. Conservados louvai e exaltai [?], em relação possível com todos vós de 9; o apoio escolhe passado. Jastrow I p.353/PDF369, הלל, imagem reaberta em 09/12/2026, confirma louvar, sem decidir o tempo ou modo. Lamentação não foi inventada. מרכון contém sufixo plural, vosso, e Melekh conserva o título; consultas onomásticas anteriores não foram repetidas. As expressões de duração de 10 permanecem distintas."
     },
     {
       "id": "N3",
       "linhas": "12",
-      "texto": "נחת: Jastrow II p. 897 / PDF 214, aramaico descer. Pousou [?] é proposta contextual para a arca e os montes; [sobre] é suplemento, não preposição conservada. Morfologia e construção ficam abertas. Hurarat, הוררט, hwrrṭ em consoantes, com vogais convencionais e Ararate como nome tradicional; busca no índice do Jastrow sem entrada própria confirmada. Não identificada montanha moderna nem etimologia. נור עלמא admite fogo eterno [?] ou fogo do mundo; עלמא, mundo/eternidade, Jastrow II p. 1084-1085 / PDF 401-402. A hipótese temporal do apoio foi mantida sem eliminar a alternativa do construto."
+      "texto": "נחת: a consulta de Jastrow II p.897/PDF214, já aberta no lote V-VII, documenta descer. Em 09/12/2026, desceu [?] substitui pousou [?], em coerência com XII,8, sem fechar a morfologia ou a ligação com a arca. [Sobre] continua suplemento: a preposição não está conservada. Hurarat mantém a proposta gráfica anterior, sem nova identificação moderna ou etimologia. נור עלמא admite fogo eterno [?] ou fogo do mundo; a consulta de עולם em II p.1084-1085/PDF401-402 é histórica, com PDF402 aberto no lote anterior. O contexto perdido não elimina a alternativa nominal."
     },
     {
       "id": "N4",
       "linhas": "13",
-      "texto": "כפרת, primeira pessoa, fiz expiação por toda a terra inteira. Jastrow I p. 661-662 / PDF 677-678, כפר: expiar e formas aramaicas. Toda/inteira conserva a redundância. Não se explicitou pecados nem rito ausente na linha."
+      "texto": "כפרת, primeira pessoa singular, forma intensiva da família כפר: fiz expiação por toda a terra inteira. Jastrow I p.661-662/PDF677-678, imagens abertas em 09/12/2026, distingue a acepção de expiar e a homografia negar/renunciar. O contexto ritual favorece a primeira, sem explicitar pecados nem rito ausente. Toda/inteira conserva a redundância."
     },
     {
       "id": "N5",
       "linhas": "14-15",
-      "texto": "אקטרת é causativo de קטר: fiz fumegar, Jastrow II p. 1352-1353 / PDF 669-670, queimar/fazer subir fumaça ou incenso. Aves e gordura não foram transformadas em incenso material. O א elevado de PDF 57 integra לאיסוד em 15, não a linha 14; normalização registrada, sem duplicação. ותנינא e ותליתי são segundo/terceiro, não pendurei. בני שפנינא: filhotes de rolas, Jastrow II p. 1618 / PDF 935, שפנינא, rola. Não acrescentado número de aves."
+      "texto": "אקטרת é causativo de קטר, fiz fumegar, Jastrow II p.1352-1353/PDF669-670, imagens abertas em 09/12/2026. על נורא recebeu sobre o fogo, como sobre o altar em 15. לבני conserva para os filhotes; o regente e o número de aves não foram inventados. ותניאנא e ותליתי são segundo e terceiro. A análise antiga grafava ותנינא, diferente da forma recebida: sincronizada sem alterar o original. A inserção elevada de לאיסוד já estava incorporada; não houve nova retificação. A referência anterior de שפנינא, rola, II p.1618/PDF935, não foi reaberta neste lote."
     },
     {
       "id": "N6",
       "linhas": "16",
-      "texto": "סולת: farinha fina, Jastrow II p. 998 / PDF 315, סולת e aramaico סולתא. נשיפא e פילא têm propostas pura [?] e misturada [?] em óleo, ainda sem verbetes exatos confirmados. Buscas visuais Jastrow II p. 939-940 / PDF 256-257, e p. 1182,1184 / PDF 499,501, não confirmam os dois qualificadores; as entradas vistas são outras. O contexto farinha/óleo e o apoio favorecem mistura, sem validar a formação. O português mantém dois qualificadores, em vez de omitir um deles. Oferta de alimento distingue מנחא de קרבנא, oferta geral; não se impôs terminologia hebraica de outro testemunho."
+      "texto": "סולת conserva farinha fina; a consulta II p.998/PDF315 é anterior e não foi repetida. נשיפא, pura [?], e פילא, misturada [?], continuam hipóteses sem entrada exata confirmada. Em 09/12/2026 abriram-se II p.939-940/PDF256-257, com נשיפה na família de soprar, e p.1182,1184/PDF499,501, com outras famílias de פלל e formas semelhantes. Buscar a palavra inteira e as bases נשף/נשב e פיל/פלל não demonstrou esses qualificadores; a falta de resultado do localizador não prova inexistência. A imagem do original foi relida, sem mudar letras por analogia com farinha e óleo. O apoio favorece a hipótese, mas não a valida. Mantidos os dois termos e os dois [?]. מנחא e קרבנא continuam distintos."
     },
     {
       "id": "N7",
@@ -149,5 +149,10 @@
   "apoio_paginas_pdf": [
     58,
     60
-  ]
+  ],
+  "revisao_2026_12_09": {
+    "lote": "X-XI-XII-XIII-XIV",
+    "estado": "rascunho revisto; aprovação filológica pendente",
+    "relatorio": "revisao/lote-X-XI-XII-XIII-XIV/RELATORIO.md"
+  }
 }

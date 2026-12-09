@@ -29,3 +29,9 @@ Fragmentos, sem recompor o que veio antes de grande. בני pode filhos de ou me
 ## N7, 17-18
 
 הוית יהב é perífrase: eu punha sal, não ação isolada reduzida sem nota. מקטורתי: minha queima, família קטר, não novo objeto de incenso. ל[ש]מיא restaura somente shin: [shamayin] indica perda parcial, e o original em parênteses conserva [ש]מיא; forma aramaica enfática, Jastrow II p. 1595 / PDF 912. A yod menor de PDF 59 integra תיבותא em XI,1, retirada de X,18. Ilaya segue o título de II,4; nenhum verbo foi criado após então.
+
+## Revisão de 09/12/2026, lote X-XI-XII-XIII-XIV
+
+Imagens abertas em 09/12/2026: Jastrow I p.188-189,353/PDF204-205,369; II p.894-895,939-940,1182,1184/PDF211-212,256-257,499,501. נחת e עולם: consultas no lote anterior, indicadas em N3.
+
+Notas correntes indicam resultado, forma procurada e limites; referências históricas são identificadas como anteriores. OCR foi apenas localizador. Nenhuma retificação de original neste lote.

@@ -1,0 +1,23 @@
+{
+  "commit": "5a3bc10a1da2d917d9e4a01645322e05cb71ac26",
+  "hashes": {
+    "1q20-fragmentos-dados.json": "b44487cd9b5a98c038665b9d2081b068eeea50f9bf77f2329ca24e18375d6287",
+    "1qapgen-coluna-I-dados.json": "9241432e16dd2e24545517e60236192ebdb5300bee6a197c632a7b5358cbbb1e",
+    "1qapgen-coluna-II-dados.json": "fab18f358d8a8db8fa9ea17bc3262c2cf3eaf6b4fde314b7f646dda50eda9c68",
+    "1qapgen-coluna-V-dados.json": "076de5b95819b81d09d12d1118e3f71a57e60d494a915cf54e31a15c80627ba0",
+    "1qapgen-coluna-VI-dados.json": "2aab1b137688f812e0fd46397c743cd9125f0279bd9e89efdd7057887327d891",
+    "1qapgen-coluna-VII-dados.json": "18a69e900b97bdfbded045a59ec553c3b8286315746da4b071683ea153cd9c2c",
+    "1qapgen-coluna-X-dados.json": "f7631ea3a7585f2195342b1a6262400fd78a2ee1cc656ad07b4ca28bbce851b9",
+    "1qapgen-coluna-XI-dados.json": "3d3c99f61315b0852e33bf9b501fee932a1782e9eb0f2edaf3e8560ddcaecc6f",
+    "1qapgen-coluna-XII-dados.json": "343698c99a9dc575edc9e782a760f0ee2025e4021ef6abf35843f7ea96bc6e88",
+    "1qapgen-coluna-XIII-dados.json": "b23d88fca78cd487eef1b8b1f6fb3a1d482ca8c0f3ed5c1164f59182bc17ca97",
+    "1qapgen-coluna-XIV-dados.json": "ab4e153ad500ac196cc1dbf1f4bc5d90f5db0e16a83520865a8c9a4a5f953668",
+    "1qapgen-coluna-XIX-dados.json": "466d60015f9cab2c81747639ffdd5c248fde106abfa71aa9817cad4e3a347ec0",
+    "1qapgen-coluna-XV-dados.json": "b1ea24c3d3210e201f27e939261421e9348c96cad79e0d1d3acbe60c6bf5da1e",
+    "1qapgen-coluna-XVI-dados.json": "ab118b02250d30f47de80914a35629e1cc6c434032a607fbe64a91efcd3a1804",
+    "1qapgen-coluna-XVII-dados.json": "3da1691a936914d8d226de198d6de7cb091835cbf4edb20038f7e6ac21bada30",
+    "1qapgen-coluna-XX-dados.json": "df00429b8e4f740c096beb5977aaeab491edac1f2ff1d94177bcacf9e56bd0da",
+    "1qapgen-coluna-XXI-dados.json": "b31eb3850d47517feb0b2b6cceaa61e41e5ed426a1688cace13aa09f9ea69b25",
+    "1qapgen-coluna-XXII-dados.json": "8e6f2c999c5a9492ce1388f452a3766edcee0bec02df8044f3284d1d375bfa8b"
+  }
+}

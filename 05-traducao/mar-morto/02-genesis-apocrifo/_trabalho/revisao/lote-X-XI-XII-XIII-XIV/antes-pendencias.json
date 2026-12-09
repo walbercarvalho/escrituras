@@ -1,0 +1,467 @@
+{
+  "X": [
+    {
+      "id": "1QAPGEN-X-2-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "X",
+      "linha": "2",
+      "ocorrencia": 1,
+      "original": "לנוח …[…]",
+      "proposta_portuguesa": "a Noach [?] [...]",
+      "notas": [
+        "N1"
+      ],
+      "motivo": "Fragmentos, sem recompor o que veio antes de grande. בני pode filhos de ou meus filhos conforme a segmentação; conservada a construção de filhos de, sem suprir meu. לנוח, a Noach [?], pode também admitir ligação com repousar em outra sintaxe. Noach segue o nome de V,29, Jastrow II p. 893 / PDF 210; a consulta do nome não decide o referente desta linha.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-X-8-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "X",
+      "linha": "8",
+      "ocorrencia": 1,
+      "original": "… והללו ושבחו …",
+      "proposta_portuguesa": "[...] e louvai e exaltai [?] [...]",
+      "notas": [
+        "N2"
+      ],
+      "motivo": "4-7: intervalo sem palavras. הללו ושבחו, 8: formas podem ser imperativos plurais ou perfeitos de terceira pessoa. Lamentação não foi inventada. Mantidos louvai e exaltai [?], em relação possível com todos vós de 9; inglês escolhe passado. Jastrow I p. 353 / PDF 369, הלל, louvar, não decide o tempo sem contexto. מרכון, vosso Senhor: Mareh é a forma portuguesa da família מר, Jastrow II p. 834 / PDF 151; sufixo plural expresso em vosso. Melekh em 10 segue II,4, Jastrow II p. 791 / PDF 108. Não eliminadas as expressões repetidas de duração.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-X-12-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "X",
+      "linha": "12",
+      "ocorrencia": 1,
+      "original": "…[…]תבותא נחת חד מן טורי הוררט ונור עלמא",
+      "proposta_portuguesa": "[...] a arca pousou [?] [sobre] um dos montes de Hurarat (Ararate), e fogo eterno [?]",
+      "notas": [
+        "N3"
+      ],
+      "motivo": "נחת: Jastrow II p. 897 / PDF 214, aramaico descer. Pousou [?] é proposta contextual para a arca e os montes; [sobre] é suplemento, não preposição conservada. Morfologia e construção ficam abertas. Hurarat, הוררט, hwrrṭ em consoantes, com vogais convencionais e Ararate como nome tradicional; busca no índice do Jastrow sem entrada própria confirmada. Não identificada montanha moderna nem etimologia. נור עלמא admite fogo eterno [?] ou fogo do mundo; עלמא, mundo/eternidade, Jastrow II p. 1084-1085 / PDF 401-402. A hipótese temporal do apoio foi mantida sem eliminar a alternativa do construto.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-X-12-2",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "X",
+      "linha": "12",
+      "ocorrencia": 2,
+      "original": "…[…]תבותא נחת חד מן טורי הוררט ונור עלמא",
+      "proposta_portuguesa": "[...] a arca pousou [?] [sobre] um dos montes de Hurarat (Ararate), e fogo eterno [?]",
+      "notas": [
+        "N3"
+      ],
+      "motivo": "נחת: Jastrow II p. 897 / PDF 214, aramaico descer. Pousou [?] é proposta contextual para a arca e os montes; [sobre] é suplemento, não preposição conservada. Morfologia e construção ficam abertas. Hurarat, הוררט, hwrrṭ em consoantes, com vogais convencionais e Ararate como nome tradicional; busca no índice do Jastrow sem entrada própria confirmada. Não identificada montanha moderna nem etimologia. נור עלמא admite fogo eterno [?] ou fogo do mundo; עלמא, mundo/eternidade, Jastrow II p. 1084-1085 / PDF 401-402. A hipótese temporal do apoio foi mantida sem eliminar a alternativa do construto.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-X-16-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "X",
+      "linha": "16",
+      "ocorrencia": 1,
+      "original": "… על מדבחא קרבנא …הון עליה יהבת סולת נשיפא פילא במשח עם לבונא למנחא",
+      "proposta_portuguesa": "[...] sobre o altar, oferta [...] deles; sobre ela pus farinha fina, pura [?], misturada [?] com óleo, junto com incenso, como oferta de alimento,",
+      "notas": [
+        "N6"
+      ],
+      "motivo": "סולת: farinha fina, Jastrow II p. 998 / PDF 315, סולת e aramaico סולתא. נשיפא e פילא têm propostas pura [?] e misturada [?] em óleo, ainda sem verbetes exatos confirmados. Buscas visuais Jastrow II p. 939-940 / PDF 256-257, e p. 1182,1184 / PDF 499,501, não confirmam os dois qualificadores; as entradas vistas são outras. O contexto farinha/óleo e o apoio favorecem mistura, sem validar a formação. O português mantém dois qualificadores, em vez de omitir um deles. Oferta de alimento distingue מנחא de קרבנא, oferta geral; não se impôs terminologia hebraica de outro testemunho.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-X-16-2",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "X",
+      "linha": "16",
+      "ocorrencia": 2,
+      "original": "… על מדבחא קרבנא …הון עליה יהבת סולת נשיפא פילא במשח עם לבונא למנחא",
+      "proposta_portuguesa": "[...] sobre o altar, oferta [...] deles; sobre ela pus farinha fina, pura [?], misturada [?] com óleo, junto com incenso, como oferta de alimento,",
+      "notas": [
+        "N6"
+      ],
+      "motivo": "סולת: farinha fina, Jastrow II p. 998 / PDF 315, סולת e aramaico סולתא. נשיפא e פילא têm propostas pura [?] e misturada [?] em óleo, ainda sem verbetes exatos confirmados. Buscas visuais Jastrow II p. 939-940 / PDF 256-257, e p. 1182,1184 / PDF 499,501, não confirmam os dois qualificadores; as entradas vistas são outras. O contexto farinha/óleo e o apoio favorecem mistura, sem validar a formação. O português mantém dois qualificadores, em vez de omitir um deles. Oferta de alimento distingue מנחא de קרבנא, oferta geral; não se impôs terminologia hebraica de outro testemunho.",
+      "estado": "revisão futura em outro projeto; não validado"
+    }
+  ],
+  "XI": [
+    {
+      "id": "1QAPGEN-XI-12-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XI",
+      "linha": "12",
+      "ocorrencia": 1,
+      "original": "… עליהא עדן בעליהון ובאנבהון וארעא כולהא מליא דתא ועשב ועבור אדין ברכת למרה",
+      "proposta_portuguesa": "[...] sobre ela, deleite [?] em suas folhas e em seus frutos; e a terra inteira cheia de vegetação, erva e cereal. Então abençoei a Mareh (מרה, Senhor de)",
+      "notas": [
+        "N3"
+      ],
+      "motivo": "עליהא, sobre ela, não identifica antecedente perdido. עדן: deleite [?], família de prazer, Jastrow II p. 1045 / PDF 362; a construção nominal com folhas/frutos continua fragmentária. עלא, folha, Jastrow II p. 1080 / PDF 397, consulta anterior da família; não interpretar todos os על como preposição. דתא, עשב, עבור: vegetação, erva, cereal, três termos mantidos. Mareh com complemento perdido permanece incompleto na passagem seguinte.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XI-13-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XI",
+      "linha": "13",
+      "ocorrencia": 1,
+      "original": "[…]… לעלם הוא ולה תשבחתא ותבת וברכת די רחם על ארעא ודי אעדי ואבד מנהא",
+      "proposta_portuguesa": "[...] para sempre ele [é], e a ele o louvor; e voltei [?] e abençoei, porque teve compaixão da terra e porque removeu e destruiu dela",
+      "notas": [
+        "N4"
+      ],
+      "motivo": "ותבת foi conservado voltei [?], mas também pode ser advérbio verbal de repetição, voltei a/novamente. Jastrow II p. 1649-1650 / PDF 966-967, תוב, retornar e novamente. O inglês expressa voltei a abençoar; não se afirmou deslocamento geográfico. Orações nominais ele [é] e a ele o louvor não foram fundidas. Removeu e destruiu conservados como dois verbos.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XI-14-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XI",
+      "linha": "14",
+      "ocorrencia": 1,
+      "original": "כול עבדי חמסא ורשעא ושקרא ופלט … בדילה vacat",
+      "proposta_portuguesa": "todos os praticantes de violência e perversidade e mentira; e livrou [...] por causa dele [?].",
+      "notas": [
+        "N5"
+      ],
+      "motivo": "בדילה: por causa dele [?]. O referente está perdido: pode remeter a Noach ou outro antecedente; o inglês também deixa pronome. Não se resolveu a referência por doutrina. רשעא, perversidade, segue Jastrow II p. 1501 / PDF 818; o verbo livrar não apaga os três grupos de conduta.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XI-15-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XI",
+      "linha": "15",
+      "ocorrencia": 1,
+      "original": "… מלל עמי ולי אמר אל תדחל יא נוח עמך אנה ועם בניך די להון כואתך לעלמים",
+      "proposta_portuguesa": "[...] falou comigo e a mim disse: “Não temas, ó Noach; contigo [estou] eu, e com teus filhos que serão como tu [?], para as eternidades.",
+      "notas": [
+        "N6"
+      ],
+      "motivo": "להון כואתך: serão como tu [?], futuro/contexto e forma pronominal ainda discutíveis. Jastrow I p. 626 / PDF 642, כוות, como/semelhante a, documenta a família, não toda a sequência qumrânica. [Estou] é suplemento português. Correção no lote XV-XVII: להון é forma futura de ser, comparável ao mesmo verbo em XV,9; retirados os colchetes indevidos de serão. A forma verbal está conservada, embora a construção completa continue em revisão. שלט em 16 foi entendido como imperativo governa; objeto preservado sem completar a palavra rompida antes de desertos.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XI-17-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XI",
+      "linha": "17",
+      "ocorrencia": 1,
+      "original": "יהב לך ולבניך כולא למאכל בירקא ועשבא די ארעא ברם כול דם לא תאכלון אימתכון ודחלתכון",
+      "proposta_portuguesa": "dou a ti e a teus filhos tudo como alimento, com [?] as verduras e a erva da terra. Mas nenhum sangue comereis. Vosso terror e vosso temor",
+      "notas": [
+        "N7"
+      ],
+      "motivo": "בירקא: com [?] as verduras, podendo admitir leitura comparativa/locativa ou alimento entre vegetação; a frase perdida impede fixar o alcance. O apoio adota comer das verduras, sem validar automaticamente a sintaxe. Mas nenhum sangue comereis mantém a proibição absoluta, sem harmonização. Vosso terror e vosso temor ficam sem verbo, que não foi recomposto. 18-24: intervalo de lacuna na imagem, recuperado como registro onde o agrupamento preliminar tinha texto vazio.",
+      "estado": "revisão futura em outro projeto; não validado"
+    }
+  ],
+  "XII": [
+    {
+      "id": "1QAPGEN-XII-9-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XII",
+      "linha": "9",
+      "ocorrencia": 1,
+      "original": "[…] ארו צדיתא הואת שגיא בארעא ויל[ידו ]ל[… ב]נן מן בתר מבולא",
+      "proposta_portuguesa": "[...] Eis, a desolação [era] grande na terra, e [geraram] [...] [filhas] [?] depois do dilúvio.",
+      "notas": [
+        "N2"
+      ],
+      "motivo": "Hurarat segue X,12; não nova identificação geográfica. Partes baixas desta montanha conserva o plural שפולי e o singular טורא. צדיתא, desolação, Jastrow II p. 1262 / PDF 579, צדא e צדיאתא/צדיותא, desolar/desolação. Em 9, verbo de gerar e filhas são parcialmente restaurados: [geraram] [...] [filhas] [?] mantém o nexo truncado e a voz em aberto; o apoio prefere nascimento passivo.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XII-15-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XII",
+      "linha": "15",
+      "ocorrencia": 1,
+      "original": "[…]… די כרמי כומרא דן פתחת ושרית למשתיה ביום חד לשתא חמישיתא",
+      "proposta_portuguesa": "[...] de minha vinha este jarro [?] abri, e comecei a beber no dia um do quinto ano.",
+      "notas": [
+        "N7"
+      ],
+      "motivo": "רגלא: festa, Jastrow II p. 1449 / PDF 766, רגל/רגלא, pé e festa/peregrinação. Não determinado o mês ou o nome da primeira festa por paralelo bíblico. כומרא, jarro [?], revisa a preservação inicial kumra: contexto abri/bebi favorece recipiente, como o apoio, mas as imagens de Jastrow I p. 646-647 / PDF 662-663, כמר e remissões, não confirmaram a entrada exata nesse sentido. Limite mantido em vez de declarar confirmação inexistente. A yod elevada integra למשתיה, beber, retirada da posição isolada anterior de 15.",
+      "estado": "revisão futura em outro projeto; não validado"
+    }
+  ],
+  "XIII": [
+    {
+      "id": "1QAPGEN-XIII-11-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XIII",
+      "linha": "11",
+      "ocorrencia": 1,
+      "original": "ולכוכביא קצין ונסבין להון מנה חזה הוית עד די אסיפוהי שרץ ארעא ושרץ מיא וסף",
+      "proposta_portuguesa": "e as estrelas cortavam e tomavam para si dela. Eu via até que o consumiram [?] os rastejantes da terra e os rastejantes da água, e cessou [?]",
+      "notas": [
+        "N3"
+      ],
+      "motivo": "אסיפוהי: o consumiram [?], causativo de סוף com sufixo; Jastrow II p. 967 / PDF 284, סוף aramaico terminar/destruir, não apenas reunir. סף pode ser grafia breve de cessar/acabar, sem waw: cessou [?], repetido nas duas linhas sem eliminar a repetição. O nome água no início de 12 completa a oração iniciada no fim de 11. As linhas devem ser lidas em sequência; a morfologia da grafia curta continua aberta.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XIII-11-2",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XIII",
+      "linha": "11",
+      "ocorrencia": 2,
+      "original": "ולכוכביא קצין ונסבין להון מנה חזה הוית עד די אסיפוהי שרץ ארעא ושרץ מיא וסף",
+      "proposta_portuguesa": "e as estrelas cortavam e tomavam para si dela. Eu via até que o consumiram [?] os rastejantes da terra e os rastejantes da água, e cessou [?]",
+      "notas": [
+        "N3"
+      ],
+      "motivo": "אסיפוהי: o consumiram [?], causativo de סוף com sufixo; Jastrow II p. 967 / PDF 284, סוף aramaico terminar/destruir, não apenas reunir. סף pode ser grafia breve de cessar/acabar, sem waw: cessou [?], repetido nas duas linhas sem eliminar a repetição. O nome água no início de 12 completa a oração iniciada no fim de 11. As linhas devem ser lidas em sequência; a morfologia da grafia curta continua aberta.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XIII-12-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XIII",
+      "linha": "12",
+      "ocorrencia": 1,
+      "original": "מיא וסף vacat",
+      "proposta_portuguesa": "a água e cessou [?].",
+      "notas": [
+        "N3"
+      ],
+      "motivo": "אסיפוהי: o consumiram [?], causativo de סוף com sufixo; Jastrow II p. 967 / PDF 284, סוף aramaico terminar/destruir, não apenas reunir. סף pode ser grafia breve de cessar/acabar, sem waw: cessou [?], repetido nas duas linhas sem eliminar a repetição. O nome água no início de 12 completa a oração iniciada no fim de 11. As linhas devem ser lidas em sequência; a morfologia da grafia curta continua aberta.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XIII-13-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XIII",
+      "linha": "13",
+      "ocorrencia": 1,
+      "original": "ואתפנית למחזה זיתא וארו הא זיתא גבר ברומא ושען שגיאן ועוב עופיאן שגיאן … הא",
+      "proposta_portuguesa": "E voltei-me para ver uma oliveira; e eis, a oliveira cresceu em altura, e muitas horas [?], e espessura de muitos ramos [?] [...] eis,",
+      "notas": [
+        "N4"
+      ],
+      "motivo": "שען שגיאן: muitas horas [?], corrigido de apoios. Jastrow II p. 1609 / PDF 926, שעה, hora, e p. 1613 / PDF 930, שעתא e plurais aramaicos שעין/שעיא. O crescimento da oliveira não esclarece a ligação temporal, também duvidosa no apoio. A consulta de שען, apoio, II p. 1611 / PDF 928, foi hipótese descartada, não prova de raízes. עופיאן: ramos, Jastrow II p. 1099 / PDF 416, עפי, ramificação/folhagem; espessura de muitos ramos [?] conserva עוב e deixa o encaixe aberto.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XIII-13-2",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XIII",
+      "linha": "13",
+      "ocorrencia": 2,
+      "original": "ואתפנית למחזה זיתא וארו הא זיתא גבר ברומא ושען שגיאן ועוב עופיאן שגיאן … הא",
+      "proposta_portuguesa": "E voltei-me para ver uma oliveira; e eis, a oliveira cresceu em altura, e muitas horas [?], e espessura de muitos ramos [?] [...] eis,",
+      "notas": [
+        "N4"
+      ],
+      "motivo": "שען שגיאן: muitas horas [?], corrigido de apoios. Jastrow II p. 1609 / PDF 926, שעה, hora, e p. 1613 / PDF 930, שעתא e plurais aramaicos שעין/שעיא. O crescimento da oliveira não esclarece a ligação temporal, também duvidosa no apoio. A consulta de שען, apoio, II p. 1611 / PDF 928, foi hipótese descartada, não prova de raízes. עופיאן: ramos, Jastrow II p. 1099 / PDF 416, עפי, ramificação/folhagem; espessura de muitos ramos [?] conserva עוב e deixa o encaixe aberto.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XIII-14-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XIII",
+      "linha": "14",
+      "ocorrencia": 1,
+      "original": "אנ[ב]ין ברב … ומתחזה בהן מתבונך הוית בזיתא דן וארו משגית עלוהי …",
+      "proposta_portuguesa": "[frutos] em abundância [...] e aparecia neles [?]. Eu contemplava [?] esta oliveira, e eis, abundância [?] de sua folhagem [...]",
+      "notas": [
+        "N5",
+        "N6"
+      ],
+      "motivo": "אנ[ב]ין: [frutos] marca uma letra restaurada, bet, não perda integral. מתחזה é forma de aparecer, não substantivo visão separado; corrigido para aparecia neles [?], com referente aberto. מתבונך foi mantido no original como aparece na transcrição: final ך estranho em relação à forma esperada de contemplar; eu contemplava [?], Jastrow I p. 162 / PDF 178, בין/בון e reflexivos discernir/refletir. Não foi corrigido silenciosamente o original para מתבונן. משגית עלוהי: abundância [?] de sua folhagem, revisto de detive-me sobre ela. Família סגי/סגיא de grandeza/quantidade em Jastrow II p. 954-955 / PDF 271-272; a grafia com shin e a forma completa משגית não são provadas por essa família. As buscas II p. 1521,1523 / PDF 838,840 também não confirmaram a palavra exata. O apoio lê abundância de folhas; mantida a hipótese contextual com dúvida, não uma definição inventada do verbete.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XIII-14-2",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XIII",
+      "linha": "14",
+      "ocorrencia": 2,
+      "original": "אנ[ב]ין ברב … ומתחזה בהן מתבונך הוית בזיתא דן וארו משגית עלוהי …",
+      "proposta_portuguesa": "[frutos] em abundância [...] e aparecia neles [?]. Eu contemplava [?] esta oliveira, e eis, abundância [?] de sua folhagem [...]",
+      "notas": [
+        "N5",
+        "N6"
+      ],
+      "motivo": "אנ[ב]ין: [frutos] marca uma letra restaurada, bet, não perda integral. מתחזה é forma de aparecer, não substantivo visão separado; corrigido para aparecia neles [?], com referente aberto. מתבונך foi mantido no original como aparece na transcrição: final ך estranho em relação à forma esperada de contemplar; eu contemplava [?], Jastrow I p. 162 / PDF 178, בין/בון e reflexivos discernir/refletir. Não foi corrigido silenciosamente o original para מתבונן. משגית עלוהי: abundância [?] de sua folhagem, revisto de detive-me sobre ela. Família סגי/סגיא de grandeza/quantidade em Jastrow II p. 954-955 / PDF 271-272; a grafia com shin e a forma completa משגית não são provadas por essa família. As buscas II p. 1521,1523 / PDF 838,840 também não confirmaram a palavra exata. O apoio lê abundância de folhas; mantida a hipótese contextual com dúvida, não uma definição inventada do verbete.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XIII-14-3",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XIII",
+      "linha": "14",
+      "ocorrencia": 3,
+      "original": "אנ[ב]ין ברב … ומתחזה בהן מתבונך הוית בזיתא דן וארו משגית עלוהי …",
+      "proposta_portuguesa": "[frutos] em abundância [...] e aparecia neles [?]. Eu contemplava [?] esta oliveira, e eis, abundância [?] de sua folhagem [...]",
+      "notas": [
+        "N5",
+        "N6"
+      ],
+      "motivo": "אנ[ב]ין: [frutos] marca uma letra restaurada, bet, não perda integral. מתחזה é forma de aparecer, não substantivo visão separado; corrigido para aparecia neles [?], com referente aberto. מתבונך foi mantido no original como aparece na transcrição: final ך estranho em relação à forma esperada de contemplar; eu contemplava [?], Jastrow I p. 162 / PDF 178, בין/בון e reflexivos discernir/refletir. Não foi corrigido silenciosamente o original para מתבונן. משגית עלוהי: abundância [?] de sua folhagem, revisto de detive-me sobre ela. Família סגי/סגיא de grandeza/quantidade em Jastrow II p. 954-955 / PDF 271-272; a grafia com shin e a forma completa משגית não são provadas por essa família. As buscas II p. 1521,1523 / PDF 838,840 também não confirmaram a palavra exata. O apoio lê abundância de folhas; mantida a hipótese contextual com dúvida, não uma definição inventada do verbete.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XIII-15-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XIII",
+      "linha": "15",
+      "ocorrencia": 1,
+      "original": "… קשרן בה והוית תמה על זיתא דן ועלוהי שגי לחדא תמהת …",
+      "proposta_portuguesa": "[...] prendiam-se a ela; e eu estava espantado com esta oliveira, e com sua folhagem [?] muito, intensamente me espantei [...]",
+      "notas": [
+        "N7"
+      ],
+      "motivo": "Folhagem [?] para עלוהי mantém a alternativa de sobre ela/ele. O contexto vegetal e a repetição em 17 favorecem folhas, sem eliminar a ambiguidade formal. Não retiradas as duas expressões de espanto: estava espantado e intensamente me espantei.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XIII-17-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XIII",
+      "linha": "17",
+      "ocorrencia": 1,
+      "original": "רוחא מערב וחבטתה ואתרת מן עלוהי ומן אנבה ובדרתה לרוחיא ובתרה …",
+      "proposta_portuguesa": "a ruach (רוחא, vento) do oeste a golpeou, e arrancou de sua folhagem e de seu fruto [?], e a espalhou aos ventos; e depois dela [...]",
+      "notas": [
+        "N9"
+      ],
+      "motivo": "Ruach é singular enfático da mesma família: vento do oeste. עלוהי e אנבה: folhagem/fruto com relações de remoção parcialmente ambíguas, mantido [?]. Não se completou o próximo vento após e depois dela. Nomes de ventos não foram transformados em personagens.",
+      "estado": "revisão futura em outro projeto; não validado"
+    }
+  ],
+  "XIV": [
+    {
+      "id": "1QAPGEN-XIV-10-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XIV",
+      "linha": "10",
+      "ocorrencia": 1,
+      "original": "[…]… חלפא די נפקא מנה וראמא עד רמה תלתת ב[ני]ן …",
+      "proposta_portuguesa": "[...] o broto [?] que saiu dele e se elevou até uma altura: três [filhos] [...]",
+      "notas": [
+        "N2"
+      ],
+      "motivo": "חלפא/חלפתא: broto [?], Jastrow I p. 472 / PDF 488, חלף II, broto que sai da raiz, e חלפתא, espécie de salgueiro; apoio adota salgueiro. A família lexical e a saída do tronco admitem broto, mas a identidade vegetal no sonho não é certa. A dúvida reaparece nas outras ocorrências da coluna. תלתת ב[ני]ן: três [filhos], restauração parcial; não substituídos por ramos para facilitar alegoria.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XIV-11-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XIV",
+      "linha": "11",
+      "ocorrencia": 1,
+      "original": "… לחלפתא קדמיתא דבקא בגדם ארזא … ואעא מנה …[…]",
+      "proposta_portuguesa": "[...] o primeiro broto [?], ligado ao tronco do cedro [...] e madeira dele [?] [...]",
+      "notas": [
+        "N2",
+        "N3"
+      ],
+      "motivo": "חלפא/חלפתא: broto [?], Jastrow I p. 472 / PDF 488, חלף II, broto que sai da raiz, e חלפתא, espécie de salgueiro; apoio adota salgueiro. A família lexical e a saída do tronco admitem broto, mas a identidade vegetal no sonho não é certa. A dúvida reaparece nas outras ocorrências da coluna. תלתת ב[ני]ן: três [filhos], restauração parcial; não substituídos por ramos para facilitar alegoria. גדם, tronco/toco, Jastrow I p. 213 / PDF 229, גדם, cortar e stump, formas aramaicas; mantém a imagem de parte cortada. אעא, madeira dele [?], Jastrow I p. 99 / PDF 115, אעא/אעין, madeira/lenho; o encadeamento fragmentário não resolve se há verbo omitido antes.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XIV-11-2",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XIV",
+      "linha": "11",
+      "ocorrencia": 2,
+      "original": "… לחלפתא קדמיתא דבקא בגדם ארזא … ואעא מנה …[…]",
+      "proposta_portuguesa": "[...] o primeiro broto [?], ligado ao tronco do cedro [...] e madeira dele [?] [...]",
+      "notas": [
+        "N2",
+        "N3"
+      ],
+      "motivo": "חלפא/חלפתא: broto [?], Jastrow I p. 472 / PDF 488, חלף II, broto que sai da raiz, e חלפתא, espécie de salgueiro; apoio adota salgueiro. A família lexical e a saída do tronco admitem broto, mas a identidade vegetal no sonho não é certa. A dúvida reaparece nas outras ocorrências da coluna. תלתת ב[ני]ן: três [filhos], restauração parcial; não substituídos por ramos para facilitar alegoria. גדם, tronco/toco, Jastrow I p. 213 / PDF 229, גדם, cortar e stump, formas aramaicas; mantém a imagem de parte cortada. אעא, madeira dele [?], Jastrow I p. 99 / PDF 115, אעא/אעין, madeira/lenho; o encadeamento fragmentário não resolve se há verbo omitido antes.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XIV-14-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XIV",
+      "linha": "14",
+      "ocorrencia": 1,
+      "original": "[…]… קאם לעלמים ודי חזיתא לחלפתא דבקא ב[גד]ם [ארזא …]",
+      "proposta_portuguesa": "[...] permanece para as eternidades; e o que viste do broto [?] ligado ao [tronco do cedro ...]",
+      "notas": [
+        "N5"
+      ],
+      "motivo": "Repetido broto [?] ligado ao [tronco do cedro], com restauração parcial de tronco e total de cedro. Permanece para as eternidades pode continuar o segmento anterior, sem sujeito novo inventado. O que viste do broto em 15 não foi completado por equivalência simbólica.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XIV-15-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XIV",
+      "linha": "15",
+      "ocorrencia": 1,
+      "original": "[…]… ודי חזיתה לחלפתא …[…]",
+      "proposta_portuguesa": "[...] e o que viste do broto [?] [...]",
+      "notas": [
+        "N5"
+      ],
+      "motivo": "Repetido broto [?] ligado ao [tronco do cedro], com restauração parcial de tronco e total de cedro. Permanece para as eternidades pode continuar o segmento anterior, sem sujeito novo inventado. O que viste do broto em 15 não foi completado por equivalência simbólica.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XIV-16-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XIV",
+      "linha": "16",
+      "ocorrencia": 1,
+      "original": "?vacat … מן קצת נופהן עלל בגו נוף קדמיתא תרין ב[ני]ן …",
+      "proposta_portuguesa": "[...] de parte dos ramos deles entraram [?] no primeiro ramo dois [filhos] [...]",
+      "notas": [
+        "N6"
+      ],
+      "motivo": "קצת, parte/extremidade, Jastrow II p. 1409 / PDF 726: parte dos ramos deles, sem resolver número de grupos. Dois [filhos] conserva o substantivo restaurado parcialmente, não ramos. Entraram [?] em 16 propõe ligação de עלל com os dois filhos, embora a forma e a frase sejam truncadas; inglês faz da entrada do ramo uma imagem separada. Em 17, לשמאל, à esquerda [?], Jastrow II p. 1591 / PDF 908, שמאל e aramaico שמאלא, lado esquerdo. O apoio interpreta norte; orientação espacial não demonstrada pela frase perdida, por isso mantido literal com alternativa.",
+      "estado": "revisão futura em outro projeto; não validado"
+    },
+    {
+      "id": "1QAPGEN-XIV-17-1",
+      "material": "Gênesis Apócrifo",
+      "testemunho": "1QapGen ar",
+      "coluna": "XIV",
+      "linha": "17",
+      "ocorrencia": 1,
+      "original": "[…]… מן [א]רעא … לשמאל … ודי חזית מן קצת נופהן עלל בגו נוף קדימיתא",
+      "proposta_portuguesa": "[...] da [terra] [...] à esquerda [?] [...] e o que viste: de parte dos ramos deles entrou no primeiro ramo [...]",
+      "notas": [
+        "N6"
+      ],
+      "motivo": "קצת, parte/extremidade, Jastrow II p. 1409 / PDF 726: parte dos ramos deles, sem resolver número de grupos. Dois [filhos] conserva o substantivo restaurado parcialmente, não ramos. Entraram [?] em 16 propõe ligação de עלל com os dois filhos, embora a forma e a frase sejam truncadas; inglês faz da entrada do ramo uma imagem separada. Em 17, לשמאל, à esquerda [?], Jastrow II p. 1591 / PDF 908, שמאל e aramaico שמאלא, lado esquerdo. O apoio interpreta norte; orientação espacial não demonstrada pela frase perdida, por isso mantido literal com alternativa.",
+      "estado": "revisão futura em outro projeto; não validado"
+    }
+  ]
+}
