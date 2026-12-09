@@ -1,0 +1,65 @@
+[
+  {
+    "id": "jubileus",
+    "chave": "jub",
+    "titulo": "Jubileus",
+    "subtitulo": "Livro das Divisões",
+    "original": "መጽሐፈ ኩፋሌ",
+    "lingua": "ge’ez",
+    "prefixo": "Jubileus",
+    "cor": "#7a4a1e",
+    "formato": "versiculos",
+    "unidade": "capítulo",
+    "unidade_plural": "capítulos",
+    "pasta": "05-traducao/jubileus/01-edicao-comparada",
+    "dados": [
+      "_trabalho/jubileus-??-dados.json"
+    ],
+    "saida": "jubileus-leitura-fluida.html",
+    "estudo": "jubileus-leitura.html",
+    "sobre": "Versão de leitura do rascunho traduzido do ge’ez, ainda sem aprovação final. Nomes na forma portuguesa corrente; na primeira vez em cada capítulo, a forma do texto e o ge’ez entre parênteses. Em cinza, palavras acrescentadas para a frase fechar em português; o ponto de interrogação pequeno marca dúvida aberta."
+  },
+  {
+    "id": "1qs",
+    "chave": "1qs",
+    "titulo": "Regra da Comunidade",
+    "subtitulo": "Serekh haYachad · 1QS",
+    "original": "סרך היחד",
+    "lingua": "hebraico",
+    "prefixo": "1QS",
+    "cor": "#2e4a57",
+    "formato": "rolo",
+    "unidade": "coluna",
+    "unidade_plural": "colunas",
+    "pasta": "05-traducao/mar-morto/01-regra-da-comunidade",
+    "dados": [
+      "_trabalho/1qs-coluna-*-dados.json"
+    ],
+    "saida": "1qs-leitura-fluida.html",
+    "estudo": "1qs-leitura.html",
+    "sobre": "Versão de leitura do rascunho traduzido do hebraico do rolo 1QS, colunas I a XI; ainda sem aprovação final. Nomes e títulos de Deus na forma portuguesa corrente; na primeira vez em cada coluna, a forma do texto e o hebraico entre parênteses. As linhas do rolo correm em texto corrido; o número pequeno marca onde cada linha começa, e o espaço em branco do rolo (vacat) abre parágrafo. […] é lacuna do manuscrito; em cinza, palavras acrescentadas para a frase fechar em português ou reconstruídas pela edição; o ponto de interrogação pequeno marca dúvida aberta."
+  },
+  {
+    "id": "1qapgen",
+    "chave": "1qapgen",
+    "titulo": "Gênesis Apócrifo",
+    "subtitulo": "1QapGen ar · com os fragmentos 1Q20",
+    "original": "",
+    "lingua": "aramaico",
+    "prefixo": "1QapGen",
+    "cor": "#5b3b55",
+    "formato": "rolo",
+    "unidade": "coluna",
+    "unidade_plural": "colunas",
+    "pasta": "05-traducao/mar-morto/02-genesis-apocrifo",
+    "dados": [
+      "_trabalho/1qapgen-coluna-*-dados.json",
+      "_trabalho/1q20-fragmentos-dados.json"
+    ],
+    "sigla_extra": "1Q20",
+    "titulo_extra": "Fragmentos 1Q20",
+    "saida": "1qapgen-leitura-fluida.html",
+    "estudo": "1qapgen-leitura.html",
+    "sobre": "Versão de leitura do rascunho traduzido do aramaico do rolo 1QapGen, com os fragmentos 1Q20 no fim; ainda sem aprovação final. Nomes e títulos de Deus na forma portuguesa corrente; na primeira vez em cada coluna, a forma do texto e o aramaico entre parênteses. As linhas do rolo correm em texto corrido; o número pequeno marca onde cada linha começa, e o espaço em branco do rolo (vacat) abre parágrafo. […] é lacuna do manuscrito; em cinza, palavras acrescentadas para a frase fechar em português ou reconstruídas pela edição; o ponto de interrogação pequeno marca dúvida aberta."
+  }
+]

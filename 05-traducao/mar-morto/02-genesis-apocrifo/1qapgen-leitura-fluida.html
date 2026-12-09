@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="sistema">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Gênesis Apócrifo: leitura fluida</title>
+<script>
+(function () {
+  var P = { tema: "sistema", fonte: "georgia", tam: null, linha: "normal", margem: "normal", alinha: "justificado", modo: "paginas", n: "1", numeros: "sim", original: "sim", marcas: "sim" };
+  var T = [15, 16, 17, 18, 19, 20, 22, 24, 26, 29, 32];
+  function tamPadrao() { return innerWidth < 520 ? 3 : 4; }
+  function aplica(p) {
+    var r = document.documentElement;
+    for (var k in P) { if (k !== "tam" && k !== "n") r.setAttribute("data-" + k, p[k] || P[k]); }
+    r.setAttribute("data-n", p.n === "2" && innerWidth >= 900 && p.modo !== "rolagem" ? "2" : "1");
+    r.style.setProperty("--fs", T[p.tam == null ? tamPadrao() : p.tam] + "px");
+  }
+  var s = {};
+  try { s = JSON.parse(localStorage.getItem("leitor-prefs") || localStorage.getItem("jub-prefs")) || {}; } catch (e) {}
+  var p = {};
+  for (var k in P) p[k] = k in s ? s[k] : P[k];
+  window.JUB = { PADRAO: P, TAMS: T, tamPadrao: tamPadrao, aplica: aplica, prefs: p, total: 350, "chave": "1qapgen", "titulo": "Gênesis Apócrifo", "no": "na coluna", "estudo": "1qapgen-leitura.html" };
+  aplica(p);
+})();
+</script>
+<style>
+/* Leitor de Jubileus no estilo de leitor eletrônico. Gerado em linha pelo gerar-leitura-fluida-jubileus.py. */
+:root, [data-tema="branco"] { --bg: #ffffff; --fg: #1c1c1c; --soft: #8b8b8b; --line: #e7e7e7; --panel: #fbfbfb; --hl: #fff0a0; --acc: #b5651d; --sombra: rgba(0,0,0,.16); }
+[data-tema="sepia"] { --bg: #f5edda; --fg: #4b3a29; --soft: #9a8670; --line: #e3d5b8; --panel: #faf4e6; --hl: #f0d985; --acc: #a5561b; --sombra: rgba(60,40,10,.18); }
+[data-tema="verde"] { --bg: #d4e8cf; --fg: #1e2d1e; --soft: #5f7a5c; --line: #b9d3b2; --panel: #e2f0de; --hl: #f3e48f; --acc: #8a5a12; --sombra: rgba(20,50,20,.18); }
+[data-tema="preto"] { color-scheme: dark; --bg: #000000; --fg: #cdcdcd; --soft: #777777; --line: #262626; --panel: #111111; --hl: #4d4100; --acc: #d08a4a; --sombra: rgba(0,0,0,.6); }
+@media (prefers-color-scheme: dark) {
+  [data-tema="sistema"] { color-scheme: dark; --bg: #000000; --fg: #cdcdcd; --soft: #777777; --line: #262626; --panel: #111111; --hl: #4d4100; --acc: #d08a4a; --sombra: rgba(0,0,0,.6); }
+}
+:root { --fs: 19px; --lh: 1.65; --mx: clamp(20px, 7vw, 96px); --maxw: calc(var(--fs) * 34); --alinha: justify;
+  --ff: Georgia, Cambria, "Ebrima", "Nyala", "Noto Sans Ethiopic", serif;
+  --ui: system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Ebrima", sans-serif; }
+[data-fonte="palatino"] { --ff: "Palatino Linotype", "Book Antiqua", Palatino, "Ebrima", "Nyala", serif; }
+[data-fonte="sans"] { --ff: "Segoe UI", system-ui, Roboto, "Helvetica Neue", Arial, "Ebrima", "Nyala", sans-serif; }
+[data-linha="compacto"] { --lh: 1.45; }
+[data-linha="amplo"] { --lh: 1.95; }
+[data-margem="estreita"] { --mx: clamp(12px, 3vw, 40px); }
+[data-margem="larga"] { --mx: clamp(32px, 13vw, 220px); }
+[data-alinha="esquerda"] { --alinha: left; }
+[data-n="2"] { --maxw: calc(var(--fs) * 72); }
+[hidden] { display: none !important; }
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--fg); }
+body { font-family: var(--ff); -webkit-tap-highlight-color: transparent; transition: background .2s, color .2s; }
+button { font: inherit; color: inherit; }
+
+/* área de leitura */
+#leitor { position: fixed; top: 46px; bottom: 44px; left: 0; right: 0; margin: 0 auto; width: min(calc(100vw - 2 * var(--mx)), var(--maxw)); overflow: hidden; }
+#fluxo { font-size: var(--fs); line-height: var(--lh); column-fill: auto; will-change: transform; }
+#fluxo.anima { transition: transform .26s cubic-bezier(.2,.7,.3,1); }
+@media (prefers-reduced-motion: reduce) { #fluxo.anima { transition: none; } }
+[data-modo="paginas"] section.cap:not(.atual) { display: none; }
+[data-modo="paginas"] body { touch-action: pinch-zoom; overflow: hidden; }
+[data-modo="rolagem"] #leitor { width: 100%; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+[data-modo="rolagem"] #fluxo { width: min(calc(100vw - 2 * var(--mx)), var(--maxw)); margin: 0 auto; }
+[data-modo="rolagem"] #fluxo { columns: auto !important; height: auto !important; transform: none !important; padding-bottom: 40vh; }
+[data-modo="rolagem"] section.cap { padding-top: 1em; }
+
+h2.titulo { font-weight: normal; text-align: center; margin: 1.6em 0 1.4em; break-after: avoid; }
+h2.titulo small { display: block; font: 600 .6em/1 var(--ui); letter-spacing: .25em; text-transform: uppercase; color: var(--soft); margin-bottom: .7em; }
+h2.titulo span { font-size: 1.6em; }
+p.vs { margin: 0 0 .35em; text-align: var(--alinha); hyphens: auto; orphans: 2; widows: 2; border-radius: 3px; }
+p.prologo { font-style: italic; margin-bottom: 1.2em; }
+span.v { display: inline-block; min-width: 1.7em; font: .6em/1 var(--ui); color: var(--soft); vertical-align: .3em; user-select: none; }
+.a { color: var(--soft); }
+sup.d { font: .6em/1 var(--ui); color: var(--acc); vertical-align: .55em; margin-left: .05em; }
+.orig { color: var(--soft); font-size: .92em; }
+[data-numeros="nao"] span.v { display: none; }
+[data-original="nao"] .orig { display: none; }
+[data-marcas="nao"] .a { color: inherit; }
+[data-marcas="nao"] sup.d { display: none; }
+.vs.destaque { background: var(--hl); box-shadow: 0 0 0 2px var(--hl); }
+.vs.piscar { animation: piscar 1.6s ease-out; }
+@keyframes piscar { 0%, 30% { background: var(--hl); box-shadow: 0 0 0 4px var(--hl); } 100% { background: transparent; box-shadow: none; } }
+
+/* capa */
+.capa { min-height: var(--h, 70vh); display: flex; flex-direction: column; justify-content: center; text-align: center; break-after: column; padding: 0 .5em; }
+.capa h1 { font-weight: normal; font-size: 2.6em; line-height: 1.1; margin: 0 0 .25em; letter-spacing: .02em; }
+.capa .sob { font-style: italic; color: var(--soft); margin: 0 0 .2em; }
+.capa .geez { color: var(--soft); margin: 0 0 1.6em; font-size: 1.05em; }
+.capa .sobre { font: .78em/1.55 var(--ui); color: var(--soft); text-align: left; max-width: 30em; margin: 0 auto 1.6em; }
+.capa .comecar { align-self: center; font: 600 .8em var(--ui); letter-spacing: .08em; text-transform: uppercase; padding: .8em 1.6em; border-radius: 99px; border: 1px solid var(--fg); background: transparent; cursor: pointer; }
+[data-modo="rolagem"] .capa { height: auto; padding: 4em .5em; }
+
+/* cabeçalho discreto e rodapé de progresso */
+#cabeca { position: fixed; top: 0; left: 0; right: 0; height: 46px; display: flex; align-items: center; justify-content: center; font: 12px var(--ui); color: var(--soft); letter-spacing: .04em; pointer-events: none; }
+#rodape { position: fixed; bottom: 0; left: 0; right: 0; height: 44px; display: flex; align-items: center; justify-content: space-between; padding: 0 max(16px, calc((100vw - var(--maxw)) / 2)); font: 12px var(--ui); color: var(--soft); pointer-events: none; }
+#rodape #rod-dir { font-variant-numeric: tabular-nums; }
+#rod-esq { pointer-events: auto; cursor: pointer; padding: 8px 0; }
+#prog { position: fixed; left: 0; bottom: 0; height: 2px; background: var(--soft); opacity: .45; width: 0; transition: width .3s; }
+
+/* barra superior e controle de progresso, visíveis ao tocar no centro */
+#topo, #controle { position: fixed; left: 0; right: 0; background: var(--panel); z-index: 20; transition: transform .22s, opacity .22s; opacity: 0; pointer-events: none; font-family: var(--ui); }
+#topo { top: 0; height: 52px; display: flex; align-items: center; gap: 2px; padding: 0 8px; border-bottom: 1px solid var(--line); transform: translateY(-100%); }
+#topo .tit { flex: 1; text-align: center; font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#controle { bottom: 0; padding: 12px max(16px, calc((100vw - 40em) / 2)) 14px; border-top: 1px solid var(--line); transform: translateY(100%); font-size: 12px; color: var(--soft); }
+#controle .linha { display: flex; justify-content: space-between; margin-top: 6px; font-variant-numeric: tabular-nums; }
+#controle input[type="range"] { width: 100%; accent-color: var(--fg); }
+#controle .nav { display: flex; gap: 8px; margin-top: 8px; }
+#controle .nav button { flex: 1; padding: 7px 0; border: 1px solid var(--line); border-radius: 8px; background: transparent; cursor: pointer; font-size: 12px; }
+.chrome #topo, .chrome #controle { opacity: 1; transform: none; pointer-events: auto; }
+.ic { width: 44px; height: 44px; border: 0; background: transparent; border-radius: 10px; display: grid; place-items: center; cursor: pointer; color: var(--fg); }
+.ic:hover { background: var(--line); }
+.ic svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.ic.ativo svg { fill: currentColor; }
+.ic .aa { font: 600 17px Georgia, serif; }
+
+/* véu, gavetas e painéis */
+#veu { position: fixed; inset: 0; background: rgba(0,0,0,.28); opacity: 0; pointer-events: none; transition: opacity .2s; z-index: 30; }
+#veu.on { opacity: 1; pointer-events: auto; }
+.gaveta { position: fixed; top: 0; bottom: 0; left: 0; width: min(380px, 88vw); background: var(--panel); z-index: 40; transform: translateX(-102%); transition: transform .25s cubic-bezier(.2,.7,.3,1); display: flex; flex-direction: column; font-family: var(--ui); visibility: hidden; transition: transform .25s cubic-bezier(.2,.7,.3,1), visibility 0s .25s; }
+.gaveta.dir { left: auto; right: 0; transform: translateX(102%); }
+.gaveta.on { transform: none; visibility: visible; transition: transform .25s cubic-bezier(.2,.7,.3,1); box-shadow: 4px 0 24px var(--sombra); }
+.gaveta.dir.on { box-shadow: -4px 0 24px var(--sombra); }
+.gaveta header { display: flex; align-items: center; gap: 6px; padding: 10px 10px 6px 16px; }
+.gaveta header h3 { flex: 1; margin: 0; font-size: 16px; }
+.abas { display: flex; gap: 4px; padding: 0 12px 8px; border-bottom: 1px solid var(--line); }
+.abas button { flex: 1; padding: 8px 0; border: 0; border-radius: 8px; background: transparent; cursor: pointer; font-size: 13px; color: var(--soft); }
+.abas button[aria-selected="true"] { background: var(--line); color: var(--fg); font-weight: 600; }
+.lista { flex: 1; overflow-y: auto; padding: 6px 8px 24px; margin: 0; list-style: none; }
+.lista li > button { display: block; width: 100%; text-align: left; padding: 10px 10px; border: 0; background: transparent; border-radius: 8px; cursor: pointer; }
+.lista li > button:hover { background: var(--line); }
+.lista li.atual > button { background: var(--line); font-weight: 600; }
+.lista .ref { font-size: 13px; font-weight: 600; }
+.lista .trecho { display: block; font-size: 12.5px; color: var(--soft); margin-top: 2px; line-height: 1.4; font-weight: normal; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.lista mark { background: var(--hl); color: inherit; border-radius: 2px; }
+.lista li { position: relative; }
+.lista .tira { position: absolute; right: 6px; top: 8px; width: 30px; height: 30px; border: 0; background: transparent; color: var(--soft); cursor: pointer; border-radius: 6px; font-size: 18px; line-height: 1; }
+.lista .tira:hover { background: var(--line); color: var(--fg); }
+.estudo { display: block; padding: 12px 16px 16px; border-top: 1px solid var(--line); font-size: 13px; color: var(--soft); text-decoration: none; }
+.estudo:hover { color: var(--fg); }
+.vazio { padding: 24px 16px; font-size: 13px; color: var(--soft); line-height: 1.5; }
+#busca-campo { margin: 4px 12px 8px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--fg); font: 15px var(--ui); outline: none; }
+#busca-campo:focus { border-color: var(--soft); }
+#busca-info { padding: 0 16px 6px; font-size: 12px; color: var(--soft); border-bottom: 1px solid var(--line); }
+
+#aa { position: fixed; z-index: 40; top: 60px; right: 10px; width: min(360px, calc(100vw - 20px)); max-height: calc(100vh - 80px); overflow-y: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 10px 34px var(--sombra); padding: 14px 16px 16px; font-family: var(--ui); opacity: 0; transform: translateY(-8px) scale(.98); pointer-events: none; transition: opacity .18s, transform .18s; }
+#aa.on { opacity: 1; transform: none; pointer-events: auto; }
+@media (max-width: 600px) { #aa { top: auto; bottom: 0; right: 0; left: 0; width: 100%; border-radius: 16px 16px 0 0; max-height: 75vh; transform: translateY(20px); } }
+#aa h4 { margin: 12px 0 6px; font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--soft); }
+#aa h4:first-child { margin-top: 0; }
+.op { display: flex; gap: 6px; }
+.op button { flex: 1; min-height: 38px; border: 1px solid var(--line); border-radius: 9px; background: transparent; cursor: pointer; font-size: 13px; padding: 4px 2px; }
+.op button[aria-pressed="true"] { border-color: var(--fg); box-shadow: inset 0 0 0 1px var(--fg); font-weight: 600; }
+.temas button { height: 46px; font-size: 12px; }
+.temas button[data-v="branco"] { background: #fff; color: #1c1c1c; }
+.temas button[data-v="sepia"] { background: #f5edda; color: #4b3a29; }
+.temas button[data-v="verde"] { background: #d4e8cf; color: #1e2d1e; }
+.temas button[data-v="preto"] { background: #000; color: #cdcdcd; }
+.temas button[data-v="sistema"] { background: linear-gradient(135deg, #fff 50%, #000 50%); color: transparent; position: relative; }
+.temas button[data-v="sistema"]::after { content: "Auto"; position: absolute; inset: auto 0 3px; font-size: 10px; color: #888; }
+.fontes button[data-v="georgia"] { font: 16px Georgia, serif; }
+.fontes button[data-v="palatino"] { font: 16px "Palatino Linotype", "Book Antiqua", Palatino, serif; }
+.fontes button[data-v="sans"] { font: 15px "Segoe UI", system-ui, sans-serif; }
+.tam { display: flex; align-items: center; gap: 10px; }
+.tam button { width: 46px; height: 38px; border: 1px solid var(--line); border-radius: 9px; background: transparent; cursor: pointer; font-family: Georgia, serif; }
+.tam .pontos { flex: 1; display: flex; justify-content: space-between; align-items: center; }
+.tam .pontos i { width: 6px; height: 6px; border-radius: 50%; background: var(--line); }
+.tam .pontos i.on { background: var(--fg); }
+.chk { display: flex; align-items: center; justify-content: space-between; padding: 7px 0; font-size: 14px; cursor: pointer; }
+.chk input { width: 38px; height: 22px; appearance: none; background: var(--line); border-radius: 99px; position: relative; cursor: pointer; transition: background .15s; margin: 0; flex: none; }
+.chk input::after { content: ""; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: var(--bg); transition: left .15s; box-shadow: 0 1px 2px rgba(0,0,0,.3); }
+.chk input:checked { background: var(--fg); }
+.chk input:checked::after { left: 19px; }
+.restaurar { margin-top: 12px; width: 100%; padding: 9px; border: 1px solid var(--line); border-radius: 9px; background: transparent; cursor: pointer; font-size: 13px; color: var(--soft); }
+
+/* seleção e aviso */
+#sel-pop { position: fixed; z-index: 50; display: none; gap: 2px; padding: 4px; background: var(--fg); color: var(--bg); border-radius: 10px; box-shadow: 0 6px 20px var(--sombra); font-family: var(--ui); }
+#sel-pop.on { display: flex; }
+#sel-pop button { border: 0; background: transparent; color: var(--bg); padding: 8px 12px; border-radius: 7px; cursor: pointer; font-size: 13px; }
+#sel-pop button:hover { background: rgba(127,127,127,.3); }
+#aviso { position: fixed; left: 50%; bottom: 64px; transform: translate(-50%, 20px); background: var(--fg); color: var(--bg); padding: 9px 16px; border-radius: 99px; font: 13px var(--ui); opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; z-index: 60; }
+#aviso.on { opacity: 1; transform: translate(-50%, 0); }
+#marcador-canto { position: fixed; top: 0; right: max(14px, calc((100vw - var(--maxw)) / 2 - 10px)); width: 16px; height: 30px; background: var(--acc); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 76%, 0 100%); opacity: 0; transition: opacity .2s; z-index: 5; pointer-events: none; }
+#marcador-canto.on { opacity: .85; }
+
+/* livros em rolo: as linhas correm em parágrafos, com o número da linha pequeno no ponto onde cada uma começa */
+p.par { margin: 0 0 .9em; text-align: var(--alinha); hyphens: auto; orphans: 2; widows: 2; }
+p.par span.v { min-width: 0; margin: 0 .3em 0 .25em; }
+p.par > span.vs:first-child span.v { margin-left: 0; }
+.lac { color: var(--soft); }
+.vl { font-variant-caps: small-caps; letter-spacing: .02em; }
+.fr { display: block; font: 600 .62em/1.2 var(--ui); letter-spacing: .12em; text-transform: uppercase; color: var(--soft); margin: 1.4em 0 .6em; }
+</style>
+</head>
+<body>
+<div id="cabeca"></div>
+<main id="leitor"><div id="fluxo">
+<section class="cap" id="capa" data-titulo="">
+<div class="capa">
+<h1>Gênesis Apócrifo</h1>
+<p class="sob">1QapGen ar · com os fragmentos 1Q20</p>
+
+<p class="sobre">Versão de leitura do rascunho traduzido do aramaico do rolo 1QapGen, com os fragmentos 1Q20 no fim; ainda sem aprovação final. Nomes e títulos de Deus na forma portuguesa corrente; na primeira vez em cada coluna, a forma do texto e o aramaico entre parênteses. As linhas do rolo correm em texto corrido; o número pequeno marca onde cada linha começa, e o espaço em branco do rolo (vacat) abre parágrafo. […] é lacuna do manuscrito; em cinza, palavras acrescentadas para a frase fechar em português ou reconstruídas pela edição; o ponto de interrogação pequeno marca dúvida aberta. Toque na margem direita, deslize ou use as setas para virar a página; toque no centro, ou leve o mouse ao alto da tela, para abrir o menu.</p>
+<button class="comecar" id="comecar" type="button">Começar a ler</button>
+</div>
+</section>
+<section class="cap" id="cI" data-titulo="Coluna I"><h2 class="titulo"><small>Coluna</small><span>I</span></h2>
+<p class="par"><span class="vs" id="vI-1" data-ref="I,1" data-rl="1QapGen I,1" data-e="linha-I-1"><span class="v">1</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e com a plantação <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> </span><span class="vs" id="vI-2" data-ref="I,2" data-rl="1QapGen I,2" data-e="linha-I-2"><span class="v">2</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> também o mistério da perversidade que </span><span class="vs" id="vI-3" data-ref="I,3" data-rl="1QapGen I,3" data-e="linha-I-3"><span class="v">3</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e o mistério que </span><span class="vs" id="vI-4" data-ref="I,4" data-rl="1QapGen I,4" data-e="linha-I-4"><span class="v">4</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> não conhecereis </span><span class="vs" id="vI-5-9" data-ref="I,5-9" data-rl="1QapGen I,5-9" data-e="linha-I-5-9"><span class="v">5-9</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vI-10" data-ref="I,10" data-rl="1QapGen I,10" data-e="linha-I-10"><span class="v">10</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> desde o fim <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> </span><span class="vs" id="vI-11-24" data-ref="I,11-24" data-rl="1QapGen I,11-24" data-e="linha-I-11-24"><span class="v">11-24</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vI-25" data-ref="I,25" data-rl="1QapGen I,25" data-e="linha-I-25"><span class="v">25</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e para amaldiçoar toda carne </span><span class="vs" id="vI-26" data-ref="I,26" data-rl="1QapGen I,26" data-e="linha-I-26"><span class="v">26</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e no descanso deles <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, para vós <span class="a" title="acrescentado ou reconstruído">haverá</span> tranquilidade <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> </span><span class="vs" id="vI-27" data-ref="I,27" data-rl="1QapGen I,27" data-e="linha-I-27"><span class="v">27</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> à terra e para descer a ela <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vI-28" data-ref="I,28" data-rl="1QapGen I,28" data-e="linha-I-28"><span class="v">28</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> <span class="a" title="acrescentado ou reconstruído">não sabem</span> o que fazer; humanos à terra <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> </span><span class="vs" id="vI-29" data-ref="I,29" data-rl="1QapGen I,29" data-e="linha-I-29"><span class="v">29</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> a eles fez <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, e também a toda carne </span></p>
+</section>
+<section class="cap" id="cII" data-titulo="Coluna II"><h2 class="titulo"><small>Coluna</small><span>II</span></h2>
+<p class="par"><span class="vs" id="vII-1" data-ref="II,1" data-rl="1QapGen II,1" data-e="linha-II-1"><span class="v">1</span>Eis, então pensei em meu coração que dos vigilantes<span class="orig"> (irin, עירין)</span> <span class="a" title="acrescentado ou reconstruído">vinha</span> a concepção, e dos santos <span class="a" title="acrescentado ou reconstruído">vinha</span> a gravidez, e aos gigantes<span class="orig"> (nefilin, נפיל<span class="a" title="acrescentado ou reconstruído">ין</span>)</span> <span class="a" title="acrescentado ou reconstruído">pertencia o menino</span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> </span><span class="vs" id="vII-2" data-ref="II,2" data-rl="1QapGen II,2" data-e="linha-II-2"><span class="v">2</span>E meu coração se alterava dentro de mim acerca deste menino. </span></p>
+<p class="par"><span class="vs" id="vII-3" data-ref="II,3" data-rl="1QapGen II,3" data-e="linha-II-3"><span class="v">3</span>Então eu, Lameque<span class="orig"> (Lemekh, למך)</span>, fiquei alarmado e entrei junto de Bitenosh<span class="orig"> (Batenosh, בתאנוש)</span>, minha mulher, <span class="a" title="acrescentado ou reconstruído">e disse</span>: </span><span class="vs" id="vII-4" data-ref="II,4" data-rl="1QapGen II,4" data-e="linha-II-4"><span class="v">4</span><span class="a" title="acrescentado ou reconstruído">Eis</span>, eu <span class="a" title="acrescentado ou reconstruído">te</span> adjuro <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> pelo Altíssimo<span class="orig"> (Ilaya, עליא)</span>, pelo Senhor<span class="orig"> (Mareh, מרה)</span> da grandeza, pelo Rei<span class="orig"> (Melekh, מלך)</span> de todas as <span class="a" title="acrescentado ou reconstruído">eternidades</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vII-5" data-ref="II,5" data-rl="1QapGen II,5" data-e="linha-II-5"><span class="v">5</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> filhos dos céus<span class="orig"> (shamayin, שמין)</span>, que tudo em verdade me reveles, se <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vII-6" data-ref="II,6" data-rl="1QapGen II,6" data-e="linha-II-6"><span class="v">6</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> me reveles, e não com mentiras, isto <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vII-7" data-ref="II,7" data-rl="1QapGen II,7" data-e="linha-II-7"><span class="v">7</span>pelo Rei de todas as eternidades, que em verdade comigo fales, e não com mentiras <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vII-8" data-ref="II,8" data-rl="1QapGen II,8" data-e="linha-II-8"><span class="v">8</span>Então Bitenosh, minha mulher, com ímpeto forte <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> comigo falou, e <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vII-9" data-ref="II,9" data-rl="1QapGen II,9" data-e="linha-II-9"><span class="v">9</span>e disse: “Ó meu irmão e ó meu senhor, lembra-te de meu prazer <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vII-10" data-ref="II,10" data-rl="1QapGen II,10" data-e="linha-II-10"><span class="v">10</span>no calor da hora <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, e minha respiração <span class="a" title="acrescentado ou reconstruído">estava</span> dentro de sua bainha <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>. E eu, em toda verdade, te revelarei <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vII-11" data-ref="II,11" data-rl="1QapGen II,11" data-e="linha-II-11"><span class="v">11</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> muito meu coração em mim então se alterou. </span></p>
+<p class="par"><span class="vs" id="vII-12" data-ref="II,12" data-rl="1QapGen II,12" data-e="linha-II-12"><span class="v">12</span>E quando Bitenosh, minha mulher, viu que meu rosto se alterara em mim <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vII-13" data-ref="II,13" data-rl="1QapGen II,13" data-e="linha-II-13"><span class="v">13</span>então conteve sua ruach<span class="orig"> (רוחהא, espírito dela)</span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, e comigo fala e a mim diz: “Ó meu senhor e ó meu irmão, <span class="a" title="acrescentado ou reconstruído">lembra-te de</span> </span><span class="vs" id="vII-14" data-ref="II,14" data-rl="1QapGen II,14" data-e="linha-II-14"><span class="v">14</span>meu prazer. Juro-te pelo Santo<span class="orig"> (Qaddisha, קדישא)</span> grande, pelo Rei dos <span class="a" title="acrescentado ou reconstruído">céus</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vII-15" data-ref="II,15" data-rl="1QapGen II,15" data-e="linha-II-15"><span class="v">15</span>que de ti <span class="a" title="acrescentado ou reconstruído">é</span> esta semente, e de ti <span class="a" title="acrescentado ou reconstruído">é</span> esta gravidez, e de ti <span class="a" title="acrescentado ou reconstruído">é</span> a plantação <span class="a" title="acrescentado ou reconstruído">deste</span> fruto <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vII-16" data-ref="II,16" data-rl="1QapGen II,16" data-e="linha-II-16"><span class="v">16</span>e não de nenhum estranho, e não de nenhum dos vigilantes, e não de nenhum dos filhos dos <span class="a" title="acrescentado ou reconstruído">céus. Por que a aparência de</span> </span><span class="vs" id="vII-17" data-ref="II,17" data-rl="1QapGen II,17" data-e="linha-II-17"><span class="v">17</span>teu rosto assim em ti mudou e se desfigurou, e tua ruach assim <span class="a" title="acrescentado ou reconstruído">está</span> aflita? <span class="a" title="acrescentado ou reconstruído">... pois eu</span> </span><span class="vs" id="vII-18" data-ref="II,18" data-rl="1QapGen II,18" data-e="linha-II-18"><span class="v">18</span>em verdade <span class="a" title="acrescentado ou reconstruído">estou</span> falando contigo”. <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vII-19" data-ref="II,19" data-rl="1QapGen II,19" data-e="linha-II-19"><span class="v">19</span>Então eu, Lameque, corri <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> a Matusalém<span class="orig"> (Metushelach, מתושלח)</span>, meu pai, e tudo a ele <span class="a" title="acrescentado ou reconstruído">revelei</span> <span class="a" title="acrescentado ou reconstruído">... Enoque<span class="orig"> (Chanokh, חנוך)</span></span> </span><span class="vs" id="vII-20" data-ref="II,20" data-rl="1QapGen II,20" data-e="linha-II-20"><span class="v">20</span>seu pai, e tudo dele, se quisesse, saberia, porque ele <span class="a" title="acrescentado ou reconstruído">é</span> amado e amigo <span class="a" title="acrescentado ou reconstruído">de Deus<span class="orig"> (Elaha, אלהא)</span>, e com os santos</span> </span><span class="vs" id="vII-21" data-ref="II,21" data-rl="1QapGen II,21" data-e="linha-II-21"><span class="v">21</span>seu lote <span class="a" title="acrescentado ou reconstruído">é</span> partilhado, e a ele revelam tudo. E quando ouviu Matusalém <span class="a" title="acrescentado ou reconstruído">estas palavras</span> </span><span class="vs" id="vII-22" data-ref="II,22" data-rl="1QapGen II,22" data-e="linha-II-22"><span class="v">22</span>correu a Enoque, seu pai, para saber dele tudo em verdade <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vII-23" data-ref="II,23" data-rl="1QapGen II,23" data-e="linha-II-23"><span class="v">23</span>sua vontade <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, e foi a Arqabat <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, a Parwayin <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, e ali o encontrou, a Enoque, <span class="a" title="acrescentado ou reconstruído">seu pai ...</span> </span><span class="vs" id="vII-24" data-ref="II,24" data-rl="1QapGen II,24" data-e="linha-II-24"><span class="v">24</span><span class="a" title="acrescentado ou reconstruído">E</span> disse a Enoque, seu pai: “Ó meu pai e ó meu senhor, que eu a ti <span class="a" title="acrescentado ou reconstruído">vim</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vII-25" data-ref="II,25" data-rl="1QapGen II,25" data-e="linha-II-25"><span class="v">25</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e digo-te que não te irrites comigo, porque aqui vim <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vII-26" data-ref="II,26" data-rl="1QapGen II,26" data-e="linha-II-26"><span class="v">26</span>temeroso diante de ti <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vII-27" data-ref="II,27" data-rl="1QapGen II,27" data-e="linha-II-27"><span class="v">27</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+</section>
+<section class="cap" id="cV" data-titulo="Coluna V"><h2 class="titulo"><small>Coluna</small><span>V</span></h2>
+<p class="par"><span class="vs" id="vV-1" data-ref="V,1" data-rl="1QapGen V,1" data-e="linha-V-1"><span class="v">1</span>e escreveu <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+<p class="par"><span class="vs" id="vV-2" data-ref="V,2" data-rl="1QapGen V,2" data-e="linha-V-2"><span class="v">2</span>E a ti, Matusalém<span class="orig"> (Metushelach, מתושלח)</span>, <span class="a" title="acrescentado ou reconstruído">meu filho ...</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> que o menino </span><span class="vs" id="vV-3" data-ref="V,3" data-rl="1QapGen V,3" data-e="linha-V-3"><span class="v">3</span>este, eis quando eu, Enoque<span class="orig"> (Chanokh, חנוך)</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> <span class="a" title="acrescentado ou reconstruído">e não</span> dos filhos dos </span><span class="vs" id="vV-4" data-ref="V,4" data-rl="1QapGen V,4" data-e="linha-V-4"><span class="v">4</span>céus<span class="orig"> (shamayin, שמין)</span>, mas de Lameque<span class="orig"> (Lemekh, למך)</span>, teu filho, <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vV-5" data-ref="V,5" data-rl="1QapGen V,5" data-e="linha-V-5"><span class="v">5</span>e não se assemelhava <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vV-6" data-ref="V,6" data-rl="1QapGen V,6" data-e="linha-V-6"><span class="v">6</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> <span class="a" title="acrescentado ou reconstruído">de</span> </span><span class="vs" id="vV-7" data-ref="V,7" data-rl="1QapGen V,7" data-e="linha-V-7"><span class="v">7</span>Lameque, teu filho, temeu seu aspecto <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vV-8" data-ref="V,8" data-rl="1QapGen V,8" data-e="linha-V-8"><span class="v">8</span>em verdade fiel <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, que <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vV-9" data-ref="V,9" data-rl="1QapGen V,9" data-e="linha-V-9"><span class="v">9</span>E agora a ti eu digo, meu filho, e a ti eu revelo <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vV-10" data-ref="V,10" data-rl="1QapGen V,10" data-e="linha-V-10"><span class="v">10</span>Vai, diz a Lameque, teu filho, <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vV-11" data-ref="V,11" data-rl="1QapGen V,11" data-e="linha-V-11"><span class="v">11</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> na terra e toda obra <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vV-12" data-ref="V,12" data-rl="1QapGen V,12" data-e="linha-V-12"><span class="v">12</span>seu rosto ergueu-se para mim <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, e brilham seus olhos como <span class="a" title="acrescentado ou reconstruído">o sol ...</span> </span><span class="vs" id="vV-13" data-ref="V,13" data-rl="1QapGen V,13" data-e="linha-V-13"><span class="v">13</span>este menino <span class="a" title="acrescentado ou reconstruído">é</span> fogo <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, e ele <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vV-14-15" data-ref="V,14-15" data-rl="1QapGen V,14-15" data-e="linha-V-14-15"><span class="v">14-15</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vV-16" data-ref="V,16" data-rl="1QapGen V,16" data-e="linha-V-16"><span class="v">16</span>Eis, então foram perturbados <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vV-17" data-ref="V,17" data-rl="1QapGen V,17" data-e="linha-V-17"><span class="v">17</span>eternidade <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> dão <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vV-18" data-ref="V,18" data-rl="1QapGen V,18" data-e="linha-V-18"><span class="v">18</span>fazem violência, muita farão, até que <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vV-19" data-ref="V,19" data-rl="1QapGen V,19" data-e="linha-V-19"><span class="v">19</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e todos os caminhos <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vV-20" data-ref="V,20" data-rl="1QapGen V,20" data-e="linha-V-20"><span class="v">20</span>E agora a ti eu revelo em mistério <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vV-21" data-ref="V,21" data-rl="1QapGen V,21" data-e="linha-V-21"><span class="v">21</span><span class="a" title="acrescentado ou reconstruído">A</span> teu filho revela <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> este mistério <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vV-22" data-ref="V,22" data-rl="1QapGen V,22" data-e="linha-V-22"><span class="v">22</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vV-23" data-ref="V,23" data-rl="1QapGen V,23" data-e="linha-V-23"><span class="v">23</span>abençoando ao Senhor<span class="orig"> (Mareh, מרה)</span> de tudo <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vV-24" data-ref="V,24" data-rl="1QapGen V,24" data-e="linha-V-24"><span class="v">24</span>E quando ouviu Matusalém <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vV-25" data-ref="V,25" data-rl="1QapGen V,25" data-e="linha-V-25"><span class="v">25</span>e com Lameque, seu filho, em mistério falou <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vV-26" data-ref="V,26" data-rl="1QapGen V,26" data-e="linha-V-26"><span class="v">26</span>E quando eu, Lameque, <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vV-27" data-ref="V,27" data-rl="1QapGen V,27" data-e="linha-V-27"><span class="v">27</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> que de mim fez sair <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+<p class="par"><span class="vs" id="vV-28" data-ref="V,28" data-rl="1QapGen V,28" data-e="linha-V-28"><span class="v">28</span><span class="a" title="acrescentado ou reconstruído">espaço sem texto</span> </span></p>
+<p class="par"><span class="vs" id="vV-29" data-ref="V,29" data-rl="1QapGen V,29" data-e="linha-V-29"><span class="v">29</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> Escrito das palavras de Noé<span class="orig"> (Noach, נוח)</span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vV-30" data-ref="V,30" data-rl="1QapGen V,30" data-e="linha-V-30"><span class="v">30</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+</section>
+<section class="cap" id="cVI" data-titulo="Coluna VI"><h2 class="titulo"><small>Coluna</small><span>VI</span></h2>
+<p class="par"><span class="vs" id="vVI-1" data-ref="VI,1" data-rl="1QapGen VI,1" data-e="linha-VI-1"><span class="v">1</span>da injustiça, e no cadinho da que me concebeu <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> brotei para a verdade; e quando saí das entranhas de minha mãe, para a verdade fui plantado, </span><span class="vs" id="vVI-2" data-ref="VI,2" data-rl="1QapGen VI,2" data-e="linha-VI-2"><span class="v">2</span>e na verdade todos os meus dias conduzi <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, e andava nos caminhos da verdade eterna, e comigo santo <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vVI-3" data-ref="VI,3" data-rl="1QapGen VI,3" data-e="linha-VI-3"><span class="v">3</span>nos meus caminhos a verdade se apressou <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, e para advertir-me do caminho de mentira que vão à escuridão <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vVI-4" data-ref="VI,4" data-rl="1QapGen VI,4" data-e="linha-VI-4"><span class="v">4</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e meus lombos cingi na visão da verdade e da sabedoria. Em um manto <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vVI-5" data-ref="VI,5" data-rl="1QapGen VI,5" data-e="linha-VI-5"><span class="v">5</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> todos os caminhos de violência. </span></p>
+<p class="par"><span class="vs" id="vVI-6" data-ref="VI,6" data-rl="1QapGen VI,6" data-e="linha-VI-6"><span class="v">6</span><span class="a" title="acrescentado ou reconstruído">Então</span> tornei-me eu, Noé<span class="orig"> (Noach, נוח)</span>, homem, e agarrei a verdade e fortaleci-me <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vVI-7" data-ref="VI,7" data-rl="1QapGen VI,7" data-e="linha-VI-7"><span class="v">7</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e Emzara<span class="orig"> (Amizra, אמזרע)</span>, filha dele <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, tomei para mim por mulher, e concebeu de mim, e deu-me <span class="a" title="acrescentado ou reconstruído">três</span> filhos <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vVI-8" data-ref="VI,8" data-rl="1QapGen VI,8" data-e="linha-VI-8"><span class="v">8</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> para meus filhos tomei mulheres dentre as filhas de meu irmão, e minhas filhas aos filhos de meu irmão dei, segundo a regra da lei eterna </span><span class="vs" id="vVI-9" data-ref="VI,9" data-rl="1QapGen VI,9" data-e="linha-VI-9"><span class="v">9</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> o Altíssimo<span class="orig"> (Ilaya, עליא)</span> aos filhos dos humanos. E em meus dias, quando se completaram para mim, segundo o cálculo que calculei, </span><span class="vs" id="vVI-10" data-ref="VI,10" data-rl="1QapGen VI,10" data-e="linha-VI-10"><span class="v">10</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> dez jubileus; então completou-se para meus filhos tomar para si mulheres <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vVI-11" data-ref="VI,11" data-rl="1QapGen VI,11" data-e="linha-VI-11"><span class="v">11</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> os céus<span class="orig"> (shamayin, שמיא)</span> numa visão vi, e fui mostrado <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> e informado acerca da obra dos filhos dos céus, e o que todo </span><span class="vs" id="vVI-12" data-ref="VI,12" data-rl="1QapGen VI,12" data-e="linha-VI-12"><span class="v">12</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e escondi este mistério em meu coração e a nenhum humano o revelei. </span></p>
+<p class="par"><span class="vs" id="vVI-13" data-ref="VI,13" data-rl="1QapGen VI,13" data-e="linha-VI-13"><span class="v">13</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> sobre mim, por um grande vigilante<span class="orig"> (ir, עירא)</span>, sobre mim, por um mensageiro, e por missão do Santo<span class="orig"> (Qaddisha, קדישא)</span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vVI-14" data-ref="VI,14" data-rl="1QapGen VI,14" data-e="linha-VI-14"><span class="v">14</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e numa visão comigo falou, e diante de mim se levantou <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vVI-15" data-ref="VI,15" data-rl="1QapGen VI,15" data-e="linha-VI-15"><span class="v">15</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> <span class="a" title="acrescentado ou reconstruído">missão</span> do Santo grande <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>; a mim uma voz fez ouvir: “A ti dizem, ó Noé, </span><span class="vs" id="vVI-16" data-ref="VI,16" data-rl="1QapGen VI,16" data-e="linha-VI-16"><span class="v">16</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e pensei em mim: toda a conduta dos filhos da terra soube e revelei <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> tudo <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vVI-17" data-ref="VI,17" data-rl="1QapGen VI,17" data-e="linha-VI-17"><span class="v">17</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> voz <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> prosperarão <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vVI-18" data-ref="VI,18" data-rl="1QapGen VI,18" data-e="linha-VI-18"><span class="v">18</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> duas semanas <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, e então selado <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vVI-19" data-ref="VI,19" data-rl="1QapGen VI,19" data-e="linha-VI-19"><span class="v">19</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> o sangue que derramaram os gigantes<span class="orig"> (nefilin, נפיליא)</span>. Fiquei tranquilo <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> e esperei até que <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vVI-20" data-ref="VI,20" data-rl="1QapGen VI,20" data-e="linha-VI-20"><span class="v">20</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> santos que com as filhas dos <span class="a" title="acrescentado ou reconstruído">humanos</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vVI-21-22" data-ref="VI,21-22" data-rl="1QapGen VI,21-22" data-e="linha-VI-21-22"><span class="v">21-22</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vVI-23" data-ref="VI,23" data-rl="1QapGen VI,23" data-e="linha-VI-23"><span class="v">23</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> <span class="a" title="acrescentado ou reconstruído">e encontrei</span> eu, Noé, favor <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vVI-24-25" data-ref="VI,24-25" data-rl="1QapGen VI,24-25" data-e="linha-VI-24-25"><span class="v">24-25</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vVI-26" data-ref="VI,26" data-rl="1QapGen VI,26" data-e="linha-VI-26"><span class="v">26</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> para os humanos e para o gado, e para os animais, para as aves e <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vVI-27" data-ref="VI,27" data-rl="1QapGen VI,27" data-e="linha-VI-27"><span class="v">27</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+</section>
+<section class="cap" id="cVII" data-titulo="Coluna VII"><h2 class="titulo"><small>Coluna</small><span>VII</span></h2>
+<p class="par"><span class="vs" id="vVII-1" data-ref="VII,1" data-rl="1QapGen VII,1" data-e="linha-VII-1"><span class="v">1</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> sobre eles a terra e tudo que sobre ela <span class="a" title="acrescentado ou reconstruído">está</span>, nos mares e nas montanhas </span><span class="vs" id="vVII-2" data-ref="VII,2" data-rl="1QapGen VII,2" data-e="linha-VII-2"><span class="v">2</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> todas as constelações dos céus<span class="orig"> (shamayin, שמיא)</span>, o sol, a lua, as estrelas e os vigilantes<span class="orig"> (irin, עיריא)</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vVII-3-4" data-ref="VII,3-4" data-rl="1QapGen VII,3-4" data-e="linha-VII-3-4"><span class="v">3-4</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vVII-5" data-ref="VII,5" data-rl="1QapGen VII,5" data-e="linha-VII-5"><span class="v">5</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> eu te retribuo <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vVII-6" data-ref="VII,6" data-rl="1QapGen VII,6" data-e="linha-VII-6"><span class="v">6</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+<p class="par"><span class="vs" id="vVII-7" data-ref="VII,7" data-rl="1QapGen VII,7" data-e="linha-VII-7"><span class="v">7</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> o Santo<span class="orig"> (Qaddisha, קדישא)</span> grande. E alegrei-me pelas palavras do Senhor<span class="orig"> (Mareh, מרה)</span> dos céus e clamei. </span><span class="vs" id="vVII-8-23" data-ref="VII,8-23" data-rl="1QapGen VII,8-23" data-e="linha-VII-8-23"><span class="v">8-23</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+</section>
+<section class="cap" id="cX" data-titulo="Coluna X"><h2 class="titulo"><small>Coluna</small><span>X</span></h2>
+<p class="par"><span class="vs" id="vX-1" data-ref="X,1" data-rl="1QapGen X,1" data-e="linha-X-1"><span class="v">1</span>grande. Então <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> tudo que os filhos de <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vX-2" data-ref="X,2" data-rl="1QapGen X,2" data-e="linha-X-2"><span class="v">2</span>a Noé<span class="orig"> (Noach, נוח)</span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vX-3" data-ref="X,3" data-rl="1QapGen X,3" data-e="linha-X-3"><span class="v">3</span>de noite <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vX-4-7" data-ref="X,4-7" data-rl="1QapGen X,4-7" data-e="linha-X-4-7"><span class="v">4-7</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vX-8" data-ref="X,8" data-rl="1QapGen X,8" data-e="linha-X-8"><span class="v">8</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e louvai e exaltai <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vX-9" data-ref="X,9" data-rl="1QapGen X,9" data-e="linha-X-9"><span class="v">9</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> todos vós, ao vosso Senhor<span class="orig"> (Mareh, מרכון)</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vX-10" data-ref="X,10" data-rl="1QapGen X,10" data-e="linha-X-10"><span class="v">10</span>ao Rei<span class="orig"> (Melekh, מלך)</span> de todas as eternidades, para sempre e perpetuamente, até todas as eternidades. </span></p>
+<p class="par"><span class="vs" id="vX-11" data-ref="X,11" data-rl="1QapGen X,11" data-e="linha-X-11"><span class="v">11</span>Então <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e tomou de <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vX-12" data-ref="X,12" data-rl="1QapGen X,12" data-e="linha-X-12"><span class="v">12</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> a arca pousou <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> <span class="a" title="acrescentado ou reconstruído">sobre</span> um dos montes de Ararate<span class="orig"> (Hurarat, הוררט)</span>, e fogo eterno <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> </span><span class="vs" id="vX-13" data-ref="X,13" data-rl="1QapGen X,13" data-e="linha-X-13"><span class="v">13</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e por toda a terra inteira fiz expiação <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vX-14" data-ref="X,14" data-rl="1QapGen X,14" data-e="linha-X-14"><span class="v">14</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> primeiro <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e a gordura no fogo fiz fumegar; e, segundo, <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vX-15" data-ref="X,15" data-rl="1QapGen X,15" data-e="linha-X-15"><span class="v">15</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> o sangue deles, à base do altar <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e toda a carne deles sobre o altar fiz fumegar; e, terceiro, os filhotes de rolas </span><span class="vs" id="vX-16" data-ref="X,16" data-rl="1QapGen X,16" data-e="linha-X-16"><span class="v">16</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> sobre o altar, oferta <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> deles; sobre ela pus farinha fina, pura <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, misturada <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> com óleo, junto com incenso, como oferta de alimento, </span><span class="vs" id="vX-17" data-ref="X,17" data-rl="1QapGen X,17" data-e="linha-X-17"><span class="v">17</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> em todos eles sal eu punha, e o aroma da minha queima aos [céus<span class="orig"> (shamayin, <span class="a" title="acrescentado ou reconstruído">ש</span>מיא)</span>] subiu. </span></p>
+<p class="par"><span class="vs" id="vX-18" data-ref="X,18" data-rl="1QapGen X,18" data-e="linha-X-18"><span class="v">18</span>Então o Altíssimo<span class="orig"> (Ilaya, עליא)</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+</section>
+<section class="cap" id="cXI" data-titulo="Coluna XI"><h2 class="titulo"><small>Coluna</small><span>XI</span></h2>
+<p class="par"><span class="vs" id="vXI-1" data-ref="XI,1" data-rl="1QapGen XI,1" data-e="linha-XI-1"><span class="v">1</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> eu, Noé<span class="orig"> (Noach, נוח)</span>, estava à porta da arca <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXI-2-10" data-ref="XI,2-10" data-rl="1QapGen XI,2-10" data-e="linha-XI-2-10"><span class="v">2-10</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXI-11" data-ref="XI,11" data-rl="1QapGen XI,11" data-e="linha-XI-11"><span class="v">11</span><span class="a" title="acrescentado ou reconstruído">Então eu</span>, Noé, saí e andei pela terra, por seu comprimento e por sua largura <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXI-12" data-ref="XI,12" data-rl="1QapGen XI,12" data-e="linha-XI-12"><span class="v">12</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> sobre ela, deleite <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> em suas folhas e em seus frutos; e a terra inteira cheia de vegetação, erva e cereal. Então abençoei ao Senhor<span class="orig"> (Mareh, מרה)</span> de </span><span class="vs" id="vXI-13" data-ref="XI,13" data-rl="1QapGen XI,13" data-e="linha-XI-13"><span class="v">13</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> para sempre ele <span class="a" title="acrescentado ou reconstruído">é</span>, e a ele o louvor; e voltei <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> e abençoei, porque teve compaixão da terra e porque removeu e destruiu dela </span><span class="vs" id="vXI-14" data-ref="XI,14" data-rl="1QapGen XI,14" data-e="linha-XI-14"><span class="v">14</span>todos os praticantes de violência e perversidade e mentira; e livrou <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> por causa dele <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>. </span></p>
+<p class="par"><span class="vs" id="vXI-15" data-ref="XI,15" data-rl="1QapGen XI,15" data-e="linha-XI-15"><span class="v">15</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> falou comigo e a mim disse: “Não temas, ó Noé; contigo <span class="a" title="acrescentado ou reconstruído">estou</span> eu, e com teus filhos que serão como tu <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, para as eternidades. </span><span class="vs" id="vXI-16" data-ref="XI,16" data-rl="1QapGen XI,16" data-e="linha-XI-16"><span class="v">16</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> terra, e governa sobre todos <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> seus desertos e suas montanhas e tudo que neles <span class="a" title="acrescentado ou reconstruído">está</span>. E eis, eu </span><span class="vs" id="vXI-17" data-ref="XI,17" data-rl="1QapGen XI,17" data-e="linha-XI-17"><span class="v">17</span>dou a ti e a teus filhos tudo como alimento, com <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> as verduras e a erva da terra. Mas nenhum sangue comereis. Vosso terror e vosso temor </span><span class="vs" id="vXI-18-24" data-ref="XI,18-24" data-rl="1QapGen XI,18-24" data-e="linha-XI-18-24"><span class="v">18-24</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+</section>
+<section class="cap" id="cXII" data-titulo="Coluna XII"><h2 class="titulo"><small>Coluna</small><span>XII</span></h2>
+<p class="par"><span class="vs" id="vXII-1" data-ref="XII,1" data-rl="1QapGen XII,1" data-e="linha-XII-1"><span class="v">1</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e foi para mim como sinal na nuvem, e <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXII-2" data-ref="XII,2" data-rl="1QapGen XII,2" data-e="linha-XII-2"><span class="v">2</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> <span class="a" title="acrescentado ou reconstruído">terra</span> </span><span class="vs" id="vXII-3" data-ref="XII,3" data-rl="1QapGen XII,3" data-e="linha-XII-3"><span class="v">3</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> apareceu-me </span><span class="vs" id="vXII-4-5" data-ref="XII,4-5" data-rl="1QapGen XII,4-5" data-e="linha-XII-4-5"><span class="v">4-5</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXII-6" data-ref="XII,6" data-rl="1QapGen XII,6" data-e="linha-XII-6"><span class="v">6</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+<p class="par"><span class="vs" id="vXII-7" data-ref="XII,7" data-rl="1QapGen XII,7" data-e="linha-XII-7"><span class="v">7</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXII-8" data-ref="XII,8" data-rl="1QapGen XII,8" data-e="linha-XII-8"><span class="v">8</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> nos montes de Ararate<span class="orig"> (Hurarat, הוררט)</span>. E depois disso desci para as partes baixas desta montanha, eu e meus filhos e os filhos de meus filhos. </span><span class="vs" id="vXII-9" data-ref="XII,9" data-rl="1QapGen XII,9" data-e="linha-XII-9"><span class="v">9</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> Eis, a desolação <span class="a" title="acrescentado ou reconstruído">era</span> grande na terra, e <span class="a" title="acrescentado ou reconstruído">geraram</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> <span class="a" title="acrescentado ou reconstruído">filhas</span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> depois do dilúvio. </span><span class="vs" id="vXII-10" data-ref="XII,10" data-rl="1QapGen XII,10" data-e="linha-XII-10"><span class="v">10</span><span class="a" title="acrescentado ou reconstruído">A Sem<span class="orig"> (Shem, שם)</span>, meu filho</span> maior, nasceu primeiro um filho, Arfaxade<span class="orig"> (Arpakhshad, ארפכשד)</span>, dois anos depois do dilúvio; <span class="a" title="acrescentado ou reconstruído">e eram</span> todos os filhos de Sem, todos eles: </span><span class="vs" id="vXII-11" data-ref="XII,11" data-rl="1QapGen XII,11" data-e="linha-XII-11"><span class="v">11</span><span class="a" title="acrescentado ou reconstruído">Elão<span class="orig"> (Elam, עילם)</span> e Assur<span class="orig"> (Ashur, אשור)</span></span>, Arfaxade, Lude<span class="orig"> (Lud, לוד)</span> e Arã<span class="orig"> (Aram, ארם)</span>, e cinco filhas femininas. <span class="a" title="acrescentado ou reconstruído">E os filhos de Cam<span class="orig"> (Cham, חם)</span>: Cuxe<span class="orig"> (Kush, כוש)</span> e Egito<span class="orig"> (Mitsrayin, מצרין)</span></span>, e Pute<span class="orig"> (Put, פוט)</span> e Canaã<span class="orig"> (Kenaan, כנען)</span>, e filhas </span><span class="vs" id="vXII-12" data-ref="XII,12" data-rl="1QapGen XII,12" data-e="linha-XII-12"><span class="v">12</span>femininas, sete. E os <span class="a" title="acrescentado ou reconstruído">filhos</span> de Jafé<span class="orig"> (Yefet, יפת)</span>: Gômer<span class="orig"> (Gomer, גומר)</span>, Magogue<span class="orig"> (Magog, מגוג)</span>, Madai<span class="orig"> (מדי)</span>, Javã<span class="orig"> (Yawan, יואן)</span>, Tubal<span class="orig"> (Tuval, תובל)</span>, Meseque<span class="orig"> (Meshukh, משוך)</span> e Tiras<span class="orig"> (תירס)</span>, e quatro filhas femininas. </span></p>
+<p class="par"><span class="vs" id="vXII-13" data-ref="XII,13" data-rl="1QapGen XII,13" data-e="linha-XII-13"><span class="v">13</span><span class="a" title="acrescentado ou reconstruído">E</span> comecei, eu e todos os meus filhos, a trabalhar na terra, e plantei uma grande vinha em Lubar, a montanha; e após quatro anos produziu-me vinho. </span><span class="vs" id="vXII-14" data-ref="XII,14" data-rl="1QapGen XII,14" data-e="linha-XII-14"><span class="v">14</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> todo <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e quando <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> a primeira festa, no dia um da primeira festa que <span class="a" title="acrescentado ou reconstruído">é</span> no mês <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXII-15" data-ref="XII,15" data-rl="1QapGen XII,15" data-e="linha-XII-15"><span class="v">15</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> de minha vinha este jarro <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> abri, e comecei a beber no dia um do quinto ano. </span><span class="vs" id="vXII-16" data-ref="XII,16" data-rl="1QapGen XII,16" data-e="linha-XII-16"><span class="v">16</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> naquele dia convoquei meus filhos e os filhos de meus filhos, e as mulheres de todos nós, e as filhas deles. E reunimo-nos juntos e fomos </span><span class="vs" id="vXII-17" data-ref="XII,17" data-rl="1QapGen XII,17" data-e="linha-XII-17"><span class="v">17</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e eu abençoava ao Senhor<span class="orig"> (Mareh, מרה)</span> dos céus<span class="orig"> (shamayin, שמיא)</span>, a Deus<span class="orig"> (El, אל)</span> Altíssimo<span class="orig"> (Elyon, עליון)</span>, ao Santo<span class="orig"> (Qaddisha, קדישא)</span> grande, que nos livrou da destruição. </span><span class="vs" id="vXII-18-35" data-ref="XII,18-35" data-rl="1QapGen XII,18-35" data-e="linha-XII-18-35"><span class="v">18-35</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+</section>
+<section class="cap" id="cXIII" data-titulo="Coluna XIII"><h2 class="titulo"><small>Coluna</small><span>XIII</span></h2>
+<p class="par"><span class="vs" id="vXIII-1-7" data-ref="XIII,1-7" data-rl="1QapGen XIII,1-7" data-e="linha-XIII-1-7"><span class="v">1-7</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXIII-8" data-ref="XIII,8" data-rl="1QapGen XIII,8" data-e="linha-XIII-8"><span class="v">8</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e animais do campo <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e rastejantes da terra seca <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXIII-9" data-ref="XIII,9" data-rl="1QapGen XIII,9" data-e="linha-XIII-9"><span class="v">9</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> pedras e cacos, estavam cortando e tomando para si dela; eu via o ouro e a <span class="a" title="acrescentado ou reconstruído">prata</span>, </span><span class="vs" id="vXIII-10" data-ref="XIII,10" data-rl="1QapGen XIII,10" data-e="linha-XIII-10"><span class="v">10</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> o ferro e todas as árvores cortavam e tomavam para si dela; eu via o sol e a lua, </span><span class="vs" id="vXIII-11" data-ref="XIII,11" data-rl="1QapGen XIII,11" data-e="linha-XIII-11"><span class="v">11</span>e as estrelas cortavam e tomavam para si dela. Eu via até que o consumiram <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> os rastejantes da terra e os rastejantes da água, e cessou <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> </span><span class="vs" id="vXIII-12" data-ref="XIII,12" data-rl="1QapGen XIII,12" data-e="linha-XIII-12"><span class="v">12</span>a água e cessou <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>. </span></p>
+<p class="par"><span class="vs" id="vXIII-13" data-ref="XIII,13" data-rl="1QapGen XIII,13" data-e="linha-XIII-13"><span class="v">13</span>E voltei-me para ver uma oliveira; e eis, a oliveira cresceu em altura, e muitas horas <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, e espessura de muitos ramos <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> eis, </span><span class="vs" id="vXIII-14" data-ref="XIII,14" data-rl="1QapGen XIII,14" data-e="linha-XIII-14"><span class="v">14</span><span class="a" title="acrescentado ou reconstruído">frutos</span> em abundância <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e aparecia neles <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>. Eu contemplava <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> esta oliveira, e eis, abundância <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> de sua folhagem <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXIII-15" data-ref="XIII,15" data-rl="1QapGen XIII,15" data-e="linha-XIII-15"><span class="v">15</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> prendiam-se a ela; e eu estava espantado com esta oliveira, e com sua folhagem <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> muito, intensamente me espantei <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXIII-16" data-ref="XIII,16" data-rl="1QapGen XIII,16" data-e="linha-XIII-16"><span class="v">16</span><span class="a" title="acrescentado ou reconstruído">Quatro</span> ventos<span class="orig"> (ruche, רוחי)</span> dos céus<span class="orig"> (shamayin, שמיא)</span> sopravam com força de destruição contra esta oliveira, e arrancavam-lhe ramos e a quebravam. Primeiro, <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXIII-17" data-ref="XIII,17" data-rl="1QapGen XIII,17" data-e="linha-XIII-17"><span class="v">17</span>a ruach<span class="orig"> (רוחא, vento)</span> do oeste a golpeou, e arrancou de sua folhagem e de seu fruto <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, e a espalhou aos ventos; e depois dela <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXIII-18-34" data-ref="XIII,18-34" data-rl="1QapGen XIII,18-34" data-e="linha-XIII-18-34"><span class="v">18-34</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+</section>
+<section class="cap" id="cXIV" data-titulo="Coluna XIV"><h2 class="titulo"><small>Coluna</small><span>XIV</span></h2>
+<p class="par"><span class="vs" id="vXIV-1-8" data-ref="XIV,1-8" data-rl="1QapGen XIV,1-8" data-e="linha-XIV-1-8"><span class="v">1-8</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXIV-9" data-ref="XIV,9" data-rl="1QapGen XIV,9" data-e="linha-XIV-9"><span class="v">9</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e ouve: tu <span class="a" title="acrescentado ou reconstruído">és</span> o grande cedro <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> que estava diante de ti no sonho sobre o topo dos montes. </span><span class="vs" id="vXIV-10" data-ref="XIV,10" data-rl="1QapGen XIV,10" data-e="linha-XIV-10"><span class="v">10</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> o broto <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> que saiu dele e se elevou até uma altura: três <span class="a" title="acrescentado ou reconstruído">filhos</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXIV-11" data-ref="XIV,11" data-rl="1QapGen XIV,11" data-e="linha-XIV-11"><span class="v">11</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> o primeiro broto <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, ligado ao tronco do cedro <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e madeira dele <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXIV-12" data-ref="XIV,12" data-rl="1QapGen XIV,12" data-e="linha-XIV-12"><span class="v">12</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> todos os seus dias não se apartará de ti, e em sua semente será chamado <span class="a" title="acrescentado ou reconstruído">teu nome</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXIV-13" data-ref="XIV,13" data-rl="1QapGen XIV,13" data-e="linha-XIV-13"><span class="v">13</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> sairá para uma plantação de verdade, para todos <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXIV-14" data-ref="XIV,14" data-rl="1QapGen XIV,14" data-e="linha-XIV-14"><span class="v">14</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> permanece para as eternidades; e o que viste do broto <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> ligado ao <span class="a" title="acrescentado ou reconstruído">tronco do cedro ...</span> </span><span class="vs" id="vXIV-15" data-ref="XIV,15" data-rl="1QapGen XIV,15" data-e="linha-XIV-15"><span class="v">15</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e o que viste do broto <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXIV-16" data-ref="XIV,16" data-rl="1QapGen XIV,16" data-e="linha-XIV-16"><span class="v">16</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> de parte dos ramos deles entraram <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> no primeiro ramo dois <span class="a" title="acrescentado ou reconstruído">filhos</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXIV-17" data-ref="XIV,17" data-rl="1QapGen XIV,17" data-e="linha-XIV-17"><span class="v">17</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> da <span class="a" title="acrescentado ou reconstruído">terra</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> à esquerda <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e o que viste: de parte dos ramos deles entrou no primeiro ramo <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXIV-18-34" data-ref="XIV,18-34" data-rl="1QapGen XIV,18-34" data-e="linha-XIV-18-34"><span class="v">18-34</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+</section>
+<section class="cap" id="cXV" data-titulo="Coluna XV"><h2 class="titulo"><small>Coluna</small><span>XV</span></h2>
+<p class="par"><span class="vs" id="vXV-4-8" data-ref="XV,4-8" data-rl="1QapGen XV,4-8" data-e="linha-XV-4-8"><span class="v">4-8</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXV-9" data-ref="XV,9" data-rl="1QapGen XV,9" data-e="linha-XV-9"><span class="v">9</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e o que viste, todos eles <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> passarão <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>; a maioria deles <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> serão ímpios. E o que viste, </span><span class="vs" id="vXV-10" data-ref="XV,10" data-rl="1QapGen XV,10" data-e="linha-XV-10"><span class="v">10</span>o homem que veio da direita da terra, uma foice em sua mão e fogo com ele <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXV-11" data-ref="XV,11" data-rl="1QapGen XV,11" data-e="linha-XV-11"><span class="v">11</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> ele que vem da direita da terra <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXV-12" data-ref="XV,12" data-rl="1QapGen XV,12" data-e="linha-XV-12"><span class="v">12</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e perversidade <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>. Lançará no fogo todo <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXV-13" data-ref="XV,13" data-rl="1QapGen XV,13" data-e="linha-XV-13"><span class="v">13</span>e virá entre <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e o que viste <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXV-14" data-ref="XV,14" data-rl="1QapGen XV,14" data-e="linha-XV-14"><span class="v">14</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> quatro mensageiros <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXV-15-22" data-ref="XV,15-22" data-rl="1QapGen XV,15-22" data-e="linha-XV-15-22"><span class="v">15-22</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+</section>
+<section class="cap" id="cXVI" data-titulo="Coluna XVI"><h2 class="titulo"><small>Coluna</small><span>XVI</span></h2>
+<p class="par"><span class="vs" id="vXVI-1-8" data-ref="XVI,1-8" data-rl="1QapGen XVI,1-8" data-e="linha-XVI-1-8"><span class="v">1-8</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXVI-9" data-ref="XVI,9" data-rl="1QapGen XVI,9" data-e="linha-XVI-9"><span class="v">9</span>ao braço <span class="a" title="acrescentado ou reconstruído">de mar</span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, que <span class="a" title="acrescentado ou reconstruído">está</span> entre eles, a cabeceira da nascente <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, até Tinah, o rio, e <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> na fonte <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXVI-10" data-ref="XVI,10" data-rl="1QapGen XVI,10" data-e="linha-XVI-10"><span class="v">10</span>toda a terra do norte, inteira, até que alcança <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXVI-11" data-ref="XVI,11" data-rl="1QapGen XVI,11" data-e="linha-XVI-11"><span class="v">11</span><span class="a" title="acrescentado ou reconstruído">E</span> esta fronteira atravessou as águas do grande mar <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> até que alcança <span class="a" title="acrescentado ou reconstruído">Gadira</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXVI-12" data-ref="XVI,12" data-rl="1QapGen XVI,12" data-e="linha-XVI-12"><span class="v">12</span>foi repartido por lote a Jafé<span class="orig"> (Yefet, יפת)</span> e a seus filhos, para herdar uma herança de eternidades. </span></p>
+<p class="par"><span class="vs" id="vXVI-13" data-ref="XVI,13" data-rl="1QapGen XVI,13" data-e="linha-XVI-13"><span class="v">13</span><span class="a" title="acrescentado ou reconstruído">espaço sem texto</span> </span></p>
+<p class="par"><span class="vs" id="vXVI-14" data-ref="XVI,14" data-rl="1QapGen XVI,14" data-e="linha-XVI-14"><span class="v">14</span><span class="a" title="acrescentado ou reconstruído">E</span> a Sem<span class="orig"> (Shem, שם)</span> saiu o segundo lote, para herdar, para ele e seus filhos <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXVI-15" data-ref="XVI,15" data-rl="1QapGen XVI,15" data-e="linha-XVI-15"><span class="v">15</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> as águas de Tinah, o rio, <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXVI-16" data-ref="XVI,16" data-rl="1QapGen XVI,16" data-e="linha-XVI-16"><span class="v">16</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> rio <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXVI-17" data-ref="XVI,17" data-rl="1QapGen XVI,17" data-e="linha-XVI-17"><span class="v">17</span><span class="a" title="acrescentado ou reconstruído">ao</span> grande mar salgado, e vai esta fronteira como uma nascente <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> de <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXVI-18" data-ref="XVI,18" data-rl="1QapGen XVI,18" data-e="linha-XVI-18"><span class="v">18</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> que se voltou para oeste e passou <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXVI-19" data-ref="XVI,19" data-rl="1QapGen XVI,19" data-e="linha-XVI-19"><span class="v">19</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> até que alcança <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXVI-20" data-ref="XVI,20" data-rl="1QapGen XVI,20" data-e="linha-XVI-20"><span class="v">20</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> para leste </span><span class="vs" id="vXVI-21-34" data-ref="XVI,21-34" data-rl="1QapGen XVI,21-34" data-e="linha-XVI-21-34"><span class="v">21-34</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+</section>
+<section class="cap" id="cXVII" data-titulo="Coluna XVII"><h2 class="titulo"><small>Coluna</small><span>XVII</span></h2>
+<p class="par"><span class="vs" id="vXVII-1-5" data-ref="XVII,1-5" data-rl="1QapGen XVII,1-5" data-e="linha-XVII-1-5"><span class="v">1-5</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXVII-6" data-ref="XVII,6" data-rl="1QapGen XVII,6" data-e="linha-XVII-6"><span class="v">6</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+<p class="par"><span class="vs" id="vXVII-7" data-ref="XVII,7" data-rl="1QapGen XVII,7" data-e="linha-XVII-7"><span class="v">7</span><span class="a" title="acrescentado ou reconstruído">E</span> Sem<span class="orig"> (Shem, שם)</span> <span class="a" title="acrescentado ou reconstruído">dividiu</span> <span class="a" title="acrescentado ou reconstruído">sua parte</span> entre seus filhos, e coube primeiro a <span class="a" title="acrescentado ou reconstruído">Elão<span class="orig"> (Elam, עילם)</span></span>, no norte, junto às águas do Tigre<span class="orig"> (Chiddeqel, חדקל)</span>, o rio, até que alcança o mar </span><span class="vs" id="vXVII-8" data-ref="XVII,8" data-rl="1QapGen XVII,8" data-e="linha-XVII-8"><span class="v">8</span><span class="a" title="acrescentado ou reconstruído">vermelho</span>, em sua cabeça que <span class="a" title="acrescentado ou reconstruído">está</span> no norte; e contornou para oeste, para Assur<span class="orig"> (Ashur, אשור)</span>, até que alcança o Tigre <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e depois dele, </span><span class="vs" id="vXVII-9" data-ref="XVII,9" data-rl="1QapGen XVII,9" data-e="linha-XVII-9"><span class="v">9</span>a Arã<span class="orig"> (Aram, ארם)</span>, a terra que <span class="a" title="acrescentado ou reconstruído">está</span> entre os dois rios, até que alcança a cabeça <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXVII-10" data-ref="XVII,10" data-rl="1QapGen XVII,10" data-e="linha-XVII-10"><span class="v">10</span>coube este monte do Tauro<span class="orig"> (Tura, תורא)</span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>; e passou a parte e foi a oeste até que alcança Magogue<span class="orig"> (Magog, מגוג)</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> leste, </span><span class="vs" id="vXVII-11" data-ref="XVII,11" data-rl="1QapGen XVII,11" data-e="linha-XVII-11"><span class="v">11</span>no norte do seio <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> deste braço <span class="a" title="acrescentado ou reconstruído">de mar</span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, que <span class="a" title="acrescentado ou reconstruído">está</span> sobre a cabeça de três partes, junto a este mar, a Arfaxade<span class="orig"> (Arpakhshad, ארפכשד)</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXVII-12" data-ref="XVII,12" data-rl="1QapGen XVII,12" data-e="linha-XVII-12"><span class="v">12</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> que se volta para sul, toda a terra que o Eufrates<span class="orig"> (Purat, פורת)</span> irriga, e todo <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXVII-13" data-ref="XVII,13" data-rl="1QapGen XVII,13" data-e="linha-XVII-13"><span class="v">13</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> todos os vales e as planícies que <span class="a" title="acrescentado ou reconstruído">estão</span> entre eles, e a ilha <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> no meio do braço <span class="a" title="acrescentado ou reconstruído">de mar</span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXVII-14" data-ref="XVII,14" data-rl="1QapGen XVII,14" data-e="linha-XVII-14"><span class="v">14</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e Amana <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXVII-15" data-ref="XVII,15" data-rl="1QapGen XVII,15" data-e="linha-XVII-15"><span class="v">15</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> a parte que Noé<span class="orig"> (Noach, נוח)</span>, seu pai, repartiu e deu a ele. </span></p>
+<p class="par"><span class="vs" id="vXVII-16" data-ref="XVII,16" data-rl="1QapGen XVII,16" data-e="linha-XVII-16"><span class="v">16</span><span class="a" title="acrescentado ou reconstruído">E</span> Jafé<span class="orig"> (Yefet, יפת)</span> dividiu entre seus filhos: a Gômer<span class="orig"> (Gomer, גומר)</span> deu primeiro, no norte, até que alcança Tinah, o rio; e depois dele, a Magogue; e depois dele, </span><span class="vs" id="vXVII-17" data-ref="XVII,17" data-rl="1QapGen XVII,17" data-e="linha-XVII-17"><span class="v">17</span>a Madai<span class="orig"> (מדי)</span>; e depois dele, a Javã<span class="orig"> (Yawan, יואן)</span>, todas as ilhas <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> junto a Lude<span class="orig"> (Lud, לוד)</span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> e entre o braço <span class="a" title="acrescentado ou reconstruído">de mar</span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXVII-18" data-ref="XVII,18" data-rl="1QapGen XVII,18" data-e="linha-XVII-18"><span class="v">18</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e a Meseque<span class="orig"> (Meshukh, משוך)</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXVII-19" data-ref="XVII,19" data-rl="1QapGen XVII,19" data-e="linha-XVII-19"><span class="v">19</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> os filhos de Cam<span class="orig"> (Cham, חם)</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+</section>
+<section class="cap" id="cXIX" data-titulo="Coluna XIX"><h2 class="titulo"><small>Coluna</small><span>XIX</span></h2>
+<p class="par"><span class="vs" id="vXIX-6" data-ref="XIX,6" data-rl="1QapGen XIX,6" data-e="linha-XIX-6"><span class="v">6</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXIX-7" data-ref="XIX,7" data-rl="1QapGen XIX,7" data-e="linha-XIX-7"><span class="v">7</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e invoquei ali <span class="a" title="acrescentado ou reconstruído">o nome de</span> <span class="a" title="acrescentado ou reconstruído">Deus<span class="orig"> (Elaha, אלהא)</span></span>, e disse: Tu <span class="a" title="acrescentado ou reconstruído">és</span> </span><span class="vs" id="vXIX-8" data-ref="XIX,8" data-rl="1QapGen XIX,8" data-e="linha-XIX-8"><span class="v">8</span><span class="a" title="acrescentado ou reconstruído">meu Deus<span class="orig"> (Elahi, אלהי)</span></span>, <span class="a" title="acrescentado ou reconstruído">Deus<span class="orig"> (Elah, אלה)</span></span> de <span class="a" title="acrescentado ou reconstruído">eternidades</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> Até agora não alcancei a montanha santa, e prossegui <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> </span><span class="vs" id="vXIX-9" data-ref="XIX,9" data-rl="1QapGen XIX,9" data-e="linha-XIX-9"><span class="v">9</span>para <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e andava para o sul <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e vim até alcançar Hebrom<span class="orig"> (Chevron, חברון)</span>, e <span class="a" title="acrescentado ou reconstruído">naquele tempo</span> Hebrom foi <span class="a" title="acrescentado ou reconstruído">construída</span>, e morei </span><span class="vs" id="vXIX-10" data-ref="XIX,10" data-rl="1QapGen XIX,10" data-e="linha-XIX-10"><span class="v">10</span><span class="a" title="acrescentado ou reconstruído">dois anos</span> <span class="a" title="acrescentado ou reconstruído">ali</span>. E houve fome nesta terra inteira, e ouvi que <span class="a" title="acrescentado ou reconstruído">havia</span> <span class="a" title="acrescentado ou reconstruído">cereal</span> no Egito<span class="orig"> (Mitsrayin, מצרין)</span>, e prossegui <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> </span><span class="vs" id="vXIX-11" data-ref="XIX,11" data-rl="1QapGen XIX,11" data-e="linha-XIX-11"><span class="v">11</span>para <span class="a" title="acrescentado ou reconstruído">entrar</span> na terra do Egito <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> <span class="a" title="acrescentado ou reconstruído">até que alcancei</span> Karmona, o rio, um dos </span><span class="vs" id="vXIX-12" data-ref="XIX,12" data-rl="1QapGen XIX,12" data-e="linha-XIX-12"><span class="v">12</span>braços <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> do rio <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> agora nós <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> nossa terra <span class="a" title="acrescentado ou reconstruído">e</span> passei os sete braços <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> deste rio que </span><span class="vs" id="vXIX-13" data-ref="XIX,13" data-rl="1QapGen XIX,13" data-e="linha-XIX-13"><span class="v">13</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> agora passamos nossa terra e entramos na terra dos filhos de Cam<span class="orig"> (Cham, חם)</span>, na terra do Egito. </span></p>
+<p class="par"><span class="vs" id="vXIX-14" data-ref="XIX,14" data-rl="1QapGen XIX,14" data-e="linha-XIX-14"><span class="v">14</span>E sonhei, eu, Abrão<span class="orig"> (Avram, אברם)</span>, um sonho na noite de minha entrada <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> na terra do Egito, e vi em meu sonho: <span class="a" title="acrescentado ou reconstruído">e eis</span> um cedro e uma palmeira </span><span class="vs" id="vXIX-15" data-ref="XIX,15" data-rl="1QapGen XIX,15" data-e="linha-XIX-15"><span class="v">15</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e <span class="a" title="acrescentado ou reconstruído">filhos de</span> humanos vieram e queriam cortar e arrancar o <span class="a" title="acrescentado ou reconstruído">cedro</span>, e deixar a palmeira sozinha. </span><span class="vs" id="vXIX-16" data-ref="XIX,16" data-rl="1QapGen XIX,16" data-e="linha-XIX-16"><span class="v">16</span>E a palmeira clamou e disse: Não corteis o <span class="a" title="acrescentado ou reconstruído">cedro</span>, pois nós dois <span class="a" title="acrescentado ou reconstruído">somos</span> de raiz <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> E o cedro foi deixado à sombra da palmeira </span><span class="vs" id="vXIX-17" data-ref="XIX,17" data-rl="1QapGen XIX,17" data-e="linha-XIX-17"><span class="v">17</span>e não <span class="a" title="acrescentado ou reconstruído">foi cortado</span>. E acordei de noite de meu sono, e disse a Sarai, minha mulher: Um sonho </span><span class="vs" id="vXIX-18" data-ref="XIX,18" data-rl="1QapGen XIX,18" data-e="linha-XIX-18"><span class="v">18</span>sonhei <span class="a" title="acrescentado ou reconstruído">eu, e</span> temo <span class="a" title="acrescentado ou reconstruído">por causa de</span> este sonho. E ela me disse: Conta-me teu sonho, e saberei. E comecei a contar-lhe este sonho </span><span class="vs" id="vXIX-19" data-ref="XIX,19" data-rl="1QapGen XIX,19" data-e="linha-XIX-19"><span class="v">19</span><span class="a" title="acrescentado ou reconstruído">e mostrei</span> <span class="a" title="acrescentado ou reconstruído">a ela a interpretação</span> <span class="a" title="acrescentado ou reconstruído">deste</span> sonho <span class="a" title="acrescentado ou reconstruído">e disse</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> que desejarão matar-me e deixar-te; <span class="a" title="acrescentado ou reconstruído">porém</span> este <span class="a" title="acrescentado ou reconstruído">é</span> todo o bem </span><span class="vs" id="vXIX-20" data-ref="XIX,20" data-rl="1QapGen XIX,20" data-e="linha-XIX-20"><span class="v">20</span><span class="a" title="acrescentado ou reconstruído">que farás comigo</span>: em todo lugar onde <span class="a" title="acrescentado ou reconstruído">formos, diz</span> a meu respeito que ele <span class="a" title="acrescentado ou reconstruído">é</span> meu irmão; e viverei sob tua sombra, e minha vida escapará por tua causa. </span><span class="vs" id="vXIX-21" data-ref="XIX,21" data-rl="1QapGen XIX,21" data-e="linha-XIX-21"><span class="v">21</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> <span class="a" title="acrescentado ou reconstruído">desejarão</span> <span class="a" title="acrescentado ou reconstruído">retirar-te</span> de mim e matar-me. E Sarai chorou por minhas palavras nesta noite. </span><span class="vs" id="vXIX-22" data-ref="XIX,22" data-rl="1QapGen XIX,22" data-e="linha-XIX-22"><span class="v">22</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e Faraó<span class="orig"> (Paro, פרעו)</span> <span class="a" title="acrescentado ou reconstruído">de Zoã<span class="orig"> (Tsoan, צען)</span></span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> começou <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> a retornar a Zoã. </span><span class="vs" id="vXIX-23" data-ref="XIX,23" data-rl="1QapGen XIX,23" data-e="linha-XIX-23"><span class="v">23</span><span class="a" title="acrescentado ou reconstruído">comigo, e guardou-se</span> muito, para que nenhum <span class="a" title="acrescentado ou reconstruído">homem</span> a visse <span class="a" title="acrescentado ou reconstruído">durante cinco anos</span>. E no fim destes cinco anos </span><span class="vs" id="vXIX-24" data-ref="XIX,24" data-rl="1QapGen XIX,24" data-e="linha-XIX-24"><span class="v">24</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> <span class="a" title="acrescentado ou reconstruído">vieram</span> três homens dos grandes do Egito <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> de <span class="a" title="acrescentado ou reconstruído">Faraó</span> <span class="a" title="acrescentado ou reconstruído">de Zoã</span>, por causa de <span class="a" title="acrescentado ou reconstruído">minhas palavras</span> e de minha mulher, e davam </span><span class="vs" id="vXIX-25" data-ref="XIX,25" data-rl="1QapGen XIX,25" data-e="linha-XIX-25"><span class="v">25</span><span class="a" title="acrescentado ou reconstruído">a mim muitos presentes, e pediram</span> <span class="a" title="acrescentado ou reconstruído">a mim</span> para <span class="a" title="acrescentado ou reconstruído">dar a conhecer</span> bondade, sabedoria e verdade; e li diante deles o <span class="a" title="acrescentado ou reconstruído">escrito</span> das palavras de Enoque<span class="orig"> (Chanokh, חנוך)</span> </span><span class="vs" id="vXIX-26" data-ref="XIX,26" data-rl="1QapGen XIX,26" data-e="linha-XIX-26"><span class="v">26</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> na fome que <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e não <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> pôr-se de pé até que <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> minhas palavras </span><span class="vs" id="vXIX-27" data-ref="XIX,27" data-rl="1QapGen XIX,27" data-e="linha-XIX-27"><span class="v">27</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> com muita comida e com bebida <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> vinho. </span><span class="vs" id="vXIX-28-30" data-ref="XIX,28-30" data-rl="1QapGen XIX,28-30" data-e="linha-XIX-28-30"><span class="v">28-30</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+</section>
+<section class="cap" id="cXX" data-titulo="Coluna XX"><h2 class="titulo"><small>Coluna</small><span>XX</span></h2>
+<p class="par"><span class="vs" id="vXX-1" data-ref="XX,1" data-rl="1QapGen XX,1" data-e="linha-XX-1"><span class="v">1</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXX-2" data-ref="XX,2" data-rl="1QapGen XX,2" data-e="linha-XX-2"><span class="v">2</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> quão <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e bela <span class="a" title="acrescentado ou reconstruído">é</span> a forma de seu rosto, e quão </span><span class="vs" id="vXX-3" data-ref="XX,3" data-rl="1QapGen XX,3" data-e="linha-XX-3"><span class="v">3</span><span class="a" title="acrescentado ou reconstruído">agradável</span>, e quão fino <span class="a" title="acrescentado ou reconstruído">é</span> o cabelo de sua cabeça, quão belos <span class="a" title="acrescentado ou reconstruído">são</span> seus olhos, e quão desejável <span class="a" title="acrescentado ou reconstruído">é</span> seu rosto <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, e todo o esplendor <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> </span><span class="vs" id="vXX-4" data-ref="XX,4" data-rl="1QapGen XX,4" data-e="linha-XX-4"><span class="v">4</span>de seu rosto <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> quão belos <span class="a" title="acrescentado ou reconstruído">são</span> seus seios, e quão bela <span class="a" title="acrescentado ou reconstruído">é</span> toda a sua brancura. Seus braços, quão belos, e suas mãos, quão </span><span class="vs" id="vXX-5" data-ref="XX,5" data-rl="1QapGen XX,5" data-e="linha-XX-5"><span class="v">5</span>perfeitas; e desejável <span class="a" title="acrescentado ou reconstruído">é</span> todo o aspecto de suas <span class="a" title="acrescentado ou reconstruído">mãos</span>; quão belas <span class="a" title="acrescentado ou reconstruído">são</span> suas palmas, e quão longos e finos <span class="a" title="acrescentado ou reconstruído">são</span> todos os dedos de suas mãos. Seus pés, </span><span class="vs" id="vXX-6" data-ref="XX,6" data-rl="1QapGen XX,6" data-e="linha-XX-6"><span class="v">6</span>quão belos, e quão perfeitas <span class="a" title="acrescentado ou reconstruído">são</span> suas pernas. E todas as virgens e noivas que entram na câmara nupcial não são mais belas do que ela; e acima de todas </span><span class="vs" id="vXX-7" data-ref="XX,7" data-rl="1QapGen XX,7" data-e="linha-XX-7"><span class="v">7</span>as mulheres sua beleza <span class="a" title="acrescentado ou reconstruído">é</span> bela, e sua beleza <span class="a" title="acrescentado ou reconstruído">é</span> elevada acima de todas elas. E com toda esta beleza <span class="a" title="acrescentado ou reconstruído">há</span> muita sabedoria com ela; e tudo que <span class="a" title="acrescentado ou reconstruído">é</span> dela <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> </span><span class="vs" id="vXX-8" data-ref="XX,8" data-rl="1QapGen XX,8" data-e="linha-XX-8"><span class="v">8</span><span class="a" title="acrescentado ou reconstruído">é</span> belo. E quando o rei ouviu as palavras de Hircano<span class="orig"> (Chirqanosh, חרקנוש)</span> e as palavras de seus dois companheiros, que falavam os três <span class="a" title="acrescentado ou reconstruído">com</span> uma só boca, amou-a muito, e enviou </span><span class="vs" id="vXX-9" data-ref="XX,9" data-rl="1QapGen XX,9" data-e="linha-XX-9"><span class="v">9</span>para procurar trazê-la, e viu-a e admirou-se de toda a sua beleza, e tomou-a para si por mulher, e desejou matar-me; e Sarai disse </span><span class="vs" id="vXX-10" data-ref="XX,10" data-rl="1QapGen XX,10" data-e="linha-XX-10"><span class="v">10</span>ao rei que ele <span class="a" title="acrescentado ou reconstruído">é</span> meu irmão, para que eu obtivesse benefício <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> por causa dela. E fui deixado, eu, Abrão<span class="orig"> (Avram, אברם)</span>, por causa dela, e não fui morto. E chorei, eu, </span><span class="vs" id="vXX-11" data-ref="XX,11" data-rl="1QapGen XX,11" data-e="linha-XX-11"><span class="v">11</span>Abrão, um choro forte, eu e Ló<span class="orig"> (Lot, לוט)</span>, filho de meu irmão, comigo, de noite, quando Sarai foi levada de mim à força. </span></p>
+<p class="par"><span class="vs" id="vXX-12" data-ref="XX,12" data-rl="1QapGen XX,12" data-e="linha-XX-12"><span class="v">12</span>Nesta noite orei, pedi e supliquei, e disse com tristeza, e minhas lágrimas desciam: Bendito <span class="a" title="acrescentado ou reconstruído">és</span> tu, Deus<span class="orig"> (El, אל)</span> Altíssimo<span class="orig"> (Elyon, עליון)</span>, meu Senhor<span class="orig"> (Mari, מרי)</span>, por todas </span><span class="vs" id="vXX-13" data-ref="XX,13" data-rl="1QapGen XX,13" data-e="linha-XX-13"><span class="v">13</span>as eternidades, pois tu <span class="a" title="acrescentado ou reconstruído">és</span> o Senhor<span class="orig"> (Mareh, מרה)</span> e o Soberano<span class="orig"> (Shallit, שליט)</span> sobre tudo, e sobre todos os reis da terra tu <span class="a" title="acrescentado ou reconstruído">és</span> o Soberano, para fazer juízo contra todos eles. E agora </span><span class="vs" id="vXX-14" data-ref="XX,14" data-rl="1QapGen XX,14" data-e="linha-XX-14"><span class="v">14</span>queixo-me a ti, meu Senhor, contra Faraó<span class="orig"> (Paro, פרעו)</span> de Zoã<span class="orig"> (Tsoan, צען)</span>, rei do Egito<span class="orig"> (Mitsrayin, מצרין)</span>, pois minha mulher foi levada de mim à força. Faze-me juízo contra ele e mostra tua grande mão </span><span class="vs" id="vXX-15" data-ref="XX,15" data-rl="1QapGen XX,15" data-e="linha-XX-15"><span class="v">15</span>nele e em toda a sua casa, e que não tenha poder nesta noite para tornar impura minha mulher, <span class="a" title="acrescentado ou reconstruído">tirada</span> de mim; e que te conheçam, meu Senhor, pois tu <span class="a" title="acrescentado ou reconstruído">és</span> o Senhor de todos os reis </span><span class="vs" id="vXX-16" data-ref="XX,16" data-rl="1QapGen XX,16" data-e="linha-XX-16"><span class="v">16</span>da terra. E chorei e fiquei em silêncio. Nesta noite Deus Altíssimo enviou-lhe uma ruach<span class="orig"> (רוח, espírito)</span> feridora <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, para feri-lo e a todos os homens de sua casa, uma ruach </span><span class="vs" id="vXX-17" data-ref="XX,17" data-rl="1QapGen XX,17" data-e="linha-XX-17"><span class="v">17</span>má; e ela feria a ele e a todos os homens de sua casa; e ele não podia aproximar-se dela, e também não a conheceu. E ele esteve com ela <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> </span><span class="vs" id="vXX-18" data-ref="XX,18" data-rl="1QapGen XX,18" data-e="linha-XX-18"><span class="v">18</span>dois anos. E no fim de dois anos fortaleceram-se e cresceram sobre ele os golpes e os flagelos, e sobre todos os homens de sua casa. E mandou </span><span class="vs" id="vXX-19" data-ref="XX,19" data-rl="1QapGen XX,19" data-e="linha-XX-19"><span class="v">19</span>chamar todos os <span class="a" title="acrescentado ou reconstruído">sábios</span> do Egito, e todos os conjuradores, com todos os médicos do Egito, <span class="a" title="acrescentado ou reconstruído">para ver</span> se podiam curá-lo deste golpe, e aos homens de </span><span class="vs" id="vXX-20" data-ref="XX,20" data-rl="1QapGen XX,20" data-e="linha-XX-20"><span class="v">20</span>sua casa. E não puderam todos os médicos e conjuradores e todos os sábios pôr-se a curá-lo, pois a ruach feria todos eles, </span><span class="vs" id="vXX-21" data-ref="XX,21" data-rl="1QapGen XX,21" data-e="linha-XX-21"><span class="v">21</span>e fugiram. Então Hircano veio a mim e pediu-me que viesse e orasse pelo </span><span class="vs" id="vXX-22" data-ref="XX,22" data-rl="1QapGen XX,22" data-e="linha-XX-22"><span class="v">22</span>rei, e apoiasse minha mão <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> sobre ele, e ele viveria, pois em sonho <span class="a" title="acrescentado ou reconstruído">me viu</span>. E Ló lhe disse: Abrão, meu tio, não pode orar pelo </span><span class="vs" id="vXX-23" data-ref="XX,23" data-rl="1QapGen XX,23" data-e="linha-XX-23"><span class="v">23</span>rei enquanto Sarai, sua mulher, <span class="a" title="acrescentado ou reconstruído">está</span> com ele. E agora vai, diz ao rei, e que envie de junto dele a mulher a seu marido, e ele orará por ele e viverá. </span></p>
+<p class="par"><span class="vs" id="vXX-24" data-ref="XX,24" data-rl="1QapGen XX,24" data-e="linha-XX-24"><span class="v">24</span>E quando Hircano ouviu as palavras de Ló, foi, disse ao rei: Todos os golpes e flagelos </span><span class="vs" id="vXX-25" data-ref="XX,25" data-rl="1QapGen XX,25" data-e="linha-XX-25"><span class="v">25</span>estes com que meu senhor, o rei, é ferido e flagelado, <span class="a" title="acrescentado ou reconstruído">são</span> por causa de Sarai, mulher de Abrão. Devolvam Sarai a Abrão, seu marido, </span><span class="vs" id="vXX-26" data-ref="XX,26" data-rl="1QapGen XX,26" data-e="linha-XX-26"><span class="v">26</span>e cessará <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> de ti este golpe e a ruach de chagas <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>. E o <span class="a" title="acrescentado ou reconstruído">rei</span> chamou-me e disse-me: Que me fizeste por causa de <span class="a" title="acrescentado ou reconstruído">Sarai</span>, e disseste </span><span class="vs" id="vXX-27" data-ref="XX,27" data-rl="1QapGen XX,27" data-e="linha-XX-27"><span class="v">27</span>a mim que ela <span class="a" title="acrescentado ou reconstruído">é</span> minha irmã, e ela era tua mulher, e tomei-a para mim por mulher? Eis tua mulher, leva-a, vai, e retira-te de </span><span class="vs" id="vXX-28" data-ref="XX,28" data-rl="1QapGen XX,28" data-e="linha-XX-28"><span class="v">28</span>toda a província do Egito. E agora ora por mim e por minha casa, e que esta ruach má seja repreendida <span class="a" title="acrescentado ou reconstruído">e afastada</span> de nós. E orei para <span class="a" title="acrescentado ou reconstruído">que</span> <span class="a" title="acrescentado ou reconstruído">fosse curado</span> </span><span class="vs" id="vXX-29" data-ref="XX,29" data-rl="1QapGen XX,29" data-e="linha-XX-29"><span class="v">29</span>ele, e apoiei minha mão <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> sobre sua <span class="a" title="acrescentado ou reconstruído">cabeça</span>, e o golpe afastou-se dele, e foi repreendida <span class="a" title="acrescentado ou reconstruído">e afastada dele a ruach</span> má, e ele viveu, e levantou-se, e deu </span><span class="vs" id="vXX-30" data-ref="XX,30" data-rl="1QapGen XX,30" data-e="linha-XX-30"><span class="v">30</span>a mim o rei neste <span class="a" title="acrescentado ou reconstruído">dia</span> muitos <span class="a" title="acrescentado ou reconstruído">presentes</span>. E o rei jurou-me com juramento que não <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e devolveu-me </span><span class="vs" id="vXX-31" data-ref="XX,31" data-rl="1QapGen XX,31" data-e="linha-XX-31"><span class="v">31</span>Sarai, e o rei deu-lhe muita <span class="a" title="acrescentado ou reconstruído">prata e</span> ouro e muitas roupas de linho fino e púrpura, e <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vXX-32" data-ref="XX,32" data-rl="1QapGen XX,32" data-e="linha-XX-32"><span class="v">32</span>diante dela, e também Agar<span class="orig"> (Hagar, הגר)</span>, e <span class="a" title="acrescentado ou reconstruído">entregou-a</span> a mim. E designou comigo homens que me fizessem sair e <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> do Egito. </span></p>
+<p class="par"><span class="vs" id="vXX-33" data-ref="XX,33" data-rl="1QapGen XX,33" data-e="linha-XX-33"><span class="v">33</span>E fui, eu, Abrão, com muitíssimos bens, e também com prata e ouro; e subi do <span class="a" title="acrescentado ou reconstruído">Egito</span>, <span class="a" title="acrescentado ou reconstruído">e Ló</span>, </span><span class="vs" id="vXX-34" data-ref="XX,34" data-rl="1QapGen XX,34" data-e="linha-XX-34"><span class="v">34</span>filho de meu irmão, comigo. E também Ló adquiriu para si muitos bens e tomou para si uma mulher dentre as filhas do <span class="a" title="acrescentado ou reconstruído">Egito</span>, e eu <span class="a" title="acrescentado ou reconstruído">acampei com ele</span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>. </span></p>
+</section>
+<section class="cap" id="cXXI" data-titulo="Coluna XXI"><h2 class="titulo"><small>Coluna</small><span>XXI</span></h2>
+<p class="par"><span class="vs" id="vXXI-1" data-ref="XXI,1" data-rl="1QapGen XXI,1" data-e="linha-XXI-1"><span class="v">1</span><span class="a" title="acrescentado ou reconstruído">em</span> todos os lugares de meus acampamentos, até que alcancei Betel<span class="orig"> (Beit El, בית אל)</span>, o lugar em que construí ali um altar, e o construí de novo. </span><span class="vs" id="vXXI-2" data-ref="XXI,2" data-rl="1QapGen XXI,2" data-e="linha-XXI-2"><span class="v">2</span><span class="a" title="acrescentado ou reconstruído">E</span> ofereci sobre ele holocaustos e uma oferenda a Deus<span class="orig"> (El, אל)</span> Altíssimo<span class="orig"> (Elyon, עליון)</span>; e invoquei ali o nome do Senhor<span class="orig"> (Mareh, מרה)</span> das eternidades, e louvei o nome de Deus<span class="orig"> (Elaha, אלהא)</span>, e bendisse </span><span class="vs" id="vXXI-3" data-ref="XXI,3" data-rl="1QapGen XXI,3" data-e="linha-XXI-3"><span class="v">3</span>Deus, e dei graças ali diante de Deus por todos os bens e a bondade que me deu, e por ter feito bem comigo, e por me ter feito voltar </span><span class="vs" id="vXXI-4" data-ref="XXI,4" data-rl="1QapGen XXI,4" data-e="linha-XXI-4"><span class="v">4</span>a esta terra em paz. </span></p>
+<p class="par"><span class="vs" id="vXXI-5" data-ref="XXI,5" data-rl="1QapGen XXI,5" data-e="linha-XXI-5"><span class="v">5</span>Depois deste dia Ló<span class="orig"> (Lot, לוט)</span> separou-se de junto de mim, por causa do assunto de nossos pastores <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, e foi e morou no vale do Jordão<span class="orig"> (Yardena, ירדנא)</span>, e todos os seus bens </span><span class="vs" id="vXXI-6" data-ref="XXI,6" data-rl="1QapGen XXI,6" data-e="linha-XXI-6"><span class="v">6</span>com ele. E também eu acrescentei muito ao que <span class="a" title="acrescentado ou reconstruído">era</span> dele. E ele apascentava seus bens, e alcançou Sodoma<span class="orig"> (Sodom, סודם)</span>, e comprou para si em Sodoma uma casa </span><span class="vs" id="vXXI-7" data-ref="XXI,7" data-rl="1QapGen XXI,7" data-e="linha-XXI-7"><span class="v">7</span>e morou nela. E eu morava na montanha de Betel, e foi mau para mim <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> que Ló, filho de meu irmão, se separasse de junto de mim. </span></p>
+<p class="par"><span class="vs" id="vXXI-8" data-ref="XXI,8" data-rl="1QapGen XXI,8" data-e="linha-XXI-8"><span class="v">8</span>E Deus apareceu-me numa visão da noite, e disse-me: Sobe a Ramat-Hazor<span class="orig"> (Ramat Chatsor, רמת חצור)</span>, que <span class="a" title="acrescentado ou reconstruído">está</span> à esquerda <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> </span><span class="vs" id="vXXI-9" data-ref="XXI,9" data-rl="1QapGen XXI,9" data-e="linha-XXI-9"><span class="v">9</span>de Betel, lugar em que moras, e ergue teus olhos e vê para o leste, para o oeste, para o sul e para o norte, e vê toda </span><span class="vs" id="vXXI-10" data-ref="XXI,10" data-rl="1QapGen XXI,10" data-e="linha-XXI-10"><span class="v">10</span>esta terra, que eu dou a ti e à tua descendência por todas as eternidades. E subi assim no dia seguinte a Ramat-Hazor, e vi a terra desde </span><span class="vs" id="vXXI-11" data-ref="XXI,11" data-rl="1QapGen XXI,11" data-e="linha-XXI-11"><span class="v">11</span>esta altura, desde o rio do Egito<span class="orig"> (Mitsrayin, מצרין)</span> até o Líbano<span class="orig"> (Levanon, לבנן)</span> e Senir<span class="orig"> (Shenir, שניר)</span>, e desde o grande mar até Haurã<span class="orig"> (Chavran, חורן)</span>, e toda a terra de Gabal<span class="orig"> (Geval, גבל)</span> até Cades<span class="orig"> (Qadesh, קדש)</span>, e todo o deserto </span><span class="vs" id="vXXI-12" data-ref="XXI,12" data-rl="1QapGen XXI,12" data-e="linha-XXI-12"><span class="v">12</span>grande que <span class="a" title="acrescentado ou reconstruído">está</span> a leste de Haurã e Senir, até o Eufrates<span class="orig"> (Purat, פורת)</span>. E disse-me: À tua descendência darei toda esta terra, e a herdarão por todas as eternidades. </span><span class="vs" id="vXXI-13" data-ref="XXI,13" data-rl="1QapGen XXI,13" data-e="linha-XXI-13"><span class="v">13</span>E multiplicarei tua descendência como o pó da terra, que nenhum filho de humano poderá contar; e também tua descendência não será contada. Levanta-te, caminha e vai, </span><span class="vs" id="vXXI-14" data-ref="XXI,14" data-rl="1QapGen XXI,14" data-e="linha-XXI-14"><span class="v">14</span>e vê quanto <span class="a" title="acrescentado ou reconstruído">é</span> seu comprimento e quanto <span class="a" title="acrescentado ou reconstruído">é</span> sua largura, pois a ti e à tua descendência depois de ti a darei, por todas as eternidades. </span><span class="vs" id="vXXI-15" data-ref="XXI,15" data-rl="1QapGen XXI,15" data-e="linha-XXI-15"><span class="v">15</span>E fui, eu, Abrão<span class="orig"> (Avram, אברם)</span>, para percorrer e ver a terra. E comecei a percorrer desde o Giom<span class="orig"> (Gichon, גיחון)</span>, o rio, e vim junto ao mar, até que </span><span class="vs" id="vXXI-16" data-ref="XXI,16" data-rl="1QapGen XXI,16" data-e="linha-XXI-16"><span class="v">16</span>alcancei o monte Tauro<span class="orig"> (Tura, תורא)</span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, e contornei desde junto deste grande mar de sal, e fui junto ao monte Tauro para o leste, na largura da terra, </span><span class="vs" id="vXXI-17" data-ref="XXI,17" data-rl="1QapGen XXI,17" data-e="linha-XXI-17"><span class="v">17</span>até que alcancei o Eufrates, o rio, e contornei junto ao Eufrates até que alcancei o mar vermelho, a leste; e vinha junto ao </span><span class="vs" id="vXXI-18" data-ref="XXI,18" data-rl="1QapGen XXI,18" data-e="linha-XXI-18"><span class="v">18</span>mar vermelho, até que alcancei o braço <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> do mar de juncos<span class="orig"> (Yam Suf, ים סוף)</span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, que sai do mar vermelho. E contornei para o sul, até que alcancei o Giom, </span><span class="vs" id="vXXI-19" data-ref="XXI,19" data-rl="1QapGen XXI,19" data-e="linha-XXI-19"><span class="v">19</span>o rio, e voltei, e vim para minha casa em paz, e achei todos os meus homens em paz. E fui e morei nos carvalhos <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> de Manre<span class="orig"> (Mamreh, ממרה)</span>, que <span class="a" title="acrescentado ou reconstruído">estão</span> em Hebrom<span class="orig"> (Chevron, חברון)</span>, </span><span class="vs" id="vXXI-20" data-ref="XXI,20" data-rl="1QapGen XXI,20" data-e="linha-XXI-20"><span class="v">20</span>para o nordeste <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> de Hebrom, e construí ali um altar e fiz subir sobre <span class="a" title="acrescentado ou reconstruído">ele</span> um holocausto e uma oferenda a Deus Altíssimo, e comi e bebi ali, </span><span class="vs" id="vXXI-21" data-ref="XXI,21" data-rl="1QapGen XXI,21" data-e="linha-XXI-21"><span class="v">21</span>eu e todos os homens de minha casa. E enviei, chamei Manre, Aner<span class="orig"> (Arnam, ערנם)</span> e Escol<span class="orig"> (Eshkol, אשכול)</span>, os três irmãos amorreus, meus amigos, e comeram juntos </span><span class="vs" id="vXXI-22" data-ref="XXI,22" data-rl="1QapGen XXI,22" data-e="linha-XXI-22"><span class="v">22</span>comigo, e beberam comigo. </span></p>
+<p class="par"><span class="vs" id="vXXI-23" data-ref="XXI,23" data-rl="1QapGen XXI,23" data-e="linha-XXI-23"><span class="v">23</span>Antes destes dias veio Quedorlaomer<span class="orig"> (Kedorlaomer, כדרלעומר)</span>, rei de Elão<span class="orig"> (Elam, עילם)</span>, Anrafel<span class="orig"> (Amrafel, אמרפל)</span>, rei da Babilônia<span class="orig"> (Bavel, בבל)</span>, Arioque<span class="orig"> (Aryokh, אריוך)</span>, rei de Kaftukh <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, Tidal, rei de Goim<span class="orig"> (Goyim, גוים)</span>, que </span><span class="vs" id="vXXI-24" data-ref="XXI,24" data-rl="1QapGen XXI,24" data-e="linha-XXI-24"><span class="v">24</span><span class="a" title="acrescentado ou reconstruído">está</span> entre os rios. E fizeram batalha contra Bera, rei de Sodoma, e contra Birsa<span class="orig"> (Birsha, ברשע)</span>, rei de Gomorra<span class="orig"> (Omeram, עומרם)</span>, e contra Senabe<span class="orig"> (Shenav, שנאב)</span>, rei de Admá<span class="orig"> (Adma, אדמא)</span>, </span><span class="vs" id="vXXI-25" data-ref="XXI,25" data-rl="1QapGen XXI,25" data-e="linha-XXI-25"><span class="v">25</span>e contra Semeber<span class="orig"> (Shamiavd, שמיאבד)</span>, rei de Zeboim<span class="orig"> (Tsevoyin, צבויין)</span>, e contra o rei de Bela. Todos estes se reuniram juntos para a batalha no vale de Sidim<span class="orig"> (Saddaya, סדיא)</span>, e prevaleceu o rei </span><span class="vs" id="vXXI-26" data-ref="XXI,26" data-rl="1QapGen XXI,26" data-e="linha-XXI-26"><span class="v">26</span>de Elão e os reis que <span class="a" title="acrescentado ou reconstruído">estavam</span> com ele contra o rei de Sodoma e todos os seus companheiros, e impuseram-lhes tributo. Doze anos estavam </span><span class="vs" id="vXXI-27" data-ref="XXI,27" data-rl="1QapGen XXI,27" data-e="linha-XXI-27"><span class="v">27</span>dando seu tributo ao rei de Elão, e no ano treze rebelaram-se contra ele; e no ano catorze o rei de Elão conduziu todos </span><span class="vs" id="vXXI-28" data-ref="XXI,28" data-rl="1QapGen XXI,28" data-e="linha-XXI-28"><span class="v">28</span>os seus companheiros, e subiram o caminho do deserto, e estavam golpeando e saqueando desde o Eufrates, o rio. E golpearam os refains<span class="orig"> (Refaia, רפאיא)</span> que <span class="a" title="acrescentado ou reconstruído">estavam</span> em Astarote<span class="orig"> (Ashtara, עשתרא)</span> </span><span class="vs" id="vXXI-29" data-ref="XXI,29" data-rl="1QapGen XXI,29" data-e="linha-XXI-29"><span class="v">29</span>de Carnaim<span class="orig"> (Qarnayin, קרנין)</span>, e os zuzins<span class="orig"> (Zumzamia, זומזמיא)</span>, que <span class="a" title="acrescentado ou reconstruído">estavam</span> em Amom<span class="orig"> (Amman, עמן)</span>, e os emins<span class="orig"> (Aimaia, אימיא)</span>, <span class="a" title="acrescentado ou reconstruído">que estavam em</span> Savé-Quiriataim<span class="orig"> (Shaveh Haqeriyot, שוה הקריות)</span>, e os horeus<span class="orig"> (Choraia, חוריא)</span>, que <span class="a" title="acrescentado ou reconstruído">estavam</span> nas montanhas de Gabal, até que alcançaram El<span class="orig"> (Eil, איל)</span> </span><span class="vs" id="vXXI-30" data-ref="XXI,30" data-rl="1QapGen XXI,30" data-e="linha-XXI-30"><span class="v">30</span>Parã<span class="orig"> (Paran, פרן)</span>, que <span class="a" title="acrescentado ou reconstruído">está</span> no deserto. E voltaram e golpearam <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> em Hazazom-Tamar<span class="orig"> (Chatsatson Tamar, חצצן תמר)</span>. </span></p>
+<p class="par"><span class="vs" id="vXXI-31" data-ref="XXI,31" data-rl="1QapGen XXI,31" data-e="linha-XXI-31"><span class="v">31</span>E saiu o rei de Sodoma ao encontro deles, e o rei de <span class="a" title="acrescentado ou reconstruído">Gomorra</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> <span class="a" title="acrescentado ou reconstruído">e o rei</span> de Admá, e o rei de Zeboim, e o rei de Bela <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> batalha </span><span class="vs" id="vXXI-32" data-ref="XXI,32" data-rl="1QapGen XXI,32" data-e="linha-XXI-32"><span class="v">32</span>no vale <span class="a" title="acrescentado ou reconstruído">de Sidim</span>, contra <span class="a" title="acrescentado ou reconstruído">Quedorlaomer, rei de Elão, e os reis</span> que <span class="a" title="acrescentado ou reconstruído">estavam</span> com ele. E o rei de Sodoma foi derrotado e fugiu; e o rei de Gomorra </span><span class="vs" id="vXXI-33" data-ref="XXI,33" data-rl="1QapGen XXI,33" data-e="linha-XXI-33"><span class="v">33</span>caiu em poços <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e o rei de Elão saqueou todos os bens de Sodoma e de </span><span class="vs" id="vXXI-34" data-ref="XXI,34" data-rl="1QapGen XXI,34" data-e="linha-XXI-34"><span class="v">34</span><span class="a" title="acrescentado ou reconstruído">Gomorra</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e capturaram Ló, filho de seu irmão, </span></p>
+</section>
+<section class="cap" id="cXXII" data-titulo="Coluna XXII"><h2 class="titulo"><small>Coluna</small><span>XXII</span></h2>
+<p class="par"><span class="vs" id="vXXII-1" data-ref="XXII,1" data-rl="1QapGen XXII,1" data-e="linha-XXII-1"><span class="v">1</span>de Abrão<span class="orig"> (Avram, אברם)</span>, que morava em Sodoma<span class="orig"> (Sodom, סודם)</span>, junto com eles e todos os seus bens. E veio um dos pastores do </span><span class="vs" id="vXXII-2" data-ref="XXII,2" data-rl="1QapGen XXII,2" data-e="linha-XXII-2"><span class="v">2</span>rebanho que Abrão dera a Ló<span class="orig"> (Lot, לוט)</span>, que escapara do cativeiro, até Abrão; e Abrão então estava </span><span class="vs" id="vXXII-3" data-ref="XXII,3" data-rl="1QapGen XXII,3" data-e="linha-XXII-3"><span class="v">3</span>morando em Hebrom<span class="orig"> (Chevron, חברון)</span>. E informou-lhe que Ló, filho de seu irmão, fora capturado, e todos os seus bens, e não fora morto; e que </span><span class="vs" id="vXXII-4" data-ref="XXII,4" data-rl="1QapGen XXII,4" data-e="linha-XXII-4"><span class="v">4</span>os reis prosseguiam pelo caminho do grande vale <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, para sua província, e capturavam, saqueavam, golpeavam, matavam e iam </span><span class="vs" id="vXXII-5" data-ref="XXII,5" data-rl="1QapGen XXII,5" data-e="linha-XXII-5"><span class="v">5</span>para a província de Damasco<span class="orig"> (Darmesheq, דרמשק)</span>. E Abrão chorou por Ló, filho de seu irmão. E Abrão se fortaleceu <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> e levantou-se </span><span class="vs" id="vXXII-6" data-ref="XXII,6" data-rl="1QapGen XXII,6" data-e="linha-XXII-6"><span class="v">6</span>e escolheu dentre seus servos homens escolhidos para a batalha, trezentos e dezoito. E Aner<span class="orig"> (Arnam, ערנם)</span> </span><span class="vs" id="vXXII-7" data-ref="XXII,7" data-rl="1QapGen XXII,7" data-e="linha-XXII-7"><span class="v">7</span>e Escol<span class="orig"> (Eshkol, אשכול)</span> e Manre<span class="orig"> (Mamreh, ממרה)</span> prosseguiram com ele, e ele perseguia atrás deles, até que alcançou Dã<span class="orig"> (Dan, דן)</span>, e encontrou-os </span><span class="vs" id="vXXII-8" data-ref="XXII,8" data-rl="1QapGen XXII,8" data-e="linha-XXII-8"><span class="v">8</span>acampados no vale de Dã, e lançou-se sobre eles de noite, desde seus quatro lados; e estava matando </span><span class="vs" id="vXXII-9" data-ref="XXII,9" data-rl="1QapGen XXII,9" data-e="linha-XXII-9"><span class="v">9</span>entre eles de noite, e derrotou-os, e perseguia-os, e todos fugiam de diante dele, </span><span class="vs" id="vXXII-10" data-ref="XXII,10" data-rl="1QapGen XXII,10" data-e="linha-XXII-10"><span class="v">10</span>até que alcançaram Helbom<span class="orig"> (Chelbon, חלבון)</span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, que <span class="a" title="acrescentado ou reconstruído">está</span> situada à esquerda <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> de Damasco. E resgatou deles tudo o que haviam tomado cativo </span><span class="vs" id="vXXII-11" data-ref="XXII,11" data-rl="1QapGen XXII,11" data-e="linha-XXII-11"><span class="v">11</span>e tudo o que haviam saqueado e todos os seus bens; e também libertou Ló, filho de seu irmão, e todos os seus bens, e todo </span><span class="vs" id="vXXII-12" data-ref="XXII,12" data-rl="1QapGen XXII,12" data-e="linha-XXII-12"><span class="v">12</span>os cativos que haviam levado cativos devolveu. E o rei de Sodoma ouviu que Abrão havia devolvido todos os cativos </span><span class="vs" id="vXXII-13" data-ref="XXII,13" data-rl="1QapGen XXII,13" data-e="linha-XXII-13"><span class="v">13</span>e todo o saque; e subiu ao encontro dele, e veio a Salém<span class="orig"> (Shalem, שלם)</span>, que <span class="a" title="acrescentado ou reconstruído">é</span> Jerusalém<span class="orig"> (Yerushalem, ירושלם)</span>. E Abrão acampou no vale de </span><span class="vs" id="vXXII-14" data-ref="XXII,14" data-rl="1QapGen XXII,14" data-e="linha-XXII-14"><span class="v">14</span>Savé<span class="orig"> (Shaveh, שוא)</span>, e ele <span class="a" title="acrescentado ou reconstruído">é</span> o vale do Rei, o vale de Bete-Haquerém<span class="orig"> (Beit Karma, בית כרמא)</span>. E Melquisedeque<span class="orig"> (Malkitsedeq, מלכיצדק)</span>, rei de Salém, fez sair </span><span class="vs" id="vXXII-15" data-ref="XXII,15" data-rl="1QapGen XXII,15" data-e="linha-XXII-15"><span class="v">15</span>comida e bebida para Abrão e para todos os homens que <span class="a" title="acrescentado ou reconstruído">estavam</span> com ele; e ele era sacerdote de Deus<span class="orig"> (El, אל)</span> Altíssimo<span class="orig"> (Elyon, עליון)</span>, e bendisse </span><span class="vs" id="vXXII-16" data-ref="XXII,16" data-rl="1QapGen XXII,16" data-e="linha-XXII-16"><span class="v">16</span><span class="a" title="acrescentado ou reconstruído">Abrão</span>, e disse: Bendito <span class="a" title="acrescentado ou reconstruído">seja</span> Abrão por Deus Altíssimo, o Senhor<span class="orig"> (Mareh, מרה)</span> dos céus<span class="orig"> (shamayin, שמיא)</span> e da terra; e bendito <span class="a" title="acrescentado ou reconstruído">seja</span> Deus Altíssimo, </span><span class="vs" id="vXXII-17" data-ref="XXII,17" data-rl="1QapGen XXII,17" data-e="linha-XXII-17"><span class="v">17</span>que entregou teus inimigos em tua mão. E deu-lhe um décimo de todos os bens do rei de Elão<span class="orig"> (Elam, עילם)</span> e de seus companheiros. </span></p>
+<p class="par"><span class="vs" id="vXXII-18" data-ref="XXII,18" data-rl="1QapGen XXII,18" data-e="linha-XXII-18"><span class="v">18</span>Então o rei de Sodoma se aproximou e disse a Abrão: Meu senhor, Abrão, </span><span class="vs" id="vXXII-19" data-ref="XXII,19" data-rl="1QapGen XXII,19" data-e="linha-XXII-19"><span class="v">19</span>dá-me as pessoas que me pertencem, que <span class="a" title="acrescentado ou reconstruído">estão</span> cativas contigo, que resgataste do rei de Elão, e os bens </span><span class="vs" id="vXXII-20" data-ref="XXII,20" data-rl="1QapGen XXII,20" data-e="linha-XXII-20"><span class="v">20</span>todos <span class="a" title="acrescentado ou reconstruído">são</span> deixados para ti. Então Abrão disse ao rei de Sodoma: Ergo eu </span><span class="vs" id="vXXII-21" data-ref="XXII,21" data-rl="1QapGen XXII,21" data-e="linha-XXII-21"><span class="v">21</span>minha mão <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> neste dia a Deus Altíssimo, o Senhor dos céus e da terra: <span class="a" title="acrescentado ou reconstruído">Não tomarei</span> desde um fio até uma correia de sandália, </span><span class="vs" id="vXXII-22" data-ref="XXII,22" data-rl="1QapGen XXII,22" data-e="linha-XXII-22"><span class="v">22</span><span class="a" title="acrescentado ou reconstruído">nem</span> tomarei de tudo o que tens, para que não fiques dizendo: De meus bens <span class="a" title="acrescentado ou reconstruído">é</span> toda a riqueza de </span><span class="vs" id="vXXII-23" data-ref="XXII,23" data-rl="1QapGen XXII,23" data-e="linha-XXII-23"><span class="v">23</span>Abrão; exceto o que já comeram os jovens que <span class="a" title="acrescentado ou reconstruído">estão</span> comigo, e exceto a parte dos três homens que </span><span class="vs" id="vXXII-24" data-ref="XXII,24" data-rl="1QapGen XXII,24" data-e="linha-XXII-24"><span class="v">24</span>foram comigo. Eles têm poder sobre sua parte, para dar a ti. E Abrão devolveu todos os bens e todo </span><span class="vs" id="vXXII-25" data-ref="XXII,25" data-rl="1QapGen XXII,25" data-e="linha-XXII-25"><span class="v">25</span>os cativos, e deu ao rei de Sodoma. E todo cativo que estava com ele desta terra deixou </span><span class="vs" id="vXXII-26" data-ref="XXII,26" data-rl="1QapGen XXII,26" data-e="linha-XXII-26"><span class="v">26</span>e enviou a todos. </span></p>
+<p class="par"><span class="vs" id="vXXII-27" data-ref="XXII,27" data-rl="1QapGen XXII,27" data-e="linha-XXII-27"><span class="v">27</span>Depois destas palavras Deus<span class="orig"> (Elaha, אלהא)</span> apareceu a Abrão em visão, e disse-lhe: Eis dez anos </span><span class="vs" id="vXXII-28" data-ref="XXII,28" data-rl="1QapGen XXII,28" data-e="linha-XXII-28"><span class="v">28</span>completados desde o dia em que saíste de Harã<span class="orig"> (Charan, חרן)</span>: dois fizeste aqui, sete no Egito<span class="orig"> (Mitsrayin, מצרין)</span>, e um </span><span class="vs" id="vXXII-29" data-ref="XXII,29" data-rl="1QapGen XXII,29" data-e="linha-XXII-29"><span class="v">29</span>desde que voltaste do Egito. E agora examina e conta tudo o que tens, e vê quantas vezes se multiplicou <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> desde </span><span class="vs" id="vXXII-30" data-ref="XXII,30" data-rl="1QapGen XXII,30" data-e="linha-XXII-30"><span class="v">30</span>tudo o que saiu contigo no dia de tua saída de Harã. E agora não temas: eu <span class="a" title="acrescentado ou reconstruído">estou</span> contigo, e serei para ti </span><span class="vs" id="vXXII-31" data-ref="XXII,31" data-rl="1QapGen XXII,31" data-e="linha-XXII-31"><span class="v">31</span>apoio e força, e eu <span class="a" title="acrescentado ou reconstruído">sou</span> escudo sobre ti; e <span class="a" title="acrescentado ou reconstruído">sou</span> para ti teu broquel <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> contra o mais forte do que tu <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>. Tua riqueza e teus bens </span><span class="vs" id="vXXII-32" data-ref="XXII,32" data-rl="1QapGen XXII,32" data-e="linha-XXII-32"><span class="v">32</span>crescerão muitíssimo. E Abrão disse: Meu Senhor<span class="orig"> (Mari, מרי)</span>, Deus, muita riqueza e bens <span class="a" title="acrescentado ou reconstruído">há</span> para mim, e para que <span class="a" title="acrescentado ou reconstruído">são</span> para mim </span><span class="vs" id="vXXII-33" data-ref="XXII,33" data-rl="1QapGen XXII,33" data-e="linha-XXII-33"><span class="v">33</span>todos estes? E eu, quando morrer, irei nu <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, pois <span class="a" title="acrescentado ou reconstruído">não tenho</span> filhos; e um dos filhos de minha casa me herdará. </span><span class="vs" id="vXXII-34" data-ref="XXII,34" data-rl="1QapGen XXII,34" data-e="linha-XXII-34"><span class="v">34</span>Eliézer<span class="orig"> (Eliezer, אליעזר)</span>, filho de <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> <span class="a" title="acrescentado ou reconstruído">me</span> herdará. E disse-lhe: Este não te herdará, mas quem sair <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+</section>
+<section class="cap" id="c1Q20" data-titulo="Fragmentos 1Q20"><h2 class="titulo"><small>Apêndice</small><span>1Q20</span></h2>
+<span class="fr">Fragmento 1i</span>
+<p class="par"><span class="vs" id="v1Q20-1i-1" data-ref="1i,1" data-rl="1Q20 1i,1" data-e="linha-1Q20-1i-1"><span class="v">1</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> tua cólera será derramada <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> e se manterá <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>; e quem <span class="a" title="acrescentado ou reconstruído">é</span> ele </span><span class="vs" id="v1Q20-1i-2" data-ref="1i,2" data-rl="1Q20 1i,2" data-e="linha-1Q20-1i-2"><span class="v">2</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> o ardor de tua cólera </span><span class="vs" id="v1Q20-1i-3" data-ref="1i,3" data-rl="1Q20 1i,3" data-e="linha-1Q20-1i-3"><span class="v">3</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e os apagados <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> e os rebaixados, despojados <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="v1Q20-1i-4" data-ref="1i,4" data-rl="1Q20 1i,4" data-e="linha-1Q20-1i-4"><span class="v">4</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e agora, eis que oprimi <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> prisioneiros </span><span class="vs" id="v1Q20-1i-5" data-ref="1i,5" data-rl="1Q20 1i,5" data-e="linha-1Q20-1i-5"><span class="v">5</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="v1Q20-1i-6" data-ref="1i,6" data-rl="1Q20 1i,6" data-e="linha-1Q20-1i-6"><span class="v">6</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="v1Q20-1i-7" data-ref="1i,7" data-rl="1Q20 1i,7" data-e="linha-1Q20-1i-7"><span class="v">7</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> <span class="a" title="acrescentado ou reconstruído">o Santo<span class="orig"> (Qaddisha, קדישא)</span></span>, o grande </span><span class="vs" id="v1Q20-1i-8" data-ref="1i,8" data-rl="1Q20 1i,8" data-e="linha-1Q20-1i-8"><span class="v">8</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> todos </span><span class="vs" id="v1Q20-1i-9-10" data-ref="1i,9-10" data-rl="1Q20 1i,9-10" data-e="linha-1Q20-1i-9-10"><span class="v">9-10</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+<span class="fr">Fragmento 1ii</span>
+<p class="par"><span class="vs" id="v1Q20-1ii-1-2" data-ref="1ii,1-2" data-rl="1Q20 1ii,1-2" data-e="linha-1Q20-1ii-1-2"><span class="v">1-2</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="v1Q20-1ii-3" data-ref="1ii,3" data-rl="1Q20 1ii,3" data-e="linha-1Q20-1ii-3"><span class="v">3</span>dia <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="v1Q20-1ii-4" data-ref="1ii,4" data-rl="1Q20 1ii,4" data-e="linha-1Q20-1ii-4"><span class="v">4</span>todos <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="v1Q20-1ii-5" data-ref="1ii,5" data-rl="1Q20 1ii,5" data-e="linha-1Q20-1ii-5"><span class="v">5</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="v1Q20-1ii-6" data-ref="1ii,6" data-rl="1Q20 1ii,6" data-e="linha-1Q20-1ii-6"><span class="v">6</span>terra <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="v1Q20-1ii-7" data-ref="1ii,7" data-rl="1Q20 1ii,7" data-e="linha-1Q20-1ii-7"><span class="v">7</span>ato de <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="v1Q20-1ii-8" data-ref="1ii,8" data-rl="1Q20 1ii,8" data-e="linha-1Q20-1ii-8"><span class="v">8</span>e a maldade, para <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="v1Q20-1ii-9-10" data-ref="1ii,9-10" data-rl="1Q20 1ii,9-10" data-e="linha-1Q20-1ii-9-10"><span class="v">9-10</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+<span class="fr">Fragmento 2</span>
+<p class="par"><span class="vs" id="v1Q20-2-1" data-ref="2,1" data-rl="1Q20 2,1" data-e="linha-1Q20-2-1"><span class="v">1</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="v1Q20-2-2" data-ref="2,2" data-rl="1Q20 2,2" data-e="linha-1Q20-2-2"><span class="v">2</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e <span class="a" title="acrescentado ou reconstruído">são</span> golpeados <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> por trás deles <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="v1Q20-2-3" data-ref="2,3" data-rl="1Q20 2,3" data-e="linha-1Q20-2-3"><span class="v">3</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="v1Q20-2-4" data-ref="2,4" data-rl="1Q20 2,4" data-e="linha-1Q20-2-4"><span class="v">4</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> dados <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="v1Q20-2-5" data-ref="2,5" data-rl="1Q20 2,5" data-e="linha-1Q20-2-5"><span class="v">5</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> diante do Senhor<span class="orig"> (Mareh, מרה)</span> do mundo <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> </span><span class="vs" id="v1Q20-2-6" data-ref="2,6" data-rl="1Q20 2,6" data-e="linha-1Q20-2-6"><span class="v">6</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+</section>
+</div></main>
+
+<div id="rodape"><span id="rod-esq" title="Toque para alternar a informação"></span><span id="rod-dir"></span></div>
+<div id="prog"></div>
+<div id="marcador-canto"></div>
+
+<header id="topo">
+<button class="ic" id="bt-sumario" type="button" title="Sumário, marcadores e destaques (T)" aria-label="Sumário"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h11"/></svg></button>
+<div class="tit" id="topo-tit">Gênesis Apócrifo</div>
+<button class="ic" id="bt-busca" type="button" title="Buscar no texto (/)" aria-label="Buscar"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>
+<button class="ic" id="bt-aa" type="button" title="Aparência do texto (A)" aria-label="Aparência"><span class="aa">Aa</span></button>
+<button class="ic" id="bt-marca" type="button" title="Marcar esta página (B)" aria-label="Marcador"><svg viewBox="0 0 24 24"><path d="M7 3.5h10v17l-5-4-5 4z"/></svg></button>
+</header>
+
+<div id="controle">
+<input type="range" id="ctl-faixa" min="0" max="349" step="1" value="0" aria-label="Posição no livro">
+<div class="linha"><span id="ctl-ref"></span><span id="ctl-pct"></span></div>
+<div class="nav"><button type="button" id="ctl-ant">‹ Coluna anterior</button><button type="button" id="ctl-voltar" hidden></button><button type="button" id="ctl-prox">Próxima coluna ›</button></div>
+</div>
+
+<div id="veu"></div>
+
+<aside id="gaveta-sumario" class="gaveta" aria-label="Sumário">
+<header><h3>Gênesis Apócrifo</h3><button class="ic fecha" type="button" aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+<div class="abas" role="tablist"><button type="button" data-aba="sumario" aria-selected="true">Sumário</button><button type="button" data-aba="marcadores" aria-selected="false">Marcadores</button><button type="button" data-aba="destaques" aria-selected="false">Destaques</button></div>
+<ul class="lista" id="lista-sumario"></ul>
+<a class="estudo" href="1qapgen-leitura.html">Versão de estudo, com notas e aramaico</a>
+<a class="estudo" href="../../estante.html">Estante: todos os livros</a>
+</aside>
+
+<aside id="gaveta-busca" class="gaveta dir" aria-label="Busca">
+<header><h3>Buscar</h3><button class="ic fecha" type="button" aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+<input id="busca-campo" type="search" placeholder="Palavra ou nome (sem acento também serve)" autocomplete="off" spellcheck="false">
+<div id="busca-info"></div>
+<ul class="lista" id="lista-busca"></ul>
+</aside>
+
+<div id="aa" role="dialog" aria-label="Aparência do texto">
+<h4>Tema</h4>
+<div class="op temas" data-p="tema"><button type="button" data-v="branco">Branco</button><button type="button" data-v="sepia">Sépia</button><button type="button" data-v="verde">Verde</button><button type="button" data-v="preto">Preto</button><button type="button" data-v="sistema" title="Segue o claro ou escuro do sistema">Auto</button></div>
+<h4>Fonte</h4>
+<div class="op fontes" data-p="fonte"><button type="button" data-v="georgia">Georgia</button><button type="button" data-v="palatino">Palatino</button><button type="button" data-v="sans">Sem serifa</button></div>
+<h4>Tamanho</h4>
+<div class="tam"><button type="button" data-t="-1" style="font-size:13px" aria-label="Diminuir">A</button><div class="pontos" id="pontos"></div><button type="button" data-t="1" style="font-size:21px" aria-label="Aumentar">A</button></div>
+<h4>Espaçamento entre linhas</h4>
+<div class="op" data-p="linha"><button type="button" data-v="compacto">Compacto</button><button type="button" data-v="normal">Normal</button><button type="button" data-v="amplo">Amplo</button></div>
+<h4>Margens</h4>
+<div class="op" data-p="margem"><button type="button" data-v="estreita">Estreitas</button><button type="button" data-v="normal">Normais</button><button type="button" data-v="larga">Largas</button></div>
+<h4>Alinhamento</h4>
+<div class="op" data-p="alinha"><button type="button" data-v="justificado">Justificado</button><button type="button" data-v="esquerda">À esquerda</button></div>
+<h4>Leitura</h4>
+<div class="op" data-p="modo"><button type="button" data-v="paginas">Páginas</button><button type="button" data-v="rolagem">Rolagem</button></div>
+<div class="op" data-p="n" id="op-n" style="margin-top:6px"><button type="button" data-v="1">Uma página</button><button type="button" data-v="2">Duas páginas</button></div>
+<h4>Mostrar</h4>
+<label class="chk">Números dos versículos <input type="checkbox" data-p="numeros"></label>
+<label class="chk">Forma original entre parênteses <input type="checkbox" data-p="original"></label>
+<label class="chk">Marcas de tradução (cinza e ?) <input type="checkbox" data-p="marcas"></label>
+<button type="button" class="restaurar" id="restaurar">Restaurar o padrão</button>
+</div>
+
+<div id="sel-pop"><button type="button" data-a="destacar">Destacar</button><button type="button" data-a="copiar">Copiar</button><button type="button" data-a="buscar">Buscar</button><button type="button" data-a="estudo">Ver no estudo</button></div>
+<div id="aviso" role="status"></div>
+<script>
+/* Leitor dos livros traduzidos: páginas, sumário, busca, marcadores, destaques e ajustes de aparência.
+   Os dados do livro (título, prefixo das referências, unidade, versão de estudo) vêm de window.JUB. */
+(function () {
+  "use strict";
+  var D = document, R = D.documentElement, J = window.JUB, prefs = J.prefs;
+  function $(s, r) { return (r || D).querySelector(s); }
+  function $$(s, r) { return Array.prototype.slice.call((r || D).querySelectorAll(s)); }
+
+  /* Armazenamento no navegador; quando ele recusa (página aberta como data:), fica só na memória. */
+  var MEM = {};
+  function ler(k, padrao) {
+    try { var v = localStorage.getItem(J.chave + "-" + k); if (v !== null) return JSON.parse(v); }
+    catch (e) { if (k in MEM) return MEM[k]; }
+    return padrao;
+  }
+  function grava(k, v) {
+    MEM[k] = v;
+    /* a aparência vale para todos os livros; posição, marcadores e destaques, para cada livro */
+    try { localStorage.setItem(k === "prefs" ? "leitor-prefs" : J.chave + "-" + k, JSON.stringify(v)); } catch (e) {}
+  }
+
+  var leitor = $("#leitor"), fluxo = $("#fluxo");
+  var secoes = $$("section.cap", fluxo);
+  var VS = $$(".vs", fluxo), N = VS.length;
+  var acumulado = [], totalPal = 0;
+  VS.forEach(function (el, i) {
+    el._i = i;
+    el._sec = el.closest("section");
+    var num = $(".v", el);
+    el._texto = num ? el.textContent.slice(num.textContent.length) : el.textContent;
+    el._pal = (el._texto.match(/\S+/g) || []).length;
+    acumulado.push(totalPal);
+    totalPal += el._pal;
+  });
+  function ref(el) { return el ? el.getAttribute("data-ref") : ""; }
+  function refLonga(el) { return el.getAttribute("data-rl") || ref(el); }
+  function cauda(r) { return r.split(/[:,]/).pop(); }
+
+  var sec = null, pagina = 0, paginas = 1, passo = 1, mapa = [], ancora = null;
+  /* leitura: o ponto que o leitor escolheu ou alcançou virando páginas; os relayouts voltam a ele */
+  var leitura = null;
+  var historico = [];
+  var marcadores = ler("marcadores", []), destaques = ler("destaques", []);
+  var ppm = ler("ppm", 200), rodModo = ler("rodape", 0);
+  var suave = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+
+  function modoPag() { return R.getAttribute("data-modo") !== "rolagem"; }
+  function aberto() { return !!$(".gaveta.on") || $("#aa").classList.contains("on"); }
+
+  /* ---------- paginação ---------- */
+  function medir() {
+    if (!modoPag()) { fluxo.removeAttribute("style"); return; }
+    var W = leitor.clientWidth, H = leitor.clientHeight;
+    var dois = R.getAttribute("data-n") === "2";
+    var G = dois ? Math.max(40, Math.round(W * 0.06)) : 60;
+    passo = W + G;
+    fluxo.style.width = W + "px";
+    fluxo.style.height = H + "px";
+    fluxo.style.columnCount = dois ? "2" : "1";
+    fluxo.style.columnGap = G + "px";
+    fluxo.style.setProperty("--h", H + "px");
+  }
+  var faixaRange = D.createRange();
+  function faixa(el) {
+    faixaRange.selectNodeContents(el);
+    var rs = faixaRange.getClientRects();
+    if (!rs.length) rs = el.getClientRects();
+    if (!rs.length) return { ini: 0, fim: 0 };
+    var b = fluxo.getBoundingClientRect().left;
+    return { ini: Math.floor((rs[0].left - b + 2) / passo), fim: Math.floor((rs[rs.length - 1].left - b + 2) / passo) };
+  }
+  function abreSecao(s) {
+    if (sec === s) return;
+    if (sec) sec.classList.remove("atual");
+    sec = s;
+    sec.classList.add("atual");
+  }
+  function mapear() {
+    mapa = $$(".vs", sec).map(function (el) { var f = faixa(el); return { el: el, ini: f.ini, fim: f.fim }; });
+    var ult = sec.lastElementChild;
+    paginas = Math.max(1, (mapa.length ? mapa[mapa.length - 1].fim : faixa(ult).fim) + 1);
+  }
+  function mostra(p, anima) {
+    pagina = Math.max(0, Math.min(p, paginas - 1));
+    fluxo.classList.toggle("anima", !!anima);
+    fluxo.style.transform = "translateX(" + (-pagina * passo) + "px)";
+    atualiza();
+    leitura = ancora;
+  }
+  function irPara(el, anima) {
+    if (!el) return;
+    var s = el.tagName === "SECTION" ? el : el.closest("section");
+    if (modoPag()) {
+      if (s !== sec) { abreSecao(s); mapear(); anima = false; }
+      mostra(el === s ? 0 : faixa(el).ini, anima);
+    } else {
+      sec = s;
+      var alvo = el === s ? s : el;
+      leitor.scrollTop += alvo.getBoundingClientRect().top - leitor.getBoundingClientRect().top - (el === s ? 0 : 12);
+      atualiza();
+    }
+    leitura = el;
+  }
+  function refaz(alvo) {
+    alvo = alvo || leitura || secoes[0];
+    medir();
+    if (modoPag()) {
+      var s = alvo.tagName === "SECTION" ? alvo : alvo.closest("section");
+      if (sec) sec.classList.remove("atual");
+      sec = null;
+      abreSecao(s);
+      mapear();
+    }
+    irPara(alvo, false);
+  }
+
+  /* ---------- virar a página ---------- */
+  var ultimaVirada = Date.now();
+  function palavrasDaPagina(p) {
+    var t = 0;
+    mapa.forEach(function (m) { if (m.ini <= p && m.fim >= p) t += m.el._pal / (m.fim - m.ini + 1); });
+    return t;
+  }
+  function aprende() {
+    var agora = Date.now(), dt = agora - ultimaVirada;
+    ultimaVirada = agora;
+    if (!modoPag() || dt < 4000 || dt > 180000) return;
+    var pal = palavrasDaPagina(pagina);
+    if (pal < 20) return;
+    var taxa = pal / (dt / 60000);
+    ppm = Math.max(80, Math.min(600, ppm * 0.85 + taxa * 0.15));
+    grava("ppm", Math.round(ppm));
+  }
+  function proxima() {
+    if (!modoPag()) { leitor.scrollBy({ top: leitor.clientHeight * 0.9, behavior: suave }); return; }
+    if (pagina < paginas - 1) { aprende(); mostra(pagina + 1, true); return; }
+    var i = secoes.indexOf(sec);
+    if (i < secoes.length - 1) { aprende(); abreSecao(secoes[i + 1]); mapear(); mostra(0, false); }
+    else aviso("Fim do texto traduzido até aqui");
+  }
+  function anterior() {
+    if (!modoPag()) { leitor.scrollBy({ top: -leitor.clientHeight * 0.9, behavior: suave }); return; }
+    ultimaVirada = Date.now();
+    if (pagina > 0) { mostra(pagina - 1, true); return; }
+    var i = secoes.indexOf(sec);
+    if (i > 0) { abreSecao(secoes[i - 1]); mapear(); mostra(paginas - 1, false); }
+  }
+  function capituloAnterior() {
+    var s = secaoAtual(), i = secoes.indexOf(s);
+    var primeiro = $(".vs", s);
+    var noInicio = !ancora || ancora === s || ancora === primeiro && (!modoPag() || pagina === 0);
+    salvaHistorico();
+    irPara(noInicio && i > 0 ? secoes[i - 1] : s);
+  }
+  function proximoCapitulo() {
+    var i = secoes.indexOf(secaoAtual());
+    if (i < secoes.length - 1) { salvaHistorico(); irPara(secoes[i + 1]); }
+  }
+  function secaoAtual() { return ancora ? (ancora.tagName === "SECTION" ? ancora : ancora._sec) : secoes[0]; }
+
+  /* ---------- estado e rodapé ---------- */
+  function ancoraRolagem() {
+    var topo = leitor.getBoundingClientRect().top + 4;
+    var capa = secoes[0];
+    if (capa.getBoundingClientRect().bottom > topo + 60) return capa;
+    var lo = 0, hi = N - 1;
+    while (lo < hi) {
+      var m = (lo + hi) >> 1;
+      if (VS[m].getBoundingClientRect().bottom > topo) hi = m; else lo = m + 1;
+    }
+    return VS[lo];
+  }
+  function versosNaPagina() {
+    if (!modoPag()) return ancora && ancora._sec ? [ancora] : [];
+    return mapa.filter(function (m) { return m.ini <= pagina && m.fim >= pagina; }).map(function (m) { return m.el; });
+  }
+  function minutos(pal) {
+    var m = pal / ppm;
+    if (m < 1) return "menos de 1 min";
+    if (m < 60) return Math.round(m) + " min";
+    var h = Math.floor(m / 60), r = Math.round(m % 60);
+    return h + " h" + (r ? " " + r + " min" : "");
+  }
+  var tSalva = 0;
+  function atualiza() {
+    if (modoPag()) {
+      /* âncora: o primeiro versículo que começa nesta página; se nenhum começa, o que continua da anterior */
+      var comeca = null, continua = null;
+      for (var i = 0; i < mapa.length; i++) {
+        var m = mapa[i];
+        if (m.ini === pagina) { comeca = m.el; break; }
+        if (m.ini > pagina) break;
+        if (m.fim >= pagina && !continua) continua = m.el;
+      }
+      ancora = comeca || continua || sec;
+    } else {
+      ancora = ancoraRolagem();
+      sec = ancora.tagName === "SECTION" ? ancora : ancora._sec;
+    }
+    var s = secaoAtual(), titulo = s.getAttribute("data-titulo") || "";
+    $("#cabeca").textContent = titulo;
+    $("#topo-tit").textContent = titulo ? J.titulo + " · " + titulo : J.titulo;
+
+    var vis = versosNaPagina(), ult = vis.length ? vis[vis.length - 1] : null;
+    var lidas = ult ? acumulado[ult._i] + ult._pal : (ancora && ancora._sec ? acumulado[ancora._i] : 0);
+    if (!ult && ancora && ancora.tagName === "SECTION" && ancora !== secoes[0]) { var pv = $(".vs", ancora); lidas = pv ? acumulado[pv._i] : 0; }
+    var pct = Math.round(100 * lidas / totalPal);
+    $("#prog").style.width = pct + "%";
+    $("#rod-dir").textContent = s === secoes[0] ? "" : pct + "%";
+
+    var esq = "";
+    if (s !== secoes[0]) {
+      var i0 = ancora && ancora._sec ? ancora._i : ($(".vs", s) || VS[0])._i;
+      var ultSec = $$(".vs", s).pop();
+      var modo = rodModo % 4;
+      if (!modoPag() && modo === 2) modo = 3;
+      if (modo === 0) esq = minutos(acumulado[ultSec._i] + ultSec._pal - acumulado[i0]) + " restantes " + J.no;
+      else if (modo === 1) esq = minutos(totalPal - acumulado[i0]) + " restantes no livro";
+      else if (modo === 2) esq = "Página " + (pagina + 1) + " de " + paginas + " " + J.no;
+      else esq = "Posição " + (i0 + 1) + " de " + N;
+    }
+    $("#rod-esq").textContent = esq;
+
+    var faixaCtl = $("#ctl-faixa");
+    if (D.activeElement !== faixaCtl) faixaCtl.value = ancora && ancora._sec ? ancora._i : 0;
+    $("#ctl-ref").textContent = ancora && ancora._sec ? ref(ancora) : (s === secoes[0] ? "Capa" : titulo);
+    $("#ctl-pct").textContent = pct + "% lido";
+    var voltar = $("#ctl-voltar");
+    if (historico.length) {
+      var h = D.getElementById(historico[historico.length - 1]);
+      voltar.hidden = false;
+      voltar.textContent = "Voltar a " + (h && h._sec ? ref(h) : (h && h.getAttribute("data-titulo")) || "capa");
+    } else voltar.hidden = true;
+
+    var marcado = vis.some(function (el) { return marcadores.indexOf(el.id) >= 0; });
+    $("#marcador-canto").classList.toggle("on", marcado);
+    $("#bt-marca").classList.toggle("ativo", marcado);
+
+    clearTimeout(tSalva);
+    tSalva = setTimeout(function () { if (leitura) grava("pos", leitura.id); }, 300);
+  }
+
+  /* ---------- histórico de saltos ---------- */
+  function salvaHistorico() {
+    if (!ancora) return;
+    if (historico[historico.length - 1] !== ancora.id) historico.push(ancora.id);
+    if (historico.length > 30) historico.shift();
+  }
+  function volta() {
+    var id = historico.pop();
+    var el = id && D.getElementById(id);
+    if (el) irPara(el); else atualiza();
+  }
+
+  /* ---------- menus ---------- */
+  function mostraMenu(sim) { D.body.classList.toggle("chrome", sim); }
+  function fechaPaineis() {
+    $$(".gaveta.on").forEach(function (g) { g.classList.remove("on"); });
+    $("#veu").classList.remove("on");
+    $("#aa").classList.remove("on");
+    escondePop();
+  }
+  function fechaTudo() { fechaPaineis(); mostraMenu(false); }
+  function abreGaveta(id) {
+    fechaPaineis();
+    mostraMenu(false);
+    $(id).classList.add("on");
+    $("#veu").classList.add("on");
+  }
+
+  /* ---------- toques, deslizes, roda e teclado ---------- */
+  var IGNORA = "#topo,#controle,.gaveta,#aa,#sel-pop,#rod-esq,#veu,button,a,input,label,sup.d";
+  var x0 = null, y0 = 0;
+  D.addEventListener("pointerdown", function (e) {
+    if (e.button || e.target.closest(IGNORA)) { x0 = null; return; }
+    x0 = e.clientX; y0 = e.clientY;
+  });
+  D.addEventListener("pointerup", function (e) {
+    if (x0 === null) return;
+    var dx = e.clientX - x0, dy = e.clientY - y0;
+    x0 = null;
+    if (temSelecao()) return;
+    if (aberto()) { fechaPaineis(); return; }
+    if (modoPag() && Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.4) { mostraMenu(false); if (dx < 0) proxima(); else anterior(); return; }
+    if (Math.abs(dx) > 8 || Math.abs(dy) > 8) return;
+    if (D.body.classList.contains("chrome") && e.pointerType !== "mouse") { mostraMenu(false); return; }
+    var w = innerWidth;
+    if (!modoPag()) { mostraMenu(true); return; }
+    if (e.clientX < w * 0.28) anterior();
+    else if (e.clientX > w * 0.62) proxima();
+    else mostraMenu(!D.body.classList.contains("chrome"));
+  });
+
+  /* Com mouse, a barra de cima e o controle de baixo aparecem quando o ponteiro chega perto da borda
+     de cima ou de baixo, e somem sozinhos depois de um tempo parado longe deles. */
+  var tMenu = 0;
+  function agendaFecha(ms) {
+    clearTimeout(tMenu);
+    tMenu = setTimeout(function () {
+      if (aberto() || D.activeElement === $("#ctl-faixa") || $("#topo:hover, #controle:hover")) { agendaFecha(1500); return; }
+      mostraMenu(false);
+    }, ms || 2200);
+  }
+  D.addEventListener("pointermove", function (e) {
+    if (e.pointerType !== "mouse" || aberto()) return;
+    var perto = e.clientY < 90 || e.clientY > innerHeight - 120;
+    if (perto) { mostraMenu(true); agendaFecha(); }
+  });
+  D.addEventListener("pointercancel", function () { x0 = null; });
+
+  var rUlt = 0, rBloq = false, rAc = 0;
+  addEventListener("wheel", function (e) {
+    if (!modoPag() || e.ctrlKey || e.target.closest(".gaveta,#aa")) return;
+    e.preventDefault();
+    var t = Date.now();
+    if (t - rUlt > 220) { rBloq = false; rAc = 0; }
+    rUlt = t;
+    if (rBloq) return;
+    rAc += Math.abs(e.deltaY) >= Math.abs(e.deltaX) ? e.deltaY : e.deltaX;
+    if (Math.abs(rAc) >= 30) { rBloq = true; escondePop(); if (rAc > 0) proxima(); else anterior(); }
+  }, { passive: false });
+
+  D.addEventListener("keydown", function (e) {
+    if (e.target.matches && e.target.matches("input[type=search]")) { if (e.key === "Escape") fechaTudo(); return; }
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    var k = e.key, pag = modoPag();
+    if (k === "Escape") { fechaTudo(); return; }
+    if (aberto() && k !== "/") return;
+    var faz = true;
+    if (k === "ArrowRight" || k === "PageDown" || (pag && k === "ArrowDown")) proxima();
+    else if (k === "ArrowLeft" || k === "PageUp" || (pag && k === "ArrowUp")) anterior();
+    else if (k === " ") { if (e.shiftKey) anterior(); else proxima(); }
+    else if (!pag && k === "ArrowDown") leitor.scrollBy({ top: 70 });
+    else if (!pag && k === "ArrowUp") leitor.scrollBy({ top: -70 });
+    else if (k === "Home") irPara(secaoAtual());
+    else if (k === "End") { var vs = $$(".vs", secaoAtual()); irPara(vs[vs.length - 1]); }
+    else if (k === "/") abreBusca();
+    else if (k === "t" || k === "T") abreSumario("sumario");
+    else if (k === "b" || k === "B") alternaMarcador();
+    else if (k === "a" || k === "A") abreAa();
+    else faz = false;
+    if (faz) e.preventDefault();
+  });
+
+  var rolagemPendente = false;
+  leitor.addEventListener("scroll", function () {
+    if (modoPag() || rolagemPendente) return;
+    rolagemPendente = true;
+    requestAnimationFrame(function () { rolagemPendente = false; atualiza(); leitura = ancora; escondePop(); });
+  });
+
+  /* ---------- barra superior e controle ---------- */
+  $("#bt-sumario").addEventListener("click", function () { abreSumario("sumario"); });
+  $("#bt-busca").addEventListener("click", abreBusca);
+  $("#bt-aa").addEventListener("click", function (e) { e.stopPropagation(); if ($("#aa").classList.contains("on")) fechaPaineis(); else abreAa(); });
+  $("#bt-marca").addEventListener("click", alternaMarcador);
+  $("#veu").addEventListener("click", fechaPaineis);
+  $$(".gaveta .fecha").forEach(function (b) { b.addEventListener("click", fechaPaineis); });
+  $("#comecar").addEventListener("click", function () { irPara(secoes[1]); });
+  $("#rod-esq").addEventListener("click", function () { rodModo = (rodModo + 1) % 4; if (!modoPag() && rodModo === 2) rodModo = 3; grava("rodape", rodModo); atualiza(); });
+  var faixaCtl = $("#ctl-faixa");
+  faixaCtl.addEventListener("input", function () { $("#ctl-ref").textContent = ref(VS[+faixaCtl.value]); });
+  faixaCtl.addEventListener("change", function () { salvaHistorico(); irPara(VS[+faixaCtl.value]); faixaCtl.blur(); });
+  $("#ctl-ant").addEventListener("click", capituloAnterior);
+  $("#ctl-prox").addEventListener("click", proximoCapitulo);
+  $("#ctl-voltar").addEventListener("click", volta);
+
+  /* ---------- sumário, marcadores e destaques ---------- */
+  function esc(t) { return t.replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function trecho(t, n) { t = t.replace(/\s+/g, " ").trim(); return t.length > n ? t.slice(0, n).replace(/\s+\S*$/, "") + "…" : t; }
+  var abaAtual = "sumario";
+  function abreSumario(aba) {
+    abaAtual = aba || abaAtual;
+    $$("#gaveta-sumario .abas button").forEach(function (b) { b.setAttribute("aria-selected", String(b.dataset.aba === abaAtual)); });
+    var ul = $("#lista-sumario"), html = "";
+    if (abaAtual === "sumario") {
+      var atual = secaoAtual();
+      secoes.slice(1).forEach(function (s) {
+        var pv = $(".vs", s);
+        html += '<li' + (s === atual ? ' class="atual"' : "") + '><button type="button" data-ir="' + s.id + '"><span class="ref">' + esc(s.getAttribute("data-titulo")) + '</span><span class="trecho">' + esc(trecho(pv ? pv._texto : "", 110)) + "</span></button></li>";
+      });
+    } else {
+      var lista = (abaAtual === "marcadores" ? marcadores : destaques).map(function (id) { return D.getElementById(id); }).filter(Boolean);
+      lista.sort(function (a, b) { return a._i - b._i; });
+      lista.forEach(function (el) {
+        html += '<li><button type="button" data-ir="' + el.id + '"><span class="ref">' + esc(ref(el)) + '</span><span class="trecho">' + esc(trecho(el._texto, 140)) + '</span></button><button type="button" class="tira" data-tira="' + el.id + '" aria-label="Remover">×</button></li>';
+      });
+      if (!lista.length) html = '<li class="vazio">' + (abaAtual === "marcadores"
+        ? "Nenhum marcador ainda. Toque no centro da página e use o ícone de marcador no alto, ou a tecla B."
+        : "Nenhum destaque ainda. Selecione um trecho do texto e escolha Destacar.") + "</li>";
+    }
+    ul.innerHTML = html;
+    if (!$("#gaveta-sumario").classList.contains("on")) abreGaveta("#gaveta-sumario");
+    var a = $("li.atual", ul);
+    if (a) a.scrollIntoView({ block: "center" });
+  }
+  $$("#gaveta-sumario .abas button").forEach(function (b) { b.addEventListener("click", function () { abreSumario(b.dataset.aba); }); });
+  function cliqueLista(e) {
+    var tira = e.target.closest("[data-tira]");
+    if (tira) {
+      var id = tira.dataset.tira;
+      if (abaAtual === "marcadores") { marcadores = marcadores.filter(function (x) { return x !== id; }); grava("marcadores", marcadores); }
+      else { destaques = destaques.filter(function (x) { return x !== id; }); grava("destaques", destaques); pintaDestaques(); }
+      abreSumario(abaAtual);
+      atualiza();
+      return;
+    }
+    var b = e.target.closest("[data-ir]");
+    if (!b) return;
+    var el = D.getElementById(b.dataset.ir);
+    salvaHistorico();
+    fechaTudo();
+    irPara(el);
+    if (el.classList.contains("vs")) pisca(el);
+  }
+  $("#lista-sumario").addEventListener("click", cliqueLista);
+  $("#lista-busca").addEventListener("click", cliqueLista);
+
+  function alternaMarcador() {
+    var vis = versosNaPagina();
+    var ja = vis.filter(function (el) { return marcadores.indexOf(el.id) >= 0; }).map(function (el) { return el.id; });
+    if (ja.length) {
+      marcadores = marcadores.filter(function (x) { return ja.indexOf(x) < 0; });
+      aviso("Marcador removido");
+    } else if (ancora && ancora._sec) {
+      marcadores.push(ancora.id);
+      aviso("Marcador em " + ref(ancora));
+    } else return;
+    grava("marcadores", marcadores);
+    atualiza();
+  }
+  function pintaDestaques() { VS.forEach(function (el) { el.classList.toggle("destaque", destaques.indexOf(el.id) >= 0); }); }
+  function pisca(el) { el.classList.remove("piscar"); void el.offsetWidth; el.classList.add("piscar"); }
+
+  /* ---------- busca ---------- */
+  var indice = null;
+  function normaliza(t) {
+    var s = "", mapaPos = [];
+    for (var i = 0; i < t.length; i++) {
+      var n = t[i].normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+      for (var j = 0; j < n.length; j++) { s += n[j]; mapaPos.push(i); }
+    }
+    return { s: s, m: mapaPos };
+  }
+  function abreBusca(termo) {
+    abreGaveta("#gaveta-busca");
+    var c = $("#busca-campo");
+    if (typeof termo === "string") { c.value = termo; busca(); }
+    setTimeout(function () { c.focus(); c.select(); }, 60);
+  }
+  var tBusca = 0;
+  $("#busca-campo").addEventListener("input", function () { clearTimeout(tBusca); tBusca = setTimeout(busca, 180); });
+  function busca() {
+    var q = $("#busca-campo").value.trim(), ul = $("#lista-busca"), info = $("#busca-info");
+    if (q.length < 2) { ul.innerHTML = ""; info.textContent = q ? "Digite ao menos duas letras." : ""; return; }
+    if (!indice) indice = VS.map(function (el) { var n = normaliza(el._texto); return { el: el, t: el._texto, s: n.s, m: n.m }; });
+    var nq = normaliza(q).s, html = "", total = 0, ocorr = 0;
+    indice.forEach(function (it) {
+      var p = it.s.indexOf(nq);
+      if (p < 0) return;
+      total++;
+      for (var k = p; k >= 0; k = it.s.indexOf(nq, k + nq.length)) ocorr++;
+      if (total > 300) return;
+      var a = it.m[p], b = it.m[p + nq.length - 1] + 1;
+      var ini = Math.max(0, a - 55), fim = Math.min(it.t.length, b + 70);
+      var antes = it.t.slice(ini, a), depois = it.t.slice(b, fim);
+      if (ini > 0) antes = "…" + antes.replace(/^\S*\s/, "");
+      if (fim < it.t.length) depois = depois.replace(/\s\S*$/, "") + "…";
+      html += '<li><button type="button" data-ir="' + it.el.id + '"><span class="ref">' + esc(ref(it.el)) + '</span><span class="trecho">' + esc(antes) + "<mark>" + esc(it.t.slice(a, b)) + "</mark>" + esc(depois) + "</span></button></li>";
+    });
+    ul.innerHTML = html;
+    info.textContent = total ? ocorr + (ocorr === 1 ? " ocorrência" : " ocorrências") + " em " + total + (total === 1 ? " versículo" : " versículos") + (total > 300 ? " (mostrando 300)" : "") : "Nenhum resultado.";
+  }
+
+  /* ---------- seleção: destacar, copiar, buscar, ver no estudo ---------- */
+  var pop = $("#sel-pop"), selAtual = null;
+  function temSelecao() { var s = getSelection(); return s && !s.isCollapsed && s.toString().trim().length > 0; }
+  function versoDe(n) { var e = n && (n.nodeType === 1 ? n : n.parentElement); return e ? e.closest(".vs") : null; }
+  function escondePop() { pop.classList.remove("on"); selAtual = null; }
+  var tSel = 0;
+  D.addEventListener("selectionchange", function () { clearTimeout(tSel); tSel = setTimeout(avaliaSelecao, 160); });
+  function avaliaSelecao() {
+    if (!temSelecao()) { escondePop(); return; }
+    var s = getSelection(), r = s.getRangeAt(0);
+    if (!fluxo.contains(r.commonAncestorContainer)) { escondePop(); return; }
+    var a = versoDe(r.startContainer) || versoDe(r.endContainer), b = versoDe(r.endContainer) || a;
+    if (!a) { escondePop(); return; }
+    var lista = VS.slice(Math.min(a._i, b._i), Math.max(a._i, b._i) + 1);
+    selAtual = { versos: lista, texto: s.toString().replace(/\s+/g, " ").trim() };
+    var todos = lista.every(function (el) { return destaques.indexOf(el.id) >= 0; });
+    $('[data-a="destacar"]', pop).textContent = todos ? "Remover destaque" : "Destacar";
+    $('[data-a="buscar"]', pop).hidden = selAtual.texto.length > 40;
+    pop.classList.add("on");
+    var rc = r.getBoundingClientRect(), pw = pop.offsetWidth, ph = pop.offsetHeight;
+    var top = rc.top - ph - 10;
+    if (top < 8) top = rc.bottom + 10;
+    pop.style.top = Math.min(top, innerHeight - ph - 8) + "px";
+    pop.style.left = Math.max(8, Math.min(innerWidth - pw - 8, rc.left + rc.width / 2 - pw / 2)) + "px";
+  }
+  ["pointerdown", "mousedown"].forEach(function (t) { pop.addEventListener(t, function (e) { e.preventDefault(); }); });
+  pop.addEventListener("click", function (e) {
+    var b = e.target.closest("button");
+    if (!b || !selAtual) return;
+    var a = b.dataset.a, vs = selAtual.versos, texto = selAtual.texto;
+    var r = vs.length > 1 ? refLonga(vs[0]) + "–" + cauda(ref(vs[vs.length - 1])) : refLonga(vs[0]);
+    if (vs.length > 1 && vs[0]._sec !== vs[vs.length - 1]._sec) r = refLonga(vs[0]) + " a " + ref(vs[vs.length - 1]);
+    if (a === "destacar") {
+      var todos = vs.every(function (el) { return destaques.indexOf(el.id) >= 0; });
+      vs.forEach(function (el) {
+        var i = destaques.indexOf(el.id);
+        if (todos && i >= 0) destaques.splice(i, 1);
+        if (!todos && i < 0) destaques.push(el.id);
+      });
+      grava("destaques", destaques);
+      pintaDestaques();
+      aviso(todos ? "Destaque removido" : "Destaque salvo");
+    } else if (a === "copiar") {
+      copia("“" + texto + "” (" + r + ")");
+    } else if (a === "buscar") {
+      getSelection().removeAllRanges();
+      escondePop();
+      abreBusca(texto);
+      return;
+    } else if (a === "estudo") {
+      window.open(J.estudo + "#" + (vs[0].getAttribute("data-e") || vs[0].id), "_blank");
+    }
+    getSelection().removeAllRanges();
+    escondePop();
+  });
+  function copia(t) {
+    function reserva() {
+      var ta = D.createElement("textarea");
+      ta.value = t; ta.style.position = "fixed"; ta.style.opacity = "0";
+      D.body.appendChild(ta); ta.select();
+      try { D.execCommand("copy"); aviso("Copiado com a referência"); } catch (e) { aviso("Não foi possível copiar"); }
+      ta.remove();
+    }
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(t).then(function () { aviso("Copiado com a referência"); }, reserva);
+    else reserva();
+  }
+  var tAviso = 0;
+  function aviso(t) {
+    var a = $("#aviso");
+    a.textContent = t;
+    a.classList.add("on");
+    clearTimeout(tAviso);
+    tAviso = setTimeout(function () { a.classList.remove("on"); }, 1700);
+  }
+
+  /* ---------- painel Aa ---------- */
+  function tamAtual() { return prefs.tam == null ? J.tamPadrao() : prefs.tam; }
+  function marcaAa() {
+    $$("#aa .op").forEach(function (g) {
+      var v = g.dataset.p === "n" ? prefs.n : prefs[g.dataset.p];
+      $$("button", g).forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.v === v)); });
+    });
+    $$("#aa .chk input").forEach(function (c) { c.checked = prefs[c.dataset.p] === "sim"; });
+    var t = tamAtual(), html = "";
+    J.TAMS.forEach(function (px, i) { html += '<i class="' + (i <= t ? "on" : "") + '" data-i="' + i + '" title="' + px + ' px"></i>'; });
+    $("#pontos").innerHTML = html;
+    $("#op-n").hidden = innerWidth < 900 || prefs.modo === "rolagem";
+  }
+  function muda(k, v) {
+    var alvo = leitura;
+    prefs[k] = v;
+    grava("prefs", prefs);
+    J.aplica(prefs);
+    marcaAa();
+    refaz(alvo);
+  }
+  function abreAa() { fechaPaineis(); mostraMenu(true); marcaAa(); $("#aa").classList.add("on"); }
+  $$("#aa .op").forEach(function (g) {
+    g.addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) muda(g.dataset.p, b.dataset.v); });
+  });
+  $$("#aa .chk input").forEach(function (c) { c.addEventListener("change", function () { muda(c.dataset.p, c.checked ? "sim" : "nao"); }); });
+  $$("#aa .tam > button").forEach(function (b) {
+    b.addEventListener("click", function () { muda("tam", Math.max(0, Math.min(J.TAMS.length - 1, tamAtual() + Number(b.dataset.t)))); });
+  });
+  $("#pontos").addEventListener("click", function (e) { var i = e.target.closest("i"); if (i) muda("tam", Number(i.dataset.i)); });
+  $("#restaurar").addEventListener("click", function () {
+    for (var k in J.PADRAO) prefs[k] = J.PADRAO[k];
+    muda("tam", null);
+  });
+  D.addEventListener("pointerdown", function (e) {
+    if ($("#aa").classList.contains("on") && !e.target.closest("#aa,#bt-aa")) { $("#aa").classList.remove("on"); }
+  }, true);
+  if (window.matchMedia) {
+    var mq = matchMedia("(prefers-color-scheme: dark)");
+    if (mq.addEventListener) mq.addEventListener("change", function () { if (prefs.tema === "sistema") atualiza(); });
+  }
+
+  /* ---------- tamanho da janela ---------- */
+  var tRes = 0, largura = innerWidth, altura = innerHeight;
+  addEventListener("resize", function () {
+    clearTimeout(tRes);
+    tRes = setTimeout(function () {
+      if (innerWidth === largura && innerHeight === altura) return;
+      largura = innerWidth; altura = innerHeight;
+      var alvo = leitura;
+      J.aplica(prefs);
+      marcaAa();
+      refaz(alvo);
+    }, 140);
+  });
+
+  /* ---------- início ---------- */
+  pintaDestaques();
+  var hash = decodeURIComponent((location.hash || "").slice(1));
+  var inicial = (hash && D.getElementById(hash)) || D.getElementById(ler("pos", "") || "capa") || secoes[0];
+  if (inicial.tagName !== "SECTION" && !inicial.classList.contains("vs")) inicial = inicial.closest("section") || secoes[0];
+  refaz(inicial);
+  /* ao abrir, mostra a barra por alguns segundos para o leitor saber onde ficam as opções */
+  mostraMenu(true);
+  agendaFecha(3500);
+  if (D.fonts && D.fonts.ready) D.fonts.ready.then(function () { refaz(leitura); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="sistema">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Regra da Comunidade: leitura fluida</title>
+<script>
+(function () {
+  var P = { tema: "sistema", fonte: "georgia", tam: null, linha: "normal", margem: "normal", alinha: "justificado", modo: "paginas", n: "1", numeros: "sim", original: "sim", marcas: "sim" };
+  var T = [15, 16, 17, 18, 19, 20, 22, 24, 26, 29, 32];
+  function tamPadrao() { return innerWidth < 520 ? 3 : 4; }
+  function aplica(p) {
+    var r = document.documentElement;
+    for (var k in P) { if (k !== "tam" && k !== "n") r.setAttribute("data-" + k, p[k] || P[k]); }
+    r.setAttribute("data-n", p.n === "2" && innerWidth >= 900 && p.modo !== "rolagem" ? "2" : "1");
+    r.style.setProperty("--fs", T[p.tam == null ? tamPadrao() : p.tam] + "px");
+  }
+  var s = {};
+  try { s = JSON.parse(localStorage.getItem("leitor-prefs") || localStorage.getItem("jub-prefs")) || {}; } catch (e) {}
+  var p = {};
+  for (var k in P) p[k] = k in s ? s[k] : P[k];
+  window.JUB = { PADRAO: P, TAMS: T, tamPadrao: tamPadrao, aplica: aplica, prefs: p, total: 285, "chave": "1qs", "titulo": "Regra da Comunidade", "no": "na coluna", "estudo": "1qs-leitura.html" };
+  aplica(p);
+})();
+</script>
+<style>
+/* Leitor de Jubileus no estilo de leitor eletrônico. Gerado em linha pelo gerar-leitura-fluida-jubileus.py. */
+:root, [data-tema="branco"] { --bg: #ffffff; --fg: #1c1c1c; --soft: #8b8b8b; --line: #e7e7e7; --panel: #fbfbfb; --hl: #fff0a0; --acc: #b5651d; --sombra: rgba(0,0,0,.16); }
+[data-tema="sepia"] { --bg: #f5edda; --fg: #4b3a29; --soft: #9a8670; --line: #e3d5b8; --panel: #faf4e6; --hl: #f0d985; --acc: #a5561b; --sombra: rgba(60,40,10,.18); }
+[data-tema="verde"] { --bg: #d4e8cf; --fg: #1e2d1e; --soft: #5f7a5c; --line: #b9d3b2; --panel: #e2f0de; --hl: #f3e48f; --acc: #8a5a12; --sombra: rgba(20,50,20,.18); }
+[data-tema="preto"] { color-scheme: dark; --bg: #000000; --fg: #cdcdcd; --soft: #777777; --line: #262626; --panel: #111111; --hl: #4d4100; --acc: #d08a4a; --sombra: rgba(0,0,0,.6); }
+@media (prefers-color-scheme: dark) {
+  [data-tema="sistema"] { color-scheme: dark; --bg: #000000; --fg: #cdcdcd; --soft: #777777; --line: #262626; --panel: #111111; --hl: #4d4100; --acc: #d08a4a; --sombra: rgba(0,0,0,.6); }
+}
+:root { --fs: 19px; --lh: 1.65; --mx: clamp(20px, 7vw, 96px); --maxw: calc(var(--fs) * 34); --alinha: justify;
+  --ff: Georgia, Cambria, "Ebrima", "Nyala", "Noto Sans Ethiopic", serif;
+  --ui: system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Ebrima", sans-serif; }
+[data-fonte="palatino"] { --ff: "Palatino Linotype", "Book Antiqua", Palatino, "Ebrima", "Nyala", serif; }
+[data-fonte="sans"] { --ff: "Segoe UI", system-ui, Roboto, "Helvetica Neue", Arial, "Ebrima", "Nyala", sans-serif; }
+[data-linha="compacto"] { --lh: 1.45; }
+[data-linha="amplo"] { --lh: 1.95; }
+[data-margem="estreita"] { --mx: clamp(12px, 3vw, 40px); }
+[data-margem="larga"] { --mx: clamp(32px, 13vw, 220px); }
+[data-alinha="esquerda"] { --alinha: left; }
+[data-n="2"] { --maxw: calc(var(--fs) * 72); }
+[hidden] { display: none !important; }
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--fg); }
+body { font-family: var(--ff); -webkit-tap-highlight-color: transparent; transition: background .2s, color .2s; }
+button { font: inherit; color: inherit; }
+
+/* área de leitura */
+#leitor { position: fixed; top: 46px; bottom: 44px; left: 0; right: 0; margin: 0 auto; width: min(calc(100vw - 2 * var(--mx)), var(--maxw)); overflow: hidden; }
+#fluxo { font-size: var(--fs); line-height: var(--lh); column-fill: auto; will-change: transform; }
+#fluxo.anima { transition: transform .26s cubic-bezier(.2,.7,.3,1); }
+@media (prefers-reduced-motion: reduce) { #fluxo.anima { transition: none; } }
+[data-modo="paginas"] section.cap:not(.atual) { display: none; }
+[data-modo="paginas"] body { touch-action: pinch-zoom; overflow: hidden; }
+[data-modo="rolagem"] #leitor { width: 100%; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+[data-modo="rolagem"] #fluxo { width: min(calc(100vw - 2 * var(--mx)), var(--maxw)); margin: 0 auto; }
+[data-modo="rolagem"] #fluxo { columns: auto !important; height: auto !important; transform: none !important; padding-bottom: 40vh; }
+[data-modo="rolagem"] section.cap { padding-top: 1em; }
+
+h2.titulo { font-weight: normal; text-align: center; margin: 1.6em 0 1.4em; break-after: avoid; }
+h2.titulo small { display: block; font: 600 .6em/1 var(--ui); letter-spacing: .25em; text-transform: uppercase; color: var(--soft); margin-bottom: .7em; }
+h2.titulo span { font-size: 1.6em; }
+p.vs { margin: 0 0 .35em; text-align: var(--alinha); hyphens: auto; orphans: 2; widows: 2; border-radius: 3px; }
+p.prologo { font-style: italic; margin-bottom: 1.2em; }
+span.v { display: inline-block; min-width: 1.7em; font: .6em/1 var(--ui); color: var(--soft); vertical-align: .3em; user-select: none; }
+.a { color: var(--soft); }
+sup.d { font: .6em/1 var(--ui); color: var(--acc); vertical-align: .55em; margin-left: .05em; }
+.orig { color: var(--soft); font-size: .92em; }
+[data-numeros="nao"] span.v { display: none; }
+[data-original="nao"] .orig { display: none; }
+[data-marcas="nao"] .a { color: inherit; }
+[data-marcas="nao"] sup.d { display: none; }
+.vs.destaque { background: var(--hl); box-shadow: 0 0 0 2px var(--hl); }
+.vs.piscar { animation: piscar 1.6s ease-out; }
+@keyframes piscar { 0%, 30% { background: var(--hl); box-shadow: 0 0 0 4px var(--hl); } 100% { background: transparent; box-shadow: none; } }
+
+/* capa */
+.capa { min-height: var(--h, 70vh); display: flex; flex-direction: column; justify-content: center; text-align: center; break-after: column; padding: 0 .5em; }
+.capa h1 { font-weight: normal; font-size: 2.6em; line-height: 1.1; margin: 0 0 .25em; letter-spacing: .02em; }
+.capa .sob { font-style: italic; color: var(--soft); margin: 0 0 .2em; }
+.capa .geez { color: var(--soft); margin: 0 0 1.6em; font-size: 1.05em; }
+.capa .sobre { font: .78em/1.55 var(--ui); color: var(--soft); text-align: left; max-width: 30em; margin: 0 auto 1.6em; }
+.capa .comecar { align-self: center; font: 600 .8em var(--ui); letter-spacing: .08em; text-transform: uppercase; padding: .8em 1.6em; border-radius: 99px; border: 1px solid var(--fg); background: transparent; cursor: pointer; }
+[data-modo="rolagem"] .capa { height: auto; padding: 4em .5em; }
+
+/* cabeçalho discreto e rodapé de progresso */
+#cabeca { position: fixed; top: 0; left: 0; right: 0; height: 46px; display: flex; align-items: center; justify-content: center; font: 12px var(--ui); color: var(--soft); letter-spacing: .04em; pointer-events: none; }
+#rodape { position: fixed; bottom: 0; left: 0; right: 0; height: 44px; display: flex; align-items: center; justify-content: space-between; padding: 0 max(16px, calc((100vw - var(--maxw)) / 2)); font: 12px var(--ui); color: var(--soft); pointer-events: none; }
+#rodape #rod-dir { font-variant-numeric: tabular-nums; }
+#rod-esq { pointer-events: auto; cursor: pointer; padding: 8px 0; }
+#prog { position: fixed; left: 0; bottom: 0; height: 2px; background: var(--soft); opacity: .45; width: 0; transition: width .3s; }
+
+/* barra superior e controle de progresso, visíveis ao tocar no centro */
+#topo, #controle { position: fixed; left: 0; right: 0; background: var(--panel); z-index: 20; transition: transform .22s, opacity .22s; opacity: 0; pointer-events: none; font-family: var(--ui); }
+#topo { top: 0; height: 52px; display: flex; align-items: center; gap: 2px; padding: 0 8px; border-bottom: 1px solid var(--line); transform: translateY(-100%); }
+#topo .tit { flex: 1; text-align: center; font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#controle { bottom: 0; padding: 12px max(16px, calc((100vw - 40em) / 2)) 14px; border-top: 1px solid var(--line); transform: translateY(100%); font-size: 12px; color: var(--soft); }
+#controle .linha { display: flex; justify-content: space-between; margin-top: 6px; font-variant-numeric: tabular-nums; }
+#controle input[type="range"] { width: 100%; accent-color: var(--fg); }
+#controle .nav { display: flex; gap: 8px; margin-top: 8px; }
+#controle .nav button { flex: 1; padding: 7px 0; border: 1px solid var(--line); border-radius: 8px; background: transparent; cursor: pointer; font-size: 12px; }
+.chrome #topo, .chrome #controle { opacity: 1; transform: none; pointer-events: auto; }
+.ic { width: 44px; height: 44px; border: 0; background: transparent; border-radius: 10px; display: grid; place-items: center; cursor: pointer; color: var(--fg); }
+.ic:hover { background: var(--line); }
+.ic svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.ic.ativo svg { fill: currentColor; }
+.ic .aa { font: 600 17px Georgia, serif; }
+
+/* véu, gavetas e painéis */
+#veu { position: fixed; inset: 0; background: rgba(0,0,0,.28); opacity: 0; pointer-events: none; transition: opacity .2s; z-index: 30; }
+#veu.on { opacity: 1; pointer-events: auto; }
+.gaveta { position: fixed; top: 0; bottom: 0; left: 0; width: min(380px, 88vw); background: var(--panel); z-index: 40; transform: translateX(-102%); transition: transform .25s cubic-bezier(.2,.7,.3,1); display: flex; flex-direction: column; font-family: var(--ui); visibility: hidden; transition: transform .25s cubic-bezier(.2,.7,.3,1), visibility 0s .25s; }
+.gaveta.dir { left: auto; right: 0; transform: translateX(102%); }
+.gaveta.on { transform: none; visibility: visible; transition: transform .25s cubic-bezier(.2,.7,.3,1); box-shadow: 4px 0 24px var(--sombra); }
+.gaveta.dir.on { box-shadow: -4px 0 24px var(--sombra); }
+.gaveta header { display: flex; align-items: center; gap: 6px; padding: 10px 10px 6px 16px; }
+.gaveta header h3 { flex: 1; margin: 0; font-size: 16px; }
+.abas { display: flex; gap: 4px; padding: 0 12px 8px; border-bottom: 1px solid var(--line); }
+.abas button { flex: 1; padding: 8px 0; border: 0; border-radius: 8px; background: transparent; cursor: pointer; font-size: 13px; color: var(--soft); }
+.abas button[aria-selected="true"] { background: var(--line); color: var(--fg); font-weight: 600; }
+.lista { flex: 1; overflow-y: auto; padding: 6px 8px 24px; margin: 0; list-style: none; }
+.lista li > button { display: block; width: 100%; text-align: left; padding: 10px 10px; border: 0; background: transparent; border-radius: 8px; cursor: pointer; }
+.lista li > button:hover { background: var(--line); }
+.lista li.atual > button { background: var(--line); font-weight: 600; }
+.lista .ref { font-size: 13px; font-weight: 600; }
+.lista .trecho { display: block; font-size: 12.5px; color: var(--soft); margin-top: 2px; line-height: 1.4; font-weight: normal; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.lista mark { background: var(--hl); color: inherit; border-radius: 2px; }
+.lista li { position: relative; }
+.lista .tira { position: absolute; right: 6px; top: 8px; width: 30px; height: 30px; border: 0; background: transparent; color: var(--soft); cursor: pointer; border-radius: 6px; font-size: 18px; line-height: 1; }
+.lista .tira:hover { background: var(--line); color: var(--fg); }
+.estudo { display: block; padding: 12px 16px 16px; border-top: 1px solid var(--line); font-size: 13px; color: var(--soft); text-decoration: none; }
+.estudo:hover { color: var(--fg); }
+.vazio { padding: 24px 16px; font-size: 13px; color: var(--soft); line-height: 1.5; }
+#busca-campo { margin: 4px 12px 8px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--fg); font: 15px var(--ui); outline: none; }
+#busca-campo:focus { border-color: var(--soft); }
+#busca-info { padding: 0 16px 6px; font-size: 12px; color: var(--soft); border-bottom: 1px solid var(--line); }
+
+#aa { position: fixed; z-index: 40; top: 60px; right: 10px; width: min(360px, calc(100vw - 20px)); max-height: calc(100vh - 80px); overflow-y: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 10px 34px var(--sombra); padding: 14px 16px 16px; font-family: var(--ui); opacity: 0; transform: translateY(-8px) scale(.98); pointer-events: none; transition: opacity .18s, transform .18s; }
+#aa.on { opacity: 1; transform: none; pointer-events: auto; }
+@media (max-width: 600px) { #aa { top: auto; bottom: 0; right: 0; left: 0; width: 100%; border-radius: 16px 16px 0 0; max-height: 75vh; transform: translateY(20px); } }
+#aa h4 { margin: 12px 0 6px; font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--soft); }
+#aa h4:first-child { margin-top: 0; }
+.op { display: flex; gap: 6px; }
+.op button { flex: 1; min-height: 38px; border: 1px solid var(--line); border-radius: 9px; background: transparent; cursor: pointer; font-size: 13px; padding: 4px 2px; }
+.op button[aria-pressed="true"] { border-color: var(--fg); box-shadow: inset 0 0 0 1px var(--fg); font-weight: 600; }
+.temas button { height: 46px; font-size: 12px; }
+.temas button[data-v="branco"] { background: #fff; color: #1c1c1c; }
+.temas button[data-v="sepia"] { background: #f5edda; color: #4b3a29; }
+.temas button[data-v="verde"] { background: #d4e8cf; color: #1e2d1e; }
+.temas button[data-v="preto"] { background: #000; color: #cdcdcd; }
+.temas button[data-v="sistema"] { background: linear-gradient(135deg, #fff 50%, #000 50%); color: transparent; position: relative; }
+.temas button[data-v="sistema"]::after { content: "Auto"; position: absolute; inset: auto 0 3px; font-size: 10px; color: #888; }
+.fontes button[data-v="georgia"] { font: 16px Georgia, serif; }
+.fontes button[data-v="palatino"] { font: 16px "Palatino Linotype", "Book Antiqua", Palatino, serif; }
+.fontes button[data-v="sans"] { font: 15px "Segoe UI", system-ui, sans-serif; }
+.tam { display: flex; align-items: center; gap: 10px; }
+.tam button { width: 46px; height: 38px; border: 1px solid var(--line); border-radius: 9px; background: transparent; cursor: pointer; font-family: Georgia, serif; }
+.tam .pontos { flex: 1; display: flex; justify-content: space-between; align-items: center; }
+.tam .pontos i { width: 6px; height: 6px; border-radius: 50%; background: var(--line); }
+.tam .pontos i.on { background: var(--fg); }
+.chk { display: flex; align-items: center; justify-content: space-between; padding: 7px 0; font-size: 14px; cursor: pointer; }
+.chk input { width: 38px; height: 22px; appearance: none; background: var(--line); border-radius: 99px; position: relative; cursor: pointer; transition: background .15s; margin: 0; flex: none; }
+.chk input::after { content: ""; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: var(--bg); transition: left .15s; box-shadow: 0 1px 2px rgba(0,0,0,.3); }
+.chk input:checked { background: var(--fg); }
+.chk input:checked::after { left: 19px; }
+.restaurar { margin-top: 12px; width: 100%; padding: 9px; border: 1px solid var(--line); border-radius: 9px; background: transparent; cursor: pointer; font-size: 13px; color: var(--soft); }
+
+/* seleção e aviso */
+#sel-pop { position: fixed; z-index: 50; display: none; gap: 2px; padding: 4px; background: var(--fg); color: var(--bg); border-radius: 10px; box-shadow: 0 6px 20px var(--sombra); font-family: var(--ui); }
+#sel-pop.on { display: flex; }
+#sel-pop button { border: 0; background: transparent; color: var(--bg); padding: 8px 12px; border-radius: 7px; cursor: pointer; font-size: 13px; }
+#sel-pop button:hover { background: rgba(127,127,127,.3); }
+#aviso { position: fixed; left: 50%; bottom: 64px; transform: translate(-50%, 20px); background: var(--fg); color: var(--bg); padding: 9px 16px; border-radius: 99px; font: 13px var(--ui); opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; z-index: 60; }
+#aviso.on { opacity: 1; transform: translate(-50%, 0); }
+#marcador-canto { position: fixed; top: 0; right: max(14px, calc((100vw - var(--maxw)) / 2 - 10px)); width: 16px; height: 30px; background: var(--acc); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 76%, 0 100%); opacity: 0; transition: opacity .2s; z-index: 5; pointer-events: none; }
+#marcador-canto.on { opacity: .85; }
+
+/* livros em rolo: as linhas correm em parágrafos, com o número da linha pequeno no ponto onde cada uma começa */
+p.par { margin: 0 0 .9em; text-align: var(--alinha); hyphens: auto; orphans: 2; widows: 2; }
+p.par span.v { min-width: 0; margin: 0 .3em 0 .25em; }
+p.par > span.vs:first-child span.v { margin-left: 0; }
+.lac { color: var(--soft); }
+.vl { font-variant-caps: small-caps; letter-spacing: .02em; }
+.fr { display: block; font: 600 .62em/1.2 var(--ui); letter-spacing: .12em; text-transform: uppercase; color: var(--soft); margin: 1.4em 0 .6em; }
+</style>
+</head>
+<body>
+<div id="cabeca"></div>
+<main id="leitor"><div id="fluxo">
+<section class="cap" id="capa" data-titulo="">
+<div class="capa">
+<h1>Regra da Comunidade</h1>
+<p class="sob">Serekh haYachad · 1QS</p>
+<p class="geez">סרך היחד</p>
+<p class="sobre">Versão de leitura do rascunho traduzido do hebraico do rolo 1QS, colunas I a XI; ainda sem aprovação final. Nomes e títulos de Deus na forma portuguesa corrente; na primeira vez em cada coluna, a forma do texto e o hebraico entre parênteses. As linhas do rolo correm em texto corrido; o número pequeno marca onde cada linha começa, e o espaço em branco do rolo (vacat) abre parágrafo. […] é lacuna do manuscrito; em cinza, palavras acrescentadas para a frase fechar em português ou reconstruídas pela edição; o ponto de interrogação pequeno marca dúvida aberta. Toque na margem direita, deslize ou use as setas para virar a página; toque no centro, ou leve o mouse ao alto da tela, para abrir o menu.</p>
+<button class="comecar" id="comecar" type="button">Começar a ler</button>
+</div>
+</section>
+<section class="cap" id="cI" data-titulo="Coluna I"><h2 class="titulo"><small>Coluna</small><span>I</span></h2>
+<p class="par"><span class="vs" id="vI-1" data-ref="I,1" data-rl="1QS I,1" data-e="linha-I-1"><span class="v">1</span>Para <span class="a" title="acrescentado ou reconstruído">o maskil<span class="orig"> (משכיל, "o que tem entendimento")</span></span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> para sua vida, <span class="a" title="acrescentado ou reconstruído">livro da Regra</span> da Comunidade, para buscar </span><span class="vs" id="vI-2" data-ref="I,2" data-rl="1QS I,2" data-e="linha-I-2"><span class="v">2</span>Deus<span class="orig"> (El, אל)</span> com <span class="a" title="acrescentado ou reconstruído">todo o coração e</span> com <span class="a" title="acrescentado ou reconstruído">toda a alma</span>, para fazer o bom e o reto diante dele, conforme </span><span class="vs" id="vI-3" data-ref="I,3" data-rl="1QS I,3" data-e="linha-I-3"><span class="v">3</span>ordenou pela mão de Moisés<span class="orig"> (Mosheh, מושה)</span> e pela mão de todos os seus servos, os profetas, e para amar tudo </span><span class="vs" id="vI-4" data-ref="I,4" data-rl="1QS I,4" data-e="linha-I-4"><span class="v">4</span>o que escolheu e odiar tudo o que rejeitou, para afastar-se de todo mal </span><span class="vs" id="vI-5" data-ref="I,5" data-rl="1QS I,5" data-e="linha-I-5"><span class="v">5</span>e apegar-se a todas as obras de bem, e fazer verdade e justiça e juízo </span><span class="vs" id="vI-6" data-ref="I,6" data-rl="1QS I,6" data-e="linha-I-6"><span class="v">6</span>na terra, e não andar mais na obstinação de coração culpado e de olhos de prostituição, </span><span class="vs" id="vI-7" data-ref="I,7" data-rl="1QS I,7" data-e="linha-I-7"><span class="v">7</span>para fazer todo mal, e trazer todos os que se dispõem a fazer os estatutos de Deus </span><span class="vs" id="vI-8" data-ref="I,8" data-rl="1QS I,8" data-e="linha-I-8"><span class="v">8</span>à aliança de bondade, para unir-se no conselho de Deus e andar diante dele íntegro <span class="a" title="acrescentado ou reconstruído">segundo</span> todas </span><span class="vs" id="vI-9" data-ref="I,9" data-rl="1QS I,9" data-e="linha-I-9"><span class="v">9</span>as <span class="a" title="acrescentado ou reconstruído">coisas</span> reveladas para os tempos de seus testemunhos<sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, e para amar todos os filhos de luz, cada um </span><span class="vs" id="vI-10" data-ref="I,10" data-rl="1QS I,10" data-e="linha-I-10"><span class="v">10</span>conforme sua sorte no conselho de Deus, e odiar todos os filhos de trevas, cada um conforme sua culpa </span><span class="vs" id="vI-11" data-ref="I,11" data-rl="1QS I,11" data-e="linha-I-11"><span class="v">11</span>na vingança de Deus. E todos os que se dispõem à sua verdade trarão todo o seu conhecimento e sua força </span><span class="vs" id="vI-12" data-ref="I,12" data-rl="1QS I,12" data-e="linha-I-12"><span class="v">12</span>e seus bens à comunidade de Deus, para purificar seu conhecimento pela verdade dos estatutos de Deus e aferir sua força </span><span class="vs" id="vI-13" data-ref="I,13" data-rl="1QS I,13" data-e="linha-I-13"><span class="v">13</span>conforme a integridade dos caminhos dele, e todos os seus bens conforme o conselho de sua justiça, e não ultrapassar nenhum </span><span class="vs" id="vI-14" data-ref="I,14" data-rl="1QS I,14" data-e="linha-I-14"><span class="v">14</span>de todos os pronunciamentos de Deus, nos seus termos, e não antecipar os seus tempos, e não se atrasar </span><span class="vs" id="vI-15" data-ref="I,15" data-rl="1QS I,15" data-e="linha-I-15"><span class="v">15</span>em nenhum de todos os seus tempos marcados, e não se desviar dos estatutos de sua verdade, para andar à direita ou à esquerda. </span><span class="vs" id="vI-16" data-ref="I,16" data-rl="1QS I,16" data-e="linha-I-16"><span class="v">16</span>E todos os que entram na regra da comunidade entrarão na aliança diante de Deus, para fazer </span><span class="vs" id="vI-17" data-ref="I,17" data-rl="1QS I,17" data-e="linha-I-17"><span class="v">17</span>conforme tudo o que ordenou, e não deixar de segui-lo por qualquer medo e terror e crisol </span><span class="vs" id="vI-18" data-ref="I,18" data-rl="1QS I,18" data-e="linha-I-18"><span class="v">18</span>de provações sob o domínio de Belial<span class="orig"> (Beliyyaal, Belial; בליעל)</span>. E, ao entrarem na aliança, estarão os sacerdotes </span><span class="vs" id="vI-19" data-ref="I,19" data-rl="1QS I,19" data-e="linha-I-19"><span class="v">19</span>e os levitas bendizendo Deus de salvações e todas as obras de sua verdade; e todos </span><span class="vs" id="vI-20" data-ref="I,20" data-rl="1QS I,20" data-e="linha-I-20"><span class="v">20</span>os que entram na aliança dizem depois deles: Amém<span class="orig"> (amen, אמן)</span>, amém. </span></p>
+<p class="par"><span class="vs" id="vI-21" data-ref="I,21" data-rl="1QS I,21" data-e="linha-I-21"><span class="v">21</span>E os sacerdotes contam as justiças de Deus nas obras de seu poder<sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> </span><span class="vs" id="vI-22" data-ref="I,22" data-rl="1QS I,22" data-e="linha-I-22"><span class="v">22</span>e fazem ouvir todas as bondades de compaixões sobre Israel<span class="orig"> (Yisrael, ישראל)</span>; e os levitas contam </span><span class="vs" id="vI-23" data-ref="I,23" data-rl="1QS I,23" data-e="linha-I-23"><span class="v">23</span>as iniquidades dos filhos de Israel e todas as transgressões de sua culpa e seus pecados<sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> sob o domínio de </span><span class="vs" id="vI-24" data-ref="I,24" data-rl="1QS I,24" data-e="linha-I-24"><span class="v">24</span>Belial. <span class="a" title="acrescentado ou reconstruído">E todos</span> os que entram na aliança confessam depois deles, dizendo: Fomos perversos, </span><span class="vs" id="vI-25" data-ref="I,25" data-rl="1QS I,25" data-e="linha-I-25"><span class="v">25</span><span class="a" title="acrescentado ou reconstruído">transgredimos</span>, <span class="a" title="acrescentado ou reconstruído">pecamos</span>, agimos com impiedade, nós e nossos <span class="a" title="acrescentado ou reconstruído">pais</span> antes de nós, em nosso andar </span><span class="vs" id="vI-26" data-ref="I,26" data-rl="1QS I,26" data-e="linha-I-26"><span class="v">26</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> verdade e justo <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> seu juízo em nós e em <span class="a" title="acrescentado ou reconstruído">nossos</span> pais<sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> </span></p>
+</section>
+<section class="cap" id="cII" data-titulo="Coluna II"><h2 class="titulo"><small>Coluna</small><span>II</span></h2>
+<p class="par"><span class="vs" id="vII-1" data-ref="II,1" data-rl="1QS II,1" data-e="linha-II-1"><span class="v">1</span>e as compaixões de sua bondade concedeu sobre nós desde sempre e para sempre. E os sacerdotes abençoam todos os </span><span class="vs" id="vII-2" data-ref="II,2" data-rl="1QS II,2" data-e="linha-II-2"><span class="v">2</span>homens do lote de Deus<span class="orig"> (El, אל)</span>, os que andam íntegros em todos os seus caminhos, e dizem: Que te abençoe com todo </span><span class="vs" id="vII-3" data-ref="II,3" data-rl="1QS II,3" data-e="linha-II-3"><span class="v">3</span>bem e te guarde de todo mal, e ilumine teu coração com discernimento de vida, e te favoreça com conhecimento eterno, </span><span class="vs" id="vII-4" data-ref="II,4" data-rl="1QS II,4" data-e="linha-II-4"><span class="v">4</span>e levante para ti a face de suas bondades, para paz eterna. E os levitas amaldiçoam todos os homens do </span><span class="vs" id="vII-5" data-ref="II,5" data-rl="1QS II,5" data-e="linha-II-5"><span class="v">5</span>lote de Belial<span class="orig"> (Beliyyaal, בליעל)</span>, e respondem e dizem: Maldito és tu em todas as obras de perversidade de tua culpa. Que te dê </span><span class="vs" id="vII-6" data-ref="II,6" data-rl="1QS II,6" data-e="linha-II-6"><span class="v">6</span>Deus <span class="a" title="acrescentado ou reconstruído">como</span> terror <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, pela mão de todos os vingadores de vingança, e determine atrás de ti destruição, pela mão de todos os que pagam </span><span class="vs" id="vII-7" data-ref="II,7" data-rl="1QS II,7" data-e="linha-II-7"><span class="v">7</span>retribuições. Maldito és tu, sem compaixão, conforme a escuridão de tuas obras; e alvo de indignação és tu </span><span class="vs" id="vII-8" data-ref="II,8" data-rl="1QS II,8" data-e="linha-II-8"><span class="v">8</span>na treva de fogo eterno. Não te favoreça Deus quando invocares, e não perdoe para expiar tuas iniquidades. </span><span class="vs" id="vII-9" data-ref="II,9" data-rl="1QS II,9" data-e="linha-II-9"><span class="v">9</span>Levante a face de sua ira para vingar-se de ti, e não haja para ti paz na boca de todos os que se apegam aos antepassados <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>. </span><span class="vs" id="vII-10" data-ref="II,10" data-rl="1QS II,10" data-e="linha-II-10"><span class="v">10</span>E todos os que entram na aliança dizem depois dos que abençoam e dos que amaldiçoam: Amém<span class="orig"> (amen, אמן)</span>, amém. </span></p>
+<p class="par"><span class="vs" id="vII-11" data-ref="II,11" data-rl="1QS II,11" data-e="linha-II-11"><span class="v">11</span>E acrescentem os sacerdotes e os levitas, e digam: Maldito pelos ídolos de seu coração, ao passar <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, </span><span class="vs" id="vII-12" data-ref="II,12" data-rl="1QS II,12" data-e="linha-II-12"><span class="v">12</span>aquele que entra nesta aliança e põe diante de si o tropeço de sua iniquidade, para recuar por ele. E será </span><span class="vs" id="vII-13" data-ref="II,13" data-rl="1QS II,13" data-e="linha-II-13"><span class="v">13</span>que, ao ouvir as palavras desta aliança, se abençoará em seu coração, dizendo: Paz haja para mim, </span><span class="vs" id="vII-14" data-ref="II,14" data-rl="1QS II,14" data-e="linha-II-14"><span class="v">14</span>embora eu ande na obstinação de meu coração. E será varrida sua ruach<span class="orig"> (רוח, "sopro, espírito")</span> sedenta junto com a saciada, sem </span><span class="vs" id="vII-15" data-ref="II,15" data-rl="1QS II,15" data-e="linha-II-15"><span class="v">15</span>perdão. A ira de Deus e o zelo de seus juízos arderão nele para destruição eterna; apegar-se-ão a ele todas as </span><span class="vs" id="vII-16" data-ref="II,16" data-rl="1QS II,16" data-e="linha-II-16"><span class="v">16</span>maldições desta aliança, e Deus o separará para mal, e será cortado dentre todos os filhos de luz ao recuar </span><span class="vs" id="vII-17" data-ref="II,17" data-rl="1QS II,17" data-e="linha-II-17"><span class="v">17</span>de seguir Deus, por seus ídolos e <span class="a" title="acrescentado ou reconstruído">pelo</span> tropeço de sua iniquidade. Dará seu lote <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> entre os malditos eternos. </span><span class="vs" id="vII-18" data-ref="II,18" data-rl="1QS II,18" data-e="linha-II-18"><span class="v">18</span>E todos os que entram na aliança responderão e dirão depois deles: Amém, amém. </span></p>
+<p class="par"><span class="vs" id="vII-19" data-ref="II,19" data-rl="1QS II,19" data-e="linha-II-19"><span class="v">19</span>Assim farão ano por ano, todos os dias do domínio de Belial. Os sacerdotes passarão </span><span class="vs" id="vII-20" data-ref="II,20" data-rl="1QS II,20" data-e="linha-II-20"><span class="v">20</span>primeiro, em ordem, segundo suas ruchot<span class="orig"> (רוחות, "sopros, espíritos")</span>, um após outro, e os levitas passarão depois deles. </span><span class="vs" id="vII-21" data-ref="II,21" data-rl="1QS II,21" data-e="linha-II-21"><span class="v">21</span>E todo o povo passará em terceiro lugar, em ordem, um após outro, por milhares e centenas </span><span class="vs" id="vII-22" data-ref="II,22" data-rl="1QS II,22" data-e="linha-II-22"><span class="v">22</span>e grupos de cinquenta e dezenas, para que cada homem de Israel<span class="orig"> (Yisrael, ישראל)</span> conheça, cada um, a casa de sua posição na comunidade de Deus, </span><span class="vs" id="vII-23" data-ref="II,23" data-rl="1QS II,23" data-e="linha-II-23"><span class="v">23</span>para conselho eterno. E nenhum homem descerá da casa de sua posição, e não subirá do lugar de seu lote, </span><span class="vs" id="vII-24" data-ref="II,24" data-rl="1QS II,24" data-e="linha-II-24"><span class="v">24</span>pois todos estarão em comunidade de verdade e humildade de bem e amor de bondade e pensamento de justiça, </span><span class="vs" id="vII-25" data-ref="II,25" data-rl="1QS II,25" data-e="linha-II-25"><span class="v">25</span>cada um para seu próximo, em conselho de santidade, e <span class="a" title="acrescentado ou reconstruído">serão</span> filhos de conselho reservado eterno. E todo aquele que rejeita entrar </span><span class="vs" id="vII-26" data-ref="II,26" data-rl="1QS II,26" data-e="linha-II-26"><span class="v">26</span><span class="a" title="acrescentado ou reconstruído">na aliança de Deus</span>, para andar na obstinação de seu coração, não <span class="a" title="acrescentado ou reconstruído">entrará na comunidade</span> de sua verdade, pois rejeitou </span></p>
+</section>
+<section class="cap" id="cIII" data-titulo="Coluna III"><h2 class="titulo"><small>Coluna</small><span>III</span></h2>
+<p class="par"><span class="vs" id="vIII-1" data-ref="III,1" data-rl="1QS III,1" data-e="linha-III-1"><span class="v">1</span>sua alma a disciplina de conhecimento. Nos juízos de justiça não se firmou para retorno de sua vida, e com retos não será contado. </span><span class="vs" id="vIII-2" data-ref="III,2" data-rl="1QS III,2" data-e="linha-III-2"><span class="v">2</span>E seu conhecimento e sua força e seus bens não entrarão no conselho da comunidade, pois com propósito <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> de perversidade <span class="a" title="acrescentado ou reconstruído">está</span> seu lavrar, e impurezas </span><span class="vs" id="vIII-3" data-ref="III,3" data-rl="1QS III,3" data-e="linha-III-3"><span class="v">3</span>em seu retorno <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>. E não será justo ao buscar a obstinação de seu coração; e escuridão contemplará em relação aos caminhos de luz. Aos olhos de íntegros <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> </span><span class="vs" id="vIII-4" data-ref="III,4" data-rl="1QS III,4" data-e="linha-III-4"><span class="v">4</span>não será contado. Não ficará puro por expiações e não se purificará com águas de impureza, e não se santificará nos mares </span><span class="vs" id="vIII-5" data-ref="III,5" data-rl="1QS III,5" data-e="linha-III-5"><span class="v">5</span>e rios, e não se purificará com todas as águas de lavagem. Impuro, impuro será todos os dias em que rejeitar os juízos de </span><span class="vs" id="vIII-6" data-ref="III,6" data-rl="1QS III,6" data-e="linha-III-6"><span class="v">6</span>Deus<span class="orig"> (El, אל)</span>, por não aceitar disciplina na comunidade de seu conselho. Pois pela ruach<span class="orig"> (רוח, "sopro, espírito")</span> do conselho da verdade de Deus, <span class="a" title="acrescentado ou reconstruído">quanto aos</span> caminhos de homem, serão expiadas todas </span><span class="vs" id="vIII-7" data-ref="III,7" data-rl="1QS III,7" data-e="linha-III-7"><span class="v">7</span>as suas iniquidades, para contemplar a luz da vida. E pela ruach de santidade, para a comunidade em sua verdade <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, será purificado de todas </span><span class="vs" id="vIII-8" data-ref="III,8" data-rl="1QS III,8" data-e="linha-III-8"><span class="v">8</span>as suas iniquidades; e pela ruach de retidão e humildade será expiado seu pecado. E pela humildade de sua alma perante todos os estatutos de Deus será purificada </span><span class="vs" id="vIII-9" data-ref="III,9" data-rl="1QS III,9" data-e="linha-III-9"><span class="v">9</span>sua carne, para aspergir com águas de impureza e santificar-se com águas de pureza <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>. E firmará seus passos para andar íntegro </span><span class="vs" id="vIII-10" data-ref="III,10" data-rl="1QS III,10" data-e="linha-III-10"><span class="v">10</span>em todos os caminhos de Deus, conforme ordenou para os tempos de suas determinações <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, e não se desviar à direita e à esquerda; e não há <span class="a" title="acrescentado ou reconstruído">como</span> </span><span class="vs" id="vIII-11" data-ref="III,11" data-rl="1QS III,11" data-e="linha-III-11"><span class="v">11</span>pisar sobre uma dentre todas as suas palavras. Então será aceito com expiações de odor agradável diante de Deus, e será para ele aliança de </span><span class="vs" id="vIII-12" data-ref="III,12" data-rl="1QS III,12" data-e="linha-III-12"><span class="v">12</span>comunidade eterna. </span></p>
+<p class="par"><span class="vs" id="vIII-13" data-ref="III,13" data-rl="1QS III,13" data-e="linha-III-13"><span class="v">13</span>Para o maskil<span class="orig"> (משכיל, "o que tem entendimento")</span>, compreender e ensinar todos os filhos de luz sobre as gerações de todos os filhos de homem, </span><span class="vs" id="vIII-14" data-ref="III,14" data-rl="1QS III,14" data-e="linha-III-14"><span class="v">14</span>segundo todas as espécies de suas ruchot<span class="orig"> (רוחות, "sopros, espíritos")</span>, por seus sinais, conforme suas obras em suas gerações, e sobre a visitação de suas aflições, com </span><span class="vs" id="vIII-15" data-ref="III,15" data-rl="1QS III,15" data-e="linha-III-15"><span class="v">15</span>os períodos de sua paz. De Deus dos conhecimentos <span class="a" title="acrescentado ou reconstruído">vem</span> toda existência e devir; e, antes de existirem, preparou todo o <span class="a" title="acrescentado ou reconstruído">pensamento deles</span>, </span><span class="vs" id="vIII-16" data-ref="III,16" data-rl="1QS III,16" data-e="linha-III-16"><span class="v">16</span>e, ao existirem para suas determinações <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, conforme o pensamento de sua glória, cumprirão sua atividade. E não há <span class="a" title="acrescentado ou reconstruído">como</span> alterar. Em sua mão </span><span class="vs" id="vIII-17" data-ref="III,17" data-rl="1QS III,17" data-e="linha-III-17"><span class="v">17</span><span class="a" title="acrescentado ou reconstruído">estão</span> os juízos de tudo. E ele os sustentará em todos os seus assuntos. E ele criou o ser humano para domínio do </span><span class="vs" id="vIII-18" data-ref="III,18" data-rl="1QS III,18" data-e="linha-III-18"><span class="v">18</span>mundo, e pôs para ele duas ruchot, para andar nelas até o tempo de sua visitação. Eis as ruchot: </span><span class="vs" id="vIII-19" data-ref="III,19" data-rl="1QS III,19" data-e="linha-III-19"><span class="v">19</span>a verdade e a injustiça. Em morada de luz <span class="a" title="acrescentado ou reconstruído">estão</span> as gerações da verdade; e de fonte de escuridão, as gerações da injustiça. </span><span class="vs" id="vIII-20" data-ref="III,20" data-rl="1QS III,20" data-e="linha-III-20"><span class="v">20</span>E na mão do príncipe de luzes <span class="a" title="acrescentado ou reconstruído">está</span> o domínio de todos os filhos de justiça. Nos caminhos de luz andarão. E na mão do mensageiro de </span><span class="vs" id="vIII-21" data-ref="III,21" data-rl="1QS III,21" data-e="linha-III-21"><span class="v">21</span>escuridão <span class="a" title="acrescentado ou reconstruído">está</span> todo o domínio dos filhos de injustiça, e nos caminhos de escuridão andarão. E pelo mensageiro de escuridão <span class="a" title="acrescentado ou reconstruído">ocorre</span> o desvio de </span><span class="vs" id="vIII-22" data-ref="III,22" data-rl="1QS III,22" data-e="linha-III-22"><span class="v">22</span>todos os filhos de justiça; e todos os seus pecados e suas iniquidades e sua culpa e as transgressões de suas obras <span class="a" title="acrescentado ou reconstruído">estão</span> sob seu domínio, </span><span class="vs" id="vIII-23" data-ref="III,23" data-rl="1QS III,23" data-e="linha-III-23"><span class="v">23</span>segundo os mistérios de Deus, até seu fim. E todas as suas aflições e os tempos de suas angústias <span class="a" title="acrescentado ou reconstruído">estão</span> sob o domínio de sua hostilidade. </span><span class="vs" id="vIII-24" data-ref="III,24" data-rl="1QS III,24" data-e="linha-III-24"><span class="v">24</span>E todas as ruchot de seu lote <span class="a" title="acrescentado ou reconstruído">agem</span> para fazer tropeçar os filhos de luz. E Deus de Israel<span class="orig"> (Yisrael, ישראל)</span> e o mensageiro de sua verdade <span class="a" title="acrescentado ou reconstruído">são</span> ajuda para todos os </span><span class="vs" id="vIII-25" data-ref="III,25" data-rl="1QS III,25" data-e="linha-III-25"><span class="v">25</span>filhos de luz. E ele criou ruchot de luz e escuridão, e sobre elas fundou toda obra. </span><span class="vs" id="vIII-26" data-ref="III,26" data-rl="1QS III,26" data-e="linha-III-26"><span class="v">26</span><span class="a" title="acrescentado ou reconstruído">Sobre seus caminhos</span>, todo serviço, e sobre seus caminhos, <span class="a" title="acrescentado ou reconstruído">todo serviço</span>. Uma amou Deus por todos os </span></p>
+</section>
+<section class="cap" id="cIV" data-titulo="Coluna IV"><h2 class="titulo"><small>Coluna</small><span>IV</span></h2>
+<p class="par"><span class="vs" id="vIV-1" data-ref="IV,1" data-rl="1QS IV,1" data-e="linha-IV-1"><span class="v">1</span><span class="a" title="acrescentado ou reconstruído">tempos</span> de eternidade, e em todas as ações dela se agradará para sempre. Uma, seu conselho reservado, abominou; e todos os caminhos dela odiou perpetuamente. </span></p>
+<p class="par"><span class="vs" id="vIV-2" data-ref="IV,2" data-rl="1QS IV,2" data-e="linha-IV-2"><span class="v">2</span>E estes <span class="a" title="acrescentado ou reconstruído">são</span> os caminhos delas no mundo: iluminar no coração de homem e endireitar diante dele todos os caminhos de justiça de verdade, e fazer seu coração temer os juízos de </span><span class="vs" id="vIV-3" data-ref="IV,3" data-rl="1QS IV,3" data-e="linha-IV-3"><span class="v">3</span>Deus<span class="orig"> (El, אל)</span>; e ruach<span class="orig"> (רוח, "sopro, espírito")</span> de humildade e paciência e abundância de compaixão e bondade de eternidade e entendimento e discernimento e sabedoria de poder, que confia em todas as </span><span class="vs" id="vIV-4" data-ref="IV,4" data-rl="1QS IV,4" data-e="linha-IV-4"><span class="v">4</span>obras de Deus e se apoia na abundância de sua bondade; e ruach de conhecimento em todo pensamento de ação e zelo pelos juízos de justiça e pensamento de </span><span class="vs" id="vIV-5" data-ref="IV,5" data-rl="1QS IV,5" data-e="linha-IV-5"><span class="v">5</span>santidade em disposição firme, e abundância de bondades para com todos os filhos de verdade, e pureza de glória que abomina todos os ídolos de impureza, e andar com humildade </span><span class="vs" id="vIV-6" data-ref="IV,6" data-rl="1QS IV,6" data-e="linha-IV-6"><span class="v">6</span>com prudência acerca de tudo, e ocultar fielmente <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> mistérios de conhecimento. Estes <span class="a" title="acrescentado ou reconstruído">são</span> os conselhos reservados de ruach para os filhos de verdade do mundo. E a visitação de todos os que andam nela <span class="a" title="acrescentado ou reconstruído">será</span> para cura </span><span class="vs" id="vIV-7" data-ref="IV,7" data-rl="1QS IV,7" data-e="linha-IV-7"><span class="v">7</span>e abundância de paz em comprimento de dias e fecundidade de descendência, com todas as bênçãos de perpetuidade, e alegria de eternidade em vida perpétua, e coroa de glória </span><span class="vs" id="vIV-8" data-ref="IV,8" data-rl="1QS IV,8" data-e="linha-IV-8"><span class="v">8</span>com medida de esplendor <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> em luz de eternidade. </span></p>
+<p class="par"><span class="vs" id="vIV-9" data-ref="IV,9" data-rl="1QS IV,9" data-e="linha-IV-9"><span class="v">9</span>E à ruach de injustiça <span class="a" title="acrescentado ou reconstruído">pertencem</span> cobiça <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> e mãos caídas no serviço de justiça, perversidade e mentira, orgulho e elevação de coração, falsidade e engano, crueldade </span><span class="vs" id="vIV-10" data-ref="IV,10" data-rl="1QS IV,10" data-e="linha-IV-10"><span class="v">10</span>e abundância de impiedade, impaciência e abundância de insensatez, e zelo de presunção, obras de abominação em ruach de prostituição, e caminhos de impureza em serviço de impureza </span><span class="vs" id="vIV-11" data-ref="IV,11" data-rl="1QS IV,11" data-e="linha-IV-11"><span class="v">11</span>e língua de insultos, cegueira de olhos e peso de ouvido, dureza de nuca e peso de coração, para andar em todos os caminhos de escuridão e astúcia de maldade. E a visitação de </span><span class="vs" id="vIV-12" data-ref="IV,12" data-rl="1QS IV,12" data-e="linha-IV-12"><span class="v">12</span>todos os que andam nela <span class="a" title="acrescentado ou reconstruído">será</span> para abundância de aflições, pela mão de todos os mensageiros de destruição, para cova de eternidade, na ira da indignação de Deus de vinganças para terrores perpétuos e vergonha de </span><span class="vs" id="vIV-13" data-ref="IV,13" data-rl="1QS IV,13" data-e="linha-IV-13"><span class="v">13</span>perpetuidade, com humilhação de aniquilamento em fogo de escuridões; e todos os seus períodos, por suas gerações, <span class="a" title="acrescentado ou reconstruído">serão</span> em luto, dor e mal de amarguras, em existências de escuridão <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, até </span><span class="vs" id="vIV-14" data-ref="IV,14" data-rl="1QS IV,14" data-e="linha-IV-14"><span class="v">14</span>acabarem-se, sem remanescente nem escape para eles. </span></p>
+<p class="par"><span class="vs" id="vIV-15" data-ref="IV,15" data-rl="1QS IV,15" data-e="linha-IV-15"><span class="v">15</span>Nestas <span class="a" title="acrescentado ou reconstruído">estão</span> as gerações de todos os filhos de homem, e nas divisões delas herdarão todas as suas hostes por suas gerações, e nos caminhos delas andarão. E toda atividade de </span><span class="vs" id="vIV-16" data-ref="IV,16" data-rl="1QS IV,16" data-e="linha-IV-16"><span class="v">16</span>suas obras <span class="a" title="acrescentado ou reconstruído">estará</span> nas divisões delas, conforme a herança de cada homem, entre muito e pouco, por todos os períodos de eternidade. Pois Deus as pôs uma ao lado da outra <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> até o fim </span><span class="vs" id="vIV-17" data-ref="IV,17" data-rl="1QS IV,17" data-e="linha-IV-17"><span class="v">17</span>último e pôs inimizade perpétua entre as divisões deles. Abominação para a verdade <span class="a" title="acrescentado ou reconstruído">são</span> as ações de injustiça, e abominação para a injustiça <span class="a" title="acrescentado ou reconstruído">são</span> todos os caminhos de verdade, e zelo de </span><span class="vs" id="vIV-18" data-ref="IV,18" data-rl="1QS IV,18" data-e="linha-IV-18"><span class="v">18</span>disputa sobre todos os juízos delas, pois não andarão juntas. E Deus, nos mistérios de seu entendimento e na sabedoria de sua glória, fixou um fim para existir injustiça; e no tempo de </span><span class="vs" id="vIV-19" data-ref="IV,19" data-rl="1QS IV,19" data-e="linha-IV-19"><span class="v">19</span>visitação a destruirá para sempre. E então sairá para sempre <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> a verdade do mundo, pois se revolvera nos caminhos de perversidade, no domínio de injustiça, até </span><span class="vs" id="vIV-20" data-ref="IV,20" data-rl="1QS IV,20" data-e="linha-IV-20"><span class="v">20</span>o tempo do juízo determinado. E então Deus purificará, por sua verdade, todas as obras de homem; refinará para si <span class="a" title="acrescentado ou reconstruído">homens</span> dentre os filhos de homem <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, para fazer cessar toda ruach de injustiça do interior <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> de </span><span class="vs" id="vIV-21" data-ref="IV,21" data-rl="1QS IV,21" data-e="linha-IV-21"><span class="v">21</span>sua carne e purificá-lo por ruach de santidade de todas as ações de perversidade; e aspergirá sobre ele ruach de verdade como águas de impureza, <span class="a" title="acrescentado ou reconstruído">purificando-o</span> de todas as abominações de mentira e do revolver-se </span><span class="vs" id="vIV-22" data-ref="IV,22" data-rl="1QS IV,22" data-e="linha-IV-22"><span class="v">22</span>em ruach de impureza, para dar entendimento aos retos no conhecimento do Altíssimo<span class="orig"> (Elyon, עליון)</span> e <span class="a" title="acrescentado ou reconstruído">na</span> sabedoria dos filhos dos céus<span class="orig"> (shamayim, שמים)</span>, para dar entendimento aos íntegros de caminho, pois neles escolheu Deus para aliança de eternidade. </span><span class="vs" id="vIV-23" data-ref="IV,23" data-rl="1QS IV,23" data-e="linha-IV-23"><span class="v">23</span>E para eles <span class="a" title="acrescentado ou reconstruído">será</span> toda glória do ser humano <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, e não <span class="a" title="acrescentado ou reconstruído">haverá</span> injustiça; e <span class="a" title="acrescentado ou reconstruído">isso</span> será para vergonha de todas as obras de engano. Até agora disputam as ruchot<span class="orig"> (רוחי, "sopros, espíritos")</span> de verdade e injustiça no coração de homem. </span><span class="vs" id="vIV-24" data-ref="IV,24" data-rl="1QS IV,24" data-e="linha-IV-24"><span class="v">24</span>Andarão <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> em sabedoria e insensatez; e conforme a herança de cada homem na verdade, será justo e assim odiará injustiça. E conforme sua herança no lote de injustiça, será perverso nele e assim </span><span class="vs" id="vIV-25" data-ref="IV,25" data-rl="1QS IV,25" data-e="linha-IV-25"><span class="v">25</span>abominará verdade. Pois uma ao lado da outra <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> as pôs Deus, até o fim determinado e fazer <span class="a" title="acrescentado ou reconstruído">algo</span> novo. E ele conhece a atividade das ações delas por todos os períodos de </span><span class="vs" id="vIV-26" data-ref="IV,26" data-rl="1QS IV,26" data-e="linha-IV-26"><span class="v">26</span><span class="a" title="acrescentado ou reconstruído">eternidade</span> e as deu por herança aos filhos de homem, para conhecer bem <span class="a" title="acrescentado ou reconstruído">e mal</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> <span class="a" title="acrescentado ou reconstruído">e</span> <span class="a" title="acrescentado ou reconstruído">fazer cair</span> lotes para todo vivente conforme sua ruach, <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> <span class="a" title="acrescentado ou reconstruído">até o tempo da</span> visitação. </span></p>
+</section>
+<section class="cap" id="cV" data-titulo="Coluna V"><h2 class="titulo"><small>Coluna</small><span>V</span></h2>
+<p class="par"><span class="vs" id="vV-1" data-ref="V,1" data-rl="1QS V,1" data-e="linha-V-1"><span class="v">1</span>E esta <span class="a" title="acrescentado ou reconstruído">é</span> a regra para os homens da comunidade, os que se dispõem a voltar de todo mal e apegar-se a tudo que ordenou para sua vontade, a separar-se da congregação de </span><span class="vs" id="vV-2" data-ref="V,2" data-rl="1QS V,2" data-e="linha-V-2"><span class="v">2</span>homens da injustiça, para ser comunidade na instrução e nos bens, e reconduzidos <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> conforme a palavra dos filhos de Zadoque<span class="orig"> (Tsadoq, צדוק)</span>, os sacerdotes guardiões da aliança, e conforme a palavra da maioria dos homens da </span><span class="vs" id="vV-3" data-ref="V,3" data-rl="1QS V,3" data-e="linha-V-3"><span class="v">3</span>comunidade, os que se firmam na aliança. Conforme a palavra deles sairá a determinação do lote para todo assunto de instrução e de bens e de juízo, para praticar verdade em conjunto e humildade, </span><span class="vs" id="vV-4" data-ref="V,4" data-rl="1QS V,4" data-e="linha-V-4"><span class="v">4</span>justiça e juízo e amor de bondade e andar com humildade em todos os caminhos deles; que nenhum homem ande na obstinação de seu coração, para desviar-se seguindo seu coração </span><span class="vs" id="vV-5" data-ref="V,5" data-rl="1QS V,5" data-e="linha-V-5"><span class="v">5</span>e seus olhos e o pensamento de sua disposição, <span class="a" title="acrescentado ou reconstruído">mas</span> para circuncidar em conjunto o prepúcio da disposição e a nuca dura, para fundar fundamento de verdade para Israel<span class="orig"> (Yisrael, ישראל)</span>, como comunidade de aliança </span><span class="vs" id="vV-6" data-ref="V,6" data-rl="1QS V,6" data-e="linha-V-6"><span class="v">6</span>perpétua, para expiar por todos os que se dispõem à santidade em Aarão<span class="orig"> (Aharon, אהרון)</span>, e pela casa da verdade em Israel, e os que se juntam a eles na comunidade, e para disputa e juízo, </span><span class="vs" id="vV-7" data-ref="V,7" data-rl="1QS V,7" data-e="linha-V-7"><span class="v">7</span>para declarar culpados todos os que transgridem estatuto. Esta <span class="a" title="acrescentado ou reconstruído">é</span> a ordenação de seus caminhos, conforme todos estes estatutos, ao reunirem-se na comunidade. Todo aquele que vem ao conselho da comunidade </span><span class="vs" id="vV-8" data-ref="V,8" data-rl="1QS V,8" data-e="linha-V-8"><span class="v">8</span>entrará na aliança de Deus<span class="orig"> (El, אל)</span>, aos olhos de todos os que se dispõem, e firmará sobre sua alma, em juramento de obrigação, voltar à instrução de Moisés<span class="orig"> (Mosheh, מושה)</span> conforme tudo que ordenou com todo </span><span class="vs" id="vV-9" data-ref="V,9" data-rl="1QS V,9" data-e="linha-V-9"><span class="v">9</span>coração e com toda alma, quanto a tudo que foi revelado dela aos filhos de Zadoque, os sacerdotes guardiões da aliança e os que buscam sua vontade, e à maioria dos homens da aliança deles, </span><span class="vs" id="vV-10" data-ref="V,10" data-rl="1QS V,10" data-e="linha-V-10"><span class="v">10</span>os que se dispõem em conjunto para sua verdade e para andar em sua vontade. E o que firmará na aliança sobre sua alma <span class="a" title="acrescentado ou reconstruído">será</span> separar-se de todos os homens da injustiça, os que andam </span><span class="vs" id="vV-11" data-ref="V,11" data-rl="1QS V,11" data-e="linha-V-11"><span class="v">11</span>no caminho de perversidade, pois não foram contados em sua aliança, pois não buscaram e não o procuraram em seus estatutos para conhecer as coisas ocultas, nas quais erraram </span><span class="vs" id="vV-12" data-ref="V,12" data-rl="1QS V,12" data-e="linha-V-12"><span class="v">12</span>para culpa, e <span class="a" title="acrescentado ou reconstruído">quanto às</span> reveladas, agiram com mão elevada, para levantar ira para juízo e vingar vingança pelas maldições da aliança, para executar neles juízos </span><span class="vs" id="vV-13" data-ref="V,13" data-rl="1QS V,13" data-e="linha-V-13"><span class="v">13</span>grandes, para destruição perpétua, sem remanescente. Não entre nas águas para tocar na pureza <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> dos homens de santidade, pois não se purificarão </span><span class="vs" id="vV-14" data-ref="V,14" data-rl="1QS V,14" data-e="linha-V-14"><span class="v">14</span>a menos que tenham voltado de sua maldade, pois <span class="a" title="acrescentado ou reconstruído">é</span> impuro entre todos os que transgridem sua palavra. E que não se una a ele em seu serviço e em seus bens, para que não lhe faça carregar </span><span class="vs" id="vV-15" data-ref="V,15" data-rl="1QS V,15" data-e="linha-V-15"><span class="v">15</span>iniquidade de culpa, pois se afastará dele em todo assunto, pois assim está escrito: De toda palavra de mentira te afastarás. E que nenhum homem dos homens da </span><span class="vs" id="vV-16" data-ref="V,16" data-rl="1QS V,16" data-e="linha-V-16"><span class="v">16</span>comunidade se volte conforme a palavra deles para qualquer instrução e juízo, e que não coma nada dos bens deles, e não beba, e não tome de sua mão coisa alguma </span><span class="vs" id="vV-17" data-ref="V,17" data-rl="1QS V,17" data-e="linha-V-17"><span class="v">17</span>que não seja mediante preço, conforme está escrito: Afastai-vos do ser humano, cujo sopro <span class="a" title="acrescentado ou reconstruído">está</span> em sua narina, pois por que <span class="a" title="acrescentado ou reconstruído">valor</span> é ele considerado? Pois </span><span class="vs" id="vV-18" data-ref="V,18" data-rl="1QS V,18" data-e="linha-V-18"><span class="v">18</span>todos os que não foram contados em sua aliança, <span class="a" title="acrescentado ou reconstruído">é preciso</span> separar a eles e a tudo que lhes pertence. E não se apoie homem de santidade em todas as obras de </span><span class="vs" id="vV-19" data-ref="V,19" data-rl="1QS V,19" data-e="linha-V-19"><span class="v">19</span>vapor, pois vapor <span class="a" title="acrescentado ou reconstruído">são</span> todos os que não conheceram sua aliança. E todos os que desprezam sua palavra eliminará do mundo, e todas as obras deles <span class="a" title="acrescentado ou reconstruído">são</span> para impureza </span><span class="vs" id="vV-20" data-ref="V,20" data-rl="1QS V,20" data-e="linha-V-20"><span class="v">20</span>diante dele, e <span class="a" title="acrescentado ou reconstruído">é</span> impuro em todos os bens deles <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>. E quando entrar na aliança para cumprir todos estes estatutos, para unir-se à congregação de santidade, examinarão </span><span class="vs" id="vV-21" data-ref="V,21" data-rl="1QS V,21" data-e="linha-V-21"><span class="v">21</span>a ruach<span class="orig"> (רוח, "sopro, espírito")</span> deles <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> na comunidade, entre cada homem e seu próximo, conforme seu entendimento e suas obras na instrução, segundo a palavra dos filhos de Aarão, os que se dispõem na comunidade a firmar </span><span class="vs" id="vV-22" data-ref="V,22" data-rl="1QS V,22" data-e="linha-V-22"><span class="v">22</span>sua aliança e verificar todos os seus estatutos que ordenou praticar, e conforme a palavra da maioria de Israel, os que se dispõem a voltar na comunidade à sua aliança. </span><span class="vs" id="vV-23" data-ref="V,23" data-rl="1QS V,23" data-e="linha-V-23"><span class="v">23</span>E os registrará em ordem, cada homem diante de seu próximo, conforme seu entendimento e suas obras, para que todos obedeçam, cada homem ao seu próximo, o pequeno ao grande, e para haver </span><span class="vs" id="vV-24" data-ref="V,24" data-rl="1QS V,24" data-e="linha-V-24"><span class="v">24</span>exame deles <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> quanto à sua ruach e às suas obras, ano a ano, para elevar cada homem conforme seu entendimento e a integridade de seu caminho, e fazê-lo recuar conforme sua perversão; repreender </span><span class="vs" id="vV-25" data-ref="V,25" data-rl="1QS V,25" data-e="linha-V-25"><span class="v">25</span>cada homem seu próximo com verdade e humildade e amor de bondade para com o homem. Não fale <span class="a" title="acrescentado ou reconstruído">a seu irmão</span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> em ira ou em queixa </span><span class="vs" id="vV-26" data-ref="V,26" data-rl="1QS V,26" data-e="linha-V-26"><span class="v">26</span>ou com nuca <span class="a" title="acrescentado ou reconstruído">dura ou com zelo de</span> ruach de perversidade, e não o odeie <span class="a" title="acrescentado ou reconstruído">no prepúcio</span> de seu coração, pois no dia o repreenderá, e não </span></p>
+</section>
+<section class="cap" id="cVI" data-titulo="Coluna VI"><h2 class="titulo"><small>Coluna</small><span>VI</span></h2>
+<p class="par"><span class="vs" id="vVI-1" data-ref="VI,1" data-rl="1QS VI,1" data-e="linha-VI-1"><span class="v">1</span>carregará culpa por causa dele. E também nenhum homem apresentará contra seu companheiro um assunto diante dos muitos que não <span class="a" title="acrescentado ou reconstruído">tenha levado</span> em repreensão diante de testemunhas. Por estas </span><span class="vs" id="vVI-2" data-ref="VI,2" data-rl="1QS VI,2" data-e="linha-VI-2"><span class="v">2</span>se conduzirão em todas as suas habitações, todos os que se encontram, cada homem com seu companheiro. E obedecerão, o menor ao maior, quanto ao trabalho e ao dinheiro. E juntos comerão, </span><span class="vs" id="vVI-3" data-ref="VI,3" data-rl="1QS VI,3" data-e="linha-VI-3"><span class="v">3</span>e juntos bendirão, e juntos deliberarão. E em todo lugar onde houver dez homens do conselho da comunidade, não se afastará deles um homem </span><span class="vs" id="vVI-4" data-ref="VI,4" data-rl="1QS VI,4" data-e="linha-VI-4"><span class="v">4</span>sacerdote. E se sentarão diante dele, cada homem segundo sua posição, e assim serão consultados para seu conselho sobre todo assunto. E quando dispuserem a mesa para comer ou o mosto </span><span class="vs" id="vVI-5" data-ref="VI,5" data-rl="1QS VI,5" data-e="linha-VI-5"><span class="v">5</span>para beber, o sacerdote estenderá sua mão primeiro para bendizer a primeira porção do pão, ou o mosto para beber, o sacerdote estenderá sua mão primeiro </span><span class="vs" id="vVI-6" data-ref="VI,6" data-rl="1QS VI,6" data-e="linha-VI-6"><span class="v">6</span>para bendizer a primeira porção do pão e o mosto. E não faltará, no lugar onde estiverem os dez, um homem que investigue a instrução de dia e de noite, </span><span class="vs" id="vVI-7" data-ref="VI,7" data-rl="1QS VI,7" data-e="linha-VI-7"><span class="v">7</span>continuamente, por turnos <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, um homem em lugar de seu companheiro. E os muitos velarão juntos a terça parte de todas as noites do ano, para ler no livro e investigar o juízo </span><span class="vs" id="vVI-8" data-ref="VI,8" data-rl="1QS VI,8" data-e="linha-VI-8"><span class="v">8</span>e bendizer juntos. E esta é a regra para a sessão dos muitos, cada homem em sua posição. Os sacerdotes se sentarão primeiro, e os anciãos em segundo, e o restante </span><span class="vs" id="vVI-9" data-ref="VI,9" data-rl="1QS VI,9" data-e="linha-VI-9"><span class="v">9</span>de todo o povo se sentará, cada homem em sua posição. E assim serão consultados para o juízo e para todo conselho e assunto que houver para os muitos, para cada homem apresentar seu conhecimento </span><span class="vs" id="vVI-10" data-ref="VI,10" data-rl="1QS VI,10" data-e="linha-VI-10"><span class="v">10</span>ao conselho da comunidade. Nenhum homem falará durante as palavras de seu companheiro, antes que seu irmão termine de falar. E também não falará antes <span class="a" title="acrescentado ou reconstruído">daquele</span> cuja posição <span class="a" title="acrescentado ou reconstruído">está</span> registrada </span><span class="vs" id="vVI-11" data-ref="VI,11" data-rl="1QS VI,11" data-e="linha-VI-11"><span class="v">11</span>diante dele. O homem consultado falará em sua vez. E, na sessão dos muitos, nenhum homem falará qualquer coisa que não <span class="a" title="acrescentado ou reconstruído">seja</span> do desejo dos muitos, salvo <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> o homem, </span><span class="vs" id="vVI-12" data-ref="VI,12" data-rl="1QS VI,12" data-e="linha-VI-12"><span class="v">12</span>o mevaqqer<span class="orig"> (מבקר, o que examina)</span>, sobre os muitos. E qualquer homem que tenha um assunto para dizer aos muitos, que não <span class="a" title="acrescentado ou reconstruído">esteja</span> na posição do homem que consulta o conselho </span><span class="vs" id="vVI-13" data-ref="VI,13" data-rl="1QS VI,13" data-e="linha-VI-13"><span class="v">13</span>da comunidade, o homem se porá sobre seus pés e dirá: Tenho um assunto para dizer aos muitos. Se lhe disserem, falará. E todo o que se dispõe, de Israel<span class="orig"> (Yisrael, ישראל)</span>, </span><span class="vs" id="vVI-14" data-ref="VI,14" data-rl="1QS VI,14" data-e="linha-VI-14"><span class="v">14</span>a acrescentar-se ao conselho da comunidade, o homem encarregado à frente dos muitos o examinará quanto ao seu entendimento e às suas ações. E, se alcançar a disciplina, o introduzirá </span><span class="vs" id="vVI-15" data-ref="VI,15" data-rl="1QS VI,15" data-e="linha-VI-15"><span class="v">15</span>na aliança, para voltar à verdade e afastar-se de toda injustiça. E o instruirá em todos os juízos da comunidade. E depois, quando vier apresentar-se diante dos muitos, serão consultados </span><span class="vs" id="vVI-16" data-ref="VI,16" data-rl="1QS VI,16" data-e="linha-VI-16"><span class="v">16</span>todos acerca de seus assuntos. E, conforme sair o lote segundo o conselho dos muitos, será aproximado ou afastado. E, ao ser aproximado do conselho da comunidade, não tocará a pureza <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> </span><span class="vs" id="vVI-17" data-ref="VI,17" data-rl="1QS VI,17" data-e="linha-VI-17"><span class="v">17</span>dos muitos até que <span class="a" title="acrescentado ou reconstruído">o encarregado</span> o examine quanto à sua ruach<span class="orig"> (רוח, espírito)</span> e à sua ação, até completar para ele um ano inteiro. E também ele não se misturará aos bens dos muitos. </span><span class="vs" id="vVI-18" data-ref="VI,18" data-rl="1QS VI,18" data-e="linha-VI-18"><span class="v">18</span>E, ao completar para ele um ano dentro da comunidade, os muitos serão consultados acerca de seus assuntos, segundo seu entendimento e suas ações na instrução. E, se lhe sair o lote </span><span class="vs" id="vVI-19" data-ref="VI,19" data-rl="1QS VI,19" data-e="linha-VI-19"><span class="v">19</span>para aproximar-se do conselho reservado da comunidade, conforme a palavra dos sacerdotes e da maioria dos homens de sua aliança, apresentarão também seus bens e seu trabalho à mão do homem, </span><span class="vs" id="vVI-20" data-ref="VI,20" data-rl="1QS VI,20" data-e="linha-VI-20"><span class="v">20</span>o mevaqqer sobre o trabalho dos muitos, e <span class="a" title="acrescentado ou reconstruído">ele</span> o registrará em uma conta sob sua mão, mas não o gastará para os muitos. Não tocará a bebida dos muitos até </span><span class="vs" id="vVI-21" data-ref="VI,21" data-rl="1QS VI,21" data-e="linha-VI-21"><span class="v">21</span>completar para ele um segundo ano entre os homens da comunidade. E, ao completar para ele o segundo ano, <span class="a" title="acrescentado ou reconstruído">o encarregado</span> o avaliará conforme a palavra dos muitos. E, se lhe sair </span><span class="vs" id="vVI-22" data-ref="VI,22" data-rl="1QS VI,22" data-e="linha-VI-22"><span class="v">22</span>o lote para aproximá-lo da comunidade, <span class="a" title="acrescentado ou reconstruído">o encarregado</span> o registrará na ordenação de sua posição entre seus irmãos, para a instrução, para o juízo e para a pureza, e para misturar seus bens. E seu conselho será </span><span class="vs" id="vVI-23" data-ref="VI,23" data-rl="1QS VI,23" data-e="linha-VI-23"><span class="v">23</span>para a comunidade, e seu juízo. </span></p>
+<p class="par"><span class="vs" id="vVI-24" data-ref="VI,24" data-rl="1QS VI,24" data-e="linha-VI-24"><span class="v">24</span>E estes são os juízos pelos quais julgarão na investigação da comunidade <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, conforme os assuntos. Se for encontrado entre eles um homem que minta </span><span class="vs" id="vVI-25" data-ref="VI,25" data-rl="1QS VI,25" data-e="linha-VI-25"><span class="v">25</span>acerca de bens, sabendo, <span class="a" title="acrescentado ou reconstruído">o encarregado</span> o separará da pureza <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> dos muitos por um ano, e será penalizado em um quarto de seu pão. E aquele que responder ao </span><span class="vs" id="vVI-26" data-ref="VI,26" data-rl="1QS VI,26" data-e="linha-VI-26"><span class="v">26</span>seu companheiro com dureza de nuca, falar com impaciência para desfazer o fundamento <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> de seu próximo, rebelando-se <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> contra a palavra de seu companheiro registrado antes dele, </span><span class="vs" id="vVI-27" data-ref="VI,27" data-rl="1QS VI,27" data-e="linha-VI-27"><span class="v">27</span><span class="a" title="acrescentado ou reconstruído">e</span> sua mão trouxer salvação para ele <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, será penalizado por <span class="a" title="acrescentado ou reconstruído">um</span> ano <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> <span class="a" title="acrescentado ou reconstruído">e a</span>quele que mencionar uma palavra pelo nome honrado acima de todo o <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+</section>
+<section class="cap" id="cVII" data-titulo="Coluna VII"><h2 class="titulo"><small>Coluna</small><span>VII</span></h2>
+<p class="par"><span class="vs" id="vVII-1" data-ref="VII,1" data-rl="1QS VII,1" data-e="linha-VII-1"><span class="v">1</span>e se amaldiçoar, ou por terror diante da aflição <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, ou por qualquer assunto seu, <span class="a" title="acrescentado ou reconstruído">enquanto</span> ele lê no livro ou bendiz, <span class="a" title="acrescentado ou reconstruído">o encarregado</span> o separará, </span><span class="vs" id="vVII-2" data-ref="VII,2" data-rl="1QS VII,2" data-e="linha-VII-2"><span class="v">2</span>e não voltará mais ao conselho da comunidade. E, se falar com cólera contra um dos sacerdotes registrados no livro, será penalizado por um </span><span class="vs" id="vVII-3" data-ref="VII,3" data-rl="1QS VII,3" data-e="linha-VII-3"><span class="v">3</span>ano, e separado por sua pessoa <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> da pureza <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> dos muitos. E, se falar por inadvertência, será penalizado por seis meses. E aquele que negar, sabendo, </span><span class="vs" id="vVII-4" data-ref="VII,4" data-rl="1QS VII,4" data-e="linha-VII-4"><span class="v">4</span>será penalizado por seis meses. E o homem que gritar <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> contra seu companheiro sem juízo, conscientemente, será penalizado por um </span><span class="vs" id="vVII-5" data-ref="VII,5" data-rl="1QS VII,5" data-e="linha-VII-5"><span class="v">5</span>ano e separado. E aquele que falar com seu companheiro com altivez <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, ou praticar engano, sabendo, será penalizado por seis meses. E se </span></p>
+<p class="par"><span class="vs" id="vVII-6" data-ref="VII,6" data-rl="1QS VII,6" data-e="linha-VII-6"><span class="v">6</span>contra seu companheiro agir com engano <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, será penalizado por três meses. E, se agir com engano <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> nos bens da comunidade, fazendo-os perder, os restituirá </span></p>
+<p class="par"><span class="vs" id="vVII-7" data-ref="VII,7" data-rl="1QS VII,7" data-e="linha-VII-7"><span class="v">7</span>pelo seu montante <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>. </span></p>
+<p class="par"><span class="vs" id="vVII-7a" data-ref="VII,7a" data-rl="1QS VII,7a" data-e="linha-VII-7a"><span class="v">7a</span><span class="a" title="acrescentado ou reconstruído">espaço sem texto</span> </span></p>
+<p class="par"><span class="vs" id="vVII-7b" data-ref="VII,7b" data-rl="1QS VII,7b" data-e="linha-VII-7b"><span class="v">7b</span><span class="a" title="acrescentado ou reconstruído">espaço sem texto</span> </span></p>
+<p class="par"><span class="vs" id="vVII-8" data-ref="VII,8" data-rl="1QS VII,8" data-e="linha-VII-8"><span class="v">8</span>E, se sua mão não alcançar para restituí-los, será penalizado por sessenta dias. E aquele que guardar rancor contra seu companheiro sem juízo será penalizado por um ano. </span><span class="vs" id="vVII-9" data-ref="VII,9" data-rl="1QS VII,9" data-e="linha-VII-9"><span class="v">9</span>E assim <span class="a" title="acrescentado ou reconstruído">será</span> para quem se vingar por si mesmo de qualquer assunto. E aquele que falar com sua boca uma palavra vil: três meses. E para quem falar durante as palavras de seu companheiro: </span><span class="vs" id="vVII-10" data-ref="VII,10" data-rl="1QS VII,10" data-e="linha-VII-10"><span class="v">10</span>dez dias. E aquele que se deitar e dormir na sessão dos muitos: trinta dias. E assim para o homem que se afastar na sessão dos muitos </span><span class="vs" id="vVII-11" data-ref="VII,11" data-rl="1QS VII,11" data-e="linha-VII-11"><span class="v">11</span>sem consentimento; e o que cochilar <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> até três vezes em uma só sessão será penalizado por dez dias. E, se o levantarem </span></p>
+<p class="par"><span class="vs" id="vVII-12" data-ref="VII,12" data-rl="1QS VII,12" data-e="linha-VII-12"><span class="v">12</span>e <span class="a" title="acrescentado ou reconstruído">ele</span> se afastar, será penalizado por trinta dias. E aquele que andar nu diante de seu companheiro, sem estar gravemente enfermo, será penalizado por seis meses. </span><span class="vs" id="vVII-13" data-ref="VII,13" data-rl="1QS VII,13" data-e="linha-VII-13"><span class="v">13</span>E o homem que cuspir para dentro da sessão dos muitos será penalizado por trinta dias. E aquele que tirar sua mão de debaixo de sua roupa, e ele <span class="a" title="acrescentado ou reconstruído">estiver</span> </span><span class="vs" id="vVII-14" data-ref="VII,14" data-rl="1QS VII,14" data-e="linha-VII-14"><span class="v">14</span>com roupas esfarrapadas <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, e sua nudez for vista, será penalizado por trinta dias. E aquele que rir com insensatez, fazendo sua voz ser ouvida, será penalizado por trinta </span><span class="vs" id="vVII-15" data-ref="VII,15" data-rl="1QS VII,15" data-e="linha-VII-15"><span class="v">15</span>dias. E aquele que tirar sua mão esquerda para gesticular <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> com ela será penalizado por dez dias. E o homem que andar em maledicência contra seu companheiro, </span><span class="vs" id="vVII-16" data-ref="VII,16" data-rl="1QS VII,16" data-e="linha-VII-16"><span class="v">16</span><span class="a" title="acrescentado ou reconstruído">o encarregado</span> o separará por um ano da pureza <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> dos muitos, e será penalizado. E o homem que andar em maledicência contra os muitos: <span class="a" title="acrescentado ou reconstruído">é</span> para expulsar de entre eles </span><span class="vs" id="vVII-17" data-ref="VII,17" data-rl="1QS VII,17" data-e="linha-VII-17"><span class="v">17</span>e não voltará mais. E o homem que murmurar contra o fundamento <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> da comunidade, <span class="a" title="acrescentado ou reconstruído">o encarregado</span> o expulsará e não voltará. E, se murmurar contra seu companheiro </span><span class="vs" id="vVII-18" data-ref="VII,18" data-rl="1QS VII,18" data-e="linha-VII-18"><span class="v">18</span>sem juízo, será penalizado por seis meses. E o homem cuja ruach<span class="orig"> (רוח, espírito)</span> se abalar do fundamento da comunidade, para trair a verdade </span><span class="vs" id="vVII-19" data-ref="VII,19" data-rl="1QS VII,19" data-e="linha-VII-19"><span class="v">19</span>e andar na obstinação de seu coração, se voltar, será penalizado por dois anos. No primeiro <span class="a" title="acrescentado ou reconstruído">ano</span> não tocará a pureza <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> dos muitos. </span></p>
+<p class="par"><span class="vs" id="vVII-20" data-ref="VII,20" data-rl="1QS VII,20" data-e="linha-VII-20"><span class="v">20</span>E no segundo <span class="a" title="acrescentado ou reconstruído">ano</span> não tocará a bebida dos muitos, e se sentará depois de todos os homens da comunidade. E, ao completar </span><span class="vs" id="vVII-21" data-ref="VII,21" data-rl="1QS VII,21" data-e="linha-VII-21"><span class="v">21</span>para ele dois anos de dias, os muitos serão consultados acerca de seus assuntos. E, se o aproximarem, será registrado em sua posição, e depois será consultado para o juízo. </span><span class="vs" id="vVII-22" data-ref="VII,22" data-rl="1QS VII,22" data-e="linha-VII-22"><span class="v">22</span>E todo homem que estiver no conselho da comunidade ao completar dez anos <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, </span></p>
+<p class="par"><span class="vs" id="vVII-23" data-ref="VII,23" data-rl="1QS VII,23" data-e="linha-VII-23"><span class="v">23</span>e cuja ruach se voltar para trair a comunidade, e sair de diante </span></p>
+<p class="par"><span class="vs" id="vVII-24" data-ref="VII,24" data-rl="1QS VII,24" data-e="linha-VII-24"><span class="v">24</span>dos muitos para andar na obstinação de seu coração, não voltará mais ao conselho da comunidade. E um homem dentre os homens da comuni<span class="a" title="acrescentado ou reconstruído">dade</span> <span class="a" title="acrescentado ou reconstruído">q</span>ue se misturar </span><span class="vs" id="vVII-25" data-ref="VII,25" data-rl="1QS VII,25" data-e="linha-VII-25"><span class="v">25</span>com ele na sua pureza <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> ou nos seus bens, <span class="a" title="acrescentado ou reconstruído">que</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> os muitos, seu juízo será como o dele, para expul<span class="a" title="acrescentado ou reconstruído">sá-lo</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+</section>
+<section class="cap" id="cVIII" data-titulo="Coluna VIII"><h2 class="titulo"><small>Coluna</small><span>VIII</span></h2>
+<p class="par"><span class="vs" id="vVIII-1" data-ref="VIII,1" data-rl="1QS VIII,1" data-e="linha-VIII-1"><span class="v">1</span>No conselho da comunidade, <span class="a" title="acrescentado ou reconstruído">haverá</span> doze homens e três sacerdotes, íntegros em tudo o que foi revelado de toda </span><span class="vs" id="vVIII-2" data-ref="VIII,2" data-rl="1QS VIII,2" data-e="linha-VIII-2"><span class="v">2</span>a instrução, para fazer verdade, justiça e juízo, e <span class="a" title="acrescentado ou reconstruído">ter</span> amor de bondade, e andar humildemente, cada homem com seu companheiro <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>; </span><span class="vs" id="vVIII-3" data-ref="VIII,3" data-rl="1QS VIII,3" data-e="linha-VIII-3"><span class="v">3</span>para guardar fidelidade na terra, com disposição firme e ruach<span class="orig"> (רוח, espírito)</span> quebrantada, e satisfazer a culpa <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> pelos que fazem juízo <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> </span><span class="vs" id="vVIII-4" data-ref="VIII,4" data-rl="1QS VIII,4" data-e="linha-VIII-4"><span class="v">4</span>e aflição de crisol, e andar com todos na medida da verdade e na ordenação do tempo. Quando estes existirem em Israel<span class="orig"> (Yisrael, ישראל)</span>, </span><span class="vs" id="vVIII-5" data-ref="VIII,5" data-rl="1QS VIII,5" data-e="linha-VIII-5"><span class="v">5</span>será estabelecido o conselho da comunidade na verdade, como plantação eterna, casa de santidade para Israel e fundamento <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> de santidade </span><span class="vs" id="vVIII-6" data-ref="VIII,6" data-rl="1QS VIII,6" data-e="linha-VIII-6"><span class="v">6</span>de santidades para Aarão<span class="orig"> (Aharon, אהרון)</span>, testemunhas de verdade para o juízo e escolhidos da vontade <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, para expiar pela terra e devolver </span><span class="vs" id="vVIII-7" data-ref="VIII,7" data-rl="1QS VIII,7" data-e="linha-VIII-7"><span class="v">7</span>aos perversos sua retribuição. Ela <span class="a" title="acrescentado ou reconstruído">será</span> uma muralha de prova <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, uma esquina preciosa. Não </span></p>
+<p class="par"><span class="vs" id="vVIII-8" data-ref="VIII,8" data-rl="1QS VIII,8" data-e="linha-VIII-8"><span class="v">8</span>tremerão seus fundamentos, e não se apressarão <span class="a" title="acrescentado ou reconstruído">a sair</span> de seu lugar <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>. Morada de santidade de santidades </span><span class="vs" id="vVIII-9" data-ref="VIII,9" data-rl="1QS VIII,9" data-e="linha-VIII-9"><span class="v">9</span>para Aarão, em conhecimento <span class="a" title="acrescentado ou reconstruído">eterno</span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, para uma aliança de juízo e para oferecer aroma agradável; e casa de integridade e verdade em Israel, </span><span class="vs" id="vVIII-10" data-ref="VIII,10" data-rl="1QS VIII,10" data-e="linha-VIII-10"><span class="v">10</span>para estabelecer uma aliança por estatutos eternos. E serão para aceitação, para expiar pela terra e decidir o juízo da perversidade, e não <span class="a" title="acrescentado ou reconstruído">haverá</span> injustiça. Quando estes forem estabelecidos no fundamento da comunidade por dois anos de dias, com integridade de caminho, </span><span class="vs" id="vVIII-11" data-ref="VIII,11" data-rl="1QS VIII,11" data-e="linha-VIII-11"><span class="v">11</span>serão separados <span class="a" title="acrescentado ou reconstruído">como</span> santidade no meio do conselho dos homens da comunidade. E toda palavra escondida de Israel e encontrada <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> pelo homem </span><span class="vs" id="vVIII-12" data-ref="VIII,12" data-rl="1QS VIII,12" data-e="linha-VIII-12"><span class="v">12</span>que pesquisa, que ele não a esconda destes por temor de uma ruach que recua <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>. E, quando estes se tornarem comunidade em Israel, </span><span class="vs" id="vVIII-13" data-ref="VIII,13" data-rl="1QS VIII,13" data-e="linha-VIII-13"><span class="v">13</span>nestas ordenações, serão separados do meio da morada dos <span class="a" title="acrescentado ou reconstruído">homens</span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> da injustiça, para ir ao deserto, para desimpedir ali o caminho dele <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, </span><span class="vs" id="vVIII-14" data-ref="VIII,14" data-rl="1QS VIII,14" data-e="linha-VIII-14"><span class="v">14</span>como está escrito:<br>No deserto, desimpedi o caminho do <span class="vl">Senhor</span><span class="orig"> (YHWH, no rolo, quatro pontos)</span>;<br>endireitai na estepe uma estrada para nosso Deus<span class="orig"> (Elohim, אלוהינו)</span>. </span><span class="vs" id="vVIII-15" data-ref="VIII,15" data-rl="1QS VIII,15" data-e="linha-VIII-15"><span class="v">15</span>Esse <span class="a" title="acrescentado ou reconstruído">é</span> o estudo da instrução <span class="a" title="acrescentado ou reconstruído">que</span> ordenou por mão de Moisés<span class="orig"> (Mosheh, מושה)</span>, para fazer conforme tudo o que foi revelado, tempo a tempo, </span><span class="vs" id="vVIII-16" data-ref="VIII,16" data-rl="1QS VIII,16" data-e="linha-VIII-16"><span class="v">16</span>e conforme revelaram os profetas por sua ruach de santidade. E todo homem dos homens da comunidade, na aliança </span><span class="vs" id="vVIII-17" data-ref="VIII,17" data-rl="1QS VIII,17" data-e="linha-VIII-17"><span class="v">17</span>da comunidade, que se desviar de qualquer coisa ordenada, com mão elevada <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, não toque na pureza <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> dos homens da santidade, </span><span class="vs" id="vVIII-18" data-ref="VIII,18" data-rl="1QS VIII,18" data-e="linha-VIII-18"><span class="v">18</span>e não conheça nada de todo o conselho deles, até que suas obras sejam purificadas de toda injustiça, para andar com integridade de caminho. E faça-o aproximar-se </span><span class="vs" id="vVIII-19" data-ref="VIII,19" data-rl="1QS VIII,19" data-e="linha-VIII-19"><span class="v">19</span>no conselho, segundo a palavra dos muitos; e depois será inscrito em sua posição. E segundo este juízo <span class="a" title="acrescentado ou reconstruído">se fará</span> com todo o que for acrescentado à comunidade. </span></p>
+<p class="par"><span class="vs" id="vVIII-20" data-ref="VIII,20" data-rl="1QS VIII,20" data-e="linha-VIII-20"><span class="v">20</span>E estes <span class="a" title="acrescentado ou reconstruído">são</span> os juízos pelos quais andarão os homens da integridade de santidade, cada homem com seu companheiro. </span><span class="vs" id="vVIII-21" data-ref="VIII,21" data-rl="1QS VIII,21" data-e="linha-VIII-21"><span class="v">21</span>Todo o que entra no conselho da santidade, os que andam com integridade de caminho, conforme ordenou, todo homem dentre eles </span><span class="vs" id="vVIII-22" data-ref="VIII,22" data-rl="1QS VIII,22" data-e="linha-VIII-22"><span class="v">22</span>que transgredir alguma palavra da instrução de Moisés, com mão elevada <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> ou com engano, <span class="a" title="acrescentado ou reconstruído">o encarregado</span> o enviará para fora do conselho da comunidade, </span><span class="vs" id="vVIII-23" data-ref="VIII,23" data-rl="1QS VIII,23" data-e="linha-VIII-23"><span class="v">23</span>e não voltará mais. E nenhum homem dos homens da santidade se misture com seus bens e com seu conselho, em qualquer </span><span class="vs" id="vVIII-24" data-ref="VIII,24" data-rl="1QS VIII,24" data-e="linha-VIII-24"><span class="v">24</span>assunto. E, se agir por inadvertência, será separado da pureza <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> e do conselho, e examinarão o juízo </span><span class="vs" id="vVIII-25" data-ref="VIII,25" data-rl="1QS VIII,25" data-e="linha-VIII-25"><span class="v">25</span>segundo o qual não julgará homem algum <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> e não <span class="a" title="acrescentado ou reconstruído">será consultado</span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> sobre nenhum conselho, por dois anos de dias. Se seu caminho se tornar íntegro </span><span class="vs" id="vVIII-26" data-ref="VIII,26" data-rl="1QS VIII,26" data-e="linha-VIII-26"><span class="v">26</span>na sessão, no exame e no conselho, <span class="a" title="acrescentado ou reconstruído">segundo a palavra dos</span> muitos, se não agir mais por inadvertência até que se completem para ele dois anos de </span><span class="vs" id="vVIII-27" data-ref="VIII,27" data-rl="1QS VIII,27" data-e="linha-VIII-27"><span class="v">27</span>dias. </span></p>
+</section>
+<section class="cap" id="cIX" data-titulo="Coluna IX"><h2 class="titulo"><small>Coluna</small><span>IX</span></h2>
+<p class="par"><span class="vs" id="vIX-1" data-ref="IX,1" data-rl="1QS IX,1" data-e="linha-IX-1"><span class="v">1</span>Pois por uma só inadvertência será penalizado por dois anos. E, quanto ao que age com mão elevada <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, não voltará mais. Mas o que age por inadvertência </span><span class="vs" id="vIX-2" data-ref="IX,2" data-rl="1QS IX,2" data-e="linha-IX-2"><span class="v">2</span>será examinado por dois anos de dias quanto à integridade de seu caminho e de seu conselho, segundo a palavra dos muitos; e depois será inscrito em sua posição para a comunidade de santidade. </span></p>
+<p class="par"><span class="vs" id="vIX-3" data-ref="IX,3" data-rl="1QS IX,3" data-e="linha-IX-3"><span class="v">3</span>Quando estes existirem em Israel<span class="orig"> (Yisrael, ישראל)</span>, conforme todas estas ordenações, para fundamento <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> de ruach<span class="orig"> (רוח, espírito)</span> de santidade, para verdade </span><span class="vs" id="vIX-4" data-ref="IX,4" data-rl="1QS IX,4" data-e="linha-IX-4"><span class="v">4</span>eterna, para expiar pela culpa de transgressão e pela infidelidade do pecado, e para aceitação da terra, <span class="a" title="acrescentado ou reconstruído">mais</span> que a carne de ofertas queimadas e que as gorduras de sacrifício <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>. E a contribuição<span class="orig"> (terumah, תרומת)</span> </span><span class="vs" id="vIX-5" data-ref="IX,5" data-rl="1QS IX,5" data-e="linha-IX-5"><span class="v">5</span>dos lábios para o juízo <span class="a" title="acrescentado ou reconstruído">será</span> como aroma agradável de justiça; e a integridade de caminho, como oferta voluntária de oferta de aceitação. Naquele tempo, os homens </span><span class="vs" id="vIX-6" data-ref="IX,6" data-rl="1QS IX,6" data-e="linha-IX-6"><span class="v">6</span>da comunidade separarão uma casa de santidade para Aarão<span class="orig"> (Aharon, אהרון)</span>, para unir-se <span class="a" title="acrescentado ou reconstruído">como</span> santidade de santidades, e uma casa de comunidade para Israel, os que andam com integridade. </span><span class="vs" id="vIX-7" data-ref="IX,7" data-rl="1QS IX,7" data-e="linha-IX-7"><span class="v">7</span>Somente os filhos de Aarão governarão no juízo e nos bens, e por sua palavra sairá o lote <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> para toda posição dos homens da comunidade. </span><span class="vs" id="vIX-8" data-ref="IX,8" data-rl="1QS IX,8" data-e="linha-IX-8"><span class="v">8</span>E os bens dos homens da santidade, os que andam com integridade, que seus bens não se misturem com os bens dos homens do engano, que </span><span class="vs" id="vIX-9" data-ref="IX,9" data-rl="1QS IX,9" data-e="linha-IX-9"><span class="v">9</span>não purificaram seu caminho para separar-se da injustiça e andar com integridade de caminho. E de todo o conselho da instrução não sairão para andar </span><span class="vs" id="vIX-10" data-ref="IX,10" data-rl="1QS IX,10" data-e="linha-IX-10"><span class="v">10</span>em toda a obstinação de seu coração. E serão julgados pelos primeiros juízos nos quais os homens da comunidade começaram a ser disciplinados, </span><span class="vs" id="vIX-11" data-ref="IX,11" data-rl="1QS IX,11" data-e="linha-IX-11"><span class="v">11</span>até a vinda de um profeta e dos ungidos<span class="orig"> (meshiche, משיחי)</span> de Aarão e Israel. </span></p>
+<p class="par"><span class="vs" id="vIX-12" data-ref="IX,12" data-rl="1QS IX,12" data-e="linha-IX-12"><span class="v">12</span>Estes <span class="a" title="acrescentado ou reconstruído">são</span> os estatutos para o maskil<span class="orig"> (משכיל, quem tem entendimento)</span>, para andar neles com todo vivente, segundo a ordenação de cada tempo e o peso de cada homem, </span><span class="vs" id="vIX-13" data-ref="IX,13" data-rl="1QS IX,13" data-e="linha-IX-13"><span class="v">13</span>para fazer a vontade de Deus<span class="orig"> (El, אל)</span>, conforme tudo o que foi revelado, tempo a tempo, e medir <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> todo o entendimento encontrado conforme os tempos, e </span><span class="vs" id="vIX-14" data-ref="IX,14" data-rl="1QS IX,14" data-e="linha-IX-14"><span class="v">14</span>o estatuto do tempo, para separar e pesar os filhos de Zadoque<span class="orig"> (Tsadoq, צדוק)</span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, conforme a ruach deles <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, e manter firmes os escolhidos do tempo, segundo a palavra de </span><span class="vs" id="vIX-15" data-ref="IX,15" data-rl="1QS IX,15" data-e="linha-IX-15"><span class="v">15</span>sua vontade, conforme ordenou. E cada homem, conforme sua ruach, assim fazer seu juízo; e cada homem, conforme a pureza de suas mãos, fazê-lo aproximar-se; e conforme seu entendimento, </span><span class="vs" id="vIX-16" data-ref="IX,16" data-rl="1QS IX,16" data-e="linha-IX-16"><span class="v">16</span>fazê-lo chegar perto; e assim seu amor com seu ódio. E quanto a não repreender nem contender <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> com os homens da corrupção, </span><span class="vs" id="vIX-17" data-ref="IX,17" data-rl="1QS IX,17" data-e="linha-IX-17"><span class="v">17</span>e esconder o conselho da instrução no meio dos homens da injustiça, e mostrar conhecimento de verdade e juízo de justiça aos escolhidos </span><span class="vs" id="vIX-18" data-ref="IX,18" data-rl="1QS IX,18" data-e="linha-IX-18"><span class="v">18</span>do caminho, cada homem conforme sua ruach, segundo a ordenação do tempo, para guiá-los com conhecimento; e assim fazê-los entender os mistérios de maravilha e verdade no meio </span><span class="vs" id="vIX-19" data-ref="IX,19" data-rl="1QS IX,19" data-e="linha-IX-19"><span class="v">19</span>dos homens da comunidade, para andar com integridade, cada homem com seu companheiro, em tudo o que foi revelado a eles. Esse <span class="a" title="acrescentado ou reconstruído">é</span> o tempo de desimpedir o caminho </span><span class="vs" id="vIX-20" data-ref="IX,20" data-rl="1QS IX,20" data-e="linha-IX-20"><span class="v">20</span>para o deserto e fazê-los entender tudo o que foi encontrado para fazer neste tempo, <span class="a" title="acrescentado ou reconstruído">e</span> separar-se de todo homem que não afastou seu caminho </span><span class="vs" id="vIX-21" data-ref="IX,21" data-rl="1QS IX,21" data-e="linha-IX-21"><span class="v">21</span>de toda injustiça. E estas <span class="a" title="acrescentado ou reconstruído">são</span> as ordenações do caminho para o maskil nestes tempos, quanto a seu amor com seu ódio: ódio eterno </span><span class="vs" id="vIX-22" data-ref="IX,22" data-rl="1QS IX,22" data-e="linha-IX-22"><span class="v">22</span>com os homens da corrupção, com ruach de ocultação <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>; deixar-lhes bens e trabalho das mãos, como um servo para o que governa sobre ele, e humildade <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> diante do </span><span class="vs" id="vIX-23" data-ref="IX,23" data-rl="1QS IX,23" data-e="linha-IX-23"><span class="v">23</span>que o domina; e ser um homem zeloso pelo estatuto e por seu tempo, para o dia de vingança; fazer a vontade em toda atividade das mãos </span><span class="vs" id="vIX-24" data-ref="IX,24" data-rl="1QS IX,24" data-e="linha-IX-24"><span class="v">24</span>e em todo seu domínio, conforme ordenou. E tudo o que se fizer com ele, aceitará voluntariamente. E fora da vontade de Deus não desejará <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>. </span><span class="vs" id="vIX-25" data-ref="IX,25" data-rl="1QS IX,25" data-e="linha-IX-25"><span class="v">25</span><span class="a" title="acrescentado ou reconstruído">E em</span> todas as declarações de sua boca terá prazer <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, e não desejará nada do que não ordenou. <span class="a" title="acrescentado ou reconstruído">E</span> pelo juízo de Deus esperará sempre. </span><span class="vs" id="vIX-26" data-ref="IX,26" data-rl="1QS IX,26" data-e="linha-IX-26"><span class="v">26</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> <span class="a" title="acrescentado ou reconstruído">e na angústia</span> bendirá seus fazedores <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>; e em tudo o que acontecer <span class="a" title="acrescentado ou reconstruído">contará</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> <span class="a" title="acrescentado ou reconstruído">e a contribuição</span> dos lábios o abençoará <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>. </span></p>
+</section>
+<section class="cap" id="cX" data-titulo="Coluna X"><h2 class="titulo"><small>Coluna</small><span>X</span></h2>
+<p class="par"><span class="vs" id="vX-1" data-ref="X,1" data-rl="1QS X,1" data-e="linha-X-1"><span class="v">1</span>com os períodos que decretou <span class="a" title="acrescentado ou reconstruído">Deus<span class="orig"> (El, אל)</span></span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>,<br>no começo do domínio da luz, com seu circuito,<br>e quando ela se recolhe à morada de seu estatuto, no começo das </span><span class="vs" id="vX-2" data-ref="X,2" data-rl="1QS X,2" data-e="linha-X-2"><span class="v">2</span>vigílias da escuridão, quando abre seu tesouro<br>e a estabelece <span class="a" title="acrescentado ou reconstruído">sobre o mundo</span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>;<br>e em seu circuito, quando se recolhe diante da luz, no resplandecer dos </span><span class="vs" id="vX-3" data-ref="X,3" data-rl="1QS X,3" data-e="linha-X-3"><span class="v">3</span>luminares do habitáculo de santidade,<br>quando se recolhem à morada de glória;<br>na entrada dos tempos designados para os dias do mês,<br>juntos em seu circuito, com </span><span class="vs" id="vX-4" data-ref="X,4" data-rl="1QS X,4" data-e="linha-X-4"><span class="v">4</span>sua passagem de um a outro, em sua renovação,<br>um grande dia para santidade de santidades e um sinal <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>,<br>para a abertura eterna de suas bondades, nos começos dos </span><span class="vs" id="vX-5" data-ref="X,5" data-rl="1QS X,5" data-e="linha-X-5"><span class="v">5</span>tempos designados, em cada período que venha a existir;<br>no começo dos meses, em seus tempos designados,<br>e nos dias de santidade, em sua ordenação,<br>para memorial em seus tempos designados. </span><span class="vs" id="vX-6" data-ref="X,6" data-rl="1QS X,6" data-e="linha-X-6"><span class="v">6</span><span class="a" title="acrescentado ou reconstruído">Com</span> a contribuição<span class="orig"> (terumah, תרומת)</span> dos lábios o abençoarei,<br>como estatuto gravado para sempre,<br>nos começos dos anos e no circuito de seus tempos designados,<br>quando se completa o estatuto de </span><span class="vs" id="vX-7" data-ref="X,7" data-rl="1QS X,7" data-e="linha-X-7"><span class="v">7</span>sua ordenação, dia de seu juízo, de um para outro <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>;<br>tempo de colheita para o verão e tempo de semeadura,<br>para o tempo da vegetação; tempos dos anos em seus septênios. </span><span class="vs" id="vX-8" data-ref="X,8" data-rl="1QS X,8" data-e="linha-X-8"><span class="v">8</span>E no começo de seus septênios, no tempo de libertação.<br>E em todo o meu existir, <span class="a" title="acrescentado ou reconstruído">haverá</span> estatuto gravado<br>em minha língua, como fruto de louvor;<br>e a porção de meus lábios </span><span class="vs" id="vX-9" data-ref="X,9" data-rl="1QS X,9" data-e="linha-X-9"><span class="v">9</span>cantarei com conhecimento, e toda a minha música<br><span class="a" title="acrescentado ou reconstruído">será</span> para a glória de Deus; e a lira de minha harpa <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>,<br>para a ordenação de sua santidade.<br>E a flauta de meus lábios elevarei segundo a linha de seu juízo. </span><span class="vs" id="vX-10" data-ref="X,10" data-rl="1QS X,10" data-e="linha-X-10"><span class="v">10</span>Com a entrada do dia e da noite, entrarei na aliança de Deus;<br>e com a saída da tarde e da manhã direi seus estatutos.<br>E, quando existirem, estabelecerei </span><span class="vs" id="vX-11" data-ref="X,11" data-rl="1QS X,11" data-e="linha-X-11"><span class="v">11</span>meus limites, para não voltar;<br>e demonstrarei seu juízo conforme minhas perversidades<br>e minhas transgressões diante de meus olhos, como estatuto gravado.<br>E a Deus direi minha justiça <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, </span><span class="vs" id="vX-12" data-ref="X,12" data-rl="1QS X,12" data-e="linha-X-12"><span class="v">12</span>e ao Altíssimo<span class="orig"> (Elyon, עליון)</span>, que estabelece meu bem,<br>fonte de conhecimento e morada de santidade, altura de glória<br>e força de tudo, para esplendor eterno. Escolherei aquilo que </span><span class="vs" id="vX-13" data-ref="X,13" data-rl="1QS X,13" data-e="linha-X-13"><span class="v">13</span>me ensinar, e aceitarei conforme me julgar.<br>No começo da atividade de minhas mãos e de meus pés<br>abençoarei seu nome; no começo de sair e entrar, </span><span class="vs" id="vX-14" data-ref="X,14" data-rl="1QS X,14" data-e="linha-X-14"><span class="v">14</span>de sentar e levantar, e com o leito de meu repouso,<br>cantarei alegremente para ele e o abençoarei <span class="a" title="acrescentado ou reconstruído">com</span> a contribuição<br>da saída de meus lábios, na fileira dos homens <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>. </span><span class="vs" id="vX-15" data-ref="X,15" data-rl="1QS X,15" data-e="linha-X-15"><span class="v">15</span>E antes de erguer minhas mãos para saciar-me<br>nas delícias da produção do mundo,<br>no começo do medo e do terror e no lugar de aflição com desolação, </span><span class="vs" id="vX-16" data-ref="X,16" data-rl="1QS X,16" data-e="linha-X-16"><span class="v">16</span>o abençoarei ao agradecer extraordinariamente <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>,<br>e em seu poder meditarei <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, e em suas bondades me apoiarei<br>todo o dia; e saberei que em sua mão <span class="a" title="acrescentado ou reconstruído">está</span> o juízo de </span><span class="vs" id="vX-17" data-ref="X,17" data-rl="1QS X,17" data-e="linha-X-17"><span class="v">17</span>todo vivente, e verdade <span class="a" title="acrescentado ou reconstruído">são</span> todas as suas obras.<br>E, quando se abrir a aflição, o louvarei,<br>e em sua salvação cantarei alegremente, juntos.<br>Não devolverei a homem algum retribuição de </span><span class="vs" id="vX-18" data-ref="X,18" data-rl="1QS X,18" data-e="linha-X-18"><span class="v">18</span>mal; e <span class="a" title="acrescentado ou reconstruído">com</span> o bem perseguirei o homem <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>,<br>pois a Deus <span class="a" title="acrescentado ou reconstruído">pertence</span> o juízo de todo vivente,<br>e ele retribuirá a cada homem sua retribuição.<br>Não terei zelo com ruach<span class="orig"> (רוח, espírito)</span> de </span><span class="vs" id="vX-19" data-ref="X,19" data-rl="1QS X,19" data-e="linha-X-19"><span class="v">19</span>perversidade, e por bens de violência não ansiará<br>minha alma. E a disputa dos homens da corrupção <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup><br>não assumirei até o dia de vingança; e minha cólera não </span><span class="vs" id="vX-20" data-ref="X,20" data-rl="1QS X,20" data-e="linha-X-20"><span class="v">20</span>retirarei dos homens da injustiça e não aceitarei,<br>até que se estabeleça o juízo. Não guardarei cólera<br>contra os que voltam da transgressão, e não terei misericórdia </span><span class="vs" id="vX-21" data-ref="X,21" data-rl="1QS X,21" data-e="linha-X-21"><span class="v">21</span>de todos os que se desviam do caminho;<br>não terei consolo nas aflições <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, até o fim do caminho deles.<br>E Beliyyaal (בליעל, perversidade, desvalor) </span><span class="vs" id="vX-22" data-ref="X,22" data-rl="1QS X,22" data-e="linha-X-22"><span class="v">22</span>não guardarei em meu coração; e não se ouvirão em minha boca<br>insensatezes, nem mentira culpável <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, nem enganos;<br>e falsidades não serão encontradas em meus lábios.<br>E fruto de santidade <span class="a" title="acrescentado ou reconstruído">estará</span> em minha língua; e abominações </span><span class="vs" id="vX-23" data-ref="X,23" data-rl="1QS X,23" data-e="linha-X-23"><span class="v">23</span>não serão encontradas nela. Com ações de graças abrirei minha boca,<br>e as justiças de Deus minha língua contará sempre,<br>e a infidelidade dos homens, até o término de </span><span class="vs" id="vX-24" data-ref="X,24" data-rl="1QS X,24" data-e="linha-X-24"><span class="v">24</span>sua transgressão. <span class="a" title="acrescentado ou reconstruído">Palavras</span> vazias farei cessar de meus lábios;<br>impurezas e coisas torcidas, do conhecimento de meu coração.<br>Com conselho de sabedoria contarei conhecimento, </span><span class="vs" id="vX-25" data-ref="X,25" data-rl="1QS X,25" data-e="linha-X-25"><span class="v">25</span>e com prudência de conhecimento cercarei <span class="a" title="acrescentado ou reconstruído">por ela</span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> um limite firme,<br>para guardar fidelidades. E juízo de força, para a justiça de Deus, repartirei, </span><span class="vs" id="vX-26" data-ref="X,26" data-rl="1QS X,26" data-e="linha-X-26"><span class="v">26</span>estatuto segundo a linha dos tempos, e <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> justiça, amor de bondade<br>aos submissos e fortalecimento das mãos aos <span class="a" title="acrescentado ou reconstruído">ansiosos</span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>,<br><span class="a" title="acrescentado ou reconstruído">para dar a conhecer</span> </span></p>
+</section>
+<section class="cap" id="cXI" data-titulo="Coluna XI"><h2 class="titulo"><small>Coluna</small><span>XI</span></h2>
+<p class="par"><span class="vs" id="vXI-1" data-ref="XI,1" data-rl="1QS XI,1" data-e="linha-XI-1"><span class="v">1</span>aos que erram na ruach<span class="orig"> (רוח, espírito)</span> entendimento,<br>e para dar entendimento aos curvados, com instrução;<br>e para retribuir humildade <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> diante dos elevados de ruach,<br>e com ruach quebrantada aos homens da </span><span class="vs" id="vXI-2" data-ref="XI,2" data-rl="1QS XI,2" data-e="linha-XI-2"><span class="v">2</span>desvio <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, que estendem o dedo e falam iniquidade,<br>e aos que adquirem bens. Pois, quanto a mim, a Deus<span class="orig"> (El, אל)</span> <span class="a" title="acrescentado ou reconstruído">pertence</span> meu juízo,<br>e em sua mão <span class="a" title="acrescentado ou reconstruído">está</span> a integridade de meu caminho,<br>com a retidão de meu coração. </span><span class="vs" id="vXI-3" data-ref="XI,3" data-rl="1QS XI,3" data-e="linha-XI-3"><span class="v">3</span>E por suas justiças apagará minhas transgressões,<br>pois da fonte de seu conhecimento abriu minha luz,<br>e suas maravilhas meu olho contemplou;<br>e a luz de meu coração <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, no mistério do que </span><span class="vs" id="vXI-4" data-ref="XI,4" data-rl="1QS XI,4" data-e="linha-XI-4"><span class="v">4</span>vem a ser <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>. E o que existe eternamente <span class="a" title="acrescentado ou reconstruído">é</span><br>o apoio de minha direita. Sobre rocha de força <span class="a" title="acrescentado ou reconstruído">está</span> o caminho de meus passos;<br>diante de tudo não <span class="a" title="acrescentado ou reconstruído">tremerá</span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>,<br>pois a verdade de Deus <span class="a" title="acrescentado ou reconstruído">é</span> </span><span class="vs" id="vXI-5" data-ref="XI,5" data-rl="1QS XI,5" data-e="linha-XI-5"><span class="v">5</span>a rocha de meus passos, e seu poder, o apoio de minha direita.<br>E da fonte de sua justiça <span class="a" title="acrescentado ou reconstruído">vem</span> meu juízo; luz em meu coração,<br>dos mistérios de sua maravilha no que existe eternamente. </span><span class="vs" id="vXI-6" data-ref="XI,6" data-rl="1QS XI,6" data-e="linha-XI-6"><span class="v">6</span>Meu olho contemplou sabedoria;<br>conhecimento que ficou oculto ao mortal <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup><br>e propósito de prudência, aos filhos de homem;<br>fonte de justiça e reservatório <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> de </span><span class="vs" id="vXI-7" data-ref="XI,7" data-rl="1QS XI,7" data-e="linha-XI-7"><span class="v">7</span>força, com nascente de glória, do conselho reservado de carne,<br>a quem Deus escolheu, deu-os como posse eterna,<br>e os fez herdar o lote dos </span><span class="vs" id="vXI-8" data-ref="XI,8" data-rl="1QS XI,8" data-e="linha-XI-8"><span class="v">8</span>santos. E com os filhos dos céus<span class="orig"> (shamayim, שמים)</span> reuniu seu conselho reservado,<br>para conselho de comunidade e fundamento <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> de uma estrutura de santidade,<br>como plantação eterna, com cada </span><span class="vs" id="vXI-9" data-ref="XI,9" data-rl="1QS XI,9" data-e="linha-XI-9"><span class="v">9</span>período que venha a existir. E eu <span class="a" title="acrescentado ou reconstruído">pertenço</span> à humanidade de perversidade <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup><br>e ao conselho reservado de carne de injustiça; minhas culpas,<br>minhas transgressões, meus pecados, com as perversidades de meu coração, </span><span class="vs" id="vXI-10" data-ref="XI,10" data-rl="1QS XI,10" data-e="linha-XI-10"><span class="v">10</span><span class="a" title="acrescentado ou reconstruído">pertencem</span> ao conselho reservado de verme e dos que andam na escuridão.<br>Pois <span class="a" title="acrescentado ou reconstruído">não cabe ao</span> homem seu caminho <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>,<br>e o mortal não estabelecerá seu passo,<br>pois a Deus <span class="a" title="acrescentado ou reconstruído">pertence</span> o juízo, e de sua mão <span class="a" title="acrescentado ou reconstruído">vem</span> </span><span class="vs" id="vXI-11" data-ref="XI,11" data-rl="1QS XI,11" data-e="linha-XI-11"><span class="v">11</span>a integridade do caminho. E em seu conhecimento tudo veio a ser <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>,<br>e toda existência, em seu pensamento ele a estabelece;<br>e sem ele não se fará. E eu, se </span><span class="vs" id="vXI-12" data-ref="XI,12" data-rl="1QS XI,12" data-e="linha-XI-12"><span class="v">12</span>vacilar, as bondades de Deus <span class="a" title="acrescentado ou reconstruído">serão</span> minha salvação para sempre;<br>e, se tropeçar em culpa de carne, meu juízo,<br>pela justiça de Deus, permanecerá <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> para as perpetuidades. </span><span class="vs" id="vXI-13" data-ref="XI,13" data-rl="1QS XI,13" data-e="linha-XI-13"><span class="v">13</span>E, se abrir minha aflição, da cova livrará minha alma<br>e firmará meus passos para o caminho.<br>Em suas misericórdias me fez aproximar <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup><br>e em suas bondades trará </span><span class="vs" id="vXI-14" data-ref="XI,14" data-rl="1QS XI,14" data-e="linha-XI-14"><span class="v">14</span>meu juízo. Pela justiça de sua verdade me julgou <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>;<br>e na abundância de seu bem expiará por todas as minhas culpas,<br>e por sua justiça me purificará da impureza de </span><span class="vs" id="vXI-15" data-ref="XI,15" data-rl="1QS XI,15" data-e="linha-XI-15"><span class="v">15</span>mortal e do pecado dos filhos de homem,<br>para agradecer a Deus sua justiça,<br>e ao Altíssimo<span class="orig"> (Elyon, עליון)</span>, seu esplendor.<br>Bendito <span class="a" title="acrescentado ou reconstruído">és</span> tu, meu Deus, que abres para o conhecimento </span><span class="vs" id="vXI-16" data-ref="XI,16" data-rl="1QS XI,16" data-e="linha-XI-16"><span class="v">16</span>o coração de teu servo. Firma em justiça todas as suas obras<br>e ergue o filho de tua serva <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, conforme quiseste para os escolhidos da humanidade<br>permanecerem </span><span class="vs" id="vXI-17" data-ref="XI,17" data-rl="1QS XI,17" data-e="linha-XI-17"><span class="v">17</span>diante de ti para sempre; pois sem ti não se tornará íntegro um caminho,<br>e sem tua vontade nada se fará. Tu instruíste </span><span class="vs" id="vXI-18" data-ref="XI,18" data-rl="1QS XI,18" data-e="linha-XI-18"><span class="v">18</span>todo conhecimento, e tudo o que veio a ser, por tua vontade existiu;<br>e não há outro além de ti para responder ao teu conselho<br>e para entender </span><span class="vs" id="vXI-19" data-ref="XI,19" data-rl="1QS XI,19" data-e="linha-XI-19"><span class="v">19</span>todo pensamento de tua santidade,<br>e para contemplar a profundeza de teus mistérios,<br>e para considerar todas as tuas maravilhas, com a força de </span><span class="vs" id="vXI-20" data-ref="XI,20" data-rl="1QS XI,20" data-e="linha-XI-20"><span class="v">20</span>teu poder. E quem pode conter tua glória?<br>E que <span class="a" title="acrescentado ou reconstruído">é</span>, ainda, ele, o filho do homem, nas obras de tua maravilha? </span><span class="vs" id="vXI-21" data-ref="XI,21" data-rl="1QS XI,21" data-e="linha-XI-21"><span class="v">21</span>E o nascido de mulher, que <span class="a" title="acrescentado ou reconstruído">será considerado</span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> diante de ti?<br>E ele <span class="a" title="acrescentado ou reconstruído">é</span> do pó <span class="a" title="acrescentado ou reconstruído">em</span> sua formação, e alimento de verme <span class="a" title="acrescentado ou reconstruído">é</span> sua morada;<br>e ele <span class="a" title="acrescentado ou reconstruído">é</span> de tsiruq<span class="orig"> (צירוק, termo de sentido incerto)</span> <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, </span><span class="vs" id="vXI-22" data-ref="XI,22" data-rl="1QS XI,22" data-e="linha-XI-22"><span class="v">22</span>barro modelado, e para o pó <span class="a" title="acrescentado ou reconstruído">é</span> seu desejo <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>.<br>Que responderá barro e <span class="a" title="acrescentado ou reconstruído">o</span> formado por mão <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>?<br>E quanto ao conselho, que entenderá? </span></p>
+</section>
+</div></main>
+
+<div id="rodape"><span id="rod-esq" title="Toque para alternar a informação"></span><span id="rod-dir"></span></div>
+<div id="prog"></div>
+<div id="marcador-canto"></div>
+
+<header id="topo">
+<button class="ic" id="bt-sumario" type="button" title="Sumário, marcadores e destaques (T)" aria-label="Sumário"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h11"/></svg></button>
+<div class="tit" id="topo-tit">Regra da Comunidade</div>
+<button class="ic" id="bt-busca" type="button" title="Buscar no texto (/)" aria-label="Buscar"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>
+<button class="ic" id="bt-aa" type="button" title="Aparência do texto (A)" aria-label="Aparência"><span class="aa">Aa</span></button>
+<button class="ic" id="bt-marca" type="button" title="Marcar esta página (B)" aria-label="Marcador"><svg viewBox="0 0 24 24"><path d="M7 3.5h10v17l-5-4-5 4z"/></svg></button>
+</header>
+
+<div id="controle">
+<input type="range" id="ctl-faixa" min="0" max="284" step="1" value="0" aria-label="Posição no livro">
+<div class="linha"><span id="ctl-ref"></span><span id="ctl-pct"></span></div>
+<div class="nav"><button type="button" id="ctl-ant">‹ Coluna anterior</button><button type="button" id="ctl-voltar" hidden></button><button type="button" id="ctl-prox">Próxima coluna ›</button></div>
+</div>
+
+<div id="veu"></div>
+
+<aside id="gaveta-sumario" class="gaveta" aria-label="Sumário">
+<header><h3>Regra da Comunidade</h3><button class="ic fecha" type="button" aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+<div class="abas" role="tablist"><button type="button" data-aba="sumario" aria-selected="true">Sumário</button><button type="button" data-aba="marcadores" aria-selected="false">Marcadores</button><button type="button" data-aba="destaques" aria-selected="false">Destaques</button></div>
+<ul class="lista" id="lista-sumario"></ul>
+<a class="estudo" href="1qs-leitura.html">Versão de estudo, com notas e hebraico</a>
+<a class="estudo" href="../../estante.html">Estante: todos os livros</a>
+</aside>
+
+<aside id="gaveta-busca" class="gaveta dir" aria-label="Busca">
+<header><h3>Buscar</h3><button class="ic fecha" type="button" aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+<input id="busca-campo" type="search" placeholder="Palavra ou nome (sem acento também serve)" autocomplete="off" spellcheck="false">
+<div id="busca-info"></div>
+<ul class="lista" id="lista-busca"></ul>
+</aside>
+
+<div id="aa" role="dialog" aria-label="Aparência do texto">
+<h4>Tema</h4>
+<div class="op temas" data-p="tema"><button type="button" data-v="branco">Branco</button><button type="button" data-v="sepia">Sépia</button><button type="button" data-v="verde">Verde</button><button type="button" data-v="preto">Preto</button><button type="button" data-v="sistema" title="Segue o claro ou escuro do sistema">Auto</button></div>
+<h4>Fonte</h4>
+<div class="op fontes" data-p="fonte"><button type="button" data-v="georgia">Georgia</button><button type="button" data-v="palatino">Palatino</button><button type="button" data-v="sans">Sem serifa</button></div>
+<h4>Tamanho</h4>
+<div class="tam"><button type="button" data-t="-1" style="font-size:13px" aria-label="Diminuir">A</button><div class="pontos" id="pontos"></div><button type="button" data-t="1" style="font-size:21px" aria-label="Aumentar">A</button></div>
+<h4>Espaçamento entre linhas</h4>
+<div class="op" data-p="linha"><button type="button" data-v="compacto">Compacto</button><button type="button" data-v="normal">Normal</button><button type="button" data-v="amplo">Amplo</button></div>
+<h4>Margens</h4>
+<div class="op" data-p="margem"><button type="button" data-v="estreita">Estreitas</button><button type="button" data-v="normal">Normais</button><button type="button" data-v="larga">Largas</button></div>
+<h4>Alinhamento</h4>
+<div class="op" data-p="alinha"><button type="button" data-v="justificado">Justificado</button><button type="button" data-v="esquerda">À esquerda</button></div>
+<h4>Leitura</h4>
+<div class="op" data-p="modo"><button type="button" data-v="paginas">Páginas</button><button type="button" data-v="rolagem">Rolagem</button></div>
+<div class="op" data-p="n" id="op-n" style="margin-top:6px"><button type="button" data-v="1">Uma página</button><button type="button" data-v="2">Duas páginas</button></div>
+<h4>Mostrar</h4>
+<label class="chk">Números dos versículos <input type="checkbox" data-p="numeros"></label>
+<label class="chk">Forma original entre parênteses <input type="checkbox" data-p="original"></label>
+<label class="chk">Marcas de tradução (cinza e ?) <input type="checkbox" data-p="marcas"></label>
+<button type="button" class="restaurar" id="restaurar">Restaurar o padrão</button>
+</div>
+
+<div id="sel-pop"><button type="button" data-a="destacar">Destacar</button><button type="button" data-a="copiar">Copiar</button><button type="button" data-a="buscar">Buscar</button><button type="button" data-a="estudo">Ver no estudo</button></div>
+<div id="aviso" role="status"></div>
+<script>
+/* Leitor dos livros traduzidos: páginas, sumário, busca, marcadores, destaques e ajustes de aparência.
+   Os dados do livro (título, prefixo das referências, unidade, versão de estudo) vêm de window.JUB. */
+(function () {
+  "use strict";
+  var D = document, R = D.documentElement, J = window.JUB, prefs = J.prefs;
+  function $(s, r) { return (r || D).querySelector(s); }
+  function $$(s, r) { return Array.prototype.slice.call((r || D).querySelectorAll(s)); }
+
+  /* Armazenamento no navegador; quando ele recusa (página aberta como data:), fica só na memória. */
+  var MEM = {};
+  function ler(k, padrao) {
+    try { var v = localStorage.getItem(J.chave + "-" + k); if (v !== null) return JSON.parse(v); }
+    catch (e) { if (k in MEM) return MEM[k]; }
+    return padrao;
+  }
+  function grava(k, v) {
+    MEM[k] = v;
+    /* a aparência vale para todos os livros; posição, marcadores e destaques, para cada livro */
+    try { localStorage.setItem(k === "prefs" ? "leitor-prefs" : J.chave + "-" + k, JSON.stringify(v)); } catch (e) {}
+  }
+
+  var leitor = $("#leitor"), fluxo = $("#fluxo");
+  var secoes = $$("section.cap", fluxo);
+  var VS = $$(".vs", fluxo), N = VS.length;
+  var acumulado = [], totalPal = 0;
+  VS.forEach(function (el, i) {
+    el._i = i;
+    el._sec = el.closest("section");
+    var num = $(".v", el);
+    el._texto = num ? el.textContent.slice(num.textContent.length) : el.textContent;
+    el._pal = (el._texto.match(/\S+/g) || []).length;
+    acumulado.push(totalPal);
+    totalPal += el._pal;
+  });
+  function ref(el) { return el ? el.getAttribute("data-ref") : ""; }
+  function refLonga(el) { return el.getAttribute("data-rl") || ref(el); }
+  function cauda(r) { return r.split(/[:,]/).pop(); }
+
+  var sec = null, pagina = 0, paginas = 1, passo = 1, mapa = [], ancora = null;
+  /* leitura: o ponto que o leitor escolheu ou alcançou virando páginas; os relayouts voltam a ele */
+  var leitura = null;
+  var historico = [];
+  var marcadores = ler("marcadores", []), destaques = ler("destaques", []);
+  var ppm = ler("ppm", 200), rodModo = ler("rodape", 0);
+  var suave = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+
+  function modoPag() { return R.getAttribute("data-modo") !== "rolagem"; }
+  function aberto() { return !!$(".gaveta.on") || $("#aa").classList.contains("on"); }
+
+  /* ---------- paginação ---------- */
+  function medir() {
+    if (!modoPag()) { fluxo.removeAttribute("style"); return; }
+    var W = leitor.clientWidth, H = leitor.clientHeight;
+    var dois = R.getAttribute("data-n") === "2";
+    var G = dois ? Math.max(40, Math.round(W * 0.06)) : 60;
+    passo = W + G;
+    fluxo.style.width = W + "px";
+    fluxo.style.height = H + "px";
+    fluxo.style.columnCount = dois ? "2" : "1";
+    fluxo.style.columnGap = G + "px";
+    fluxo.style.setProperty("--h", H + "px");
+  }
+  var faixaRange = D.createRange();
+  function faixa(el) {
+    faixaRange.selectNodeContents(el);
+    var rs = faixaRange.getClientRects();
+    if (!rs.length) rs = el.getClientRects();
+    if (!rs.length) return { ini: 0, fim: 0 };
+    var b = fluxo.getBoundingClientRect().left;
+    return { ini: Math.floor((rs[0].left - b + 2) / passo), fim: Math.floor((rs[rs.length - 1].left - b + 2) / passo) };
+  }
+  function abreSecao(s) {
+    if (sec === s) return;
+    if (sec) sec.classList.remove("atual");
+    sec = s;
+    sec.classList.add("atual");
+  }
+  function mapear() {
+    mapa = $$(".vs", sec).map(function (el) { var f = faixa(el); return { el: el, ini: f.ini, fim: f.fim }; });
+    var ult = sec.lastElementChild;
+    paginas = Math.max(1, (mapa.length ? mapa[mapa.length - 1].fim : faixa(ult).fim) + 1);
+  }
+  function mostra(p, anima) {
+    pagina = Math.max(0, Math.min(p, paginas - 1));
+    fluxo.classList.toggle("anima", !!anima);
+    fluxo.style.transform = "translateX(" + (-pagina * passo) + "px)";
+    atualiza();
+    leitura = ancora;
+  }
+  function irPara(el, anima) {
+    if (!el) return;
+    var s = el.tagName === "SECTION" ? el : el.closest("section");
+    if (modoPag()) {
+      if (s !== sec) { abreSecao(s); mapear(); anima = false; }
+      mostra(el === s ? 0 : faixa(el).ini, anima);
+    } else {
+      sec = s;
+      var alvo = el === s ? s : el;
+      leitor.scrollTop += alvo.getBoundingClientRect().top - leitor.getBoundingClientRect().top - (el === s ? 0 : 12);
+      atualiza();
+    }
+    leitura = el;
+  }
+  function refaz(alvo) {
+    alvo = alvo || leitura || secoes[0];
+    medir();
+    if (modoPag()) {
+      var s = alvo.tagName === "SECTION" ? alvo : alvo.closest("section");
+      if (sec) sec.classList.remove("atual");
+      sec = null;
+      abreSecao(s);
+      mapear();
+    }
+    irPara(alvo, false);
+  }
+
+  /* ---------- virar a página ---------- */
+  var ultimaVirada = Date.now();
+  function palavrasDaPagina(p) {
+    var t = 0;
+    mapa.forEach(function (m) { if (m.ini <= p && m.fim >= p) t += m.el._pal / (m.fim - m.ini + 1); });
+    return t;
+  }
+  function aprende() {
+    var agora = Date.now(), dt = agora - ultimaVirada;
+    ultimaVirada = agora;
+    if (!modoPag() || dt < 4000 || dt > 180000) return;
+    var pal = palavrasDaPagina(pagina);
+    if (pal < 20) return;
+    var taxa = pal / (dt / 60000);
+    ppm = Math.max(80, Math.min(600, ppm * 0.85 + taxa * 0.15));
+    grava("ppm", Math.round(ppm));
+  }
+  function proxima() {
+    if (!modoPag()) { leitor.scrollBy({ top: leitor.clientHeight * 0.9, behavior: suave }); return; }
+    if (pagina < paginas - 1) { aprende(); mostra(pagina + 1, true); return; }
+    var i = secoes.indexOf(sec);
+    if (i < secoes.length - 1) { aprende(); abreSecao(secoes[i + 1]); mapear(); mostra(0, false); }
+    else aviso("Fim do texto traduzido até aqui");
+  }
+  function anterior() {
+    if (!modoPag()) { leitor.scrollBy({ top: -leitor.clientHeight * 0.9, behavior: suave }); return; }
+    ultimaVirada = Date.now();
+    if (pagina > 0) { mostra(pagina - 1, true); return; }
+    var i = secoes.indexOf(sec);
+    if (i > 0) { abreSecao(secoes[i - 1]); mapear(); mostra(paginas - 1, false); }
+  }
+  function capituloAnterior() {
+    var s = secaoAtual(), i = secoes.indexOf(s);
+    var primeiro = $(".vs", s);
+    var noInicio = !ancora || ancora === s || ancora === primeiro && (!modoPag() || pagina === 0);
+    salvaHistorico();
+    irPara(noInicio && i > 0 ? secoes[i - 1] : s);
+  }
+  function proximoCapitulo() {
+    var i = secoes.indexOf(secaoAtual());
+    if (i < secoes.length - 1) { salvaHistorico(); irPara(secoes[i + 1]); }
+  }
+  function secaoAtual() { return ancora ? (ancora.tagName === "SECTION" ? ancora : ancora._sec) : secoes[0]; }
+
+  /* ---------- estado e rodapé ---------- */
+  function ancoraRolagem() {
+    var topo = leitor.getBoundingClientRect().top + 4;
+    var capa = secoes[0];
+    if (capa.getBoundingClientRect().bottom > topo + 60) return capa;
+    var lo = 0, hi = N - 1;
+    while (lo < hi) {
+      var m = (lo + hi) >> 1;
+      if (VS[m].getBoundingClientRect().bottom > topo) hi = m; else lo = m + 1;
+    }
+    return VS[lo];
+  }
+  function versosNaPagina() {
+    if (!modoPag()) return ancora && ancora._sec ? [ancora] : [];
+    return mapa.filter(function (m) { return m.ini <= pagina && m.fim >= pagina; }).map(function (m) { return m.el; });
+  }
+  function minutos(pal) {
+    var m = pal / ppm;
+    if (m < 1) return "menos de 1 min";
+    if (m < 60) return Math.round(m) + " min";
+    var h = Math.floor(m / 60), r = Math.round(m % 60);
+    return h + " h" + (r ? " " + r + " min" : "");
+  }
+  var tSalva = 0;
+  function atualiza() {
+    if (modoPag()) {
+      /* âncora: o primeiro versículo que começa nesta página; se nenhum começa, o que continua da anterior */
+      var comeca = null, continua = null;
+      for (var i = 0; i < mapa.length; i++) {
+        var m = mapa[i];
+        if (m.ini === pagina) { comeca = m.el; break; }
+        if (m.ini > pagina) break;
+        if (m.fim >= pagina && !continua) continua = m.el;
+      }
+      ancora = comeca || continua || sec;
+    } else {
+      ancora = ancoraRolagem();
+      sec = ancora.tagName === "SECTION" ? ancora : ancora._sec;
+    }
+    var s = secaoAtual(), titulo = s.getAttribute("data-titulo") || "";
+    $("#cabeca").textContent = titulo;
+    $("#topo-tit").textContent = titulo ? J.titulo + " · " + titulo : J.titulo;
+
+    var vis = versosNaPagina(), ult = vis.length ? vis[vis.length - 1] : null;
+    var lidas = ult ? acumulado[ult._i] + ult._pal : (ancora && ancora._sec ? acumulado[ancora._i] : 0);
+    if (!ult && ancora && ancora.tagName === "SECTION" && ancora !== secoes[0]) { var pv = $(".vs", ancora); lidas = pv ? acumulado[pv._i] : 0; }
+    var pct = Math.round(100 * lidas / totalPal);
+    $("#prog").style.width = pct + "%";
+    $("#rod-dir").textContent = s === secoes[0] ? "" : pct + "%";
+
+    var esq = "";
+    if (s !== secoes[0]) {
+      var i0 = ancora && ancora._sec ? ancora._i : ($(".vs", s) || VS[0])._i;
+      var ultSec = $$(".vs", s).pop();
+      var modo = rodModo % 4;
+      if (!modoPag() && modo === 2) modo = 3;
+      if (modo === 0) esq = minutos(acumulado[ultSec._i] + ultSec._pal - acumulado[i0]) + " restantes " + J.no;
+      else if (modo === 1) esq = minutos(totalPal - acumulado[i0]) + " restantes no livro";
+      else if (modo === 2) esq = "Página " + (pagina + 1) + " de " + paginas + " " + J.no;
+      else esq = "Posição " + (i0 + 1) + " de " + N;
+    }
+    $("#rod-esq").textContent = esq;
+
+    var faixaCtl = $("#ctl-faixa");
+    if (D.activeElement !== faixaCtl) faixaCtl.value = ancora && ancora._sec ? ancora._i : 0;
+    $("#ctl-ref").textContent = ancora && ancora._sec ? ref(ancora) : (s === secoes[0] ? "Capa" : titulo);
+    $("#ctl-pct").textContent = pct + "% lido";
+    var voltar = $("#ctl-voltar");
+    if (historico.length) {
+      var h = D.getElementById(historico[historico.length - 1]);
+      voltar.hidden = false;
+      voltar.textContent = "Voltar a " + (h && h._sec ? ref(h) : (h && h.getAttribute("data-titulo")) || "capa");
+    } else voltar.hidden = true;
+
+    var marcado = vis.some(function (el) { return marcadores.indexOf(el.id) >= 0; });
+    $("#marcador-canto").classList.toggle("on", marcado);
+    $("#bt-marca").classList.toggle("ativo", marcado);
+
+    clearTimeout(tSalva);
+    tSalva = setTimeout(function () { if (leitura) grava("pos", leitura.id); }, 300);
+  }
+
+  /* ---------- histórico de saltos ---------- */
+  function salvaHistorico() {
+    if (!ancora) return;
+    if (historico[historico.length - 1] !== ancora.id) historico.push(ancora.id);
+    if (historico.length > 30) historico.shift();
+  }
+  function volta() {
+    var id = historico.pop();
+    var el = id && D.getElementById(id);
+    if (el) irPara(el); else atualiza();
+  }
+
+  /* ---------- menus ---------- */
+  function mostraMenu(sim) { D.body.classList.toggle("chrome", sim); }
+  function fechaPaineis() {
+    $$(".gaveta.on").forEach(function (g) { g.classList.remove("on"); });
+    $("#veu").classList.remove("on");
+    $("#aa").classList.remove("on");
+    escondePop();
+  }
+  function fechaTudo() { fechaPaineis(); mostraMenu(false); }
+  function abreGaveta(id) {
+    fechaPaineis();
+    mostraMenu(false);
+    $(id).classList.add("on");
+    $("#veu").classList.add("on");
+  }
+
+  /* ---------- toques, deslizes, roda e teclado ---------- */
+  var IGNORA = "#topo,#controle,.gaveta,#aa,#sel-pop,#rod-esq,#veu,button,a,input,label,sup.d";
+  var x0 = null, y0 = 0;
+  D.addEventListener("pointerdown", function (e) {
+    if (e.button || e.target.closest(IGNORA)) { x0 = null; return; }
+    x0 = e.clientX; y0 = e.clientY;
+  });
+  D.addEventListener("pointerup", function (e) {
+    if (x0 === null) return;
+    var dx = e.clientX - x0, dy = e.clientY - y0;
+    x0 = null;
+    if (temSelecao()) return;
+    if (aberto()) { fechaPaineis(); return; }
+    if (modoPag() && Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.4) { mostraMenu(false); if (dx < 0) proxima(); else anterior(); return; }
+    if (Math.abs(dx) > 8 || Math.abs(dy) > 8) return;
+    if (D.body.classList.contains("chrome") && e.pointerType !== "mouse") { mostraMenu(false); return; }
+    var w = innerWidth;
+    if (!modoPag()) { mostraMenu(true); return; }
+    if (e.clientX < w * 0.28) anterior();
+    else if (e.clientX > w * 0.62) proxima();
+    else mostraMenu(!D.body.classList.contains("chrome"));
+  });
+
+  /* Com mouse, a barra de cima e o controle de baixo aparecem quando o ponteiro chega perto da borda
+     de cima ou de baixo, e somem sozinhos depois de um tempo parado longe deles. */
+  var tMenu = 0;
+  function agendaFecha(ms) {
+    clearTimeout(tMenu);
+    tMenu = setTimeout(function () {
+      if (aberto() || D.activeElement === $("#ctl-faixa") || $("#topo:hover, #controle:hover")) { agendaFecha(1500); return; }
+      mostraMenu(false);
+    }, ms || 2200);
+  }
+  D.addEventListener("pointermove", function (e) {
+    if (e.pointerType !== "mouse" || aberto()) return;
+    var perto = e.clientY < 90 || e.clientY > innerHeight - 120;
+    if (perto) { mostraMenu(true); agendaFecha(); }
+  });
+  D.addEventListener("pointercancel", function () { x0 = null; });
+
+  var rUlt = 0, rBloq = false, rAc = 0;
+  addEventListener("wheel", function (e) {
+    if (!modoPag() || e.ctrlKey || e.target.closest(".gaveta,#aa")) return;
+    e.preventDefault();
+    var t = Date.now();
+    if (t - rUlt > 220) { rBloq = false; rAc = 0; }
+    rUlt = t;
+    if (rBloq) return;
+    rAc += Math.abs(e.deltaY) >= Math.abs(e.deltaX) ? e.deltaY : e.deltaX;
+    if (Math.abs(rAc) >= 30) { rBloq = true; escondePop(); if (rAc > 0) proxima(); else anterior(); }
+  }, { passive: false });
+
+  D.addEventListener("keydown", function (e) {
+    if (e.target.matches && e.target.matches("input[type=search]")) { if (e.key === "Escape") fechaTudo(); return; }
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    var k = e.key, pag = modoPag();
+    if (k === "Escape") { fechaTudo(); return; }
+    if (aberto() && k !== "/") return;
+    var faz = true;
+    if (k === "ArrowRight" || k === "PageDown" || (pag && k === "ArrowDown")) proxima();
+    else if (k === "ArrowLeft" || k === "PageUp" || (pag && k === "ArrowUp")) anterior();
+    else if (k === " ") { if (e.shiftKey) anterior(); else proxima(); }
+    else if (!pag && k === "ArrowDown") leitor.scrollBy({ top: 70 });
+    else if (!pag && k === "ArrowUp") leitor.scrollBy({ top: -70 });
+    else if (k === "Home") irPara(secaoAtual());
+    else if (k === "End") { var vs = $$(".vs", secaoAtual()); irPara(vs[vs.length - 1]); }
+    else if (k === "/") abreBusca();
+    else if (k === "t" || k === "T") abreSumario("sumario");
+    else if (k === "b" || k === "B") alternaMarcador();
+    else if (k === "a" || k === "A") abreAa();
+    else faz = false;
+    if (faz) e.preventDefault();
+  });
+
+  var rolagemPendente = false;
+  leitor.addEventListener("scroll", function () {
+    if (modoPag() || rolagemPendente) return;
+    rolagemPendente = true;
+    requestAnimationFrame(function () { rolagemPendente = false; atualiza(); leitura = ancora; escondePop(); });
+  });
+
+  /* ---------- barra superior e controle ---------- */
+  $("#bt-sumario").addEventListener("click", function () { abreSumario("sumario"); });
+  $("#bt-busca").addEventListener("click", abreBusca);
+  $("#bt-aa").addEventListener("click", function (e) { e.stopPropagation(); if ($("#aa").classList.contains("on")) fechaPaineis(); else abreAa(); });
+  $("#bt-marca").addEventListener("click", alternaMarcador);
+  $("#veu").addEventListener("click", fechaPaineis);
+  $$(".gaveta .fecha").forEach(function (b) { b.addEventListener("click", fechaPaineis); });
+  $("#comecar").addEventListener("click", function () { irPara(secoes[1]); });
+  $("#rod-esq").addEventListener("click", function () { rodModo = (rodModo + 1) % 4; if (!modoPag() && rodModo === 2) rodModo = 3; grava("rodape", rodModo); atualiza(); });
+  var faixaCtl = $("#ctl-faixa");
+  faixaCtl.addEventListener("input", function () { $("#ctl-ref").textContent = ref(VS[+faixaCtl.value]); });
+  faixaCtl.addEventListener("change", function () { salvaHistorico(); irPara(VS[+faixaCtl.value]); faixaCtl.blur(); });
+  $("#ctl-ant").addEventListener("click", capituloAnterior);
+  $("#ctl-prox").addEventListener("click", proximoCapitulo);
+  $("#ctl-voltar").addEventListener("click", volta);
+
+  /* ---------- sumário, marcadores e destaques ---------- */
+  function esc(t) { return t.replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function trecho(t, n) { t = t.replace(/\s+/g, " ").trim(); return t.length > n ? t.slice(0, n).replace(/\s+\S*$/, "") + "…" : t; }
+  var abaAtual = "sumario";
+  function abreSumario(aba) {
+    abaAtual = aba || abaAtual;
+    $$("#gaveta-sumario .abas button").forEach(function (b) { b.setAttribute("aria-selected", String(b.dataset.aba === abaAtual)); });
+    var ul = $("#lista-sumario"), html = "";
+    if (abaAtual === "sumario") {
+      var atual = secaoAtual();
+      secoes.slice(1).forEach(function (s) {
+        var pv = $(".vs", s);
+        html += '<li' + (s === atual ? ' class="atual"' : "") + '><button type="button" data-ir="' + s.id + '"><span class="ref">' + esc(s.getAttribute("data-titulo")) + '</span><span class="trecho">' + esc(trecho(pv ? pv._texto : "", 110)) + "</span></button></li>";
+      });
+    } else {
+      var lista = (abaAtual === "marcadores" ? marcadores : destaques).map(function (id) { return D.getElementById(id); }).filter(Boolean);
+      lista.sort(function (a, b) { return a._i - b._i; });
+      lista.forEach(function (el) {
+        html += '<li><button type="button" data-ir="' + el.id + '"><span class="ref">' + esc(ref(el)) + '</span><span class="trecho">' + esc(trecho(el._texto, 140)) + '</span></button><button type="button" class="tira" data-tira="' + el.id + '" aria-label="Remover">×</button></li>';
+      });
+      if (!lista.length) html = '<li class="vazio">' + (abaAtual === "marcadores"
+        ? "Nenhum marcador ainda. Toque no centro da página e use o ícone de marcador no alto, ou a tecla B."
+        : "Nenhum destaque ainda. Selecione um trecho do texto e escolha Destacar.") + "</li>";
+    }
+    ul.innerHTML = html;
+    if (!$("#gaveta-sumario").classList.contains("on")) abreGaveta("#gaveta-sumario");
+    var a = $("li.atual", ul);
+    if (a) a.scrollIntoView({ block: "center" });
+  }
+  $$("#gaveta-sumario .abas button").forEach(function (b) { b.addEventListener("click", function () { abreSumario(b.dataset.aba); }); });
+  function cliqueLista(e) {
+    var tira = e.target.closest("[data-tira]");
+    if (tira) {
+      var id = tira.dataset.tira;
+      if (abaAtual === "marcadores") { marcadores = marcadores.filter(function (x) { return x !== id; }); grava("marcadores", marcadores); }
+      else { destaques = destaques.filter(function (x) { return x !== id; }); grava("destaques", destaques); pintaDestaques(); }
+      abreSumario(abaAtual);
+      atualiza();
+      return;
+    }
+    var b = e.target.closest("[data-ir]");
+    if (!b) return;
+    var el = D.getElementById(b.dataset.ir);
+    salvaHistorico();
+    fechaTudo();
+    irPara(el);
+    if (el.classList.contains("vs")) pisca(el);
+  }
+  $("#lista-sumario").addEventListener("click", cliqueLista);
+  $("#lista-busca").addEventListener("click", cliqueLista);
+
+  function alternaMarcador() {
+    var vis = versosNaPagina();
+    var ja = vis.filter(function (el) { return marcadores.indexOf(el.id) >= 0; }).map(function (el) { return el.id; });
+    if (ja.length) {
+      marcadores = marcadores.filter(function (x) { return ja.indexOf(x) < 0; });
+      aviso("Marcador removido");
+    } else if (ancora && ancora._sec) {
+      marcadores.push(ancora.id);
+      aviso("Marcador em " + ref(ancora));
+    } else return;
+    grava("marcadores", marcadores);
+    atualiza();
+  }
+  function pintaDestaques() { VS.forEach(function (el) { el.classList.toggle("destaque", destaques.indexOf(el.id) >= 0); }); }
+  function pisca(el) { el.classList.remove("piscar"); void el.offsetWidth; el.classList.add("piscar"); }
+
+  /* ---------- busca ---------- */
+  var indice = null;
+  function normaliza(t) {
+    var s = "", mapaPos = [];
+    for (var i = 0; i < t.length; i++) {
+      var n = t[i].normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+      for (var j = 0; j < n.length; j++) { s += n[j]; mapaPos.push(i); }
+    }
+    return { s: s, m: mapaPos };
+  }
+  function abreBusca(termo) {
+    abreGaveta("#gaveta-busca");
+    var c = $("#busca-campo");
+    if (typeof termo === "string") { c.value = termo; busca(); }
+    setTimeout(function () { c.focus(); c.select(); }, 60);
+  }
+  var tBusca = 0;
+  $("#busca-campo").addEventListener("input", function () { clearTimeout(tBusca); tBusca = setTimeout(busca, 180); });
+  function busca() {
+    var q = $("#busca-campo").value.trim(), ul = $("#lista-busca"), info = $("#busca-info");
+    if (q.length < 2) { ul.innerHTML = ""; info.textContent = q ? "Digite ao menos duas letras." : ""; return; }
+    if (!indice) indice = VS.map(function (el) { var n = normaliza(el._texto); return { el: el, t: el._texto, s: n.s, m: n.m }; });
+    var nq = normaliza(q).s, html = "", total = 0, ocorr = 0;
+    indice.forEach(function (it) {
+      var p = it.s.indexOf(nq);
+      if (p < 0) return;
+      total++;
+      for (var k = p; k >= 0; k = it.s.indexOf(nq, k + nq.length)) ocorr++;
+      if (total > 300) return;
+      var a = it.m[p], b = it.m[p + nq.length - 1] + 1;
+      var ini = Math.max(0, a - 55), fim = Math.min(it.t.length, b + 70);
+      var antes = it.t.slice(ini, a), depois = it.t.slice(b, fim);
+      if (ini > 0) antes = "…" + antes.replace(/^\S*\s/, "");
+      if (fim < it.t.length) depois = depois.replace(/\s\S*$/, "") + "…";
+      html += '<li><button type="button" data-ir="' + it.el.id + '"><span class="ref">' + esc(ref(it.el)) + '</span><span class="trecho">' + esc(antes) + "<mark>" + esc(it.t.slice(a, b)) + "</mark>" + esc(depois) + "</span></button></li>";
+    });
+    ul.innerHTML = html;
+    info.textContent = total ? ocorr + (ocorr === 1 ? " ocorrência" : " ocorrências") + " em " + total + (total === 1 ? " versículo" : " versículos") + (total > 300 ? " (mostrando 300)" : "") : "Nenhum resultado.";
+  }
+
+  /* ---------- seleção: destacar, copiar, buscar, ver no estudo ---------- */
+  var pop = $("#sel-pop"), selAtual = null;
+  function temSelecao() { var s = getSelection(); return s && !s.isCollapsed && s.toString().trim().length > 0; }
+  function versoDe(n) { var e = n && (n.nodeType === 1 ? n : n.parentElement); return e ? e.closest(".vs") : null; }
+  function escondePop() { pop.classList.remove("on"); selAtual = null; }
+  var tSel = 0;
+  D.addEventListener("selectionchange", function () { clearTimeout(tSel); tSel = setTimeout(avaliaSelecao, 160); });
+  function avaliaSelecao() {
+    if (!temSelecao()) { escondePop(); return; }
+    var s = getSelection(), r = s.getRangeAt(0);
+    if (!fluxo.contains(r.commonAncestorContainer)) { escondePop(); return; }
+    var a = versoDe(r.startContainer) || versoDe(r.endContainer), b = versoDe(r.endContainer) || a;
+    if (!a) { escondePop(); return; }
+    var lista = VS.slice(Math.min(a._i, b._i), Math.max(a._i, b._i) + 1);
+    selAtual = { versos: lista, texto: s.toString().replace(/\s+/g, " ").trim() };
+    var todos = lista.every(function (el) { return destaques.indexOf(el.id) >= 0; });
+    $('[data-a="destacar"]', pop).textContent = todos ? "Remover destaque" : "Destacar";
+    $('[data-a="buscar"]', pop).hidden = selAtual.texto.length > 40;
+    pop.classList.add("on");
+    var rc = r.getBoundingClientRect(), pw = pop.offsetWidth, ph = pop.offsetHeight;
+    var top = rc.top - ph - 10;
+    if (top < 8) top = rc.bottom + 10;
+    pop.style.top = Math.min(top, innerHeight - ph - 8) + "px";
+    pop.style.left = Math.max(8, Math.min(innerWidth - pw - 8, rc.left + rc.width / 2 - pw / 2)) + "px";
+  }
+  ["pointerdown", "mousedown"].forEach(function (t) { pop.addEventListener(t, function (e) { e.preventDefault(); }); });
+  pop.addEventListener("click", function (e) {
+    var b = e.target.closest("button");
+    if (!b || !selAtual) return;
+    var a = b.dataset.a, vs = selAtual.versos, texto = selAtual.texto;
+    var r = vs.length > 1 ? refLonga(vs[0]) + "–" + cauda(ref(vs[vs.length - 1])) : refLonga(vs[0]);
+    if (vs.length > 1 && vs[0]._sec !== vs[vs.length - 1]._sec) r = refLonga(vs[0]) + " a " + ref(vs[vs.length - 1]);
+    if (a === "destacar") {
+      var todos = vs.every(function (el) { return destaques.indexOf(el.id) >= 0; });
+      vs.forEach(function (el) {
+        var i = destaques.indexOf(el.id);
+        if (todos && i >= 0) destaques.splice(i, 1);
+        if (!todos && i < 0) destaques.push(el.id);
+      });
+      grava("destaques", destaques);
+      pintaDestaques();
+      aviso(todos ? "Destaque removido" : "Destaque salvo");
+    } else if (a === "copiar") {
+      copia("“" + texto + "” (" + r + ")");
+    } else if (a === "buscar") {
+      getSelection().removeAllRanges();
+      escondePop();
+      abreBusca(texto);
+      return;
+    } else if (a === "estudo") {
+      window.open(J.estudo + "#" + (vs[0].getAttribute("data-e") || vs[0].id), "_blank");
+    }
+    getSelection().removeAllRanges();
+    escondePop();
+  });
+  function copia(t) {
+    function reserva() {
+      var ta = D.createElement("textarea");
+      ta.value = t; ta.style.position = "fixed"; ta.style.opacity = "0";
+      D.body.appendChild(ta); ta.select();
+      try { D.execCommand("copy"); aviso("Copiado com a referência"); } catch (e) { aviso("Não foi possível copiar"); }
+      ta.remove();
+    }
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(t).then(function () { aviso("Copiado com a referência"); }, reserva);
+    else reserva();
+  }
+  var tAviso = 0;
+  function aviso(t) {
+    var a = $("#aviso");
+    a.textContent = t;
+    a.classList.add("on");
+    clearTimeout(tAviso);
+    tAviso = setTimeout(function () { a.classList.remove("on"); }, 1700);
+  }
+
+  /* ---------- painel Aa ---------- */
+  function tamAtual() { return prefs.tam == null ? J.tamPadrao() : prefs.tam; }
+  function marcaAa() {
+    $$("#aa .op").forEach(function (g) {
+      var v = g.dataset.p === "n" ? prefs.n : prefs[g.dataset.p];
+      $$("button", g).forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.v === v)); });
+    });
+    $$("#aa .chk input").forEach(function (c) { c.checked = prefs[c.dataset.p] === "sim"; });
+    var t = tamAtual(), html = "";
+    J.TAMS.forEach(function (px, i) { html += '<i class="' + (i <= t ? "on" : "") + '" data-i="' + i + '" title="' + px + ' px"></i>'; });
+    $("#pontos").innerHTML = html;
+    $("#op-n").hidden = innerWidth < 900 || prefs.modo === "rolagem";
+  }
+  function muda(k, v) {
+    var alvo = leitura;
+    prefs[k] = v;
+    grava("prefs", prefs);
+    J.aplica(prefs);
+    marcaAa();
+    refaz(alvo);
+  }
+  function abreAa() { fechaPaineis(); mostraMenu(true); marcaAa(); $("#aa").classList.add("on"); }
+  $$("#aa .op").forEach(function (g) {
+    g.addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) muda(g.dataset.p, b.dataset.v); });
+  });
+  $$("#aa .chk input").forEach(function (c) { c.addEventListener("change", function () { muda(c.dataset.p, c.checked ? "sim" : "nao"); }); });
+  $$("#aa .tam > button").forEach(function (b) {
+    b.addEventListener("click", function () { muda("tam", Math.max(0, Math.min(J.TAMS.length - 1, tamAtual() + Number(b.dataset.t)))); });
+  });
+  $("#pontos").addEventListener("click", function (e) { var i = e.target.closest("i"); if (i) muda("tam", Number(i.dataset.i)); });
+  $("#restaurar").addEventListener("click", function () {
+    for (var k in J.PADRAO) prefs[k] = J.PADRAO[k];
+    muda("tam", null);
+  });
+  D.addEventListener("pointerdown", function (e) {
+    if ($("#aa").classList.contains("on") && !e.target.closest("#aa,#bt-aa")) { $("#aa").classList.remove("on"); }
+  }, true);
+  if (window.matchMedia) {
+    var mq = matchMedia("(prefers-color-scheme: dark)");
+    if (mq.addEventListener) mq.addEventListener("change", function () { if (prefs.tema === "sistema") atualiza(); });
+  }
+
+  /* ---------- tamanho da janela ---------- */
+  var tRes = 0, largura = innerWidth, altura = innerHeight;
+  addEventListener("resize", function () {
+    clearTimeout(tRes);
+    tRes = setTimeout(function () {
+      if (innerWidth === largura && innerHeight === altura) return;
+      largura = innerWidth; altura = innerHeight;
+      var alvo = leitura;
+      J.aplica(prefs);
+      marcaAa();
+      refaz(alvo);
+    }, 140);
+  });
+
+  /* ---------- início ---------- */
+  pintaDestaques();
+  var hash = decodeURIComponent((location.hash || "").slice(1));
+  var inicial = (hash && D.getElementById(hash)) || D.getElementById(ler("pos", "") || "capa") || secoes[0];
+  if (inicial.tagName !== "SECTION" && !inicial.classList.contains("vs")) inicial = inicial.closest("section") || secoes[0];
+  refaz(inicial);
+  /* ao abrir, mostra a barra por alguns segundos para o leitor saber onde ficam as opções */
+  mostraMenu(true);
+  agendaFecha(3500);
+  if (D.fonts && D.fonts.ready) D.fonts.ready.then(function () { refaz(leitura); });
+})();
+</script>
+</body>
+</html>

@@ -1,4 +1,5 @@
-/* Leitor de Jubileus: páginas, sumário, busca, marcadores, destaques e ajustes de aparência. */
+/* Leitor dos livros traduzidos: páginas, sumário, busca, marcadores, destaques e ajustes de aparência.
+   Os dados do livro (título, prefixo das referências, unidade, versão de estudo) vêm de window.JUB. */
 (function () {
   "use strict";
   var D = document, R = D.documentElement, J = window.JUB, prefs = J.prefs;
@@ -8,19 +9,23 @@
   /* Armazenamento no navegador; quando ele recusa (página aberta como data:), fica só na memória. */
   var MEM = {};
   function ler(k, padrao) {
-    try { var v = localStorage.getItem("jub-" + k); if (v !== null) return JSON.parse(v); }
+    try { var v = localStorage.getItem(J.chave + "-" + k); if (v !== null) return JSON.parse(v); }
     catch (e) { if (k in MEM) return MEM[k]; }
     return padrao;
   }
-  function grava(k, v) { MEM[k] = v; try { localStorage.setItem("jub-" + k, JSON.stringify(v)); } catch (e) {} }
+  function grava(k, v) {
+    MEM[k] = v;
+    /* a aparência vale para todos os livros; posição, marcadores e destaques, para cada livro */
+    try { localStorage.setItem(k === "prefs" ? "leitor-prefs" : J.chave + "-" + k, JSON.stringify(v)); } catch (e) {}
+  }
 
   var leitor = $("#leitor"), fluxo = $("#fluxo");
   var secoes = $$("section.cap", fluxo);
-  var VS = $$("p.vs", fluxo), N = VS.length;
+  var VS = $$(".vs", fluxo), N = VS.length;
   var acumulado = [], totalPal = 0;
   VS.forEach(function (el, i) {
     el._i = i;
-    el._sec = el.parentNode;
+    el._sec = el.closest("section");
     var num = $(".v", el);
     el._texto = num ? el.textContent.slice(num.textContent.length) : el.textContent;
     el._pal = (el._texto.match(/\S+/g) || []).length;
@@ -28,7 +33,8 @@
     totalPal += el._pal;
   });
   function ref(el) { return el ? el.getAttribute("data-ref") : ""; }
-  function refLonga(el) { var r = ref(el); return r === "Prólogo" ? "Jubileus, prólogo" : "Jubileus " + r; }
+  function refLonga(el) { return el.getAttribute("data-rl") || ref(el); }
+  function cauda(r) { return r.split(/[:,]/).pop(); }
 
   var sec = null, pagina = 0, paginas = 1, passo = 1, mapa = [], ancora = null;
   /* leitura: o ponto que o leitor escolheu ou alcançou virando páginas; os relayouts voltam a ele */
@@ -70,7 +76,7 @@
     sec.classList.add("atual");
   }
   function mapear() {
-    mapa = $$("p.vs", sec).map(function (el) { var f = faixa(el); return { el: el, ini: f.ini, fim: f.fim }; });
+    mapa = $$(".vs", sec).map(function (el) { var f = faixa(el); return { el: el, ini: f.ini, fim: f.fim }; });
     var ult = sec.lastElementChild;
     paginas = Math.max(1, (mapa.length ? mapa[mapa.length - 1].fim : faixa(ult).fim) + 1);
   }
@@ -141,7 +147,7 @@
   }
   function capituloAnterior() {
     var s = secaoAtual(), i = secoes.indexOf(s);
-    var primeiro = $("p.vs", s);
+    var primeiro = $(".vs", s);
     var noInicio = !ancora || ancora === s || ancora === primeiro && (!modoPag() || pagina === 0);
     salvaHistorico();
     irPara(noInicio && i > 0 ? secoes[i - 1] : s);
@@ -193,24 +199,24 @@
     }
     var s = secaoAtual(), titulo = s.getAttribute("data-titulo") || "";
     $("#cabeca").textContent = titulo;
-    $("#topo-tit").textContent = titulo ? "Jubileus · " + titulo : "Jubileus";
+    $("#topo-tit").textContent = titulo ? J.titulo + " · " + titulo : J.titulo;
 
     var vis = versosNaPagina(), ult = vis.length ? vis[vis.length - 1] : null;
     var lidas = ult ? acumulado[ult._i] + ult._pal : (ancora && ancora._sec ? acumulado[ancora._i] : 0);
-    if (!ult && ancora && ancora.tagName === "SECTION" && ancora !== secoes[0]) { var pv = $("p.vs", ancora); lidas = pv ? acumulado[pv._i] : 0; }
+    if (!ult && ancora && ancora.tagName === "SECTION" && ancora !== secoes[0]) { var pv = $(".vs", ancora); lidas = pv ? acumulado[pv._i] : 0; }
     var pct = Math.round(100 * lidas / totalPal);
     $("#prog").style.width = pct + "%";
     $("#rod-dir").textContent = s === secoes[0] ? "" : pct + "%";
 
     var esq = "";
     if (s !== secoes[0]) {
-      var i0 = ancora && ancora._sec ? ancora._i : ($("p.vs", s) || VS[0])._i;
-      var ultSec = $$("p.vs", s).pop();
+      var i0 = ancora && ancora._sec ? ancora._i : ($(".vs", s) || VS[0])._i;
+      var ultSec = $$(".vs", s).pop();
       var modo = rodModo % 4;
       if (!modoPag() && modo === 2) modo = 3;
-      if (modo === 0) esq = minutos(acumulado[ultSec._i] + ultSec._pal - acumulado[i0]) + " restantes no capítulo";
+      if (modo === 0) esq = minutos(acumulado[ultSec._i] + ultSec._pal - acumulado[i0]) + " restantes " + J.no;
       else if (modo === 1) esq = minutos(totalPal - acumulado[i0]) + " restantes no livro";
-      else if (modo === 2) esq = "Página " + (pagina + 1) + " de " + paginas + " no capítulo";
+      else if (modo === 2) esq = "Página " + (pagina + 1) + " de " + paginas + " " + J.no;
       else esq = "Posição " + (i0 + 1) + " de " + N;
     }
     $("#rod-esq").textContent = esq;
@@ -327,7 +333,7 @@
     else if (!pag && k === "ArrowDown") leitor.scrollBy({ top: 70 });
     else if (!pag && k === "ArrowUp") leitor.scrollBy({ top: -70 });
     else if (k === "Home") irPara(secaoAtual());
-    else if (k === "End") { var vs = $$("p.vs", secaoAtual()); irPara(vs[vs.length - 1]); }
+    else if (k === "End") { var vs = $$(".vs", secaoAtual()); irPara(vs[vs.length - 1]); }
     else if (k === "/") abreBusca();
     else if (k === "t" || k === "T") abreSumario("sumario");
     else if (k === "b" || k === "B") alternaMarcador();
@@ -370,7 +376,7 @@
     if (abaAtual === "sumario") {
       var atual = secaoAtual();
       secoes.slice(1).forEach(function (s) {
-        var pv = $("p.vs", s);
+        var pv = $(".vs", s);
         html += '<li' + (s === atual ? ' class="atual"' : "") + '><button type="button" data-ir="' + s.id + '"><span class="ref">' + esc(s.getAttribute("data-titulo")) + '</span><span class="trecho">' + esc(trecho(pv ? pv._texto : "", 110)) + "</span></button></li>";
       });
     } else {
@@ -469,7 +475,7 @@
   /* ---------- seleção: destacar, copiar, buscar, ver no estudo ---------- */
   var pop = $("#sel-pop"), selAtual = null;
   function temSelecao() { var s = getSelection(); return s && !s.isCollapsed && s.toString().trim().length > 0; }
-  function versoDe(n) { var e = n && (n.nodeType === 1 ? n : n.parentElement); return e ? e.closest("p.vs") : null; }
+  function versoDe(n) { var e = n && (n.nodeType === 1 ? n : n.parentElement); return e ? e.closest(".vs") : null; }
   function escondePop() { pop.classList.remove("on"); selAtual = null; }
   var tSel = 0;
   D.addEventListener("selectionchange", function () { clearTimeout(tSel); tSel = setTimeout(avaliaSelecao, 160); });
@@ -496,7 +502,7 @@
     var b = e.target.closest("button");
     if (!b || !selAtual) return;
     var a = b.dataset.a, vs = selAtual.versos, texto = selAtual.texto;
-    var r = vs.length > 1 ? refLonga(vs[0]) + "–" + ref(vs[vs.length - 1]).split(":").pop() : refLonga(vs[0]);
+    var r = vs.length > 1 ? refLonga(vs[0]) + "–" + cauda(ref(vs[vs.length - 1])) : refLonga(vs[0]);
     if (vs.length > 1 && vs[0]._sec !== vs[vs.length - 1]._sec) r = refLonga(vs[0]) + " a " + ref(vs[vs.length - 1]);
     if (a === "destacar") {
       var todos = vs.every(function (el) { return destaques.indexOf(el.id) >= 0; });
@@ -516,7 +522,7 @@
       abreBusca(texto);
       return;
     } else if (a === "estudo") {
-      window.open("jubileus-leitura.html#" + vs[0].id, "_blank");
+      window.open(J.estudo + "#" + (vs[0].getAttribute("data-e") || vs[0].id), "_blank");
     }
     getSelection().removeAllRanges();
     escondePop();

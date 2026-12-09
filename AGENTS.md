@@ -57,7 +57,7 @@ Os arquivos de 01-fontes, 02, 03 e 04 são somente leitura.
 4. Traduza o versículo.
 5. Releia o capítulo inteiro contra a fonte, versículo a versículo, procurando palavra pulada, palavra acrescentada e versículos fundidos.
 6. Compare com uma tradução de apoio. Omissão ou erro seu: corrija. Diferença de interpretação: mantenha a sua se ela estiver mais perto do original, e explique em nota.
-7. Atualize GLOSSARIO.md e PROGRESSO.md e faça o commit do capítulo.
+7. Atualize GLOSSARIO.md e PROGRESSO.md e faça o commit do capítulo. Ao fim de cada lote, atualize a tabela de nomes do livro em ferramentas/leitura-fluida/ e gere de novo o leitor do livro e a estante; o leitor entra no mesmo commit do lote (F45).
 
 ## Regras de fidelidade
 

@@ -49,8 +49,8 @@ sup.d { font: .6em/1 var(--ui); color: var(--acc); vertical-align: .55em; margin
 [data-original="nao"] .orig { display: none; }
 [data-marcas="nao"] .a { color: inherit; }
 [data-marcas="nao"] sup.d { display: none; }
-p.vs.destaque { background: var(--hl); box-shadow: 0 0 0 2px var(--hl); }
-p.vs.piscar { animation: piscar 1.6s ease-out; }
+.vs.destaque { background: var(--hl); box-shadow: 0 0 0 2px var(--hl); }
+.vs.piscar { animation: piscar 1.6s ease-out; }
 @keyframes piscar { 0%, 30% { background: var(--hl); box-shadow: 0 0 0 4px var(--hl); } 100% { background: transparent; box-shadow: none; } }
 
 /* capa */
@@ -153,3 +153,11 @@ p.vs.piscar { animation: piscar 1.6s ease-out; }
 #aviso.on { opacity: 1; transform: translate(-50%, 0); }
 #marcador-canto { position: fixed; top: 0; right: max(14px, calc((100vw - var(--maxw)) / 2 - 10px)); width: 16px; height: 30px; background: var(--acc); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 76%, 0 100%); opacity: 0; transition: opacity .2s; z-index: 5; pointer-events: none; }
 #marcador-canto.on { opacity: .85; }
+
+/* livros em rolo: as linhas correm em parágrafos, com o número da linha pequeno no ponto onde cada uma começa */
+p.par { margin: 0 0 .9em; text-align: var(--alinha); hyphens: auto; orphans: 2; widows: 2; }
+p.par span.v { min-width: 0; margin: 0 .3em 0 .25em; }
+p.par > span.vs:first-child span.v { margin-left: 0; }
+.lac { color: var(--soft); }
+.vl { font-variant-caps: small-caps; letter-spacing: .02em; }
+.fr { display: block; font: 600 .62em/1.2 var(--ui); letter-spacing: .12em; text-transform: uppercase; color: var(--soft); margin: 1.4em 0 .6em; }
