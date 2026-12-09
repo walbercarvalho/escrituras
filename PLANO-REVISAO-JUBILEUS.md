@@ -24,9 +24,9 @@ Fora: nova conferência da transcrição (só quando uma dúvida pedir); obter o
 | Nº | Etapa | Quem | Previsto | Real | Tokens | Modelo | Estado |
 |---|---|---|---|---|---|---|---|
 | 0 | Escopo, ordem e paradas (F49) | os dois | sem previsão | ~10 min | não medido | Opus 5.5 | feita |
-| 1 | Plano em etapas | Claude | 15 min | | 30–60 mil | Sonnet 5.5 | próxima |
-| 2 | Varredura de coerência dos termos (B) | Claude | 1 h 30 | | 200–400 mil | Opus 5.5 | pendente |
-| 3 | Lote 1-5 (A + C), com parada | Claude | 1 h 30 | | 300–500 mil | Opus 5.5 | pendente |
+| 1 | Plano em etapas | Claude | 15 min | ~20 min (aprox.) | 30–60 mil | Sonnet 5.5 | feita |
+| 2 | Varredura de coerência dos termos (B) | Claude | 1 h 30 | ~2 h (aprox.) | 200–400 mil | Opus 5.5 | feita |
+| 3 | Lote 1-5 (A + C), com parada | Claude | 1 h 30 | | 300–500 mil | Opus 5.5 | próxima |
 | 4 | Walber ajusta o critério | Walber | 15 min | | ~10 mil | — | pendente |
 | 5-13 | Lotes 6-10 a 46-50 | Claude | 1 h 30 cada (46-50: 1 h 15) | | 300–500 mil cada | Opus 5.5 | pendente |
 | 14 | Nomes e Tosaka (D) | os dois | 1 h | | 100–200 mil | Opus 5.5 | pendente |
@@ -41,4 +41,4 @@ Sessão nova recomendada nos lotes 21-25 e 36-40, ou antes se a conversa passar 
 
 ## Lições
 
-Nenhuma ainda.
+- 09/12, termos: a varredura por raiz consonantal achou deriva real entre lotes (ተምዐ, ፈነወ, ሠረወ); a comparação forma por forma só dava ruído. Consultar o glossário pela grafia ge’ez durante a tradução e rodar a varredura ao fim de cada livro (L087).

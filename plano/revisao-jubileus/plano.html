@@ -457,9 +457,9 @@ const CONFIG = {
 const lote = (n, nome, curto, dep, extra) => Object.assign({n, nome, curto, quem: "c", st: "pendente", dep, est: 90, estTxt: "1 h 30", tok: "300–500 mil", mod: "Opus 5.5", k: "opus", pq: "Julgamento filológico: imagem do impresso, aparato e Leslau em cada [?]"}, extra || {});
 const TAREFAS = [
   {n: "0", nome: "Escopo, ordem e paradas da revisão (F49)", curto: "Decisões", quem: "b", st: "feita", est: 0, estTxt: "sem previsão", real: 10, realTxt: "~10 min", tok: "não medido", mod: "Opus 5.5 (feito)", k: "opus", pq: "Três perguntas, uma por vez; respostas na F49"},
-  {n: "1", nome: "Plano em etapas da revisão", curto: "Plano", quem: "c", st: "proxima", dep: ["0"], est: 15, estTxt: "15 min", tok: "30–60 mil", mod: "Sonnet 5.5", k: "sonnet", pq: "Modelo pronto; só dados"},
-  {n: "2", nome: "Varredura de coerência dos termos nos 50 capítulos (B)", curto: "Termos", quem: "c", st: "pendente", dep: ["1"], est: 90, estTxt: "1 h 30", tok: "200–400 mil", mod: "Opus 5.5", k: "opus", pq: "O script acha as variações; decidir se o contexto obriga a variar é julgamento"},
-  lote("3", "Lote 1-5: releitura (A) e dúvidas [?] (C), com parada para Walber", "1-5", ["2"]),
+  {n: "1", nome: "Plano em etapas da revisão", curto: "Plano", quem: "c", st: "feita", dep: ["0"], est: 15, estTxt: "15 min", real: 20, realTxt: "~20 min, aproximado", tok: "30–60 mil", mod: "Sonnet 5.5", k: "sonnet", pq: "Modelo pronto; só dados"},
+  {n: "2", nome: "Varredura de coerência dos termos nos 50 capítulos (B)", curto: "Termos", quem: "c", st: "feita", dep: ["1"], est: 90, estTxt: "1 h 30", real: 120, realTxt: "~2 h, aproximado", tok: "200–400 mil", mod: "Opus 5.5", k: "opus", pq: "O script acha as variações; decidir se o contexto obriga a variar é julgamento"},
+  lote("3", "Lote 1-5: releitura (A) e dúvidas [?] (C), com parada para Walber", "1-5", ["2"], {st: "proxima"}),
   {n: "4", nome: "Walber ajusta o critério da revisão", curto: "Ajuste", quem: "w", st: "pendente", dep: ["3"], est: 15, estTxt: "15 min", tok: "~10 mil", mod: "—", k: "", pq: "Parada da F49, pergunta 3"},
   lote("5", "Lote 6-10", "6-10", ["4"], {sessao: "Sessão nova a partir daqui se a conversa passar de ~500 mil tokens; Opus 5.5"}),
   lote("6", "Lote 11-15", "11-15", ["5"]),
@@ -488,7 +488,9 @@ const RECOMENDADAS = [
 const MUDANCAS = [
   {data: "09/12/2026", oque: "Escopo da revisão: A, B, C e D", porque: "Walber marcou as quatro opções; a recomendação era A + B", tipo: "Escopo", quem: "Walber", impacto: [{em: "Escopo", txt: "as 244 dúvidas [?] e os nomes entram nesta revisão", sentido: ""}, {em: "Tempo", txt: "cerca de 10 lotes em vez de uma releitura só", sentido: "pior"}]},
 ];
-const LICOES = [];
+const LICOES = [
+  {fase: "Termos", data: "09/12", titulo: "Varredura por raiz acha deriva de termos entre lotes", texto: "A comparação forma por forma deu 245 casos de ruído; por raiz consonantal, 115 pares legíveis e deriva real (ተምዐ, ፈነወ, ሠረወ). ", mudou: "Consultar o glossário pela grafia ge’ez durante a tradução; rodar a varredura ao fim de cada livro (L087)."}
+];
 // ======================================================================================
 
 // Aparência: Automático (segue o sistema), Claro ou Escuro; a escolha fica guardada neste navegador
