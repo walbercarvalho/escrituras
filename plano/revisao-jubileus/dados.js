@@ -48,9 +48,9 @@ const TAREFAS = [
   {n: "4", nome: "Walber ajusta o critério da revisão", curto: "Ajuste", quem: "w", st: "feita", dep: ["3"], est: 15, estTxt: "15 min", real: 5, realTxt: "~5 min (F51)", tok: "~10 mil", mod: "—", k: "", pq: "Parada da F49, pergunta 3"},
   lote("5", "Lote 6-10", "6-10", ["4"], {st: "feita", real: 90, realTxt: "~1 h 30, junto com 11-15", tok: "~1,6 milhão (5 leitores A + 1 C)", mod: "Sonnet 5.5 (A) e Opus 5.5 (C e conferência), feito", sessao: "Sessão nova a partir daqui se a conversa passar de ~500 mil tokens; Opus 5.5"}),
   lote("6", "Lote 11-15", "11-15", ["5"], {st: "feita", real: 60, realTxt: "~1 h, junto com 6-10", tok: "~1,4 milhão (5 leitores A + 1 C)", mod: "Sonnet 5.5 (A) e Opus 5.5 (C e conferência), feito"}),
-  lote("7", "Lote 16-20", "16-20", ["6"], {st: "proxima"}),
-  lote("8", "Lote 21-25", "21-25", ["7"], {sessao: "Sessão nova recomendada: contexto longo; Opus 5.5"}),
-  lote("9", "Lote 26-30", "26-30", ["8"]),
+  lote("7", "Lote 16-20", "16-20", ["6"], {st: "feita", real: 25, realTxt: "~25 min, junto com 21-25", tok: "~1,3 milhão (5 leitores A + 1 C)", mod: "Sonnet 5.5 (A) e Opus 5.5 (C e conferência), feito"}),
+  lote("8", "Lote 21-25", "21-25", ["7"], {st: "feita", real: 25, realTxt: "~25 min, junto com 16-20", tok: "~1,5 milhão (5 leitores A + 1 C)", mod: "Sonnet 5.5 (A) e Opus 5.5 (C e conferência), feito"}),
+  lote("9", "Lote 26-30", "26-30", ["8"], {st: "proxima", sessao: "Sessão nova recomendada: contexto longo; Opus 5.5"}),
   lote("10", "Lote 31-35", "31-35", ["9"]),
   lote("11", "Lote 36-40", "36-40", ["10"], {sessao: "Sessão nova recomendada: contexto longo; Opus 5.5"}),
   lote("12", "Lote 41-45", "41-45", ["11"]),
@@ -71,11 +71,13 @@ const RECOMENDADAS = [
   {nome: "Lexicon Linguae Aethiopicae de Dillmann (1865)", tipo: "Fonte possível", para: "Dúvidas sem verbete no Leslau", porque: "O balanço aponta formas sem verbete; só se alguma dúvida pedir.", como: "Pedido a Walber pela F14 e F25 antes de baixar."},
 ];
 const MUDANCAS = [
+  {data: "09/12/2026", oque: "Método do AGENTS.md com lista de conferência, regra do [?] e leitor independente por lote (F52); contagem de ወ contra e na conferência", porque: "Walber pediu um jeito de evitar os erros que a revisão achou", tipo: "Processo", quem: "Walber", impacto: [{em: "Qualidade", txt: "traduções futuras já saem com a conferência que esta revisão faz"}]},
   {data: "09/12/2026", oque: "O ወ volta sempre como e, também no início de frase e na apódose (F51); dois lotes por rodada", porque: "Walber respondeu à parada da F49: seguir assim, sem nova parada até o 50; dez leitores A e dois C por rodada aproveitam o paralelo", tipo: "Método", quem: "Walber", impacto: [{em: "Tempo", txt: "dois lotes em ~2 h 30 em vez de ~3 h", sentido: "melhor"}, {em: "Qualidade", txt: "critério único para o ወ", sentido: "melhor"}]},
   {data: "09/12/2026", oque: "Lotes com cinco leitores em paralelo, triagem por script e Sonnet na releitura (F50)", porque: "Walber achou lentos os leitores e perguntou pelo servidor Ubuntu com Ollama; o servidor não tem Ollama nem GPU, e modelos abertos leem mal ge’ez", tipo: "Método", quem: "Walber", impacto: [{em: "Tempo", txt: "lote de ~1 h 30 para ~40 min", sentido: "melhor"}, {em: "Tokens", txt: "~1,5 milhão por lote", sentido: "pior"}]},
   {data: "09/12/2026", oque: "Escopo da revisão: A, B, C e D", porque: "Walber marcou as quatro opções; a recomendação era A + B", tipo: "Escopo", quem: "Walber", impacto: [{em: "Escopo", txt: "as 244 dúvidas [?] e os nomes entram nesta revisão", sentido: ""}, {em: "Tempo", txt: "cerca de 10 lotes em vez de uma releitura só", sentido: "pior"}]},
 ];
 const LICOES = [
+  {fase: "Lotes 16-25", data: "09/12", titulo: "Termo escrito com outra ordem da letra escapa da varredura", texto: "ሠረወ escrito ይሤሮ ficou arrancar em 20:4, 24:31 e 24:33; em 24:33 a nota dizia ዐ, e a imagem mostrou ፀ (gravado).", mudou: "Varredura pela raiz com todas as grafias da letra; nota de transcrição não dispensa reabrir a imagem (L090)."},
   {fase: "Lotes 6-15", data: "09/12", titulo: "Marca [?] por verbete não achado fecha quando se acha a raiz", texto: "21 das 67 marcas de 6-15 fecharam; quase todas diziam verbete não localizado. O leitor achou a raiz certa (ወ de wafaṭa, ś de śarrawa, mabbala). 137 + 94 trocas; só 2 recusadas.", mudou: "Antes de pôr [?] por falta de verbete, procurar a raiz sem afixos e com as letras fracas dentro dela (L089)."},
   {fase: "Lote 1-5", data: "09/12", titulo: "Leitor independente achou erro em 90 de 163 versículos", texto: "Cinco leitores com roteiro comum e imagens das fontes acharam palavra caída, forma verbal trocada e 3 erros de transcrição que a releitura de 08/12 não achou. 4 propostas recusadas na conferência.", mudou: "A releitura completa continua nos lotes seguintes; cada proposta só entra depois de conferida contra o ge’ez (L088)."},
   {fase: "Termos", data: "09/12", titulo: "Varredura por raiz acha deriva de termos entre lotes", texto: "A comparação forma por forma deu 245 casos de ruído; por raiz consonantal, 115 pares legíveis e deriva real (ተምዐ, ፈነወ, ሠረወ). ", mudou: "Consultar o glossário pela grafia ge’ez durante a tradução; rodar a varredura ao fim de cada livro (L087)."}

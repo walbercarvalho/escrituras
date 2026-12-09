@@ -30,7 +30,9 @@ Fora: nova conferência da transcrição (só quando uma dúvida pedir); obter o
 | 4 | Walber ajusta o critério | Walber | 15 min | ~5 min (F51) | ~10 mil | — | feita |
 | 5 | Lote 6-10 (A + C) | Claude | 40 min | ~1 h 30, junto com 11-15 | ~1,6 milhão | Sonnet 5.5 (A), Opus 5.5 (C e conferência) | feita |
 | 6 | Lote 11-15 (A + C) | Claude | 40 min | ~1 h, junto com 6-10 | ~1,4 milhão | Sonnet 5.5 (A), Opus 5.5 (C e conferência) | feita |
-| 7-13 | Lotes 16-20 a 46-50 (16-20 é a próxima) | Claude | 40 min cada (46-50: 35 min) | | 1,2–1,6 milhão cada | Sonnet 5.5 na releitura, Opus 5.5 nos [?] e na conferência (F50) | próxima: 16-20 |
+| 7 | Lote 16-20 (A + C) | Claude | 40 min | ~25 min, junto com 21-25 | ~1,3 milhão | Sonnet 5.5 (A), Opus 5.5 (C e conferência) | feita |
+| 8 | Lote 21-25 (A + C) | Claude | 40 min | ~25 min, junto com 16-20 | ~1,5 milhão | Sonnet 5.5 (A), Opus 5.5 (C e conferência) | feita |
+| 9-13 | Lotes 26-30 a 46-50 (26-30 é a próxima; sessão nova recomendada) | Claude | 40 min cada (46-50: 35 min) | | 1,2–1,6 milhão cada | Sonnet 5.5 na releitura, Opus 5.5 nos [?] e na conferência (F50) | próxima: 26-30 |
 | 14 | Nomes e Tosaka (D) | os dois | 1 h | | 100–200 mil | Opus 5.5 | pendente |
 | 15 | Revisão independente de amostra | Claude | 40 min | | 100–200 mil | Fable 5.2 | pendente |
 | 16 | Balanço, registro e commit final | Claude | 30 min | | 50–100 mil | Sonnet 5.5 | pendente |
@@ -42,9 +44,11 @@ Sessão nova recomendada nos lotes 21-25 e 36-40, ou antes se a conversa passar 
 - 09/12/2026, Walber: escopo A, B, C e D (recomendação era A + B). As 244 dúvidas e os nomes entram; cerca de dez lotes em vez de uma releitura só.
 - 09/12, F50: lotes com cinco leitores em paralelo, triagem por script e Sonnet na releitura. Motivo: Walber achou lentos os leitores e perguntou pelo servidor Ubuntu com Ollama; o servidor não tem Ollama nem GPU, e modelos abertos leem mal ge’ez. Impacto: lote de ~1 h 30 para ~40 min; ~1,5 milhão de tokens por lote.
 - 09/12, Walber, F51: o ወ volta sempre como e, também no início de frase; sem nova parada até o capítulo 50. Na prática, também o ወ de apódose; dois lotes por rodada (dez leitores A e dois C). Impacto: dois lotes em ~2 h 30.
+- 09/12, Walber, F52: método do AGENTS.md com lista de conferência, regra do [?] e leitor independente por lote; contagem de ወ contra e na conferência da sessão.
 
 ## Lições
 
 - 09/12, termos: a varredura por raiz consonantal achou deriva real entre lotes (ተምዐ, ፈነወ, ሠረወ); a comparação forma por forma só dava ruído. Consultar o glossário pela grafia ge’ez durante a tradução e rodar a varredura ao fim de cada livro (L087).
 - 09/12, lote 1-5: cinco leitores independentes acharam erro de texto em 90 de 163 versículos e 3 erros de transcrição que a releitura de 08/12 não achou; 4 propostas recusadas na conferência (L088).
 - 09/12, lotes 6-15: 21 das 67 marcas [?] fecharam, quase todas postas por verbete não localizado; o leitor achou a raiz certa (L089). 231 trocas, só 2 recusadas.
+- 09/12, lotes 16-25: ሠረወ escrito com ሤ escapou da varredura de termos (20:4, 24:31, 24:33); em 24:33 a nota dizia ዐ e a imagem mostrou ፀ (gravado). Varredura pela raiz com todas as grafias; nota não dispensa reabrir a imagem (L090). 150 trocas, 2 recusadas.
