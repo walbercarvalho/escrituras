@@ -11,8 +11,9 @@ Cada leitor recebe uma tarefa: **A** (releitura de UM capítulo, palavra por pal
 - `J/_trabalho/jubileus-NN-consultas.md` e `.json`: verbetes do Leslau já consultados, com página.
 - `J/_trabalho/jubileus-NN-retificacoes-transcricao.json`: trocas já feitas na transcrição recebida.
 - `J/_trabalho/revisao/triagem-AA-BB.md`: triagem por script (palavras pequenas do ge’ez sem par aparente no português). Serve só como ordem de atenção: ela erra para mais e para menos. Leia todas as unidades.
-- `GLOSSARIO.md` (raiz): formas fixadas. Procure pela grafia ge’ez, não pela palavra portuguesa. Leia as seções "Jubileus: revisão da coerência dos termos, 09/12/2026" e "Jubileus: revisão do lote 1-5, 09/12/2026". Não proponha voltar atrás no que elas fixaram. Os "pontos levantados e não decididos" do fim da seção do lote 1-5 (ካልእ, ኰነነ, ነገር/ነገረ, ordenado, estacte, profanar) ficam como estão: não proponha troca; se achar ocorrência relevante, registre como achado sem troca.
-- `LICOES.md` (raiz): L083, L084, L085 e L088, resumidas abaixo.
+- `GLOSSARIO.md` (raiz): formas fixadas. Procure pela grafia ge’ez, não pela palavra portuguesa. Leia as seções "Jubileus: revisão da coerência dos termos, 09/12/2026" e "Jubileus: revisão do lote 1-5, 09/12/2026" e "Jubileus: revisão dos lotes 6-10 e 11-15, 09/12/2026". Não proponha voltar atrás no que elas fixaram. Os "pontos levantados e não decididos" do fim da seção do lote 1-5 (ካልእ, ኰነነ, ነገር/ነገረ, ordenado, estacte, profanar) ficam como estão: não proponha troca; se achar ocorrência relevante, registre como achado sem troca.
+- `LICOES.md` (raiz): L083, L084, L085 e L088, resumidas abaixo, e L089 (para a tarefa C: marca posta por verbete não localizado costuma fechar quando se procura a raiz sem prefixos e sufixos e com as letras fracas ወ, የ, አ dentro dela).
+- Exemplos dos lotes 6-10 e 11-15: `J/_trabalho/revisao/lote-06-10/RELATORIO.md` e `lote-11-15/RELATORIO.md`.
 - `REVISAO-PENDENTE.md` (raiz): as dúvidas [?] registradas por capítulo.
 - Exemplo de propostas boas e de recusas: `J/_trabalho/revisao/lote-01-05/RELATORIO.md` e `J/_trabalho/revisao/lote-01-05/aceitas.json` (chave `recusadas`, com o motivo).
 
@@ -40,7 +41,7 @@ Abra o PNG com a ferramenta Read. Para ler uma linha pequena, recorte e amplie a
 Para cada unidade, percorra o ge’ez palavra por palavra contra o `portugues`:
 
 1. L083: palavras pequenas que caem: conjunções (ወ, እስመ, አላ, ከመ), preposições (እም, በ, ለ, ዲበ, ውስተ, ማእከለ), pronomes de objeto e dativos (ሊተ, ሎቱ), partículas (ኪያ, -ሂ, -ኒ, -ሰ), advérbios (ወትረ, ዳግመ), verbos auxiliares, preposição repetida (ለ... ወለ...: para... e para...).
-2. **Critério da F51:** todo ወ do ge’ez tem o seu "e" no português, inclusive o que abre a frase. Proponha repor cada "e" que caiu. Exceções que não são queda: o ወ que liga ao verbo seguinte numa construção que o português já marca de outro modo e a nota explica.
+2. **Critério da F51:** todo ወ do ge’ez tem o seu "e" no português, inclusive o que abre a frase. Proponha repor cada "e" que caiu. Vale também para o ወ de apódose, depois de oração temporal ou de gerúndio (6:1, 15:22: "e saiu", "e Egziabher subiu"). Exceções que não são queda: o ወ jussivo depois de ordem, vertido por que (6:20, 6:32); o ወ que liga ao verbo seguinte numa construção que o português já marca de outro modo e a nota explica.
 3. L084: compare a análise (`analise.md`) item por item com o português. O que a análise marcou (perífrase, modo, advérbio, construção, sufixo pronominal) tem de estar no português, ou a nota explica por quê.
 4. L085: leia prefixo e desinência de cada verbo na forma impressa (pessoa, número, gênero, perfeito/imperfeito/subjuntivo/imperativo, passivo, causativo/reflexivo). Não aceite a leitura corrente dos tradutores, de Gênesis ou do inglês se a forma do texto diz outra coisa. Exemplos do lote 1-5: ተንሥአ é levantar-se, não ser tomado; ተውህበ é foi dado, não foi colocado; ተጽሕፈ é foi escrito.
 5. Palavra acrescentada para fechar a frase em português tem de estar entre colchetes. Nada parafraseado, nada explicado dentro do texto. Repetição do original fica repetida.

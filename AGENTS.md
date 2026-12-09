@@ -55,9 +55,16 @@ Os arquivos de 01-fontes, 02, 03 e 04 são somente leitura.
    - copta saídico e licopolitano: Azevedo. O Takla é boáirico e entra só como apoio.
    A consulta é obrigatória para todo termo que entra no glossário e para toda palavra em que você hesitou ou divergiu das traduções de apoio.
 4. Traduza o versículo.
-5. Releia o capítulo inteiro contra a fonte, versículo a versículo, procurando palavra pulada, palavra acrescentada e versículos fundidos.
-6. Compare com uma tradução de apoio. Omissão ou erro seu: corrija. Diferença de interpretação: mantenha a sua se ela estiver mais perto do original, e explique em nota.
-7. Atualize GLOSSARIO.md e PROGRESSO.md e faça o commit do capítulo. Ao fim de cada lote, atualize a tabela de nomes do livro em ferramentas/leitura-fluida/ e gere de novo o leitor do livro e a estante; o leitor entra no mesmo commit do lote (F45).
+5. Releia o capítulo inteiro contra a fonte, versículo a versículo, procurando palavra pulada, palavra acrescentada e versículos fundidos. Percorra o original palavra por palavra e confira, em cada versículo:
+   - cada "e" do original tem o seu "e" no português, inclusive no início da frase e depois de oração de tempo (F51);
+   - preposição repetida continua repetida (para Sem e para seus filhos); partículas de realce e de contraste (também, porém) e pronomes de objeto e dativos (lhe, para si) não caem;
+   - a forma de cada verbo (pessoa, número, tempo, voz) é a do texto, não a da tradução conhecida (Gênesis, inglês);
+   - o que a análise do passo 2 marcou está no português, ou a nota diz por quê;
+   - palavra acrescentada está entre colchetes.
+6. Antes de marcar [?] por falta de verbete, procure a raiz sem prefixos e sufixos e com as letras fracas dentro dela (L089).
+7. Compare com uma tradução de apoio. Omissão ou erro seu: corrija. Diferença de interpretação: mantenha a sua se ela estiver mais perto do original, e explique em nota.
+8. Ao fim de cada lote, antes do commit, um leitor independente relê o lote contra o original e só escreve propostas com página e linha; cada proposta é conferida contra o original antes de entrar (L088).
+9. Atualize GLOSSARIO.md e PROGRESSO.md e faça o commit do capítulo. Ao fim de cada lote, atualize a tabela de nomes do livro em ferramentas/leitura-fluida/ e gere de novo o leitor do livro e a estante; o leitor entra no mesmo commit do lote (F45).
 
 ## Regras de fidelidade
 
