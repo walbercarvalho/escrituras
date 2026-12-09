@@ -398,4 +398,4 @@ Pendente: aprovação de Walber; 244 dúvidas reservadas para a revisão (F28); 
 Escopo A+B+C+D decidido por Walber (F49). [Plano da revisão](PLANO-REVISAO-JUBILEUS.md).
 
 - Frente B, coerência dos termos: feita. 112 trocas em 75 versículos, 11 verbetes do Leslau abertos, glossário atualizado, livro gerado de novo; conferência com 1308 registros e 0 falhas. [Relatório](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/revisao-b-termos.md).
-- Próximo: lote 1-5 (releitura e dúvidas), com parada para Walber.
+- Lote 1-5 (frentes A e C): feito. 204 trocas em 90 de 163 versículos, 3 retificações de transcrição, marcas [?] do livro de 244 para 241. [Relatório](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-01-05/RELATORIO.md). Parada para Walber.

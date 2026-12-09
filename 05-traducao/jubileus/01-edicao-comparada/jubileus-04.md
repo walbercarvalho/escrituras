@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወበሣልስ ፡ ሱባዔ ፡ በካልእ ፡ ኢዮቤልዉ ፡ ወለደቶ ፡ ለቃየን ፡ ወበራብዕ ፡ ወለደቶ ፡ ለአቤል ። ወበኃምስ ፡ ወለደታ ፡ ለአዋን ፡ ወለቱ ።
 
-E na terceira semana [de anos] do segundo jubileu ela deu à luz Qayan (Caim); na quarta, deu à luz Abel; e na quinta, deu à luz Awan, sua filha.
+E na terceira semana [de anos] do segundo jubileu ela deu à luz Qayan (Caim); e na quarta, deu à luz Abel; e na quinta, deu à luz Awan, filha dele.
 
 [Nota J04-N01](#j04-n01)
 
@@ -35,7 +35,7 @@ E o matou no campo, e seu sangue gritou da terra ao céu, chorando porque fora m
 
 ወዘለፎ ፡ እግዚአብሔር ፡ ለቃየን ፡ በእንተ ፡ አቤል ፡ በእንተ ፡ ዘቀተሎ ፡ ወገብረ ፡ ሎቱ ፡ ኑኅ ፡ ዲበ ፡ ምድር ፡ በእንተ ፡ ደመ ፡ እኁሁ ፡ ወረገሞ ፡ በዲበ ፡ ምድር ።
 
-E Egziabher (Deus) censurou Qayan por causa de Abel, porque o matou; concedeu-lhe prolongamento [de vida] sobre a terra[?], por causa do sangue de seu irmão, e o amaldiçoou sobre a terra.
+E Egziabher (Deus) repreendeu Qayan por causa de Abel, porque o matou; e concedeu-lhe prolongamento [de vida] sobre a terra[?], por causa do sangue de seu irmão, e o amaldiçoou sobre a terra.
 
 [Nota J04-N04](#j04-n04)
 
@@ -43,7 +43,7 @@ E Egziabher (Deus) censurou Qayan por causa de Abel, porque o matou; concedeu-lh
 
 በእንተ ፡ ዝንቱ ፡ ተጽሕፈ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ፡ ርጉም ፡ ዘይዘብጥ ፡ ካልኦ ፡ በእከይ ፡ ወይቤሉ ፡ ኵሎሙ ፡ እለ ፡ ርእዩ ፡ ይኩን ፡ ወሰብእ ፡ ዘርእየ ፡ ወኢነገረ ፡ ይኩን ፡ ርጉመ ፡ ከማሁ ።
 
-Por isso está escrito nas tábuas do céu: “Amaldiçoado [seja] quem golpeia seu próximo com maldade”. Todos os que viram disseram: “Seja [amaldiçoado]. E o ser humano que viu e não contou seja amaldiçoado como ele”.
+Por isso foi escrito nas tábuas do céu: “Amaldiçoado [seja] quem golpeia seu próximo com maldade”. E todos os que viram disseram: “Seja [amaldiçoado]. E o ser humano que viu e não contou seja amaldiçoado como ele”.
 
 [Nota J04-N05](#j04-n05)
 
@@ -51,7 +51,7 @@ Por isso está escrito nas tábuas do céu: “Amaldiçoado [seja] quem golpeia 
 
 በእንተዝ ፡ ንሕነ ፡ ናየድዕ ፡ መጺአነ ፡ ቅድመ ፡ እግዚአብሔር ፡ አምላክነ ፡ ኵሎ ፡ ኃጢአተ ፡ ዘይከውን ፡ ውስተ ፡ ሰማይ ፡ ወምድር ፡ ወዘበብርሃን ፡ ወዘበጽልመት ፡ ወዘበኵሉ ።
 
-Por isso nós damos a conhecer, ao comparecermos diante de Egziabher, nosso Amlak (Deus), todo pecado que acontece no céu e na terra, o que [acontece] na luz, na escuridão e em tudo.
+Por isso nós damos a conhecer, ao comparecermos diante de Egziabher, nosso Amlak (Deus), todo pecado que acontece no céu e na terra, e o que [acontece] na luz, e o que [acontece] na escuridão, e o que [acontece] em tudo.
 
 [Nota J04-N06](#j04-n06)
 
@@ -61,7 +61,7 @@ Por isso nós damos a conhecer, ao comparecermos diante de Egziabher, nosso Amla
 
 Comparação antiga (hebraico): על הבל ארבע שבועות. 11Q12, frag.1,4; Study Edition p.1204/PDF1229.
 
-E Adam e sua mulher ficaram lamentando por Abel durante quatro semanas de anos. No quarto ano da quinta semana alegraram-se. Ele conheceu novamente sua mulher, e ela lhe deu à luz um filho. Chamou seu nome Set (Sete), pois disse: “Egziabher levantou para nós outra semente na terra em lugar de Abel, pois Qayan o matou”.
+E Adam e sua mulher ficaram lamentando por Abel durante quatro semanas de anos. E no quarto ano da quinta semana alegraram-se. E ele conheceu novamente sua mulher, e ela lhe deu à luz um filho. E chamou seu nome Set (Sete), pois disse: “Egziabher levantou para nós outra semente na terra em lugar de Abel, pois Qayan o matou”.
 
 [Nota J04-N07](#j04-n07)
 
@@ -77,7 +77,7 @@ Na sexta semana [de anos], gerou Azura, sua filha.
 
 ወነሥአ ፡ ቃየን ፡ ለአዋን ፡ እኅቱ ፡ ሎቱ ፡ ብእሲተ ፡ ወወለደት ፡ ሎቱ ፡ ኤኖኅሃ ፡ በፍጻሜ ፡ ራብዕ ፡ ኢዮቤልዉ ። ወበአሐዱ ፡ ዓመት ፡ ዘሱባዔ ፡ ቀዳሚ ፡ ኃምስ ፡ ኢዮቤልዉ ፡ ተሐንጹ ፡ አብያት ፡ ውስተ ፡ ምድር ፡ ወሐነጸ ፡ ቃየን ፡ ሀገረ ፡ ወሰመያ ፡ ስማ ፡ በስመ ፡ ወልዱ ፡ ኤኖኅ ።
 
-E Qayan tomou Awan, sua irmã, por mulher para si, e ela lhe deu à luz Enoh (Enoque), ao fim do quarto jubileu. No primeiro ano da primeira semana do quinto jubileu foram construídas casas na terra. Qayan construiu uma cidade e chamou seu nome pelo nome de seu filho Enoh.
+E Qayan tomou Awan, sua irmã, por mulher para si, e ela lhe deu à luz Enoh (Enoque), ao fim do quarto jubileu. E no primeiro ano da primeira semana do quinto jubileu foram construídas casas na terra. E Qayan construiu uma cidade e chamou seu nome pelo nome de seu filho Enoh.
 
 [Nota J04-N09](#j04-n09)
 
@@ -93,7 +93,7 @@ E Adam conheceu Hewa, sua mulher, e ela deu à luz ainda nove filhos.
 
 ወበሱባዔ ፡ ኃምስ ፡ ዘኃምስ ፡ ኢዮቤልዉ ፡ ነሠአ ፡ ሴት ፡ ለአዙራ ፡ እኅቱ ፡ ሎቱ ፡ ብእሲተ ፡ ወበራብዑ ፡ ሎቱ ፡ ወለደት ፡ ሎቱ ፡ ሄኖስሃ ፡
 
-E na quinta semana do quinto jubileu Set tomou Azura, sua irmã, por mulher para si. No quarto [ano] dela, ela lhe deu à luz Henos (Enos).
+E na quinta semana do quinto jubileu Set tomou Azura, sua irmã, por mulher para si. E no quarto [ano] dela, ela lhe deu à luz Henos (Enos).
 
 [Nota J04-N11](#j04-n11)
 
@@ -109,15 +109,15 @@ Ele [foi] o primeiro a invocar o nome de Egziabher sobre a terra.
 
 ወበሳብዕ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ሣልስ ፡ ነሥአ ፡ ኤኖስ ፡ ኖአምሃ ፡ እኅቶ ፡ ሎቱ ፡ ብእሲተ ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በሣልስ ፡ ዓመት ፡ ዘኃምስ ፡ ሱባዔ ፡ ወሰመዮ ፡ ስሞ ፡ ቃይናን ።
 
-E no sétimo jubileu, na terceira semana, Enos tomou Noam, sua irmã, por mulher para si. Ela lhe deu à luz um filho no terceiro ano da quinta semana, e ele chamou seu nome Qaynan (Cainã).
+E no sétimo jubileu, na terceira semana, Enos tomou Noam, sua irmã, por mulher para si. E ela lhe deu à luz um filho no terceiro ano da quinta semana, e ele chamou seu nome Qaynan (Cainã).
 
 [Nota J04-N13](#j04-n13)
 
 ## 14
 
-ወበፍጸሜ ፡ ሳምን ፡ ኢዮቤልዉ ፡ ነሥአ ፡ ሎቱ ፡ ቃይናን ፡ ብእሲተ ፡ ሙአሌሊትሃ ፡ እኅቶ ፡ ሎቱ ፡ ብእሲተ ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በታስዕ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ቀዳሚ ፡ በሣልስ ፡ ዓመት ፡ በሱባዔሁ ፡ ለዝ ፡ ወጸውዐ ፡ ስሞ ፡ መላልኤል ።
+ወበፍጻሜ ፡ ሳምን ፡ ኢዮቤልዉ ፡ ነሥአ ፡ ሎቱ ፡ ቃይናን ፡ ብእሲተ ፡ ሙአሌሊትሃ ፡ እኅቶ ፡ ሎቱ ፡ ብእሲተ ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በታስዕ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ቀዳሚ ፡ በሣልስ ፡ ዓመት ፡ በሱባዔሁ ፡ ለዝ ፡ ወጸውዐ ፡ ስሞ ፡ መላልኤል ።
 
-E ao fim do oitavo jubileu Qaynan tomou para si uma mulher, Mualelit, sua irmã, por mulher para si. Ela lhe deu à luz um filho no nono jubileu, na primeira semana, no terceiro ano dessa semana; chamou seu nome Malalel (Maalalel).
+E ao fim do oitavo jubileu Qaynan tomou para si uma mulher, Mualelit, sua irmã, por mulher para si. E ela lhe deu à luz um filho no nono jubileu, na primeira semana, no terceiro ano dessa semana; e chamou seu nome Malalel (Maalalel).
 
 [Nota J04-N14](#j04-n14)
 
@@ -125,7 +125,7 @@ E ao fim do oitavo jubileu Qaynan tomou para si uma mulher, Mualelit, sua irmã,
 
 ወበካልእ ፡ ሱባዔ ፡ ዘዓሥር ፡ ኢዮቤልዉ ፡ ነሥአ ፡ ሎቱ ፡ መላልኤል ፡ ብእሲተ ፡ ዲናሃ ፡ ወለተ ፡ በራክኤል ፡ ወለተ ፡ እኅተ ፡ አቡሁ ፡ ሎቱ ፡ ብእሲተ ። ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በሱባዔ ፡ ሣልስ ፡ በሳድስ ፡ ዓመቱ ፡ ወጸውዐ ፡ ስሞ ፡ ያሬድሃ ፡ እስመ ፡ በመዋዕሊሁ ፡ ወረዱ ፡ መላእክተ ፡ እግዚአብሔር ፡ ውስተ ፡ ምድር ፡ እለ ፡ ተሰምዩ ፡ ትጉሃነ ፡ ከመ ፡ ይምሀርዎሙ ፡ ለደቂቀ ፡ እጓለ ፡ እመሕያው ፡ ወይግበሩ ፡ ፍትሐ ፡ ወርትዐ ፡ በዲበ ፡ ምድር ።
 
-E na segunda semana do décimo jubileu Malalel tomou para si uma mulher, Dina, filha de Barakel, filha da irmã de seu pai, por mulher para si. Ela lhe deu à luz um filho na terceira semana, no sexto ano dela; chamou seu nome Yared (Jarede), pois nos seus dias desceram à terra os anjos de Egziabher chamados Teguhan (Vigilantes), para ensinarem os filhos dos humanos e fazerem juízo e retidão sobre a terra[?].
+E na segunda semana do décimo jubileu Malalel tomou para si uma mulher, Dina, filha de Barakel, filha da irmã de seu pai, por mulher para si. E ela lhe deu à luz um filho na terceira semana, no sexto ano dela; e chamou seu nome Yared (Jarede), pois nos seus dias desceram à terra os anjos de Egziabher chamados Teguhan (Vigilantes), para ensinarem os filhos dos humanos e fazerem juízo e retidão sobre a terra[?].
 
 [Nota J04-N15](#j04-n15)
 
@@ -133,7 +133,7 @@ E na segunda semana do décimo jubileu Malalel tomou para si uma mulher, Dina, f
 
 ወበዓሥር ፡ ወአሐዱ ፡ ኢዮቤልዉ ፡ ነሥአ ፡ ሎቱ ፡ ያሬድ ፡ ብእሲተ ፡ ወስማ ፡ ባረከ ፡ ወለተ ፡ ራሱእያል ፡ ወለተ ፡ እኅተ ፡ አቡሁ ፡ ሎቱ ፡ ብእሲተ ፡ በሱባዔ ፡ ራብዕ ፡ ዘኢዮቤልዉ ፡ ዝንቱ ። ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በሱባዔ ፡ ኃምስ ፡ በራብዕ ፡ ዓመት ፡ ዘኢዮቤልዉ ፡ ወጸውዐ ፡ ስሞ ፡ ሄኖክ ።
 
-E no décimo primeiro jubileu Yared tomou para si uma mulher, e seu nome [era] Baraka, filha de Rasueyal, filha da irmã de seu pai, por mulher para si, na quarta semana deste jubileu. Ela lhe deu à luz um filho na quinta semana, no quarto ano do jubileu[?]; chamou seu nome Henok (Enoque).
+E no décimo primeiro jubileu Yared tomou para si uma mulher, e seu nome [era] Baraka, filha de Rasueyal, filha da irmã de seu pai, por mulher para si, na quarta semana deste jubileu. E ela lhe deu à luz um filho na quinta semana, no quarto ano do jubileu[?]; e chamou seu nome Henok (Enoque).
 
 [Nota J04-N16](#j04-n16)
 
@@ -141,7 +141,7 @@ E no décimo primeiro jubileu Yared tomou para si uma mulher, e seu nome [era] B
 
 ውእቱ ፡ ቀዳሚ ፡ ተምህረ ፡ መጽሐፈ ፡ ወትምህርተ ፡ ወጥበበ ፡ እምእጓለ ፡ እመሕያው ፡ እምእለ ፡ ተወልዱ ፡ ዲበ ፡ ምድር ። ወዘጸሐፈ ፡ ተአምረ ፡ ሰማይ ፡ በከመ ፡ ሥርዓተ ፡ አውራኂሆሙ ፡ ውስተ ፡ መጽሐፍ ። ከመ ፡ ያእምሩ ፡ እጓለ ፡ እመሕያው ፡ ጊዜ ፡ ዓመታት ፡ በከመ ፡ ሥርዐታቲሆሙ ፡ ለለ ፡ ወርኆሙ ።
 
-Ele [foi] o primeiro dentre os humanos nascidos sobre a terra a aprender escrita, instrução e sabedoria e a escrever os sinais do céu, segundo a ordenação de seus meses, em um livro, para que os humanos conhecessem os tempos dos anos segundo as ordenações de cada um de seus meses.
+Ele [foi] o primeiro dentre os humanos, dentre os que nasceram sobre a terra, a aprender escrita, instrução e sabedoria e a escrever os sinais do céu, segundo a ordenação de seus meses, em um livro, para que os humanos conhecessem o tempo dos anos segundo as ordenações de cada um de seus meses.
 
 [Nota J04-N17](#j04-n17)
 
@@ -149,7 +149,7 @@ Ele [foi] o primeiro dentre os humanos nascidos sobre a terra a aprender escrita
 
 ውእቱ ፡ ቀዳሚ ፡ ጸሐፈ ፡ ስምዐ ፡ ወአስምዐ ፡ ለደቂቀ ፡ እጓለ ፡ እመሕያው ፡ ውስተ ፡ ትዝምደ ፡ ምድር ፡ ወሱባዔሆሙ ፡ ለኢዮቤልዉሳት ፡ ነገረ ፡ ወመዋዕለ ፡ ዓመታት ፡ አይድዐ ፡ ወአውራኃተ ፡ ሠርዐ ፡ ወሰንበታተ ፡ ዓመታት ፡ ነገረ ፡ በከመ ፡ አይዳዕናሁ ፡
 
-Ele primeiro escreveu um testemunho e deu testemunho aos filhos dos humanos entre as linhagens da terra. Relatou a semana de seus jubileus[?], fez conhecer os dias dos anos, ordenou os meses e relatou os sábados de anos, conforme nós lhe fizemos conhecer.
+Ele primeiro escreveu um testemunho e deu testemunho aos filhos dos humanos entre as linhagens da terra. E relatou a semana de seus jubileus[?], e fez conhecer os dias dos anos, e ordenou os meses, e relatou os sábados de anos, conforme nós lhe fizemos conhecer.
 
 [Nota J04-N18](#j04-n18)
 
@@ -157,7 +157,7 @@ Ele primeiro escreveu um testemunho e deu testemunho aos filhos dos humanos entr
 
 ወዘኮነ ፡ ወዘይከውን ፡ ርእየ ፡ በራእየ ፡ ንዋሙ ፡ ዘከመ ፡ ይከውን ፡ ዲበ ፡ ደቂቀ ፡ እጓለ ፡ እመሕያው ፡ በትውልዶሙ ፡ እስከ ፡ አመ ፡ ዕለተ ፡ ደይን ፡ ኵሎ ፡ ርእየ ፡ ወአእመረ ። ወጸሐፎ ፡ ስምዐ ፡ ወአንበሮ ፡ ዲበ ፡ ምድር ፡ ላዕለ ፡ ኵሉ ፡ ደቂቀ ፡ እጓለ ፡ እመሕያው ፡ ወለትውልዶሙ ።
 
-E viu o que aconteceu e o que acontecerá em uma visão de seu sono: o que acontecerá aos filhos dos humanos por suas gerações até o dia do juízo. Tudo viu e conheceu; escreveu-o [como] testemunho e o pôs sobre a terra, contra todos os filhos dos humanos e para suas gerações.
+E viu o que aconteceu e o que acontecerá em uma visão de seu sono: como acontecerá aos filhos dos humanos por suas gerações até o dia do juízo. Tudo viu e conheceu; e escreveu-o [como] testemunho e o pôs sobre a terra, contra todos os filhos dos humanos e para suas gerações.
 
 [Nota J04-N19](#j04-n19)
 
@@ -165,7 +165,7 @@ E viu o que aconteceu e o que acontecerá em uma visão de seu sono: o que acont
 
 ወበዐሠርቱ ፡ ወክልኤቱ ፡ ኢዮቤልዉ ፡ በሳብዕ ፡ ሱባዔሁ ፡ ሎቱ ፡ ነሥአ ፡ ሎቱ ፡ ብእሲተ ፡ ወስማ ፡ እድኒ ፡ ወለተ ፡ ዳንኤል ፡ ወለተ ፡ እኅተ ፡ አቡሁ ፡ ሎቱ ፡ ብእሲተ ። ወበሳድስ ፡ ዓመት ፡ ለሱባዔሁ ፡ ለዝ ፡ ወለደት ፡ ሎቱ ፡ ወልደ ፡ ወጸውዐ ፡ ስሞ ፡ ማቱሳላ ።
 
-E no décimo segundo jubileu, na sétima semana dele, tomou para si uma mulher, e seu nome [era] Edni, filha de Danel (Daniel), filha da irmã de seu pai, por mulher para si. No sexto ano dessa semana ela lhe deu à luz um filho, e chamou seu nome Matusala (Matusalém).
+E no décimo segundo jubileu, na sétima semana dele, tomou para si uma mulher, e seu nome [era] Edni, filha de Danel (Daniel), filha da irmã de seu pai, por mulher para si. E no sexto ano dessa semana ela lhe deu à luz um filho, e chamou seu nome Matusala (Matusalém).
 
 [Nota J04-N20](#j04-n20)
 
@@ -173,7 +173,7 @@ E no décimo segundo jubileu, na sétima semana dele, tomou para si uma mulher, 
 
 ወሀሎ ፡ እንከ ፡ ምስለ ፡ መላእክተ ፡ አምላክ ፡ ስድስተ ፡ ዘኢዮቤልዉሳት ፡ ዓመታተ ። ወአርአይዎ ፡ ኵሎ ፡ ዘውስተ ፡ ምድር ፡ ወዘበሰማያት ፡ ስልጣኖ ፡ ለፀሐይ ፡ ወጸሐፈ ፡ ኵሎ ፡
 
-E então permaneceu com os anjos de Amlak seis jubileus de anos[?]. Mostraram-lhe tudo o que [há] na terra e nos céus, o domínio do sol, e escreveu tudo.
+E então permaneceu com os anjos de Amlak seis jubileus de anos[?]. E mostraram-lhe tudo o que [há] na terra e o que [há] nos céus, o domínio do sol, e escreveu tudo.
 
 [Nota J04-N21](#j04-n21)
 
@@ -181,7 +181,7 @@ E então permaneceu com os anjos de Amlak seis jubileus de anos[?]. Mostraram-lh
 
 ወአስምዐ ፡ ለትጉሃን ፡ ለእለ ፡ አበሱ ፡ ምስለ ፡ አዋልደ ፡ ሰብእ ። እስመ ፡ አኀዙ ፡ እሉ ፡ ይደመሩ ፡ ከመ ፡ ይርኰሱ ፡ ምስለ ፡ አዋልደ ፡ ምድር ፡ ወአስምዐ ፡ ሄኖክ ፡ ላዕለ ፡ ኵሎሙ ።
 
-E deu testemunho aos Teguhan que pecaram com as filhas dos seres humanos, pois eles começaram a unir-se para se tornarem impuros com as filhas da terra. Henok deu testemunho contra todos eles.
+E deu testemunho aos Teguhan, aos que transgrediram com as filhas dos seres humanos, pois estes começaram a unir-se para se tornarem impuros com as filhas da terra. E Henok deu testemunho contra todos eles.
 
 [Nota J04-N22](#j04-n22)
 
@@ -189,7 +189,7 @@ E deu testemunho aos Teguhan que pecaram com as filhas dos seres humanos, pois e
 
 ወተንሥአ ፡ እማእከለ ፡ ደቂቀ ፡ እጓለ ፡ እመሕያው ፡ ወወሰድናሁ ፡ ውስተ ፡ ገነተ ፡ ኤዶም ፡ ለዕበይ ፡ ወለክብር ። ወናሁ ፡ ውእቱ ፡ በህየ ፡ ይጽሕፍ ፡ ደይነ ፡ ወኵነኔ ፡ ዓለም ፡ ወኵሎ ፡ እከዮሙ ፡ ለደቂቀ ፡ እጓለ ፡ እመሕያው ።
 
-E foi retirado[?] dentre os filhos dos humanos, e nós o levamos ao jardim de Edom, para grandeza e honra. Eis que ele ali escreve o juízo e o julgamento do mundo[?] e toda a maldade dos filhos dos humanos.
+E partiu dentre os filhos dos humanos, e nós o levamos ao jardim de Edom, para grandeza e para honra. E eis que ele ali escreve o juízo e o julgamento do mundo[?] e toda a maldade dos filhos dos humanos.
 
 [Nota J04-N23](#j04-n23)
 
@@ -197,7 +197,7 @@ E foi retirado[?] dentre os filhos dos humanos, e nós o levamos ao jardim de Ed
 
 ወበእንቲአሁ ፡ ኢመጽአ ፡ ማየ ፡ አይኅ ፡ ዲበ ፡ ኵሉ ፡ ምድረ ፡ ኤዶም ፡ እስመ ፡ ህየ ፡ ተውህበ ፡ ውእቱ ፡ ለትእምርት ፡ ወከመ ፡ ያስምዕ ፡ ላዕለ ፡ ኵሉ ፡ ደቂቀ ፡ ሰብእ ፡ ከመ ፡ ይንግር ፡ ኵሎ ፡ ግብረ ፡ ትውልድ ፡ እስከ ፡ አመ ፡ ዕለተ ፡ ደይን ፡
 
-E por causa dele a água do dilúvio não veio sobre toda a terra de Edom, pois ali ele foi colocado [como] sinal e para testemunhar contra todos os filhos dos seres humanos, para relatar toda a obra das gerações até o dia do juízo.
+E por causa dele a água do dilúvio não veio sobre toda a terra de Edom, pois ali ele foi dado [como] sinal e para testemunhar contra todos os filhos dos seres humanos, para relatar toda a obra das gerações até o dia do juízo.
 
 [Nota J04-N24](#j04-n24)
 
@@ -221,7 +221,7 @@ Pois quatro lugares sobre a terra [pertencem] a Egziabher: o jardim de Edom, o m
 
 ወበኢዮቤልዉ ፡ ዘውእቱ ፡ ዓሥር ፡ ወራብዕ ፡ ኢዮቤልዉ ፡ ነሥአ ፡ ማቱሳላ ፡ እድናሃ ፡ ብእሲቶ ፡ ወለተ ፡ እዝራኤል ፡ ወለተ ፡ እኅተ ፡ አቡሁ ፡ ብእሲተ ፡ ሎቱ ፡ በሱባዔ ፡ ሣልስ ፡ በዓመት ፡ አሐዱ ፡ ዘውእቱ ፡ ዓመት ፡ ወወለደ ፡ ወልደ ፡ ወጸውዐ ፡ ስሞ ፡ ላሜክ ፡
 
-E naquele jubileu, o décimo quarto jubileu, Matusala tomou Edna, filha de Ezrael, filha da irmã de seu pai, por mulher para si, na terceira semana, no primeiro ano daquele ano[?]. Gerou um filho e chamou seu nome Lamek (Lameque).
+E no jubileu que é o décimo quarto jubileu, Matusala tomou Edna, sua mulher, filha de Ezrael, filha da irmã de seu pai, por mulher para si, na terceira semana, no primeiro ano daquele ano[?]. E gerou um filho e chamou seu nome Lamek (Lameque).
 
 [Nota J04-N27](#j04-n27)
 
@@ -229,7 +229,7 @@ E naquele jubileu, o décimo quarto jubileu, Matusala tomou Edna, filha de Ezrae
 
 ወበዓሥር ፡ ወኃምስ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ሣልስ ፡ ነሥአ ፡ ላሜክ ፡ ብእሲተ ፡ ወስማ ፡ ቤተኖስ ፡ ወለተ ፡ በራክኤል ፡ ወለተ ፡ እኅተ ፡ አቡሁ ፡ ሎቱ ፡ ብእሲተ ፡ ወበዝ ፡ ሱባዔ ፡ ወለደት ፡ ሎቱ ፡ ወልደ ፡ ወጸውዐ ፡ ስሞ ፡ ኖኅ ፡ እንዘ ፡ ይብል ፡ ዘይናዝዘኒ ፡ እምሐዘንየ ፡ ወእምኵሉ ፡ ግብርየ ፡ ወእምድር ፡ እንተ ፡ ረገማ ፡ እግዚአብሔር ።
 
-E no décimo quinto jubileu, na terceira semana, Lamek tomou uma mulher, e seu nome [era] Betanos, filha de Barakel, filha da irmã de seu pai, por mulher para si. Nesta semana ela lhe deu à luz um filho; chamou seu nome Noh (Noé), dizendo: “Aquele que me consolará de minha dor, de toda a minha obra e da terra que Egziabher amaldiçoou”.
+E no décimo quinto jubileu, na terceira semana, Lamek tomou uma mulher, e seu nome [era] Betanos, filha de Barakel, filha da irmã de seu pai, por mulher para si. E nesta semana ela lhe deu à luz um filho; e chamou seu nome Noh (Noé), dizendo: “Aquele que me consolará de minha dor, e de toda a minha obra, e da terra que Egziabher amaldiçoou”.
 
 [Nota J04-N28](#j04-n28)
 
@@ -237,7 +237,7 @@ E no décimo quinto jubileu, na terceira semana, Lamek tomou uma mulher, e seu n
 
 ወበፍጻሜሁ ፡ ለዓሥር ፡ ወታስዕ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ሳብዕ ፡ በሳድስ ፡ ዓመቱ ፡ ሎቱ ፡ ሞተ ፡ አዳም ፡ ወቀበርዎ ፡ ኵሎሙ ፡ ደቂቁ ፡ ወስተ ፡ ምድረ ፡ ፍጥረቱ ። ወውእቱ ፡ መቅድመ ፡ ተቀብረ ፡ ውስተ ፡ ምድር ።
 
-E ao fim do décimo nono jubileu, na sétima semana, no sexto ano dela, Adam morreu. Todos os seus filhos o sepultaram na terra de sua criação. Ele [foi] o primeiro sepultado na terra[?].
+E ao fim do décimo nono jubileu, na sétima semana, no sexto ano dela, Adam morreu. E todos os seus filhos o sepultaram na terra de sua criação. E ele foi sepultado primeiro na terra[?].
 
 [Nota J04-N29](#j04-n29)
 
@@ -245,7 +245,7 @@ E ao fim do décimo nono jubileu, na sétima semana, no sexto ano dela, Adam mor
 
 ወሰብዓ ፡ ዓመተ ፡ አሕጸጸ ፡ እምዐሠርቱ ፡ ምእት ፡ ዓም ፡ እስመ ፡ ዐሠርቱ ፡ ምእት ፡ ዓመት ፡ አሐቲ ፡ ዕለት ፡ ውስተ ፡ ስምዐ ፡ ሰማያት ። በእንተ ፡ ዝንቱ ፡ ተጽሕፈ ፡ በእንተ ፡ ዕፀ ፡ አእምሮ ፡ እስመ ፡ በዕለተ ፡ ትበልዑ ፡ እምኔሁ ፡ ትመውቱ ። በእንተዝ ፡ ኢፈጸመ ፡ ዓመታተ ፡ ዛቲ ፡ ዕለት ፡ እስመ ፡ ባቲ ፡ ሞተ ።
 
-E faltaram-lhe setenta anos das dez centenas de anos, pois dez centenas de anos [são] um dia no testemunho dos céus. Por isso está escrito a respeito da árvore do conhecimento: “No dia em que comerdes dela, morrereis”. Por isso não completou os anos deste dia, pois nele morreu.
+E faltaram-lhe setenta anos das dez centenas de anos, pois dez centenas de anos [são] um dia no testemunho dos céus. Por isso foi escrito a respeito da árvore do conhecimento: “No dia em que comerdes dela, morrereis”. Por isso não completou os anos deste dia, pois nele morreu.
 
 [Nota J04-N30](#j04-n30)
 
@@ -253,7 +253,7 @@ E faltaram-lhe setenta anos das dez centenas de anos, pois dez centenas de anos 
 
 በተፍጻሜቱ ፡ ለዝንቱ ፡ ኢዮቤልዉ ፡ ተቀትለ ፡ ቃየን ፡ እምድኅሬሁ ፡ በአሐዱ ፡ ዓም ፡ ወወድቀ ፡ ቤቱ ፡ ላዕሌሁ ፡ ወሞተ ፡ በማእከለ ፡ ቤቱ ፡ ወተቀትለ ፡ በእበኒሃ ። እስመ ፡ በእብን ፡ ቀተሎ ፡ ለአቤል ፡ ወበእብን ፡ ተቀትለ ፡ በኵነኔ ፡ ጽድቅ ።
 
-Ao término deste jubileu, Qayan foi morto, um ano depois dele[?]. Sua casa caiu sobre ele, e morreu no meio de sua casa; foi morto pelas pedras dela. Pois com pedra matou Abel, e com pedra foi morto, em julgamento de justiça.
+Ao término deste jubileu, Qayan foi morto, um ano depois dele[?]. E sua casa caiu sobre ele, e morreu no meio de sua casa; e foi morto pelas pedras dela. Pois com pedra matou Abel, e com pedra foi morto, em julgamento de justiça.
 
 [Nota J04-N31](#j04-n31)
 
@@ -269,7 +269,7 @@ Por isso foi ordenado nas tábuas do céu: com o instrumento com que um homem ma
 
 ወበዕሥራ ፡ ወኃምስ ፡ ኢዮቤልዉ ፡ ነሥአ ፡ ሎቱ ፡ ኖኅ ፡ ብእሲተ ፡ ወስማ ፡ ዕምዛራ ፡ ወለተ ፡ ራኪኤል ፡ ወለተ ፡ እኅቱ ፡ ሎቱ ፡ ብእሲተ ። በቀዳሚ ፡ ዓመት ፡ በሱባዔ ፡ ኃምስ ፡ ወበሣልስ ፡ ዓመቱ ፡ ወለደት ፡ ሎቱ ፡ ሴምሃ ። ወበኃምስ ፡ ዓመቱ ፡ ወለደት ፡ ሎቱ ፡ ካምሃ ። ወበዓመት ፡ ቀዳሚ ፡ በሱባዔ ፡ ሳድስ ፡ ወለደት ፡ ሎቱ ፡ ያፌትሃ ።
 
-E no vigésimo quinto jubileu Noh tomou para si uma mulher, e seu nome [era] Emzara, filha de Rakiel, filha de sua irmã[?], por mulher para si, no primeiro ano, na quinta semana. No terceiro ano dela, ela lhe deu à luz Sem; no quinto ano dela, deu-lhe à luz Kam (Cam); e no primeiro ano da sexta semana deu-lhe à luz Yafet (Jafé).
+E no vigésimo quinto jubileu Noh tomou para si uma mulher, e seu nome [era] Emzara, filha de Rakiel, filha de sua irmã[?], por mulher para si, no primeiro ano, na quinta semana. E no terceiro ano dela, ela lhe deu à luz Sem; e no quinto ano dela, deu-lhe à luz Kam (Cam); e no primeiro ano da sexta semana deu-lhe à luz Yafet (Jafé).
 
 [Nota J04-N33](#j04-n33)
 
@@ -297,7 +297,7 @@ CSCO510 p.21-28/PDF38-45, 4:3. Sangue, gritou e chorando são singulares. Corrig
 
 ### J04-N04: Duração, não fugitivo
 
-CSCO510 p.21-28/PDF38-45, 4:4. Nūḫ significa comprimento/duração: Leslau p.409/PDF461, imagem aberta. Prolongamento [de vida][?] marca a explicitação e a dificuldade contextual de concessão junto da maldição. A expectativa de fugitivo foi descartada como automatismo de Gênesis. CSCO511 p.22-23/PDF59-60 discute duração, adiamento e empréstimo hebraico; não afirmamos consulta direta aos autores que ele apenas cita. Irmão foi corrigido contra o impresso.
+CSCO510 p.21-28/PDF38-45, 4:4. Nūḫ significa comprimento/duração: Leslau p.409/PDF461, imagem aberta. Prolongamento [de vida][?] marca a explicitação e a dificuldade contextual de concessão junto da maldição. A expectativa de fugitivo foi descartada como automatismo de Gênesis. CSCO511 p.22-23/PDF59-60 discute duração, adiamento e empréstimo hebraico; não afirmamos consulta direta aos autores que ele apenas cita. Irmão foi corrigido contra o impresso. ገብረ ፡ ሎቱ é literalmente fez-lhe; concedeu-lhe é escolha contextual, dentro da mesma dúvida (CSCO511 p.22/PDF59: allowed him). Repreendeu verte ዘለፎ: Leslau zalafa I p.636/PDF688, rebuke, blame, reprove, imagem aberta em 09/12/2026, como em 16:2.
 
 <a id="j04-n05"></a>
 
@@ -381,13 +381,13 @@ CSCO510 p.21-28/PDF38-45, 4:17. Primeiro rege aprender e escrever, explicitado n
 
 ### J04-N18: Semana no singular
 
-CSCO510 p.21-28/PDF38-45, 4:18. Corrigido o plural automático do primeiro português: subāʿēhōmu tem semana singular com possessivo plural. A semana de seus jubileus[?] fica no corpo. CSCO511 p.26/PDF63 reconhece a forma e discute fluidez de número e ciclo de sete jubileus; o singular sozinho não prova esse ciclo. Testemunho, ስምዐ, corrigido contra p.25/PDF42. O impresso traz ትዝምደ ፡ ምድር, linha 4 da mesma página; a transcrição recebida estava certa e a retificação de 07/12 para ትውልደ, gerações, está anulada. Təzmədd é linhagem, família, raça, tribo: Leslau p.638/PDF690, verbete zmd aberto em imagem em 08/12/2026, com a linha de təzmədd lida na camada de texto da mesma página. Ficou entre as linhagens da terra; o ge’ez é um singular coletivo. Gerações fica reservado a ትውልድ, como em 4:19.
+CSCO510 p.21-28/PDF38-45, 4:18. Corrigido o plural automático do primeiro português: subāʿēhōmu tem semana singular com possessivo plural. A semana de seus jubileus[?] fica no corpo. CSCO511 p.26/PDF63 reconhece a forma e discute fluidez de número e ciclo de sete jubileus; o singular sozinho não prova esse ciclo. O aparato de CSCO510 p.25/PDF42 registra o plural ሱባዔያቲሆሙ só em 38 39 58; o singular é a leitura do texto-base. A marca continua. Testemunho, ስምዐ, corrigido contra p.25/PDF42. O impresso traz ትዝምደ ፡ ምድር, linha 4 da mesma página; a transcrição recebida estava certa e a retificação de 07/12 para ትውልደ, gerações, está anulada. Təzmədd é linhagem, família, raça, tribo: Leslau p.638/PDF690, verbete zmd aberto em imagem em 08/12/2026, com a linha de təzmədd lida na camada de texto da mesma página. Ficou entre as linhagens da terra; o ge’ez é um singular coletivo. Gerações fica reservado a ትውልድ, como em 4:19.
 
 <a id="j04-n19"></a>
 
 ### J04-N19: Passado e futuro
 
-CSCO510 p.21-28/PDF38-45, 4:19. Viu e conheceu são distintos. Imperfeito pode indicar presente/futuro; até o juízo favorece futuro, possibilidade de presente aqui registrada. Escreveu-o verte o sufixo objeto -o, sem acrescentar para si só porque o inglês o faz. O depoimento contra a humanidade é do relato.
+CSCO510 p.21-28/PDF38-45, 4:19. Viu e conheceu são distintos. Imperfeito pode indicar presente/futuro; até o juízo favorece futuro, possibilidade de presente aqui registrada. Escreveu-o verte o sufixo objeto -o, sem acrescentar para si só porque o inglês o faz. O depoimento contra a humanidade é do relato. Como verte ዘከመ: Leslau kama p.284/PDF336, zakama, as, according to, how, imagem aberta em 09/12/2026; a variante ዘ de 12 17 63 daria o que.
 
 <a id="j04-n20"></a>
 
@@ -399,31 +399,31 @@ CSCO510 p.21-28/PDF38-45, 4:20. Edni e Edna de 4:27 são formas e pessoas difere
 
 ### J04-N21: Seis jubileus de anos
 
-CSCO510 p.21-28/PDF38-45, 4:21. A sintaxe pode dar literalmente seis anos de jubileus; a proposta contextual seis jubileus de anos fica [?]. Não se reduziram a seis anos nem se acrescentaram 294/300. O apoio cita 4Q227, texto aparentado Pseudo-Jubileus, que não foi aqui colacionado como manuscrito direto deste livro.
+CSCO510 p.21-28/PDF38-45, 4:21. A sintaxe pode dar literalmente seis anos de jubileus; a proposta contextual seis jubileus de anos fica [?]. O aparato de CSCO510 p.25/PDF42 dá ዓመታት, sem a desinência de acusativo, em 12 17 21 38 39 42c(?) 44 47 48 58; com essa forma, seis jubileus de anos sai direto. CSCO511 p.27/PDF64 julga peculiar a gramática do texto impresso e acha plausível ler ዓመታት. O texto-base traz ዓመታተ; por isso a marca continua. Não se reduziram a seis anos nem se acrescentaram 294/300. O apoio cita 4Q227, texto aparentado Pseudo-Jubileus, que não foi aqui colacionado como manuscrito direto deste livro.
 
 <a id="j04-n22"></a>
 
 ### J04-N22: União e impureza
 
-CSCO510 p.21-28/PDF38-45, 4:22. Filhas dos seres humanos e filhas da terra permanecem distintas. Mantida a ordem unir-se para se tornarem impuros, que o inglês rearranja, conforme CSCO511 p.27-28/PDF64-65. As preposições distinguem testemunhar aos e contra.
+CSCO510 p.21-28/PDF38-45, 4:22. Filhas dos seres humanos e filhas da terra permanecem distintas. Mantida a ordem unir-se para se tornarem impuros, que o inglês rearranja, conforme CSCO511 p.27-28/PDF64-65. As preposições distinguem testemunhar aos e contra. Transgrediram verte አበሱ, da família de አበሳ, como em 4:26; pecado fica para ኀጢአት. Estes verte o demonstrativo እሉ.
 
 <a id="j04-n23"></a>
 
 ### J04-N23: Retirado e mundo
 
-CSCO510 p.21-28/PDF38-45, 4:23. Tanśəʾa: retirado/levantou-se, Leslau p.404/PDF456 já aberto, opção contextual [?]. Nós o levamos conserva a agência. ʿĀlam, mundo/era/eternidade, p.61/PDF113 aberto; mundo[?] mantém as alternativas julgamento eterno/da era em nota, sem equivalência única. Revisão de 08/12/2026: ወኵሎ conforme o impresso, CSCO510 p.26/PDF43, linha 8; o recebido trazia ወኵሉ. O português não muda.
+CSCO510 p.21-28/PDF38-45, 4:23. ተንሥአ é tanśəʾa, levantar-se, partir: Leslau p.578/PDF630, rise up, rise against, set out, be set up, imagem aberta em 09/12/2026. O passivo de naśʾa, ser tomado, é tanaśʾa, escrito ተነሥአ (Leslau p.404/PDF456, imagem aberta em 09/12/2026); o impresso traz ተንሥአ, CSCO510 p.26/PDF43, linha 5, sem variante no aparato. Partiu, como em 44:1 e 44:8; levantou-se, como em 3:6, é a alternativa. Foi tomado é leitura de tradutores (CSCO511 p.28/PDF65, was taken) e eco de Gênesis, não a forma do texto. Nós o levamos conserva a agência. ʿĀlam, mundo/era/eternidade, p.61/PDF113 aberto; mundo[?] mantém as alternativas julgamento eterno/da era em nota, sem equivalência única. No aparato de CSCO510 p.26/PDF43, 17 39 trazem ለዓለም, para sempre, e 35 traz ዘለዓለም, eterno: copistas leram eternidade. O Leslau, p.61/PDF113, reaberto em imagem em 09/12/2026, registra ainda que ዓለም depois de nome em estado construto vale secular. Revisão de 08/12/2026: ወኵሎ conforme o impresso, CSCO510 p.26/PDF43, linha 8; o recebido trazia ወኵሉ. O português não muda.
 
 <a id="j04-n24"></a>
 
 ### J04-N24: Edom e dilúvio
 
-CSCO510 p.21-28/PDF38-45, 4:24. A base tem não veio, ʾi-maṣʾa. CSCO511 p.28/PDF65 relata que edições anteriores liam trouxe, mudando o sentido por confusão gráfica. O português segue a negativa da base. O complemento é terra de Edom, não toda a terra em geral. ʾAyḫ, dilúvio, Leslau p.49/PDF101 aberto.
+CSCO510 p.21-28/PDF38-45, 4:24. A base tem não veio, ʾi-maṣʾa. CSCO511 p.28/PDF65 relata que edições anteriores liam trouxe, mudando o sentido por confusão gráfica. O português segue a negativa da base. O complemento é terra de Edom, não toda a terra em geral. ʾAyḫ, dilúvio, Leslau p.49/PDF101 aberto. Foi dado verte ተውህበ, passivo de wahaba, dar: Leslau p.609/PDF661, imagem aberta em 09/12/2026, como em 2:24, 2:33, 3:8 e 49:10; colocado seguia o inglês placed de CSCO511 p.28/PDF65.
 
 <a id="j04-n25"></a>
 
 ### J04-N25: Qatr e incenso
 
-CSCO510 p.21-28/PDF38-45, 4:25. Maset, tarde, Leslau p.368/PDF420; saṭawa/tasaṭwa, aceitar, p.519/PDF571, imagens abertas. Ligação ao santuário [?], sem inventar no santuário. Qatr, qatr, meio-dia, p.452/PDF504 aberto. CSCO511 p.28-29/PDF65-66 propõe incenso por empréstimo hebraico e registra Sul: hipóteses, não palavra ge’ez certa; nenhuma montanha atual identificada.
+CSCO510 p.21-28/PDF38-45, 4:25. Maset, tarde, Leslau p.368/PDF420; saṭawa/tasaṭwa, aceitar, p.519/PDF571, imagens abertas. Ligação ao santuário [?], sem inventar no santuário. Aparato de CSCO510 p.26/PDF43: ምሴተ falta em 20 25 35; 12 traz ቤተ, casa, e 21 እምቤተ. CSCO511 p.28/PDF65 defende ምሴተ como original, o incenso da tarde de Êxodo 30:8, e rejeita a hipótese de que መቅደስ seja corrupção de primeiro. Leslau məset p.368/PDF420, evening, twilight, reaberto em 09/12/2026. Qatr, qatr, meio-dia, p.452/PDF504 aberto. CSCO511 p.28-29/PDF65-66 propõe incenso por empréstimo hebraico e registra Sul: hipóteses, não palavra ge’ez certa; nenhuma montanha atual identificada.
 
 <a id="j04-n26"></a>
 
@@ -435,7 +435,7 @@ CSCO510 p.21-28/PDF38-45, 4:26. Ṣabḥ, manhã/aurora/oriente, Leslau p.545/PD
 
 ### J04-N27: Ano daquele ano
 
-CSCO510 p.21-28/PDF38-45, 4:27. A base e o recebido dizem ano daquele ano, não daquela semana. Mantido [?] contra emenda inglesa declarada em CSCO511 p.29/PDF66. Gerou é masculino. Irmã do pai conservado, sem incorporar a variante irmão do manuscrito 20.
+CSCO510 p.21-28/PDF38-45, 4:27. A base e o recebido dizem ano daquele ano, não daquela semana. Mantido [?] contra emenda inglesa declarada em CSCO511 p.29/PDF66. Gerou é masculino. Irmã do pai conservado, sem incorporar a variante irmão do manuscrito 20. ዘውእቱ no início do verso é que é, fórmula explicativa (CSCO511 p.29/PDF66: that is); no fim, ዘውእቱ ፡ ዓመት admite daquele ano ou que é [o] ano, e nenhuma das duas fecha a data: a marca continua. VanderKam atribui ao copista a repetição de ano. A mulher é nomeada duas vezes, ብእሲቶ, sua mulher, e ብእሲተ ፡ ሎቱ, por mulher para si, CSCO510 p.27/PDF44, linhas 4-5.
 
 <a id="j04-n28"></a>
 
@@ -447,7 +447,7 @@ CSCO510 p.21-28/PDF38-45, 4:28. Nazzaza, consolar, Leslau p.412/PDF464 aberto. M
 
 ### J04-N29: Primeiro sepultado
 
-CSCO510 p.21-28/PDF38-45, 4:29. A afirmação tensiona a morte anterior de Abel; não se inventou o sepultamento de Abel. [?] reserva o alcance de primeiro/anterior. Qdm, Leslau p.421/PDF473, consulta efetiva do capítulo 1, sem alegar nova abertura nesta passagem.
+CSCO510 p.21-28/PDF38-45, 4:29. A afirmação tensiona a morte anterior de Abel; não se inventou o sepultamento de Abel. [?] reserva o alcance de primeiro/anterior. መቅድመ é advérbio: Leslau qdm p.421/PDF473, maqdəma, first [adv], beforehand, in the first place, before, imagem aberta em 09/12/2026. Foi sepultado primeiro conserva o advérbio e o verbo finito ተቀብረ, sem decidir entre primeiro de todos e antes [dos outros]. O impresso traz ወስተ ፡ ምድረ, CSCO510 p.27/PDF44, linha 14, sem lema no aparato; lido como ውስተ, na, como na linha seguinte.
 
 <a id="j04-n30"></a>
 
@@ -471,7 +471,7 @@ CSCO510 p.21-28/PDF38-45, 4:32. Nəway, instrumento/utensílio, Leslau p.410/PDF
 
 ### J04-N33: Emzara e parentesco
 
-CSCO510 p.21-28/PDF38-45, 4:33. A base tem filha de sua irmã[?], sem pai. CSCO511 p.31/PDF68 imprime filha do irmão de seu pai como correção apoiada em paralelos; não se substituiu o ge’ez silenciosamente. Isso também não prova que a esposa era sobrinha de Noh: é dificuldade textual. Formas Emzara, Rakiel, Sem, Kam, Yafet propostas sem etimologias.
+CSCO510 p.21-28/PDF38-45, 4:33. A base tem filha de sua irmã[?], sem pai. CSCO511 p.31/PDF68 imprime filha do irmão de seu pai como correção apoiada em paralelos; não se substituiu o ge’ez silenciosamente. Isso também não prova que a esposa era sobrinha de Noh: é dificuldade textual. O aparato de CSCO510 p.28/PDF45 registra እኅተ ፡ አቡሁ, irmã de seu pai, só em 12 44; os demais manuscritos trazem እኅቱ, sua irmã. Formas Emzara, Rakiel, Sem, Kam, Yafet propostas sem etimologias.
 
 ## Termos novos enviados ao glossário
 

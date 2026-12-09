@@ -76,5 +76,21 @@
     "motivo": "Última letra ት, comparada com ተ de ተፈጸመ na mesma linha.",
     "limite": "Apenas arquivo de trabalho alterado; original recebido preservado.",
     "revisao_0812": "acrescentada em 08/12/2026, releitura integral dos capítulos 1-3 contra o impresso"
+  },
+  {
+    "unidade": "3:19",
+    "recebido": "ዕለተ ፡ ትበልዑ ፡ ይትረኀው",
+    "trabalho": "ዕለተ ፡ ትበልዑ ፡ እምኔሁ ፡ ይትረኀው",
+    "fonte": "CSCO510 p.19/PDF36, linha 7, imagem ampliada; lema do aparato da mesma página: እምኔሁ] + ከመ 58",
+    "motivo": "Palavra do impresso omitida na transcrição e não achada na releitura de 08/12/2026. Mesma grafia de እምኔሁ em 3:18, linhas 2 e 4 da mesma página.",
+    "limite": "Apenas arquivos de trabalho alterados; original recebido preservado. Revisão F49, 09/12/2026."
+  },
+  {
+    "unidade": "3:23",
+    "recebido": "ወተምዕዎ ፡ ለዓለም",
+    "trabalho": "ወተምዕዖ ፡ ለዓለም",
+    "fonte": "CSCO510 p.19/PDF36, linha 15, imagem ampliada; lema do aparato da mesma página: ተምዕዖ]ተምዓ 58",
+    "motivo": "O último sinal é ዖ (ʿo), sufixo -o de tamaʿʿa, e não ዎ (wo). O português não muda.",
+    "limite": "Apenas arquivos de trabalho alterados; original recebido preservado. Revisão F49, 09/12/2026."
   }
 ]

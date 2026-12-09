@@ -475,9 +475,7 @@ Estado: rascunho comparado, sem aprovação; dúvidas reservadas à revisão fut
 |---|---|---|---|
 | JUB-01-04 | 1:4 | Tempos, lei e testemunho | [Jubileus N05](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n05) |
 | JUB-01-08 | 1:8 | Testemunho que testemunha | [Jubileus N09](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n09) |
-| JUB-01-11 | 1:11 | Lugares altos, árvore e imagem | [Jubileus N12](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n12) |
 | JUB-01-14 | 1:14 | Início do mês | [Jubileus N15](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n15) |
-| JUB-01-15 | 1:15 | Encontrar ou ser encontrado | [Jubileus N16](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n16) |
 | JUB-01-19 | 1:19 | Negação adicional | [Jubileus N20](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n20) |
 | JUB-01-24 | 1:24 | Alma e mandamentos | [Jubileus N25](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n25) |
 | JUB-01-28 | 1:28 | Eu ou tu | [Jubileus N29](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n29) |
@@ -502,8 +500,9 @@ São 16 marcas em treze versículos: oito marcas em sete versículos do capítul
 | 2:30 | Jubileu de jubileus | [J02-N30](05-traducao/jubileus/01-edicao-comparada/jubileus-02.md#j02-n30) |
 | 2:31 | Quem é abençoado | [J02-N31](05-traducao/jubileus/01-edicao-comparada/jubileus-02.md#j02-n31) |
 | 3:1 | Dias da segunda semana | [J03-N01](05-traducao/jubileus/01-edicao-comparada/jubileus-03.md#j03-n01) |
-| 3:6 | Trouxe a ela e foi retirada | [J03-N06](05-traducao/jubileus/01-edicao-comparada/jubileus-03.md#j03-n06) |
+| 3:6 | Trouxe a ela e se levantou | [J03-N06](05-traducao/jubileus/01-edicao-comparada/jubileus-03.md#j03-n06) |
 | 3:24 | Teu retorno e governo do marido | [J03-N24](05-traducao/jubileus/01-edicao-comparada/jubileus-03.md#j03-n24) |
+| 3:25 | Da qual te levantaste (ተንሣእከ) | [J03-N25](05-traducao/jubileus/01-edicao-comparada/jubileus-03.md#j03-n25) |
 | 3:27 | Quatro aromáticos | [J03-N27](05-traducao/jubileus/01-edicao-comparada/jubileus-03.md#j03-n27) |
 | 3:32 | Início do mês e Elda | [J03-N32](05-traducao/jubileus/01-edicao-comparada/jubileus-03.md#j03-n32) |
 | 3:34 | Até o primeiro jubileu | [J03-N34](05-traducao/jubileus/01-edicao-comparada/jubileus-03.md#j03-n34) |
@@ -521,7 +520,7 @@ Catorze marcas [?] em treze versículos depois da revisão de 08/12/2026; eram q
 | 4:16 | Baraka e a data | [J04-N16](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n16) |
 | 4:18 | Semana no singular | [J04-N18](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n18) |
 | 4:21 | Seis jubileus de anos | [J04-N21](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n21) |
-| 4:23 | Retirado e mundo | [J04-N23](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n23) |
+| 4:23 | Mundo | [J04-N23](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n23) |
 | 4:25 | Qatr e incenso | [J04-N25](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n25) |
 | 4:26 | Aurora ou Oriente | [J04-N26](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n26) |
 | 4:27 | Ano daquele ano | [J04-N27](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n27) |
@@ -542,7 +541,7 @@ Capítulo 5: sete marcas [?] em cinco versículos. Capítulo 6: dezesseis marcas
 | 5:6 | No meio deles | [J05-N06](05-traducao/jubileus/01-edicao-comparada/jubileus-05.md#j05-n06) |
 | 5:21 | Arca e a quem salvar | [J05-N21](05-traducao/jubileus/01-edicao-comparada/jubileus-05.md#j05-n21) |
 | 5:22 | Dois jubileus | [J05-N22](05-traducao/jubileus/01-edicao-comparada/jubileus-05.md#j05-n22) |
-| 5:23 | Sexto ano e início do mês | [J05-N23](05-traducao/jubileus/01-edicao-comparada/jubileus-05.md#j05-n23) |
+| 5:23 | Início do mês | [J05-N23](05-traducao/jubileus/01-edicao-comparada/jubileus-05.md#j05-n23) |
 | 6:1 | Saída e altar | [J06-N01](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n01) |
 | 6:2 | Apareceu ou fez expiação | [J06-N02](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n02) |
 | 6:5 | Bênção no meio de quê | [J06-N05](05-traducao/jubileus/01-edicao-comparada/jubileus-06.md#j06-n05) |
@@ -774,3 +773,20 @@ Capítulo 5: sete marcas [?] em cinco versículos. Capítulo 6: dezesseis marcas
 | 50:8 | Contaminar; palavra de trabalho; viagem; comércio; carregar | [J50-N08](05-traducao/jubileus/01-edicao-comparada/jubileus-50.md#j50-n08) |
 | 50:9 | Palavra pulada; repousar; reino santo | [J50-N09](05-traducao/jubileus/01-edicao-comparada/jubileus-50.md#j50-n09) |
 | 50:11 | Expiação; continuamente; aceita | [J50-N11](05-traducao/jubileus/01-edicao-comparada/jubileus-50.md#j50-n11) |
+
+## Jubileus 1-5: revisão F49, 09/12/2026
+
+Releitura dos capítulos 1 a 5 contra o impresso CSCO510, com o aparato e o Leslau em imagem (F49, frentes A e C). Marcas no lote: eram 46 em 40 unidades; ficam 43 em 39. Relatório: [revisão do lote 1-5](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-01-05/RELATORIO.md).
+
+Retiradas:
+
+- JUB-01-11, 1:11: ለስሒት é o nome səḥit, erro (Leslau p.494/PDF546); o texto fica para o erro, e a preposição conserva a ambiguidade entre finalidade e resultado. [J01-N12](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n12).
+- JUB-01-15, 1:15: o impresso traz እትራከቦሙ, forma tarākaba, encontrar-se (Leslau p.469/PDF521); o passivo seria outra forma, que não está no texto nem no aparato. [J01-N16](05-traducao/jubileus/01-edicao-comparada/jubileus-01.md#n16).
+- 4:23, foi retirado: ተንሥአ é tanśəʾa, partir, levantar-se (Leslau p.578/PDF630); o passivo seria ተነሥአ, sem testemunho. O texto fica E partiu; a marca de mundo continua. [J04-N23](05-traducao/jubileus/01-edicao-comparada/jubileus-04.md#j04-n23).
+- 5:23, dele: o [ano] suprido segue a fórmula de data do próprio capítulo (5:22, 5:31); a marca de início do mês continua. [J05-N23](05-traducao/jubileus/01-edicao-comparada/jubileus-05.md#j05-n23).
+
+Nova:
+
+- 3:25, da qual te levantaste[?]: ተንሣእከ é tanśəʾa, como ተንሥአት de 3:6; foste retirado seguia Gênesis. O sentido de origem e a leitura passiva continuam em aberto, como em 3:6. [J03-N25](05-traducao/jubileus/01-edicao-comparada/jubileus-03.md#j03-n25).
+
+Reformuladas no texto, com a marca mantida: 1:4 (e da lei e do testemunho), 1:8 (que testemunhe), 1:24 (em todos os meus mandamentos), 3:1 (nos seis dias, forma plural da base), 3:6 (se levantou), 4:29 (foi sepultado primeiro). As demais tiveram só a nota ampliada com o aparato e o apoio.

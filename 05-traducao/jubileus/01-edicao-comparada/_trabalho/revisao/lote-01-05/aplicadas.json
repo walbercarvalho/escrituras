@@ -1,0 +1,1838 @@
+[
+  {
+    "cap": "01",
+    "indice": 0,
+    "unidade": "prologo",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "conforme [ele] relatou a Muse",
+    "novo": "conforme [ele] falou a Muse"
+  },
+  {
+    "cap": "01",
+    "indice": 1,
+    "unidade": "prologo",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "O sujeito de relatou não foi identificado com um nome acrescentado.",
+    "novo": "O sujeito de falou não foi identificado com um nome acrescentado; o aparato, CSCO510 p.1/PDF18, registra o acréscimo de እግዚአብሔር em três manuscritos (20, 21, 38) e de እግዚአ em um (17). ተናገሮ é a mesma forma de 1:1, falou; relatar fica para ነገረ, como em 1:4."
+  },
+  {
+    "cap": "01",
+    "indice": 2,
+    "unidade": "1:4",
+    "campo": "portugues",
+    "tipo": "[?] reformular",
+    "antigo": "relatou-lhe a divisão de todos os tempos da lei e do testemunho [?].",
+    "novo": "relatou-lhe a divisão de todos os tempos, e da lei e do testemunho [?]."
+  },
+  {
+    "cap": "01",
+    "indice": 3,
+    "unidade": "1:4",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "O português propõe da lei e do testemunho, mantendo [?].",
+    "novo": "O português propõe e da lei e do testemunho, mantendo [?]. Revisão de 09/12/2026: o ge’ez tem ወ antes de cada termo, ወለሕግ ፡ ወለስምዕ, e o primeiro ወ tinha caído; foi reposto como e. O apoio, CSCO511 p.2/PDF39, lê ወ ... ወ como both ... and, tanto ... como, e remete ao Lexicon de Dillmann, col. 880, obra não aberta aqui. O sinal ። depois de መዋዕላት, CSCO510 p.2/PDF19, linha 2, separa a cauda da frase anterior; por isso a ligação continua duvidosa."
+  },
+  {
+    "cap": "01",
+    "indice": 5,
+    "unidade": "1:8",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "e se voltarão para deuses estrangeiros,",
+    "novo": "e se voltarão para um deus estrangeiro,"
+  },
+  {
+    "cap": "01",
+    "indice": 6,
+    "unidade": "1:8",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "Deuses estrangeiros são substantivos de referente idólatra, distintos do título Amlak em 1:17; Leslau p.344/PDF396 e p.397/PDF449.",
+    "novo": "Revisão de 09/12/2026: um deus estrangeiro traduz o singular አምላክ ፡ ነኪር; o plural deuses só aparece no manuscrito 38, አማልክተ, aparato de CSCO510 p.2/PDF19. Leslau p.344/PDF396 dá o plural ʾamālәkt, ídolos, falsos deuses, forma usada em 1:9. O relativo plural እለ, aqueles que, mostra que o singular pode ter valor coletivo; o português conserva as duas formas. O referente é idólatra, distinto do título Amlak em 1:17; Leslau p.397/PDF449."
+  },
+  {
+    "cap": "01",
+    "indice": 7,
+    "unidade": "1:8",
+    "campo": "portugues",
+    "tipo": "[?] reformular",
+    "antigo": "E este testemunho testemunhará para testemunho [?],",
+    "novo": "E que este testemunho testemunhe para testemunho [?],"
+  },
+  {
+    "cap": "01",
+    "indice": 8,
+    "unidade": "1:8",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "A escolha entre ouvir, ser ouvido e testemunhar continua na dúvida [?].",
+    "novo": "A escolha entre ouvir, ser ouvido e testemunhar continua na dúvida [?]. Revisão de 09/12/2026: ትስማዕ tem o padrão do subjuntivo; o imperfeito do mesmo verbo aparece neste capítulo como ይሰምዑ, não ouvirão, em 1:12 e 1:22. Por isso o português passou de testemunhará para que testemunhe. O futuro do apoio inglês, CSCO511 p.3/PDF40, é interpretação do modo, não leitura da forma. Leslau p.501/PDF553, samʿa, ouvir e também testemunhar, imagem aberta em 09/12/2026."
+  },
+  {
+    "cap": "01",
+    "indice": 9,
+    "unidade": "1:9",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e lhes serão tropeço, aflição, sofrimento e armadilha.",
+    "novo": "e lhes serão tropeço, e para aflição, e para sofrimento, e para armadilha."
+  },
+  {
+    "cap": "01",
+    "indice": 10,
+    "unidade": "1:9",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "Mantidos tropeço, aflição, sofrimento e armadilha, sem reduzir a lista.",
+    "novo": "Mantidos tropeço, aflição, sofrimento e armadilha, sem reduzir a lista. Revisão de 09/12/2026: o primeiro termo, ማዕቀፈ, está no acusativo; os outros três têm ወለ, e para, que tinham caído no português e foram repostos. O aparato, CSCO510 p.3/PDF20, registra a falta do ወ de ወለምንዳቤ em oito manuscritos (35, 38, 39, 42, 44, 47, 48, 58), o que daria tropeço para aflição; o texto de trabalho tem o ወ."
+  },
+  {
+    "cap": "01",
+    "indice": 11,
+    "unidade": "1:11",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "e cada um se prostrou diante do que [era] seu",
+    "novo": "e se prostraram, cada um [diante] do que [era] seu"
+  },
+  {
+    "cap": "01",
+    "indice": 12,
+    "unidade": "1:11",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "para o desvio [?]",
+    "novo": "para o erro"
+  },
+  {
+    "cap": "01",
+    "indice": 13,
+    "unidade": "1:11",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "a toda obra do desvio de seu coração",
+    "novo": "a toda obra do erro de seu coração"
+  },
+  {
+    "cap": "01",
+    "indice": 14,
+    "unidade": "1:11",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "Para o desvio [?] conserva a dificuldade da finalidade de ለስሒት; para se desviarem é alternativa, não leitura definitivamente fixada.",
+    "novo": "Revisão de 09/12/2026: ለስሒት tem o nome səḥit, erro, engano, Leslau p.494/PDF546, imagem aberta; ficou para o erro, sem [?], na mesma família de ስሕተተ ፡ ልቦሙ, erro de seu coração, no fim do versículo (GLOSSARIO.md: ስሕተት, erro; ጌጋይ, desvio). A preposição para conserva a ambiguidade do ge’ez entre finalidade e resultado; para errarem é alternativa. ሰገዱ é plural, prostraram-se; diante não está no ge’ez e ficou entre colchetes."
+  },
+  {
+    "cap": "01",
+    "indice": 15,
+    "unidade": "1:12",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e perseguirão os que buscam a lei",
+    "novo": "e perseguirão também os que buscam a lei"
+  },
+  {
+    "cap": "01",
+    "indice": 16,
+    "unidade": "1:13",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Eu os removerei do meio da terra",
+    "novo": "E os removerei do meio da terra"
+  },
+  {
+    "cap": "01",
+    "indice": 17,
+    "unidade": "1:15",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "para que eu me encontre com eles [?]",
+    "novo": "para que eu me encontre com eles"
+  },
+  {
+    "cap": "01",
+    "indice": 18,
+    "unidade": "1:15",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "A forma derivada de rkb pode ser entendida pelo encontro mútuo; Leslau p.469/PDF521 registra o passivo e o recíproco. O corpo propõe para que eu me encontre com eles [?]; para que eu seja encontrado por eles é a alternativa preferida no apoio, CSCO511 p.4/PDF41.",
+    "novo": "Revisão de 09/12/2026: o impresso traz እትራከቦሙ, com ራ, CSCO510 p.4/PDF21, linha 6, sem variante no aparato da mesma página. É a forma tarākaba, que Leslau p.469/PDF521, imagem aberta, define como encontrar-se, ir ao encontro de alguém; o passivo, ser encontrado, é tarakba (ተረክበ), forma que não está no texto. Ficou para que eu me encontre com eles, sem [?], como na unificação de 09/12/2026 (ረከበ, achar; ተራከበ, encontrar-se). Para que eu seja encontrado por eles, leitura do apoio, CSCO511 p.4/PDF41, fica como interpretação, não como leitura da forma."
+  },
+  {
+    "cap": "01",
+    "indice": 19,
+    "unidade": "1:17",
+    "campo": "portugues",
+    "tipo": "análise não seguida",
+    "antigo": "e eles serão para mim meu povo",
+    "novo": "e eles também serão para mim meu povo"
+  },
+  {
+    "cap": "01",
+    "indice": 20,
+    "unidade": "1:24",
+    "campo": "portugues",
+    "tipo": "[?] reformular",
+    "antigo": "e [seguirá] todos os meus mandamentos [?].",
+    "novo": "e [seguirá] em todos os meus mandamentos [?]."
+  },
+  {
+    "cap": "01",
+    "indice": 21,
+    "unidade": "1:24",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "O português propõe [seguirá] para ligar a segunda expressão a todos os meus mandamentos, com [?] porque a fonte tem uma preposição e coordenação difíceis.",
+    "novo": "O português propõe [seguirá] para ligar a segunda expressão a todos os meus mandamentos, com [?] porque a fonte tem uma preposição e coordenação difíceis. Revisão de 09/12/2026: a preposição በ de ወበኵሉ tinha caído e foi reposta, em. Leslau p.575/PDF627, talawa, seguir, apegar-se, imagem aberta, não registra a regência. O aparato, CSCO510 p.5/PDF22, registra a falta do ወ em cinco manuscritos (12, 20, 21, 44, 63) e a falta do በ em três (17t, 35, 58). O apoio inglês, CSCO511 p.5/PDF42, liga os dois complementos ao mesmo verbo."
+  },
+  {
+    "cap": "01",
+    "indice": 22,
+    "unidade": "1:26",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "em todas as divisões dos tempos da lei e do testemunho",
+    "novo": "em todas as divisões dos tempos que [estão] na lei e que [estão] no testemunho"
+  },
+  {
+    "cap": "01",
+    "indice": 23,
+    "unidade": "1:26",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "Iyobel e formas de empréstimo, Leslau p.49/PDF101.",
+    "novo": "Iyobel e formas de empréstimo, Leslau p.49/PDF101. Revisão de 09/12/2026: ዘበሕግ ፡ ወዘበስምዕ tem relativo e preposição em cada termo, que [estão] na lei e que [estão] no testemunho; o primeiro português, da lei e do testemunho, repetia a fórmula do prólogo e de 1:4, que não tem esse ዘበ. O relativo pode retomar divisões ou tempos; o português deixa as duas ligações abertas."
+  },
+  {
+    "cap": "01",
+    "indice": 24,
+    "unidade": "1:29",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "daquele dia por todos os tempos da terra.",
+    "novo": "daquele dia e até todos os tempos da terra."
+  },
+  {
+    "cap": "01",
+    "indice": 25,
+    "unidade": "1:29",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "A leitura é cronologicamente problemática e continua na revisão futura.",
+    "novo": "A leitura é cronologicamente problemática e continua na revisão futura. Revisão de 09/12/2026: ሐዳስ é o feminino de ḥaddis, novo, Leslau p.225/PDF277, imagem aberta, e concorda com ፍጥረት; a gramática de criação nova é clara, e a dúvida é de conteúdo e de transmissão. O aparato de CSCO510 p.7/PDF24 registra እስከ, até, junto de ሐዳስ em cinco manuscritos (21, 35, 38c, 42c, 58), a ordem inversa ሐዳስ ፡ ፍጥረት no 38 e ሐዲስ no 17, 44 e 63. O apoio, CSCO511 p.7/PDF44, trata o até desses manuscritos como tentativa de escriba de resolver a mesma dificuldade e explica a falta de palavras como salto do olho de um ዕለት ao outro."
+  },
+  {
+    "cap": "05",
+    "indice": 0,
+    "unidade": "5:2",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "até o animal doméstico, até o animal selvagem, até a ave e até tudo",
+    "novo": "até o animal doméstico, e até o animal selvagem, e até a ave e até tudo"
+  },
+  {
+    "cap": "05",
+    "indice": 1,
+    "unidade": "5:2",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "o que anda sobre a terra",
+    "novo": "o que anda na terra"
+  },
+  {
+    "cap": "05",
+    "indice": 2,
+    "unidade": "5:3",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "tudo o que há sobre a terra.",
+    "novo": "tudo o que há na terra."
+  },
+  {
+    "cap": "05",
+    "indice": 3,
+    "unidade": "5:4",
+    "campo": "portugues",
+    "tipo": "análise não seguida",
+    "antigo": "tudo o que [é] de carne sobre a face da terra, que ele criara",
+    "novo": "tudo o que [é] de carne, que [está] sobre a face da terra, que ele criara"
+  },
+  {
+    "cap": "05",
+    "indice": 4,
+    "unidade": "5:6",
+    "campo": "portugues",
+    "tipo": "análise não seguida",
+    "antigo": "de todo o seu domínio",
+    "novo": "de todo o domínio deles"
+  },
+  {
+    "cap": "05",
+    "indice": 5,
+    "unidade": "5:10",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "E os pais deles observavam",
+    "novo": "E os pais deles, porém, observavam"
+  },
+  {
+    "cap": "05",
+    "indice": 6,
+    "unidade": "5:12",
+    "campo": "portugues",
+    "tipo": "análise não seguida",
+    "antigo": "em toda a sua criação",
+    "novo": "em toda a criação deles"
+  },
+  {
+    "cap": "05",
+    "indice": 7,
+    "unidade": "5:13",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "lhes foi ordenado andarem nele",
+    "novo": "lhes foi ordenado para que andem nele"
+  },
+  {
+    "cap": "05",
+    "indice": 8,
+    "unidade": "5:13",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": ": se não andarem nele",
+    "novo": ": e se não andarem nele"
+  },
+  {
+    "cap": "05",
+    "indice": 9,
+    "unidade": "5:14",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "no céu nem na terra, na luz nem na escuridão, no Siol (Xeol) nem no abismo",
+    "novo": "no céu nem na terra, nem na luz nem na escuridão, nem no Siol (Xeol) nem no abismo"
+  },
+  {
+    "cap": "05",
+    "indice": 10,
+    "unidade": "5:14",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "E no lugar escuro, todo o julgamento deles",
+    "novo": "E no lugar escuro; e todo o julgamento deles"
+  },
+  {
+    "cap": "05",
+    "indice": 11,
+    "unidade": "5:15",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e ao pequeno, segundo sua pequenez",
+    "novo": "e também ao pequeno, segundo sua pequenez"
+  },
+  {
+    "cap": "05",
+    "indice": 12,
+    "unidade": "5:16",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "nem é quem toma suborno",
+    "novo": "nem é ele quem toma suborno"
+  },
+  {
+    "cap": "05",
+    "indice": 13,
+    "unidade": "5:16",
+    "campo": "nota",
+    "tipo": "forma verbal",
+    "antigo": "ኢይትሜጠው, não receberia.",
+    "novo": "ኢይትሜጠው, não receberia. ይግበር é subjuntivo; depois de ይቤ o português dá a intenção, fará, como CSCO511 p.34/PDF71 (he will execute judgment)."
+  },
+  {
+    "cap": "05",
+    "indice": 14,
+    "unidade": "5:20",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "até o animal selvagem, até a ave e até o que se move",
+    "novo": "até o animal selvagem, e até a ave e até o que se move"
+  },
+  {
+    "cap": "05",
+    "indice": 15,
+    "unidade": "5:23",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "E Egziabher a fechou por fora,",
+    "novo": "E Egziabher o fechou por fora dele,"
+  },
+  {
+    "cap": "05",
+    "indice": 16,
+    "unidade": "5:23",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "እንተ ፡ አፍአሁ, por fora: Leslau ʾafʾā p.9/PDF61; CSCO511 p.35/PDF72 compara Gênesis 7:16.",
+    "novo": "ወዐጸዎ ፡ ... ፡ እንተ ፡ አፍአሁ: objeto -o e sufixo -hu, ambos de 3ms: o fechou por fora dele. Leslau ʿaṣawa I p.75/PDF127, coluna b: close, shut, shut up, confine; ʾafʾā p.9/PDF61. A arca é feminina no capítulo (ተለዐለት 5:26, ወሖረት 5:28, አርኀዋ 5:32); o aparato CSCO510 p.33/PDF50 registra o feminino só em parte dos manuscritos: ዐጸዋ 17, አፍአሃ 17 25 35, አፍአሃ ፡ ለታቦት 20. O impresso tem o masculino, e o referente mais provável é Noh. CSCO511 p.35/PDF72 (nota que imprime Gênesis 7:17) registra o hebraico atrás dele e diz que Jubileus concorda com o grego ἔξωθεν αὐτοῦ, por fora dele. O primeiro português tinha a fechou, pela arca."
+  },
+  {
+    "cap": "05",
+    "indice": 17,
+    "unidade": "5:25",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "e as fontes do abismo também fizeram subir águas",
+    "novo": "e as fontes do abismo também faziam subir águas"
+  },
+  {
+    "cap": "05",
+    "indice": 18,
+    "unidade": "5:31",
+    "campo": "nota",
+    "tipo": "palavra caída",
+    "antigo": "የብሰት, ficou seca.",
+    "novo": "የብሰት, ficou seca. በሳብዕ ፡ ዓመቱ ፡ ሎቱ tem o sufixo -u e o dativo ሎቱ, ambos de 3ms; o português dá um só possessivo, seu."
+  },
+  {
+    "cap": "05",
+    "indice": 19,
+    "unidade": "5:32",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "enviou dela",
+    "novo": "enviou de dentro dela"
+  },
+  {
+    "cap": "05",
+    "indice": 20,
+    "unidade": "5:11",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "CSCO511 p.33/PDF70 registra uma proposta de Charles para esta frase; o texto impresso foi seguido.",
+    "novo": "CSCO511 p.33/PDF70 registra a proposta de Charles de pôr no futuro os verbos de 5:11-12, como referência ao fim dos tempos; VanderKam não vê apoio textual para a troca, e o passado do texto impresso foi seguido."
+  },
+  {
+    "cap": "05",
+    "indice": 21,
+    "unidade": "5:14",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "CSCO511 p.34/PDF71 entende que nada escapa ao julgamento e acrescenta palavras; aqui nada foi acrescentado.",
+    "novo": "CSCO511 p.34/PDF71 explica que o sentido é que nada escapa ao julgamento e registra que Dillmann, seguido por Littmann e Hartom, acrescentou kann entgehen, e Charles, depois de lugar escuro, which is not judged; a tradução de VanderKam não acrescenta. Aqui nada foi acrescentado."
+  },
+  {
+    "cap": "05",
+    "indice": 22,
+    "unidade": "5:14",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "Leitura alternativa: o lugar escuro fecha a lista da primeira.",
+    "novo": "Leitura alternativa, a de CSCO511 p.34/PDF71: o lugar escuro fecha a lista da primeira."
+  },
+  {
+    "cap": "05",
+    "indice": 23,
+    "unidade": "5:28",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "CSCO511 p.36/PDF73 aponta o mesmo nome em 1QapGen 10:12.",
+    "novo": "CSCO511 p.36/PDF73 compara 1QapGen 10:12, a arca num dos montes de Ararat, e 12:13, onde aparece o nome Lubar; Gênesis 8:4 não dá o nome do monte."
+  },
+  {
+    "cap": "05",
+    "indice": 24,
+    "unidade": "5:1",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "[ano][?] é suplemento; o apoio CSCO511 p.31/PDF68 também supre ano.",
+    "novo": "[ano][?] é suplemento; o apoio CSCO511 p.31/PDF68 também supre ano. O aparato CSCO510 p.29/PDF46 registra ዓመት acrescentado em 42c 47 58; VanderKam prefere a omissão, e Berger traduz no início (am Anfang): o substantivo que falta continua incerto."
+  },
+  {
+    "cap": "05",
+    "indice": 25,
+    "unidade": "5:1",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "como reforço ou duplicação de cópia.",
+    "novo": "como reforço ou duplicação de cópia; o aparato CSCO510 p.29/PDF46 registra ሎቶን omitido em 9 12 21 38 44 63. CSCO511 p.32/PDF69 dá o literal took for themselves as wives."
+  },
+  {
+    "cap": "05",
+    "indice": 27,
+    "unidade": "5:6",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "O referente pode ser as profundezas, መዓምቅት, ou os próprios anjos; [?].",
+    "novo": "O referente pode ser as profundezas, መዓምቅት, ou os próprios anjos; [?]. O aparato CSCO510 p.30/PDF47 só registra በ antes de ማእከሎሙ no manuscrito 21; CSCO511 p.33/PDF70 traduz within them, sem resolver."
+  },
+  {
+    "cap": "05",
+    "indice": 29,
+    "unidade": "5:21",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "CSCO511 p.35/PDF72 registra as duas leituras. [?].",
+    "novo": "CSCO511 p.35/PDF72 registra as duas leituras. O aparato CSCO510 p.33/PDF50 traz ይድኅን, que se salve, no manuscrito 12, e + ሎቱ em 58; a forma impressa continua ambígua. [?]."
+  },
+  {
+    "cap": "05",
+    "indice": 31,
+    "unidade": "5:22",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "A emenda não entrou no texto; a data fica com [?].",
+    "novo": "A emenda não entrou no texto; a data fica com [?]. O aparato CSCO510 p.33/PDF50 não traz outro numeral: registra ዓመታት]-ታተ 12 17 20 21 25, ዓመት 63, e ኢዮቤልዉ] + ዘ 58. VanderKam observa que ዓመታት depois de ኢዮቤልዉ é estranho nas fórmulas de data e que o hebraico correspondente, šnym, pode ser lido anos ou dois; por isso a marca fica depois de anos e cobre as duas palavras."
+  },
+  {
+    "cap": "05",
+    "indice": 32,
+    "unidade": "5:23",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "no sexto [ano] dele[?],",
+    "novo": "no sexto [ano] dele,"
+  },
+  {
+    "cap": "05",
+    "indice": 33,
+    "unidade": "5:23",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "በሳድስ ፡ ሎቱ, no sexto dele: [ano] suprido, [?].",
+    "novo": "በሳድስ ፡ ሎቱ, no sexto dele: [ano] suprido pela fórmula de data do capítulo, 5:22 በኃምስ ፡ ዓመቱ e 5:31 በሳብዕ ፡ ዓመቱ ፡ ሎቱ; CSCO511 p.35/PDF72 também supre year. O aparato CSCO510 p.33/PDF50 não tem manuscrito com ዓመት; vários leem ሳድሱ, 17 20 35 39 48 58 63. Marca [?] retirada na revisão F49, 09/12/2026."
+  },
+  {
+    "cap": "05",
+    "indice": 35,
+    "unidade": "5:23",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "Leslau śarq p.534/PDF586, citado no glossário em 1:14.",
+    "novo": "Leslau śarq p.534/PDF586, imagem aberta em 09/12/2026: śarq, rising (of stars, sun, new moon), day of a new moon, beginning of a month; a locução śarqa warḫ, new moon."
+  },
+  {
+    "cap": "02",
+    "indice": 0,
+    "unidade": "2:1",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e tudo o que criou; descansou no sétimo dia, santificou-o por todas as eras e o estabeleceu",
+    "novo": "e tudo o que criou, e descansou no sétimo dia, e o santificou por todas as eras, e o estabeleceu"
+  },
+  {
+    "cap": "02",
+    "indice": 1,
+    "unidade": "2:2",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "todo espírito que é enviado diante dele",
+    "novo": "todo espírito que serve diante dele"
+  },
+  {
+    "cap": "02",
+    "indice": 2,
+    "unidade": "2:2",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "Abismos foi mantido ligado à enumeração ge’ez de espíritos, apesar da organização diferente do grego/apoio.",
+    "novo": "Abismos foi mantido ligado à enumeração ge’ez de espíritos, apesar da organização diferente do grego/apoio. Serve diante dele: ዘይትለአክ, talaʾka, Leslau p.303/PDF355, imagem aberta em 09/12/2026, be sent, serve, minister; o mesmo verbo é servir em 12:6, 31:14 e 39:15, e Epifânio tem λειτουργοῦντα, CSCO510 p.258/PDF275."
+  },
+  {
+    "cap": "02",
+    "indice": 3,
+    "unidade": "2:2",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "os anjos dos espíritos do frio, do calor, do inverno, da primavera, da colheita e do verão; todos os espíritos de sua obra nos céus",
+    "novo": "os anjos dos espíritos para o frio, para o calor, para o inverno, para a primavera, para a colheita, para o verão e para todos os espíritos de sua obra nos céus"
+  },
+  {
+    "cap": "02",
+    "indice": 4,
+    "unidade": "2:2",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "os anjos das vozes, dos trovões e dos relâmpagos",
+    "novo": "os anjos das vozes, dos trovões e para os relâmpagos"
+  },
+  {
+    "cap": "02",
+    "indice": 5,
+    "unidade": "2:2",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "Calor continua no português.",
+    "novo": "Calor continua no português. O ለ de cada esfera (ለጽልመት, ለቍር e seguintes, ወለኵሉ, ወለመባርቅት) recebe para em toda a série."
+  },
+  {
+    "cap": "02",
+    "indice": 6,
+    "unidade": "2:2",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "Na ordem das estações",
+    "novo": "O -ni de ገጽኒ não tem palavra própria no português: com o ወ anterior, abre a enumeração dos anjos, a saber; CSCO511 p.7/PDF44 dá esse valor ao ወ. O ponto e vírgula marca a enumeração. Na ordem das estações"
+  },
+  {
+    "cap": "02",
+    "indice": 7,
+    "unidade": "2:2",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "Leslau p.42,103,228,292,331,375,443/PDF94,155,280,344,383,427,495.",
+    "novo": "Leslau p.39,42,103,228,292,331,443/PDF91,94,155,280,344,383,495."
+  },
+  {
+    "cap": "02",
+    "indice": 8,
+    "unidade": "2:2",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "com remissão na p.359/PDF411.",
+    "novo": "com remissão na p.359/PDF411, vista só na camada de texto."
+  },
+  {
+    "cap": "02",
+    "indice": 9,
+    "unidade": "2:2",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "O ge’ez acima continua mostrando tudo.",
+    "novo": "O ge’ez acima continua mostrando tudo. O aparato da p.7/PDF24 registra que os mss. 9, 35, 38, 47 e 58 omitem ወለኵሉ, e que 9 e 38 trazem ኵሉ junto de ጽልመት, toda a escuridão; nenhum manuscrito etíope traz neve. CSCO511 p.7/PDF44 resume a hipótese de Charles: χιόνος teria sido corrompido em πάντος no grego de onde veio o etíope. É conjectura, e por isso o [?] continua."
+  },
+  {
+    "cap": "02",
+    "indice": 10,
+    "unidade": "2:3",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "E então vimos a sua obra, nós o abençoamos e louvamos",
+    "novo": "E então vimos a sua obra, e o abençoamos e louvamos"
+  },
+  {
+    "cap": "02",
+    "indice": 11,
+    "unidade": "2:4",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "As águas se dividiram",
+    "novo": "E as águas se dividiram"
+  },
+  {
+    "cap": "02",
+    "indice": 12,
+    "unidade": "2:4",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Fez somente esta obra no segundo dia.",
+    "novo": "E fez somente esta obra no segundo dia."
+  },
+  {
+    "cap": "02",
+    "indice": 13,
+    "unidade": "2:6",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "e se reuniram de sobre a face da terra em um só lugar",
+    "novo": "e se retiraram de sobre a face da terra para um só lugar"
+  },
+  {
+    "cap": "02",
+    "indice": 14,
+    "unidade": "2:6",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "mas o siríaco não foi aqui traduzido nem adotado.",
+    "novo": "mas o siríaco não foi aqui traduzido nem adotado. Se retiraram: ተግሕሡ, tagəḥśa, Leslau p.188/PDF240, coluna a, imagem aberta em 09/12/2026: withdraw, retreat, retire, step aside; com ውስተ, para dentro de. O mesmo verbo é desviou-se em 27:19. Se reuniram, do primeiro português, não corresponde à raiz gḥś."
+  },
+  {
+    "cap": "02",
+    "indice": 15,
+    "unidade": "2:7",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Fez estas quatro grandes classes no terceiro dia.",
+    "novo": "E fez estas quatro grandes classes no terceiro dia."
+  },
+  {
+    "cap": "02",
+    "indice": 16,
+    "unidade": "2:7",
+    "campo": "nota",
+    "tipo": "termo",
+    "antigo": "A flexão foi lida como passiva neste contexto: que é semeada.",
+    "novo": "A flexão foi lida como passiva neste contexto: que é semeada. Classes, no fecho do versículo, traduz ትውልደ, de təwlədd, Leslau p.613/PDF665, coluna b, imagem aberta em 09/12/2026: race, tribe, family, species, offspring, generation. Não é ዘመድ, que recebe classe em 2:10-15; o glossário reserva gerações a ትውልድ (4:18-19). Aqui o sentido é tipo de produção, e a coincidência de classe para duas palavras fica registrada."
+  },
+  {
+    "cap": "02",
+    "indice": 17,
+    "unidade": "2:7",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "a semente que é semeada, cada qual segundo sua espécie",
+    "novo": "a semente que é semeada, cada qual segundo sua semente"
+  },
+  {
+    "cap": "02",
+    "indice": 18,
+    "unidade": "2:7",
+    "campo": "nota",
+    "tipo": "termo",
+    "antigo": "segundo sua espécie traduz a distribuição de cada linhagem vegetal, não troca a semente inicial por plantas.",
+    "novo": "segundo sua semente conserva a repetição de zarʾ; o sentido de linhagem, espécie, fica nesta nota, e não troca a semente inicial por plantas."
+  },
+  {
+    "cap": "02",
+    "indice": 19,
+    "unidade": "2:7",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "O apoio CSCO511 p.10/PDF47 propõe alimento por conjectura, sem uma palavra ge’ez assim conservada; não adotada.",
+    "novo": "O apoio CSCO511 p.10/PDF47 propõe alimento por conjectura, sem uma palavra ge’ez assim conservada; não adotada. A conjectura parte de uma retroversão hebraica (ler para comer onde estaria para tudo), não de um testemunho. O aparato da p.9/PDF26 só registra, para ለኵሉ, በ no ms. 12 e a falta do ለ nos mss. 17 e 58; nenhum manuscrito traz outra palavra."
+  },
+  {
+    "cap": "02",
+    "indice": 20,
+    "unidade": "2:8",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e separarem a luz e a escuridão",
+    "novo": "e separarem entre a luz e a escuridão"
+  },
+  {
+    "cap": "02",
+    "indice": 21,
+    "unidade": "2:10",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "E [o sol] separa a luz e a escuridão",
+    "novo": "E [o sol] separa entre a luz e entre a escuridão"
+  },
+  {
+    "cap": "02",
+    "indice": 22,
+    "unidade": "2:9",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "para os dias, os sábados, os meses",
+    "novo": "para os dias, o sábado, os meses"
+  },
+  {
+    "cap": "02",
+    "indice": 23,
+    "unidade": "2:14",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Deu-lhe domínio sobre tudo",
+    "novo": "E deu-lhe domínio sobre tudo"
+  },
+  {
+    "cap": "02",
+    "indice": 24,
+    "unidade": "2:14",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Sobre tudo isso lhe deu domínio.",
+    "novo": "E sobre tudo isso lhe deu domínio."
+  },
+  {
+    "cap": "02",
+    "indice": 25,
+    "unidade": "2:14",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Fez estas quatro classes no sexto dia.",
+    "novo": "E fez estas quatro classes no sexto dia."
+  },
+  {
+    "cap": "02",
+    "indice": 26,
+    "unidade": "2:17",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "para que trabalhássemos seis dias e no sétimo dia descansássemos de toda obra",
+    "novo": "para que estivéssemos fazendo obra seis dias e no sétimo dia descansássemos de toda obra"
+  },
+  {
+    "cap": "02",
+    "indice": 27,
+    "unidade": "2:17",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "seis dias de trabalho contrasta com o sétimo.",
+    "novo": "seis dias fazendo obra contrasta com o sétimo. ከመ ንኩን እንዘ ንገብር é perífrase de continuidade, estivéssemos fazendo; ግብረ, obra, repete-se em toda obra."
+  },
+  {
+    "cap": "02",
+    "indice": 28,
+    "unidade": "2:18",
+    "campo": "portugues",
+    "tipo": "colchetes",
+    "antigo": "A todos os anjos da Presença e a todos os anjos das santidades, estas duas grandes classes, disse-nos",
+    "novo": "Todos os anjos da Presença e todos os anjos das santidades, estas duas grandes classes: disse-nos"
+  },
+  {
+    "cap": "02",
+    "indice": 29,
+    "unidade": "2:18",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "Anjos das santidades conserva",
+    "novo": "ኵሎሙ ... ወኵሎሙ, sem ለ, é tema da frase, retomado pelo -na de ይቤለነ, disse-nos; não é dativo. Anjos das santidades conserva"
+  },
+  {
+    "cap": "02",
+    "indice": 30,
+    "unidade": "2:19",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "dentre as minhas nações; eles também descansarão. Santificarei para mim o povo",
+    "novo": "dentre as minhas nações, e eles também descansarão. E santificarei para mim o povo"
+  },
+  {
+    "cap": "02",
+    "indice": 31,
+    "unidade": "2:19",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Eu o santificarei para mim e assim",
+    "novo": "E eu o santificarei para mim e assim"
+  },
+  {
+    "cap": "02",
+    "indice": 32,
+    "unidade": "2:19",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "; eles serão meu povo",
+    "novo": "; e eles serão para mim meu povo"
+  },
+  {
+    "cap": "02",
+    "indice": 33,
+    "unidade": "2:19",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "Amlak é título divino",
+    "novo": "ይከውኑኒ, serão para mim, e እከውኖሙ, serei para eles, têm os dois pronomes, e ambos ficam no português. Amlak é título divino"
+  },
+  {
+    "cap": "02",
+    "indice": 34,
+    "unidade": "2:20",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "; eu a registrei para mim",
+    "novo": "; e eu a registrei para mim"
+  },
+  {
+    "cap": "02",
+    "indice": 35,
+    "unidade": "2:20",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Eu lhes farei conhecer",
+    "novo": "E eu lhes farei conhecer"
+  },
+  {
+    "cap": "02",
+    "indice": 36,
+    "unidade": "2:20",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "para que neles descansem",
+    "novo": "para que nele descansem"
+  },
+  {
+    "cap": "02",
+    "indice": 37,
+    "unidade": "2:20",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "Conhecer: ʾaʾmara",
+    "novo": "ባቲ, nele, é feminino singular, como nos versículos seguintes; não concorda com dias, plural, e fica assim. Conhecer: ʾaʾmara"
+  },
+  {
+    "cap": "02",
+    "indice": 38,
+    "unidade": "2:21",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "pelo qual eles também descansem conosco",
+    "novo": "pelo qual eles também descansarão conosco"
+  },
+  {
+    "cap": "02",
+    "indice": 39,
+    "unidade": "2:21",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "Povo que aparece conserva o relativo ge’ez;",
+    "novo": "በዘ ያሰነብቱ, pelo qual descansarão, tem imperfeito, com o ነ visível na ampliação da linha 5; o subjuntivo ከመ ያሰንብቱ é variante do ms. 44, aparato p.12/PDF29. Povo que aparece conserva o relativo ge’ez;"
+  },
+  {
+    "cap": "02",
+    "indice": 40,
+    "unidade": "2:22",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "Leslau maʿza/maʿaza, p.328/PDF380, aberto.",
+    "novo": "Leslau maʿza/maʿaza, p.328/PDF380, aberto. ይዕርግ é subjuntivo singular, dependente de ገብረ; a análise inicial o chamou de imperfeito. O singular não concorda formalmente com ፈቃዳት, plural, e o português segue o sentido, subirem. No aparato da p.12/PDF29, o ms. 35 traz ያዕርግ, causativo, e os mss. 9 e 38 (texto) trazem ለገቢረ por ወገብረ."
+  },
+  {
+    "cap": "02",
+    "indice": 41,
+    "unidade": "2:23",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Vinte e duas classes de obras foram feitas",
+    "novo": "E vinte e duas classes de obras foram feitas"
+  },
+  {
+    "cap": "02",
+    "indice": 42,
+    "unidade": "2:23",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "; este com este se tornou para santificação e bênção[?].",
+    "novo": "; e este com este se tornou para santificação e para bênção[?]."
+  },
+  {
+    "cap": "02",
+    "indice": 43,
+    "unidade": "2:23",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "O corpo mantém até ele e os demonstrativos;",
+    "novo": "O aparato da p.12/PDF29 registra እስከ ያዕቆብ, até Yaaqob, só na margem do ms. 42 e no ms. 47 (ወእስከ ያዕቆብ); a leitura da base é o pronome. CSCO511 p.14/PDF51 observa que o resto do versículo supõe só dois grupos de vinte e dois, nos pares ዝንቱ/ውእቱ e ዝንቱ/ዝንቱ. O corpo mantém até ele e os demonstrativos;"
+  },
+  {
+    "cap": "02",
+    "indice": 44,
+    "unidade": "2:24",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "A referência do passivo final foi deixada [?], sem substituir por uma explicação doutrinária.",
+    "novo": "A referência do passivo final foi deixada [?], sem substituir por uma explicação doutrinária. ተቀደሰ e ተባረከ são passivos masculinos singulares, e ዕለት é feminina no capítulo (ቀደሳ em 2:1, ቅድስት em 2:26). No aparato da p.12-13/PDF29-30, os mss. 39c, 42c, 47 e 48 trazem ቀደሳ e ባረካ, ativos com objeto feminino, o dia; vários (20, 35, 38, 39, 44, 58) trazem sábado em lugar de sétimo; e 9, 12, 17, 21, 38, 44 e 63 trazem ይኩን, singular, por ይኩኑ. Os copistas já hesitavam; a forma da base fica."
+  },
+  {
+    "cap": "02",
+    "indice": 45,
+    "unidade": "2:25",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e aquele que o profanar",
+    "novo": "e também aquele que o profanar"
+  },
+  {
+    "cap": "02",
+    "indice": 46,
+    "unidade": "2:25",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "o profanar certamente morra.",
+    "novo": "o tornar impuro certamente morra."
+  },
+  {
+    "cap": "02",
+    "indice": 47,
+    "unidade": "2:25",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "Leslau rkwś p.470/PDF522, aberto, distingue tornar impuro/profanar; não atribuir ao verso uma definição moderna de poluição.",
+    "novo": "Leslau rakʷsa, ʾarkʷasa, p.470/PDF522, imagem aberta em 09/12/2026: defile, contaminate, pollute, profane, declare unclean. Tornar impuro é a forma dada a ʾarkʷasa no resto do livro (23:21; 30:9, 15, 16); profanar saiu porque o capítulo o usava também para gmn, outra raiz, em 2:27. Não atribuir ao verso uma definição moderna de poluição."
+  },
+  {
+    "cap": "02",
+    "indice": 48,
+    "unidade": "2:26",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "; que nele não façam qualquer obra",
+    "novo": "; e que nele não façam qualquer obra"
+  },
+  {
+    "cap": "02",
+    "indice": 49,
+    "unidade": "2:26",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "e que não o profanem",
+    "novo": "e que não o tornem impuro"
+  },
+  {
+    "cap": "02",
+    "indice": 50,
+    "unidade": "2:27",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "Todo aquele que o profanar certamente morra",
+    "novo": "Todo aquele que o contaminar certamente morra"
+  },
+  {
+    "cap": "02",
+    "indice": 51,
+    "unidade": "2:27",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "Corrigida a hesitação lexical: yagēməna pertence a gmn I, Leslau p.194/PDF246 aberto, profanar.",
+    "novo": "Corrigida a hesitação lexical: yagēməna pertence a gmn I, Leslau p.194/PDF246, imagem aberta de novo em 09/12/2026: pollute, defile, profane, sully, soil, stain, contaminate, violate. Contaminar, como em 30:15 e 50:8; tornar impuro fica para ʾarkʷasa, em 2:25-26."
+  },
+  {
+    "cap": "02",
+    "indice": 52,
+    "unidade": "2:29",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "em que não cabe fazer a sua vontade[?]",
+    "novo": "em que não cabe fazer nele a sua vontade[?]"
+  },
+  {
+    "cap": "02",
+    "indice": 54,
+    "unidade": "2:29",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "A leitura provisória toma za como retomada do dia e a construção negativa como não cabe fazer, com as tarefas seguintes em aposição.",
+    "novo": "A leitura provisória toma za como retomada do dia e a construção negativa como não cabe fazer, com as tarefas seguintes em aposição. Não cabe verte o par ዘኢይከውን ዘያስተርኢ, literalmente que não é, que aparece; ያስተርኢ é o verbo de aparecer de 2:5-6 e 2:21. Os mss. 12, 17 e 25 põem a negação também em ያስተርኢ, aparato p.14/PDF31. CSCO511 p.15/PDF52 situa o começo da lista do que não cabe depois de ፈቃዶሙ, pelo ወ de ወከመ; é a ligação seguida aqui."
+  },
+  {
+    "cap": "02",
+    "indice": 56,
+    "unidade": "2:30",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "pois ele [é] santo e abençoado dentre",
+    "novo": "pois ele [é] santo e ele [é] abençoado dentre"
+  },
+  {
+    "cap": "02",
+    "indice": 59,
+    "unidade": "2:32",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "acima de todos os dias",
+    "novo": "dentre todos os dias"
+  },
+  {
+    "cap": "03",
+    "indice": 0,
+    "unidade": "3:1",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "No sexto dia da segunda semana[?], trouxemos",
+    "novo": "Nos seis dias da segunda semana[?], trouxemos"
+  },
+  {
+    "cap": "03",
+    "indice": 1,
+    "unidade": "3:1",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "CSCO510 p.15-21/PDF32-38, 3:1. A base tem በሰዱስ መዋዕል, com dias no plural, mas a leitura tradicional sexto dia permanece no rascunho, marcada [?]. A distribuição explícita dos animais vai do primeiro ao quinto dia. A citação grega antiga de Sincelo, CSCO510 p.260/PDF277, começa Τῇ πρώτῃ ἡμέρᾳ ἑβδομάδος, no primeiro dia da semana. Não se misturou primeiro ao corpo ge’ez nem se converteu a discrepância em certeza cronológica. Rever numeral e plural na construção.",
+    "novo": "CSCO510 p.15/PDF32, 3:1. ሰዱስ ፡ መዋዕል: o Leslau, p.486/PDF538, dá a sadus dois sentidos, sexto dia (da semana ou do mês) e seis dias; o ordinal sexto é sādəs, feminino sādəst, p.487/PDF539. Aqui o nome está no plural, como em ሰቡዕ ፡ መዋዕል, sete dias (3:8), e ሰዱሰ ፡ ዕለተ, seis dias (3:11); os animais são trazidos do primeiro ao quinto dia, 3:3 fala destes cinco dias, e o sexto dia vem em 3:6 com o ordinal ሳድስት. Por isso seis dias, com [?]: a forma da base é o plural, mas três manuscritos e o apoio leem sexto dia. A citação grega de Sincelo, CSCO510 p.260/PDF277, tem a mesma distribuição: no primeiro dia da semana os animais selvagens, do segundo ao quinto dia da segunda semana os demais, e no sexto dia da segunda semana a formação da mulher (3,5); não contradiz o ge’ez. Variantes no aparato, p.15/PDF32: ዕለት em 12 17 e ዕለተ em 63 no lugar de መዋዕል, que dariam sexto dia. O apoio CSCO511 p.15/PDF52 traduz no sexto dia da segunda semana; não foi seguido, pelo plural da base e pelo contexto."
+  },
+  {
+    "cap": "03",
+    "indice": 3,
+    "unidade": "3:6",
+    "campo": "portugues",
+    "tipo": "[?] reformular",
+    "antigo": "pois de seu homem foi retirada[?]",
+    "novo": "pois de seu homem se levantou[?]"
+  },
+  {
+    "cap": "03",
+    "indice": 4,
+    "unidade": "3:6",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "CSCO510 p.15-21/PDF32-38, 3:6. O destino do causativo é ኀቤሃ, a ela. [O] marca o objeto masculino inferido, não letras conservadas; o destino foi mantido com [?], sem inverter como em versões de Gênesis. Há variantes de sufixos no aparato CSCO510 p.16/PDF33. Conheceu-a é ʾaʾmara, Leslau p.25/PDF77, já consultado: o verbo admite reconhecimento e relação sexual, e a tradução não elimina a ambiguidade. Minha mulher contém possessivo explícito. Tanśəʾa pode indicar levantar-se ou passivo de tomar: Leslau p.404/PDF456 aberto. Foi retirada fica [?]; não foi emendado o ge’ez para resolver o problema.",
+    "novo": "CSCO510 p.16/PDF33, 3:6. O destino do causativo é ኀቤሃ, a ela. [O] marca o objeto masculino inferido, não letras conservadas; o destino foi mantido com [?], sem inverter como em versões de Gênesis. Aparato da mesma página: አምጽአ]መጽአ 9 12 21 38 (veio, sem objeto: ele veio a ela); ኀቤሃ]ኀቤሁ 17 20 39 42 44 47 48 58 63 (a ele). VanderKam, CSCO511 p.16/PDF53, traduz he brought (him) to her, julga ኀቤሃ um pouco mais bem atestado e lembra que as versões de Gênesis 2:22 trazem a mulher ao homem. Conheceu-a é ʾaʾmara, Leslau p.25/PDF77, já consultado: o verbo admite reconhecimento e relação sexual, e a tradução não elimina a ambiguidade. Minha mulher contém possessivo explícito. ተንሥአት é tanśəʾa, levantar-se, sair, ser erguido (Leslau p.578/PDF630), o mesmo verbo de ele se levantou no começo do versículo; o passivo de tomar seria ተነሥአት, tanaśʾa (Leslau p.404/PDF456), lido só em 25 39 58; o manuscrito 12 tem ወፅአት, saiu, como a Gênesis etiópica. VanderKam, CSCO511 p.16-17/PDF53-54, traduz she was taken e reconhece que a forma costuma significar ela se levantou. Se levantou fica com [?]: o sentido pode ser de origem (proveio de seu homem), e a leitura passiva é a de Gênesis e de três manuscritos."
+  },
+  {
+    "cap": "03",
+    "indice": 6,
+    "unidade": "3:24",
+    "campo": "nota",
+    "tipo": "[?] manter",
+    "antigo": "Pode ser lugar de retorno ou refúgio, sem decidir silenciosamente.",
+    "novo": "Pode ser lugar de retorno ou refúgio, sem decidir silenciosamente. O verbete dá returning, return, recurring, gathering place, refuge. VanderKam, CSCO511 p.19/PDF56, traduz your place of refuge, admite place of return e liga a palavra ao grego da LXX ἡ ἀποστροφή, retorno."
+  },
+  {
+    "cap": "03",
+    "indice": 10,
+    "unidade": "3:34",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "A fonte usa até, não durante todo. O contexto sugere até o fim do primeiro jubileu, mas fim não foi introduzido como palavra conservada.",
+    "novo": "A fonte usa እስከ, até; o Leslau, p.42/PDF94, registra também within, for, sentido de duração. O contexto sugere até o fim do primeiro jubileu, mas fim não foi introduzido como palavra conservada. VanderKam, CSCO511 p.21-22/PDF58-59, traduz throughout the first jubilee e lembra a hipótese de que ፍጻሜ, fim, tenha caído por semelhança com ቀዳሚ. O aparato, CSCO510 p.21/PDF38, registra que 9 12 21 omitem a negação ኢ."
+  },
+  {
+    "cap": "03",
+    "indice": 11,
+    "unidade": "3:2",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Conforme os chamou",
+    "novo": "E conforme os chamou"
+  },
+  {
+    "cap": "03",
+    "indice": 12,
+    "unidade": "3:3",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "Ajuste de clareza abaixo não altera a agência. ",
+    "novo": ""
+  },
+  {
+    "cap": "03",
+    "indice": 13,
+    "unidade": "3:5",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Tomou, dentre",
+    "novo": "E tomou, dentre"
+  },
+  {
+    "cap": "03",
+    "indice": 14,
+    "unidade": "3:5",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Essa costela",
+    "novo": "E essa costela"
+  },
+  {
+    "cap": "03",
+    "indice": 15,
+    "unidade": "3:5",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Construiu carne",
+    "novo": "E construiu carne"
+  },
+  {
+    "cap": "03",
+    "indice": 16,
+    "unidade": "3:6",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Ao despertar",
+    "novo": "E ao despertar"
+  },
+  {
+    "cap": "03",
+    "indice": 17,
+    "unidade": "3:7",
+    "campo": "nota",
+    "tipo": "termo",
+    "antigo": "A tradução não mistura as versões de Gênesis.",
+    "novo": "A tradução não mistura as versões de Gênesis. የኀድግ, ኀደገ: deixa, no sentido de sair de junto do pai e da mãe; a regra do glossário dá abandonar quando o objeto é pessoa, mas aqui não há desamparo nem censura, e o verbete dá também leave (Leslau p.258/PDF310). Exceção a confirmar por Walber."
+  },
+  {
+    "cap": "03",
+    "indice": 18,
+    "unidade": "3:9",
+    "campo": "portugues",
+    "tipo": "colchetes",
+    "antigo": "para cultivá-lo e guardá-lo",
+    "novo": "para cultivar e guardá-lo"
+  },
+  {
+    "cap": "03",
+    "indice": 19,
+    "unidade": "3:9",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "E fizeram sua mulher entrar",
+    "novo": "E também sua mulher fizeram entrar"
+  },
+  {
+    "cap": "03",
+    "indice": 20,
+    "unidade": "3:12",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "O português preserva a construção sem introduzir um superlativo como palavra expressa.",
+    "novo": "O português preserva a construção sem introduzir um superlativo como palavra expressa. O aparato, CSCO510 p.17/PDF34, registra እም no lugar de ውስተ em 12 21 39 42 47 48 58, que torna a comparação explícita (mais santo do que toda a terra); VanderKam, CSCO511 p.17/PDF54, traduz the holiest in the entire earth."
+  },
+  {
+    "cap": "03",
+    "indice": 21,
+    "unidade": "3:13",
+    "campo": "portugues",
+    "tipo": "colchetes",
+    "antigo": "até se completarem para ela esses dias",
+    "novo": "até se completarem esses dias"
+  },
+  {
+    "cap": "03",
+    "indice": 22,
+    "unidade": "3:15",
+    "campo": "portugues",
+    "tipo": "colchetes",
+    "antigo": "cultivando-o e guardando-o",
+    "novo": "cultivando e guardando-o"
+  },
+  {
+    "cap": "03",
+    "indice": 23,
+    "unidade": "3:15",
+    "campo": "portugues",
+    "tipo": "análise não seguida",
+    "antigo": "Demos-lhe trabalho e o ensinávamos",
+    "novo": "E demos-lhe trabalho e estávamos ensinando-o"
+  },
+  {
+    "cap": "03",
+    "indice": 24,
+    "unidade": "3:17",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "Dez e sete mantém o numeral composto;",
+    "novo": "A fala não tem partícula interrogativa (-ኑ); a leitura como pergunta é contextual, a mesma do apoio CSCO511 p.18/PDF55. Dez e sete mantém o numeral composto;"
+  },
+  {
+    "cap": "03",
+    "indice": 26,
+    "unidade": "3:19",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "no dia em que comerdes,",
+    "novo": "no dia em que comerdes dele,"
+  },
+  {
+    "cap": "03",
+    "indice": 27,
+    "unidade": "3:19",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "sem definir por doutrina o alcance da promessa.",
+    "novo": "sem definir por doutrina o alcance da promessa. Ge’ez de trabalho corrigido em 09/12/2026 (retificações do capítulo): o impresso, CSCO510 p.19/PDF36, linha 7, tem ትበልዑ ፡ እምኔሁ, e o lema do aparato da mesma página é እምኔሁ; a transcrição recebida omite a palavra. Dele traduz እምኔሁ. A negação አኮ ፡ ሞተ ፡ ዘትመውቱ repete morte e morrer."
+  },
+  {
+    "cap": "03",
+    "indice": 29,
+    "unidade": "3:20",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Tomou dele e comeu.",
+    "novo": "E tomou dele e comeu."
+  },
+  {
+    "cap": "03",
+    "indice": 30,
+    "unidade": "3:21",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Deu [do fruto] a Adam",
+    "novo": "E deu [do fruto] a Adam"
+  },
+  {
+    "cap": "03",
+    "indice": 32,
+    "unidade": "3:23",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Disse-lhe:",
+    "novo": "E disse-lhe:"
+  },
+  {
+    "cap": "03",
+    "indice": 33,
+    "unidade": "3:24",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Para o teu marido",
+    "novo": "E para o teu marido"
+  },
+  {
+    "cap": "03",
+    "indice": 34,
+    "unidade": "3:25",
+    "campo": "portugues",
+    "tipo": "análise não seguida",
+    "antigo": "Espinhos e abrolhos ela fará brotar para ti.",
+    "novo": "Espinhos e abrolhos [ela] brotará para ti."
+  },
+  {
+    "cap": "03",
+    "indice": 35,
+    "unidade": "3:25",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "A forma de brotar pode ter valor transitivo neste contexto; a terra é o sujeito inferido, não uma palavra nova de Deus no verso.",
+    "novo": "ይብቈልከ é o radical simples de brotar (Leslau baqwala p.100/PDF152; o causativo é ʾabqwala); o acusativo አስዋከ pede valor transitivo, como observam Littmann e VanderKam, CSCO511 p.20/PDF57, que lembra que ምድር pode ser masculino ou feminino. A terra é o sujeito inferido, por isso [ela]; não é uma palavra nova de Deus no verso."
+  },
+  {
+    "cap": "03",
+    "indice": 36,
+    "unidade": "3:25",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Come teu pão",
+    "novo": "E come teu pão"
+  },
+  {
+    "cap": "03",
+    "indice": 37,
+    "unidade": "3:25",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "da qual foste retirado",
+    "novo": "da qual te levantaste[?]"
+  },
+  {
+    "cap": "03",
+    "indice": 38,
+    "unidade": "3:25",
+    "campo": "nota",
+    "tipo": "forma verbal",
+    "antigo": "O português da qual não muda.",
+    "novo": "O português da qual não muda. ተንሣእከ é tanśəʾa, levantar-se, sair (Leslau p.578/PDF630), o mesmo verbo de 3:6; o passivo de tomar seria tanaśʾa (p.404/PDF456), e o aparato não o registra aqui. Te levantaste fica com [?]: o sentido pode ser de origem; VanderKam, CSCO511 p.20/PDF57, traduz you were taken e informa que a Gênesis etiópica tem ወፃእከ, saíste."
+  },
+  {
+    "cap": "03",
+    "indice": 39,
+    "unidade": "3:29",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "para os lugares que foram criados para eles",
+    "novo": "para o lugar que foi criado para eles"
+  },
+  {
+    "cap": "03",
+    "indice": 40,
+    "unidade": "3:32",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "mantido nascer do mês[?], com a mesma dúvida do capítulo 1",
+    "novo": "mantido início do mês[?], com a mesma dúvida do capítulo 1"
+  },
+  {
+    "cap": "03",
+    "indice": 41,
+    "unidade": "3:33",
+    "campo": "portugues",
+    "tipo": "análise não seguida",
+    "antigo": "E Adam chamou o nome",
+    "novo": "E Adam nomeou o nome"
+  },
+  {
+    "cap": "03",
+    "indice": 42,
+    "unidade": "3:34",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Depois disso ele a conheceu.",
+    "novo": "E depois disso ele a conheceu."
+  },
+  {
+    "cap": "03",
+    "indice": 43,
+    "unidade": "3:35",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "E ele cultivava",
+    "novo": "E ele, porém, cultivava"
+  },
+  {
+    "cap": "04",
+    "indice": 0,
+    "unidade": "4:1",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "; na quarta, deu à luz Abel",
+    "novo": "; e na quarta, deu à luz Abel"
+  },
+  {
+    "cap": "04",
+    "indice": 1,
+    "unidade": "4:1",
+    "campo": "portugues",
+    "tipo": "análise não seguida",
+    "antigo": "Awan, sua filha",
+    "novo": "Awan, filha dele"
+  },
+  {
+    "cap": "04",
+    "indice": 3,
+    "unidade": "4:4",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "; concedeu-lhe prolongamento",
+    "novo": "; e concedeu-lhe prolongamento"
+  },
+  {
+    "cap": "04",
+    "indice": 4,
+    "unidade": "4:4",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "censurou Qayan",
+    "novo": "repreendeu Qayan"
+  },
+  {
+    "cap": "04",
+    "indice": 6,
+    "unidade": "4:4",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "Irmão foi corrigido contra o impresso.",
+    "novo": "Irmão foi corrigido contra o impresso. ገብረ ፡ ሎቱ é literalmente fez-lhe; concedeu-lhe é escolha contextual, dentro da mesma dúvida (CSCO511 p.22/PDF59: allowed him). Repreendeu verte ዘለፎ: Leslau zalafa I p.636/PDF688, rebuke, blame, reprove, imagem aberta em 09/12/2026, como em 16:2."
+  },
+  {
+    "cap": "04",
+    "indice": 7,
+    "unidade": "4:5",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "Por isso está escrito nas tábuas",
+    "novo": "Por isso foi escrito nas tábuas"
+  },
+  {
+    "cap": "04",
+    "indice": 8,
+    "unidade": "4:5",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Todos os que viram disseram",
+    "novo": "E todos os que viram disseram"
+  },
+  {
+    "cap": "04",
+    "indice": 10,
+    "unidade": "4:6",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "o que [acontece] na luz, na escuridão e em tudo",
+    "novo": "e o que [acontece] na luz, e o que [acontece] na escuridão, e o que [acontece] em tudo"
+  },
+  {
+    "cap": "04",
+    "indice": 11,
+    "unidade": "4:7",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "No quarto ano da quinta semana alegraram-se. Ele conheceu novamente sua mulher, e ela lhe deu à luz um filho. Chamou seu nome Set",
+    "novo": "E no quarto ano da quinta semana alegraram-se. E ele conheceu novamente sua mulher, e ela lhe deu à luz um filho. E chamou seu nome Set"
+  },
+  {
+    "cap": "04",
+    "indice": 12,
+    "unidade": "4:9",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "No primeiro ano da primeira semana do quinto jubileu foram construídas casas na terra. Qayan construiu",
+    "novo": "E no primeiro ano da primeira semana do quinto jubileu foram construídas casas na terra. E Qayan construiu"
+  },
+  {
+    "cap": "04",
+    "indice": 13,
+    "unidade": "4:11",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "No quarto [ano] dela",
+    "novo": "E no quarto [ano] dela"
+  },
+  {
+    "cap": "04",
+    "indice": 14,
+    "unidade": "4:13",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Ela lhe deu à luz um filho no terceiro ano",
+    "novo": "E ela lhe deu à luz um filho no terceiro ano"
+  },
+  {
+    "cap": "04",
+    "indice": 15,
+    "unidade": "4:14",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Ela lhe deu à luz um filho no nono jubileu",
+    "novo": "E ela lhe deu à luz um filho no nono jubileu"
+  },
+  {
+    "cap": "04",
+    "indice": 16,
+    "unidade": "4:14",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "; chamou seu nome Malalel",
+    "novo": "; e chamou seu nome Malalel"
+  },
+  {
+    "cap": "04",
+    "indice": 18,
+    "unidade": "4:15",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Ela lhe deu à luz um filho na terceira semana",
+    "novo": "E ela lhe deu à luz um filho na terceira semana"
+  },
+  {
+    "cap": "04",
+    "indice": 19,
+    "unidade": "4:15",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "; chamou seu nome Yared",
+    "novo": "; e chamou seu nome Yared"
+  },
+  {
+    "cap": "04",
+    "indice": 21,
+    "unidade": "4:16",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Ela lhe deu à luz um filho na quinta semana",
+    "novo": "E ela lhe deu à luz um filho na quinta semana"
+  },
+  {
+    "cap": "04",
+    "indice": 22,
+    "unidade": "4:16",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "; chamou seu nome Henok",
+    "novo": "; e chamou seu nome Henok"
+  },
+  {
+    "cap": "04",
+    "indice": 24,
+    "unidade": "4:17",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "o primeiro dentre os humanos nascidos sobre a terra",
+    "novo": "o primeiro dentre os humanos, dentre os que nasceram sobre a terra,"
+  },
+  {
+    "cap": "04",
+    "indice": 25,
+    "unidade": "4:17",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "os tempos dos anos",
+    "novo": "o tempo dos anos"
+  },
+  {
+    "cap": "04",
+    "indice": 27,
+    "unidade": "4:18",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Relatou a semana de seus jubileus[?], fez conhecer os dias dos anos, ordenou os meses e relatou",
+    "novo": "E relatou a semana de seus jubileus[?], e fez conhecer os dias dos anos, e ordenou os meses, e relatou"
+  },
+  {
+    "cap": "04",
+    "indice": 28,
+    "unidade": "4:18",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "o singular sozinho não prova esse ciclo.",
+    "novo": "o singular sozinho não prova esse ciclo. O aparato de CSCO510 p.25/PDF42 registra o plural ሱባዔያቲሆሙ só em 38 39 58; o singular é a leitura do texto-base. A marca continua."
+  },
+  {
+    "cap": "04",
+    "indice": 29,
+    "unidade": "4:19",
+    "campo": "portugues",
+    "tipo": "análise não seguida",
+    "antigo": ": o que acontecerá aos filhos",
+    "novo": ": como acontecerá aos filhos"
+  },
+  {
+    "cap": "04",
+    "indice": 30,
+    "unidade": "4:19",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "; escreveu-o [como] testemunho",
+    "novo": "; e escreveu-o [como] testemunho"
+  },
+  {
+    "cap": "04",
+    "indice": 31,
+    "unidade": "4:19",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "O depoimento contra a humanidade é do relato.",
+    "novo": "O depoimento contra a humanidade é do relato. Como verte ዘከመ: Leslau kama p.284/PDF336, zakama, as, according to, how, imagem aberta em 09/12/2026; a variante ዘ de 12 17 63 daria o que."
+  },
+  {
+    "cap": "04",
+    "indice": 32,
+    "unidade": "4:20",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "No sexto ano dessa semana",
+    "novo": "E no sexto ano dessa semana"
+  },
+  {
+    "cap": "04",
+    "indice": 33,
+    "unidade": "4:21",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Mostraram-lhe tudo o que [há] na terra e nos céus",
+    "novo": "E mostraram-lhe tudo o que [há] na terra e o que [há] nos céus"
+  },
+  {
+    "cap": "04",
+    "indice": 34,
+    "unidade": "4:21",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "a proposta contextual seis jubileus de anos fica [?].",
+    "novo": "a proposta contextual seis jubileus de anos fica [?]. O aparato de CSCO510 p.25/PDF42 dá ዓመታት, sem a desinência de acusativo, em 12 17 21 38 39 42c(?) 44 47 48 58; com essa forma, seis jubileus de anos sai direto. CSCO511 p.27/PDF64 julga peculiar a gramática do texto impresso e acha plausível ler ዓመታት. O texto-base traz ዓመታተ; por isso a marca continua."
+  },
+  {
+    "cap": "04",
+    "indice": 35,
+    "unidade": "4:22",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "aos Teguhan que",
+    "novo": "aos Teguhan, aos que"
+  },
+  {
+    "cap": "04",
+    "indice": 36,
+    "unidade": "4:22",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "pecaram com",
+    "novo": "transgrediram com"
+  },
+  {
+    "cap": "04",
+    "indice": 37,
+    "unidade": "4:22",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "pois eles começaram",
+    "novo": "pois estes começaram"
+  },
+  {
+    "cap": "04",
+    "indice": 38,
+    "unidade": "4:22",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Henok deu testemunho contra",
+    "novo": "E Henok deu testemunho contra"
+  },
+  {
+    "cap": "04",
+    "indice": 39,
+    "unidade": "4:22",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "As preposições distinguem testemunhar aos e contra.",
+    "novo": "As preposições distinguem testemunhar aos e contra. Transgrediram verte አበሱ, da família de አበሳ, como em 4:26; pecado fica para ኀጢአት. Estes verte o demonstrativo እሉ."
+  },
+  {
+    "cap": "04",
+    "indice": 40,
+    "unidade": "4:23",
+    "campo": "portugues",
+    "tipo": "[?] fechar",
+    "antigo": "E foi retirado[?] dentre",
+    "novo": "E partiu dentre"
+  },
+  {
+    "cap": "04",
+    "indice": 41,
+    "unidade": "4:23",
+    "campo": "nota",
+    "tipo": "[?] fechar",
+    "antigo": "Tanśəʾa: retirado/levantou-se, Leslau p.404/PDF456 já aberto, opção contextual [?].",
+    "novo": "ተንሥአ é tanśəʾa, levantar-se, partir: Leslau p.578/PDF630, rise up, rise against, set out, be set up, imagem aberta em 09/12/2026. O passivo de naśʾa, ser tomado, é tanaśʾa, escrito ተነሥአ (Leslau p.404/PDF456, imagem aberta em 09/12/2026); o impresso traz ተንሥአ, CSCO510 p.26/PDF43, linha 5, sem variante no aparato. Partiu, como em 44:1 e 44:8; levantou-se, como em 3:6, é a alternativa. Foi tomado é leitura de tradutores (CSCO511 p.28/PDF65, was taken) e eco de Gênesis, não a forma do texto."
+  },
+  {
+    "cap": "04",
+    "indice": 42,
+    "unidade": "4:23",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "para grandeza e honra",
+    "novo": "para grandeza e para honra"
+  },
+  {
+    "cap": "04",
+    "indice": 43,
+    "unidade": "4:23",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Eis que ele ali escreve",
+    "novo": "E eis que ele ali escreve"
+  },
+  {
+    "cap": "04",
+    "indice": 44,
+    "unidade": "4:23",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "mundo[?] mantém as alternativas julgamento eterno/da era em nota, sem equivalência única.",
+    "novo": "mundo[?] mantém as alternativas julgamento eterno/da era em nota, sem equivalência única. No aparato de CSCO510 p.26/PDF43, 17 39 trazem ለዓለም, para sempre, e 35 traz ዘለዓለም, eterno: copistas leram eternidade. O Leslau, p.61/PDF113, reaberto em imagem em 09/12/2026, registra ainda que ዓለም depois de nome em estado construto vale secular."
+  },
+  {
+    "cap": "04",
+    "indice": 45,
+    "unidade": "4:24",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "ele foi colocado [como] sinal",
+    "novo": "ele foi dado [como] sinal"
+  },
+  {
+    "cap": "04",
+    "indice": 46,
+    "unidade": "4:24",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "ʾAyḫ, dilúvio, Leslau p.49/PDF101 aberto.",
+    "novo": "ʾAyḫ, dilúvio, Leslau p.49/PDF101 aberto. Foi dado verte ተውህበ, passivo de wahaba, dar: Leslau p.609/PDF661, imagem aberta em 09/12/2026, como em 2:24, 2:33, 3:8 e 49:10; colocado seguia o inglês placed de CSCO511 p.28/PDF65."
+  },
+  {
+    "cap": "04",
+    "indice": 47,
+    "unidade": "4:25",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "Ligação ao santuário [?], sem inventar no santuário.",
+    "novo": "Ligação ao santuário [?], sem inventar no santuário. Aparato de CSCO510 p.26/PDF43: ምሴተ falta em 20 25 35; 12 traz ቤተ, casa, e 21 እምቤተ. CSCO511 p.28/PDF65 defende ምሴተ como original, o incenso da tarde de Êxodo 30:8, e rejeita a hipótese de que መቅደስ seja corrupção de primeiro. Leslau məset p.368/PDF420, evening, twilight, reaberto em 09/12/2026."
+  },
+  {
+    "cap": "04",
+    "indice": 49,
+    "unidade": "4:27",
+    "campo": "portugues",
+    "tipo": "análise não seguida",
+    "antigo": "E naquele jubileu, o décimo quarto jubileu,",
+    "novo": "E no jubileu que é o décimo quarto jubileu,"
+  },
+  {
+    "cap": "04",
+    "indice": 50,
+    "unidade": "4:27",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Matusala tomou Edna, filha de Ezrael",
+    "novo": "Matusala tomou Edna, sua mulher, filha de Ezrael"
+  },
+  {
+    "cap": "04",
+    "indice": 51,
+    "unidade": "4:27",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Gerou um filho e chamou",
+    "novo": "E gerou um filho e chamou"
+  },
+  {
+    "cap": "04",
+    "indice": 52,
+    "unidade": "4:27",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "Irmã do pai conservado, sem incorporar a variante irmão do manuscrito 20.",
+    "novo": "Irmã do pai conservado, sem incorporar a variante irmão do manuscrito 20. ዘውእቱ no início do verso é que é, fórmula explicativa (CSCO511 p.29/PDF66: that is); no fim, ዘውእቱ ፡ ዓመት admite daquele ano ou que é [o] ano, e nenhuma das duas fecha a data: a marca continua. VanderKam atribui ao copista a repetição de ano. A mulher é nomeada duas vezes, ብእሲቶ, sua mulher, e ብእሲተ ፡ ሎቱ, por mulher para si, CSCO510 p.27/PDF44, linhas 4-5."
+  },
+  {
+    "cap": "04",
+    "indice": 53,
+    "unidade": "4:28",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Nesta semana ela lhe deu",
+    "novo": "E nesta semana ela lhe deu"
+  },
+  {
+    "cap": "04",
+    "indice": 54,
+    "unidade": "4:28",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "; chamou seu nome Noh",
+    "novo": "; e chamou seu nome Noh"
+  },
+  {
+    "cap": "04",
+    "indice": 55,
+    "unidade": "4:28",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "de minha dor, de toda a minha obra e da terra",
+    "novo": "de minha dor, e de toda a minha obra, e da terra"
+  },
+  {
+    "cap": "04",
+    "indice": 56,
+    "unidade": "4:29",
+    "campo": "portugues",
+    "tipo": "[?] reformular",
+    "antigo": "Todos os seus filhos o sepultaram na terra de sua criação. Ele [foi] o primeiro sepultado na terra[?].",
+    "novo": "E todos os seus filhos o sepultaram na terra de sua criação. E ele foi sepultado primeiro na terra[?]."
+  },
+  {
+    "cap": "04",
+    "indice": 57,
+    "unidade": "4:29",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "Qdm, Leslau p.421/PDF473, consulta efetiva do capítulo 1, sem alegar nova abertura nesta passagem.",
+    "novo": "መቅድመ é advérbio: Leslau qdm p.421/PDF473, maqdəma, first [adv], beforehand, in the first place, before, imagem aberta em 09/12/2026. Foi sepultado primeiro conserva o advérbio e o verbo finito ተቀብረ, sem decidir entre primeiro de todos e antes [dos outros]. O impresso traz ወስተ ፡ ምድረ, CSCO510 p.27/PDF44, linha 14, sem lema no aparato; lido como ውስተ, na, como na linha seguinte."
+  },
+  {
+    "cap": "04",
+    "indice": 59,
+    "unidade": "4:30",
+    "campo": "portugues",
+    "tipo": "forma verbal",
+    "antigo": "Por isso está escrito a respeito",
+    "novo": "Por isso foi escrito a respeito"
+  },
+  {
+    "cap": "04",
+    "indice": 60,
+    "unidade": "4:31",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Sua casa caiu sobre ele",
+    "novo": "E sua casa caiu sobre ele"
+  },
+  {
+    "cap": "04",
+    "indice": 61,
+    "unidade": "4:31",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "; foi morto pelas pedras dela",
+    "novo": "; e foi morto pelas pedras dela"
+  },
+  {
+    "cap": "04",
+    "indice": 63,
+    "unidade": "4:33",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "No terceiro ano dela, ela lhe deu à luz Sem; no quinto ano dela",
+    "novo": "E no terceiro ano dela, ela lhe deu à luz Sem; e no quinto ano dela"
+  },
+  {
+    "cap": "04",
+    "indice": 64,
+    "unidade": "4:33",
+    "campo": "nota",
+    "tipo": "[?] reformular",
+    "antigo": "é dificuldade textual.",
+    "novo": "é dificuldade textual. O aparato de CSCO510 p.28/PDF45 registra እኅተ ፡ አቡሁ, irmã de seu pai, só em 12 44; os demais manuscritos trazem እኅቱ, sua irmã."
+  }
+]

@@ -11,7 +11,7 @@ Formato: ge'ez acima do português; colchetes marcam suplementos; [?] remete às
 
 ዝንቱ ፡ ነገረ ፡ ኩፋሌ ፡ መዋዕላተ ፡ ሕግ ፡ ወለስምዕ ፡ ለግብረ ፡ ዓመታት ፡ ለተሳብዖቶሙ ፡ ለኢዮቤልውሳቲሆሙ ፡ ውስተ ፡ ኵሉ ፡ ዓመታተ ፡ ዓለም ፡ በከመ ፡ ተናገሮ ፡ ለሙሴ ፡ በደብረ ፡ ሲና ፡ አመ ፡ ዐርገ ፡ ይንሣእ ፡ ጽላተ ፡ እብን ፡ ሕግ ፡ ወትእዛዝ ፡ በቃለ ፡ እግዚአብሔር ፡ በከመ ፡ ይቤሎ ፡ ይዕርግ ፡ ውስተ ፡ ርእሰ ፡ ደብር ።
 
-Este [é] o relato da divisão dos tempos da lei e do testemunho, dos acontecimentos dos anos, das semanas de seus jubileus, durante todos os anos da eternidade, conforme [ele] relatou a Muse (Moisés), no monte Sina (Sinai), quando subiu para receber as tábuas de pedra, a lei e o mandamento, pela palavra de Egziabher (እግዚአብሔር, "Deus"), conforme lhe dissera que subisse ao cume do monte.
+Este [é] o relato da divisão dos tempos da lei e do testemunho, dos acontecimentos dos anos, das semanas de seus jubileus, durante todos os anos da eternidade, conforme [ele] falou a Muse (Moisés), no monte Sina (Sinai), quando subiu para receber as tábuas de pedra, a lei e o mandamento, pela palavra de Egziabher (እግዚአብሔር, "Deus"), conforme lhe dissera que subisse ao cume do monte.
 
 [Nota N01](#n01)
 
@@ -43,7 +43,7 @@ E chamou Muse no sétimo dia, no meio da nuvem, e viu a glória de Egziabher com
 
 ወሀሎ ፡ ሙሴ ፡ ውስተ ፡ ደብር ፡ አርብዓ ፡ ዕለተ ፡ ወአርብዓ ፡ ሌሊተ ። ወአመሮ ፡ እግዚአብሔር ፡ ዘቀዳሚ ፡ ወዘኒ ፡ ይመጽእ ፡ ነገሮ ፡ ኩፋሌ ፡ ኵሉ ፡ መዋዕላት ። ወለሕግ ፡ ወለስምዕ ፡
 
-E Muse esteve no monte quarenta dias e quarenta noites. E Egziabher lhe fez conhecer o que [era] anterior e o que também virá; relatou-lhe a divisão de todos os tempos da lei e do testemunho [?].
+E Muse esteve no monte quarenta dias e quarenta noites. E Egziabher lhe fez conhecer o que [era] anterior e o que também virá; relatou-lhe a divisão de todos os tempos, e da lei e do testemunho [?].
 
 [Nota N05](#n05)
 
@@ -75,7 +75,7 @@ E tu, escreve para ti toda a palavra que hoje te faço conhecer, pois conheço s
 
 ወይትመየጡ ፡ ኀበ ፡ አምላክ ፡ ነኪር ፡ ኀበ ፡ እለ ፡ ኢያድኅንዎሙ ፡ እምኵሉ ፡ ምንዳቤሆሙ ። ወትስማዕ ፡ ዛቲ ፡ ስምዕ ፡ ለስምዕ ፡
 
-e se voltarão para deuses estrangeiros, para aqueles que não os salvarão de toda a sua aflição. E este testemunho testemunhará para testemunho [?],
+e se voltarão para um deus estrangeiro, para aqueles que não os salvarão de toda a sua aflição. E que este testemunho testemunhe para testemunho [?],
 
 [Nota N09](#n09)
 
@@ -83,7 +83,7 @@ e se voltarão para deuses estrangeiros, para aqueles que não os salvarão de t
 
 እስመ ፡ ይረስዑ ፡ ኵሎ ፡ ትእዛዝየ ፡ ኵሎ ፡ ዘአነ ፡ እኤዝዞሙ ፡ ወየሐውሩ ፡ ድኅረ ፡ አሕዛብ ፡ ወድኅረ ፡ ርኵሶሙ ፡ ወድኅረ ፡ ኀሳሮሙ ፡ ወይትቀነዩ ፡ ለአማልክቲሆሙ ፡ ወይከውንዎሙ ፡ ማዕቀፈ ፡ ወለምንዳቤ ፡ ወለፃዕር ፡ ወለመሥገርት ፡
 
-pois esquecerão todos os meus mandamentos, tudo o que eu lhes ordeno, e andarão atrás das nações, atrás de sua impureza e atrás de sua desonra, e servirão a seus deuses, e lhes serão tropeço, aflição, sofrimento e armadilha.
+pois esquecerão todos os meus mandamentos, tudo o que eu lhes ordeno, e andarão atrás das nações, atrás de sua impureza e atrás de sua desonra, e servirão a seus deuses, e lhes serão tropeço, e para aflição, e para sofrimento, e para armadilha.
 
 [Nota N10](#n10)
 
@@ -99,7 +99,7 @@ E muitos perecerão, serão capturados e cairão nas mãos do adversário, porqu
 
 ወገብሩ ፡ ሎሙ ፡ ፍሥሐታተ ፡ ወኦመ ፡ ወግልፎ ፡ ወሰገዱ ፡ ዘዘ ፡ ዚአሆሙ ፡ ለስሒት ፡ ወይዘብሑ ፡ ውሉዶሙ ፡ ለአጋንንት ፡ ወለኵሉ ፡ ግብረ ፡ ስሕተተ ፡ ልቦሙ ።
 
-E fizeram para si lugares altos, uma árvore e uma imagem talhada; e cada um se prostrou diante do que [era] seu, para o desvio [?]. E sacrificarão seus filhos aos demônios e a toda obra do desvio de seu coração.
+E fizeram para si lugares altos, uma árvore e uma imagem talhada; e se prostraram, cada um [diante] do que [era] seu, para o erro. E sacrificarão seus filhos aos demônios e a toda obra do erro de seu coração.
 
 [Nota N12](#n12)
 
@@ -107,7 +107,7 @@ E fizeram para si lugares altos, uma árvore e uma imagem talhada; e cada um se 
 
 ወእፌኑ ፡ ኀቤሆሙ ፡ ሰማዕተ ፡ ከመ ፡ አስምዕ ፡ ሎሙ ፡ ወኢይሰምዑ ፡ ወሰማዕተኒ ፡ ይቀትሉ ፡ ወለእለሂ ፡ የኀሥሡ ፡ ሕገ ፡ ይሰድድዎሙ ፡ ወኵሎ ፡ ያፀርዑ ፡ ወይዌጥኑ ፡ ለገቢረ ፡ እኩይ ፡ በቅድመ ፡ አዕይንትየ ፡
 
-E lhes enviarei testemunhas para que eu lhes dê testemunho; e não ouvirão. Matarão também as testemunhas e perseguirão os que buscam a lei. Tudo abolirão e começarão a fazer o mal diante de meus olhos.
+E lhes enviarei testemunhas para que eu lhes dê testemunho; e não ouvirão. Matarão também as testemunhas e perseguirão também os que buscam a lei. Tudo abolirão e começarão a fazer o mal diante de meus olhos.
 
 [Nota N13](#n13)
 
@@ -115,7 +115,7 @@ E lhes enviarei testemunhas para que eu lhes dê testemunho; e não ouvirão. Ma
 
 ወአኀብእ ፡ ገጽየ ፡ እምኔሆሙ ፡ ወእሜጥዎሙ ፡ ውስተ ፡ እደ ፡ አሕዛብ ፡ ለፂዋዌ ፡ ወለሕብል ፡ ወለተበልዖ ። ወአሴስሎሙ ፡ እማእከለ ፡ ምድር ፡ ወእዘርዎሙ ፡ ማእከለ ፡ አሕዛብ ፡
 
-E esconderei deles meu rosto e os entregarei nas mãos das nações, para o cativeiro, para o despojo e para serem devorados. Eu os removerei do meio da terra e os espalharei entre as nações,
+E esconderei deles meu rosto e os entregarei nas mãos das nações, para o cativeiro, para o despojo e para serem devorados. E os removerei do meio da terra e os espalharei entre as nações,
 
 [Nota N14](#n14)
 
@@ -131,7 +131,7 @@ e esquecerão toda a minha lei, todos os meus mandamentos e todos os meus julgam
 
 ወእምዝ ፡ ይትመየጡ ፡ ኀቤየ ፡ እማእከለ ፡ አሕዛብ ፡ በኵሉ ፡ ልቦሙ ፡ ወበኵሉ ፡ ነፍሶሙ ፡ ወበኵሉ ፡ ኀይሎሙ ፡ ወአስተጋብኦሙ ፡ እማእከለ ፡ ኵሉ ፡ አሕዛብ ፡ ወየኀሥሡኒ ፡ ከመ ፡ እትራከቦሙ ፡ ሶበ ፡ ኀሠሡኒ ፡ በኵሉ ፡ ልቦሙ ፡ ወበኵሉ ፡ ነፍሶሙ ፡ ወእከሥት ፡ ሎሙ ፡ ብዙኀ ፡ ሰላመ ፡ በጽድቅ ፡
 
-E depois voltarão a mim do meio das nações, com todo o seu coração, com toda a sua alma e com toda a sua força. E os reunirei do meio de todas as nações, e me buscarão para que eu me encontre com eles [?], quando me buscarem com todo o seu coração e com toda a sua alma. E lhes revelarei muita paz em justiça,
+E depois voltarão a mim do meio das nações, com todo o seu coração, com toda a sua alma e com toda a sua força. E os reunirei do meio de todas as nações, e me buscarão para que eu me encontre com eles, quando me buscarem com todo o seu coração e com toda a sua alma. E lhes revelarei muita paz em justiça,
 
 [Nota N16](#n16)
 
@@ -147,7 +147,7 @@ e os transplantarei [como] plantação de retidão, com todo o meu coração e c
 
 ወአሐንጽ ፡ መቅደስየ ፡ ማእከሎሙ ፡ ወአኀድር ፡ ምስሌሆሙ ፡ ወእከውኖሙ ፡ አምላከ ፡ ወእሙንቱኒ ፡ ይከውኑኒ ፡ ሕዝብየ ፡ ዘበአማን ፡ ወዘበጽድቅ ፡
 
-E construirei meu santuário no meio deles e habitarei com eles. Serei para eles Amlak (አምላክ, "Deus"), e eles serão para mim meu povo em verdade e em justiça.
+E construirei meu santuário no meio deles e habitarei com eles. Serei para eles Amlak (አምላክ, "Deus"), e eles também serão para mim meu povo em verdade e em justiça.
 
 [Nota N18](#n18)
 
@@ -203,7 +203,7 @@ E depois disto voltarão a mim com toda retidão, com todo o coração e com tod
 
 ወትተሉ ፡ ነፍሶሙ ፡ ኀቤየ ፡ ወበኵሉ ፡ ትእዛዝየ ፡ ወይገብሩ ፡ ሎሙ ፡ ትእዛዛትየ ፡ ወእከውኖሙ ፡ አበ ፡ ወእሙንቱ ፡ ይከውኑኒ ፡ ውሉደ ።
 
-e sua alma me seguirá, e [seguirá] todos os meus mandamentos [?]. Cumprirão para si meus mandamentos; serei para eles pai e eles serão para mim filhos.
+e sua alma me seguirá, e [seguirá] em todos os meus mandamentos [?]. Cumprirão para si meus mandamentos; serei para eles pai e eles serão para mim filhos.
 
 [Nota N25](#n25)
 
@@ -219,7 +219,7 @@ E todos serão chamados filhos do Amlak vivo. Todo anjo e todo espírito os conh
 
 ወአንተ ፡ ጸሐፍ ፡ ለከ ፡ ኵሎ ፡ ዘንተ ፡ ነገረ ፡ ዘአነ ፡ አየድዐከ ፡ በዝንቱ ፡ ደብር ፡ ዘቀዳሚ ፡ ወዘደኃሪ ፡ ወዘይመጽእ ፡ ሀሎ ፡ በኵሉ ፡ ኩፋሌ ፡ መዋዕል ፡ ዘበሕግ ፡ ወዘበስምዕ ፡ ወበሱባዔሆሙ ፡ ለኢዮቤልዎን ፡ እስከ ፡ ለዓለም ። እስከ ፡ ሶበ ፡ እወርድ ፡ ወአኀድር ፡ ምስሌሆሙ ፡ በኵሉ ፡ ዓለመ ፡ ዓለም ።
 
-E tu, escreve para ti todo este relato que te faço conhecer neste monte: o que [é] anterior, o que [é] posterior e o que está por vir, em todas as divisões dos tempos da lei e do testemunho e nas semanas de seus jubileus, para sempre, até que eu desça e habite com eles por todo o sempre.
+E tu, escreve para ti todo este relato que te faço conhecer neste monte: o que [é] anterior, o que [é] posterior e o que está por vir, em todas as divisões dos tempos que [estão] na lei e que [estão] no testemunho e nas semanas de seus jubileus, para sempre, até que eu desça e habite com eles por todo o sempre.
 
 [Nota N27](#n27)
 
@@ -243,7 +243,7 @@ E Egziabher aparecerá aos olhos de todos, e todos saberão que eu [sou] o Amlak
 
 ወነሥአ ፡ መልአከ ፡ ገጽ ፡ ዘየሐውር ፡ ቅድመ ፡ ተዓይኒሆሙ ፡ ለእስራኤል ፡ ጽላተ ፡ ዘኩፋሌ ፡ ዓመታት ፡ እምአመ ፡ ፍጥረተ ፡ ሕግ ፡ ወለስምዕ ፡ ለሱባዔሁ ፡ ለኢዮቤልዎን ፡ በበ ፡ ዓመት ፡ በኵሉ ፡ ኆልቆሙ ፡ ወኢዮቤልዎን ፡ እምዕለተ ፡ ፍጥረት ፡ ሐዳስ ፡ አመ ፡ ይትሐደስ ፡ ሰማያት ፡ ወምድር ፡ ወኵሉ ፡ ፍጥረቶሙ ፡ በከመ ፡ ኀይላቲሆሙ ፡ ለሰማይ ፡ ወበከመ ፡ ኵሉ ፡ ፍጥረተ ፡ ምድር ፡ እስከ ፡ አመ ፡ ይትፈጠር ፡ መቅደሰ ፡ እግዚአብሔር ፡ በኢየሩሳሌም ፡ በደብረ ፡ ጽዮን ። ወኵሉ ፡ ብርሃናት ፡ ይትሔደሱ ፡ ለፈውስ ፡ ወለሰላም ፡ ወለበረከት ፡ ለኵሎሙ ፡ ኅሩያነ ፡ እስራኤል ፡ ወከመ ፡ ይኩን ፡ ከማሁ ፡ እምይእቲ ፡ ዕለት ፡ ወእስከ ፡ ኵሉ ፡ መዋዕለ ፡ ምድር ።
 
-E o anjo da Presença, que vai diante dos acampamentos de Esrael, tomou as tábuas das divisões dos anos desde a criação da lei e do testemunho, das semanas de seus jubileus, ano por ano, em toda a sua contagem, e dos jubileus desde o dia da criação nova [?], quando os céus, a terra e todas as suas criaturas se renovarem, conforme as forças do céu e conforme toda a criação da terra, até quando for criado o santuário de Egziabher em Iyarusalem, no monte Tseyon. E todos os luminares se renovarão para cura, para paz e para bênção de todos os eleitos de Esrael, e para que seja assim daquele dia por todos os tempos da terra.
+E o anjo da Presença, que vai diante dos acampamentos de Esrael, tomou as tábuas das divisões dos anos desde a criação da lei e do testemunho, das semanas de seus jubileus, ano por ano, em toda a sua contagem, e dos jubileus desde o dia da criação nova [?], quando os céus, a terra e todas as suas criaturas se renovarem, conforme as forças do céu e conforme toda a criação da terra, até quando for criado o santuário de Egziabher em Iyarusalem, no monte Tseyon. E todos os luminares se renovarão para cura, para paz e para bênção de todos os eleitos de Esrael, e para que seja assim daquele dia e até todos os tempos da terra.
 
 [Nota N30](#n30)
 
@@ -252,7 +252,7 @@ E o anjo da Presença, que vai diante dos acampamentos de Esrael, tomou as tábu
 <a id="n01"></a>
 ### N01: Título, prólogo e semanas
 
-Kufale significa divisão; Leslau p.276/PDF328, kfl. O prólogo não recebeu o número 1. A leitura liga semanas a seus jubileus, sem pressupor que toda semana aqui seja de sete dias; iyobel e formas derivadas em Leslau p.49/PDF101. Na primeira tradução, as preposições foram excessivamente separadas; a construção foi corrigida após reler o original e conferir o apoio, CSCO511 p.1/PDF38. O sujeito de relatou não foi identificado com um nome acrescentado. Muse, Sina e os demais nomes recebem formas de trabalho da tradição etíope; não são substituições por reconstruções hebraicas.
+Kufale significa divisão; Leslau p.276/PDF328, kfl. O prólogo não recebeu o número 1. A leitura liga semanas a seus jubileus, sem pressupor que toda semana aqui seja de sete dias; iyobel e formas derivadas em Leslau p.49/PDF101. Na primeira tradução, as preposições foram excessivamente separadas; a construção foi corrigida após reler o original e conferir o apoio, CSCO511 p.1/PDF38. O sujeito de falou não foi identificado com um nome acrescentado; o aparato, CSCO510 p.1/PDF18, registra o acréscimo de እግዚአብሔር em três manuscritos (20, 21, 38) e de እግዚአ em um (17). ተናገሮ é a mesma forma de 1:1, falou; relatar fica para ነገረ, como em 1:4. Muse, Sina e os demais nomes recebem formas de trabalho da tradição etíope; não são substituições por reconstruções hebraicas.
 
 <a id="n02"></a>
 ### N02: Data e título divino
@@ -272,7 +272,7 @@ Retificado o primeiro português: ወርእየ é leitura ativa de ver; ficou e 
 <a id="n05"></a>
 ### N05: Tempos, lei e testemunho
 
-A relação da cauda ወለሕግ ወለስምዕ com as divisões dos tempos é difícil. O português propõe da lei e do testemunho, mantendo [?]. Outra disposição possível separa as duas frases de revelação e relaciona a lei e o testemunho ao conteúdo dos tempos. Não se acrescentou uma terceira revelação nem se trocou a numeração. Leslau p.227/PDF279, ḥgg; p.501/PDF553, smʿ. CSCO511 p.2/PDF39 discute a construção; isso é apoio, não original português.
+A relação da cauda ወለሕግ ወለስምዕ com as divisões dos tempos é difícil. O português propõe e da lei e do testemunho, mantendo [?]. Revisão de 09/12/2026: o ge’ez tem ወ antes de cada termo, ወለሕግ ፡ ወለስምዕ, e o primeiro ወ tinha caído; foi reposto como e. O apoio, CSCO511 p.2/PDF39, lê ወ ... ወ como both ... and, tanto ... como, e remete ao Lexicon de Dillmann, col. 880, obra não aberta aqui. O sinal ። depois de መዋዕላት, CSCO510 p.2/PDF19, linha 2, separa a cauda da frase anterior; por isso a ligação continua duvidosa. Outra disposição possível separa as duas frases de revelação e relaciona a lei e o testemunho ao conteúdo dos tempos. Não se acrescentou uma terceira revelação nem se trocou a numeração. Leslau p.227/PDF279, ḥgg; p.501/PDF553, smʿ. CSCO511 p.2/PDF39 discute a construção; isso é apoio, não original português.
 
 <a id="n06"></a>
 ### N06: Vejam e a leitura hebraica
@@ -292,12 +292,12 @@ O literal da imagem de obstinação é pescoço seco; Leslau p.296/PDF348 e p.62
 <a id="n09"></a>
 ### N09: Testemunho que testemunha
 
-A repetição de smʿ foi conservada: testemunho/testemunhar. Leslau p.501/PDF553 inclui ouvir e dar testemunho na família. A tradição apresenta também uma leitura passiva, será ouvido, referida em CSCO511 p.3/PDF40 e no aparato etíope. A função exata da frase continua [?]; servir de prova é alternativa de sentido, não foi inserida como se fosse outra palavra da fonte. Deuses estrangeiros são substantivos de referente idólatra, distintos do título Amlak em 1:17; Leslau p.344/PDF396 e p.397/PDF449. Revisão de 08/12/2026: ለስምዕ, para testemunho, tinha ficado sem tradução e foi reposto; a frase tem três palavras da mesma família e o português mostra as três. O aparato de CSCO510 p.2/PDF19 registra ታስምዕ em um manuscrito e a passiva ትሰማዕ em quatro; a base imprime ትስማዕ, forma que isolada se lê como ouça. A escolha entre ouvir, ser ouvido e testemunhar continua na dúvida [?].
+A repetição de smʿ foi conservada: testemunho/testemunhar. Leslau p.501/PDF553 inclui ouvir e dar testemunho na família. A tradição apresenta também uma leitura passiva, será ouvido, referida em CSCO511 p.3/PDF40 e no aparato etíope. A função exata da frase continua [?]; servir de prova é alternativa de sentido, não foi inserida como se fosse outra palavra da fonte. Revisão de 09/12/2026: um deus estrangeiro traduz o singular አምላክ ፡ ነኪር; o plural deuses só aparece no manuscrito 38, አማልክተ, aparato de CSCO510 p.2/PDF19. Leslau p.344/PDF396 dá o plural ʾamālәkt, ídolos, falsos deuses, forma usada em 1:9. O relativo plural እለ, aqueles que, mostra que o singular pode ter valor coletivo; o português conserva as duas formas. O referente é idólatra, distinto do título Amlak em 1:17; Leslau p.397/PDF449. Revisão de 08/12/2026: ለስምዕ, para testemunho, tinha ficado sem tradução e foi reposto; a frase tem três palavras da mesma família e o português mostra as três. O aparato de CSCO510 p.2/PDF19 registra ታስምዕ em um manuscrito e a passiva ትሰማዕ em quatro; a base imprime ትስማዕ, forma que isolada se lê como ouça. A escolha entre ouvir, ser ouvido e testemunhar continua na dúvida [?]. Revisão de 09/12/2026: ትስማዕ tem o padrão do subjuntivo; o imperfeito do mesmo verbo aparece neste capítulo como ይሰምዑ, não ouvirão, em 1:12 e 1:22. Por isso o português passou de testemunhará para que testemunhe. O futuro do apoio inglês, CSCO511 p.3/PDF40, é interpretação do modo, não leitura da forma. Leslau p.501/PDF553, samʿa, ouvir e também testemunhar, imagem aberta em 09/12/2026.
 
 <a id="n10"></a>
 ### N10: Quatro consequências
 
-Mantidos tropeço, aflição, sofrimento e armadilha, sem reduzir a lista. Revisão de 08/12/2026: o verbo ወይከውንዎሙ é plural, e lhes serão; o sujeito natural são os deuses da oração anterior. O suplemento [isso] do primeiro português supunha verbo singular e foi retirado. O aparato de CSCO510 p.3/PDF20 registra o singular ይከውኖሙ em um só manuscrito. Maʿqaf e formas de tropeço em Leslau p.67/PDF119. Não foi harmonizado com a lista de outra tradução bíblica.
+Mantidos tropeço, aflição, sofrimento e armadilha, sem reduzir a lista. Revisão de 09/12/2026: o primeiro termo, ማዕቀፈ, está no acusativo; os outros três têm ወለ, e para, que tinham caído no português e foram repostos. O aparato, CSCO510 p.3/PDF20, registra a falta do ወ de ወለምንዳቤ em oito manuscritos (35, 38, 39, 42, 44, 47, 48, 58), o que daria tropeço para aflição; o texto de trabalho tem o ወ. Revisão de 08/12/2026: o verbo ወይከውንዎሙ é plural, e lhes serão; o sujeito natural são os deuses da oração anterior. O suplemento [isso] do primeiro português supunha verbo singular e foi retirado. O aparato de CSCO510 p.3/PDF20 registra o singular ይከውኖሙ em um só manuscrito. Maʿqaf e formas de tropeço em Leslau p.67/PDF119. Não foi harmonizado com a lista de outra tradução bíblica.
 
 <a id="n11"></a>
 ### N11: Ordens e lugares santos
@@ -307,7 +307,7 @@ Mantidos tropeço, aflição, sofrimento e armadilha, sem reduzir a lista. Revis
 <a id="n12"></a>
 ### N12: Lugares altos, árvore e imagem
 
-Leslau p.168/PDF220 distingue a família de alegria e a entrada fśḥ II, que pode designar elevação/lugar alto. A enumeração cultual favorece lugares altos. ʿOm pode designar árvore, bosque ou floresta, p.62/PDF114; galfo é imagem talhada, p.190/PDF242. Não se inseriu o nome de uma deusa. Para o desvio [?] conserva a dificuldade da finalidade de ለስሒት; para se desviarem é alternativa, não leitura definitivamente fixada. Não suavizados o sacrifício dos filhos e os demônios.
+Leslau p.168/PDF220 distingue a família de alegria e a entrada fśḥ II, que pode designar elevação/lugar alto. A enumeração cultual favorece lugares altos. ʿOm pode designar árvore, bosque ou floresta, p.62/PDF114; galfo é imagem talhada, p.190/PDF242. Não se inseriu o nome de uma deusa. Revisão de 09/12/2026: ለስሒት tem o nome səḥit, erro, engano, Leslau p.494/PDF546, imagem aberta; ficou para o erro, sem [?], na mesma família de ስሕተተ ፡ ልቦሙ, erro de seu coração, no fim do versículo (GLOSSARIO.md: ስሕተት, erro; ጌጋይ, desvio). A preposição para conserva a ambiguidade do ge’ez entre finalidade e resultado; para errarem é alternativa. ሰገዱ é plural, prostraram-se; diante não está no ge’ez e ficou entre colchetes. Não suavizados o sacrifício dos filhos e os demônios.
 
 <a id="n13"></a>
 ### N13: Correção na transcrição e testemunhas
@@ -327,7 +327,7 @@ O impresso traz አሴስሎሙ: CSCO510 p.3/PDF20, no texto e no lema do aparat
 <a id="n16"></a>
 ### N16: Encontrar ou ser encontrado
 
-A forma derivada de rkb pode ser entendida pelo encontro mútuo; Leslau p.469/PDF521 registra o passivo e o recíproco. O corpo propõe para que eu me encontre com eles [?]; para que eu seja encontrado por eles é a alternativa preferida no apoio, CSCO511 p.4/PDF41. Não se confunde a busca do povo com uma busca divina afirmada por outro verbo. Conservar as duas ocorrências de todo coração e alma, e a força apenas na primeira.
+Revisão de 09/12/2026: o impresso traz እትራከቦሙ, com ራ, CSCO510 p.4/PDF21, linha 6, sem variante no aparato da mesma página. É a forma tarākaba, que Leslau p.469/PDF521, imagem aberta, define como encontrar-se, ir ao encontro de alguém; o passivo, ser encontrado, é tarakba (ተረክበ), forma que não está no texto. Ficou para que eu me encontre com eles, sem [?], como na unificação de 09/12/2026 (ረከበ, achar; ተራከበ, encontrar-se). Para que eu seja encontrado por eles, leitura do apoio, CSCO511 p.4/PDF41, fica como interpretação, não como leitura da forma. Não se confunde a busca do povo com uma busca divina afirmada por outro verbo. Conservar as duas ocorrências de todo coração e alma, e a força apenas na primeira.
 
 <a id="n17"></a>
 ### N17: Plantação de retidão
@@ -372,7 +372,7 @@ Qwalfat, Leslau p.427/PDF479, pode designar prepúcio/incircuncisão; qlf de fec
 <a id="n25"></a>
 ### N25: Alma e mandamentos
 
-Nafs é singular com sufixo de possuidor plural: sua alma, não o plural de manfas; Leslau p.389/PDF441. O português propõe [seguirá] para ligar a segunda expressão a todos os meus mandamentos, com [?] porque a fonte tem uma preposição e coordenação difíceis. Também é possível ligar a expressão ao cumprimento subsequente; não apagar a repetição dos mandamentos para resolver a frase por estilo. Para si conserva o lomu de fará/cumprirá.
+Nafs é singular com sufixo de possuidor plural: sua alma, não o plural de manfas; Leslau p.389/PDF441. O português propõe [seguirá] para ligar a segunda expressão a todos os meus mandamentos, com [?] porque a fonte tem uma preposição e coordenação difíceis. Revisão de 09/12/2026: a preposição በ de ወበኵሉ tinha caído e foi reposta, em. Leslau p.575/PDF627, talawa, seguir, apegar-se, imagem aberta, não registra a regência. O aparato, CSCO510 p.5/PDF22, registra a falta do ወ em cinco manuscritos (12, 20, 21, 44, 63) e a falta do በ em três (17t, 35, 58). O apoio inglês, CSCO511 p.5/PDF42, liga os dois complementos ao mesmo verbo. Também é possível ligar a expressão ao cumprimento subsequente; não apagar a repetição dos mandamentos para resolver a frase por estilo. Para si conserva o lomu de fará/cumprirá.
 
 <a id="n26"></a>
 ### N26: Duas formas de conhecer
@@ -382,7 +382,7 @@ Os dois verbos de conhecimento foram conservados. CSCO511 p.5/PDF42 nota a alter
 <a id="n27"></a>
 ### N27: Quem escreve
 
-Mantido o imperativo escreve. CSCO510 p.6/PDF23 e CSCO511 p.6/PDF43 registram a leitura eu escreverei em manuscritos, mas ela não foi adotada silenciosamente. A ordem a Muse e a ordem seguinte ao anjo permanecem distintas. Anterior, posterior e o que está por vir não viraram uma cronologia moderna nem três eras nomeadas por nós. Iyobel e formas de empréstimo, Leslau p.49/PDF101.
+Mantido o imperativo escreve. CSCO510 p.6/PDF23 e CSCO511 p.6/PDF43 registram a leitura eu escreverei em manuscritos, mas ela não foi adotada silenciosamente. A ordem a Muse e a ordem seguinte ao anjo permanecem distintas. Anterior, posterior e o que está por vir não viraram uma cronologia moderna nem três eras nomeadas por nós. Iyobel e formas de empréstimo, Leslau p.49/PDF101. Revisão de 09/12/2026: ዘበሕግ ፡ ወዘበስምዕ tem relativo e preposição em cada termo, que [estão] na lei e que [estão] no testemunho; o primeiro português, da lei e do testemunho, repetia a fórmula do prólogo e de 1:4, que não tem esse ዘበ. O relativo pode retomar divisões ou tempos; o português deixa as duas ligações abertas.
 
 <a id="n28"></a>
 ### N28: Anjo da Presença e escrever
@@ -397,7 +397,7 @@ A base crítica imprime አነ, eu. Dillmann 1859 p.5/PDF19 traz አንተ, tu; 
 <a id="n30"></a>
 ### N30: Criação nova e correção do texto digital
 
-Mantido desde o dia da criação nova [?], leitura difícil da tradição etíope. A alternativa desde a criação até a criação nova exige correção/suplemento, discutido em CSCO511 p.6-7/PDF43-44; não foi inserida no texto como se todas essas palavras estivessem conservadas. A leitura é cronologicamente problemática e continua na revisão futura. O versículo prossegue em CSCO510 p.7/PDF24, antes de 2:1. O impresso traz ይትሔደሱ, CSCO510 p.7/PDF24, linha 3; a transcrição recebida estava certa e a retificação de 07/12 para ይትሐደሱ está anulada. As duas grafias são do mesmo verbo renovar-se e o sentido não muda. Forças do céu conserva a expressão; exércitos celestes é alternativa contextual. Paz foi mantida para salam como em 1:15; bem-estar/saúde é outra possibilidade, sem alteração silenciosa. Não foram acrescentadas luzes ou eleitos de outro texto. Revisão de 08/12/2026: ተዓይኒሆሙ é acampamentos, plural de taʿayyənt, Leslau p.80/PDF132, verbete aberto em imagem; o aparato de CSCO510 p.6/PDF23 registra a variante ትዕይንቶሙ. O primeiro português olhos confundiu a palavra com ʿayn, olho, cujo plural aparece em 1:12 com outra forma.
+Mantido desde o dia da criação nova [?], leitura difícil da tradição etíope. A alternativa desde a criação até a criação nova exige correção/suplemento, discutido em CSCO511 p.6-7/PDF43-44; não foi inserida no texto como se todas essas palavras estivessem conservadas. A leitura é cronologicamente problemática e continua na revisão futura. Revisão de 09/12/2026: ሐዳስ é o feminino de ḥaddis, novo, Leslau p.225/PDF277, imagem aberta, e concorda com ፍጥረት; a gramática de criação nova é clara, e a dúvida é de conteúdo e de transmissão. O aparato de CSCO510 p.7/PDF24 registra እስከ, até, junto de ሐዳስ em cinco manuscritos (21, 35, 38c, 42c, 58), a ordem inversa ሐዳስ ፡ ፍጥረት no 38 e ሐዲስ no 17, 44 e 63. O apoio, CSCO511 p.7/PDF44, trata o até desses manuscritos como tentativa de escriba de resolver a mesma dificuldade e explica a falta de palavras como salto do olho de um ዕለት ao outro. O versículo prossegue em CSCO510 p.7/PDF24, antes de 2:1. O impresso traz ይትሔደሱ, CSCO510 p.7/PDF24, linha 3; a transcrição recebida estava certa e a retificação de 07/12 para ይትሐደሱ está anulada. As duas grafias são do mesmo verbo renovar-se e o sentido não muda. Forças do céu conserva a expressão; exércitos celestes é alternativa contextual. Paz foi mantida para salam como em 1:15; bem-estar/saúde é outra possibilidade, sem alteração silenciosa. Não foram acrescentadas luzes ou eleitos de outro texto. Revisão de 08/12/2026: ተዓይኒሆሙ é acampamentos, plural de taʿayyənt, Leslau p.80/PDF132, verbete aberto em imagem; o aparato de CSCO510 p.6/PDF23 registra a variante ትዕይንቶሙ. O primeiro português olhos confundiu a palavra com ʿayn, olho, cujo plural aparece em 1:12 com outra forma.
 
 ## Termos e documentação
 

@@ -1202,3 +1202,24 @@ Variações mantidas, com motivo:
 - ቀረበ: chegar nas descrições de fronteira de 8 e 9 (até chegar a), aproximar-se nas pessoas, perto no adjetivo ቅሩብ.
 - ኰነነ: julgar, julgamento (ኵነኔ) e governar, governante (መኰንን), como já registrado em 7-11.
 - Abater fica também para ገደለ, 38:2, e ሐረደ, 50:12, cada um com uma ocorrência no livro: o português não tem um quarto verbo de abate sem paráfrase. Exceção registrada; o ge’ez de cada um está na nota do versículo.
+
+## Jubileus: revisão do lote 1-5, 09/12/2026 (F49, frentes A e C)
+
+Formas fixadas ou corrigidas na releitura dos capítulos 1 a 5 contra o impresso; páginas do Leslau abertas em imagem nesta revisão.
+
+- ተለአከ, talaʾka: servir, quando diante de alguém (2:2, todo espírito que serve diante dele), como 12:6, 31:14 e 39:15 (Leslau p.303/PDF355: be sent, serve, minister).
+- ተግሕሠ, tagəḥśa: retirar-se (2:6, as águas se retiraram), como desviar-se em 27:19 (p.188/PDF240: withdraw, retreat). Não é reunir-se.
+- ተንሥአ, tanśəʾa: levantar-se, partir (p.578/PDF630). Distinto de ተነሥአ, tanaśʾa, passivo de tomar (p.404/PDF456). Em 3:6 e 3:25, se levantou e te levantaste, com [?], onde Gênesis tem foi tomada; em 4:23, partiu.
+- ተውህበ, passivo de ወሀበ: foi dado (4:24), como 2:24, 2:33 e 3:8 (p.609/PDF661).
+- ሰመየ: nomear; ጸውዐ: chamar (3:2, 3:33). ሰመየ ፡ ስመ, nomeou o nome, conserva a repetição.
+- ዘለፈ: repreender (4:4), como 16:2 (p.636/PDF688).
+- ስሒት: erro (1:11), da família de ስሕተት, erro (p.494/PDF546); desvio fica para ጌጋይ.
+- አምላክ ፡ ነኪር: um deus estrangeiro, no singular da base (1:8); o plural አማልክት é deuses (1:9).
+- አበሰ: transgredir (4:22), como አበሳ, transgressão; pecar fica para ኀጢአት.
+- ዘከመ: como, de que modo (4:19; p.284/PDF336).
+- ዘውእቱ explicativo: que é (4:27).
+- ተጽሕፈ: foi escrito (4:5, 4:30), como no resto do livro.
+- አርኰሰ: tornar impuro, e ገመነ: contaminar, também no capítulo 2 (2:25-27), onde as duas estavam como profanar.
+- ኀደገ em 3:7 (deixa seu pai e sua mãe): deixar, exceção à regra de abandonar com objeto pessoa, porque não há desamparo nem censura. Aguarda confirmação de Walber.
+
+Pontos levantados e não decididos, para Walber: ካልእ como próximo (4:5) ou companheiro (glossário); ኰነነ como dominar em 1:19-20, 12:20 e 19:28; ነገር como palavra ou relato e ነገረ como contar ou relatar; እዙዝ e ሥሩዕ ambos ordenado em 5:19; estacte [?] no livro todo; profanar ainda em 50.

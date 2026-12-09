@@ -685,3 +685,16 @@ Conferência de F10 no lote V-VII: títulos divinos de II,VI,VII passaram a Mele
 - Relatório: [_trabalho/revisao/revisao-b-termos.md](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/revisao-b-termos.md). Lição L087.
 - Limites: a varredura não acha palavra pulada nem paráfrase; isso fica para a releitura dos lotes. ኀደገ será conferido ocorrência a ocorrência nos lotes. Não é validação filológica.
 - Próximo: lote 1-5 (releitura com L083 a L085 e reabertura dos [?]) e parada para Walber.
+
+## 09/12/2026: revisão de Jubileus (F49), lote 1-5, releitura e dúvidas
+
+- Cinco leitores independentes, um por capítulo (prólogo com o 1), releram 163 unidades contra o ge’ez com L083 a L085 e reabriram os [?] com a imagem do CSCO510 (texto e aparato), o CSCO511 e o Leslau, pelo roteiro comum. Só escreveram propostas, com página e linha: 234.
+- A sessão principal conferiu cada proposta contra o ge’ez: 204 trocas aplicadas (135 no português, 69 nas notas), 4 recusadas, 6 com ajuste. 90 dos 163 versículos tiveram o texto mudado, quase sempre por palavra pequena caída (ወ, -ሂ, -ኒ, -ሰ, ማእከለ, ውስተ). Correções de sentido: 1:8 um deus estrangeiro; 2:2 serve; 2:6 se retiraram; 2:25-27 tornar impuro e contaminar; 3:6 e 3:25 se levantou, com [?]; 4:23 partiu; 4:24 foi dado; 4:27 sua mulher; 5:23 o fechou por fora dele; e outras no relatório.
+- Transcrição: três retificações novas no ge’ez de trabalho, conferidas pela sessão principal na imagem ampliada: 3:19 እምኔሁ (faltava), 3:23 ወተምዕዖ, 4:14 ወበፍጻሜ (CSCO510 p.19/PDF36 e p.23/PDF40). Nenhuma tinha sido achada em 08/12.
+- Marcas [?]: no lote, 46 em 40 unidades para 43 em 39; no livro, 244 para 241. Retiradas 1:11, 1:15, 4:23 (foi retirado), 5:23 (dele); nova 3:25. REVISAO-PENDENTE.md e pendências atualizados.
+- GLOSSARIO.md: seção do lote 1-5, com as formas fixadas e os pontos que aguardam Walber.
+- Livro gerado de novo (jubileus-02 a 50, jubileus-01.md à mão, HTML de estudo, leitura fluida, estante); verificar.py: 1308 registros, 0 falhas.
+- Pedido de Walber no meio do lote: acelerar e, se possível, usar o servidor Ubuntu com Ollama. Decisão F50. O servidor novamedia foi olhado só em leitura: sem Ollama instalado ou respondendo na porta 11434, sem GPU NVIDIA, 4 núcleos e 11 GB. Triagem por script criada (revisao/triagem.py): pegou 3 de 5 palavras caídas conhecidas em 42-45, mas sinalizou 65% das unidades de 1-5; serve só como ordem de leitura.
+- Walber perguntou se a revisão vale a pena; o lote mediu mais de um erro de texto a cada dois versículos, o que justifica a releitura completa.
+- Relatório: [lote-01-05/RELATORIO.md](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-01-05/RELATORIO.md). Lição L088.
+- Próximo: parada para Walber (F49, pergunta 3); depois lotes 6-10 a 46-50.

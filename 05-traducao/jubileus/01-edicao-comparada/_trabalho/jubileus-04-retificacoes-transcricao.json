@@ -210,5 +210,13 @@
     "fonte": "CSCO510 p.28/PDF45, linha 9",
     "limite": "Falha do recebido; português já correspondia.",
     "revisao_0812": "acrescentada em 08/12/2026"
+  },
+  {
+    "unidade": "4:14",
+    "recebido": "ወበፍጸሜ ፡ ሳምን",
+    "trabalho": "ወበፍጻሜ ፡ ሳምን",
+    "fonte": "CSCO510 p.23/PDF40, linha 15, imagem ampliada; lema do aparato da mesma página: ፍጻሜ; Leslau fəṣṣāme p.169/PDF221",
+    "motivo": "O impresso tem ጻ (ṣā), como em በፍጻሜ de 4:9; a transcrição tem ጸ. Mesmo sentido, ao fim; o português não muda.",
+    "limite": "Apenas arquivos de trabalho alterados; original recebido preservado. Revisão F49, 09/12/2026."
   }
 ]

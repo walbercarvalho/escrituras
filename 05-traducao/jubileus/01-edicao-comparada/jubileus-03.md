@@ -13,7 +13,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 Comparação antiga (grego): Τῇ πρώτῃ ἡμέρᾳ ἑβδομάδος. Sincelo, Chronographia 7.20-9.14; CSCO510 p.260/PDF277.
 
-No sexto dia da segunda semana[?], trouxemos, pela palavra de Egziabher (Deus), a Adam todos os animais selvagens, todos os animais domésticos, todas as aves, tudo o que se move na terra e tudo o que se move na água, cada qual segundo sua classe e sua forma: os animais selvagens no primeiro dia; os animais domésticos no segundo dia; as aves no terceiro dia; tudo o que se move sobre a terra no quarto dia; e o que se move na água no quinto dia.
+Nos seis dias da segunda semana[?], trouxemos, pela palavra de Egziabher (Deus), a Adam todos os animais selvagens, todos os animais domésticos, todas as aves, tudo o que se move na terra e tudo o que se move na água, cada qual segundo sua classe e sua forma: os animais selvagens no primeiro dia; os animais domésticos no segundo dia; as aves no terceiro dia; tudo o que se move sobre a terra no quarto dia; e o que se move na água no quinto dia.
 
 [Nota J03-N01](#j03-n01)
 
@@ -21,7 +21,7 @@ No sexto dia da segunda semana[?], trouxemos, pela palavra de Egziabher (Deus), 
 
 ወሰመዮሙ ፡ አዳም ፡ ለኵሎሙ ፡ በበ ፡ አስማቲሆሙ ፡ ወበከመ ፡ ጸውዖሙ ፡ ከማሁ ፡ ኮነ ፡ ስሞሙ ።
 
-E Adam nomeou todos eles, cada qual com seu nome. Conforme os chamou, assim se tornou o nome deles.
+E Adam nomeou todos eles, cada qual com seu nome. E conforme os chamou, assim se tornou o nome deles.
 
 [Nota J03-N02](#j03-n02)
 
@@ -45,7 +45,7 @@ E Egziabher disse-nos, a nós: “Não [é] bom que o homem esteja sozinho; faç
 
 ወወደየ ፡ እግዚአብሔር ፡ አምላክነ ፡ ሕድመተ ፡ ላዕሌሁ ፡ ወኖመ ። ወነሥአ ፡ ለብእሲት ፡ እማእከለ ፡ አዕጽምቲሁ ፡ ዐጽመ ፡ አሐደ ፡ ወይእቲ ፡ ገቦ ፡ ፍጥረታ ፡ ለብእሲት ፡ እማእከለ ፡ አዕጽምቲሁ ፡ ወሐነጸ ፡ ሥጋ ፡ ህየንቴሃ ። ወሐነጸ ፡ ብእሲተ ፡
 
-E Egziabher, nosso Amlak (Deus), pôs sobre ele um sono profundo, e dormiu. Tomou, dentre os seus ossos, um osso para [fazer] uma mulher. Essa costela [foi] a origem da mulher dentre os seus ossos. Construiu carne no lugar dela e construiu a mulher.
+E Egziabher, nosso Amlak (Deus), pôs sobre ele um sono profundo, e dormiu. E tomou, dentre os seus ossos, um osso para [fazer] uma mulher. E essa costela [foi] a origem da mulher dentre os seus ossos. E construiu carne no lugar dela e construiu a mulher.
 
 [Nota J03-N05](#j03-n05)
 
@@ -53,7 +53,7 @@ E Egziabher, nosso Amlak (Deus), pôs sobre ele um sono profundo, e dormiu. Tomo
 
 ወአንቅሆ ፡ ለአዳም ፡ እምንዋሙ ። ወነቂሆ ፡ ተንሥአ ፡ በዕለተ ፡ ሳድስት ፡ ወአምጽአ ፡ ኀቤሃ ፡ ወአእመራ ፡ ወይቤላ ፡ ዝንቱ ፡ ይእዜ ፡ ዐጽም ፡ እምዐጽምየ ፡ ወሥጋ ፡ እምሥጋየ ፡ ዛቲ ፡ ትሰመይ ፡ ብእሲትየ ፡ እስመ ፡ እምነ ፡ ብእሲሃ ፡ ተንሥአት ፡
 
-E despertou Adam de seu sono. Ao despertar, ele se levantou no sexto dia. Então [o] trouxe a ela[?], e ele a conheceu e lhe disse: “Esta agora [é] osso de meu osso e carne de minha carne. Esta será chamada minha mulher, pois de seu homem foi retirada[?]”.
+E despertou Adam de seu sono. E ao despertar, ele se levantou no sexto dia. Então [o] trouxe a ela[?], e ele a conheceu e lhe disse: “Esta agora [é] osso de meu osso e carne de minha carne. Esta será chamada minha mulher, pois de seu homem se levantou[?]”.
 
 [Nota J03-N06](#j03-n06)
 
@@ -77,7 +77,7 @@ Na primeira semana foram criados Adam e a costela, sua mulher; na segunda semana
 
 ወእምድኅረ ፡ ተፈጸመ ፡ ለአዳም ፡ አርብዓ ፡ መዋዕል ፡ በምድር ፡ ኀበ ፡ ተፈጥረ ፡ አባእናሁ ፡ ውስተ ፡ ገነተ ፡ ኤዶም ፡ ከመ ፡ ይትቀነይ ፡ ወይዕቀባ ። ወብእሲቶኒ ፡ አብኡ ፡ በሰማንያ ፡ መዋዕል ፡ እምድኅረ ፡ ዝንቱ ፡ ቦአት ፡ ውስተ ፡ ገነተ ፡ ኤዶም ።
 
-E depois que se completaram para Adam quarenta dias na terra onde foi criado, fizemo-lo entrar no jardim de Edom, para cultivá-lo e guardá-lo. E fizeram sua mulher entrar no octogésimo dia; depois disso entrou no jardim de Edom.
+E depois que se completaram para Adam quarenta dias na terra onde foi criado, fizemo-lo entrar no jardim de Edom, para cultivar e guardá-lo. E também sua mulher fizeram entrar no octogésimo dia; depois disso entrou no jardim de Edom.
 
 [Nota J03-N09](#j03-n09)
 
@@ -109,7 +109,7 @@ E tendo ela completado estes oitenta dias, fizemo-la entrar no jardim de Edom, p
 
 በእንተዝ ፡ ተሠርዐ ፡ ለእንተ ፡ ትወልድ ፡ ለተባዕት ፡ ወለአንስት ፡ ፍትሖን ፡ ለእላንቱ ፡ መዋዕል ፡ ኵሎ ፡ ቅዱሰ ፡ ኢትልክፍ ፡ ወውስተ ፡ መቅደስ ፡ ኢትባእ ፡ እስከ ፡ አመ ፡ ይትፌጸማ ፡ እላንቱ ፡ መዋዕል ፡ ለተባዕት ፡ ወለአንስት ።
 
-Por isso foi ordenada, para aquela que dá à luz um macho ou uma fêmea, a regra desses dias: não toque em coisa alguma santa nem entre no santuário até se completarem para ela esses dias por um macho ou uma fêmea.
+Por isso foi ordenada, para aquela que dá à luz um macho ou uma fêmea, a regra desses dias: não toque em coisa alguma santa nem entre no santuário até se completarem esses dias por um macho ou uma fêmea.
 
 [Nota J03-N13](#j03-n13)
 
@@ -125,7 +125,7 @@ Esta [é] a lei e o testemunho que foram escritos para Esrael, para que [os] gua
 
 ወበሱባዔ ፡ ቀዳማዊ ፡ ዘኢዮቤልዉ ፡ ቀዳሚ ፡ ሀለወ ፡ አዳም ፡ ወብእሲቱ ፡ ሰብዓተ ፡ ዓመተ ፡ ውስተ ፡ ገነተ ፡ ኤዶም ፡ እንዘ ፡ ይትቀነይ ፡ ወየዐቅባ ፡ ወምግባረ ፡ ወሀብናሁ ፡ ወሀሎነ ፡ እንዘ ፡ ንሜህሮ ፡ ገቢሮቶ ፡ ኵሎ ፡ ዘያስተርኢ ፡ ለቅኔ ።
 
-E na primeira semana [de anos] do primeiro jubileu, Adam e sua mulher estiveram sete anos no jardim de Edom, cultivando-o e guardando-o. Demos-lhe trabalho e o ensinávamos a fazer tudo o que convinha ao trabalho.
+E na primeira semana [de anos] do primeiro jubileu, Adam e sua mulher estiveram sete anos no jardim de Edom, cultivando e guardando-o. E demos-lhe trabalho e estávamos ensinando-o a fazer tudo o que convinha ao trabalho.
 
 [Nota J03-N15](#j03-n15)
 
@@ -155,9 +155,9 @@ E ela lhe disse: “De todo fruto de árvore que [há] no jardim, Egziabher nos 
 
 ## 19
 
-ወይቤላ ፡ አርዌ ፡ ምድር ፡ ለብእሲት ፡ አኮ ፡ ሞተ ፡ ዘትመውቱ ፡ እስመ ፡ ያአምር ፡ እግዚአብሔር ፡ አመ ፡ ዕለተ ፡ ትበልዑ ፡ ይትረኀው ፡ አዕይንቲክሙ ፡ ወትከውኑ ፡ ከመ ፡ አማልክት ፡ ወታአምሩ ፡ ሠናየ ፡ ወእኩየ ።
+ወይቤላ ፡ አርዌ ፡ ምድር ፡ ለብእሲት ፡ አኮ ፡ ሞተ ፡ ዘትመውቱ ፡ እስመ ፡ ያአምር ፡ እግዚአብሔር ፡ አመ ፡ ዕለተ ፡ ትበልዑ ፡ እምኔሁ ፡ ይትረኀው ፡ አዕይንቲክሙ ፡ ወትከውኑ ፡ ከመ ፡ አማልክት ፡ ወታአምሩ ፡ ሠናየ ፡ ወእኩየ ።
 
-E a serpente da terra disse à mulher: “Certamente não morrereis, pois Egziabher sabe que, no dia em que comerdes, os vossos olhos se abrirão e sereis como deuses, e conhecereis o bom e o mau”.
+E a serpente da terra disse à mulher: “Certamente não morrereis, pois Egziabher sabe que, no dia em que comerdes dele, os vossos olhos se abrirão e sereis como deuses, e conhecereis o bom e o mau”.
 
 [Nota J03-N19](#j03-n19)
 
@@ -165,7 +165,7 @@ E a serpente da terra disse à mulher: “Certamente não morrereis, pois Egziab
 
 ወርእየት ፡ ብእሲት ፡ ዕፀ ፡ ከመ ፡ አዳም ፡ ውእቱ ፡ ወያሠምር ፡ ለዐይን ፡ ወሠናይ ፡ ፍሬሁ ፡ ለበሊዕ ። ወነሥአት ፡ እምኔሁ ፡ ወበልዐት ፡
 
-E a mulher viu que a árvore [era] agradável, que agradava ao olho e que seu fruto [era] bom para comer. Tomou dele e comeu.
+E a mulher viu que a árvore [era] agradável, que agradava ao olho e que seu fruto [era] bom para comer. E tomou dele e comeu.
 
 [Nota J03-N20](#j03-n20)
 
@@ -173,7 +173,7 @@ E a mulher viu que a árvore [era] agradável, que agradava ao olho e que seu fr
 
 ወከደነት ፡ ኀፍረታ ፡ በቈጽለ ፡ በለስ ፡ ዘቀዳሚ ። ወወሀበቶ ፡ ለአዳም ፡ ወበልዐ ፡ ወተርኅወ ፡ አዕይንቲሁ ፡ ወርእየ ፡ ከመ ፡ ዕራቁ ፡ ውእቱ ፡
 
-E primeiro cobriu sua vergonha com folhas de figueira. Deu [do fruto] a Adam, e ele comeu; os seus olhos se abriram, e viu que [estava] nu.
+E primeiro cobriu sua vergonha com folhas de figueira. E deu [do fruto] a Adam, e ele comeu; os seus olhos se abriram, e viu que [estava] nu.
 
 [Nota J03-N21](#j03-n21)
 
@@ -187,9 +187,9 @@ E tomou folhas de figueira, costurou e fez para si um avental, e cobriu sua verg
 
 ## 23
 
-ወረገሞ ፡ እግዚአብሔር ፡ ለአርዌ ፡ ምድር ፡ ወተምዕዎ ፡ ለዓለም ። ወለብእሲትሂ ፡ ተምዕዓ ፡ እስመ ፡ ሰምዐት ፡ ቃለ ፡ አርዌ ፡ ምድር ፡ ወበልዐት ። ወይቤላ ፡
+ወረገሞ ፡ እግዚአብሔር ፡ ለአርዌ ፡ ምድር ፡ ወተምዕዖ ፡ ለዓለም ። ወለብእሲትሂ ፡ ተምዕዓ ፡ እስመ ፡ ሰምዐት ፡ ቃለ ፡ አርዌ ፡ ምድር ፡ ወበልዐት ። ወይቤላ ፡
 
-E Egziabher amaldiçoou a serpente da terra e irou-se contra ela para sempre. Também se irou contra a mulher, pois ouviu a voz da serpente da terra e comeu. Disse-lhe:
+E Egziabher amaldiçoou a serpente da terra e irou-se contra ela para sempre. Também se irou contra a mulher, pois ouviu a voz da serpente da terra e comeu. E disse-lhe:
 
 [Nota J03-N23](#j03-n23)
 
@@ -197,7 +197,7 @@ E Egziabher amaldiçoou a serpente da terra e irou-se contra ela para sempre. Ta
 
 አብዝኆ ፡ አበዝኅ ፡ ሐዘንኪ ፡ ወፀዕርኪ ፡ በሐዘን ፡ ለዲ ፡ ውሉደ ፡ ወኀበ ፡ ምትኪ ፡ ምግባኢኪ ፡ ወውእቱ ፡ ይኴንነኪ ።
 
-“Certamente multiplicarei tua dor e teu sofrimento. Com dor dá à luz filhos. Para o teu marido [será] teu retorno[?], e ele te governará”.
+“Certamente multiplicarei tua dor e teu sofrimento. Com dor dá à luz filhos. E para o teu marido [será] teu retorno[?], e ele te governará”.
 
 [Nota J03-N24](#j03-n24)
 
@@ -205,7 +205,7 @@ E Egziabher amaldiçoou a serpente da terra e irou-se contra ela para sempre. Ta
 
 ወለአዳምሂ ፡ ይቤሎ ፡ እስመ ፡ ሰማዕከ ፡ ለብእሲትከ ፡ ወበላዕከ ፡ እምውስተ ፡ ውእቱ ፡ ዕፅ ፡ ዘአዘዝኩከ ፡ ከመ ፡ ኢትብላዕ ፡ እምኔሁ ። ርግምተ ፡ ትኩን ፡ ምድር ፡ በእንቲአከ ፡ አስዋከ ፡ ወአሜከላ ፡ ይብቈልከ ፡ ወብላዕ ፡ ኅብስተከ ፡ በሃፈ ፡ ገጽከ ፡ እስከ ፡ አመ ፡ ትገብእ ፡ ውስተ ፡ ምድር ፡ እንተ ፡ እምኔሃ ፡ ተንሣእከ ፡ እስመ ፡ ምድር ፡ አንተ ፡ ወውስተ ፡ ምድር ፡ ትገብእ ።
 
-E também a Adam disse: “Porque ouviste tua mulher e comeste daquela árvore da qual te ordenei que não comesses, amaldiçoada seja a terra por tua causa. Espinhos e abrolhos ela fará brotar para ti. Come teu pão com o suor de teu rosto, até voltares à terra da qual foste retirado, pois tu [és] terra e à terra voltarás”.
+E também a Adam disse: “Porque ouviste tua mulher e comeste daquela árvore da qual te ordenei que não comesses, amaldiçoada seja a terra por tua causa. Espinhos e abrolhos [ela] brotará para ti. E come teu pão com o suor de teu rosto, até voltares à terra da qual te levantaste[?], pois tu [és] terra e à terra voltarás”.
 
 [Nota J03-N25](#j03-n25)
 
@@ -237,7 +237,7 @@ E naquele dia cessou a boca de todos os animais selvagens, dos animais doméstic
 
 ወፈነወ ፡ እምገነተ ፡ ኤዶም ፡ ኵሎ ፡ ዘሥጋ ፡ ዘሀሎ ፡ ውስተ ፡ ገነተ ፡ ኤዶም ፡ ወተዘርዉ ፡ ኵሉ ፡ ዘሥጋ ፡ በበ ፡ ዘመዶሙ ፡ ወበበ ፡ ፍጥረቶሙ ፡ ውስተ ፡ መካን ፡ ዘተፈጥረ ፡ ሎሙ ።
 
-E despediu do jardim de Edom toda carne que estava no jardim de Edom. Toda carne se dispersou, cada qual segundo sua classe e sua natureza, para os lugares que foram criados para eles.
+E despediu do jardim de Edom toda carne que estava no jardim de Edom. Toda carne se dispersou, cada qual segundo sua classe e sua natureza, para o lugar que foi criado para eles.
 
 [Nota J03-N29](#j03-n29)
 
@@ -269,7 +269,7 @@ E no início do quarto mês[?], Adam e sua mulher saíram do jardim de Edom e ha
 
 ወሰመየ ፡ አዳም ፡ ስመ ፡ ብእሲቱ ፡ ሔዋ ፡
 
-E Adam chamou o nome de sua mulher Hewa (Eva).
+E Adam nomeou o nome de sua mulher Hewa (Eva).
 
 [Nota J03-N33](#j03-n33)
 
@@ -277,7 +277,7 @@ E Adam chamou o nome de sua mulher Hewa (Eva).
 
 ወኢኮኑ ፡ ምስለ ፡ ወልድ ፡ እስከ ፡ ቀዳሚ ፡ ኢዮቤልዉ ። ወእምድኅረ ፡ ዝንቱ ፡ አእመራ ፡
 
-E não estavam com filho até o primeiro jubileu[?]. Depois disso ele a conheceu.
+E não estavam com filho até o primeiro jubileu[?]. E depois disso ele a conheceu.
 
 [Nota J03-N34](#j03-n34)
 
@@ -285,7 +285,7 @@ E não estavam com filho até o primeiro jubileu[?]. Depois disso ele a conheceu
 
 ወውእቱሰ ፡ ይትጌበራ ፡ ለምድር ፡ በከመ ፡ ተምህረ ፡ በገነተ ፡ ኤዶም ።
 
-E ele cultivava a terra conforme fora ensinado no jardim de Edom.
+E ele, porém, cultivava a terra conforme fora ensinado no jardim de Edom.
 
 [Nota J03-N35](#j03-n35)
 
@@ -295,7 +295,7 @@ E ele cultivava a terra conforme fora ensinado no jardim de Edom.
 
 ### J03-N01: Dias da segunda semana
 
-CSCO510 p.15-21/PDF32-38, 3:1. A base tem በሰዱስ መዋዕል, com dias no plural, mas a leitura tradicional sexto dia permanece no rascunho, marcada [?]. A distribuição explícita dos animais vai do primeiro ao quinto dia. A citação grega antiga de Sincelo, CSCO510 p.260/PDF277, começa Τῇ πρώτῃ ἡμέρᾳ ἑβδομάδος, no primeiro dia da semana. Não se misturou primeiro ao corpo ge’ez nem se converteu a discrepância em certeza cronológica. Rever numeral e plural na construção.
+CSCO510 p.15/PDF32, 3:1. ሰዱስ ፡ መዋዕል: o Leslau, p.486/PDF538, dá a sadus dois sentidos, sexto dia (da semana ou do mês) e seis dias; o ordinal sexto é sādəs, feminino sādəst, p.487/PDF539. Aqui o nome está no plural, como em ሰቡዕ ፡ መዋዕል, sete dias (3:8), e ሰዱሰ ፡ ዕለተ, seis dias (3:11); os animais são trazidos do primeiro ao quinto dia, 3:3 fala destes cinco dias, e o sexto dia vem em 3:6 com o ordinal ሳድስት. Por isso seis dias, com [?]: a forma da base é o plural, mas três manuscritos e o apoio leem sexto dia. A citação grega de Sincelo, CSCO510 p.260/PDF277, tem a mesma distribuição: no primeiro dia da semana os animais selvagens, do segundo ao quinto dia da segunda semana os demais, e no sexto dia da segunda semana a formação da mulher (3,5); não contradiz o ge’ez. Variantes no aparato, p.15/PDF32: ዕለት em 12 17 e ዕለተ em 63 no lugar de መዋዕል, que dariam sexto dia. O apoio CSCO511 p.15/PDF52 traduz no sexto dia da segunda semana; não foi seguido, pelo plural da base e pelo contexto.
 
 <a id="j03-n02"></a>
 
@@ -307,7 +307,7 @@ CSCO510 p.15-21/PDF32-38, 3:2. Bäbä distribui os nomes. Não se introduziu uma
 
 ### J03-N03: Ajudante que fosse como ele
 
-CSCO510 p.15-21/PDF32-38, 3:3. O ativo rkb foi preservado: ele não achou para si. A construção portuguesa não havia quem achasse pode parecer um sujeito indeterminado; lê-se não achou ninguém para si. Ajuste de clareza abaixo não altera a agência. Rkb: Leslau p.469/PDF521, consulta já feita no capítulo 1.
+CSCO510 p.15-21/PDF32-38, 3:3. O ativo rkb foi preservado: ele não achou para si. A construção portuguesa não havia quem achasse pode parecer um sujeito indeterminado; lê-se não achou ninguém para si. Rkb: Leslau p.469/PDF521, consulta já feita no capítulo 1.
 
 <a id="j03-n04"></a>
 
@@ -325,13 +325,13 @@ CSCO510 p.15-21/PDF32-38, 3:5. ʿAṣm, osso, Leslau p.58/PDF110; gabo, lado/cos
 
 ### J03-N06: Trouxe a ela e foi retirada
 
-CSCO510 p.15-21/PDF32-38, 3:6. O destino do causativo é ኀቤሃ, a ela. [O] marca o objeto masculino inferido, não letras conservadas; o destino foi mantido com [?], sem inverter como em versões de Gênesis. Há variantes de sufixos no aparato CSCO510 p.16/PDF33. Conheceu-a é ʾaʾmara, Leslau p.25/PDF77, já consultado: o verbo admite reconhecimento e relação sexual, e a tradução não elimina a ambiguidade. Minha mulher contém possessivo explícito. Tanśəʾa pode indicar levantar-se ou passivo de tomar: Leslau p.404/PDF456 aberto. Foi retirada fica [?]; não foi emendado o ge’ez para resolver o problema.
+CSCO510 p.16/PDF33, 3:6. O destino do causativo é ኀቤሃ, a ela. [O] marca o objeto masculino inferido, não letras conservadas; o destino foi mantido com [?], sem inverter como em versões de Gênesis. Aparato da mesma página: አምጽአ]መጽአ 9 12 21 38 (veio, sem objeto: ele veio a ela); ኀቤሃ]ኀቤሁ 17 20 39 42 44 47 48 58 63 (a ele). VanderKam, CSCO511 p.16/PDF53, traduz he brought (him) to her, julga ኀቤሃ um pouco mais bem atestado e lembra que as versões de Gênesis 2:22 trazem a mulher ao homem. Conheceu-a é ʾaʾmara, Leslau p.25/PDF77, já consultado: o verbo admite reconhecimento e relação sexual, e a tradução não elimina a ambiguidade. Minha mulher contém possessivo explícito. ተንሥአት é tanśəʾa, levantar-se, sair, ser erguido (Leslau p.578/PDF630), o mesmo verbo de ele se levantou no começo do versículo; o passivo de tomar seria ተነሥአት, tanaśʾa (Leslau p.404/PDF456), lido só em 25 39 58; o manuscrito 12 tem ወፅአት, saiu, como a Gênesis etiópica. VanderKam, CSCO511 p.16-17/PDF53-54, traduz she was taken e reconhece que a forma costuma significar ela se levantou. Se levantou fica com [?]: o sentido pode ser de origem (proveio de seu homem), e a leitura passiva é a de Gênesis e de três manuscritos.
 
 <a id="j03-n07"></a>
 
 ### J03-N07: Uma só carne
 
-CSCO510 p.15-21/PDF32-38, 3:7. Conservadas a primeira declaração de unidade e as duas ocorrências de por isso. O aparato p.16/PDF33 registra omissões e variações, mas a base de trabalho inclui a oração longa. A tradução não mistura as versões de Gênesis.
+CSCO510 p.15-21/PDF32-38, 3:7. Conservadas a primeira declaração de unidade e as duas ocorrências de por isso. O aparato p.16/PDF33 registra omissões e variações, mas a base de trabalho inclui a oração longa. A tradução não mistura as versões de Gênesis. የኀድግ, ኀደገ: deixa, no sentido de sair de junto do pai e da mãe; a regra do glossário dá abandonar quando o objeto é pessoa, mas aqui não há desamparo nem censura, e o verbete dá também leave (Leslau p.258/PDF310). Exceção a confirmar por Walber.
 
 <a id="j03-n08"></a>
 
@@ -361,7 +361,7 @@ CSCO510 p.15-21/PDF32-38, 3:11. Dois setes mais sessenta e seis totalizam oitent
 
 ### J03-N12: Santidade do jardim
 
-CSCO510 p.15-21/PDF32-38, 3:12. A fonte tem santo em toda a terra; o contexto e a comparação podem pedir mais santo de toda a terra. O português preserva a construção sem introduzir um superlativo como palavra expressa. Todas as árvores plantadas nele também são ditas santas. Releitura de 08/12/2026: o texto do impresso, CSCO510 p.18/PDF35, linha 2, traz ውለተ, erro tipográfico da própria edição; o lema do aparato, p.17/PDF34, lê ውስተ, como a transcrição recebida. Ficou a forma recebida.
+CSCO510 p.15-21/PDF32-38, 3:12. A fonte tem santo em toda a terra; o contexto e a comparação podem pedir mais santo de toda a terra. O português preserva a construção sem introduzir um superlativo como palavra expressa. O aparato, CSCO510 p.17/PDF34, registra እም no lugar de ውስተ em 12 21 39 42 47 48 58, que torna a comparação explícita (mais santo do que toda a terra); VanderKam, CSCO511 p.17/PDF54, traduz the holiest in the entire earth. Todas as árvores plantadas nele também são ditas santas. Releitura de 08/12/2026: o texto do impresso, CSCO510 p.18/PDF35, linha 2, traz ውለተ, erro tipográfico da própria edição; o lema do aparato, p.17/PDF34, lê ውስተ, como a transcrição recebida. Ficou a forma recebida.
 
 <a id="j03-n13"></a>
 
@@ -391,7 +391,7 @@ CSCO510 p.15-21/PDF32-38, 3:16. ʿRaq, nu: Leslau p.71/PDF123 aberto. Mantidos n
 
 ### J03-N17: Serpente da terra
 
-CSCO510 p.15-21/PDF32-38, 3:17. ʾArwe mədr é expressão lexical para serpente, embora literalmente animal da terra: Leslau p.40/PDF92 aberto. A forma estendida serpente da terra conserva a composição e não introduz Satanás. Dez e sete mantém o numeral composto; a duplicação de conclusão dos sete anos foi preservada.
+CSCO510 p.15-21/PDF32-38, 3:17. ʾArwe mədr é expressão lexical para serpente, embora literalmente animal da terra: Leslau p.40/PDF92 aberto. A forma estendida serpente da terra conserva a composição e não introduz Satanás. A fala não tem partícula interrogativa (-ኑ); a leitura como pergunta é contextual, a mesma do apoio CSCO511 p.18/PDF55. Dez e sete mantém o numeral composto; a duplicação de conclusão dos sete anos foi preservada.
 
 <a id="j03-n18"></a>
 
@@ -403,7 +403,7 @@ CSCO510 p.15-21/PDF32-38, 3:18. Mantida a diferença entre comer das árvores e 
 
 ### J03-N19: Como deuses
 
-CSCO510 p.15-21/PDF32-38, 3:19. ʾAmaləkt é plural, ao contrário do título singular Amlak; aqui deuses não foi transformado em um nome divino. Conhecer bom e mau fica como oposição do texto, sem definir por doutrina o alcance da promessa.
+CSCO510 p.15-21/PDF32-38, 3:19. ʾAmaləkt é plural, ao contrário do título singular Amlak; aqui deuses não foi transformado em um nome divino. Conhecer bom e mau fica como oposição do texto, sem definir por doutrina o alcance da promessa. Ge’ez de trabalho corrigido em 09/12/2026 (retificações do capítulo): o impresso, CSCO510 p.19/PDF36, linha 7, tem ትበልዑ ፡ እምኔሁ, e o lema do aparato da mesma página é እምኔሁ; a transcrição recebida omite a palavra. Dele traduz እምኔሁ. A negação አኮ ፡ ሞተ ፡ ዘትመውቱ repete morte e morrer.
 
 <a id="j03-n20"></a>
 
@@ -433,13 +433,13 @@ CSCO510 p.15-21/PDF32-38, 3:23. Rgm é amaldiçoar; tamaʿʿa é irar-se, como o
 
 ### J03-N24: Teu retorno e governo do marido
 
-CSCO510 p.15-21/PDF32-38, 3:24. Mat, marido, Leslau p.371/PDF423; məgbaʾ, retorno/lugar de retorno/refúgio, p.177/PDF229, imagens abertas. Mantido retorno[?]; desejo pertence a outra tradição de Gênesis e não é a palavra ge’ez aqui. Pode ser lugar de retorno ou refúgio, sem decidir silenciosamente. Dá à luz é imperativo, não troca para futuro automático. Dor e sofrimento continuam palavras distintas.
+CSCO510 p.15-21/PDF32-38, 3:24. Mat, marido, Leslau p.371/PDF423; məgbaʾ, retorno/lugar de retorno/refúgio, p.177/PDF229, imagens abertas. Mantido retorno[?]; desejo pertence a outra tradição de Gênesis e não é a palavra ge’ez aqui. Pode ser lugar de retorno ou refúgio, sem decidir silenciosamente. O verbete dá returning, return, recurring, gathering place, refuge. VanderKam, CSCO511 p.19/PDF56, traduz your place of refuge, admite place of return e liga a palavra ao grego da LXX ἡ ἀποστροφή, retorno. Dá à luz é imperativo, não troca para futuro automático. Dor e sofrimento continuam palavras distintas.
 
 <a id="j03-n25"></a>
 
 ### J03-N25: Terra e pão
 
-CSCO510 p.15-21/PDF32-38, 3:25. A fonte repete mədr, terra, inclusive tu és terra; não foi introduzido pó por harmonização. ʾAswāk, espinhos, Leslau sok p.529/PDF581; ʾamekala, abrolho/planta espinhosa, p.24/PDF76, imagens abertas. A forma de brotar pode ter valor transitivo neste contexto; a terra é o sujeito inferido, não uma palavra nova de Deus no verso. Ge’ez corrigido em 08/12/2026, releitura integral: a transcrição recebida tem እመኔሃ; o impresso, CSCO510 p.20/PDF37, linha 7, tem እምኔሃ. O aparato não traz lema desta palavra. Leslau ʾəmənna, base ʾəmənne- com sufixo, p.25/PDF77, imagem aberta. O português da qual não muda.
+CSCO510 p.15-21/PDF32-38, 3:25. A fonte repete mədr, terra, inclusive tu és terra; não foi introduzido pó por harmonização. ʾAswāk, espinhos, Leslau sok p.529/PDF581; ʾamekala, abrolho/planta espinhosa, p.24/PDF76, imagens abertas. ይብቈልከ é o radical simples de brotar (Leslau baqwala p.100/PDF152; o causativo é ʾabqwala); o acusativo አስዋከ pede valor transitivo, como observam Littmann e VanderKam, CSCO511 p.20/PDF57, que lembra que ምድር pode ser masculino ou feminino. A terra é o sujeito inferido, por isso [ela]; não é uma palavra nova de Deus no verso. Ge’ez corrigido em 08/12/2026, releitura integral: a transcrição recebida tem እመኔሃ; o impresso, CSCO510 p.20/PDF37, linha 7, tem እምኔሃ. O aparato não traz lema desta palavra. Leslau ʾəmənna, base ʾəmənne- com sufixo, p.25/PDF77, imagem aberta. O português da qual não muda. ተንሣእከ é tanśəʾa, levantar-se, sair (Leslau p.578/PDF630), o mesmo verbo de 3:6; o passivo de tomar seria tanaśʾa (p.404/PDF456), e o aparato não o registra aqui. Te levantaste fica com [?]: o sentido pode ser de origem; VanderKam, CSCO511 p.20/PDF57, traduz you were taken e informa que a Gênesis etiópica tem ወፃእከ, saíste.
 
 <a id="j03-n26"></a>
 
@@ -481,7 +481,7 @@ CSCO510 p.15-21/PDF32-38, 3:31. Regra da lei traduz a construção de fətḥ. A
 
 ### J03-N32: Início do mês e Elda
 
-CSCO510 p.15-21/PDF32-38, 3:32. Śrq com mês pode designar início do mês/lua nova; mantido nascer do mês[?], com a mesma dúvida do capítulo 1. Elda, ኤልዳ, é o nome da base. O apoio CSCO511 p.21/PDF58 discute hipóteses modernas de origem e a variante Edom; nenhuma delas foi tomada por etimologia demonstrada. Fonte para o nome: CSCO510 p.21/PDF38. Alinhado em 08/12/2026, na tradução de 5-6: ሠርቀ ፡ ወርኅ passou de nascer do mês a início do mês, a forma do glossário em 1:14 e a usada em 5-6. A dúvida continua.
+CSCO510 p.15-21/PDF32-38, 3:32. Śrq com mês pode designar início do mês/lua nova; mantido início do mês[?], com a mesma dúvida do capítulo 1. Elda, ኤልዳ, é o nome da base. O apoio CSCO511 p.21/PDF58 discute hipóteses modernas de origem e a variante Edom; nenhuma delas foi tomada por etimologia demonstrada. Fonte para o nome: CSCO510 p.21/PDF38. Alinhado em 08/12/2026, na tradução de 5-6: ሠርቀ ፡ ወርኅ passou de nascer do mês a início do mês, a forma do glossário em 1:14 e a usada em 5-6. A dúvida continua.
 
 <a id="j03-n33"></a>
 
@@ -493,7 +493,7 @@ CSCO510 p.15-21/PDF32-38, 3:33. Proposta Hewa (Eva), ሔዋ, conforme este teste
 
 ### J03-N34: Até o primeiro jubileu
 
-CSCO510 p.15-21/PDF32-38, 3:34. A fonte usa até, não durante todo. O contexto sugere até o fim do primeiro jubileu, mas fim não foi introduzido como palavra conservada. Dúvida [?] fica aberta. Conheceu-a conserva o verbo que também pode expressar relação sexual; Leslau p.25/PDF77 efetivamente aberto no capítulo 2.
+CSCO510 p.15-21/PDF32-38, 3:34. A fonte usa እስከ, até; o Leslau, p.42/PDF94, registra também within, for, sentido de duração. O contexto sugere até o fim do primeiro jubileu, mas fim não foi introduzido como palavra conservada. VanderKam, CSCO511 p.21-22/PDF58-59, traduz throughout the first jubilee e lembra a hipótese de que ፍጻሜ, fim, tenha caído por semelhança com ቀዳሚ. O aparato, CSCO510 p.21/PDF38, registra que 9 12 21 omitem a negação ኢ. Dúvida [?] fica aberta. Conheceu-a conserva o verbo que também pode expressar relação sexual; Leslau p.25/PDF77 efetivamente aberto no capítulo 2.
 
 <a id="j03-n35"></a>
 

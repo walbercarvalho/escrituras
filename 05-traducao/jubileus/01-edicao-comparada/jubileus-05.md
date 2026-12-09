@@ -19,7 +19,7 @@ E aconteceu, quando os filhos dos humanos começaram a tornar-se numerosos sobre
 
 ወልህቀት ፡ ዐመፃ ፡ ዲበ ፡ ምድር ፡ ወኵሉ ፡ ዘሥጋ ፡ አማሰነት ፡ ፍኖታ ፡ እምሰብእ ፡ እስከ ፡ እንስሳ ፡ ወእስከ ፡ አራዊት ፡ ወእስከ ፡ አዕዋፍ ፡ ወእስከ ፡ ኵሉ ፡ ዘያንሶሱ ፡ ውስተ ፡ ምድር ፡ ኵሎሙ ፡ አማሰኑ ፡ ፍኖቶሙ ፡ ወሥርዓቶሙ ። ወአኀዙ ፡ ይትባልዑ ፡ በበይናቲሆሙ ፡ ወዐመፃ ፡ ልህቀት ፡ ዲበ ፡ ምድር ፡ ወኵሉ ፡ ኅሊና ፡ አእምሮ ፡ ለኵሎሙ ፡ እጓለ ፡ እመሕያው ፡ ከመዝ ፡ እኩይ ፡ ኵሎ ፡ መዋዕለ ።
 
-E a injustiça cresceu sobre a terra, e tudo o que [é] de carne corrompeu seu caminho, desde o ser humano até o animal doméstico, até o animal selvagem, até a ave e até tudo o que anda sobre a terra: todos corromperam seu caminho e sua ordenação. E começaram a devorar-se uns aos outros, e a injustiça cresceu sobre a terra, e todo pensamento do entendimento de todos os humanos [era] assim mau todos os dias.
+E a injustiça cresceu sobre a terra, e tudo o que [é] de carne corrompeu seu caminho, desde o ser humano até o animal doméstico, e até o animal selvagem, e até a ave e até tudo o que anda na terra: todos corromperam seu caminho e sua ordenação. E começaram a devorar-se uns aos outros, e a injustiça cresceu sobre a terra, e todo pensamento do entendimento de todos os humanos [era] assim mau todos os dias.
 
 [Nota J05-N02](#j05-n02)
 
@@ -27,7 +27,7 @@ E a injustiça cresceu sobre a terra, e tudo o que [é] de carne corrompeu seu c
 
 ወርእያ ፡ እግዚአብሔር ፡ ለምድር ፡ ወናሁ ፡ ማሰነት ፡ ወአማሰነት ፡ ኵላ ፡ ዘሥጋ ፡ ሥርዓታ ፡ ወአእከዩ ፡ ኵሎሙ ፡ ቅድመ ፡ አዕይንቲሁ ፡ ኵሉ ፡ ዘሀሎ ፡ ውስተ ፡ ምድር ።
 
-E Egziabher viu a terra, e eis que estava corrompida, e tudo o que [é] de carne havia corrompido sua ordenação, e todos fizeram o mal diante de seus olhos, tudo o que há sobre a terra.
+E Egziabher viu a terra, e eis que estava corrompida, e tudo o que [é] de carne havia corrompido sua ordenação, e todos fizeram o mal diante de seus olhos, tudo o que há na terra.
 
 [Nota J05-N03](#j05-n03)
 
@@ -35,7 +35,7 @@ E Egziabher viu a terra, e eis que estava corrompida, e tudo o que [é] de carne
 
 ወይቤ ፡ ይደመስሶ ፡ ለሰብእ ፡ ወኵሉ ፡ ዘሥጋ ፡ ዘመልዕልተ ፡ ገጸ ፡ ምድር ፡ ዘፈጠረ ።
 
-E disse [que] apagaria o ser humano e tudo o que [é] de carne sobre a face da terra, que ele criara.
+E disse [que] apagaria o ser humano e tudo o que [é] de carne, que [está] sobre a face da terra, que ele criara.
 
 [Nota J05-N04](#j05-n04)
 
@@ -51,7 +51,7 @@ E só Noh achou graça diante de seus olhos.
 
 ወዲበ ፡ መላእክቲሁ ፡ እለ ፡ ፈነወ ፡ ውስተ ፡ ምድር ፡ ተምዐ ፡ ፈድፋደ ፡ ይሠርዎሙ ፡ እምኵሉ ፡ ሥልጣኖሙ ። ወይቤለነ ፡ ከመ ፡ ንእስሮሙ ፡ ውስተ ፡ መዓምቅቲሃ ፡ ለምድር ። ወናሁ ፡ እሙንቱ ፡ እሱራን ፡ ማእከሎሙ ፡ ወብሕትዋን ።
 
-E contra seus anjos, que ele enviara à terra, irou-se muito; ele os extirparia de todo o seu domínio. E disse-nos que os amarrássemos nas profundezas da terra; e eis que eles estão amarrados no meio deles[?] e isolados.
+E contra seus anjos, que ele enviara à terra, irou-se muito; ele os extirparia de todo o domínio deles. E disse-nos que os amarrássemos nas profundezas da terra; e eis que eles estão amarrados no meio deles[?] e isolados.
 
 [Nota J05-N06](#j05-n06)
 
@@ -83,7 +83,7 @@ E enviou sua espada no meio deles, para que cada um matasse seu companheiro. E c
 
 ወአበዊሆሙሰ ፡ ይኔጽሩ ፡ ወእምድኅረዝ ፡ ተአስሩ ፡ ውስተ ፡ መዓምቅቲሃ ፡ ለምድር ፡ እስከ ፡ ዕለተ ፡ ደይን ፡ ዐባይ ፡ ለከዊነ ፡ ኵነኔ ፡ ዲበ ፡ ኵሎሙ ፡ እለ ፡ አማሰኑ ፡ ፍናዊሆሙ ፡ ወምግባሪሆሙ ፡ ቅድመ ፡ እግዚአብሔር ።
 
-E os pais deles observavam; e depois disto foram amarrados nas profundezas da terra até o grande dia do juízo, para que haja julgamento sobre todos os que corromperam seus caminhos e suas obras diante de Egziabher.
+E os pais deles, porém, observavam; e depois disto foram amarrados nas profundezas da terra até o grande dia do juízo, para que haja julgamento sobre todos os que corromperam seus caminhos e suas obras diante de Egziabher.
 
 [Nota J05-N10](#j05-n10)
 
@@ -99,7 +99,7 @@ E apagou todos de seus lugares, e não restou um só deles que ele não julgasse
 
 ወገብረ ፡ ለኵሉ ፡ ግብሩ ፡ ፍጥረተ ፡ ሐዳሰ ፡ ወጻድቅተ ፡ ከመ ፡ ኢየአብሱ ፡ በኵሉ ፡ ፍጥረቶሙ ፡ እስከ ፡ ለዓለም ። ወይጸድቅ ፡ ኵሉ ፡ በበ ፡ ትዝምዱ ፡ ኵሎ ፡ መዋዕለ ።
 
-E fez para toda a sua obra uma criação nova e justa, para que não transgridam em toda a sua criação, para sempre; e cada um será justo, segundo sua linhagem, todos os dias.
+E fez para toda a sua obra uma criação nova e justa, para que não transgridam em toda a criação deles, para sempre; e cada um será justo, segundo sua linhagem, todos os dias.
 
 [Nota J05-N12](#j05-n12)
 
@@ -107,7 +107,7 @@ E fez para toda a sua obra uma criação nova e justa, para que não transgridam
 
 ወኵነኔ ፡ ኵሎሙ ፡ ተሠርዐ ፡ ወተጽሕፈ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ፡ ወአልቦ ፡ ዐመፃ ። ወኵሎሙ ፡ እለ ፡ ይትዐደዉ ፡ እምፍኖቶሙ ፡ በእንተ ፡ ተሠርዐት ፡ ሎሙ ፡ ከመ ፡ ይሖሩ ፡ ባቲ ። ወለእመ ፡ ኢሖሩ ፡ ባቲ ፡ ተጽሕፈ ፡ ኵነኔ ፡ ለኵሉ ፡ ፍጥረት ፡ ወለኵሉ ፡ ትዝምድ ፡
 
-E o julgamento de todos foi ordenado e escrito nas tábuas do céu, e não há injustiça. E todos os que se afastam do seu caminho, porque lhes foi ordenado andarem nele: se não andarem nele, está escrito o julgamento para toda criação e para toda linhagem.
+E o julgamento de todos foi ordenado e escrito nas tábuas do céu, e não há injustiça. E todos os que se afastam do seu caminho, porque lhes foi ordenado para que andem nele: e se não andarem nele, está escrito o julgamento para toda criação e para toda linhagem.
 
 [Nota J05-N13](#j05-n13)
 
@@ -115,7 +115,7 @@ E o julgamento de todos foi ordenado e escrito nas tábuas do céu, e não há i
 
 ወአልቦ ፡ ምንተኒ ፡ ዘበሰማይ ፡ ወዘበምድር ፡ ወውስተ ፡ ብርሃን ፡ ወውስተ ፡ ጽልመት ፡ ወበሲኦል ፡ ወውስተ ፡ ቀላይ ። ወውስተ ፡ መጽልም ፡ ወኵሉ ፡ ኵነኔሆሙ ፡ ሥሩዕ ፡ ወጽሑፍ ፡ ወቍሩጽ ፡
 
-E não há coisa alguma no céu nem na terra, na luz nem na escuridão, no Siol (Xeol) nem no abismo. E no lugar escuro, todo o julgamento deles está ordenado, escrito e gravado.
+E não há coisa alguma no céu nem na terra, nem na luz nem na escuridão, nem no Siol (Xeol) nem no abismo. E no lugar escuro; e todo o julgamento deles está ordenado, escrito e gravado.
 
 [Nota J05-N14](#j05-n14)
 
@@ -123,7 +123,7 @@ E não há coisa alguma no céu nem na terra, na luz nem na escuridão, no Siol 
 
 በእንተ ፡ ኵሉ ፡ ለዐቢይ ፡ በከመ ፡ ዕበዩ ፡ ወለንኡስሂ ፡ በከመ ፡ ንእሱ ፡ ወለለ ፡ አሐዱ ፡ በከመ ፡ ፍኖቱ ፡ ይኴንኖ ።
 
-A respeito de tudo: ao grande, segundo sua grandeza, e ao pequeno, segundo sua pequenez, e a cada um, segundo seu caminho, ele o julgará.
+A respeito de tudo: ao grande, segundo sua grandeza, e também ao pequeno, segundo sua pequenez, e a cada um, segundo seu caminho, ele o julgará.
 
 [Nota J05-N15](#j05-n15)
 
@@ -131,7 +131,7 @@ A respeito de tudo: ao grande, segundo sua grandeza, e ao pequeno, segundo sua p
 
 ወኢኮነ ፡ ውእቱ ፡ ዘይነሥእ ፡ ገጸ ፡ ወኢኮነ ፡ ውእቱ ፡ ዘይነሥእ ፡ ሕልያነ ፡ እመ ፡ ይቤ ፡ ይግበር ፡ ኵነኔ ፡ ለለ ፡ አሐዱ ፡ ወአሐዱ ፡ እመ ፡ ወሀበ ፡ ኵሎ ፡ ዘውስተ ፡ ምድር ፡ ኢይነሥእ ፡ ገጸ ፡ ወኢይትሜጠው ፡ እምኔሁ ፡ እስመ ፡ መኰንነ ፡ ጽድቅ ፡ ውእቱ ።
 
-E ele não é quem faz acepção de pessoas, nem é quem toma suborno, se diz [que] fará julgamento a cada um e [a cada] um. Se [alguém] desse tudo o que há na terra, ele não faria acepção de pessoas nem receberia dele, pois ele é juiz de justiça.
+E ele não é quem faz acepção de pessoas, nem é ele quem toma suborno, se diz [que] fará julgamento a cada um e [a cada] um. Se [alguém] desse tudo o que há na terra, ele não faria acepção de pessoas nem receberia dele, pois ele é juiz de justiça.
 
 [Nota J05-N16](#j05-n16)
 
@@ -163,7 +163,7 @@ E a respeito de todos os que corromperam seus caminhos e seu conselho antes do d
 
 ወይቤ ፡ እግዚአብሔር ፡ ይደመስስ ፡ ኵሉ ፡ ዘዲበ ፡ የብስ ፡ እምሰብእ ፡ እስከ ፡ እንስሳ ፡ እስከ ፡ አራዊት ፡ ወእስከ ፡ አዕዋፍ ፡ ወእስከ ፡ ዘይትሐወስ ፡ ዲበ ፡ ምድር ።
 
-E Egziabher disse [que] apagaria tudo o que [está] sobre a terra seca, desde o ser humano até o animal doméstico, até o animal selvagem, até a ave e até o que se move sobre a terra.
+E Egziabher disse [que] apagaria tudo o que [está] sobre a terra seca, desde o ser humano até o animal doméstico, até o animal selvagem, e até a ave e até o que se move sobre a terra.
 
 [Nota J05-N20](#j05-n20)
 
@@ -187,7 +187,7 @@ E Noh fez a arca em tudo como ele lhe ordenou, nos dois jubileus de anos[?], na 
 
 ወቦአ ፡ በሳድስ ፡ ሎቱ ፡ በካልእ ፡ ወርኅ ፡ በሠርቁ ፡ ለካልእ ፡ ወርኅ ፡ እስከ ፡ አመ ፡ ዐሡሩ ፡ ወሰዱሱ ፡ ቦአ ፡ ውእቱ ፡ ወኵሉ ፡ ዘአባእነ ፡ ሎቱ ፡ ወስተ ፡ ታቦት ። ወዐጸዎ ፡ እግዚአብሔር ፡ እንተ ፡ አፍአሁ ፡ በዐሡሩ ፡ ወሰቡዑ ፡ ምሴት ።
 
-E entrou no sexto [ano] dele[?], no segundo mês, no início do segundo mês[?], até o dia dez e seis; entrou ele e tudo o que trouxemos para dentro para ele, na arca. E Egziabher a fechou por fora, no dez e sete, à tarde.
+E entrou no sexto [ano] dele, no segundo mês, no início do segundo mês[?], até o dia dez e seis; entrou ele e tudo o que trouxemos para dentro para ele, na arca. E Egziabher o fechou por fora dele, no dez e sete, à tarde.
 
 [Nota J05-N23](#j05-n23)
 
@@ -203,7 +203,7 @@ E Egziabher abriu as sete comportas do céu e as bocas das fontes do grande abis
 
 ወአኀዙ ፡ መንበሕባሕት ፡ ያውርዱ ፡ ማየ ፡ እምሰማይ ፡ አርብዓ ፡ መዋዕለ ፡ ወአርብዓ ፡ ለያልየ ። ወአንቅዕተ ፡ ቀላይሂ ፡ ያዐርጉ ፡ ማያተ ፡ እስከ ፡ ሶበ ፡ መልአ ፡ ኵሉ ፡ ዓለም ፡ ማየ ፡
 
-E as comportas começaram a fazer descer água do céu quarenta dias e quarenta noites, e as fontes do abismo também fizeram subir águas, até que todo o mundo se encheu de água.
+E as comportas começaram a fazer descer água do céu quarenta dias e quarenta noites, e as fontes do abismo também faziam subir águas, até que todo o mundo se encheu de água.
 
 [Nota J05-N25](#j05-n25)
 
@@ -259,7 +259,7 @@ E as águas secaram de sobre a terra na quinta semana, no seu sétimo ano. E no 
 
 ወአመ ፡ ዕሥራ ፡ ወሰቡዑ ፡ ሎቱ ፡ አርኀዋ ፡ ለታቦት ፡ ወፈነወ ፡ እምውስቴታ ፡ አራዊተ ፡ ወአዕዋፈ ፡ ወዘይትሐወስ ።
 
-E no vinte e sete dele, ele abriu a arca e enviou dela os animais selvagens, as aves e o que se move.
+E no vinte e sete dele, ele abriu a arca e enviou de dentro dela os animais selvagens, as aves e o que se move.
 
 [Nota J05-N32](#j05-n32)
 
@@ -269,7 +269,7 @@ E no vinte e sete dele, ele abriu a arca e enviou dela os animais selvagens, as 
 
 ### J05-N01: Um [ano] e para si
 
-CSCO510 p.28-34/PDF45-51, 5:1. በአሐቲ ፡ ዘኢዮቤልዉ ፡ ዝንቱ: em uma deste jubileu; o numeral é feminino e não tem substantivo. [ano][?] é suplemento; o apoio CSCO511 p.31/PDF68 também supre ano. ወነሥእዎን ፡ ሎቶን ፡ ሎሙ: dois dativos seguidos, feminino (para elas) e masculino (para eles). O português traduz ሎሙ por para si e marca [?]; ሎቶን fica registrado aqui, sem emenda, como reforço ou duplicação de cópia. ረዓይት, gigantes: Leslau raʿāyi, plural raʿayt, p.460/PDF512, imagem aberta. Não se substituiu o termo por nephilim nem por outra forma hebraica.
+CSCO510 p.28-34/PDF45-51, 5:1. በአሐቲ ፡ ዘኢዮቤልዉ ፡ ዝንቱ: em uma deste jubileu; o numeral é feminino e não tem substantivo. [ano][?] é suplemento; o apoio CSCO511 p.31/PDF68 também supre ano. O aparato CSCO510 p.29/PDF46 registra ዓመት acrescentado em 42c 47 58; VanderKam prefere a omissão, e Berger traduz no início (am Anfang): o substantivo que falta continua incerto. ወነሥእዎን ፡ ሎቶን ፡ ሎሙ: dois dativos seguidos, feminino (para elas) e masculino (para eles). O português traduz ሎሙ por para si e marca [?]; ሎቶን fica registrado aqui, sem emenda, como reforço ou duplicação de cópia; o aparato CSCO510 p.29/PDF46 registra ሎቶን omitido em 9 12 21 38 44 63. CSCO511 p.32/PDF69 dá o literal took for themselves as wives. ረዓይት, gigantes: Leslau raʿāyi, plural raʿayt, p.460/PDF512, imagem aberta. Não se substituiu o termo por nephilim nem por outra forma hebraica.
 
 <a id="j05-n02"></a>
 
@@ -299,7 +299,7 @@ CSCO510 p.28-34/PDF45-51, 5:5. ሞገስ, favor, graça: Leslau mogas p.333/PDF3
 
 ### J05-N06: No meio deles
 
-CSCO510 p.28-34/PDF45-51, 5:6. ይሠርዎሙ, extirpar, arrancar pela raiz: Leslau śarrawa p.535/PDF587, imagem aberta. ማእከሎሙ tem sufixo masculino plural, no meio deles. O primeiro português tinha delas, pensando na terra; foi corrigido pelo sufixo depois da comparação com CSCO511 p.33/PDF70. O referente pode ser as profundezas, መዓምቅት, ou os próprios anjos; [?]. ይቤለነ, disse-nos: quem narra é o anjo que fala a Muse. ብሕትዋን, isolados, sozinhos.
+CSCO510 p.28-34/PDF45-51, 5:6. ይሠርዎሙ, extirpar, arrancar pela raiz: Leslau śarrawa p.535/PDF587, imagem aberta. ማእከሎሙ tem sufixo masculino plural, no meio deles. O primeiro português tinha delas, pensando na terra; foi corrigido pelo sufixo depois da comparação com CSCO511 p.33/PDF70. O referente pode ser as profundezas, መዓምቅት, ou os próprios anjos; [?]. O aparato CSCO510 p.30/PDF47 só registra በ antes de ማእከሎሙ no manuscrito 21; CSCO511 p.33/PDF70 traduz within them, sem resolver. ይቤለነ, disse-nos: quem narra é o anjo que fala a Muse. ብሕትዋን, isolados, sozinhos.
 
 <a id="j05-n07"></a>
 
@@ -329,7 +329,7 @@ CSCO510 p.28-34/PDF45-51, 5:10. ይኔጽሩ, imperfeito de naṣṣara, olhar, 
 
 ### J05-N11: Ninguém restou
 
-CSCO510 p.28-34/PDF45-51, 5:11. ደምሰሰ, apagou: Leslau damsasa p.136/PDF188. ዘኢኰነነ, que ele não julgasse, da raiz de ኵነኔ. እከዮሙ, maldade deles, família de ʾəkkuy, Leslau p.17/PDF69. CSCO511 p.33/PDF70 registra uma proposta de Charles para esta frase; o texto impresso foi seguido.
+CSCO510 p.28-34/PDF45-51, 5:11. ደምሰሰ, apagou: Leslau damsasa p.136/PDF188. ዘኢኰነነ, que ele não julgasse, da raiz de ኵነኔ. እከዮሙ, maldade deles, família de ʾəkkuy, Leslau p.17/PDF69. CSCO511 p.33/PDF70 registra a proposta de Charles de pôr no futuro os verbos de 5:11-12, como referência ao fim dos tempos; VanderKam não vê apoio textual para a troca, e o passado do texto impresso foi seguido.
 
 <a id="j05-n12"></a>
 
@@ -347,7 +347,7 @@ CSCO510 p.28-34/PDF45-51, 5:13. ይትዐደዉ ፡ እምፍኖቶሙ: taʿadaw
 
 ### J05-N14: Nada fica de fora; Siol
 
-CSCO510 p.28-34/PDF45-51, 5:14. A primeira frase não tem predicado depois da lista. CSCO511 p.34/PDF71 entende que nada escapa ao julgamento e acrescenta palavras; aqui nada foi acrescentado. O impresso põe ። antes de ወውስተ ፡ መጽልም; por isso o lugar escuro abre a segunda frase. Leitura alternativa: o lugar escuro fecha a lista da primeira. ሲኦል, Siol: nome conservado como o ge’ez registra, com Xeol entre parênteses; Leslau siʾol p.480/PDF532, imagem aberta: reino dos mortos, inferno, empréstimo do siríaco, aparentado ao hebraico šəʾol. ቍሩጽ, gravado: Leslau qʷaraṣa p.444/PDF496, imagem aberta. O nem traduz o ወ da série depois da negação.
+CSCO510 p.28-34/PDF45-51, 5:14. A primeira frase não tem predicado depois da lista. CSCO511 p.34/PDF71 explica que o sentido é que nada escapa ao julgamento e registra que Dillmann, seguido por Littmann e Hartom, acrescentou kann entgehen, e Charles, depois de lugar escuro, which is not judged; a tradução de VanderKam não acrescenta. Aqui nada foi acrescentado. O impresso põe ። antes de ወውስተ ፡ መጽልም; por isso o lugar escuro abre a segunda frase. Leitura alternativa, a de CSCO511 p.34/PDF71: o lugar escuro fecha a lista da primeira. ሲኦል, Siol: nome conservado como o ge’ez registra, com Xeol entre parênteses; Leslau siʾol p.480/PDF532, imagem aberta: reino dos mortos, inferno, empréstimo do siríaco, aparentado ao hebraico šəʾol. ቍሩጽ, gravado: Leslau qʷaraṣa p.444/PDF496, imagem aberta. O nem traduz o ወ da série depois da negação.
 
 <a id="j05-n15"></a>
 
@@ -359,7 +359,7 @@ CSCO510 p.28-34/PDF45-51, 5:15. Os pares grande e grandeza, pequeno e pequenez r
 
 ### J05-N16: Acepção de pessoas e suborno
 
-CSCO510 p.28-34/PDF45-51, 5:16. ነሥአ ፡ ገጸ, literalmente tomar ou levantar o rosto: favorecer alguém, fazer acepção de pessoas. ሕልያን, suborno: Leslau ḥəlyān p.231/PDF283, imagem aberta. እመ ፡ ይቤ: o primeiro português tinha quando disse; depois da comparação com CSCO511 p.34/PDF71 ficou se diz, porque a mesma conjunção abre a oração seguinte, se [alguém] desse. ለለ ፡ አሐዱ ፡ ወአሐዱ, a cada um e [a cada] um: repetição conservada. ኢይትሜጠው, não receberia.
+CSCO510 p.28-34/PDF45-51, 5:16. ነሥአ ፡ ገጸ, literalmente tomar ou levantar o rosto: favorecer alguém, fazer acepção de pessoas. ሕልያን, suborno: Leslau ḥəlyān p.231/PDF283, imagem aberta. እመ ፡ ይቤ: o primeiro português tinha quando disse; depois da comparação com CSCO511 p.34/PDF71 ficou se diz, porque a mesma conjunção abre a oração seguinte, se [alguém] desse. ለለ ፡ አሐዱ ፡ ወአሐዱ, a cada um e [a cada] um: repetição conservada. ኢይትሜጠው, não receberia. ይግበር é subjuntivo; depois de ይቤ o português dá a intenção, fará, como CSCO511 p.34/PDF71 (he will execute judgment).
 
 <a id="j05-n17"></a>
 
@@ -389,19 +389,19 @@ CSCO510 p.28-34/PDF45-51, 5:20. የብስ, terra seca, distinta de ምድር, te
 
 ### J05-N21: Arca e a quem salvar
 
-CSCO510 p.28-34/PDF45-51, 5:21. ታቦት, arca: Leslau tābot p.570/PDF622, imagem aberta; a mesma palavra designa a arca da aliança. ያድኅኖ, subjuntivo com objeto 3ms: o sujeito pode ser Noh, salvar a si mesmo, ou Egziabher, salvá-lo. CSCO511 p.35/PDF72 registra as duas leituras. [?].
+CSCO510 p.28-34/PDF45-51, 5:21. ታቦት, arca: Leslau tābot p.570/PDF622, imagem aberta; a mesma palavra designa a arca da aliança. ያድኅኖ, subjuntivo com objeto 3ms: o sujeito pode ser Noh, salvar a si mesmo, ou Egziabher, salvá-lo. CSCO511 p.35/PDF72 registra as duas leituras. O aparato CSCO510 p.33/PDF50 traz ይድኅን, que se salve, no manuscrito 12, e + ሎቱ em 58; a forma impressa continua ambígua. [?].
 
 <a id="j05-n22"></a>
 
 ### J05-N22: Dois jubileus
 
-CSCO510 p.28-34/PDF45-51, 5:22. O impresso traz በክልኤቱ ፡ ኢዮቤልዉ ፡ ዓመታት, nos dois jubileus de anos. CSCO511 p.35/PDF72 informa que todos os manuscritos leem dois e emenda para vigésimo sétimo jubileu, pela cronologia do livro. A emenda não entrou no texto; a data fica com [?].
+CSCO510 p.28-34/PDF45-51, 5:22. O impresso traz በክልኤቱ ፡ ኢዮቤልዉ ፡ ዓመታት, nos dois jubileus de anos. CSCO511 p.35/PDF72 informa que todos os manuscritos leem dois e emenda para vigésimo sétimo jubileu, pela cronologia do livro. A emenda não entrou no texto; a data fica com [?]. O aparato CSCO510 p.33/PDF50 não traz outro numeral: registra ዓመታት]-ታተ 12 17 20 21 25, ዓመት 63, e ኢዮቤልዉ] + ዘ 58. VanderKam observa que ዓመታት depois de ኢዮቤልዉ é estranho nas fórmulas de data e que o hebraico correspondente, šnym, pode ser lido anos ou dois; por isso a marca fica depois de anos e cobre as duas palavras.
 
 <a id="j05-n23"></a>
 
 ### J05-N23: Sexto ano e início do mês
 
-CSCO510 p.28-34/PDF45-51, 5:23. በሳድስ ፡ ሎቱ, no sexto dele: [ano] suprido, [?]. ሠርቀ/ሠርቁ ፡ ለወርኅ: início do mês [?], a forma fixada no glossário, com a alternativa lua nova; Leslau śarq p.534/PDF586, citado no glossário em 1:14. ወስተ é erro do próprio impresso por ውስተ, mantido como recebido segundo a conferência de 08/12/2026. ዘአባእነ, o que trouxemos para dentro, como em 2-3. እንተ ፡ አፍአሁ, por fora: Leslau ʾafʾā p.9/PDF61; CSCO511 p.35/PDF72 compara Gênesis 7:16. Números dez e seis, dez e sete, literais. Transcrição corrigida contra o impresso: recebido አፍኣሁ, impresso አፍአሁ; CSCO510 p.33/PDF50, linha 9, ampliação; lema do aparato አፍአሁ; Leslau ʾafʾā p.9/PDF61. Terceira letra አ, igual à primeira letra da palavra; não ኣ.
+CSCO510 p.28-34/PDF45-51, 5:23. በሳድስ ፡ ሎቱ, no sexto dele: [ano] suprido pela fórmula de data do capítulo, 5:22 በኃምስ ፡ ዓመቱ e 5:31 በሳብዕ ፡ ዓመቱ ፡ ሎቱ; CSCO511 p.35/PDF72 também supre year. O aparato CSCO510 p.33/PDF50 não tem manuscrito com ዓመት; vários leem ሳድሱ, 17 20 35 39 48 58 63. Marca [?] retirada na revisão F49, 09/12/2026. ሠርቀ/ሠርቁ ፡ ለወርኅ: início do mês [?], a forma fixada no glossário, com a alternativa lua nova; Leslau śarq p.534/PDF586, imagem aberta em 09/12/2026: śarq, rising (of stars, sun, new moon), day of a new moon, beginning of a month; a locução śarqa warḫ, new moon. ወስተ é erro do próprio impresso por ውስተ, mantido como recebido segundo a conferência de 08/12/2026. ዘአባእነ, o que trouxemos para dentro, como em 2-3. ወዐጸዎ ፡ ... ፡ እንተ ፡ አፍአሁ: objeto -o e sufixo -hu, ambos de 3ms: o fechou por fora dele. Leslau ʿaṣawa I p.75/PDF127, coluna b: close, shut, shut up, confine; ʾafʾā p.9/PDF61. A arca é feminina no capítulo (ተለዐለት 5:26, ወሖረት 5:28, አርኀዋ 5:32); o aparato CSCO510 p.33/PDF50 registra o feminino só em parte dos manuscritos: ዐጸዋ 17, አፍአሃ 17 25 35, አፍአሃ ፡ ለታቦት 20. O impresso tem o masculino, e o referente mais provável é Noh. CSCO511 p.35/PDF72 (nota que imprime Gênesis 7:17) registra o hebraico atrás dele e diz que Jubileus concorda com o grego ἔξωθεν αὐτοῦ, por fora dele. O primeiro português tinha a fechou, pela arca. Números dez e seis, dez e sete, literais. Transcrição corrigida contra o impresso: recebido አፍኣሁ, impresso አፍአሁ; CSCO510 p.33/PDF50, linha 9, ampliação; lema do aparato አፍአሁ; Leslau ʾafʾā p.9/PDF61. Terceira letra አ, igual à primeira letra da palavra; não ኣ.
 
 <a id="j05-n24"></a>
 
@@ -431,7 +431,7 @@ CSCO510 p.28-34/PDF45-51, 5:27. ሀሎ ... ይቀውም, estar mais imperfeito: 
 
 ### J05-N28: Lubar
 
-CSCO510 p.28-34/PDF45-51, 5:28. ሉባር, Lubar, nome conservado como o ge’ez registra. CSCO511 p.36/PDF73 aponta o mesmo nome em 1QapGen 10:12. አራራት, Ararat. ወአዕረፈት, repousou: Leslau ʾaʿrafa p.69/PDF121, imagem aberta. Transcrição corrigida contra o impresso: recebido እምአድባር, impresso እምአድባረ; CSCO510 p.34/PDF51, linha 4; lema do aparato አድባረ; Leslau dabr, plural ʾadbār, p.121/PDF173. Última letra ረ, não ር: montes de, em construto.
+CSCO510 p.28-34/PDF45-51, 5:28. ሉባር, Lubar, nome conservado como o ge’ez registra. CSCO511 p.36/PDF73 compara 1QapGen 10:12, a arca num dos montes de Ararat, e 12:13, onde aparece o nome Lubar; Gênesis 8:4 não dá o nome do monte. አራራት, Ararat. ወአዕረፈት, repousou: Leslau ʾaʿrafa p.69/PDF121, imagem aberta. Transcrição corrigida contra o impresso: recebido እምአድባር, impresso እምአድባረ; CSCO510 p.34/PDF51, linha 4; lema do aparato አድባረ; Leslau dabr, plural ʾadbār, p.121/PDF173. Última letra ረ, não ር: montes de, em construto.
 
 <a id="j05-n29"></a>
 
@@ -449,7 +449,7 @@ CSCO510 p.28-34/PDF45-51, 5:30. አስተርአየ, tornar-se visível, aparecer
 
 ### J05-N31: Secar
 
-CSCO510 p.28-34/PDF45-51, 5:31. ነጸፈ, secar: Leslau naḍafa p.387/PDF439, imagem aberta; o texto grafa com ጸ. የብሰት, ficou seca. A pontuação ። depois de ሎቱ foi reposta pelo impresso (ver abaixo). CSCO511 p.36/PDF73 observa que as versões bíblicas de Gênesis 8:14 trazem outro número; o impresso tem dez e sete e foi seguido. Transcrição corrigida contra o impresso: recebido ሎቱ ፡, impresso ሎቱ ።; CSCO510 p.34/PDF51, linha 10; sem lema no aparato. Pontuação: o impresso fecha a frase com ። depois de ሎቱ. Sem mudança de palavra; afeta a divisão das frases.
+CSCO510 p.28-34/PDF45-51, 5:31. ነጸፈ, secar: Leslau naḍafa p.387/PDF439, imagem aberta; o texto grafa com ጸ. የብሰት, ficou seca. በሳብዕ ፡ ዓመቱ ፡ ሎቱ tem o sufixo -u e o dativo ሎቱ, ambos de 3ms; o português dá um só possessivo, seu. A pontuação ። depois de ሎቱ foi reposta pelo impresso (ver abaixo). CSCO511 p.36/PDF73 observa que as versões bíblicas de Gênesis 8:14 trazem outro número; o impresso tem dez e sete e foi seguido. Transcrição corrigida contra o impresso: recebido ሎቱ ፡, impresso ሎቱ ።; CSCO510 p.34/PDF51, linha 10; sem lema no aparato. Pontuação: o impresso fecha a frase com ። depois de ሎቱ. Sem mudança de palavra; afeta a divisão das frases.
 
 <a id="j05-n32"></a>
 
