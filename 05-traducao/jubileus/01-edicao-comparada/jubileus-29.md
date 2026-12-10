@@ -35,7 +35,7 @@ Pois contou-lhes como vira tudo em sonho, e tudo o que lhe falara: que voltasse 
 
 ወባረከ ፡ ያዕቆብ ፡ አምላከ ፡ አቡሁ ፡ ይስሐቅ ፡ ወአምላከ ፡ አብርሃም ፡ አቡሁ ፡ ለአቡሁ ። ወተንሥአ ፡ ወጸዐነ ፡ አንስቲያሁ ፡ ወውሉዶ ፡ ወኵሎ ፡ ጥሪቶ ። ነሥአ ፡ ወዐደወ ፡ ፈለገ ፡ ወበጽሐ ፡ ምድረ ፡ ገለአድ ፡ ወኀብአ ፡ ያዕቆብ ፡ ልቦ ፡ ለላባ ፡ ወኢነገሮ ።
 
-E Yaaqob bendisse o Amlak de seu pai Yeshaq e o Amlak de Abreham, pai do seu pai. E levantou-se e carregou as suas mulheres e os seus filhos e todos os seus bens; tomou[-os] e atravessou o rio e chegou à terra de Galaad. E Yaaqob escondeu o coração de Laba e não lhe contou.
+E Yaaqob bendisse o Amlak de seu pai Yeshaq e o Amlak de Abreham, pai do seu pai. E levantou-se e carregou as suas mulheres e os seus filhos e todos os seus bens; tomou[-os] e atravessou o rio e chegou à terra de Galaad (Galaade). E Yaaqob escondeu o coração de Laba e não lhe contou.
 
 [Nota J29-N04](#j29-n04)
 
@@ -75,7 +75,7 @@ E fez ali um montão para testemunho; por isso foi chamado o nome daquele lugar 
 
 ወቀዲሙሰ ፡ ይጼውዕዎ ፡ ለምድረ ፡ ገለአድ ፡ ምድረ ፡ ራፋኤል ፡ እስመ ፡ ምድረ ፡ ራፋኤም ፡ ይእቲ ። ወተወልዱ ፡ ራፋኤም ፡ ረዐይት ፡ እለ ፡ ዕሥር ፡ በእመት ፡ ወትስዕ ፡ በእመት ፡ ወስምን ፡ በእመት ፡ ወእስከ ፡ ስብዕ ፡ በእመት ፡ ውእቱ ፡ ኑኆሙ ።
 
-E antes, porém, chamavam a terra de Galaad terra de Rafael, pois ela é terra dos Rafaem; e os Rafaem nasceram gigantes, cuja altura era de dez côvados, e nove côvados, e oito côvados, e até sete côvados.
+E antes, porém, chamavam a terra de Galaad terra de Rafael, pois ela é terra dos Rafaem (refains); e os Rafaem nasceram gigantes, cuja altura era de dez côvados, e nove côvados, e oito côvados, e até sete côvados.
 
 [Nota J29-N09](#j29-n09)
 
@@ -83,7 +83,7 @@ E antes, porém, chamavam a terra de Galaad terra de Rafael, pois ela é terra d
 
 ወመኃድሪሆሙ ፡ እምነ ፡ ምድረ ፡ ውሉደ ፡ አሞን ፡ እስከ ፡ ደብረ ፡ ኤርሞን ፡ ወቤተ ፡ መንግሥቶሙ ፡ ቀራናኤም ፡ ወአስጠሮስ ፡ ወአድራኦ ፡ ወሚሱር ፡ ወቤዎን ።
 
-E as suas moradas [iam] desde a terra dos filhos de Amon até o monte Ermon; e a casa do seu reino: Qaranaem e Astaros e Adrao e Misur e Bewon.
+E as suas moradas [iam] desde a terra dos filhos de Amon (Amom) até o monte Ermon (Hermom); e a casa do seu reino: Qaranaem (Carnaim) e Astaros (Astarote) e Adrao (Edrei) e Misur e Bewon (Beom).
 
 [Nota J29-N10](#j29-n10)
 
@@ -107,7 +107,7 @@ E Yaaqob despediu Laba, e ele foi à Maspetomya, terra do oriente; e Yaaqob tamb
 
 ወተዐደወ ፡ ኢያቦክሃ ፡ በታስዕ ፡ ወርኅ ፡ አመ ፡ ዐሡሩ ፡ ወአሚሩ ። ወበዝ ፡ ዕለት ፡ በጽሐ ፡ ኀቤሁ ፡ ዔሳው ፡ እኁሁ ፡ ወተኳነኑ ፡ ወሖረ ፡ እምኀቤሁ ፡ ምድረ ፡ ሲኢር ፡ ወያዕቆብሰ ፡ ኀደረ ፡ በምጽላላት ።
 
-E atravessou o Iyabok no nono mês, no décimo primeiro [dia]; e neste dia Esaw, seu irmão, chegou até ele, e reconciliaram-se; e ele foi de junto dele à terra de Siir, e Yaaqob, porém, habitou em cabanas.
+E atravessou o Iyabok (Jaboque) no nono mês, no décimo primeiro [dia]; e neste dia Esaw, seu irmão, chegou até ele, e reconciliaram-se; e ele foi de junto dele à terra de Siir (Seir), e Yaaqob, porém, habitou em cabanas.
 
 [Nota J29-N13](#j29-n13)
 
@@ -115,7 +115,7 @@ E atravessou o Iyabok no nono mês, no décimo primeiro [dia]; e neste dia Esaw,
 
 ወበዓመት ፡ ቀዳሚ ፡ ዘኃምስ ፡ ሱባዔ ፡ በዝኢዮቤልውስ ፡ ዐደወ ፡ ዮርዳኖስ ፡ ወኀደረ ፡ ማዕዶተ ፡ ዮርዳኖስ ፡ ወይሬዒ ፡ አባግዒሁ ፡ እምባሕረ ፡ ፈሐሐት ፡ እስከ ፡ ቤተ ፡ ሳን ፡ ወእስከ ፡ ዶታኢም ፡ ወእስከ ፡ አመ ፡ አቅራቢት ።
 
-E no primeiro ano da quinta semana, neste jubileu, porém, atravessou o Yordanos e habitou além do Yordanos; e apascentava as suas ovelhas desde o mar de Fahahat até Beta San, e até Dotaim, e até ame[?] Aqrabit.
+E no primeiro ano da quinta semana, neste jubileu, porém, atravessou o Yordanos e habitou além do Yordanos; e apascentava as suas ovelhas desde o mar de Fahahat até Beta San (Betsã), e até Dotaim (Dotã), e até ame[?] Aqrabit (Acrabim).
 
 [Nota J29-N14](#j29-n14)
 
@@ -147,7 +147,7 @@ Pois Yeshaq voltara do Poço do Juramento, e subira à torre de seu pai Abreham,
 
 እስመ ፡ በመዋዕለ ፡ ሖረ ፡ ያዕቆብ ፡ መስጴጦምያ ፡ ነሥአ ፡ ለርእሱ ፡ ዔሳው ፡ ብእሲተ ፡ መኤሌትሃ ፡ ወለተ ፡ ይስማዔል ፡ ወአስተጋብአ ፡ ኵሎ ፡ መርዔተ ፡ አቡሁ ፡ ወአንስቲያሁ ፡ ወዐርገ ፡ ወኀደረ ፡ ውስተ ፡ ደብረ ፡ ሲር ። ወኀደገ ፡ ይስሐቅሃ ፡ አባሁ ፡ ውስተ ፡ ዐዘቅተ ፡ መሐላ ፡ ባሕቲቶ ።
 
-Pois nos dias em que Yaaqob foi à Maspetomya, Esaw tomou para si [por] mulher Maelet, filha de Yesmael, e reuniu todo o rebanho de seu pai e as suas mulheres, e subiu e habitou no monte Sir; e abandonou Yeshaq, seu pai, no Poço do Juramento, sozinho.
+Pois nos dias em que Yaaqob foi à Maspetomya, Esaw tomou para si [por] mulher Maelet (Maalate), filha de Yesmael, e reuniu todo o rebanho de seu pai e as suas mulheres, e subiu e habitou no monte Sir (Seir); e abandonou Yeshaq, seu pai, no Poço do Juramento, sozinho.
 
 [Nota J29-N18](#j29-n18)
 

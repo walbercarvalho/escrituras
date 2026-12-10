@@ -19,7 +19,7 @@ E Yaaqob habitou na terra da peregrinação do seu pai, a terra de Kanaan.
 
 እለ ፡ ትዝምደ ፡ ያዕቆብ ። ወዮሴፍሰ ፡ ወልደ ፡ ዐሠርቱ ፡ ወሰብዐቱ ፡ ዓመት ፡ አውረድዎ ፡ ውስተ ፡ ግብጽ ፡ ወተሣየጦ ፡ ፋጢፋራን ፡ ኅፅዉ ፡ ለፈርዖን ፡ ሊቀ ፡ መብስላን ።
 
-Estas[?] [são] a linhagem de Yaaqob. E Yosef, porém, filho de dezessete anos, fizeram-no descer ao Gebts; e comprou-o Fatifaran, eunuco de Faron, chefe dos cozinheiros.
+Estas[?] [são] a linhagem de Yaaqob. E Yosef, porém, filho de dezessete anos, fizeram-no descer ao Gebts; e comprou-o Fatifaran (Potifar), eunuco de Faron, chefe dos cozinheiros.
 
 [Nota J39-N02](#j39-n02)
 
@@ -27,7 +27,7 @@ Estas[?] [são] a linhagem de Yaaqob. E Yosef, porém, filho de dezessete anos, 
 
 ወሤሞ ፡ ለዮሴፍ ፡ ዲበ ፡ ኵሉ ፡ ቤቱ ። ወኮነት ፡ በረከተ ፡ እግዚአብሔር ፡ ውስተ ፡ ቤተ ፡ ግብጻዊ ፡ በእንተ ፡ ዮሴፍ ፡ ወኵሎ ፡ ዘገብረ ፡ እግዚአብሔር ፡ ይሴርሖ ።
 
-E pôs Yosef sobre toda a sua casa; e houve bênção de Egziabher na casa do Gebtsawi por causa de Yosef, e tudo o que fazia, Egziabher o fazia prosperar.
+E pôs Yosef sobre toda a sua casa; e houve bênção de Egziabher na casa do Gebtsawi (egípcio) por causa de Yosef, e tudo o que fazia, Egziabher o fazia prosperar.
 
 [Nota J39-N03](#j39-n03)
 
@@ -83,7 +83,7 @@ E ela o cingiu[?] e segurou-o em casa para forçá-lo a deitar-se com ela; e fec
 
 ወርእየት ፡ ይእቲ ፡ ብእሲት ፡ ከመ ፡ ኢይሰክብ ፡ ምስሌሃ ፡ ወጠቀለቶ ፡ ቅድመ ፡ እግዚኡ ፡ እንዘ ፡ ትብል ፡ ኪያየ ፡ ፈቀደ ፡ ገብርከ ፡ ዕብራዊ ፡ ዘታፈቅር ፡ ይትዐገለኒ ፡ ከመ ፡ ይስክብ ፡ ምስሌየ ። ወኮነ ፡ ሶበ ፡ አልዐልኩ ፡ ቃልየ ፡ ጐየ ፡ ወኀደገ ፡ ልብሶ ፡ ውስተ ፡ እዴየ ፡ በጊዜ ፡ እንተ ፡ አኀዝክዎ ፡ ወሰበረ ፡ ማዕፆ ።
 
-E aquela mulher viu que ele não se deitava com ela, e caluniou-o diante do seu senhor, dizendo: A mim quis o teu servo, o Ebrawi, que amas, forçar-me para se deitar comigo. E aconteceu que, quando levantei a minha voz, fugiu e deixou a sua veste na minha mão, na hora em que o segurei, e quebrou a fechadura.
+E aquela mulher viu que ele não se deitava com ela, e caluniou-o diante do seu senhor, dizendo: A mim quis o teu servo, o Ebrawi (hebreu), que amas, forçar-me para se deitar comigo. E aconteceu que, quando levantei a minha voz, fugiu e deixou a sua veste na minha mão, na hora em que o segurei, e quebrou a fechadura.
 
 [Nota J39-N10](#j39-n10)
 

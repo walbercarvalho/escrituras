@@ -51,7 +51,7 @@ E Yosef e os seus irmãos comeram pão diante do pai deles e beberam vinho, e Ya
 
 ወወሀቦ ፡ ዮሴፍ ፡ ለአቡሁ ፡ ወለአኀዊሁ ፡ ሀብተ ፡ ከመ ፡ ይኅድሩ ፡ ምድረ ፡ ጌሤም ፡ ወውስተ ፡ ራሜሲኖ ፡ ወኵሎ ፡ አድያሚሃ ፡ ሎሙ ፡ ዘይኴንኑ ፡ በቅድሜሁ ፡ ለፈርዖን ። ወኀደረ ፡ እስራኤል ፡ ወውሉዱ ፡ ምድረ ፡ ጌሤም ፡ ምሥናዪሃ ፡ ለምድረ ፡ ግብጽ ፡ ወእስራኤልሰ ፡ ወልደ ፡ ምእት ፡ ወሠላሳ ፡ ዓመት ፡ አመ ፡ ቦአ ፡ ውስተ ፡ ግብጽ ፡
 
-E Yosef deu ao seu pai e aos seus irmãos, como dom, para que habitassem a terra de Gesem, e em Ramesino, e todos os seus arredores, para eles, que governassem diante do Faron. E Esrael e os seus filhos habitaram a terra de Gesem, a melhor da terra do Gebts; e Esrael, porém, [era] filho de cento e trinta anos quando entrou no Gebts.
+E Yosef deu ao seu pai e aos seus irmãos, como dom, para que habitassem a terra de Gesem, e em Ramesino (Ramessés), e todos os seus arredores, para eles, que governassem diante do Faron. E Esrael e os seus filhos habitaram a terra de Gesem, a melhor da terra do Gebts; e Esrael, porém, [era] filho de cento e trinta anos quando entrou no Gebts.
 
 [Nota J45-N06](#j45-n06)
 

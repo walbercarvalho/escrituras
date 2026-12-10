@@ -51,7 +51,7 @@ E disseram-lhe: Não te ouviremos para fazer paz com ele, pois a nossa força é
 
 ወይእዜኒ ፡ ስምዐነ ፡ ወንፈኑ ፡ ውስተ ፡ አራም ፡ ወውስተ ፡ ፍልስጥኤም ፡ ወውስተ ፡ ሞአብ ፡ ወውስተ ፡ አሞን ፡ ወንኅረይ ፡ ለርእስነ ፡ ኅሩያነ ፡ ሰብአ ፡ እለ ፡ ይዳለጉ ፡ ውስተ ፡ ቀትል ፡ ወንሖር ፡ ላዕሌሁ ፡ ወንትቃተል ፡ ምስሌሁ ፡ ወንሠርዎ ፡ እምድር ፡ እንበለ ፡ የአኀዝ ፡ ኀይለ ።
 
-E agora ouve-nos, e enviemos a Aram, e a Felsteem, e a Moab, e a Amon, e escolhamos para nós homens escolhidos que sejam ousados na batalha, e vamos contra ele e lutemos com ele, e extirpemo-lo da terra antes que tome força.
+E agora ouve-nos, e enviemos a Aram, e a Felsteem, e a Moab (Moabe), e a Amon, e escolhamos para nós homens escolhidos que sejam ousados na batalha, e vamos contra ele e lutemos com ele, e extirpemo-lo da terra antes que tome força.
 
 [Nota J37-N06](#j37-n06)
 
@@ -83,7 +83,7 @@ E enviaram a Aram e a Aduram, ao amigo do pai deles, e assalariaram com eles dez
 
 ወመጽኡ ፡ ኀቤሆሙ ፡ እምነ ፡ ሞአብ ፡ ወእምኀበ ፡ ውሉደ ፡ አሞን ፡ እለ ፡ ተዓሰቡ ፡ ዐሠርቱ ፡ ምእት ፡ ኅሩያን ። ወእምነ ፡ ፍልስጥኤም ፡ ዐሠርቱ ፡ ምእት ፡ ኅሩያን ፡ መስተቃትላን ፡ ወእምኤዶም ፡ ወእምነ ፡ ኮሬውስ ፡ ዐሠርቱ ፡ ምእት ፡ ኅሩያን ፡ መስተባእሳን ፡ ወእምነ ፡ ኬጤዎን ፡ ዕደው ፡ ጽኑዓን ፡ መስተቃትላን ።
 
-E vieram a eles de Moab e dos filhos de Amon os que foram assalariados, dez centenas de escolhidos; e de Felsteem, dez centenas de escolhidos combatentes; e de Edom e de Korews, dez centenas de escolhidos guerreiros; e de Ketewon, homens fortes combatentes.
+E vieram a eles de Moab e dos filhos de Amon os que foram assalariados, dez centenas de escolhidos; e de Felsteem, dez centenas de escolhidos combatentes; e de Edom e de Korews (horeus), dez centenas de escolhidos guerreiros; e de Ketewon, homens fortes combatentes.
 
 [Nota J37-N10](#j37-n10)
 

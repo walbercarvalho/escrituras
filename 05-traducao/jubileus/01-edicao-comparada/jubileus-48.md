@@ -27,7 +27,7 @@ E tu sabes o que te falou no monte Sina, e o que o governante de Mastema quis fa
 
 አኮሁ ፡ በኵሉ ፡ ኀይሉ ፡ ፈቀደ ፡ ይቅትልከ ፡ ወያድኅኖሙ ፡ ለግብጻዊያን ፡ እምእዴከ ፡ እስመ ፡ ርእየከ ፡ ከመ ፡ ተፈነውከ ፡ ትግበር ፡ ኵነኔ ፡ ወበቀለ ፡ ላዕለ ፡ ግብጻዊያን ፡
 
-Não quis ele, com toda a sua força, matar-te e salvar os Gebtsawiyan da tua mão, porque te viu, que foste enviado para fazer julgamento e vingança sobre os Gebtsawiyan?
+Não quis ele, com toda a sua força, matar-te e salvar os Gebtsawiyan (egípcios) da tua mão, porque te viu, que foste enviado para fazer julgamento e vingança sobre os Gebtsawiyan?
 
 [Nota J48-N03](#j48-n03)
 

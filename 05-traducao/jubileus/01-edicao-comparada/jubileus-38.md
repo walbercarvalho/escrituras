@@ -27,7 +27,7 @@ Naquela mesma hora Yaaqob curvou o seu arco, e enviou a flecha, e feriu Esaw, se
 
 ወደገመ ፡ ፈነወ ፡ ሐጸ ፡ ወሄጾ ፡ አዱራንሃ ፡ አራማዌ ፡ ጥቦ ፡ ፀጋማዌ ፡ ወሰደዶ ፡ ወቀተሎ ።
 
-E tornou a enviar flecha, e atingiu Aduran, o Aramawi, no seu peito esquerdo, e perseguiu-o e matou-o.
+E tornou a enviar flecha, e atingiu Aduran, o Aramawi (arameu), no seu peito esquerdo, e perseguiu-o e matou-o.
 
 [Nota J38-N03](#j38-n03)
 
@@ -67,7 +67,7 @@ E saíram Robel, e Yesakor, e Zablon pelo lado norte da torre, e cinquenta com e
 
 ወወፅኡ ፡ ስምዖን ፡ ወብንያም ፡ ወኤኖክ ፡ ወልደ ፡ ሮቤል ፡ እንተ ፡ ገጸ ፡ ዐረቢሁ ፡ ለማኅፈድ ፡ ወኀምሳ ፡ ምስሌሆሙ ፡ ወቀተሉ ፡ እምነ ፡ ኤዶም ፡ ወእምነ ፡ ኮሬዎን ፡ አርባዕተ ፡ ምእተ ፡ ዕደ ፡ ጽኑዓነ ፡ መስተቃትላነ ፡ ወስድስቱ ፡ ምእት ፡ ጐዩ ። ወአርባዕቲሆሙ ፡ ደቂቀ ፡ ዔሳው ፡ ጐዩ ፡ ምስሌሆሙ ፡ ወኀደጉ ፡ አባሆሙ ፡ ቅቱለ ፡ በከመ ፡ ወድቀ ፡ ውስተ ፡ ወግር ፡ ዘይእቲ ፡ ውስተ ፡ አዱራም ።
 
-E saíram Semon, e Benyam, e Enok, filho de Robel, pelo lado ocidente da torre, e cinquenta com eles, e mataram de Edom e de Korewon quatrocentos homens fortes combatentes, e seiscentos fugiram. E os quatro filhos de Esaw fugiram com eles, e abandonaram o pai deles morto, como caiu, no outeiro que está em Aduram.
+E saíram Semon, e Benyam, e Enok (Hanoque), filho de Robel, pelo lado ocidente da torre, e cinquenta com eles, e mataram de Edom e de Korewon (horeus) quatrocentos homens fortes combatentes, e seiscentos fugiram. E os quatro filhos de Esaw fugiram com eles, e abandonaram o pai deles morto, como caiu, no outeiro que está em Aduram.
 
 [Nota J38-N08](#j38-n08)
 
@@ -131,7 +131,7 @@ E estes [são] os reis que reinaram em Edom antes que reinasse rei para os filho
 
 ወነግሠ ፡ በኤዶም ፡ ባላቅ ፡ ወልደ ፡ ቦኤር ፡ ወስመ ፡ ሀገሩ ፡ ደናባ ።
 
-E reinou em Edom Balaq, filho de Boer, e o nome da sua cidade, Danaba.
+E reinou em Edom Balaq (Bela), filho de Boer (Beor), e o nome da sua cidade, Danaba (Dinabá).
 
 [Nota J38-N16](#j38-n16)
 
@@ -139,7 +139,7 @@ E reinou em Edom Balaq, filho de Boer, e o nome da sua cidade, Danaba.
 
 ወሞተ ፡ ባላቅ ፡ ወነግሠ ፡ ህየንቴሁ ፡ ዮባብ ፡ ወልደ ፡ ዛራ ፡ ዘእምነ ፡ ቦሲር ።
 
-E Balaq morreu, e reinou em seu lugar Yobab, filho de Zara, o de Bosir.
+E Balaq morreu, e reinou em seu lugar Yobab (Jobabe), filho de Zara (Zerá), o de Bosir (Bozra).
 
 [Nota J38-N17](#j38-n17)
 
@@ -147,7 +147,7 @@ E Balaq morreu, e reinou em seu lugar Yobab, filho de Zara, o de Bosir.
 
 ወሞተ ፡ ዮባብ ፡ ወነግሠ ፡ ህየንቴሁ ፡ አሳም ፡ ዘእምነ ፡ ደብረ ፡ ቴማን ።
 
-E Yobab morreu, e reinou em seu lugar Asam, o do monte Teman.
+E Yobab morreu, e reinou em seu lugar Asam (Husão), o do monte Teman (Temã).
 
 [Nota J38-N18](#j38-n18)
 
@@ -155,7 +155,7 @@ E Yobab morreu, e reinou em seu lugar Asam, o do monte Teman.
 
 ወሞተ ፡ አሳም ፡ ወነግሠ ፡ ህየንቴሁ ፡ አዳት ፡ ወልደ ፡ ባርድ ፡ ዘቀተለ ፡ መዕድያምሃ ፡ በሐቅለ ፡ ሞአብ ፡ ወስመ ፡ ሀገሩ ፡ አውኡቱ ።
 
-E Asam morreu, e reinou em seu lugar Adat, filho de Bard, que matou Maedyam no campo de Moab, e o nome da sua cidade, Awutu.
+E Asam morreu, e reinou em seu lugar Adat (Hadade), filho de Bard (Bedade), que matou Maedyam (Midiã) no campo de Moab, e o nome da sua cidade, Awutu (Avite).
 
 [Nota J38-N19](#j38-n19)
 
@@ -163,7 +163,7 @@ E Asam morreu, e reinou em seu lugar Adat, filho de Bard, que matou Maedyam no c
 
 ወሞተ ፡ አዳት ፡ ወነግሠ ፡ ህየንቴሁ ፡ ሰሎማን ፡ ዘእምነ ፡ እማሴቃ ።
 
-E Adat morreu, e reinou em seu lugar Saloman, o de Emaseqa.
+E Adat morreu, e reinou em seu lugar Saloman (Samlá), o de Emaseqa (Masreca).
 
 [Nota J38-N20](#j38-n20)
 
@@ -171,7 +171,7 @@ E Adat morreu, e reinou em seu lugar Saloman, o de Emaseqa.
 
 ወሞተ ፡ ሰሎማን ፡ ወነግሠ ፡ ህየንቴሁ ፡ ሳኡል ፡ ዘእምነ ፡ ራአቦት ፡ ፈለግ ፡
 
-E Saloman morreu, e reinou em seu lugar Saul, o de Raabot do rio.
+E Saloman morreu, e reinou em seu lugar Saul, o de Raabot (Reobote) do rio.
 
 [Nota J38-N21](#j38-n21)
 
@@ -179,7 +179,7 @@ E Saloman morreu, e reinou em seu lugar Saul, o de Raabot do rio.
 
 ወሞተ ፡ ሳኡል ፡ ወነግሠ ፡ ህየንቴሁ ፡ ብኤሉናን ፡ ወልደ ፡ አክቡር ፡
 
-E Saul morreu, e reinou em seu lugar Beelunan, filho de Akbur.
+E Saul morreu, e reinou em seu lugar Beelunan (Baal-Hanã), filho de Akbur (Acbor).
 
 [Nota J38-N22](#j38-n22)
 
@@ -187,7 +187,7 @@ E Saul morreu, e reinou em seu lugar Beelunan, filho de Akbur.
 
 ወሞተ ፡ በኤሉናን ፡ ወልደ ፡ አክቡር ፡ ወነግሠ ፡ ህየንቴሁ ፡ አዳት ፡ ወስመ ፡ ብእሲቱ ፡ መይጠቢት ፡ ወለተ ፡ መጥሪት ፡ ወለተ ፡ ሜተቤድዛአብ ።
 
-E Baelunan, filho de Akbur, morreu, e reinou em seu lugar Adat; e o nome da sua mulher, Maytabit, filha de Matrit, filha de Metabedzaab.
+E Baelunan (Baal-Hanã), filho de Akbur, morreu, e reinou em seu lugar Adat; e o nome da sua mulher, Maytabit (Meetabel), filha de Matrit (Matrede), filha de Metabedzaab (Me-Zaabe).
 
 [Nota J38-N23](#j38-n23)
 

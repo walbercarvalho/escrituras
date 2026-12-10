@@ -243,7 +243,7 @@ E prospera, e cumpre o voto que fizeste, e não demores o teu voto, pois serás 
 
 ወይቤላ ፡ ለርብቃ ፡ ሖሪ ፡ ምስለ ፡ ያዕቆብ ፡ ወልድኪ ። ወሖረት ፡ ርብቃ ፡ ምስለ ፡ ያዕቆብ ፡ ወልዳ ፡ ወዲቦራ ፡ ምስሌሃ ፡ ወበጽሑ ፡ ውስተ ፡ ቤቴል ።
 
-E disse a Rebqa: Vai com Yaaqob, teu filho. E Rebqa foi com Yaaqob, seu filho, e Dibora com ela, e chegaram a Betel.
+E disse a Rebqa: Vai com Yaaqob, teu filho. E Rebqa foi com Yaaqob, seu filho, e Dibora (Débora) com ela, e chegaram a Betel.
 
 [Nota J31-N30](#j31-n30)
 

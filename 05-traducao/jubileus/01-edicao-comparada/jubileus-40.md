@@ -83,7 +83,7 @@ E a terra do Gebts estava em concórdia diante de Faron por causa de Yosef, pois
 
 ወጸውዐ ፡ ንጉሥ ፡ ስሞ ፡ ለዮሴፍ ፡ ስፋንጢፋንስ ። ወወሀቦ ፡ ወለተ ፡ ፉጢፋራን ፡ ብእሲተ ፡ ለዮሴፍ ፡ ወለተ ፡ ሳውዕ ፡ ዘኢሊዮጰሊስ ፡ ሊቀ ፡ መብስላን ፡
 
-E o rei chamou o nome de Yosef Sefantifans, e deu a Yosef por mulher a filha de Futifaran, filha do sacrificador de Iliyopalis, chefe dos cozinheiros.
+E o rei chamou o nome de Yosef Sefantifans (Zafenate-Paneia), e deu a Yosef por mulher a filha de Futifaran, filha do sacrificador de Iliyopalis (Heliópolis), chefe dos cozinheiros.
 
 [Nota J40-N10](#j40-n10)
 

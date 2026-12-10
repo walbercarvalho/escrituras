@@ -75,7 +75,7 @@ E Esrael partiu do Poço do Juramento no décimo sexto dia deste terceiro mês, 
 
 ወፈነወ ፡ እስራኤል ፡ ቅድሜሁ ፡ ኀበ ፡ ዮሴፍ ፡ ወልዶ ፡ ይሁዳሃ ፡ ከመ ፡ ያስተሐይጽ ፡ ምድረ ፡ ጌሤም ፡ እስመ ፡ ህየ ፡ ይቤሎሙ ፡ ዮሴፍ ፡ ለአኀዊሁ ፡ ይምጽኡ ፡ ከመ ፡ ይኅድሩ ፡ ህየ ፡ ከመ ፡ ይኩኑ ፡ ቅሩባነ ፡ ዚአሁ ።
 
-E Esrael enviou adiante de si, a Yosef, o seu filho Yehuda, para que examinasse a terra de Gesem, pois ali Yosef dissera aos seus irmãos que viessem, para que habitassem ali, para que estivessem perto dele.
+E Esrael enviou adiante de si, a Yosef, o seu filho Yehuda, para que examinasse a terra de Gesem (Gósen), pois ali Yosef dissera aos seus irmãos que viessem, para que habitassem ali, para que estivessem perto dele.
 
 [Nota J44-N09](#j44-n09)
 
@@ -99,7 +99,7 @@ E estes [são] os nomes dos filhos de Yaaqob que foram ao Gebts com Yaaqob, pai 
 
 ሮቤል ፡ በኵሩ ፡ ለእስራኤል ፡ ወዝ ፡ አስማቲሆሙ ፡ ለውሉዱ ፡ ኤኖክ ፡ ወፋሉስ ፡ ወኤስሮም ፡ ወከራሚ ፡ ኀምስቱ ።
 
-Robel, primogênito de Esrael; e estes [são] os nomes dos seus filhos: Enok, e Falus, e Esrom, e Karami; cinco.
+Robel, primogênito de Esrael; e estes [são] os nomes dos seus filhos: Enok, e Falus (Palu), e Esrom (Hezrom), e Karami (Carmi); cinco.
 
 [Nota J44-N12](#j44-n12)
 
@@ -107,7 +107,7 @@ Robel, primogênito de Esrael; e estes [são] os nomes dos seus filhos: Enok, e 
 
 ስምዖን ፡ ወውሉዱ ፡ ወዝ ፡ አስማቲሆሙ ፡ ለውሉዱ ፡ ኢያሙኤል ፡ ወኢያሚን ፡ ወአዎት ፡ ወኢያኪም ፡ ወሳአር ፡ ወሳውል ፡ ወልዳ ፡ ለፍኒሰወት ፡ ሰብዓቱ ።
 
-Semon e os seus filhos; e estes [são] os nomes dos seus filhos: Iyamuel, e Iyamin, e Awot, e Iyakim, e Saar, e Sawl, filho da Fenisawat[?]; sete.
+Semon e os seus filhos; e estes [são] os nomes dos seus filhos: Iyamuel (Jemuel), e Iyamin (Jamim), e Awot (Oade), e Iyakim (Jaquim), e Saar (Zoar), e Sawl (Saul), filho da Fenisawat[?]; sete.
 
 [Nota J44-N13](#j44-n13)
 
@@ -115,7 +115,7 @@ Semon e os seus filhos; e estes [são] os nomes dos seus filhos: Iyamuel, e Iyam
 
 ሌዊ ፡ ወውሉዱ ፡ ወዝ ፡ አስማቲሆሙ ፡ ለውሉዱ ፡ ጌድሶን ፡ ወቃዓድ ፡ ወሚራሪ ፡ አርባዕቱ ።
 
-Lewi e os seus filhos; e estes [são] os nomes dos seus filhos: Gedson, e Qaad, e Mirari; quatro.
+Lewi e os seus filhos; e estes [são] os nomes dos seus filhos: Gedson (Gérson), e Qaad (Coate), e Mirari (Merari); quatro.
 
 [Nota J44-N14](#j44-n14)
 
@@ -131,7 +131,7 @@ Yehuda e os seus filhos; e estes [são] os nomes dos seus filhos: Selom, e Fares
 
 ይሳኮር ፡ ወውሉዱ ፡ ወዝ ፡ አስማቲሆሙ ፡ ለውሉዱ ፡ ቶላ ፡ ወፉአ ፡ ወኢያሱብ ፡ ወሳምሮም ፡ ኀምስቱ ።
 
-Yesakor e os seus filhos; e estes [são] os nomes dos seus filhos: Tola, e Fua, e Iyasub, e Samrom; cinco.
+Yesakor e os seus filhos; e estes [são] os nomes dos seus filhos: Tola, e Fua (Puva), e Iyasub (Jasube), e Samrom (Sinrom); cinco.
 
 [Nota J44-N16](#j44-n16)
 
@@ -139,7 +139,7 @@ Yesakor e os seus filhos; e estes [são] os nomes dos seus filhos: Tola, e Fua, 
 
 ዛብሎን ፡ ወውሉዱ ፡ ወዝ ፡ አስማቲሆሙ ፡ ለውሉዱ ፡ ሳአር ፡ ወኤሎን ፡ ወኢያሊኤል ፡ አርባዕቱ ።
 
-Zablon e os seus filhos; e estes [são] os nomes dos seus filhos: Saar, e Elon, e Iyaliel; quatro.
+Zablon e os seus filhos; e estes [são] os nomes dos seus filhos: Saar (Serede), e Elon (Elom), e Iyaliel (Jaleel); quatro.
 
 [Nota J44-N17](#j44-n17)
 
@@ -163,7 +163,7 @@ E os filhos de Zalafa, criada de Leya, mulher de Yaaqob, que ela deu à luz para
 
 ወዝ ፡ አስማተ ፡ ውሉዶሙ ፡ እለ ፡ ቦኡ ፡ ምስሌሁ ፡ ውስተ ፡ ግብጽ ፡ ውሉደ ፡ ጋድ ፡ ሴፍዮን ፡ ወአጋቲ ፡ ወሱኒ ፡ ወአሲቦን ፡ [ወዔዲስ ፡] ወአሪሊ ፡ ወአሩዲ ፡ ሰማኒቱ ።
 
-E estes [são] os nomes dos filhos deles que entraram com ele no Gebts. Os filhos de Gad: Sefyon, e Agati, e Suni, e Asibon, [e Edis,] e Arili, e Arudi; oito.
+E estes [são] os nomes dos filhos deles que entraram com ele no Gebts. Os filhos de Gad: Sefyon (Zifiom), e Agati (Hagi), e Suni, e Asibon (Esbom), [e Edis (Eri),] e Arili (Areli), e Arudi (Arodi); oito.
 
 [Nota J44-N20](#j44-n20)
 
@@ -171,7 +171,7 @@ E estes [são] os nomes dos filhos deles que entraram com ele no Gebts. Os filho
 
 ወውሉደ ፡ አሴር ፡ ኢዮምና ፡ ወይሱአ ፡ [ወይኡኤል ፡] ወቤርያ ፡ ወሳራ ፡ እኅቶሙ ፡ አሐቲ ፡ ኀምስቱ ።
 
-E os filhos de Aser: Iyomna, e Yesua, [e Yeuel,] e Berya, e Sara, irmã deles, uma; cinco.
+E os filhos de Aser: Iyomna (Imna), e Yesua (Isvá), [e Yeuel (Isvi),] e Berya (Berias), e Sara (Sera), irmã deles, uma; cinco.
 
 [Nota J44-N21](#j44-n21)
 
@@ -195,7 +195,7 @@ E os filhos de Rahel, a mulher de Yaaqob: Yosef e Benyam.
 
 ወተወልዱ ፡ ለዮሴፍ ፡ በግብጽ ፡ ዘእንበለ ፡ ይባእ ፡ አቡሁ ፡ ውስተ ፡ ግብጽ ፡ ዘወለደት ፡ ሎቱ ፡ አስኔት ፡ ወለተ ፡ ፉጢፋራ ፡ ሣውዕ ፡ ዘኢሊዮጳሊስ ፡ ምነሴሃ ፡ ወኤፍሬምሃ ። ሠለስቱ ።
 
-E nasceram a Yosef no Gebts, antes que o seu pai entrasse no Gebts, os que lhe deu à luz Asnet, filha de Futifara, sacrificador de Iliyopalis: Menese e Efrem; três.
+E nasceram a Yosef no Gebts, antes que o seu pai entrasse no Gebts, os que lhe deu à luz Asnet, filha de Futifara (Potífera), sacrificador de Iliyopalis: Menese (Manassés) e Efrem (Efraim); três.
 
 [Nota J44-N24](#j44-n24)
 
@@ -203,7 +203,7 @@ E nasceram a Yosef no Gebts, antes que o seu pai entrasse no Gebts, os que lhe d
 
 ወውሉደ ፡ ብንያም ፡ ባላ ፡ ወባኮር ፡ ወአስቢል ፡ ጉአድ ፡ ወንኤማን ፡ ወአብዮድ ፡ ወራኤ ፡ ወሰናኒም ፡ ወአፌም ፡ ወጋአም ፡ ዐሠርቱ ፡ ወአሐዱ ።
 
-E os filhos de Benyam: Bala, e Bakor, e Asbil, Guad, e Neeman, e Abyod, e Rae, e Sananim, e Afem, e Gaam; onze.
+E os filhos de Benyam: Bala (Belá), e Bakor (Bequer), e Asbil (Asbel), Guad (Gera), e Neeman (Naamã), e Abyod (Eí), e Rae (Rôs), e Sananim (Mupim), e Afem (Hupim), e Gaam (Arde); onze.
 
 [Nota J44-N25](#j44-n25)
 
@@ -227,7 +227,7 @@ E os filhos de Bala, criada de Rahel, mulher de Yaaqob, que ela deu à luz para 
 
 ወዝ ፡ አስማተ ፡ ውሉዶሙ ፡ እለ ፡ ቦኡ ፡ ምስሌሆሙ ፡ ውስተ ፡ ግብጽ ፡ ውሉደ ፡ ዳን ፡ ኩሲም ፡ ወሳሞን ፡ ወአሱዲ ፡ ወኢያከ ፡ ወሰሎሞን ፡ ስድስቱ ፡
 
-E estes [são] os nomes dos filhos deles que entraram com eles no Gebts. Os filhos de Dan: Kusim, e Samon, e Asudi, e Iyaka, e Salomon; seis.
+E estes [são] os nomes dos filhos deles que entraram com eles no Gebts. Os filhos de Dan: Kusim (Husim), e Samon, e Asudi, e Iyaka, e Salomon; seis.
 
 [Nota J44-N28](#j44-n28)
 
@@ -243,7 +243,7 @@ E morreram no Gebts no ano [em que] entraram, e restou a Dan Kusim só.
 
 ወዝ ፡ አስማቲሆሙ ፡ ለውሉደ ፡ ንፍታሌም ፡ ኢያሲኤል ፡ ወጋሃኒ ፡ ወአሰአር ፡ ወሰሉም ፡ ወኤው ፡
 
-E estes [são] os nomes dos filhos de Neftalem: Iyasiel, e Gahani, e Asaar, e Salum, e Ew.
+E estes [são] os nomes dos filhos de Neftalem: Iyasiel (Jazeel), e Gahani (Guni), e Asaar (Jezer), e Salum (Silém), e Ew.
 
 [Nota J44-N30](#j44-n30)
 

@@ -35,7 +35,7 @@ E continuaram lançando[-os] sete meses, até o dia em que tu nasceste. E a tua 
 
 ወገብረት ፡ ለከ ፡ ነፍቀ ፡ ወለበጠታ ፡ ፒሳ ፡ ወአስፋሊጦ ፡ ወአንበረቶ ፡ ውስተ ፡ ሣዕር ፡ ኀበ ፡ ድንጋገ ፡ ፈለግ ፡ ወአንበረተከ ፡ ውስቴታ ፡ ሰቡዐ ፡ መዋዕለ ። ወእምከ ፡ ትመጽእ ፡ በሌሊት ፡ ወታጠብወከ ፡ ወመዓልተ ፡ ተዐቅበከ ፡ ማርያ ፡ እኅትከ ፡ እምነ ፡ አዕዋፍ ፡
 
-E ela fez para ti uma arca, e revestiu-a de pez e de asfalto, e pô-la na erva, junto à margem do rio, e pôs-te nela sete dias. E a tua mãe vinha de noite e te amamentava, e de dia Marya, a tua irmã, te guardava das aves.
+E ela fez para ti uma arca, e revestiu-a de pez e de asfalto, e pô-la na erva, junto à margem do rio, e pôs-te nela sete dias. E a tua mãe vinha de noite e te amamentava, e de dia Marya (Miriã), a tua irmã, te guardava das aves.
 
 [Nota J47-N04](#j47-n04)
 
@@ -43,7 +43,7 @@ E ela fez para ti uma arca, e revestiu-a de pez e de asfalto, e pô-la na erva, 
 
 ወበውእቱ ፡ መዋዕል ፡ ወፅአት ፡ ተርሙት ፡ ወለተ ፡ ፈርዖን ፡ ከመ ፡ ትትኀፀብ ፡ በውስተ ፡ ፈለግ ፡ ወሰምዐት ፡ ቃለከ ፡ እንዘ ፡ ትበኪ ፡ ወትቤ ፡ ለዕብራዊያቲሃ ፡ ከመ ፡ ያምጽአከ ፡ ወአምጽአከ ፡ ኀቤሃ ፡
 
-E naqueles dias saiu Tarmut, filha do Faron, para se banhar no rio, e ouviu a tua voz enquanto choravas, e disse às suas Ebrawiyat que te trouxesse; e trouxe-te a ela.
+E naqueles dias saiu Tarmut (Termute), filha do Faron, para se banhar no rio, e ouviu a tua voz enquanto choravas, e disse às suas Ebrawiyat (hebreias) que te trouxesse; e trouxe-te a ela.
 
 [Nota J47-N05](#j47-n05)
 
@@ -67,7 +67,7 @@ E a tua irmã disse-lhe: Irei eu e chamarei para ti uma das Ebrawiyat, que crie 
 
 ወሖረት ፡ ወጸውዐታ ፡ ለእምከ ፡ ለኢዮክቤት ፡ ወወሀበታ ፡ ዐስበ ፡ ወሐፀነተከ ፡
 
-E foi e chamou a tua mãe, Iyokbet; e ela deu-lhe paga, e ela te criou.
+E foi e chamou a tua mãe, Iyokbet (Joquebede); e ela deu-lhe paga, e ela te criou.
 
 [Nota J47-N08](#j47-n08)
 
@@ -75,7 +75,7 @@ E foi e chamou a tua mãe, Iyokbet; e ela deu-lhe paga, e ela te criou.
 
 ወእምዝ ፡ ልሂቀከ ፡ ወሰዱከ ፡ ቤተ ፡ ፈርዖን ፡ ወኮንከ ፡ ውሉዳ ፡ ወመሀረከ ፡ ዕብራን ፡ አቡከ ፡ መጽሐፈ ፡ ወእምዘ ፡ ፈጸምከ ፡ ሠለስተ ፡ ሱባዔ ፡ አብአከ ፡ ውስተ ፡ ዐጸደ ፡ መንግሥት ።
 
-E depois, quando cresceste, levaram-te à casa do Faron, e tornaste-te filho dela; e Ebran, o teu pai, ensinou-te a escrita; e depois que completaste três semanas, levou-te para o átrio do reino.
+E depois, quando cresceste, levaram-te à casa do Faron, e tornaste-te filho dela; e Ebran (Anrão), o teu pai, ensinou-te a escrita; e depois que completaste três semanas, levou-te para o átrio do reino.
 
 [Nota J47-N09](#j47-n09)
 

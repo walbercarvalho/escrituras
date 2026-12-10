@@ -83,7 +83,7 @@ E Yeshaq chamou Yaaqob, seu filho, e abençoou-o, e instruiu-o, e disse-lhe:
 
 ኢትንሣእ ፡ ለከ ፡ ብእሲተ ፡ እምኵሉ ፡ አዋልደ ፡ ከናአን ፡ ተንሥእ ፡ ሖር ፡ መስጴጦምያ ፡ ቤቶ ፡ ለባቱኤል ፡ አቡሃ ፡ ለእምከ ፡ ወንሣእ ፡ ለከ ፡ እምህየ ፡ ብእሲተ ፡ እምአዋልደ ፡ ላባ ፡ እኁሃ ፡ ለእምከ ።
 
-Não tomes para ti mulher dentre todas as filhas de Kanaan. Levanta-te, vai à Maspetomya, à casa de Batuel, pai da tua mãe, e toma para ti de lá mulher dentre as filhas de Laba, irmão da tua mãe.
+Não tomes para ti mulher dentre todas as filhas de Kanaan. Levanta-te, vai à Maspetomya (Mesopotâmia), à casa de Batuel, pai da tua mãe, e toma para ti de lá mulher dentre as filhas de Laba, irmão da tua mãe.
 
 [Nota J27-N10](#j27-n10)
 
@@ -99,7 +99,7 @@ E o Amlak Saday te abençoe, [te] faça crescer e te multiplique; e sê uma asse
 
 ወፈነዎ ፡ ይስሐቅ ፡ ለያዕቆብ ፡ ወሖረ ፡ መስጴጦምያ ፡ ኀበ ፡ ላባ ፡ ኀበ ፡ ወልደ ፡ ባቱኤል ፡ ሶርያዊ ፡ እኁሃ ፡ ለርብቃ ፡ እሙ ፡ ለያዕቆብ ።
 
-E Yeshaq enviou Yaaqob, e ele foi à Maspetomya, para junto de Laba, junto ao filho de Batuel, o Soryawi, irmão de Rebqa, mãe de Yaaqob.
+E Yeshaq enviou Yaaqob, e ele foi à Maspetomya, para junto de Laba, junto ao filho de Batuel, o Soryawi (arameu), irmão de Rebqa, mãe de Yaaqob.
 
 [Nota J27-N12](#j27-n12)
 
@@ -155,7 +155,7 @@ E Yeshaq consolava Rebqa por causa de Yaaqob, seu filho, e abençoou-o.
 
 ወወፅአ ፡ ያዕቆብ ፡ እምዐዘቅተ ፡ መሐላ ፡ ከመ ፡ ይሖር ፡ ካራንሃ ፡ በዓመት ፡ ቀዳሚ ፡ ዘሱባዔ ፡ ካልእ ፡ ዘአርብዓ ፡ ወአርባዕቱ ፡ ኢዮቤሌዉ ፡ ወበጽሐ ፡ ወስተ ፡ ሉዛ ፡ እንተ ፡ ውስተ ፡ ደብር ፡ እንተ ፡ ይእቲ ፡ ቤቴል ፡ በሠርቀ ፡ ወርኅ ፡ ዘቀዳሚ ፡ ዘዝ ፡ ሱባዔ ፡ ወበጽሐ ፡ መካነ ፡ መሲዮ ፡ ወተግሕሠ ፡ እምፍኖተ ፡ ዐረቢሃ ፡ ለመንገድ ፡ በዛቲ ፡ ሌሊት ፡ ወኖመ ፡ ህየ ፡ እስመ ፡ ዐረበ ፡ ፀሐይ ።
 
-E Yaaqob saiu do Poço do Juramento para ir a Karan, no primeiro ano da segunda semana do quadragésimo quarto jubileu; e chegou a Luza, que [está] no monte, que é Betel, no início do primeiro mês[?] desta semana; e chegou ao lugar ao entardecer, e desviou-se do caminho para o ocidente da estrada, nesta noite, e dormiu ali, porque o sol se pusera.
+E Yaaqob saiu do Poço do Juramento para ir a Karan, no primeiro ano da segunda semana do quadragésimo quarto jubileu; e chegou a Luza (Luz), que [está] no monte, que é Betel, no início do primeiro mês[?] desta semana; e chegou ao lugar ao entardecer, e desviou-se do caminho para o ocidente da estrada, nesta noite, e dormiu ali, porque o sol se pusera.
 
 [Nota J27-N19](#j27-n19)
 

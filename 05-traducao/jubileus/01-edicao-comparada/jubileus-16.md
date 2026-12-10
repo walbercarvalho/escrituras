@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወበሠርቀ ፡ ወርኅ ፡ ራብዕ ፡ አስተርአይናሁ ፡ ለአብርሃም ፡ በኀበ ፡ ድርስ ፡ ዘማምሪም ፡ ወተናገርነ ፡ ምስሌሁ ፡ ወንሕነ ፡ አይዳዕናሁ ፡ ከመ ፡ ይትወሀቦ ፡ ወልድ ፡ እምሳራ ፡ ብእሲቱ ።
 
-E no início do quarto mês aparecemos a Abreham junto ao carvalho de Mamrim, e falamos com ele, e nós lhe fizemos saber que lhe seria dado um filho de Sara, sua mulher.
+E no início do quarto mês aparecemos a Abreham junto ao carvalho de Mamrim (Manre), e falamos com ele, e nós lhe fizemos saber que lhe seria dado um filho de Sara, sua mulher.
 
 [Nota J16-N01](#j16-n01)
 
@@ -43,7 +43,7 @@ E quando voltamos a ela no tempo da hora[?], e ela também concebera um filho.
 
 ወበዝ ፡ ወርኅ ፡ ገብረ ፡ እግዚአብሔር ፡ ኵነኔሆሙ ፡ ለሰዶም ፡ ወለገሞራ ፡ ወሶቦኤም ፡ ወለኵሉ ፡ አድያመ ፡ ዮርዳኖስ ፡ ወአውዓዮሙ ፡ በእሳት ፡ ወበተይ ፡ ወአጥፍኦሙ ፡ እስከ ፡ ዛቲ ፡ ዕለት ። በከመ ፡ ናሁ ፡ አይዳዕኩከ ፡ ኵሎ ፡ ምግባሮሙ ፡ ከመ ፡ ፀዋጋን ፡ ወኃጥኣን ፡ ጥቀ ፡ ወይትራኰሱ ፡ ወይዜምዉ ፡ በሥጋሆሙ ፡ ወይገብሩ ፡ ርኵሰ ፡ በዲበ ፡ ምድር ።
 
-E neste mês Egziabher fez o julgamento de Sadom, e de Gamora, e [de] Soboem, e de toda a região do Yordanos, e os queimou com fogo e enxofre, e os destruiu até este dia, como eis que te fiz saber todas as obras deles: que [eram] cruéis e muito pecadores, e se contaminam uns aos outros, e fornicam na sua carne, e fazem impureza sobre a terra.
+E neste mês Egziabher fez o julgamento de Sadom, e de Gamora (Gomorra), e [de] Soboem (Zeboim), e de toda a região do Yordanos (Jordão), e os queimou com fogo e enxofre, e os destruiu até este dia, como eis que te fiz saber todas as obras deles: que [eram] cruéis e muito pecadores, e se contaminam uns aos outros, e fornicam na sua carne, e fazem impureza sobre a terra.
 
 [Nota J16-N05](#j16-n05)
 
@@ -83,7 +83,7 @@ E eis que foi ordenado e gravado sobre toda a sua descendência nas tábuas do c
 
 ወበዝንቱ ፡ ወርኅ ፡ ግዕዘ ፡ አብርሃም ፡ እምነ ፡ ኬብሮን ፡ ወሖረ ፡ ወኀደረ ፡ ማእከለ ፡ ቃዴስ ፡ ወሱር ፡ ውስተ ፡ አድባረ ፡ ጌራሮን ፡
 
-E neste mês Abreham partiu de Kebron, e foi e habitou entre Qades e Sur, nos montes de Geraron.
+E neste mês Abreham partiu de Kebron, e foi e habitou entre Qades (Cades) e Sur, nos montes de Geraron (Gerar).
 
 [Nota J16-N10](#j16-n10)
 

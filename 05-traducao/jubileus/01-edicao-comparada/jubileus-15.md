@@ -243,7 +243,7 @@ Pois o mandamento foi ordenado para a aliança, para que o guardem para sempre, 
 
 እስመ ፡ ይስማዔልሃ ፡ ወውሉዶ ፡ ወአኃዊሁ ፡ ወዔሳውሃ ፡ ኢያቅረቦ ፡ ኀቤሁ ፡ እግዚአብሔር ፡ ወኢኀረየ ፡ ቦሙ ፡ እስመ ፡ እምውሉደ ፡ አብርሃም ፡ እሙንቱ ፡ እስመ ፡ አእመሮሙ ፡ ወእስራኤልሃ ፡ ኀረየ ፡ ይኩንዎ ፡ ሕዝበ ፡
 
-Pois Yesmael, e os filhos dele, e os irmãos dele, e Esaw, Egziabher não os fez achegar a si, e não os escolheu, pois são dos filhos de Abreham; pois os conhecia. E escolheu Esrael para que lhe sejam povo.
+Pois Yesmael, e os filhos dele, e os irmãos dele, e Esaw (Esaú), Egziabher não os fez achegar a si, e não os escolheu, pois são dos filhos de Abreham; pois os conhecia. E escolheu Esrael para que lhe sejam povo.
 
 [Nota J15-N30](#j15-n30)
 
@@ -267,7 +267,7 @@ E sobre Esrael, porém, não deu poder a ninguém, nem anjo nem espírito; pois 
 
 ወይእዜኒ ፡ አነ ፡ እዜንወከ ፡ ከመ ፡ በዛቲ ፡ ሥርዓት ፡ ይሔስዉ ፡ ውሉደ ፡ እስራኤል ፡ ወኢይከስቡ ፡ ውሉዶሙ ፡ በከመ ፡ ኵሉ ፡ ዝሕግ ፡ እስመ ፡ እምሥጋ ፡ ክስበቶሙ ፡ ይከውኑ ፡ መትርፋነ ፡ ውስተ ፡ ክስበተ ፡ ውሉዶሙ ፡ ወኵሎሙ ፡ ውሉደ ፡ ቤልአር ፡ የኀድጉ ፡ ውሉዶሙ ፡ ዘእንበለ ፡ ክስበት ፡ በከመ ፡ ተወልዱ ።
 
-E agora eu te anuncio que os filhos de Esrael negarão esta ordenação e não circuncidarão os seus filhos conforme toda esta lei; pois da carne da sua circuncisão deixarão sobrar na circuncisão dos seus filhos. E todos os filhos de Belar deixarão os seus filhos sem circuncisão, como nasceram.
+E agora eu te anuncio que os filhos de Esrael negarão esta ordenação e não circuncidarão os seus filhos conforme toda esta lei; pois da carne da sua circuncisão deixarão sobrar na circuncisão dos seus filhos. E todos os filhos de Belar (Beliar) deixarão os seus filhos sem circuncisão, como nasceram.
 
 [Nota J15-N33](#j15-n33)
 

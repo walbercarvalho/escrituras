@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወሖረ ፡ አብራም ፡ እምካራን ፡ ወነሥአ ፡ ሶራይሃ ፡ ብእሲቶ ። ወሎጥሃ ፡ ወልደ ፡ አራን ፡ እኁሁ ፡ ውስተ ፡ ምድረ ፡ ከናአን ። ወመጽአ ፡ ውስተ ፡ አሱር ፡ ወአንሶሰወ ፡ እስከ ፡ ሰቂሞን ፡ ወኀደረ ፡ ኀበ ፡ ድርስ ፡ ነዋኅ ።
 
-E Abram foi de Karan, e tomou Soray, sua mulher, e Lot, filho de Aran, seu irmão, para a terra de Kanaan. E veio a Asur e andou até Saqimon, e habitou junto ao carvalho alto.
+E Abram foi de Karan, e tomou Soray (Sarai), sua mulher, e Lot, filho de Aran, seu irmão, para a terra de Kanaan. E veio a Asur e andou até Saqimon (Siquém), e habitou junto ao carvalho alto.
 
 [Nota J13-N01](#j13-n01)
 
@@ -43,7 +43,7 @@ E construiu ali um altar, e ofereceu sobre ele oferta queimada a Egziabher, que 
 
 ወአንሥአ ፡ እምህየ ፡ ውስተ ፡ ደብረ ፡ ቤቴል ፡ ዘመንገለ ፡ ባሕር ፡ ወአጌ ፡ መንገለ ፡ ጽባሕ ፡ ወተከለ ፡ ደብተራሁ ፡ ህየ ።
 
-E partiu dali para o monte Betel, que [fica] do lado do mar, e Age do lado do oriente; e plantou ali a sua tenda.
+E partiu dali para o monte Betel, que [fica] do lado do mar, e Age (Ai) do lado do oriente; e plantou ali a sua tenda.
 
 [Nota J13-N05](#j13-n05)
 
@@ -83,7 +83,7 @@ E ofereceu sobre o altar oferta queimada a Egziabher, para que estivesse com ele
 
 ወአንሥአ ፡ እምህየ ፡ ወሖረ ፡ መንገለ ፡ ደቡብ ፡ ወበጽሐ ፡ እስከ ፡ ኬብሮን ፡ ወኬብሮን ፡ አሜሃ ፡ ተሐንጸት ፡ ወነበረ ፡ ህየ ፡ ዓመተ ፡ ክልኤተ ፡ ወሖረ ፡ ውስተ ፡ ምድረ ፡ ደቡብ ፡ እስከ ፡ ቦአ ፡ ሎጥ ። ወኮነ ፡ ዐባር ፡ ዲበ ፡ ምድር ፡
 
-E partiu dali e foi para o lado do sul, e chegou até Kebron; e Kebron foi construída naquele tempo. E ficou ali dois anos, e foi para a terra do sul, até que Lot entrou[?]. E houve fome sobre a terra.
+E partiu dali e foi para o lado do sul, e chegou até Kebron (Hebrom); e Kebron foi construída naquele tempo. E ficou ali dois anos, e foi para a terra do sul, até que Lot entrou[?]. E houve fome sobre a terra.
 
 [Nota J13-N10](#j13-n10)
 
@@ -99,7 +99,7 @@ E Abram foi para Gebts, no terceiro ano da semana, e habitou em Gebts cinco anos
 
 ወጠናይስ ፡ ዘግብጽ ፡ አሜሃ ፡ ተሐንጸት ፡ በሰብዓቱ ፡ ክረምት ፡ እምድኅረ ፡ ኬብሮን ።
 
-E Tanays de Gebts foi construída naquele tempo, em sete invernos depois de Kebron.
+E Tanays (Tânis) de Gebts foi construída naquele tempo, em sete invernos depois de Kebron.
 
 [Nota J13-N12](#j13-n12)
 
@@ -107,7 +107,7 @@ E Tanays de Gebts foi construída naquele tempo, em sete invernos depois de Kebr
 
 ወኮነ ፡ አመ ፡ ሄዶ ፡ ፈርዖን ፡ ሶራይ ፡ ብእሲቶ ፡ ለአብራም ፡ ቀሠፈ ፡ እግዚአብሔር ፡ ፈርዖንሃ ፡ ወቤቶ ፡ በመቅሠፍት ፡ ዐቢይ ፡ በእንተ ፡ ሶራይ ፡ ብእሲቱ ፡ ለአብራም ።
 
-E aconteceu, quando Faron tomou à força para si[?] Soray, a mulher de Abram, [que] Egziabher flagelou Faron e a casa dele com grande flagelo, por causa de Soray, mulher de Abram.
+E aconteceu, quando Faron (Faraó) tomou à força para si[?] Soray, a mulher de Abram, [que] Egziabher flagelou Faron e a casa dele com grande flagelo, por causa de Soray, mulher de Abram.
 
 [Nota J13-N13](#j13-n13)
 
@@ -139,7 +139,7 @@ E aconteceu, neste quadragésimo primeiro jubileu, no terceiro ano da primeira s
 
 ወበራብዕ ፡ ዓመት ፡ ዘዝ ፡ ሱባዔ ፡ ተፈልጠ ፡ ሎጥ ፡ እምኔሁ ፡ ወኀደረ ፡ ሎጥ ፡ ውስተ ፡ ሰዶም ፡ ወሰብአ ፡ ሰዶም ፡ ኃጥኣን ፡ ጥቀ ።
 
-E no quarto ano desta semana Lot separou-se dele, e Lot habitou em Sadom; e a gente de Sadom [era] muito pecadora.
+E no quarto ano desta semana Lot separou-se dele, e Lot habitou em Sadom (Sodoma); e a gente de Sadom [era] muito pecadora.
 
 [Nota J13-N17](#j13-n17)
 
@@ -179,7 +179,7 @@ Levanta-te e anda pelo comprimento e pela largura dela, e vê tudo, pois à tua 
 
 ወበዝ ፡ ዓመት ፡ መጽአ ፡ ከደለጎሞር ፡ ንጉሠ ፡ ኤላም ፡ አመርፋል ፡ ንጉሠ ፡ ሲናአር ፡ ወአሪአክ ፡ ንጉሠ ፡ ሴለሳር ፡ ወቴርጋል ፡ ንጉሠ ፡ አሕዛብ ፡ ወቀተልዎ ፡ ለንጉሠ ፡ ጎሞር ፡ ወጐየ ፡ ንጉሠ ፡ ሰዶም ። ወብዙኃን ፡ ወድቁ ፡ በቍስል ፡ በሰላ ፡ ሰዲማው ፡ በባሕረ ፡ ፄው ፡
 
-E neste ano veio Kadalagomor, rei de Elam, Amarfal, rei de Sinaar, e Ariak, rei de Selasar, e Tergal, rei das nações; e mataram o rei de Gomor, e o rei de Sadom fugiu. E muitos caíram feridos em Sala Sadimaw[?], no mar de sal.
+E neste ano veio Kadalagomor (Quedorlaomer), rei de Elam, Amarfal (Anrafel), rei de Sinaar, e Ariak (Arioque), rei de Selasar (Elasar), e Tergal (Tidal), rei das nações; e mataram o rei de Gomor (Gomorra), e o rei de Sadom fugiu. E muitos caíram feridos em Sala Sadimaw[?], no mar de sal.
 
 [Nota J13-N22](#j13-n22)
 
@@ -187,7 +187,7 @@ E neste ano veio Kadalagomor, rei de Elam, Amarfal, rei de Sinaar, e Ariak, rei 
 
 ወፄወዉ ፡ ሰዶምሃ ፡ ወአዳማሃ ፡ ወሴቦኤም ፡ ወፄወውዎ ፡ ለሎጥኒ ፡ ወልደ ፡ እኁሁ ፡ ለአብራም ፡ ወኵሎ ፡ ጥሪቶ ፡ ወሖረ ፡ እስከ ፡ ዳን ።
 
-E levaram cativos Sadom, e Adama, e Seboem, e levaram cativo também Lot, filho do irmão de Abram, e todos os bens dele; e foi até Dan.
+E levaram cativos Sadom, e Adama (Admá), e Seboem (Zeboim), e levaram cativo também Lot, filho do irmão de Abram, e todos os bens dele; e foi até Dan (Dã).
 
 [Nota J13-N23](#j13-n23)
 
@@ -203,7 +203,7 @@ E veio um que escapara e contou a Abram que o filho de seu irmão fora levado ca
 
 ወአስተረሰየ ፡ ልደ ፡ ቤቱ ፡ [ ወሖረ ፡ አብራም ፡ ወቀተሎ ፡ ለከደለጎሞር ፡ ወተመይጠ ፡ ወዐሠረ ፡ ዐሥራተ ፡ እምኵሉ ፡ ወወሀቦ ፡ ለመልከ ፡ ጼዴቅ ። ወዝንቱ ፡ ዐሥራት ፡ ] ዲበ ፡ አብራም ፡ ወዲበ ፡ ዘርኡ ፡ ዓሥራተ ፡ ቀዳሚ ፡ ለእግዚአብሔር ። ወእግዚአብሔር ፡ ሠርዖ ፡ ሥርዓተ ፡ ለዓለም ፡ ከመ ፡ የሀብዎ ፡ ለካህናት ፡ ለእለ ፡ ይትቀነዩ ፡ በቅድሜሁ ፡ ከመ ፡ የአኀዝዋ ፡ ለዓለም ።
 
-E armou os nascidos de sua casa [e Abram foi e matou Kadalagomor, e voltou, e dizimou o dízimo de tudo e o deu a Malka Tsedeq. E este dízimo] sobre Abram e sobre a sua descendência, o dízimo das primícias para Egziabher. E Egziabher o ordenou como ordenação para sempre: que o deem aos sacerdotes que servem diante dele, para que o possuam para sempre.
+E armou os nascidos de sua casa [e Abram foi e matou Kadalagomor, e voltou, e dizimou o dízimo de tudo e o deu a Malka Tsedeq (Melquisedeque). E este dízimo] sobre Abram e sobre a sua descendência, o dízimo das primícias para Egziabher. E Egziabher o ordenou como ordenação para sempre: que o deem aos sacerdotes que servem diante dele, para que o possuam para sempre.
 
 [Nota J13-N25](#j13-n25)
 
@@ -235,7 +235,7 @@ E o rei de Sadom chegou a ele, e prostrou-se diante dele e disse: Nosso senhor A
 
 ወይቤሎ ፡ አብራም ፡ ሎቱ ፡ አነሥእ ፡ እደዊየ ፡ ኀበ ፡ አምላክ ፡ ልዑል ፡ እምፈትል ፡ እስከ ፡ ቶታነ ፡ አሣእን ፡ እመ ፡ እነሥእ ፡ እምኵሉ ፡ ዘዚአከ ፡ ከመ ፡ ኢትኩን ፡ በሃሌ ፡ አነ ፡ አብዐልክዎ ፡ ለአብራም ። ዘእንበለ ፡ ዘበልዑ ፡ ዳእሙ ፡ ወራዙት ፡ ወመክፈልቶሙ ፡ ለዕደው ፡ እለ ፡ ሖሩ ፡ ምስሌየ ፡ አውናን ፡ ወኤስከል ፡ ወመምሪ ፡ እሙንቱ ፡ ይነሥኡ ፡ መክፈልቶሙ ።
 
-E Abram lhe disse a ele: Levanto as minhas mãos ao Amlak Altíssimo: de um fio até uma correia de sandálias, se eu tomar de tudo o que é teu, para que não estejas dizendo: Eu enriqueci Abram. Exceto somente o que os jovens comeram, e a porção dos homens que foram comigo, Awnan, Eskal e Mamri: eles tomarão a sua porção.
+E Abram lhe disse a ele: Levanto as minhas mãos ao Amlak Altíssimo: de um fio até uma correia de sandálias, se eu tomar de tudo o que é teu, para que não estejas dizendo: Eu enriqueci Abram. Exceto somente o que os jovens comeram, e a porção dos homens que foram comigo, Awnan (Aner), Eskal (Escol) e Mamri (Manre): eles tomarão a sua porção.
 
 [Nota J13-N29](#j13-n29)
 

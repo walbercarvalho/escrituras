@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወበሠላሳ ፡ ወኃምስቱ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ሣልስ ፡ በአሐዱ ፡ ዓመቱ ፡ ሎቱ ፡ ነሥአ ፡ ሎቱ ፡ ራግው ፡ ብእሲተ ፡ ወስማ ፡ አራ ፡ ወለተ ፡ ኡር ፡ ወልደ ፡ ኬሴድ ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ ወጸውዐ ፡ ስሞ ፡ ሴሩግ ፡ በሳብዕ ፡ ሱባዔሁ ፡ ለዝ ፡ ሱባዔ ።
 
-E no trigésimo quinto jubileu, na terceira semana, no seu ano um, Ragew tomou para si uma mulher, e o nome dela [era] Ara, filha de Ur, filho de Kesed; e ela lhe deu à luz um filho, e ele chamou o nome dele Serug, na sua sétima semana[?] desta semana.
+E no trigésimo quinto jubileu, na terceira semana, no seu ano um, Ragew tomou para si uma mulher, e o nome dela [era] Ara, filha de Ur, filho de Kesed; e ela lhe deu à luz um filho, e ele chamou o nome dele Serug (Serugue), na sua sétima semana[?] desta semana.
 
 [Nota J11-N01](#j11-n01)
 
@@ -27,7 +27,7 @@ E neste jubileu os filhos de Noh começaram a combater-se, a levar cativos e a m
 
 ወሐነጸ ፡ ኡድ ፡ ወልደ ፡ ኬሴድ ፡ ሀገረ ፡ አራሃ ፡ እንተ ፡ ከልዴዎን ፡ ወሰመየ ፡ ስማ ፡ በስመ ፡ ዚአሁ ፡ ወበስመ ፡ አቡሁ ፡
 
-E Ud, filho de Kesed, construiu a cidade de Ara, de Kaldewon, e nomeou o nome dela pelo nome dele e pelo nome de seu pai.
+E Ud, filho de Kesed, construiu a cidade de Ara, de Kaldewon (Caldeia), e nomeou o nome dela pelo nome dele e pelo nome de seu pai.
 
 [Nota J11-N03](#j11-n03)
 
@@ -51,7 +51,7 @@ E o governante Mastema era forte para fazer tudo isto, e enviava, pela mão dos 
 
 በእንተዝ ፡ ተጸውዐ ፡ ስሙ ፡ ለሴሩክ ፡ ሴሩክ ፡ እስመ ፡ ተመይጠ ፡ ኵሉ ፡ ለገቢረ ፡ ኵሉ ፡ ኃጢአት ።
 
-Por isso o nome de Seruk foi chamado Seruk, porque todos se voltaram para fazer todo pecado.
+Por isso o nome de Seruk (Serugue) foi chamado Seruk, porque todos se voltaram para fazer todo pecado.
 
 [Nota J11-N06](#j11-n06)
 
@@ -67,7 +67,7 @@ E ele cresceu e habitou em Ur de Kaladewon, perto do pai da mãe de sua mulher, 
 
 ወወለደት ፡ ሎቱ ፡ ናኮርሃ ፡ በዓመት ፡ ቀዳሚሁ ፡ ለዝ ፡ ሱባዔ ፡ ወልህቀ ፡ ወኀደረ ፡ ውስተ ፡ ኡር ፡ ውስተ ፡ ዘእለ ፡ ኡር ፡ ከለዳዊያን ፡ ወመሀሮ ፡ አቡሁ ፡ ኁሣሤሆሙ ፡ ለከለዳዊያን ፡ ለተማርዮ ፡ ወለተሰግሎ ፡ በተአምረ ፡ ሰማይ ።
 
-E ela lhe deu à luz Nakor, no primeiro ano desta semana. E ele cresceu e habitou em Ur, na [terra] dos de Ur dos Kaladawiyan[?]; e seu pai lhe ensinou as investigações dos Kaladawiyan, para adivinhar e para tirar presságios pelos sinais do céu.
+E ela lhe deu à luz Nakor (Naor), no primeiro ano desta semana. E ele cresceu e habitou em Ur, na [terra] dos de Ur dos Kaladawiyan (caldeus)[?]; e seu pai lhe ensinou as investigações dos Kaladawiyan, para adivinhar e para tirar presságios pelos sinais do céu.
 
 [Nota J11-N08](#j11-n08)
 
@@ -83,7 +83,7 @@ E no trigésimo sétimo jubileu, na sexta semana, no seu ano um, tomou uma mulhe
 
 ወወለደት ፡ ሎቱ ፡ ታራሃ ፡ በዓመት ፡ ሳብዕ ፡ ለዝ ፡ ሱባዔ ።
 
-E ela lhe deu à luz Tara, no sétimo ano desta semana.
+E ela lhe deu à luz Tara (Terá), no sétimo ano desta semana.
 
 [Nota J11-N10](#j11-n10)
 
@@ -115,7 +115,7 @@ E os anos começaram a ser estéreis por causa das aves; e comiam todo fruto de 
 
 ወበዝ ፡ ሠላሳ ፡ ወተስዓቱ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ካልእ ፡ በቀዳሚ ፡ ዓመት ። ነሥአ ፡ ሎቱ ፡ ታራ ፡ ብእሲተ ፡ ወስማ ፡ ኤድና ፡ ወለተ ፡ አብራም ፡ ወለተ ፡ እኅተ ፡ አቡሁ ፡ ሎቱ ፡ ብእሲተ ፡
 
-E neste trigésimo nono jubileu, na segunda semana, no primeiro ano, Tara tomou para si uma mulher, e o nome dela [era] Edna, filha de Abram, filha da irmã de seu pai, para ele como mulher.
+E neste trigésimo nono jubileu, na segunda semana, no primeiro ano, Tara tomou para si uma mulher, e o nome dela [era] Edna, filha de Abram (Abrão), filha da irmã de seu pai, para ele como mulher.
 
 [Nota J11-N14](#j11-n14)
 

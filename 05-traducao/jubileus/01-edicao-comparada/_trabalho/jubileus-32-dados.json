@@ -34,7 +34,7 @@
       "revisao_0812": "acrescentada em 08/12/2026, conferência integral dos capítulos 32-36 contra o impresso, antes da tradução"
     }
   ],
-  "termos_glossario": "Benyam, Tosaka (critério para nome explicado pelo texto pendente para Walber), Balanon, Kabratan, Efrata e Beta Lehem propostos; touro (ሶር), crias (መሓስእ sozinho, variação registrada) e balan, carvalho, sem [?] neste versículo, registrados em GLOSSARIO.md. Não é aprovação.",
+  "termos_glossario": "Benyam, Tosaka (acréscimo, F56), Balanon, Kabratan, Efrata e Beta Lehem propostos; touro (ሶር), crias (መሓስእ sozinho, variação registrada) e balan, carvalho, sem [?] neste versículo, registrados em GLOSSARIO.md. Não é aprovação.",
   "registros": [
     {
       "unidade": "32:1",
@@ -59,7 +59,7 @@
     {
       "unidade": "32:3",
       "geez": "ወበውእቶን ፡ መዋዕል ፡ ፀንሰት ፡ ይእቲ ፡ ራሔል ፡ ብንያምሃ ፡ ወልዳ ፡ ወኆለቈ ፡ እምኔሁ ፡ ያዕቆብ ፡ ወልዶ ። ወዐርገ ፡ ወወረደ ፡ ላዕሌሁ ፡ ለሌዊ ፡ በመክፈልተ ፡ እግዚአብሔር ፡ ወአልበሶ ፡ አቡሁ ፡ አልባሰ ፡ ክህነት ፡ ወመልአ ፡ እደዊሁ ።",
-      "portugues": "E naqueles dias Rahel concebeu Benyam, seu filho; e Yaaqob contou a partir dele o seu filho, e subiu e desceu sobre ele, sobre Lewi[?], na porção de Egziabher; e seu pai vestiu-o com as vestes do sacerdócio e encheu as suas mãos.",
+      "portugues": "E naqueles dias Rahel concebeu Benyam (Benjamim), seu filho; e Yaaqob contou a partir dele o seu filho, e subiu e desceu sobre ele, sobre Lewi[?], na porção de Egziabher; e seu pai vestiu-o com as vestes do sacerdócio e encheu as suas mãos.",
       "nota_id": "J32-N03",
       "nota_titulo": "Contou; sobre Lewi; encheu as suas mãos",
       "nota": "CSCO510 p.175-181/PDF192-198, 32:3. ኆለቈ: contou (Leslau ḫwallaqwa p.261/PDF313: count, number, also consider). ወልዶ: o seu filho, singular do texto; o latim e o CSCO511 p.209/PDF246 leem os seus filhos, e VanderKam supõe erro de cópia. ወዐርገ ፡ ወወረደ ፡ ላዕሌሁ ፡ ለሌዊ: e subiu e desceu sobre ele, sobre Lewi[?]; o sujeito não está dito; o latim tem cecidit leuui in sortem dei, e ወረደ pode ser o verbo da sorte que cai: a contagem caiu sobre Lewi (CSCO511 p.209/PDF246, contra a emenda de Charles). Fica [?] porque o sujeito e o sentido exato da contagem às avessas não estão no texto. O aparato (CSCO510 p.175/PDF192, ampliado) tem ላዕለ ፡ ሌዊ, sobre Lewi, sem o sufixo, em 39 42 47 48 58, e ያዕቆብሃ, com o -ሃ de objeto, em 21 39 42 47 48 63, o que faria de Yaaqob o objeto de contou. O CSCO511 p.209/PDF246 admite it (a sorte, a lista) como sujeito de subiu, com Rönsch, e não vê motivo para mudar o texto. ወመልአ ፡ እደዊሁ: e encheu as suas mãos, expressão hebraica para consagrar sacerdote (Ex 28:41; 29:9); fica literal, com este sentido em nota.",
@@ -301,10 +301,10 @@
     {
       "unidade": "32:27",
       "geez": "ወገብረ ፡ በህየ ፡ ዓዲ ፡ ዕለተ ፡ አሐተ ፡ ወሦዐ ፡ ባቲ ፡ በከመ ፡ ኵሉ ፡ ዘይሠውዕ ፡ በመዋዕለ ፡ ቀዳሚያት ፡ ወጸውዐ ፡ ስማ ፡ ቶሳከ ፡ እስመ ፡ ተወሰከት ፡ ይእቲ ፡ ዕለት ፡ ወለቀዳሚያት ፡ ጸውዖን ፡ በዓለ ።",
-      "portugues": "E fez ali ainda um dia, e sacrificou nele conforme tudo o que sacrificava nos dias anteriores; e chamou o seu nome Tosaka, pois aquele dia foi acrescentado; e aos anteriores chamou festa.",
+      "portugues": "E fez ali ainda um dia, e sacrificou nele conforme tudo o que sacrificava nos dias anteriores; e chamou o seu nome Tosaka (acréscimo), pois aquele dia foi acrescentado; e aos anteriores chamou festa.",
       "nota_id": "J32-N27",
       "nota_titulo": "Tosaka, acréscimo",
-      "nota": "CSCO510 p.175-181/PDF192-198, 32:27. ቶሳከ: Tosaka, nome do oitavo dia, na forma do texto; o sentido é acréscimo, como o próprio texto explica pelo verbo da mesma raiz, ተወሰከ, foi acrescentado. O latim tem retentatio, e por trás estaria o hebraico ʿaṣeret, de reter (Lv 23:36); o CSCO511 p.215/PDF252 julga o latim melhor e o etíope interpretação ligada aos vv.28-29. O nome fica transliterado, como forma registrada; o critério entre traduzir e transliterar nomes explicados pelo texto (aqui Tosaka; em 32:33 Filho da Minha Dor) fica para Walber.",
+      "nota": "CSCO510 p.175-181/PDF192-198, 32:27. ቶሳከ: Tosaka, nome do oitavo dia, na forma do texto; o sentido é acréscimo, como o próprio texto explica pelo verbo da mesma raiz, ተወሰከ, foi acrescentado. O latim tem retentatio, e por trás estaria o hebraico ʿaṣeret, de reter (Lv 23:36); o CSCO511 p.215/PDF252 julga o latim melhor e o etíope interpretação ligada aos vv.28-29. O nome fica na forma do texto, com o sentido entre parênteses na primeira ocorrência, Tosaka (acréscimo), por decisão de Walber (F56). Leslau, wassaka, registra tawsāk, addition (p.619/PDF671, imagem aberta); a forma ቶሳከ, com aw contraído em o, não está impressa no verbete. Em 32:33, Filho da Minha Dor fica traduzido, porque no ge’ez são palavras comuns, como os poços de 24:19-20.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.175-181/PDF192-198; Ran HaCohen F35, retificações em trabalho"
     },
@@ -372,7 +372,7 @@
     {
       "unidade": "32:34",
       "geez": "ወሞተት ፡ በህየ ፡ ራሔል ፡ ወተቀብረት ፡ ውስተ ፡ ምድረ ፡ ኤፍራታ ፡ እንተ ፡ ይእቲ ፡ ቤተ ፡ ልሔም ። ወሐነጸ ፡ ያዕቆብ ፡ ውስተ ፡ መቃብረ ፡ ራሔል ፡ ሐውልተ ፡ ውስተ ፡ ፍኖት ፡ ላዕለ ፡ መቃብሪሃ ።",
-      "portugues": "E Rahel morreu ali e foi sepultada na terra de Efrata, que é Beta Lehem. E Yaaqob construiu sobre o sepulcro de Rahel uma coluna, no caminho, sobre o seu sepulcro.",
+      "portugues": "E Rahel morreu ali e foi sepultada na terra de Efrata, que é Beta Lehem (Belém). E Yaaqob construiu sobre o sepulcro de Rahel uma coluna, no caminho, sobre o seu sepulcro.",
       "nota_id": "J32-N34",
       "nota_titulo": "Efrata, Beta Lehem; coluna",
       "nota": "CSCO510 p.175-181/PDF192-198, 32:34. ኤፍራታ: Efrata; ቤተ ፡ ልሔም: Beta Lehem (Belém), nomes novos. ሐውልት: coluna, como no glossário. ምድር: terra, onde Gn 35:19 tem caminho (CSCO511 p.217-218/PDF254-255).",

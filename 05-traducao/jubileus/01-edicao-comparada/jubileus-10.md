@@ -139,7 +139,7 @@ Novecentos e cinquenta anos completou em sua vida: dez e nove jubileus e duas se
 
 ዘአፈድፈደ ፡ ሐዪወ ፡ ዲበ ፡ ምድር ፡ እምውሉደ ፡ ሰብእ ፡ በእንተ ፡ ጽድቁ ፡ ዘባቲ ፡ ፍጹም ፡ በጽድቁ ፡ ዘእንበለ ፡ ኤኖክ ። እስመ ፡ ግብሩ ፡ ለሄኖክ ፡ ፍጥረት ፡ ውእቱ ፡ ለስምዕ ፡ ለትዝምደ ፡ ዓለም ፡ ከመ ፡ ይንግር ፡ ኵሎ ፡ ግብረ ፡ ለትውልደ ፡ ትውልድ ፡ በዕለተ ፡ ደይን ።
 
-ele, que excedeu em viver sobre a terra os filhos dos humanos, por causa da sua justiça, na qual [foi] perfeito, na sua justiça, exceto Enok. Pois a obra de Henok é criação para testemunho para as linhagens da eternidade, para que conte toda obra para a geração de gerações, no dia do juízo.
+ele, que excedeu em viver sobre a terra os filhos dos humanos, por causa da sua justiça, na qual [foi] perfeito, na sua justiça, exceto Enok (Enoque). Pois a obra de Henok é criação para testemunho para as linhagens da eternidade, para que conte toda obra para a geração de gerações, no dia do juízo.
 
 [Nota J10-N17](#j10-n17)
 
@@ -147,7 +147,7 @@ ele, que excedeu em viver sobre a terra os filhos dos humanos, por causa da sua 
 
 ወበሠላሳ ፡ ወሠለስቱ ፡ ኢዮቤልዉ ፡ በዓመት ፡ አሐዱ ፡ በዝ ፡ ካልእ ፡ ሱባዔ ፡ ነሥአ ፡ ሎቱ ፡ ፋሌክ ፡ ብእሲተ ፡ እንተ ፡ ስማ ፡ ሎምና ፡ ወለተ ፡ ሲናኦር ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በዓመት ፡ ራብዕ ፡ ዘሱባዔ ፡ ዝንቱ ፡ ወጸውዐ ፡ ስሞ ፡ ራግው ፡ እስመ ፡ ይቤ ፡ ናሁ ፡ ውሉደ ፡ ሰብእ ፡ ኮኑ ፡ እኩያነ ፡ ለምክረ ፡ ፁግ ፡ ከመ ፡ ይሕንጹ ፡ ሎሙ ፡ ሀገረ ፡ ወማኅፈደ ፡ ውስተ ፡ ምድረ ፡ ሰናኦር ፡
 
-E no trigésimo terceiro jubileu, no ano um desta segunda semana, Falek tomou para si uma mulher cujo nome [era] Lomna, filha de Sinaor; e ela lhe deu à luz um filho no quarto ano desta semana, e ele chamou o nome dele Ragew; pois disse: Eis que os filhos dos humanos se tornaram maus pelo conselho de perversidade, para construírem para si uma cidade e uma torre na terra de Sanaor.
+E no trigésimo terceiro jubileu, no ano um desta segunda semana, Falek tomou para si uma mulher cujo nome [era] Lomna, filha de Sinaor; e ela lhe deu à luz um filho no quarto ano desta semana, e ele chamou o nome dele Ragew (Reú); pois disse: Eis que os filhos dos humanos se tornaram maus pelo conselho de perversidade, para construírem para si uma cidade e uma torre na terra de Sanaor (Sinear).
 
 [Nota J10-N18](#j10-n18)
 
@@ -211,7 +211,7 @@ Por isso toda a terra de Sanaor foi chamada Babel, pois ali Amlak transtornou to
 
 ወፈነወ ፡ እግዚአብሔር ፡ ነፋሰ ፡ ውስተ ፡ ማኅፈድ ፡ ወገፍትኦ ፡ ውስተ ፡ ምድር ። ወናሁ ፡ ውእቱ ፡ ማእከለ ፡ አሱር ፡ ወባቢሎን ፡ ውስተ ፡ ምድረ ፡ ሰናኦር ፡ ወጸውዐ ፡ ሰሞ ፡ ድቀት ፡
 
-E Egziabher enviou um vento contra a torre e a derrubou por terra; e eis que ela [está] entre Asur e Babilon, na terra de Sanaor; e chamou o nome[?] dela Queda.
+E Egziabher enviou um vento contra a torre e a derrubou por terra; e eis que ela [está] entre Asur e Babilon (Babilônia), na terra de Sanaor; e chamou o nome[?] dela Queda.
 
 [Nota J10-N26](#j10-n26)
 

@@ -19,7 +19,7 @@ E no sexto ano desta semana, Yeshaq chamou os seus dois filhos, Esaw e Yaaqob, e
 
 ወቅብሩኒ ፡ ቅሩበ ፡ አብርሃም ፡ አቡየ ፡ ውስተ ፡ በአት ፡ ዘካዕበት ፡ ውስተ ፡ ገራሀተ ፡ ኤፍሮን ፡ ኬጣዊ ፡ ዘአጥረየ ፡ አብርሃም ፡ ለዝኅረ ፡ መቃብር ፡ ህየ ፡ ውስተ ፡ መቃብር ፡ ዘከረይኩ ፡ ለርእስየ ፡ ህየ ፡ ቅብሩኒ ።
 
-E sepultai-me perto de Abreham, meu pai, na caverna dupla, no campo de Efron, o Ketawi, que Abreham adquiriu para monumento de sepultura ali; no sepulcro que cavei para mim mesmo, ali sepultai-me.
+E sepultai-me perto de Abreham, meu pai, na caverna dupla, no campo de Efron (Efrom), o Ketawi (heteu), que Abreham adquiriu para monumento de sepultura ali; no sepulcro que cavei para mim mesmo, ali sepultai-me.
 
 [Nota J36-N02](#j36-n02)
 

@@ -139,7 +139,7 @@ E serão abençoadas na tua descendência todas as nações da terra, em troca d
 
 ወሖረ ፡ አብርሃም ፡ ኀበ ፡ ደቁ ፡ ወተንሥኡ ፡ ወሖሩ ፡ ቤርሳቤ ፡ ኅቡረ ። ወኀደረ ፡ አብርሃም ፡ ኀበ ፡ ዐዘቅተ ፡ መሐላ ።
 
-E Abreham foi para junto dos seus servos, e levantaram-se e foram juntos a Bersabe. E Abreham habitou junto ao Poço do Juramento.
+E Abreham foi para junto dos seus servos, e levantaram-se e foram juntos a Bersabe (Berseba). E Abreham habitou junto ao Poço do Juramento.
 
 [Nota J18-N17](#j18-n17)
 

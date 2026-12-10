@@ -893,3 +893,13 @@ O complemento X,16 localizou פילא em Jastrow II p.1163/PDF480, forma de perm
 Fechamento atual: 350 registros, 207 notas, 348 propostas, 333 aplicadas e quinze recusadas; 120 marcas em 95 registros, antes 128 em 102. Atualizados balanço, relatórios finais, revisão pendente, glossário, progresso, catálogo, fila e L096; balanço anterior arquivado. Nomes mantidos sem decisão; tabela do leitor conferida e conservada. As alterações de Jubileus e fontes coptas pertencem a outro trabalho e não integram este fechamento.
 
 HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência final cobre correspondência de cada original, português e nota; marcadores e pendências; aplicação reconstituída do histórico; fontes por hash; UTF-8 e ausência de U+2014 nos arquivos conferidos. [Resultado](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/verificacao-final.json). Não é aprovação filológica e não se alega inspeção visual do HTML ou teste de celular. As hipóteses de baixa confiança ficaram recusadas. [Relatório final](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/RELATORIO-FINAL.md).
+
+## 10/12/2026: frente D de Jubileus, nomes e Tosaka
+
+- Três perguntas a Walber, uma por vez; as três respostas seguiram a recomendação e estão em DECISOES.md: F56 (Tosaka (acréscimo)), F57 (aplicar a F13 no texto de estudo) e F58 (aprovar a regra única e as formas dos nomes).
+- Fonte consultada: Leslau, wassaka, p.619/PDF671 e p.620/PDF672, imagens abertas: tawsāk, addition; a forma ቶሳከ não está impressa.
+- Levantamento: 59 versículos em que alguém dá ou recebe nome; os nomes explicados pelo texto são de pessoa (transliterados), de poço e de filho com palavras comuns do ge’ez (traduzidos) e Tosaka.
+- Achado: a F13 só estava aplicada em 35 nomes, quase todos dos capítulos 1 a 5. Entraram mais 272 nomes tradicionais entre parênteses na primeira ocorrência, por aplicar_f13.py; Tosaka (acréscimo) em 32:27, por aplicar_f56.py.
+- Leitor sem mudança visível: as glosas do estudo são tiradas pelo gerador. verificar.py: 1308 registros, 0 falhas; 185 [?].
+- Relatório: [frente D](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/frente-D/RELATORIO.md). Lição nova: L097.
+- Próximo: revisor independente de uma amostra e balanço.

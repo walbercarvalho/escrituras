@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወበአርብዓ ፡ ወኀምስቱ ፡ ኢዮቤልዉ ፡ ወዳግም ፡ ሱባዔ ፡ በዓመት ፡ ካልእ ፡ ነሥአ ፡ ይሁዳ ፡ ለዔር ፡ በኵሩ ፡ ብእሲተ ፡ እምነ ፡ አዋልደ ፡ አራም ፡ ወስማ ፡ ትዕማር ።
 
-E no quadragésimo quinto jubileu, e [na] segunda semana, no ano segundo, Yehuda tomou para Er, o seu primogênito, uma mulher das filhas de Aram, e o nome dela, Temar.
+E no quadragésimo quinto jubileu, e [na] segunda semana, no ano segundo, Yehuda tomou para Er, o seu primogênito, uma mulher das filhas de Aram, e o nome dela, Temar (Tamar).
 
 [Nota J41-N01](#j41-n01)
 
@@ -35,7 +35,7 @@ E esse Er, primogênito de Yehuda, [era] mau, e Egziabher matou-o.
 
 ወይቤ ፡ ይሁዳ ፡ ለአውናን ፡ እኁሁ ፡ ባእ ፡ ኀበ ፡ ብእሲተ ፡ እኁከ ፡ ወረስያ ፡ ኑዕልተ ፡ ወአንሥእ ፡ ዘርአ ፡ ለእኁከ ።
 
-E Yehuda disse a Awnan, irmão dele: Entra à mulher do teu irmão, e faze dela [tua] mulher de levirato, e levanta descendência para o teu irmão.
+E Yehuda disse a Awnan (Onã), irmão dele: Entra à mulher do teu irmão, e faze dela [tua] mulher de levirato, e levanta descendência para o teu irmão.
 
 [Nota J41-N04](#j41-n04)
 
@@ -51,7 +51,7 @@ E Awnan soube que a descendência não era sua, senão só do seu irmão. E entr
 
 ወይቤ ፡ ይሁዳ ፡ ለትዕማር ፡ መርዓቱ ፡ ንበሪ ፡ ቤተ ፡ አቡኪ ፡ እንዘ ፡ ትመዐስቢ ፡ እስከ ፡ አመ ፡ ይልህቅ ፡ ሴሎም ፡ ወልድየ ፡ ወእሁበኪ ፡ ሎቱ ፡ ብእሲተ ።
 
-E Yehuda disse a Temar, sua nora: Fica na casa do teu pai, vivendo como viúva, até que cresça Selom, meu filho, e dar-te-ei a ele por mulher.
+E Yehuda disse a Temar, sua nora: Fica na casa do teu pai, vivendo como viúva, até que cresça Selom (Selá), meu filho, e dar-te-ei a ele por mulher.
 
 [Nota J41-N06](#j41-n06)
 
@@ -67,7 +67,7 @@ E ele cresceu; e Bedsuel, mulher de Yehuda, não deixou que Selom, seu filho, ca
 
 ወበሳድስ ፡ ዓመቱ ፡ ዐርገ ፡ ይሁዳ ፡ ይቅርጽ ፡ አባግዒሁ ፡ በቴምናታ ። ወነገርዋ ፡ ለትዕማር ፡ ናሁ ፡ ሐሙኪ ፡ የዐርግ ፡ ይቅርጽ ፡ አባግዒሁ ፡ በቴምናታ ።
 
-E no seu sexto ano Yehuda subiu para tosquiar as suas ovelhas em Temnata. E disseram a Temar: Eis que o teu sogro sobe para tosquiar as suas ovelhas em Temnata.
+E no seu sexto ano Yehuda subiu para tosquiar as suas ovelhas em Temnata (Timna). E disseram a Temar: Eis que o teu sogro sobe para tosquiar as suas ovelhas em Temnata.
 
 [Nota J41-N08](#j41-n08)
 
@@ -115,7 +115,7 @@ E Yehuda foi para as suas ovelhas, e ela também foi para a casa do seu pai.
 
 ወፈነወ ፡ ይሁዳ ፡ መሕስአ ፡ በእደ ፡ ኖላዊሁ ፡ አዶላማዊ ፡ ወኀጥአ ፡ ወተስእሎሙ ፡ ለሰብአ ፡ ብሔር ፡ እንዘ ፡ ይብል ፡ አይቴ ፡ ሀለወት ፡ ዘማዊት ፡ እንተ ፡ ዝየ ፡ ወይቤልዎ ፡ አልቦ ፡ ዝየሰ ፡ ዘማዊት ፡ ወአልብነ ፡ ኀቤነ ፡ ዘማዊተ ፡
 
-E Yehuda enviou o cabrito pela mão do seu pastor, o Adolamawi, e ele não [a] achou; e perguntou aos homens do lugar, dizendo: Onde está a fornicadora que [estava] aqui? E disseram-lhe: Não há aqui, porém, fornicadora, e não temos entre nós fornicadora.
+E Yehuda enviou o cabrito pela mão do seu pastor, o Adolamawi (adulamita), e ele não [a] achou; e perguntou aos homens do lugar, dizendo: Onde está a fornicadora que [estava] aqui? E disseram-lhe: Não há aqui, porém, fornicadora, e não temos entre nós fornicadora.
 
 [Nota J41-N14](#j41-n14)
 
@@ -171,7 +171,7 @@ E por isso não foi dada a Selom, e ele não tornou mais a aproximar-se dela.
 
 ወእምዝ ፡ ፀንሰት ፡ ወወለደት ፡ ክልኤተ ፡ ደቀ ፡ ፋሬስሃ ፡ ወዛራሃ ፡ በዓመት ፡ ሳብዕ ፡ ዘዝንቱ ፡ ሱባዔ ፡ ዘዳግም ፡
 
-E depois ela concebeu e deu à luz dois meninos, Fares e Zara, no sétimo ano desta segunda semana.
+E depois ela concebeu e deu à luz dois meninos, Fares (Perez) e Zara, no sétimo ano desta segunda semana.
 
 [Nota J41-N21](#j41-n21)
 

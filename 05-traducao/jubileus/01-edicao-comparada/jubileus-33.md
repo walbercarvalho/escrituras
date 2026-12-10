@@ -179,7 +179,7 @@ E no terceiro ano da sexta semana, Yaaqob estava indo, e todos os seus filhos, e
 
 ወዝንቱ ፡ አስማቲሆሙ ፡ ለውሉደ ፡ ያዕቆብ ፡ በኵሩ ፡ ሮቤል ። ስምዖን ፡ ሌዊ ። ይሁዳ ። ይሳኮር ። ዛብሎን ። ውሉዳ ፡ ለልያ ። ወውሉዳ ፡ ለራሔል ፡ ዮሴፍ ፡ ወብንያም ። ወውሉደ ፡ ባላን ፡ ዳን ፡ ወንፍታሌም ። ወውሉደ ፡ ዘለፋን ፡ ጋድ ፡ ወአሴር ። ወዲና ፡ ወለተ ፡ ልያ ፡ ባሕቲታ ፡ ወለተ ፡ ያዕቆብ ።
 
-E estes [são] os nomes dos filhos de Yaaqob: o seu primogênito, Robel; Semon, Lewi, Yehuda, Yesakor, Zablon, filhos de Leya; e os filhos de Rahel, Yosef e Benyam; e os filhos de Balan, Dan e Neftalem; e os filhos de Zalafan, Gad e Aser; e Dina, filha de Leya, a única filha de Yaaqob.
+E estes [são] os nomes dos filhos de Yaaqob: o seu primogênito, Robel; Semon, Lewi, Yehuda, Yesakor, Zablon, filhos de Leya; e os filhos de Rahel, Yosef e Benyam; e os filhos de Balan, Dan e Neftalem; e os filhos de Zalafan (Zilpa), Gad e Aser; e Dina, filha de Leya, a única filha de Yaaqob.
 
 [Nota J33-N22](#j33-n22)
 

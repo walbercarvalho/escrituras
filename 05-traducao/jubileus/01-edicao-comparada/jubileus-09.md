@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወከፈለ ፡ ካም ፡ ማእከለ ፡ ውሉዱ ፡ ወወፅአ ፡ ቀዳሚ ፡ መክፈልት ፡ ለኵስ ፡ መንገለ ፡ ጽባሕ ፡ ወዐረቢሁ ፡ ለሜጽሬም ፡ ወዐረቢሁ ፡ ሎቱ ፡ ለፉድ ። ወዐረቢሁ ፡ ሎቱ ፡ ለከናአን ፡ ወመንገለ ፡ ዐረቡ ፡ ባሕር ።
 
-E Kam dividiu entre seus filhos; e a primeira parte saiu para Kus, para o oriente; e a oeste dele, para Metsrem; e a oeste dele, para ele, para Fud; e a oeste dele, para ele, para Kanaan; e a oeste dele [está] o mar.
+E Kam dividiu entre seus filhos; e a primeira parte saiu para Kus, para o oriente; e a oeste dele, para Metsrem (Mizraim); e a oeste dele, para ele, para Fud; e a oeste dele, para ele, para Kanaan; e a oeste dele [está] o mar.
 
 [Nota J09-N01](#j09-n01)
 
@@ -19,7 +19,7 @@ E Kam dividiu entre seus filhos; e a primeira parte saiu para Kus, para o orient
 
 ወሴምኒ ፡ ከፈለ ፡ ውእቱሂ ፡ ማእከለ ፡ ውሉዱ ፡ ወወፅአ ፡ መክፈልት ፡ ቀዳሚ ፡ ለኤላም ፡ ወለውሉዱ ፡ መንገለ ፡ ጽባሑ ፡ ለጢግሪስ ፡ ፈለግ ፡ እስከ ፡ ሶበ ፡ ይቀርብ ፡ መንገለ ፡ ጽባሐ ፡ ኵላ ፡ ምድረ ፡ እንደኬ ፡ ወበኤርትራ ፡ በእዴሁ ፡ ወማያተ ፡ ዴዳን ፡ ወኵሉ ፡ አድባር ፡ ዘምብሪ ፡ ወኤላ ፡ ወኵሉ ፡ ምድረ ፡ ሱሳን ፡ ወኵሉ ፡ ዘበእደ ፡ ፈርናክ ፡ እስከ ፡ ባሕረ ፡ ኤርትራ ፡ ወእስከ ፡ ጢና ፡ ፈለግ ፡
 
-E Sem também, ele também dividiu entre seus filhos; e a primeira parte saiu para Elam e para seus filhos, a leste do rio Tigris, até chegar ao oriente de toda a terra de Endake, e em Ertra, na sua borda, e as águas de Dedan, e todos os montes de Mebri e Ela, e toda a terra de Susan, e tudo o que [está] junto a Farnak, até o mar Ertra e até o rio Tina.
+E Sem também, ele também dividiu entre seus filhos; e a primeira parte saiu para Elam e para seus filhos, a leste do rio Tigris (Tigre), até chegar ao oriente de toda a terra de Endake, e em Ertra, na sua borda, e as águas de Dedan (Dedã), e todos os montes de Mebri e Ela, e toda a terra de Susan, e tudo o que [está] junto a Farnak, até o mar Ertra e até o rio Tina.
 
 [Nota J09-N02](#j09-n02)
 
@@ -27,7 +27,7 @@ E Sem também, ele também dividiu entre seus filhos; e a primeira parte saiu pa
 
 ወለአሱርኒ ፡ ወፅአ ፡ መክፈልት ፡ ካልእ ፡ ኵላ ፡ ምድረ ፡ አሱር ፡ ወነነዌ ፡ ወሲናአር ፡ ወሰክ ፡ እስከ ፡ ቅሩበ ፡ እንደኬ ፡ ወየዐርግ ፡ ወደፋ ፡ ፈለግ ፡
 
-E para Asur também saiu a segunda parte: toda a terra de Asur e Nanawe e Sinaar e Sak, até perto de Endake; e sobe, e o rio Dafa[?].
+E para Asur também saiu a segunda parte: toda a terra de Asur e Nanawe (Nínive) e Sinaar (Sinear) e Sak, até perto de Endake; e sobe, e o rio Dafa[?].
 
 [Nota J09-N03](#j09-n03)
 
@@ -35,7 +35,7 @@ E para Asur também saiu a segunda parte: toda a terra de Asur e Nanawe e Sinaar
 
 ወለአርፋክስድ ፡ ወፅአ ፡ መክፈልት ፡ ሣልስ ፡ ኵላ ፡ ምድረ ፡ ዘደወለ ፡ ከላዴዎን ፡ መንገለ ፡ ጽባሑ ፡ ለኤውፍራጢስ ፡ ዘቅሩብ ፡ ለባሕረ ፡ ኤርትራ ፡ ወኵሉ ፡ ማያተ ፡ ገዳም ፡ እስከ ፡ ቅሩብ ፡ ውስተ ፡ ልሳነ ፡ ባሕር ፡ እንተ ፡ ትኔጽር ፡ መንገለ ፡ ግብጽ ፡ ኵላ ፡ ምድረ ፡ ሊባኖስ ፡ ወሳኒር ፡ ወአማና ፡ እስከ ፡ ቅሩበ ፡ ኤውፍራጢስ ።
 
-E para Arfaksed saiu a terceira parte: toda a terra da região de Kaladewon, a leste do Ewfratis, que [é] perto do mar Ertra, e todas as águas do deserto, até perto da língua do mar que olha para Gebts, toda a terra de Libanos e Sanir e Amana, até perto do Ewfratis.
+E para Arfaksed saiu a terceira parte: toda a terra da região de Kaladewon (Caldeia), a leste do Ewfratis (Eufrates), que [é] perto do mar Ertra, e todas as águas do deserto, até perto da língua do mar que olha para Gebts, toda a terra de Libanos e Sanir e Amana, até perto do Ewfratis.
 
 [Nota J09-N04](#j09-n04)
 
@@ -43,7 +43,7 @@ E para Arfaksed saiu a terceira parte: toda a terra da região de Kaladewon, a l
 
 ወለአራም ፡ ወፅአ ፡ መክፈልት ፡ ራብዕ ፡ ኵላ ፡ ምድረ ፡ ሜስጴጦምያ ፡ ማእከለ ፡ ጢግሪስ ፡ ወኤፍራጢስ ፡ መንገለ ፡ ደቡበ ፡ ከለዳውያን ፡ እስከ ፡ ቅሩበ ፡ ደብረ ፡ አሱር ፡ ወምድረ ፡ አራራ ።
 
-E para Aram saiu a quarta parte: toda a terra de Mespetomya, entre o Tigris e o Efratis, ao norte dos Kaladawyan, até perto do monte Asur e da terra de Arara.
+E para Aram saiu a quarta parte: toda a terra de Mespetomya (Mesopotâmia), entre o Tigris e o Efratis (Eufrates), ao norte dos Kaladawyan (caldeus), até perto do monte Asur e da terra de Arara.
 
 [Nota J09-N05](#j09-n05)
 
@@ -67,7 +67,7 @@ E Yafet, ele também, dividiu a terra como herança entre seus filhos.
 
 ወወፅአ ፡ መክፈልት ፡ ቀዳሚ ፡ ለጎሜር ፡ መንገለ ፡ ጽባሕ ፡ እምገጸ ፡ ደቡብ ፡ እስከ ፡ ጢና ፡ ፈለግ ። ወበደቡቡ ፡ ለመጎግ ፡ ወፅአ ፡ ኵሉ ፡ ውሣጥያቲሁ ፡ ለደቡብ ፡ እስከ ፡ ይቀርብ ፡ መንገለ ፡ ባሕረ ፡ ሚአት ፡
 
-E a primeira parte saiu para Gomer, para o oriente, a partir da face do norte, até o rio Tina. E ao norte dele saíram para Magog todas as partes interiores do norte, até chegar ao mar Miat.
+E a primeira parte saiu para Gomer, para o oriente, a partir da face do norte, até o rio Tina. E ao norte dele saíram para Magog (Magogue) todas as partes interiores do norte, até chegar ao mar Miat.
 
 [Nota J09-N08](#j09-n08)
 
@@ -83,7 +83,7 @@ E para Maday saiu uma parte, para que tomasse a partir do ocidente dos seus dois
 
 ወለኢዮእዋን ፡ ወፅአ ፡ መክፈልት ፡ ራብዕ ፡ ኵሉ ፡ ደሴት ፡ ወደሰያት ፡ ዘመንገለ ፡ እደ ፡ ሉድ ።
 
-E para Iyoewan saiu a quarta parte: toda ilha, e as ilhas que [estão] para o lado de Lud.
+E para Iyoewan (Javã) saiu a quarta parte: toda ilha, e as ilhas que [estão] para o lado de Lud.
 
 [Nota J09-N10](#j09-n10)
 
@@ -91,7 +91,7 @@ E para Iyoewan saiu a quarta parte: toda ilha, e as ilhas que [estão] para o la
 
 ወለቶቤልሂ ፡ ወፅአ ፡ መክፈልት ፡ ኃምስ ፡ ማእከለ ፡ ልሳን ፡ እንተ ፡ ትቀርብ ፡ መንገለ ፡ እደ ፡ መክፈልተ ፡ ሉድ ፡ እስከ ፡ ልሳን ፡ ካልእት ፡ ወማዕዶታ ፡ ለልሳን ፡ ካልእት ፡ ውስተ ፡ ልሳን ፡ ሣልስት ።
 
-E para Tobel também saiu a quinta parte: o meio da língua que chega ao lado da parte de Lud, até a segunda língua, e o além da segunda língua, até a terceira língua.
+E para Tobel (Tubal) também saiu a quinta parte: o meio da língua que chega ao lado da parte de Lud, até a segunda língua, e o além da segunda língua, até a terceira língua.
 
 [Nota J09-N11](#j09-n11)
 

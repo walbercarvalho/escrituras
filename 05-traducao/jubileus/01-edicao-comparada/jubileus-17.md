@@ -75,7 +75,7 @@ E Abreham levantou-se cedo de manhã, e tomou pães e um odre de água, e pôs[-
 
 ወሖረት ፡ ወታንጌጊ ፡ በገዳመ ፡ ቤርሳቦ ፡ ወተፈጸመ ፡ ማይ ፡ እምዝቅ ፡ ወጸምአ ፡ ሕፃን ፡ ወስእነ ፡ ሐዊረ ፡ ወወድቀ ።
 
-E ela foi e andava errante no deserto de Bersabo; e a água do odre acabou, e o menino teve sede, e não pôde andar, e caiu.
+E ela foi e andava errante no deserto de Bersabo (Berseba); e a água do odre acabou, e o menino teve sede, e não pôde andar, e caiu.
 
 [Nota J17-N09](#j17-n09)
 
@@ -99,7 +99,7 @@ E disse-lhe um anjo de Amlak, um dos santos: Por que choras, tu, Agar? Levantand
 
 ወከሠተት ፡ አዕይንቲሃ ፡ ወርእየት ፡ ዐዘቅተ ፡ ማይ ፡ ወሖረት ፡ ወመልአት ፡ ዝቃ ፡ ማየ ፡ ወአስተየት ፡ ሕፃና ። ወተንሥአት ፡ ወሖረት ፡ መንገለ ፡ በድወ ፡ ፍራም ።
 
-E ela abriu os seus olhos e viu um poço de água; e foi, e encheu de água o seu odre e deu de beber ao seu menino. E levantou-se e foi em direção ao deserto de Feram.
+E ela abriu os seus olhos e viu um poço de água; e foi, e encheu de água o seu odre e deu de beber ao seu menino. E levantou-se e foi em direção ao deserto de Feram (Parã).
 
 [Nota J17-N12](#j17-n12)
 
@@ -115,7 +115,7 @@ E o menino cresceu e tornou-se atirador, e Egziabher estava com ele. E a mãe de
 
 ወወለደት ፡ ሎቱ ፡ ወልደ ፡ ወጸውዐ ፡ ስሞ ፡ ናቤዎት ፡ እስመ ፡ ትቤ ፡ ቅሩብ ፡ እግዚአብሔር ፡ ሊተ ፡ ሶበ ፡ ጸዋዕክዎ ፡
 
-E ela lhe deu à luz um filho, e ele chamou o seu nome Nabewot, pois ela disse: Perto [está] Egziabher de mim quando o chamei.
+E ela lhe deu à luz um filho, e ele chamou o seu nome Nabewot (Nebaiote), pois ela disse: Perto [está] Egziabher de mim quando o chamei.
 
 [Nota J17-N14](#j17-n14)
 

@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወበዕሥራ ፡ ወተስዐቱ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ቀዳሚ ፡ በቀዳሚሁ ፡ ነሥአ ፡ ሎቱ ፡ አርፋክስድ ፡ ብእሲተ ፡ ወስማ ፡ ራሱእያ ፡ ወለተ ፡ ሱሰን ፡ ወለተ ፡ ኤላም ፡ ሎቱ ፡ ብእሲተ ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በዓመት ፡ ሣልስ ፡ ዘሱባዔ ፡ ዝንቱ ፡ ወጸውዐ ፡ ስሞ ፡ ቃይናም ።
 
-E no vigésimo nono jubileu, na primeira semana, no seu início, Arfaksed tomou para si uma mulher, e o nome dela [era] Rasueya, filha de Susan, filha de Elam, para ele como mulher. E ela lhe deu à luz um filho no terceiro ano desta semana, e ele chamou o nome dele Qaynam.
+E no vigésimo nono jubileu, na primeira semana, no seu início, Arfaksed tomou para si uma mulher, e o nome dela [era] Rasueya, filha de Susan, filha de Elam, para ele como mulher. E ela lhe deu à luz um filho no terceiro ano desta semana, e ele chamou o nome dele Qaynam (Cainã).
 
 [Nota J08-N01](#j08-n01)
 
@@ -43,7 +43,7 @@ E escreveu, e não falou a respeito dele, pois temia contar a Noh a respeito del
 
 ወአመ ፡ ሠላሳ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ካልእ ፡ በቀዳሚ ፡ ዓመቱ ፡ ነሥአ ፡ ሎቱ ፡ ብእሲተ ፡ ወስማ ፡ ሜልካ ፡ ወለተ ፡ አበዳይ ፡ ወልደ ፡ ያፌት ። ወበዓመት ፡ ራብዑ ፡ ሎቱ ፡ ወለደ ፡ ወልደ ፡ ወጸውዐ ፡ ስሞ ፡ ሳላ ፡ እስመ ፡ ይቤ ፡ ተፈንዎ ፡ ተፈነውኩ ።
 
-E no trigésimo jubileu, na segunda semana, no seu primeiro ano, tomou para si uma mulher, e o nome dela [era] Melka, filha de Abaday, filho de Yafet. E no seu quarto ano gerou para si um filho, e chamou o nome dele Sala, pois disse: Enviado, fui enviado.
+E no trigésimo jubileu, na segunda semana, no seu primeiro ano, tomou para si uma mulher, e o nome dela [era] Melka, filha de Abaday, filho de Yafet. E no seu quarto ano gerou para si um filho, e chamou o nome dele Sala (Salá), pois disse: Enviado, fui enviado.
 
 [Nota J08-N05](#j08-n05)
 
@@ -59,7 +59,7 @@ E no quarto ano nasceu. E Sala cresceu e tomou para si uma mulher, e o nome dela
 
 ወለደት ፡ ሎቱ ፡ ወልደ ፡ በኃምስ ፡ ዓመቱ ፡ ወጸውዐ ፡ ስሞ ፡ ኤቤር ። ወነሥአ ፡ ሎቱ ፡ ብእሲተ ፡ ወስማ ፡ አዙራድ ፡ ወለተ ፡ ኔብሮድ ። በሠላሳ ፡ ወክልኤቱ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ሳብዕ ፡ በሣልስ ፡ ዓመቱ ፡
 
-ela lhe deu à luz um filho, no seu quinto ano, e ele chamou o nome dele Eber. E tomou para si uma mulher, e o nome dela [era] Azurad, filha de Nebrod. No trigésimo segundo jubileu, na sétima semana, no seu terceiro ano,
+ela lhe deu à luz um filho, no seu quinto ano, e ele chamou o nome dele Eber (Héber). E tomou para si uma mulher, e o nome dela [era] Azurad, filha de Nebrod. No trigésimo segundo jubileu, na sétima semana, no seu terceiro ano,
 
 [Nota J08-N07](#j08-n07)
 
@@ -67,7 +67,7 @@ ela lhe deu à luz um filho, no seu quinto ano, e ele chamou o nome dele Eber. E
 
 ወበሳድስ ፡ ዓመት ፡ ወለደት ፡ ሎቱ ፡ ወልደ ፡ ወጸውዐ ፡ ስሞ ፡ ፋሌክ ። እስመ ፡ በመዋዕል ፡ ዘተወልደ ፡ አኀዙ ፡ ደቂቀ ፡ ኖኅ ፡ ይትካፈሉ ፡ ሎሙ ፡ ምድረ ፡ ወበእንተዝ ፡ ጸውዐ ፡ ስሞ ፡ ፋሌክ ፡
 
-e no sexto ano, ela lhe deu à luz um filho, e ele chamou o nome dele Falek; pois nos dias em que nasceu, os filhos de Noh começaram a dividir entre si a terra; e por isso chamou o nome dele Falek.
+e no sexto ano, ela lhe deu à luz um filho, e ele chamou o nome dele Falek (Pelegue); pois nos dias em que nasceu, os filhos de Noh começaram a dividir entre si a terra; e por isso chamou o nome dele Falek.
 
 [Nota J08-N08](#j08-n08)
 
@@ -123,7 +123,7 @@ E a parte dele vai para o grande mar, e vai reto até chegar ao ocidente da lín
 
 ወትገምጽ ፡ እምህየ ፡ መንገለ ፡ ሰሜን ፡ መንገለ ፡ አፉሃ ፡ ለባሕር ፡ ዐቢይ ፡ ውስተ ፡ ከናፍረ ፡ ማያት ። ወተሐውር ፡ መንገለ ፡ ዐረበ ፡ ዐፍራ ፡ ወተሐውር ፡ እስከ ፡ ትቀርብ ፡ ኀበ ፡ ማየ ፡ ግዮን ፡ ፈለግ ። ወመንገለ ፡ ሰሜኑ ፡ ለማየ ፡ ግዮን ፡ መንገለ ፡ ድንጋጉ ፡ ለዝ ፡ ፈለግ ።
 
-E inclina-se dali para o sul, para a boca do grande mar, nas margens das águas; e vai para o ocidente de Afra, e vai até chegar à água do rio Geyon; e para o sul da água do Geyon, para a ribanceira deste rio.
+E inclina-se dali para o sul, para a boca do grande mar, nas margens das águas; e vai para o ocidente de Afra, e vai até chegar à água do rio Geyon (Giom); e para o sul da água do Geyon, para a ribanceira deste rio.
 
 [Nota J08-N15](#j08-n15)
 
@@ -171,7 +171,7 @@ E bendisse o Amlak dos deuses, que pusera na sua boca a palavra de Egziabher, e 
 
 ወአእመረ ፡ ከመ ፡ መክፈልተ ፡ በረከት ፡ ወቡሩክ ፡ በጽሐ ፡ ለሴም ፡ ወለውሉዱ ፡ ለትውልድ ፡ ዘለዓለም ፡ ኵላ ፡ ምድረ ፡ ኤዶም ፡ ወኵላ ፡ ምድረ ፡ ባሕረ ፡ ኤርትራ ፡ ወኵላ ፡ ምድረ ፡ ጽባሕ ፡ ወእንደኬ ፡ ወበኤርትራ ፡ ወአድባሪሁ ፡ ወኵላ ፡ ምድረ ፡ ባሳ ፡ ወኵላ ፡ ምድረ ፡ ሊባኖስ ፡ ወደሰያተ ፡ ክብቱር ። ወኵሎ ፡ ደብረ ፡ ሳኒር ፡ ወአማና ፡ ወደብረ ፡ አሱር ፡ ዘደቡብ ፡ ወኵላ ፡ ምድረ ፡ ኤላም ፡ አሱር ፡ ወባቤል ፡ ወሱሳን ፡ ወማዕዳይ ፡ ወኵላ ፡ አድባረ ፡ አራራት ፡ ወኵሎ ፡ ማዕዶተ ፡ ባሕር ፡ ዘማዕዶተ ፡ ደብረ ፡ አሱር ፡ ዘመንገለ ፡ ደቡብ ፡ ምድር ፡ ቡርክት ፡ ወስፍሕት ፡ ወኵሉ ፡ ውስቴታ ፡ ጥቀ ፡ ሠናይት ።
 
-E soube que uma parte de bênção e abençoada chegou a Sem e a seus filhos, para as gerações da eternidade: toda a terra de Edom, e toda a terra do mar Ertra, e toda a terra do oriente, e Endake, e em Ertra e seus montes, e toda a terra de Basa, e toda a terra de Libanos e as ilhas de Kebtur, e todo o monte Sanir e Amana, e o monte Asur do norte, e toda a terra de Elam, Asur e Babel e Susan e Maday, e todos os montes de Ararat, e todo o além-mar que [está] além do monte Asur, para o norte; terra abençoada e larga, e tudo nela muito bom.
+E soube que uma parte de bênção e abençoada chegou a Sem e a seus filhos, para as gerações da eternidade: toda a terra de Edom, e toda a terra do mar Ertra (Eritreu), e toda a terra do oriente, e Endake (Índia), e em Ertra e seus montes, e toda a terra de Basa, e toda a terra de Libanos (Líbano) e as ilhas de Kebtur, e todo o monte Sanir e Amana, e o monte Asur do norte, e toda a terra de Elam, Asur e Babel e Susan e Maday, e todos os montes de Ararat, e todo o além-mar que [está] além do monte Asur, para o norte; terra abençoada e larga, e tudo nela muito bom.
 
 [Nota J08-N21](#j08-n21)
 
@@ -203,7 +203,7 @@ E esta [é] a terra que saiu para Kam como parte, que ele possuirá para sempre,
 
 ወለያፌት ፡ ወፅአ ፡ መክፈልት ፡ ሣልስ ፡ ማዕዶተ ፡ ጢና ፡ ፈለግ ፡ መንገለ ፡ ደቡባቲሁ ፡ ለሙፃአ ፡ ማያቲሁ ፡ ወየሐውር ፡ መንገለ ፡ ጽባሕ ፡ ደቡብ ፡ ኵሎ ፡ ደወለ ፡ ጎግ ፡ ወኵሎ ፡ ጽባሓቲሆሙ ፡
 
-E para Yafet saiu a terceira parte, além do rio Tina, para os nortes da saída das suas águas; e vai para o nordeste, [por] toda a região de Gog e todos os orientes deles.
+E para Yafet saiu a terceira parte, além do rio Tina, para os nortes da saída das suas águas; e vai para o nordeste, [por] toda a região de Gog (Gogue) e todos os orientes deles.
 
 [Nota J08-N25](#j08-n25)
 

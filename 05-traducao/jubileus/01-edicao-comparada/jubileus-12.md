@@ -75,7 +75,7 @@ E disse esta palavra a seus dois irmãos, e eles se iraram contra ele; e ele se 
 
 ወበአርብዓ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ካልእ ፡ በሳብዕ ፡ ዓመቱ ፡ ሎቱ ፡ ነሥአ ፡ ሎቱ ፡ አብራም ፡ ብእሲተ ፡ ወስማ ፡ ሶራ ፡ ወለተ ፡ አቡሁ ፡ ወኮነቶ ፡ ሎቱ ፡ ብእሲተ ።
 
-E no quadragésimo jubileu, na segunda semana, no seu sétimo ano, Abram tomou para si uma mulher, e o nome dela [era] Sora, filha de seu pai; e ela foi para ele mulher.
+E no quadragésimo jubileu, na segunda semana, no seu sétimo ano, Abram tomou para si uma mulher, e o nome dela [era] Sora (Sarai), filha de seu pai; e ela foi para ele mulher.
 
 [Nota J12-N09](#j12-n09)
 
@@ -83,7 +83,7 @@ E no quadragésimo jubileu, na segunda semana, no seu sétimo ano, Abram tomou p
 
 ወአራን ፡ እኁሁ ፡ ነሥአ ፡ ሎቱ ፡ በዓመት ፡ ሣልስ ፡ ዘሱባዔ ፡ ሣልስ ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በዓመት ፡ ሳብዕ ፡ ዘሱባዔ ፡ ዝንቱ ፡ ወጸውዐ ፡ ስሞ ፡ ሎጥ ።
 
-E Aran, seu irmão, tomou [mulher] para si no terceiro ano da terceira semana; e ela lhe deu à luz um filho no sétimo ano desta semana, e chamou o nome dele Lot.
+E Aran (Harã), seu irmão, tomou [mulher] para si no terceiro ano da terceira semana; e ela lhe deu à luz um filho no sétimo ano desta semana, e chamou o nome dele Lot (Ló).
 
 [Nota J12-N10](#j12-n10)
 
@@ -123,7 +123,7 @@ E Aran lançou-se para salvá-los, e o fogo ardeu sobre ele, e ele se queimou no
 
 ወወፅአ ፡ ታራ ፡ እምነ ፡ ኡር ፡ ዘከለዳዊያን ፡ ውእቱ ፡ ወውሉዱ ፡ ከመ ፡ ይምጽኡ ፡ ውስተ ፡ ምድረ ፡ ሊባኖስ ፡ ወውስተ ፡ ምድረ ፡ ከናአን ፡ ወኀደረ ፡ ውስተ ፡ ካራን ። ወኀደረ ፡ አብራም ፡ ምስለ ፡ አቡሁ ፡ ውስተ ፡ ካራን ፡ ክልኤ ፡ ሱባዔ ፡ ዓመታተ ።
 
-E Tara saiu de Ur dos Kaladawiyan, ele e seus filhos, para virem à terra de Libanos e à terra de Kanaan; e habitou em Karan. E Abram habitou com seu pai em Karan duas semanas de anos.
+E Tara saiu de Ur dos Kaladawiyan, ele e seus filhos, para virem à terra de Libanos e à terra de Kanaan; e habitou em Karan (Harã). E Abram habitou com seu pai em Karan duas semanas de anos.
 
 [Nota J12-N15](#j12-n15)
 

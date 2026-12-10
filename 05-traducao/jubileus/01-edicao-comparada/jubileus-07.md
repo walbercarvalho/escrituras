@@ -83,7 +83,7 @@ E Sem tomou uma veste, e levantou-se, ele e Yafet, e puseram a veste sobre os om
 
 ወነቅሀ ፡ ኖኅ ፡ እምንዋሙ ፡ ወአእመረ ፡ ኵሎ ፡ ዘገብረ ፡ ላዕሌሁ ፡ ወልዱ ፡ ዘይንእስ ፡ ወረገሞ ፡ ለወልዱ ፡ ወይቤ ፡ ርጉም ፡ ከናአን ፡ ቅኑየ ፡ ገብረ ፡ ይኩን ፡ ለአኃዊሁ ።
 
-E Noh despertou de seu sono e soube tudo o que lhe fizera seu filho mais novo. E amaldiçoou seu filho e disse: Maldito Kanaan; servo submetido seja para seus irmãos.
+E Noh despertou de seu sono e soube tudo o que lhe fizera seu filho mais novo. E amaldiçoou seu filho e disse: Maldito Kanaan (Canaã); servo submetido seja para seus irmãos.
 
 [Nota J07-N10](#j07-n10)
 
@@ -107,7 +107,7 @@ Alargue Egziabher a Yafet, e habite Egziabher na morada de Sem; e seja Kanaan se
 
 ወአእመረ ፡ ካም ፡ ከመ ፡ ረገሞ ፡ አቡሁ ፡ ለወልዱ ፡ ዘይንእስ ፡ ወሕሡም ፡ ሎቱ ፡ እስመ ፡ ረገሞ ፡ ለወልዱ ። ወተፈልጠ ፡ እምአቡሁ ፡ ውእቱ ፡ ወውሉዱ ፡ ምስሌሁ ፡ ኵስ ፡ ወምስጥሬም ፡ ወፉድ ፡ ወከናአን ፡
 
-E Kam soube que seu pai amaldiçoara seu filho mais novo, e foi penoso para ele, porque amaldiçoara seu filho. E separou-se de seu pai, ele e seus filhos com ele: Kus e Mesterem e Fud e Kanaan.
+E Kam soube que seu pai amaldiçoara seu filho mais novo, e foi penoso para ele, porque amaldiçoara seu filho. E separou-se de seu pai, ele e seus filhos com ele: Kus (Cuxe) e Mesterem (Mizraim) e Fud (Pute) e Kanaan.
 
 [Nota J07-N13](#j07-n13)
 
@@ -147,7 +147,7 @@ Eis estas três cidades, perto do monte Lubar: Sedeqatelbab diante da face do mo
 
 ወእሉ ፡ ውሉደ ፡ ሴም ፡ ኤላም ፡ ወአሱር ፡ ወአርፋክስድ ። ዝንቱ ፡ ትውልድ ፡ እምድኅረ ፡ ክልኤ ፡ ዓም ፡ ዘአይኅ ፡ አራም ፡ ወሉድ ፡
 
-E estes [são] os filhos de Sem: Elam e Asur e Arfaksed. Esta [é] a geração[?] depois de dois anos do dilúvio; Aram e Lud.
+E estes [são] os filhos de Sem: Elam (Elão) e Asur (Assur) e Arfaksed (Arfaxade). Esta [é] a geração[?] depois de dois anos do dilúvio; Aram (Arã) e Lud (Lude).
 
 [Nota J07-N18](#j07-n18)
 
@@ -155,7 +155,7 @@ E estes [são] os filhos de Sem: Elam e Asur e Arfaksed. Esta [é] a geração[?
 
 ውሉደ ፡ ያፌት ፡ ጎሜር ፡ ወማጉግ ፡ ወማዳይ ፡ ወኢዩአያቶቤል ፡ ምስክ ፡ ወቲራስ ፡ እሉ ፡ ውሉደ ፡ ኖኅ ።
 
-Os filhos de Yafet: Gomer e Magug e Maday e Iyuayatobel[?], Mesek e Tiras. Estes [são] os filhos de Noh.
+Os filhos de Yafet: Gomer (Gômer) e Magug (Magogue) e Maday (Madai) e Iyuayatobel[?], Mesek (Meseque) e Tiras (Tirás). Estes [são] os filhos de Noh.
 
 [Nota J07-N19](#j07-n19)
 

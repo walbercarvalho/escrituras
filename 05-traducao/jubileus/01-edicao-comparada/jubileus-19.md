@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወበዓመት ፡ አሐዱ ፡ ዘሱባዔ ፡ ቀዳሚ ፡ በዘ ፡ አርብዓ ፡ ወክልኤቱ ፡ ኢዮቤልዉ ፡ ተመይጠ ፡ አብርሃም ፡ ወኀደረ ፡ አንጸረ ፡ ኬብሮን ፡ ዛቲ ፡ ይእቲ ፡ ቀሪያታርባቅ ፡ ክልኤ ፡ ሱባዔ ፡ ዓመት ።
 
-E no primeiro ano da primeira semana do quadragésimo segundo jubileu, Abreham voltou e habitou defronte de Kebron, esta é Qariyatarbaq, duas semanas de anos.
+E no primeiro ano da primeira semana do quadragésimo segundo jubileu, Abreham voltou e habitou defronte de Kebron, esta é Qariyatarbaq (Quiriate-Arba), duas semanas de anos.
 
 [Nota J19-N01](#j19-n01)
 
@@ -35,7 +35,7 @@ E Abreham foi para chorá-la e sepultá-la. E nós o provávamos, [para ver] se 
 
 እስመ ፡ በትዕግሥተ ፡ መንፈስ ፡ ተናገረ ፡ ምስለ ፡ ውሉደ ፡ ኬጥ ፡ ከመ ፡ የሀብዎ ፡ መካነ ፡ ከመ ፡ ይቅበር ፡ በድኖ ፡ ውስቴቱ ።
 
-Pois com paciência de espírito falou com os filhos de Ket, para que lhe dessem um lugar para sepultar nele o seu morto.
+Pois com paciência de espírito falou com os filhos de Ket (Hete), para que lhe dessem um lugar para sepultar nele o seu morto.
 
 [Nota J19-N04](#j19-n04)
 
@@ -43,7 +43,7 @@ Pois com paciência de espírito falou com os filhos de Ket, para que lhe dessem
 
 ወእግዚአብሔር ፡ ወሀቦ ፡ ሞገሰ ፡ ሎቱ ፡ በቅድመ ፡ ኵሎሙ ፡ እለ ፡ ይሬእይዎ ። ወአስተብቍዐ ፡ በየውሀት ፡ እምኀበ ፡ ውሉደ ፡ ኬጥ ፡ ወወሀብዎ ፡ ምድረ ፡ በዐት ፡ ዘካዕበት ፡ ዘአንጸረ ፡ መምብራም ፡ እንተ ፡ ይእቲ ፡ ኬብሮን ፡ በአርብዓ ፡ ብሩር ፡
 
-E Egziabher lhe deu graça diante de todos os que o viam. E pediu com mansidão aos filhos de Ket, e deram-lhe a terra da caverna dupla, que [está] defronte de Mambram, que é Kebron, por quarenta [peças de] prata.
+E Egziabher lhe deu graça diante de todos os que o viam. E pediu com mansidão aos filhos de Ket, e deram-lhe a terra da caverna dupla, que [está] defronte de Mambram (Manre), que é Kebron, por quarenta [peças de] prata.
 
 [Nota J19-N05](#j19-n05)
 
@@ -83,7 +83,7 @@ E não disse palavra a respeito da palavra da terra, que Egziabher dissera que l
 
 ወበዓመት ፡ ራብዕ ፡ ሎቱ ፡ ነሥአ ፡ ለይስሐቅ ፡ ወልዱ ፡ ብእሲተ ፡ ወስማ ፡ ርብቃ ፡ ወለተ ፡ ባቱኤል ፡ ወልደ ፡ ናኮር ፡ እኅወ ፡ አብርሃም ፡ እኅተ ፡ ላባ ፡ ወባቱኤል ፡ ወለዶሙ ፡ ለባቱኤላዊያን ፡ ወልደ ፡ ሜልከ ፡ ዘብእሲተ ፡ ናኮር ፡ እኅወ ፡ አብርሃም ።
 
-E no quarto ano dela tomou para Yeshaq, seu filho, uma mulher, e o nome dela [era] Rebqa, filha de Batuel, filho de Nakor, irmão de Abreham; irmã de Laba; e Batuel gerou-os, aos batuelawiyan[?]; filho de Melka, a mulher de Nakor, irmão de Abreham.
+E no quarto ano dela tomou para Yeshaq, seu filho, uma mulher, e o nome dela [era] Rebqa (Rebeca), filha de Batuel (Betuel), filho de Nakor, irmão de Abreham; irmã de Laba (Labão); e Batuel gerou-os, aos batuelawiyan[?]; filho de Melka (Milca), a mulher de Nakor, irmão de Abreham.
 
 [Nota J19-N10](#j19-n10)
 
@@ -91,7 +91,7 @@ E no quarto ano dela tomou para Yeshaq, seu filho, uma mulher, e o nome dela [er
 
 ወአብርሃም ፡ ነሥአ ፡ ሎቱ ፡ ሣልስተ ፡ ብእሲተ ፡ ወስማ ፡ ኬጡራ ፡ እምነ ፡ ውሉደ ፡ ልደ ፡ ቤቱ ፡ አመ ፡ ሞተት ፡ አጋር ፡ እምቅድመ ፡ ሳራ ፡
 
-E Abreham tomou para si uma terceira mulher, e o nome dela [era] Ketura, dentre os filhos dos nascidos da sua casa, quando Agar morreu, antes de Sara.
+E Abreham tomou para si uma terceira mulher, e o nome dela [era] Ketura (Quetura), dentre os filhos dos nascidos da sua casa, quando Agar morreu, antes de Sara.
 
 [Nota J19-N11](#j19-n11)
 
@@ -99,7 +99,7 @@ E Abreham tomou para si uma terceira mulher, e o nome dela [era] Ketura, dentre 
 
 ወወለደት ፡ ሎቱ ፡ ውሉደ ፡ ስድስተ ፡ ዘንበሪሃ ፡ ወያክስንሃ ፡ ወማዳይሃ ፡ ወማዳንሃ ፡ ወኢያዝቦቅሃ ፡ ወሴሂያሃ ፡ በክልኤ ፡ ሱባዔ ፡ ዓመት ።
 
-E ela lhe deu à luz seis filhos: Zanbari, e Yaksen, e Maday, e Madan, e Iyazboq, e Sehiya, em duas semanas de anos.
+E ela lhe deu à luz seis filhos: Zanbari (Zinrã), e Yaksen (Jocsã), e Maday, e Madan (Midiã), e Iyazboq (Isbaque), e Sehiya (Suá), em duas semanas de anos.
 
 [Nota J19-N12](#j19-n12)
 

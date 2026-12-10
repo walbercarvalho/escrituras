@@ -27,7 +27,7 @@ E Yaaqob madrugou de manhã, no dia catorze deste mês, e deu o dízimo de tudo 
 
 ወበውእቶን ፡ መዋዕል ፡ ፀንሰት ፡ ይእቲ ፡ ራሔል ፡ ብንያምሃ ፡ ወልዳ ፡ ወኆለቈ ፡ እምኔሁ ፡ ያዕቆብ ፡ ወልዶ ። ወዐርገ ፡ ወወረደ ፡ ላዕሌሁ ፡ ለሌዊ ፡ በመክፈልተ ፡ እግዚአብሔር ፡ ወአልበሶ ፡ አቡሁ ፡ አልባሰ ፡ ክህነት ፡ ወመልአ ፡ እደዊሁ ።
 
-E naqueles dias Rahel concebeu Benyam, seu filho; e Yaaqob contou a partir dele o seu filho, e subiu e desceu sobre ele, sobre Lewi[?], na porção de Egziabher; e seu pai vestiu-o com as vestes do sacerdócio e encheu as suas mãos.
+E naqueles dias Rahel concebeu Benyam (Benjamim), seu filho; e Yaaqob contou a partir dele o seu filho, e subiu e desceu sobre ele, sobre Lewi[?], na porção de Egziabher; e seu pai vestiu-o com as vestes do sacerdócio e encheu as suas mãos.
 
 [Nota J32-N03](#j32-n03)
 
@@ -219,7 +219,7 @@ E subiu de junto dele. E acordou do seu sono e lembrou-se de tudo o que lera e v
 
 ወገብረ ፡ በህየ ፡ ዓዲ ፡ ዕለተ ፡ አሐተ ፡ ወሦዐ ፡ ባቲ ፡ በከመ ፡ ኵሉ ፡ ዘይሠውዕ ፡ በመዋዕለ ፡ ቀዳሚያት ፡ ወጸውዐ ፡ ስማ ፡ ቶሳከ ፡ እስመ ፡ ተወሰከት ፡ ይእቲ ፡ ዕለት ፡ ወለቀዳሚያት ፡ ጸውዖን ፡ በዓለ ።
 
-E fez ali ainda um dia, e sacrificou nele conforme tudo o que sacrificava nos dias anteriores; e chamou o seu nome Tosaka, pois aquele dia foi acrescentado; e aos anteriores chamou festa.
+E fez ali ainda um dia, e sacrificou nele conforme tudo o que sacrificava nos dias anteriores; e chamou o seu nome Tosaka (acréscimo), pois aquele dia foi acrescentado; e aos anteriores chamou festa.
 
 [Nota J32-N27](#j32-n27)
 
@@ -275,7 +275,7 @@ E Rahel deu à luz de noite um filho, e chamou o seu nome Filho da Minha Dor, po
 
 ወሞተት ፡ በህየ ፡ ራሔል ፡ ወተቀብረት ፡ ውስተ ፡ ምድረ ፡ ኤፍራታ ፡ እንተ ፡ ይእቲ ፡ ቤተ ፡ ልሔም ። ወሐነጸ ፡ ያዕቆብ ፡ ውስተ ፡ መቃብረ ፡ ራሔል ፡ ሐውልተ ፡ ውስተ ፡ ፍኖት ፡ ላዕለ ፡ መቃብሪሃ ።
 
-E Rahel morreu ali e foi sepultada na terra de Efrata, que é Beta Lehem. E Yaaqob construiu sobre o sepulcro de Rahel uma coluna, no caminho, sobre o seu sepulcro.
+E Rahel morreu ali e foi sepultada na terra de Efrata, que é Beta Lehem (Belém). E Yaaqob construiu sobre o sepulcro de Rahel uma coluna, no caminho, sobre o seu sepulcro.
 
 [Nota J32-N34](#j32-n34)
 
@@ -441,7 +441,7 @@ CSCO510 p.175-181/PDF192-198, 32:26. ጸሐፈ: escreveu; o latim tem escondeu, 
 
 ### J32-N27: Tosaka, acréscimo
 
-CSCO510 p.175-181/PDF192-198, 32:27. ቶሳከ: Tosaka, nome do oitavo dia, na forma do texto; o sentido é acréscimo, como o próprio texto explica pelo verbo da mesma raiz, ተወሰከ, foi acrescentado. O latim tem retentatio, e por trás estaria o hebraico ʿaṣeret, de reter (Lv 23:36); o CSCO511 p.215/PDF252 julga o latim melhor e o etíope interpretação ligada aos vv.28-29. O nome fica transliterado, como forma registrada; o critério entre traduzir e transliterar nomes explicados pelo texto (aqui Tosaka; em 32:33 Filho da Minha Dor) fica para Walber.
+CSCO510 p.175-181/PDF192-198, 32:27. ቶሳከ: Tosaka, nome do oitavo dia, na forma do texto; o sentido é acréscimo, como o próprio texto explica pelo verbo da mesma raiz, ተወሰከ, foi acrescentado. O latim tem retentatio, e por trás estaria o hebraico ʿaṣeret, de reter (Lv 23:36); o CSCO511 p.215/PDF252 julga o latim melhor e o etíope interpretação ligada aos vv.28-29. O nome fica na forma do texto, com o sentido entre parênteses na primeira ocorrência, Tosaka (acréscimo), por decisão de Walber (F56). Leslau, wassaka, registra tawsāk, addition (p.619/PDF671, imagem aberta); a forma ቶሳከ, com aw contraído em o, não está impressa no verbete. Em 32:33, Filho da Minha Dor fica traduzido, porque no ge’ez são palavras comuns, como os poços de 24:19-20.
 
 <a id="j32-n28"></a>
 
@@ -487,4 +487,4 @@ CSCO510 p.175-181/PDF192-198, 32:34. ኤፍራታ: Efrata; ቤተ ፡ ልሔም:
 
 ## Termos novos enviados ao glossário
 
-Benyam, Tosaka (critério para nome explicado pelo texto pendente para Walber), Balanon, Kabratan, Efrata e Beta Lehem propostos; touro (ሶር), crias (መሓስእ sozinho, variação registrada) e balan, carvalho, sem [?] neste versículo, registrados em GLOSSARIO.md. Não é aprovação.
+Benyam, Tosaka (acréscimo, F56), Balanon, Kabratan, Efrata e Beta Lehem propostos; touro (ሶር), crias (መሓስእ sozinho, variação registrada) e balan, carvalho, sem [?] neste versículo, registrados em GLOSSARIO.md. Não é aprovação.

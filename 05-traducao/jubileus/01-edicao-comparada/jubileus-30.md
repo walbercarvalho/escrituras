@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወበቀዳሚ ፡ ዓመት ፡ ዘሱባዔ ፡ ሳድስ ፡ ዐርገ ፡ ሳሌምሃ ፡ ዘመንገለ ፡ ጽባሒሁ ፡ ለሰዊማ ፡ በሰላም ፡ በራብዕ ፡ ወርኅ ።
 
-E no primeiro ano da sexta semana subiu a Salem, que [está] para o lado do oriente de Sawima, em paz, no quarto mês.
+E no primeiro ano da sexta semana subiu a Salem (Salém), que [está] para o lado do oriente de Sawima (Siquém), em paz, no quarto mês.
 
 [Nota J30-N01](#j30-n01)
 
@@ -19,7 +19,7 @@ E no primeiro ano da sexta semana subiu a Salem, que [está] para o lado do orie
 
 ወበህየ ፡ መሠጥዋ ፡ ለዲና ፡ ለወለተ ፡ ያዕቆብ ፡ ውስተ ፡ ቤተ ፡ ሴኬም ፡ ወልደ ፡ ኤሞር ፡ ኤዋዊ ፡ መኰንነ ፡ ምድር ፡ ወሰከበ ፡ ምስሌሃ ፡ ወአርኰሳ ። ወይእቲሰ ፡ ንስቲት ፡ ወለተ ፡ ዐሠርቱ ፡ ወክልኤቱ ፡ ዓመት ።
 
-E ali arrebataram Dina, filha de Yaaqob, para a casa de Sekem, filho de Emor, o Ewawi, governante da terra; e ele deitou-se com ela e tornou-a impura; e ela, porém, [era] pequena, filha de doze anos.
+E ali arrebataram Dina, filha de Yaaqob, para a casa de Sekem (Siquém), filho de Emor (Hamor), o Ewawi (heveu), governante da terra; e ele deitou-se com ela e tornou-a impura; e ela, porém, [era] pequena, filha de doze anos.
 
 [Nota J30-N02](#j30-n02)
 
@@ -27,7 +27,7 @@ E ali arrebataram Dina, filha de Yaaqob, para a casa de Sekem, filho de Emor, o 
 
 ወአስተብቍዐ ፡ እምኀበ ፡ አቡሃ ፡ ትትወሀብ ፡ ሎቱ ፡ ብእሲተ ፡ ወእምኀበ ፡ አኃዊሃ ፡ ብእሲተ ፡ ሎቱ ። ወተምዕዐ ፡ ያዕቆብ ፡ ወውሉዱ ፡ በእንተ ፡ ዕደወ ፡ ሰቂማ ፡ እስመ ፡ አርኰስዋ ፡ ለዲና ፡ እኅቶሙ ፡ ወተናገሩ ፡ ምስሌሆሙ ፡ በእከይ ፡ ወሐብለይዎሙ ፡ ወአስፈጥዎሙ ።
 
-E ele rogou ao pai dela que lhe fosse dada [por] mulher, e aos irmãos dela, [por] mulher para ele. E Yaaqob e os seus filhos iraram-se por causa dos homens de Saqima, pois tornaram impura Dina, irmã deles; e falaram com eles com maldade, e enganaram-nos e seduziram-nos.
+E ele rogou ao pai dela que lhe fosse dada [por] mulher, e aos irmãos dela, [por] mulher para ele. E Yaaqob e os seus filhos iraram-se por causa dos homens de Saqima (Siquém), pois tornaram impura Dina, irmã deles; e falaram com eles com maldade, e enganaram-nos e seduziram-nos.
 
 [Nota J30-N03](#j30-n03)
 
@@ -83,7 +83,7 @@ Pois assim foi ordenado e escrito nas tábuas do céu a respeito de toda a desce
 
 ወአልቦ ፡ ለዝ ፡ ሕግ ፡ ዐቅመ ፡ መዋዕል ፡ ወአልቦ ፡ ኅድገተ ፡ ወኵሎ ፡ ስርየተ ፡ ዘእንበለ ፡ ዳእሙ ፡ ይሠረው ፡ ብእሲ ፡ ዘአርኰሰ ፡ ወለቶ ፡ በማእከለ ፡ ኵሉ ፡ እስራኤል ፡ እስመ ፡ እምውስተ ፡ ዘርኡ ፡ ወሀቦ ፡ ለሞሎክ ፡ ወአበሰ ፡ ለአርኵሶቱ ፡
 
-E não há para esta lei limite de dias, e não há remissão nem perdão algum, senão que seja extirpado do meio de todo Esrael o homem que tornou impura a sua filha, pois da sua descendência deu a Molok e transgrediu, para torná-lo impuro.
+E não há para esta lei limite de dias, e não há remissão nem perdão algum, senão que seja extirpado do meio de todo Esrael o homem que tornou impura a sua filha, pois da sua descendência deu a Molok (Moloque) e transgrediu, para torná-lo impuro.
 
 [Nota J30-N10](#j30-n10)
 
@@ -147,7 +147,7 @@ Por isso te ordenei, dizendo: Testemunha este testemunho contra Esrael: vê como
 
 ወተኀርየ ፡ ዘርአ ፡ ሌዊ ፡ ለክህነት ፡ ወለሌዋዊያን ፡ ከመ ፡ ይትለአኩ ፡ ቅድመ ፡ እግዚአብሔር ፡ ከመ ፡ ንሕነ ፡ በኵሉ ፡ መዋዕል ። ወይትባረክ ፡ ሌዊ ፡ ወውሉዱ ፡ ለዓለም ፡ እስመ ፡ ቀንአ ፡ ከመ ፡ ይግበር ፡ ጽድቀ ፡ ወኵነኔ ፡ ወበቀለ ፡ እምኵሎሙ ፡ እለ ፡ ይትነሥኡ ፡ ላዕለ ፡ እስራኤል ፡
 
-E a descendência de Lewi foi escolhida para o sacerdócio e para os Lewawiyan, para servirem diante de Egziabher como nós, todos os dias; e Lewi e os seus filhos são abençoados para sempre, pois teve zelo para fazer justiça e julgamento e vingança contra todos os que se levantam contra Esrael.
+E a descendência de Lewi foi escolhida para o sacerdócio e para os Lewawiyan (levitas), para servirem diante de Egziabher como nós, todos os dias; e Lewi e os seus filhos são abençoados para sempre, pois teve zelo para fazer justiça e julgamento e vingança contra todos os que se levantam contra Esrael.
 
 [Nota J30-N18](#j30-n18)
 
@@ -203,7 +203,7 @@ E tiraram Dina, irmã deles, da casa de Sekem, e levaram cativo tudo o que havia
 
 ወተናገረ ፡ ምስሌሆሙ ፡ በእንተ ፡ ዘቀተሉ ፡ ሀገረ ፡ እስመ ፡ ፈርሀ ፡ እምእለ ፡ ይነብሩ ፡ ምድረ ፡ እምእለ ፡ ከነናዊያን ፡ ወፈሪዛዊያን ።
 
-E ele falou com eles por terem matado a cidade, pois temeu os que habitam a terra, os Kananawiyan e os Farizawiyan.
+E ele falou com eles por terem matado a cidade, pois temeu os que habitam a terra, os Kananawiyan e os Farizawiyan (ferezeus).
 
 [Nota J30-N25](#j30-n25)
 

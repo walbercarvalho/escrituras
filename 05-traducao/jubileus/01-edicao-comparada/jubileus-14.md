@@ -19,7 +19,7 @@ E depois desta palavra, no quarto ano desta semana, no início do terceiro mês,
 
 ወይቤ ፡ እግዚኦ ፡ እግዚኦ ፡ ምንተ ፡ ትሁበኒ ፡ ወአንሰ ፡ አሐውር ፡ ዘእንበለ ፡ ውሉድ ፡ ወወልደ ፡ ማሴቅ ፡ ወልደ ፡ አመትየ ፡ ውእቱ ፡ ደማስቆስ ፡ ኤሌኤዜር ፡ ውእቱ ፡ ይወርሰኒ ፡ ወሊተ ፡ ኢወሀብከኒ ፡ ዘርአ ፡ ሀበኒ ፡ ዘርአ ።
 
-E disse: Egzio, Egzio, que me darás? E eu, porém, vou sem filhos; e o filho de Maseq, o filho da minha serva, ele [é] Damasqos Eleezer: ele me herdará. E a mim não me deste descendência; dá-me descendência.
+E disse: Egzio, Egzio, que me darás? E eu, porém, vou sem filhos; e o filho de Maseq, o filho da minha serva, ele [é] Damasqos (Damasco) Eleezer (Eliézer): ele me herdará. E a mim não me deste descendência; dá-me descendência.
 
 [Nota J14-N02](#j14-n02)
 
@@ -59,7 +59,7 @@ E creu em Egziabher, e foi-lhe contado [como] justiça.
 
 ወይቤሎ ፡ አነ ፡ እግዚአብሔር ፡ ዘአውፃእኩከ ፡ እምነ ፡ ኡር ፡ ዘከለዳዊያን ፡ ከመ ፡ አሀብከ ፡ ምድረ ፡ ከነናዊያን ፡ ለእኂዝ ፡ ለዓለም ፡ ወለከዊነ ፡ ለከ ፡ አምላከ ፡ ወለዘርእከ ፡ እምድኅሬከ ፡
 
-E disse-lhe: Eu [sou] Egziabher, que te fiz sair de Ur dos Kaladawiyan para te dar a terra dos Kananawiyan, para possuir para sempre, e para ser para ti Amlak, e para a tua descendência depois de ti.
+E disse-lhe: Eu [sou] Egziabher, que te fiz sair de Ur dos Kaladawiyan para te dar a terra dos Kananawiyan (cananeus), para possuir para sempre, e para ser para ti Amlak, e para a tua descendência depois de ti.
 
 [Nota J14-N07](#j14-n07)
 
@@ -131,7 +131,7 @@ E tu irás para os teus pais em paz e serás sepultado em boa velhice.
 
 ወበትውልድ ፡ ራብዕ ፡ ይትመየጡ ፡ ዝየ ፡ እስመ ፡ ኢተፈጸመ ፡ ኃጢአቶሙ ፡ ለአሞሬዎን ፡ እስከ ፡ ይእዜ ።
 
-E na quarta geração voltarão para cá, pois o pecado dos Amorewon não se completou até agora.
+E na quarta geração voltarão para cá, pois o pecado dos Amorewon (amorreus) não se completou até agora.
 
 [Nota J14-N16](#j14-n16)
 
@@ -147,7 +147,7 @@ E despertou do sono e levantou-se; e o sol se pôs, e houve chama. E eis um forn
 
 ወበይእቲ ፡ ዕለት ፡ ተካየደ ፡ ኪዳን ፡ እግዚአብሔር ፡ ምስለ ፡ አብራም ፡ እንዘ ፡ ይብል ፡ ለዘርእከ ፡ እሁብ ፡ ዛተ ፡ ምድረ ፡ እምፈለገ ፡ ግብጽ ፡ እስከ ፡ ፈለግ ፡ ዐቢይ ፡ ፈለገ ፡ ኤውፍራጢስ ፡ ለቄኔውስ ፡ ወለቄኔዜውስ ፡ ወለቅድሞኔውስ ፡ ወለፌሬዜውስ ፡ ወለረፌእያን ፡ ወለፈከሬውስ ፡ ወለኤዌውስ ። ወለአሞሬውስ ። ወለከናኔውስ ፡ ወለጌርጌሴውስ ፡ ወለኢየቡሴውስ ።
 
-E naquele dia Egziabher pactuou aliança com Abram, dizendo: À tua descendência darei esta terra, desde o rio de Gebts até o rio grande, o rio Ewfratis: os Qenews, e os Qenezews, e os Qedmonews, e os Ferezews, e os Rafeyan, e os Fakarews, e os Ewews, e os Amorews, e os Kananews, e os Gergesews, e os Iyabusews.
+E naquele dia Egziabher pactuou aliança com Abram, dizendo: À tua descendência darei esta terra, desde o rio de Gebts até o rio grande, o rio Ewfratis: os Qenews (quenitas), e os Qenezews (quenezeus), e os Qedmonews (cadmoneus), e os Ferezews (ferezeus), e os Rafeyan (refains), e os Fakarews, e os Ewews (heveus), e os Amorews (amorreus), e os Kananews (cananeus), e os Gergesews (girgaseus), e os Iyabusews (jebuseus).
 
 [Nota J14-N18](#j14-n18)
 
@@ -171,7 +171,7 @@ E nesta noite pactuamos aliança com Abram, conforme a aliança que pactuamos ne
 
 ወተፈሥሐ ፡ አብራም ፡ ወአይድዐ ፡ ዘንተ ፡ ነገረ ፡ ኵሎ ፡ ለሰራይ ፡ ብእሲቱ ። ወአምነ ፡ ከመ ፡ ይከውኖ ፡ ዘርእ ፡ ወይእቲሰ ፡ ኢትወልድ ።
 
-E Abram alegrou-se e fez saber toda esta palavra a Saray, sua mulher; e creu que lhe haveria descendência, e ela, porém, não dava à luz.
+E Abram alegrou-se e fez saber toda esta palavra a Saray (Sarai), sua mulher; e creu que lhe haveria descendência, e ela, porém, não dava à luz.
 
 [Nota J14-N21](#j14-n21)
 
@@ -195,7 +195,7 @@ E Abram ouviu a voz de Saray, sua mulher, e disse-lhe: Faze. E Saray tomou Agar,
 
 ወቦአ ፡ ኀቤሃ ፡ ወፀንሰት ፡ ወወለደት ፡ ወልደ ። ወጸውዐ ፡ ስሞ ፡ ይስማዔል ፡ በዓመት ፡ ኃምስ ፡ ዘዝ ፡ ሱባዔ ፡ ወውእቱ ፡ ዓመት ፡ ሰማንያ ፡ ወስድስቱ ፡ ዓም ፡ በሕይወተ ፡ አብራም ።
 
-E entrou a ela, e ela concebeu e deu à luz um filho; e chamou o nome dele Yesmael, no quinto ano desta semana; e esse ano [era] o ano oitenta e seis da vida de Abram.
+E entrou a ela, e ela concebeu e deu à luz um filho; e chamou o nome dele Yesmael (Ismael), no quinto ano desta semana; e esse ano [era] o ano oitenta e seis da vida de Abram.
 
 [Nota J14-N24](#j14-n24)
 

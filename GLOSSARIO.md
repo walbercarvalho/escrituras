@@ -886,7 +886,7 @@ Escolhas lexicais do lote, com as imagens dos verbetes abertas em 08/12/2026; a 
 | Original | Transliteração de trabalho | Forma no texto | Primeira ocorrência | Evidência e sentido |
 |---|---|---|---|---|
 | ብንያም | bənyām | Benyam | 32:3 | CSCO510 p.175-181/PDF192-198; filho de Rahel (Benjamim); acusativo ብንያምሃ em 32:3 e 32:33 |
-| ቶሳከ | tosāka | Tosaka | 32:27 | CSCO510 p.175-181/PDF192-198; nome do dia acrescentado à festa; o texto o explica por ተወሰከት, foi acrescentado (32:27, 32:29); fica transliterado, e o critério para nomes que o próprio texto explica está pendente para Walber |
+| ቶሳከ | tosāka | Tosaka | 32:27 | CSCO510 p.175-181/PDF192-198; nome do dia acrescentado à festa; o texto o explica por ተወሰከት, foi acrescentado (32:27, 32:29); fica na forma do texto com o sentido na primeira ocorrência, Tosaka (acréscimo), pela F56 (Leslau tawsāk 'addition', p.619/PDF671) |
 | በላኖን | balānon | Balanon | 32:30 | CSCO510 p.175-181/PDF192-198; nome do lugar onde Dibora foi sepultada, Balanon do Luto de Dibora (Gn 35:8, Alom-Bacute); ligado a ባላን, balan, árvore, no mesmo versículo |
 | ከብራታን | kabrātān | Kabratan | 32:32 | CSCO510 p.175-181/PDF192-198; lugar; de Gn 35:16, onde a LXX leu como nome a expressão hebraica certa distância (CSCO511 p.217/PDF254) |
 | ኤፍራታ | ʾēfrātā | Efrata | 32:34 | CSCO510 p.175-181/PDF192-198; terra onde Rahel foi sepultada (Efrata) |
@@ -1444,3 +1444,10 @@ Pontos levantados e não decididos, para Walber: ወእመሂ e ወእመኒ dis
 - As análises e consultas do apêndice foram sincronizadas. Despojados [?], golpeados [?] e dados [?] continuam hipóteses; pobres para דאלין foi proposta recusada, sem forma exata confirmada.
 
 [Coerência por raiz](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/COERENCIA-FINAL.md). Os nomes e suas tabelas foram conservados; [pontos para Walber](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/NOMES-PARA-WALBER.md). Nenhuma forma onomástica foi aprovada pelo agente.
+
+## Jubileus: frente D, nomes e Tosaka, 10/12/2026 (F56, F57, F58)
+
+- Aprovação: a regra única da seção de Jubileus 1 e as formas atuais dos nomes de Jubileus estão aprovadas por Walber (F58). As frases "não são aprovação onomástica" das seções anteriores ficam como histórico. A aprovação vale para Jubileus; não muda os nomes dos outros corpora.
+- ቶሳከ: Tosaka (acréscimo), 32:27, sentido entre parênteses na primeira ocorrência (F56); Leslau, wassaka, tawsāk, addition, p.619/PDF671; a forma com o não está impressa.
+- Nomes que o texto explica: os que no ge’ez são palavras comuns ficam traduzidos (poços de 24:19-20, Poço do Juramento, Poço da Visão, Filho da Minha Dor); os nomes de pessoa ficam transliterados, com nota (F56).
+- Nome tradicional entre parênteses na primeira ocorrência do livro, no texto de estudo (F13, F57): aplicado a mais 272 formas; lista em 05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/frente-D/f13-aplicados.tsv.

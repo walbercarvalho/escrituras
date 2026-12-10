@@ -67,7 +67,7 @@ E Yaaqob cresceu, e Esaw, porém, foi rebaixado da sua grandeza.
 
 ወኮነ ፡ ዐባር ፡ ዲበ ፡ ምድር ፡ ወመጽአ ፡ ይስሐቅ ፡ ይረድ ፡ ግብጽ ፡ በካልእ ፡ ዓመት ፡ ዘዝ ፡ ሱባዔ ፡ ወሖረ ፡ ኀበ ፡ ንጉሠ ፡ ፍልስጥኤም ፡ ጌራሮሃ ፡ ኀበ ፡ አቤሜሌክ ።
 
-E houve fome sobre a terra, e Yeshaq veio [para] descer a Gebts, no segundo ano desta semana; e foi ao rei dos Felsteem, a Geraro, a Abemelek.
+E houve fome sobre a terra, e Yeshaq veio [para] descer a Gebts, no segundo ano desta semana; e foi ao rei dos Felsteem (filisteus), a Geraro (Gerar), a Abemelek (Abimeleque).
 
 [Nota J24-N08](#j24-n08)
 
@@ -211,7 +211,7 @@ E os criados de Yeshaq também cavaram outro poço e não acharam água. E foram
 
 ወጸውዐ ፡ ስሞ ፡ ለውእቱ ፡ መካን ፡ ዐዘቅተ ፡ መሐላ ፡ እስመ ፡ በህየ ፡ መሐለ ፡ ለአቤሜሌክ ፡ ወለአኮዘት ፡ ካልኡ ፡ ሎቱ ፡ ወለፊኮል ፡ ዐቃቢሁ ፡
 
-E chamou o nome daquele lugar Poço do Juramento, pois ali jurou a Abemelek, e a Akozat, companheiro dele, e a Fikol, seu guarda.
+E chamou o nome daquele lugar Poço do Juramento, pois ali jurou a Abemelek, e a Akozat (Ausate), companheiro dele, e a Fikol (Ficol), seu guarda.
 
 [Nota J24-N26](#j24-n26)
 
@@ -227,7 +227,7 @@ E Yeshaq soube naquele dia que jurara a eles sob opressão[?], para fazer paz co
 
 ወረገሞሙ ፡ ይስሐቅ ፡ በይእቲ ፡ ዕለት ፡ ለፍልስጥኤም ፡ ወይቤ ፡ ርጉም ፡ ፍልስጥኤም ፡ ለዕለተ ፡ መዓት ፡ ወቍጥዓ ፡ እማእከለ ፡ ኵሉ ፡ አሕዛብ ። የሀቦ ፡ እግዚአብሔር ፡ ለዝንጓጔ ፡ ወለመርገም ፡ ወለመዓት ፡ ወቍጥዓ ፡ በእደ ፡ ኃጥኣን ፡ አሕዛብ ፡ ወውስተ ፡ እደ ፡ ኬጥኤም ፡
 
-E Yeshaq amaldiçoou naquele dia os Felsteem, e disse: Maldito [seja] Felsteem para o dia da ira e da cólera, do meio de todas as nações; Egziabher o entregue ao escárnio e à maldição e à ira e à cólera, na mão das nações pecadoras e na mão dos Keteem.
+E Yeshaq amaldiçoou naquele dia os Felsteem, e disse: Maldito [seja] Felsteem para o dia da ira e da cólera, do meio de todas as nações; Egziabher o entregue ao escárnio e à maldição e à ira e à cólera, na mão das nações pecadoras e na mão dos Keteem (Quitim).
 
 [Nota J24-N28](#j24-n28)
 
@@ -243,7 +243,7 @@ E quem escapar da espada do inimigo e dos Keteem, o povo justo os extirpará em 
 
 ወአልቦ ፡ ተኀድጎ ፡ ሎሙ ፡ ተረፈ ፡ ወዘይድኅን ፡ አመ ፡ ዕለተ ፡ መዓተ ፡ ኵነኔ ። እስመ ፡ ለሐጕል ፡ ወለሥራዌ ፡ ወለሰስሎ ፡ እምድር ፡ ኵሉ ፡ ዘርአ ፡ ፍልስጥኤም ፡ ወአልቦ ፡ እንከ ፡ ለኵሉ ፡ ክፍቱር ፡ ምንተኒ ፡ ስመ ፡ ዘተረፈ ፡ ወዘርአ ፡ በላዕለ ፡ ምድር ፡
 
-E não lhes será deixado resto nem quem escape no dia da ira do julgamento; pois para a perdição e para a extirpação e para a remoção da terra [é] toda a descendência dos Felsteem; e não haverá mais para todo Keftur nome algum que reste, nem descendência sobre a terra.
+E não lhes será deixado resto nem quem escape no dia da ira do julgamento; pois para a perdição e para a extirpação e para a remoção da terra [é] toda a descendência dos Felsteem; e não haverá mais para todo Keftur (Caftor) nome algum que reste, nem descendência sobre a terra.
 
 [Nota J24-N30](#j24-n30)
 

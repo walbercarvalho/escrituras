@@ -99,7 +99,7 @@ E deu dádivas a Yesmael e aos filhos dele e aos filhos de Ketura, e os enviou p
 
 ወሖረ ፡ ይስማዔል ፡ ወውሉዱ ፡ ወውሉደ ፡ ኬጡራ ፡ ወውሉዶሙ ፡ ኅቡረ ፡ ወኀደሩ ፡ እምፋርሞን ፡ እስከ ፡ ምብዋአ ፡ ባቢሎን ፡ ውስተ ፡ ኵሉ ፡ ምድር ፡ እንተ ፡ ገጸ ፡ ጽባሕ ፡ አንጻረ ፡ ገዳም ።
 
-E Yesmael e os seus filhos e os filhos de Ketura e os filhos deles foram juntos e habitaram desde Farmon até a entrada de Babilon, em toda a terra que [está] para o lado do oriente, defronte do deserto.
+E Yesmael e os seus filhos e os filhos de Ketura e os filhos deles foram juntos e habitaram desde Farmon (Parã) até a entrada de Babilon, em toda a terra que [está] para o lado do oriente, defronte do deserto.
 
 [Nota J20-N12](#j20-n12)
 
@@ -107,7 +107,7 @@ E Yesmael e os seus filhos e os filhos de Ketura e os filhos deles foram juntos 
 
 ወተደመሩ ፡ እሉ ፡ ምስለ ፡ እሉ ፡ ወተጸውዐ ፡ ስሞሙ ፡ ዐረብ ፡ ወእስማዔላዊያን ።
 
-E misturaram-se estes com aqueles, e o nome deles foi chamado Arab e Esmaelawiyan.
+E misturaram-se estes com aqueles, e o nome deles foi chamado Arab (árabes) e Esmaelawiyan (ismaelitas).
 
 [Nota J20-N13](#j20-n13)
 

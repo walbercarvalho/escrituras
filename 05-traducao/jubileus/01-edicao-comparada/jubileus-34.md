@@ -35,7 +35,7 @@ E Yaaqob, e Lewi, e Yehuda, e Yosef estavam em casa, junto de Yeshaq, pai deles,
 
 ወመጽኡ ፡ ነገሥተ ፡ ታፉ ፡ ወነገሥተ ፡ አሬስ ፡ ወነገሥተ ፡ ሴራጋን ፡ ወነገሥተ ፡ ሴሎ ፡ ወንጉሠ ፡ ጋአዝ ፡ ወንጉሠ ፡ ቤቶሮን ፡ ወንጉሠ ፡ ማአኒሳኪር ፡ ወኵሎሙ ፡ እለ ፡ ይነብሩ ፡ ውስተዝ ፡ ደብር ፡ እለ ፡ ይነብሩ ፡ ውስተ ፡ ኦመ ፡ ምድረ ፡ ከናአን ።
 
-E vieram os reis de Tafu, e os reis de Ares, e os reis de Seragan, e os reis de Selo, e o rei de Gaaz, e o rei de Betoron, e o rei de Maanisakir, e todos os que habitam neste monte, os que habitam nas árvores da terra de Kanaan.
+E vieram os reis de Tafu, e os reis de Ares, e os reis de Seragan, e os reis de Selo (Siló), e o rei de Gaaz, e o rei de Betoron (Bete-Horom), e o rei de Maanisakir, e todos os que habitam neste monte, os que habitam nas árvores da terra de Kanaan.
 
 [Nota J34-N04](#j34-n04)
 
@@ -59,7 +59,7 @@ E levantou-se da sua casa, ele e os seus três filhos, e todos os criados do seu
 
 ወቀተሎሙ ፡ በውስተ ፡ ጺኦት ፡ ዘሰቂሞን ፡ ወዴገኑ ፡ እለ ፡ ጐዩ ፡ ወቀተሎሙ ፡ በአፈ ፡ ሰይፍ ። ወቀተሎ ፡ ለአሬስ ፡ ወለታፉ ፡ ወለሰሬጋን ፡ ወለሲሎ ፡ ወለአማኒሰኪር ፡ ወለጋጋአስ ፡
 
-E matou-os na pastagem de Saqimon, e perseguiram os que fugiram, e matou-os pela boca da espada. E matou Ares, e Tafu, e Saregan, e Silo, e Amanisakir, e Gagaas.
+E matou-os na pastagem de Saqimon, e perseguiram os que fugiram, e matou-os pela boca da espada. E matou Ares, e Tafu, e Saregan, e Silo (Siló), e Amanisakir, e Gagaas.
 
 [Nota J34-N07](#j34-n07)
 
@@ -67,7 +67,7 @@ E matou-os na pastagem de Saqimon, e perseguiram os que fugiram, e matou-os pela
 
 ወአስተጋብአ ፡ መራዕዪሁ ። ወዐብየ ፡ ላዕሌሆሙ ፡ ወሠርዐ ፡ ጸባሕተ ፡ ላዕሌሆሙ ፡ ከመ ፡ የሀብዎ ፡ ጸባሕተ ፡ ኃምስተ ፡ ፍሬ ፡ ምድሮሙ ። ወሐነጸ ፡ ሮቤልሃ ፡ ወተምናታሬስሃ ፡
 
-E recolheu os seus rebanhos. E prevaleceu sobre eles, e impôs tributo sobre eles, para que lhe dessem [como] tributo cinco frutos[?] da terra deles. E construiu Robel e Tamnatares.
+E recolheu os seus rebanhos. E prevaleceu sobre eles, e impôs tributo sobre eles, para que lhe dessem [como] tributo cinco frutos[?] da terra deles. E construiu Robel e Tamnatares (Timnate-Heres).
 
 [Nota J34-N08](#j34-n08)
 
@@ -91,7 +91,7 @@ E no sétimo ano desta semana enviou Yosef, para saber da paz dos seus irmãos, 
 
 ወሐብለይዎ ፡ ወገብሩ ፡ ላዕሌሁ ፡ ምክረ ፡ ከመ ፡ ይቅትልዎ ። ወተመይጦሙ ፡ ሤጥዎ ፡ ለነጋዲተ ፡ እስማኤላዊያን ፡ ወአውረድዎ ፡ ግብጽ ፡ ወሤጥዎ ፡ ለፉጢፋራን ፡ ለኅፅወ ፡ ፈርዖን ፡ ሊቀ ፡ መብስላን ፡ ሣውዕ ፡ ዘሀገረ ፡ ኤሌው ።
 
-E enganaram-no, e fizeram contra ele conselho para matá-lo. E, voltando atrás, venderam-no a uma caravana de Esmaelawiyan, e fizeram-no descer ao Gebts; e venderam-no a Futifaran, eunuco de Faron, chefe dos cozinheiros, sacrificador da cidade de Elew.
+E enganaram-no, e fizeram contra ele conselho para matá-lo. E, voltando atrás, venderam-no a uma caravana de Esmaelawiyan, e fizeram-no descer ao Gebts; e venderam-no a Futifaran (Potifar), eunuco de Faron, chefe dos cozinheiros, sacrificador da cidade de Elew.
 
 [Nota J34-N11](#j34-n11)
 
@@ -163,7 +163,7 @@ E foi ordenado este dia para que se entristeçam nele por causa dos seus pecados
 
 ወእምድኅረ ፡ ተሐጕለ ፡ ዮሴፍ ፡ ነሥኡ ፡ ለርእሶሙ ፡ ውሉደ ፡ ያዕቆብ ፡ አንስቲያ ። ስማ ፡ ለብእሲተ ፡ ሮቤል ፡ ኦዳ ። ወስማ ፡ ለብእሲተ ፡ ስምዖን ፡ አዴባአ ፡ ከነናዊት ። ወስማ ፡ ለብእሲተ ፡ ሌዊ ፡ ሜልካ ፡ እምአዋልደ ፡ አራም ፡ እምዘርአ ፡ ውሉደ ፡ ታራን ። ወስማ ፡ ለብእሲተ ፡ ይሁዳ ፡ ቤተሱኤል ፡ ከነናዊት ። ወስማ ፡ ለብእሲተ ፡ ይሳኮር ፡ ሔዘቃ ። ወስማ ፡ ለብእሲተ ፡ ዛብሎን ። [ኔኤማን ፡ ?] ወስማ ፡ ለብእሲተ ፡ ዳን ፡ ኤግላ ፡ ወስማ ፡ ለብእሲተ ፡ ንፍታሌም ፡ ራሱኡ ፡ እንተ ፡ መስጴጦምያ ። ወስማ ፡ ለብእሲተ ፡ ጋድ ፡ ማከ ። ወስማ ፡ ለብእሲተ ፡ አሴር ፡ ኢዮና ። ወስማ ፡ ለብእሲተ ፡ ዮሴፍ ፡ አስኔት ፡ ግብጻዊት ። ወስማ ፡ ለብእሲተ ፡ ብንያም ፡ ኢያስከ ፡
 
-E depois que Yosef pereceu, os filhos de Yaaqob tomaram para si mulheres. O nome da mulher de Robel, Oda; e o nome da mulher de Semon, Adebaa, Kananawit; e o nome da mulher de Lewi, Melka, das filhas de Aram, da descendência dos filhos de Taran; e o nome da mulher de Yehuda, Betasuel, Kananawit; e o nome da mulher de Yesakor, Hezaqa; e o nome da mulher de Zablon, [Neeman ?]; e o nome da mulher de Dan, Egla; e o nome da mulher de Neftalem, Rasuu, a de Maspetomya; e o nome da mulher de Gad, Maka; e o nome da mulher de Aser, Iyona; e o nome da mulher de Yosef, Asnet, Gebtsawit; e o nome da mulher de Benyam, Iyaska.
+E depois que Yosef pereceu, os filhos de Yaaqob tomaram para si mulheres. O nome da mulher de Robel, Oda; e o nome da mulher de Semon, Adebaa, Kananawit (cananeia); e o nome da mulher de Lewi, Melka, das filhas de Aram, da descendência dos filhos de Taran; e o nome da mulher de Yehuda, Betasuel, Kananawit; e o nome da mulher de Yesakor, Hezaqa; e o nome da mulher de Zablon, [Neeman ?]; e o nome da mulher de Dan, Egla; e o nome da mulher de Neftalem, Rasuu, a de Maspetomya; e o nome da mulher de Gad, Maka; e o nome da mulher de Aser, Iyona; e o nome da mulher de Yosef, Asnet (Asenate), Gebtsawit (egípcia); e o nome da mulher de Benyam, Iyaska.
 
 [Nota J34-N20](#j34-n20)
 
