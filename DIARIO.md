@@ -913,3 +913,12 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - pendências sincronizadas nos 50 capítulos (as da frente D não tinham sido); jubileus-01.md acertado à mão (md01.py), porque o gerador não escreve o capítulo 1. verificar.py: 1308 registros, 0 falhas; 185 [?].
 - Relatório: [revisor independente](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/revisor/RELATORIO.md). Lição nova: L098.
 - Próximo: balanço do livro (etapa 16).
+
+## 10/12/2026: balanço da revisão de Jubileus (etapa 16)
+
+- balanco.md atualizado pelo roteiro do LICOES.md: estado rascunho revisto, tabela por capítulo refeita por script ([numeros.py](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/balanco/numeros.py)), resultados das frentes B, A, C, D e do revisor, decisões F49 a F58, lições L087 a L098 (menos L096), dúvidas abertas, entregas e histórico dos commits.
+- Números: 185 marcas [?] em 165 unidades (244 em 208 no rascunho); 614 das 1308 unidades com o português mudado desde de93a72, contando os parênteses da F57; 312 registros de retificação (7 da revisão).
+- Estado nos cabeçalhos: rascunho revisto, no gerador, em jubileus-01.md e na ficha da leitura fluida. CATALOGO, PROGRESSO e LICOES atualizados.
+- Verificação: 1308 registros, 0 falhas. Sem inspeção visual do HTML.
+- Pendente: aprovação integral de Walber e as 185 marcas [?] (F28).
+

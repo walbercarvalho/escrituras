@@ -3,7 +3,7 @@
 Capítulo: 3.
 Texto-base: Ge’ez de VanderKam CSCO510 p.15-21/PDF32-38; transcrição Ran HaCohen, F35.
 Data: 07/12/2026.
-Estado: **rascunho**; revisão filológica futura e aprovação integral de Walber pendentes.
+Estado: **rascunho revisto** (revisão F49, 09-10/12/2026); dúvidas [?] e aprovação integral de Walber pendentes.
 Comparação: Comparação selecionada da citação grega de Sincelo e do apoio CSCO511. Nenhuma leitura de outro testemunho foi incorporada ao corpo. Fragmentos hebraicos não colacionados integralmente. Revisão futura e aprovação de Walber pendentes.
 Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às notas e à revisão futura.
 

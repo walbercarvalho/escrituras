@@ -3,7 +3,7 @@
 Capítulo: 4.
 Texto-base: Ge’ez de VanderKam CSCO510 p.21-28/PDF38-45; Ran HaCohen F35, retificações em trabalho.
 Data: 07/12/2026; revisto em 08/12/2026.
-Estado: **rascunho**; revisão filológica futura e aprovação integral de Walber pendentes.
+Estado: **rascunho revisto** (revisão F49, 09-10/12/2026); dúvidas [?] e aprovação integral de Walber pendentes.
 Comparação: Sobreposição selecionada com 11Q12, frag.1,1-11, Study Edition p.1204,1206/PDF1229,1231. Apoio CSCO511 p.22-31/PDF59-68 comparado depois do primeiro rascunho, exceto exposições declaradas. Parentescos, unidades e nomes não substituídos pelas emendas inglesas. Não é colação exaustiva. Texto ge’ez do capítulo relido inteiro contra o impresso CSCO510 em 08/12/2026.
 Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às notas e à revisão futura.
 

@@ -3,7 +3,7 @@
 Capítulo: 44.
 Texto-base: Ge’ez de VanderKam CSCO510 p.229-233/PDF246-250; Ran HaCohen F35, retificações em trabalho.
 Data: 09/12/2026.
-Estado: **rascunho**; revisão filológica futura e aprovação integral de Walber pendentes.
+Estado: **rascunho revisto** (revisão F49, 09-10/12/2026); dúvidas [?] e aprovação integral de Walber pendentes.
 Comparação: Primeiro português escrito do ge’ez de trabalho antes de abrir o apoio; preservado em jubileus-44-primeiro-rascunho.json. Apoio CSCO511 p.288-295/PDF325-332 comparado depois. Ajustes feitos depois da comparação ou das consultas estão declarados nas notas. Emendas e suplementos do apoio inglês não entraram no texto. Não é colação exaustiva dos manuscritos. Texto ge’ez do capítulo conferido inteiro contra o impresso CSCO510 em 09/12/2026, antes da tradução. Verbetes que não foram localizados no Leslau nesta sessão ficam marcados [?] e listados nas notas.
 Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às notas e à revisão futura.
 

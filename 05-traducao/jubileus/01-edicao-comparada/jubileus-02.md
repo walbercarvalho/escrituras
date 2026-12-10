@@ -3,7 +3,7 @@
 Capítulo: 2.
 Texto-base: Ge’ez de VanderKam, CSCO510, p.7-15/PDF24-32; transcrição Ran HaCohen, F35.
 Data: 07/12/2026; revisto em 08/12/2026.
-Estado: **rascunho**; revisão filológica futura e aprovação integral de Walber pendentes.
+Estado: **rascunho revisto** (revisão F49, 09-10/12/2026); dúvidas [?] e aprovação integral de Walber pendentes.
 Comparação: Uma opção grega efetiva em 2:2, identificada. Conferência de 4Q216 V-VII por imagens apenas para localizar sobreposição, não colação exaustiva nem tradução integral do hebraico. Aprovação editorial e revisão futura pendentes.
 Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às notas e à revisão futura.
 

@@ -3,7 +3,7 @@
 Capítulo: 5.
 Texto-base: Ge’ez de VanderKam CSCO510 p.28-34/PDF45-51; Ran HaCohen F35, retificações em trabalho.
 Data: 08/12/2026.
-Estado: **rascunho**; revisão filológica futura e aprovação integral de Walber pendentes.
+Estado: **rascunho revisto** (revisão F49, 09-10/12/2026); dúvidas [?] e aprovação integral de Walber pendentes.
 Comparação: Primeiro português escrito do ge’ez de trabalho antes de abrir o apoio; preservado em jubileus-05-primeiro-rascunho.json. Apoio CSCO511 p.31-36/PDF68-73 comparado depois. Ajustes feitos depois da comparação ou das consultas estão declarados nas notas. Emendas e suplementos do apoio inglês não entraram no texto. Não é colação exaustiva dos manuscritos. Texto ge’ez do capítulo conferido inteiro contra o impresso CSCO510 em 08/12/2026, antes da tradução.
 Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às notas e à revisão futura.
 

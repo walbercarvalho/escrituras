@@ -103,7 +103,7 @@ Depois, acrescentar aqui um resumo das novas lições com um identificador, data
 
 Regra da Comunidade, 1QS: rascunho integral I-XI traduzido e conferido em 06/12/2026, 283 linhas textuais e dois espaços adicionais, 250 notas e 123 marcadores de dúvida em 106 linhas. Estilo de I aprovado na F26; revisão filológica e aprovação integral pendentes. [Balanço do rascunho](05-traducao/mar-morto/01-regra-da-comunidade/balanco.md). O encerramento não valida as dúvidas de F28.
 
-Jubileus, texto crítico etíope de VanderKam (CSCO510), pela transcrição de Ran HaCohen conferida contra o impresso: rascunho integral do prólogo e dos capítulos 1 a 50 traduzido e conferido entre 07 e 09/12/2026, 1307 versículos, 1308 notas e 244 marcas [?] em 208 unidades. Estilo do capítulo 1 aprovado na F36; revisão filológica, nomes e aprovação integral pendentes. Lições L042 a L086. [Balanço do rascunho](05-traducao/jubileus/01-edicao-comparada/balanco.md). O encerramento não valida as dúvidas de F28.
+Jubileus, texto crítico etíope de VanderKam (CSCO510), pela transcrição de Ran HaCohen conferida contra o impresso: rascunho integral do prólogo e dos capítulos 1 a 50 traduzido e conferido entre 07 e 09/12/2026, 1307 versículos, 1308 notas e 244 marcas [?] em 208 unidades. Estilo do capítulo 1 aprovado na F36; revisão filológica, nomes e aprovação integral pendentes. Lições L042 a L086. Revisão F49 de 09 a 10/12/2026: estado rascunho revisto, 185 marcas [?] em 165 unidades, regra e formas dos nomes aprovadas (F58), lições L087 a L095, L097 e L098. [Balanço atualizado](05-traducao/jubileus/01-edicao-comparada/balanco.md). O encerramento não valida as dúvidas de F28.
 
 
 ## Lições verificadas no lote 1QS II-III

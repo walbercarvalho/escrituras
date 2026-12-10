@@ -3,7 +3,7 @@
 Capítulo: 1, com prólogo separado.
 Texto-base de trabalho: VanderKam, CSCO 510, 1989, p.1-7/PDF18-24; transcrição Ran HaCohen autorizada em F35.
 Data: 07/12/2026; revisto em 08/12/2026.
-Estado: **rascunho**, conferido como proposta comparada; revisão filológica futura e aprovação de Walber pendentes.
+Estado: **rascunho revisto** (revisão F49, 09-10/12/2026), conferido como proposta comparada; dúvidas [?] e aprovação integral de Walber pendentes.
 Comparação: Confronto de leituras selecionadas com Dillmann 1859 e 4Q216; não é colação exaustiva de todos os manuscritos. Nenhuma substituição hebraica foi incorporada ao corpo deste capítulo.
 Formato: ge'ez acima do português; colchetes marcam suplementos; [?] remete às notas e à revisão futura.
 
