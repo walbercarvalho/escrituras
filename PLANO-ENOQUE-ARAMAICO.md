@@ -27,9 +27,9 @@ Levantamento dos testemunhos: CATALOGO.md, seção 10.
 | 0 | Livro e testemunho escolhidos (F83, F84) | os dois | sem previsão | ~5 min | não medido | Opus 5.5 | feita |
 | 1 | Levantamento dos 11 testemunhos com páginas; conferência do Jastrow | Claude | 1 h | ~1 h (aprox.) | ~250 mil | Opus 5.5 | feita |
 | 2 | Plano em etapas | Claude | 20 min | ~20 min (aprox.) | 50–80 mil | Opus 5.5 | feita |
-| 3 | Preparar a fonte: 4Q201 i-vi linha a linha, conservado marcado pela transcrição diplomática de Milik | Claude | 45 min | | 150–250 mil | Sonnet 5.5 | próxima; sessão nova com Opus 5.5 |
-| 4 | Coluna i: análise, Jastrow, tradução, conferência, comparação com o apoio | Claude | 1 h | | 200–350 mil | Opus 5.5 | |
-| 5 | Walber ajusta o estilo da coluna i | Walber | 15 min | | ~10 mil | | |
+| 3 | Preparar a fonte: 4Q201 i-vi linha a linha, conservado marcado pela transcrição diplomática de Milik | Claude | 45 min | ~40 min | 150–250 mil | Sonnet 5.5 (feito com Opus 5.5) | feita, 10/12 |
+| 4 | Coluna i: análise, Jastrow, tradução, conferência, comparação com o apoio | Claude | 1 h | ~1 h 30 | 200–350 mil | Opus 5.5 | feita, 10/12 |
+| 5 | Walber ajusta o estilo da coluna i | Walber | 15 min | | ~10 mil | | próxima |
 | 6 | Lote ii-vi: análise, Jastrow, tradução e conferência | Claude | 3 h | | 0,8–1,2 milhão | Opus 5.5 | |
 | 7 | Leitor independente do lote, propostas conferidas antes de entrar | Claude | 40 min | | 200–400 mil | Fable 5.2 no leitor, Opus 5.5 na conferência | |
 | 8 | Notas de variante com 4Q202 e 4Q204 (em paralelo com a 7) | Claude | 45 min | | 150–250 mil | Opus 5.5 | |
@@ -57,3 +57,12 @@ Nenhuma até agora.
 
 - 10/12/2026: a Study Edition não traz todas as peças de Milik (4Q201 vi com 12:4-6, 4Q204 vii, 4Q206 xx-xxi, 4Q212 i). Na etapa 3, perguntar a Walber se 4Q201 vi 12:4-6, de identificação incerta segundo o próprio Milik (p.163 / PDF178), entra em nota ou fica fora.
 - 10/12/2026: a pergunta da F84 disse 11 unidades para 4Q204; a contagem da Study Edition dá 10. Números da pergunta saem do mesmo script da tabela (L099).
+
+## Mudanças
+
+- 10/12/2026, Walber, F85: as peças de 4Q201 vi lidas por Milik como 12:4-6 entram em nota da coluna vi, com [?]. Impacto: alguns minutos a mais na coluna vi; escopo igual.
+
+## Lições das etapas 3 e 4
+
+- Extrair o aramaico da Study Edition caractere a caractere, da direita para a esquerda, com os colchetes espelhados; a extração por palavras embaralha a linha.
+- Study Edition e Milik não leem igual (i,6: גבור e גברו). Conferir cada linha nas duas; diferença vai para nota pela F37.

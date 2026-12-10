@@ -452,3 +452,10 @@ Escopo A+B+C+D decidido por Walber (F49). [Plano da revisão](PLANO-REVISAO-JUBI
 - Livro escolhido por Walber (F83); testemunho 4Q201, Enoque a (F84): seis colunas, 1 Enoque 1-11.
 - Levantamento dos onze testemunhos com páginas da Study Edition e de Milik: CATALOGO.md, seção 10. Jastrow I-II na pasta e legível.
 - Plano: [PLANO-ENOQUE-ARAMAICO.md](PLANO-ENOQUE-ARAMAICO.md). Zero colunas traduzidas; próxima etapa, preparar a fonte.
+
+## 1 Enoque aramaico, 4Q201: coluna i, 10/12/2026
+
+- Fonte preparada: 4Q201 i-vi extraídas da Study Edition (p. 398-404 / PDF 423-429) em 05-traducao/mar-morto/03-enoque-aramaico/_trabalho/4q201-colunas-i-vi-original.txt.
+- Coluna i (1 Enoque 1:1-6) em rascunho: 8 linhas com palavras e um intervalo de lacuna; análise, consultas (12 verbetes do Jastrow), conferência e 10 notas. Uma dúvida [?] (i,8), registrada em REVISAO-PENDENTE.md.
+- F85: peças de Milik em 4Q201 vi (12:4-6) vão em nota com [?].
+- Parada para Walber ajustar o estilo antes do lote ii-vi.

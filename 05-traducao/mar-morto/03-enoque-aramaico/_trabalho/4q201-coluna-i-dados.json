@@ -1,0 +1,144 @@
+{
+ "material": "1 Enoque aramaico",
+ "testemunho": "4Q201 (4QEna ar)",
+ "coluna": "i",
+ "versos": "1 Enoque 1:1-6",
+ "paginas_pdf": [
+  423,
+  425
+ ],
+ "paginas_impressas": [
+  398,
+  400
+ ],
+ "fonte": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+ "conferencia": "01-fontes/mar-morto/MILIK_Enoch-in-Aramaic-Qumran-Cave-4.pdf, p. 340 / PDF 355 (diplomática); p. 142-145 / PDF 157-160 (comentário)",
+ "linhas": [
+  {
+   "numero": "1",
+   "versos": "1:1",
+   "original": "[… בה]ן חנך לבח[ירין …]",
+   "conservado_milik": "]ן חנך לבח[",
+   "analise": "בה]ן: preposição ב com sufixo feminino plural, com as quais; só o nun final está no fragmento, o resto é restauração da edição. חנך: nome pessoal, grafia sem waw (ḥnk), N1. לבח[ירין: preposição ל e adjetivo plural בחיר, escolhido; לבח conservado, ירין restaurado; Jastrow I p. 155 / PDF 171. O verbo de que ל depende (abençoou, na restauração de Milik) não está na edição e não foi acrescentado.",
+   "portugues": "[...] [com as quais] Chanokh (חנך, Enoque) aos [escolhidos] [...]"
+  },
+  {
+   "numero": "2",
+   "versos": "1:1-2",
+   "original": "[…] מתלוה[י וא]מר […]",
+   "conservado_milik": "] מתלוה[י וא]מר[",
+   "analise": "מתלוה[י: nome מתל, parábola, com sufixo -והי, de terceira pessoa masculina singular sobre nome plural, suas parábolas; Jastrow II p. 862 / PDF 179, מתל II/מתלא. O iod final é restaurado. וא]מר: conjunção e Peal perfeito de אמר, terceira pessoa masculina singular, e disse; ו restaurado, מר conservado. O verbo que rege מתלוהי está na lacuna.",
+   "portugues": "[...] suas parábolas, [e] disse [...]"
+  },
+  {
+   "numero": "3",
+   "versos": "1:2",
+   "original": "[…] ומן מלי [עירין] וקדישין כלה […]",
+   "conservado_milik": "]ומן מלי [ ] וקדישין כלה[",
+   "analise": "ומן: e de. מלי: nome plural construto de מלה, palavra, palavras de; Milik marca a leitura com nota e diz preferi-la a ממר pelos traços, N3. [עירין]: inteiramente restaurado, vigilantes, forma do glossário irin. וקדישין: e santos, plural absoluto de קדיש, Jastrow II p. 1315 / PDF 632 (consulta registrada no glossário). כלה: כל com sufixo de terceira pessoa, tudo, todo ele.",
+   "portugues": "[...] e das palavras de [irin] (עירין, vigilantes) e santos, tudo [...]"
+  },
+  {
+   "numero": "4",
+   "versos": "1:2-3",
+   "original": "[… להד]ן דרה להן לד[ר ר]חיק אנה אמ[לל …]",
+   "conservado_milik": "]ן דרה להן לד[ר ר]חיק אנה אמ[לל",
+   "analise": "להד]ן: ל e demonstrativo הדן, para esta; só o nun conservado. דרה: nome דר, geração, estado enfático com he final. להן: mas, adversativo. לד[ר: ל e דר, para geração; ד conservado, ר restaurado. ר]חיק: adjetivo רחיק, distante, Jastrow II p. 1469 / PDF 786 (família רחק, estar distante); ר restaurado. אנה: eu. אמ[לל: Pael imperfeito de מלל, primeira pessoa singular, falarei; Jastrow II p. 792 / PDF 109; לל restaurado. A negação que as versões têm antes de esta geração não está impressa no aramaico, N4.",
+   "portugues": "[...] [para esta] geração, mas para [uma geração] distante eu [falarei] [...]"
+  },
+  {
+   "numero": "5",
+   "versos": "1:3-4",
+   "original": "[vacat] ינפק קדיש[ה ר]בה מן מ[דורה …]",
+   "conservado_milik": "va[cat ינפק קדיש[ה ר]בה מן מ[",
+   "analise": "[vacat]: espaço em branco no início da linha, N5. ינפק: Peal imperfeito de נפק, sair, terceira pessoa masculina singular, sairá; sem ו antes do verbo; Jastrow II p. 925 / PDF 242. קדיש[ה ר]בה: Qaddisha grande, título com adjetivo רבה, grande; ה de קדישה e ר de רבה restaurados. מן: de. מ[דורה: morada dele; só o mem conservado.",
+   "portugues": "[vacat] Sairá o Qaddisha (קדישה, Santo) grande de [sua morada] [...]"
+  },
+  {
+   "numero": "6",
+   "versos": "1:4-5",
+   "original": "[… ר]בה ויופע ב[תקף] גבור[תה …]",
+   "conservado_milik": "ר]בה ויופע ב[ ] גברו[תה",
+   "analise": "ר]בה: grande, adjetivo de um nome perdido (exército, na restauração de Milik). ויופע: ו e imperfeito Afel de יפע, terceira pessoa masculina singular, e aparecerá; Jastrow I p. 586 / PDF 602, יפע aramaico, aparecer, Af. aparecer. ב[תקף]: em força; ב conservado, תקף restaurado. גבור[תה: nome גבורה, poder, com sufixo de terceira pessoa masculina singular restaurado, seu poder; Jastrow I p. 205 / PDF 221. Milik lê גברו[תה, com as letras em outra ordem, N6.",
+   "portugues": "[...] grande, e aparecerá na [força] de [seu] poder [...]"
+  },
+  {
+   "numero": "7",
+   "versos": "1:5-6",
+   "original": "[… קצו]ת ארעה ויזו[עון כ]ל קצו[ת …]",
+   "conservado_milik": "קצו]ת ארעה ויזו[עון כ]ל קצו[ת",
+   "analise": "קצו]ת: plural construto de קצה/קצת, extremidade, extremidades de; só o tav conservado. ארעה: terra, enfático com he. ויזו[עון: ו e Peal imperfeito de זוע, terceira pessoa masculina plural, e tremerão; Jastrow I p. 388 / PDF 404, זוע aramaico, mover-se, tremer; עון restaurado. כ]ל: todas; כ restaurado. קצו[ת: extremidades; tav restaurado. Milik dá a קצות ארעה sentido pessoal, N7.",
+   "portugues": "[...] [extremidades] da terra, e [tremerão] todas as extremidades [...]"
+  },
+  {
+   "numero": "8",
+   "versos": "1:6",
+   "original": "[…] רמן וי[…]",
+   "conservado_milik": "] רמן וי[",
+   "analise": "רמן: adjetivo de רום, ser alto, plural sem iod, alturas ou altos; Jastrow II p. 1460 / PDF 777, רום/רים aramaico, ser alto. Usado como substantivo; gênero e referente perdidos, N8. וי[: ו e prefixo de imperfeito; o verbo está perdido.",
+   "portugues": "[...] alturas [?], e [...]"
+  },
+  {
+   "numero": "9-15",
+   "versos": "",
+   "original": "[…]",
+   "conservado_milik": "] 9-15 [",
+   "analise": "Intervalo de lacuna sem palavras. Um registro de intervalo, não sete linhas traduzidas.",
+   "portugues": "[...]"
+  }
+ ],
+ "notas": [
+  {
+   "id": "N1",
+   "linhas": "i,1",
+   "texto": "חנך: Chanokh (Enoque), a pessoa de quem o livro fala. O fragmento escreve ḥnk, sem o waw de חנוך de 1QapGen II,19-24 e V,3. A forma portuguesa Chanokh é a do glossário; a grafia sem waw fica registrada no glossário como forma do testemunho, sem nova vocalização. Milik marca com círculo o ḥet e o nun como letras danificadas (transcrição diplomática, p. 340 / PDF 355). A restauração בה]ן, com as quais, pressupõe palavras de bênção na lacuna anterior (Milik p. 142-143 / PDF 157-158); o português segue só o que a edição imprime. O verbo abençoou, que Milik restaura antes de לבחירין, não está na Study Edition e não foi acrescentado; aos escolhidos fica sem verbo visível. בחיר: escolhido, Jastrow I p. 155 / PDF 171, imagem aberta."
+  },
+  {
+   "id": "N2",
+   "linhas": "i,2",
+   "texto": "מתלוהי: o sufixo -והי é o de nome plural, suas parábolas. Milik traduz sua parábola, no singular, como as versões etíope e grega; a Study Edition usa o plural. O português segue a forma escrita. מתל/מתלא: parábola, dito, comparação, Jastrow II p. 862 / PDF 179, imagem aberta. Termo enviado ao glossário. O verbo que rege a palavra (tomou, levantou, na restauração de Milik) está perdido."
+  },
+  {
+   "id": "N3",
+   "linhas": "i,3",
+   "texto": "מלי: palavras de. Milik registra que a leitura מלי é preferível a ממר, fala, pelo estudo dos traços (p. 143 / PDF 158). [irin]: a palavra está inteiramente restaurada; segue a forma irin (עירין, vigilantes) do glossário, já usada em 1QapGen II,1. וקדישין, e santos, fica em minúscula: é o plural dos seres, distinto do título singular Qaddisha. Milik lê nesta dupla irin e santos a designação dos anjos bons (p. 144 / PDF 159); isso é interpretação dele e não entrou no texto. כלה: tudo, literalmente todo ele."
+  },
+  {
+   "id": "N4",
+   "linhas": "i,4",
+   "texto": "As versões grega e etíope leem não para esta geração, mas para uma distante. A Study Edition imprime só להד]ן dentro da restauração; a negação, se existiu, está na lacuna e não foi traduzida. Milik prefere להדן a לכען ou לדן pela forma do grego (p. 144 / PDF 159). רחיק: distante, família רחק, estar distante, afastado, Jastrow II p. 1469 / PDF 786, imagem aberta; o inglês da Study Edition interpreta futura, aqui mantido o sentido espacial do adjetivo. אמלל: Pael imperfeito de מלל, falar, Jastrow II p. 792 / PDF 109, imagem aberta; falarei mantém o imperfeito, cujo valor de tempo é contextual. No etíope e no grego segue a frase sobre os escolhidos, que no rolo está toda na lacuna."
+  },
+  {
+   "id": "N5",
+   "linhas": "i,5",
+   "texto": "vacat: espaço deixado em branco. Milik imprime va[cat], com parte do espaço visível no couro (p. 340 / PDF 355); a Study Edition põe a palavra inteira entre colchetes. O espaço marca o início de nova seção, 1:3b nas versões. ינפק, sairá, vem sem e, ao contrário do grego; Milik registra o fato (p. 144 / PDF 159). נפק: sair, Jastrow II p. 925 / PDF 242, imagem aberta. Qaddisha (קדישה, Santo) grande: o título é o mesmo de 1QapGen II,14, VII,7 e XII,17, lá escrito קדישא; aqui o enfático termina em he, e a letra final é restauração. Grande traduz רבה, adjetivo, como no glossário."
+  },
+  {
+   "id": "N6",
+   "linhas": "i,6",
+   "texto": "ויופע: Afel de יפע, aparecer, Jastrow I p. 586 / PDF 602, imagem aberta; o verbete dá aparecer, levantar-se, e no Afel aparecer e enviar. גבור[תה: a Study Edition imprime גבור; a transcrição diplomática de Milik imprime גברו (p. 340 / PDF 355, imagem ampliada), com as letras em outra ordem. A diferença é de leitura entre as duas edições, não de sentido: as duas formas servem ao nome poder. Pela F37, mantém-se a forma recebida da Study Edition, com esta nota; a imagem das placas (Milik pl. I / PDF 456) não foi ampliada para decidir. גבורה: superioridade, força, poder, Jastrow I p. 205 / PDF 221, imagem aberta. Milik marca como danificadas as letras ב de בתקף e פ de ויופע. A palavra grande no início da linha é adjetivo de um nome perdido."
+  },
+  {
+   "id": "N7",
+   "linhas": "i,7",
+   "texto": "קצות ארעה: extremidades da terra; קצה/קצת, extremidade, fim, parte, Jastrow II p. 1409 / PDF 726, consulta registrada em 1QapGen I,10 e XIV, cabeçalho da página reaberto em 10/12/2026. Aqui o contexto geográfico favorece extremidades, sem [?]; em 1QapGen I,10 o mesmo nome ficou fim [?] e em XIV parte, por contexto diferente (variação registrada no glossário). Milik entende que קצות ארעה tem aqui sentido pessoal, os seres das extremidades da terra (p. 145 / PDF 160); a Study Edition traduz ends. Fica o literal. ויזועון: e tremerão, זוע aramaico, mover-se, tremer, hesitar, Jastrow I p. 388 / PDF 404, imagem aberta. A Study Edition traduz will split, se fenderão; a raiz conservada ויזו e o verbete sustentam tremer, e a outra leitura fica nesta nota."
+  },
+  {
+   "id": "N8",
+   "linhas": "i,8",
+   "texto": "רמן: plural de adjetivo da família רום, ser alto, Jastrow II p. 1460 / PDF 777, imagem aberta. A escrita sem iod não decide entre masculino e feminino, e o nome a que o adjetivo se ligava, se havia um, está perdido. Alturas [?] segue o uso como substantivo que a edição e Milik supõem (montes altos aparece na restauração de Milik). Milik marca o mem como danificado."
+  },
+  {
+   "id": "N9",
+   "linhas": "i,1-8",
+   "texto": "Divisão em versos: Milik numera à margem da transcrição diplomática o início de 1:2 a 1:6 (p. 340 / PDF 355): 1:2 começa depois de disse (linha 2), 1:3 depois de falarei (linha 4), 1:4 depois de morada (linha 5), 1:5 depois de poder (linha 6), 1:6 depois de extremidades (linha 7). O texto aqui segue as linhas do rolo, não os versos."
+  },
+  {
+   "id": "N10",
+   "linhas": "i,1-15",
+   "texto": "Texto-base: Study Edition p. 398 / PDF 423 (linhas 1-5) e p. 400 / PDF 425 (linhas 6-15), imagens abertas e ampliadas. Conferência do conservado: Milik, transcrição diplomática p. 340 / PDF 355, imagem aberta; comentário p. 142-145 / PDF 157-160, imagens abertas. Restaurações das versões, que são a maior parte da coluna, entram só onde a Study Edition as imprime, entre colchetes. Comparação posterior com o inglês da Study Edition, p. 399-401 / PDF 424-426: diferenças registradas em N2, N4 e N7; nenhuma omissão ou acréscimo encontrado no português."
+  }
+ ],
+ "estado": "rascunho; parada para revisão de estilo de Walber (primeira unidade do livro)",
+ "data": "10/12/2026"
+}

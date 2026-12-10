@@ -939,3 +939,12 @@ Os pontos que cada lote deixou para Walber no GLOSSARIO.md foram decididos (quin
 - Já resolvidos antes: ኰነነ (revisão de 6-15); profanar em 50 (nenhuma ocorrência); 47-50 sem frente A (F55); 48:10 (L095).
 - Por regra fechada (AGENTS, passo 5, e glossário): ይኩን jussivo, seja (26:28, 26:33); subjuntivos de 37:12; [com] em 43:9; ለነ, de nós, em 43:11 e 43:13; Amlak por Deus em 44:5 e 45:3; por causa da fome em 40:4, como 42:17 e 45:8.
 - Continua aberto: estacte [?] (3:27, 16:24, 42:20), pela F28.
+
+
+## 1 Enoque aramaico, 4Q201 (4QEna ar), 10/12/2026
+
+Material: 1 Enoque aramaico, testemunho 4Q201, texto-base Study Edition (F84). Coluna i em rascunho.
+
+| Identificação | Passagem | O que revisar | Nota da entrega | Estado |
+|---|---|---|---|---|
+| 4Q201-i-08 | [4Q201 i,8](05-traducao/mar-morto/03-enoque-aramaico/4q201-coluna-i.md) | רמן: gênero, referente e uso substantivo; alturas é proposta. | N8 | Revisão futura |

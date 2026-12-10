@@ -1506,3 +1506,16 @@ Resolvidos na triagem (05-traducao/jubileus/01-edicao-comparada/_trabalho/revisa
 - Continua aberto: estacte [?] (3:27, 16:24, 42:20), pela F28.
 
 Registro das trocas: 05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/pontos-lotes/aplicadas.json.
+
+
+## 1 Enoque aramaico, 4Q201 i: propostas, 10/12/2026
+
+Dicionário: Jastrow, 1903, imagens abertas. Texto-base: Study Edition (F84). Formas em uso no rascunho; aprovação de Walber pendente.
+
+| Original | Língua | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta Jastrow | Limite |
+|---|---|---|---|---|---|---|---|
+| חנך | aramaico | ḥnk, consoantes | Chanokh (Enoque) | nome pessoal | 4Q201 i,1 | I p. 481 / PDF 497, menção em חנוכה (consulta de 1QapGen) | Grafia sem waw do testemunho, mesma pessoa de חנוך em 1QapGen; forma portuguesa não muda. |
+| מתל; מתלא | aramaico | matal, convencional | parábola | parábola, dito, comparação | 4Q201 i,2, מתלוהי, suas parábolas | II p. 862 / PDF 179 | O sufixo de i,2 é de plural; Milik e as versões têm singular. |
+| קדישה | aramaico | qaddîšāʾ, convencional | Qaddisha | Santo | 4Q201 i,5, com רבה, grande | II p. 1315 / PDF 632 | Mesmo título de קדישא em 1QapGen, aqui com he final; o he é restaurado. |
+
+Escolhas contextuais: קצות ארעה, extremidades da terra, 4Q201 i,7, Jastrow II p. 1409 / PDF 726; a mesma família ficou fim [?] em 1QapGen I,10 e parte em XIV, por contexto. בחיר, escolhido, I p. 155 / PDF 171; רחיק, distante, II p. 1469 / PDF 786; מלל Pael, falar, II p. 792 / PDF 109; נפק, sair, II p. 925 / PDF 242; יפע Afel, aparecer, I p. 586 / PDF 602; גבורה, poder, I p. 205 / PDF 221; זוע, tremer, I p. 388 / PDF 404; רום, ser alto, II p. 1460 / PDF 777, רמן alturas [?]. Reutilizados sem nova grafia: irin (עירין, vigilantes) e santos (קדישין).

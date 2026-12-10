@@ -964,3 +964,14 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Pergunta a Walber, uma só, com recomendação: qual testemunho seguir. Resposta: 4Q201, Enoque a (F84). A pergunta dizia 11 unidades para 4Q204; a contagem dá 10. O erro não mexe na escolha.
 - Plano publicado: [PLANO-ENOQUE-ARAMAICO.md](PLANO-ENOQUE-ARAMAICO.md), página https://claude.ai/artifact/AJGaUM7vzkqdDQHgAN3w9a. Próxima etapa: preparar a fonte de 4Q201 numa sessão nova.
 - Nenhuma linha traduzida. Scripts do levantamento ficaram na pasta temporária da sessão; os resultados estão no CATALOGO.md.
+
+## 10/12/2026: 1 Enoque aramaico, fonte e coluna i (F85)
+
+- Pergunta a Walber sobre as peças de 4Q201 vi que só Milik lê como 12:4-6: resposta "Nota, com [?]", registrada na F85.
+- Fonte: as linhas aramaicas da Study Edition, p. 398-404 / PDF 423-429, foram extraídas por script caractere a caractere. A extração por palavras invertia a ordem e os colchetes. Seis colunas, numeração da edição, gravadas em _trabalho/4q201-colunas-i-vi-original.txt. Coluna i conferida nas imagens ampliadas da Study Edition (PDF 423 e 425) e na transcrição diplomática de Milik (p. 340 / PDF 355).
+- Coluna i: análise por linha antes do português; Jastrow aberto em imagem em 10 verbetes (בחיר I p.155; מתל II p.862; רחק II p.1469; מלל II p.792; נפק II p.925; יפע I p.586; גבורה I p.205; זוע I p.388; רום II p.1460; cabeçalho de II p.1409 para קצת); עיר e קדיש pelas consultas do glossário. Comentário de Milik lido nas p. 142-145 / PDF 157-160.
+- Diferenças registradas em nota: מתלוהי no plural (Milik singular); negação de 1:2 ausente da restauração impressa; vacat em i,5; גבור (Study Edition) e גברו (Milik) em i,6, mantida a forma recebida pela F37; sentido pessoal de קצות ארעה em Milik; will split da Study Edition contra tremerão (זוע); רמן, alturas [?].
+- Conferência palavra por palavra, depois comparação com o inglês da Study Edition (p. 399-401): sem omissão nem acréscimo.
+- Glossário: חנך (grafia sem waw), מתל, קדישה, קצות; REVISAO-PENDENTE: 4Q201-i-08.
+- Plano: etapas 3 e 4 feitas, 5 (estilo de Walber) é a próxima; artefato republicado no mesmo link.
+- Pendente: revisão de estilo de Walber; commit da pasta 05-traducao/mar-morto/03-enoque-aramaico/, que a sessão de origem pediu para não incluir em commit sem combinar.
