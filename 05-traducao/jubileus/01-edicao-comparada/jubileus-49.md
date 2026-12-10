@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ተዘከር ፡ ትእዛዘ ፡ ዘአዘዘከ ፡ እግዚአብሔር ፡ በእንተ ፡ ፋሲካ ፡ ከመ ፡ ትግበር ፡ በጊዜሁ ፡ አመ ፡ ዐሡሩ ፡ ወረቡዑ ፡ ለወርኅ ፡ ቀዳማዊ ፡ ከመ ፡ ትጥብሖ ፡ ዘእንበለ ፡ ይምሰይ ፡ ወከመ ፡ ይብልዕዎ ፡ በሌሊት ፡ አመ ፡ ምሴት ፡ ዘዐሡር ፡ ወኀሙስ ፡ እምጊዜ ፡ ዕርበተ ፡ ፀሐይ ፡
 
-Lembra-te do mandamento que Egziabher te ordenou acerca da Fasika: que a faças no seu tempo, no décimo quarto [dia] do primeiro mês; que o abatas antes que anoiteça, e que o comam de noite, na tarde do décimo quinto, desde a hora do pôr do sol.
+Lembra-te do mandamento que Egziabher te ordenou acerca da Fasika: que [a] faças no seu tempo, no décimo quarto [dia] do primeiro mês; que o abatas antes que anoiteça, e que o comam de noite, na tarde do décimo quinto, desde a hora do pôr do sol.
 
 [Nota J49-N01](#j49-n01)
 
@@ -19,7 +19,7 @@ Lembra-te do mandamento que Egziabher te ordenou acerca da Fasika: que a faças 
 
 እስመ ፡ በዛቲ ፡ ሌሊት ፡ ቀዳሜ ፡ በዓል ፡ ይእቲ ፡ ወቀዳሜ ፡ ፍሥሐ ፡ ይእቲ ፡ አንትሙ ፡ ትነብሩ ፡ ትብልዑ ፡ ጳስካ ፡ በግብጽ ። ወኵሎን ፡ ኀይላቲሁ ፡ ለመስቴማ ፡ ተፈነወ ፡ ከመ ፡ ይቅትል ፡ ኵሎ ፡ በኵረ ፡ በምድረ ፡ ግብጽ ፡ እምበኵሩ ፡ ለፈርዖን ፡ እስከ ፡ በኵረ ፡ ላእኪት ፡ ፄዋዊት ፡ እንተ ፡ ማሕረፅ ፡ ወላዕለ ፡ እንስሳኒ ፡
 
-Porque nesta noite é o início da festa e é o início da alegria. Vós estáveis comendo a Paska no Gebts, e todas as forças de Mastema foram enviadas para matar todo primogênito na terra do Gebts, desde o primogênito do Faron até o primogênito da serva cativa que [está] no moinho, e também sobre o gado.
+Porque nesta noite é o início da festa e é o início da alegria. Vós estáveis comendo a Paska no Gebts, e todas as forças de Mastema foram enviadas para matar todo primogênito na terra do Gebts, desde o primogênito do Faron até o primogênito da criada cativa que [está] no moinho, e também sobre o gado.
 
 [Nota J49-N02](#j49-n02)
 
@@ -51,7 +51,7 @@ E houve no Gebts flagelo muito grande, e não havia casa no Gebts em que não ho
 
 ወኵሉ ፡ እስራኤል ፡ ይነብር ፡ እንዘ ፡ ይበልዕ ፡ ሥጋ ፡ ጳስካ ፡ ወእንዘ ፡ ይሰቲ ፡ ወይነ ፡ ወይሴብሕ ፡ ወይባርክ ፡ ወያአኵት ፡ እግዚአብሔር ፡ አምላከ ፡ አበዊሁ ፡ ወድልወ ፡ ይከውን ፡ ለወፂእ ፡ እምአርዑተ ፡ ግብጽ ፡ ወእምቅኔ ፡ እኪት ፡
 
-E todo Esrael estava comendo a carne da Paska, e bebendo vinho, e louvando, bendizendo e dando graças a Egziabher, o Amlak dos seus pais; e estava pronto para sair do jugo do Gebts e da servidão má.
+E todo Esrael estava comendo a carne da Paska, e bebendo vinho, e louvando, e bendizendo, e dando graças a Egziabher, o Amlak dos seus pais; e estava pronto para sair do jugo do Gebts e da servidão má.
 
 [Nota J49-N06](#j49-n06)
 
@@ -75,7 +75,7 @@ Porque é ordenança eterna e gravada nas tábuas do céu para os filhos de Esra
 
 ወብእሲ ፡ እንዘ ፡ ንጹሕ ፡ ውእቱ ፡ ወኢመጽአ ፡ ይግበሮ ፡ በጊዜ ፡ ዕለቱ ፡ ለአብኦ ፡ ቍርባን ፡ ዘይሠምር ፡ ቅድመ ፡ እግዚአብሔር ፡ ወለበሊዕ ፡ ወለሰቲይ ፡ በቅድመ ፡ እግዚአብሔር ፡ በዕለተ ፡ በዓሉ ፡ ወይሠረው ፡ ውእቱ ፡ ብእሲ ፡ ዘንጹሕ ፡ ወቅሩብ ፡ እስመ ፡ ቍርባነ ፡ እግዚአብሔር ፡ ኢያብአ ፡ በጊዜሁ ፡ ወኀጢአተ ፡ ይነሥእ ፡ ውእቱ ፡ ብእሲ ፡ ለርእሱ ፡
 
-E o homem que está puro e não veio fazê-la no tempo do seu dia, para trazer oferta agradável diante de Egziabher e para comer e beber diante de Egziabher no dia da sua festa: seja extirpado esse homem que é puro e está perto, porque não trouxe a oferta de Egziabher no seu tempo; esse homem tomará o pecado sobre si mesmo.
+E o homem que está puro e não veio fazê-la no tempo do seu dia, para trazer oferta agradável diante de Egziabher e para comer e para beber diante de Egziabher no dia da sua festa, e seja extirpado esse homem que é puro e está perto, porque não trouxe a oferta de Egziabher no seu tempo; e esse homem tomará o pecado sobre si mesmo.
 
 [Nota J49-N09](#j49-n09)
 
@@ -107,7 +107,7 @@ E não convém abatê-la em nenhum tempo da luz, senão no tempo do limite da ta
 
 ወኢይከውን ፡ ያብስልዎ ፡ በማይ ፡ ወኢይብልዕዎ ፡ ጥራየ ፡ አላ ፡ ጥቡሰ ፡ በእሳት ፡ ብሱለ ፡ በእሳት ፡ በአስተሐምሞ ፡ ርእስ ፡ ምስለ ፡ ንዋየ ፡ ውስጡ ፡ ወምስለ ፡ እገሪሁ ። ይጥብስዎ ፡ በእሳት ፡ ወአልቦ ፡ ሰቢረ ፡ ዐጽም ፡ እምውስቴቱ ፡ ምንተኒ ፡ እስመ ፡ ኢይትቀጠቀጥ ፡ እምውሉደ ፡ እስራኤል ፡ ምንተሂ ፡ ዐጽም ፡
 
-E não a cozam na água, nem a comam crua, mas assada no fogo, cozida no fogo, com cuidado, a cabeça[?] com as suas vísceras e com os seus pés. Assem-na no fogo; e não se quebre nela osso algum, porque dos filhos de Esrael não será esmagado osso algum.
+E não convém que a cozam na água, nem a comam crua, mas assada no fogo, cozida no fogo, com cuidado, a cabeça[?] com as suas vísceras e com os seus pés. Assem-na no fogo; e não se quebre nela osso algum, porque dos filhos de Esrael não será esmagado osso algum.
 
 [Nota J49-N13](#j49-n13)
 
@@ -115,7 +115,7 @@ E não a cozam na água, nem a comam crua, mas assada no fogo, cozida no fogo, c
 
 በእንተዝ ፡ አዘዞሙ ፡ እግዚአብሔር ፡ ለውሉደ ፡ እስራኤል ፡ ከመ ፡ ይግበሩ ፡ ጳስካ ፡ በዕለተ ፡ ጊዜሁ ። ወኢይከውን ፡ ሰቢረ ፡ ዐጽም ፡ ምንተሂ ፡ እምኔሁ ፡ እስመ ፡ ዕለተ ፡ በዓል ፡ ይእቲ ፡ ወዕለት ፡ እዝዝት ፡ ይእቲ ፡ ወአልቦ ፡ ተዐድዎ ፡ እምውስቴቱ ፡ ዕለተ ፡ እምዕለት ፡ ወእምወርኅ ፡ ወርኅ ፡ እስመ ፡ አመ ፡ ዕለተ ፡ በዓሉ ፡ ይትገበር ።
 
-Por isso Egziabher ordenou aos filhos de Esrael que façam a Paska no dia do seu tempo; e não se quebre dela osso algum, porque é dia de festa e é dia ordenado, e não há passagem[?] dele de um dia de [seu] dia, nem de mês [para] mês; porque no dia da sua festa seja feita.
+Por isso Egziabher ordenou aos filhos de Esrael que façam a Paska no dia do seu tempo; e não convém que se quebre dela osso algum, porque é dia de festa e é dia ordenado, e não há passagem[?] dele de um dia de [seu] dia, nem de mês [para] mês; porque no dia da sua festa seja feita.
 
 [Nota J49-N14](#j49-n14)
 
@@ -139,7 +139,7 @@ E não será mais [lícito] comê-la fora da casa do santuário de Egziabher, e 
 
 ኵሉ ፡ ሰብእ ፡ ዘመጽአ ፡ በዕለቱ ፡ ይብልዖ ፡ በቤተ ፡ መቅደሱ ፡ ለአምላክክሙ ፡ በቅድመ ፡ እግዚአብሔር ፡ ዘእምዕሥራ ፡ ዓመት ፡ ወላዕለ ፡ እስመ ፡ ከመዝ ፡ ተጽሕፈ ፡ ወተሠርዐ ፡ ከመ ፡ ይብልዕዎ ፡ በቤተ ፡ መቅደሱ ፡ ለእግዚአብሔር ።
 
-Todo homem que vier no seu dia coma-a na casa do santuário do vosso Amlak, diante de Egziabher, de vinte anos para cima; porque assim foi escrito e ordenado: que a comam na casa do santuário de Egziabher.
+Todo homem que vier no seu dia coma-a na casa do santuário do vosso Amlak, diante de Egziabher, de vinte anos e para cima; porque assim foi escrito e ordenado: que a comam na casa do santuário de Egziabher.
 
 [Nota J49-N17](#j49-n17)
 
@@ -147,7 +147,7 @@ Todo homem que vier no seu dia coma-a na casa do santuário do vosso Amlak, dian
 
 ወእምከመ ፡ ቦኡ ፡ ውሉደ ፡ እስራኤል ፡ ውስተ ፡ ምድር ፡ እንተ ፡ ይእኅዙ ፡ ውስተ ፡ ምድረ ፡ ከናአን ፡ ወይተክሉ ፡ ደብተራ ፡ እግዚአብሔር ፡ ማእከለ ፡ ምድር ፡ ውስተ ፡ አሐዱ ፡ እምነ ፡ ሠራዊቶሙ ፡ እስከ ፡ አመ ፡ ይትሐነጽ ፡ መቅደሱ ፡ ለእግዚአብሔር ፡ በዲበ ፡ ምድር ። ወይኩኑ ፡ እንዘ ፡ ይመጽኡ ፡ ወይገብሩ ፡ ጳስከ ፡ በማእከለ ፡ ደብተራሁ ፡ ለእግዚአብሔር ፡ ወይጠብሕዎ ፡ በቅድመ ፡ እግዚአብሔር ፡ እምዓመት ፡ በዓመት ።
 
-E quando os filhos de Esrael entrarem na terra que possuirão, na terra de Kanaan, e armarem a tenda de Egziabher no meio da terra, em uma das suas hostes, até que seja construído o santuário de Egziabher sobre a terra, estejam vindo e fazendo a Paska no meio da tenda de Egziabher, e abatam-na diante de Egziabher de ano em ano.
+E quando os filhos de Esrael entrarem na terra que possuirão, na terra de Kanaan, e armarem a tenda de Egziabher no meio da terra, em uma das suas hostes, até que seja construído o santuário de Egziabher sobre a terra, e estejam vindo e fazendo a Paska no meio da tenda de Egziabher, e abatam-na diante de Egziabher de ano em ano.
 
 [Nota J49-N18](#j49-n18)
 
@@ -171,7 +171,7 @@ E farão subir o sangue dela à base[?] do altar, e ponham a gordura sobre o fog
 
 ወኢይክሉ ፡ ገቢረ ፡ ጳስካ ፡ በአህጉሪሆሙ ፡ ወበኵሉ ፡ በሓውርት ፡ ዘእንበለ ፡ በቅድመ ፡ ደብተራ ፡ እግዚአብሔር ፡ ወእመ ፡ አኮ ፡ በቅድመ ፡ ቤት ፡ ኀበ ፡ ኀደረ ፡ ስመ ፡ ዚአሁ ፡ ወስቴቱ ፡ ወኢይስሕቱ ፡ ድኅረ ፡ እግዚአብሔር ።
 
-E não poderão fazer a Paska nas suas cidades, nem em região alguma, senão diante da tenda de Egziabher, ou diante da casa em que habitou o seu nome, nela; e não se desviem de seguir Egziabher.
+E não poderão fazer a Paska nas suas cidades, nem em região alguma, senão diante da tenda de Egziabher, e, se não, diante da casa em que habitou o seu nome, nela; e não se desviem de seguir Egziabher.
 
 [Nota J49-N21](#j49-n21)
 
@@ -187,7 +187,7 @@ E tu também, Muse, ordena aos filhos de Esrael que guardem a ordenança da Pask
 
 እስመ ፡ ዛተ ፡ በዓለ ፡ በውልዋሌ ፡ ገበርክምዋ ፡ አመ ፡ ትወፅኡ ፡ እምግብጽ ፡ እስከ ፡ አመ ፡ ተዐድዉ ፡ ባሕረ ፡ ውስተ ፡ ገዳመ ፡ ሱር ፡ እስመ ፡ በኀበ ፡ ድንጋገ ፡ ባሕር ፡ ሰለጥክምዋ ።
 
-Porque esta festa fizestes com agitação[?] quando saíeis do Gebts, até que atravessaram[?] o mar para o deserto de Sur; porque junto à margem do mar a completastes.
+Porque esta festa a fizestes com agitação[?] quando saíeis do Gebts, até que atravessaram[?] o mar para o deserto de Sur; porque junto à margem do mar a completastes.
 
 [Nota J49-N23](#j49-n23)
 
@@ -197,13 +197,13 @@ Porque esta festa fizestes com agitação[?] quando saíeis do Gebts, até que a
 
 ### J49-N01: Fasika; décimo quarto; imolar
 
-CSCO510 p.245-251/PDF262-268, 49:1. ፋሲካ: Fasika (Páscoa), nome novo no glossário (Leslau fāsikā p.168/PDF220: Passover, do grego paskha); em 49:2 e no resto do capítulo o texto usa a outra forma, ጳስካ, Paska, mantida como está. ትእዛዝ: mandamento, singular; o inglês tem plural. ዐሡሩ ፡ ወረቡዑ: décimo quarto [dia], ordinal de data; ዐሡሩ pelo impresso (ver a conferência). ጠብሐ: abater, como 7:30 e 22:3 (Leslau ṭabḥa p.585/PDF637: slaughter, sacrifice). መሰየ: entardecer (masya p.368/PDF420). ዕርበት: ocaso (ʿərbat p.69/PDF121). Transcrição corrigida contra o impresso: recebido ዐሡር, impresso ዐሡሩ; CSCO510 p.245/PDF262, linha 15, ampliação a 3,5x; lema do aparato ዐሡሩ (ዐሡር 25 35 44). Última letra ሩ, como em ዐሡሩ de 49:10 (PDF265, linha 6); a forma recebida é a variante de três manuscritos.
+CSCO510 p.245-251/PDF262-268, 49:1. ፋሲካ: Fasika (Páscoa), nome novo no glossário (Leslau fāsikā p.168/PDF220: Passover, do grego paskha); em 49:2 e no resto do capítulo o texto usa a outra forma, ጳስካ, Paska, mantida como está. ትእዛዝ: mandamento, singular; o inglês tem plural. ትግበር: sem sufixo de objeto no impresso (ትግበሮ em 12 17 44, CSCO510 p.245/PDF262, aparato); o a do português é suplemento e vai entre colchetes. ዐሡሩ ፡ ወረቡዑ: décimo quarto [dia], ordinal de data; ዐሡሩ pelo impresso (ver a conferência). ጠብሐ: abater, como 7:30 e 22:3 (Leslau ṭabḥa p.585/PDF637: slaughter, sacrifice). መሰየ: entardecer (masya p.368/PDF420). ዕርበት: ocaso (ʿərbat p.69/PDF121). Transcrição corrigida contra o impresso: recebido ዐሡር, impresso ዐሡሩ; CSCO510 p.245/PDF262, linha 15, ampliação a 3,5x; lema do aparato ዐሡሩ (ዐሡር 25 35 44). Última letra ሩ, como em ዐሡሩ de 49:10 (PDF265, linha 6); a forma recebida é a variante de três manuscritos.
 
 <a id="j49-n02"></a>
 
-### J49-N02: Nesta noite; Paska; serva do moinho
+### J49-N02: Nesta noite; Paska; criada do moinho
 
-CSCO510 p.245-251/PDF262-268, 49:2. በዛቲ ፡ ሌሊት: nesta noite, com a preposição que o primeiro português deixava cair. ጳስካ: Paska, nome novo no glossário, forma grega do nome (Leslau pāskā p.416/PDF468: Passover); grafias ጳስከ e ጰስከ em 49:10 e 49:18, mesma forma portuguesa. ትነብሩ ፡ ትብልዑ: estáveis comendo, ነበረ com imperfeito. ኀይላት: forças, aqui de Mastema e em 49:4 de Egziabher. ቀተለ: matar, como o siríaco e o Êxodo etíope; o hebraico de Êx 12:29 tem feriu (CSCO511 p.315/PDF352). ፄዋዊ: cativo (ḍewāwi p.153/PDF205). ማሕረፅ: moinho (māḥ(ə)raḍ p.241/PDF293: mill, millstone). ወላዕለ ፡ እንስሳኒ: e também sobre o gado; Charles queria emendar por Êx 11:5, sem apoio nos manuscritos. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.245-251/PDF262-268, 49:2. በዛቲ ፡ ሌሊት: nesta noite, com a preposição que o primeiro português deixava cair. ጳስካ: Paska, nome novo no glossário, forma grega do nome (Leslau pāskā p.416/PDF468: Passover); grafias ጳስከ e ጰስከ em 49:10 e 49:18, mesma forma portuguesa. ትነብሩ ፡ ትብልዑ: estáveis comendo, ነበረ com imperfeito. ኀይላት: forças, aqui de Mastema e em 49:4 de Egziabher. ቀተለ: matar, como o siríaco e o Êxodo etíope; o hebraico de Êx 12:29 tem feriu (CSCO511 p.315/PDF352). ላእኪት: criada, como ለአኪት em 28:3, 44:19 e 44:27 (pelo glossário, que cita Leslau laʾāki p.303/PDF355). ፄዋዊ: cativo (ḍewāwi p.153/PDF205). ማሕረፅ: moinho (māḥ(ə)raḍ p.241/PDF293: mill, millstone). ወላዕለ ፡ እንስሳኒ: e também sobre o gado; Charles queria emendar por Êx 11:5, sem apoio nos manuscritos. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j49-n03"></a>
 
@@ -243,9 +243,9 @@ CSCO510 p.245-251/PDF262-268, 49:8. ሥርዐት ፡ ዘለዓለም: ordenança
 
 <a id="j49-n09"></a>
 
-### J49-N09: Puro e perto; desarraigado; pecado
+### J49-N09: Puro e perto; extirpado; pecado
 
-CSCO510 p.245-251/PDF262-268, 49:9. ለአብኦ: ኦ/አ indistinto no impresso (ver a conferência). ቍርባን: oferta, como o glossário. ይሠረው: seja extirpado (Leslau śarrawa p.535/PDF587: root out, extirpate); a forma é passiva, ይሠረው pelo impresso (ver a conferência). ቅሩብ: perto (qərub p.440/PDF492). O latim tem não saberá em lugar de não veio, e imundo por puro, erro (CSCO511 p.317/PDF354). በዕለተ ፡ በዓሉ: da festa dele ou dela. ርእስ: cabeça, aqui reflexivo, sobre si mesmo. Transcrição corrigida contra o impresso: recebido ወይሠረዉ, impresso ወይሠረው; CSCO510 p.248/PDF265, linha 2, ampliação a 10x; lema do aparato ይሠረው (ይሠርዎ 21 38; -ዉ 58). Última letra ው, igual ao ው de ውእቱ ao lado; a forma recebida é a variante do manuscrito 58.
+CSCO510 p.245-251/PDF262-268, 49:9. ለአብኦ: ኦ/አ indistinto no impresso (ver a conferência). ቍርባን: oferta, como o glossário. ወይሠረው: e seja extirpado; o ወ abre a apódose depois do sujeito longo (F51). ይሠረው: seja extirpado (Leslau śarrawa p.535/PDF587: root out, extirpate); a forma é passiva, ይሠረው pelo impresso (ver a conferência). ቅሩብ: perto (qərub p.440/PDF492). O latim tem não saberá em lugar de não veio, e imundo por puro, erro (CSCO511 p.317/PDF354). በዕለተ ፡ በዓሉ: da festa dele ou dela. ርእስ: cabeça, aqui reflexivo, sobre si mesmo. Transcrição corrigida contra o impresso: recebido ወይሠረዉ, impresso ወይሠረው; CSCO510 p.248/PDF265, linha 2, ampliação a 10x; lema do aparato ይሠረው (ይሠርዎ 21 38; -ዉ 58). Última letra ው, igual ao ው de ውእቱ ao lado; a forma recebida é a variante do manuscrito 58.
 
 <a id="j49-n10"></a>
 
@@ -269,13 +269,13 @@ CSCO510 p.245-251/PDF262-268, 49:12. ጠቢሖቱ: o seu abater, infinitivo de �
 
 ### J49-N13: Cru, assado, cozido; com cuidado; ossos
 
-CSCO510 p.245-251/PDF262-268, 49:13. አብሰለ: cozer (Leslau ʾabsala p.109/PDF161); ብሱል, cozido, do mesmo verbo; Charles emendou ብሱለ para comam-no, o editor mantém o ge'ez (CSCO511 p.319/PDF356). ጥራይ: cru (ṭərāy p.598/PDF650). ጠበሰ: assar (ṭabasa p.586/PDF638). በአስተሐምሞ: com cuidado (ʾastaḥāmama p.233/PDF285: take pains, do something with care); o latim tem diligenter, e a LXX de Êx 12:11 μετὰ σπουδῆς. ርእስ: a cabeça; o primeiro português lia cuidado da cabeça; o paralelo de Êx 12:9, a cabeça com as pernas e as vísceras, favorece abrir aqui a enumeração, como o inglês; muitos manuscritos e o latim têm a sua cabeça. As duas leituras ficam com [?]. O Leslau registra a locução baʾastaḥammo, carefully, eagerly, ao lado de ʾastaḥammo(t), care, e dá ao verbo também take care of, look after (ʾastaḥāmama p.233/PDF285): a gramática admite as duas construções. O aparato (CSCO510 p.249/PDF266, ampliado) tem ርእሶ em 12 35 39 42 44 48 58, ርእሱ em 21, ርእሰ em 63 e ርእዮ em 38; o texto-base, ርእስ, sem sufixo nem desinência de acusativo, não decide. ንዋየ ፡ ውስጡ: as suas vísceras, literal os objetos do seu interior. እግር: pé (ʾəgr p.11/PDF63); o hebraico tem pernas. ቀጥቀጠ: esmagar (qaṭqaṭa p.454/PDF506); o latim fala de tribulação, provável confusão grega; o editor mantém os ossos. ምንተኒ e, logo depois, ምንተሂ: assim no impresso (ver a conferência). Divisor depois de ዐጽም pelo impresso. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ዐጽም ።, impresso ዐጽም ፡; CSCO510 p.249/PDF266, linha 3, ampliação a 8x. Pontuação: divisor de palavra no fim do versículo, como no impresso.
+CSCO510 p.245-251/PDF262-268, 49:13. ወኢይከውን ፡ ያብስልዎ: não convém que a cozam, como ኢይከውን de 49:12 (não convém) e de 49:16 (não será [lícito]); o primeiro português deixava cair o verbo. አብሰለ: cozer (Leslau ʾabsala p.109/PDF161); ብሱል, cozido, do mesmo verbo; Charles emendou ብሱለ para comam-no, o editor mantém o ge'ez (CSCO511 p.319/PDF356). ጥራይ: cru (ṭərāy p.598/PDF650). ጠበሰ: assar (ṭabasa p.586/PDF638). በአስተሐምሞ: com cuidado (ʾastaḥāmama p.233/PDF285: take pains, do something with care); o latim tem diligenter, e a LXX de Êx 12:11 μετὰ σπουδῆς. ርእስ: a cabeça; o primeiro português lia cuidado da cabeça; o paralelo de Êx 12:9, a cabeça com as pernas e as vísceras, favorece abrir aqui a enumeração, como o inglês; muitos manuscritos e o latim têm a sua cabeça. As duas leituras ficam com [?]. O Leslau registra a locução baʾastaḥammo, carefully, eagerly, ao lado de ʾastaḥammo(t), care, e dá ao verbo também take care of, look after (ʾastaḥāmama p.233/PDF285): a gramática admite as duas construções. O aparato (CSCO510 p.249/PDF266, ampliado) tem ርእሶ em 12 35 39 42 44 48 58, ርእሱ em 21, ርእሰ em 63 e ርእዮ em 38; o texto-base, ርእስ, sem sufixo nem desinência de acusativo, não decide. ንዋየ ፡ ውስጡ: as suas vísceras, literal os objetos do seu interior. እግር: pé (ʾəgr p.11/PDF63); o hebraico tem pernas. ቀጥቀጠ: esmagar (qaṭqaṭa p.454/PDF506); o latim fala de tribulação, provável confusão grega; o editor mantém os ossos. ምንተኒ e, logo depois, ምንተሂ: assim no impresso (ver a conferência). Divisor depois de ዐጽም pelo impresso. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ዐጽም ።, impresso ዐጽም ፡; CSCO510 p.249/PDF266, linha 3, ampliação a 8x. Pontuação: divisor de palavra no fim do versículo, como no impresso.
 
 <a id="j49-n14"></a>
 
 ### J49-N14: Dia ordenado; passagem; porque
 
-CSCO510 p.245-251/PDF262-268, 49:14. እዙዝ: ordenado (Leslau ʾəzzuz p.53/PDF105). ተዐድዎ: passagem, infinitivo de ተዐደወ, passar além, também transgredir (p.56/PDF108). ዕለተ e ወርኅ são objetos do infinitivo; o editor nota que as preposições sofreram na transmissão e que እምውስቴቱ, dele, masculino, não se refere a ዕለት, feminino (CSCO511 p.320-321/PDF357-358). O sentido é que a festa não sai do seu dia nem do seu mês. O aparato (CSCO510 p.249/PDF266, ampliado) mostra copistas mexendo nas mesmas palavras: ውስቴታ, feminino, em 20, que se referiria a ዕለት; ዕለት por ዕለተ³ em 12 21 58 63; no segundo ወርኅ, ለወርኅ em 12 21 35 44 e እምወርኅ em 20; ተዐድዎተ em 25 e ተዐድዎት em 44. Nenhuma variante resolve a construção. Fica [?]. O primeiro português tinha para outro sem colchetes. ምንተሂ ፡ ዐጽም: o acusativo onde se esperaria o nominativo; Charles mudou para ምንትሂ. እስመ: porque; o latim tem sed, mas, e o editor pensa no hebraico כי nesse sentido. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.245-251/PDF262-268, 49:14. ወኢይከውን ፡ ሰቢረ: não convém que se quebre, como ኢይከውን de 49:12 e de 49:13. እዙዝ: ordenado (Leslau ʾəzzuz p.53/PDF105). ተዐድዎ: passagem, infinitivo de ተዐደወ, passar além, também transgredir (p.56/PDF108). ዕለተ e ወርኅ são objetos do infinitivo; o editor nota que as preposições sofreram na transmissão e que እምውስቴቱ, dele, masculino, não se refere a ዕለት, feminino (CSCO511 p.320-321/PDF357-358). O sentido é que a festa não sai do seu dia nem do seu mês. O aparato (CSCO510 p.249/PDF266, ampliado) mostra copistas mexendo nas mesmas palavras: ውስቴታ, feminino, em 20, que se referiria a ዕለት; ዕለት por ዕለተ³ em 12 21 58 63; no segundo ወርኅ, ለወርኅ em 12 21 35 44 e እምወርኅ em 20; ተዐድዎተ em 25 e ተዐድዎት em 44. Nenhuma variante resolve a construção. Fica [?]. O primeiro português tinha para outro sem colchetes. ምንተሂ ፡ ዐጽም: o acusativo onde se esperaria o nominativo; Charles mudou para ምንትሂ. እስመ: porque; o latim tem sed, mas, e o editor pensa no hebraico כי nesse sentido. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j49-n15"></a>
 
@@ -293,19 +293,19 @@ CSCO510 p.245-251/PDF262-268, 49:16. እንከ: não mais, que distingue a prime
 
 ### J49-N17: Quem vier; vinte anos
 
-CSCO510 p.245-251/PDF262-268, 49:17. ዘእምዕሥራ ፡ ዓመት ፡ ወላዕለ: de vinte anos para cima, como no Rolo do Templo (11QT 17:8); o latim tem quem passar pelo recenseamento, que o editor liga a Êx 30:14 (CSCO511 p.322/PDF359). ተጽሕፈ ፡ ወተሠርዐ: foi escrito e ordenado.
+CSCO510 p.245-251/PDF262-268, 49:17. ዘእምዕሥራ ፡ ዓመት ፡ ወላዕለ: de vinte anos para cima, como no Rolo do Templo (11QT 17:8); o latim tem quem passar pelo recenseamento, que o editor liga a Êx 30:14 (CSCO511 p.322/PDF359). ዘመጽአ: perfeito no ge’ez; o português usa vier, porque é frase de lei para o futuro, como fizerem em 49:15. ተጽሕፈ ፡ ወተሠርዐ: foi escrito e ordenado.
 
 <a id="j49-n18"></a>
 
 ### J49-N18: Armar a tenda; hostes; estejam vindo
 
-CSCO510 p.245-251/PDF262-268, 49:18. ተከለ: armar a tenda; literal plantar (CSCO511 p.323/PDF360). ደብተራ: tenda, como o glossário. ሠራዊት: hostes (Leslau sarwe p.515/PDF567: army, company, host, grafado com ሰ); o latim tem tribo, e o inglês tribal groups; as hostes são as divisões das tribos, como em Nm 10:28. O primeiro português tinha tribos com [?]; agora fica a palavra do texto. ወይኩኑ ፡ እንዘ ፡ ይመጽኡ ፡ ወይገብሩ: estejam vindo e fazendo, continuidade, como em 49:10. ጳስከ: grafia de ጳስካ, Paska. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.245-251/PDF262-268, 49:18. ተከለ: armar a tenda; literal plantar (CSCO511 p.323/PDF360). ደብተራ: tenda, como o glossário. ሠራዊት: hostes (Leslau sarwe p.515/PDF567: army, company, host, grafado com ሰ); o latim tem tribo, e o inglês tribal groups; as hostes são as divisões das tribos, como em Nm 10:28. O primeiro português tinha tribos com [?]; agora fica a palavra do texto. ወይኩኑ ፡ እንዘ ፡ ይመጽኡ ፡ ወይገብሩ: e estejam vindo e fazendo (o primeiro ወ é de apódose), continuidade, como em 49:10. ጳስከ: grafia de ጳስካ, Paska. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j49-n19"></a>
 
 ### J49-N19: Herança; subjuntivos; o terço
 
-CSCO510 p.245-251/PDF262-268, 49:19. ርስት: herança. ይሖሩ ፡ ወይጥብሑ: subjuntivos, vão e abatam (CSCO511 p.323/PDF360); o primeiro português tinha futuros. ትሥልስት: o terço, variante de ሣልስት, como 49:10. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.245-251/PDF262-268, 49:19. ርስት: herança. ይሖሩ ፡ ወይጥብሑ: subjuntivos, vão e abatam (CSCO511 p.323/PDF360); o primeiro português tinha futuros. ተሐንጸ: perfeito no ge’ez; o português usa for construída, porque a frase olha para o futuro, como em 49:15 e 49:17. ትሥልስት: o terço, variante de ሣልስት, como 49:10. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j49-n20"></a>
 
@@ -317,7 +317,7 @@ CSCO510 p.245-251/PDF262-268, 49:20. ምክያዳ: a base [?]; o Leslau dá base
 
 ### J49-N21: Região alguma; nela; seguir
 
-CSCO510 p.245-251/PDF262-268, 49:21. ወበኵሉ ፡ በሓውርት: literal e em todas as regiões; com a negação, nenhuma (Leslau bəḥer p.91/PDF143: region, place). ወእመ ፡ አኮ: ou. ኀደረ: habitou, perfeito, com o latim. ወስቴቱ: assim no impresso (CSCO510 p.251/PDF268, linha 4, ampliada: a primeira letra é ወ, igual à de ወኢይስሕቱ ao lado), e o aparato de 49:21 não tem lema para a palavra. Lida como ውስቴቱ, nela, pronome que retoma ኀበ, onde, como o glossário fez com o erro tipográfico ወስተ de 16:30; a letra fica no ge'ez de trabalho (F37). O inglês não traduz o pronome. ስሕተ: desviar-se, como o glossário; ድኅረ: literal atrás de. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.245-251/PDF262-268, 49:21. ወበኵሉ ፡ በሓውርት: literal e em todas as regiões; com a negação, nenhuma (Leslau bəḥer p.91/PDF143: region, place). ወእመ ፡ አኮ: e, se não, como ወእመ ፡ አኮሰ de 46:13; o sentido é ou. ኀደረ: habitou, perfeito, com o latim. ወስቴቱ: assim no impresso (CSCO510 p.251/PDF268, linha 4, ampliada: a primeira letra é ወ, igual à de ወኢይስሕቱ ao lado), e o aparato de 49:21 não tem lema para a palavra. Lida como ውስቴቱ, nela, pronome que retoma ኀበ, onde, como o glossário fez com o erro tipográfico ወስተ de 16:30; a letra fica no ge'ez de trabalho (F37). O inglês não traduz o pronome. ስሕተ: desviar-se, como o glossário; ድኅረ: literal atrás de. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j49-n22"></a>
 
@@ -329,7 +329,7 @@ CSCO510 p.245-251/PDF262-268, 49:22. ወይዕቀቡ: com ወ, como os melhores 
 
 ### J49-N23: Agitação; atravessaram; completar
 
-CSCO510 p.245-251/PDF262-268, 49:23. ውልዋሌ: agitação (Leslau wəlwāle p.615/PDF667: perturbation, agitation, trepidation); o dicionário não dá pressa, que é o sentido de Êx 12:11 e do inglês hastily (CSCO511 p.325/PDF362). No verbete, wəlwāle é dado como igual a wəlwəl, perturbation, agitation, commotion, confusion, trepidation, e só o causativo ʾastawalāwala tem move hastily (Leslau walwala p.615/PDF667); a pressa fica perto, mas o nome não a registra. O aparato tem ወልዋሌ em 44 (CSCO510 p.251/PDF268). Fica [?]. ተዐድዉ: atravessaram. É a terceira pessoa do plural do perfeito de taʿadwa, forma que o Leslau registra ao lado de taʿadawa (go beyond, step over, pass over, p.56/PDF108); a segunda pessoa seria ተዐደውክሙ, com a desinência de ገበርክምዋ e ሰለጥክምዋ, os verbos vizinhos. O português segue a forma do texto; o primeiro português e o inglês tinham atravessastes. A troca de pessoa pode ser falha da transmissão, mas nenhum manuscrito tem a segunda pessoa: o aparato (CSCO510 p.251/PDF268, ampliado) dá ተዐድው em 20, ተዐደዉ em 25 58 e ተዐደው em 48 63. Charles leu entrastes, sem apoio de manuscrito. Fica [?]. ሱር: Sur, como o glossário. ሰለጥክምዋ: a completastes (Leslau salaṭa, sallaṭa p.501/PDF553: finish, complete). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.245-251/PDF262-268, 49:23. ውልዋሌ: agitação (Leslau wəlwāle p.615/PDF667: perturbation, agitation, trepidation); o dicionário não dá pressa, que é o sentido de Êx 12:11 e do inglês hastily (CSCO511 p.325/PDF362). No verbete, wəlwāle é dado como igual a wəlwəl, perturbation, agitation, commotion, confusion, trepidation, e só o causativo ʾastawalāwala tem move hastily (Leslau walwala p.615/PDF667); a pressa fica perto, mas o nome não a registra. O aparato tem ወልዋሌ em 44 (CSCO510 p.251/PDF268). Fica [?]. ተዐድዉ: atravessaram. É a terceira pessoa do plural do perfeito de taʿadwa, forma que o Leslau registra ao lado de taʿadawa (go beyond, step over, pass over, p.56/PDF108); a segunda pessoa seria ተዐደውክሙ, com a desinência de ገበርክምዋ e ሰለጥክምዋ, os verbos vizinhos. O português segue a forma do texto; o primeiro português e o inglês tinham atravessastes. A troca de pessoa pode ser falha da transmissão, mas nenhum manuscrito tem a segunda pessoa: o aparato (CSCO510 p.251/PDF268, ampliado) dá ተዐድው em 20, ተዐደዉ em 25 58 e ተዐደው em 48 63. Charles leu entrastes, sem apoio de manuscrito. Fica [?]. ሱር: Sur, como o glossário. ገበርክምዋ: a fizestes (o sufixo -ዋ retoma ዛተ ፡ በዓለ); ሰለጥክምዋ: a completastes (Leslau salaṭa, sallaṭa p.501/PDF553: finish, complete). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 ## Termos novos enviados ao glossário
 

@@ -101,3 +101,16 @@ O texto acima é a análise feita antes da tradução e fica como histórico. On
 - 49:15: ማኅፀት, ferir: o aparato tem ምሕፀት, nome verbal de maḥaṣa, smite, injure (Leslau p.337/PDF389).
 - 49:21: ወስቴቱ lido como ውስቴቱ, nela, como ወስተ de 16:30; a letra do impresso fica.
 - 49:23: ተዐድዉ, atravessaram[?], terceira pessoa do plural do perfeito (Leslau taʿadwa p.56/PDF108); a análise acima dava atravessastes.
+
+### Releitura A (F55), 10/12/2026
+
+Valem também estas leituras ([relatório da releitura 47-50](revisao/lote-47-50-A/RELATORIO.md)):
+
+- 49:1: ትግበር sem sufixo de objeto no impresso (ትግበሮ só em 12 17 44): que [a] faças.
+- 49:2: ላእኪት, criada, como ለአኪት em 28:3, 44:19 e 44:27.
+- 49:6, 49:17: ወይባርክ e bendizendo; ወላዕለ e para cima.
+- 49:9: ወለሰቲይ e para beber; ወይሠረው e seja extirpado (apódose); ወኀጢአተ e esse homem tomará.
+- 49:13, 49:14: ወኢይከውን, e não convém que, como em 49:12.
+- 49:18: ወይኩኑ, e estejam vindo (apódose).
+- 49:21: ወእመ ፡ አኮ, e, se não, como 46:13; o sentido é ou.
+- 49:23: ገበርክምዋ, a fizestes: o -ዋ retoma ዛተ ፡ በዓለ.

@@ -19,7 +19,7 @@ E depois desta lei eu te fiz saber os dias dos sábados no deserto de Sina, que 
 
 ወሰንበታተ ፡ ምድርኒ ፡ ነገርኩከ ፡ በደብረ ፡ ሲና ፡ ወዓመታተ ፡ ኢዮቤሌዎኒ ፡ ውስተ ፡ ሰንበታተ ፡ ዓመታት ፡ ወዓመቶሰ ፡ ኢነገርናከ ፡ እስከ ፡ አመ ፡ ትበውኡ ፡ ውስተ ፡ ምድር ፡ እንተ ፡ ትእኅዙ ፡
 
-E também os sábados da terra eu te contei no monte Sina, e também os anos dos jubileus nos sábados de anos; mas o ano dele não te contamos, até que entreis na terra que possuireis.
+E também os sábados da terra eu te contei no monte Sina, e também os anos dos jubileus nos sábados de anos; e o ano dele, porém, não te contamos, até que entreis na terra que possuireis.
 
 [Nota J50-N02](#j50-n02)
 
@@ -43,7 +43,7 @@ Por isso eu te ordenei as semanas de anos e os jubileus: quarenta e nove jubileu
 
 ወኢዮቤሌዎታት ፡ የኀልፉ ፡ እስከ ፡ አመ ፡ ይነጽሕ ፡ እስራኤል ፡ እምኵሉ ፡ አበሳ ፡ ዝሙት ፡ ወርኵስ ፡ ወግማኔ ፡ ወኀጢአት ፡ ወጌጋይ ፡ ወየኀድር ፡ ውስተ ፡ ኵሉ ፡ ምድር ፡ እንዘ ፡ ይትአመን ፡ ወአልቦ ፡ እንከ ፡ ሎቱ ፡ መነሂ ፡ ሰይጣነ ፡ ወአልቦ ፡ መነሂ ፡ እኩየ ፡ ወትነጽሕ ፡ ምድር ፡ እምውእቱ ፡ ጊዜ ፡ እስከ ፡ ኵሉ ፡ መዋዕል ።
 
-E os jubileus passarão até que Esrael seja puro de toda transgressão de fornicação, impureza, contaminação, pecado e desvio, e habite em toda a terra confiando; e não haverá mais para ele nenhum Saytan, e não haverá nenhum mau; e a terra será pura daquele tempo até todos os dias.
+E os jubileus passarão até que Esrael seja puro de toda transgressão de fornicação e impureza e contaminação e pecado e desvio, e habite em toda a terra confiando; e não haverá mais para ele nenhum Saytan, e não haverá nenhum mau; e a terra será pura daquele tempo até todos os dias.
 
 [Nota J50-N05](#j50-n05)
 
@@ -59,7 +59,7 @@ E eis que também o mandamento dos sábados eu te escrevi, e todas as regras das
 
 ሰዱሰ ፡ ዕለተ ፡ ትገብር ፡ ግብረ ፡ ወአመ ፡ ሳብዕት ፡ ዕለት ፡ ሰንበት ፡ ዘእግዚአብሔር ፡ አምላክክሙ ፡ ኢትግበሩ ፡ ባቲ ፡ ኵሎ ፡ ግብረ ፡ አንትሙ ፡ ወውሉድክሙ ፡ ወአግብርቲክሙ ፡ ወአእማቲክሙ ፡ ወኵሉ ፡ እንስሳክሙ ፡ ወነኪርኒ ፡ ዘኀቤክሙ ።
 
-Seis dias farás trabalho, e no sétimo dia [é] o sábado de Egziabher, vosso Amlak. Não façais nele trabalho algum, vós, os vossos filhos, os vossos servos e as vossas servas, e todo o vosso gado, e também o estrangeiro que [está] convosco.
+Seis dias farás trabalho, e no sétimo dia [é] o sábado de Egziabher, vosso Amlak. Não façais nele trabalho algum, vós e os vossos filhos e os vossos servos e as vossas servas, e todo o vosso gado, e também o estrangeiro que [está] convosco.
 
 [Nota J50-N07](#j50-n07)
 
@@ -75,7 +75,7 @@ E o homem que fizer nele qualquer trabalho, morra. Todo homem que contaminar est
 
 ኢትግበሩ ፡ በዕለተ ፡ ሰንበት ፡ ምንተሂ ፡ ግብረ ፡ ዘኢያስተዳለውክምዎ ፡ ለክሙ ፡ በዕለተ ፡ ሳድስት ፡ ለበሊዕ ፡ ወለሰቲይ ፡ ወለአዕርፎ ፡ ወለአሰንብቶ ፡ እምኵሉ ፡ ግብር ፡ በዛቲ ፡ ዕለት ፡ ወለባርኮ ፡ እግዚአብሔር ፡ አምላክክሙ ። ዘወሀበክሙ ፡ ዕለተ ፡ በዓል ፡ ወዕለተ ፡ ቅድስተ ፡ ወዕለተ ፡ መንግሥት ፡ ቅድስት ፡ ለኵሉ ፡ እስራኤል ፡ ዛቲ ፡ ዕለት ፡ በመዋዕሊሆሙ ፡ በኵሉ ፡ መዋዕል ፡
 
-Não façais no dia de sábado trabalho algum que não preparastes para vós no sexto dia, para comer, beber, repousar e guardar o sábado de todo trabalho neste dia, e para bendizer Egziabher, vosso Amlak, que vos deu dia de festa e dia santo; e dia de reino santo[?] para todo Esrael é este dia, nos seus dias, em todos os dias.
+Não façais no dia de sábado trabalho algum que não preparastes para vós no sexto dia, para comer e para beber e para repousar e para guardar o sábado de todo trabalho neste dia, e para bendizer Egziabher, vosso Amlak, que vos deu dia de festa e dia santo; e dia de reino santo[?] para todo Esrael é este dia, nos seus dias, em todos os dias.
 
 [Nota J50-N09](#j50-n09)
 
@@ -83,7 +83,7 @@ Não façais no dia de sábado trabalho algum que não preparastes para vós no 
 
 እስመ ፡ ዐባይ ፡ ክብር ፡ እንተ ፡ ወሀበ ፡ እግዚአብሔር ፡ ለእስራኤል ፡ ለበሊዕ ፡ ወለሰቲይ ፡ ወለጸጊብ ፡ በዛቲ ፡ ዕለተ ፡ በዓል ፡ ወለአዕርፎ ፡ ባቲ ፡ እምኵሉ ፡ ግብር ፡ ዘእምግብረ ፡ እጓለ ፡ እመሕያው ፡ ዘእንበለ ፡ ዐጢነ ፡ ዕጣን ፡ ወለአብኦ ፡ ቍርባን ፡ ወመሥዋዕት ፡ ቅድመ ፡ እግዚአብሔር ፡ ለመዋዕል ፡ ወለሰንበታት ፡
 
-Porque [é] grande honra que Egziabher deu a Esrael comer, beber e saciar-se neste dia de festa, e repousar nele de todo trabalho que é do trabalho dos humanos, exceto queimar incenso e trazer oferta e sacrifício diante de Egziabher para os dias e para os sábados.
+Porque [é] grande honra que Egziabher deu a Esrael para comer e para beber e para saciar-se neste dia de festa, e para repousar nele de todo trabalho que é do trabalho dos humanos, exceto queimar incenso e para trazer oferta e sacrifício diante de Egziabher para os dias e para os sábados.
 
 [Nota J50-N10](#j50-n10)
 
@@ -123,7 +123,7 @@ CSCO510 p.251-255/PDF268-272, 50:1. ወእምድኅረዝ ፡ ሕግ: depois des
 
 ### J50-N02: Sábados da terra; sábados de anos
 
-CSCO510 p.251-255/PDF268-272, 50:2. ሰንበታተ ፡ ምድር: os sábados da terra; ሰንበታተ ፡ ዓመታት: sábados de anos, como 2:9. ዓመቶሰ: mas o ano dele, com -ሰ de contraste; ኢነገርናከ: primeira pessoa plural, não te contamos.
+CSCO510 p.251-255/PDF268-272, 50:2. ሰንበታተ ፡ ምድር: os sábados da terra; ሰንበታተ ፡ ዓመታት: sábados de anos, como 2:9. ዓመቶሰ: e o ano dele, porém, com -ሰ de contraste; ኢነገርናከ: primeira pessoa plural, não te contamos.
 
 <a id="j50-n03"></a>
 

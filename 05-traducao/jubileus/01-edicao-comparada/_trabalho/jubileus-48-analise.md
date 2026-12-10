@@ -85,3 +85,13 @@ O texto acima é a análise feita antes da tradução e fica como histórico. On
 - 48:9: ሥራያቲሆሙ, as feitiçarias deles: ሥራያት é plural de ሥራይ, feitiçaria; o feiticeiro é za-śərāy (Leslau p.536/PDF588). Não as pessoas.
 - 48:10: እከየሰኬ é እከየ, acusativo de እከይ, o mal (singular), com -ሰ e -ኬ (Leslau ʾəkay p.17/PDF69); o aparato separa os lemas.
 - 48:14: ምእተ ፡ እልፈ, cem miríades (Leslau ʾəlf p.19/PDF71: myriad); ይዳለጉ, ousados, de dalaga I, be bold (p.131/PDF183), como 37:6. Fica [?] em três e em por baixo.
+
+### Releitura A (F55), 10/12/2026
+
+Valem também estas leituras ([relatório da releitura 47-50](revisao/lote-47-50-A/RELATORIO.md)):
+
+- 48:4, 48:5, 48:18: cada ወ de lista tem o seu e (ወላዕለ três vezes; ወበቈርነነዓት, ወበትንንያ; ወንዋየ ፡ ወርቅ).
+- 48:7: መጽአ ፡ ውስተ ፡ ምድረ, vieram à terra; ውስተ não é sobre.
+- 48:10: ፈውሰ é o acusativo de ፈውስ; ወፈውሰ é e a cura. O contraste vem do -ሰ de እከየሰኬ: O mal, porém, ...; o -ኬ fica sem par.
+- 48:14: ወወረዎሙ, e Egziabher os lançou: o primeiro ወ é conjunção de apódose; o segundo é da raiz ወረወ.
+- 48:16: ወከመ ፡ ይዴግኑ, e para que perseguissem: ከመ repetido.

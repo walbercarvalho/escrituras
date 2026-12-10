@@ -59,3 +59,12 @@ Data: 09/12/2026. CSCO510 p.251-255/PDF268-272, imagens abertas na conferência 
 O texto acima é a análise feita antes da tradução e fica como histórico. Onde ele diverge, valem estas leituras ([relatório do lote 46-50](revisao/lote-46-50/RELATORIO.md)):
 
 - 50:11: ይሠጠው, que seja aceita: tasaṭwa, com ሰ no Leslau (p.519/PDF571); o manuscrito 20 tem ይሰጠው. Sem [?].
+
+### Releitura A (F55), 10/12/2026
+
+Valem também estas leituras ([relatório da releitura 47-50](revisao/lote-47-50-A/RELATORIO.md)):
+
+- 50:2: ወዓመቶሰ, e o ano dele, porém.
+- 50:5, 50:7: cada ወ de lista tem o seu e.
+- 50:9, 50:10: ለ e ወ repetidos nos infinitivos: para comer e para beber e para ...
+- 50:12: ወእመሂ ... ወእመሂ fica seja ... seja, correlação disjuntiva, como ወእመኒ ou em 50:8; ponto para Walber.

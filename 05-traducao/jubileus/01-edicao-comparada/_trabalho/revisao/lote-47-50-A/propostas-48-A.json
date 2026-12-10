@@ -1,0 +1,123 @@
+[
+ {
+  "unidade": "48:4",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "sobre o Faron, sobre toda a sua casa, sobre os seus servos e sobre o seu povo",
+  "novo": "sobre o Faron, e sobre toda a sua casa, e sobre os seus servos e sobre o seu povo",
+  "motivo": "Três ወላዕለ (ወላዕለ ፡ ኵሉ ፡ ቤቱ, ወላዕለ ፡ አግብርቱ, ወላዕለ ፡ ሕዝቡ), um só e no português. Cada membro da lista leva o seu e, com a preposição repetida (L092, L083). Contagem em 48:4: 6 ወ de conjunção, 4 e antes; passam a 6.",
+  "evidencia": "ላዕለ ፡ ፈርዖን ፡ ወላዕለ ፡ ኵሉ ፡ ቤቱ ፡ ወላዕለ ፡ አግብርቱ ፡ ወላዕለ ፡ ሕዝቡ; CSCO510 p.242/PDF259 linhas 11-13 do impresso (imagem aberta); análise 48:4",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "48:5",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "com o sangue, com as rãs, com os mosquitos e com as moscas de cão",
+  "novo": "com o sangue, e com as rãs, e com os mosquitos e com as moscas de cão",
+  "motivo": "Lista de pragas: ወበቈርነነዓት e ወበትንንያ têm cada um o seu ወ, e no português só os membros seguintes (ወበጽንጽያ, ወበእኩይ) têm e. Repor os dois. Contagem em 48:5: 14 ወ de conjunção; o [e] antes de primogênitos é suplemento sem ወ no ge’ez; passam a 14 e, mais o suplemento.",
+  "evidencia": "በደም ፡ ወበቈርነነዓት ፡ ወበትንንያ ፡ ወበጽንጽያ ፡ ከልብ ፡ ወበእኩይ; CSCO510 p.242/PDF259 linhas 13-15 do impresso (imagem aberta)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "48:7",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "vieram sobre a terra do Gebts",
+  "novo": "vieram à terra do Gebts",
+  "motivo": "መጽአ ፡ ውስተ ፡ ምድረ não tem ላዕለ: ውስተ é em, para (glossário: ውስተ; Leslau wəsta p.620/PDF672, lido pelo glossário, não reaberto). Com verbo de movimento o livro verte a, ao (12:17 veio ao seu coração; 13:1 veio a Asur). Sobre não está no ge’ez.",
+  "evidencia": "መጽአ ፡ ውስተ ፡ ምድረ ፡ ግብድ; CSCO510 p.243/PDF260 linha 8 do impresso (imagem aberta); jubileus-12-dados.json 12:17 e jubileus-13-dados.json 13:1",
+  "confianca": "média"
+ },
+ {
+  "unidade": "48:10",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "O mal deixamo-los fazer, mas a cura",
+  "novo": "O mal, porém, deixamo-los fazer, e a cura",
+  "motivo": "O ሰ de ፈውሰ é o acusativo de ፈውስ, não a partícula -ሰ (o -ሰ está em እከየሰኬ). Logo ወፈውሰ é ወ conjunção + a cura: e a cura, não mas (F51). O contraste vem do -ሰ de እከየሰ: porém, como se fixou (-ሰ é porém). O -ኬ continua sem par, ponto pendente de Walber. Efeito: O mal, porém, ... e a cura não lhes permitimos.",
+  "evidencia": "እከየሰኬ ፡ ኀደግናሆሙ ፡ ይግበሩ ፡ ወፈውሰ; CSCO510 p.243/PDF260 linhas 14-15 do impresso (imagem aberta); aparato de 48:10 já lido na frente C (lema እከየ e lema -ኬ separados); CSCO511 p.313/PDF350 pela nota de 48:10 (μέν ... δέ); Leslau faws p.172/PDF224 pela nota (não reaberto)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "48:10",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "em contraste com ወፈውሰ, a cura;",
+  "novo": "em contraste com ወፈውሰ, e a cura (ፈውሰ é o acusativo de ፈውስ; o ሰ final não é a partícula, e o ወ é a conjunção); o português dá o -ሰ por porém e deixa o -ኬ sem par, como em 44:5;",
+  "motivo": "Acompanha a troca do português de 48:10.",
+  "evidencia": "CSCO510 p.243/PDF260 linhas 14-15 (imagem aberta nesta tarefa)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "48:14",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "atrás de Esrael, Egziabher, nosso Amlak",
+  "novo": "atrás de Esrael, e Egziabher, nosso Amlak",
+  "motivo": "ወወረዎሙ: o primeiro ወ é conjunção (o segundo é da raiz ወረወ, lançar) e não tem par no português; o sentido é E todo o povo ..., e Egziabher os lançou. Apódose depois de topicalização, como em 6:1 e 15:22 (F51). Contagem em 48:14: 4 ወ de conjunção, 3 e antes.",
+  "evidencia": "ወኵሎሙ ፡ ሕዝብ ፡ ዘአውፅአ ፡ ይዴግኑ ፡ ድኅሬሆሙ ፡ ለእስራኤል ፡ ወወረዎሙ ፡ እግዚአብሔር; CSCO510 p.244/PDF261 linhas 8-10 do impresso (imagem aberta)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "48:14",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ACHADO SEM TROCA. ኵሎሙ ፡ ሕዝብ e ወረዎሙ têm sufixo plural -ሙ (todos eles; os lançou); o português dá todo o povo ... lançou-o, no singular. É o caso de ሕዝብ singular com concordância plural, já nos pontos de Walber (31:17-18); não troquei.",
+  "evidencia": "CSCO510 p.244/PDF261 linhas 8-10 do impresso (imagem aberta); glossário, pontos do lote 26-35",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "48:16",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "Gebts e perseguissem",
+  "novo": "Gebts e para que perseguissem",
+  "motivo": "ከመ ፡ ይርድእዎሙ ... ወከመ ፡ ይዴግኑ: a conjunção ከመ se repete depois do ወ. O português deixou cair o segundo para que. Como em 45:16 (para que ... e para que) e 48:18 (e para que despojassem).",
+  "evidencia": "ወከመ ፡ ይዴግኑ ፡ ድኅሬሆሙ; CSCO510 p.245/PDF262 linhas 4-5 do impresso (imagem aberta)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "48:18",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "objetos de prata, objetos de ouro e objetos de cobre",
+  "novo": "objetos de prata, e objetos de ouro e objetos de cobre",
+  "motivo": "ንዋየ ፡ ብሩር ፡ ወንዋየ ፡ ወርቅ ፡ ወንዋየ ፡ ብርት: dois ወ de lista (ወንዋየ ፡ ወርቅ e ወንዋየ ፡ ብርት); o português só tem o segundo e. O ወ de ወርቅ é da raiz. Contagem em 48:18: 5 ወ de conjunção (os de ወረቡዕ e o de ወርቅ não contam), 4 e antes.",
+  "evidencia": "ንዋየ ፡ ብሩር ፡ ወንዋየ ፡ ወርቅ ፡ ወንዋየ ፡ ብርት; CSCO510 p.245/PDF262 linhas 10-11 do impresso (imagem aberta)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "48:18",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ACHADO SEM TROCA, ponto já pendente de Walber (ተቀንዩ). ተቀንዩ é finito, ተ- de ተቀንየ; o Leslau dá taqanya como passivo de qanaya, e também render service, serve, be in bondage, be subject to (qny I, p.437/PDF489, col. a, imagem aberta). Serviram e foram sujeitados cabem no verbete; o editor dá they were made to work (nota de 48:18). Não troquei.",
+  "evidencia": "ህየንተ ፡ ተቀንዩ ፡ እንተ ፡ ቀነይዎሙ; CSCO510 p.245/PDF262 linhas 11-12 do impresso (imagem aberta); Leslau qny I p.437/PDF489 col. a (imagem aberta)",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "48:12",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ACHADO SEM TROCA. ወበኵሉ ፡ ተአምር ፡ ወመንክር ፡ ኢኀፈረ: o português abre com apesar de, que é leitura concessiva do በ; literal seria com todo sinal e maravilha, não se envergonhou. Não consultei o CSCO511 para este trecho; deixo à sessão.",
+  "evidencia": "CSCO510 p.244/PDF261 linha 2 do impresso (imagem aberta)",
+  "confianca": "baixa"
+ }
+]

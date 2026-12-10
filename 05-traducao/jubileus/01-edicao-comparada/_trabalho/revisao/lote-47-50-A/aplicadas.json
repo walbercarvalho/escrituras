@@ -1,0 +1,362 @@
+[
+  {
+    "cap": "48-A",
+    "indice": 0,
+    "unidade": "48:4",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "sobre o Faron, sobre toda a sua casa, sobre os seus servos e sobre o seu povo",
+    "novo": "sobre o Faron, e sobre toda a sua casa, e sobre os seus servos e sobre o seu povo"
+  },
+  {
+    "cap": "48-A",
+    "indice": 1,
+    "unidade": "48:5",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "com o sangue, com as rãs, com os mosquitos e com as moscas de cão",
+    "novo": "com o sangue, e com as rãs, e com os mosquitos e com as moscas de cão"
+  },
+  {
+    "cap": "48-A",
+    "indice": 2,
+    "unidade": "48:7",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "vieram sobre a terra do Gebts",
+    "novo": "vieram à terra do Gebts"
+  },
+  {
+    "cap": "48-A",
+    "indice": 3,
+    "unidade": "48:10",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "O mal deixamo-los fazer, mas a cura",
+    "novo": "O mal, porém, deixamo-los fazer, e a cura"
+  },
+  {
+    "cap": "48-A",
+    "indice": 4,
+    "unidade": "48:10",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "em contraste com ወፈውሰ, a cura;",
+    "novo": "em contraste com ወፈውሰ, e a cura (ፈውሰ é o acusativo de ፈውስ; o ሰ final não é a partícula, e o ወ é a conjunção); o português dá o -ሰ por porém e deixa o -ኬ sem par, como em 44:5;"
+  },
+  {
+    "cap": "48-A",
+    "indice": 5,
+    "unidade": "48:14",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "atrás de Esrael, Egziabher, nosso Amlak",
+    "novo": "atrás de Esrael, e Egziabher, nosso Amlak"
+  },
+  {
+    "cap": "48-A",
+    "indice": 7,
+    "unidade": "48:16",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Gebts e perseguissem",
+    "novo": "Gebts e para que perseguissem"
+  },
+  {
+    "cap": "48-A",
+    "indice": 8,
+    "unidade": "48:18",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "objetos de prata, objetos de ouro e objetos de cobre",
+    "novo": "objetos de prata, e objetos de ouro e objetos de cobre"
+  },
+  {
+    "cap": "49-A",
+    "indice": 0,
+    "unidade": "49:1",
+    "campo": "portugues",
+    "tipo": "colchetes",
+    "antigo": "que a faças no seu tempo",
+    "novo": "que [a] faças no seu tempo"
+  },
+  {
+    "cap": "49-A",
+    "indice": 1,
+    "unidade": "49:1",
+    "campo": "nota",
+    "tipo": "colchetes",
+    "antigo": "ትእዛዝ: mandamento, singular; o inglês tem plural.",
+    "novo": "ትእዛዝ: mandamento, singular; o inglês tem plural. ትግበር: sem sufixo de objeto no impresso (ትግበሮ em 12 17 44, CSCO510 p.245/PDF262, aparato); o a do português é suplemento e vai entre colchetes."
+  },
+  {
+    "cap": "49-A",
+    "indice": 2,
+    "unidade": "49:2",
+    "campo": "portugues",
+    "tipo": "termo",
+    "antigo": "da serva cativa",
+    "novo": "da criada cativa"
+  },
+  {
+    "cap": "49-A",
+    "indice": 3,
+    "unidade": "49:2",
+    "campo": "nota_titulo",
+    "tipo": "termo",
+    "antigo": "serva do moinho",
+    "novo": "criada do moinho"
+  },
+  {
+    "cap": "49-A",
+    "indice": 4,
+    "unidade": "49:2",
+    "campo": "nota",
+    "tipo": "termo",
+    "antigo": "ፄዋዊ: cativo (ḍewāwi p.153/PDF205).",
+    "novo": "ላእኪት: criada, como ለአኪት em 28:3, 44:19 e 44:27 (pelo glossário, que cita Leslau laʾāki p.303/PDF355). ፄዋዊ: cativo (ḍewāwi p.153/PDF205)."
+  },
+  {
+    "cap": "49-A",
+    "indice": 5,
+    "unidade": "49:6",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e louvando, bendizendo e dando graças",
+    "novo": "e louvando, e bendizendo, e dando graças"
+  },
+  {
+    "cap": "49-A",
+    "indice": 6,
+    "unidade": "49:9",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "para comer e beber",
+    "novo": "para comer e para beber"
+  },
+  {
+    "cap": "49-A",
+    "indice": 7,
+    "unidade": "49:9",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "da sua festa: seja extirpado",
+    "novo": "da sua festa, e seja extirpado"
+  },
+  {
+    "cap": "49-A",
+    "indice": 8,
+    "unidade": "49:9",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "; esse homem tomará o pecado",
+    "novo": "; e esse homem tomará o pecado"
+  },
+  {
+    "cap": "49-A",
+    "indice": 9,
+    "unidade": "49:13",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "E não a cozam na água",
+    "novo": "E não convém que a cozam na água"
+  },
+  {
+    "cap": "49-A",
+    "indice": 10,
+    "unidade": "49:13",
+    "campo": "nota",
+    "tipo": "palavra caída",
+    "antigo": "አብሰለ: cozer (Leslau ʾabsala p.109/PDF161)",
+    "novo": "ወኢይከውን ፡ ያብስልዎ: não convém que a cozam, como ኢይከውን de 49:12 (não convém) e de 49:16 (não será [lícito]); o primeiro português deixava cair o verbo. አብሰለ: cozer (Leslau ʾabsala p.109/PDF161)"
+  },
+  {
+    "cap": "49-A",
+    "indice": 11,
+    "unidade": "49:14",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e não se quebre dela osso algum",
+    "novo": "e não convém que se quebre dela osso algum"
+  },
+  {
+    "cap": "49-A",
+    "indice": 12,
+    "unidade": "49:14",
+    "campo": "nota",
+    "tipo": "palavra caída",
+    "antigo": "እዙዝ: ordenado (Leslau ʾəzzuz p.53/PDF105).",
+    "novo": "ወኢይከውን ፡ ሰቢረ: não convém que se quebre, como ኢይከውን de 49:12 e de 49:13. እዙዝ: ordenado (Leslau ʾəzzuz p.53/PDF105)."
+  },
+  {
+    "cap": "49-A",
+    "indice": 13,
+    "unidade": "49:17",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "de vinte anos para cima",
+    "novo": "de vinte anos e para cima"
+  },
+  {
+    "cap": "49-A",
+    "indice": 14,
+    "unidade": "49:17",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "ተጽሕፈ ፡ ወተሠርዐ: foi escrito e ordenado.",
+    "novo": "ዘመጽአ: perfeito no ge’ez; o português usa vier, porque é frase de lei para o futuro, como fizerem em 49:15. ተጽሕፈ ፡ ወተሠርዐ: foi escrito e ordenado."
+  },
+  {
+    "cap": "49-A",
+    "indice": 15,
+    "unidade": "49:18",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "sobre a terra, estejam vindo",
+    "novo": "sobre a terra, e estejam vindo"
+  },
+  {
+    "cap": "49-A",
+    "indice": 16,
+    "unidade": "49:18",
+    "campo": "nota",
+    "tipo": "palavra caída",
+    "antigo": "ወይኩኑ ፡ እንዘ ፡ ይመጽኡ ፡ ወይገብሩ: estejam vindo e fazendo",
+    "novo": "ወይኩኑ ፡ እንዘ ፡ ይመጽኡ ፡ ወይገብሩ: e estejam vindo e fazendo (o primeiro ወ é de apódose)"
+  },
+  {
+    "cap": "49-A",
+    "indice": 17,
+    "unidade": "49:19",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "ትሥልስት: o terço, variante de ሣልስት, como 49:10.",
+    "novo": "ተሐንጸ: perfeito no ge’ez; o português usa for construída, porque a frase olha para o futuro, como em 49:15 e 49:17. ትሥልስት: o terço, variante de ሣልስት, como 49:10."
+  },
+  {
+    "cap": "49-A",
+    "indice": 18,
+    "unidade": "49:21",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "ou diante da casa",
+    "novo": "e, se não, diante da casa"
+  },
+  {
+    "cap": "49-A",
+    "indice": 19,
+    "unidade": "49:21",
+    "campo": "nota",
+    "tipo": "palavra caída",
+    "antigo": "ወእመ ፡ አኮ: ou.",
+    "novo": "ወእመ ፡ አኮ: e, se não, como ወእመ ፡ አኮሰ de 46:13; o sentido é ou."
+  },
+  {
+    "cap": "49-A",
+    "indice": 20,
+    "unidade": "49:23",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "Porque esta festa fizestes",
+    "novo": "Porque esta festa a fizestes"
+  },
+  {
+    "cap": "49-A",
+    "indice": 21,
+    "unidade": "49:23",
+    "campo": "nota",
+    "tipo": "palavra caída",
+    "antigo": "ሰለጥክምዋ: a completastes",
+    "novo": "ገበርክምዋ: a fizestes (o sufixo -ዋ retoma ዛተ ፡ በዓለ); ሰለጥክምዋ: a completastes"
+  },
+  {
+    "cap": "50-A",
+    "indice": 0,
+    "unidade": "50:2",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "mas o ano dele não te contamos",
+    "novo": "e o ano dele, porém, não te contamos"
+  },
+  {
+    "cap": "50-A",
+    "indice": 1,
+    "unidade": "50:2",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "ዓመቶሰ: mas o ano dele, com -ሰ de contraste",
+    "novo": "ዓመቶሰ: e o ano dele, porém, com -ሰ de contraste"
+  },
+  {
+    "cap": "50-A",
+    "indice": 2,
+    "unidade": "50:5",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "fornicação, impureza, contaminação, pecado e desvio",
+    "novo": "fornicação e impureza e contaminação e pecado e desvio"
+  },
+  {
+    "cap": "50-A",
+    "indice": 3,
+    "unidade": "50:7",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "vós, os vossos filhos, os vossos servos e as vossas servas",
+    "novo": "vós e os vossos filhos e os vossos servos e as vossas servas"
+  },
+  {
+    "cap": "50-A",
+    "indice": 4,
+    "unidade": "50:9",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "para comer, beber, repousar e guardar o sábado",
+    "novo": "para comer e para beber e para repousar e para guardar o sábado"
+  },
+  {
+    "cap": "50-A",
+    "indice": 5,
+    "unidade": "50:10",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "a Esrael comer, beber e saciar-se",
+    "novo": "a Esrael para comer e para beber e para saciar-se"
+  },
+  {
+    "cap": "50-A",
+    "indice": 6,
+    "unidade": "50:10",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e repousar nele",
+    "novo": "e para repousar nele"
+  },
+  {
+    "cap": "50-A",
+    "indice": 7,
+    "unidade": "50:10",
+    "campo": "portugues",
+    "tipo": "palavra caída",
+    "antigo": "e trazer oferta",
+    "novo": "e para trazer oferta"
+  },
+  {
+    "cap": "49-S",
+    "indice": 0,
+    "unidade": "49:9",
+    "campo": "nota_titulo",
+    "tipo": "nota",
+    "antigo": "desarraigado",
+    "novo": "extirpado"
+  },
+  {
+    "cap": "49-S",
+    "indice": 1,
+    "unidade": "49:9",
+    "campo": "nota",
+    "tipo": "nota",
+    "antigo": "ይሠረው: seja extirpado (Leslau",
+    "novo": "ወይሠረው: e seja extirpado; o ወ abre a apódose depois do sujeito longo (F51). ይሠረው: seja extirpado (Leslau"
+  }
+]

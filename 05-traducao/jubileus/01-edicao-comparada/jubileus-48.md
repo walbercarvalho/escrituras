@@ -35,7 +35,7 @@ Não quis ele, com toda a sua força, matar-te e salvar os Gebtsawiyan da tua m�
 
 ወባላሕኩከ ፡ እምእዴሁ ። ወገብርከ ፡ ተአምረ ፡ ወመንክረ ፡ በዘ ፡ ተፈኖከ ፡ ትግበር ፡ በግብጽ ፡ ላዕለ ፡ ፈርዖን ፡ ወላዕለ ፡ ኵሉ ፡ ቤቱ ፡ ወላዕለ ፡ አግብርቱ ፡ ወላዕለ ፡ ሕዝቡ ።
 
-E eu te livrei da mão dele. E fizeste os sinais e as maravilhas que foste enviado a fazer no Gebts, sobre o Faron, sobre toda a sua casa, sobre os seus servos e sobre o seu povo.
+E eu te livrei da mão dele. E fizeste os sinais e as maravilhas que foste enviado a fazer no Gebts, sobre o Faron, e sobre toda a sua casa, e sobre os seus servos e sobre o seu povo.
 
 [Nota J48-N04](#j48-n04)
 
@@ -43,7 +43,7 @@ E eu te livrei da mão dele. E fizeste os sinais e as maravilhas que foste envia
 
 ወገብረ ፡ እግዚአብሔር ፡ ላዕሌሆሙ ፡ በቀለ ፡ ዐቢየ ፡ በእንተ ፡ እስራኤል ፡ ወመሐጾሙ ፡ ወቀተሎሙ ፡ በደም ፡ ወበቈርነነዓት ፡ ወበትንንያ ፡ ወበጽንጽያ ፡ ከልብ ፡ ወበእኩይ ፡ ቍስል ፡ ዘውእቱ ፡ ይፈልሕ ፡ ዕንጰዕንጴ ፡ ወእንስሳሆሙ ፡ በሞት ፡ ወበአእባነ ፡ በረድ ። በዝንቱ ፡ አጥፍአ ፡ ኵሎ ፡ ዘይሠርጽ ፡ ሎሙ ፡ ወበአንበጣ ፡ እንተ ፡ በልዐት ፡ ተረፈ ፡ ዘተረፎሙ ፡ እምበረድ ፡ ወበጽልመት ፡ በኵሮሙ ፡ ዘሰብእ ፡ ወዘእንስሳ ። ወበኵሉ ፡ አማልክቲሆሙ ፡ ገብረ ፡ እግዚአብሔር ፡ በቀለ ፡ ወአውዐዮሙ ፡ በእሳት ፡
 
-E Egziabher fez sobre eles grande vingança por causa de Esrael. E feriu-os e matou-os com o sangue, com as rãs, com os mosquitos e com as moscas de cão, e com ferida má que borbulha em pústulas; e o seu gado com a morte; e com as pedras de granizo: com isto destruiu tudo o que lhes brotava; e com o gafanhoto, que comeu o resto que lhes restou do granizo; e com as trevas; [e] os seus primogênitos, dos homens e do gado. E em todos os seus deuses Egziabher fez vingança, e queimou-os com fogo.
+E Egziabher fez sobre eles grande vingança por causa de Esrael. E feriu-os e matou-os com o sangue, e com as rãs, e com os mosquitos e com as moscas de cão, e com ferida má que borbulha em pústulas; e o seu gado com a morte; e com as pedras de granizo: com isto destruiu tudo o que lhes brotava; e com o gafanhoto, que comeu o resto que lhes restou do granizo; e com as trevas; [e] os seus primogênitos, dos homens e do gado. E em todos os seus deuses Egziabher fez vingança, e queimou-os com fogo.
 
 [Nota J48-N05](#j48-n05)
 
@@ -59,7 +59,7 @@ E tudo foi enviado por tua mão, para que [o] fizesses antes que fosse feito[?];
 
 ወኵሉ ፡ ኮነ ፡ በቃልከ ፡ ዐሥሩ ፡ ኵነኔ ፡ ዐቢያት ፡ ወፀዋጋት ፡ መጽአ ፡ ውስተ ፡ ምድረ ፡ ግብድ ፡ ከመ ፡ ትግበር ፡ ቦቱ ፡ በቀለ ፡ እስራኤል ።
 
-E tudo aconteceu pela tua palavra: dez julgamentos grandes e cruéis vieram sobre a terra do Gebts, para que fizesses nela a vingança de Esrael.
+E tudo aconteceu pela tua palavra: dez julgamentos grandes e cruéis vieram à terra do Gebts, para que fizesses nela a vingança de Esrael.
 
 [Nota J48-N07](#j48-n07)
 
@@ -83,7 +83,7 @@ E o governante de Mastema se levantava contra ti, diante de ti, e queria fazer[-
 
 እከየሰኬ ፡ ኀደግናሆሙ ፡ ይግበሩ ፡ ወፈውሰ ፡ ኢናበውሖሙ ፡ ከመ ፡ ይትገበር ፡ በእደዊሆሙ ።
 
-O mal deixamo-los fazer, mas a cura não lhes permitimos que fosse feita pelas mãos deles.
+O mal, porém, deixamo-los fazer, e a cura não lhes permitimos que fosse feita pelas mãos deles.
 
 [Nota J48-N10](#j48-n10)
 
@@ -115,7 +115,7 @@ E eu me pus entre ti e entre [os do] Gebts e entre Esrael, e livramos Esrael da 
 
 ወኵሎሙ ፡ ሕዝብ ፡ ዘአውፅአ ፡ ይዴግኑ ፡ ድኅሬሆሙ ፡ ለእስራኤል ፡ ወወረዎሙ ፡ እግዚአብሔር ፡ አምላክነ ፡ ማእከለ ፡ ባሕር ፡ ውስተ ፡ መዓምቅቲሃ ፡ ለቀላይ ፡ በታሕቴሆሙ ፡ ለውሉደ ፡ እስራኤል ፡ በከመ ፡ ወረዉ ፡ ውሉዶሙ ፡ ሰብአ ፡ ግብጽ ፡ ውስተ ፡ ፈለግ ፡ ምእተ ፡ እልፈ ፡ ተበቀሎሙ ። ወዐሠርቱ ፡ ምእት ፡ ዕደው ፡ ኀያላን ፡ ወእለሂ ፡ ሠለስተ ፡ ይዳለጉ ፡ ጠፍኡ ፡ በእንተ ፡ አሐዱ ፡ ጠባዊት ፡ ዘገደፉ ፡ ማእከለ ፡ ፈለግ ፡ እምውሉደ ፡ ሕዝብከ ፡
 
-E todo o povo que ele fez sair para perseguir atrás de Esrael, Egziabher, nosso Amlak, lançou-o no meio do mar, nas profundezas do abismo, por baixo[?] dos filhos de Esrael, como os homens do Gebts lançaram os seus filhos no rio. Em cem miríades deles se vingou. E dez centenas de homens fortes, e também os que eram três[?] [vezes] ousados, pereceram por causa de um lactente que lançaram no meio do rio, dos filhos do teu povo.
+E todo o povo que ele fez sair para perseguir atrás de Esrael, e Egziabher, nosso Amlak, lançou-o no meio do mar, nas profundezas do abismo, por baixo[?] dos filhos de Esrael, como os homens do Gebts lançaram os seus filhos no rio. Em cem miríades deles se vingou. E dez centenas de homens fortes, e também os que eram três[?] [vezes] ousados, pereceram por causa de um lactente que lançaram no meio do rio, dos filhos do teu povo.
 
 [Nota J48-N14](#j48-n14)
 
@@ -131,7 +131,7 @@ E no décimo quarto dia, e no décimo quinto, e no décimo sexto, e no décimo s
 
 ወአመ ፡ ዕለተ ፡ ዐሡር ፡ ወተሱዕ ፡ ፈታሕናሆሙ ፡ ከመ ፡ ይርድእዎሙ ፡ ለግብጽ ፡ ወከመ ፡ ይዴግኑ ፡ ድኅሬሆሙ ፡ ለውሉደ ፡ እስራኤል ፡
 
-E no décimo nono dia soltamo-los, para que ajudassem [os do] Gebts e perseguissem atrás dos filhos de Esrael.
+E no décimo nono dia soltamo-los, para que ajudassem [os do] Gebts e para que perseguissem atrás dos filhos de Esrael.
 
 [Nota J48-N16](#j48-n16)
 
@@ -147,7 +147,7 @@ E ele endureceu os seus corações e fortaleceu-os, e foram fortalecidos da part
 
 ወአመ ፡ ዐሡር ፡ ወረቡዕ ፡ ዕለት ፡ አሰርናሁ ፡ ከመ ፡ ኢያስተዋድዮሙ ፡ ለደቂቀ ፡ እስራኤል ፡ በዕለት ፡ አመ ፡ ሀለዉ ፡ ይስእሉ ፡ ንዋየ ፡ ወአልባሰ ፡ እምኀበ ፡ ሰብአ ፡ ግብጽ ፡ ንዋየ ፡ ብሩር ፡ ወንዋየ ፡ ወርቅ ፡ ወንዋየ ፡ ብርት ፡ ወከመ ፡ ይማህርክዎሙ ፡ ለግብጽ ፡ ህየንተ ፡ ተቀንዩ ፡ እንተ ፡ ቀነይዎሙ ፡ በግፍዕ ።
 
-E no décimo quarto dia o prendemos, para que não acusasse os filhos de Esrael no dia em que pediam objetos e vestes aos homens do Gebts, objetos de prata, objetos de ouro e objetos de cobre, e para que despojassem [os do] Gebts em troca de [que] serviram, quando[?] os fizeram servir com violência.
+E no décimo quarto dia o prendemos, para que não acusasse os filhos de Esrael no dia em que pediam objetos e vestes aos homens do Gebts, objetos de prata, e objetos de ouro e objetos de cobre, e para que despojassem [os do] Gebts em troca de [que] serviram, quando[?] os fizeram servir com violência.
 
 [Nota J48-N18](#j48-n18)
 
@@ -219,7 +219,7 @@ CSCO510 p.242-245/PDF259-262, 48:9. ይትቀወመከ ፡ ቅድሜከ: levanta
 
 ### J48-N10: O mal; a cura
 
-CSCO510 p.242-245/PDF259-262, 48:10. እከየሰኬ: እከየ, acusativo de እከይ, ʾəkay, o mal, mais as partículas -ሰ e -ኬ (L089). O Leslau dá ʾəkay, same as ʾəkkuy (n.), misfortune, evil thing, wickedness, malice, calamity (p.17/PDF69). O aparato separa as partes: lema እከየ, com እከይ em 12, እኩየ em 17 21 38 63 e ወ antes em 21; lema -ኬ, omitido em 25 35 63 (CSCO510 p.243/PDF260, ampliado). O CSCO511 p.313/PDF350 anota que -ኬ e -ሰ funcionam como o μέν ... δέ grego (Dillmann, Lexicon 811), em contraste com ወፈውሰ, a cura; o inglês dá evil things, no plural; o ge'ez tem o singular. ፈውስ: cura (faws p.172/PDF224). አብሐ: permitir (ʾabawḥa p.115/PDF167). Primeira pessoa plural: os anjos.
+CSCO510 p.242-245/PDF259-262, 48:10. እከየሰኬ: እከየ, acusativo de እከይ, ʾəkay, o mal, mais as partículas -ሰ e -ኬ (L089). O Leslau dá ʾəkay, same as ʾəkkuy (n.), misfortune, evil thing, wickedness, malice, calamity (p.17/PDF69). O aparato separa as partes: lema እከየ, com እከይ em 12, እኩየ em 17 21 38 63 e ወ antes em 21; lema -ኬ, omitido em 25 35 63 (CSCO510 p.243/PDF260, ampliado). O CSCO511 p.313/PDF350 anota que -ኬ e -ሰ funcionam como o μέν ... δέ grego (Dillmann, Lexicon 811), em contraste com ወፈውሰ, e a cura (ፈውሰ é o acusativo de ፈውስ; o ሰ final não é a partícula, e o ወ é a conjunção); o português dá o -ሰ por porém e deixa o -ኬ sem par, como em 44:5; o inglês dá evil things, no plural; o ge'ez tem o singular. ፈውስ: cura (faws p.172/PDF224). አብሐ: permitir (ʾabawḥa p.115/PDF167). Primeira pessoa plural: os anjos.
 
 <a id="j48-n11"></a>
 

@@ -1,0 +1,156 @@
+[
+ {
+  "unidade": "50:2",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "mas o ano dele não te contamos",
+  "novo": "e o ano dele, porém, não te contamos",
+  "motivo": "ወዓመቶሰ tem o ወ conjunção e o -ሰ. O português tem só mas e perde o e; a convenção do livro para ወ + palavra com -ሰ é e ..., porém (42:4, 42:5, 43:6, 43:15, 45:6, 45:10). Contagem em 50:2: 3 ወ de conjunção no ge’ez (ወሰንበታተ, ወዓመታተ, ወዓመቶሰ), 2 e no português; com a troca ficam 3.",
+  "evidencia": "ወዓመቶሰ ፡ ኢነገርናከ; CSCO510 p.252/PDF269 linha 3 do impresso (imagem aberta); aparato de 50:2 não traz variante para ወ de ወዓመቶሰ (o ወ do aparato é o do primeiro ወሰንበታተ, om. 44)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "50:2",
+  "frente": "A",
+  "tipo": "nota",
+  "campo": "nota",
+  "antigo": "ዓመቶሰ: mas o ano dele, com -ሰ de contraste",
+  "novo": "ዓመቶሰ: e o ano dele, porém, com -ሰ de contraste",
+  "motivo": "Acompanha a troca do português.",
+  "evidencia": "50:2 acima",
+  "confianca": "média"
+ },
+ {
+  "unidade": "50:5",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "fornicação, impureza, contaminação, pecado e desvio",
+  "novo": "fornicação e impureza e contaminação e pecado e desvio",
+  "motivo": "ዝሙት ፡ ወርኵስ ፡ ወግማኔ ፡ ወኀጢአት ፡ ወጌጋይ tem quatro ወ, um antes de cada membro da lista depois do primeiro; o português tem um só e (L092). Contagem em 50:5: 9 ወ de conjunção no ge’ez, 6 e no português; com a troca ficam 9.",
+  "evidencia": "ዝሙት ፡ ወርኵስ ፡ ወግማኔ ፡ ወኀጢአት ፡ ወጌጋይ; CSCO510 p.252/PDF269 linhas 12-13 do impresso (imagem aberta)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "50:7",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "vós, os vossos filhos, os vossos servos e as vossas servas",
+  "novo": "vós e os vossos filhos e os vossos servos e as vossas servas",
+  "motivo": "አንትሙ ፡ ወውሉድክሙ ፡ ወአግብርቲክሙ ፡ ወአእማቲክሙ: três ወ em lista, um só e no português (L092). Contagem em 50:7: 6 ወ de conjunção no ge’ez, 4 e no português; com a troca ficam 6.",
+  "evidencia": "አንትሙ ፡ ወውሉድክሙ ፡ ወአግብርቲክሙ ፡ ወአእማቲክሙ; CSCO510 p.253/PDF270 linhas 6-7 do impresso (imagem aberta)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "50:9",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "para comer, beber, repousar e guardar o sábado",
+  "novo": "para comer e para beber e para repousar e para guardar o sábado",
+  "motivo": "ለበሊዕ ፡ ወለሰቲይ ፡ ወለአዕርፎ ፡ ወለአሰንብቶ: preposição repetida e ወ antes de cada membro; o português tem uma lista sem para repetido e com um só e (L083, L092). Contagem em 50:9: 6 ወ de conjunção, 4 e no português; com a troca ficam 6.",
+  "evidencia": "ለበሊዕ ፡ ወለሰቲይ ፡ ወለአዕርፎ ፡ ወለአሰንብቶ; CSCO510 p.254/PDF271 linhas 1-2 do impresso (imagem aberta)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "50:10",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "a Esrael comer, beber e saciar-se",
+  "novo": "a Esrael para comer e para beber e para saciar-se",
+  "motivo": "ለበሊዕ ፡ ወለሰቲይ ፡ ወለጸጊብ: ለ repetido e ወ em cada membro; o português perdeu os dois primeiros ለ, o ወ entre comer e beber e o ለ de saciar-se. Mesma forma de 50:9. Contagem em 50:10: 6 ወ de conjunção, 5 e no português; com as trocas ficam 6.",
+  "evidencia": "ለበሊዕ ፡ ወለሰቲይ ፡ ወለጸጊብ; CSCO510 p.254/PDF271 linhas 6-7 do impresso (imagem aberta)",
+  "confianca": "alta"
+ },
+ {
+  "unidade": "50:10",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "e repousar nele",
+  "novo": "e para repousar nele",
+  "motivo": "ወለአዕርፎ ፡ ባቲ: o ለ do infinitivo, repetido na lista de 50:10 (ለበሊዕ ... ወለአዕርፎ), não tem par.",
+  "evidencia": "ወለአዕርፎ ፡ ባቲ; CSCO510 p.254/PDF271 linha 8 do impresso (imagem aberta)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "50:10",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "e trazer oferta",
+  "novo": "e para trazer oferta",
+  "motivo": "ወለአብኦ ፡ ቍርባን: ለ de infinitivo depois de ዘእንበለ ፡ ዐጢነ ፡ ዕጣን; a preposição não tem par no português (ኦ/አ indistinto no impresso, como diz a nota).",
+  "evidencia": "ወለአብኦ ፡ ቍርባን ፡ ወመሥዋዕት; CSCO510 p.254/PDF271 linha 9 do impresso (imagem aberta)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "50:12",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "seja na sua casa, seja em qualquer lugar",
+  "novo": "e seja na sua casa, e seja em qualquer lugar",
+  "motivo": "ወእመሂ ፡ በቤቱ ፡ ወእመሂ ፡ በኵሉ ፡ መካን: cada membro traz ወ antes de እመሂ; o português tem seja ... seja sem e. Em 50:12 só estes ወ e o de ወእመሂ ፡ ዓሣ ficaram sem par (de 18 ወ no ge’ez, ወፍረ é da raiz). Proposta média: ወእመሂ pode ser tomado como locução (ou); se a sessão o tomar assim, recuse as duas propostas sobre ወእመሂ e mantenha o ou de 50:8 (ver achados).",
+  "evidencia": "ወእመሂ ፡ በቤቱ ፡ ወእመሂ ፡ በኵሉ ፡ መካን; CSCO510 p.254/PDF271 linha 16 e p.255/PDF272 linha 1 do impresso (imagens abertas)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "50:12",
+  "frente": "A",
+  "tipo": "palavra caída",
+  "campo": "portugues",
+  "antigo": "seja peixe",
+  "novo": "e seja peixe",
+  "motivo": "ወእመሂ ፡ ዓሣ: ወ antes de እመሂ, no segundo membro de እመሂ ፡ አርዌ ፡ ወዖፈ ፡ ወእመሂ ፡ ዓሣ; sem par. Mesma ressalva da proposta anterior.",
+  "evidencia": "ወእመሂ ፡ ዓሣ; CSCO510 p.255/PDF272 linha 4 do impresso (imagem aberta)",
+  "confianca": "média"
+ },
+ {
+  "unidade": "50:8",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ACHADO SEM TROCA, baixa. ወዘሂ (duas vezes) e ወዘኒ: -ሂ e -ኒ depois do relativo ዘ (pronome); o português verte e quem, sem também. Caso pendente para Walber (-ኒ e -ሂ depois de pronome); o mesmo em 50:12 (ወዘሂ, nove vezes). Sem troca.",
+  "evidencia": "CSCO510 p.253/PDF270 e p.254-255/PDF271-272 (imagens abertas)",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "50:8",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ACHADO SEM TROCA, baixa. ወእመኒ ፡ እምቤቱ: o português tem ou, que cobre o ወ. Ponto ligado às propostas de 50:12 sobre ወእመሂ: se ወእመሂ for locução (ou), nenhuma troca; se for ወ + እመሂ, 50:8 também pediria e. Sem troca.",
+  "evidencia": "CSCO510 p.253/PDF270 e p.254-255/PDF271-272 (imagens abertas)",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "50:8",
+  "frente": "A",
+  "tipo": "forma verbal",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ACHADO SEM TROCA, baixa. ወዘኒ ፡ አንሥአ ፡ ዘይጸውር: አንሥአ é perfeito, e o português dá o futuro do subjuntivo (quem levantar), como em 50:12 አሥገረ (quem capturar); o resto da lista está no imperfeito (ዘይገብር etc.). Sem troca: relativo com perfeito pode ser genérico; fica para a sessão.",
+  "evidencia": "CSCO510 p.253/PDF270 e p.254-255/PDF271-272 (imagens abertas)",
+  "confianca": "baixa"
+ },
+ {
+  "unidade": "50:13",
+  "frente": "A",
+  "tipo": "termo",
+  "campo": "portugues",
+  "antigo": "",
+  "novo": "",
+  "motivo": "ACHADO SEM TROCA, baixa. ጊዜ ፡ ወጊዜ: o ወ liga as duas formas e o português dá cada tempo; a nota já registra o literal (tempo e tempo). Exceção explicada em nota, sem troca. እምውስተ ፡ ጽላት vertido nas tábuas; o glossário fixa እምውስተ como dentre (27:8, 39:6) e a nota dá o literal de dentro de. Sem troca.",
+  "evidencia": "CSCO510 p.253/PDF270 e p.254-255/PDF271-272 (imagens abertas)",
+  "confianca": "baixa"
+ }
+]

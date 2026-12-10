@@ -878,3 +878,9 @@ Reformuladas, com a marca mantida: 46:6 (de dia passou a no dia[?]; Leslau ʿəl
 Sem mudança: 48:14 (três).
 
 Achados sem troca, para revisão futura: 47 a 50 sem frente A, com "e" caído de verdade apontado pelo contador (48:4, 50:5 e outros); 48:10 -ሰ e -ኬ de እከየሰኬ e ወፈውሰ mas a cura; 48:18 ተቀንዩ passivo no inglês e serviram no português; 46:1 እኅዋሁ plural; 46:7 ele sem colchetes; 46:13 ሕዝበ com verbo plural; 46:15 ላዕሌሆሙ só pelo pronome.
+
+## Jubileus 47-50: releitura A, 10/12/2026 (F55)
+
+Frente A (releitura palavra por palavra) nos capítulos 47 a 50, contra o impresso CSCO510 em imagem. 40 trocas (38 dos leitores e 2 da sessão), 2 recusadas; nenhuma marca [?] entrou ou saiu (o livro segue com 185). Relatório: [releitura 47-50](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-47-50-A/RELATORIO.md).
+
+Achados sem troca, para revisão futura: 50:12 ወእመሂ ... ወእመሂ e 50:8 ወእመኒ, disjuntivos sem e; -ሂ e -ኒ depois de ዘ e de pronome (50:8, 50:12, 49:7, 49:15, 49:22); ሕዝብ singular com verbo plural (48:14, 49:16); 48:18 ተቀንዩ; o -ኬ de 48:10; 47:4, 47:8 e 47:12, pronome sem colchetes; 48:12 apesar de por በ; 49:9 እንዘ ፡ ንጹሕ vertido por relativo; 49:13 ወአልቦ ፡ ሰቢረ existencial vertido por jussivo; 50:8 e 50:12, perfeito vertido por futuro do subjuntivo.

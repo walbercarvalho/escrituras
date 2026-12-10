@@ -856,6 +856,17 @@ Conferência de F10 no lote V-VII: títulos divinos de II,VI,VII passaram a Mele
 - Relatório: [lote 46-50](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-46-50/RELATORIO.md). Sem lição nova.
 - Próximo: frente D (nomes e critério para Tosaka), revisor independente e balanço. Pendente de Walber: ampliar a frente A aos capítulos 47 a 50.
 
+## 09-10/12/2026: Jubileus, releitura A dos capítulos 47-50 (F55)
+
+- Walber respondeu "Sim, reler 47-50"; registrado como F55.
+- Fonte: CSCO510, p.239-255 (PDF256-272), texto e aparato em imagem. Quatro leitores Sonnet, um por capítulo; a sessão julgou cada proposta contra o ge’ez.
+- 40 trocas (26 no português, 12 nas notas, 2 em títulos), 22 de 67 versículos com o texto mudado; 2 recusadas (50:12, ወእመሂ ... ወእመሂ fica seja ... seja). Marcas [?] sem mudança: 185 no livro.
+- Achado de leitura: em 48:10 o ሰ de ፈውሰ é o acusativo de ፈውስ, não a partícula; ficou O mal, porém, ... e a cura.
+- contar_e.py 47-50: avisos restantes abertos um a um, todos explicados (numeral, ወ da raiz, jussivo, nem, ou, seja). Títulos (L092) e análises (L091) conferidos.
+- GLOSSARIO e REVISAO-PENDENTE por gloss_47_50.py e rp_47_50.py; livro e leitor gerados de novo; verificar.py: 1308 registros, 0 falhas.
+- Relatório: [releitura 47-50](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-47-50-A/RELATORIO.md). Lição nova: L095.
+- Próximo: frente D (nomes e critério para Tosaka), revisor independente e balanço.
+
 ## 09/12/2026: revisão de 1QapGen, lote XXI-XXII
 
 - Continuidade autorizada pela resposta A, F54. Leitura dos registros atuais e das lições antes do lote.

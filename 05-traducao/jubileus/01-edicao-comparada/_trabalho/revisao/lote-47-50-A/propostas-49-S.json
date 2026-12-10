@@ -1,0 +1,24 @@
+[
+  {
+    "unidade": "49:9",
+    "frente": "S",
+    "tipo": "nota",
+    "campo": "nota_titulo",
+    "antigo": "desarraigado",
+    "novo": "extirpado",
+    "motivo": "O título dizia desarraigado; o texto e a nota dizem seja extirpado (ሠረወ: extirpar, F51). L092.",
+    "evidencia": "jubileus-49-dados.json, 49:9",
+    "confianca": "alta"
+  },
+  {
+    "unidade": "49:9",
+    "frente": "S",
+    "tipo": "nota",
+    "campo": "nota",
+    "antigo": "ይሠረው: seja extirpado (Leslau",
+    "novo": "ወይሠረው: e seja extirpado; o ወ abre a apódose depois do sujeito longo (F51). ይሠረው: seja extirpado (Leslau",
+    "motivo": "Acompanha a troca do português (49-A #7).",
+    "evidencia": "jubileus-49-dados.json, 49:9",
+    "confianca": "alta"
+  }
+]
