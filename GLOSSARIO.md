@@ -1519,3 +1519,64 @@ Dicionário: Jastrow, 1903, imagens abertas. Texto-base: Study Edition (F84). Fo
 | קדישה | aramaico | qaddîšāʾ, convencional | Qaddisha | Santo | 4Q201 i,5, com רבה, grande | II p. 1315 / PDF 632 | Mesmo título de קדישא em 1QapGen, aqui com he final; o he é restaurado. |
 
 Escolhas contextuais: קצות ארעה, extremidades da terra, 4Q201 i,7, Jastrow II p. 1409 / PDF 726; a mesma família ficou fim [?] em 1QapGen I,10 e parte em XIV, por contexto. בחיר, escolhido, I p. 155 / PDF 171; רחיק, distante, II p. 1469 / PDF 786; מלל Pael, falar, II p. 792 / PDF 109; נפק, sair, II p. 925 / PDF 242; יפע Afel, aparecer, I p. 586 / PDF 602; גבורה, poder, I p. 205 / PDF 221; זוע, tremer, I p. 388 / PDF 404; רום, ser alto, II p. 1460 / PDF 777, רמן alturas [?]. Reutilizados sem nova grafia: irin (עירין, vigilantes) e santos (קדישין).
+
+## 1 Enoque aramaico, 4Q201 ii-vi: propostas, 10/12/2026
+
+Dicionário: Jastrow, 1903, imagens abertas. Texto-base: Study Edition (F84). Formas em uso no rascunho; aprovação de Walber pendente. Vogais dos nomes convencionais, tiradas das transcrições de Milik (The Books of Enoch, p. 150-156 / PDF 165-171), com a regra de letras de F12 (ch, kh, sh, v, f). Sentido entre parênteses no texto só quando o nome o mostra com clareza; os demais ficam em nota (4Q201 iii, N4).
+
+### Chefes dos irin (4Q201 iii,6-12; iv,1-4)
+
+| Original | Língua | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta Jastrow | Limite |
+|---|---|---|---|---|---|---|---|
+| שמיחזה; שמי חזה | aramaico | šmyḥzh, consoantes | Shemichazah (Semiaza) | o chefe; Milik: meu nome viu (p. 152 / PDF 167) | 4Q201 iii,6; iv,1 em duas palavras | sem verbete (busca na camada de texto, sem página); חזי, I p. 443 / PDF 459 | Sentido proposto, só em nota. |
+| ארעתקף | aramaico | ʾrʿtqp | [Artaqof] | Milik: a terra é poder (p. 152 / PDF 167) | 4Q201 iii,6, restaurado salvo o fe | תקף, II p. 1693-1694 / PDF 1010-1011 | Quase inteiro restaurado. |
+| רמטאל | aramaico | rmṭʾl | Ramtel | Milik: calor ardente de El [?] (p. 153 / PDF 168) | 4Q201 iii,6 | sem verbete; mais próximo II p. 1483 / PDF 800 | Sentido incerto, só em nota. |
+| כוכבאל | aramaico | kwkbʾl | Kokhavel (estrela de El) | estrela de El | 4Q201 iii,7 | כוכב, I p. 619 / PDF 635 | |
+| [...]אל | aramaico | | [...el] | quinto chefe, nome perdido | 4Q201 iii,7 | não se aplica | Só a terminação, na restauração. |
+| רעמאל | aramaico | rʿmʾl | Raamel (trovão de El) | trovão de El | 4Q201 iii,7 | רעם, II p. 1487-1488 / PDF 804-805 | A Study Edition separa רעמ א[ל. |
+| דניאל | aramaico | dnyʾl | Daniel | juiz de El (Milik p. 153) ou El julgou [?] | 4Q201 iii,8 | דין, I p. 301 / PDF 317 | Mesmo nome do Danel de Jubileus 4:20, outra pessoa. |
+| זיקיאל; זיקאל | aramaico | zyqyʾl; zyqʾl | [Ziqiel]; Ziqel | Milik: clarão de relâmpago de El (p. 153 / PDF 168) | 4Q201 iii,8 restaurado; iv,3 escrito | זיק, I p. 395-396 / PDF 411-412 | Duas grafias registradas, cada uma onde está. |
+| ברקאל | aramaico | brqʾl | Baraqel (relâmpago de El) | relâmpago de El | 4Q201 iii,8 | ברק, I p. 196-197 / PDF 212-213 | |
+| עסאל | aramaico | ʿsʾl | Asael | Milik: El fez (p. 153 / PDF 168) | 4Q201 iii,9 | II p. 1060 / PDF 377 | Grego e etíope: Azael, Azazel; só em nota. |
+| חרמוני | aramaico | ḥrmwny | [Chermoni] | o do Chermon | 4Q201 iii,9, restaurado | sem verbete (I p. 503-504 / PDF 519-520 abertas) | Inteiro restaurado. |
+| מטראל | aramaico | mṭrʾl | Matarel (chuva de El) | chuva de El | 4Q201 iii,9 | מטר, II p. 769 / PDF 86 | A Study Edition separa מטר אל. |
+| עננאל | aramaico | ʿnnʾl | Ananel (nuvem de El) | nuvem de El | 4Q201 iii,10 | ענן, II p. 1095 / PDF 412 | |
+| סתואל | aramaico | stwʾl | [Setawel] | inverno de El | 4Q201 iii,10, restaurado | סתו, II p. 1030 / PDF 347 | Milik lê [ש]תואל. |
+| שמשיאל | aramaico | šmšyʾl | Shamshiel (sol de El) | sol de El | 4Q201 iii,10 | שמש, II p. 1602 / PDF 919 | |
+| שהריאל | aramaico | šhryʾl | Shahriel (lua de El) | lua de El | 4Q201 iii,11 | שהר, II p. 960 / PDF 277 | |
+| תמיאל | aramaico | tmyʾl | Tumiel | Milik: perfeição de El [?] (p. 154 / PDF 169) | 4Q201 iii,11 | תם, II p. 1674-1675 / PDF 991-992 | Sentido só em nota. |
+| טוריאל | aramaico | ṭwryʾl | Turiel (monte de El) | monte de El | 4Q201 iii,12 | טור, I p. 526 / PDF 542 | |
+| ימיאל | aramaico | ymyʾl | Yamiel | mar de El ou dia de El (Milik p. 154 e 156) | 4Q201 iii,12 | ים, I p. 579-580 / PDF 595-596 | Milik transcreve Yomiel. |
+| יהדיאל | aramaico | yhdyʾl | [Yehadiel] | Milik: El guiará (p. 154 / PDF 169) | 4Q201 iii,12, restaurado | sem verbete; mais próximo I p. 572 / PDF 588 | Inteiro restaurado. |
+
+### Outros nomes
+
+| Original | Língua | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta Jastrow | Limite |
+|---|---|---|---|---|---|---|---|
+| ירד | aramaico | yrd | Yared (Jarede) | nome pessoal; a escrita lembra descer | 4Q201 iii,4 | I p. 594 / PDF 610 | Forma já fixada em Jubileus (ያሬድ). |
+| חרמון | aramaico | ḥrmwn | [Chermon] (Hermom) | monte | 4Q201 iii,4, restaurado | sem verbete (I p. 503-504 / PDF 519-520 abertas) | Jubileus tem Ermon, da forma etíope; não uniformizado. |
+| מיכאל | aramaico | mykʾl | Mikhael (Miguel) | quem é como El | 4Q201 iv,6 | II p. 773 / PDF 90, nome de um anjo | |
+| שריאל | aramaico | šryʾl | [Sariel] | anjo | 4Q201 iv,6, restaurado | sem verbete (II p. 1629-1630 / PDF 946-947) | As versões variam: Uriel, Suriel. |
+| רפאל | aramaico | rpʾl | Rafael | anjo; El curou | 4Q201 iv,6 | sem verbete (II p. 1489-1490 / PDF 806-807); רפא, curar | O Rafael de Jubileus 29:9 é outra coisa (lugar). |
+| גבריאל | aramaico | gbryʾl | Gavriel (Gabriel) | força de El | 4Q201 iv,6 | I p. 209 / PDF 225, nome de um anjo, força divina | |
+
+### Termos
+
+| Original | Forma no texto | Primeira ocorrência | Consulta Jastrow | Observação |
+|---|---|---|---|---|
+| דגל | sinal, sinais | 4Q201 ii,2 | I p. 280 / PDF 296 | Jastrow: tropa, coorte, estandarte; sinais estende estandarte. Distinto de נחש, presságio. |
+| נחש | presságio | 4Q201 iv,2 (restaurado), iv,3 | II p. 896-897 / PDF 213-214 | Em Jubileus 8:3, ሰገል também presságios. |
+| ממר | mandado | 4Q201 ii,12 | II p. 723 / PDF 40; II p. 775 / PDF 92 | Distinto de מלה, palavra. |
+| עבד (nome) | obra | 4Q201 ii,1 | II p. 1035 / PDF 352; II p. 1046 / PDF 363 | |
+| עבר | transgredir | 4Q201 ii,1 | II p. 1038-1039 / PDF 355-356 | |
+| מלך II | conselho | 4Q201 iii,2 | II p. 791 / PDF 108 | Homógrafo de מלך, rei (Melekh). |
+| חרם Afel | anatematizar | 4Q201 iii,3 | I p. 503-504 / PDF 519-520 | O inglês da edição dá jurar sob juramento. |
+| חרש | feitiçaria | 4Q201 iii,15 | I p. 507 / PDF 523 | |
+| כשף; כשפו | bruxaria | 4Q201 iii,15 (restaurado); iv,2 | I p. 676 / PDF 692 | |
+| חבר; חברו | encantamento | 4Q201 iv,1 | I p. 421-422 / PDF 437-438 | |
+| חרטם; חרטמו | magia | 4Q201 iv,2 | I p. 501 / PDF 517 | |
+| תושין | habilidades [?] | 4Q201 iv,2 | II p. 1659 / PDF 976 | Sentido incerto; o Jastrow só tem o hebraico (estabilidade, salvação, sabedoria). |
+| קודש | santuário, santuários | 4Q201 iv,7 | II p. 1324 / PDF 641 | Distinto de קדיש, santo. |
+| בני אנשא | filhos dos humanos | 4Q201 iii,18 | I p. 82 / PDF 98; I p. 88 / PDF 104 | Forma de 1QapGen. |
+
+Reutilizados sem nova grafia: shamayin (שמיה, céus), irin, santos (קדישין), Qaddisha, perversidade (רשעא), mistério (רז), verdade (קושטא), jurar (ימא), eternidade (עלמא).

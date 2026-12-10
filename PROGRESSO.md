@@ -459,3 +459,10 @@ Escopo A+B+C+D decidido por Walber (F49). [Plano da revisão](PLANO-REVISAO-JUBI
 - Coluna i (1 Enoque 1:1-6) em rascunho: 8 linhas com palavras e um intervalo de lacuna; análise, consultas (12 verbetes do Jastrow), conferência e 10 notas. Uma dúvida [?] (i,8), registrada em REVISAO-PENDENTE.md.
 - F85: peças de Milik em 4Q201 vi (12:4-6) vão em nota com [?].
 - Parada para Walber ajustar o estilo antes do lote ii-vi.
+
+## 1 Enoque aramaico, 4Q201: colunas ii a vi, 10/12/2026
+
+- Colunas ii (2:1-5:6), iii (6:4-8:1), iv (8:3-9:3; 9:6-8), v (10:3-4) e vi (10:21-11:1) em rascunho conferido, no estilo aprovado (F86): 58 linhas com palavras ou letras e 11 intervalos. Análise, consultas (Jastrow em imagem, com página), conferência palavra por palavra e comparação com o inglês da Study Edition em _trabalho/.
+- Leitor independente: 18 propostas, todas conferidas e aplicadas (_trabalho/revisao/).
+- Glossário: os vinte chefes dos irin, Yared, Chermon, quatro anjos e catorze termos. REVISAO-PENDENTE: sete dúvidas novas (4Q201-ii-08 a 4Q201-vi-14).
+- Faltam no plano: notas de variante com 4Q202 e 4Q204 (etapa 8), tabela de nomes, leitor do livro e estante (etapa 9), balanço e lições (etapa 10) e a aprovação de Walber.

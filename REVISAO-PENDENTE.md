@@ -943,8 +943,15 @@ Os pontos que cada lote deixou para Walber no GLOSSARIO.md foram decididos (quin
 
 ## 1 Enoque aramaico, 4Q201 (4QEna ar), 10/12/2026
 
-Material: 1 Enoque aramaico, testemunho 4Q201, texto-base Study Edition (F84). Coluna i em rascunho.
+Material: 1 Enoque aramaico, testemunho 4Q201, texto-base Study Edition (F84). Colunas i a vi em rascunho conferido.
 
 | Identificação | Passagem | O que revisar | Nota da entrega | Estado |
 |---|---|---|---|---|
 | 4Q201-i-08 | [4Q201 i,8](05-traducao/mar-morto/03-enoque-aramaico/4q201-coluna-i.md) | רמן: gênero, referente e uso substantivo; alturas é proposta. | N8 | Revisão futura |
+| 4Q201-ii-08 | [4Q201 ii,8](05-traducao/mar-morto/03-enoque-aramaico/4q201-coluna-ii.md) | לא תשכחון com infinitivo: o Jastrow dá só achar; não conseguireis é proposta, contra o literal sem achar modo de pisar. | N6 | Revisão futura |
+| 4Q201-ii-13 | [4Q201 ii,13](05-traducao/mar-morto/03-enoque-aramaico/4q201-coluna-ii.md) | ביום (בפום): o português espelha a edição, no dia (com a boca); as duas leituras dão sentido. | N8 | Revisão futura |
+| 4Q201-iii-06 | [4Q201 iii,6-12](05-traducao/mar-morto/03-enoque-aramaico/4q201-coluna-iii.md) | Sentido dos nomes opacos dos chefes (Shemichazah, Artaqof, Ramtel, Daniel, Ziqiel, Asael, Setawel, Tumiel, Yamiel, Yehadiel); só em nota, alguns sem verbete no Jastrow. | N4 | Revisão futura |
+| 4Q201-iv-02 | [4Q201 iv,2](05-traducao/mar-morto/03-enoque-aramaico/4q201-coluna-iv.md) | תושין: habilidades é proposta; o Jastrow só tem o hebraico תושיה (estabilidade, salvação, sabedoria). | N3 | Revisão futura |
+| 4Q201-iv-08 | [4Q201 iv,8](05-traducao/mar-morto/03-enoque-aramaico/4q201-coluna-iv.md) | [את]חטי: o Ithpeel no Jastrow é ser tentado; que [se] pecou dá o sentido do contexto. | N7 | Revisão futura |
+| 4Q201-vi-03 | [4Q201 vi,3](05-traducao/mar-morto/03-enoque-aramaico/4q201-coluna-vi.md) | יתקשטון: se tornarão justos segue o Hitpael hebraico e as edições; o Ithpaal aramaico no Jastrow é ser disparado, ser preparado. | N2 | Revisão futura |
+| 4Q201-vi-14 | [4Q201 vi,14-17](05-traducao/mar-morto/03-enoque-aramaico/4q201-coluna-vi.md) | Peças lidas só por Milik como 12:4-6 (F85), identificação incerta; fora do texto. | N3 | Revisão futura |

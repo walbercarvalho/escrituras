@@ -1,4 +1,4 @@
-# 4Q201 (4QEna ar), colunas i-vi. Transcrição da Study Edition, p. 398-404 / PDF 423-429, extraída por script em 10/12/2026 e conferida na imagem (coluna i). Colchetes na orientação de leitura: [ abre restauração, ] fecha. Letras sobrepostas impressas acima da linha vêm marcadas com ⟦acima da linha impressa⟧.
+# 4Q201 (4QEna ar), colunas i-vi. Transcrição da Study Edition, p. 398-404 / PDF 423-429, extraída por script em 10/12/2026 e conferida na imagem (coluna i). Colchetes na orientação de leitura: [ abre restauração, ] fecha. Letras sobrepostas impressas acima da linha vêm marcadas com ⟦acima da linha impressa⟧. Em 10/12/2026 (lote ii-vi), cinco letras ou palavras acima da linha foram recolocadas no lugar mostrado pela imagem: ii,5 (ן de מתקימין, antes em ii,6), iii,13 (רב[נ]י depois de רבני), iii,21 (ונני ימה antes de ולמכל), iii,10 (ע sobre o א cancelado de {א}עסר, antes depois de לה), iv,3 (ק de זי{כ}קא[ל, antes em iv,4). Script: _trabalho/scripts/corrigir_sobrelineares.py. Também o vacat de v,5 foi para o fim de v,4, onde a imagem (p. 402 / PDF 427) o mostra; script: _trabalho/scripts/corrigir_vacat_v.py.
 
 ## Coluna i (PDF 423, 425)
 1	[… בה]ן חנך לבח[ירין …]
@@ -16,8 +16,8 @@
 2	[מן קדמיה לא]חרנה דמ[נ]ד[עם לא ל]אשניה וכל מתח[ז]א [לכן] חזו לדגלי
 3	[קיטה …]… עליה ובדגלי שתוא ד[כל] ארעא
 4	[תתמלא מין ו]עננה מטרה שפכין חזו דכל איל[ניה] כלהן מיבישין
-5	[… ברא] מן ארבעת עסר אילני[ן] דעליהן מתקימי
-6	[… עד] דתרתין ותלת שנין ⟦acima da linha impressa: ן⟧ [יעברן] חזו לכן לדגלי
+5	[… ברא] מן ארבעת עסר אילני[ן] דעליהן מתקימי⟦acima da linha impressa: ן⟧
+6	[… עד] דתרתין ותלת שנין [יעברן] חזו לכן לדגלי
 7	[קיטה די שמשה בהן כוי]ה ושלקה ואנתן טלל ומסתרין בעין מן קדמיה
 8	[על אנפי ארעא כויתה ולמ]דרך על עפרה ו[ע]ל [כפ]יה לא תשכחון מן
 9	[… בכל א]ילניה כלהן יתניצ[ון] עליהן בהן ירוקין וחפין
@@ -41,10 +41,10 @@
 7	לה כוכבא[ל רביעי לה …אל חמ]ישי לה רעמ א[ל שתיתי לה]
 8	דניאל שבי[עי לה זיקיאל תמי]ני לה ברקאל תשיע[י לה]
 9	עסאל עסירי [לה חרמוני חדעסר]א לה מטר אל תריעס[ר לה]
-10	עננאל תלתת עסר [לה סתואל אר]בעת {א} סר לה ⟦acima da linha impressa: ע⟧ שמשי[אל חמשת]
+10	עננאל תלתת עסר [לה סתואל אר]בעת {א}⟦acima da linha impressa: ע⟧סר לה שמשי[אל חמשת]
 11	עסר לה שהריאל [ש]תת עסר לה תמיאל שבעת [עסר לה]
 12	טוריאל תמנית עס[ר] לה ימי[א]ל תשעת (עסר) לה [יהדיאל עסרין לה]
-13	אלין אנון רבני עס[ר]תא אנ[ון ור]בניה[ן כלהן נסבו ⟦acima da linha impressa: רב[נ]י⟧ להן]
+13	אלין אנון רבני ⟦acima da linha impressa: רב[נ]י⟧ עס[ר]תא אנ[ון ור]בניה[ן כלהן נסבו להן]
 14	נשין מן כל די בחרו ו[שריו …]
 15	ולאלפה אנין חרשה ו[כשפה …]
 16	והויה בטנן מנהן ויל[דה …]
@@ -52,15 +52,15 @@
 18	עמל כל בני אנשא ולא י[כילו אנשא לאספקה להן …]
 19	קשרין לקטלה לאנשא ו[… מן]
 20	קובל כל כנף ו[חיו]ת ארע[ה ורחשיה …]
-21	[וב]שמיה ולמכל ⟦acima da linha impressa: ונני ימה⟧ בשר[הן …]
+21	[וב]שמיה ⟦acima da linha impressa: ונני ימה⟧ ולמכל בשר[הן …]
 22-23	[…]…[…]
 24-27	[…]
 
 ## Coluna iv (PDF 427)
 1	שמי חזה אלף חבר[ו … חרמוני אלף למשרא]
 2	[כ]שפו וחרטמו ותוש[ין ברקאל אלף נחשי ברקין כוכבאל אלף]
-3	[נ]חשי כוכבין זי{כ} א[ל אלף נחשי זיקין ארעתקף אלף נחשי ארע]
-4	[שמ]שיאל אלף ⟦acima da linha impressa: ק⟧ נחשי שמ[ש שהריאל אלף נחשי] שה[ר וכלהן שריו]
+3	[נ]חשי כוכבין זי{כ}⟦acima da linha impressa: ק⟧א[ל אלף נחשי זיקין ארעתקף אלף נחשי ארע]
+4	[שמ]שיאל אלף נחשי שמ[ש שהריאל אלף נחשי] שה[ר וכלהן שריו]
 5	[לגלי]ה רזין לנשיהן ולקבל מעבד ד[ן אבדו אנשא] מן ארעא וק[לה]
 6	סלק ק[דם שמיה אדין] אדיק מיכאל [ושריאל ו]רפאל וגברי[אל ]
 7	מן קד[שי שמיה על ארעא וחז]ו דם סגי שפ[יך על ארע]א וכל [ארעא]
@@ -76,8 +76,8 @@
 1	[…].[…]
 2	[…]
 3	[… ק]שט[ה …]לנצ[לה]
-4	[ולמפלט] עד [עלמה ו]מנה [… על]מ[י]ה
-5	vacat [ולרפאל אמ]ר א[זל …]יתה ל[השוכה]
+4	[ולמפלט] עד [עלמה ו]מנה [… על]מ[י]ה vacat
+5	[ולרפאל אמ]ר א[זל …]יתה ל[השוכה]
 6-27	[…]
 
 ## Coluna vi (PDF 429)

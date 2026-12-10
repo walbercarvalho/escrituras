@@ -1,0 +1,542 @@
+{
+ "abar": {
+  "lema": "עבר",
+  "sentido": "passar, atravessar; perdoar; no hebraico com על, passar por cima, transgredir",
+  "pag": "II p. 1038-1039 / PDF 355-356"
+ },
+ "serakh": {
+  "lema": "סרך; סרכא",
+  "sentido": "entrelaçar, agarrar-se; adesão; sem o sentido ordem",
+  "pag": "II p. 1027-1028 / PDF 344-345"
+ },
+ "bin": {
+  "lema": "בין; Ithpeel אתבין",
+  "sentido": "Ithpeel: refletir sobre, compreender; Hitpolel hebraico: ter cuidado, refletir",
+  "pag": "I p. 162 / PDF 178"
+ },
+ "acharan": {
+  "lema": "אחרן, אחרנא",
+  "sentido": "outro; o outro, posterior, último",
+  "pag": "I p. 41 / PDF 57"
+ },
+ "mindaam": {
+  "lema": "מנדעם, v. מדעם",
+  "sentido": "alguma coisa, qualquer coisa",
+  "pag": "II p. 797 / PDF 114; II p. 734 / PDF 51"
+ },
+ "shena": {
+  "lema": "שני (שנא I)",
+  "sentido": "Pael e Afel: mudar, agir de modo estranho; Ithpaal: ser mudado",
+  "pag": "II p. 1604-1606 / PDF 921-923"
+ },
+ "chaza": {
+  "lema": "חזי; Ithpeel",
+  "sentido": "ver; Ithpeel ser visto, aparecer",
+  "pag": "I p. 443 / PDF 459"
+ },
+ "degel": {
+  "lema": "דגל",
+  "sentido": "tropa, divisão, coorte; estandarte",
+  "pag": "I p. 280 / PDF 296"
+ },
+ "sitwa": {
+  "lema": "סתו, סתיו; סתוא",
+  "sentido": "inverno (grafado com samekh)",
+  "pag": "II p. 1030 / PDF 347"
+ },
+ "anan": {
+  "lema": "ענן II",
+  "sentido": "nuvem",
+  "pag": "II p. 1095 / PDF 412"
+ },
+ "shefakh": {
+  "lema": "שפך",
+  "sentido": "derramar; derramar sangue",
+  "pag": "II p. 1616-1617 / PDF 933-934"
+ },
+ "yevesh": {
+  "lema": "יבש",
+  "sentido": "Pael secar; Ithpaal ser secado, murchar; seco",
+  "pag": "I p. 562 / PDF 578"
+ },
+ "aleh": {
+  "lema": "עלה; עלא",
+  "sentido": "folha, folhagem",
+  "pag": "II p. 1080 / PDF 397"
+ },
+ "qum": {
+  "lema": "קום; Ithpaal אתקיים",
+  "sentido": "levantar-se, permanecer, durar; Pael estabelecer; Ithpaal ser estabelecido, manter-se",
+  "pag": "II p. 1330-1332 / PDF 647-649"
+ },
+ "shelaq": {
+  "lema": "שלק",
+  "sentido": "ferver; no aramaico, ser superaquecido, crestado pelo vento quente",
+  "pag": "II p. 1588 / PDF 905"
+ },
+ "telal": {
+  "lema": "טלל III, טללא; טולא",
+  "sentido": "sombra",
+  "pag": "I p. 537 / PDF 553; I p. 523 / PDF 539"
+ },
+ "mistar": {
+  "lema": "מסתר; סתר",
+  "sentido": "esconderijo, segredo; esconder",
+  "pag": "II p. 812 / PDF 129; II p. 1032-1033 / PDF 349-350"
+ },
+ "derakh": {
+  "lema": "דרך",
+  "sentido": "pisar",
+  "pag": "I p. 323 / PDF 339"
+ },
+ "kefa": {
+  "lema": "כיף, כיפא",
+  "sentido": "rocha, pedra",
+  "pag": "I p. 634-635 / PDF 650-651"
+ },
+ "shekhach": {
+  "lema": "שכח II, Afel אשכח",
+  "sentido": "achar, descobrir; Ithpeel ser achado; sem o sentido poder",
+  "pag": "II p. 1572 / PDF 889"
+ },
+ "natsats": {
+  "lema": "נצץ",
+  "sentido": "cintilar, florescer; no aramaico, brotar",
+  "pag": "II p. 929 / PDF 246"
+ },
+ "yaroq": {
+  "lema": "ירוק",
+  "sentido": "esverdeado; verde, folhagem",
+  "pag": "I p. 595 / PDF 611"
+ },
+ "chafa": {
+  "lema": "חפי",
+  "sentido": "cobrir, revestir",
+  "pag": "I p. 491 / PDF 507"
+ },
+ "hadar": {
+  "lema": "הדר",
+  "sentido": "ornamento, coroa, beleza, glória",
+  "pag": "I p. 335 / PDF 351"
+ },
+ "tishbacha": {
+  "lema": "תושבחה, תושבחתא",
+  "sentido": "louvor, cântico, glória",
+  "pag": "II p. 1659 / PDF 976"
+ },
+ "memar": {
+  "lema": "מאמר, מימרא",
+  "sentido": "palavra, dito; ordem",
+  "pag": "II p. 723 / PDF 40; II p. 775 / PDF 92"
+ },
+ "ravrav": {
+  "lema": "רברבא",
+  "sentido": "grande; plural, coisas grandes",
+  "pag": "II p. 1446 / PDF 763"
+ },
+ "qashe": {
+  "lema": "קשי, קשיא",
+  "sentido": "duro, forte, pesado, difícil",
+  "pag": "II p. 1430 / PDF 747"
+ },
+ "tumah": {
+  "lema": "טמא; טומאה",
+  "sentido": "impureza",
+  "pag": "I p. 538-539 / PDF 554-555; I p. 524 / PDF 540"
+ },
+ "lit": {
+  "lema": "לית",
+  "sentido": "não há",
+  "pag": "II p. 710 / PDF 27"
+ },
+ "lut": {
+  "lema": "לוט",
+  "sentido": "amaldiçoar",
+  "pag": "II p. 696 / PDF 13"
+ },
+ "avdan": {
+  "lema": "אבדן",
+  "sentido": "destruição, perda",
+  "pag": "I p. 3 / PDF 19"
+ },
+ "obad": {
+  "lema": "עבד; עובדא",
+  "sentido": "fazer; obra, feito",
+  "pag": "II p. 1035 / PDF 352; II p. 1046 / PDF 363"
+ },
+ "avad_perecer": {
+  "lema": "אבד",
+  "sentido": "perder-se, perecer",
+  "pag": "I p. 2 / PDF 18"
+ },
+ "dam": {
+  "lema": "דם; דמא ch.",
+  "sentido": "sangue; vida",
+  "pag": "I p. 312 / PDF 328"
+ },
+ "qal": {
+  "lema": "קל III, קלא I ch.",
+  "sentido": "voz, som; rumor",
+  "pag": "II p. 1371 / PDF 688"
+ },
+ "petach": {
+  "lema": "פתח; ch. same",
+  "sentido": "abrir, começar",
+  "pag": "II p. 1251 / PDF 568"
+ },
+ "azal": {
+  "lema": "אזל I",
+  "sentido": "ir embora, partir, ir",
+  "pag": "I p. 37 / PDF 53"
+ },
+ "yat": {
+  "lema": "ית",
+  "sentido": "partícula do caso objeto; com sufixos",
+  "pag": "I p. 602 / PDF 618"
+ },
+ "edayin": {
+  "lema": "אדין ch.",
+  "sentido": "naquele tempo, então",
+  "pag": "I p. 16 / PDF 32"
+ },
+ "alam": {
+  "lema": "עלמא",
+  "sentido": "eternidade; mundo",
+  "pag": "II p. 1085 / PDF 402"
+ },
+ "sagi": {
+  "lema": "סגי",
+  "sentido": "muito; multiplicar-se",
+  "pag": "II p. 954-955 / PDF 271-272"
+ },
+ "resha": {
+  "lema": "רשעא",
+  "sentido": "perversidade",
+  "pag": "II p. 1501 / PDF 818"
+ },
+ "raz": {
+  "lema": "רז",
+  "sentido": "mistério, segredo",
+  "pag": "II p. 1464 / PDF 781"
+ },
+ "qodesh": {
+  "lema": "קודש, קודשא",
+  "sentido": "santidade; santuário",
+  "pag": "II p. 1324 / PDF 641"
+ },
+ "qadish": {
+  "lema": "קדיש",
+  "sentido": "santo",
+  "pag": "II p. 1315 / PDF 632"
+ },
+ "yema": {
+  "lema": "ימא, ימר",
+  "sentido": "falar; jurar; Afel fazer jurar",
+  "pag": "I p. 580 / PDF 596"
+ },
+ "tuv": {
+  "lema": "תוב I",
+  "sentido": "voltar, retornar, fazer de novo",
+  "pag": "II p. 1649 / PDF 966"
+ },
+ "melakh": {
+  "lema": "מלך, מלכא",
+  "sentido": "conselho (Targum de Isaías 3:3); distinto de מלך, rei",
+  "pag": "II p. 791 / PDF 108"
+ },
+ "charam": {
+  "lema": "חרם, Pael/Afel אחרים",
+  "sentido": "declarar חרם, interditar, excomungar",
+  "pag": "I p. 503-504 / PDF 519-520"
+ },
+ "kachda": {
+  "lema": "כחדא, sob חד II",
+  "sentido": "como um, juntos, ao mesmo tempo",
+  "pag": "I p. 628 / PDF 644 (remissão); I p. 425 / PDF 441"
+ },
+ "chermon": {
+  "lema": "חרמון",
+  "sentido": "sem verbete próprio",
+  "pag": "sem verbete (I p. 503-504 / PDF 519-520 abertas)"
+ },
+ "yared": {
+  "lema": "ירד",
+  "sentido": "verbo descer; o nome Yared não tem verbete; Moisés chamado Yered em Levítico Rabbah",
+  "pag": "I p. 594 / PDF 610"
+ },
+ "rav": {
+  "lema": "רב; רבן, רבנא",
+  "sentido": "grande; chefe, mestre",
+  "pag": "II p. 1438-1439 / PDF 755-756; II p. 1444 / PDF 761"
+ },
+ "asar": {
+  "lema": "עשרתא; עסרא",
+  "sentido": "grupo de dez; dez",
+  "pag": "II p. 1127 / PDF 444"
+ },
+ "shera": {
+  "lema": "שרי, שרא",
+  "sentido": "desatar; permitir; começar (Pael); acampar, habitar",
+  "pag": "II p. 1630 / PDF 947"
+ },
+ "alaf": {
+  "lema": "אלף II, Pael אלף",
+  "sentido": "aprender; Pael ensinar, treinar",
+  "pag": "I p. 72 / PDF 88"
+ },
+ "charash": {
+  "lema": "חרשא; חרשין",
+  "sentido": "feiticeiro; feitiçaria; verbo praticar feitiçaria",
+  "pag": "I p. 507 / PDF 523"
+ },
+ "kashaf": {
+  "lema": "כשף (hebraico)",
+  "sentido": "Piel praticar feitiçaria; כשף, feitiçaria (só hebraico no verbete)",
+  "pag": "I p. 676 / PDF 692"
+ },
+ "beten": {
+  "lema": "בטן",
+  "sentido": "estar grávida",
+  "pag": "I p. 158 / PDF 174"
+ },
+ "yalad": {
+  "lema": "ילד",
+  "sentido": "gerar, dar à luz; Nifal nascer (o Ithpeel não foi visto)",
+  "pag": "I p. 577 / PDF 593; I p. 579 / PDF 595"
+ },
+ "amal": {
+  "lema": "עמל; עמלא",
+  "sentido": "trabalho, fadiga; fruto do trabalho",
+  "pag": "II p. 1088-1089 / PDF 405-406"
+ },
+ "qashar": {
+  "lema": "קשר (hebraico)",
+  "sentido": "atar; קשר, nó, conspiração (só hebraico no verbete)",
+  "pag": "II p. 1432-1433 / PDF 749-750"
+ },
+ "qovel": {
+  "lema": "קובלא II, קבל",
+  "sentido": "como preposição: diante de, contra, em frente de",
+  "pag": "II p. 1309 / PDF 626"
+ },
+ "kanaf": {
+  "lema": "כנף; כנפא II",
+  "sentido": "asa; orla, regaço",
+  "pag": "I p. 650-651 / PDF 666-667"
+ },
+ "nun": {
+  "lema": "נונא, נון",
+  "sentido": "peixe; plural נוני",
+  "pag": "II p. 888 / PDF 205"
+ },
+ "enash": {
+  "lema": "אנוש",
+  "sentido": "ser humano, homem",
+  "pag": "I p. 82 / PDF 98; I p. 88 / PDF 104"
+ },
+ "shemchazai": {
+  "lema": "שמחזאי",
+  "sentido": "sem verbete encontrado",
+  "pag": "sem verbete (busca na camada de texto, sem página)"
+ },
+ "azael": {
+  "lema": "עזאל; עזאזל",
+  "sentido": "Azael, nome de um anjo caído (Targum Yerushalmi de Gênesis 6:4); Azazel, monte; não há עסאל",
+  "pag": "II p. 1060 / PDF 377"
+ },
+ "teqef": {
+  "lema": "תקף, תקיף",
+  "sentido": "agarrar; ser forte, tornar-se poderoso",
+  "pag": "II p. 1693-1694 / PDF 1010-1011"
+ },
+ "kokhav": {
+  "lema": "כוכב, כוכבא",
+  "sentido": "estrela, planeta",
+  "pag": "I p. 619 / PDF 635"
+ },
+ "raam": {
+  "lema": "רעם; רעים",
+  "sentido": "trovão",
+  "pag": "II p. 1487-1488 / PDF 804-805"
+ },
+ "din": {
+  "lema": "דין, דן",
+  "sentido": "julgar; julgamento, lei",
+  "pag": "I p. 301 / PDF 317"
+ },
+ "ziq": {
+  "lema": "זיק; זיקא I",
+  "sentido": "faíscas, flechas acesas, meteoros, estrelas cadentes ou cometa; rajada de vento",
+  "pag": "I p. 395-396 / PDF 411-412"
+ },
+ "baraq": {
+  "lema": "ברק; ברקא",
+  "sentido": "relâmpago; brilhar, lampejar",
+  "pag": "I p. 196-197 / PDF 212-213"
+ },
+ "matar": {
+  "lema": "מטר, מטרא",
+  "sentido": "chuva",
+  "pag": "II p. 769 / PDF 86"
+ },
+ "shemesh": {
+  "lema": "שמש, שמשא",
+  "sentido": "sol",
+  "pag": "II p. 1602 / PDF 919"
+ },
+ "sahar": {
+  "lema": "סהר, סהרא",
+  "sentido": "recinto; lua; luz da lua (grafado com samekh; o rolo escreve שהר)",
+  "pag": "II p. 960 / PDF 277"
+ },
+ "tur": {
+  "lema": "טור II, טורא",
+  "sentido": "monte, montanha",
+  "pag": "I p. 526 / PDF 542"
+ },
+ "yam": {
+  "lema": "ים, ימא",
+  "sentido": "mar, lago; plural ימי",
+  "pag": "I p. 579-580 / PDF 595-596"
+ },
+ "ramat": {
+  "lema": "רמט (sem verbete); רמץ",
+  "sentido": "sem רמט; רמץ, cinza quente, brasa",
+  "pag": "sem verbete; mais próximo II p. 1483 / PDF 800"
+ },
+ "tam": {
+  "lema": "תם I",
+  "sentido": "perfeito, sem defeito; simples, inocente",
+  "pag": "II p. 1674-1675 / PDF 991-992"
+ },
+ "yehad": {
+  "lema": "יהד (sem verbete); יחד",
+  "sentido": "sem יהד; יחד Piel unir, distinguir",
+  "pag": "sem verbete; mais próximo I p. 572 / PDF 588"
+ },
+ "chavar": {
+  "lema": "חבר (hebraico); Pael חבר",
+  "sentido": "encantamento (nome hebraico); Pael aramaico encantar; חברא, encantador",
+  "pag": "I p. 421-422 / PDF 437-438"
+ },
+ "chartom": {
+  "lema": "חרטום",
+  "sentido": "encantador, mago (hebraico)",
+  "pag": "I p. 501 / PDF 517"
+ },
+ "tushiya": {
+  "lema": "תושיה (hebraico)",
+  "sentido": "estabilidade, salvação, sabedoria; sem forma aramaica",
+  "pag": "II p. 1659 / PDF 976"
+ },
+ "nachash": {
+  "lema": "נחש; נחשא",
+  "sentido": "adivinhação por presságio; plural נחשי nos Targumim",
+  "pag": "II p. 896-897 / PDF 213-214"
+ },
+ "gela": {
+  "lema": "גלא, גלי; Pael גלי",
+  "sentido": "revelar, descobrir; ir para o exílio",
+  "pag": "I p. 247-248 / PDF 263-264"
+ },
+ "duq": {
+  "lema": "דוק, Afel אדיק",
+  "sentido": "Afel: ser minucioso; examinar, olhar com atenção, esperar atento",
+  "pag": "I p. 287-288 / PDF 303-304"
+ },
+ "mela": {
+  "lema": "מלא, מלי; Ithpeel אתמלי",
+  "sentido": "estar cheio; encher; Ithpeel encher-se (Targum de Gênesis 6:13)",
+  "pag": "II p. 789 / PDF 106"
+ },
+ "chamas": {
+  "lema": "חמס; חימוס",
+  "sentido": "violência, extorsão; המס é outra palavra (estômago)",
+  "pag": "I p. 478 / PDF 494; I p. 457 / PDF 473; I p. 356 / PDF 372"
+ },
+ "chata": {
+  "lema": "חטי, חטא; Ithpeel אתחטי",
+  "sentido": "errar, pecar; Ithpeel ser tentado",
+  "pag": "I p. 449 / PDF 465"
+ },
+ "zeaqa": {
+  "lema": "זעק; זעקה",
+  "sentido": "gritar; clamor, oração",
+  "pag": "I p. 408 / PDF 424"
+ },
+ "tera": {
+  "lema": "תרעא",
+  "sentido": "abertura, porta, portão; plural תרעי",
+  "pag": "II p. 1700-1701 / PDF 1017-1018"
+ },
+ "qaval": {
+  "lema": "קבל II",
+  "sentido": "queixar-se, clamar, acusar",
+  "pag": "II p. 1309 / PDF 626"
+ },
+ "nefesh": {
+  "lema": "נפש; נפשא",
+  "sentido": "alma, vida, pessoa; monumento",
+  "pag": "II p. 926-927 / PDF 243-244"
+ },
+ "qashat": {
+  "lema": "קשט; Ithpaal אתקשט",
+  "sentido": "Ithpaal: ser disparado; ser vestido, preparado; ser justificado só no Hitpael hebraico",
+  "pag": "II p. 1429-1430 / PDF 746-747"
+ },
+ "natsal": {
+  "lema": "נצל; Afel אציל",
+  "sentido": "salvar, livrar",
+  "pag": "II p. 929 / PDF 246"
+ },
+ "rema": {
+  "lema": "רמא, רמי; Ithpeel אתרמי",
+  "sentido": "lançar; Ithpeel lançar-se, ser lançado; acontecer",
+  "pag": "II p. 1482 / PDF 799"
+ },
+ "shagar": {
+  "lema": "שגר I",
+  "sentido": "Pael enviar; Afel correr por cima, lançar o olhar",
+  "pag": "II p. 1522 / PDF 839"
+ },
+ "charav": {
+  "lema": "חרב I; Afel אחריב",
+  "sentido": "estar arruinado; Afel destruir, devastar",
+  "pag": "I p. 498 / PDF 514"
+ },
+ "pelat": {
+  "lema": "פלט",
+  "sentido": "expelir; escapar; livrar",
+  "pag": "II p. 1178-1179 / PDF 495-496"
+ },
+ "chashokh": {
+  "lema": "חושך; חשכא; חשוכא",
+  "sentido": "escuridão",
+  "pag": "I p. 510-511 / PDF 526-527"
+ },
+ "seleq": {
+  "lema": "סלק",
+  "sentido": "subir; ir embora",
+  "pag": "II p. 996-997 / PDF 313-314"
+ },
+ "avad": {
+  "lema": "עבד I; מעבדא",
+  "sentido": "fazer, agir; מעבדא, o fazer",
+  "pag": "II p. 1035 / PDF 352; II p. 812 / PDF 129"
+ },
+ "qushta": {
+  "lema": "קושטא; קשוט",
+  "sentido": "retidão, verdade, justiça",
+  "pag": "II p. 1344 / PDF 661; II p. 1429 / PDF 746"
+ },
+ "qevel": {
+  "lema": "קובלא, קבל; לקבל",
+  "sentido": "diante de, em frente de, correspondente a",
+  "pag": "II p. 1309 / PDF 626"
+ },
+ "chadi": {
+  "lema": "חדי, חדא",
+  "sentido": "alegrar-se",
+  "pag": "I p. 426 / PDF 442"
+ }
+}

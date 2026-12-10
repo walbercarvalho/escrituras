@@ -1,0 +1,201 @@
+{
+ "material": "1 Enoque aramaico",
+ "testemunho": "4Q201 (4QEna ar)",
+ "coluna": "iv",
+ "versos": "8:3-9:3; 9:6-8",
+ "paginas_pdf": [
+  427
+ ],
+ "paginas_impressas": [
+  402
+ ],
+ "fonte": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+ "conferencia": "transcrição diplomática p. 342-343 / PDF 357-358; comentário p. 157-161 / PDF 172-176",
+ "linhas": [
+  {
+   "numero": "1",
+   "versos": "8:3",
+   "original": "שמי חזה אלף חבר[ו … חרמוני אלף למשרא]",
+   "conservado_milik": "שמי חזה אלף חבר[ו",
+   "analise": "שמי חזה: Shemichazah, escrito aqui em duas palavras (em iii,6 uma só), N2. אלף: Pael perfeito, terceira pessoa masculina singular, de אלף, ensinou; Jastrow I p. 72 / PDF 88. חבר[ו: nome abstrato em -ו, encantamento; o waw final restaurado; o Jastrow registra חבר, encantamento, no hebraico, e o Pael aramaico encantar; Jastrow I p. 421-422 / PDF 437-438. [… חרמוני אלף למשרא]: ...; Chermoni ensinou a desatar; restauração; משרא, infinitivo Peal de שרי, soltar, desatar (encantamentos); Jastrow II p. 1630 / PDF 947.",
+   "portugues": "Shemichazah (שמי חזה) ensinou encantamento [...; Chermoni ensinou a desatar]",
+   "conferencia": "שמי חזה: Shemichazah. אלף: ensinou, perfeito, terceira pessoa singular. חבר[ו: encantamento. [… חרמוני אלף למשרא]: [...; Chermoni ensinou a desatar]."
+  },
+  {
+   "numero": "2",
+   "versos": "8:3",
+   "original": "[כ]שפו וחרטמו ותוש[ין ברקאל אלף נחשי ברקין כוכבאל אלף]",
+   "conservado_milik": "[כ]שפו וחרטמו ותוש[ין",
+   "analise": "[כ]שפו: nome abstrato em -ו de כשף, bruxaria; o kaf restaurado; Jastrow I p. 676 / PDF 692. וחרטמו: ו e abstrato de חרטם, magia, arte do mago; Jastrow I p. 501 / PDF 517. ותוש[ין: ו e plural de תושיה/תוש, habilidade, astúcia [?], N3; Jastrow II p. 1659 / PDF 976. [ברקאל אלף נחשי ברקין כוכבאל אלף]: Baraqel ensinou os presságios de relâmpagos; Kokhavel ensinou; restauração; נחש, presságio, Jastrow II p. 896-897 / PDF 213-214.",
+   "portugues": "bruxaria, e magia, e habilidades [?]; [Baraqel ensinou os presságios de relâmpagos; Kokhavel ensinou]",
+   "conferencia": "[כ]שפו: bruxaria. וחרטמו: e magia, o e mantido. ותוש[ין: e habilidades, o e mantido, plural mantido. [ברקאל … אלף]: restauração entre colchetes."
+  },
+  {
+   "numero": "3",
+   "versos": "8:3",
+   "original": "[נ]חשי כוכבין זי{כ}‹ק›א[ל אלף נחשי זיקין ארעתקף אלף נחשי ארע]",
+   "conservado_milik": "[נ]חשי כוכבין זי{כ}‹ק›א[ל (qof escrito acima do kaf)",
+   "analise": "[נ]חשי: plural construto de נחש, presságios de; o nun restaurado. כוכבין: estrelas, plural absoluto. זי{כ}‹ק›א[ל: Ziqel; o copista escreveu kaf, cancelou e escreveu qof acima; o lamed restaurado; em iii,8 a edição restaura זיקיאל, com iod, N2. [אלף נחשי זיקין ארעתקף אלף נחשי ארע]: ensinou os presságios de cometas; Artaqof ensinou os presságios da terra; restauração; זיקין, cometas, pelo Jastrow (זיקא, estrela cadente ou cometa), Jastrow I p. 395-396 / PDF 411-412; Milik traduz clarões de relâmpago (p. 158 / PDF 173).",
+   "portugues": "os presságios de estrelas; Ziqel (זיקאל) [ensinou os presságios de cometas; Artaqof ensinou os presságios da terra];",
+   "conferencia": "[נ]חשי: os presságios de. כוכבין: estrelas, sem artigo no aramaico; de estrelas mantém o indefinido. זי{כ}‹ק›א[ל: Ziqel; a correção do copista não tem tradução própria. [אלף …]: restauração entre colchetes."
+  },
+  {
+   "numero": "4",
+   "versos": "8:3",
+   "original": "[שמ]שיאל אלף נחשי שמ[ש שהריאל אלף נחשי] שה[ר וכלהן שריו]",
+   "conservado_milik": "]שיאל אלף נחשי שמ[ ]שה[",
+   "analise": "[שמ]שיאל: Shamshiel; שיאל conservado. אלף: ensinou. נחשי: presságios de. שמ[ש: sol; o shin final restaurado. [שהריאל אלף נחשי] שה[ר: Shahriel ensinou os presságios da lua; שה conservado. [וכלהן שריו]: e todos eles começaram; restauração; Jastrow II p. 1630 / PDF 947.",
+   "portugues": "Shamshiel (שמשיאל) ensinou os presságios do sol; [Shahriel ensinou os presságios] da lua; [e todos eles começaram]",
+   "conferencia": "[שמ]שיאל: Shamshiel. אלף: ensinou. נחשי שמ[ש: os presságios do sol. [שהריאל אלף נחשי]: [Shahriel ensinou os presságios]. שה[ר: da lua. [וכלהן שריו]: [e todos eles começaram]."
+  },
+  {
+   "numero": "5",
+   "versos": "8:3-4",
+   "original": "[לגלי]ה רזין לנשיהן ולקבל מעבד ד[ן אבדו אנשא] מן ארעא וק[לה]",
+   "conservado_milik": "]ה רזין לנשיהן ולקבל מבד ק[",
+   "analise": "[לגלי]ה: Pael infinitivo de גלי com ל, a revelar; só o he conservado; Jastrow I p. 247-248 / PDF 263-264. רזין: mistérios, plural absoluto de רז; Jastrow II p. 1464 / PDF 781. לנשיהן: ל e נשין com sufixo -הן, às suas mulheres. ולקבל: ו e a preposição לקבל, por causa de, diante de; Jastrow II p. 1309 / PDF 626. מעבד: Peal infinitivo de עבד, fazer; Milik lê מבד, infinitivo de אבד, perecer, N4; Jastrow II p. 1035 / PDF 352; II p. 812 / PDF 129. ד[ן: este; o nun restaurado. [אבדו אנשא]: pereceram os humanos; restauração; Jastrow I p. 2 / PDF 18. מן ארעא: da terra. וק[לה]: e a voz; só o qof conservado; o he pode ser enfático ou sufixo (dela), N4; Jastrow II p. 1371 / PDF 688.",
+   "portugues": "[a revelar] mistérios às suas mulheres. E por causa [deste] fazer, [pereceram os humanos] da terra; e [a voz]",
+   "conferencia": "[לגלי]ה: [a revelar]. רזין: mistérios, sem artigo. לנשיהן: às suas mulheres, o ל mantido. ולקבל: E por causa de, o e mantido. מעבד: fazer, infinitivo. ד[ן: [deste], metade restaurada. [אבדו אנשא]: [pereceram os humanos]. מן ארעא: da terra. וק[לה]: e [a voz], o e conservado; o he como em iv,9 (N4)."
+  },
+  {
+   "numero": "6",
+   "versos": "9:1",
+   "original": "סלק ק[דם שמיה אדין] אדיק מיכאל [ושריאל ו]רפאל וגברי[אל ]",
+   "conservado_milik": "סלק ק[דם ] אדיק מיכאל [ ו]רפאל וגברי[אל ]",
+   "analise": "סלק: Peal perfeito, terceira pessoa masculina singular, de סלק, subiu; Jastrow II p. 996-997 / PDF 313-314. ק[דם שמיה אדין]: diante dos céus; então; só o qof conservado. אדיק: Afel perfeito, terceira pessoa singular, de דוק, examinar, olhar com atenção; Jastrow I p. 287-288 / PDF 303-304. מיכאל: Mikhael. [ושריאל ו]רפאל: e Sariel e Rafael; Sariel inteiro restaurado. וגברי[אל: e Gavriel; o fim restaurado. O verbo está no singular diante de quatro sujeitos, N5.",
+   "portugues": "subiu [diante dos shamayin. Então] olhou Mikhael (מיכאל, Miguel) [e Sariel e] Rafael (רפאל) e Gavriel (גבריאל, Gabriel)",
+   "conferencia": "סלק: subiu, perfeito, singular. ק[דם שמיה אדין]: [diante dos shamayin. Então]. אדיק: olhou, singular mantido. מיכאל: Mikhael. [ושריאל ו]רפאל: [e Sariel e] Rafael. וגברי[אל: e Gavriel, o e mantido."
+  },
+  {
+   "numero": "7",
+   "versos": "9:1",
+   "original": "מן קד[שי שמיה על ארעא וחז]ו דם סגי שפ[יך על ארע]א וכל [ארעא]",
+   "conservado_milik": "מן קדש[י ]ו דם סגי שפ[ ]א וכל [",
+   "analise": "מן: de. קד[שי: a Study Edition lê קד e restaura שי; Milik lê קדש conservado e restaura o iod; קודש, santuário, lugar santo; no plural, coisas ou lugares santos, N6; Jastrow II p. 1324 / PDF 641. [שמיה על ארעא וחז]ו: dos céus sobre a terra, e viram; só o waw final conservado. דם סגי: muito sangue; Jastrow I p. 312 / PDF 328; סגי, muito, Jastrow II p. 954-955 / PDF 271-272. שפ[יך: Peal particípio passivo de שפך, derramado; Jastrow II p. 1616-1617 / PDF 933-934. [על ארע]א: sobre a terra. וכל [ארעא]: e toda a terra.",
+   "portugues": "dos [santuários dos shamayin sobre a terra, e viram] muito sangue [derramado sobre a terra], e toda [a terra]",
+   "conferencia": "מן: dos, o de mantido. קד[שי: [santuários], metade restaurada, plural construto. [שמיה … וחז]ו: [dos shamayin sobre a terra, e viram]. דם סגי: muito sangue. שפ[יך: [derramado], metade restaurada. [על ארע]א: [sobre a terra]. וכל: e toda, o e mantido. [ארעא]: [a terra]."
+  },
+  {
+   "numero": "8",
+   "versos": "9:1-2",
+   "original": "אתמלית ר[שעה ו]המסה די [את]חטי עליה […]",
+   "conservado_milik": "אתמלית ר[ ]חמסה די [ ]חטי עליה [",
+   "analise": "אתמלית: Ithpeel perfeito, terceira pessoa feminina singular, de מלי, encheu-se; Jastrow II p. 789 / PDF 106. ר[שעה: perversidade; só o resh conservado; Jastrow II p. 1501 / PDF 818. ו]המסה: a Study Edition imprime he (imagem ampliada), המסה; Milik lê חמסה, a violência, N7; Jastrow I p. 478 / PDF 494; I p. 457 / PDF 473; I p. 356 / PDF 372. די: que. [את]חטי: Ithpeel perfeito de חטא; o Jastrow dá ao Ithpeel ser tentado, e ao Peal pecar; aqui o contexto pede pecado cometido, N7; Jastrow I p. 449 / PDF 465. עליה: sobre ela.",
+   "portugues": "se encheu de [perversidade e] violência, que [se] pecou [?] sobre ela [...]",
+   "conferencia": "אתמלית: se encheu, feminino singular, com toda a terra. ר[שעה ו]: [de perversidade e]; a preposição de vem do verbo português. המסה: violência, N7. די: que. [את]חטי: [se] pecou [?], N7. עליה: sobre ela."
+  },
+  {
+   "numero": "9",
+   "versos": "9:2",
+   "original": "ואמרו קדמ[יהן ד]קלה וז[עק]תה בח[רבות בני ארעא סלקין עד]",
+   "conservado_milik": "ואמרו קדמ[יהן ד]קלה וז[עק]תה בח[",
+   "analise": "ואמרו: e disseram. קדמ[יהן: diante deles; o sufixo restaurado. ד]קלה: ד, que, introduz a fala, restaurado; קלה, a voz, conservado; Jastrow II p. 1371 / PDF 688. וז[עק]תה: e o clamor; ז e תה conservados; Jastrow I p. 408 / PDF 424. בח[רבות בני ארעא סלקין עד]: na destruição dos filhos da terra, sobem até; só בח conservado; Jastrow I p. 498 / PDF 514; סלקין, particípio plural de סלק.",
+   "portugues": "E disseram diante [deles]: [que] a voz e o clamor, na [destruição dos filhos da terra, sobem até]",
+   "conferencia": "ואמרו: E disseram, o e mantido. קדמ[יהן: diante [deles]. ד]קלה: [que] a voz; os dois-pontos marcam a fala, o que traduz o ד restaurado. וז[עק]תה: e o clamor, o e mantido. בח[רבות …]: na [destruição ...], o ב conservado."
+  },
+  {
+   "numero": "10",
+   "versos": "9:2-3",
+   "original": "תרעי שמי[ה ואמרו לקדי]שי ש[מיה …]",
+   "conservado_milik": "תרעי שמי[ה לקדי]שי ש[מיה",
+   "analise": "תרעי: plural construto de תרע, portas de; Jastrow II p. 1700-1701 / PDF 1017-1018. שמי[ה: céus, enfático; shamayin. [ואמרו לקדי]שי: e disseram aos santos; só שי conservado; Jastrow II p. 1315 / PDF 632. ש[מיה: dos céus. […]: lacuna.",
+   "portugues": "as portas dos shamayin (שמיה, céus). [E disseram aos santos dos shamayin ...]",
+   "conferencia": "תרעי: as portas de. שמי[ה: dos shamayin. [ואמרו לקדי]שי ש[מיה: [E disseram aos santos dos shamayin], a maior parte restaurada."
+  },
+  {
+   "numero": "11",
+   "versos": "9:3",
+   "original": "די קבלן [נפשת …] וא[מרן …]",
+   "conservado_milik": "די קבלן [ ] וא[מרן",
+   "analise": "די: que. קבלן: Pael particípio feminino plural de קבל, queixar-se, apresentar queixa; Jastrow II p. 1309 / PDF 626. [נפשת …]: as almas; restauração; Jastrow II p. 926-927 / PDF 243-244. וא[מרן …]: e dizem; ו e alef conservados.",
+   "portugues": "que se queixam [as almas ...] e [dizem ...]",
+   "conferencia": "די: que. קבלן: se queixam, particípio, feminino plural (concorda com almas). [נפשת]: [as almas]. וא[מרן: e [dizem], o e conservado."
+  },
+  {
+   "numero": "12-18",
+   "versos": "9:3-6",
+   "original": "[…]",
+   "conservado_milik": "(nada)",
+   "analise": "Lacuna. Um registro.",
+   "portugues": "[...]",
+   "conferencia": "Lacuna. Um registro."
+  },
+  {
+   "numero": "19-22",
+   "versos": "9:6-8",
+   "original": "[…]…[…]",
+   "conservado_milik": "ארע]א ו[כל (19); ל]הן יעב[דון (20); למ]לך לכל ח[ברוהי (21); ]ל[ ]◦[ (22)",
+   "analise": "A Study Edition imprime letras ilegíveis entre lacunas. Milik lê nestas linhas restos de 9:6-8, N8.",
+   "portugues": "[...] ... [...]",
+   "conferencia": "Letras ilegíveis entre lacunas; um registro, como imprime a edição."
+  },
+  {
+   "numero": "23-27",
+   "versos": "9:8-10",
+   "original": "[…]",
+   "conservado_milik": "(nada)",
+   "analise": "Lacuna. Um registro.",
+   "portugues": "[...]",
+   "conferencia": "Lacuna. Um registro."
+  }
+ ],
+ "notas": [
+  {
+   "id": "N1",
+   "linhas": "iv,1-27",
+   "texto": "Divisão em versos por Milik (p. 342-343 / PDF 357-358; comentário p. 157-161 / PDF 172-176): 8:3 nas linhas 1-5; 8:4 na 5-6; 9:1 na 6-8; 9:2 na 8-10; 9:3 na 10-11; as linhas 19-22 têm restos de 9:6-8. As linhas 12-18 e 23-27 são lacuna."
+  },
+  {
+   "id": "N2",
+   "linhas": "iv,1-4",
+   "texto": "A lista do que cada chefe ensinou. O rolo escreve aqui שמי חזה em duas palavras; em iii,6, שמיחזה em uma; a forma portuguesa é a mesma. Em iv,3 o nome do oitavo chefe está escrito זיקאל, sem o iod que a edição restaura em iii,8 (זיקיאל); o português registra Ziqel aqui e [Ziqiel] lá, como estão escritos. O copista escreveu זיכאל, com kaf, cancelou o kaf e escreveu qof acima (Milik p. 342 / PDF 357, nota); a extração da fonte tinha posto o qof na linha 4, e ele foi recolocado pela imagem. As restaurações seguem a ordem das versões grega e etíope e o comentário de Milik (p. 157-158 / PDF 172-173); só as letras fora dos colchetes são do rolo: נחשי ברקין, presságios de relâmpagos, por exemplo, é inteiro restaurado. חבר, Jastrow I p. 421-422 / PDF 437-438; משרא, de שרי, soltar, Jastrow II p. 1630 / PDF 947."
+  },
+  {
+   "id": "N3",
+   "linhas": "iv,2",
+   "texto": "כשפו, bruxaria, Jastrow I p. 676 / PDF 692; חרטמו, magia, Jastrow I p. 501 / PDF 517; ambos com a terminação abstrata -ו. ותושין: o sentido é incerto. O Jastrow só registra o hebraico תושיה, estabilidade, salvação, sabedoria, sem forma aramaica; Milik traduz como habilidade (p. 158 / PDF 173), e o grego tem nesse ponto outras artes; Jastrow II p. 1659 / PDF 976; o inglês da Study Edition também traduz habilidades. O plural foi mantido, habilidades, com [?]."
+  },
+  {
+   "id": "N4",
+   "linhas": "iv,5",
+   "texto": "מעבד: a Study Edition lê ayin; o infinitivo de עבד, fazer, dá por causa deste fazer, isto é, por causa do que fizeram. Milik lê מבד, sem ayin, infinitivo de אבד, perecer, e depois ק[, que completa ק[צת אנשא], parte dos humanos, onde a Study Edition lê ד[ן, este; entende por causa de que parte [da humanidade] perecia da terra (p. 157-158 / PDF 172-173; comentário p. 160 / PDF 175). קלה vem só no fim da linha, nas duas edições. Pela F37 o texto segue a Study Edition; a leitura de Milik fica aqui. עבד, fazer, e o nome de ação מעבדא, o fazer: Jastrow II p. 1035 / PDF 352; II p. 812 / PDF 129; o verbete não traz a tabela do infinitivo. אבד, perecer, Jastrow I p. 2 / PDF 18. לקבל, por causa de, Jastrow II p. 1309 / PDF 626. גלי Pael, revelar, Jastrow I p. 247-248 / PDF 263-264. רז, mistério, Jastrow II p. 1464 / PDF 781. וק[לה: o he pode ser o enfático do rolo, a voz, como em iv,9, ou sufixo feminino, a voz dela (da terra); o português dá a voz nos dois lugares, e a outra leitura fica aqui (N2 da coluna ii)."
+  },
+  {
+   "id": "N5",
+   "linhas": "iv,6",
+   "texto": "אדיק: Afel de דוק; o Jastrow dá ao Afel o sentido de examinar, olhar com atenção, esperar atento (Targum de Salmos 14:2, onde o hebraico tem olhar do alto), e não registra olhar para baixo; Jastrow I p. 287-288 / PDF 303-304. Olhou é a forma mais simples desse sentido. O verbo está no singular e os sujeitos são quatro; o português mantém o singular, que é possível com o sujeito posposto. Nomes dos anjos: Mikhael (מיכאל, Miguel), [Sariel] (שריאל, inteiro restaurado), Rafael (רפאל), Gavriel (גבריאל, Gabriel), propostos ao glossário com a regra de letras (ch, kh, v). O Jastrow tem verbete para Mikhael, nome de um anjo (II p. 773 / PDF 90), e Gavriel, nome de um anjo, força divina (I p. 209 / PDF 225); não tem רפאל nem שריאל (II p. 1489-1490 / PDF 806-807 e p. 1629-1630 / PDF 946-947 abertas). O grego e o etíope variam no nome do segundo (Sariel, Uriel, Suriel); a edição restaura שריאל, como Milik (p. 158 / PDF 173). סלק, subir, Jastrow II p. 996-997 / PDF 313-314."
+  },
+  {
+   "id": "N6",
+   "linhas": "iv,7",
+   "texto": "קד[שי: a Study Edition lê קד e restaura שי; Milik lê קדש e restaura o iod (p. 342 / PDF 357). קודש é santidade e santuário; com iod pode ser o construto plural, coisas santas, lugares santos (o grego diz dos santos do céu), ou o construto singular com mater lectionis; Jastrow II p. 1324 / PDF 641. O português santuários segue o plural que a Study Edition lê e traduz; Milik entende o singular, santuário; as duas leituras ficam abertas. Não confundir com קדישי, os santos (pessoas), restaurado em iv,10. דם, Jastrow I p. 312 / PDF 328; סגי, Jastrow II p. 954-955 / PDF 271-272; שפך, Jastrow II p. 1616-1617 / PDF 933-934."
+  },
+  {
+   "id": "N7",
+   "linhas": "iv,8",
+   "texto": "ו]המסה: a imagem ampliada da Study Edition (p. 402 / PDF 427) mostra he, não het, e a edição não comenta a forma; Milik lê ו]חמסה, e a violência (p. 342 / PDF 357). No Jastrow, המס é só o estômago dos ruminantes (I p. 356 / PDF 372), sem relação com o contexto; violência é חמס (I p. 478 / PDF 494) e חימוס (I p. 457 / PDF 473). A própria Study Edition traduz violência, isto é, lê o sentido de חמסה; o he impresso parece erro de impressão. Pela F37 fica a forma recebida no texto aramaico, e o português dá violência, sem [?], porque as duas edições concordam no sentido. אתמלית, Jastrow II p. 789 / PDF 106; o Jastrow cita o Ithpeel no Targum de Gênesis 6:13, a terra se encheu de violência, a mesma frase. רשעה, perversidade, forma do glossário, Jastrow II p. 1501 / PDF 818. [את]חטי: o Ithpeel de חטא no Jastrow é ser tentado (o Peal é pecar); o português que [se] pecou dá o sentido que o contexto pede, com o prefixo restaurado, e marca [?]; o inglês da edição põe um verbo de cometer; Jastrow I p. 449 / PDF 465."
+  },
+  {
+   "id": "N8",
+   "linhas": "iv,9-22",
+   "texto": "קלה, a voz, Jastrow II p. 1371 / PDF 688; זעקה, clamor, Jastrow I p. 408 / PDF 424; חרבה, destruição, restaurado, Jastrow I p. 498 / PDF 514. תרע, porta, Jastrow II p. 1700-1701 / PDF 1017-1018. קדיש, santo, Jastrow II p. 1315 / PDF 632. קבל no Pael, queixar-se, Jastrow II p. 1309 / PDF 626; o particípio feminino plural concorda com נפשת, almas, restaurado; Jastrow II p. 926-927 / PDF 243-244. Linhas 19-22: a Study Edition imprime só letras ilegíveis entre lacunas. Milik lê nelas (transcrição diplomática p. 343 / PDF 358; texto p. 158 / PDF 173): ארע]א ו[כל, a terra e toda (9:6); ל]הן יעב[דון, eles farão (9:7); למ]לך לכל ח[ברוהי, para reinar sobre todos os seus companheiros (9:7); e ]ל[ com mais um resto de letra, ]◦[ (9:8). Nenhuma dessas letras entrou no texto."
+  },
+  {
+   "id": "N9",
+   "linhas": "iv,1-27",
+   "texto": "Texto-base: Study Edition p. 402 / PDF 427, imagem aberta e ampliada. Conferência: Milik, transcrição diplomática p. 342-343 / PDF 357-358, imagem ampliada; comentário p. 157-161 / PDF 172-176. Diferenças de leitura: מעבד e מבד, ד[ן e ק[ (N4); קד[שי e קדש[י (N6); המסה e חמסה (N7); letras das linhas 19-22 só em Milik (N8)."
+  }
+ ],
+ "termos_glossario": [
+  "חבר / חברו: encantamento.",
+  "כשף / כשפו: bruxaria (já em iii,15, restaurado).",
+  "חרטם / חרטמו: magia.",
+  "תושין: habilidades [?].",
+  "נחש: presságio (distinto de דגל, sinal).",
+  "Mikhael (מיכאל, Miguel), Sariel (שריאל), Rafael (רפאל), Gavriel (גבריאל, Gabriel).",
+  "Ziqel (זיקאל), forma escrita em iv,3 do chefe restaurado como Ziqiel em iii,8.",
+  "קודש: santuário; קדיש: santo."
+ ],
+ "estado": "rascunho conferido (lote ii-vi); estilo da coluna i aprovado por Walber (F86); dúvidas [?] e aprovação filológica pendentes",
+ "data": "10/12/2026"
+}

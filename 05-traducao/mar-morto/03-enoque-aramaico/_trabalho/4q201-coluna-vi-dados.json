@@ -1,0 +1,108 @@
+{
+ "material": "1 Enoque aramaico",
+ "testemunho": "4Q201 (4QEna ar)",
+ "coluna": "vi",
+ "versos": "10:21-11:1; 12:4-6 [?]",
+ "paginas_pdf": [
+  429
+ ],
+ "paginas_impressas": [
+  404
+ ],
+ "fonte": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+ "conferencia": "transcrição diplomática p. 343 / PDF 358; texto p. 162 / PDF 177; tradução e comentário p. 163 / PDF 178",
+ "linhas": [
+  {
+   "numero": "1-2",
+   "versos": "10:20-21",
+   "original": "[…]…[…]",
+   "conservado_milik": "]◦◦[ (1); ]◦◦◦[ ]ל[ (2)",
+   "analise": "Letras ilegíveis entre lacunas.",
+   "portugues": "[...] ... [...]",
+   "conferencia": "Letras ilegíveis entre lacunas; um registro, como imprime a edição."
+  },
+  {
+   "numero": "3",
+   "versos": "10:21",
+   "original": "[… י]תקשטון ו[…]",
+   "conservado_milik": "י]תקשטון ו[",
+   "analise": "[… י]תקשטון: Ithpaal imperfeito, terceira pessoa masculina plural, de קשט, tornar-se justo, ser declarado justo (sentido do Hitpael hebraico; o Ithpaal aramaico no Jastrow é ser disparado, ser preparado); o iod restaurado, N2; Jastrow II p. 1429-1430 / PDF 746-747. ו[…]: e.",
+   "portugues": "[...] se tornarão justos [?], e [...]",
+   "conferencia": "י]תקשטון: se tornarão justos [?], imperfeito, terceira pessoa plural, reflexivo, N2. ו[: e, conservado."
+  },
+  {
+   "numero": "4",
+   "versos": "10:21",
+   "original": "[…]ות[ת]רמי[…]",
+   "conservado_milik": "]ות[ת]רמי[",
+   "analise": "[…]ות[ת]רמי[…]: ו e Ithpeel imperfeito de רמי, terceira pessoa feminina singular (ou segunda masculina), lançar-se, ser lançado; o segundo tav restaurado, N2; Jastrow II p. 1482 / PDF 799.",
+   "portugues": "[...] e se lançará [...]",
+   "conferencia": "ות[ת]רמי: e se lançará, o e mantido, futuro, reflexivo; o sujeito feminino singular se perdeu."
+  },
+  {
+   "numero": "5",
+   "versos": "10:22",
+   "original": "[… אש]גר אנה […]",
+   "conservado_milik": "אש]גר אנה[",
+   "analise": "[… אש]גר: imperfeito, primeira pessoa singular, de שגר; a escrita serve ao Pael, enviar, e ao Afel, que no Jastrow é correr por cima, lançar o olhar; o contexto pede enviar; אש restaurado; Jastrow II p. 1522 / PDF 839. אנה: eu, pronome conservado. […].",
+   "portugues": "[... enviarei] eu [...]",
+   "conferencia": "[אש]גר: [enviarei], metade restaurada. אנה: eu, o pronome mantido."
+  },
+  {
+   "numero": "6",
+   "versos": "11:1",
+   "original": "[… ובאדי]ן א[פתח …]",
+   "conservado_milik": "ובאדי]ן א[פתח",
+   "analise": "[… ובאדי]ן: e então; só o nun final conservado; Jastrow I p. 16 / PDF 32. א[פתח …]: abrirei; só o alef conservado; Jastrow II p. 1251 / PDF 568.",
+   "portugues": "[... e então abrirei ...]",
+   "conferencia": "[ובאדי]ן: [e então]. א[פתח: [abrirei]."
+  },
+  {
+   "numero": "7-13",
+   "versos": "11:1-12:3",
+   "original": "[…]",
+   "conservado_milik": "(nada)",
+   "analise": "Lacuna. Um registro.",
+   "portugues": "[...]",
+   "conferencia": "Lacuna. Um registro."
+  },
+  {
+   "numero": "14-17",
+   "versos": "12:4-6 [?]",
+   "original": "[…]…[…]",
+   "conservado_milik": "]◦◦[ (14); א]חרבת[ן] לא[רעא (15); עלי]הן חדי[ן (16); א]בד[נה (17)",
+   "analise": "A Study Edition imprime letras ilegíveis entre lacunas. Milik lê nestas linhas dois pedaços que identifica com 12:4-6, com dúvida, N3.",
+   "portugues": "[...] ... [...]",
+   "conferencia": "Letras ilegíveis entre lacunas; um registro, como imprime a edição."
+  },
+  {
+   "numero": "18-27",
+   "versos": "12:6-",
+   "original": "[…]",
+   "conservado_milik": "(nada)",
+   "analise": "Lacuna. Um registro.",
+   "portugues": "[...]",
+   "conferencia": "Lacuna. Um registro."
+  }
+ ],
+ "notas": [
+  {
+   "id": "N1",
+   "linhas": "vi,1-27",
+   "texto": "Milik (p. 343 / PDF 358; texto p. 162-163 / PDF 177-178) coloca 10:21 nas linhas 3-4, 10:22 na 5 e 11:1 na 6. A Study Edition imprime as linhas 1-6 e marca 14-17 só com letras ilegíveis."
+  },
+  {
+   "id": "N2",
+   "linhas": "vi,3-6",
+   "texto": "יתקשטון: Ithpaal de קשט; Milik entende como declarativo, serão declarados justos, com a ressalva se a leitura é certa (si vera lectio) (p. 163 / PDF 178). O português se tornarão justos deixa aberto se é mudança ou declaração. O Jastrow dá ao Ithpaal aramaico ser disparado e ser vestido, preparado, e o sentido ser verificado, justificado só ao Hitpael hebraico; o contexto (todos os filhos dos humanos, em 10:21) e as duas edições leem justos; daí o [?]; Jastrow II p. 1429-1430 / PDF 746-747. ותתרמי: Ithpeel de רמי; o Jastrow dá lançar-se, ser lançado, e acontecer, sem prostrar-se. O português se lançará é literal; Milik (p. 163 / PDF 178) e a Study Edition entendem prostrar-se, no culto de todas as nações de 10:21, que é o sentido da expressão; outra leitura possível é será lançada; Jastrow II p. 1482 / PDF 799. אשגר: Pael de שגר, enviar (o Jastrow dá enviar ao Pael, no Targum de Êxodo 23:20); o grego de 10:22 diz que não tornará a enviar sobre eles; a negação, se havia, está na lacuna; Jastrow II p. 1522 / PDF 839. באדין, então, Jastrow I p. 16 / PDF 32; פתח, abrir, Jastrow II p. 1251 / PDF 568."
+  },
+  {
+   "id": "N3",
+   "linhas": "vi,14-17",
+   "texto": "F85. Milik (p. 343 / PDF 358) lê nas linhas 14-17 dois pedaços pequenos: ]◦◦[ (14); א]חרבת[ן] לא[רעא, vós devastastes a terra [?] (15, 12:4-5); עלי]הן חדי[ן, sobre eles se alegram [?] (16, 12:6); א]בד[נה, a destruição [?] (17, 12:6). Ele mesmo diz que a identificação dos dois pedaços é um tanto incerta (p. 163 / PDF 178). A Study Edition não imprime essas letras. Nada entrou no texto; a leitura fica nesta nota com [?]."
+  }
+ ],
+ "termos_glossario": [],
+ "estado": "rascunho conferido (lote ii-vi); estilo da coluna i aprovado por Walber (F86); dúvidas [?] e aprovação filológica pendentes",
+ "data": "10/12/2026"
+}

@@ -1,0 +1,284 @@
+{
+ "material": "1 Enoque aramaico",
+ "testemunho": "4Q201 (4QEna ar)",
+ "coluna": "iii",
+ "versos": "6:4-8:1",
+ "paginas_pdf": [
+  425,
+  427
+ ],
+ "paginas_impressas": [
+  400,
+  402
+ ],
+ "fonte": "01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf",
+ "conferencia": "transcrição diplomática p. 341-342 / PDF 356-357; comentário p. 150-157 / PDF 165-172",
+ "linhas": [
+  {
+   "numero": "1",
+   "versos": "6:4",
+   "original": "ואמרו לה כלהן נמ[א …]",
+   "conservado_milik": "ואמרו לה כלהן נמ[א",
+   "analise": "ואמרו: ו e Peal perfeito, terceira pessoa masculina plural, de אמר, e disseram. לה: a ele. כלהן: todos eles; o rolo usa o sufixo -הן também para o masculino (cf. ii,4 para árvores). נמ[א: Peal imperfeito, primeira pessoa plural, de ימי/ימא, jurar, juremos; o alef restaurado; Jastrow I p. 580 / PDF 596.",
+   "portugues": "E disseram a ele todos eles: Juremos [...]",
+   "conferencia": "ואמרו: E disseram, o e mantido, perfeito, terceira pessoa plural. לה: a ele, o pronome mantido. כלהן: todos eles. נמ[א: Juremos, imperfeito, primeira pessoa plural, com valor de exortação."
+  },
+  {
+   "numero": "2",
+   "versos": "6:4-5",
+   "original": "נתוב כלנה מן מלכה ד[ן …]",
+   "conservado_milik": "נתוב כלנה מן מלכה ד[ן",
+   "analise": "נתוב: Peal imperfeito, primeira pessoa plural, de תוב, voltar; Jastrow II p. 1649 / PDF 966. כלנה: todos nós, כל com sufixo de primeira pessoa plural. מן: de. מלכה: nome מלך II, conselho, enfático; homógrafo de מלך, rei (título Melekh do glossário), N2; Jastrow II p. 791 / PDF 108. ד[ן: este; o nun restaurado. A negação que as versões têm (que não nos desviaremos) estaria na lacuna do fim da linha 1; não está impressa.",
+   "portugues": "voltaremos, todos nós, [deste] conselho [...]",
+   "conferencia": "נתוב: voltaremos, imperfeito, primeira pessoa plural. כלנה: todos nós. מן מלכה ד[ן: [deste] conselho; o de vem de מן; o demonstrativo está metade restaurado, e a contração vai inteira entre colchetes, como em iv,5. Nenhum não foi acrescentado (N2)."
+  },
+  {
+   "numero": "3",
+   "versos": "6:5",
+   "original": "כלהן כחדה ואחרמ[ו …]",
+   "conservado_milik": "כלהן כחדה ואחרמ[ו",
+   "analise": "כלהן: todos eles. כחדה: כ e חד, como um, juntos; Jastrow I p. 628 / PDF 644 (remissão); I p. 425 / PDF 441. ואחרמ[ו: ו e Afel perfeito, terceira pessoa plural, de חרם, anatematizar, pôr sob anátema; o waw final restaurado; Jastrow I p. 503-504 / PDF 519-520. O objeto está perdido.",
+   "portugues": "todos eles juntos, e anatematizaram [...]",
+   "conferencia": "כלהן: todos eles. כחדה: juntos. ואחרמ[ו: e anatematizaram, o e mantido, perfeito, terceira pessoa plural."
+  },
+  {
+   "numero": "4",
+   "versos": "6:6",
+   "original": "ביומי ירד על [ראש חרמון …]",
+   "conservado_milik": "ביומי ירד על [ ]ן[",
+   "analise": "ביומי: ב e plural construto de יום, nos dias de. ירד: nome pessoal, Yared; a mesma escrita é o verbo descer em hebraico (e em aramaico נחת), N3; Jastrow I p. 594 / PDF 610. על: sobre. [ראש חרמון …]: o cume do Chermon, restauração da edição; Milik vê um nun depois da lacuna. חרמון: Jastrow sem verbete (I p. 503-504 / PDF 519-520 abertas).",
+   "portugues": "nos dias de Yared (ירד, Jarede), sobre [o cume do Chermon] (חרמון, Hermom) [...]",
+   "conferencia": "ביומי: nos dias de, o em de ב mantido. ירד: Yared. על: sobre. [ראש חרמון]: [o cume do Chermon], restaurado."
+  },
+  {
+   "numero": "5",
+   "versos": "6:6-7",
+   "original": "די ימו ואחר[מו חד לחד ב]ה ואלין [שמהת רבניהן vacat]",
+   "conservado_milik": "די ימו ואחרמ[ו ב]ה ואלין [",
+   "analise": "די: que, relativo ou causal, N3. ימו: Peal perfeito, terceira pessoa plural, de ימי, juraram; Jastrow I p. 580 / PDF 596. ואחר[מו: e anatematizaram; Milik lê o mem conservado. [חד לחד ב]ה: um ao outro sobre ele; só o he final conservado, sufixo de terceira pessoa (o monte); o ב restaurado é lido como lugar, como nas duas edições (Study Edition p. 401 / PDF 426; Milik p. 151 / PDF 166). ואלין: e estes. [שמהת רבניהן vacat]: os nomes dos seus chefes, e espaço em branco; restauração.",
+   "portugues": "que juraram e anatematizaram [um ao outro sobre] ele. E estes [são os nomes dos seus chefes] [vacat]:",
+   "conferencia": "די: que. ימו: juraram, perfeito, terceira pessoa plural. ואחר[מו: e anatematizaram, o e mantido. [חד לחד ב]ה: [um ao outro sobre] ele; o ele é o he conservado. ואלין: E estes, o e mantido. [שמהת רבניהן]: [são os nomes dos seus chefes], com são acrescentado dentro da restauração."
+  },
+  {
+   "numero": "6",
+   "versos": "6:7",
+   "original": "שמיחזה ד[י הוה ראשהן ארעתק]ף תנין לה רמט[אל תליתי]",
+   "conservado_milik": "שמיחזה ד[י ]ף תנין לה רמט[אל",
+   "analise": "שמיחזה: nome do chefe, Shemichazah, N4; Jastrow sem verbete (busca na camada de texto, sem página). ד[י: que; iod restaurado. [הוה ראשהן ארעתק]ף: era a cabeça deles; Artaqof; só o fe final conservado. תנין: segundo. לה: a ele. רמט[אל: Ramtel; אל restaurado. [תליתי]: terceiro, restaurado.",
+   "portugues": "Shemichazah (שמיחזה, Semiaza), que [era a cabeça deles; Artaqof], segundo a ele; Ramtel (רמטאל), [terceiro]",
+   "conferencia": "שמיחזה: Shemichazah. ד[י: que. [הוה ראשהן ארעתק]ף: [era a cabeça deles; Artaqof]. תנין לה: segundo a ele, o ל mantido como a ele. רמט[אל: Ramtel. [תליתי]: [terceiro]."
+  },
+  {
+   "numero": "7",
+   "versos": "6:7",
+   "original": "לה כוכבא[ל רביעי לה …אל חמ]ישי לה רעמ א[ל שתיתי לה]",
+   "conservado_milik": "לה כוכבא[ל חמ]ישי לה רעמא[ל",
+   "analise": "לה: a ele, fecha o terceiro. כוכבא[ל: Kokhavel; ל restaurado; כוכב, estrela, Jastrow I p. 619 / PDF 635. [רביעי לה …אל חמ]ישי לה: quarto a ele; …el, quinto a ele; do quinto nome só a terminação el está na restauração, o começo é desconhecido. רעמ א[ל: Raamel; a Study Edition separa רעמ e א[ל; Milik escreve junto; רעם, trovão, Jastrow II p. 1487-1488 / PDF 804-805. [שתיתי לה]: sexto a ele.",
+   "portugues": "a ele; Kokhavel (כוכבאל, estrela de El), [quarto a ele; ...el,] quinto a ele; Raamel (רעמאל, trovão de El), [sexto a ele];",
+   "conferencia": "לה: a ele. כוכבא[ל: Kokhavel. [רביעי לה …אל חמ]ישי: [quarto a ele; ...el,] quinto; ישי conservado. לה: a ele. רעמ א[ל: Raamel. [שתיתי לה]: [sexto a ele]."
+  },
+  {
+   "numero": "8",
+   "versos": "6:7",
+   "original": "דניאל שבי[עי לה זיקיאל תמי]ני לה ברקאל תשיע[י לה]",
+   "conservado_milik": "דניאל שבי[עי תמי]ני לה ברקאל תשיע[י",
+   "analise": "דניאל: Daniel; דין, julgar, Jastrow I p. 301 / PDF 317. שבי[עי: sétimo; עי restaurado. [לה זיקיאל תמי]ני לה: a ele; Ziqiel, oitavo a ele; o nome inteiro restaurado (na coluna iv,3 o rolo escreve זיקאל). ברקאל: Baraqel; ברק, relâmpago, Jastrow I p. 196-197 / PDF 212-213. תשיע[י לה]: nono a ele.",
+   "portugues": "Daniel (דניאל), sétimo [a ele; Ziqiel], [oitavo] a ele; Baraqel (ברקאל, relâmpago de El), nono [a ele];",
+   "conferencia": "דניאל: Daniel. שבי[עי: sétimo. [לה זיקיאל]: [a ele; Ziqiel]. תמי]ני: [oitavo], a maior parte restaurada. לה: a ele. ברקאל: Baraqel. תשיע[י: nono. [לה]: [a ele]."
+  },
+  {
+   "numero": "9",
+   "versos": "6:7",
+   "original": "עסאל עסירי [לה חרמוני חדעסר]א לה מטר אל תריעס[ר לה]",
+   "conservado_milik": "עסאל עסירי[ ]א לה מטראל תריעס[ר",
+   "analise": "עסאל: Asael, N4; Jastrow II p. 1060 / PDF 377. עסירי: décimo, ordinal. [לה חרמוני חדעסר]א: a ele; Chermoni, décimo primeiro; só o alef final conservado; חרמוני é adjetivo de Chermon, o do Chermon. לה: a ele. מטר אל: Matarel; a Study Edition separa em duas palavras, Milik escreve junto; מטר, chuva, Jastrow II p. 769 / PDF 86. תריעס[ר: doze, décimo segundo; o resh restaurado.",
+   "portugues": "Asael (עסאל), décimo [a ele; Chermoni, décimo primeiro] a ele; Matarel (מטראל, chuva de El), décimo segundo [a ele];",
+   "conferencia": "עסאל: Asael. עסירי: décimo. [לה חרמוני חדעסר]א: [a ele; Chermoni, décimo primeiro]. לה: a ele. מטר אל: Matarel. תריעס[ר: décimo segundo. [לה]: [a ele]."
+  },
+  {
+   "numero": "10",
+   "versos": "6:7",
+   "original": "עננאל תלתת עסר [לה סתואל אר]בעת {א}‹ע›סר לה שמשי[אל חמשת]",
+   "conservado_milik": "עננאל תלתת עסר [לה ש]תואל [אר]בעת עסר (ayin escrito sobre alef) לה שמשי[אל",
+   "analise": "עננאל: Ananel; ענן, nuvem, Jastrow II p. 1095 / PDF 412. תלתת עסר: treze, décimo terceiro. [לה סתואל אר]בעת {א}‹ע›סר: a ele; Setawel, décimo quarto; a edição restaura סתואל inteiro; Milik lê [ש]תואל com תואל conservado, N5; סתו, inverno, Jastrow II p. 1030 / PDF 347. No numeral o copista escreveu אסר, cancelou o alef e escreveu ayin acima: עסר. לה: a ele. שמשי[אל: Shamshiel; שמש, sol, Jastrow II p. 1602 / PDF 919. [חמשת]: cinco, primeira parte de décimo quinto, restaurada.",
+   "portugues": "Ananel (עננאל, nuvem de El), décimo terceiro [a ele; Setawel], décimo quarto a ele; Shamshiel (שמשיאל, sol de El),",
+   "conferencia": "עננאל: Ananel. תלתת עסר: décimo terceiro. [לה סתואל]: [a ele; Setawel]. אר]בעת {א}‹ע›סר: décimo quarto; a correção do copista, sem tradução própria. לה: a ele. שמשי[אל: Shamshiel. [חמשת]: vai na linha 11 como [quinto], porque o ordinal português põe a dezena antes (N6)."
+  },
+  {
+   "numero": "11",
+   "versos": "6:7",
+   "original": "עסר לה שהריאל [ש]תת עסר לה תמיאל שבעת [עסר לה]",
+   "conservado_milik": "עסר לה שהריאל [ש]תת עסר לה תמיאל שבעת[",
+   "analise": "עסר: dez, segunda parte do décimo quinto. לה: a ele. שהריאל: Shahriel; שהר, lua, Jastrow II p. 960 / PDF 277. [ש]תת עסר: dezesseis, décimo sexto; o shin restaurado. לה: a ele. תמיאל: Tumiel; תם, perfeito, Jastrow II p. 1674-1675 / PDF 991-992. שבעת [עסר לה]: dezessete, décimo sétimo; עסר restaurado.",
+   "portugues": "décimo [quinto] a ele; Shahriel (שהריאל, lua de El), décimo sexto a ele; Tumiel (תמיאל), [décimo] sétimo [a ele];",
+   "conferencia": "עסר: décimo, com [quinto] da linha 10 (N6). לה: a ele. שהריאל: Shahriel. [ש]תת עסר: décimo sexto. לה: a ele. תמיאל: Tumiel. שבעת [עסר לה]: [décimo] sétimo [a ele]."
+  },
+  {
+   "numero": "12",
+   "versos": "6:7",
+   "original": "טוריאל תמנית עס[ר] לה ימי[א]ל תשעת (עסר) לה [יהדיאל עסרין לה]",
+   "conservado_milik": "טוריאל תמנית עס[ר] לה ימי[א]ל תשעת ⟨עסר⟩ לה [",
+   "analise": "טוריאל: Turiel; טור, monte, Jastrow I p. 526 / PDF 542. תמנית עס[ר]: dezoito, décimo oitavo. לה: a ele. ימי[א]ל: Yamiel, N4; ים, mar, Jastrow I p. 579-580 / PDF 595-596. תשעת (עסר): nove, e a edição acrescenta entre parênteses עסר, dez, que o copista não escreveu; Milik marca o mesmo acréscimo. לה: a ele. [יהדיאל עסרין לה]: Yehadiel, vigésimo a ele; restauração da edição; Jastrow sem verbete; mais próximo I p. 572 / PDF 588.",
+   "portugues": "Turiel (טוריאל, monte de El), décimo oitavo a ele; Yamiel (ימיאל), (décimo) nono a ele; [Yehadiel, vigésimo a ele].",
+   "conferencia": "טוריאל: Turiel. תמנית עס[ר]: décimo oitavo. לה: a ele. ימי[א]ל: Yamiel. תשעת (עסר): (décimo) nono; décimo, entre parênteses como no aramaico, traduz o acréscimo da edição (N6). לה: a ele. [יהדיאל עסרין לה]: [Yehadiel, vigésimo a ele]."
+  },
+  {
+   "numero": "13",
+   "versos": "6:8-7:1",
+   "original": "אלין אנון רבני‹רב[נ]י› עס[ר]תא אנ[ון ור]בניה[ן כלהן נסבו להן]",
+   "conservado_milik": "אלין אנון רבני ‹רב[נ]י› עס[ר]תא אנ[ון ור]בניה[ן",
+   "analise": "אלין: estes. אנון: eles, pronome que serve de cópula. רבני: plural construto de רב, chefe, chefes de; Jastrow II p. 1438-1439 / PDF 755-756; II p. 1444 / PDF 761. ‹רב[נ]י›: a mesma palavra escrita acima da linha, com duplo sinal de inserção (Milik p. 342 / PDF 357, nota c); lida no texto, chefes dos chefes de, N7. עס[ר]תא: as dezenas, plural enfático de עסר/עסרה; o resh restaurado; Jastrow II p. 1127 / PDF 444. אנ[ון: eles. [ור]בניה[ן: e os seus chefes; בניה conservado. [כלהן נסבו להן]: todos tomaram para si; restauração.",
+   "portugues": "Estes [são] eles os chefes ‹dos chefes› das dezenas. [Eles] [e] os seus chefes [todos tomaram para si]",
+   "conferencia": "אלין: Estes. אנון: eles; [são] acrescentado, porque o aramaico não tem verbo. רבני: os chefes. ‹רב[נ]י›: ‹dos chefes›, escrito acima da linha. עס[ר]תא: das dezenas. אנ[ון: [Eles], metade restaurada. ור]בניה[ן: [e] os seus chefes; o e restaurado entre colchetes, o nome conservado na maior parte. [כלהן נסבו להן]: [todos tomaram para si]."
+  },
+  {
+   "numero": "14",
+   "versos": "7:1",
+   "original": "נשין מן כל די בחרו ו[שריו …]",
+   "conservado_milik": "נשין מן כל די בחרו ו[",
+   "analise": "נשין: mulheres. מן כל: de todas. די בחרו: que escolheram, Peal perfeito, terceira pessoa plural. ו[שריו …]: e começaram; só o waw conservado; שרי Pael, começar, Jastrow II p. 1630 / PDF 947.",
+   "portugues": "mulheres, de todas que escolheram, e [começaram ...]",
+   "conferencia": "נשין: mulheres. מן כל: de todas, o de mantido. די בחרו: que escolheram, perfeito. ו[שריו: e [começaram], o e conservado."
+  },
+  {
+   "numero": "15",
+   "versos": "7:1",
+   "original": "ולאלפה אנין חרשה ו[כשפה …]",
+   "conservado_milik": "ולאלפה אנין חרשה ו[",
+   "analise": "ולאלפה: ו, ל e Pael infinitivo de אלף, ensinar, e a ensinar; Jastrow I p. 72 / PDF 88. אנין: elas, pronome independente de terceira pessoa feminina plural usado como objeto. חרשה: a feitiçaria, enfático; Jastrow I p. 507 / PDF 523. ו[כשפה …]: e a bruxaria; só o waw conservado; Jastrow I p. 676 / PDF 692.",
+   "portugues": "e a ensinar a elas a feitiçaria e [a bruxaria ...]",
+   "conferencia": "ולאלפה: e a ensinar, o e mantido, infinitivo com ל (a). אנין: a elas, o pronome mantido. חרשה: a feitiçaria. ו[כשפה: e [a bruxaria], o e conservado."
+  },
+  {
+   "numero": "16",
+   "versos": "7:2",
+   "original": "והויה בטנן מנהן ויל[דה …]",
+   "conservado_milik": "והויה בטנן מנהן ויל[דה",
+   "analise": "והויה: ו e Peal perfeito, terceira pessoa feminina plural, de הוי, e estavam. בטנן: particípio ou adjetivo feminino plural de בטן, grávidas; Jastrow I p. 158 / PDF 174. מנהן: deles, מן com sufixo -הן, aqui de masculinos (os irin). ויל[דה: e deram à luz; יל conservado, דה restaurado.",
+   "portugues": "E estavam grávidas deles e [deram à luz ...]",
+   "conferencia": "והויה: E estavam, o e mantido, perfeito, terceira pessoa feminina plural. בטנן: grávidas. מנהן: deles, o de de מן mantido. ויל[דה: e [deram à luz], o e conservado, metade do verbo restaurada."
+  },
+  {
+   "numero": "17",
+   "versos": "7:2-3",
+   "original": "הוו מתילדין על ארעה [כילדותהן ומתרבין כרביותהן ודי הוו אכלין]",
+   "conservado_milik": "הוו מתילדין על ארעה [",
+   "analise": "[…]: lacuna no início segundo Milik; a Study Edition põe a linha a partir de הוו. הוו: Peal perfeito, terceira pessoa plural, de הוי, estavam. מתילדין: Ithpeel particípio plural de ילד, nascendo; Jastrow I p. 577 / PDF 593; I p. 579 / PDF 595. על ארעה: sobre a terra. [כילדותהן ומתרבין כרביותהן ודי הוו אכלין]: segundo a sua infância, e crescendo segundo o seu crescimento, e que estavam comendo; restauração (Milik p. 157 / PDF 172, com 4Q202).",
+   "portugues": "estavam nascendo sobre a terra [segundo a sua infância, e crescendo segundo o seu crescimento; e que estavam comendo]",
+   "conferencia": "הוו מתילדין: estavam nascendo, perífrase com particípio mantida. על ארעה: sobre a terra. [כילדותהן …]: restauração entre colchetes."
+  },
+  {
+   "numero": "18",
+   "versos": "7:3-4",
+   "original": "עמל כל בני אנשא ולא י[כילו אנשא לאספקה להן …]",
+   "conservado_milik": "עמל כל בני אנשא ולא י[",
+   "analise": "עמל: o trabalho, o fruto do trabalho; Jastrow II p. 1088-1089 / PDF 405-406. כל: de todos. בני אנשא: os filhos dos humanos; אנשא, enfático coletivo, como em 1QapGen (filhos dos humanos); Jastrow I p. 82 / PDF 98; I p. 88 / PDF 104. ולא: e não. י[כילו אנשא לאספקה להן …]: podiam os humanos bastar-lhes; só o iod conservado.",
+   "portugues": "o trabalho de todos os filhos dos humanos, e não [podiam os humanos bastar-lhes ...]",
+   "conferencia": "עמל: o trabalho. כל: de todos. בני אנשא: os filhos dos humanos. ולא: e não, o e mantido. י[כילו …]: [podiam os humanos bastar-lhes ...]."
+  },
+  {
+   "numero": "19",
+   "versos": "7:4-5",
+   "original": "קשרין לקטלה לאנשא ו[… מן]",
+   "conservado_milik": "קשרין לקטלה לאנשא ו[",
+   "analise": "קשרין: Peal particípio plural de קשר, atar, conspirar; Jastrow II p. 1432-1433 / PDF 749-750. לקטלה: ל e Peal infinitivo de קטל, para matar. לאנשא: ל do objeto e אנשא, os humanos. ו[… מן]: e [...] de; restauração parcial.",
+   "portugues": "conspirando para matar os humanos, e [... de]",
+   "conferencia": "קשרין: conspirando, particípio. לקטלה: para matar. לאנשא: os humanos; o ל marca o objeto. ו[: e [...], o e conservado. [מן]: [de]."
+  },
+  {
+   "numero": "20",
+   "versos": "7:5",
+   "original": "קובל כל כנף ו[חיו]ת ארע[ה ורחשיה …]",
+   "conservado_milik": "קובל כל כנף ו[חיו]ת ארע[ה",
+   "analise": "קובל: preposição קבל escrita com waw, diante de, contra; Jastrow II p. 1309 / PDF 626. כל כנף: toda asa, toda criatura de asa; Jastrow I p. 650-651 / PDF 666-667. ו[חיו]ת: e os animais de; ו e ת conservados. ארע[ה: da terra; o he restaurado. [ורחשיה …]: e os seus répteis; restauração.",
+   "portugues": "contra toda asa e [os animais] da terra [e os seus répteis ...]",
+   "conferencia": "קובל: contra. כל כנף: toda asa. ו[חיו]ת: e [os animais] de, o e conservado. ארע[ה: da terra. [ורחשיה]: [e os seus répteis]."
+  },
+  {
+   "numero": "21",
+   "versos": "7:5-6",
+   "original": "[וב]שמיה‹ונני ימה› ולמכל בשר[הן …]",
+   "conservado_milik": "[וב]שמיה ולמכל בשר[הן, com ‹ונני ימה› acima de ולמכל בשר",
+   "analise": "[וב]שמיה: e nos céus; שמיה conservado, enfático; forma do glossário shamayin. ‹ונני ימה›: e os peixes do mar, escrito acima da linha pelo copista, com sinal de inserção (Milik p. 342 / PDF 357, nota c); נוני, peixes, escrito sem waw; Jastrow II p. 888 / PDF 205; ימה, o mar, Jastrow I p. 579-580 / PDF 595-596. ולמכל: ו, ל e Peal infinitivo de אכל, e a comer. בשר[הן: a carne deles; o sufixo restaurado.",
+   "portugues": "[e nos] shamayin (שמיה, céus) ‹e os peixes do mar›, e a comer a carne [deles ...]",
+   "conferencia": "[וב]שמיה: [e nos] shamayin. ‹ונני ימה›: ‹e os peixes do mar›, o e mantido. ולמכל: e a comer, o e mantido. בשר[הן: a carne [deles]."
+  },
+  {
+   "numero": "22-23",
+   "versos": "7:6-8:1",
+   "original": "[…]…[…]",
+   "conservado_milik": "ר]שי[עין (linha 22); ]ל[ (linha 23)",
+   "analise": "A Study Edition imprime lacuna e letras ilegíveis. Milik lê na linha 22 ר]שי[עין, perversos, e na 23 um lamed, N8.",
+   "portugues": "[...] ... [...]",
+   "conferencia": "Letras ilegíveis entre lacunas; um registro, como imprime a edição."
+  },
+  {
+   "numero": "24-27",
+   "versos": "8:1",
+   "original": "[…]",
+   "conservado_milik": "] 24-7 [",
+   "analise": "Intervalo de lacuna sem palavras. Um registro.",
+   "portugues": "[...]",
+   "conferencia": "Lacuna. Um registro."
+  }
+ ],
+ "notas": [
+  {
+   "id": "N1",
+   "linhas": "iii,1-23",
+   "texto": "Divisão em versos pelas marcas de Milik (p. 341-342 / PDF 356-357) e pelo comentário (p. 151-157 / PDF 166-172): 6:4 nas linhas 1-2; 6:5 nas linhas 2-3; 6:6 nas linhas 4-5; 6:7, a lista dos chefes, nas linhas 5-12; 6:8 na linha 13; 7:1 da linha 13 à 15; 7:2 na 16; 7:3 na 17-18; 7:4 na 18-19; 7:5 na 19-21; 7:6 na 21-22; 8:1 na 23. Esta coluna começa na margem de cima do rolo."
+  },
+  {
+   "id": "N2",
+   "linhas": "iii,1-3",
+   "texto": "נמא e ימו: ימי/ימא, jurar, Jastrow I p. 580 / PDF 596; consulta já feita em 1QapGen II. נתוב: תוב, voltar, Jastrow II p. 1649 / PDF 966. A negação de 6:4 nas versões (não nos desviaremos deste conselho) não está no que se conservou; ela estaria na lacuna do fim da linha 1, e o português não a acrescenta; a frase portuguesa voltaremos fica, por isso, incompleta. מלכה: מלך II, conselho, Jastrow II p. 791 / PDF 108; a mesma escrita é מלך, rei, título Melekh no glossário (1QapGen II,4); aqui o contexto é o conselho dos irin. כחדה, juntos, Jastrow I p. 628 / PDF 644 (remissão); I p. 425 / PDF 441. אחרמו: Afel de חרם, Jastrow I p. 503-504 / PDF 519-520; anatematizaram mantém a forma transitiva; o objeto, um ao outro, está na restauração da linha 5."
+  },
+  {
+   "id": "N3",
+   "linhas": "iii,4-5",
+   "texto": "ירד: Yared (Jarede), o pai de Chanokh. Milik (p. 152 / PDF 167) registra o jogo de palavras com o hebraico ירד, descer, que Jubileus 4:15 explica (nos seus dias desceram os anjos); o glossário de Jubileus fixou Yared (ያሬድ). Aqui a forma é a mesma em consoantes; Jastrow I p. 594 / PDF 610. חרמון: Chermon (Hermom), o monte, inteiramente restaurado na linha 4 pela Study Edition; Milik lê conservado o nun final, [ראש חרמו]ן, num fragmento separado (p. 341 / PDF 356; p. 150 / PDF 165); o nome liga-se a חרם, anátema, como a própria linha 5 sugere (juraram e anatematizaram); Jastrow sem verbete (I p. 503-504 / PDF 519-520 abertas). די ימו: que juraram; די pode ser relativo (o monte em que juraram) ou causal (porque juraram), e que guarda as duas leituras."
+  },
+  {
+   "id": "N4",
+   "linhas": "iii,6-12",
+   "texto": "Os vinte chefes. Cada um é seguido do ordinal e de לה, a ele, isto é, depois de Shemichazah (Milik p. 154 / PDF 169). Nomes, formas e sentidos propostos ao glossário: Shemichazah (שמיחזה), o chefe; Milik entende Meu nome viu (p. 152 / PDF 167), com חזי, ver, Jastrow I p. 443 / PDF 459; Jastrow sem verbete (busca na camada de texto, sem página). Artaqof ([ארעתק]ף), restaurado salvo a última letra; Milik: a terra é poder (p. 152 / PDF 167; na p. 155 / PDF 170, nota d, a terra é poderosa, a partir da transcrição grega); ארע, terra, e תקף, força, Jastrow II p. 1693-1694 / PDF 1010-1011. Ramtel (רמט[אל]): Milik: calor ardente de El (p. 153 / PDF 168); o Jastrow não tem רמט; o mais próximo é רמץ, cinza quente (Jastrow sem verbete; mais próximo II p. 1483 / PDF 800). Kokhavel (כוכבא[ל]): estrela de El; Jastrow I p. 619 / PDF 635. O quinto nome está perdido. Raamel (רעמ א[ל]): trovão de El; Jastrow II p. 1487-1488 / PDF 804-805. Daniel (דניאל): juiz de El, segundo Milik (p. 153 / PDF 168), ou El julgou [?]; Jastrow I p. 301 / PDF 317. Ziqiel ([זיקיאל], restaurado; זיקאל em iv,3): Milik propõe clarão de relâmpago de El (p. 153 / PDF 168; nota j, p. 155 / PDF 170, pelo siríaco); o Jastrow dá a זיק faíscas, meteoros, estrela cadente ou cometa, Jastrow I p. 395-396 / PDF 411-412. Baraqel (ברקאל): relâmpago de El; Jastrow I p. 196-197 / PDF 212-213. Asael (עסאל): Milik entende El fez (p. 153 / PDF 168); a tradição grega e etíope escreve Azael e Azazel; o Jastrow não tem עסאל e registra עזאל, Azael, nome de um anjo caído, no Targum Yerushalmi de Gênesis 6:4, Jastrow II p. 1060 / PDF 377. Chermoni ([חרמוני], restaurado): o do Chermon. Matarel (מטר אל): chuva de El; Jastrow II p. 769 / PDF 86. Ananel (עננאל): nuvem de El; Jastrow II p. 1095 / PDF 412. Setawel ([סתואל], restaurado): inverno de El, N5. Shamshiel (שמשי[אל]): sol de El; Jastrow II p. 1602 / PDF 919. Shahriel (שהריאל): lua de El; o Jastrow escreve a palavra lua com samekh, סהר, Jastrow II p. 960 / PDF 277. Tumiel (תמיאל): perfeição de El, segundo Milik (p. 154 / PDF 169) [?]; Jastrow II p. 1674-1675 / PDF 991-992. Turiel (טוריאל): monte de El; Jastrow I p. 526 / PDF 542. Yamiel (ימי[א]ל): mar de El ou dia de El; a escrita sem waw favorece ים, mar, e Milik traduz dia de El pelas transcrições das versões (p. 154 / PDF 169) e pergunta se não é mar de El (p. 156 / PDF 171, nota n); Jastrow I p. 579-580 / PDF 595-596. Yehadiel ([יהדיאל], restaurado): Milik, El guiará (p. 154 / PDF 169); o Jastrow não tem יהד (Jastrow sem verbete; mais próximo I p. 572 / PDF 588). El é אל, título transliterado (F10). Nos nomes de sentido transparente o texto traz o sentido entre parênteses na primeira ocorrência; nos demais, só o original, e o sentido proposto fica nesta nota. As vogais das formas portuguesas são convencionais, tiradas das transcrições de Milik, com a regra de letras do glossário (ch, kh, sh, v, f)."
+  },
+  {
+   "id": "N5",
+   "linhas": "iii,10",
+   "texto": "Setawel: a Study Edition restaura סתואל inteiro, com samekh; Milik lê [ש]תואל, com תואל conservado e o shin restaurado (p. 341 / PDF 356, imagem ampliada), e traduz inverno de El (p. 153 / PDF 168). Pela F37 o texto segue a Study Edition e a forma portuguesa vai entre colchetes; a leitura de Milik fica aqui. סתו/שתוא, inverno, Jastrow II p. 1030 / PDF 347; em ii,3 o rolo escreve שתוא, com shin."
+  },
+  {
+   "id": "N6",
+   "linhas": "iii,6-12",
+   "texto": "Ordinais. De um a dez o rolo usa ordinais (תנין, segundo; עסירי, décimo); de onze a vinte usa o número cardinal com valor de ordem (תלתת עסר, treze, para o décimo terceiro; Milik p. 154 / PDF 169). O português usa ordinais em toda a lista. Em iii,10-11 o décimo quinto começa no fim da linha 10 (חמשת, cinco, restaurado) e termina na 11 (עסר, dez, conservado); o português põe décimo [quinto] na linha 11. Em iii,10 o copista escreveu אסר, cancelou o alef e escreveu ayin acima, עסר (Milik p. 342 / PDF 357, nota a). Em iii,12 o copista escreveu só תשעת, nove; a Study Edition acrescenta (עסר) e Milik marca o mesmo acréscimo (nota b); o português dá (décimo) nono, com o sinal da edição."
+  },
+  {
+   "id": "N7",
+   "linhas": "iii,13",
+   "texto": "Acima de רבני o copista escreveu outra vez רב[נ]י, com duplo sinal de inserção (Milik p. 342 / PDF 357, nota c). Lido no texto, dá chefes dos chefes das dezenas, como traduz Milik, que não sabe explicar o acréscimo e pergunta se o copista quis fazer dos vinte chefes de chefes (p. 156 / PDF 171). O português põe as palavras acima da linha entre ‹ ›. רב, chefe, Jastrow II p. 1438-1439 / PDF 755-756; II p. 1444 / PDF 761; עסרתא, as dezenas, Jastrow II p. 1127 / PDF 444; Milik nota que o tradutor grego tomou o numeral por nome (os dez). אנון, eles, faz de cópula; [são] foi acrescentado. A Study Edition põe a palavra acima da linha logo depois de רבני; a extração da fonte a tinha posto no fim da linha, e foi recolocada pela imagem."
+  },
+  {
+   "id": "N8",
+   "linhas": "iii,14-23",
+   "texto": "שרי no Pael, começar, Jastrow II p. 1630 / PDF 947. אלף Pael, ensinar, Jastrow I p. 72 / PDF 88; o infinitivo depende de começaram (Milik p. 157 / PDF 172). חרש, feitiçaria, Jastrow I p. 507 / PDF 523; כשף, bruxaria, Jastrow I p. 676 / PDF 692; a restauração כשפה é da edição. בטן, conceber, Jastrow I p. 158 / PDF 174. מתילדין, Jastrow I p. 577 / PDF 593; I p. 579 / PDF 595. עמל, Jastrow II p. 1088-1089 / PDF 405-406. בני אנשא: filhos dos humanos, a forma de 1QapGen; אנש, Jastrow I p. 82 / PDF 98; I p. 88 / PDF 104. קשר, Jastrow II p. 1432-1433 / PDF 749-750. קובל, Jastrow II p. 1309 / PDF 626. כנף, Jastrow I p. 650-651 / PDF 666-667; toda asa é literal: todo ser de asa. ונני ימה foi acrescentado acima da linha (Milik nota c); נון, peixe, Jastrow II p. 888 / PDF 205. Milik lê em iii,22 ר]שי[עין, perversos, e em iii,23 um lamed (p. 342 / PDF 357); a Study Edition não imprime essas letras; nada entrou no texto."
+  },
+  {
+   "id": "N9",
+   "linhas": "iii,1-27",
+   "texto": "Texto-base: Study Edition p. 400 / PDF 425 (linhas 1-8) e p. 402 / PDF 427 (linhas 8-27), imagens abertas e ampliadas. Conferência do conservado: Milik, transcrição diplomática p. 341-342 / PDF 356-357, imagens ampliadas; comentário p. 150-157 / PDF 165-172, camada de texto lida. Diferenças de leitura entre as duas edições: רעמ א[ל e מטר אל em duas palavras na Study Edition, juntas em Milik; [סתואל] e [ש]תואל (N5); ואחר[מו e ואחרמ[ו em iii,5 (Milik vê o mem); letras de iii,22-23 e o nun final de חרמון em iii,4 só em Milik."
+  }
+ ],
+ "termos_glossario": [
+  "Os vinte chefes dos irin (N4): Shemichazah, Artaqof, Ramtel, Kokhavel, Raamel, Daniel, Ziqiel/Ziqel, Baraqel, Asael, Chermoni, Matarel, Ananel, Setawel, Shamshiel, Shahriel, Tumiel, Turiel, Yamiel, Yehadiel.",
+  "ירד: Yared (Jarede), forma já fixada em Jubileus.",
+  "חרמון: Chermon (Hermom).",
+  "מלך II / מלכא: conselho, homógrafo de Melekh, rei.",
+  "חרם Afel: anatematizar.",
+  "חרש: feitiçaria; כשף: bruxaria.",
+  "בני אנשא: filhos dos humanos (forma de 1QapGen).",
+  "שמיה: shamayin, forma do glossário."
+ ],
+ "estado": "rascunho conferido (lote ii-vi); estilo da coluna i aprovado por Walber (F86); dúvidas [?] e aprovação filológica pendentes",
+ "data": "10/12/2026"
+}
