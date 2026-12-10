@@ -952,3 +952,15 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Sobra da F69: ዐሡሩ (ordinal) estava como dia dez em 34:12 e 34:18, e como no dez na primeira data de 34:18. Os outros dias ordinais do livro já estavam como no nono [dia] (28:18) ou décimo quarto [dia] (32:2). Walber pediu a conferência.
 - Trocadas as três datas para no décimo [dia] do sétimo mês, com nota nas duas unidades (05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/pontos-lotes/dia34.py). Livro gerado de novo; verificar.py rodado.
 
+
+
+## 10/12/2026: 1 Enoque aramaico, preparação (F83, F84)
+
+- Lidos AGENTS.md, CATALOGO.md, DECISOES.md (F14, F15, F28, F33, F83), GLOSSARIO.md, PROGRESSO.md, as entradas recentes deste diário e LICOES.md de L083 em diante.
+- Levantados os onze testemunhos aramaicos de 1 Enoque na Study Edition, p.398-445 / PDF423-470: as 24 páginas duplas abertas em imagem, e as seções, unidades e linhas tiradas por script do inglês da edição. As letras do aramaico foram contadas por script, fora e dentro dos colchetes do editor; a contagem é estimativa, porque a extração embaralha a ordem das linhas. Tabela no CATALOGO.md, seção 10.
+- Milik, The Books of Enoch: abertas as p.5-8 (datas paleográficas), as aberturas de cada cópia, o fim da primeira cópia (p.163), a transcrição diplomática de 4Q201 (p.340-343) e as pranchas I-V e XXIX-XXXII. Página impressa = PDF menos 15; prancha N = PDF 455 + N. As demais páginas de Milik da tabela vêm das referências da Study Edition, ainda não abertas.
+- Achado: Milik traz peças que a Study Edition não traduz (4Q201 vi com 12:4-6, 4Q204 vii, 4Q206 xx-xxi, 4Q212 i), e um glossário aramaico-grego-etíope dos fragmentos (p.367-407).
+- Jastrow I-II: presentes, SHA-256 iguais aos do recebimento de 06/12/2026, imagens legíveis (vol. I p.284 / PDF300; vol. II p.688 / PDF5).
+- Pergunta a Walber, uma só, com recomendação: qual testemunho seguir. Resposta: 4Q201, Enoque a (F84). A pergunta dizia 11 unidades para 4Q204; a contagem dá 10. O erro não mexe na escolha.
+- Plano publicado: [PLANO-ENOQUE-ARAMAICO.md](PLANO-ENOQUE-ARAMAICO.md), página https://claude.ai/artifact/AJGaUM7vzkqdDQHgAN3w9a. Próxima etapa: preparar a fonte de 4Q201 numa sessão nova.
+- Nenhuma linha traduzida. Scripts do levantamento ficaram na pasta temporária da sessão; os resultados estão no CATALOGO.md.

@@ -411,3 +411,36 @@ Revisão de Jubileus em 09/12/2026 (F49): coerência dos termos nos 50 capítulo
 ## Gênesis Apócrifo: estado após revisão, 10/12/2026
 
 Revisão das 17 colunas e do apêndice concluída pelo escopo F53-F54. 350 registros, 207 notas; 120 marcas [?] em 95 registros, antes 128 em 102. O rascunho revisto continua sem aprovação filológica ou onomástica de Walber. [Leitura em HTML](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-leitura-fluida.html), [balanço](05-traducao/mar-morto/02-genesis-apocrifo/balanco.md), [relatório final](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/RELATORIO-FINAL.md). As contagens anteriores são históricas; nenhum novo livro foi iniciado por esta revisão.
+
+## 10. 1 Enoque aramaico: levantamento dos testemunhos, 10/12/2026
+
+Walber escolheu 1 Enoque aramaico (F83) e, depois deste levantamento, o testemunho 4Q201 (F84). Fontes: Study Edition (García Martínez e Tigchelaar), p.398-445 / PDF423-470, as 24 páginas duplas abertas em imagem; Milik, The Books of Enoch, 1976. Na Study Edition, a página par traz o aramaico e a ímpar o inglês; página impressa = PDF menos 25. Em Milik, página impressa = PDF menos 15; prancha N = PDF 455 + N.
+
+Como ler as colunas: "unidades" são as colunas ou fragmentos que a Study Edition traduz; "linhas" somam a numeração da edição, inclusive as linhas perdidas; "letras" contam, por script, as letras do aramaico da Study Edition fora e dentro dos colchetes do editor. A contagem é estimativa: a extração do PDF embaralha a ordem das linhas, mas conserva os colchetes de cada trecho.
+
+| Manuscrito (Milik) | Seções de 1 Enoque | Unidades | Linhas | Letras conservadas / reconstruídas | Data (Milik) | Study Edition | Milik (texto; transcrição diplomática; pranchas) |
+|---|---|---|---|---|---|---|---|
+| 4Q201 (En a) | Vigilantes: 1:1-6; 2:1-5:6; 6:4-8:1; 8:3-9:3.6-8; 10:3-4; 10:21-11:1 (Milik acrescenta 12:4-6 em vi) | 6 colunas | 150 | 1.168 / 594 (66%) | primeira metade do séc. II a.C. | p.398-405 / PDF423-430 | p.139-163 / PDF154-178; p.340-343 / PDF355-358; pr. I-V / PDF456-460 |
+| 4Q202 (En b) | Vigilantes: 5:9-6:4 + 6:7-8:1; 8:2-9:4; 10:8-12; 14:4-6 | 4 colunas | 113 | 558 / 745 (43%) | meados do séc. II a.C. | p.404-409 / PDF429-434 | p.164-178 / PDF179-193; p.344-346; pr. VI-IX |
+| 4Q204 (En c) | Vigilantes 1:9-5:1; 6:7; 10:13-19 + 12:3; 13:6-14:16; 18:8-12; 30:1-32:1; 35-36:4. Sonhos 89:31-36. Epístola 104:13-106:2; 106:13-107:2 | 10 (7 colunas, 3 fragmentos) | 281 | 1.704 / 823 (67%) | último terço do séc. I a.C. | p.412-421 / PDF437-446 | p.178-217 / PDF193-232; p.346-353; pr. IX-XV |
+| 4Q205 (En d) | Vigilantes 22:13-24:1; 25:7-27:1. Sonhos 89:11-14; 89:29-31; 89:43-44 | 5 | 150 | 314 / 132 (70%) | contemporâneo de En c | p.420-425 / PDF445-450 | p.217-225 / PDF232-240; p.353-355; pr. XVI-XVII |
+| 4Q206 (En e) | Vigilantes 22:3-7; 28:3-29:2 + 31:2-32:3; 32:3-6 + 33:3-34:1. Sonhos 88:3-89:6; 89:7-16; 89:27-30 | 6 | 112 | 791 / 238 (77%) | primeira metade do séc. I a.C. | p.424-429 / PDF449-454 | p.225-244 / PDF240-259; p.355-359; pr. XVIII-XXI |
+| 4Q207 (En f) | Sonhos 86:1-3 | 1 fragmento | 5 | 58 / 16 | terceiro quarto do séc. II a.C. | p.428-429 / PDF453-454 | p.244-245 / PDF259-260; p.359; pr. XXI |
+| 4Q212 (En g) | Epístola 91:18-92:2; 92:5-93:4; 93:9-10 + 91:11-17; 93:11-94:2 (Apocalipse das Semanas) | 4 colunas | 103 | 754 / 262 (74%) | meados do séc. I a.C. | p.442-445 / PDF467-470 | p.245-272 / PDF260-287; p.360-362; pr. XXI-XXIV |
+| 4Q208 (Enastr a) | Livro astronômico, calendário sincrônico (sem paralelo no etíope) | 1 fragmento (15) | 6 | 66 / 79 | fim do séc. III ou início do II a.C., o mais antigo de todos | p.430-431 / PDF455-456 | a Study Edition só cita Milik p.273 / PDF288 (introdução do livro astronômico) |
+| 4Q209 (Enastr b) | Livro astronômico: calendário sincrônico; cf. 76:13-77:4; 74:1-2 ou 78:9-12 [?]; 79:2-5; 82:9-13 | 10 fragmentos | 90 | 2.574 / 1.359 (65%) | herodiano, início da era cristã | p.430-439 / PDF455-464 | p.278-284 e 288-296 / PDF293-299 e 303-311; pr. XXV-XXVII, XXX |
+| 4Q210 (Enastr c) | Livro astronômico: cf. 76:3-10; 78:6-8 | 2 colunas do frag. 1 | 29 | 816 / 461 (64%) | meados do séc. I a.C. | p.438-441 / PDF463-466 | p.284-288 / PDF299-303; pr. XXVIII, XXX |
+| 4Q211 (Enastr d) | Livro astronômico, parte final perdida no etíope (Milik: depois de 82:20) | 3 colunas do frag. 1 | 20 | 215 / 92 (70%) | segunda metade do séc. I a.C. | p.440-443 / PDF465-468 | p.296-297 / PDF311-312; pr. XXIX / PDF484 |
+
+Datas: Milik p.5 e p.7 / PDF20 e PDF22, imagens abertas. São as datas paleográficas de 1976; estudos posteriores podem diferir, e nenhum foi consultado nesta sessão.
+
+Imagens abertas de Milik nesta sessão: p.5-8 (PDF20-23); p.139-140 (PDF154-155); p.163 (PDF178); p.164-165 (PDF179-180); aberturas das p.178, 217, 225, 244, 245, 273, 278, 284, 296; apêndice p.340-343 (PDF355-358); pranchas I-V (PDF456-460) e XXIX-XXXII (PDF484-487). As demais páginas de Milik na tabela são as que a Study Edition cita para cada manuscrito, com o PDF calculado pelo deslocamento conferido; ainda não foram abertas.
+
+Observações:
+
+- 4Q203 (EnGiants a, p.408-411 / PDF433-436) é o Livro dos Gigantes, opção H da FILA, não 1 Enoque; Milik o liga à mesma série de rolos.
+- Milik traz peças que a Study Edition não traduz: 4Q201 vi com 12:4-6; 4Q204 vii (14:18-20; 15:11); 4Q206 xx-xxi (18:15 [?]; 21:2-4); 4Q212 i (91:10 [?]). Elas só existem em Milik, cujo aramaico tem camada de texto fraca e precisa ser lido na imagem.
+- Milik p.340-362 dá a transcrição diplomática das sete cópias, só o que está no couro, sem as reconstruções. É a conferência direta do que é letra conservada e do que é restauração.
+- Milik p.367-407 / PDF382-422 tem um glossário aramaico-grego-etíope dos fragmentos, que serve de apoio ao Jastrow para as palavras de Enoque.
+- 1 Enoque completo em ge'ez e os fragmentos gregos não estão na pasta (F15). As notas de variante de 4Q201 ficam, por ora, nos paralelos aramaicos 4Q202 e 4Q204.
+- Jastrow I-II: presentes em 03-dicionarios, SHA-256 iguais aos do recebimento de 06/12/2026, imagens legíveis (vol. I p.284 / PDF300; vol. II p.688 / PDF5).
