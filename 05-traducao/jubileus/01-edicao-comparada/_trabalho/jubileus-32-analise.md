@@ -152,3 +152,7 @@ Valem também estas leituras:
 - Pronome sujeito sem par no ge’ez: sai quando a frase fica clara; [ele] entre colchetes quando sem ele não se sabe quem age (F70); 244 trocas na varredura do livro (registro pron-propostas.json).
 - Número gramatical: o do ge’ez, nos verbos e nos nomes, com concordância pelo sentido quando o sujeito é coletivo (F71). Mudaram 6:11, 8:12, 10:9, 19:22, 31:17, 31:18, 32:26, 42:13, 46:1, 46:13, 48:14 e 49:16; ኵሉ sem nome (10:7, todos) fica pelo referente.
 - አሐዱ nas datas: um (no ano um, a semana um); ቀዳሚ: primeiro (F82). Mudaram 4:27, 8:10, 13:8, 19:1 e 32:33.
+
+### ordenação, 10/12/2026
+
+- ሥርዓት / ሥርዐት: ordenação em todo o livro, como a entrada de 1:5, 1:10 e 1:14; as 7 unidades que tinham ordenança (32:11, 33:16, 33:19, 45:12, 48:8, 49:8, 49:22) passaram a ordenação, no texto, nos títulos e nas notas. Feito em 10/12/2026, com o sim de Walber; regra do glossário, sem decisão nova. Onde esta análise diz ordenança, vale ordenação.

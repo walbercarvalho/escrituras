@@ -91,7 +91,7 @@ E por isso está ordenado nas tábuas do céu, [como] lei, dar o dízimo outra v
 
 ውእቱ ፡ ሥርዐት ፡ ጽሑፍ ፡ ለገቢሮቱ ፡ ዓመት ፡ እምዓመት ፡ ለበሊዐ ፡ ዓሥራት ፡ ዳግመ ፡ ቅድመ ፡ እግዚአብሔር ፡ በመካን ፡ በኀበ ፡ ተኀርየ ። ወአልቦ ፡ ለአትርፎ ፡ እምኔሁ ፡ እምዝ ፡ ዓመት ፡ ለዓመት ፡ ለዘ ፡ ይመጽእ ፡
 
-Essa ordenança [está] escrita, para cumpri-la ano após ano: comer o dízimo de novo diante de Egziabher, no lugar que foi escolhido. E não há [lugar] para deixar sobrar dele, deste ano para o ano que vem.
+Essa ordenação [está] escrita, para cumpri-la ano após ano: comer o dízimo de novo diante de Egziabher, no lugar que foi escolhido. E não há [lugar] para deixar sobrar dele, deste ano para o ano que vem.
 
 [Nota J32-N11](#j32-n11)
 
@@ -343,9 +343,9 @@ CSCO510 p.175-181/PDF192-198, 32:10. ካዕበ: outra vez; com a forma ዓሥራ
 
 <a id="j32-n11"></a>
 
-### J32-N11: Essa ordenança; deixar sobrar
+### J32-N11: Essa ordenação; deixar sobrar
 
-CSCO510 p.175-181/PDF192-198, 32:11. ውእቱ ፡ ሥርዐት ፡ ጽሑፍ: essa ordenança [está] escrita; ውእቱ é pronome de terceira pessoa e demonstrativo de afastamento, não este (ዝንቱ); o primeiro português pôs esta, corrigido. Também cabe ler ውእቱ como cópula: [é] ordenança escrita. ለአትርፎ: para deixar sobrar (Leslau ʾatrafa p.579/PDF631: leave behind, reserve, have too much). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.175-181/PDF192-198, 32:11. ውእቱ ፡ ሥርዐት ፡ ጽሑፍ: essa ordenação [está] escrita; ውእቱ é pronome de terceira pessoa e demonstrativo de afastamento, não este (ዝንቱ); o primeiro português pôs esta, corrigido. Também cabe ler ውእቱ como cópula: [é] ordenação escrita. ለአትርፎ: para deixar sobrar (Leslau ʾatrafa p.579/PDF631: leave behind, reserve, have too much). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j32-n12"></a>
 

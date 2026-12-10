@@ -128,3 +128,7 @@ Valem também estas leituras:
 - Número gramatical: o do ge’ez, nos verbos e nos nomes, com concordância pelo sentido quando o sujeito é coletivo (F71). Mudaram 6:11, 8:12, 10:9, 19:22, 31:17, 31:18, 32:26, 42:13, 46:1, 46:13, 48:14 e 49:16; ኵሉ sem nome (10:7, todos) fica pelo referente.
 - አዘዘ: mandar; ሠርዐ: ordenar, ou estabelecer onde já estava (F79). 52 trocas em 50 unidades; as formas de ሠርዐ (34 unidades) ficaram ordenar. Dar ordens (22:25, 36:17) e as ordens (25:7) ficaram como perífrase.
 - ነገረ: contar, sempre; o nome ነገር fica palavra, coisa ou relato, pelo sentido (F80). Mudaram 1:4, 1:5, 4:18, 4:24, 26:3, 30:21, 31:1, 31:15, 35:5, 35:6, 36:3, 39:18, 40:12, 41:16 e 49:22.
+
+### ordenação, 10/12/2026
+
+- ሥርዓት / ሥርዐት: ordenação em todo o livro, como a entrada de 1:5, 1:10 e 1:14; as 7 unidades que tinham ordenança (32:11, 33:16, 33:19, 45:12, 48:8, 49:8, 49:22) passaram a ordenação, no texto, nos títulos e nas notas. Feito em 10/12/2026, com o sim de Walber; regra do glossário, sem decisão nova. Onde esta análise diz ordenança, vale ordenação.

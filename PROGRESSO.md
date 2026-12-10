@@ -414,6 +414,7 @@ Escopo A+B+C+D decidido por Walber (F49). [Plano da revisão](PLANO-REVISAO-JUBI
 - Balanço atualizado: feito. Estado rascunho revisto; 185 marcas [?] em 165 unidades (eram 244 em 208); 614 das 1308 unidades com o português mudado desde o rascunho; 0 falhas na verificação. [Balanço](05-traducao/jubileus/01-edicao-comparada/balanco.md). Revisão F49 concluída; aprovação integral de Walber pendente.
 - Oito pontos do revisor decididos por Walber (F59 a F66): 47 trocas.
 - Pontos dos lotes e sobras do revisor decididos por Walber (F67 a F82): 386 trocas. Continua aberto estacte [?] (F28).
+- ሥርዓት: ordenança passou a ordenação nas 7 unidades que divergiam do glossário.
 
 ## Gênesis Apócrifo: revisão parcial de I-II, 09/12/2026
 

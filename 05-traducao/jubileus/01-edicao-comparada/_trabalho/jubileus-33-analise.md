@@ -108,3 +108,7 @@ Valem também estas leituras:
 - -ኒ e -ሂ depois de pronome pessoal: também, sempre (F67); ወይእዜኒ continua E agora, locução fixa; ወዘሂ, quem, não entra. Mudaram 1:7, 6:5, 6:32, 21:5, 22:10, 22:16, 22:19, 23:32, 24:3, 25:8, 30:11, 33:13, 35:15, 35:17, 43:5 e 44:10.
 - Pronome sujeito sem par no ge’ez: sai quando a frase fica clara; [ele] entre colchetes quando sem ele não se sabe quem age (F70); 244 trocas na varredura do livro (registro pron-propostas.json).
 - አዘዘ: mandar; ሠርዐ: ordenar, ou estabelecer onde já estava (F79). 52 trocas em 50 unidades; as formas de ሠርዐ (34 unidades) ficaram ordenar. Dar ordens (22:25, 36:17) e as ordens (25:7) ficaram como perífrase.
+
+### ordenação, 10/12/2026
+
+- ሥርዓት / ሥርዐት: ordenação em todo o livro, como a entrada de 1:5, 1:10 e 1:14; as 7 unidades que tinham ordenança (32:11, 33:16, 33:19, 45:12, 48:8, 49:8, 49:22) passaram a ordenação, no texto, nos títulos e nas notas. Feito em 10/12/2026, com o sim de Walber; regra do glossário, sem decisão nova. Onde esta análise diz ordenança, vale ordenação.

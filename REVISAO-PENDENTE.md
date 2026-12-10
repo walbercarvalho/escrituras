@@ -704,7 +704,7 @@ Capítulo 5: sete marcas [?] em cinco versículos. Capítulo 6: dezesseis marcas
 | 44:13 | Filhos de Semon; Fenisawat | [J44-N13](05-traducao/jubileus/01-edicao-comparada/jubileus-44.md#j44-n13) |
 | 44:33 | Espírito; setenta e cinco | [J44-N33](05-traducao/jubileus/01-edicao-comparada/jubileus-44.md#j44-n33) |
 | 45:1 | Entrar; início do mês | [J45-N01](05-traducao/jubileus/01-edicao-comparada/jubileus-45.md#j45-n01) |
-| 45:12 | Quinta parte; quarta parte; ordenança | [J45-N12](05-traducao/jubileus/01-edicao-comparada/jubileus-45.md#j45-n12) |
+| 45:12 | Quinta parte; quarta parte; ordenação | [J45-N12](05-traducao/jubileus/01-edicao-comparada/jubileus-45.md#j45-n12) |
 | 46:1 | Concordes; ajudar-se; crescer; dez semanas de anos | [J46-N01](05-traducao/jubileus/01-edicao-comparada/jubileus-46.md#j46-n01) |
 | 46:6 | Fazer jurar; no dia; Makamaron; vale; Ermon | [J46-N06](05-traducao/jubileus/01-edicao-comparada/jubileus-46.md#j46-n06) |
 | 46:10 | Poucos; Abram teu pai | [J46-N10](05-traducao/jubileus/01-edicao-comparada/jubileus-46.md#j46-n10) |

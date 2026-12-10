@@ -1496,6 +1496,8 @@ Registro das trocas: 05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/
 - ወእመሂ / ወእመኒ disjuntivo: ou, seja... seja, sem e; exceção à F51, com nota (F81).
 - አሐዱ nas datas: um (no ano um, a semana um); ቀዳሚ: primeiro (F82). Mudaram 4:27, 8:10, 13:8, 19:1 e 32:33.
 
+- ሥርዓት / ሥርዐት: ordenação em todo o livro, como a entrada de 1:5, 1:10 e 1:14; as 7 unidades que tinham ordenança (32:11, 33:16, 33:19, 45:12, 48:8, 49:8, 49:22) passaram a ordenação, no texto, nos títulos e nas notas. Feito em 10/12/2026, com o sim de Walber; regra do glossário, sem decisão nova.
+
 Resolvidos na triagem (05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/pontos-lotes/triagem.md):
 
 - Sem troca, conferidos: ኢይክል (10:8) e os negados de 25:4-10 são primeira pessoa (ኢ + እ- escreve-se ኢይ-); አልህቀከ em 15:4, 15:20 e 32:18 tem ህ no impresso, a mesma letra de ላህመ e ላህም nas mesmas páginas (CSCO510 p.87/PDF104, p.89/PDF106, p.178/PDF195, ampliação 14x a 16x); ይሠረዉ (31:17, 37:23) é passivo com o t assimilado, como ይጼዐን em 50:12; እንተ em 8:12 é preposição (pelo meio); ቅሩብ ፡ ውስተ (9:4); o -ሃ de nome próprio (45:2); ላዕሌሆሙ (46:15); ተቀንዩ (48:18), serviram, como o glossário.

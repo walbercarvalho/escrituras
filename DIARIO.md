@@ -940,3 +940,9 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Ficaram fora: ordenança (7 vezes) contra ordenação do glossário para ሥርዓት, cujas notas dizem seguir o glossário; dar ordens (22:25, 36:17) e as ordens (25:7), perífrases do verbo አዘዘ. Ver as pendências.
 - Livro gerado de novo; verificar.py e contar_e.py rodados antes do commit.
 
+## 10/12/2026: Jubileus, ordenança passa a ordenação
+
+- Sobra dos pontos dos lotes: ሥርዓት estava como ordenação em 28 lugares do texto e como ordenança em 7, e duas notas (45:12, 48:8) diziam seguir o glossário, que só tem ordenação. Walber disse sim à correção.
+- Trocadas por script (05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/pontos-lotes/ordenacao.py) as 7 unidades, no texto, nos títulos e nas notas: 32:11, 33:16, 33:19, 45:12, 48:8, 49:8, 49:22. Conferido que todas têm ሥርዓት ou ሥርዐት no ge’ez.
+- Pendências sincronizadas, livro gerado de novo, verificar.py rodado. Os rascunhos e as conferências antigas ficam como estavam, como histórico.
+

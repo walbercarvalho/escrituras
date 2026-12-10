@@ -67,7 +67,7 @@ E tudo aconteceu pela tua palavra: dez julgamentos grandes e cruéis vieram à t
 
 ወኵሎ ፡ ገብረ ፡ እግዚአብሔር ፡ በእንተ ፡ እስራኤል ። ወበከመ ፡ ሥርዐቱ ፡ ዘተካየደ ፡ ምስለ ፡ አብርሃም ፡ ከመ ፡ ይትበቀል ፡ ላዕሌሆሙ ፡ በከመ ፡ ይቀንይዎሙ ፡ በግፍዕ ።
 
-E Egziabher fez tudo por causa de Esrael, e segundo a sua ordenança que pactuou com Abreham, que se vingaria deles conforme os faziam servir com violência.
+E Egziabher fez tudo por causa de Esrael, e segundo a sua ordenação que pactuou com Abreham, que se vingaria deles conforme os faziam servir com violência.
 
 [Nota J48-N08](#j48-n08)
 
@@ -205,9 +205,9 @@ CSCO510 p.242-245/PDF259-262, 48:7. ኵነኔ: julgamento, como 48:3; aqui as pr
 
 <a id="j48-n08"></a>
 
-### J48-N08: Ordenança; pactuar; faziam servir
+### J48-N08: Ordenação; pactuar; faziam servir
 
-CSCO510 p.242-245/PDF259-262, 48:8. ሥርዐት: ordenança, como o glossário. ተካየደ: pactuar (Leslau takāyada p.301/PDF353: make a covenant). ይቀንይዎሙ: imperfeito, ação continuada, os faziam servir (qanaya p.437/PDF489: make serve, reduce to servitude); o primeiro português tinha o perfeito. ግፍዕ: violência, como 35. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.242-245/PDF259-262, 48:8. ሥርዐት: ordenação, como o glossário. ተካየደ: pactuar (Leslau takāyada p.301/PDF353: make a covenant). ይቀንይዎሙ: imperfeito, ação continuada, os faziam servir (qanaya p.437/PDF489: make serve, reduce to servitude); o primeiro português tinha o perfeito. ግፍዕ: violência, como 35. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j48-n09"></a>
 

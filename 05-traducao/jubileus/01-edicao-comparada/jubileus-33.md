@@ -131,7 +131,7 @@ E não digam: A Robel houve vida e perdão, depois que se deitou com a concubina
 
 እስመ ፡ ኢተከሥተ ፡ ሥርዓት ፡ ወኵነኔ ፡ ወሕግ ፡ እስከ ፡ አሜሃ ፡ ፍጹመ ፡ ለኵሉ ። እስመ ፡ በመዋዕሊከ ፡ ከመ ፡ ሕገ ፡ ጊዜ ፡ በመዋዕሉ ፡ ወሕግ ፡ ዘለዓለም ፡ ለትውልድ ፡ ዘለዓለም ፡
 
-Pois não tinha sido revelada a ordenança e o julgamento e a lei até então, completa para todos. Pois nos teus dias [é] como lei de tempo, nos seus dias, e lei eterna para as gerações eternas.
+Pois não tinha sido revelada a ordenação e o julgamento e a lei até então, completa para todos. Pois nos teus dias [é] como lei de tempo, nos seus dias, e lei eterna para as gerações eternas.
 
 [Nota J33-N16](#j33-n16)
 
@@ -155,7 +155,7 @@ E tu, Muse, escreve para Esrael, e guardem-na, e não façam como esta coisa, e 
 
 ወንግሮሙ ፡ ዘንተ ፡ ነገረ ፡ ሥርዓት ፡ ሎሙ ፡ ይስምዑ ፡ ወይትዐቀቡ ፡ ወይትናጸሩ ፡ እምኔሆሙ ፡ ወኢይትሐጐሉ ፡ ወኢይሠረዉ ፡ እምድር ። እስመ ፡ ርኩስ ፡ ወሰቆራር ፡ ወንክፈት ፡ ወግማኔ ፡ ኵሎሙ ፡ እለ ፡ ይገብርዋ ፡ በምድር ፡ በቅድመ ፡ አምላክነ ።
 
-E dize-lhes estas palavras da ordenança, a eles, que ouçam e se guardem e se acautelem[?] delas, e não pereçam nem sejam extirpados da terra. Pois [são] impureza e abominação e mancha e contaminação todos os que a fazem na terra, diante do nosso Amlak.
+E dize-lhes estas palavras da ordenação, a eles, que ouçam e se guardem e se acautelem[?] delas, e não pereçam nem sejam extirpados da terra. Pois [são] impureza e abominação e mancha e contaminação todos os que a fazem na terra, diante do nosso Amlak.
 
 [Nota J33-N19](#j33-n19)
 
@@ -287,7 +287,7 @@ CSCO510 p.181-185/PDF198-202, 33:15. ሐዩው: vida. A forma não é lema do Le
 
 ### J33-N16: Lei de tempo
 
-CSCO510 p.181-185/PDF198-202, 33:16. ከመ ፡ ሕገ ፡ ጊዜ ፡ በመዋዕሉ: como lei de tempo, nos seus dias; o CSCO511 p.222/PDF259 dá o mesmo literal e o sentido: a lei pertencia a um tempo determinado; revelada nos dias de Muse, passou a valer para sempre; recusa a emenda de Charles (lei de estações e de dias). O Leslau não registra a locução (gize p.210/PDF262; ḥəgg p.227/PDF279). ፍጹመ: completa; o CSCO511 lê completamente, advérbio. ሥርዓት: ordenança, grafia com ዓ. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.181-185/PDF198-202, 33:16. ከመ ፡ ሕገ ፡ ጊዜ ፡ በመዋዕሉ: como lei de tempo, nos seus dias; o CSCO511 p.222/PDF259 dá o mesmo literal e o sentido: a lei pertencia a um tempo determinado; revelada nos dias de Muse, passou a valer para sempre; recusa a emenda de Charles (lei de estações e de dias). O Leslau não registra a locução (gize p.210/PDF262; ḥəgg p.227/PDF279). ፍጹመ: completa; o CSCO511 lê completamente, advérbio. ሥርዓት: ordenação, grafia com ዓ. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j33-n17"></a>
 

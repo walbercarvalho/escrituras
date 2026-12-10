@@ -67,7 +67,7 @@ E tu também, lembra-te deste dia todos os dias da tua vida, e faze-a de ano em 
 
 እስመ ፡ ሥርዐት ፡ ዘለዓለም ፡ ውእቱ ፡ ወቍሩጽ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ፡ ላዕለ ፡ ውሉደ ፡ እስራኤል ፡ ከመ ፡ ይግበርዎ ፡ በኵሉ ፡ ዓመት ፡ ወዓመት ፡ በዕለቱ ፡ ምዕረ ፡ በዓመት ፡ ውስተ ፡ ኵሉ ፡ ትውልዶሙ ፡ ወአልቦ ፡ ወሰነ ፡ መዋዕል ፡ እስመ ፡ ለዓለም ፡ ውእቱ ፡ ሥሩዕ ፡
 
-Porque é ordenança eterna e gravada nas tábuas do céu para os filhos de Esrael, que a façam em todo ano e ano, no seu dia, uma vez por ano, em todas as suas gerações; e não há limite de dias, porque é ordenada para sempre.
+Porque é ordenação eterna e gravada nas tábuas do céu para os filhos de Esrael, que a façam em todo ano e ano, no seu dia, uma vez por ano, em todas as suas gerações; e não há limite de dias, porque é ordenada para sempre.
 
 [Nota J49-N08](#j49-n08)
 
@@ -179,7 +179,7 @@ E não poderão fazer a Paska nas suas cidades, nem em região alguma, senão di
 
 ወአንተኒ ፡ ሙሴ ፡ አዝዞሙ ፡ ለውሉደ ፡ እስራኤል ፡ ወይዕቀቡ ፡ ሥርዐተ ፡ ጳስካ ፡ በከመ ፡ ተአዘዘ ፡ ለከ ፡ ከመ ፡ ትንግሮሙ ፡ ዓመቶ ፡ ለለ ፡ ዓመት ፡ ወዕለቶ ፡ ለዕለታት ፡ ወበዓለ ፡ ናእት ፡ ከመ ፡ ይብልዑ ፡ ናእተ ፡ ሰቡዐ ፡ ዕለተ ፡ ከመ ፡ ይግበሩ ፡ በዓሎ ፡ ከመ ፡ ያብኡ ፡ ቍርባኖ ፡ ዕለተ ፡ እምዕለት ፡ በእላ ፡ ሰቡዕ ፡ መዋዕለ ፡ ፍሥሐ ፡ ቅድመ ፡ እግዚአብሔር ፡ ዲበ ፡ ምሥዋዐ ፡ አምላክክሙ ፡
 
-E tu também, Muse, manda aos filhos de Esrael que guardem a ordenança da Paska como te foi mandado, que lhes contes o seu ano, ano após ano, e o seu dia dentre os dias[?]; e a festa dos ázimos, que comam ázimos sete dias, que façam a sua festa, que tragam a sua oferta dia após dia, nesses sete dias de alegria, diante de Egziabher, sobre o altar do vosso Amlak.
+E tu também, Muse, manda aos filhos de Esrael que guardem a ordenação da Paska como te foi mandado, que lhes contes o seu ano, ano após ano, e o seu dia dentre os dias[?]; e a festa dos ázimos, que comam ázimos sete dias, que façam a sua festa, que tragam a sua oferta dia após dia, nesses sete dias de alegria, diante de Egziabher, sobre o altar do vosso Amlak.
 
 [Nota J49-N22](#j49-n22)
 
@@ -237,9 +237,9 @@ CSCO510 p.245-251/PDF262-268, 49:7. እምዓም ፡ ለዓም: de ano em ano, c
 
 <a id="j49-n08"></a>
 
-### J49-N08: Ordenança eterna; gravada; limite
+### J49-N08: Ordenação eterna; gravada; limite
 
-CSCO510 p.245-251/PDF262-268, 49:8. ሥርዐት ፡ ዘለዓለም: ordenança eterna. ቍሩጽ: gravada (Leslau qəruṣ p.444/PDF496, particípio de qaraṣa: engrave, carve); o latim tem escrito. ጽላተ ፡ ሰማይ: tábuas do céu, como o glossário. ወሰን: limite (wasan p.620/PDF672). ሥሩዕ: ordenada, da raiz de ሥርዐት. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.245-251/PDF262-268, 49:8. ሥርዐት ፡ ዘለዓለም: ordenação eterna. ቍሩጽ: gravada (Leslau qəruṣ p.444/PDF496, particípio de qaraṣa: engrave, carve); o latim tem escrito. ጽላተ ፡ ሰማይ: tábuas do céu, como o glossário. ወሰን: limite (wasan p.620/PDF672). ሥሩዕ: ordenada, da raiz de ሥርዐት. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j49-n09"></a>
 
