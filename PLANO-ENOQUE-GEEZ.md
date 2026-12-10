@@ -52,12 +52,14 @@ Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026)
 - Study Edition e Milik (01-fontes/mar-morto): paralelos aramaicos; só a letra conservada conta (L102).
 - Gerador do leitor (ferramentas/leitura-fluida) e o gerador do HTML de estudo de Jubileus como base.
 - Subagentes: leitor independente de cada lote, noutro modelo.
-- Recomendação: o Lexicon linguae aethiopicae de Dillmann (1865, domínio público) ajudaria nas palavras em que o Leslau não traz o uso. Só com pedido a Walber (F14).
+- Dillmann, Lexicon linguae aethiopicae (1865), em 03-dicionarios, baixado pela F93: ao lado do Leslau, citado por coluna e página PDF.
 
 ## Mudanças
 
 - 10/12/2026, Walber, F89 e F90: troca do Livro dos Gigantes por 1 Enoque antigo e completo, em ge'ez. Impacto: o livro inteiro, 108 capítulos, em vez de fragmentos.
 - 10/12/2026, Walber, F92: versão LET baixada para a numeração dos versículos. Impacto: a LET só numera 1 a 7; os capítulos 8 a 108 ficam para a etapa 3.
+
+- 10/12/2026, Walber, F93: Lexicon de Dillmann baixado. Impacto: segundo dicionário de ge'ez nas etapas de tradução.
 
 ## Lições
 

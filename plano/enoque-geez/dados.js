@@ -62,6 +62,7 @@ const FERRAMENTAS = [
   {nome: "Python 3.14 com PyMuPDF (.etapa0-deps)", tipo: "Programa", etapas: ["1", "3", "4", "5", "7", "8", "9", "10", "11", "12"], quando: "Extração, imagens das páginas, contagens, geração", porque: "Ge'ez só por script em UTF-8, nunca pelo terminal"},
   {nome: "Dillmann 1851 em imagem e texto digital (01-fontes/geez-enoque)", tipo: "Fonte", etapas: ["3", "4", "5", "7", "8", "9", "10", "11"], quando: "Texto-base, numeração dos versículos e conferência de cada letra", porque: "Imagem aberta e página citada (AGENTS.md, F37)"},
   {nome: "Charles 1906 em imagem (01-fontes/geez-enoque)", tipo: "Fonte", etapas: ["3", "5", "7", "8", "9", "10", "11"], quando: "Variantes dos manuscritos etíopes e fragmentos grego e latino", porque: "Só diferenças que mudam o sentido, em nota"},
+  {nome: "Dillmann, Lexicon linguae aethiopicae, 1865 (03-dicionarios), baixado pela F93", tipo: "Fonte", etapas: ["5", "7", "8", "9", "10", "11"], quando: "Ao lado do Leslau, citado por coluna e página PDF", porque: "Dicionário clássico do ge'ez, com o uso da palavra"},
   {nome: "Leslau 1987 (01-fontes/jubileus-diversos)", tipo: "Fonte", etapas: ["5", "7", "8", "9", "10", "11"], quando: "Todo termo do glossário e toda hesitação", porque: "Dicionário de ge'ez do projeto, já usado em Jubileus"},
   {nome: "Study Edition e Milik (01-fontes/mar-morto)", tipo: "Fonte", etapas: ["5", "7", "9", "10", "11"], quando: "Paralelos aramaicos", porque: "Só letra conservada conta (L102)"},
   {nome: "Gerador do leitor (ferramentas/leitura-fluida) e gerar-html de Jubileus como base", tipo: "Programa", etapas: ["5", "7", "8", "9", "10", "11", "12"], quando: "Fim de cada lote", porque: "F45: Markdown, HTML e leitor saem dos dados"},
@@ -69,10 +70,10 @@ const FERRAMENTAS = [
   {nome: "plano-em-etapas", tipo: "Skill", etapas: ["2", "13"], quando: "Ao fim de cada etapa", porque: "Mantém este plano"},
 ];
 const RECOMENDADAS = [
-  {nome: "Dillmann, Lexicon linguae aethiopicae (1865)", tipo: "Fonte possível", para: "Etapas 5 a 11", porque: "É o dicionário clássico do ge'ez, de domínio público, com citações do próprio Enoque; o Leslau é comparativo e às vezes não traz o uso.", como: "Só com pedido a Walber pela F14; depois, archive.org."},
   {nome: "Nada mais a instalar", tipo: "Avaliado", para: "Todo o plano", porque: "Python, PyMuPDF, as fontes, o Leslau e as skills já estão nesta máquina.", como: "Nada a fazer."},
 ];
 const MUDANCAS = [
+  {data: "10/12", tipo: "Ferramenta", quem: "Walber", oque: "F93: Lexicon linguae aethiopicae de Dillmann (1865) baixado para 03-dicionarios", porque: "Recomendação do plano", impacto: [{em: "Qualidade", txt: "segundo dicionário de ge'ez nas etapas de tradução", sentido: ""}]},
   {data: "10/12", tipo: "Escopo", quem: "Walber", oque: "F89: troca do Livro dos Gigantes por 1 Enoque antigo e completo; F90, ge'ez", porque: "Pedido de Walber durante o levantamento dos Gigantes", impacto: [{em: "Escopo", txt: "livro inteiro, 108 capítulos, em vez de fragmentos", sentido: ""}]},
   {data: "10/12", tipo: "Fonte", quem: "Walber", oque: "F92: versão LET baixada para a numeração dos versículos", porque: "A transcrição de HaCohen não tem números de versículo", impacto: [{em: "Tempo", txt: "a LET só numera 1 a 7; os capítulos 8 a 108 ficam para a etapa 3, pela margem de Dillmann", sentido: ""}]},
 ];
