@@ -113,3 +113,9 @@ Data: 08/12/2026. CSCO510 p.216-220/PDF233-237, imagens abertas na conferência 
 ## 41:28
 
 እስመ ፡ በየውሀተ ፡ አዕይንቲሁ ፡ ሖረ, pois andou na simplicidade dos seus olhos; የውሀት, simplicidade, inocência, de የዋህ. ወኀሠሠ ፡ ኵነኔ, e buscou julgamento. እስመ ፡ እምፍትሐ ፡ አብርሃም ፡ ዘአዘዞሙ ፡ ለውሉዱ, pois, pela lei de Abreham que ordenou aos seus filhos; ፍትሕ, juízo, lei. ፈቀደ ፡ ይሁዳ ፡ ያውዕያ ፡ በእሳት, Yehuda quis queimá-la no fogo.
+
+### Revisor independente (etapa 15), 10/12/2026
+
+Valem também estas leituras ([relatório](revisao/revisor/RELATORIO.md)):
+
+- 41:12: ወፀንሰት ፡ ሎቱ, concebeu para ele.

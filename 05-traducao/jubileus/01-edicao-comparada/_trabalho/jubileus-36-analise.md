@@ -97,3 +97,9 @@ Data: 08/12/2026. CSCO510 p.196-201/PDF213-218, imagens abertas na conferência 
 ## 36:24
 
 ወይዜከር ፡ ኵሎ ፡ ምግባራቲሃ ፡ ዘገብረት ፡ በሕይወታ, e lembrava todas as obras que ela fizera na sua vida. ወይላሕዋ ፡ ጥቀ, e lamentava-a muito. እስመ ፡ ያፈቅራ ፡ በኵሉ ፡ ልቡ ፡ ወበኵሉ ፡ ነፍሱ, pois a amava com todo o seu coração e com toda a sua alma.
+
+### Revisor independente (etapa 15), 10/12/2026
+
+Valem também estas leituras ([relatório](revisao/revisor/RELATORIO.md)):
+
+- 36:14: ወአልብየ ፡ ዘእብል, não tenho o que dizer.

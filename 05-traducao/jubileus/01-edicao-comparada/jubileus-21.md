@@ -147,7 +147,7 @@ E não apareça sangue algum sobre vós nem nas vossas vestes. Toma cuidado, meu
 
 ወኢትብልዑ ፡ እንከ ፡ ደመ ፡ እስመ ፡ ደም ፡ ነፍስ ፡ ይእቲ ፡ ወኢትብላዕ ፡ ምንተኒ ፡ ደመ ።
 
-E não comais mais sangue, pois o sangue é a alma; e não comas sangue algum.
+E não comais mais sangue, pois o sangue é a alma; nem comas sangue algum.
 
 [Nota J21-N18](#j21-n18)
 

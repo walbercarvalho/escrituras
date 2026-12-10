@@ -105,3 +105,9 @@ Data: 08/12/2026. CSCO510 p.114-119/PDF131-136, imagens abertas na conferência 
 ## 21:26
 
 ወወፅአ ፡ እምኀቤሁ ፡ እንዘ ፡ ይትፌሣሕ, e saiu de junto dele alegrando-se.
+
+### Revisor independente (etapa 15), 10/12/2026
+
+Valem também estas leituras ([relatório](revisao/revisor/RELATORIO.md)):
+
+- 21:18: ወኢትብላዕ, nem comas.

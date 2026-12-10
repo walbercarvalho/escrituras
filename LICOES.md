@@ -555,3 +555,8 @@ Uso: em formas com prefixos e sufixos, confrontar a palavra recebida inteira com
 ### L097: Regra de apresentação fixada no início precisa ser conferida no livro inteiro
 
 Data: 10/12/2026. A F13 (nome tradicional entre parênteses na primeira ocorrência do livro) foi seguida nos capítulos 1 a 5 de Jubileus e esquecida depois: 35 nomes tinham a glosa e 272 não. Nenhuma conferência por lote olhava isso, porque cada lote só via os próprios nomes. Uso: ao fechar um livro, rodar por script cada regra de forma (F11, F13) contra a tabela de nomes, do primeiro ao último capítulo, e corrigir antes do balanço. Limite: o script acha a primeira ocorrência pela tabela do leitor; nome fora da tabela não entra. Evidência: [relatório](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/frente-D/RELATORIO.md).
+
+### L098: Revisor sem a conversa acha o que três frentes deixaram passar
+
+Data: 10/12/2026. Depois das frentes A, B, C e D de Jubileus, dois revisores sem a conversa leram 50 unidades sorteadas e acharam algo a trocar no texto em 14. Os tipos: sufixo escrito numa letra só (ያልህቀ, ያውድቀ), gênero do verbo que o português apagou (ወጸውዐ, e ele chamou), preposição repetida (ማእከሌየ ፡ ወማእከሌከ), termo que variou longe do resto (ክብር, ዐስብ) e nota que não acompanhou o texto. Uso: em cada livro, fechar com uma amostra sorteada lida por outro modelo, e estender cada achado ao livro inteiro por busca antes de aplicar. Também: o Markdown do capítulo 1 de Jubileus não sai do gerador e precisa de acerto à mão. Limite: amostra de uma unidade por capítulo; a taxa estimada vale para este livro. Evidência: [relatório](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/revisor/RELATORIO.md).
+

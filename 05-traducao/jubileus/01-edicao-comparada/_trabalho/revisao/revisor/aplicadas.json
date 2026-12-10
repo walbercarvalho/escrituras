@@ -1,0 +1,268 @@
+[
+  {
+    "origem": "R1 #0",
+    "unidade": "2:20",
+    "campo": "portugues",
+    "antigo": "e eu a registrei",
+    "novo": "e a registrei"
+  },
+  {
+    "origem": "R1 #1",
+    "unidade": "2:20",
+    "campo": "portugues",
+    "antigo": "E eu lhes farei conhecer",
+    "novo": "E lhes farei conhecer"
+  },
+  {
+    "origem": "R1 #2",
+    "unidade": "3:31",
+    "campo": "portugues",
+    "antigo": "nas tábuas a todos os que",
+    "novo": "nas tábuas sobre todos os que"
+  },
+  {
+    "origem": "R1 #3",
+    "unidade": "7:27",
+    "campo": "portugues",
+    "antigo": "depois da minha morte",
+    "novo": "depois que eu morrer"
+  },
+  {
+    "origem": "R1 #7",
+    "unidade": "15:11",
+    "campo": "portugues",
+    "antigo": "entre mim e vós",
+    "novo": "entre mim e entre vós"
+  },
+  {
+    "origem": "R1 #10",
+    "unidade": "17:18",
+    "campo": "portugues",
+    "antigo": "e não tardou em fazê-lo",
+    "novo": "nem tardou em fazê-lo"
+  },
+  {
+    "origem": "R1 #13",
+    "unidade": "21:18",
+    "campo": "portugues",
+    "antigo": "; e não comas sangue algum",
+    "novo": "; nem comas sangue algum"
+  },
+  {
+    "origem": "R1 #14",
+    "unidade": "22:28",
+    "campo": "portugues",
+    "antigo": "com o que [há] em todo o meu coração e com o que [há] na minha misericórdia",
+    "novo": "[com] o que [há] em todo o meu coração e [com] o que [há] na minha misericórdia"
+  },
+  {
+    "origem": "R2 #0",
+    "unidade": "27:11",
+    "campo": "portugues",
+    "antigo": "[te] faça crescer",
+    "novo": "te faça crescer"
+  },
+  {
+    "origem": "R2 #1",
+    "unidade": "27:11",
+    "campo": "nota",
+    "antigo": "te faça crescer, sem o sufixo de objeto e sem ወ antes dele no texto-base",
+    "novo": "te faça crescer, com o sufixo de objeto -ከ assimilado ao ቅ final (ያልህቅ + ከ, escrito ያልህቀ) e sem ወ antes dele no texto-base"
+  },
+  {
+    "origem": "R2 #2",
+    "unidade": "27:11",
+    "campo": "nota",
+    "antigo": "Sem sufixo escrito, o te do português vai entre colchetes, pelo paralelo com ይባርከ e ያብዝኅከ.",
+    "novo": "O sufixo está escrito no -ቀ final, como o ከ único de ይባርከ; por isso o te do português vai sem colchetes. Os mss. 9 e 58, que não têm o sufixo em ይባርክ, também não o têm aqui."
+  },
+  {
+    "origem": "R2 #4",
+    "unidade": "28:13",
+    "campo": "portugues",
+    "antigo": "e chamou o seu nome Semon",
+    "novo": "e ele chamou o seu nome Semon"
+  },
+  {
+    "origem": "R2 #5",
+    "unidade": "35:9",
+    "campo": "nota",
+    "antigo": "ኢያሕስም: não faça mal",
+    "novo": "ኢያሕስም: não fará mal"
+  },
+  {
+    "origem": "R2 #6",
+    "unidade": "35:9",
+    "campo": "nota",
+    "antigo": "ኢይስድዶ: não o persiga",
+    "novo": "ኢይስድዶ: não o perseguirá"
+  },
+  {
+    "origem": "R2 #7",
+    "unidade": "35:9",
+    "campo": "nota",
+    "antigo": "na mesma linha: faz jurar.",
+    "novo": "na mesma linha: faze jurar."
+  },
+  {
+    "origem": "R2 #8",
+    "unidade": "36:14",
+    "campo": "portugues",
+    "antigo": "não tenho nada a dizer a respeito dela",
+    "novo": "não tenho o que dizer a respeito dela"
+  },
+  {
+    "origem": "R2 #10",
+    "unidade": "41:12",
+    "campo": "portugues",
+    "antigo": "e ela concebeu dele",
+    "novo": "e ela concebeu para ele"
+  },
+  {
+    "origem": "R2 #12",
+    "unidade": "43:20",
+    "campo": "portugues",
+    "antigo": "toda a minha glória",
+    "novo": "toda a minha honra"
+  },
+  {
+    "origem": "R2 #13",
+    "unidade": "43:20",
+    "campo": "portugues",
+    "antigo": "de riqueza e de glória",
+    "novo": "de riqueza e de honra"
+  },
+  {
+    "origem": "R2 #14",
+    "unidade": "43:20",
+    "campo": "nota",
+    "antigo": "ክብርየ, ክብረ: glória.",
+    "novo": "ክብርየ, ክብረ: honra, como 31:14 e 50:10."
+  },
+  {
+    "origem": "R2 #15",
+    "unidade": "43:20",
+    "campo": "nota_titulo",
+    "antigo": "Glória; riqueza",
+    "novo": "Honra; riqueza"
+  },
+  {
+    "origem": "R2 #16",
+    "unidade": "47:8",
+    "campo": "portugues",
+    "antigo": "deu-lhe paga",
+    "novo": "deu-lhe salário"
+  },
+  {
+    "origem": "R2 #17",
+    "unidade": "47:8",
+    "campo": "nota",
+    "antigo": "ዐስብ: paga (Leslau",
+    "novo": "ዐስብ: salário, como 28:26 (Leslau"
+  },
+  {
+    "origem": "R2 #18",
+    "unidade": "47:8",
+    "campo": "nota",
+    "antigo": "trazem a paga dela",
+    "novo": "trazem o salário dela"
+  },
+  {
+    "origem": "R2 #19",
+    "unidade": "47:8",
+    "campo": "nota_titulo",
+    "antigo": "Iyokbet; paga; criou",
+    "novo": "Iyokbet; salário; criou"
+  },
+  {
+    "origem": "R2 #20",
+    "unidade": "48:9",
+    "campo": "portugues",
+    "antigo": "fazer[-te] cair",
+    "novo": "fazer-te cair"
+  },
+  {
+    "origem": "R2 #21",
+    "unidade": "48:9",
+    "campo": "nota",
+    "antigo": "fazer cair (ʾawdaqa p.604/PDF656), sem sufixo de objeto: o te vai entre colchetes.",
+    "novo": "fazer-te cair (ʾawdaqa p.604/PDF656), com o sufixo de objeto -ከ assimilado ao ቅ final (ያውድቅ + ከ); o ms. 25 escreve ያውድቀከ (CSCO510 p.243/PDF260, aparato de 48:9), e o te vai sem colchetes."
+  },
+  {
+    "origem": "R2 #23",
+    "unidade": "49:12",
+    "campo": "nota_titulo",
+    "antigo": "Imolação; comerão; e além",
+    "novo": "Abater; comerão; e além"
+  },
+  {
+    "origem": "S #0",
+    "unidade": "28:11",
+    "campo": "portugues",
+    "antigo": "e chamou o seu nome Robel",
+    "novo": "e ele chamou o seu nome Robel"
+  },
+  {
+    "origem": "S #1",
+    "unidade": "28:14",
+    "campo": "portugues",
+    "antigo": "e chamou o seu nome Lewi",
+    "novo": "e ele chamou o seu nome Lewi"
+  },
+  {
+    "origem": "S #2",
+    "unidade": "28:15",
+    "campo": "portugues",
+    "antigo": "; e chamou o seu nome Yehuda",
+    "novo": "; e ele chamou o seu nome Yehuda"
+  },
+  {
+    "origem": "S #3",
+    "unidade": "28:18",
+    "campo": "portugues",
+    "antigo": "e chamou o seu nome Dan",
+    "novo": "e ele chamou o seu nome Dan"
+  },
+  {
+    "origem": "S #4",
+    "unidade": "28:22",
+    "campo": "portugues",
+    "antigo": "e chamou o seu nome Yesakor",
+    "novo": "e ele chamou o seu nome Yesakor"
+  },
+  {
+    "origem": "S #5",
+    "unidade": "1:5",
+    "campo": "portugues",
+    "antigo": "entre mim e ti hoje",
+    "novo": "entre mim e entre ti hoje"
+  },
+  {
+    "origem": "S #6",
+    "unidade": "15:4",
+    "campo": "portugues",
+    "antigo": "entre mim e ti,",
+    "novo": "entre mim e entre ti,"
+  },
+  {
+    "origem": "S #7",
+    "unidade": "15:9",
+    "campo": "portugues",
+    "antigo": "entre mim e ti, e entre",
+    "novo": "entre mim e entre ti, e entre"
+  },
+  {
+    "origem": "S #8",
+    "unidade": "49:1",
+    "campo": "nota_titulo",
+    "antigo": "imolar",
+    "novo": "abater"
+  },
+  {
+    "origem": "S #9",
+    "unidade": "15:11",
+    "campo": "nota",
+    "antigo": "sem diferença de sentido que pedisse ajuste.",
+    "novo": "sem diferença de sentido que pedisse ajuste. ተከሰቡ (duas vezes): imperativo plural de ተከስበ, passivo-reflexivo, circuncidai-vos (Leslau kasaba I, takasba p.295/PDF347, imagem aberta pelo revisor independente); o português dá o ativo circuncidai, com ሮስክሙ e ቍልፈተክሙ como objeto; o ativo vem em 15:12, ትከስብዎ. ሮስ: macho, primeira ocorrência do livro (também 15:12, 15:14 e 47:2; Leslau ros p.477/PDF529, pelo glossário). ማእከሌየ ፡ ወማእከሌክሙ: entre mim e entre vós, preposição repetida."
+  }
+]

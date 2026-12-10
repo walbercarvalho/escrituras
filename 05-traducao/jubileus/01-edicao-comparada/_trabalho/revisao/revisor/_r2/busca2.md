@@ -1,0 +1,133 @@
+- 10:30 ወደቂቅከሂ [ቅከ]: E Kam, seu pai, e Kus e Metsrem, seus irmãos, lhe disseram: Porque habitaste numa terra que não era tua e que não saiu para nós na sorte, não faças assim; pois, se fizeres assim, tu e também teus filh
+- 10:30 ደቂቅከ [ቅከ]: E Kam, seu pai, e Kus e Metsrem, seus irmãos, lhe disseram: Porque habitaste numa terra que não era tua e que não saiu para nós na sorte, não faças assim; pois, se fizeres assim, tu e também teus filh
+- 12:24 አምላክከ [ክከ]: E serei, para ti, e para teu filho, e para o filho de teu filho, e para toda a tua descendência, Amlak. Não temas: desde agora e até todas as linhagens da terra, eu [sou] teu Amlak.
+- 19:28 አምላክከ [ክከ]: E não dominem sobre ti e sobre a tua descendência os espíritos de Mastema, para te afastarem de seguir Egziabher, que é o teu Amlak, de agora e até sempre.
+- 21:25 ወአምላክከ [ክከ]: Vai, meu filho, em paz. O Amlak Altíssimo, meu Amlak e teu Amlak, te fortaleça para fazer as suas vontades, e abençoe toda a tua descendência, o resto da tua descendência, por geração eterna, com toda
+- 26:15 አምላክከ [ክከ]: E Yaaqob disse: O teu Amlak [é] quem me fez achar diante de mim[?].
+- 31:20 ጽድቅከ [ቅከ]: E no dia em que te sentares no trono da honra da tua justiça, haverá grande paz para toda a descendência dos filhos do amado. Quem te abençoa [seja] abençoado; e todos os que te odeiam e te afligem, e
+- 43:4 ደቅከ [ቅከ]: E disseram-lhe: Longe dos teus servos! Não farão, porém, esta coisa, e não roubarão da casa do teu senhor objeto algum. E o ouro também, que achamos antes nos nossos sacos, nós, os teus servos, o trou
+
+## palavras terminadas em qa/ga/qu/gu/ka com pt contendo te/ti/tu (verbos candidatos)
+- 1:1 ለደቂቀ: E aconteceu, no primeiro ano da saída dos filhos de Esrael (Israel) de Gebts (Egito), no terceiro mês, no dia dezesseis daquele mês: Egziabher falou a Muse, diz
+- 1:14 ሠርቀ: e esquecerão toda a minha lei, todos os meus mandamentos e todos os meus julgamentos; e errarão [quanto] ao início do mês [?], ao sábado, à festa, ao jubileu e 
+- 1:28 ደቂቀ: E Egziabher aparecerá aos olhos de todos, e todos saberão que eu [sou] o Amlak de Esrael [?], pai de todos os filhos de Yaaqob e rei no monte Tseyon (Sião) para
+- 2:12 ወሠረቀ: E o sol nasceu sobre eles para [seu] bem-estar, e sobre tudo o que há na terra, tudo o que brota da terra, toda árvore que dá fruto e tudo o que [é] de carne. F
+- 2:26 ለደቂቀ: E tu, ordena aos filhos de Esrael que guardem este dia e o santifiquem; e que nele não façam qualquer obra e que não o tornem impuro, pois ele [é] santo dentre 
+- 2:27 ደቂቀ: Todo aquele que o contaminar certamente morra, e todo aquele que nele fizer qualquer obra certamente morra para sempre; para que os filhos de Esrael guardem est
+- 2:29 ለደቂቀ: Faze saber e conta aos filhos de Esrael o regulamento deste dia, para que nele descansem e não o abandonem por erro de seu coração; para que não façam nele obra
+- 2:33 ለደቂቀ: Esta lei e testemunho foram dados aos filhos de Esrael: lei eterna para suas gerações.
+- 3:32 ሠርቀ: E no início do quarto mês[?], Adam e sua mulher saíram do jardim de Edom e habitaram na terra de Elda, na terra da criação deles.
+- 4:10 ደቂቀ: E Adam conheceu Hewa, sua mulher, e ela deu à luz ainda nove filhos.
+- 4:15 ለደቂቀ: E na segunda semana do décimo jubileu Malalel tomou para si uma mulher, Dina, filha de Barakel, filha da irmã de seu pai, por mulher para si. E ela lhe deu à lu
+- 4:18 ለደቂቀ: Ele primeiro escreveu um testemunho e deu testemunho aos filhos dos humanos entre as linhagens da terra. E relatou a semana de seus jubileus[?], e fez conhecer 
+- 4:19 ደቂቀ: E viu o que aconteceu e o que acontecerá em uma visão de seu sono: como acontecerá aos filhos dos humanos por suas gerações até o dia do juízo. Tudo viu e conhe
+- 4:19 ደቂቀ: E viu o que aconteceu e o que acontecerá em uma visão de seu sono: como acontecerá aos filhos dos humanos por suas gerações até o dia do juízo. Tudo viu e conhe
+- 4:23 ደቂቀ: E partiu dentre os filhos dos humanos, e nós o levamos ao jardim de Edom, para grandeza e para honra. E eis que ele ali escreve o juízo e o julgamento do mundo[
+- 4:23 ለደቂቀ: E partiu dentre os filhos dos humanos, e nós o levamos ao jardim de Edom, para grandeza e para honra. E eis que ele ali escreve o juízo e o julgamento do mundo[
+- 4:24 ደቂቀ: E por causa dele a água do dilúvio não veio sobre toda a terra de Edom, pois ali ele foi dado [como] sinal e para testemunhar contra todos os filhos dos seres h
+- 5:1 ደቂቀ: E aconteceu, quando os filhos dos humanos começaram a tornar-se numerosos sobre a face de toda a terra e lhes nasceram filhas, que os anjos de Egziabher as vira
+- 5:17 ደቂቀ: E a respeito dos filhos de Esrael foi escrito e ordenado: se voltarem a ele em justiça, remitirá todas as suas transgressões e perdoará todos os seus pecados.
+- 5:26 ወልህቀ: E as águas cresceram sobre a terra; dez e cinco côvados as águas se elevaram sobre todo monte alto; e a arca se elevou de sobre a terra e andava sobre a face da
+- 5:30 ወበሠርቀ: E no início do décimo mês apareceram os cumes dos montes; e no início do primeiro mês apareceu a terra.
+- 6:11 ደቂቀ: Por isso ele te falou para fazeres aliança, também tu, com os filhos de Esrael, neste mês, sobre o monte, com juramento. E aspergirás sangue sobre eles por caus
+- 6:13 ለደቂቀ: E tu, ordena aos filhos de Esrael que não comam nenhum sangue, para que o seu nome e a sua semente estejam diante de Egziabher, nosso Amlak, todos os dias.
+- 6:23 ወበሠርቀ: E o início do primeiro mês, e o início do quarto mês, e o início do sétimo mês, e o início do décimo mês são dias de memória e são dias de tempo[?]. Nas quatro 
+- 6:23 ወበሠርቀ: E o início do primeiro mês, e o início do quarto mês, e o início do sétimo mês, e o início do décimo mês são dias de memória e são dias de tempo[?]. Nas quatro 
+- 6:23 ወበሠርቀ: E o início do primeiro mês, e o início do quarto mês, e o início do sétimo mês, e o início do décimo mês são dias de memória e são dias de tempo[?]. Nas quatro 
+- 6:23 ወበሠርቀ: E o início do primeiro mês, e o início do quarto mês, e o início do sétimo mês, e o início do décimo mês são dias de memória e são dias de tempo[?]. Nas quatro 
+- 6:25 በሠርቀ: No início do primeiro mês foi-lhe dito que fizesse a arca, e nele a terra secou, e ele abriu e viu a terra.
+- 6:26 ወበሠርቀ: E no início do quarto mês cessou a boca das profundezas do abismo de baixo. E no início do sétimo mês abriram-se todas as bocas das profundezas da terra, e a ág
+- 6:26 ወበሠርቀ: E no início do quarto mês cessou a boca das profundezas do abismo de baixo. E no início do sétimo mês abriram-se todas as bocas das profundezas da terra, e a ág
+- 6:27 ወበሠርቀ: E no início do décimo mês apareceram os cumes dos montes, e Noh se alegrou.
+- 6:32 ለደቂቀ: E tu, ordena aos filhos de Esrael que guardem os anos neste número: trezentos e sessenta e quatro dias, e será um ano completo. E não corromperá seu tempo, de s
+- 6:34 ሠርቀ: E todos os filhos de Esrael esquecerão e não acharão o caminho dos anos; e esquecerão o início [do mês], e o tempo, e o sábado, e em toda a ordenação dos anos s
+- 6:38 ሠርቀ: Por isso eu te ordeno e te dou testemunho, para que lhes dês testemunho; pois depois da tua morte teus filhos corromperão, de modo que não farão o ano de trezen
+- 7:2 በሠርቀ: E fez dele vinho e o pôs em um vaso, e o guardou até o seu quinto ano, até o primeiro dia, no início do primeiro mês[?].
+- 7:20 ጽድቀ: E no vigésimo oitavo jubileu, Noh começou a ordenar aos filhos de seus filhos ordenações e mandamentos, todo o juízo que conhecia. E deu testemunho a seus filho
+- 7:34 ወጽድቀ: E agora, meus filhos, ouvi: praticai o juízo e a justiça, para que sejais plantados em justiça sobre a face de toda a terra, e se eleve a vossa honra diante do 
+- 8:2 ወልህቀ: E o filho cresceu, e seu pai lhe ensinou a escrita. E ele foi buscar para si um lugar onde tomasse para si uma cidade.
+- 8:6 ወልህቀ: E no quarto ano nasceu. E Sala cresceu e tomou para si uma mulher, e o nome dela [era] Muak, filha de Kesed, irmão de seu pai, para ele como mulher. No ano e no
+- 8:8 ደቂቀ: e no sexto ano, ela lhe deu à luz um filho, e ele chamou o nome dele Falek (Pelegue); pois nos dias em que nasceu, os filhos de Noh começaram a dividir entre si
+- 10:1 ለደቂቀ: E na terceira semana deste jubileu, demônios impuros começaram a desviar os filhos dos filhos de Noh, e a enlouquecê-los e a fazê-los perecer.
+- 11:7 ወልህቀ: E ele cresceu e habitou em Ur de Kaladewon, perto do pai da mãe de sua mulher, e adorava ídolos. E tomou para si uma mulher no trigésimo sexto jubileu, na quint
+- 11:8 ወልህቀ: E ela lhe deu à luz Nakor (Naor), no primeiro ano desta semana. E ele cresceu e habitou em Ur, na [terra] dos de Ur dos Kaladawiyan (caldeus)[?]; e seu pai lhe 
+- 12:7 ጽድቀ: E se eu lhes disser a justiça, me matarão; pois a alma deles se apegou a eles, para adorá-los e louvá-los. Cala-te, meu filho, para que não te matem.
+- 12:16 በሠርቀ: E na sexta semana, no seu quinto ano, Abram sentou-se de noite, no início do sétimo mês, para observar as estrelas, da tarde até a manhã, para ver qual [seria] 
+- 13:8 በሠርቀ: E aconteceu, no primeiro ano da sétima semana, no início do mês, naquele em que antes[?] construíra um altar neste monte, e o invocou pelo nome de Egziabher: Tu
+- 14:1 በሠርቀ: E depois desta palavra, no quarto ano desta semana, no início do terceiro mês, veio a palavra de Egziabher a Abram em sonho, dizendo: Não temas, Abram; eu sou o
+- 14:6 ጽድቀ: E creu em Egziabher, e foi-lhe contado [como] justiça.
+- 14:10 በመንፈቀ: E tomou tudo isso na metade do mês; e ele morava junto ao carvalho de Mamri, que está perto de Kebron.
+- 15:1 በመንፈቀ: E no quinto ano da quarta semana deste jubileu, no terceiro mês, na metade do mês, Abram fez a festa das primícias da colheita da semente de trigo.
+- 15:29 ደቂቀ: Pois o mandamento foi ordenado para a aliança, para que o guardem para sempre, sobre todos os filhos de Esrael.
+- 16:1 ወበሠርቀ: E no início do quarto mês aparecemos a Abreham junto ao carvalho de Mamrim (Manre), e falamos com ele, e nós lhe fizemos saber que lhe seria dado um filho de Sa
+- 16:11 ወበመንፈቀ: E na metade do quinto mês partiu dali e habitou junto ao Poço do Juramento.
+- 16:12 ወበመንፈቀ: E na metade do sexto mês Egziabher visitou Sara e lhe fez como dissera.
+- 16:13 ወበመንፈቀ: E ela concebeu e deu à luz um filho no terceiro mês e na metade do mês, nos dias que Egziabher dissera a Abreham: na festa das primícias da colheita nasceu Yesh
+- 16:26 ወጠየቀ: E abençoou o seu Criador, que o criara na sua linhagem, pois para o seu agrado o criara; pois soube e compreendeu que dele seria uma planta de justiça para gera
+- 16:30 ዐጽቀ: E não há para isto limite de dias, pois é ordenado para sempre sobre Esrael que a façam e habitem em cabanas, e que ponham coroas sobre a cabeça deles, e que to
+- 17:8 ወዝቀ: E Abreham levantou-se cedo de manhã, e tomou pães e um odre de água, e pôs[-os] sobre os ombros de Agar e do menino, e despediu-a.
+- 17:13 ወልህቀ: E o menino cresceu e tornou-se atirador, e Egziabher estava com ele. E a mãe dele tomou para ele uma mulher dentre as filhas de Gebts.
+- 18:15 ዘድንጋገ: E disse: Pela minha cabeça jurei, disse Egziabher, porque fizeste esta palavra e não me retiveste o teu filho, o teu primogênito, que amaste: pois abençoando te
+- 19:13 ደቂቀ: E na sexta semana, no seu segundo ano, Rebqa deu à luz para Yeshaq dois filhos, Yaaqob e Esaw. E Yaaqob, porém, [era] perfeito e reto; e Esaw era homem duro, e 
+- 20:1 ደቂቀ: E no quadragésimo segundo jubileu, no primeiro ano da sétima semana, Abreham chamou Yesmael e os seus doze filhos, e Yeshaq e os seus dois filhos, e os seis fil
+- 20:2 ጽድቀ: E ordenou-lhes que guardassem o caminho de Egziabher, que praticassem a justiça e que cada um amasse o seu próximo, e que fossem assim em toda guerra, para irem
+- 20:9 ጽድቀ: Mas adorai o Amlak Altíssimo e prostrai-vos diante dele sempre, e esperai a face dele em todo tempo, e praticai justiça e retidão diante dele, para que se agrad
+- 21:21 ጽድቀ: Eu vejo, meu filho, toda a obra dos humanos: que [é] pecado e maldade, e toda a obra deles [é] impureza e desprezo e contaminação; e não há justiça com eles.
+- 22:25 ወአኅለቀ: E acabou de lhe dar ordens e de o abençoar.
+- 23:8 ልህቀ: Três jubileus viveu, e quatro semanas de anos, cento e setenta e cinco anos; e cumpriu os dias da sua vida, envelheceu e [estava] completo de dias.
+- 23:12 ወመንፈቀ: E naqueles dias, se um homem viver um jubileu e meio de anos, dirão a respeito dele: Viveu muito; e a maior parte dos seus dias [é] sofrimento, e fadiga, e afli
+- 23:25 ልሂቀ: E as cabeças das crianças embranquecerão com cãs, e um menino de três semanas aparecerá velho, como aquele cujos anos [são] cem; e a estatura deles perecerá com
+- 23:26 ሕገገ: E naqueles dias as crianças começarão a buscar as leis, e a buscar o mandamento, e a voltar ao caminho da justiça.
+- 23:28 ልሂቀ: E não haverá velho, nem quem se sacie de dias, pois todos serão meninos e crianças.
+- 23:28 ወደቂቀ: E não haverá velho, nem quem se sacie de dias, pois todos serão meninos e crianças.
+- 24:7 ወልህቀ: E Yaaqob cresceu, e Esaw, porém, foi rebaixado da sua grandeza.
+- 24:14 ወልህቀ: E Yeshaq cresceu entre os Felsteem, e houve para ele muitos bens: bois e ovelhas e camelos e jumentos, e muitos bens.
+- 24:22 በሠርቀ: E Egziabher apareceu-lhe naquela noite, no início do primeiro mês, e disse-lhe: Eu sou o Amlak de Abreham, teu pai; não temas, pois eu estou contigo, e te abenç
+- 24:25 ወደቀ: E os criados de Yeshaq também cavaram outro poço e não acharam água. E foram e contaram a Yeshaq que não acharam água; e Yeshaq disse: Jurei neste dia aos Felst
+- 25:1 ጽድቀ: E no segundo ano desta semana, que [é] neste jubileu, Rebqa chamou Yaaqob, seu filho, e falou-lhe, dizendo: Meu filho, não tomes para ti mulher dentre as filhas
+- 25:15 ጽድቀ: Bendito [és] tu, Egzio justo, Amlak das eras; e a ti abençoe [ele] mais que[?] todas as gerações dos humanos. Dê-te, meu filho, caminho de justiça, e à tua desc
+- 26:25 አኅለቀ: E aconteceu, depois que Yeshaq acabou de abençoar o seu filho Yaaqob, e aconteceu, depois que saiu, [que], tendo Yaaqob saído de junto de Yeshaq, seu pai, escon
+- 27:11 ያልህቀ: E o Amlak Saday te abençoe, [te] faça crescer e te multiplique; e sê uma assembleia de nações; e te dê as bênçãos de meu pai Abreham, a ti e à tua descendência 
+- 27:19 በሠርቀ: E Yaaqob saiu do Poço do Juramento para ir a Karan, no primeiro ano da segunda semana do quadragésimo quarto jubileu; e chegou a Luza (Luz), que [está] no monte
+- 28:7 ለደቂቀ: E tu também, ordena aos filhos de Esrael, e não façam esta coisa: e não tomem nem deem a mais nova sem que ponham antes a mais velha, pois [é] muito mau.
+- 28:12 ተጸፍቀ: E a madre de Rahel, porém, estava fechada, pois Egziabher viu que Leya era odiada e Rahel, porém, era amada.
+- 28:29 ወአእዱገ: E os bens de Yaaqob multiplicaram-se muito, e adquiriu bois e ovelhas e jumentos e camelos e meninos e meninas.
+- 28:29 ወደቀ: E os bens de Yaaqob multiplicaram-se muito, e adquiriu bois e ovelhas e jumentos e camelos e meninos e meninas.
+- 30:11 ለደቂቀ: E tu, Muse, ordena aos filhos de Esrael e testemunha contra eles que não deem das suas filhas às nações e que não tomem das filhas das nações, pois [isso] é des
+- 30:17 ደቂቀ: Por isso te ordenei, dizendo: Testemunha este testemunho contra Esrael: vê como aconteceu a Saqimon e aos seus filhos, como foi entregue na mão dos dois filhos 
+- 30:17 ጽድቀ: Por isso te ordenei, dizendo: Testemunha este testemunho contra Esrael: vê como aconteceu a Saqimon e aos seus filhos, como foi entregue na mão dos dois filhos 
+- 30:18 ጽድቀ: E a descendência de Lewi foi escolhida para o sacerdócio e para os Lewawiyan (levitas), para servirem diante de Egziabher como nós, todos os dias; e Lewi e os s
+- 30:19 ወጽድቀ: E assim fazem subir para ele, em testemunho, nas tábuas do céu, bênção e justiça diante do Amlak de tudo.
+- 30:20 ጽድቀ: E nós lembramos a justiça que o ser humano fez na sua vida, em todos os tempos do ano; até mil gerações fazem subir, e vem para ele e para as suas gerações depo
+- 30:20 ወጻድቀ: E nós lembramos a justiça que o ser humano fez na sua vida, em todos os tempos do ano; até mil gerações fazem subir, e vem para ele e para as suas gerações depo
+- 30:23 ጽድቀ: E no dia em que os filhos de Yaaqob mataram Saqima, subiu para eles um escrito ao céu, que fizeram justiça e retidão e vingança contra os pecadores, e foi escri
+- 31:1 ወበሠርቀ: E no início do mês[?], Yaaqob falou a todas as pessoas da sua casa, dizendo: Purificai-vos e trocai as vossas roupas, e, levantando-nos, subamos a Betel, onde f
+- 31:3 ሠርቀ: E subiu no início do sétimo mês a Betel, e construiu um altar no lugar onde dormira ali, e levantou ali uma coluna; e mandou [recado] a seu pai Yeshaq que viess
+- 31:23 ጽድቀ: E fez dormir os dois filhos de Yaaqob, um à sua direita e um à sua esquerda; e foi-lhe contado [como] justiça.
+- 35:6 ጽድቀ: E ela lhe disse: Meu filho, em todos os meus dias não vi em ti obra perversa alguma, mas [só] retidão. Contudo, digo-te a verdade, meu filho: eu neste ano morre
+- 35:13 ጽድቀ: E Yeshaq disse-lhe: Eu também conheço e vejo a obra de Yaaqob para conosco, que com todo o seu coração ele nos honra. Amei Esaw primeiro, mais do que Yaaqob, de
+- 35:13 ጽድቀ: E Yeshaq disse-lhe: Eu também conheço e vejo a obra de Yaaqob para conosco, que com todo o seu coração ele nos honra. Amei Esaw primeiro, mais do que Yaaqob, de
+- 36:3 ጽድቀ: E isto vos ordeno, meus filhos: que pratiqueis justiça e retidão sobre a terra, para que Egziabher traga sobre vós tudo quanto Egziabher disse que faria a Abreh
+- 36:16 ጽድቀ: Egziabher Altíssimo abençoe o homem que pratica a justiça, a ele e à sua descendência para sempre.
+- 38:2 ወሰቀ: Naquela mesma hora Yaaqob curvou o seu arco, e enviou a flecha, e feriu Esaw, seu irmão, e abateu-o.
+- 38:8 ደቂቀ: E saíram Semon, e Benyam, e Enok (Hanoque), filho de Robel, pelo lado ocidente da torre, e cinquenta com eles, e mataram de Edom e de Korewon (horeus) quatrocen
+- 38:10 ለደቂቀ: E os filhos de Yaaqob afligiram os filhos de Esaw no monte Siir, e abaixaram o pescoço deles, para que fossem servos dos filhos de Yaaqob.
+- 38:10 ለደቂቀ: E os filhos de Yaaqob afligiram os filhos de Esaw no monte Siir, e abaixaram o pescoço deles, para que fossem servos dos filhos de Yaaqob.
+- 39:12 ለሊቀ: E esteve ali na prisão. E Egziabher deu a Yosef favor diante do chefe dos guardas da prisão, e misericórdia diante dele, pois viu que Egziabher [estava] com ele
+- 39:14 ለሊቀ: E naqueles dias Faron, rei do Gebts, irou-se contra os seus dois eunucos, contra o chefe dos copeiros e contra o chefe dos padeiros, e lançou-os na prisão, na c
+- 39:16 ወሊቀ: E os dois sonharam sonho, o chefe dos copeiros e o chefe dos padeiros, e contaram-no a Yosef.
+- 41:7 ወልህቀ: E ele cresceu; e Bedsuel, mulher de Yehuda, não deixou que Selom, seu filho, casasse. E Bedsuel, mulher de Yehuda, morreu no quinto ano desta semana.
+- 42:20 በሠርቀ: E enviou-o com eles no segundo ano desta semana, no início do mês[?], e chegaram à região do Gebts com todos os que iam, e os presentes deles nas mãos deles: es
+- 43:21 ወሥንቀ: E deu-lhes, pela palavra da boca do Faron, carros e provisões para o caminho; e deu a todos eles vestes de cor e prata.
+- 43:22 አእዱገ: E ao pai deles também enviou vestes e prata, e dez jumentos que levassem trigo; e enviou-os.
+- 44:1 በሠርቀ: E Esrael partiu de Karan[?], da sua casa, no início do terceiro mês[?], e foi pelo caminho do Poço do Juramento, e ofereceu sacrifício ao Deus do seu pai Yeshaq
+- 44:34 ደቂቀ: E na terra de Kanaan morreram a Yehuda os seus dois filhos, Er e Awnan, e não tinham filhos; e os filhos de Esrael sepultaram os que pereceram, e foram postos e
+- 45:1 ሠርቀ: E Esrael entrou na região do Gebts, na terra de Gesem, no início do quarto mês[?], no segundo ano da terceira semana do quadragésimo quinto jubileu.
+- 45:10 ድንጋገ: Pois nos sete anos de fome não regou senão poucos lugares junto à margem do rio; e agora, porém, encheu. E [os do] Gebts semearam a terra, e ela frutificou muit
+- 47:4 ነፍቀ: E ela fez para ti uma arca, e revestiu-a de pez e de asfalto, e pô-la na erva, junto à margem do rio, e pôs-te nela sete dias. E a tua mãe vinha de noite e te a
+- 47:4 ድንጋገ: E ela fez para ti uma arca, e revestiu-a de pez e de asfalto, e pô-la na erva, junto à margem do rio, e pôs-te nela sete dias. E a tua mãe vinha de noite e te a
+- 48:9 ያውድቀ: E o governante de Mastema se levantava contra ti, diante de ti, e queria fazer[-te] cair na mão do Faron; e ajudava as feitiçarias [dos do] Gebts, e eles se opu
+- 48:18 ለደቂቀ: E no décimo quarto dia o prendemos, para que não acusasse os filhos de Esrael no dia em que pediam objetos e vestes aos homens do Gebts, objetos de prata, e obj
+- 49:4 ደቂቀ: E as forças de Egziabher fizeram tudo quanto Egziabher lhes ordenou, e passaram adiante de todos os filhos de Esrael; e não veio sobre eles flagelo para destrui
+- 49:23 ድንጋገ: Porque esta festa a fizestes com agitação[?] quando saíeis do Gebts, até que atravessaram[?] o mar para o deserto de Sur; porque junto à margem do mar a complet
+- 50:13 ሕገገ: E o homem que fizer qualquer coisa destas no dia de sábado, morra; para que os filhos de Esrael estejam guardando o sábado segundo os mandamentos dos sábados da

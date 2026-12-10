@@ -151,3 +151,9 @@ Recebido ነገተ deve ser ገነተ, jardim, na imagem p.21/PDF38. ፈነወ, 
 - 3:24: apoio prefere lugar de refúgio, possível no verbete; retorno continua marcado e documentado.
 - 3:27: apoio usa especiarias aromáticas no último termo; mantido nardo/planta aromática segundo o verbete ge’ez p.505/PDF557. Não foi alegada espécie botânica certa.
 - 3:32 e 3:34: não substituídos nascer do mês e até por começo do mês e durante todo como se fossem palavras inequivocamente conservadas; dúvidas mantidas.
+
+### Revisor independente (etapa 15), 10/12/2026
+
+Valem também estas leituras ([relatório](revisao/revisor/RELATORIO.md)):
+
+- 3:31: ላዕለ ፡ ኵሎሙ, sobre todos.

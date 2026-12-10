@@ -67,7 +67,7 @@ E a tua irmã disse-lhe: Irei eu e chamarei para ti uma das Ebrawiyat, que crie 
 
 ወሖረት ፡ ወጸውዐታ ፡ ለእምከ ፡ ለኢዮክቤት ፡ ወወሀበታ ፡ ዐስበ ፡ ወሐፀነተከ ፡
 
-E foi e chamou a tua mãe, Iyokbet (Joquebede); e ela deu-lhe paga, e ela te criou.
+E foi e chamou a tua mãe, Iyokbet (Joquebede); e ela deu-lhe salário, e ela te criou.
 
 [Nota J47-N08](#j47-n08)
 
@@ -149,9 +149,9 @@ CSCO510 p.239-241/PDF256-258, 47:7. እሖርኑ: irei eu?, com -ኑ interrogati
 
 <a id="j47-n08"></a>
 
-### J47-N08: Iyokbet; paga; criou
+### J47-N08: Iyokbet; salário; criou
 
-CSCO510 p.239-241/PDF256-258, 47:8. ኢዮክቤት: Iyokbet (Joquebede), nome novo no glossário. ዐስብ: paga (Leslau ʿasb p.72/PDF124: hire, wages, reward); muitos manuscritos trazem a paga dela. ሐፀነ: criar, como 47:7; o inglês dá cuidou de, ou amamentou. Divisor final pelo impresso (ver a conferência). Transcrição corrigida contra o impresso: recebido ወሐፀነተከ ።, impresso ወሐፀነተከ ፡; CSCO510 p.241/PDF258, linha 4, ampliação a 5x. Pontuação: divisor de palavra no fim do versículo, como no impresso.
+CSCO510 p.239-241/PDF256-258, 47:8. ኢዮክቤት: Iyokbet (Joquebede), nome novo no glossário. ዐስብ: salário, como 28:26 (Leslau ʿasb p.72/PDF124: hire, wages, reward); muitos manuscritos trazem o salário dela. ሐፀነ: criar, como 47:7; o inglês dá cuidou de, ou amamentou. Divisor final pelo impresso (ver a conferência). Transcrição corrigida contra o impresso: recebido ወሐፀነተከ ።, impresso ወሐፀነተከ ፡; CSCO510 p.241/PDF258, linha 4, ampliação a 5x. Pontuação: divisor de palavra no fim do versículo, como no impresso.
 
 <a id="j47-n09"></a>
 

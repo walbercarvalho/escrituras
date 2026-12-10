@@ -97,3 +97,9 @@ Data: 09/12/2026. CSCO510 p.224-228/PDF241-245, imagens abertas na conferência 
 ## 43:24
 
 ወኢአምነ ፡ አቡሆሙ, e o pai deles não acreditou; አምነ, crer. እስመ ፡ ደንገፀ ፡ በኅሊናሁ, pois ficou atônito no seu pensamento; ደንገፀ, espantar-se, ficar atônito. ወእምዝ ፡ ርእየ ፡ ሰረገላተ ፡ ዘፈነወ ፡ ዮሴፍ, e depois viu os carros que Yosef mandara. ወተሐደሰት ፡ ወሐይወት ፡ መንፈሱ, e renovou-se e reviveu o seu espírito; መንፈስ, feminino aqui. ወይቤ ፡ ዐቢይ ፡ ውእቱ ፡ ሊተ, e disse: grande [é] isto para mim. እስመ ፡ ዮሴፍ ፡ ሕያው, que Yosef [está] vivo. እረድ ፡ ወእርአዮ ፡ ዘእንበለ ፡ እሙት, descerei e o verei antes que eu morra.
+
+### Revisor independente (etapa 15), 10/12/2026
+
+Valem também estas leituras ([relatório](revisao/revisor/RELATORIO.md)):
+
+- 43:20: ክብር, honra.

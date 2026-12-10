@@ -137,3 +137,10 @@ Trecho entre colchetes do editor: ወእሁብ ፡ ለከ ፡ ወለዘርእከ
 ## 15:34
 
 ወትከውን ፡ መዓት ፡ ላዕለ ፡ ውሉደ ፡ እስራኤል ፡ ዐባይ ፡ እምኀበ ፡ እግዚአብሔር, e haverá grande ira sobre os filhos de Esrael da parte de Egziabher; መዓት, anger, wrath, p.325/PDF377. እስመ ፡ ኀደጉ ፡ ኪዳኖ, porque abandonaram a sua aliança. ወእምቃሉ ፡ ተግኅሡ, e se afastaram da sua palavra; ተግሕሠ, withdraw, turn away, p.188/PDF240. ወወሐኩ ፡ ወፀረፉ, e provocaram e blasfemaram; ወሐከ, provoke to anger, p.610/PDF662; ፀረፈ, blaspheme, p.152/PDF204. በከመ ፡ ኢገብሩ ፡ ሥርዓቶ ፡ ለዝ ፡ ትእምርት, porque não fizeram a ordenação deste sinal; ትእምርት conferido no impresso. እስመ ፡ ገብሩ ፡ ነፍሳቲሆሙ ፡ ከመ ፡ አሕዛብ, pois fizeram as suas almas como as nações. ለሰስሎ ፡ ወለተሠርዎ ፡ እምድር, para serem removidos e extirpados da terra; ሰሰለ, withdraw, be removed, p.516/PDF568. ወአልቦ ፡ እንከ ፡ ሎሙ ፡ ኅድገተ ፡ ወስርየተ, e não há mais para eles remissão nem perdão; ኅድገት, remission, forgiveness, p.258/PDF310; ስርየት, remission of sins, atonement, pardon, p.515/PDF567. ከመ ፡ ይስረይ ፡ ወይትኀደጉ ፡ እምኵሉ ፡ ኀጢአት, para que seja perdoado e sejam remitidos de todo pecado; እምኵሉ conferido no impresso. ለስሕተተ ፡ ዛቲ ፡ ዘለዓለም, por este erro eterno; ስሕተት, erro, pelo glossário.
+
+### Revisor independente (etapa 15), 10/12/2026
+
+Valem também estas leituras ([relatório](revisao/revisor/RELATORIO.md)):
+
+- 15:4, 15:9, 15:11: ማእከሌየ ፡ ወማእከሌ-, entre mim e entre ti/vós.
+- 15:11: ተከሰቡ, passivo-reflexivo; ሮስ, macho, primeira ocorrência.

@@ -195,7 +195,7 @@ Porque esta festa a fizestes com agitação[?] quando saíeis do Gebts, até que
 
 <a id="j49-n01"></a>
 
-### J49-N01: Fasika; décimo quarto; imolar
+### J49-N01: Fasika; décimo quarto; abater
 
 CSCO510 p.245-251/PDF262-268, 49:1. ፋሲካ: Fasika (Páscoa), nome novo no glossário (Leslau fāsikā p.168/PDF220: Passover, do grego paskha); em 49:2 e no resto do capítulo o texto usa a outra forma, ጳስካ, Paska, mantida como está. ትእዛዝ: mandamento, singular; o inglês tem plural. ትግበር: sem sufixo de objeto no impresso (ትግበሮ em 12 17 44, CSCO510 p.245/PDF262, aparato); o a do português é suplemento e vai entre colchetes. ዐሡሩ ፡ ወረቡዑ: décimo quarto [dia], ordinal de data; ዐሡሩ pelo impresso (ver a conferência). ጠብሐ: abater, como 7:30 e 22:3 (Leslau ṭabḥa p.585/PDF637: slaughter, sacrifice). መሰየ: entardecer (masya p.368/PDF420). ዕርበት: ocaso (ʿərbat p.69/PDF121). Transcrição corrigida contra o impresso: recebido ዐሡር, impresso ዐሡሩ; CSCO510 p.245/PDF262, linha 15, ampliação a 3,5x; lema do aparato ዐሡሩ (ዐሡር 25 35 44). Última letra ሩ, como em ዐሡሩ de 49:10 (PDF265, linha 6); a forma recebida é a variante de três manuscritos.
 
@@ -261,7 +261,7 @@ CSCO510 p.245-251/PDF262-268, 49:11. በማእከለ ፡ ምሴታት: entre as 
 
 <a id="j49-n12"></a>
 
-### J49-N12: Imolação; comerão; e além
+### J49-N12: Abater; comerão; e além
 
 CSCO510 p.245-251/PDF262-268, 49:12. ጠቢሖቱ: o seu abater, infinitivo de ጠብሐ (Leslau ṭabḥa p.585/PDF637); ኢይከውን, literal não será, não convém. ጊዜ: tempo, também hora. ወይበልዕዎ: indicativo, a comerão, como a maioria dos manuscritos; o latim e quatro manuscritos têm subjuntivo (CSCO511 p.318/PDF355); o primeiro português tinha comam-na. ወከሐ: e além (Leslau kahā p.278/PDF330: yonder, farther on, beyond); o primeiro português o deixava sem tradução, com [?]. O CSCO511 p.319/PDF356 lê and beyond e explica o hoc do latim por confusão de duas palavras hebraicas. እምሣልስተ: desde o terço, com እም; o primeiro português tinha depois do. A falta de divisor entre ሌሊት e ወከሐ no impresso está na conferência. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 

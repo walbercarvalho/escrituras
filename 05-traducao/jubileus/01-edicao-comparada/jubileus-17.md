@@ -147,7 +147,7 @@ E Egziabher sabia que Abreham [era] crente em toda aflição que lhe dissera, po
 
 ወበኵሉ ፡ በዘአመክሮ ፡ ተረክበ ፡ ምእመነ ፡ ወኢተአንተለ ፡ ነፍሱ ፡ ወኢጐንደየ ፡ ገቢሮቶ ፡ እስመ ፡ ምእመን ፡ ወመፍቀሬ ፡ እግዚአብሔር ።
 
-E em tudo em que o provou foi achado fiel, e a sua alma não se impacientou, e não tardou em fazê-lo, pois [era] fiel e amante de Egziabher.
+E em tudo em que o provou foi achado fiel, e a sua alma não se impacientou, nem tardou em fazê-lo, pois [era] fiel e amante de Egziabher.
 
 [Nota J17-N18](#j17-n18)
 

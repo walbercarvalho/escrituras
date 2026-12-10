@@ -1,0 +1,2 @@
+{"colchetes": 2, "nota": 9, "achado sem troca": 4, "forma verbal": 1, "palavra acrescentada": 1, "termo": 4, "título": 3}
+{"alta": 6, "baixa": 5, "média": 13}

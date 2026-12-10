@@ -903,3 +903,13 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Leitor sem mudança visível: as glosas do estudo são tiradas pelo gerador. verificar.py: 1308 registros, 0 falhas; 185 [?].
 - Relatório: [frente D](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/frente-D/RELATORIO.md). Lição nova: L097.
 - Próximo: revisor independente de uma amostra e balanço.
+
+## 10/12/2026: revisor independente de Jubileus (etapa 15)
+
+- Amostra sorteada por script (semente 20261210): uma unidade por capítulo, 50 no total. Dois revisores Fable 5.2, sem a conversa da revisão, com INSTRUCOES.md.
+- 39 propostas; 28 aceitas (uma com ajuste, 22:28), nenhuma recusada; 10 da sessão estendem os mesmos achados fora da amostra. 38 trocas: 24 no português, 10 nas notas, 4 em títulos.
+- Na amostra, o texto mudou em 14 de 50 unidades. Fora dela: 1:5, 15:4, 15:9, 28:11-22, 49:1.
+- Conferidos no impresso pela sessão: aparatos de 48:9 (CSCO510 p.243/PDF260) e 27:11 (p.150/PDF167), que mostram o sufixo -ከ assimilado ao ቅ.
+- pendências sincronizadas nos 50 capítulos (as da frente D não tinham sido); jubileus-01.md acertado à mão (md01.py), porque o gerador não escreve o capítulo 1. verificar.py: 1308 registros, 0 falhas; 185 [?].
+- Relatório: [revisor independente](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/revisor/RELATORIO.md). Lição nova: L098.
+- Próximo: balanço do livro (etapa 16).

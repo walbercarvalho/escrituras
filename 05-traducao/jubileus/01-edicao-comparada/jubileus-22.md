@@ -227,7 +227,7 @@ E abençoou-o com todo o seu coração e disse: Amlak Altíssimo, Amlak de tudo 
 
 ወባረኮ ፡ ለያዕቆብ ፡ ወልድየ ፡ ዘበኵሉ ፡ ልብየ ፡ ወዘበምሕረትየ ፡ በእለ ፡ እትፌሣሕ ፡ ቦቱ ፡ ወይኩን ፡ ሣህልከ ፡ ወምሕረትከ ፡ ነዋኅ ፡ ላዕሌሁ ፡ ወላዕለ ፡ ዘርኡ ፡ ኵሎ ፡ መዋዕለ ፡
 
-E abençoou-o, a Yaaqob: Meu filho[?], com o que [há] em todo o meu coração e com o que [há] na minha misericórdia, com as quais me alegro nele; e seja a tua clemência e a tua misericórdia longa[?] sobre ele e sobre a sua descendência, todos os dias.
+E abençoou-o, a Yaaqob: Meu filho[?], [com] o que [há] em todo o meu coração e [com] o que [há] na minha misericórdia, com as quais me alegro nele; e seja a tua clemência e a tua misericórdia longa[?] sobre ele e sobre a sua descendência, todos os dias.
 
 [Nota J22-N28](#j22-n28)
 

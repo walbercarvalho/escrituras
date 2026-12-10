@@ -95,3 +95,9 @@ Valem também estas leituras ([relatório da releitura 47-50](revisao/lote-47-50
 - 48:10: ፈውሰ é o acusativo de ፈውስ; ወፈውሰ é e a cura. O contraste vem do -ሰ de እከየሰኬ: O mal, porém, ...; o -ኬ fica sem par.
 - 48:14: ወወረዎሙ, e Egziabher os lançou: o primeiro ወ é conjunção de apódose; o segundo é da raiz ወረወ.
 - 48:16: ወከመ ፡ ይዴግኑ, e para que perseguissem: ከመ repetido.
+
+### Revisor independente (etapa 15), 10/12/2026
+
+Valem também estas leituras ([relatório](revisao/revisor/RELATORIO.md)):
+
+- 48:9: ያውድቀ tem o sufixo -ከ assimilado ao ቅ (ያውድቀከ no ms. 25); fazer-te cair, sem colchetes.

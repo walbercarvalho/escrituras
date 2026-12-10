@@ -115,7 +115,7 @@ E disse: Esta maior [parte] engrandeço para o homem que nasceu primeiro.
 
 ወይቤ ፡ ዔሳው ፡ ሤጥኩ ፡ ሎቱ ፡ ለያዕቆብ ፡ ወወሀብኩ ፡ ልህቃንየ ፡ ለያዕቆብ ፡ ይትወሀብ ፡ ሎቱ ፡ ወአልብየ ፡ ዘእብል ፡ በእንቲአሃ ፡ ምንተኒ ፡ ቃለ ፡ እስመ ፡ ኀቤሁ ፡ ሀለወት ።
 
-E Esaw disse: Vendi a ele, a Yaaqob, e dei a minha ancianidade a Yaaqob; seja-lhe dada, e não tenho nada a dizer a respeito dela, palavra alguma, pois está com ele.
+E Esaw disse: Vendi a ele, a Yaaqob, e dei a minha ancianidade a Yaaqob; seja-lhe dada, e não tenho o que dizer a respeito dela, palavra alguma, pois está com ele.
 
 [Nota J36-N14](#j36-n14)
 

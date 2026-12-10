@@ -253,7 +253,7 @@ E somente a Adam, dentre todos os animais selvagens e domésticos, concedeu cobr
 
 በእንተዝ ፡ ተአዘዘ ፡ ውስተ ፡ ጽላት ፡ ላዕለ ፡ ኵሎሙ ፡ እለ ፡ ያአምሩ ፡ ፍትሐ ፡ ሕግ ፡ ይክድኑ ፡ ኀፍረቶሙ ፡ ወኢይትከሠቱ ፡ ከመ ፡ አሕዛብ ፡ ይትከሠቱ ።
 
-Por isso foi ordenado nas tábuas a todos os que conhecem a regra da lei que cubram sua vergonha e não se descubram como as nações se descobrem.
+Por isso foi ordenado nas tábuas sobre todos os que conhecem a regra da lei que cubram sua vergonha e não se descubram como as nações se descobrem.
 
 [Nota J03-N31](#j03-n31)
 

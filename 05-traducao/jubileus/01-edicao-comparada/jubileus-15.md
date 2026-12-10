@@ -35,7 +35,7 @@ E Egziabher apareceu-lhe, e Egziabher disse a Abram: Eu [sou] o Amlak Saday. E s
 
 ወእሁብ ፡ ኪዳንየ ፡ ማእከሌየ ፡ ወማእከሌከ ፡ ወአልህቀከ ፡ ጥቀ ፡
 
-e darei a minha aliança entre mim e ti, e te farei crescer muito.
+e darei a minha aliança entre mim e entre ti, e te farei crescer muito.
 
 [Nota J15-N04](#j15-n04)
 
@@ -75,7 +75,7 @@ E te engrandecerei muito, e te darei para nações, e reis sairão de ti.
 
 ወእሁብ ፡ ኪዳንየ ፡ ማእከሌየ ፡ ወማእከሌከ ፡ ወማእከለ ፡ ዘርእከ ፡ እምድኅሬከ ፡ በትዝምዶሙ ፡ ወለሥርዓት ፡ ዘለዓለም ፡ ከመ ፡ እኩንከ ፡ አምላከ ፡ ወለዘርእከ ፡ እምድኅሬከ ፡
 
-E darei a minha aliança entre mim e ti, e entre a tua descendência depois de ti, nas suas linhagens, e como ordenação eterna, para que eu seja para ti Amlak, e para a tua descendência depois de ti.
+E darei a minha aliança entre mim e entre ti, e entre a tua descendência depois de ti, nas suas linhagens, e como ordenação eterna, para que eu seja para ti Amlak, e para a tua descendência depois de ti.
 
 [Nota J15-N09](#j15-n09)
 
@@ -91,7 +91,7 @@ E darei a minha aliança entre mim e ti, e entre a tua descendência depois de t
 
 ወይቤሎ ፡ እግዚአብሔር ፡ ለአብርሃም ፡ ወአንተኒ ፡ ኪዳንየ ፡ ዕቀብ ፡ አንተ ፡ ወዘርእከ ፡ እምድኅሬከ ፡ ተከሰቡ ፡ ኵሎ ፡ ሮስክሙ ፡ ወተከሰቡ ፡ ቍልፈተክሙ ፡ ወይከውን ፡ ትእምርተ ፡ ሥርዓትየ ፡ ዘለዓለም ፡ ማእከሌየ ፡ ወማእከሌክሙ ፡
 
-E Egziabher disse a Abreham: E tu também, guarda a minha aliança, tu e a tua descendência depois de ti. Circuncidai todo o vosso macho e circuncidai o vosso prepúcio; e será sinal da minha ordenação eterna entre mim e vós.
+E Egziabher disse a Abreham: E tu também, guarda a minha aliança, tu e a tua descendência depois de ti. Circuncidai todo o vosso macho e circuncidai o vosso prepúcio; e será sinal da minha ordenação eterna entre mim e entre vós.
 
 [Nota J15-N11](#j15-n11)
 
@@ -345,7 +345,7 @@ CSCO510 p.87-93/PDF104-110, 15:10. Comparado com o apoio CSCO511 p.87-94/PDF124-
 
 ### J15-N11: Sem escolha difícil
 
-CSCO510 p.87-93/PDF104-110, 15:11. Comparado com o apoio CSCO511 p.87-94/PDF124-131: sem diferença de sentido que pedisse ajuste.
+CSCO510 p.87-93/PDF104-110, 15:11. Comparado com o apoio CSCO511 p.87-94/PDF124-131: sem diferença de sentido que pedisse ajuste. ተከሰቡ (duas vezes): imperativo plural de ተከስበ, passivo-reflexivo, circuncidai-vos (Leslau kasaba I, takasba p.295/PDF347, imagem aberta pelo revisor independente); o português dá o ativo circuncidai, com ሮስክሙ e ቍልፈተክሙ como objeto; o ativo vem em 15:12, ትከስብዎ. ሮስ: macho, primeira ocorrência do livro (também 15:12, 15:14 e 47:2; Leslau ros p.477/PDF529, pelo glossário). ማእከሌየ ፡ ወማእከሌክሙ: entre mim e entre vós, preposição repetida.
 
 <a id="j15-n12"></a>
 

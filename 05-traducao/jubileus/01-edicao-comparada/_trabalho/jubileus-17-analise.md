@@ -73,3 +73,9 @@ Data: 08/12/2026. CSCO510 p.99-102/PDF116-119, imagens abertas na conferência i
 ## 17:18
 
 ወበኵሉ ፡ በዘአመክሮ ፡ ተረክበ ፡ ምእመነ, e em tudo em que o provou foi achado fiel. ወኢተአንተለ ፡ ነፍሱ, e a sua alma não se impacientou; ተአንተለ, a conferir (também em 19:3, ኢይትአነተል). ወኢጐንደየ ፡ ገቢሮቶ, e não tardou em fazê-lo; ጐንደየ, tardar, demorar. እስመ ፡ ምእመን ፡ ወመፍቀሬ ፡ እግዚአብሔር, pois [era] fiel e amante de Egziabher.
+
+### Revisor independente (etapa 15), 10/12/2026
+
+Valem também estas leituras ([relatório](revisao/revisor/RELATORIO.md)):
+
+- 17:18: ወኢጐንደየ depois de negação, nem tardou.

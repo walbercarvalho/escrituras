@@ -1,0 +1,39 @@
+R1 #0 2:20 palavra acrescentada portugues baixa | e eu a registrei
+R1 #1 2:20 palavra acrescentada portugues baixa | E eu lhes farei conhecer
+R1 #2 3:31 termo portugues média | nas tábuas a todos os que
+R1 #3 7:27 forma verbal portugues média | depois da minha morte
+R1 #4 8:10 achado sem troca portugues baixa | 
+R1 #5 9:5 achado sem troca portugues baixa | 
+R1 #6 10:7 achado sem troca portugues baixa | 
+R1 #7 15:11 palavra caída portugues média | entre mim e vós
+R1 #8 15:11 achado sem troca portugues média | 
+R1 #9 15:11 achado sem troca nota média | 
+R1 #10 17:18 termo portugues média | e não tardou em fazê-lo
+R1 #11 20:9 achado sem troca portugues baixa | 
+R1 #12 20:9 achado sem troca portugues baixa | 
+R1 #13 21:18 termo portugues baixa | ; e não comas sangue algum
+R1 #14 22:28 palavra acrescentada portugues média | com o que [há] em todo o meu coração e com o que [
+R2 #0 27:11 colchetes portugues alta | [te] faça crescer
+R2 #1 27:11 nota nota alta | te faça crescer, sem o sufixo de objeto e sem ወ an
+R2 #2 27:11 nota nota alta | Sem sufixo escrito, o te do português vai entre co
+R2 #3 27:11 achado sem troca portugues baixa | 
+R2 #4 28:13 forma verbal portugues média | e chamou o seu nome Semon
+R2 #5 35:9 nota nota média | ኢያሕስም: não faça mal
+R2 #6 35:9 nota nota média | ኢይስድዶ: não o persiga
+R2 #7 35:9 nota nota média | na mesma linha: faz jurar.
+R2 #8 36:14 palavra acrescentada portugues baixa | não tenho nada a dizer a respeito dela
+R2 #9 40:1 achado sem troca portugues média | 
+R2 #10 41:12 termo portugues baixa | e ela concebeu dele
+R2 #11 42:13 achado sem troca portugues baixa | 
+R2 #12 43:20 termo portugues média | toda a minha glória
+R2 #13 43:20 termo portugues média | de riqueza e de glória
+R2 #14 43:20 nota nota média | ክብርየ, ክብረ: glória.
+R2 #15 43:20 título nota_titulo média | Glória; riqueza
+R2 #16 47:8 termo portugues média | deu-lhe paga
+R2 #17 47:8 nota nota média | ዐስብ: paga (Leslau
+R2 #18 47:8 nota nota média | trazem a paga dela
+R2 #19 47:8 título nota_titulo média | Iyokbet; paga; criou
+R2 #20 48:9 colchetes portugues alta | fazer[-te] cair
+R2 #21 48:9 nota nota alta | fazer cair (ʾawdaqa p.604/PDF656), sem sufixo de o
+R2 #22 48:9 achado sem troca portugues baixa | 
+R2 #23 49:12 título nota_titulo alta | Imolação; comerão; e além

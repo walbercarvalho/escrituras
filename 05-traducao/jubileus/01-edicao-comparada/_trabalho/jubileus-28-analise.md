@@ -121,3 +121,9 @@ Data: 08/12/2026. CSCO510 p.153-159/PDF170-176, imagens abertas na conferência 
 ## 28:30
 
 ወቀንአ ፡ ላባ ፡ ወውሉዱ ፡ ላዕለ ፡ ያዕቆብ, e Laba e os seus filhos tiveram inveja de Yaaqob. ወአስተጋብአ ፡ ላባ ፡ አባግዒሁ ፡ እምኔሁ, e Laba recolheu as suas ovelhas [de junto] dele; አስተጋብአ, reunir, como 15:31. ወያስተሐይጾ ፡ ለእኩይ, e espreitava-o para o mal; አስተሐየጸ, a conferir.
+
+### Revisor independente (etapa 15), 10/12/2026
+
+Valem também estas leituras ([relatório](revisao/revisor/RELATORIO.md)):
+
+- 28:11-22: ወጸውዐ masculino, e ele chamou.

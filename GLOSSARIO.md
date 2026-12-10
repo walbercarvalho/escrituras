@@ -1144,7 +1144,7 @@ Escolhas lexicais do lote, com as imagens dos verbetes abertas em 09/12/2026; a 
 Os dois nomes da Páscoa ficam como o texto os registra: Fasika em 49:1 e Paska no resto do capítulo. Sina, em 50:1, nomeia o deserto e o monte, como todos os manuscritos; o editor emenda o deserto para Sin (CSCO511 p.325/PDF362), e o português não emenda.
 
 Escolhas lexicais do lote, com as imagens dos verbetes abertas em 09/12/2026; a lista completa está nos arquivos jubileus-47-consultas.json a jubileus-50-consultas.json:
-- ሮስ: macho, 47:2 (Leslau ros p.477/PDF529: male, child); a palavra corrente é ተባዕት (p.569/PDF621).
+- ሮስ: macho, 15:11, 15:12, 15:14 e 47:2 (Leslau ros p.477/PDF529: male, child); a palavra corrente é ተባዕት (p.569/PDF621). A primeira ocorrência é 15:11 (achado do revisor independente).
 - ነፍቅ: arca, 47:4 e 47:6 (Leslau nafq p.389/PDF441: box, chest, ark).
 - ፒሳ: pez e አስፋሊጦ: asfalto, 47:4 (Leslau pesā, pisā p.413/PDF465; ʾasfāliṭo p.41/PDF93), as duas do grego.
 - ሐፀነ: criar, 47:7-8 (Leslau ḥaḍana p.226/PDF278), ao lado de አጥበወ, amamentar (p.587/PDF639).
@@ -1451,3 +1451,15 @@ Pontos levantados e não decididos, para Walber: ወእመሂ e ወእመኒ dis
 - ቶሳከ: Tosaka (acréscimo), 32:27, sentido entre parênteses na primeira ocorrência (F56); Leslau, wassaka, tawsāk, addition, p.619/PDF671; a forma com o não está impressa.
 - Nomes que o texto explica: os que no ge’ez são palavras comuns ficam traduzidos (poços de 24:19-20, Poço do Juramento, Poço da Visão, Filho da Minha Dor); os nomes de pessoa ficam transliterados, com nota (F56).
 - Nome tradicional entre parênteses na primeira ocorrência do livro, no texto de estudo (F13, F57): aplicado a mais 272 formas; lista em 05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/frente-D/f13-aplicados.tsv.
+
+## Jubileus: revisor independente, 10/12/2026 (etapa 15 da revisão F49)
+
+Dois revisores sem a conversa da revisão leram uma amostra de 50 unidades (uma por capítulo). Relatório: 05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/revisor/RELATORIO.md.
+
+- ክብር: honra também em 43:20 (era glória), como as demais ocorrências do livro.
+- ዐስብ: salário também em 47:8 (era paga); paga fica para ደነስ.
+- ማእከለ repetida: entre mim e entre ti/vós (1:5, 15:4, 15:9, 15:11).
+- Sufixo -ከ depois de ቅ final, escrito numa letra só: ያልህቀ (27:11), ያውድቀ (48:9); o pronome sai dos colchetes.
+- Pronome sujeito: entra sem colchetes quando o português precisa dele para dizer o gênero que o verbo ge’ez marca (28:11-22, e ele chamou); sai quando só repete a pessoa do verbo (2:20, eu).
+
+Pontos levantados e não decididos, para Walber: ነቅሀ despertou e acordou; እክል com quatro palavras; ሰገደ ፡ ለ; አምላከ ፡ ሰዳይ em construto; Faron com e sem artigo; 6:38 e 35:9 ሞትከ; 9:5 Arara; 8:10, 10:7, 22:28, 42:13 (ver o relatório).

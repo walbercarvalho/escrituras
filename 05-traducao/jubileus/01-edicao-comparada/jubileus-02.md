@@ -165,7 +165,7 @@ E disse-nos: “Eis que eu separarei para mim um povo dentre as minhas nações,
 
 ወኀረይኩ ፡ በዘርአ ፡ ያዕቆብ ፡ በኵሉ ፡ እምዘርኢኩ ፡ ወጸሐፍክዎ ፡ ሊተ ፡ ወልደ ፡ በኵረ ፡ ወቀደስክዎ ፡ ሊተ ፡ ለዓለመ ፡ ዓለም ። ወዕለታተ ፡ ሰንበታት ፡ እኤምሮሙ ፡ ከመ ፡ ያሰንብቱ ፡ ባቲ ፡ እምኵሉ ፡ ግብር ፡
 
-E escolhi a descendência de Yaaqob dentre todos os que vi; e eu a registrei para mim [como] filho primogênito e a santifiquei para mim para todo o sempre. E eu lhes farei conhecer os dias dos sábados, para que nele descansem de toda obra”.
+E escolhi a descendência de Yaaqob dentre todos os que vi; e a registrei para mim [como] filho primogênito e a santifiquei para mim para todo o sempre. E lhes farei conhecer os dias dos sábados, para que nele descansem de toda obra”.
 
 [Nota J02-N20](#j02-n20)
 

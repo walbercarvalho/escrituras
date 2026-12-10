@@ -91,7 +91,7 @@ Não tomes para ti mulher dentre todas as filhas de Kanaan. Levanta-te, vai à M
 
 ወአምላከ ፡ ሰዳይ ፡ ይባርከ ፡ ያልህቀ ፡ ወያብዝኅከ ፡ ወኩን ፡ መክብበ ፡ አሕዛብ ፡ ወየሀብከ ፡ በረከታቲሁ ፡ ለአቡየ ፡ አብርሃም ፡ ለከ ፡ ወለዘርእከ ፡ እምድኅሬከ ፡ ከመ ፡ ትረስ ፡ ምድረ ፡ ፍልሰትከ ፡ ወኵላ ፡ ምድረ ፡ እንተ ፡ ወሀቦ ፡ እግዚአብሔር ፡ ለአብርሃም ፡ ሖር ፡ ወልድየ ፡ በሰላም ።
 
-E o Amlak Saday te abençoe, [te] faça crescer e te multiplique; e sê uma assembleia de nações; e te dê as bênçãos de meu pai Abreham, a ti e à tua descendência depois de ti, para que herdes a terra da tua peregrinação e toda a terra que Egziabher deu a Abreham. Vai, meu filho, em paz.
+E o Amlak Saday te abençoe, te faça crescer e te multiplique; e sê uma assembleia de nações; e te dê as bênçãos de meu pai Abreham, a ti e à tua descendência depois de ti, para que herdes a terra da tua peregrinação e toda a terra que Egziabher deu a Abreham. Vai, meu filho, em paz.
 
 [Nota J27-N11](#j27-n11)
 
@@ -289,7 +289,7 @@ CSCO510 p.149-153/PDF166-170, 27:10. መስጴጦምያ: Maspetomya, Mesopotâmi
 
 ### J27-N11: Saday; assembleia; peregrinação
 
-CSCO510 p.149-153/PDF166-170, 27:11. አምላከ ፡ ሰዳይ: Amlak Saday, pela forma do glossário; CSCO511 p.172/PDF209 nota que Saday reflete o hebraico (El Shaddai, Gn 28:3) e que a variante meu Amlak de vários manuscritos é correção de copista. ያልህቀ: te faça crescer, sem o sufixo de objeto e sem ወ antes dele no texto-base (os mss. 20 21 35 38 39 42 47 48 58 63 acrescentam ወ, CSCO510 p.150/PDF167, aparato de 27:11); o verbo é ʾalhaqa, ʾalhəqa, bring up, rear, make grow (Leslau ləhqa p.309/PDF361), e o verbete tem as duas grafias do causativo; por isso a terceira letra do impresso, que não separa ሀ de ህ com segurança (CSCO510 p.150/PDF167, linha 9, e lema do aparato, ampliados), não muda o sentido, e a forma recebida fica (F37). Sem sufixo escrito, o te do português vai entre colchetes, pelo paralelo com ይባርከ e ያብዝኅከ. No aparato, 9 tem ያልህቅ, 21 ያልህቃ, e 58 troca a ordem com ያብዝኅከ e escreve ያልሕቅ; o CSCO511 p.172/PDF209 traduz may he make you increase, sem nota. Marca retirada na revisão F49. መክበብ: assembleia (Leslau makbəb p.273/PDF325: circle, community, congregation, assembly). ፍልሰት: peregrinação (Leslau fəlsat p.160/PDF212: departure, wandering, migration, exile).
+CSCO510 p.149-153/PDF166-170, 27:11. አምላከ ፡ ሰዳይ: Amlak Saday, pela forma do glossário; CSCO511 p.172/PDF209 nota que Saday reflete o hebraico (El Shaddai, Gn 28:3) e que a variante meu Amlak de vários manuscritos é correção de copista. ያልህቀ: te faça crescer, com o sufixo de objeto -ከ assimilado ao ቅ final (ያልህቅ + ከ, escrito ያልህቀ) e sem ወ antes dele no texto-base (os mss. 20 21 35 38 39 42 47 48 58 63 acrescentam ወ, CSCO510 p.150/PDF167, aparato de 27:11); o verbo é ʾalhaqa, ʾalhəqa, bring up, rear, make grow (Leslau ləhqa p.309/PDF361), e o verbete tem as duas grafias do causativo; por isso a terceira letra do impresso, que não separa ሀ de ህ com segurança (CSCO510 p.150/PDF167, linha 9, e lema do aparato, ampliados), não muda o sentido, e a forma recebida fica (F37). O sufixo está escrito no -ቀ final, como o ከ único de ይባርከ; por isso o te do português vai sem colchetes. Os mss. 9 e 58, que não têm o sufixo em ይባርክ, também não o têm aqui. No aparato, 9 tem ያልህቅ, 21 ያልህቃ, e 58 troca a ordem com ያብዝኅከ e escreve ያልሕቅ; o CSCO511 p.172/PDF209 traduz may he make you increase, sem nota. Marca retirada na revisão F49. መክበብ: assembleia (Leslau makbəb p.273/PDF325: circle, community, congregation, assembly). ፍልሰት: peregrinação (Leslau fəlsat p.160/PDF212: departure, wandering, migration, exile).
 
 <a id="j27-n12"></a>
 

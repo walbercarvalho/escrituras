@@ -1,0 +1,92 @@
+[
+  {
+    "unidade": "28:11",
+    "frente": "S",
+    "tipo": "sessão",
+    "campo": "portugues",
+    "antigo": "e chamou o seu nome Robel",
+    "novo": "e ele chamou o seu nome Robel",
+    "motivo": "ወጸውዐ é masculino: quem chama é Yaaqob; sem o pronome, o português leria Leya (ou a serva) como sujeito. Mesmo achado do revisor em 28:13."
+  },
+  {
+    "unidade": "28:14",
+    "frente": "S",
+    "tipo": "sessão",
+    "campo": "portugues",
+    "antigo": "e chamou o seu nome Lewi",
+    "novo": "e ele chamou o seu nome Lewi",
+    "motivo": "ወጸውዐ é masculino: quem chama é Yaaqob; sem o pronome, o português leria Leya (ou a serva) como sujeito. Mesmo achado do revisor em 28:13."
+  },
+  {
+    "unidade": "28:15",
+    "frente": "S",
+    "tipo": "sessão",
+    "campo": "portugues",
+    "antigo": "; e chamou o seu nome Yehuda",
+    "novo": "; e ele chamou o seu nome Yehuda",
+    "motivo": "ወጸውዐ é masculino: quem chama é Yaaqob; sem o pronome, o português leria Leya (ou a serva) como sujeito. Mesmo achado do revisor em 28:13."
+  },
+  {
+    "unidade": "28:18",
+    "frente": "S",
+    "tipo": "sessão",
+    "campo": "portugues",
+    "antigo": "e chamou o seu nome Dan",
+    "novo": "e ele chamou o seu nome Dan",
+    "motivo": "ወጸውዐ é masculino: quem chama é Yaaqob; sem o pronome, o português leria Leya (ou a serva) como sujeito. Mesmo achado do revisor em 28:13."
+  },
+  {
+    "unidade": "28:22",
+    "frente": "S",
+    "tipo": "sessão",
+    "campo": "portugues",
+    "antigo": "e chamou o seu nome Yesakor",
+    "novo": "e ele chamou o seu nome Yesakor",
+    "motivo": "ወጸውዐ é masculino: quem chama é Yaaqob; sem o pronome, o português leria Leya (ou a serva) como sujeito. Mesmo achado do revisor em 28:13."
+  },
+  {
+    "unidade": "1:5",
+    "frente": "S",
+    "tipo": "sessão",
+    "campo": "portugues",
+    "antigo": "entre mim e ti hoje",
+    "novo": "entre mim e entre ti hoje",
+    "motivo": "ማእከሌየ ፡ ወማእከሌከ: a preposição se repete (L083); mesmo achado do revisor em 15:11."
+  },
+  {
+    "unidade": "15:4",
+    "frente": "S",
+    "tipo": "sessão",
+    "campo": "portugues",
+    "antigo": "entre mim e ti,",
+    "novo": "entre mim e entre ti,",
+    "motivo": "ማእከሌየ ፡ ወማእከሌከ: a preposição se repete (L083); mesmo achado do revisor em 15:11."
+  },
+  {
+    "unidade": "15:9",
+    "frente": "S",
+    "tipo": "sessão",
+    "campo": "portugues",
+    "antigo": "entre mim e ti, e entre",
+    "novo": "entre mim e entre ti, e entre",
+    "motivo": "ማእከሌየ ፡ ወማእከሌከ: a preposição se repete (L083); mesmo achado do revisor em 15:11."
+  },
+  {
+    "unidade": "49:1",
+    "frente": "S",
+    "tipo": "sessão",
+    "campo": "nota_titulo",
+    "antigo": "imolar",
+    "novo": "abater",
+    "motivo": "O texto diz abatas; mesmo achado do revisor no título de 49:12."
+  },
+  {
+    "unidade": "15:11",
+    "frente": "S",
+    "tipo": "sessão",
+    "campo": "nota",
+    "antigo": "sem diferença de sentido que pedisse ajuste.",
+    "novo": "sem diferença de sentido que pedisse ajuste. ተከሰቡ (duas vezes): imperativo plural de ተከስበ, passivo-reflexivo, circuncidai-vos (Leslau kasaba I, takasba p.295/PDF347, imagem aberta pelo revisor independente); o português dá o ativo circuncidai, com ሮስክሙ e ቍልፈተክሙ como objeto; o ativo vem em 15:12, ትከስብዎ. ሮስ: macho, primeira ocorrência do livro (também 15:12, 15:14 e 47:2; Leslau ros p.477/PDF529, pelo glossário). ማእከሌየ ፡ ወማእከሌክሙ: entre mim e entre vós, preposição repetida.",
+    "motivo": "Achados do revisor independente em 15:11 (voz de ተከሰቡ e primeira ocorrência de ሮስ), registrados na nota."
+  }
+]

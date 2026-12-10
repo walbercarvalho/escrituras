@@ -75,7 +75,7 @@ E Egziabher fez tudo por causa de Esrael, e segundo a sua ordenança que pactuou
 
 ወመኰንነ ፡ መስቴማ ፡ ይትቀወመከ ፡ ቅድሜከ ፡ ወይፈቅድ ፡ ያውድቀ ፡ ውስተ ፡ እደ ፡ ፈርዖን ፡ ወይረድእ ፡ ሥራያቲሆሙ ፡ ለግብጽ ፡ ወይትቃወሙ ፡ ወይገብሩ ፡ በቅድሜከ ።
 
-E o governante de Mastema se levantava contra ti, diante de ti, e queria fazer[-te] cair na mão do Faron; e ajudava as feitiçarias [dos do] Gebts, e eles se opunham e faziam diante de ti.
+E o governante de Mastema se levantava contra ti, diante de ti, e queria fazer-te cair na mão do Faron; e ajudava as feitiçarias [dos do] Gebts, e eles se opunham e faziam diante de ti.
 
 [Nota J48-N09](#j48-n09)
 
@@ -213,7 +213,7 @@ CSCO510 p.242-245/PDF259-262, 48:8. ሥርዐት: ordenança, como o glossário.
 
 ### J48-N09: Levantar-se contra; cair na mão; feitiçarias
 
-CSCO510 p.242-245/PDF259-262, 48:9. ይትቀወመከ ፡ ቅድሜከ: levantava-se contra ti, diante de ti; o verbo pede o adversário com ቅድመ, e o editor traduz só stand up against you (Leslau taqāwama p.455/PDF507; CSCO511 p.312/PDF349); o português deixa os dois termos. ያውድቀ: fazer cair (ʾawdaqa p.604/PDF656), sem sufixo de objeto: o te vai entre colchetes. እደ: mão, singular; o primeiro português tinha mãos. ሥራያቲሆሙ ፡ ለግብጽ: as feitiçarias [dos do] Gebts; ሥራይ é a feitiçaria, e o feiticeiro seria ዘሥራይ (Leslau śərāy p.536/PDF588); o plural em -āt não está impresso no verbete, que dá para feiticeiro outra forma, za-śərāy, plural ʾəlla śərāy, sabʾa śərāy (p.536/PDF588); ሥራያት é, pela forma, feitiçarias, não feiticeiros. O inglês dá magicians, sem nota (CSCO511 p.312/PDF349). O eles que segue retoma os do Gebts, que o sufixo -ሆሙ e ለግብጽ já nomeiam. Aparato (CSCO510 p.243/PDF260, ampliado): ሥርያቲሆሙ em 58; de ፈርዖን a ሥራያቲሆሙ omitido em 38. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.242-245/PDF259-262, 48:9. ይትቀወመከ ፡ ቅድሜከ: levantava-se contra ti, diante de ti; o verbo pede o adversário com ቅድመ, e o editor traduz só stand up against you (Leslau taqāwama p.455/PDF507; CSCO511 p.312/PDF349); o português deixa os dois termos. ያውድቀ: fazer-te cair (ʾawdaqa p.604/PDF656), com o sufixo de objeto -ከ assimilado ao ቅ final (ያውድቅ + ከ); o ms. 25 escreve ያውድቀከ (CSCO510 p.243/PDF260, aparato de 48:9), e o te vai sem colchetes. እደ: mão, singular; o primeiro português tinha mãos. ሥራያቲሆሙ ፡ ለግብጽ: as feitiçarias [dos do] Gebts; ሥራይ é a feitiçaria, e o feiticeiro seria ዘሥራይ (Leslau śərāy p.536/PDF588); o plural em -āt não está impresso no verbete, que dá para feiticeiro outra forma, za-śərāy, plural ʾəlla śərāy, sabʾa śərāy (p.536/PDF588); ሥራያት é, pela forma, feitiçarias, não feiticeiros. O inglês dá magicians, sem nota (CSCO511 p.312/PDF349). O eles que segue retoma os do Gebts, que o sufixo -ሆሙ e ለግብጽ já nomeiam. Aparato (CSCO510 p.243/PDF260, ampliado): ሥርያቲሆሙ em 58; de ፈርዖን a ሥራያቲሆሙ omitido em 38. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j48-n10"></a>
 

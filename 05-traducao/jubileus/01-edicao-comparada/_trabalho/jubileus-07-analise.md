@@ -157,3 +157,9 @@ Data: 08/12/2026. CSCO510 p.42-50/PDF59-67, imagens abertas na conferência inte
 ## 7:39
 
 ወአነሂ ፡ እኤዝዘክሙ ፡ ውሉድየ, também eu vos ordeno, meus filhos. በከመ ፡ አዘዞ ፡ ሄኖክ ፡ ለወልዱ. በቀዳሚ ፡ ኢዮቤልዉሳት, nos primeiros jubileus. እንዘ ፡ ሕያው ፡ ውእቱ, enquanto ele estava vivo. ውስተ ፡ ትዝምዱ ፡ ሳብዕ, em sua sétima geração. አዘዘ ፡ ወአስምዐ ፡ ለውሉዱ ፡ ወለውሉደ ፡ ውሉዱ. እስከ ፡ አመ ፡ ዕለተ ፡ ሞቱ.
+
+### Revisor independente (etapa 15), 10/12/2026
+
+Valem também estas leituras ([relatório](revisao/revisor/RELATORIO.md)):
+
+- 7:27: እምድኅረ ፡ ሞትኩ, depois que eu morrer: ሞትኩ é verbo.

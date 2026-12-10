@@ -49,3 +49,9 @@ Data: 09/12/2026. CSCO510 p.239-241/PDF256-258, imagens abertas na conferência 
 ## 47:12
 
 ወተምዕዐ ፡ ወተቈጥዐ, e irou-se e indignou-se; dois verbos de ira. ወይቤ ፡ መኑ ፡ ሤመከ ፡ ላዕሌነ ፡ መልአከ ፡ ወመኰንነ, e disse: Quem te pôs sobre nós por chefe e governante?; መልአክ, anjo, mensageiro, também chefe; aqui o sentido é chefe; a conferir. ትቅትለኒኑ ፡ ትፈቅድ, queres matar-me?; -ኑ interrogativo. በከመ ፡ ቀተልኮ ፡ ለግብጻዊ, como mataste o Gebtsawi. ወፈራህከ ፡ ወጐየይከ ፡ እምቅድመ ፡ ዝንቱ ፡ ነገር, e temeste e fugiste por causa desta palavra; እምቅድመ, literal de diante de, causal como 45:8.
+
+### Revisor independente (etapa 15), 10/12/2026
+
+Valem também estas leituras ([relatório](revisao/revisor/RELATORIO.md)):
+
+- 47:8: ዐስብ, salário.

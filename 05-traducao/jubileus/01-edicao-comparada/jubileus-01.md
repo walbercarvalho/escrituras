@@ -51,7 +51,7 @@ E Muse esteve no monte quarenta dias e quarenta noites. E Egziabher lhe fez conh
 
 ወይቤሎ ፡ አንብር ፡ ልበከ ፡ ውስተ ፡ ኵሉ ፡ ነገር ፡ ዘአነ ፡ እነግረከ ፡ በዝንቱ ፡ ደብር ፡ ወጸሐፍ ፡ ውስተ ፡ መጽሐፍ ፡ ከመ ፡ ይርአዩ ፡ ትውልዶሙ ፡ ከመ ፡ ኢኀደግዎሙ ፡ በእንተ ፡ ኵሉ ፡ እኩይ ፡ ዘገብሩ ፡ ለአስሕቶ ፡ ሥርዓት ፡ ዘአነ ፡ እሠርዕ ፡ ማእከሌየ ፡ ወማእከሌከ ፡ ዮም ፡ ለትውልዶሙ ፡ በደብረ ፡ ሲና ።
 
-E lhe disse: Põe teu coração em toda palavra que eu te disser neste monte e escreve em um livro, para que suas gerações vejam que não os abandonei por causa de todo o mal que fizeram ao perverter a ordenação que eu estabeleço entre mim e ti hoje, para suas gerações, no monte Sina.
+E lhe disse: Põe teu coração em toda palavra que eu te disser neste monte e escreve em um livro, para que suas gerações vejam que não os abandonei por causa de todo o mal que fizeram ao perverter a ordenação que eu estabeleço entre mim e entre ti hoje, para suas gerações, no monte Sina.
 
 [Nota N06](#n06)
 

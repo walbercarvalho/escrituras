@@ -109,3 +109,9 @@ Data: 08/12/2026. CSCO510 p.149-153/PDF166-170, imagens abertas na conferência 
 ## 27:27
 
 ወጸለየ ፡ ያዕቆብ ፡ ጸሎተ ፡ ለእግዚአብሔር ፡ እንዘ ፡ ይብል, e Yaaqob fez um voto a Egziabher, dizendo; ጸለየ ፡ ጸሎተ, orou uma oração ou fez um voto; ጸሎት, oração, e em Gn 28:20 o hebraico é voto; a conferir no Leslau. እመ ፡ ሀሎ ፡ እግዚአብሔር ፡ ምስሌየ, se Egziabher estiver comigo. ወዐቀበኒ ፡ በዛቲ ፡ ፍኖት ፡ እንተ ፡ ባቲ ፡ አሐውር ፡ አነ, e me guardar neste caminho em que eu vou. ወወሀበኒ ፡ ኅብስተ ፡ እብላዕ ፡ ወልብሰ ፡ እልበስ, e me der pão para comer e roupa para vestir. ወእትመየጥ ፡ ቤተ ፡ አቡየ ፡ በሰላም, e eu voltar à casa de meu pai em paz. ወይከውነኒ ፡ እግዚአብሔር ፡ አምላክ, e Egziabher me for Amlak. ወዝኒ ፡ እብን ፡ ዘአቀምኩ ፡ ሐውልተ ፡ ለትእምርት ፡ በዝ ፡ መካን, também esta pedra que ergui [como] coluna para sinal neste lugar. ይኩን ፡ ቤተ ፡ እግዚአብሔር, seja casa de Egziabher. ወኵሎ ፡ ዘወሀብከኒ ፡ አዐሥሮ ፡ ለከ ፡ አምላኪየ, e de tudo o que me deres, eu te darei o dízimo, meu Amlak; አዐሠረ, dar o dízimo, a conferir.
+
+### Revisor independente (etapa 15), 10/12/2026
+
+Valem também estas leituras ([relatório](revisao/revisor/RELATORIO.md)):
+
+- 27:11: ያልህቀ tem o sufixo -ከ assimilado ao ቅ; te faça crescer, sem colchetes.

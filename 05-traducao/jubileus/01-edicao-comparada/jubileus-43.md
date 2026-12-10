@@ -163,7 +163,7 @@ E anunciai ao meu pai que ainda estou vivo; e vós também, eis que vedes que Eg
 
 ወዜንውዎ ፡ ለአቡየ ፡ ኵሎ ፡ ክብርየ ፡ ወኵሎ ፡ ዘመጠነ ፡ ወሀበኒ ፡ እግዚአብሔር ፡ ብዕለ ፡ ወክብረ ።
 
-E anunciai ao meu pai toda a minha glória, e tudo o que Egziabher me deu de riqueza e de glória.
+E anunciai ao meu pai toda a minha honra, e tudo o que Egziabher me deu de riqueza e de honra.
 
 [Nota J43-N20](#j43-n20)
 
@@ -317,9 +317,9 @@ CSCO510 p.224-228/PDF241-245, 43:19. ከመ ፡ እንተ: como, igual ao ὡς 
 
 <a id="j43-n20"></a>
 
-### J43-N20: Glória; riqueza
+### J43-N20: Honra; riqueza
 
-CSCO510 p.224-228/PDF241-245, 43:20. ክብርየ, ክብረ: glória. ብዕለ: riqueza. ዘመጠነ: quanto, o tudo o que do português.
+CSCO510 p.224-228/PDF241-245, 43:20. ክብርየ, ክብረ: honra, como 31:14 e 50:10. ብዕለ: riqueza. ዘመጠነ: quanto, o tudo o que do português.
 
 <a id="j43-n21"></a>
 

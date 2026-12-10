@@ -148,3 +148,9 @@ Elementos recorrentes: wa- coordena; ba- localiza/introduz circunstância; la- m
 - 2:31: retirado objeto [o] conjectural de abençoar; a ambiguidade de objeto compartilhado com santificar foi mantida e indexada.
 
 - 2:7: ampliação da linha 5 revelou bäbä conservado no impresso e omitido na transcrição recebida. Corrigidos o ge’ez de trabalho e a tradução: semente que é semeada, cada qual segundo sua espécie. A análise anterior do ativo e a ausência do distributivo ficam preservadas como erro inicial; zarʾ, Leslau p.642/PDF694, tem também linhagem. Correção não originada do português de outra versão.
+
+### Revisor independente (etapa 15), 10/12/2026
+
+Valem também estas leituras ([relatório](revisao/revisor/RELATORIO.md)):
+
+- 2:20: sem አነ no ge’ez, o eu sai (e a registrei; E lhes farei conhecer).

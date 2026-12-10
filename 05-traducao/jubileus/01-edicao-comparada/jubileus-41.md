@@ -99,7 +99,7 @@ E ela disse-lhe: Dá-me a minha paga. E ele disse-lhe: Não tenho na minha mão 
 
 ወትቤሎ ፡ ሀበኒ ፡ ኪያሆሙ ፡ እስከ ፡ ሶበ ፡ ትፌኑ ፡ ሊተ ፡ ደነስየ ። ወይቤላ ፡ አነ ፡ እፌኑ ፡ ለኪ ፡ መሕስአ ፡ ጠሊ ፡ ወወሀባ ፡ ኪያሆሙ ፡ ላቲ ፡ [ወሀሎ ፡ ምስሌሃ ፡] ወፀንሰት ፡ ሎቱ ።
 
-E ela disse-lhe: Dá-mos, até que me mandes a minha paga. E ele disse-lhe: Eu te mandarei um cabrito das cabras. E deu-lhos a ela, [e esteve com ela], e ela concebeu dele.
+E ela disse-lhe: Dá-mos, até que me mandes a minha paga. E ele disse-lhe: Eu te mandarei um cabrito das cabras. E deu-lhos a ela, [e esteve com ela], e ela concebeu para ele.
 
 [Nota J41-N12](#j41-n12)
 

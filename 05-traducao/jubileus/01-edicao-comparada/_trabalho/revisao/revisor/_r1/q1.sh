@@ -1,0 +1,1 @@
+timeout 120 /c/Python314/python -X utf8 q.py 6 "geez|ማእከሌየ ፡ ወማእከሌ" "geez|ለዓለመ ፡ ዓለም" "geez|ለዓለመ ፡ ዓለማት" "geez|ሮስ" "geez|እምድኅረ ፡ ሞት" "geez|ስግዱ ፡ ሎ|ሰገደ ፡ ሎ|ይሰግዱ ፡ ሎ" "geez|ላዕለ ፡ ኵሎሙ" "geez|ወይእዜሂ" "geez|ዘአሐዱ ፡ ሱባዔ" "geez|እግዚኦ" "geez|ያሰንብቱ" "geez|ተከሰቡ|ይትከሰብ" "portugues|Tigris" "portugues|Kaladaw" "geez|ወይኩን" "geez|ኵሎ ፡ ተግባር" "geez|ፍትሐ" < /dev/null

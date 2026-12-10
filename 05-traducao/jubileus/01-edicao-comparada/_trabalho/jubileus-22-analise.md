@@ -121,3 +121,9 @@ Data: 08/12/2026. CSCO510 p.119-125/PDF136-142, imagens abertas na conferência 
 ## 22:30
 
 ወባርኮ ፡ በኵሉ ፡ በረከታቲከ, e abençoa-o com todas as tuas bênçãos; aqui o imperativo ባርኮ, diferente de ባረኮ de 22:28. እምይእዜ ፡ ወእስከ ፡ ኵሎን ፡ መዋዕል ፡ ዘለዓለም, desde agora e até todos os dias eternos. ወሐድስ ፡ ኪዳነከ ፡ ወሣህለከ ፡ ምስሌሁ ፡ ወምስለ ፡ ዘርኡ, e renova a tua aliança e a tua clemência com ele e com a sua descendência. በኵሉ ፡ ፈቃድከ, segundo toda a tua vontade. በኵሉ ፡ ትውልደ ፡ ምድር, em todas as gerações da terra.
+
+### Revisor independente (etapa 15), 10/12/2026
+
+Valem também estas leituras ([relatório](revisao/revisor/RELATORIO.md)):
+
+- 22:28: os dois com do português ficam entre colchetes; a construção ዘበኵሉ ፡ ልብየ fica para revisão.

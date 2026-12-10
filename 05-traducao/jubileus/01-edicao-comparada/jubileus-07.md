@@ -219,7 +219,7 @@ E restamos eu e vós, meus filhos, e tudo o que entrou conosco na arca. E eis qu
 
 እስመ ፡ እሬኢ ፡ አነ ፡ ወናሁ ፡ አጋንንት ፡ አስሕቶ ፡ ወጠኑ ፡ ላዕሌክሙ ፡ ወላዕለ ፡ ውሉድክሙ ። ወይእዜሂ ፡ እፈርህ ፡ አነ ፡ በእንቲአክሙ ፡ ከመ ፡ እምድኅረ ፡ ሞትኩ ፡ ትክዕዉ ፡ ደመ ፡ ሰብእ ፡ ውስተ ፡ ምድር ፡ ወትደመሰሱ ፡ አንትሙሂ ፡ እምገጸ ፡ ምድር ፡
 
-Pois eu vejo, e eis que demônios começaram a desviar a vós e a vossos filhos. E agora eu temo por vós, que depois da minha morte derrameis sangue de ser humano sobre a terra e sejais apagados também vós da face da terra.
+Pois eu vejo, e eis que demônios começaram a desviar a vós e a vossos filhos. E agora eu temo por vós, que depois que eu morrer derrameis sangue de ser humano sobre a terra e sejais apagados também vós da face da terra.
 
 [Nota J07-N27](#j07-n27)
 
