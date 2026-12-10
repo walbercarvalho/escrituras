@@ -1028,3 +1028,9 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Estado das seis colunas atualizado para rascunho conferido, aprovado por Walber (F87), nos dados, no Markdown, na versão de estudo e no leitor; balanço, LICOES, PROGRESSO, CATALOGO e plano atualizados. Plano do livro fechado.
 - Continuam abertas: 6 marcas [?], 8 linhas de REVISAO-PENDENTE e as formas propostas dos nomes (F28).
 - Próximo: mostrar a fila do CATALOGO para Walber escolher o próximo livro.
+
+## 10/12/2026: escolha do próximo livro (F88 a F90)
+
+- Walber escolheu o Livro dos Gigantes (F88); durante o mapa de páginas dos testemunhos na Study Edition, trocou por "outro livro de Enoque, que seja antigo e completo" (F89).
+- Busca de edições (F14): Dillmann, Liber Henoch aethiopice, 1851, digitado por M. Jerabek e convertido para Unicode por Ran HaCohen (https://www.tau.ac.il/~hacohen/Henoch/InformationDill.html, uso não comercial), um capítulo por página, Henoch 1.html com 7.343 bytes; Dillmann 1851 em imagem no archive.org (bub_gb_DigVAAAAQAAJ, 12,2 MB, Public Domain Mark); Charles 1906 em imagem no archive.org (ethiopicversiono00charuoft, 19,9 MB). Flemming 1902 e Charles 1906 no site de HaCohen são só imagem.
+- Walber escolheu 1 Enoque em ge'ez (F90). Nada foi baixado para 01-fontes; o download espera autorização própria.
