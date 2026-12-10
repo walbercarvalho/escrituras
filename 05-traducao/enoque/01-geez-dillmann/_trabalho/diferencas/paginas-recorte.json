@@ -1,0 +1,1333 @@
+{
+"D01": {
+"pdf": 8,
+"verso_aprox": 2,
+"recorte": [
+[
+8,
+138.0,
+211.5
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D02": {
+"pdf": 8,
+"verso_aprox": 6,
+"recorte": [
+[
+8,
+592.0,
+700
+],
+[
+9,
+70,
+134.8
+]
+],
+"let": "አ",
+"hacohen": ""
+},
+"D03": {
+"pdf": 8,
+"verso_aprox": 6,
+"recorte": [
+[
+8,
+592.0,
+700
+],
+[
+9,
+70,
+134.8
+]
+],
+"let": "ብ",
+"hacohen": ""
+},
+"D04": {
+"pdf": 8,
+"verso_aprox": 6,
+"recorte": [
+[
+8,
+592.0,
+700
+],
+[
+9,
+70,
+134.8
+]
+],
+"let": "አ",
+"hacohen": ""
+},
+"D05": {
+"pdf": 8,
+"verso_aprox": 6,
+"recorte": [
+[
+8,
+592.0,
+700
+],
+[
+9,
+70,
+134.8
+]
+],
+"let": "ብ",
+"hacohen": ""
+},
+"D06": {
+"pdf": 8,
+"verso_aprox": 6,
+"recorte": [
+[
+8,
+592.0,
+700
+],
+[
+9,
+70,
+134.8
+]
+],
+"let": "ች",
+"hacohen": ""
+},
+"D07": {
+"pdf": 11,
+"verso_aprox": 5,
+"recorte": [
+[
+11,
+468.8,
+541.5
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D08": {
+"pdf": 17,
+"verso_aprox": 3,
+"recorte": [
+[
+17,
+277.5,
+367.2
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D09": {
+"pdf": 20,
+"verso_aprox": 7,
+"recorte": [
+[
+20,
+82.2,
+188.0
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D10": {
+"pdf": 21,
+"verso_aprox": 2,
+"recorte": [
+[
+21,
+575.5,
+700
+],
+[
+22,
+70,
+130.0
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D11": {
+"pdf": 22,
+"verso_aprox": 6,
+"recorte": [
+[
+22,
+509.5,
+616.2
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D12": {
+"pdf": 25,
+"verso_aprox": 2,
+"recorte": [
+[
+25,
+169.8,
+225.2
+]
+],
+"let": "ወ",
+"hacohen": "ው"
+},
+"D13": {
+"pdf": 25,
+"verso_aprox": 2,
+"recorte": [
+[
+25,
+169.8,
+225.2
+]
+],
+"let": "ኅዋ",
+"hacohen": "ኋ"
+},
+"D14": {
+"pdf": 25,
+"verso_aprox": 3,
+"recorte": [
+[
+25,
+203.5,
+292.8
+]
+],
+"let": "ወ",
+"hacohen": "ው"
+},
+"D15": {
+"pdf": 25,
+"verso_aprox": 2,
+"recorte": [
+[
+25,
+354.0,
+426.0
+]
+],
+"let": "ወ",
+"hacohen": "ው"
+},
+"D16": {
+"pdf": 25,
+"verso_aprox": 1,
+"recorte": [
+[
+25,
+454.5,
+700
+],
+[
+26,
+70,
+330
+]
+],
+"let": "ወ",
+"hacohen": "ው"
+},
+"D17": {
+"pdf": 25,
+"verso_aprox": 1,
+"recorte": [
+[
+25,
+454.5,
+700
+],
+[
+26,
+70,
+330
+]
+],
+"let": "ኅዋ",
+"hacohen": "ኋ"
+},
+"D18": {
+"pdf": 25,
+"verso_aprox": 1,
+"recorte": [
+[
+25,
+520.8,
+578.0
+]
+],
+"let": "ወ",
+"hacohen": "ው"
+},
+"D19": {
+"pdf": 25,
+"verso_aprox": 1,
+"recorte": [
+[
+25,
+520.8,
+578.0
+]
+],
+"let": "ኅዋ",
+"hacohen": "ኋ"
+},
+"D20": {
+"pdf": 25,
+"verso_aprox": 2,
+"recorte": [
+[
+25,
+554.5,
+627.8
+]
+],
+"let": "ወ",
+"hacohen": "ው"
+},
+"D21": {
+"pdf": 25,
+"verso_aprox": 2,
+"recorte": [
+[
+25,
+554.5,
+627.8
+]
+],
+"let": "ኅዋ",
+"hacohen": "ኋ"
+},
+"D22": {
+"pdf": 26,
+"verso_aprox": 1,
+"recorte": [
+[
+26,
+216.5,
+272.8
+]
+],
+"let": "ክፍል",
+"hacohen": ""
+},
+"D23": {
+"pdf": 28,
+"verso_aprox": 2,
+"recorte": [
+[
+28,
+287.8,
+377.8
+]
+],
+"let": "",
+"hacohen": "እ"
+},
+"D24": {
+"pdf": 29,
+"verso_aprox": 5,
+"recorte": [
+[
+29,
+368.5,
+474.2
+]
+],
+"let": "ሕዋ",
+"hacohen": "ኋ"
+},
+"D25": {
+"pdf": 29,
+"verso_aprox": 5,
+"recorte": [
+[
+29,
+368.5,
+474.2
+]
+],
+"let": "ሕዋ",
+"hacohen": "ኋ"
+},
+"D26": {
+"pdf": 29,
+"verso_aprox": 5,
+"recorte": [
+[
+29,
+368.5,
+474.2
+]
+],
+"let": "ሕዋ",
+"hacohen": "ኋ"
+},
+"D27": {
+"pdf": 29,
+"verso_aprox": 7,
+"recorte": [
+[
+29,
+486.2,
+576.5
+]
+],
+"let": "ሕዋ",
+"hacohen": "ኋ"
+},
+"D28": {
+"pdf": 30,
+"verso_aprox": 2,
+"recorte": [
+[
+30,
+545.8,
+620.5
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D29": {
+"pdf": 31,
+"verso_aprox": 5,
+"recorte": [
+[
+31,
+153.0,
+209.8
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D30": {
+"pdf": 31,
+"verso_aprox": 5,
+"recorte": [
+[
+31,
+490.5,
+546.5
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D31": {
+"pdf": 34,
+"verso_aprox": 4,
+"recorte": [
+[
+34,
+164.2,
+221.0
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D32": {
+"pdf": 34,
+"verso_aprox": 2,
+"recorte": [
+[
+34,
+469.0,
+559.5
+]
+],
+"let": "አ",
+"hacohen": ""
+},
+"D33": {
+"pdf": 35,
+"verso_aprox": 8,
+"recorte": [
+[
+35,
+205.8,
+262.2
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D34": {
+"pdf": 35,
+"verso_aprox": 8,
+"recorte": [
+[
+35,
+205.8,
+262.2
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D35": {
+"pdf": 40,
+"verso_aprox": 19,
+"recorte": [
+[
+40,
+364.8,
+453.0
+]
+],
+"let": "ሕዋ",
+"hacohen": "ኋ"
+},
+"D36": {
+"pdf": 40,
+"verso_aprox": 20,
+"recorte": [
+[
+40,
+431.5,
+503.5
+]
+],
+"let": "ሕዋ",
+"hacohen": "ኋ"
+},
+"D37": {
+"pdf": 40,
+"verso_aprox": 21,
+"recorte": [
+[
+40,
+482.2,
+569.8
+]
+],
+"let": "ኅዉ",
+"hacohen": "ኍ"
+},
+"D38": {
+"pdf": 46,
+"verso_aprox": 2,
+"recorte": [
+[
+46,
+181.5,
+236.8
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D39": {
+"pdf": 48,
+"verso_aprox": 2,
+"recorte": [
+[
+48,
+182.8,
+322.0
+]
+],
+"let": "ኢ",
+"hacohen": "ዒ"
+},
+"D40": {
+"pdf": 49,
+"verso_aprox": 20,
+"recorte": [
+[
+49,
+479.2,
+533.2
+]
+],
+"let": "ሕዋ",
+"hacohen": "ኋ"
+},
+"D41": {
+"pdf": 49,
+"verso_aprox": 21,
+"recorte": [
+[
+49,
+512.8,
+569.2
+]
+],
+"let": "ሕዋ",
+"hacohen": "ኋ"
+},
+"D42": {
+"pdf": 50,
+"verso_aprox": 25,
+"recorte": [
+[
+50,
+147.8,
+204.5
+]
+],
+"let": "ሕዋ",
+"hacohen": "ኋ"
+},
+"D43": {
+"pdf": 51,
+"verso_aprox": 7,
+"recorte": [
+[
+51,
+285.8,
+340.2
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D44": {
+"pdf": 52,
+"verso_aprox": 16,
+"recorte": [
+[
+52,
+114.8,
+187.5
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D45": {
+"pdf": 52,
+"verso_aprox": 2,
+"recorte": [
+[
+52,
+381.2,
+437.2
+]
+],
+"let": "ወ",
+"hacohen": "ው"
+},
+"D46": {
+"pdf": 52,
+"verso_aprox": 2,
+"recorte": [
+[
+52,
+381.2,
+437.2
+]
+],
+"let": "ወ",
+"hacohen": "ው"
+},
+"D47": {
+"pdf": 52,
+"verso_aprox": 3,
+"recorte": [
+[
+52,
+415.8,
+537.8
+]
+],
+"let": "ወ",
+"hacohen": "ው"
+},
+"D48": {
+"pdf": 52,
+"verso_aprox": 3,
+"recorte": [
+[
+52,
+415.8,
+537.8
+]
+],
+"let": "ወ",
+"hacohen": "ው"
+},
+"D49": {
+"pdf": 53,
+"verso_aprox": 7,
+"recorte": [
+[
+53,
+101.5,
+174.0
+]
+],
+"let": "ኅዋ",
+"hacohen": "ኋ"
+},
+"D50": {
+"pdf": 67,
+"verso_aprox": 33,
+"recorte": [
+[
+67,
+96.5,
+135.5
+]
+],
+"let": "ሕዋ",
+"hacohen": "ኋ"
+},
+"D51": {
+"pdf": 67,
+"verso_aprox": 34,
+"recorte": [
+[
+67,
+113.0,
+168.5
+]
+],
+"let": "ሕዋ",
+"hacohen": "ኋ"
+},
+"D52": {
+"pdf": 67,
+"verso_aprox": 35,
+"recorte": [
+[
+67,
+146.2,
+218.8
+]
+],
+"let": "ሕዋ",
+"hacohen": "ኋ"
+},
+"D53": {
+"pdf": 68,
+"verso_aprox": 1,
+"recorte": [
+[
+68,
+114.5,
+170.8
+]
+],
+"let": "ሕዋ",
+"hacohen": "ኋ"
+},
+"D54": {
+"pdf": 68,
+"verso_aprox": 1,
+"recorte": [
+[
+68,
+114.5,
+170.8
+]
+],
+"let": "ሕዋ",
+"hacohen": "ኋ"
+},
+"D55": {
+"pdf": 68,
+"verso_aprox": 4,
+"recorte": [
+[
+68,
+231.0,
+287.0
+]
+],
+"let": "ሕዋ",
+"hacohen": "ኋ"
+},
+"D56": {
+"pdf": 68,
+"verso_aprox": 7,
+"recorte": [
+[
+68,
+348.8,
+436.8
+]
+],
+"let": "ምአ",
+"hacohen": "መ"
+},
+"D57": {
+"pdf": 69,
+"verso_aprox": 1,
+"recorte": [
+[
+69,
+285.5,
+374.0
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D58": {
+"pdf": 69,
+"verso_aprox": 4,
+"recorte": [
+[
+69,
+535.2,
+606.8
+]
+],
+"let": "ወ",
+"hacohen": "ው"
+},
+"D59": {
+"pdf": 69,
+"verso_aprox": 4,
+"recorte": [
+[
+69,
+535.2,
+606.8
+]
+],
+"let": "ኅዋ",
+"hacohen": "ኋ"
+},
+"D60": {
+"pdf": 69,
+"verso_aprox": 5,
+"recorte": [
+[
+69,
+585.2,
+641.0
+]
+],
+"let": "ኅዋ",
+"hacohen": "ኋ"
+},
+"D61": {
+"pdf": 69,
+"verso_aprox": 6,
+"recorte": [
+[
+69,
+618.8,
+700
+],
+[
+70,
+70,
+138.8
+]
+],
+"let": "ወ",
+"hacohen": "ው"
+},
+"D62": {
+"pdf": 70,
+"verso_aprox": 7,
+"recorte": [
+[
+70,
+115.5,
+204.8
+]
+],
+"let": "ኅዋ",
+"hacohen": "ኋ"
+},
+"D63": {
+"pdf": 70,
+"verso_aprox": 1,
+"recorte": [
+[
+70,
+298.0,
+353.8
+]
+],
+"let": "ወ",
+"hacohen": "ው"
+},
+"D64": {
+"pdf": 70,
+"verso_aprox": 1,
+"recorte": [
+[
+70,
+298.0,
+353.8
+]
+],
+"let": "ኅዋ",
+"hacohen": "ኋ"
+},
+"D65": {
+"pdf": 70,
+"verso_aprox": 2,
+"recorte": [
+[
+70,
+331.8,
+386.2
+]
+],
+"let": "ኅዋ",
+"hacohen": "ኋ"
+},
+"D66": {
+"pdf": 71,
+"verso_aprox": 14,
+"recorte": [
+[
+71,
+353.8,
+700
+],
+[
+72,
+70,
+330
+]
+],
+"let": "ወ",
+"hacohen": "ው"
+},
+"D67": {
+"pdf": 72,
+"verso_aprox": 5,
+"recorte": [
+[
+72,
+285.2,
+357.2
+]
+],
+"let": "ወ",
+"hacohen": "ው"
+},
+"D68": {
+"pdf": 72,
+"verso_aprox": 5,
+"recorte": [
+[
+72,
+285.2,
+357.2
+]
+],
+"let": "ወ",
+"hacohen": "ው"
+},
+"D69": {
+"pdf": 72,
+"verso_aprox": 7,
+"recorte": [
+[
+72,
+368.0,
+441.2
+]
+],
+"let": "ውአ",
+"hacohen": "ወ"
+},
+"D70": {
+"pdf": 74,
+"verso_aprox": 1,
+"recorte": [
+[
+74,
+79.8,
+171.5
+]
+],
+"let": "ህ",
+"hacohen": "ሕ"
+},
+"D71": {
+"pdf": 75,
+"verso_aprox": 4,
+"recorte": [
+[
+75,
+504.0,
+644.2
+]
+],
+"let": "ህ",
+"hacohen": "ሕ"
+},
+"D72": {
+"pdf": 75,
+"verso_aprox": 5,
+"recorte": [
+[
+75,
+621.2,
+700
+],
+[
+76,
+70,
+124.8
+]
+],
+"let": "ክዉ",
+"hacohen": "ኵ"
+},
+"D73": {
+"pdf": 76,
+"verso_aprox": 10,
+"recorte": [
+[
+76,
+303.5,
+375.8
+]
+],
+"let": "ህ",
+"hacohen": "ሕ"
+},
+"D74": {
+"pdf": 76,
+"verso_aprox": 14,
+"recorte": [
+[
+76,
+504.5,
+611.2
+]
+],
+"let": "ህ",
+"hacohen": "ሕ"
+},
+"D75": {
+"pdf": 77,
+"verso_aprox": 18,
+"recorte": [
+[
+77,
+209.8,
+265.0
+]
+],
+"let": "ዐ",
+"hacohen": "ዕ"
+},
+"D76": {
+"pdf": 80,
+"verso_aprox": 5,
+"recorte": [
+[
+80,
+382.0,
+456.0
+]
+],
+"let": "ህ",
+"hacohen": "ሕ"
+},
+"D77": {
+"pdf": 81,
+"verso_aprox": 3,
+"recorte": [
+[
+81,
+436.8,
+508.8
+]
+],
+"let": "ኅዉ",
+"hacohen": "ኍ"
+},
+"D78": {
+"pdf": 82,
+"verso_aprox": 15,
+"recorte": [
+[
+82,
+519.2,
+611.2
+]
+],
+"let": "ህ",
+"hacohen": "ሕ"
+},
+"D79": {
+"pdf": 84,
+"verso_aprox": 39,
+"recorte": [
+[
+84,
+608.5,
+700
+],
+[
+85,
+70,
+126.2
+]
+],
+"let": "ህ",
+"hacohen": "ሕ"
+},
+"D80": {
+"pdf": 87,
+"verso_aprox": 67,
+"recorte": [
+[
+87,
+376.5,
+449.2
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D81": {
+"pdf": 90,
+"verso_aprox": 2,
+"recorte": [
+[
+90,
+441.5,
+532.2
+]
+],
+"let": "ህ",
+"hacohen": "ሕ"
+},
+"D82": {
+"pdf": 92,
+"verso_aprox": 26,
+"recorte": [
+[
+92,
+525.5,
+633.2
+]
+],
+"let": "ወ",
+"hacohen": "ው"
+},
+"D83": {
+"pdf": 96,
+"verso_aprox": 2,
+"recorte": [
+[
+96,
+166.5,
+205.5
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D84": {
+"pdf": 96,
+"verso_aprox": 3,
+"recorte": [
+[
+96,
+182.8,
+239.0
+]
+],
+"let": "ሕዋ",
+"hacohen": "ኋ"
+},
+"D85": {
+"pdf": 97,
+"verso_aprox": 3,
+"recorte": [
+[
+97,
+502.2,
+558.2
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D86": {
+"pdf": 102,
+"verso_aprox": 9,
+"recorte": [
+[
+102,
+586.0,
+642.2
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D87": {
+"pdf": 104,
+"verso_aprox": 7,
+"recorte": [
+[
+104,
+84.2,
+173.8
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D88": {
+"pdf": 104,
+"verso_aprox": 11,
+"recorte": [
+[
+104,
+271.0,
+310.5
+]
+],
+"let": "ሕዋ",
+"hacohen": "ኋ"
+},
+"D89": {
+"pdf": 104,
+"verso_aprox": 14,
+"recorte": [
+[
+104,
+372.5,
+429.0
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D90": {
+"pdf": 105,
+"verso_aprox": 2,
+"recorte": [
+[
+105,
+611.8,
+700
+],
+[
+106,
+70,
+111.5
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D91": {
+"pdf": 106,
+"verso_aprox": 4,
+"recorte": [
+[
+106,
+528.2,
+568.5
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D92": {
+"pdf": 107,
+"verso_aprox": 6,
+"recorte": [
+[
+107,
+507.5,
+581.5
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D93": {
+"pdf": 108,
+"verso_aprox": 9,
+"recorte": [
+[
+108,
+82.0,
+155.8
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D94": {
+"pdf": 109,
+"verso_aprox": 6,
+"recorte": [
+[
+109,
+88.2,
+178.5
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D95": {
+"pdf": 109,
+"verso_aprox": 9,
+"recorte": [
+[
+109,
+224.5,
+314.8
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D96": {
+"pdf": 112,
+"verso_aprox": 4,
+"recorte": [
+[
+112,
+211.0,
+284.2
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+},
+"D97": {
+"pdf": 112,
+"verso_aprox": 11,
+"recorte": [
+[
+112,
+629.5,
+700
+],
+[
+113,
+70,
+151.2
+]
+],
+"let": "ኢ",
+"hacohen": "እ"
+}
+}

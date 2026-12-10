@@ -1,0 +1,2303 @@
+[
+ {
+  "id": "D01",
+  "cap": 2,
+  "verso_aprox": 2,
+  "pdf": 8,
+  "impresso": 2,
+  "recorte_pdf": [
+   [
+    8,
+    138.0,
+    211.5
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 214,
+  "hc_fim": 215,
+  "contexto_hacohen": "እምቀዳሚ ፡ እስከ ፡ ተፍጻሜቱ ፡ ከመ ፡ ⟦እ⟧ይትመየጥ ፡ ኵሉ ፡ ግብሩ ፡ ለአምላክ ፡ እንዘ ፡ "
+ },
+ {
+  "id": "D02",
+  "cap": 5,
+  "verso_aprox": 6,
+  "pdf": 8,
+  "impresso": 2,
+  "recorte_pdf": [
+   [
+    8,
+    592.0,
+    700
+   ],
+   [
+    9,
+    70,
+    134.8
+   ]
+  ],
+  "classe": "rótulo",
+  "hacohen": "",
+  "let": "አ",
+  "forma_trabalho": "",
+  "decide": "HaCohen",
+  "motivo": "a impressão não tem letra aí (PDF 8 e 9); as letras da LET são rótulos de subdivisão de 5:6",
+  "hc_ini": 529,
+  "hc_fim": 529,
+  "contexto_hacohen": "መርገም ፡ ዘለዓለም ፡ ወኢይከውነክሙ ፡ ሣህል ። ⟦⟧በውእቱ ፡ መዋዕል ፡ ትሁቡ ፡ ሰላመ ፡ ዚአክሙ ፡ "
+ },
+ {
+  "id": "D03",
+  "cap": 5,
+  "verso_aprox": 6,
+  "pdf": 8,
+  "impresso": 2,
+  "recorte_pdf": [
+   [
+    8,
+    592.0,
+    700
+   ],
+   [
+    9,
+    70,
+    134.8
+   ]
+  ],
+  "classe": "rótulo",
+  "hacohen": "",
+  "let": "ብ",
+  "forma_trabalho": "",
+  "decide": "HaCohen",
+  "motivo": "a impressão não tem letra aí (PDF 8 e 9); as letras da LET são rótulos de subdivisão de 5:6",
+  "hc_ini": 591,
+  "hc_fim": 591,
+  "contexto_hacohen": "በርግመት ፡ ዘለዓለም ፡ ለኵሉ ፡ ጻድቃን ፡ ⟦⟧ወኪያክሙ ፡ ይረግሙ ፡ ኃጥኣን ፡ ዘልፈ ፡ ወለክሙ ፡ "
+ },
+ {
+  "id": "D04",
+  "cap": 5,
+  "verso_aprox": 6,
+  "pdf": 8,
+  "impresso": 2,
+  "recorte_pdf": [
+   [
+    8,
+    592.0,
+    700
+   ],
+   [
+    9,
+    70,
+    134.8
+   ]
+  ],
+  "classe": "rótulo",
+  "hacohen": "",
+  "let": "አ",
+  "forma_trabalho": "",
+  "decide": "HaCohen",
+  "motivo": "a impressão não tem letra aí (PDF 8 e 9); as letras da LET são rótulos de subdivisão de 5:6",
+  "hc_ini": 645,
+  "hc_fim": 645,
+  "contexto_hacohen": "ወለክሙ ፡ ኅቡረ ፡ ምስለ ፡ ኃጥኣን ። ⟦⟧ወለኅሩያንሰ ፡ ይከውን ፡ ብርሃን ፡ ወፍሥሓ ፡ ወሰላም ፡ "
+ },
+ {
+  "id": "D05",
+  "cap": 5,
+  "verso_aprox": 6,
+  "pdf": 8,
+  "impresso": 2,
+  "recorte_pdf": [
+   [
+    8,
+    592.0,
+    700
+   ],
+   [
+    9,
+    70,
+    134.8
+   ]
+  ],
+  "classe": "rótulo",
+  "hacohen": "",
+  "let": "ብ",
+  "forma_trabalho": "",
+  "decide": "HaCohen",
+  "motivo": "a impressão não tem letra aí (PDF 8 e 9); as letras da LET são rótulos de subdivisão de 5:6",
+  "hc_ini": 683,
+  "hc_fim": 683,
+  "contexto_hacohen": "ይከውን ፡ ብርሃን ፡ ወፍሥሓ ፡ ወሰላም ፡ ⟦⟧ወእሙንቱ ፡ ይወርስዋ ፡ ለምድር ፡ ወለክሙሰ ፡ ረሲዓን ፡ "
+ },
+ {
+  "id": "D06",
+  "cap": 5,
+  "verso_aprox": 6,
+  "pdf": 8,
+  "impresso": 2,
+  "recorte_pdf": [
+   [
+    8,
+    592.0,
+    700
+   ],
+   [
+    9,
+    70,
+    134.8
+   ]
+  ],
+  "classe": "rótulo",
+  "hacohen": "",
+  "let": "ች",
+  "forma_trabalho": "",
+  "decide": "HaCohen",
+  "motivo": "a impressão não tem letra aí (PDF 8 e 9); as letras da LET são rótulos de subdivisão de 5:6",
+  "hc_ini": 706,
+  "hc_fim": 706,
+  "contexto_hacohen": "ወሰላም ፡ ወእሙንቱ ፡ ይወርስዋ ፡ ለምድር ፡ ⟦⟧ወለክሙሰ ፡ ረሲዓን ፡ ይከውነክሙ ፡ ርግመት ። ወአመሂ ፡ "
+ },
+ {
+  "id": "D07",
+  "cap": 10,
+  "verso_aprox": 5,
+  "pdf": 11,
+  "impresso": 5,
+  "recorte_pdf": [
+   [
+    11,
+    468.8,
+    541.5
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 483,
+  "hc_fim": 484,
+  "contexto_hacohen": "ለዓለም ፡ ወክድኖ ፡ ለገጹ ፡ ከመ ፡ ⟦እ⟧ይርአይ ፡ ብርሃነ ። ወበዕለት ፡ ዐባይ ፡ እንተ ፡ "
+ },
+ {
+  "id": "D08",
+  "cap": 16,
+  "verso_aprox": 3,
+  "pdf": 17,
+  "impresso": 11,
+  "recorte_pdf": [
+   [
+    17,
+    277.5,
+    367.2
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 273,
+  "hc_fim": 274,
+  "contexto_hacohen": "በሰማይ ፡ ሀለውክሙ ፡ ወኅቡኣት ፡ ዓዲ ፡ ⟦እ⟧ተከሥቱ ፡ ለክሙ ፡ ወምኑነ ፡ ምሥጢረ ፡ አእመርክሙ ፡ "
+ },
+ {
+  "id": "D09",
+  "cap": 21,
+  "verso_aprox": 7,
+  "pdf": 20,
+  "impresso": 14,
+  "recorte_pdf": [
+   [
+    20,
+    82.2,
+    188.0
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 713,
+  "hc_fim": 714,
+  "contexto_hacohen": "ዐበይት ፡ ዘያወርድዎሙ ፡ ወኢአምጣኖ ፡ ወኢዕበዮ ፡ ⟦እ⟧ክህልኩ ፡ ነጽሮ ፡ ወስእንኩ ፡ ነጽሮ ፡ ዐይኑ ። "
+ },
+ {
+  "id": "D10",
+  "cap": 24,
+  "verso_aprox": 2,
+  "pdf": 21,
+  "impresso": 15,
+  "recorte_pdf": [
+   [
+    21,
+    575.5,
+    700
+   ],
+   [
+    22,
+    70,
+    130.0
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 298,
+  "hc_fim": 299,
+  "contexto_hacohen": "ዕሙቃተ ፡ ወጠዋያተ ፡ አሐቲ ፡ ለአሐቲ ፡ ⟦እ⟧ይትቃረባ ። ወሳብዕ ፡ ደብር ፡ ማእከሎሙ ፡ ለእሎንቱ ፡ "
+ },
+ {
+  "id": "D11",
+  "cap": 25,
+  "verso_aprox": 6,
+  "pdf": 22,
+  "impresso": 16,
+  "recorte_pdf": [
+   [
+    22,
+    509.5,
+    616.2
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 769,
+  "hc_fim": 770,
+  "contexto_hacohen": "ኀዘን ፡ ወሕማም ፡ ወጻማ ፡ ወመቅሠፍት ፡ ⟦እ⟧ይገሥሦሙ ። ውእተ ፡ ጊዜ ፡ ባረክዎ ፡ ለእግዚአ ፡ "
+ },
+ {
+  "id": "D12",
+  "cap": 33,
+  "verso_aprox": 2,
+  "pdf": 25,
+  "impresso": 19,
+  "recorte_pdf": [
+   [
+    25,
+    169.8,
+    225.2
+   ]
+  ],
+  "classe": "ኀዋኅወ",
+  "hacohen": "ው",
+  "let": "ወ",
+  "forma_trabalho": "ወ",
+  "decide": "LET",
+  "motivo": "a impressão traz ወ no fim da palavra; nas mesmas páginas Dillmann imprime também ኀዋኅው em outros lugares, e ali as duas transcrições concordam",
+  "hc_ini": 197,
+  "hc_fim": 198,
+  "contexto_hacohen": "ምድር ፡ በኀበ ፡ ሰማይ ፡ ያዐርፍ ፡ ወኀዋኅ⟦ው⟧ ፡ ሰማይ ፡ ርኋተ ። ወርኢኩ ፡ እፎ ፡ "
+ },
+ {
+  "id": "D13",
+  "cap": 33,
+  "verso_aprox": 2,
+  "pdf": 25,
+  "impresso": 19,
+  "recorte_pdf": [
+   [
+    25,
+    169.8,
+    225.2
+   ]
+  ],
+  "classe": "ርኅዋ-",
+  "hacohen": "ኋ",
+  "let": "ኅዋ",
+  "forma_trabalho": "ኅዋ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኅ seguido de ዋ, duas letras; HaCohen fundiu em ኋ",
+  "hc_ini": 208,
+  "hc_fim": 209,
+  "contexto_hacohen": "ሰማይ ፡ ያዐርፍ ፡ ወኀዋኅው ፡ ሰማይ ፡ ር⟦ኋ⟧ተ ። ወርኢኩ ፡ እፎ ፡ ይወፅኡ ፡ ከዋክብተ ፡ "
+ },
+ {
+  "id": "D14",
+  "cap": 33,
+  "verso_aprox": 3,
+  "pdf": 25,
+  "impresso": 19,
+  "recorte_pdf": [
+   [
+    25,
+    203.5,
+    292.8
+   ]
+  ],
+  "classe": "ኀዋኅወ",
+  "hacohen": "ው",
+  "let": "ወ",
+  "forma_trabalho": "ወ",
+  "decide": "LET",
+  "motivo": "a impressão traz ወ no fim da palavra; nas mesmas páginas Dillmann imprime também ኀዋኅው em outros lugares, e ali as duas transcrições concordam",
+  "hc_ini": 270,
+  "hc_fim": 271,
+  "contexto_hacohen": "ሰማይ ፡ ወኈለቁ ፡ ዘእምነ ፡ ይወፅኡ ፡ ኀዋኅ⟦ው⟧ ፡ ወጸሐፍኩ ፡ ኵሎ ፡ ሙጻኦሙ ፡ ለለ፩በኍልቆሙ ፤ "
+ },
+ {
+  "id": "D15",
+  "cap": 34,
+  "verso_aprox": 2,
+  "pdf": 25,
+  "impresso": 19,
+  "recorte_pdf": [
+   [
+    25,
+    354.0,
+    426.0
+   ]
+  ],
+  "classe": "ኀዋኅወ",
+  "hacohen": "ው",
+  "let": "ወ",
+  "forma_trabalho": "ወ",
+  "decide": "LET",
+  "motivo": "a impressão traz ወ no fim da palavra; nas mesmas páginas Dillmann imprime também ኀዋኅው em outros lugares, e ali as duas transcrições concordam",
+  "hc_ini": 111,
+  "hc_fim": 112,
+  "contexto_hacohen": "ለኵላ ፡ ምድር ። ወበህየ ፡ ርኢኩ ፡ ኀዋኅ⟦ው⟧ ፡ ሰማይ ፡ ፍቱሐተ ፡ በሰማይ ፡ ፫በበ፩እምኔሆሙ ፡ "
+ },
+ {
+  "id": "D16",
+  "cap": 35,
+  "verso_aprox": 1,
+  "pdf": 25,
+  "impresso": 19,
+  "recorte_pdf": [
+   [
+    25,
+    454.5,
+    700
+   ],
+   [
+    26,
+    70,
+    330
+   ]
+  ],
+  "classe": "ኀዋኅወ",
+  "hacohen": "ው",
+  "let": "ወ",
+  "forma_trabalho": "ወ",
+  "decide": "LET",
+  "motivo": "a impressão traz ወ no fim da palavra; nas mesmas páginas Dillmann imprime também ኀዋኅው em outros lugares, e ali as duas transcrições concordam",
+  "hc_ini": 58,
+  "hc_fim": 59,
+  "contexto_hacohen": "በአጽናፈ ፡ ምድር ፡ ወርኢኩ ፡ በህየ ፡ ፫ኀዋኅ⟦ው⟧ ፡ ርኋተ ፡ በከመ ፡ ርኢኩ ፡ በምሥራቅ ፡ "
+ },
+ {
+  "id": "D17",
+  "cap": 35,
+  "verso_aprox": 1,
+  "pdf": 25,
+  "impresso": 19,
+  "recorte_pdf": [
+   [
+    25,
+    454.5,
+    700
+   ],
+   [
+    26,
+    70,
+    330
+   ]
+  ],
+  "classe": "ርኅዋ-",
+  "hacohen": "ኋ",
+  "let": "ኅዋ",
+  "forma_trabalho": "ኅዋ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኅ seguido de ዋ, duas letras; HaCohen fundiu em ኋ",
+  "hc_ini": 63,
+  "hc_fim": 64,
+  "contexto_hacohen": "ምድር ፡ ወርኢኩ ፡ በህየ ፡ ፫ኀዋኅው ፡ ር⟦ኋ⟧ተ ፡ በከመ ፡ ርኢኩ ፡ በምሥራቅ ፡ በአምጣነ ፡ "
+ },
+ {
+  "id": "D18",
+  "cap": 36,
+  "verso_aprox": 1,
+  "pdf": 25,
+  "impresso": 19,
+  "recorte_pdf": [
+   [
+    25,
+    520.8,
+    578.0
+   ]
+  ],
+  "classe": "ኀዋኅወ",
+  "hacohen": "ው",
+  "let": "ወ",
+  "forma_trabalho": "ወ",
+  "decide": "LET",
+  "motivo": "a impressão traz ወ no fim da palavra; nas mesmas páginas Dillmann imprime também ኀዋኅው em outros lugares, e ali as duas transcrições concordam",
+  "hc_ini": 58,
+  "hc_fim": 59,
+  "contexto_hacohen": "በአጽናፈ ፡ ምድር ፡ ወበህየ ፡ ርኢኩ ፡ ፫ኀዋኅ⟦ው⟧ ፡ ሰማይ ፡ ርኋተ ፡ ወይወፅእ ፡ እምህየ ፡ "
+ },
+ {
+  "id": "D19",
+  "cap": 36,
+  "verso_aprox": 1,
+  "pdf": 25,
+  "impresso": 19,
+  "recorte_pdf": [
+   [
+    25,
+    520.8,
+    578.0
+   ]
+  ],
+  "classe": "ርኅዋ-",
+  "hacohen": "ኋ",
+  "let": "ኅዋ",
+  "forma_trabalho": "ኅዋ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኅ seguido de ዋ, duas letras; HaCohen fundiu em ኋ",
+  "hc_ini": 69,
+  "hc_fim": 70,
+  "contexto_hacohen": "ወበህየ ፡ ርኢኩ ፡ ፫ኀዋኅው ፡ ሰማይ ፡ ር⟦ኋ⟧ተ ፡ ወይወፅእ ፡ እምህየ ፡ አዜብ ፡ ወጠል ፡ "
+ },
+ {
+  "id": "D20",
+  "cap": 36,
+  "verso_aprox": 2,
+  "pdf": 25,
+  "impresso": 19,
+  "recorte_pdf": [
+   [
+    25,
+    554.5,
+    627.8
+   ]
+  ],
+  "classe": "ኀዋኅወ",
+  "hacohen": "ው",
+  "let": "ወ",
+  "forma_trabalho": "ወ",
+  "decide": "LET",
+  "motivo": "a impressão traz ወ no fim da palavra; nas mesmas páginas Dillmann imprime também ኀዋኅው em outros lugares, e ali as duas transcrições concordam",
+  "hc_ini": 173,
+  "hc_fim": 174,
+  "contexto_hacohen": "በአጽናፈ ፡ ሰማይ ፡ ወበህየ ፡ ርኢኩ ፡ ፫ኀዋኅ⟦ው⟧ ፡ ሰማይ ፡ ርኋተ ፡ መንገለ ፡ ጽባሕ ፡ "
+ },
+ {
+  "id": "D21",
+  "cap": 36,
+  "verso_aprox": 2,
+  "pdf": 25,
+  "impresso": 19,
+  "recorte_pdf": [
+   [
+    25,
+    554.5,
+    627.8
+   ]
+  ],
+  "classe": "ርኅዋ-",
+  "hacohen": "ኋ",
+  "let": "ኅዋ",
+  "forma_trabalho": "ኅዋ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኅ seguido de ዋ, duas letras; HaCohen fundiu em ኋ",
+  "hc_ini": 184,
+  "hc_fim": 185,
+  "contexto_hacohen": "ወበህየ ፡ ርኢኩ ፡ ፫ኀዋኅው ፡ ሰማይ ፡ ር⟦ኋ⟧ተ ፡ መንገለ ፡ ጽባሕ ፡ ወላዕሌሆሙ ፡ ኀዋኅው ፡ "
+ },
+ {
+  "id": "D22",
+  "cap": 37,
+  "verso_aprox": 1,
+  "pdf": 26,
+  "impresso": 20,
+  "recorte_pdf": [
+   [
+    26,
+    216.5,
+    272.8
+   ]
+  ],
+  "classe": "cabeçalho",
+  "hacohen": "",
+  "let": "ክፍል",
+  "forma_trabalho": "",
+  "decide": "HaCohen",
+  "motivo": "ክፍል é a palavra do cabeçalho de capítulo (ክፍል ፡ ፴፯ ።), que Dillmann imprime em todos os capítulos; não pertence ao versículo",
+  "hc_ini": 0,
+  "hc_fim": 0,
+  "contexto_hacohen": "⟦⟧ራእይ ፡ ዘርእየ ፡ ካልአ ፡ ራእየ ፡ ጥበብ ፡ "
+ },
+ {
+  "id": "D23",
+  "cap": 40,
+  "verso_aprox": 2,
+  "pdf": 28,
+  "impresso": 22,
+  "recorte_pdf": [
+   [
+    28,
+    287.8,
+    377.8
+   ]
+  ],
+  "classe": "única",
+  "hacohen": "እ",
+  "let": "",
+  "forma_trabalho": "እ",
+  "decide": "HaCohen",
+  "motivo": "a impressão traz እምእለ; a LET perdeu o እ",
+  "hc_ini": 162,
+  "hc_fim": 163,
+  "contexto_hacohen": "መናፍስት ፡ ርኢኢኩ ፡ ፬ገጸ ፡ ካልአ ፡ እም⟦እ⟧ለ ፡ ይቀውሙ ፡ ወአስማቲሆሙ ፡ አእመርኩ ፡ ዘአይድዐኒ ፡ "
+ },
+ {
+  "id": "D24",
+  "cap": 41,
+  "verso_aprox": 5,
+  "pdf": 29,
+  "impresso": 23,
+  "recorte_pdf": [
+   [
+    29,
+    368.5,
+    474.2
+   ]
+  ],
+  "classe": "ምሕዋር-",
+  "hacohen": "ኋ",
+  "let": "ሕዋ",
+  "forma_trabalho": "ሕዋ",
+  "decide": "LET",
+  "motivo": "a impressão traz ሕ seguido de ዋ, duas letras; HaCohen fundiu em ኋ",
+  "hc_ini": 711,
+  "hc_fim": 712,
+  "contexto_hacohen": "ስብሕ ፤ ወእፎ ፡ ይከብር ፡ ፩እምካልኡ ፡ ወም⟦ኋ⟧ሮሙ ፡ ብዑል ፡ ወኢየኀልፉ ፡ ምኋረ ፡ ወኢይዌስኩ ፡ "
+ },
+ {
+  "id": "D25",
+  "cap": 41,
+  "verso_aprox": 5,
+  "pdf": 29,
+  "impresso": 23,
+  "recorte_pdf": [
+   [
+    29,
+    368.5,
+    474.2
+   ]
+  ],
+  "classe": "ምሕዋር-",
+  "hacohen": "ኋ",
+  "let": "ሕዋ",
+  "forma_trabalho": "ሕዋ",
+  "decide": "LET",
+  "motivo": "a impressão traz ሕ seguido de ዋ, duas letras; HaCohen fundiu em ኋ",
+  "hc_ini": 733,
+  "hc_fim": 734,
+  "contexto_hacohen": "፩እምካልኡ ፡ ወምኋሮሙ ፡ ብዑል ፡ ወኢየኀልፉ ፡ ም⟦ኋ⟧ረ ፡ ወኢይዌስኩ ፡ ወኢየሐፅፁ ፡ እምኋረ ፡ ዚአሆሙ ፡ "
+ },
+ {
+  "id": "D26",
+  "cap": 41,
+  "verso_aprox": 5,
+  "pdf": 29,
+  "impresso": 23,
+  "recorte_pdf": [
+   [
+    29,
+    368.5,
+    474.2
+   ]
+  ],
+  "classe": "ምሕዋር-",
+  "hacohen": "ኋ",
+  "let": "ሕዋ",
+  "forma_trabalho": "ሕዋ",
+  "decide": "LET",
+  "motivo": "a impressão traz ሕ seguido de ዋ, duas letras; HaCohen fundiu em ኋ",
+  "hc_ini": 758,
+  "hc_fim": 759,
+  "contexto_hacohen": "ወኢየኀልፉ ፡ ምኋረ ፡ ወኢይዌስኩ ፡ ወኢየሐፅፁ ፡ እም⟦ኋ⟧ረ ፡ ዚአሆሙ ፡ ወሃይማኖቶሙ ፡ የዐቅቡ ፡ ፩ ፡ "
+ },
+ {
+  "id": "D27",
+  "cap": 41,
+  "verso_aprox": 7,
+  "pdf": 29,
+  "impresso": 23,
+  "recorte_pdf": [
+   [
+    29,
+    486.2,
+    576.5
+   ]
+  ],
+  "classe": "ምሕዋር-",
+  "hacohen": "ኋ",
+  "let": "ሕዋ",
+  "forma_trabalho": "ሕዋ",
+  "decide": "LET",
+  "motivo": "a impressão traz ሕ seguido de ዋ, duas letras; HaCohen fundiu em ኋ",
+  "hc_ini": 940,
+  "hc_fim": 941,
+  "contexto_hacohen": "ፍኖት ፡ ዘኅቡእ ፡ ወዘክሡት ፡ ዘወርኅ ፡ ወም⟦ኋ⟧ረ ፡ ፍኖቱ ፡ ይፌጽም ፡ በውእቱ ፡ መካን ፡ "
+ },
+ {
+  "id": "D28",
+  "cap": 45,
+  "verso_aprox": 2,
+  "pdf": 30,
+  "impresso": 24,
+  "recorte_pdf": [
+   [
+    30,
+    545.8,
+    620.5
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 68,
+  "hc_fim": 69,
+  "contexto_hacohen": "ለማኅደረ ፡ ቅዱሳን ፡ ወለእግዚአ ፡ መናፍስት ። ⟦እ⟧ሰማየ ፡ የዐርጉ ፡ ወኢምድረ ፡ ይበጽሑ ፡ ከመዝ ፡ "
+ },
+ {
+  "id": "D29",
+  "cap": 45,
+  "verso_aprox": 5,
+  "pdf": 31,
+  "impresso": 25,
+  "recorte_pdf": [
+   [
+    31,
+    153.0,
+    209.8
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 535,
+  "hc_fim": 536,
+  "contexto_hacohen": "ወእለ ፡ ይገብሩ ፡ ኀጢአተ ፡ ወጌጋየ ፡ ⟦እ⟧ይከይዱ ፡ ውስቴታ ። እስመ ፡ አነ ፡ ርኢክዎሙ ፡ "
+ },
+ {
+  "id": "D30",
+  "cap": 46,
+  "verso_aprox": 5,
+  "pdf": 31,
+  "impresso": 25,
+  "recorte_pdf": [
+   [
+    31,
+    490.5,
+    546.5
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 658,
+  "hc_fim": 659,
+  "contexto_hacohen": "ለነገሥት ፡ እመናብርቲሆሙ ፡ ወእመንግሥቶሙ ፡ እስመ ፡ ⟦እ⟧ያሌዕልዎ ፡ ወኢይሴብሕዎ ፡ ወኢይገንዩ ፡ እምአይቴ ፡ ተውህበት ፡ "
+ },
+ {
+  "id": "D31",
+  "cap": 50,
+  "verso_aprox": 4,
+  "pdf": 34,
+  "impresso": 28,
+  "recorte_pdf": [
+   [
+    34,
+    164.2,
+    221.0
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 381,
+  "hc_fim": 382,
+  "contexto_hacohen": "በኵነኔሁ ፡ ወበቅድመ ፡ ስብሐቲሁ ፡ ወዐመፃ ፡ ⟦እ⟧ትቀውም ፡ በኵነኔሁ ፡ ዘኢይኔስሕ ፡ በቅድሜሁ ፡ ይትሐጐል ። "
+ },
+ {
+  "id": "D32",
+  "cap": 52,
+  "verso_aprox": 2,
+  "pdf": 34,
+  "impresso": 28,
+  "recorte_pdf": [
+   [
+    34,
+    469.0,
+    559.5
+   ]
+  ],
+  "classe": "única",
+  "hacohen": "",
+  "let": "አ",
+  "forma_trabalho": "ወ",
+  "decide": "nenhuma das duas",
+  "motivo": "a impressão traz ወበህየ (ወ no fim da linha, PDF 34); HaCohen omitiu o ወ e a LET pôs አ. O aparato (PDF 130) confirma: 'V. 2. ab. B: በህየ sine ወ', isto é, só o códice B lê sem ወ",
+  "hc_ini": 115,
+  "hc_fim": 115,
+  "contexto_hacohen": "ነፋስ ፡ ወወሰዱኒ ፡ ውስተ ፡ ዐረብ ። ⟦⟧በህየ ፡ ርእያ ፡ አዕይንትየ ፡ ኅቡኣተ ፡ ሰማይ ፡ "
+ },
+ {
+  "id": "D33",
+  "cap": 52,
+  "verso_aprox": 8,
+  "pdf": 35,
+  "impresso": 29,
+  "recorte_pdf": [
+   [
+    35,
+    205.8,
+    262.2
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 895,
+  "hc_fim": 896,
+  "contexto_hacohen": "ለፀብእ ፡ ወኢልብስ ፡ ለድርዐ ፡ እንግድዓ ፡ ⟦እ⟧ይበቍዕ ፡ ብርት ፡ ወኢናዕክ ፡ ኢይበቍዕ ፡ ወኢይትኌለቍ ፡ "
+ },
+ {
+  "id": "D34",
+  "cap": 52,
+  "verso_aprox": 8,
+  "pdf": 35,
+  "impresso": 29,
+  "recorte_pdf": [
+   [
+    35,
+    205.8,
+    262.2
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 942,
+  "hc_fim": 943,
+  "contexto_hacohen": "ወኢናዕክ ፡ ኢይበቍዕ ፡ ወኢይትኌለቍ ፡ ወዐረር ፡ ⟦እ⟧ይትፈቀድ ። እሉ ፡ ኵሎሙ ፡ ይትከሐዱ ፡ ወይትኀጐሉ ፡ "
+ },
+ {
+  "id": "D35",
+  "cap": 60,
+  "verso_aprox": 19,
+  "pdf": 40,
+  "impresso": 34,
+  "recorte_pdf": [
+   [
+    40,
+    364.8,
+    453.0
+   ]
+  ],
+  "classe": "ምሕዋር-",
+  "hacohen": "ኋ",
+  "let": "ሕዋ",
+  "forma_trabalho": "ሕዋ",
+  "decide": "LET",
+  "motivo": "a impressão traz ሕ seguido de ዋ, duas letras; HaCohen fundiu em ኋ",
+  "hc_ini": 2467,
+  "hc_fim": 2468,
+  "contexto_hacohen": "መዝገብ ፡ ቦቱ ፡ ለባሕቲቱ ፡ እስመ ፡ ም⟦ኋ⟧ረ ፡ ዚአሁ ፡ በስብሐት ፡ ወበብርሃን ፡ ወበጽልመት ፡ "
+ },
+ {
+  "id": "D36",
+  "cap": 60,
+  "verso_aprox": 20,
+  "pdf": 40,
+  "impresso": 34,
+  "recorte_pdf": [
+   [
+    40,
+    431.5,
+    503.5
+   ]
+  ],
+  "classe": "ምሕዋር-",
+  "hacohen": "ኋ",
+  "let": "ሕዋ",
+  "forma_trabalho": "ሕዋ",
+  "decide": "LET",
+  "motivo": "a impressão traz ሕ seguido de ዋ, duas letras; HaCohen fundiu em ኋ",
+  "hc_ini": 2625,
+  "hc_fim": 2626,
+  "contexto_hacohen": "ውእቱ ፡ ምስለ ፡ መዛግብተ ፡ ዝናም ፡ ወም⟦ኋ⟧ረ ፡ ዚአሁ ፡ በክረምት ፡ ወበሐጋይ ፡ ወደመና ፡ "
+ },
+ {
+  "id": "D37",
+  "cap": 60,
+  "verso_aprox": 21,
+  "pdf": 40,
+  "impresso": 34,
+  "recorte_pdf": [
+   [
+    40,
+    482.2,
+    569.8
+   ]
+  ],
+  "classe": "-ኅዉ",
+  "hacohen": "ኍ",
+  "let": "ኅዉ",
+  "forma_trabalho": "ኅዉ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኅ seguido de ዉ; HaCohen fundiu em ኍ",
+  "hc_ini": 2763,
+  "hc_fim": 2764,
+  "contexto_hacohen": "መዝገበ ፡ ዚአሁ ፡ ይመጽኡ ፡ መላእክት ፡ ወያር⟦ኍ⟧ ፡ መዝገበ ፡ ወያወፅእዎ ፡ ወሶበ ፡ ይዘራእ ፡ "
+ },
+ {
+  "id": "D38",
+  "cap": 66,
+  "verso_aprox": 2,
+  "pdf": 46,
+  "impresso": 40,
+  "recorte_pdf": [
+   [
+    46,
+    181.5,
+    236.8
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 207,
+  "hc_fim": 208,
+  "contexto_hacohen": "መላእክተ ፡ እለ ፡ ይወፅኡ ፡ ከመ ፡ ⟦እ⟧ያንሥኡ ፡ እደወ ፡ ወይዕቀቡ ፡ እስመ ፡ እልክቱ ፡ "
+ },
+ {
+  "id": "D39",
+  "cap": 69,
+  "verso_aprox": 2,
+  "pdf": 48,
+  "impresso": 42,
+  "recorte_pdf": [
+   [
+    48,
+    182.8,
+    322.0
+   ]
+  ],
+  "classe": "nome",
+  "hacohen": "ዒ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢዜዜኤል, com ኢ; o aparato (PDF 135) registra as formas dos códices A, B, D, E para este nome",
+  "hc_ini": 392,
+  "hc_fim": 393,
+  "contexto_hacohen": "፲ወ፯ይተርኤል ፤ ፲ወ፰ቱማኤል ፤ ፲ወ፱ጠርኤል ፤ ፳ሩማኤል ፤ ፳ወ፩⟦ዒ⟧ዜዜኤል ። ወእሉ ፡ እሙንቱ ፡ አርእስተ ፡ መላእክቲሆሙ ፡ "
+ },
+ {
+  "id": "D40",
+  "cap": 69,
+  "verso_aprox": 20,
+  "pdf": 49,
+  "impresso": 43,
+  "recorte_pdf": [
+   [
+    49,
+    479.2,
+    533.2
+   ]
+  ],
+  "classe": "ምሕዋር-",
+  "hacohen": "ኋ",
+  "let": "ሕዋ",
+  "forma_trabalho": "ሕዋ",
+  "decide": "LET",
+  "motivo": "a impressão traz ሕ seguido de ዋ, duas letras; HaCohen fundiu em ኋ",
+  "hc_ini": 2345,
+  "hc_fim": 2346,
+  "contexto_hacohen": "መሐላ ፡ ፀሐይ ፡ ወወርኅ ፡ ይፌጽሙ ፡ ም⟦ኋ⟧ሮሙ ፡ ወኢየኀልፉ ፡ እምትእዛዞሙ ፡ እምዓለም ፡ ወእስከ ፡ "
+ },
+ {
+  "id": "D41",
+  "cap": 69,
+  "verso_aprox": 21,
+  "pdf": 49,
+  "impresso": 43,
+  "recorte_pdf": [
+   [
+    49,
+    512.8,
+    569.2
+   ]
+  ],
+  "classe": "ምሕዋር-",
+  "hacohen": "ኋ",
+  "let": "ሕዋ",
+  "forma_trabalho": "ሕዋ",
+  "decide": "LET",
+  "motivo": "a impressão traz ሕ seguido de ዋ, duas letras; HaCohen fundiu em ኋ",
+  "hc_ini": 2422,
+  "hc_fim": 2423,
+  "contexto_hacohen": "ወበውእቱ ፡ መሐላ ፡ ከዋክብት ፡ ይፌጽሙ ፡ ም⟦ኋ⟧ሮሙ ፡ ወአስማቲሆሙ ፡ ይጼውዕ ፡ ወያወሥእዎ ፡ እምዓለም ፡ "
+ },
+ {
+  "id": "D42",
+  "cap": 69,
+  "verso_aprox": 25,
+  "pdf": 50,
+  "impresso": 44,
+  "recorte_pdf": [
+   [
+    50,
+    147.8,
+    204.5
+   ]
+  ],
+  "classe": "ምሕዋር-",
+  "hacohen": "ኋ",
+  "let": "ሕዋ",
+  "forma_trabalho": "ሕዋ",
+  "decide": "LET",
+  "motivo": "a impressão traz ሕ seguido de ዋ, duas letras; HaCohen fundiu em ኋ",
+  "hc_ini": 2892,
+  "hc_fim": 2893,
+  "contexto_hacohen": "ወይትዐቀቡ ፡ ቦቱ ፡ ወፍናዊሆሙ ፡ ይትዐቀቡ ፡ ወም⟦ኋ⟧ራቲሆሙ ፡ ኢይማስን ። ወኮኖሙ ፡ ፍሥሐ ፡ ዐቢየ ፡ "
+ },
+ {
+  "id": "D43",
+  "cap": 71,
+  "verso_aprox": 7,
+  "pdf": 51,
+  "impresso": 45,
+  "recorte_pdf": [
+   [
+    51,
+    285.8,
+    340.2
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 768,
+  "hc_fim": 769,
+  "contexto_hacohen": "ወኦፍኒን ፡ እሉ ፡ እሙንቱ ፡ እለ ፡ ⟦እ⟧ይነውሙ ፡ ወየዐቅቡ ፡ መንበረ ፡ ስብሐተ ፡ ዚአሁ ። "
+ },
+ {
+  "id": "D44",
+  "cap": 71,
+  "verso_aprox": 16,
+  "pdf": 52,
+  "impresso": 46,
+  "recorte_pdf": [
+   [
+    52,
+    114.8,
+    187.5
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 1753,
+  "hc_fim": 1754,
+  "contexto_hacohen": "ዲበ ፡ ፍኖትከ ፡ እንዘ ፡ ጽድቅ ፡ ⟦እ⟧የኀድገከ ፡ ለዓለም ፡ ምስሌከ ፡ ይከውን ፡ ማኅደሮሙ ፡ "
+ },
+ {
+  "id": "D45",
+  "cap": 72,
+  "verso_aprox": 2,
+  "pdf": 52,
+  "impresso": 46,
+  "recorte_pdf": [
+   [
+    52,
+    381.2,
+    437.2
+   ]
+  ],
+  "classe": "ኀዋኅወ",
+  "hacohen": "ው",
+  "let": "ወ",
+  "forma_trabalho": "ወ",
+  "decide": "LET",
+  "motivo": "a impressão traz ወ no fim da palavra; nas mesmas páginas Dillmann imprime também ኀዋኅው em outros lugares, e ali as duas transcrições concordam",
+  "hc_ini": 353,
+  "hc_fim": 354,
+  "contexto_hacohen": "ዘብርሃናት ፡ ፀሐይ ፡ ብርሃን ፡ ሙፃኡ ፡ በኀዋኅ⟦ው⟧ ፡ ሰማይ ፡ እለ ፡ መንገለ ፡ ጽባሕ ፡ "
+ },
+ {
+  "id": "D46",
+  "cap": 72,
+  "verso_aprox": 2,
+  "pdf": 52,
+  "impresso": 46,
+  "recorte_pdf": [
+   [
+    52,
+    381.2,
+    437.2
+   ]
+  ],
+  "classe": "ኀዋኅወ",
+  "hacohen": "ው",
+  "let": "ወ",
+  "forma_trabalho": "ወ",
+  "decide": "LET",
+  "motivo": "a impressão traz ወ no fim da palavra; nas mesmas páginas Dillmann imprime também ኀዋኅው em outros lugares, e ali as duas transcrições concordam",
+  "hc_ini": 394,
+  "hc_fim": 395,
+  "contexto_hacohen": "እለ ፡ መንገለ ፡ ጽባሕ ፡ ወምዕራቢሁ ፡ በኀዋኅ⟦ው⟧ ፡ ሰማይ ፡ ዘምዕራብ ። ወርኢኩ ፡ ስሱ ፡ "
+ },
+ {
+  "id": "D47",
+  "cap": 72,
+  "verso_aprox": 3,
+  "pdf": 52,
+  "impresso": 46,
+  "recorte_pdf": [
+   [
+    52,
+    415.8,
+    537.8
+   ]
+  ],
+  "classe": "ኀዋኅወ",
+  "hacohen": "ው",
+  "let": "ወ",
+  "forma_trabalho": "ወ",
+  "decide": "LET",
+  "motivo": "a impressão traz ወ no fim da palavra; nas mesmas páginas Dillmann imprime também ኀዋኅው em outros lugares, e ali as duas transcrições concordam",
+  "hc_ini": 427,
+  "hc_fim": 428,
+  "contexto_hacohen": "ሰማይ ፡ ዘምዕራብ ። ወርኢኩ ፡ ስሱ ፡ ኀዋኅ⟦ው⟧ ፡ እለ ፡ እምኀበ ፡ ይወፅእ ፡ ፀሐይ ፡ "
+ },
+ {
+  "id": "D48",
+  "cap": 72,
+  "verso_aprox": 3,
+  "pdf": 52,
+  "impresso": 46,
+  "recorte_pdf": [
+   [
+    52,
+    415.8,
+    537.8
+   ]
+  ],
+  "classe": "ኀዋኅወ",
+  "hacohen": "ው",
+  "let": "ወ",
+  "forma_trabalho": "ወ",
+  "decide": "LET",
+  "motivo": "a impressão traz ወ no fim da palavra; nas mesmas páginas Dillmann imprime também ኀዋኅው em outros lugares, e ali as duas transcrições concordam",
+  "hc_ini": 465,
+  "hc_fim": 466,
+  "contexto_hacohen": "እምኀበ ፡ ይወፅእ ፡ ፀሐይ ፡ ወስሱ ፡ ኀዋኅ⟦ው⟧ ፡ ኀበ ፡ የዐርብ ፡ ፀሐይ ፡ ወወርኅ ፡ "
+ },
+ {
+  "id": "D49",
+  "cap": 72,
+  "verso_aprox": 7,
+  "pdf": 53,
+  "impresso": 47,
+  "recorte_pdf": [
+   [
+    53,
+    101.5,
+    174.0
+   ]
+  ],
+  "classe": "ርኅዋ-",
+  "hacohen": "ኋ",
+  "let": "ኅዋ",
+  "forma_trabalho": "ኅዋ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኅ seguido de ዋ, duas letras; HaCohen fundiu em ኋ",
+  "hc_ini": 1104,
+  "hc_fim": 1105,
+  "contexto_hacohen": "ባቲ ፡ ዐሥሩ ፡ ወክልኤ ፡ መሳክው ፡ ር⟦ኋ⟧ት ፡ ዘእምኔሆን ፡ ይወፅእ ፡ ላህብ ፡ ሶበ ፡ "
+ },
+ {
+  "id": "D50",
+  "cap": 72,
+  "verso_aprox": 33,
+  "pdf": 67,
+  "impresso": 61,
+  "recorte_pdf": [
+   [
+    67,
+    96.5,
+    135.5
+   ]
+  ],
+  "classe": "ምሕዋር-",
+  "hacohen": "ኋ",
+  "let": "ሕዋ",
+  "forma_trabalho": "ሕዋ",
+  "decide": "LET",
+  "motivo": "a impressão traz ሕ seguido de ዋ, duas letras; HaCohen fundiu em ኋ",
+  "hc_ini": 3889,
+  "hc_fim": 3890,
+  "contexto_hacohen": "ወለሌሊት ፡ ወኅጸራ ፡ ለዕለት ፡ ወለሌሊት ፡ በም⟦ኋ⟧ረ ፡ ፀሐይ ፡ ውእቱ ፡ ይትሌለይ ። በእንቲአሁ ፡ "
+ },
+ {
+  "id": "D51",
+  "cap": 72,
+  "verso_aprox": 34,
+  "pdf": 67,
+  "impresso": 61,
+  "recorte_pdf": [
+   [
+    67,
+    113.0,
+    168.5
+   ]
+  ],
+  "classe": "ምሕዋር-",
+  "hacohen": "ኋ",
+  "let": "ሕዋ",
+  "forma_trabalho": "ሕዋ",
+  "decide": "LET",
+  "motivo": "a impressão traz ሕ seguido de ዋ, duas letras; HaCohen fundiu em ኋ",
+  "hc_ini": 3931,
+  "hc_fim": 3932,
+  "contexto_hacohen": "ውእቱ ፡ ይትሌለይ ። በእንቲአሁ ፡ ይነውኅ ፡ ም⟦ኋ⟧ሪሁ ፡ ዕለት ፡ እምዕለት ፡ ወሌሊት ፡ እምሌሊት ፡ "
+ },
+ {
+  "id": "D52",
+  "cap": 72,
+  "verso_aprox": 35,
+  "pdf": 67,
+  "impresso": 61,
+  "recorte_pdf": [
+   [
+    67,
+    146.2,
+    218.8
+   ]
+  ],
+  "classe": "ምሕዋር-",
+  "hacohen": "ኋ",
+  "let": "ሕዋ",
+  "forma_trabalho": "ሕዋ",
+  "decide": "LET",
+  "motivo": "a impressão traz ሕ seguido de ዋ, duas letras; HaCohen fundiu em ኋ",
+  "hc_ini": 3990,
+  "hc_fim": 3991,
+  "contexto_hacohen": "እምሌሊት ፡ ይቀርብ ። ወዝውእቱ ፡ ትእዛዙ ፡ ወም⟦ኋ⟧ሩ ፡ ለፀሐይ ፡ ወምግባኡ ፡ ሶበ ፡ ይገብእ ፡ "
+ },
+ {
+  "id": "D53",
+  "cap": 74,
+  "verso_aprox": 1,
+  "pdf": 68,
+  "impresso": 62,
+  "recorte_pdf": [
+   [
+    68,
+    114.5,
+    170.8
+   ]
+  ],
+  "classe": "ምሕዋር-",
+  "hacohen": "ኋ",
+  "let": "ሕዋ",
+  "forma_trabalho": "ሕዋ",
+  "decide": "LET",
+  "motivo": "a impressão traz ሕ seguido de ዋ, duas letras; HaCohen fundiu em ኋ",
+  "hc_ini": 8,
+  "hc_fim": 9,
+  "contexto_hacohen": "ወካልአ ፡ ም⟦ኋ⟧ረ ፡ ወትእዛዘ ፡ ርኢኩ ፡ ሎቱ ፡ እንተ ፡ "
+ },
+ {
+  "id": "D54",
+  "cap": 74,
+  "verso_aprox": 1,
+  "pdf": 68,
+  "impresso": 62,
+  "recorte_pdf": [
+   [
+    68,
+    114.5,
+    170.8
+   ]
+  ],
+  "classe": "ምሕዋር-",
+  "hacohen": "ኋ",
+  "let": "ሕዋ",
+  "forma_trabalho": "ሕዋ",
+  "decide": "LET",
+  "motivo": "a impressão traz ሕ seguido de ዋ, duas letras; HaCohen fundiu em ኋ",
+  "hc_ini": 60,
+  "hc_fim": 61,
+  "contexto_hacohen": "እንተ ፡ በውእቱ ፡ ትእዛዝ ፡ ይገብር ፡ ም⟦ኋ⟧ሮ ፡ ዘአውራኅ ። ወኵሎ ፡ አርአየኒ ፡ ኡርኤል ፡ "
+ },
+ {
+  "id": "D55",
+  "cap": 74,
+  "verso_aprox": 4,
+  "pdf": 68,
+  "impresso": 62,
+  "recorte_pdf": [
+   [
+    68,
+    231.0,
+    287.0
+   ]
+  ],
+  "classe": "ምሕዋር-",
+  "hacohen": "ኋ",
+  "let": "ሕዋ",
+  "forma_trabalho": "ሕዋ",
+  "decide": "LET",
+  "motivo": "a impressão traz ሕ seguido de ዋ, duas letras; HaCohen fundiu em ኋ",
+  "hc_ini": 361,
+  "hc_fim": 362,
+  "contexto_hacohen": "ምዕራባተ ፡ ወበአውራኅ ፡ እሙራት ፡ የሐውር ፡ ም⟦ኋ⟧ሪሁ ፡ ፩፩ ። ወበ፪ወርኅ ፡ የዐርብ ፡ ምስለ ፡ "
+ },
+ {
+  "id": "D56",
+  "cap": 74,
+  "verso_aprox": 7,
+  "pdf": 68,
+  "impresso": 62,
+  "recorte_pdf": [
+   [
+    68,
+    348.8,
+    436.8
+   ]
+  ],
+  "classe": "única",
+  "hacohen": "መ",
+  "let": "ምአ",
+  "forma_trabalho": "መ",
+  "decide": "HaCohen",
+  "motivo": "a impressão traz መዋዕለ; a forma da LET (ም አዋዕለ, com espaço) é erro de digitação",
+  "hc_ini": 715,
+  "hc_fim": 716,
+  "contexto_hacohen": "ኃምስት ፡ ወካዕበ ፡ ይገብእ ፡ ሰብዐ ፡ ⟦መ⟧ዋዕለ ፡ በኆኅት ፡ ራብዕ ፡ ወይፌጽም ፡ ኵሎ ፡ "
+ },
+ {
+  "id": "D57",
+  "cap": 75,
+  "verso_aprox": 1,
+  "pdf": 69,
+  "impresso": 63,
+  "recorte_pdf": [
+   [
+    69,
+    285.5,
+    374.0
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 158,
+  "hc_fim": 159,
+  "contexto_hacohen": "ወእሉ ፡ ይትቀነዩ ፡ ፬መዋዕለ ፡ እለ ፡ ⟦እ⟧ይትሐሰቡ ፡ በሐሳበ ፡ ዓመት ። ወበእንቲአሆሙ ፡ ይጌግዩ ፡ "
+ },
+ {
+  "id": "D58",
+  "cap": 75,
+  "verso_aprox": 4,
+  "pdf": 69,
+  "impresso": 63,
+  "recorte_pdf": [
+   [
+    69,
+    535.2,
+    606.8
+   ]
+  ],
+  "classe": "ኀዋኅወ",
+  "hacohen": "ው",
+  "let": "ወ",
+  "forma_trabalho": "ወ",
+  "decide": "LET",
+  "motivo": "a impressão traz ወ no fim da palavra; nas mesmas páginas Dillmann imprime também ኀዋኅው em outros lugares, e ali as duas transcrições concordam",
+  "hc_ini": 654,
+  "hc_fim": 655,
+  "contexto_hacohen": "በኵሎሙ ፡ ሰረገላተ ፡ ሰማይ ። ከመዝ ፡ ፲ወ፪ኀዋኅ⟦ው⟧ ፡ ርኋተ ፡ አርአየኒ ፡ ኡርኤል ፡ በክበበ ፡ "
+ },
+ {
+  "id": "D59",
+  "cap": 75,
+  "verso_aprox": 4,
+  "pdf": 69,
+  "impresso": 63,
+  "recorte_pdf": [
+   [
+    69,
+    535.2,
+    606.8
+   ]
+  ],
+  "classe": "ርኅዋ-",
+  "hacohen": "ኋ",
+  "let": "ኅዋ",
+  "forma_trabalho": "ኅዋ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኅ seguido de ዋ, duas letras; HaCohen fundiu em ኋ",
+  "hc_ini": 659,
+  "hc_fim": 660,
+  "contexto_hacohen": "ሰረገላተ ፡ ሰማይ ። ከመዝ ፡ ፲ወ፪ኀዋኅው ፡ ር⟦ኋ⟧ተ ፡ አርአየኒ ፡ ኡርኤል ፡ በክበበ ፡ ሰረገላት ፡ "
+ },
+ {
+  "id": "D60",
+  "cap": 75,
+  "verso_aprox": 5,
+  "pdf": 69,
+  "impresso": 63,
+  "recorte_pdf": [
+   [
+    69,
+    585.2,
+    641.0
+   ]
+  ],
+  "classe": "ርኅዋ-",
+  "hacohen": "ኋ",
+  "let": "ኅዋ",
+  "forma_trabalho": "ኅዋ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኅ seguido de ዋ, duas letras; HaCohen fundiu em ኋ",
+  "hc_ini": 857,
+  "hc_fim": 858,
+  "contexto_hacohen": "ጠል ፡ ሶበ ፡ ይትረኀዉ ፡ በአዝማን ፡ ር⟦ኋ⟧ተ ፡ በሰማያት ፡ ዲበ ፡ አጽናፍ ። ፲ወ፪ኀዋኅው ፡ "
+ },
+ {
+  "id": "D61",
+  "cap": 75,
+  "verso_aprox": 6,
+  "pdf": 69,
+  "impresso": 63,
+  "recorte_pdf": [
+   [
+    69,
+    618.8,
+    700
+   ],
+   [
+    70,
+    70,
+    138.8
+   ]
+  ],
+  "classe": "ኀዋኅወ",
+  "hacohen": "ው",
+  "let": "ወ",
+  "forma_trabalho": "ወ",
+  "decide": "LET",
+  "motivo": "a impressão traz ወ no fim da palavra; nas mesmas páginas Dillmann imprime também ኀዋኅው em outros lugares, e ali as duas transcrições concordam",
+  "hc_ini": 888,
+  "hc_fim": 889,
+  "contexto_hacohen": "ርኋተ ፡ በሰማያት ፡ ዲበ ፡ አጽናፍ ። ፲ወ፪ኀዋኅ⟦ው⟧ ፡ ርኢኩ ፡ በሰማይ ፡ በአጽናፈ ፡ ምድር ፡ "
+ },
+ {
+  "id": "D62",
+  "cap": 75,
+  "verso_aprox": 7,
+  "pdf": 70,
+  "impresso": 64,
+  "recorte_pdf": [
+   [
+    70,
+    115.5,
+    204.8
+   ]
+  ],
+  "classe": "ርኅዋ-",
+  "hacohen": "ኋ",
+  "let": "ኅዋ",
+  "forma_trabalho": "ኅዋ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኅ seguido de ዋ, duas letras; HaCohen fundiu em ኋ",
+  "hc_ini": 1016,
+  "hc_fim": 1017,
+  "contexto_hacohen": "ምሥራቅ ፡ ወእምነ ፡ ምዕራብ ። ወመሳክው ፡ ር⟦ኋ⟧ት ፡ ብዙኃት ፡ እምፀጋሙ ፡ ወእምየማኑ ፡ ወአሐቲ ፡ "
+ },
+ {
+  "id": "D63",
+  "cap": 76,
+  "verso_aprox": 1,
+  "pdf": 70,
+  "impresso": 64,
+  "recorte_pdf": [
+   [
+    70,
+    298.0,
+    353.8
+   ]
+  ],
+  "classe": "ኀዋኅወ",
+  "hacohen": "ው",
+  "let": "ወ",
+  "forma_trabalho": "ወ",
+  "decide": "LET",
+  "motivo": "a impressão traz ወ no fim da palavra; nas mesmas páginas Dillmann imprime também ኀዋኅው em outros lugares, e ali as duas transcrições concordam",
+  "hc_ini": 27,
+  "hc_fim": 28,
+  "contexto_hacohen": "ወበአጽናፈ ፡ ምድር ፡ ርኢኩ ፡ ፲ወ፪ኀዋኅ⟦ው⟧ ፡ ርኋተ ፡ ለኵሎሙ ፡ ነፋሳት ፡ እለ ፡ "
+ },
+ {
+  "id": "D64",
+  "cap": 76,
+  "verso_aprox": 1,
+  "pdf": 70,
+  "impresso": 64,
+  "recorte_pdf": [
+   [
+    70,
+    298.0,
+    353.8
+   ]
+  ],
+  "classe": "ርኅዋ-",
+  "hacohen": "ኋ",
+  "let": "ኅዋ",
+  "forma_trabalho": "ኅዋ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኅ seguido de ዋ, duas letras; HaCohen fundiu em ኋ",
+  "hc_ini": 32,
+  "hc_fim": 33,
+  "contexto_hacohen": "ወበአጽናፈ ፡ ምድር ፡ ርኢኩ ፡ ፲ወ፪ኀዋኅው ፡ ር⟦ኋ⟧ተ ፡ ለኵሎሙ ፡ ነፋሳት ፡ እለ ፡ እምኔሆሙ ፡ "
+ },
+ {
+  "id": "D65",
+  "cap": 76,
+  "verso_aprox": 2,
+  "pdf": 70,
+  "impresso": 64,
+  "recorte_pdf": [
+   [
+    70,
+    331.8,
+    386.2
+   ]
+  ],
+  "classe": "ርኅዋ-",
+  "hacohen": "ኋ",
+  "let": "ኅዋ",
+  "forma_trabalho": "ኅዋ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኅ seguido de ዋ, duas letras; HaCohen fundiu em ኋ",
+  "hc_ini": 107,
+  "hc_fim": 108,
+  "contexto_hacohen": "ወይነፍሱ ፡ ዲበ ፡ ምድር ። ፫እምኔሆሙ ፡ ር⟦ኋ⟧ት ፡ በገጸ ፡ ሰማይ ፡ ወ፫በምዕራብ ፡ ወ፫በየማነ ፡ "
+ },
+ {
+  "id": "D66",
+  "cap": 76,
+  "verso_aprox": 14,
+  "pdf": 71,
+  "impresso": 65,
+  "recorte_pdf": [
+   [
+    71,
+    353.8,
+    700
+   ],
+   [
+    72,
+    70,
+    330
+   ]
+  ],
+  "classe": "ኀዋኅወ",
+  "hacohen": "ው",
+  "let": "ወ",
+  "forma_trabalho": "ወ",
+  "decide": "LET",
+  "motivo": "a impressão traz ወ no fim da palavra; nas mesmas páginas Dillmann imprime também ኀዋኅው em outros lugares, e ali as duas transcrições concordam",
+  "hc_ini": 1613,
+  "hc_fim": 1614,
+  "contexto_hacohen": "ዋዕይ ፡ ወሐጕል ። ወተፈጸማ ፡ ፲ወ፪ኀዋኅው ፡ ዘ፬ኀዋኅ⟦ው⟧ ፡ ሰማይ ፡ ወኩሎ ፡ ትእዛዞሙ ፡ ወኵሎ ፡ "
+ },
+ {
+  "id": "D67",
+  "cap": 78,
+  "verso_aprox": 5,
+  "pdf": 72,
+  "impresso": 66,
+  "recorte_pdf": [
+   [
+    72,
+    285.2,
+    357.2
+   ]
+  ],
+  "classe": "ኀዋኅወ",
+  "hacohen": "ው",
+  "let": "ወ",
+  "forma_trabalho": "ወ",
+  "decide": "LET",
+  "motivo": "a impressão traz ወ no fim da palavra; nas mesmas páginas Dillmann imprime também ኀዋኅው em outros lugares, e ali as duas transcrições concordam",
+  "hc_ini": 316,
+  "hc_fim": 317,
+  "contexto_hacohen": "ፀሐይ ። ወየዐርቡ ፡ ወይበውኡ ፡ ውስተ ፡ ኀዋኅ⟦ው⟧ ፡ ምዕራብ ፡ ወየዐውዱ ፡ እንተ ፡ መስዕ ፡ "
+ },
+ {
+  "id": "D68",
+  "cap": 78,
+  "verso_aprox": 5,
+  "pdf": 72,
+  "impresso": 66,
+  "recorte_pdf": [
+   [
+    72,
+    285.2,
+    357.2
+   ]
+  ],
+  "classe": "ኀዋኅወ",
+  "hacohen": "ው",
+  "let": "ወ",
+  "forma_trabalho": "ወ",
+  "decide": "LET",
+  "motivo": "a impressão traz ወ no fim da palavra; nas mesmas páginas Dillmann imprime também ኀዋኅው em outros lugares, e ali as duas transcrições concordam",
+  "hc_ini": 357,
+  "hc_fim": 358,
+  "contexto_hacohen": "ወየዐውዱ ፡ እንተ ፡ መስዕ ፡ ወእንተ ፡ ኀዋኅ⟦ው⟧ ፡ ምሥራቅ ፡ ይወጽኡ ፡ ዲበ ፡ ገጸ ፡ "
+ },
+ {
+  "id": "D69",
+  "cap": 78,
+  "verso_aprox": 7,
+  "pdf": 72,
+  "impresso": 66,
+  "recorte_pdf": [
+   [
+    72,
+    368.0,
+    441.2
+   ]
+  ],
+  "classe": "única",
+  "hacohen": "ወ",
+  "let": "ውአ",
+  "forma_trabalho": "ወ",
+  "decide": "HaCohen",
+  "motivo": "a impressão traz ወይከውን; a LET tem ውአይከውን",
+  "hc_ini": 602,
+  "hc_fim": 603,
+  "contexto_hacohen": "ለትእምርተ ፡ ዓመት ፡ ወይከውን ፡ ፫ትኅምስተ ፡ ⟦ወ⟧ይከውን ፡ ወርኅ ፡ በመንፈቀ ፡ ሳብዕት ፡ እድ ። "
+ },
+ {
+  "id": "D70",
+  "cap": 80,
+  "verso_aprox": 1,
+  "pdf": 74,
+  "impresso": 68,
+  "recorte_pdf": [
+   [
+    74,
+    79.8,
+    171.5
+   ]
+  ],
+  "classe": "ህ/ሕ",
+  "hacohen": "ሕ",
+  "let": "ህ",
+  "forma_trabalho": "ህ",
+  "decide": "LET",
+  "motivo": "a impressão traz letra da série ሀ; HaCohen pôs ሕ. Em 89:39 a mesma linha impressa tem ይመርሕዎሙ com ሕ e, logo adiante, ወመርህዎሙ com ህ",
+  "hc_ini": 122,
+  "hc_fim": 123,
+  "contexto_hacohen": "ፀሐይ ፡ ወለዝ ፡ ወርኅ ፡ ወለእለ ፡ ይመር⟦ሕ⟧ዎሙ ፡ ለከዋክብተ ፡ ሰማይ ፡ ወለኵሎሙ ፡ እለ ፡ "
+ },
+ {
+  "id": "D71",
+  "cap": 82,
+  "verso_aprox": 4,
+  "pdf": 75,
+  "impresso": 69,
+  "recorte_pdf": [
+   [
+    75,
+    504.0,
+    644.2
+   ]
+  ],
+  "classe": "ህ/ሕ",
+  "hacohen": "ሕ",
+  "let": "ህ",
+  "forma_trabalho": "ህ",
+  "decide": "LET",
+  "motivo": "a impressão traz letra da série ሀ; HaCohen pôs ሕ. Em 89:39 a mesma linha impressa tem ይመርሕዎሙ com ሕ e, logo adiante, ወመርህዎሙ com ህ",
+  "hc_ini": 644,
+  "hc_fim": 645,
+  "contexto_hacohen": "ማእከለ ፡ ፬ክፍለ ፡ ዓመት ፡ እለ ፡ ይመር⟦ሕ⟧ዎሙ ፡ ወምስሌሆሙ ፡ ይበውኡ ፡ ፬መዋዕለ ። በእንቲአሆሙ ፡ "
+ },
+ {
+  "id": "D72",
+  "cap": 82,
+  "verso_aprox": 5,
+  "pdf": 75,
+  "impresso": 69,
+  "recorte_pdf": [
+   [
+    75,
+    621.2,
+    700
+   ],
+   [
+    76,
+    70,
+    124.8
+   ]
+  ],
+  "classe": "única",
+  "hacohen": "ኵ",
+  "let": "ክዉ",
+  "forma_trabalho": "ኵ",
+  "decide": "HaCohen",
+  "motivo": "a impressão traz ኵሉ no alto do PDF 76; a LET tem ክዉሉ",
+  "hc_ini": 715,
+  "hc_fim": 716,
+  "contexto_hacohen": "ይጌግዩ ፡ ሰብእ ፡ ወኢየሐስብዎሙ ፡ በሐሳበ ፡ ⟦ኵ⟧ሉ ፡ ዓለም ፡ እስመ ፡ ይጌግይዎሙ ፡ ወኢየአምርዎሙ ፡ "
+ },
+ {
+  "id": "D73",
+  "cap": 82,
+  "verso_aprox": 10,
+  "pdf": 76,
+  "impresso": 70,
+  "recorte_pdf": [
+   [
+    76,
+    303.5,
+    375.8
+   ]
+  ],
+  "classe": "ህ/ሕ",
+  "hacohen": "ሕ",
+  "let": "ህ",
+  "forma_trabalho": "ህ",
+  "decide": "LET",
+  "motivo": "a impressão traz letra da série ሀ; HaCohen pôs ሕ. Em 89:39 a mesma linha impressa tem ይመርሕዎሙ com ሕ e, logo adiante, ወመርህዎሙ com ህ",
+  "hc_ini": 1298,
+  "hc_fim": 1299,
+  "contexto_hacohen": "ወበአውራኂሆሙ ። ወእሉ ፡ አስማቲሆሙ ፡ ለእለ ፡ ይመር⟦ሕ⟧ዎሙ ፡ ለእለ ፡ የዐቅብ ፡ ወይበውኡ ፡ በአዝማነ ፡ "
+ },
+ {
+  "id": "D74",
+  "cap": 82,
+  "verso_aprox": 14,
+  "pdf": 76,
+  "impresso": 70,
+  "recorte_pdf": [
+   [
+    76,
+    504.5,
+    611.2
+   ]
+  ],
+  "classe": "ህ/ሕ",
+  "hacohen": "ሕ",
+  "let": "ህ",
+  "forma_trabalho": "ህ",
+  "decide": "LET",
+  "motivo": "a impressão traz letra da série ሀ; HaCohen pôs ሕ. Em 89:39 a mesma linha impressa tem ይመርሕዎሙ com ሕ e, logo adiante, ወመርህዎሙ com ህ",
+  "hc_ini": 1811,
+  "hc_fim": 1812,
+  "contexto_hacohen": "ወሜልኤየል ፡ ወናሬል ። ወአስማቲሆሙ ፡ ለእለ ፡ ይመር⟦ሕ⟧ዎሙ ፡ አድናርኤል ፡ ወኢየሱሳኤል ፡ ወኢይሉሚኤል ፡ እሉ ፡ "
+ },
+ {
+  "id": "D75",
+  "cap": 82,
+  "verso_aprox": 18,
+  "pdf": 77,
+  "impresso": 71,
+  "recorte_pdf": [
+   [
+    77,
+    209.8,
+    265.0
+   ]
+  ],
+  "classe": "única",
+  "hacohen": "ዕ",
+  "let": "ዐ",
+  "forma_trabalho": "ዕ",
+  "decide": "dúvida: fica HaCohen",
+  "motivo": "a letra antes de ለት, ampliada, não ficou segura entre ዕ e ዐ; o aparato (PDF 141-142) não traz lema para ela; o Lexicon de Dillmann (PDF 499-502, cols. 949-956, início da letra ዐ) não registra ዕለት nem ዐለት nessas colunas",
+  "hc_ini": 2518,
+  "hc_fim": 2519,
+  "contexto_hacohen": "ብሩሐ ፡ ወኵሉ ፡ መዋዕለ ፡ ብርሃኑ ፡ ፺ወ፩⟦ዕ⟧ለት ። ወእሉ ፡ ትእምርተ ፡ መዋዕ ፡ በዲበ ፡ "
+ },
+ {
+  "id": "D76",
+  "cap": 86,
+  "verso_aprox": 5,
+  "pdf": 80,
+  "impresso": 74,
+  "recorte_pdf": [
+   [
+    80,
+    382.0,
+    456.0
+   ]
+  ],
+  "classe": "ህ/ሕ",
+  "hacohen": "ሕ",
+  "let": "ህ",
+  "forma_trabalho": "ህ",
+  "decide": "LET",
+  "motivo": "a impressão traz letra da série ሀ; HaCohen pôs ሕ. Em 89:39 a mesma linha impressa tem ይመርሕዎሙ com ሕ e, logo adiante, ወመርህዎሙ com ህ",
+  "hc_ini": 559,
+  "hc_fim": 560,
+  "contexto_hacohen": "ወአግማለ ፡ ወአዕዱገ ። ወኵሎሙ ፡ አልህምት ፡ ፈር⟦ሕ⟧ዎሙ ፡ ወደንገፅ ፡ እምኔሆሙ ፡ ወአኀዙ ፡ እንዘ ፡ "
+ },
+ {
+  "id": "D77",
+  "cap": 89,
+  "verso_aprox": 3,
+  "pdf": 81,
+  "impresso": 75,
+  "recorte_pdf": [
+   [
+    81,
+    436.8,
+    508.8
+   ]
+  ],
+  "classe": "-ኅዉ",
+  "hacohen": "ኍ",
+  "let": "ኅዉ",
+  "forma_trabalho": "ኅዉ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኅ seguido de ዉ; HaCohen fundiu em ኍ",
+  "hc_ini": 334,
+  "hc_fim": 335,
+  "contexto_hacohen": "ወርኢኩ ፡ ካዕበ ፡ ወነዋ ፡ አንቅዕታት ፡ ተር⟦ኍ⟧ ፡ ዲበ ፡ ምድር ፡ በውእቱ ፡ ዐጸድ ፡ "
+ },
+ {
+  "id": "D78",
+  "cap": 89,
+  "verso_aprox": 15,
+  "pdf": 82,
+  "impresso": 76,
+  "recorte_pdf": [
+   [
+    82,
+    519.2,
+    611.2
+   ]
+  ],
+  "classe": "ህ/ሕ",
+  "hacohen": "ሕ",
+  "let": "ህ",
+  "forma_trabalho": "ህ",
+  "decide": "LET",
+  "motivo": "a impressão traz letra da série ሀ; HaCohen pôs ሕ. Em 89:39 a mesma linha impressa tem ይመርሕዎሙ com ሕ e, logo adiante, ወመርህዎሙ com ህ",
+  "hc_ini": 2014,
+  "hc_fim": 2015,
+  "contexto_hacohen": "ዘአባግዕ ። ወወጠኑ ፡ አዝእብት ፡ እንዘ ፡ ይፈር⟦ሕ⟧ዎሙ ፡ ወአጥወቅዎሙ ፡ እስከ ፡ ያሐልቁ ፡ ደቂቆሙ ፡ "
+ },
+ {
+  "id": "D79",
+  "cap": 89,
+  "verso_aprox": 39,
+  "pdf": 84,
+  "impresso": 78,
+  "recorte_pdf": [
+   [
+    84,
+    608.5,
+    700
+   ],
+   [
+    85,
+    70,
+    126.2
+   ]
+  ],
+  "classe": "ህ/ሕ",
+  "hacohen": "ሕ",
+  "let": "ህ",
+  "forma_trabalho": "ህ",
+  "decide": "LET",
+  "motivo": "a impressão traz letra da série ሀ; HaCohen pôs ሕ. Em 89:39 a mesma linha impressa tem ይመርሕዎሙ com ሕ e, logo adiante, ወመርህዎሙ com ህ",
+  "hc_ini": 5178,
+  "hc_fim": 5179,
+  "contexto_hacohen": "ይመርሕዎሙ ፡ ተክሎሙ ፡ ለእለ ፡ ሰከብ ፡ ወመር⟦ሕ⟧ዎሙ ። ወርኢኩ ፡ አባግዕ ፡ እስከ ፡ ይበውኡ ፡ "
+ },
+ {
+  "id": "D80",
+  "cap": 89,
+  "verso_aprox": 67,
+  "pdf": 87,
+  "impresso": 81,
+  "recorte_pdf": [
+   [
+    87,
+    376.5,
+    449.2
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 8884,
+  "hc_fim": 8885,
+  "contexto_hacohen": "ውእቱ ፡ ቤት ፡ ዘአባግዕ ፡ ወእምኔሁ ፡ ⟦እ⟧ክህልኩ ፡ ርእዮቶሙ ፡ ለእልኩ ፡ አባግዕ ፡ ለእመ ፡ "
+ },
+ {
+  "id": "D81",
+  "cap": 90,
+  "verso_aprox": 2,
+  "pdf": 90,
+  "impresso": 84,
+  "recorte_pdf": [
+   [
+    90,
+    441.5,
+    532.2
+   ]
+  ],
+  "classe": "ህ/ሕ",
+  "hacohen": "ሕ",
+  "let": "ህ",
+  "forma_trabalho": "ህ",
+  "decide": "LET",
+  "motivo": "a impressão traz letra da série ሀ; HaCohen pôs ሕ. Em 89:39 a mesma linha impressa tem ይመርሕዎሙ com ሕ e, logo adiante, ወመርህዎሙ com ህ",
+  "hc_ini": 243,
+  "hc_fim": 244,
+  "contexto_hacohen": "ወአውስት ፡ ወሆባይ ፡ ወቋዓት ፡ ወአንስርት ፡ ይመር⟦ሕ⟧ዎሙ ፡ ለኵሎሙ ፡ አዕዋፍ ፡ ወአኀዙ ፡ ይብልዕዎሙ ፡ "
+ },
+ {
+  "id": "D82",
+  "cap": 90,
+  "verso_aprox": 26,
+  "pdf": 92,
+  "impresso": 86,
+  "recorte_pdf": [
+   [
+    92,
+    525.5,
+    633.2
+   ]
+  ],
+  "classe": "ኀዋኅወ",
+  "hacohen": "ው",
+  "let": "ወ",
+  "forma_trabalho": "ወ",
+  "decide": "LET",
+  "motivo": "a impressão traz ወ no fim da palavra; nas mesmas páginas Dillmann imprime também ኀዋኅው em outros lugares, e ali as duas transcrições concordam",
+  "hc_ini": 3186,
+  "hc_fim": 3187,
+  "contexto_hacohen": "ወርኢኩ ፡ በውእቱ ፡ ጊዜ ፡ ከመ ፡ ተርኅ⟦ው⟧ ፡ ፩ማዕምቅ ፡ ከማሁ ፡ በማእከለ ፡ ምድር ፡ "
+ },
+ {
+  "id": "D83",
+  "cap": 92,
+  "verso_aprox": 2,
+  "pdf": 96,
+  "impresso": 90,
+  "recorte_pdf": [
+   [
+    96,
+    166.5,
+    205.5
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 160,
+  "hc_fim": 161,
+  "contexto_hacohen": "እለ ፡ ይገብሩ ፡ ርትዐ ፡ ወሰላመ ። ⟦እ⟧ትኅዝን ፡ መንፈስክሙ ፡ በአዝማን ፡ እስመ ፡ መዋዕለ ፡ "
+ },
+ {
+  "id": "D84",
+  "cap": 92,
+  "verso_aprox": 3,
+  "pdf": 96,
+  "impresso": 90,
+  "recorte_pdf": [
+   [
+    96,
+    182.8,
+    239.0
+   ]
+  ],
+  "classe": "ምሕዋር-",
+  "hacohen": "ኋ",
+  "let": "ሕዋ",
+  "forma_trabalho": "ሕዋ",
+  "decide": "LET",
+  "motivo": "a impressão traz ሕ seguido de ዋ, duas letras; HaCohen fundiu em ኋ",
+  "hc_ini": 288,
+  "hc_fim": 289,
+  "contexto_hacohen": "በፍኖተ ፡ ጽድቅ ፡ ወኵሉ ፡ ፍኖቱ ፡ ወም⟦ኋ⟧ሪሁ ፡ ዘበኂሩት ፡ ወበሣህል ፡ ዘለዓለም ። ይሠሀሎ ፡ "
+ },
+ {
+  "id": "D85",
+  "cap": 94,
+  "verso_aprox": 3,
+  "pdf": 97,
+  "impresso": 91,
+  "recorte_pdf": [
+   [
+    97,
+    502.2,
+    558.2
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 289,
+  "hc_fim": 290,
+  "contexto_hacohen": "ሞት ፡ ወኢትቅረብ ፡ ኀቤሆሙ ፡ ከመ ፡ ⟦እ⟧ትትሐጐሉ ። አላ ፡ ፍቅዱ ፡ ወኅረዩ ፡ ለክሙ ፡ "
+ },
+ {
+  "id": "D86",
+  "cap": 98,
+  "verso_aprox": 9,
+  "pdf": 102,
+  "impresso": 96,
+  "recorte_pdf": [
+   [
+    102,
+    586.0,
+    642.2
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 992,
+  "hc_fim": 993,
+  "contexto_hacohen": "እስመ ፡ ትትሐጐሉ ፡ በእበድክሙ ፡ ወለጠቢባን ፡ ⟦እ⟧ትሰምዕዎሙ ፡ ወሠናይ ፡ ኢይረክበክሙ ። ወይእ ፡ ዜኒ ፡ "
+ },
+ {
+  "id": "D87",
+  "cap": 99,
+  "verso_aprox": 7,
+  "pdf": 104,
+  "impresso": 98,
+  "recorte_pdf": [
+   [
+    104,
+    84.2,
+    173.8
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 789,
+  "hc_fim": 790,
+  "contexto_hacohen": "ጣዖት ፡ ወበምሕራማት ፡ ወኵሉ ፡ ረድኤት ፡ ⟦እ⟧ይትረከብ ፡ እምኔሆሙ ። ወይትረስዑ ፡ በእንተ ፡ እበደ ፡ "
+ },
+ {
+  "id": "D88",
+  "cap": 99,
+  "verso_aprox": 11,
+  "pdf": 104,
+  "impresso": 98,
+  "recorte_pdf": [
+   [
+    104,
+    271.0,
+    310.5
+   ]
+  ],
+  "classe": "ምሕዋር-",
+  "hacohen": "ኋ",
+  "let": "ሕዋ",
+  "forma_trabalho": "ሕዋ",
+  "decide": "LET",
+  "motivo": "a impressão traz ሕ seguido de ዋ, duas letras; HaCohen fundiu em ኋ",
+  "hc_ini": 1137,
+  "hc_fim": 1138,
+  "contexto_hacohen": "ይድኅኑ ። አሌ ፡ ለክሙ ፡ እለ ፡ ትሰፍ⟦ኋ⟧ ፡ ለእኪት ፡ ለቢጽክሙ ፡ እስመ ፡ በሲኦል ፡ "
+ },
+ {
+  "id": "D89",
+  "cap": 99,
+  "verso_aprox": 14,
+  "pdf": 104,
+  "impresso": 98,
+  "recorte_pdf": [
+   [
+    104,
+    372.5,
+    429.0
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 1465,
+  "hc_fim": 1466,
+  "contexto_hacohen": "ነፍሶሙ ፡ ድኅረ ፡ ጣዖት ፡ እስመ ፡ ⟦እ⟧ይከውን ፡ ሎሙ ፡ ዕረፍት ። አሌ ፡ ሎሙ ፡ "
+ },
+ {
+  "id": "D90",
+  "cap": 101,
+  "verso_aprox": 2,
+  "pdf": 105,
+  "impresso": 99,
+  "recorte_pdf": [
+   [
+    105,
+    611.8,
+    700
+   ],
+   [
+    106,
+    70,
+    111.5
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 136,
+  "hc_fim": 137,
+  "contexto_hacohen": "ወከልአ ፡ ዝናመ ፡ ወጠለ ፡ ከመ ፡ ⟦እ⟧ይረድ ፡ ዲበ ፡ ምድር ፡ በእንቲአክሙ ፡ ሚሀለወክሙ ፡ "
+ },
+ {
+  "id": "D91",
+  "cap": 102,
+  "verso_aprox": 4,
+  "pdf": 106,
+  "impresso": 100,
+  "recorte_pdf": [
+   [
+    106,
+    528.2,
+    568.5
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 340,
+  "hc_fim": 341,
+  "contexto_hacohen": "ርጉማን ፡ ለዓለም ፡ ወአልብክሙ ፡ ሰላም ። ⟦እ⟧ትፍርሁ ፡ አንትሙ ፡ ነፍሳተ ፡ ጻድቃን ፡ ወተሰፈዉ ፡ "
+ },
+ {
+  "id": "D92",
+  "cap": 103,
+  "verso_aprox": 6,
+  "pdf": 107,
+  "impresso": 101,
+  "recorte_pdf": [
+   [
+    107,
+    507.5,
+    581.5
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 649,
+  "hc_fim": 650,
+  "contexto_hacohen": "በሠናይ ፡ ወበብዕል ፡ ወምንዳቤ ፡ ወቀትለ ፡ ⟦እ⟧ርእዩ ፡ በሕይወቶሙ ፡ ወበስብሐት ፡ ሞቱ ፡ ወኵነኔ ፡ "
+ },
+ {
+  "id": "D93",
+  "cap": 103,
+  "verso_aprox": 9,
+  "pdf": 108,
+  "impresso": 102,
+  "recorte_pdf": [
+   [
+    108,
+    82.0,
+    155.8
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 930,
+  "hc_fim": 931,
+  "contexto_hacohen": "ለክሙ ፡ እስመ ፡ አልብክሙ ፡ ሰላም ። ⟦እ⟧ትበልዎሙ ፡ ለጻድቃን ፡ ወለኄራን ፡ እለ ፡ ሀለዉ ፡ "
+ },
+ {
+  "id": "D94",
+  "cap": 104,
+  "verso_aprox": 6,
+  "pdf": 109,
+  "impresso": 103,
+  "recorte_pdf": [
+   [
+    109,
+    88.2,
+    178.5
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 578,
+  "hc_fim": 579,
+  "contexto_hacohen": "ለኵሉ ፡ ትውልደ ፡ ዓለም ። ወይእዜኒ ፡ ⟦እ⟧ትፍርሁ ፡ ጻድቃን ፡ ሶበ ፡ ትሬእይዎሙ ፡ ለኃጥአን ፡ "
+ },
+ {
+  "id": "D95",
+  "cap": 104,
+  "verso_aprox": 9,
+  "pdf": 109,
+  "impresso": 103,
+  "recorte_pdf": [
+   [
+    109,
+    224.5,
+    314.8
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 899,
+  "hc_fim": 900,
+  "contexto_hacohen": "ወሌሊት ፡ ይሬእዩ ፡ ኵሎ ፡ ኀጢአተክሙ ። ⟦እ⟧ትርስዑ ፡ በልብክሙ ፡ ወኢተሐስዉ ፡ ወኢትሚጥዎ ፡ ለነገረ ፡ "
+ },
+ {
+  "id": "D96",
+  "cap": 108,
+  "verso_aprox": 4,
+  "pdf": 112,
+  "impresso": 106,
+  "recorte_pdf": [
+   [
+    112,
+    211.0,
+    284.2
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 425,
+  "hc_fim": 426,
+  "contexto_hacohen": "ደመና ፡ ዘኢይትረአይ ፡ እስመ ፡ እምዕመቁ ፡ ⟦እ⟧ክህልኩ ፡ ላዕለ ፡ ነጽሮ ፡ ወላህበ ፡ እሳቱ ፡ "
+ },
+ {
+  "id": "D97",
+  "cap": 108,
+  "verso_aprox": 11,
+  "pdf": 112,
+  "impresso": 106,
+  "recorte_pdf": [
+   [
+    112,
+    629.5,
+    700
+   ],
+   [
+    113,
+    70,
+    151.2
+   ]
+  ],
+  "classe": "negação",
+  "hacohen": "እ",
+  "let": "ኢ",
+  "forma_trabalho": "ኢ",
+  "decide": "LET",
+  "motivo": "a impressão traz ኢ (negação); HaCohen trocou por እ, o que desfaz o sentido negativo",
+  "hc_ini": 1567,
+  "hc_fim": 1568,
+  "contexto_hacohen": "ተወልዱ ፡ በጽልመት ፡ እለ ፡ በሥጋሆሙ ፡ ⟦እ⟧ተፈድዩ ፡ ክብረ ፡ በከመ ፡ ይደሉ ፡ ለሃይማኖቶሙ ። "
+ }
+]

@@ -955,3 +955,14 @@ Material: 1 Enoque aramaico, testemunho 4Q201, texto-base Study Edition (F84). C
 | 4Q201-iv-08 | [4Q201 iv,8](05-traducao/mar-morto/03-enoque-aramaico/4q201-coluna-iv.md) | [את]חטי: o Ithpeel no Jastrow é ser tentado; que [se] pecou dá o sentido do contexto. | N7 | Revisão futura |
 | 4Q201-vi-03 | [4Q201 vi,3](05-traducao/mar-morto/03-enoque-aramaico/4q201-coluna-vi.md) | יתקשטון: se tornarão justos segue o Hitpael hebraico e as edições; o Ithpaal aramaico no Jastrow é ser disparado, ser preparado. | N2 | Revisão futura |
 | 4Q201-vi-14 | [4Q201 vi,14-17](05-traducao/mar-morto/03-enoque-aramaico/4q201-coluna-vi.md) | Peças lidas só por Milik como 12:4-6 (F85), identificação incerta; fora do texto. | N3 | Revisão futura |
+
+## 1 Enoque em ge'ez, Dillmann 1851, 10/12/2026
+
+Material: 1 Enoque em ge'ez, texto de Dillmann 1851 (transcrição de HaCohen conferida na imagem). Dúvidas de leitura do impresso abertas na etapa 4.
+
+| Identificação | Passagem | O que revisar | Nota da entrega | Estado |
+|---|---|---|---|---|
+| geez-D75 | 82:18, PDF 77 (impresso 71) | ዕለት ou ዐለት depois de ፺ወ፩: a letra ampliada não ficou segura; o aparato não traz lema; o Lexicon (cols. 949-956) não registra a palavra ali. Fica ዕለት (HaCohen). | [registro, D75](05-traducao/enoque/01-geez-dillmann/_trabalho/diferencas/registro.md) | Revisão futura |
+| geez-72-35 | 72:35, PDF 67 (impresso 61) | ወምሕዋሩ nas duas transcrições; a imagem pode trazer ወምሕዋረ. Conferir ao traduzir o capítulo. | [registro, achados fora das 97](05-traducao/enoque/01-geez-dillmann/_trabalho/diferencas/registro.md) | Conferir no capítulo |
+| geez-74-01 | 74:1, PDF 68 (impresso 62) | ምሕዋሮ nas duas transcrições; a imagem pode trazer ምሕዋር. Conferir ao traduzir o capítulo. | [registro, achados fora das 97](05-traducao/enoque/01-geez-dillmann/_trabalho/diferencas/registro.md) | Conferir no capítulo |
+| geez-74-07 | 74:7, PDF 68 (impresso 62) | ሰብዐ nas duas transcrições; a imagem pode trazer ሰቡዐ. Conferir ao traduzir o capítulo. | [registro, achados fora das 97](05-traducao/enoque/01-geez-dillmann/_trabalho/diferencas/registro.md) | Conferir no capítulo |

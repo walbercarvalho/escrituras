@@ -1041,3 +1041,14 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Comparação das letras, sem pontuação: LET e HaCohen diferem em 97 pontos em 41 capítulos (registro em let-jerabek/diferencas-let-hacohen.json). A pontuação difere em tudo: a LET separa palavras por espaço, HaCohen por ፡. Cada uma das 97 diferenças será conferida na imagem de Dillmann (F37) quando o capítulo for trabalhado.
 - Plano em etapas de 1 Enoque em ge'ez montado e publicado (https://claude.ai/artifact/T6phitPsps8NJUcSUZHe8V): 15 etapas, de 0 a 14; tempo até o fim calculado de cerca de 23 h 45; tokens do que falta, cerca de 12 milhões. Versão em Markdown: PLANO-ENOQUE-GEEZ.md.
 - F93: baixado o Lexicon linguae aethiopicae de Dillmann (1865), archive.org lexiconlinguaeae00dilluoft, 98 MB, 828 páginas PDF, para 03-dicionarios. Imagem conferida na página PDF 41 (colunas 21-22). Fica fora do git (PDF).
+
+## 10/12/2026: 1 Enoque em ge'ez, as 97 diferenças conferidas em Dillmann (etapa 4)
+
+- Feito em paralelo com a etapa 3 (numeração dos versículos), em outra sessão. Usei o mapa de versículos dela (_trabalho/mapa.json) só para achar a página de cada caso.
+- Cada uma das 97 diferenças de letra entre HaCohen e LET foi lida na imagem de Dillmann 1851, com recorte ampliado da faixa do versículo. Registro em 05-traducao/enoque/01-geez-dillmann/_trabalho/diferencas/ (registro.md, registro.json, conferir.py).
+- Resultado: 85 casos com a forma da LET (30 negações ኢ que HaCohen trocou por እ; 17 ኀዋኅወ; 10 ርኅዋ-; 17 ምሕዋር-; 2 -ኅዉ; 8 ህ/ሕ; o nome ኢዜዜኤል); 10 com a de HaCohen (5 rótulos da LET em 5:6, o cabeçalho ክፍል do capítulo 37, 4 erros de digitação da LET); 1 com nenhuma das duas (52:2, ወበህየ, confirmado pelo aparato, PDF 130); 1 dúvida (82:18, ዕለት ou ዐለት), que fica com HaCohen.
+- Aparato de Dillmann aberto em 40, 52, 69 e 82 (PDF 127, 130, 135, 141-142). Lexicon de Dillmann aberto nas colunas 949-956 (PDF 499-502) para ዕለት: a palavra não está nessas colunas.
+- Fora das 97: em 40:2 as duas transcrições têm ርኢኢኩ e a impressão e o aparato trazem ርኢኩ. Em 72:35, 74:1 e 74:7 a vogal impressa pode diferir das duas; ficaram em REVISAO-PENDENTE para conferir no capítulo.
+- Conclusão para o método: onde HaCohen e LET concordam, a comparação não acusa nada, e há erros comuns às duas. A leitura de cada capítulo contra a imagem continua obrigatória antes da tradução.
+- Os arquivos de 01-fontes não mudaram. As trocas entram no texto de trabalho, que a etapa 3 monta a partir de HaCohen; as posições estão em registro.json (hc_ini, hc_fim).
+

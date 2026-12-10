@@ -31,7 +31,7 @@ Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026)
 | 1 | Fontes baixadas e comparadas (F91, F92) | Claude | sem previsão | ~40 min (aprox.) | ~200 mil | Opus 5.5 | feita |
 | 2 | Plano em etapas | Claude | 20 min | ~20 min (aprox.) | 60–100 mil | Opus 5.5 | feita |
 | 3 | Numerar os versículos pela margem de Dillmann e preparar o arquivo de trabalho, um versículo por linha | Claude | 2 h 30 | | 0,6–1 milhão | Sonnet 5.5, sessão nova | próxima |
-| 4 | Conferir na imagem de Dillmann as 97 diferenças entre HaCohen e a LET (em paralelo à 3) | Claude | 45 min | | 150–250 mil | Sonnet 5.5 | |
+| 4 | Conferir na imagem de Dillmann as 97 diferenças entre HaCohen e a LET (em paralelo à 3) | Claude | 45 min | ~1 h 15, aproximado | 150–250 mil | Opus 5.5 (feito) | feita: 85 com a LET, 10 com HaCohen, 1 com nenhuma, 1 dúvida (registro em _trabalho/diferencas) |
 | 5 | Capítulo 1: análise, Leslau, tradução, conferência, variantes e 4Q201 em nota | Claude | 1 h | | 200–350 mil | Opus 5.5 | |
 | 6 | Walber ajusta o estilo do capítulo 1 | Walber | 15 min | | | | |
 | 7 | Livro dos Vigilantes, 2 a 36, sete lotes, com leitor independente e leitor do livro por lote | Claude | 5 h | | 2,5–3,5 milhões | Opus 5.5 (Fable 5.2 no leitor), sessão nova | |
@@ -63,4 +63,5 @@ Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026)
 
 ## Lições
 
+- 10/12/2026: duas transcrições que concordam não provam a leitura. Na etapa 4 apareceram erros comuns a HaCohen e LET (40:2: as duas têm ርኢኢኩ; a impressão e o aparato trazem ርኢኩ), que a comparação não acusa. Cada capítulo continua a ser lido contra a imagem de Dillmann antes da tradução.
 - 10/12/2026: conferir a fonte antes de contar com ela. A LET parecia trazer a numeração dos versículos, mas só os capítulos 1 a 7 têm números (no 5, a contagem salta de 5 para 8). A comparação também mostrou 97 diferenças de letra entre duas digitações do mesmo Jerabek. A numeração virou a etapa 3 e as diferenças, a etapa 4.
