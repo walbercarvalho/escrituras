@@ -1,0 +1,764 @@
+{
+ "data": "2026-12-10",
+ "autorizacao": "F92",
+ "repositorio": "https://github.com/geezorg/ebooks",
+ "arvore": "8ec402c5a1613bc81b758cf7a0e62da5c257393b",
+ "arquivos": [
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi1.html",
+   "arquivo": "let-jerabek/Book_1_gi1.html",
+   "git_sha": "20dd16905964bcd05854da65f97fc9f0b4767ec6",
+   "bytes": 2709,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi1.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi10.html",
+   "arquivo": "let-jerabek/Book_1_gi10.html",
+   "git_sha": "993535f86872aa4a12939d541b558e9cf72ed9b7",
+   "bytes": 5390,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi10.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi11.html",
+   "arquivo": "let-jerabek/Book_1_gi11.html",
+   "git_sha": "cef4a2bc9b78e90dda03e34737e8632a8570a6b8",
+   "bytes": 972,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi11.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi12.html",
+   "arquivo": "let-jerabek/Book_1_gi12.html",
+   "git_sha": "fe0f24fc50af8a90e3eb718b8aaf783906a8335e",
+   "bytes": 1777,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi12.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi13.html",
+   "arquivo": "let-jerabek/Book_1_gi13.html",
+   "git_sha": "122f2166972024adfad4eac37abb34162bb3e785",
+   "bytes": 2606,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi13.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi14.html",
+   "arquivo": "let-jerabek/Book_1_gi14.html",
+   "git_sha": "5657bba1679641d0eb5de94fe9270efb168ea88d",
+   "bytes": 5200,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi14.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi15.html",
+   "arquivo": "let-jerabek/Book_1_gi15.html",
+   "git_sha": "d746a905d49c269839cf347e2cab42e7ff8b7262",
+   "bytes": 3365,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi15.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi16.html",
+   "arquivo": "let-jerabek/Book_1_gi16.html",
+   "git_sha": "6a4f6a3719a95ee94cdc61bcde41dad7b11511b6",
+   "bytes": 1472,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi16.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi17.html",
+   "arquivo": "let-jerabek/Book_1_gi17.html",
+   "git_sha": "0a8ec735d699b993fa001a75a7baa57038a9ec28",
+   "bytes": 1847,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi17.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi18.html",
+   "arquivo": "let-jerabek/Book_1_gi18.html",
+   "git_sha": "49eabe1e1da3e675a7e4c62058f87c2a3ffd3da7",
+   "bytes": 3469,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi18.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi19.html",
+   "arquivo": "let-jerabek/Book_1_gi19.html",
+   "git_sha": "5e54d17912be2287fce59478b5dff5041b17f4f5",
+   "bytes": 1303,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi19.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi2.html",
+   "arquivo": "let-jerabek/Book_1_gi2.html",
+   "git_sha": "c1de4ae59d05947d599395059692519b0e168bf1",
+   "bytes": 1327,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi2.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi20.html",
+   "arquivo": "let-jerabek/Book_1_gi20.html",
+   "git_sha": "ccf143eb7870bb4dc5993d77b76748ba8a8c9ff9",
+   "bytes": 1467,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi20.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi21.html",
+   "arquivo": "let-jerabek/Book_1_gi21.html",
+   "git_sha": "01e42ac972be7e40f92c9fd46944f03c9c6e46a7",
+   "bytes": 2569,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi21.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi22.html",
+   "arquivo": "let-jerabek/Book_1_gi22.html",
+   "git_sha": "cd1408b97e0ab80c58a68a70a5678296c76701b3",
+   "bytes": 3826,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi22.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi23.html",
+   "arquivo": "let-jerabek/Book_1_gi23.html",
+   "git_sha": "fbfdb203681d8ef079a003ec137b6868f4544e4f",
+   "bytes": 1282,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi23.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi24.html",
+   "arquivo": "let-jerabek/Book_1_gi24.html",
+   "git_sha": "d4846b6f76d0cf03b76acff5e7b8f9da0c7a28e2",
+   "bytes": 2105,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi24.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi25.html",
+   "arquivo": "let-jerabek/Book_1_gi25.html",
+   "git_sha": "92807f4fbe5ddf40fdeae9c8dcc67150ef4160ef",
+   "bytes": 2311,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi25.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi26.html",
+   "arquivo": "let-jerabek/Book_1_gi26.html",
+   "git_sha": "29a69b5e22fa21ea4a9e0749946d37fc951e4f00",
+   "bytes": 1667,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi26.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi27.html",
+   "arquivo": "let-jerabek/Book_1_gi27.html",
+   "git_sha": "b6525a5b993119b97e5b7ed7d5f04442e4a8e985",
+   "bytes": 1760,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi27.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi28.html",
+   "arquivo": "let-jerabek/Book_1_gi28.html",
+   "git_sha": "ba1c1dd8f77e99899e284df000c0164f71cda0c7",
+   "bytes": 1091,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi28.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi29.html",
+   "arquivo": "let-jerabek/Book_1_gi29.html",
+   "git_sha": "b13c179ebba59bcc7cc07caf5884baa76052f9f2",
+   "bytes": 918,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi29.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi3.html",
+   "arquivo": "let-jerabek/Book_1_gi3.html",
+   "git_sha": "6149a7e3dffed5579b1cf3b18461c4a82d175282",
+   "bytes": 977,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi3.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi30.html",
+   "arquivo": "let-jerabek/Book_1_gi30.html",
+   "git_sha": "d8588be55f23356316837c478029375ae3546f15",
+   "bytes": 1050,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi30.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi31.html",
+   "arquivo": "let-jerabek/Book_1_gi31.html",
+   "git_sha": "28fcccdf6a1454947e6d66ddde46d3e25a700260",
+   "bytes": 1075,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi31.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi32.html",
+   "arquivo": "let-jerabek/Book_1_gi32.html",
+   "git_sha": "e55de9df1412272678f1d27c49f32215015d20dd",
+   "bytes": 2158,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi32.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi33.html",
+   "arquivo": "let-jerabek/Book_1_gi33.html",
+   "git_sha": "811063892b7cd07f10074337a3f4fa03ee54b07c",
+   "bytes": 1589,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi33.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi34.html",
+   "arquivo": "let-jerabek/Book_1_gi34.html",
+   "git_sha": "3fff4e28d6707879a83c69748af85f92a3a77e1d",
+   "bytes": 1283,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi34.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi35.html",
+   "arquivo": "let-jerabek/Book_1_gi35.html",
+   "git_sha": "0e71ddb0eaa6bde77a4b0189eaf72937006190be",
+   "bytes": 873,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi35.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi36.html",
+   "arquivo": "let-jerabek/Book_1_gi36.html",
+   "git_sha": "9003b825f99130f3778068d96ce063e630496917",
+   "bytes": 1690,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi36.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi4.html",
+   "arquivo": "let-jerabek/Book_1_gi4.html",
+   "git_sha": "e57e7351dddd61550766ff23e359c4e886c6d36b",
+   "bytes": 1007,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi4.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi5.html",
+   "arquivo": "let-jerabek/Book_1_gi5.html",
+   "git_sha": "62750096d4a2b564d9f5a2e1fc008eb94f0b46d0",
+   "bytes": 2819,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi5.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi6.html",
+   "arquivo": "let-jerabek/Book_1_gi6.html",
+   "git_sha": "d2c8d7e43793e2ec65e81d25cbc4e93c88762d75",
+   "bytes": 2310,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi6.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi7.html",
+   "arquivo": "let-jerabek/Book_1_gi7.html",
+   "git_sha": "6762073fba504a3ea4a8dab821bc75dfbe10f8a0",
+   "bytes": 1515,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi7.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi8.html",
+   "arquivo": "let-jerabek/Book_1_gi8.html",
+   "git_sha": "3513f234e864c7280380a84f2131a200369b7561",
+   "bytes": 1583,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi8.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_1/gi9.html",
+   "arquivo": "let-jerabek/Book_1_gi9.html",
+   "git_sha": "6811bf34ca548a4058bebd157e3066787b74cb47",
+   "bytes": 2804,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_1/gi9.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii37.html",
+   "arquivo": "let-jerabek/Book_2_gii37.html",
+   "git_sha": "cdecb0627a83f6fc8e94c88c1ed01837ee063eb6",
+   "bytes": 1628,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii37.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii38.html",
+   "arquivo": "let-jerabek/Book_2_gii38.html",
+   "git_sha": "2f4b9942adff99bdaf0665b05db920c03c25a355",
+   "bytes": 1961,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii38.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii39.html",
+   "arquivo": "let-jerabek/Book_2_gii39.html",
+   "git_sha": "6360ccbb687310d396d11ed1218af8993aac3971",
+   "bytes": 3778,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii39.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii40.html",
+   "arquivo": "let-jerabek/Book_2_gii40.html",
+   "git_sha": "5b596d431ac5e1037116569f89e4b77a31c28c0c",
+   "bytes": 2756,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii40.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii41.html",
+   "arquivo": "let-jerabek/Book_2_gii41.html",
+   "git_sha": "9049657f65f9bf1096422e8cda14825d7f6d6a92",
+   "bytes": 3380,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii41.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii42.html",
+   "arquivo": "let-jerabek/Book_2_gii42.html",
+   "git_sha": "d4d9b70239dad74629feda6c49cc344b69bd751f",
+   "bytes": 1151,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii42.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii43.html",
+   "arquivo": "let-jerabek/Book_2_gii43.html",
+   "git_sha": "a30dde9c5a68a68c9c9b723bba973b54911438e2",
+   "bytes": 1521,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii43.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii44.html",
+   "arquivo": "let-jerabek/Book_2_gii44.html",
+   "git_sha": "7d40d93d8f4eff6013bd794c4dcdf01efc941b8b",
+   "bytes": 809,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii44.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii45.html",
+   "arquivo": "let-jerabek/Book_2_gii45.html",
+   "git_sha": "c3a2cba51d09b6c79f6acaea5ae6fdcad1c82523",
+   "bytes": 1940,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii45.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii46.html",
+   "arquivo": "let-jerabek/Book_2_gii46.html",
+   "git_sha": "fb9ef50e5a8cf8922b6e86e15bdb85a11f7ba233",
+   "bytes": 2949,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii46.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii47.html",
+   "arquivo": "let-jerabek/Book_2_gii47.html",
+   "git_sha": "725621fcf78ec7745ca5c98be6c80437ade5cae3",
+   "bytes": 1799,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii47.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii48.html",
+   "arquivo": "let-jerabek/Book_2_gii48.html",
+   "git_sha": "a29b4e4fcbdd1d30b0cab15a5710e1ab8e2548e6",
+   "bytes": 3195,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii48.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii49.html",
+   "arquivo": "let-jerabek/Book_2_gii49.html",
+   "git_sha": "4c1f6e1cb754f788a7ebd98915042432c961ac40",
+   "bytes": 1449,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii49.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii50.html",
+   "arquivo": "let-jerabek/Book_2_gii50.html",
+   "git_sha": "f91f0472d67d7b263d6931c79774f88ecc58d9ec",
+   "bytes": 1549,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii50.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii51.html",
+   "arquivo": "let-jerabek/Book_2_gii51.html",
+   "git_sha": "e542c509133c02164f82ac7c95b846aa3e83dac3",
+   "bytes": 1621,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii51.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii52.html",
+   "arquivo": "let-jerabek/Book_2_gii52.html",
+   "git_sha": "c8846dc2be4881da496ff6061d8b5c24de6803d0",
+   "bytes": 2651,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii52.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii53.html",
+   "arquivo": "let-jerabek/Book_2_gii53.html",
+   "git_sha": "5fb4f55c4e759dd63e3d83607ea43bf38099d11c",
+   "bytes": 2028,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii53.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii54.html",
+   "arquivo": "let-jerabek/Book_2_gii54.html",
+   "git_sha": "238571581ff8552d0f0577df12c9b13027b82c39",
+   "bytes": 2662,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii54.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii55.html",
+   "arquivo": "let-jerabek/Book_2_gii55.html",
+   "git_sha": "b5324232a95e0202214d7de694f6b19841cff3d5",
+   "bytes": 1788,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii55.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii56.html",
+   "arquivo": "let-jerabek/Book_2_gii56.html",
+   "git_sha": "73fe85658137f813fca91548e7410ccfd670dc44",
+   "bytes": 2524,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii56.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii57.html",
+   "arquivo": "let-jerabek/Book_2_gii57.html",
+   "git_sha": "6e58841220a21db3eabd6d0f7c65bba4b6b8273a",
+   "bytes": 1305,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii57.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii58.html",
+   "arquivo": "let-jerabek/Book_2_gii58.html",
+   "git_sha": "9c0f515a36382123e30c5408b52ed4edf4e10421",
+   "bytes": 1794,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii58.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii59.html",
+   "arquivo": "let-jerabek/Book_2_gii59.html",
+   "git_sha": "dc61a3de3df69b469dac8e9d03ab20305a6ca118",
+   "bytes": 1352,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii59.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii60.html",
+   "arquivo": "let-jerabek/Book_2_gii60.html",
+   "git_sha": "436da35535934f3a883407ba1a95869feb1a43f3",
+   "bytes": 7109,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii60.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii61.html",
+   "arquivo": "let-jerabek/Book_2_gii61.html",
+   "git_sha": "9f87e3bcc16431baab3bbaa8e34796ade9ed1c5d",
+   "bytes": 4325,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii61.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii62.html",
+   "arquivo": "let-jerabek/Book_2_gii62.html",
+   "git_sha": "16d524f40fb3a9a77a7fed9a408315b1eebb5f7b",
+   "bytes": 4118,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii62.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii63.html",
+   "arquivo": "let-jerabek/Book_2_gii63.html",
+   "git_sha": "cd84138312c06a13c618cb495157ef038edd900f",
+   "bytes": 3333,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii63.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii64.html",
+   "arquivo": "let-jerabek/Book_2_gii64.html",
+   "git_sha": "7297e87e724b26ead25aa1109cb7399d7e830a0f",
+   "bytes": 990,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii64.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii65.html",
+   "arquivo": "let-jerabek/Book_2_gii65.html",
+   "git_sha": "cfc63a21f2dc91720740e40ce12cb16850831212",
+   "bytes": 3372,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii65.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii66.html",
+   "arquivo": "let-jerabek/Book_2_gii66.html",
+   "git_sha": "2c9b6c8996321e6fedfefc362d7836bd9cc16128",
+   "bytes": 1200,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii66.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii67.html",
+   "arquivo": "let-jerabek/Book_2_gii67.html",
+   "git_sha": "962f601cfaa4b0f82212f8d6876e41cb26471936",
+   "bytes": 4017,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii67.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii68.html",
+   "arquivo": "let-jerabek/Book_2_gii68.html",
+   "git_sha": "1206769d29c40dddca98b5fb3137527a7700157f",
+   "bytes": 2145,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii68.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii69.html",
+   "arquivo": "let-jerabek/Book_2_gii69.html",
+   "git_sha": "17b3e8927f6c00730e8ce4c5fe2623f86736960c",
+   "bytes": 7363,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii69.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii70.html",
+   "arquivo": "let-jerabek/Book_2_gii70.html",
+   "git_sha": "90693bbe0419eda44d4b7da809e939292236b1b6",
+   "bytes": 1361,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii70.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_2/gii71.html",
+   "arquivo": "let-jerabek/Book_2_gii71.html",
+   "git_sha": "9f02c1c8a9d8ccf77d2a192826cf96e210f538a9",
+   "bytes": 4440,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_2/gii71.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_3/giii72.html",
+   "arquivo": "let-jerabek/Book_3_giii72.html",
+   "git_sha": "be7824ba8a9c08e48e268cd55d9322c3b506d8da",
+   "bytes": 9080,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_3/giii72.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_3/giii73.html",
+   "arquivo": "let-jerabek/Book_3_giii73.html",
+   "git_sha": "d7472264b347c48996f935958bd70fdb64be3e7c",
+   "bytes": 2386,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_3/giii73.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_3/giii74.html",
+   "arquivo": "let-jerabek/Book_3_giii74.html",
+   "git_sha": "a9056dadb6fc612a98de9f67b2d163fd54ba74f6",
+   "bytes": 4243,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_3/giii74.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_3/giii75.html",
+   "arquivo": "let-jerabek/Book_3_giii75.html",
+   "git_sha": "18733d9e351b427ac6b6bd68e17bfe3a873b7d9c",
+   "bytes": 3254,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_3/giii75.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_3/giii76.html",
+   "arquivo": "let-jerabek/Book_3_giii76.html",
+   "git_sha": "b5096b334f310e46e84d382e5dfb05c6850ba160",
+   "bytes": 3921,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_3/giii76.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_3/giii77.html",
+   "arquivo": "let-jerabek/Book_3_giii77.html",
+   "git_sha": "c81c4cf414ca8d35de9674a726bfbab3036a1d9f",
+   "bytes": 2229,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_3/giii77.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_3/giii78.html",
+   "arquivo": "let-jerabek/Book_3_giii78.html",
+   "git_sha": "3b082ebc2526cf0ce6f9d431a8a6844d89988247",
+   "bytes": 4572,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_3/giii78.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_3/giii79.html",
+   "arquivo": "let-jerabek/Book_3_giii79.html",
+   "git_sha": "3f8c1808f36fa83bde371e1403606fd1a9548ad3",
+   "bytes": 1799,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_3/giii79.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_3/giii80.html",
+   "arquivo": "let-jerabek/Book_3_giii80.html",
+   "git_sha": "ab7deb957da72334e3e2c0ab8d9a70bb67bd9918",
+   "bytes": 2401,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_3/giii80.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_3/giii81.html",
+   "arquivo": "let-jerabek/Book_3_giii81.html",
+   "git_sha": "054f45259ce79b8263baecf429e1fcc3416881ec",
+   "bytes": 2785,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_3/giii81.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_3/giii82.html",
+   "arquivo": "let-jerabek/Book_3_giii82.html",
+   "git_sha": "2c35cdc06ca33141df9e4977ae1003d7dd4b6fae",
+   "bytes": 6402,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_3/giii82.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_4/giv83.html",
+   "arquivo": "let-jerabek/Book_4_giv83.html",
+   "git_sha": "ca859b7b3a71e3657d9a15369fc8e68e1f9dfae3",
+   "bytes": 3294,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_4/giv83.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_4/giv84.html",
+   "arquivo": "let-jerabek/Book_4_giv84.html",
+   "git_sha": "7a488b97ff72df24e2bde73425406ea457072676",
+   "bytes": 2608,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_4/giv84.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_4/giv85.html",
+   "arquivo": "let-jerabek/Book_4_giv85.html",
+   "git_sha": "13d74dd150f7894eb201395a2df97adefe1e3a51",
+   "bytes": 2641,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_4/giv85.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_4/giv86.html",
+   "arquivo": "let-jerabek/Book_4_giv86.html",
+   "git_sha": "0465cc21d3d6b64699e29d347ff896a2432d9554",
+   "bytes": 2085,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_4/giv86.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_4/giv87.html",
+   "arquivo": "let-jerabek/Book_4_giv87.html",
+   "git_sha": "f0361a2c438a6bafc53020e8a27da2fab565eb85",
+   "bytes": 1525,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_4/giv87.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_4/giv88.html",
+   "arquivo": "let-jerabek/Book_4_giv88.html",
+   "git_sha": "5c8bd8ba4c5f3231cc2892acbe3d2bfd8294f96c",
+   "bytes": 1549,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_4/giv88.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_4/giv89.html",
+   "arquivo": "let-jerabek/Book_4_giv89.html",
+   "git_sha": "8a1c7f3abb68cf740fd39e228344cf50c80bcd17",
+   "bytes": 20258,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_4/giv89.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_4/giv90.html",
+   "arquivo": "let-jerabek/Book_4_giv90.html",
+   "git_sha": "032619c47a74c40acbcd80600e2ddacc925f2dae",
+   "bytes": 10798,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_4/giv90.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_5/gv100.html",
+   "arquivo": "let-jerabek/Book_5_gv100.html",
+   "git_sha": "75d6605e98530ffeeb3337d20513729ff274bd9f",
+   "bytes": 3620,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_5/gv100.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_5/gv101.html",
+   "arquivo": "let-jerabek/Book_5_gv101.html",
+   "git_sha": "b52066a1718cd78f80027e81e27700028c1422d7",
+   "bytes": 2410,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_5/gv101.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_5/gv102.html",
+   "arquivo": "let-jerabek/Book_5_gv102.html",
+   "git_sha": "b8de200abd29760f63ec7ed8ad423a487b26accb",
+   "bytes": 2764,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_5/gv102.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_5/gv103.html",
+   "arquivo": "let-jerabek/Book_5_gv103.html",
+   "git_sha": "74430c2d23d016187f01b002fc2e6a36f6cda5c5",
+   "bytes": 4113,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_5/gv103.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_5/gv104.html",
+   "arquivo": "let-jerabek/Book_5_gv104.html",
+   "git_sha": "2dba3a70ca580562b189345d866da08ee9e3d260",
+   "bytes": 3659,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_5/gv104.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_5/gv105.html",
+   "arquivo": "let-jerabek/Book_5_gv105.html",
+   "git_sha": "a32ee169178c22878eb38bcc5ab42c6373e368ba",
+   "bytes": 1094,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_5/gv105.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_5/gv106.html",
+   "arquivo": "let-jerabek/Book_5_gv106.html",
+   "git_sha": "23ca4d8fd1080dc892021fd23d745a2c86d1bc67",
+   "bytes": 5164,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_5/gv106.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_5/gv107.html",
+   "arquivo": "let-jerabek/Book_5_gv107.html",
+   "git_sha": "d7119a906c751ac5a52410dfee5df94328581674",
+   "bytes": 1379,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_5/gv107.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_5/gv108.html",
+   "arquivo": "let-jerabek/Book_5_gv108.html",
+   "git_sha": "a3361f09bb04c83e570dc4d2f547dde18a84cf41",
+   "bytes": 4435,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_5/gv108.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_5/gv91.html",
+   "arquivo": "let-jerabek/Book_5_gv91.html",
+   "git_sha": "f6a18b839455ef7a6de2482e0b0550f16e481c07",
+   "bytes": 5041,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_5/gv91.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_5/gv92.html",
+   "arquivo": "let-jerabek/Book_5_gv92.html",
+   "git_sha": "040ba715ad684ac1672488f251746db045d1e196",
+   "bytes": 1612,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_5/gv92.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_5/gv93.html",
+   "arquivo": "let-jerabek/Book_5_gv93.html",
+   "git_sha": "abd9cc5d1d14752b634732395379e1de2814bda2",
+   "bytes": 3924,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_5/gv93.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_5/gv94.html",
+   "arquivo": "let-jerabek/Book_5_gv94.html",
+   "git_sha": "0b855462508199b3c5e5667c55c1b31741b1852b",
+   "bytes": 2858,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_5/gv94.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_5/gv95.html",
+   "arquivo": "let-jerabek/Book_5_gv95.html",
+   "git_sha": "3fe743bfb490d0350e5aacacf91047989ff6dd41",
+   "bytes": 1805,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_5/gv95.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_5/gv96.html",
+   "arquivo": "let-jerabek/Book_5_gv96.html",
+   "git_sha": "8573a0e60f46a41c5a0a0f901e3a0fa18fb22a3d",
+   "bytes": 2481,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_5/gv96.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_5/gv97.html",
+   "arquivo": "let-jerabek/Book_5_gv97.html",
+   "git_sha": "9e6e0b4f33d6fc123b51e384fa4f423973ec42ea",
+   "bytes": 2377,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_5/gv97.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_5/gv98.html",
+   "arquivo": "let-jerabek/Book_5_gv98.html",
+   "git_sha": "4ab23269842c347ce8be45b63f016987702b2a28",
+   "bytes": 4108,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_5/gv98.html"
+  },
+  {
+   "caminho": "geez/religious/LET/simplified/Enoch/Book_5/gv99.html",
+   "arquivo": "let-jerabek/Book_5_gv99.html",
+   "git_sha": "125d17b4976f510fbaceda6a661dc4aebac170f6",
+   "bytes": 3958,
+   "url": "https://raw.githubusercontent.com/geezorg/ebooks/master/geez/religious/LET/simplified/Enoch/Book_5/gv99.html"
+  }
+ ]
+}
