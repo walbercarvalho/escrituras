@@ -40,7 +40,9 @@ LET (capítulos 1 a 7): das 41 marcas de versículo, 20 caem no início de um ve
 
 ## Observações para a etapa 4 (HaCohen x impresso)
 
-Não houve troca de letra nesta etapa. Ficam anotados os pontos em que o sinal de HaCohen no fim do versículo não é o :: do impresso:
+Trocas de letra: 87 trocas de letra aplicadas a fonte/ (scripts/trocas.py): as 85 do registro da etapa 4 decididas pela LET, D32 (ወ inserido antes de በህየ em 52:2) e 40:2 ርኢኢኩ para ርኢኩ (impressão no PDF 28 e aparato). As 10 decididas por HaCohen e a dúvida D75 ficam como HaCohen. verificar.py confere a junção contra HaCohen com essas trocas: 1060 versículos, 0 erros.
+
+Ficam anotados os pontos em que o sinal de HaCohen no fim do versículo não é o :: do impresso:
 
 - HaCohen tem ፡ onde Dillmann imprime :: no fim de 14:1, 26:3, 30:1 e 61:10.
 - 103:1, 108:2, 108:7 e 108:8 terminam em ፤ também no impresso; o versículo seguinte começa depois do ፤, numa linha com número na margem e sem ::.
