@@ -93,3 +93,10 @@ Data: 08/12/2026. CSCO510 p.181-185/PDF198-202, imagens abertas na conferência 
 ## 33:23
 
 ወሐዊሮሙ ፡ ሰገዱ ፡ ለይስሐቅ ፡ ወለርብቃ, e, tendo ido, prostraram-se diante de Yeshaq e de Rebqa; ሐዊሮሙ, gerúndio com sufixo eles. ወሶበ ፡ ርእይዎሙ ፡ ባረክዎ ፡ ለያዕቆብ ፡ ወለኵሎሙ ፡ ውሉዱ, e quando os viram, abençoaram Yaaqob e todos os seus filhos. ወተፈሥሐ ፡ ይስሐቅ ፡ ፈድፋደ, e Yeshaq alegrou-se muitíssimo. እስመ ፡ ርእየ ፡ ውሉደ ፡ ያዕቆብ ፡ ወልዱ ፡ ዘይንእስ, pois viu os filhos de Yaaqob, seu filho mais novo. ወባረኮሙ, e abençoou-os.
+
+### Decisões de Walber F59 a F66, 10/12/2026
+
+Valem também estas leituras:
+
+- ነቅሀ: despertou nas 7 ocorrências (F59); mudaram 32:1, 32:26 e 33:4 (era acordou). Leslau naqha p.399/PDF451: wake up.
+- ሰገደ: com ለ, prostrar-se a; com ቅድመ, diante de (F61). Mudaram 19:6, 20:8, 20:9, 26:23, 26:24, 31:22, 33:23, 36:5 e 43:8.

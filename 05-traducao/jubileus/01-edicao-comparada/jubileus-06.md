@@ -539,7 +539,7 @@ CSCO510 p.34-42/PDF51-59, 6:37. ምንንተ, coisa rejeitada, desprezada: Lesla
 
 ### J06-N38: Testemunho final
 
-CSCO510 p.34-42/PDF51-59, 6:38. እኤዝዘከ ፡ ወአሰምዕ ፡ ለከ ... ታስምዕ: ordenar, dar testemunho, repetido. ከመ ፡ ኢይግበሩ, de modo que não farão. ባሕቲቶን, somente, feminino plural, concorda com os dias implícitos. ሠርቀ ... ወጊዜ ፡ ወሰንበተ, a mesma série de 6:34 e de 1:14.
+CSCO510 p.34-42/PDF51-59, 6:38. እኤዝዘከ ፡ ወአሰምዕ ፡ ለከ ... ታስምዕ: ordenar, dar testemunho, repetido. ከመ ፡ ኢይግበሩ, de modo que não farão. ባሕቲቶን, somente, feminino plural, concorda com os dias implícitos. ሠርቀ ... ወጊዜ ፡ ወሰንበተ, a mesma série de 6:34 e de 1:14. እምድኅረ ፡ ሞትከ: depois da tua morte; ሞትከ pode ser também o verbo, depois que morreres, porque as duas formas se escrevem igual, e o sentido é o mesmo (F64). Em 7:27, ሞትኩ só pode ser verbo: depois que eu morrer.
 
 ## Termos novos enviados ao glossário
 

@@ -900,3 +900,16 @@ Achados sem troca, para revisão futura:
 - 40:1: ነቅሀ, despertou (7:10, 40:1) e acordou (32:1, 32:26, 33:4).
 - 42:13: ዓመተ ፡ ዐባር com forma de singular, vertido os anos.
 - 48:9 e outros: Faron sem artigo até o capítulo 41 e o Faron de 43 em diante.
+
+### Jubileus: decididos em 10/12/2026 (F59 a F66)
+
+Dos achados sem troca acima, Walber decidiu oito: ሞትከ (6:38, 35:9), Arara (9:5), እክል e ሰገደ ፡ ለ (20:9 e livro inteiro), 22:28, Amlak Saday (27:11), ነቅሀ (40:1 e livro inteiro) e Faron. Continuam abertos 8:10, 10:7 e 42:13.
+
+- ነቅሀ: despertou nas 7 ocorrências (F59); mudaram 32:1, 32:26 e 33:4 (era acordou). Leslau naqha p.399/PDF451: wake up.
+- እክል: mantimento nas 7 ocorrências (F60); mudaram 11:22 e 15:2 (grão), 20:9 (pão) e 31:16 (alimento).
+- ሰገደ: com ለ, prostrar-se a; com ቅድመ, diante de (F61). Mudaram 19:6, 20:8, 20:9, 26:23, 26:24, 31:22, 33:23, 36:5 e 43:8.
+- አምላከ ፡ ሰዳይ: fica Amlak Saday, com a forma de construção explicada nas notas de 15:3 e 27:11 (F62).
+- Faron: sem artigo em todo o livro (F63); mudaram as ocorrências dos capítulos 43 a 49.
+- እምድኅረ ፡ ሞትከ: fica depois da tua morte, com a leitura verbal na nota de 6:38 e 35:9 (F64).
+- አራራ: fica Arara em 9:5, com os mss. 21 e 63 (Ararat) na nota, sem identificação (F65).
+- 22:28: o que [está] em todo o meu coração e o que [está] na minha misericórdia; sai o [com] que o ge’ez não tem (F66).

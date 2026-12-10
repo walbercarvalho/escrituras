@@ -1132,7 +1132,7 @@ Escolhas lexicais do lote, com as imagens dos verbetes abertas em 09/12/2026; a 
 | Original | Transliteração de trabalho | Forma no texto | Primeira ocorrência | Evidência e sentido |
 |---|---|---|---|---|
 | ማርያ | māryā | Marya | 47:4 | CSCO510 p.239-241/PDF256-258; irmã de Muse (Miriã); o texto não dá o nome em Êx 2:4, Jubileus dá |
-| ተርሙት | tarmut | Tarmut | 47:5 | CSCO510 p.239-241/PDF256-258; filha do Faron; o latim tem termot (CSCO511 p.306/PDF343) |
+| ተርሙት | tarmut | Tarmut | 47:5 | CSCO510 p.239-241/PDF256-258; filha de Faron; o latim tem termot (CSCO511 p.306/PDF343) |
 | ዕብራዊያት | ʿəbrāwiyāt | Ebrawiyat | 47:5 | CSCO510 p.239-241/PDF256-258; plural feminino de Ebrawi (39:10), hebreias; em 47:5 com sufixo, ለዕብራዊያቲሃ; onde o Êxodo tem servas (Leslau ʿəbrāwi p.55/PDF107) |
 | ኢዮክቤት | ʾiyokbēt | Iyokbet | 47:8 | CSCO510 p.239-241/PDF256-258; mãe de Muse (Joquebede) |
 | ዕብራን | ʿəbrān | Ebran | 47:9 | CSCO510 p.239-241/PDF256-258; pai de Muse (Anrão); grafia rara, outros manuscritos se aproximam de Amram (CSCO511 p.308/PDF345); 46:10 tem Abram no impresso |
@@ -1379,7 +1379,7 @@ Formas fixadas ou corrigidas na releitura dos capítulos 41 a 45 contra o impres
 - ኀደገ com ከመ e subjuntivo: deixar que, 41:7 (não deixou que Selom casasse).
 - እመ ... ወለእመ: se ... e se, também em 44:3 (era ou se).
 - ወ jussivo depois de ordem: que, 41:26 (ordena aos filhos de Esrael que não haja).
-- አቡሁ ፡ ለፈርዖን: pai do Faron, genitivo com sufixo, 43:19 (era pai para o Faron); o inglês dá a father to the pharaoh.
+- አቡሁ ፡ ለፈርዖን: pai de Faron, genitivo com sufixo, 43:19 (era pai para o Faron); o inglês dá a father to the pharaoh.
 - ውስተ: em, também em 43:7 (examinava nos objetos deles).
 - Objeto acrescentado sem sufixo no ge’ez: entre colchetes, 41:2 ([a] odiou), 41:23 ([o] achou), 41:24 (não [o] fez), 42:7 (não [o] souberam).
 
@@ -1462,4 +1462,17 @@ Dois revisores sem a conversa da revisão leram uma amostra de 50 unidades (uma 
 - Sufixo -ከ depois de ቅ final, escrito numa letra só: ያልህቀ (27:11), ያውድቀ (48:9); o pronome sai dos colchetes.
 - Pronome sujeito: entra sem colchetes quando o português precisa dele para dizer o gênero que o verbo ge’ez marca (28:11-22, e ele chamou); sai quando só repete a pessoa do verbo (2:20, eu).
 
-Pontos levantados e não decididos, para Walber: ነቅሀ despertou e acordou; እክል com quatro palavras; ሰገደ ፡ ለ; አምላከ ፡ ሰዳይ em construto; Faron com e sem artigo; 6:38 e 35:9 ሞትከ; 9:5 Arara; 8:10, 10:7, 22:28, 42:13 (ver o relatório).
+Pontos levantados: oito decididos por Walber em 10/12/2026 (F59 a F66, seção seguinte); continuam abertos 8:10, 10:7 e 42:13 (ver o relatório).
+
+## Jubileus: oito pontos do revisor decididos por Walber, 10/12/2026 (F59 a F66)
+
+- ነቅሀ: despertou nas 7 ocorrências (F59); mudaram 32:1, 32:26 e 33:4 (era acordou). Leslau naqha p.399/PDF451: wake up.
+- እክል: mantimento nas 7 ocorrências (F60); mudaram 11:22 e 15:2 (grão), 20:9 (pão) e 31:16 (alimento).
+- ሰገደ: com ለ, prostrar-se a; com ቅድመ, diante de (F61). Mudaram 19:6, 20:8, 20:9, 26:23, 26:24, 31:22, 33:23, 36:5 e 43:8.
+- አምላከ ፡ ሰዳይ: fica Amlak Saday, com a forma de construção explicada nas notas de 15:3 e 27:11 (F62).
+- Faron: sem artigo em todo o livro (F63); mudaram as ocorrências dos capítulos 43 a 49.
+- እምድኅረ ፡ ሞትከ: fica depois da tua morte, com a leitura verbal na nota de 6:38 e 35:9 (F64).
+- አራራ: fica Arara em 9:5, com os mss. 21 e 63 (Ararat) na nota, sem identificação (F65).
+- 22:28: o que [está] em todo o meu coração e o que [está] na minha misericórdia; sai o [com] que o ge’ez não tem (F66).
+
+Registro das trocas: 05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/pontos/aplicadas.json.

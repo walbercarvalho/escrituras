@@ -35,7 +35,7 @@ E escondeu-se de noite, e entrou na casa de Balan de noite, e achou-a deitada na
 
 ወሰከበ ፡ ምስሌሃ ፡ ወነቅሀት ፡ ወርእየት ፡ ወናሁ ፡ ሮቤል ፡ ይሰክብ ፡ ምስሌሃ ፡ ውስተ ፡ ምስካብ ። ወከሠተት ፡ ክንፋ ፡ ወአኀዘቶ ፡ ወአውየወት ፡ ወአእመረት ፡ ከመ ፡ ሮቤል ፡ ውእቱ ፡
 
-E deitou-se com ela; e ela acordou e viu, e eis Robel deitado com ela no leito. E ela descobriu a sua borda, e agarrou-o, e gritou, e soube que era Robel.
+E deitou-se com ela; e ela despertou e viu, e eis Robel deitado com ela no leito. E ela descobriu a sua borda, e agarrou-o, e gritou, e soube que era Robel.
 
 [Nota J33-N04](#j33-n04)
 
@@ -187,7 +187,7 @@ E estes [são] os nomes dos filhos de Yaaqob: o seu primogênito, Robel; Semon, 
 
 ወሐዊሮሙ ፡ ሰገዱ ፡ ለይስሐቅ ፡ ወለርብቃ ። ወሶበ ፡ ርእይዎሙ ፡ ባረክዎ ፡ ለያዕቆብ ፡ ወለኵሎሙ ፡ ውሉዱ ። ወተፈሥሐ ፡ ይስሐቅ ፡ ፈድፋደ ፡ እስመ ፡ ርእየ ፡ ውሉደ ፡ ያዕቆብ ፡ ወልዱ ፡ ዘይንእስ ፡ ወባረኮሙ ።
 
-E, tendo ido, prostraram-se diante de Yeshaq e de Rebqa. E quando os viram, abençoaram Yaaqob e todos os seus filhos. E Yeshaq alegrou-se muitíssimo, pois viu os filhos de Yaaqob, seu filho mais novo, e abençoou-os.
+E, tendo ido, prostraram-se a Yeshaq e a Rebqa. E quando os viram, abençoaram Yaaqob e todos os seus filhos. E Yeshaq alegrou-se muitíssimo, pois viu os filhos de Yaaqob, seu filho mais novo, e abençoou-os.
 
 [Nota J33-N23](#j33-n23)
 

@@ -131,7 +131,7 @@ E serão governantes, e juízes, e chefes para toda a descendência dos filhos d
 
 ኪያከ ፡ ጸውዐት ፡ እምከ ፡ ስመከ ፡ ሌዊሃ ፡ ወበአማን ፡ ጸውዐት ፡ ስመከ ፡ ልጹቆ ፡ ለእግዚአብሔር ፡ ትከውን ፡ ወሱታፌ ፡ ኵሎሙ ፡ ውሉደ ፡ ያዕቆብ ። ማእዱ ፡ ለከ ፡ ትኩን ፡ ወአንተ ፡ ወውሉድከ ፡ ብልዕዋ ፡ ወለኵሉ ፡ ትውልድ ፡ ትኩን ፡ ማእድከ ፡ ምልእተ ፡ ወኢይሕጽጽ ፡ እክልከ ፡ ለኵሉ ፡ ዓለማት ፡
 
-A ti, a tua mãe chamou o teu nome Lewi, e verdadeiramente chamou o teu nome: unido a Egziabher serás, e companheiro de todos os filhos de Yaaqob. A mesa dele seja tua, e tu e os teus filhos comei-a; e por todas as gerações seja a tua mesa cheia, e não falte o teu alimento por todas as eras.
+A ti, a tua mãe chamou o teu nome Lewi, e verdadeiramente chamou o teu nome: unido a Egziabher serás, e companheiro de todos os filhos de Yaaqob. A mesa dele seja tua, e tu e os teus filhos comei-a; e por todas as gerações seja a tua mesa cheia, e não falte o teu mantimento por todas as eras.
 
 [Nota J31-N16](#j31-n16)
 
@@ -179,7 +179,7 @@ E voltou-se e beijou-o de novo e abraçou-o, e alegrou-se grandemente, pois viu 
 
 ወወፅአ ፡ እማእከለ ፡ እገሪሁ ፡ ወወድቀ ፡ ወሰገደ ፡ ሎቱ ፡ ወባረኮሙ ። ወአዕረፈ ፡ ህየ ፡ ቅሩበ ፡ ይስሐቅ ፡ አቡሁ ፡ በይእቲ ፡ ሌሊት ፡ ወበልዑ ፡ ወሰትዩ ፡ በፍሥሓ ፡
 
-E saiu do meio dos seus pés, e caiu e prostrou-se diante dele; e ele os abençoou. E repousou ali, perto de Yeshaq, seu pai, naquela noite, e comeram e beberam com alegria.
+E saiu do meio dos seus pés, e caiu e prostrou-se a ele; e ele os abençoou. E repousou ali, perto de Yeshaq, seu pai, naquela noite, e comeram e beberam com alegria.
 
 [Nota J31-N22](#j31-n22)
 
@@ -359,7 +359,7 @@ CSCO510 p.169-175/PDF186-192, 31:15. መኳንንት: governantes; መሳፍን�
 
 ### J31-N16: Lewi, unido; companheiro; mesa
 
-CSCO510 p.169-175/PDF186-192, 31:16. ልጹቅ: unido (Leslau ləṣuq p.319/PDF371: adhering, attached, close to). Jubileus, com Gn 29:34, tira o nome ሌዊ, Lewi, da raiz unir-se (hebraico lwh): unido a Egziabher serás. O latim tem ad decorem, ligado por Charles e Rönsch a coroa (CSCO511 p.205/PDF242). ኪያከ: a ti, antecipado e retomado depois, como no etíope. ሱታፌ: companheiro (Leslau sutāfe p.517/PDF569: companion, partner; também participação). ማእዱ: a mesa dele, forma do impresso; o latim tem tua mesa. እክል: alimento (Leslau ʾəkl p.15/PDF67: food, bread, grain). Transcrição corrigida contra o impresso: recebido ማዕዱ, impresso ማእዱ; CSCO510 p.172/PDF189, linha 5, ampliação a 5x; lema do aparato ማእዱ (pr. ወ 21; ማዕደ 63). Segunda letra እ, igual à de ማእድከ e ምልእተ nas linhas 6 e 7: a mesa dele.
+CSCO510 p.169-175/PDF186-192, 31:16. ልጹቅ: unido (Leslau ləṣuq p.319/PDF371: adhering, attached, close to). Jubileus, com Gn 29:34, tira o nome ሌዊ, Lewi, da raiz unir-se (hebraico lwh): unido a Egziabher serás. O latim tem ad decorem, ligado por Charles e Rönsch a coroa (CSCO511 p.205/PDF242). ኪያከ: a ti, antecipado e retomado depois, como no etíope. ሱታፌ: companheiro (Leslau sutāfe p.517/PDF569: companion, partner; também participação). ማእዱ: a mesa dele, forma do impresso; o latim tem tua mesa. እክል: mantimento, como no resto do livro (F60) (Leslau ʾəkl p.15/PDF67: food, bread, grain). Transcrição corrigida contra o impresso: recebido ማዕዱ, impresso ማእዱ; CSCO510 p.172/PDF189, linha 5, ampliação a 5x; lema do aparato ማእዱ (pr. ወ 21; ማዕደ 63). Segunda letra እ, igual à de ማእድከ e ምልእተ nas linhas 6 e 7: a mesa dele.
 
 <a id="j31-n17"></a>
 
@@ -395,7 +395,7 @@ CSCO510 p.169-175/PDF186-192, 31:21. ዘበጽድቅ: o [que é] em justiça; se
 
 ### J31-N22: Saiu do meio dos seus pés
 
-CSCO510 p.169-175/PDF186-192, 31:22. ወወፅአ ፡ እማእከለ ፡ እገሪሁ: e saiu do meio dos seus pés, literal; o sujeito é Yaaqob, que estava junto do pai. ሰገደ: prostrou-se.
+CSCO510 p.169-175/PDF186-192, 31:22. ወወፅአ ፡ እማእከለ ፡ እገሪሁ: e saiu do meio dos seus pés, literal; o sujeito é Yaaqob, que estava junto do pai. ሰገደ ፡ ሎቱ: prostrou-se a ele; com ለ, prostrar-se a; com ቅድመ, diante de (F61).
 
 <a id="j31-n23"></a>
 

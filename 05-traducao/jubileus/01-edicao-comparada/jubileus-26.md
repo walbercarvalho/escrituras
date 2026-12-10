@@ -187,7 +187,7 @@ E cheirou o cheiro e a fragrância das suas vestes, e abençoou-o e disse: Eis o
 
 ወየሀብከ ፡ እግዚአብሔር ፡ ወያብዝኅከ ፡ እምጠለ ፡ ሰማይ ፡ ወእምጠለ ፡ ምድር ፡ ወብዝኀ ፡ ስርናይ ፡ ወቅብእ ፡ ያብዝኅ ፡ ለከ ። ወይትቀነዩ ፡ ለከ ፡ አሕዛብ ፡ ወይስግዱ ፡ ለከ ፡ ሕዝብ ፡
 
-E Egziabher te dê e te multiplique do orvalho do céu e do orvalho da terra, e abundância de trigo e de óleo multiplique para ti; e sirvam-te as nações, e prostre-se diante de ti o povo.
+E Egziabher te dê e te multiplique do orvalho do céu e do orvalho da terra, e abundância de trigo e de óleo multiplique para ti; e sirvam-te as nações, e prostre-se a ti o povo.
 
 [Nota J26-N23](#j26-n23)
 
@@ -195,7 +195,7 @@ E Egziabher te dê e te multiplique do orvalho do céu e do orvalho da terra, e 
 
 ኩን ፡ እግዚአ ፡ ለአኀዊከ ፡ ወይስግዱ ፡ ለከ ፡ ውሉደ ፡ እምከ ፡ ወኵሎን ፡ በረከት ፡ ዘባረከኒ ፡ እግዚአብሔር ፡ ወባረኮ ፡ ለአብርሃም ፡ አቡየ ፡ ይኩና ፡ ለከ ፡ ወለዘርእከ ፡ እስከ ፡ ለዓለም ፡ ዘይረግመከ ፡ ርጉም ፡ ወዘይባርከከ ፡ ቡሩክ ።
 
-Sê senhor para os teus irmãos, e prostrem-se diante de ti os filhos da tua mãe; e todas as bênçãos com que Egziabher me abençoou e abençoou Abreham, meu pai, sejam para ti e para a tua descendência até sempre. Quem te amaldiçoar [seja] maldito, e quem te abençoar, abençoado.
+Sê senhor para os teus irmãos, e prostrem-se a ti os filhos da tua mãe; e todas as bênçãos com que Egziabher me abençoou e abençoou Abreham, meu pai, sejam para ti e para a tua descendência até sempre. Quem te amaldiçoar [seja] maldito, e quem te abençoar, abençoado.
 
 [Nota J26-N24](#j26-n24)
 

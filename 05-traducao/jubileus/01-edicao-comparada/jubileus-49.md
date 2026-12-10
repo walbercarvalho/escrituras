@@ -19,7 +19,7 @@ Lembra-te do mandamento que Egziabher te ordenou acerca da Fasika: que [a] faça
 
 እስመ ፡ በዛቲ ፡ ሌሊት ፡ ቀዳሜ ፡ በዓል ፡ ይእቲ ፡ ወቀዳሜ ፡ ፍሥሐ ፡ ይእቲ ፡ አንትሙ ፡ ትነብሩ ፡ ትብልዑ ፡ ጳስካ ፡ በግብጽ ። ወኵሎን ፡ ኀይላቲሁ ፡ ለመስቴማ ፡ ተፈነወ ፡ ከመ ፡ ይቅትል ፡ ኵሎ ፡ በኵረ ፡ በምድረ ፡ ግብጽ ፡ እምበኵሩ ፡ ለፈርዖን ፡ እስከ ፡ በኵረ ፡ ላእኪት ፡ ፄዋዊት ፡ እንተ ፡ ማሕረፅ ፡ ወላዕለ ፡ እንስሳኒ ፡
 
-Porque nesta noite é o início da festa e é o início da alegria. Vós estáveis comendo a Paska no Gebts, e todas as forças de Mastema foram enviadas para matar todo primogênito na terra do Gebts, desde o primogênito do Faron até o primogênito da criada cativa que [está] no moinho, e também sobre o gado.
+Porque nesta noite é o início da festa e é o início da alegria. Vós estáveis comendo a Paska no Gebts, e todas as forças de Mastema foram enviadas para matar todo primogênito na terra do Gebts, desde o primogênito de Faron até o primogênito da criada cativa que [está] no moinho, e também sobre o gado.
 
 [Nota J49-N02](#j49-n02)
 

@@ -75,3 +75,9 @@ O texto acima é a análise feita antes da tradução e fica como histórico. On
 - 46:6: በዕለት, no dia[?], literal; durante o dia seria maʿālta (Leslau ʿəlat p.603/PDF655).
 - 46:13: ወእመ ፡ አኮሰ, e, se não, porém: o -ሰ é a partícula porém.
 - 46:14: ሊቃነ ፡ ገባር, chefes de trabalhadores, locução do Leslau (liqa gabbār p.178/PDF230); sem [?].
+
+### Decisões de Walber F59 a F66, 10/12/2026
+
+Valem também estas leituras:
+
+- Faron: sem artigo em todo o livro (F63); mudaram as ocorrências dos capítulos 43 a 49.

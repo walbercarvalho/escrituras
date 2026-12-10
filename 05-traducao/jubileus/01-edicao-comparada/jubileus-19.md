@@ -51,7 +51,7 @@ E Egziabher lhe deu graça diante de todos os que o viam. E pediu com mansidão 
 
 ወእሙንቱሂ ፡ ያስተበቍዕዎ ፡ እንዘ ፡ ይብሉ ፡ ነሀብከ ፡ በከ ፡ ወኢነሥአ ፡ እምእዴሆሙ ፡ በከ ፡ እስመ ፡ ወሀበ ፡ ሤጦ ፡ ለመካን ፡ ብሩረ ፡ ፍጹመ ። ወሰገደ ፡ ሎሙ ፡ ካዕበ ፡ ወእምዝ ፡ ቀበረ ፡ በድኖ ፡ ውስተ ፡ በዐት ፡ ዘካዕበት ።
 
-E eles também lhe suplicavam, dizendo: Damos-te de graça. E ele não [a] tomou da mão deles de graça, pois deu o preço do lugar, prata completa. E prostrou-se diante deles outra vez, e depois sepultou o seu morto na caverna dupla.
+E eles também lhe suplicavam, dizendo: Damos-te de graça. E ele não [a] tomou da mão deles de graça, pois deu o preço do lugar, prata completa. E prostrou-se a eles outra vez, e depois sepultou o seu morto na caverna dupla.
 
 [Nota J19-N06](#j19-n06)
 

@@ -67,7 +67,7 @@ E enquanto examinava nos objetos deles, do maior começou e terminou no menor, e
 
 ወሠጠጡ ፡ አልባሲሆሙ ፡ ወጸዐኑ ፡ ዲበ ፡ አእዱጊሆሙ ፡ ወተመይጡ ፡ ሀገረ ፡ ወበጽሑ ፡ ቤቶ ፡ ለዮሴፍ ፡ ወሰገዱ ፡ ሎቱ ፡ ኵሎሙ ፡ በገጾሙ ፡ ውስተ ፡ ምድር ።
 
-E rasgaram as suas vestes, e carregaram sobre os seus jumentos, e voltaram à cidade, e chegaram à casa de Yosef, e todos se prostraram diante dele com o rosto em terra.
+E rasgaram as suas vestes, e carregaram sobre os seus jumentos, e voltaram à cidade, e chegaram à casa de Yosef, e todos se prostraram a ele com o rosto em terra.
 
 [Nota J43-N08](#j43-n08)
 
@@ -155,7 +155,7 @@ Depressa descei, vós e as vossas casas, e não pereçais na fome, e não vos en
 
 ወዜንውዎ ፡ ለአቡየ ፡ ከመ ፡ ዓዲ ፡ ሕያው ፡ አነ ፡ ወአንትሙኒ ፡ ናሁ ፡ ትሬእዩ ፡ ከመ ፡ ሠርዐኒ ፡ እግዚአብሔር ፡ ከመ ፡ እንተ ፡ አቡሁ ፡ ለፈርዖን ፡ ወከመ ፡ እመብል ፡ ውስተ ፡ ቤቱ ፡ ወዲበ ፡ ኵሉ ፡ ምድረ ፡ ግብጽ ፡
 
-E anunciai ao meu pai que ainda estou vivo; e vós também, eis que vedes que Egziabher me estabeleceu como pai do Faron, e para que eu domine na sua casa e sobre toda a terra do Gebts.
+E anunciai ao meu pai que ainda estou vivo; e vós também, eis que vedes que Egziabher me estabeleceu como pai de Faron, e para que eu domine na sua casa e sobre toda a terra do Gebts.
 
 [Nota J43-N19](#j43-n19)
 
@@ -171,7 +171,7 @@ E anunciai ao meu pai toda a minha honra, e tudo o que Egziabher me deu de rique
 
 ወወሀቦሙ ፡ በቃለ ፡ አፈ ፡ ፈርዖን ፡ ሰረገላተ ፡ ወሥንቀ ፡ ለፍኖት ፡ ወወሀቦሙ ፡ ለኵሎሙ ፡ አልባሰ ፡ ሕብር ፡ ወብሩረ ።
 
-E deu-lhes, pela palavra da boca do Faron, carros e provisões para o caminho; e deu a todos eles vestes de cor e prata.
+E deu-lhes, pela palavra da boca de Faron, carros e provisões para o caminho; e deu a todos eles vestes de cor e prata.
 
 [Nota J43-N21](#j43-n21)
 
@@ -311,9 +311,9 @@ CSCO510 p.224-228/PDF241-245, 43:18. ኢትተክዙ: não vos entristeçais (Le
 
 <a id="j43-n19"></a>
 
-### J43-N19: Como pai do Faron; dominar
+### J43-N19: Como pai de Faron; dominar
 
-CSCO510 p.224-228/PDF241-245, 43:19. ከመ ፡ እንተ: como, igual ao ὡς da LXX e ao sicut do latim (CSCO511 p.287/PDF324). አቡሁ ፡ ለፈርዖን: o pai do Faron, genitivo com sufixo, como ቤቶ ፡ ለዮሴፍ em 43:8; o inglês dá a father to the pharaoh (CSCO511 p.287/PDF324). እመብል: domine, como o glossário (40:8, 10:6 e 19:28).
+CSCO510 p.224-228/PDF241-245, 43:19. ከመ ፡ እንተ: como, igual ao ὡς da LXX e ao sicut do latim (CSCO511 p.287/PDF324). አቡሁ ፡ ለፈርዖን: o pai de Faron, genitivo com sufixo, como ቤቶ ፡ ለዮሴፍ em 43:8; o inglês dá a father to the pharaoh (CSCO511 p.287/PDF324). እመብል: domine, como o glossário (40:8, 10:6 e 19:28).
 
 <a id="j43-n20"></a>
 

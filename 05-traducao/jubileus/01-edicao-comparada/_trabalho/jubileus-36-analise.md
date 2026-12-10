@@ -103,3 +103,9 @@ Data: 08/12/2026. CSCO510 p.196-201/PDF213-218, imagens abertas na conferência 
 Valem também estas leituras ([relatório](revisao/revisor/RELATORIO.md)):
 
 - 36:14: ወአልብየ ፡ ዘእብል, não tenho o que dizer.
+
+### Decisões de Walber F59 a F66, 10/12/2026
+
+Valem também estas leituras:
+
+- ሰገደ: com ለ, prostrar-se a; com ቅድመ, diante de (F61). Mudaram 19:6, 20:8, 20:9, 26:23, 26:24, 31:22, 33:23, 36:5 e 43:8.

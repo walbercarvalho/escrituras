@@ -55,3 +55,9 @@ Data: 09/12/2026. CSCO510 p.239-241/PDF256-258, imagens abertas na conferência 
 Valem também estas leituras ([relatório](revisao/revisor/RELATORIO.md)):
 
 - 47:8: ዐስብ, salário.
+
+### Decisões de Walber F59 a F66, 10/12/2026
+
+Valem também estas leituras:
+
+- Faron: sem artigo em todo o livro (F63); mudaram as ocorrências dos capítulos 43 a 49.

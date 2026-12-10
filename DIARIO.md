@@ -922,3 +922,11 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Verificação: 1308 registros, 0 falhas. Sem inspeção visual do HTML.
 - Pendente: aprovação integral de Walber e as 185 marcas [?] (F28).
 
+## 10/12/2026: Jubileus, oito pontos do revisor decididos (F59 a F66)
+
+- Walber respondeu às oito perguntas, uma de cada vez, todas pela recomendação. Antes de perguntar foram abertos Leslau naqha p.399/PDF451, o aparato de 9:5 (CSCO510 p.58/PDF75) e CSCO511 p.57/PDF94 e p.134/PDF171.
+- Aplicadas 47 trocas por script (05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/pontos/aplicar.py): F59 3, F60 7, F61 10, F62 2 notas, F63 20, F64 2 notas, F65 1 nota, F66 2.
+- Duas falhas do agente nas perguntas, corrigidas no registro: እክል tem 7 ocorrências, não 8; a pergunta 6 grafou ጅ por ኅ.
+- GLOSSARIO, REVISAO-PENDENTE, análises e balanço atualizados; livro gerado de novo; verificação a seguir no commit.
+- Continuam abertos do revisor 8:10, 10:7 e 42:13, e os pontos para Walber de cada lote no GLOSSARIO.md.
+

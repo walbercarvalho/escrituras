@@ -65,3 +65,9 @@ Data: 09/12/2026. CSCO510 p.234-236/PDF251-253, imagens abertas na conferência 
 ## 45:16
 
 ወወሀቦ ፡ ኵሎ ፡ መጻሕፍቲሁ ፡ ወመጻሕፍተ ፡ አበዊሁ ፡ ለሌዊ ፡ ወልዱ, e deu todos os seus livros e os livros dos seus pais a Lewi, seu filho. ከመ ፡ ይዕቀቦን ፡ ወከመ ፡ የሐድሶን ፡ ለውሉዱ ፡ እስከ ፡ ዛቲ ፡ ዕለት, para que os guardasse e para que os renovasse para os seus filhos até este dia; ሐደሰ, renovar; sufixo feminino plural, os livros.
+
+### Decisões de Walber F59 a F66, 10/12/2026
+
+Valem também estas leituras:
+
+- Faron: sem artigo em todo o livro (F63); mudaram as ocorrências dos capítulos 43 a 49.

@@ -101,3 +101,9 @@ Valem também estas leituras ([relatório da releitura 47-50](revisao/lote-47-50
 Valem também estas leituras ([relatório](revisao/revisor/RELATORIO.md)):
 
 - 48:9: ያውድቀ tem o sufixo -ከ assimilado ao ቅ (ያውድቀከ no ms. 25); fazer-te cair, sem colchetes.
+
+### Decisões de Walber F59 a F66, 10/12/2026
+
+Valem também estas leituras:
+
+- Faron: sem artigo em todo o livro (F63); mudaram as ocorrências dos capítulos 43 a 49.

@@ -53,3 +53,10 @@ Data: 08/12/2026. CSCO510 p.111-114/PDF128-131, imagens abertas na conferência 
 ## 20:13
 
 ወተደመሩ ፡ እሉ ፡ ምስለ ፡ እሉ, e misturaram-se estes com aqueles. ወተጸውዐ ፡ ስሞሙ ፡ ዐረብ ፡ ወእስማዔላዊያን, e o nome deles foi chamado Arab e Esmaelawiyan.
+
+### Decisões de Walber F59 a F66, 10/12/2026
+
+Valem também estas leituras:
+
+- እክል: mantimento nas 7 ocorrências (F60); mudaram 11:22 e 15:2 (grão), 20:9 (pão) e 31:16 (alimento).
+- ሰገደ: com ለ, prostrar-se a; com ቅድመ, diante de (F61). Mudaram 19:6, 20:8, 20:9, 26:23, 26:24, 31:22, 33:23, 36:5 e 43:8.

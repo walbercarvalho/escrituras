@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወኀደረ ፡ በይእቲ ፡ ሌሊት ፡ ውስተ ፡ ቤቴል ፡ ወሐለመ ፡ ሌዊ ፡ ከመ ፡ ሤምዎ ፡ ወረሰይዎ ፡ ለክህነት ፡ ለአምላክ ፡ ልዑል ፡ ኪያሁ ፡ ወውሉዶ ፡ እስከ ፡ ለዓለም ። ወነቅሀ ፡ እምንዋሙ ፡ ወባረኮ ፡ ለእግዚአብሔር ።
 
-E pernoitou naquela noite em Betel; e Lewi sonhou que o tinham constituído e feito para o sacerdócio do Amlak Altíssimo, a ele e aos seus filhos, para sempre. E acordou do seu sono e bendisse Egziabher.
+E pernoitou naquela noite em Betel; e Lewi sonhou que o tinham constituído e feito para o sacerdócio do Amlak Altíssimo, a ele e aos seus filhos, para sempre. E despertou do seu sono e bendisse Egziabher.
 
 [Nota J32-N01](#j32-n01)
 
@@ -211,7 +211,7 @@ E Yaaqob disse: Egzio, como me lembrarei de tudo como li e vi? E disse-lhe: Eu t
 
 ወዐርገ ፡ እምኀቤሁ ። ወነቅሀ ፡ እምንዋሙ ፡ ወተዘከረ ፡ ኵሎ ፡ ዘአንበበ ፡ ወዘርእየ ፡ ወጸሐፈ ፡ ኵሎ ፡ ነገረ ፡ ዘአንበበ ፡ ወዘርእየ ፡
 
-E subiu de junto dele. E acordou do seu sono e lembrou-se de tudo o que lera e vira, e escreveu todas as palavras que lera e vira.
+E subiu de junto dele. E despertou do seu sono e lembrou-se de tudo o que lera e vira, e escreveu todas as palavras que lera e vira.
 
 [Nota J32-N26](#j32-n26)
 

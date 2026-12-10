@@ -19,7 +19,7 @@ E no quinto ano da quarta semana deste jubileu, no terceiro mês, na metade do m
 
 ወአዕረገ ፡ መሥዋዕተ ፡ ሐዲሰ ፡ ዲበ ፡ ምሥዋዕ ፡ ቀዳሜ ፡ እክል ፡ ለእግዚአብሔር ። ላህመ ፡ ወበሐኰ ፡ ወበግዐ ፡ ዲበ ፡ ምሥዋዕ ፡ ጽንሓሐ ፡ ለእግዚአብሔር ፡ ወመሥዋዕቶሙ ፡ ወሞጻሕቶሙ ፡ አዕረገ ፡ ኵሎ ፡ ዲበ ፡ ምሥዋዕ ፡ ምስለ ፡ ስኂን ።
 
-E ofereceu um sacrifício novo sobre o altar, primícias do grão para Egziabher: um boi, e um carneiro, e uma ovelha, sobre o altar, oferta queimada para Egziabher; e os sacrifícios deles e as libações deles, ofereceu tudo sobre o altar com incenso aromático.
+E ofereceu um sacrifício novo sobre o altar, primícias do mantimento para Egziabher: um boi, e um carneiro, e uma ovelha, sobre o altar, oferta queimada para Egziabher; e os sacrifícios deles e as libações deles, ofereceu tudo sobre o altar com incenso aromático.
 
 [Nota J15-N02](#j15-n02)
 
@@ -297,7 +297,7 @@ CSCO510 p.87-93/PDF104-110, 15:2. Comparado com o apoio CSCO511 p.87-94/PDF124-1
 
 ### J15-N03: Sem escolha difícil
 
-CSCO510 p.87-93/PDF104-110, 15:3. Comparado com o apoio CSCO511 p.87-94/PDF124-131: sem diferença de sentido que pedisse ajuste. Forma impressa da quarta palavra: እምላከ, com እ inicial (CSCO510 p.87/PDF104, linha 8, ampliação, comparada com o እ de እግዚአብሔር na mesma linha); o lema do aparato e a forma recebida têm አምላከ; fica a forma recebida, como no Amlak do glossário.
+CSCO510 p.87-93/PDF104-110, 15:3. Comparado com o apoio CSCO511 p.87-94/PDF124-131: sem diferença de sentido que pedisse ajuste. Forma impressa da quarta palavra: እምላከ, com እ inicial (CSCO510 p.87/PDF104, linha 8, ampliação, comparada com o እ de እግዚአብሔር na mesma linha); o lema do aparato e a forma recebida têm አምላከ; fica a forma recebida, como no Amlak do glossário. አምላከ ፡ ሰዳይ: አምላከ está na forma de construção, que ao pé da letra diria Amlak de Saday; Saday é o nome do próprio Deus (15:3), e o português fica Amlak Saday (F62).
 
 <a id="j15-n04"></a>
 

@@ -99,3 +99,9 @@ Data: 08/12/2026. CSCO510 p.66-72/PDF83-89, imagens abertas na conferência inte
 ## 11:24
 
 ወገብሩ ፡ ከመዝ ፡ ላዕለ ፡ ኵሉ ፡ ድጕረ ፡ ዕርፍ ፡ መልዕልተ ፡ ምድር. ወዘርኡ ፡ ወገብሩ ፡ ኵሉ ፡ ምድር, e semearam e trabalharam toda a terra. ዘከመ ፡ አዘዞሙ ፡ አብራም. ወኢይፈርሁ ፡ እንከ ፡ እምአዕዋፍ.
+
+### Decisões de Walber F59 a F66, 10/12/2026
+
+Valem também estas leituras:
+
+- እክል: mantimento nas 7 ocorrências (F60); mudaram 11:22 e 15:2 (grão), 20:9 (pão) e 31:16 (alimento).

@@ -103,3 +103,10 @@ Data: 09/12/2026. CSCO510 p.224-228/PDF241-245, imagens abertas na conferência 
 Valem também estas leituras ([relatório](revisao/revisor/RELATORIO.md)):
 
 - 43:20: ክብር, honra.
+
+### Decisões de Walber F59 a F66, 10/12/2026
+
+Valem também estas leituras:
+
+- ሰገደ: com ለ, prostrar-se a; com ቅድመ, diante de (F61). Mudaram 19:6, 20:8, 20:9, 26:23, 26:24, 31:22, 33:23, 36:5 e 43:8.
+- Faron: sem artigo em todo o livro (F63); mudaram as ocorrências dos capítulos 43 a 49.

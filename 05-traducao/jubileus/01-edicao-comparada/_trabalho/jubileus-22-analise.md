@@ -127,3 +127,9 @@ Data: 08/12/2026. CSCO510 p.119-125/PDF136-142, imagens abertas na conferência 
 Valem também estas leituras ([relatório](revisao/revisor/RELATORIO.md)):
 
 - 22:28: os dois com do português ficam entre colchetes; a construção ዘበኵሉ ፡ ልብየ fica para revisão.
+
+### Decisões de Walber F59 a F66, 10/12/2026
+
+Valem também estas leituras:
+
+- 22:28: o que [está] em todo o meu coração e o que [está] na minha misericórdia; sai o [com] que o ge’ez não tem (F66).

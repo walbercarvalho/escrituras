@@ -144,3 +144,10 @@ Valem também estas leituras ([relatório](revisao/revisor/RELATORIO.md)):
 
 - 15:4, 15:9, 15:11: ማእከሌየ ፡ ወማእከሌ-, entre mim e entre ti/vós.
 - 15:11: ተከሰቡ, passivo-reflexivo; ሮስ, macho, primeira ocorrência.
+
+### Decisões de Walber F59 a F66, 10/12/2026
+
+Valem também estas leituras:
+
+- እክል: mantimento nas 7 ocorrências (F60); mudaram 11:22 e 15:2 (grão), 20:9 (pão) e 31:16 (alimento).
+- አምላከ ፡ ሰዳይ: fica Amlak Saday, com a forma de construção explicada nas notas de 15:3 e 27:11 (F62).

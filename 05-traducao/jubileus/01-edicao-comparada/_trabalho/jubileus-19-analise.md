@@ -125,3 +125,9 @@ Data: 08/12/2026. CSCO510 p.105-111/PDF122-128, imagens abertas na conferência 
 ## 19:31
 
 ወአፍቀረቶ ፡ ርብቃ ፡ ለያዕቆብ ፡ በኵሉ ፡ ልባ ፡ ወበኵሉ ፡ መንፈሳ, e Rebqa amou Yaaqob com todo o seu coração e com todo o seu espírito. ብዙኀ ፡ ፈድፋደ ፡ እምነ ፡ ዔሳው, muito, muito mais do que Esaw. ወይስሐቅ ፡ ያፈቅሮ ፡ ለዔሳው ፡ ፈድፋደ ፡ እምያዕቆብ, e Yeshaq amava Esaw muito mais do que Yaaqob.
+
+### Decisões de Walber F59 a F66, 10/12/2026
+
+Valem também estas leituras:
+
+- ሰገደ: com ለ, prostrar-se a; com ቅድመ, diante de (F61). Mudaram 19:6, 20:8, 20:9, 26:23, 26:24, 31:22, 33:23, 36:5 e 43:8.

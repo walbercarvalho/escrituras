@@ -129,3 +129,10 @@ Data: 08/12/2026. CSCO510 p.169-175/PDF186-192, imagens abertas na conferência 
 ## 31:32
 
 ወይቤ, e disse. ይእዜ ፡ አእመርኩ, agora soube. ከመ ፡ ብየ ፡ ተስፋ ፡ ዘለዓለም, que tenho esperança eterna; ብየ, em mim, tenho; ተስፋ, esperança. ወለውሉድየሂ, e para os meus filhos também. በቅድመ ፡ አምላከ ፡ ኵሉ, diante do Amlak de tudo. ወከመዝ ፡ ሥሩዕ ፡ በእንተ ፡ ክልኤሆሙ, e assim [está] ordenado a respeito dos dois. ወያዐርጉ ፡ ሎሙ ፡ በስምዕ ፡ ዘለዓለም ፡ ውስተ ፡ ጽላተ ፡ ሰማይ, e fazem subir para eles, em testemunho eterno, nas tábuas do céu. በከመ ፡ ባረኮሙ ፡ ይስሐቅ, como Yeshaq os abençoou.
+
+### Decisões de Walber F59 a F66, 10/12/2026
+
+Valem também estas leituras:
+
+- እክል: mantimento nas 7 ocorrências (F60); mudaram 11:22 e 15:2 (grão), 20:9 (pão) e 31:16 (alimento).
+- ሰገደ: com ለ, prostrar-se a; com ቅድመ, diante de (F61). Mudaram 19:6, 20:8, 20:9, 26:23, 26:24, 31:22, 33:23, 36:5 e 43:8.

@@ -43,7 +43,7 @@ E sede, meus filhos, entre vós, amando os vossos irmãos como o homem que ama a
 
 ወበእንተ ፡ ነገረ ፡ ጣዖት ፡ አነ ፡ እጌሥጸክሙ ፡ ከመ ፡ ትመንንዎሙ ፡ ወትፃረርዎሙ ፡ ወከመ ፡ ኢታፍቅርዎሙ ፡ እስመ ፡ ስሕተት ፡ ምሉኣን ፡ እሙንቱ ፡ ለእለ ፡ ያመልክዎሙ ፡ ወለእለ ፡ ይሰግዱ ፡ ሎሙ ።
 
-E a respeito da coisa dos ídolos, eu vos admoesto que os desprezeis e lhes sejais inimigos, e que não os ameis, pois estão cheios de erro para os que os adoram e para os que se prostram diante deles.
+E a respeito da coisa dos ídolos, eu vos admoesto que os desprezeis e lhes sejais inimigos, e que não os ameis, pois estão cheios de erro para os que os adoram e para os que se prostram a eles.
 
 [Nota J36-N05](#j36-n05)
 

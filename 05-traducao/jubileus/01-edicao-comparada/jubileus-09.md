@@ -157,7 +157,7 @@ CSCO510 p.57-60/PDF74-77, 9:4. Kaladewon e Ewfratis como impressos; o apoio dá 
 
 ### J09-N05: Mespetomya
 
-CSCO510 p.57-60/PDF74-77, 9:5. Grafias do impresso: Mespetomya, Efratis, Kaladawyan, Arara. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Nomes escritos pela regra única do glossário, primeira ordem a e sexta ordem pronunciada e, revista na finalização de 08/12/2026. Transcrição corrigida contra o impresso: recebido ጢግሮስ, impresso ጢግሪስ; CSCO510 p.58/PDF75, linha 4 do texto, ampliação; lema do aparato ጢግሪስ (-ሮስ 42 47 58 63). Terceira letra ሪ, igual à de ለጢግሪስ em 9:2. A forma recebida é a de outros manuscritos. Nome próprio.
+CSCO510 p.57-60/PDF74-77, 9:5. Grafias do impresso: Mespetomya, Efratis, Kaladawyan, Arara. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Nomes escritos pela regra única do glossário, primeira ordem a e sexta ordem pronunciada e, revista na finalização de 08/12/2026. Transcrição corrigida contra o impresso: recebido ጢግሮስ, impresso ጢግሪስ; CSCO510 p.58/PDF75, linha 4 do texto, ampliação; lema do aparato ጢግሪስ (-ሮስ 42 47 58 63). Terceira letra ሪ, igual à de ለጢግሪስ em 9:2. A forma recebida é a de outros manuscritos. Nome próprio. አራራ: Arara, forma do texto crítico; os mss. 21 e 63 têm አራራት, Ararat, a forma das outras ocorrências do livro (5:28, 7:1, 8:21, 10:15, 10:19), e a tradução do editor mantém Arara (aparato CSCO510 p.58/PDF75; CSCO511 p.57/PDF94). Fica sem identificação (F65).
 
 <a id="j09-n06"></a>
 

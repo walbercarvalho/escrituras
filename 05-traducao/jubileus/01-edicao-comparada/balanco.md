@@ -165,7 +165,7 @@ Permanecem 185 marcas [?] em 165 unidades; no rascunho eram 244 em 208. A frente
 
 Pontos que pedem consulta além do Leslau: formas sem verbete (por exemplo 44:19 e 44:27 serva, 48:10 males, 49:15 ferir); palavra grega com grafia divergente do dicionário (48:2 abeto); raiz que o dicionário registra com outra letra (50:11 aceita); passagens que o editor julga corrompidas. O Lexicon de Dillmann, citado nas notas do CSCO511, não está na pasta; obtê-lo passaria pela apresentação da F14.
 
-Pontos sem troca, levantados na revisão e guardados para Walber em REVISAO-PENDENTE.md e nos relatórios: ነቅሀ, despertou (7:10, 40:1) e acordou (32:1, 32:26, 33:4); እክል com quatro palavras (pão, mantimento, grão, alimento); ሰገደ ፡ ለ; አምላከ ፡ ሰዳይ em construto; Faron sem artigo até o capítulo 41 e o Faron depois; ሞትከ em 6:38 e 35:9; Arara em 9:5; a construção de 22:28. Cada relatório de lote tem a sua lista de pontos para Walber. Não foi implementado sistema de validação (F28).
+Pontos do revisor independente decididos por Walber em 10/12/2026 (F59 a F66): despertou para ነቅሀ, mantimento para እክል, prostrar-se a para ሰገደ ፡ ለ, Amlak Saday com nota, Faron sem artigo, depois da tua morte com nota, Arara com nota e a redação de 22:28; 47 trocas ([registro](_trabalho/revisao/pontos/aplicadas.json)). Continuam abertos 8:10, 10:7 e 42:13. Cada relatório de lote tem a sua lista de pontos para Walber. Não foi implementado sistema de validação (F28).
 
 ## 9. Entregas, conferência e histórico
 

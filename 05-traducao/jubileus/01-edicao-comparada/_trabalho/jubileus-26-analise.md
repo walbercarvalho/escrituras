@@ -141,3 +141,9 @@ Data: 08/12/2026. CSCO510 p.143-148/PDF160-165, imagens abertas na conferência 
 ## 26:35
 
 ወይትሜአከ ፡ ዔሳው ፡ ያዕቆብሃ, e Esaw guardava rancor contra Yaaqob; ተማዐከ, irritar-se, guardar rancor, a conferir. በእንተ ፡ በረከት ፡ እንተ ፡ ባረኮ ፡ አቡሁ, por causa da bênção com que o seu pai o abençoou. ወይቤ ፡ በልቡ, e disse no seu coração. ይእዜኒ ፡ ይበጽሕ ፡ መዋዕለ ፡ ላሐ ፡ አቡየ, agora chegarão os dias do luto do meu pai; ላሐ, luto, como 23:7; መዋዕለ em acusativo com verbo singular. ወእቀትሎ ፡ ለያዕቆብ ፡ እኁየ, e matarei Yaaqob, meu irmão.
+
+### Decisões de Walber F59 a F66, 10/12/2026
+
+Valem também estas leituras:
+
+- ሰገደ: com ለ, prostrar-se a; com ቅድመ, diante de (F61). Mudaram 19:6, 20:8, 20:9, 26:23, 26:24, 31:22, 33:23, 36:5 e 43:8.

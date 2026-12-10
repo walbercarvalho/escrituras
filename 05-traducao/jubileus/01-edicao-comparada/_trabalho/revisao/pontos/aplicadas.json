@@ -1,0 +1,331 @@
+[
+  {
+    "decisao": "F59",
+    "unidade": "32:1",
+    "campo": "portugues",
+    "antigo": "E acordou do seu sono",
+    "novo": "E despertou do seu sono"
+  },
+  {
+    "decisao": "F59",
+    "unidade": "32:26",
+    "campo": "portugues",
+    "antigo": "E acordou do seu sono",
+    "novo": "E despertou do seu sono"
+  },
+  {
+    "decisao": "F59",
+    "unidade": "33:4",
+    "campo": "portugues",
+    "antigo": "e ela acordou e viu",
+    "novo": "e ela despertou e viu"
+  },
+  {
+    "decisao": "F60",
+    "unidade": "11:22",
+    "campo": "portugues",
+    "antigo": "grão suficiente",
+    "novo": "mantimento suficiente"
+  },
+  {
+    "decisao": "F60",
+    "unidade": "11:22",
+    "campo": "nota_titulo",
+    "antigo": "Grão suficiente",
+    "novo": "Mantimento suficiente"
+  },
+  {
+    "decisao": "F60",
+    "unidade": "11:22",
+    "campo": "nota",
+    "antigo": "እክለ ፡ እኩለ: grão suficiente",
+    "novo": "እክለ ፡ እኩለ: mantimento suficiente (F60)"
+  },
+  {
+    "decisao": "F60",
+    "unidade": "15:2",
+    "campo": "portugues",
+    "antigo": "primícias do grão",
+    "novo": "primícias do mantimento"
+  },
+  {
+    "decisao": "F60",
+    "unidade": "20:9",
+    "campo": "portugues",
+    "antigo": "o teu pão e a tua água",
+    "novo": "o teu mantimento e a tua água"
+  },
+  {
+    "decisao": "F60",
+    "unidade": "31:16",
+    "campo": "portugues",
+    "antigo": "o teu alimento",
+    "novo": "o teu mantimento"
+  },
+  {
+    "decisao": "F60",
+    "unidade": "31:16",
+    "campo": "nota",
+    "antigo": "እክል: alimento (",
+    "novo": "እክል: mantimento, como no resto do livro (F60) ("
+  },
+  {
+    "decisao": "F61",
+    "unidade": "19:6",
+    "campo": "portugues",
+    "antigo": "prostrou-se diante deles",
+    "novo": "prostrou-se a eles"
+  },
+  {
+    "decisao": "F61",
+    "unidade": "20:8",
+    "campo": "portugues",
+    "antigo": "nem vos prostreis diante deles",
+    "novo": "nem vos prostreis a eles"
+  },
+  {
+    "decisao": "F61",
+    "unidade": "20:9",
+    "campo": "portugues",
+    "antigo": "prostrai-vos diante dele",
+    "novo": "prostrai-vos a ele"
+  },
+  {
+    "decisao": "F61",
+    "unidade": "26:23",
+    "campo": "portugues",
+    "antigo": "prostre-se diante de ti",
+    "novo": "prostre-se a ti"
+  },
+  {
+    "decisao": "F61",
+    "unidade": "26:24",
+    "campo": "portugues",
+    "antigo": "prostrem-se diante de ti",
+    "novo": "prostrem-se a ti"
+  },
+  {
+    "decisao": "F61",
+    "unidade": "31:22",
+    "campo": "portugues",
+    "antigo": "prostrou-se diante dele",
+    "novo": "prostrou-se a ele"
+  },
+  {
+    "decisao": "F61",
+    "unidade": "33:23",
+    "campo": "portugues",
+    "antigo": "prostraram-se diante de Yeshaq e de Rebqa",
+    "novo": "prostraram-se a Yeshaq e a Rebqa"
+  },
+  {
+    "decisao": "F61",
+    "unidade": "36:5",
+    "campo": "portugues",
+    "antigo": "que se prostram diante deles",
+    "novo": "que se prostram a eles"
+  },
+  {
+    "decisao": "F61",
+    "unidade": "43:8",
+    "campo": "portugues",
+    "antigo": "se prostraram diante dele",
+    "novo": "se prostraram a ele"
+  },
+  {
+    "decisao": "F61",
+    "unidade": "31:22",
+    "campo": "nota",
+    "antigo": "ሰገደ: prostrou-se.",
+    "novo": "ሰገደ ፡ ሎቱ: prostrou-se a ele; com ለ, prostrar-se a; com ቅድመ, diante de (F61)."
+  },
+  {
+    "decisao": "F62",
+    "unidade": "15:3",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "አምላከ ፡ ሰዳይ: አምላከ está na forma de construção, que ao pé da letra diria Amlak de Saday; Saday é o nome do próprio Deus (15:3), e o português fica Amlak Saday (F62)."
+  },
+  {
+    "decisao": "F62",
+    "unidade": "27:11",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "አምላከ ፡ ሰዳይ: አምላከ está na forma de construção, que ao pé da letra diria Amlak de Saday; Saday é o nome do próprio Deus (15:3), e o português fica Amlak Saday (F62)."
+  },
+  {
+    "decisao": "F63",
+    "unidade": "43:19",
+    "campo": "portugues",
+    "antigo": "E anunciai ao meu pai que ainda estou vivo; e vós também, eis que vedes que Egziabher me estabeleceu como pai do Faron, e para que eu domine na sua casa e sobre toda a terra do Gebts.",
+    "novo": "E anunciai ao meu pai que ainda estou vivo; e vós também, eis que vedes que Egziabher me estabeleceu como pai de Faron, e para que eu domine na sua casa e sobre toda a terra do Gebts."
+  },
+  {
+    "decisao": "F63",
+    "unidade": "43:19",
+    "campo": "nota",
+    "antigo": "CSCO510 p.224-228/PDF241-245, 43:19. ከመ ፡ እንተ: como, igual ao ὡς da LXX e ao sicut do latim (CSCO511 p.287/PDF324). አቡሁ ፡ ለፈርዖን: o pai do Faron, genitivo com sufixo, como ቤቶ ፡ ለዮሴፍ em 43:8; o inglês dá a father to the pharaoh (CSCO511 p.287/PDF324). እመብል: domine, como o glossário (40:8, 10:6 e 19:28).",
+    "novo": "CSCO510 p.224-228/PDF241-245, 43:19. ከመ ፡ እንተ: como, igual ao ὡς da LXX e ao sicut do latim (CSCO511 p.287/PDF324). አቡሁ ፡ ለፈርዖን: o pai de Faron, genitivo com sufixo, como ቤቶ ፡ ለዮሴፍ em 43:8; o inglês dá a father to the pharaoh (CSCO511 p.287/PDF324). እመብል: domine, como o glossário (40:8, 10:6 e 19:28)."
+  },
+  {
+    "decisao": "F63",
+    "unidade": "43:19",
+    "campo": "nota_titulo",
+    "antigo": "Como pai do Faron; dominar",
+    "novo": "Como pai de Faron; dominar"
+  },
+  {
+    "decisao": "F63",
+    "unidade": "43:21",
+    "campo": "portugues",
+    "antigo": "E deu-lhes, pela palavra da boca do Faron, carros e provisões para o caminho; e deu a todos eles vestes de cor e prata.",
+    "novo": "E deu-lhes, pela palavra da boca de Faron, carros e provisões para o caminho; e deu a todos eles vestes de cor e prata."
+  },
+  {
+    "decisao": "F63",
+    "unidade": "45:6",
+    "campo": "portugues",
+    "antigo": "E Yosef deu ao seu pai e aos seus irmãos, como dom, para que habitassem a terra de Gesem, e em Ramesino (Ramessés), e todos os seus arredores, para eles, que governassem diante do Faron. E Esrael e os seus filhos habitaram a terra de Gesem, a melhor da terra do Gebts; e Esrael, porém, [era] filho de cento e trinta anos quando entrou no Gebts.",
+    "novo": "E Yosef deu ao seu pai e aos seus irmãos, como dom, para que habitassem a terra de Gesem, e em Ramesino (Ramessés), e todos os seus arredores, para eles, que governassem diante de Faron. E Esrael e os seus filhos habitaram a terra de Gesem, a melhor da terra do Gebts; e Esrael, porém, [era] filho de cento e trinta anos quando entrou no Gebts."
+  },
+  {
+    "decisao": "F63",
+    "unidade": "45:8",
+    "campo": "portugues",
+    "antigo": "E a terra do Gebts sofreu por causa da fome. E Yosef ajuntou toda a terra do Gebts para o Faron por mantimento, e os homens também e os seus animais também e tudo adquiriu o Faron.",
+    "novo": "E a terra do Gebts sofreu por causa da fome. E Yosef ajuntou toda a terra do Gebts para Faron por mantimento, e os homens também e os seus animais também e tudo adquiriu Faron."
+  },
+  {
+    "decisao": "F63",
+    "unidade": "45:8",
+    "campo": "nota",
+    "antigo": "CSCO510 p.234-236/PDF251-253, 45:8. ሐመት: sofreu (Leslau ḥamama p.233/PDF285: be in pain, suffer illness, be afflicted, suffer distress); o primeiro português pôs definhou[?], o sentido do hebraico de Gn 47:13; o CSCO511 p.296/PDF333 nota que o ge'ez e o latim de Jubileus dão o matiz de sofrer. እምቅድመ ፡ ገጸ ፡ ዐባር: por causa da fome; literal de diante da face da fome, idiomatismo que reproduz o hebraico mippənê. ኵለንታሃ: toda, a totalidade dela (kʷəllantā p.281/PDF333). ወሰብአኒ ፡ ወእንስሳሆሙኒ ፡ ወኵሎ: os homens, os animais e tudo, três objetos de adquiriu; a vírgula do primeiro português foi tirada. አጥረየ ፡ ፈርዖን: adquiriu o Faron (ʾaṭraya p.597/PDF649: possess, acquire, purchase), com o Faron como sujeito, como está no ge'ez; o CSCO511 adota a emenda de Charles para ለፈርዖን, para o Faron, com Yosef como sujeito, apoiada no latim pharaoni; o português segue o ge'ez. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+    "novo": "CSCO510 p.234-236/PDF251-253, 45:8. ሐመት: sofreu (Leslau ḥamama p.233/PDF285: be in pain, suffer illness, be afflicted, suffer distress); o primeiro português pôs definhou[?], o sentido do hebraico de Gn 47:13; o CSCO511 p.296/PDF333 nota que o ge'ez e o latim de Jubileus dão o matiz de sofrer. እምቅድመ ፡ ገጸ ፡ ዐባር: por causa da fome; literal de diante da face da fome, idiomatismo que reproduz o hebraico mippənê. ኵለንታሃ: toda, a totalidade dela (kʷəllantā p.281/PDF333). ወሰብአኒ ፡ ወእንስሳሆሙኒ ፡ ወኵሎ: os homens, os animais e tudo, três objetos de adquiriu; a vírgula do primeiro português foi tirada. አጥረየ ፡ ፈርዖን: adquiriu Faron (ʾaṭraya p.597/PDF649: possess, acquire, purchase), com Faron como sujeito, como está no ge'ez; o CSCO511 adota a emenda de Charles para ለፈርዖን, para Faron, com Yosef como sujeito, apoiada no latim pharaoni; o português segue o ge'ez. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima."
+  },
+  {
+    "decisao": "F63",
+    "unidade": "45:8",
+    "campo": "nota_titulo",
+    "antigo": "Sofrer; por causa da fome; adquirir; o Faron",
+    "novo": "Sofrer; por causa da fome; adquirir; Faron"
+  },
+  {
+    "decisao": "F63",
+    "unidade": "46:14",
+    "campo": "portugues",
+    "antigo": "E estabeleceu sobre eles chefes de trabalhadores, para que os afligissem com trabalho. E construíram cidades fortes para o Faron, Pito (Pitom) e Ramse (Ramessés), e construíram toda muralha e todo muro que caíra na cidade do Gebts.",
+    "novo": "E estabeleceu sobre eles chefes de trabalhadores, para que os afligissem com trabalho. E construíram cidades fortes para Faron, Pito (Pitom) e Ramse (Ramessés), e construíram toda muralha e todo muro que caíra na cidade do Gebts."
+  },
+  {
+    "decisao": "F63",
+    "unidade": "47:2",
+    "campo": "portugues",
+    "antigo": "E o rei do Gebts, o Faron, ordenou um mandamento acerca deles: que lançassem os seus filhos, todo macho que nascesse, no rio.",
+    "novo": "E o rei do Gebts, Faron, ordenou um mandamento acerca deles: que lançassem os seus filhos, todo macho que nascesse, no rio."
+  },
+  {
+    "decisao": "F63",
+    "unidade": "47:2",
+    "campo": "nota",
+    "antigo": "CSCO510 p.239-241/PDF256-258, 47:2. ወአዘዘ ... ትእዛዘ: verbo e objeto da mesma raiz; o primeiro português trocou o verbo por deu e perdeu a repetição, agora restaurada; ትእዛዝ, mandamento, como em 49:1 e 50:6. ሮሰ: macho (Leslau ros, rosā p.477/PDF529: male, child; o verbete vem só dos lexicógrafos tradicionais, sem abonação); o CSCO511 p.305/PDF342 traduz every male e anota que macho concorda com a LXX e o Êxodo etíope, contra filho do texto hebraico. A palavra corrente para macho é ተባዕት (p.569/PDF621). A ordem rei do Gebts, o Faron, é a do ge'ez; o latim e o manuscrito 17 a invertem. ፈለግ: rio, como 45:9. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+    "novo": "CSCO510 p.239-241/PDF256-258, 47:2. ወአዘዘ ... ትእዛዘ: verbo e objeto da mesma raiz; o primeiro português trocou o verbo por deu e perdeu a repetição, agora restaurada; ትእዛዝ, mandamento, como em 49:1 e 50:6. ሮሰ: macho (Leslau ros, rosā p.477/PDF529: male, child; o verbete vem só dos lexicógrafos tradicionais, sem abonação); o CSCO511 p.305/PDF342 traduz every male e anota que macho concorda com a LXX e o Êxodo etíope, contra filho do texto hebraico. A palavra corrente para macho é ተባዕት (p.569/PDF621). A ordem rei do Gebts, Faron, é a do ge'ez; o latim e o manuscrito 17 a invertem. ፈለግ: rio, como 45:9. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima."
+  },
+  {
+    "decisao": "F63",
+    "unidade": "47:5",
+    "campo": "portugues",
+    "antigo": "E naqueles dias saiu Tarmut (Termute), filha do Faron, para se banhar no rio, e ouviu a tua voz enquanto choravas, e disse às suas Ebrawiyat (hebreias) que te trouxesse; e trouxe-te a ela.",
+    "novo": "E naqueles dias saiu Tarmut (Termute), filha de Faron, para se banhar no rio, e ouviu a tua voz enquanto choravas, e disse às suas Ebrawiyat (hebreias) que te trouxesse; e trouxe-te a ela."
+  },
+  {
+    "decisao": "F63",
+    "unidade": "47:5",
+    "campo": "nota",
+    "antigo": "CSCO510 p.239-241/PDF256-258, 47:5. ተርሙት: Tarmut, filha do Faron, nome novo; o latim tem termot, e a tradição rabínica a chama Bitiá (CSCO511 p.306/PDF343). ተኀፅበ: banhar-se (Leslau taḫaḍba p.259/PDF311). ዕብራዊያት: Ebrawiyat, hebreias, plural feminino de ዕብራዊ (Leslau ʿəbrāwi p.55/PDF107: Hebrews, sem acepção de serva). O latim e Êx 2:5 têm servas; Dillmann explicou a diferença pelo grego: o tradutor etíope teria lido ἅβρα, criada, como hebreias (CSCO511 p.306/PDF343, que traduz slaves). O português fica com o ge'ez, Ebrawiyat. ያምጽአከ ፡ ወአምጽአከ: no impresso, terceira pessoa masculina singular, que te trouxesse; e trouxe-te; o editor pensa num feminino plural, as servas, que só diferiria por uma vogal longa que os manuscritos não têm. O português segue o singular do texto.",
+    "novo": "CSCO510 p.239-241/PDF256-258, 47:5. ተርሙት: Tarmut, filha de Faron, nome novo; o latim tem termot, e a tradição rabínica a chama Bitiá (CSCO511 p.306/PDF343). ተኀፅበ: banhar-se (Leslau taḫaḍba p.259/PDF311). ዕብራዊያት: Ebrawiyat, hebreias, plural feminino de ዕብራዊ (Leslau ʿəbrāwi p.55/PDF107: Hebrews, sem acepção de serva). O latim e Êx 2:5 têm servas; Dillmann explicou a diferença pelo grego: o tradutor etíope teria lido ἅβρα, criada, como hebreias (CSCO511 p.306/PDF343, que traduz slaves). O português fica com o ge'ez, Ebrawiyat. ያምጽአከ ፡ ወአምጽአከ: no impresso, terceira pessoa masculina singular, que te trouxesse; e trouxe-te; o editor pensa num feminino plural, as servas, que só diferiria por uma vogal longa que os manuscritos não têm. O português segue o singular do texto."
+  },
+  {
+    "decisao": "F63",
+    "unidade": "47:9",
+    "campo": "portugues",
+    "antigo": "E depois, quando cresceste, levaram-te à casa do Faron, e tornaste-te filho dela; e Ebran (Anrão), o teu pai, ensinou-te a escrita; e depois que completaste três semanas, levou-te para o átrio do reino.",
+    "novo": "E depois, quando cresceste, levaram-te à casa de Faron, e tornaste-te filho dela; e Ebran (Anrão), o teu pai, ensinou-te a escrita; e depois que completaste três semanas, levou-te para o átrio do reino."
+  },
+  {
+    "decisao": "F63",
+    "unidade": "47:9",
+    "campo": "nota",
+    "antigo": "CSCO510 p.239-241/PDF256-258, 47:9. ቤተ ፡ ፈርዖን: à casa do Faron, como todos os manuscritos etíopes; Charles propôs que o tradutor grego leu casa (bet) por filha (bat), como pedem Êx 2:10 e a frase seguinte, e o editor traduz pharaoh's daughter (CSCO511 p.307/PDF344). O português fica com o ge'ez; por isso filho dela fica sem antecedente expresso no versículo, e o dela é Tarmut de 47:5. ውሉዳ: particípio passivo, nascido, filho, e não plural (Dillmann, Lexicon 886, citado no CSCO511 p.307-308/PDF344-345). ልህቀ: crescer (Leslau ləhqa p.309/PDF361). ዕብራን: Ebran (Anrão), grafia rara; os manuscritos 21 e 38c têm formas mais próximas de Amram (CSCO511 p.308/PDF345); nome novo no glossário. ዐጸደ ፡ መንግሥት: átrio do reino (Leslau ʿaṣad p.74/PDF126: courtyard, court, palace, atrium); ዐጸድ, átrio, como 32. Sujeito singular de levou-te não expresso; só o manuscrito 12 tem plural.",
+    "novo": "CSCO510 p.239-241/PDF256-258, 47:9. ቤተ ፡ ፈርዖን: à casa de Faron, como todos os manuscritos etíopes; Charles propôs que o tradutor grego leu casa (bet) por filha (bat), como pedem Êx 2:10 e a frase seguinte, e o editor traduz pharaoh's daughter (CSCO511 p.307/PDF344). O português fica com o ge'ez; por isso filho dela fica sem antecedente expresso no versículo, e o dela é Tarmut de 47:5. ውሉዳ: particípio passivo, nascido, filho, e não plural (Dillmann, Lexicon 886, citado no CSCO511 p.307-308/PDF344-345). ልህቀ: crescer (Leslau ləhqa p.309/PDF361). ዕብራን: Ebran (Anrão), grafia rara; os manuscritos 21 e 38c têm formas mais próximas de Amram (CSCO511 p.308/PDF345); nome novo no glossário. ዐጸደ ፡ መንግሥት: átrio do reino (Leslau ʿaṣad p.74/PDF126: courtyard, court, palace, atrium); ዐጸድ, átrio, como 32. Sujeito singular de levou-te não expresso; só o manuscrito 12 tem plural."
+  },
+  {
+    "decisao": "F63",
+    "unidade": "47:9",
+    "campo": "nota_titulo",
+    "antigo": "Casa do Faron; filho dela; Ebran; átrio",
+    "novo": "Casa de Faron; filho dela; Ebran; átrio"
+  },
+  {
+    "decisao": "F63",
+    "unidade": "48:4",
+    "campo": "portugues",
+    "antigo": "E eu te livrei da mão dele. E fizeste os sinais e as maravilhas que foste enviado a fazer no Gebts, sobre o Faron, e sobre toda a sua casa, e sobre os seus servos e sobre o seu povo.",
+    "novo": "E eu te livrei da mão dele. E fizeste os sinais e as maravilhas que foste enviado a fazer no Gebts, sobre Faron, e sobre toda a sua casa, e sobre os seus servos e sobre o seu povo."
+  },
+  {
+    "decisao": "F63",
+    "unidade": "48:9",
+    "campo": "portugues",
+    "antigo": "E o governante de Mastema se levantava contra ti, diante de ti, e queria fazer-te cair na mão do Faron; e ajudava as feitiçarias [dos do] Gebts, e eles se opunham e faziam diante de ti.",
+    "novo": "E o governante de Mastema se levantava contra ti, diante de ti, e queria fazer-te cair na mão de Faron; e ajudava as feitiçarias [dos do] Gebts, e eles se opunham e faziam diante de ti."
+  },
+  {
+    "decisao": "F63",
+    "unidade": "49:2",
+    "campo": "portugues",
+    "antigo": "Porque nesta noite é o início da festa e é o início da alegria. Vós estáveis comendo a Paska no Gebts, e todas as forças de Mastema foram enviadas para matar todo primogênito na terra do Gebts, desde o primogênito do Faron até o primogênito da criada cativa que [está] no moinho, e também sobre o gado.",
+    "novo": "Porque nesta noite é o início da festa e é o início da alegria. Vós estáveis comendo a Paska no Gebts, e todas as forças de Mastema foram enviadas para matar todo primogênito na terra do Gebts, desde o primogênito de Faron até o primogênito da criada cativa que [está] no moinho, e também sobre o gado."
+  },
+  {
+    "decisao": "F63",
+    "unidade": "47:2",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "Faron sem artigo, como os outros nomes (F63)."
+  },
+  {
+    "decisao": "F64",
+    "unidade": "6:38",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "እምድኅረ ፡ ሞትከ: depois da tua morte; ሞትከ pode ser também o verbo, depois que morreres, porque as duas formas se escrevem igual, e o sentido é o mesmo (F64). Em 7:27, ሞትኩ só pode ser verbo: depois que eu morrer."
+  },
+  {
+    "decisao": "F64",
+    "unidade": "35:9",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "እምድኅረ ፡ ሞትከ: depois da tua morte; ሞትከ pode ser também o verbo, depois que morreres, porque as duas formas se escrevem igual, e o sentido é o mesmo (F64). Em 7:27, ሞትኩ só pode ser verbo: depois que eu morrer."
+  },
+  {
+    "decisao": "F65",
+    "unidade": "9:5",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "አራራ: Arara, forma do texto crítico; os mss. 21 e 63 têm አራራት, Ararat, a forma das outras ocorrências do livro (5:28, 7:1, 8:21, 10:15, 10:19), e a tradução do editor mantém Arara (aparato CSCO510 p.58/PDF75; CSCO511 p.57/PDF94). Fica sem identificação (F65)."
+  },
+  {
+    "decisao": "F66",
+    "unidade": "22:28",
+    "campo": "portugues",
+    "antigo": "[com] o que [há] em todo o meu coração e [com] o que [há] na minha misericórdia",
+    "novo": "o que [está] em todo o meu coração e o que [está] na minha misericórdia"
+  },
+  {
+    "decisao": "F66",
+    "unidade": "22:28",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "ዘበኵሉ ፡ ልብየ ፡ ወዘበምሕረትየ: o que [está] em todo o meu coração e o que [está] na minha misericórdia; o ዘ se refere ao filho, como lê o CSCO511 p.134/PDF171. A redação anterior acrescentava [com] antes de cada ዘ, palavra que o ge’ez não tem (F66)."
+  }
+]

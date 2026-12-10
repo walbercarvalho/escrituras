@@ -35,7 +35,7 @@ Não quis ele, com toda a sua força, matar-te e salvar os Gebtsawiyan (egípcio
 
 ወባላሕኩከ ፡ እምእዴሁ ። ወገብርከ ፡ ተአምረ ፡ ወመንክረ ፡ በዘ ፡ ተፈኖከ ፡ ትግበር ፡ በግብጽ ፡ ላዕለ ፡ ፈርዖን ፡ ወላዕለ ፡ ኵሉ ፡ ቤቱ ፡ ወላዕለ ፡ አግብርቱ ፡ ወላዕለ ፡ ሕዝቡ ።
 
-E eu te livrei da mão dele. E fizeste os sinais e as maravilhas que foste enviado a fazer no Gebts, sobre o Faron, e sobre toda a sua casa, e sobre os seus servos e sobre o seu povo.
+E eu te livrei da mão dele. E fizeste os sinais e as maravilhas que foste enviado a fazer no Gebts, sobre Faron, e sobre toda a sua casa, e sobre os seus servos e sobre o seu povo.
 
 [Nota J48-N04](#j48-n04)
 
@@ -75,7 +75,7 @@ E Egziabher fez tudo por causa de Esrael, e segundo a sua ordenança que pactuou
 
 ወመኰንነ ፡ መስቴማ ፡ ይትቀወመከ ፡ ቅድሜከ ፡ ወይፈቅድ ፡ ያውድቀ ፡ ውስተ ፡ እደ ፡ ፈርዖን ፡ ወይረድእ ፡ ሥራያቲሆሙ ፡ ለግብጽ ፡ ወይትቃወሙ ፡ ወይገብሩ ፡ በቅድሜከ ።
 
-E o governante de Mastema se levantava contra ti, diante de ti, e queria fazer-te cair na mão do Faron; e ajudava as feitiçarias [dos do] Gebts, e eles se opunham e faziam diante de ti.
+E o governante de Mastema se levantava contra ti, diante de ti, e queria fazer-te cair na mão de Faron; e ajudava as feitiçarias [dos do] Gebts, e eles se opunham e faziam diante de ti.
 
 [Nota J48-N09](#j48-n09)
 

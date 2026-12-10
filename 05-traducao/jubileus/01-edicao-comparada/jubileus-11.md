@@ -179,7 +179,7 @@ E todos os que estavam com ele em todos os campos o viam gritar, e todos os corv
 
 ወመጽኡ ፡ ኀቤሁ ፡ በዓመት ፡ ዝንቱ ፡ ኵሎሙ ፡ እለ ፡ ይዘርኡ ፡ ወሀሎ ፡ የሐውር ፡ ምስሌሆሙ ፡ እስከ ፡ አመ ፡ የሐልቅ ፡ ጊዜ ፡ ዘርእ ፡ ወዘርኡ ፡ ምድሮሙ ። ወአብኡ ፡ በውእቱ ፡ ዓመት ። እክለ ፡ እኩለ ። ወበልዑ ፡ ወጸግቡ ።
 
-E vieram a ele, neste ano, todos os que semeavam, e ele ia com eles até que acabou o tempo da semente; e semearam a sua terra. E recolheram naquele ano grão suficiente, e comeram e se saciaram.
+E vieram a ele, neste ano, todos os que semeavam, e ele ia com eles até que acabou o tempo da semente; e semearam a sua terra. E recolheram naquele ano mantimento suficiente, e comeram e se saciaram.
 
 [Nota J11-N22](#j11-n22)
 
@@ -329,9 +329,9 @@ CSCO510 p.66-72/PDF83-89, 11:21. Comparado com o apoio CSCO511 p.64-69/PDF101-10
 
 <a id="j11-n22"></a>
 
-### J11-N22: Grão suficiente
+### J11-N22: Mantimento suficiente
 
-CSCO510 p.66-72/PDF83-89, 11:22. እክለ ፡ እኩለ: grão suficiente, jogo de palavras do ge’ez; Leslau ʾakala p.15/PDF67, imagem aberta: ʾəkul, sufficient, enough. Marca retirada. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.66-72/PDF83-89, 11:22. እክለ ፡ እኩለ: mantimento suficiente (F60), jogo de palavras do ge’ez; Leslau ʾakala p.15/PDF67, imagem aberta: ʾəkul, sufficient, enough. Marca retirada. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j11-n23"></a>
 

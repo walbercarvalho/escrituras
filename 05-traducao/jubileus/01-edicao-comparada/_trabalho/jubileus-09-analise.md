@@ -63,3 +63,9 @@ Data: 08/12/2026. CSCO510 p.57-60/PDF74-77, imagens abertas na conferência inte
 ## 9:15
 
 ወይቤሉ ፡ ኵሎሙ ፡ ለይኩን ፡ ወለይኩን, e todos disseram: assim seja, assim seja; jussivo com ለ. ሎሙ ፡ ወለውሉዶሙ ፡ እስከ ፡ ለዓለም ፡ በትዝምዶሙ. እስከ ፡ አመ ፡ ዕለተ ፡ ደይን, até o dia do juízo. በዘ ፡ ይኴንኖሙ ፡ እግዚአብሔር ፡ አምላክ ፡ በሰይፍ ፡ ወበእሳት, em que Egziabher Amlak os julgará com espada e com fogo. በእንተ ፡ ኵሉ ፡ እከይ ፡ ዘርኵስ ፡ ዘጌጋዮሙ, por todo o mal da impureza dos seus desvios. ዘመልእዋ ፡ ለምድር ፡ አበሳ ፡ ወርኵሰ ፡ ወዝሙተ ፡ ወኃጢአተ, que encheram a terra de transgressão, impureza, fornicação e pecado.
+
+### Decisões de Walber F59 a F66, 10/12/2026
+
+Valem também estas leituras:
+
+- አራራ: fica Arara em 9:5, com os mss. 21 e 63 (Ararat) na nota, sem identificação (F65).

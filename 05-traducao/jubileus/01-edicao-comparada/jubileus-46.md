@@ -115,7 +115,7 @@ Eis: o povo dos filhos de Esrael cresceu e multiplicou-se mais que nós. Vinde, 
 
 ወሠርዐ ፡ ላዕሌሆሙ ፡ ሊቃነ ፡ ገባር ፡ ከመ ፡ ያሕምምዎሙ ፡ በቅኔ ። ወሐነጹ ፡ አህጉረ ፡ ጽኑዓተ ፡ ለፈርዖን ፡ ጲቶሃ ፡ ወራምሴሃ ፡ ወሐነጹ ፡ ኵሎ ፡ ጥቅመ ፡ ወኵሎ ፡ አረፋተ ፡ ዘወድቀ ፡ በሀገረ ፡ ግብጽ ፡
 
-E estabeleceu sobre eles chefes de trabalhadores, para que os afligissem com trabalho. E construíram cidades fortes para o Faron, Pito (Pitom) e Ramse (Ramessés), e construíram toda muralha e todo muro que caíra na cidade do Gebts.
+E estabeleceu sobre eles chefes de trabalhadores, para que os afligissem com trabalho. E construíram cidades fortes para Faron, Pito (Pitom) e Ramse (Ramessés), e construíram toda muralha e todo muro que caíra na cidade do Gebts.
 
 [Nota J46-N14](#j46-n14)
 

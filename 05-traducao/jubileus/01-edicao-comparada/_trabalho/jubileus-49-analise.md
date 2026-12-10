@@ -114,3 +114,9 @@ Valem também estas leituras ([relatório da releitura 47-50](revisao/lote-47-50
 - 49:18: ወይኩኑ, e estejam vindo (apódose).
 - 49:21: ወእመ ፡ አኮ, e, se não, como 46:13; o sentido é ou.
 - 49:23: ገበርክምዋ, a fizestes: o -ዋ retoma ዛተ ፡ በዓለ.
+
+### Decisões de Walber F59 a F66, 10/12/2026
+
+Valem também estas leituras:
+
+- Faron: sem artigo em todo o livro (F63); mudaram as ocorrências dos capítulos 43 a 49.

@@ -109,3 +109,9 @@ Data: 08/12/2026. CSCO510 p.190-196/PDF207-213, imagens abertas na conferência 
 ## 35:27
 
 ወበልዑ ፡ ወሰትዩ ፡ ይእቲ ፡ ወውሉዳ ፡ በይእቲ ፡ ሌሊት, e comeram e beberam, ela e os seus filhos, naquela noite. ወሞተት ፡ ወለተ ፡ ሠለስቱ ፡ ኢዮቤልዉ ፡ ወሱባዔ ፡ አሐዱ ፡ ወዓመት ፡ አሐዱ, e morreu, filha de três jubileus, uma semana e um ano; idade dada como filha de, idiomatismo, literal. በዛቲ ፡ ሌሊት, nesta noite. ወቀበርዋ ፡ ክልኤሆሙ ፡ ውሉዳ ፡ ዔሳው ፡ ወያዕቆብ, e sepultaram-na os dois filhos dela, Esaw e Yaaqob. ውስተ ፡ በአት ፡ ዘእንተ ፡ ክልኤ, na caverna dupla, como 23:7; literal, a de duas. ቅሩበ ፡ ሳራ ፡ እመ ፡ አቡሆሙ, perto de Sara, mãe do pai deles.
+
+### Decisões de Walber F59 a F66, 10/12/2026
+
+Valem também estas leituras:
+
+- እምድኅረ ፡ ሞትከ: fica depois da tua morte, com a leitura verbal na nota de 6:38 e 35:9 (F64).

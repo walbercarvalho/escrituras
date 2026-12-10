@@ -115,3 +115,9 @@ Data: 08/12/2026. CSCO510 p.149-153/PDF166-170, imagens abertas na conferência 
 Valem também estas leituras ([relatório](revisao/revisor/RELATORIO.md)):
 
 - 27:11: ያልህቀ tem o sufixo -ከ assimilado ao ቅ; te faça crescer, sem colchetes.
+
+### Decisões de Walber F59 a F66, 10/12/2026
+
+Valem também estas leituras:
+
+- አምላከ ፡ ሰዳይ: fica Amlak Saday, com a forma de construção explicada nas notas de 15:3 e 27:11 (F62).

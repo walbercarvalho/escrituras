@@ -67,7 +67,7 @@ Eu vos dou testemunho, meus filhos: amai o Amlak do céu e apegai-vos a todo o s
 
 ወአማልክተ ፡ ስብኮ ፡ ኢትግበሩ ፡ ለክሙ ፡ ወግልፈዋተ ፡ እስመ ፡ ከንቱ ፡ ውእቱ ። ወኢምንተኒ ፡ መንፈስ ፡ አልቦሙ ፡ እስመ ፡ ግብረ ፡ እደው ፡ እሙንቱ ፡ ወኵሎሙ ፡ እለ ፡ ይትዌከሉ ፡ ቦሙ ፡ ወኢበምንትኒ ፡ ኵሎሙ ፡ ተወከሉ ፡ ኢታምልክዎሙ ፡ ወኢትስግዱ ፡ ሎሙ ፡
 
-E não façais para vós deuses de metal fundido nem imagens esculpidas, pois isso [é] vão, e não têm espírito algum, pois são obra de mãos; e todos os que confiam neles, e em coisa alguma todos confiaram. Não os adoreis nem vos prostreis diante deles.
+E não façais para vós deuses de metal fundido nem imagens esculpidas, pois isso [é] vão, e não têm espírito algum, pois são obra de mãos; e todos os que confiam neles, e em coisa alguma todos confiaram. Não os adoreis nem vos prostreis a eles.
 
 [Nota J20-N08](#j20-n08)
 
@@ -75,7 +75,7 @@ E não façais para vós deuses de metal fundido nem imagens esculpidas, pois is
 
 አላ ፡ አምልኩ ፡ አምላከ ፡ ልዑለ ፡ ወስግዱ ፡ ሎቱ ፡ ወትረ ፡ ወተሰፈዉ ፡ ገጸ ፡ ዚአሁ ፡ በኵሉ ፡ ጊዜ ፡ ወግብሩ ፡ ጽድቀ ፡ ወርትዐ ፡ በቅድሜሁ ፡ ከመ ፡ ይፍተው ፡ ላዕሌክሙ ፡ ወየሀብክሙ ፡ ምሕረቶ ፡ ወያውርድ ፡ ለክሙ ፡ ዝናመ ፡ ነግህ ፡ ወሰርክ ። ወይባርክ ፡ ኵሎ ፡ ተግባረክሙ ፡ ኵሎ ፡ ዘተገበርክሙ ፡ በዲበ ፡ ምድር ፡ ወይባርክ ፡ እክለከ ፡ ወማየከ ፡ ወይባርክ ፡ ዘርአ ፡ ከርሥከ ፡ ወዘርአ ፡ ምድርከ ፡ ወመራዕየ ፡ አልህምቲከ ። ወመራዕየ ፡ አባግዒከ ፡
 
-Mas adorai o Amlak Altíssimo e prostrai-vos diante dele sempre, e esperai a face dele em todo tempo, e praticai justiça e retidão diante dele, para que se agrade de vós, e vos dê a sua misericórdia e faça descer para vós a chuva da manhã e da tarde; e abençoe todas as vossas obras, tudo o que fizestes sobre a terra; e abençoe o teu pão e a tua água, e abençoe a descendência do teu ventre e a semente da tua terra, e os rebanhos dos teus bois e os rebanhos das tuas ovelhas.
+Mas adorai o Amlak Altíssimo e prostrai-vos a ele sempre, e esperai a face dele em todo tempo, e praticai justiça e retidão diante dele, para que se agrade de vós, e vos dê a sua misericórdia e faça descer para vós a chuva da manhã e da tarde; e abençoe todas as vossas obras, tudo o que fizestes sobre a terra; e abençoe o teu mantimento e a tua água, e abençoe a descendência do teu ventre e a semente da tua terra, e os rebanhos dos teus bois e os rebanhos das tuas ovelhas.
 
 [Nota J20-N09](#j20-n09)
 

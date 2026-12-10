@@ -137,3 +137,9 @@ Data: 08/12/2026. CSCO510 p.175-181/PDF192-198, imagens abertas na conferência 
 ## 32:34
 
 ወሞተት ፡ በህየ ፡ ራሔል, e Rahel morreu ali. ወተቀብረት ፡ ውስተ ፡ ምድረ ፡ ኤፍራታ, e foi sepultada na terra de Efrata; ኤፍራታ, nome novo, Efrata. እንተ ፡ ይእቲ ፡ ቤተ ፡ ልሔም, que é Beta Lehem; ቤተ ፡ ልሔም, Beta Lehem, como Beta San (29:14). ወሐነጸ ፡ ያዕቆብ ፡ ውስተ ፡ መቃብረ ፡ ራሔል ፡ ሐውልተ, e Yaaqob construiu sobre o sepulcro de Rahel uma coluna; ሐውልት, coluna, como 27:26. ውስተ ፡ ፍኖት ፡ ላዕለ ፡ መቃብሪሃ, no caminho, sobre o seu sepulcro.
+
+### Decisões de Walber F59 a F66, 10/12/2026
+
+Valem também estas leituras:
+
+- ነቅሀ: despertou nas 7 ocorrências (F59); mudaram 32:1, 32:26 e 33:4 (era acordou). Leslau naqha p.399/PDF451: wake up.

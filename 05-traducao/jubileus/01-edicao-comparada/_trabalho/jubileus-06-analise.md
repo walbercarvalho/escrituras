@@ -155,3 +155,9 @@ Sufixos e partículas recorrentes: chave na análise de 2. Abaixo, as palavras c
 ## 6:38
 
 በእንተዝ. አነ ፡ እኤዝዘከ, imperfeito 1cs com objeto 2ms. ወአሰምዕ ፡ ለከ, causativo de smʿ. ከመ ፡ ታስምዕ ፡ ሎሙ. እስመ ፡ እምድኅረ ፡ ሞትከ. ያማስኑ ፡ ውሉድከ. ከመ ፡ ኢይግበሩ, consecutivo. ዓመተ ፡ ሠለስተ ፡ ምእተ ፡ ወስሳ ፡ ወረቡዐ ፡ ባሕቲቶን. ይስሕቱ ፡ ሠርቀ ፡ ወጊዜ ፡ ወሰንበተ ፡ ወበዓላተ. ወይበልዑ ፡ ኵሎ ፡ ደመ ፡ ምስለ ፡ ኵሉ ፡ ዘሥጋ.
+
+### Decisões de Walber F59 a F66, 10/12/2026
+
+Valem também estas leituras:
+
+- እምድኅረ ፡ ሞትከ: fica depois da tua morte, com a leitura verbal na nota de 6:38 e 35:9 (F64).

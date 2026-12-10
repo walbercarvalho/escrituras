@@ -19,7 +19,7 @@ E na sétima semana, no sétimo ano, no quadragésimo sétimo jubileu, o teu pai
 
 ወአዘዘ ፡ ንጉሠ ፡ ግብጽ ፡ ፈርዖን ፡ ትእዛዘ ፡ ላዕሌሆሙ ፡ ከመ ፡ ይግድፉ ፡ ውሉዶሙ ፡ ኵሎ ፡ ሮሰ ፡ ዘተወልደ ፡ ውስተ ፡ ፈለግ ፡
 
-E o rei do Gebts, o Faron, ordenou um mandamento acerca deles: que lançassem os seus filhos, todo macho que nascesse, no rio.
+E o rei do Gebts, Faron, ordenou um mandamento acerca deles: que lançassem os seus filhos, todo macho que nascesse, no rio.
 
 [Nota J47-N02](#j47-n02)
 
@@ -43,7 +43,7 @@ E ela fez para ti uma arca, e revestiu-a de pez e de asfalto, e pô-la na erva, 
 
 ወበውእቱ ፡ መዋዕል ፡ ወፅአት ፡ ተርሙት ፡ ወለተ ፡ ፈርዖን ፡ ከመ ፡ ትትኀፀብ ፡ በውስተ ፡ ፈለግ ፡ ወሰምዐት ፡ ቃለከ ፡ እንዘ ፡ ትበኪ ፡ ወትቤ ፡ ለዕብራዊያቲሃ ፡ ከመ ፡ ያምጽአከ ፡ ወአምጽአከ ፡ ኀቤሃ ፡
 
-E naqueles dias saiu Tarmut (Termute), filha do Faron, para se banhar no rio, e ouviu a tua voz enquanto choravas, e disse às suas Ebrawiyat (hebreias) que te trouxesse; e trouxe-te a ela.
+E naqueles dias saiu Tarmut (Termute), filha de Faron, para se banhar no rio, e ouviu a tua voz enquanto choravas, e disse às suas Ebrawiyat (hebreias) que te trouxesse; e trouxe-te a ela.
 
 [Nota J47-N05](#j47-n05)
 
@@ -75,7 +75,7 @@ E foi e chamou a tua mãe, Iyokbet (Joquebede); e ela deu-lhe salário, e ela te
 
 ወእምዝ ፡ ልሂቀከ ፡ ወሰዱከ ፡ ቤተ ፡ ፈርዖን ፡ ወኮንከ ፡ ውሉዳ ፡ ወመሀረከ ፡ ዕብራን ፡ አቡከ ፡ መጽሐፈ ፡ ወእምዘ ፡ ፈጸምከ ፡ ሠለስተ ፡ ሱባዔ ፡ አብአከ ፡ ውስተ ፡ ዐጸደ ፡ መንግሥት ።
 
-E depois, quando cresceste, levaram-te à casa do Faron, e tornaste-te filho dela; e Ebran (Anrão), o teu pai, ensinou-te a escrita; e depois que completaste três semanas, levou-te para o átrio do reino.
+E depois, quando cresceste, levaram-te à casa de Faron, e tornaste-te filho dela; e Ebran (Anrão), o teu pai, ensinou-te a escrita; e depois que completaste três semanas, levou-te para o átrio do reino.
 
 [Nota J47-N09](#j47-n09)
 
@@ -115,7 +115,7 @@ CSCO510 p.239-241/PDF256-258, 47:1. Quem fala é o anjo, a Muse (Moisés). በ�
 
 ### J47-N02: Ordenou um mandamento; macho
 
-CSCO510 p.239-241/PDF256-258, 47:2. ወአዘዘ ... ትእዛዘ: verbo e objeto da mesma raiz; o primeiro português trocou o verbo por deu e perdeu a repetição, agora restaurada; ትእዛዝ, mandamento, como em 49:1 e 50:6. ሮሰ: macho (Leslau ros, rosā p.477/PDF529: male, child; o verbete vem só dos lexicógrafos tradicionais, sem abonação); o CSCO511 p.305/PDF342 traduz every male e anota que macho concorda com a LXX e o Êxodo etíope, contra filho do texto hebraico. A palavra corrente para macho é ተባዕት (p.569/PDF621). A ordem rei do Gebts, o Faron, é a do ge'ez; o latim e o manuscrito 17 a invertem. ፈለግ: rio, como 45:9. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.239-241/PDF256-258, 47:2. ወአዘዘ ... ትእዛዘ: verbo e objeto da mesma raiz; o primeiro português trocou o verbo por deu e perdeu a repetição, agora restaurada; ትእዛዝ, mandamento, como em 49:1 e 50:6. ሮሰ: macho (Leslau ros, rosā p.477/PDF529: male, child; o verbete vem só dos lexicógrafos tradicionais, sem abonação); o CSCO511 p.305/PDF342 traduz every male e anota que macho concorda com a LXX e o Êxodo etíope, contra filho do texto hebraico. A palavra corrente para macho é ተባዕት (p.569/PDF621). A ordem rei do Gebts, Faron, é a do ge'ez; o latim e o manuscrito 17 a invertem. ፈለግ: rio, como 45:9. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Faron sem artigo, como os outros nomes (F63).
 
 <a id="j47-n03"></a>
 
@@ -133,7 +133,7 @@ CSCO510 p.239-241/PDF256-258, 47:4. ነፍቅ: arca (Leslau nafq, nəfq p.389/PD
 
 ### J47-N05: Tarmut; as Ebrawiyat; quem trouxe
 
-CSCO510 p.239-241/PDF256-258, 47:5. ተርሙት: Tarmut, filha do Faron, nome novo; o latim tem termot, e a tradição rabínica a chama Bitiá (CSCO511 p.306/PDF343). ተኀፅበ: banhar-se (Leslau taḫaḍba p.259/PDF311). ዕብራዊያት: Ebrawiyat, hebreias, plural feminino de ዕብራዊ (Leslau ʿəbrāwi p.55/PDF107: Hebrews, sem acepção de serva). O latim e Êx 2:5 têm servas; Dillmann explicou a diferença pelo grego: o tradutor etíope teria lido ἅβρα, criada, como hebreias (CSCO511 p.306/PDF343, que traduz slaves). O português fica com o ge'ez, Ebrawiyat. ያምጽአከ ፡ ወአምጽአከ: no impresso, terceira pessoa masculina singular, que te trouxesse; e trouxe-te; o editor pensa num feminino plural, as servas, que só diferiria por uma vogal longa que os manuscritos não têm. O português segue o singular do texto.
+CSCO510 p.239-241/PDF256-258, 47:5. ተርሙት: Tarmut, filha de Faron, nome novo; o latim tem termot, e a tradição rabínica a chama Bitiá (CSCO511 p.306/PDF343). ተኀፅበ: banhar-se (Leslau taḫaḍba p.259/PDF311). ዕብራዊያት: Ebrawiyat, hebreias, plural feminino de ዕብራዊ (Leslau ʿəbrāwi p.55/PDF107: Hebrews, sem acepção de serva). O latim e Êx 2:5 têm servas; Dillmann explicou a diferença pelo grego: o tradutor etíope teria lido ἅβρα, criada, como hebreias (CSCO511 p.306/PDF343, que traduz slaves). O português fica com o ge'ez, Ebrawiyat. ያምጽአከ ፡ ወአምጽአከ: no impresso, terceira pessoa masculina singular, que te trouxesse; e trouxe-te; o editor pensa num feminino plural, as servas, que só diferiria por uma vogal longa que os manuscritos não têm. O português segue o singular do texto.
 
 <a id="j47-n06"></a>
 
@@ -155,9 +155,9 @@ CSCO510 p.239-241/PDF256-258, 47:8. ኢዮክቤት: Iyokbet (Joquebede), nome n
 
 <a id="j47-n09"></a>
 
-### J47-N09: Casa do Faron; filho dela; Ebran; átrio
+### J47-N09: Casa de Faron; filho dela; Ebran; átrio
 
-CSCO510 p.239-241/PDF256-258, 47:9. ቤተ ፡ ፈርዖን: à casa do Faron, como todos os manuscritos etíopes; Charles propôs que o tradutor grego leu casa (bet) por filha (bat), como pedem Êx 2:10 e a frase seguinte, e o editor traduz pharaoh's daughter (CSCO511 p.307/PDF344). O português fica com o ge'ez; por isso filho dela fica sem antecedente expresso no versículo, e o dela é Tarmut de 47:5. ውሉዳ: particípio passivo, nascido, filho, e não plural (Dillmann, Lexicon 886, citado no CSCO511 p.307-308/PDF344-345). ልህቀ: crescer (Leslau ləhqa p.309/PDF361). ዕብራን: Ebran (Anrão), grafia rara; os manuscritos 21 e 38c têm formas mais próximas de Amram (CSCO511 p.308/PDF345); nome novo no glossário. ዐጸደ ፡ መንግሥት: átrio do reino (Leslau ʿaṣad p.74/PDF126: courtyard, court, palace, atrium); ዐጸድ, átrio, como 32. Sujeito singular de levou-te não expresso; só o manuscrito 12 tem plural.
+CSCO510 p.239-241/PDF256-258, 47:9. ቤተ ፡ ፈርዖን: à casa de Faron, como todos os manuscritos etíopes; Charles propôs que o tradutor grego leu casa (bet) por filha (bat), como pedem Êx 2:10 e a frase seguinte, e o editor traduz pharaoh's daughter (CSCO511 p.307/PDF344). O português fica com o ge'ez; por isso filho dela fica sem antecedente expresso no versículo, e o dela é Tarmut de 47:5. ውሉዳ: particípio passivo, nascido, filho, e não plural (Dillmann, Lexicon 886, citado no CSCO511 p.307-308/PDF344-345). ልህቀ: crescer (Leslau ləhqa p.309/PDF361). ዕብራን: Ebran (Anrão), grafia rara; os manuscritos 21 e 38c têm formas mais próximas de Amram (CSCO511 p.308/PDF345); nome novo no glossário. ዐጸደ ፡ መንግሥት: átrio do reino (Leslau ʿaṣad p.74/PDF126: courtyard, court, palace, atrium); ዐጸድ, átrio, como 32. Sujeito singular de levou-te não expresso; só o manuscrito 12 tem plural.
 
 <a id="j47-n10"></a>
 
