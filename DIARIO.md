@@ -975,3 +975,5 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Glossário: חנך (grafia sem waw), מתל, קדישה, קצות; REVISAO-PENDENTE: 4Q201-i-08.
 - Plano: etapas 3 e 4 feitas, 5 (estilo de Walber) é a próxima; artefato republicado no mesmo link.
 - Pendente: revisão de estilo de Walber; commit da pasta 05-traducao/mar-morto/03-enoque-aramaico/, que a sessão de origem pediu para não incluir em commit sem combinar.
+
+- 10/12/2026: Walber aprovou o estilo da coluna i sem ajuste (F86). Próximo: lote ii-vi, em sessão nova.

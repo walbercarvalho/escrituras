@@ -29,8 +29,8 @@ Levantamento dos testemunhos: CATALOGO.md, seção 10.
 | 2 | Plano em etapas | Claude | 20 min | ~20 min (aprox.) | 50–80 mil | Opus 5.5 | feita |
 | 3 | Preparar a fonte: 4Q201 i-vi linha a linha, conservado marcado pela transcrição diplomática de Milik | Claude | 45 min | ~40 min | 150–250 mil | Sonnet 5.5 (feito com Opus 5.5) | feita, 10/12 |
 | 4 | Coluna i: análise, Jastrow, tradução, conferência, comparação com o apoio | Claude | 1 h | ~1 h 30 | 200–350 mil | Opus 5.5 | feita, 10/12 |
-| 5 | Walber ajusta o estilo da coluna i | Walber | 15 min | | ~10 mil | | próxima |
-| 6 | Lote ii-vi: análise, Jastrow, tradução e conferência | Claude | 3 h | | 0,8–1,2 milhão | Opus 5.5 | |
+| 5 | Walber ajusta o estilo da coluna i | Walber | 15 min | ~10 min | ~10 mil | | feita, 10/12, aprovado (F86) |
+| 6 | Lote ii-vi: análise, Jastrow, tradução e conferência | Claude | 3 h | | 0,8–1,2 milhão | Opus 5.5 | próxima; sessão nova |
 | 7 | Leitor independente do lote, propostas conferidas antes de entrar | Claude | 40 min | | 200–400 mil | Fable 5.2 no leitor, Opus 5.5 na conferência | |
 | 8 | Notas de variante com 4Q202 e 4Q204 (em paralelo com a 7) | Claude | 45 min | | 150–250 mil | Opus 5.5 | |
 | 9 | Glossário, tabela de nomes, leitor do livro e estante | Claude | 30 min | | 60–100 mil | Sonnet 5.5 | |
