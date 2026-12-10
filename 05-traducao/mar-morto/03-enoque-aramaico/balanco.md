@@ -1,6 +1,6 @@
 # Balanço: 1 Enoque aramaico, 4Q201 (4QEna ar)
 
-Encerrado em 10/12/2026. Estado editorial: rascunho conferido nas seis colunas. Walber aprovou o estilo da coluna i (F86). A aprovação filológica, as dúvidas [?] e as formas propostas dos nomes continuam pendentes. O encerramento não valida as dúvidas (F28).
+Encerrado em 10/12/2026. Estado editorial: rascunho conferido das seis colunas, aprovado por Walber (F87), depois da aprovação do estilo da coluna i (F86). As dúvidas [?] e as formas propostas dos nomes continuam abertas para a revisão futura (F28).
 
 ## 1. Texto, testemunho e alcance
 
@@ -60,8 +60,9 @@ Os registros sem letras são intervalos de lacuna ou linhas só com letras ileg�
 - F84: o testemunho 4Q201, com os paralelos 4Q202 e 4Q204 só em nota.
 - F85: as peças de 12:4-6 lidas por Milik na coluna vi, em nota, com [?].
 - F86: estilo da coluna i aprovado, valendo para o lote ii-vi. É aprovação de estilo, não da filologia nem dos nomes.
+- F87: rascunho de 4Q201 aprovado, depois deste balanço; fecha a etapa 11 e o plano. Dúvidas [?] e nomes continuam abertos (F28).
 - Pedidos de seguir para as etapas 8, 9 e 10 do plano, em 10/12/2026.
-- Nenhuma proposta deste livro ficou à espera de resposta além dos nomes, das dúvidas [?] e da aprovação final.
+- Nenhuma proposta deste livro ficou à espera de resposta além dos nomes e das dúvidas [?].
 
 ## 7. Lições
 
@@ -79,5 +80,5 @@ L100 a L104 em [LICOES.md](../../../LICOES.md): letras acima da linha e vacat na
 - Versão de estudo, com o aramaico e as notas: [4q201-leitura.html](4q201-leitura.html). Leitura corrida: [4q201-leitura-fluida.html](4q201-leitura-fluida.html). [Estante](../../estante.html).
 - Pasta de trabalho: análise, consultas, conferência e dados de cada coluna; fonte com as correções; revisão do leitor; variantes; scripts; verificação final.
 - Registros: DIARIO, PROGRESSO, GLOSSARIO, REVISAO-PENDENTE, CATALOGO (seção 10 e atualização), DECISOES (F83 a F86), PLANO-ENOQUE-ARAMAICO.md e a página do plano.
-- Commits: 9c1649b (levantamento e plano), fd7024a (fonte e coluna i), 506b68a (F86), 74bc226 (lote ii-vi), 2b481b8 (variantes), bad6372 (leitor e estante); este balanço entra no commit seguinte.
+- Commits: 9c1649b (levantamento e plano), fd7024a (fonte e coluna i), 506b68a (F86), 74bc226 (lote ii-vi), 2b481b8 (variantes), bad6372 (leitor e estante); 64933f4 (balanço); a aprovação F87 entra no commit seguinte.
 - Correspondência conferida por script: o original e o português dos 78 registros e os ids das 50 notas estão iguais nos dados, no Markdown, na versão de estudo e no leitor; nenhuma divergência. É conferência de arquivo, não validação linguística. As duas páginas foram abertas no navegador do app; não houve teste em celular.

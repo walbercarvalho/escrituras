@@ -1021,3 +1021,10 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - balanco.md escrito na pasta do livro, pela relação de LICOES.md: alcance e números por coluna, fontes, escolhas difíceis, glossário, erros corrigidos, decisões F83 a F86, lições, dúvidas abertas e entregas.
 - LICOES.md: material concluído e lições L100 a L104 (extração e linhas acima da linha; Jastrow com consulentes; paralelo restaurado não é evidência; o que o leitor independente acha; ferramentas na pasta e gerador comum).
 - Estado: rascunho conferido das seis colunas; aprovação de Walber (etapa 11), dúvidas [?] e nomes pendentes.
+
+## 10/12/2026: 1 Enoque aramaico, 4Q201, aprovação (etapa 11, F87)
+
+- Walber escreveu "siga em frente" depois da etapa 10. Pergunta de múltipla escolha sobre o que isso queria dizer; resposta: "Aprovar e ir à fila" (F87).
+- Estado das seis colunas atualizado para rascunho conferido, aprovado por Walber (F87), nos dados, no Markdown, na versão de estudo e no leitor; balanço, LICOES, PROGRESSO, CATALOGO e plano atualizados. Plano do livro fechado.
+- Continuam abertas: 6 marcas [?], 8 linhas de REVISAO-PENDENTE e as formas propostas dos nomes (F28).
+- Próximo: mostrar a fila do CATALOGO para Walber escolher o próximo livro.

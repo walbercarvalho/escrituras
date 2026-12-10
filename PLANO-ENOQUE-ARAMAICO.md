@@ -35,9 +35,9 @@ Levantamento dos testemunhos: CATALOGO.md, seção 10.
 | 8 | Notas de variante com 4Q202 e 4Q204 (em paralelo com a 7) | Claude | 45 min | ~20 min (aprox.) | 150–250 mil | Opus 5.5 | feita, 10/12: 13 diferenças, 24 restaurações confirmadas |
 | 9 | Glossário, tabela de nomes, leitor do livro e estante | Claude | 30 min | ~20 min (aprox.) | 60–100 mil | Sonnet 5.5 (feito com Opus 5.5) | feita, 10/12 |
 | 10 | Balanço, lições, registros e commit | Claude | 30 min | ~20 min (aprox.) | 80–150 mil | Sonnet 5.5 (feito com Opus 5.5) | feita, 10/12 |
-| 11 | Aprovação de Walber | Walber | ~30 min de leitura | | | | próxima |
+| 11 | Aprovação de Walber | Walber | ~30 min de leitura | ~1 min | | | feita, 10/12: aprovado (F87) |
 
-Tempo até o fim, calculado pela página: cerca de 30 min, a leitura de Walber (etapa 11). Claude terminou sua parte.
+Plano concluído em 10/12/2026: rascunho de 4Q201 aprovado por Walber (F87). Dúvidas [?] e nomes seguem para a revisão futura (F28).
 
 ## Ferramentas
 

@@ -57,7 +57,7 @@ nav a {padding: .25rem .75rem; border: 1px solid #c9c0b1; border-radius: .3rem}
 <p class="source">Projeto Escrituras · versão de leitura · 10/12/2026</p>
 <h1>1 Enoque aramaico</h1>
 <p>Testemunho 4Q201 (4QEna ar), Enoque a · colunas i a vi · 1 Enoque 1:1-11:1</p>
-<p class="status"><strong>Rascunho conferido.</strong> Seis colunas traduzidas e conferidas em 10/12/2026, com leitor independente no lote ii-vi e notas de variante com 4Q202 e 4Q204. Há __DUV__ marcas de dúvida. Aprovação filológica e propostas onomásticas de Walber pendentes.</p>
+<p class="status"><strong>Rascunho aprovado por Walber (F87).</strong> Seis colunas traduzidas e conferidas em 10/12/2026, com leitor independente no lote ii-vi e notas de variante com 4Q202 e 4Q204. Há __DUV__ marcas de dúvida e nomes propostos, abertos para a revisão futura (F28).</p>
 <p>Original aramaico acima do português, com a numeração de coluna e linha do manuscrito. As notas ficam ao fim de cada coluna. As diferenças com as cópias 4Q202 e 4Q204 estão nas notas, nunca no texto.</p>
 <p class="conventions"><strong>Convenções:</strong> [...] indica lacuna; [palavras], restauração da edição ou palavra acrescentada para a frase fechar em português, distinguidas nas notas; <span class="doubt">[?]</span>, dúvida para revisão; vacat, espaço em branco do rolo; ‹ ›, letra ou palavra escrita acima da linha pelo copista; (palavra), correção ou acréscimo da Study Edition, depois da palavra do rolo. A numeração conserva os intervalos de lacuna e as linhas só com letras ilegíveis. O original perdido não foi reconstruído.</p>
 <nav aria-label="Escolher coluna">"""]

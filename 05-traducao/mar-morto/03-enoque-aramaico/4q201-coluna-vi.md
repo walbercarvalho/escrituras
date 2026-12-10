@@ -6,7 +6,7 @@
 - Conferência do conservado: J. T. Milik, The Books of Enoch, 1976, transcrição diplomática p. 343 / PDF 358; texto p. 162 / PDF 177; tradução e comentário p. 163 / PDF 178.
 - Fonte: 01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf.
 - Data: 10/12/2026.
-- Estado: rascunho conferido (lote ii-vi); estilo da coluna i aprovado por Walber (F86); dúvidas [?] e aprovação filológica pendentes.
+- Estado: rascunho conferido, aprovado por Walber (F87); dúvidas [?] e nomes propostos pendentes (F28).
 - Unidade: coluna vi do rolo: letras ilegíveis (1-2), restos de quatro linhas (3-6), lacuna (7-13), letras ilegíveis (14-17) e lacuna (18-27).
 - Convenções: aramaico acima do português; [...] lacuna; [palavras] restauração da edição ou palavra acrescentada; [?] dúvida; vacat, espaço em branco. Palavra com a maior parte restaurada vai inteira entre colchetes. ... fora de colchetes: letras ilegíveis (Study Edition). ‹ › no aramaico e no português: letra ou palavra escrita acima da linha pelo copista. {letra}: letra cancelada pelo copista, não traduzida. (palavra) no aramaico e no português: correção ou acréscimo da Study Edition; a palavra que vem antes, quando há, é a do rolo.
 - Análise anterior à tradução, consultas e conferência: [_trabalho](_trabalho/).

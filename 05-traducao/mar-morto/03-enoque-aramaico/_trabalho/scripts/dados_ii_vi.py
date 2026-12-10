@@ -2,7 +2,7 @@
 # {J:chave} remete a jastrow.json (página impressa e PDF do verbete aberto em imagem).
 
 DATA = "10/12/2026"
-ESTADO = "rascunho conferido (lote ii-vi); estilo da coluna i aprovado por Walber (F86); dúvidas [?] e aprovação filológica pendentes"
+ESTADO = "rascunho conferido, aprovado por Walber (F87); dúvidas [?] e nomes propostos pendentes (F28)"
 CONVENCOES = (
     "- Convenções: aramaico acima do português; [...] lacuna; [palavras] restauração da edição ou palavra "
     "acrescentada; [?] dúvida; vacat, espaço em branco. Palavra com a maior parte restaurada vai inteira entre "

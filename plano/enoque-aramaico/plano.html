@@ -466,7 +466,7 @@ const TAREFAS = [
   {n: "8", nome: "Notas de variante com 4Q202 e 4Q204", curto: "Variantes", quem: "c", st: "feita", real: 20, realTxt: "~20 min, aproximado; 13 diferenças, 24 restaurações confirmadas", dep: ["6"], linha: 1, est: 45, estTxt: "45 min", tok: "150–250 mil", mod: "Opus 5.5", k: "opus", pq: "Só diferenças que mudam o sentido; sem misturar leituras no corpo do texto"},
   {n: "9", nome: "Glossário, tabela de nomes, leitor do livro e estante", curto: "Livro", quem: "c", st: "feita", real: 20, realTxt: "~20 min, aproximado (feito com Opus 5.5)", dep: ["7", "8"], est: 30, estTxt: "30 min", tok: "60–100 mil", mod: "Sonnet 5.5", k: "sonnet", pq: "F45: o leitor entra no mesmo commit do lote"},
   {n: "10", nome: "Balanço, lições, registros e commit", curto: "Registro", quem: "c", st: "feita", real: 20, realTxt: "~20 min, aproximado (feito com Opus 5.5)", dep: ["9"], est: 30, estTxt: "30 min", tok: "80–150 mil", mod: "Sonnet 5.5", k: "sonnet", pq: "F21: balanco.md na pasta do material, LICOES.md, PROGRESSO.md, DIARIO.md"},
-  {n: "11", nome: "Aprovação de Walber", curto: "Aprovação", quem: "w", st: "proxima", dep: ["10"], est: 30, estTxt: "~30 min de leitura, a critério dele", tok: "", mod: "", k: "", pq: "Ler o leitor ou o HTML de estudo e aprovar ou mandar ajustes; as [?] seguem para o outro projeto (F28)"},
+  {n: "11", nome: "Aprovação de Walber", curto: "Aprovação", quem: "w", st: "feita", real: 1, realTxt: "~1 min: aprovado por múltipla escolha (F87)", dep: ["10"], est: 30, estTxt: "~30 min de leitura, a critério dele", tok: "", mod: "", k: "", pq: "Ler o leitor ou o HTML de estudo e aprovar ou mandar ajustes; as [?] seguem para o outro projeto (F28)"},
 ];
 const FERRAMENTAS = [
   {nome: "Python 3.14 com PyMuPDF (.etapa0-deps)", tipo: "Programa", etapas: ["1", "3", "4", "6", "8", "9"], quando: "Extração, imagens das páginas, contagens, geração", porque: "Aramaico só por script em UTF-8, nunca pelo terminal"},
@@ -482,6 +482,7 @@ const RECOMENDADAS = [
   {nome: "1 Enoque em ge'ez e o grego (Panópolis, Sincelo)", tipo: "Fonte possível", para: "Notas de variante além dos paralelos aramaicos", porque: "Milik compara com eles em cada linha; sem o original na pasta, a F15 não deixa usar o inglês.", como: "Só com pedido a Walber pela F14 e F25; não é necessário para traduzir 4Q201."},
 ];
 const MUDANCAS = [
+  {data: "10/12", tipo: "Aprovação", quem: "Walber", oque: "F87: rascunho de 4Q201 aprovado; etapa 11 e plano fechados", porque: "Resposta à pergunta sobre o \"siga em frente\" depois do balanço", impacto: [{em: "Escopo", txt: "dúvidas [?] e nomes seguem abertos para a revisão futura (F28)", sentido: ""}]},
   {data: "10/12", tipo: "Escopo", quem: "Walber", oque: "F85: as peças de 4Q201 vi lidas por Milik como 12:4-6 entram em nota da coluna vi, com [?]", porque: "Identificação incerta pelo próprio Milik e aramaico só na imagem dele", impacto: [{em: "Tempo", txt: "alguns minutos a mais na coluna vi", sentido: ""}, {em: "Escopo", txt: "duas peças a mais, só em nota", sentido: ""}]},
 ];
 const LICOES = [
