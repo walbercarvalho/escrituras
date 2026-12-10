@@ -39,8 +39,8 @@ Fora: nova conferência da transcrição (só quando uma dúvida pedir); obter o
 | 13 | Lote 46-50 (A no 46; C em 46-50) | Claude | 35 min | ~1 h, em sessão nova | ~0,75 milhão | Sonnet 5.5 (A), Opus 5.5 (C e conferência) | feita |
 | 13a | Releitura A de 47-50 (F55) | Claude | 40 min | ~1 h 10, em duas sessões | ~0,9 milhão | Sonnet 5.5 (A), Opus 5.5 (conferência) | feita |
 | 14 | Nomes e critério para Tosaka (D) | os dois | 1 h | ~50 min | 100–200 mil | Opus 5.5 | feita |
-| 15 | Revisão independente de amostra | Claude | 40 min | | 100–200 mil | Fable 5.2 | próxima |
-| 16 | Balanço, registro e commit final | Claude | 30 min | | 50–100 mil | Sonnet 5.5 | pendente |
+| 15 | Revisão independente de amostra | Claude | 40 min | ~40 min | ~0,4 milhão | Fable 5.2 | feita |
+| 16 | Balanço, registro e commit final | Claude | 30 min | | 50–100 mil | Sonnet 5.5 | próxima |
 
 Sessão nova recomendada nos lotes 21-25 e 36-40, ou antes se a conversa passar de ~500 mil tokens; a sessão nova começa por este arquivo e pelo DIARIO.md.
 
@@ -56,6 +56,7 @@ Sessão nova recomendada nos lotes 21-25 e 36-40, ou antes se a conversa passar 
 - 09/12, lote 46-50: os capítulos 47-50 ficaram fora da frente A (F49), e o contador de "e", rodado só como sinal, achou quedas reais (48:4, 50:5). Marcas [?] do livro: 193 para 185. Ponto para Walber: estender a frente A a 47-50 antes do balanço.
 - 10/12, releitura A de 47-50 (F55): 40 trocas, 22 de 67 versículos mudados, 2 recusadas; [?] sem mudança (185). Em 48:10 o ሰ de ፈውሰ era do nome, não a partícula (L095).
 - 10/12, frente D: Tosaka (acréscimo) (F56); a F13 só estava nos capítulos 1-5, e entraram mais 272 nomes tradicionais entre parênteses (F57); nomes aprovados (F58). Lição L097.
+- 10/12, revisor independente: 50 unidades sorteadas, 38 trocas, texto mudado em 14 delas; cada achado estendido ao livro (L098).
 - 09/12, termos: a varredura por raiz consonantal achou deriva real entre lotes (ተምዐ, ፈነወ, ሠረወ); a comparação forma por forma só dava ruído. Consultar o glossário pela grafia ge’ez durante a tradução e rodar a varredura ao fim de cada livro (L087).
 - 09/12, lote 1-5: cinco leitores independentes acharam erro de texto em 90 de 163 versículos e 3 erros de transcrição que a releitura de 08/12 não achou; 4 propostas recusadas na conferência (L088).
 - 09/12, lotes 6-15: 21 das 67 marcas [?] fecharam, quase todas postas por verbete não localizado; o leitor achou a raiz certa (L089). 231 trocas, só 2 recusadas.
