@@ -3,7 +3,7 @@
 - Fonte: Study Edition, segunda edição, 1999, p. 26 / PDF 51, entrada 1Q20.
 - Arquivo original: 01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf.
 - Data: 07/12/2026.
-- Estado: rascunho conferido; aprovação de Walber e revisão filológica pendentes.
+- Estado: rascunho revisto em 09/12/2026; dúvidas, encaixe e aprovação filológica pendentes.
 - Fragmentos separados da própria edição, sem encaixe demonstrado nas colunas principais. Não incluem 1QNoah, material acima na página.
 - Convenções: [...] lacuna/vestígio sem tradução segura; [palavras] restauração ou suplemento explicado nas notas; [?] dúvida.
 
@@ -101,7 +101,7 @@ terra [...]
 
 עובדא די …[…]
 
-ato de [...]
+ato de [?] [...]
 
 **1ii,8**
 
@@ -153,19 +153,19 @@ e a maldade, para [...]
 
 [...]
 
-## Notas
+## Notas do apêndice
 
 ### N1: 1i,1-2
 
-O começo e o sujeito estão quebrados. תתסך: será derramada [?], comparada com נסך, derramar/fundir, Jastrow II p. 917-918 / PDF 234-235. A forma exata sem nun e a relação do verbo com cólera não foram demonstradas por essa consulta. Jastrow II p. 990 / PDF 307, סך/סכך, entrelaçar/cobrir, foi hipótese descartada, não confirmação de cessar. ותתקיים, se manterá [?], família קום, admite tu te manterás se o sujeito perdido for segunda pessoa. A hipótese inicial cessará foi corrigida; não se inventou o começo da pergunta.
+תתסך conserva será derramada [?]. Jastrow II p.917-918/PDF234-235, נסך derramar/fundir e formas reflexivas/passivas, imagens abertas em 09/12/2026; não demonstra a forma sem nun. A comparação exige reserva, não correção da transcrição. ותתקיים conserva se manterá [?] ou tu te manterás: II p.1330-1331/PDF647-648, קום, aberto no lote X-XIV deste dia; o sujeito e a pessoa não se fecham pelo termo cólera. O impresso foi reaberto, sem voltar a cessará nem completar a pergunta. A antiga busca de סך foi hipótese descartada, não consulta repetida neste lote.
 
 ### N2: 1i,3
 
-כבי/כבא, apagar/extinguir: Jastrow I p. 607-608 / PDF 623-624, verbete efetivo. Apagados [?] conserva a imagem, sem escolher se são homens, estrelas ou outra classe. שפליא, rebaixados, não identifica um grupo. דאלין é proposto despojados [?]; a análise inicial pois estes foi abandonada na releitura. Jastrow I p. 280-282 / PDF 296-298, região דג/דה/דו, foi busca negativa para a forma exata, não prova dessa leitura. O sentido de destituídos do apoio é alternativa contextual, sem confirmação lexical fabricada.
+כבי/כבא, apagar/extinguir, I p.607-608/PDF623-624, imagens reabertas em 09/12/2026. Apagados [?] continua porque a morfologia e a referência da forma כביא não ficaram demonstradas só pela família verbal; não se escolhem estrelas ou pessoas. שפליא mantém rebaixados. דאלין conserva despojados [?]: a busca da forma e bases דאל/דל levou a I p.308-309/PDF324-325, דל/דלל, pobre, reduzir, soltar, sem entrada exata com aleph. A segmentação ד + אלין, destes/que estes, também fica em exame. As antigas páginas 280-282/PDF296-298 não confirmavam a palavra; não foram usadas como prova positiva. O original foi relido, sem apagar aleph ou acrescentar conjunção. Pobres foi registrado como proposta de baixa confiança, não aplicado.
 
 ### N3: 1i,4
 
-אניתי: oprimi [?], primeira pessoa na família אני/אנה; Jastrow I p. 84 / PDF 100 registra pressionar/oprimir, e p. 85 / PDF 101 distingue luto/opressão em palavras relacionadas. A consulta permitiu substituir o provisório aniti, mas não comprova a flexão qumrânica exata. אסירין, prisioneiros, não foi transformado em acusação histórica contra uma pessoa nomeada; a fala está sem contexto.
+אניתי conserva oprimi [?]. I p.84-85/PDF100-101, אנה/אני e famílias de opressão, imagens reabertas em 09/12/2026, documentam pressionar/oprimir e palavras relacionadas de aflição. A forma inteira e sua flexão qumrânica não ficam provadas pelo verbete. Reaberta a imagem, sem trocar aleph por ayin para obter respondeu ou afligiu de outra grafia. אסירין conserva prisioneiros; a consulta não identifica quem fala ou sofre.
 
 ### N4: 1i,7-8
 
@@ -173,24 +173,24 @@ O começo e o sujeito estão quebrados. תתסך: será derramada [?], comparada
 
 ### N5: 1ii,1-10
 
-Fragmentos de dia, todos, terra, ato e maldade não foram reunidos em uma narrativa. עובדא, ato, segue a família עבד/עובד do Jastrow II p. 1035-1036 / PDF 352-353. די pode ligar uma oração que ou complemento de; não se preencheu o objeto. למק conserva apenas início de palavra, por isso para [...], sem inserir executar ou matar. Intervalos 1-2 e 9-10 são registros de lacuna, não linhas completas recuperadas.
+Fragmentos de dia, todos, terra, ato e maldade permanecem separados. עובדא segue a família עבד/עובד, II p.1035-1036/PDF352-353, aberta no lote XXI-XXII deste dia. די admite de ou que: I p.293/PDF309, די e prefixo relativo, imagem aberta em 09/12/2026. Ato de recebeu [?] porque a continuação perdida não define a função. למק é apenas começo de palavra; para [...] não autoriza executar ou matar. Intervalos 1-2 e 9-10 não são linhas recuperadas.
 
 ### N6: 2,2
 
-מתמחין: golpeados [?], forma reflexiva/passiva relacionada a מחא/מחי; Jastrow II p. 760-761 / PDF 77-78, golpear e palavras de apagar/remover próximas. A hipótese inicial apagados foi revista; não se afirmou que o texto diz exterminados. מן אחרהון admite por trás deles ou depois deles; antecedente e relação temporal continuam abertos. [São] é auxiliar português, não restauração editorial.
+מתמחין conserva golpeados [?], com apagar/remover como alternativa da família מחא/מחי. II p.760-761/PDF77-78, imagens abertas nesta revisão; não demonstram sozinhas o sentido desta formação. Procuradas a forma completa e a base sem מת/ין. O impresso foi relido sem mudar letras. מן אחרהון permite por trás deles ou depois deles: a diferença espacial/temporal permanece na nota, com antecedente perdido. [São] é suplemento português, não restauração editorial.
 
 ### N7: 2,4
 
-מת.תנין contém vestígio interno e não permite análise segura. Dados [?] é apenas hipótese de forma ligada a נתן/מתן, dar/dádiva; Jastrow II p. 944 / PDF 261 para נתן e p. 862-863 / PDF 179-180, מתן/מתנה e palavras vizinhas. Não foi localizado verbete exato da sequência fragmentária. O apoio não traduz esta palavra; a proposta portuguesa continua marcada, sem ser chamada de leitura confirmada.
+מת.תנין contém vestígio interno; dados [?] permanece hipótese, sem análise segura da palavra completa. II p.944/PDF261, נתן, aberto no lote XIX-XX, e p.862-863/PDF179-180, מתן/מתנה, imagens reabertas neste lote, permitem a comparação com dar/dádiva. Também foi vista p.1680/PDF997, na região de תנא/תני e palavras de ensino, sem confirmar a sequência fragmentária. A falta de resultado da busca não prova ausência de verbete. O original foi reaberto e o ponto interno não virou uma letra adivinhada. O apoio não traduz esta palavra; sua omissão não valida nem refuta dados.
 
 ### N8: 2,5
 
-Mareh do mundo [?], מרה עלמא: pode Senhor da eternidade/era, ambiguidade preservada aqui. Jastrow II p. 834 / PDF 151, família מר, e p. 1084-1085 / PDF 401-402, עולם, eternidade/mundo, não fixam o contexto perdido. A expansão Universo do apoio não foi adotada como única leitura.
+מרה עלמא conserva Mareh do mundo [?], com da eternidade/era como alternativa. II p.1085/PDF402, imagem reaberta em 09/12/2026, mantém usos de mundo e eternidade sem resolver o contexto. A referência anterior de מר, II p.834/PDF151, não foi repetida; o título já estava fixado. Universo do apoio não se tornou sentido único. A dúvida não é falta de léxico da família, mas escolha contextual do complemento.
 
 ### N9: 1i,1-10;1ii,1-10;2,1-6
 
-A própria edição rotula a entrada 1Q20 (1QapGen ar), Gênesis Apócrifo, com referência Milik DJD I p. 86-87, pl. XVII e foto PAM 43.753. A indicação é da edição, não de consulta realizada ao volume DJD. O conjunto permanece apêndice: não se demonstrou seu encaixe nas colunas principais. Fonte original p. 26 / PDF 51, só abaixo do cabeçalho 1Q20; 1QNoah acima foi excluído. Análise e rascunho antes de ler inglês p. 27 / PDF 52; releitura por fragmento e linha depois. Nenhuma fonte alterada.
+A edição rotula este conjunto 1Q20 (1QapGen ar) e cita Milik, DJD I p.86-87, pl.XVII, foto PAM43.753. É bibliografia da edição, não consulta aqui alegada a DJD. Mantido como apêndice, sem encaixe demonstrado nas colunas. Revisão de 09/12/2026: 23 registros relidos contra p.26/PDF51, apenas entrada 1Q20; propostas salvas antes da segunda passagem, na mesma sessão independente, sem outro agente. Apoio p.27/PDF52 lido depois da análise do aramaico. Não incluído 1QNoah nem retificada fonte recebida.
 
-## Termos e pendências
+## Termos enviados ao glossário
 
-Sem nome próprio novo fixado; Qaddisha e Mareh seguem o glossário. As formas raras e as propostas portuguesas permanecem nos índices de revisão.
+Ver GLOSSARIO.md, revisão de 09/12/2026, apêndice 1Q20.

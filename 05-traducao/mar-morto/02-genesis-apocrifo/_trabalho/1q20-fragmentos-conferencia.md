@@ -139,3 +139,7 @@ e a maldade, para [...]
 […]…[…]
 
 [...]
+
+## Revisão de 09/12/2026: apêndice 1Q20
+
+23 registros relidos; sete conjunções; nove marcas em sete registros. Propostas e segunda passagem em revisao/lote-apendice-1Q20/. Apoio PDF52 após análise própria; sem colação de outro testemunho.

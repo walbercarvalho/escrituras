@@ -232,7 +232,7 @@ Estado atual: 19 marcas em 17 registros; antes 21 em 20. 3 marcas fechadas; 1 no
 
 ## 1QapGen X-XI-XII-XIII-XIV: revisão de 09/12/2026
 
-Estado atual: 31 marcas em 23 registros; antes 30 em 23. 2 marcas fechadas; 3 novas. Original, proposta e motivos nas pendências de cada coluna. [Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-X-XI-XII-XIII-XIV/RELATORIO.md). Nenhuma aprovação filológica ou onomástica foi declarada. Identificadores históricos preservados; ocorrência indica a posição atual.
+Estado atual após complemento de X,16: 30 marcas em 23 registros; eram 30 marcas antes da revisão X-XIV. Três marcas fechadas e três novas no conjunto dessas cinco colunas. Original e proposta nas pendências por coluna. [Lote X-XIV](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-X-XI-XII-XIII-XIV/RELATORIO.md); [complemento](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-X/RELATORIO.md). Aprovação filológica e nomes pendentes.
 
 | ID | Passagem | Notas | Entrega |
 |---|---|---|---|
@@ -242,7 +242,6 @@ Estado atual: 31 marcas em 23 registros; antes 30 em 23. 2 marcas fechadas; 3 no
 | 1QAPGEN-X-12-1 | X,12, marcador 1 | N3 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-X.md) |
 | 1QAPGEN-X-12-2 | X,12, marcador 2 | N3 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-X.md) |
 | 1QAPGEN-X-16-1 | X,16, marcador 1 | N6 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-X.md) |
-| 1QAPGEN-X-16-2 | X,16, marcador 2 | N6 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-X.md) |
 | 1QAPGEN-XI-12-1 | XI,12, marcador 1 | N3 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XI.md) |
 | 1QAPGEN-XI-13-1 | XI,13, marcador 1 | N4 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XI.md) |
 | 1QAPGEN-XI-14-1 | XI,14, marcador 1 | N5 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-coluna-XI.md) |
@@ -449,21 +448,21 @@ Propostas onomásticas deste lote. Todas conservam os limites da tabela do gloss
 
 
 
-## Apêndice 1Q20, 07/12/2026
+## Apêndice 1Q20: revisão de 09/12, encerramento em 10/12/2026
 
-Original, proposta integral, motivos e notas em 05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/1q20-fragmentos-revisao-pendente.json.
+Nove marcas em sete registros; antes oito em seis. Nenhuma fechada; uma nova em 1ii,7. Original, proposta, motivos e notas nos arquivos da unidade. [Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-apendice-1Q20/RELATORIO.md). Encaixe e aprovação filológica pendentes.
 
 | ID | Fragmento e linha | Nota | Entrega |
 |---|---|---|---|
-| 1Q20-1i-1-1 | 1i,1, marcador 1 | N1 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |
-| 1Q20-1i-1-2 | 1i,1, marcador 2 | N1 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |
-| 1Q20-1i-3-1 | 1i,3, marcador 1 | N2 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |
-| 1Q20-1i-3-2 | 1i,3, marcador 2 | N2 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |
-| 1Q20-1i-4-1 | 1i,4, marcador 1 | N3 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |
-| 1Q20-2-2-1 | 2,2, marcador 1 | N6 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |
-| 1Q20-2-4-1 | 2,4, marcador 1 | N7 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |
-| 1Q20-2-5-1 | 2,5, marcador 1 | N8 | [texto e notas](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |
-
+| 1Q20-1i-1-1 | 1i,1, marcador 1 | N1 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |
+| 1Q20-1i-1-2 | 1i,1, marcador 2 | N1 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |
+| 1Q20-1i-3-1 | 1i,3, marcador 1 | N2 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |
+| 1Q20-1i-3-2 | 1i,3, marcador 2 | N2 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |
+| 1Q20-1i-4-1 | 1i,4, marcador 1 | N3 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |
+| 1Q20-1ii-7-1 | 1ii,7, marcador 1 | N5 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |
+| 1Q20-2-2-1 | 2,2, marcador 1 | N6 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |
+| 1Q20-2-4-1 | 2,4, marcador 1 | N7 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |
+| 1Q20-2-5-1 | 2,5, marcador 1 | N8 | [texto](05-traducao/mar-morto/02-genesis-apocrifo/1q20-fragmentos.md) |
 
 ## Jubileus: capítulo 1, 07/12/2026
 
@@ -799,9 +798,9 @@ Notas ampliadas com o aparato e os verbetes, sem troca no texto: 16:4, 16:18, 16
 
 Achados da releitura sem troca, para revisão futura: 19:22 ይትኌለቁ no plural (será contada); 21:4, o ለ de ወለእለ; 21:20 ትትዐቀብ, passivo ou reflexivo; 22:13, o -ሃ de ወአዳምሃ; 22:21 ይደምሰስ, talvez ይደመሰስ no impresso (dúvida de letra, F37 não concluída); 23:15 ለቀደምት; 23:16 ወየማነ, talvez ን no impresso; 23:22 ብልዐት, devoramento na análise; 23:25 [de anos] da análise; 24:16 e 24:18, sufixo singular -ዎ contra -nos; 25:4, verbos negados de primeira pessoa com ይ- (como 10:8); 25:19, indicativo ou optativo.
 
-## 1QapGen: resumo da revisão parcial de 09/12/2026
+## 1QapGen: revisão encerrada em 10/12/2026
 
-I-II revistas, demais lotes aguardam o aval previsto na F53. No conjunto de 17 colunas e apêndice: 128 marcas em 103 registros, antes 128 em 102. As demais seções datadas acima registram os lotes do rascunho original; os totais parciais que elas citam são históricos. [Relatório atual](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-I-II/RELATORIO.md).
+As 17 colunas e o apêndice foram revistos. Estado atual: 120 marcas em 95 registros, antes 128 em 102. Dezessete marcas fechadas e nove novas; as ocorrências conservam original, proposta e motivos, sem validação automática. A aprovação de continuidade da F54 não é aprovação filológica ou onomástica. Os números das entradas anteriores são históricos. [Relatório final](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/RELATORIO-FINAL.md); [pontos onomásticos](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/NOMES-PARA-WALBER.md).
 
 ## Jubileus 26-35: revisão F49, 09/12/2026
 

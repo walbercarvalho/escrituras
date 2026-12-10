@@ -1436,3 +1436,11 @@ Releitura palavra por palavra contra o impresso CSCO510, pelo método F50, F51 e
 - ወ de lista, de apódose e ለ repetido: aplicados em 48:4, 48:5, 48:14, 48:16, 48:18, 49:6, 49:9, 49:17, 49:18, 50:5, 50:7, 50:9 e 50:10 (F51, L083).
 
 Pontos levantados e não decididos, para Walber: ወእመሂ e ወእመኒ disjuntivos sem e (50:8, 50:12); -ሂ e -ኒ depois de ዘ e de pronome (50:8, 50:12; ወአንተኒ 49:7 e 49:22, ወአንተሂ 49:15); ሕዝብ singular com verbo plural (48:14, 49:16); 48:18 ተቀንዩ; o -ኬ de 48:10; pronome sem colchetes em 47:4, 47:8 e 47:12; perfeito vertido por futuro do subjuntivo em lei (50:8 አንሥአ, 50:12 አሥገረ, já anotado em 49:17 e 49:19).
+
+## 1QapGen: fechamento da revisão em 10/12/2026
+
+- X,16, פילא במשח: embebida em óleo, Jastrow II p.1163/PDF480, imagem aberta na revisão de 09/12. Fecha a segunda marca; נשיפא continua pura [?], sem identificação exata demonstrada nas famílias vistas.
+- Apêndice 1ii,7: ato de [?], com que como alternativa de די, I p.293/PDF309. A relação da frase interrompida não foi resolvida.
+- As análises e consultas do apêndice foram sincronizadas. Despojados [?], golpeados [?] e dados [?] continuam hipóteses; pobres para דאלין foi proposta recusada, sem forma exata confirmada.
+
+[Coerência por raiz](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/COERENCIA-FINAL.md). Os nomes e suas tabelas foram conservados; [pontos para Walber](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/NOMES-PARA-WALBER.md). Nenhuma forma onomástica foi aprovada pelo agente.

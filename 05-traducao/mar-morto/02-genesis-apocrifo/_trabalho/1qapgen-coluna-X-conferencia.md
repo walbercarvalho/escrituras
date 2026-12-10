@@ -122,6 +122,6 @@ Então Ilaya (עליא, Altíssimo) [...]
 
 Relido; notas pertinentes: N7.
 
-## Revisão de 09/12/2026, lote X-XI-XII-XIII-XIV
+## Revisão de 09/12/2026, lote X
 
-Releitura integral, propostas e segunda conferência em [lote-X-XI-XII-XIII-XIV](revisao/lote-X-XI-XII-XIII-XIV/RELATORIO.md). As imagens e limites constam das notas. Não se alega colação com outro testemunho. 15 registros; 7 marcas abertas. Segunda passagem pelas imagens originais depois do registro das propostas. Apoio inglês somente nos segmentos X-XIV, PDF58,60,62, depois da análise aramaica. Ver relatório e recusadas.
+Releitura integral, propostas e segunda conferência em [lote-X](revisao/lote-X/RELATORIO.md). As imagens e limites constam das notas. Não se alega colação com outro testemunho. 15 registros; 6 marcas abertas. Complemento restrito a X,16; segunda passagem pela imagem depois das três propostas. A auditoria integral de linhas foi reaproveitada do lote X-XIV, com a tradução atualizada nesta linha. Apoio PDF58 já confrontado no lote original; não repetido como nova consulta.

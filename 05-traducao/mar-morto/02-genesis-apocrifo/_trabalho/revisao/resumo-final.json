@@ -1,0 +1,124 @@
+{
+  "encerramento": "10/12/2026",
+  "lotes": [
+    {
+      "lote": "I-II",
+      "registros": 39,
+      "propostas": 49,
+      "aplicadas": 45,
+      "recusadas": 4
+    },
+    {
+      "lote": "V-VI-VII",
+      "registros": 61,
+      "propostas": 55,
+      "aplicadas": 52,
+      "recusadas": 3
+    },
+    {
+      "lote": "X-XI-XII-XIII-XIV",
+      "registros": 65,
+      "propostas": 75,
+      "aplicadas": 73,
+      "recusadas": 2
+    },
+    {
+      "lote": "XV-XVI-XVII",
+      "registros": 37,
+      "propostas": 30,
+      "aplicadas": 28,
+      "recusadas": 2
+    },
+    {
+      "lote": "XIX-XX",
+      "registros": 57,
+      "propostas": 56,
+      "aplicadas": 54,
+      "recusadas": 2
+    },
+    {
+      "lote": "XXI-XXII",
+      "registros": 68,
+      "propostas": 64,
+      "aplicadas": 63,
+      "recusadas": 1
+    },
+    {
+      "lote": "apendice-1Q20",
+      "registros": 23,
+      "propostas": 16,
+      "aplicadas": 15,
+      "recusadas": 1
+    },
+    {
+      "lote": "X",
+      "registros": 1,
+      "propostas": 3,
+      "aplicadas": 3,
+      "recusadas": 0
+    }
+  ],
+  "propostas": 348,
+  "aplicadas": 333,
+  "recusadas": 15,
+  "campos": {
+    "portugues": 90,
+    "texto": 123,
+    "analise": 119,
+    "original": 1
+  },
+  "tipos": {
+    "[?] fechar": 20,
+    "termo": 3,
+    "pronome explícito": 1,
+    "[?] nova": 9,
+    "[?] reformular": 24,
+    "nota": 3,
+    "análise não seguida": 3,
+    "referência corrigida": 2,
+    "análise corrigida": 120,
+    "preposição caída": 3,
+    "colchetes": 10,
+    "português e voz": 1,
+    "conjunção caída": 2,
+    "transcrição": 1,
+    "coerência lexical": 2,
+    "preposição": 7,
+    "conjunção": 11,
+    "conjunção e preposições": 1,
+    "voz verbal": 1,
+    "sufixo": 1,
+    "sufixo e [?]": 1,
+    "partícula e [?]": 1,
+    "aspecto lexical": 1,
+    "número verbal": 1,
+    "nota revista": 80,
+    "preposição repetida": 3,
+    "pronome": 7,
+    "relativo e colchetes": 1,
+    "numeração por linha": 1,
+    "palavra omitida": 1,
+    "colchetes e pronome": 1,
+    "segmentação e [?] fechar": 1,
+    "preposição e pronome": 1,
+    "conjunções": 2,
+    "partícula": 1,
+    "tempo verbal": 1,
+    "concordância": 2,
+    "número, voz e preposição": 1,
+    "léxico e [?] fechar": 1
+  },
+  "registros": 350,
+  "com_palavras": 307,
+  "sem_palavras": 43,
+  "notas": 207,
+  "antes_marcas": 128,
+  "antes_registros_com_duvida": 102,
+  "marcas": 120,
+  "registros_com_duvida": 95,
+  "fechadas": 17,
+  "novas": 9,
+  "licao": "L096",
+  "base_historica": "e420493120b617442fda2869626f0a9a607c75c4",
+  "estado": "rascunho revisto; aprovação filológica e nomes pendentes"
+}

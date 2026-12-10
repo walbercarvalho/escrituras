@@ -436,3 +436,7 @@ Escopo A+B+C+D decidido por Walber (F49). [Plano da revisão](PLANO-REVISAO-JUBI
 ## Gênesis Apócrifo: revisão de XXI-XXII, 09/12/2026
 
 68 registros relidos, 68 com palavras, 28 notas. 64 propostas: 63 aplicadas e 1 recusadas; 26 trocas no português, 16 nas notas, 21 nas análises e 0 na transcrição. Marcas do lote: 19 em 16 registros para 12 em 11. Livro: 120 marcas em 94 registros. Entregas geradas novamente; 350 registros e 207 notas conferidos, zero falhas estruturais. [Relatório](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-XXI-XXII/RELATORIO.md). Continuidade autorizada na F54; próximo: apêndice 1Q20, correção complementar de X,16 e encerramento da revisão integral. Aprovação filológica e nomes pendentes.
+
+## Gênesis Apócrifo: revisão encerrada em 10/12/2026
+
+17 colunas e apêndice 1Q20 revistos: 350 registros, 307 com palavras, 207 notas. 348 propostas, 333 aplicadas, quinze recusadas; 90 trocas no português, 123 nas notas, 119 nas análises e uma na transcrição. Marcas: 128 em 102 registros antes, 120 em 95 depois; dezessete fechadas e nove novas. Apêndice: quinze trocas, uma recusa, nove marcas; complemento X,16: três trocas e uma marca fechada. [Relatório final](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/RELATORIO-FINAL.md), [balanço](05-traducao/mar-morto/02-genesis-apocrifo/balanco.md), [HTML](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-leitura-fluida.html). Lições e pendências registradas; nomes e aprovação filológica continuam pendentes. Nenhum livro novo iniciado.

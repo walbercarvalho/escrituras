@@ -92,7 +92,7 @@
 
 באדין עליא: então Ilaya; verbo perdido. Yod pequeno da extração pertence a תיבותא em XI,1, não a esta linha.
 
-## Análise corrente: revisão de 09/12/2026, lote X-XI-XII-XIII-XIV
+## Análise corrente: revisão de 09/12/2026, lote X
 
 O registro inicial acima é histórico. Os dados correntes e a leitura abaixo incorporam as propostas conferidas.
 
@@ -172,7 +172,7 @@ O registro inicial acima é histórico. Os dados correntes e a leitura abaixo in
 
 … על מדבחא קרבנא …הון עליה יהבת סולת נשיפא פילא במשח עם לבונא למנחא
 
-על מדבחא קרבנא, sobre o altar, oferta; …הון, fim de forma com sufixo deles não reconstruída. עליה יהבת, sobre ela pus, perfeito de primeira pessoa com sufixo de terceira pessoa. סולת נשיפא פילא במשח, farinha fina, pura [?], misturada [?] com óleo: as duas qualificações não têm identificação exata demonstrada. עם לבונא למנחא, junto com incenso, como oferta de alimento. N6.
+על מדבחא קרבנא, sobre o altar, oferta; …הון é final de forma com sufixo deles, não reconstruída. עליה יהבת, sobre ela pus, perfeito de primeira pessoa. סולת נשיפא, farinha fina, pura [?], com נשיפא ainda não comprovado na forma exata. פילא במשח, embebida em óleo: Jastrow II p.1163/PDF480, פיל III/פילא II, particípio passivo permeado/embebido. עם לבונא למנחא, junto com incenso, como oferta de alimento. Não fundir as duas qualificações.
 
 ### X,17
 

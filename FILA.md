@@ -23,7 +23,7 @@ Identificações conferidas no índice de manuscritos da Study Edition, páginas
 | A | Regra da Comunidade | 1QS | Já traduzido integralmente em rascunho, I-XI; revisão futura e aprovação pendentes. |
 | B | Rolo da Guerra | 1QM | Hebraico. |
 | C | Hodayot, Hinos de Ação de Graças | 1QHa | Hebraico. |
-| D | Gênesis Apócrifo | 1QapGen | Rascunho da cobertura disponível concluído em 07/12/2026: 17 colunas e apêndice 1Q20, HTML e balanço. Revisão futura/aprovação pendentes. |
+| D | Gênesis Apócrifo | 1QapGen | Rascunho revisto em 10/12/2026: 17 colunas e apêndice, 350 registros, 207 notas, 120 marcas em 95 registros. HTML e balanço atualizados; dúvidas, nomes e aprovação de Walber pendentes. |
 | E | Rolo do Templo | 11Q19 | Hebraico; outros testemunhos são 11Q20 e 11Q21, este com identificação incerta. |
 | F | Pesher, comentário de Habacuque | 1QpHab | Hebraico. |
 | G | Documento de Damasco | 4Q266 | Fragmentos de Qumran; CD-A e CD-B também constam da edição, mas são cópias medievais do Cairo. |
@@ -94,3 +94,7 @@ F36 autoriza manter a apresentação e continuar. Prólogo e capítulos 1-3 disp
 
 
 Atualização de Jubileus em 07/12/2026, capítulo 4: [HTML de 1-4](05-traducao/jubileus/01-edicao-comparada/jubileus-leitura.html), 130 versículos mais prólogo, 131 notas e 41 [?] em 37 versículos; cinquenta propostas de nomes/termos. Capítulos 5-6 com fonte recebida, ainda sem português. Livro em rascunho, sem aprovação filológica final.
+
+## Gênesis Apócrifo: estado após revisão, 10/12/2026
+
+Revisão das 17 colunas e do apêndice concluída pelo escopo F53-F54. 350 registros, 207 notas; 120 marcas [?] em 95 registros, antes 128 em 102. O rascunho revisto continua sem aprovação filológica ou onomástica de Walber. [Leitura em HTML](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-leitura-fluida.html), [balanço](05-traducao/mar-morto/02-genesis-apocrifo/balanco.md), [relatório final](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/RELATORIO-FINAL.md). As contagens anteriores são históricas; nenhum novo livro foi iniciado por esta revisão.

@@ -1,0 +1,68 @@
+{
+  "fechadas": [
+    "1QAPGEN-X-16-2"
+  ],
+  "waw": {
+    "X": {
+      "8": [
+        "והללו",
+        "ושבחו"
+      ],
+      "10": [
+        "ולעד"
+      ],
+      "11": [
+        "ונסב"
+      ],
+      "12": [
+        "ונור"
+      ],
+      "13": [
+        "ועל"
+      ],
+      "14": [
+        "ותרבא",
+        "ותניאנא"
+      ],
+      "15": [
+        "וכול",
+        "ותליתי"
+      ],
+      "17": [
+        "ורח"
+      ]
+    }
+  },
+  "paginas_por_registro": {
+    "X,1": "Study Edition p.32/PDF57",
+    "X,2": "Study Edition p.32/PDF57",
+    "X,3": "Study Edition p.32/PDF57",
+    "X,4-7": "Study Edition p.32/PDF57",
+    "X,8": "Study Edition p.32/PDF57",
+    "X,9": "Study Edition p.32/PDF57",
+    "X,10": "Study Edition p.32/PDF57",
+    "X,11": "Study Edition p.32/PDF57",
+    "X,12": "Study Edition p.32/PDF57",
+    "X,13": "Study Edition p.32/PDF57",
+    "X,14": "Study Edition p.32/PDF57",
+    "X,15": "Study Edition p.32/PDF57",
+    "X,16": "Study Edition p.32/PDF57",
+    "X,17": "Study Edition p.32/PDF57",
+    "X,18": "Study Edition p.32/PDF57"
+  },
+  "duvidas": [
+    {
+      "id": "1QAPGEN-X-16-2",
+      "unidade": "X,16",
+      "decisao": "fechar a segunda qualificação",
+      "paginas_abertas": "Jastrow II p.1163/PDF480",
+      "motivo": "Forma exata פילא localizada; נשיפא permanece [?]. Demais marcas de X conservam a auditoria do lote X-XIV."
+    }
+  ],
+  "consultas": {
+    "X": "Complemento lexical de X,16: Jastrow II p.1163/PDF480, פיל/פילא, embebida; p.941-942/PDF258-259 reabertos para נשיפא, sem confirmação. As demais linhas e dúvidas conservam a conferência integral do lote X-XIV; não se alega nova consulta de todas."
+  },
+  "conferencia_extra": {
+    "X": "Complemento restrito a X,16; segunda passagem pela imagem depois das três propostas. A auditoria integral de linhas foi reaproveitada do lote X-XIV, com a tradução atualizada nesta linha. Apoio PDF58 já confrontado no lote original; não repetido como nova consulta."
+  }
+}

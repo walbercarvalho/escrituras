@@ -1,0 +1,303 @@
+[
+  {
+    "id": "1QAPGEN-I-1-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "I",
+    "linha": "1",
+    "ocorrencia": 1,
+    "original": "[…]… ועם נצבתא",
+    "proposta_portuguesa": "[...] e com a plantação [?]",
+    "notas": [
+      "N1"
+    ],
+    "motivo": "נצבתא: plantação [?], ou planta/rebento, nome feminino enfático. Jastrow II p. 927 / PDF 244, נצב/נציב e נצבתא, imagem aberta. O referente perdeu-se; não foi transformado num nome de personagem nem completado por outro livro.",
+    "estado": "dúvida lexical fechada na revisão de 09/12/2026; não equivale à aprovação da passagem",
+    "proposta_atual": "[...] e com a planta",
+    "evidencia": [
+      "II:927/PDF244"
+    ],
+    "motivo_fechamento": "Nome planta documentado; referente perdido conservado como lacuna."
+  },
+  {
+    "id": "1QAPGEN-II-23-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "II",
+    "linha": "23",
+    "ocorrencia": 1,
+    "original": "רעותה ואזל לארקבת לפרוין ותמן אשכחה לחנוך [אבוהי …]",
+    "proposta_portuguesa": "sua vontade [...] [?], e foi a Arqabat [?], a Parwayin [?], e ali o encontrou, a Chanokh, [seu pai ...]",
+    "notas": [
+      "N18"
+    ],
+    "motivo": "Sua vontade depende de contexto perdido; não foi inventado o verbo que regia a expressão. Arqabat [?] preserva לארקבת, que o apoio interpreta nível superior, não necessariamente nome de local. A categoria e o sentido permanecem em aberto. Parwayin [?], פרוין, também tem vocalização e identificação geográfica incertas; busca visual em Jastrow II p. 1221 / PDF 538 não confirmou verbete exato. Não foi localizado um lugar moderno nem estabelecida etimologia.",
+    "estado": "dúvida lexical fechada na revisão de 09/12/2026; não equivale à aprovação da passagem",
+    "proposta_atual": "sua vontade [...], e foi a Arqabat [?], a Parwayin [?], e ali o encontrou, a Chanokh, [seu pai ...]",
+    "evidencia": [
+      "II:1486/PDF803",
+      "I:121/PDF137",
+      "II:1221/PDF538"
+    ],
+    "motivo_fechamento": "Fecha só vontade, רעותא com sufixo. ארכבתא tem consoantes diferentes de ארקבת; Parwayin permanece não identificado."
+  },
+  {
+    "id": "1QAPGEN-V-8-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "V",
+    "linha": "8",
+    "ocorrencia": 1,
+    "original": "בקושט מהימן די … vacat […]",
+    "proposta_portuguesa": "em verdade fiel [?], que [...]",
+    "notas": [
+      "N5"
+    ],
+    "motivo": "קושט מהימן: em verdade fiel [?] conserva a qualificação sem transformá-la em simples reforço. Jastrow I p. 77-78 / PDF 93-94, família אמן: firme, confiável, confiar. Não confirma isoladamente a expressão qumrânica inteira. קושטא em II p. 1344 / PDF 661.",
+    "estado": "dúvida fechada lexicalmente; passagem sem aprovação filológica",
+    "proposta_atual": "em verdade fiel, que [...]",
+    "revisao": "09/12/2026"
+  },
+  {
+    "id": "1QAPGEN-V-13-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "V",
+    "linha": "13",
+    "ocorrencia": 1,
+    "original": "עולימא דן נור והוא ל…[…]",
+    "proposta_portuguesa": "este menino [é] fogo [?], e ele [...]",
+    "notas": [
+      "N8"
+    ],
+    "motivo": "נור, fogo, Jastrow II p. 890 / PDF 207, נור/נורא. Fogo [?] fica nominal, com [é] como suplemento; o apoio adota chama. Construção fragmentária, sem fixar a que se liga este menino.",
+    "estado": "dúvida fechada lexicalmente; passagem sem aprovação filológica",
+    "proposta_atual": "este menino [é] fogo, e ele [...]",
+    "revisao": "09/12/2026"
+  },
+  {
+    "id": "1QAPGEN-VI-7-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "VI",
+    "linha": "7",
+    "ocorrencia": 1,
+    "original": "… ולאמזרע ברתה לי לאנתה נסבת והרת מני וילדת לי בנין ת[לת]ה[ …]",
+    "proposta_portuguesa": "[...] e Amizra (Emzara), filha dele [?], tomei para mim por mulher, e concebeu de mim, e deu-me [três] filhos [...]",
+    "notas": [
+      "N6"
+    ],
+    "motivo": "אמזרע: Amizra (Emzara), proposta das consoantes ʾmzrʿ, sem vogais conservadas. Busca do nome e imagem Jastrow I p. 74 / PDF 90 não confirmaram verbete próprio nem etimologia. O apoio usa Amzara, não prova essa vocalização. ברתה, filha dele [?], deixa o pai sem antecedente conservado; não substituir por filha de meu irmão por genealogia externa. ת[לת]ה, três, parcialmente restaurado, vai como [três].",
+    "estado": "dúvida fechada lexicalmente; passagem sem aprovação filológica",
+    "proposta_atual": "[...] e Amizra (Emzara), filha dele, tomei para mim por mulher, e concebeu de mim, e deu-me [três] filhos [...]",
+    "revisao": "09/12/2026"
+  },
+  {
+    "id": "1QAPGEN-XIV-11-2",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XIV",
+    "linha": "11",
+    "ocorrencia": 2,
+    "original": "… לחלפתא קדמיתא דבקא בגדם ארזא … ואעא מנה …[…]",
+    "proposta_portuguesa": "[...] o primeiro broto [?], ligado ao tronco do cedro [...] e madeira dele [?] [...]",
+    "notas": [
+      "N2",
+      "N3"
+    ],
+    "motivo": "חלפא/חלפתא: broto [?], Jastrow I p. 472 / PDF 488, חלף II, broto que sai da raiz, e חלפתא, espécie de salgueiro; apoio adota salgueiro. A família lexical e a saída do tronco admitem broto, mas a identidade vegetal no sonho não é certa. A dúvida reaparece nas outras ocorrências da coluna. תלתת ב[ני]ן: três [filhos], restauração parcial; não substituídos por ramos para facilitar alegoria. גדם, tronco/toco, Jastrow I p. 213 / PDF 229, גדם, cortar e stump, formas aramaicas; mantém a imagem de parte cortada. אעא, madeira dele [?], Jastrow I p. 99 / PDF 115, אעא/אעין, madeira/lenho; o encadeamento fragmentário não resolve se há verbo omitido antes.",
+    "estado": "dúvida fechada lexicalmente; passagem sem aprovação filológica",
+    "proposta_atual": "[...] ao primeiro broto [?], ligado ao tronco do cedro [...] e madeira dele [...]",
+    "revisao": "09/12/2026"
+  },
+  {
+    "id": "1QAPGEN-XIV-17-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XIV",
+    "linha": "17",
+    "ocorrencia": 1,
+    "original": "[…]… מן [א]רעא … לשמאל … ודי חזית מן קצת נופהן עלל בגו נוף קדימיתא",
+    "proposta_portuguesa": "[...] da [terra] [...] à esquerda [?] [...] e o que viste: de parte dos ramos deles entrou no primeiro ramo [...]",
+    "notas": [
+      "N6"
+    ],
+    "motivo": "קצת, parte/extremidade, Jastrow II p. 1409 / PDF 726: parte dos ramos deles, sem resolver número de grupos. Dois [filhos] conserva o substantivo restaurado parcialmente, não ramos. Entraram [?] em 16 propõe ligação de עלל com os dois filhos, embora a forma e a frase sejam truncadas; inglês faz da entrada do ramo uma imagem separada. Em 17, לשמאל, à esquerda [?], Jastrow II p. 1591 / PDF 908, שמאל e aramaico שמאלא, lado esquerdo. O apoio interpreta norte; orientação espacial não demonstrada pela frase perdida, por isso mantido literal com alternativa.",
+    "estado": "dúvida fechada lexicalmente; passagem sem aprovação filológica",
+    "proposta_atual": "[...] da [terra] [...] à esquerda [...] e o que viste: de parte dos ramos deles entrou no primeiro ramo [...]",
+    "revisao": "09/12/2026"
+  },
+  {
+    "id": "1QAPGEN-XVI-11-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XVI",
+    "linha": "11",
+    "ocorrencia": 1,
+    "original": "[ו]עבר תחומא דן מי ימא רבא עד די דבק לג[די]רא …",
+    "proposta_portuguesa": "[E] esta fronteira atravessou as águas do grande mar [?] até que alcança [Gadira] [...]",
+    "notas": [
+      "N3"
+    ],
+    "motivo": "Toda a terra do norte inteira conserva a redundância. מי ימא רבא: águas do grande mar [?], com alternativa de expressão desde o grande mar, ainda discutível na frase de atravessar. O apoio lê águas. Gadira, ג[די]רא, gdyrʾ, tem dalet/yod restaurados, representados por [Gadira] no português. Jastrow I p. 215 / PDF 231 traz Geder/Gadara, outro nome, que não foi usado como prova da identidade deste lugar. Sem identificação moderna nem etimologia fixada.",
+    "estado": "dúvida fechada lexicalmente; passagem sem aprovação filológica",
+    "proposta_atual": "[E] esta fronteira atravessou as águas do grande mar até que alcança [Gadira] [...]",
+    "revisao": "09/12/2026"
+  },
+  {
+    "id": "1QAPGEN-XX-7-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XX",
+    "linha": "7",
+    "ocorrencia": 1,
+    "original": "נשין שופר שפרה ועליא שפרהא לעלא מן כולהן ועם כול שפרא דן חכמא שגיא עמהא ודלידיהא",
+    "proposta_portuguesa": "as mulheres sua beleza [é] bela, e sua beleza [é] elevada acima de todas elas. E com toda esta beleza [há] muita sabedoria com ela; e tudo que [é] dela [?]",
+    "notas": [
+      "N2"
+    ],
+    "motivo": "חדיה: seios, Jastrow I p. 426 / PDF 442, חדי/חדיא, peito/seio. Mantidos brancura, braços, mãos, palmas, dedos, pés e pernas, sem omissão do corpo. A leitura coxas para שקים aparece no apoio; pernas preserva a designação ampla do membro, sem harmonizar outra descrição poética. גנון, câmara nupcial, conserva o contexto matrimonial, sem supor idade infantil. עליא em 7 é elevada, adjetivo da beleza, não título Ilaya. וכל דלידיהא em 7-8, tudo que é dela [?], tem nexo incerto; o apoio amplia para tudo que fazem suas mãos, mas mãos não está escrito nessa expressão.",
+    "estado": "dúvida fechada lexicalmente; passagem sem aprovação filológica",
+    "proposta_atual": "as mulheres sua beleza [é] bela, e sua beleza [é] elevada acima de todas elas. E com toda esta beleza [há] muita sabedoria com ela; e o que [é] de suas mãos",
+    "revisao": "09/12/2026"
+  },
+  {
+    "id": "1QAPGEN-XXI-7-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XXI",
+    "linha": "7",
+    "ocorrencia": 1,
+    "original": "ויתב בה ואנה הוית יתב בטורא די בית אל ובאש עלי די פרש לוט בר אחי מן לואתי vacat",
+    "proposta_portuguesa": "e morou nela. E eu morava na montanha de Beit El, e foi mau para mim [?] que Lot, filho de meu irmão, se separasse de junto de mim.",
+    "notas": [
+      "N3",
+      "N4"
+    ],
+    "motivo": "עובד רעותנא: assunto de nossos pastores [?]; o apoio dá comportamento. Jastrow II p. 1035-1036 / PDF 352-353, עבד/עובד, fazer/ato/trabalho, sem resolver a expressão inteira. Não se acrescentou uma briga narrada de outro Gênesis. ובאש עלי, literalmente foi mau para mim [?], expressa pesar pela separação; alternativa portuguesa fiquei triste. O literal é compreensível, mas a construção e o alcance do pesar ficam para revisão. Yardena (ירדנא, yrdnʾ), Jordão, e Sodom (סודם, swdm), Sodoma, são propostas do aramaico. Jastrow I p. 596 / PDF 612 foi consultado na continuação de Jordão; não demonstra por si a vocalização aramaica final. Sodom também aparece סדום/סודום, sem gerar cidades novas. Ramat Chatsor (רמת חצור, rmt ḥṣwr) não foi identificada por coordenadas modernas; verbete próprio exato não confirmado.",
+    "estado": "dúvida fechada lexicalmente; passagem sem aprovação filológica",
+    "proposta_atual": "e morou nela. E eu morava na montanha de Beit El, e foi mau para mim que Lot, filho de meu irmão, se separasse de junto de mim.",
+    "revisao": "09/12/2026"
+  },
+  {
+    "id": "1QAPGEN-XXI-8-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XXI",
+    "linha": "8",
+    "ocorrencia": 1,
+    "original": "vacat ואתחזי לי אלהא בחזוא די ליליא ואמר לי סלק לך לרמת חצור די על שמאל",
+    "proposta_portuguesa": "E Elaha apareceu-me numa visão da noite, e disse-me: Sobe a Ramat Chatsor (Ramat-Hazor), que [está] à esquerda [?]",
+    "notas": [
+      "N4",
+      "N5"
+    ],
+    "motivo": "Yardena (ירדנא, yrdnʾ), Jordão, e Sodom (סודם, swdm), Sodoma, são propostas do aramaico. Jastrow I p. 596 / PDF 612 foi consultado na continuação de Jordão; não demonstra por si a vocalização aramaica final. Sodom também aparece סדום/סודום, sem gerar cidades novas. Ramat Chatsor (רמת חצור, rmt ḥṣwr) não foi identificada por coordenadas modernas; verbete próprio exato não confirmado. שמאל, esquerda [?], em relação à posição de Beit El, também pode indicar norte, opção do apoio. Jastrow II p. 1591 / PDF 908, שמאל/שמאלא, esquerda. Direções leste/oeste/sul/norte em 9 foram preservadas uma a uma. O rio de Mitsrayin e o grande mar de 11 não receberam nomes modernos acrescentados.",
+    "estado": "dúvida fechada lexicalmente; passagem sem aprovação filológica",
+    "proposta_atual": "E Elaha apareceu-me numa visão da noite, e disse-me: Sobe-te a Ramat Chatsor (Ramat-Hazor), que [está] à esquerda",
+    "revisao": "09/12/2026"
+  },
+  {
+    "id": "1QAPGEN-XXI-18-2",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XXI",
+    "linha": "18",
+    "ocorrencia": 2,
+    "original": "ימא שמוקא עד די דבקת ללשן ים סוף די נפק מן ימא שמוקא וסחרת לדרומא עד די דבקת גחון",
+    "proposta_portuguesa": "mar vermelho, até que alcancei o braço [?] de Yam Suf (ים סוף, mar de juncos) [?], que sai do mar vermelho. E contornei para o sul, até que alcancei Gichon,",
+    "notas": [
+      "N8"
+    ],
+    "motivo": "Gichon (גיחון/גחון, gyḥwn/gḥwn), Giom, conserva a variação de yod; não recebeu nome moderno de rio. Tura [?] mantém a alternativa monte do touro de XVII; Jastrow II p. 1656 / PDF 973, תורא, touro. A cor de mar vermelho não prova identidade com o atual mar Vermelho. לשן, braço [?], literalmente língua: Jastrow II p. 720 / PDF 37, língua/extensões de faixa. A leitura de margem/península também fica em nota. Yam Suf, ים סוף, mar de juncos [?], é proposta tradicional; Jastrow II p. 967-968 / PDF 284-285 confirmou fim/cessar e termos vizinhos, não o verbete exato de juncos nessa consulta. A proposta não foi declarada demonstrada pelo Jastrow.",
+    "estado": "dúvida fechada lexicalmente; passagem sem aprovação filológica",
+    "proposta_atual": "mar vermelho, até que alcancei o braço [?] de Yam Suf (ים סוף, mar de juncos), que sai do mar vermelho. E contornei para o sul, até que alcancei Gichon,",
+    "revisao": "09/12/2026"
+  },
+  {
+    "id": "1QAPGEN-XXI-19-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XXI",
+    "linha": "19",
+    "ocorrencia": 1,
+    "original": "נהרא ותבת ואתית לי לביתי בשלם ואשכחת כול אנשי שלם ואזלת ויתבת באלוני ממרה די בחברון",
+    "proposta_portuguesa": "o rio, e voltei, e vim para minha casa em paz, e achei todos os meus homens em paz. E fui e morei nos carvalhos [?] de Mamreh (Manre), que [estão] em Chevron,",
+    "notas": [
+      "N9"
+    ],
+    "motivo": "אלוני, carvalhos [?]: Jastrow I p. 67 / PDF 83, אלון, carvalho; o verbete não decide entre todas as identificações botânicas de אלה/אלון no lugar. A expressão nordeste [?] traduz מדנח צפון, leste/norte, sem fixar distância. Mamreh (ממרה), Arnam (ערנם), Eshkol (אשכול) conservam as consoantes da fonte; não se trocou Arnam por uma reconstrução hebraica Aner. Jastrow II p. 841 / PDF 158, setor מרח, não confirmou Mamreh; I p. 128 / PDF 144, אשכול, cacho, não prova a etimologia do nome pessoal. A lamed elevada do PDF 69 completa תלתת, três, em 21; retirou-se a letra solta antes de קרית. Comigo repete-se em 22.",
+    "estado": "dúvida fechada lexicalmente; passagem sem aprovação filológica",
+    "proposta_atual": "o rio, e voltei, e vim-me para minha casa em paz, e achei todos os meus homens em paz. E fui e morei nos carvalhos de Mamreh (Manre), que [estão] em Chevron,",
+    "revisao": "09/12/2026"
+  },
+  {
+    "id": "1QAPGEN-XXII-4-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XXII",
+    "linha": "4",
+    "ocorrencia": 1,
+    "original": "נגדו מלכיא ארחא חלתא רבתא למדיתון ושבין ובזין ומחין וקטלין ואזלין",
+    "proposta_portuguesa": "os reis prosseguiam pelo caminho do grande vale [?], para sua província, e capturavam, saqueavam, golpeavam, matavam e iam",
+    "notas": [
+      "N1"
+    ],
+    "motivo": "O sujeito inicial continua Lot, não Avram morando em Sodom. Rebanho, pastor fugitivo, tio avisado e sobrinho capturado são referentes distintos. Não morto não foi apagado nem transformado em fala sobre a morte de outro rei. חלתא רבתא, grande vale [?], substitui a hipótese de topônimo Chalta: Jastrow I p. 457 / PDF 473, חילתא/חלתא e formas de vale/cavidade, sustenta a leitura nominal; a falta de yod e o itinerário ainda merecem revisão. Grande foi preservado.",
+    "estado": "dúvida fechada lexicalmente; passagem sem aprovação filológica",
+    "proposta_atual": "os reis prosseguiram pelo caminho do grande vale, para sua província, e capturavam e saqueavam e golpeavam e matavam e iam",
+    "revisao": "09/12/2026"
+  },
+  {
+    "id": "1QAPGEN-XXII-10-2",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XXII",
+    "linha": "10",
+    "ocorrencia": 2,
+    "original": "עד דבקו לחלבון די שימא על שמאל דרמשק ואצל מנהון כול די שבוא",
+    "proposta_portuguesa": "até que alcançaram Chelbon (Helbom) [?], que [está] situada à esquerda [?] de Darmesheq. E resgatou deles tudo o que haviam tomado cativo",
+    "notas": [
+      "N3",
+      "N4"
+    ],
+    "motivo": "Dan (דן), Dã, e Chelbon (חלבון), Helbom [?], são as formas do testemunho; não se substituiu Chelbon pela Hobah de outro Gênesis. Jastrow I p. 464 / PDF 480 foi aberto: חלבון está na família clara de ovo, sem entrada geográfica exata confirmada. Essa homografia não prova o sentido do lugar. À esquerda [?] admite norte como no apoio; Jastrow II p. 1591 / PDF 908. Quatro lados traduz רוחותיהון, quadrantes, não quatro espíritos; o contexto muda o sentido da família רוח. Noite é repetida em 8-9. Matar, derrotar, perseguir, fugir, resgatar e devolver não foram condensados em uma vitória genérica. שביתא em 12 é coletivo de pessoas capturadas, por isso os cativos, em lugar do abstrato cativeiro do primeiro rascunho. O mesmo campo pode indicar situação de cativeiro em 2. A repetição cativos levados cativos conserva o cognato. נכסוהי é bens, mais amplo que rebanhos do apoio.",
+    "estado": "dúvida fechada lexicalmente; passagem sem aprovação filológica",
+    "proposta_atual": "até que alcançaram Chelbon (Helbom) [?], que [está] situada à esquerda de Darmesheq. E resgatou deles tudo o que haviam tomado cativo",
+    "revisao": "09/12/2026"
+  },
+  {
+    "id": "1QAPGEN-XXII-33-1",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "XXII",
+    "linha": "33",
+    "ocorrencia": 1,
+    "original": "כול אלן ואנה כדי אמות ערטלי אהך די לא בנין וחד מן בני ביתי ירתנני",
+    "proposta_portuguesa": "todos estes? E eu, quando morrer, irei nu [?], pois [não tenho] filhos; e um dos filhos de minha casa me herdará.",
+    "notas": [
+      "N12"
+    ],
+    "motivo": "Mari Elaha segue os títulos de XX. ערטלי, nu [?], conserva a imagem ao lado da ausência de filhos; Jastrow II p. 1116 / PDF 433, ערטל e ערטילא, desnudez. Sem filhos é explícito na oração seguinte, mas o alcance de ir nu pode incluir morrer sem bens, não só falta de descendentes. Eliezer (אליעזר), Eliézer: Jastrow I p. 70 / PDF 86 tem nome próprio do servo de Abraham; o dicionário não permite completar o patronímico perdido em 34. בר [...] לד conserva letras sem leitura portuguesa segura, não foi reconstruído Damasco.",
+    "estado": "dúvida fechada lexicalmente; passagem sem aprovação filológica",
+    "proposta_atual": "todos estes? E eu, quando morrer, irei nu, pois não [tenho] filhos; e um dos filhos de minha casa me herdará.",
+    "revisao": "09/12/2026"
+  },
+  {
+    "id": "1QAPGEN-X-16-2",
+    "material": "Gênesis Apócrifo",
+    "testemunho": "1QapGen ar",
+    "coluna": "X",
+    "linha": "16",
+    "ocorrencia": 2,
+    "original": "… על מדבחא קרבנא …הון עליה יהבת סולת נשיפא פילא במשח עם לבונא למנחא",
+    "proposta_portuguesa": "[...] sobre o altar, oferta [...] deles; sobre ela pus farinha fina, pura [?], misturada [?] com óleo, junto com incenso, como oferta de alimento,",
+    "notas": [
+      "N6"
+    ],
+    "motivo": "סולת conserva farinha fina; a consulta II p.998/PDF315 é anterior e não foi repetida. נשיפא, pura [?], e פילא, misturada [?], continuam hipóteses sem entrada exata confirmada. Em 09/12/2026 abriram-se II p.939-940/PDF256-257, com נשיפה na família de soprar, e p.1182,1184/PDF499,501, com outras famílias de פלל e formas semelhantes. Buscar a palavra inteira e as bases נשף/נשב e פיל/פלל não demonstrou esses qualificadores; a falta de resultado do localizador não prova inexistência. A imagem do original foi relida, sem mudar letras por analogia com farinha e óleo. O apoio favorece a hipótese, mas não a valida. Mantidos os dois termos e os dois [?]. מנחא e קרבנא continuam distintos.",
+    "estado": "dúvida fechada lexicalmente; passagem sem aprovação filológica",
+    "revisao": "09/12/2026",
+    "proposta_atual": "[...] sobre o altar, oferta [...] deles; sobre ela pus farinha fina, pura [?], embebida em óleo, junto com incenso, como oferta de alimento,"
+  }
+]

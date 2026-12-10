@@ -407,3 +407,7 @@ Atualização de Jubileus em 09/12/2026, capítulos 42-46 (F47): transcrição c
 Atualização de Jubileus em 09/12/2026, capítulos 47-50 (F48): transcrição conferida contra CSCO510 e traduzida em rascunho. Livro 1-50 completo em rascunho. [HTML de 1-50](05-traducao/jubileus/01-edicao-comparada/jubileus-leitura.html): 1307 versículos mais prólogo, 1308 notas e 244 [?] em 208 unidades. [Leitura fluida de 1-50](05-traducao/jubileus/01-edicao-comparada/jubileus-leitura-fluida.html). [Balanço do livro](05-traducao/jubileus/01-edicao-comparada/balanco.md). Sem aprovação filológica final.
 
 Revisão de Jubileus em 09/12/2026 (F49): coerência dos termos nos 50 capítulos e lote 1-5 relido contra o impresso, com 204 trocas em 90 de 163 versículos e 3 retificações de transcrição. Marcas [?] no livro: 241. Lotes 6-50 pendentes. Plano: [PLANO-REVISAO-JUBILEUS.md](PLANO-REVISAO-JUBILEUS.md).
+
+## Gênesis Apócrifo: estado após revisão, 10/12/2026
+
+Revisão das 17 colunas e do apêndice concluída pelo escopo F53-F54. 350 registros, 207 notas; 120 marcas [?] em 95 registros, antes 128 em 102. O rascunho revisto continua sem aprovação filológica ou onomástica de Walber. [Leitura em HTML](05-traducao/mar-morto/02-genesis-apocrifo/1qapgen-leitura-fluida.html), [balanço](05-traducao/mar-morto/02-genesis-apocrifo/balanco.md), [relatório final](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/RELATORIO-FINAL.md). As contagens anteriores são históricas; nenhum novo livro foi iniciado por esta revisão.

@@ -1,111 +1,61 @@
 # Balanço: Gênesis Apócrifo, 1QapGen ar
 
-**Atualização de 09/12/2026:** colunas revistas: I, II, V, VI, VII, X, XI, XII, XIII, XIV, XV, XVI, XVII, XIX, XX, XXI, XXII. As demais colunas e o apêndice aguardam esta revisão. Há 120 marcas em 94 registros no conjunto; 350 registros e 207 notas. Os números abaixo descrevem o encerramento do rascunho em 07/12. [Último relatório parcial](_trabalho/revisao/lote-XXI-XXII/RELATORIO.md). Aprovação filológica e onomástica pendentes.
+Revisão do rascunho encerrada em 10/12/2026. Cobertura: as 17 colunas da edição e o apêndice 1Q20. Estado editorial: rascunho revisto; aprovação filológica integral de Walber, dúvidas e propostas onomásticas pendentes. Autorizar continuidade não aprovou cada leitura.
 
-## 1. Material, alcance e estado
+## Alcance e números atuais
 
-Trabalho de 06-07/12/2026. Língua: aramaico do testemunho de Qumran transcrito na edição usada. Título antigo não conservado nesta transcrição; Gênesis Apócrifo é a designação editorial tradicional.
-
-Estado: cobertura do texto disponível concluída em rascunho, com análise e conferência por linha. Revisão filológica futura, fechamento das propostas onomásticas e aprovação integral de Walber continuam pendentes. Marcadores não equivalem a validação.
-
-A entrada principal apresenta 17 colunas: I,II,V,VI,VII,X,XI,XII,XIII,XIV,XV,XVI,XVII,XIX,XX,XXI,XXII. III,IV,VIII,IX,XVIII não têm unidades próprias nesse trecho da edição; não foram inventadas. O final de XXII está interrompido. A ausência aqui não decide o estado físico do rolo nem o conteúdo de outra edição.
-
-A entrada separada 1Q20 (1QapGen ar), fragmentos 1i,1ii,2, foi entregue como apêndice. A própria edição fornece essa identificação; não se demonstrou seu encaixe nas colunas. Não foram incluídos 1QNoah, que aparece acima na página 51, nem CTLevi, depois do limite de XXII na página 73.
-
-A contagem abaixo usa registros da numeração editorial. Intervalos de lacuna, espaços e vestígios não são versos completos recuperados. Com palavras é a classificação usada nos arquivos de conferência, distinta de linha inteira conservada.
+350 registros, 307 com palavras e 43 sem palavra traduzível; 207 notas. Há 120 marcas [?] em 95 registros. Eram 128 em 102 antes desta revisão: dezessete marcas fechadas e nove novas. Intervalos e vestígios não são versos recuperados. III, IV, VIII, IX e XVIII não têm unidades próprias neste trecho da edição; não foram inventadas. O final de XXII está interrompido. Os fragmentos 1Q20 permanecem separados, sem encaixe demonstrado.
 
 | Unidade | Registros | Com palavras | Notas | Marcas [?] | Registros com dúvida |
 |---|---:|---:|---:|---:|---:|
-| I | 12 | 10 | 13 | 7 | 6 |
-| II | 27 | 26 | 21 | 11 | 8 |
-| V | 29 | 25 | 13 | 8 | 8 |
-| VI | 25 | 22 | 16 | 13 | 12 |
+| I | 12 | 10 | 13 | 6 | 5 |
+| II | 27 | 26 | 21 | 12 | 10 |
+| V | 29 | 25 | 13 | 6 | 6 |
+| VI | 25 | 22 | 16 | 13 | 11 |
 | VII | 7 | 4 | 6 | 0 | 0 |
-| X | 15 | 14 | 8 | 6 | 4 |
+| X | 15 | 14 | 8 | 6 | 5 |
 | XI | 10 | 8 | 8 | 5 | 5 |
-| XII | 17 | 13 | 11 | 2 | 2 |
-| XIII | 12 | 10 | 11 | 10 | 6 |
-| XIV | 11 | 9 | 8 | 7 | 6 |
+| XII | 17 | 13 | 11 | 3 | 2 |
+| XIII | 12 | 10 | 11 | 11 | 6 |
+| XIV | 11 | 9 | 8 | 5 | 5 |
 | XV | 8 | 6 | 7 | 3 | 2 |
-| XVI | 14 | 11 | 7 | 4 | 3 |
+| XVI | 14 | 11 | 7 | 3 | 2 |
 | XVII | 15 | 13 | 11 | 8 | 4 |
-| XIX | 23 | 21 | 13 | 6 | 5 |
+| XIX | 23 | 21 | 13 | 7 | 5 |
 | XX | 34 | 33 | 17 | 11 | 9 |
-| XXI | 34 | 34 | 14 | 10 | 9 |
-| XXII | 34 | 34 | 14 | 9 | 7 |
-| Apêndice 1Q20 | 23 | 14 | 9 | 8 | 6 |
-| Total | 350 | 307 | 207 | 128 | 102 |
+| XXI | 34 | 34 | 14 | 6 | 6 |
+| XXII | 34 | 34 | 14 | 6 | 5 |
+| Apêndice 1Q20 | 23 | 14 | 9 | 9 | 7 |
+| Total | 350 | 307 | 207 | 120 | 95 |
 
-## 2. Fonte e dicionários efetivamente usados
+## Fonte, consultas e testemunho
 
-Texto-base: 01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf, segunda edição, 1999. Entrada principal: p. 28-48, páginas ímpares PDF 53-73. Apêndice: p. 26 / PDF 51. A tradução parte das transcrições aramaicas; as imagens foram abertas para conferir limites, letras, numeração e sinais. O inglês adjacente, p. 29-49 / PDF 54-74 e p. 27 / PDF 52, foi comparação posterior, com a exceção declarada abaixo.
+Aramaico da Study Edition, segunda edição, 1999: p.28-48/PDF53-73 ímpares e p.26/PDF51 para o apêndice. Jastrow I-II, 1903, da pasta de dicionários, em imagens abertas nos verbetes e páginas identificados nas notas. Foram buscadas formas completas, bases sem afixos e remissões. Uma entrada confirma usos do dicionário, sem resolver automaticamente uma forma de Qumran.
 
-Jastrow, 1903, volumes I e II, recebidos na pasta 03-dicionarios, foram identificados e consultados em imagem. Caminhos completos, edição, número de páginas e hashes estão em [_trabalho/jastrow-recebimento.json](_trabalho/jastrow-recebimento.json). As consultas por palavra ficam nos arquivos -consultas.md e nas notas das unidades.
+O inglês adjacente serviu para omissões e comparação posterior, com exposição prévia declarada a XXI,1-3. Não foi origem do português nem fonte de redação copiada. A bibliografia de DJD I mencionada no apêndice é referência da edição, sem alegação de consulta ao volume. Não houve colação exaustiva de outros testemunhos ou mistura com Gênesis de Leningrado, Septuaginta ou traduções correntes. Fonte e dicionários foram preservados: [integridade e verificação](_trabalho/revisao/verificacao-final.json).
 
-Exemplos de verbetes efetivamente lidos: אכלי, clamar, I p. 63-64 / PDF 79-80, XIX N6; תגר, comércio/benefício, II p. 1646-1647 / PDF 963-964, XX N4; חוש/חשא, silêncio, I p. 509-510 / PDF 525-526, XX N8; ערטל, nudez, II p. 1116 / PDF 433, XXII N12. As consultas negativas e os cognatos foram identificados como tais.
+## Revisão, correções e rastreabilidade
 
-Jastrow cobre outros corpora aramaicos; nem uma entrada positiva certifica automaticamente uma forma de Qumran. Klein e traduções modernas não substituíram o original aramaico. A referência a DJD I no apêndice é bibliografia da Study Edition, não alegação de leitura desse volume.
+348 propostas, 333 aplicadas e quinze recusadas: 90 trocas no português, 123 nas notas, 119 nas análises, uma na transcrição. Cada lote conserva proposta, evidência, confiança, segunda conferência e decisão. Os scripts exigiram correspondência única em memória antes da escrita e recusaram um último item inexistente no ensaio. A mesma sessão independente fez a segunda leitura; não se alega outro agente.
 
-Fonte e dois volumes do Jastrow conservam os mesmos SHA-256 do recebimento: [_trabalho/1qapgen-integridade-final.json](_trabalho/1qapgen-integridade-final.json). Isso comprova integridade dos arquivos, não validade de interpretações.
+Repostos conjunções, relações preposicionais e pronomes; corrigidos tempo/número de verbos, segmentação e limites de restaurações. VI,19 recebeu עד די ק, já descrito na nota, pelos quatro passos F37; arquivos recebidos não mudaram. XX,7 conserva o que [é] de suas mãos; X,16, embebida em óleo, com Jastrow II p.1163/PDF480. As análises iniciais foram preservadas como históricas com uma seção corrente identificada. [Relatório final](_trabalho/revisao/RELATORIO-FINAL.md), com links de cada lote e recusas.
 
-## 3. Escolhas difíceis, ambiguidades e testemunho
+## Escolhas difíceis e pendências
 
-As escolhas seguem o contexto: נכסין é bens, sem redução constante a gado; שביתא pode ser cativeiro ou coletivo os cativos; רוח pode ser espírito, vento ou lado/quadrante. Somente o contexto permite variar, com registro no glossário.
+Continuam abertas formas raras e nexos fragmentários em VI, XIII-XVII, geografia e nomes, rosto/nariz em XX,3, mão/mãos, broquel em XXII,31 e formas do apêndice. As 120 marcas têm original, proposta portuguesa e motivo nos arquivos de pendências, indexados em REVISAO-PENDENTE.md. São ocorrências, não necessariamente problemas independentes.
 
-Mantiveram-se as imagens de sombra em XIX,16.20 e nudez em XXII,33. Minha mão admite plural em XX,22.29 e XXII,21; não se concluiu um rito pela opção singular. Deu-lhe um décimo em XXII,17 conserva sujeito implícito: não se inseriu Avram do apoio. O juramento perdido de XX,30 não recebeu conteúdo reconstruído.
+Não se inventaram sujeitos para deu-lhe em XXII,17, conteúdo para juramento de XX,30 ou continuação para XXII,34. Sombra e nudez conservaram imagens compreensíveis; nudez permanece literal com alternativas figurativas em nota. [Coerência por raiz](_trabalho/revisao/COERENCIA-FINAL.md) distingue espírito/vento/lado, planta/plantar, revelar/mostrar/informar e outras famílias sem uniformizar homógrafos indevidamente.
 
-O corpo não mistura o aramaico com Gênesis de Leningrado, Septuaginta ou tradições doutrinais. Um paralelo literário não é automaticamente outro testemunho deste mesmo livro apócrifo. Não se alega colação exaustiva de manuscritos que não foram transcritos e cotejados aqui. Diferença em tradução inglesa é interpretação de apoio, não variante manuscrita por si só.
+Os nomes continuam propostas. O arquivo de cinquenta entradas de XXI-XXII e a tabela de nomes do leitor foram conservados; outras entradas estão nas seções anteriores do glossário e da revisão pendente. Avram, Sarai, Darmesheq, Arnam, Shamiavd e as grafias variantes não foram normalizados pela Bíblia conhecida. [Pontos para Walber](_trabalho/revisao/NOMES-PARA-WALBER.md). Nenhuma etimologia ou coordenada nova foi aprovada.
 
-## 4. Glossário, nomes e formas propostas
+## Decisões e lições para outros materiais
 
-O glossário reúne 86 propostas onomásticas indexadas separadamente, além de títulos e escolhas lexicais. Várias entradas próprias ainda não foram localizadas com segurança no Jastrow; a falta ficou explícita. Não se inventaram etimologias ou coordenadas.
+F21: documentação e lições; F23: acompanhamento; F28: dúvidas para outro projeto; F37: correção de transcrição; F53-F54: revisão e continuidade depois de I-II. Não foi criado sistema de validação nem iniciado outro livro. Ponytail já estava disponível para a parte técnica, sem instalação.
 
-Exemplos: Avram, não Avraham; Sarai, não Sarah; Darmesheq conserva דרמשק; Shamiavd conserva a dalet de שמיאבד; Zumzamia incorpora a mem elevada em זומזמיא. Variantes gráficas de Gomer, Meshukh, Gichon, Sodom, Omeram e Tsevoyin permanecem nos originais, com uma forma portuguesa proposta por referente e nota da variação.
+Além de L035-L041 do rascunho, a revisão registrou L091 (análises defasadas), L093 (forma e remissões do verbete), L094 (restauração que cruza limite de palavra) e L096 (segmentação antes de declarar ausência). Cada lição aponta evidência, condição e limite; não muda uma regra editorial sem decisão de Walber. O [balanço anterior](_trabalho/revisao/balanco-antes-fechamento.md) foi arquivado com seus números históricos.
 
-Elaha, Elah e Elahi têm funções distintas; Mari inclui meu, Mareh liga-se ao complemento. Melekh, Qaddisha, Ilaya e Shallit são preservados quando títulos divinos no contexto. Elevada para a beleza de Sarai, santa para montanha e senhor dirigido a Avram são empregos comuns, não novas entidades divinas. Sentidos em primeira ocorrência por unidade e identificações tradicionais na primeira ocorrência do livro seguem F10-F13, com restaurações explicitadas.
+## Entregas e conferência
 
-As 86 propostas não significam 86 etimologias confirmadas ou 86 nomes aprovados por Walber.
+[Leitura em português](1qapgen-leitura-fluida.html), [estudo com aramaico e notas](1qapgen-leitura.html), dezessete Markdown e [apêndice](1q20-fragmentos.md). Dados, análises, consultas, conferências e pendências na pasta de trabalho; diário, progresso, glossário, catálogo e fila atualizados.
 
-## 5. Erros encontrados e corrigidos
-
-- Letras elevadas ficaram inicialmente na linha anterior ou soltas. Imagens ampliadas e coordenadas corrigiram o encaixe dentro da palavra. II,19 רטת foi corrigido de uma interpretação de tremor em II,17 para corri [?]; os rascunhos anteriores continuam como histórico. VI,X,XI,XII também tiveram inserções revistas. XIX,15 recebeu a tav de palmeira; XX,15 a nun de conheçam-te; XXI,21 a lamed de três; XXI,29 a mem de Zumzamia; XXII,17.19.22 as letras de bens, tenho e para que não.
-- VI,1 deixou a hipótese de infância/destinação em favor de injustiça/brotar; VII,7 foi corrigido de ouvir para clamar, com chet conferida. XIII,13 horas [?] substituiu apoios; XV,9 maioria deles [?] substituiu erros/arrependimento. Cada caso conserva motivos e limites em nota.
-- XI,15: retirados colchetes de serão, porque להון corresponde a um verbo, com paralelo interno em XV,9. A dúvida sintática continua indexada.
-- XX,10: obter benefício [?] substituiu sendo hostilizado, após consulta da família תגר; XX,16: silêncio substituiu tristeza. XX,17 e 34 tiveram referentes/pronomes revistos contra o aramaico.
-- XXII,4: grande vale [?] substituiu Chalta; XXII,31: broquel [?] substituiu recompensa. Esta última leitura continua sem verbete exato confirmado.
-- XXII,22: retirado [...] que havia sido usado para a elipse de uma fórmula de juramento. Falta sintática não é buraco no manuscrito. Suplementos portugueses e restaurações editoriais estão distinguidos nas notas.
-
-As entregas, dados, pendências e HTML refletem as correções. O rascunho inicial não foi reescrito para aparentar acerto desde o começo.
-
-## 6. Instruções de Walber e limites de aprovação
-
-F31 registra a escolha D; F32 autoriza continuar até o fim, sem novas perguntas de avanço. F21 pede diário e lições; F23 pede acompanhamento visível; F28 reserva as dúvidas para outro projeto. F16 e as decisões de nomes continuam a orientar a apresentação.
-
-Os dois volumes do Jastrow foram usados após Walber informar sua colocação na pasta. A habilidade ponytail já estava disponível para as tarefas técnicas; não foi necessária instalação. Ela não dispensou o trabalho linguístico.
-
-A autorização de continuidade não foi registrada como aprovação de cada leitura, nome, etimologia ou do livro integral. Nenhuma nova regra editorial foi criada nesta conclusão.
-
-## 7. Lições reaproveitáveis
-
-LICOES.md reúne L035-L041 com evidências, condições de aplicação e limites: posição de inserções; título e uso comum da mesma palavra; busca negativa e limites do corpus lexical; grafias do testemunho; exposição incidental ao apoio; elipse de juramento e sujeito implícito; alternância contextual entre propriedade/rebanho e cativeiro/cativos.
-
-Essas lições não viram regras universais para hebraico, grego ou copta. Consulte a evidência antes de aplicar. Uma solução de extração ou uma conferência de cópia não valida filologia.
-
-## 8. Pendências reservadas
-
-Permanecem 128 marcas [?] em 102 registros, além das 86 propostas onomásticas separadas. REVISAO-PENDENTE.md aponta para os arquivos de cada unidade, que preservam original, português, motivo e notas. Os números contam ocorrências, não necessariamente problemas independentes.
-
-Entre os pontos prioritários: sentidos raros em VI e XIII-XV; geografia de XVI-XVII/XXI; forma exata de אספרך em XXII,31; אנפהא em XX,3; רטת em II,19; מת.תנין e דאלין no apêndice; léxico próprio e vocalizações de nomes sem entrada confirmada. Até consulta e revisão, essas propostas não estão fixadas filologicamente.
-
-O encaixe dos fragmentos 1Q20 nas colunas e o final perdido não foram determinados. Não foi implementado sistema de validação. Não há pedido de novos livros para concluir a cobertura provisória; as necessidades bibliográficas da revisão permanecem documentadas.
-
-## 9. Entregas, conferência e histórico
-
-- [HTML de leitura](1qapgen-leitura.html): 17 colunas e apêndice, original acima do português, 207 notas e todas as marcas.
-- 17 arquivos 1qapgen-coluna-[coluna].md e [apêndice 1Q20](1q20-fragmentos.md).
-- _trabalho/: originais por linha, análises, rascunhos, consultas, conferências, dados e pendências; preparação e recebimento dos dicionários preservados.
-- Este balanço; DIARIO.md, PROGRESSO.md, CATALOGO.md, FILA.md, GLOSSARIO.md, REVISAO-PENDENTE.md e LICOES.md atualizados.
-
-A comparação estrutural confirmou a igualdade ordenada dos originais, português e notas entre os dados e o HTML; correspondência dos Markdown e originais de trabalho; 350 registros; 207 notas; 128 marcadores com índices, original e proposta; identificadores únicos, âncoras, idioma/direção e UTF-8. Nenhuma inspeção visual final do HTML foi realizada; não se declara teste de celular. Os resultados estão em [_trabalho/1qapgen-verificacao-atual.json](_trabalho/1qapgen-verificacao-atual.json). Não é validação linguística.
-
-Histórico dos lotes: b598e2c, I-II; b7810eb, correção de II; 1428fb4, V-VII; 03c54a0, X-XIV; 370b48c, XV-XVII; 518e9f4, XIX-XX; e9efafc, XXI-XXII. O registro final é o commit com o assunto **Encerra rascunho de 1QapGen com apendice HTML e balanco**, que inclui este balanço. O hash não foi inventado antes de o commit existir.
+Todos os 350 pares original/português e as 207 notas correspondem entre dados, Markdown e estudo; o leitor contém todos os registros e as marcas. A aplicação foi reconstituída do histórico e as fontes conferidas por SHA-256. [Resultado verificável](_trabalho/revisao/verificacao-final.json). Não é validação linguística. Não houve inspeção visual final do HTML ou teste de celular nesta revisão. A revisão solicitada foi encerrada; a aprovação editorial e o futuro exame das dúvidas continuam com Walber.

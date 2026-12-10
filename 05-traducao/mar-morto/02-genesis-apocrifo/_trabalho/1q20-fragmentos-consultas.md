@@ -19,3 +19,7 @@ N7 מת.תנין contém vestígio interno e não permite análise segura. Dados
 N8 Mareh do mundo [?], מרה עלמא: pode Senhor da eternidade/era, ambiguidade preservada aqui. Jastrow II p. 834 / PDF 151, família מר, e p. 1084-1085 / PDF 401-402, עולם, eternidade/mundo, não fixam o contexto perdido. A expansão Universo do apoio não foi adotada como única leitura.
 
 N9 A própria edição rotula a entrada 1Q20 (1QapGen ar), Gênesis Apócrifo, com referência Milik DJD I p. 86-87, pl. XVII e foto PAM 43.753. A indicação é da edição, não de consulta realizada ao volume DJD. O conjunto permanece apêndice: não se demonstrou seu encaixe nas colunas principais. Fonte original p. 26 / PDF 51, só abaixo do cabeçalho 1Q20; 1QNoah acima foi excluído. Análise e rascunho antes de ler inglês p. 27 / PDF 52; releitura por fragmento e linha depois. Nenhuma fonte alterada.
+
+## Revisão de 09/12/2026: apêndice 1Q20
+
+As notas correntes identificam as páginas abertas, as buscas por forma/raiz, as referências anteriores não repetidas e os resultados negativos. Não se completam leituras com memória.

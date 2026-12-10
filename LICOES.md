@@ -545,3 +545,9 @@ Data: 09/12/2026. Em XIX,12,18,23,24 e XX,31, o rascunho marcava só a conjunç�
 ### L095: Capítulo sem releitura palavra por palavra guarda quedas reais, mesmo depois da frente C
 
 Data: 10/12/2026. Os capítulos 47 a 50 de Jubileus passaram só pela frente C (marcas [?]) no lote 46-50. A releitura A feita depois (F55) trocou o texto em 22 de 67 versículos, quase todos por "e", preposição ou pronome caídos (48:4, 49:9, 50:5, 50:9). Também mostrou que um ሰ final pode ser do próprio nome: em 48:10, ፈውሰ é o acusativo de ፈውስ, e a partícula -ሰ estava em outra palavra. Uso: não dispensar a frente A num capítulo só porque a frente C passou ou porque o contador de "e" dá poucos avisos; antes de ler um ሰ final como porém, conferir se ele pertence ao radical. Limite: a taxa vale para este livro e este rascunho; o contador não separa sozinho numeral, raiz e jussivo. Evidência: [relatório](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/lote-47-50-A/RELATORIO.md).
+
+### L096: Confira a segmentação antes de afirmar que uma palavra não está no original
+
+Data: 10/12/2026. Em XX,7 de 1QapGen, a nota antiga dizia que mãos não estava escrito. ודלידיהא admite ו + ד + ל + ידיהא: e o que [é] de suas mãos. A revisão retirou tudo, que não corresponde a כול nessa expressão, e não acrescentou fazem. Evidência: Study Edition p.40/PDF65; Jastrow I p.563-564/PDF579-580, imagens abertas; [balanço](05-traducao/mar-morto/02-genesis-apocrifo/balanco.md), [lote XIX-XX](05-traducao/mar-morto/02-genesis-apocrifo/_trabalho/revisao/lote-XIX-XX/RELATORIO.md).
+
+Uso: em formas com prefixos e sufixos, confrontar a palavra recebida inteira com segmentações gramaticalmente possíveis antes de declarar um conteúdo ausente ou não encontrar sua entrada. Limite: segmentar não autoriza mudar letras, resolver toda flexão rara ou escolher uma variante sem os quatro passos da F37. A revisão deste rascunho está concluída; dúvidas e aprovação de Walber continuam pendentes.

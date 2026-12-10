@@ -4,7 +4,7 @@
 - Texto-base: transcrição aramaica da Study Edition, segunda edição, 1999, p. 32, 34; PDF 57, 59.
 - Fonte: 01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf.
 - Data: 06/12/2026.
-- Estado: rascunho revisto no lote X-XI-XII-XIII-XIV, 09/12/2026; dúvidas e aprovação filológica pendentes.
+- Estado: rascunho revisto no lote X, 09/12/2026; dúvidas e aprovação filológica pendentes.
 - Unidade: 15 registros da coluna X. Intervalos de lacuna e espaços não equivalem a linhas de conteúdo recuperado.
 - Convenções: original acima do português; [...] lacuna; [palavras] restauração editorial ou suplemento português, distinguido nas notas; [?] dúvida. vacat é espaço. Letras elevadas da edição são incorporadas à palavra correspondente, com explicação nas notas.
 - Análise anterior à tradução: [_trabalho/1qapgen-coluna-X-analise.md](_trabalho/1qapgen-coluna-X-analise.md). Consultas, rascunho independente e conferência na mesma pasta.
@@ -87,7 +87,7 @@ Então [...] e tomou de [...]
 
 … על מדבחא קרבנא …הון עליה יהבת סולת נשיפא פילא במשח עם לבונא למנחא
 
-[...] sobre o altar, oferta [...] deles; sobre ela pus farinha fina, pura [?], misturada [?] com óleo, junto com incenso, como oferta de alimento,
+[...] sobre o altar, oferta [...] deles; sobre ela pus farinha fina, pura [?], embebida em óleo, junto com incenso, como oferta de alimento,
 
 **X,17**
 
@@ -125,7 +125,7 @@ Fragmentos, sem recompor o que veio antes de grande. בני pode ser filhos de o
 
 ### N6: 16
 
-סולת conserva farinha fina; a consulta II p.998/PDF315 é anterior e não foi repetida. נשיפא, pura [?], e פילא, misturada [?], continuam hipóteses sem entrada exata confirmada. Em 09/12/2026 abriram-se II p.939-940/PDF256-257, com נשיפה na família de soprar, e p.1182,1184/PDF499,501, com outras famílias de פלל e formas semelhantes. Buscar a palavra inteira e as bases נשף/נשב e פיל/פלל não demonstrou esses qualificadores; a falta de resultado do localizador não prova inexistência. A imagem do original foi relida, sem mudar letras por analogia com farinha e óleo. O apoio favorece a hipótese, mas não a valida. Mantidos os dois termos e os dois [?]. מנחא e קרבנא continuam distintos.
+Complemento da revisão, 09/12/2026. A consulta anterior de פילא procurava páginas 1182 e 1184, que não confirmavam a palavra. Foi localizado e aberto II p.1163/PDF480: פיל III/פילא II, particípio passivo, permeado/embebido, com referências de uso em ofertas. A fonte tem פילא במשח: embebida em óleo, sem [?] nessa qualificação. Não se adotou a redação inglesa como origem nem se mudou uma letra recebida. נשיפא continua pura [?], ainda sem forma exata demonstrada: II p.939-942/PDF256-259, imagens abertas nesta revisão, traz famílias de soprar, deslizar e outras próximas, sem provar esse adjetivo. Forma completa e bases נשף/נשב foram pesquisadas; resultado negativo não prova ausência do uso. סולת mantém farinha fina e sua consulta histórica II p.998/PDF315, não repetida. מנחא e קרבנא continuam distintos.
 
 ### N7: 17-18
 
@@ -137,4 +137,4 @@ Fragmentos, sem recompor o que veio antes de grande. בני pode ser filhos de o
 
 ## Termos enviados ao glossário
 
-Ver GLOSSARIO.md, revisão de 09/12/2026, lote X-XI-XII-XIII-XIV. [Relatório](_trabalho/revisao/lote-X-XI-XII-XIII-XIV/RELATORIO.md). Nomes continuam propostas.
+Ver GLOSSARIO.md, revisão de 09/12/2026, lote X. [Relatório](_trabalho/revisao/lote-X/RELATORIO.md). Nomes continuam propostas.

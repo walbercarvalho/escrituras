@@ -1,0 +1,156 @@
+[
+  {
+    "unidade": "X,1",
+    "original": "רבא vacat באדין … כולא די בני מן …[…]",
+    "portugues": "grande. Então [...] tudo que os filhos de [?] [...]",
+    "analise": "רבא é adjetivo grande, referente perdido; באדין, então; כולא, tudo; די relativo. בני permite filhos de/meus filhos e מן introduz relação truncada. A escolha filhos de agora tem [?], sem reconstruir oração. N1.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,2",
+    "original": "לנוח …[…]",
+    "portugues": "a Noach [?] [...]",
+    "analise": "לנוח: a Noach, nome próprio, ou infinitivo repousar da família נוח; referente perdido exige nota.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,3",
+    "original": "בליליא …[…]",
+    "portugues": "de noite [...]",
+    "analise": "בליליא: de/noite, nome enfático com preposição ב. Não determinar uma noite histórica pela narrativa conhecida.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,4-7",
+    "original": "…[…]",
+    "portugues": "[...]",
+    "analise": "4-7: intervalo de vestígios sem palavra traduzível.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,8",
+    "original": "… והללו ושבחו …",
+    "portugues": "[...] e louvai e exaltai [?] [...]",
+    "analise": "והללו ושבחו: dois ו e formas masculinas plurais de הלל e שבח, imperativos ou perfeitos de terceira pessoa. Louvai e exaltai [?] é hipótese pelo כולכון de 9, sem excluir passado. Dois predicados conservados.",
+    "conjuncoes_conferidas": [
+      "והללו",
+      "ושבחו"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,9",
+    "original": "… כולכון למרכון …",
+    "portugues": "[...] todos vós, ao vosso Mareh (מרכון, Senhor de vós) [...]",
+    "analise": "כולכון למרכון: todos vós, ao vosso Senhor, מר com sufixo plural. Título divino terá forma do glossário, sufixo expresso em português.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,10",
+    "original": "למלך כול עלמיא לעלם ולעד עד כול עלמים vacat",
+    "portugues": "ao Melekh (מלך, Rei) de todas as eternidades, para sempre e perpetuamente, até todas as eternidades.",
+    "analise": "למלך כול עלמיא לעלם ולעד עד כול עלמים: ao Rei de todas as eternidades, repetição de duração; מלך é título preservado Melekh. Não eliminar dupla construção até/para sempre.",
+    "conjuncoes_conferidas": [
+      "ולעד"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,11",
+    "original": "באדין … ונסב מן …",
+    "portugues": "Então [...] e tomou de [...]",
+    "analise": "באדין ונסב מן: então e tomou de, נסב Peal perfeito3; sujeito e objeto não conservados.",
+    "conjuncoes_conferidas": [
+      "ונסב"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,12",
+    "original": "…[…]תבותא נחת חד מן טורי הוררט ונור עלמא",
+    "portugues": "[...] a arca desceu [?] [sobre] um dos montes de Hurarat (Ararate), e fogo eterno [?]",
+    "analise": "תבותא, arca; נחת, família de descer, proposta desceu [?], com pessoa/concordância e sintaxe abertas. חד מן טורי הוררט, um dos montes de Hurarat; [sobre] supre ligação. ונור עלמא, ו e construto de fogo com mundo/eternidade, mantém fogo eterno [?].",
+    "conjuncoes_conferidas": [
+      "ונור"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,13",
+    "original": "…[… ]ועל כול ארעא כולהא כפרת …",
+    "portugues": "[...] e por toda a terra inteira fiz expiação [...]",
+    "analise": "ועל כול ארעא כולהא כפרת: e por toda a terra inteira fiz expiação, כפר perfeito1. Preserve redundância toda/inteira.",
+    "conjuncoes_conferidas": [
+      "ועל"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,14",
+    "original": "[…]… לקדמין …[…]… ותרבא על נורא אקטרת ותניאנא …",
+    "portugues": "[...] primeiro [...] e a gordura sobre o fogo fiz fumegar; e, segundo, [...]",
+    "analise": "לקדמין, primeiro; ותרבא על נורא אקטרת, ו, gordura, על sobre o fogo e causativo de primeira pessoa, fiz fumegar. ותניאנא, e segundo, conservando a grafia da fonte. Não há verbo pendurar. A inserção de לאיסוד pertence a 15.",
+    "conjuncoes_conferidas": [
+      "ותרבא",
+      "ותניאנא"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,15",
+    "original": "… דמהון לאיסוד מדבחא … וכול בשרהון על מדבחא אקטרת ותליתי לבני שפנינא",
+    "portugues": "[...] o sangue deles, à base do altar [...] e toda a carne deles sobre o altar fiz fumegar; e, terceiro, para os filhotes de rolas",
+    "analise": "דמהון, sangue com sufixo deles; לאיסוד מדבחא, à base do altar; וכול בשרהון, e toda a carne deles, coletivo. על מדבחא אקטרת, sobre o altar fiz fumegar; ותליתי לבני שפנינא, e terceiro para os filhotes de rolas. ל conservada, sem criar número ou verbo perdido.",
+    "conjuncoes_conferidas": [
+      "וכול",
+      "ותליתי"
+    ],
+    "quantidade_e_portugues": 2,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,16",
+    "original": "… על מדבחא קרבנא …הון עליה יהבת סולת נשיפא פילא במשח עם לבונא למנחא",
+    "portugues": "[...] sobre o altar, oferta [...] deles; sobre ela pus farinha fina, pura [?], embebida em óleo, junto com incenso, como oferta de alimento,",
+    "analise": "על מדבחא קרבנא, sobre o altar, oferta; …הון é final de forma com sufixo deles, não reconstruída. עליה יהבת, sobre ela pus, perfeito de primeira pessoa. סולת נשיפא, farinha fina, pura [?], com נשיפא ainda não comprovado na forma exata. פילא במשח, embebida em óleo: Jastrow II p.1163/PDF480, פיל III/פילא II, particípio passivo permeado/embebido. עם לבונא למנחא, junto com incenso, como oferta de alimento. Não fundir as duas qualificações.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,17",
+    "original": "… בכלהון מלחא הוית יהב ורח מקטורתי ל[ש]מיא סלק vacat",
+    "portugues": "[...] em todos eles sal eu punha, e o aroma da minha queima a [shamayin] ([ש]מיא, céus) subiu.",
+    "analise": "בכלהון מלחא הוית יהב: em todos eles sal eu estava dando, perífrase1; ורח מקטורתי לשמיא סלק: aroma de minha queima aos céus subiu, סלק perfeito3; shin parcialmente restaurado.",
+    "conjuncoes_conferidas": [
+      "ורח"
+    ],
+    "quantidade_e_portugues": 1,
+    "evidencia": "Study Edition p.32/PDF57"
+  },
+  {
+    "unidade": "X,18",
+    "original": "באדין עליא …[…]",
+    "portugues": "Então Ilaya (עליא, Altíssimo) [...]",
+    "analise": "באדין עליא: então Ilaya; verbo perdido. Yod pequeno da extração pertence a תיבותא em XI,1, não a esta linha.",
+    "conjuncoes_conferidas": [],
+    "quantidade_e_portugues": 0,
+    "evidencia": "Study Edition p.32/PDF57"
+  }
+]

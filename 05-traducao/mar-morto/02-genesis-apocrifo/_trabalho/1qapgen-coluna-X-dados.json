@@ -82,8 +82,8 @@
     {
       "numero": "16",
       "original": "… על מדבחא קרבנא …הון עליה יהבת סולת נשיפא פילא במשח עם לבונא למנחא",
-      "analise": "על מדבחא קרבנא, sobre o altar, oferta; …הון, fim de forma com sufixo deles não reconstruída. עליה יהבת, sobre ela pus, perfeito de primeira pessoa com sufixo de terceira pessoa. סולת נשיפא פילא במשח, farinha fina, pura [?], misturada [?] com óleo: as duas qualificações não têm identificação exata demonstrada. עם לבונא למנחא, junto com incenso, como oferta de alimento. N6.",
-      "portugues": "[...] sobre o altar, oferta [...] deles; sobre ela pus farinha fina, pura [?], misturada [?] com óleo, junto com incenso, como oferta de alimento,"
+      "analise": "על מדבחא קרבנא, sobre o altar, oferta; …הון é final de forma com sufixo deles, não reconstruída. עליה יהבת, sobre ela pus, perfeito de primeira pessoa. סולת נשיפא, farinha fina, pura [?], com נשיפא ainda não comprovado na forma exata. פילא במשח, embebida em óleo: Jastrow II p.1163/PDF480, פיל III/פילא II, particípio passivo permeado/embebido. עם לבונא למנחא, junto com incenso, como oferta de alimento. Não fundir as duas qualificações.",
+      "portugues": "[...] sobre o altar, oferta [...] deles; sobre ela pus farinha fina, pura [?], embebida em óleo, junto com incenso, como oferta de alimento,"
     },
     {
       "numero": "17",
@@ -133,7 +133,7 @@
     {
       "id": "N6",
       "linhas": "16",
-      "texto": "סולת conserva farinha fina; a consulta II p.998/PDF315 é anterior e não foi repetida. נשיפא, pura [?], e פילא, misturada [?], continuam hipóteses sem entrada exata confirmada. Em 09/12/2026 abriram-se II p.939-940/PDF256-257, com נשיפה na família de soprar, e p.1182,1184/PDF499,501, com outras famílias de פלל e formas semelhantes. Buscar a palavra inteira e as bases נשף/נשב e פיל/פלל não demonstrou esses qualificadores; a falta de resultado do localizador não prova inexistência. A imagem do original foi relida, sem mudar letras por analogia com farinha e óleo. O apoio favorece a hipótese, mas não a valida. Mantidos os dois termos e os dois [?]. מנחא e קרבנא continuam distintos."
+      "texto": "Complemento da revisão, 09/12/2026. A consulta anterior de פילא procurava páginas 1182 e 1184, que não confirmavam a palavra. Foi localizado e aberto II p.1163/PDF480: פיל III/פילא II, particípio passivo, permeado/embebido, com referências de uso em ofertas. A fonte tem פילא במשח: embebida em óleo, sem [?] nessa qualificação. Não se adotou a redação inglesa como origem nem se mudou uma letra recebida. נשיפא continua pura [?], ainda sem forma exata demonstrada: II p.939-942/PDF256-259, imagens abertas nesta revisão, traz famílias de soprar, deslizar e outras próximas, sem provar esse adjetivo. Forma completa e bases נשף/נשב foram pesquisadas; resultado negativo não prova ausência do uso. סולת mantém farinha fina e sua consulta histórica II p.998/PDF315, não repetida. מנחא e קרבנא continuam distintos."
     },
     {
       "id": "N7",
@@ -151,8 +151,8 @@
     60
   ],
   "revisao_2026_12_09": {
-    "lote": "X-XI-XII-XIII-XIV",
+    "lote": "X",
     "estado": "rascunho revisto; aprovação filológica pendente",
-    "relatorio": "revisao/lote-X-XI-XII-XIII-XIV/RELATORIO.md"
+    "relatorio": "revisao/lote-X/RELATORIO.md"
   }
 }

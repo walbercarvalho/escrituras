@@ -1,0 +1,221 @@
+[
+  {
+    "fragmento": "1i",
+    "numero": "1",
+    "original": "[…]ם רגזך תתסך ותתקיים ומן הוא",
+    "analise": "רגזך, cólera com sufixo de segunda pessoa; תתסך, forma prefixada rara, proposta será derramada [?], comparada a נסך com assimilação/perda de nun não demonstrada. ותתקיים, ו e forma reflexiva de קום, se manterá [?] ou tu te manterás, pessoa e sujeito não fechados. ומן הוא, ו, quem e pronome ele, [é] suplemento. A hipótese cessar da análise inicial não é a corrente.",
+    "portugues": "[...] tua cólera será derramada [?] e se manterá [?]; e quem [é] ele",
+    "conjuncoes_conferidas": [
+      "ותתקיים",
+      "ומן"
+    ],
+    "evidencia": "Study Edition p.26/PDF51"
+  },
+  {
+    "fragmento": "1i",
+    "numero": "2",
+    "original": "[…]ם חמת רגזך",
+    "analise": "חמת רגזך, ardor da tua cólera, construto feminino e sufixo2; prefixo quebrado não recomposto.",
+    "portugues": "[...] o ardor de tua cólera",
+    "conjuncoes_conferidas": [],
+    "evidencia": "Study Edition p.26/PDF51"
+  },
+  {
+    "fragmento": "1i",
+    "numero": "3",
+    "original": "vacat […]תיא וכביא ושפליא דאלין …",
+    "analise": "וכביא, ו e forma da família כבי/כבא, apagados [?], com morfologia/referente incertos; ושפליא, ו e rebaixados, plural. דאלין mantém despojados [?], forma exata não confirmada, com pobre/necessitado de דל e a segmentação ד + אלין, destes/que estes, como alternativas em nota; a análise histórica pois estes não é leitura corrente demonstrada. A terminação inicial תיא não completa palavra.",
+    "portugues": "[...] e os apagados [?] e os rebaixados, despojados [?] [...]",
+    "conjuncoes_conferidas": [
+      "וכביא",
+      "ושפליא"
+    ],
+    "evidencia": "Study Edition p.26/PDF51"
+  },
+  {
+    "fragmento": "1i",
+    "numero": "4",
+    "original": "[…] וכען הא אניתי אסירין",
+    "analise": "וכען הא, e agora, eis; אניתי, proposta de primeira pessoa da família אנה/אני, oprimi [?], sem certificar formação qumrânica exata. אסירין, prisioneiros, plural da família אסר. Nenhuma aleph foi trocada por ayin e nenhum agente foi nomeado.",
+    "portugues": "[...] e agora, eis que oprimi [?] prisioneiros",
+    "conjuncoes_conferidas": [
+      "וכען"
+    ],
+    "evidencia": "Study Edition p.26/PDF51"
+  },
+  {
+    "fragmento": "1i",
+    "numero": "5",
+    "original": "[…]…",
+    "analise": "Vestígios sem palavra traduzível.",
+    "portugues": "[...]",
+    "conjuncoes_conferidas": [],
+    "evidencia": "Study Edition p.26/PDF51"
+  },
+  {
+    "fragmento": "1i",
+    "numero": "6",
+    "original": "[…] vacat",
+    "analise": "Lacuna e espaço, sem palavra.",
+    "portugues": "[...]",
+    "conjuncoes_conferidas": [],
+    "evidencia": "Study Edition p.26/PDF51"
+  },
+  {
+    "fragmento": "1i",
+    "numero": "7",
+    "original": "[… ק]דישא רבא",
+    "analise": "קדישא רבא, Santo grande, parteqofrestaurada; pode título divino, conforme uso deste testemunho e fontefragmentária. Proposta Qaddisha com restauração indicada, não inserir Deus inexistente.",
+    "portugues": "[...] [Qaddisha] (קדישא, Santo), o grande",
+    "conjuncoes_conferidas": [],
+    "evidencia": "Study Edition p.26/PDF51"
+  },
+  {
+    "fragmento": "1i",
+    "numero": "8",
+    "original": "[…]…ודיא כול",
+    "analise": "ודיא é final de palavra perdida, sem completarjudeus/confessores; כול todo/todos, quantificador sem substantivo.",
+    "portugues": "[...] todos",
+    "conjuncoes_conferidas": [],
+    "evidencia": "Study Edition p.26/PDF51"
+  },
+  {
+    "fragmento": "1i",
+    "numero": "9-10",
+    "original": "[…]…",
+    "analise": "Intervalo lacunar 9-10, um registro sem palavras.",
+    "portugues": "[...]",
+    "conjuncoes_conferidas": [],
+    "evidencia": "Study Edition p.26/PDF51"
+  },
+  {
+    "fragmento": "1ii",
+    "numero": "1-2",
+    "original": "…[…]",
+    "analise": "Intervalo 1-2 lacuna, sem palavra.",
+    "portugues": "[...]",
+    "conjuncoes_conferidas": [],
+    "evidencia": "Study Edition p.26/PDF51"
+  },
+  {
+    "fragmento": "1ii",
+    "numero": "3",
+    "original": "יום .[…]",
+    "analise": "יום, dia, nome masculino; ponto é vestígio da edição, não frase inventada.",
+    "portugues": "dia [...]",
+    "conjuncoes_conferidas": [],
+    "evidencia": "Study Edition p.26/PDF51"
+  },
+  {
+    "fragmento": "1ii",
+    "numero": "4",
+    "original": "כול …[…]",
+    "analise": "כול, todo/todos, quantificador, frase perdida.",
+    "portugues": "todos [...]",
+    "conjuncoes_conferidas": [],
+    "evidencia": "Study Edition p.26/PDF51"
+  },
+  {
+    "fragmento": "1ii",
+    "numero": "5",
+    "original": "…[…]",
+    "analise": "Lacuna/vestígios.",
+    "portugues": "[...]",
+    "conjuncoes_conferidas": [],
+    "evidencia": "Study Edition p.26/PDF51"
+  },
+  {
+    "fragmento": "1ii",
+    "numero": "6",
+    "original": "ארעא …[…]",
+    "analise": "ארעא, terra, nomefemininoemph, complemento perdido.",
+    "portugues": "terra [...]",
+    "conjuncoes_conferidas": [],
+    "evidencia": "Study Edition p.26/PDF51"
+  },
+  {
+    "fragmento": "1ii",
+    "numero": "7",
+    "original": "עובדא די …[…]",
+    "analise": "עובדא, ato, nome da família עבד; די pode ligar complemento de ou oração que. Ato de [?] conserva proposta nominal com a alternativa visível, sem preencher a continuação perdida.",
+    "portugues": "ato de [?] [...]",
+    "conjuncoes_conferidas": [],
+    "evidencia": "Study Edition p.26/PDF51"
+  },
+  {
+    "fragmento": "1ii",
+    "numero": "8",
+    "original": "ובישתא למק…[…]",
+    "analise": "ובישתא, e maldade, femininoemph; למק, início de infinitivo não completável com segurança, lamedsópista; não completar executar/matar.",
+    "portugues": "e a maldade, para [...]",
+    "conjuncoes_conferidas": [
+      "ובישתא"
+    ],
+    "evidencia": "Study Edition p.26/PDF51"
+  },
+  {
+    "fragmento": "1ii",
+    "numero": "9-10",
+    "original": "…[…]",
+    "analise": "Intervalo lacunar sem palavras.",
+    "portugues": "[...]",
+    "conjuncoes_conferidas": [],
+    "evidencia": "Study Edition p.26/PDF51"
+  },
+  {
+    "fragmento": "2",
+    "numero": "1",
+    "original": "[…]…",
+    "analise": "Vestígios sem palavra traduzível.",
+    "portugues": "[...]",
+    "conjuncoes_conferidas": [],
+    "evidencia": "Study Edition p.26/PDF51"
+  },
+  {
+    "fragmento": "2",
+    "numero": "2",
+    "original": "[…]… ומתמחין מן אחרהון …",
+    "analise": "ומתמחין, ו e particípio passivo/reflexivo plural da família מחא/מחי, golpeados [?] ou apagados, sem declarar forma exata resolvida. [São] é auxiliar suprido. מן אחרהון, de trás/depois deles, com sufixo plural; a proposta por trás mantém a alternativa temporal em nota.",
+    "portugues": "[...] e [são] golpeados [?] por trás deles [...]",
+    "conjuncoes_conferidas": [
+      "ומתמחין"
+    ],
+    "evidencia": "Study Edition p.26/PDF51"
+  },
+  {
+    "fragmento": "2",
+    "numero": "3",
+    "original": "[…] vacat",
+    "analise": "Lacuna/espaço.",
+    "portugues": "[...]",
+    "conjuncoes_conferidas": [],
+    "evidencia": "Study Edition p.26/PDF51"
+  },
+  {
+    "fragmento": "2",
+    "numero": "4",
+    "original": "[…]ין מת.תנין […]…",
+    "analise": "מת.תנין contém vestígio interno, não palavra integral. Dados [?] é hipótese de ligação com נתן/מתן, sem declarar particípio passivo identificado. A comparação com תני, ensinar/repetir, tampouco demonstrou a forma. Não completar o final ין anterior em nome de grupo.",
+    "portugues": "[...] dados [?] [...]",
+    "conjuncoes_conferidas": [],
+    "evidencia": "Study Edition p.26/PDF51"
+  },
+  {
+    "fragmento": "2",
+    "numero": "5",
+    "original": "[…] .קודם מרה עלמא vacat",
+    "analise": "קודם, diante de; מרה עלמא, Senhor de mundo/eternidade, títulodivinoconstruct; עלמא ambiguosemcontexto, nãoidentificartempoelugar.",
+    "portugues": "[...] diante de Mareh (מרה, Senhor) do mundo [?]",
+    "conjuncoes_conferidas": [],
+    "evidencia": "Study Edition p.26/PDF51"
+  },
+  {
+    "fragmento": "2",
+    "numero": "6",
+    "original": "[…]…[…]",
+    "analise": "Vestígios/lacunas, sem palavras.",
+    "portugues": "[...]",
+    "conjuncoes_conferidas": [],
+    "evidencia": "Study Edition p.26/PDF51"
+  }
+]
