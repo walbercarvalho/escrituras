@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="sistema">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>1 Enoque aramaico: leitura fluida</title>
+<script>
+(function () {
+  var P = { tema: "sistema", fonte: "georgia", tam: null, linha: "normal", margem: "normal", alinha: "justificado", modo: "paginas", n: "1", numeros: "sim", original: "sim", marcas: "sim" };
+  var T = [15, 16, 17, 18, 19, 20, 22, 24, 26, 29, 32];
+  function tamPadrao() { return innerWidth < 520 ? 3 : 4; }
+  function aplica(p) {
+    var r = document.documentElement;
+    for (var k in P) { if (k !== "tam" && k !== "n") r.setAttribute("data-" + k, p[k] || P[k]); }
+    r.setAttribute("data-n", p.n === "2" && innerWidth >= 900 && p.modo !== "rolagem" ? "2" : "1");
+    r.style.setProperty("--fs", T[p.tam == null ? tamPadrao() : p.tam] + "px");
+  }
+  var s = {};
+  try { s = JSON.parse(localStorage.getItem("leitor-prefs") || localStorage.getItem("jub-prefs")) || {}; } catch (e) {}
+  var p = {};
+  for (var k in P) p[k] = k in s ? s[k] : P[k];
+  window.JUB = { PADRAO: P, TAMS: T, tamPadrao: tamPadrao, aplica: aplica, prefs: p, total: 78, "chave": "4q201", "titulo": "1 Enoque aramaico", "no": "na coluna", "estudo": "4q201-leitura.html" };
+  aplica(p);
+})();
+</script>
+<style>
+/* Leitor de Jubileus no estilo de leitor eletrônico. Gerado em linha pelo gerar-leitura-fluida-jubileus.py. */
+:root, [data-tema="branco"] { --bg: #ffffff; --fg: #1c1c1c; --soft: #8b8b8b; --line: #e7e7e7; --panel: #fbfbfb; --hl: #fff0a0; --acc: #b5651d; --sombra: rgba(0,0,0,.16); }
+[data-tema="sepia"] { --bg: #f5edda; --fg: #4b3a29; --soft: #9a8670; --line: #e3d5b8; --panel: #faf4e6; --hl: #f0d985; --acc: #a5561b; --sombra: rgba(60,40,10,.18); }
+[data-tema="verde"] { --bg: #d4e8cf; --fg: #1e2d1e; --soft: #5f7a5c; --line: #b9d3b2; --panel: #e2f0de; --hl: #f3e48f; --acc: #8a5a12; --sombra: rgba(20,50,20,.18); }
+[data-tema="preto"] { color-scheme: dark; --bg: #000000; --fg: #cdcdcd; --soft: #777777; --line: #262626; --panel: #111111; --hl: #4d4100; --acc: #d08a4a; --sombra: rgba(0,0,0,.6); }
+@media (prefers-color-scheme: dark) {
+  [data-tema="sistema"] { color-scheme: dark; --bg: #000000; --fg: #cdcdcd; --soft: #777777; --line: #262626; --panel: #111111; --hl: #4d4100; --acc: #d08a4a; --sombra: rgba(0,0,0,.6); }
+}
+:root { --fs: 19px; --lh: 1.65; --mx: clamp(20px, 7vw, 96px); --maxw: calc(var(--fs) * 34); --alinha: justify;
+  --ff: Georgia, Cambria, "Ebrima", "Nyala", "Noto Sans Ethiopic", serif;
+  --ui: system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Ebrima", sans-serif; }
+[data-fonte="palatino"] { --ff: "Palatino Linotype", "Book Antiqua", Palatino, "Ebrima", "Nyala", serif; }
+[data-fonte="sans"] { --ff: "Segoe UI", system-ui, Roboto, "Helvetica Neue", Arial, "Ebrima", "Nyala", sans-serif; }
+[data-linha="compacto"] { --lh: 1.45; }
+[data-linha="amplo"] { --lh: 1.95; }
+[data-margem="estreita"] { --mx: clamp(12px, 3vw, 40px); }
+[data-margem="larga"] { --mx: clamp(32px, 13vw, 220px); }
+[data-alinha="esquerda"] { --alinha: left; }
+[data-n="2"] { --maxw: calc(var(--fs) * 72); }
+[hidden] { display: none !important; }
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--fg); }
+body { font-family: var(--ff); -webkit-tap-highlight-color: transparent; transition: background .2s, color .2s; }
+button { font: inherit; color: inherit; }
+
+/* área de leitura */
+#leitor { position: fixed; top: 46px; bottom: 44px; left: 0; right: 0; margin: 0 auto; width: min(calc(100vw - 2 * var(--mx)), var(--maxw)); overflow: hidden; }
+#fluxo { font-size: var(--fs); line-height: var(--lh); column-fill: auto; will-change: transform; }
+#fluxo.anima { transition: transform .26s cubic-bezier(.2,.7,.3,1); }
+@media (prefers-reduced-motion: reduce) { #fluxo.anima { transition: none; } }
+[data-modo="paginas"] section.cap:not(.atual) { display: none; }
+[data-modo="paginas"] body { touch-action: pinch-zoom; overflow: hidden; }
+[data-modo="rolagem"] #leitor { width: 100%; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+[data-modo="rolagem"] #fluxo { width: min(calc(100vw - 2 * var(--mx)), var(--maxw)); margin: 0 auto; }
+[data-modo="rolagem"] #fluxo { columns: auto !important; height: auto !important; transform: none !important; padding-bottom: 40vh; }
+[data-modo="rolagem"] section.cap { padding-top: 1em; }
+
+h2.titulo { font-weight: normal; text-align: center; margin: 1.6em 0 1.4em; break-after: avoid; }
+h2.titulo small { display: block; font: 600 .6em/1 var(--ui); letter-spacing: .25em; text-transform: uppercase; color: var(--soft); margin-bottom: .7em; }
+h2.titulo span { font-size: 1.6em; }
+p.vs { margin: 0 0 .35em; text-align: var(--alinha); hyphens: auto; orphans: 2; widows: 2; border-radius: 3px; }
+p.prologo { font-style: italic; margin-bottom: 1.2em; }
+span.v { display: inline-block; min-width: 1.7em; font: .6em/1 var(--ui); color: var(--soft); vertical-align: .3em; user-select: none; }
+.a { color: var(--soft); }
+sup.d { font: .6em/1 var(--ui); color: var(--acc); vertical-align: .55em; margin-left: .05em; }
+.orig { color: var(--soft); font-size: .92em; }
+[data-numeros="nao"] span.v { display: none; }
+[data-original="nao"] .orig { display: none; }
+[data-marcas="nao"] .a { color: inherit; }
+[data-marcas="nao"] sup.d { display: none; }
+.vs.destaque { background: var(--hl); box-shadow: 0 0 0 2px var(--hl); }
+.vs.piscar { animation: piscar 1.6s ease-out; }
+@keyframes piscar { 0%, 30% { background: var(--hl); box-shadow: 0 0 0 4px var(--hl); } 100% { background: transparent; box-shadow: none; } }
+
+/* capa */
+.capa { min-height: var(--h, 70vh); display: flex; flex-direction: column; justify-content: center; text-align: center; break-after: column; padding: 0 .5em; }
+.capa h1 { font-weight: normal; font-size: 2.6em; line-height: 1.1; margin: 0 0 .25em; letter-spacing: .02em; }
+.capa .sob { font-style: italic; color: var(--soft); margin: 0 0 .2em; }
+.capa .geez { color: var(--soft); margin: 0 0 1.6em; font-size: 1.05em; }
+.capa .sobre { font: .78em/1.55 var(--ui); color: var(--soft); text-align: left; max-width: 30em; margin: 0 auto 1.6em; }
+.capa .comecar { align-self: center; font: 600 .8em var(--ui); letter-spacing: .08em; text-transform: uppercase; padding: .8em 1.6em; border-radius: 99px; border: 1px solid var(--fg); background: transparent; cursor: pointer; }
+[data-modo="rolagem"] .capa { height: auto; padding: 4em .5em; }
+
+/* cabeçalho discreto e rodapé de progresso */
+#cabeca { position: fixed; top: 0; left: 0; right: 0; height: 46px; display: flex; align-items: center; justify-content: center; font: 12px var(--ui); color: var(--soft); letter-spacing: .04em; pointer-events: none; }
+#rodape { position: fixed; bottom: 0; left: 0; right: 0; height: 44px; display: flex; align-items: center; justify-content: space-between; padding: 0 max(16px, calc((100vw - var(--maxw)) / 2)); font: 12px var(--ui); color: var(--soft); pointer-events: none; }
+#rodape #rod-dir { font-variant-numeric: tabular-nums; }
+#rod-esq { pointer-events: auto; cursor: pointer; padding: 8px 0; }
+#prog { position: fixed; left: 0; bottom: 0; height: 2px; background: var(--soft); opacity: .45; width: 0; transition: width .3s; }
+
+/* barra superior e controle de progresso, visíveis ao tocar no centro */
+#topo, #controle { position: fixed; left: 0; right: 0; background: var(--panel); z-index: 20; transition: transform .22s, opacity .22s; opacity: 0; pointer-events: none; font-family: var(--ui); }
+#topo { top: 0; height: 52px; display: flex; align-items: center; gap: 2px; padding: 0 8px; border-bottom: 1px solid var(--line); transform: translateY(-100%); }
+#topo .tit { flex: 1; text-align: center; font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#controle { bottom: 0; padding: 12px max(16px, calc((100vw - 40em) / 2)) 14px; border-top: 1px solid var(--line); transform: translateY(100%); font-size: 12px; color: var(--soft); }
+#controle .linha { display: flex; justify-content: space-between; margin-top: 6px; font-variant-numeric: tabular-nums; }
+#controle input[type="range"] { width: 100%; accent-color: var(--fg); }
+#controle .nav { display: flex; gap: 8px; margin-top: 8px; }
+#controle .nav button { flex: 1; padding: 7px 0; border: 1px solid var(--line); border-radius: 8px; background: transparent; cursor: pointer; font-size: 12px; }
+.chrome #topo, .chrome #controle { opacity: 1; transform: none; pointer-events: auto; }
+.ic { width: 44px; height: 44px; border: 0; background: transparent; border-radius: 10px; display: grid; place-items: center; cursor: pointer; color: var(--fg); }
+.ic:hover { background: var(--line); }
+.ic svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.ic.ativo svg { fill: currentColor; }
+.ic .aa { font: 600 17px Georgia, serif; }
+
+/* véu, gavetas e painéis */
+#veu { position: fixed; inset: 0; background: rgba(0,0,0,.28); opacity: 0; pointer-events: none; transition: opacity .2s; z-index: 30; }
+#veu.on { opacity: 1; pointer-events: auto; }
+.gaveta { position: fixed; top: 0; bottom: 0; left: 0; width: min(380px, 88vw); background: var(--panel); z-index: 40; transform: translateX(-102%); transition: transform .25s cubic-bezier(.2,.7,.3,1); display: flex; flex-direction: column; font-family: var(--ui); visibility: hidden; transition: transform .25s cubic-bezier(.2,.7,.3,1), visibility 0s .25s; }
+.gaveta.dir { left: auto; right: 0; transform: translateX(102%); }
+.gaveta.on { transform: none; visibility: visible; transition: transform .25s cubic-bezier(.2,.7,.3,1); box-shadow: 4px 0 24px var(--sombra); }
+.gaveta.dir.on { box-shadow: -4px 0 24px var(--sombra); }
+.gaveta header { display: flex; align-items: center; gap: 6px; padding: 10px 10px 6px 16px; }
+.gaveta header h3 { flex: 1; margin: 0; font-size: 16px; }
+.abas { display: flex; gap: 4px; padding: 0 12px 8px; border-bottom: 1px solid var(--line); }
+.abas button { flex: 1; padding: 8px 0; border: 0; border-radius: 8px; background: transparent; cursor: pointer; font-size: 13px; color: var(--soft); }
+.abas button[aria-selected="true"] { background: var(--line); color: var(--fg); font-weight: 600; }
+.lista { flex: 1; overflow-y: auto; padding: 6px 8px 24px; margin: 0; list-style: none; }
+.lista li > button { display: block; width: 100%; text-align: left; padding: 10px 10px; border: 0; background: transparent; border-radius: 8px; cursor: pointer; }
+.lista li > button:hover { background: var(--line); }
+.lista li.atual > button { background: var(--line); font-weight: 600; }
+.lista .ref { font-size: 13px; font-weight: 600; }
+.lista .trecho { display: block; font-size: 12.5px; color: var(--soft); margin-top: 2px; line-height: 1.4; font-weight: normal; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.lista mark { background: var(--hl); color: inherit; border-radius: 2px; }
+.lista li { position: relative; }
+.lista .tira { position: absolute; right: 6px; top: 8px; width: 30px; height: 30px; border: 0; background: transparent; color: var(--soft); cursor: pointer; border-radius: 6px; font-size: 18px; line-height: 1; }
+.lista .tira:hover { background: var(--line); color: var(--fg); }
+.estudo { display: block; padding: 12px 16px 16px; border-top: 1px solid var(--line); font-size: 13px; color: var(--soft); text-decoration: none; }
+.estudo:hover { color: var(--fg); }
+.vazio { padding: 24px 16px; font-size: 13px; color: var(--soft); line-height: 1.5; }
+#busca-campo { margin: 4px 12px 8px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--fg); font: 15px var(--ui); outline: none; }
+#busca-campo:focus { border-color: var(--soft); }
+#busca-info { padding: 0 16px 6px; font-size: 12px; color: var(--soft); border-bottom: 1px solid var(--line); }
+
+#aa { position: fixed; z-index: 40; top: 60px; right: 10px; width: min(360px, calc(100vw - 20px)); max-height: calc(100vh - 80px); overflow-y: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 10px 34px var(--sombra); padding: 14px 16px 16px; font-family: var(--ui); opacity: 0; transform: translateY(-8px) scale(.98); pointer-events: none; transition: opacity .18s, transform .18s; }
+#aa.on { opacity: 1; transform: none; pointer-events: auto; }
+@media (max-width: 600px) { #aa { top: auto; bottom: 0; right: 0; left: 0; width: 100%; border-radius: 16px 16px 0 0; max-height: 75vh; transform: translateY(20px); } }
+#aa h4 { margin: 12px 0 6px; font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--soft); }
+#aa h4:first-child { margin-top: 0; }
+.op { display: flex; gap: 6px; }
+.op button { flex: 1; min-height: 38px; border: 1px solid var(--line); border-radius: 9px; background: transparent; cursor: pointer; font-size: 13px; padding: 4px 2px; }
+.op button[aria-pressed="true"] { border-color: var(--fg); box-shadow: inset 0 0 0 1px var(--fg); font-weight: 600; }
+.temas button { height: 46px; font-size: 12px; }
+.temas button[data-v="branco"] { background: #fff; color: #1c1c1c; }
+.temas button[data-v="sepia"] { background: #f5edda; color: #4b3a29; }
+.temas button[data-v="verde"] { background: #d4e8cf; color: #1e2d1e; }
+.temas button[data-v="preto"] { background: #000; color: #cdcdcd; }
+.temas button[data-v="sistema"] { background: linear-gradient(135deg, #fff 50%, #000 50%); color: transparent; position: relative; }
+.temas button[data-v="sistema"]::after { content: "Auto"; position: absolute; inset: auto 0 3px; font-size: 10px; color: #888; }
+.fontes button[data-v="georgia"] { font: 16px Georgia, serif; }
+.fontes button[data-v="palatino"] { font: 16px "Palatino Linotype", "Book Antiqua", Palatino, serif; }
+.fontes button[data-v="sans"] { font: 15px "Segoe UI", system-ui, sans-serif; }
+.tam { display: flex; align-items: center; gap: 10px; }
+.tam button { width: 46px; height: 38px; border: 1px solid var(--line); border-radius: 9px; background: transparent; cursor: pointer; font-family: Georgia, serif; }
+.tam .pontos { flex: 1; display: flex; justify-content: space-between; align-items: center; }
+.tam .pontos i { width: 6px; height: 6px; border-radius: 50%; background: var(--line); }
+.tam .pontos i.on { background: var(--fg); }
+.chk { display: flex; align-items: center; justify-content: space-between; padding: 7px 0; font-size: 14px; cursor: pointer; }
+.chk input { width: 38px; height: 22px; appearance: none; background: var(--line); border-radius: 99px; position: relative; cursor: pointer; transition: background .15s; margin: 0; flex: none; }
+.chk input::after { content: ""; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: var(--bg); transition: left .15s; box-shadow: 0 1px 2px rgba(0,0,0,.3); }
+.chk input:checked { background: var(--fg); }
+.chk input:checked::after { left: 19px; }
+.restaurar { margin-top: 12px; width: 100%; padding: 9px; border: 1px solid var(--line); border-radius: 9px; background: transparent; cursor: pointer; font-size: 13px; color: var(--soft); }
+
+/* seleção e aviso */
+#sel-pop { position: fixed; z-index: 50; display: none; gap: 2px; padding: 4px; background: var(--fg); color: var(--bg); border-radius: 10px; box-shadow: 0 6px 20px var(--sombra); font-family: var(--ui); }
+#sel-pop.on { display: flex; }
+#sel-pop button { border: 0; background: transparent; color: var(--bg); padding: 8px 12px; border-radius: 7px; cursor: pointer; font-size: 13px; }
+#sel-pop button:hover { background: rgba(127,127,127,.3); }
+#aviso { position: fixed; left: 50%; bottom: 64px; transform: translate(-50%, 20px); background: var(--fg); color: var(--bg); padding: 9px 16px; border-radius: 99px; font: 13px var(--ui); opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; z-index: 60; }
+#aviso.on { opacity: 1; transform: translate(-50%, 0); }
+#marcador-canto { position: fixed; top: 0; right: max(14px, calc((100vw - var(--maxw)) / 2 - 10px)); width: 16px; height: 30px; background: var(--acc); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 76%, 0 100%); opacity: 0; transition: opacity .2s; z-index: 5; pointer-events: none; }
+#marcador-canto.on { opacity: .85; }
+
+/* livros em rolo: as linhas correm em parágrafos, com o número da linha pequeno no ponto onde cada uma começa */
+p.par { margin: 0 0 .9em; text-align: var(--alinha); hyphens: auto; orphans: 2; widows: 2; }
+p.par span.v { min-width: 0; margin: 0 .3em 0 .25em; }
+p.par > span.vs:first-child span.v { margin-left: 0; }
+.lac { color: var(--soft); }
+.vl { font-variant-caps: small-caps; letter-spacing: .02em; }
+.fr { display: block; font: 600 .62em/1.2 var(--ui); letter-spacing: .12em; text-transform: uppercase; color: var(--soft); margin: 1.4em 0 .6em; }
+</style>
+</head>
+<body>
+<div id="cabeca"></div>
+<main id="leitor"><div id="fluxo">
+<section class="cap" id="capa" data-titulo="">
+<div class="capa">
+<h1>1 Enoque aramaico</h1>
+<p class="sob">Enoque a · 4Q201 (4QEna ar)</p>
+
+<p class="sobre">Versão de leitura do rascunho traduzido do aramaico do rolo 4Q201, a cópia mais antiga de 1 Enoque em Qumran, colunas i a vi (capítulos 1 a 11, os Vigilantes); ainda sem aprovação final. Nomes na forma portuguesa corrente quando ela existe; na primeira vez em cada coluna, a forma do texto e o aramaico entre parênteses. As linhas do rolo correm em texto corrido; o número pequeno marca onde cada linha começa, e o espaço em branco do rolo (vacat) abre parágrafo. […] é lacuna do manuscrito; em cinza, palavras acrescentadas para a frase fechar em português ou reconstruídas pela edição; o ponto de interrogação pequeno marca dúvida aberta. As diferenças com as cópias 4Q202 e 4Q204 estão nas notas da versão de estudo. Toque na margem direita, deslize ou use as setas para virar a página; toque no centro, ou leve o mouse ao alto da tela, para abrir o menu.</p>
+<button class="comecar" id="comecar" type="button">Começar a ler</button>
+</div>
+</section>
+<section class="cap" id="ci" data-titulo="Coluna i"><h2 class="titulo"><small>Coluna</small><span>i</span></h2>
+<p class="par"><span class="vs" id="vi-1" data-ref="i,1" data-rl="4Q201 i,1" data-e="linha-i-1"><span class="v">1</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> <span class="a" title="acrescentado ou reconstruído">com as quais</span> Enoque<span class="orig"> (Chanokh, חנך)</span> aos <span class="a" title="acrescentado ou reconstruído">escolhidos</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vi-2" data-ref="i,2" data-rl="4Q201 i,2" data-e="linha-i-2"><span class="v">2</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> suas parábolas, <span class="a" title="acrescentado ou reconstruído">e</span> disse <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vi-3" data-ref="i,3" data-rl="4Q201 i,3" data-e="linha-i-3"><span class="v">3</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e das palavras de <span class="a" title="acrescentado ou reconstruído">vigilantes<span class="orig"> (irin, עירין)</span></span> e santos, tudo <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vi-4" data-ref="i,4" data-rl="4Q201 i,4" data-e="linha-i-4"><span class="v">4</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> <span class="a" title="acrescentado ou reconstruído">para esta</span> geração, mas para <span class="a" title="acrescentado ou reconstruído">uma geração</span> distante eu <span class="a" title="acrescentado ou reconstruído">falarei</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vi-5" data-ref="i,5" data-rl="4Q201 i,5" data-e="linha-i-5"><span class="v">5</span><span class="a" title="acrescentado ou reconstruído">vacat</span> Sairá o Santo<span class="orig"> (Qaddisha, קדישה)</span> grande de <span class="a" title="acrescentado ou reconstruído">sua morada</span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vi-6" data-ref="i,6" data-rl="4Q201 i,6" data-e="linha-i-6"><span class="v">6</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> grande, e aparecerá na <span class="a" title="acrescentado ou reconstruído">força</span> de <span class="a" title="acrescentado ou reconstruído">seu</span> poder <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vi-7" data-ref="i,7" data-rl="4Q201 i,7" data-e="linha-i-7"><span class="v">7</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> <span class="a" title="acrescentado ou reconstruído">extremidades</span> da terra, e <span class="a" title="acrescentado ou reconstruído">tremerão</span> todas as extremidades <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vi-8" data-ref="i,8" data-rl="4Q201 i,8" data-e="linha-i-8"><span class="v">8</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> alturas <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, e <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vi-9-15" data-ref="i,9-15" data-rl="4Q201 i,9-15" data-e="linha-i-9-15"><span class="v">9-15</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+</section>
+<section class="cap" id="cii" data-titulo="Coluna ii"><h2 class="titulo"><small>Coluna</small><span>ii</span></h2>
+<p class="par"><span class="vs" id="vii-1" data-ref="ii,1" data-rl="4Q201 ii,1" data-e="linha-ii-1"><span class="v">1</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e não <span class="a" title="acrescentado ou reconstruído">transgridem</span> em sua ordem. <span class="a" title="acrescentado ou reconstruído">Vede</span> a terra e atentai na ‹sua› obra </span><span class="vs" id="vii-2" data-ref="ii,2" data-rl="4Q201 ii,2" data-e="linha-ii-2"><span class="v">2</span><span class="a" title="acrescentado ou reconstruído">do primeiro ao</span> último, que <span class="a" title="acrescentado ou reconstruído">não há coisa alguma a</span> mudar, e tudo é visto <span class="a" title="acrescentado ou reconstruído">para vós</span>. Vede os sinais de </span><span class="vs" id="vii-3" data-ref="ii,3" data-rl="4Q201 ii,3" data-e="linha-ii-3"><span class="v">3</span><span class="a" title="acrescentado ou reconstruído">verão ...</span> ... sobre ela, e nos sinais do inverno, que <span class="a" title="acrescentado ou reconstruído">toda</span> a terra </span><span class="vs" id="vii-4" data-ref="ii,4" data-rl="4Q201 ii,4" data-e="linha-ii-4"><span class="v">4</span><span class="a" title="acrescentado ou reconstruído">se encherá de água, e</span> as nuvens derramam a chuva. Vede que todas <span class="a" title="acrescentado ou reconstruído">as árvores</span>, todas elas, estão secas </span><span class="vs" id="vii-5" data-ref="ii,5" data-rl="4Q201 ii,5" data-e="linha-ii-5"><span class="v">5</span><span class="a" title="acrescentado ou reconstruído">... fora</span> de catorze árvores cujas folhas se mantêm, </span><span class="vs" id="vii-6" data-ref="ii,6" data-rl="4Q201 ii,6" data-e="linha-ii-6"><span class="v">6</span><span class="a" title="acrescentado ou reconstruído">... até</span> que dois e três anos <span class="a" title="acrescentado ou reconstruído">passem</span>. Vede para vós os sinais de </span><span class="vs" id="vii-7" data-ref="ii,7" data-rl="4Q201 ii,7" data-e="linha-ii-7"><span class="v">7</span><span class="a" title="acrescentado ou reconstruído">verão, em que o sol neles queima</span> e escalda; e vós buscais sombra e abrigos de diante dele </span><span class="vs" id="vii-8" data-ref="ii,8" data-rl="4Q201 ii,8" data-e="linha-ii-8"><span class="v">8</span><span class="a" title="acrescentado ou reconstruído">sobre a face da terra ardente; e</span> pisar sobre o pó e <span class="a" title="acrescentado ou reconstruído">sobre</span> <span class="a" title="acrescentado ou reconstruído">as rochas</span> não conseguireis <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, por causa de </span><span class="vs" id="vii-9" data-ref="ii,9" data-rl="4Q201 ii,9" data-e="linha-ii-9"><span class="v">9</span><span class="a" title="acrescentado ou reconstruído">... em todas</span> as árvores; todas elas: brotarão as suas folhas nelas, verdes e cobrindo </span><span class="vs" id="vii-10" data-ref="ii,10" data-rl="4Q201 ii,10" data-e="linha-ii-10"><span class="v">10</span><span class="a" title="acrescentado ou reconstruído">... para o</span> esplendor do louvor. <span class="a" title="acrescentado ou reconstruído">Louvai</span> <span class="a" title="acrescentado ou reconstruído">e</span> atentai em todas estas obras. </span><span class="vs" id="vii-11" data-ref="ii,11" data-rl="4Q201 ii,11" data-e="linha-ii-11"><span class="v">11</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> ele, para a eternidade das eternidades, fez todas estas obras. Ano </span><span class="vs" id="vii-12" data-ref="ii,12" data-rl="4Q201 ii,12" data-e="linha-ii-12"><span class="v">12</span><span class="a" title="acrescentado ou reconstruído">... e</span> todas elas fazem o seu mandado. E vós mudastes a vossa obra, </span><span class="vs" id="vii-13" data-ref="ii,13" data-rl="4Q201 ii,13" data-e="linha-ii-13"><span class="v">13</span><span class="a" title="acrescentado ou reconstruído">... e</span> transgredireis contra ele <span class="a" title="acrescentado ou reconstruído">coisas</span> grandes e duras no dia (com a boca) <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> da vossa impureza. </span><span class="vs" id="vii-14" data-ref="ii,14" data-rl="4Q201 ii,14" data-e="linha-ii-14"><span class="v">14</span><span class="a" title="acrescentado ou reconstruído">... corações</span>: não há paz para vós. Então amaldiçoareis os vossos dias, <span class="a" title="acrescentado ou reconstruído">e</span> os anos de </span><span class="vs" id="vii-15" data-ref="ii,15" data-rl="4Q201 ii,15" data-e="linha-ii-15"><span class="v">15</span><span class="a" title="acrescentado ou reconstruído">... e os anos</span> da vossa destruição se multiplicarão em <span class="a" title="acrescentado ou reconstruído">maldição de eternidades; e misericórdia</span> </span><span class="vs" id="vii-16" data-ref="ii,16" data-rl="4Q201 ii,16" data-e="linha-ii-16"><span class="v">16</span><span class="a" title="acrescentado ou reconstruído">... os vossos nomes</span> para maldição de eternidade para <span class="a" title="acrescentado ou reconstruído">todos ...</span> </span><span class="vs" id="vii-17" data-ref="ii,17" data-rl="4Q201 ii,17" data-e="linha-ii-17"><span class="v">17</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e para todos <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vii-18-27" data-ref="ii,18-27" data-rl="4Q201 ii,18-27" data-e="linha-ii-18-27"><span class="v">18-27</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+</section>
+<section class="cap" id="ciii" data-titulo="Coluna iii"><h2 class="titulo"><small>Coluna</small><span>iii</span></h2>
+<p class="par"><span class="vs" id="viii-1" data-ref="iii,1" data-rl="4Q201 iii,1" data-e="linha-iii-1"><span class="v">1</span>E disseram a ele todos eles: Juremos <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="viii-2" data-ref="iii,2" data-rl="4Q201 iii,2" data-e="linha-iii-2"><span class="v">2</span>voltaremos, todos nós, <span class="a" title="acrescentado ou reconstruído">deste</span> conselho <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="viii-3" data-ref="iii,3" data-rl="4Q201 iii,3" data-e="linha-iii-3"><span class="v">3</span>todos eles juntos, e anatematizaram <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="viii-4" data-ref="iii,4" data-rl="4Q201 iii,4" data-e="linha-iii-4"><span class="v">4</span>nos dias de Jarede<span class="orig"> (Yared, ירד)</span>, sobre <span class="a" title="acrescentado ou reconstruído">o cume do Hermom<span class="orig"> (Chermon, חרמון)</span></span> <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="viii-5" data-ref="iii,5" data-rl="4Q201 iii,5" data-e="linha-iii-5"><span class="v">5</span>que juraram e anatematizaram <span class="a" title="acrescentado ou reconstruído">um ao outro sobre</span> ele. E estes <span class="a" title="acrescentado ou reconstruído">são os nomes dos seus chefes</span> <span class="a" title="acrescentado ou reconstruído">vacat</span>: </span><span class="vs" id="viii-6" data-ref="iii,6" data-rl="4Q201 iii,6" data-e="linha-iii-6"><span class="v">6</span>Semiaza<span class="orig"> (Shemichazah, שמיחזה)</span>, que <span class="a" title="acrescentado ou reconstruído">era a cabeça deles; Artaqof<span class="orig"> (ארעתקף)</span></span>, segundo a ele; Ramtel<span class="orig"> (רמטאל)</span>, <span class="a" title="acrescentado ou reconstruído">terceiro</span> </span><span class="vs" id="viii-7" data-ref="iii,7" data-rl="4Q201 iii,7" data-e="linha-iii-7"><span class="v">7</span>a ele; Kokhavel<span class="orig"> (כוכבאל, estrela de El)</span>, <span class="a" title="acrescentado ou reconstruído">quarto a ele; ...el,</span> quinto a ele; Raamel<span class="orig"> (רעמאל, trovão de El)</span>, <span class="a" title="acrescentado ou reconstruído">sexto a ele</span>; </span><span class="vs" id="viii-8" data-ref="iii,8" data-rl="4Q201 iii,8" data-e="linha-iii-8"><span class="v">8</span>Daniel<span class="orig"> (דניאל)</span>, sétimo <span class="a" title="acrescentado ou reconstruído">a ele; Ziqiel<span class="orig"> (זיקיאל)</span></span>, <span class="a" title="acrescentado ou reconstruído">oitavo</span> a ele; Baraqel<span class="orig"> (ברקאל, relâmpago de El)</span>, nono <span class="a" title="acrescentado ou reconstruído">a ele</span>; </span><span class="vs" id="viii-9" data-ref="iii,9" data-rl="4Q201 iii,9" data-e="linha-iii-9"><span class="v">9</span>Asael<span class="orig"> (עסאל)</span>, décimo <span class="a" title="acrescentado ou reconstruído">a ele; Chermoni<span class="orig"> (חרמוני)</span>, décimo primeiro</span> a ele; Matarel<span class="orig"> (מטראל, chuva de El)</span>, décimo segundo <span class="a" title="acrescentado ou reconstruído">a ele</span>; </span><span class="vs" id="viii-10" data-ref="iii,10" data-rl="4Q201 iii,10" data-e="linha-iii-10"><span class="v">10</span>Ananel<span class="orig"> (עננאל, nuvem de El)</span>, décimo terceiro <span class="a" title="acrescentado ou reconstruído">a ele; Setawel<span class="orig"> (סתואל)</span></span>, décimo quarto a ele; Shamshiel<span class="orig"> (שמשיאל, sol de El)</span>, </span><span class="vs" id="viii-11" data-ref="iii,11" data-rl="4Q201 iii,11" data-e="linha-iii-11"><span class="v">11</span>décimo <span class="a" title="acrescentado ou reconstruído">quinto</span> a ele; Shahriel<span class="orig"> (שהריאל, lua de El)</span>, décimo sexto a ele; Tumiel<span class="orig"> (תמיאל)</span>, <span class="a" title="acrescentado ou reconstruído">décimo</span> sétimo <span class="a" title="acrescentado ou reconstruído">a ele</span>; </span><span class="vs" id="viii-12" data-ref="iii,12" data-rl="4Q201 iii,12" data-e="linha-iii-12"><span class="v">12</span>Turiel<span class="orig"> (טוריאל, monte de El)</span>, décimo oitavo a ele; Yamiel<span class="orig"> (ימיאל)</span>, (décimo) nono a ele; <span class="a" title="acrescentado ou reconstruído">Yehadiel<span class="orig"> (יהדיאל)</span>, vigésimo a ele</span>. </span><span class="vs" id="viii-13" data-ref="iii,13" data-rl="4Q201 iii,13" data-e="linha-iii-13"><span class="v">13</span>Estes <span class="a" title="acrescentado ou reconstruído">são</span> eles os chefes ‹dos chefes› das dezenas. <span class="a" title="acrescentado ou reconstruído">Eles</span> <span class="a" title="acrescentado ou reconstruído">e</span> os seus chefes <span class="a" title="acrescentado ou reconstruído">todos tomaram para si</span> </span><span class="vs" id="viii-14" data-ref="iii,14" data-rl="4Q201 iii,14" data-e="linha-iii-14"><span class="v">14</span>mulheres, de todas que escolheram, e <span class="a" title="acrescentado ou reconstruído">começaram ...</span> </span><span class="vs" id="viii-15" data-ref="iii,15" data-rl="4Q201 iii,15" data-e="linha-iii-15"><span class="v">15</span>e a ensinar a elas a feitiçaria e <span class="a" title="acrescentado ou reconstruído">a bruxaria ...</span> </span><span class="vs" id="viii-16" data-ref="iii,16" data-rl="4Q201 iii,16" data-e="linha-iii-16"><span class="v">16</span>E estavam grávidas deles e <span class="a" title="acrescentado ou reconstruído">deram à luz ...</span> </span><span class="vs" id="viii-17" data-ref="iii,17" data-rl="4Q201 iii,17" data-e="linha-iii-17"><span class="v">17</span>estavam nascendo sobre a terra <span class="a" title="acrescentado ou reconstruído">segundo a sua infância, e crescendo segundo o seu crescimento; e que estavam comendo</span> </span><span class="vs" id="viii-18" data-ref="iii,18" data-rl="4Q201 iii,18" data-e="linha-iii-18"><span class="v">18</span>o trabalho de todos os filhos dos humanos, e não <span class="a" title="acrescentado ou reconstruído">podiam os humanos bastar-lhes ...</span> </span><span class="vs" id="viii-19" data-ref="iii,19" data-rl="4Q201 iii,19" data-e="linha-iii-19"><span class="v">19</span>conspirando para matar os humanos, e <span class="a" title="acrescentado ou reconstruído">... de</span> </span><span class="vs" id="viii-20" data-ref="iii,20" data-rl="4Q201 iii,20" data-e="linha-iii-20"><span class="v">20</span>contra toda asa e <span class="a" title="acrescentado ou reconstruído">os animais</span> da terra <span class="a" title="acrescentado ou reconstruído">e os seus répteis ...</span> </span><span class="vs" id="viii-21" data-ref="iii,21" data-rl="4Q201 iii,21" data-e="linha-iii-21"><span class="v">21</span><span class="a" title="acrescentado ou reconstruído">e nos</span> céus<span class="orig"> (shamayin, שמיה)</span> ‹e os peixes do mar›, e a comer a carne <span class="a" title="acrescentado ou reconstruído">deles ...</span> </span><span class="vs" id="viii-22-23" data-ref="iii,22-23" data-rl="4Q201 iii,22-23" data-e="linha-iii-22-23"><span class="v">22-23</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> ... <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="viii-24-27" data-ref="iii,24-27" data-rl="4Q201 iii,24-27" data-e="linha-iii-24-27"><span class="v">24-27</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+</section>
+<section class="cap" id="civ" data-titulo="Coluna iv"><h2 class="titulo"><small>Coluna</small><span>iv</span></h2>
+<p class="par"><span class="vs" id="viv-1" data-ref="iv,1" data-rl="4Q201 iv,1" data-e="linha-iv-1"><span class="v">1</span>Semiaza<span class="orig"> (Shemichazah, שמי חזה)</span> ensinou encantamento <span class="a" title="acrescentado ou reconstruído">...; Chermoni<span class="orig"> (חרמוני)</span> ensinou a desatar</span> </span><span class="vs" id="viv-2" data-ref="iv,2" data-rl="4Q201 iv,2" data-e="linha-iv-2"><span class="v">2</span>bruxaria, e magia, e habilidades <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>; <span class="a" title="acrescentado ou reconstruído">Baraqel<span class="orig"> (ברקאל)</span> ensinou os presságios de relâmpagos; Kokhavel<span class="orig"> (כוכבאל)</span> ensinou</span> </span><span class="vs" id="viv-3" data-ref="iv,3" data-rl="4Q201 iv,3" data-e="linha-iv-3"><span class="v">3</span>os presságios de estrelas; Ziqel<span class="orig"> (זיקאל)</span> <span class="a" title="acrescentado ou reconstruído">ensinou os presságios de cometas; Artaqof<span class="orig"> (ארעתקף)</span> ensinou os presságios da terra</span>; </span><span class="vs" id="viv-4" data-ref="iv,4" data-rl="4Q201 iv,4" data-e="linha-iv-4"><span class="v">4</span>Shamshiel<span class="orig"> (שמשיאל)</span> ensinou os presságios do sol; <span class="a" title="acrescentado ou reconstruído">Shahriel<span class="orig"> (שהריאל)</span> ensinou os presságios</span> da lua; <span class="a" title="acrescentado ou reconstruído">e todos eles começaram</span> </span><span class="vs" id="viv-5" data-ref="iv,5" data-rl="4Q201 iv,5" data-e="linha-iv-5"><span class="v">5</span><span class="a" title="acrescentado ou reconstruído">a revelar</span> mistérios às suas mulheres. E por causa <span class="a" title="acrescentado ou reconstruído">deste</span> fazer, <span class="a" title="acrescentado ou reconstruído">pereceram os humanos</span> da terra; e <span class="a" title="acrescentado ou reconstruído">a voz</span> </span><span class="vs" id="viv-6" data-ref="iv,6" data-rl="4Q201 iv,6" data-e="linha-iv-6"><span class="v">6</span>subiu <span class="a" title="acrescentado ou reconstruído">diante dos céus<span class="orig"> (shamayin, שמיה)</span>. Então</span> olhou Miguel<span class="orig"> (Mikhael, מיכאל)</span> <span class="a" title="acrescentado ou reconstruído">e Sariel<span class="orig"> (שריאל)</span> e</span> Rafael<span class="orig"> (רפאל)</span> e Gabriel<span class="orig"> (Gavriel, גבריאל)</span> </span><span class="vs" id="viv-7" data-ref="iv,7" data-rl="4Q201 iv,7" data-e="linha-iv-7"><span class="v">7</span>dos <span class="a" title="acrescentado ou reconstruído">santuários dos céus sobre a terra, e viram</span> muito sangue <span class="a" title="acrescentado ou reconstruído">derramado sobre a terra</span>, e toda <span class="a" title="acrescentado ou reconstruído">a terra</span> </span><span class="vs" id="viv-8" data-ref="iv,8" data-rl="4Q201 iv,8" data-e="linha-iv-8"><span class="v">8</span>se encheu de <span class="a" title="acrescentado ou reconstruído">perversidade e</span> violência, que <span class="a" title="acrescentado ou reconstruído">se</span> pecou <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> sobre ela <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="viv-9" data-ref="iv,9" data-rl="4Q201 iv,9" data-e="linha-iv-9"><span class="v">9</span>E disseram diante <span class="a" title="acrescentado ou reconstruído">deles</span>: <span class="a" title="acrescentado ou reconstruído">que</span> a voz e o clamor, na <span class="a" title="acrescentado ou reconstruído">destruição dos filhos da terra, sobem até</span> </span><span class="vs" id="viv-10" data-ref="iv,10" data-rl="4Q201 iv,10" data-e="linha-iv-10"><span class="v">10</span>as portas dos céus. <span class="a" title="acrescentado ou reconstruído">E disseram aos santos dos céus ...</span> </span><span class="vs" id="viv-11" data-ref="iv,11" data-rl="4Q201 iv,11" data-e="linha-iv-11"><span class="v">11</span>que se queixam <span class="a" title="acrescentado ou reconstruído">as almas ...</span> e <span class="a" title="acrescentado ou reconstruído">dizem ...</span> </span><span class="vs" id="viv-12-18" data-ref="iv,12-18" data-rl="4Q201 iv,12-18" data-e="linha-iv-12-18"><span class="v">12-18</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="viv-19-22" data-ref="iv,19-22" data-rl="4Q201 iv,19-22" data-e="linha-iv-19-22"><span class="v">19-22</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> ... <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="viv-23-27" data-ref="iv,23-27" data-rl="4Q201 iv,23-27" data-e="linha-iv-23-27"><span class="v">23-27</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+</section>
+<section class="cap" id="cv" data-titulo="Coluna v"><h2 class="titulo"><small>Coluna</small><span>v</span></h2>
+<p class="par"><span class="vs" id="vv-1" data-ref="v,1" data-rl="4Q201 v,1" data-e="linha-v-1"><span class="v">1</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> . <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vv-2" data-ref="v,2" data-rl="4Q201 v,2" data-e="linha-v-2"><span class="v">2</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vv-3" data-ref="v,3" data-rl="4Q201 v,3" data-e="linha-v-3"><span class="v">3</span><span class="a" title="acrescentado ou reconstruído">... o justo ...</span> para salvar </span><span class="vs" id="vv-4" data-ref="v,4" data-rl="4Q201 v,4" data-e="linha-v-4"><span class="v">4</span><span class="a" title="acrescentado ou reconstruído">e para escapar</span> até <span class="a" title="acrescentado ou reconstruído">a eternidade. E</span> dele <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> <span class="a" title="acrescentado ou reconstruído">as eternidades</span>. vacat </span></p>
+<p class="par"><span class="vs" id="vv-5" data-ref="v,5" data-rl="4Q201 v,5" data-e="linha-v-5"><span class="v">5</span><span class="a" title="acrescentado ou reconstruído">E a Rafael<span class="orig"> (רפאל)</span></span> <span class="a" title="acrescentado ou reconstruído">disse</span>: <span class="a" title="acrescentado ou reconstruído">Vai ...</span> a ele para <span class="a" title="acrescentado ou reconstruído">a escuridão</span> </span><span class="vs" id="vv-6-27" data-ref="v,6-27" data-rl="4Q201 v,6-27" data-e="linha-v-6-27"><span class="v">6-27</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+</section>
+<section class="cap" id="cvi" data-titulo="Coluna vi"><h2 class="titulo"><small>Coluna</small><span>vi</span></h2>
+<p class="par"><span class="vs" id="vvi-1-2" data-ref="vi,1-2" data-rl="4Q201 vi,1-2" data-e="linha-vi-1-2"><span class="v">1-2</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> ... <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vvi-3" data-ref="vi,3" data-rl="4Q201 vi,3" data-e="linha-vi-3"><span class="v">3</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> se tornarão justos <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, e <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vvi-4" data-ref="vi,4" data-rl="4Q201 vi,4" data-e="linha-vi-4"><span class="v">4</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> e se lançará <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vvi-5" data-ref="vi,5" data-rl="4Q201 vi,5" data-e="linha-vi-5"><span class="v">5</span><span class="a" title="acrescentado ou reconstruído">... enviarei</span> eu <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vvi-6" data-ref="vi,6" data-rl="4Q201 vi,6" data-e="linha-vi-6"><span class="v">6</span><span class="a" title="acrescentado ou reconstruído">... e então abrirei ...</span> </span><span class="vs" id="vvi-7-13" data-ref="vi,7-13" data-rl="4Q201 vi,7-13" data-e="linha-vi-7-13"><span class="v">7-13</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vvi-14-17" data-ref="vi,14-17" data-rl="4Q201 vi,14-17" data-e="linha-vi-14-17"><span class="v">14-17</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> ... <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span><span class="vs" id="vvi-18-27" data-ref="vi,18-27" data-rl="4Q201 vi,18-27" data-e="linha-vi-18-27"><span class="v">18-27</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+</section>
+</div></main>
+
+<div id="rodape"><span id="rod-esq" title="Toque para alternar a informação"></span><span id="rod-dir"></span></div>
+<div id="prog"></div>
+<div id="marcador-canto"></div>
+
+<header id="topo">
+<button class="ic" id="bt-sumario" type="button" title="Sumário, marcadores e destaques (T)" aria-label="Sumário"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h11"/></svg></button>
+<div class="tit" id="topo-tit">1 Enoque aramaico</div>
+<button class="ic" id="bt-busca" type="button" title="Buscar no texto (/)" aria-label="Buscar"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>
+<button class="ic" id="bt-aa" type="button" title="Aparência do texto (A)" aria-label="Aparência"><span class="aa">Aa</span></button>
+<button class="ic" id="bt-marca" type="button" title="Marcar esta página (B)" aria-label="Marcador"><svg viewBox="0 0 24 24"><path d="M7 3.5h10v17l-5-4-5 4z"/></svg></button>
+</header>
+
+<div id="controle">
+<input type="range" id="ctl-faixa" min="0" max="77" step="1" value="0" aria-label="Posição no livro">
+<div class="linha"><span id="ctl-ref"></span><span id="ctl-pct"></span></div>
+<div class="nav"><button type="button" id="ctl-ant">‹ Coluna anterior</button><button type="button" id="ctl-voltar" hidden></button><button type="button" id="ctl-prox">Próxima coluna ›</button></div>
+</div>
+
+<div id="veu"></div>
+
+<aside id="gaveta-sumario" class="gaveta" aria-label="Sumário">
+<header><h3>1 Enoque aramaico</h3><button class="ic fecha" type="button" aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+<div class="abas" role="tablist"><button type="button" data-aba="sumario" aria-selected="true">Sumário</button><button type="button" data-aba="marcadores" aria-selected="false">Marcadores</button><button type="button" data-aba="destaques" aria-selected="false">Destaques</button></div>
+<ul class="lista" id="lista-sumario"></ul>
+<a class="estudo" href="4q201-leitura.html">Versão de estudo, com notas e aramaico</a>
+<a class="estudo" href="../../estante.html">Estante: todos os livros</a>
+</aside>
+
+<aside id="gaveta-busca" class="gaveta dir" aria-label="Busca">
+<header><h3>Buscar</h3><button class="ic fecha" type="button" aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+<input id="busca-campo" type="search" placeholder="Palavra ou nome (sem acento também serve)" autocomplete="off" spellcheck="false">
+<div id="busca-info"></div>
+<ul class="lista" id="lista-busca"></ul>
+</aside>
+
+<div id="aa" role="dialog" aria-label="Aparência do texto">
+<h4>Tema</h4>
+<div class="op temas" data-p="tema"><button type="button" data-v="branco">Branco</button><button type="button" data-v="sepia">Sépia</button><button type="button" data-v="verde">Verde</button><button type="button" data-v="preto">Preto</button><button type="button" data-v="sistema" title="Segue o claro ou escuro do sistema">Auto</button></div>
+<h4>Fonte</h4>
+<div class="op fontes" data-p="fonte"><button type="button" data-v="georgia">Georgia</button><button type="button" data-v="palatino">Palatino</button><button type="button" data-v="sans">Sem serifa</button></div>
+<h4>Tamanho</h4>
+<div class="tam"><button type="button" data-t="-1" style="font-size:13px" aria-label="Diminuir">A</button><div class="pontos" id="pontos"></div><button type="button" data-t="1" style="font-size:21px" aria-label="Aumentar">A</button></div>
+<h4>Espaçamento entre linhas</h4>
+<div class="op" data-p="linha"><button type="button" data-v="compacto">Compacto</button><button type="button" data-v="normal">Normal</button><button type="button" data-v="amplo">Amplo</button></div>
+<h4>Margens</h4>
+<div class="op" data-p="margem"><button type="button" data-v="estreita">Estreitas</button><button type="button" data-v="normal">Normais</button><button type="button" data-v="larga">Largas</button></div>
+<h4>Alinhamento</h4>
+<div class="op" data-p="alinha"><button type="button" data-v="justificado">Justificado</button><button type="button" data-v="esquerda">À esquerda</button></div>
+<h4>Leitura</h4>
+<div class="op" data-p="modo"><button type="button" data-v="paginas">Páginas</button><button type="button" data-v="rolagem">Rolagem</button></div>
+<div class="op" data-p="n" id="op-n" style="margin-top:6px"><button type="button" data-v="1">Uma página</button><button type="button" data-v="2">Duas páginas</button></div>
+<h4>Mostrar</h4>
+<label class="chk">Números dos versículos <input type="checkbox" data-p="numeros"></label>
+<label class="chk">Forma original entre parênteses <input type="checkbox" data-p="original"></label>
+<label class="chk">Marcas de tradução (cinza e ?) <input type="checkbox" data-p="marcas"></label>
+<button type="button" class="restaurar" id="restaurar">Restaurar o padrão</button>
+</div>
+
+<div id="sel-pop"><button type="button" data-a="destacar">Destacar</button><button type="button" data-a="copiar">Copiar</button><button type="button" data-a="buscar">Buscar</button><button type="button" data-a="estudo">Ver no estudo</button></div>
+<div id="aviso" role="status"></div>
+<script>
+/* Leitor dos livros traduzidos: páginas, sumário, busca, marcadores, destaques e ajustes de aparência.
+   Os dados do livro (título, prefixo das referências, unidade, versão de estudo) vêm de window.JUB. */
+(function () {
+  "use strict";
+  var D = document, R = D.documentElement, J = window.JUB, prefs = J.prefs;
+  function $(s, r) { return (r || D).querySelector(s); }
+  function $$(s, r) { return Array.prototype.slice.call((r || D).querySelectorAll(s)); }
+
+  /* Armazenamento no navegador; quando ele recusa (página aberta como data:), fica só na memória. */
+  var MEM = {};
+  function ler(k, padrao) {
+    try { var v = localStorage.getItem(J.chave + "-" + k); if (v !== null) return JSON.parse(v); }
+    catch (e) { if (k in MEM) return MEM[k]; }
+    return padrao;
+  }
+  function grava(k, v) {
+    MEM[k] = v;
+    /* a aparência vale para todos os livros; posição, marcadores e destaques, para cada livro */
+    try { localStorage.setItem(k === "prefs" ? "leitor-prefs" : J.chave + "-" + k, JSON.stringify(v)); } catch (e) {}
+  }
+
+  var leitor = $("#leitor"), fluxo = $("#fluxo");
+  var secoes = $$("section.cap", fluxo);
+  var VS = $$(".vs", fluxo), N = VS.length;
+  var acumulado = [], totalPal = 0;
+  VS.forEach(function (el, i) {
+    el._i = i;
+    el._sec = el.closest("section");
+    var num = $(".v", el);
+    el._texto = num ? el.textContent.slice(num.textContent.length) : el.textContent;
+    el._pal = (el._texto.match(/\S+/g) || []).length;
+    acumulado.push(totalPal);
+    totalPal += el._pal;
+  });
+  function ref(el) { return el ? el.getAttribute("data-ref") : ""; }
+  function refLonga(el) { return el.getAttribute("data-rl") || ref(el); }
+  function cauda(r) { return r.split(/[:,]/).pop(); }
+
+  var sec = null, pagina = 0, paginas = 1, passo = 1, mapa = [], ancora = null;
+  /* leitura: o ponto que o leitor escolheu ou alcançou virando páginas; os relayouts voltam a ele */
+  var leitura = null;
+  var historico = [];
+  var marcadores = ler("marcadores", []), destaques = ler("destaques", []);
+  var ppm = ler("ppm", 200), rodModo = ler("rodape", 0);
+  var suave = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+
+  function modoPag() { return R.getAttribute("data-modo") !== "rolagem"; }
+  function aberto() { return !!$(".gaveta.on") || $("#aa").classList.contains("on"); }
+
+  /* ---------- paginação ---------- */
+  function medir() {
+    if (!modoPag()) { fluxo.removeAttribute("style"); return; }
+    var W = leitor.clientWidth, H = leitor.clientHeight;
+    var dois = R.getAttribute("data-n") === "2";
+    var G = dois ? Math.max(40, Math.round(W * 0.06)) : 60;
+    passo = W + G;
+    fluxo.style.width = W + "px";
+    fluxo.style.height = H + "px";
+    fluxo.style.columnCount = dois ? "2" : "1";
+    fluxo.style.columnGap = G + "px";
+    fluxo.style.setProperty("--h", H + "px");
+  }
+  var faixaRange = D.createRange();
+  function faixa(el) {
+    faixaRange.selectNodeContents(el);
+    var rs = faixaRange.getClientRects();
+    if (!rs.length) rs = el.getClientRects();
+    if (!rs.length) return { ini: 0, fim: 0 };
+    var b = fluxo.getBoundingClientRect().left;
+    return { ini: Math.floor((rs[0].left - b + 2) / passo), fim: Math.floor((rs[rs.length - 1].left - b + 2) / passo) };
+  }
+  function abreSecao(s) {
+    if (sec === s) return;
+    if (sec) sec.classList.remove("atual");
+    sec = s;
+    sec.classList.add("atual");
+  }
+  function mapear() {
+    mapa = $$(".vs", sec).map(function (el) { var f = faixa(el); return { el: el, ini: f.ini, fim: f.fim }; });
+    var ult = sec.lastElementChild;
+    paginas = Math.max(1, (mapa.length ? mapa[mapa.length - 1].fim : faixa(ult).fim) + 1);
+  }
+  function mostra(p, anima) {
+    pagina = Math.max(0, Math.min(p, paginas - 1));
+    fluxo.classList.toggle("anima", !!anima);
+    fluxo.style.transform = "translateX(" + (-pagina * passo) + "px)";
+    atualiza();
+    leitura = ancora;
+  }
+  function irPara(el, anima) {
+    if (!el) return;
+    var s = el.tagName === "SECTION" ? el : el.closest("section");
+    if (modoPag()) {
+      if (s !== sec) { abreSecao(s); mapear(); anima = false; }
+      mostra(el === s ? 0 : faixa(el).ini, anima);
+    } else {
+      sec = s;
+      var alvo = el === s ? s : el;
+      leitor.scrollTop += alvo.getBoundingClientRect().top - leitor.getBoundingClientRect().top - (el === s ? 0 : 12);
+      atualiza();
+    }
+    leitura = el;
+  }
+  function refaz(alvo) {
+    alvo = alvo || leitura || secoes[0];
+    medir();
+    if (modoPag()) {
+      var s = alvo.tagName === "SECTION" ? alvo : alvo.closest("section");
+      if (sec) sec.classList.remove("atual");
+      sec = null;
+      abreSecao(s);
+      mapear();
+    }
+    irPara(alvo, false);
+  }
+
+  /* ---------- virar a página ---------- */
+  var ultimaVirada = Date.now();
+  function palavrasDaPagina(p) {
+    var t = 0;
+    mapa.forEach(function (m) { if (m.ini <= p && m.fim >= p) t += m.el._pal / (m.fim - m.ini + 1); });
+    return t;
+  }
+  function aprende() {
+    var agora = Date.now(), dt = agora - ultimaVirada;
+    ultimaVirada = agora;
+    if (!modoPag() || dt < 4000 || dt > 180000) return;
+    var pal = palavrasDaPagina(pagina);
+    if (pal < 20) return;
+    var taxa = pal / (dt / 60000);
+    ppm = Math.max(80, Math.min(600, ppm * 0.85 + taxa * 0.15));
+    grava("ppm", Math.round(ppm));
+  }
+  function proxima() {
+    if (!modoPag()) { leitor.scrollBy({ top: leitor.clientHeight * 0.9, behavior: suave }); return; }
+    if (pagina < paginas - 1) { aprende(); mostra(pagina + 1, true); return; }
+    var i = secoes.indexOf(sec);
+    if (i < secoes.length - 1) { aprende(); abreSecao(secoes[i + 1]); mapear(); mostra(0, false); }
+    else aviso("Fim do texto traduzido até aqui");
+  }
+  function anterior() {
+    if (!modoPag()) { leitor.scrollBy({ top: -leitor.clientHeight * 0.9, behavior: suave }); return; }
+    ultimaVirada = Date.now();
+    if (pagina > 0) { mostra(pagina - 1, true); return; }
+    var i = secoes.indexOf(sec);
+    if (i > 0) { abreSecao(secoes[i - 1]); mapear(); mostra(paginas - 1, false); }
+  }
+  function capituloAnterior() {
+    var s = secaoAtual(), i = secoes.indexOf(s);
+    var primeiro = $(".vs", s);
+    var noInicio = !ancora || ancora === s || ancora === primeiro && (!modoPag() || pagina === 0);
+    salvaHistorico();
+    irPara(noInicio && i > 0 ? secoes[i - 1] : s);
+  }
+  function proximoCapitulo() {
+    var i = secoes.indexOf(secaoAtual());
+    if (i < secoes.length - 1) { salvaHistorico(); irPara(secoes[i + 1]); }
+  }
+  function secaoAtual() { return ancora ? (ancora.tagName === "SECTION" ? ancora : ancora._sec) : secoes[0]; }
+
+  /* ---------- estado e rodapé ---------- */
+  function ancoraRolagem() {
+    var topo = leitor.getBoundingClientRect().top + 4;
+    var capa = secoes[0];
+    if (capa.getBoundingClientRect().bottom > topo + 60) return capa;
+    var lo = 0, hi = N - 1;
+    while (lo < hi) {
+      var m = (lo + hi) >> 1;
+      if (VS[m].getBoundingClientRect().bottom > topo) hi = m; else lo = m + 1;
+    }
+    return VS[lo];
+  }
+  function versosNaPagina() {
+    if (!modoPag()) return ancora && ancora._sec ? [ancora] : [];
+    return mapa.filter(function (m) { return m.ini <= pagina && m.fim >= pagina; }).map(function (m) { return m.el; });
+  }
+  function minutos(pal) {
+    var m = pal / ppm;
+    if (m < 1) return "menos de 1 min";
+    if (m < 60) return Math.round(m) + " min";
+    var h = Math.floor(m / 60), r = Math.round(m % 60);
+    return h + " h" + (r ? " " + r + " min" : "");
+  }
+  var tSalva = 0;
+  function atualiza() {
+    if (modoPag()) {
+      /* âncora: o primeiro versículo que começa nesta página; se nenhum começa, o que continua da anterior */
+      var comeca = null, continua = null;
+      for (var i = 0; i < mapa.length; i++) {
+        var m = mapa[i];
+        if (m.ini === pagina) { comeca = m.el; break; }
+        if (m.ini > pagina) break;
+        if (m.fim >= pagina && !continua) continua = m.el;
+      }
+      ancora = comeca || continua || sec;
+    } else {
+      ancora = ancoraRolagem();
+      sec = ancora.tagName === "SECTION" ? ancora : ancora._sec;
+    }
+    var s = secaoAtual(), titulo = s.getAttribute("data-titulo") || "";
+    $("#cabeca").textContent = titulo;
+    $("#topo-tit").textContent = titulo ? J.titulo + " · " + titulo : J.titulo;
+
+    var vis = versosNaPagina(), ult = vis.length ? vis[vis.length - 1] : null;
+    var lidas = ult ? acumulado[ult._i] + ult._pal : (ancora && ancora._sec ? acumulado[ancora._i] : 0);
+    if (!ult && ancora && ancora.tagName === "SECTION" && ancora !== secoes[0]) { var pv = $(".vs", ancora); lidas = pv ? acumulado[pv._i] : 0; }
+    var pct = Math.round(100 * lidas / totalPal);
+    $("#prog").style.width = pct + "%";
+    $("#rod-dir").textContent = s === secoes[0] ? "" : pct + "%";
+
+    var esq = "";
+    if (s !== secoes[0]) {
+      var i0 = ancora && ancora._sec ? ancora._i : ($(".vs", s) || VS[0])._i;
+      var ultSec = $$(".vs", s).pop();
+      var modo = rodModo % 4;
+      if (!modoPag() && modo === 2) modo = 3;
+      if (modo === 0) esq = minutos(acumulado[ultSec._i] + ultSec._pal - acumulado[i0]) + " restantes " + J.no;
+      else if (modo === 1) esq = minutos(totalPal - acumulado[i0]) + " restantes no livro";
+      else if (modo === 2) esq = "Página " + (pagina + 1) + " de " + paginas + " " + J.no;
+      else esq = "Posição " + (i0 + 1) + " de " + N;
+    }
+    $("#rod-esq").textContent = esq;
+
+    var faixaCtl = $("#ctl-faixa");
+    if (D.activeElement !== faixaCtl) faixaCtl.value = ancora && ancora._sec ? ancora._i : 0;
+    $("#ctl-ref").textContent = ancora && ancora._sec ? ref(ancora) : (s === secoes[0] ? "Capa" : titulo);
+    $("#ctl-pct").textContent = pct + "% lido";
+    var voltar = $("#ctl-voltar");
+    if (historico.length) {
+      var h = D.getElementById(historico[historico.length - 1]);
+      voltar.hidden = false;
+      voltar.textContent = "Voltar a " + (h && h._sec ? ref(h) : (h && h.getAttribute("data-titulo")) || "capa");
+    } else voltar.hidden = true;
+
+    var marcado = vis.some(function (el) { return marcadores.indexOf(el.id) >= 0; });
+    $("#marcador-canto").classList.toggle("on", marcado);
+    $("#bt-marca").classList.toggle("ativo", marcado);
+
+    clearTimeout(tSalva);
+    tSalva = setTimeout(function () { if (leitura) grava("pos", leitura.id); }, 300);
+  }
+
+  /* ---------- histórico de saltos ---------- */
+  function salvaHistorico() {
+    if (!ancora) return;
+    if (historico[historico.length - 1] !== ancora.id) historico.push(ancora.id);
+    if (historico.length > 30) historico.shift();
+  }
+  function volta() {
+    var id = historico.pop();
+    var el = id && D.getElementById(id);
+    if (el) irPara(el); else atualiza();
+  }
+
+  /* ---------- menus ---------- */
+  function mostraMenu(sim) { D.body.classList.toggle("chrome", sim); }
+  function fechaPaineis() {
+    $$(".gaveta.on").forEach(function (g) { g.classList.remove("on"); });
+    $("#veu").classList.remove("on");
+    $("#aa").classList.remove("on");
+    escondePop();
+  }
+  function fechaTudo() { fechaPaineis(); mostraMenu(false); }
+  function abreGaveta(id) {
+    fechaPaineis();
+    mostraMenu(false);
+    $(id).classList.add("on");
+    $("#veu").classList.add("on");
+  }
+
+  /* ---------- toques, deslizes, roda e teclado ---------- */
+  var IGNORA = "#topo,#controle,.gaveta,#aa,#sel-pop,#rod-esq,#veu,button,a,input,label,sup.d";
+  var x0 = null, y0 = 0;
+  D.addEventListener("pointerdown", function (e) {
+    if (e.button || e.target.closest(IGNORA)) { x0 = null; return; }
+    x0 = e.clientX; y0 = e.clientY;
+  });
+  D.addEventListener("pointerup", function (e) {
+    if (x0 === null) return;
+    var dx = e.clientX - x0, dy = e.clientY - y0;
+    x0 = null;
+    if (temSelecao()) return;
+    if (aberto()) { fechaPaineis(); return; }
+    if (modoPag() && Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.4) { mostraMenu(false); if (dx < 0) proxima(); else anterior(); return; }
+    if (Math.abs(dx) > 8 || Math.abs(dy) > 8) return;
+    if (D.body.classList.contains("chrome") && e.pointerType !== "mouse") { mostraMenu(false); return; }
+    var w = innerWidth;
+    if (!modoPag()) { mostraMenu(true); return; }
+    if (e.clientX < w * 0.28) anterior();
+    else if (e.clientX > w * 0.62) proxima();
+    else mostraMenu(!D.body.classList.contains("chrome"));
+  });
+
+  /* Com mouse, a barra de cima e o controle de baixo aparecem quando o ponteiro chega perto da borda
+     de cima ou de baixo, e somem sozinhos depois de um tempo parado longe deles. */
+  var tMenu = 0;
+  function agendaFecha(ms) {
+    clearTimeout(tMenu);
+    tMenu = setTimeout(function () {
+      if (aberto() || D.activeElement === $("#ctl-faixa") || $("#topo:hover, #controle:hover")) { agendaFecha(1500); return; }
+      mostraMenu(false);
+    }, ms || 2200);
+  }
+  D.addEventListener("pointermove", function (e) {
+    if (e.pointerType !== "mouse" || aberto()) return;
+    var perto = e.clientY < 90 || e.clientY > innerHeight - 120;
+    if (perto) { mostraMenu(true); agendaFecha(); }
+  });
+  D.addEventListener("pointercancel", function () { x0 = null; });
+
+  var rUlt = 0, rBloq = false, rAc = 0;
+  addEventListener("wheel", function (e) {
+    if (!modoPag() || e.ctrlKey || e.target.closest(".gaveta,#aa")) return;
+    e.preventDefault();
+    var t = Date.now();
+    if (t - rUlt > 220) { rBloq = false; rAc = 0; }
+    rUlt = t;
+    if (rBloq) return;
+    rAc += Math.abs(e.deltaY) >= Math.abs(e.deltaX) ? e.deltaY : e.deltaX;
+    if (Math.abs(rAc) >= 30) { rBloq = true; escondePop(); if (rAc > 0) proxima(); else anterior(); }
+  }, { passive: false });
+
+  D.addEventListener("keydown", function (e) {
+    if (e.target.matches && e.target.matches("input[type=search]")) { if (e.key === "Escape") fechaTudo(); return; }
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    var k = e.key, pag = modoPag();
+    if (k === "Escape") { fechaTudo(); return; }
+    if (aberto() && k !== "/") return;
+    var faz = true;
+    if (k === "ArrowRight" || k === "PageDown" || (pag && k === "ArrowDown")) proxima();
+    else if (k === "ArrowLeft" || k === "PageUp" || (pag && k === "ArrowUp")) anterior();
+    else if (k === " ") { if (e.shiftKey) anterior(); else proxima(); }
+    else if (!pag && k === "ArrowDown") leitor.scrollBy({ top: 70 });
+    else if (!pag && k === "ArrowUp") leitor.scrollBy({ top: -70 });
+    else if (k === "Home") irPara(secaoAtual());
+    else if (k === "End") { var vs = $$(".vs", secaoAtual()); irPara(vs[vs.length - 1]); }
+    else if (k === "/") abreBusca();
+    else if (k === "t" || k === "T") abreSumario("sumario");
+    else if (k === "b" || k === "B") alternaMarcador();
+    else if (k === "a" || k === "A") abreAa();
+    else faz = false;
+    if (faz) e.preventDefault();
+  });
+
+  var rolagemPendente = false;
+  leitor.addEventListener("scroll", function () {
+    if (modoPag() || rolagemPendente) return;
+    rolagemPendente = true;
+    requestAnimationFrame(function () { rolagemPendente = false; atualiza(); leitura = ancora; escondePop(); });
+  });
+
+  /* ---------- barra superior e controle ---------- */
+  $("#bt-sumario").addEventListener("click", function () { abreSumario("sumario"); });
+  $("#bt-busca").addEventListener("click", abreBusca);
+  $("#bt-aa").addEventListener("click", function (e) { e.stopPropagation(); if ($("#aa").classList.contains("on")) fechaPaineis(); else abreAa(); });
+  $("#bt-marca").addEventListener("click", alternaMarcador);
+  $("#veu").addEventListener("click", fechaPaineis);
+  $$(".gaveta .fecha").forEach(function (b) { b.addEventListener("click", fechaPaineis); });
+  $("#comecar").addEventListener("click", function () { irPara(secoes[1]); });
+  $("#rod-esq").addEventListener("click", function () { rodModo = (rodModo + 1) % 4; if (!modoPag() && rodModo === 2) rodModo = 3; grava("rodape", rodModo); atualiza(); });
+  var faixaCtl = $("#ctl-faixa");
+  faixaCtl.addEventListener("input", function () { $("#ctl-ref").textContent = ref(VS[+faixaCtl.value]); });
+  faixaCtl.addEventListener("change", function () { salvaHistorico(); irPara(VS[+faixaCtl.value]); faixaCtl.blur(); });
+  $("#ctl-ant").addEventListener("click", capituloAnterior);
+  $("#ctl-prox").addEventListener("click", proximoCapitulo);
+  $("#ctl-voltar").addEventListener("click", volta);
+
+  /* ---------- sumário, marcadores e destaques ---------- */
+  function esc(t) { return t.replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function trecho(t, n) { t = t.replace(/\s+/g, " ").trim(); return t.length > n ? t.slice(0, n).replace(/\s+\S*$/, "") + "…" : t; }
+  var abaAtual = "sumario";
+  function abreSumario(aba) {
+    abaAtual = aba || abaAtual;
+    $$("#gaveta-sumario .abas button").forEach(function (b) { b.setAttribute("aria-selected", String(b.dataset.aba === abaAtual)); });
+    var ul = $("#lista-sumario"), html = "";
+    if (abaAtual === "sumario") {
+      var atual = secaoAtual();
+      secoes.slice(1).forEach(function (s) {
+        var pv = $(".vs", s);
+        html += '<li' + (s === atual ? ' class="atual"' : "") + '><button type="button" data-ir="' + s.id + '"><span class="ref">' + esc(s.getAttribute("data-titulo")) + '</span><span class="trecho">' + esc(trecho(pv ? pv._texto : "", 110)) + "</span></button></li>";
+      });
+    } else {
+      var lista = (abaAtual === "marcadores" ? marcadores : destaques).map(function (id) { return D.getElementById(id); }).filter(Boolean);
+      lista.sort(function (a, b) { return a._i - b._i; });
+      lista.forEach(function (el) {
+        html += '<li><button type="button" data-ir="' + el.id + '"><span class="ref">' + esc(ref(el)) + '</span><span class="trecho">' + esc(trecho(el._texto, 140)) + '</span></button><button type="button" class="tira" data-tira="' + el.id + '" aria-label="Remover">×</button></li>';
+      });
+      if (!lista.length) html = '<li class="vazio">' + (abaAtual === "marcadores"
+        ? "Nenhum marcador ainda. Toque no centro da página e use o ícone de marcador no alto, ou a tecla B."
+        : "Nenhum destaque ainda. Selecione um trecho do texto e escolha Destacar.") + "</li>";
+    }
+    ul.innerHTML = html;
+    if (!$("#gaveta-sumario").classList.contains("on")) abreGaveta("#gaveta-sumario");
+    var a = $("li.atual", ul);
+    if (a) a.scrollIntoView({ block: "center" });
+  }
+  $$("#gaveta-sumario .abas button").forEach(function (b) { b.addEventListener("click", function () { abreSumario(b.dataset.aba); }); });
+  function cliqueLista(e) {
+    var tira = e.target.closest("[data-tira]");
+    if (tira) {
+      var id = tira.dataset.tira;
+      if (abaAtual === "marcadores") { marcadores = marcadores.filter(function (x) { return x !== id; }); grava("marcadores", marcadores); }
+      else { destaques = destaques.filter(function (x) { return x !== id; }); grava("destaques", destaques); pintaDestaques(); }
+      abreSumario(abaAtual);
+      atualiza();
+      return;
+    }
+    var b = e.target.closest("[data-ir]");
+    if (!b) return;
+    var el = D.getElementById(b.dataset.ir);
+    salvaHistorico();
+    fechaTudo();
+    irPara(el);
+    if (el.classList.contains("vs")) pisca(el);
+  }
+  $("#lista-sumario").addEventListener("click", cliqueLista);
+  $("#lista-busca").addEventListener("click", cliqueLista);
+
+  function alternaMarcador() {
+    var vis = versosNaPagina();
+    var ja = vis.filter(function (el) { return marcadores.indexOf(el.id) >= 0; }).map(function (el) { return el.id; });
+    if (ja.length) {
+      marcadores = marcadores.filter(function (x) { return ja.indexOf(x) < 0; });
+      aviso("Marcador removido");
+    } else if (ancora && ancora._sec) {
+      marcadores.push(ancora.id);
+      aviso("Marcador em " + ref(ancora));
+    } else return;
+    grava("marcadores", marcadores);
+    atualiza();
+  }
+  function pintaDestaques() { VS.forEach(function (el) { el.classList.toggle("destaque", destaques.indexOf(el.id) >= 0); }); }
+  function pisca(el) { el.classList.remove("piscar"); void el.offsetWidth; el.classList.add("piscar"); }
+
+  /* ---------- busca ---------- */
+  var indice = null;
+  function normaliza(t) {
+    var s = "", mapaPos = [];
+    for (var i = 0; i < t.length; i++) {
+      var n = t[i].normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+      for (var j = 0; j < n.length; j++) { s += n[j]; mapaPos.push(i); }
+    }
+    return { s: s, m: mapaPos };
+  }
+  function abreBusca(termo) {
+    abreGaveta("#gaveta-busca");
+    var c = $("#busca-campo");
+    if (typeof termo === "string") { c.value = termo; busca(); }
+    setTimeout(function () { c.focus(); c.select(); }, 60);
+  }
+  var tBusca = 0;
+  $("#busca-campo").addEventListener("input", function () { clearTimeout(tBusca); tBusca = setTimeout(busca, 180); });
+  function busca() {
+    var q = $("#busca-campo").value.trim(), ul = $("#lista-busca"), info = $("#busca-info");
+    if (q.length < 2) { ul.innerHTML = ""; info.textContent = q ? "Digite ao menos duas letras." : ""; return; }
+    if (!indice) indice = VS.map(function (el) { var n = normaliza(el._texto); return { el: el, t: el._texto, s: n.s, m: n.m }; });
+    var nq = normaliza(q).s, html = "", total = 0, ocorr = 0;
+    indice.forEach(function (it) {
+      var p = it.s.indexOf(nq);
+      if (p < 0) return;
+      total++;
+      for (var k = p; k >= 0; k = it.s.indexOf(nq, k + nq.length)) ocorr++;
+      if (total > 300) return;
+      var a = it.m[p], b = it.m[p + nq.length - 1] + 1;
+      var ini = Math.max(0, a - 55), fim = Math.min(it.t.length, b + 70);
+      var antes = it.t.slice(ini, a), depois = it.t.slice(b, fim);
+      if (ini > 0) antes = "…" + antes.replace(/^\S*\s/, "");
+      if (fim < it.t.length) depois = depois.replace(/\s\S*$/, "") + "…";
+      html += '<li><button type="button" data-ir="' + it.el.id + '"><span class="ref">' + esc(ref(it.el)) + '</span><span class="trecho">' + esc(antes) + "<mark>" + esc(it.t.slice(a, b)) + "</mark>" + esc(depois) + "</span></button></li>";
+    });
+    ul.innerHTML = html;
+    info.textContent = total ? ocorr + (ocorr === 1 ? " ocorrência" : " ocorrências") + " em " + total + (total === 1 ? " versículo" : " versículos") + (total > 300 ? " (mostrando 300)" : "") : "Nenhum resultado.";
+  }
+
+  /* ---------- seleção: destacar, copiar, buscar, ver no estudo ---------- */
+  var pop = $("#sel-pop"), selAtual = null;
+  function temSelecao() { var s = getSelection(); return s && !s.isCollapsed && s.toString().trim().length > 0; }
+  function versoDe(n) { var e = n && (n.nodeType === 1 ? n : n.parentElement); return e ? e.closest(".vs") : null; }
+  function escondePop() { pop.classList.remove("on"); selAtual = null; }
+  var tSel = 0;
+  D.addEventListener("selectionchange", function () { clearTimeout(tSel); tSel = setTimeout(avaliaSelecao, 160); });
+  function avaliaSelecao() {
+    if (!temSelecao()) { escondePop(); return; }
+    var s = getSelection(), r = s.getRangeAt(0);
+    if (!fluxo.contains(r.commonAncestorContainer)) { escondePop(); return; }
+    var a = versoDe(r.startContainer) || versoDe(r.endContainer), b = versoDe(r.endContainer) || a;
+    if (!a) { escondePop(); return; }
+    var lista = VS.slice(Math.min(a._i, b._i), Math.max(a._i, b._i) + 1);
+    selAtual = { versos: lista, texto: s.toString().replace(/\s+/g, " ").trim() };
+    var todos = lista.every(function (el) { return destaques.indexOf(el.id) >= 0; });
+    $('[data-a="destacar"]', pop).textContent = todos ? "Remover destaque" : "Destacar";
+    $('[data-a="buscar"]', pop).hidden = selAtual.texto.length > 40;
+    pop.classList.add("on");
+    var rc = r.getBoundingClientRect(), pw = pop.offsetWidth, ph = pop.offsetHeight;
+    var top = rc.top - ph - 10;
+    if (top < 8) top = rc.bottom + 10;
+    pop.style.top = Math.min(top, innerHeight - ph - 8) + "px";
+    pop.style.left = Math.max(8, Math.min(innerWidth - pw - 8, rc.left + rc.width / 2 - pw / 2)) + "px";
+  }
+  ["pointerdown", "mousedown"].forEach(function (t) { pop.addEventListener(t, function (e) { e.preventDefault(); }); });
+  pop.addEventListener("click", function (e) {
+    var b = e.target.closest("button");
+    if (!b || !selAtual) return;
+    var a = b.dataset.a, vs = selAtual.versos, texto = selAtual.texto;
+    var r = vs.length > 1 ? refLonga(vs[0]) + "–" + cauda(ref(vs[vs.length - 1])) : refLonga(vs[0]);
+    if (vs.length > 1 && vs[0]._sec !== vs[vs.length - 1]._sec) r = refLonga(vs[0]) + " a " + ref(vs[vs.length - 1]);
+    if (a === "destacar") {
+      var todos = vs.every(function (el) { return destaques.indexOf(el.id) >= 0; });
+      vs.forEach(function (el) {
+        var i = destaques.indexOf(el.id);
+        if (todos && i >= 0) destaques.splice(i, 1);
+        if (!todos && i < 0) destaques.push(el.id);
+      });
+      grava("destaques", destaques);
+      pintaDestaques();
+      aviso(todos ? "Destaque removido" : "Destaque salvo");
+    } else if (a === "copiar") {
+      copia("“" + texto + "” (" + r + ")");
+    } else if (a === "buscar") {
+      getSelection().removeAllRanges();
+      escondePop();
+      abreBusca(texto);
+      return;
+    } else if (a === "estudo") {
+      window.open(J.estudo + "#" + (vs[0].getAttribute("data-e") || vs[0].id), "_blank");
+    }
+    getSelection().removeAllRanges();
+    escondePop();
+  });
+  function copia(t) {
+    function reserva() {
+      var ta = D.createElement("textarea");
+      ta.value = t; ta.style.position = "fixed"; ta.style.opacity = "0";
+      D.body.appendChild(ta); ta.select();
+      try { D.execCommand("copy"); aviso("Copiado com a referência"); } catch (e) { aviso("Não foi possível copiar"); }
+      ta.remove();
+    }
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(t).then(function () { aviso("Copiado com a referência"); }, reserva);
+    else reserva();
+  }
+  var tAviso = 0;
+  function aviso(t) {
+    var a = $("#aviso");
+    a.textContent = t;
+    a.classList.add("on");
+    clearTimeout(tAviso);
+    tAviso = setTimeout(function () { a.classList.remove("on"); }, 1700);
+  }
+
+  /* ---------- painel Aa ---------- */
+  function tamAtual() { return prefs.tam == null ? J.tamPadrao() : prefs.tam; }
+  function marcaAa() {
+    $$("#aa .op").forEach(function (g) {
+      var v = g.dataset.p === "n" ? prefs.n : prefs[g.dataset.p];
+      $$("button", g).forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.v === v)); });
+    });
+    $$("#aa .chk input").forEach(function (c) { c.checked = prefs[c.dataset.p] === "sim"; });
+    var t = tamAtual(), html = "";
+    J.TAMS.forEach(function (px, i) { html += '<i class="' + (i <= t ? "on" : "") + '" data-i="' + i + '" title="' + px + ' px"></i>'; });
+    $("#pontos").innerHTML = html;
+    $("#op-n").hidden = innerWidth < 900 || prefs.modo === "rolagem";
+  }
+  function muda(k, v) {
+    var alvo = leitura;
+    prefs[k] = v;
+    grava("prefs", prefs);
+    J.aplica(prefs);
+    marcaAa();
+    refaz(alvo);
+  }
+  function abreAa() { fechaPaineis(); mostraMenu(true); marcaAa(); $("#aa").classList.add("on"); }
+  $$("#aa .op").forEach(function (g) {
+    g.addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) muda(g.dataset.p, b.dataset.v); });
+  });
+  $$("#aa .chk input").forEach(function (c) { c.addEventListener("change", function () { muda(c.dataset.p, c.checked ? "sim" : "nao"); }); });
+  $$("#aa .tam > button").forEach(function (b) {
+    b.addEventListener("click", function () { muda("tam", Math.max(0, Math.min(J.TAMS.length - 1, tamAtual() + Number(b.dataset.t)))); });
+  });
+  $("#pontos").addEventListener("click", function (e) { var i = e.target.closest("i"); if (i) muda("tam", Number(i.dataset.i)); });
+  $("#restaurar").addEventListener("click", function () {
+    for (var k in J.PADRAO) prefs[k] = J.PADRAO[k];
+    muda("tam", null);
+  });
+  D.addEventListener("pointerdown", function (e) {
+    if ($("#aa").classList.contains("on") && !e.target.closest("#aa,#bt-aa")) { $("#aa").classList.remove("on"); }
+  }, true);
+  if (window.matchMedia) {
+    var mq = matchMedia("(prefers-color-scheme: dark)");
+    if (mq.addEventListener) mq.addEventListener("change", function () { if (prefs.tema === "sistema") atualiza(); });
+  }
+
+  /* ---------- tamanho da janela ---------- */
+  var tRes = 0, largura = innerWidth, altura = innerHeight;
+  addEventListener("resize", function () {
+    clearTimeout(tRes);
+    tRes = setTimeout(function () {
+      if (innerWidth === largura && innerHeight === altura) return;
+      largura = innerWidth; altura = innerHeight;
+      var alvo = leitura;
+      J.aplica(prefs);
+      marcaAa();
+      refaz(alvo);
+    }, 140);
+  });
+
+  /* ---------- início ---------- */
+  pintaDestaques();
+  var hash = decodeURIComponent((location.hash || "").slice(1));
+  var inicial = (hash && D.getElementById(hash)) || D.getElementById(ler("pos", "") || "capa") || secoes[0];
+  if (inicial.tagName !== "SECTION" && !inicial.classList.contains("vs")) inicial = inicial.closest("section") || secoes[0];
+  refaz(inicial);
+  /* ao abrir, mostra a barra por alguns segundos para o leitor saber onde ficam as opções */
+  mostraMenu(true);
+  agendaFecha(3500);
+  if (D.fonts && D.fonts.ready) D.fonts.ready.then(function () { refaz(leitura); });
+})();
+</script>
+</body>
+</html>

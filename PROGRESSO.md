@@ -466,4 +466,5 @@ Escopo A+B+C+D decidido por Walber (F49). [Plano da revisão](PLANO-REVISAO-JUBI
 - Leitor independente: 18 propostas, todas conferidas e aplicadas (_trabalho/revisao/).
 - Glossário: os vinte chefes dos irin, Yared, Chermon, quatro anjos e catorze termos. REVISAO-PENDENTE: sete dúvidas novas (4Q201-ii-08 a 4Q201-vi-14).
 - Notas de variante com 4Q202 e 4Q204 (etapa 8, 10/12/2026): treze diferenças e vinte e quatro restaurações confirmadas, só em nota; texto sem mudança (_trabalho/4q201-variantes-4q202-4q204.md).
-- Faltam no plano: tabela de nomes, leitor do livro e estante (etapa 9), balanço e lições (etapa 10) e a aprovação de Walber.
+- Leitor do livro e estante (etapa 9, 10/12/2026): 4q201-leitura.html (estudo) e 4q201-leitura-fluida.html (leitura corrida), tabela de nomes em ferramentas/leitura-fluida/nomes/4q201.tsv.
+- Faltam no plano: balanço e lições (etapa 10) e a aprovação de Walber.

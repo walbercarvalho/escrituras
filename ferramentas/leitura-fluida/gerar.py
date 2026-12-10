@@ -40,6 +40,7 @@ ROMANOS = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100}
 
 
 def romano(t):
+    t = t.upper()
     n = 0
     for a, b in zip(t, t[1:] + " "):
         v = ROMANOS[a]

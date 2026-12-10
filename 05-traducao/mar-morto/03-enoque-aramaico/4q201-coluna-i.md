@@ -6,7 +6,7 @@
 - Conferência do conservado: J. T. Milik, The Books of Enoch, 1976, transcrição diplomática p. 340 / PDF 355.
 - Fonte: 01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf.
 - Data: 10/12/2026.
-- Estado: rascunho. Primeira unidade do livro: aguarda a revisão de estilo de Walber.
+- Estado: rascunho conferido; estilo aprovado por Walber (F86); dúvidas [?] e aprovação filológica pendentes.
 - Unidade: coluna i do rolo, 8 linhas com palavras e um intervalo de lacuna (9-15). O rolo começa no meio da altura: a parte de cima da coluna ficou em branco (Milik p. 143 / PDF 158).
 - Convenções: aramaico acima do português; [...] lacuna; [palavras] restauração da edição ou palavra acrescentada; [?] dúvida; vacat, espaço em branco. Palavra com a maior parte restaurada vai inteira entre colchetes.
 - Análise anterior à tradução, consultas e conferência: [_trabalho](_trabalho/).

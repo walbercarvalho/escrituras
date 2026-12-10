@@ -1001,3 +1001,15 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Texto português: nenhuma mudança. Notas novas: i N11, ii N11, iii N10, iv N10, v N4, vi N4; remissões em ii N5, iii N5, iii N7, iv N4, iv N5. Glossário: evidência dos paralelos em Ziqiel, Asael, Chermoni, Setawel, Yehadiel e Sariel. REVISAO-PENDENTE: nada novo nem fechado.
 - Registro: 05-traducao/mar-morto/03-enoque-aramaico/_trabalho/4q201-variantes-4q202-4q204.md.
 - Pendente no plano: etapa 9 (tabela de nomes, leitor do livro e estante), etapa 10 (balanço e lições) e a aprovação de Walber.
+
+## 10/12/2026: 1 Enoque aramaico, 4Q201, leitor do livro e estante (etapa 9)
+
+- Pedido de Walber: seguir para a etapa 9 do plano (F45: o leitor vale para todos os livros).
+- Tabela de nomes: ferramentas/leitura-fluida/nomes/4q201.tsv, 30 formas tiradas do glossário. Forma portuguesa corrente onde ela existe (Enoque, Jarede, Hermom, Semiaza, Miguel, Gabriel, o Santo, os céus, vigilantes); os vinte chefes ficam na forma do texto.
+- Ficha do livro em livros.json (formato rolo, unidade coluna). Ajuste no gerador: o número romano das colunas agora aceita minúsculas (i a vi); os leitores dos outros três livros saíram idênticos.
+- Versão de estudo: ferramentas/gerar-html-4q201.py, feito a partir do gerador de 1QapGen, gera 4q201-leitura.html com o aramaico acima do português, as notas por coluna e links para a leitura corrida e para o registro de variantes. Seis colunas, 78 registros de linha, 50 notas, 6 marcas [?] no texto.
+- Leitor: 4q201-leitura-fluida.html; 42 trocas de nome, 39 com o original entre parênteses na primeira vez da coluna. Estante: quarto livro.
+- Conferência no navegador do app: as seis colunas abrem, os nomes saem na forma corrente com o original na primeira vez (Enoque (Chanokh, חנך); Hermom (Chermon, חרמון); os céus (shamayin, שמיה)), as restaurações em cinza e o vacat de v,4 abre parágrafo. A versão de estudo mostra 78 linhas e 50 notas.
+- Coluna i: estado atualizado para rascunho conferido com estilo aprovado (F86); antes dizia que aguardava a revisão de estilo.
+- CATALOGO.md: atualização de 1 Enoque aramaico com os links.
+- Pendente no plano: etapa 10 (balanço e lições) e a aprovação de Walber.
