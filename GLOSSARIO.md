@@ -1220,9 +1220,9 @@ Formas fixadas ou corrigidas na releitura dos capítulos 1 a 5 contra o impresso
 - ዘውእቱ explicativo: que é (4:27).
 - ተጽሕፈ: foi escrito (4:5, 4:30), como no resto do livro.
 - አርኰሰ: tornar impuro, e ገመነ: contaminar, também no capítulo 2 (2:25-27), onde as duas estavam como profanar.
-- ኀደገ em 3:7 (deixa seu pai e sua mãe): deixar, exceção à regra de abandonar com objeto pessoa, porque não há desamparo nem censura. Aguarda confirmação de Walber.
+- ኀደገ em 3:7 (deixa seu pai e sua mãe): deixar, exceção à regra de abandonar com objeto pessoa, porque não há desamparo nem censura. Confirmado por Walber em 10/12/2026 (F77).
 
-Pontos levantados e não decididos, para Walber: ካልእ como próximo (4:5) ou companheiro (glossário); ኰነነ como dominar em 1:19-20 e 12:29 (corrigido na revisão de 6-15: 12:20 tem ይሴለጡ e 19:28 tem ይመብሉ, de መበለ, outras raízes); ነገር como palavra ou relato e ነገረ como contar ou relatar; እዙዝ e ሥሩዕ ambos ordenado em 5:19; estacte [?] no livro todo; profanar ainda em 50.
+Pontos levantados, decididos por Walber ou resolvidos na triagem em 10/12/2026 (F67 a F82; ver a seção final): ካልእ como próximo (4:5) ou companheiro (glossário); ኰነነ como dominar em 1:19-20 e 12:29 (corrigido na revisão de 6-15: 12:20 tem ይሴለጡ e 19:28 tem ይመብሉ, de መበለ, outras raízes); ነገር como palavra ou relato e ነገረ como contar ou relatar; እዙዝ e ሥሩዕ ambos ordenado em 5:19; estacte [?] no livro todo; profanar ainda em 50.
 
 ## Jubileus: revisão dos lotes 6-10 e 11-15, 09/12/2026 (F49, frentes A e C)
 
@@ -1248,7 +1248,7 @@ Formas fixadas ou corrigidas na releitura dos capítulos 6 a 15 contra o impress
 
 Transcrição corrigida (F37): 6:18, recebido አማስኑ, impresso አማሰኑ (CSCO510 p.38/PDF55, linha 8, ampliação; lema do aparato አማሰኑ; Leslau māsana p.366/PDF418). O português não muda.
 
-Pontos levantados e não decididos, para Walber: ይክዑ no plural em 8:12 (derramam, sujeito incerto); ኢይክል, terceira pessoa, em 10:8 (não posso); ይትረፉ no plural em 10:9; o relativo እንተ sem par em 8:12 e 8:14; ቅሩብ ፡ ውስተ em 9:4.
+Pontos levantados, decididos por Walber ou resolvidos na triagem em 10/12/2026 (F67 a F82; ver a seção final): ይክዑ no plural em 8:12 (derramam, sujeito incerto); ኢይክል, terceira pessoa, em 10:8 (não posso); ይትረፉ no plural em 10:9; o relativo እንተ sem par em 8:12 e 8:14; ቅሩብ ፡ ውስተ em 9:4.
 
 ## Jubileus: revisão dos lotes 16-20 e 21-25, 09/12/2026 (F49, frentes A e C)
 
@@ -1270,7 +1270,7 @@ Formas fixadas ou corrigidas na releitura dos capítulos 16 a 25 contra o impres
 
 Transcrição corrigida (F37): 24:33, recebido ወተቈርዐ, impresso ወተቈርፀ (CSCO510 p.138/PDF155, linha 5, ampliação; lema do aparato com a mesma letra; Leslau p.444/PDF496). Erros tipográficos do impresso lidos na nota, com a letra mantida no ge’ez de trabalho: 16:28 እስወ (እስመ), 16:30 ወስተ (ውስተ), 17:1 ደስሐቅ (ይስሐቅ, lema do aparato).
 
-Pontos levantados e não decididos, para Walber: -ኒ depois de pronome (E tu, ou E tu também, 23:32; o livro varia); ሊቃናት (23:19) e አዕሩግ (23:16), ambos anciãos; ይትኌለቁ no plural com descendência em 19:22, como 8:12 e 10:9; verbos negados de primeira pessoa com ይ- em 25:4-10, como 10:8.
+Pontos levantados, decididos por Walber ou resolvidos na triagem em 10/12/2026 (F67 a F82; ver a seção final): -ኒ depois de pronome (E tu, ou E tu também, 23:32; o livro varia); ሊቃናት (23:19) e አዕሩግ (23:16), ambos anciãos; ይትኌለቁ no plural com descendência em 19:22, como 8:12 e 10:9; verbos negados de primeira pessoa com ይ- em 25:4-10, como 10:8.
 
 ## 1QapGen: revisão de 09/12/2026
 
@@ -1307,7 +1307,7 @@ Formas fixadas ou corrigidas na releitura dos capítulos 26 a 35 contra o impres
 
 Transcrição: 26:22, o impresso tem ወዐዛ na linha 6 e o lema do aparato tem መዐዛ (CSCO510 p.146/PDF163); a forma recebida fica (F37), e o sentido não muda.
 
-Pontos levantados e não decididos, para Walber: -ኒ depois de pronome também em 27:6 (ወእመኒ), 30:11, 35:15 e 35:17; ይኩን jussivo traduzido por será em 26:28 e 26:33; 32:18 አልህቀከ, talvez ሀ no impresso (perfeito), também em 15:4, 15:8 e 15:20; ሕዝብ singular com verbo plural em 31:17-18.
+Pontos levantados, decididos por Walber ou resolvidos na triagem em 10/12/2026 (F67 a F82; ver a seção final): -ኒ depois de pronome também em 27:6 (ወእመኒ), 30:11, 35:15 e 35:17; ይኩን jussivo traduzido por será em 26:28 e 26:33; 32:18 አልህቀከ, talvez ሀ no impresso (perfeito), também em 15:4, 15:8 e 15:20; ሕዝብ singular com verbo plural em 31:17-18.
 
 ## 1QapGen: revisão de 09/12/2026, lote V-VI-VII
 
@@ -1340,7 +1340,7 @@ Formas fixadas ou corrigidas na releitura dos capítulos 36 a 40 contra o impres
 - እስመ: pois[?], 39:18 (era embora[?]); o Leslau só dá sentidos causais e explicativos (ʾəsma p.43/PDF95); quando e embora ficam na nota.
 - ዘያስተርኢ: os mandamentos que aparecem[?], 36:20, sem o [lhe]; o Leslau registra a locução zayāstarʾi, visible (raʾya p.459/PDF511). A marca de 36:20 passou de geração para dividiu (ፈለጠ, instável no aparato).
 
-Pontos levantados e não decididos, para Walber: numeral composto com ወ (ዐሠርቱ ፡ ወሰብዐቱ): o livro tem dez e sete em 3:17 e 5:31 e dezessete, doze e dezoito em 30:2, 38, 39:2 e 40:12; ክረምት como anos em 40:11-12 e invernos em 13:12 e 22:7; -ኒ depois de pronome em 36:6 (አነኒ); 37:23 ይሠረዉ, ativo plural, traduzido sejam extirpados; 37:12 o subjuntivo ይምርሖሙ vertido por gerúndio; 37:3 ele e 38:1 nós, pronomes sem par no ge’ez e sem colchetes; 37:21 ወከመ ፡ ኢ depois de negação (e para não).
+Pontos levantados, decididos por Walber ou resolvidos na triagem em 10/12/2026 (F67 a F82; ver a seção final): numeral composto com ወ (ዐሠርቱ ፡ ወሰብዐቱ): o livro tem dez e sete em 3:17 e 5:31 e dezessete, doze e dezoito em 30:2, 38, 39:2 e 40:12; ክረምት como anos em 40:11-12 e invernos em 13:12 e 22:7; -ኒ depois de pronome em 36:6 (አነኒ); 37:23 ይሠረዉ, ativo plural, traduzido sejam extirpados; 37:12 o subjuntivo ይምርሖሙ vertido por gerúndio; 37:3 ele e 38:1 nós, pronomes sem par no ge’ez e sem colchetes; 37:21 ወከመ ፡ ኢ depois de negação (e para não).
 
 ## 1QapGen: revisão de 09/12/2026, lote X-XI-XII-XIII-XIV
 
@@ -1383,7 +1383,7 @@ Formas fixadas ou corrigidas na releitura dos capítulos 41 a 45 contra o impres
 - ውስተ: em, também em 43:7 (examinava nos objetos deles).
 - Objeto acrescentado sem sufixo no ge’ez: entre colchetes, 41:2 ([a] odiou), 41:23 ([o] achou), 41:24 (não [o] fez), 42:7 (não [o] souberam).
 
-Pontos levantados e não decididos, para Walber: ወይእዜኒ fica E agora, sem também, em 45:3 e no livro todo; -ሂ e -ኒ depois de pronome em 43:5 (ንሕነሂ, ወንሕነሂ) e 44:10 (ወይእቲኒ); -ኬ enfático de 44:5 (አነኬ) sem forma fixada (então em 42:10, mas em 48:10); እመቦ ፡ ከመ talvez em 42:11 e se acaso em 14:22 e 44:3; እምቅድመ ፡ ገጸ ፡ ዐባር diante da face da fome em 40:4 e por causa da fome em 45:8; ኀደገ afastará em 41:26 (a ira e o flagelo); o -ሃ de nome próprio (ያዕቆብሃ 45:2, ፋሬስሃ, ሴሎምሃ) sem par no português; ለነ depois de አቡነ em 43:11 e 43:13 sem par; 43:9 com que nos defenderemos, com sem colchetes; numeral composto com ወ (41:1, 42:1, 44 e 45).
+Pontos levantados, decididos por Walber ou resolvidos na triagem em 10/12/2026 (F67 a F82; ver a seção final): ወይእዜኒ fica E agora, sem também, em 45:3 e no livro todo; -ሂ e -ኒ depois de pronome em 43:5 (ንሕነሂ, ወንሕነሂ) e 44:10 (ወይእቲኒ); -ኬ enfático de 44:5 (አነኬ) sem forma fixada (então em 42:10, mas em 48:10); እመቦ ፡ ከመ talvez em 42:11 e se acaso em 14:22 e 44:3; እምቅድመ ፡ ገጸ ፡ ዐባር diante da face da fome em 40:4 e por causa da fome em 45:8; ኀደገ afastará em 41:26 (a ira e o flagelo); o -ሃ de nome próprio (ያዕቆብሃ 45:2, ፋሬስሃ, ሴሎምሃ) sem par no português; ለነ depois de አቡነ em 43:11 e 43:13 sem par; 43:9 com que nos defenderemos, com sem colchetes; numeral composto com ወ (41:1, 42:1, 44 e 45).
 
 ## 1QapGen: revisão de 09/12/2026, lote XIX-XX
 
@@ -1410,7 +1410,7 @@ Formas fixadas ou corrigidas na revisão dos capítulos 46 a 50 contra o impress
 - -ሰ: porém, também em 46:13 (ወእመ ፡ አኮሰ, e, se não, porém).
 - ወ que abre numeral: e, também em 46:3 (E dezessete anos); o ወ interno do numeral segue a convenção atual.
 
-Pontos levantados e não decididos, para Walber: os capítulos 47 a 50 não tiveram frente A (F49), e contar_e.py aponta "e" caído de verdade neles (48:4, três ወላዕለ com um e; 50:5, lista de quatro ወ com um e); 48:10, -ሰ e -ኬ de እከየሰኬ e ወፈውሰ vertido mas a cura, contra o e ..., porém fixado; 48:18, ተቀንዩ, que o editor dá como passivo (they were made to work) e o português dá serviram; 46:1, 46:7, 46:13 e 46:15, achados do leitor A sem troca (እኅዋሁ plural, ele sem colchetes, ሕዝበ com verbo plural, ላዕሌሆሙ só pelo pronome).
+Pontos levantados, decididos por Walber ou resolvidos na triagem em 10/12/2026 (F67 a F82; ver a seção final): os capítulos 47 a 50 não tiveram frente A (F49), e contar_e.py aponta "e" caído de verdade neles (48:4, três ወላዕለ com um e; 50:5, lista de quatro ወ com um e); 48:10, -ሰ e -ኬ de እከየሰኬ e ወፈውሰ vertido mas a cura, contra o e ..., porém fixado; 48:18, ተቀንዩ, que o editor dá como passivo (they were made to work) e o português dá serviram; 46:1, 46:7, 46:13 e 46:15, achados do leitor A sem troca (እኅዋሁ plural, ele sem colchetes, ሕዝበ com verbo plural, ላዕሌሆሙ só pelo pronome).
 
 ## 1QapGen: revisão de 09/12/2026, lote XXI-XXII
 
@@ -1435,7 +1435,7 @@ Releitura palavra por palavra contra o impresso CSCO510, pelo método F50, F51 e
 - ወእመሂ ... ወእመሂ: seja ... seja, 50:12, correlação disjuntiva, sem e, como ወእመኒ ou em 20:4, 30:7 e 50:8. As duas propostas de e seja foram recusadas.
 - ወ de lista, de apódose e ለ repetido: aplicados em 48:4, 48:5, 48:14, 48:16, 48:18, 49:6, 49:9, 49:17, 49:18, 50:5, 50:7, 50:9 e 50:10 (F51, L083).
 
-Pontos levantados e não decididos, para Walber: ወእመሂ e ወእመኒ disjuntivos sem e (50:8, 50:12); -ሂ e -ኒ depois de ዘ e de pronome (50:8, 50:12; ወአንተኒ 49:7 e 49:22, ወአንተሂ 49:15); ሕዝብ singular com verbo plural (48:14, 49:16); 48:18 ተቀንዩ; o -ኬ de 48:10; pronome sem colchetes em 47:4, 47:8 e 47:12; perfeito vertido por futuro do subjuntivo em lei (50:8 አንሥአ, 50:12 አሥገረ, já anotado em 49:17 e 49:19).
+Pontos levantados, decididos por Walber ou resolvidos na triagem em 10/12/2026 (F67 a F82; ver a seção final): ወእመሂ e ወእመኒ disjuntivos sem e (50:8, 50:12); -ሂ e -ኒ depois de ዘ e de pronome (50:8, 50:12; ወአንተኒ 49:7 e 49:22, ወአንተሂ 49:15); ሕዝብ singular com verbo plural (48:14, 49:16); 48:18 ተቀንዩ; o -ኬ de 48:10; pronome sem colchetes em 47:4, 47:8 e 47:12; perfeito vertido por futuro do subjuntivo em lei (50:8 አንሥአ, 50:12 አሥገረ, já anotado em 49:17 e 49:19).
 
 ## 1QapGen: fechamento da revisão em 10/12/2026
 
@@ -1462,7 +1462,7 @@ Dois revisores sem a conversa da revisão leram uma amostra de 50 unidades (uma 
 - Sufixo -ከ depois de ቅ final, escrito numa letra só: ያልህቀ (27:11), ያውድቀ (48:9); o pronome sai dos colchetes.
 - Pronome sujeito: entra sem colchetes quando o português precisa dele para dizer o gênero que o verbo ge’ez marca (28:11-22, e ele chamou); sai quando só repete a pessoa do verbo (2:20, eu).
 
-Pontos levantados: oito decididos por Walber em 10/12/2026 (F59 a F66, seção seguinte); continuam abertos 8:10, 10:7 e 42:13 (ver o relatório).
+Pontos levantados: oito decididos por Walber em 10/12/2026 (F59 a F66, seção seguinte); 8:10, 10:7 e 42:13 resolvidos em 10/12/2026 (F82, F71; seção final).
 
 ## Jubileus: oito pontos do revisor decididos por Walber, 10/12/2026 (F59 a F66)
 
@@ -1476,3 +1476,31 @@ Pontos levantados: oito decididos por Walber em 10/12/2026 (F59 a F66, seção s
 - 22:28: o que [está] em todo o meu coração e o que [está] na minha misericórdia; sai o [com] que o ge’ez não tem (F66).
 
 Registro das trocas: 05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/pontos/aplicadas.json.
+
+## Jubileus: pontos dos lotes decididos por Walber, 10/12/2026 (F67 a F82)
+
+- -ኒ e -ሂ depois de pronome pessoal: também, sempre (F67); ወይእዜኒ continua E agora, locução fixa; ወዘሂ, quem, não entra. Mudaram 1:7, 6:5, 6:32, 21:5, 22:10, 22:16, 22:19, 23:32, 24:3, 25:8, 30:11, 33:13, 35:15, 35:17, 43:5 e 44:10.
+- -ኬ enfático: pois (F68); mudaram 7:35, 42:10 e 44:5 (26:6 já tinha pois; 48:10 pela L095).
+- Números de 11 a 19: forma portuguesa; cardinal treze, dezessete; ordinal décimo terceiro, décimo sétimo, com [dia] quando o ge’ez não tem a palavra (F69). O e do ge’ez fica dentro da palavra portuguesa: exceção à F51, e falso positivo de contar_e.py. Mudaram 1:1, 3:17, 5:23, 5:26, 5:31, 6:29, 10:16, 10:21, 11:18, 17:15, 32:2, 32:4 e 32:33.
+- Pronome sujeito sem par no ge’ez: sai quando a frase fica clara; [ele] entre colchetes quando sem ele não se sabe quem age (F70); 244 trocas na varredura do livro (registro pron-propostas.json).
+- Número gramatical: o do ge’ez, nos verbos e nos nomes, com concordância pelo sentido quando o sujeito é coletivo (F71). Mudaram 6:11, 8:12, 10:9, 19:22, 31:17, 31:18, 32:26, 42:13, 46:1, 46:13, 48:14 e 49:16; ኵሉ sem nome (10:7, todos) fica pelo referente.
+- Perfeito em frase de lei: futuro do subjuntivo, com nota (F72); notas novas em 50:8 e 50:12.
+- ካልእ com possessivo: companheiro (F73); 4:5 deixou próximo. As recíprocas ficam um... o outro.
+- ክረምት: invernos, sempre (F74); 40:11 e 40:12 deixaram anos.
+- አዕሩግ: velhos (23:16); ሊቃናት: anciãos (23:19) (F75). Leslau ʾaraga p.37/PDF89; liq p.317/PDF369.
+- እመቦ ፡ ከመ: se acaso (F76); 42:11 deixou talvez, duas vezes.
+- ኀደገ em 3:7: deixa, exceção confirmada (F77).
+- ኀደገ em 41:26: e [ele] remitirá a ira e o flagelo (F78); remitir vale para falta e para pena.
+- አዘዘ: mandar; ሠርዐ: ordenar, ou estabelecer onde já estava (F79). 52 trocas em 50 unidades; as formas de ሠርዐ (34 unidades) ficaram ordenar. Dar ordens (22:25, 36:17) e as ordens (25:7) ficaram como perífrase.
+- ነገረ: contar, sempre; o nome ነገር fica palavra, coisa ou relato, pelo sentido (F80). Mudaram 1:4, 1:5, 4:18, 4:24, 26:3, 30:21, 31:1, 31:15, 35:5, 35:6, 36:3, 39:18, 40:12, 41:16 e 49:22.
+- ወእመሂ / ወእመኒ disjuntivo: ou, seja... seja, sem e; exceção à F51, com nota (F81).
+- አሐዱ nas datas: um (no ano um, a semana um); ቀዳሚ: primeiro (F82). Mudaram 4:27, 8:10, 13:8, 19:1 e 32:33.
+
+Resolvidos na triagem (05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/pontos-lotes/triagem.md):
+
+- Sem troca, conferidos: ኢይክል (10:8) e os negados de 25:4-10 são primeira pessoa (ኢ + እ- escreve-se ኢይ-); አልህቀከ em 15:4, 15:20 e 32:18 tem ህ no impresso, a mesma letra de ላህመ e ላህም nas mesmas páginas (CSCO510 p.87/PDF104, p.89/PDF106, p.178/PDF195, ampliação 14x a 16x); ይሠረዉ (31:17, 37:23) é passivo com o t assimilado, como ይጼዐን em 50:12; እንተ em 8:12 é preposição (pelo meio); ቅሩብ ፡ ውስተ (9:4); o -ሃ de nome próprio (45:2); ላዕሌሆሙ (46:15); ተቀንዩ (48:18), serviram, como o glossário.
+- Já resolvidos antes: ኰነነ (revisão de 6-15); profanar em 50 (nenhuma ocorrência); 47-50 sem frente A (F55); 48:10 (L095).
+- Por regra fechada (AGENTS, passo 5, e glossário): ይኩን jussivo, seja (26:28, 26:33); subjuntivos de 37:12; [com] em 43:9; ለነ, de nós, em 43:11 e 43:13; Amlak por Deus em 44:5 e 45:3; por causa da fome em 40:4, como 42:17 e 45:8.
+- Continua aberto: estacte [?] (3:27, 16:24, 42:20), pela F28.
+
+Registro das trocas: 05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/pontos-lotes/aplicadas.json.

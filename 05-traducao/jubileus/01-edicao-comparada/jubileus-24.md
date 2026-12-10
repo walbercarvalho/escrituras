@@ -27,7 +27,7 @@ E no ano um da quarta semana começou fome na terra, além da primeira fome que 
 
 ወአብሰለ ፡ ያዕቆብ ፡ ተብሲለ ፡ ብርስን ፡ ወመጽአ ፡ ዔሳው ፡ እምሐቅል ፡ ርኁብ ፡ ወይቤሎ ፡ ለያዕቆብ ፡ እኁሁ ፡ ሀበኒ ፡ እምዝ ፡ ተብሲል ፡ ዘስርናይ ። ወይቤሎ ፡ ያዕቆብ ፡ አግብእ ፡ ሊተ ፡ ልህቃኒከ ፡ ዘቅድመ ፡ ልደት ፡ ወአነኒ ፡ እሁበከ ፡ ኅብስተ ፡ ወእምዝሂ ፡ ተብሲል ።
 
-E Yaaqob cozinhou um cozido de lentilha, e Esaw veio do campo faminto e disse a Yaaqob, seu irmão: Dá-me deste cozido de trigo. E Yaaqob disse-lhe: Entrega-me a tua ancianidade, a do primeiro nascimento, e eu te darei pão e também deste cozido.
+E Yaaqob cozinhou um cozido de lentilha, e Esaw veio do campo faminto e disse a Yaaqob, seu irmão: Dá-me deste cozido de trigo. E Yaaqob disse-lhe: Entrega-me a tua ancianidade, a do primeiro nascimento, e eu também te darei pão e também deste cozido.
 
 [Nota J24-N03](#j24-n03)
 

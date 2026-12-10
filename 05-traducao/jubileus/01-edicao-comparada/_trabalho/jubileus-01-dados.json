@@ -19,10 +19,10 @@
     {
       "unidade": "1:1",
       "geez": "ወኮነ ፡ በቀዳሚ ፡ ዓመት ፡ በፀአቶሙ ፡ ለደቂቀ ፡ እስራኤል ፡ እምነ ፡ ግብጽ ፡ በወርኅ ፡ ሣልስ ፡ አመ ፡ ዐሡሩ ፡ ወሰዱሱ ፡ ለውእቱ ፡ ወርኅ ፡ ተናገሮ ፡ እግዚአብሔር ፡ ለሙሴ ፡ እንዘ ፡ ይብል ፡ ዕርግ ፡ ኀቤየ ፡ ውስተ ፡ ደብር ፡ ወእሁበከ ፡ ክልኤ ፡ ጽላተ ፡ እብን ፡ ዘሕግ ፡ ወዘትእዛዝ ፡ ዘመጠነ ፡ ጸሐፍኩ ፡ ታለብዎሙ ።",
-      "portugues": "E aconteceu, no primeiro ano da saída dos filhos de Esrael (Israel) de Gebts (Egito), no terceiro mês, no dia dezesseis daquele mês: Egziabher falou a Muse, dizendo: Sobe a mim, ao monte, e te darei duas tábuas de pedra da lei e do mandamento, tudo quanto escrevi, para que os instruas.",
+      "portugues": "E aconteceu, no primeiro ano da saída dos filhos de Esrael (Israel) de Gebts (Egito), no terceiro mês, no décimo sexto [dia] daquele mês: Egziabher falou a Muse, dizendo: Sobe a mim, ao monte, e te darei duas tábuas de pedra da lei e do mandamento, tudo quanto escrevi, para que os instruas.",
       "nota_id": "N02",
       "nota_titulo": "Data e título divino",
-      "nota": "O etíope diz primeiro ano, terceiro mês, dia dezesseis. Egziabher é o título que este texto emprega, não a escrita de YHWH. Leslau p.12/PDF64 e p.210/PDF262 registra o título e o associa a senhor/domínio; seu sentido de uso é Deus. O sentido literal aproximado Senhor da terra fica nesta nota, sem substituir a palavra contextual por etimologia. A forma simples Egziabher e a representação acadêmica do glossário são propostas de trabalho, sujeitas ao ajuste de estilo.",
+      "nota": "O etíope diz primeiro ano, terceiro mês, décimo sexto [dia] (F69). Egziabher é o título que este texto emprega, não a escrita de YHWH. Leslau p.12/PDF64 e p.210/PDF262 registra o título e o associa a senhor/domínio; seu sentido de uso é Deus. O sentido literal aproximado Senhor da terra fica nesta nota, sem substituir a palavra contextual por etimologia. A forma simples Egziabher e a representação acadêmica do glossário são propostas de trabalho, sujeitas ao ajuste de estilo.",
       "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
       "estado": "rascunho"
     },
@@ -49,7 +49,7 @@
     {
       "unidade": "1:4",
       "geez": "ወሀሎ ፡ ሙሴ ፡ ውስተ ፡ ደብር ፡ አርብዓ ፡ ዕለተ ፡ ወአርብዓ ፡ ሌሊተ ። ወአመሮ ፡ እግዚአብሔር ፡ ዘቀዳሚ ፡ ወዘኒ ፡ ይመጽእ ፡ ነገሮ ፡ ኩፋሌ ፡ ኵሉ ፡ መዋዕላት ። ወለሕግ ፡ ወለስምዕ ፡",
-      "portugues": "E Muse esteve no monte quarenta dias e quarenta noites. E Egziabher lhe fez conhecer o que [era] anterior e o que também virá; relatou-lhe a divisão de todos os tempos, e da lei e do testemunho [?].",
+      "portugues": "E Muse esteve no monte quarenta dias e quarenta noites. E Egziabher lhe fez conhecer o que [era] anterior e o que também virá; contou-lhe a divisão de todos os tempos, e da lei e do testemunho [?].",
       "nota_id": "N05",
       "nota_titulo": "Tempos, lei e testemunho",
       "nota": "A relação da cauda ወለሕግ ወለስምዕ com as divisões dos tempos é difícil. O português propõe e da lei e do testemunho, mantendo [?]. Revisão de 09/12/2026: o ge’ez tem ወ antes de cada termo, ወለሕግ ፡ ወለስምዕ, e o primeiro ወ tinha caído; foi reposto como e. O apoio, CSCO511 p.2/PDF39, lê ወ ... ወ como both ... and, tanto ... como, e remete ao Lexicon de Dillmann, col. 880, obra não aberta aqui. O sinal ። depois de መዋዕላት, CSCO510 p.2/PDF19, linha 2, separa a cauda da frase anterior; por isso a ligação continua duvidosa. Outra disposição possível separa as duas frases de revelação e relaciona a lei e o testemunho ao conteúdo dos tempos. Não se acrescentou uma terceira revelação nem se trocou a numeração. Leslau p.227/PDF279, ḥgg; p.501/PDF553, smʿ. CSCO511 p.2/PDF39 discute a construção; isso é apoio, não original português.",
@@ -59,7 +59,7 @@
     {
       "unidade": "1:5",
       "geez": "ወይቤሎ ፡ አንብር ፡ ልበከ ፡ ውስተ ፡ ኵሉ ፡ ነገር ፡ ዘአነ ፡ እነግረከ ፡ በዝንቱ ፡ ደብር ፡ ወጸሐፍ ፡ ውስተ ፡ መጽሐፍ ፡ ከመ ፡ ይርአዩ ፡ ትውልዶሙ ፡ ከመ ፡ ኢኀደግዎሙ ፡ በእንተ ፡ ኵሉ ፡ እኩይ ፡ ዘገብሩ ፡ ለአስሕቶ ፡ ሥርዓት ፡ ዘአነ ፡ እሠርዕ ፡ ማእከሌየ ፡ ወማእከሌከ ፡ ዮም ፡ ለትውልዶሙ ፡ በደብረ ፡ ሲና ።",
-      "portugues": "E lhe disse: Põe teu coração em toda palavra que eu te disser neste monte e escreve em um livro, para que suas gerações vejam que não os abandonei por causa de todo o mal que fizeram ao perverter a ordenação que eu estabeleço entre mim e entre ti hoje, para suas gerações, no monte Sina.",
+      "portugues": "E lhe disse: Põe teu coração em toda palavra que eu te contar neste monte e escreve em um livro, para que suas gerações vejam que não os abandonei por causa de todo o mal que fizeram ao perverter a ordenação que eu estabeleço entre mim e entre ti hoje, para suas gerações, no monte Sina.",
       "nota_id": "N06",
       "nota_titulo": "Vejam e a leitura hebraica",
       "nota": "Mantido ይርአዩ, vejam, do etíope. O primeiro rascunho propunha saibam pelo paralelo de 4Q216 I,13. A ampliação do hebraico, Study Edition p.458/PDF483, mostrou a sequência [... יד]עו דורותם כי לא עזבתים: as duas primeiras letras do verbo são restauração editorial. A proposta foi retirada do corpo, pois não há ganho de sentido que justifique substituir silenciosamente uma palavra etíope legível por uma reconstrução parcial. A alternativa [saibam] continua em nota para revisão, sem ser contada como verbo integralmente conservado no rolo. Consultado ידע, Klein p.255/PDF271. O hebraico de I,14-15 também preserva partes da fórmula entre mim e ti hoje. Ordenação traduz śərʿat; não foi automaticamente trocada por aliança. Perverter procura conservar o valor causativo de ለአስሕቶ, de sḥt, em vez de adotar a emenda intransitiva usada no inglês. Leslau p.494/PDF546; apoio CSCO511 p.2/PDF39.",
@@ -80,7 +80,7 @@
     {
       "unidade": "1:7",
       "geez": "ወአንተኒ ፡ ጸሐፍ ፡ ለከ ፡ ኵሎ ፡ ዘቃለ ፡ ዘአነ ፡ አየድዐከ ፡ ዮም ፡ እስመ ፡ አአምር ፡ ምረቶሙ ፡ ወክሳዶሙ ፡ ይቡሰ ፡ ዘእንበለ ፡ አብኦሙ ፡ ውስተ ፡ ምድር ፡ እንተ ፡ መሐልኩ ፡ ለአብርሃም ፡ ወለይስሐቅ ፡ ወለያዕቆብ ፡ እንዘ ፡ እብል ፡ ለዘርእክሙ ፡ እሁብ ፡ ምድረ ፡ እንተ ፡ ትውሕዝ ፡ ሐሊበ ፡ ወመዓረ ። ወይበልዑ ፡ ወይጸግቡ ፡",
-      "portugues": "E tu, escreve para ti toda a palavra que hoje te faço conhecer, pois conheço sua rebeldia e a dureza de seu pescoço, antes que eu os faça entrar na terra que jurei a Abreham (Abraão), a Yeshaq (Isaque) e a Yaaqob (Jacó), dizendo: À vossa descendência darei uma terra que mana leite e mel. E comerão e se saciarão,",
+      "portugues": "E tu também, escreve para ti toda a palavra que hoje te faço conhecer, pois conheço sua rebeldia e a dureza de seu pescoço, antes que eu os faça entrar na terra que jurei a Abreham (Abraão), a Yeshaq (Isaque) e a Yaaqob (Jacó), dizendo: À vossa descendência darei uma terra que mana leite e mel. E comerão e se saciarão,",
       "nota_id": "N08",
       "nota_titulo": "Pescoço, entrada e nomes",
       "nota": "O literal da imagem de obstinação é pescoço seco; Leslau p.296/PDF348 e p.626/PDF678 registra a expressão. Dureza do pescoço preserva a imagem com sentido compreensível. Corrigido antes que entrem para antes que eu os faça entrar: a forma causativa e seu objeto não devem desaparecer. Os nomes etíopes usados são Abreham, Yeshaq e Yaaqob; não se atribui ao Leslau uma etimologia desses nomes. A promessa mantém vossa, plural, e leite e mel. A frase comerão e se saciarão permanece no versículo 7.",
@@ -100,7 +100,7 @@
     {
       "unidade": "1:9",
       "geez": "እስመ ፡ ይረስዑ ፡ ኵሎ ፡ ትእዛዝየ ፡ ኵሎ ፡ ዘአነ ፡ እኤዝዞሙ ፡ ወየሐውሩ ፡ ድኅረ ፡ አሕዛብ ፡ ወድኅረ ፡ ርኵሶሙ ፡ ወድኅረ ፡ ኀሳሮሙ ፡ ወይትቀነዩ ፡ ለአማልክቲሆሙ ፡ ወይከውንዎሙ ፡ ማዕቀፈ ፡ ወለምንዳቤ ፡ ወለፃዕር ፡ ወለመሥገርት ፡",
-      "portugues": "pois esquecerão todos os meus mandamentos, tudo o que eu lhes ordeno, e andarão atrás das nações, atrás de sua impureza e atrás de sua desonra, e servirão a seus deuses, e lhes serão tropeço, e para aflição, e para sofrimento, e para armadilha.",
+      "portugues": "pois esquecerão todos os meus mandamentos, tudo o que eu lhes mando, e andarão atrás das nações, atrás de sua impureza e atrás de sua desonra, e servirão a seus deuses, e lhes serão tropeço, e para aflição, e para sofrimento, e para armadilha.",
       "nota_id": "N10",
       "nota_titulo": "Quatro consequências",
       "nota": "Mantidos tropeço, aflição, sofrimento e armadilha, sem reduzir a lista. Revisão de 09/12/2026: o primeiro termo, ማዕቀፈ, está no acusativo; os outros três têm ወለ, e para, que tinham caído no português e foram repostos. O aparato, CSCO510 p.3/PDF20, registra a falta do ወ de ወለምንዳቤ em oito manuscritos (35, 38, 39, 42, 44, 47, 48, 58), o que daria tropeço para aflição; o texto de trabalho tem o ወ. Revisão de 08/12/2026: o verbo ወይከውንዎሙ é plural, e lhes serão; o sujeito natural são os deuses da oração anterior. O suplemento [isso] do primeiro português supunha verbo singular e foi retirado. O aparato de CSCO510 p.3/PDF20 registra o singular ይከውኖሙ em um só manuscrito. Maʿqaf e formas de tropeço em Leslau p.67/PDF119. Não foi harmonizado com a lista de outra tradução bíblica.",
@@ -130,11 +130,11 @@
     {
       "unidade": "1:12",
       "geez": "ወእፌኑ ፡ ኀቤሆሙ ፡ ሰማዕተ ፡ ከመ ፡ አስምዕ ፡ ሎሙ ፡ ወኢይሰምዑ ፡ ወሰማዕተኒ ፡ ይቀትሉ ፡ ወለእለሂ ፡ የኀሥሡ ፡ ሕገ ፡ ይሰድድዎሙ ፡ ወኵሎ ፡ ያፀርዑ ፡ ወይዌጥኑ ፡ ለገቢረ ፡ እኩይ ፡ በቅድመ ፡ አዕይንትየ ፡",
-      "portugues": "E lhes enviarei testemunhas para que eu lhes dê testemunho; e não ouvirão. Matarão também as testemunhas e perseguirão também os que buscam a lei. Tudo abolirão e começarão a fazer o mal diante de meus olhos.",
+      "portugues": "E lhes enviarei testemunhas para que [eu] lhes dê testemunho; e não ouvirão. Matarão também as testemunhas e perseguirão também os que buscam a lei. Tudo abolirão e começarão a fazer o mal diante de meus olhos.",
       "geez_recebido": "ወእፌኑ ፡ ኀቤሆሙ ፡ ሰማዕተ ፡ ከመ ፡ አስምዕ ፡ ሎሙ ፡ ወኢይሰምዑ ፡ ወሰማዕተኒ ፡ ይቀትሉ ፡ ወለእለሂ ፡ የኀሥሡ ፡ ሕገ ፡ ይሰደድዎሙ ፡ ወኵሎ ፡ ያፀርዑ ፡ ወይዌጥኑ ፡ ለገቢረ ፡ እኩይ ፡ በቅድመ ፡ አዕይንትየ ፡",
       "nota_id": "N13",
       "nota_titulo": "Correção na transcrição e testemunhas",
-      "nota": "O impresso traz ያፀርዑ: CSCO510 p.3/PDF20, linha 14. A transcrição recebida estava certa. A retificação de 07/12 para ያፈርሱ, destruir, foi erro de leitura da imagem e está anulada. A forma é de ʾaḍrəʿa, fazer cessar, abolir, anular, revogar: Leslau p.152/PDF204, verbete aberto em imagem em 08/12/2026. Ficou tudo abolirão, sem acrescentar leis como objeto expresso. No mesmo verso a transcrição recebida trazia ይሰደድዎሙ; o impresso e o lema do aparato trazem ይሰድድዎሙ, sem mudança de sentido, e o texto exibido segue o impresso. O eu de para que eu lhes dê testemunho foi mantido; o paralelo hebraico 4Q216 II,12-14, Study Edition p.460/PDF485, conserva apenas parte da oração. Não se chamou de letra preservada aquilo que a edição reconstrói.",
+      "nota": "O impresso traz ያፀርዑ: CSCO510 p.3/PDF20, linha 14. A transcrição recebida estava certa. A retificação de 07/12 para ያፈርሱ, destruir, foi erro de leitura da imagem e está anulada. A forma é de ʾaḍrəʿa, fazer cessar, abolir, anular, revogar: Leslau p.152/PDF204, verbete aberto em imagem em 08/12/2026. Ficou tudo abolirão, sem acrescentar leis como objeto expresso. No mesmo verso a transcrição recebida trazia ይሰደድዎሙ; o impresso e o lema do aparato trazem ይሰድድዎሙ, sem mudança de sentido, e o texto exibido segue o impresso. O eu de para que [eu] lhes dê testemunho fica entre colchetes, porque o ge’ez não tem o pronome (F70); o paralelo hebraico 4Q216 II,12-14, Study Edition p.460/PDF485, conserva apenas parte da oração. Não se chamou de letra preservada aquilo que a edição reconstrói.",
       "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
       "estado": "rascunho"
     },
@@ -162,10 +162,10 @@
     {
       "unidade": "1:15",
       "geez": "ወእምዝ ፡ ይትመየጡ ፡ ኀቤየ ፡ እማእከለ ፡ አሕዛብ ፡ በኵሉ ፡ ልቦሙ ፡ ወበኵሉ ፡ ነፍሶሙ ፡ ወበኵሉ ፡ ኀይሎሙ ፡ ወአስተጋብኦሙ ፡ እማእከለ ፡ ኵሉ ፡ አሕዛብ ፡ ወየኀሥሡኒ ፡ ከመ ፡ እትራከቦሙ ፡ ሶበ ፡ ኀሠሡኒ ፡ በኵሉ ፡ ልቦሙ ፡ ወበኵሉ ፡ ነፍሶሙ ፡ ወእከሥት ፡ ሎሙ ፡ ብዙኀ ፡ ሰላመ ፡ በጽድቅ ፡",
-      "portugues": "E depois voltarão a mim do meio das nações, com todo o seu coração, com toda a sua alma e com toda a sua força. E os reunirei do meio de todas as nações, e me buscarão para que eu me encontre com eles, quando me buscarem com todo o seu coração e com toda a sua alma. E lhes revelarei muita paz em justiça,",
+      "portugues": "E depois voltarão a mim do meio das nações, com todo o seu coração, com toda a sua alma e com toda a sua força. E os reunirei do meio de todas as nações, e me buscarão para que me encontre com eles, quando me buscarem com todo o seu coração e com toda a sua alma. E lhes revelarei muita paz em justiça,",
       "nota_id": "N16",
       "nota_titulo": "Encontrar ou ser encontrado",
-      "nota": "Revisão de 09/12/2026: o impresso traz እትራከቦሙ, com ራ, CSCO510 p.4/PDF21, linha 6, sem variante no aparato da mesma página. É a forma tarākaba, que Leslau p.469/PDF521, imagem aberta, define como encontrar-se, ir ao encontro de alguém; o passivo, ser encontrado, é tarakba (ተረክበ), forma que não está no texto. Ficou para que eu me encontre com eles, sem [?], como na unificação de 09/12/2026 (ረከበ, achar; ተራከበ, encontrar-se). Para que eu seja encontrado por eles, leitura do apoio, CSCO511 p.4/PDF41, fica como interpretação, não como leitura da forma. Não se confunde a busca do povo com uma busca divina afirmada por outro verbo. Conservar as duas ocorrências de todo coração e alma, e a força apenas na primeira.",
+      "nota": "Revisão de 09/12/2026: o impresso traz እትራከቦሙ, com ራ, CSCO510 p.4/PDF21, linha 6, sem variante no aparato da mesma página. É a forma tarākaba, que Leslau p.469/PDF521, imagem aberta, define como encontrar-se, ir ao encontro de alguém; o passivo, ser encontrado, é tarakba (ተረክበ), forma que não está no texto. Ficou para que me encontre com eles, sem [?], como na unificação de 09/12/2026 (ረከበ, achar; ተራከበ, encontrar-se). Para que eu seja encontrado por eles, leitura do apoio, CSCO511 p.4/PDF41, fica como interpretação, não como leitura da forma. Não se confunde a busca do povo com uma busca divina afirmada por outro verbo. Conservar as duas ocorrências de todo coração e alma, e a força apenas na primeira.",
       "texto_base": "Ge’ez: transcrição autorizada de Ran HaCohen segundo VanderKam 1989, com retificações de trabalho registradas contra o PDF CSCO 510.",
       "estado": "rascunho"
     },

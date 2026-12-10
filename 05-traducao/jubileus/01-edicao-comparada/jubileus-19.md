@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወበዓመት ፡ አሐዱ ፡ ዘሱባዔ ፡ ቀዳሚ ፡ በዘ ፡ አርብዓ ፡ ወክልኤቱ ፡ ኢዮቤልዉ ፡ ተመይጠ ፡ አብርሃም ፡ ወኀደረ ፡ አንጸረ ፡ ኬብሮን ፡ ዛቲ ፡ ይእቲ ፡ ቀሪያታርባቅ ፡ ክልኤ ፡ ሱባዔ ፡ ዓመት ።
 
-E no primeiro ano da primeira semana do quadragésimo segundo jubileu, Abreham voltou e habitou defronte de Kebron, esta é Qariyatarbaq (Quiriate-Arba), duas semanas de anos.
+E no ano um da primeira semana do quadragésimo segundo jubileu, Abreham voltou e habitou defronte de Kebron, esta é Qariyatarbaq (Quiriate-Arba), duas semanas de anos.
 
 [Nota J19-N01](#j19-n01)
 
@@ -19,7 +19,7 @@ E no primeiro ano da primeira semana do quadragésimo segundo jubileu, Abreham v
 
 ወበዓመት ፡ ቀዳሚ ፡ ዘሱባዔ ፡ ሣልስ ፡ ዘዝ ፡ ኢዮቤልዉ ፡ ተፈጸመ ፡ መዋዕለ ፡ ሕይወተ ፡ ሳራ ፡ ወሞተት ፡ በኬብሮን ።
 
-E no primeiro ano da terceira semana deste jubileu completaram-se os dias da vida de Sara, e ela morreu em Kebron.
+E no primeiro ano da terceira semana deste jubileu completaram-se os dias da vida de Sara, e morreu em Kebron.
 
 [Nota J19-N02](#j19-n02)
 
@@ -27,7 +27,7 @@ E no primeiro ano da terceira semana deste jubileu completaram-se os dias da vid
 
 ወሖረ ፡ አብርሃም ፡ ከመ ፡ ይብኪያ ፡ ወይቅብራ ። ወናሜክሮ ፡ እመ ፡ ይትዔገሥ ፡ መንፈሱ ፡ ወኢይትአነተል ፡ በቃለ ፡ አፉሁ ፡ ወተረክበ ፡ በዝኒ ፡ ዕጉሠ ፡ ወኢተሀውከ ።
 
-E Abreham foi para chorá-la e sepultá-la. E nós o provávamos, [para ver] se o seu espírito seria paciente e se não se impacientaria na palavra da sua boca; e também nisto foi achado paciente e não se perturbou.
+E Abreham foi para chorá-la e sepultá-la. E o provávamos, [para ver] se o seu espírito seria paciente e se não se impacientaria na palavra da sua boca; e também nisto foi achado paciente e não se perturbou.
 
 [Nota J19-N03](#j19-n03)
 
@@ -51,7 +51,7 @@ E Egziabher lhe deu graça diante de todos os que o viam. E pediu com mansidão 
 
 ወእሙንቱሂ ፡ ያስተበቍዕዎ ፡ እንዘ ፡ ይብሉ ፡ ነሀብከ ፡ በከ ፡ ወኢነሥአ ፡ እምእዴሆሙ ፡ በከ ፡ እስመ ፡ ወሀበ ፡ ሤጦ ፡ ለመካን ፡ ብሩረ ፡ ፍጹመ ። ወሰገደ ፡ ሎሙ ፡ ካዕበ ፡ ወእምዝ ፡ ቀበረ ፡ በድኖ ፡ ውስተ ፡ በዐት ፡ ዘካዕበት ።
 
-E eles também lhe suplicavam, dizendo: Damos-te de graça. E ele não [a] tomou da mão deles de graça, pois deu o preço do lugar, prata completa. E prostrou-se a eles outra vez, e depois sepultou o seu morto na caverna dupla.
+E eles também lhe suplicavam, dizendo: Damos-te de graça. E não [a] tomou da mão deles de graça, pois deu o preço do lugar, prata completa. E prostrou-se a eles outra vez, e depois sepultou o seu morto na caverna dupla.
 
 [Nota J19-N06](#j19-n06)
 
@@ -99,7 +99,7 @@ E Abreham tomou para si uma terceira mulher, e o nome dela [era] Ketura (Quetura
 
 ወወለደት ፡ ሎቱ ፡ ውሉደ ፡ ስድስተ ፡ ዘንበሪሃ ፡ ወያክስንሃ ፡ ወማዳይሃ ፡ ወማዳንሃ ፡ ወኢያዝቦቅሃ ፡ ወሴሂያሃ ፡ በክልኤ ፡ ሱባዔ ፡ ዓመት ።
 
-E ela lhe deu à luz seis filhos: Zanbari (Zinrã), e Yaksen (Jocsã), e Maday, e Madan (Midiã), e Iyazboq (Isbaque), e Sehiya (Suá), em duas semanas de anos.
+E lhe deu à luz seis filhos: Zanbari (Zinrã), e Yaksen (Jocsã), e Maday, e Madan (Midiã), e Iyazboq (Isbaque), e Sehiya (Suá), em duas semanas de anos.
 
 [Nota J19-N12](#j19-n12)
 
@@ -155,7 +155,7 @@ Pois sei que a ele Egziabher escolherá para si por povo protetor[?] dentre todo
 
 ወናሁ ፡ ይስሐቅ ፡ ወልድየ ፡ ያፈቅሮ ፡ ለዔሳው ፡ እምነ ፡ ያዕቆብ ፡ ወአነ ፡ እሬእየኪ ፡ መፍቀሪተ ፡ ጽድቅ ፡ ያዕቆብሃ ፡
 
-E eis que Yeshaq, meu filho, ama Esaw mais do que Yaaqob; e eu vejo que tu amas Yaaqob em justiça[?].
+E eis que Yeshaq, meu filho, ama Esaw mais do que Yaaqob; e eu vejo que amas Yaaqob em justiça[?].
 
 [Nota J19-N19](#j19-n19)
 
@@ -179,7 +179,7 @@ Sejam fortes as tuas mãos, e alegre-se o teu coração no teu filho Yaaqob, poi
 
 እመ ፡ ይክል ፡ ሰብእ ፡ ኆልቆ ፡ ኆፃ ፡ ምድር ፡ ከማሁ ፡ ይትኌለቁ ፡ ዘርኡሂ ፡
 
-Se o homem puder contar a areia da terra, assim também será contada a sua descendência.
+Se o homem puder contar a areia da terra, assim também serão contados a sua descendência.
 
 [Nota J19-N22](#j19-n22)
 
@@ -261,7 +261,7 @@ E Rebqa amou Yaaqob com todo o seu coração e com todo o seu espírito, muito, 
 
 ### J19-N01: Qariyatarbaq
 
-CSCO510 p.105-111/PDF122-128, 19:1. ቀሪያታርባቅ: Qariyatarbaq (Quiriate-Arba), escrito como uma só palavra; ኬብሮን: Kebron (Hebrom). CSCO511 p.109-110/PDF146-147: o latim omite primeiro. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Nomes escritos pela regra única do glossário, primeira ordem a e sexta ordem pronunciada e, revista na finalização de 08/12/2026.
+CSCO510 p.105-111/PDF122-128, 19:1. ቀሪያታርባቅ: Qariyatarbaq (Quiriate-Arba), escrito como uma só palavra; ኬብሮን: Kebron (Hebrom). CSCO511 p.109-110/PDF146-147: o latim omite primeiro. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Nomes escritos pela regra única do glossário, primeira ordem a e sexta ordem pronunciada e, revista na finalização de 08/12/2026. አሐዱ: um, cardinal, como no ano um de 10:18 e 24:1; ቀዳሚ é primeiro (F82).
 
 <a id="j19-n02"></a>
 
@@ -387,7 +387,7 @@ CSCO510 p.105-111/PDF122-128, 19:21. Comparado com o apoio CSCO511 p.109-115/PDF
 
 ### J19-N22: Areia da terra
 
-CSCO510 p.105-111/PDF122-128, 19:22. ኆልቆ: contar (Leslau ḫʷallaqʷa p.261/PDF313, já consultado em 14:4). O escaneado não separa com segurança ኆ de ኈ nesta linha; fica a forma recebida.
+CSCO510 p.105-111/PDF122-128, 19:22. ኆልቆ: contar (Leslau ḫʷallaqʷa p.261/PDF313, já consultado em 14:4). O escaneado não separa com segurança ኆ de ኈ nesta linha; fica a forma recebida. ይትኌለቁ: serão contados, plural no ge’ez com o coletivo ዘርኡ, a sua descendência; concordância pelo sentido (F71).
 
 <a id="j19-n23"></a>
 

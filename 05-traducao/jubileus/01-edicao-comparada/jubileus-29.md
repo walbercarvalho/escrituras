@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወኮነ ፡ እምዘ ፡ ወለደት ፡ ራሔል ፡ ዮሴፍሃ ፡ ወሖረ ፡ ላባ ፡ ይቅርጽ ፡ አባግዒሁ ፡ እስመ ፡ ርሑቅ ፡ ሀለዋ ፡ እምኀቤሁ ፡ ምሕዋረ ፡ ሠሉስ ፡ ዕለት ።
 
-E aconteceu, depois que Rahel deu à luz Yosef, e Laba foi tosquiar as suas ovelhas, pois elas estavam longe dele, caminho de três dias.
+E aconteceu, depois que Rahel deu à luz Yosef, e Laba foi tosquiar as suas ovelhas, pois estavam longe dele, caminho de três dias.
 
 [Nota J29-N01](#j29-n01)
 
@@ -27,7 +27,7 @@ E Yaaqob viu que Laba ia tosquiar as suas ovelhas; e chamou Leya e Rahel e falou
 
 እስመ ፡ ነገሮን ፡ ዘከመ ፡ ርእየ ፡ ኵሎ ፡ በሕልም ፡ ወኵሎ ፡ ዘተናገረ ፡ ሎቱ ፡ ከመ ፡ ይግባእ ፡ ቤተ ፡ አቡሁ ። ወይቤላ ፡ ነሐውር ፡ ውስተ ፡ ኵሉ ፡ መካን ፡ ውእደ ፡ ተሐውር ፡ ምስሌከ ።
 
-Pois contou-lhes como vira tudo em sonho, e tudo o que lhe falara: que voltasse à casa do seu pai. E elas disseram: Iremos contigo a todo lugar aonde fores.
+Pois contou-lhes como vira tudo em sonho, e tudo o que lhe falara: que voltasse à casa do seu pai. E disseram: Iremos contigo a todo lugar aonde fores.
 
 [Nota J29-N03](#j29-n03)
 
@@ -99,7 +99,7 @@ E Egziabher destruiu-os por causa da maldade das suas obras, pois eles eram muit
 
 ወፈነወ ፡ ያዕቆብ ፡ ላባሃ ፡ ወሖረ ፡ ውስተ ፡ መስጴጦምያ ፡ ምድረ ፡ ጽባሕ ። ወያዕቆብሂ ፡ ተመይጠ ፡ ምድረ ፡ ገለአድ ፡
 
-E Yaaqob despediu Laba, e ele foi à Maspetomya, terra do oriente; e Yaaqob também voltou-se para a terra de Galaad.
+E Yaaqob despediu Laba, e foi à Maspetomya, terra do oriente; e Yaaqob também voltou-se para a terra de Galaad.
 
 [Nota J29-N12](#j29-n12)
 
@@ -107,7 +107,7 @@ E Yaaqob despediu Laba, e ele foi à Maspetomya, terra do oriente; e Yaaqob tamb
 
 ወተዐደወ ፡ ኢያቦክሃ ፡ በታስዕ ፡ ወርኅ ፡ አመ ፡ ዐሡሩ ፡ ወአሚሩ ። ወበዝ ፡ ዕለት ፡ በጽሐ ፡ ኀቤሁ ፡ ዔሳው ፡ እኁሁ ፡ ወተኳነኑ ፡ ወሖረ ፡ እምኀቤሁ ፡ ምድረ ፡ ሲኢር ፡ ወያዕቆብሰ ፡ ኀደረ ፡ በምጽላላት ።
 
-E atravessou o Iyabok (Jaboque) no nono mês, no décimo primeiro [dia]; e neste dia Esaw, seu irmão, chegou até ele, e reconciliaram-se; e ele foi de junto dele à terra de Siir (Seir), e Yaaqob, porém, habitou em cabanas.
+E atravessou o Iyabok (Jaboque) no nono mês, no décimo primeiro [dia]; e neste dia Esaw, seu irmão, chegou até ele, e reconciliaram-se; e foi de junto dele à terra de Siir (Seir), e Yaaqob, porém, habitou em cabanas.
 
 [Nota J29-N13](#j29-n13)
 
@@ -163,7 +163,7 @@ E Yeshaq subiu do Poço do Juramento e habitou na torre de Abreham, seu pai, no 
 
 ወእምህየ ፡ ይፌኑ ፡ ያዕቆብ ፡ ኵሎ ፡ ዘይፌኑ ፡ ለአቡሁ ፡ ወለእሙ ፡ እምጊዜ ፡ በበ ፡ ጊዜ ፡ ኵሎ ፡ ትካዞሙ ። ወይባርክዎ ። ለያዕቆብ ፡ በኵሉ ፡ ልቦሙ ፡ ወበኵሉ ፡ ነፍሶሙ ።
 
-E dali Yaaqob enviava tudo o que enviava a seu pai e a sua mãe, de tempo em tempo, tudo de que precisavam; e eles abençoavam Yaaqob com todo o seu coração e com toda a sua alma.
+E dali Yaaqob enviava tudo o que enviava a seu pai e a sua mãe, de tempo em tempo, tudo de que precisavam; e abençoavam Yaaqob com todo o seu coração e com toda a sua alma.
 
 [Nota J29-N20](#j29-n20)
 

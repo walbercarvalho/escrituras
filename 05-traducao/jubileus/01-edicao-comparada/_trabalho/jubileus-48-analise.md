@@ -107,3 +107,10 @@ Valem também estas leituras ([relatório](revisao/revisor/RELATORIO.md)):
 Valem também estas leituras:
 
 - Faron: sem artigo em todo o livro (F63); mudaram as ocorrências dos capítulos 43 a 49.
+
+### Decisões de Walber F67 a F82, 10/12/2026 (pontos dos lotes)
+
+Valem também estas leituras:
+
+- Pronome sujeito sem par no ge’ez: sai quando a frase fica clara; [ele] entre colchetes quando sem ele não se sabe quem age (F70); 244 trocas na varredura do livro (registro pron-propostas.json).
+- Número gramatical: o do ge’ez, nos verbos e nos nomes, com concordância pelo sentido quando o sujeito é coletivo (F71). Mudaram 6:11, 8:12, 10:9, 19:22, 31:17, 31:18, 32:26, 42:13, 46:1, 46:13, 48:14 e 49:16; ኵሉ sem nome (10:7, todos) fica pelo referente.

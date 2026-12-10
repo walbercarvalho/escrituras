@@ -73,3 +73,10 @@ Data: 08/12/2026. CSCO510 p.210-213/PDF227-230, imagens abertas na conferência 
 ## 39:18
 
 ወረስዖ ፡ ሊቀ ፡ መዘርት ፡ ለዮሴፍ ፡ በቤተ ፡ ሞቅሕ, e o chefe dos copeiros esqueceu Yosef na casa da prisão. እስመ ፡ አይድዖ ፡ ዘይከውኖ, embora[?] lhe tivesse anunciado o que lhe aconteceria; እስመ, aqui não causal; a nota registra as leituras. ወኢተዘከረ ፡ ከመ ፡ ያይድዕ ፡ ለፈርዖን, e não se lembrou de anunciar a Faron. ዘከመ ፡ ነገሮ ፡ ዮሴፍ, o que Yosef lhe dissera. እስመ ፡ ረስዐ, pois esqueceu.
+
+### Decisões de Walber F67 a F82, 10/12/2026 (pontos dos lotes)
+
+Valem também estas leituras:
+
+- Pronome sujeito sem par no ge’ez: sai quando a frase fica clara; [ele] entre colchetes quando sem ele não se sabe quem age (F70); 244 trocas na varredura do livro (registro pron-propostas.json).
+- ነገረ: contar, sempre; o nome ነገር fica palavra, coisa ou relato, pelo sentido (F80). Mudaram 1:4, 1:5, 4:18, 4:24, 26:3, 30:21, 31:1, 31:15, 35:5, 35:6, 36:3, 39:18, 40:12, 41:16 e 49:22.

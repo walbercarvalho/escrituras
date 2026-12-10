@@ -51,7 +51,7 @@ E tomou a lenha do sacrifício e a pôs sobre o ombro de Yeshaq, seu filho, e to
 
 ወይቤ ፡ ይስሐቅ ፡ ለአቡሁ ፡ አባ ። ወይቤ ፡ ነየ ፡ አነ ፡ ወልድየ ። ወይቤሎ ፡ ናሁ ፡ እሳት ፡ ወመጥባሕት ፡ ወዕፀው ፡ ወአይቴ ፡ በግዕ ፡ ዘለጽንሓሕ ፡ አባ ።
 
-E Yeshaq disse a seu pai: Pai. E ele disse: Eis-me [aqui], meu filho. E ele lhe disse: Eis o fogo e a faca e a lenha; e onde [está] o cordeiro para a oferta queimada, pai?
+E Yeshaq disse a seu pai: Pai. E disse: Eis-me [aqui], meu filho. E lhe disse: Eis o fogo e a faca e a lenha; e onde [está] o cordeiro para a oferta queimada, pai?
 
 [Nota J18-N06](#j18-n06)
 
@@ -59,7 +59,7 @@ E Yeshaq disse a seu pai: Pai. E ele disse: Eis-me [aqui], meu filho. E ele lhe 
 
 ወይቤ ፡ እግዚአብሔር ፡ ይሬኢ ፡ ሎቱ ፡ በግዐ ፡ ለጽንሓሕ ፡ ወልድየ ። ወቀርበ ፡ ኀበ ፡ መካን ፡ ዘደብረ ፡ እግዚአብሔር ፡
 
-E ele disse: Egziabher verá para si um cordeiro para a oferta queimada, meu filho. E aproximou-se do lugar do monte de Egziabher.
+E disse: Egziabher verá para si um cordeiro para a oferta queimada, meu filho. E aproximou-se do lugar do monte de Egziabher.
 
 [Nota J18-N07](#j18-n07)
 

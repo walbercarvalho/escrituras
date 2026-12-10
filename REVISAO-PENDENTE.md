@@ -903,7 +903,7 @@ Achados sem troca, para revisão futura:
 
 ### Jubileus: decididos em 10/12/2026 (F59 a F66)
 
-Dos achados sem troca acima, Walber decidiu oito: ሞትከ (6:38, 35:9), Arara (9:5), እክል e ሰገደ ፡ ለ (20:9 e livro inteiro), 22:28, Amlak Saday (27:11), ነቅሀ (40:1 e livro inteiro) e Faron. Continuam abertos 8:10, 10:7 e 42:13.
+Dos achados sem troca acima, Walber decidiu oito: ሞትከ (6:38, 35:9), Arara (9:5), እክል e ሰገደ ፡ ለ (20:9 e livro inteiro), 22:28, Amlak Saday (27:11), ነቅሀ (40:1 e livro inteiro) e Faron. 8:10, 10:7 e 42:13 resolvidos em 10/12/2026 (F82, F71; seção seguinte).
 
 - ነቅሀ: despertou nas 7 ocorrências (F59); mudaram 32:1, 32:26 e 33:4 (era acordou). Leslau naqha p.399/PDF451: wake up.
 - እክል: mantimento nas 7 ocorrências (F60); mudaram 11:22 e 15:2 (grão), 20:9 (pão) e 31:16 (alimento).
@@ -913,3 +913,29 @@ Dos achados sem troca acima, Walber decidiu oito: ሞትከ (6:38, 35:9), Arara 
 - እምድኅረ ፡ ሞትከ: fica depois da tua morte, com a leitura verbal na nota de 6:38 e 35:9 (F64).
 - አራራ: fica Arara em 9:5, com os mss. 21 e 63 (Ararat) na nota, sem identificação (F65).
 - 22:28: o que [está] em todo o meu coração e o que [está] na minha misericórdia; sai o [com] que o ge’ez não tem (F66).
+
+### Jubileus: pontos dos lotes decididos em 10/12/2026 (F67 a F82)
+
+Os pontos que cada lote deixou para Walber no GLOSSARIO.md foram decididos (quinze perguntas e uma extra) ou resolvidos na triagem. Continua aberto estacte [?], pela F28.
+
+- -ኒ e -ሂ depois de pronome pessoal: também, sempre (F67); ወይእዜኒ continua E agora, locução fixa; ወዘሂ, quem, não entra. Mudaram 1:7, 6:5, 6:32, 21:5, 22:10, 22:16, 22:19, 23:32, 24:3, 25:8, 30:11, 33:13, 35:15, 35:17, 43:5 e 44:10.
+- -ኬ enfático: pois (F68); mudaram 7:35, 42:10 e 44:5 (26:6 já tinha pois; 48:10 pela L095).
+- Números de 11 a 19: forma portuguesa; cardinal treze, dezessete; ordinal décimo terceiro, décimo sétimo, com [dia] quando o ge’ez não tem a palavra (F69). O e do ge’ez fica dentro da palavra portuguesa: exceção à F51, e falso positivo de contar_e.py. Mudaram 1:1, 3:17, 5:23, 5:26, 5:31, 6:29, 10:16, 10:21, 11:18, 17:15, 32:2, 32:4 e 32:33.
+- Pronome sujeito sem par no ge’ez: sai quando a frase fica clara; [ele] entre colchetes quando sem ele não se sabe quem age (F70); 244 trocas na varredura do livro (registro pron-propostas.json).
+- Número gramatical: o do ge’ez, nos verbos e nos nomes, com concordância pelo sentido quando o sujeito é coletivo (F71). Mudaram 6:11, 8:12, 10:9, 19:22, 31:17, 31:18, 32:26, 42:13, 46:1, 46:13, 48:14 e 49:16; ኵሉ sem nome (10:7, todos) fica pelo referente.
+- Perfeito em frase de lei: futuro do subjuntivo, com nota (F72); notas novas em 50:8 e 50:12.
+- ካልእ com possessivo: companheiro (F73); 4:5 deixou próximo. As recíprocas ficam um... o outro.
+- ክረምት: invernos, sempre (F74); 40:11 e 40:12 deixaram anos.
+- አዕሩግ: velhos (23:16); ሊቃናት: anciãos (23:19) (F75). Leslau ʾaraga p.37/PDF89; liq p.317/PDF369.
+- እመቦ ፡ ከመ: se acaso (F76); 42:11 deixou talvez, duas vezes.
+- ኀደገ em 3:7: deixa, exceção confirmada (F77).
+- ኀደገ em 41:26: e [ele] remitirá a ira e o flagelo (F78); remitir vale para falta e para pena.
+- አዘዘ: mandar; ሠርዐ: ordenar, ou estabelecer onde já estava (F79). 52 trocas em 50 unidades; as formas de ሠርዐ (34 unidades) ficaram ordenar. Dar ordens (22:25, 36:17) e as ordens (25:7) ficaram como perífrase.
+- ነገረ: contar, sempre; o nome ነገር fica palavra, coisa ou relato, pelo sentido (F80). Mudaram 1:4, 1:5, 4:18, 4:24, 26:3, 30:21, 31:1, 31:15, 35:5, 35:6, 36:3, 39:18, 40:12, 41:16 e 49:22.
+- ወእመሂ / ወእመኒ disjuntivo: ou, seja... seja, sem e; exceção à F51, com nota (F81).
+- አሐዱ nas datas: um (no ano um, a semana um); ቀዳሚ: primeiro (F82). Mudaram 4:27, 8:10, 13:8, 19:1 e 32:33.
+
+- Sem troca, conferidos: ኢይክል (10:8) e os negados de 25:4-10 são primeira pessoa (ኢ + እ- escreve-se ኢይ-); አልህቀከ em 15:4, 15:20 e 32:18 tem ህ no impresso, a mesma letra de ላህመ e ላህም nas mesmas páginas (CSCO510 p.87/PDF104, p.89/PDF106, p.178/PDF195, ampliação 14x a 16x); ይሠረዉ (31:17, 37:23) é passivo com o t assimilado, como ይጼዐን em 50:12; እንተ em 8:12 é preposição (pelo meio); ቅሩብ ፡ ውስተ (9:4); o -ሃ de nome próprio (45:2); ላዕሌሆሙ (46:15); ተቀንዩ (48:18), serviram, como o glossário.
+- Já resolvidos antes: ኰነነ (revisão de 6-15); profanar em 50 (nenhuma ocorrência); 47-50 sem frente A (F55); 48:10 (L095).
+- Por regra fechada (AGENTS, passo 5, e glossário): ይኩን jussivo, seja (26:28, 26:33); subjuntivos de 37:12; [com] em 43:9; ለነ, de nós, em 43:11 e 43:13; Amlak por Deus em 44:5 e 45:3; por causa da fome em 40:4, como 42:17 e 45:8.
+- Continua aberto: estacte [?] (3:27, 16:24, 42:20), pela F28.

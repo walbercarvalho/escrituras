@@ -165,7 +165,7 @@ Permanecem 185 marcas [?] em 165 unidades; no rascunho eram 244 em 208. A frente
 
 Pontos que pedem consulta além do Leslau: formas sem verbete (por exemplo 44:19 e 44:27 serva, 48:10 males, 49:15 ferir); palavra grega com grafia divergente do dicionário (48:2 abeto); raiz que o dicionário registra com outra letra (50:11 aceita); passagens que o editor julga corrompidas. O Lexicon de Dillmann, citado nas notas do CSCO511, não está na pasta; obtê-lo passaria pela apresentação da F14.
 
-Pontos do revisor independente decididos por Walber em 10/12/2026 (F59 a F66): despertou para ነቅሀ, mantimento para እክል, prostrar-se a para ሰገደ ፡ ለ, Amlak Saday com nota, Faron sem artigo, depois da tua morte com nota, Arara com nota e a redação de 22:28; 47 trocas ([registro](_trabalho/revisao/pontos/aplicadas.json)). Continuam abertos 8:10, 10:7 e 42:13. Cada relatório de lote tem a sua lista de pontos para Walber. Não foi implementado sistema de validação (F28).
+Pontos do revisor independente decididos por Walber em 10/12/2026 (F59 a F66): despertou para ነቅሀ, mantimento para እክል, prostrar-se a para ሰገደ ፡ ለ, Amlak Saday com nota, Faron sem artigo, depois da tua morte com nota, Arara com nota e a redação de 22:28; 47 trocas ([registro](_trabalho/revisao/pontos/aplicadas.json)). As sobras 8:10, 10:7 e 42:13 e os pontos que cada lote deixou para Walber foram decididos em 10/12/2026 (F67 a F82): 386 trocas no texto e nos títulos, mais notas ([registro](_trabalho/revisao/pontos-lotes/aplicadas.json), [triagem](_trabalho/revisao/pontos-lotes/triagem.md)). Continua aberto estacte [?] (F28). Cada relatório de lote tem a sua lista de pontos para Walber. Não foi implementado sistema de validação (F28).
 
 ## 9. Entregas, conferência e histórico
 

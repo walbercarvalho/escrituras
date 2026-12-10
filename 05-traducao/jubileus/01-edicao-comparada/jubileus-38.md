@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወእምዝ ፡ ተናገሮ ፡ ይሁዳ ፡ ለያዕቆብ ፡ አቡሁ ፡ ወይቤሎ ፡ ምስክ ፡ አባ ፡ ቀሥተከ ፡ ወፈኑ ፡ ሐጸከ ፡ ወንድፍ ፡ ጸላኤ ፡ ወቅትል ፡ ፀራዌ ፡ ወይኩን ፡ ለከ ፡ ኀይል ፡ እስመ ፡ ኢንቀትል ፡ እኅዋከ ፡ ወኀቤከ ፡ ውእቱ ፡ ወመምስልከ ፡ ውእቱ ፡ በኀቤነ ፡ ለክብር ።
 
-E então Yehuda falou a Yaaqob, seu pai, e disse-lhe: Puxa, pai, o teu arco, e envia a tua flecha, e fere o inimigo, e mata o adversário; e haja para ti força, pois nós não mataremos o teu irmão; e junto de ti ele está[?], e semelhante a ti ele é, junto de nós, em honra.
+E então Yehuda falou a Yaaqob, seu pai, e disse-lhe: Puxa, pai, o teu arco, e envia a tua flecha, e fere o inimigo, e mata o adversário; e haja para ti força, pois não mataremos o teu irmão; e junto de ti ele está[?], e semelhante a ti ele é, junto de nós, em honra.
 
 [Nota J38-N01](#j38-n01)
 

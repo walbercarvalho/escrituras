@@ -69,3 +69,9 @@ Data: 08/12/2026. CSCO510 p.57-60/PDF74-77, imagens abertas na conferência inte
 Valem também estas leituras:
 
 - አራራ: fica Arara em 9:5, com os mss. 21 e 63 (Ararat) na nota, sem identificação (F65).
+
+### Decisões de Walber F67 a F82, 10/12/2026 (pontos dos lotes)
+
+Valem também estas leituras:
+
+- Pronome sujeito sem par no ge’ez: sai quando a frase fica clara; [ele] entre colchetes quando sem ele não se sabe quem age (F70); 244 trocas na varredura do livro (registro pron-propostas.json).

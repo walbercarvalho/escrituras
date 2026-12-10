@@ -19,7 +19,7 @@ Este [é] o relato da divisão dos tempos da lei e do testemunho, dos acontecime
 
 ወኮነ ፡ በቀዳሚ ፡ ዓመት ፡ በፀአቶሙ ፡ ለደቂቀ ፡ እስራኤል ፡ እምነ ፡ ግብጽ ፡ በወርኅ ፡ ሣልስ ፡ አመ ፡ ዐሡሩ ፡ ወሰዱሱ ፡ ለውእቱ ፡ ወርኅ ፡ ተናገሮ ፡ እግዚአብሔር ፡ ለሙሴ ፡ እንዘ ፡ ይብል ፡ ዕርግ ፡ ኀቤየ ፡ ውስተ ፡ ደብር ፡ ወእሁበከ ፡ ክልኤ ፡ ጽላተ ፡ እብን ፡ ዘሕግ ፡ ወዘትእዛዝ ፡ ዘመጠነ ፡ ጸሐፍኩ ፡ ታለብዎሙ ።
 
-E aconteceu, no primeiro ano da saída dos filhos de Esrael (Israel) de Gebts (Egito), no terceiro mês, no dia dezesseis daquele mês: Egziabher falou a Muse, dizendo: Sobe a mim, ao monte, e te darei duas tábuas de pedra da lei e do mandamento, tudo quanto escrevi, para que os instruas.
+E aconteceu, no primeiro ano da saída dos filhos de Esrael (Israel) de Gebts (Egito), no terceiro mês, no décimo sexto [dia] daquele mês: Egziabher falou a Muse, dizendo: Sobe a mim, ao monte, e te darei duas tábuas de pedra da lei e do mandamento, tudo quanto escrevi, para que os instruas.
 
 [Nota N02](#n02)
 
@@ -43,7 +43,7 @@ E chamou Muse no sétimo dia, no meio da nuvem, e viu a glória de Egziabher com
 
 ወሀሎ ፡ ሙሴ ፡ ውስተ ፡ ደብር ፡ አርብዓ ፡ ዕለተ ፡ ወአርብዓ ፡ ሌሊተ ። ወአመሮ ፡ እግዚአብሔር ፡ ዘቀዳሚ ፡ ወዘኒ ፡ ይመጽእ ፡ ነገሮ ፡ ኩፋሌ ፡ ኵሉ ፡ መዋዕላት ። ወለሕግ ፡ ወለስምዕ ፡
 
-E Muse esteve no monte quarenta dias e quarenta noites. E Egziabher lhe fez conhecer o que [era] anterior e o que também virá; relatou-lhe a divisão de todos os tempos, e da lei e do testemunho [?].
+E Muse esteve no monte quarenta dias e quarenta noites. E Egziabher lhe fez conhecer o que [era] anterior e o que também virá; contou-lhe a divisão de todos os tempos, e da lei e do testemunho [?].
 
 [Nota N05](#n05)
 
@@ -51,7 +51,7 @@ E Muse esteve no monte quarenta dias e quarenta noites. E Egziabher lhe fez conh
 
 ወይቤሎ ፡ አንብር ፡ ልበከ ፡ ውስተ ፡ ኵሉ ፡ ነገር ፡ ዘአነ ፡ እነግረከ ፡ በዝንቱ ፡ ደብር ፡ ወጸሐፍ ፡ ውስተ ፡ መጽሐፍ ፡ ከመ ፡ ይርአዩ ፡ ትውልዶሙ ፡ ከመ ፡ ኢኀደግዎሙ ፡ በእንተ ፡ ኵሉ ፡ እኩይ ፡ ዘገብሩ ፡ ለአስሕቶ ፡ ሥርዓት ፡ ዘአነ ፡ እሠርዕ ፡ ማእከሌየ ፡ ወማእከሌከ ፡ ዮም ፡ ለትውልዶሙ ፡ በደብረ ፡ ሲና ።
 
-E lhe disse: Põe teu coração em toda palavra que eu te disser neste monte e escreve em um livro, para que suas gerações vejam que não os abandonei por causa de todo o mal que fizeram ao perverter a ordenação que eu estabeleço entre mim e entre ti hoje, para suas gerações, no monte Sina.
+E lhe disse: Põe teu coração em toda palavra que eu te contar neste monte e escreve em um livro, para que suas gerações vejam que não os abandonei por causa de todo o mal que fizeram ao perverter a ordenação que eu estabeleço entre mim e entre ti hoje, para suas gerações, no monte Sina.
 
 [Nota N06](#n06)
 
@@ -67,7 +67,7 @@ E acontecerá assim: quando toda esta palavra vier sobre eles, saberão que fui 
 
 ወአንተኒ ፡ ጸሐፍ ፡ ለከ ፡ ኵሎ ፡ ዘቃለ ፡ ዘአነ ፡ አየድዐከ ፡ ዮም ፡ እስመ ፡ አአምር ፡ ምረቶሙ ፡ ወክሳዶሙ ፡ ይቡሰ ፡ ዘእንበለ ፡ አብኦሙ ፡ ውስተ ፡ ምድር ፡ እንተ ፡ መሐልኩ ፡ ለአብርሃም ፡ ወለይስሐቅ ፡ ወለያዕቆብ ፡ እንዘ ፡ እብል ፡ ለዘርእክሙ ፡ እሁብ ፡ ምድረ ፡ እንተ ፡ ትውሕዝ ፡ ሐሊበ ፡ ወመዓረ ። ወይበልዑ ፡ ወይጸግቡ ፡
 
-E tu, escreve para ti toda a palavra que hoje te faço conhecer, pois conheço sua rebeldia e a dureza de seu pescoço, antes que eu os faça entrar na terra que jurei a Abreham (Abraão), a Yeshaq (Isaque) e a Yaaqob (Jacó), dizendo: À vossa descendência darei uma terra que mana leite e mel. E comerão e se saciarão,
+E tu também, escreve para ti toda a palavra que hoje te faço conhecer, pois conheço sua rebeldia e a dureza de seu pescoço, antes que eu os faça entrar na terra que jurei a Abreham (Abraão), a Yeshaq (Isaque) e a Yaaqob (Jacó), dizendo: À vossa descendência darei uma terra que mana leite e mel. E comerão e se saciarão,
 
 [Nota N08](#n08)
 
@@ -83,7 +83,7 @@ e se voltarão para um deus estrangeiro, para aqueles que não os salvarão de t
 
 እስመ ፡ ይረስዑ ፡ ኵሎ ፡ ትእዛዝየ ፡ ኵሎ ፡ ዘአነ ፡ እኤዝዞሙ ፡ ወየሐውሩ ፡ ድኅረ ፡ አሕዛብ ፡ ወድኅረ ፡ ርኵሶሙ ፡ ወድኅረ ፡ ኀሳሮሙ ፡ ወይትቀነዩ ፡ ለአማልክቲሆሙ ፡ ወይከውንዎሙ ፡ ማዕቀፈ ፡ ወለምንዳቤ ፡ ወለፃዕር ፡ ወለመሥገርት ፡
 
-pois esquecerão todos os meus mandamentos, tudo o que eu lhes ordeno, e andarão atrás das nações, atrás de sua impureza e atrás de sua desonra, e servirão a seus deuses, e lhes serão tropeço, e para aflição, e para sofrimento, e para armadilha.
+pois esquecerão todos os meus mandamentos, tudo o que eu lhes mando, e andarão atrás das nações, atrás de sua impureza e atrás de sua desonra, e servirão a seus deuses, e lhes serão tropeço, e para aflição, e para sofrimento, e para armadilha.
 
 [Nota N10](#n10)
 
@@ -107,7 +107,7 @@ E fizeram para si lugares altos, uma árvore e uma imagem talhada; e se prostrar
 
 ወእፌኑ ፡ ኀቤሆሙ ፡ ሰማዕተ ፡ ከመ ፡ አስምዕ ፡ ሎሙ ፡ ወኢይሰምዑ ፡ ወሰማዕተኒ ፡ ይቀትሉ ፡ ወለእለሂ ፡ የኀሥሡ ፡ ሕገ ፡ ይሰድድዎሙ ፡ ወኵሎ ፡ ያፀርዑ ፡ ወይዌጥኑ ፡ ለገቢረ ፡ እኩይ ፡ በቅድመ ፡ አዕይንትየ ፡
 
-E lhes enviarei testemunhas para que eu lhes dê testemunho; e não ouvirão. Matarão também as testemunhas e perseguirão também os que buscam a lei. Tudo abolirão e começarão a fazer o mal diante de meus olhos.
+E lhes enviarei testemunhas para que [eu] lhes dê testemunho; e não ouvirão. Matarão também as testemunhas e perseguirão também os que buscam a lei. Tudo abolirão e começarão a fazer o mal diante de meus olhos.
 
 [Nota N13](#n13)
 
@@ -131,7 +131,7 @@ e esquecerão toda a minha lei, todos os meus mandamentos e todos os meus julgam
 
 ወእምዝ ፡ ይትመየጡ ፡ ኀቤየ ፡ እማእከለ ፡ አሕዛብ ፡ በኵሉ ፡ ልቦሙ ፡ ወበኵሉ ፡ ነፍሶሙ ፡ ወበኵሉ ፡ ኀይሎሙ ፡ ወአስተጋብኦሙ ፡ እማእከለ ፡ ኵሉ ፡ አሕዛብ ፡ ወየኀሥሡኒ ፡ ከመ ፡ እትራከቦሙ ፡ ሶበ ፡ ኀሠሡኒ ፡ በኵሉ ፡ ልቦሙ ፡ ወበኵሉ ፡ ነፍሶሙ ፡ ወእከሥት ፡ ሎሙ ፡ ብዙኀ ፡ ሰላመ ፡ በጽድቅ ፡
 
-E depois voltarão a mim do meio das nações, com todo o seu coração, com toda a sua alma e com toda a sua força. E os reunirei do meio de todas as nações, e me buscarão para que eu me encontre com eles, quando me buscarem com todo o seu coração e com toda a sua alma. E lhes revelarei muita paz em justiça,
+E depois voltarão a mim do meio das nações, com todo o seu coração, com toda a sua alma e com toda a sua força. E os reunirei do meio de todas as nações, e me buscarão para que me encontre com eles, quando me buscarem com todo o seu coração e com toda a sua alma. E lhes revelarei muita paz em justiça,
 
 [Nota N16](#n16)
 
@@ -257,7 +257,7 @@ Kufale significa divisão; Leslau p.276/PDF328, kfl. O prólogo não recebeu o n
 <a id="n02"></a>
 ### N02: Data e título divino
 
-O etíope diz primeiro ano, terceiro mês, dia dezesseis. Egziabher é o título que este texto emprega, não a escrita de YHWH. Leslau p.12/PDF64 e p.210/PDF262 registra o título e o associa a senhor/domínio; seu sentido de uso é Deus. O sentido literal aproximado Senhor da terra fica nesta nota, sem substituir a palavra contextual por etimologia. A forma simples Egziabher e a representação acadêmica do glossário são propostas de trabalho, sujeitas ao ajuste de estilo.
+O etíope diz primeiro ano, terceiro mês, décimo sexto [dia] (F69). Egziabher é o título que este texto emprega, não a escrita de YHWH. Leslau p.12/PDF64 e p.210/PDF262 registra o título e o associa a senhor/domínio; seu sentido de uso é Deus. O sentido literal aproximado Senhor da terra fica nesta nota, sem substituir a palavra contextual por etimologia. A forma simples Egziabher e a representação acadêmica do glossário são propostas de trabalho, sujeitas ao ajuste de estilo.
 
 <a id="n03"></a>
 ### N03: Nuvem e referente
@@ -312,7 +312,7 @@ Leslau p.168/PDF220 distingue a família de alegria e a entrada fśḥ II, que p
 <a id="n13"></a>
 ### N13: Correção na transcrição e testemunhas
 
-O impresso traz ያፀርዑ: CSCO510 p.3/PDF20, linha 14. A transcrição recebida estava certa. A retificação de 07/12 para ያፈርሱ, destruir, foi erro de leitura da imagem e está anulada. A forma é de ʾaḍrəʿa, fazer cessar, abolir, anular, revogar: Leslau p.152/PDF204, verbete aberto em imagem em 08/12/2026. Ficou tudo abolirão, sem acrescentar leis como objeto expresso. No mesmo verso a transcrição recebida trazia ይሰደድዎሙ; o impresso e o lema do aparato trazem ይሰድድዎሙ, sem mudança de sentido, e o texto exibido segue o impresso. O eu de para que eu lhes dê testemunho foi mantido; o paralelo hebraico 4Q216 II,12-14, Study Edition p.460/PDF485, conserva apenas parte da oração. Não se chamou de letra preservada aquilo que a edição reconstrói.
+O impresso traz ያፀርዑ: CSCO510 p.3/PDF20, linha 14. A transcrição recebida estava certa. A retificação de 07/12 para ያፈርሱ, destruir, foi erro de leitura da imagem e está anulada. A forma é de ʾaḍrəʿa, fazer cessar, abolir, anular, revogar: Leslau p.152/PDF204, verbete aberto em imagem em 08/12/2026. Ficou tudo abolirão, sem acrescentar leis como objeto expresso. No mesmo verso a transcrição recebida trazia ይሰደድዎሙ; o impresso e o lema do aparato trazem ይሰድድዎሙ, sem mudança de sentido, e o texto exibido segue o impresso. O eu de para que [eu] lhes dê testemunho fica entre colchetes, porque o ge’ez não tem o pronome (F70); o paralelo hebraico 4Q216 II,12-14, Study Edition p.460/PDF485, conserva apenas parte da oração. Não se chamou de letra preservada aquilo que a edição reconstrói.
 
 <a id="n14"></a>
 ### N14: Retirada, dispersão e despojo
@@ -327,7 +327,7 @@ O impresso traz አሴስሎሙ: CSCO510 p.3/PDF20, no texto e no lema do aparat
 <a id="n16"></a>
 ### N16: Encontrar ou ser encontrado
 
-Revisão de 09/12/2026: o impresso traz እትራከቦሙ, com ራ, CSCO510 p.4/PDF21, linha 6, sem variante no aparato da mesma página. É a forma tarākaba, que Leslau p.469/PDF521, imagem aberta, define como encontrar-se, ir ao encontro de alguém; o passivo, ser encontrado, é tarakba (ተረክበ), forma que não está no texto. Ficou para que eu me encontre com eles, sem [?], como na unificação de 09/12/2026 (ረከበ, achar; ተራከበ, encontrar-se). Para que eu seja encontrado por eles, leitura do apoio, CSCO511 p.4/PDF41, fica como interpretação, não como leitura da forma. Não se confunde a busca do povo com uma busca divina afirmada por outro verbo. Conservar as duas ocorrências de todo coração e alma, e a força apenas na primeira.
+Revisão de 09/12/2026: o impresso traz እትራከቦሙ, com ራ, CSCO510 p.4/PDF21, linha 6, sem variante no aparato da mesma página. É a forma tarākaba, que Leslau p.469/PDF521, imagem aberta, define como encontrar-se, ir ao encontro de alguém; o passivo, ser encontrado, é tarakba (ተረክበ), forma que não está no texto. Ficou para que me encontre com eles, sem [?], como na unificação de 09/12/2026 (ረከበ, achar; ተራከበ, encontrar-se). Para que eu seja encontrado por eles, leitura do apoio, CSCO511 p.4/PDF41, fica como interpretação, não como leitura da forma. Não se confunde a busca do povo com uma busca divina afirmada por outro verbo. Conservar as duas ocorrências de todo coração e alma, e a força apenas na primeira.
 
 <a id="n17"></a>
 ### N17: Plantação de retidão

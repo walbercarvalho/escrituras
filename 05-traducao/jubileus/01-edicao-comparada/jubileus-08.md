@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወበዕሥራ ፡ ወተስዐቱ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ቀዳሚ ፡ በቀዳሚሁ ፡ ነሥአ ፡ ሎቱ ፡ አርፋክስድ ፡ ብእሲተ ፡ ወስማ ፡ ራሱእያ ፡ ወለተ ፡ ሱሰን ፡ ወለተ ፡ ኤላም ፡ ሎቱ ፡ ብእሲተ ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በዓመት ፡ ሣልስ ፡ ዘሱባዔ ፡ ዝንቱ ፡ ወጸውዐ ፡ ስሞ ፡ ቃይናም ።
 
-E no vigésimo nono jubileu, na primeira semana, no seu início, Arfaksed tomou para si uma mulher, e o nome dela [era] Rasueya, filha de Susan, filha de Elam, para ele como mulher. E ela lhe deu à luz um filho no terceiro ano desta semana, e ele chamou o nome dele Qaynam (Cainã).
+E no vigésimo nono jubileu, na primeira semana, no seu início, Arfaksed tomou para si uma mulher, e o nome dela [era] Rasueya, filha de Susan, filha de Elam, para ele como mulher. E lhe deu à luz um filho no terceiro ano desta semana, e [ele] chamou o nome dele Qaynam (Cainã).
 
 [Nota J08-N01](#j08-n01)
 
@@ -19,7 +19,7 @@ E no vigésimo nono jubileu, na primeira semana, no seu início, Arfaksed tomou 
 
 ወልህቀ ፡ ወልድ ፡ ወመሀሮ ፡ አቡሁ ፡ መጽሐፈ ፡ ወሖረ ፡ ይኅሥሥ ፡ ሎቱ ፡ መካነ ፡ ኀበ ፡ ይእኅዝ ፡ ሎቱ ፡ ሀገረ ።
 
-E o filho cresceu, e seu pai lhe ensinou a escrita. E ele foi buscar para si um lugar onde tomasse para si uma cidade.
+E o filho cresceu, e seu pai lhe ensinou a escrita. E foi buscar para si um lugar onde tomasse para si uma cidade.
 
 [Nota J08-N02](#j08-n02)
 
@@ -59,7 +59,7 @@ E no quarto ano nasceu. E Sala cresceu e tomou para si uma mulher, e o nome dela
 
 ወለደት ፡ ሎቱ ፡ ወልደ ፡ በኃምስ ፡ ዓመቱ ፡ ወጸውዐ ፡ ስሞ ፡ ኤቤር ። ወነሥአ ፡ ሎቱ ፡ ብእሲተ ፡ ወስማ ፡ አዙራድ ፡ ወለተ ፡ ኔብሮድ ። በሠላሳ ፡ ወክልኤቱ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ሳብዕ ፡ በሣልስ ፡ ዓመቱ ፡
 
-ela lhe deu à luz um filho, no seu quinto ano, e ele chamou o nome dele Eber (Héber). E tomou para si uma mulher, e o nome dela [era] Azurad, filha de Nebrod. No trigésimo segundo jubileu, na sétima semana, no seu terceiro ano,
+deu-lhe à luz um filho, no seu quinto ano, e [ele] chamou o nome dele Eber (Héber). E tomou para si uma mulher, e o nome dela [era] Azurad, filha de Nebrod. No trigésimo segundo jubileu, na sétima semana, no seu terceiro ano,
 
 [Nota J08-N07](#j08-n07)
 
@@ -67,7 +67,7 @@ ela lhe deu à luz um filho, no seu quinto ano, e ele chamou o nome dele Eber (H
 
 ወበሳድስ ፡ ዓመት ፡ ወለደት ፡ ሎቱ ፡ ወልደ ፡ ወጸውዐ ፡ ስሞ ፡ ፋሌክ ። እስመ ፡ በመዋዕል ፡ ዘተወልደ ፡ አኀዙ ፡ ደቂቀ ፡ ኖኅ ፡ ይትካፈሉ ፡ ሎሙ ፡ ምድረ ፡ ወበእንተዝ ፡ ጸውዐ ፡ ስሞ ፡ ፋሌክ ፡
 
-e no sexto ano, ela lhe deu à luz um filho, e ele chamou o nome dele Falek (Pelegue); pois nos dias em que nasceu, os filhos de Noh começaram a dividir entre si a terra; e por isso chamou o nome dele Falek.
+e no sexto ano, lhe deu à luz um filho, e [ele] chamou o nome dele Falek (Pelegue); pois nos dias em que nasceu, os filhos de Noh começaram a dividir entre si a terra; e por isso chamou o nome dele Falek.
 
 [Nota J08-N08](#j08-n08)
 
@@ -83,7 +83,7 @@ E dividiram[-na] de modo mau entre si e contaram a Noh.
 
 ወኮነ ፡ በቀዳሚሁ ፡ ለሠላሳ ፡ ወሠለስቱ ፡ ኢዮቤልዉ ፡ ወከፈልዋ ፡ ለምድር ፡ ሠለስተ ፡ መክፈልተ ፡ ለሴም ፡ ወለካም ፡ ወለያፌት ፡ በበ ፡ ርስቱ ። በቀዳሚ ፡ ዓመት ፡ ዘአሐዱ ፡ ሱባዔ ፡ እንዘ ፡ ይነብር ፡ አሐዱ ፡ እምኔነ ፡ እለ ፡ ተፈኖነ ፡ ኀቤሆሙ ፡
 
-E aconteceu no início do trigésimo terceiro jubileu, e dividiram a terra em três partes, para Sem e para Kam e para Yafet, cada um em sua herança, no primeiro ano da primeira semana, enquanto um de nós, os que fomos enviados a eles, estava [com eles].
+E aconteceu no início do trigésimo terceiro jubileu, e dividiram a terra em três partes, para Sem e para Kam e para Yafet, cada um em sua herança, no primeiro ano da semana um, enquanto um de nós, os que fomos enviados a eles, estava [com eles].
 
 [Nota J08-N10](#j08-n10)
 
@@ -91,7 +91,7 @@ E aconteceu no início do trigésimo terceiro jubileu, e dividiram a terra em tr
 
 ወጸውዐ ፡ ደቂቆ ፡ ወቀርቡ ፡ ኀቤሁ ፡ እሙንቱ ፡ ወውሉዶሙ ፡ ወከፈለ ፡ ምድረ ፡ በዑፃዌ ፡ ዘይእኅዙ ፡ ሠለስቲሆሙ ፡ ውሉዱ ። ወሰፍሑ ፡ እደዊሆሙ ፡ ወነሥኡ ፡ መጽሐፈ ፡ እምሕፅነ ፡ ኖኅ ፡ አቡሆሙ ።
 
-E ele chamou seus filhos, e eles se aproximaram dele, eles e os filhos deles. E dividiu a terra pela sorte que os seus três filhos possuiriam. E estenderam as suas mãos e tomaram o escrito do seio de Noh, seu pai.
+E chamou seus filhos, e se aproximaram dele, eles e os filhos deles. E dividiu a terra pela sorte que os seus três filhos possuiriam. E estenderam as suas mãos e tomaram o escrito do seio de Noh, seu pai.
 
 [Nota J08-N11](#j08-n11)
 
@@ -99,7 +99,7 @@ E ele chamou seus filhos, e eles se aproximaram dele, eles e os filhos deles. E 
 
 ወወፅአ ፡ በመጽሐፍ ፡ ዕፃሁ ፡ ለሴም ፡ ማእከለ ፡ ምድር ፡ ዘይእኅዝ ፡ ለርስቱ ፡ ወለውሉዱ ፡ ለትውልድ ፡ ዘለዓለም ። እማእከለ ፡ ደብረ ፡ ራፋ ፡ እሙፃአ ፡ ማይ ፡ እምፈለገ ፡ ጢና ፡ ወየሐውር ፡ መክፈልቱ ፡ መንገለ ፡ ዐረብ ፡ እንተ ፡ ማእከሉ ፡ ለዝ ፡ ፈለግ ። ወየሐውሩ ፡ እስከ ፡ ሶበ ፡ ይቀርቡ ፡ ኀበ ፡ ማየ ፡ ቀላያት ፡ እምኀበ ፡ ይወፅእ ፡ ዝንቱ ፡ ፈለግ ፡ እምኔሃ ። ይወፅእ ፡ ዝንቱ ፡ ፈለግ ፡ ወይክዑ ፡ ማያቲሁ ፡ ውስተ ፡ ባሕረ ፡ ሜአት ፡ ወየሐውር ፡ ዝንቱ ፡ ፈለግ ፡ እስከ ፡ ባሕር ፡ ዐቢይ ። ወኵሉ ፡ ዘመንገለ ፡ ደቡብ ፡ ለያፌት ። ወኵሉ ፡ ዘመንገለ ፡ ገጸ ፡ ሰሜን ፡ ለሴም ።
 
-E saiu no escrito a sorte de Sem: o meio da terra, que ele possuirá como sua herança e para seus filhos, para as gerações da eternidade. Do meio do monte Rafa, da saída da água, do rio Tina; e a sua parte vai para o ocidente pelo meio deste rio, e vão até chegarem às águas dos abismos, de onde este rio sai; este rio sai e derrama as suas águas no mar Meat, e este rio vai até o grande mar. E tudo o que [está] para o norte [é] de Yafet, e tudo o que [está] para a face do sul [é] de Sem.
+E saiu no escrito a sorte de Sem: o meio da terra, que ele possuirá como sua herança e para seus filhos, para as gerações da eternidade. Do meio do monte Rafa, da saída da água, do rio Tina; e a sua parte vai para o ocidente pelo meio deste rio, e vão até chegarem às águas dos abismos, de onde este rio sai; este rio sai e derramam as suas águas no mar Meat, e este rio vai até o grande mar. E tudo o que [está] para o norte [é] de Yafet, e tudo o que [está] para a face do sul [é] de Sem.
 
 [Nota J08-N12](#j08-n12)
 
@@ -307,7 +307,7 @@ CSCO510 p.50-57/PDF67-74, 8:9. በእኩይ: de modo mau; o apoio também (in a 
 
 ### J08-N10: Um de nós
 
-CSCO510 p.50-57/PDF67-74, 8:10. እንዘ ፡ ይነብር: enquanto estava; com eles suprido entre colchetes. ኀቤሆሙ pode ir com ተፈኖነ: os que fomos enviados a eles, como o apoio registra. Transcrição corrigida contra o impresso: recebido ኀቤሆሙ ።, impresso ኀቤሆሙ ፡; CSCO510 p.52/PDF69, linha 6, ampliação. Pontuação: divisor de palavra antes de 8:11.
+CSCO510 p.50-57/PDF67-74, 8:10. እንዘ ፡ ይነብር: enquanto estava; com eles suprido entre colchetes. ኀቤሆሙ pode ir com ተፈኖነ: os que fomos enviados a eles, como o apoio registra. Transcrição corrigida contra o impresso: recebido ኀቤሆሙ ።, impresso ኀቤሆሙ ፡; CSCO510 p.52/PDF69, linha 6, ampliação. Pontuação: divisor de palavra antes de 8:11. አሐዱ: um, cardinal, como no ano um de 10:18 e 24:1; ቀዳሚ é primeiro (F82).
 
 <a id="j08-n11"></a>
 
@@ -319,7 +319,7 @@ CSCO510 p.50-57/PDF67-74, 8:11. ዑፃዌ: sorte, sorteio; Leslau ʿəḍā p.57
 
 ### J08-N12: Norte e sul em Jubileus
 
-CSCO510 p.50-57/PDF67-74, 8:12. No ge’ez deste livro ደቡብ é o norte e ሰሜን o sul. Leslau dabub p.119/PDF171 e samen p.503/PDF555, imagens abertas, dão os dois sentidos a cada palavra; o contexto decide: a parte de Yafet fica ao norte e a de Sem ao sul, e o apoio CSCO511 p.52/PDF89 lê do mesmo modo. ወየሐውሩ ... እስከ ፡ ይቀርቡ: verbos no plural impessoal, vão até chegarem; o apoio dá one goes. Meat: grafia ሜአት; em 9:8 ሚአት. Transcrição corrigida contra o impresso: recebido ባሐር, impresso ባሕር; CSCO510 p.52/PDF69, linha 17, ampliação; sem lema para esta palavra; Leslau bāḥr p.91/PDF143. Segunda letra ሕ, com o gancho, diferente do ሐ de ወተሐውር: mar.
+CSCO510 p.50-57/PDF67-74, 8:12. No ge’ez deste livro ደቡብ é o norte e ሰሜን o sul. Leslau dabub p.119/PDF171 e samen p.503/PDF555, imagens abertas, dão os dois sentidos a cada palavra; o contexto decide: a parte de Yafet fica ao norte e a de Sem ao sul, e o apoio CSCO511 p.52/PDF89 lê do mesmo modo. ወየሐውሩ ... እስከ ፡ ይቀርቡ: verbos no plural impessoal, vão até chegarem; o apoio dá one goes. Meat: grafia ሜአት; em 9:8 ሚአት. Transcrição corrigida contra o impresso: recebido ባሐር, impresso ባሕር; CSCO510 p.52/PDF69, linha 17, ampliação; sem lema para esta palavra; Leslau bāḥr p.91/PDF143. Segunda letra ሕ, com o gancho, diferente do ሐ de ወተሐውር: mar. ወይክዑ ፡ ማያቲሁ: e derramam as suas águas; o verbo está no plural, e o sujeito pode ser impessoal ou as próprias águas (F71).
 
 <a id="j08-n13"></a>
 

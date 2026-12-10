@@ -19,7 +19,7 @@ E depois desta lei eu te fiz saber os dias dos sábados no deserto de Sina, que 
 
 ወሰንበታተ ፡ ምድርኒ ፡ ነገርኩከ ፡ በደብረ ፡ ሲና ፡ ወዓመታተ ፡ ኢዮቤሌዎኒ ፡ ውስተ ፡ ሰንበታተ ፡ ዓመታት ፡ ወዓመቶሰ ፡ ኢነገርናከ ፡ እስከ ፡ አመ ፡ ትበውኡ ፡ ውስተ ፡ ምድር ፡ እንተ ፡ ትእኅዙ ፡
 
-E também os sábados da terra eu te contei no monte Sina, e também os anos dos jubileus nos sábados de anos; e o ano dele, porém, não te contamos, até que entreis na terra que possuireis.
+E também os sábados da terra te contei no monte Sina, e também os anos dos jubileus nos sábados de anos; e o ano dele, porém, não te contamos, até que entreis na terra que possuireis.
 
 [Nota J50-N02](#j50-n02)
 
@@ -27,7 +27,7 @@ E também os sábados da terra eu te contei no monte Sina, e também os anos dos
 
 ወታሰነብት ፡ ምድርኒ ፡ ሰንበታቲሃ ፡ በነቢሮቶሙ ፡ ዲቤሃ ፡ ወዓመቶ ፡ ለኢዮቤል ፡ ያእምሩ ።
 
-E a terra também guardará os seus sábados quando eles habitarem sobre ela, e [que] conheçam o ano do jubileu.
+E a terra também guardará os seus sábados quando habitarem sobre ela, e [que] conheçam o ano do jubileu.
 
 [Nota J50-N03](#j50-n03)
 
@@ -35,7 +35,7 @@ E a terra também guardará os seus sábados quando eles habitarem sobre ela, e 
 
 በእንተዝ ፡ ሠራዕኩ ፡ ለከ ፡ ሱባዔ ፡ ዓመታት ፡ ወኢዮቤሌዎታተ ፡ አርብዓ ፡ ወተስዐቱ ፡ ኢዮቤሌዎታት ፡ እምነ ፡ መዋዕሊሁ ፡ ለአዳም ፡ እስከ ፡ ዛቲ ፡ ዕለት ፡ ወሱባዔ ፡ አሐዱ ፡ ወክልኤ ፡ ዓመታት ፡ ወዓዲ ፡ አርብዓ ፡ ዓመት ፡ ርሑቅ ፡ ለአእምሮ ፡ ትእዛዛተ ፡ እግዚአብሔር ፡ እስከ ፡ አመ ፡ ያዐድው ፡ ማዕዶተ ፡ ምድረ ፡ ከናአን ፡ ዐዲዎሙ ፡ ዮርዳኖስ ፡ ገጸ ፡ ዐረቢሁ ፡
 
-Por isso eu te ordenei as semanas de anos e os jubileus: quarenta e nove jubileus desde os dias de Adam até este dia, e uma semana e dois anos; e ainda quarenta anos [estão] longe, para aprender os mandamentos de Egziabher, até que [ele os] faça atravessar para além, [para] a terra de Kanaan, tendo eles atravessado o Yordanos para o lado ocidental dele.
+Por isso te ordenei as semanas de anos e os jubileus: quarenta e nove jubileus desde os dias de Adam até este dia, e uma semana e dois anos; e ainda quarenta anos [estão] longe, para aprender os mandamentos de Egziabher, até que [ele os] faça atravessar para além, [para] a terra de Kanaan, tendo [eles] atravessado o Yordanos para o lado ocidental dele.
 
 [Nota J50-N04](#j50-n04)
 
@@ -51,7 +51,7 @@ E os jubileus passarão até que Esrael seja puro de toda transgressão de forni
 
 ወናሁ ፡ ትእዛዘ ፡ ሰንበታትኒ ፡ ጸሐፍኩ ፡ ለከ ፡ ወኵሎ ፡ ፍትሐተ ፡ ሕገጊሁ ፡
 
-E eis que também o mandamento dos sábados eu te escrevi, e todas as regras das suas leis.
+E eis que também o mandamento dos sábados te escrevi, e todas as regras das suas leis.
 
 [Nota J50-N06](#j50-n06)
 
@@ -91,7 +91,7 @@ Porque [é] grande honra que Egziabher deu a Esrael para comer e para beber e pa
 
 ዝግብር ፡ ባሕቲቱ ፡ ይትገበር ፡ በመዋዕለ ፡ ሰንበታት ፡ በቤተ ፡ መቅደሱ ፡ ለእግዚአብሔር ፡ አምላክክሙ ፡ ከመ ፡ ያስተስርዩ ፡ ዲበ ፡ እስራኤል ፡ መባአ ፡ ወትረ ፡ ዕለተ ፡ እምዕለት ፡ ለተዝካር ፡ ዘይሠጠው ፡ ቅድመ ፡ እግዚአብሔር ፡ ወይትወከፎሙ ፡ ለዓለም ፡ ዕለተ ፡ እምዕለት ፡ በከመ ፡ ተአዘዝከ ፡
 
-Só este trabalho seja feito nos dias de sábados, na casa do santuário de Egziabher, vosso Amlak, para que façam expiação por Esrael com oferenda, continuamente, dia após dia, para memória que seja aceita diante de Egziabher; e ele os receba para sempre, dia após dia, como te foi ordenado.
+Só este trabalho seja feito nos dias de sábados, na casa do santuário de Egziabher, vosso Amlak, para que façam expiação por Esrael com oferenda, continuamente, dia após dia, para memória que seja aceita diante de Egziabher; e os receba para sempre, dia após dia, como te foi mandado.
 
 [Nota J50-N11](#j50-n11)
 
@@ -107,7 +107,7 @@ E todo homem que fizer trabalho, e quem andar em viagem, e quem trabalhar o camp
 
 ወሰብእ ፡ ዘይገብር ፡ ኵሎ ፡ ዘእምዝ ፡ በዕለተ ፡ ሰንበት ፡ ይሙት ። ከመ ፡ ይኩኑ ፡ ውሉደ ፡ እስራኤል ፡ እንዘ ፡ ያሰነብቱ ፡ በከመ ፡ ትእዛዛተ ፡ ሰንበታተ ፡ ምድር ፡ በከመ ፡ ተጽሕፈ ፡ እምውስተ ፡ ጽላት ፡ ዘወሀበኒ ፡ ውስተ ፡ እደዊየ ፡ ከመ ፡ እጽሐፍ ፡ ለከ ፡ ሕገገ ፡ ጊዜ ፡ ወጊዜ ፡ በበ ፡ ኩፋሌ ፡ መዋዕሊሁ ።
 
-E o homem que fizer qualquer coisa destas no dia de sábado, morra; para que os filhos de Esrael estejam guardando o sábado segundo os mandamentos dos sábados da terra, como foi escrito nas tábuas que ele me deu nas minhas mãos, para que eu te escrevesse as leis de cada tempo, segundo cada divisão dos seus tempos.
+E o homem que fizer qualquer coisa destas no dia de sábado, morra; para que os filhos de Esrael estejam guardando o sábado segundo os mandamentos dos sábados da terra, como foi escrito nas tábuas que me deu nas minhas mãos, para que te escrevesse as leis de cada tempo, segundo cada divisão dos seus tempos.
 
 [Nota J50-N13](#j50-n13)
 
@@ -159,7 +159,7 @@ CSCO510 p.251-255/PDF268-272, 50:7. ሰዱሰ ፡ ዕለተ: seis dias, acusativ
 
 ### J50-N08: Contaminar; palavra de trabalho; viagem; comércio; carregar
 
-CSCO510 p.251-255/PDF268-272, 50:8. ገመነ: contaminar, raiz de ግማኔ (Leslau gammana p.194/PDF246: pollute, profane, contaminate). ነገረ ፡ ምግባር: palavra de trabalho; ምግባር, obra, trabalho, ocupação, também negócio (məgbār p.178/PDF230), da raiz de ግብር, trabalho, deste capítulo; os manuscritos 20 25 35 44 58 têm o substantivo, os outros um verbo (CSCO511 p.326/PDF363). O primeiro português tinha negócio com [?]. ከመ: que, declarativo, o conteúdo da palavra. ገዪሶ: viagem [?]; o Leslau dá como sentido principal madrugar, fazer as coisas cedo, e viajar só como exemplo, e gays, jornada (gesa p.208/PDF260); o inglês dá set out on a trip. ገዪሶ é o infinitivo de gesa, com a forma de ሠዪጥ, vender, no mesmo versículo; o verbete dá ainda gayyasa (Lt), hurry in the morning, e, nas línguas vizinhas, o tigré gesa, walk, travel, e o tigrínia gesä, travel to a foreign country. O aparato (CSCO510 p.253/PDF270, ampliado) tem ገዪሰ em 21 35 38 63; 12 omite de ከመ até ገዪሶ, e 39 42 47 omitem de ከመ até o terceiro ባቲ. Fica [?]: o ge'ez não separa madrugar de partir. ሠዪጥ ፡ ወተሣይጦ: venda e comércio (śeṭa, vender; taśāyaṭa, comerciar, vender entre si p.540/PDF592); o primeiro português tinha compra, que o verbete não dá; a ordem é a do texto. ቀድሐ: tirar água (qadḥa p.420/PDF472). አስተዳለወ: preparar. ዘይጸውር: aquilo que carrega, oração relativa, objeto de levantar (ṣora p.567/PDF619); o primeiro português a lia como finalidade. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.251-255/PDF268-272, 50:8. ገመነ: contaminar, raiz de ግማኔ (Leslau gammana p.194/PDF246: pollute, profane, contaminate). ነገረ ፡ ምግባር: palavra de trabalho; ምግባር, obra, trabalho, ocupação, também negócio (məgbār p.178/PDF230), da raiz de ግብር, trabalho, deste capítulo; os manuscritos 20 25 35 44 58 têm o substantivo, os outros um verbo (CSCO511 p.326/PDF363). O primeiro português tinha negócio com [?]. ከመ: que, declarativo, o conteúdo da palavra. ገዪሶ: viagem [?]; o Leslau dá como sentido principal madrugar, fazer as coisas cedo, e viajar só como exemplo, e gays, jornada (gesa p.208/PDF260); o inglês dá set out on a trip. ገዪሶ é o infinitivo de gesa, com a forma de ሠዪጥ, vender, no mesmo versículo; o verbete dá ainda gayyasa (Lt), hurry in the morning, e, nas línguas vizinhas, o tigré gesa, walk, travel, e o tigrínia gesä, travel to a foreign country. O aparato (CSCO510 p.253/PDF270, ampliado) tem ገዪሰ em 21 35 38 63; 12 omite de ከመ até ገዪሶ, e 39 42 47 omitem de ከመ até o terceiro ባቲ. Fica [?]: o ge'ez não separa madrugar de partir. ሠዪጥ ፡ ወተሣይጦ: venda e comércio (śeṭa, vender; taśāyaṭa, comerciar, vender entre si p.540/PDF592); o primeiro português tinha compra, que o verbete não dá; a ordem é a do texto. ቀድሐ: tirar água (qadḥa p.420/PDF472). አስተዳለወ: preparar. ዘይጸውር: aquilo que carrega, oração relativa, objeto de levantar (ṣora p.567/PDF619); o primeiro português a lia como finalidade. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. ዘኒ ፡ አንሥአ: quem levantar; perfeito no ge’ez; o português usa o futuro do subjuntivo, porque é frase de lei para o futuro, como em 49:15, 49:17 e 49:19 (F72). ወእመኒ ፡ እምቤቱ: ou da sua casa; a fórmula disjuntiva absorve o ወ, exceção à F51 (F81).
 
 <a id="j50-n09"></a>
 
@@ -177,13 +177,13 @@ CSCO510 p.251-255/PDF268-272, 50:10. ክብር: honra. ጸግበ: saciar-se (Les
 
 ### J50-N11: Expiação; continuamente; aceita
 
-CSCO510 p.251-255/PDF268-272, 50:11. አስተስረየ: fazer expiação (Leslau ʾastasraya p.515/PDF567: make atonement, intercede). መባእ: oferenda, como 32. ወትረ: continuamente, advérbio; o primeiro português o fazia adjetivo. ዘይሠጠው: que seja aceita. O Leslau registra a raiz com ሰ: *saṭawa (K.Y), see tasaṭwa; tasaṭwa, accept, receive; səṭəw, acceptable, accepted, pleasant; səṭwat, acceptance, approval (p.519/PDF571); não há entrada com ሠ. O aparato (CSCO510 p.254/PDF271, ampliado) traz ይሰጠው, com ሰ, no manuscrito 20, ይሠጠዉ em 17 58 e ሠጠው em 21; a mesma troca de letra está em ሠራዊት (49:18), que o Leslau registra como sarwe. A letra do texto fica (F37). A forma exata do verbo não é lema; que seja aceita segue o sentido da família (acceptable) e o inglês acceptable. ተወከፈ: receber (tawakfa p.611/PDF663). በከመ ፡ ተአዘዝከ: como te foi ordenado; divisor final pelo impresso (ver a conferência). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ተአዘዝከ ።, impresso ተአዘዝከ ፡; CSCO510 p.254/PDF271, linha 15, ampliação a 5x. Pontuação: divisor de palavra no fim do versículo, como no impresso.
+CSCO510 p.251-255/PDF268-272, 50:11. አስተስረየ: fazer expiação (Leslau ʾastasraya p.515/PDF567: make atonement, intercede). መባእ: oferenda, como 32. ወትረ: continuamente, advérbio; o primeiro português o fazia adjetivo. ዘይሠጠው: que seja aceita. O Leslau registra a raiz com ሰ: *saṭawa (K.Y), see tasaṭwa; tasaṭwa, accept, receive; səṭəw, acceptable, accepted, pleasant; səṭwat, acceptance, approval (p.519/PDF571); não há entrada com ሠ. O aparato (CSCO510 p.254/PDF271, ampliado) traz ይሰጠው, com ሰ, no manuscrito 20, ይሠጠዉ em 17 58 e ሠጠው em 21; a mesma troca de letra está em ሠራዊት (49:18), que o Leslau registra como sarwe. A letra do texto fica (F37). A forma exata do verbo não é lema; que seja aceita segue o sentido da família (acceptable) e o inglês acceptable. ተወከፈ: receber (tawakfa p.611/PDF663). በከመ ፡ ተአዘዝከ: como te foi mandado; divisor final pelo impresso (ver a conferência). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ተአዘዝከ ።, impresso ተአዘዝከ ፡; CSCO510 p.254/PDF271, linha 15, ampliação a 5x. Pontuação: divisor de palavra no fim do versículo, como no impresso.
 
 <a id="j50-n12"></a>
 
 ### J50-N12: Trabalhos proibidos no sábado
 
-CSCO510 p.251-255/PDF268-272, 50:12. ይትቀነይ ፡ ወፍረ: trabalhar o campo (Leslau wafr p.606/PDF658: field, farmland); ተቀንየ, servir, como 48:18. ወእመሂ pelo impresso (ver a conferência). ይጼዐን: montar; o Leslau dá montar e embarcar à forma reflexiva taṣaʿna, e carregar à forma simples (ṣaʿana p.543/PDF595); com ዲበ ፡ ኵሉ ፡ እንስሳ, sobre qualquer animal, a forma é a de montar. ሐመር: navio (ḥamar p.234/PDF286). ሐረደ: abater, degolar (ḥarada p.241/PDF293). አሥገረ: capturar, como 26:4; አርዌ: animal selvagem (ʾarwe p.40/PDF92). ጾመ: jejuar (ṣoma p.566/PDF618). ፀብእ: guerra, como 20:2. O versículo não tem verbo principal: a sentença está em 50:13. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ወእመኒ, impresso ወእመሂ; CSCO510 p.255/PDF272, linha 4, ampliação a 5x e 10x; aparato: እመሂ³ om. 20. Última letra ሂ, igual a እመሂ ፡ አርዌ na mesma linha e diferente do ኒ de ዘወሀበኒ (linhas 8 e 9).
+CSCO510 p.251-255/PDF268-272, 50:12. ይትቀነይ ፡ ወፍረ: trabalhar o campo (Leslau wafr p.606/PDF658: field, farmland); ተቀንየ, servir, como 48:18. ወእመሂ pelo impresso (ver a conferência). ይጼዐን: montar; o Leslau dá montar e embarcar à forma reflexiva taṣaʿna, e carregar à forma simples (ṣaʿana p.543/PDF595); com ዲበ ፡ ኵሉ ፡ እንስሳ, sobre qualquer animal, a forma é a de montar. ሐመር: navio (ḥamar p.234/PDF286). ሐረደ: abater, degolar (ḥarada p.241/PDF293). አሥገረ: capturar, como 26:4; አርዌ: animal selvagem (ʾarwe p.40/PDF92). ጾመ: jejuar (ṣoma p.566/PDF618). ፀብእ: guerra, como 20:2. O versículo não tem verbo principal: a sentença está em 50:13. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ወእመኒ, impresso ወእመሂ; CSCO510 p.255/PDF272, linha 4, ampliação a 5x e 10x; aparato: እመሂ³ om. 20. Última letra ሂ, igual a እመሂ ፡ አርዌ na mesma linha e diferente do ኒ de ዘወሀበኒ (linhas 8 e 9). ዘሂ ፡ አሥገረ: quem capturar; perfeito no ge’ez; o português usa o futuro do subjuntivo, porque é frase de lei para o futuro, como em 49:15, 49:17 e 49:19 (F72). ወእመሂ ... ወእመሂ: seja... seja; a fórmula disjuntiva absorve o ወ, exceção à F51 (F81).
 
 <a id="j50-n13"></a>
 

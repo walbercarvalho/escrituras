@@ -131,7 +131,7 @@ Então dirão: Os antigos, os dias deles [eram] muitos, até dez centenas de ano
 
 ወበይእቲ ፡ ትውልድ ፡ ይከውኑ ፡ ደቂቅ ፡ እንዘ ፡ ይዛለፉ ፡ አበዊሆሙ ፡ ወአዕሩጊሆሙ ፡ በእንተ ፡ ኀጢአት ፡ ወበእንተ ፡ ዐመፃ ፡ ወበእንተ ፡ ንባበ ፡ አፉሆሙ ፡ ወበእንተ ፡ እከያት ፡ ዐበይት ፡ ዘእሙንቱ ፡ ይገብሩ ። ወበእንተ ፡ ኀዲጎቶሙ ፡ ሥርዓተ ፡ ዘተካየደ ፡ እግዚአብሔር ። ማእከሎሙ ፡ ወማእከሎ ፡ ከመ ፡ ይዕቀቡ ፡ ወይግበሩ ፡ ኵሎ ፡ ትእዛዞ ፡ ወሥርዓቶ ፡ ወኵሎ ፡ ሕጎ ፡ ወአልቦ ፡ ተግኅሦ ፡ ፀጋመ ፡ ወየማነ ፡
 
-E naquela geração as crianças estarão repreendendo os seus pais e os seus anciãos, por causa do pecado e por causa da injustiça, e por causa da palavra da boca deles, e por causa das grandes maldades que eles fazem, e por terem abandonado a ordenação que Egziabher pactuou entre eles e entre ele, para que guardassem e fizessem todo o seu mandamento, e a sua ordenação, e toda a sua lei, e sem desvio à esquerda nem à direita.
+E naquela geração as crianças estarão repreendendo os seus pais e os seus velhos, por causa do pecado e por causa da injustiça, e por causa da palavra da boca deles, e por causa das grandes maldades que eles fazem, e por terem abandonado a ordenação que Egziabher pactuou entre eles e entre ele, para que guardassem e fizessem todo o seu mandamento, e a sua ordenação, e toda a sua lei, e sem desvio à esquerda nem à direita.
 
 [Nota J23-N16](#j23-n16)
 
@@ -259,7 +259,7 @@ E os seus ossos repousarão na terra, e o seu espírito multiplicará regozijo; 
 
 ወአንተኒ ፡ ሙሴ ፡ ጸሐፍ ፡ ዘንተ ፡ ቃላተ ፡ እስመ ፡ ከመዝ ፡ ጽሑፍ ፡ ውእቱ ፡ ወየዐርጉ ፡ ውስተ ፡ ስምዐ ፡ ጽላተ ፡ ሰማይ ፡ ለትውልድ ፡ ዘለዓለም ።
 
-E tu, Muse, escreve estas palavras, pois assim está escrito, e sobem ao testemunho das tábuas do céu, para geração eterna.
+E tu também, Muse, escreve estas palavras, pois assim está escrito, e sobem ao testemunho das tábuas do céu, para geração eterna.
 
 [Nota J23-N32](#j23-n32)
 
@@ -359,7 +359,7 @@ CSCO510 p.125-132/PDF142-149, 23:15. ዐሠርቱ ፡ ምእት: dez centenas, l
 
 ### J23-N16: Repreendendo
 
-CSCO510 p.125-132/PDF142-149, 23:16. ይዛለፉ: forma do recíproco tazālafa (Leslau zalafa p.636-637/PDF688-689: rebuke, reprove; tazālafa, quarrel, reprove continually, reproach). Repreendendo fica, com o objeto os seus pais e os seus anciãos. ንባበ ፡ አፉሆሙ: a palavra da boca deles. Depois de እግዚአብሔር o impresso traz ።, conferido; o português não corta a frase ali.
+CSCO510 p.125-132/PDF142-149, 23:16. ይዛለፉ: forma do recíproco tazālafa (Leslau zalafa p.636-637/PDF688-689: rebuke, reprove; tazālafa, quarrel, reprove continually, reproach). Repreendendo fica, com o objeto os seus pais e os seus velhos. ንባበ ፡ አፉሆሙ: a palavra da boca deles. Depois de እግዚአብሔር o impresso traz ።, conferido; o português não corta a frase ali. አዕሩጊሆሙ: os seus velhos (Leslau ʾaraga, ʾaragāwi, pl. ʾaʿrug p.37/PDF89: old, old person, elder); distinto de ሊቃናት, anciãos, em 23:19 (F75).
 
 <a id="j23-n17"></a>
 
@@ -377,7 +377,7 @@ CSCO510 p.125-132/PDF142-149, 23:18. ዘርአ ፡ ወይን: semente de videira
 
 ### J23-N19: Contenderão
 
-CSCO510 p.125-132/PDF142-149, 23:19. ይትባአሱ: contenderão, uns com outros (Leslau tabaʾasa p.82/PDF134: fight with one another, quarrel, contend). ሊቃናት: anciãos (Leslau liq, plural liqānāt, p.317/PDF369: chief, elder). ኢዮቤሌው: retificado contra o impresso. Transcrição corrigida contra o impresso: recebido ኵነኔ ።, impresso ኵነኔ ፡; CSCO510 p.129/PDF146, linha 12, ampliação. Pontuação: divisor de palavra no fim do versículo, como no impresso.
+CSCO510 p.125-132/PDF142-149, 23:19. ይትባአሱ: contenderão, uns com outros (Leslau tabaʾasa p.82/PDF134: fight with one another, quarrel, contend). ሊቃናት: anciãos (Leslau liq, plural liqānāt, p.317/PDF369: chief, elder). ኢዮቤሌው: retificado contra o impresso. Transcrição corrigida contra o impresso: recebido ኵነኔ ።, impresso ኵነኔ ፡; CSCO510 p.129/PDF146, linha 12, ampliação. Pontuação: divisor de palavra no fim do versículo, como no impresso. ሊቃናት: anciãos (Leslau liq, pl. liqānāt p.317/PDF369: chief, senior, old man, elder); distinto de አዕሩግ, velhos, em 23:16 (F75).
 
 <a id="j23-n20"></a>
 

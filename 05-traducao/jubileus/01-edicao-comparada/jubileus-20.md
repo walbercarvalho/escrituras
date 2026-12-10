@@ -19,7 +19,7 @@ E no quadragésimo segundo jubileu, no primeiro ano da sétima semana, Abreham c
 
 ወአዘዞሙ ፡ ከመ ፡ ይዕቀቡ ፡ ፍኖተ ፡ እግዚአብሔር ፡ ከመ ፡ ይግበሩ ፡ ጽድቀ ፡ ወያፍቅር ፡ አሐዱ ፡ አሐዱ ፡ ቢጾ ፡ ወከመ ፡ ይኩኑ ፡ ከማሁ ፡ በውስተ ፡ ኵሉ ፡ ፀብእ ፡ ከመ ፡ ይሖሩ ፡ ዲበ ፡ አሐዱ ፡ አሐዱ ፡ ላዕሌሆሙ ፡ ወለገቢረ ፡ ፍትሕ ፡ ወጽድቅ ፡ በዲበ ፡ ምድር ፡
 
-E ordenou-lhes que guardassem o caminho de Egziabher, que praticassem a justiça e que cada um amasse o seu próximo, e que fossem assim em toda guerra, para irem contra cada um [que esteja] contra eles[?], e para fazer juízo e justiça sobre a terra;
+E mandou-lhes que guardassem o caminho de Egziabher, que praticassem a justiça e que cada um amasse o seu próximo, e que fossem assim em toda guerra, para irem contra cada um [que esteja] contra eles[?], e para fazer juízo e justiça sobre a terra;
 
 [Nota J20-N02](#j20-n02)
 
@@ -27,7 +27,7 @@ E ordenou-lhes que guardassem o caminho de Egziabher, que praticassem a justiça
 
 ከመ ፡ ይክስቡ ፡ ውሉዶሙ ፡ በኪዳን ፡ እንተ ፡ ተካየደ ፡ ምስሌሆሙ ፡ ወከመ ፡ ኢይትዐደዉ ፡ የማነ ፡ ወፀጋመ ፡ እምኵሎን ፡ ፍናዌ ፡ ዘአዘዘነ ፡ እግዚአብሔር ፡ ወከመ ፡ ንትዐቀብ ፡ እምኵሉ ፡ ዝሙት ፡ ወርኵስ ፡ ወከመ ፡ ንኅድግ ፡ እማእከሌነ ፡ ኵሎ ፡ ርኵሰ ፡ ወዝሙተ ።
 
-que circuncidassem os seus filhos segundo a aliança que [Egziabher] pactuou com eles, e que não se desviassem à direita nem à esquerda de todos os caminhos que Egziabher nos ordenou; e que nos guardássemos de toda fornicação e impureza, e que deixássemos do meio de nós toda impureza e fornicação.
+que circuncidassem os seus filhos segundo a aliança que [Egziabher] pactuou com eles, e que não se desviassem à direita nem à esquerda de todos os caminhos que Egziabher nos mandou; e que nos guardássemos de toda fornicação e impureza, e que deixássemos do meio de nós toda impureza e fornicação.
 
 [Nota J20-N03](#j20-n03)
 

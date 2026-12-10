@@ -109,3 +109,11 @@ Valem também estas leituras ([relatório](revisao/revisor/RELATORIO.md)):
 Valem também estas leituras:
 
 - ሰገደ: com ለ, prostrar-se a; com ቅድመ, diante de (F61). Mudaram 19:6, 20:8, 20:9, 26:23, 26:24, 31:22, 33:23, 36:5 e 43:8.
+
+### Decisões de Walber F67 a F82, 10/12/2026 (pontos dos lotes)
+
+Valem também estas leituras:
+
+- Pronome sujeito sem par no ge’ez: sai quando a frase fica clara; [ele] entre colchetes quando sem ele não se sabe quem age (F70); 244 trocas na varredura do livro (registro pron-propostas.json).
+- አዘዘ: mandar; ሠርዐ: ordenar, ou estabelecer onde já estava (F79). 52 trocas em 50 unidades; as formas de ሠርዐ (34 unidades) ficaram ordenar. Dar ordens (22:25, 36:17) e as ordens (25:7) ficaram como perífrase.
+- ነገረ: contar, sempre; o nome ነገር fica palavra, coisa ou relato, pelo sentido (F80). Mudaram 1:4, 1:5, 4:18, 4:24, 26:3, 30:21, 31:1, 31:15, 35:5, 35:6, 36:3, 39:18, 40:12, 41:16 e 49:22.

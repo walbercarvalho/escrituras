@@ -59,7 +59,7 @@ E Laba disse a Yaaqob: Não é assim na nossa terra, dar a mais nova antes da ma
 
 ወአንተኒ ፡ አዝዝ ፡ ለደቂቀ ፡ እስራኤል ። ወኢይግበሩ ፡ ዘንተ ፡ ቃለ ፡ ወኢይንሥኡ ፡ ወኢየሀቡ ፡ እንተ ፡ ትንእስ ፡ ዘእንበለ ፡ ያቅድሙ ፡ እንተ ፡ ትልህቅ ፡ እስመ ፡ እኩይ ፡ ጥቀ ።
 
-E tu também, ordena aos filhos de Esrael, e não façam esta coisa: e não tomem nem deem a mais nova sem que ponham antes a mais velha, pois [é] muito mau.
+E tu também, manda aos filhos de Esrael, e não façam esta coisa: e não tomem nem deem a mais nova sem que ponham antes a mais velha, pois [é] muito mau.
 
 [Nota J28-N07](#j28-n07)
 
@@ -91,7 +91,7 @@ E serviu sete anos, segunda vez, por Rahel, pois Leya lhe fora dada em vão.
 
 ወአርኀወ ፡ እግዚአብሔር ፡ ማሕፀነ ፡ ልያ ፡ ወፀንሰት ፡ ወወለደት ፡ ለያዕቆብ ፡ ወልደ ፡ ወጸውዐ ፡ ስሞ ፡ ሮቤል ። አመ ፡ ዐሡሩ ፡ ወረቡዑ ፡ ለወርኅ ፡ ታስዕ ፡ በቀዳሚ ፡ ዓመት ፡ ዘሱባዔ ፡ ሣልስ ።
 
-E Egziabher abriu a madre de Leya, e ela concebeu e deu à luz para Yaaqob um filho, e ele chamou o seu nome Robel (Rúben), no décimo quarto [dia] do nono mês, no primeiro ano da terceira semana.
+E Egziabher abriu a madre de Leya, e concebeu e deu à luz para Yaaqob um filho, e [ele] chamou o seu nome Robel (Rúben), no décimo quarto [dia] do nono mês, no primeiro ano da terceira semana.
 
 [Nota J28-N11](#j28-n11)
 
@@ -107,7 +107,7 @@ E a madre de Rahel, porém, estava fechada, pois Egziabher viu que Leya era odia
 
 ወደገመ ፡ ያዕቆብ ፡ ቦአ ፡ ኀበ ፡ ልያ ፡ ወፀንሰት ፡ ወወለደት ፡ ለያዕቆብ ፡ ወልደ ፡ ካልአ ፡ ወጸውዐ ፡ ስሞ ፡ ስምዖን ። አመ ፡ ዕሥራ ፡ ወአሐቲ ፡ ዘወርኅ ፡ ዓሥር ፡ ወበሣልስ ፡ ዓመቱ ፡ ለዝ ፡ ሱባዔ ።
 
-E Yaaqob tornou a entrar até Leya, e ela concebeu e deu à luz para Yaaqob um segundo filho, e ele chamou o seu nome Semon (Simeão), no vigésimo primeiro [dia] do décimo mês, e no terceiro ano desta semana.
+E Yaaqob tornou a entrar até Leya, e concebeu e deu à luz para Yaaqob um segundo filho, e [ele] chamou o seu nome Semon (Simeão), no vigésimo primeiro [dia] do décimo mês, e no terceiro ano desta semana.
 
 [Nota J28-N13](#j28-n13)
 
@@ -115,7 +115,7 @@ E Yaaqob tornou a entrar até Leya, e ela concebeu e deu à luz para Yaaqob um s
 
 ወደገመ ፡ ያዕቆብ ፡ ወቦአ ፡ ኀበ ፡ ልያ ፡ ወፀንሰት ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ ሣልሰ ፡ ወጸውዐ ፡ ስሞ ፡ ሌዊ ። በሠርቀ ፡ ወርኅ ፡ ቀዳሚ ፡ በሳድስ ፡ ዓመት ፡ ዘዝ ፡ ሱባዔ ።
 
-E Yaaqob tornou e entrou até Leya, e ela concebeu e deu-lhe à luz um terceiro filho, e ele chamou o seu nome Lewi (Levi), no início do primeiro mês[?], no sexto ano desta semana.
+E Yaaqob tornou e entrou até Leya, e concebeu e deu-lhe à luz um terceiro filho, e [ele] chamou o seu nome Lewi (Levi), no início do primeiro mês[?], no sexto ano desta semana.
 
 [Nota J28-N14](#j28-n14)
 
@@ -123,7 +123,7 @@ E Yaaqob tornou e entrou até Leya, e ela concebeu e deu-lhe à luz um terceiro 
 
 ወደገመ ፡ ካዕበ ፡ ወቦአ ፡ ኀቤሃ ፡ ወወለደት ፡ ወልደ ፡ ራብዐ ። ወጸውዐ ፡ ስሞ ፡ ይሁዳ ፡ በዐሡሩ ፡ ወኀሙሱ ፡ ለወርኅ ፡ ሣልስ ፡ በቀዳሚ ፡ ዓመት ፡ ዘሱባዔ ፡ ራብዕ ።
 
-E tornou outra vez e entrou até ela, e ela deu à luz um quarto filho; e ele chamou o seu nome Yehuda (Judá), no décimo quinto [dia] do terceiro mês, no primeiro ano da quarta semana.
+E tornou outra vez e entrou até ela, e deu à luz um quarto filho; e [ele] chamou o seu nome Yehuda (Judá), no décimo quinto [dia] do terceiro mês, no primeiro ano da quarta semana.
 
 [Nota J28-N15](#j28-n15)
 
@@ -139,7 +139,7 @@ E em tudo isto Rahel tinha inveja de Leya, pois ela não dava à luz. E disse a 
 
 ወሶበ ፡ ርእየት ፡ ራሔል ፡ ከመ ፡ ወለደት ፡ ልያ ፡ ደቀ ፡ አርባዕተ ፡ ለያዕቆብ ፡ ሮቤልሃ ፡ ወስምዖንሃ ፡ ወሌዊሃ ፡ ወይሁዳሃ ። ወትቤሎ ፡ ባእ ፡ ኀበ ፡ ባላን ፡ አመትየ ፡ ወትፀንስ ፡ ወትወልድ ፡ ሊተ ፡ ወልደ ፡
 
-E quando Rahel viu que Leya dera à luz quatro meninos para Yaaqob, Robel e Semon e Lewi e Yehuda, e disse-lhe: Entra até Balan, minha serva, e ela conceberá e dará à luz para mim um filho.
+E quando Rahel viu que Leya dera à luz quatro meninos para Yaaqob, Robel e Semon e Lewi e Yehuda, e disse-lhe: Entra até Balan, minha serva, e conceberá e dará à luz para mim um filho.
 
 [Nota J28-N17](#j28-n17)
 
@@ -147,7 +147,7 @@ E quando Rahel viu que Leya dera à luz quatro meninos para Yaaqob, Robel e Semo
 
 ወቦአ ፡ ወፀንሰት ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ። ወጸውዐ ፡ ስሞ ፡ ዳን ። አመ ፡ ተሱዑ ፡ ለወርኅ ፡ ሳድስ ፡ በሳድስ ፡ ዓመት ፡ ዘሱባዔ ፡ ሣልስ ።
 
-E entrou, e ela concebeu e deu-lhe à luz um filho, e ele chamou o seu nome Dan, no nono [dia] do sexto mês, no sexto ano da terceira semana.
+E entrou, e concebeu e deu-lhe à luz um filho, e [ele] chamou o seu nome Dan, no nono [dia] do sexto mês, no sexto ano da terceira semana.
 
 [Nota J28-N18](#j28-n18)
 
@@ -155,7 +155,7 @@ E entrou, e ela concebeu e deu-lhe à luz um filho, e ele chamou o seu nome Dan,
 
 ወደገመ ፡ ያዕቆብ ፡ ካዕበ ፡ ወቦአ ፡ ኀበ ፡ ባላ ፡ ወፀንሰት ፡ ወወለደት ፡ ወልደ ፡ ዳግመ ፡ ለያዕቆብ ፡ ወጸውዐት ፡ ስሞ ፡ ራሔል ፡ ንፍታሌም ፡ በኀሙሱ ፡ ለወርኅ ፡ ሳብዕ ፡ በካልእ ፡ ዓም ፡ ዘሱባዔ ፡ ራብዕ ።
 
-E Yaaqob tornou outra vez e entrou até Bala (Bila), e ela concebeu e deu à luz um filho, segunda vez, para Yaaqob; e Rahel chamou o seu nome Neftalem (Naftali), no quinto [dia] do sétimo mês, no segundo ano da quarta semana.
+E Yaaqob tornou outra vez e entrou até Bala (Bila), e concebeu e deu à luz um filho, segunda vez, para Yaaqob; e Rahel chamou o seu nome Neftalem (Naftali), no quinto [dia] do sétimo mês, no segundo ano da quarta semana.
 
 [Nota J28-N19](#j28-n19)
 
@@ -163,7 +163,7 @@ E Yaaqob tornou outra vez e entrou até Bala (Bila), e ela concebeu e deu à luz
 
 ወሶበ ፡ ርእየት ፡ ልያ ፡ ከመ ፡ መከነት ፡ ወኢትወልድ ፡ ቀንአት ፡ ይእቲኒ ፡ ለራሔል ፡ ወወሀበት ፡ ይእቲኒ ፡ ዘለፋሃ ፡ ላእኪታ ፡ ለያዕቆብ ፡ ብእሲተ ፡ ወፀንሰት ፡ ወወለደት ፡ ወልደ ፡ ወጸውዐት ፡ ስሞ ፡ ልያ ፡ ጋድ ፡ አመ ፡ ዐሡሩ ፡ ወሰኑዩ ፡ ለወርኅ ፡ ሳምን ፡ በሣልስ ፡ ዓመት ፡ ዘሱባዔ ፡ ራብዕ ።
 
-E quando Leya viu que se tornara estéril e não dava à luz, teve inveja também ela de Rahel, e deu também ela Zalafa, sua criada, a Yaaqob [por] mulher; e ela concebeu e deu à luz um filho, e Leya chamou o seu nome Gad (Gade), no décimo segundo [dia] do oitavo mês, no terceiro ano da quarta semana.
+E quando Leya viu que se tornara estéril e não dava à luz, teve inveja também ela de Rahel, e deu também ela Zalafa, sua criada, a Yaaqob [por] mulher; e concebeu e deu à luz um filho, e Leya chamou o seu nome Gad (Gade), no décimo segundo [dia] do oitavo mês, no terceiro ano da quarta semana.
 
 [Nota J28-N20](#j28-n20)
 
@@ -171,7 +171,7 @@ E quando Leya viu que se tornara estéril e não dava à luz, teve inveja també
 
 ወደገመ ፡ ቦአ ፡ ኀቤሃ ፡ ወፀንሰት ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ ካልአ ፡ ወጸውዐት ፡ ስሞ ፡ ልያ ፡ አሴር ፡ በሰኑዩ ፡ ለወርኅ ፡ ዘዐሠርቱ ፡ ወአሐዱ ፡ በዓመት ፡ ኃምስ ፡ ዘሱባዔ ፡ ራብዕ ።
 
-E tornou a entrar até ela, e ela concebeu e deu-lhe à luz um segundo filho, e Leya chamou o seu nome Aser, no segundo [dia] do décimo primeiro mês, no quinto ano da quarta semana.
+E tornou a entrar até ela, e concebeu e deu-lhe à luz um segundo filho, e Leya chamou o seu nome Aser, no segundo [dia] do décimo primeiro mês, no quinto ano da quarta semana.
 
 [Nota J28-N21](#j28-n21)
 
@@ -179,7 +179,7 @@ E tornou a entrar até ela, e ela concebeu e deu-lhe à luz um segundo filho, e 
 
 ወቦአ ፡ ያዕቆብ ፡ ኀበ ፡ ልያ ፡ ወፀንሰት ፡ ወወለደት ፡ ለያዕቆብ ፡ ወልደ ፡ ወጸውዐ ፡ ስሞ ፡ ይሳኮር ፡ በረቡዑ ፡ ለኃምስ ፡ ወርኅ ፡ በዓመት ፡ ራብዕ ፡ ዘሱባዔ ፡ ራብዕ ። ወወሀበቶ ፡ ለሐፃኒት ።
 
-E Yaaqob entrou até Leya, e ela concebeu e deu à luz para Yaaqob um filho, e ele chamou o seu nome Yesakor (Issacar), no quarto [dia] do quinto mês, no quarto ano da quarta semana. E deu-o a uma ama.
+E Yaaqob entrou até Leya, e concebeu e deu à luz para Yaaqob um filho, e [ele] chamou o seu nome Yesakor (Issacar), no quarto [dia] do quinto mês, no quarto ano da quarta semana. E deu-o a uma ama.
 
 [Nota J28-N22](#j28-n22)
 
@@ -187,7 +187,7 @@ E Yaaqob entrou até Leya, e ela concebeu e deu à luz para Yaaqob um filho, e e
 
 ወቦአ ፡ ያዕቆብ ፡ ዳግመ ፡ ኀቤሃ ፡ ወፀንሰት ፡ ወወለደት ፡ ክልኤተ ፡ ወልደ ፡ ወወለተ ፡ ወጸውዐት ፡ ስሞ ፡ ለወልድ ፡ ዛብሎን ፡ ወለወለት ፡ ዲና ፡ ስማ ። በሳብዕ ፡ ወርኅ ፡ ዘሳብዕ ፡ ዓመት ፡ በሳድስ ፡ ሱባዔ ፡ ዘራብዕ ።
 
-E Yaaqob entrou de novo até ela, e ela concebeu e deu à luz dois, um filho e uma filha; e chamou o nome do filho Zablon (Zebulom), e da filha, Dina (Diná) o seu nome, no sétimo [dia] do sétimo mês, no sexto ano da quarta semana.
+E Yaaqob entrou de novo até ela, e concebeu e deu à luz dois, um filho e uma filha; e chamou o nome do filho Zablon (Zebulom), e da filha, Dina (Diná) o seu nome, no sétimo [dia] do sétimo mês, no sexto ano da quarta semana.
 
 [Nota J28-N23](#j28-n23)
 
@@ -203,7 +203,7 @@ E Egziabher teve clemência de Rahel e abriu a sua madre; e ela concebeu e deu �
 
 ወበመዋዕለ ፡ ተወልደ ፡ ዮሴፍ ፡ ይቤ ፡ ያዕቆብ ፡ ለላባ ፡ ሀበኒ ፡ አንስትያየ ፡ ወውሉድየ ፡ ወእሖር ፡ ኀበ ፡ አቡየ ፡ ይስሐቅ ፡ ወእግበር ፡ ሊተ ፡ ቤተ ፡ እስመ ፡ ፈጸምኩ ፡ ዓመታተ ፡ ዘተቀነይኩ ፡ ለከ ፡ ህየንተ ፡ ክልኤቲ ፡ አዋልዲከ ፡ ወአሐውር ፡ ቤተ ፡ አቡየ ።
 
-E nos dias em que nasceu Yosef, Yaaqob disse a Laba: Dá-me as minhas mulheres e os meus filhos, para que eu vá para junto do meu pai Yeshaq e faça para mim uma casa, pois completei os anos em que te servi em troca das tuas duas filhas; e irei à casa do meu pai.
+E nos dias em que nasceu Yosef, Yaaqob disse a Laba: Dá-me as minhas mulheres e os meus filhos, para que vá para junto do meu pai Yeshaq e faça para mim uma casa, pois completei os anos em que te servi em troca das tuas duas filhas; e irei à casa do meu pai.
 
 [Nota J28-N25](#j28-n25)
 

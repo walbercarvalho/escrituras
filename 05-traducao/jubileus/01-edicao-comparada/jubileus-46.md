@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወኮነ ፡ እምድኅረ ፡ ሞተ ፡ ያዕቆብ ፡ በዝኁ ፡ ውሉደ ፡ እስራኤል ፡ በምድረ ፡ ግብጽ ፡ ወኮኑ ፡ ሕዝበ ፡ ብዙኀ ፡ ወኮኑ ፡ ኵሎሙ ፡ ዕሩያነ ፡ በልቦሙ ፡ ከመ ፡ ያፍቅር ፡ እኅው ፡ እኅዋሁ ፡ ወከመ ፡ ይትራዳእ ፡ ብእሲ ፡ ምስለ ፡ እኁሁ ፡ ወበዝኁ ፡ ወፈድፋዱ ፡ ጥቀ ። ወዐሠርተ ፡ ሱባዔ ፡ ዓመታት ፡ ኵሎ ፡ መዋዕለ ፡ ሕይወቱ ፡ ለዮሴፍ ።
 
-E aconteceu, depois que Yaaqob morreu, os filhos de Esrael multiplicaram-se na terra do Gebts, e tornaram-se um povo numeroso, e foram todos concordes no seu coração, de modo que o irmão amava o seu irmão, e que o homem se ajudava com o seu irmão; e multiplicaram-se e cresceram muito, e dez semanas de anos[?], todos os dias da vida de Yosef.
+E aconteceu, depois que Yaaqob morreu, os filhos de Esrael multiplicaram-se na terra do Gebts, e tornaram-se um povo numeroso, e foram todos concordes no seu coração, de modo que o irmão amava os seus irmãos, e que o homem se ajudava com o seu irmão; e multiplicaram-se e cresceram muito, e dez semanas de anos[?], todos os dias da vida de Yosef.
 
 [Nota J46-N01](#j46-n01)
 
@@ -43,7 +43,7 @@ E morreu, e todos os seus irmãos, e toda aquela geração.
 
 ወአዘዞሙ ፡ ለውሉደ ፡ እስራኤል ፡ ዘእንበለ ፡ ይሙት ፡ ከመ ፡ ይሰዱ ፡ አዕጽምቲሁ ፡ በመዋዕል ፡ አመ ፡ ይወፅኡ ፡ እምድረ ፡ ግብጽ ።
 
-E ordenou aos filhos de Esrael, antes de morrer, que levassem os ossos dele nos dias em que saíssem da terra do Gebts.
+E mandou aos filhos de Esrael, antes de morrer, que levassem os ossos dele nos dias em que saíssem da terra do Gebts.
 
 [Nota J46-N05](#j46-n05)
 
@@ -59,7 +59,7 @@ E fê-los jurar acerca dos ossos dele, pois sabia que [os do] Gebts não voltari
 
 ወስእነ ፡ በዊአ ፡ እስመ ፡ ነግሠ ፡ ካልእ ፡ ሐዲስ ፡ ንጉሥ ፡ ለግብጽ ፡ ወኀየለ ፡ እምኔሁ ፡ ወገብአ ፡ ምድረ ፡ ከናአን ፡ ወተዐጽወ ፡ አናቅጸ ፡ ግብጽ ፡ ወአልቦ ፡ ዘይወፅእ ፡ ወአልቦ ፡ ዘይበውእ ፡ ውስተ ፡ ግብጽ ።
 
-E não pôde entrar, pois reinou outro rei, novo, sobre o Gebts, e foi mais forte que ele; e ele voltou à terra de Kanaan, e foram fechadas as portas do Gebts, e não havia quem saísse e não havia quem entrasse no Gebts.
+E não pôde entrar, pois reinou outro rei, novo, sobre o Gebts, e foi mais forte que ele; e voltou à terra de Kanaan, e foram fechadas as portas do Gebts, e não havia quem saísse e não havia quem entrasse no Gebts.
 
 [Nota J46-N07](#j46-n07)
 
@@ -99,7 +99,7 @@ E o rei de Kanaan venceu o rei do Gebts, e fechou as portas do Gebts.
 
 ወኀለየ ፡ ኅሊና ፡ እኩየ ፡ ላዕለ ፡ ውሉደ ፡ እስራኤል ፡ ከመ ፡ ያሕምሞሙ ፡ ወይቤሎሙ ፡ ለሰብአ ፡ ግብጽ ፡
 
-E ele pensou um pensamento mau contra os filhos de Esrael, para os afligir, e disse aos homens do Gebts:
+E pensou um pensamento mau contra os filhos de Esrael, para os afligir, e disse aos homens do Gebts:
 
 [Nota J46-N12](#j46-n12)
 
@@ -107,7 +107,7 @@ E ele pensou um pensamento mau contra os filhos de Esrael, para os afligir, e di
 
 ናሁ ፡ ሕዝበ ፡ ውሉደ ፡ እስራኤል ፡ ልህቁ ፡ ወበዝኁ ፡ እምኔነ ፡ ንዑ ፡ ንጠበብ ፡ ላዕሌሆሙ ፡ ዘእንበለ ፡ ይብዝኁ ፡ ወናሕምሞሙ ፡ በቅኔ ፡ ዘእንበለ ፡ ይምጽአነ ፡ ቀትል ፡ ወእሙንቱኒ ፡ ዘእንበለ ፡ ይፅብኡነ ፡ ወእመ ፡ አኮሰ ፡ እሙንቱኒ ፡ ይዴመሩ ፡ ምስለ ፡ ፀር ፡ ወይወፅኡ ፡ እምድርነ ፡ እስመ ፡ ልቦሙ ፡ ወገጾሙ ፡ ውስተ ፡ ምድረ ፡ ከናአን ፡
 
-Eis: o povo dos filhos de Esrael cresceu e multiplicou-se mais que nós. Vinde, sejamos astutos contra eles antes que se multipliquem, e aflijamo-los com trabalho, antes que nos venha guerra e antes que eles também nos ataquem; e, se não, porém, eles também se juntarão ao inimigo e sairão da nossa terra, pois o coração deles e o rosto deles [estão] na terra de Kanaan.
+Eis: o povo dos filhos de Esrael cresceram e multiplicaram-se mais que nós. Vinde, sejamos astutos contra eles antes que se multipliquem, e aflijamo-los com trabalho, antes que nos venha guerra e antes que eles também nos ataquem; e, se não, porém, eles também se juntarão ao inimigo e sairão da nossa terra, pois o coração deles e o rosto deles [estão] na terra de Kanaan.
 
 [Nota J46-N13](#j46-n13)
 
@@ -141,7 +141,7 @@ E os homens do Gebts tinham por impuros os filhos de Esrael.
 
 ### J46-N01: Concordes; ajudar-se; crescer; dez semanas de anos
 
-CSCO510 p.237-239/PDF254-256, 46:1. ዕሩያነ: concordes, como 43:14; o inglês parafraseia (CSCO511 p.300/PDF337). ይትራዳእ ፡ ብእሲ ፡ ምስለ ፡ እኁሁ: que o homem se ajudava com o seu irmão (Leslau radʾa, tarādəʾa p.462/PDF514: help one another, render mutual help); o primeiro português perdeu o recíproco e o segundo ከመ. ፈድፋዱ: cresceram (fadfada p.155/PDF207: increase, become numerous, multiply). ወዐሠርተ ፡ ሱባዔ ፡ ዓመታት ፡ ኵሎ ፡ መዋዕለ: o primeiro português fez da frase uma oração nominal, dez semanas de anos [foram] todos os dias da vida de Yosef; mas ኵሎ está no acusativo, que marca duração, e Yosef vive cento e dez anos (46:3), não setenta. O texto liga a frase ao verbo anterior, como o CSCO511 p.300/PDF337, que traduz even for ten weeks of years e diz que a oração nominal mal cabe no contexto. A conjunção está em quase todos os manuscritos; Charles a suprimiu. Aparato (CSCO510 p.237/PDF254, ampliado): ወ antes de ዐሠርተ omitido em 35 58; ዐሠርቱ, nominativo, em 12 48; ኵሉ, nominativo, em 39 42 47 48 63, e ወ antes de ኵሎ em 12; + ዓመታት depois de ኵሎ em 47; መዋዕሊሁ por መዋዕለ ፡ ሕይወቱ em 44. O texto-base tem os dois acusativos, ዐሠርተ e ኵሎ, que sustentam a duração; os nominativos de parte dos manuscritos sustentam a oração nominal. A conta com os anos de 46:3 continua sem explicação no próprio texto. O fragmento 2Q20 1 conserva parte da frase. Fica [?]. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.237-239/PDF254-256, 46:1. ዕሩያነ: concordes, como 43:14; o inglês parafraseia (CSCO511 p.300/PDF337). ይትራዳእ ፡ ብእሲ ፡ ምስለ ፡ እኁሁ: que o homem se ajudava com o seu irmão (Leslau radʾa, tarādəʾa p.462/PDF514: help one another, render mutual help); o primeiro português perdeu o recíproco e o segundo ከመ. ፈድፋዱ: cresceram (fadfada p.155/PDF207: increase, become numerous, multiply). ወዐሠርተ ፡ ሱባዔ ፡ ዓመታት ፡ ኵሎ ፡ መዋዕለ: o primeiro português fez da frase uma oração nominal, dez semanas de anos [foram] todos os dias da vida de Yosef; mas ኵሎ está no acusativo, que marca duração, e Yosef vive cento e dez anos (46:3), não setenta. O texto liga a frase ao verbo anterior, como o CSCO511 p.300/PDF337, que traduz even for ten weeks of years e diz que a oração nominal mal cabe no contexto. A conjunção está em quase todos os manuscritos; Charles a suprimiu. Aparato (CSCO510 p.237/PDF254, ampliado): ወ antes de ዐሠርተ omitido em 35 58; ዐሠርቱ, nominativo, em 12 48; ኵሉ, nominativo, em 39 42 47 48 63, e ወ antes de ኵሎ em 12; + ዓመታት depois de ኵሎ em 47; መዋዕሊሁ por መዋዕለ ፡ ሕይወቱ em 44. O texto-base tem os dois acusativos, ዐሠርተ e ኵሎ, que sustentam a duração; os nominativos de parte dos manuscritos sustentam a oração nominal. A conta com os anos de 46:3 continua sem explicação no próprio texto. O fragmento 2Q20 1 conserva parte da frase. Fica [?]. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. እኅዋሁ: os seus irmãos, plural no ge’ez (F71).
 
 <a id="j46-n02"></a>
 
@@ -213,7 +213,7 @@ CSCO510 p.237-239/PDF254-256, 46:12. ወኀለየ: ele pensou; o sujeito gramati
 
 ### J46-N13: Astúcia; trabalho; guerra; inimigo
 
-CSCO510 p.237-239/PDF254-256, 46:13. ንጠበብ: sejamos astutos (Leslau taṭababa p.585/PDF637: be cunning, deal craftily). ወናሕምሞሙ: e aflijamo-los, subjuntivo como ንጠበብ; o primeiro português pôs futuro. ቅኔ: trabalho, como o glossário; o inglês dá slavery. ቀትል: guerra (qatl p.451/PDF503: battle, war). ይፅብኡነ: nos ataquem (ṣabʾa p.544/PDF596: make war, attack). ይዴመሩ: se juntarão (tadammara p.135/PDF187: ally oneself). ፀር: inimigo (ḍar p.152/PDF204); Charles emendou para nosso inimigo, forma de três manuscritos; o CSCO511 p.302-303/PDF339-340 mantém ፀር. Divisor final pelo impresso. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.237-239/PDF254-256, 46:13. ንጠበብ: sejamos astutos (Leslau taṭababa p.585/PDF637: be cunning, deal craftily). ወናሕምሞሙ: e aflijamo-los, subjuntivo como ንጠበብ; o primeiro português pôs futuro. ቅኔ: trabalho, como o glossário; o inglês dá slavery. ቀትል: guerra (qatl p.451/PDF503: battle, war). ይፅብኡነ: nos ataquem (ṣabʾa p.544/PDF596: make war, attack). ይዴመሩ: se juntarão (tadammara p.135/PDF187: ally oneself). ፀር: inimigo (ḍar p.152/PDF204); Charles emendou para nosso inimigo, forma de três manuscritos; o CSCO511 p.302-303/PDF339-340 mantém ፀር. Divisor final pelo impresso. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. ሕዝብ, singular, com verbo no plural no ge’ez; o português segue o número do texto, concordância pelo sentido (F71).
 
 <a id="j46-n14"></a>
 

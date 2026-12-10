@@ -27,7 +27,7 @@ E a terra secou. E na terra do Gebts, porém, havia alimento, pois Yosef ajuntar
 
 ወመጽኡ ፡ ግብጽ ፡ ኀበ ፡ ዮሴፍ ፡ ከመ ፡ የሀቦሙ ፡ ሲሲተ ፡ ወከሠተ ፡ መዛግብተ ፡ ኀበ ፡ ሀሎ ፡ ሥርናይ ፡ ዘቀዳሚ ፡ ዓመት ፡ ወሤጠ ፡ ለአሕዛበ ፡ ምድር ፡ በወርቅ ።
 
-E vieram [os do] Gebts a Yosef para que lhes desse alimento; e ele abriu os depósitos onde estava o trigo do primeiro ano e vendeu às nações da terra por ouro.
+E vieram [os do] Gebts a Yosef para que lhes desse alimento; e abriu os depósitos onde estava o trigo do primeiro ano e vendeu às nações da terra por ouro.
 
 [Nota J42-N03](#j42-n03)
 
@@ -59,7 +59,7 @@ E depois soltou-os, e reteve Semon só, e os nove irmãos dele enviou.
 
 ወመልአ ፡ አሕስሊሆሙ ፡ ሥርናየ ፡ ወወርቆሙሂ ፡ ወደየ ፡ ሎሙ ፡ ውስተ ፡ አሕስሊሆሙ ፡ ወኢያእመሩ ።
 
-E encheu os sacos deles de trigo, e o ouro deles também lhes pôs nos sacos deles, e eles não [o] souberam.
+E encheu os sacos deles de trigo, e o ouro deles também lhes pôs nos sacos deles, e não [o] souberam.
 
 [Nota J42-N07](#j42-n07)
 
@@ -67,7 +67,7 @@ E encheu os sacos deles de trigo, e o ouro deles também lhes pôs nos sacos del
 
 ወአዘዞሙ ፡ ከመ ፡ ያምጽኡ ፡ እኅዋሆሙ ፡ ዘይንእስ ፡ እስመ ፡ ነገርዎ ፡ ከመ ፡ ሀሎ ፡ አቡሆሙ ፡ ሕያው ፡ ወእኁሆሙ ፡ ዘይንእስ ።
 
-E ordenou-lhes que trouxessem o irmão deles, o menor, pois lhe tinham contado que o pai deles estava vivo, e o irmão deles, o menor.
+E mandou-lhes que trouxessem o irmão deles, o menor, pois lhe tinham contado que o pai deles estava vivo, e o irmão deles, o menor.
 
 [Nota J42-N08](#j42-n08)
 
@@ -83,7 +83,7 @@ E subiram da terra do Gebts e chegaram à terra de Kanaan, e contaram ao pai del
 
 ወይቤ ፡ ያዕቆብ ፡ አምከንክሙኒኬ ፡ ወዮሴፍኒ ፡ ኢሀሎ ፡ ወስምዖንሂ ፡ ኢሀሎ ፡ ወብንያምሃኒ ፡ ትነሥእዎ ፡ ላዕሌየኬ ፡ ኮነ ፡ እከይክሙ ።
 
-E Yaaqob disse: Então me deixastes sem filhos! E Yosef também não existe, e Semon também não existe, e Benyam também tomareis! Sobre mim, então, veio a vossa maldade.
+E Yaaqob disse: Pois me deixastes sem filhos! E Yosef também não existe, e Semon também não existe, e Benyam também tomareis! Sobre mim, pois, veio a vossa maldade.
 
 [Nota J42-N10](#j42-n10)
 
@@ -91,7 +91,7 @@ E Yaaqob disse: Então me deixastes sem filhos! E Yosef também não existe, e S
 
 ወይቤ ፡ ኢየሐውር ፡ ወልድየ ፡ ምስሌክሙ ፡ እመቦ ፡ ከመ ፡ ደወየ ። እስመ ፡ ክልኤተ ፡ ወለደት ፡ እሞሙ ፡ ወአሐዱ ፡ ተሐጕለ ፡ ወዘንተኒ ፡ ትነሥኡኒ ፡ እመቦ ፡ ከመ ፡ ፈፀነ ፡ በፍኖት ፡ ወታወርዱ ፡ ሊተ ፡ ርስእየ ፡ በሐዘን ፡ ውስተ ፡ ሞት ።
 
-E disse: O meu filho não irá convosco; talvez adoeça. Pois dois deu à luz a mãe deles, e um pereceu, e este também me tomais; talvez fique febril no caminho, e me fareis descer a minha velhice com tristeza à morte.
+E disse: O meu filho não irá convosco; se acaso adoecer. Pois dois deu à luz a mãe deles, e um pereceu, e este também me tomais; se acaso ficar febril no caminho, e me fareis descer a minha velhice com tristeza à morte.
 
 [Nota J42-N11](#j42-n11)
 
@@ -107,7 +107,7 @@ Pois viu que o ouro deles voltara todo[?] na sua bolsa, e por isso temeu enviá-
 
 ወዐባርኒ ፡ በዝኀ ፡ ወኀየለ ፡ በምድረ ፡ ከናአን ፡ ወበኵሉ ፡ ምድር ፡ ዘእንበለ ፡ ምድረ ፡ ግብጽ ። እስመ ፡ ብዙኃን ፡ እምውሉደ ፡ ግብጽ ፡ ዘገቡ ፡ ዘርኦሙ ፡ ለሲሲት ፡ እምዘ ፡ ርእይዎ ፡ ለዮሴፍ ፡ ከመ ፡ ያስተጋብእ ፡ ዘርአ ፡ ወይሠይም ፡ ውስተ ፡ መዛግብት ፡ ወየዐቅብ ፡ ለዓመተ ፡ ዐባር ።
 
-E a fome também aumentou e se fortaleceu na terra de Kanaan e em toda a terra, exceto a terra do Gebts. Pois muitos dos filhos do Gebts armazenaram a sua semente para alimento, desde que viram Yosef ajuntar semente, e pô-[la] nos depósitos, e guardá-[la] para os anos de fome.
+E a fome também aumentou e se fortaleceu na terra de Kanaan e em toda a terra, exceto a terra do Gebts. Pois muitos dos filhos do Gebts armazenaram a sua semente para alimento, desde que viram Yosef ajuntar semente, e pô-[la] nos depósitos, e guardá-[la] para o ano de fome.
 
 [Nota J42-N13](#j42-n13)
 
@@ -155,7 +155,7 @@ E Robel disse: Dá-mo na minha mão; e, se não to fizer voltar, mata os meus do
 
 ወቀርበ ፡ ይሁዳ ፡ ወይቤ ፡ ፈንዎ ፡ ምስሌነ ፡ ወለእመ ፡ ኢያግባእክዎ ፡ ለከ ፡ እቡሰ ፡ እኩን ፡ በቅድሜከ ፡ ኵሎ ፡ መዋዕለ ፡ ሕይወትየ ።
 
-E Yehuda aproximou-se e disse: Envia-o conosco; e, se não to fizer voltar, transgressor seja eu diante de ti todos os dias da minha vida.
+E Yehuda aproximou-se e disse: Envia-o conosco; e, se não to fizer voltar, transgressor seja [eu] diante de ti todos os dias da minha vida.
 
 [Nota J42-N19](#j42-n19)
 
@@ -171,7 +171,7 @@ E enviou-o com eles no segundo ano desta semana, no início do mês[?], e chegar
 
 ወበጽሑ ፡ ወቆሙ ፡ ቅድመ ፡ ዮሴፍ ፡ ወርእየ ፡ ብንያምሃ ፡ እኅዋሁ ፡ ወአእመሮ ፡ ወይቤሎሙ ፡ ዝኑ ፡ እኁክሙ ፡ ዘይንእስ ፡ ወይቤልዎ ፡ ውእቱ ። ወይቤ ፡ እግዚአብሔር ፡ ይሣሀልከ ፡ ወልድየ ፡
 
-E chegaram e ficaram de pé diante de Yosef, e ele viu Benyam, seu irmão, e reconheceu-o, e disse-lhes: É este o vosso irmão, o menor? E disseram-lhe: [É] ele. E disse: Egziabher tenha misericórdia de ti, meu filho.
+E chegaram e ficaram de pé diante de Yosef, e viu Benyam, seu irmão, e reconheceu-o, e disse-lhes: É este o vosso irmão, o menor? E disseram-lhe: [É] ele. E disse: Egziabher tenha misericórdia de ti, meu filho.
 
 [Nota J42-N21](#j42-n21)
 
@@ -203,7 +203,7 @@ E comeram e beberam, e levantaram-se, e pernoitaram junto aos seus jumentos.
 
 ወኀለየ ፡ ዮሴፍ ፡ ኅሊና ፡ በዘ ፡ ያአምር ፡ ኅሊናሆሙ ፡ እመቦ ፡ ኅሊና ፡ ሰላም ፡ በበይናቲሆሙ ። ወይቤሎ ፡ ለብእሲ ፡ ዘላዕለ ፡ ቤቱ ፡ ምላእ ፡ ሎሙ ፡ ኵሎ ፡ አሕስሊሆሙ ፡ እክለ ፡ ወወርቆሙኒ ፡ አግብእ ፡ ሎሙ ፡ ማእከለ ፡ መዋዲቶሙ ፡ ወኮራ ፡ በዘ ፡ እሰቲ ፡ ደይ ፡ ውስተ ፡ ሐስለ ፡ ዘይንእስ ፡ ኮራ ፡ ብሩር ፡ ወፈንዎሙ ።
 
-E Yosef pensou um pensamento pelo qual conhecesse o pensamento deles, se havia pensamento de paz entre eles. E disse ao homem que [estava] sobre a sua casa: Enche-lhes todos os sacos deles de mantimento, e o ouro deles também faze-lhes voltar no meio das suas vasilhas, e a taça em que eu bebo põe no saco do menor, a taça de prata; e envia-os.
+E Yosef pensou um pensamento pelo qual conhecesse o pensamento deles, se havia pensamento de paz entre eles. E disse ao homem que [estava] sobre a sua casa: Enche-lhes todos os sacos deles de mantimento, e o ouro deles também faze-lhes voltar no meio das suas vasilhas, e a taça em que bebo põe no saco do menor, a taça de prata; e envia-os.
 
 [Nota J42-N25](#j42-n25)
 
@@ -265,15 +265,15 @@ CSCO510 p.220-224/PDF237-241, 42:9. መኰንነ ፡ ብሔር: o governante da 
 
 <a id="j42-n10"></a>
 
-### J42-N10: Deixar sem filhos; então
+### J42-N10: Deixar sem filhos; pois
 
-CSCO510 p.220-224/PDF237-241, 42:10. አምከንክሙኒ: deixastes-me sem filhos (Leslau makana, ʾamkana p.339/PDF391: be barren, be childless, be bereaved; causativo, deprive of children). -ኬ: então, partícula que o texto põe no verbo e em ላዕሌየኬ; o primeiro português a deixou cair, e o texto agora a traz nas duas ocorrências. O latim lê Benjamin, se o tomardes, e e completais a vossa maldade (CSCO511 p.279/PDF316). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.220-224/PDF237-241, 42:10. አምከንክሙኒ: deixastes-me sem filhos (Leslau makana, ʾamkana p.339/PDF391: be barren, be childless, be bereaved; causativo, deprive of children). -ኬ: pois (F68), partícula que o texto põe no verbo e em ላዕሌየኬ; o primeiro português a deixou cair, e o texto agora a traz nas duas ocorrências. O latim lê Benjamin, se o tomardes, e e completais a vossa maldade (CSCO511 p.279/PDF316). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j42-n11"></a>
 
 ### J42-N11: Adoecer; ficar febril; me
 
-CSCO510 p.220-224/PDF237-241, 42:11. ደወየ: adoeça (Leslau dawaya p.145/PDF197: be sick, fall sick, suffer). ፈፀነ: fique febril, como o glossário (34:13); o CSCO511 p.279-280/PDF316-317 nota que o etíope é mais específico que o latim e a LXX, alguma doença. ሊተ: me, dativo de interesse; o primeiro português o deixou cair. ሞት: morte; o latim tem infernum, o Sheol de Gn 42:38, e o CSCO511 julga a palavra etíope uma interpretação. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.220-224/PDF237-241, 42:11. ደወየ: adoecer (Leslau dawaya p.145/PDF197: be sick, fall sick, suffer). ፈፀነ: ficar febril, como o glossário (34:13); o CSCO511 p.279-280/PDF316-317 nota que o etíope é mais específico que o latim e a LXX, alguma doença. ሊተ: me, dativo de interesse; o primeiro português o deixou cair. ሞት: morte; o latim tem infernum, o Sheol de Gn 42:38, e o CSCO511 julga a palavra etíope uma interpretação. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. እመቦ ፡ ከመ: se acaso, como 14:22 e 44:3; o português tinha talvez (F76).
 
 <a id="j42-n12"></a>
 
@@ -285,7 +285,7 @@ CSCO510 p.220-224/PDF237-241, 42:12. ኵሉ: todo, ou cada um. O primeiro portug
 
 ### J42-N13: Armazenar; desde que
 
-CSCO510 p.220-224/PDF237-241, 42:13. ዘገቡ: armazenaram, como o glossário (40:4); o latim custodierunt, guardaram, é secundário (CSCO511 p.281/PDF318). እምዘ: desde que; o latim ex quo apoia a forma do texto contra a variante dos manuscritos 9 17 38 63.
+CSCO510 p.220-224/PDF237-241, 42:13. ዘገቡ: armazenaram, como o glossário (40:4); o latim custodierunt, guardaram, é secundário (CSCO511 p.281/PDF318). እምዘ: desde que; o latim ex quo apoia a forma do texto contra a variante dos manuscritos 9 17 38 63. ለዓመተ ፡ ዐባር: para o ano de fome, singular no ge’ez; o português tinha os anos (F71).
 
 <a id="j42-n14"></a>
 

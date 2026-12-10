@@ -53,3 +53,11 @@ Data: 08/12/2026. CSCO510 p.213-216/PDF230-233, imagens abertas na conferência 
 ## 40:13
 
 ወአስተጋብአ ፡ ዮሴፍ ፡ ሲሲተ ፡ ለሀገር ፡ ውስተ ፡ ሀገር, e Yosef ajuntou alimento de cidade em cidade. እስከ ፡ መልአ ፡ ሥርናይ, até que se encheu [de] trigo; ሥርናይ, trigo; o sujeito de መልአ não está dito; a frase pode ser o trigo encheu [os celeiros]. እስከ ፡ ሶበ ፡ ይስእኑ ፡ ኆልቆቶ ፡ ወሰፊረ, até que não podiam contá-lo e medir. እምነ ፡ ብዝኁ, por causa da sua quantidade.
+
+### Decisões de Walber F67 a F82, 10/12/2026 (pontos dos lotes)
+
+Valem também estas leituras:
+
+- ክረምት: invernos, sempre (F74); 40:11 e 40:12 deixaram anos.
+- ነገረ: contar, sempre; o nome ነገር fica palavra, coisa ou relato, pelo sentido (F80). Mudaram 1:4, 1:5, 4:18, 4:24, 26:3, 30:21, 31:1, 31:15, 35:5, 35:6, 36:3, 39:18, 40:12, 41:16 e 49:22.
+- Por regra fechada (AGENTS, passo 5, e glossário): ይኩን jussivo, seja (26:28, 26:33); subjuntivos de 37:12; [com] em 43:9; ለነ, de nós, em 43:11 e 43:13; Amlak por Deus em 44:5 e 45:3; por causa da fome em 40:4, como 42:17 e 45:8.

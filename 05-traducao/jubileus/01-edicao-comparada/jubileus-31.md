@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወበሠርቀ ፡ ወርኅ ፡ ነገረ ፡ ያዕቆብ ፡ ለኵሉ ፡ ሰብአ ፡ ቤቱ ፡ እንዘ ፡ ይብል ፡ ንጽሑ ፡ ወወልጡ ፡ አልባሲክሙ ፡ ወተንሢአነ ፡ ንዕርግ ፡ ቤቴል ፡ በኀበ ፡ ጸለይኩ ፡ ሎቱ ፡ ጸሎተ ፡ አመ ፡ ዕለተ ፡ ጐየይኩ ፡ እምገጸ ፡ ዔሳው ፡ እኁየ ፡ ዘውእቱ ፡ ምስሌየ ፡ ወሜጠኒ ፡ ውስተ ፡ ዛቲ ፡ ምድር ፡ በሰላም ፡ ወአሰስሉ ፡ አማልክተ ፡ ነኪር ፡ እለ ፡ ማእከሌክሙ ።
 
-E no início do mês[?], Yaaqob falou a todas as pessoas da sua casa, dizendo: Purificai-vos e trocai as vossas roupas, e, levantando-nos, subamos a Betel, onde fiz um voto a ele no dia em que fugi da face de Esaw, meu irmão, [a ele] que esteve comigo e me fez voltar a esta terra em paz; e removei os deuses estrangeiros que [estão] no meio de vós.
+E no início do mês[?], Yaaqob contou a todas as pessoas da sua casa, dizendo: Purificai-vos e trocai as vossas roupas, e, levantando-nos, subamos a Betel, onde fiz um voto a ele no dia em que fugi da face de Esaw, meu irmão, [a ele] que esteve comigo e me fez voltar a esta terra em paz; e removei os deuses estrangeiros que [estão] no meio de vós.
 
 [Nota J31-N01](#j31-n01)
 
@@ -19,7 +19,7 @@ E no início do mês[?], Yaaqob falou a todas as pessoas da sua casa, dizendo: P
 
 ወመሰውዎሙ ፡ ለአማልክተ ፡ ነኪር ፡ ወዘውስተ ፡ እዘኒሆሙ ፡ ወዘውስተ ፡ ክሳውዲሆሙ ፡ ወጣዖተ ፡ ዘሰረቀት ፡ ራሔል ፡ እምኀበ ፡ ላባ ፡ አቡሃ ፡ ወወሀበት ፡ ኵሎ ፡ ለያዕቆብ ፡ ወአውዐዮ ፡ ወጸተሞ ፡ ወአማስኖ ፡ ወኀብኦ ፡ ታሕተ ፡ ድርዮስ ፡ ዘሀሎ ፡ ውስተ ፡ ምድረ ፡ ሰቂሞን ።
 
-E derreteram[?] os deuses estrangeiros, e o que [estava] nas suas orelhas e o que [estava] nos seus pescoços, e os ídolos que Rahel roubou de junto de Laba, seu pai; e ela deu tudo a Yaaqob, e ele o queimou, e despedaçou, e arruinou, e escondeu-o debaixo do carvalho que está na terra de Saqimon.
+E derreteram[?] os deuses estrangeiros, e o que [estava] nas suas orelhas e o que [estava] nos seus pescoços, e os ídolos que Rahel roubou de junto de Laba, seu pai; e deu tudo a Yaaqob, e [ele] o queimou, e despedaçou, e arruinou, e escondeu-o debaixo do carvalho que está na terra de Saqimon.
 
 [Nota J31-N02](#j31-n02)
 
@@ -35,7 +35,7 @@ E subiu no início do sétimo mês a Betel, e construiu um altar no lugar onde d
 
 ወይቤ ፡ ይስሐቅ ፡ ይምጻእ ፡ ወልድየ ፡ ያዕቆብ ፡ ወእርአዮ ፡ ዘእንበለ ፡ እሙት ።
 
-E Yeshaq disse: Venha o meu filho Yaaqob, e eu o verei antes que eu morra.
+E Yeshaq disse: Venha o meu filho Yaaqob, e o verei antes que morra.
 
 [Nota J31-N04](#j31-n04)
 
@@ -67,7 +67,7 @@ E viu os dois filhos dele e reconheceu-os, e disse-lhe: Estes, porém, são os t
 
 ወቦአ ፡ ያዕቆብ ፡ ኀበ ፡ ይስሐቅ ፡ አቡሁ ፡ ውስተ ፡ ጽርሑ ፡ ኀበ ፡ ይሰክብ ፡ ህየ ። ወክልኤቱ ፡ ደቂቁ ፡ ምስሌሁ ። ወአኀዘ ፡ እደ ፡ አቡሁ ፡ ወደኒኖ ፡ ሰዐሞ ፡ ወተሰቅለ ፡ ይስሐቅ ፡ ውስተ ፡ ክሳደ ፡ ያዕቆብ ፡ ወልዱ ፡ ወበከየ ፡ ዲበ ፡ ክሳዱ ፡
 
-E Yaaqob entrou até Yeshaq, seu pai, no seu quarto, onde ele se deitava ali, e os seus dois filhos com ele; e pegou a mão de seu pai e, inclinando-se, beijou-o; e Yeshaq lançou-se ao pescoço de Yaaqob, seu filho, e chorou sobre o seu pescoço.
+E Yaaqob entrou até Yeshaq, seu pai, no seu quarto, onde se deitava ali, e os seus dois filhos com ele; e pegou a mão de seu pai e, inclinando-se, beijou-o; e Yeshaq lançou-se ao pescoço de Yaaqob, seu filho, e chorou sobre o seu pescoço.
 
 [Nota J31-N08](#j31-n08)
 
@@ -91,7 +91,7 @@ E contou-lhe que verdadeiramente eles eram seus filhos: E de verdade viste que v
 
 ወቀርቡ ፡ ኀቤሁ ፡ ወተመይጠ ፡ ወሰዐሞሙ ፡ ወሐቀፎሙ ፡ ለኵሎሙ ፡ ኅቡረ ።
 
-E aproximaram-se dele, e ele voltou-se, e beijou-os, e abraçou-os a todos juntos.
+E aproximaram-se dele, e voltou-se, e beijou-os, e abraçou-os a todos juntos.
 
 [Nota J31-N11](#j31-n11)
 
@@ -123,7 +123,7 @@ E Egziabher te dê, a ti e à tua descendência, grandeza grande para honra; e a
 
 ወመኳንንተ ፡ ወመሳፍንተ ፡ ወመላእክተ ፡ ይከውኑ ፡ ለኵሉ ፡ ዘርአ ፡ ውሉደ ፡ ያዕቆብ ፡ ቃሎ ፡ ለእግዚአብሔር ፡ በጽድቅ ፡ ይነግሩ ፡ ወኵሎ ፡ ኵነኔሁ ፡ በጽድቅ ፡ ይኴንኑ ። ወይነግሩ ፡ ፍናዊየ ፡ ለያዕቆብ ፡ ወአሰርየ ፡ ለእስራኤል ፡ በረከቱ ፡ ለእግዚአብሔር ፡ ይትወሀብ ፡ ውስተ ፡ አፉሆሙ ፡ ከመ ፡ ይባርኩ ፡ ኵሎ ፡ ዘርአ ፡ ለፍቁር ።
 
-E serão governantes, e juízes, e chefes para toda a descendência dos filhos de Yaaqob; a palavra de Egziabher dirão com justiça, e todo o seu julgamento julgarão com justiça. E dirão os meus caminhos a Yaaqob e as minhas veredas a Esrael; a bênção de Egziabher será dada na boca deles, para abençoarem toda a descendência do amado.
+E serão governantes, e juízes, e chefes para toda a descendência dos filhos de Yaaqob; a palavra de Egziabher contarão com justiça, e todo o seu julgamento julgarão com justiça. E contarão os meus caminhos a Yaaqob e as minhas veredas a Esrael; a bênção de Egziabher será dada na boca deles, para abençoarem toda a descendência do amado.
 
 [Nota J31-N15](#j31-n15)
 
@@ -139,7 +139,7 @@ A ti, a tua mãe chamou o teu nome Lewi, e verdadeiramente chamou o teu nome: un
 
 ወኵሎሙ ፡ እለ ፡ ይጸልኡከ ፡ ቅድሜከ ፡ ይደቁ ፡ ወኵሎሙ ፡ ፀርከ ፡ ይሠረዉ ፡ ወይትሐጐሉ ፡ ዘይባርከከ ፡ ቡሩክ ፡ ወኵሉ ፡ ሕዝብ ፡ ዘይረግሙከ ፡ ይኩኑ ፡ ርጉማነ ።
 
-E todos os que te odeiam caiam diante de ti, e todos os teus adversários sejam extirpados e pereçam; quem te abençoa [seja] abençoado, e todo povo que te amaldiçoa seja amaldiçoado.
+E todos os que te odeiam caiam diante de ti, e todos os teus adversários sejam extirpados e pereçam; quem te abençoa [seja] abençoado, e todo povo que te amaldiçoam sejam amaldiçoados.
 
 [Nota J31-N17](#j31-n17)
 
@@ -147,7 +147,7 @@ E todos os que te odeiam caiam diante de ti, e todos os teus adversários sejam 
 
 ወለይሁዳሂ ፡ ይቤሎ ፡ የሀብከ ፡ እግዚአብሔር ፡ ኀይለ ፡ ወጽንዐ ፡ ከመ ፡ ትኪዶሙ ፡ ለኵሎሙ ፡ እለ ፡ ይጸልኡከ ፡ መኰንነ ፡ ኩን ፡ አንተ ፡ ወአሐዱ ፡ እምነ ፡ ውሉድከ ፡ ለውሉደ ፡ ያዕቆብ ፡ ስምከ ፡ ወስመ ፡ ውሉድከ ፡ ይኩን ፡ ዘየሐውር ፡ ወዘያንሶሱ ፡ ውስተ ፡ ኵላ ፡ ምድር ፡ ወአህጉር ። አሜሃ ፡ ይፈርሁ ፡ አሕዛብ ፡ እምቅድመ ፡ ገጽከ ፡ ወይትሀወኩ ፡ ኵሎሙ ፡ አሕዛብ ፡ ወኵሉ ፡ ሕዝብ ፡ ይትሀወኩ ።
 
-E a Yehuda também disse: Egziabher te dê força e firmeza para pisares todos os que te odeiam; sê governante, tu e um dos teus filhos, para os filhos de Yaaqob; o teu nome e o nome dos teus filhos seja [o] que vai e percorre toda a terra e as cidades. Então as nações temerão diante da tua face, e todas as nações se perturbarão, e todo povo se perturbará.
+E a Yehuda também disse: Egziabher te dê força e firmeza para pisares todos os que te odeiam; sê governante, tu e um dos teus filhos, para os filhos de Yaaqob; o teu nome e o nome dos teus filhos seja [o] que vai e percorre toda a terra e as cidades. Então as nações temerão diante da tua face, e todas as nações se perturbarão, e todo povo se perturbarão.
 
 [Nota J31-N18](#j31-n18)
 
@@ -219,7 +219,7 @@ E de manhã Yaaqob contou a seu pai Yeshaq o voto que fizera a Egziabher, e a vi
 
 ወይቤ ፡ ይስሐቅ ፡ ለያዕቆብ ፡ ወልዱ ፡ ኢይክል ፡ መጺአ ፡ ምስሌከ ፡ እስመ ፡ ረሣእኩ ፡ ወኢይክል ፡ ተዐግሦ ፡ በፍኖት ፡ ሖር ፡ ወልድየ ፡ በሰላም ፡ እስመ ፡ ወልደ ፡ ምእት ፡ ወስሳ ፡ ወኀምስቱ ፡ ዓመት ፡ አነ ። ዮም ፡ ኢይክል ፡ እንከ ፡ ነጊደ ፡ ጸዐና ፡ ለእምከ ፡ ወትሖር ፡ ምስሌከ ፡
 
-E Yeshaq disse a Yaaqob, seu filho: Não posso ir contigo, pois envelheci e não posso suportar o caminho. Vai, meu filho, em paz, pois eu [sou] filho de cento e sessenta e cinco anos; hoje já não posso viajar. Carrega a tua mãe, e que ela vá contigo.
+E Yeshaq disse a Yaaqob, seu filho: Não posso ir contigo, pois envelheci e não posso suportar o caminho. Vai, meu filho, em paz, pois eu [sou] filho de cento e sessenta e cinco anos; hoje já não posso viajar. Carrega a tua mãe, e que vá contigo.
 
 [Nota J31-N27](#j31-n27)
 
@@ -365,13 +365,13 @@ CSCO510 p.169-175/PDF186-192, 31:16. ልጹቅ: unido (Leslau ləṣuq p.319/PDF
 
 ### J31-N17: Caiam; adversários
 
-CSCO510 p.169-175/PDF186-192, 31:17. ይደቁ: caiam; o lema é wadqa, imperfeito yədaq (Leslau p.604/PDF656: fall, fall down). ፀር: adversário. ይሠረዉ ፡ ወይትሐጐሉ: sejam extirpados e pereçam; o mesmo par em 15:28, 16:9, 30:10 e 49:9 (CSCO511 p.205/PDF242).
+CSCO510 p.169-175/PDF186-192, 31:17. ይደቁ: caiam; o lema é wadqa, imperfeito yədaq (Leslau p.604/PDF656: fall, fall down). ፀር: adversário. ይሠረዉ ፡ ወይትሐጐሉ: sejam extirpados e pereçam; o mesmo par em 15:28, 16:9, 30:10 e 49:9 (CSCO511 p.205/PDF242). ሕዝብ, singular, com verbo no plural no ge’ez; o português segue o número do texto, concordância pelo sentido (F71).
 
 <a id="j31-n18"></a>
 
 ### J31-N18: Firmeza; pisares; perturbar-se
 
-CSCO510 p.169-175/PDF186-192, 31:18. ጽንዕ: firmeza (Leslau ṣənʿ p.559/PDF611: strength, firmness). ትኪዶሙ: pisares (Leslau keda p.301/PDF353: tread down, trample). አንሶሰወ: percorrer. ይትሀወኩ: se perturbarão (Leslau tahawka p.220/PDF272: passivo de stir, perturb; também quake, rebel). O latim omite um trecho por salto de olho (CSCO511 p.205-206/PDF242-243).
+CSCO510 p.169-175/PDF186-192, 31:18. ጽንዕ: firmeza (Leslau ṣənʿ p.559/PDF611: strength, firmness). ትኪዶሙ: pisares (Leslau keda p.301/PDF353: tread down, trample). አንሶሰወ: percorrer. ይትሀወኩ: se perturbarão (Leslau tahawka p.220/PDF272: passivo de stir, perturb; também quake, rebel). O latim omite um trecho por salto de olho (CSCO511 p.205-206/PDF242-243). ሕዝብ, singular, com verbo no plural no ge’ez; o português segue o número do texto, concordância pelo sentido (F71).
 
 <a id="j31-n19"></a>
 

@@ -1,0 +1,14 @@
+1:5 N=ነገር PT=palavra
+20:5 N=ወነገሮሙ PT=
+24:25 N=ነገር PT=coisa
+33:6 N=ነገር PT=coisa
+33:18 N=ነገር PT=coisa
+35:2 N=ነገር PT=coisa
+35:24 N=ነገር PT=coisa
+35:25 N=ነገር PT=palavra
+37:20 N=ነገርየ PT=palavra
+40:1 N=ወነገሮሙ PT=coisa
+43:3 N=ነገር PT=palavra
+43:14 N=ወነገሮሙ PT=
+45:14 N=ወነገሮሙ PT=
+47:12 N=ነገር PT=palavra

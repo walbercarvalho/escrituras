@@ -121,3 +121,9 @@ Valem também estas leituras ([relatório](revisao/revisor/RELATORIO.md)):
 Valem também estas leituras:
 
 - አምላከ ፡ ሰዳይ: fica Amlak Saday, com a forma de construção explicada nas notas de 15:3 e 27:11 (F62).
+
+### Decisões de Walber F67 a F82, 10/12/2026 (pontos dos lotes)
+
+Valem também estas leituras:
+
+- Pronome sujeito sem par no ge’ez: sai quando a frase fica clara; [ele] entre colchetes quando sem ele não se sabe quem age (F70); 244 trocas na varredura do livro (registro pron-propostas.json).

@@ -19,7 +19,7 @@ E no primeiro ano da primeira semana do quadragésimo quinto jubileu, Rebqa cham
 
 ወይቤ ፡ ያዕቆብ ፡ አነ ፡ እገብር ፡ ኵሎ ፡ ዘከመ ፡ አዘዝክኒ ፡ እስመ ፡ ክብር ፡ ወዕበይ ፡ ሊተ ፡ ዝንቱ ፡ ነገር ፡ ወጽድቅ ፡ ሊተ ፡ በቅድመ ፡ እግዚአብሔር ፡ ከመ ፡ አክብሮሙ ።
 
-E Yaaqob disse: Eu farei tudo como me ordenaste, pois esta coisa [é] honra e grandeza para mim, e justiça para mim diante de Egziabher, que eu os honre.
+E Yaaqob disse: Eu farei tudo como me mandaste, pois esta coisa [é] honra e grandeza para mim, e justiça para mim diante de Egziabher, que eu os honre.
 
 [Nota J35-N02](#j35-n02)
 
@@ -35,7 +35,7 @@ E tu também, mãe, sabes, desde o dia em que nasci até este dia, todas as minh
 
 ወእፎ ፡ ኢይገብር ፡ ነገረ ፡ ዘአዘዝክኒ ፡ ከመ ፡ አክብር ፡ አባየ ፡ ወእኅዋየ ፡
 
-E como não farei a coisa que me ordenaste, que eu honre o meu pai e o meu irmão?
+E como não farei a coisa que me mandaste, que honre o meu pai e o meu irmão?
 
 [Nota J35-N04](#j35-n04)
 
@@ -43,7 +43,7 @@ E como não farei a coisa que me ordenaste, que eu honre o meu pai e o meu irmã
 
 ንግርኒ ፡ እሞ ፡ ምንተ ፡ ርኢኪ ፡ በላዕሌየ ፡ ጥውየተ ፡ ወተግሕሦ ፡ እትገሐሥ ፡ እምኔሁ ፡ ወይከውን ፡ ላዕሌየ ፡ ሣህል ።
 
-Dize-me, mãe, que perversidade viste em mim, e com afastamento me afastarei dela, e haverá sobre mim clemência.
+Conta-me, mãe, que perversidade viste em mim, e com afastamento me afastarei dela, e haverá sobre mim clemência.
 
 [Nota J35-N05](#j35-n05)
 
@@ -51,7 +51,7 @@ Dize-me, mãe, que perversidade viste em mim, e com afastamento me afastarei del
 
 ወትቤሎ ፡ ወልድየ ፡ ኵሎን ፡ መዋዕልየ ፡ አልቦ ፡ ዘርኢኩ ፡ በላዕሌከ ፡ ምንተኒ ፡ ግብረ ፡ ጠዋየ ፡ አላ ፡ ርቱዐ ፡ ወባሕቱ ፡ ጽድቀ ፡ እነግረከ ፡ ወልድየ ፡ አነ ፡ በዛቲ ፡ ዓመት ፡ እመውት ፡ ወኢይትዐደው ፡ ዛተ ፡ ዓመተ ፡ በሕይወት ። እስመ ፡ ርኢኩ ፡ በሕልም ፡ ዕለተ ፡ ሞትየ ፡ ከመ ፡ ኢየሐዩ ፡ ፈድፋደ ፡ እምእት ፡ ወኀምሳ ፡ ወኀምስ ፡ ዓመት ፡ ወናሁ ፡ አነ ፡ ፈጸምኩ ፡ ኵሎ ፡ መዋዕለ ፡ ሕይወትየ ፡ ዘሀሎኩ ፡ እሕየው ፡
 
-E ela lhe disse: Meu filho, em todos os meus dias não vi em ti obra perversa alguma, mas [só] retidão. Contudo, digo-te a verdade, meu filho: eu neste ano morrerei, e não passarei este ano com vida. Pois vi em sonho o dia da minha morte, que não viverei mais de cento e cinquenta e cinco anos; e eis que eu completei todos os dias da minha vida que eu havia de viver.
+E lhe disse: Meu filho, em todos os meus dias não vi em ti obra perversa alguma, mas [só] retidão. Contudo, conto-te a verdade, meu filho: eu neste ano morrerei, e não passarei este ano com vida. Pois vi em sonho o dia da minha morte, que não viverei mais de cento e cinquenta e cinco anos; e eis que eu completei todos os dias da minha vida que havia de viver.
 
 [Nota J35-N06](#j35-n06)
 
@@ -123,7 +123,7 @@ E agora o meu coração se perturba por causa das obras dele; e ele e a sua desc
 
 ወአንቲኒ ፡ ትብልኒ ፡ ከመ ፡ አምሕሎ ፡ ከመ ፡ ኢይቅትል ፡ እኅዋሁ ፡ ያዕቆብሃ ። እመኒ ፡ መሐለ ፡ ኢይሄሉ ፡ ወኢይገብር ፡ ኂሩተ ፡ ዘእንበለ ፡ እከይ ፡
 
-E tu me dizes que eu o faça jurar que não mate o seu irmão Yaaqob: ainda que jure, não permanecerá, e não fará bondade, senão maldade.
+E tu também me dizes que o faça jurar que não mate o seu irmão Yaaqob: ainda que jure, não permanecerá, e não fará bondade, senão maldade.
 
 [Nota J35-N15](#j35-n15)
 
@@ -139,7 +139,7 @@ E ainda que queira matar Yaaqob, seu irmão, na mão de Yaaqob será entregue, e
 
 ወአንቲኒ ፡ ኢትፍርሂ ፡ በእንተ ፡ ያዕቆብ ፡ እስመ ፡ ዐቃቢሁ ፡ ለያዕቆብ ፡ ዐቢይ ፡ ወኀያል ፡ ወክቡር ፡ ወእኩት ፡ እምዐቃቢሁ ፡ ለዔሳው ።
 
-E tu não temas por Yaaqob, pois o guarda de Yaaqob [é] grande, e poderoso, e honrado, e louvado, mais do que o guarda de Esaw.
+E tu também não temas por Yaaqob, pois o guarda de Yaaqob [é] grande, e poderoso, e honrado, e louvado, mais do que o guarda de Esaw.
 
 [Nota J35-N17](#j35-n17)
 
@@ -147,7 +147,7 @@ E tu não temas por Yaaqob, pois o guarda de Yaaqob [é] grande, e poderoso, e h
 
 ወለአከት ፡ ርብቃ ፡ ወጸውዐቶ ፡ ለዔሳው ፡ ወመጽአ ፡ ኀቤሃ ፡ ወትቤሎ ፡ ስእለተ ፡ ብየ ፡ ወልድየ ፡ እንተ ፡ እስእል ፡ እምኀቤከ ፡ ወበል ፡ ከመ ፡ ትግበራ ፡ ወልድየ ፡
 
-E Rebqa mandou e chamou Esaw, e ele veio a ela. E ela lhe disse: Tenho um pedido, meu filho, que peço de ti; e dize que o farás, meu filho.
+E Rebqa mandou e chamou Esaw, e veio a ela. E lhe disse: Tenho um pedido, meu filho, que peço de ti; e dize que o farás, meu filho.
 
 [Nota J35-N18](#j35-n18)
 
@@ -163,7 +163,7 @@ E ele disse: Eu farei tudo o que me disseres, e não recusarei o teu pedido.
 
 ወትቤሎ ፡ አነ ፡ እስእል ፡ እምኀቤከ ፡ በዕለተ ፡ አመ ፡ ሞትኩ ፡ ከመ ፡ ታብአኒ ፡ ወትቅብረኒ ፡ ቅሩበ ፡ ሳራ ፡ እመ ፡ አቡከ ፡ ወከመ ፡ ትትፋቀሩ ፡ አንተ ፡ ወያዕቆብ ፡ በበይናቲክሙ ፡ ወኢይኅሥሥ ፡ እኩየ ፡ አሐዱ ፡ ለእኁሁ ፡ ዘእንበለ ፡ ተፋቅሮ ፡ ክመ ፡ ወትሴርሑ ፡ ውሉድየ ፡ ወትከብሩ ፡ በማእከለ ፡ ምድር ፡ ወኢይትፌሣሕ ፡ ላዕሌክሙ ፡ ጸላኢ ፡ ወትከውኑ ፡ ለበረከት ፡ ወለምሕረት ፡ በቅድመ ፡ አዕይንቲሆሙ ፡ ለኵሎሙ ፡ እለ ፡ ያፈቅሩክሙ ።
 
-E ela lhe disse: Eu peço de ti, no dia em que eu morrer, que me leves e me sepultes perto de Sara, mãe do teu pai; e que vos ameis, tu e Yaaqob, um ao outro, e não busque um o mal para o seu irmão, senão só amor mútuo. E prosperareis, meus filhos, e sereis honrados no meio da terra, e não se alegre sobre vós o inimigo; e sereis para bênção e para misericórdia diante dos olhos de todos os que vos amam.
+E lhe disse: Eu peço de ti, no dia em que morrer, que me leves e me sepultes perto de Sara, mãe do teu pai; e que vos ameis, tu e Yaaqob, um ao outro, e não busque um o mal para o seu irmão, senão só amor mútuo. E prosperareis, meus filhos, e sereis honrados no meio da terra, e não se alegre sobre vós o inimigo; e sereis para bênção e para misericórdia diante dos olhos de todos os que vos amam.
 
 [Nota J35-N20](#j35-n20)
 
@@ -203,7 +203,7 @@ E eu te juro que o amarei, e que não buscarei para ele o mal todos os dias da m
 
 ወጸውዐቶ ፡ ለያዕቆብ ፡ በቅድመ ፡ አዕይንቲሁ ፡ ለዔሳው ፡ ወአዘዘቶ ፡ በከመ ፡ ነገር ፡ ዘተናገረት ፡ ምስለ ፡ ዔሳው ።
 
-E ela chamou Yaaqob diante dos olhos de Esaw, e deu-lhe ordem conforme a palavra que falara com Esaw.
+E [ela] chamou Yaaqob diante dos olhos de Esaw, e deu-lhe ordem conforme a palavra que falara com Esaw.
 
 [Nota J35-N25](#j35-n25)
 

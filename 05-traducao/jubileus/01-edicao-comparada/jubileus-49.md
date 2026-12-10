@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ተዘከር ፡ ትእዛዘ ፡ ዘአዘዘከ ፡ እግዚአብሔር ፡ በእንተ ፡ ፋሲካ ፡ ከመ ፡ ትግበር ፡ በጊዜሁ ፡ አመ ፡ ዐሡሩ ፡ ወረቡዑ ፡ ለወርኅ ፡ ቀዳማዊ ፡ ከመ ፡ ትጥብሖ ፡ ዘእንበለ ፡ ይምሰይ ፡ ወከመ ፡ ይብልዕዎ ፡ በሌሊት ፡ አመ ፡ ምሴት ፡ ዘዐሡር ፡ ወኀሙስ ፡ እምጊዜ ፡ ዕርበተ ፡ ፀሐይ ፡
 
-Lembra-te do mandamento que Egziabher te ordenou acerca da Fasika: que [a] faças no seu tempo, no décimo quarto [dia] do primeiro mês; que o abatas antes que anoiteça, e que o comam de noite, na tarde do décimo quinto, desde a hora do pôr do sol.
+Lembra-te do mandamento que Egziabher te mandou acerca da Fasika: que [a] faças no seu tempo, no décimo quarto [dia] do primeiro mês; que o abatas antes que anoiteça, e que o comam de noite, na tarde do décimo quinto, desde a hora do pôr do sol.
 
 [Nota J49-N01](#j49-n01)
 
@@ -35,7 +35,7 @@ E isto [é] o que Egziabher lhes deu: em toda casa em cuja porta viram sangue de
 
 ወገብሩ ፡ ኀይላቲሁ ፡ ለእግዚአብሔር ፡ ኵሎ ፡ ዘመጠነ ፡ አዘዞሙ ፡ እግዚአብሔር ፡ ወተዐደዉ ፡ እምኵሉ ፡ ደቂቀ ፡ እስራኤል ፡ ወኢቦአ ፡ ላዕሌሆሙ ፡ መቅሠፍት ፡ ለአማስኖ ፡ እምኔሆሙ ፡ ኵሎ ፡ ነፍሰ ፡ እምእንስሳ ፡ እስከ ፡ ሰብእ ፡ ወእስከ ፡ ከልብ ።
 
-E as forças de Egziabher fizeram tudo quanto Egziabher lhes ordenou, e passaram adiante de todos os filhos de Esrael; e não veio sobre eles flagelo para destruir dentre eles alma alguma, do gado até o homem e até o cão.
+E as forças de Egziabher fizeram tudo quanto Egziabher lhes mandou, e passaram adiante de todos os filhos de Esrael; e não veio sobre eles flagelo para destruir dentre eles alma alguma, do gado até o homem e até o cão.
 
 [Nota J49-N04](#j49-n04)
 
@@ -91,7 +91,7 @@ Que os filhos de Esrael sejam os que vêm e fazem a Paska no dia do seu tempo, n
 
 ዝውእቱ ፡ ዘአዘዘከ ፡ እግዚአብሔር ፡ ከመ ፡ ትግበሮ ፡ በማእከለ ፡ ምሴታት ።
 
-Isto é o que Egziabher te ordenou: que a faças entre as tardes.
+Isto é o que Egziabher te mandou: que a faças entre as tardes.
 
 [Nota J49-N11](#j49-n11)
 
@@ -115,7 +115,7 @@ E não convém que a cozam na água, nem a comam crua, mas assada no fogo, cozid
 
 በእንተዝ ፡ አዘዞሙ ፡ እግዚአብሔር ፡ ለውሉደ ፡ እስራኤል ፡ ከመ ፡ ይግበሩ ፡ ጳስካ ፡ በዕለተ ፡ ጊዜሁ ። ወኢይከውን ፡ ሰቢረ ፡ ዐጽም ፡ ምንተሂ ፡ እምኔሁ ፡ እስመ ፡ ዕለተ ፡ በዓል ፡ ይእቲ ፡ ወዕለት ፡ እዝዝት ፡ ይእቲ ፡ ወአልቦ ፡ ተዐድዎ ፡ እምውስቴቱ ፡ ዕለተ ፡ እምዕለት ፡ ወእምወርኅ ፡ ወርኅ ፡ እስመ ፡ አመ ፡ ዕለተ ፡ በዓሉ ፡ ይትገበር ።
 
-Por isso Egziabher ordenou aos filhos de Esrael que façam a Paska no dia do seu tempo; e não convém que se quebre dela osso algum, porque é dia de festa e é dia ordenado, e não há passagem[?] dele de um dia de [seu] dia, nem de mês [para] mês; porque no dia da sua festa seja feita.
+Por isso Egziabher mandou aos filhos de Esrael que façam a Paska no dia do seu tempo; e não convém que se quebre dela osso algum, porque é dia de festa e é dia mandado, e não há passagem[?] dele de um dia de [seu] dia, nem de mês [para] mês; porque no dia da sua festa seja feita.
 
 [Nota J49-N14](#j49-n14)
 
@@ -123,7 +123,7 @@ Por isso Egziabher ordenou aos filhos de Esrael que façam a Paska no dia do seu
 
 ወአንተሂ ፡ አዝዞሙ ፡ ለውሉደ ፡ እስራኤል ፡ ከመ ፡ ይግበሩ ፡ ጳስካ ፡ በመዋዕሊሆሙ ፡ በኵሉ ፡ ዓመት ፡ ምዕረ ፡ ለዓመት ፡ በዕለተ ፡ ጊዜሁ ፡ ወይመጽእ ፡ ተዝካር ፡ እምቅድመ ፡ እግዚአብሔር ፡ ዘይሠምር ፡ ወኢይመጽኦሙ ፡ መቅሠፍት ፡ ለቀቲል ፡ ወለማኅፀት ፡ በውእቱ ፡ ዓመት ፡ አመ ፡ ገብሩ ፡ ጳስካ ፡ በጊዜሁ ፡ በኵሉ ፡ በከመ ፡ ተአዘዘ ።
 
-E tu também, ordena aos filhos de Esrael que façam a Paska nos seus dias, em todo ano, uma vez por ano, no dia do seu tempo; e virá memória agradável diante de Egziabher, e não lhes virá flagelo para matar e para ferir naquele ano em que fizerem a Paska no seu tempo, em tudo como foi ordenado.
+E tu também, manda aos filhos de Esrael que façam a Paska nos seus dias, em todo ano, uma vez por ano, no dia do seu tempo; e virá memória agradável diante de Egziabher, e não lhes virá flagelo para matar e para ferir naquele ano em que fizerem a Paska no seu tempo, em tudo como foi mandado.
 
 [Nota J49-N15](#j49-n15)
 
@@ -131,7 +131,7 @@ E tu também, ordena aos filhos de Esrael que façam a Paska nos seus dias, em t
 
 ወኢይከውን ፡ እንከ ፡ ለበሊዖቱ ፡ በአፍአ ፡ እምቤተ ፡ መቅደሱ ፡ ለእግዚአብሔር ፡ ወበአንጸረ ፡ ቤተ ፡ መቅደሱ ፡ ለእግዚአብሔር ፡ ወኵሉ ፡ ሕዝበ ፡ ማኅበሮሙ ፡ ለእስራኤል ፡ ይግበርዎ ፡ በጊዜሁ ።
 
-E não será mais [lícito] comê-la fora da casa do santuário de Egziabher, e [senão] diante da casa do santuário de Egziabher[?]; e todo o povo da congregação de Esrael a faça no seu tempo.
+E não será mais [lícito] comê-la fora da casa do santuário de Egziabher, e [senão] diante da casa do santuário de Egziabher[?]; e todo o povo da congregação de Esrael a façam no seu tempo.
 
 [Nota J49-N16](#j49-n16)
 
@@ -179,7 +179,7 @@ E não poderão fazer a Paska nas suas cidades, nem em região alguma, senão di
 
 ወአንተኒ ፡ ሙሴ ፡ አዝዞሙ ፡ ለውሉደ ፡ እስራኤል ፡ ወይዕቀቡ ፡ ሥርዐተ ፡ ጳስካ ፡ በከመ ፡ ተአዘዘ ፡ ለከ ፡ ከመ ፡ ትንግሮሙ ፡ ዓመቶ ፡ ለለ ፡ ዓመት ፡ ወዕለቶ ፡ ለዕለታት ፡ ወበዓለ ፡ ናእት ፡ ከመ ፡ ይብልዑ ፡ ናእተ ፡ ሰቡዐ ፡ ዕለተ ፡ ከመ ፡ ይግበሩ ፡ በዓሎ ፡ ከመ ፡ ያብኡ ፡ ቍርባኖ ፡ ዕለተ ፡ እምዕለት ፡ በእላ ፡ ሰቡዕ ፡ መዋዕለ ፡ ፍሥሐ ፡ ቅድመ ፡ እግዚአብሔር ፡ ዲበ ፡ ምሥዋዐ ፡ አምላክክሙ ፡
 
-E tu também, Muse, ordena aos filhos de Esrael que guardem a ordenança da Paska como te foi ordenado, que lhes digas o seu ano, ano após ano, e o seu dia dentre os dias[?]; e a festa dos ázimos, que comam ázimos sete dias, que façam a sua festa, que tragam a sua oferta dia após dia, nesses sete dias de alegria, diante de Egziabher, sobre o altar do vosso Amlak.
+E tu também, Muse, manda aos filhos de Esrael que guardem a ordenança da Paska como te foi mandado, que lhes contes o seu ano, ano após ano, e o seu dia dentre os dias[?]; e a festa dos ázimos, que comam ázimos sete dias, que façam a sua festa, que tragam a sua oferta dia após dia, nesses sete dias de alegria, diante de Egziabher, sobre o altar do vosso Amlak.
 
 [Nota J49-N22](#j49-n22)
 
@@ -273,21 +273,21 @@ CSCO510 p.245-251/PDF262-268, 49:13. ወኢይከውን ፡ ያብስልዎ: nã
 
 <a id="j49-n14"></a>
 
-### J49-N14: Dia ordenado; passagem; porque
+### J49-N14: Dia mandado; passagem; porque
 
-CSCO510 p.245-251/PDF262-268, 49:14. ወኢይከውን ፡ ሰቢረ: não convém que se quebre, como ኢይከውን de 49:12 e de 49:13. እዙዝ: ordenado (Leslau ʾəzzuz p.53/PDF105). ተዐድዎ: passagem, infinitivo de ተዐደወ, passar além, também transgredir (p.56/PDF108). ዕለተ e ወርኅ são objetos do infinitivo; o editor nota que as preposições sofreram na transmissão e que እምውስቴቱ, dele, masculino, não se refere a ዕለት, feminino (CSCO511 p.320-321/PDF357-358). O sentido é que a festa não sai do seu dia nem do seu mês. O aparato (CSCO510 p.249/PDF266, ampliado) mostra copistas mexendo nas mesmas palavras: ውስቴታ, feminino, em 20, que se referiria a ዕለት; ዕለት por ዕለተ³ em 12 21 58 63; no segundo ወርኅ, ለወርኅ em 12 21 35 44 e እምወርኅ em 20; ተዐድዎተ em 25 e ተዐድዎት em 44. Nenhuma variante resolve a construção. Fica [?]. O primeiro português tinha para outro sem colchetes. ምንተሂ ፡ ዐጽም: o acusativo onde se esperaria o nominativo; Charles mudou para ምንትሂ. እስመ: porque; o latim tem sed, mas, e o editor pensa no hebraico כי nesse sentido. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.245-251/PDF262-268, 49:14. ወኢይከውን ፡ ሰቢረ: não convém que se quebre, como ኢይከውን de 49:12 e de 49:13. እዙዝ: mandado (Leslau ʾəzzuz p.53/PDF105). ተዐድዎ: passagem, infinitivo de ተዐደወ, passar além, também transgredir (p.56/PDF108). ዕለተ e ወርኅ são objetos do infinitivo; o editor nota que as preposições sofreram na transmissão e que እምውስቴቱ, dele, masculino, não se refere a ዕለት, feminino (CSCO511 p.320-321/PDF357-358). O sentido é que a festa não sai do seu dia nem do seu mês. O aparato (CSCO510 p.249/PDF266, ampliado) mostra copistas mexendo nas mesmas palavras: ውስቴታ, feminino, em 20, que se referiria a ዕለት; ዕለት por ዕለተ³ em 12 21 58 63; no segundo ወርኅ, ለወርኅ em 12 21 35 44 e እምወርኅ em 20; ተዐድዎተ em 25 e ተዐድዎት em 44. Nenhuma variante resolve a construção. Fica [?]. O primeiro português tinha para outro sem colchetes. ምንተሂ ፡ ዐጽም: o acusativo onde se esperaria o nominativo; Charles mudou para ምንትሂ. እስመ: porque; o latim tem sed, mas, e o editor pensa no hebraico כי nesse sentido. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j49-n15"></a>
 
 ### J49-N15: Memória; flagelo para ferir
 
-CSCO510 p.245-251/PDF262-268, 49:15. ተዝካር: memória, como o glossário; እምቅድመ: literal de diante de. ማኅፀት: ferir. A forma do texto não é lema no Leslau, mas o aparato (CSCO510 p.249/PDF266, ampliado) tem ምሕፀት em 12 17 44 47 63 e ሕፀት em 58; ምሕፀት é o nome verbal de maḥaṣa, grafado também maḥaḍa, məḥḍa, com ፀ: smite, cut, pierce through, injure (Leslau maḥaṣa I p.337/PDF389: məḥṣat, verbal noun of maḥaṣa). ማኅፀት difere pela gutural ኅ no lugar de ሐ e pela vogal da primeira sílaba; a letra do texto fica (F37). O editor diz que a palavra traduz ao pé da letra o quando eu ferir de Êx 12:13, enquanto o latim exterminet lembra a primeira parte, o destruidor (CSCO511 p.321/PDF358). ገብሩ: perfeito no ge'ez; o português usa fizerem, porque a frase olha para os anos futuros. በከመ ፡ ተአዘዘ: em tudo como foi ordenado; Charles preferia o latim.
+CSCO510 p.245-251/PDF262-268, 49:15. ተዝካር: memória, como o glossário; እምቅድመ: literal de diante de. ማኅፀት: ferir. A forma do texto não é lema no Leslau, mas o aparato (CSCO510 p.249/PDF266, ampliado) tem ምሕፀት em 12 17 44 47 63 e ሕፀት em 58; ምሕፀት é o nome verbal de maḥaṣa, grafado também maḥaḍa, məḥḍa, com ፀ: smite, cut, pierce through, injure (Leslau maḥaṣa I p.337/PDF389: məḥṣat, verbal noun of maḥaṣa). ማኅፀት difere pela gutural ኅ no lugar de ሐ e pela vogal da primeira sílaba; a letra do texto fica (F37). O editor diz que a palavra traduz ao pé da letra o quando eu ferir de Êx 12:13, enquanto o latim exterminet lembra a primeira parte, o destruidor (CSCO511 p.321/PDF358). ገብሩ: perfeito no ge'ez; o português usa fizerem, porque a frase olha para os anos futuros. በከመ ፡ ተአዘዘ: em tudo como foi mandado; Charles preferia o latim.
 
 <a id="j49-n16"></a>
 
 ### J49-N16: Não mais; diante da casa do santuário
 
-CSCO510 p.245-251/PDF262-268, 49:16. እንከ: não mais, que distingue a primeira Páscoa, no Gebts, das seguintes (CSCO511 p.321-322/PDF358-359). ቤተ ፡ መቅደስ: casa do santuário; መቅደስ, santuário, como 1:17. ወበአንጸረ: e diante de (Leslau ʾanṣār p.406/PDF458: opposite, in front of); o ወ só se encaixa como contraste, [senão], como o but do inglês. O aparato (CSCO510 p.249/PDF266, ampliado) mostra copistas diante da mesma dificuldade: 21 35 têm ዘእንበለ ፡ በውስተ, senão em, no lugar de እምቤተ, e 58 tem ዘእንበለ ፡ ውስተ no lugar de እም; 38 63 omitem a oração inteira, de ወበአንጸረ até o segundo እግዚአብሔር; 12 tem አንቀጸ por አንጸረ; 20 25 põem ቅድመ antes do segundo ቤተ. O texto-base fica, e a ligação continua incerta; fica [?]. ማኅበር: congregação; o latim tem multitudo filiorum.
+CSCO510 p.245-251/PDF262-268, 49:16. እንከ: não mais, que distingue a primeira Páscoa, no Gebts, das seguintes (CSCO511 p.321-322/PDF358-359). ቤተ ፡ መቅደስ: casa do santuário; መቅደስ, santuário, como 1:17. ወበአንጸረ: e diante de (Leslau ʾanṣār p.406/PDF458: opposite, in front of); o ወ só se encaixa como contraste, [senão], como o but do inglês. O aparato (CSCO510 p.249/PDF266, ampliado) mostra copistas diante da mesma dificuldade: 21 35 têm ዘእንበለ ፡ በውስተ, senão em, no lugar de እምቤተ, e 58 tem ዘእንበለ ፡ ውስተ no lugar de እም; 38 63 omitem a oração inteira, de ወበአንጸረ até o segundo እግዚአብሔር; 12 tem አንቀጸ por አንጸረ; 20 25 põem ቅድመ antes do segundo ቤተ. O texto-base fica, e a ligação continua incerta; fica [?]. ማኅበር: congregação; o latim tem multitudo filiorum. ይግበርዎ: a façam, plural no ge’ez com ሕዝበ ፡ ማኅበሮሙ (F71).
 
 <a id="j49-n17"></a>
 
@@ -323,7 +323,7 @@ CSCO510 p.245-251/PDF262-268, 49:21. ወበኵሉ ፡ በሓውርት: literal e
 
 ### J49-N22: Guardem; o seu dia, dos dias; ázimos
 
-CSCO510 p.245-251/PDF262-268, 49:22. ወይዕቀቡ: com ወ, como os melhores manuscritos. ትንግሮሙ: que lhes digas; o latim confirma contra a variante ትግበር. ዓመቶ ፡ ለለ ፡ ዓመት: o seu ano, ano após ano. ወዕለቶ ፡ ለዕለታት: e o seu dia dentre os dias, ou dos dias; o latim tempore sugere tempo em geral (CSCO511 p.324/PDF361). O aparato (CSCO510 p.251/PDF268, ampliado) não decide: ዕለት por ዕለቶ em 21; ለለ por ለ em 20 44, o que daria dia após dia, como ዓመቶ ፡ ለለ ፡ ዓመት logo antes; ወ por ለ em 39 48; ዕለታተ em 17 e ዕለት em 20 58; 38 omite ወዕለቶ ፡ ለዕለታት, e 42 47 omitem ለዕለታት. Fica [?]. ናእት: ázimos (Leslau nāʾt p.382/PDF434: unleavened bread; a raiz, p.410/PDF462, é a de estar cru), termo novo no glossário. በእላ: nesses; Charles vê aí o artigo grego.
+CSCO510 p.245-251/PDF262-268, 49:22. ወይዕቀቡ: com ወ, como os melhores manuscritos. ትንግሮሙ: que lhes contes (F80); o latim confirma contra a variante ትግበር. ዓመቶ ፡ ለለ ፡ ዓመት: o seu ano, ano após ano. ወዕለቶ ፡ ለዕለታት: e o seu dia dentre os dias, ou dos dias; o latim tempore sugere tempo em geral (CSCO511 p.324/PDF361). O aparato (CSCO510 p.251/PDF268, ampliado) não decide: ዕለት por ዕለቶ em 21; ለለ por ለ em 20 44, o que daria dia após dia, como ዓመቶ ፡ ለለ ፡ ዓመት logo antes; ወ por ለ em 39 48; ዕለታተ em 17 e ዕለት em 20 58; 38 omite ወዕለቶ ፡ ለዕለታት, e 42 47 omitem ለዕለታት. Fica [?]. ናእት: ázimos (Leslau nāʾt p.382/PDF434: unleavened bread; a raiz, p.410/PDF462, é a de estar cru), termo novo no glossário. በእላ: nesses; Charles vê aí o artigo grego.
 
 <a id="j49-n23"></a>
 

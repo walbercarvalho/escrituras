@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወበሣልስ ፡ ሱባዔ ፡ በካልእ ፡ ኢዮቤልዉ ፡ ወለደቶ ፡ ለቃየን ፡ ወበራብዕ ፡ ወለደቶ ፡ ለአቤል ። ወበኃምስ ፡ ወለደታ ፡ ለአዋን ፡ ወለቱ ።
 
-E na terceira semana [de anos] do segundo jubileu ela deu à luz Qayan (Caim); e na quarta, deu à luz Abel; e na quinta, deu à luz Awan, filha dele.
+E na terceira semana [de anos] do segundo jubileu deu à luz Qayan (Caim); e na quarta, deu à luz Abel; e na quinta, deu à luz Awan, filha dele.
 
 [Nota J04-N01](#j04-n01)
 
@@ -43,7 +43,7 @@ E Egziabher (Deus) repreendeu Qayan por causa de Abel, porque o matou; e concede
 
 በእንተ ፡ ዝንቱ ፡ ተጽሕፈ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ፡ ርጉም ፡ ዘይዘብጥ ፡ ካልኦ ፡ በእከይ ፡ ወይቤሉ ፡ ኵሎሙ ፡ እለ ፡ ርእዩ ፡ ይኩን ፡ ወሰብእ ፡ ዘርእየ ፡ ወኢነገረ ፡ ይኩን ፡ ርጉመ ፡ ከማሁ ።
 
-Por isso foi escrito nas tábuas do céu: “Amaldiçoado [seja] quem golpeia seu próximo com maldade”. E todos os que viram disseram: “Seja [amaldiçoado]. E o ser humano que viu e não contou seja amaldiçoado como ele”.
+Por isso foi escrito nas tábuas do céu: “Amaldiçoado [seja] quem golpeia seu companheiro com maldade”. E todos os que viram disseram: “Seja [amaldiçoado]. E o ser humano que viu e não contou seja amaldiçoado como ele”.
 
 [Nota J04-N05](#j04-n05)
 
@@ -61,7 +61,7 @@ Por isso nós damos a conhecer, ao comparecermos diante de Egziabher, nosso Amla
 
 Comparação antiga (hebraico): על הבל ארבע שבועות. 11Q12, frag.1,4; Study Edition p.1204/PDF1229.
 
-E Adam e sua mulher ficaram lamentando por Abel durante quatro semanas de anos. E no quarto ano da quinta semana alegraram-se. E ele conheceu novamente sua mulher, e ela lhe deu à luz um filho. E chamou seu nome Set (Sete), pois disse: “Egziabher levantou para nós outra semente na terra em lugar de Abel, pois Qayan o matou”.
+E Adam e sua mulher ficaram lamentando por Abel durante quatro semanas de anos. E no quarto ano da quinta semana alegraram-se. E conheceu novamente sua mulher, e lhe deu à luz um filho. E chamou seu nome Set (Sete), pois disse: “Egziabher levantou para nós outra semente na terra em lugar de Abel, pois Qayan o matou”.
 
 [Nota J04-N07](#j04-n07)
 
@@ -77,7 +77,7 @@ Na sexta semana [de anos], gerou Azura, sua filha.
 
 ወነሥአ ፡ ቃየን ፡ ለአዋን ፡ እኅቱ ፡ ሎቱ ፡ ብእሲተ ፡ ወወለደት ፡ ሎቱ ፡ ኤኖኅሃ ፡ በፍጻሜ ፡ ራብዕ ፡ ኢዮቤልዉ ። ወበአሐዱ ፡ ዓመት ፡ ዘሱባዔ ፡ ቀዳሚ ፡ ኃምስ ፡ ኢዮቤልዉ ፡ ተሐንጹ ፡ አብያት ፡ ውስተ ፡ ምድር ፡ ወሐነጸ ፡ ቃየን ፡ ሀገረ ፡ ወሰመያ ፡ ስማ ፡ በስመ ፡ ወልዱ ፡ ኤኖኅ ።
 
-E Qayan tomou Awan, sua irmã, por mulher para si, e ela lhe deu à luz Enoh (Enoque), ao fim do quarto jubileu. E no primeiro ano da primeira semana do quinto jubileu foram construídas casas na terra. E Qayan construiu uma cidade e chamou seu nome pelo nome de seu filho Enoh.
+E Qayan tomou Awan, sua irmã, por mulher para si, e lhe deu à luz Enoh (Enoque), ao fim do quarto jubileu. E no primeiro ano da primeira semana do quinto jubileu foram construídas casas na terra. E Qayan construiu uma cidade e chamou seu nome pelo nome de seu filho Enoh.
 
 [Nota J04-N09](#j04-n09)
 
@@ -85,7 +85,7 @@ E Qayan tomou Awan, sua irmã, por mulher para si, e ela lhe deu à luz Enoh (En
 
 ወአዳም ፡ አእመራ ፡ ለሔዋ ፡ ብእሲቱ ፡ ወወለደት ፡ ዓዲ ፡ ተስዓተ ፡ ደቂቀ ።
 
-E Adam conheceu Hewa, sua mulher, e ela deu à luz ainda nove filhos.
+E Adam conheceu Hewa, sua mulher, e deu à luz ainda nove filhos.
 
 [Nota J04-N10](#j04-n10)
 
@@ -93,7 +93,7 @@ E Adam conheceu Hewa, sua mulher, e ela deu à luz ainda nove filhos.
 
 ወበሱባዔ ፡ ኃምስ ፡ ዘኃምስ ፡ ኢዮቤልዉ ፡ ነሠአ ፡ ሴት ፡ ለአዙራ ፡ እኅቱ ፡ ሎቱ ፡ ብእሲተ ፡ ወበራብዑ ፡ ሎቱ ፡ ወለደት ፡ ሎቱ ፡ ሄኖስሃ ፡
 
-E na quinta semana do quinto jubileu Set tomou Azura, sua irmã, por mulher para si. E no quarto [ano] dela, ela lhe deu à luz Henos (Enos).
+E na quinta semana do quinto jubileu Set tomou Azura, sua irmã, por mulher para si. E no quarto [ano] dela, lhe deu à luz Henos (Enos).
 
 [Nota J04-N11](#j04-n11)
 
@@ -109,7 +109,7 @@ Ele [foi] o primeiro a invocar o nome de Egziabher sobre a terra.
 
 ወበሳብዕ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ሣልስ ፡ ነሥአ ፡ ኤኖስ ፡ ኖአምሃ ፡ እኅቶ ፡ ሎቱ ፡ ብእሲተ ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በሣልስ ፡ ዓመት ፡ ዘኃምስ ፡ ሱባዔ ፡ ወሰመዮ ፡ ስሞ ፡ ቃይናን ።
 
-E no sétimo jubileu, na terceira semana, Enos tomou Noam, sua irmã, por mulher para si. E ela lhe deu à luz um filho no terceiro ano da quinta semana, e ele chamou seu nome Qaynan (Cainã).
+E no sétimo jubileu, na terceira semana, Enos tomou Noam, sua irmã, por mulher para si. E lhe deu à luz um filho no terceiro ano da quinta semana, e [ele] chamou seu nome Qaynan (Cainã).
 
 [Nota J04-N13](#j04-n13)
 
@@ -117,7 +117,7 @@ E no sétimo jubileu, na terceira semana, Enos tomou Noam, sua irmã, por mulher
 
 ወበፍጻሜ ፡ ሳምን ፡ ኢዮቤልዉ ፡ ነሥአ ፡ ሎቱ ፡ ቃይናን ፡ ብእሲተ ፡ ሙአሌሊትሃ ፡ እኅቶ ፡ ሎቱ ፡ ብእሲተ ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በታስዕ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ቀዳሚ ፡ በሣልስ ፡ ዓመት ፡ በሱባዔሁ ፡ ለዝ ፡ ወጸውዐ ፡ ስሞ ፡ መላልኤል ።
 
-E ao fim do oitavo jubileu Qaynan tomou para si uma mulher, Mualelit, sua irmã, por mulher para si. E ela lhe deu à luz um filho no nono jubileu, na primeira semana, no terceiro ano dessa semana; e chamou seu nome Malalel (Maalalel).
+E ao fim do oitavo jubileu Qaynan tomou para si uma mulher, Mualelit, sua irmã, por mulher para si. E lhe deu à luz um filho no nono jubileu, na primeira semana, no terceiro ano dessa semana; e [ele] chamou seu nome Malalel (Maalalel).
 
 [Nota J04-N14](#j04-n14)
 
@@ -125,7 +125,7 @@ E ao fim do oitavo jubileu Qaynan tomou para si uma mulher, Mualelit, sua irmã,
 
 ወበካልእ ፡ ሱባዔ ፡ ዘዓሥር ፡ ኢዮቤልዉ ፡ ነሥአ ፡ ሎቱ ፡ መላልኤል ፡ ብእሲተ ፡ ዲናሃ ፡ ወለተ ፡ በራክኤል ፡ ወለተ ፡ እኅተ ፡ አቡሁ ፡ ሎቱ ፡ ብእሲተ ። ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በሱባዔ ፡ ሣልስ ፡ በሳድስ ፡ ዓመቱ ፡ ወጸውዐ ፡ ስሞ ፡ ያሬድሃ ፡ እስመ ፡ በመዋዕሊሁ ፡ ወረዱ ፡ መላእክተ ፡ እግዚአብሔር ፡ ውስተ ፡ ምድር ፡ እለ ፡ ተሰምዩ ፡ ትጉሃነ ፡ ከመ ፡ ይምሀርዎሙ ፡ ለደቂቀ ፡ እጓለ ፡ እመሕያው ፡ ወይግበሩ ፡ ፍትሐ ፡ ወርትዐ ፡ በዲበ ፡ ምድር ።
 
-E na segunda semana do décimo jubileu Malalel tomou para si uma mulher, Dina, filha de Barakel, filha da irmã de seu pai, por mulher para si. E ela lhe deu à luz um filho na terceira semana, no sexto ano dela; e chamou seu nome Yared (Jarede), pois nos seus dias desceram à terra os anjos de Egziabher chamados Teguhan (Vigilantes), para ensinarem os filhos dos humanos e fazerem juízo e retidão sobre a terra[?].
+E na segunda semana do décimo jubileu Malalel tomou para si uma mulher, Dina, filha de Barakel, filha da irmã de seu pai, por mulher para si. E lhe deu à luz um filho na terceira semana, no sexto ano dela; e [ele] chamou seu nome Yared (Jarede), pois nos seus dias desceram à terra os anjos de Egziabher chamados Teguhan (Vigilantes), para ensinarem os filhos dos humanos e fazerem juízo e retidão sobre a terra[?].
 
 [Nota J04-N15](#j04-n15)
 
@@ -149,7 +149,7 @@ Ele [foi] o primeiro dentre os humanos, dentre os que nasceram sobre a terra, a 
 
 ውእቱ ፡ ቀዳሚ ፡ ጸሐፈ ፡ ስምዐ ፡ ወአስምዐ ፡ ለደቂቀ ፡ እጓለ ፡ እመሕያው ፡ ውስተ ፡ ትዝምደ ፡ ምድር ፡ ወሱባዔሆሙ ፡ ለኢዮቤልዉሳት ፡ ነገረ ፡ ወመዋዕለ ፡ ዓመታት ፡ አይድዐ ፡ ወአውራኃተ ፡ ሠርዐ ፡ ወሰንበታተ ፡ ዓመታት ፡ ነገረ ፡ በከመ ፡ አይዳዕናሁ ፡
 
-Ele primeiro escreveu um testemunho e deu testemunho aos filhos dos humanos entre as linhagens da terra. E relatou a semana de seus jubileus[?], e fez conhecer os dias dos anos, e ordenou os meses, e relatou os sábados de anos, conforme nós lhe fizemos conhecer.
+Ele primeiro escreveu um testemunho e deu testemunho aos filhos dos humanos entre as linhagens da terra. E contou a semana de seus jubileus[?], e fez conhecer os dias dos anos, e ordenou os meses, e contou os sábados de anos, conforme nós lhe fizemos conhecer.
 
 [Nota J04-N18](#j04-n18)
 
@@ -165,7 +165,7 @@ E viu o que aconteceu e o que acontecerá em uma visão de seu sono: como aconte
 
 ወበዐሠርቱ ፡ ወክልኤቱ ፡ ኢዮቤልዉ ፡ በሳብዕ ፡ ሱባዔሁ ፡ ሎቱ ፡ ነሥአ ፡ ሎቱ ፡ ብእሲተ ፡ ወስማ ፡ እድኒ ፡ ወለተ ፡ ዳንኤል ፡ ወለተ ፡ እኅተ ፡ አቡሁ ፡ ሎቱ ፡ ብእሲተ ። ወበሳድስ ፡ ዓመት ፡ ለሱባዔሁ ፡ ለዝ ፡ ወለደት ፡ ሎቱ ፡ ወልደ ፡ ወጸውዐ ፡ ስሞ ፡ ማቱሳላ ።
 
-E no décimo segundo jubileu, na sétima semana dele, tomou para si uma mulher, e seu nome [era] Edni, filha de Danel (Daniel), filha da irmã de seu pai, por mulher para si. E no sexto ano dessa semana ela lhe deu à luz um filho, e chamou seu nome Matusala (Matusalém).
+E no décimo segundo jubileu, na sétima semana dele, tomou para si uma mulher, e seu nome [era] Edni, filha de Danel (Daniel), filha da irmã de seu pai, por mulher para si. E no sexto ano dessa semana lhe deu à luz um filho, e [ele] chamou seu nome Matusala (Matusalém).
 
 [Nota J04-N20](#j04-n20)
 
@@ -189,7 +189,7 @@ E deu testemunho aos Teguhan, aos que transgrediram com as filhas dos seres huma
 
 ወተንሥአ ፡ እማእከለ ፡ ደቂቀ ፡ እጓለ ፡ እመሕያው ፡ ወወሰድናሁ ፡ ውስተ ፡ ገነተ ፡ ኤዶም ፡ ለዕበይ ፡ ወለክብር ። ወናሁ ፡ ውእቱ ፡ በህየ ፡ ይጽሕፍ ፡ ደይነ ፡ ወኵነኔ ፡ ዓለም ፡ ወኵሎ ፡ እከዮሙ ፡ ለደቂቀ ፡ እጓለ ፡ እመሕያው ።
 
-E partiu dentre os filhos dos humanos, e nós o levamos ao jardim de Edom, para grandeza e para honra. E eis que ele ali escreve o juízo e o julgamento do mundo[?] e toda a maldade dos filhos dos humanos.
+E partiu dentre os filhos dos humanos, e o levamos ao jardim de Edom, para grandeza e para honra. E eis que ele ali escreve o juízo e o julgamento do mundo[?] e toda a maldade dos filhos dos humanos.
 
 [Nota J04-N23](#j04-n23)
 
@@ -197,7 +197,7 @@ E partiu dentre os filhos dos humanos, e nós o levamos ao jardim de Edom, para 
 
 ወበእንቲአሁ ፡ ኢመጽአ ፡ ማየ ፡ አይኅ ፡ ዲበ ፡ ኵሉ ፡ ምድረ ፡ ኤዶም ፡ እስመ ፡ ህየ ፡ ተውህበ ፡ ውእቱ ፡ ለትእምርት ፡ ወከመ ፡ ያስምዕ ፡ ላዕለ ፡ ኵሉ ፡ ደቂቀ ፡ ሰብእ ፡ ከመ ፡ ይንግር ፡ ኵሎ ፡ ግብረ ፡ ትውልድ ፡ እስከ ፡ አመ ፡ ዕለተ ፡ ደይን ፡
 
-E por causa dele a água do dilúvio não veio sobre toda a terra de Edom, pois ali ele foi dado [como] sinal e para testemunhar contra todos os filhos dos seres humanos, para relatar toda a obra das gerações até o dia do juízo.
+E por causa dele a água do dilúvio não veio sobre toda a terra de Edom, pois ali ele foi dado [como] sinal e para testemunhar contra todos os filhos dos seres humanos, para contar toda a obra das gerações até o dia do juízo.
 
 [Nota J04-N24](#j04-n24)
 
@@ -221,7 +221,7 @@ Pois quatro lugares sobre a terra [pertencem] a Egziabher: o jardim de Edom, o m
 
 ወበኢዮቤልዉ ፡ ዘውእቱ ፡ ዓሥር ፡ ወራብዕ ፡ ኢዮቤልዉ ፡ ነሥአ ፡ ማቱሳላ ፡ እድናሃ ፡ ብእሲቶ ፡ ወለተ ፡ እዝራኤል ፡ ወለተ ፡ እኅተ ፡ አቡሁ ፡ ብእሲተ ፡ ሎቱ ፡ በሱባዔ ፡ ሣልስ ፡ በዓመት ፡ አሐዱ ፡ ዘውእቱ ፡ ዓመት ፡ ወወለደ ፡ ወልደ ፡ ወጸውዐ ፡ ስሞ ፡ ላሜክ ፡
 
-E no jubileu que é o décimo quarto jubileu, Matusala tomou Edna, sua mulher, filha de Ezrael, filha da irmã de seu pai, por mulher para si, na terceira semana, no primeiro ano daquele ano[?]. E gerou um filho e chamou seu nome Lamek (Lameque).
+E no jubileu que é o décimo quarto jubileu, Matusala tomou Edna, sua mulher, filha de Ezrael, filha da irmã de seu pai, por mulher para si, na terceira semana, no ano um daquele ano[?]. E gerou um filho e chamou seu nome Lamek (Lameque).
 
 [Nota J04-N27](#j04-n27)
 
@@ -229,7 +229,7 @@ E no jubileu que é o décimo quarto jubileu, Matusala tomou Edna, sua mulher, f
 
 ወበዓሥር ፡ ወኃምስ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ሣልስ ፡ ነሥአ ፡ ላሜክ ፡ ብእሲተ ፡ ወስማ ፡ ቤተኖስ ፡ ወለተ ፡ በራክኤል ፡ ወለተ ፡ እኅተ ፡ አቡሁ ፡ ሎቱ ፡ ብእሲተ ፡ ወበዝ ፡ ሱባዔ ፡ ወለደት ፡ ሎቱ ፡ ወልደ ፡ ወጸውዐ ፡ ስሞ ፡ ኖኅ ፡ እንዘ ፡ ይብል ፡ ዘይናዝዘኒ ፡ እምሐዘንየ ፡ ወእምኵሉ ፡ ግብርየ ፡ ወእምድር ፡ እንተ ፡ ረገማ ፡ እግዚአብሔር ።
 
-E no décimo quinto jubileu, na terceira semana, Lamek tomou uma mulher, e seu nome [era] Betanos, filha de Barakel, filha da irmã de seu pai, por mulher para si. E nesta semana ela lhe deu à luz um filho; e chamou seu nome Noh (Noé), dizendo: “Aquele que me consolará de minha dor, e de toda a minha obra, e da terra que Egziabher amaldiçoou”.
+E no décimo quinto jubileu, na terceira semana, Lamek tomou uma mulher, e seu nome [era] Betanos, filha de Barakel, filha da irmã de seu pai, por mulher para si. E nesta semana lhe deu à luz um filho; e [ele] chamou seu nome Noh (Noé), dizendo: “Aquele que me consolará de minha dor, e de toda a minha obra, e da terra que Egziabher amaldiçoou”.
 
 [Nota J04-N28](#j04-n28)
 
@@ -269,7 +269,7 @@ Por isso foi ordenado nas tábuas do céu: com o instrumento com que um homem ma
 
 ወበዕሥራ ፡ ወኃምስ ፡ ኢዮቤልዉ ፡ ነሥአ ፡ ሎቱ ፡ ኖኅ ፡ ብእሲተ ፡ ወስማ ፡ ዕምዛራ ፡ ወለተ ፡ ራኪኤል ፡ ወለተ ፡ እኅቱ ፡ ሎቱ ፡ ብእሲተ ። በቀዳሚ ፡ ዓመት ፡ በሱባዔ ፡ ኃምስ ፡ ወበሣልስ ፡ ዓመቱ ፡ ወለደት ፡ ሎቱ ፡ ሴምሃ ። ወበኃምስ ፡ ዓመቱ ፡ ወለደት ፡ ሎቱ ፡ ካምሃ ። ወበዓመት ፡ ቀዳሚ ፡ በሱባዔ ፡ ሳድስ ፡ ወለደት ፡ ሎቱ ፡ ያፌትሃ ።
 
-E no vigésimo quinto jubileu Noh tomou para si uma mulher, e seu nome [era] Emzara, filha de Rakiel, filha de sua irmã[?], por mulher para si, no primeiro ano, na quinta semana. E no terceiro ano dela, ela lhe deu à luz Sem; e no quinto ano dela, deu-lhe à luz Kam (Cam); e no primeiro ano da sexta semana deu-lhe à luz Yafet (Jafé).
+E no vigésimo quinto jubileu Noh tomou para si uma mulher, e seu nome [era] Emzara, filha de Rakiel, filha de sua irmã[?], por mulher para si, no primeiro ano, na quinta semana. E no terceiro ano dela, lhe deu à luz Sem; e no quinto ano dela, deu-lhe à luz Kam (Cam); e no primeiro ano da sexta semana deu-lhe à luz Yafet (Jafé).
 
 [Nota J04-N33](#j04-n33)
 
@@ -303,7 +303,7 @@ CSCO510 p.21-28/PDF38-45, 4:4. Nūḫ significa comprimento/duração: Leslau p.
 
 ### J04-N05: Disseram e seja
 
-CSCO510 p.21-28/PDF38-45, 4:5. Corrigido digam para disseram: yəbēlu é forma narrativa da fala, distinta do volitivo yəbalu; Leslau bahla p.89/PDF141 aberto. Yəkun é seja, sem a palavra amém: [amaldiçoado] explicita predicado omitido. Negação de contar e tábuas foram corrigidos contra o impresso.
+CSCO510 p.21-28/PDF38-45, 4:5. Corrigido digam para disseram: yəbēlu é forma narrativa da fala, distinta do volitivo yəbalu; Leslau bahla p.89/PDF141 aberto. Yəkun é seja, sem a palavra amém: [amaldiçoado] explicita predicado omitido. Negação de contar e tábuas foram corrigidos contra o impresso. ካልኦ: seu companheiro, como o glossário (7:22, 24:26); o português tinha próximo (F73).
 
 <a id="j04-n06"></a>
 
@@ -435,7 +435,7 @@ CSCO510 p.21-28/PDF38-45, 4:26. Ṣabḥ, manhã/aurora/oriente, Leslau p.545/PD
 
 ### J04-N27: Ano daquele ano
 
-CSCO510 p.21-28/PDF38-45, 4:27. A base e o recebido dizem ano daquele ano, não daquela semana. Mantido [?] contra emenda inglesa declarada em CSCO511 p.29/PDF66. Gerou é masculino. Irmã do pai conservado, sem incorporar a variante irmão do manuscrito 20. ዘውእቱ no início do verso é que é, fórmula explicativa (CSCO511 p.29/PDF66: that is); no fim, ዘውእቱ ፡ ዓመት admite daquele ano ou que é [o] ano, e nenhuma das duas fecha a data: a marca continua. VanderKam atribui ao copista a repetição de ano. A mulher é nomeada duas vezes, ብእሲቶ, sua mulher, e ብእሲተ ፡ ሎቱ, por mulher para si, CSCO510 p.27/PDF44, linhas 4-5.
+CSCO510 p.21-28/PDF38-45, 4:27. A base e o recebido dizem ano daquele ano, não daquela semana. Mantido [?] contra emenda inglesa declarada em CSCO511 p.29/PDF66. Gerou é masculino. Irmã do pai conservado, sem incorporar a variante irmão do manuscrito 20. ዘውእቱ no início do verso é que é, fórmula explicativa (CSCO511 p.29/PDF66: that is); no fim, ዘውእቱ ፡ ዓመት admite daquele ano ou que é [o] ano, e nenhuma das duas fecha a data: a marca continua. VanderKam atribui ao copista a repetição de ano. A mulher é nomeada duas vezes, ብእሲቶ, sua mulher, e ብእሲተ ፡ ሎቱ, por mulher para si, CSCO510 p.27/PDF44, linhas 4-5. አሐዱ: um, cardinal, como no ano um de 10:18 e 24:1; ቀዳሚ é primeiro (F82).
 
 <a id="j04-n28"></a>
 

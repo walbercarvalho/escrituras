@@ -51,7 +51,7 @@ Por que vós adorais os que não têm espírito sobre si? Pois são obra de mão
 
 ወይቤሎ ፡ አነሂ ፡ አአምር ፡ ወልድየ ፡ ምንተ ፡ እሬሲ ፡ ለሕዝብ ፡ እለ ፡ አዘዙኒ ፡ እትለአክ ፡ ቅድሜሆሙ ፡
 
-E disse-lhe: Também eu sei, meu filho. Que farei ao povo que me ordenaram servir diante deles?
+E disse-lhe: Também eu sei, meu filho. Que farei ao povo que me mandaram servir diante deles?
 
 [Nota J12-N06](#j12-n06)
 
@@ -59,7 +59,7 @@ E disse-lhe: Também eu sei, meu filho. Que farei ao povo que me ordenaram servi
 
 ወእመ ፡ ነገርክዎሙ ፡ ጽድቀ ፡ ይቀትሉኒ ፡ እስመ ፡ ተለወት ፡ ነፍሶሙ ፡ ኀቤሆሙ ፡ ከመ ፡ ያምልክዎሙ ፡ ወይሰብሕዎሙ ። አርምም ፡ ወልድየ ፡ ኢይቅትሉከ ፡
 
-E se eu lhes disser a justiça, me matarão; pois a alma deles se apegou a eles, para adorá-los e louvá-los. Cala-te, meu filho, para que não te matem.
+E se lhes disser a justiça, me matarão; pois a alma deles se apegou a eles, para adorá-los e louvá-los. Cala-te, meu filho, para que não te matem.
 
 [Nota J12-N07](#j12-n07)
 
@@ -67,7 +67,7 @@ E se eu lhes disser a justiça, me matarão; pois a alma deles se apegou a eles,
 
 ወነገረ ፡ ዘንተ ፡ ነገረ ፡ ለክልኤ ፡ አኃዊሁ ፡ ወተምዕዑ ፡ ላዕሌሁ ፡ ወአርመመ ።
 
-E disse esta palavra a seus dois irmãos, e eles se iraram contra ele; e ele se calou.
+E disse esta palavra a seus dois irmãos, e se iraram contra ele; e se calou.
 
 [Nota J12-N08](#j12-n08)
 
@@ -75,7 +75,7 @@ E disse esta palavra a seus dois irmãos, e eles se iraram contra ele; e ele se 
 
 ወበአርብዓ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ካልእ ፡ በሳብዕ ፡ ዓመቱ ፡ ሎቱ ፡ ነሥአ ፡ ሎቱ ፡ አብራም ፡ ብእሲተ ፡ ወስማ ፡ ሶራ ፡ ወለተ ፡ አቡሁ ፡ ወኮነቶ ፡ ሎቱ ፡ ብእሲተ ።
 
-E no quadragésimo jubileu, na segunda semana, no seu sétimo ano, Abram tomou para si uma mulher, e o nome dela [era] Sora (Sarai), filha de seu pai; e ela foi para ele mulher.
+E no quadragésimo jubileu, na segunda semana, no seu sétimo ano, Abram tomou para si uma mulher, e o nome dela [era] Sora (Sarai), filha de seu pai; e foi para ele mulher.
 
 [Nota J12-N09](#j12-n09)
 
@@ -115,7 +115,7 @@ E levantaram-se de noite e quiseram salvar os seus deuses do meio do fogo.
 
 ወሰረረ ፡ አራን ፡ ከመ ፡ ያድኅኖሙ ፡ ወነደደ ፡ እሳት ፡ ላዕሌሁ ፡ ወውዕየ ፡ በእሳት ፡ ወሞተ ፡ በኤኑር ፡ ዘከላዴዎን ፡ በቅድመ ፡ ታራ ፡ አቡሁ ፡ ወቀበርዎ ፡ በኤኑር ፡ ዘከላዴዎን ።
 
-E Aran lançou-se para salvá-los, e o fogo ardeu sobre ele, e ele se queimou no fogo e morreu em Enur de Kaladewon, diante de Tara, seu pai; e o sepultaram em Enur de Kaladewon.
+E Aran lançou-se para salvá-los, e o fogo ardeu sobre ele, e se queimou no fogo e morreu em Enur de Kaladewon, diante de Tara, seu pai; e o sepultaram em Enur de Kaladewon.
 
 [Nota J12-N14](#j12-n14)
 
@@ -187,7 +187,7 @@ E ele, quando acabou de falar e de orar, e eis que a palavra de Egziabher lhe fo
 
 ወእባርከከ ፡ ወአዐቢ ፡ ስመከ ፡ ወትከውን ፡ ቡሩከ ፡ ውስተ ፡ ምድር ። ወይትባረኩ ፡ ብከ ፡ ኵሎሙ ፡ አሕዛበ ፡ ምድር ፡ ወለእለ ፡ ይባርኩከ ፡ እባርኮሙ ። ወለእለ ፡ ይረግሙከ ፡ እረግሞሙ ፡
 
-E te abençoarei e engrandecerei o teu nome, e serás abençoado na terra; e em ti serão abençoadas todas as nações da terra. E os que te abençoarem, eu os abençoarei; e os que te amaldiçoarem, eu os amaldiçoarei.
+E te abençoarei e engrandecerei o teu nome, e serás abençoado na terra; e em ti serão abençoadas todas as nações da terra. E os que te abençoarem, os abençoarei; e os que te amaldiçoarem, os amaldiçoarei.
 
 [Nota J12-N23](#j12-n23)
 
@@ -203,7 +203,7 @@ E serei, para ti, e para teu filho, e para o filho de teu filho, e para toda a t
 
 ወይቤለኒ ፡ እግዚአብሔር ፡ አምላክ ፡ ፍታሕ ፡ አፉሁ ፡ ወእዘኒሁ ፡ ይስማዕ ፡ ወይንብብ ፡ በልሳኑ ፡ በልሳን ፡ እንተ ፡ ታስተርኢ ፡ እስመ ፡ አዕረፈ ፡ እምአፈ ፡ ኵሉ ፡ ውሉደ ፡ ሰብእ ፡ እምዕለተ ፡ ድቀት ፡
 
-E Egziabher Amlak me disse: Abre a boca dele e os ouvidos dele, [para que] ouça e fale com a língua dele na língua que se manifesta; pois ela cessou da boca de todos os filhos dos humanos desde o dia da queda.
+E Egziabher Amlak me disse: Abre a boca dele e os ouvidos dele, [para que] ouça e fale com a língua dele na língua que se manifesta; pois cessou da boca de todos os filhos dos humanos desde o dia da queda.
 
 [Nota J12-N25](#j12-n25)
 
@@ -405,7 +405,7 @@ CSCO510 p.72-77/PDF89-94, 12:24. Comparado com o apoio CSCO511 p.69-75/PDF106-11
 
 ### J12-N25: Quem fala
 
-CSCO510 p.72-77/PDF89-94, 12:25. O ge’ez não marca onde termina a fala de Egziabher. O apoio CSCO511 p.73/PDF110 fecha a fala antes de pois ela cessou e dá esta oração ao narrador; aqui as duas leituras ficam possíveis.
+CSCO510 p.72-77/PDF89-94, 12:25. O ge’ez não marca onde termina a fala de Egziabher. O apoio CSCO511 p.73/PDF110 fecha a fala antes de pois cessou e dá esta oração ao narrador; aqui as duas leituras ficam possíveis.
 
 <a id="j12-n26"></a>
 

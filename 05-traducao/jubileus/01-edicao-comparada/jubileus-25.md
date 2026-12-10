@@ -43,7 +43,7 @@ E depois disto Yaaqob falou com Rebqa, sua mãe, e disse-lhe: Eis que eu, mãe, 
 
 እስመ ፡ እዜከር ፡ አነ ፡ እሙ ፡ ነገረ ፡ አብርሃም ፡ አቡነ ፡ ምንተ ፡ አዘዘኒ ፡ ከመ ፡ ኢይንሣእ ፡ ብእሲተ ፡ እምኵሉ ፡ ዘርአ ፡ ቤተ ፡ ከናአን ፡ እስመ ፡ እምዘርአ ፡ ቤተ ፡ አቡየ ፡ እነሥእ ፡ ሊተ ፡ ብእሲተ ፡ ወእምትዝምድየ ፡
 
-Pois eu lembro, mãe, a palavra de Abreham, nosso pai, o que me ordenou: que não tomasse mulher de toda a descendência da casa de Kanaan; pois da descendência da casa do meu pai tomarei para mim mulher, e da minha linhagem.
+Pois eu lembro, mãe, a palavra de Abreham, nosso pai, o que me mandou: que não tomasse mulher de toda a descendência da casa de Kanaan; pois da descendência da casa do meu pai tomarei para mim mulher, e da minha linhagem.
 
 [Nota J25-N05](#j25-n05)
 
@@ -67,7 +67,7 @@ E por isso eu me guardei no meu espírito para não transgredir nem me corromper
 
 ምስለ ፡ ኵሉ ፡ ዘአዘዘኒ ፡ ዘንተ ፡ ዕሥራ ፡ ወክልኤተ ፡ ዓመተ ፡ እኁየ ፡ ይትጋአዘኒ ፡ ወያበዝኅ ፡ እንዘ ፡ ይትናገረኒ ፡ ወይብል ፡ ንሣእ ፡ እኁየ ፡ ብእሲተ ፡ አሐተ ፡ እኅቶን ፡ ለአንስቲያየ ፡ ክልኤቲ ፡ ወአነኒ ፡ ኢይፈቅድ ፡ እግበር ፡ ከመ ፡ ገብረ ።
 
-Com tudo o que me ordenou, estes vinte e dois anos o meu irmão disputa comigo e insiste, falando-me e dizendo: Toma, meu irmão, mulher, uma irmã das minhas duas mulheres. E eu não quero fazer como ele fez.
+Com tudo o que me mandou, estes vinte e dois anos o meu irmão disputa comigo e insiste, falando-me e dizendo: Toma, meu irmão, mulher, uma irmã das minhas duas mulheres. E eu também não quero fazer como ele fez.
 
 [Nota J25-N08](#j25-n08)
 
@@ -91,7 +91,7 @@ Não temas, mãe; confia que farei a tua vontade, e andarei em retidão, e não 
 
 ወእምዝ ፡ አንሥአት ፡ ገጻ ፡ ውስተ ፡ ሰማይ ፡ ወጸፍሐት ፡ አጸብዐ ፡ እደዊሃ ፡ ወከሠተት ፡ አፉሃ ፡ ወባረከቶ ፡ ለአምላክ ፡ ልዑል ፡ ዘፈጠረ ፡ ሰማየ ፡ ወምድረ ፡ ወወሀበት ፡ ሎቱ ፡ አኰቴተ ፡ ወስባሔ ፡
 
-E depois disto ela levantou a sua face ao céu, e estendeu os dedos das suas mãos, e abriu a sua boca, e bendisse o Amlak Altíssimo, que criou o céu e a terra, e deu-lhe glorificação e louvor.
+E depois disto [ela] levantou a sua face ao céu, e estendeu os dedos das suas mãos, e abriu a sua boca, e bendisse o Amlak Altíssimo, que criou o céu e a terra, e deu-lhe glorificação e louvor.
 
 [Nota J25-N11](#j25-n11)
 
@@ -107,7 +107,7 @@ E disse: Bendito seja Egziabher Amlak, e bendito seja o seu nome para todo o sem
 
 ባርኮ ፡ እግዚኦ ፡ ወአንብር ፡ ውስተ ፡ አፉየ ፡ በረከተ ፡ ጽድቅ ፡ ከመ ፡ እባርኮ ፡
 
-Abençoa-o, Egzio, e põe na minha boca bênção de justiça, para que eu o abençoe.
+Abençoa-o, Egzio, e põe na minha boca bênção de justiça, para que o abençoe.
 
 [Nota J25-N13](#j25-n13)
 
@@ -147,7 +147,7 @@ Dê-lhes esta terra agradável, como disse que a daria a Abreham e à sua descen
 
 ወእርአይ ፡ ለከ ፡ ወልድየ ፡ ውሉደ ፡ ቡሩከ ፡ በሕይወትየ ፡ ወዘርአ ፡ ቡሩከ ፡ ወቅዱሰ ፡ ይኩን ፡ ኵሉ ፡ ዘርእከ ።
 
-E que eu veja para ti, meu filho, filhos abençoados na minha vida, e descendência abençoada e santa seja toda a tua descendência.
+E que veja para ti, meu filho, filhos abençoados na minha vida, e descendência abençoada e santa seja toda a tua descendência.
 
 [Nota J25-N18](#j25-n18)
 
@@ -219,9 +219,9 @@ CSCO510 p.138-143/PDF155-160, 25:4. ፈኀርኩ: fiquei noivo (Leslau faḫara 
 
 <a id="j25-n05"></a>
 
-### J25-N05: O que me ordenou; parentela
+### J25-N05: O que me mandou; parentela
 
-CSCO510 p.138-143/PDF155-160, 25:5. ምንተ ፡ አዘዘኒ: o que me ordenou, literal; os mss. 12 e 38 leem porque (CSCO511 p.160/PDF197). እነሥእ: tomarei, indicativo, frase nova. ትዝምድ: linhagem, como 4:18 e 39:2 (Leslau təzmədd p.638/PDF690: race, family, relationship).
+CSCO510 p.138-143/PDF155-160, 25:5. ምንተ ፡ አዘዘኒ: o que me mandou, literal; os mss. 12 e 38 leem porque (CSCO511 p.160/PDF197). እነሥእ: tomarei, indicativo, frase nova. ትዝምድ: linhagem, como 4:18 e 39:2 (Leslau təzmədd p.638/PDF690: race, family, relationship).
 
 <a id="j25-n06"></a>
 

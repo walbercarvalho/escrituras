@@ -157,7 +157,7 @@ Todos os anjos da Presença e todos os anjos das santidades, estas duas grandes 
 
 ወይቤለነ ፡ ናሁ ፡ አነ ፡ እፈልጥ ፡ ሊተ ፡ ሕዝበ ፡ እማእከለ ፡ አሕዛብየ ፡ ወያሰነብቱ ፡ እሙንቱኒ ፡ ወእቄድሶ ፡ ሊተ ፡ ለሕዝብ ፡ ወእባርኮ ፡ በከመ ፡ ቀደስክዋ ፡ ለዕለተ ፡ ሰንበት ፡ ወእቄድሶ ፡ ሊተ ፡ ወከመዝ ፡ እባርኮ ፡ ወይከውኑኒ ፡ ሕዝብየ ፡ ወአነ ፡ እከውኖሙ ፡ አምላከ ።
 
-E disse-nos: “Eis que eu separarei para mim um povo dentre as minhas nações, e eles também descansarão. E santificarei para mim o povo e o abençoarei, como santifiquei o dia do sábado. E eu o santificarei para mim e assim o abençoarei; e eles serão para mim meu povo, e eu serei para eles Amlak.
+E disse-nos: “Eis que eu separarei para mim um povo dentre as minhas nações, e eles também descansarão. E santificarei para mim o povo e o abençoarei, como santifiquei o dia do sábado. E o santificarei para mim e assim o abençoarei; e serão para mim meu povo, e eu serei para eles Amlak.
 
 [Nota J02-N19](#j02-n19)
 
@@ -205,7 +205,7 @@ E foi dado a este [grupo] que fossem todos os dias os abençoados e santos do te
 
 ፈጠረ ፡ ሰማየ ፡ ወምድረ ፡ ወኵሎ ፡ ዘተፈጥረ ፡ በሰዱስ ፡ ዕለት ። ወወሀበ ፡ እግዚአብሔር ፡ ዕለተ ፡ በዓል ፡ ቅድስተ ፡ ለኵሉ ፡ ምግባሩ ፡ በእንተዝ ፡ አዘዘ ፡ በእንቲአሃ ፡ ኵሉ ፡ ዘይገብር ፡ ባቲ ፡ ኵሎ ፡ ግብረ ፡ ይሙት ፡ ወዘኒ ፡ ያረኵሳ ፡ ሞተ ፡ ለይሙት ።
 
-Criou o céu, a terra e tudo o que foi criado em seis dias. E Egziabher deu um dia de festa santo a toda a sua obra. Por isso ordenou a respeito dele: todo aquele que nele fizer qualquer obra morra; e também aquele que o tornar impuro certamente morra.
+Criou o céu, a terra e tudo o que foi criado em seis dias. E Egziabher deu um dia de festa santo a toda a sua obra. Por isso mandou a respeito dele: todo aquele que nele fizer qualquer obra morra; e também aquele que o tornar impuro certamente morra.
 
 [Nota J02-N25](#j02-n25)
 
@@ -213,7 +213,7 @@ Criou o céu, a terra e tudo o que foi criado em seis dias. E Egziabher deu um d
 
 ወአንተ ፡ አዝዝ ፡ ለደቂቀ ፡ እስራኤል ፡ ወይዕቀቡ ፡ ዕለተ ፡ ዛቲ ፡ ይቀድስዋ ፡ ወከመ ፡ ኢይግበሩ ፡ ባቲ ፡ ኵሎ ፡ ግብረ ፡ ወከመ ፡ ኢያርኵስዋ ፡ እስመ ፡ ቅድስት ፡ ይእቲ ፡ እምኵሉ ፡ መዋዕል ።
 
-E tu, ordena aos filhos de Esrael que guardem este dia e o santifiquem; e que nele não façam qualquer obra e que não o tornem impuro, pois ele [é] santo dentre todos os dias.
+E tu, manda aos filhos de Esrael que guardem este dia e o santifiquem; e que nele não façam qualquer obra e que não o tornem impuro, pois ele [é] santo dentre todos os dias.
 
 [Nota J02-N26](#j02-n26)
 

@@ -27,7 +27,7 @@ E sepultai-me perto de Abreham, meu pai, na caverna dupla, no campo de Efron (Ef
 
 ወዘንተ ፡ እኤዝዘክሙ ፡ ውሉድየ ፡ ከመ ፡ ትግበሩ ፡ ጽድቀ ፡ ወርትዐ ፡ በዲበ ፡ ምድር ፡ ከመ ፡ ያምጽእ ፡ እግዚአብሔር ፡ ላዕሌክሙ ፡ ኵሎ ፡ ዘመጠነ ፡ ነገሮ ፡ እግዚአብሔር ፡ ይግበር ፡ ለአብርሃም ፡ ወለዘርኡ ።
 
-E isto vos ordeno, meus filhos: que pratiqueis justiça e retidão sobre a terra, para que Egziabher traga sobre vós tudo quanto Egziabher disse que faria a Abreham e à sua descendência.
+E isto vos mando, meus filhos: que pratiqueis justiça e retidão sobre a terra, para que Egziabher traga sobre vós tudo quanto Egziabher contou que faria a Abreham e à sua descendência.
 
 [Nota J36-N03](#j36-n03)
 
@@ -139,7 +139,7 @@ Egziabher Altíssimo abençoe o homem que pratica a justiça, a ele e à sua des
 
 ወፈጸመ ፡ እንዘ ፡ ይኤዝዞሙ ፡ ወእንዘ ፡ ይባርኮሙ ፡ ወበልዑ ፡ ወሰትዩ ፡ በቅድሜሁ ፡ ኅቡረ ፡ ወተፈሥሐ ፡ እስመ ፡ ኮነ ፡ ዐርዮ ፡ በማእከሎሙ ፡ ወወፅኡ ፡ እምኀቤሁ ፡ ወአዕረፉ ፡ ይእተ ፡ ዕለተ ፡ ወኖሙ ።
 
-E acabou de lhes dar ordens e de os abençoar; e comeram e beberam diante dele juntos, e ele alegrou-se, pois houve concórdia entre eles. E saíram de junto dele, e descansaram aquele dia e dormiram.
+E acabou de lhes dar ordens e de os abençoar; e comeram e beberam diante dele juntos, e alegrou-se, pois houve concórdia entre eles. E saíram de junto dele, e descansaram aquele dia e dormiram.
 
 [Nota J36-N17](#j36-n17)
 
@@ -163,7 +163,7 @@ E Esaw foi à terra de Edom, ao monte Sir, e habitou ali.
 
 ወያዕቆብ ፡ ኀደረ ፡ ውስተ ፡ ደብረ ፡ ኬብሮን ፡ ውስተ ፡ ማኅፈድ ፡ ዘምድረ ፡ ፍልሰተ ፡ አቡሁ ፡ አብርሃም ። ወአምለኮ ፡ ለእግዚአብሔር ፡ በኵሉ ፡ ልቡ ፡ ወበከመ ፡ ትእዛዛት ፡ ዘያስተርኢ ፡ በከመ ፡ ፈለጠ ፡ ዘመዋዕለ ፡ ልደቱ ።
 
-E Yaaqob habitou no monte de Kebron, na torre da terra da peregrinação do seu pai Abreham; e adorou Egziabher com todo o seu coração e conforme os mandamentos que aparecem[?], conforme ele dividiu[?] os dias da sua geração.
+E Yaaqob habitou no monte de Kebron, na torre da terra da peregrinação do seu pai Abreham; e adorou Egziabher com todo o seu coração e conforme os mandamentos que aparecem[?], conforme dividiu[?] os dias da sua geração.
 
 [Nota J36-N20](#j36-n20)
 
@@ -179,7 +179,7 @@ E Leya, sua mulher, morreu no quarto ano da segunda semana do quadragésimo quin
 
 ወመጽኡ ፡ ኵሎሙ ፡ ውሉዳ ፡ ወውሉዱ ፡ ከመ ፡ ይብክይዋ ፡ ልያሃ ፡ ብእሲቶ ፡ ምስሌሁ ፡ ወከመ ፡ ይናዝዝዎ ፡ በእንቲአሃ ፡ እስመ ፡ ሀሎ ፡ ይላሕዋ ፡
 
-E vieram todos os filhos dela e os filhos dele para chorarem Leya, mulher dele, com ele, e para o consolarem por causa dela, pois ele a estava lamentando.
+E vieram todos os filhos dela e os filhos dele para chorarem Leya, mulher dele, com ele, e para o consolarem por causa dela, pois a estava lamentando.
 
 [Nota J36-N22](#j36-n22)
 
@@ -195,7 +195,7 @@ Pois a amava muitíssimo, muito, desde que morreu Rahel, irmã dela, pois ela [e
 
 ወይዜከር ፡ ኵሎ ፡ ምግባራቲሃ ፡ ዘገብረት ፡ በሕይወታ ፡ ወይላሕዋ ፡ ጥቀ ፡ እስመ ፡ ያፈቅራ ፡ በኵሉ ፡ ልቡ ፡ ወበኵሉ ፡ ነፍሱ ።
 
-E lembrava todas as obras que ela fizera na sua vida, e lamentava-a muito, pois a amava com todo o seu coração e com toda a sua alma.
+E lembrava todas as obras que [ela] fizera na sua vida, e lamentava-a muito, pois a amava com todo o seu coração e com toda a sua alma.
 
 [Nota J36-N24](#j36-n24)
 
@@ -215,9 +215,9 @@ CSCO510 p.196-201/PDF213-218, 36:2. በአት ፡ ዘካዕበት: a caverna dup
 
 <a id="j36-n03"></a>
 
-### J36-N03: Retidão; o que lhe disse
+### J36-N03: Retidão; o que lhe contou
 
-CSCO510 p.196-201/PDF213-218, 36:3. ርትዕ: retidão, como 25:10. ነገሮ: disse, com sufixo que antecipa ለአብርሃም; o português não repete o pronome (CSCO511 p.237/PDF274).
+CSCO510 p.196-201/PDF213-218, 36:3. ርትዕ: retidão, como 25:10. ነገሮ: contou (F80), com sufixo que antecipa ለአብርሃም; o português não repete o pronome (CSCO511 p.237/PDF274).
 
 <a id="j36-n04"></a>
 

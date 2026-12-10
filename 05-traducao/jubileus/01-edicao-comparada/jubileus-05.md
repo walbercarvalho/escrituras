@@ -35,7 +35,7 @@ E Egziabher viu a terra, e eis que estava corrompida, e tudo o que [é] de carne
 
 ወይቤ ፡ ይደመስሶ ፡ ለሰብእ ፡ ወኵሉ ፡ ዘሥጋ ፡ ዘመልዕልተ ፡ ገጸ ፡ ምድር ፡ ዘፈጠረ ።
 
-E disse [que] apagaria o ser humano e tudo o que [é] de carne, que [está] sobre a face da terra, que ele criara.
+E disse [que] apagaria o ser humano e tudo o que [é] de carne, que [está] sobre a face da terra, que criara.
 
 [Nota J05-N04](#j05-n04)
 
@@ -51,7 +51,7 @@ E só Noh achou graça diante de seus olhos.
 
 ወዲበ ፡ መላእክቲሁ ፡ እለ ፡ ፈነወ ፡ ውስተ ፡ ምድር ፡ ተምዐ ፡ ፈድፋደ ፡ ይሠርዎሙ ፡ እምኵሉ ፡ ሥልጣኖሙ ። ወይቤለነ ፡ ከመ ፡ ንእስሮሙ ፡ ውስተ ፡ መዓምቅቲሃ ፡ ለምድር ። ወናሁ ፡ እሙንቱ ፡ እሱራን ፡ ማእከሎሙ ፡ ወብሕትዋን ።
 
-E contra seus anjos, que ele enviara à terra, irou-se muito; ele os extirparia de todo o domínio deles. E disse-nos que os amarrássemos nas profundezas da terra; e eis que eles estão amarrados no meio deles[?] e isolados.
+E contra seus anjos, que enviara à terra, irou-se muito; os extirparia de todo o domínio deles. E disse-nos que os amarrássemos nas profundezas da terra; e eis que eles estão amarrados no meio deles[?] e isolados.
 
 [Nota J05-N06](#j05-n06)
 
@@ -91,7 +91,7 @@ E os pais deles, porém, observavam; e depois disto foram amarrados nas profunde
 
 ወደምሰሰ ፡ ኵሎ ፡ እመካኖሙ ፡ ወኢተርፈ ፡ አሐዱ ፡ እምኔሆሙ ፡ ዘኢኰነነ ፡ በኵሉ ፡ እከዮሙ ፡
 
-E apagou todos de seus lugares, e não restou um só deles que ele não julgasse por toda a sua maldade.
+E apagou todos de seus lugares, e não restou um só deles que [ele] não julgasse por toda a sua maldade.
 
 [Nota J05-N11](#j05-n11)
 
@@ -123,7 +123,7 @@ E não há coisa alguma no céu nem na terra, nem na luz nem na escuridão, nem 
 
 በእንተ ፡ ኵሉ ፡ ለዐቢይ ፡ በከመ ፡ ዕበዩ ፡ ወለንኡስሂ ፡ በከመ ፡ ንእሱ ፡ ወለለ ፡ አሐዱ ፡ በከመ ፡ ፍኖቱ ፡ ይኴንኖ ።
 
-A respeito de tudo: ao grande, segundo sua grandeza, e também ao pequeno, segundo sua pequenez, e a cada um, segundo seu caminho, ele o julgará.
+A respeito de tudo: ao grande, segundo sua grandeza, e também ao pequeno, segundo sua pequenez, e a cada um, segundo seu caminho, o julgará.
 
 [Nota J05-N15](#j05-n15)
 
@@ -131,7 +131,7 @@ A respeito de tudo: ao grande, segundo sua grandeza, e também ao pequeno, segun
 
 ወኢኮነ ፡ ውእቱ ፡ ዘይነሥእ ፡ ገጸ ፡ ወኢኮነ ፡ ውእቱ ፡ ዘይነሥእ ፡ ሕልያነ ፡ እመ ፡ ይቤ ፡ ይግበር ፡ ኵነኔ ፡ ለለ ፡ አሐዱ ፡ ወአሐዱ ፡ እመ ፡ ወሀበ ፡ ኵሎ ፡ ዘውስተ ፡ ምድር ፡ ኢይነሥእ ፡ ገጸ ፡ ወኢይትሜጠው ፡ እምኔሁ ፡ እስመ ፡ መኰንነ ፡ ጽድቅ ፡ ውእቱ ።
 
-E ele não é quem faz acepção de pessoas, nem é ele quem toma suborno, se diz [que] fará julgamento a cada um e [a cada] um. Se [alguém] desse tudo o que há na terra, ele não faria acepção de pessoas nem receberia dele, pois ele é juiz de justiça.
+E ele não é quem faz acepção de pessoas, nem é ele quem toma suborno, se diz [que] fará julgamento a cada um e [a cada] um. Se [alguém] desse tudo o que há na terra, não faria acepção de pessoas nem receberia dele, pois ele é juiz de justiça.
 
 [Nota J05-N16](#j05-n16)
 
@@ -155,7 +155,7 @@ Foi escrito e ordenado [que] haverá misericórdia para todos os que se voltarem
 
 ወዲበ ፡ ኵሎሙ ፡ እለ ፡ አማሰኑ ፡ ፍናዊሆሙ ፡ ወምክሮሙ ፡ እምቅድመ ፡ አይኅ ፡ ኢተንሥአ ፡ ገጾሙ ፡ ዘእንበለ ፡ ለኖኅ ፡ ባሕቲቱ ፡ እስመ ፡ ተንሥአ ፡ ሎቱ ፡ ገጹ ፡ በእንተ ፡ ውሉዱ ፡ እለ ፡ አድኀኖሙ ፡ እምነ ፡ ማየ ፡ አይኅ ፡ በእንቲአሁ ፡ እስመ ፡ ጻድቅት ፡ ይእቲ ፡ ልቡ ፡ በኵሉ ፡ ፍናዊሁ ። በከመ ፡ እዙዝ ፡ በእንቲአሁ ፡ ወኢተዐደወ ፡ እምኵሉ ፡ ዘሥሩዕ ፡ ሎቱ ።
 
-E a respeito de todos os que corromperam seus caminhos e seu conselho antes do dilúvio, não se fez acepção da pessoa deles, exceto de Noh somente; pois se fez acepção da pessoa dele por causa de seus filhos, que ele salvou da água do dilúvio por causa dele, pois o seu coração era justo em todos os seus caminhos, como foi ordenado a respeito dele; e não se afastou de nada do que lhe foi ordenado.
+E a respeito de todos os que corromperam seus caminhos e seu conselho antes do dilúvio, não se fez acepção da pessoa deles, exceto de Noh somente; pois se fez acepção da pessoa dele por causa de seus filhos, que ele salvou da água do dilúvio por causa dele, pois o seu coração era justo em todos os seus caminhos, como foi mandado a respeito dele; e não se afastou de nada do que lhe foi ordenado.
 
 [Nota J05-N19](#j05-n19)
 
@@ -171,7 +171,7 @@ E Egziabher disse [que] apagaria tudo o que [está] sobre a terra seca, desde o 
 
 ወአዘዞ ፡ ለኖኅ ፡ ይግበር ፡ ሎቱ ፡ ታቦተ ፡ ከመ ፡ ያድኅኖ ፡ እምነ ፡ ማየ ፡ አይኅ ።
 
-E ordenou a Noh que fizesse para si uma arca, para salvá-lo[?] da água do dilúvio.
+E mandou a Noh que fizesse para si uma arca, para salvá-lo[?] da água do dilúvio.
 
 [Nota J05-N21](#j05-n21)
 
@@ -179,7 +179,7 @@ E ordenou a Noh que fizesse para si uma arca, para salvá-lo[?] da água do dil�
 
 ወገብረ ፡ ኖኅ ፡ ታቦተ ፡ በኵሉ ፡ በከመ ፡ አዘዞ ፡ በክልኤቱ ፡ ኢዮቤልዉ ፡ ዓመታት ፡ በኃምስ ፡ ሱባዔ ፡ በኃምስ ፡ ዓመቱ ።
 
-E Noh fez a arca em tudo como ele lhe ordenou, nos dois jubileus de anos[?], na quinta semana, no seu quinto ano.
+E Noh fez a arca em tudo como ele lhe mandou, nos dois jubileus de anos[?], na quinta semana, no seu quinto ano.
 
 [Nota J05-N22](#j05-n22)
 
@@ -187,7 +187,7 @@ E Noh fez a arca em tudo como ele lhe ordenou, nos dois jubileus de anos[?], na 
 
 ወቦአ ፡ በሳድስ ፡ ሎቱ ፡ በካልእ ፡ ወርኅ ፡ በሠርቁ ፡ ለካልእ ፡ ወርኅ ፡ እስከ ፡ አመ ፡ ዐሡሩ ፡ ወሰዱሱ ፡ ቦአ ፡ ውእቱ ፡ ወኵሉ ፡ ዘአባእነ ፡ ሎቱ ፡ ወስተ ፡ ታቦት ። ወዐጸዎ ፡ እግዚአብሔር ፡ እንተ ፡ አፍአሁ ፡ በዐሡሩ ፡ ወሰቡዑ ፡ ምሴት ።
 
-E entrou no sexto [ano] dele, no segundo mês, no início do segundo mês[?], até o dia dez e seis; entrou ele e tudo o que trouxemos para dentro para ele, na arca. E Egziabher o fechou por fora dele, no dez e sete, à tarde.
+E entrou no sexto [ano] dele, no segundo mês, no início do segundo mês[?], até o décimo sexto [dia]; entrou ele e tudo o que trouxemos para dentro para ele, na arca. E Egziabher o fechou por fora dele, no décimo sétimo [dia], à tarde.
 
 [Nota J05-N23](#j05-n23)
 
@@ -211,7 +211,7 @@ E as comportas começaram a fazer descer água do céu quarenta dias e quarenta 
 
 ወልህቀ ፡ ማያት ፡ ዲበ ፡ ምድር ፡ ዐሠርተ ፡ ወኃምስተ ፡ በእመት ፡ ተለዐለ ፡ ማያት ፡ ዲበ ፡ ኵሉ ፡ ደብር ፡ ነዋኅ ፡ ወተለዐለት ፡ ታቦት ፡ እምዲበ ፡ ምድር ፡ ወታንሶሱ ፡ ዲበ ፡ ገጸ ፡ ማያት ።
 
-E as águas cresceram sobre a terra; dez e cinco côvados as águas se elevaram sobre todo monte alto; e a arca se elevou de sobre a terra e andava sobre a face das águas.
+E as águas cresceram sobre a terra; quinze côvados as águas se elevaram sobre todo monte alto; e a arca se elevou de sobre a terra e andava sobre a face das águas.
 
 [Nota J05-N26](#j05-n26)
 
@@ -251,7 +251,7 @@ E no início do décimo mês apareceram os cumes dos montes; e no início do pri
 
 ወነጸፈ ፡ ማያት ፡ እመልዕልተ ፡ ምድር ። በሱባዔ ፡ ኃምስ ፡ በሳብዕ ፡ ዓመቱ ፡ ሎቱ ። ወአመ ፡ ዓሡሩ ፡ ወሰቡዑ ፡ ዕለት ፡ ለካልእ ፡ ወርኅ ፡ የብሰት ፡ ምድር ።
 
-E as águas secaram de sobre a terra na quinta semana, no seu sétimo ano. E no dia dez e sete do segundo mês a terra ficou seca.
+E as águas secaram de sobre a terra na quinta semana, no seu sétimo ano. E no décimo sétimo dia do segundo mês a terra ficou seca.
 
 [Nota J05-N31](#j05-n31)
 
@@ -259,7 +259,7 @@ E as águas secaram de sobre a terra na quinta semana, no seu sétimo ano. E no 
 
 ወአመ ፡ ዕሥራ ፡ ወሰቡዑ ፡ ሎቱ ፡ አርኀዋ ፡ ለታቦት ፡ ወፈነወ ፡ እምውስቴታ ፡ አራዊተ ፡ ወአዕዋፈ ፡ ወዘይትሐወስ ።
 
-E no vinte e sete dele, ele abriu a arca e enviou de dentro dela os animais selvagens, as aves e o que se move.
+E no vinte e sete dele, abriu a arca e enviou de dentro dela os animais selvagens, as aves e o que se move.
 
 [Nota J05-N32](#j05-n32)
 
@@ -377,7 +377,7 @@ CSCO510 p.28-34/PDF45-51, 5:18. ይትመሐር: Leslau tamaḥara p.336/PDF388,
 
 ### J05-N19: Acepção a favor de Noh
 
-CSCO510 p.28-34/PDF45-51, 5:19. O verso repete, no passivo, a expressão de 5:16, ነሥአ ፡ ገጸ, levantar o rosto. O mesmo português foi mantido para que a repetição apareça: em 5:16 Deus não faz acepção; aqui ela é feita a favor de Noh. Não se suavizou a passagem. Quem salvou os filhos, Noh ou Deus, não está dito; o português conserva o ele ambíguo. ምክር, conselho, plano: CSCO511 p.34/PDF71. ኢተዐደወ ፡ እምኵሉ, não se afastou de nada, taʿadawa com እም-.
+CSCO510 p.28-34/PDF45-51, 5:19. O verso repete, no passivo, a expressão de 5:16, ነሥአ ፡ ገጸ, levantar o rosto. O mesmo português foi mantido para que a repetição apareça: em 5:16 Deus não faz acepção; aqui ela é feita a favor de Noh. Não se suavizou a passagem. Quem salvou os filhos, Noh ou Deus, não está dito; o português conserva o ele ambíguo. ምክር, conselho, plano: CSCO511 p.34/PDF71. ኢተዐደወ ፡ እምኵሉ, não se afastou de nada, taʿadawa com እም-. እዙዝ: mandado (አዘዘ), e ዘሥሩዕ: o que foi ordenado (ሠርዐ); duas raízes, duas palavras (F79).
 
 <a id="j05-n20"></a>
 
@@ -401,7 +401,7 @@ CSCO510 p.28-34/PDF45-51, 5:22. O impresso traz በክልኤቱ ፡ ኢዮቤል
 
 ### J05-N23: Sexto ano e início do mês
 
-CSCO510 p.28-34/PDF45-51, 5:23. በሳድስ ፡ ሎቱ, no sexto dele: [ano] suprido pela fórmula de data do capítulo, 5:22 በኃምስ ፡ ዓመቱ e 5:31 በሳብዕ ፡ ዓመቱ ፡ ሎቱ; CSCO511 p.35/PDF72 também supre year. O aparato CSCO510 p.33/PDF50 não tem manuscrito com ዓመት; vários leem ሳድሱ, 17 20 35 39 48 58 63. Marca [?] retirada na revisão F49, 09/12/2026. ሠርቀ/ሠርቁ ፡ ለወርኅ: início do mês [?], a forma fixada no glossário, com a alternativa lua nova; Leslau śarq p.534/PDF586, imagem aberta em 09/12/2026: śarq, rising (of stars, sun, new moon), day of a new moon, beginning of a month; a locução śarqa warḫ, new moon. ወስተ é erro do próprio impresso por ውስተ, mantido como recebido segundo a conferência de 08/12/2026. ዘአባእነ, o que trouxemos para dentro, como em 2-3. ወዐጸዎ ፡ ... ፡ እንተ ፡ አፍአሁ: objeto -o e sufixo -hu, ambos de 3ms: o fechou por fora dele. Leslau ʿaṣawa I p.75/PDF127, coluna b: close, shut, shut up, confine; ʾafʾā p.9/PDF61. A arca é feminina no capítulo (ተለዐለት 5:26, ወሖረት 5:28, አርኀዋ 5:32); o aparato CSCO510 p.33/PDF50 registra o feminino só em parte dos manuscritos: ዐጸዋ 17, አፍአሃ 17 25 35, አፍአሃ ፡ ለታቦት 20. O impresso tem o masculino, e o referente mais provável é Noh. CSCO511 p.35/PDF72 (nota que imprime Gênesis 7:17) registra o hebraico atrás dele e diz que Jubileus concorda com o grego ἔξωθεν αὐτοῦ, por fora dele. O primeiro português tinha a fechou, pela arca. Números dez e seis, dez e sete, literais. Transcrição corrigida contra o impresso: recebido አፍኣሁ, impresso አፍአሁ; CSCO510 p.33/PDF50, linha 9, ampliação; lema do aparato አፍአሁ; Leslau ʾafʾā p.9/PDF61. Terceira letra አ, igual à primeira letra da palavra; não ኣ.
+CSCO510 p.28-34/PDF45-51, 5:23. በሳድስ ፡ ሎቱ, no sexto dele: [ano] suprido pela fórmula de data do capítulo, 5:22 በኃምስ ፡ ዓመቱ e 5:31 በሳብዕ ፡ ዓመቱ ፡ ሎቱ; CSCO511 p.35/PDF72 também supre year. O aparato CSCO510 p.33/PDF50 não tem manuscrito com ዓመት; vários leem ሳድሱ, 17 20 35 39 48 58 63. Marca [?] retirada na revisão F49, 09/12/2026. ሠርቀ/ሠርቁ ፡ ለወርኅ: início do mês [?], a forma fixada no glossário, com a alternativa lua nova; Leslau śarq p.534/PDF586, imagem aberta em 09/12/2026: śarq, rising (of stars, sun, new moon), day of a new moon, beginning of a month; a locução śarqa warḫ, new moon. ወስተ é erro do próprio impresso por ውስተ, mantido como recebido segundo a conferência de 08/12/2026. ዘአባእነ, o que trouxemos para dentro, como em 2-3. ወዐጸዎ ፡ ... ፡ እንተ ፡ አፍአሁ: objeto -o e sufixo -hu, ambos de 3ms: o fechou por fora dele. Leslau ʿaṣawa I p.75/PDF127, coluna b: close, shut, shut up, confine; ʾafʾā p.9/PDF61. A arca é feminina no capítulo (ተለዐለት 5:26, ወሖረት 5:28, አርኀዋ 5:32); o aparato CSCO510 p.33/PDF50 registra o feminino só em parte dos manuscritos: ዐጸዋ 17, አፍአሃ 17 25 35, አፍአሃ ፡ ለታቦት 20. O impresso tem o masculino, e o referente mais provável é Noh. CSCO511 p.35/PDF72 (nota que imprime Gênesis 7:17) registra o hebraico atrás dele e diz que Jubileus concorda com o grego ἔξωθεν αὐτοῦ, por fora dele. O primeiro português tinha a fechou, pela arca. Décimo sexto e décimo sétimo [dia], literal dez e seis, dez e sete, na forma portuguesa (F69). Transcrição corrigida contra o impresso: recebido አፍኣሁ, impresso አፍአሁ; CSCO510 p.33/PDF50, linha 9, ampliação; lema do aparato አፍአሁ; Leslau ʾafʾā p.9/PDF61. Terceira letra አ, igual à primeira letra da palavra; não ኣ.
 
 <a id="j05-n24"></a>
 
@@ -419,7 +419,7 @@ CSCO510 p.28-34/PDF45-51, 5:25. ያውርዱ, fazer descer, e ያዐርጉ, faze
 
 ### J05-N26: Quinze côvados
 
-CSCO510 p.28-34/PDF45-51, 5:26. ዐሠርተ ፡ ወኃምስተ, dez e cinco, literal. ነዋኅ, alto: CSCO511 p.35/PDF72 comenta a posição do adjetivo. ታንሶሱ, andava: o mesmo verbo de 5:2, ʾansosawa, Leslau p.517/PDF569; a arca anda sobre a água, sem trocar por flutuar. Transcrição corrigida contra o impresso: recebido ወልህቅ, impresso ወልህቀ; CSCO510 p.33/PDF50, linha 14, ampliação; lema do aparato ልህቀ; Leslau ləhqa p.309/PDF361. Última letra ቀ, não ቅ: perfeito cresceu.
+CSCO510 p.28-34/PDF45-51, 5:26. ዐሠርተ ፡ ወኃምስተ, quinze, literal dez e cinco (F69). ነዋኅ, alto: CSCO511 p.35/PDF72 comenta a posição do adjetivo. ታንሶሱ, andava: o mesmo verbo de 5:2, ʾansosawa, Leslau p.517/PDF569; a arca anda sobre a água, sem trocar por flutuar. Transcrição corrigida contra o impresso: recebido ወልህቅ, impresso ወልህቀ; CSCO510 p.33/PDF50, linha 14, ampliação; lema do aparato ልህቀ; Leslau ləhqa p.309/PDF361. Última letra ቀ, não ቅ: perfeito cresceu.
 
 <a id="j05-n27"></a>
 
@@ -449,7 +449,7 @@ CSCO510 p.28-34/PDF45-51, 5:30. አስተርአየ, tornar-se visível, aparecer
 
 ### J05-N31: Secar
 
-CSCO510 p.28-34/PDF45-51, 5:31. ነጸፈ, secar: Leslau naḍafa p.387/PDF439, imagem aberta; o texto grafa com ጸ. የብሰት, ficou seca. በሳብዕ ፡ ዓመቱ ፡ ሎቱ tem o sufixo -u e o dativo ሎቱ, ambos de 3ms; o português dá um só possessivo, seu. A pontuação ። depois de ሎቱ foi reposta pelo impresso (ver abaixo). CSCO511 p.36/PDF73 observa que as versões bíblicas de Gênesis 8:14 trazem outro número; o impresso tem dez e sete e foi seguido. Transcrição corrigida contra o impresso: recebido ሎቱ ፡, impresso ሎቱ ።; CSCO510 p.34/PDF51, linha 10; sem lema no aparato. Pontuação: o impresso fecha a frase com ። depois de ሎቱ. Sem mudança de palavra; afeta a divisão das frases.
+CSCO510 p.28-34/PDF45-51, 5:31. ነጸፈ, secar: Leslau naḍafa p.387/PDF439, imagem aberta; o texto grafa com ጸ. የብሰት, ficou seca. በሳብዕ ፡ ዓመቱ ፡ ሎቱ tem o sufixo -u e o dativo ሎቱ, ambos de 3ms; o português dá um só possessivo, seu. A pontuação ። depois de ሎቱ foi reposta pelo impresso (ver abaixo). CSCO511 p.36/PDF73 observa que as versões bíblicas de Gênesis 8:14 trazem outro número; o impresso tem dez e sete, décimo sétimo (F69), e foi seguido. Transcrição corrigida contra o impresso: recebido ሎቱ ፡, impresso ሎቱ ።; CSCO510 p.34/PDF51, linha 10; sem lema no aparato. Pontuação: o impresso fecha a frase com ። depois de ሎቱ. Sem mudança de palavra; afeta a divisão das frases.
 
 <a id="j05-n32"></a>
 

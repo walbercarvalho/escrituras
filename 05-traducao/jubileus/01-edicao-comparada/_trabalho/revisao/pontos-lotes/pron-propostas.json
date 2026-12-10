@@ -1,0 +1,1675 @@
+[
+ {
+  "unidade": "1:12",
+  "antigo": "para que eu lhes dê",
+  "novo": "para que lhes dê",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "1:15",
+  "antigo": "para que eu me encontre",
+  "novo": "para que me encontre",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "2:19",
+  "antigo": "E eu o santificarei",
+  "novo": "E o santificarei",
+  "tipo": "tirar",
+  "motivo": "ge'ez ወእቄድሶ sem pronome"
+ },
+ {
+  "unidade": "2:19",
+  "antigo": "e eles serão para mim",
+  "novo": "e serão para mim",
+  "tipo": "tirar",
+  "motivo": "ge'ez ወይከውኑኒ sem pronome"
+ },
+ {
+  "unidade": "3:7",
+  "antigo": "por isso ele deixa",
+  "novo": "por isso deixa",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "3:7",
+  "antigo": "e eles se tornam",
+  "novo": "e se tornam",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "3:12",
+  "antigo": "tendo ela completado",
+  "novo": "tendo [ela] completado",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ወፈጺማ (só sufixo); sem [ela] o gerúndio se liga a 'fizemo-la' (nós)"
+ },
+ {
+  "unidade": "3:18",
+  "antigo": "E ela lhe disse",
+  "novo": "E [ela] lhe disse",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ወትቤሎ (fem.); sem [ela] a fala parece continuação da serpente (3:17)"
+ },
+ {
+  "unidade": "4:1",
+  "antigo": "jubileu ela deu à luz",
+  "novo": "jubileu deu à luz",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "4:7",
+  "antigo": "E ele conheceu",
+  "novo": "E conheceu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "4:7",
+  "antigo": "e ela lhe deu à luz",
+  "novo": "e lhe deu à luz",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "4:9",
+  "antigo": "e ela lhe deu à luz",
+  "novo": "e lhe deu à luz",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "4:10",
+  "antigo": "e ela deu à luz",
+  "novo": "e deu à luz",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "4:11",
+  "antigo": "dela, ela lhe deu",
+  "novo": "dela, lhe deu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "4:13",
+  "antigo": "E ela lhe deu à luz",
+  "novo": "E lhe deu à luz",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "4:13",
+  "antigo": "e ele chamou seu nome",
+  "novo": "e [ele] chamou seu nome",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ወጸውዐ (masc.) sem pronome; sem [ele] o sujeito de 'chamou' seria a mãe"
+ },
+ {
+  "unidade": "4:14",
+  "antigo": "E ela lhe deu",
+  "novo": "E lhe deu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "4:15",
+  "antigo": "E ela lhe deu",
+  "novo": "E lhe deu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "4:20",
+  "antigo": "ela lhe deu à luz",
+  "novo": "lhe deu à luz",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "4:23",
+  "antigo": "e nós o levamos",
+  "novo": "e o levamos",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "4:28",
+  "antigo": "ela lhe deu à luz",
+  "novo": "lhe deu à luz",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "4:33",
+  "antigo": "dela, ela lhe deu",
+  "novo": "dela, lhe deu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "5:4",
+  "antigo": "que ele criara",
+  "novo": "que criara",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "5:6",
+  "antigo": "que ele enviara",
+  "novo": "que enviara",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "5:6",
+  "antigo": "ele os extirparia",
+  "novo": "os extirparia",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "5:11",
+  "antigo": "que ele não julgasse",
+  "novo": "que [ele] não julgasse",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ዘኢኰነነ sem pronome; sem [ele] 'um só deles' vira o sujeito de 'julgasse'"
+ },
+ {
+  "unidade": "5:15",
+  "antigo": "ele o julgará",
+  "novo": "o julgará",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "5:16",
+  "antigo": "terra, ele não faria",
+  "novo": "terra, não faria",
+  "tipo": "tirar",
+  "motivo": "ge'ez ኢይነሥእ sem pronome (os outros três 'ele' são ውእቱ e ficam)"
+ },
+ {
+  "unidade": "5:32",
+  "antigo": "dele, ele abriu",
+  "novo": "dele, abriu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "6:8",
+  "antigo": "ele fez Adam",
+  "novo": "fez Adam",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "6:19",
+  "antigo": "até que eu os renovei",
+  "novo": "até que os renovei",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "6:25",
+  "antigo": "e ele abriu e viu",
+  "novo": "e [ele] abriu e viu",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ወአርኀወ sem pronome; sem [ele] 'a terra' fica como sujeito de 'abriu'"
+ },
+ {
+  "unidade": "6:28",
+  "antigo": "Por isso ele os ordenou",
+  "novo": "Por isso os ordenou",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "7:27",
+  "antigo": "depois que eu morrer",
+  "novo": "depois que morrer",
+  "tipo": "tirar",
+  "motivo": "ge'ez ሞትኩ (1ª sg.) sem pronome; o único sujeito possível é 'eu'"
+ },
+ {
+  "unidade": "8:1",
+  "antigo": "E ela lhe deu à luz",
+  "novo": "E lhe deu à luz",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "8:1",
+  "antigo": "e ele chamou o nome dele",
+  "novo": "e [ele] chamou o nome dele",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ወጸውዐ (masc.) sem pronome; sem [ele] o sujeito de 'chamou' seria a mãe"
+ },
+ {
+  "unidade": "8:2",
+  "antigo": "E ele foi buscar",
+  "novo": "E foi buscar",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; a ambiguidade de sujeito é do próprio original e o 'ele' não a resolvia"
+ },
+ {
+  "unidade": "8:7",
+  "antigo": "ela lhe deu à luz",
+  "novo": "lhe deu à luz",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "8:7",
+  "antigo": "e ele chamou o nome dele",
+  "novo": "e [ele] chamou o nome dele",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ወጸውዐ (masc.) sem pronome; sem [ele] o sujeito de 'chamou' seria a mãe"
+ },
+ {
+  "unidade": "8:8",
+  "antigo": "ano, ela lhe deu",
+  "novo": "ano, lhe deu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "8:8",
+  "antigo": "e ele chamou o nome dele Falek",
+  "novo": "e [ele] chamou o nome dele Falek",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ወጸውዐ (masc.) sem pronome; sem [ele] o sujeito de 'chamou' seria a mãe"
+ },
+ {
+  "unidade": "8:11",
+  "antigo": "E ele chamou seus filhos",
+  "novo": "E chamou seus filhos",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "8:11",
+  "antigo": "e eles se aproximaram",
+  "novo": "e se aproximaram",
+  "tipo": "tirar",
+  "motivo": "ge'ez ወቀርቡ sem pronome; o እሙንቱ do ge'ez é o 'eles e os filhos deles', que fica"
+ },
+ {
+  "unidade": "9:14",
+  "antigo": "E ele [os] fez jurar",
+  "novo": "E [os] fez jurar",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "10:3",
+  "antigo": "E ele orou",
+  "novo": "E orou",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "10:10",
+  "antigo": "que eles não andariam",
+  "novo": "que não andariam",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "10:18",
+  "antigo": "e ela lhe deu à luz",
+  "novo": "e lhe deu à luz",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "10:18",
+  "antigo": "e ele chamou o nome dele",
+  "novo": "e [ele] chamou o nome dele",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ወጸውዐ (masc.) sem pronome; sem [ele] o sujeito de 'chamou' seria a mãe"
+ },
+ {
+  "unidade": "10:23",
+  "antigo": "e nós descemos",
+  "novo": "e descemos",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "11:1",
+  "antigo": "e ela lhe deu à luz",
+  "novo": "e lhe deu à luz",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "11:1",
+  "antigo": "e ele chamou o nome dele",
+  "novo": "e [ele] chamou o nome dele",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ወጸውዐ (masc.) sem pronome; sem [ele] o sujeito de 'chamou' seria a mãe"
+ },
+ {
+  "unidade": "11:7",
+  "antigo": "E ele cresceu",
+  "novo": "E cresceu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "11:8",
+  "antigo": "E ela lhe deu à luz",
+  "novo": "E lhe deu à luz",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "11:8",
+  "antigo": "E ele cresceu",
+  "novo": "E cresceu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "11:10",
+  "antigo": "E ela lhe deu",
+  "novo": "E lhe deu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "11:15",
+  "antigo": "semana ela lhe deu",
+  "novo": "semana lhe deu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "11:15",
+  "antigo": "e ele chamou o nome dele",
+  "novo": "e [ele] chamou o nome dele",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ወጸውዐ (masc.) sem pronome; sem [ele] o sujeito de 'chamou' seria a mãe"
+ },
+ {
+  "unidade": "11:15",
+  "antigo": "pois ele morreu",
+  "novo": "pois morreu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "11:19",
+  "antigo": "E eles se voltaram",
+  "novo": "E se voltaram",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "12:7",
+  "antigo": "E se eu lhes disser",
+  "novo": "E se lhes disser",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "12:8",
+  "antigo": "e eles se iraram",
+  "novo": "e se iraram",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "12:8",
+  "antigo": "e ele se calou",
+  "novo": "e se calou",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "12:9",
+  "antigo": "e ela foi para ele",
+  "novo": "e foi para ele",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "12:14",
+  "antigo": "e ele se queimou",
+  "novo": "e se queimou",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "12:23",
+  "antigo": "eu os abençoarei",
+  "novo": "os abençoarei",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "12:23",
+  "antigo": "eu os amaldiçoarei",
+  "novo": "os amaldiçoarei",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "12:25",
+  "antigo": "pois ela cessou",
+  "novo": "pois cessou",
+  "tipo": "tirar",
+  "motivo": "ge'ez አዕረፈ sem pronome; sujeito (a língua) claro"
+ },
+ {
+  "unidade": "14:13",
+  "antigo": "e eles os sujeitarão",
+  "novo": "e os sujeitarão",
+  "tipo": "tirar",
+  "motivo": "ge'ez ወይቀንይዎሙ sem pronome; sujeito indeterminado também no original"
+ },
+ {
+  "unidade": "14:22",
+  "antigo": "se acaso eu construir",
+  "novo": "se acaso construir",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "15:9",
+  "antigo": "para que eu seja para ti",
+  "novo": "para que seja para ti",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "15:16",
+  "antigo": "e ele será povo",
+  "novo": "e será povo",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "15:20",
+  "antigo": "também, eu te ouvi",
+  "novo": "também, te ouvi",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "16:2",
+  "antigo": "e ela temeu",
+  "novo": "e temeu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "16:13",
+  "antigo": "E ela concebeu",
+  "novo": "E concebeu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "16:24",
+  "antigo": "tudo isso ele oferecia",
+  "novo": "tudo isso oferecia",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "17:7",
+  "antigo": "moça, eu o farei",
+  "novo": "moça, o farei",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "17:9",
+  "antigo": "E ela foi e andava",
+  "novo": "E [ela] foi e andava",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ወሖረት (fem.); sem [ela] o sujeito seria Abreham (17:8)"
+ },
+ {
+  "unidade": "17:10",
+  "antigo": "Não veja eu a morte",
+  "novo": "Não veja [eu] a morte",
+  "tipo": "colchetes",
+  "motivo": "jussivo de 1ª sg. sem pronome no ge'ez; sem [eu] lê-se como ordem a outra pessoa"
+ },
+ {
+  "unidade": "17:12",
+  "antigo": "E ela abriu os seus olhos",
+  "novo": "E [ela] abriu os seus olhos",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ወከሠተት (fem.); sem [ela] o sujeito seria o anjo (17:11)"
+ },
+ {
+  "unidade": "17:14",
+  "antigo": "E ela lhe deu à luz",
+  "novo": "E lhe deu à luz",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "17:14",
+  "antigo": "e ele chamou o seu nome",
+  "novo": "e [ele] chamou o seu nome",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ወጸውዐ (masc.) sem pronome; sem [ele] o sujeito de 'chamou' seria a mãe"
+ },
+ {
+  "unidade": "17:14",
+  "antigo": "pois ela disse",
+  "novo": "pois [ela] disse",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ትቤ (fem.) logo após ጸውዐ (masc.); sem [ela] quem fala seria o pai"
+ },
+ {
+  "unidade": "17:16",
+  "antigo": "se ele faz esta palavra",
+  "novo": "se faz esta palavra",
+  "tipo": "tirar",
+  "motivo": "ge'ez ይገብር sem pronome (os outros dois são ወአንተ e ውእቱ e ficam)"
+ },
+ {
+  "unidade": "18:6",
+  "antigo": "E ele disse: Eis-me",
+  "novo": "E disse: Eis-me",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; quem fala fica claro pelo conteúdo da fala"
+ },
+ {
+  "unidade": "18:6",
+  "antigo": "E ele lhe disse: Eis o fogo",
+  "novo": "E lhe disse: Eis o fogo",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; quem fala fica claro pelo conteúdo da fala"
+ },
+ {
+  "unidade": "18:7",
+  "antigo": "E ele disse: Egziabher",
+  "novo": "E disse: Egziabher",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; quem fala fica claro pelo conteúdo da fala"
+ },
+ {
+  "unidade": "19:2",
+  "antigo": "e ela morreu",
+  "novo": "e morreu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "19:3",
+  "antigo": "E nós o provávamos",
+  "novo": "E o provávamos",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "19:6",
+  "antigo": "E ele não [a] tomou",
+  "novo": "E não [a] tomou",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "19:12",
+  "antigo": "E ela lhe deu",
+  "novo": "E lhe deu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "19:19",
+  "antigo": "que tu amas",
+  "novo": "que amas",
+  "tipo": "tirar",
+  "motivo": "ge'ez tem só o sufixo objeto -ኪ em እሬእየኪ; a pessoa fica em 'amas'"
+ },
+ {
+  "unidade": "21:22",
+  "antigo": "e ele esconderá",
+  "novo": "e esconderá",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "21:24",
+  "antigo": "E ele te abençoará",
+  "novo": "E te abençoará",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; sujeito (Amlak Altíssimo, 21:23) claro"
+ },
+ {
+  "unidade": "22:27",
+  "antigo": "[para que] eu a herde",
+  "novo": "[para que] a herde",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "22:27",
+  "antigo": "para que eu estabeleça",
+  "novo": "para que estabeleça",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "25:11",
+  "antigo": "E depois disto ela levantou",
+  "novo": "E depois disto [ela] levantou",
+  "tipo": "colchetes",
+  "motivo": "ge'ez አንሥአት (fem.); sem [ela] o sujeito seria Yaaqob, que fala em 25:10"
+ },
+ {
+  "unidade": "25:13",
+  "antigo": "para que eu o abençoe",
+  "novo": "para que o abençoe",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "25:18",
+  "antigo": "E que eu veja",
+  "novo": "E que veja",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "26:2",
+  "antigo": "para que eu coma",
+  "novo": "para que coma",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "26:2",
+  "antigo": "antes que eu morra",
+  "novo": "antes que morra",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "26:5",
+  "antigo": "antes que eu morra",
+  "novo": "antes que morra",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "26:6",
+  "antigo": "e eu os farei",
+  "novo": "e os farei",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "26:6",
+  "antigo": "como ele ama",
+  "novo": "como ama",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "26:6",
+  "antigo": "e ele comerá",
+  "novo": "e comerá",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "26:8",
+  "antigo": "que ele não me mandou",
+  "novo": "que não me mandou",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "27:3",
+  "antigo": "e ele deixe",
+  "novo": "e deixe",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "27:3",
+  "antigo": "eu te receberei",
+  "novo": "te receberei",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "27:4",
+  "antigo": "se ele quiser",
+  "novo": "se quiser",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "27:4",
+  "antigo": "eu o matarei",
+  "novo": "o matarei",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "27:5",
+  "antigo": "E ela disse-lhe",
+  "novo": "E disse-lhe",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; quem fala fica claro pelo conteúdo da fala"
+ },
+ {
+  "unidade": "27:5",
+  "antigo": "para que eu não fique",
+  "novo": "para que não fique",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "27:6",
+  "antigo": "e se eu o abandonar",
+  "novo": "e se o abandonar",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "27:6",
+  "antigo": "e se ele me enviar",
+  "novo": "e se me enviar",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "27:8",
+  "antigo": "mais eu viveria",
+  "novo": "mais viveria",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "27:12",
+  "antigo": "e ele foi à Maspetomya",
+  "novo": "e foi à Maspetomya",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; a ambiguidade de sujeito é do próprio original e o 'ele' não a resolvia"
+ },
+ {
+  "unidade": "27:13",
+  "antigo": "e ela chorava",
+  "novo": "e chorava",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "27:24",
+  "antigo": "até que eu faça",
+  "novo": "até que faça",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "27:27",
+  "antigo": "e eu voltar à casa",
+  "novo": "e [eu] voltar à casa",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ወእትመየጥ (1ª sg.); sem [eu] 'Egziabher' fica como sujeito de 'voltar'"
+ },
+ {
+  "unidade": "27:27",
+  "antigo": "eu te darei o dízimo",
+  "novo": "te darei o dízimo",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "28:11",
+  "antigo": "e ela concebeu",
+  "novo": "e concebeu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "28:11",
+  "antigo": "e ele chamou o seu nome",
+  "novo": "e [ele] chamou o seu nome",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ወጸውዐ (masc.) sem pronome; sem [ele] o sujeito de 'chamou' seria a mãe"
+ },
+ {
+  "unidade": "28:13",
+  "antigo": "e ela concebeu",
+  "novo": "e concebeu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "28:13",
+  "antigo": "e ele chamou o seu nome",
+  "novo": "e [ele] chamou o seu nome",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ወጸውዐ (masc.) sem pronome; sem [ele] o sujeito de 'chamou' seria a mãe"
+ },
+ {
+  "unidade": "28:14",
+  "antigo": "e ela concebeu",
+  "novo": "e concebeu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "28:14",
+  "antigo": "e ele chamou o seu nome",
+  "novo": "e [ele] chamou o seu nome",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ወጸውዐ (masc.) sem pronome; sem [ele] o sujeito de 'chamou' seria a mãe"
+ },
+ {
+  "unidade": "28:15",
+  "antigo": "e ela deu à luz",
+  "novo": "e deu à luz",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "28:15",
+  "antigo": "e ele chamou o seu nome",
+  "novo": "e [ele] chamou o seu nome",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ወጸውዐ (masc.) sem pronome; sem [ele] o sujeito de 'chamou' seria a mãe"
+ },
+ {
+  "unidade": "28:17",
+  "antigo": "e ela conceberá",
+  "novo": "e conceberá",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "28:18",
+  "antigo": "e ela concebeu",
+  "novo": "e concebeu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "28:18",
+  "antigo": "e ele chamou",
+  "novo": "e [ele] chamou",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ወጸውዐ (masc.) sem pronome; sem [ele] o sujeito de 'chamou' seria a mãe"
+ },
+ {
+  "unidade": "28:19",
+  "antigo": "e ela concebeu",
+  "novo": "e concebeu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "28:20",
+  "antigo": "mulher; e ela concebeu",
+  "novo": "mulher; e concebeu",
+  "tipo": "tirar",
+  "motivo": "ge'ez ወፀንሰት sem pronome (os dois 'também ela' são ይእቲኒ e ficam)"
+ },
+ {
+  "unidade": "28:21",
+  "antigo": "e ela concebeu",
+  "novo": "e concebeu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "28:22",
+  "antigo": "e ela concebeu",
+  "novo": "e concebeu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "28:22",
+  "antigo": "e ele chamou",
+  "novo": "e [ele] chamou",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ወጸውዐ (masc.) sem pronome; sem [ele] o sujeito de 'chamou' seria a mãe"
+ },
+ {
+  "unidade": "28:23",
+  "antigo": "e ela concebeu",
+  "novo": "e concebeu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "28:25",
+  "antigo": "para que eu vá",
+  "novo": "para que vá",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "29:1",
+  "antigo": "pois elas estavam",
+  "novo": "pois estavam",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "29:3",
+  "antigo": "E elas disseram",
+  "novo": "E disseram",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "29:12",
+  "antigo": "e ele foi à Maspetomya",
+  "novo": "e foi à Maspetomya",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; a ambiguidade de sujeito é do próprio original e o 'ele' não a resolvia"
+ },
+ {
+  "unidade": "29:13",
+  "antigo": "e ele foi de junto dele",
+  "novo": "e foi de junto dele",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; a ambiguidade de sujeito é do próprio original e o 'ele' não a resolvia"
+ },
+ {
+  "unidade": "29:20",
+  "antigo": "e eles abençoavam",
+  "novo": "e abençoavam",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "30:2",
+  "antigo": "e ele deitou-se",
+  "novo": "e deitou-se",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "30:3",
+  "antigo": "E ele rogou",
+  "novo": "E rogou",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "30:25",
+  "antigo": "E ele falou",
+  "novo": "E falou",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "31:2",
+  "antigo": "e ela deu tudo",
+  "novo": "e deu tudo",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "31:2",
+  "antigo": "e ele o queimou",
+  "novo": "e [ele] o queimou",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ወአውዐዮ (masc.) após ወሀበት (fem.); sem [ele] o sujeito seria Rahel"
+ },
+ {
+  "unidade": "31:4",
+  "antigo": "e eu o verei",
+  "novo": "e o verei",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "31:4",
+  "antigo": "antes que eu morra",
+  "novo": "antes que morra",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "31:8",
+  "antigo": "onde ele se deitava",
+  "novo": "onde se deitava",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "31:11",
+  "antigo": "e ele voltou-se",
+  "novo": "e voltou-se",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "31:27",
+  "antigo": "e que ela vá",
+  "novo": "e que vá",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "32:21",
+  "antigo": "e ele as leu",
+  "novo": "e as leu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; a ambiguidade de sujeito é do próprio original e o 'ele' não a resolvia"
+ },
+ {
+  "unidade": "32:31",
+  "antigo": "para que ela fizesse",
+  "novo": "para que [ela] fizesse",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ትግበር (fem.); sem [ela] o sujeito seria Yaaqob"
+ },
+ {
+  "unidade": "32:31",
+  "antigo": "como ele quer",
+  "novo": "como quer",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "33:4",
+  "antigo": "e ela despertou",
+  "novo": "e [ela] despertou",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ወነቅሀት (fem.) após ሰከበ (masc.); sem [ela] o sujeito seria Robel"
+ },
+ {
+  "unidade": "33:4",
+  "antigo": "E ela descobriu",
+  "novo": "E descobriu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "33:5",
+  "antigo": "E ela envergonhou-se",
+  "novo": "E envergonhou-se",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "33:5",
+  "antigo": "e ele fugiu",
+  "novo": "e [ele] fugiu",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ወጐየ (masc.) após verbos fem.; sem [ele] o sujeito seria ela"
+ },
+ {
+  "unidade": "33:6",
+  "antigo": "E ela se lamentava",
+  "novo": "E [ela] se lamentava",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ወትላሑ (fem.); sem [ela] o sujeito seria Robel, que fugiu em 33:5"
+ },
+ {
+  "unidade": "33:7",
+  "antigo": "a procurou, ela lhe disse",
+  "novo": "a procurou, lhe disse",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; quem fala fica claro pelo conteúdo da fala"
+ },
+ {
+  "unidade": "33:7",
+  "antigo": "até que ele descobriu",
+  "novo": "até que descobriu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "34:17",
+  "antigo": "Desça eu ao sepulcro",
+  "novo": "Desça [eu] ao sepulcro",
+  "tipo": "colchetes",
+  "motivo": "jussivo de 1ª sg. sem pronome no ge'ez; sem [eu] lê-se como ordem a outra pessoa"
+ },
+ {
+  "unidade": "35:4",
+  "antigo": "que eu honre",
+  "novo": "que honre",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "35:6",
+  "antigo": "E ela lhe disse",
+  "novo": "E lhe disse",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; quem fala fica claro pelo conteúdo da fala"
+ },
+ {
+  "unidade": "35:6",
+  "antigo": "que eu havia de viver",
+  "novo": "que havia de viver",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "35:15",
+  "antigo": "que eu o faça jurar",
+  "novo": "que o faça jurar",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "35:18",
+  "antigo": "e ele veio a ela",
+  "novo": "e veio a ela",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "35:18",
+  "antigo": "E ela lhe disse",
+  "novo": "E lhe disse",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; quem fala fica claro pelo conteúdo da fala"
+ },
+ {
+  "unidade": "35:20",
+  "antigo": "E ela lhe disse",
+  "novo": "E lhe disse",
+  "tipo": "tirar",
+  "motivo": "ge'ez ወትቤሎ sem pronome; o 'Eu peço' seguinte é አነ e fica"
+ },
+ {
+  "unidade": "35:20",
+  "antigo": "em que eu morrer",
+  "novo": "em que morrer",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "35:25",
+  "antigo": "E ela chamou",
+  "novo": "E [ela] chamou",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ወጸውዐቶ (fem.); sem [ela] o sujeito seria Esaw (35:24)"
+ },
+ {
+  "unidade": "36:17",
+  "antigo": "e ele alegrou-se",
+  "novo": "e alegrou-se",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "36:20",
+  "antigo": "conforme ele dividiu",
+  "novo": "conforme dividiu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "36:22",
+  "antigo": "pois ele a estava",
+  "novo": "pois a estava",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "36:24",
+  "antigo": "que ela fizera",
+  "novo": "que [ela] fizera",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ዘገብረት (fem.); sem [ela] as obras seriam de Yaaqob"
+ },
+ {
+  "unidade": "37:3",
+  "antigo": "ele veio com astúcia",
+  "novo": "veio com astúcia",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "37:24",
+  "antigo": "que ele fazia mal",
+  "novo": "que fazia mal",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "38:1",
+  "antigo": "pois nós não mataremos",
+  "novo": "pois não mataremos",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "39:6",
+  "antigo": "E ele não entregou",
+  "novo": "E [ele] não entregou",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ወኢመጠወ (masc.); sem [ele] o sujeito seria a mulher (39:5)"
+ },
+ {
+  "unidade": "39:8",
+  "antigo": "E ela suplicou-lhe",
+  "novo": "E [ela] suplicou-lhe",
+  "tipo": "colchetes",
+  "motivo": "ge'ez ወአስተብቍዐቶ (fem.); sem [ela] o sujeito seria Yosef (39:7)"
+ },
+ {
+  "unidade": "39:8",
+  "antigo": "e ele recusou",
+  "novo": "e recusou",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "39:9",
+  "antigo": "E ela o cingiu",
+  "novo": "E o cingiu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "39:9",
+  "antigo": "E ele deixou",
+  "novo": "E deixou",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "39:15",
+  "antigo": "e ele servia",
+  "novo": "e servia",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "41:2",
+  "antigo": "E ele [a] odiou",
+  "novo": "E [a] odiou",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; a ambiguidade de sujeito é do próprio original e o 'ele' não a resolvia"
+ },
+ {
+  "unidade": "41:7",
+  "antigo": "E ele cresceu",
+  "novo": "E cresceu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "41:9",
+  "antigo": "E ela pôs de lado",
+  "novo": "E pôs de lado",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "41:10",
+  "antigo": "Entre eu a ti",
+  "novo": "Entre [eu] a ti",
+  "tipo": "colchetes",
+  "motivo": "jussivo እባእ (1ª sg.) sem pronome no ge'ez; sem [eu] lê-se como ordem"
+ },
+ {
+  "unidade": "41:10",
+  "antigo": "E ela disse-lhe: Entra",
+  "novo": "E disse-lhe: Entra",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; quem fala fica claro pelo conteúdo da fala"
+ },
+ {
+  "unidade": "41:11",
+  "antigo": "E ela disse-lhe",
+  "novo": "E disse-lhe",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; quem fala fica claro pelo conteúdo da fala"
+ },
+ {
+  "unidade": "41:11",
+  "antigo": "E ele disse-lhe",
+  "novo": "E disse-lhe",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; quem fala fica claro pelo conteúdo da fala"
+ },
+ {
+  "unidade": "41:12",
+  "antigo": "E ela disse-lhe",
+  "novo": "E disse-lhe",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; quem fala fica claro pelo conteúdo da fala"
+ },
+ {
+  "unidade": "41:12",
+  "antigo": "E ele disse-lhe",
+  "novo": "E disse-lhe",
+  "tipo": "tirar",
+  "motivo": "ge'ez ወይቤላ sem pronome; o 'Eu' seguinte é አነ e fica"
+ },
+ {
+  "unidade": "41:12",
+  "antigo": "e ela concebeu",
+  "novo": "e concebeu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "41:14",
+  "antigo": "e ele não [a] achou",
+  "novo": "e não [a] achou",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; a ambiguidade de sujeito é do próprio original e o 'ele' não a resolvia"
+ },
+ {
+  "unidade": "41:16",
+  "antigo": "completando ela três",
+  "novo": "completando três",
+  "tipo": "tirar",
+  "motivo": "ge'ez አእከለት sem pronome; o 'ela concebera' seguinte é ይእቲ e fica"
+ },
+ {
+  "unidade": "41:18",
+  "antigo": "ela enviou ao seu sogro",
+  "novo": "enviou ao seu sogro",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "41:20",
+  "antigo": "e ele não tornou",
+  "novo": "e não tornou",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; a ambiguidade de sujeito é do próprio original e o 'ele' não a resolvia"
+ },
+ {
+  "unidade": "41:24",
+  "antigo": "E nós lhe dissemos",
+  "novo": "E lhe dissemos",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "42:3",
+  "antigo": "e ele abriu os depósitos",
+  "novo": "e abriu os depósitos",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "42:7",
+  "antigo": "e eles não [o] souberam",
+  "novo": "e não [o] souberam",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "42:19",
+  "antigo": "transgressor seja eu",
+  "novo": "transgressor seja [eu]",
+  "tipo": "colchetes",
+  "motivo": "jussivo de 1ª sg. sem pronome no ge'ez; sem [eu] lê-se como ordem a outra pessoa"
+ },
+ {
+  "unidade": "42:21",
+  "antigo": "e ele viu Benyam",
+  "novo": "e viu Benyam",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "42:25",
+  "antigo": "em que eu bebo",
+  "novo": "em que bebo",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "43:1",
+  "antigo": "E ele fez como",
+  "novo": "E fez como",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "43:2",
+  "antigo": "antes que eu saia",
+  "novo": "antes que saia",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "43:4",
+  "antigo": "nós, os teus servos, o trouxemos",
+  "novo": "os teus servos o trouxemos",
+  "tipo": "tirar",
+  "motivo": "ge'ez አሶጥነ ፡ ደቅከ sem ንሕነ; 'os teus servos' fica como aposto do 1ª pl."
+ },
+ {
+  "unidade": "43:5",
+  "antigo": "seja ele morto",
+  "novo": "seja morto",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "43:6",
+  "antigo": "com quem eu a achar",
+  "novo": "com quem a achar",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "43:11",
+  "antigo": "Fale eu, o teu servo",
+  "novo": "Fale [eu], o teu servo",
+  "tipo": "colchetes",
+  "motivo": "jussivo እትናገር (1ª sg.) sem pronome; sem [eu] 'Fale' lê-se como ordem"
+ },
+ {
+  "unidade": "43:12",
+  "antigo": "conosco, ele morrerá",
+  "novo": "conosco, morrerá",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; a ambiguidade de sujeito é do próprio original e o 'ele' não a resolvia"
+ },
+ {
+  "unidade": "43:16",
+  "antigo": "e que eu o veja",
+  "novo": "e que o veja",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "43:16",
+  "antigo": "antes que eu morra",
+  "novo": "antes que [eu] morra",
+  "tipo": "colchetes",
+  "motivo": "ge'ez እሙት (1ª sg.); sem [eu] 'o meu pai' fica como sujeito de 'morra'"
+ },
+ {
+  "unidade": "44:19",
+  "antigo": "que ela deu à luz",
+  "novo": "que deu à luz",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "44:27",
+  "antigo": "que ela deu à luz",
+  "novo": "que deu à luz",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "45:3",
+  "antigo": "Morra eu agora",
+  "novo": "Morra [eu] agora",
+  "tipo": "colchetes",
+  "motivo": "jussivo de 1ª sg. sem pronome no ge'ez; sem [eu] lê-se como ordem a outra pessoa"
+ },
+ {
+  "unidade": "46:7",
+  "antigo": "e ele voltou à terra",
+  "novo": "e voltou à terra",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; a ambiguidade de sujeito é do próprio original e o 'ele' não a resolvia"
+ },
+ {
+  "unidade": "46:12",
+  "antigo": "E ele pensou",
+  "novo": "E pensou",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; a ambiguidade de sujeito é do próprio original e o 'ele' não a resolvia"
+ },
+ {
+  "unidade": "47:3",
+  "antigo": "em que tu nasceste",
+  "novo": "em que nasceste",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "47:4",
+  "antigo": "E ela fez para ti",
+  "novo": "E fez para ti",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "47:7",
+  "antigo": "Irei eu e chamarei",
+  "novo": "Irei e chamarei",
+  "tipo": "tirar",
+  "motivo": "ge'ez እሖርኑ (1ª sg.) sem pronome; 'Irei' já marca a pessoa"
+ },
+ {
+  "unidade": "47:8",
+  "antigo": "e ela deu-lhe salário",
+  "novo": "e deu-lhe salário",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; a ambiguidade de sujeito é do próprio original e o 'ele' não a resolvia"
+ },
+ {
+  "unidade": "47:8",
+  "antigo": "e ela te criou",
+  "novo": "e te criou",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; a ambiguidade de sujeito é do próprio original e o 'ele' não a resolvia"
+ },
+ {
+  "unidade": "48:3",
+  "antigo": "Não quis ele, com",
+  "novo": "Não quis, com",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; sujeito (o governante de Mastema, 48:2) claro"
+ },
+ {
+  "unidade": "48:4",
+  "antigo": "E eu te livrei",
+  "novo": "E te livrei",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "48:9",
+  "antigo": "e eles se opunham",
+  "novo": "e se opunham",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "48:13",
+  "antigo": "E eu me pus",
+  "novo": "E me pus",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "48:14",
+  "antigo": "que ele fez sair",
+  "novo": "que fez sair",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; a ambiguidade de sujeito é do próprio original e o 'ele' não a resolvia"
+ },
+ {
+  "unidade": "48:17",
+  "antigo": "E ele endureceu",
+  "novo": "E endureceu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; a ambiguidade de sujeito é do próprio original e o 'ele' não a resolvia"
+ },
+ {
+  "unidade": "48:17",
+  "antigo": "para que ele ferisse",
+  "novo": "para que ferisse",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "50:2",
+  "antigo": "eu te contei",
+  "novo": "te contei",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "50:3",
+  "antigo": "quando eles habitarem",
+  "novo": "quando habitarem",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "50:4",
+  "antigo": "Por isso eu te ordenei",
+  "novo": "Por isso te ordenei",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "50:4",
+  "antigo": "tendo eles atravessado",
+  "novo": "tendo [eles] atravessado",
+  "tipo": "colchetes",
+  "motivo": "gerúndio ዐዲዎሙ (só sufixo); sem [eles] o sujeito seria o de 'faça atravessar'"
+ },
+ {
+  "unidade": "50:6",
+  "antigo": "dos sábados eu te escrevi",
+  "novo": "dos sábados te escrevi",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "50:11",
+  "antigo": "e ele os receba",
+  "novo": "e os receba",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "50:13",
+  "antigo": "que ele me deu",
+  "novo": "que me deu",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ },
+ {
+  "unidade": "50:13",
+  "antigo": "para que eu te escrevesse",
+  "novo": "para que te escrevesse",
+  "tipo": "tirar",
+  "motivo": "sem pronome no ge'ez; o verbo já marca a pessoa e o sujeito fica claro"
+ }
+]

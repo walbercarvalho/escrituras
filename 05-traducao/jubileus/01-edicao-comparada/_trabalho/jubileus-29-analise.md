@@ -81,3 +81,9 @@ Data: 08/12/2026. CSCO510 p.159-163/PDF176-180, imagens abertas na conferência 
 ## 29:20
 
 ወእምህየ ፡ ይፌኑ ፡ ያዕቆብ ፡ ኵሎ ፡ ዘይፌኑ ፡ ለአቡሁ ፡ ወለእሙ, e dali Yaaqob enviava tudo o que enviava a seu pai e a sua mãe. እምጊዜ ፡ በበ ፡ ጊዜ, de tempo em tempo. ኵሎ ፡ ትካዞሙ, tudo de que precisavam; ትካዝ, necessidade, a conferir. ወይባርክዎ ። ለያዕቆብ ፡ በኵሉ ፡ ልቦሙ ፡ ወበኵሉ ፡ ነፍሶሙ, e eles abençoavam Yaaqob com todo o seu coração e com toda a sua alma; o sinal ። no meio da frase é do impresso.
+
+### Decisões de Walber F67 a F82, 10/12/2026 (pontos dos lotes)
+
+Valem também estas leituras:
+
+- Pronome sujeito sem par no ge’ez: sai quando a frase fica clara; [ele] entre colchetes quando sem ele não se sabe quem age (F70); 244 trocas na varredura do livro (registro pron-propostas.json).

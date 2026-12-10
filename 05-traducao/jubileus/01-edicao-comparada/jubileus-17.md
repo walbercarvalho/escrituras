@@ -59,7 +59,7 @@ E Egziabher disse a Abreham: Não haja tristeza diante dos teus olhos por causa 
 
 ወበእንተ ፡ ወልዳሰ ፡ ለዛ ፡ ወለት ፡ ውስተ ፡ ዐቢይ ፡ ሕዝብ ፡ እሬስዮ ፡ እስመ ፡ እምዘርእከ ፡ ውእቱ ።
 
-E quanto ao filho desta moça, eu o farei em grande povo, pois ele [é] da tua descendência.
+E quanto ao filho desta moça, o farei em grande povo, pois ele [é] da tua descendência.
 
 [Nota J17-N07](#j17-n07)
 
@@ -75,7 +75,7 @@ E Abreham levantou-se cedo de manhã, e tomou pães e um odre de água, e pôs[-
 
 ወሖረት ፡ ወታንጌጊ ፡ በገዳመ ፡ ቤርሳቦ ፡ ወተፈጸመ ፡ ማይ ፡ እምዝቅ ፡ ወጸምአ ፡ ሕፃን ፡ ወስእነ ፡ ሐዊረ ፡ ወወድቀ ።
 
-E ela foi e andava errante no deserto de Bersabo (Berseba); e a água do odre acabou, e o menino teve sede, e não pôde andar, e caiu.
+E [ela] foi e andava errante no deserto de Bersabo (Berseba); e a água do odre acabou, e o menino teve sede, e não pôde andar, e caiu.
 
 [Nota J17-N09](#j17-n09)
 
@@ -83,7 +83,7 @@ E ela foi e andava errante no deserto de Bersabo (Berseba); e a água do odre ac
 
 ወነሥአቶ ፡ እሙ ፡ ወሐዊራ ፡ ገደፈቶ ፡ ታሕተ ፡ አሐቲ ፡ ኤልያስ ፡ ወሖረት ፡ ወነበረት ፡ አንጻሮ ፡ መጠነ ፡ አሐቲ ፡ ምንዳፍ ፡ እስመ ፡ ትቤ ፡ ኢይርአይ ፡ ሞቶ ፡ ለሕፃንየ ፡ ወነቢራ ፡ በከየት ።
 
-E a mãe dele o tomou, e, indo, lançou-o debaixo de uma oliveira; e foi e sentou-se diante dele, à distância de um tiro [de arco], pois disse: Não veja eu a morte do meu menino. E, sentada, chorou.
+E a mãe dele o tomou, e, indo, lançou-o debaixo de uma oliveira; e foi e sentou-se diante dele, à distância de um tiro [de arco], pois disse: Não veja [eu] a morte do meu menino. E, sentada, chorou.
 
 [Nota J17-N10](#j17-n10)
 
@@ -99,7 +99,7 @@ E disse-lhe um anjo de Amlak, um dos santos: Por que choras, tu, Agar? Levantand
 
 ወከሠተት ፡ አዕይንቲሃ ፡ ወርእየት ፡ ዐዘቅተ ፡ ማይ ፡ ወሖረት ፡ ወመልአት ፡ ዝቃ ፡ ማየ ፡ ወአስተየት ፡ ሕፃና ። ወተንሥአት ፡ ወሖረት ፡ መንገለ ፡ በድወ ፡ ፍራም ።
 
-E ela abriu os seus olhos e viu um poço de água; e foi, e encheu de água o seu odre e deu de beber ao seu menino. E levantou-se e foi em direção ao deserto de Feram (Parã).
+E [ela] abriu os seus olhos e viu um poço de água; e foi, e encheu de água o seu odre e deu de beber ao seu menino. E levantou-se e foi em direção ao deserto de Feram (Parã).
 
 [Nota J17-N12](#j17-n12)
 
@@ -115,7 +115,7 @@ E o menino cresceu e tornou-se atirador, e Egziabher estava com ele. E a mãe de
 
 ወወለደት ፡ ሎቱ ፡ ወልደ ፡ ወጸውዐ ፡ ስሞ ፡ ናቤዎት ፡ እስመ ፡ ትቤ ፡ ቅሩብ ፡ እግዚአብሔር ፡ ሊተ ፡ ሶበ ፡ ጸዋዕክዎ ፡
 
-E ela lhe deu à luz um filho, e ele chamou o seu nome Nabewot (Nebaiote), pois ela disse: Perto [está] Egziabher de mim quando o chamei.
+E lhe deu à luz um filho, e [ele] chamou o seu nome Nabewot (Nebaiote), pois [ela] disse: Perto [está] Egziabher de mim quando o chamei.
 
 [Nota J17-N14](#j17-n14)
 
@@ -123,7 +123,7 @@ E ela lhe deu à luz um filho, e ele chamou o seu nome Nabewot (Nebaiote), pois 
 
 ወኮነ ፡ በሱባዔ ፡ ሳብዕ ፡ በቀዳሚ ፡ ዓመት ፡ በወርኅ ፡ ቀዳሚ ፡ በዝ ፡ ኢዮቤልዉ ፡ አመ ፡ ዐሡሩ ፡ ወሰኑዩ ፡ ለዝ ፡ ወርኅ ፡ ኮነ ፡ ቃላት ፡ በሰማያት ፡ በእንተ ፡ አብርሃም ። ከመ ፡ ውእቱ ፡ መሀይምን ፡ በኵሉ ፡ ዘይትናገሮ ፡ ወያፈቅሮ ፡ እግዚአብሔር ። ወበኵሉ ፡ ምንዳቤ ፡ ኮነ ፡ ምእመነ ።
 
-E aconteceu, na sétima semana, no primeiro ano, no primeiro mês, neste jubileu, no dia doze deste mês, que houve vozes nos céus a respeito de Abreham: que ele [é] crente em tudo o que [Egziabher] lhe fala, e que Egziabher o ama, e que em toda aflição foi fiel.
+E aconteceu, na sétima semana, no primeiro ano, no primeiro mês, neste jubileu, no décimo segundo [dia] deste mês, que houve vozes nos céus a respeito de Abreham: que ele [é] crente em tudo o que [Egziabher] lhe fala, e que Egziabher o ama, e que em toda aflição foi fiel.
 
 [Nota J17-N15](#j17-n15)
 
@@ -131,7 +131,7 @@ E aconteceu, na sétima semana, no primeiro ano, no primeiro mês, neste jubileu
 
 ወመጽአ ፡ መኰንን ፡ መስቴማ ፡ ወይቤ ፡ ቅድሜሁ ፡ ለአምላክ ፡ ናሁ ፡ አብርሃም ፡ ያፈቅሮ ፡ ለይስሐቅ ፡ ወልዱ ፡ ወያስተአድሞ ፡ ኪያሁ ፡ እምኵሉ ። በሎ ፡ ያዕርጎ ፡ ጽንሐሐ ፡ ዲበ ፡ ምሥዋዕ ፡ ወአንተ ፡ ትሬኢ ፡ ለእመ ፡ ይገብር ፡ ዘንተ ፡ ቃለ ፡ ወታአምር ፡ ለእመ ፡ መሀይምን ፡ ውእቱ ፡ በኵሉ ፡ ዘታሜክሮ ።
 
-E veio o governante Mastema e disse diante de Amlak: Eis que Abreham ama Yeshaq, seu filho, e se compraz nele acima de tudo. Dize-lhe que o ofereça [como] oferta queimada sobre o altar, e tu verás se ele faz esta palavra, e saberás se ele [é] crente em tudo em que o provas.
+E veio o governante Mastema e disse diante de Amlak: Eis que Abreham ama Yeshaq, seu filho, e se compraz nele acima de tudo. Dize-lhe que o ofereça [como] oferta queimada sobre o altar, e tu verás se faz esta palavra, e saberás se ele [é] crente em tudo em que o provas.
 
 [Nota J17-N16](#j17-n16)
 

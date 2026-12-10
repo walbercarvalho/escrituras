@@ -101,3 +101,10 @@ Data: 08/12/2026. CSCO510 p.201-206/PDF218-223, imagens abertas na conferência 
 ## 37:25
 
 ውእተ ፡ ጊዜ ፡ ይቤ ፡ ለእሊአሁ ፡ ወለአግብርቲሁ, naquela hora disse aos seus e aos seus servos; እሊአሁ, os seus, os da sua gente. ከመ ፡ ይሩድዎ, que o atacassem[?]; ረደ, descer; a conferir. ወለኵሎሙ ፡ ካልአኒሁ, e a todos os seus companheiros; ካልእ, companheiro, outro; o sufixo é dele, Esaw.
+
+### Decisões de Walber F67 a F82, 10/12/2026 (pontos dos lotes)
+
+Valem também estas leituras:
+
+- Pronome sujeito sem par no ge’ez: sai quando a frase fica clara; [ele] entre colchetes quando sem ele não se sabe quem age (F70); 244 trocas na varredura do livro (registro pron-propostas.json).
+- Por regra fechada (AGENTS, passo 5, e glossário): ይኩን jussivo, seja (26:28, 26:33); subjuntivos de 37:12; [com] em 43:9; ለነ, de nós, em 43:11 e 43:13; Amlak por Deus em 44:5 e 45:3; por causa da fome em 40:4, como 42:17 e 45:8.

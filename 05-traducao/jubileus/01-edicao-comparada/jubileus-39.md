@@ -51,7 +51,7 @@ E Yosef, porém, [era] bom de aspecto e muito belo de aspecto. E a mulher do seu
 
 ወኢመጠወ ፡ ነፍሶ ። ወተዘከሮ ፡ ለእግዚአብሔር ፡ ወቃላተ ፡ ዘያነብብ ፡ ያዕቆብ ፡ አቡሁ ፡ ዘእምውስተ ፡ ቃላተ ፡ አብርሃም ፡ ከመ ፡ አልቦ ፡ መነሂ ፡ ሰብእ ፡ ዘይዜሙ ፡ በብእሲት ፡ እንተ ፡ ባቲ ፡ ምተ ፡ ከመቦ ፡ ኵነኔ ፡ ሞት ፡ ዘተሠርዐ ፡ ሎቱ ፡ በሰማያት ፡ ቅድመ ፡ እግዚአብሔር ፡ ልዑል ። ወኀጢአት ፡ ተዐርግ ፡ በእንቲአሁ ፡ ውስተ ፡ መጻሕፍት ፡ ዘለዓለም ፡ በኵሉ ፡ መዋዕል ፡ ቅድመ ፡ እግዚአብሔር ።
 
-E ele não entregou a sua alma, e lembrou-se de Egziabher e das palavras que lia Yaaqob, seu pai, as que [vinham] dentre as palavras de Abreham: que não há ninguém dos humanos que fornique com mulher que tem marido, que há julgamento de morte que foi ordenado para ele nos céus diante de Egziabher Altíssimo; e o pecado sobe a respeito dele aos livros eternos, em todos os dias, diante de Egziabher.
+E [ele] não entregou a sua alma, e lembrou-se de Egziabher e das palavras que lia Yaaqob, seu pai, as que [vinham] dentre as palavras de Abreham: que não há ninguém dos humanos que fornique com mulher que tem marido, que há julgamento de morte que foi ordenado para ele nos céus diante de Egziabher Altíssimo; e o pecado sobe a respeito dele aos livros eternos, em todos os dias, diante de Egziabher.
 
 [Nota J39-N06](#j39-n06)
 
@@ -67,7 +67,7 @@ E Yosef lembrou-se desta fala e não quis deitar-se com ela.
 
 ወአስተብቍዐቶ ፡ ዓመተ ፡ አሐተ ፡ ወካልአ ፡ ወአበያ ፡ ሰሚዐ ፡
 
-E ela suplicou-lhe um ano e outro, e ele recusou ouvi-la.
+E [ela] suplicou-lhe um ano e outro, e recusou ouvi-la.
 
 [Nota J39-N08](#j39-n08)
 
@@ -75,7 +75,7 @@ E ela suplicou-lhe um ano e outro, e ele recusou ouvi-la.
 
 ወዐጠቀቶ ፡ ወአኀዘቶ ፡ በቤት ፡ ከመ ፡ ትትባአሶ ፡ ይስክብ ፡ ምስሌሃ ። ወዐፀወት ፡ ኆኅተ ፡ ቤት ፡ ወአኀዘቶ ፡ ወኀደገ ፡ ልብሶ ፡ ውስተ ፡ እዴሃ ፡ ወሰበረ ፡ ማዕፆ ፡ ወጐየ ፡ አፍአ ፡ እምቅድመ ፡ ገጻ ።
 
-E ela o cingiu[?] e segurou-o em casa para forçá-lo a deitar-se com ela; e fechou a porta da casa e segurou-o. E ele deixou a sua veste na mão dela, e quebrou a fechadura, e fugiu para fora de diante da face dela.
+E o cingiu[?] e segurou-o em casa para forçá-lo a deitar-se com ela; e fechou a porta da casa e segurou-o. E deixou a sua veste na mão dela, e quebrou a fechadura, e fugiu para fora de diante da face dela.
 
 [Nota J39-N09](#j39-n09)
 
@@ -123,7 +123,7 @@ E naqueles dias Faron, rei do Gebts, irou-se contra os seus dois eunucos, contra
 
 ወሠርዖ ፡ ለዮሴፍ ፡ ሊቀ ፡ ዐቀብተ ፡ ሞቅሕ ፡ ከመ ፡ ይትለአኮሙ ፡ ወይትለአክ ፡ በቅድሜሁ ፡
 
-E o chefe dos guardas da prisão designou Yosef para servi-los, e ele servia diante dele.
+E o chefe dos guardas da prisão designou Yosef para servi-los, e servia diante dele.
 
 [Nota J39-N15](#j39-n15)
 
@@ -147,7 +147,7 @@ E como lhes interpretou, assim lhes aconteceu. E ao chefe dos copeiros Faron fez
 
 ወረስዖ ፡ ሊቀ ፡ መዘርት ፡ ለዮሴፍ ፡ በቤተ ፡ ሞቅሕ ፡ እስመ ፡ አይድዖ ፡ ዘይከውኖ ፡ ወኢተዘከረ ፡ ከመ ፡ ያይድዕ ፡ ለፈርዖን ፡ ዘከመ ፡ ነገሮ ፡ ዮሴፍ ፡ እስመ ፡ ረስዐ ።
 
-E o chefe dos copeiros esqueceu Yosef na casa da prisão, pois[?] lhe tinha anunciado o que lhe aconteceria; e não se lembrou de anunciar a Faron como Yosef lhe dissera, pois esqueceu.
+E o chefe dos copeiros esqueceu Yosef na casa da prisão, pois[?] lhe tinha anunciado o que lhe aconteceria; e não se lembrou de anunciar a Faron como Yosef lhe contara, pois esqueceu.
 
 [Nota J39-N18](#j39-n18)
 

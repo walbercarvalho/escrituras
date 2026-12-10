@@ -111,3 +111,10 @@ Data: 08/12/2026. CSCO510 p.114-119/PDF131-136, imagens abertas na conferência 
 Valem também estas leituras ([relatório](revisao/revisor/RELATORIO.md)):
 
 - 21:18: ወኢትብላዕ, nem comas.
+
+### Decisões de Walber F67 a F82, 10/12/2026 (pontos dos lotes)
+
+Valem também estas leituras:
+
+- -ኒ e -ሂ depois de pronome pessoal: também, sempre (F67); ወይእዜኒ continua E agora, locução fixa; ወዘሂ, quem, não entra. Mudaram 1:7, 6:5, 6:32, 21:5, 22:10, 22:16, 22:19, 23:32, 24:3, 25:8, 30:11, 33:13, 35:15, 35:17, 43:5 e 44:10.
+- Pronome sujeito sem par no ge’ez: sai quando a frase fica clara; [ele] entre colchetes quando sem ele não se sabe quem age (F70); 244 trocas na varredura do livro (registro pron-propostas.json).

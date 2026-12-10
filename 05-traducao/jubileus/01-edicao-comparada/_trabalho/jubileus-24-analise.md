@@ -133,3 +133,9 @@ Data: 08/12/2026. CSCO510 p.132-138/PDF149-155, imagens abertas na conferência 
 ## 24:33
 
 ወከመዝ ፡ ተጽሕፈ ፡ ወተቈርዐ ፡ በእንቲአሁ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ, e assim foi escrito e gravado a respeito dele nas tábuas do céu; ተቈርዐ, ser gravado, a conferir. ለገቢር ፡ ሎቱ ፡ በዕለተ ፡ ኵነኔ, para [o] fazer a ele no dia do julgamento. ከመ ፡ ይሠሮ ፡ እምድር, para arrancá-lo da terra.
+
+### Decisões de Walber F67 a F82, 10/12/2026 (pontos dos lotes)
+
+Valem também estas leituras:
+
+- -ኒ e -ሂ depois de pronome pessoal: também, sempre (F67); ወይእዜኒ continua E agora, locução fixa; ወዘሂ, quem, não entra. Mudaram 1:7, 6:5, 6:32, 21:5, 22:10, 22:16, 22:19, 23:32, 24:3, 25:8, 30:11, 33:13, 35:15, 35:17, 43:5 e 44:10.

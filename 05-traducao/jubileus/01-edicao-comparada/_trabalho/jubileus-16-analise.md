@@ -125,3 +125,10 @@ Data: 08/12/2026. CSCO510 p.93-98/PDF110-115, imagens abertas na conferência in
 ## 16:31
 
 ወነሥአ ፡ አብርሃም ፡ ልበ ፡ ፀበርት, e Abreham tomou coração de palma; ፀበርት, palm branch, palm, p.546/PDF598; ልብ, coração, aqui talvez o broto da palmeira; a expressão fica em dúvida. ወፍሬ ፡ ዕፅ ፡ ሠናይ, e fruto de árvore boa. ወበኵሉ ፡ ዕለት ፡ እምዕለት, e em cada dia, de dia em dia. ሀሎ ፡ እንዘ ፡ የአውድ ፡ ምሥዋዐ ፡ በአዕፁቅ, estava rodeando o altar com os ramos; አውድ, rodear, a conferir. ስብዕ ፡ ለዕለት, sete [vezes] por dia. በጽባሕ ፡ ይጼብሕ, de manhã, ao amanhecer; ጸብሐ, become morning, dawn, p.545/PDF597. ወይገኒ ፡ ለአምላኩ ፡ ኵሎ ፡ ዘበፍሥሓ, e dava graças ao seu Amlak por tudo com alegria; ገነየ, bow down, thank, praise, p.199/PDF251; o sentido fica entre dar graças e louvar.
+
+### Decisões de Walber F67 a F82, 10/12/2026 (pontos dos lotes)
+
+Valem também estas leituras:
+
+- Pronome sujeito sem par no ge’ez: sai quando a frase fica clara; [ele] entre colchetes quando sem ele não se sabe quem age (F70); 244 trocas na varredura do livro (registro pron-propostas.json).
+- አዘዘ: mandar; ሠርዐ: ordenar, ou estabelecer onde já estava (F79). 52 trocas em 50 unidades; as formas de ሠርዐ (34 unidades) ficaram ordenar. Dar ordens (22:25, 36:17) e as ordens (25:7) ficaram como perífrase.

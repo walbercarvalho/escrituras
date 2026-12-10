@@ -19,7 +19,7 @@ E no quadragésimo quinto jubileu, e [na] segunda semana, no ano segundo, Yehuda
 
 ወጸልአ ፡ ወኢሰከበ ፡ ምስሌሃ ፡ እስመ ፡ እምአዋልደ ፡ ከናአን ፡ እሙ ፡ ወፈቀደ ፡ ይንሣእ ፡ ሎቱ ፡ ብእሲተ ፡ እምነገደ ፡ እሙ ፡ ወኢአብሖ ፡ ይሁዳ ፡ አቡሁ ።
 
-E ele [a] odiou e não se deitou com ela, pois a sua mãe [era] das filhas de Kanaan; e quis tomar para si mulher da tribo da sua mãe, e Yehuda, seu pai, não lho permitiu.
+E [a] odiou e não se deitou com ela, pois a sua mãe [era] das filhas de Kanaan; e quis tomar para si mulher da tribo da sua mãe, e Yehuda, seu pai, não lho permitiu.
 
 [Nota J41-N02](#j41-n02)
 
@@ -59,7 +59,7 @@ E Yehuda disse a Temar, sua nora: Fica na casa do teu pai, vivendo como viúva, 
 
 ወልህቀ ፡ ወኢኀደገት ፡ ቤድሱኤል ፡ ብእሲተ ፡ ይሁዳ ፡ ሴሎምሃ ፡ ወልዳ ፡ ከመ ፡ ያውስብ ። ወሞተት ፡ ቤድሱኤል ፡ ብእሲተ ፡ ይሁዳ ፡ በዓመት ፡ ኃምስ ፡ ዘዝ ፡ ሱባዔ ።
 
-E ele cresceu; e Bedsuel, mulher de Yehuda, não deixou que Selom, seu filho, casasse. E Bedsuel, mulher de Yehuda, morreu no quinto ano desta semana.
+E cresceu; e Bedsuel, mulher de Yehuda, não deixou que Selom, seu filho, casasse. E Bedsuel, mulher de Yehuda, morreu no quinto ano desta semana.
 
 [Nota J41-N07](#j41-n07)
 
@@ -75,7 +75,7 @@ E no seu sexto ano Yehuda subiu para tosquiar as suas ovelhas em Temnata (Timna)
 
 ወአንበረት ፡ አልባሰ ፡ ምዕስብናሃ ፡ ወለብሰት ፡ ግልባቤ ፡ ወተሠነየት ፡ ወነበረት ፡ ውስተ ፡ አንቀጽ ፡ እንተ ፡ መንገለ ፡ ፍኖተ ፡ ቴምናታ ።
 
-E ela pôs de lado as vestes da sua viuvez, e vestiu um véu, e enfeitou-se, e sentou-se à porta que [está] para o lado do caminho de Temnata.
+E pôs de lado as vestes da sua viuvez, e vestiu um véu, e enfeitou-se, e sentou-se à porta que [está] para o lado do caminho de Temnata.
 
 [Nota J41-N09](#j41-n09)
 
@@ -83,7 +83,7 @@ E ela pôs de lado as vestes da sua viuvez, e vestiu um véu, e enfeitou-se, e s
 
 ወእንዘ ፡ የሐውር ፡ ይሁዳ ፡ ረከባ ፡ ወተሐዘባ ፡ ከመ ፡ ዘማዊት ፡ ወይቤላ ፡ እባእ ፡ ኀቤኪ ፡ ወትቤሎ ፡ ባእ ፡ ወቦአ ።
 
-E, indo Yehuda, achou-a e tomou-a por fornicadora, e disse-lhe: Entre eu a ti. E ela disse-lhe: Entra. E entrou.
+E, indo Yehuda, achou-a e tomou-a por fornicadora, e disse-lhe: Entre [eu] a ti. E disse-lhe: Entra. E entrou.
 
 [Nota J41-N10](#j41-n10)
 
@@ -91,7 +91,7 @@ E, indo Yehuda, achou-a e tomou-a por fornicadora, e disse-lhe: Entre eu a ti. E
 
 ወትቤሎ ፡ ሀበኒ ፡ ደነስየ ፡ ወይቤላ ፡ አልብየ ፡ ውስተ ፡ እዴየ ፡ ዘእንበለ ፡ ሕልቀት ፡ ዘአጽባዕትየ ፡ ወድጕልማየ ፡ ወበትርየ ፡ ዘውስተ ፡ እዴየ ፡
 
-E ela disse-lhe: Dá-me a minha paga. E ele disse-lhe: Não tenho na minha mão senão o anel dos meus dedos, e o meu colar, e o meu cajado, o que [está] na minha mão.
+E disse-lhe: Dá-me a minha paga. E disse-lhe: Não tenho na minha mão senão o anel dos meus dedos, e o meu colar, e o meu cajado, o que [está] na minha mão.
 
 [Nota J41-N11](#j41-n11)
 
@@ -99,7 +99,7 @@ E ela disse-lhe: Dá-me a minha paga. E ele disse-lhe: Não tenho na minha mão 
 
 ወትቤሎ ፡ ሀበኒ ፡ ኪያሆሙ ፡ እስከ ፡ ሶበ ፡ ትፌኑ ፡ ሊተ ፡ ደነስየ ። ወይቤላ ፡ አነ ፡ እፌኑ ፡ ለኪ ፡ መሕስአ ፡ ጠሊ ፡ ወወሀባ ፡ ኪያሆሙ ፡ ላቲ ፡ [ወሀሎ ፡ ምስሌሃ ፡] ወፀንሰት ፡ ሎቱ ።
 
-E ela disse-lhe: Dá-mos, até que me mandes a minha paga. E ele disse-lhe: Eu te mandarei um cabrito das cabras. E deu-lhos a ela, [e esteve com ela], e ela concebeu para ele.
+E disse-lhe: Dá-mos, até que me mandes a minha paga. E disse-lhe: Eu te mandarei um cabrito das cabras. E deu-lhos a ela, [e esteve com ela], e concebeu para ele.
 
 [Nota J41-N12](#j41-n12)
 
@@ -115,7 +115,7 @@ E Yehuda foi para as suas ovelhas, e ela também foi para a casa do seu pai.
 
 ወፈነወ ፡ ይሁዳ ፡ መሕስአ ፡ በእደ ፡ ኖላዊሁ ፡ አዶላማዊ ፡ ወኀጥአ ፡ ወተስእሎሙ ፡ ለሰብአ ፡ ብሔር ፡ እንዘ ፡ ይብል ፡ አይቴ ፡ ሀለወት ፡ ዘማዊት ፡ እንተ ፡ ዝየ ፡ ወይቤልዎ ፡ አልቦ ፡ ዝየሰ ፡ ዘማዊት ፡ ወአልብነ ፡ ኀቤነ ፡ ዘማዊተ ፡
 
-E Yehuda enviou o cabrito pela mão do seu pastor, o Adolamawi (adulamita), e ele não [a] achou; e perguntou aos homens do lugar, dizendo: Onde está a fornicadora que [estava] aqui? E disseram-lhe: Não há aqui, porém, fornicadora, e não temos entre nós fornicadora.
+E Yehuda enviou o cabrito pela mão do seu pastor, o Adolamawi (adulamita), e não [a] achou; e perguntou aos homens do lugar, dizendo: Onde está a fornicadora que [estava] aqui? E disseram-lhe: Não há aqui, porém, fornicadora, e não temos entre nós fornicadora.
 
 [Nota J41-N14](#j41-n14)
 
@@ -131,7 +131,7 @@ E voltou e anunciou-lhe que não [a] achara, e disse-lhe: Perguntei também aos 
 
 ወእንዘ ፡ አእከለት ፡ ሠለስተ ፡ አውራኀ ፡ ተዐውቀት ፡ ከመ ፡ ፀንሰት ፡ ይእቲ ። ወነገርዎ ፡ ለይሁዳ ፡ እንዘ ፡ ይብሉ ፡ ናሁ ፡ ትዕማር ፡ መርዐትከ ፡ ፀንሰት ፡ በዝሙት ።
 
-E, completando ela três meses, tornou-se conhecido que ela concebera. E disseram a Yehuda, dizendo: Eis que Temar, tua nora, concebeu em fornicação.
+E, completando três meses, tornou-se conhecido que ela concebera. E contaram a Yehuda, dizendo: Eis que Temar, tua nora, concebeu em fornicação.
 
 [Nota J41-N16](#j41-n16)
 
@@ -147,7 +147,7 @@ E Yehuda foi à casa do pai dela, e disse ao pai dela e aos irmãos dela: Tirai-
 
 ወኮነ ፡ ሶበ ፡ አውፅእዋ ፡ ከመ ፡ ያውዕይዋ ፡ ፈነወት ፡ ለሐሙሃ ፡ ሕልቀተ ፡ ወድጕልማ ፡ ወበትረ ፡ ወትቤ ፡ አእምርአ ፡ ዘመኑአ ፡ ዝንቱአ ፡ እስመአ ፡ ሎቱአ ፡ ፀነስኩአ ።
 
-E aconteceu que, quando a tiraram para queimá-la, ela enviou ao seu sogro o anel, e o colar, e o cajado, e disse: Reconhece de quem é isto, pois dele concebi.
+E aconteceu que, quando a tiraram para queimá-la, enviou ao seu sogro o anel, e o colar, e o cajado, e disse: Reconhece de quem é isto, pois dele concebi.
 
 [Nota J41-N18](#j41-n18)
 
@@ -163,7 +163,7 @@ E Yehuda reconheceu e disse: Temar é mais justa do que eu; e não a queimem mai
 
 ወበእንተዝ ፡ ኢተውህበት ፡ ለሴሎም ፡ ወኢደገመ ፡ እንከ ፡ ቀሪቦታ ።
 
-E por isso não foi dada a Selom, e ele não tornou mais a aproximar-se dela.
+E por isso não foi dada a Selom, e não tornou mais a aproximar-se dela.
 
 [Nota J41-N20](#j41-n20)
 
@@ -195,7 +195,7 @@ E Yehuda soube que era má a obra que fizera, pois se deitara com a sua nora; e 
 
 ወነገርናሁ ፡ በሕልም ፡ ከመ ፡ ይሰረይ ፡ ሎቱ ፡ እስመ ፡ ተማሕለለ ፡ ጥቀ ፡ ወእስመ ፡ ላሐወ ፡ ወኢገብረ ፡ እንከ ፡
 
-E nós lhe dissemos em sonho que lhe seria perdoado, pois suplicou muito, e pois lamentou, e não [o] fez mais.
+E lhe dissemos em sonho que lhe seria perdoado, pois suplicou muito, e pois lamentou, e não [o] fez mais.
 
 [Nota J41-N24](#j41-n24)
 
@@ -211,7 +211,7 @@ E houve para ele perdão, pois se voltou do seu pecado e da sua ignorância, poi
 
 ወአንተኒ ፡ አዝዞሙ ፡ ለውሉደ ፡ እስራኤል ፡ ወኢይኩን ፡ ርኵስ ፡ በማእከሎሙ ፡ እስመ ፡ ኵሉ ፡ ዘይሰክብ ፡ ምስለ ፡ መርዓቱ ፡ ወምስለ ፡ ሐማቱ ፡ ርኵሰ ፡ ገብረ ፡ በእሳት ፡ ያውዕዩ ፡ ብእሴ ፡ ዘሰከበ ፡ ምስሌሃ ፡ ወብእሲተኒ ፡ ወየኀድግ ፡ መዓተ ፡ ወመቅሠፍተ ፡ እምእስራኤል ።
 
-E tu também, ordena aos filhos de Esrael que não haja impureza no meio deles, pois todo aquele que se deita com a sua nora e com a sua sogra fez impureza; no fogo queimem o homem que se deitou com ela, e a mulher também, e ele afastará a ira e o flagelo de Esrael.
+E tu também, manda aos filhos de Esrael que não haja impureza no meio deles, pois todo aquele que se deita com a sua nora e com a sua sogra fez impureza; no fogo queimem o homem que se deitou com ela, e a mulher também, e [ele] remitirá a ira e o flagelo de Esrael.
 
 [Nota J41-N26](#j41-n26)
 
@@ -227,7 +227,7 @@ E a Yehuda também dissemos que os seus dois filhos não se deitaram com ela; po
 
 እስመ ፡ በየውሀተ ፡ አዕይንቲሁ ፡ ሖረ ፡ ወኀሠሠ ፡ ኵነኔ ፡ እስመ ፡ እምፍትሐ ፡ አብርሃም ፡ ዘአዘዞሙ ፡ ለውሉዱ ፡ ፈቀደ ፡ ይሁዳ ፡ ያውዕያ ፡ በእሳት ።
 
-Pois andou na simplicidade dos seus olhos e buscou julgamento, pois, pela lei de Abreham que ordenou aos seus filhos, Yehuda quis queimá-la no fogo.
+Pois andou na simplicidade dos seus olhos e buscou julgamento, pois, pela lei de Abreham que mandou aos seus filhos, Yehuda quis queimá-la no fogo.
 
 [Nota J41-N28](#j41-n28)
 
@@ -387,7 +387,7 @@ CSCO510 p.216-220/PDF233-237, 41:25. በቅድመ: diante, restaurado pelo impre
 
 ### J41-N26: Ira e flagelo
 
-CSCO510 p.216-220/PDF233-237, 41:26. ወየኀድግ ፡ መዓተ ፡ ወመቅሠፍተ: e ele afastará a ira e o flagelo, com os dois nomes no acusativo, como no texto crítico; muitos bons manuscritos têm o nominativo, e então a ira e o flagelo se afastarão (CSCO511 p.275/PDF312).
+CSCO510 p.216-220/PDF233-237, 41:26. ወየኀድግ ፡ መዓተ ፡ ወመቅሠፍተ: e [ele] remitirá a ira e o flagelo, com os dois nomes no acusativo, como no texto crítico; muitos bons manuscritos têm o nominativo, e então a ira e o flagelo se afastarão (CSCO511 p.275/PDF312). ወየኀድግ: e [ele] remitirá; literal deixará; ኀደገ com falta ou pena é remitir (F78).
 
 <a id="j41-n27"></a>
 

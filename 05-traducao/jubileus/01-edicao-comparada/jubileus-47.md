@@ -19,7 +19,7 @@ E na sétima semana, no sétimo ano, no quadragésimo sétimo jubileu, o teu pai
 
 ወአዘዘ ፡ ንጉሠ ፡ ግብጽ ፡ ፈርዖን ፡ ትእዛዘ ፡ ላዕሌሆሙ ፡ ከመ ፡ ይግድፉ ፡ ውሉዶሙ ፡ ኵሎ ፡ ሮሰ ፡ ዘተወልደ ፡ ውስተ ፡ ፈለግ ፡
 
-E o rei do Gebts, Faron, ordenou um mandamento acerca deles: que lançassem os seus filhos, todo macho que nascesse, no rio.
+E o rei do Gebts, Faron, mandou um mandamento acerca deles: que lançassem os seus filhos, todo macho que nascesse, no rio.
 
 [Nota J47-N02](#j47-n02)
 
@@ -27,7 +27,7 @@ E o rei do Gebts, Faron, ordenou um mandamento acerca deles: que lançassem os s
 
 ወነበሩ ፡ እንዘ ፡ ይገድፉ ፡ ሰብዐተ ፡ ወርኀ ፡ እስከ ፡ አመ ፡ ዕለተ ፡ ተወለድከ ። ወኀብአተከ ፡ እምከ ፡ ሠለስተ ፡ አውራኀ ፡ ወነገሩ ፡ በእንቲአሃ ።
 
-E continuaram lançando[-os] sete meses, até o dia em que tu nasceste. E a tua mãe te escondeu três meses, e contaram a respeito dela.
+E continuaram lançando[-os] sete meses, até o dia em que nasceste. E a tua mãe te escondeu três meses, e contaram a respeito dela.
 
 [Nota J47-N03](#j47-n03)
 
@@ -35,7 +35,7 @@ E continuaram lançando[-os] sete meses, até o dia em que tu nasceste. E a tua 
 
 ወገብረት ፡ ለከ ፡ ነፍቀ ፡ ወለበጠታ ፡ ፒሳ ፡ ወአስፋሊጦ ፡ ወአንበረቶ ፡ ውስተ ፡ ሣዕር ፡ ኀበ ፡ ድንጋገ ፡ ፈለግ ፡ ወአንበረተከ ፡ ውስቴታ ፡ ሰቡዐ ፡ መዋዕለ ። ወእምከ ፡ ትመጽእ ፡ በሌሊት ፡ ወታጠብወከ ፡ ወመዓልተ ፡ ተዐቅበከ ፡ ማርያ ፡ እኅትከ ፡ እምነ ፡ አዕዋፍ ፡
 
-E ela fez para ti uma arca, e revestiu-a de pez e de asfalto, e pô-la na erva, junto à margem do rio, e pôs-te nela sete dias. E a tua mãe vinha de noite e te amamentava, e de dia Marya (Miriã), a tua irmã, te guardava das aves.
+E fez para ti uma arca, e revestiu-a de pez e de asfalto, e pô-la na erva, junto à margem do rio, e pôs-te nela sete dias. E a tua mãe vinha de noite e te amamentava, e de dia Marya (Miriã), a tua irmã, te guardava das aves.
 
 [Nota J47-N04](#j47-n04)
 
@@ -59,7 +59,7 @@ E tirou-te da arca, e teve misericórdia de ti.
 
 ወትቤላ ፡ እኅትከ ፡ እሖርኑ ፡ ወእጸውዕ ፡ ለኪ ፡ አሐተ ፡ እምዕብራዊያት ፡ እንተ ፡ ተሐፅኖ ፡ ወታጠብዎ ፡ ለኪ ፡ ለዝ ፡ ሕፃን ። [ወትቤላ ፡ ሑሪ ።]
 
-E a tua irmã disse-lhe: Irei eu e chamarei para ti uma das Ebrawiyat, que crie e amamente para ti este menino? [E disse-lhe: Vai.]
+E a tua irmã disse-lhe: Irei e chamarei para ti uma das Ebrawiyat, que crie e amamente para ti este menino? [E disse-lhe: Vai.]
 
 [Nota J47-N07](#j47-n07)
 
@@ -67,7 +67,7 @@ E a tua irmã disse-lhe: Irei eu e chamarei para ti uma das Ebrawiyat, que crie 
 
 ወሖረት ፡ ወጸውዐታ ፡ ለእምከ ፡ ለኢዮክቤት ፡ ወወሀበታ ፡ ዐስበ ፡ ወሐፀነተከ ፡
 
-E foi e chamou a tua mãe, Iyokbet (Joquebede); e ela deu-lhe salário, e ela te criou.
+E foi e chamou a tua mãe, Iyokbet (Joquebede); e deu-lhe salário, e te criou.
 
 [Nota J47-N08](#j47-n08)
 
@@ -113,7 +113,7 @@ CSCO510 p.239-241/PDF256-258, 47:1. Quem fala é o anjo, a Muse (Moisés). በ�
 
 <a id="j47-n02"></a>
 
-### J47-N02: Ordenou um mandamento; macho
+### J47-N02: Mandou um mandamento; macho
 
 CSCO510 p.239-241/PDF256-258, 47:2. ወአዘዘ ... ትእዛዘ: verbo e objeto da mesma raiz; o primeiro português trocou o verbo por deu e perdeu a repetição, agora restaurada; ትእዛዝ, mandamento, como em 49:1 e 50:6. ሮሰ: macho (Leslau ros, rosā p.477/PDF529: male, child; o verbete vem só dos lexicógrafos tradicionais, sem abonação); o CSCO511 p.305/PDF342 traduz every male e anota que macho concorda com a LXX e o Êxodo etíope, contra filho do texto hebraico. A palavra corrente para macho é ተባዕት (p.569/PDF621). A ordem rei do Gebts, Faron, é a do ge'ez; o latim e o manuscrito 17 a invertem. ፈለግ: rio, como 45:9. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Faron sem artigo, como os outros nomes (F63).
 

@@ -75,7 +75,7 @@ E te engrandecerei muito, e te darei para nações, e reis sairão de ti.
 
 ወእሁብ ፡ ኪዳንየ ፡ ማእከሌየ ፡ ወማእከሌከ ፡ ወማእከለ ፡ ዘርእከ ፡ እምድኅሬከ ፡ በትዝምዶሙ ፡ ወለሥርዓት ፡ ዘለዓለም ፡ ከመ ፡ እኩንከ ፡ አምላከ ፡ ወለዘርእከ ፡ እምድኅሬከ ፡
 
-E darei a minha aliança entre mim e entre ti, e entre a tua descendência depois de ti, nas suas linhagens, e como ordenação eterna, para que eu seja para ti Amlak, e para a tua descendência depois de ti.
+E darei a minha aliança entre mim e entre ti, e entre a tua descendência depois de ti, nas suas linhagens, e como ordenação eterna, para que [eu] seja para ti Amlak, e para a tua descendência depois de ti.
 
 [Nota J15-N09](#j15-n09)
 
@@ -131,7 +131,7 @@ E Egziabher disse a Abreham: Sora, tua mulher, o nome dela não será mais chama
 
 ወእባርካ ፡ ወእሁበከ ፡ እምኔሃ ፡ ወልደ ፡ ወእባርኮ ፡ ወይከውን ፡ ሕዝበ ፡ ወነገሥተ ፡ አሕዛብ ፡ እምኔሁ ፡ ይከውኑ ።
 
-E a abençoarei e te darei dela um filho, e o abençoarei, e ele será povo; e reis de nações dele serão.
+E a abençoarei e te darei dela um filho, e o abençoarei, e será povo; e reis de nações dele serão.
 
 [Nota J15-N16](#j15-n16)
 
@@ -163,7 +163,7 @@ E Egziabher disse: Sim. E Sara também te dará à luz um filho, e chamarás[?] 
 
 ወበእንተ ፡ ይስማዔልሂ ፡ ሰማዕኩከ ፡ ወናሁ ፡ እባርኮ ፡ ወአልህቆ ፡ ወአበዝኆ ፡ ጥቀ ። ወዓሠርተ ፡ ወክልኤተ ፡ መላእክተ ፡ ይወልድ ፡ ወእሰይሞ ፡ ውስተ ፡ ሕዝብ ፡ ዐቢይ ።
 
-E quanto a Yesmael também, eu te ouvi; e eis que o abençoarei, e o farei crescer, e o multiplicarei muito. E doze chefes gerará, e o porei por grande povo.
+E quanto a Yesmael também, te ouvi; e eis que o abençoarei, e o farei crescer, e o multiplicarei muito. E doze chefes gerará, e o porei por grande povo.
 
 [Nota J15-N20](#j15-n20)
 
@@ -227,7 +227,7 @@ Pois todos os anjos da Presença e todos os anjos da santificação, assim [é] 
 
 ወአንተኒ ፡ አዝዝ ፡ ለውሉደ ፡ እስራኤል ፡ ወይዕቀቡ ፡ ትእምርተዝ ፡ ኪዳን ፡ ለትውልዶሙ ፡ ለሥርዓት ፡ ዘለዓለም ፡ ወኢይሠረው ፡ እምነ ፡ ምድር ፡
 
-E tu também, ordena aos filhos de Esrael, e guardem o sinal desta aliança para as suas gerações, como ordenação eterna, e não serão extirpados da terra.
+E tu também, manda aos filhos de Esrael, e guardem o sinal desta aliança para as suas gerações, como ordenação eterna, e não serão extirpados da terra.
 
 [Nota J15-N28](#j15-n28)
 

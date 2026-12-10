@@ -35,7 +35,7 @@ E [Yosef] disse diante de Faron que os seus dois sonhos são um. E disse-lhe: Se
 
 ወይእዜኒ ፡ ይሥራዕ ፡ ፈርዖን ፡ ውስተ ፡ ኵሉ ፡ ምድረ ፡ ግብጽ ፡ ከያደ ፡ ወይዝግቡ ፡ ሲሲተ ፡ ለሀገር ፡ ውስተ ፡ ሀገር ፡ በመዋዕለ ፡ ዓመታት ፡ ዘጽጋብ ፡ ወይከውን ፡ ሲሲተ ፡ ለሰብዐቱ ፡ ዓመታተ ፡ ዐባር ፡ ወኢትትሐጐል ፡ ምድር ፡ እምቅድመ ፡ ገጸ ፡ ዐባር ፡ እስመ ፡ ኀያል ፡ ይከውን ፡ ጥቀ ።
 
-E agora estabeleça Faron em toda a terra do Gebts debulhadores[?], e armazenem alimento para a cidade na cidade nos dias dos anos de fartura; e será alimento para os sete anos de fome, e não perecerá a terra diante da face da fome, pois será muito forte.
+E agora estabeleça Faron em toda a terra do Gebts debulhadores[?], e armazenem alimento para a cidade na cidade nos dias dos anos de fartura; e será alimento para os sete anos de fome, e não perecerá a terra por causa da fome, pois será muito forte.
 
 [Nota J40-N04](#j40-n04)
 
@@ -91,7 +91,7 @@ E o rei chamou o nome de Yosef Sefantifans (Zafenate-Paneia), e deu a Yosef por 
 
 ወበዕለተ ፡ ቆመ ፡ ዮሴፍ ፡ ኀበ ፡ ፈርዖን ፡ ወልደ ፡ ሠላሳ ፡ ክረምት ፡ አመ ፡ ቆመ ፡ ቅድመ ፡ ፈርዖን ።
 
-E no dia em que Yosef se apresentou a Faron, [era] filho de trinta anos, quando se apresentou diante de Faron.
+E no dia em que Yosef se apresentou a Faron, [era] filho de trinta invernos, quando se apresentou diante de Faron.
 
 [Nota J40-N11](#j40-n11)
 
@@ -99,7 +99,7 @@ E no dia em que Yosef se apresentou a Faron, [era] filho de trinta anos, quando 
 
 ወበውእቱ ፡ ዓመት ፡ ሞተ ፡ ይስሐቅ ፡ ወበጽሐ ፡ በከመ ፡ ነገረ ፡ ዮሴፍ ፡ በእንተ ፡ ፍካሬ ፡ ክልኤቱ ፡ ሕልሙ ፡ ዘከመ ፡ ነገሮ ፡ ወኮነ ፡ ሰብዐቱ ፡ ክረምት ፡ ዘጽጋብ ፡ ውስተ ፡ ኵሉ ፡ ምድረ ፡ ግብጽ ፡ ወፈርየት ፡ ምድረ ፡ ግብጽ ፡ ብዙኀ ፡ አሐቲ ፡ መስፈርት ፡ ዐሠርተ ፡ ወሰማኒተ ፡ ምእተ ፡ መሳፍረ ።
 
-E nesse ano morreu Yeshaq. E chegou como Yosef dissera a respeito da interpretação dos seus dois sonhos, como lhe dissera; e houve sete anos de fartura em toda a terra do Gebts, e a terra do Gebts deu fruto muito: uma medida, dezoito centenas de medidas.
+E nesse ano morreu Yeshaq. E chegou como Yosef contara a respeito da interpretação dos seus dois sonhos, como lhe contara; e houve sete invernos de fartura em toda a terra do Gebts, e a terra do Gebts deu fruto muito: uma medida, dezoito centenas de medidas.
 
 [Nota J40-N12](#j40-n12)
 
@@ -135,7 +135,7 @@ CSCO510 p.213-216/PDF230-233, 40:3. ጽጋብ: fartura (Leslau ṣəgāb p.549/P
 
 ### J40-N04: Debulhadores; armazenar; para a cidade na cidade
 
-CSCO510 p.213-216/PDF230-233, 40:4. ከያደ: o impresso traz ከያደ (PDF231, linha 2, revista na ampliação), e o aparato a tem como lema, com as variantes ምክያደ (mss. 9 38) e ምከያደ (mss. 21 35 39 42 47 48 58), entre outras. O Leslau não tem a forma com sentido de oficial: a raiz kyd dá keda, pisar, debulhar, e kayādi, o que pisa (p.301/PDF353); o português segue a palavra do texto, debulhadores, com [?]. A variante da maioria dos manuscritos, ምክያደ ou ምከያደ, é o lugar do pisar: o Leslau dá məkyād, tramping-ground, threshing floor, winepress (p.301/PDF353), e o CSCO511 p.264/PDF301 cita Dillmann, locus pedibus calcatus; ela daria eiras, não pessoas. ከያድ não é lema do Leslau nem, segundo o CSCO511, do Dillmann; ኪያደ 12, ከየደ 20 25 (CSCO510 p.214/PDF231, aparato). A raiz foi procurada com o የ dentro (kyd I, II e III); só kayādi, o que pisa, é nome de pessoa. O CSCO511 p.263-264/PDF300-301 julga o etíope evidentemente errado e traduz overseers, porque Gn 41:34 e o latim (speculatores) falam de oficiais; Rönsch e Charles explicam o erro por confusão no grego ou no hebraico. ይዝግቡ: armazenem (Leslau zagaba p.632/PDF684: collect, store, hoard); o primeiro português pôs ajuntem, a mesma palavra que traduz አስተጋብአ em 40:13; o CSCO511 nota que o latim (colligant) e o etíope diferem. ሲሲተ ፡ ለሀገር ፡ ውስተ ፡ ሀገር: alimento para a cidade na cidade, literal; o primeiro português pôs de cidade em cidade, que muda a imagem (Gn 41:48: o alimento de cada cidade guardado nela). ሲሲት: alimento (sisit p.517/PDF569). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.213-216/PDF230-233, 40:4. ከያደ: o impresso traz ከያደ (PDF231, linha 2, revista na ampliação), e o aparato a tem como lema, com as variantes ምክያደ (mss. 9 38) e ምከያደ (mss. 21 35 39 42 47 48 58), entre outras. O Leslau não tem a forma com sentido de oficial: a raiz kyd dá keda, pisar, debulhar, e kayādi, o que pisa (p.301/PDF353); o português segue a palavra do texto, debulhadores, com [?]. A variante da maioria dos manuscritos, ምክያደ ou ምከያደ, é o lugar do pisar: o Leslau dá məkyād, tramping-ground, threshing floor, winepress (p.301/PDF353), e o CSCO511 p.264/PDF301 cita Dillmann, locus pedibus calcatus; ela daria eiras, não pessoas. ከያድ não é lema do Leslau nem, segundo o CSCO511, do Dillmann; ኪያደ 12, ከየደ 20 25 (CSCO510 p.214/PDF231, aparato). A raiz foi procurada com o የ dentro (kyd I, II e III); só kayādi, o que pisa, é nome de pessoa. O CSCO511 p.263-264/PDF300-301 julga o etíope evidentemente errado e traduz overseers, porque Gn 41:34 e o latim (speculatores) falam de oficiais; Rönsch e Charles explicam o erro por confusão no grego ou no hebraico. ይዝግቡ: armazenem (Leslau zagaba p.632/PDF684: collect, store, hoard); o primeiro português pôs ajuntem, a mesma palavra que traduz አስተጋብአ em 40:13; o CSCO511 nota que o latim (colligant) e o etíope diferem. ሲሲተ ፡ ለሀገር ፡ ውስተ ፡ ሀገር: alimento para a cidade na cidade, literal; o primeiro português pôs de cidade em cidade, que muda a imagem (Gn 41:48: o alimento de cada cidade guardado nela). ሲሲት: alimento (sisit p.517/PDF569). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. እምቅድመ ፡ ገጸ ፡ ዐባር: por causa da fome, como 42:17 e 45:8 e o glossário; literal de diante da face da fome.
 
 <a id="j40-n05"></a>
 
@@ -177,13 +177,13 @@ CSCO510 p.213-216/PDF230-233, 40:10. ስፋንጢፋንስ: Sefantifans, nome no
 
 ### J40-N11: Apresentar-se; a repetição
 
-CSCO510 p.213-216/PDF230-233, 40:11. ቆመ ፡ ዮሴፍ ፡ ኀበ ፡ ፈርዖን: Yosef se apresentou a Faron; literal esteve de pé junto a Faron; no fim, ቆመ ፡ ቅድመ, esteve de pé diante de. A repetição do fim do versículo é do texto; o CSCO511 p.266/PDF303 lembra que Charles a julgou ditografia e propõe que a última oração introduza 40:12: no ano em que Yosef assumiu o cargo, Yeshaq morreu.
+CSCO510 p.213-216/PDF230-233, 40:11. ቆመ ፡ ዮሴፍ ፡ ኀበ ፡ ፈርዖን: Yosef se apresentou a Faron; literal esteve de pé junto a Faron; no fim, ቆመ ፡ ቅድመ, esteve de pé diante de. A repetição do fim do versículo é do texto; o CSCO511 p.266/PDF303 lembra que Charles a julgou ditografia e propõe que a última oração introduza 40:12: no ano em que Yosef assumiu o cargo, Yeshaq morreu. ክረምት: invernos, a estação das chuvas, que conta anos, como em 13:12 e 22:7 (F74).
 
 <a id="j40-n12"></a>
 
 ### J40-N12: Interpretação; medidas
 
-CSCO510 p.213-216/PDF230-233, 40:12. ግብጽ: restaurado pelo impresso em a terra do Gebts; a transcrição recebida o omitia. ፍካሬ: interpretação, de ፈከረ. መስፈርት, plural መሳፍረ: medida (Leslau masfart p.489/PDF541: measure, means of measuring). Transcrição corrigida contra o impresso: recebido ምድረ ፡ ብዙኀ, impresso ምድረ ፡ ግብጽ ፡ ብዙኀ; CSCO510 p.215/PDF232, linha 16, ampliação a 8x pelo leitor auxiliar e página inteira pelo tradutor; lema do aparato ምድረ ፡ (ግብጽ²) (om. 63). Palavra pulada: a terra do Gebts.
+CSCO510 p.213-216/PDF230-233, 40:12. ግብጽ: restaurado pelo impresso em a terra do Gebts; a transcrição recebida o omitia. ፍካሬ: interpretação, de ፈከረ. መስፈርት, plural መሳፍረ: medida (Leslau masfart p.489/PDF541: measure, means of measuring). Transcrição corrigida contra o impresso: recebido ምድረ ፡ ብዙኀ, impresso ምድረ ፡ ግብጽ ፡ ብዙኀ; CSCO510 p.215/PDF232, linha 16, ampliação a 8x pelo leitor auxiliar e página inteira pelo tradutor; lema do aparato ምድረ ፡ (ግብጽ²) (om. 63). Palavra pulada: a terra do Gebts. ክረምት: invernos, a estação das chuvas, que conta anos, como em 13:12 e 22:7 (F74).
 
 <a id="j40-n13"></a>
 

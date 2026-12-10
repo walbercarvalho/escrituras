@@ -105,3 +105,11 @@ Data: 08/12/2026. CSCO510 p.66-72/PDF83-89, imagens abertas na conferência inte
 Valem também estas leituras:
 
 - እክል: mantimento nas 7 ocorrências (F60); mudaram 11:22 e 15:2 (grão), 20:9 (pão) e 31:16 (alimento).
+
+### Decisões de Walber F67 a F82, 10/12/2026 (pontos dos lotes)
+
+Valem também estas leituras:
+
+- Números de 11 a 19: forma portuguesa; cardinal treze, dezessete; ordinal décimo terceiro, décimo sétimo, com [dia] quando o ge’ez não tem a palavra (F69). O e do ge’ez fica dentro da palavra portuguesa: exceção à F51, e falso positivo de contar_e.py. Mudaram 1:1, 3:17, 5:23, 5:26, 5:31, 6:29, 10:16, 10:21, 11:18, 17:15, 32:2, 32:4 e 32:33.
+- Pronome sujeito sem par no ge’ez: sai quando a frase fica clara; [ele] entre colchetes quando sem ele não se sabe quem age (F70); 244 trocas na varredura do livro (registro pron-propostas.json).
+- አዘዘ: mandar; ሠርዐ: ordenar, ou estabelecer onde já estava (F79). 52 trocas em 50 unidades; as formas de ሠርዐ (34 unidades) ficaram ordenar. Dar ordens (22:25, 36:17) e as ordens (25:7) ficaram como perífrase.

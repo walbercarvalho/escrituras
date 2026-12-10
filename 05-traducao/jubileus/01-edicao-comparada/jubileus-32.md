@@ -19,7 +19,7 @@ E pernoitou naquela noite em Betel; e Lewi sonhou que o tinham constituído e fe
 
 ወጌሰ ፡ ያዕቆብ ፡ በነግህ ፡ አመ ፡ ዐሡሩ ፡ ወረቡዑ ፡ ለዝ ፡ ወርኅ ። ወዐሠረ ፡ እምኵሉ ፡ ዘመጽአ ፡ ምስሌሁ ፡ እምሰብእ ፡ እስከ ፡ እንስሳ ፡ እምወርቅ ፡ እስከ ፡ ኵሉ ፡ ንዋይ ፡ ወልብስ ፡ ወዐሠረ ፡ እምኵሉ ።
 
-E Yaaqob madrugou de manhã, no dia catorze deste mês, e deu o dízimo de tudo o que viera com ele, do ser humano até o animal, do ouro até todo utensílio e veste; e deu o dízimo de tudo.
+E Yaaqob madrugou de manhã, no décimo quarto [dia] deste mês, e deu o dízimo de tudo o que viera com ele, do ser humano até o animal, do ouro até todo utensílio e veste; e deu o dízimo de tudo.
 
 [Nota J32-N02](#j32-n02)
 
@@ -35,7 +35,7 @@ E naqueles dias Rahel concebeu Benyam (Benjamim), seu filho; e Yaaqob contou a p
 
 ወአመ ፡ ዐሡሩ ፡ ወኀሙሱ ፡ ለዝ ፡ ወርኅ ፡ አብአ ፡ ውስተ ፡ ምሥዋዕ ፡ አስዋረ ፡ እምአልህምት ፡ ዐሠርተ ፡ ወአርባዕተ ፡ ወአብሐኰ ፡ ዕሥራ ፡ ወሰማኒተ ፡ ወአባግዐ ፡ አርብዓ ፡ ወተስዐተ ፡ ወመሓስአ ፡ ስሳ ፡ ወመሓስአ ፡ ጠሊ ፡ ዕሥራ ፡ ወተስዐተ ፡ ጽንሐሐ ፡ ውስተ ፡ ምሥዋዕ ፡ ወቍርባነ ፡ ሥሙረ ፡ ለመዓዛ ፡ ሠናይ ፡ ቅድመ ፡ አምላክ ።
 
-E no dia quinze deste mês trouxe ao altar catorze touros dentre os bois, e vinte e oito carneiros, e quarenta e nove ovelhas, e sessenta crias e vinte e nove cabritos, oferta queimada sobre o altar e oferta agradável para bom aroma diante de Amlak.
+E no décimo quinto [dia] deste mês trouxe ao altar catorze touros dentre os bois, e vinte e oito carneiros, e quarenta e nove ovelhas, e sessenta crias e vinte e nove cabritos, oferta queimada sobre o altar e oferta agradável para bom aroma diante de Amlak.
 
 [Nota J32-N04](#j32-n04)
 
@@ -171,7 +171,7 @@ E acabou de falar com ele e subiu de junto dele; e Yaaqob [o] via, até que subi
 
 ወርእየ ፡ በራእየ ፡ ሌሊት ፡ ወናሁ ፡ መልአክ ፡ ይወርድ ፡ እምሰማይ ፡ ወሰብዑ ፡ ሰሌዳት ፡ ውስተ ፡ እደዊሁ ፡ ወወሀቦ ፡ ለያዕቆብ ፡ ወአንበቦን ፡ ወአንበበ ፡ ኵሎ ፡ ዘጽሑፍ ፡ ውስቴቶን ፡ ዘይከውን ፡ ሎቱ ፡ ወለውሉዱ ፡ በኵሉ ፡ ዓለማት ።
 
-E viu numa visão da noite, e eis um anjo descendo do céu, e sete placas nas suas mãos; e deu[-as] a Yaaqob, e ele as leu, e leu tudo o que estava escrito nelas, o que aconteceria a ele e aos seus filhos em todas as eras.
+E viu numa visão da noite, e eis um anjo descendo do céu, e sete placas nas suas mãos; e deu[-as] a Yaaqob, e as leu, e leu tudo o que estava escrito nelas, o que aconteceria a ele e aos seus filhos em todas as eras.
 
 [Nota J32-N21](#j32-n21)
 
@@ -211,7 +211,7 @@ E Yaaqob disse: Egzio, como me lembrarei de tudo como li e vi? E disse-lhe: Eu t
 
 ወዐርገ ፡ እምኀቤሁ ። ወነቅሀ ፡ እምንዋሙ ፡ ወተዘከረ ፡ ኵሎ ፡ ዘአንበበ ፡ ወዘርእየ ፡ ወጸሐፈ ፡ ኵሎ ፡ ነገረ ፡ ዘአንበበ ፡ ወዘርእየ ፡
 
-E subiu de junto dele. E despertou do seu sono e lembrou-se de tudo o que lera e vira, e escreveu todas as palavras que lera e vira.
+E subiu de junto dele. E despertou do seu sono e lembrou-se de tudo o que lera e vira, e escreveu toda a palavra que lera e vira.
 
 [Nota J32-N26](#j32-n26)
 
@@ -251,7 +251,7 @@ E de noite, no dia vinte e três deste mês, morreu Dibora, ama de Rebqa; e sepu
 
 ወሖረት ፡ ርብቃ ፡ ወገብአት ፡ ውስተ ፡ ቤት ፡ ኀበ ፡ አቡሁ ፡ ይስሐቅ ። ወፈነወ ፡ ያዕቆብ ፡ በእዴሃ ፡ አብሐኰ ፡ ወደቤላተ ፡ ወአባግዐ ፡ ከመ ፡ ትግበር ፡ ለአቡሁ ፡ መብልዐ ፡ ዘከመ ፡ ይፈቅድ ።
 
-E Rebqa foi e voltou para a casa, para junto do pai dele, Yeshaq. E Yaaqob enviou pela mão dela carneiros e bodes e ovelhas, para que ela fizesse para o pai dele comida como ele quer.
+E Rebqa foi e voltou para a casa, para junto do pai dele, Yeshaq. E Yaaqob enviou pela mão dela carneiros e bodes e ovelhas, para que [ela] fizesse para o pai dele comida como quer.
 
 [Nota J32-N31](#j32-n31)
 
@@ -267,7 +267,7 @@ E foi atrás da sua mãe até chegar perto da terra de Kabratan, e habitou ali.
 
 ወወለደት ፡ ራሔል ፡ በሌሊት ፡ ወልደ ፡ ወጸውዐት ፡ ስሞ ፡ ወልደ ፡ ሕማምየ ፡ እስመ ፡ ዐጸበት ፡ ሶበ ፡ ትወልዶ ፡ ወአቡሁሰ ፡ ጸውዐ ፡ ስሞ ፡ ብንያምሃ ። አመ ፡ ዐሡሩ ፡ ወአሚሩ ፡ ለወርኅ ፡ ሳምን ። በዓመት ፡ አሐዱ ፡ ዘሱባዔ ፡ ሳድስ ፡ ዘዝንቱ ፡ ኢዮቤልውን ።
 
-E Rahel deu à luz de noite um filho, e chamou o seu nome Filho da Minha Dor, pois teve dificuldade quando o dava à luz; e o seu pai, porém, chamou o seu nome Benyam, no dia onze do oitavo mês, no primeiro ano da sexta semana deste jubileu.
+E Rahel deu à luz de noite um filho, e chamou o seu nome Filho da Minha Dor, pois teve dificuldade quando o dava à luz; e o seu pai, porém, chamou o seu nome Benyam, no décimo primeiro [dia] do oitavo mês, no ano um da sexta semana deste jubileu.
 
 [Nota J32-N33](#j32-n33)
 
@@ -303,7 +303,7 @@ CSCO510 p.175-181/PDF192-198, 32:3. ኆለቈ: contou (Leslau ḫwallaqwa p.261/
 
 ### J32-N04: Touros; crias e cabritos; os números
 
-CSCO510 p.175-181/PDF192-198, 32:4. ዐሡሩ: dia quinze, forma do impresso. አስዋረ: touros, plural de ሶር (Leslau sor I p.511/PDF563: ox, bull); o primeiro português pôs novilhos, que o verbete não dá. ወመሓስአ ፡ ስሳ: sessenta crias; መሓስእ é a cria de leite (Leslau māḥsəʿ p.337/PDF389: suckling kid, lamb, young goat), e መሓስአ ፡ ጠሊ, logo depois, é o cabrito (young kid), como 26:6; aqui as duas expressões vêm lado a lado e o português precisa distingui-las, por isso መሓስእ sozinho é crias neste versículo e não cabritos, como em 16:23 (registrado no glossário). Os números: o ge’ez tem sessenta crias e vinte e nove cabritos; o latim tem sete e vinte e um, e o CSCO511 p.209-210/PDF246-247 adota os números latinos, explicando o sessenta pela troca dos numerais gregos zeta (7) e xi (60) e o vinte e nove por troca de palavras gregas. O português segue o ge’ez de trabalho. ሥሙር: agradável, aceito (Leslau śəmur p.530/PDF582). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ወሡሩ, impresso ዐሡሩ; CSCO510 p.175/PDF192, linha 15, ampliação a 8x; lema do aparato ዐሡሩ (ዐሠሩ 25). Primeira letra ዐ, igual à de ዐሡሩ em 32:2 e ዐሠርተ na linha 16: no dia quinze.
+CSCO510 p.175-181/PDF192-198, 32:4. ዐሡሩ: décimo quinto [dia] (F69), forma do impresso. አስዋረ: touros, plural de ሶር (Leslau sor I p.511/PDF563: ox, bull); o primeiro português pôs novilhos, que o verbete não dá. ወመሓስአ ፡ ስሳ: sessenta crias; መሓስእ é a cria de leite (Leslau māḥsəʿ p.337/PDF389: suckling kid, lamb, young goat), e መሓስአ ፡ ጠሊ, logo depois, é o cabrito (young kid), como 26:6; aqui as duas expressões vêm lado a lado e o português precisa distingui-las, por isso መሓስእ sozinho é crias neste versículo e não cabritos, como em 16:23 (registrado no glossário). Os números: o ge’ez tem sessenta crias e vinte e nove cabritos; o latim tem sete e vinte e um, e o CSCO511 p.209-210/PDF246-247 adota os números latinos, explicando o sessenta pela troca dos numerais gregos zeta (7) e xi (60) e o vinte e nove por troca de palavras gregas. O português segue o ge’ez de trabalho. ሥሙር: agradável, aceito (Leslau śəmur p.530/PDF582). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ወሡሩ, impresso ዐሡሩ; CSCO510 p.175/PDF192, linha 15, ampliação a 8x; lema do aparato ዐሡሩ (ዐሠሩ 25). Primeira letra ዐ, igual à de ዐሡሩ em 32:2 e ዐሠርተ na linha 16: no décimo quinto [dia].
 
 <a id="j32-n05"></a>
 
@@ -477,7 +477,7 @@ CSCO510 p.175-181/PDF192-198, 32:32. ከብራታን: Kabratan, nome novo; vem d
 
 ### J32-N33: Filho da Minha Dor; Benyam; a data
 
-CSCO510 p.175-181/PDF192-198, 32:33. ወልደ ፡ ሕማምየ: Filho da Minha Dor, o nome que Rahel deu, explicado pelo texto e em ge’ez. ብንያም: Benyam, nome novo. ዐሡሩ ፡ ወአሚሩ: onze, literal o décimo e o primeiro [dia]; o latim tem décimo (CSCO511 p.217/PDF254).
+CSCO510 p.175-181/PDF192-198, 32:33. ወልደ ፡ ሕማምየ: Filho da Minha Dor, o nome que Rahel deu, explicado pelo texto e em ge’ez. ብንያም: Benyam, nome novo. ዐሡሩ ፡ ወአሚሩ: décimo primeiro [dia], literal o décimo e o primeiro (F69); o latim tem décimo (CSCO511 p.217/PDF254). አሐዱ: um, cardinal, como no ano um de 10:18 e 24:1; ቀዳሚ é primeiro (F82).
 
 <a id="j32-n34"></a>
 

@@ -163,7 +163,7 @@ Os filhos de Yafet: Gomer (Gômer) e Magug (Magogue) e Maday (Madai) e Iyuayatob
 
 ወበዕሥራ ፡ ወሰማኒቱ ፡ ኢዮቤልዉሳት ፡ አኀዘ ፡ ኖኅ ፡ የአዝዝ ፡ ለውሉደ ፡ ውሉዱ ፡ ሥርዓተ ፡ ወትእዛዛተ ፡ ኵሎ ፡ ዘያአምር ፡ ፍትሐ ፡ ወአስምዐ ፡ ላዕለ ፡ ውሉዱ ፡ ከመ ፡ ይግበሩ ፡ ጽድቀ ፡ ወከመ ፡ ይክድኑ ፡ ኃፍረተ ፡ ሥጋሆሙ ፡ ወከመ ፡ ይባርክዎ ፡ ለዘ ፡ ፈጠሮሙ ፡ ወያክብሩ ፡ አበ ፡ ወእመ ፡ ወያፍቅሩ ፡ አሐዱ ፡ አሐዱ ፡ ቢጾ ፡ ወይዕቀቡ ፡ ነፍሶሙ ፡ እምዝሙት ፡ ወርኵስ ፡ ወእምኵሉ ፡ ዐመፃ ።
 
-E no vigésimo oitavo jubileu, Noh começou a ordenar aos filhos de seus filhos ordenações e mandamentos, todo o juízo que conhecia. E deu testemunho a seus filhos, para que praticassem a justiça, e para que cobrissem a vergonha da sua carne, e para que bendissessem aquele que os criou, e honrassem pai e mãe, e amassem cada um o seu companheiro e guardassem suas almas da fornicação e da impureza e de toda injustiça.
+E no vigésimo oitavo jubileu, Noh começou a mandar aos filhos de seus filhos ordenações e mandamentos, todo o juízo que conhecia. E deu testemunho a seus filhos, para que praticassem a justiça, e para que cobrissem a vergonha da sua carne, e para que bendissessem aquele que os criou, e honrassem pai e mãe, e amassem cada um o seu companheiro e guardassem suas almas da fornicação e da impureza e de toda injustiça.
 
 [Nota J07-N20](#j07-n20)
 
@@ -219,7 +219,7 @@ E restamos eu e vós, meus filhos, e tudo o que entrou conosco na arca. E eis qu
 
 እስመ ፡ እሬኢ ፡ አነ ፡ ወናሁ ፡ አጋንንት ፡ አስሕቶ ፡ ወጠኑ ፡ ላዕሌክሙ ፡ ወላዕለ ፡ ውሉድክሙ ። ወይእዜሂ ፡ እፈርህ ፡ አነ ፡ በእንቲአክሙ ፡ ከመ ፡ እምድኅረ ፡ ሞትኩ ፡ ትክዕዉ ፡ ደመ ፡ ሰብእ ፡ ውስተ ፡ ምድር ፡ ወትደመሰሱ ፡ አንትሙሂ ፡ እምገጸ ፡ ምድር ፡
 
-Pois eu vejo, e eis que demônios começaram a desviar a vós e a vossos filhos. E agora eu temo por vós, que depois que eu morrer derrameis sangue de ser humano sobre a terra e sejais apagados também vós da face da terra.
+Pois eu vejo, e eis que demônios começaram a desviar a vós e a vossos filhos. E agora eu temo por vós, que depois que [eu] morrer derrameis sangue de ser humano sobre a terra e sejais apagados também vós da face da terra.
 
 [Nota J07-N27](#j07-n27)
 
@@ -251,7 +251,7 @@ Nenhum sangue se veja sobre vós, de todo sangue que houver, em todos os dias em
 
 ወኢትኩኑ ፡ ዘይበልዕ ፡ ምስለ ፡ ደም ። ወአጽንዑ ፡ ከመ ፡ ኢይብልዑ ፡ ደመ ፡ በቅድሜክሙ ፡ ድፍኑ ፡ ደመ ፡ እስመ ፡ ከመዝ ፡ ተአዘዝኩ ፡ አስምዕ ፡ ለክሙ ፡ ወለውሉድክሙ ፡ ምስለ ፡ ኵሉ ፡ ዘሥጋ ።
 
-E não sejais [como] quem come com sangue. E sede firmes para que não se coma sangue diante de vós: cobri o sangue, pois assim me foi ordenado, dar testemunho a vós e a vossos filhos, com todo o que [é] de carne.
+E não sejais [como] quem come com sangue. E sede firmes para que não se coma sangue diante de vós: cobri o sangue, pois assim me foi mandado, dar testemunho a vós e a vossos filhos, com todo o que [é] de carne.
 
 [Nota J07-N31](#j07-n31)
 
@@ -283,7 +283,7 @@ E agora, meus filhos, ouvi: praticai o juízo e a justiça, para que sejais plan
 
 ወናሁ ፡ አንትሙ ፡ ተሐውሩ ፡ ወተሐንጹ ፡ ለክሙ ፡ አህጉረ ፡ ወትተክሉ ፡ ውስቴቶን ፡ ኵሎ ፡ ተክለ ፡ ዘዲበ ፡ ምድር ። ወኵሎኬ ፡ ዕፀ ፡ ዘይፈሪ ፡
 
-E eis que vós ireis e construireis para vós cidades, e plantareis nelas toda planta que [há] sobre a terra, e também toda árvore que dá fruto.
+E eis que vós ireis e construireis para vós cidades, e plantareis nelas toda planta que [há] sobre a terra, e toda árvore, pois, que dá fruto.
 
 [Nota J07-N35](#j07-n35)
 
@@ -307,7 +307,7 @@ E no quinto ano fazei a sua remissão, para que a remitais em justiça e em reti
 
 እስመ ፡ ከመዝ ፡ አዘዘ ፡ ሄኖክ ፡ አቡሁ ፡ ለአቡክሙ ፡ ለማቱሳላ ፡ ወልዱ ፡ ወማቱሳላ ፡ ለላሜክ ፡ ወልዱ ፡ ወላሜክ ፡ አዘዘኒ ፡ ኵሎ ፡ ዘአዘዝዎ ፡ አበዊሁ ።
 
-Pois assim ordenou Henok, pai de vosso pai, a Matusala, seu filho, e Matusala a Lamek, seu filho; e Lamek me ordenou tudo o que os seus pais lhe ordenaram.
+Pois assim mandou Henok, pai de vosso pai, a Matusala, seu filho, e Matusala a Lamek, seu filho; e Lamek me mandou tudo o que os seus pais lhe mandaram.
 
 [Nota J07-N38](#j07-n38)
 
@@ -315,7 +315,7 @@ Pois assim ordenou Henok, pai de vosso pai, a Matusala, seu filho, e Matusala a 
 
 ወአነሂ ፡ እኤዝዘክሙ ፡ ውሉድየ ፡ በከመ ፡ አዘዞ ፡ ሄኖክ ፡ ለወልዱ ፡ በቀዳሚ ፡ ኢዮቤልዉሳት ፡ እንዘ ፡ ሕያው ፡ ውእቱ ፡ ውስተ ፡ ትዝምዱ ፡ ሳብዕ ፡ አዘዘ ፡ ወአስምዐ ፡ ለውሉዱ ፡ ወለውሉደ ፡ ውሉዱ ፡ እስከ ፡ አመ ፡ ዕለተ ፡ ሞቱ ።
 
-E também eu vos ordeno, meus filhos, como Henok ordenou a seu filho nos primeiros jubileus: enquanto ele estava vivo, em sua sétima linhagem, ordenou e deu testemunho a seus filhos e aos filhos de seus filhos até o dia de sua morte.
+E também eu vos mando, meus filhos, como Henok mandou a seu filho nos primeiros jubileus: enquanto ele estava vivo, em sua sétima linhagem, mandou e deu testemunho a seus filhos e aos filhos de seus filhos até o dia de sua morte.
 
 [Nota J07-N39](#j07-n39)
 
@@ -529,7 +529,7 @@ CSCO510 p.42-50/PDF59-67, 7:34. Comparado com o apoio CSCO511 p.43-50/PDF80-87: 
 
 ### J07-N35: Sem escolha difícil
 
-CSCO510 p.42-50/PDF59-67, 7:35. Comparado com o apoio CSCO511 p.43-50/PDF80-87: sem diferença de sentido que pedisse ajuste.
+CSCO510 p.42-50/PDF59-67, 7:35. Comparado com o apoio CSCO511 p.43-50/PDF80-87: sem diferença de sentido que pedisse ajuste. ወኵሎኬ: e toda, pois; -ኬ enfático vertido por pois (F68); o português tinha também.
 
 <a id="j07-n36"></a>
 

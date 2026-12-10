@@ -97,3 +97,9 @@ Data: 08/12/2026. CSCO510 p.83-86/PDF100-103, imagens abertas na conferência in
 ## 14:24
 
 ወቦአ ፡ ኀቤሃ, e entrou a ela. ወፀንሰት ፡ ወወለደት ፡ ወልደ, e ela concebeu e deu à luz um filho; ፀንሰ, conceive, p.151/PDF203. ወጸውዐ ፡ ስሞ ፡ ይስማዔል, e chamou o nome dele Yesmael. በዓመት ፡ ኃምስ ፡ ዘዝ ፡ ሱባዔ, no quinto ano desta semana. ወውእቱ ፡ ዓመት ፡ ሰማንያ ፡ ወስድስቱ ፡ ዓም ፡ በሕይወተ ፡ አብራም, e esse ano [era] o ano oitenta e seis da vida de Abram; literal oitenta e seis anos na vida de Abram.
+
+### Decisões de Walber F67 a F82, 10/12/2026 (pontos dos lotes)
+
+Valem também estas leituras:
+
+- Pronome sujeito sem par no ge’ez: sai quando a frase fica clara; [ele] entre colchetes quando sem ele não se sabe quem age (F70); 244 trocas na varredura do livro (registro pron-propostas.json).

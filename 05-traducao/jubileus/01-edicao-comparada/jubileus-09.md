@@ -115,7 +115,7 @@ E para Tiras saiu a sétima parte: quatro grandes ilhas no meio do mar, que cheg
 
 ወከመዝ ፡ ከፈሉ ፡ ውሉደ ፡ ኖኅ ፡ ለደቂቆሙ ፡ በቅድመ ፡ ኖኅ ፡ አቡሆሙ ። ወአምሐለ ፡ በመርገም ፡ ረጊሞ ፡ ለኵሉ ፡ በበ ፡ አሐዱ ፡ አሐዱ ፡ ዘፈቀደ ፡ የአኀዝ ፡ መክፈልተ ፡ ዘኢወፅአ ፡ በዑፃዌሁ ።
 
-E assim os filhos de Noh dividiram para os seus filhos, diante de Noh, seu pai. E ele [os] fez jurar com maldição, amaldiçoando todo aquele, cada um, que quisesse tomar uma parte que não saiu na sua sorte.
+E assim os filhos de Noh dividiram para os seus filhos, diante de Noh, seu pai. E [os] fez jurar com maldição, amaldiçoando todo aquele, cada um, que quisesse tomar uma parte que não saiu na sua sorte.
 
 [Nota J09-N14](#j09-n14)
 

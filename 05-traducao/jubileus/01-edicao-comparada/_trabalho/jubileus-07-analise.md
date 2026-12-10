@@ -163,3 +163,11 @@ Data: 08/12/2026. CSCO510 p.42-50/PDF59-67, imagens abertas na conferência inte
 Valem também estas leituras ([relatório](revisao/revisor/RELATORIO.md)):
 
 - 7:27: እምድኅረ ፡ ሞትኩ, depois que eu morrer: ሞትኩ é verbo.
+
+### Decisões de Walber F67 a F82, 10/12/2026 (pontos dos lotes)
+
+Valem também estas leituras:
+
+- -ኬ enfático: pois (F68); mudaram 7:35, 42:10 e 44:5 (26:6 já tinha pois; 48:10 pela L095).
+- Pronome sujeito sem par no ge’ez: sai quando a frase fica clara; [ele] entre colchetes quando sem ele não se sabe quem age (F70); 244 trocas na varredura do livro (registro pron-propostas.json).
+- አዘዘ: mandar; ሠርዐ: ordenar, ou estabelecer onde já estava (F79). 52 trocas em 50 unidades; as formas de ሠርዐ (34 unidades) ficaram ordenar. Dar ordens (22:25, 36:17) e as ordens (25:7) ficaram como perífrase.

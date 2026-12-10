@@ -19,7 +19,7 @@ E no sétimo ano desta semana Yeshaq chamou Esaw, seu filho mais velho, e disse-
 
 ወይእዜኒ ፡ ንሣእ ፡ ንዋየ ፡ ነዓዌከ ፡ ምጕንጳከ ፡ ወቀስተከ ፡ ወፃእ ፡ ሐቅለ ፡ ወነዐው ፡ ሊተ ፡ ወአኀዝ ፡ ሊተ ፡ ወልድየ ፡ ወግበር ፡ ሊተ ፡ መብልዐ ፡ ከመ ፡ ዘታፈቅር ፡ ነፍስየ ፡ ወአምጽእ ፡ ሊተ ፡ ከመ ፡ እብላዕ ፡ ወትባርከ ፡ ነፍስየ ፡ ዘእንበለ ፡ እሙት ።
 
-E agora toma os instrumentos da tua caça, a tua aljava e o teu arco, e sai ao campo, e caça para mim, e apanha para mim, meu filho, e faze-me comida como a que a minha alma ama, e traze-me para que eu coma e a minha alma te abençoe antes que eu morra.
+E agora toma os instrumentos da tua caça, a tua aljava e o teu arco, e sai ao campo, e caça para mim, e apanha para mim, meu filho, e faze-me comida como a que a minha alma ama, e traze-me para que coma e a minha alma te abençoe antes que morra.
 
 [Nota J26-N02](#j26-n02)
 
@@ -27,7 +27,7 @@ E agora toma os instrumentos da tua caça, a tua aljava e o teu arco, e sai ao c
 
 ወርብቃሰ ፡ ትሰምዕ ፡ እንዘ ፡ ይነግሮ ፡ ለዔሳው ፡ ይስሐቅ ።
 
-E Rebqa, porém, ouvia enquanto Yeshaq falava a Esaw.
+E Rebqa, porém, ouvia enquanto Yeshaq contava a Esaw.
 
 [Nota J26-N03](#j26-n03)
 
@@ -43,7 +43,7 @@ E Esaw madrugou para o campo, para capturar, e apanhar, e trazer ao seu pai.
 
 ወጸውዐት ፡ ርብቃ ፡ ያዕቆብሃ ፡ ወልዳ ፡ ወትቤሎ ፡ ናሁ ፡ ሰማዕክዎ ፡ ለይስሐቅ ፡ አቡከ ፡ እንዘ ፡ ይትናገር ፡ ምስለ ፡ ዔሳው ፡ እኁከ ፡ እንዘ ፡ ይብል ፡ አስግር ፡ ሊተ ፡ ወግበር ፡ ሊተ ፡ መብልዐ ፡ ወአብእ ፡ ሊተ ፡ ወእብላዕ ፡ ወእባርከከ ፡ በቅድመ ፡ እግዚአብሔር ፡ ዘእንበለ ፡ እሙት ።
 
-E Rebqa chamou Yaaqob, seu filho, e disse-lhe: Eis que ouvi Yeshaq, teu pai, falando com Esaw, teu irmão, dizendo: Captura para mim e faze-me comida, e traze-me, e comerei, e te abençoarei diante de Egziabher antes que eu morra.
+E Rebqa chamou Yaaqob, seu filho, e disse-lhe: Eis que ouvi Yeshaq, teu pai, falando com Esaw, teu irmão, dizendo: Captura para mim e faze-me comida, e traze-me, e comerei, e te abençoarei diante de Egziabher antes que morra.
 
 [Nota J26-N05](#j26-n05)
 
@@ -51,7 +51,7 @@ E Rebqa chamou Yaaqob, seu filho, e disse-lhe: Eis que ouvi Yeshaq, teu pai, fal
 
 ወይእዜኒኬ ፡ ስማዕ ፡ ወልድየ ፡ ቃልየ ፡ ዘአነ ፡ እኤዝዘከ ፡ ሖር ፡ ውስተ ፡ መርዔትከ ፡ ወንሣእ ፡ ሊተ ፡ ክልኤተ ፡ መሓስአ ፡ ጠሊ ፡ ሠናያነ ፡ ወእግበሮሙ ፡ መብልዐ ፡ ለአቡከ ፡ ዘከመ ፡ ያፈቅር ፡ ወታብእ ፡ ለአቡከ ፡ ወይብላዕ ፡ ከመ ፡ ይባርከ ፡ ቅድመ ፡ እግዚአብሔር ፡ ዘእንበለ ፡ ይሙት ። ወትኩን ፡ ቡሩከ ።
 
-E agora, pois, ouve, meu filho, a minha voz, o que eu te ordeno: vai ao teu rebanho e toma para mim dois cabritos bons, e eu os farei comida para o teu pai, como ele ama; e levarás ao teu pai, e ele comerá, para que te abençoe diante de Egziabher antes que morra, e sejas abençoado.
+E agora, pois, ouve, meu filho, a minha voz, o que eu te mando: vai ao teu rebanho e toma para mim dois cabritos bons, e os farei comida para o teu pai, como ama; e levarás ao teu pai, e comerá, para que te abençoe diante de Egziabher antes que morra, e sejas abençoado.
 
 [Nota J26-N06](#j26-n06)
 
@@ -67,7 +67,7 @@ E Yaaqob disse a Rebqa, sua mãe: Mãe, não reterei [nada] a respeito de tudo o
 
 ወአንቲ ፡ ታአምሪ ፡ ከመ ፡ አነ ፡ ልሙጽ ፡ ወዔሳው ፡ እኁየ ፡ ጸጓር ፡ ወእከውን ፡ ቅድመ ፡ አዕይንቲሁ ፡ ከመ ፡ ዘያስተአኪ ፡ ወእገብር ፡ ግብረ ፡ ዘኢአዘዘኒ ፡ ወይትመዐዐኒ ፡ ወአመጽእ ፡ ላዕሌየ ፡ መርገመ ፡ ወአኮ ፡ በረከተ ።
 
-E tu sabes que eu [sou] liso, e Esaw, meu irmão, peludo; e serei diante dos olhos dele como quem faz o mal, e farei obra que ele não me ordenou, e irar-se-á contra mim, e trarei sobre mim maldição e não bênção.
+E tu sabes que eu [sou] liso, e Esaw, meu irmão, peludo; e serei diante dos olhos dele como quem faz o mal, e farei obra que não me mandou, e irar-se-á contra mim, e trarei sobre mim maldição e não bênção.
 
 [Nota J26-N08](#j26-n08)
 
@@ -219,7 +219,7 @@ E também ele fez comida e trouxe ao seu pai, e disse ao seu pai: Levante-se o m
 
 ወይቤሎ ፡ ይስሐቅ ፡ አቡሁ ፡ መኑ ፡ አንተ ፡ ወይቤሎ ፡ አነ ፡ በኵርከ ፡ ዔሳው ፡ ወልድከ ፡ ገበርኩ ፡ በከመ ፡ አዘዝከኒ ።
 
-E Yeshaq, seu pai, disse-lhe: Quem [és] tu? E disse-lhe: Eu [sou] o teu primogênito, Esaw, teu filho; fiz como me ordenaste.
+E Yeshaq, seu pai, disse-lhe: Quem [és] tu? E disse-lhe: Eu [sou] o teu primogênito, Esaw, teu filho; fiz como me mandaste.
 
 [Nota J26-N27](#j26-n27)
 
@@ -227,7 +227,7 @@ E Yeshaq, seu pai, disse-lhe: Quem [és] tu? E disse-lhe: Eu [sou] o teu primog�
 
 ወተደመ ፡ ይስሐቅ ፡ ድማመ ፡ ዐቢየ ፡ ጥቀ ፡ ወይቤ ፡ መኑ ፡ ውእቱ ፡ ዝንቱ ፡ ዘነዐወ ፡ ወአሥገረ ፡ ሊተ ፡ ወአምጽአ ፡ ወበለዕኩ ፡ እምኵሉ ፡ እንበለ ፡ ትምጻእ ፡ ወባረክዎ ፡ ቡሩከ ፡ ይኩን ፡ ወኵሉ ፡ ዘርኡ ፡ እስከ ፡ ለዓለም ።
 
-E Yeshaq espantou-se com espanto muito grande, e disse: Quem é este que caçou e capturou para mim e trouxe, e comi de tudo antes que viesses, e o abençoei? Abençoado será, ele e toda a sua descendência, até sempre.
+E Yeshaq espantou-se com espanto muito grande, e disse: Quem é este que caçou e capturou para mim e trouxe, e comi de tudo antes que viesses, e o abençoei? Abençoado seja, ele e toda a sua descendência, até sempre.
 
 [Nota J26-N28](#j26-n28)
 
@@ -267,7 +267,7 @@ E Esaw disse a Yeshaq, seu pai: É só uma a tua bênção, a tua, pai? Abençoa
 
 ወአውሥአ ፡ ይስሐቅ ፡ ወይቤሎ ፡ ናሁ ፡ እምጠለ ፡ ምድር ፡ ይኩን ፡ ንብረትከ ፡ ወእምጠለ ፡ ሰማይ ፡ እምላዕሉ ፡
 
-E Yeshaq respondeu e disse-lhe: Eis que do orvalho da terra será a tua morada[?], e do orvalho do céu, de cima.
+E Yeshaq respondeu e disse-lhe: Eis que do orvalho da terra seja a tua morada[?], e do orvalho do céu, de cima.
 
 [Nota J26-N33](#j26-n33)
 
@@ -455,7 +455,7 @@ CSCO510 p.143-148/PDF160-165, 26:27. Comparado com o apoio CSCO511 p.163-170/PDF
 
 ### J26-N28: Espantou-se
 
-CSCO510 p.143-148/PDF160-165, 26:28. ወተደመ ... ድማመ: espantou-se com espanto (Leslau tadamma e dəmām p.134/PDF186: be astonished; astonishment); o sentido de base é ficar calado.
+CSCO510 p.143-148/PDF160-165, 26:28. ወተደመ ... ድማመ: espantou-se com espanto (Leslau tadamma e dəmām p.134/PDF186: be astonished; astonishment); o sentido de base é ficar calado. ይኩን: seja, jussivo; o português tinha será (AGENTS, passo 5).
 
 <a id="j26-n29"></a>
 
@@ -485,7 +485,7 @@ CSCO510 p.143-148/PDF160-165, 26:32. አሐቲኑ ፡ ክመ ፡ በረከትከ
 
 ### J26-N33: A tua morada
 
-CSCO510 p.143-148/PDF160-165, 26:33. ንብረትከ: a tua morada[?]. O Leslau dá nəbrat, dwelling, abode, e também existence, life, livelihood, manner of life (p.384/PDF436): morada ou sustento, as duas cabem em Gn 27:39. No aparato (CSCO510 p.148/PDF165), 12 21 têm ንብረተከ, e 39 47 (texto) 58 63 têm በረከትከ, a tua bênção, como 47 corrigido, ንበረከትከ. እምጠለ: do orvalho; እም pode ser origem, do orvalho, ou separação, longe do orvalho, que é a leitura do CSCO511 p.169/PDF206 (away). ጠል: orvalho, nas duas vezes, como o Gênesis etíope. Divisão: na transcrição recebida este versículo estava dentro de 26:32, sem número próprio; o impresso CSCO510 o numera, e o CSCO511 p.169/PDF206 também começa 26:33 em Isaac said in reply.
+CSCO510 p.143-148/PDF160-165, 26:33. ንብረትከ: a tua morada[?]. O Leslau dá nəbrat, dwelling, abode, e também existence, life, livelihood, manner of life (p.384/PDF436): morada ou sustento, as duas cabem em Gn 27:39. No aparato (CSCO510 p.148/PDF165), 12 21 têm ንብረተከ, e 39 47 (texto) 58 63 têm በረከትከ, a tua bênção, como 47 corrigido, ንበረከትከ. እምጠለ: do orvalho; እም pode ser origem, do orvalho, ou separação, longe do orvalho, que é a leitura do CSCO511 p.169/PDF206 (away). ጠል: orvalho, nas duas vezes, como o Gênesis etíope. Divisão: na transcrição recebida este versículo estava dentro de 26:32, sem número próprio; o impresso CSCO510 o numera, e o CSCO511 p.169/PDF206 também começa 26:33 em Isaac said in reply. ይኩን: seja, jussivo; o português tinha será (AGENTS, passo 5).
 
 <a id="j26-n34"></a>
 

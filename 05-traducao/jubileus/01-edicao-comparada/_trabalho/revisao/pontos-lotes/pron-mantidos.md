@@ -1,0 +1,66 @@
+# Pronomes mantidos (F70)
+
+Pronomes dos candidatos de pron.md que ficam como estão. "Existe no ge'ez" = pronome independente no original; "não é sujeito" = falso positivo da heurística.
+
+- 1:6 "do que eles": não é sujeito; comparação com preposição (እምኔሆሙ).
+- 2:19 "eu separarei": existe no ge'ez (አነ).
+- 2:19 "eles também descansarão": existe no ge'ez (እሙንቱኒ).
+- 2:19 "e eu serei": existe no ge'ez (ወአነ).
+- 3:2 "todos eles": não é sujeito; objeto que traduz ለኵሎሙ.
+- 3:11 "Todos eles serão": traduz ኵሎን ("todos eles/elas"), que está no ge'ez.
+- 3:12 "pois ele [é] santo": existe no ge'ez (ይእቲ, cópula referida ao jardim).
+- 4:23 "eis que ele ali escreve": existe no ge'ez (ውእቱ).
+- 5:6 "eis que eles estão amarrados": existe no ge'ez (እሙንቱ).
+- 5:16 "E ele não é", "nem é ele quem", "pois ele é juiz": existem no ge'ez (ውእቱ, três vezes).
+- 6:28 "elas [estão] ordenadas": existe no ge'ez (እማንቱ).
+- 6:33 "todos eles corromperão": traduz ኵሎሙ, que está no ge'ez.
+- 7:22 "todos eles não eram": traduz ወኵሎሙ, que está no ge'ez.
+- 7:27 "eu vejo", "eu temo": existem no ge'ez (አነ, duas vezes).
+- 7:27 "também vós": existe no ge'ez (አንትሙሂ).
+- 8:11 "eles e os filhos deles": existe no ge'ez (እሙንቱ ፡ ወውሉዶሙ).
+- 14:2 "E eu, porém": existe no ge'ez (ወአንሰ = ወ+አነ+ሰ).
+- 14:2 "ele [é] Damasqos", "ele me herdará": existem no ge'ez (ውእቱ, duas vezes).
+- 17:7 "pois ele [é]": existe no ge'ez (ውእቱ).
+- 17:16 "e tu verás": existe no ge'ez (ወአንተ).
+- 17:16 "se ele [é] crente": existe no ge'ez (ውእቱ).
+- 19:6 "E eles também": existe no ge'ez (ወእሙንቱሂ).
+- 19:19 "e eu vejo": existe no ge'ez (ወአነ).
+- 24:17 "do que nós": não é sujeito; comparação com preposição (እምኔነ).
+- 26:6 "o que eu te mando": existe no ge'ez (ዘአነ).
+- 26:8 "E tu sabes": existe no ge'ez (ወአንቲ).
+- 26:8 "que eu [sou] liso": existe no ge'ez (አነ).
+- 27:24 "eis que eu estarei": existe no ge'ez (ነየ ፡ አነ).
+- 27:27 "em que eu vou": existe no ge'ez (አሐውር ፡ አነ).
+- 28:16 "pois ela não dava à luz": existe no ge'ez (ይእቲ).
+- 28:16 "Acaso eu te neguei", "Acaso eu te abandonei": existem no ge'ez (አነሁ = አነ+ሁ, duas vezes).
+- 28:20 "também ela" (duas vezes): existem no ge'ez (ይእቲኒ, duas vezes).
+- 30:2 "e ela, porém": existe no ge'ez (ወይእቲሰ).
+- 31:27 "pois eu [sou] filho": existe no ge'ez (አነ).
+- 33:7 "e eu, porém, dormia": existe no ge'ez (ወአንሰ).
+- 35:6 "eu neste ano", "eis que eu completei": existem no ge'ez (አነ, duas vezes).
+- 35:15 "E tu também me dizes": existe no ge'ez (ወአንቲኒ).
+- 35:20 "Eu peço": existe no ge'ez (አነ).
+- 35:20 "tu e Yaaqob": existe no ge'ez (አንተ).
+- 36:7 "eu vos faço jurar": existe no ge'ez (አነ).
+- 36:7 "do que ele": não é sujeito; comparação com preposição (እምኔሁ).
+- 37:3 "Pois eu vendi": existe no ge'ez (አነ).
+- 37:5 "e nós somos": existe no ge'ez (ወንሕነ).
+- 37:5 "do que ele": não é sujeito; comparação com preposição (እምኔሁ).
+- 38:1 "ele está[?]", "ele é": existem no ge'ez (ውእቱ, duas vezes).
+- 40:7 "do que tu": não é sujeito; comparação com preposição (እምኔከ).
+- 41:12 "Eu te mandarei": existe no ge'ez (አነ).
+- 41:16 "que ela concebera": existe no ge'ez (ይእቲ).
+- 41:19 "do que eu": não é sujeito; comparação com preposição (እምኔየ).
+- 41:26 "E tu também": existe no ge'ez (ወአንተኒ).
+- 41:26 "e [ele] remitirá": já está entre colchetes no texto atual; nada a fazer.
+- 42:21 "[É] ele": existe no ge'ez (ውእቱ).
+- 42:23 "a todos eles", "de todos eles": traduzem ኵሎሙ; não são sujeito.
+- 43:5 "nós também e os nossos sacos", "nós também e os nossos jumentos": existem no ge'ez (ንሕነሂ, ወንሕነሂ).
+- 43:6 "e vós, porém": existe no ge'ez (ወአንትሙሰ).
+- 43:11 "e ele só ficou": existe no ge'ez (ወውእቱ).
+- 43:14 "de todos eles": traduz ኵሎሙ; não é sujeito.
+- 43:14 "que ele [era] Yosef": existe no ge'ez (ውእቱ).
+- 43:21 "a todos eles": traduz ለኵሎሙ; não é sujeito.
+- 46:7 "mais forte que ele": não é sujeito; comparação com preposição (እምኔሁ).
+- 46:13 "mais que nós": não é sujeito; comparação com preposição (እምኔነ).
+- 46:13 "antes que eles também nos ataquem", "eles também se juntarão": existem no ge'ez (ወእሙንቱኒ, እሙንቱኒ).

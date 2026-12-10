@@ -67,7 +67,7 @@ E abençoou Egziabher, que o fizera sair de Ur dos Kaladawiyan e o trouxera a es
 
 ወኮነ ፡ በአሐዱ ፡ ዓመት ፡ በሱባዔ ፡ ሳብዕ ፡ በሠርቀ ፡ ወርኅ ፡ በዘ ፡ ቀዳሚ ፡ ሐነጸ ፡ ምሥዋዐ ፡ በዝ ፡ ደብር ፡ ወጸውዖ ፡ በስመ ፡ እግዚአብሔር ፡ አንተ ፡ አምላኪየ ፡ አምላከ ፡ ዘለዓለም ።
 
-E aconteceu, no primeiro ano da sétima semana, no início do mês, naquele em que antes[?] construíra um altar neste monte, e o invocou pelo nome de Egziabher: Tu, meu Amlak, Amlak eterno.
+E aconteceu, no ano um da sétima semana, no início do mês, naquele em que antes[?] construíra um altar neste monte, e o invocou pelo nome de Egziabher: Tu, meu Amlak, Amlak eterno.
 
 [Nota J13-N08](#j13-n08)
 
@@ -287,7 +287,7 @@ CSCO510 p.78-83/PDF95-100, 13:7. Comparado com o apoio CSCO511 p.75-83/PDF112-12
 
 ### J13-N08: Altar já construído
 
-CSCO510 p.78-83/PDF95-100, 13:8. በዘ ፡ ቀዳሚ ፡ ሐነጸ: no em que antes construiu. O primeiro português leu primeiro mês e fez de construiu o verbo principal, deixando በዘ sem tradução. Corrigido: a oração é relativa e ወጸውዖ é o verbo principal. CSCO511 p.76/PDF113 lê assim e rejeita a leitura primeiro mês. Fica [?] porque o ge’ez também admite o em que (mês) primeiro: Leslau qadāmi p.421/PDF473, col. a, dá first, previous, ancient e também at first, formerly, before, previously, e za-qadāmi, former, previous. Aparato CSCO510 p.79/PDF96: በ(ዘ)] om. 39 42 47 48 58; ቀዳሚ ፡ ሐነጸ]ቀደመ ፡ ኀነጸ 12, construíra antes; ቀዲሙ 21, no princípio. Os manuscritos 12 e 21 tornam explícito o sentido adverbial, que o apoio adota; mas o altar anterior do texto, 13:4, é de antes da ida ao monte de Betel (13:5), e a dúvida continua. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.78-83/PDF95-100, 13:8. በዘ ፡ ቀዳሚ ፡ ሐነጸ: no em que antes construiu. O primeiro português leu primeiro mês e fez de construiu o verbo principal, deixando በዘ sem tradução. Corrigido: a oração é relativa e ወጸውዖ é o verbo principal. CSCO511 p.76/PDF113 lê assim e rejeita a leitura primeiro mês. Fica [?] porque o ge’ez também admite o em que (mês) primeiro: Leslau qadāmi p.421/PDF473, col. a, dá first, previous, ancient e também at first, formerly, before, previously, e za-qadāmi, former, previous. Aparato CSCO510 p.79/PDF96: በ(ዘ)] om. 39 42 47 48 58; ቀዳሚ ፡ ሐነጸ]ቀደመ ፡ ኀነጸ 12, construíra antes; ቀዲሙ 21, no princípio. Os manuscritos 12 e 21 tornam explícito o sentido adverbial, que o apoio adota; mas o altar anterior do texto, 13:4, é de antes da ida ao monte de Betel (13:5), e a dúvida continua. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. አሐዱ: um, cardinal, como no ano um de 10:18 e 24:1; ቀዳሚ é primeiro (F82).
 
 <a id="j13-n09"></a>
 

@@ -412,7 +412,8 @@ Escopo A+B+C+D decidido por Walber (F49). [Plano da revisão](PLANO-REVISAO-JUBI
 - Frente D (nomes e Tosaka): feita. Tosaka (acréscimo) (F56); nome tradicional entre parênteses na primeira ocorrência de mais 272 nomes (F57); regra e formas dos nomes aprovadas por Walber (F58). [Relatório](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/frente-D/RELATORIO.md). Faltam o revisor independente e o balanço.
 - Revisor independente (amostra de 50 unidades): feito. 38 trocas; o texto mudou em 14 das 50 unidades sorteadas; [?] sem mudança (185). [Relatório](05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/revisor/RELATORIO.md).
 - Balanço atualizado: feito. Estado rascunho revisto; 185 marcas [?] em 165 unidades (eram 244 em 208); 614 das 1308 unidades com o português mudado desde o rascunho; 0 falhas na verificação. [Balanço](05-traducao/jubileus/01-edicao-comparada/balanco.md). Revisão F49 concluída; aprovação integral de Walber pendente.
-- Oito pontos do revisor decididos por Walber (F59 a F66): 47 trocas. Continuam abertos 8:10, 10:7 e 42:13.
+- Oito pontos do revisor decididos por Walber (F59 a F66): 47 trocas.
+- Pontos dos lotes e sobras do revisor decididos por Walber (F67 a F82): 386 trocas. Continua aberto estacte [?] (F28).
 
 ## Gênesis Apócrifo: revisão parcial de I-II, 09/12/2026
 

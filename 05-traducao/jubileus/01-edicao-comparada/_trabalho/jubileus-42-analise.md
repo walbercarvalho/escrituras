@@ -101,3 +101,13 @@ Data: 09/12/2026. CSCO510 p.220-224/PDF237-241, imagens abertas na conferência 
 ## 42:25
 
 ወኀለየ ፡ ዮሴፍ ፡ ኅሊና, e Yosef pensou um pensamento; ኀለየ e ኅሊና, verbo e nome da mesma raiz. በዘ ፡ ያአምር ፡ ኅሊናሆሙ, pelo qual conhecesse o pensamento deles. እመቦ ፡ ኅሊና ፡ ሰላም ፡ በበይናቲሆሙ, se havia pensamento de paz entre eles. ወይቤሎ ፡ ለብእሲ ፡ ዘላዕለ ፡ ቤቱ, e disse ao homem que [estava] sobre a sua casa. ምላእ ፡ ሎሙ ፡ ኵሎ ፡ አሕስሊሆሙ ፡ እክለ, enche-lhes todos os sacos deles de mantimento; እክል, mantimento, grão. ወወርቆሙኒ ፡ አግብእ ፡ ሎሙ ፡ ማእከለ ፡ መዋዲቶሙ, e o ouro deles também faze-lhes voltar no meio das suas cargas; መዋዲት, sem forma conhecida, talvez das bolsas ou cargas; a conferir. ወኮራ ፡ በዘ ፡ እሰቲ, e a taça em que eu bebo; ኮራ, taça. ደይ ፡ ውስተ ፡ ሐስለ ፡ ዘይንእስ, põe no saco do menor; ደይ, imperativo de ወደየ; ሐስለ e o segundo ኮራ, restaurados pelo impresso. ኮራ ፡ ብሩር, a taça de prata. ወፈንዎሙ, e manda-os.
+
+### Decisões de Walber F67 a F82, 10/12/2026 (pontos dos lotes)
+
+Valem também estas leituras:
+
+- -ኬ enfático: pois (F68); mudaram 7:35, 42:10 e 44:5 (26:6 já tinha pois; 48:10 pela L095).
+- Pronome sujeito sem par no ge’ez: sai quando a frase fica clara; [ele] entre colchetes quando sem ele não se sabe quem age (F70); 244 trocas na varredura do livro (registro pron-propostas.json).
+- Número gramatical: o do ge’ez, nos verbos e nos nomes, com concordância pelo sentido quando o sujeito é coletivo (F71). Mudaram 6:11, 8:12, 10:9, 19:22, 31:17, 31:18, 32:26, 42:13, 46:1, 46:13, 48:14 e 49:16; ኵሉ sem nome (10:7, todos) fica pelo referente.
+- እመቦ ፡ ከመ: se acaso (F76); 42:11 deixou talvez, duas vezes.
+- አዘዘ: mandar; ሠርዐ: ordenar, ou estabelecer onde já estava (F79). 52 trocas em 50 unidades; as formas de ሠርዐ (34 unidades) ficaram ordenar. Dar ordens (22:25, 36:17) e as ordens (25:7) ficaram como perífrase.

@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወበሠላሳ ፡ ወኃምስቱ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ሣልስ ፡ በአሐዱ ፡ ዓመቱ ፡ ሎቱ ፡ ነሥአ ፡ ሎቱ ፡ ራግው ፡ ብእሲተ ፡ ወስማ ፡ አራ ፡ ወለተ ፡ ኡር ፡ ወልደ ፡ ኬሴድ ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ ወጸውዐ ፡ ስሞ ፡ ሴሩግ ፡ በሳብዕ ፡ ሱባዔሁ ፡ ለዝ ፡ ሱባዔ ።
 
-E no trigésimo quinto jubileu, na terceira semana, no seu ano um, Ragew tomou para si uma mulher, e o nome dela [era] Ara, filha de Ur, filho de Kesed; e ela lhe deu à luz um filho, e ele chamou o nome dele Serug (Serugue), na sua sétima semana[?] desta semana.
+E no trigésimo quinto jubileu, na terceira semana, no seu ano um, Ragew tomou para si uma mulher, e o nome dela [era] Ara, filha de Ur, filho de Kesed; e lhe deu à luz um filho, e [ele] chamou o nome dele Serug (Serugue), na sua sétima semana[?] desta semana.
 
 [Nota J11-N01](#j11-n01)
 
@@ -59,7 +59,7 @@ Por isso o nome de Seruk (Serugue) foi chamado Seruk, porque todos se voltaram p
 
 ወልህቀ ፡ ወኀደረ ፡ ውስተ ፡ ኡር ፡ ዘከላዴዎን ፡ ቅሩበ ፡ አበ ፡ እመ ፡ ብእሲቱ ፡ ወኮነ ፡ ያመልክ ፡ ጣዖተ ። ወነሥአ ፡ ሎቱ ፡ ብእሲተ ፡ አመ ፡ ሠላሳ ፡ ወስድስቱ ፡ ኢዮቤልዉ ፡ በሱባዔ ፡ ኃምስ ፡ በዓመት ፡ ቀዳሚሁ ፡ ሎቱ ፡ ወስማ ፡ ሜልካ ፡ ወለተ ፡ ካቤር ፡ ወለተ ፡ እኅወ ፡ አቡሁ ፡
 
-E ele cresceu e habitou em Ur de Kaladewon, perto do pai da mãe de sua mulher, e adorava ídolos. E tomou para si uma mulher no trigésimo sexto jubileu, na quinta semana, no seu primeiro ano, e o nome dela [era] Melka, filha de Kaber, filha do irmão de seu pai.
+E cresceu e habitou em Ur de Kaladewon, perto do pai da mãe de sua mulher, e adorava ídolos. E tomou para si uma mulher no trigésimo sexto jubileu, na quinta semana, no seu primeiro ano, e o nome dela [era] Melka, filha de Kaber, filha do irmão de seu pai.
 
 [Nota J11-N07](#j11-n07)
 
@@ -67,7 +67,7 @@ E ele cresceu e habitou em Ur de Kaladewon, perto do pai da mãe de sua mulher, 
 
 ወወለደት ፡ ሎቱ ፡ ናኮርሃ ፡ በዓመት ፡ ቀዳሚሁ ፡ ለዝ ፡ ሱባዔ ፡ ወልህቀ ፡ ወኀደረ ፡ ውስተ ፡ ኡር ፡ ውስተ ፡ ዘእለ ፡ ኡር ፡ ከለዳዊያን ፡ ወመሀሮ ፡ አቡሁ ፡ ኁሣሤሆሙ ፡ ለከለዳዊያን ፡ ለተማርዮ ፡ ወለተሰግሎ ፡ በተአምረ ፡ ሰማይ ።
 
-E ela lhe deu à luz Nakor (Naor), no primeiro ano desta semana. E ele cresceu e habitou em Ur, na [terra] dos de Ur dos Kaladawiyan (caldeus)[?]; e seu pai lhe ensinou as investigações dos Kaladawiyan, para adivinhar e para tirar presságios pelos sinais do céu.
+E lhe deu à luz Nakor (Naor), no primeiro ano desta semana. E cresceu e habitou em Ur, na [terra] dos de Ur dos Kaladawiyan (caldeus)[?]; e seu pai lhe ensinou as investigações dos Kaladawiyan, para adivinhar e para tirar presságios pelos sinais do céu.
 
 [Nota J11-N08](#j11-n08)
 
@@ -83,7 +83,7 @@ E no trigésimo sétimo jubileu, na sexta semana, no seu ano um, tomou uma mulhe
 
 ወወለደት ፡ ሎቱ ፡ ታራሃ ፡ በዓመት ፡ ሳብዕ ፡ ለዝ ፡ ሱባዔ ።
 
-E ela lhe deu à luz Tara (Terá), no sétimo ano desta semana.
+E lhe deu à luz Tara (Terá), no sétimo ano desta semana.
 
 [Nota J11-N10](#j11-n10)
 
@@ -123,7 +123,7 @@ E neste trigésimo nono jubileu, na segunda semana, no primeiro ano, Tara tomou 
 
 ወበዓመት ፡ ሳብዕ ፡ ለዝ ፡ ሱባዔ ፡ ወለደት ፡ ሎቱ ፡ ወልደ ። ወጸውዐ ፡ ስሞ ፡ አብራም ፡ በስመ ፡ አቡሃ ፡ ለእሙ ፡ እስመ ፡ ሞተ ፡ ዘእንበለ ፡ ይፀነስ ፡ ወልደ ፡ ወለቱ ።
 
-E no sétimo ano desta semana ela lhe deu à luz um filho, e ele chamou o nome dele Abram, pelo nome do pai de sua mãe, pois ele morreu antes que fosse concebido o filho de sua filha.
+E no sétimo ano desta semana lhe deu à luz um filho, e [ele] chamou o nome dele Abram, pelo nome do pai de sua mãe, pois morreu antes que fosse concebido o filho de sua filha.
 
 [Nota J11-N15](#j11-n15)
 
@@ -147,7 +147,7 @@ E começou a orar ao Criador de tudo, para que o salvasse do erro dos filhos dos
 
 ወበጽሐ ፡ ጊዜ ፡ ዘርእ ፡ ለዘሪእ ፡ ውስተ ፡ ምድር ። ወወፅኡ ፡ ኵሎሙ ፡ ኅቡረ ፡ ከመ ፡ ይዕቀቡ ፡ ዘርአ ፡ እምገጸ ፡ ቋዓት ። ወወፅአ ፡ አብራም ፡ ምስለ ፡ እለ ፡ ወፅኡ ፡ ሕፃን ፡ ወልደ ፡ ዐሠርቱ ፡ ወአርባዕቱ ፡ ዓመት ።
 
-E chegou o tempo da semente, de semear na terra. E saíram todos juntos para guardar a semente da face dos corvos. E Abram saiu com os que saíram, menino, filho de dez e quatro anos.
+E chegou o tempo da semente, de semear na terra. E saíram todos juntos para guardar a semente da face dos corvos. E Abram saiu com os que saíram, menino, filho de catorze anos.
 
 [Nota J11-N18](#j11-n18)
 
@@ -155,7 +155,7 @@ E chegou o tempo da semente, de semear na terra. E saíram todos juntos para gua
 
 ወደመና ፡ ቋዓት ፡ መጽኡ ፡ ከመ ፡ ይብልዑ ፡ ዘርአ ፡ ወአብራም ፡ ይረውጽ ፡ አንፃሪሆሙ ፡ ዘእንበለ ፡ ይንበሩ ፡ ውስተ ፡ ምድር ፡ ወይኬልሕ ፡ ላዕሌሆሙ ፡ ዘእንበለ ፡ ይንበሩ ፡ ዲበ ፡ ምድር ፡ ለበሊዐ ፡ ዘርእ ፡ ወይብል ፡ ኢትረዱ ፡ ግብኡ ፡ ውስተ ፡ መካን ፡ ኀበ ፡ ወፃእክሙ ፡ ወተመይጡ ፡
 
-E uma nuvem de corvos veio para comer a semente; e Abram corria ao encontro deles, antes que pousassem na terra, e gritava contra eles, antes que pousassem sobre a terra para comer a semente, e dizia: Não desçais; voltai ao lugar de onde saístes. E eles se voltaram.
+E uma nuvem de corvos veio para comer a semente; e Abram corria ao encontro deles, antes que pousassem na terra, e gritava contra eles, antes que pousassem sobre a terra para comer a semente, e dizia: Não desçais; voltai ao lugar de onde saístes. E se voltaram.
 
 [Nota J11-N19](#j11-n19)
 
@@ -195,7 +195,7 @@ E no ano um da quinta semana, Abram ensinou os que faziam os instrumentos dos bo
 
 ወገብሩ ፡ ከመዝ ፡ ላዕለ ፡ ኵሉ ፡ ድጕረ ፡ ዕርፍ ፡ መልዕልተ ፡ ምድር ፡ ወዘርኡ ፡ ወገብሩ ፡ ኵሉ ፡ ምድር ፡ ዘከመ ፡ አዘዞሙ ፡ አብራም ፡ ወኢይፈርሁ ፡ እንከ ፡ እምአዕዋፍ ።
 
-E fizeram assim sobre toda viga de arado, acima do chão; e semearam; e toda a terra fez como Abram lhes ordenou; e não temiam mais as aves.
+E fizeram assim sobre toda viga de arado, acima do chão; e semearam; e toda a terra fez como Abram lhes mandou; e não temiam mais as aves.
 
 [Nota J11-N24](#j11-n24)
 

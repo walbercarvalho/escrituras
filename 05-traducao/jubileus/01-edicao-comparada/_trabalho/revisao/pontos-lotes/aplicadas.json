@@ -1,0 +1,3173 @@
+[
+  {
+    "decisao": "F67",
+    "unidade": "1:7",
+    "campo": "portugues",
+    "antigo": "E tu, escreve",
+    "novo": "E tu também, escreve"
+  },
+  {
+    "decisao": "F67",
+    "unidade": "6:5",
+    "campo": "portugues",
+    "antigo": "E vós, crescei",
+    "novo": "E vós também, crescei"
+  },
+  {
+    "decisao": "F67",
+    "unidade": "6:32",
+    "campo": "portugues",
+    "antigo": "E tu, ordena",
+    "novo": "E tu também, ordena"
+  },
+  {
+    "decisao": "F67",
+    "unidade": "21:5",
+    "campo": "portugues",
+    "antigo": "E tu, meu filho",
+    "novo": "E tu também, meu filho"
+  },
+  {
+    "decisao": "F67",
+    "unidade": "22:10",
+    "campo": "portugues",
+    "antigo": "E tu, meu filho Yaaqob",
+    "novo": "E tu também, meu filho Yaaqob"
+  },
+  {
+    "decisao": "F67",
+    "unidade": "22:16",
+    "campo": "portugues",
+    "antigo": "E tu, meu filho Yaaqob",
+    "novo": "E tu também, meu filho Yaaqob"
+  },
+  {
+    "decisao": "F67",
+    "unidade": "22:19",
+    "campo": "portugues",
+    "antigo": "E tu, meu filho Yaaqob",
+    "novo": "E tu também, meu filho Yaaqob"
+  },
+  {
+    "decisao": "F67",
+    "unidade": "23:32",
+    "campo": "portugues",
+    "antigo": "E tu, Muse",
+    "novo": "E tu também, Muse"
+  },
+  {
+    "decisao": "F67",
+    "unidade": "24:3",
+    "campo": "portugues",
+    "antigo": "e eu te darei pão",
+    "novo": "e eu também te darei pão"
+  },
+  {
+    "decisao": "F67",
+    "unidade": "25:8",
+    "campo": "portugues",
+    "antigo": "E eu não quero",
+    "novo": "E eu também não quero"
+  },
+  {
+    "decisao": "F67",
+    "unidade": "30:11",
+    "campo": "portugues",
+    "antigo": "E tu, Muse",
+    "novo": "E tu também, Muse"
+  },
+  {
+    "decisao": "F67",
+    "unidade": "33:13",
+    "campo": "portugues",
+    "antigo": "E tu, Muse",
+    "novo": "E tu também, Muse"
+  },
+  {
+    "decisao": "F67",
+    "unidade": "35:15",
+    "campo": "portugues",
+    "antigo": "E tu me dizes",
+    "novo": "E tu também me dizes"
+  },
+  {
+    "decisao": "F67",
+    "unidade": "35:17",
+    "campo": "portugues",
+    "antigo": "E tu não temas",
+    "novo": "E tu também não temas"
+  },
+  {
+    "decisao": "F67",
+    "unidade": "43:5",
+    "campo": "portugues",
+    "antigo": "Eis: nós e os nossos sacos também",
+    "novo": "Eis: nós também e os nossos sacos também"
+  },
+  {
+    "decisao": "F67",
+    "unidade": "43:5",
+    "campo": "portugues",
+    "antigo": "e nós e os nossos jumentos também",
+    "novo": "e nós também e os nossos jumentos também"
+  },
+  {
+    "decisao": "F67",
+    "unidade": "44:10",
+    "campo": "portugues",
+    "antigo": "E ela [era] a boa",
+    "novo": "E ela também [era] a boa"
+  },
+  {
+    "decisao": "F68",
+    "unidade": "7:35",
+    "campo": "portugues",
+    "antigo": "e também toda árvore que dá fruto",
+    "novo": "e toda árvore, pois, que dá fruto"
+  },
+  {
+    "decisao": "F68",
+    "unidade": "42:10",
+    "campo": "portugues",
+    "antigo": "Então me deixastes sem filhos!",
+    "novo": "Pois me deixastes sem filhos!"
+  },
+  {
+    "decisao": "F68",
+    "unidade": "42:10",
+    "campo": "portugues",
+    "antigo": "Sobre mim, então, veio",
+    "novo": "Sobre mim, pois, veio"
+  },
+  {
+    "decisao": "F68",
+    "unidade": "42:10",
+    "campo": "nota_titulo",
+    "antigo": "então",
+    "novo": "pois"
+  },
+  {
+    "decisao": "F68",
+    "unidade": "44:5",
+    "campo": "portugues",
+    "antigo": "Eu sou o Deus dos teus pais, Deus de Abreham",
+    "novo": "Eu, pois, [sou] o Amlak dos teus pais, Amlak de Abreham"
+  },
+  {
+    "decisao": "F68",
+    "unidade": "44:5",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "አነኬ: Eu, pois; -ኬ enfático vertido por pois (F68). አምላከ: Amlak, como o glossário; o português tinha Deus. [sou] acrescentado: o ge’ez não tem verbo."
+  },
+  {
+    "decisao": "glossário",
+    "unidade": "45:3",
+    "campo": "portugues",
+    "antigo": "Egziabher, Deus de Esrael, e Deus de Abreham, e Deus de Yeshaq",
+    "novo": "Egziabher, Amlak de Esrael, e Amlak de Abreham, e Amlak de Yeshaq"
+  },
+  {
+    "decisao": "glossário",
+    "unidade": "45:3",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "አምላከ: Amlak, como o glossário; o português tinha Deus."
+  },
+  {
+    "decisao": "F68",
+    "unidade": "7:35",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "ወኵሎኬ: e toda, pois; -ኬ enfático vertido por pois (F68); o português tinha também."
+  },
+  {
+    "decisao": "F68",
+    "unidade": "42:10",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "-ኬ de አምከንክሙኒኬ e de ላዕሌየኬ: pois, como no resto do livro (F68); o português tinha então."
+  },
+  {
+    "decisao": "F69",
+    "unidade": "1:1",
+    "campo": "portugues",
+    "antigo": "no dia dezesseis daquele mês",
+    "novo": "no décimo sexto [dia] daquele mês"
+  },
+  {
+    "decisao": "F69",
+    "unidade": "3:17",
+    "campo": "portugues",
+    "antigo": "no dia dez e sete,",
+    "novo": "no décimo sétimo [dia],"
+  },
+  {
+    "decisao": "F69",
+    "unidade": "5:23",
+    "campo": "portugues",
+    "antigo": "até o dia dez e seis",
+    "novo": "até o décimo sexto [dia]"
+  },
+  {
+    "decisao": "F69",
+    "unidade": "5:23",
+    "campo": "portugues",
+    "antigo": "no dez e sete, à tarde",
+    "novo": "no décimo sétimo [dia], à tarde"
+  },
+  {
+    "decisao": "F69",
+    "unidade": "5:26",
+    "campo": "portugues",
+    "antigo": "dez e cinco côvados",
+    "novo": "quinze côvados"
+  },
+  {
+    "decisao": "F69",
+    "unidade": "5:31",
+    "campo": "portugues",
+    "antigo": "E no dia dez e sete do segundo mês",
+    "novo": "E no décimo sétimo dia do segundo mês"
+  },
+  {
+    "decisao": "F69",
+    "unidade": "6:29",
+    "campo": "portugues",
+    "antigo": "Dez e três sábados",
+    "novo": "Treze sábados"
+  },
+  {
+    "decisao": "F69",
+    "unidade": "10:16",
+    "campo": "portugues",
+    "antigo": "dez e nove jubileus",
+    "novo": "dezenove jubileus"
+  },
+  {
+    "decisao": "F69",
+    "unidade": "10:21",
+    "campo": "portugues",
+    "antigo": "três e dez nele",
+    "novo": "treze nele"
+  },
+  {
+    "decisao": "F69",
+    "unidade": "10:21",
+    "campo": "portugues",
+    "antigo": "e dez e três estádios",
+    "novo": "e treze estádios"
+  },
+  {
+    "decisao": "F69",
+    "unidade": "11:18",
+    "campo": "portugues",
+    "antigo": "filho de dez e quatro anos",
+    "novo": "filho de catorze anos"
+  },
+  {
+    "decisao": "F69",
+    "unidade": "17:15",
+    "campo": "portugues",
+    "antigo": "no dia doze deste mês",
+    "novo": "no décimo segundo [dia] deste mês"
+  },
+  {
+    "decisao": "F69",
+    "unidade": "32:2",
+    "campo": "portugues",
+    "antigo": "no dia catorze deste mês",
+    "novo": "no décimo quarto [dia] deste mês"
+  },
+  {
+    "decisao": "F69",
+    "unidade": "32:4",
+    "campo": "portugues",
+    "antigo": "E no dia quinze deste mês",
+    "novo": "E no décimo quinto [dia] deste mês"
+  },
+  {
+    "decisao": "F69",
+    "unidade": "32:33",
+    "campo": "portugues",
+    "antigo": "no dia onze do oitavo mês",
+    "novo": "no décimo primeiro [dia] do oitavo mês"
+  },
+  {
+    "decisao": "F71",
+    "unidade": "8:12",
+    "campo": "portugues",
+    "antigo": "este rio sai e derrama as suas águas",
+    "novo": "este rio sai e derramam as suas águas"
+  },
+  {
+    "decisao": "F71",
+    "unidade": "8:12",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "ወይክዑ ፡ ማያቲሁ: e derramam as suas águas; o verbo está no plural, e o sujeito pode ser impessoal ou as próprias águas (F71)."
+  },
+  {
+    "decisao": "F71",
+    "unidade": "10:9",
+    "campo": "portugues",
+    "antigo": "Que fique diante dele a décima parte deles",
+    "novo": "Que fiquem diante dele a décima parte deles"
+  },
+  {
+    "decisao": "F71",
+    "unidade": "10:9",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "ይትረፉ: que fiquem, plural no ge’ez com ዐሥራቶሙ, a décima parte deles; concordância pelo sentido (F71)."
+  },
+  {
+    "decisao": "F71",
+    "unidade": "19:22",
+    "campo": "portugues",
+    "antigo": "assim também será contada a sua descendência",
+    "novo": "assim também serão contados a sua descendência"
+  },
+  {
+    "decisao": "F71",
+    "unidade": "19:22",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "ይትኌለቁ: serão contados, plural no ge’ez com o coletivo ዘርኡ, a sua descendência; concordância pelo sentido (F71)."
+  },
+  {
+    "decisao": "F71",
+    "unidade": "31:17",
+    "campo": "portugues",
+    "antigo": "e todo povo que te amaldiçoa seja amaldiçoado",
+    "novo": "e todo povo que te amaldiçoam sejam amaldiçoados"
+  },
+  {
+    "decisao": "F71",
+    "unidade": "31:18",
+    "campo": "portugues",
+    "antigo": "e todo povo se perturbará",
+    "novo": "e todo povo se perturbarão"
+  },
+  {
+    "decisao": "F71",
+    "unidade": "31:17",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "ሕዝብ, singular, com verbo no plural no ge’ez; o português segue o número do texto, concordância pelo sentido (F71)."
+  },
+  {
+    "decisao": "F71",
+    "unidade": "31:18",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "ሕዝብ, singular, com verbo no plural no ge’ez; o português segue o número do texto, concordância pelo sentido (F71)."
+  },
+  {
+    "decisao": "F71",
+    "unidade": "46:13",
+    "campo": "portugues",
+    "antigo": "cresceu e multiplicou-se mais que nós",
+    "novo": "cresceram e multiplicaram-se mais que nós"
+  },
+  {
+    "decisao": "F71",
+    "unidade": "46:13",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "ሕዝብ, singular, com verbo no plural no ge’ez; o português segue o número do texto, concordância pelo sentido (F71)."
+  },
+  {
+    "decisao": "F71",
+    "unidade": "48:14",
+    "campo": "portugues",
+    "antigo": "para perseguir atrás de Esrael, e Egziabher, nosso Amlak, lançou-o no meio do mar",
+    "novo": "perseguiam atrás de Esrael, e Egziabher, nosso Amlak, lançou-os no meio do mar"
+  },
+  {
+    "decisao": "F71",
+    "unidade": "48:14",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "ይዴግኑ: perseguiam, plural, e ወረዎሙ: lançou-os, com o coletivo ሕዝብ; o português tinha para perseguir e lançou-o (F71)."
+  },
+  {
+    "decisao": "F71",
+    "unidade": "49:16",
+    "campo": "portugues",
+    "antigo": "a faça no seu tempo",
+    "novo": "a façam no seu tempo"
+  },
+  {
+    "decisao": "F71",
+    "unidade": "49:16",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "ይግበርዎ: a façam, plural no ge’ez com ሕዝበ ፡ ማኅበሮሙ (F71)."
+  },
+  {
+    "decisao": "F71",
+    "unidade": "42:13",
+    "campo": "portugues",
+    "antigo": "para os anos de fome",
+    "novo": "para o ano de fome"
+  },
+  {
+    "decisao": "F71",
+    "unidade": "42:13",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "ለዓመተ ፡ ዐባር: para o ano de fome, singular no ge’ez; o português tinha os anos (F71)."
+  },
+  {
+    "decisao": "F71",
+    "unidade": "46:1",
+    "campo": "portugues",
+    "antigo": "o irmão amava o seu irmão",
+    "novo": "o irmão amava os seus irmãos"
+  },
+  {
+    "decisao": "F71",
+    "unidade": "46:1",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "እኅዋሁ: os seus irmãos, plural no ge’ez (F71)."
+  },
+  {
+    "decisao": "F71",
+    "unidade": "6:11",
+    "campo": "portugues",
+    "antigo": "por causa de todas as palavras da aliança",
+    "novo": "por causa de toda a palavra da aliança"
+  },
+  {
+    "decisao": "F71",
+    "unidade": "32:26",
+    "campo": "portugues",
+    "antigo": "e escreveu todas as palavras que lera e vira",
+    "novo": "e escreveu toda a palavra que lera e vira"
+  },
+  {
+    "decisao": "F71",
+    "unidade": "10:7",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "ኵሎ: todos; ኵሉ sem nome não tem marca de plural e fica pelo referente, os espíritos (F71)."
+  },
+  {
+    "decisao": "F72/F81",
+    "unidade": "50:8",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "ዘኒ ፡ አንሥአ: quem levantar; perfeito no ge’ez; o português usa o futuro do subjuntivo, porque é frase de lei para o futuro, como em 49:15, 49:17 e 49:19 (F72). ወእመኒ ፡ እምቤቱ: ou da sua casa; a fórmula disjuntiva absorve o ወ, exceção à F51 (F81)."
+  },
+  {
+    "decisao": "F72/F81",
+    "unidade": "50:12",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "ዘሂ ፡ አሥገረ: quem capturar; perfeito no ge’ez; o português usa o futuro do subjuntivo, porque é frase de lei para o futuro, como em 49:15, 49:17 e 49:19 (F72). ወእመሂ ... ወእመሂ: seja... seja; a fórmula disjuntiva absorve o ወ, exceção à F51 (F81)."
+  },
+  {
+    "decisao": "F73",
+    "unidade": "4:5",
+    "campo": "portugues",
+    "antigo": "quem golpeia seu próximo com maldade",
+    "novo": "quem golpeia seu companheiro com maldade"
+  },
+  {
+    "decisao": "F73",
+    "unidade": "4:5",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "ካልኦ: seu companheiro, como o glossário (7:22, 24:26); o português tinha próximo (F73)."
+  },
+  {
+    "decisao": "F74",
+    "unidade": "40:11",
+    "campo": "portugues",
+    "antigo": "filho de trinta anos",
+    "novo": "filho de trinta invernos"
+  },
+  {
+    "decisao": "F74",
+    "unidade": "40:12",
+    "campo": "portugues",
+    "antigo": "sete anos de fartura",
+    "novo": "sete invernos de fartura"
+  },
+  {
+    "decisao": "F74",
+    "unidade": "40:11",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "ክረምት: invernos, a estação das chuvas, que conta anos, como em 13:12 e 22:7 (F74)."
+  },
+  {
+    "decisao": "F74",
+    "unidade": "40:12",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "ክረምት: invernos, a estação das chuvas, que conta anos, como em 13:12 e 22:7 (F74)."
+  },
+  {
+    "decisao": "F75",
+    "unidade": "23:16",
+    "campo": "portugues",
+    "antigo": "e os seus anciãos",
+    "novo": "e os seus velhos"
+  },
+  {
+    "decisao": "F75",
+    "unidade": "23:16",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "አዕሩጊሆሙ: os seus velhos (Leslau ʾaraga, ʾaragāwi, pl. ʾaʿrug p.37/PDF89: old, old person, elder); distinto de ሊቃናት, anciãos, em 23:19 (F75)."
+  },
+  {
+    "decisao": "F75",
+    "unidade": "23:19",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "ሊቃናት: anciãos (Leslau liq, pl. liqānāt p.317/PDF369: chief, senior, old man, elder); distinto de አዕሩግ, velhos, em 23:16 (F75)."
+  },
+  {
+    "decisao": "F76",
+    "unidade": "42:11",
+    "campo": "portugues",
+    "antigo": "talvez adoeça",
+    "novo": "se acaso adoecer"
+  },
+  {
+    "decisao": "F76",
+    "unidade": "42:11",
+    "campo": "portugues",
+    "antigo": "talvez fique febril no caminho",
+    "novo": "se acaso ficar febril no caminho"
+  },
+  {
+    "decisao": "F76",
+    "unidade": "42:11",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "እመቦ ፡ ከመ: se acaso, como 14:22 e 44:3; o português tinha talvez (F76)."
+  },
+  {
+    "decisao": "F78",
+    "unidade": "41:26",
+    "campo": "portugues",
+    "antigo": "e ele afastará a ira",
+    "novo": "e [ele] remitirá a ira"
+  },
+  {
+    "decisao": "F78",
+    "unidade": "41:26",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "ወየኀድግ: e [ele] remitirá; literal deixará; ኀደገ com falta ou pena é remitir (F78)."
+  },
+  {
+    "decisao": "F80",
+    "unidade": "1:4",
+    "campo": "portugues",
+    "antigo": "relatou-lhe a divisão",
+    "novo": "contou-lhe a divisão"
+  },
+  {
+    "decisao": "F80",
+    "unidade": "4:18",
+    "campo": "portugues",
+    "antigo": "E relatou a semana",
+    "novo": "E contou a semana"
+  },
+  {
+    "decisao": "F80",
+    "unidade": "4:18",
+    "campo": "portugues",
+    "antigo": "e relatou os sábados",
+    "novo": "e contou os sábados"
+  },
+  {
+    "decisao": "F80",
+    "unidade": "4:24",
+    "campo": "portugues",
+    "antigo": "para relatar toda a obra",
+    "novo": "para contar toda a obra"
+  },
+  {
+    "decisao": "F80",
+    "unidade": "39:18",
+    "campo": "portugues",
+    "antigo": "como Yosef lhe dissera",
+    "novo": "como Yosef lhe contara"
+  },
+  {
+    "decisao": "F80",
+    "unidade": "40:12",
+    "campo": "portugues",
+    "antigo": "como Yosef dissera",
+    "novo": "como Yosef contara"
+  },
+  {
+    "decisao": "F80",
+    "unidade": "40:12",
+    "campo": "portugues",
+    "antigo": "como lhe dissera",
+    "novo": "como lhe contara"
+  },
+  {
+    "decisao": "F80",
+    "unidade": "41:16",
+    "campo": "portugues",
+    "antigo": "E disseram a Yehuda",
+    "novo": "E contaram a Yehuda"
+  },
+  {
+    "decisao": "F80",
+    "unidade": "1:5",
+    "campo": "portugues",
+    "antigo": "que eu te disser",
+    "novo": "que eu te contar"
+  },
+  {
+    "decisao": "F80",
+    "unidade": "26:3",
+    "campo": "portugues",
+    "antigo": "enquanto Yeshaq falava a Esaw",
+    "novo": "enquanto Yeshaq contava a Esaw"
+  },
+  {
+    "decisao": "F80",
+    "unidade": "31:1",
+    "campo": "portugues",
+    "antigo": "Yaaqob falou a todas as pessoas",
+    "novo": "Yaaqob contou a todas as pessoas"
+  },
+  {
+    "decisao": "F80",
+    "unidade": "31:15",
+    "campo": "portugues",
+    "antigo": "a palavra de Egziabher dirão com justiça",
+    "novo": "a palavra de Egziabher contarão com justiça"
+  },
+  {
+    "decisao": "F80",
+    "unidade": "31:15",
+    "campo": "portugues",
+    "antigo": "E dirão os meus caminhos",
+    "novo": "E contarão os meus caminhos"
+  },
+  {
+    "decisao": "F80",
+    "unidade": "35:5",
+    "campo": "portugues",
+    "antigo": "Dize-me, mãe",
+    "novo": "Conta-me, mãe"
+  },
+  {
+    "decisao": "F80",
+    "unidade": "35:6",
+    "campo": "portugues",
+    "antigo": "digo-te a verdade",
+    "novo": "conto-te a verdade"
+  },
+  {
+    "decisao": "F80",
+    "unidade": "36:3",
+    "campo": "portugues",
+    "antigo": "tudo quanto Egziabher disse que faria",
+    "novo": "tudo quanto Egziabher lhe contou que faria"
+  },
+  {
+    "decisao": "F80",
+    "unidade": "30:21",
+    "campo": "portugues",
+    "antigo": "que digas aos filhos",
+    "novo": "que contes aos filhos"
+  },
+  {
+    "decisao": "F80",
+    "unidade": "49:22",
+    "campo": "portugues",
+    "antigo": "que lhes digas o seu ano",
+    "novo": "que lhes contes o seu ano"
+  },
+  {
+    "decisao": "F80",
+    "unidade": "36:3",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "ነገሮ: lhe contou; o sufixo -o é objeto, que o português tinha deixado cair (F80)."
+  },
+  {
+    "decisao": "B",
+    "unidade": "26:28",
+    "campo": "portugues",
+    "antigo": "Abençoado será,",
+    "novo": "Abençoado seja,"
+  },
+  {
+    "decisao": "B",
+    "unidade": "26:28",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "ይኩን: seja, jussivo; o português tinha será (AGENTS, passo 5)."
+  },
+  {
+    "decisao": "B",
+    "unidade": "26:33",
+    "campo": "portugues",
+    "antigo": "será a tua morada",
+    "novo": "seja a tua morada"
+  },
+  {
+    "decisao": "B",
+    "unidade": "26:33",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "ይኩን: seja, jussivo; o português tinha será (AGENTS, passo 5)."
+  },
+  {
+    "decisao": "B",
+    "unidade": "37:12",
+    "campo": "portugues",
+    "antigo": "o forçavam a ir à frente, conduzindo-os a Yaaqob",
+    "novo": "o forçavam a que fosse à frente [e] os conduzisse a Yaaqob"
+  },
+  {
+    "decisao": "B",
+    "unidade": "37:12",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "ከመ ፡ ይሖር ፡ ቅድመ ፡ ይምርሖሙ: dois subjuntivos sem conjunção, que fosse à frente [e] os conduzisse; o português tinha infinitivo e gerúndio."
+  },
+  {
+    "decisao": "B",
+    "unidade": "43:9",
+    "campo": "portugues",
+    "antigo": "e com que nos defenderemos?",
+    "novo": "e [com] que nos defenderemos?"
+  },
+  {
+    "decisao": "B",
+    "unidade": "43:11",
+    "campo": "portugues",
+    "antigo": "a mãe do teu servo, nosso pai;",
+    "novo": "a mãe do teu servo, nosso pai, de nós;"
+  },
+  {
+    "decisao": "B",
+    "unidade": "43:13",
+    "campo": "portugues",
+    "antigo": "da mão do teu servo, nosso pai;",
+    "novo": "da mão do teu servo, nosso pai, de nós;"
+  },
+  {
+    "decisao": "B",
+    "unidade": "43:11",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "ለአቡነ ፡ ለነ: nosso pai, de nós; o dativo ለነ repete o possessivo e fica no português."
+  },
+  {
+    "decisao": "B",
+    "unidade": "43:13",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "ለአቡነ ፡ ለነ: nosso pai, de nós; o dativo ለነ repete o possessivo e fica no português."
+  },
+  {
+    "decisao": "glossário",
+    "unidade": "40:4",
+    "campo": "portugues",
+    "antigo": "diante da face da fome",
+    "novo": "por causa da fome"
+  },
+  {
+    "decisao": "glossário",
+    "unidade": "40:4",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "እምቅድመ ፡ ገጸ ፡ ዐባር: por causa da fome, como 42:17 e 45:8 e o glossário; literal de diante da face da fome."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "5:19",
+    "campo": "portugues",
+    "antigo": "como foi ordenado a respeito dele",
+    "novo": "como foi mandado a respeito dele"
+  },
+  {
+    "decisao": "F79",
+    "unidade": "30:21",
+    "campo": "portugues",
+    "antigo": "e te ordenei que",
+    "novo": "e te mandei que"
+  },
+  {
+    "decisao": "F79",
+    "unidade": "5:19",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "እዙዝ: mandado (አዘዘ), e ዘሥሩዕ: o que foi ordenado (ሠርዐ); duas raízes, duas palavras (F79)."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "1:9",
+    "campo": "portugues",
+    "antigo": "pois esquecerão todos os meus mandamentos, tudo o que eu lhes ordeno, e andarão atrás das nações, atrás de sua impureza e atrás de sua desonra, e servirão a seus deuses, e lhes serão tropeço, e para aflição, e para sofrimento, e para armadilha.",
+    "novo": "pois esquecerão todos os meus mandamentos, tudo o que eu lhes mando, e andarão atrás das nações, atrás de sua impureza e atrás de sua desonra, e servirão a seus deuses, e lhes serão tropeço, e para aflição, e para sofrimento, e para armadilha."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "2:25",
+    "campo": "portugues",
+    "antigo": "Criou o céu, a terra e tudo o que foi criado em seis dias. E Egziabher deu um dia de festa santo a toda a sua obra. Por isso ordenou a respeito dele: todo aquele que nele fizer qualquer obra morra; e também aquele que o tornar impuro certamente morra.",
+    "novo": "Criou o céu, a terra e tudo o que foi criado em seis dias. E Egziabher deu um dia de festa santo a toda a sua obra. Por isso mandou a respeito dele: todo aquele que nele fizer qualquer obra morra; e também aquele que o tornar impuro certamente morra."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "2:26",
+    "campo": "portugues",
+    "antigo": "E tu, ordena aos filhos de Esrael que guardem este dia e o santifiquem; e que nele não façam qualquer obra e que não o tornem impuro, pois ele [é] santo dentre todos os dias.",
+    "novo": "E tu, manda aos filhos de Esrael que guardem este dia e o santifiquem; e que nele não façam qualquer obra e que não o tornem impuro, pois ele [é] santo dentre todos os dias."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "3:17",
+    "campo": "portugues",
+    "antigo": "E terminado o fim dos sete anos que completou ali, sete anos exatos, no segundo mês, no décimo sétimo [dia], veio a serpente da terra e se aproximou da mulher. A serpente da terra disse à mulher: “De todo fruto das árvores que [há] no jardim Egziabher vos ordenou, dizendo: ‘Não comais dele’?”",
+    "novo": "E terminado o fim dos sete anos que completou ali, sete anos exatos, no segundo mês, no décimo sétimo [dia], veio a serpente da terra e se aproximou da mulher. A serpente da terra disse à mulher: “De todo fruto das árvores que [há] no jardim Egziabher vos mandou, dizendo: ‘Não comais dele’?”"
+  },
+  {
+    "decisao": "F79",
+    "unidade": "3:25",
+    "campo": "portugues",
+    "antigo": "E também a Adam disse: “Porque ouviste tua mulher e comeste daquela árvore da qual te ordenei que não comesses, amaldiçoada seja a terra por tua causa. Espinhos e abrolhos [ela] brotará para ti. E come teu pão com o suor de teu rosto, até voltares à terra da qual te levantaste[?], pois tu [és] terra e à terra voltarás”.",
+    "novo": "E também a Adam disse: “Porque ouviste tua mulher e comeste daquela árvore da qual te mandei que não comesses, amaldiçoada seja a terra por tua causa. Espinhos e abrolhos [ela] brotará para ti. E come teu pão com o suor de teu rosto, até voltares à terra da qual te levantaste[?], pois tu [és] terra e à terra voltarás”."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "3:31",
+    "campo": "portugues",
+    "antigo": "Por isso foi ordenado nas tábuas sobre todos os que conhecem a regra da lei que cubram sua vergonha e não se descubram como as nações se descobrem.",
+    "novo": "Por isso foi mandado nas tábuas sobre todos os que conhecem a regra da lei que cubram sua vergonha e não se descubram como as nações se descobrem."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "5:21",
+    "campo": "portugues",
+    "antigo": "E ordenou a Noh que fizesse para si uma arca, para salvá-lo[?] da água do dilúvio.",
+    "novo": "E mandou a Noh que fizesse para si uma arca, para salvá-lo[?] da água do dilúvio."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "5:22",
+    "campo": "portugues",
+    "antigo": "E Noh fez a arca em tudo como ele lhe ordenou, nos dois jubileus de anos[?], na quinta semana, no seu quinto ano.",
+    "novo": "E Noh fez a arca em tudo como ele lhe mandou, nos dois jubileus de anos[?], na quinta semana, no seu quinto ano."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "6:13",
+    "campo": "portugues",
+    "antigo": "E tu, ordena aos filhos de Esrael que não comam nenhum sangue, para que o seu nome e a sua semente estejam diante de Egziabher, nosso Amlak, todos os dias.",
+    "novo": "E tu, manda aos filhos de Esrael que não comam nenhum sangue, para que o seu nome e a sua semente estejam diante de Egziabher, nosso Amlak, todos os dias."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "6:20",
+    "campo": "portugues",
+    "antigo": "E tu também, ordena aos filhos de Esrael que guardem esta festa em todas as suas linhagens, como mandamento para eles: um dia no ano, neste mês, celebrem nele a festa.",
+    "novo": "E tu também, manda aos filhos de Esrael que guardem esta festa em todas as suas linhagens, como mandamento para eles: um dia no ano, neste mês, celebrem nele a festa."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "6:32",
+    "campo": "portugues",
+    "antigo": "E tu também, ordena aos filhos de Esrael que guardem os anos neste número: trezentos e sessenta e quatro dias, e será um ano completo. E não corromperá seu tempo, de seus dias e de suas festas; pois tudo chegará conforme o testemunho deles, e não farão cessar um dia[?] nem corromperão uma festa.",
+    "novo": "E tu também, manda aos filhos de Esrael que guardem os anos neste número: trezentos e sessenta e quatro dias, e será um ano completo. E não corromperá seu tempo, de seus dias e de suas festas; pois tudo chegará conforme o testemunho deles, e não farão cessar um dia[?] nem corromperão uma festa."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "6:38",
+    "campo": "portugues",
+    "antigo": "Por isso eu te ordeno e te dou testemunho, para que lhes dês testemunho; pois depois da tua morte teus filhos corromperão, de modo que não farão o ano de trezentos e sessenta e quatro [dias] somente. Por isso errarão [quanto] ao início [do mês], e ao tempo, e ao sábado, e às festas, e comerão todo sangue com tudo o que [é] de carne.",
+    "novo": "Por isso eu te mando e te dou testemunho, para que lhes dês testemunho; pois depois da tua morte teus filhos corromperão, de modo que não farão o ano de trezentos e sessenta e quatro [dias] somente. Por isso errarão [quanto] ao início [do mês], e ao tempo, e ao sábado, e às festas, e comerão todo sangue com tudo o que [é] de carne."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "7:20",
+    "campo": "portugues",
+    "antigo": "E no vigésimo oitavo jubileu, Noh começou a ordenar aos filhos de seus filhos ordenações e mandamentos, todo o juízo que conhecia. E deu testemunho a seus filhos, para que praticassem a justiça, e para que cobrissem a vergonha da sua carne, e para que bendissessem aquele que os criou, e honrassem pai e mãe, e amassem cada um o seu companheiro e guardassem suas almas da fornicação e da impureza e de toda injustiça.",
+    "novo": "E no vigésimo oitavo jubileu, Noh começou a mandar aos filhos de seus filhos ordenações e mandamentos, todo o juízo que conhecia. E deu testemunho a seus filhos, para que praticassem a justiça, e para que cobrissem a vergonha da sua carne, e para que bendissessem aquele que os criou, e honrassem pai e mãe, e amassem cada um o seu companheiro e guardassem suas almas da fornicação e da impureza e de toda injustiça."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "7:31",
+    "campo": "portugues",
+    "antigo": "E não sejais [como] quem come com sangue. E sede firmes para que não se coma sangue diante de vós: cobri o sangue, pois assim me foi ordenado, dar testemunho a vós e a vossos filhos, com todo o que [é] de carne.",
+    "novo": "E não sejais [como] quem come com sangue. E sede firmes para que não se coma sangue diante de vós: cobri o sangue, pois assim me foi mandado, dar testemunho a vós e a vossos filhos, com todo o que [é] de carne."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "7:38",
+    "campo": "portugues",
+    "antigo": "Pois assim ordenou Henok, pai de vosso pai, a Matusala, seu filho, e Matusala a Lamek, seu filho; e Lamek me ordenou tudo o que os seus pais lhe ordenaram.",
+    "novo": "Pois assim mandou Henok, pai de vosso pai, a Matusala, seu filho, e Matusala a Lamek, seu filho; e Lamek me mandou tudo o que os seus pais lhe mandaram."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "7:39",
+    "campo": "portugues",
+    "antigo": "E também eu vos ordeno, meus filhos, como Henok ordenou a seu filho nos primeiros jubileus: enquanto ele estava vivo, em sua sétima linhagem, ordenou e deu testemunho a seus filhos e aos filhos de seus filhos até o dia de sua morte.",
+    "novo": "E também eu vos mando, meus filhos, como Henok mandou a seu filho nos primeiros jubileus: enquanto ele estava vivo, em sua sétima linhagem, mandou e deu testemunho a seus filhos e aos filhos de seus filhos até o dia de sua morte."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "11:24",
+    "campo": "portugues",
+    "antigo": "E fizeram assim sobre toda viga de arado, acima do chão; e semearam; e toda a terra fez como Abram lhes ordenou; e não temiam mais as aves.",
+    "novo": "E fizeram assim sobre toda viga de arado, acima do chão; e semearam; e toda a terra fez como Abram lhes mandou; e não temiam mais as aves."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "12:6",
+    "campo": "portugues",
+    "antigo": "E disse-lhe: Também eu sei, meu filho. Que farei ao povo que me ordenaram servir diante deles?",
+    "novo": "E disse-lhe: Também eu sei, meu filho. Que farei ao povo que me mandaram servir diante deles?"
+  },
+  {
+    "decisao": "F79",
+    "unidade": "15:28",
+    "campo": "portugues",
+    "antigo": "E tu também, ordena aos filhos de Esrael, e guardem o sinal desta aliança para as suas gerações, como ordenação eterna, e não serão extirpados da terra.",
+    "novo": "E tu também, manda aos filhos de Esrael, e guardem o sinal desta aliança para as suas gerações, como ordenação eterna, e não serão extirpados da terra."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "16:9",
+    "campo": "portugues",
+    "antigo": "E eis que foi ordenado e gravado sobre toda a sua descendência nas tábuas do céu que os remova e que os extirpe, e que faça o julgamento deles conforme o julgamento de Sadom, e que não lhe deixe nenhuma descendência humana sobre a terra no dia do juízo.",
+    "novo": "E eis que foi mandado e gravado sobre toda a sua descendência nas tábuas do céu que os remova e que os extirpe, e que faça o julgamento deles conforme o julgamento de Sadom, e que não lhe deixe nenhuma descendência humana sobre a terra no dia do juízo."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "16:16",
+    "campo": "portugues",
+    "antigo": "E voltamos no sétimo mês e achamos Sara grávida diante de nós; e a abençoamos e lhe anunciamos tudo o que foi ordenado para ele: que não morreria ainda até gerar seis filhos, e [os] veria antes de morrer; e em Yeshaq lhe seria chamado nome e descendência.",
+    "novo": "E voltamos no sétimo mês e achamos Sara grávida diante de nós; e a abençoamos e lhe anunciamos tudo o que foi mandado para ele: que não morreria ainda até gerar seis filhos, e [os] veria antes de morrer; e em Yeshaq lhe seria chamado nome e descendência."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "20:2",
+    "campo": "portugues",
+    "antigo": "E ordenou-lhes que guardassem o caminho de Egziabher, que praticassem a justiça e que cada um amasse o seu próximo, e que fossem assim em toda guerra, para irem contra cada um [que esteja] contra eles[?], e para fazer juízo e justiça sobre a terra;",
+    "novo": "E mandou-lhes que guardassem o caminho de Egziabher, que praticassem a justiça e que cada um amasse o seu próximo, e que fossem assim em toda guerra, para irem contra cada um [que esteja] contra eles[?], e para fazer juízo e justiça sobre a terra;"
+  },
+  {
+    "decisao": "F79",
+    "unidade": "20:3",
+    "campo": "portugues",
+    "antigo": "que circuncidassem os seus filhos segundo a aliança que [Egziabher] pactuou com eles, e que não se desviassem à direita nem à esquerda de todos os caminhos que Egziabher nos ordenou; e que nos guardássemos de toda fornicação e impureza, e que deixássemos do meio de nós toda impureza e fornicação.",
+    "novo": "que circuncidassem os seus filhos segundo a aliança que [Egziabher] pactuou com eles, e que não se desviassem à direita nem à esquerda de todos os caminhos que Egziabher nos mandou; e que nos guardássemos de toda fornicação e impureza, e que deixássemos do meio de nós toda impureza e fornicação."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "25:5",
+    "campo": "portugues",
+    "antigo": "Pois eu lembro, mãe, a palavra de Abreham, nosso pai, o que me ordenou: que não tomasse mulher de toda a descendência da casa de Kanaan; pois da descendência da casa do meu pai tomarei para mim mulher, e da minha linhagem.",
+    "novo": "Pois eu lembro, mãe, a palavra de Abreham, nosso pai, o que me mandou: que não tomasse mulher de toda a descendência da casa de Kanaan; pois da descendência da casa do meu pai tomarei para mim mulher, e da minha linhagem."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "25:5",
+    "campo": "nota_titulo",
+    "antigo": "O que me ordenou; parentela",
+    "novo": "O que me mandou; parentela"
+  },
+  {
+    "decisao": "F79",
+    "unidade": "25:8",
+    "campo": "portugues",
+    "antigo": "Com tudo o que me ordenou, estes vinte e dois anos o meu irmão disputa comigo e insiste, falando-me e dizendo: Toma, meu irmão, mulher, uma irmã das minhas duas mulheres. E eu também não quero fazer como ele fez.",
+    "novo": "Com tudo o que me mandou, estes vinte e dois anos o meu irmão disputa comigo e insiste, falando-me e dizendo: Toma, meu irmão, mulher, uma irmã das minhas duas mulheres. E eu também não quero fazer como ele fez."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "26:6",
+    "campo": "portugues",
+    "antigo": "E agora, pois, ouve, meu filho, a minha voz, o que eu te ordeno: vai ao teu rebanho e toma para mim dois cabritos bons, e eu os farei comida para o teu pai, como ele ama; e levarás ao teu pai, e ele comerá, para que te abençoe diante de Egziabher antes que morra, e sejas abençoado.",
+    "novo": "E agora, pois, ouve, meu filho, a minha voz, o que eu te mando: vai ao teu rebanho e toma para mim dois cabritos bons, e eu os farei comida para o teu pai, como ele ama; e levarás ao teu pai, e ele comerá, para que te abençoe diante de Egziabher antes que morra, e sejas abençoado."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "26:8",
+    "campo": "portugues",
+    "antigo": "E tu sabes que eu [sou] liso, e Esaw, meu irmão, peludo; e serei diante dos olhos dele como quem faz o mal, e farei obra que ele não me ordenou, e irar-se-á contra mim, e trarei sobre mim maldição e não bênção.",
+    "novo": "E tu sabes que eu [sou] liso, e Esaw, meu irmão, peludo; e serei diante dos olhos dele como quem faz o mal, e farei obra que ele não me mandou, e irar-se-á contra mim, e trarei sobre mim maldição e não bênção."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "26:27",
+    "campo": "portugues",
+    "antigo": "E Yeshaq, seu pai, disse-lhe: Quem [és] tu? E disse-lhe: Eu [sou] o teu primogênito, Esaw, teu filho; fiz como me ordenaste.",
+    "novo": "E Yeshaq, seu pai, disse-lhe: Quem [és] tu? E disse-lhe: Eu [sou] o teu primogênito, Esaw, teu filho; fiz como me mandaste."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "28:7",
+    "campo": "portugues",
+    "antigo": "E tu também, ordena aos filhos de Esrael, e não façam esta coisa: e não tomem nem deem a mais nova sem que ponham antes a mais velha, pois [é] muito mau.",
+    "novo": "E tu também, manda aos filhos de Esrael, e não façam esta coisa: e não tomem nem deem a mais nova sem que ponham antes a mais velha, pois [é] muito mau."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "30:11",
+    "campo": "portugues",
+    "antigo": "E tu também, Muse, ordena aos filhos de Esrael e testemunha contra eles que não deem das suas filhas às nações e que não tomem das filhas das nações, pois [isso] é desprezível diante de Egziabher.",
+    "novo": "E tu também, Muse, manda aos filhos de Esrael e testemunha contra eles que não deem das suas filhas às nações e que não tomem das filhas das nações, pois [isso] é desprezível diante de Egziabher."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "30:17",
+    "campo": "portugues",
+    "antigo": "Por isso te ordenei, dizendo: Testemunha este testemunho contra Esrael: vê como aconteceu a Saqimon e aos seus filhos, como foi entregue na mão dos dois filhos de Yaaqob, e mataram-nos com tormento; e foi-lhes justiça, e foi-lhes escrito para justiça.",
+    "novo": "Por isso te mandei, dizendo: Testemunha este testemunho contra Esrael: vê como aconteceu a Saqimon e aos seus filhos, como foi entregue na mão dos dois filhos de Yaaqob, e mataram-nos com tormento; e foi-lhes justiça, e foi-lhes escrito para justiça."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "33:13",
+    "campo": "portugues",
+    "antigo": "E tu também, Muse, ordena aos filhos de Esrael que guardem esta palavra, pois é julgamento de morte e é impureza; e não há perdão para fazer expiação pelo homem que fez isto, para sempre, senão fazê-lo morrer, e matá-lo, e apedrejá-lo com pedra, e extirpá-lo do meio do povo do nosso Amlak.",
+    "novo": "E tu também, Muse, manda aos filhos de Esrael que guardem esta palavra, pois é julgamento de morte e é impureza; e não há perdão para fazer expiação pelo homem que fez isto, para sempre, senão fazê-lo morrer, e matá-lo, e apedrejá-lo com pedra, e extirpá-lo do meio do povo do nosso Amlak."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "35:2",
+    "campo": "portugues",
+    "antigo": "E Yaaqob disse: Eu farei tudo como me ordenaste, pois esta coisa [é] honra e grandeza para mim, e justiça para mim diante de Egziabher, que eu os honre.",
+    "novo": "E Yaaqob disse: Eu farei tudo como me mandaste, pois esta coisa [é] honra e grandeza para mim, e justiça para mim diante de Egziabher, que eu os honre."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "35:4",
+    "campo": "portugues",
+    "antigo": "E como não farei a coisa que me ordenaste, que eu honre o meu pai e o meu irmão?",
+    "novo": "E como não farei a coisa que me mandaste, que eu honre o meu pai e o meu irmão?"
+  },
+  {
+    "decisao": "F79",
+    "unidade": "36:3",
+    "campo": "portugues",
+    "antigo": "E isto vos ordeno, meus filhos: que pratiqueis justiça e retidão sobre a terra, para que Egziabher traga sobre vós tudo quanto Egziabher lhe contou que faria a Abreham e à sua descendência.",
+    "novo": "E isto vos mando, meus filhos: que pratiqueis justiça e retidão sobre a terra, para que Egziabher traga sobre vós tudo quanto Egziabher lhe contou que faria a Abreham e à sua descendência."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "41:26",
+    "campo": "portugues",
+    "antigo": "E tu também, ordena aos filhos de Esrael que não haja impureza no meio deles, pois todo aquele que se deita com a sua nora e com a sua sogra fez impureza; no fogo queimem o homem que se deitou com ela, e a mulher também, e [ele] remitirá a ira e o flagelo de Esrael.",
+    "novo": "E tu também, manda aos filhos de Esrael que não haja impureza no meio deles, pois todo aquele que se deita com a sua nora e com a sua sogra fez impureza; no fogo queimem o homem que se deitou com ela, e a mulher também, e [ele] remitirá a ira e o flagelo de Esrael."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "41:28",
+    "campo": "portugues",
+    "antigo": "Pois andou na simplicidade dos seus olhos e buscou julgamento, pois, pela lei de Abreham que ordenou aos seus filhos, Yehuda quis queimá-la no fogo.",
+    "novo": "Pois andou na simplicidade dos seus olhos e buscou julgamento, pois, pela lei de Abreham que mandou aos seus filhos, Yehuda quis queimá-la no fogo."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "42:8",
+    "campo": "portugues",
+    "antigo": "E ordenou-lhes que trouxessem o irmão deles, o menor, pois lhe tinham contado que o pai deles estava vivo, e o irmão deles, o menor.",
+    "novo": "E mandou-lhes que trouxessem o irmão deles, o menor, pois lhe tinham contado que o pai deles estava vivo, e o irmão deles, o menor."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "46:5",
+    "campo": "portugues",
+    "antigo": "E ordenou aos filhos de Esrael, antes de morrer, que levassem os ossos dele nos dias em que saíssem da terra do Gebts.",
+    "novo": "E mandou aos filhos de Esrael, antes de morrer, que levassem os ossos dele nos dias em que saíssem da terra do Gebts."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "47:2",
+    "campo": "portugues",
+    "antigo": "E o rei do Gebts, Faron, ordenou um mandamento acerca deles: que lançassem os seus filhos, todo macho que nascesse, no rio.",
+    "novo": "E o rei do Gebts, Faron, mandou um mandamento acerca deles: que lançassem os seus filhos, todo macho que nascesse, no rio."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "47:2",
+    "campo": "nota_titulo",
+    "antigo": "Ordenou um mandamento; macho",
+    "novo": "Mandou um mandamento; macho"
+  },
+  {
+    "decisao": "F79",
+    "unidade": "49:1",
+    "campo": "portugues",
+    "antigo": "Lembra-te do mandamento que Egziabher te ordenou acerca da Fasika: que [a] faças no seu tempo, no décimo quarto [dia] do primeiro mês; que o abatas antes que anoiteça, e que o comam de noite, na tarde do décimo quinto, desde a hora do pôr do sol.",
+    "novo": "Lembra-te do mandamento que Egziabher te mandou acerca da Fasika: que [a] faças no seu tempo, no décimo quarto [dia] do primeiro mês; que o abatas antes que anoiteça, e que o comam de noite, na tarde do décimo quinto, desde a hora do pôr do sol."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "49:4",
+    "campo": "portugues",
+    "antigo": "E as forças de Egziabher fizeram tudo quanto Egziabher lhes ordenou, e passaram adiante de todos os filhos de Esrael; e não veio sobre eles flagelo para destruir dentre eles alma alguma, do gado até o homem e até o cão.",
+    "novo": "E as forças de Egziabher fizeram tudo quanto Egziabher lhes mandou, e passaram adiante de todos os filhos de Esrael; e não veio sobre eles flagelo para destruir dentre eles alma alguma, do gado até o homem e até o cão."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "49:11",
+    "campo": "portugues",
+    "antigo": "Isto é o que Egziabher te ordenou: que a faças entre as tardes.",
+    "novo": "Isto é o que Egziabher te mandou: que a faças entre as tardes."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "49:14",
+    "campo": "portugues",
+    "antigo": "Por isso Egziabher ordenou aos filhos de Esrael que façam a Paska no dia do seu tempo; e não convém que se quebre dela osso algum, porque é dia de festa e é dia ordenado, e não há passagem[?] dele de um dia de [seu] dia, nem de mês [para] mês; porque no dia da sua festa seja feita.",
+    "novo": "Por isso Egziabher mandou aos filhos de Esrael que façam a Paska no dia do seu tempo; e não convém que se quebre dela osso algum, porque é dia de festa e é dia mandado, e não há passagem[?] dele de um dia de [seu] dia, nem de mês [para] mês; porque no dia da sua festa seja feita."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "49:14",
+    "campo": "nota_titulo",
+    "antigo": "Dia ordenado; passagem; porque",
+    "novo": "Dia mandado; passagem; porque"
+  },
+  {
+    "decisao": "F79",
+    "unidade": "49:15",
+    "campo": "portugues",
+    "antigo": "E tu também, ordena aos filhos de Esrael que façam a Paska nos seus dias, em todo ano, uma vez por ano, no dia do seu tempo; e virá memória agradável diante de Egziabher, e não lhes virá flagelo para matar e para ferir naquele ano em que fizerem a Paska no seu tempo, em tudo como foi ordenado.",
+    "novo": "E tu também, manda aos filhos de Esrael que façam a Paska nos seus dias, em todo ano, uma vez por ano, no dia do seu tempo; e virá memória agradável diante de Egziabher, e não lhes virá flagelo para matar e para ferir naquele ano em que fizerem a Paska no seu tempo, em tudo como foi mandado."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "49:22",
+    "campo": "portugues",
+    "antigo": "E tu também, Muse, ordena aos filhos de Esrael que guardem a ordenança da Paska como te foi ordenado, que lhes contes o seu ano, ano após ano, e o seu dia dentre os dias[?]; e a festa dos ázimos, que comam ázimos sete dias, que façam a sua festa, que tragam a sua oferta dia após dia, nesses sete dias de alegria, diante de Egziabher, sobre o altar do vosso Amlak.",
+    "novo": "E tu também, Muse, manda aos filhos de Esrael que guardem a ordenança da Paska como te foi mandado, que lhes contes o seu ano, ano após ano, e o seu dia dentre os dias[?]; e a festa dos ázimos, que comam ázimos sete dias, que façam a sua festa, que tragam a sua oferta dia após dia, nesses sete dias de alegria, diante de Egziabher, sobre o altar do vosso Amlak."
+  },
+  {
+    "decisao": "F79",
+    "unidade": "50:11",
+    "campo": "portugues",
+    "antigo": "Só este trabalho seja feito nos dias de sábados, na casa do santuário de Egziabher, vosso Amlak, para que façam expiação por Esrael com oferenda, continuamente, dia após dia, para memória que seja aceita diante de Egziabher; e ele os receba para sempre, dia após dia, como te foi ordenado.",
+    "novo": "Só este trabalho seja feito nos dias de sábados, na casa do santuário de Egziabher, vosso Amlak, para que façam expiação por Esrael com oferenda, continuamente, dia após dia, para memória que seja aceita diante de Egziabher; e ele os receba para sempre, dia após dia, como te foi mandado."
+  },
+  {
+    "decisao": "F68",
+    "unidade": "42:10",
+    "campo": "nota",
+    "antigo": " -ኬ de አምከንክሙኒኬ e de ላዕሌየኬ: pois, como no resto do livro (F68); o português tinha então.",
+    "novo": ""
+  },
+  {
+    "decisao": "F68",
+    "unidade": "42:10",
+    "campo": "nota",
+    "antigo": "-ኬ: então, partícula",
+    "novo": "-ኬ: pois (F68), partícula"
+  },
+  {
+    "decisao": "F69",
+    "unidade": "1:1",
+    "campo": "nota",
+    "antigo": "dia dezesseis.",
+    "novo": "décimo sexto [dia] (F69)."
+  },
+  {
+    "decisao": "F69",
+    "unidade": "3:17",
+    "campo": "nota",
+    "antigo": "Dez e sete mantém o numeral composto;",
+    "novo": "Décimo sétimo [dia]: o ordinal ዐሡሩ ፡ ወሰቡዑ, dez e sete ao pé da letra, na forma portuguesa (F69);"
+  },
+  {
+    "decisao": "F69",
+    "unidade": "5:23",
+    "campo": "nota",
+    "antigo": "Números dez e seis, dez e sete, literais.",
+    "novo": "Décimo sexto e décimo sétimo [dia], literal dez e seis, dez e sete, na forma portuguesa (F69)."
+  },
+  {
+    "decisao": "F69",
+    "unidade": "5:26",
+    "campo": "nota",
+    "antigo": "ዐሠርተ ፡ ወኃምስተ, dez e cinco, literal.",
+    "novo": "ዐሠርተ ፡ ወኃምስተ, quinze, literal dez e cinco (F69)."
+  },
+  {
+    "decisao": "F69",
+    "unidade": "5:31",
+    "campo": "nota",
+    "antigo": "o impresso tem dez e sete e foi seguido",
+    "novo": "o impresso tem dez e sete, décimo sétimo (F69), e foi seguido"
+  },
+  {
+    "decisao": "F69",
+    "unidade": "6:29",
+    "campo": "nota",
+    "antigo": "ዓሥሩ ፡ ወሠላስ, dez e três, literal.",
+    "novo": "ዓሥሩ ፡ ወሠላስ, treze, literal dez e três (F69)."
+  },
+  {
+    "decisao": "F69",
+    "unidade": "10:21",
+    "campo": "nota",
+    "antigo": "Palavra pulada: dez e três estádios.",
+    "novo": "Palavra pulada: treze estádios, literal dez e três (F69)."
+  },
+  {
+    "decisao": "F69",
+    "unidade": "32:4",
+    "campo": "nota",
+    "antigo": "ዐሡሩ: dia quinze, forma do impresso.",
+    "novo": "ዐሡሩ: décimo quinto [dia] (F69), forma do impresso."
+  },
+  {
+    "decisao": "F69",
+    "unidade": "32:4",
+    "campo": "nota",
+    "antigo": "no dia quinze.",
+    "novo": "no décimo quinto [dia]."
+  },
+  {
+    "decisao": "F69",
+    "unidade": "32:33",
+    "campo": "nota",
+    "antigo": "ዐሡሩ ፡ ወአሚሩ: onze, literal o décimo e o primeiro [dia]",
+    "novo": "ዐሡሩ ፡ ወአሚሩ: décimo primeiro [dia], literal o décimo e o primeiro (F69)"
+  },
+  {
+    "decisao": "F75",
+    "unidade": "23:16",
+    "campo": "nota",
+    "antigo": "os seus pais e os seus anciãos",
+    "novo": "os seus pais e os seus velhos"
+  },
+  {
+    "decisao": "F76",
+    "unidade": "42:11",
+    "campo": "nota",
+    "antigo": "ደወየ: adoeça",
+    "novo": "ደወየ: adoecer"
+  },
+  {
+    "decisao": "F76",
+    "unidade": "42:11",
+    "campo": "nota",
+    "antigo": "ፈፀነ: fique febril",
+    "novo": "ፈፀነ: ficar febril"
+  },
+  {
+    "decisao": "F78",
+    "unidade": "41:26",
+    "campo": "nota",
+    "antigo": "e ele afastará a ira e o flagelo",
+    "novo": "e [ele] remitirá a ira e o flagelo"
+  },
+  {
+    "decisao": "F80",
+    "unidade": "36:3",
+    "campo": "portugues",
+    "antigo": "tudo quanto Egziabher lhe contou que faria",
+    "novo": "tudo quanto Egziabher contou que faria"
+  },
+  {
+    "decisao": "F80",
+    "unidade": "36:3",
+    "campo": "nota",
+    "antigo": " ነገሮ: lhe contou; o sufixo -o é objeto, que o português tinha deixado cair (F80).",
+    "novo": ""
+  },
+  {
+    "decisao": "F80",
+    "unidade": "36:3",
+    "campo": "nota",
+    "antigo": "ነገሮ: disse, com sufixo",
+    "novo": "ነገሮ: contou (F80), com sufixo"
+  },
+  {
+    "decisao": "F80",
+    "unidade": "49:22",
+    "campo": "nota",
+    "antigo": "ትንግሮሙ: que lhes digas",
+    "novo": "ትንግሮሙ: que lhes contes (F80)"
+  },
+  {
+    "decisao": "F79",
+    "unidade": "6:20",
+    "campo": "nota",
+    "antigo": "(ordena ... que guardem)",
+    "novo": "(manda ... que guardem)"
+  },
+  {
+    "decisao": "F79",
+    "unidade": "6:32",
+    "campo": "nota",
+    "antigo": "(ordena ... que guardem)",
+    "novo": "(manda ... que guardem)"
+  },
+  {
+    "decisao": "F79",
+    "unidade": "6:38",
+    "campo": "nota",
+    "antigo": "ordenar, dar testemunho, repetido",
+    "novo": "mandar, dar testemunho, repetido"
+  },
+  {
+    "decisao": "F79",
+    "unidade": "25:5",
+    "campo": "nota",
+    "antigo": "o que me ordenou, literal",
+    "novo": "o que me mandou, literal"
+  },
+  {
+    "decisao": "F79",
+    "unidade": "49:14",
+    "campo": "nota",
+    "antigo": "እዙዝ: ordenado (Leslau",
+    "novo": "እዙዝ: mandado (Leslau"
+  },
+  {
+    "decisao": "F79",
+    "unidade": "49:15",
+    "campo": "nota",
+    "antigo": "em tudo como foi ordenado",
+    "novo": "em tudo como foi mandado"
+  },
+  {
+    "decisao": "F79",
+    "unidade": "50:11",
+    "campo": "nota",
+    "antigo": "como te foi ordenado",
+    "novo": "como te foi mandado"
+  },
+  {
+    "decisao": "F82",
+    "unidade": "4:27",
+    "campo": "portugues",
+    "antigo": "no primeiro ano daquele ano[?]",
+    "novo": "no ano um daquele ano[?]"
+  },
+  {
+    "decisao": "F82",
+    "unidade": "4:27",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "አሐዱ: um, cardinal, como no ano um de 10:18 e 24:1; ቀዳሚ é primeiro (F82)."
+  },
+  {
+    "decisao": "F82",
+    "unidade": "8:10",
+    "campo": "portugues",
+    "antigo": "no primeiro ano da primeira semana",
+    "novo": "no primeiro ano da semana um"
+  },
+  {
+    "decisao": "F82",
+    "unidade": "8:10",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "አሐዱ: um, cardinal, como no ano um de 10:18 e 24:1; ቀዳሚ é primeiro (F82)."
+  },
+  {
+    "decisao": "F82",
+    "unidade": "13:8",
+    "campo": "portugues",
+    "antigo": "no primeiro ano da sétima semana",
+    "novo": "no ano um da sétima semana"
+  },
+  {
+    "decisao": "F82",
+    "unidade": "13:8",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "አሐዱ: um, cardinal, como no ano um de 10:18 e 24:1; ቀዳሚ é primeiro (F82)."
+  },
+  {
+    "decisao": "F82",
+    "unidade": "19:1",
+    "campo": "portugues",
+    "antigo": "E no primeiro ano da primeira semana",
+    "novo": "E no ano um da primeira semana"
+  },
+  {
+    "decisao": "F82",
+    "unidade": "19:1",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "አሐዱ: um, cardinal, como no ano um de 10:18 e 24:1; ቀዳሚ é primeiro (F82)."
+  },
+  {
+    "decisao": "F82",
+    "unidade": "32:33",
+    "campo": "portugues",
+    "antigo": "no primeiro ano da sexta semana",
+    "novo": "no ano um da sexta semana"
+  },
+  {
+    "decisao": "F82",
+    "unidade": "32:33",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "አሐዱ: um, cardinal, como no ano um de 10:18 e 24:1; ቀዳሚ é primeiro (F82)."
+  },
+  {
+    "decisao": "F70",
+    "unidade": "1:12",
+    "campo": "portugues",
+    "antigo": "para que eu lhes dê",
+    "novo": "para que lhes dê"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "1:15",
+    "campo": "portugues",
+    "antigo": "para que eu me encontre",
+    "novo": "para que me encontre"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "2:19",
+    "campo": "portugues",
+    "antigo": "E eu o santificarei",
+    "novo": "E o santificarei"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "2:19",
+    "campo": "portugues",
+    "antigo": "e eles serão para mim",
+    "novo": "e serão para mim"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "3:7",
+    "campo": "portugues",
+    "antigo": "por isso ele deixa",
+    "novo": "por isso deixa"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "3:7",
+    "campo": "portugues",
+    "antigo": "e eles se tornam",
+    "novo": "e se tornam"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "3:12",
+    "campo": "portugues",
+    "antigo": "tendo ela completado",
+    "novo": "tendo [ela] completado"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "3:18",
+    "campo": "portugues",
+    "antigo": "E ela lhe disse",
+    "novo": "E [ela] lhe disse"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "4:1",
+    "campo": "portugues",
+    "antigo": "jubileu ela deu à luz",
+    "novo": "jubileu deu à luz"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "4:7",
+    "campo": "portugues",
+    "antigo": "E ele conheceu",
+    "novo": "E conheceu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "4:7",
+    "campo": "portugues",
+    "antigo": "e ela lhe deu à luz",
+    "novo": "e lhe deu à luz"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "4:9",
+    "campo": "portugues",
+    "antigo": "e ela lhe deu à luz",
+    "novo": "e lhe deu à luz"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "4:10",
+    "campo": "portugues",
+    "antigo": "e ela deu à luz",
+    "novo": "e deu à luz"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "4:11",
+    "campo": "portugues",
+    "antigo": "dela, ela lhe deu",
+    "novo": "dela, lhe deu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "4:13",
+    "campo": "portugues",
+    "antigo": "E ela lhe deu à luz",
+    "novo": "E lhe deu à luz"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "4:13",
+    "campo": "portugues",
+    "antigo": "e ele chamou seu nome",
+    "novo": "e [ele] chamou seu nome"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "4:14",
+    "campo": "portugues",
+    "antigo": "E ela lhe deu",
+    "novo": "E lhe deu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "4:15",
+    "campo": "portugues",
+    "antigo": "E ela lhe deu",
+    "novo": "E lhe deu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "4:20",
+    "campo": "portugues",
+    "antigo": "ela lhe deu à luz",
+    "novo": "lhe deu à luz"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "4:23",
+    "campo": "portugues",
+    "antigo": "e nós o levamos",
+    "novo": "e o levamos"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "4:28",
+    "campo": "portugues",
+    "antigo": "ela lhe deu à luz",
+    "novo": "lhe deu à luz"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "4:33",
+    "campo": "portugues",
+    "antigo": "dela, ela lhe deu",
+    "novo": "dela, lhe deu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "5:4",
+    "campo": "portugues",
+    "antigo": "que ele criara",
+    "novo": "que criara"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "5:6",
+    "campo": "portugues",
+    "antigo": "que ele enviara",
+    "novo": "que enviara"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "5:6",
+    "campo": "portugues",
+    "antigo": "ele os extirparia",
+    "novo": "os extirparia"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "5:11",
+    "campo": "portugues",
+    "antigo": "que ele não julgasse",
+    "novo": "que [ele] não julgasse"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "5:15",
+    "campo": "portugues",
+    "antigo": "ele o julgará",
+    "novo": "o julgará"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "5:16",
+    "campo": "portugues",
+    "antigo": "terra, ele não faria",
+    "novo": "terra, não faria"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "5:32",
+    "campo": "portugues",
+    "antigo": "dele, ele abriu",
+    "novo": "dele, abriu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "6:8",
+    "campo": "portugues",
+    "antigo": "ele fez Adam",
+    "novo": "fez Adam"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "6:19",
+    "campo": "portugues",
+    "antigo": "até que eu os renovei",
+    "novo": "até que os renovei"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "6:25",
+    "campo": "portugues",
+    "antigo": "e ele abriu e viu",
+    "novo": "e [ele] abriu e viu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "6:28",
+    "campo": "portugues",
+    "antigo": "Por isso ele os ordenou",
+    "novo": "Por isso os ordenou"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "7:27",
+    "campo": "portugues",
+    "antigo": "depois que eu morrer",
+    "novo": "depois que [eu] morrer"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "8:1",
+    "campo": "portugues",
+    "antigo": "E ela lhe deu à luz",
+    "novo": "E lhe deu à luz"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "8:1",
+    "campo": "portugues",
+    "antigo": "e ele chamou o nome dele",
+    "novo": "e [ele] chamou o nome dele"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "8:2",
+    "campo": "portugues",
+    "antigo": "E ele foi buscar",
+    "novo": "E foi buscar"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "8:7",
+    "campo": "portugues",
+    "antigo": "ela lhe deu à luz",
+    "novo": "deu-lhe à luz"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "8:7",
+    "campo": "portugues",
+    "antigo": "e ele chamou o nome dele",
+    "novo": "e [ele] chamou o nome dele"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "8:8",
+    "campo": "portugues",
+    "antigo": "ano, ela lhe deu",
+    "novo": "ano, lhe deu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "8:8",
+    "campo": "portugues",
+    "antigo": "e ele chamou o nome dele Falek",
+    "novo": "e [ele] chamou o nome dele Falek"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "8:11",
+    "campo": "portugues",
+    "antigo": "E ele chamou seus filhos",
+    "novo": "E chamou seus filhos"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "8:11",
+    "campo": "portugues",
+    "antigo": "e eles se aproximaram",
+    "novo": "e se aproximaram"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "9:14",
+    "campo": "portugues",
+    "antigo": "E ele [os] fez jurar",
+    "novo": "E [os] fez jurar"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "10:3",
+    "campo": "portugues",
+    "antigo": "E ele orou",
+    "novo": "E orou"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "10:10",
+    "campo": "portugues",
+    "antigo": "que eles não andariam",
+    "novo": "que não andariam"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "10:18",
+    "campo": "portugues",
+    "antigo": "e ela lhe deu à luz",
+    "novo": "e lhe deu à luz"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "10:18",
+    "campo": "portugues",
+    "antigo": "e ele chamou o nome dele",
+    "novo": "e [ele] chamou o nome dele"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "10:23",
+    "campo": "portugues",
+    "antigo": "e nós descemos",
+    "novo": "e descemos"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "11:1",
+    "campo": "portugues",
+    "antigo": "e ela lhe deu à luz",
+    "novo": "e lhe deu à luz"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "11:1",
+    "campo": "portugues",
+    "antigo": "e ele chamou o nome dele",
+    "novo": "e [ele] chamou o nome dele"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "11:7",
+    "campo": "portugues",
+    "antigo": "E ele cresceu",
+    "novo": "E cresceu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "11:8",
+    "campo": "portugues",
+    "antigo": "E ela lhe deu à luz",
+    "novo": "E lhe deu à luz"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "11:8",
+    "campo": "portugues",
+    "antigo": "E ele cresceu",
+    "novo": "E cresceu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "11:10",
+    "campo": "portugues",
+    "antigo": "E ela lhe deu",
+    "novo": "E lhe deu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "11:15",
+    "campo": "portugues",
+    "antigo": "semana ela lhe deu",
+    "novo": "semana lhe deu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "11:15",
+    "campo": "portugues",
+    "antigo": "e ele chamou o nome dele",
+    "novo": "e [ele] chamou o nome dele"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "11:15",
+    "campo": "portugues",
+    "antigo": "pois ele morreu",
+    "novo": "pois morreu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "11:19",
+    "campo": "portugues",
+    "antigo": "E eles se voltaram",
+    "novo": "E se voltaram"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "12:7",
+    "campo": "portugues",
+    "antigo": "E se eu lhes disser",
+    "novo": "E se lhes disser"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "12:8",
+    "campo": "portugues",
+    "antigo": "e eles se iraram",
+    "novo": "e se iraram"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "12:8",
+    "campo": "portugues",
+    "antigo": "e ele se calou",
+    "novo": "e se calou"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "12:9",
+    "campo": "portugues",
+    "antigo": "e ela foi para ele",
+    "novo": "e foi para ele"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "12:14",
+    "campo": "portugues",
+    "antigo": "e ele se queimou",
+    "novo": "e se queimou"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "12:23",
+    "campo": "portugues",
+    "antigo": "eu os abençoarei",
+    "novo": "os abençoarei"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "12:23",
+    "campo": "portugues",
+    "antigo": "eu os amaldiçoarei",
+    "novo": "os amaldiçoarei"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "12:25",
+    "campo": "portugues",
+    "antigo": "pois ela cessou",
+    "novo": "pois cessou"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "14:13",
+    "campo": "portugues",
+    "antigo": "e eles os sujeitarão",
+    "novo": "e os sujeitarão"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "14:22",
+    "campo": "portugues",
+    "antigo": "se acaso eu construir",
+    "novo": "se acaso construir"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "15:9",
+    "campo": "portugues",
+    "antigo": "para que eu seja para ti",
+    "novo": "para que [eu] seja para ti"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "15:16",
+    "campo": "portugues",
+    "antigo": "e ele será povo",
+    "novo": "e será povo"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "15:20",
+    "campo": "portugues",
+    "antigo": "também, eu te ouvi",
+    "novo": "também, te ouvi"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "16:2",
+    "campo": "portugues",
+    "antigo": "e ela temeu",
+    "novo": "e temeu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "16:13",
+    "campo": "portugues",
+    "antigo": "E ela concebeu",
+    "novo": "E concebeu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "16:24",
+    "campo": "portugues",
+    "antigo": "tudo isso ele oferecia",
+    "novo": "tudo isso oferecia"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "17:7",
+    "campo": "portugues",
+    "antigo": "moça, eu o farei",
+    "novo": "moça, o farei"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "17:9",
+    "campo": "portugues",
+    "antigo": "E ela foi e andava",
+    "novo": "E [ela] foi e andava"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "17:10",
+    "campo": "portugues",
+    "antigo": "Não veja eu a morte",
+    "novo": "Não veja [eu] a morte"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "17:12",
+    "campo": "portugues",
+    "antigo": "E ela abriu os seus olhos",
+    "novo": "E [ela] abriu os seus olhos"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "17:14",
+    "campo": "portugues",
+    "antigo": "E ela lhe deu à luz",
+    "novo": "E lhe deu à luz"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "17:14",
+    "campo": "portugues",
+    "antigo": "e ele chamou o seu nome",
+    "novo": "e [ele] chamou o seu nome"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "17:14",
+    "campo": "portugues",
+    "antigo": "pois ela disse",
+    "novo": "pois [ela] disse"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "17:16",
+    "campo": "portugues",
+    "antigo": "se ele faz esta palavra",
+    "novo": "se faz esta palavra"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "18:6",
+    "campo": "portugues",
+    "antigo": "E ele disse: Eis-me",
+    "novo": "E disse: Eis-me"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "18:6",
+    "campo": "portugues",
+    "antigo": "E ele lhe disse: Eis o fogo",
+    "novo": "E lhe disse: Eis o fogo"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "18:7",
+    "campo": "portugues",
+    "antigo": "E ele disse: Egziabher",
+    "novo": "E disse: Egziabher"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "19:2",
+    "campo": "portugues",
+    "antigo": "e ela morreu",
+    "novo": "e morreu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "19:3",
+    "campo": "portugues",
+    "antigo": "E nós o provávamos",
+    "novo": "E o provávamos"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "19:6",
+    "campo": "portugues",
+    "antigo": "E ele não [a] tomou",
+    "novo": "E não [a] tomou"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "19:12",
+    "campo": "portugues",
+    "antigo": "E ela lhe deu",
+    "novo": "E lhe deu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "19:19",
+    "campo": "portugues",
+    "antigo": "que tu amas",
+    "novo": "que amas"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "21:22",
+    "campo": "portugues",
+    "antigo": "e ele esconderá",
+    "novo": "e esconderá"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "21:24",
+    "campo": "portugues",
+    "antigo": "E ele te abençoará",
+    "novo": "E te abençoará"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "22:27",
+    "campo": "portugues",
+    "antigo": "[para que] eu a herde",
+    "novo": "[para que eu] a herde"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "22:27",
+    "campo": "portugues",
+    "antigo": "para que eu estabeleça",
+    "novo": "para que [eu] estabeleça"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "25:11",
+    "campo": "portugues",
+    "antigo": "E depois disto ela levantou",
+    "novo": "E depois disto [ela] levantou"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "25:13",
+    "campo": "portugues",
+    "antigo": "para que eu o abençoe",
+    "novo": "para que o abençoe"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "25:18",
+    "campo": "portugues",
+    "antigo": "E que eu veja",
+    "novo": "E que veja"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "26:2",
+    "campo": "portugues",
+    "antigo": "para que eu coma",
+    "novo": "para que coma"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "26:2",
+    "campo": "portugues",
+    "antigo": "antes que eu morra",
+    "novo": "antes que morra"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "26:5",
+    "campo": "portugues",
+    "antigo": "antes que eu morra",
+    "novo": "antes que morra"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "26:6",
+    "campo": "portugues",
+    "antigo": "e eu os farei",
+    "novo": "e os farei"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "26:6",
+    "campo": "portugues",
+    "antigo": "como ele ama",
+    "novo": "como ama"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "26:6",
+    "campo": "portugues",
+    "antigo": "e ele comerá",
+    "novo": "e comerá"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "26:8",
+    "campo": "portugues",
+    "antigo": "que ele não me mandou",
+    "novo": "que não me mandou"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "27:3",
+    "campo": "portugues",
+    "antigo": "e ele deixe",
+    "novo": "e deixe"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "27:3",
+    "campo": "portugues",
+    "antigo": "eu te receberei",
+    "novo": "te receberei"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "27:4",
+    "campo": "portugues",
+    "antigo": "se ele quiser",
+    "novo": "se quiser"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "27:4",
+    "campo": "portugues",
+    "antigo": "eu o matarei",
+    "novo": "o matarei"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "27:5",
+    "campo": "portugues",
+    "antigo": "E ela disse-lhe",
+    "novo": "E disse-lhe"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "27:5",
+    "campo": "portugues",
+    "antigo": "para que eu não fique",
+    "novo": "para que não fique"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "27:6",
+    "campo": "portugues",
+    "antigo": "e se eu o abandonar",
+    "novo": "e se o abandonar"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "27:6",
+    "campo": "portugues",
+    "antigo": "e se ele me enviar",
+    "novo": "e se me enviar"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "27:8",
+    "campo": "portugues",
+    "antigo": "mais eu viveria",
+    "novo": "mais viveria"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "27:12",
+    "campo": "portugues",
+    "antigo": "e ele foi à Maspetomya",
+    "novo": "e foi à Maspetomya"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "27:13",
+    "campo": "portugues",
+    "antigo": "e ela chorava",
+    "novo": "e chorava"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "27:24",
+    "campo": "portugues",
+    "antigo": "até que eu faça",
+    "novo": "até que faça"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "27:27",
+    "campo": "portugues",
+    "antigo": "e eu voltar à casa",
+    "novo": "e [eu] voltar à casa"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "27:27",
+    "campo": "portugues",
+    "antigo": "eu te darei o dízimo",
+    "novo": "te darei o dízimo"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "28:11",
+    "campo": "portugues",
+    "antigo": "e ela concebeu",
+    "novo": "e concebeu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "28:11",
+    "campo": "portugues",
+    "antigo": "e ele chamou o seu nome",
+    "novo": "e [ele] chamou o seu nome"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "28:13",
+    "campo": "portugues",
+    "antigo": "e ela concebeu",
+    "novo": "e concebeu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "28:13",
+    "campo": "portugues",
+    "antigo": "e ele chamou o seu nome",
+    "novo": "e [ele] chamou o seu nome"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "28:14",
+    "campo": "portugues",
+    "antigo": "e ela concebeu",
+    "novo": "e concebeu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "28:14",
+    "campo": "portugues",
+    "antigo": "e ele chamou o seu nome",
+    "novo": "e [ele] chamou o seu nome"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "28:15",
+    "campo": "portugues",
+    "antigo": "e ela deu à luz",
+    "novo": "e deu à luz"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "28:15",
+    "campo": "portugues",
+    "antigo": "e ele chamou o seu nome",
+    "novo": "e [ele] chamou o seu nome"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "28:17",
+    "campo": "portugues",
+    "antigo": "e ela conceberá",
+    "novo": "e conceberá"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "28:18",
+    "campo": "portugues",
+    "antigo": "e ela concebeu",
+    "novo": "e concebeu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "28:18",
+    "campo": "portugues",
+    "antigo": "e ele chamou",
+    "novo": "e [ele] chamou"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "28:19",
+    "campo": "portugues",
+    "antigo": "e ela concebeu",
+    "novo": "e concebeu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "28:20",
+    "campo": "portugues",
+    "antigo": "mulher; e ela concebeu",
+    "novo": "mulher; e concebeu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "28:21",
+    "campo": "portugues",
+    "antigo": "e ela concebeu",
+    "novo": "e concebeu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "28:22",
+    "campo": "portugues",
+    "antigo": "e ela concebeu",
+    "novo": "e concebeu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "28:22",
+    "campo": "portugues",
+    "antigo": "e ele chamou",
+    "novo": "e [ele] chamou"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "28:23",
+    "campo": "portugues",
+    "antigo": "e ela concebeu",
+    "novo": "e concebeu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "28:25",
+    "campo": "portugues",
+    "antigo": "para que eu vá",
+    "novo": "para que vá"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "29:1",
+    "campo": "portugues",
+    "antigo": "pois elas estavam",
+    "novo": "pois estavam"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "29:3",
+    "campo": "portugues",
+    "antigo": "E elas disseram",
+    "novo": "E disseram"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "29:12",
+    "campo": "portugues",
+    "antigo": "e ele foi à Maspetomya",
+    "novo": "e foi à Maspetomya"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "29:13",
+    "campo": "portugues",
+    "antigo": "e ele foi de junto dele",
+    "novo": "e foi de junto dele"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "29:20",
+    "campo": "portugues",
+    "antigo": "e eles abençoavam",
+    "novo": "e abençoavam"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "30:2",
+    "campo": "portugues",
+    "antigo": "e ele deitou-se",
+    "novo": "e deitou-se"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "30:3",
+    "campo": "portugues",
+    "antigo": "E ele rogou",
+    "novo": "E rogou"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "30:25",
+    "campo": "portugues",
+    "antigo": "E ele falou",
+    "novo": "E falou"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "31:2",
+    "campo": "portugues",
+    "antigo": "e ela deu tudo",
+    "novo": "e deu tudo"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "31:2",
+    "campo": "portugues",
+    "antigo": "e ele o queimou",
+    "novo": "e [ele] o queimou"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "31:4",
+    "campo": "portugues",
+    "antigo": "e eu o verei",
+    "novo": "e o verei"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "31:4",
+    "campo": "portugues",
+    "antigo": "antes que eu morra",
+    "novo": "antes que morra"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "31:8",
+    "campo": "portugues",
+    "antigo": "onde ele se deitava",
+    "novo": "onde se deitava"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "31:11",
+    "campo": "portugues",
+    "antigo": "e ele voltou-se",
+    "novo": "e voltou-se"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "31:27",
+    "campo": "portugues",
+    "antigo": "e que ela vá",
+    "novo": "e que vá"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "32:21",
+    "campo": "portugues",
+    "antigo": "e ele as leu",
+    "novo": "e as leu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "32:31",
+    "campo": "portugues",
+    "antigo": "para que ela fizesse",
+    "novo": "para que [ela] fizesse"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "32:31",
+    "campo": "portugues",
+    "antigo": "como ele quer",
+    "novo": "como quer"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "33:4",
+    "campo": "portugues",
+    "antigo": "e ela despertou",
+    "novo": "e [ela] despertou"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "33:4",
+    "campo": "portugues",
+    "antigo": "E ela descobriu",
+    "novo": "E descobriu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "33:5",
+    "campo": "portugues",
+    "antigo": "E ela envergonhou-se",
+    "novo": "E envergonhou-se"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "33:5",
+    "campo": "portugues",
+    "antigo": "e ele fugiu",
+    "novo": "e [ele] fugiu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "33:6",
+    "campo": "portugues",
+    "antigo": "E ela se lamentava",
+    "novo": "E [ela] se lamentava"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "33:7",
+    "campo": "portugues",
+    "antigo": "a procurou, ela lhe disse",
+    "novo": "a procurou, lhe disse"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "33:7",
+    "campo": "portugues",
+    "antigo": "até que ele descobriu",
+    "novo": "até que descobriu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "34:17",
+    "campo": "portugues",
+    "antigo": "Desça eu ao sepulcro",
+    "novo": "Desça [eu] ao sepulcro"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "35:4",
+    "campo": "portugues",
+    "antigo": "que eu honre",
+    "novo": "que honre"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "35:6",
+    "campo": "portugues",
+    "antigo": "E ela lhe disse",
+    "novo": "E lhe disse"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "35:6",
+    "campo": "portugues",
+    "antigo": "que eu havia de viver",
+    "novo": "que havia de viver"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "35:15",
+    "campo": "portugues",
+    "antigo": "que eu o faça jurar",
+    "novo": "que o faça jurar"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "35:18",
+    "campo": "portugues",
+    "antigo": "e ele veio a ela",
+    "novo": "e veio a ela"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "35:18",
+    "campo": "portugues",
+    "antigo": "E ela lhe disse",
+    "novo": "E lhe disse"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "35:20",
+    "campo": "portugues",
+    "antigo": "E ela lhe disse",
+    "novo": "E lhe disse"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "35:20",
+    "campo": "portugues",
+    "antigo": "em que eu morrer",
+    "novo": "em que morrer"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "35:25",
+    "campo": "portugues",
+    "antigo": "E ela chamou",
+    "novo": "E [ela] chamou"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "36:17",
+    "campo": "portugues",
+    "antigo": "e ele alegrou-se",
+    "novo": "e alegrou-se"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "36:20",
+    "campo": "portugues",
+    "antigo": "conforme ele dividiu",
+    "novo": "conforme dividiu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "36:22",
+    "campo": "portugues",
+    "antigo": "pois ele a estava",
+    "novo": "pois a estava"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "36:24",
+    "campo": "portugues",
+    "antigo": "que ela fizera",
+    "novo": "que [ela] fizera"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "37:3",
+    "campo": "portugues",
+    "antigo": "ele veio com astúcia",
+    "novo": "veio com astúcia"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "37:24",
+    "campo": "portugues",
+    "antigo": "que ele fazia mal",
+    "novo": "que fazia mal"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "38:1",
+    "campo": "portugues",
+    "antigo": "pois nós não mataremos",
+    "novo": "pois não mataremos"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "39:6",
+    "campo": "portugues",
+    "antigo": "E ele não entregou",
+    "novo": "E [ele] não entregou"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "39:8",
+    "campo": "portugues",
+    "antigo": "E ela suplicou-lhe",
+    "novo": "E [ela] suplicou-lhe"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "39:8",
+    "campo": "portugues",
+    "antigo": "e ele recusou",
+    "novo": "e recusou"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "39:9",
+    "campo": "portugues",
+    "antigo": "E ela o cingiu",
+    "novo": "E o cingiu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "39:9",
+    "campo": "portugues",
+    "antigo": "E ele deixou",
+    "novo": "E deixou"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "39:15",
+    "campo": "portugues",
+    "antigo": "e ele servia",
+    "novo": "e servia"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "41:2",
+    "campo": "portugues",
+    "antigo": "E ele [a] odiou",
+    "novo": "E [a] odiou"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "41:7",
+    "campo": "portugues",
+    "antigo": "E ele cresceu",
+    "novo": "E cresceu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "41:9",
+    "campo": "portugues",
+    "antigo": "E ela pôs de lado",
+    "novo": "E pôs de lado"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "41:10",
+    "campo": "portugues",
+    "antigo": "Entre eu a ti",
+    "novo": "Entre [eu] a ti"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "41:10",
+    "campo": "portugues",
+    "antigo": "E ela disse-lhe: Entra",
+    "novo": "E disse-lhe: Entra"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "41:11",
+    "campo": "portugues",
+    "antigo": "E ela disse-lhe",
+    "novo": "E disse-lhe"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "41:11",
+    "campo": "portugues",
+    "antigo": "E ele disse-lhe",
+    "novo": "E disse-lhe"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "41:12",
+    "campo": "portugues",
+    "antigo": "E ela disse-lhe",
+    "novo": "E disse-lhe"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "41:12",
+    "campo": "portugues",
+    "antigo": "E ele disse-lhe",
+    "novo": "E disse-lhe"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "41:12",
+    "campo": "portugues",
+    "antigo": "e ela concebeu",
+    "novo": "e concebeu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "41:14",
+    "campo": "portugues",
+    "antigo": "e ele não [a] achou",
+    "novo": "e não [a] achou"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "41:16",
+    "campo": "portugues",
+    "antigo": "completando ela três",
+    "novo": "completando três"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "41:18",
+    "campo": "portugues",
+    "antigo": "ela enviou ao seu sogro",
+    "novo": "enviou ao seu sogro"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "41:20",
+    "campo": "portugues",
+    "antigo": "e ele não tornou",
+    "novo": "e não tornou"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "41:24",
+    "campo": "portugues",
+    "antigo": "E nós lhe dissemos",
+    "novo": "E lhe dissemos"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "42:3",
+    "campo": "portugues",
+    "antigo": "e ele abriu os depósitos",
+    "novo": "e abriu os depósitos"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "42:7",
+    "campo": "portugues",
+    "antigo": "e eles não [o] souberam",
+    "novo": "e não [o] souberam"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "42:19",
+    "campo": "portugues",
+    "antigo": "transgressor seja eu",
+    "novo": "transgressor seja [eu]"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "42:21",
+    "campo": "portugues",
+    "antigo": "e ele viu Benyam",
+    "novo": "e viu Benyam"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "42:25",
+    "campo": "portugues",
+    "antigo": "em que eu bebo",
+    "novo": "em que bebo"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "43:1",
+    "campo": "portugues",
+    "antigo": "E ele fez como",
+    "novo": "E fez como"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "43:2",
+    "campo": "portugues",
+    "antigo": "antes que eu saia",
+    "novo": "antes que saia"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "43:4",
+    "campo": "portugues",
+    "antigo": "nós, os teus servos, o trouxemos",
+    "novo": "os teus servos o trouxemos"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "43:5",
+    "campo": "portugues",
+    "antigo": "seja ele morto",
+    "novo": "seja morto"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "43:6",
+    "campo": "portugues",
+    "antigo": "com quem eu a achar",
+    "novo": "com quem a achar"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "43:11",
+    "campo": "portugues",
+    "antigo": "Fale eu, o teu servo",
+    "novo": "Fale [eu], o teu servo"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "43:12",
+    "campo": "portugues",
+    "antigo": "conosco, ele morrerá",
+    "novo": "conosco, morrerá"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "43:16",
+    "campo": "portugues",
+    "antigo": "e que eu o veja",
+    "novo": "e que o veja"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "43:16",
+    "campo": "portugues",
+    "antigo": "antes que eu morra",
+    "novo": "antes que [eu] morra"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "44:19",
+    "campo": "portugues",
+    "antigo": "que ela deu à luz",
+    "novo": "que deu à luz"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "44:27",
+    "campo": "portugues",
+    "antigo": "que ela deu à luz",
+    "novo": "que deu à luz"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "45:3",
+    "campo": "portugues",
+    "antigo": "Morra eu agora",
+    "novo": "Morra [eu] agora"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "46:7",
+    "campo": "portugues",
+    "antigo": "e ele voltou à terra",
+    "novo": "e voltou à terra"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "46:12",
+    "campo": "portugues",
+    "antigo": "E ele pensou",
+    "novo": "E pensou"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "47:3",
+    "campo": "portugues",
+    "antigo": "em que tu nasceste",
+    "novo": "em que nasceste"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "47:4",
+    "campo": "portugues",
+    "antigo": "E ela fez para ti",
+    "novo": "E fez para ti"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "47:7",
+    "campo": "portugues",
+    "antigo": "Irei eu e chamarei",
+    "novo": "Irei e chamarei"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "47:8",
+    "campo": "portugues",
+    "antigo": "e ela deu-lhe salário",
+    "novo": "e deu-lhe salário"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "47:8",
+    "campo": "portugues",
+    "antigo": "e ela te criou",
+    "novo": "e te criou"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "48:3",
+    "campo": "portugues",
+    "antigo": "Não quis ele, com",
+    "novo": "Não quis, com"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "48:4",
+    "campo": "portugues",
+    "antigo": "E eu te livrei",
+    "novo": "E te livrei"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "48:9",
+    "campo": "portugues",
+    "antigo": "e eles se opunham",
+    "novo": "e se opunham"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "48:13",
+    "campo": "portugues",
+    "antigo": "E eu me pus",
+    "novo": "E me pus"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "48:14",
+    "campo": "portugues",
+    "antigo": "que ele fez sair",
+    "novo": "que fez sair"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "48:17",
+    "campo": "portugues",
+    "antigo": "E ele endureceu",
+    "novo": "E endureceu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "48:17",
+    "campo": "portugues",
+    "antigo": "para que ele ferisse",
+    "novo": "para que ferisse"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "50:2",
+    "campo": "portugues",
+    "antigo": "eu te contei",
+    "novo": "te contei"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "50:3",
+    "campo": "portugues",
+    "antigo": "quando eles habitarem",
+    "novo": "quando habitarem"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "50:4",
+    "campo": "portugues",
+    "antigo": "Por isso eu te ordenei",
+    "novo": "Por isso te ordenei"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "50:4",
+    "campo": "portugues",
+    "antigo": "tendo eles atravessado",
+    "novo": "tendo [eles] atravessado"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "50:6",
+    "campo": "portugues",
+    "antigo": "dos sábados eu te escrevi",
+    "novo": "dos sábados te escrevi"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "50:11",
+    "campo": "portugues",
+    "antigo": "e ele os receba",
+    "novo": "e os receba"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "50:13",
+    "campo": "portugues",
+    "antigo": "que ele me deu",
+    "novo": "que me deu"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "50:13",
+    "campo": "portugues",
+    "antigo": "para que eu te escrevesse",
+    "novo": "para que te escrevesse"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "4:14",
+    "campo": "portugues",
+    "antigo": "; e chamou seu nome Malalel",
+    "novo": "; e [ele] chamou seu nome Malalel"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "4:15",
+    "campo": "portugues",
+    "antigo": "; e chamou seu nome Yared",
+    "novo": "; e [ele] chamou seu nome Yared"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "4:20",
+    "campo": "portugues",
+    "antigo": ", e chamou seu nome Matusala",
+    "novo": ", e [ele] chamou seu nome Matusala"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "4:28",
+    "campo": "portugues",
+    "antigo": "; e chamou seu nome Noh",
+    "novo": "; e [ele] chamou seu nome Noh"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "1:12",
+    "campo": "portugues",
+    "antigo": "para que lhes dê testemunho",
+    "novo": "para que [eu] lhes dê testemunho"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "1:12",
+    "campo": "nota",
+    "antigo": "O eu de para que eu lhes dê testemunho foi mantido;",
+    "novo": "O eu de para que [eu] lhes dê testemunho fica entre colchetes, porque o ge’ez não tem o pronome (F70);"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "1:15",
+    "campo": "nota",
+    "antigo": "Ficou para que eu me encontre com eles",
+    "novo": "Ficou para que me encontre com eles"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "12:25",
+    "campo": "nota",
+    "antigo": "antes de pois ela cessou",
+    "novo": "antes de pois cessou"
+  },
+  {
+    "decisao": "F70",
+    "unidade": "27:6",
+    "campo": "nota",
+    "antigo": "o sentido pede se eu o abandonar",
+    "novo": "o sentido pede se o abandonar"
+  },
+  {
+    "decisao": "F69",
+    "unidade": "10:16",
+    "campo": "nota_titulo",
+    "antigo": "Dez e nove jubileus",
+    "novo": "Dezenove jubileus"
+  },
+  {
+    "decisao": "F80",
+    "unidade": "36:3",
+    "campo": "nota_titulo",
+    "antigo": "o que lhe disse",
+    "novo": "o que lhe contou"
+  }
+]

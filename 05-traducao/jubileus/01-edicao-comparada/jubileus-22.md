@@ -83,7 +83,7 @@ seja a tua clemência e a tua paz sobre o teu servo e sobre a descendência dos 
 
 ወጸውዖ ፡ ለያዕቆብ ፡ ወይቤሎ ፡ ወልድየ ፡ ያዕቆብ ፡ ይባርክ ፡ አምላከ ፡ ኵሉ ፡ ወያኀይልከ ፡ ለገቢረ ፡ ጽድቅ ፡ ወፈቃዱ ፡ በቅድመ ፡ ዚአሁ ፡ ወይኅረይ ፡ ብከ ፡ ወበዘርእከ ፡ ከመ ፡ ትኩንዎ ፡ ሕዝበ ፡ ለርስቱ ፡ በከመ ፡ ፈቃዱ ፡ በኵሉ ፡ መዋዕል ። ወአንተኒ ፡ ወልድየ ፡ ያዕቆብ ፡ ቅረብ ፡ ወሰዐመኒ ፡
 
-E chamou Yaaqob e disse-lhe: Meu filho Yaaqob, o Amlak de tudo [te] abençoe e te fortaleça para fazer justiça e a sua vontade diante dele; e escolha em ti e na tua descendência, para que lhe sejais povo para a sua herança, segundo a sua vontade, todos os dias. E tu, meu filho Yaaqob, aproxima-te e beija-me.
+E chamou Yaaqob e disse-lhe: Meu filho Yaaqob, o Amlak de tudo [te] abençoe e te fortaleça para fazer justiça e a sua vontade diante dele; e escolha em ti e na tua descendência, para que lhe sejais povo para a sua herança, segundo a sua vontade, todos os dias. E tu também, meu filho Yaaqob, aproxima-te e beija-me.
 
 [Nota J22-N10](#j22-n10)
 
@@ -131,7 +131,7 @@ E renove a sua aliança contigo, para que lhe sejas povo para a sua herança por
 
 ወአንተኒ ፡ ወልድየ ፡ ያዕቆብ ፡ ተዘከር ፡ ቃልየ ፡ ወዕቀብ ፡ ትእዛዛተ ፡ አብርሃም ፡ አቡከ ። ተፈለጥ ፡ እምአሕዛብ ፡ ወኢትብላዕ ፡ ምስሌሆሙ ፡ ወኢትግበር ፡ በከመ ፡ ምግባሪሆሙ ፡ ወኢትኩኖሙ ፡ ቢጸ ፡ እስመ ፡ ግብሮሙ ፡ ርኵስ ፡ ወኵሉ ፡ ፍናዊሆሙ ፡ ግሙን ፡ ወምናኔ ፡ ወሰቆራር ።
 
-E tu, meu filho Yaaqob, lembra-te da minha palavra e guarda os mandamentos de Abreham, teu pai. Separa-te das nações, e não comas com eles, e não faças segundo as obras deles, e não lhes sejas próximo; pois a obra deles [é] impureza, e todos os seus caminhos [são] contaminados e desprezo e abominação.
+E tu também, meu filho Yaaqob, lembra-te da minha palavra e guarda os mandamentos de Abreham, teu pai. Separa-te das nações, e não comas com eles, e não faças segundo as obras deles, e não lhes sejas próximo; pois a obra deles [é] impureza, e todos os seus caminhos [são] contaminados e desprezo e abominação.
 
 [Nota J22-N16](#j22-n16)
 
@@ -155,7 +155,7 @@ E não têm coração para pensar, e os seus olhos não são [olhos] que veem. Q
 
 ወአንተኒ ፡ ወልድየ ፡ ያዕቆብ ፡ አምላክ ፡ ልዑል ፡ ይርዳእከ ፡ ወአምላከ ፡ ሰማይ ፡ ይባርከ ፡ ወያግኅሥከ ፡ እምነ ፡ ርኵሶሙ ፡ ወእምኵሉ ፡ ስሕተቶሙ ፡
 
-E tu, meu filho Yaaqob, o Amlak Altíssimo te ajude, e o Amlak do céu te abençoe, e te afaste da impureza deles e de todo o erro deles.
+E tu também, meu filho Yaaqob, o Amlak Altíssimo te ajude, e o Amlak do céu te abençoe, e te afaste da impureza deles e de todo o erro deles.
 
 [Nota J22-N19](#j22-n19)
 
@@ -219,7 +219,7 @@ E deitaram-se os dois juntos numa mesma cama, e Yaaqob dormiu no seio de Abreham
 
 ወባረኮ ፡ በኵሉ ፡ ልቡ ፡ ወይቤ ፡ አምላክ ፡ ልዑል ፡ አምላከ ፡ ኵሉ ፡ ወፈጣሬ ፡ ኵሉ ፡ ዘአውፅአኒ ፡ እምነ ፡ ኡር ፡ ዘከለዳዊያን ፡ ከመ ፡ የሀበኒ ፡ ዛተ ፡ ምድረ ፡ እረሳ ፡ ለዓለም ፡ ወከመ ፡ አቅም ፡ ዘርአ ፡ ቅዱሰ ፡ ከመ ፡ ይትባረክ ፡ ለዓለም ።
 
-E abençoou-o com todo o seu coração e disse: Amlak Altíssimo, Amlak de tudo e Criador de tudo, que me tirou de Ur dos Kaladawiyan para me dar esta terra, [para que] eu a herde para sempre, e para que eu estabeleça descendência santa, para que seja abençoada para sempre.
+E abençoou-o com todo o seu coração e disse: Amlak Altíssimo, Amlak de tudo e Criador de tudo, que me tirou de Ur dos Kaladawiyan para me dar esta terra, [para que eu] a herde para sempre, e para que [eu] estabeleça descendência santa, para que seja abençoada para sempre.
 
 [Nota J22-N27](#j22-n27)
 

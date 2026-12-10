@@ -107,7 +107,7 @@ E desciam aves sobre o estendido[?], e Abram as impedia, e não deixava que as a
 
 ወኮነ ፡ ሶበ ፡ ዕርበተ ፡ ፀሐይ ፡ ድንጋፄ ፡ ወድቀ ፡ ላዕለ ፡ አብራም ፡ ወናሁ ፡ ግርማ ፡ ዐቢይ ፡ ጽልመት ፡ ወድቀ ፡ ላዕሌሁ ፡ ወተብህለ ፡ ለአብራም ፡ አእምሮ ፡ አእምር ፡ ከመ ፡ ፈላሴ ፡ ይከውን ፡ ዘርእከ ፡ ውስተ ፡ ምድረ ፡ ነኪር ፡ ወይቀንይዎሙ ፡ ወያሐምምዎሙ ፡ አርባዕተ ፡ ምእተ ፡ ዓመተ ፡
 
-E aconteceu, ao pôr do sol, [que] um espanto caiu sobre Abram; e eis que um grande pavor de trevas caiu sobre ele. E foi dito a Abram: Sabe com certeza que a tua descendência será peregrina numa terra estranha, e eles os sujeitarão e os afligirão quatrocentos anos.
+E aconteceu, ao pôr do sol, [que] um espanto caiu sobre Abram; e eis que um grande pavor de trevas caiu sobre ele. E foi dito a Abram: Sabe com certeza que a tua descendência será peregrina numa terra estranha, e os sujeitarão e os afligirão quatrocentos anos.
 
 [Nota J14-N13](#j14-n13)
 
@@ -179,7 +179,7 @@ E Abram alegrou-se e fez saber toda esta palavra a Saray (Sarai), sua mulher; e 
 
 ወአምከረቶ ፡ ሰራይ ፡ ለአብራም ፡ ምታ ፡ ወትቤሎ ፡ ባእ ፡ ኀበ ፡ አጋር ፡ ልእክትየ ፡ ግብጻዊት ፡ እመቦ ፡ ከመ ፡ አሐንጽ ፡ ለከ ፡ እምኔሃ ፡ ዘርአ ፡
 
-E Saray aconselhou Abram, seu marido, e disse-lhe: Entra a Agar, minha criada, a de Gebts; se acaso eu construir para ti descendência por ela.
+E Saray aconselhou Abram, seu marido, e disse-lhe: Entra a Agar, minha criada, a de Gebts; se acaso construir para ti descendência por ela.
 
 [Nota J14-N22](#j14-n22)
 

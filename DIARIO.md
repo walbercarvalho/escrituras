@@ -930,3 +930,13 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - GLOSSARIO, REVISAO-PENDENTE, análises e balanço atualizados; livro gerado de novo; verificação a seguir no commit.
 - Continuam abertos do revisor 8:10, 10:7 e 42:13, e os pontos para Walber de cada lote no GLOSSARIO.md.
 
+## 10/12/2026: Jubileus, pontos dos lotes decididos (F67 a F82)
+
+- Reunidos os pontos "não decididos, para Walber" das oito seções de lote do GLOSSARIO.md e as três sobras do revisor (8:10, 10:7, 42:13); triagem em 05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/pontos-lotes/triagem.md.
+- Resolvidos sem pergunta: 13 pontos conferidos ou já resolvidos e 6 cobertos por regra fechada (lista na triagem). Conferência no impresso de አልህቀከ (15:4, 15:20, 32:18): CSCO510 p.87/PDF104, p.89/PDF106, p.178/PDF195, ampliação 14x a 16x; forma recebida confirmada.
+- Walber respondeu a quinze perguntas e a uma extra (F67 a F82), uma de cada vez, todas pela recomendação. Abertos para as perguntas: Leslau ʾaraga p.37/PDF89, ləhqa p.309/PDF361 e liq p.317/PDF369.
+- As perguntas 1 a 13 anunciavam 14 pontos; o ponto de እምቅድመ ፡ ገጸ já estava fixado no glossário e o de ordenar/contar foi dividido em dois, e o total ficou 15. Corrigido nos registros F67 a F79.
+- Trocas por script (05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/pontos-lotes/aplicar.py, aplicar82.py, aplicar_pron.py e ajustar_notas.py): 386 no texto e nos títulos (B 6, F67 17, F68 5, F69 16, F70 244, F71 12, F73 1, F74 2, F75 1, F76 2, F78 1, F79 52, F80 20, F82 5, glossário 2), mais notas. A varredura de pronomes (F70) foi proposta por um subagente, com o ge’ez de cada unidade, e conferida antes de aplicar.
+- Ficaram fora: ordenança (7 vezes) contra ordenação do glossário para ሥርዓት, cujas notas dizem seguir o glossário; dar ordens (22:25, 36:17) e as ordens (25:7), perífrases do verbo አዘዘ. Ver as pendências.
+- Livro gerado de novo; verificar.py e contar_e.py rodados antes do commit.
+

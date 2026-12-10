@@ -139,7 +139,7 @@ E sepultaram Balan defronte do sepulcro de Rahel; e Dina também, filha dele, se
 
 ወሀሎ ፡ እንዘ ፡ ይላሑ ፡ ድኅሬሁ ፡ ለዮሴፍ ፡ ዓመተ ፡ አሐደ ፡ ወኢነገፈ ፡ እስመ ፡ ይቤ ፡ እረድ ፡ ውስተ ፡ መቃብር ፡ እንዘ ፡ እላሑ ፡ በእንተ ፡ ወልድየ ።
 
-E estava lamentando por Yosef um ano, e não sacudiu [o luto], pois disse: Desça eu ao sepulcro lamentando por causa do meu filho.
+E estava lamentando por Yosef um ano, e não sacudiu [o luto], pois disse: Desça [eu] ao sepulcro lamentando por causa do meu filho.
 
 [Nota J34-N17](#j34-n17)
 

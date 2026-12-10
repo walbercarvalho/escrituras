@@ -79,3 +79,10 @@ Data: 08/12/2026. CSCO510 p.99-102/PDF116-119, imagens abertas na conferência i
 Valem também estas leituras ([relatório](revisao/revisor/RELATORIO.md)):
 
 - 17:18: ወኢጐንደየ depois de negação, nem tardou.
+
+### Decisões de Walber F67 a F82, 10/12/2026 (pontos dos lotes)
+
+Valem também estas leituras:
+
+- Números de 11 a 19: forma portuguesa; cardinal treze, dezessete; ordinal décimo terceiro, décimo sétimo, com [dia] quando o ge’ez não tem a palavra (F69). O e do ge’ez fica dentro da palavra portuguesa: exceção à F51, e falso positivo de contar_e.py. Mudaram 1:1, 3:17, 5:23, 5:26, 5:31, 6:29, 10:16, 10:21, 11:18, 17:15, 32:2, 32:4 e 32:33.
+- Pronome sujeito sem par no ge’ez: sai quando a frase fica clara; [ele] entre colchetes quando sem ele não se sabe quem age (F70); 244 trocas na varredura do livro (registro pron-propostas.json).

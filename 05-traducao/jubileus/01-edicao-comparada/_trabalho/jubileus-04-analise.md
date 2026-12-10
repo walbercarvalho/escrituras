@@ -149,3 +149,12 @@ Vigésimo quinto jubileu, quinta semana, primeiro ano para o casamento de Noh e 
 - 4:23: mundo[?], alternativa era/eternidade, Leslau p.61/PDF113 aberto.
 - 4:15,16,20,27,28,33: irmã do pai/irmã mantidas contra correções do inglês; 4:25 Qetr/Meio-dia contra incenso conjectural; 4:27 ano daquele ano contra emenda semana.
 - 11Q12, frag.1,1-11, Study Edition p.1204,1206/PDF1229,1231, imagens abertas. Cobertura fragmentária do encadeamento 4:6-11, sem preencher lacunas. Em 1,4, על הבל ארבע שבועות: ʿl preposição por/sobre; Abel nome; ʾrbʿ numeral quatro; šbʿ semanas plural. Verbo de luto reconstruído não foi tratado como conservado inteiro.
+
+### Decisões de Walber F67 a F82, 10/12/2026 (pontos dos lotes)
+
+Valem também estas leituras:
+
+- Pronome sujeito sem par no ge’ez: sai quando a frase fica clara; [ele] entre colchetes quando sem ele não se sabe quem age (F70); 244 trocas na varredura do livro (registro pron-propostas.json).
+- ካልእ com possessivo: companheiro (F73); 4:5 deixou próximo. As recíprocas ficam um... o outro.
+- ነገረ: contar, sempre; o nome ነገር fica palavra, coisa ou relato, pelo sentido (F80). Mudaram 1:4, 1:5, 4:18, 4:24, 26:3, 30:21, 31:1, 31:15, 35:5, 35:6, 36:3, 39:18, 40:12, 41:16 e 49:22.
+- አሐዱ nas datas: um (no ano um, a semana um); ቀዳሚ: primeiro (F82). Mudaram 4:27, 8:10, 13:8, 19:1 e 32:33.

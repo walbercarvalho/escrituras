@@ -27,7 +27,7 @@ E contenderam com o seu pai, dizendo: Por quê, estando tu, que és o mais velho
 
 ወይቤሎሙ ፡ እስመ ፡ አነ ፡ ሤጥኩ ፡ ቅድመተ ፡ ልደትየ ፡ ለያዕቆብ ፡ በኅዳጥ ፡ ጸብሐ ፡ ብርስን ። ወበዕለተ ፡ ፈነወኒ ፡ አቡየ ፡ እንዐው ፡ ወአሥግር ፡ ወአምጽእ ፡ ሎቱ ፡ ከመ ፡ ይብላዕ ፡ ወይባርከኒ ፡ መጽአ ፡ በተጠብቦት ። ወአብአ ፡ ለአቡየ ፡ መብልዐ ፡ ወመስቴ ፡ ወባረኮ ፡ አቡየ ፡ ወኪያየ ፡ ረሰየኒ ፡ ታሕተ ፡ እዴሁ ።
 
-E disse-lhes: Pois eu vendi a primazia do meu nascimento a Yaaqob por um pouco de caldo de lentilha. E no dia em que meu pai me enviou a caçar e apanhar com laço e trazer-lhe para que comesse e me abençoasse, ele veio com astúcia e trouxe a meu pai comida e bebida, e meu pai o abençoou, e a mim me pôs debaixo da sua mão.
+E disse-lhes: Pois eu vendi a primazia do meu nascimento a Yaaqob por um pouco de caldo de lentilha. E no dia em que meu pai me enviou a caçar e apanhar com laço e trazer-lhe para que comesse e me abençoasse, veio com astúcia e trouxe a meu pai comida e bebida, e meu pai o abençoou, e a mim me pôs debaixo da sua mão.
 
 [Nota J37-N03](#j37-n03)
 
@@ -99,7 +99,7 @@ E disseram ao pai deles: Sai, conduze-os; e, se não, matar-te-emos.
 
 ወመልአ ፡ መዓተ ፡ ወቍጥዓ ፡ በጊዜ ፡ ርእየ ፡ ውሉዶ ፡ ከመ ፡ ይትኤገልዎ ፡ ከመ ፡ ይሖር ፡ ቅድመ ፡ ይምርሖሙ ፡ ኀበ ፡ ያዕቆብ ፡ እኀሁ ።
 
-E encheu-se de ira e de cólera quando viu que os seus filhos o forçavam a ir à frente, conduzindo-os a Yaaqob, seu irmão.
+E encheu-se de ira e de cólera quando viu que os seus filhos o forçavam a que fosse à frente [e] os conduzisse a Yaaqob, seu irmão.
 
 [Nota J37-N12](#j37-n12)
 
@@ -195,7 +195,7 @@ E se os corvos ficarem brancos como o raza, então sabe que te amei e farei cont
 
 ወበጊዜ ፡ ርእየ ፡ ያዕቆብ ፡ ከመ ፡ አእከየ ፡ እምልቡ ፡ ላዕሌሁ ፡ ወእምኵሉ ፡ ነፍሱ ፡ ከመ ፡ ይቅትሎ ። ወመጽአ ፡ እንዘ ፡ ያንፈርዕፅ ፡ ከመ ፡ መፍለስ ፡ ዘይመጽእ ፡ ውስተ ፡ ረምሕ ፡ ዘይረግዞ ፡ ወይቀትሎ ፡ ወኢይሴስል ፡ እምኔሁ ።
 
-E quando Yaaqob viu que ele fazia mal do seu coração contra ele, e de toda a sua alma, para matá-lo, e vinha saltando como o javali que vem contra a lança que o fere e o mata, e não se afasta dela,
+E quando Yaaqob viu que fazia mal do seu coração contra ele, e de toda a sua alma, para matá-lo, e vinha saltando como o javali que vem contra a lança que o fere e o mata, e não se afasta dela,
 
 [Nota J37-N24](#j37-n24)
 
@@ -279,7 +279,7 @@ CSCO510 p.201-206/PDF218-223, 37:11. ምርሖሙ: conduze-os. ወእመአኮ: 
 
 ### J37-N12: Forçar; seu irmão
 
-CSCO510 p.201-206/PDF218-223, 37:12. ይትኤገልዎ: o forçavam (Leslau taʿaggala p.59/PDF111: oppress, force, do violence), a raiz de 39:10. እኀሁ: assim no texto principal do impresso (PDF221, linha 3) e na transcrição; o lema do aparato na mesma página tem እኁሁ, seu irmão; a forma recebida fica conforme F37, e o português lê seu irmão. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.201-206/PDF218-223, 37:12. ይትኤገልዎ: o forçavam (Leslau taʿaggala p.59/PDF111: oppress, force, do violence), a raiz de 39:10. እኀሁ: assim no texto principal do impresso (PDF221, linha 3) e na transcrição; o lema do aparato na mesma página tem እኁሁ, seu irmão; a forma recebida fica conforme F37, e o português lê seu irmão. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. ከመ ፡ ይሖር ፡ ቅድመ ፡ ይምርሖሙ: dois subjuntivos sem conjunção, que fosse à frente [e] os conduzisse; o português tinha infinitivo e gerúndio.
 
 <a id="j37-n13"></a>
 

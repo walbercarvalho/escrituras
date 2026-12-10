@@ -19,7 +19,7 @@ E no início do quarto mês aparecemos a Abreham junto ao carvalho de Mamrim (Ma
 
 ወሰሐቀት ፡ ሳራ ፡ እስመ ፡ ሰምዐት ፡ ከመ ፡ ተናገርነ ፡ ዘንተ ፡ ቃለ ፡ ምስለ ፡ አብርሃም ። ወዘለፍናሃ ፡ ወፈርሀት ፡ ወሐሰወት ፡ ከመ ፡ ሰሐቀት ፡ በእንተ ፡ ቃል ፡
 
-E Sara riu, porque ouviu que falamos esta palavra com Abreham; e a repreendemos, e ela temeu e negou que tivesse rido por causa da palavra.
+E Sara riu, porque ouviu que falamos esta palavra com Abreham; e a repreendemos, e temeu e negou que tivesse rido por causa da palavra.
 
 [Nota J16-N02](#j16-n02)
 
@@ -75,7 +75,7 @@ E ele também e as suas filhas também fizeram pecado sobre a terra, que não ho
 
 ወናሁ ፡ ተአዘዘ ፡ ወተቈርፀ ፡ ላዕለ ፡ ኵሉ ፡ ዘርኡ ፡ ውስተ ፡ ጽላተ ፡ ሰማይ ፡ ከመ ፡ ያእትቶሙ ፡ ወከመ ፡ ይሠርዎሙ ፡ ወከመ ፡ ይግበር ፡ ኵነኔሆሙ ፡ በከመ ፡ ኵነኔ ፡ ሰዶም ፡ ወከመ ፡ ኢያትርፍ ፡ ሎቱ ፡ ኵሎ ፡ ዘርአ ፡ ውስተ ፡ ምድር ፡ ዘሰብእ ፡ በዕለተ ፡ ደይን ።
 
-E eis que foi ordenado e gravado sobre toda a sua descendência nas tábuas do céu que os remova e que os extirpe, e que faça o julgamento deles conforme o julgamento de Sadom, e que não lhe deixe nenhuma descendência humana sobre a terra no dia do juízo.
+E eis que foi mandado e gravado sobre toda a sua descendência nas tábuas do céu que os remova e que os extirpe, e que faça o julgamento deles conforme o julgamento de Sadom, e que não lhe deixe nenhuma descendência humana sobre a terra no dia do juízo.
 
 [Nota J16-N09](#j16-n09)
 
@@ -107,7 +107,7 @@ E na metade do sexto mês Egziabher visitou Sara e lhe fez como dissera.
 
 ወፀንሰት ፡ ወወለደት ፡ ወልደ ፡ በወርኅ ፡ ሣልስ ፡ ወበመንፈቀ ፡ ወርኅ ፡ በመዋዕል ፡ ዘይቤሎ ፡ እግዚአብሔር ፡ ለአብርሃም ፡ በበዓለ ፡ ቀዳሚ ፡ ማእረር ፡ ተወልደ ፡ ይስሐቅ ፡
 
-E ela concebeu e deu à luz um filho no terceiro mês e na metade do mês, nos dias que Egziabher dissera a Abreham: na festa das primícias da colheita nasceu Yeshaq.
+E concebeu e deu à luz um filho no terceiro mês e na metade do mês, nos dias que Egziabher dissera a Abreham: na festa das primícias da colheita nasceu Yeshaq.
 
 [Nota J16-N13](#j16-n13)
 
@@ -131,7 +131,7 @@ E no sexto ano da quarta semana viemos a Abreham, ao Poço do Juramento, e apare
 
 ወተመየጥነ ፡ በወርኅ ፡ ሳብዕ ፡ ወረከብናሃ ፡ ለሳራ ፡ ፅንስተ ፡ ቅድሜነ ፡ ወባረክናሃ ፡ ወዜነውናሃ ፡ ኵሎ ፡ ዘተአዘዘ ፡ ሎቱ ፡ ከመ ፡ ኢይመውት ፡ ዓዲ ፡ እስከ ፡ ይወልድ ፡ ስድስተ ፡ ውሉደ ፡ ወይሬኢ ፡ ዘእንበለ ፡ ይሙት ። ወበይስሐቅ ፡ ይጼዋዕ ፡ ሎቱ ፡ ስም ፡ ወዘርእ ፡
 
-E voltamos no sétimo mês e achamos Sara grávida diante de nós; e a abençoamos e lhe anunciamos tudo o que foi ordenado para ele: que não morreria ainda até gerar seis filhos, e [os] veria antes de morrer; e em Yeshaq lhe seria chamado nome e descendência.
+E voltamos no sétimo mês e achamos Sara grávida diante de nós; e a abençoamos e lhe anunciamos tudo o que foi mandado para ele: que não morreria ainda até gerar seis filhos, e [os] veria antes de morrer; e em Yeshaq lhe seria chamado nome e descendência.
 
 [Nota J16-N16](#j16-n16)
 
@@ -195,7 +195,7 @@ E para sacrifício de salvação: sete carneiros, e sete cabritos, e sete ovelha
 
 ወበጽባሕ ፡ ወሰርክሂ ፡ የዐጥን ፡ አፈወ ፡ ስኂን ፡ ወቅንአተ ፡ ወማየ ፡ ልብን ፡ ወናርዶስ ፡ ወከርቤ ፡ ወሰንብልተ ፡ ወቍስጠ ፡ ሰብዓቲሆሙ ፡ ዘንተ ፡ ኵሎ ፡ ይቄርብ ፡ ውጉአ ፡ ዕሩየ ፡ ተዐርዮ ፡ ድሙረ ፡ ንጹሐ ።
 
-E de manhã e também de tarde queimava incenso: perfume de incenso aromático, e gálbano[?], e estacte[?], e nardo, e mirra, e planta aromática, e costo; os sete deles, tudo isso ele oferecia batido, igualmente igualado, misturado, puro.
+E de manhã e também de tarde queimava incenso: perfume de incenso aromático, e gálbano[?], e estacte[?], e nardo, e mirra, e planta aromática, e costo; os sete deles, tudo isso oferecia batido, igualmente igualado, misturado, puro.
 
 [Nota J16-N24](#j16-n24)
 

@@ -27,7 +27,7 @@ E tu sabes o que te falou no monte Sina, e o que o governante de Mastema quis fa
 
 አኮሁ ፡ በኵሉ ፡ ኀይሉ ፡ ፈቀደ ፡ ይቅትልከ ፡ ወያድኅኖሙ ፡ ለግብጻዊያን ፡ እምእዴከ ፡ እስመ ፡ ርእየከ ፡ ከመ ፡ ተፈነውከ ፡ ትግበር ፡ ኵነኔ ፡ ወበቀለ ፡ ላዕለ ፡ ግብጻዊያን ፡
 
-Não quis ele, com toda a sua força, matar-te e salvar os Gebtsawiyan (egípcios) da tua mão, porque te viu, que foste enviado para fazer julgamento e vingança sobre os Gebtsawiyan?
+Não quis, com toda a sua força, matar-te e salvar os Gebtsawiyan (egípcios) da tua mão, porque te viu, que foste enviado para fazer julgamento e vingança sobre os Gebtsawiyan?
 
 [Nota J48-N03](#j48-n03)
 
@@ -35,7 +35,7 @@ Não quis ele, com toda a sua força, matar-te e salvar os Gebtsawiyan (egípcio
 
 ወባላሕኩከ ፡ እምእዴሁ ። ወገብርከ ፡ ተአምረ ፡ ወመንክረ ፡ በዘ ፡ ተፈኖከ ፡ ትግበር ፡ በግብጽ ፡ ላዕለ ፡ ፈርዖን ፡ ወላዕለ ፡ ኵሉ ፡ ቤቱ ፡ ወላዕለ ፡ አግብርቱ ፡ ወላዕለ ፡ ሕዝቡ ።
 
-E eu te livrei da mão dele. E fizeste os sinais e as maravilhas que foste enviado a fazer no Gebts, sobre Faron, e sobre toda a sua casa, e sobre os seus servos e sobre o seu povo.
+E te livrei da mão dele. E fizeste os sinais e as maravilhas que foste enviado a fazer no Gebts, sobre Faron, e sobre toda a sua casa, e sobre os seus servos e sobre o seu povo.
 
 [Nota J48-N04](#j48-n04)
 
@@ -75,7 +75,7 @@ E Egziabher fez tudo por causa de Esrael, e segundo a sua ordenança que pactuou
 
 ወመኰንነ ፡ መስቴማ ፡ ይትቀወመከ ፡ ቅድሜከ ፡ ወይፈቅድ ፡ ያውድቀ ፡ ውስተ ፡ እደ ፡ ፈርዖን ፡ ወይረድእ ፡ ሥራያቲሆሙ ፡ ለግብጽ ፡ ወይትቃወሙ ፡ ወይገብሩ ፡ በቅድሜከ ።
 
-E o governante de Mastema se levantava contra ti, diante de ti, e queria fazer-te cair na mão de Faron; e ajudava as feitiçarias [dos do] Gebts, e eles se opunham e faziam diante de ti.
+E o governante de Mastema se levantava contra ti, diante de ti, e queria fazer-te cair na mão de Faron; e ajudava as feitiçarias [dos do] Gebts, e se opunham e faziam diante de ti.
 
 [Nota J48-N09](#j48-n09)
 
@@ -107,7 +107,7 @@ E, apesar de todo sinal e maravilha, o governante de Mastema não se envergonhou
 
 ወቆምኩ ፡ ማእከሌከ ፡ ወማእከሎሙ ፡ ለግብጽ ፡ ወማእከሎሙ ፡ ለእስራኤል ፡ ወባላሕናሆሙ ፡ ለእስራኤል ፡ እምእዴሁ ፡ ወእምእደ ፡ ሕዝብ ። ወአውፅኦሙ ፡ እግዚአብሔር ፡ እንተ ፡ ማእከለ ፡ ባሕር ፡ ከመ ፡ እንተ ፡ የብስ ፡
 
-E eu me pus entre ti e entre [os do] Gebts e entre Esrael, e livramos Esrael da mão dele e da mão do povo. E Egziabher os fez sair pelo meio do mar como por terra seca.
+E me pus entre ti e entre [os do] Gebts e entre Esrael, e livramos Esrael da mão dele e da mão do povo. E Egziabher os fez sair pelo meio do mar como por terra seca.
 
 [Nota J48-N13](#j48-n13)
 
@@ -115,7 +115,7 @@ E eu me pus entre ti e entre [os do] Gebts e entre Esrael, e livramos Esrael da 
 
 ወኵሎሙ ፡ ሕዝብ ፡ ዘአውፅአ ፡ ይዴግኑ ፡ ድኅሬሆሙ ፡ ለእስራኤል ፡ ወወረዎሙ ፡ እግዚአብሔር ፡ አምላክነ ፡ ማእከለ ፡ ባሕር ፡ ውስተ ፡ መዓምቅቲሃ ፡ ለቀላይ ፡ በታሕቴሆሙ ፡ ለውሉደ ፡ እስራኤል ፡ በከመ ፡ ወረዉ ፡ ውሉዶሙ ፡ ሰብአ ፡ ግብጽ ፡ ውስተ ፡ ፈለግ ፡ ምእተ ፡ እልፈ ፡ ተበቀሎሙ ። ወዐሠርቱ ፡ ምእት ፡ ዕደው ፡ ኀያላን ፡ ወእለሂ ፡ ሠለስተ ፡ ይዳለጉ ፡ ጠፍኡ ፡ በእንተ ፡ አሐዱ ፡ ጠባዊት ፡ ዘገደፉ ፡ ማእከለ ፡ ፈለግ ፡ እምውሉደ ፡ ሕዝብከ ፡
 
-E todo o povo que ele fez sair para perseguir atrás de Esrael, e Egziabher, nosso Amlak, lançou-o no meio do mar, nas profundezas do abismo, por baixo[?] dos filhos de Esrael, como os homens do Gebts lançaram os seus filhos no rio. Em cem miríades deles se vingou. E dez centenas de homens fortes, e também os que eram três[?] [vezes] ousados, pereceram por causa de um lactente que lançaram no meio do rio, dos filhos do teu povo.
+E todo o povo que fez sair perseguiam atrás de Esrael, e Egziabher, nosso Amlak, lançou-os no meio do mar, nas profundezas do abismo, por baixo[?] dos filhos de Esrael, como os homens do Gebts lançaram os seus filhos no rio. Em cem miríades deles se vingou. E dez centenas de homens fortes, e também os que eram três[?] [vezes] ousados, pereceram por causa de um lactente que lançaram no meio do rio, dos filhos do teu povo.
 
 [Nota J48-N14](#j48-n14)
 
@@ -139,7 +139,7 @@ E no décimo nono dia soltamo-los, para que ajudassem [os do] Gebts e para que p
 
 ወአጽንዐ ፡ አልባቢሆሙ ፡ ወአኀየሎሙ ፡ ወተኀየሉ ፡ እምኀበ ፡ እግዚአብሔር ፡ አምላክነ ፡ ከመ ፡ ይምሐጾሙ ፡ ለግብጽ ፡ ወይወርዎሙ ፡ ማእከለ ፡ ባሕር ።
 
-E ele endureceu os seus corações e fortaleceu-os, e foram fortalecidos da parte de Egziabher, nosso Amlak, para que ele ferisse [os do] Gebts e os lançasse no meio do mar.
+E endureceu os seus corações e fortaleceu-os, e foram fortalecidos da parte de Egziabher, nosso Amlak, para que ferisse [os do] Gebts e os lançasse no meio do mar.
 
 [Nota J48-N17](#j48-n17)
 
@@ -243,7 +243,7 @@ CSCO510 p.242-245/PDF259-262, 48:13. ማእከሌከ ፡ ወማእከሎሙ ፡ 
 
 ### J48-N14: Por baixo; cem miríades; os ousados; lactente
 
-CSCO510 p.242-245/PDF259-262, 48:14. ቀላይ: abismo, como 5. መዕምቅ: profundezas (Leslau māʿəməq p.63/PDF115). በታሕቴሆሙ: por baixo de, literal; Dillmann, Littmann, Berger e o editor leem em lugar de, porque o texto liga os meninos hebreus afogados no rio aos egípcios afogados no mar; Charles leu beneath (CSCO511 p.313-314/PDF350-351), tradução que o editor julga possível, mas pouco provável. O Leslau só dá a tāḥ(ə)ta below, under, beneath, underneath, e ba-tāḥ(ə)ta, under (p.572/PDF624); em lugar de é leitura do contexto, não do verbete. Aparato (CSCO510 p.244/PDF261, ampliado): እሐቲሆሙ em 63. Fica [?]. A frase como os homens do Gebts... liga-se ao que vem antes, como no inglês; o primeiro português a ligava ao que vem depois e acrescentava [assim]. ምእተ ፡ እልፈ: cem miríades; o Leslau dá a እልፍ thousand, ten thousand, myriad (ʾəlf p.19/PDF71); o editor conta 1.000.000. O mesmo versículo diz mil por ዐሠርቱ ፡ ምእት, dez centenas, e não por እልፍ: aqui እልፍ é a miríade. No aparato (CSCO510 p.244/PDF261, ampliado), ምእተ tem variantes de grafia ou corrupções em 12 17 20 25 63; nenhuma dá outro número. ዐሠርቱ ፡ ምእት: dez centenas, literal; o primeiro português tinha mil. ወእለሂ ፡ ሠለስተ ፡ ይዳለጉ: e também os que eram três [vezes] ousados; ይዳለጉ é da raiz de dalaga I, be violent, be bold, be spirited, be ardent for battle (Leslau p.131/PDF183); a vogal longa da forma impressa é a de tadālaga, que o Leslau dá, de fontes modernas, com sentido recíproco (boast one to another). O livro já traduz a mesma forma por ousados em 37:6, e o editor dá very brave (CSCO511 p.314/PDF351). Aparato (CSCO510 p.244/PDF261, ampliado): -ዱ- em 17 21 58; ይዴለጉ em 35 39. ሠለስተ, três, seria tradução errada do prefixo grego intensivo τρισ-, segundo Berger; os manuscritos 12 21 38 o omitem; o editor lê um só grupo, mil homens fortes e muito valentes (CSCO511 p.314/PDF351). Fica [?] em três. ጠባዊ: lactente (ṭabāwi p.587/PDF639: suckling). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ሕዝብከ ።, impresso ሕዝብከ ፡; CSCO510 p.244/PDF261, linha 16, ampliação a 12x. Pontuação: divisor de palavra no fim do versículo, como no impresso.
+CSCO510 p.242-245/PDF259-262, 48:14. ቀላይ: abismo, como 5. መዕምቅ: profundezas (Leslau māʿəməq p.63/PDF115). በታሕቴሆሙ: por baixo de, literal; Dillmann, Littmann, Berger e o editor leem em lugar de, porque o texto liga os meninos hebreus afogados no rio aos egípcios afogados no mar; Charles leu beneath (CSCO511 p.313-314/PDF350-351), tradução que o editor julga possível, mas pouco provável. O Leslau só dá a tāḥ(ə)ta below, under, beneath, underneath, e ba-tāḥ(ə)ta, under (p.572/PDF624); em lugar de é leitura do contexto, não do verbete. Aparato (CSCO510 p.244/PDF261, ampliado): እሐቲሆሙ em 63. Fica [?]. A frase como os homens do Gebts... liga-se ao que vem antes, como no inglês; o primeiro português a ligava ao que vem depois e acrescentava [assim]. ምእተ ፡ እልፈ: cem miríades; o Leslau dá a እልፍ thousand, ten thousand, myriad (ʾəlf p.19/PDF71); o editor conta 1.000.000. O mesmo versículo diz mil por ዐሠርቱ ፡ ምእት, dez centenas, e não por እልፍ: aqui እልፍ é a miríade. No aparato (CSCO510 p.244/PDF261, ampliado), ምእተ tem variantes de grafia ou corrupções em 12 17 20 25 63; nenhuma dá outro número. ዐሠርቱ ፡ ምእት: dez centenas, literal; o primeiro português tinha mil. ወእለሂ ፡ ሠለስተ ፡ ይዳለጉ: e também os que eram três [vezes] ousados; ይዳለጉ é da raiz de dalaga I, be violent, be bold, be spirited, be ardent for battle (Leslau p.131/PDF183); a vogal longa da forma impressa é a de tadālaga, que o Leslau dá, de fontes modernas, com sentido recíproco (boast one to another). O livro já traduz a mesma forma por ousados em 37:6, e o editor dá very brave (CSCO511 p.314/PDF351). Aparato (CSCO510 p.244/PDF261, ampliado): -ዱ- em 17 21 58; ይዴለጉ em 35 39. ሠለስተ, três, seria tradução errada do prefixo grego intensivo τρισ-, segundo Berger; os manuscritos 12 21 38 o omitem; o editor lê um só grupo, mil homens fortes e muito valentes (CSCO511 p.314/PDF351). Fica [?] em três. ጠባዊ: lactente (ṭabāwi p.587/PDF639: suckling). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ሕዝብከ ።, impresso ሕዝብከ ፡; CSCO510 p.244/PDF261, linha 16, ampliação a 12x. Pontuação: divisor de palavra no fim do versículo, como no impresso. ይዴግኑ: perseguiam, plural, e ወረዎሙ: lançou-os, com o coletivo ሕዝብ; o português tinha para perseguir e lançou-o (F71).
 
 <a id="j48-n15"></a>
 

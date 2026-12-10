@@ -129,3 +129,10 @@ Data: 08/12/2026. CSCO510 p.125-132/PDF142-149, imagens abertas na conferência 
 ## 23:32
 
 ወአንተኒ ፡ ሙሴ ፡ ጸሐፍ ፡ ዘንተ ፡ ቃላተ, e tu, Muse, escreve estas palavras; ዘንተ singular com ቃላት plural. እስመ ፡ ከመዝ ፡ ጽሑፍ ፡ ውእቱ, pois assim está escrito. ወየዐርጉ ፡ ውስተ ፡ ስምዐ ፡ ጽላተ ፡ ሰማይ, e sobem ao testemunho das tábuas do céu; sujeito plural não expresso; [?]. ለትውልድ ፡ ዘለዓለም, para geração eterna.
+
+### Decisões de Walber F67 a F82, 10/12/2026 (pontos dos lotes)
+
+Valem também estas leituras:
+
+- -ኒ e -ሂ depois de pronome pessoal: também, sempre (F67); ወይእዜኒ continua E agora, locução fixa; ወዘሂ, quem, não entra. Mudaram 1:7, 6:5, 6:32, 21:5, 22:10, 22:16, 22:19, 23:32, 24:3, 25:8, 30:11, 33:13, 35:15, 35:17, 43:5 e 44:10.
+- አዕሩግ: velhos (23:16); ሊቃናት: anciãos (23:19) (F75). Leslau ʾaraga p.37/PDF89; liq p.317/PDF369.

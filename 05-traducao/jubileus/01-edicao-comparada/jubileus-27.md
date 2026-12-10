@@ -27,7 +27,7 @@ Eis que Esaw, teu irmão, guarda rancor contra ti para te matar.
 
 ወይእዜኒ ፡ ወልድየ ፡ ስማዕ ፡ ቃልየ ፡ ተንሥእ ፡ ወጕየይ ፡ ኀበ ፡ ላባ ፡ እኁየ ፡ ከራንሃ ፡ ወንበር ፡ ምስሌሁ ፡ ኀዳጠ ፡ መዋዕለ ፡ እስከ ፡ ይትመየጥ ፡ መዐተ ፡ እኁከ ፡ ወየኀድግ ፡ መዐቶ ፡ እምኔከ ፡ ወይረስዕ ፡ ኵሎ ፡ ዘመጠነ ፡ ረሰይኮ ፡ ወፈኒውየ ፡ እትቄበለከ ፡ እምህየ ።
 
-E agora, meu filho, ouve a minha voz: levanta-te e foge para junto de Laba, meu irmão, a Karan, e habita com ele poucos dias, até que se desvie a ira do teu irmão e ele deixe a sua ira [longe] de ti e esqueça tudo quanto lhe fizeste; e, tendo enviado [alguém], eu te receberei de lá.
+E agora, meu filho, ouve a minha voz: levanta-te e foge para junto de Laba, meu irmão, a Karan, e habita com ele poucos dias, até que se desvie a ira do teu irmão e deixe a sua ira [longe] de ti e esqueça tudo quanto lhe fizeste; e, tendo enviado [alguém], te receberei de lá.
 
 [Nota J27-N03](#j27-n03)
 
@@ -35,7 +35,7 @@ E agora, meu filho, ouve a minha voz: levanta-te e foge para junto de Laba, meu 
 
 ወይቤ ፡ ያዕቆብ ፡ ኢይፈርህ ፡ እመ ፡ ፈቀደ ፡ ይቅትለኒ ፡ እቀትሎ ፡
 
-E Yaaqob disse: Não temo; se ele quiser matar-me, eu o matarei.
+E Yaaqob disse: Não temo; se quiser matar-me, o matarei.
 
 [Nota J27-N04](#j27-n04)
 
@@ -43,7 +43,7 @@ E Yaaqob disse: Não temo; se ele quiser matar-me, eu o matarei.
 
 ወትቤሎ ፡ ከመ ፡ ኢይምክን ፡ እምክልኤቱ ፡ ውሉድየ ፡ በአሐቲ ፡ ዕለት ።
 
-E ela disse-lhe: [É] para que eu não fique privada dos meus dois filhos num só dia.
+E disse-lhe: [É] para que não fique privada dos meus dois filhos num só dia.
 
 [Nota J27-N05](#j27-n05)
 
@@ -51,7 +51,7 @@ E ela disse-lhe: [É] para que eu não fique privada dos meus dois filhos num s�
 
 ወይቤላ ፡ ያዕቆብ ፡ ለርብቃ ፡ እሙ ፡ ናሁ ፡ ታአምሪ ፡ ከመ ፡ ረስአ ፡ አቡየ ፡ ወእሬኢ ፡ እስመ ፡ ከብዳ ፡ አዕይንቲሁ ፡ ወእመኒ ፡ ኀደግዎ ፡ እኩይ ፡ ውእቱ ፡ በቅድመ ፡ አዕይንቲሁ ፡ እስመ ፡ አኀድጎ ፡ ወአሐውር ፡ እምኔክሙ ። ወይትመዓዕ ፡ አቡየ ፡ ወይረግመኒ ፡ ኢየሐውር ፡ ወእመ ፡ ፈነወኒ ፡ ባሕቱ ፡ አሐውር ፡ አሜሃ ።
 
-E Yaaqob disse a Rebqa, sua mãe: Eis que sabes que o meu pai envelheceu, e vejo que os seus olhos se tornaram pesados; e se eu o abandonar, [isso] é mau diante dos seus olhos, porque o abandono e vou de junto de vós; e o meu pai se irará e me amaldiçoará. Não irei; e se ele me enviar, só então irei.
+E Yaaqob disse a Rebqa, sua mãe: Eis que sabes que o meu pai envelheceu, e vejo que os seus olhos se tornaram pesados; e se o abandonar, [isso] é mau diante dos seus olhos, porque o abandono e vou de junto de vós; e o meu pai se irará e me amaldiçoará. Não irei; e se me enviar, só então irei.
 
 [Nota J27-N06](#j27-n06)
 
@@ -67,7 +67,7 @@ E Rebqa disse a Yaaqob: Eu entrarei e lhe direi, e ele te enviará.
 
 ወቦአት ፡ ርብቃ ፡ ወትቤሎ ፡ ለይስሐቅ ፡ ግእዝኩ ፡ ሕይወትየ ፡ እምክልኤሆን ፡ አዋልደ ፡ ኬጥ ፡ እለ ፡ ነሥአ ፡ ዔሳው ፡ ሎቱ ፡ አንስትያ ። ወእመ ፡ ነሥአ ፡ ሎቱ ፡ ያዕቆብ ፡ ብእሲተ ፡ እምውስተ ፡ አዋልደ ፡ ምድር ፡ እለ ፡ ከመ ፡ እለ ፡ ለምንት ፡ ሊተ ፡ እንከ ፡ አሐዩ ፡ እስመ ፡ እኩያት ፡ አዋልደ ፡ ምድረ ፡ ከናአን ።
 
-E Rebqa entrou e disse a Yeshaq: Aborreci a minha vida por causa das duas filhas de Ket que Esaw tomou para si [como] mulheres; e se Yaaqob tomar para si mulher dentre as filhas da terra que [são] como estas, para que, para mim, mais eu viveria? Pois as filhas da terra de Kanaan [são] más.
+E Rebqa entrou e disse a Yeshaq: Aborreci a minha vida por causa das duas filhas de Ket que Esaw tomou para si [como] mulheres; e se Yaaqob tomar para si mulher dentre as filhas da terra que [são] como estas, para que, para mim, mais viveria? Pois as filhas da terra de Kanaan [são] más.
 
 [Nota J27-N08](#j27-n08)
 
@@ -99,7 +99,7 @@ E o Amlak Saday te abençoe, te faça crescer e te multiplique; e sê uma assemb
 
 ወፈነዎ ፡ ይስሐቅ ፡ ለያዕቆብ ፡ ወሖረ ፡ መስጴጦምያ ፡ ኀበ ፡ ላባ ፡ ኀበ ፡ ወልደ ፡ ባቱኤል ፡ ሶርያዊ ፡ እኁሃ ፡ ለርብቃ ፡ እሙ ፡ ለያዕቆብ ።
 
-E Yeshaq enviou Yaaqob, e ele foi à Maspetomya, para junto de Laba, junto ao filho de Batuel, o Soryawi (arameu), irmão de Rebqa, mãe de Yaaqob.
+E Yeshaq enviou Yaaqob, e foi à Maspetomya, para junto de Laba, junto ao filho de Batuel, o Soryawi (arameu), irmão de Rebqa, mãe de Yaaqob.
 
 [Nota J27-N12](#j27-n12)
 
@@ -107,7 +107,7 @@ E Yeshaq enviou Yaaqob, e ele foi à Maspetomya, para junto de Laba, junto ao fi
 
 ወኮነ ፡ እምድኅረ ፡ ተንሥአ ፡ ያዕቆብ ፡ ለሐዊረ ፡ መስጴጦምያ ፡ ወሐዘነ ፡ መንፈሳ ፡ ለርብቃ ፡ ድኅረ ፡ ወልዳ ፡ ወትበኪ ።
 
-E aconteceu, depois que Yaaqob se levantou para ir à Maspetomya, e o espírito de Rebqa se entristeceu atrás do seu filho, e ela chorava.
+E aconteceu, depois que Yaaqob se levantou para ir à Maspetomya, e o espírito de Rebqa se entristeceu atrás do seu filho, e chorava.
 
 [Nota J27-N13](#j27-n13)
 
@@ -195,7 +195,7 @@ E a tua descendência será como a areia da terra, e te multiplicarás para o ma
 
 ወነየ ፡ አነ ፡ እሄሉ ፡ ምስሌከ ፡ ወአዐቅበከ ፡ በኵለሄ ፡ ወእደ ፡ ሖርከ ፡ ወአገብአከ ፡ ውስተ ፡ ዛምድር ፡ በሰላም ፡ እስመ ፡ ኢየኀድገከ ፡ እስከ ፡ ሶበ ፡ እገብር ፡ ኵሎ ፡ ዘእቤለከ ።
 
-E eis que eu estarei contigo e te guardarei em toda parte por onde fores, e te farei voltar a esta terra em paz; pois não te abandonarei até que eu faça tudo o que te disse.
+E eis que eu estarei contigo e te guardarei em toda parte por onde fores, e te farei voltar a esta terra em paz; pois não te abandonarei até que faça tudo o que te disse.
 
 [Nota J27-N24](#j27-n24)
 
@@ -219,7 +219,7 @@ E Yaaqob, tendo madrugado de manhã, tomou a pedra que pusera sobre a sua cabeç
 
 ወጸለየ ፡ ያዕቆብ ፡ ጸሎተ ፡ ለእግዚአብሔር ፡ እንዘ ፡ ይብል ፡ እመ ፡ ሀሎ ፡ እግዚአብሔር ፡ ምስሌየ ፡ ወዐቀበኒ ፡ በዛቲ ፡ ፍኖት ፡ እንተ ፡ ባቲ ፡ አሐውር ፡ አነ ፡ ወወሀበኒ ፡ ኅብስተ ፡ እብላዕ ፡ ወልብሰ ፡ እልበስ ፡ ወእትመየጥ ፡ ቤተ ፡ አቡየ ፡ በሰላም ፡ ወይከውነኒ ፡ እግዚአብሔር ፡ አምላክ ። ወዝኒ ፡ እብን ፡ ዘአቀምኩ ፡ ሐውልተ ፡ ለትእምርት ፡ በዝ ፡ መካን ፡ ይኩን ፡ ቤተ ፡ እግዚአብሔር ፡ ወኵሎ ፡ ዘወሀብከኒ ፡ አዐሥሮ ፡ ለከ ፡ አምላኪየ ።
 
-E Yaaqob fez um voto a Egziabher, dizendo: Se Egziabher estiver comigo e me guardar neste caminho em que eu vou, e me der pão para comer e roupa para vestir, e eu voltar à casa de meu pai em paz, e Egziabher me for Amlak, e também esta pedra que ergui [como] coluna para sinal neste lugar seja casa de Egziabher; e de tudo o que me deste eu te darei o dízimo, meu Amlak.
+E Yaaqob fez um voto a Egziabher, dizendo: Se Egziabher estiver comigo e me guardar neste caminho em que eu vou, e me der pão para comer e roupa para vestir, e [eu] voltar à casa de meu pai em paz, e Egziabher me for Amlak, e também esta pedra que ergui [como] coluna para sinal neste lugar seja casa de Egziabher; e de tudo o que me deste te darei o dízimo, meu Amlak.
 
 [Nota J27-N27](#j27-n27)
 
@@ -259,7 +259,7 @@ CSCO510 p.149-153/PDF166-170, 27:5. ኢይምክን: não fique privada [de filh
 
 ### J27-N06: Envelheceu; olhos pesados; se eu o abandonar
 
-CSCO510 p.149-153/PDF166-170, 27:6. ረስአ: envelheceu, com ስ; o Leslau registra a grafia ረስአ como variante (T) dentro do verbete raśʾa, grow old (p.475/PDF527), e separa ረስዐ, esquecer (p.473/PDF525). A marca do primeiro português foi retirada. ከብዳ: tornaram-se pesados (Leslau kabda p.273/PDF325: be heavy), literal; CSCO511 p.171/PDF208 dá tem dificuldade de ver. ወእሬኢ: e vejo; mss. 20 25 35 58 leem e não vê, leitura que o editor rejeita (CSCO511 p.171/PDF208). ኀደግዎ: forma do impresso (CSCO510 p.149/PDF166, linha 12), sem o -ኩ- escrito; é 1ª pessoa: o k da terminação -ku se assimila ao g da raiz e não se escreve (Dillmann, Ethiopic Grammar, §54, p.103/PDF140, e §102, p.206/PDF243), como ኢኀደግዎሙ em 1:5; a mesma grafia serviria à 3ª do plural, mas a frase decide pela 1ª, com አኀድጎ logo depois; o sentido pede se eu o abandonar (ኀደገ com pessoa por objeto, regra do glossário), e o inglês dá 1ª pessoa sem nota. Marca retirada na revisão F49. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.149-153/PDF166-170, 27:6. ረስአ: envelheceu, com ስ; o Leslau registra a grafia ረስአ como variante (T) dentro do verbete raśʾa, grow old (p.475/PDF527), e separa ረስዐ, esquecer (p.473/PDF525). A marca do primeiro português foi retirada. ከብዳ: tornaram-se pesados (Leslau kabda p.273/PDF325: be heavy), literal; CSCO511 p.171/PDF208 dá tem dificuldade de ver. ወእሬኢ: e vejo; mss. 20 25 35 58 leem e não vê, leitura que o editor rejeita (CSCO511 p.171/PDF208). ኀደግዎ: forma do impresso (CSCO510 p.149/PDF166, linha 12), sem o -ኩ- escrito; é 1ª pessoa: o k da terminação -ku se assimila ao g da raiz e não se escreve (Dillmann, Ethiopic Grammar, §54, p.103/PDF140, e §102, p.206/PDF243), como ኢኀደግዎሙ em 1:5; a mesma grafia serviria à 3ª do plural, mas a frase decide pela 1ª, com አኀድጎ logo depois; o sentido pede se o abandonar (ኀደገ com pessoa por objeto, regra do glossário), e o inglês dá 1ª pessoa sem nota. Marca retirada na revisão F49. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
 
 <a id="j27-n07"></a>
 

@@ -117,3 +117,9 @@ Data: 08/12/2026. CSCO510 p.78-83/PDF95-100, imagens abertas na conferência int
 ## 13:29
 
 ወይቤሎ ፡ አብራም ፡ ሎቱ, e Abram lhe disse. አነሥእ ፡ እደዊየ ፡ ኀበ ፡ አምላክ ፡ ልዑል, levanto as minhas mãos ao Amlak Altíssimo. እምፈትል ፡ እስከ ፡ ቶታነ ፡ አሣእን, de um fio até uma correia de sandálias; ፈትል, thread, p.170/PDF222; ቶታን, shoelace, thong, p.581/PDF633; አሣእን, plural de ሣእን, p.524/PDF576. እመ ፡ እነሥእ ፡ እምኵሉ ፡ ዘዚአከ, se eu tomar de tudo o que é teu; fórmula de juramento. ከመ ፡ ኢትኩን ፡ በሃሌ, para que não sejas dizendo; በሃሊ, aquele que diz. አነ ፡ አብዐልክዎ ፡ ለአብራም, eu enriqueci Abram; አብዐለ, make rich, p.84/PDF136. ዘእንበለ ፡ ዘበልዑ ፡ ዳእሙ ፡ ወራዙት, exceto somente o que os jovens comeram; ወራዙት, plural de ወሬዛ, p.619/PDF671. ወመክፈልቶሙ ፡ ለዕደው ፡ እለ ፡ ሖሩ ፡ ምስሌየ, e a porção dos homens que foram comigo. አውናን ፡ ወኤስከል ፡ ወመምሪ, Awnan, Eskal e Mamri. እሙንቱ ፡ ይነሥኡ ፡ መክፈልቶሙ, eles tomarão a sua porção.
+
+### Decisões de Walber F67 a F82, 10/12/2026 (pontos dos lotes)
+
+Valem também estas leituras:
+
+- አሐዱ nas datas: um (no ano um, a semana um); ቀዳሚ: primeiro (F82). Mudaram 4:27, 8:10, 13:8, 19:1 e 32:33.

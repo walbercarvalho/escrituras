@@ -27,7 +27,7 @@ E Yosef veio ao encontro do seu pai Yaaqob, na terra de Gesem, e abraçou o pesc
 
 ወይቤሎ ፡ እስራኤል ፡ ለዮሴፍ ፡ እሙት ፡ ይእዜሰ ፡ እምዘ ፡ ርኢኩከ ፡ ወይእዜኒ ፡ ይትባረክ ፡ እግዚአብሔር ፡ አምላከ ፡ እስራኤል ፡ ወአምላከ ፡ አብርሃም ፡ ወአምላከ ፡ ይስሐቅ ፡ ዘኢከልአ ፡ ምሕረቶ ፡ ወሣህሎ ፡ እምገብሩ ፡ ያዕቆብ ።
 
-E Esrael disse a Yosef: Morra eu agora, porém, depois que te vi. E agora seja bendito Egziabher, Deus de Esrael, e Deus de Abreham, e Deus de Yeshaq, que não reteve a sua misericórdia e a sua clemência do seu servo Yaaqob.
+E Esrael disse a Yosef: Morra [eu] agora, porém, depois que te vi. E agora seja bendito Egziabher, Amlak de Esrael, e Amlak de Abreham, e Amlak de Yeshaq, que não reteve a sua misericórdia e a sua clemência do seu servo Yaaqob.
 
 [Nota J45-N03](#j45-n03)
 
@@ -153,7 +153,7 @@ CSCO510 p.234-236/PDF251-253, 45:2. ሐቀፈ: abraçou (Leslau ḥaqafa p.239/P
 
 ### J45-N03: Depois que; reter
 
-CSCO510 p.234-236/PDF251-253, 45:3. እምዘ: depois que, com o hebraico; os manuscritos 39 42 47 48 58 têm እስመ, porque, como a LXX (CSCO511 p.295/PDF332). ከልአ: reter, recusar; o primeiro português pôs retirou, que é tirar o que já foi dado; o inglês dá withheld. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.234-236/PDF251-253, 45:3. እምዘ: depois que, com o hebraico; os manuscritos 39 42 47 48 58 têm እስመ, porque, como a LXX (CSCO511 p.295/PDF332). ከልአ: reter, recusar; o primeiro português pôs retirou, que é tirar o que já foi dado; o inglês dá withheld. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. አምላከ: Amlak, como o glossário; o português tinha Deus.
 
 <a id="j45-n04"></a>
 

@@ -96,7 +96,7 @@
     {
       "unidade": "37:3",
       "geez": "ወይቤሎሙ ፡ እስመ ፡ አነ ፡ ሤጥኩ ፡ ቅድመተ ፡ ልደትየ ፡ ለያዕቆብ ፡ በኅዳጥ ፡ ጸብሐ ፡ ብርስን ። ወበዕለተ ፡ ፈነወኒ ፡ አቡየ ፡ እንዐው ፡ ወአሥግር ፡ ወአምጽእ ፡ ሎቱ ፡ ከመ ፡ ይብላዕ ፡ ወይባርከኒ ፡ መጽአ ፡ በተጠብቦት ። ወአብአ ፡ ለአቡየ ፡ መብልዐ ፡ ወመስቴ ፡ ወባረኮ ፡ አቡየ ፡ ወኪያየ ፡ ረሰየኒ ፡ ታሕተ ፡ እዴሁ ።",
-      "portugues": "E disse-lhes: Pois eu vendi a primazia do meu nascimento a Yaaqob por um pouco de caldo de lentilha. E no dia em que meu pai me enviou a caçar e apanhar com laço e trazer-lhe para que comesse e me abençoasse, ele veio com astúcia e trouxe a meu pai comida e bebida, e meu pai o abençoou, e a mim me pôs debaixo da sua mão.",
+      "portugues": "E disse-lhes: Pois eu vendi a primazia do meu nascimento a Yaaqob por um pouco de caldo de lentilha. E no dia em que meu pai me enviou a caçar e apanhar com laço e trazer-lhe para que comesse e me abençoasse, veio com astúcia e trouxe a meu pai comida e bebida, e meu pai o abençoou, e a mim me pôs debaixo da sua mão.",
       "nota_id": "J37-N03",
       "nota_titulo": "Vendi; caldo; caçar e apanhar; astúcia",
       "nota": "CSCO510 p.201-206/PDF218-223, 37:3. ሤጥኩ: vendi; o latim e o siríaco dizem dei, e o CSCO511 p.243/PDF280 julga razoável que o etíope seja a leitura mais antiga (Gn 25:33 LXX). ጸብሐ ፡ ብርስን: caldo de lentilha (Leslau ṣəbḥ p.546/PDF598: seasoning, stew, broth). እንዐው: caçar (naʿawa p.382/PDF434: hunt, lay snares). ወአሥግር: e apanhar com laço (ʾaśgara p.527/PDF579: cast nets, catch in a net, ensnare). O latim e o siríaco só têm caçar, com objeto cognato; o editor julga o texto curto mais original e o etíope influenciado por 26:2-5. ተጠብቦት: astúcia (taṭbābot p.585/PDF637: guile, craft, cunning). O sujeito de veio não está no ge'ez; o latim e o siríaco dizem Yaaqob. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
@@ -187,10 +187,10 @@
     {
       "unidade": "37:12",
       "geez": "ወመልአ ፡ መዓተ ፡ ወቍጥዓ ፡ በጊዜ ፡ ርእየ ፡ ውሉዶ ፡ ከመ ፡ ይትኤገልዎ ፡ ከመ ፡ ይሖር ፡ ቅድመ ፡ ይምርሖሙ ፡ ኀበ ፡ ያዕቆብ ፡ እኀሁ ።",
-      "portugues": "E encheu-se de ira e de cólera quando viu que os seus filhos o forçavam a ir à frente, conduzindo-os a Yaaqob, seu irmão.",
+      "portugues": "E encheu-se de ira e de cólera quando viu que os seus filhos o forçavam a que fosse à frente [e] os conduzisse a Yaaqob, seu irmão.",
       "nota_id": "J37-N12",
       "nota_titulo": "Forçar; seu irmão",
-      "nota": "CSCO510 p.201-206/PDF218-223, 37:12. ይትኤገልዎ: o forçavam (Leslau taʿaggala p.59/PDF111: oppress, force, do violence), a raiz de 39:10. እኀሁ: assim no texto principal do impresso (PDF221, linha 3) e na transcrição; o lema do aparato na mesma página tem እኁሁ, seu irmão; a forma recebida fica conforme F37, e o português lê seu irmão. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.",
+      "nota": "CSCO510 p.201-206/PDF218-223, 37:12. ይትኤገልዎ: o forçavam (Leslau taʿaggala p.59/PDF111: oppress, force, do violence), a raiz de 39:10. እኀሁ: assim no texto principal do impresso (PDF221, linha 3) e na transcrição; o lema do aparato na mesma página tem እኁሁ, seu irmão; a forma recebida fica conforme F37, e o português lê seu irmão. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. ከመ ፡ ይሖር ፡ ቅድመ ፡ ይምርሖሙ: dois subjuntivos sem conjunção, que fosse à frente [e] os conduzisse; o português tinha infinitivo e gerúndio.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.201-206/PDF218-223; Ran HaCohen F35, retificações em trabalho"
     },
@@ -312,7 +312,7 @@
       "unidade": "37:24",
       "geez": "ወበጊዜ ፡ ርእየ ፡ ያዕቆብ ፡ ከመ ፡ አእከየ ፡ እምልቡ ፡ ላዕሌሁ ፡ ወእምኵሉ ፡ ነፍሱ ፡ ከመ ፡ ይቅትሎ ። ወመጽአ ፡ እንዘ ፡ ያንፈርዕፅ ፡ ከመ ፡ መፍለስ ፡ ዘይመጽእ ፡ ውስተ ፡ ረምሕ ፡ ዘይረግዞ ፡ ወይቀትሎ ፡ ወኢይሴስል ፡ እምኔሁ ።",
       "geez_recebido": "ወነጊዜ ፡ ርእየ ፡ ያዕቆብ ፡ ከመ ፡ አእከየ ፡ እምልቡ ፡ ላዕሌሁ ፡ ወእምኵሉ ፡ ነፍሱ ፡ ከመ ፡ ይቅትሎ ። ወመጽአ ፡ እንዘ ፡ ያንፈርዕፅ ፡ ከመ ፡ መፍለስ ፡ ዘይመጽእ ፡ ውስተ ፡ ረምሕ ፡ ዘይረግዞ ፡ ወይቀትሎ ፡ ወኢይሴስል ፡ እምኔሁ ።",
-      "portugues": "E quando Yaaqob viu que ele fazia mal do seu coração contra ele, e de toda a sua alma, para matá-lo, e vinha saltando como o javali que vem contra a lança que o fere e o mata, e não se afasta dela,",
+      "portugues": "E quando Yaaqob viu que fazia mal do seu coração contra ele, e de toda a sua alma, para matá-lo, e vinha saltando como o javali que vem contra a lança que o fere e o mata, e não se afasta dela,",
       "nota_id": "J37-N24",
       "nota_titulo": "Fazer mal do coração; saltar; javali; lança",
       "nota": "CSCO510 p.201-206/PDF218-223, 37:24. አእከየ: fazia mal (Leslau ʾaʾkaya p.17/PDF69: make bad, do harm, act badly); o primeiro português pôs tramava o mal[?], que o Leslau não dá; o CSCO511 p.249/PDF286 entende a disposição má de todo o coração e de toda a alma, porque a preposição እም impede ler ልቡ como objeto. ያንፈርዕፅ: saltando (ʾanfarʿaṣa p.165/PDF217: exult, spring, leap, prance), impresso pelo Leslau com ጸ; o texto tem ፅ. መፍለስ: javali (maflas p.331/PDF383). ረምሕ: lança (ramḥ p.470/PDF522). ይረግዞ: o fere (ragaza p.465/PDF517: pierce, stab). ይሴስል: se afasta (sassala p.516/PDF568: withdraw, recoil). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ወነጊዜ, impresso ወበጊዜ; CSCO510 p.206/PDF223, linha 8, ampliação a 10x pelo leitor auxiliar e página inteira pelo tradutor; sem lema. Segunda letra በ, igual à de በአርዑት e በውስተ na mesma página: e no tempo em que.",

@@ -61,7 +61,7 @@ E despertou Adam de seu sono. E ao despertar, ele se levantou no sexto dia. Ent�
 
 በእንተዝ ፡ ይኩን ፡ ብእሲ ፡ ወብእሲት ፡ አሐደ ፡ ወበእንተዝ ፡ የኀድግ ፡ አባሁ ፡ ወእሞ ፡ ወይፃመር ፡ ምስለ ፡ ብእሲቱ ፡ ወይከውኑ ፡ ሥጋ ፡ አሐደ ።
 
-Por isso, sejam homem e mulher um; e por isso ele deixa seu pai e sua mãe e se une à sua mulher, e eles se tornam uma só carne.
+Por isso, sejam homem e mulher um; e por isso deixa seu pai e sua mãe e se une à sua mulher, e se tornam uma só carne.
 
 [Nota J03-N07](#j03-n07)
 
@@ -101,7 +101,7 @@ E por uma fêmea, dois [períodos de] sete dias, como os primeiros dois [períod
 
 ወፈጺማ ፡ እላንተ ፡ ሰማንያ ፡ መዋዕለ ፡ አባእናሃ ፡ ውስተ ፡ ገነተ ፡ ኤዶም ፡ እስመ ፡ ቅድስት ፡ ይእቲ ፡ ውስተ ፡ ኵሉ ፡ ምድር ፡ ወኵሉ ፡ ዕፅ ፡ ዘትኩል ፡ ውስቴታ ፡ ቅዱስ ።
 
-E tendo ela completado estes oitenta dias, fizemo-la entrar no jardim de Edom, pois ele [é] santo em toda a terra, e toda árvore plantada nele [é] santa.
+E tendo [ela] completado estes oitenta dias, fizemo-la entrar no jardim de Edom, pois ele [é] santo em toda a terra, e toda árvore plantada nele [é] santa.
 
 [Nota J03-N12](#j03-n12)
 
@@ -141,7 +141,7 @@ E ele estava cultivando, mas [estava] nu e não sabia nem se envergonhava. Guard
 
 ወኀሊቆ ፡ ፍጻሜሁ ፡ ለሰብዓቱ ፡ ዓመት ፡ እለ ፡ ፈጸመ ፡ በህየ ፡ ሰብዓተ ፡ ዓመተ ፡ ጥንቁቀ ። ወበካልእ ፡ ወርኅ ፡ አመ ፡ ዐሡሩ ፡ ወሰቡዑ ፡ መጽአ ፡ አርዌ ፡ ምድር ፡ ወቀርበ ፡ ኀበ ፡ ብእሲት ፡ ወይቤላ ፡ አርዌ ፡ ምድር ፡ ለብእሲት ፡ እምኵሉ ፡ ፍሬ ፡ ዕፀው ፡ ዘውስተ ፡ ገነት ፡ አዘዘክሙ ፡ እግዚአብሔር ፡ እንዘ ፡ ይብል ፡ ኢትብልዑ ፡ እምኔሁ ።
 
-E terminado o fim dos sete anos que completou ali, sete anos exatos, no segundo mês, no dia dez e sete, veio a serpente da terra e se aproximou da mulher. A serpente da terra disse à mulher: “De todo fruto das árvores que [há] no jardim Egziabher vos ordenou, dizendo: ‘Não comais dele’?”
+E terminado o fim dos sete anos que completou ali, sete anos exatos, no segundo mês, no décimo sétimo [dia], veio a serpente da terra e se aproximou da mulher. A serpente da terra disse à mulher: “De todo fruto das árvores que [há] no jardim Egziabher vos mandou, dizendo: ‘Não comais dele’?”
 
 [Nota J03-N17](#j03-n17)
 
@@ -149,7 +149,7 @@ E terminado o fim dos sete anos que completou ali, sete anos exatos, no segundo 
 
 ወትቤሎ ፡ እምኵሉ ፡ ፍሬ ፡ ዕፅ ፡ ዘውስተ ፡ ገነት ፡ ይቤለነ ፡ እግዚአብሔር ፡ ብልዑ ። ወእምነ ፡ ፍሬ ፡ ዕፅ ፡ ዘማእከለ ፡ ገነት ፡ ይቤለነ ፡ ኢትብልዑ ፡ እምኔሁ ፡ ወኢትልክፍዎ ፡ ከመ ፡ ኢትሙቱ ።
 
-E ela lhe disse: “De todo fruto de árvore que [há] no jardim, Egziabher nos disse: ‘Comei’. Mas do fruto da árvore que [está] no meio do jardim, disse-nos: ‘Não comais dele nem o toqueis, para que não morrais’”.
+E [ela] lhe disse: “De todo fruto de árvore que [há] no jardim, Egziabher nos disse: ‘Comei’. Mas do fruto da árvore que [está] no meio do jardim, disse-nos: ‘Não comais dele nem o toqueis, para que não morrais’”.
 
 [Nota J03-N18](#j03-n18)
 
@@ -205,7 +205,7 @@ E Egziabher amaldiçoou a serpente da terra e irou-se contra ela para sempre. Ta
 
 ወለአዳምሂ ፡ ይቤሎ ፡ እስመ ፡ ሰማዕከ ፡ ለብእሲትከ ፡ ወበላዕከ ፡ እምውስተ ፡ ውእቱ ፡ ዕፅ ፡ ዘአዘዝኩከ ፡ ከመ ፡ ኢትብላዕ ፡ እምኔሁ ። ርግምተ ፡ ትኩን ፡ ምድር ፡ በእንቲአከ ፡ አስዋከ ፡ ወአሜከላ ፡ ይብቈልከ ፡ ወብላዕ ፡ ኅብስተከ ፡ በሃፈ ፡ ገጽከ ፡ እስከ ፡ አመ ፡ ትገብእ ፡ ውስተ ፡ ምድር ፡ እንተ ፡ እምኔሃ ፡ ተንሣእከ ፡ እስመ ፡ ምድር ፡ አንተ ፡ ወውስተ ፡ ምድር ፡ ትገብእ ።
 
-E também a Adam disse: “Porque ouviste tua mulher e comeste daquela árvore da qual te ordenei que não comesses, amaldiçoada seja a terra por tua causa. Espinhos e abrolhos [ela] brotará para ti. E come teu pão com o suor de teu rosto, até voltares à terra da qual te levantaste[?], pois tu [és] terra e à terra voltarás”.
+E também a Adam disse: “Porque ouviste tua mulher e comeste daquela árvore da qual te mandei que não comesses, amaldiçoada seja a terra por tua causa. Espinhos e abrolhos [ela] brotará para ti. E come teu pão com o suor de teu rosto, até voltares à terra da qual te levantaste[?], pois tu [és] terra e à terra voltarás”.
 
 [Nota J03-N25](#j03-n25)
 
@@ -253,7 +253,7 @@ E somente a Adam, dentre todos os animais selvagens e domésticos, concedeu cobr
 
 በእንተዝ ፡ ተአዘዘ ፡ ውስተ ፡ ጽላት ፡ ላዕለ ፡ ኵሎሙ ፡ እለ ፡ ያአምሩ ፡ ፍትሐ ፡ ሕግ ፡ ይክድኑ ፡ ኀፍረቶሙ ፡ ወኢይትከሠቱ ፡ ከመ ፡ አሕዛብ ፡ ይትከሠቱ ።
 
-Por isso foi ordenado nas tábuas sobre todos os que conhecem a regra da lei que cubram sua vergonha e não se descubram como as nações se descobrem.
+Por isso foi mandado nas tábuas sobre todos os que conhecem a regra da lei que cubram sua vergonha e não se descubram como as nações se descobrem.
 
 [Nota J03-N31](#j03-n31)
 
@@ -391,7 +391,7 @@ CSCO510 p.15-21/PDF32-38, 3:16. ʿRaq, nu: Leslau p.71/PDF123 aberto. Mantidos n
 
 ### J03-N17: Serpente da terra
 
-CSCO510 p.15-21/PDF32-38, 3:17. ʾArwe mədr é expressão lexical para serpente, embora literalmente animal da terra: Leslau p.40/PDF92 aberto. A forma estendida serpente da terra conserva a composição e não introduz Satanás. A fala não tem partícula interrogativa (-ኑ); a leitura como pergunta é contextual, a mesma do apoio CSCO511 p.18/PDF55. Dez e sete mantém o numeral composto; a duplicação de conclusão dos sete anos foi preservada.
+CSCO510 p.15-21/PDF32-38, 3:17. ʾArwe mədr é expressão lexical para serpente, embora literalmente animal da terra: Leslau p.40/PDF92 aberto. A forma estendida serpente da terra conserva a composição e não introduz Satanás. A fala não tem partícula interrogativa (-ኑ); a leitura como pergunta é contextual, a mesma do apoio CSCO511 p.18/PDF55. Décimo sétimo [dia]: o ordinal ዐሡሩ ፡ ወሰቡዑ, dez e sete ao pé da letra, na forma portuguesa (F69); a duplicação de conclusão dos sete anos foi preservada.
 
 <a id="j03-n18"></a>
 

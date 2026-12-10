@@ -123,7 +123,7 @@
     {
       "unidade": "5:4",
       "geez": "ወይቤ ፡ ይደመስሶ ፡ ለሰብእ ፡ ወኵሉ ፡ ዘሥጋ ፡ ዘመልዕልተ ፡ ገጸ ፡ ምድር ፡ ዘፈጠረ ።",
-      "portugues": "E disse [que] apagaria o ser humano e tudo o que [é] de carne, que [está] sobre a face da terra, que ele criara.",
+      "portugues": "E disse [que] apagaria o ser humano e tudo o que [é] de carne, que [está] sobre a face da terra, que criara.",
       "nota_id": "J05-N04",
       "nota_titulo": "Apagar",
       "nota": "CSCO510 p.28-34/PDF45-51, 5:4. ይደመስሶ, apagar, obliterar: Leslau damsasa p.136/PDF188, imagem aberta. Discurso indireto sem conjunção; [que] é suplemento. A mesma palavra portuguesa apagar serve a 5:9, 5:11, 5:20 e 6:2.",
@@ -143,7 +143,7 @@
     {
       "unidade": "5:6",
       "geez": "ወዲበ ፡ መላእክቲሁ ፡ እለ ፡ ፈነወ ፡ ውስተ ፡ ምድር ፡ ተምዐ ፡ ፈድፋደ ፡ ይሠርዎሙ ፡ እምኵሉ ፡ ሥልጣኖሙ ። ወይቤለነ ፡ ከመ ፡ ንእስሮሙ ፡ ውስተ ፡ መዓምቅቲሃ ፡ ለምድር ። ወናሁ ፡ እሙንቱ ፡ እሱራን ፡ ማእከሎሙ ፡ ወብሕትዋን ።",
-      "portugues": "E contra seus anjos, que ele enviara à terra, irou-se muito; ele os extirparia de todo o domínio deles. E disse-nos que os amarrássemos nas profundezas da terra; e eis que eles estão amarrados no meio deles[?] e isolados.",
+      "portugues": "E contra seus anjos, que enviara à terra, irou-se muito; os extirparia de todo o domínio deles. E disse-nos que os amarrássemos nas profundezas da terra; e eis que eles estão amarrados no meio deles[?] e isolados.",
       "nota_id": "J05-N06",
       "nota_titulo": "No meio deles",
       "nota": "CSCO510 p.28-34/PDF45-51, 5:6. ይሠርዎሙ, extirpar, arrancar pela raiz: Leslau śarrawa p.535/PDF587, imagem aberta. ማእከሎሙ tem sufixo masculino plural, no meio deles. O primeiro português tinha delas, pensando na terra; foi corrigido pelo sufixo depois da comparação com CSCO511 p.33/PDF70. O referente pode ser as profundezas, መዓምቅት, ou os próprios anjos; [?]. O aparato CSCO510 p.30/PDF47 só registra በ antes de ማእከሎሙ no manuscrito 21; CSCO511 p.33/PDF70 traduz within them, sem resolver. ይቤለነ, disse-nos: quem narra é o anjo que fala a Muse. ብሕትዋን, isolados, sozinhos.",
@@ -194,7 +194,7 @@
     {
       "unidade": "5:11",
       "geez": "ወደምሰሰ ፡ ኵሎ ፡ እመካኖሙ ፡ ወኢተርፈ ፡ አሐዱ ፡ እምኔሆሙ ፡ ዘኢኰነነ ፡ በኵሉ ፡ እከዮሙ ፡",
-      "portugues": "E apagou todos de seus lugares, e não restou um só deles que ele não julgasse por toda a sua maldade.",
+      "portugues": "E apagou todos de seus lugares, e não restou um só deles que [ele] não julgasse por toda a sua maldade.",
       "nota_id": "J05-N11",
       "nota_titulo": "Ninguém restou",
       "nota": "CSCO510 p.28-34/PDF45-51, 5:11. ደምሰሰ, apagou: Leslau damsasa p.136/PDF188. ዘኢኰነነ, que ele não julgasse, da raiz de ኵነኔ. እከዮሙ, maldade deles, família de ʾəkkuy, Leslau p.17/PDF69. CSCO511 p.33/PDF70 registra a proposta de Charles de pôr no futuro os verbos de 5:11-12, como referência ao fim dos tempos; VanderKam não vê apoio textual para a troca, e o passado do texto impresso foi seguido.",
@@ -234,7 +234,7 @@
     {
       "unidade": "5:15",
       "geez": "በእንተ ፡ ኵሉ ፡ ለዐቢይ ፡ በከመ ፡ ዕበዩ ፡ ወለንኡስሂ ፡ በከመ ፡ ንእሱ ፡ ወለለ ፡ አሐዱ ፡ በከመ ፡ ፍኖቱ ፡ ይኴንኖ ።",
-      "portugues": "A respeito de tudo: ao grande, segundo sua grandeza, e também ao pequeno, segundo sua pequenez, e a cada um, segundo seu caminho, ele o julgará.",
+      "portugues": "A respeito de tudo: ao grande, segundo sua grandeza, e também ao pequeno, segundo sua pequenez, e a cada um, segundo seu caminho, o julgará.",
       "nota_id": "J05-N15",
       "nota_titulo": "Grande e pequeno",
       "nota": "CSCO510 p.28-34/PDF45-51, 5:15. Os pares grande e grandeza, pequeno e pequenez repetem a raiz do original, ዐቢይ e ዕበይ, ንኡስ e ንእስ. ይኴንኖ, ele o julgará, com o objeto retomando os três dativos.",
@@ -244,7 +244,7 @@
     {
       "unidade": "5:16",
       "geez": "ወኢኮነ ፡ ውእቱ ፡ ዘይነሥእ ፡ ገጸ ፡ ወኢኮነ ፡ ውእቱ ፡ ዘይነሥእ ፡ ሕልያነ ፡ እመ ፡ ይቤ ፡ ይግበር ፡ ኵነኔ ፡ ለለ ፡ አሐዱ ፡ ወአሐዱ ፡ እመ ፡ ወሀበ ፡ ኵሎ ፡ ዘውስተ ፡ ምድር ፡ ኢይነሥእ ፡ ገጸ ፡ ወኢይትሜጠው ፡ እምኔሁ ፡ እስመ ፡ መኰንነ ፡ ጽድቅ ፡ ውእቱ ።",
-      "portugues": "E ele não é quem faz acepção de pessoas, nem é ele quem toma suborno, se diz [que] fará julgamento a cada um e [a cada] um. Se [alguém] desse tudo o que há na terra, ele não faria acepção de pessoas nem receberia dele, pois ele é juiz de justiça.",
+      "portugues": "E ele não é quem faz acepção de pessoas, nem é ele quem toma suborno, se diz [que] fará julgamento a cada um e [a cada] um. Se [alguém] desse tudo o que há na terra, não faria acepção de pessoas nem receberia dele, pois ele é juiz de justiça.",
       "nota_id": "J05-N16",
       "nota_titulo": "Acepção de pessoas e suborno",
       "nota": "CSCO510 p.28-34/PDF45-51, 5:16. ነሥአ ፡ ገጸ, literalmente tomar ou levantar o rosto: favorecer alguém, fazer acepção de pessoas. ሕልያን, suborno: Leslau ḥəlyān p.231/PDF283, imagem aberta. እመ ፡ ይቤ: o primeiro português tinha quando disse; depois da comparação com CSCO511 p.34/PDF71 ficou se diz, porque a mesma conjunção abre a oração seguinte, se [alguém] desse. ለለ ፡ አሐዱ ፡ ወአሐዱ, a cada um e [a cada] um: repetição conservada. ኢይትሜጠው, não receberia. ይግበር é subjuntivo; depois de ይቤ o português dá a intenção, fará, como CSCO511 p.34/PDF71 (he will execute judgment).",
@@ -274,10 +274,10 @@
     {
       "unidade": "5:19",
       "geez": "ወዲበ ፡ ኵሎሙ ፡ እለ ፡ አማሰኑ ፡ ፍናዊሆሙ ፡ ወምክሮሙ ፡ እምቅድመ ፡ አይኅ ፡ ኢተንሥአ ፡ ገጾሙ ፡ ዘእንበለ ፡ ለኖኅ ፡ ባሕቲቱ ፡ እስመ ፡ ተንሥአ ፡ ሎቱ ፡ ገጹ ፡ በእንተ ፡ ውሉዱ ፡ እለ ፡ አድኀኖሙ ፡ እምነ ፡ ማየ ፡ አይኅ ፡ በእንቲአሁ ፡ እስመ ፡ ጻድቅት ፡ ይእቲ ፡ ልቡ ፡ በኵሉ ፡ ፍናዊሁ ። በከመ ፡ እዙዝ ፡ በእንቲአሁ ፡ ወኢተዐደወ ፡ እምኵሉ ፡ ዘሥሩዕ ፡ ሎቱ ።",
-      "portugues": "E a respeito de todos os que corromperam seus caminhos e seu conselho antes do dilúvio, não se fez acepção da pessoa deles, exceto de Noh somente; pois se fez acepção da pessoa dele por causa de seus filhos, que ele salvou da água do dilúvio por causa dele, pois o seu coração era justo em todos os seus caminhos, como foi ordenado a respeito dele; e não se afastou de nada do que lhe foi ordenado.",
+      "portugues": "E a respeito de todos os que corromperam seus caminhos e seu conselho antes do dilúvio, não se fez acepção da pessoa deles, exceto de Noh somente; pois se fez acepção da pessoa dele por causa de seus filhos, que ele salvou da água do dilúvio por causa dele, pois o seu coração era justo em todos os seus caminhos, como foi mandado a respeito dele; e não se afastou de nada do que lhe foi ordenado.",
       "nota_id": "J05-N19",
       "nota_titulo": "Acepção a favor de Noh",
-      "nota": "CSCO510 p.28-34/PDF45-51, 5:19. O verso repete, no passivo, a expressão de 5:16, ነሥአ ፡ ገጸ, levantar o rosto. O mesmo português foi mantido para que a repetição apareça: em 5:16 Deus não faz acepção; aqui ela é feita a favor de Noh. Não se suavizou a passagem. Quem salvou os filhos, Noh ou Deus, não está dito; o português conserva o ele ambíguo. ምክር, conselho, plano: CSCO511 p.34/PDF71. ኢተዐደወ ፡ እምኵሉ, não se afastou de nada, taʿadawa com እም-.",
+      "nota": "CSCO510 p.28-34/PDF45-51, 5:19. O verso repete, no passivo, a expressão de 5:16, ነሥአ ፡ ገጸ, levantar o rosto. O mesmo português foi mantido para que a repetição apareça: em 5:16 Deus não faz acepção; aqui ela é feita a favor de Noh. Não se suavizou a passagem. Quem salvou os filhos, Noh ou Deus, não está dito; o português conserva o ele ambíguo. ምክር, conselho, plano: CSCO511 p.34/PDF71. ኢተዐደወ ፡ እምኵሉ, não se afastou de nada, taʿadawa com እም-. እዙዝ: mandado (አዘዘ), e ዘሥሩዕ: o que foi ordenado (ሠርዐ); duas raízes, duas palavras (F79).",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.28-34/PDF45-51; Ran HaCohen F35, retificações em trabalho"
     },
@@ -294,7 +294,7 @@
     {
       "unidade": "5:21",
       "geez": "ወአዘዞ ፡ ለኖኅ ፡ ይግበር ፡ ሎቱ ፡ ታቦተ ፡ ከመ ፡ ያድኅኖ ፡ እምነ ፡ ማየ ፡ አይኅ ።",
-      "portugues": "E ordenou a Noh que fizesse para si uma arca, para salvá-lo[?] da água do dilúvio.",
+      "portugues": "E mandou a Noh que fizesse para si uma arca, para salvá-lo[?] da água do dilúvio.",
       "nota_id": "J05-N21",
       "nota_titulo": "Arca e a quem salvar",
       "nota": "CSCO510 p.28-34/PDF45-51, 5:21. ታቦት, arca: Leslau tābot p.570/PDF622, imagem aberta; a mesma palavra designa a arca da aliança. ያድኅኖ, subjuntivo com objeto 3ms: o sujeito pode ser Noh, salvar a si mesmo, ou Egziabher, salvá-lo. CSCO511 p.35/PDF72 registra as duas leituras. O aparato CSCO510 p.33/PDF50 traz ይድኅን, que se salve, no manuscrito 12, e + ሎቱ em 58; a forma impressa continua ambígua. [?].",
@@ -304,7 +304,7 @@
     {
       "unidade": "5:22",
       "geez": "ወገብረ ፡ ኖኅ ፡ ታቦተ ፡ በኵሉ ፡ በከመ ፡ አዘዞ ፡ በክልኤቱ ፡ ኢዮቤልዉ ፡ ዓመታት ፡ በኃምስ ፡ ሱባዔ ፡ በኃምስ ፡ ዓመቱ ።",
-      "portugues": "E Noh fez a arca em tudo como ele lhe ordenou, nos dois jubileus de anos[?], na quinta semana, no seu quinto ano.",
+      "portugues": "E Noh fez a arca em tudo como ele lhe mandou, nos dois jubileus de anos[?], na quinta semana, no seu quinto ano.",
       "nota_id": "J05-N22",
       "nota_titulo": "Dois jubileus",
       "nota": "CSCO510 p.28-34/PDF45-51, 5:22. O impresso traz በክልኤቱ ፡ ኢዮቤልዉ ፡ ዓመታት, nos dois jubileus de anos. CSCO511 p.35/PDF72 informa que todos os manuscritos leem dois e emenda para vigésimo sétimo jubileu, pela cronologia do livro. A emenda não entrou no texto; a data fica com [?]. O aparato CSCO510 p.33/PDF50 não traz outro numeral: registra ዓመታት]-ታተ 12 17 20 21 25, ዓመት 63, e ኢዮቤልዉ] + ዘ 58. VanderKam observa que ዓመታት depois de ኢዮቤልዉ é estranho nas fórmulas de data e que o hebraico correspondente, šnym, pode ser lido anos ou dois; por isso a marca fica depois de anos e cobre as duas palavras.",
@@ -315,10 +315,10 @@
       "unidade": "5:23",
       "geez": "ወቦአ ፡ በሳድስ ፡ ሎቱ ፡ በካልእ ፡ ወርኅ ፡ በሠርቁ ፡ ለካልእ ፡ ወርኅ ፡ እስከ ፡ አመ ፡ ዐሡሩ ፡ ወሰዱሱ ፡ ቦአ ፡ ውእቱ ፡ ወኵሉ ፡ ዘአባእነ ፡ ሎቱ ፡ ወስተ ፡ ታቦት ። ወዐጸዎ ፡ እግዚአብሔር ፡ እንተ ፡ አፍአሁ ፡ በዐሡሩ ፡ ወሰቡዑ ፡ ምሴት ።",
       "geez_recebido": "ወቦአ ፡ በሳድስ ፡ ሎቱ ፡ በካልእ ፡ ወርኅ ፡ በሠርቁ ፡ ለካልእ ፡ ወርኅ ፡ እስከ ፡ አመ ፡ ዐሡሩ ፡ ወሰዱሱ ፡ ቦአ ፡ ውእቱ ፡ ወኵሉ ፡ ዘአባእነ ፡ ሎቱ ፡ ወስተ ፡ ታቦት ። ወዐጸዎ ፡ እግዚአብሔር ፡ እንተ ፡ አፍኣሁ ፡ በዐሡሩ ፡ ወሰቡዑ ፡ ምሴት ።",
-      "portugues": "E entrou no sexto [ano] dele, no segundo mês, no início do segundo mês[?], até o dia dez e seis; entrou ele e tudo o que trouxemos para dentro para ele, na arca. E Egziabher o fechou por fora dele, no dez e sete, à tarde.",
+      "portugues": "E entrou no sexto [ano] dele, no segundo mês, no início do segundo mês[?], até o décimo sexto [dia]; entrou ele e tudo o que trouxemos para dentro para ele, na arca. E Egziabher o fechou por fora dele, no décimo sétimo [dia], à tarde.",
       "nota_id": "J05-N23",
       "nota_titulo": "Sexto ano e início do mês",
-      "nota": "CSCO510 p.28-34/PDF45-51, 5:23. በሳድስ ፡ ሎቱ, no sexto dele: [ano] suprido pela fórmula de data do capítulo, 5:22 በኃምስ ፡ ዓመቱ e 5:31 በሳብዕ ፡ ዓመቱ ፡ ሎቱ; CSCO511 p.35/PDF72 também supre year. O aparato CSCO510 p.33/PDF50 não tem manuscrito com ዓመት; vários leem ሳድሱ, 17 20 35 39 48 58 63. Marca [?] retirada na revisão F49, 09/12/2026. ሠርቀ/ሠርቁ ፡ ለወርኅ: início do mês [?], a forma fixada no glossário, com a alternativa lua nova; Leslau śarq p.534/PDF586, imagem aberta em 09/12/2026: śarq, rising (of stars, sun, new moon), day of a new moon, beginning of a month; a locução śarqa warḫ, new moon. ወስተ é erro do próprio impresso por ውስተ, mantido como recebido segundo a conferência de 08/12/2026. ዘአባእነ, o que trouxemos para dentro, como em 2-3. ወዐጸዎ ፡ ... ፡ እንተ ፡ አፍአሁ: objeto -o e sufixo -hu, ambos de 3ms: o fechou por fora dele. Leslau ʿaṣawa I p.75/PDF127, coluna b: close, shut, shut up, confine; ʾafʾā p.9/PDF61. A arca é feminina no capítulo (ተለዐለት 5:26, ወሖረት 5:28, አርኀዋ 5:32); o aparato CSCO510 p.33/PDF50 registra o feminino só em parte dos manuscritos: ዐጸዋ 17, አፍአሃ 17 25 35, አፍአሃ ፡ ለታቦት 20. O impresso tem o masculino, e o referente mais provável é Noh. CSCO511 p.35/PDF72 (nota que imprime Gênesis 7:17) registra o hebraico atrás dele e diz que Jubileus concorda com o grego ἔξωθεν αὐτοῦ, por fora dele. O primeiro português tinha a fechou, pela arca. Números dez e seis, dez e sete, literais. Transcrição corrigida contra o impresso: recebido አፍኣሁ, impresso አፍአሁ; CSCO510 p.33/PDF50, linha 9, ampliação; lema do aparato አፍአሁ; Leslau ʾafʾā p.9/PDF61. Terceira letra አ, igual à primeira letra da palavra; não ኣ.",
+      "nota": "CSCO510 p.28-34/PDF45-51, 5:23. በሳድስ ፡ ሎቱ, no sexto dele: [ano] suprido pela fórmula de data do capítulo, 5:22 በኃምስ ፡ ዓመቱ e 5:31 በሳብዕ ፡ ዓመቱ ፡ ሎቱ; CSCO511 p.35/PDF72 também supre year. O aparato CSCO510 p.33/PDF50 não tem manuscrito com ዓመት; vários leem ሳድሱ, 17 20 35 39 48 58 63. Marca [?] retirada na revisão F49, 09/12/2026. ሠርቀ/ሠርቁ ፡ ለወርኅ: início do mês [?], a forma fixada no glossário, com a alternativa lua nova; Leslau śarq p.534/PDF586, imagem aberta em 09/12/2026: śarq, rising (of stars, sun, new moon), day of a new moon, beginning of a month; a locução śarqa warḫ, new moon. ወስተ é erro do próprio impresso por ውስተ, mantido como recebido segundo a conferência de 08/12/2026. ዘአባእነ, o que trouxemos para dentro, como em 2-3. ወዐጸዎ ፡ ... ፡ እንተ ፡ አፍአሁ: objeto -o e sufixo -hu, ambos de 3ms: o fechou por fora dele. Leslau ʿaṣawa I p.75/PDF127, coluna b: close, shut, shut up, confine; ʾafʾā p.9/PDF61. A arca é feminina no capítulo (ተለዐለት 5:26, ወሖረት 5:28, አርኀዋ 5:32); o aparato CSCO510 p.33/PDF50 registra o feminino só em parte dos manuscritos: ዐጸዋ 17, አፍአሃ 17 25 35, አፍአሃ ፡ ለታቦት 20. O impresso tem o masculino, e o referente mais provável é Noh. CSCO511 p.35/PDF72 (nota que imprime Gênesis 7:17) registra o hebraico atrás dele e diz que Jubileus concorda com o grego ἔξωθεν αὐτοῦ, por fora dele. O primeiro português tinha a fechou, pela arca. Décimo sexto e décimo sétimo [dia], literal dez e seis, dez e sete, na forma portuguesa (F69). Transcrição corrigida contra o impresso: recebido አፍኣሁ, impresso አፍአሁ; CSCO510 p.33/PDF50, linha 9, ampliação; lema do aparato አፍአሁ; Leslau ʾafʾā p.9/PDF61. Terceira letra አ, igual à primeira letra da palavra; não ኣ.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.28-34/PDF45-51; Ran HaCohen F35, retificações em trabalho"
     },
@@ -347,10 +347,10 @@
       "unidade": "5:26",
       "geez": "ወልህቀ ፡ ማያት ፡ ዲበ ፡ ምድር ፡ ዐሠርተ ፡ ወኃምስተ ፡ በእመት ፡ ተለዐለ ፡ ማያት ፡ ዲበ ፡ ኵሉ ፡ ደብር ፡ ነዋኅ ፡ ወተለዐለት ፡ ታቦት ፡ እምዲበ ፡ ምድር ፡ ወታንሶሱ ፡ ዲበ ፡ ገጸ ፡ ማያት ።",
       "geez_recebido": "ወልህቅ ፡ ማያት ፡ ዲበ ፡ ምድር ፡ ዐሠርተ ፡ ወኃምስተ ፡ በእመት ፡ ተለዐለ ፡ ማያት ፡ ዲበ ፡ ኵሉ ፡ ደብር ፡ ነዋኅ ፡ ወተለዐለት ፡ ታቦት ፡ እምዲበ ፡ ምድር ፡ ወታንሶሱ ፡ ዲበ ፡ ገጸ ፡ ማያት ።",
-      "portugues": "E as águas cresceram sobre a terra; dez e cinco côvados as águas se elevaram sobre todo monte alto; e a arca se elevou de sobre a terra e andava sobre a face das águas.",
+      "portugues": "E as águas cresceram sobre a terra; quinze côvados as águas se elevaram sobre todo monte alto; e a arca se elevou de sobre a terra e andava sobre a face das águas.",
       "nota_id": "J05-N26",
       "nota_titulo": "Quinze côvados",
-      "nota": "CSCO510 p.28-34/PDF45-51, 5:26. ዐሠርተ ፡ ወኃምስተ, dez e cinco, literal. ነዋኅ, alto: CSCO511 p.35/PDF72 comenta a posição do adjetivo. ታንሶሱ, andava: o mesmo verbo de 5:2, ʾansosawa, Leslau p.517/PDF569; a arca anda sobre a água, sem trocar por flutuar. Transcrição corrigida contra o impresso: recebido ወልህቅ, impresso ወልህቀ; CSCO510 p.33/PDF50, linha 14, ampliação; lema do aparato ልህቀ; Leslau ləhqa p.309/PDF361. Última letra ቀ, não ቅ: perfeito cresceu.",
+      "nota": "CSCO510 p.28-34/PDF45-51, 5:26. ዐሠርተ ፡ ወኃምስተ, quinze, literal dez e cinco (F69). ነዋኅ, alto: CSCO511 p.35/PDF72 comenta a posição do adjetivo. ታንሶሱ, andava: o mesmo verbo de 5:2, ʾansosawa, Leslau p.517/PDF569; a arca anda sobre a água, sem trocar por flutuar. Transcrição corrigida contra o impresso: recebido ወልህቅ, impresso ወልህቀ; CSCO510 p.33/PDF50, linha 14, ampliação; lema do aparato ልህቀ; Leslau ləhqa p.309/PDF361. Última letra ቀ, não ቅ: perfeito cresceu.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.28-34/PDF45-51; Ran HaCohen F35, retificações em trabalho"
     },
@@ -399,17 +399,17 @@
       "unidade": "5:31",
       "geez": "ወነጸፈ ፡ ማያት ፡ እመልዕልተ ፡ ምድር ። በሱባዔ ፡ ኃምስ ፡ በሳብዕ ፡ ዓመቱ ፡ ሎቱ ። ወአመ ፡ ዓሡሩ ፡ ወሰቡዑ ፡ ዕለት ፡ ለካልእ ፡ ወርኅ ፡ የብሰት ፡ ምድር ።",
       "geez_recebido": "ወነጸፈ ፡ ማያት ፡ እመልዕልተ ፡ ምድር ። በሱባዔ ፡ ኃምስ ፡ በሳብዕ ፡ ዓመቱ ፡ ሎቱ ፡ ወአመ ፡ ዓሡሩ ፡ ወሰቡዑ ፡ ዕለት ፡ ለካልእ ፡ ወርኅ ፡ የብሰት ፡ ምድር ።",
-      "portugues": "E as águas secaram de sobre a terra na quinta semana, no seu sétimo ano. E no dia dez e sete do segundo mês a terra ficou seca.",
+      "portugues": "E as águas secaram de sobre a terra na quinta semana, no seu sétimo ano. E no décimo sétimo dia do segundo mês a terra ficou seca.",
       "nota_id": "J05-N31",
       "nota_titulo": "Secar",
-      "nota": "CSCO510 p.28-34/PDF45-51, 5:31. ነጸፈ, secar: Leslau naḍafa p.387/PDF439, imagem aberta; o texto grafa com ጸ. የብሰት, ficou seca. በሳብዕ ፡ ዓመቱ ፡ ሎቱ tem o sufixo -u e o dativo ሎቱ, ambos de 3ms; o português dá um só possessivo, seu. A pontuação ። depois de ሎቱ foi reposta pelo impresso (ver abaixo). CSCO511 p.36/PDF73 observa que as versões bíblicas de Gênesis 8:14 trazem outro número; o impresso tem dez e sete e foi seguido. Transcrição corrigida contra o impresso: recebido ሎቱ ፡, impresso ሎቱ ።; CSCO510 p.34/PDF51, linha 10; sem lema no aparato. Pontuação: o impresso fecha a frase com ። depois de ሎቱ. Sem mudança de palavra; afeta a divisão das frases.",
+      "nota": "CSCO510 p.28-34/PDF45-51, 5:31. ነጸፈ, secar: Leslau naḍafa p.387/PDF439, imagem aberta; o texto grafa com ጸ. የብሰት, ficou seca. በሳብዕ ፡ ዓመቱ ፡ ሎቱ tem o sufixo -u e o dativo ሎቱ, ambos de 3ms; o português dá um só possessivo, seu. A pontuação ። depois de ሎቱ foi reposta pelo impresso (ver abaixo). CSCO511 p.36/PDF73 observa que as versões bíblicas de Gênesis 8:14 trazem outro número; o impresso tem dez e sete, décimo sétimo (F69), e foi seguido. Transcrição corrigida contra o impresso: recebido ሎቱ ፡, impresso ሎቱ ።; CSCO510 p.34/PDF51, linha 10; sem lema no aparato. Pontuação: o impresso fecha a frase com ። depois de ሎቱ. Sem mudança de palavra; afeta a divisão das frases.",
       "estado": "rascunho",
       "texto_base": "Ge’ez de VanderKam CSCO510 p.28-34/PDF45-51; Ran HaCohen F35, retificações em trabalho"
     },
     {
       "unidade": "5:32",
       "geez": "ወአመ ፡ ዕሥራ ፡ ወሰቡዑ ፡ ሎቱ ፡ አርኀዋ ፡ ለታቦት ፡ ወፈነወ ፡ እምውስቴታ ፡ አራዊተ ፡ ወአዕዋፈ ፡ ወዘይትሐወስ ።",
-      "portugues": "E no vinte e sete dele, ele abriu a arca e enviou de dentro dela os animais selvagens, as aves e o que se move.",
+      "portugues": "E no vinte e sete dele, abriu a arca e enviou de dentro dela os animais selvagens, as aves e o que se move.",
       "nota_id": "J05-N32",
       "nota_titulo": "Vinte e sete",
       "nota": "CSCO510 p.28-34/PDF45-51, 5:32. ዕሥራ ፡ ወሰቡዑ ፡ ሎቱ, no vinte e sete dele, isto é, do mês. CSCO511 p.36/PDF73 discute este número junto com o de 5:31. አራዊት, animais selvagens; ዘይትሐወስ, o que se move.",

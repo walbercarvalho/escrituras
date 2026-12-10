@@ -19,7 +19,7 @@ E no primeiro ano da sexta semana subiu a Salem (Salém), que [está] para o lad
 
 ወበህየ ፡ መሠጥዋ ፡ ለዲና ፡ ለወለተ ፡ ያዕቆብ ፡ ውስተ ፡ ቤተ ፡ ሴኬም ፡ ወልደ ፡ ኤሞር ፡ ኤዋዊ ፡ መኰንነ ፡ ምድር ፡ ወሰከበ ፡ ምስሌሃ ፡ ወአርኰሳ ። ወይእቲሰ ፡ ንስቲት ፡ ወለተ ፡ ዐሠርቱ ፡ ወክልኤቱ ፡ ዓመት ።
 
-E ali arrebataram Dina, filha de Yaaqob, para a casa de Sekem (Siquém), filho de Emor (Hamor), o Ewawi (heveu), governante da terra; e ele deitou-se com ela e tornou-a impura; e ela, porém, [era] pequena, filha de doze anos.
+E ali arrebataram Dina, filha de Yaaqob, para a casa de Sekem (Siquém), filho de Emor (Hamor), o Ewawi (heveu), governante da terra; e deitou-se com ela e tornou-a impura; e ela, porém, [era] pequena, filha de doze anos.
 
 [Nota J30-N02](#j30-n02)
 
@@ -27,7 +27,7 @@ E ali arrebataram Dina, filha de Yaaqob, para a casa de Sekem (Siquém), filho d
 
 ወአስተብቍዐ ፡ እምኀበ ፡ አቡሃ ፡ ትትወሀብ ፡ ሎቱ ፡ ብእሲተ ፡ ወእምኀበ ፡ አኃዊሃ ፡ ብእሲተ ፡ ሎቱ ። ወተምዕዐ ፡ ያዕቆብ ፡ ወውሉዱ ፡ በእንተ ፡ ዕደወ ፡ ሰቂማ ፡ እስመ ፡ አርኰስዋ ፡ ለዲና ፡ እኅቶሙ ፡ ወተናገሩ ፡ ምስሌሆሙ ፡ በእከይ ፡ ወሐብለይዎሙ ፡ ወአስፈጥዎሙ ።
 
-E ele rogou ao pai dela que lhe fosse dada [por] mulher, e aos irmãos dela, [por] mulher para ele. E Yaaqob e os seus filhos iraram-se por causa dos homens de Saqima (Siquém), pois tornaram impura Dina, irmã deles; e falaram com eles com maldade, e enganaram-nos e seduziram-nos.
+E rogou ao pai dela que lhe fosse dada [por] mulher, e aos irmãos dela, [por] mulher para ele. E Yaaqob e os seus filhos iraram-se por causa dos homens de Saqima (Siquém), pois tornaram impura Dina, irmã deles; e falaram com eles com maldade, e enganaram-nos e seduziram-nos.
 
 [Nota J30-N03](#j30-n03)
 
@@ -91,7 +91,7 @@ E não há para esta lei limite de dias, e não há remissão nem perdão algum,
 
 ወአንተኒ ፡ ሙሴ ፡ አዝዞሙ ፡ ለደቂቀ ፡ እስራኤል ፡ ወአስምዕ ፡ ላዕሌሆሙ ፡ ከመ ፡ ኢየሀቡ ፡ እምነ ፡ አዋልዲሆሙ ፡ ለአሕዛብ ፡ ወከመ ፡ ኢይንሥኡ ፡ እምአዋልደ ፡ አሕዛብ ፡ እስመ ፡ ምኑን ፡ ውእቱ ፡ በቅድመ ፡ እግዚአብሔር ።
 
-E tu, Muse, ordena aos filhos de Esrael e testemunha contra eles que não deem das suas filhas às nações e que não tomem das filhas das nações, pois [isso] é desprezível diante de Egziabher.
+E tu também, Muse, manda aos filhos de Esrael e testemunha contra eles que não deem das suas filhas às nações e que não tomem das filhas das nações, pois [isso] é desprezível diante de Egziabher.
 
 [Nota J30-N11](#j30-n11)
 
@@ -139,7 +139,7 @@ E não há acepção de pessoa, e não há favorecimento de pessoa, e não há r
 
 በእንተዝ ፡ አዘዝኩከ ፡ እንዘ ፡ እብል ፡ አስምዕ ፡ ዛተ ፡ ስምዐ ፡ ላዕለ ፡ እስራኤል ። ርኢ ፡ ዘከመ ፡ ኮነ ፡ ለሰቂሞን ፡ ወለውሉዳ ፡ ዘከመ ፡ ተውህበት ፡ ውስተ ፡ እደ ፡ ክልኤሆሙ ፡ ደቂቀ ፡ ያዕቆብ ፡ ወቀተልዎሙ ፡ በጻዕር ፡ ወኮነቶሙ ፡ ጽድቀ ፡ ወተጽሕፎሙ ፡ ለጽድቅ ።
 
-Por isso te ordenei, dizendo: Testemunha este testemunho contra Esrael: vê como aconteceu a Saqimon e aos seus filhos, como foi entregue na mão dos dois filhos de Yaaqob, e mataram-nos com tormento; e foi-lhes justiça, e foi-lhes escrito para justiça.
+Por isso te mandei, dizendo: Testemunha este testemunho contra Esrael: vê como aconteceu a Saqimon e aos seus filhos, como foi entregue na mão dos dois filhos de Yaaqob, e mataram-nos com tormento; e foi-lhes justiça, e foi-lhes escrito para justiça.
 
 [Nota J30-N17](#j30-n17)
 
@@ -171,7 +171,7 @@ E nós lembramos a justiça que o ser humano fez na sua vida, em todos os tempos
 
 ኵሎ ፡ ዘንተ ፡ ነገረ ፡ ጸሐፍኩ ፡ ለከ ፡ ወአዘዝኩከ ፡ ከመ ፡ ትንግር ፡ ለውሉደ ፡ እስራኤል ፡ ከመ ፡ ኢይግበሩ ፡ አበሳ ፡ ወኢይትዐደዉ ፡ ሥርዐተ ፡ ወኢይንሥቱ ፡ ኪዳነ ፡ እንተ ፡ ተሠርዐት ፡ ሎሙ ፡ ከመ ፡ ይግበርዋ ፡ ወይጸሐፉ ፡ አዕርክተ ፡
 
-Todo este relato escrevi para ti, e te ordenei que digas aos filhos de Esrael que não façam transgressão, e não transgridam a ordenação, e não rompam a aliança que foi ordenada para eles, para que a façam e sejam escritos amigos.
+Todo este relato escrevi para ti, e te mandei que contes aos filhos de Esrael que não façam transgressão, e não transgridam a ordenação, e não rompam a aliança que foi ordenada para eles, para que a façam e sejam escritos amigos.
 
 [Nota J30-N21](#j30-n21)
 
@@ -203,7 +203,7 @@ E tiraram Dina, irmã deles, da casa de Sekem, e levaram cativo tudo o que havia
 
 ወተናገረ ፡ ምስሌሆሙ ፡ በእንተ ፡ ዘቀተሉ ፡ ሀገረ ፡ እስመ ፡ ፈርሀ ፡ እምእለ ፡ ይነብሩ ፡ ምድረ ፡ እምእለ ፡ ከነናዊያን ፡ ወፈሪዛዊያን ።
 
-E ele falou com eles por terem matado a cidade, pois temeu os que habitam a terra, os Kananawiyan e os Farizawiyan (ferezeus).
+E falou com eles por terem matado a cidade, pois temeu os que habitam a terra, os Kananawiyan e os Farizawiyan (ferezeus).
 
 [Nota J30-N25](#j30-n25)
 

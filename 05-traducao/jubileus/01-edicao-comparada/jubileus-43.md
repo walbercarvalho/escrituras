@@ -11,7 +11,7 @@ Formato: ge’ez acima do português; suplementos em colchetes; [?] remete às n
 
 ወገብረ ፡ በከመ ፡ ይቤሎ ፡ ዮሴፍ ፡ ወመልአ ፡ ሎሙ ፡ አሕስሊሆሙ ፡ ኵሎ ፡ ሲሲተ ፡ ወወርቆሙኒ ፡ ወደየ ፡ ውስተ ፡ አሕስሊሆሙ ፡ ወኮራ ፡ ወደየ ፡ ውስተ ፡ ሐስለ ፡ ብንያም ።
 
-E ele fez como Yosef lhe dissera, e encheu-lhes todos os sacos deles de alimento, e o ouro deles também pôs nos sacos deles, e a taça pôs no saco de Benyam.
+E fez como Yosef lhe dissera, e encheu-lhes todos os sacos deles de alimento, e o ouro deles também pôs nos sacos deles, e a taça pôs no saco de Benyam.
 
 [Nota J43-N01](#j43-n01)
 
@@ -19,7 +19,7 @@ E ele fez como Yosef lhe dissera, e encheu-lhes todos os sacos deles de alimento
 
 ወነግሀ ፡ በጽባሕ ፡ ሖሩ ፡ ወኮነ ፡ ሶበ ፡ ወፅኡ ፡ እምህየ ፡ ይቤሎ ፡ ዮሴፍ ፡ ለብእሴ ፡ ቤቱ ፡ ዴግኖሙ ፡ ሩጽ ፡ ወተጋአዞሙ ፡ እንዘ ፡ ትብል ፡ ህየንተ ፡ ሠናይት ፡ ዐሰይክሙኒ ፡ እኩየ ፡ ሰረቅሙኒ ፡ ጽዋዐ ፡ ብሩር ፡ በዘይሰቲ ፡ እግዚእየ ፡ ወአግብኦ ፡ ሊተ ፡ ለእኁሆሙ ፡ ዘይንእስ ፡ ወፍጡነ ፡ አምጽኦ ፡ ዘእንበለ ፡ እፃእ ፡ ውስተ ፡ ምኵናንየ ፡
 
-E de manhã madrugaram [e] foram. E aconteceu, quando saíram dali, Yosef disse ao homem da sua casa: Persegue-os, corre, e disputa com eles, dizendo: Em lugar do bem me pagastes o mal; roubastes-me a taça de prata em que bebe o meu senhor. E faze-me voltar o irmão deles, o menor, e depressa trá-lo, antes que eu saia para o meu tribunal.
+E de manhã madrugaram [e] foram. E aconteceu, quando saíram dali, Yosef disse ao homem da sua casa: Persegue-os, corre, e disputa com eles, dizendo: Em lugar do bem me pagastes o mal; roubastes-me a taça de prata em que bebe o meu senhor. E faze-me voltar o irmão deles, o menor, e depressa trá-lo, antes que saia para o meu tribunal.
 
 [Nota J43-N02](#j43-n02)
 
@@ -35,7 +35,7 @@ E ele correu atrás deles e disse-lhes conforme esta palavra.
 
 ወይቤልዎ ፡ ሐሰ ፡ ሎሙ ፡ ለአግብርቲከ ፡ ኢይገብሩ ፡ ዘንተሰ ፡ ነገረ ፡ ወኢይሰርቁ ፡ እምቤተ ፡ እግዚእከ ፡ ምንተኒ ፡ ንዋየ ። ወወርቀኒ ፡ ዘረከብነ ፡ ቀዲሙ ፡ ውስተ ፡ አሕስሊነ ፡ አሶጥነ ፡ ደቅከ ፡ እምድረ ፡ ከናአን ፡
 
-E disseram-lhe: Longe dos teus servos! Não farão, porém, esta coisa, e não roubarão da casa do teu senhor objeto algum. E o ouro também, que achamos antes nos nossos sacos, nós, os teus servos, o trouxemos de volta da terra de Kanaan.
+E disseram-lhe: Longe dos teus servos! Não farão, porém, esta coisa, e não roubarão da casa do teu senhor objeto algum. E o ouro também, que achamos antes nos nossos sacos, os teus servos o trouxemos de volta da terra de Kanaan.
 
 [Nota J43-N04](#j43-n04)
 
@@ -43,7 +43,7 @@ E disseram-lhe: Longe dos teus servos! Não farão, porém, esta coisa, e não r
 
 እፎ ፡ እንከ ፡ ንሰርቅ ፡ ምንተኒ ፡ ንዋየ ። ናሁ ፡ ንሕነሂ ፡ ወአሕስሊነሂ ፡ ፍትን ፡ ወበኀበ ፡ ረከብከ ፡ ጽዋዐ ፡ ውስተ ፡ ሐስለ ፡ አሐዱ ፡ ብእሲ ፡ እምኔነ ፡ ይትቀተል ፡ ወንሕነሂ ፡ ወአእዱጊነሂ ፡ ንትቀነይ ፡ ለእግዚእከ ፡
 
-Como, pois, roubaríamos objeto algum? Eis: nós e os nossos sacos também; examina, e onde achares a taça, no saco de um homem dentre nós, seja ele morto; e nós e os nossos jumentos também seremos escravos do teu senhor.
+Como, pois, roubaríamos objeto algum? Eis: nós também e os nossos sacos também; examina, e onde achares a taça, no saco de um homem dentre nós, seja morto; e nós também e os nossos jumentos também seremos escravos do teu senhor.
 
 [Nota J43-N05](#j43-n05)
 
@@ -51,7 +51,7 @@ Como, pois, roubaríamos objeto algum? Eis: nós e os nossos sacos também; exam
 
 ወይቤሎሙ ፡ አኮ ፡ ከማሁ ፡ በኀበ ፡ ብእሲ ፡ ዘረከብክዎ ፡ ኪያሁ ፡ ባሕቲቶ ፡ እነሥእ ፡ ገብረ ፡ ወአንትሙሰ ፡ ተአትዉ ፡ በሰላም ፡ ቤተክሙ ፡
 
-E disse-lhes: Não assim; o homem com quem eu a achar, a ele só tomarei como servo; e vós, porém, voltai em paz à vossa casa.
+E disse-lhes: Não assim; o homem com quem a achar, a ele só tomarei como servo; e vós, porém, voltai em paz à vossa casa.
 
 [Nota J43-N06](#j43-n06)
 
@@ -75,7 +75,7 @@ E rasgaram as suas vestes, e carregaram sobre os seus jumentos, e voltaram à ci
 
 ወይቤሎሙ ፡ ዮሴፍ ፡ እኩየ ፡ ገበርክሙ ፡ ወይቤሉ ፡ ምንተ ፡ ንበል ፡ ወምንተ ፡ ንትዋቀሥ ፡ እግዚእነ ፡ ረከበ ፡ አበሳሆሙ ፡ ለአግብርቲሁ ፡ ነየነ ፡ ንሕነ ፡ አግብርቱ ፡ ለእግዚእነ ፡ ወአእዱጊነሂ ።
 
-E Yosef disse-lhes: Mal fizestes. E disseram: Que diremos, e com que nos defenderemos? O nosso senhor achou a transgressão dos seus servos; eis-nos: nós somos servos do nosso senhor, e os nossos jumentos também.
+E Yosef disse-lhes: Mal fizestes. E disseram: Que diremos, e [com] que nos defenderemos? O nosso senhor achou a transgressão dos seus servos; eis-nos: nós somos servos do nosso senhor, e os nossos jumentos também.
 
 [Nota J43-N09](#j43-n09)
 
@@ -91,7 +91,7 @@ E Yosef disse-lhes: Eu, porém, temo Egziabher; vós, porém, ide às vossas cas
 
 ወይቤ ፡ ይሁዳ ፡ ላዕሌየ ፡ እግዚኦ ፡ እትናገር ፡ ገብርከ ፡ ቃለ ፡ ውስተ ፡ እዝነ ፡ እግዚእየ ። ክልኤተ ፡ አኀወ ፡ ወለደት ፡ እሙ ፡ ለገብርከ ፡ ለአቡነ ፡ ለነ ፡ አሐዱ ፡ ወፅአ ፡ ወተገድፈ ፡ ወአልቦ ፡ ዘረከቦ ፡ ወውእቱ ፡ ባሕቲቱ ፡ ተረፈ ፡ ለእሙ ። ወገብርከኒ ፡ አቡነ ፡ ያፈቅሮ ፡ ወነፍሱኒ ፡ እስርት ፡ እምነፍሰዝ ፡
 
-E Yehuda disse: Sobre mim, senhor! Fale eu, o teu servo, uma palavra ao ouvido do meu senhor. Dois irmãos deu à luz a mãe do teu servo, nosso pai; um saiu e foi lançado fora, e não há quem o achou, e ele só ficou à mãe dele; e o teu servo também, nosso pai, ama-o, e a alma dele também está atada à alma deste.
+E Yehuda disse: Sobre mim, senhor! Fale [eu], o teu servo, uma palavra ao ouvido do meu senhor. Dois irmãos deu à luz a mãe do teu servo, nosso pai, de nós; um saiu e foi lançado fora, e não há quem o achou, e ele só ficou à mãe dele; e o teu servo também, nosso pai, ama-o, e a alma dele também está atada à alma deste.
 
 [Nota J43-N11](#j43-n11)
 
@@ -99,7 +99,7 @@ E Yehuda disse: Sobre mim, senhor! Fale eu, o teu servo, uma palavra ao ouvido d
 
 ወይከውን ፡ እምከመ ፡ ሖርነ ፡ ኀበ ፡ ገብርከ ፡ አቡነ ፡ ወእምከመ ፡ ኢሀሎ ፡ ምስሌነ ፡ ወሬዛ ፡ ይመውት ፡ ወንቀጽዕ ፡ አባነ ፡ በሐዘን ፡ እስከ ፡ ለመዊት ፡
 
-E será: quando formos ao teu servo, nosso pai, e quando o jovem não estiver conosco, ele morrerá, e prostraremos o nosso pai em tristeza até a morte.
+E será: quando formos ao teu servo, nosso pai, e quando o jovem não estiver conosco, morrerá, e prostraremos o nosso pai em tristeza até a morte.
 
 [Nota J43-N12](#j43-n12)
 
@@ -107,7 +107,7 @@ E será: quando formos ao teu servo, nosso pai, e quando o jovem não estiver co
 
 ወእነብር ፡ አነ ፡ ባሕቱ ፡ ገብርከ ፡ ህየንቴሁ ፡ ለሕፃን ፡ ገብረ ፡ ለእግዚእየ ። ወይሖር ፡ ወሬዛ ፡ ምስለ ፡ አኀዊሁ ፡ እስመ ፡ ተሐበይክዎ ፡ እምእዴሁ ፡ ለገብርከ ፡ አቡነ ፡ ለነ ፡ ወለእመ ፡ ኢያግባእክዎ ፡ ይኤብስ ፡ ገብርከ ፡ ለአቡነ ፡ ኵሎን ፡ መዋዕለ ፡
 
-E ficarei eu, porém, o teu servo, em lugar do menino, [como] servo do meu senhor; e vá o jovem com os seus irmãos, pois fiquei por fiador dele da mão do teu servo, nosso pai; e, se não o fizer voltar, transgrida o teu servo contra o nosso pai todos os dias.
+E ficarei eu, porém, o teu servo, em lugar do menino, [como] servo do meu senhor; e vá o jovem com os seus irmãos, pois fiquei por fiador dele da mão do teu servo, nosso pai, de nós; e, se não o fizer voltar, transgrida o teu servo contra o nosso pai todos os dias.
 
 [Nota J43-N13](#j43-n13)
 
@@ -131,7 +131,7 @@ E falou com eles segundo a língua hebraica, e abraçou os pescoços deles e cho
 
 ወይቤሎሙ ፡ ኢትብክዩ ፡ ላዕሌየ ፡ አፍጥኑ ፡ ወአምጽእዎ ፡ ለአቡየ ፡ ኀቤየ ፡ ወእርአዮ ፡ ዘእንበለ ፡ እሙት ፡ ወአዕይንቲሁኒ ፡ ለእኁየ ፡ ብንያም ፡ እንዘ ፡ ይሬእያ ።
 
-E disse-lhes: Não choreis sobre mim; apressai-vos e trazei o meu pai a mim, e que eu o veja antes que eu morra, e enquanto os olhos do meu irmão Benyam também estão vendo.
+E disse-lhes: Não choreis sobre mim; apressai-vos e trazei o meu pai a mim, e que o veja antes que [eu] morra, e enquanto os olhos do meu irmão Benyam também estão vendo.
 
 [Nota J43-N16](#j43-n16)
 
@@ -265,7 +265,7 @@ CSCO510 p.224-228/PDF241-245, 43:10. ቅኑየ: escravo, da raiz de ተቀንየ
 
 ### J43-N11: Sobre mim; fale eu; mãe do teu servo; lançado fora; atada
 
-CSCO510 p.224-228/PDF241-245, 43:11. ላዕሌየ: sobre mim, literal; Charles explicou a palavra como tradução errada do hebraico bî de Gn 44:18, por favor, lido como em mim, e o CSCO511 p.285/PDF322 julga que ele está certo; o texto fica literal. እትናገር: fale eu, primeira pessoa, com ገብርከ como aposto; o primeiro português pôs a terceira pessoa; o Gênesis etíope de 44:18 também tem a primeira. እዝነ: ouvido, singular. ወለደት ፡ እሙ ፡ ለገብርከ ፡ ለአቡነ: a mãe do teu servo, nosso pai; a construção admite também deu à luz para o teu servo, nosso pai, que é a leitura do inglês (CSCO511 p.285-286/PDF322-323) e de Gn 44:27. ተገድፈ: foi lançado fora (Leslau gadafa, tagadfa p.181/PDF233: cast away, abandon; passivo também go astray); o inglês dá been lost. እስርት: atada (ʾasara p.44/PDF96: tie, bind). እምነፍሰዝ: à alma deste, ነፍሰ pelo impresso; a transcrição recebida o omitia. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido እምነፍዝ, impresso እምነፍሰዝ; CSCO510 p.226/PDF243, linha 15, ampliação a 7x; lema do aparato ነፍሰ (መንፈሰ 9 38). Letra ሰ omitida, igual ao ሰ de እስርት na mesma linha: da alma deste.
+CSCO510 p.224-228/PDF241-245, 43:11. ላዕሌየ: sobre mim, literal; Charles explicou a palavra como tradução errada do hebraico bî de Gn 44:18, por favor, lido como em mim, e o CSCO511 p.285/PDF322 julga que ele está certo; o texto fica literal. እትናገር: fale eu, primeira pessoa, com ገብርከ como aposto; o primeiro português pôs a terceira pessoa; o Gênesis etíope de 44:18 também tem a primeira. እዝነ: ouvido, singular. ወለደት ፡ እሙ ፡ ለገብርከ ፡ ለአቡነ: a mãe do teu servo, nosso pai; a construção admite também deu à luz para o teu servo, nosso pai, que é a leitura do inglês (CSCO511 p.285-286/PDF322-323) e de Gn 44:27. ተገድፈ: foi lançado fora (Leslau gadafa, tagadfa p.181/PDF233: cast away, abandon; passivo também go astray); o inglês dá been lost. እስርት: atada (ʾasara p.44/PDF96: tie, bind). እምነፍሰዝ: à alma deste, ነፍሰ pelo impresso; a transcrição recebida o omitia. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido እምነፍዝ, impresso እምነፍሰዝ; CSCO510 p.226/PDF243, linha 15, ampliação a 7x; lema do aparato ነፍሰ (መንፈሰ 9 38). Letra ሰ omitida, igual ao ሰ de እስርት na mesma linha: da alma deste. ለአቡነ ፡ ለነ: nosso pai, de nós; o dativo ለነ repete o possessivo e fica no português.
 
 <a id="j43-n12"></a>
 
@@ -277,7 +277,7 @@ CSCO510 p.224-228/PDF241-245, 43:12. ወእምከመ: e quando, repetido no ge'e
 
 ### J43-N13: Ficar; porém; menino; fiador; transgredir
 
-CSCO510 p.224-228/PDF241-245, 43:13. ወእነብር: e ficarei, pelo impresso; a transcrição recebida tinha ወእገብር, variante dos manuscritos 39 42 47 48. ባሕቱ: porém, no sentido de antes, pelo contrário (CSCO511 p.286/PDF323). ሕፃን: menino (Leslau ḥəḍān p.226/PDF278: infant, young child). ተሐበይክዎ: fiquei por fiador dele, como o glossário (35:26); Charles quis emendar por Gn 44:32, e o CSCO511 não muda. ይኤብስ ፡ ገብርከ: transgrida o teu servo, ገብርከ pelo impresso; a transcrição recebida tinha ገበርከ. ኵሎን ፡ መዋዕለ: todos os dias; o inglês dá forever. Transcrição corrigida contra o impresso: recebido ወእገብር, impresso ወእነብር; CSCO510 p.227/PDF244, linha 3, ampliação a 8x; lema do aparato እነብር (እገብር 39 42 47 48). Segunda letra ነ, igual à de ለአቡነ na linha 5; a forma recebida é a variante de quatro manuscritos: e ficarei eu. Transcrição corrigida contra o impresso: recebido ገበርከ, impresso ገብርከ; CSCO510 p.227/PDF244, linha 6, ampliação a 8x; sem lema. Segunda letra ብ, de sexta ordem, igual à de ገብርከ nas linhas 3 e 5: o teu servo.
+CSCO510 p.224-228/PDF241-245, 43:13. ወእነብር: e ficarei, pelo impresso; a transcrição recebida tinha ወእገብር, variante dos manuscritos 39 42 47 48. ባሕቱ: porém, no sentido de antes, pelo contrário (CSCO511 p.286/PDF323). ሕፃን: menino (Leslau ḥəḍān p.226/PDF278: infant, young child). ተሐበይክዎ: fiquei por fiador dele, como o glossário (35:26); Charles quis emendar por Gn 44:32, e o CSCO511 não muda. ይኤብስ ፡ ገብርከ: transgrida o teu servo, ገብርከ pelo impresso; a transcrição recebida tinha ገበርከ. ኵሎን ፡ መዋዕለ: todos os dias; o inglês dá forever. Transcrição corrigida contra o impresso: recebido ወእገብር, impresso ወእነብር; CSCO510 p.227/PDF244, linha 3, ampliação a 8x; lema do aparato እነብር (እገብር 39 42 47 48). Segunda letra ነ, igual à de ለአቡነ na linha 5; a forma recebida é a variante de quatro manuscritos: e ficarei eu. Transcrição corrigida contra o impresso: recebido ገበርከ, impresso ገብርከ; CSCO510 p.227/PDF244, linha 6, ampliação a 8x; sem lema. Segunda letra ብ, de sexta ordem, igual à de ገብርከ nas linhas 3 e 5: o teu servo. ለአቡነ ፡ ለነ: nosso pai, de nós; o dativo ለነ repete o possessivo e fica no português.
 
 <a id="j43-n14"></a>
 

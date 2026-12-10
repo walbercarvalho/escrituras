@@ -35,7 +35,7 @@ E escondeu-se de noite, e entrou na casa de Balan de noite, e achou-a deitada na
 
 ወሰከበ ፡ ምስሌሃ ፡ ወነቅሀት ፡ ወርእየት ፡ ወናሁ ፡ ሮቤል ፡ ይሰክብ ፡ ምስሌሃ ፡ ውስተ ፡ ምስካብ ። ወከሠተት ፡ ክንፋ ፡ ወአኀዘቶ ፡ ወአውየወት ፡ ወአእመረት ፡ ከመ ፡ ሮቤል ፡ ውእቱ ፡
 
-E deitou-se com ela; e ela despertou e viu, e eis Robel deitado com ela no leito. E ela descobriu a sua borda, e agarrou-o, e gritou, e soube que era Robel.
+E deitou-se com ela; e [ela] despertou e viu, e eis Robel deitado com ela no leito. E descobriu a sua borda, e agarrou-o, e gritou, e soube que era Robel.
 
 [Nota J33-N04](#j33-n04)
 
@@ -43,7 +43,7 @@ E deitou-se com ela; e ela despertou e viu, e eis Robel deitado com ela no leito
 
 ወተኀፈረት ፡ እምኔሁ ፡ ወኀደገት ፡ እዴሃ ፡ እምላዕሌሁ ፡ ወጐየ ።
 
-E ela envergonhou-se dele, e soltou a sua mão de sobre ele, e ele fugiu.
+E envergonhou-se dele, e soltou a sua mão de sobre ele, e [ele] fugiu.
 
 [Nota J33-N05](#j33-n05)
 
@@ -51,7 +51,7 @@ E ela envergonhou-se dele, e soltou a sua mão de sobre ele, e ele fugiu.
 
 ወትላሑ ፡ በእንተዝ ፡ ነገር ፡ ፈድፋደ ፡ ወኢነገረት ፡ ወኢለመኑሂ ፡ ሰብእ ።
 
-E ela se lamentava por causa desta coisa muitíssimo, e não [o] contou, nem a ninguém das pessoas.
+E [ela] se lamentava por causa desta coisa muitíssimo, e não [o] contou, nem a ninguém das pessoas.
 
 [Nota J33-N06](#j33-n06)
 
@@ -59,7 +59,7 @@ E ela se lamentava por causa desta coisa muitíssimo, e não [o] contou, nem a n
 
 ወሶበ ፡ መጽአ ፡ ያዕቆብ ፡ ወኀሠሣ ፡ ትቤሎ ፡ ኢኮንኩ ፡ ንጽሕተ ፡ ለከ ፡ እስመ ፡ ተገመንኩ ፡ እምኔከ ፡ እስመ ፡ አርኰሰኒ ፡ ሮቤል ፡ ወሰከበ ፡ ምስሌየ ፡ ሌሊተ ፡ ወአንሰ ፡ እነውም ፡ ወኢያእመርኩ ፡ እስከ ፡ ሶበ ፡ ከሠተ ፡ ክነፍየ ፡ ወሰከበ ፡ ምስሌየ ።
 
-E quando Yaaqob veio e a procurou, ela lhe disse: Não sou pura para ti, pois fui contaminada de ti, pois Robel me tornou impura e deitou-se comigo de noite; e eu, porém, dormia e não soube até que ele descobriu a minha borda e deitou-se comigo.
+E quando Yaaqob veio e a procurou, lhe disse: Não sou pura para ti, pois fui contaminada de ti, pois Robel me tornou impura e deitou-se comigo de noite; e eu, porém, dormia e não soube até que descobriu a minha borda e deitou-se comigo.
 
 [Nota J33-N07](#j33-n07)
 
@@ -107,7 +107,7 @@ E outra vez está escrito, segunda vez: Seja maldito quem se deita com a mulher 
 
 ወአንተኒ ፡ ሙሴ ፡ አዝዞሙ ፡ ለውሉደ ፡ እስራኤል ፡ ይዕቀቡ ፡ ዘንተ ፡ ቃለ ፡ እስመ ፡ ኵነኔ ፡ ሞት ፡ ውእቱ ፡ ወርኵስ ፡ ውእቱ ፡ ወአልቦ ፡ ስርየተ ፡ ለአስተስርዮ ፡ በእንተ ፡ ብእሲ ፡ ዘገብረ ፡ ዘንተ ፡ ለዓለም ፡ ዘእንበለ ፡ ለአምቶቱ ፡ ወለቀቲሎቱ ፡ ወለተወግሮቱ ፡ በእብን ፡ ወለተሠርዎቱ ፡ እማእከለ ፡ ሕዝበ ፡ አምላክነ ፡
 
-E tu, Muse, ordena aos filhos de Esrael que guardem esta palavra, pois é julgamento de morte e é impureza; e não há perdão para fazer expiação pelo homem que fez isto, para sempre, senão fazê-lo morrer, e matá-lo, e apedrejá-lo com pedra, e extirpá-lo do meio do povo do nosso Amlak.
+E tu também, Muse, manda aos filhos de Esrael que guardem esta palavra, pois é julgamento de morte e é impureza; e não há perdão para fazer expiação pelo homem que fez isto, para sempre, senão fazê-lo morrer, e matá-lo, e apedrejá-lo com pedra, e extirpá-lo do meio do povo do nosso Amlak.
 
 [Nota J33-N13](#j33-n13)
 

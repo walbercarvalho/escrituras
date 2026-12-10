@@ -27,7 +27,7 @@ E os filhos de Noh vieram a Noh, seu pai, e lhe contaram a respeito dos demônio
 
 ወጸለየ ፡ ቅድመ ፡ እግዚአብሔር ፡ አምላኩ ፡ ወይቤ ፡ አምላከ ፡ መናፍስት ፡ ዘውስተ ፡ ኵሉ ፡ ዘሥጋ ፡ ዘገበርከ ፡ ምስሌየ ፡ ምሕረተ ፡ ወአድኀንከኒ ፡ ወውሉድየሂ ፡ እምነ ፡ ማየ ፡ አይኅ ፡ ወኢገበርከኒ ፡ ከመ ፡ እኅለቅ ፡ ከመ ፡ ገበርከ ፡ ለውሉደ ፡ ሐጕል ፡ እስመ ፡ ዐቢይ ፡ ሣህልከ ፡ ላዕሌየ ፡ ወዐብየት ፡ ምሕረትከ ፡ ላዕለ ፡ ነፍስየ ። ይትለዐል ፡ ሣህልከ ፡ ላዕለ ፡ ውሉደ ፡ ውሉድከ ። ወኢይመብሉ ፡ መናፍስት ፡ እኩያን ፡ ላዕሌሆሙ ፡ ከመ ፡ ኢያማስንዎሙ ፡ እምነ ፡ ምድር ።
 
-E ele orou diante de Egziabher, seu Amlak, e disse: Amlak dos espíritos que [estão] em todo [o que é] de carne, que fizeste comigo misericórdia, e me salvaste e também a meus filhos, da água do dilúvio, e não me fizeste perecer como fizeste aos filhos da perdição: pois grande [é] a tua clemência para comigo, e grande foi a tua misericórdia sobre a minha alma. Seja elevada a tua clemência sobre os filhos dos teus filhos, e não dominem sobre eles os espíritos maus, para que não os destruam da terra.
+E orou diante de Egziabher, seu Amlak, e disse: Amlak dos espíritos que [estão] em todo [o que é] de carne, que fizeste comigo misericórdia, e me salvaste e também a meus filhos, da água do dilúvio, e não me fizeste perecer como fizeste aos filhos da perdição: pois grande [é] a tua clemência para comigo, e grande foi a tua misericórdia sobre a minha alma. Seja elevada a tua clemência sobre os filhos dos teus filhos, e não dominem sobre eles os espíritos maus, para que não os destruam da terra.
 
 [Nota J10-N03](#j10-n03)
 
@@ -75,7 +75,7 @@ E veio o chefe dos espíritos, Mastema, e disse: Egzio, Criador, deixa restar al
 
 ወይቤ ፡ ይትረፉ ፡ ቅድሜሁ ፡ ዐሥራቶሙ ፡ ወተስዓተ ፡ መክፈልተ ፡ ያውርድ ፡ ውስተ ፡ መካነ ፡ ደይን ፡
 
-E disse: Que fique diante dele a décima parte deles, e nove partes [ele] faça descer ao lugar do juízo.
+E disse: Que fiquem diante dele a décima parte deles, e nove partes [ele] faça descer ao lugar do juízo.
 
 [Nota J10-N09](#j10-n09)
 
@@ -83,7 +83,7 @@ E disse: Que fique diante dele a décima parte deles, e nove partes [ele] faça 
 
 ወለአሐዱ ፡ እምኔነ ፡ ይቤ ፡ ከመ ፡ ንምሀሮ ፡ ለኖኅ ፡ ኵሎ ፡ ፈውሶሙ ፡ እስመ ፡ ያአምር ፡ ከመ ፡ አኮ ፡ በርትዕ ፡ ዘየሐውሩ ፡ ወአኮ ፡ በጽድቅ ፡ ዘይትባአሱ ።
 
-E a um de nós disse que ensinássemos a Noh todas as curas deles, pois sabia que eles não andariam em retidão nem lutariam em justiça.
+E a um de nós disse que ensinássemos a Noh todas as curas deles, pois sabia que não andariam em retidão nem lutariam em justiça.
 
 [Nota J10-N10](#j10-n10)
 
@@ -131,7 +131,7 @@ E Noh adormeceu com seus pais e foi sepultado no monte Lubar, na terra de Ararat
 
 ተስዓተ ፡ ምእተ ፡ ወኀምሳ ፡ ዓመተ ፡ ፈጸመ ፡ በሕይወቱ ፡ ዐሠርተ ፡ ወተስዓተ ፡ ኢዮቤልዉ ፡ ወክልኤ ፡ ሱባዔ ። ወኀምስተ ፡ ዓመተ ፡
 
-Novecentos e cinquenta anos completou em sua vida: dez e nove jubileus e duas semanas e cinco anos;
+Novecentos e cinquenta anos completou em sua vida: dezenove jubileus e duas semanas e cinco anos;
 
 [Nota J10-N16](#j10-n16)
 
@@ -147,7 +147,7 @@ ele, que excedeu em viver sobre a terra os filhos dos humanos, por causa da sua 
 
 ወበሠላሳ ፡ ወሠለስቱ ፡ ኢዮቤልዉ ፡ በዓመት ፡ አሐዱ ፡ በዝ ፡ ካልእ ፡ ሱባዔ ፡ ነሥአ ፡ ሎቱ ፡ ፋሌክ ፡ ብእሲተ ፡ እንተ ፡ ስማ ፡ ሎምና ፡ ወለተ ፡ ሲናኦር ፡ ወወለደት ፡ ሎቱ ፡ ወልደ ፡ በዓመት ፡ ራብዕ ፡ ዘሱባዔ ፡ ዝንቱ ፡ ወጸውዐ ፡ ስሞ ፡ ራግው ፡ እስመ ፡ ይቤ ፡ ናሁ ፡ ውሉደ ፡ ሰብእ ፡ ኮኑ ፡ እኩያነ ፡ ለምክረ ፡ ፁግ ፡ ከመ ፡ ይሕንጹ ፡ ሎሙ ፡ ሀገረ ፡ ወማኅፈደ ፡ ውስተ ፡ ምድረ ፡ ሰናኦር ፡
 
-E no trigésimo terceiro jubileu, no ano um desta segunda semana, Falek tomou para si uma mulher cujo nome [era] Lomna, filha de Sinaor; e ela lhe deu à luz um filho no quarto ano desta semana, e ele chamou o nome dele Ragew (Reú); pois disse: Eis que os filhos dos humanos se tornaram maus pelo conselho de perversidade, para construírem para si uma cidade e uma torre na terra de Sanaor (Sinear).
+E no trigésimo terceiro jubileu, no ano um desta segunda semana, Falek tomou para si uma mulher cujo nome [era] Lomna, filha de Sinaor; e lhe deu à luz um filho no quarto ano desta semana, e [ele] chamou o nome dele Ragew (Reú); pois disse: Eis que os filhos dos humanos se tornaram maus pelo conselho de perversidade, para construírem para si uma cidade e uma torre na terra de Sanaor (Sinear).
 
 [Nota J10-N18](#j10-n18)
 
@@ -171,7 +171,7 @@ E começaram a construir. E na quarta semana, e cozeram ao fogo, e o tijolo foi 
 
 ወሐነጽዎ ፡ አርብዓ ፡ ዓመተ ፡ ወሠለስተ ፡ ዓመተ ፡ ሀለዉ ፡ የሐንጽዎ ፡ ግንፋለ ፡ ፍጹመ ፡ ሠለስተ ፡ ወዐሠርተ ፡ ውስቴቱ ፡ ወሣልስተ ፡ አሐቲ ፡ ለኑኁ ፡ ኀምሳ ፡ ምእት ፡ ወአርባዕቱ ፡ ምእት ፡ ወሠላሳ ፡ ወሠላስ ፡ በእመት ፡ ዐርገ ፡ ኑኁ ። ወክልኤ ፡ ስዝር ፡ ወዐሠርቱ ፡ ወሠለስቱ ፡ ምዕራፍ ።
 
-E construíram-na quarenta anos e três anos; estiveram construindo-a. Tijolo completo[?]: três e dez nele, e a terça [parte] de um para a sua altura[?]; cinquenta centenas e quatro centenas e trinta e três, em côvados, subiu a sua altura, e dois palmos; e dez e três estádios.
+E construíram-na quarenta anos e três anos; estiveram construindo-a. Tijolo completo[?]: treze nele, e a terça [parte] de um para a sua altura[?]; cinquenta centenas e quatro centenas e trinta e três, em côvados, subiu a sua altura, e dois palmos; e treze estádios.
 
 [Nota J10-N21](#j10-n21)
 
@@ -187,7 +187,7 @@ E Egziabher, nosso Amlak, nos disse, a nós: Eis um só povo; e começou a fazer
 
 ወወረደ ፡ እግዚአብሔር ፡ ወወረድነ ፡ ምስሌሁ ፡ ንርአይ ፡ ሀገረ ፡ ወማኅፈደ ፡ ዘሐነጹ ፡ ውሉደ ፡ ሰብእ ።
 
-E Egziabher desceu, e nós descemos com ele, para vermos a cidade e a torre que os filhos dos humanos construíram.
+E Egziabher desceu, e descemos com ele, para vermos a cidade e a torre que os filhos dos humanos construíram.
 
 [Nota J10-N23](#j10-n23)
 
@@ -337,7 +337,7 @@ CSCO510 p.60-66/PDF77-83, 10:6. ይመብሉ: dominem, como em 10:3 (mabbala, Le
 
 ### J10-N07: Sem escolha difícil
 
-CSCO510 p.60-66/PDF77-83, 10:7. Comparado com o apoio CSCO511 p.58-64/PDF95-101: sem diferença de sentido que pedisse ajuste. Transcrição corrigida contra o impresso: recebido ኵሎ ።, impresso ኵሎ ፡; CSCO510 p.61/PDF78, linha 9, ampliação. Pontuação: divisor de palavra no fim da linha, antes de 10:8.
+CSCO510 p.60-66/PDF77-83, 10:7. Comparado com o apoio CSCO511 p.58-64/PDF95-101: sem diferença de sentido que pedisse ajuste. Transcrição corrigida contra o impresso: recebido ኵሎ ።, impresso ኵሎ ፡; CSCO510 p.61/PDF78, linha 9, ampliação. Pontuação: divisor de palavra no fim da linha, antes de 10:8. ኵሎ: todos; ኵሉ sem nome não tem marca de plural e fica pelo referente, os espíritos (F71).
 
 <a id="j10-n08"></a>
 
@@ -349,7 +349,7 @@ CSCO510 p.60-66/PDF77-83, 10:8. መልአከ ፡ መናፍስት: chefe dos esp�
 
 ### J10-N09: Nove partes
 
-CSCO510 p.60-66/PDF77-83, 10:9. ያውርድ: faça descer, causativo na terceira pessoa masculina. O primeiro português pôs faça[-se], que mudava a voz; corrigido. CSCO511 p.59/PDF96 lê como discurso indireto, com o Senhor como sujeito. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.60-66/PDF77-83, 10:9. ያውርድ: faça descer, causativo na terceira pessoa masculina. O primeiro português pôs faça[-se], que mudava a voz; corrigido. CSCO511 p.59/PDF96 lê como discurso indireto, com o Senhor como sujeito. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. ይትረፉ: que fiquem, plural no ge’ez com ዐሥራቶሙ, a décima parte deles; concordância pelo sentido (F71).
 
 <a id="j10-n10"></a>
 
@@ -389,7 +389,7 @@ CSCO510 p.60-66/PDF77-83, 10:15. Comparado com o apoio CSCO511 p.58-64/PDF95-101
 
 <a id="j10-n16"></a>
 
-### J10-N16: Dez e nove jubileus
+### J10-N16: Dezenove jubileus
 
 CSCO510 p.60-66/PDF77-83, 10:16. Números escritos como no ge’ez. O apoio nota a variante doze em manuscritos.
 
@@ -421,7 +421,7 @@ CSCO510 p.60-66/PDF77-83, 10:20. ወፈጡ: cozeram ao fogo, de wafaṭa, em que
 
 ### J10-N21: Medidas da torre
 
-CSCO510 p.60-66/PDF77-83, 10:21. CSCO511 p.61-62/PDF98-99 considera o versículo deturpado na transmissão. ግንፋለ ፡ ፍጹመ: tijolo completo [?]; Charles emenda para a sua largura. ወሣልስተ ፡ አሐቲ ፡ ለኑኁ: a terça [parte] de um para a sua altura [?]; o primeiro português separava ለኑኁ desta oração, corrigido depois da comparação. ስዝር: palmo, Leslau sazr p.523/PDF575, imagem aberta: span. ምዕራፍ: estádios; Leslau ʾaʿrafa p.69/PDF121, imagem aberta: maʿarāf, lugar de repouso e também medida de comprimento. O apoio, CSCO511 p.62/PDF99, dá stades, lembra que Jerônimo achou a palavra no relato da torre com o sentido de estádio e suspeita de que falta a palavra muro, porque estádios não cabem como última medida da altura. ወሠለስቱ: acrescentado na conferência, ver abaixo. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ወዐሠርቱ ፡ ምዕራፍ, impresso ወዐሠርቱ ፡ ወሠለስቱ ፡ ምዕራፍ; CSCO510 p.64/PDF81, linha 4, ampliação; lema do aparato ዐሠርቱ ፡ ወሠለስቱ (፲፫ 38); Leslau śalās p.529/PDF581. Palavra pulada: dez e três estádios.
+CSCO510 p.60-66/PDF77-83, 10:21. CSCO511 p.61-62/PDF98-99 considera o versículo deturpado na transmissão. ግንፋለ ፡ ፍጹመ: tijolo completo [?]; Charles emenda para a sua largura. ወሣልስተ ፡ አሐቲ ፡ ለኑኁ: a terça [parte] de um para a sua altura [?]; o primeiro português separava ለኑኁ desta oração, corrigido depois da comparação. ስዝር: palmo, Leslau sazr p.523/PDF575, imagem aberta: span. ምዕራፍ: estádios; Leslau ʾaʿrafa p.69/PDF121, imagem aberta: maʿarāf, lugar de repouso e também medida de comprimento. O apoio, CSCO511 p.62/PDF99, dá stades, lembra que Jerônimo achou a palavra no relato da torre com o sentido de estádio e suspeita de que falta a palavra muro, porque estádios não cabem como última medida da altura. ወሠለስቱ: acrescentado na conferência, ver abaixo. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. Transcrição corrigida contra o impresso: recebido ወዐሠርቱ ፡ ምዕራፍ, impresso ወዐሠርቱ ፡ ወሠለስቱ ፡ ምዕራፍ; CSCO510 p.64/PDF81, linha 4, ampliação; lema do aparato ዐሠርቱ ፡ ወሠለስቱ (፲፫ 38); Leslau śalās p.529/PDF581. Palavra pulada: treze estádios, literal dez e três (F69).
 
 <a id="j10-n22"></a>
 

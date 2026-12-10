@@ -43,7 +43,7 @@ Pois ele [é] Amlak vivo, e é santo e fiel e justo acima de todos, e não há j
 
 ወአንተኒ ፡ ወልድየ ፡ ዕቀብ ፡ ትእዛዞ ፡ ወሥርዓቶ ፡ ወኵነኔሁ ፡ ወኢትሖር ፡ ድኅሬሆሙ ፡ ለርኩሳን ፡ ወድኅሬሆሙ ፡ ለግልፎ ፡ ወድኅሬሆሙ ፡ ለስብኮ ፡
 
-E tu, meu filho, guarda o seu mandamento e a sua ordenação e o seu julgamento, e não andes atrás dos impuros, nem atrás das imagens esculpidas, nem atrás das imagens fundidas.
+E tu também, meu filho, guarda o seu mandamento e a sua ordenação e o seu julgamento, e não andes atrás dos impuros, nem atrás das imagens esculpidas, nem atrás das imagens fundidas.
 
 [Nota J21-N05](#j21-n05)
 
@@ -179,7 +179,7 @@ Eu vejo, meu filho, toda a obra dos humanos: que [é] pecado e maldade, e toda a
 
 ተዐቀብ ፡ ኢትሖር ፡ ውስተ ፡ ፍኖቶሙ ፡ ወለከይደ ፡ አሰሮሙ ፡ ወኢትስሐት ፡ ስሕተተ ፡ ለሞት ፡ ቅድመ ፡ አምላክ ፡ ልዑል ። ወየኀብእ ፡ ገጾ ፡ እምኔከ ፡ ወያገብአከ ፡ ውስተ ፡ እደ ፡ አበሳከ ፡ ወይሤርወከ ፡ እምነ ፡ ምድር ፡ ወዘርአከኒ ፡ እምታሕተ ፡ ሰማይ ፡ ወይትሐጐል ፡ ስምከ ፡ ወዘርእከ ፡ እምኵሉ ፡ ምድር ።
 
-Toma cuidado: não andes no caminho deles, nem pises nas pegadas deles, e não erres um erro para a morte diante do Amlak Altíssimo; e ele esconderá a face de ti, e te entregará na mão da tua transgressão, e te extirpará da terra, e também a tua descendência de debaixo do céu; e perecerá o teu nome e a tua descendência de toda a terra.
+Toma cuidado: não andes no caminho deles, nem pises nas pegadas deles, e não erres um erro para a morte diante do Amlak Altíssimo; e esconderá a face de ti, e te entregará na mão da tua transgressão, e te extirpará da terra, e também a tua descendência de debaixo do céu; e perecerá o teu nome e a tua descendência de toda a terra.
 
 [Nota J21-N22](#j21-n22)
 
@@ -195,7 +195,7 @@ Afasta-te de todas as obras deles e de toda a impureza deles, e guarda a guarda 
 
 ወይባርከከ ፡ በኵሉ ፡ ምግባሪከ ፡ ወያነሥእ ፡ እምኔከ ፡ ተክለ ፡ ጽድቅ ፡ በኵሉ ፡ ምድር ፡ በኵሉ ፡ ትውልደ ፡ ምድር ፡ ወኢይትረመም ፡ ስምየ ፡ ወስምከ ፡ በመትሕተ ፡ ሰማይ ፡ በኵሉ ፡ መዋዕል ፡
 
-E ele te abençoará em todas as tuas obras e levantará de ti uma planta de justiça em toda a terra, em todas as gerações da terra; e o meu nome e o teu nome não serão silenciados debaixo do céu, por todos os dias.
+E te abençoará em todas as tuas obras e levantará de ti uma planta de justiça em toda a terra, em todas as gerações da terra; e o meu nome e o teu nome não serão silenciados debaixo do céu, por todos os dias.
 
 [Nota J21-N24](#j21-n24)
 

@@ -43,7 +43,7 @@ E celebrou a festa da colheita, as primícias do trigo, do trigo velho, pois nã
 
 ወአመ ፡ ዐሡሩ ፡ ወሰዱሱ ፡ አስተርአዮ ፡ እግዚአብሔር ፡ ወይቤሎ ፡ ያዕቆብ ፡ ያዕቆብ ፡ ወይቤ ፡ ነየ ፡ አነ ። ወይቤሎ ፡ አነኬ ፡ አምላከ ፡ አበዊከ ፡ አምላከ ፡ አብርሃም ፡ ወይስሐቅ ፡ ኢትፍራህ ፡ ወሪደ ፡ ግብጽ ፡ እስመ ፡ ውስተ ፡ ዐቢይ ፡ ሕዝብ ፡ እሠርዐከ ፡ በህየ ።
 
-E no décimo sexto [dia] Egziabher apareceu-lhe e disse-lhe: Yaaqob, Yaaqob. E disse: Eis-me. E disse-lhe: Eu sou o Deus dos teus pais, Deus de Abreham e de Yeshaq; não temas descer ao Gebts, pois em grande povo te estabelecerei ali.
+E no décimo sexto [dia] Egziabher apareceu-lhe e disse-lhe: Yaaqob, Yaaqob. E disse: Eis-me. E disse-lhe: Eu, pois, [sou] o Amlak dos teus pais, Amlak de Abreham e de Yeshaq; não temas descer ao Gebts, pois em grande povo te estabelecerei ali.
 
 [Nota J44-N05](#j44-n05)
 
@@ -83,7 +83,7 @@ E Esrael enviou adiante de si, a Yosef, o seu filho Yehuda, para que examinasse 
 
 ወይእቲኒ ፡ ሠናይት ፡ በምድረ ፡ ግብጽ ፡ ወቅርብት ፡ ኀቤሁ ፡ ለኵሉ ፡ ወለእለሂ ፡ እንስሳ ።
 
-E ela [era] a boa na terra do Gebts, e perto dele, para todos e para os [donos de] animais[?] também.
+E ela também [era] a boa na terra do Gebts, e perto dele, para todos e para os [donos de] animais[?] também.
 
 [Nota J44-N10](#j44-n10)
 
@@ -155,7 +155,7 @@ E estes [são] os filhos de Yaaqob e os filhos deles, que Leya deu à luz para Y
 
 ወውሉደ ፡ ዘለፋ ፡ ለአኪታ ፡ ለልያ ፡ ብእሲተ ፡ ያዕቆብ ፡ ዘወለደት ፡ ለያዕቆብ ፡ ጋድሃ ፡ ወአሴርሃ ።
 
-E os filhos de Zalafa, criada de Leya, mulher de Yaaqob, que ela deu à luz para Yaaqob: Gad e Aser.
+E os filhos de Zalafa, criada de Leya, mulher de Yaaqob, que deu à luz para Yaaqob: Gad e Aser.
 
 [Nota J44-N19](#j44-n19)
 
@@ -219,7 +219,7 @@ E foram todas as almas de Rahel catorze.
 
 ወውሉደ ፡ ባላ ፡ ለአኪታ ፡ ለራሔል ፡ ብእሲቱ ፡ ለያዕቆብ ፡ ዘወለደት ፡ ለያዕቆብ ፡ ዳንሃ ፡ ወንፍታሌም ።
 
-E os filhos de Bala, criada de Rahel, mulher de Yaaqob, que ela deu à luz para Yaaqob: Dan e Neftalem.
+E os filhos de Bala, criada de Rahel, mulher de Yaaqob, que deu à luz para Yaaqob: Dan e Neftalem.
 
 [Nota J44-N27](#j44-n27)
 
@@ -309,7 +309,7 @@ CSCO510 p.229-233/PDF246-250, 44:4. ቀዳሜ ፡ ፍሬ: primícias do fruto; C
 
 ### J44-N05: Décimo sexto dia; aparecer; eis-me; estabelecer
 
-CSCO510 p.229-233/PDF246-250, 44:5. አስተርአዮ: apareceu-lhe. ነየ ፡ አነ: eis-me, o hinneni hebraico; o inglês dá Yes (CSCO511 p.289/PDF326). አነኬ: eu, com -ኬ enfático, que o português não marca. እሠርዐከ: te estabelecerei, como 43:19; Charles pôs no texto o verbo do Gênesis etíope, e o CSCO511 vê pouca diferença de sentido.
+CSCO510 p.229-233/PDF246-250, 44:5. አስተርአዮ: apareceu-lhe. ነየ ፡ አነ: eis-me, o hinneni hebraico; o inglês dá Yes (CSCO511 p.289/PDF326). አነኬ: eu, com -ኬ enfático, que o português não marca. እሠርዐከ: te estabelecerei, como 43:19; Charles pôs no texto o verbo do Gênesis etíope, e o CSCO511 vê pouca diferença de sentido. አነኬ: Eu, pois; -ኬ enfático vertido por pois (F68). አምላከ: Amlak, como o glossário; o português tinha Deus. [sou] acrescentado: o ge’ez não tem verbo.
 
 <a id="j44-n06"></a>
 
