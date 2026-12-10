@@ -1,0 +1,20 @@
+{
+ "data": "2026-12-10",
+ "autorizacao": "F91",
+ "arquivos": {
+  "Dillmann 1851 - Liber Henoch aethiopice.pdf": {
+   "bytes": 12209841,
+   "sha256": "3800be7c3408d2f8a3e9f112b18025c6541fe946226654b4818ab60979880cdc",
+   "url": "https://archive.org/download/bub_gb_DigVAAAAQAAJ/bub_gb_DigVAAAAQAAJ.pdf",
+   "licenca": "Public Domain Mark 1.0 (archive.org)",
+   "paginas_pdf": 158
+  },
+  "Charles 1906 - The Ethiopic Version of the Book of Enoch.pdf": {
+   "bytes": 19936177,
+   "sha256": "505f248c667cebd5136991d7c570841a0a3ed9396d5b28b85bf07f4a3957053e",
+   "url": "https://archive.org/download/ethiopicversiono00charuoft/ethiopicversiono00charuoft.pdf",
+   "licenca": "obra de 1906, domínio público pela data; o item do archive.org não declara licença",
+   "paginas_pdf": 282
+  }
+ }
+}

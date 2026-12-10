@@ -1,0 +1,990 @@
+{
+ "data": "2026-12-10",
+ "autorizacoes": [
+  "F90",
+  "F91"
+ ],
+ "fonte": "Dillmann, Liber Henoch aethiopice, ad quinque codicum fidem editus, cum variis lectionibus, Leipzig 1851; texto digital de M. Jerabek (Library of Ethiopian Texts, Praga, 1995), convertido para Unicode por Ran HaCohen (2011), Universidade de Tel Aviv",
+ "informacao": "https://www.tau.ac.il/~hacohen/Henoch/InformationDill.html",
+ "aviso_jerabek": "1995 Library of Ethiopian Texts, created and maintained by Michal Jerabek, Prague. Permission to use, copy, and distribute this text, for any NONCOMMERCIAL purpose is hereby granted without fee, provided that the copyright notice and this permission notice appear in all copies of this text. This text cannot be sold under any circumstances.",
+ "condicoes": "Uso não comercial, com o aviso acima em todas as cópias. HaCohen declara ter limpado e formatado o texto sem consultar o livro de Dillmann.",
+ "observacoes": [
+  "A transcrição traz um parágrafo por capítulo, sem numeração de versículos; a edição impressa numera os versículos na margem com algarismos etíopes (Dillmann 1851, imagem aberta em 10/12/2026).",
+  "O TXT derivado tem só o texto ge'ez do capítulo, sem o número do capítulo; nada foi corrigido."
+ ],
+ "total_letras_geez": 88288,
+ "capitulos": [
+  {
+   "capitulo": 1,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%201.html",
+   "arquivo": "henoch-001.html",
+   "bytes": 7343,
+   "sha256": "0c0e7f7bf0badd7f9f1f21d4fb513ac7012b6d4fd707ea077ed9702df109d498",
+   "letras_geez": 708,
+   "txt": "henoch-001-geez.txt"
+  },
+  {
+   "capitulo": 2,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%202.html",
+   "arquivo": "henoch-002.html",
+   "bytes": 3216,
+   "sha256": "8a87d08d57a81fae79844687c84f556c9ba5ba52be6f0f17b1e2e9b70e4121f7",
+   "letras_geez": 241,
+   "txt": "henoch-002-geez.txt"
+  },
+  {
+   "capitulo": 3,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%203.html",
+   "arquivo": "henoch-003.html",
+   "bytes": 2264,
+   "sha256": "15658a5350fd1b4c6c099a1b96b53735114019f84d8843cf9a96fd600469564c",
+   "letras_geez": 113,
+   "txt": "henoch-003-geez.txt"
+  },
+  {
+   "capitulo": 4,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%204.html",
+   "arquivo": "henoch-004.html",
+   "bytes": 2400,
+   "sha256": "a84862573217ce928150d7ccaeadf7406b6ddf6d7d602ebd3a29cfb7c7e49e49",
+   "letras_geez": 131,
+   "txt": "henoch-004-geez.txt"
+  },
+  {
+   "capitulo": 5,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%205.html",
+   "arquivo": "henoch-005.html",
+   "bytes": 6997,
+   "sha256": "444c5d884796b3fdede2326a0d08b915359aa3c3247bf98e9ff3dd14612e4db7",
+   "letras_geez": 754,
+   "txt": "henoch-005-geez.txt"
+  },
+  {
+   "capitulo": 6,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%206.html",
+   "arquivo": "henoch-006.html",
+   "bytes": 5832,
+   "sha256": "9e0ada726dc8eb0743285d47ed0f49fabbd7d7894a31bdd72f08e21890778984",
+   "letras_geez": 595,
+   "txt": "henoch-006-geez.txt"
+  },
+  {
+   "capitulo": 7,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%207.html",
+   "arquivo": "henoch-007.html",
+   "bytes": 3670,
+   "sha256": "8d0588e5a28314fba77181f91ffa9490cdc3733137d104ff2a364a90030ab326",
+   "letras_geez": 303,
+   "txt": "henoch-007-geez.txt"
+  },
+  {
+   "capitulo": 8,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%208.html",
+   "arquivo": "henoch-008.html",
+   "bytes": 3930,
+   "sha256": "f23e85f001a4eec3393452df896adc6df15f9868019a6548a59422bc844a9c25",
+   "letras_geez": 339,
+   "txt": "henoch-008-geez.txt"
+  },
+  {
+   "capitulo": 9,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%209.html",
+   "arquivo": "henoch-009.html",
+   "bytes": 7383,
+   "sha256": "175bde96ed9d37398fbc55d1c02b782ae17dff34aad32d66a6b81c0f3705c1b6",
+   "letras_geez": 802,
+   "txt": "henoch-009-geez.txt"
+  },
+  {
+   "capitulo": 10,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2010.html",
+   "arquivo": "henoch-010.html",
+   "bytes": 14349,
+   "sha256": "6cd0b1fb094764b6b819ea0ec58d632b202fe76451e60956fd56d32110da2e3a",
+   "letras_geez": 1744,
+   "txt": "henoch-010-geez.txt"
+  },
+  {
+   "capitulo": 11,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2011.html",
+   "arquivo": "henoch-011.html",
+   "bytes": 2358,
+   "sha256": "f315de4ffcc97f2564f35b0ff5f91c1ac43fe17bc9f70a8b3412650e15845178",
+   "letras_geez": 124,
+   "txt": "henoch-011-geez.txt"
+  },
+  {
+   "capitulo": 12,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2012.html",
+   "arquivo": "henoch-012.html",
+   "bytes": 4572,
+   "sha256": "e0b799597392dd9889908e2eafe178f6fd92f7b957ab7e367708df1b38b3be7f",
+   "letras_geez": 422,
+   "txt": "henoch-012-geez.txt"
+  },
+  {
+   "capitulo": 13,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2013.html",
+   "arquivo": "henoch-013.html",
+   "bytes": 6737,
+   "sha256": "bf6b88692af44d08e0a22c353ed10bcf7722a3e0c6988634cd2b0f19896f22c2",
+   "letras_geez": 717,
+   "txt": "henoch-013-geez.txt"
+  },
+  {
+   "capitulo": 14,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2014.html",
+   "arquivo": "henoch-014.html",
+   "bytes": 13782,
+   "sha256": "3f83ff9ee57dda34467babf03ec7d377a2f1e5b2e763527881728553697c6607",
+   "letras_geez": 1668,
+   "txt": "henoch-014-geez.txt"
+  },
+  {
+   "capitulo": 15,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2015.html",
+   "arquivo": "henoch-015.html",
+   "bytes": 8804,
+   "sha256": "7885ea8f2c53a824e34121ecf7b9303407068108d4edfb4cd5a7ec8d1c9ab919",
+   "letras_geez": 996,
+   "txt": "henoch-015-geez.txt"
+  },
+  {
+   "capitulo": 16,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2016.html",
+   "arquivo": "henoch-016.html",
+   "bytes": 3700,
+   "sha256": "d6da372f69174b5003c369f6c0e931bd1e691c449027f7e6994b588eb989435f",
+   "letras_geez": 306,
+   "txt": "henoch-016-geez.txt"
+  },
+  {
+   "capitulo": 17,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2017.html",
+   "arquivo": "henoch-017.html",
+   "bytes": 4731,
+   "sha256": "297ff5cf0b33b27240188fe9e9099e7c50b8f079c12fb1177d6d977c021870f8",
+   "letras_geez": 443,
+   "txt": "henoch-017-geez.txt"
+  },
+  {
+   "capitulo": 18,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2018.html",
+   "arquivo": "henoch-018.html",
+   "bytes": 9105,
+   "sha256": "f2078b35210350931464a38210dfd36cf8b1ce1d29e6f0315ec6df94022bf15c",
+   "letras_geez": 1035,
+   "txt": "henoch-018-geez.txt"
+  },
+  {
+   "capitulo": 19,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2019.html",
+   "arquivo": "henoch-019.html",
+   "bytes": 3249,
+   "sha256": "23b72e7a94eed854c8534f57fa41766046c0fb614c619acd0018c6e51593c20d",
+   "letras_geez": 245,
+   "txt": "henoch-019-geez.txt"
+  },
+  {
+   "capitulo": 20,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2020.html",
+   "arquivo": "henoch-020.html",
+   "bytes": 3638,
+   "sha256": "dfa0471e8eca4c04bea75a37bd7b73340b0e3deb7a50c9a63b7db344cd8a4016",
+   "letras_geez": 298,
+   "txt": "henoch-020-geez.txt"
+  },
+  {
+   "capitulo": 21,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2021.html",
+   "arquivo": "henoch-021.html",
+   "bytes": 6759,
+   "sha256": "3549a2137b1ec95ad1a1c40a4cf195dec4f7470b1e53bc3ab261a129f2aa54c9",
+   "letras_geez": 717,
+   "txt": "henoch-021-geez.txt"
+  },
+  {
+   "capitulo": 22,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2022.html",
+   "arquivo": "henoch-022.html",
+   "bytes": 10197,
+   "sha256": "9349e95870b1d5088793756331cb8bd467e7f1cfd4c259cf1b717965786be317",
+   "letras_geez": 1181,
+   "txt": "henoch-022-geez.txt"
+  },
+  {
+   "capitulo": 23,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2023.html",
+   "arquivo": "henoch-023.html",
+   "bytes": 3202,
+   "sha256": "4a30be10b9ec54f5855f928e2bcb95d99dbdecd7942a79aed04ffa09d1bb0b93",
+   "letras_geez": 238,
+   "txt": "henoch-023-geez.txt"
+  },
+  {
+   "capitulo": 24,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2024.html",
+   "arquivo": "henoch-024.html",
+   "bytes": 5422,
+   "sha256": "01d478e5a858e757dc1b5e0a2daf40bc7c7ec7189d8529f6779a39714e4d181c",
+   "letras_geez": 538,
+   "txt": "henoch-024-geez.txt"
+  },
+  {
+   "capitulo": 25,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2025.html",
+   "arquivo": "henoch-025.html",
+   "bytes": 6061,
+   "sha256": "4375307f33d0f771eb29627d9dd01dbfcb99482e458c7b6689b4bcf020433634",
+   "letras_geez": 623,
+   "txt": "henoch-025-geez.txt"
+  },
+  {
+   "capitulo": 26,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2026.html",
+   "arquivo": "henoch-026.html",
+   "bytes": 4256,
+   "sha256": "160917a11e926e66bb5e5c5b1cd8399558e1d63f1ce0d0a7534313a15f2530f2",
+   "letras_geez": 380,
+   "txt": "henoch-026-geez.txt"
+  },
+  {
+   "capitulo": 27,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2027.html",
+   "arquivo": "henoch-027.html",
+   "bytes": 4502,
+   "sha256": "7031777bfc842abaf601324caff1e059acf3633ae2270c183b27743e9c9cbcfb",
+   "letras_geez": 414,
+   "txt": "henoch-027-geez.txt"
+  },
+  {
+   "capitulo": 28,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2028.html",
+   "arquivo": "henoch-028.html",
+   "bytes": 2675,
+   "sha256": "e2a0bd6f68d6ca74e23f312d5145d4aee6e17bbfafcef01fb0663f49f987105f",
+   "letras_geez": 167,
+   "txt": "henoch-028-geez.txt"
+  },
+  {
+   "capitulo": 29,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2029.html",
+   "arquivo": "henoch-029.html",
+   "bytes": 2201,
+   "sha256": "b7df8eb93b0cd993bb5b957ca69232dcc8b0ebc34bf9685ab8ed6778829d8b18",
+   "letras_geez": 103,
+   "txt": "henoch-029-geez.txt"
+  },
+  {
+   "capitulo": 30,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2030.html",
+   "arquivo": "henoch-030.html",
+   "bytes": 2580,
+   "sha256": "8309d33f3dd2391bf7ab6be36f7e2ae5c64e1db6615e6ae97f67e43acd4c5a66",
+   "letras_geez": 154,
+   "txt": "henoch-030-geez.txt"
+  },
+  {
+   "capitulo": 31,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2031.html",
+   "arquivo": "henoch-031.html",
+   "bytes": 2649,
+   "sha256": "7d97c1c06e64b805dc49707260eb6edc3148132a2b5c56d0428de56de25803ac",
+   "letras_geez": 163,
+   "txt": "henoch-031-geez.txt"
+  },
+  {
+   "capitulo": 32,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2032.html",
+   "arquivo": "henoch-032.html",
+   "bytes": 5625,
+   "sha256": "01e6a44f1d52bfc9912be3b751588c01667f5975d6c1b869a56bab881e3fe6bf",
+   "letras_geez": 565,
+   "txt": "henoch-032-geez.txt"
+  },
+  {
+   "capitulo": 33,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2033.html",
+   "arquivo": "henoch-033.html",
+   "bytes": 3923,
+   "sha256": "cd0ee262240cdbc7662d80bd7ab4626f09673196b1d8d823fd4cde81bc8842ac",
+   "letras_geez": 337,
+   "txt": "henoch-033-geez.txt"
+  },
+  {
+   "capitulo": 34,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2034.html",
+   "arquivo": "henoch-034.html",
+   "bytes": 3184,
+   "sha256": "097beba90c93e9a4c68f05c6da0ccf3f22f71db8166d68e358fb9c873bb05f79",
+   "letras_geez": 236,
+   "txt": "henoch-034-geez.txt"
+  },
+  {
+   "capitulo": 35,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2035.html",
+   "arquivo": "henoch-035.html",
+   "bytes": 2065,
+   "sha256": "50b70db48663dbcfd24abe1535ec3afc61f57a8758cca3044f928158d7d549f0",
+   "letras_geez": 85,
+   "txt": "henoch-035-geez.txt"
+  },
+  {
+   "capitulo": 36,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2036.html",
+   "arquivo": "henoch-036.html",
+   "bytes": 4321,
+   "sha256": "cd432df9747730ad3fa4530b835360f4efb2d5b37cafb3894a0eb6a0fca8bc13",
+   "letras_geez": 389,
+   "txt": "henoch-036-geez.txt"
+  },
+  {
+   "capitulo": 37,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2037.html",
+   "arquivo": "henoch-037.html",
+   "bytes": 4110,
+   "sha256": "28955d1bc18877d2d558d784461f418e3c381b3ac247c5646c1e5bdb7dbfc2f3",
+   "letras_geez": 360,
+   "txt": "henoch-037-geez.txt"
+  },
+  {
+   "capitulo": 38,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2038.html",
+   "arquivo": "henoch-038.html",
+   "bytes": 5040,
+   "sha256": "ee754e1caad7876ce7bc4152193b6149ccfdc9a0ff4472d32f59304a9443efaa",
+   "letras_geez": 488,
+   "txt": "henoch-038-geez.txt"
+  },
+  {
+   "capitulo": 39,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2039.html",
+   "arquivo": "henoch-039.html",
+   "bytes": 10007,
+   "sha256": "55e0199a604230e294c99f85e99d92c6a699038db0124c1e4b5d2f296d109a93",
+   "letras_geez": 1159,
+   "txt": "henoch-039-geez.txt"
+  },
+  {
+   "capitulo": 40,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2040.html",
+   "arquivo": "henoch-040.html",
+   "bytes": 7196,
+   "sha256": "d156c7d6529e432a94ce23d18c420282b45a2697a496b51b1fffd0d64be078d3",
+   "letras_geez": 778,
+   "txt": "henoch-040-geez.txt"
+  },
+  {
+   "capitulo": 41,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2041.html",
+   "arquivo": "henoch-041.html",
+   "bytes": 8902,
+   "sha256": "6778ddc7ba9f8c296c63e9cf23b7ac8220035dcb98bb99b29e8435b41c298e8d",
+   "letras_geez": 1010,
+   "txt": "henoch-041-geez.txt"
+  },
+  {
+   "capitulo": 42,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2042.html",
+   "arquivo": "henoch-042.html",
+   "bytes": 2837,
+   "sha256": "3112c56c78a7638500e1481668d6c0e3506352016e00b2948d75900c1ed5f39f",
+   "letras_geez": 189,
+   "txt": "henoch-042-geez.txt"
+  },
+  {
+   "capitulo": 43,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2043.html",
+   "arquivo": "henoch-043.html",
+   "bytes": 3801,
+   "sha256": "d22aaf085c39aef3965d2a9de2d385316209b934e13b472e0a3eef79ca69f313",
+   "letras_geez": 321,
+   "txt": "henoch-043-geez.txt"
+  },
+  {
+   "capitulo": 44,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2044.html",
+   "arquivo": "henoch-044.html",
+   "bytes": 1901,
+   "sha256": "cf48345b1c87d2a8f05ce047e966aa4572a271deb6c97957605c1b5e670f594c",
+   "letras_geez": 63,
+   "txt": "henoch-044-geez.txt"
+  },
+  {
+   "capitulo": 45,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2045.html",
+   "arquivo": "henoch-045.html",
+   "bytes": 4984,
+   "sha256": "af75beafcce3df340a89dc9e266776a8d130047d8aabf0ac4928f17f38d9c559",
+   "letras_geez": 480,
+   "txt": "henoch-045-geez.txt"
+  },
+  {
+   "capitulo": 46,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2046.html",
+   "arquivo": "henoch-046.html",
+   "bytes": 7737,
+   "sha256": "23ab97670e31576750459df3e5446a49a6a1d5f16e457b64118a502b780e7096",
+   "letras_geez": 853,
+   "txt": "henoch-046-geez.txt"
+  },
+  {
+   "capitulo": 47,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2047.html",
+   "arquivo": "henoch-047.html",
+   "bytes": 4625,
+   "sha256": "33250eb5151aaa06ad53bfe3d3f892afc245fdc9d9b34023c22b8b10da7782e9",
+   "letras_geez": 431,
+   "txt": "henoch-047-geez.txt"
+  },
+  {
+   "capitulo": 48,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2048.html",
+   "arquivo": "henoch-048.html",
+   "bytes": 8459,
+   "sha256": "007107e57a7d2284c85de43e209e9355bb2b9af6f33b8518bc51c1c2a628b079",
+   "letras_geez": 949,
+   "txt": "henoch-048-geez.txt"
+  },
+  {
+   "capitulo": 49,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2049.html",
+   "arquivo": "henoch-049.html",
+   "bytes": 3687,
+   "sha256": "6d32a11f84b605c537e64d20328b16fbefca1c9495d4889a6fcdb696d21caf43",
+   "letras_geez": 303,
+   "txt": "henoch-049-geez.txt"
+  },
+  {
+   "capitulo": 50,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2050.html",
+   "arquivo": "henoch-050.html",
+   "bytes": 3907,
+   "sha256": "d906c5d642d70fec4f2c120c541940d90211d2da31848d32547bddb53f08b420",
+   "letras_geez": 335,
+   "txt": "henoch-050-geez.txt"
+  },
+  {
+   "capitulo": 51,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2051.html",
+   "arquivo": "henoch-051.html",
+   "bytes": 4121,
+   "sha256": "03d3f190f183dab1a4a4b45eff3d17d2990cd065cd64454ded9c428c36839e5f",
+   "letras_geez": 363,
+   "txt": "henoch-051-geez.txt"
+  },
+  {
+   "capitulo": 52,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2052.html",
+   "arquivo": "henoch-052.html",
+   "bytes": 6903,
+   "sha256": "00964e7713ff11dfc3eccc01a80c35de7181384a1ff38d6b1d06cb13031c0aef",
+   "letras_geez": 737,
+   "txt": "henoch-052-geez.txt"
+  },
+  {
+   "capitulo": 53,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2053.html",
+   "arquivo": "henoch-053.html",
+   "bytes": 5231,
+   "sha256": "e5f62ff075b926088a17508691928aaee3f1c8c61824b4ba94540690754aefd9",
+   "letras_geez": 513,
+   "txt": "henoch-053-geez.txt"
+  },
+  {
+   "capitulo": 54,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2054.html",
+   "arquivo": "henoch-054.html",
+   "bytes": 6945,
+   "sha256": "4a25d674962db4a7f37f37491f602b41aaaf8038f9dbdbe3ebb699cbf3ca4931",
+   "letras_geez": 745,
+   "txt": "henoch-054-geez.txt"
+  },
+  {
+   "capitulo": 55,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2055.html",
+   "arquivo": "henoch-055.html",
+   "bytes": 4604,
+   "sha256": "7ea9ef872cf5f1fe340d1eb2a0c2deccfa8e868241c4594afcd95c9a8dcfcb96",
+   "letras_geez": 428,
+   "txt": "henoch-055-geez.txt"
+  },
+  {
+   "capitulo": 56,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2056.html",
+   "arquivo": "henoch-056.html",
+   "bytes": 6549,
+   "sha256": "45994f995398d4c6459cba141f6d1deb01ed9bd7bd44286ec9771007d5ab8a7c",
+   "letras_geez": 693,
+   "txt": "henoch-056-geez.txt"
+  },
+  {
+   "capitulo": 57,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2057.html",
+   "arquivo": "henoch-057.html",
+   "bytes": 3265,
+   "sha256": "7f5d8c17b42546d361390e97aa987770e71f5a8f7316c237df222be140f4aef5",
+   "letras_geez": 247,
+   "txt": "henoch-057-geez.txt"
+  },
+  {
+   "capitulo": 58,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2058.html",
+   "arquivo": "henoch-058.html",
+   "bytes": 4577,
+   "sha256": "ba70cd65a4182ca4ef45ecb148d9968d2e06c6002c9912392de49a47d5c1ac25",
+   "letras_geez": 425,
+   "txt": "henoch-058-geez.txt"
+  },
+  {
+   "capitulo": 59,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2059.html",
+   "arquivo": "henoch-059.html",
+   "bytes": 3357,
+   "sha256": "e52e96b43570c90a39cd008c4cc04c836501161b3f51c2a882d32badcb151e66",
+   "letras_geez": 261,
+   "txt": "henoch-059-geez.txt"
+  },
+  {
+   "capitulo": 60,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2060.html",
+   "arquivo": "henoch-060.html",
+   "bytes": 19112,
+   "sha256": "780a9336f1dee3fb27599628f82d378097d554a79b8a400f93fe0ffa5f5cc0c0",
+   "letras_geez": 2388,
+   "txt": "henoch-060-geez.txt"
+  },
+  {
+   "capitulo": 61,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2061.html",
+   "arquivo": "henoch-061.html",
+   "bytes": 11544,
+   "sha256": "66718f90b8b92610122f1b058ddd1c8e6fc0f1f6eedb8ee21d165110bc0002c5",
+   "letras_geez": 1366,
+   "txt": "henoch-061-geez.txt"
+  },
+  {
+   "capitulo": 62,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2062.html",
+   "arquivo": "henoch-062.html",
+   "bytes": 10888,
+   "sha256": "6631ca921fad88d6703adf36a3af4c457d3b7ecbbe220c9aec142382ff41c5bb",
+   "letras_geez": 1280,
+   "txt": "henoch-062-geez.txt"
+  },
+  {
+   "capitulo": 63,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2063.html",
+   "arquivo": "henoch-063.html",
+   "bytes": 8755,
+   "sha256": "ddf32c7c69c727cc371374aed1c4caf318f8d6ee9efd0301566f2b0cc459ca99",
+   "letras_geez": 991,
+   "txt": "henoch-063-geez.txt"
+  },
+  {
+   "capitulo": 64,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2064.html",
+   "arquivo": "henoch-064.html",
+   "bytes": 2418,
+   "sha256": "a7b515e4119d53b9cd30f6006aa53d76cd7940bd2ced3282f2ae92277a19494f",
+   "letras_geez": 132,
+   "txt": "henoch-064-geez.txt"
+  },
+  {
+   "capitulo": 65,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2065.html",
+   "arquivo": "henoch-065.html",
+   "bytes": 8988,
+   "sha256": "e49653a2413f1c84118a0cf4695818d35bc71414f4eab17776347c78fea8c28b",
+   "letras_geez": 1018,
+   "txt": "henoch-065-geez.txt"
+  },
+  {
+   "capitulo": 66,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2066.html",
+   "arquivo": "henoch-066.html",
+   "bytes": 2996,
+   "sha256": "0d6e55867034e3d95e8bd7d33332d83118cfdde3c37aa9dc142f36cf50949548",
+   "letras_geez": 210,
+   "txt": "henoch-066-geez.txt"
+  },
+  {
+   "capitulo": 67,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2067.html",
+   "arquivo": "henoch-067.html",
+   "bytes": 10771,
+   "sha256": "0414a84d6edc59b5a59b16c979d22188f56f136d91938a16d13f1db270c37845",
+   "letras_geez": 1259,
+   "txt": "henoch-067-geez.txt"
+  },
+  {
+   "capitulo": 68,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2068.html",
+   "arquivo": "henoch-068.html",
+   "bytes": 5564,
+   "sha256": "7e4f9f17792ad12612a7995653c1c675d5aece2d7b55ff5be93618ee10fce237",
+   "letras_geez": 558,
+   "txt": "henoch-068-geez.txt"
+  },
+  {
+   "capitulo": 69,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2069.html",
+   "arquivo": "henoch-069.html",
+   "bytes": 19549,
+   "sha256": "0bd3aa3a5435bedfb5b51d25301fd45803dbff9ac1a7fa0addb3993869490715",
+   "letras_geez": 2449,
+   "txt": "henoch-069-geez.txt"
+  },
+  {
+   "capitulo": 70,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2070.html",
+   "arquivo": "henoch-070.html",
+   "bytes": 3411,
+   "sha256": "c1bcc6ec2218b1160d763c0d666b22b27f8507fe84d85acb642ccda3d798fa69",
+   "letras_geez": 267,
+   "txt": "henoch-070-geez.txt"
+  },
+  {
+   "capitulo": 71,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2071.html",
+   "arquivo": "henoch-071.html",
+   "bytes": 11869,
+   "sha256": "b6d771182dc5c85bff6b8076cd97edf9b239b7e60ee5ad3ce08a813925819515",
+   "letras_geez": 1409,
+   "txt": "henoch-071-geez.txt"
+  },
+  {
+   "capitulo": 72,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2072.html",
+   "arquivo": "henoch-072.html",
+   "bytes": 24207,
+   "sha256": "02e3748fa309ff0d3638767cd29096412ff7e6da9720114401c1fe9661cb7302",
+   "letras_geez": 3077,
+   "txt": "henoch-072-geez.txt"
+  },
+  {
+   "capitulo": 73,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2073.html",
+   "arquivo": "henoch-073.html",
+   "bytes": 6193,
+   "sha256": "488833d3248aa46c75e7052358fb5448f4ed2efb95c861c0f27e32243b598d4e",
+   "letras_geez": 641,
+   "txt": "henoch-073-geez.txt"
+  },
+  {
+   "capitulo": 74,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2074.html",
+   "arquivo": "henoch-074.html",
+   "bytes": 10879,
+   "sha256": "feb3865bb60cd967363f4a2350e9fd7ec5aeb0fd88ee0e6633cfc162b8108df7",
+   "letras_geez": 1279,
+   "txt": "henoch-074-geez.txt"
+  },
+  {
+   "capitulo": 75,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2075.html",
+   "arquivo": "henoch-075.html",
+   "bytes": 8487,
+   "sha256": "b9a7ac8cdfe985c91c326414cb0cf0305b4df789b552864326cc52d45879b54d",
+   "letras_geez": 953,
+   "txt": "henoch-075-geez.txt"
+  },
+  {
+   "capitulo": 76,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2076.html",
+   "arquivo": "henoch-076.html",
+   "bytes": 10486,
+   "sha256": "2f5e2f18e5563e35a4d1268afff7465c932870e017ed4686092ab0a8f2afbbc6",
+   "letras_geez": 1190,
+   "txt": "henoch-076-geez.txt"
+  },
+  {
+   "capitulo": 77,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2077.html",
+   "arquivo": "henoch-077.html",
+   "bytes": 5741,
+   "sha256": "4cafca363315fdad8f27c5d1c7900a05f9bce5eaa7d087cc02b18a753d239f6b",
+   "letras_geez": 581,
+   "txt": "henoch-077-geez.txt"
+  },
+  {
+   "capitulo": 78,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2078.html",
+   "arquivo": "henoch-078.html",
+   "bytes": 11927,
+   "sha256": "db2a2aedd993973b9f56877686d4f34711a63a4ca2241e58112f5ad6278f61cf",
+   "letras_geez": 1417,
+   "txt": "henoch-078-geez.txt"
+  },
+  {
+   "capitulo": 79,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2079.html",
+   "arquivo": "henoch-079.html",
+   "bytes": 4529,
+   "sha256": "5c7a3db263097ae128fea088e7a223285a5f5baccc1cc4296eaf75527f35d585",
+   "letras_geez": 419,
+   "txt": "henoch-079-geez.txt"
+  },
+  {
+   "capitulo": 80,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2080.html",
+   "arquivo": "henoch-080.html",
+   "bytes": 6206,
+   "sha256": "8c5a3a526fb647e988c824195fd9d334c5c90b3e8a9bdc18a445a78dff6813bd",
+   "letras_geez": 646,
+   "txt": "henoch-080-geez.txt"
+  },
+  {
+   "capitulo": 81,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2081.html",
+   "arquivo": "henoch-081.html",
+   "bytes": 7303,
+   "sha256": "9fd7c565b538077e849003ae0be603c48978398764a71f91ef7096253250d731",
+   "letras_geez": 791,
+   "txt": "henoch-081-geez.txt"
+  },
+  {
+   "capitulo": 82,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2082.html",
+   "arquivo": "henoch-082.html",
+   "bytes": 16887,
+   "sha256": "60056f22aa31dda644be62786d65d6da4ed81b078c374892e0179522372bd647",
+   "letras_geez": 2093,
+   "txt": "henoch-082-geez.txt"
+  },
+  {
+   "capitulo": 83,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2083.html",
+   "arquivo": "henoch-083.html",
+   "bytes": 8735,
+   "sha256": "b0ece4fd98a2866cc11aa5d1819997449d69711859dd1e614fada961111faca2",
+   "letras_geez": 985,
+   "txt": "henoch-083-geez.txt"
+  },
+  {
+   "capitulo": 84,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2084.html",
+   "arquivo": "henoch-084.html",
+   "bytes": 6874,
+   "sha256": "d77dbad7d4c6de7a250def09d4981919881138ddef69482d438bf84f159656e8",
+   "letras_geez": 734,
+   "txt": "henoch-084-geez.txt"
+  },
+  {
+   "capitulo": 85,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2085.html",
+   "arquivo": "henoch-085.html",
+   "bytes": 6929,
+   "sha256": "754589dd57b6785a3fbbb99103596801100bafaf7b9469a742ad0c4d5fb4de0e",
+   "letras_geez": 741,
+   "txt": "henoch-085-geez.txt"
+  },
+  {
+   "capitulo": 86,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2086.html",
+   "arquivo": "henoch-086.html",
+   "bytes": 5364,
+   "sha256": "ba27f9fd53cb0916b883f1945380142b211ad78237993a6acf6c698d984250b2",
+   "letras_geez": 532,
+   "txt": "henoch-086-geez.txt"
+  },
+  {
+   "capitulo": 87,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2087.html",
+   "arquivo": "henoch-087.html",
+   "bytes": 3852,
+   "sha256": "3cac43e654d21d87a2fad7cf8d0d86444e6e267795e57b897b1846b2cff7544d",
+   "letras_geez": 326,
+   "txt": "henoch-087-geez.txt"
+  },
+  {
+   "capitulo": 88,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2088.html",
+   "arquivo": "henoch-088.html",
+   "bytes": 3906,
+   "sha256": "97d78b3b93ea7859c3a48895e782cd030b678729dd4d5e2bdac00683414b2643",
+   "letras_geez": 334,
+   "txt": "henoch-088-geez.txt"
+  },
+  {
+   "capitulo": 89,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2089.html",
+   "arquivo": "henoch-089.html",
+   "bytes": 55500,
+   "sha256": "b247c44b73f710a1a9abe67be4017159d71e3068b4e06853bee90c88872a3183",
+   "letras_geez": 7277,
+   "txt": "henoch-089-geez.txt"
+  },
+  {
+   "capitulo": 90,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2090.html",
+   "arquivo": "henoch-090.html",
+   "bytes": 29255,
+   "sha256": "6545a93536601c4504d8803c2b250dfc0bcd1e4a464a3c53ed65f69530f748c9",
+   "letras_geez": 3757,
+   "txt": "henoch-090-geez.txt"
+  },
+  {
+   "capitulo": 91,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2091.html",
+   "arquivo": "henoch-091.html",
+   "bytes": 13518,
+   "sha256": "030f3946155c17026fb32a7910d69180c8b21fd3edf21af858c1b56a4035f6da",
+   "letras_geez": 1632,
+   "txt": "henoch-091-geez.txt"
+  },
+  {
+   "capitulo": 92,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2092.html",
+   "arquivo": "henoch-092.html",
+   "bytes": 4077,
+   "sha256": "d8f0b7b219a840c28590c484845f9060a8fb641c01699f031c2e903196d2601b",
+   "letras_geez": 357,
+   "txt": "henoch-092-geez.txt"
+  },
+  {
+   "capitulo": 93,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2093.html",
+   "arquivo": "henoch-093.html",
+   "bytes": 10474,
+   "sha256": "96b189bcc7a62e109be0a86e9a1c38b84f6082098267a9363fcac1574bf6aa76",
+   "letras_geez": 1220,
+   "txt": "henoch-093-geez.txt"
+  },
+  {
+   "capitulo": 94,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2094.html",
+   "arquivo": "henoch-094.html",
+   "bytes": 7466,
+   "sha256": "a51766568d5e3567a19928f7fa094ec777588a7b64cab1b46c307208509cce74",
+   "letras_geez": 816,
+   "txt": "henoch-094-geez.txt"
+  },
+  {
+   "capitulo": 95,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2095.html",
+   "arquivo": "henoch-095.html",
+   "bytes": 4640,
+   "sha256": "de0ed0ec7015ae59a434ceddcd7d6b93dac40877a8129407701726a4eaf1e076",
+   "letras_geez": 432,
+   "txt": "henoch-095-geez.txt"
+  },
+  {
+   "capitulo": 96,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2096.html",
+   "arquivo": "henoch-096.html",
+   "bytes": 6502,
+   "sha256": "43f7100e19cab4d4565fea715d7234893d966e9345f32f85fb5e40cf55764b18",
+   "letras_geez": 684,
+   "txt": "henoch-096-geez.txt"
+  },
+  {
+   "capitulo": 97,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2097.html",
+   "arquivo": "henoch-097.html",
+   "bytes": 6221,
+   "sha256": "e5c00c54a2fc8a68fb33431c8fe79afddb035b74029d0fc94d3e1b1bf5c8282e",
+   "letras_geez": 645,
+   "txt": "henoch-097-geez.txt"
+  },
+  {
+   "capitulo": 98,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2098.html",
+   "arquivo": "henoch-098.html",
+   "bytes": 10969,
+   "sha256": "a13f2d32e9a81ba1cc8559b6aae5fa3f202de7d3038daf2e2f719b168c59c390",
+   "letras_geez": 1287,
+   "txt": "henoch-098-geez.txt"
+  },
+  {
+   "capitulo": 99,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%2099.html",
+   "arquivo": "henoch-099.html",
+   "bytes": 10487,
+   "sha256": "ef2dc7a9d5451518c6df40131d575e1fa6959f84f96dfc2c7251a96308956aff",
+   "letras_geez": 1223,
+   "txt": "henoch-099-geez.txt"
+  },
+  {
+   "capitulo": 100,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%20100.html",
+   "arquivo": "henoch-100.html",
+   "bytes": 9670,
+   "sha256": "e9cd66fe31afecf846b5450f67acaa0e8d0cbc74f86bfe579d61611b4d90a92b",
+   "letras_geez": 1110,
+   "txt": "henoch-100-geez.txt"
+  },
+  {
+   "capitulo": 101,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%20101.html",
+   "arquivo": "henoch-101.html",
+   "bytes": 6323,
+   "sha256": "1b4e65711f901f78c325571d275e970ca8be9ad5964a447f152ec245a0392b50",
+   "letras_geez": 658,
+   "txt": "henoch-101-geez.txt"
+  },
+  {
+   "capitulo": 102,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%20102.html",
+   "arquivo": "henoch-102.html",
+   "bytes": 7252,
+   "sha256": "bf2b199ea633bb9cfbc8ce94ef7f2472946916fe1cc3250b144a3b1b1d3ec2d1",
+   "letras_geez": 785,
+   "txt": "henoch-102-geez.txt"
+  },
+  {
+   "capitulo": 103,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%20103.html",
+   "arquivo": "henoch-103.html",
+   "bytes": 10881,
+   "sha256": "39cf6d484c225a93aa6a650ea188bf35be384f186ba6a1384c490784e6bc3fb5",
+   "letras_geez": 1278,
+   "txt": "henoch-103-geez.txt"
+  },
+  {
+   "capitulo": 104,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%20104.html",
+   "arquivo": "henoch-104.html",
+   "bytes": 9679,
+   "sha256": "73729dd51d38bfa9aedd2b716171cc6388a9b7605373284f3b63e27c752f3b67",
+   "letras_geez": 1114,
+   "txt": "henoch-104-geez.txt"
+  },
+  {
+   "capitulo": 105,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%20105.html",
+   "arquivo": "henoch-105.html",
+   "bytes": 2689,
+   "sha256": "7c6d74d628a1cd02332132d4b80c692c368e63db91da14b9c4af9f7f9f746c8f",
+   "letras_geez": 168,
+   "txt": "henoch-105-geez.txt"
+  },
+  {
+   "capitulo": 106,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%20106.html",
+   "arquivo": "henoch-106.html",
+   "bytes": 13995,
+   "sha256": "576c6b4550e12e4f796ae19077605e22a56a870fbef438dcf62d9c98ac9fc3ab",
+   "letras_geez": 1690,
+   "txt": "henoch-106-geez.txt"
+  },
+  {
+   "capitulo": 107,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%20107.html",
+   "arquivo": "henoch-107.html",
+   "bytes": 3509,
+   "sha256": "3ca724b1911467dde9bbeb88224a2eaeb8e9bdb0418f6c4dabe749f9f26602fd",
+   "letras_geez": 278,
+   "txt": "henoch-107-geez.txt"
+  },
+  {
+   "capitulo": 108,
+   "url": "https://www.tau.ac.il/~hacohen/Henoch/Henoch%20108.html",
+   "arquivo": "henoch-108.html",
+   "bytes": 11670,
+   "sha256": "5680f8596dd20a59dba0734dc0f5fcc75a4dea0935d60902f5a3f91abefbeb8a",
+   "letras_geez": 1406,
+   "txt": "henoch-108-geez.txt"
+  }
+ ]
+}

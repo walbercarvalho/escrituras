@@ -469,3 +469,7 @@ Escopo A+B+C+D decidido por Walber (F49). [Plano da revisão](PLANO-REVISAO-JUBI
 - Leitor do livro e estante (etapa 9, 10/12/2026): 4q201-leitura.html (estudo) e 4q201-leitura-fluida.html (leitura corrida), tabela de nomes em ferramentas/leitura-fluida/nomes/4q201.tsv.
 - Balanço e lições (etapa 10, 10/12/2026): 05-traducao/mar-morto/03-enoque-aramaico/balanco.md; LICOES L100 a L104.
 - Aprovação de Walber (etapa 11, F87, 10/12/2026): rascunho de 4Q201 aprovado; plano do livro fechado. Dúvidas [?] e nomes continuam propostas (F28).
+
+## 1 Enoque em ge'ez
+
+- 10/12/2026: livro escolhido (F90); fontes baixadas (F91): Dillmann 1851 digital (108 capítulos, 88.288 letras ge'ez), Dillmann 1851 e Charles 1906 em imagem. Tradução não iniciada; falta a numeração dos versículos e o plano.

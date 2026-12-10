@@ -446,3 +446,17 @@ Observações:
 - Jastrow I-II: presentes em 03-dicionarios, SHA-256 iguais aos do recebimento de 06/12/2026, imagens legíveis (vol. I p.284 / PDF300; vol. II p.688 / PDF5).
 
 Atualização de 1 Enoque aramaico em 10/12/2026 (etapas 6 a 9 do plano): 4Q201 colunas i a vi em rascunho conferido, 78 registros de linha, 64 deles com letras aramaicas impressas, 50 notas, 6 marcas [?] no texto. Notas de variante com 4Q202 e 4Q204. [Versão de estudo](05-traducao/mar-morto/03-enoque-aramaico/4q201-leitura.html) · [leitura corrida](05-traducao/mar-morto/03-enoque-aramaico/4q201-leitura-fluida.html) · [estante](05-traducao/estante.html). [Balanço](05-traducao/mar-morto/03-enoque-aramaico/balanco.md). Rascunho aprovado por Walber (F87); dúvidas e nomes abertos (F28).
+
+## 11. 1 Enoque em ge'ez: fontes recebidas em 10/12/2026
+
+Walber escolheu 1 Enoque em ge'ez (F90) e autorizou o download das fontes (F91). Pasta: 01-fontes/geez-enoque/.
+
+| Arquivo | O que é | Observação |
+|---|---|---|
+| hacohen-dillmann-1851/henoch-001.html a henoch-108.html | Dillmann 1851, texto digital de M. Jerabek (1995) em Unicode por Ran HaCohen (2011), um capítulo por página | Uso não comercial, com o aviso de Jerabek (AVISO-JERABEK.txt). Um parágrafo por capítulo, sem números de versículo. 88.288 letras ge'ez. |
+| hacohen-dillmann-1851/henoch-NNN-geez.txt | Texto ge'ez de cada capítulo, extraído por script | Nada corrigido. Contagens e SHA-256 em origem.json. |
+| Dillmann 1851 - Liber Henoch aethiopice.pdf | A edição impressa, em imagem, 158 páginas PDF | Public Domain Mark. Versículos numerados na margem com algarismos etíopes; serve à conferência letra a letra (F37). |
+| Charles 1906 - The Ethiopic Version of the Book of Enoch.pdf | Edição crítica de Charles, com os fragmentos grego e latino, 282 páginas PDF | Para variantes entre manuscritos. Sem camada de texto útil. |
+
+Dicionário: Leslau 1987, em 01-fontes/jubileus-diversos/. Apoio inglês: Schodde 1882 e as compilações de 02-apoio-ingles. Os fragmentos aramaicos de Qumran (4Q201 e outros) entram em nota, como paralelos, sem mistura no corpo (AGENTS.md, variantes).
+
