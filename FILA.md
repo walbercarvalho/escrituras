@@ -29,7 +29,7 @@ Identificações conferidas no índice de manuscritos da Study Edition, páginas
 | G | Documento de Damasco | 4Q266 | Fragmentos de Qumran; CD-A e CD-B também constam da edição, mas são cópias medievais do Cairo. |
 | H | Livro dos Gigantes | 1Q23 ou 1Q24 | Fragmentos aramaicos; escolher uma cópia e propor Jastrow. |
 | I | 1 Enoque | 4Q201, 4Q202, 4Q204 a 4Q207, 4Q212; livro astronômico em 4Q208 a 4Q211 | Fragmentos aramaicos; não é o livro completo. Propor Jastrow. |
-| J | Jubileus, escolhido em 07/12/2026 (F33) | Fragmentos hebraicos em várias entradas; tradição etíope contínua em Dillmann 1859 | VanderKam CSCO510 e Leslau recebidos; prólogo e capítulos 1-50 em rascunho conferido, com HTML, leitura fluida e [balanço](05-traducao/jubileus/01-edicao-comparada/balanco.md) em 09/12/2026; aprovação e revisão futura pendentes. |
+| J | Jubileus, escolhido em 07/12/2026 (F33) | Fragmentos hebraicos em várias entradas; tradição etíope contínua em Dillmann 1859 | VanderKam CSCO510 e Leslau recebidos; prólogo e capítulos 1-50 traduzidos em 09/12/2026 e revistos em 10/12/2026 (F49), estado rascunho revisto, com HTML, leitura fluida e [balanço](05-traducao/jubileus/01-edicao-comparada/balanco.md); nomes aprovados (F58); aprovação integral e 185 dúvidas [?] pendentes. |
 | K | Tobias | 4Q196 a 4Q200 | Fragmentos: os quatro primeiros em aramaico, 4Q200 em hebraico. |
 | L | Rolo de Cobre | 3Q15 | Hebraico. |
 | M | Regra da Congregação | 1Q28a, também 1QSa | Hebraico. |
