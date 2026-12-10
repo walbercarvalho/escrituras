@@ -1,0 +1,9 @@
+2:17 | no sétimo dia de
+28:18 | no nono [dia] do
+28:19 | no quinto [dia] do
+28:21 | no segundo [dia] do
+28:22 | no quarto [dia] do
+28:23 | no sétimo [dia] do
+34:12 | no dia dez do
+34:18 | no dia dez do
+44:1 | no sétimo [dia] de

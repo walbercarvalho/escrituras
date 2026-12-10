@@ -3281,5 +3281,40 @@
     "campo": "portugues",
     "antigo": "E tu também, Muse, manda aos filhos de Esrael que guardem a ordenança da Paska como te foi mandado, que lhes contes o seu ano, ano após ano, e o seu dia dentre os dias[?]; e a festa dos ázimos, que comam ázimos sete dias, que façam a sua festa, que tragam a sua oferta dia após dia, nesses sete dias de alegria, diante de Egziabher, sobre o altar do vosso Amlak.",
     "novo": "E tu também, Muse, manda aos filhos de Esrael que guardem a ordenação da Paska como te foi mandado, que lhes contes o seu ano, ano após ano, e o seu dia dentre os dias[?]; e a festa dos ázimos, que comam ázimos sete dias, que façam a sua festa, que tragam a sua oferta dia após dia, nesses sete dias de alegria, diante de Egziabher, sobre o altar do vosso Amlak."
+  },
+  {
+    "decisao": "F69",
+    "unidade": "34:12",
+    "campo": "portugues",
+    "antigo": "no dia dez do sétimo mês",
+    "novo": "no décimo [dia] do sétimo mês"
+  },
+  {
+    "decisao": "F69",
+    "unidade": "34:18",
+    "campo": "portugues",
+    "antigo": "que sofram no dez do sétimo mês",
+    "novo": "que sofram no décimo [dia] do sétimo mês"
+  },
+  {
+    "decisao": "F69",
+    "unidade": "34:18",
+    "campo": "portugues",
+    "antigo": "no dia dez do sétimo mês",
+    "novo": "no décimo [dia] do sétimo mês"
+  },
+  {
+    "decisao": "F69",
+    "unidade": "34:12",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "ዐሡሩ: décimo [dia], ordinal, como ዐሡሩ ፡ ወራብዑ em 32:2 e ዐሡሩ ፡ ወአሚሩ em 32:33; os dias ordinais do livro ficam no décimo [dia], no nono [dia] (28:18), na forma da F69."
+  },
+  {
+    "decisao": "F69",
+    "unidade": "34:18",
+    "campo": "nota",
+    "antigo": "",
+    "novo": "ዐሡሩ: décimo [dia], ordinal, como ዐሡሩ ፡ ወራብዑ em 32:2 e ዐሡሩ ፡ ወአሚሩ em 32:33; os dias ordinais do livro ficam no décimo [dia], no nono [dia] (28:18), na forma da F69."
   }
 ]

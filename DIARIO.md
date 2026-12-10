@@ -946,3 +946,9 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Trocadas por script (05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/pontos-lotes/ordenacao.py) as 7 unidades, no texto, nos títulos e nas notas: 32:11, 33:16, 33:19, 45:12, 48:8, 49:8, 49:22. Conferido que todas têm ሥርዓት ou ሥርዐት no ge’ez.
 - Pendências sincronizadas, livro gerado de novo, verificar.py rodado. Os rascunhos e as conferências antigas ficam como estavam, como histórico.
 
+
+## 10/12/2026: Jubileus, 34:12 e 34:18, décimo [dia]
+
+- Sobra da F69: ዐሡሩ (ordinal) estava como dia dez em 34:12 e 34:18, e como no dez na primeira data de 34:18. Os outros dias ordinais do livro já estavam como no nono [dia] (28:18) ou décimo quarto [dia] (32:2). Walber pediu a conferência.
+- Trocadas as três datas para no décimo [dia] do sétimo mês, com nota nas duas unidades (05-traducao/jubileus/01-edicao-comparada/_trabalho/revisao/pontos-lotes/dia34.py). Livro gerado de novo; verificar.py rodado.
+

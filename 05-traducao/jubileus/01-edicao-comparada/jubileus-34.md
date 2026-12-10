@@ -99,7 +99,7 @@ E enganaram-no, e fizeram contra ele conselho para matá-lo. E, voltando atrás,
 
 ወውሉደ ፡ ያዕቆብ ፡ ዘብሑ ፡ ደቤላ ፡ ጠሊ ፡ ወጸንቀቁ ፡ ልብሶ ፡ ለዮሴፍ ፡ በደሙ ፡ ወፈነዉ ፡ ኀበ ፡ ያዕቆብ ፡ አቡሆሙ ፡ አመ ፡ ዐሡሩ ፡ ለወርኅ ፡ ሳብዕ ።
 
-E os filhos de Yaaqob degolaram um bode das cabras, e mancharam a veste de Yosef no sangue dele, e enviaram[-na] a Yaaqob, pai deles, no dia dez do sétimo mês.
+E os filhos de Yaaqob degolaram um bode das cabras, e mancharam a veste de Yosef no sangue dele, e enviaram[-na] a Yaaqob, pai deles, no décimo [dia] do sétimo mês.
 
 [Nota J34-N12](#j34-n12)
 
@@ -147,7 +147,7 @@ E estava lamentando por Yosef um ano, e não sacudiu [o luto], pois disse: Desç
 
 በእንተዝ ፡ ተሠርዐ ፡ ዲበ ፡ ውሉደ ፡ እስራኤል ፡ ከመ ፡ ይሕመሙ ፡ በዐሡር ፡ ወርኅ ፡ በሳብዕ ፡ አመ ፡ ዕለተ ፡ በጽሐ ፡ ዘያበኪ ፡ ዮሴፍሃ ፡ ኀበ ፡ ያዕቆብ ፡ አቡሁ ፡ ከመ ፡ ያስተስሪ ፡ ባቲ ፡ ሎቱ ፡ በእጕለ ፡ አጣሊ ። አመ ፡ ዐሡሩ ፡ ለወርኅ ፡ ሳብዕ ፡ ምዕረ ፡ ለዓመት ፡ በእንተ ፡ ኀጢአቶሙ ፡ እስመ ፡ አሕዘኑ ፡ ምሕረተ ፡ አቡሆሙ ፡ በእንተ ፡ ዮሴፍ ፡ ወልዱ ።
 
-Por isso foi ordenado sobre os filhos de Esrael que sofram no dez do sétimo mês, no dia em que chegou a Yaaqob, pai dele, o [que] fazia chorar [por] Yosef, para fazer expiação nele por si com um filhote das cabras, no dia dez do sétimo mês, uma vez por ano, por causa dos pecados deles, pois entristeceram a misericórdia do pai deles por causa de Yosef, seu filho.
+Por isso foi ordenado sobre os filhos de Esrael que sofram no décimo [dia] do sétimo mês, no dia em que chegou a Yaaqob, pai dele, o [que] fazia chorar [por] Yosef, para fazer expiação nele por si com um filhote das cabras, no décimo [dia] do sétimo mês, uma vez por ano, por causa dos pecados deles, pois entristeceram a misericórdia do pai deles por causa de Yosef, seu filho.
 
 [Nota J34-N18](#j34-n18)
 
@@ -247,7 +247,7 @@ CSCO510 p.186-190/PDF203-207, 34:11. ሐብለይዎ: enganaram-no, como 30:3. �
 
 ### J34-N12: Degolaram; mancharam mergulhando
 
-CSCO510 p.186-190/PDF203-207, 34:12. ዘብሑ: degolaram (Leslau zabḥa p.631/PDF683). ደቤላ ፡ ጠሊ: bode das cabras. ጸንቀቁ: mancharam mergulhando (Leslau ṣanqaqa p.561/PDF613: pollute, stain by dipping; dip só em línguas modernas); o primeiro português pôs mergulharam, ajustado ao sentido principal. ልብሶ: a veste, termo geral; Gn 37:31 fala da túnica (CSCO511 p.228/PDF265). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.186-190/PDF203-207, 34:12. ዘብሑ: degolaram (Leslau zabḥa p.631/PDF683). ደቤላ ፡ ጠሊ: bode das cabras. ጸንቀቁ: mancharam mergulhando (Leslau ṣanqaqa p.561/PDF613: pollute, stain by dipping; dip só em línguas modernas); o primeiro português pôs mergulharam, ajustado ao sentido principal. ልብሶ: a veste, termo geral; Gn 37:31 fala da túnica (CSCO511 p.228/PDF265). O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. ዐሡሩ: décimo [dia], ordinal, como ዐሡሩ ፡ ወራብዑ em 32:2 e ዐሡሩ ፡ ወአሚሩ em 32:33; os dias ordinais do livro ficam no décimo [dia], no nono [dia] (28:18), na forma da F69.
 
 <a id="j34-n13"></a>
 
@@ -283,7 +283,7 @@ CSCO510 p.186-190/PDF203-207, 34:17. ወኢነገፈ: e não sacudiu [o luto]; �
 
 ### J34-N18: Sofram; o que fazia chorar por Yosef; expiação
 
-CSCO510 p.186-190/PDF203-207, 34:18. ይሕመሙ: sofram, como 34:13; por trás estaria afligir a alma, a expressão do Dia da Expiação (Lv 16:31), que a Bíblia etíope verte com a mesma raiz (CSCO511 p.229/PDF266). ዘያበኪ ፡ ዮሴፍሃ: o [que] fazia chorar [por] Yosef; አበከየ, fazer chorar (Leslau ʾabkaya p.94/PDF146); ዮሴፍሃ, acusativo, é por quem se chora, e quem chora é Yaaqob; o primeiro português deixava ler que Yosef chorava, corrigido com [por]. ያስተስሪ: fazer expiação (Leslau ʾastasraya p.515/PDF567: make atonement). እጕለ ፡ አጣሊ: filhote das cabras (Leslau ʾəgʷl p.11/PDF63: the young of any animal). ምሕረት: misericórdia, aqui o afeto do pai. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima.
+CSCO510 p.186-190/PDF203-207, 34:18. ይሕመሙ: sofram, como 34:13; por trás estaria afligir a alma, a expressão do Dia da Expiação (Lv 16:31), que a Bíblia etíope verte com a mesma raiz (CSCO511 p.229/PDF266). ዘያበኪ ፡ ዮሴፍሃ: o [que] fazia chorar [por] Yosef; አበከየ, fazer chorar (Leslau ʾabkaya p.94/PDF146); ዮሴፍሃ, acusativo, é por quem se chora, e quem chora é Yaaqob; o primeiro português deixava ler que Yosef chorava, corrigido com [por]. ያስተስሪ: fazer expiação (Leslau ʾastasraya p.515/PDF567: make atonement). እጕለ ፡ አጣሊ: filhote das cabras (Leslau ʾəgʷl p.11/PDF63: the young of any animal). ምሕረት: misericórdia, aqui o afeto do pai. O primeiro português foi ajustado depois da comparação ou da consulta, como dito acima. ዐሡሩ: décimo [dia], ordinal, como ዐሡሩ ፡ ወራብዑ em 32:2 e ዐሡሩ ፡ ወአሚሩ em 32:33; os dias ordinais do livro ficam no décimo [dia], no nono [dia] (28:18), na forma da F69.
 
 <a id="j34-n19"></a>
 
