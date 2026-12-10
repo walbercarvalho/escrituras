@@ -41,11 +41,16 @@ Fora: nova conferência da transcrição (só quando uma dúvida pedir); obter o
 | 14 | Nomes e critério para Tosaka (D) | os dois | 1 h | ~50 min | 100–200 mil | Opus 5.5 | feita |
 | 15 | Revisão independente de amostra | Claude | 40 min | ~40 min | ~0,4 milhão | Fable 5.2 | feita |
 | 16 | Balanço, registro e commit final | Claude | 30 min | ~30 min | ~150 mil | Opus 5.5 | feita |
+| 17 | Oito pontos do revisor decididos (F59 a F66) | os dois | fora do plano | ~15 min | ~150 mil | Opus 5.5 | feita |
+| 18 | Pontos dos lotes e sobras do revisor decididos (F67 a F82) | os dois | fora do plano | ~3 h 10, com as respostas | ~1,5 milhão | Opus 5.5 | feita |
+| 19 | ordenança passa a ordenação (ሥርዓት) | Claude | fora do plano | ~5 min | ~50 mil | Opus 5.5 | feita |
+| 20 | Aprovação integral de Walber | Walber | ~1 h de leitura | | — | — | próxima |
 
 Sessão nova recomendada nos lotes 21-25 e 36-40, ou antes se a conversa passar de ~500 mil tokens; a sessão nova começa por este arquivo e pelo DIARIO.md.
 
 ## Mudanças
 
+- 10/12, Walber: etapas 17 a 19 depois do balanço. Os pontos sem troca do revisor (F59 a F66) e de cada lote (F67 a F82) foram decididos, e ordenança passou a ordenação. Impacto: 47 + 386 trocas registradas, mais 16 de ordenação; cerca de 3 h 30 a mais.
 - 09/12/2026, Walber: escopo A, B, C e D (recomendação era A + B). As 244 dúvidas e os nomes entram; cerca de dez lotes em vez de uma releitura só.
 - 09/12, F50: lotes com cinco leitores em paralelo, triagem por script e Sonnet na releitura. Motivo: Walber achou lentos os leitores e perguntou pelo servidor Ubuntu com Ollama; o servidor não tem Ollama nem GPU, e modelos abertos leem mal ge’ez. Impacto: lote de ~1 h 30 para ~40 min; ~1,5 milhão de tokens por lote.
 - 09/12, Walber, F51: o ወ volta sempre como e, também no início de frase; sem nova parada até o capítulo 50. Na prática, também o ወ de apódose; dois lotes por rodada (dez leitores A e dois C). Impacto: dois lotes em ~2 h 30.
@@ -53,6 +58,7 @@ Sessão nova recomendada nos lotes 21-25 e 36-40, ou antes se a conversa passar 
 
 ## Lições
 
+- 10/12, pontos dos lotes: a triagem fechou 19 de mais de 40 pontos sem pergunta; a varredura de pronomes (F70) deu 239 propostas, e a conferência mudou 5 (subjuntivo de 1ª pessoa igual ao de 3ª) e estendeu [ele] chamou a 4 unidades. Contar os pontos antes de anunciar o número (L099).
 - 09/12, lote 46-50: os capítulos 47-50 ficaram fora da frente A (F49), e o contador de "e", rodado só como sinal, achou quedas reais (48:4, 50:5). Marcas [?] do livro: 193 para 185. Ponto para Walber: estender a frente A a 47-50 antes do balanço.
 - 10/12, releitura A de 47-50 (F55): 40 trocas, 22 de 67 versículos mudados, 2 recusadas; [?] sem mudança (185). Em 48:10 o ሰ de ፈውሰ era do nome, não a partícula (L095).
 - 10/12, frente D: Tosaka (acréscimo) (F56); a F13 só estava nos capítulos 1-5, e entraram mais 272 nomes tradicionais entre parênteses (F57); nomes aprovados (F58). Lição L097.
