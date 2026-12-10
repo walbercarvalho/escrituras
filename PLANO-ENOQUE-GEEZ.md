@@ -1,0 +1,64 @@
+# Plano: 1 Enoque em ge'ez, edição de Dillmann 1851 (F90 a F92)
+
+Página do plano: https://claude.ai/artifact/T6phitPsps8NJUcSUZHe8V (privada). Dados em plano/enoque-geez/dados.js; montagem com `montar_plano.py` do modelo em C:/Users/walbe/.claude/modelos/. Ao fim de cada etapa, atualizar os dados, montar, publicar o mesmo arquivo e atualizar este Markdown.
+
+## Objetivo
+
+Traduzir direto do ge'ez, em rascunho conferido, o 1 Enoque completo, os 108 capítulos da edição de Dillmann (1851), único texto completo do livro, com notas de variante onde mudam o sentido, leitor e balanço.
+
+Pronto quando:
+
+- os 108 capítulos estiverem traduzidos pelo método do AGENTS.md (análise, Leslau com página, conferência palavra por palavra, leitor independente por lote), com o estilo do capítulo 1 aprovado por Walber;
+- cada versículo tiver a numeração da margem de Dillmann, cada letra em dúvida estiver conferida na imagem da edição (F37) e as 97 diferenças entre as duas digitações estiverem resolvidas;
+- as variantes de Charles 1906, dos fragmentos gregos que ele imprime e dos rolos aramaicos de Qumran estiverem só em nota, quando mudam o sentido;
+- glossário, REVISAO-PENDENTE, leitor do livro e estante estiverem gerados a cada lote, e DIARIO, PROGRESSO, LICOES e balanço escritos, com commit por lote.
+
+## Escopo
+
+Dentro: 1 Enoque 1 a 108 no ge'ez de Dillmann 1851 (texto digital de Jerabek e HaCohen, conferido nas imagens da edição, 158 páginas PDF); numeração dos versículos pela margem de Dillmann, com os números de 1 a 7 da LET também conferidos; notas de variante com Charles 1906 (aparato, grego de Panópolis e de Sincelo, latim) e com os fragmentos aramaicos de Qumran, onde o sentido muda, com remissão a 4Q201 nos capítulos 1 a 11; nomes e termos pelo GLOSSARIO.md, com as formas já fixadas em Jubileus e em 4Q201 quando o nome é o mesmo (F11 a F13, F58); leitor (F45) e estante no fim de cada lote.
+
+Fora: o Livro dos Gigantes (F88, substituída pela F89), que volta para a fila; 2 Enoque e 3 Enoque, outras obras sem fonte na pasta; tradução do grego ou do aramaico como texto próprio; edições críticas modernas (Knibb 1978, Nickelsburg), com direitos reservados e fora da pasta; sistema de validação das dúvidas [?] (F28).
+
+Fontes: CATALOGO.md, seção 11.
+
+## Etapas
+
+Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026) e de 4Q201. Tempo até o fim, calculado pela página: cerca de 23 h 45, com a etapa 4 em paralelo à 3. Tokens do que falta: cerca de 12 milhões.
+
+| Nº | Etapa | Quem | Previsto | Real | Tokens | Modelo | Estado |
+|---|---|---|---|---|---|---|---|
+| 0 | Livro escolhido (F88 a F90) | os dois | sem previsão | ~10 min | não medido | Opus 5.5 | feita |
+| 1 | Fontes baixadas e comparadas (F91, F92) | Claude | sem previsão | ~40 min (aprox.) | ~200 mil | Opus 5.5 | feita |
+| 2 | Plano em etapas | Claude | 20 min | ~20 min (aprox.) | 60–100 mil | Opus 5.5 | feita |
+| 3 | Numerar os versículos pela margem de Dillmann e preparar o arquivo de trabalho, um versículo por linha | Claude | 2 h 30 | | 0,6–1 milhão | Sonnet 5.5, sessão nova | próxima |
+| 4 | Conferir na imagem de Dillmann as 97 diferenças entre HaCohen e a LET (em paralelo à 3) | Claude | 45 min | | 150–250 mil | Sonnet 5.5 | |
+| 5 | Capítulo 1: análise, Leslau, tradução, conferência, variantes e 4Q201 em nota | Claude | 1 h | | 200–350 mil | Opus 5.5 | |
+| 6 | Walber ajusta o estilo do capítulo 1 | Walber | 15 min | | | | |
+| 7 | Livro dos Vigilantes, 2 a 36, sete lotes, com leitor independente e leitor do livro por lote | Claude | 5 h | | 2,5–3,5 milhões | Opus 5.5 (Fable 5.2 no leitor), sessão nova | |
+| 8 | Livro das Parábolas, 37 a 71, sete lotes | Claude | 5 h | | 2,5–3,5 milhões | Opus 5.5 (Fable 5.2 no leitor), sessão nova | |
+| 9 | Livro astronômico, 72 a 82, três lotes | Claude | 2 h 30 | | 1–1,5 milhão | Opus 5.5 (Fable 5.2 no leitor), sessão nova | |
+| 10 | Livro dos Sonhos, 83 a 90, dois lotes | Claude | 2 h 30 | | 1–1,5 milhão | Opus 5.5 (Fable 5.2 no leitor), sessão nova | |
+| 11 | Epístola de Enoque e final, 91 a 108, quatro lotes | Claude | 3 h | | 1,5–2 milhões | Opus 5.5 (Fable 5.2 no leitor), sessão nova | |
+| 12 | Conferência final: regras de forma (F11, F13, F58) por script e correspondência entre dados, Markdown, estudo e leitor | Claude | 45 min | | 150–250 mil | Sonnet 5.5 | |
+| 13 | Balanço, lições, registros e commit | Claude | 45 min | | 100–200 mil | Sonnet 5.5 | |
+| 14 | Aprovação de Walber | Walber | ~30 min de leitura | | | | |
+
+## Ferramentas
+
+- Python 3.14 com PyMuPDF (.etapa0-deps): extração, imagens das páginas, contagens e geração. Ge'ez só por script em UTF-8.
+- Dillmann 1851 em imagem e em texto digital (HaCohen e LET), em 01-fontes/geez-enoque: texto-base, numeração e conferência de cada letra.
+- Charles 1906 em imagem, em 01-fontes/geez-enoque: variantes dos manuscritos etíopes e fragmentos grego e latino.
+- Leslau 1987 (01-fontes/jubileus-diversos): dicionário de ge'ez do projeto, já usado em Jubileus.
+- Study Edition e Milik (01-fontes/mar-morto): paralelos aramaicos; só a letra conservada conta (L102).
+- Gerador do leitor (ferramentas/leitura-fluida) e o gerador do HTML de estudo de Jubileus como base.
+- Subagentes: leitor independente de cada lote, noutro modelo.
+- Recomendação: o Lexicon linguae aethiopicae de Dillmann (1865, domínio público) ajudaria nas palavras em que o Leslau não traz o uso. Só com pedido a Walber (F14).
+
+## Mudanças
+
+- 10/12/2026, Walber, F89 e F90: troca do Livro dos Gigantes por 1 Enoque antigo e completo, em ge'ez. Impacto: o livro inteiro, 108 capítulos, em vez de fragmentos.
+- 10/12/2026, Walber, F92: versão LET baixada para a numeração dos versículos. Impacto: a LET só numera 1 a 7; os capítulos 8 a 108 ficam para a etapa 3.
+
+## Lições
+
+- 10/12/2026: conferir a fonte antes de contar com ela. A LET parecia trazer a numeração dos versículos, mas só os capítulos 1 a 7 têm números (no 5, a contagem salta de 5 para 8). A comparação também mostrou 97 diferenças de letra entre duas digitações do mesmo Jerabek. A numeração virou a etapa 3 e as diferenças, a etapa 4.

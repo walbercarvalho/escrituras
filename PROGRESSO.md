@@ -473,3 +473,4 @@ Escopo A+B+C+D decidido por Walber (F49). [Plano da revisão](PLANO-REVISAO-JUBI
 ## 1 Enoque em ge'ez
 
 - 10/12/2026: livro escolhido (F90); fontes baixadas (F91): Dillmann 1851 digital (108 capítulos, 88.288 letras ge'ez), Dillmann 1851 e Charles 1906 em imagem. Tradução não iniciada; falta a numeração dos versículos e o plano.
+- Plano: [PLANO-ENOQUE-GEEZ.md](PLANO-ENOQUE-GEEZ.md), página https://claude.ai/artifact/T6phitPsps8NJUcSUZHe8V. Próxima etapa: numerar os versículos pela margem de Dillmann (etapa 3, sessão nova).

@@ -1,0 +1,82 @@
+// ============================ DADOS (troque só este bloco) ============================
+// Plano de 1 Enoque em ge'ez (F90 a F92), projeto Escrituras, a partir do modelo C:/Users/walbe/.claude/modelos/plano-em-etapas.html.
+// Campos explicados no LEIA-ME do modelo (C:/Users/walbe/.claude/modelos/LEIA-ME-plano-em-etapas.md).
+const CONFIG = {
+  kicker: "Projeto Escrituras · 1 Enoque em ge'ez (F90 a F92) · plano em etapas",
+  titulo: "1 Enoque em ge'ez: Dillmann 1851",
+  objetivo: {
+    texto: "Traduzir direto do ge'ez, em rascunho conferido, o 1 Enoque completo, os 108 capítulos da edição de Dillmann (1851), único texto completo do livro, com notas de variante onde mudam o sentido, leitor e balanço.",
+    pronto: [
+      "Os 108 capítulos traduzidos pelo método do AGENTS.md (análise, Leslau com página, conferência palavra por palavra, leitor independente por lote), com o estilo do capítulo 1 aprovado por Walber",
+      "Cada versículo com a numeração da margem de Dillmann; cada letra em dúvida conferida na imagem da edição (F37); as 97 diferenças entre as duas digitações resolvidas",
+      "Variantes de Charles 1906, dos fragmentos gregos que ele imprime e dos rolos aramaicos de Qumran só em nota, quando mudam o sentido",
+      "Glossário, REVISAO-PENDENTE, leitor do livro e estante gerados a cada lote; DIARIO, PROGRESSO, LICOES e balanço escritos; commit por lote",
+    ],
+  },
+  escopo: {
+    dentro: [
+      "1 Enoque 1 a 108 no ge'ez de Dillmann 1851: texto digital de Jerabek e HaCohen, conferido nas imagens da edição (158 páginas PDF)",
+      "Numeração dos versículos pela margem de Dillmann; a versão LET dá os números de 1 a 7, também conferidos",
+      "Notas de variante com Charles 1906 (aparato, grego de Panópolis e de Sincelo, latim) e com os fragmentos aramaicos de Qumran, onde o sentido muda; 4Q201 (já traduzido) remetido nos capítulos 1 a 11",
+      "Nomes e termos pelo GLOSSARIO.md, com as formas já fixadas em Jubileus (ge'ez) e em 4Q201 quando o nome é o mesmo; F11 a F13 e F58",
+      "Leitor (F45) e estante gerados no fim de cada lote",
+    ],
+    fora: [
+      "Livro dos Gigantes (F88, substituída pela F89): volta para a fila",
+      "2 Enoque (eslavo) e 3 Enoque (hebraico): outras obras, sem fonte na pasta",
+      "Tradução do grego ou do aramaico como texto próprio: os outros testemunhos ficam em nota (AGENTS.md, um manuscrito só)",
+      "Edições críticas modernas (Knibb 1978, Nickelsburg): direitos reservados e fora da pasta",
+      "Sistema de validação das dúvidas [?]: fica para o outro projeto (F28)",
+    ],
+  },
+  tokens: "≈ 12 a 15 milhões",
+  linhas: ["Principal", "Em paralelo"],
+  notaTabela: "Modelo sugerido pela matriz canônica do vault (nota 11), sempre com a versão: Opus 5.5 no julgamento, Sonnet 5.5 na execução, Haiku 5.5 no que é mecânico e dá para conferir, Fable 5.2 como revisor independente. Desvio = real menos previsto.",
+  econNota: "Propostas neste plano, 10/12/2026",
+  otimizacoes: [
+    {tag: "Qualidade", titulo: "Versículos antes da tradução", texto: "Numerar os 108 capítulos pela margem de Dillmann numa etapa só, com contagem por capítulo comparada à de Charles, antes do primeiro lote: a unidade de trabalho fica fixa."},
+    {tag: "Tokens", titulo: "Uma sessão nova por parte do livro", texto: "Vigilantes, Parábolas, Livro astronômico, Sonhos e Epístola começam cada um numa sessão nova, pelo CATALOGO.md (seção 11), pelas F90 a F92, pelo GLOSSARIO.md e por este plano."},
+    {tag: "Qualidade", titulo: "Leitor independente em cada lote", texto: "Cada lote é relido por um leitor sem a conversa (Fable 5.2), que só escreve propostas com página e linha; cada proposta é conferida contra o ge'ez antes de entrar (L088, L098, L103)."},
+    {tag: "Tempo", titulo: "Reaproveitar Jubileus", texto: "Ge'ez, Leslau, formas dos nomes (F58), gerador do estudo e o roteiro dos lotes já existem; o capítulo 1 parte desse formato."},
+  ],
+  rodape: "Estimativas de ordem de grandeza, tiradas da tradução de Jubileus em ge'ez (07 a 09/12/2026, 1307 versículos em lotes de cinco capítulos) e de 4Q201 (10/12/2026). O número de versículos de 1 Enoque sai da etapa 3. O tempo real vem dos horários dos arquivos e da conversa. Versão em Markdown: PLANO-ENOQUE-GEEZ.md na pasta do projeto.",
+};
+const TAREFAS = [
+  {n: "0", nome: "Livro escolhido por Walber (F88 a F90)", curto: "Escolha", quem: "b", st: "feita", est: 0, estTxt: "sem previsão", real: 10, realTxt: "~10 min (três perguntas e a troca do Livro dos Gigantes)", tok: "não medido", mod: "Opus 5.5 (feito)", k: "opus", pq: "Uma pergunta por vez, com recomendação; respostas nas F88, F89 e F90"},
+  {n: "1", nome: "Fontes baixadas e comparadas: Dillmann digital (HaCohen e LET), Dillmann e Charles em imagem (F91, F92)", curto: "Fontes", quem: "c", st: "feita", dep: ["0"], est: 0, estTxt: "sem previsão", real: 40, realTxt: "~40 min, aproximado", tok: "~200 mil", mod: "Opus 5.5 (feito)", k: "opus", pq: "Downloads autorizados um a um; 88.288 letras ge'ez; LET numera só 1 a 7; 97 diferenças de letra entre as duas digitações"},
+  {n: "2", nome: "Plano em etapas", curto: "Plano", quem: "c", st: "feita", dep: ["1"], est: 20, estTxt: "20 min", real: 20, realTxt: "~20 min, aproximado", tok: "60–100 mil", mod: "Opus 5.5 (feito)", k: "sonnet", pq: "Modelo pronto; só dados"},
+  {n: "3", nome: "Numerar os versículos pela margem de Dillmann e preparar o arquivo de trabalho, um versículo por linha", curto: "Versículos", quem: "c", st: "proxima", dep: ["2"], est: 150, estTxt: "2 h 30", tok: "0,6–1 mi", mod: "Sonnet 5.5", k: "sonnet", pq: "Ler os algarismos etíopes da margem nas 158 páginas; casar cada número com o texto digital; contagem por capítulo comparada à de Charles; os 35 números da LET conferidos", sessao: "Sessão nova com Sonnet 5.5: começa pelo CATALOGO.md seção 11, F90 a F92 e este plano"},
+  {n: "4", nome: "Conferir na imagem de Dillmann as 97 diferenças entre HaCohen e a LET", curto: "97 dif.", quem: "c", st: "", dep: ["2"], linha: 1, est: 45, estTxt: "45 min", tok: "150–250 mil", mod: "Sonnet 5.5", k: "sonnet", pq: "Cada diferença lida na página impressa (F37); a forma de trabalho e o motivo ficam registrados; os arquivos recebidos não mudam"},
+  {n: "5", nome: "Capítulo 1: análise, Leslau, tradução, conferência palavra por palavra, variantes e 4Q201 em nota", curto: "Cap. 1", quem: "c", st: "", dep: ["3", "4"], est: 60, estTxt: "1 h", tok: "200–350 mil", mod: "Opus 5.5", k: "opus", pq: "Primeiro capítulo do livro: fixa o formato que Walber vai aprovar"},
+  {n: "6", nome: "Walber ajusta o estilo do capítulo 1", curto: "Estilo", quem: "w", st: "", dep: ["5"], est: 15, estTxt: "15 min", tok: "~10 mil", mod: "", k: "", pq: "Parada do AGENTS.md no primeiro capítulo de cada livro"},
+  {n: "7", nome: "Livro dos Vigilantes, capítulos 2 a 36, em sete lotes, com leitor independente e leitor do livro por lote", curto: "2-36", quem: "c", st: "", dep: ["6"], est: 300, estTxt: "5 h", tok: "2,5–3,5 mi", mod: "Opus 5.5 (Fable 5.2 no leitor)", k: "opus", pq: "Tradução é julgamento; 4Q201 a 4Q212 e o grego de Panópolis cobrem boa parte destes capítulos, só em nota", sessao: "Sessão nova para esta parte"},
+  {n: "8", nome: "Livro das Parábolas, capítulos 37 a 71, em sete lotes", curto: "37-71", quem: "c", st: "", dep: ["7"], est: 300, estTxt: "5 h", tok: "2,5–3,5 mi", mod: "Opus 5.5 (Fable 5.2 no leitor)", k: "opus", pq: "Só em ge'ez: sem paralelo grego nem aramaico", sessao: "Sessão nova para esta parte"},
+  {n: "9", nome: "Livro astronômico, capítulos 72 a 82, em três lotes", curto: "72-82", quem: "c", st: "", dep: ["8"], est: 150, estTxt: "2 h 30", tok: "1–1,5 mi", mod: "Opus 5.5 (Fable 5.2 no leitor)", k: "opus", pq: "Termos técnicos de calendário; o aramaico de 4Q208 a 4Q211 é bem diferente e fica só em nota", sessao: "Sessão nova para esta parte"},
+  {n: "10", nome: "Livro dos Sonhos, capítulos 83 a 90, em dois lotes", curto: "83-90", quem: "c", st: "", dep: ["9"], est: 150, estTxt: "2 h 30", tok: "1–1,5 mi", mod: "Opus 5.5 (Fable 5.2 no leitor)", k: "opus", pq: "O capítulo 89 é o mais longo do livro (a alegoria dos animais)", sessao: "Sessão nova para esta parte"},
+  {n: "11", nome: "Epístola de Enoque e final, capítulos 91 a 108, em quatro lotes", curto: "91-108", quem: "c", st: "", dep: ["10"], est: 180, estTxt: "3 h", tok: "1,5–2 mi", mod: "Opus 5.5 (Fable 5.2 no leitor)", k: "opus", pq: "Inclui o Apocalipse das Semanas (93; 91:11-17); o fragmento latino de 106 em Charles e o aramaico de 4Q204 e 4Q212, só em nota", sessao: "Sessão nova para esta parte"},
+  {n: "12", nome: "Conferência final do livro: regras de forma (F11, F13, F58) por script, correspondência entre dados, Markdown, estudo e leitor", curto: "Conferência", quem: "c", st: "", dep: ["11"], est: 45, estTxt: "45 min", tok: "150–250 mil", mod: "Sonnet 5.5", k: "sonnet", pq: "L097: regra fixada no começo precisa ser conferida no livro inteiro"},
+  {n: "13", nome: "Balanço, lições, registros e commit", curto: "Balanço", quem: "c", st: "", dep: ["12"], est: 45, estTxt: "45 min", tok: "100–200 mil", mod: "Sonnet 5.5", k: "sonnet", pq: "F21: balanco.md na pasta do material, pela relação de LICOES.md"},
+  {n: "14", nome: "Aprovação de Walber", curto: "Aprovação", quem: "w", st: "", dep: ["13"], est: 30, estTxt: "~30 min de leitura, a critério dele", tok: "", mod: "", k: "", pq: "Ler o leitor ou o HTML de estudo e aprovar ou mandar ajustes; dúvidas [?] e nomes seguem para a revisão futura (F28)"},
+];
+const FERRAMENTAS = [
+  {nome: "Python 3.14 com PyMuPDF (.etapa0-deps)", tipo: "Programa", etapas: ["1", "3", "4", "5", "7", "8", "9", "10", "11", "12"], quando: "Extração, imagens das páginas, contagens, geração", porque: "Ge'ez só por script em UTF-8, nunca pelo terminal"},
+  {nome: "Dillmann 1851 em imagem e texto digital (01-fontes/geez-enoque)", tipo: "Fonte", etapas: ["3", "4", "5", "7", "8", "9", "10", "11"], quando: "Texto-base, numeração dos versículos e conferência de cada letra", porque: "Imagem aberta e página citada (AGENTS.md, F37)"},
+  {nome: "Charles 1906 em imagem (01-fontes/geez-enoque)", tipo: "Fonte", etapas: ["3", "5", "7", "8", "9", "10", "11"], quando: "Variantes dos manuscritos etíopes e fragmentos grego e latino", porque: "Só diferenças que mudam o sentido, em nota"},
+  {nome: "Leslau 1987 (01-fontes/jubileus-diversos)", tipo: "Fonte", etapas: ["5", "7", "8", "9", "10", "11"], quando: "Todo termo do glossário e toda hesitação", porque: "Dicionário de ge'ez do projeto, já usado em Jubileus"},
+  {nome: "Study Edition e Milik (01-fontes/mar-morto)", tipo: "Fonte", etapas: ["5", "7", "9", "10", "11"], quando: "Paralelos aramaicos", porque: "Só letra conservada conta (L102)"},
+  {nome: "Gerador do leitor (ferramentas/leitura-fluida) e gerar-html de Jubileus como base", tipo: "Programa", etapas: ["5", "7", "8", "9", "10", "11", "12"], quando: "Fim de cada lote", porque: "F45: Markdown, HTML e leitor saem dos dados"},
+  {nome: "Agentes (subagentes)", tipo: "Ferramenta do Claude", etapas: ["7", "8", "9", "10", "11"], quando: "Leitor independente de cada lote", porque: "Outro modelo, sem a conversa de quem traduziu"},
+  {nome: "plano-em-etapas", tipo: "Skill", etapas: ["2", "13"], quando: "Ao fim de cada etapa", porque: "Mantém este plano"},
+];
+const RECOMENDADAS = [
+  {nome: "Dillmann, Lexicon linguae aethiopicae (1865)", tipo: "Fonte possível", para: "Etapas 5 a 11", porque: "É o dicionário clássico do ge'ez, de domínio público, com citações do próprio Enoque; o Leslau é comparativo e às vezes não traz o uso.", como: "Só com pedido a Walber pela F14; depois, archive.org."},
+  {nome: "Nada mais a instalar", tipo: "Avaliado", para: "Todo o plano", porque: "Python, PyMuPDF, as fontes, o Leslau e as skills já estão nesta máquina.", como: "Nada a fazer."},
+];
+const MUDANCAS = [
+  {data: "10/12", tipo: "Escopo", quem: "Walber", oque: "F89: troca do Livro dos Gigantes por 1 Enoque antigo e completo; F90, ge'ez", porque: "Pedido de Walber durante o levantamento dos Gigantes", impacto: [{em: "Escopo", txt: "livro inteiro, 108 capítulos, em vez de fragmentos", sentido: ""}]},
+  {data: "10/12", tipo: "Fonte", quem: "Walber", oque: "F92: versão LET baixada para a numeração dos versículos", porque: "A transcrição de HaCohen não tem números de versículo", impacto: [{em: "Tempo", txt: "a LET só numera 1 a 7; os capítulos 8 a 108 ficam para a etapa 3, pela margem de Dillmann", sentido: ""}]},
+];
+const LICOES = [
+  {fase: "Fontes", data: "10/12", titulo: "Conferir a fonte antes de contar com ela", texto: "A LET parecia trazer a numeração dos versículos; só os capítulos 1 a 7 têm números, e no 5 a contagem salta de 5 para 8. A comparação também mostrou 97 diferenças de letra entre duas digitações do mesmo Jerabek.", mudou: "A numeração vira etapa própria (3), pela margem de Dillmann, e as 97 diferenças, outra (4)."},
+];
+// ======================================================================================
