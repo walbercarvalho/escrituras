@@ -124,7 +124,7 @@ COLUNAS["ii"] = {
         ("N4", "ii,4-5",
          "עננה é singular enfático, a nuvem, sujeito coletivo do plural שפכין, derramam; Milik registra a concordância (p. 148 / PDF 163). O português dá as nuvens para a frase concordar; o singular aramaico fica nesta nota. ענן, {J:anan}; שפך, {J:shefakh}. מיבישין: particípio de tema derivado de יבש, {J:yevesh}; estão secas traduz o particípio (estado); secam, ao modo de processo, é a outra leitura. Em ii,5, דעליהן foi lido ד + עליהן, cujas folhas, e não sobre elas, porque מתקימין pede um sujeito; עלה, {J:aleh}. מתקימי‹ן›: o nun final foi escrito acima da linha pelo copista (Study Edition PDF 425; Milik p. 340 / PDF 355); קום Ithpaal, {J:qum}. As catorze árvores de folhas perenes são assunto do comentário de Milik (p. 148 / PDF 163), que não entra no texto. Na extração da fonte, esse nun tinha ido para a linha 6; foi recolocado pela imagem."),
         ("N5", "ii,6-7",
-         "דתרתין ותלת שנין: dois e três anos; Milik e as versões dizem dois ou três. O português mantém o e do original. As palavras do sol em ii,7 estão quase todas na restauração da edição; conservados: o he final do verbo (queima), ושלקה, ואנתן טלל ומסתרין בעין מן קדמיה. שלק, {J:shelaq}; טלל, {J:telal}; מסתר, {J:mistar}. מן קדמיה: de diante dele, isto é, do sol, como lê Milik. Na linha 2 a mesma grafia קדמיה está na restauração, com o sentido o primeiro; são palavras diferentes que se escrevem igual."),
+         "דתרתין ותלת שנין: dois e três anos; Milik e as versões dizem dois ou três. O português mantém o e do original, que 4Q204 também tem (N11). As palavras do sol em ii,7 estão quase todas na restauração da edição; conservados: o he final do verbo (queima), ושלקה, ואנתן טלל ומסתרין בעין מן קדמיה. שלק, {J:shelaq}; טלל, {J:telal}; מסתר, {J:mistar}. מן קדמיה: de diante dele, isto é, do sol, como lê Milik. Na linha 2 a mesma grafia קדמיה está na restauração, com o sentido o primeiro; são palavras diferentes que se escrevem igual."),
         ("N6", "ii,8",
          "לא תשכחון: imperfeito de שכח, achar; {J:shekhach}. O Jastrow registra só achar e, no Ithpeel, ser achado; não registra poder. Com infinitivo, achar a pisar, o português dá não conseguireis, e marca [?]; o inglês da edição põe sem achar um modo de andar, que é a leitura literal. O infinitivo restaurado ולמדרך, pisar, {J:derakh}, é o complemento. כפיה: as rochas, {J:kefa}. מן no fim da linha é de, por causa de; o que vinha depois (o calor, na restauração de Milik) está perdido; o português escreve por causa de, sentido do מן aqui, sem acrescentar o objeto."),
         ("N7", "ii,9-12",
@@ -165,3 +165,5 @@ COLUNAS["iii"] = _III
 COLUNAS["iv"] = _IV
 COLUNAS["v"] = _V
 COLUNAS["vi"] = _VI
+from variantes import aplicar as _aplicar_variantes
+_aplicar_variantes(COLUNAS)

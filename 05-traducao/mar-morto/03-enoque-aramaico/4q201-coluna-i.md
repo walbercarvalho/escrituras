@@ -109,6 +109,10 @@ Divisão em versos: Milik numera à margem da transcrição diplomática o iníc
 
 Texto-base: Study Edition p. 398 / PDF 423 (linhas 1-5) e p. 400 / PDF 425 (linhas 6-15), imagens abertas e ampliadas. Conferência do conservado: Milik, transcrição diplomática p. 340 / PDF 355, imagem aberta; comentário p. 142-145 / PDF 157-160, imagens abertas. Restaurações das versões, que são a maior parte da coluna, entram só onde a Study Edition as imprime, entre colchetes. Comparação posterior com o inglês da Study Edition, p. 399-401 / PDF 424-426: diferenças registradas em N2, N4 e N7; nenhuma omissão ou acréscimo encontrado no português.
 
+### N11: i,1-15
+
+Paralelos: nenhum. 4Q204 i começa em 1:9, com as linhas 1-14 perdidas, e 4Q202 ii começa em 5:9 (Study Edition p. 404 e 412 / PDF 429 e 437); 1:1-6 não tem outro testemunho aramaico na pasta.
+
 ## Termos enviados ao glossário
 
 - חנך: grafia sem waw de Chanokh (Enoque), forma do testemunho.

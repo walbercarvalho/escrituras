@@ -141,7 +141,7 @@ Neste rolo o he final serve a duas coisas: ao estado enfático (ארעה, a terr
 
 ### N5: ii,6-7
 
-דתרתין ותלת שנין: dois e três anos; Milik e as versões dizem dois ou três. O português mantém o e do original. As palavras do sol em ii,7 estão quase todas na restauração da edição; conservados: o he final do verbo (queima), ושלקה, ואנתן טלל ומסתרין בעין מן קדמיה. שלק, Jastrow II p. 1588 / PDF 905; טלל, Jastrow I p. 537 / PDF 553; I p. 523 / PDF 539; מסתר, Jastrow II p. 812 / PDF 129; II p. 1032-1033 / PDF 349-350. מן קדמיה: de diante dele, isto é, do sol, como lê Milik. Na linha 2 a mesma grafia קדמיה está na restauração, com o sentido o primeiro; são palavras diferentes que se escrevem igual.
+דתרתין ותלת שנין: dois e três anos; Milik e as versões dizem dois ou três. O português mantém o e do original, que 4Q204 também tem (N11). As palavras do sol em ii,7 estão quase todas na restauração da edição; conservados: o he final do verbo (queima), ושלקה, ואנתן טלל ומסתרין בעין מן קדמיה. שלק, Jastrow II p. 1588 / PDF 905; טלל, Jastrow I p. 537 / PDF 553; I p. 523 / PDF 539; מסתר, Jastrow II p. 812 / PDF 129; II p. 1032-1033 / PDF 349-350. מן קדמיה: de diante dele, isto é, do sol, como lê Milik. Na linha 2 a mesma grafia קדמיה está na restauração, com o sentido o primeiro; são palavras diferentes que se escrevem igual.
 
 ### N6: ii,8
 
@@ -162,6 +162,10 @@ Neste rolo o he final serve a duas coisas: ao estado enfático (ארעה, a terr
 ### N10: ii,1-27
 
 Texto-base: Study Edition p. 400 / PDF 425, imagem aberta e ampliada. Conferência do conservado: Milik, transcrição diplomática p. 340-341 / PDF 355-356, imagens ampliadas; comentário p. 145-149 / PDF 160-164, camada de texto lida. As leituras de Milik coincidem com as da Study Edition nas letras conservadas desta coluna, com uma exceção: em ii,3, entre as letras ilegíveis antes de עליה, Milik imprime um iod (p. 340 / PDF 355), que a Study Edition não imprime. Comparação posterior com o inglês da Study Edition (p. 401 / PDF 426): ver a conferência.
+
+### N11: ii,1-11
+
+Paralelo: 4Q204 (4QEnc ar) i,18-30, 1 Enoque 1:9-5:1 (Study Edition p. 412 / PDF 437; Milik, transcrição diplomática p. 346-347 / PDF 361-362; imagens ampliadas). Só contam as letras conservadas nos paralelos; o que lá está entre colchetes é restauração do editor, muitas vezes feita a partir deste rolo. As leituras dos paralelos não entram no texto (F84). Diferenças: (1) ii,1: 4Q204 i,20 tem חזוא לכון ל[א]רעא, vede para vós a terra, com o dativo לכון, que aqui não está (ח[זו] לארעה); em ii,6 este rolo também tem לכן. (2) ii,6: 4Q204 i,25 conserva ודתלת, e que três: os dois rolos têm o e, dois e três anos (N5). (3) ii,11: 4Q204 i,30 conserva חי]א די לכול עלם, [que vi]ve para toda a eternidade, onde este rolo diz הוא לעלם דעלמין, ele, para a eternidade das eternidades; a restauração de Milik na lacuna desta linha (o Deus que vive) corresponde ao que 4Q204 conserva. Restaurações desta coluna confirmadas por letras conservadas em 4Q204: [para vós] em ii,2 (ל[כ]ון, i,21); [toda] em ii,3 (כו[ל, i,22); [fora] em ii,5 (ברא, i,24); [até] em ii,6 (ע]ד, só o dalet, i,25); queima em ii,7 (כוייה, i,26); [terra ardente; e] pisar em ii,8 (אר]עא כויתא ולמדרך, i,27); [em todas] em ii,9 (]בכול, i,28); [para o] esplendor e [Louvai] em ii,10 (ל[ה]דר תשבחה הל, i,29). Em ii,8, depois de מן, 4Q204 i,27 só conserva o alef final de מן חמת]א, do calor; a ordem das palavras ali é da restauração e não decide N6. As linhas 12-17 não têm paralelo: 4Q204 i termina em 5:1 e 4Q202 ii começa em 5:9.
 
 ## Termos enviados ao glossário
 

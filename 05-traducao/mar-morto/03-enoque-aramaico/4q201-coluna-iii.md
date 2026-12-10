@@ -171,7 +171,7 @@ Os vinte chefes. Cada um é seguido do ordinal e de לה, a ele, isto é, depois
 
 ### N5: iii,10
 
-Setawel: a Study Edition restaura סתואל inteiro, com samekh; Milik lê [ש]תואל, com תואל conservado e o shin restaurado (p. 341 / PDF 356, imagem ampliada), e traduz inverno de El (p. 153 / PDF 168). Pela F37 o texto segue a Study Edition e a forma portuguesa vai entre colchetes; a leitura de Milik fica aqui. סתו/שתוא, inverno, Jastrow II p. 1030 / PDF 347; em ii,3 o rolo escreve שתוא, com shin.
+Setawel: a Study Edition restaura סתואל inteiro, com samekh; Milik lê [ש]תואל, com תואל conservado e o shin restaurado (p. 341 / PDF 356, imagem ampliada), e traduz inverno de El (p. 153 / PDF 168). Pela F37 o texto segue a Study Edition e a forma portuguesa vai entre colchetes; a leitura de Milik fica aqui. 4Q204 ii,27 conserva סתוא[ל], com samekh (N10). סתו/שתוא, inverno, Jastrow II p. 1030 / PDF 347; em ii,3 o rolo escreve שתוא, com shin.
 
 ### N6: iii,6-12
 
@@ -179,7 +179,7 @@ Ordinais. De um a dez o rolo usa ordinais (תנין, segundo; עסירי, décim
 
 ### N7: iii,13
 
-Acima de רבני o copista escreveu outra vez רב[נ]י, com duplo sinal de inserção (Milik p. 342 / PDF 357, nota c). Lido no texto, dá chefes dos chefes das dezenas, como traduz Milik, que não sabe explicar o acréscimo e pergunta se o copista quis fazer dos vinte chefes de chefes (p. 156 / PDF 171). O português põe as palavras acima da linha entre ‹ ›. רב, chefe, Jastrow II p. 1438-1439 / PDF 755-756; II p. 1444 / PDF 761; עסרתא, as dezenas, Jastrow II p. 1127 / PDF 444; Milik nota que o tradutor grego tomou o numeral por nome (os dez). אנון, eles, faz de cópula; [são] foi acrescentado. A Study Edition põe a palavra acima da linha logo depois de רבני; a extração da fonte a tinha posto no fim da linha, e foi recolocada pela imagem.
+Acima de רבני o copista escreveu outra vez רב[נ]י, com duplo sinal de inserção (Milik p. 342 / PDF 357, nota c). Lido no texto, dá chefes dos chefes das dezenas, como traduz Milik, que não sabe explicar o acréscimo e pergunta se o copista quis fazer dos vinte chefes de chefes (p. 156 / PDF 171). O português põe as palavras acima da linha entre ‹ ›. רב, chefe, Jastrow II p. 1438-1439 / PDF 755-756; II p. 1444 / PDF 761; עסרתא, as dezenas, Jastrow II p. 1127 / PDF 444; Milik nota que o tradutor grego tomou o numeral por nome (os dez). Em 4Q202 a mesma inserção acima da linha tem רבני uma vez só (N10). אנון, eles, faz de cópula; [são] foi acrescentado. A Study Edition põe a palavra acima da linha logo depois de רבני; a extração da fonte a tinha posto no fim da linha, e foi recolocada pela imagem.
 
 ### N8: iii,14-23
 
@@ -188,6 +188,10 @@ Acima de רבני o copista escreveu outra vez רב[נ]י, com duplo sinal de in
 ### N9: iii,1-27
 
 Texto-base: Study Edition p. 400 / PDF 425 (linhas 1-8) e p. 402 / PDF 427 (linhas 8-27), imagens abertas e ampliadas. Conferência do conservado: Milik, transcrição diplomática p. 341-342 / PDF 356-357, imagens ampliadas; comentário p. 150-157 / PDF 165-172, camada de texto lida. Diferenças de leitura entre as duas edições: רעמ א[ל e מטר אל em duas palavras na Study Edition, juntas em Milik; [סתואל] e [ש]תואל (N5); ואחר[מו e ואחרמ[ו em iii,5 (Milik vê o mem); letras de iii,22-23 e o nun final de חרמון em iii,4 só em Milik.
+
+### N10: iii,1-21
+
+Paralelos: 4Q202 (4QEnb ar) ii,6-25 (Study Edition p. 404 / PDF 429; Milik, transcrição diplomática p. 344-345 / PDF 359-360) e 4Q204 ii,24-29 (Study Edition p. 412 / PDF 437; Milik p. 347 / PDF 362); imagens ampliadas. Só contam as letras conservadas nos paralelos; o que lá está entre colchetes é restauração do editor, muitas vezes feita a partir deste rolo. As leituras dos paralelos não entram no texto (F84). Diferenças: (1) iii,2: 4Q202 ii,7-8 conserva מ]לכא ד[ן e, na linha seguinte, נעבד, faremos; a frase que aqui fica incompleta (N2) tinha ali um verbo fazer, e Milik traduz até que façamos (p. 167 / PDF 182), com עד די restaurado. (2) iii,13: em 4Q202 ii,17 o copista também escreveu acima da linha, mas אנו]ן רבני עש[רתא], eles os chefes das dezenas, com רבני uma vez só; o segundo רבני deste rolo, dos chefes (N7), não está ali. (3) iii,9: 4Q204 ii,26 escreve עשא[ל], com shin, onde este rolo tem עסאל, com samekh; 4Q202 ii,26 (8:1) também escreve עשא[ל]. (4) iii,15: 4Q202 ii,19 conserva ]שתא ולכש[פתא, com ל e com formas em -תא; o sentido, a feitiçaria e a bruxaria, é o mesmo. (5) iii,12: em 4Q202 ii,16 a Study Edition imprime um nome cancelado pelo copista, {י]מאל}, com [ט]וריא[ל] escrito acima; a ordem que fica, Turiel e depois Yamiel, é a deste rolo; ali o nome se escreve sem waw, como aqui (N4). Restaurações desta coluna confirmadas por letras conservadas nos paralelos: o alef de נמ[א em iii,1 (נמא, 4Q202 ii,7); [são os nomes dos seus chefes] em iii,5 (שמהת [רבניהו]ן, 4Q204 ii,24); [terceiro] em iii,6 e [quarto a ele] em iii,7 (תליתי לה כוכבאל רביעי לה, 4Q204 ii,25); [Ziqiel] e [oitavo] em iii,8 (זיקיאל תמיני, 4Q204 ii,26, com iod, como a restauração; em iv,3 este rolo escreve זיקאל); [Chermoni] em iii,9 (וחרמני, e Chermoni, 4Q204 ii,27, sem waw); [Setawel] em iii,10 (סתוא[ל], 4Q204 ii,27, com samekh, como restaura a Study Edition; Milik restaura aqui [ש]תואל, N5); [Yehadiel, vigésimo] em iii,12 (יהדי[אל ע]שרין, 4Q202 ii,17); [começaram] em iii,14 (ושריו, 4Q202 ii,18); [segundo a sua infância] e [estavam comendo] em iii,17 (]לדות[ e ]ווא אכלין, 4Q202 ii,21); [e os seus répteis] em iii,20 (]חשי[, 4Q202 ii,24). Os paralelos escrevem עשר e עשרי, com shin, nos números de onze a vinte, onde este rolo escreve עסר; é grafia, sem efeito no sentido.
 
 ## Termos enviados ao glossário
 

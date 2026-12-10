@@ -63,5 +63,9 @@ Da coluna v só restam letras de cinco linhas no alto. Milik (p. 343 / PDF 358; 
 
 vacat: as duas edições põem o espaço em branco no fim da linha 4, depois de עלמיה (Study Edition p. 402 / PDF 427; Milik p. 343 / PDF 358); a extração da fonte o tinha posto no começo da linha 5, e ele foi recolocado pela imagem. יתה: partícula de objeto com sufixo, a ele; o verbo (lançar, na restauração das versões) está perdido; Jastrow I p. 602 / PDF 618. Rafael é a forma do glossário proposta em iv,6. אזל, ir, Jastrow I p. 37 / PDF 53; חשוך, escuridão, Jastrow I p. 510-511 / PDF 526-527; עלם, Jastrow II p. 1085 / PDF 402; a forma para a eternidade das eternidades fica para quando o rolo a trouxer inteira. ל[השוכה]: a Study Edition imprime השוכה, com he, dentro da restauração (p. 402 / PDF 427, imagem ampliada); o sentido escuridão supõe חשוכה, com het, como em iv,8 (המסה por חמסה); só o lamed é do rolo, e Milik lê só ל[ (p. 343 / PDF 358).
 
+### N4: v,1-27
+
+Paralelos: nenhum. 4Q202 iv tem 10:8-12 (Study Edition p. 406-407 / PDF 431-432) e 4Q204 v tem 10:13-19 e 12:3 (p. 414-415 / PDF 439-440); nenhum dos dois cobre 10:3-4.
+
 ## Termos enviados ao glossário
 

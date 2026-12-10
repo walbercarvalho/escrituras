@@ -1535,19 +1535,19 @@ Dicionário: Jastrow, 1903, imagens abertas. Texto-base: Study Edition (F84). Fo
 | [...]אל | aramaico | | [...el] | quinto chefe, nome perdido | 4Q201 iii,7 | não se aplica | Só a terminação, na restauração. |
 | רעמאל | aramaico | rʿmʾl | Raamel (trovão de El) | trovão de El | 4Q201 iii,7 | רעם, II p. 1487-1488 / PDF 804-805 | A Study Edition separa רעמ א[ל. |
 | דניאל | aramaico | dnyʾl | Daniel | juiz de El (Milik p. 153) ou El julgou [?] | 4Q201 iii,8 | דין, I p. 301 / PDF 317 | Mesmo nome do Danel de Jubileus 4:20, outra pessoa. |
-| זיקיאל; זיקאל | aramaico | zyqyʾl; zyqʾl | [Ziqiel]; Ziqel | Milik: clarão de relâmpago de El (p. 153 / PDF 168) | 4Q201 iii,8 restaurado; iv,3 escrito | זיק, I p. 395-396 / PDF 411-412 | Duas grafias registradas, cada uma onde está. |
+| זיקיאל; זיקאל | aramaico | zyqyʾl; zyqʾl | [Ziqiel]; Ziqel | Milik: clarão de relâmpago de El (p. 153 / PDF 168) | 4Q201 iii,8 restaurado; iv,3 escrito | זיק, I p. 395-396 / PDF 411-412 | Duas grafias registradas, cada uma onde está; 4Q204 ii,26 conserva זיקיאל, com iod. |
 | ברקאל | aramaico | brqʾl | Baraqel (relâmpago de El) | relâmpago de El | 4Q201 iii,8 | ברק, I p. 196-197 / PDF 212-213 | |
-| עסאל | aramaico | ʿsʾl | Asael | Milik: El fez (p. 153 / PDF 168) | 4Q201 iii,9 | II p. 1060 / PDF 377 | Grego e etíope: Azael, Azazel; só em nota. |
-| חרמוני | aramaico | ḥrmwny | [Chermoni] | o do Chermon | 4Q201 iii,9, restaurado | sem verbete (I p. 503-504 / PDF 519-520 abertas) | Inteiro restaurado. |
+| עסאל | aramaico | ʿsʾl | Asael | Milik: El fez (p. 153 / PDF 168) | 4Q201 iii,9 | II p. 1060 / PDF 377 | Grego e etíope: Azael, Azazel; só em nota. 4Q202 ii,26 e 4Q204 ii,26 escrevem עשא[ל], com shin. |
+| חרמוני | aramaico | ḥrmwny | [Chermoni] | o do Chermon | 4Q201 iii,9, restaurado | sem verbete (I p. 503-504 / PDF 519-520 abertas) | Inteiro restaurado aqui; 4Q204 ii,27 conserva וחרמני, sem waw. |
 | מטראל | aramaico | mṭrʾl | Matarel (chuva de El) | chuva de El | 4Q201 iii,9 | מטר, II p. 769 / PDF 86 | A Study Edition separa מטר אל. |
 | עננאל | aramaico | ʿnnʾl | Ananel (nuvem de El) | nuvem de El | 4Q201 iii,10 | ענן, II p. 1095 / PDF 412 | |
-| סתואל | aramaico | stwʾl | [Setawel] | inverno de El | 4Q201 iii,10, restaurado | סתו, II p. 1030 / PDF 347 | Milik lê [ש]תואל. |
+| סתואל | aramaico | stwʾl | [Setawel] | inverno de El | 4Q201 iii,10, restaurado | סתו, II p. 1030 / PDF 347 | Milik lê [ש]תואל; 4Q204 ii,27 conserva סתוא[ל], com samekh. |
 | שמשיאל | aramaico | šmšyʾl | Shamshiel (sol de El) | sol de El | 4Q201 iii,10 | שמש, II p. 1602 / PDF 919 | |
 | שהריאל | aramaico | šhryʾl | Shahriel (lua de El) | lua de El | 4Q201 iii,11 | שהר, II p. 960 / PDF 277 | |
 | תמיאל | aramaico | tmyʾl | Tumiel | Milik: perfeição de El [?] (p. 154 / PDF 169) | 4Q201 iii,11 | תם, II p. 1674-1675 / PDF 991-992 | Sentido só em nota. |
 | טוריאל | aramaico | ṭwryʾl | Turiel (monte de El) | monte de El | 4Q201 iii,12 | טור, I p. 526 / PDF 542 | |
 | ימיאל | aramaico | ymyʾl | Yamiel | mar de El ou dia de El (Milik p. 154 e 156) | 4Q201 iii,12 | ים, I p. 579-580 / PDF 595-596 | Milik transcreve Yomiel. |
-| יהדיאל | aramaico | yhdyʾl | [Yehadiel] | Milik: El guiará (p. 154 / PDF 169) | 4Q201 iii,12, restaurado | sem verbete; mais próximo I p. 572 / PDF 588 | Inteiro restaurado. |
+| יהדיאל | aramaico | yhdyʾl | [Yehadiel] | Milik: El guiará (p. 154 / PDF 169) | 4Q201 iii,12, restaurado | sem verbete; mais próximo I p. 572 / PDF 588 | Inteiro restaurado aqui; 4Q202 ii,17 conserva יהדי[אל]. |
 
 ### Outros nomes
 
@@ -1556,7 +1556,7 @@ Dicionário: Jastrow, 1903, imagens abertas. Texto-base: Study Edition (F84). Fo
 | ירד | aramaico | yrd | Yared (Jarede) | nome pessoal; a escrita lembra descer | 4Q201 iii,4 | I p. 594 / PDF 610 | Forma já fixada em Jubileus (ያሬድ). |
 | חרמון | aramaico | ḥrmwn | [Chermon] (Hermom) | monte | 4Q201 iii,4, restaurado | sem verbete (I p. 503-504 / PDF 519-520 abertas) | Jubileus tem Ermon, da forma etíope; não uniformizado. |
 | מיכאל | aramaico | mykʾl | Mikhael (Miguel) | quem é como El | 4Q201 iv,6 | II p. 773 / PDF 90, nome de um anjo | |
-| שריאל | aramaico | šryʾl | [Sariel] | anjo | 4Q201 iv,6, restaurado | sem verbete (II p. 1629-1630 / PDF 946-947) | As versões variam: Uriel, Suriel. |
+| שריאל | aramaico | šryʾl | [Sariel] | anjo | 4Q201 iv,6, restaurado | sem verbete (II p. 1629-1630 / PDF 946-947) | As versões variam: Uriel, Suriel. 4Q202 iii,7 conserva ושריא[ל]; Milik admite também Suriel sem waw, muro de El (p. 173 / PDF 188). |
 | רפאל | aramaico | rpʾl | Rafael | anjo; El curou | 4Q201 iv,6 | sem verbete (II p. 1489-1490 / PDF 806-807); רפא, curar | O Rafael de Jubileus 29:9 é outra coisa (lugar). |
 | גבריאל | aramaico | gbryʾl | Gavriel (Gabriel) | força de El | 4Q201 iv,6 | I p. 209 / PDF 225, nome de um anjo, força divina | |
 

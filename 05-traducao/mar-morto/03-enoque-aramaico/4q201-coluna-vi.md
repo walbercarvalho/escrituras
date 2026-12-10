@@ -75,5 +75,9 @@ Milik (p. 343 / PDF 358; texto p. 162-163 / PDF 177-178) coloca 10:21 nas linhas
 
 F85. Milik (p. 343 / PDF 358) lê nas linhas 14-17 dois pedaços pequenos: ]◦◦[ (14); א]חרבת[ן] לא[רעא, vós devastastes a terra [?] (15, 12:4-5); עלי]הן חדי[ן, sobre eles se alegram [?] (16, 12:6); א]בד[נה, a destruição [?] (17, 12:6). Ele mesmo diz que a identificação dos dois pedaços é um tanto incerta (p. 163 / PDF 178). A Study Edition não imprime essas letras. Nada entrou no texto; a leitura fica nesta nota com [?].
 
+### N4: vi,1-27
+
+Paralelos: nenhum. 4Q204 v tem 10:13-19 e 12:3 (Study Edition p. 414-415 / PDF 439-440); não cobre 10:21-11:1 nem as peças de 12:4-6 lidas por Milik (N3).
+
 ## Termos enviados ao glossário
 

@@ -32,12 +32,12 @@ Levantamento dos testemunhos: CATALOGO.md, seção 10.
 | 5 | Walber ajusta o estilo da coluna i | Walber | 15 min | ~10 min | ~10 mil | | feita, 10/12, aprovado (F86) |
 | 6 | Lote ii-vi: análise, Jastrow, tradução e conferência | Claude | 3 h | ~40 min (aprox., três consulentes do Jastrow em paralelo) | 0,8–1,2 milhão (gasto ~1 milhão com os subagentes, aprox.) | Opus 5.5 | feita, 10/12 |
 | 7 | Leitor independente do lote, propostas conferidas antes de entrar | Claude | 40 min | ~15 min (aprox.) | 200–400 mil (leitor ~245 mil) | Fable 5.2 no leitor, Opus 5.5 na conferência | feita, 10/12: 18 propostas, 18 aplicadas |
-| 8 | Notas de variante com 4Q202 e 4Q204 (em paralelo com a 7) | Claude | 45 min | | 150–250 mil | Opus 5.5 | |
+| 8 | Notas de variante com 4Q202 e 4Q204 (em paralelo com a 7) | Claude | 45 min | ~20 min (aprox.) | 150–250 mil | Opus 5.5 | feita, 10/12: 13 diferenças, 24 restaurações confirmadas |
 | 9 | Glossário, tabela de nomes, leitor do livro e estante | Claude | 30 min | | 60–100 mil | Sonnet 5.5 | |
 | 10 | Balanço, lições, registros e commit | Claude | 30 min | | 80–150 mil | Sonnet 5.5 | |
 | 11 | Aprovação de Walber | Walber | ~30 min de leitura | | | | |
 
-Tempo até o fim, calculado pela página: cerca de 2 h 15 (etapas 8 a 11 em fila). Tokens do que falta: cerca de 0,3 a 0,5 milhão.
+Tempo até o fim, calculado pela página: cerca de 1 h 30 (etapas 9 a 11 em fila). Tokens do que falta: cerca de 0,15 a 0,25 milhão.
 
 ## Ferramentas
 
@@ -72,3 +72,9 @@ Nenhuma até agora.
 - A extração caractere a caractere põe fora do lugar as letras impressas acima da linha e o vacat: seis casos no lote, todos achados na imagem. Conferir cada inserção acima da linha e cada vacat na imagem antes de traduzir.
 - Dividir o Jastrow entre três consulentes em paralelo, com roteiro comum e imagem obrigatória, levou cerca de 20 minutos para 100 verbetes. O dicionário mudou nove escolhas (por exemplo אדיק, examinar; Ithpeel de רמי, lançar-se); ler o verbete antes de fechar o português.
 - O leitor independente achou sobretudo páginas de Milik erradas (colunas iv-vi) e tratamentos desiguais da mesma forma (ד[ן, לכן, קלה). Conferir páginas pela camada de texto do PDF antes de citar.
+
+## Lições da etapa 8
+
+- O paralelo restaurado não é evidência: o editor costuma restaurá-lo a partir do próprio 4Q201. Só a letra fora de colchetes nos dois testemunhos conta.
+- A faixa de versos do paralelo vem do cabeçalho inglês da Study Edition, não do número da coluna: 4Q202 iv, previsto no plano, não cruzava com 4Q201.
+- Guardar o script de extração junto do material: o da etapa 3 não foi salvo e teve de ser refeito.
