@@ -34,10 +34,10 @@ Levantamento dos testemunhos: CATALOGO.md, seção 10.
 | 7 | Leitor independente do lote, propostas conferidas antes de entrar | Claude | 40 min | ~15 min (aprox.) | 200–400 mil (leitor ~245 mil) | Fable 5.2 no leitor, Opus 5.5 na conferência | feita, 10/12: 18 propostas, 18 aplicadas |
 | 8 | Notas de variante com 4Q202 e 4Q204 (em paralelo com a 7) | Claude | 45 min | ~20 min (aprox.) | 150–250 mil | Opus 5.5 | feita, 10/12: 13 diferenças, 24 restaurações confirmadas |
 | 9 | Glossário, tabela de nomes, leitor do livro e estante | Claude | 30 min | ~20 min (aprox.) | 60–100 mil | Sonnet 5.5 (feito com Opus 5.5) | feita, 10/12 |
-| 10 | Balanço, lições, registros e commit | Claude | 30 min | | 80–150 mil | Sonnet 5.5 | |
-| 11 | Aprovação de Walber | Walber | ~30 min de leitura | | | | |
+| 10 | Balanço, lições, registros e commit | Claude | 30 min | ~20 min (aprox.) | 80–150 mil | Sonnet 5.5 (feito com Opus 5.5) | feita, 10/12 |
+| 11 | Aprovação de Walber | Walber | ~30 min de leitura | | | | próxima |
 
-Tempo até o fim, calculado pela página: cerca de 1 h (etapas 10 e 11). Tokens do que falta: cerca de 0,1 a 0,15 milhão.
+Tempo até o fim, calculado pela página: cerca de 30 min, a leitura de Walber (etapa 11). Claude terminou sua parte.
 
 ## Ferramentas
 

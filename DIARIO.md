@@ -1013,3 +1013,11 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Coluna i: estado atualizado para rascunho conferido com estilo aprovado (F86); antes dizia que aguardava a revisão de estilo.
 - CATALOGO.md: atualização de 1 Enoque aramaico com os links.
 - Pendente no plano: etapa 10 (balanço e lições) e a aprovação de Walber.
+
+## 10/12/2026: 1 Enoque aramaico, 4Q201, balanço e lições (etapa 10)
+
+- Pedido de Walber: seguir para a etapa 10 do plano.
+- Conferência por script dos 78 registros e 50 notas entre dados, Markdown, versão de estudo e leitor: nenhuma divergência (_trabalho/verificacao-final.json, com o SHA-256 dos dois PDFs de fonte).
+- balanco.md escrito na pasta do livro, pela relação de LICOES.md: alcance e números por coluna, fontes, escolhas difíceis, glossário, erros corrigidos, decisões F83 a F86, lições, dúvidas abertas e entregas.
+- LICOES.md: material concluído e lições L100 a L104 (extração e linhas acima da linha; Jastrow com consulentes; paralelo restaurado não é evidência; o que o leitor independente acha; ferramentas na pasta e gerador comum).
+- Estado: rascunho conferido das seis colunas; aprovação de Walber (etapa 11), dúvidas [?] e nomes pendentes.

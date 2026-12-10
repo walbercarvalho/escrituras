@@ -1,0 +1,66 @@
+{
+ "data": "10/12/2026",
+ "colunas": {
+  "i": {
+   "registros": 9,
+   "com_letras": 8,
+   "notas": 11,
+   "marcas": 1,
+   "registros_com_duvida": 1,
+   "estado": "rascunho conferido; estilo aprovado por Walber (F86); dúvidas [?] e aprovação filológica pendentes"
+  },
+  "ii": {
+   "registros": 18,
+   "com_letras": 17,
+   "notas": 11,
+   "marcas": 2,
+   "registros_com_duvida": 2,
+   "estado": "rascunho conferido (lote ii-vi); estilo da coluna i aprovado por Walber (F86); dúvidas [?] e aprovação filológica pendentes"
+  },
+  "iii": {
+   "registros": 23,
+   "com_letras": 21,
+   "notas": 10,
+   "marcas": 0,
+   "registros_com_duvida": 0,
+   "estado": "rascunho conferido (lote ii-vi); estilo da coluna i aprovado por Walber (F86); dúvidas [?] e aprovação filológica pendentes"
+  },
+  "iv": {
+   "registros": 14,
+   "com_letras": 11,
+   "notas": 10,
+   "marcas": 2,
+   "registros_com_duvida": 2,
+   "estado": "rascunho conferido (lote ii-vi); estilo da coluna i aprovado por Walber (F86); dúvidas [?] e aprovação filológica pendentes"
+  },
+  "v": {
+   "registros": 6,
+   "com_letras": 3,
+   "notas": 4,
+   "marcas": 0,
+   "registros_com_duvida": 0,
+   "estado": "rascunho conferido (lote ii-vi); estilo da coluna i aprovado por Walber (F86); dúvidas [?] e aprovação filológica pendentes"
+  },
+  "vi": {
+   "registros": 8,
+   "com_letras": 4,
+   "notas": 4,
+   "marcas": 1,
+   "registros_com_duvida": 1,
+   "estado": "rascunho conferido (lote ii-vi); estilo da coluna i aprovado por Walber (F86); dúvidas [?] e aprovação filológica pendentes"
+  }
+ },
+ "falhas": [],
+ "total": {
+  "reg": 78,
+  "pal": 64,
+  "notas": 50,
+  "duv": 6,
+  "regduv": 6
+ },
+ "sha256_fontes": {
+  "The_Dead_Sea_Scrolls_Study_Edition.pdf": "ba692a4a7c09c986f1403013bf3c63a694e376f71dc63fad9f772522cb0ac95d",
+  "MILIK_Enoch-in-Aramaic-Qumran-Cave-4.pdf": "5cbe468cabe43f6c86b02e6f2f09be23b6c4869e9296d6d2ce9e6ff4e95ceb70"
+ },
+ "nota": "Correspondência entre dados, Markdown, versão de estudo e leitor: original e português de cada registro e o id de cada nota. Não é validação linguística."
+}
