@@ -40,7 +40,7 @@ Fora: nova conferência da transcrição (só quando uma dúvida pedir); obter o
 | 13a | Releitura A de 47-50 (F55) | Claude | 40 min | ~1 h 10, em duas sessões | ~0,9 milhão | Sonnet 5.5 (A), Opus 5.5 (conferência) | feita |
 | 14 | Nomes e critério para Tosaka (D) | os dois | 1 h | ~50 min | 100–200 mil | Opus 5.5 | feita |
 | 15 | Revisão independente de amostra | Claude | 40 min | ~40 min | ~0,4 milhão | Fable 5.2 | feita |
-| 16 | Balanço, registro e commit final | Claude | 30 min | | 50–100 mil | Sonnet 5.5 | próxima |
+| 16 | Balanço, registro e commit final | Claude | 30 min | ~30 min | ~150 mil | Opus 5.5 | feita |
 
 Sessão nova recomendada nos lotes 21-25 e 36-40, ou antes se a conversa passar de ~500 mil tokens; a sessão nova começa por este arquivo e pelo DIARIO.md.
 
@@ -57,6 +57,7 @@ Sessão nova recomendada nos lotes 21-25 e 36-40, ou antes se a conversa passar 
 - 10/12, releitura A de 47-50 (F55): 40 trocas, 22 de 67 versículos mudados, 2 recusadas; [?] sem mudança (185). Em 48:10 o ሰ de ፈውሰ era do nome, não a partícula (L095).
 - 10/12, frente D: Tosaka (acréscimo) (F56); a F13 só estava nos capítulos 1-5, e entraram mais 272 nomes tradicionais entre parênteses (F57); nomes aprovados (F58). Lição L097.
 - 10/12, revisor independente: 50 unidades sorteadas, 38 trocas, texto mudado em 14 delas; cada achado estendido ao livro (L098).
+- 10/12, balanço: revisão F49 concluída; 185 [?] em 165 unidades (eram 244 em 208), 614 das 1308 unidades com o português mudado; estado rascunho revisto. [Balanço](05-traducao/jubileus/01-edicao-comparada/balanco.md).
 - 09/12, termos: a varredura por raiz consonantal achou deriva real entre lotes (ተምዐ, ፈነወ, ሠረወ); a comparação forma por forma só dava ruído. Consultar o glossário pela grafia ge’ez durante a tradução e rodar a varredura ao fim de cada livro (L087).
 - 09/12, lote 1-5: cinco leitores independentes acharam erro de texto em 90 de 163 versículos e 3 erros de transcrição que a releitura de 08/12 não achou; 4 propostas recusadas na conferência (L088).
 - 09/12, lotes 6-15: 21 das 67 marcas [?] fecharam, quase todas postas por verbete não localizado; o leitor achou a raiz certa (L089). 231 trocas, só 2 recusadas.
