@@ -1052,3 +1052,17 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Conclusão para o método: onde HaCohen e LET concordam, a comparação não acusa nada, e há erros comuns às duas. A leitura de cada capítulo contra a imagem continua obrigatória antes da tradução.
 - Os arquivos de 01-fontes não mudaram. As trocas entram no texto de trabalho, que a etapa 3 monta a partir de HaCohen; as posições estão em registro.json (hc_ini, hc_fim).
 
+## 10/12/2026: 1 Enoque em ge'ez, versículos pela margem de Dillmann (etapa 3)
+
+- Feito em sessão própria, em paralelo com a etapa 4. Nada traduzido.
+- Fonte: imagens de Dillmann 1851 (01-fontes/geez-enoque, 158 páginas PDF), renderizadas a 4x com PyMuPDF; texto de HaCohen sem troca de letra nem de sinal. Charles 1906 em imagem para a contagem.
+- Método: scripts em 05-traducao/enoque/01-geez-dillmann/_trabalho/scripts/. levantar.py mede linhas, sinais e tinta da margem (paginas.json); mapear.py acha os cabeçalhos ክፍል, alinha as palavras impressas às de HaCohen e corta no :: da linha numerada (mapa.json); conferir.py monta os mosaicos de conferência, um por versículo.
+- Páginas repetidas no PDF (55 a 66, 88, 89, 100, 101) e a p. 49 coberta pela mão do digitalizador: usada a outra cópia (PDF 67). Quatro cabeçalhos de capítulo fixados na imagem: 79 (PDF 73), 90 (PDF 90), 94 (PDF 97), 105 (PDF 109).
+- Todos os cortes foram vistos nos mosaicos. 28 versículos em que o alinhamento errou tiveram o início lido na imagem e registrado em correcoes.json; os 28 foram conferidos de novo depois.
+- Resultado: fonte/henoch-001.txt a henoch-108.txt, 1060 versículos, um por linha (N, tabulação, texto). verificar.py: juntando os versículos, cada capítulo reproduz o TXT de HaCohen letra por letra e sinal por sinal (só o espaço em branco normalizado); 108 capítulos sem erro.
+- Margem ilegível [?]: nenhuma.
+- Charles 1906: total igual, 1060. Contagem pela camada OCR de Charles, lida na imagem de Charles em 41 capítulos, entre eles todos em que o OCR destoava de Dillmann. Duas diferenças, vistas nas duas edições: cap. 6 (Dillmann 8, Charles 7: Charles deixa em 6:7 o trecho que Dillmann numera 6:8) e cap. 28 (Dillmann 2, Charles 3: Charles abre 28:3 em ያስተርኢ, sem número na margem de Dillmann).
+- Observações para o texto de trabalho: HaCohen tem ፡ onde Dillmann imprime :: no fim de 14:1, 26:3, 30:1 e 61:10. As 97 trocas da etapa 4 ainda não foram aplicadas a fonte/; os arquivos seguem HaCohen.
+- LET (capítulos 1 a 7): das 41 marcas de versículo, 20 caem no início de um versículo de Dillmann; as outras dividem de outro modo (1:2, 1:4, 2:2, 2:3, 5:2, 5:9, 6:3 a 6:8, 7:2 a 7:6), e no capítulo 5 a LET subdivide 6 e 7 em 6አ, 6ብ, 7አ, 7ብ e 7ች, em vez de saltar de 5 para 8 como registrado antes. Tabela em _trabalho/let-numeros.md (scripts/let_numeros.py). A numeração de trabalho é a de Dillmann.
+- Registros: _trabalho/notas-numeracao.md, tabela-versiculos.md (página PDF e impressa e contagens por capítulo), verificacao.txt.
+
