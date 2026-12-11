@@ -23,7 +23,7 @@ Fontes: CATALOGO.md, seção 11.
 
 ## Etapas
 
-Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026) e de 4Q201. Etapas 3 e 4 feitas em 10/12/2026. Tempo até o fim, somando as previsões das etapas 5 a 14: cerca de 21 h 15. Tokens do que falta: cerca de 11 milhões.
+Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026) e de 4Q201. Etapas 3 e 4 feitas em 10/12/2026. Etapas 5 a 7 feitas em 10 e 11/12/2026. Tempo até o fim, somando as previsões das etapas 8 a 14: cerca de 15 h. Tokens do que falta: cerca de 8 milhões.
 
 | Nº | Etapa | Quem | Previsto | Real | Tokens | Modelo | Estado |
 |---|---|---|---|---|---|---|---|
@@ -34,8 +34,8 @@ Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026)
 | 4 | Conferir na imagem de Dillmann as 97 diferenças entre HaCohen e a LET (em paralelo à 3) | Claude | 45 min | ~1 h 15, aproximado | 150–250 mil | Opus 5.5 (feito) | feita: 85 com a LET, 10 com HaCohen, 1 com nenhuma, 1 dúvida (registro em _trabalho/diferencas) |
 | 5 | Capítulo 1: análise, Leslau, tradução, conferência, variantes e 4Q201 em nota | Claude | 1 h | ~55 min, aproximado | 200–350 mil | Opus 5.5 (Fable 5.2 no leitor) | feita: 9 versículos em enoque-01.md, 12 notas, 3 dúvidas [?], 1 troca F37 |
 | 6 | Walber ajusta o estilo do capítulo 1 | Walber | 15 min | ~5 min | | | feita: estilo aprovado (F94) |
-| 7 | Livro dos Vigilantes, 2 a 36, sete lotes, com leitor independente e leitor do livro por lote | Claude | 5 h | | 2,5–3,5 milhões | Opus 5.5 (Fable 5.2 no leitor), sessão nova || próxima |
-| 8 | Livro das Parábolas, 37 a 71, sete lotes | Claude | 5 h | | 2,5–3,5 milhões | Opus 5.5 (Fable 5.2 no leitor), sessão nova | |
+| 7 | Livro dos Vigilantes, 2 a 36, sete lotes, com leitor independente e leitor do livro por lote | Claude | 5 h | ~5 h, aproximado | não medido | Opus 5.5 (Fable 5.2 no leitor) | feita: 238 versículos em enoque-02.md a enoque-36.md, sete lotes com commit (82cd88f a 0e4fe1c), leitor independente em todos, 45 trocas F37 (X03 a X47), 31 marcas [?] no livro em REVISAO-PENDENTE |
+| 8 | Livro das Parábolas, 37 a 71, sete lotes | Claude | 5 h | | 2,5–3,5 milhões | Opus 5.5 (Fable 5.2 no leitor), sessão nova | próxima |
 | 9 | Livro astronômico, 72 a 82, três lotes | Claude | 2 h 30 | | 1–1,5 milhão | Opus 5.5 (Fable 5.2 no leitor), sessão nova | |
 | 10 | Livro dos Sonhos, 83 a 90, dois lotes | Claude | 2 h 30 | | 1–1,5 milhão | Opus 5.5 (Fable 5.2 no leitor), sessão nova | |
 | 11 | Epístola de Enoque e final, 91 a 108, quatro lotes | Claude | 3 h | | 1,5–2 milhões | Opus 5.5 (Fable 5.2 no leitor), sessão nova | |
@@ -62,6 +62,8 @@ Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026)
 - 10/12/2026, Walber, F93: Lexicon de Dillmann baixado. Impacto: segundo dicionário de ge'ez nas etapas de tradução.
 
 ## Lições
+
+- 11/12/2026, etapa 7: letra parecida se decide comparando com outra ocorrência na mesma página; ራ e ሬ não se separam no tipo de Dillmann, e a forma recebida fica (L106). HaCohen parte palavras com ፡ e desloca separadores (X36 a X38, X41, X46, X47; L107). Leslau se acha pelo sentido inglês na camada de texto e se cita pela imagem (L108). O leitor independente acha sobretudo ወ caído, singular lido como plural, sufixo antecipado e lema do aparato (L109). A margem de Dillmann manda na numeração (L110). ሰሜን segue sul [?] (L111).
 
 - 10/12, cap. 1: variante do aparato se lê ampliada. A nota dava a variante ADE de 1:2 como igual ao impresso; a imagem a 6x mostra ኡ (plural). Mudou: cada forma do aparato que parecer igual ao texto é ampliada antes da nota.
 
