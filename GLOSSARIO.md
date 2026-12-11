@@ -1580,3 +1580,16 @@ Dicionário: Jastrow, 1903, imagens abertas. Texto-base: Study Edition (F84). Fo
 | בני אנשא | filhos dos humanos | 4Q201 iii,18 | I p. 82 / PDF 98; I p. 88 / PDF 104 | Forma de 1QapGen. |
 
 Reutilizados sem nova grafia: shamayin (שמיה, céus), irin, santos (קדישין), Qaddisha, perversidade (רשעא), mistério (רז), verdade (קושטא), jurar (ימא), eternidade (עלמא).
+
+## 1 Enoque em ge'ez, capítulo 1: propostas, 10/12/2026
+
+Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas; Lexicon de Dillmann 1865 onde indicado. Formas em uso no rascunho; aprovação de Walber pendente.
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ቅዱስ ፡ ወዐቢይ | qəddus wa-ʿabiy | o Santo e Grande | título divino | 1:3 | Leslau p.422-423/PDF474-475, qaddasa, santificar (qəddus, santo); p.55/PDF107, ʿabya, ser grande; correspondente aramaico קדישא רבא (4Q201 i,5) | Proposta; em ge'ez o título é traduzido, não preservado como Qaddisha. |
+
+Nomes reutilizados sem nova grafia: Henok (ሄኖክ, 1:1, nota de primeira ocorrência), Egziabher (1:2), Amlak (1:3), Sina (1:4), Teguhan (ትጉሃን, Vigilantes, 1:5).
+
+Escolhas contextuais do capítulo 1, com a mesma palavra portuguesa de Jubileus onde houve: ምንዳቤ, aflição (Leslau p.348/PDF400); ረሲዓን, ímpios (p.474/PDF526); ኅሩያን, escolhidos (p.265/PDF317); ትዕይንት, acampamento (p.80/PDF132); ፍርሀት ፡ ወረዓድ, temor e tremor (p.459/PDF511); ሣህል, clemência (p.528/PDF580); ፍትሕ, julgamento (p.170/PDF222); ይትዋቀስ, contender (p.616/PDF668); ትእልፈት, miríades (p.19/PDF71); መዓረ ፡ ግራ, cera do favo (p.200/PDF252; p.326/PDF378). Detalhes em 05-traducao/enoque/01-geez-dillmann/_trabalho/cap01/analise.md.
+

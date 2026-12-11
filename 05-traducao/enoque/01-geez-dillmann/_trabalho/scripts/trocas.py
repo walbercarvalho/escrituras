@@ -8,7 +8,9 @@ REG = os.path.join(AQUI, "..", "diferencas", "registro.json")
 APLICA = ("LET", "nenhuma das duas")
 # (capítulo, forma recebida, forma de trabalho, id, motivo)
 EXTRA = [(40, "ርኢኢኩ", "ርኢኩ", "X01",
-          "40:2: HaCohen e LET têm ርኢኢኩ; a impressão (PDF 28) e o aparato trazem ርኢኩ (etapa 4, registro.md)")]
+          "40:2: HaCohen e LET têm ርኢኢኩ; a impressão (PDF 28) e o aparato trazem ርኢኩ (etapa 4, registro.md)"),
+         (1, "ወይትዋቀስ ፡ ኵሎ ፡ ዘሥጋ", "ወይትዋቀስ ፡ ኵሉ ፡ ዘሥጋ", "X02",
+          "1:9: HaCohen e LET têm ኵሎ; a impressão (PDF 7) traz ኵሉ (etapa 5, cap01/retificacoes-transcricao.json)")]
 
 def trocas(cap, t):
     """Lista de (ini, fim, forma_trabalho, id) no texto t de HaCohen do capítulo, em ordem."""

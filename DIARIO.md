@@ -1066,3 +1066,16 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - LET (capítulos 1 a 7): das 41 marcas de versículo, 20 caem no início de um versículo de Dillmann; as outras dividem de outro modo (1:2, 1:4, 2:2, 2:3, 5:2, 5:9, 6:3 a 6:8, 7:2 a 7:6), e no capítulo 5 a LET subdivide 6 e 7 em 6አ, 6ብ, 7አ, 7ብ e 7ች, em vez de saltar de 5 para 8 como registrado antes. Tabela em _trabalho/let-numeros.md (scripts/let_numeros.py). A numeração de trabalho é a de Dillmann.
 - Registros: _trabalho/notas-numeracao.md, tabela-versiculos.md (página PDF e impressa e contagens por capítulo), verificacao.txt.
 
+## 10/12/2026: 1 Enoque em ge'ez, capítulo 1 (etapa 5)
+
+- Fonte: _trabalho/fonte/henoch-001.txt, 9 versículos, conferidos palavra por palavra na imagem de Dillmann 1851, p. 1 / PDF 7. Aparato p. 113 / PDF 119: todas as variantes do capítulo entraram nas notas.
+- Troca F37: 1:9 ኵሎ para ኵሉ (HaCohen e LET erram juntas; o impresso é claro). Registro em _trabalho/cap01/retificacoes-transcricao.json; a troca entrou também em scripts/trocas.py (X02), e verificar.py dá 1060 versículos, 88 trocas, 0 erros.
+- Análise palavra por palavra em _trabalho/cap01/analise.md; 104 formas da análise conferidas por script contra a fonte. Leslau aberto em imagem em cerca de 40 verbetes (páginas nas notas); Lexicon de Dillmann aberto nas colunas 9-12 (PDF 29-30) e 499-500 (PDF 274) para ወይሀርህ.
+- Primeiro português escrito antes do apoio (primeiro-rascunho.json). Apoio: Knibb em 02-apoio-ingles (Books Of Enoch - Complete.pdf, PDF 4), que segue outro manuscrito; nenhuma omissão minha apareceu. Depois do apoio mudaram 1:7 (afundará) e 1:9 (contender), por Leslau.
+- Paralelo: 4Q201 coluna i (1:1-6) em nota, sem mistura no corpo.
+- Leitor independente (Fable 5.2): 9 propostas (1 erro, 2 dúvidas, 6 sugestões), em _trabalho/cap01/leitor-independente.md. Cada uma conferida no original (leitor-decisoes.json). Entraram: a variante ADE ለዘይመጽኡ (plural) na nota de 1:2; 1:9 e contenderá toda carne, com as leituras de sujeito e objeto; 1:7 sobre tudo; correções da análise. A transliteração proposta para Leslau p.80 foi corrigida de novo pela imagem (təʿəyyənt).
+- Dúvidas [?]: 1:2 distantes; 1:3 com aquele que sairá; 1:8 brilhará (ወይሀርህ sem raiz nos dicionários). Em REVISAO-PENDENTE (geez-1-2, geez-1-3, geez-1-8).
+- Glossário: nomes reutilizados (Henok, Egziabher, Amlak, Sina, Teguhan) e uma proposta, o Santo e Grande (ቅዱስ ፡ ወዐቢይ).
+- Leitor do livro e estante (F45): entram no fim do primeiro lote, na etapa 7.
+- Parada do AGENTS.md no primeiro capítulo: aguarda Walber ajustar o estilo (etapa 6).
+

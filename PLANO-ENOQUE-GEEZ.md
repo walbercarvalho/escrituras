@@ -32,8 +32,8 @@ Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026)
 | 2 | Plano em etapas | Claude | 20 min | ~20 min (aprox.) | 60–100 mil | Opus 5.5 | feita |
 | 3 | Numerar os versículos pela margem de Dillmann e preparar o arquivo de trabalho, um versículo por linha | Claude | 2 h 30 | ~1 h 15, aproximado | 0,6–1 milhão | Sonnet 5.5 (feito) | feita: 1060 versículos em _trabalho/fonte, um por linha; junção igual a HaCohen letra por letra; 28 cortes e 4 cabeçalhos fixados na imagem; nenhuma margem ilegível; Charles com o mesmo total e contagem diferente em 6 e 28 (_trabalho/tabela-versiculos.md) |
 | 4 | Conferir na imagem de Dillmann as 97 diferenças entre HaCohen e a LET (em paralelo à 3) | Claude | 45 min | ~1 h 15, aproximado | 150–250 mil | Opus 5.5 (feito) | feita: 85 com a LET, 10 com HaCohen, 1 com nenhuma, 1 dúvida (registro em _trabalho/diferencas) |
-| 5 | Capítulo 1: análise, Leslau, tradução, conferência, variantes e 4Q201 em nota | Claude | 1 h | | 200–350 mil | Opus 5.5 | próxima |
-| 6 | Walber ajusta o estilo do capítulo 1 | Walber | 15 min | | | | |
+| 5 | Capítulo 1: análise, Leslau, tradução, conferência, variantes e 4Q201 em nota | Claude | 1 h | ~55 min, aproximado | 200–350 mil | Opus 5.5 (Fable 5.2 no leitor) | feita: 9 versículos em enoque-01.md, 12 notas, 3 dúvidas [?], 1 troca F37 |
+| 6 | Walber ajusta o estilo do capítulo 1 | Walber | 15 min | | | | próxima |
 | 7 | Livro dos Vigilantes, 2 a 36, sete lotes, com leitor independente e leitor do livro por lote | Claude | 5 h | | 2,5–3,5 milhões | Opus 5.5 (Fable 5.2 no leitor), sessão nova | |
 | 8 | Livro das Parábolas, 37 a 71, sete lotes | Claude | 5 h | | 2,5–3,5 milhões | Opus 5.5 (Fable 5.2 no leitor), sessão nova | |
 | 9 | Livro astronômico, 72 a 82, três lotes | Claude | 2 h 30 | | 1–1,5 milhão | Opus 5.5 (Fable 5.2 no leitor), sessão nova | |
@@ -62,6 +62,8 @@ Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026)
 - 10/12/2026, Walber, F93: Lexicon de Dillmann baixado. Impacto: segundo dicionário de ge'ez nas etapas de tradução.
 
 ## Lições
+
+- 10/12, cap. 1: variante do aparato se lê ampliada. A nota dava a variante ADE de 1:2 como igual ao impresso; a imagem a 6x mostra ኡ (plural). Mudou: cada forma do aparato que parecer igual ao texto é ampliada antes da nota.
 
 - 10/12/2026: duas transcrições que concordam não provam a leitura. Na etapa 4 apareceram erros comuns a HaCohen e LET (40:2: as duas têm ርኢኢኩ; a impressão e o aparato trazem ርኢኩ), que a comparação não acusa. Cada capítulo continua a ser lido contra a imagem de Dillmann antes da tradução.
 - 10/12/2026: conferir a fonte antes de contar com ela. A LET parecia trazer a numeração dos versículos, mas só os capítulos 1 a 7 têm números (e a divisão nem sempre é a da margem de Dillmann: na etapa 3, 20 das 41 marcas coincidiram; no capítulo 5 a LET subdivide 6 e 7, não salta de 5 para 8). A comparação também mostrou 97 diferenças de letra entre duas digitações do mesmo Jerabek. A numeração virou a etapa 3 e as diferenças, a etapa 4.

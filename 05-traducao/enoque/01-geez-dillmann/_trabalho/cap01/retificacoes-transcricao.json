@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 1,
+  "versiculo": 9,
+  "forma_recebida": "ኵሎ",
+  "forma_trabalho": "ኵሉ",
+  "contexto": "ወይትዋቀስ ፡ ኵሉ ፡ ዘሥጋ",
+  "fonte": "Dillmann 1851, p. 1 impressa / PDF 7, linha do v. 9 (y aprox. 612-634 pt); recortes z9.png, zz8.png, zz8b.png",
+  "passos_F37": [
+   "imagem ampliada (recortes zz8.png e zz8b.png): a letra final é ሉ, a mesma forma do ኵሉ seguinte na mesma linha (በእንተ ፡ ኵሉ ፡ ዘገብሩ)",
+   "aparato p. 113 impressa / PDF 119: em Cap. 1, V. 9 só há a variante a (E: ይመጽእ pro መጽአ); nenhum lema para esta palavra",
+   "dicionário: Leslau p.281/PDF333, kʷəll-: kʷəllu, acusativo kʷəllo; kʷəllu também em estado construto. As duas formas existem; a forma recebida ኵሎ (acusativo) seria gramatical, mas não é a do impresso",
+   "registro: página e linha acima"
+  ],
+  "testemunhos": "HaCohen e LET trazem ኵሎ; o impresso traz ኵሉ",
+  "motivo": "erro comum às duas transcrições digitais; o impresso é claro",
+  "efeito_no_sentido": "nenhum: toda carne nos dois casos",
+  "data": "10/12/2026"
+ }
+]
