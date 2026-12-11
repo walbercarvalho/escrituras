@@ -1,0 +1,56 @@
+[
+ {
+  "capitulo": 61,
+  "versiculo": 2,
+  "forma_recebida": "ሖፉ",
+  "forma_trabalho": "ሖሩ",
+  "contexto": "ወይቤለኒ ፡ ሖሩ ፡ ከመ ፡ ይመጥኑ",
+  "fonte": "Dillmann 1851, PDF 41, linha 12 do corpo; p. 35 impressa",
+  "passos_F37": [
+   "imagem ampliada: 8x: a letra é ሩ, com o ponto embaixo à direita, igual ao ሩ de ወሖሩ (linhas 10 e 11); não tem a forma de ፉ",
+   "aparato: lema ሖሩ, a mesma forma, que D omite e E omite com a frase (PDF 132, linhas 20 e 21 do corpo); conferido pelo leitor independente a 9x",
+   "dicionário: ሖረ, ir; ሖፉ não é forma",
+   "registro: troca X72 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "letra trocada na transcrição digital",
+  "efeito_no_sentido": "foram; a forma recebida não existe",
+  "data": "11/12/2026"
+ },
+ {
+  "capitulo": 61,
+  "versiculo": 7,
+  "forma_recebida": "ወይጠበብ",
+  "forma_trabalho": "ወይጠበቡ",
+  "contexto": "በጥበብ ፡ ወይጠበቡ ፡ በነገር",
+  "fonte": "Dillmann 1851, PDF 41, linha 25 do corpo; p. 35 impressa",
+  "passos_F37": [
+   "imagem ampliada: 8x: a última letra é ቡ, traço à direita; o ብ final de ጥበብ, palavra anterior na mesma linha, tem o traço à esquerda",
+   "aparato: sem lema",
+   "dicionário: ጠበበ, ser sábio (ṭabba, Leslau p.585/PDF637); o plural concorda com ይባርክዎ e ያሌዕልዎ",
+   "registro: troca X73 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "vogal trocada na transcrição digital",
+  "efeito_no_sentido": "e são sábios, no plural",
+  "data": "11/12/2026"
+ },
+ {
+  "capitulo": 61,
+  "versiculo": 10,
+  "forma_recebida": "ኪሩቤ",
+  "forma_trabalho": "ኪሩቤል",
+  "contexto": "ኪሩቤል ፡ ወሱራፌል",
+  "fonte": "Dillmann 1851, PDF 42, linha 2 do corpo; p. 36 impressa",
+  "passos_F37": [
+   "imagem ampliada: 8x: lê-se ኪሩቤል, com o ል final, igual ao ል de ወሱራፌል na mesma linha",
+   "aparato: sem lema para esta palavra (PDF 132, linhas 26 a 30 do corpo)",
+   "dicionário: ኪሩቤል, Kirubel, já no glossário (14:11)",
+   "registro: troca X74 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "letra omitida na transcrição digital",
+  "efeito_no_sentido": "Kirubel, como em 14:11",
+  "data": "11/12/2026"
+ }
+]

@@ -138,7 +138,23 @@ EXTRA = [(40, "ርኢኢኩ", "ርኢኩ", "X01",
          (56, "፩፩ ፡ ለኅሩያነ", "፩፩ለኅሩያነ", "X65",
           "56:3: HaCohen tem ፩፩ ፡ ለኅሩያነ; a impressão (PDF 37, linha 8 do corpo) traz ፩፩ለኅሩያነ (etapa 8, cap56/retificacoes-transcricao.json)"),
          (56, "ሲኦ ፡ ል", "ሲኦል", "X66",
-          "56:8: HaCohen tem ሲኦ ፡ ል; a impressão (PDF 37, linha 25 do corpo) traz ሲኦል (etapa 8, cap56/retificacoes-transcricao.json)")]
+          "56:8: HaCohen tem ሲኦ ፡ ል; a impressão (PDF 37, linha 25 do corpo) traz ሲኦል (etapa 8, cap56/retificacoes-transcricao.json)"),
+         (58, "ስብሕ ፡ ክፍልክሙ", "ስቡሕ ፡ ክፍልክሙ", "X67",
+          "58:2: HaCohen tem ስብሕ; a impressão (PDF 38, linha 6 do corpo) traz ስቡሕ (etapa 8, cap58/retificacoes-transcricao.json)"),
+         (58, "ወይረክብ", "ወይረክቡ", "X68",
+          "58:4: HaCohen tem ወይረክብ; a impressão (PDF 38, linha 9 do corpo) traz ወይረክቡ (etapa 8, cap58/retificacoes-transcricao.json)"),
+         (60, "፭፻ ፡ ወበወርኅ", "፭፻ወበወርኅ", "X69",
+          "60:1: HaCohen tem ፭፻ ፡ ወበወርኅ; a impressão (PDF 38, linha 28 do corpo) não tem separador depois do numeral (etapa 8, cap60/retificacoes-transcricao.json)"),
+         (60, "ለዑል", "ለልዑል", "X70",
+          "60:1: HaCohen tem ለዑል; a impressão (PDF 38, linha 31 do corpo) traz ለልዑል (etapa 8, cap60/retificacoes-transcricao.json)"),
+         (60, "ኅብር", "ኅቡር", "X71",
+          "60:20: HaCohen tem ኅብር; a impressão (PDF 40, linha 25 do corpo) traz ኅቡር (etapa 8, cap60/retificacoes-transcricao.json)"),
+         (61, "ሖፉ", "ሖሩ", "X72",
+          "61:2: HaCohen tem ሖፉ; a impressão (PDF 41, linha 12 do corpo) traz ሖሩ (etapa 8, cap61/retificacoes-transcricao.json)"),
+         (61, "ወይጠበብ", "ወይጠበቡ", "X73",
+          "61:7: HaCohen tem ወይጠበብ; a impressão (PDF 41, linha 25 do corpo) traz ወይጠበቡ (etapa 8, cap61/retificacoes-transcricao.json)"),
+         (61, "ኪሩቤ ፡ ወሱራፌል", "ኪሩቤል ፡ ወሱራፌል", "X74",
+          "61:10: HaCohen tem ኪሩቤ; a impressão (PDF 42, linha 2 do corpo) traz ኪሩቤል (etapa 8, cap61/retificacoes-transcricao.json)")]
 
 def trocas(cap, t):
     """Lista de (ini, fim, forma_trabalho, id) no texto t de HaCohen do capítulo, em ordem."""

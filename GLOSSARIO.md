@@ -1784,3 +1784,24 @@ Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas. Form
 Escolhas contextuais dos capítulos 52 a 56: os seis metais de 52:2, ferro (ሐፂን, p.267/PDF319), cobre (ፀሪቅ, moeda de latão, no tigrínia moeda de cobre, p.564/PDF616), prata (ብሩር, p.106/PDF158), ouro (ወርቅ, p.618/PDF670), metal mole (ነጠብጣብ, p.587/PDF639), chumbo (ዐረር, p.71/PDF123); em 52:8 bronze (ብርት, p.108/PDF160) e estanho (ናዕክ, p.381/PDF433), este para não confundir com ዐረር; መባዕል, instrumento (p.54/PDF106); መዓሠርት e ማእሥራት, correntes (p.44/PDF96); ደይን, condenação (p.146/PDF198); ላእክ, servo (p.303/PDF355); መሣግር, laços (p.527/PDF579); ዝእብ, hiena (p.630/PDF682), contra o lobo dos cognatos; ምክያድ, pisadouro (p.301/PDF353); ማዕቅፍ, tropeço (p.67/PDF119).
 
 Variações registradas: ሕማም, doença em 40:9, fica dor em 55:3, ao lado de tribulação (p.233/PDF285). ካልእ, outro, fica próximo em 56:7, quando é o outro de alguém (ለካልኡ), como em Jubileus 4:5. ሀወከ fica abalar e ሐወሰ fica agitar em 56:5, para distinguir os dois verbos (p.220/PDF272; p.250/PDF302). ያስተርኢ, aparecer em 52:9, fica fazer aparecer em 53:6, onde tem objeto. ጻማ fica fadiga (53:2 e 53:7). ዘየሐውር ፡ ምስሌየ fica que ia comigo, como ሖረ, ir (40:8, 43:3); 46:2, 52:3, 53:4, 54:4 e 56:2, que traziam andava, foram igualados pelo leitor independente do lote 4. ኅቡኣተ ፡ ሰማይ fica as [coisas] ocultas do céu (52:2), como ኅቡኣት. መትሕተ fica debaixo de (54:5 a 54:9). ወእምዝ fica e a partir disto (55:3), distinto de ወእምድኅረዝ, e depois disto (55:1).
+
+## 1 Enoque em ge'ez, capítulos 57 a 61: propostas, 11/12/2026
+
+Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas. Formas em uso no rascunho; aprovação de Walber pendente.
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ሌዋታን | Lewatan | Lewatan | o monstro fêmea do mar (Leviatã) | 60:7 | nome; sem verbete | Regra única de nomes; o sentido vai na nota. |
+| ብሔሞት | Behemot | Behemot | o monstro macho do deserto (Beemote) | 60:8 | nome; sem verbete | Regra única de nomes; o sentido vai na nota. |
+| ዴንዳይን | Dendayn | Dendayn | nome do deserto de Behemot | 60:8 | nome; sem verbete | Regra única de nomes. |
+| ደደክ | Dedak | Dedak | nome do espírito da geada; dadak é geada, frio | 60:18 | dadak, p.123/PDF175 | Nome com sentido; nota na primeira ocorrência. |
+| ሱራፌል | Surafel | os Surafel | serafins | 61:10 | nome; sem verbete | Plural hebraico mantido, como Kirubel. |
+| ኦፍኒን | Ofnin | os Ofnin | ofanim, rodas | 61:10 | nome; sem verbete | Todos os códices trazem አፍኒን (Dillmann); o impresso, ኦፍኒን. |
+| አምሳል | ʾamsāl | semelhança | aspecto, figura, semelhança | 60:1 | ʾamsāl, p.365/PDF417 | Distinto de ምሳሌ, parábola. |
+| ብፁዓን | bəṣuʿān | bem-aventurados | felizes, bem-aventurados | 58:2 | bəṣuʿ, p.111/PDF163 | |
+| ኅቡር | ḫəbur | unidas | associado, unido | 60:20 | ḫəbur, p.256/PDF308 | |
+| ወደሰ | waddasa | enaltecer | louvar, elogiar | 61:9 | waddasa, p.604/PDF656 | Série bendizer, louvar, exaltar, enaltecer. |
+
+Escolhas contextuais dos capítulos 57 a 61: ሠረገላ, carro (p.512/PDF564); ጸአነ, montar (p.543/PDF595); ስቡሕ, gloriosa (p.483/PDF535); ተሐጕለ, perecer (p.215/PDF267); ድልቅልቅ, estremecimento (p.131/PDF183); ሁከት, perturbação, como ሀውክ (p.220/PDF272); ረዐድ, tremor (p.459/PDF511); ርኁቀ ፡ መዐት, longe da ira (p.467/PDF519); መሀላ, juramento (p.335/PDF387); ሐተታ, inquirição (p.248/PDF300); አንበሪ, monstro (p.64/PDF116); ልጐት, fundo (p.308/PDF360); እምሔው, antepassado (p.23/PDF75); ሙዳቅ, lugar de queda (p.604/PDF656); ምዕራፍ, lugar de repouso (p.69/PDF121); ኆፃ, areia (p.266/PDF318); ድሩግ, ligado (p.141/PDF193); ውሉድ, os nascidos (p.613/PDF665), ao lado de ደቂቅ, filhos; አኅባል, cordas (p.223/PDF275); መስዕ, norte (p.362/PDF414); አምጣን, medidas (p.373/PDF425); መኣሥር, laços (p.44/PDF96); ቀደሰ, santificar (p.422/PDF474); ኂሩት, bondade (p.265/PDF317); አጋእዝት, senhores [?] (p.210/PDF262).
+
+Variações registradas: መንበር, trono no livro, fica assento em 57:2, para a coluna da terra. ክፍል fica porção quando é a parte de alguém (58:2, 58:5) e parte quando divide coisas (60:12, 60:13). ኀይል fica poder em todo o lote. ወልደ ፡ ሰብእ em 60:10 é o vocativo do anjo ao vidente e fica filho do homem, em minúsculas; a grafia espera a confirmação de Walber (F95 trata o título).

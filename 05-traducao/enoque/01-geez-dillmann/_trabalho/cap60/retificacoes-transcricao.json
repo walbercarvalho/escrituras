@@ -1,0 +1,56 @@
+[
+ {
+  "capitulo": 60,
+  "versiculo": 1,
+  "forma_recebida": "፭፻ ፡ ወበወርኅ",
+  "forma_trabalho": "፭፻ወበወርኅ",
+  "contexto": "በዓመት ፡ ፭፻ወበወርኅ ፡ ሳብዕ",
+  "fonte": "Dillmann 1851, PDF 38, linha 28 do corpo; p. 32 impressa",
+  "passos_F37": [
+   "imagem ampliada: 8x: entre o numeral e ወበወርኅ há só espaço, sem os dois pontos; os demais numerais do capítulo (፩እምነ, ፪አናብርት) também vêm colados",
+   "aparato: sem lema",
+   "dicionário: sem efeito no dicionário; separador",
+   "registro: troca X69 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "separador acrescentado na transcrição digital",
+  "efeito_no_sentido": "nenhum",
+  "data": "11/12/2026"
+ },
+ {
+  "capitulo": 60,
+  "versiculo": 1,
+  "forma_recebida": "ለዑል",
+  "forma_trabalho": "ለልዑል",
+  "contexto": "ወኀይሉ ፡ ለልዑል",
+  "fonte": "Dillmann 1851, PDF 38, linha 31 do corpo; p. 32 impressa",
+  "passos_F37": [
+   "imagem ampliada: 8x: lê-se ለልዑል, com dois ለ seguidos e o ል antes de ዑ, comparado com o ለ de ለወርኅ (linha 28)",
+   "aparato: sem lema",
+   "dicionário: ልዑል, Altíssimo, já no livro (9:3, 10:1); ዑል sozinho não é forma",
+   "registro: troca X70 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "letra omitida na transcrição digital",
+  "efeito_no_sentido": "o Altíssimo; a forma recebida não existe",
+  "data": "11/12/2026"
+ },
+ {
+  "capitulo": 60,
+  "versiculo": 20,
+  "forma_recebida": "ኅብር",
+  "forma_trabalho": "ኅቡር",
+  "contexto": "ወደመና ፡ ጊሜ ፡ ኅቡር",
+  "fonte": "Dillmann 1851, PDF 40, linha 25 do corpo; p. 34 impressa",
+  "passos_F37": [
+   "imagem ampliada: 8x: a segunda letra é ቡ, traço à direita, como em ስቡሕ (PDF 38); a página 40 é mais borrada, mas o traço está à direita",
+   "aparato: sem lema (PDF 132, linha 10 do corpo, só 60:20 a e c)",
+   "dicionário: ኅቡር, ḫəbur, associado, unido, conjunto (ḫabara, Leslau p.256/PDF308); ኅብር com ኅ seria multidão (mesma página), e cor se escreve ሕብር",
+   "registro: troca X71 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "vogal trocada na transcrição digital",
+  "efeito_no_sentido": "unidas; a forma recebida daria multidão",
+  "data": "11/12/2026"
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "capitulo": 58,
+  "versiculo": 2,
+  "forma_recebida": "ስብሕ",
+  "forma_trabalho": "ስቡሕ",
+  "contexto": "እስመ ፡ ስቡሕ ፡ ክፍልክሙ",
+  "fonte": "Dillmann 1851, PDF 38, linha 6 do corpo; p. 32 impressa",
+  "passos_F37": [
+   "imagem ampliada: 8x: a segunda letra é ቡ, com o traço à direita, a meia altura, diferente do ብ de በብርሃነ (linha 7) e de ለብርሃን (linha 9), que têm o traço à esquerda, no alto",
+   "aparato: sem lema (PDF 131, linhas 11 a 15 do corpo)",
+   "dicionário: ስቡሕ, səbbuḥ, louvado, glorioso (sabbəḥa, Leslau p.483/PDF535); ስብሕ é gordura (p.525/PDF577), sentido que a frase não pede",
+   "registro: troca X67 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "vogal trocada na transcrição digital",
+  "efeito_no_sentido": "glorioso; a forma recebida daria gordura",
+  "data": "11/12/2026"
+ },
+ {
+  "capitulo": 58,
+  "versiculo": 4,
+  "forma_recebida": "ወይረክብ",
+  "forma_trabalho": "ወይረክቡ",
+  "contexto": "ወይረክቡ ፡ ጽድቀ",
+  "fonte": "Dillmann 1851, PDF 38, linha 9 do corpo; p. 32 impressa",
+  "passos_F37": [
+   "imagem ampliada: 8x: a última letra é ቡ, traço à direita, como em ስቡሕ (linha 6); o ብ de ለብርሃን, na mesma linha, tem o traço à esquerda",
+   "aparato: sem lema (PDF 131, linha 12 do corpo, só 58:4 c)",
+   "dicionário: ረከበ, achar, forma comum; o plural concorda com ወየኀሥሥዎ",
+   "registro: troca X68 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "vogal trocada na transcrição digital",
+  "efeito_no_sentido": "e acharão, no plural, com o sujeito de buscarão",
+  "data": "11/12/2026"
+ }
+]
