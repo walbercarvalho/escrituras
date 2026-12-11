@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 20,
+  "versiculo": 1,
+  "forma_recebida": "አስማ ፡ ቲሆሙ",
+  "forma_trabalho": "አስማቲሆሙ",
+  "contexto": "ውእቱ ፡ አስማ ፡ ቲሆሙ ፡ ለእለ ፡ ይተግሁ",
+  "fonte": "Dillmann 1851, PDF 19, linha 12 do corpo; p. 13 impressa",
+  "passos_F37": [
+   "imagem ampliada: አስማቲሆሙ inteira, sem separador entre ማ e ቲ",
+   "aparato p. 8 impressa / PDF 124, linhas 9 a 12: nenhum lema para esta palavra",
+   "dicionário: አስማ e ቲሆሙ não são palavras; አስማት, nomes, plural de ስም, com o sufixo ሆሙ, deles",
+   "registro: página e linha acima; troca X38"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida; LET não conferida para esta palavra",
+  "motivo": "separador acrescentado na transcrição digital",
+  "efeito_no_sentido": "nenhum: os nomes deles",
+  "data": "11/12/2026"
+ }
+]

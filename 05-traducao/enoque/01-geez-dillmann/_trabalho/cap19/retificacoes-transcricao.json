@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 19,
+  "versiculo": 1,
+  "forma_recebida": "መላ ፡ እክት",
+  "forma_trabalho": "መላእክት",
+  "contexto": "ተደሚሮሙ ፡ መላ ፡ እክት ፡ ምስለ ፡ አንስት",
+  "fonte": "Dillmann 1851, PDF 19, linhas 8 e 9 do corpo; p. 13 impressa",
+  "passos_F37": [
+   "imagem ampliada: a palavra está partida na quebra de linha, መላ no fim de uma linha e እክት no começo da seguinte, sem separador",
+   "aparato p. 8 impressa / PDF 124, linhas 5 a 8: nenhum lema para esta palavra",
+   "dicionário: መላ e እክት não são palavras; መላእክት, anjos, é o plural já usado no livro (9:1, 20:1)",
+   "registro: página e linhas acima; troca X37"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida; LET não conferida para esta palavra",
+  "motivo": "a transcrição digital pôs um separador onde o impresso só quebra a linha",
+  "efeito_no_sentido": "nenhum: anjos",
+  "data": "11/12/2026"
+ }
+]

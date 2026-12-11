@@ -1,0 +1,26 @@
+{
+ "data": "11/12/2026",
+ "arquivo": "leitor-independente.md",
+ "decisoes": [
+  {
+   "n": 1,
+   "decisao": "aceita",
+   "conferencia": "fonte 19:1 አርኰስዎሙ ፡ ለሰብእ; tornaram-nos impuros, os humanos"
+  },
+  {
+   "n": 2,
+   "decisao": "em nota",
+   "conferencia": "E19-N01: ligação de ዕለት com ኵነኔ não escrita; texto mantido"
+  },
+  {
+   "n": 3,
+   "decisao": "aceita",
+   "conferencia": "fonte 19:1 sem ለ antes de አማልክት: como [a] deuses"
+  },
+  {
+   "n": 4,
+   "decisao": "em nota",
+   "conferencia": "E19-N01: imperfeito ይቀውሙ pode ser presente; texto mantido"
+  }
+ ]
+}

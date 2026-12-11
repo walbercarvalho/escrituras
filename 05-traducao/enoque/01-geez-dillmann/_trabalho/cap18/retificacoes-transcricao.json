@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 18,
+  "versiculo": 11,
+  "forma_recebida": "ዘእ ፡ ሳት",
+  "forma_trabalho": "ዘእሳት",
+  "contexto": "አዕማደ ፡ ሰማይ ፡ ዘእ ፡ ሳት ፡ ዘይወርዱ",
+  "fonte": "Dillmann 1851, PDF 18, 18:11; p. 12 impressa",
+  "passos_F37": [
+   "imagem ampliada: ዘእሳት inteira, sem os dois pontos do separador entre እ e ሳ; os separadores da mesma linha são dois pontos nítidos",
+   "aparato p. 8 impressa / PDF 124, linhas 1 a 4: nenhum lema para esta palavra",
+   "dicionário: as duas partes separadas (ዘእ, ሳት) não são palavras; እሳት, fogo, está no mesmo versículo (ለእሳተ ፡ ሰማይ)",
+   "registro: página e versículo acima; troca X36"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida; LET não conferida para esta palavra",
+  "motivo": "separador acrescentado na transcrição digital; o impresso não o tem",
+  "efeito_no_sentido": "nenhum: a palavra é a mesma, de fogo",
+  "data": "11/12/2026"
+ }
+]

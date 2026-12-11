@@ -43,7 +43,7 @@ Eu escrevi a vossa petição, e na minha visão assim aparece: que a vossa peti�
 
 ወእምይእዜ ፡ ኢተዓርጉ ፡ ውስተ ፡ ሰማይ ፡ እስከ ፡ ኵሉ ፡ ዓለም ፡ ወውስተ ፡ ምድር ፡ ተነግረ ፡ ይእሥርክሙ ፡ በኵሉ ፡ መዋዕለ ፡ ዓለም ።
 
-E desde agora não subireis ao céu, até toda a eternidade, e na terra foi dito que vos amarre, por todos os dias do mundo.
+E desde agora não subireis ao céu, até toda a eternidade, e na terra foi contado que vos amarre, por todos os dias do mundo.
 
 [Nota E14-N02](#e14-n02)
 
@@ -75,7 +75,7 @@ E a mim assim uma visão me apareceu: eis que nuvens, na visão, me chamavam, e 
 
 ወነሥኡኒ ፡ ላዕለ ፡ ውስተ ፡ ሰማይ ፡ ወቦእኩ ፡ እስከ ፡ እቀርብ ፡ ኀበ ፡ ጥቅም ፡ ዘኅንጽት ፡ በእብነ ፡ በረድ ፡ ወልሳነ ፡ እሳት ፡ የዓውዳ ፡ ወወጠነ ፡ ያፍርሀኒ ።
 
-E levaram-me para o alto, ao céu, e entrei até me aproximar de uma muralha construída de pedra de granizo, e língua de fogo a cercava, e começou a amedrontar-me.
+E tomaram-me para o alto, ao céu, e entrei até me aproximar de uma muralha construída de pedra de granizo, e língua de fogo a cercava, e começou a amedrontar-me.
 
 [Nota E14-N05](#e14-n05) [Nota E14-N12](#e14-n12)
 

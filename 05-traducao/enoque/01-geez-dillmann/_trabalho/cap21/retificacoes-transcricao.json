@@ -1,0 +1,57 @@
+[
+ {
+  "capitulo": 21,
+  "versiculo": 3,
+  "forma_recebida": "ኅብረ",
+  "forma_trabalho": "ኅቡረ",
+  "contexto": "እሱራን ፡ በላዕሌሁ ፡ ኅብረ ፡ ከመ ፡ አድባር",
+  "fonte": "Dillmann 1851, PDF 19, linhas 25 e 26 do corpo; p. 13 impressa",
+  "passos_F37": [
+   "imagem ampliada a 16x: a linha 25 termina em ኅ e a 26 começa em ቡረ; o ቡ tem o traço no meio da perna direita, e o ብ da mesma página (ሰብእ, 19:1) tem o traço na perna esquerda",
+   "aparato p. 8 impressa / PDF 124, linhas 13 a 18: nenhum lema para esta palavra; em 18:7 o aparato dá a D ኅቡር, o que mostra a forma com ቡ em outro lugar do livro",
+   "dicionário: Leslau p.224/PDF276, raiz ḫbr (ḫəbr, cor; ḫəbur, colorido); o advérbio ኅቡረ, juntos, já está em 6:5 (juraram todos eles juntos)",
+   "registro: página e linhas acima; troca X39"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida; LET não conferida para esta palavra",
+  "motivo": "erro da transcrição digital; o impresso é claro",
+  "efeito_no_sentido": "muda o sentido: ኅቡረ, juntas (advérbio); ኅብረ seria cor, de cor",
+  "data": "11/12/2026"
+ },
+ {
+  "capitulo": 21,
+  "versiculo": 2,
+  "forma_recebida": "ወግፉም",
+  "forma_trabalho": "ወግሩም",
+  "contexto": "መካነ ፡ በድው ፡ ዘድልው ፡ ወግፉም",
+  "fonte": "Dillmann 1851, PDF 19, linha 24 do corpo; p. 13 impressa",
+  "passos_F37": [
+   "imagem ampliada a 20x: a segunda letra tem uma perna só, como o ረ da mesma linha, e não as duas pernas do ፈ",
+   "aparato p. 8 impressa / PDF 124, linhas 13 a 18: nenhum lema para 21:2",
+   "dicionário: ግፉም não tem verbete; Leslau p.203/PDF255, garama, gərum: terrible, dreadful; a semelhança com ግሩመ do mesmo versículo não foi o motivo da troca, só a forma da letra",
+   "registro: página e linha acima; troca X40"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida; LET não conferida para esta palavra",
+  "motivo": "erro da transcrição digital; o impresso é claro",
+  "efeito_no_sentido": "dá sentido à palavra: e terrível",
+  "data": "11/12/2026"
+ },
+ {
+  "capitulo": 21,
+  "versiculo": 3,
+  "forma_recebida": "ከዋክብተ",
+  "forma_trabalho": "ከዋክብተ",
+  "contexto": "ርኢኩ ፡ ፯ከዋክብተ ፡ ሰማይ",
+  "fonte": "Dillmann 1851, PDF 19, linha 25 do corpo; p. 13 impressa",
+  "passos_F37": [
+   "imagem ampliada: o impresso traz ከዋክከተ, com ከ repetido no lugar do ብ",
+   "aparato p. 8 impressa / PDF 124: nenhum lema para esta palavra",
+   "dicionário: ከዋክከተ não é palavra; ከዋክብት, estrelas, plural de ኮከብ (Leslau kokab p.280/PDF332, consultado no capítulo 8), como em 18:13 e 21:6",
+   "registro: página e linha acima; não há troca"
+  ],
+  "testemunhos": "HaCohen traz ከዋክብተ",
+  "motivo": "erro tipográfico do impresso; a forma recebida é a palavra que o impresso quis compor, e fica",
+  "efeito_no_sentido": "nenhum",
+  "troca": "não trocada",
+  "data": "11/12/2026"
+ }
+]

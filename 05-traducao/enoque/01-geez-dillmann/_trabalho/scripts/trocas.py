@@ -76,7 +76,17 @@ EXTRA = [(40, "ርኢኢኩ", "ርኢኩ", "X01",
          (15, "ውሉዱ", "ውሉድ", "X34",
           "15:5: HaCohen tem ውሉዱ; a impressão (PDF 16) traz ውሉድ (etapa 7, leitor independente, cap15/retificacoes-transcricao.json)"),
          (14, "በይእቲ ፡ ራእይ ፡", "በይእቲ ፡ ራእይ ።", "X35",
-          "14:1: HaCohen tem ፡ depois de ራእይ; a impressão (PDF 14) traz ። (etapa 7, leitor independente, cap14/retificacoes-transcricao.json)")]
+          "14:1: HaCohen tem ፡ depois de ራእይ; a impressão (PDF 14) traz ። (etapa 7, leitor independente, cap14/retificacoes-transcricao.json)"),
+         (18, "ዘእ ፡ ሳት", "ዘእሳት", "X36",
+          "18:11: HaCohen separa a palavra com ፡; a impressão (PDF 18) traz ዘእሳት inteira (etapa 7, cap18/retificacoes-transcricao.json)"),
+         (19, "መላ ፡ እክት", "መላእክት", "X37",
+          "19:1: HaCohen separa a palavra com ፡ na quebra de linha; a impressão (PDF 19) traz መላእክት sem separador (etapa 7, cap19/retificacoes-transcricao.json)"),
+         (20, "አስማ ፡ ቲሆሙ", "አስማቲሆሙ", "X38",
+          "20:1: HaCohen separa a palavra com ፡; a impressão (PDF 19) traz አስማቲሆሙ sem separador (etapa 7, cap20/retificacoes-transcricao.json)"),
+         (21, "ኅብረ", "ኅቡረ", "X39",
+          "21:3: HaCohen tem ኅብረ; a impressão (PDF 19) traz ኅቡረ, partida na quebra de linha (etapa 7, cap21/retificacoes-transcricao.json)"),
+         (21, "ወግፉም", "ወግሩም", "X40",
+          "21:2: HaCohen tem ወግፉም; a impressão (PDF 19) traz ወግሩም (etapa 7, cap21/retificacoes-transcricao.json)")]
 
 def trocas(cap, t):
     """Lista de (ini, fim, forma_trabalho, id) no texto t de HaCohen do capítulo, em ordem."""

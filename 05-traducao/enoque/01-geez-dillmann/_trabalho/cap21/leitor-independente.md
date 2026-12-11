@@ -1,0 +1,16 @@
+# 1 Enoque em ge'ez, capítulo 21: leitor independente
+
+Data: 11/12/2026. Leitura de enoque-21.md contra o impresso de Dillmann, PDF 19, linhas 22 a 33 do corpo, e PDF 20, linhas 1 a 12, em recorte de página inteira com zoom 3; aparato em PDF 124, linhas 13 a 19 (Cap. 21), zoom 3,2, e linhas 15 a 17 com zoom 6. Não abri página do Leslau para este capítulo, nem o apoio inglês. O texto de trabalho (henoch-021.txt) foi comparado por script com o ge'ez do enoque-21.md: iguais. As trocas conferem com o impresso: ወግሩም (X40, linha 24), ኅቡረ (X39, quebra entre as linhas 25 e 26) e o erro tipográfico ከዋክከተ (linha 25). Não consegui confirmar com zoom maior a primeira letra de ወኦድኩ (21:1): o recorte cortou a linha; no zoom 3 a leitura da transcrição é compatível. Só propostas; nenhum outro arquivo foi alterado.
+
+## Propostas
+
+| nº | versículo | o que está no texto | proposta | fonte | grau |
+|---|---|---|---|---|---|
+| 1 | 21:7 | ወመምተርት ፡ ቦቱ ፡ ወሰኑ ፡ እስከ ፡ ቀላይ: "e um corte há nele, e o seu limite até o abismo" | o ወ de ወሰኑ é a primeira letra da palavra ወሰን (limite, como a própria nota diz), não a conjunção; o segundo "e" não está no original. Proposta: "e um corte há nele, o seu limite até o abismo" (ou "e um corte tem nele o seu limite até o abismo") | impresso PDF 20, linha 3 | erro (palavra acrescentada) |
+| 2 | nota E21-N03 | 21:7, c: "C ወሞተርት; ... E ወሞተርት" | no aparato C e E são formas diferentes: C ወመሞተርት (com መ), E ወሞተርት. Corrigir a forma de C | aparato PDF 124, linhas 16 e 17 (zoom 6) | erro (nota de variante) |
+| 3 | nota E21-N03 | 21:7, b: "A não tem ግሩም" | a palavra que falta em A é ግሩመ, do par ግብረ ፡ ግሩመ, como o aparato a escreve; ግሩም é outra forma, que aparece em 21:8 e 21:9. Corrigir a grafia | aparato PDF 124, linha 15 (zoom 6) | nota |
+| 4 | 21:7 | ወኢአምጣኖ ፡ ወኢዕበዮ ፡ ኢክህልኩ ፡ ነጽሮ: "e nem ... e nem ... pude olhar" | o verbo tem a sua negação (ኢክህልኩ); em 18:12 a negação repetida ficou ("e nem água não há"). Proposta: "e nem a sua medida e nem a sua grandeza não pude olhar" | impresso PDF 20, linhas 4 e 5 | consistência (negação) |
+| 5 | 21:7 | ነጽሮ ፡ ዐይኑ: "olhar a sua fonte" | no mesmo versículo os objetos com sufixo estão em -o (አምጣኖ, ዕበዮ); ዐይኑ está em -u, forma de sujeito. Registrar na nota E21-N03 que a forma não é a de objeto e que por isso a leitura "olhar a sua fonte" fica com [?], ao lado de "o seu olho" | impresso PDF 20, linhas 5 e 6 | nota (ambiguidade) |
+| 6 | 21:9 | ቅድመ ፡ ገጹ ፡ ለዝ ፡ ሕማም: "diante da face desta dor" | a nota diz que o sufixo antecipa o nome, mas o português não o traz; em 21:10 traz ("a casa da prisão deles, dos anjos"). Alinhar: "diante da face dela, desta dor", ou seguir a regra que for escolhida no capítulo 18 (proposta 4 do leitor do capítulo 18) | impresso PDF 20, linhas 10 e 11 | consistência |
+| 7 | 21:5 e 21:9 | መላእክት ፡ ቅዱሳን: "santos anjos" | "anjos santos", se for aceita a proposta 4 do leitor do capítulo 20 | impresso PDF 19, linha 29; PDF 20, linhas 7 e 8 | consistência |
+| 8 | 21:7 | ዘይነድድ ፡ ወያንበለብል: "que ardia e chamejava" | a mesma forma ይነድድ é "arde" em 17:1, 18:6 e 18:9, também em relato de visão. Alinhar o tempo ou dizer na nota por que aqui é passado | impresso PDF 20, linhas 2 e 3 | consistência (tempo) |
