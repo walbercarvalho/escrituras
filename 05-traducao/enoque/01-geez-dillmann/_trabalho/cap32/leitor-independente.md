@@ -1,0 +1,11 @@
+# 1 Enoque em ge'ez, capítulo 32: leitor independente
+
+Data: 11/12/2026. Li enoque-32.md contra a fonte de trabalho (fonte/henoch-032.txt) e contra o impresso de Dillmann: PDF 24, linhas 17 a 33 do corpo, e PDF 25, linhas 1 e 2 do corpo, a 5x em duas metades por linha; ampliei a 10x a linha 24 (ካሐካሐቲሆሙ), as linhas 27 e 28 (ጽራእ e ፍሬሁ) e a 9x a linha 20 (አድባር, troca X46). O aparato foi lido no PDF 126, linhas 6 a 12 do corpo, a 5x. Por script conferi que o ge'ez dos seis versículos do .md é idêntico ao da fonte (17, 22, 27, 15, 7 e 28 palavras) e que não há travessão longo no arquivo. A fonte confere com o impresso palavra por palavra, inclusive ፯ em 32:1 e os ። de fim de versículo. A troca X46 confere: na linha 20 o impresso traz አድባር sem separador. ካሐካሐቲሆሙ confere com ካ (com a perna da quarta ordem) nas duas posições. As variantes das notas conferem com o aparato em sigla, lema e linha, e não achei variante do aparato fora das notas. Não consegui decidir no impresso entre ራ e ሬ na segunda letra de ጽራእ (linha 27): a 10x o traço inferior parece um pouco mais aberto que o anel do ሬ de ፍሬሁ (linha 28), mas a diferença não é segura; a nota descreve bem a dúvida e a forma recebida fica. Não distingui com segurança ኆ de ሖ nos lemas de 32:4 no aparato (linha 10) além do que a nota já diz. Não abri o apoio inglês nem o Leslau.
+
+## Propostas
+
+| nº | versículo | o que está no texto | proposta | fonte | grau |
+|---|---|---|---|---|---|
+| 1 | 32:2 | "acima das cabeças deles, daqueles montes" | ርእሶሙ é singular com sufixo plural (o plural seria አርእስቲሆሙ); "acima da cabeça deles, daqueles montes", como "cuja cabeça" em 25:3 (ዘርእሱ), ou dizer na nota que o plural é do português | impresso, PDF 24, linha 20 do corpo | a considerar |
+| 2 | 32:4 | ጥቀ ፡ ሠናይ: "muito bom" (do fruto) | a mesma palavra ሠናይ, dita do fruto da árvore, ficou "belo" em 24:4 (ወፍሬሁኒ ፡ ሠናይ) e "Bela", "bela" em 32:5; uniformizar ("muito belo") ou registrar no glossário o motivo da variação bom/belo | impresso, PDF 24, linha 28 do corpo; enoque-24.md, versículo 4 | a considerar |
+| 3 | 32:3 | ስቡሓን: "gloriosas" | só registro de coerência: ስቡሕ é "glorificado" em 9:4 e 14:21 e "glorioso" de 24:2 em diante; se a diferença é intencional (dito de Deus e dito de coisas), anotar no glossário | impresso, PDF 24, linha 26 do corpo | a considerar |

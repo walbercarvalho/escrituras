@@ -1712,3 +1712,19 @@ Escolhas contextuais dos capítulos 27 a 31: ዕፁብ, duro (ʿəṣub, p.74/PD
 Plantas e perfumes, traduzidos pelo nome português e com o original no glossário: ስኂን, incenso (p.495/PDF547); ከርቤ, mirra (p.290/PDF342); ሰኪኖን, lentisco (sakinon, do grego skhinos, p.496/PDF548); ቀናንሞስ, canela (p.434/PDF486); ኔቄጥሮ, néctar (neqetro, p.401/PDF453); ሳሪራ, estoraque (sārirā I, p.514/PDF566); ከልበኔን, gálbano (p.282/PDF334); ዓልዋ, aloés (p.62/PDF114); ከርካዕ, amêndoa (p.291/PDF343); አፈው, perfume (ʾafaw II, p.10/PDF62).
 
 Variações registradas: ማእከሎሙ, entre eles, como em 26:3 e 26:4. በከመ fica conforme (medida, 27:4) ou como (modo, 27:5), segundo o contexto, como nos capítulos 5, 14 e 25. ውእቱ demonstrativo, aquele (29:1, 31:2, 31:3).
+
+## 1 Enoque em ge'ez, capítulos 32 a 36: propostas, 11/12/2026
+
+Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas. Nomes pela regra única. Formas em uso no rascunho; aprovação de Walber pendente.
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ዙጥኤል | zuṭʾel | Zutel | anjo (Zotiel no leitor) | 32:2 | sem verbete (nome) | O ጥ da sexta ordem antes de ኤ fica mudo, como em Urel e Gabrel. Variantes: A ዘጥኤል, D ዙጤኤል, E ዙጡኤል. Knibb Zotiel. |
+
+Nomes reutilizados sem nova grafia: Ertra (ኤርትራ, o mar Eritreu, 32:2; forma de Jubileus 8:21), Rufael (32:6), Urel (33:3).
+
+Escolhas contextuais dos capítulos 32 a 36: ካሐካሐ, além de (kahaka, p.278/PDF330); በቈለ, brotar (p.100/PDF152); ፄና, odor (ṣenā, p.562/PDF614); ስን, beleza (śən, p.532/PDF584); ፍሡሕ, agradável (faśśuḥ, p.168/PDF220); ርእየት, aparência (p.459/PDF511); አረጋዊ, ancião (p.37/PDF89); እቤራዊት, anciã (p.5/PDF57); ዕራቅ, nu (p.71/PDF123); ተሰደ, ser expulso (p.485/PDF537); ተዌለጠ, diferir (p.614/PDF666); ኀዋኅው, portas, plural de ኆኅት (p.260/PDF312); ርኅው, aberto (p.468/PDF520), e ፍቱሕ, também aberto (p.170/PDF222); ኈለቈ, contar, e ኍልቍ, número (p.261/PDF313); ሙጻእ ou ሙፃእ, saída (mudāʾ, p.606/PDF658); ደርግ, conjunção [?] (darg, p.141/PDF193; dargat, posição, p.142/PDF194); ምንባር, posição (p.384/PDF436); ወርኅ, mês (p.617/PDF669); ትእዛዝ, mandamento (p.53/PDF105); ምግባር e ግብር, obra, e ተግባር, feito (p.178/PDF230); መንክር, maravilha (p.397/PDF449); ነፍኀ ou ነፍሐ, soprar (p.388/PDF440); ፃዕር, sofrimento (p.544/PDF596); ምሥራቅ, oriente, como ጽባሕ (p.534/PDF586); አምጣን, medida (p.373/PDF425); ንዑስ, pequeno (p.381/PDF433); ተርእየ, aparecer (p.458/PDF510); ተአምር, sinal (p.25/PDF77).
+
+Plantas, especiarias e tempo, traduzidos pelo nome português: ሰንበልት, nardo (p.505/PDF557); ቅድው, puro (p.423/PDF475); ፐፐረ, pimenta (p.413/PDF465); ሐመረ ፡ ጽራእ, alfarrobeira (p.234/PDF286; p.563/PDF615; a segunda letra de ጽራእ não se distingue de ሬ no impresso, fica a forma recebida); ቍር, frio (p.443/PDF495); በረድ, granizo (p.103/PDF155); አስሐትያ, neve (p.42/PDF94); ሐመዳ, geada (p.232/PDF284); os dois últimos verbetes se sobrepõem e Knibb os lê na ordem inversa.
+
+Variações registradas: ስቡሕ fica glorificado quando é louvor a Deus ou ao seu nome (9:4, 14:21) e glorioso quando é aspecto ou qualidade (24:2, 32:3, 34:1, 36:4). ሠናይ fica belo para aspecto e fruto (24:4, 32:4, 32:5) e bom para fragrância e odor (25:4, 32:3); በሠናይ, com bem (25:3, 34:3). መንገለ é para o lado; በመንገለ, pelo lado (34:2).

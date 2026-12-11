@@ -1153,3 +1153,16 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Leitor do livro (F45): nomes/enoque-geez.tsv com Urael e Madbara; gerados enoque-leitura-fluida.html, enoque-leitura.html e a estante (31 capítulos, 229 unidades).
 - Arquivos: enoque-27.md a enoque-31.md; _trabalho/cap27 a cap31; cap30/retificacoes-transcricao.json; scripts/trocas.py; fonte/henoch-030; verificacao.txt; GLOSSARIO.md; PROGRESSO.md; leitores HTML.
 - Pendências: aprovação de Walber dos nomes Urael e Madbara e dos termos propostos. Próxima: lote 7, capítulos 32 a 36.
+
+## 11/12/2026: 1 Enoque em ge'ez, capítulos 32 a 36 (etapa 7, lote 7)
+
+- Fonte: _trabalho/fonte/henoch-032.txt a henoch-036.txt, 18 versículos, conferidos palavra por palavra na imagem de Dillmann 1851, p. 18-20 / PDF 24-26, a 3,2x; ampliados ካሐካሐቲሆሙ (10x), አድባር (9x), ጽራእ (14x), ወኈለቁ e በኍልቆሙ (16x), ወጸሐፎ (10x) e የኀልፉ (9x). Aparato p. 10 / PDF 126, linhas 6 a 26 do corpo: todas as variantes entraram nas notas; o lema b de 32:3 (DE ከሐከሐቲሆሙ, com ከ) foi lido a 14x.
+- Trocas F37: X46 (32:2, አድባ ፡ ር na transcrição, አድባር no impresso) e X47 (36:3, separador depois de ፩, achado pelo leitor e conferido a 10x), com cap32 e cap36/retificacoes-transcricao.json. verificar.py: 1060 versículos, 133 trocas, 0 erros. Sem troca: ጽራእ (32:4), em que ራ e ሬ não se distinguem no tipo, e a marca no alto de የኀልፉ (36:3); ficaram as formas recebidas, com nota.
+- Análise em capNN/analise.md, com cerca de quarenta verbetes de Leslau abertos em imagem (entre eles nardo, pimenta, alfarrobeira, frio, granizo, neve, geada, portas, saída, mês, posição, sinal). As páginas foram achadas pela camada de texto, pelo sentido inglês, e cada uma foi aberta antes de citar.
+- Primeiro português antes do apoio (primeiro-rascunho.json). Knibb (PDF 14-16 do apoio) não mostrou omissão; as diferenças de interpretação estão nas notas (32:3 Trees of Wisdom; 33:3 counted; 34:2 a ordem de neve e geada; 36:4 his creatures).
+- Leitor independente (Fable 5.2): 11 propostas em capNN/leitor-independente.md, conferidas uma a uma (leitor-decisoes.json): 10 aceitas, 1 em parte (ስቡሕ fica glorificado no louvor e glorioso no aspecto, registrado no glossário). Mudaram o texto: 32:2 da cabeça deles; 32:4 muito belo; 33:3 toda a saída delas e o tempo delas; 34:2 pelo lado do norte. Mudaram as notas: ገጾም com ም (33:1), o lema ለእግዚአ e a sigla e de 36:4, as linhas do aparato do cap. 36, e a troca X47.
+- Dúvidas [?]: 2, as duas em 33:3 (ወኈለቁ, terceira plural onde o contexto pede eu; ደርግ, conjunção ou posição), em REVISAO-PENDENTE (geez-33-3 e geez-33-3b).
+- Nome novo pela regra única: Zutel (ዙጥኤል, Zotiel no leitor). Ertra (o mar Eritreu) segue a forma de Jubileus 8:21.
+- Leitor do livro (F45): nomes/enoque-geez.tsv com Zutel e Ertra; gerados enoque-leitura-fluida.html, enoque-leitura.html e a estante (36 capítulos, 247 unidades, 31 marcas de dúvida).
+- Arquivos: enoque-32.md a enoque-36.md; _trabalho/cap32 a cap36; scripts/trocas.py; fonte/henoch-032 e 036; verificacao.txt; GLOSSARIO.md; REVISAO-PENDENTE.md; PROGRESSO.md; leitores HTML.
+- Etapa 7 concluída: capítulos 2 a 36 em sete lotes. Pendências: as dúvidas [?] do livro e a aprovação de Walber dos nomes e termos propostos. Próxima: etapa 8, capítulos 37 a 71 (Parábolas), em sessão nova.

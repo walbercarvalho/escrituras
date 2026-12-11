@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 32,
+  "versiculo": 2,
+  "forma_recebida": "አድባ ፡ ር",
+  "forma_trabalho": "አድባር",
+  "contexto": "መልዕልተ ፡ ርእሶሙ ፡ ለእልኩ ፡ አድባር ፡ እንዘ ፡ ርኁቅ ፡ ውእቱ",
+  "fonte": "Dillmann 1851, PDF 24, linha 20 do corpo; p. 18 impressa",
+  "passos_F37": [
+   "imagem ampliada a 9x: አድባር escrito sem separador, seguido de ፡ እን",
+   "aparato p. 10 impressa / PDF 126: nenhum lema para esta palavra",
+   "dicionário: አድባር é o plural de ደብር, monte (Leslau p.121/PDF173), já em 32:1",
+   "registro: troca X46 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "separador falso na transcrição digital",
+  "efeito_no_sentido": "nenhum; a palavra é montes",
+  "data": "11/12/2026"
+ }
+]

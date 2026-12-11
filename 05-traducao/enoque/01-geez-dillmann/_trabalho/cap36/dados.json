@@ -1,0 +1,51 @@
+{
+ "livro": "1 Enoque",
+ "capitulo": 36,
+ "data": "11/12/2026",
+ "estado": "rascunho conferido; dúvidas [?] pendentes (F28)",
+ "versiculos": {
+  "1": {
+   "pt": "E dali fui para o lado do sul, nas extremidades da terra, e ali vi três portas do céu abertas; e sai dali o sul, e orvalho, e chuva, e vento.",
+   "notas": [
+    "E36-N01"
+   ]
+  },
+  "2": {
+   "pt": "E dali fui para o lado do oriente, nas extremidades do céu, e ali vi três portas do céu abertas para o lado do oriente, e sobre elas portas pequenas.",
+   "notas": [
+    "E36-N01"
+   ]
+  },
+  "3": {
+   "pt": "Por cada uma daquelas portas pequenas passam as estrelas do céu e vão para o ocidente, pelo caminho que lhes apareceu.",
+   "notas": [
+    "E36-N01"
+   ]
+  },
+  "4": {
+   "pt": "E quando vi, bendisse; e em todo tempo o bendigo, ao Senhor da glória, que fez sinais grandes e gloriosos, para mostrar a grandeza da obra dele aos seus anjos e às almas dos humanos, para que louvem a obra dele e todo o feito dele, para que vejam a obra do poder dele, e a louvem, a obra das mãos dele, grande, e o bendigam até para sempre.",
+   "notas": [
+    "E36-N02"
+   ]
+  }
+ },
+ "notas": [
+  {
+   "id": "E36-N01",
+   "titulo": "36:1-3, as portas do sul e do oriente",
+   "texto": "36:1: መንገለ ፡ አዜብ: para o lado do sul (ʾazeb, sul, Leslau p.52/PDF104, como em 18:6). ፫ኀዋኅወ ፡ ሰማይ ፡ ርኅዋተ: três portas do céu abertas. ወይወፅእ ፡ እምህየ ፡ አዜብ ፡ ወጠል ፡ ወዝናም ፡ ወነፋስ: e sai dali o sul, e orvalho, e chuva, e vento; o segundo አዜብ é o vento sul, e o verbo singular vai com o primeiro sujeito; Knibb, the south wind. 36:2: መንገለ ፡ ጽባሕ ፡ በአጽናፈ ፡ ሰማይ: para o lado do oriente, nas extremidades do céu; aqui é do céu, não da terra. ወላዕሌሆሙ ፡ ኀዋኅው ፡ ንዑሳን: e sobre elas portas pequenas (nəʾus, pequeno, menor, p.381/PDF433). 36:3: በበ፩ ፡ እምእልኩ ፡ ኀዋኅው ፡ ንዑሳን: por cada uma daquelas portas pequenas; a transcrição põe o separador antes do numeral, e o impresso, ampliado a 10x, depois dele, como no lema do aparato (troca X47, cap36/retificacoes-transcricao.json). የኀልፉ ፡ ከዋክብተ ፡ ሰማይ: passam as estrelas do céu; ከዋክብተ está no acusativo, mas é o sujeito; a última letra de የኀልፉ tem no impresso, ampliado a 9x, uma marca no alto, e fica a forma recebida (F37). ወየሐውሩ ፡ ምዕራበ: e vão para o ocidente, acusativo de direção (maʿrāb, p.69/PDF121, como em 22:1). በፍኖት ፡ እንተ ፡ ተርእየት ፡ ሎሙ: pelo caminho que lhes apareceu (fənot, caminho, feminino, p.163/PDF215; taraʾya, ser visto, ser mostrado, aparecer, p.458/PDF510); Knibb, that has been shown to them. Variantes (Aparato de Dillmann, Annotationes, p. 10 impressa / PDF 126, linhas 23 a 25 do corpo): 36:1, c, ABC ጠል, sem ወ; 36:3, a, DE በ፩ por በበ፩; c, D sem እንተ; A acrescenta ወበኵሉ ፡ ጊዜ depois de ሎሙ."
+  },
+  {
+   "id": "E36-N02",
+   "titulo": "36:4, a bênção do Senhor da glória",
+   "texto": "ወሶበ ፡ ርኢኩ ፡ ባረኩ: e quando vi, bendisse. ወበኵሉ ፡ ጊዜ ፡ እባርኮ ፡ ለእግዚአ ፡ ስብሐት: e em todo tempo o bendigo, ao Senhor da glória, o sufixo antecipando, como em 27:3. ዘገብረ ፡ ተአምራተ ፡ ዐቢያነ ፡ ወስቡሓነ: que fez sinais grandes e gloriosos (taʾammər, sinal, marca, indício, milagre, maravilha, Leslau p.25/PDF77); Knibb, Great and Glorious Wonders. ከመ ፡ ያርኢ ፡ ዕበየ ፡ ግብሩ: para mostrar a grandeza da obra dele (ʿəbay, p.55/PDF107; gəbr, obra, p.178/PDF230). ለመላእክቲሁ ፡ ወለነፍሳተ ፡ ሰብእ: aos seus anjos e às almas dos humanos. ከመ ፡ ይሰብሑ ፡ ግብሮ ፡ ወኵሉ ፡ ተግባሩ: para que louvem a obra dele e todo o feito dele (tagbār, trabalho, obra, feito, p.178/PDF230); ግብሮ está no acusativo e ኵሉ ፡ ተግባሩ no nominativo, e pode ser o sujeito: para que todo o feito dele louve a obra dele; Knibb lê all his creatures. ከመ ፡ ይርአዩ ፡ ግብረ ፡ ኀይሉ: para que vejam a obra do poder dele; ABC ይርአይ, no singular, o que favorece ኵሉ ፡ ተግባሩ como sujeito. ወይሰብሕዎ ፡ ለግብረ ፡ እደዊሁ ፡ ዐቢይ: e a louvem, a obra das mãos dele, grande; o sufixo antecipa ለግብረ; ዐቢይ, no fim, concorda com ግብር e pode ser também advérbio, grandemente. ወይባርክዎ ፡ እስከ ፡ ለዓለም: e o bendigam até para sempre; o sufixo pode ser o Senhor ou a obra, e o português o, masculino, aponta para o Senhor. ግብር fica obra, ተግባር feito e ምግባር obra (33:4), conforme o uso do livro. Variantes (Aparato de Dillmann, Annotationes, p. 10 impressa / PDF 126, linhas 25 e 26 do corpo): b, D ወእባርኮ; BD ለእግዚአብሔር por ለእግዚአ; e, ABC ይርአይ; D ወይሴብሕዎ; AB ግብረ, sem ለ."
+  }
+ ],
+ "termos_glossario": [
+  "ንዑስ: pequeno, 36:2-3 (nəʾus, Leslau p.381/PDF433).",
+  "ተርእየ: aparecer, 36:3 (taraʾya, Leslau p.458/PDF510).",
+  "ተአምር: sinal, 36:4 (taʾammər, Leslau p.25/PDF77).",
+  "ተግባር: feito, 36:4 (tagbār, Leslau p.178/PDF230)."
+ ],
+ "primeiro_rascunho_diferencas": {}
+}

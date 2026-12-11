@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 36,
+  "versiculo": 3,
+  "forma_recebida": "በበ ፡ ፩እምእልኩ",
+  "forma_trabalho": "በበ፩ ፡ እምእልኩ",
+  "contexto": "በበ ፩ ፡ እምእልኩ ፡ ኀዋኅው ፡ ንዑሳን ፡ የኀልፉ",
+  "fonte": "Dillmann 1851, PDF 25, linha 32 do corpo; p. 19 impressa",
+  "passos_F37": [
+   "imagem ampliada a 10x: በበ ፩ ፡ እ, com o separador depois do numeral",
+   "aparato p. 10 impressa / PDF 126, linha 23 do corpo: lema በበ፩ (DE በ፩)",
+   "dicionário: não se aplica; é a posição do separador",
+   "registro: troca X47 em scripts/trocas.py; achado do leitor independente, conferido na imagem"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "separador deslocado na transcrição digital",
+  "efeito_no_sentido": "nenhum; por cada uma daquelas",
+  "data": "11/12/2026"
+ }
+]

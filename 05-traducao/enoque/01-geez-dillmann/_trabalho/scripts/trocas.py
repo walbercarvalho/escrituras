@@ -96,7 +96,11 @@ EXTRA = [(40, "ርኢኢኩ", "ርኢኩ", "X01",
          (26, "ማይ ፡ መንገለ ፡ ደብር ፡", "ማይ ፡ መንገለ ፡ ደብር ።", "X44",
           "26:3: HaCohen tem ፡ no fim do versículo; a impressão (PDF 23) traz ። (etapa 7, cap26/retificacoes-transcricao.json)"),
          (30, "ከመ ፡ ዘኢይትዌዳዕ ፡", "ከመ ፡ ዘኢይትዌዳዕ ።", "X45",
-          "30:1: HaCohen tem ፡ no fim do versículo; a impressão (PDF 24) traz ። (etapa 7, cap30/retificacoes-transcricao.json)")]
+          "30:1: HaCohen tem ፡ no fim do versículo; a impressão (PDF 24) traz ። (etapa 7, cap30/retificacoes-transcricao.json)"),
+         (32, "አድባ ፡ ር", "አድባር", "X46",
+          "32:2: HaCohen separa a palavra com ፡; a impressão (PDF 24) traz አድባር sem separador (etapa 7, cap32/retificacoes-transcricao.json)"),
+         (36, "በበ ፡ ፩እምእልኩ", "በበ፩ ፡ እምእልኩ", "X47",
+          "36:3: HaCohen põe ፡ antes do numeral; a impressão (PDF 25) traz በበ ፩ ፡ እምእልኩ, com o separador depois de ፩, e o lema do aparato é በበ፩ (etapa 7, leitor independente; cap36/retificacoes-transcricao.json)")]
 
 def trocas(cap, t):
     """Lista de (ini, fim, forma_trabalho, id) no texto t de HaCohen do capítulo, em ordem."""
