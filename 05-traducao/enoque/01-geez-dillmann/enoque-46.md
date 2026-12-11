@@ -19,7 +19,7 @@ E ali vi aquele que tem cabeça de dias, e a cabeça dele [era] como lã branca;
 
 ወተስእልክዎ ፡ ለ፩እመላእክት ፡ ዘየሐውር ፡ ምስሌየ ፡ ወኵሎ ፡ ኅቡኣተ ፡ ዘአርአየኒ ፡ በእንተ ፡ ዝኩ ፡ ወልደ ፡ ሰብእ ፡ መኑ ፡ ውእቱ ፡ ወእምአይቴ ፡ ይከውን ፡ ውእቱ ፡ በእንተ ፡ ምንት ፡ ምስለ ፡ ርእሰ ፡ መዋዕል ፡ የሐውር ።
 
-E perguntei-lhe, a um dos anjos, que ia comigo e que todas as coisas ocultas me mostrou, a respeito daquele {F95}: quem é ele, e de onde é ele, por que com a cabeça de dias anda.
+E perguntei-lhe, a um dos anjos, que ia comigo e que todas as coisas ocultas me mostrou, a respeito daquele Filho do Homem: quem é ele, e de onde é ele, por que com a cabeça de dias anda.
 
 [Nota E46-N01](#e46-n01)
 
@@ -27,7 +27,7 @@ E perguntei-lhe, a um dos anjos, que ia comigo e que todas as coisas ocultas me 
 
 ወአውሥአኒ ፡ ወይቤለኒ ፡ ዝንቱ ፡ ውእቱ ፡ ወልደ ፡ ሰብእ ፡ ዘሎቱ ፡ ኮነ ፡ ጽድቅ ፡ ወጽድቅ ፡ ምስሌሁ ፡ ኃደረ ፡ ወኵሎ ፡ መዛግብተ ፡ ዘኅቡእ ፡ ውእቱ ፡ ይከሥት ፡ እስመ ፡ እግዚአ ፡ መናፍስት ፡ ኪያሁ ፡ ኀረየ ፡ ወዘክፍሉ ፡ ኵሎ ፡ ሞአ ፡ በቅድመ ፡ እግዚአ ፡ መናፍስት ፡ በርትዕ ፡ ለዓለም ።
 
-E respondeu-me e disse-me: Este é o {F95} que tem justiça, e a justiça com ele habitou, e todos os tesouros do que [é] oculto ele revelará, porque o Senhor dos espíritos a ele escolheu, e cuja porção venceu tudo diante do Senhor dos espíritos, em retidão, para sempre.
+E respondeu-me e disse-me: Este é o Filho do Homem que tem justiça, e a justiça com ele habitou, e todos os tesouros do que [é] oculto ele revelará, porque o Senhor dos espíritos a ele escolheu, e cuja porção venceu tudo diante do Senhor dos espíritos, em retidão, para sempre.
 
 [Nota E46-N01](#e46-n01)
 
@@ -35,7 +35,7 @@ E respondeu-me e disse-me: Este é o {F95} que tem justiça, e a justiça com el
 
 ወዝንቱ ፡ ወልደ ፡ ሰብእ ፡ ዘርኢከ ፡ ያነሥኦሙ ፡ ለነገሥት ፡ ወለኀያላን ፡ እምስካባቲሆሙ ፡ ወለጽኑዓን ፡ እመናብርቲሆሙ ፡ ወይፈትሕ ፡ ልጓማተ ፡ ጽኑዓን ፡ ወያደቅቅ ፡ አስናነ ፡ ኃጥኣን ።
 
-E este {F95} que viste os levantará, os reis e os poderosos, dos leitos deles, e os fortes dos tronos deles, e soltará as rédeas dos fortes, e esmigalhará os dentes dos pecadores.
+E este Filho do Homem que viste os levantará, os reis e os poderosos, dos leitos deles, e os fortes dos tronos deles, e soltará as rédeas dos fortes, e esmigalhará os dentes dos pecadores.
 
 [Nota E46-N01](#e46-n01)
 
@@ -77,7 +77,7 @@ E serão expulsos das casas da congregação dele e dos fiéis, que [estão] sus
 
 ### E46-N01: 46:1-4, a cabeça de dias e o filho de humano
 
-ዘሎቱ ፡ ርእሰ ፡ መዋዕል: aquele que tem cabeça de dias; ርእሰ ፡ መዋዕል é construto, cabeça de dias, e o português guarda a imagem do original, que Knibb dá como Head of Days. ወርእሱ ፡ ከመ ፡ ፀምር ፡ ጸዐዳ: e a cabeça dele [era] como lã branca (ṣamr, lã, Leslau p.150/PDF202; ṣaʿdā, branco, p.542/PDF594). ዘገጹ ፡ ከመ ፡ ርእየተ ፡ ሰብእ: cuja face [era] como a aparência de humano (rəʾyat, aparência, p.459/PDF511); ሰብእ é ser humano, gente, sem artigo; E ወገጹ. ወምሉእ ፡ ጸጋ ፡ ገጹ: e cheia de graça a face dele (ṣaggā, graça, favor, p.551/PDF603). 46:2, ወኵሎ ፡ ኅቡኣተ ፡ ዘአርአየኒ: e todas as coisas ocultas me mostrou; o ወ liga a segunda oração relativa ao anjo; ወኵሎ, conferido a 7x, é o lema do aparato; o ዘ se repete (ዘየሐውር ... ዘአርአየኒ), e o português repete o que; a ordem também se deixa ler como e todas as coisas ocultas que me mostrou. የሐውር aparece duas vezes, andava e anda. በእንተ ፡ ምንት, por que, não tem ወ. በእንተ ፡ ዝኩ ፡ ወልደ ፡ ሰብእ: a respeito daquele {F95}. O título aparece aqui pela primeira vez no livro, e o ge'ez o escreve de três modos nas Parábolas: ወልደ ፡ ሰብእ (46:2, 46:3, 46:4, 48:2, 60:10, 69:10), ወልደ ፡ ብእሲ (62:5, 69:29, 71:14) e ወልደ ፡ እጓለ ፡ እመሕያው (62:7 e outros). ሰብእ é gente, ser humano, coletivo; a forma portuguesa do título espera a decisão F95. 46:3, ዘሎቱ ፡ ኮነ ፡ ጽድቅ: que tem justiça, literalmente para quem foi a justiça. ወጽድቅ ፡ ምስሌሁ ፡ ኃደረ: e a justiça com ele habitou; A tem o imperfeito የኀድር. ወዘክፍሉ ፡ ኵሎ ፡ ሞአ: e cuja porção venceu tudo; o ዘ com o sufixo de ክፍሉ faz a oração relativa (moʾa, vencer, prevalecer, p.374/PDF426); CD não têm ክፍሉ, E não tem ኵሎ. በርትዕ: em retidão (rətʿ, p.476/PDF528). 46:4, ያነሥኦሙ ፡ ለነገሥት ፡ ወለኀያላን ፡ እምስካባቲሆሙ: os levantará, os reis e os poderosos, dos leitos deles (ḫayyāl, poderoso, p.269/PDF321; maskab, leito, p.496/PDF548); Knibb, will rouse. ወይፈትሕ ፡ ልጓማተ ፡ ጽኑዓን: e soltará as rédeas dos fortes (fatḥa, abrir, soltar, p.170/PDF222; ləgʷām, rédea, freio, p.307/PDF359; ṣanʿa, ser forte, p.559/PDF611). ወያደቅቅ ፡ አስናነ ፡ ኃጥኣን: e esmigalhará os dentes dos pecadores (ʾadqaqa, moer, esmigalhar, p.140/PDF192; sənn, dente, p.504/PDF556). Variantes (Aparato de Dillmann, Annotationes, p. 12 impressa / PDF 128, linhas 29 a 32 do corpo, e p. 13 impressa / PDF 129, linhas 1 a 3 do corpo): 46:1, c, E ወገጹ por ገጹ; d, A sem ቅዱሳን; 46:2, a, A sem ወተስእልክዎ ፡ ለ፩እመላእክት; E põe ቅዱሳን depois de እመላእክት; b, A ኵሎ por ወኵሎ; A አርአየኒ sem ዘ; 46:3, a, E አውሥአኒ sem ወ; bc, E ጽድቅ por ወጽድቅ; c, A የኀድር; A ኅቡዐ por ዘኅቡዕ (assim o aparato cita o texto, que traz ዘኅቡእ); e, CD sem ክፍሉ; E sem ኵሎ; f, A ዘለዓለም; 46:4, a, E acrescenta ውእቱ depois de ወዝንቱ; D ዘያነሥኦሙ.
+ዘሎቱ ፡ ርእሰ ፡ መዋዕል: aquele que tem cabeça de dias; ርእሰ ፡ መዋዕል é construto, cabeça de dias, e o português guarda a imagem do original, que Knibb dá como Head of Days. ወርእሱ ፡ ከመ ፡ ፀምር ፡ ጸዐዳ: e a cabeça dele [era] como lã branca (ṣamr, lã, Leslau p.150/PDF202; ṣaʿdā, branco, p.542/PDF594). ዘገጹ ፡ ከመ ፡ ርእየተ ፡ ሰብእ: cuja face [era] como a aparência de humano (rəʾyat, aparência, p.459/PDF511); ሰብእ é ser humano, gente, sem artigo; E ወገጹ. ወምሉእ ፡ ጸጋ ፡ ገጹ: e cheia de graça a face dele (ṣaggā, graça, favor, p.551/PDF603). 46:2, ወኵሎ ፡ ኅቡኣተ ፡ ዘአርአየኒ: e todas as coisas ocultas me mostrou; o ወ liga a segunda oração relativa ao anjo; ወኵሎ, conferido a 7x, é o lema do aparato; o ዘ se repete (ዘየሐውር ... ዘአርአየኒ), e o português repete o que; a ordem também se deixa ler como e todas as coisas ocultas que me mostrou. የሐውር aparece duas vezes, andava e anda. በእንተ ፡ ምንት, por que, não tem ወ. በእንተ ፡ ዝኩ ፡ ወልደ ፡ ሰብእ: a respeito daquele Filho do Homem. O título aparece aqui pela primeira vez no livro, e o ge'ez o escreve de três modos nas Parábolas: ወልደ ፡ ሰብእ (46:2, 46:3, 46:4, 48:2, 60:10, 69:10), ወልደ ፡ ብእሲ (62:5, 69:29, 71:14) e ወልደ ፡ እጓለ ፡ እመሕያው (62:7 e outros). ሰብእ é gente, ser humano, coletivo, e no resto do livro fica humanos; o título fica Filho do Homem, com maiúsculas, como o Escolhido (decisão F95). 46:3, ዘሎቱ ፡ ኮነ ፡ ጽድቅ: que tem justiça, literalmente para quem foi a justiça. ወጽድቅ ፡ ምስሌሁ ፡ ኃደረ: e a justiça com ele habitou; A tem o imperfeito የኀድር. ወዘክፍሉ ፡ ኵሎ ፡ ሞአ: e cuja porção venceu tudo; o ዘ com o sufixo de ክፍሉ faz a oração relativa (moʾa, vencer, prevalecer, p.374/PDF426); CD não têm ክፍሉ, E não tem ኵሎ. በርትዕ: em retidão (rətʿ, p.476/PDF528). 46:4, ያነሥኦሙ ፡ ለነገሥት ፡ ወለኀያላን ፡ እምስካባቲሆሙ: os levantará, os reis e os poderosos, dos leitos deles (ḫayyāl, poderoso, p.269/PDF321; maskab, leito, p.496/PDF548); Knibb, will rouse. ወይፈትሕ ፡ ልጓማተ ፡ ጽኑዓን: e soltará as rédeas dos fortes (fatḥa, abrir, soltar, p.170/PDF222; ləgʷām, rédea, freio, p.307/PDF359; ṣanʿa, ser forte, p.559/PDF611). ወያደቅቅ ፡ አስናነ ፡ ኃጥኣን: e esmigalhará os dentes dos pecadores (ʾadqaqa, moer, esmigalhar, p.140/PDF192; sənn, dente, p.504/PDF556). Variantes (Aparato de Dillmann, Annotationes, p. 12 impressa / PDF 128, linhas 29 a 32 do corpo, e p. 13 impressa / PDF 129, linhas 1 a 3 do corpo): 46:1, c, E ወገጹ por ገጹ; d, A sem ቅዱሳን; 46:2, a, A sem ወተስእልክዎ ፡ ለ፩እመላእክት; E põe ቅዱሳን depois de እመላእክት; b, A ኵሎ por ወኵሎ; A አርአየኒ sem ዘ; 46:3, a, E አውሥአኒ sem ወ; bc, E ጽድቅ por ወጽድቅ; c, A የኀድር; A ኅቡዐ por ዘኅቡዕ (assim o aparato cita o texto, que traz ዘኅቡእ); e, CD sem ክፍሉ; E sem ኵሎ; f, A ዘለዓለም; 46:4, a, E acrescenta ውእቱ depois de ወዝንቱ; D ዘያነሥኦሙ.
 
 <a id="e46-n02"></a>
 
@@ -88,7 +88,7 @@ E serão expulsos das casas da congregação dele e dos fiéis, que [estão] sus
 ## Termos enviados ao glossário
 
 - ርእሰ ፡ መዋዕል: cabeça de dias, título, 46:1; proposta.
-- ወልደ ፡ ሰብእ: título, 46:2; forma pendente da F95.
+- ወልደ ፡ ሰብእ: título, 46:2; Filho do Homem (F95).
 - ፀምር: lã (ṣamr, Leslau p.150/PDF202), 46:1.
 - ጸጋ: graça (ṣaggā, p.551/PDF603), 46:1.
 - ሞአ: vencer (moʾa, p.374/PDF426), 46:3.

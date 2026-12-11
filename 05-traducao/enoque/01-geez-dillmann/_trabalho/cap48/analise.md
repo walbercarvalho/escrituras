@@ -18,7 +18,7 @@ Texto de trabalho: _trabalho/fonte/henoch-048.txt, 10 versículos. Conferido pal
 | Palavra | Forma | Função | Consulta |
 |---|---|---|---|
 | ወበይእቲ ፡ ሰዓት ፡ ተጸውዐ | E naquela hora foi chamado | passivo | ṣawwəʿa, p.566/PDF618 |
-| ዝኩ ፡ ወልደ ፡ ሰብእ | aquele filho + ser humano | título; forma portuguesa pendente da pergunta F95 |  |
+| ዝኩ ፡ ወልደ ፡ ሰብእ | aquele Filho do Homem | título; Filho do Homem pela F95; ሰብእ é humanos no resto do livro |  |
 | በኀበ ፡ እግዚአ ፡ መናፍስት | junto do Senhor dos espíritos |  |  |
 | ወስሙ ፡ መቅድመ ፡ ርእሰ ፡ መዋዕል | e o nome dele, diante da cabeça de dias | oração sem verbo |  |
 
@@ -104,7 +104,7 @@ Texto de trabalho: _trabalho/fonte/henoch-048.txt, 10 versículos. Conferido pal
 
 ## Revisão contra a fonte
 
-Percorrido palavra por palavra: cada linha da tabela cobre as palavras do versículo em ordem, e um script conferiu que a sequência de letras das linhas é a do versículo, sem falta nem sobra. Conferidos no português cada ወ, as preposições repetidas, os sufixos que antecipam o nome e a forma de cada verbo. O português foi escrito antes de abrir Knibb (primeiro-rascunho.json). Os verbetes citados do Leslau foram abertos em imagem nesta etapa. A forma portuguesa do título ወልደ ፡ ሰብእ (48:2) espera a decisão F95.
+Percorrido palavra por palavra: cada linha da tabela cobre as palavras do versículo em ordem, e um script conferiu que a sequência de letras das linhas é a do versículo, sem falta nem sobra. Conferidos no português cada ወ, as preposições repetidas, os sufixos que antecipam o nome e a forma de cada verbo. O português foi escrito antes de abrir Knibb (primeiro-rascunho.json). Os verbetes citados do Leslau foram abertos em imagem nesta etapa. O título ወልደ ፡ ሰብእ (48:2) fica Filho do Homem, pela decisão F95.
 
 ## Leitura independente
 

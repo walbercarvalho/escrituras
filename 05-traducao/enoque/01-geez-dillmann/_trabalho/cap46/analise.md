@@ -20,7 +20,7 @@ Texto de trabalho: _trabalho/fonte/henoch-046.txt, 8 versículos. Conferido pala
 | ወተስእልክዎ ፡ ለ፩እመላእክት | E perguntei-lhe, a um dos anjos, | A sem estas palavras; E acrescenta ቅዱሳን |  |
 | ዘየሐውር ፡ ምስሌየ | que ia comigo |  |  |
 | ወኵሎ ፡ ኅቡኣተ ፡ ዘአርአየኒ | e todas as coisas ocultas me mostrou | A ኵሎ; A አርአየኒ sem ዘ |  |
-| በእንተ ፡ ዝኩ ፡ ወልደ ፡ ሰብእ | a respeito daquele filho + ser humano | ወልደ ፡ ሰብእ: título; tradução pendente da pergunta F95 |  |
+| በእንተ ፡ ዝኩ ፡ ወልደ ፡ ሰብእ | a respeito daquele Filho do Homem | ወልደ ፡ ሰብእ: título; Filho do Homem pela F95; ሰብእ é humanos no resto do livro |  |
 | መኑ ፡ ውእቱ | quem é ele |  |  |
 | ወእምአይቴ ፡ ይከውን ፡ ውእቱ | e de onde é ele | imperfeito de ኮነ |  |
 | በእንተ ፡ ምንት ፡ ምስለ ፡ ርእሰ ፡ መዋዕል ፡ የሐውር | por que com a cabeça de dias anda |  |  |
@@ -30,7 +30,7 @@ Texto de trabalho: _trabalho/fonte/henoch-046.txt, 8 versículos. Conferido pala
 | Palavra | Forma | Função | Consulta |
 |---|---|---|---|
 | ወአውሥአኒ ፡ ወይቤለኒ | E respondeu-me e disse-me | E sem ወ |  |
-| ዝንቱ ፡ ውእቱ ፡ ወልደ ፡ ሰብእ | Este é o filho + ser humano | ወልደ ፡ ሰብእ: título; tradução pendente da pergunta F95 |  |
+| ዝንቱ ፡ ውእቱ ፡ ወልደ ፡ ሰብእ | Este é o Filho do Homem | ወልደ ፡ ሰብእ: título; Filho do Homem pela F95; ሰብእ é humanos no resto do livro |  |
 | ዘሎቱ ፡ ኮነ ፡ ጽድቅ | que tem justiça (a quem pertenceu a justiça) | ዘሎቱ ፡ ኮነ, lit. que para ele foi |  |
 | ወጽድቅ ፡ ምስሌሁ ፡ ኃደረ | e a justiça com ele habitou | perfeito; E ጽድቅ sem ወ; A የኀድር |  |
 | ወኵሎ ፡ መዛግብተ ፡ ዘኅቡእ ፡ ውእቱ ፡ ይከሥት | e todos os tesouros do que [é] oculto ele revelará | A ኅቡዕ |  |
@@ -42,7 +42,7 @@ Texto de trabalho: _trabalho/fonte/henoch-046.txt, 8 versículos. Conferido pala
 
 | Palavra | Forma | Função | Consulta |
 |---|---|---|---|
-| ወዝንቱ ፡ ወልደ ፡ ሰብእ ፡ ዘርኢከ | E este filho + ser humano que viste | ወልደ ፡ ሰብእ: título; tradução pendente da pergunta F95; E acrescenta ውእቱ |  |
+| ወዝንቱ ፡ ወልደ ፡ ሰብእ ፡ ዘርኢከ | E este Filho do Homem que viste | ወልደ ፡ ሰብእ: título; Filho do Homem pela F95; ሰብእ é humanos no resto do livro; E acrescenta ውእቱ |  |
 | ያነሥኦሙ ፡ ለነገሥት ፡ ወለኀያላን ፡ እምስካባቲሆሙ | os levantará, os reis e os poderosos, dos leitos deles | sufixo antecipa; D ዘያነሥኦሙ | ḫayyāl, forte, poderoso, p.269/PDF321 |
 | ወለጽኑዓን ፡ እመናብርቲሆሙ | e os fortes dos tronos deles |  | ṣanʿa, ser forte, p.559/PDF611 |
 | ወይፈትሕ ፡ ልጓማተ ፡ ጽኑዓን | e soltará as rédeas dos fortes |  | fatḥa, abrir, soltar, p.170/PDF222; ləgʷām, rédea, p.307/PDF359 |
@@ -92,7 +92,7 @@ Texto de trabalho: _trabalho/fonte/henoch-046.txt, 8 versículos. Conferido pala
 
 ## Revisão contra a fonte
 
-Percorrido palavra por palavra: cada linha da tabela cobre as palavras do versículo em ordem, e um script conferiu que a sequência de letras das linhas é a do versículo, sem falta nem sobra. Conferidos no português cada ወ, as preposições repetidas, os sufixos que antecipam o nome e a forma de cada verbo. A forma portuguesa do título ወልደ ፡ ሰብእ (46:2, 46:3, 46:4) espera a decisão F95. Os verbetes citados do Leslau foram abertos em imagem nesta etapa.
+Percorrido palavra por palavra: cada linha da tabela cobre as palavras do versículo em ordem, e um script conferiu que a sequência de letras das linhas é a do versículo, sem falta nem sobra. Conferidos no português cada ወ, as preposições repetidas, os sufixos que antecipam o nome e a forma de cada verbo. O título ወልደ ፡ ሰብእ (46:2, 46:3, 46:4) fica Filho do Homem, pela decisão F95. Os verbetes citados do Leslau foram abertos em imagem nesta etapa.
 
 ## Leitura independente
 
