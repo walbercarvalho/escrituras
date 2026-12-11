@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 45,
+  "versiculo": 2,
+  "forma_recebida": "ይትዐቀብ",
+  "forma_trabalho": "ይትዐቀቡ",
+  "contexto": "እለ ፡ ከመዝ ፡ ይትዐቀቡ ፡ ለዕለተ ፡ ሥራኅ ፡ ወምንዳቤ",
+  "fonte": "Dillmann 1851, PDF 30, linha 30 do corpo; p. 24 impressa",
+  "passos_F37": [
+   "imagem ampliada a 8x: a última letra tem o traço da segunda ordem à direita, como ቡ; o ብ de ለየብስ (45:5) tem a marca à esquerda",
+   "aparato p. 12 impressa / PDF 128, linhas 23 e 24 do corpo: sem lema para a palavra",
+   "dicionário: ʿaqaba, guardar, e ʿuqābe, guarda, Leslau p.66/PDF118; depois de እለ, plural, o verbo vai no plural (ይትዐቀቡ), e o singular da transcrição não concorda",
+   "registro: troca X57 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "vogal final omitida na transcrição digital",
+  "efeito_no_sentido": "o plural concorda com os pecadores; sentido igual",
+  "data": "11/12/2026"
+ }
+]

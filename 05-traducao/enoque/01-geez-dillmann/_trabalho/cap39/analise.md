@@ -1,6 +1,6 @@
 # 1 Enoque em ge'ez, capítulo 39: análise antes da tradução
 
-Texto de trabalho: _trabalho/fonte/henoch-039.txt, 14 versículos. Conferido palavra por palavra na imagem de Dillmann 1851, p. 21 impressa / PDF 27, linhas 6 a 33 do corpo, e p. 22 impressa / PDF 28, linhas 1 a 10 do corpo, a 3x; trechos duvidosos a 12x e 14x. Diferenças com o impresso: a transcrição põe ፡ depois de ፩ em 39:1, e o impresso traz ወ ፩ ይከውን sem separador (troca X53); em 39:11 a transcrição tem አቦ, e o impresso traz አልቦ (troca X50). O título ክፍል ፡ ፴፬ não entra no texto. Aparato: Annotationes, p. 11 impressa / PDF 127.
+Texto de trabalho: _trabalho/fonte/henoch-039.txt, 14 versículos. Conferido palavra por palavra na imagem de Dillmann 1851, p. 21 impressa / PDF 27, linhas 6 a 33 do corpo, e p. 22 impressa / PDF 28, linhas 1 a 10 do corpo, a 3x; trechos duvidosos a 12x e 14x. Diferenças com o impresso: a transcrição põe ፡ depois de ፩ em 39:1, e o impresso traz ወ ፩ ይከውን sem separador (troca X53); em 39:11 a transcrição tem አቦ, e o impresso traz አልቦ (troca X50). O título ክፍል ፡ ፴፱ não entra no texto. Aparato: Annotationes, p. 11 impressa / PDF 127.
 
 ## 39:1
 

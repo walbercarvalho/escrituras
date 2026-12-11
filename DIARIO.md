@@ -1178,3 +1178,14 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Nome novo pela regra única: Fanuel (ፋኑኤል). Yared, Malalel, Qaynan, Henos, Set e Adam seguem Jubileus 4. Pergunta F95 (o título ወልደ ፡ ሰብእ) enviada à sessão que coordena; o capítulo 46 espera a resposta.
 - Leitor do livro (F45): nomes/enoque-geez.tsv com os sete nomes; gerados enoque-leitura-fluida.html, enoque-leitura.html e a estante.
 - Arquivos: enoque-37.md a enoque-41.md; _trabalho/cap37 a cap41; scripts/trocas.py; fonte/henoch-037, 038, 039 e 041; verificacao.txt; GLOSSARIO.md; REVISAO-PENDENTE.md; PROGRESSO.md; leitores HTML.
+
+## 11/12/2026: 1 Enoque em ge'ez, capítulos 42 a 46 (etapa 8, lote 2)
+
+- Fonte: _trabalho/fonte/henoch-042.txt a henoch-046.txt, 22 versículos, conferidos palavra por palavra na imagem de Dillmann 1851, p. 23-25 / PDF 29-31, a 3x, com as letras duvidosas ampliadas de 6x a 8x. Aparato p. 12-13 / PDF 128-129: todas as variantes entraram nas notas.
+- Trocas F37: X57 (45) na conferência e X60 (43:4, የኅድሩ na transcrição, የኀድሩ no impresso, achada pelo leitor e conferida a 7x), com cap43 e cap45/retificacoes-transcricao.json.
+- Análise em capNN/analise.md, com a cobertura das palavras conferida por script; verbetes de Leslau abertos em imagem antes de citar. O número do título ክፍል nas análises de 37 a 49 estava errado (capítulo menos cinco) e foi corrigido.
+- Primeiro português antes do apoio (primeiro-rascunho.json). No 46 o texto de Knibb apareceu na tela antes do rascunho estar gravado; o arquivo registra isso.
+- Leitor independente (Fable 5.2, em dois agentes, 42-44 e 45-46): 22 propostas, conferidas uma a uma (leitor-decisoes.json), todas aceitas, duas em parte. Mudanças principais: 43:2 como são pesados; 44:1 deixar [o que está] com eles [?]; 45, lemas do aparato relidos; 46:2 a ordem das relativas e de onde é ele; 46:3 e cuja porção venceu tudo.
+- Dúvidas [?]: 2 (43:4 ምስለ ፡ ዘዚአሆሙ; 44:1 ኀዲገ ፡ ምስሌሆሙ), em REVISAO-PENDENTE (geez-43-4, geez-44-1).
+- Pendente: a forma portuguesa de ወልደ ፡ ሰብእ (F95), sem resposta até aqui; 46:2, 46:3 e 46:4 levam o marcador {F95}.
+- Arquivos: enoque-42.md a enoque-46.md; _trabalho/cap42 a cap46; scripts/trocas.py; fonte/henoch-043 e 045; GLOSSARIO.md; REVISAO-PENDENTE.md; PROGRESSO.md.

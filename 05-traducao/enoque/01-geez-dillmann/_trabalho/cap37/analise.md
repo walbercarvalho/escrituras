@@ -1,6 +1,6 @@
 # 1 Enoque em ge'ez, capítulo 37: análise antes da tradução
 
-Texto de trabalho: _trabalho/fonte/henoch-037.txt, 5 versículos. Conferido palavra por palavra na imagem de Dillmann 1851, p. 20 impressa / PDF 26, linhas 8 a 18 do corpo, a 3x; ይኄይስ ampliado a 12x e 18x. Diferença com o impresso: a transcrição tem ይኀይስ em 37:3; o impresso traz o ኄ de quinta ordem (troca X48, cap37/retificacoes-transcricao.json). Ficam as formas recebidas የኀድሩ (37:2) e የኅድሩ (37:5): ነ e ኀ não se distinguem no tipo, e a ordem vocálica bate com a transcrição. O título de seção ክፍል ፡ ፴፪ do impresso não entra no texto de trabalho. Aparato: Annotationes, p. 10 impressa / PDF 126, últimas linhas (Sectio VI).
+Texto de trabalho: _trabalho/fonte/henoch-037.txt, 5 versículos. Conferido palavra por palavra na imagem de Dillmann 1851, p. 20 impressa / PDF 26, linhas 8 a 18 do corpo, a 3x; ይኄይስ ampliado a 12x e 18x. Diferença com o impresso: a transcrição tem ይኀይስ em 37:3; o impresso traz o ኄ de quinta ordem (troca X48, cap37/retificacoes-transcricao.json). Ficam as formas recebidas የኀድሩ (37:2) e የኅድሩ (37:5): ነ e ኀ não se distinguem no tipo, e a ordem vocálica bate com a transcrição. O título de seção ክፍል ፡ ፴፯ do impresso não entra no texto de trabalho. Aparato: Annotationes, p. 10 impressa / PDF 126, últimas linhas (Sectio VI).
 
 ## 37:1
 

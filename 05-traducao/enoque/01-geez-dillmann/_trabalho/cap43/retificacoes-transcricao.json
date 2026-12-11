@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 43,
+  "versiculo": 4,
+  "forma_recebida": "የኅድሩ",
+  "forma_trabalho": "የኀድሩ",
+  "contexto": "ለጻድቃን ፡ እለ ፡ የኀድሩ ፡ ዲበ ፡ የብስ",
+  "fonte": "Dillmann 1851, PDF 30, linha 20 do corpo; p. 24 impressa",
+  "passos_F37": [
+   "imagem ampliada a 7x: a letra é ኀ de primeira ordem, sem o gancho à esquerda que tem o ኅ de ዘኅቡእ, duas linhas acima na mesma página",
+   "aparato p. 12 impressa / PDF 128, linhas 19 e 20 do corpo: sem lema para a palavra",
+   "dicionário: ኀደረ, habitar; o imperfeito የኀድሩ é a forma de 40:6, 40:7 e 41:4",
+   "registro: troca X60 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "ordem vocálica trocada na transcrição digital; achada pelo leitor independente e conferida",
+  "efeito_no_sentido": "nenhum; a forma do impresso é a regular",
+  "data": "11/12/2026"
+ }
+]

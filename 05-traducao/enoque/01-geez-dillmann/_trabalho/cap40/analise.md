@@ -1,6 +1,6 @@
 # 1 Enoque em ge'ez, capítulo 40: análise antes da tradução
 
-Texto de trabalho: _trabalho/fonte/henoch-040.txt, 10 versículos. Conferido palavra por palavra na imagem de Dillmann 1851, p. 22 impressa / PDF 28, a 3x, sem diferença com o impresso. Os numerais vêm colados ao nome seguinte, como no impresso (፬ክነፊሁ, ፬ገጸ, ፬መላእክቲሁ, ፬ቃለ). O título ክፍል ፡ ፴፭ não entra no texto. Aparato: Annotationes, p. 11 impressa / PDF 127, linhas 19 a 31 do corpo, a 3x e 16x.
+Texto de trabalho: _trabalho/fonte/henoch-040.txt, 10 versículos. Conferido palavra por palavra na imagem de Dillmann 1851, p. 22 impressa / PDF 28, a 3x, sem diferença com o impresso. Os numerais vêm colados ao nome seguinte, como no impresso (፬ክነፊሁ, ፬ገጸ, ፬መላእክቲሁ, ፬ቃለ). O título ክፍል ፡ ፵ não entra no texto. Aparato: Annotationes, p. 11 impressa / PDF 127, linhas 19 a 31 do corpo, a 3x e 16x.
 
 ## 40:1
 

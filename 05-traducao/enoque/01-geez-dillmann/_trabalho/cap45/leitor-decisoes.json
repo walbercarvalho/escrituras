@@ -1,0 +1,36 @@
+{
+ "data": "11/12/2026",
+ "arquivo": "leitor-independente.md",
+ "decisoes": [
+  {
+   "n": 1,
+   "decisao": "aceita",
+   "conferencia": "aparato PDF 128, linhas 25 e 26 do corpo, relido a 4x: ለኅሩያነ, com ነ final, nas duas variantes"
+  },
+  {
+   "n": 2,
+   "decisao": "aceita",
+   "conferencia": "impresso e fonte trazem ኢይከይዱ sem ወ; nota corrigida"
+  },
+  {
+   "n": 3,
+   "decisao": "aceita em parte",
+   "conferencia": "ምዕራፎሙ é singular; o plural português fica, porque o sufixo de አልቦሙ é plural, e a nota agora diz isso"
+  },
+  {
+   "n": 4,
+   "decisao": "aceita",
+   "conferencia": "በማእከሎሙ passa a no meio deles em 45:3, como em 45:4"
+  },
+  {
+   "n": 5,
+   "decisao": "aceita",
+   "conferencia": "a linha b do aparato é a de አነብሮሙ ፡ ውስቴታ; nota diz o primeiro ውስቴታ"
+  },
+  {
+   "n": 6,
+   "decisao": "aceita",
+   "conferencia": "título ክፍል ፡ ፵፭ corrigido na análise"
+  }
+ ]
+}

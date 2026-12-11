@@ -1,6 +1,6 @@
 # 1 Enoque em ge'ez, capítulo 38: análise antes da tradução
 
-Texto de trabalho: _trabalho/fonte/henoch-038.txt, 6 versículos. Conferido palavra por palavra na imagem de Dillmann 1851, p. 20 impressa / PDF 26, linhas 19 a 31 do corpo, e p. 21 impressa / PDF 27, linhas 1 a 5 do corpo, a 3x; በኃጢአቶሙ ampliado a 12x. Diferença com o impresso: a transcrição tem በኀጢአቶሙ em 38:1; o impresso traz ኃ de quarta ordem, com a perna de ኃጥኣን da mesma linha (troca X49). Fica a forma recebida እምኀየሶሙ (38:2), de primeira ordem, como no lema do aparato. O título ክፍል ፡ ፴፫ não entra no texto. Aparato: Annotationes, p. 11 impressa / PDF 127, início (Sectio VII).
+Texto de trabalho: _trabalho/fonte/henoch-038.txt, 6 versículos. Conferido palavra por palavra na imagem de Dillmann 1851, p. 20 impressa / PDF 26, linhas 19 a 31 do corpo, e p. 21 impressa / PDF 27, linhas 1 a 5 do corpo, a 3x; በኃጢአቶሙ ampliado a 12x. Diferença com o impresso: a transcrição tem በኀጢአቶሙ em 38:1; o impresso traz ኃ de quarta ordem, com a perna de ኃጥኣን da mesma linha (troca X49). Fica a forma recebida እምኀየሶሙ (38:2), de primeira ordem, como no lema do aparato. O título ክፍል ፡ ፴፰ não entra no texto. Aparato: Annotationes, p. 11 impressa / PDF 127, início (Sectio VII).
 
 ## 38:1
 
