@@ -1139,3 +1139,17 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Leitor do livro (F45): nomes/enoque-geez.tsv com Qayal; gerados enoque-leitura-fluida.html, enoque-leitura.html e a estante (26 capítulos, 214 unidades).
 - Arquivos: enoque-22.md a enoque-26.md; _trabalho/cap22 a cap26; scripts/trocas.py; fonte/henoch-022, 024 e 026; verificacao.txt; GLOSSARIO.md; REVISAO-PENDENTE.md; PROGRESSO.md; leitores HTML.
 - Pendências: as onze dúvidas; aprovação de Walber dos nomes e termos propostos. Próxima: lote 6, capítulos 27 a 31.
+
+## 11/12/2026: 1 Enoque em ge'ez, capítulos 27 a 31 (etapa 7, lote 6)
+
+- Fonte: _trabalho/fonte/henoch-027.txt a henoch-031.txt, 15 versículos, conferidos palavra por palavra na imagem de Dillmann 1851, p. 17-18 / PDF 23-24; ampliados ዐረብ (28:2), ዘሰኪኖን (30:2), ኔቄጥሮ (31:1) e ይኔይስ (31:3, a 9x). Aparato p. 9-10 / PDF 125-126 (o do cap. 31 está nas linhas 1 a 5 da p. 10): todas as variantes entraram nas notas.
+- Troca F37: X45 (30:1, ። no fim do versículo, onde a transcrição tinha ፡), com cap30/retificacoes-transcricao.json. verificar.py: 1060 versículos, 131 trocas, 0 erros.
+- Análise em capNN/analise.md, com cerca de quarenta verbetes de Leslau abertos em imagem, entre eles os nomes de plantas e perfumes: incenso, mirra, lentisco, canela, néctar, estoraque, gálbano, aloés, amêndoa (p.10, 62, 282, 290, 291, 401, 434, 495, 496, 514). Busca na camada de texto do Leslau para achar as páginas; cada verbete citado foi aberto em imagem. መድበራ não tem verbete (p.121-122/PDF173-174).
+- Primeiro português antes do apoio (primeiro-rascunho.json). Depois de Knibb mudaram 27:3 (saiu o [?] de misericordiosos), 29:2 (sairam os [?] de árvores do julgamento e vasos: qʷasqʷas, vaso, p.446/PDF498; ፈድፋደ ficou sobretudo, como em 25:2) e 30:1, 30:3 e 31:2 (acima virou sobre, como ላዕለ e ዲበ no resto do livro).
+- Leitor independente (Fable 5.2): 11 propostas em capNN/leitor-independente.md, conferidas uma a uma (leitor-decisoes.json): 7 aceitas, 3 em parte, 1 rejeitada (በከመ continua conforme ou como segundo o contexto). Mudaram o texto: 28:2 E, porém (F51); 27:1 entre eles; 29:1 daquele monte; 30:1 sobre estas; 30:3 os que [estão]. Mudaram as notas: DE ዘስሒን (29:2), AB ወከልበኔባ e os lemas com ጽ (31:1). Em 28:2 o sobre ele ficou, pelo Leslau, ba-lāʿlu upon it, at its top (p.304/PDF356).
+- Dúvidas [?]: nenhuma neste lote. A forma estranha ዕፀወ ፡ ኵነኔ, árvores do julgamento, num lugar de perfumes, ficou literal com nota.
+- Nomes novos pela regra única: Urael (ኡራኤል, Uriel no leitor; o mesmo anjo é Urel, ኡርኤል, em 19:1 e 20:2) e Madbara (መድበራ, deserto no leitor), propostos no glossário.
+- Numeração: o cap. 28 tem 2 versículos pela margem de Dillmann; o aparato e Knibb abrem um 28:3 em ያስተርኢ. Nota no capítulo.
+- Leitor do livro (F45): nomes/enoque-geez.tsv com Urael e Madbara; gerados enoque-leitura-fluida.html, enoque-leitura.html e a estante (31 capítulos, 229 unidades).
+- Arquivos: enoque-27.md a enoque-31.md; _trabalho/cap27 a cap31; cap30/retificacoes-transcricao.json; scripts/trocas.py; fonte/henoch-030; verificacao.txt; GLOSSARIO.md; PROGRESSO.md; leitores HTML.
+- Pendências: aprovação de Walber dos nomes Urael e Madbara e dos termos propostos. Próxima: lote 7, capítulos 32 a 36.

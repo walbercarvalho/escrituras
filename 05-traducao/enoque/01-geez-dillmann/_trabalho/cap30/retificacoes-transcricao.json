@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 30,
+  "versiculo": 1,
+  "forma_recebida": "ዘኢይትዌዳዕ ፡",
+  "forma_trabalho": "ዘኢይትዌዳዕ ።",
+  "contexto": "ቈላተ ፡ ማይ ፡ ከመ ፡ ዘኢይትዌዳዕ ።",
+  "fonte": "Dillmann 1851, PDF 24, linha 7 do corpo; p. 18 impressa",
+  "passos_F37": [
+   "imagem ampliada a 7x: depois de ዘኢይትዌዳዕ vem ። e em seguida ወርኢኩ, começo de 30:2",
+   "aparato p. 9 impressa / PDF 125: nenhum lema para este sinal",
+   "dicionário: não se aplica; é o sinal de fim de frase",
+   "registro: troca X45 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "pontuação da transcrição digital diferente do impresso",
+  "efeito_no_sentido": "nenhum; fecha o versículo 1",
+  "data": "11/12/2026"
+ }
+]

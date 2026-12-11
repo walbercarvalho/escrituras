@@ -1695,3 +1695,20 @@ Nomes reutilizados sem nova grafia: Rufael (22:3, 22:6), Abel (22:7), Raguel (23
 Escolhas contextuais dos capítulos 22 a 26: ምዕራብ, ocidente (maʿrāb, p.69/PDF121), ao lado de ዓረብ; ኰኵሕ, rocha (p.280/PDF332); ልሙጽ, liso (p.316/PDF368); ዕድሜ, prazo (ʿədme, p.56/PDF108); ሕጕለት, destruição (p.215/PDF267); አባስያን, transgressores (p.5/PDF57); ሩጸት, corrida (raiz rwṣ, p.475/PDF527); ዕረፍት, repouso (p.69/PDF121); ስቡሕ, glorioso (p.483/PDF535); ቈላ, vale (índice p.755/PDF807); ጠዋይ, tortuoso (p.600/PDF652); መዐዛ, fragrância (p.328/PDF380); ቈጽል, folhagem (p.450/PDF502); ጽጌ, flor (p.551/PDF603); አስካል, cacho, e በቀልት, palmeira (p.42/PDF94, p.101/PDF153); አዳም, agradável (p.7/PDF59), com nota sobre Adão; ሞገስ, graça (p.333/PDF385); ገሠሠ, tocar (p.204/PDF256); ትሑት, humilde (p.572/PDF624); ዐፅም, osso (p.58/PDF110); ኀዘን, tristeza (p.253/PDF305); ጥሉል, úmido (raiz ṭll, p.592/PDF644); ዕፅቅ, ramo, plural አዕፁቅ (p.75/PDF127); ውኅዘት, corrente (p.610/PDF662); አንከረ, maravilhar-se (p.397/PDF449).
 
 Variações registradas: ክቡር, precioso para montes e pedras (24:2, como em 18:6) e honrado para anjos (24:6, como em 14:21). Direções: መስዕ, norte (25:5); አዜብ, sul (18:6); ሰሜን, sul [?] em 24:2 e 26:2, porque o Leslau dá south, north (samen, p.503/PDF555) e o desenho dos montes repete 18:6; a palavra portuguesa fica marcada até a revisão (REVISAO-PENDENTE geez-24-2). አትሮንስ, trono [?] (24:3), ao lado de መንበር, trono (18:8, 25:3).
+
+## 1 Enoque em ge'ez, capítulos 27 a 31: propostas, 11/12/2026
+
+Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas. Nomes pela regra única. Formas em uso no rascunho; aprovação de Walber pendente.
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ኡራኤል | ʾurāʾel | Urael | anjo (Uriel no leitor) | 27:2 | sem verbete (nome) | Forma deste versículo no impresso; em 19:1 e 20:2 o mesmo anjo é ኡርኤል, Urel, e o manuscrito E traz ኡርኤል aqui. Knibb Raphael, de outro texto. As duas formas ficam como impressas. |
+| መድበራ | madbarā | Madbara | deserto; nome do monte | 28:1 | sem verbete; as páginas de dbr (p.121-122/PDF173-174) não o trazem | Palavra semítica para deserto (hebraico midbar, aramaico madbar), tratada como nome, ደብረ ፡ መድበራ, monte de Madbara; Knibb the mountain of the wilderness. Se Walber preferir, pode virar deserto no texto. |
+
+Nomes reutilizados sem nova grafia: Egziabher (27:2).
+
+Escolhas contextuais dos capítulos 27 a 31: ዕፁብ, duro (ʿəṣub, p.74/PDF126); ደለወ, convir (dalawa II, p.132/PDF184); ምኵናን, lugar do julgamento (p.287/PDF339); ደኃሪ, último (p.129/PDF181); መሀርያን, misericordiosos (maḥāri, p.336/PDF388; a grafia com ሀ seria mestres, mahāri, p.334/PDF386, que a frase não admite); ምሕረት, misericórdia (p.336/PDF388); ከፈለ, repartir (p.276/PDF328); ዘከረ, mencionar (p.636/PDF688); ምሉእ, cheio (p.342/PDF394); ባሕቲቱ, só, e ባሕቱ, porém (p.92/PDF144); ፈልፈለ, jorrar (p.158/PDF210); አስራብ, torrentes (p.511/PDF563); ዐርገ, subir (p.70/PDF122); ጠል, orvalho (p.591/PDF643); ቈስቈስ, vaso (qʷasqʷas, p.446/PDF498); ርኁቅ, longe (p.467/PDF519); ተወድአ, esgotar-se (p.604/PDF656); ክንፍ, borda (asa, borda de veste ou de terra, p.287/PDF339); ኄሰ, ser melhor, grafado ይኔይስ (p.270/PDF322).
+
+Plantas e perfumes, traduzidos pelo nome português e com o original no glossário: ስኂን, incenso (p.495/PDF547); ከርቤ, mirra (p.290/PDF342); ሰኪኖን, lentisco (sakinon, do grego skhinos, p.496/PDF548); ቀናንሞስ, canela (p.434/PDF486); ኔቄጥሮ, néctar (neqetro, p.401/PDF453); ሳሪራ, estoraque (sārirā I, p.514/PDF566); ከልበኔን, gálbano (p.282/PDF334); ዓልዋ, aloés (p.62/PDF114); ከርካዕ, amêndoa (p.291/PDF343); አፈው, perfume (ʾafaw II, p.10/PDF62).
+
+Variações registradas: ማእከሎሙ, entre eles, como em 26:3 e 26:4. በከመ fica conforme (medida, 27:4) ou como (modo, 27:5), segundo o contexto, como nos capítulos 5, 14 e 25. ውእቱ demonstrativo, aquele (29:1, 31:2, 31:3).
