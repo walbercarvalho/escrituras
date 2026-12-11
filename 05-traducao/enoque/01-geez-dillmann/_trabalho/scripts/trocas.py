@@ -86,7 +86,15 @@ EXTRA = [(40, "ርኢኢኩ", "ርኢኩ", "X01",
          (21, "ኅብረ", "ኅቡረ", "X39",
           "21:3: HaCohen tem ኅብረ; a impressão (PDF 19) traz ኅቡረ, partida na quebra de linha (etapa 7, cap21/retificacoes-transcricao.json)"),
          (21, "ወግፉም", "ወግሩም", "X40",
-          "21:2: HaCohen tem ወግፉም; a impressão (PDF 19) traz ወግሩም (etapa 7, cap21/retificacoes-transcricao.json)")]
+          "21:2: HaCohen tem ወግፉም; a impressão (PDF 19) traz ወግሩም (etapa 7, cap21/retificacoes-transcricao.json)"),
+         (22, "ጊ ፡ ዜ", "ጊዜ", "X41",
+          "22:3: HaCohen separa a palavra com ፡; a impressão (PDF 20) traz ጊዜ sem separador (etapa 7, cap22/retificacoes-transcricao.json)"),
+         (24, "ወስብሕ", "ወስቡሕ", "X42",
+          "24:2: HaCohen tem ወስብሕ; a impressão (PDF 21) traz ወስቡሕ, com o ቡ de ክቡር da mesma linha (etapa 7, cap24/retificacoes-transcricao.json)"),
+         (26, "አዕፅቅ", "አዕፁቅ", "X43",
+          "26:1: HaCohen tem አዕፅቅ; a impressão (PDF 23) traz አዕፁቅ, com o ፁ de ወዕፁ de 24:4 (etapa 7, cap26/retificacoes-transcricao.json)"),
+         (26, "ማይ ፡ መንገለ ፡ ደብር ፡", "ማይ ፡ መንገለ ፡ ደብር ።", "X44",
+          "26:3: HaCohen tem ፡ no fim do versículo; a impressão (PDF 23) traz ። (etapa 7, cap26/retificacoes-transcricao.json)")]
 
 def trocas(cap, t):
     """Lista de (ini, fim, forma_trabalho, id) no texto t de HaCohen do capítulo, em ordem."""

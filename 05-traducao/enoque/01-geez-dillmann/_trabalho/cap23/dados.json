@@ -1,0 +1,45 @@
+{
+ "livro": "1 Enoque",
+ "capitulo": 23,
+ "data": "11/12/2026",
+ "estado": "rascunho conferido; dúvidas [?] pendentes (F28)",
+ "versiculos": {
+  "1": {
+   "pt": "E dali fui a outro lugar, para o lado do ocidente, até as extremidades da terra.",
+   "notas": [
+    "E23-N01"
+   ]
+  },
+  "2": {
+   "pt": "E vi um fogo que arde e corre, sem repousar e sem cessar da sua corrida, dia e noite, mas assim mesmo [?].",
+   "notas": [
+    "E23-N01"
+   ]
+  },
+  "3": {
+   "pt": "E perguntei, dizendo: Isto, que é, o que não tem repouso?",
+   "notas": [
+    "E23-N01"
+   ]
+  },
+  "4": {
+   "pt": "Naquele tempo respondeu-me Raguel, um dos anjos santos, que estava comigo, e disse-me: Isto que viste, a corrida que [é] para o lado do ocidente, [é] o fogo que arde; ele [é] todos os luzeiros do céu [?].",
+   "notas": [
+    "E23-N01"
+   ]
+  }
+ },
+ "notas": [
+  {
+   "id": "E23-N01",
+   "titulo": "23:1-4, o fogo que corre no ocidente",
+   "texto": "23:1: መንገለ ፡ ዓረብ: para o lado do ocidente (ʿarab, oeste, Leslau p.69/PDF121), como nos capítulos 17 a 21. እስከ ፡ አጽናፈ ፡ ምድር: até as extremidades da terra; extremidades, como em 19:3. 23:2: ዘይነድድ ፡ ወይረውፅ: que arde e corre, no presente, como ይነድድ nos capítulos anteriores. እንዘ ፡ ኢያዐርፍ ፡ ወኢይነትግ: sem repousar e sem cessar (ʾaʿrafa, repousar, p.69/PDF121; nataga, cessar, parar, diminuir, p.407/PDF459). እምሩጸቱ: da sua corrida; o impresso tem ሩ, com a curva do ሩ de ሩፋኤል, conferido a 16x. ሩጸት: no Leslau, roṣa remete à raiz rwṣ (p.475/PDF527) e o índice inglês dá run: roṣa (p.733/PDF785); o verbete principal não foi localizado nas páginas abertas, e o sentido sai do verbo ይረውፅ, corre, do mesmo versículo. መዓልተ ፡ ወሌሊተ: dia e noite, acusativo de tempo. አላ ፡ ከማሁመ: mas assim mesmo [?]; ከማሁ é como ele, e -መ dá realce: o fogo continua igual a si; Knibb, but continued in exactly the same way. 23:3: ዝንቱ ፡ ምንት ፡ ውእቱ ፡ ዘአልቦ ፡ ዕረፍት: isto, que é, o que não tem repouso (ʿəraft, repouso, p.69/PDF121). 23:4: ራጉኤል: Raguel (20:4). መላእክት ፡ ቅዱሳን: anjos santos, na ordem do texto. ዝንቱ ፡ ዘርኢከ ፡ ሩጸተ ፡ ዘመንገለ ፡ ዐረብ: isto que viste, a corrida que [é] para o lado do ocidente; ዝንቱ é o sujeito, ሩጸተ está no acusativo, objeto de ርኢከ, e o ዘ de ዘመንገለ abre outra relativa. እሳት ፡ ዘይነድድ: o fogo que arde. ውእቱ ፡ ኵሉ ፡ ብርሃናተ ፡ ሰማይ: ele [é] todos os luzeiros do céu [?]; ኵሉ está no nominativo (ሉ, conferido a 7x pelo leitor independente) e ብርሃናተ ፡ ሰማይ é construto, luzeiros do céu (ብርሃናት, luzeiros, como em 2:1); a frase não tem verbo, e a ligação entre ውእቱ, o fogo, e todos os luzeiros não fecha. Knibb lê is the fire of all the Lights of Heaven, isto é, o fogo que alimenta ou persegue os luzeiros; outra leitura é que o fogo acompanha todos os luzeiros. Variantes (Aparato de Dillmann, Annotationes, p. 9 impressa / PDF 125, linhas 1 e 2 do corpo): 23:1, a, E ርኢኩ, vi, por ሖርኩ, fui; 23:2, b, A ወኢያንትግ, causativo (ʾantaga, tirar, diminuir, p.407/PDF459); 23:3, b, A ዘአልቦቱ, que não há nele; 23:4, b, CD ቅዱሳን ፡ መላእክት, santos anjos, na ordem inversa."
+  }
+ ],
+ "termos_glossario": [
+  "ነተገ: cessar, 23:2 (nataga, Leslau p.407/PDF459).",
+  "ሩጸት: corrida, 23:2 e 23:4 (raiz rwṣ, Leslau p.475/PDF527; índice p.733/PDF785).",
+  "ዕረፍት: repouso, 23:3 (ʿəraft, Leslau p.69/PDF121)."
+ ],
+ "primeiro_rascunho_diferencas": {}
+}

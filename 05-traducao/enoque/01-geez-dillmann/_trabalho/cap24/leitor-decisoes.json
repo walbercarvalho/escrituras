@@ -1,0 +1,46 @@
+{
+ "data": "11/12/2026",
+ "arquivo": "leitor-independente.md",
+ "decisoes": [
+  {
+   "n": 1,
+   "decisao": "aceita",
+   "conferencia": "ወፍሬሆኒ com ሆ conferido a 8x na verificação da fonte; linha na nota E24-N02"
+  },
+  {
+   "n": 2,
+   "decisao": "aceita em parte",
+   "conferencia": "aparato PDF 125, linha 6 do corpo, a 8x: a segunda e a quarta letras são iguais entre si, ነ ou ኒ; a nota registra a leitura ፄነወነ do leitor sem fixar a forma"
+  },
+  {
+   "n": 3,
+   "decisao": "aceita em parte",
+   "conferencia": "convenção registrada em analise.md de 24 e 25; transcrição mantida, sem troca, porque nenhuma palavra muda"
+  },
+  {
+   "n": 4,
+   "decisao": "aceita",
+   "conferencia": "መንገሌሁ: para o lado dele, como os outros መንገለ do lote"
+  },
+  {
+   "n": 5,
+   "decisao": "aceita",
+   "conferencia": "segundo ወኵሉ (ወኵሉ ፡ ክቡር): tudo ou cada um, na nota E24-N01"
+  },
+  {
+   "n": 6,
+   "decisao": "aceita em parte",
+   "conferencia": "e cada um sendo diverso um do outro: fica o verbo sendo diverso; a ordem um do outro vai para o fim pelo português"
+  },
+  {
+   "n": 7,
+   "decisao": "aceita",
+   "conferencia": "ከመ ፡ መንበረ ፡ አትሮንስ: como assento de trono [?]; nota e REVISAO-PENDENTE geez-24-3 ajustadas"
+  },
+  {
+   "n": 8,
+   "decisao": "aceita",
+   "conferencia": "linhas pela contagem do aplinha: capítulo em PDF 21, linhas 28 a 33; variantes de 24:1-2 nas linhas 3 a 5 do aparato"
+  }
+ ]
+}

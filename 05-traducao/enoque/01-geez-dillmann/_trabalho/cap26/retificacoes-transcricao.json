@@ -1,0 +1,38 @@
+[
+ {
+  "capitulo": 26,
+  "versiculo": 1,
+  "forma_recebida": "አዕፅቅ",
+  "forma_trabalho": "አዕፁቅ",
+  "contexto": "መካነ ፡ ቡሩከ ፡ ወጥሉለ ፡ ዘቦቱ ፡ አዕፁቅ",
+  "fonte": "Dillmann 1851, PDF 23, linha 2 do corpo; p. 17 impressa",
+  "passos_F37": [
+   "imagem ampliada a 8x: o terceiro sinal tem o gancho na base, como o ፁ de ወዕፁ em 24:4 (PDF 22)",
+   "aparato p. 9 impressa / PDF 125, linhas 14 a 18: nenhum lema para esta palavra",
+   "dicionário: Leslau p.75/PDF127, ʿəṣq I, plural ʾaʿṣuq: bough, branch, branches; a forma recebida አዕፅቅ não tem a vogal u do plural",
+   "registro: página e linha acima; troca X43"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "erro da transcrição digital; o impresso é claro",
+  "efeito_no_sentido": "nenhum no sentido; corrige a vogal",
+  "data": "11/12/2026"
+ },
+ {
+  "capitulo": 26,
+  "versiculo": 3,
+  "forma_recebida": "ደብር ፡",
+  "forma_trabalho": "ደብር ።",
+  "contexto": "የሐውር ፡ ማይ ፡ መንገለ ፡ ደብር ። ወመንገለ ፡ ዐረቡ",
+  "fonte": "Dillmann 1851, PDF 23, linha 7 do corpo; p. 17 impressa",
+  "passos_F37": [
+   "imagem ampliada a 3x: o impresso tem o sinal duplo de fim de frase depois de ደብር, antes do número ፬ na margem",
+   "aparato: nenhum lema",
+   "dicionário: não se aplica (pontuação)",
+   "registro: página e linha acima; troca X44"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "pontuação da transcrição digital diferente do impresso",
+  "efeito_no_sentido": "nenhum; fecha o versículo 3",
+  "data": "11/12/2026"
+ }
+]

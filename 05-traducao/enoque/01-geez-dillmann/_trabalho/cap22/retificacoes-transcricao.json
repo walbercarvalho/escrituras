@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 22,
+  "versiculo": 3,
+  "forma_recebida": "ጊ ፡ ዜ",
+  "forma_trabalho": "ጊዜ",
+  "contexto": "ውእተ ፡ ጊዜ ፡ አውሥአኒ ፡ ሩፋኤል",
+  "fonte": "Dillmann 1851, PDF 20, linha 18 do corpo; p. 14 impressa",
+  "passos_F37": [
+   "imagem ampliada a 7x e a 14x: ጊዜ impresso inteiro, sem separador entre ጊ e ዜ",
+   "aparato p. 8 impressa / PDF 124, linhas 20 a 32: nenhum lema para esta palavra",
+   "dicionário: não se aplica; ጊዜ, tempo, é a forma do livro todo (ውእተ ፡ ጊዜ em 21:4 e 21:9), e ጊ e ዜ sozinhos não são palavras",
+   "registro: página e linha acima; troca X41"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "separador falso da transcrição digital",
+  "efeito_no_sentido": "nenhum; corrige a divisão das palavras",
+  "data": "11/12/2026"
+ }
+]

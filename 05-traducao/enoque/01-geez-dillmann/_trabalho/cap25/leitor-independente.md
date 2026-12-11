@@ -1,0 +1,12 @@
+# 1 Enoque em ge'ez, capítulo 25: leitor independente
+
+Leitura de 11/12/2026. Abri o impresso de Dillmann 1851 com scripts/aplinha.py: PDF 22, linhas 13 a 33 do corpo (linhas 14 a 34 do aplinha, onde a página acaba pela contagem do script), em duas metades a 3,5x; a linha 21 a 7x, em três partes. Aparato: PDF 125, linhas 8 a 13 do corpo, a 3,5x, e a linha 12 a 7x. Percorri os 7 versículos palavra por palavra. Por script conferi: o ge'ez de enoque-25.md é igual ao de _trabalho/fonte/henoch-025.txt; a contagem de ወ fecha com a de "e" nos 7 versículos; não há travessão longo. O texto de trabalho bate com o impresso nas letras que li; não há trocas neste capítulo. A 3,5x não distingo com segurança ኀ de ኅ em ነዊኀ (25:3); não proponho nada sobre essa letra. As variantes das notas batem com o aparato, salvo a letra do lema da proposta 1. Não achei palavra pulada, palavra acrescentada sem colchetes nem verbo com pessoa ou número trocados, fora o que as notas já declaram (ኢይገሥሦሙ no singular, traduzido no plural). Não abri o Leslau nem o apoio inglês.
+
+## Propostas
+
+| nº | versículo | o que está no texto | proposta | fonte | grau |
+|---|---|---|---|---|---|
+| 1 | 25:6, nota E25-N02 | "25:6, c, A ዕፀወ [...] por ሎቱ; c, A ወምንዳቤ [...] por ወሕማም" | No aparato a segunda variante tem o lema e, não c: "V. 6. c. A: ዕፀወ pro ሎቱ - e. A: ወምንዳቤ pro ወሕማም". A 7x a letra tem a barra do e, diferente do c da linha de cima. Trocar o segundo "c" por "e". | PDF 125, linhas 12 e 13 do corpo | nota |
+| 2 | 25:6 | "farão entrar a fragrância dele nos ossos de cada um" | Duas escolhas ficaram sem marca no texto. (a) ሎቱ é "para ele"; a nota diz que faz as vezes de possessivo, mas isso é interpretação, e መዐዛ não tem sufixo. (b) በበአዕፅምቲሆሙ tem o sufixo "deles", que caiu, e o distributivo በበ pode recair sobre os ossos ("em cada osso deles"). Proposta: "farão entrar para ele [?] fragrância, em cada um dos ossos deles", ou manter o texto com [?] e as duas leituras na nota. | PDF 22, linhas 27 e 28 do corpo (ያበውኡ ፡ ሎቱ ፡ መዐዛ ፡ በበአዕፅምቲሆሙ) | sugestão |
+| 3 | 25:4 | ወኢ፩ ፡ ዘሥጋ no texto de trabalho | No impresso não há separador depois do numeral (ወኢ፩ ዘሥጋ). Ver a proposta 3 do capítulo 24, que trata os dois lugares juntos. | PDF 22, linha 21 do corpo, a 7x | sugestão |
+| 4 | nota E25-N01 | "linhas 8 e 9 do corpo" para as variantes de 25:1-3 | A variante c de 25:3 (ይመ/ጽእ ፡ ወ) termina no começo da linha 10 do corpo. Ajustar para "linhas 8 a 10". | PDF 125, linhas 9 e 10 do corpo | nota |

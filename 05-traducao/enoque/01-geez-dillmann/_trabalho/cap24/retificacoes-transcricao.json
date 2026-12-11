@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 24,
+  "versiculo": 2,
+  "forma_recebida": "ወስብሕ",
+  "forma_trabalho": "ወስቡሕ",
+  "contexto": "ወኵሉ ፡ ክቡር ፤ ወስቡሕ ፡ ራእዮሙ",
+  "fonte": "Dillmann 1851, PDF 21, linha 32 do corpo; p. 15 impressa",
+  "passos_F37": [
+   "imagem ampliada a 8x: o segundo sinal tem o traço no meio da perna direita, como o ቡ de ክቡር na mesma linha; o ብ desta página tem o traço na perna esquerda",
+   "aparato p. 9 impressa / PDF 125, linhas 3 a 7: nenhum lema para esta palavra",
+   "dicionário: Leslau p.483/PDF535, sbḥ: sabbəḥa, louvar; səbuḥ, glorioso, louvado (adjetivo); ስብሕ não é forma de uso neste lugar",
+   "registro: página e linha acima; troca X42"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "erro da transcrição digital; o impresso é claro",
+  "efeito_no_sentido": "pequeno: adjetivo glorioso em vez de substantivo; a frase pede o adjetivo ao lado de ሠናይ",
+  "data": "11/12/2026"
+ }
+]
