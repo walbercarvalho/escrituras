@@ -1,0 +1,56 @@
+[
+ {
+  "capitulo": 56,
+  "versiculo": 2,
+  "forma_recebida": "የሐውፉ",
+  "forma_trabalho": "የሐውሩ",
+  "contexto": "የሐውሩ",
+  "fonte": "Dillmann 1851, PDF 37, linha 7 do corpo; p. 31 impressa",
+  "passos_F37": [
+   "imagem ampliada: 8x: a quarta letra é ሩ, com o mesmo desenho do ሩ de ብሩር (PDF 34) e de ገብሩ (54:10), e não ፉ",
+   "aparato: sem lema (PDF 130, linhas 31 a 33 do corpo)",
+   "dicionário: የሐውሩ, vão, de ሖረ; የሐውፉ não é forma",
+   "registro: troca X64 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "letra trocada na transcrição digital",
+  "efeito_no_sentido": "vão; a forma recebida não existe",
+  "data": "11/12/2026"
+ },
+ {
+  "capitulo": 56,
+  "versiculo": 3,
+  "forma_recebida": "፩፩ ፡ ለኅሩያነ",
+  "forma_trabalho": "፩፩ለኅሩያነ",
+  "contexto": "፩፩ለኅሩያነ",
+  "fonte": "Dillmann 1851, PDF 37, linha 8 do corpo; p. 31 impressa",
+  "passos_F37": [
+   "imagem ampliada: 8x: ፩፩ seguido de ለኅሩያነ sem separador, como ፩ምስለ em 41:5 (X54)",
+   "aparato: sem lema (PDF 130, linha 31 do corpo)",
+   "dicionário: numeral distributivo, cada um",
+   "registro: troca X65 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "separador falso da transcrição depois do numeral",
+  "efeito_no_sentido": "nenhum",
+  "data": "11/12/2026"
+ },
+ {
+  "capitulo": 56,
+  "versiculo": 8,
+  "forma_recebida": "ሲኦ ፡ ል",
+  "forma_trabalho": "ሲኦል",
+  "contexto": "ሲኦል",
+  "fonte": "Dillmann 1851, PDF 37, linha 25 do corpo; p. 31 impressa",
+  "passos_F37": [
+   "imagem ampliada: 3x e 6x: ሲኦል inteiro, sem separador, como na mesma linha em ወሐጕሎሙ ፡ ሲኦል",
+   "aparato: o aparato cita ሲኦል inteiro (PDF 131, linha 6 do corpo)",
+   "dicionário: siʾol, reino dos mortos, Leslau p.480/PDF532",
+   "registro: troca X66 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "separador falso da transcrição dentro da palavra",
+  "efeito_no_sentido": "nenhum",
+  "data": "11/12/2026"
+ }
+]

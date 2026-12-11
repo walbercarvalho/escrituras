@@ -126,7 +126,19 @@ EXTRA = [(40, "ርኢኢኩ", "ርኢኩ", "X01",
          (51, "ያንፈርዕፅ", "ያንፈርዕፁ", "X59",
           "51:4: HaCohen tem ያንፈርዕፅ; a impressão (PDF 34, linha 17 do corpo, a 8x) traz ያንፈርዕፁ, plural com sujeito plural (etapa 8, cap51/retificacoes-transcricao.json)"),
          (43, "የኅድሩ ፡ ዲበ ፡ የብስ", "የኀድሩ ፡ ዲበ ፡ የብስ", "X60",
-          "43:4: HaCohen tem የኅድሩ; a impressão (PDF 30, linha 20 do corpo, a 7x) traz የኀድሩ, com ኀ de primeira ordem, como em 41:4 (etapa 8, leitor independente, cap43/retificacoes-transcricao.json)")]
+          "43:4: HaCohen tem የኅድሩ; a impressão (PDF 30, linha 20 do corpo, a 7x) traz የኀድሩ, com ኀ de primeira ordem, como em 41:4 (etapa 8, leitor independente, cap43/retificacoes-transcricao.json)"),
+         (53, "ለመአከ ፡ ሰላም", "ለመልአከ ፡ ሰላም", "X61",
+          "53:4: HaCohen tem ለመአከ; a impressão (PDF 35, linha 22 do corpo) traz ለመልአከ (etapa 8, cap53/retificacoes-transcricao.json)"),
+         (53, "እም ፡ ጻማ", "እምጻማ", "X62",
+          "53:7: HaCohen tem እም ፡ ጻማ; a impressão (PDF 35, linha 29 do corpo) traz እምጻማ (etapa 8, cap53/retificacoes-transcricao.json)"),
+         (54, "እንዘ ፡ እብ ፡ እሉ", "እንዘ ፡ እብል ፡ እሉ", "X63",
+          "54:4: HaCohen tem እብ; a impressão (PDF 36, linha 3 do corpo) traz እብል (etapa 8, cap54/retificacoes-transcricao.json)"),
+         (56, "የሐውፉ", "የሐውሩ", "X64",
+          "56:2: HaCohen tem የሐውፉ; a impressão (PDF 37, linha 7 do corpo) traz የሐውሩ (etapa 8, cap56/retificacoes-transcricao.json)"),
+         (56, "፩፩ ፡ ለኅሩያነ", "፩፩ለኅሩያነ", "X65",
+          "56:3: HaCohen tem ፩፩ ፡ ለኅሩያነ; a impressão (PDF 37, linha 8 do corpo) traz ፩፩ለኅሩያነ (etapa 8, cap56/retificacoes-transcricao.json)"),
+         (56, "ሲኦ ፡ ል", "ሲኦል", "X66",
+          "56:8: HaCohen tem ሲኦ ፡ ል; a impressão (PDF 37, linha 25 do corpo) traz ሲኦል (etapa 8, cap56/retificacoes-transcricao.json)")]
 
 def trocas(cap, t):
     """Lista de (ini, fim, forma_trabalho, id) no texto t de HaCohen do capítulo, em ordem."""

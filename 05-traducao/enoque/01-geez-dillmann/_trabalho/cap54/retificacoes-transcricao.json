@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 54,
+  "versiculo": 4,
+  "forma_recebida": "እብ",
+  "forma_trabalho": "እብል",
+  "contexto": "እንዘ ፡ እብል ፡ እሉ",
+  "fonte": "Dillmann 1851, PDF 36, linha 3 do corpo; p. 30 impressa",
+  "passos_F37": [
+   "imagem ampliada: 8x: እብል, com o ል de sexta ordem, como em እንዘ ፡ እብል de 52:3 e 56:2",
+   "aparato: sem lema para a palavra (PDF 130, linhas 15 e 16 do corpo)",
+   "dicionário: እብል, eu digo, de ብህለ; እብ não é forma",
+   "registro: troca X63 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "letra omitida na transcrição digital",
+  "efeito_no_sentido": "dizendo eu; sem o ል a palavra não existe",
+  "data": "11/12/2026"
+ }
+]

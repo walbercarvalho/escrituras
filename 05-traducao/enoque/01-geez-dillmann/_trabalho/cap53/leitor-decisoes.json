@@ -1,0 +1,26 @@
+{
+ "data": "11/12/2026",
+ "arquivo": "leitor-independente.md",
+ "decisoes": [
+  {
+   "n": 1,
+   "decisao": "aceita",
+   "conferencia": "aparato PDF 130 a 6x: ABC ወያስተዴልዉ, com ዴ; nota corrigida"
+  },
+  {
+   "n": 2,
+   "decisao": "aceita em parte",
+   "conferencia": "a 6x lê-se D ያስተዴልወሙ, sem sinal seguro de ዎ; a forma entra na nota com a ressalva"
+  },
+  {
+   "n": 3,
+   "decisao": "aceita",
+   "conferencia": "segunda leitura, as mãos deles fazem erro, na nota"
+  },
+  {
+   "n": 4,
+   "decisao": "aceita em parte",
+   "conferencia": "o tempo fica; a nota explica presente e futuro para o imperfeito"
+  }
+ ]
+}

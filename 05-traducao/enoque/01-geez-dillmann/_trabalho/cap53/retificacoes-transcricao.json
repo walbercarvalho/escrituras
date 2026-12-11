@@ -1,0 +1,38 @@
+[
+ {
+  "capitulo": 53,
+  "versiculo": 4,
+  "forma_recebida": "ለመአከ",
+  "forma_trabalho": "ለመልአከ",
+  "contexto": "ለመልአከ ፡ ሰላም",
+  "fonte": "Dillmann 1851, PDF 35, linha 22 do corpo; p. 29 impressa",
+  "passos_F37": [
+   "imagem ampliada: 8x: cinco letras, com o ል depois de መ, como em ለመልአከ ፡ ሰላም de 54:4 e 56:2",
+   "aparato: sem lema para a palavra (PDF 130, linhas 10 e 11 do corpo)",
+   "dicionário: መልአክ, anjo; ለመአከ não é forma",
+   "registro: troca X61 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "letra omitida na transcrição digital",
+  "efeito_no_sentido": "o anjo; sem o ል a palavra não existe",
+  "data": "11/12/2026"
+ },
+ {
+  "capitulo": 53,
+  "versiculo": 7,
+  "forma_recebida": "እም ፡ ጻማ",
+  "forma_trabalho": "እምጻማ",
+  "contexto": "እምጻማ",
+  "fonte": "Dillmann 1851, PDF 35, linha 29 do corpo; p. 29 impressa",
+  "passos_F37": [
+   "imagem ampliada: 8x: እምጻማ sem separador; a preposição እም vem colada ao nome, como em እምላዕሉ (52:6)",
+   "aparato: sem lema (PDF 130, linhas 11 e 12 do corpo)",
+   "dicionário: ጻማ, fadiga, trabalho, com a preposição እም",
+   "registro: troca X62 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "separador falso da transcrição",
+  "efeito_no_sentido": "nenhum",
+  "data": "11/12/2026"
+ }
+]

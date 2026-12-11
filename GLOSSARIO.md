@@ -1770,3 +1770,17 @@ Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas. Form
 Escolhas contextuais dos capítulos 47 a 51: ኀበረ, unir-se (p.257/PDF309); አስተብቍዐ, suplicar (p.100/PDF152); ፀርአ, ser anulado (p.151/PDF203); ትዕግሥት, paciência (p.59/PDF111); ዐውድ, círculo (p.77/PDF129); ተፈቅደ, ser requerido (p.163/PDF215); ነቅዕ, pl. አንቅዕት, fonte (p.399/PDF451); ተኈለቈ, ser contado (p.261/PDF313); ተአምር, sinal (48:3); በትር, cajado, e ተመርጐዘ, apoiar-se (p.358/PDF410); ፍኖት, pl. ፍናው, caminho (p.163/PDF215); ትሑታነ ፡ ገጽ, baixos de face (p.572/PDF624); ወደየ, lançar (p.605/PDF657); ሣዕር, erva (p.525/PDF577); ዐረር, chumbo (p.71/PDF123); ውዕየ, arder (p.603/PDF655); ተሰጥመ, afundar (p.518/PDF570); አሰር, rastro (p.45/PDF97); ተመጠወ, receber, tomar (p.374/PDF426); ጽላሎት, sombra (p.555/PDF607); አለበወ, dar entendimento (p.306/PDF358); ኖመ, dormir (p.409/PDF461); በክ, vão (p.94/PDF146); ዘገበ, acumular (p.632/PDF684); እኪት, mal; ማኅፀንት, o que foi confiado (p.335/PDF387); ፈደየ, pagar, restituir (p.155/PDF207); ዘፈነ, dançar (p.632/PDF684); ሐርጌ, pl. ሐራጊት, carneiro (p.242/PDF294); ወግር, pl. አውግር, colina (p.608/PDF660); አንፈርዐፀ, saltar (p.165/PDF217); መሐስዕ, cabrito (p.337/PDF389); ሐሊብ, leite (p.229/PDF281).
 
 Variações registradas: ማኅደር fica morada; em 48:1 o plural ወማኅደሪሆሙ dá as moradas deles, como em 39:4 e 41:2. ብዙኅ fica muito, muita (48:1 e 50:3).
+
+## 1 Enoque em ge'ez, capítulos 52 a 56: propostas, 11/12/2026
+
+Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas. Formas em uso no rascunho; aprovação de Walber pendente.
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ጳርቴ | Parte | Parte | os partos | 56:5 | nome; sem verbete | Regra única de nomes; o sentido vai na nota. |
+| ሜድ | Med | Med | os medos | 56:5 | nome; sem verbete | Regra única de nomes; o sentido vai na nota. |
+| ጻድቅ ፡ ወኅሩይ | ṣadəq wa-ḫəruy | o Justo e Escolhido | título | 53:6 | ṣadqa, p.548/PDF600 (Jubileus); ḫarya, p.265/PDF317 | Maiúscula como o Escolhido; proposta. |
+
+Escolhas contextuais dos capítulos 52 a 56: os seis metais de 52:2, ferro (ሐፂን, p.267/PDF319), cobre (ፀሪቅ, moeda de latão, no tigrínia moeda de cobre, p.564/PDF616), prata (ብሩር, p.106/PDF158), ouro (ወርቅ, p.618/PDF670), metal mole (ነጠብጣብ, p.587/PDF639), chumbo (ዐረር, p.71/PDF123); em 52:8 bronze (ብርት, p.108/PDF160) e estanho (ናዕክ, p.381/PDF433), este para não confundir com ዐረር; መባዕል, instrumento (p.54/PDF106); መዓሠርት e ማእሥራት, correntes (p.44/PDF96); ደይን, condenação (p.146/PDF198); ላእክ, servo (p.303/PDF355); መሣግር, laços (p.527/PDF579); ዝእብ, hiena (p.630/PDF682), contra o lobo dos cognatos; ምክያድ, pisadouro (p.301/PDF353); ማዕቅፍ, tropeço (p.67/PDF119).
+
+Variações registradas: ሕማም, doença em 40:9, fica dor em 55:3, ao lado de tribulação (p.233/PDF285). ካልእ, outro, fica próximo em 56:7, quando é o outro de alguém (ለካልኡ), como em Jubileus 4:5. ሀወከ fica abalar e ሐወሰ fica agitar em 56:5, para distinguir os dois verbos (p.220/PDF272; p.250/PDF302). ያስተርኢ, aparecer em 52:9, fica fazer aparecer em 53:6, onde tem objeto. ጻማ fica fadiga (53:2 e 53:7). ዘየሐውር ፡ ምስሌየ fica que ia comigo, como ሖረ, ir (40:8, 43:3); 46:2, 52:3, 53:4, 54:4 e 56:2, que traziam andava, foram igualados pelo leitor independente do lote 4. ኅቡኣተ ፡ ሰማይ fica as [coisas] ocultas do céu (52:2), como ኅቡኣት. መትሕተ fica debaixo de (54:5 a 54:9). ወእምዝ fica e a partir disto (55:3), distinto de ወእምድኅረዝ, e depois disto (55:1).

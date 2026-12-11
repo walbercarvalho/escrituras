@@ -19,7 +19,7 @@ E ali vi aquele que tem cabeça de dias, e a cabeça dele [era] como lã branca;
 
 ወተስእልክዎ ፡ ለ፩እመላእክት ፡ ዘየሐውር ፡ ምስሌየ ፡ ወኵሎ ፡ ኅቡኣተ ፡ ዘአርአየኒ ፡ በእንተ ፡ ዝኩ ፡ ወልደ ፡ ሰብእ ፡ መኑ ፡ ውእቱ ፡ ወእምአይቴ ፡ ይከውን ፡ ውእቱ ፡ በእንተ ፡ ምንት ፡ ምስለ ፡ ርእሰ ፡ መዋዕል ፡ የሐውር ።
 
-E perguntei-lhe, a um dos anjos, que andava comigo e que todas as coisas ocultas me mostrou, a respeito daquele {F95}: quem é ele, e de onde é ele, por que com a cabeça de dias anda.
+E perguntei-lhe, a um dos anjos, que ia comigo e que todas as coisas ocultas me mostrou, a respeito daquele {F95}: quem é ele, e de onde é ele, por que com a cabeça de dias anda.
 
 [Nota E46-N01](#e46-n01)
 

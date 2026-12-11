@@ -1199,3 +1199,15 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Dúvida [?]: 1 (48:7 ወፈቃዴ), em REVISAO-PENDENTE (geez-48-7). Vírgula dupla em 48:7 e 48:8, deixada por um script de correção, retirada.
 - Pendente: 48:2 leva o marcador {F95}.
 - Arquivos: enoque-47.md a enoque-51.md; _trabalho/cap47 a cap51; scripts/trocas.py; fonte/henoch-050 e 051; GLOSSARIO.md; REVISAO-PENDENTE.md; PROGRESSO.md.
+
+## 11/12/2026: 1 Enoque em ge'ez, capítulos 52 a 56 (etapa 8, lote 4)
+
+- Fonte: _trabalho/fonte/henoch-052.txt a henoch-056.txt, 38 versículos, conferidos palavra por palavra na imagem de Dillmann 1851, p. 28-31 / PDF 34-37, a 3x, com as letras duvidosas ampliadas de 7x a 12x. Aparato p. 14-15 / PDF 130, linhas 1 a 33, e PDF 131, linhas 1 a 6: todas as variantes entraram nas notas.
+- Trocas F37: X61 (53:4, ለመአከ por ለመልአከ), X62 (53:7, እም ፡ ጻማ por እምጻማ), X63 (54:4, እብ por እብል), X64 (56:2, የሐውፉ por የሐውሩ), X65 (56:3, ፩፩ ፡ ለኅሩያነ por ፩፩ለኅሩያነ), X66 (56:8, ሲኦ ፡ ል por ሲኦል), com cap53, cap54 e cap56/retificacoes-transcricao.json. verificar.py: 1060 versículos, 152 trocas, 0 erros.
+- Análise em capNN/analise.md, com a cobertura das palavras conferida por script e cerca de cinquenta e cinco verbetes de Leslau abertos em imagem antes de citar (metais, armas, animais, ሀለወ com imperfeito e com sufixo).
+- Primeiro português antes do apoio (primeiro-rascunho.json). Knibb (PDF 21-24 do apoio) não mostrou omissão. Duas mudanças depois da leitura: 52:2 cobre sem [?] (ṣariq, moeda de latão; no tigrínia, de cobre); 52:4 se fortaleça, que o leitor independente desfez (ver abaixo).
+- Leitor independente (Fable 5.2, em dois agentes, 52-54 e 55-56): 28 propostas, conferidas uma a uma (leitor-decisoes.json): 27 aceitas, quatro delas em parte, e 1 rejeitada (52:8, D ልብሳ, confirmado a 6x). Lemas do aparato relidos de 5x a 16x: 52:8 ABC ወኢልብሰ; 53:3 ABC ወያስተዴልዉ; 53:4 D ያስተዴልወሙ; 54:4 AE መዓሥራተ; 54:5 C አዘዞ; 54:9 AE ወይደመስሱ; 55:4 C በየማነ; 56:6 E omite a partir de ዚአሆሙ. No texto: e nem (52:7, 52:8, 56:7); desencaminharam-nos (54:6); as [coisas] ocultas do céu (52:2); 52:4 volta a para que ele mande [?], porque የአዝዝ cabe em አዘዘ depois de ከመ, e a leitura de Knibb vai na nota; ዘየሐውር ፡ ምስሌየ fica que ia comigo, também em 46:2.
+- Dúvidas [?]: 2 (52:4 የአዝዝ; 53:2 ይትቀወሙ), em REVISAO-PENDENTE (geez-52-4, geez-53-2).
+- Nomes novos pela regra única: Parte (ጳርቴ) e Med (ሜድ), em 56:5.
+- Leitor do livro (F45): nomes/enoque-geez.tsv com Parte e Med; gerados enoque-leitura-fluida.html, enoque-leitura.html e a estante.
+- Arquivos: enoque-52.md a enoque-56.md e enoque-46.md; _trabalho/cap52 a cap56 e cap46; scripts/trocas.py; fonte/henoch-053, 054 e 056; verificacao.txt; GLOSSARIO.md; REVISAO-PENDENTE.md; PROGRESSO.md; leitores HTML.
