@@ -1,0 +1,58 @@
+{
+ "livro": "1 Enoque",
+ "capitulo": 16,
+ "data": "11/12/2026",
+ "estado": "rascunho conferido; dúvidas [?] pendentes (F28)",
+ "versiculos": {
+  "1": {
+   "pt": "E a morte dos gigantes também, por onde saíram os espíritos, do corpo: a carne deles seja o que se corrompe, sem julgamento; assim se corromperão até o dia do julgamento grande; desde a eternidade grande se consumará [?], dos Teguhan e dos ímpios.",
+   "notas": [
+    "E16-N01"
+   ]
+  },
+  "2": {
+   "pt": "E agora, aos Teguhan que te enviaram para pedires por eles, que antes no céu estavam:",
+   "notas": [
+    "E16-N02"
+   ]
+  },
+  "3": {
+   "pt": "E agora: vós, porém, estivestes no céu, e as coisas ocultas ainda não vos foram reveladas, e um mistério desprezível conhecestes, e isto anunciastes às mulheres na dureza do vosso coração, e por este mistério as mulheres e os humanos multiplicam o mal sobre a terra.",
+   "notas": [
+    "E16-N02",
+    "E16-N03"
+   ]
+  },
+  "4": {
+   "pt": "Dize-lhes, pois: Não há para vós paz.",
+   "notas": [
+    "E16-N02"
+   ]
+  }
+ },
+ "notas": [
+  {
+   "id": "E16-N01",
+   "titulo": "16:1, a morte dos gigantes",
+   "texto": "ወሞተ ፡ ረዓይትኒ: e a morte dos gigantes também; ሞተ é construto, e o ኒ, também. እንተ ፡ ኀበ ፡ ወፅኡ ፡ መንፈሳት ፡ እምነፍስት: por onde saíram os espíritos, do corpo; እንተ ፡ ኀበ é por, ao longo de (ʾənta ḫaba, Leslau p.32/PDF84); መንፈሳት é outro plural de መንፈስ, registrado ao lado de መናፍስት (Leslau p.389/PDF441); ነፍስት é corpo, como em 15:8, e no impresso termina em ት, sem a vogal do construto (PDF 17, linha 8 do corpo). ሥጋሆሙ ፡ ለይኩን ፡ ዘይማስን ፡ ዘእንበለ ፡ ኵነኔ: a carne deles seja o que se corrompe, sem julgamento; ሥጋሆሙ é o sujeito do jussivo, e ዘይማስን é o grau simples, intransitivo (māsana, Leslau p.366/PDF418); Knibb entende que a carne deles será destruída antes do Julgamento. ከማሁ ፡ ይማስኑ ፡ እስከ ፡ ዕለተ ፡ ኵነኔ ፡ ዐባይ: assim se corromperão até o dia do julgamento grande. እምዓለም ፡ ዐቢይ ፡ ይትፌጸም: desde a eternidade grande se consumará [?]; o prefixo እም com ዓለም dá desde a eternidade, e a frase não fecha; Knibb lê até que se cumpra o dia da Grande Consumação sobre a Grande Era. A dúvida fica aberta. እምትጉሃን ፡ ወረሲዓን: dos Teguhan e dos ímpios; o እም repete a preposição de antes, e a relação com o verbo não é clara. Variantes (Aparato de Dillmann, Annotationes, p. 7 impressa / PDF 123, linhas 20 e 21): 16:1, ab, E መናፍስት, o plural comum; b, E እምነፍሳት, com outra forma (plural de ነፍስ, alma, ou ነፍሳት, corpo; Leslau p.389/PDF441); c, AE ተፍጻሜት, consumação, em vez do segundo ኵነኔ: até o dia da grande consumação; d, D não tem ወረሲዓን."
+  },
+  {
+   "id": "E16-N02",
+   "titulo": "16:2-4, o mistério desprezível",
+   "texto": "16:2 fica sem verbo principal, como no texto: e agora, aos Teguhan que te enviaram (cf. 15:2). 16:3: ወእእዜኒ: e agora; o impresso tem dois እ (PDF 17, linha 12 do corpo), provável forma de ወይእዜኒ, e fica como recebida. አንትሙሰ ፡ በሰማይ ፡ ሀለውክሙ: vós, porém, estivestes no céu. ወኅቡኣት ፡ ዓዲ ፡ ኢተከሥቱ ፡ ለክሙ: e as coisas ocultas ainda não vos foram reveladas (ḫəbuʾ, oculto, secreto, Leslau p.255/PDF307). ወምኑነ ፡ ምሥጢረ ፡ አእመርክሙ: e um mistério desprezível conhecestes (mənun, rejeitado, desprezível, Leslau p.350/PDF402; məsṭir, mistério, segredo, p.368/PDF420). ወዘንተ ፡ ዜነውክሙ ፡ ለአንስት: e isto anunciastes às mulheres (zenawa, anunciar, Leslau p.641/PDF693, como em 14:16). በጽንዐ ፡ ልብክሙ: na dureza do vosso coração (ṣənʿ, força, firmeza, dureza de coração, Leslau p.559/PDF611). ወበዝንቱ ፡ ምሥጢር ፡ ያበዝኁ ፡ አንስት ፡ ወሰብእ ፡ እኪተ: e por este mistério as mulheres e os humanos multiplicam o mal (ʾabzəḫa, multiplicar, Leslau p.117/PDF169; troca X31). 16:4: በሎሙ ፡ እንከሰ: dize-lhes, pois. አልብክሙ ፡ ሰላም: não há para vós paz. Variante (Aparato de Dillmann, Annotationes, p. 7 impressa / PDF 123, linha 21): 16:3, d, A ያበዝኃ, a forma feminina do plural, que era a da transcrição recebida."
+  },
+  {
+   "id": "E16-N03",
+   "titulo": "Texto-base e trocas F37",
+   "texto": "Texto-base: Dillmann 1851, p. 11 impressa / PDF 17, conferido palavra por palavra na imagem. Uma troca F37 (retificacoes-transcricao.json): ያበዝኃ para ያበዝኁ (16:3, X31); a forma recebida é a do códice A no aparato. Apoio: tradução inglesa de Knibb em 02-apoio-ingles (Books Of Enoch - Complete.pdf, p. 5-8 do PDF), que segue outro manuscrito; aberta só depois do primeiro português (primeiro-rascunho.json). Nenhuma omissão minha apareceu. Consultas: _trabalho/cap16/analise.md."
+  }
+ ],
+ "termos_glossario": [
+  "ኅቡኣት: coisas ocultas, 16:3 (ḫəbuʾ, Leslau p.255/PDF307).",
+  "ምኑን: desprezível, 16:3 (mənun, Leslau p.350/PDF402).",
+  "ምሥጢር: mistério, 16:3 (məsṭir, Leslau p.368/PDF420).",
+  "ጽንዐ ፡ ልብ: dureza do coração, 16:3 (ṣənʿ, Leslau p.559/PDF611).",
+  "አብዝኀ: multiplicar, 16:3 (ʾabzəḫa, Leslau p.117/PDF169)."
+ ],
+ "primeiro_rascunho_diferencas": {}
+}

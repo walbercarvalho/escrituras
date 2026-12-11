@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 16,
+  "versiculo": 3,
+  "forma_recebida": "ያበዝኃ",
+  "forma_trabalho": "ያበዝኁ",
+  "contexto": "ያበዝኃ",
+  "fonte": "Dillmann 1851, PDF 17, linha 15 do corpo; p. 11 impressa",
+  "passos_F37": [
+   "imagem ampliada: a última letra é ኁ, o ኀ com o anel à direita no meio, sem a perna do ኃ",
+   "aparato p. 7 impressa / PDF 123, linha 21: V. 3, d, A ያበዝኃ; a forma recebida é a do códice A, não a do texto impresso",
+   "dicionário: Leslau p.117/PDF169, bazḫa, ʾabzəḫa, multiply, make numerous, increase (tr), com ḫ (ኀ)",
+   "registro: página e linha acima; troca X31"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida; LET não conferida para esta palavra",
+  "motivo": "erro da transcrição digital; o impresso é claro",
+  "efeito_no_sentido": "muda a forma: ያበዝኁ, masculino plural (aumentam); ያበዝኃ, feminino plural",
+  "data": "10/12/2026"
+ }
+]

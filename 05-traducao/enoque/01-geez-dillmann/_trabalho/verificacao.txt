@@ -1,1 +1,1 @@
-capítulos: 108; versículos: 1060; trocas de letra aplicadas: 111; capítulos com erro: 0
+capítulos: 108; versículos: 1060; trocas de letra aplicadas: 121; capítulos com erro: 0

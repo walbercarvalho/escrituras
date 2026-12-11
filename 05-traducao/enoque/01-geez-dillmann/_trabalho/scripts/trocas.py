@@ -56,7 +56,27 @@ EXTRA = [(40, "ርኢኢኩ", "ርኢኩ", "X01",
          (11, "ወርትዐ", "ወርትዕ", "X24",
           "11:2: HaCohen tem ወርትዐ; a impressão (PDF 13) traz ወርትዕ (etapa 7, cap11/retificacoes-transcricao.json)"),
          (8, "ርስዐት ፡ ዓቢይ", "ርስዐት ፡ ዐቢይ", "X25",
-          "8:2: HaCohen tem ዓቢይ; a impressão (PDF 10) traz ዐቢይ, sem perna; apontada pelo leitor independente (etapa 7, cap08/retificacoes-transcricao.json)")]
+          "8:2: HaCohen tem ዓቢይ; a impressão (PDF 10) traz ዐቢይ, sem perna; apontada pelo leitor independente (etapa 7, cap08/retificacoes-transcricao.json)"),
+         (12, "ወኅድገተ ፡ ኀጢአት", "ወኅድገተ ፡ ኃጢአት", "X26",
+          "12:5: HaCohen tem ኀጢአት; a impressão (PDF 13) traz ኃጢአት (etapa 7, cap12/retificacoes-transcricao.json)"),
+         (13, "ወግፍዕ ፤ ወኀጢአት", "ወግፍዕ ፤ ወኃጢአት", "X27",
+          "13:2: HaCohen tem ወኀጢአት; a impressão (PDF 13) traz ወኃጢአት (etapa 7, cap13/retificacoes-transcricao.json)"),
+         (14, "ላዐለ", "ላዕለ", "X28",
+          "14:9: HaCohen tem ላዐለ; a impressão (PDF 15) traz ላዕለ (etapa 7, cap14/retificacoes-transcricao.json)"),
+         (14, "ቤት ፡ ዓቢይ", "ቤት ፡ ዐቢይ", "X29",
+          "14:10: HaCohen tem ዓቢይ; a impressão (PDF 15) traz ዐቢይ (etapa 7, cap14/retificacoes-transcricao.json)"),
+         (14, "ወበእንተ ፡ ዐበዩ", "ወበእንተ ፡ ዕበዩ", "X30",
+          "14:16: HaCohen tem ዐበዩ; a impressão (PDF 15) traz ዕበዩ (etapa 7, cap14/retificacoes-transcricao.json)"),
+         (16, "ያበዝኃ", "ያበዝኁ", "X31",
+          "16:3: HaCohen tem ያበዝኃ; a impressão (PDF 17) traz ያበዝኁ (etapa 7, cap16/retificacoes-transcricao.json)"),
+         (14, "ይራደፍድ", "ይፈደፍድ", "X32",
+          "14:16: HaCohen tem ይራደፍድ; a impressão (PDF 15) traz ይፈደፍድ (etapa 7, cap14/retificacoes-transcricao.json)"),
+         (14, "እርዕዱ", "እርዕድ", "X33",
+          "14:24: HaCohen tem እርዕዱ; a impressão (PDF 16) traz እርዕድ (etapa 7, leitor independente, cap14/retificacoes-transcricao.json)"),
+         (15, "ውሉዱ", "ውሉድ", "X34",
+          "15:5: HaCohen tem ውሉዱ; a impressão (PDF 16) traz ውሉድ (etapa 7, leitor independente, cap15/retificacoes-transcricao.json)"),
+         (14, "በይእቲ ፡ ራእይ ፡", "በይእቲ ፡ ራእይ ።", "X35",
+          "14:1: HaCohen tem ፡ depois de ራእይ; a impressão (PDF 14) traz ። (etapa 7, leitor independente, cap14/retificacoes-transcricao.json)")]
 
 def trocas(cap, t):
     """Lista de (ini, fim, forma_trabalho, id) no texto t de HaCohen do capítulo, em ordem."""

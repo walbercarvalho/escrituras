@@ -1,0 +1,91 @@
+{
+ "data": "11/12/2026",
+ "arquivo": "leitor-independente.md",
+ "decisoes": [
+  {
+   "n": 1,
+   "decisao": "aceita",
+   "conferencia": "impresso PDF 16, linha 4 (aplinha), a 18x: bola no meio da haste direita, como ድ de ቅድስተ; ዱ de ወቅዱሳን tem o traço no pé; Leslau p.459/PDF511 (raʿda); troca X33; E14-N11"
+  },
+  {
+   "n": 2,
+   "decisao": "aceita",
+   "conferencia": "F51; 14:3 e também a mim"
+  },
+  {
+   "n": 3,
+   "decisao": "aceita",
+   "conferencia": "capítulos 1, 4, 5, 7 e 9 dão porém ao ሰ de contraste (conferido por script); 14:17, 14:20, 14:22, 14:25"
+  },
+  {
+   "n": 4,
+   "decisao": "aceita",
+   "conferencia": "impresso PDF 14, linha 21 (aplinha), a 6x: ። depois de ራእይ; fonte tinha ፡; troca X35 (pontuação)"
+  },
+  {
+   "n": 5,
+   "decisao": "aceita",
+   "conferencia": "Leslau p.184/PDF236 aberto: gʷaggʷəʾa; ʾagʷaggʷəʾa, press, hasten, urge; E14-N04"
+  },
+  {
+   "n": 6,
+   "decisao": "aceita em nota",
+   "conferencia": "E14-N07 e E15-N02 cruzadas; sem gramática na pasta, sem página"
+  },
+  {
+   "n": 7,
+   "decisao": "aceita em nota",
+   "conferencia": "እስመ como que introduz o conteúdo do que aparece; texto fica, E14-N02 explica"
+  },
+  {
+   "n": 8,
+   "decisao": "aceita em parte",
+   "conferencia": "Leslau p.103/PDF155 aberto: barha shine; ʾabrəha causative, illuminate; 14:18 que ilumina; 14:20 fica brilhava, no passado da narração; E14-N08"
+  },
+  {
+   "n": 9,
+   "decisao": "aceita em nota",
+   "conferencia": "E14-N09 explica o singular do português"
+  },
+  {
+   "n": 10,
+   "decisao": "rejeitada",
+   "conferencia": "o glossário aceita tomar para አኀዘ; ነሥአ e አኀዘ ficam como estão"
+  },
+  {
+   "n": 11,
+   "decisao": "aceita",
+   "conferencia": "Leslau p.641/PDF693 aberto: zenawa, inform, tell, announce, relate; 14:16 anunciar-vos; 16:3 anunciastes"
+  },
+  {
+   "n": 12,
+   "decisao": "aceita",
+   "conferencia": "aparato PDF 122, linha 32, a 18x, comparado com ወምድሩ do texto (PDF 15, linha 14): mesma última letra; C ወበምድሩ"
+  },
+  {
+   "n": 13,
+   "decisao": "rejeitada",
+   "conferencia": "aparato PDF 122, linha 31, a 9x: a quarta letra parece ፋ; fica ወአረፋቱ, com a dúvida dita na nota"
+  },
+  {
+   "n": 14,
+   "decisao": "aceita",
+   "conferencia": "aparato PDF 122, linhas 32 e 33: ይነድ no fim de uma, ድ no começo da outra; E ይነድድ"
+  },
+  {
+   "n": 15,
+   "decisao": "aceita",
+   "conferencia": "aparato PDF 123, linhas 2 e 3, a 3,4x: o V. 13 continua; E14-N06"
+  },
+  {
+   "n": 16,
+   "decisao": "aceita",
+   "conferencia": "aparato PDF 122, linhas 21 a 33, e PDF 123, linhas 2 a 10, a 3,4x: contagem confere"
+  },
+  {
+   "n": 17,
+   "decisao": "aceita",
+   "conferencia": "impresso PDF 15, linha 10 (aplinha), a 5x: ቤት ፡ ዐቢይ; linha 9 do corpo; X29 corrigida no json"
+  }
+ ]
+}
