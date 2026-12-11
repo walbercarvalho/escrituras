@@ -1758,3 +1758,15 @@ Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas. Form
 Escolhas contextuais dos capítulos 42 a 46: ዐመፃ, injustiça (p.63/PDF115); ዝናም, chuva (p.641/PDF693); በድው, deserto (p.87/PDF139); ተጽዕነ, assentar-se, tomar lugar (p.543/PDF595); ጼውዐ, chamar (p.566/PDF618); ራኅብ, largura (p.466/PDF518); ኩነት, surgir (p.299/PDF351); አምነ, crer (p.24/PDF76); ኀደገ, deixar (p.258/PDF310); ዐርገ, subir (p.70/PDF122); በጽሐ, chegar (p.111/PDF163); ሥራኅ, aflição (p.513/PDF565); ምንዳቤ, tribulação (p.348/PDF400); መንበር, trono (p.384/PDF436); ኀረየ, escolher (p.265/PDF317); ሰከየ, recorrer (p.498/PDF550); ጌጋይ, erro (p.185/PDF237); ከየደ, pisar (p.301/PDF353); አህጐለ, destruir (p.215/PDF267); ፀምር, lã (p.150/PDF202); ጸጋ, graça (p.551/PDF603); ሞአ, vencer (p.374/PDF426); ርትዕ, retidão (p.476/PDF528); ልጓም, rédea (p.307/PDF359); ኀፍረት, vergonha (p.259/PDF311); ዕፄ, verme (p.57/PDF109); ምስትጉባእ, congregação (p.177/PDF229); መሃይምን, fiel (p.221/PDF273).
 
 Variações registradas: ሚጠት fica volta em 43:2 (a volta dos astros, ao lado de ምያጤ, 41:8) e reviravolta em 50:1 (a mudança da sorte dos santos, como em 26:18); o sentido de base é o mesmo (miṭat, p.377/PDF429), e o contexto decide.
+
+## 1 Enoque em ge'ez, capítulos 47 a 51: propostas, 11/12/2026
+
+Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas. Formas em uso no rascunho; aprovação de Walber pendente.
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| መሲሕ | masiḥ | ungido | título; o ungido do Senhor dos espíritos | 48:10 | masiḥ, p.363/PDF415 | Traduzido, não transliterado; Messias fica na nota. |
+
+Escolhas contextuais dos capítulos 47 a 51: ኀበረ, unir-se (p.257/PDF309); አስተብቍዐ, suplicar (p.100/PDF152); ፀርአ, ser anulado (p.151/PDF203); ትዕግሥት, paciência (p.59/PDF111); ዐውድ, círculo (p.77/PDF129); ተፈቅደ, ser requerido (p.163/PDF215); ነቅዕ, pl. አንቅዕት, fonte (p.399/PDF451); ተኈለቈ, ser contado (p.261/PDF313); ተአምር, sinal (48:3); በትር, cajado, e ተመርጐዘ, apoiar-se (p.358/PDF410); ፍኖት, pl. ፍናው, caminho (p.163/PDF215); ትሑታነ ፡ ገጽ, baixos de face (p.572/PDF624); ወደየ, lançar (p.605/PDF657); ሣዕር, erva (p.525/PDF577); ዐረር, chumbo (p.71/PDF123); ውዕየ, arder (p.603/PDF655); ተሰጥመ, afundar (p.518/PDF570); አሰር, rastro (p.45/PDF97); ተመጠወ, receber, tomar (p.374/PDF426); ጽላሎት, sombra (p.555/PDF607); አለበወ, dar entendimento (p.306/PDF358); ኖመ, dormir (p.409/PDF461); በክ, vão (p.94/PDF146); ዘገበ, acumular (p.632/PDF684); እኪት, mal; ማኅፀንት, o que foi confiado (p.335/PDF387); ፈደየ, pagar, restituir (p.155/PDF207); ዘፈነ, dançar (p.632/PDF684); ሐርጌ, pl. ሐራጊት, carneiro (p.242/PDF294); ወግር, pl. አውግር, colina (p.608/PDF660); አንፈርዐፀ, saltar (p.165/PDF217); መሐስዕ, cabrito (p.337/PDF389); ሐሊብ, leite (p.229/PDF281).
+
+Variações registradas: ማኅደር fica morada; em 48:1 o plural ወማኅደሪሆሙ dá as moradas deles, como em 39:4 e 41:2. ብዙኅ fica muito, muita (48:1 e 50:3).

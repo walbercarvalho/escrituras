@@ -1189,3 +1189,13 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Dúvidas [?]: 2 (43:4 ምስለ ፡ ዘዚአሆሙ; 44:1 ኀዲገ ፡ ምስሌሆሙ), em REVISAO-PENDENTE (geez-43-4, geez-44-1).
 - Pendente: a forma portuguesa de ወልደ ፡ ሰብእ (F95), sem resposta até aqui; 46:2, 46:3 e 46:4 levam o marcador {F95}.
 - Arquivos: enoque-42.md a enoque-46.md; _trabalho/cap42 a cap46; scripts/trocas.py; fonte/henoch-043 e 045; GLOSSARIO.md; REVISAO-PENDENTE.md; PROGRESSO.md.
+
+## 11/12/2026: 1 Enoque em ge'ez, capítulos 47 a 51 (etapa 8, lote 3)
+
+- Fonte: _trabalho/fonte/henoch-047.txt a henoch-051.txt, 28 versículos, conferidos palavra por palavra na imagem de Dillmann 1851, p. 26-28 / PDF 32-34, a 3x, com as letras duvidosas ampliadas de 7x a 8x. Aparato p. 13 / PDF 129, linhas 10 a 32: todas as variantes entraram nas notas.
+- Trocas F37: X58 (50:1, መዋዕ por መዋዕል) e X59 (51:4, ያንፈርዕፅ por ያንፈርዕፁ), com cap50 e cap51/retificacoes-transcricao.json. verificar.py: 1060 versículos, 146 trocas, 0 erros.
+- Análise e primeiro português antes do apoio, como no lote 2.
+- Leitor independente (Fable 5.2, em dois agentes, 47-49 e 50-51): 33 propostas, conferidas uma a uma, todas aceitas, duas em parte. Mudanças principais: 48:1 e não é contada, as moradas deles; 48:7 o odiaram e o desprezaram, este mundo de injustiça; 48:8 que a possuem, a terra seca; 48:10 o negaram, o Senhor dos espíritos; 50:1 reviravolta; 51:3 lhe deu [isso]; 51:4 os montes dançarão; linhas do aparato citadas uma adiante, corrigidas.
+- Dúvida [?]: 1 (48:7 ወፈቃዴ), em REVISAO-PENDENTE (geez-48-7). Vírgula dupla em 48:7 e 48:8, deixada por um script de correção, retirada.
+- Pendente: 48:2 leva o marcador {F95}.
+- Arquivos: enoque-47.md a enoque-51.md; _trabalho/cap47 a cap51; scripts/trocas.py; fonte/henoch-050 e 051; GLOSSARIO.md; REVISAO-PENDENTE.md; PROGRESSO.md.

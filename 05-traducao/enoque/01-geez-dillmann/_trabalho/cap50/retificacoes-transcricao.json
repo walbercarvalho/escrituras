@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 50,
+  "versiculo": 1,
+  "forma_recebida": "መዋዕ",
+  "forma_trabalho": "መዋዕል",
+  "contexto": "ወብርሃነ ፡ መዋዕል ፡ ዲቤሆሙ ፡ የኀድር",
+  "fonte": "Dillmann 1851, PDF 33, linha 32 do corpo; p. 27 impressa",
+  "passos_F37": [
+   "imagem ampliada a 7x: as duas metades da linha mostram መዋዕል inteiro, com o ል no fim da primeira metade e de novo no começo da segunda",
+   "aparato p. 13 impressa / PDF 129: sem lema para a palavra",
+   "dicionário: መዋዕል, plural de ዕለት, dias, a mesma forma de 47:1, 47:3 e 48:8; መዋዕ sozinho não é forma do nome",
+   "registro: troca X58 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "letra final omitida na transcrição digital",
+  "efeito_no_sentido": "a luz dos dias; sem a letra a palavra não existe",
+  "data": "11/12/2026"
+ }
+]

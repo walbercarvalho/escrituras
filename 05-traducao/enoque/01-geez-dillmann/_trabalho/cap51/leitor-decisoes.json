@@ -1,0 +1,36 @@
+{
+ "data": "11/12/2026",
+ "arquivo": "leitor-independente.md",
+ "decisoes": [
+  {
+   "n": 1,
+   "decisao": "aceita",
+   "conferencia": "አድባር é montes no livro"
+  },
+  {
+   "n": 2,
+   "decisao": "aceita",
+   "conferencia": "ሖረ é ir e አንሶሰወ é andar no glossário; irão e andarão"
+  },
+  {
+   "n": 3,
+   "decisao": "aceita",
+   "conferencia": "lhe deu [isso]"
+  },
+  {
+   "n": 4,
+   "decisao": "aceita",
+   "conferencia": "ከመ com subjuntivo é para que; texto e nota"
+  },
+  {
+   "n": 5,
+   "decisao": "aceita em parte",
+   "conferencia": "o texto fica com o que deve, e a nota dá o literal do verbete, o que paga, o que restitui"
+  },
+  {
+   "n": 6,
+   "decisao": "aceita",
+   "conferencia": "nota sobre ይወፅእ no singular"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 51,
+  "versiculo": 4,
+  "forma_recebida": "ያንፈርዕፅ",
+  "forma_trabalho": "ያንፈርዕፁ",
+  "contexto": "ወአውግርኒ ፡ ያንፈርዕፁ ፡ ከመ ፡ መሐስዕ",
+  "fonte": "Dillmann 1851, PDF 34, linha 17 do corpo; p. 28 impressa",
+  "passos_F37": [
+   "imagem ampliada a 8x: a última letra tem o traço da segunda ordem no meio da haste direita; o ፅ de ይወፅእ (51:3), na linha anterior da mesma página, tem só a marca no alto",
+   "aparato p. 13 impressa / PDF 129, linhas 31 e 32 do corpo: sem lema para a palavra",
+   "dicionário: ʾanfarʿaṣa, saltar, pular, dançar (Leslau p.165/PDF217); o sujeito ወአውግር, as colinas, é plural, como ይዘፍኑ, dançarão, no mesmo versículo",
+   "registro: troca X59 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "ordem vocálica trocada na transcrição digital",
+  "efeito_no_sentido": "saltarão (plural); o singular não concorda com as colinas",
+  "data": "11/12/2026"
+ }
+]
