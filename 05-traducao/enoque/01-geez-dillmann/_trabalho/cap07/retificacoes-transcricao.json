@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 7,
+  "versiculo": 2,
+  "forma_recebida": "ዐበይተ",
+  "forma_trabalho": "ዐቢይተ",
+  "contexto": "ረዓይተ ፡ ዐበይተ",
+  "fonte": "Dillmann 1851, p. 4 impressa / PDF 10, linha 5",
+  "passos_F37": [
+   "imagem ampliada: a segunda letra é ቢ, com o traço no pé, diferente do በ de በበ na mesma linha",
+   "aparato p. 4 impressa / PDF 120, Cap. 7, V. 2: só o lema ፲፻ (A); nenhum lema para esta palavra",
+   "dicionário: Leslau p.55/PDF107, ʿabiy; a forma recebida também é registrada, como plural, e a troca segue o impresso",
+   "registro: página e linha acima"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida; LET não conferida para esta palavra",
+  "motivo": "erro da transcrição digital; o impresso é claro",
+  "efeito_no_sentido": "nenhum: grandes nos dois casos",
+  "data": "10/12/2026"
+ }
+]

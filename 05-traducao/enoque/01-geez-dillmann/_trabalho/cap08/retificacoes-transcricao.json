@@ -1,0 +1,38 @@
+[
+ {
+  "capitulo": 8,
+  "versiculo": 2,
+  "forma_recebida": "ዓቢይ",
+  "forma_trabalho": "ዐቢይ",
+  "contexto": "ርስዐት ፡ ዓቢይ",
+  "fonte": "Dillmann 1851, p. 4 impressa / PDF 10, linha 16 do corpo (ርስዐት ፡ ዐቢ / ይ)",
+  "passos_F37": [
+   "imagem ampliada: a primeira letra é U sem perna, igual ao ዐ de ርስዐት na mesma linha e diferente do ዓ de ዓለም no começo da linha",
+   "aparato p. 4 impressa / PDF 120, Cap. 8, V. 2: sem lema para a palavra",
+   "dicionário: Leslau p.55/PDF107, ʿabiy, com ʿ (ዐ)",
+   "registro: página e linha acima; apontada pelo leitor independente (cap08/leitor-independente.md, proposta 4)"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida; LET não conferida para esta palavra",
+  "motivo": "erro da transcrição digital; o impresso é claro",
+  "efeito_no_sentido": "nenhum: grande nos dois casos",
+  "data": "10/12/2026"
+ },
+ {
+  "capitulo": 8,
+  "versiculo": 3,
+  "forma_recebida": "ስብዓታተ",
+  "forma_trabalho": "ስብዐታተ",
+  "contexto": "ፈትሐ ፡ ስብዓታተ",
+  "fonte": "Dillmann 1851, p. 4 impressa / PDF 10, linha 18",
+  "passos_F37": [
+   "imagem ampliada: a terceira letra é ዐ, em forma de U sem perna; no impresso o ዕ tem forma de O com traço, o ዐ forma de U e o ዓ forma de U com perna",
+   "aparato p. 4 impressa / PDF 120, Cap. 8, V. 3: B ሱብዐታተ; nenhum lema traz ዓ",
+   "dicionário: Leslau p.483/PDF535, sbʿ II, səbʿ e masābəʿ, com ʿ (ዐ)",
+   "registro: página e linha acima"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida; LET não conferida para esta palavra",
+  "motivo": "erro da transcrição digital; o impresso é claro",
+  "efeito_no_sentido": "nenhum: encantamentos nos dois casos",
+  "data": "10/12/2026"
+ }
+]

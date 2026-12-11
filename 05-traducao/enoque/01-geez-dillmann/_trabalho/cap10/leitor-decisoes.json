@@ -1,0 +1,101 @@
+{
+ "data": "10/12/2026",
+ "arquivo": "leitor-independente.md",
+ "decisoes": [
+  {
+   "n": 1,
+   "decisao": "aceita",
+   "conferencia": "impresso PDF 12, linha 22 do corpo: ይተክሉ com ክ, diferente de ትተከል (linha 26); aparato PDF 121, linha 33: E ይተከሉ com ከ; Leslau p.573/PDF625 aberto: takala 'plant', tatakla 'pass. of takala'; 10:16 plantarão; E10-N07 e análise corrigidas"
+  },
+  {
+   "n": 2,
+   "decisao": "aceita",
+   "conferencia": "aparato PDF 121, linha 20, ampliado 9x: D ወይክድኖ; E10-N02 e análise corrigidas"
+  },
+  {
+   "n": 3,
+   "decisao": "aceita",
+   "conferencia": "aparato PDF 121, linha 28, ampliado 9x: V. 10. c. BC. ወከመሂ; E10-N04 e análise corrigidas"
+  },
+  {
+   "n": 4,
+   "decisao": "aceita",
+   "conferencia": "texto ወኢይደግም; Leslau p.126/PDF178 aberto: dagama + verb expresses 'again, a second time'; 10:22 e não tornará [a acontecer] que eu envie; E10-N09 corrigida"
+  },
+  {
+   "n": 5,
+   "decisao": "aceita",
+   "conferencia": "10:9 eles, e eles mesmos, por matança; F51"
+  },
+  {
+   "n": 6,
+   "decisao": "aceita",
+   "conferencia": "aparato PDF 122, linhas 4 e 5, ampliadas 9x: CD: አይኅ pro አይኃ; E10-N09 corrigida"
+  },
+  {
+   "n": 7,
+   "decisao": "aceita",
+   "conferencia": "aparato PDF 121, linha 32, ampliado 9x: c. E: ግቡር; E10-N07 corrigida"
+  },
+  {
+   "n": 8,
+   "decisao": "aceita",
+   "conferencia": "aparato PDF 121, linha 25, ampliado 9x: CE ለመንዚራን; E10-N04 e análise corrigidas"
+  },
+  {
+   "n": 9,
+   "decisao": "aceita",
+   "conferencia": "aparato PDF 122, linha 5: E ለዓለመ ፡ ዓለም; E10-N09 e análise corrigidas"
+  },
+  {
+   "n": 10,
+   "decisao": "aceita",
+   "conferencia": "aparato PDF 121, linha 27: deest, ወ legitur; E10-N04 e análise corrigidas"
+  },
+  {
+   "n": 11,
+   "decisao": "aceita como dúvida",
+   "conferencia": "aparato PDF 121, linha 18, ampliado 9x: a quarta letra parece ሰ e a quinta é የ, como no texto; nota E10-N01 dá ለአርሰየላልዩር [?]; glossário corrigido"
+  },
+  {
+   "n": 12,
+   "decisao": "aceita",
+   "conferencia": "aparato PDF 121, linha 21, ampliado 9x: BE ወበዕለተ, com ተ liso; E10-N02 e análise corrigidas"
+  },
+  {
+   "n": 13,
+   "decisao": "aceita",
+   "conferencia": "aparato PDF 121, linha 31, ampliado 9x: C ወአኃጕሎሙ, a terceira letra com perna; E10-N06 e análise corrigidas"
+  },
+  {
+   "n": 14,
+   "decisao": "aceita em nota",
+   "conferencia": "ያምልኩ com ም de sexta ordem é subjuntivo; texto fica, nota E10-N09 corrigida"
+  },
+  {
+   "n": 15,
+   "decisao": "aceita",
+   "conferencia": "10:14 arderá [?] e se corromperá, como os outros imperfeitos do capítulo; REVISAO-PENDENTE geez-10-14 atualizada"
+  },
+  {
+   "n": 16,
+   "decisao": "aceita",
+   "conferencia": "pronome de objeto restituído: 10:4 disse-lhe ..., a Rufael; 10:7 que eu a vivificarei, a terra; 10:9 e 10:11 disse-lhe; 10:15 os oprimiram, aos humanos"
+  },
+  {
+   "n": 17,
+   "decisao": "aceita",
+   "conferencia": "ትውልደ ፡ ትውልድ fica gerações de geração em 10:14 e 10:22"
+  },
+  {
+   "n": 18,
+   "decisao": "aceita",
+   "conferencia": "linhas do aparato nas notas E10-N01 a E10-N09 passam à contagem do aplinha.py (cabeçalho = linha 1), conferidas em recortes ampliados das PDF 121 e 122"
+  },
+  {
+   "n": 19,
+   "decisao": "aceita",
+   "conferencia": "Leslau p.573/PDF625 aberto: matḥət, matḥəta; nota E10-N05 e análise corrigidas"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+# 1 Enoque em ge'ez, capítulo 9: leitor independente
+
+Data: 10/12/2026. Leitura de enoque-09.md contra _trabalho/fonte/henoch-009.txt e contra a imagem de Dillmann 1851, p. 4 impressa / PDF 10, linhas 24 a 34, e p. 5 impressa / PDF 11, linhas 2 a 16, e do aparato, p. 5 impressa / PDF 121, linhas 4 a 17. Só propostas; nenhum outro arquivo foi alterado.
+
+Contagem das linhas: a do script aplinha.py, em que o cabeçalho da página é a linha 1. Por essa contagem o Cap. 9 do aparato começa na linha 4 e acaba na 17 (as notas contam uma linha a mais em alguns pontos).
+
+O que foi aberto: PDF 10, linhas 17 a 34 em metades a 4x. PDF 11, linhas 1 a 20 em metades a 4x; linha 11 a 12x. PDF 121, linhas 1 a 20 a 4,5x; linhas 8 e 16 a 14x; linhas 9, 12 e 16 a 9x. Leslau 1987 em imagem: PDF 123 (p.71), PDF 550 (p.498), PDF 535 (p.483). Não abri Knibb, 4Q201 nem as demais páginas de Leslau citadas.
+
+## Propostas
+
+| nº | versículo | o que está no texto | proposta | fonte | grau |
+|---|---|---|---|---|---|
+| 1 | 9:10, nota E09-N08 e análise | "9:10, a, B ነፋሳት, ventos, em lugar de ነፍሳት, almas" | A forma de B no aparato é ነፍሳተ: a segunda letra é o mesmo ፍ de ነፍስ (linha 8 do aparato) e do ነፍሳት do texto, e a última é ተ, a cruz lisa, sem o topo dobrado do ት. Não é ventos; é almas no estado construto, almas de. Em B a frase é as almas dos que morreram. Corrigir a nota e a análise. | Dillmann PDF 121 / p. 5, linha 16 ("V. 10. a. B:"), a 9x e 14x; comparação com a linha 8 (D: ነፍስ) e com o texto, PDF 11, linha 11 | erro (na nota) |
+| 2 | 9:10 | ነፍሳት ፡ እለ ፡ ሞቱ = "as almas dos que morreram" | O impresso tem ነፍሳት, com ት, sem a marca do construto, e እለ é o relativo: as almas que morreram. A nota já dá esse literal, mas o texto traz dos, palavra a mais e fora de colchetes, e o resultado coincide com a leitura do códice B (proposta 1), que não é a do texto. O literal se entende. Proposta: "clamam as almas que morreram", com a variante de B na nota; ou [d]os entre colchetes. | Dillmann PDF 11 / p. 5, linha 11 (ይጸርሑ ፡ ነፍሳት ፡ እለ), a 12x | erro (palavra acrescentada sem colchetes) |
+| 3 | 9:6, nota E09-N06 e análise | "9:6, b, BC acrescentam ኵሉ depois de ወአግሀደ" | A palavra do aparato é ኵሎ, com ሎ (o anel no alto da perna), diferente do ኵሉ que está na mesma linha, uma entrada antes (V. 5, BC: ወክሡት ፡ ኵሉ, com o traço no pé). É o acusativo: em BC, e manifestou todas as coisas escondidas do mundo. Corrigir a forma. | Dillmann PDF 121 / p. 5, linha 12 ("V. 6. b. BC:"), a 9x | erro (na nota) |
+| 4 | 9:3 | አብኡ ፡ ለነ ፡ ፍትሐ = "Fazei entrar por nós o julgamento" | ለነ é para nós, e assim está em 6:2 (escolhamos para nós, geremos para nós). "Por nós" pode ser lido como por meio de nós. Proposta: "para nós" (mesma palavra, mesmo português). | Dillmann PDF 10 / p. 4, linhas 29 e 30 (አብ / ኡ ፡ ለነ ፡ ፍትሐ); enoque-06.md, 6:2 | dúvida |
+| 5 | 9:4, nota E09-N04 e análise | "cd, E ለትውልድ em lugar de ውስተ ፡ ኵሉ ፡ ትውልደ" | Na imagem a última letra da forma de E é igual à última de ትውልደ, citada logo depois na mesma entrada: parece ለትውልደ, no construto, como pede o ዓለም que vem a seguir. Reabrir com ampliação antes de trocar a nota. | Dillmann PDF 121 / p. 5, linha 9 ("E: ... pro ውስተ ፡ ኵሉ ፡ ትውልደ"), a 9x | dúvida (na nota) |
+| 6 | 9:3 e 9:10, notas E09-N03 e E09-N08 | ይሰክዩ = "queixam-se", com remissão a sakaya II | Em 9:3 o verbo vem com ለክሙ (a vós) e em 9:10 com እስከ ፡ አንቀጸ ፡ ሰማይ, sem objeto direto. Na mesma página Leslau tem sakaya I, "have recourse to (by prayers), appeal", que ele identifica com sakaya II. Uma linha na nota com esse segundo sentido (recorrem a vós, apelam); o texto pode ficar. É a proposta 5 do capítulo 7. | Leslau p.498/PDF550, coluna esquerda (sakaya I) e coluna direita (sakaya II) | dúvida |
+| 7 | 9:1 | ሐወጹ ፡ ሚካኤል ... ወኡርያን ፡ እምሰማይ = "olharam do céu Mikael ... e Uryan" | No ge'ez do céu vem depois dos quatro nomes. O português pode guardar a ordem: "olharam Mikael e Gabrel e Suryan e Uryan do céu". | Dillmann PDF 10 / p. 4, linhas 24 e 25 | estilo |
+
+## Itens da lista de conferência
+
+1. Cada ወ tem o seu "e": sem proposta. v.1: 6; v.2: 1; v.3: 1; v.4: 8; v.5: 5; v.6: 1; v.7: 1; v.8: 4; v.9: 3; v.10: 4; v.11: 5. Todos no português. Os v. 5 (ገበርከ) e 6 (ርኢኬ) começam sem ወ e o português começa sem "e".
+2. Preposição repetida, partículas, objetos e dativos: proposta 4. No resto nada caiu: በዲበ duas vezes em 9:1; ለ antecipado três vezes em 9:4; ውስተ ፡ ኵሉ ፡ ትውልደ ፡ ዓለም duas vezes; ምስሌሆን ፡ ምስለ; ሎን; -ኬ de ርኢኬ (pois, F68); -ሰ de ወአንስትሰ (porém); ወይእዜኒ como E agora (locução fixa, F67); ወሀብኮ; ዘትነግረነ; ንረስዮሙ; ኅቡረ duas vezes.
+3. Pessoa, número, tempo e voz: sem proposta. ርኢ imperativo singular; ወሀብኮ segunda pessoa; ይትገበራ feminino plural; መልአት feminino singular; ተአምር segunda pessoa; ንረስዮሙ primeira plural; a passagem da terceira para a segunda pessoa em 9:4 está no português. ዘይትከዐው e ዘይትገበር de 9:1 no passado do relato (dito na nota).
+4. Palavra acrescentada em colchetes: proposta 2 (dos). [é], [está], [és], [o], [para], [estão] marcados.
+5. Nada pulado, nada acrescentado, versículos não fundidos: sem proposta. Números na margem: PDF 10, ፪ linha 27, ፫ linha 28, ፬ linha 30, ፭ linha 34; PDF 11, ፮ linha 4, ፯ linha 6, ፰ linha 7, ፱ linha 10, ፲ linha 11, ፲፩ linha 14. O አንተ do fim de 9:4 vem antes do ። no impresso (linha 34), como no arquivo.
+6. Ge'ez do arquivo igual à fonte de trabalho e ao impresso: sem proposta. Por script, os 11 versículos de henoch-009.txt estão idênticos em enoque-09.md. Trocas F37 conferidas: ዐመፃ em 9:1 (PDF 10, linha 26) e 9:6 (PDF 11, linha 5), ኵሉ em 9:4 (PDF 10, linhas 32 e 33). ነፍሳተ em 9:3 e ነፍሳት em 9:10, como no arquivo.
+7. Citações de Leslau, por amostragem (3 abertas): conferem p.71/PDF123 (ʿərāq, "emptiness, nakedness; with possessive suffix pronouns: (he, she) naked, bare, empty, empty-handed, devoid, alone, merely"), p.498/PDF550 (sakaya II) e p.483/PDF535 (səbḥat, "glory, glorification, praise, hymn, majesty, splendor"; səbbuḥ, "praised, glorified, celebrated, honored, glorious").
+8. Variantes do aparato: propostas 1, 3 e 5. As outras conferem com a PDF 121: V. 1 a AE አሜሃ, a nota de Dillmann sobre ሩፋኤል depois de ወገብርኤል, ab AE ወሱርያል, b A ወኡርያል, c E ዲበ por በዲበ (priore); V. 2 a E ጽራኆሙ; V. 3 b D ነፍስ; V. 4 a BC ንጉሥ, c CDE ስብሐቲሁ, de D sem as palavras de ውስተ a ወስቡሕ, e B ወአንተ ፡ ቡሩክ por ወቡሩክ, e a nota sobre o አንተ final; V. 5 b BC ወክሡት ፡ ኵሉ; V. 8 abc D ወሖረ, ወሰከበ, ወረኵሰ, ወአግሀደ, b E sem ኅቡረ, bc B ለእልኩ por ምስለ ፡ እልኩ; V. 9 a B ወአንስት, AE ወአንስትኒ, ab B ምድር ፡ ኵላ, b D ሀመፃ; V. 11 a A sem ኵሎ, b D ትነግረነ, E ወምንተ. Sem entrada para o v. 7. Nenhuma entrada ficou fora das notas. As linhas 2 e 3 da mesma página, acima do Cap. 9, são do capítulo 8 (ver a proposta 1 de _trabalho/cap08/leitor-independente.md).
+
+## Resumo
+
+Propostas: 7. Erro: 3 (variante de B em 9:10, ነፍሳተ e não ventos; dos sem colchetes em 9:10; ኵሎ de BC em 9:6). Dúvida: 3 (por nós ou para nós em 9:3; forma de E em 9:4; segundo sentido de sakaya). Estilo: 1.

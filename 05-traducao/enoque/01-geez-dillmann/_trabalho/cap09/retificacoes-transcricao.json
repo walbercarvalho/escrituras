@@ -1,0 +1,56 @@
+[
+ {
+  "capitulo": 9,
+  "versiculo": 1,
+  "forma_recebida": "ዓመፃ",
+  "forma_trabalho": "ዐመፃ",
+  "contexto": "ወኵሎ ፡ ዓመፃ ፡ ዘይትገበር",
+  "fonte": "Dillmann 1851, p. 4 impressa / PDF 10, linha 25",
+  "passos_F37": [
+   "imagem ampliada: a primeira letra é ዐ, em forma de U sem perna; no impresso o ዕ tem forma de O com traço, o ዐ forma de U e o ዓ forma de U com perna",
+   "aparato p. 5 impressa / PDF 121, Cap. 9, V. 1: nenhum lema para esta palavra",
+   "dicionário: Leslau p.63/PDF115, ʿamaḍā, com ʿ (ዐ)",
+   "registro: página e linha acima"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida; LET não conferida para esta palavra",
+  "motivo": "erro da transcrição digital; o impresso é claro",
+  "efeito_no_sentido": "nenhum: injustiça nos dois casos",
+  "data": "10/12/2026"
+ },
+ {
+  "capitulo": 9,
+  "versiculo": 4,
+  "forma_recebida": "ኵሎ",
+  "forma_trabalho": "ኵሉ",
+  "contexto": "ስብሐቲከ ፡ ውስተ ፡ ኵሎ",
+  "fonte": "Dillmann 1851, p. 4 impressa / PDF 10, linha 31",
+  "passos_F37": [
+   "imagem ampliada: a última letra é ሉ, com o traço a meia altura, igual ao ኵሉ da segunda ocorrência na mesma frase",
+   "aparato p. 5 impressa / PDF 121, Cap. 9, V. 4, cd: E ለትውልድ pro ውስተ ፡ ኵሉ ፡ ትውልደ; o lema traz ኵሉ, como o impresso",
+   "dicionário: Leslau p.281/PDF333, kʷəllu",
+   "registro: página e linha acima"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida; LET não conferida para esta palavra",
+  "motivo": "erro da transcrição digital; o impresso é claro",
+  "efeito_no_sentido": "nenhum: todas nos dois casos",
+  "data": "10/12/2026"
+ },
+ {
+  "capitulo": 9,
+  "versiculo": 6,
+  "forma_recebida": "ዓመፃ",
+  "forma_trabalho": "ዐመፃ",
+  "contexto": "መሀረ ፡ ኵሎ ፡ ዓመፃ",
+  "fonte": "Dillmann 1851, p. 5 impressa / PDF 11, linha 4",
+  "passos_F37": [
+   "imagem ampliada: a primeira letra é ዐ; no impresso o ዕ tem forma de O com traço, o ዐ forma de U e o ዓ forma de U com perna",
+   "aparato p. 5 impressa / PDF 121, Cap. 9, V. 6: só o lema ኵሉ (BC); nenhum lema para esta palavra",
+   "dicionário: Leslau p.63/PDF115",
+   "registro: página e linha acima"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida; LET não conferida para esta palavra",
+  "motivo": "erro da transcrição digital; o impresso é claro",
+  "efeito_no_sentido": "nenhum",
+  "data": "10/12/2026"
+ }
+]

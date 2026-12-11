@@ -1,0 +1,74 @@
+[
+ {
+  "capitulo": 10,
+  "versiculo": 8,
+  "forma_recebida": "ኀጢአተ",
+  "forma_trabalho": "ኃጢአተ",
+  "contexto": "ኵሎ ፡ ኀጢአተ",
+  "fonte": "Dillmann 1851, p. 5 impressa / PDF 11, linha 33",
+  "passos_F37": [
+   "imagem ampliada: a primeira letra é ኃ, com a perna à direita, igual ao ኃ de ኃጣውአ (9:8)",
+   "aparato p. 5 impressa / PDF 121, Cap. 10, V. 8: só o lema በትእምርት (D); nenhum lema para esta palavra",
+   "dicionário: Leslau p.268/PDF320, ḫaṭiʾat; as duas grafias, ኀ e ኃ, são da mesma palavra",
+   "registro: página e linha acima"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida; LET não conferida para esta palavra",
+  "motivo": "erro da transcrição digital; o impresso é claro",
+  "efeito_no_sentido": "nenhum: pecado nos dois casos",
+  "data": "10/12/2026"
+ },
+ {
+  "capitulo": 10,
+  "versiculo": 19,
+  "forma_recebida": "ወኵሎ",
+  "forma_trabalho": "ወኵሉ",
+  "contexto": "ወኵሎ ፡ ዕፀወ",
+  "fonte": "Dillmann 1851, p. 6 impressa / PDF 12, linha 26",
+  "passos_F37": [
+   "imagem ampliada: a última letra é ሉ, com o traço a meia altura",
+   "aparato p. 5-6 impressas / PDF 121-122, Cap. 10, V. 19, ab: D ወኵሉ ፡ ዕፀወ ፡ deest; o lema traz ኵሉ, como o impresso",
+   "dicionário: Leslau p.281/PDF333, kʷəllu",
+   "registro: página e linha acima"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida; LET não conferida para esta palavra",
+  "motivo": "erro da transcrição digital; o impresso é claro",
+  "efeito_no_sentido": "nenhum: todas nos dois casos",
+  "data": "10/12/2026"
+ },
+ {
+  "capitulo": 10,
+  "versiculo": 19,
+  "forma_recebida": "መስፈርተ",
+  "forma_trabalho": "መስፈርት",
+  "contexto": "መስፈርተ ፡ ኤልያስ",
+  "fonte": "Dillmann 1851, p. 6 impressa / PDF 12, linha 30",
+  "passos_F37": [
+   "imagem ampliada: a última letra é ት, sexta ordem, igual ao ት do primeiro መስፈርት na mesma frase",
+   "aparato p. 5-6 impressas / PDF 121-122: nenhum lema para esta palavra",
+   "dicionário: Leslau p.489/PDF541, masfart",
+   "registro: página e linha acima"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida; LET não conferida para esta palavra",
+  "motivo": "erro da transcrição digital; o impresso é claro",
+  "efeito_no_sentido": "nenhum: medida nos dois casos",
+  "data": "10/12/2026"
+ },
+ {
+  "capitulo": 10,
+  "versiculo": 20,
+  "forma_recebida": "ኀጢአት",
+  "forma_trabalho": "ኃጢአት",
+  "contexto": "እምኵሉ ፡ ኀጢአት",
+  "fonte": "Dillmann 1851, p. 6 impressa / PDF 12, linha 32",
+  "passos_F37": [
+   "imagem ampliada: a primeira letra é ኃ, como em 10:8",
+   "aparato p. 6 impressa / PDF 122: nenhum lema para esta palavra",
+   "dicionário: Leslau p.268/PDF320",
+   "registro: página e linha acima"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida; LET não conferida para esta palavra",
+  "motivo": "erro da transcrição digital; o impresso é claro",
+  "efeito_no_sentido": "nenhum",
+  "data": "10/12/2026"
+ }
+]

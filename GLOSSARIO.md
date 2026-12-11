@@ -1624,3 +1624,30 @@ Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas; Lexi
 Nomes reutilizados sem nova grafia: Amlak (2:2), Danel (ዳንኤል, 6:7; o de Jubileus 4:20 é outra pessoa).
 
 Escolhas contextuais dos capítulos 2 a 6: ሐጋይ, verão (Leslau p.228/PDF280), e ክረምት, inverno (p.292/PDF344), como em Jubileus, com o sentido estação seca e estação das chuvas em nota; ክረምት pode ser ano (3:1, nota). ብርሃናት, luzeiros (2:1). ተዐደወ, afastar-se com እም- (2:1, como Jubileus 5:19) e transgredir sem complemento (5:4) (Leslau p.56/PDF108). ዕፀው, árvores (p.57/PDF109). ምጽላል, abrigo, e ጽላሎት, sombra (p.555/PDF607). እግዚእ, Senhor (5:4; p.210/PDF262), distinto do vocativo Egzio. ሐመልማል, verde (p.233/PDF285). ረሲዕ, impiedade (5:8; p.474/PDF526), família de ረሲዓን, ímpios; o sentido esquecimento fica em nota. ዋዕይ, calor (wʿy, p.603/PDF655), e ሙቀት, quentura (mwq, muqat, p.375/PDF427), distintos em 4:1. ተሐጕሉ, pereceram (taḥagʷla, p.215/PDF267), 5:5. ወአመሂ, e também quando (ʾama, p.21/PDF73), 5:8. ተኰነነ, ser punido (5:9; p.287/PDF339). መልአክ, chefe em 6:3 e 6:7 (መልአኮሙ, ለመላእክቲሆሙ), por contexto (p.303/PDF355); anjo nos demais lugares. ፈዳዪ, o que paga (6:3; fadaya, p.155/PDF207). ተዋገዘ, ligar-se por anátema, e አውገዘ, anatematizar (6:4-6; p.609/PDF661). ምክር, conselho, como em Jubileus 10:22. Detalhes em 05-traducao/enoque/01-geez-dillmann/_trabalho/cap02 a cap06/analise.md.
+
+## 1 Enoque em ge'ez, capítulos 7 a 11: propostas, 10/12/2026
+
+Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas. Nomes pela regra única. Formas em uso no rascunho; aprovação de Walber pendente.
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ሚካኤል | mikāʾel | Mikael | anjo (Miguel no leitor) | 9:1 | sem verbete (nome) | Forma tradicional no leitor, como Miguel em 4Q201 (Mikhael). |
+| ገብርኤል | gabrəʾel | Gabrel | anjo (Gabriel no leitor) | 9:1 | sem verbete (nome) | ር, sexta ordem antes de ኤ, muda. |
+| ሱርያን | suryān | Suryan | anjo | 9:1 | sem verbete (nome) | AE ወሱርያል. Knibb Suriel (outro manuscrito). |
+| ኡርያን | ʾuryān | Uryan | anjo | 9:1 | sem verbete (nome) | A ወኡርያል. |
+| ሩፋኤል | rufāʾel | Rufael | anjo (Rafael no leitor) | 10:4 | sem verbete (nome) | Também acrescentado em 9:1 por dois códices B (nota de Dillmann). |
+| አዛዝኤል | ʾazāzʾel | Azazel | anjo | 8:1 | sem verbete (nome) | ዝ, sexta ordem antes de ኤ, muda. |
+| አርስየላልዩር | ʾarsəyālālyur | Arsyalalyur | anjo | 10:1 | sem verbete (nome) | A ለአርሰየላልዩር [?] (quarta letra incerta no aparato). |
+| ዱዳኤል | dudāʾel | Dudael | lugar | 10:4 | sem verbete (nome) | |
+| አሜዛራክ | ʾamezārāk | Amezarak | anjo | 8:3 | sem verbete (nome) | A አሚዛራክ. |
+| አርማሮስ | ʾarmāros | Armaros | anjo | 8:3 | sem verbete (nome) | A አርምርስ (como Armers de 6:7), C አርማኖስ. |
+| በረቅዓል | baraqʿāl | Baraqal | anjo | 8:3 | sem verbete (nome) | AB ወበርቅዓል, DE ወበረቀዓል. |
+| ኮከብኤል | kokabʾel | Kokabel | anjo | 8:3 | sem verbete (nome) | ብ, sexta ordem antes de ኤ, muda. A ወአኪቤኤል (Akibeel, 6:7). |
+| ጥምኤል | ṭəmʾel | Temel | anjo | 8:3 | sem verbete (nome) | ጥ, sexta ordem pronunciada; ም muda. Distinto de Tamiel (ጣሚኤል, 6:7). |
+| አስራድኤል | ʾasrādʾel | Asradel | anjo | 8:3 | sem verbete (nome) | |
+
+Nomes reutilizados sem nova grafia: Semyaza (9:7, 10:11), Lamek (10:1), Egziabher (10:9), Teguhan (ትጉሃን, Vigilantes, 10:7).
+
+Escolhas contextuais dos capítulos 7 a 11: ስብዐት, encantamento, e መሳብዕያን, encantadores (Leslau p.483/PDF535); ፃማ, labor (p.558/PDF610); ሰከየ, queixar-se (p.498/PDF550; recorrer, apelar, sakaya I, em nota); ዐመፃ, injustiça, e ዐማፅያን, injustos (p.63/PDF115); ግፍዕ, opressão, distinta de ዐመፃ (p.183/PDF235); ርስዐት, impiedade, como ረሲዕ (p.473/PDF525); ዘምዎ, fornicação, palavra distinta de ዝሙት (p.640/PDF692); ርኵስ, impureza; ገዓር, gemido, distinto de ጽራኅ, clamor (p.174-175/PDF226-227); ሐወጸ, olhar (p.250/PDF302); ተውላጥ, mudança (p.614/PDF666); ረዓይያነ ፡ ከዋክብት, observadores das estrelas, distinto de ረዓይት, gigantes (p.280/PDF332); መንዝራን, bastardos (p.353/PDF405); ምኑናን, rejeitados (p.350/PDF402); ተውኔት, folia [?] (p.615/PDF667); መትሕት, debaixo de (10:12) e abismo (10:13) (p.573/PDF625); አውግር, colinas (p.608/PDF660); ኃሤት, regozijo, e ፍሥሓ, alegria (p.247/PDF299); ርትዕ, retidão (p.476/PDF528); እልፍ, dez mil (p.19/PDF71); ምክያድ, lagar (p.301/PDF353); መዛግብት, tesouros (p.633/PDF685); ሱቱፋን, companheiros (p.517/PDF569); ትውልደ ፡ ትውልድ, gerações de geração (10:14, 10:22); ተከለ, plantar, ativo com ክ (ይተክሉ, plantarão, 10:16 e 10:19), e ተተክለ, ser plantado, com ከ (ትተከል, 10:18) (p.573/PDF625); ደገመ com outro verbo, de novo (10:22; p.126/PDF178).
+
+Variações registradas: ገዳም, deserto em 10:4 (lugar desabitado onde Azazel fica preso; Leslau p.183/PDF235), campo em Jubileus. ኤልያስ, azeitonas em 10:19 (a medida pede o fruto; Leslau p.21/PDF73), oliveira em Jubileus 17:10.

@@ -1,0 +1,41 @@
+{
+ "data": "10/12/2026",
+ "arquivo": "leitor-independente.md",
+ "decisoes": [
+  {
+   "n": 1,
+   "decisao": "aceita",
+   "conferencia": "aparato PDF 121, linhas 2 e 3, ampliadas 10x e 18x: A ወአኪቤኤል pro ወኮከብኤል; d, A ወጠሚኤል; E ርእየ; C forma sem ል final, lida ወአስሬዱኤ com dúvida em ሬ e ዱ; E08-N04 e E08-N06 corrigidas"
+  },
+  {
+   "n": 2,
+   "decisao": "aceita em parte",
+   "conferencia": "aparato PDF 120, linha 28, ampliado 18x: a primeira palavra é ክቡር, como propõe o leitor; a terceira letra da segunda se lê ሬ, com o anel no pé, e não ሩ: lema ክቡር ፡ ወኅሬይ; E08-N02 e análise corrigidas"
+  },
+  {
+   "n": 3,
+   "decisao": "aceita",
+   "conferencia": "aparato PDF 120, linha 29, ampliado 18x: ወዘመዉ; E08-N03 e análise corrigidas, com o sentido e fornicaram"
+  },
+  {
+   "n": 4,
+   "decisao": "aceita",
+   "conferencia": "impresso PDF 10, linha 16 do corpo: ዐቢ / ይ sem perna; troca F37 X25 registrada em scripts/trocas.py e retificacoes-transcricao.json; cortar.py e verificar.py: 111 trocas, 0 erros"
+  },
+  {
+   "n": 5,
+   "decisao": "aceita",
+   "conferencia": "vírgula posta em 8:1 (de toda pedra, preciosa e escolhida); leitura comparativa registrada em E08-N02"
+  },
+  {
+   "n": 6,
+   "decisao": "aceita",
+   "conferencia": "Leslau p.280/PDF332 aberto em imagem: (raʾāye kokab 'astrologer'), (ḥassābe kawākəbt), (rəʾya kokabt); E08-N04 e análise corrigidas"
+  },
+  {
+   "n": 7,
+   "decisao": "aceita com correção",
+   "conferencia": "Leslau p.640/PDF692 ampliado: o verbete imprime zamməwo 'fornication' (nem zəmmawo nem zəmməwo); nota, análise e termos corrigidos para zamməwo"
+  }
+ ]
+}

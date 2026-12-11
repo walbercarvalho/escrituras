@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 11,
+  "versiculo": 2,
+  "forma_recebida": "ወርትዐ",
+  "forma_trabalho": "ወርትዕ",
+  "contexto": "ሰላም ፡ ወርትዐ",
+  "fonte": "Dillmann 1851, p. 7 impressa / PDF 13, linha 10",
+  "passos_F37": [
+   "imagem ampliada: a última letra é ዕ; no impresso o ዕ tem forma de O com traço, o ዐ forma de U e o ዓ forma de U com perna",
+   "aparato p. 6 impressa / PDF 122, Cap. 11, V. 2: só o lema ይኩኑ (C); nenhum lema para esta palavra",
+   "dicionário: Leslau p.476/PDF528, rətʿ, com ʿ na sexta ordem",
+   "registro: página e linha acima"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida; LET não conferida para esta palavra",
+  "motivo": "erro da transcrição digital; o impresso é claro",
+  "efeito_no_sentido": "nenhum: retidão nos dois casos",
+  "data": "10/12/2026"
+ }
+]
