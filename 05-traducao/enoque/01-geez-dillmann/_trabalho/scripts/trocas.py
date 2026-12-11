@@ -100,7 +100,25 @@ EXTRA = [(40, "ርኢኢኩ", "ርኢኩ", "X01",
          (32, "አድባ ፡ ር", "አድባር", "X46",
           "32:2: HaCohen separa a palavra com ፡; a impressão (PDF 24) traz አድባር sem separador (etapa 7, cap32/retificacoes-transcricao.json)"),
          (36, "በበ ፡ ፩እምእልኩ", "በበ፩ ፡ እምእልኩ", "X47",
-          "36:3: HaCohen põe ፡ antes do numeral; a impressão (PDF 25) traz በበ ፩ ፡ እምእልኩ, com o separador depois de ፩, e o lema do aparato é በበ፩ (etapa 7, leitor independente; cap36/retificacoes-transcricao.json)")]
+          "36:3: HaCohen põe ፡ antes do numeral; a impressão (PDF 25) traz በበ ፩ ፡ እምእልኩ, com o separador depois de ፩, e o lema do aparato é በበ፩ (etapa 7, leitor independente; cap36/retificacoes-transcricao.json)"),
+         (37, "ይኀይስ", "ይኄይስ", "X48",
+          "37:3: HaCohen tem ይኀይስ; a impressão (PDF 26) traz o ኄ de quinta ordem, com o anel; o lema do aparato (A ይኄይሱ) tem a mesma ordem (etapa 8, cap37/retificacoes-transcricao.json)"),
+         (38, "በኀጢአቶሙ", "በኃጢአቶሙ", "X49",
+          "38:1: HaCohen tem በኀጢአቶሙ; a impressão (PDF 26) traz ኃ de quarta ordem, com a perna de ኃጥኣን da mesma linha (etapa 8, cap38/retificacoes-transcricao.json)"),
+         (39, "አቦ ፡ ማኅለቅት", "አልቦ ፡ ማኅለቅት", "X50",
+          "39:11: HaCohen tem አቦ; a impressão (PDF 28) traz አልቦ (etapa 8, cap39/retificacoes-transcricao.json)"),
+         (41, "ኅብኣቲሆሙ", "ኅቡኣቲሆሙ", "X51",
+          "41:1: HaCohen tem ኅብኣቲሆሙ; a impressão (PDF 29) traz ኅቡኣቲሆሙ, como ኅቡአተ de 41:3 (etapa 8, cap41/retificacoes-transcricao.json)"),
+         (41, "ስብሕ", "ስቡሕ", "X52",
+          "41:5: HaCohen tem ስብሕ; a impressão (PDF 29) traz ስቡሕ, como X42 (etapa 8, cap41/retificacoes-transcricao.json)"),
+         (39, "ወ፩ ፡ ይከውን", "ወ፩ይከውን", "X53",
+          "39:1: HaCohen põe ፡ depois do numeral; a impressão (PDF 27) traz ወ ፩ ይከውን sem separador (etapa 8, cap39/retificacoes-transcricao.json)"),
+         (41, "፩ ፡ ምስለ", "፩ምስለ", "X54",
+          "41:5: HaCohen põe ፡ depois do numeral; a impressão (PDF 29) traz ፩ ምስለ sem separador (etapa 8, cap41/retificacoes-transcricao.json)"),
+         (41, "፩ ፡ ለካልኡ", "፩ለካልኡ", "X55",
+          "41:7: HaCohen põe ፡ depois do numeral; a impressão (PDF 29) traz ፩ ለካልኡ sem separador, e o lema do aparato é ፩ለካልኡ (etapa 8, cap41/retificacoes-transcricao.json)"),
+         (41, "ምድር ፡ የኅድር", "ምድር ፡ የኀድር", "X56",
+          "41:4: HaCohen tem የኅድር; a impressão (PDF 29, linha 18 do corpo) traz የኀድር, de primeira ordem, como o lema de D (የኀድሩ); achado do leitor independente (etapa 8, cap41/retificacoes-transcricao.json)")]
 
 def trocas(cap, t):
     """Lista de (ini, fim, forma_trabalho, id) no texto t de HaCohen do capítulo, em ordem."""

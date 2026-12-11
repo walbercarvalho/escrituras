@@ -1728,3 +1728,20 @@ Escolhas contextuais dos capítulos 32 a 36: ካሐካሐ, além de (kahaka, p.2
 Plantas, especiarias e tempo, traduzidos pelo nome português: ሰንበልት, nardo (p.505/PDF557); ቅድው, puro (p.423/PDF475); ፐፐረ, pimenta (p.413/PDF465); ሐመረ ፡ ጽራእ, alfarrobeira (p.234/PDF286; p.563/PDF615; a segunda letra de ጽራእ não se distingue de ሬ no impresso, fica a forma recebida); ቍር, frio (p.443/PDF495); በረድ, granizo (p.103/PDF155); አስሐትያ, neve (p.42/PDF94); ሐመዳ, geada (p.232/PDF284); os dois últimos verbetes se sobrepõem e Knibb os lê na ordem inversa.
 
 Variações registradas: ስቡሕ fica glorificado quando é louvor a Deus ou ao seu nome (9:4, 14:21) e glorioso quando é aspecto ou qualidade (24:2, 32:3, 34:1, 36:4). ሠናይ fica belo para aspecto e fruto (24:4, 32:4, 32:5) e bom para fragrância e odor (25:4, 32:3); በሠናይ, com bem (25:3, 34:3). መንገለ é para o lado; በመንገለ, pelo lado (34:2).
+
+## 1 Enoque em ge'ez, capítulos 37 a 41: propostas, 11/12/2026
+
+Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas. Nomes pela regra única. Formas em uso no rascunho; aprovação de Walber pendente.
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ፋኑኤል | fānuʾel | Fanuel | anjo, o quarto da presença | 40:9 | sem verbete (nome) | Nome novo; Fanuel no leitor. |
+| ምሳሌ | məssāle | parábola | parábola, semelhança; nome das três partes do livro | 37:5 | Leslau p.365/PDF417 | Em 43:4 A traz ምሳለ, a semelhança, que Knibb segue. |
+| እግዚአ ፡ መናፍስት | ʾəgziʾa manāfəst | Senhor dos espíritos | título de Deus nas Parábolas | 37:2 | ʾəgziʾ e manfas, já no glossário | Título; minúscula em espíritos. |
+| ኅሩይ | ḫəruy | o Escolhido | título no singular, ao lado dos escolhidos (ኅሩያን) | 40:5 | ḫarya, escolher, p.265/PDF317 | Em 45:3-4 Deus o chama meu Escolhido. |
+
+Nomes reutilizados sem nova grafia: Yared, Malalel, Qaynan, Henos, Set e Adam (37:1, formas de Jubileus 4); Mikael, Rufael e Gabrel (40:9).
+
+Escolhas contextuais dos capítulos 37 a 41: የብስ, terra seca (yabs, p.626/PDF678); ጥበብ, sabedoria (p.585/PDF637); ካልእ, outro, e segundo na série de visões e vozes (p.282/PDF334); ሀለየ, pensar (p.262/PDF314); ማኅበር, congregação (p.256/PDF308); ስቁል, pl. ስቁላን, suspenso (p.509/PDF561); ምዕራፍ, lugar de repouso (p.69/PDF121); ተሀወከ, ser sacudido (p.220/PDF272); አስተምሀረ, implorar misericórdia (p.336/PDF388); አዚዝ, com አ no impresso (ዐዚዝ no Leslau), poderoso (p.81/PDF133); ደቂቅ, filhos (p.140/PDF192); ቅንዐት, zelo (p.433/PDF485); ጕጕዓ, inquietação (p.184/PDF236); ሀውክ, perturbação (p.220/PDF272); መሠጠ, arrebatar (p.369/PDF421); ምስካብ, leito (p.496/PDF548); ሃይማኖት, fé (p.221/PDF273); ተለሐየ, resplandecer (p.312/PDF364); ከናፍር, lábios (p.287/PDF339); ማኅለቅት, fim (p.261/PDF313); ጕንዱይ, longo, e ወጕንዱየ, longamente (p.197/PDF249); መንፈሳት, espíritos, plural ao lado de መናፍስት; ትእልፊት, miríade (p.19/PDF71); ሐሳብ, conta (p.245/PDF297); ሰይጣናት, satãs, plural comum de ሰይጣን (p.522/PDF574); አስተዋደየ, acusar (p.605/PDF657); ሕማም, doença (p.233/PDF285); ቍስል, ferida (p.446/PDF498); ንስሓ, arrependimento (p.402/PDF454); ተስፋ, esperança (p.490/PDF542); ይደለዉ, ser pesado, e መዳልው, balança (tadalwa, madālǝw, p.132/PDF184); ሰሐበ, arrastar (p.492/PDF544); መባርቅት, relâmpagos (p.106/PDF158); ፀበል, pó (p.546/PDF598); ጸግበ, saciar-se (p.549/PDF601); ዕፁው, pl. ዕፅዋን, fechado (p.75/PDF127); ጊሜ, névoa (p.193/PDF245); ምሕዋር, percurso (p.249/PDF301); ምርዋጽ, corrida (p.477/PDF529); ብዑል, rico, com [?] (p.84/PDF136); መሐላ, juramento (p.335/PDF387); አኰቴት, ação de graças, e አእኰተ, dar graças (p.16/PDF68); ምያጤ, volta dos astros (p.377/PDF429).
+
+Variações registradas: ገጽ fica face nas expressões de presença (à face deles, 38:2; a face dos santos, 38:4) e rosto quando é o rosto do próprio Henok (14:24, 39:14). ውስተ fica em, e ዲበ, sobre (39:5, na terra).

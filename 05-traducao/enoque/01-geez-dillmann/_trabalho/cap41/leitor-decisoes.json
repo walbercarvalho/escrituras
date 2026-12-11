@@ -1,0 +1,51 @@
+{
+ "data": "11/12/2026",
+ "arquivo": "leitor-independente.md",
+ "decisoes": [
+  {
+   "n": 1,
+   "decisao": "aceita",
+   "conferencia": "impresso PDF 29, linha 18 do corpo, ampliado a 8x: የኀድር com ኀ liso, sem o gancho do ኅ de ለኅሩያን na mesma página; troca X56 em trocas.py e cap41/retificacoes-transcricao.json; cortar.py e verificar.py: 142 trocas, 0 erros; sentido igual"
+  },
+  {
+   "n": 2,
+   "decisao": "aceita",
+   "conferencia": "ይደለዉ tem ለ de primeira ordem, como ይሰደዱ (41:2); Leslau p.132/PDF184 registra tadalwa, ser pesado; o t assimila-se ao d; texto passa a são pesados, com nota"
+  },
+  {
+   "n": 3,
+   "decisao": "aceita",
+   "conferencia": "aparato PDF 128, linha 3 do corpo, relido a 5x: D መባርቅተ; nota corrigida"
+  },
+  {
+   "n": 4,
+   "decisao": "aceita",
+   "conferencia": "mesma linha: D ነፋሳተ, com ተ liso; nota corrigida"
+  },
+  {
+   "n": 5,
+   "decisao": "aceita",
+   "conferencia": "aparato PDF 128, linha 8 do corpo, relido a 5x: E ዘኀደሩ pro ዘነበሩ, com o pé do ሩ nas duas; a frase sobre lema no singular sai da nota"
+  },
+  {
+   "n": 6,
+   "decisao": "aceita",
+   "conferencia": "aparato PDF 128, linha 10 do corpo, relido a 5x: C ወእምድኅረ, ረ liso; nota corrigida"
+  },
+  {
+   "n": 7,
+   "decisao": "aceita",
+   "conferencia": "mesma linha: CD ይኔጽሮ, com o anel do ሮ; [?] retirado da nota"
+  },
+  {
+   "n": 8,
+   "decisao": "aceita",
+   "conferencia": "ፀበለ ፡ ምድር em estado construto não mostra o caso; nota acrescenta a leitura com o pó da terra como sujeito; o [?] continua"
+  },
+  {
+   "n": 9,
+   "decisao": "aceita",
+   "conferencia": "aparato PDF 128 relido: 41:3-4 nas linhas 2 a 7, 41:5-7 nas linhas 7 a 12; notas acertadas"
+  }
+ ]
+}

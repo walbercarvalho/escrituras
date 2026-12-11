@@ -1,0 +1,92 @@
+[
+ {
+  "capitulo": 41,
+  "versiculo": 1,
+  "forma_recebida": "ኅብኣቲሆሙ",
+  "forma_trabalho": "ኅቡኣቲሆሙ",
+  "contexto": "ኵሎ ፡ ኅቡኣቲሆሙ ፡ ለሰማያት",
+  "fonte": "Dillmann 1851, PDF 29, linha 4 do corpo; p. 23 impressa",
+  "passos_F37": [
+   "imagem ampliada a 12x: ቡ com o traço à direita, igual ao de ኅቡአተ (41:3)",
+   "aparato p. 11 impressa / PDF 127: sem lema para a palavra",
+   "dicionário: ḫəbuʾ, escondido, Leslau p. 255 / PDF 307",
+   "registro: troca X51 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "ordem vocálica trocada na transcrição digital, como X39",
+  "efeito_no_sentido": "nenhum; seus segredos",
+  "data": "11/12/2026"
+ },
+ {
+  "capitulo": 41,
+  "versiculo": 5,
+  "forma_recebida": "ስብሕ",
+  "forma_trabalho": "ስቡሕ",
+  "contexto": "ወግብአቶሙ ፡ ስቡሕ",
+  "fonte": "Dillmann 1851, PDF 29, linha 20 do corpo; p. 23 impressa",
+  "passos_F37": [
+   "imagem ampliada a 12x: ቡ com o traço à direita",
+   "aparato p. 12 impressa / PDF 128: sem lema para a palavra",
+   "dicionário: səbuḥ, glorioso, Leslau p. 483 / PDF 535, verbete aberto no capítulo 24",
+   "registro: troca X52 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "ordem vocálica trocada na transcrição digital, como X42",
+  "efeito_no_sentido": "nenhum; glorioso",
+  "data": "11/12/2026"
+ },
+ {
+  "capitulo": 41,
+  "versiculo": 5,
+  "forma_recebida": "፩ ፡ ምስለ",
+  "forma_trabalho": "፩ምስለ",
+  "contexto": "የዐቅቡ ፡ ፩ምስለ ፡ ካልኡ",
+  "fonte": "Dillmann 1851, PDF 29, linha 22 do corpo; p. 23 impressa",
+  "passos_F37": [
+   "imagem ampliada a 12x: ፩ ምስለ sem separador depois do numeral",
+   "aparato p. 12 impressa / PDF 128: sem lema para o trecho",
+   "dicionário: não se aplica; é o separador",
+   "registro: troca X54 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "separador acrescentado depois do numeral na transcrição digital",
+  "efeito_no_sentido": "nenhum",
+  "data": "11/12/2026"
+ },
+ {
+  "capitulo": 41,
+  "versiculo": 7,
+  "forma_recebida": "፩ ፡ ለካልኡ",
+  "forma_trabalho": "፩ለካልኡ",
+  "contexto": "ወበሌሊት ፡ ፩ለካልኡ ፡ ይኔጽር",
+  "fonte": "Dillmann 1851, PDF 29, linha 27 do corpo; p. 23 impressa",
+  "passos_F37": [
+   "imagem ampliada a 12x: ፩ ለካልኡ sem separador depois do numeral",
+   "aparato p. 12 impressa / PDF 128: lema ፩ለካልኡ ፡ ይኔጽር (E), sem separador",
+   "dicionário: não se aplica; é o separador",
+   "registro: troca X55 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "separador acrescentado depois do numeral na transcrição digital",
+  "efeito_no_sentido": "nenhum",
+  "data": "11/12/2026"
+ },
+ {
+  "capitulo": 41,
+  "versiculo": 4,
+  "forma_recebida": "የኅድር",
+  "forma_trabalho": "የኀድር",
+  "contexto": "ወደመና ፡ ዚአሁ ፡ እምላዕለ ፡ ምድር ፡ የኀድር ፡ እምቅድመ ፡ ዓለም",
+  "fonte": "Dillmann 1851, PDF 29, linha 18 do corpo; p. 23 impressa",
+  "passos_F37": [
+   "imagem ampliada a 8x e 12x: o signo é ኀ liso, sem o gancho da sexta ordem que o ኅ de ለኅሩያን (41:2) e de ኅቡአተ (41:3) traz na mesma página",
+   "aparato p. 12 impressa / PDF 128, linha 7 do corpo: lema de D, የኀድሩ, com ኀ de primeira ordem",
+   "dicionário: ኀደረ, habitar, verbo de ማኅደር, morada (glossário, Leslau p.258/PDF310); a mesma forma የኀድሩ, com ኀ, está em 37:2 e 38:2",
+   "registro: troca X56 em scripts/trocas.py; achado do leitor independente"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "ordem vocálica trocada na transcrição digital, como X49",
+  "efeito_no_sentido": "nenhum; habita",
+  "data": "11/12/2026"
+ }
+]

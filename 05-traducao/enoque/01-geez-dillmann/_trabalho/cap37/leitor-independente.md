@@ -1,0 +1,10 @@
+# 1 Enoque em ge'ez, capítulo 37: leitor independente
+
+Data: 11/12/2026. Li enoque-37.md contra a fonte de trabalho (fonte/henoch-037.txt) e contra o impresso de Dillmann: PDF 26, do título ክፍል ፡ ፴፯ até የብሰ ።, que no recorte são as linhas 9 a 20 contando o cabeçalho como 1 (linhas 8 a 19 do corpo), a 3x em duas metades por linha; ampliei a 6x ካልአ (linha 8 do corpo), ጥበበ (linha 16) e የብሰ (linha 19). O aparato foi lido no PDF 126, linhas 28 a 31 do corpo, a 4x. A fonte confere com o impresso em todas as palavras: letras, ordens vocálicas, separadores e ፫ምሳሌ sem ፡ depois do numeral (37:5). Os números de versículo da margem (፪ a ፭) caem nas linhas em que os versículos começam. No português, cada ወ tem o seu "e" (37:3 e 37:4 começam sem ወ no impresso e no português), os sufixos que antecipam o nome estão lá (ርእሱ ፡ ለነገረ, ርእሳ ፡ ለጥበብ, እብሎሙ ፡ ለእለ), እም de እምቅድመ e de እምኔሁ aparece, as pessoas e os tempos dos verbos conferem (አንሣእኩ, እነግር, ኢንከልእ na primeira do plural, ኢተውህበኒ com o sufixo). Os sete nomes da genealogia seguem o GLOSSARIO.md (Henok, Yared, Malalel, Qaynan, Henos, Set, Adam). As variantes das notas conferem com o aparato no lema, nas siglas e na letra da linha: 37:1 a, A ካልእ; 37:2 b, D እብል sine ወ; c, A ደኃርት; 37:3 b, A ይኄይሱ; AB ወደኃርያንሰ; 37:4 b, AE ቅድመ sine እም; 37:5 a, A ወአንሰ pro ወአነ; b, E ዲበ ፡ የብስ pro የብሰ. Não abri o apoio inglês nem o Leslau.
+
+## Propostas
+
+| nº | versículo | o que está no texto | proposta | fonte | grau |
+|---|---|---|---|---|---|
+| 1 | 37:3 | "e aos últimos também não reteremos" | ደኃርያንሂ não tem ለ nem a marca de acusativo (seria ደኃርያነሂ); o "a" de "aos" é acréscimo do português. Escrever "e [a]os últimos também" ou dizer na nota E37-N02 que a forma é a do nominativo e que a leitura como destinatário é escolha | impresso, PDF 26, linha 14 do corpo (3x) | a considerar |
+| 2 | notas E37-N02 e E37-N03 | linhas do aparato: "28 a 30" para 37:2-3 e "30 e 31" para 37:4-5 | 37:2-3 ocupa as linhas 28 e 29 do corpo (V. 2 na 28; c, A ደኃርት, V. 3 e AB ወደኃርያንሰ na 29); "V. 4. b. AE" começa no fim da linha 29 e o lema ቅድመ está na 30: 37:4-5 nas linhas 29 a 31 | aparato, PDF 126, linhas 28 a 31 do corpo (4x) | a considerar |

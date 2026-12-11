@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 38,
+  "versiculo": 1,
+  "forma_recebida": "በኀጢአቶሙ",
+  "forma_trabalho": "በኃጢአቶሙ",
+  "contexto": "ኃጥኣን ፡ በኃጢአቶሙ",
+  "fonte": "Dillmann 1851, PDF 26, linha 22 do corpo; p. 20 impressa",
+  "passos_F37": [
+   "imagem ampliada a 12x: perna da quarta ordem igual à de ኃጥኣን na mesma linha",
+   "aparato p. 11 impressa / PDF 127: sem lema para a palavra",
+   "dicionário: ḫaṭiʾat, pecado, Leslau p. 268 / PDF 320, que registra ḫaṭiʾat",
+   "registro: troca X49 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "ordem vocálica trocada na transcrição digital, como X20, X23 e X26",
+  "efeito_no_sentido": "nenhum; por seus pecados",
+  "data": "11/12/2026"
+ }
+]

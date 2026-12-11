@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 37,
+  "versiculo": 3,
+  "forma_recebida": "ይኀይስ",
+  "forma_trabalho": "ይኄይስ",
+  "contexto": "እሉ ፡ ቀዳሚ ፡ ይኄይስ ፡ ብሂል",
+  "fonte": "Dillmann 1851, PDF 26, linha 14 do corpo; p. 20 impressa",
+  "passos_F37": [
+   "imagem ampliada a 12x e 18x: anel da quinta ordem à direita da letra; comparado com የኀድሩ (37:2) e com o ኒ de ዘተውህበኒ na mesma página. ነ e ኀ não se distinguem no tipo; fica a consoante recebida, muda só a ordem",
+   "aparato p. 10 impressa / PDF 126: lema ይኄይሱ (A), com a mesma quinta ordem",
+   "dicionário: ḫesa, ser melhor, Leslau p. 270 / PDF 322",
+   "registro: troca X48 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "ordem vocálica trocada na transcrição digital",
+  "efeito_no_sentido": "nenhum; é melhor",
+  "data": "11/12/2026"
+ }
+]

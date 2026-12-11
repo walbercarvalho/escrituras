@@ -1,0 +1,38 @@
+[
+ {
+  "capitulo": 39,
+  "versiculo": 1,
+  "forma_recebida": "ወ፩ ፡ ይከውን",
+  "forma_trabalho": "ወ፩ይከውን",
+  "contexto": "ወ ፩ ይከውን ፡ ዘርኦሙ",
+  "fonte": "Dillmann 1851, PDF 27, linha 7 do corpo; p. 21 impressa",
+  "passos_F37": [
+   "imagem ampliada a 12x: ወ ፩ ይከውን sem separador depois do numeral",
+   "aparato p. 11 impressa / PDF 127: sem lema para o trecho",
+   "dicionário: não se aplica; é o separador",
+   "registro: troca X53 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "separador acrescentado depois do numeral na transcrição digital",
+  "efeito_no_sentido": "nenhum",
+  "data": "11/12/2026"
+ },
+ {
+  "capitulo": 39,
+  "versiculo": 11,
+  "forma_recebida": "አቦ ፡ ማኅለቅት",
+  "forma_trabalho": "አልቦ ፡ ማኅለቅት",
+  "contexto": "ወበቅድሜሁ ፡ አልቦ ፡ ማኅለቅት",
+  "fonte": "Dillmann 1851, PDF 28, linha 2 do corpo; p. 22 impressa",
+  "passos_F37": [
+   "imagem ampliada a 14x: o ል entre አ e ቦ está nítido",
+   "aparato p. 11 impressa / PDF 127: sem lema para a palavra",
+   "dicionário: ʾalbo, não há, Leslau p. 18 / PDF 70; አቦ, pai, não faz sentido na frase",
+   "registro: troca X50 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "letra omitida na transcrição digital",
+  "efeito_no_sentido": "muda: não há fim, e não pai fim",
+  "data": "11/12/2026"
+ }
+]

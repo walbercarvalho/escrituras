@@ -1166,3 +1166,15 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Leitor do livro (F45): nomes/enoque-geez.tsv com Zutel e Ertra; gerados enoque-leitura-fluida.html, enoque-leitura.html e a estante (36 capítulos, 247 unidades, 31 marcas de dúvida).
 - Arquivos: enoque-32.md a enoque-36.md; _trabalho/cap32 a cap36; scripts/trocas.py; fonte/henoch-032 e 036; verificacao.txt; GLOSSARIO.md; REVISAO-PENDENTE.md; PROGRESSO.md; leitores HTML.
 - Etapa 7 concluída: capítulos 2 a 36 em sete lotes. Pendências: as dúvidas [?] do livro e a aprovação de Walber dos nomes e termos propostos. Próxima: etapa 8, capítulos 37 a 71 (Parábolas), em sessão nova.
+
+## 11/12/2026: 1 Enoque em ge'ez, capítulos 37 a 41 (etapa 8, lote 1)
+
+- Fonte: _trabalho/fonte/henoch-037.txt a henoch-041.txt, 44 versículos, conferidos palavra por palavra na imagem de Dillmann 1851, p. 20-23 / PDF 26-29, a 3x, com as letras duvidosas ampliadas de 6x a 12x. Aparato p. 10-12 / PDF 126-128: todas as variantes entraram nas notas. Os títulos ክፍል não entram no texto. As linhas do impresso de 37 a 39 nas análises foram acertadas pelo leitor independente.
+- Trocas F37: X48 a X55 na conferência e X56 (41:4, የኅድር na transcrição, የኀድር no impresso, achada pelo leitor), com cap37, cap38, cap39 e cap41/retificacoes-transcricao.json. verificar.py: 1060 versículos, 142 trocas, 0 erros.
+- Análise em capNN/analise.md, com a cobertura das palavras conferida por script e cerca de quarenta e cinco verbetes de Leslau abertos em imagem antes de citar.
+- Primeiro português antes do apoio (primeiro-rascunho.json). Knibb (PDF 16-19 do apoio) não mostrou omissão; as diferenças de interpretação estão nas notas (38:2 weighed; 39:3 clouds; 39:7 a leitura de CE; 40:7 Satans; 41:9 judge).
+- Leitor independente (Fable 5.2, em dois agentes, 37-39 e 40-41, depois de um primeiro que travou sem gravar): 22 propostas em capNN/leitor-independente.md, conferidas uma a uma (leitor-decisoes.json): 21 aceitas, 1 rejeitada (39:14, rosto; ገጽ fica face nas expressões de presença e rosto quando é o rosto de Henok, como em 14:24). Mudaram o texto: 37:3 [a]os últimos; 38:1 pelo pecado deles; 39:5 na terra; 41:1 são pesados (tadalwa, Leslau p.132/PDF184). Mudaram as notas: lemas do aparato C መንፈሳተ (39:12), AE አእላፋት (40:1), D መባርቅተ e ነፋሳተ (41:3), E ዘኀደሩ (41:5), C ወእምድኅረ e CD ይኔጽሮ (41:7), todos relidos em imagem; linhas do aparato em 37, 40 e 41.
+- Dúvidas [?]: 4 (37:3 sintaxe; 37:4 ኢተውህበኒ; 41:3 o pó da terra; 41:5 ብዑል), em REVISAO-PENDENTE (geez-37-3, geez-37-4, geez-41-3, geez-41-5). Três dúvidas de leitura do aparato fecharam com a releitura.
+- Nome novo pela regra única: Fanuel (ፋኑኤል). Yared, Malalel, Qaynan, Henos, Set e Adam seguem Jubileus 4. Pergunta F95 (o título ወልደ ፡ ሰብእ) enviada à sessão que coordena; o capítulo 46 espera a resposta.
+- Leitor do livro (F45): nomes/enoque-geez.tsv com os sete nomes; gerados enoque-leitura-fluida.html, enoque-leitura.html e a estante.
+- Arquivos: enoque-37.md a enoque-41.md; _trabalho/cap37 a cap41; scripts/trocas.py; fonte/henoch-037, 038, 039 e 041; verificacao.txt; GLOSSARIO.md; REVISAO-PENDENTE.md; PROGRESSO.md; leitores HTML.
