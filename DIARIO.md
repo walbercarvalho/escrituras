@@ -1077,5 +1077,5 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Dúvidas [?]: 1:2 distantes; 1:3 com aquele que sairá; 1:8 brilhará (ወይሀርህ sem raiz nos dicionários). Em REVISAO-PENDENTE (geez-1-2, geez-1-3, geez-1-8).
 - Glossário: nomes reutilizados (Henok, Egziabher, Amlak, Sina, Teguhan) e uma proposta, o Santo e Grande (ቅዱስ ፡ ወዐቢይ).
 - Leitor do livro e estante (F45): entram no fim do primeiro lote, na etapa 7.
-- Parada do AGENTS.md no primeiro capítulo: aguarda Walber ajustar o estilo (etapa 6).
+- Parada do AGENTS.md no primeiro capítulo: Walber aprovou o estilo sem ajustes (F94, etapa 6). Próxima: etapa 7.
 

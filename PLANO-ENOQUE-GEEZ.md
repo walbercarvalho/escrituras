@@ -33,8 +33,8 @@ Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026)
 | 3 | Numerar os versículos pela margem de Dillmann e preparar o arquivo de trabalho, um versículo por linha | Claude | 2 h 30 | ~1 h 15, aproximado | 0,6–1 milhão | Sonnet 5.5 (feito) | feita: 1060 versículos em _trabalho/fonte, um por linha; junção igual a HaCohen letra por letra; 28 cortes e 4 cabeçalhos fixados na imagem; nenhuma margem ilegível; Charles com o mesmo total e contagem diferente em 6 e 28 (_trabalho/tabela-versiculos.md) |
 | 4 | Conferir na imagem de Dillmann as 97 diferenças entre HaCohen e a LET (em paralelo à 3) | Claude | 45 min | ~1 h 15, aproximado | 150–250 mil | Opus 5.5 (feito) | feita: 85 com a LET, 10 com HaCohen, 1 com nenhuma, 1 dúvida (registro em _trabalho/diferencas) |
 | 5 | Capítulo 1: análise, Leslau, tradução, conferência, variantes e 4Q201 em nota | Claude | 1 h | ~55 min, aproximado | 200–350 mil | Opus 5.5 (Fable 5.2 no leitor) | feita: 9 versículos em enoque-01.md, 12 notas, 3 dúvidas [?], 1 troca F37 |
-| 6 | Walber ajusta o estilo do capítulo 1 | Walber | 15 min | | | | próxima |
-| 7 | Livro dos Vigilantes, 2 a 36, sete lotes, com leitor independente e leitor do livro por lote | Claude | 5 h | | 2,5–3,5 milhões | Opus 5.5 (Fable 5.2 no leitor), sessão nova | |
+| 6 | Walber ajusta o estilo do capítulo 1 | Walber | 15 min | ~5 min | | | feita: estilo aprovado (F94) |
+| 7 | Livro dos Vigilantes, 2 a 36, sete lotes, com leitor independente e leitor do livro por lote | Claude | 5 h | | 2,5–3,5 milhões | Opus 5.5 (Fable 5.2 no leitor), sessão nova || próxima |
 | 8 | Livro das Parábolas, 37 a 71, sete lotes | Claude | 5 h | | 2,5–3,5 milhões | Opus 5.5 (Fable 5.2 no leitor), sessão nova | |
 | 9 | Livro astronômico, 72 a 82, três lotes | Claude | 2 h 30 | | 1–1,5 milhão | Opus 5.5 (Fable 5.2 no leitor), sessão nova | |
 | 10 | Livro dos Sonhos, 83 a 90, dois lotes | Claude | 2 h 30 | | 1–1,5 milhão | Opus 5.5 (Fable 5.2 no leitor), sessão nova | |
