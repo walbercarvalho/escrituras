@@ -1,0 +1,92 @@
+[
+ {
+  "capitulo": 5,
+  "versiculo": 1,
+  "forma_recebida": "ይትክደኑ",
+  "forma_trabalho": "ይትከደኑ",
+  "contexto": "ይትክደኑ",
+  "fonte": "Dillmann 1851, p. 2 impressa / PDF 8, fim da linha 19 e começo da linha 20 (recorte img/v1.png, 9x)",
+  "passos_F37": [
+   "imagem ampliada: a segunda letra é ከ, de primeira ordem, diferente do ክ de ኢትክሉ (linha 17). Leitor independente do lote (cap03/05/06 leitor-independente.md) apontou; conferido de novo na imagem em 10/12/2026",
+   "aparato p. 4 impressa / PDF 120, Cap. 5, V. 1: lemas ከመ e ለእሎንቱ; nenhum lema para esta palavra",
+   "dicionário: Leslau p.275/PDF327, kadana, cobrir; takadna, takadana, ser coberto, cobrir-se; ይትከደኑ é o imperfeito de takadana, com ከ; a nota E05-N01 já usava essa forma",
+   "registro: página e linha acima"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida; LET não conferida para esta palavra",
+  "motivo": "erro comum às duas transcrições digitais; o impresso é claro",
+  "efeito_no_sentido": "nenhum: cobrem-se nos dois casos",
+  "data": "10/12/2026"
+ },
+ {
+  "capitulo": 5,
+  "versiculo": 4,
+  "forma_recebida": "እላ",
+  "forma_trabalho": "አላ",
+  "contexto": "እላ ፡ ተዐደውክሙ",
+  "fonte": "Dillmann 1851, p. 2 impressa / PDF 8, linhas do v. 4 (26 a 29)",
+  "passos_F37": [
+   "imagem ampliada: a primeira letra é አ, igual à de አላ em 5:2 e 5:8",
+   "aparato p. 4 impressa / PDF 120, Cap. 5, V. 4: lemas አንትሙሰ, እግዚአብሔር, ርኵስት; nenhum lema para esta palavra",
+   "dicionário: ʾallā, mas, conjunção (forma de 5:2 e 5:8); a forma recebida እላ é o relativo plural, que não cabe na frase",
+   "registro: página e linhas acima"
+  ],
+  "testemunhos": "HaCohen e LET trazem a forma recebida; o impresso traz a forma de trabalho",
+  "motivo": "erro comum às duas transcrições digitais; o impresso é claro",
+  "efeito_no_sentido": "a forma recebida daria que (plural); a do impresso é mas",
+  "data": "10/12/2026"
+ },
+ {
+  "capitulo": 5,
+  "versiculo": 4,
+  "forma_recebida": "ላዐለ",
+  "forma_trabalho": "ላዕለ",
+  "contexto": "ላዐለ ፡ ዕበየ",
+  "fonte": "Dillmann 1851, p. 2 impressa / PDF 8, linhas do v. 4",
+  "passos_F37": [
+   "imagem ampliada: a segunda letra é ዕ, distinta do ዐ de ተዐደውክሙ na mesma frase",
+   "aparato p. 4 impressa / PDF 120: nenhum lema para esta palavra",
+   "dicionário: lāʿla, sobre, contra (Leslau p.304/PDF356, lāʿla, com sufixos lāʿle-)",
+   "registro: página e linhas acima"
+  ],
+  "testemunhos": "HaCohen e LET trazem a forma recebida; o impresso traz a forma de trabalho",
+  "motivo": "erro comum às duas transcrições digitais; o impresso é claro",
+  "efeito_no_sentido": "nenhum: contra nos dois casos",
+  "data": "10/12/2026"
+ },
+ {
+  "capitulo": 5,
+  "versiculo": 9,
+  "forma_recebida": "መዋእለ",
+  "forma_trabalho": "መዋዕለ",
+  "contexto": "ኵሎ ፡ መዋእለ ፡ ሕይወቶሙ",
+  "fonte": "Dillmann 1851, p. 3 impressa / PDF 9, linhas do v. 9 (6 a 11)",
+  "passos_F37": [
+   "imagem ampliada: a terceira letra é ዕ, igual à de መዋዕለ (ኍልቈ ፡ መዋዕለ) na mesma frase",
+   "aparato p. 4 impressa / PDF 120, Cap. 5, V. 9: lemas ወኢይትኰነኑ, ወይመውቱ, ይበዝኁ, ዘለዓለም; nenhum lema para esta palavra",
+   "dicionário: Leslau p.603/PDF655, mawāʿəl, dias, tempo",
+   "registro: página e linhas acima"
+  ],
+  "testemunhos": "HaCohen e LET trazem a forma recebida; o impresso traz a forma de trabalho",
+  "motivo": "erro comum às duas transcrições digitais; o impresso é claro",
+  "efeito_no_sentido": "nenhum",
+  "data": "10/12/2026"
+ },
+ {
+  "capitulo": 5,
+  "versiculo": 9,
+  "forma_recebida": "መዋእለ",
+  "forma_trabalho": "መዋዕለ",
+  "contexto": "ኵሉ ፡ መዋእለ ፡ ሕይወቶሙ",
+  "fonte": "Dillmann 1851, p. 3 impressa / PDF 9, linhas do v. 9",
+  "passos_F37": [
+   "imagem ampliada: a terceira letra é ዕ",
+   "aparato p. 4 impressa / PDF 120: nenhum lema para esta palavra",
+   "dicionário: Leslau p.603/PDF655, mawāʿəl",
+   "registro: página e linhas acima"
+  ],
+  "testemunhos": "HaCohen e LET trazem a forma recebida; o impresso traz a forma de trabalho",
+  "motivo": "erro comum às duas transcrições digitais; o impresso é claro",
+  "efeito_no_sentido": "nenhum",
+  "data": "10/12/2026"
+ }
+]

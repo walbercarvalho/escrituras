@@ -1,0 +1,38 @@
+[
+ {
+  "capitulo": 4,
+  "versiculo": 1,
+  "forma_recebida": "ላእሌሃ",
+  "forma_trabalho": "ላዕሌሃ",
+  "contexto": "ፀሐይ ፡ ላእሌሃ ፡ በቅድሜሃ",
+  "fonte": "Dillmann 1851, p. 2 impressa / PDF 8, linha 14",
+  "passos_F37": [
+   "imagem ampliada: a segunda letra é ዕ; comparação com o ዕ de ሥሩዕ (2:1, mesma página): no impresso o ዕ tem forma de O com traço; o ዐ (ወየዐርብ, 2:1) tem forma de U",
+   "aparato p. 4 impressa / PDF 120, Cap. 4, b: A በላዕሌሃ; o lema traz ዕ, como o impresso",
+   "dicionário: lāʿla, lāʿle-, sobre (Leslau p.304/PDF356, lāʿla, com sufixos lāʿle-); a forma com እ não é registrada",
+   "registro: página e linha acima"
+  ],
+  "testemunhos": "HaCohen e LET trazem a forma recebida; o impresso traz a forma de trabalho",
+  "motivo": "erro comum às duas transcrições digitais; o impresso é claro",
+  "efeito_no_sentido": "nenhum: sobre ela nos dois casos",
+  "data": "10/12/2026"
+ },
+ {
+  "capitulo": 4,
+  "versiculo": 1,
+  "forma_recebida": "ዋእያ",
+  "forma_trabalho": "ዋዕያ",
+  "contexto": "በእንተ ፡ ዋእያ",
+  "fonte": "Dillmann 1851, p. 2 impressa / PDF 8, linha 18",
+  "passos_F37": [
+   "imagem ampliada: a segunda letra é ዕ, igual à de ዋዕየ na mesma frase; comparação com o ዕ de ሥሩዕ (2:1, mesma página): no impresso o ዕ tem forma de O com traço; o ዐ (ወየዐርብ, 2:1) tem forma de U",
+   "aparato p. 4 impressa / PDF 120: nenhum lema para esta palavra",
+   "dicionário: Leslau p.603/PDF655, wāʿ(ə)y, calor",
+   "registro: página e linha acima"
+  ],
+  "testemunhos": "HaCohen e LET trazem a forma recebida; o impresso traz a forma de trabalho",
+  "motivo": "erro comum às duas transcrições digitais; o impresso é claro",
+  "efeito_no_sentido": "nenhum: o seu calor nos dois casos",
+  "data": "10/12/2026"
+ }
+]

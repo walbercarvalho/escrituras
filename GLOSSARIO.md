@@ -1593,3 +1593,34 @@ Nomes reutilizados sem nova grafia: Henok (ሄኖክ, 1:1, nota de primeira ocor
 
 Escolhas contextuais do capítulo 1, com a mesma palavra portuguesa de Jubileus onde houve: ምንዳቤ, aflição (Leslau p.348/PDF400); ረሲዓን, ímpios (p.474/PDF526); ኅሩያን, escolhidos (p.265/PDF317); ትዕይንት, acampamento (p.80/PDF132); ፍርሀት ፡ ወረዓድ, temor e tremor (p.459/PDF511); ሣህል, clemência (p.528/PDF580); ፍትሕ, julgamento (p.170/PDF222); ይትዋቀስ, contender (p.616/PDF668); ትእልፈት, miríades (p.19/PDF71); መዓረ ፡ ግራ, cera do favo (p.200/PDF252; p.326/PDF378). Detalhes em 05-traducao/enoque/01-geez-dillmann/_trabalho/cap01/analise.md.
 
+
+## 1 Enoque em ge'ez, capítulos 2 a 6: propostas, 10/12/2026
+
+Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas; Lexicon de Dillmann 1865 onde indicado. Nomes pela regra única (seção de Jubileus 1): primeira ordem a, quinta e, sexta e quando pronunciada e muda quando não. Formas em uso no rascunho; aprovação de Walber pendente. Correspondências com os nomes de 4Q201 iii só nas notas (enoque-06.md, E06-N07).
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ስምያዛ | səmyāzā | Semyaza | chefe dos anjos | 6:3 | sem verbete (nome) | Aramaico Shemichazah (4Q201 iii,6); D ሲሚአዛዝ, E ስሚአዛ. |
+| አርዲስ | ʾardis | Ardis | lugar, o cume do monte Armon | 6:6 | sem verbete (nome) | 4Q201 iii,4 tem no mesmo lugar nos dias de Yared. |
+| አርሞን | ʾarmon | Armon (Hermom) | monte | 6:6 | sem verbete (nome) | Distinto de Ermon (ኤርሞን), Jubileus 29:10: outra letra inicial. |
+| ኡራኪበራሜኤል | ʾurākibarāmeʾel | Urakibarameel | anjo | 6:7 | sem verbete (nome) | Uma palavra no impresso; A ኡራኪበርሜኤል, D ኡራኪበራሚኤል. |
+| አኪቤኤል | ʾakibeʾel | Akibeel | anjo | 6:7 | sem verbete (nome) | O impresso tem ቤ; HaCohen አኪበኤል (troca F37, apontada pelo leitor independente). |
+| ጣሚኤል | ṭāmiʾel | Tamiel | anjo | 6:7 | sem verbete (nome) | E ጣሜኤል. |
+| ራሙኤል | rāmuʾel | Ramuel | anjo | 6:7 | sem verbete (nome) | |
+| ኤዜቄኤል | ʾezeqeʾel | Ezeqeel | anjo | 6:7 | sem verbete (nome) | B አዝቄኤል. |
+| ሰራቁያል | sarāquyāl | Saraquyal | anjo | 6:7 | sem verbete (nome) | AE ሰራቍያል; a terceira letra do impresso não se decide (E06-N07). |
+| አሳኤል | ʾasāʾel | Asael | anjo | 6:7 | sem verbete (nome) | Mesma forma portuguesa do aramaico עסאל. |
+| አርምርስ | ʾarmərs | Armers | anjo | 6:7 | sem verbete (nome) | E አርሞርስ. |
+| በጥረአል | baṭraʾal | Batraal | anjo | 6:7 | sem verbete (nome) | A በጥርአል, B በጥሬአል. |
+| አናንኢ | ʾanānʾi | Anani | anjo | 6:7 | sem verbete (nome) | A አናንእ, DE አናንኤል. |
+| ዘቄቤ | zaqebe | Zaqebe | anjo | 6:7 | sem verbete (nome) | Segunda letra do impresso igual ao ቄ de ኤዜቄኤል. |
+| ሰምሳዌኤል | samsāweʾel | Samsaweel | anjo | 6:7 | sem verbete (nome) | CE ሰምሳፔኤል, D ሰምሳወኤል. |
+| ሰርተኤል | sartaʾel | Sartael | anjo | 6:7 | sem verbete (nome) | A ስርተኤል, B ዕርተኤል. |
+| ጡርኤል | ṭurʾel | Turel | anjo | 6:7 | sem verbete (nome) | |
+| ዮምያኤል | yomyāʾel | Yomyael | anjo | 6:7 | sem verbete (nome) | |
+| አራዝያል | ʾarāzyāl | Arazyal | anjo | 6:7 | sem verbete (nome) | |
+| ሀበይት | ḥabayt, plural de ḥabāyi, com ሀ por ሐ | prefeitos | título dos dezoito | 6:8 | Leslau p.225/PDF277, ḥabaya: ḥabāyi (pl. ḥabayt) chief, prefect, governor | Distinto de chefe (መልአክ). A primeira busca parou em ሀ (L089); REVISAO-PENDENTE geez-6-8 resolvida. |
+
+Nomes reutilizados sem nova grafia: Amlak (2:2), Danel (ዳንኤል, 6:7; o de Jubileus 4:20 é outra pessoa).
+
+Escolhas contextuais dos capítulos 2 a 6: ሐጋይ, verão (Leslau p.228/PDF280), e ክረምት, inverno (p.292/PDF344), como em Jubileus, com o sentido estação seca e estação das chuvas em nota; ክረምት pode ser ano (3:1, nota). ብርሃናት, luzeiros (2:1). ተዐደወ, afastar-se com እም- (2:1, como Jubileus 5:19) e transgredir sem complemento (5:4) (Leslau p.56/PDF108). ዕፀው, árvores (p.57/PDF109). ምጽላል, abrigo, e ጽላሎት, sombra (p.555/PDF607). እግዚእ, Senhor (5:4; p.210/PDF262), distinto do vocativo Egzio. ሐመልማል, verde (p.233/PDF285). ረሲዕ, impiedade (5:8; p.474/PDF526), família de ረሲዓን, ímpios; o sentido esquecimento fica em nota. ዋዕይ, calor (wʿy, p.603/PDF655), e ሙቀት, quentura (mwq, muqat, p.375/PDF427), distintos em 4:1. ተሐጕሉ, pereceram (taḥagʷla, p.215/PDF267), 5:5. ወአመሂ, e também quando (ʾama, p.21/PDF73), 5:8. ተኰነነ, ser punido (5:9; p.287/PDF339). መልአክ, chefe em 6:3 e 6:7 (መልአኮሙ, ለመላእክቲሆሙ), por contexto (p.303/PDF355); anjo nos demais lugares. ፈዳዪ, o que paga (6:3; fadaya, p.155/PDF207). ተዋገዘ, ligar-se por anátema, e አውገዘ, anatematizar (6:4-6; p.609/PDF661). ምክር, conselho, como em Jubileus 10:22. Detalhes em 05-traducao/enoque/01-geez-dillmann/_trabalho/cap02 a cap06/analise.md.

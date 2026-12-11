@@ -10,7 +10,31 @@ APLICA = ("LET", "nenhuma das duas")
 EXTRA = [(40, "ርኢኢኩ", "ርኢኩ", "X01",
           "40:2: HaCohen e LET têm ርኢኢኩ; a impressão (PDF 28) e o aparato trazem ርኢኩ (etapa 4, registro.md)"),
          (1, "ወይትዋቀስ ፡ ኵሎ ፡ ዘሥጋ", "ወይትዋቀስ ፡ ኵሉ ፡ ዘሥጋ", "X02",
-          "1:9: HaCohen e LET têm ኵሎ; a impressão (PDF 7) traz ኵሉ (etapa 5, cap01/retificacoes-transcricao.json)")]
+          "1:9: HaCohen e LET têm ኵሎ; a impressão (PDF 7) traz ኵሉ (etapa 5, cap01/retificacoes-transcricao.json)"),
+         (3, "ዐፀው ፡ እፎ", "ዕፀው ፡ እፎ", "X03",
+          "3:1: HaCohen tem ዐፀው; a impressão (PDF 8) traz ዕፀው (etapa 7, cap03/retificacoes-transcricao.json)"),
+         (3, "፬ዐፀው", "፬ዕፀው", "X04",
+          "3:1: HaCohen tem ዐፀው; a impressão (PDF 8) traz ዕፀው (etapa 7, cap03/retificacoes-transcricao.json)"),
+         (4, "ላእሌሃ", "ላዕሌሃ", "X05",
+          "4:1: HaCohen tem ላእሌሃ; a impressão (PDF 8) traz ላዕሌሃ (etapa 7, cap04/retificacoes-transcricao.json)"),
+         (4, "ዋእያ", "ዋዕያ", "X06",
+          "4:1: HaCohen tem ዋእያ; a impressão (PDF 8) traz ዋዕያ (etapa 7, cap04/retificacoes-transcricao.json)"),
+         (5, "እላ ፡ ተዐደውክሙ", "አላ ፡ ተዐደውክሙ", "X07",
+          "5:4: HaCohen tem እላ; a impressão (PDF 8) traz አላ (etapa 7, cap05/retificacoes-transcricao.json)"),
+         (5, "ላዐለ", "ላዕለ", "X08",
+          "5:4: HaCohen tem ላዐለ; a impressão (PDF 8) traz ላዕለ (etapa 7, cap05/retificacoes-transcricao.json)"),
+         (5, "ኵሎ ፡ መዋእለ", "ኵሎ ፡ መዋዕለ", "X09",
+          "5:9: HaCohen tem መዋእለ; a impressão (PDF 9) traz መዋዕለ (etapa 7, cap05/retificacoes-transcricao.json)"),
+         (5, "ኵሉ ፡ መዋእለ", "ኵሉ ፡ መዋዕለ", "X10",
+          "5:9: HaCohen tem መዋእለ; a impressão (PDF 9) traz መዋዕለ (etapa 7, cap05/retificacoes-transcricao.json)"),
+         (6, "መዋእል", "መዋዕል", "X11",
+          "6:1: HaCohen tem መዋእል; a impressão (PDF 9) traz መዋዕል (etapa 7, cap06/retificacoes-transcricao.json)"),
+         (3, "ዘኢይትነገፍኡ", "ዘኢይትነገፉ", "X12",
+          "3:1: HaCohen tem ዘኢይትነገፍኡ; a impressão (PDF 8) traz uma só letra, ፉ (etapa 7, leitor independente, cap03/retificacoes-transcricao.json)"),
+         (5, "ይትክደኑ", "ይትከደኑ", "X13",
+          "5:1: HaCohen tem ይትክደኑ; a impressão (PDF 8) traz ከ (etapa 7, leitor independente, cap05/retificacoes-transcricao.json)"),
+         (6, "አኪበኤል", "አኪቤኤል", "X14",
+          "6:7: HaCohen tem አኪበኤል; a impressão (PDF 9) traz ቤ (etapa 7, leitor independente, cap06/retificacoes-transcricao.json)")]
 
 def trocas(cap, t):
     """Lista de (ini, fim, forma_trabalho, id) no texto t de HaCohen do capítulo, em ordem."""

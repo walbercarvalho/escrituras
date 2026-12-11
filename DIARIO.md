@@ -1079,3 +1079,15 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Leitor do livro e estante (F45): entram no fim do primeiro lote, na etapa 7.
 - Parada do AGENTS.md no primeiro capítulo: Walber aprovou o estilo sem ajustes (F94, etapa 6). Próxima: etapa 7.
 
+## 10/12/2026: 1 Enoque em ge'ez, capítulos 2 a 6 (etapa 7, lote 1)
+
+- Fonte: _trabalho/fonte/henoch-002.txt a henoch-006.txt, 22 versículos, conferidos palavra por palavra na imagem de Dillmann 1851, p. 2-3 / PDF 8-9, em faixas ampliadas e recortes a 6x-14x. Aparato p. 3-4 / PDF 119-120: todas as variantes dos cinco capítulos entraram nas notas.
+- Trocas F37: 9 na primeira leitura (3:1 ዕፀው duas vezes; 4:1 ላዕሌሃ, ዋዕያ; 5:4 አላ, ላዕለ; 5:9 መዋዕለ duas vezes; 6:1 መዋዕል) e 3 depois do leitor independente (3:1 ዘኢይትነገፉ; 5:1 ይትከደኑ; 6:7 አኪቤኤል), todas com imagem, aparato, dicionário e registro em capNN/retificacoes-transcricao.json e em scripts/trocas.py (X03 a X14). verificar.py: 1060 versículos, 100 trocas, 0 erros. Padrão: as transcrições confundem ዐ, ዓ e ዕ, e ኵሎ e ኵሉ, onde o impresso é claro.
+- Análise em capNN/analise.md, com páginas de Leslau abertas em imagem; Lexicon de Dillmann em 6:8. Primeiro português antes do apoio (primeiro-rascunho.json); Knibb (02-apoio-ingles, PDF 4-5) não acusou omissão; nenhuma mudança por causa do apoio.
+- Nomes: Semyaza, Ardis, Armon (Hermom) e os dezessete de 6:7 pela regra única, propostos no glossário; Danel e Amlak reutilizados. Paralelos aramaicos de 4Q201 i-iii só em nota.
+- Leitor independente (Fable 5.2): 19 propostas (9 erros, 5 dúvidas, 5 de estilo), em capNN/leitor-independente.md; cada uma conferida na imagem do impresso, do aparato ou do Leslau (leitor-decisoes.json). Mudaram o texto: 4:1 que está e quentura (ሙቀት, Leslau p.375/PDF427, distinta de ዋዕይ, calor); 5:5 os anos da vossa vida pereceram (ተሐጕሉ é perfeito de taḥagʷla, p.215/PDF267; antes, perdereis); 5:8 E também quando (ʾama, p.21/PDF73; antes, E então); 6:5-6 anatematizaram, sem -se; 6:6 o seu cume, do monte Armon; 6:7 dos seus chefes e Akibeel; 6:8 os seus prefeitos (ḥabāyi, pl. ḥabayt, p.225/PDF277; a primeira busca parou na letra ሀ, caso da L089). Notas de aparato corrigidas em 2:2-3, 3:1 e 6:5-6; 6:3 BCD fica com as duas leituras (imagem borrada).
+- Dúvidas [?]: 5:6 a vossa paz (geez-5-6, aberta; a letra se lê, a dúvida é de sentido). geez-6-8 resolvida.
+- Leitor do livro (F45): entrada enoque-geez em ferramentas/leitura-fluida/livros.json, tabela de nomes nomes/enoque-geez.tsv (25 nomes) e leitura de dados.json com versículos em gerar.py; página de estudo por ferramentas/gerar-html-enoque.py. Gerados enoque-leitura-fluida.html, enoque-leitura.html e a estante (5 livros); os outros leitores saíram iguais.
+- Arquivos: enoque-02.md a enoque-06.md; _trabalho/cap02 a cap06; scripts/trocas.py; fonte/henoch-003 a 006; GLOSSARIO.md; REVISAO-PENDENTE.md.
+- Pendências: geez-5-6; aprovação de Walber dos nomes propostos. Próxima: lote 2, capítulos 7 a 11 (impresso e aparato já conferidos; 10 trocas F37 anotadas para entrar com o lote).
+

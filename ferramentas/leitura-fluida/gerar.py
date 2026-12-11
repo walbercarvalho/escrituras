@@ -7,7 +7,7 @@ arquivos _trabalho/*-dados.json do livro; a versão de estudo e o glossário nã
 cada livro junta modelo.html, leitor.css e leitor.js num arquivo só, que abre sem internet.
 
 Formatos:
-  versiculos  um versículo por linha (Jubileus); unidade "capítulo"
+  versiculos  um versículo por linha (Jubileus, 1 Enoque); unidade "capítulo"
   rolo        linhas do rolo em texto corrido, com o número pequeno onde cada linha começa;
               o vacat e a troca de coluna abrem parágrafo (F45); unidade "coluna"
 
@@ -178,7 +178,9 @@ def livro_versiculos(f, nomes, cont):
         b = json.loads(p.read_text(encoding="utf-8"))
         cap = b["capitulo"]
         vistos, versos = set(), []
-        for r in b["registros"]:
+        # 1 Enoque guarda os versículos como {"N": {"pt": ...}} em capNN/dados.json
+        regs = b.get("registros") or [{"unidade": f"{cap}:{k}", "portugues": v["pt"]} for k, v in b["versiculos"].items()]
+        for r in regs:
             cont["unidades"] += 1
             pt = marca(nomes.troca(r["portugues"], cap, vistos, cont))
             if r["unidade"] == "prologo":

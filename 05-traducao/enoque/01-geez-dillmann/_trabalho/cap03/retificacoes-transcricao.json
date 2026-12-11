@@ -1,0 +1,56 @@
+[
+ {
+  "capitulo": 3,
+  "versiculo": 1,
+  "forma_recebida": "ዐፀው",
+  "forma_trabalho": "ዕፀው",
+  "contexto": "ኵሉ ፡ ዐፀው ፡ እፎ",
+  "fonte": "Dillmann 1851, p. 2 impressa / PDF 8, linha 10 a 11 (faixa img/fx-008-1.png e recortes ampliados)",
+  "passos_F37": [
+   "imagem ampliada: a primeira letra é ዕ; comparação com o ዕ de ሥሩዕ (2:1, mesma página): no impresso o ዕ tem forma de O com traço; o ዐ (ወየዐርብ, 2:1) tem forma de U",
+   "aparato p. 3 impressa / PDF 119, Cap. 3: lemas ኵሉ (D deest), ይቡሰ, ንጉፍ, ዘኢይትነገፍ; nenhum lema para esta palavra",
+   "dicionário: Leslau p.57/PDF109, ʿəḍ I, plural ʿəḍaw (ዕፀው), árvore; a forma recebida com ዐ não está no verbete",
+   "registro: página e linha acima"
+  ],
+  "testemunhos": "HaCohen e LET trazem a forma recebida; o impresso traz a forma de trabalho",
+  "motivo": "erro comum às duas transcrições digitais; o impresso é claro",
+  "efeito_no_sentido": "nenhum: árvores nos dois casos",
+  "data": "10/12/2026"
+ },
+ {
+  "capitulo": 3,
+  "versiculo": 1,
+  "forma_recebida": "ዐፀው",
+  "forma_trabalho": "ዕፀው",
+  "contexto": "፲ወ፬ዐፀው",
+  "fonte": "Dillmann 1851, p. 2 impressa / PDF 8, linha 12",
+  "passos_F37": [
+   "imagem ampliada: a letra é ዕ, igual à da primeira ocorrência na mesma frase; comparação com o ዕ de ሥሩዕ (2:1, mesma página): no impresso o ዕ tem forma de O com traço; o ዐ (ወየዐርብ, 2:1) tem forma de U",
+   "aparato p. 3 impressa / PDF 119: nenhum lema para esta palavra",
+   "dicionário: Leslau p.57/PDF109, ʿəḍaw",
+   "registro: página e linha acima"
+  ],
+  "testemunhos": "HaCohen e LET trazem a forma recebida; o impresso traz a forma de trabalho",
+  "motivo": "erro comum às duas transcrições digitais; o impresso é claro",
+  "efeito_no_sentido": "nenhum",
+  "data": "10/12/2026"
+ },
+ {
+  "capitulo": 3,
+  "versiculo": 1,
+  "forma_recebida": "ዘኢይትነገፍኡ",
+  "forma_trabalho": "ዘኢይትነገፉ",
+  "contexto": "ዘኢይትነገፍኡ",
+  "fonte": "Dillmann 1851, p. 2 impressa / PDF 8, linha 12 (recorte img/v5.png, 14x)",
+  "passos_F37": [
+   "imagem ampliada: uma só letra depois de ገ, ፈ com traço longo que sobe pela direita e termina em gancho; diferente do ፍ de ክፍል (linha 10) e do ፋ de ንጉፋት (linha 11) na mesma página. Leitor independente do lote (cap03/05/06 leitor-independente.md) apontou; conferido de novo na imagem em 10/12/2026",
+   "aparato p. 3 impressa / PDF 119, Cap. 3, c: A ዘኢይትነገፍ, com ፍ de traço curto; o texto não tem esse ፍ",
+   "dicionário: Leslau p.391/PDF443, nagafa, tanagfa; a raiz ngf não tem ʾ, e a forma recebida ፍኡ não se analisa",
+   "registro: página e linha acima"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida; LET não conferida para esta palavra",
+  "motivo": "erro comum às duas transcrições digitais; o impresso é claro",
+  "efeito_no_sentido": "nenhum: que não perdem nos dois casos",
+  "data": "10/12/2026"
+ }
+]

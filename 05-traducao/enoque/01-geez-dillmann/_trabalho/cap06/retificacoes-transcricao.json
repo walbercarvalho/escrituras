@@ -1,0 +1,38 @@
+[
+ {
+  "capitulo": 6,
+  "versiculo": 1,
+  "forma_recebida": "መዋእል",
+  "forma_trabalho": "መዋዕል",
+  "contexto": "በእማንቱ ፡ መዋእል",
+  "fonte": "Dillmann 1851, p. 3 impressa / PDF 9, linha 14",
+  "passos_F37": [
+   "imagem ampliada: a terceira letra é ዕ, igual à de መዋዕለ em 5:9 na mesma página",
+   "aparato p. 4 impressa / PDF 120, Cap. 6, V. 1: lemas እምዝ e ሠናያት ፡ አዋልድ; nenhum lema para esta palavra",
+   "dicionário: Leslau p.603/PDF655, mawāʿəl",
+   "registro: página e linha acima"
+  ],
+  "testemunhos": "HaCohen e LET trazem a forma recebida; o impresso traz a forma de trabalho",
+  "motivo": "erro comum às duas transcrições digitais; o impresso é claro",
+  "efeito_no_sentido": "nenhum: dias nos dois casos",
+  "data": "10/12/2026"
+ },
+ {
+  "capitulo": 6,
+  "versiculo": 7,
+  "forma_recebida": "አኪበኤል",
+  "forma_trabalho": "አኪቤኤል",
+  "contexto": "አኪበኤል",
+  "fonte": "Dillmann 1851, p. 3 impressa / PDF 9, fim da linha 28 (recorte img/v1.png, 9x)",
+  "passos_F37": [
+   "imagem ampliada: a terceira letra é ቤ, com o anel no pé direito, igual ao ቤ de ዘቄቤ (linha 30) e diferente do በ de ኡራኪበራሜኤል na linha 28. Leitor independente do lote (cap03/05/06 leitor-independente.md) apontou; conferido de novo na imagem em 10/12/2026",
+   "aparato p. 4 impressa / PDF 120, Cap. 6, V. 7: nenhum lema para este nome",
+   "dicionário: nome próprio, sem verbete",
+   "registro: página e linha acima"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida; LET não conferida para esta palavra",
+  "motivo": "erro comum às duas transcrições digitais; o impresso é claro",
+  "efeito_no_sentido": "o nome passa de Akibael a Akibeel",
+  "data": "10/12/2026"
+ }
+]

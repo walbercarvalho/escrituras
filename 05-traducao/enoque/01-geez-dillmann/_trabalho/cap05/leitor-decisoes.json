@@ -1,0 +1,36 @@
+{
+ "data": "10/12/2026",
+ "arquivo": "leitor-independente.md",
+ "decisoes": [
+  {
+   "n": 1,
+   "decisao": "aceita",
+   "conferencia": "impresso PDF 8, linha 30: ተ nítido; Leslau p.215/PDF267 aberto em imagem: tahagʷla, taḥagʷla 'perish, be destroyed'; texto passa a pereceram, nota E05-N05 reescrita"
+  },
+  {
+   "n": 2,
+   "decisao": "aceita",
+   "conferencia": "impresso PDF 8, fim da linha 19 e linha 20 ampliados 9x (img/v1.png): ከ; Leslau p.275/PDF327, takadana; troca F37 X13 registrada; português inalterado"
+  },
+  {
+   "n": 3,
+   "decisao": "aceita",
+   "conferencia": "Leslau p.21/PDF73 aberto em imagem: ʾama, conjunção, 'when, at the time when'; texto passa a E também quando, nota E05-N08"
+  },
+  {
+   "n": 4,
+   "decisao": "aceita",
+   "conferencia": "nota E05-N06 corrigida: a letra se lê, a dúvida é de sentido; [?] e REVISAO-PENDENTE geez-5-6 mantidos"
+  },
+  {
+   "n": 5,
+   "decisao": "aceita",
+   "conferencia": "nota E05-N04: construto"
+  },
+  {
+   "n": 6,
+   "decisao": "aceita em nota",
+   "conferencia": "segunda leitura de ዘይከውን em E05-N02; corpo inalterado"
+  }
+ ]
+}
