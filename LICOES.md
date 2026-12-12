@@ -613,3 +613,19 @@ Data: 11/12/2026. No capítulo 28 de 1 Enoque em ge'ez a margem de Dillmann não
 ### L111: Pontos cardeais em ge'ez: cada palavra com a sua forma, e ሰሜን em dúvida
 
 Data: 11/12/2026. Os capítulos 18 a 36 de 1 Enoque em ge'ez usam várias palavras para as direções: ጽባሕ e ምሥራቅ (oriente), ዐረብ e ምዕራብ (ocidente), መስዕ (norte), አዜብ (sul) e ሰሜን, que o Leslau dá como sul e norte (p.503/PDF555). As quatro primeiras ficaram fixas; ሰሜን ficou sul [?] em 24:2 e 26:2, com nota e linha em REVISAO-PENDENTE, porque o próprio verbete não decide e o contexto do monte santo não basta. Uso: ao achar ሰሜን nos livros astronômico e dos sonhos, reabrir a dúvida com o contexto do capítulo e manter a mesma escolha enquanto ela não for decidida. Limite: a decisão final é de Walber, na revisão (F28). [diário](DIARIO.md)
+
+### L112: Verbo fixado no glossário também deriva entre lotes
+
+Data: 11/12/2026. Nos capítulos 54, 64 e 67 a 69 de 1 Enoque em ge'ez, አስሐተ saiu como desencaminhar, quando o glossário fixa fazer errar desde 19:1; o mesmo aconteceu com አማሰነ (destruir por corromper, 69:27) e com አምነ sem objeto (crer por confessar, 69:24). Os nomes estavam todos conferidos; os verbos não. Uso: antes do primeiro rascunho de cada lote, procurar no GLOSSARIO.md os verbos da análise, e não só os nomes e títulos. Limite: variação pedida pelo contexto continua possível, com o motivo no glossário. [diário](DIARIO.md)
+
+### L113: O ge'ez citado nas notas se confere contra a fonte por script
+
+Data: 11/12/2026. No lote 7 da etapa 8 (1 Enoque 67 a 71), um script comparou cada palavra ge'ez das notas com a fonte de trabalho do capítulo e achou cerca de 50 citações com ወ faltando ou letra trocada (ይኬይዱ por ይከይዱ, ወሖረ por ወየሐውር). A tradução estava certa; as citações tinham sido escritas de memória. Uso: rodar a conferência das citações antes de chamar o leitor independente; só lemas do aparato e formas de variante podem ficar fora da fonte. Limite: o script confere a letra, não a análise. [diário](DIARIO.md)
+
+### L114: Título com várias formas se pergunta cedo, uma forma por vez
+
+Data: 11/12/2026. O Livro das Parábolas chama a figura de ወልደ ፡ ሰብእ, ወልደ ፡ ብእሲ, ወልደ ፡ እጓለ ፡ እመሕያው e, em 62:5, ወልደ ፡ ብእሲት. Walber decidiu em quatro perguntas (F95 a F98), e cada resposta mudou notas de lotes já prontos (60:10, 62:5, 69:29, 71:14). Uso: num livro novo, levantar no começo todas as formas de cada título e perguntar ao Walber antes do primeiro lote que as use. Limite: a pergunta segue a regra de uma por vez, com recomendação. [diário](DIARIO.md)
+
+### L115: Lema do aparato leva a posição que o aparato dá
+
+Data: 11/12/2026. Nos lotes 6 e 7 da etapa 8, o leitor independente achou lemas que o aparato de Dillmann marca como o primeiro ou o segundo (priore, posterius) e que a nota dava sem posição (62:4, 63:3, 65:6, 70:3), e um numeral lido errado (71:6, A ፩ e não ፸). Uso: copiar para a nota a posição do lema e o versículo sob o qual o aparato o põe; numeral do aparato se lê a 12x ou mais, ao lado do mesmo numeral no texto. Limite: quando o aparato não diz qual ocorrência é (69:23), a nota diz isso. [diário](DIARIO.md)
