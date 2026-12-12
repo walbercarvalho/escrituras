@@ -1296,3 +1296,13 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Capítulos 72 a 82 em três lotes (fa6f6ef, 55503b4, 32388ee): 154 versículos, 40 trocas F37 (X83 a X122), 7 marcas [?], 22 nomes novos, 112 propostas dos leitores independentes.
 - Plano atualizado e republicado (etapa 9 feita, ~1 h 35; etapa 10 próxima); PLANO-ENOQUE-GEEZ.md; lições L116 a L119 em LICOES.md.
 - Próxima: etapa 10, Livro dos Sonhos, capítulos 83 a 90, em sessão nova.
+
+## 12/12/2026: estante e leitores publicados (GitHub e Vercel)
+
+- Pedido de Walber: "commitar no github e fazer o deploy no vercel (publico) da ferramenta de leitura (incluindo a estantes)". Quatro perguntas, uma de cada vez, registradas em DECISOES.md: F99 (repositório público, contra a recomendação de privado), F100 (no site só a estante e os leitores, sem as versões de estudo), F101 (nome escrituras nos dois) e F102 (Vercel ligada ao GitHub).
+- Ferramenta nova: ferramentas/leitura-fluida/publicar.mjs monta a pasta site/ com a estante (também como index.html) e os leitores de livros.json, tirando da cópia o link "Versão de estudo" e o botão "Ver no estudo". vercel.json manda a Vercel rodar o script a cada envio; site/ fica fora do git. Passo a passo em ferramentas/leitura-fluida/PUBLICAR.md. Commit ae807e6.
+- Antes do envio: busca de senhas e chaves no projeto e no histórico, sem achado. Walber foi avisado de que o e-mail dos commits fica visível no repositório público e confirmou o envio.
+- GitHub: https://github.com/walbercarvalho/escrituras, público, branch master, 133 commits no envio, igual ao local.
+- Vercel: projeto escrituras na conta de Walber (Hobby), importado pelo Chrome dele; a verificação de identidade foi feita por ele. Endereço: https://escrituras-alpha.vercel.app (escrituras.vercel.app é de outra pessoa).
+- Conferência: as sete páginas respondem 200 sem login, com o mesmo tamanho da cópia local; versão de estudo, DECISOES.md e vercel.json dão 404. No navegador: estante, clique em Jubileus, sumário sem o link do estudo, volta à estante pelo link "Estante: todos os livros"; os cinco livros abrem e voltam à estante.
+- Pendências: o texto da estante ainda diz que notas, original e dúvidas ficam na versão de estudo de cada livro, que não está no site; mudar estante-modelo.html depende de Walber. A Vercel ofereceu cadastrar uma passkey na conta; ficou para ele decidir.

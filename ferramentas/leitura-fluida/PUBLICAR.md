@@ -4,6 +4,7 @@ Decisões F99 a F102 de DECISOES.md, de 12/12/2026.
 
 ## Como está montado
 
+- Endereço do site: https://escrituras-alpha.vercel.app (a estante abre na página inicial). O nome escrituras.vercel.app já pertence a outra pessoa, e a Vercel deu o sufixo -alpha.
 - O repositório do projeto fica no GitHub, público: `walbercarvalho/escrituras`, branch `master`.
 - O projeto `escrituras` da Vercel está ligado a esse repositório. A cada envio (push) ao GitHub, a Vercel lê `vercel.json`, roda `node ferramentas/leitura-fluida/publicar.mjs` e publica a pasta `site/`.
 - `publicar.mjs` não gera os leitores. Ele copia o que `gerar.py` já escreveu em `05-traducao`: a estante (também como `index.html`, a página de entrada) e o leitor de cada livro de `livros.json`, nas mesmas subpastas. Na cópia publicada tira o link "Versão de estudo" e o botão "Ver no estudo", porque as versões de estudo não vão para o site (F100).
@@ -34,7 +35,7 @@ Decisões F99 a F102 de DECISOES.md, de 12/12/2026.
    git push origin master
    ```
 
-5. A Vercel publica sozinha em um ou dois minutos. Abra o site, entre na estante e em cada livro que mudou.
+5. A Vercel publica sozinha em um ou dois minutos. Abra https://escrituras-alpha.vercel.app, entre na estante e em cada livro que mudou.
 
 ## Livro novo
 

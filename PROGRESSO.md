@@ -494,3 +494,7 @@ Escopo A+B+C+D decidido por Walber (F49). [Plano da revisão](PLANO-REVISAO-JUBI
 - 10/12/2026, etapa 5: capítulo 1 traduzido, 9 versículos, rascunho conferido em [enoque-01.md](05-traducao/enoque/01-geez-dillmann/enoque-01.md); 12 notas, 3 dúvidas [?] (1:2, 1:3, 1:8) em REVISAO-PENDENTE; 1 troca F37 (1:9); leitor independente com 9 propostas, todas conferidas. Estilo aprovado por Walber (F94, etapa 6). Próxima: etapa 7, capítulos 2 a 36 em lotes.
 - 10/12/2026, etapa 4: as 97 diferenças entre HaCohen e LET conferidas na imagem de Dillmann. 85 ficam com a LET, 10 com HaCohen, 1 com nenhuma das duas (52:2), 1 em dúvida (82:18). Registro em [_trabalho/diferencas](05-traducao/enoque/01-geez-dillmann/_trabalho/diferencas/registro.md).
 - 10/12/2026, etapa 3: versículos numerados pela margem de Dillmann, 1060 em 108 capítulos, em [_trabalho/fonte](05-traducao/enoque/01-geez-dillmann/_trabalho/fonte/), um por linha; a junção reproduz HaCohen letra por letra, com as 87 trocas conferidas na etapa 4 (85 da LET, D32 e 40:2). Charles 1906 tem o mesmo total, com contagem diferente nos capítulos 6 e 28. Nenhuma margem ilegível. Tabela em [tabela-versiculos.md](05-traducao/enoque/01-geez-dillmann/_trabalho/tabela-versiculos.md).
+
+## Publicação do leitor, 12/12/2026
+
+Estante e leitores no ar em https://escrituras-alpha.vercel.app; repositório público em https://github.com/walbercarvalho/escrituras (F99 a F102). Cada envio ao GitHub republica o site; passo a passo em ferramentas/leitura-fluida/PUBLICAR.md.
