@@ -1886,3 +1886,30 @@ Escolhas contextuais dos capítulos 72 a 74: ኆኅት, pl. ኀዋኅው, porta 
 
 Variações registradas nos capítulos 72 a 74: ሚጠት fica volta no título do livro dos luzeiros (72:1) e mudança em 50:2. ክፍል fica parte nas frações do dia e da noite (72:10 em diante); no resto do livro, porção. እድ fica porção como fração (72:12, 72:28, 73) e vezes como multiplicador (72:37). አርእስት fica começos para os pontos de partida do sol e da lua (72:27, 74:16). ጽባሕ fica oriente e manhã, às vezes no mesmo versículo (73:4; L111). ተዌለጠ fica mudar-se em 73:3, como será mudado em 67:11, e diferir em 33:1. ሥርዐት fica ordenação em 74:9, como em 63:6 (a primeira versão de 74:9 trazia ordem). በጽድቅ fica em justiça (74:12, 74:17), como nos capítulos 10, 49, 62, 63 e 65.
 
+
+## 1 Enoque em ge'ez, capítulos 75 a 78: propostas, 12/12/2026
+
+Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas. Formas em uso no rascunho; aprovação de Walber pendente.
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ኦርያሬስ | ʾoryāres | Oryares | primeiro nome do sol | 78:1 | nome; sem verbete | ABDE አርያሬስ. |
+| ቶማስ | tomās | Tomas | segundo nome do sol | 78:1 | nome; sem verbete | B ቶማስስ; Knibb Tomases. |
+| አሶንያ | ʾasonyā | Asonya | primeiro nome da lua | 78:2 | nome; sem verbete | |
+| እብላ | ʾəblā | Ebla | segundo nome da lua | 78:2 | nome; sem verbete | |
+| ብናሴ | bənāse | Benase | terceiro nome da lua | 78:2 | nome; sem verbete | O e marca a sexta ordem de ብ, como em Ebla. |
+| ኤራዕ | ʾērāʿ | Era | quarto nome da lua | 78:2 | nome; sem verbete | O ዕ final cai na transliteração simples, como em Baraqal; Knibb Era'e. |
+| ንቱግ | nətug | Diminuído | nome do vento do ocidente; minguante, que falta | 77:2 | nətug, p.407/PDF459 | O versículo o explica com የሐፅፅ, diminui. |
+| ቅንየት, pl. ቅንየታት | qənyat | serviço | serviço, sujeição | 75:3 | p.437/PDF489 | Plural não dado no verbete; Knibb serving creatures. |
+| ጥንቃዌ | ṭənqāqe | exatidão | exatidão, precisão | 75:2 | p.594/PDF646 | O verbete grafa ṭənqāqe, sem ዌ. |
+| ጠል | ṭall | orvalho | orvalho | 75:5 | p.591/PDF643 | |
+| ቍር | qʷərr | frio | frio | 76:6 | p.443/PDF495 | |
+| አናኵዕ | ʾanākʷəʿ | gafanhoto | gafanhoto | 76:9 | p.30/PDF82 | |
+| ዖም | ʿom | floresta | árvore, bosque, floresta | 77:3 | p.62/PDF114 | O texto grafa ኦም. |
+| መድበራ | madbarā | deserto | deserto | 77:7 | p.329/PDF381 | Frase obscura, [?] (geez-77-07). |
+| ደሴት, pl. ደሰያት | dasset | ilha | ilha | 77:8 | p.145/PDF197 | |
+| ትኅምስት | təḫməst | cinco partes | quíntuplo, cinco partes | 78:7 | p.262/PDF314 | ፫ትኅምስት: três vezes cinco partes. |
+
+Escolhas contextuais dos capítulos 75 a 78: አርእስት, chefes, em አርእስተ ፡ አእላፍ (75:1), como em 71:3; ምንባር, posição, e መንበር, assento (75:1-2); ቅንየታት, os serviços (75:3); እገሪሃ, os raios dela, do sol, com o literal, os pés, em nota: o Leslau registra ʾəgra ḍaḥāy, raio de sol (p.11/PDF63) (75:4); መንፈስ ፡ ጠል, espírito do orvalho (75:5); ገጽ, face, para o lado do oriente (76:2); ድኅር, atrás (76:3); ደምሰሰ, aniquilar, e ድምሳሴ, aniquilamento (76:4-13), como em 54:9; ጽባሓይ e ጽባሓዊ, oriental (76:5, 77:1); ርትዕ, retidão, e ርትዕት, reta (76:6, 76:11); ሐመዳ, geada; አስሐትያ, neve; ደደክ, gelada (76:11-12); ይሰወጡ, derramam-se (77:7, swṭ I, p.521/PDF573), com a outra raiz, misturar-se, em nota; ዐሡር ፡ ወረቡዕ, o dia dez e quatro, e ዐሡር ፡ ወኃምስ, o dia dez e cinco (78:6-7); ሠርቀ, lua nova (78:12); ሰብእ, os humanos (75:2, 77:3), como em 39:1 e 69:4-14.
+
+Variações registradas nos capítulos 75 a 78: ተሌለየ fica separar-se em 75:1 (com complemento de lugar) e distinguir-se em 72:33. የብስ fica terra seca em 76:4 e secura em 76:5, 76:6 e 76:13, onde é o que sai da porta. ኖኀ fica ser alto em 77:4 (montes) e alongar-se em 72:9 (dias). ሰቡዕ é numeral, sete, em 77:8 (ilhas), e sete dias em 74. Na lua, os sufixos masculinos ficam dele, como em 73 e 74; os femininos (ውስቴታ, ብርሃና, ዚአሃ) ficam dela.

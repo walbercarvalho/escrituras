@@ -1,0 +1,51 @@
+{
+ "data": "12/12/2026",
+ "arquivo": "cap75/leitor-independente.md",
+ "decisoes": [
+  {
+   "n": 1,
+   "decisao": "aceita",
+   "conferencia": "75:5: corpo, PDF 69, linha 32, conferido pelo texto de trabalho: ወለመንፈሰ ፡ ጠል ፡ ሶበ, sem ወ. Tirado o e."
+  },
+  {
+   "n": 2,
+   "decisao": "aceita",
+   "conferencia": "ቦሙ está no texto (PDF 69, linha 31): lhes sem colchetes."
+  },
+  {
+   "n": 3,
+   "decisao": "aceita",
+   "conferencia": "ዘአንበሮ tem sufixo de objeto que retoma o anjo: a quem pôs. Nota acertada."
+  },
+  {
+   "n": 4,
+   "decisao": "aceita",
+   "conferencia": "Leslau p.11/PDF63 aberto em imagem (img/li10a_les3.png): ʾəgra ḍaḥāy, ray of sunlight. Pela regra do idiomatismo, raios no texto e pés na nota; nota e termo do glossário corrigidos."
+  },
+  {
+   "n": 5,
+   "decisao": "aceita",
+   "conferencia": "Aparato, PDF 139, linha 18, reaberto em img/li10a_z3.png: ቅኔታት, com ኔ claro. Tirado não segura; o plural de ቅኔ entrou na nota."
+  },
+  {
+   "n": 6,
+   "decisao": "aceita",
+   "conferencia": "Registro X103: o passo dicionário era da X104. Trocado por não se aplica."
+  },
+  {
+   "n": 7,
+   "decisao": "recusada",
+   "conferencia": "ዖደ fica girar em todo o lote (75:3, giram em); com ለ, gira por expressa o percurso. Acrescentado à análise que ለ marca o percurso."
+  },
+  {
+   "n": 8,
+   "decisao": "aceita",
+   "conferencia": "Leslau p.205/PDF257: gaṣṣa samāy, firmament. Uma linha na nota; o texto fica literal."
+  },
+  {
+   "n": 9,
+   "decisao": "aceita",
+   "conferencia": "Referências de 75:1 e 75:2 corrigidas para 72:33 e 74:17; consultas acertadas no script (ሰቡዐ, እሙራ, መንፈቀ e መንፈሰ, ማያት exato). 75:7 já dizia dele na análise regenerada."
+  }
+ ]
+}

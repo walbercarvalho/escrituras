@@ -1264,3 +1264,14 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Arquivos: enoque-72.md a enoque-74.md; _trabalho/cap72 a cap74; fonte/henoch-072 a 074; scripts/trocas.py; GLOSSARIO.md; REVISAO-PENDENTE.md; PROGRESSO.md; leitores HTML.
 - Pendências: as três dúvidas; aprovação de Walber dos termos propostos.
 
+## 12/12/2026: 1 Enoque em ge'ez, capítulos 75 a 78 (etapa 9, lote 2)
+
+- Fonte: Dillmann 1851, capítulos 75 a 78, conferidos na imagem: PDF 69 a 73 (impressas 51 a 55). Aparato: PDF 139 a 141 (impressas 23 a 25); as 111 variantes entraram nas notas (an10.py, erros 0).
+- Trocas F37: X103 a X112 (10), registradas em trocas.py e em cap75 a cap78/retificacoes-transcricao.json: o numeral ፷ de 75:2, o ሩ de የኀድሩ em 76:4, separadores e o distributivo colado aos algarismos em 78.
+- Análise em capNN/analise.md; primeiro português antes do apoio (primeiro-rascunho.json); Knibb sem omissão nossa. Diferenças de Knibb em nota: 75:1 dezenas de milhares, 75:8 (segue AE), 76:2 frente e trás, 77:5 (Knibb, do oriente), 77:7 (Knibb lê uma negação), 78:15 (o impresso tem 177, Knibb 127).
+- Coerência: ሰብእ passou de os homens para os humanos em 75:2 e 77:3, como no resto do livro; os sufixos masculinos da lua ficaram dele, como em 73 e 74.
+- Leitor independente (Fable 5.2, dois agentes): 32 propostas, conferidas no impresso, no aparato e no Leslau (leitor-decisoes.json). Mudanças no texto: 75:3 a quem pôs o Senhor; 75:4 os raios dela, do sol (o Leslau registra ʾəgra ḍaḥāy, raio de sol; o literal, pés, vai em nota) e que lhes são certos; 75:5 sem o e acrescentado antes de quando; 76:11 da porta do meio; 77:1 ao vento primeiro, oriental; 77:5 derrama (ይክዑ é singular); 78:2 e para a lua, quatro nomes [há] para ele: um. Leituras do aparato corrigidas em 75:3, 76:4, 76:6, 76:9, 76:11, 77:1, 77:3, 78:1, 78:2, 78:10, 78:13 e 78:17. Notas novas: ambiguidade de ወእምድኅረ ፡ እሉ ፡ ነፋሳት (76:7, 10, 12), መንገለ sem ለ (76:10), ብርሃነ acusativo (78:7), algarismo de ፯እድ (78:8), gaṣṣa samāy (75:3). Recusada: gira por em 75:9 fica (ዖደ é girar no lote).
+- Dúvida [?]: 1 (77:7 ወይቤሉ ፡ መድበራ), em REVISAO-PENDENTE (geez-77-07).
+- Nomes novos: Oryares e Tomas (sol), Asonya, Ebla, Benase e Era (lua), pela regra única de transliteração; no glossário e na tabela do leitor fluido.
+- Arquivos: enoque-75.md a enoque-78.md; _trabalho/cap75 a cap78; GLOSSARIO.md; REVISAO-PENDENTE.md; PROGRESSO.md; ferramentas/leitura-fluida/nomes/enoque-geez.tsv; leitores HTML.
+- Pendências: a dúvida de 77:7; aprovação de Walber dos termos e nomes propostos.
