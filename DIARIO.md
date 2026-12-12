@@ -1290,3 +1290,9 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Conferência das citações ge'ez das notas (L113): uma citação errada achada e corrigida (79:4, ታሕፃፂተ de 78:15); o restante são lemas de dicionário, variantes e a forma ዐለት do impresso.
 - Arquivos: enoque-79.md a enoque-82.md, enoque-78.md (nota); _trabalho/cap78 a cap82; fonte 080 e 082; trocas.py; verificacao.txt; GLOSSARIO.md; REVISAO-PENDENTE.md; PROGRESSO.md; ferramentas/leitura-fluida/nomes/enoque-geez.tsv; leitores HTML (82 capítulos, 696 versículos, 59 marcas [?]).
 - Pendências: as três dúvidas; aprovação de Walber dos termos e nomes propostos.
+
+## 12/12/2026: 1 Enoque em ge'ez, etapa 9 concluída
+
+- Capítulos 72 a 82 em três lotes (fa6f6ef, 55503b4, 32388ee): 154 versículos, 40 trocas F37 (X83 a X122), 7 marcas [?], 22 nomes novos, 112 propostas dos leitores independentes.
+- Plano atualizado e republicado (etapa 9 feita, ~1 h 35; etapa 10 próxima); PLANO-ENOQUE-GEEZ.md; lições L116 a L119 em LICOES.md.
+- Próxima: etapa 10, Livro dos Sonhos, capítulos 83 a 90, em sessão nova.

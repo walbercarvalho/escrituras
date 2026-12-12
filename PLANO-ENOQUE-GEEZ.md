@@ -23,7 +23,7 @@ Fontes: CATALOGO.md, seção 11.
 
 ## Etapas
 
-Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026) e de 4Q201. Etapas 3 e 4 feitas em 10/12/2026. Etapas 5 a 8 feitas em 10 e 11/12/2026. Tempo até o fim, somando as previsões das etapas 9 a 14: cerca de 10 h. Tokens do que falta: cerca de 5 milhões.
+Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026) e de 4Q201. Etapas 3 e 4 feitas em 10/12/2026. Etapas 5 a 8 feitas em 10 e 11/12/2026; etapa 9 em 12/12/2026. Tempo até o fim, somando as previsões das etapas 10 a 14: cerca de 7 h 30. Tokens do que falta: cerca de 3,5 milhões.
 
 | Nº | Etapa | Quem | Previsto | Real | Tokens | Modelo | Estado |
 |---|---|---|---|---|---|---|---|
@@ -36,8 +36,8 @@ Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026)
 | 6 | Walber ajusta o estilo do capítulo 1 | Walber | 15 min | ~5 min | | | feita: estilo aprovado (F94) |
 | 7 | Livro dos Vigilantes, 2 a 36, sete lotes, com leitor independente e leitor do livro por lote | Claude | 5 h | ~5 h, aproximado | não medido | Opus 5.5 (Fable 5.2 no leitor) | feita: 238 versículos em enoque-02.md a enoque-36.md, sete lotes com commit (82cd88f a 0e4fe1c), leitor independente em todos, 45 trocas F37 (X03 a X47), 31 marcas [?] no livro em REVISAO-PENDENTE |
 | 8 | Livro das Parábolas, 37 a 71, sete lotes | Claude | 5 h | ~10 h, aproximado (11/12 09:42 a 23:30, menos a pausa do limite de uso) | não medido | Opus 5.5 (Fable 5.2 no leitor) | feita: 295 versículos em enoque-37.md a enoque-71.md, sete lotes com commit (83c94aa a d5721fe), leitor independente em todos, 35 trocas F37 (X48 a X82), 21 marcas [?] em REVISAO-PENDENTE; títulos decididos por Walber em F95 a F98 |
-| 9 | Livro astronômico, 72 a 82, três lotes | Claude | 2 h 30 | | 1–1,5 milhão | Opus 5.5 (Fable 5.2 no leitor), sessão nova | próxima |
-| 10 | Livro dos Sonhos, 83 a 90, dois lotes | Claude | 2 h 30 | | 1–1,5 milhão | Opus 5.5 (Fable 5.2 no leitor), sessão nova | |
+| 9 | Livro astronômico, 72 a 82, três lotes | Claude | 2 h 30 | ~1 h 35, aproximado (12/12 07:00 a 08:35) | não medido | Opus 5.5 (Fable 5.2 no leitor) | feita: 154 versículos em enoque-72.md a enoque-82.md, três lotes com commit (fa6f6ef, 55503b4, 32388ee), leitor independente em todos (112 propostas), 40 trocas F37 (X83 a X122), 7 marcas [?] em REVISAO-PENDENTE, 22 nomes novos |
+| 10 | Livro dos Sonhos, 83 a 90, dois lotes | Claude | 2 h 30 | | 1–1,5 milhão | Opus 5.5 (Fable 5.2 no leitor), sessão nova | próxima |
 | 11 | Epístola de Enoque e final, 91 a 108, quatro lotes | Claude | 3 h | | 1,5–2 milhões | Opus 5.5 (Fable 5.2 no leitor), sessão nova | |
 | 12 | Conferência final: regras de forma (F11, F13, F58) por script e correspondência entre dados, Markdown, estudo e leitor | Claude | 45 min | | 150–250 mil | Sonnet 5.5 | |
 | 13 | Balanço, lições, registros e commit | Claude | 45 min | | 100–200 mil | Sonnet 5.5 | |
@@ -63,6 +63,8 @@ Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026)
 - 10/12/2026, Walber, F93: Lexicon de Dillmann baixado. Impacto: segundo dicionário de ge'ez nas etapas de tradução.
 
 ## Lições
+
+- 12/12/2026, etapa 9: variante do aparato que parece igual ao texto se compara letra a letra na mesma página (L116); sufixo plural não faz o nome plural (L117); afirmação gramatical de uma nota se testa contra outro caso do livro (L118); consulta casada por pedaço de raiz cita o verbete errado (L119).
 
 - 11/12/2026, etapa 8: verbo fixado no glossário também deriva entre lotes; conferir os verbos, e não só os nomes, antes do rascunho (L112). O ge'ez citado nas notas se confere contra a fonte por script antes do leitor (L113). Título com várias formas se pergunta cedo, uma forma por vez (L114). Lema do aparato leva a posição que o aparato dá, e numeral se lê a 12x (L115).
 

@@ -629,3 +629,19 @@ Data: 11/12/2026. O Livro das Parábolas chama a figura de ወልደ ፡ ሰብ�
 ### L115: Lema do aparato leva a posição que o aparato dá
 
 Data: 11/12/2026. Nos lotes 6 e 7 da etapa 8, o leitor independente achou lemas que o aparato de Dillmann marca como o primeiro ou o segundo (priore, posterius) e que a nota dava sem posição (62:4, 63:3, 65:6, 70:3), e um numeral lido errado (71:6, A ፩ e não ፸). Uso: copiar para a nota a posição do lema e o versículo sob o qual o aparato o põe; numeral do aparato se lê a 12x ou mais, ao lado do mesmo numeral no texto. Limite: quando o aparato não diz qual ocorrência é (69:23), a nota diz isso. [diário](DIARIO.md)
+
+### L116: Variante do aparato que parece igual ao texto se compara letra a letra na página
+
+Data: 12/12/2026. No lote 3 da etapa 9 (1 Enoque 79 a 82), três leituras do aparato de Dillmann que a nota dava como sem diferença visível fecharam a 8x a 16x quando cada letra foi comparada com outra ocorrência da mesma letra na mesma página: 81:6 ACDE ወታሰምዕ (ሰ, não ስ), 82:19 A ይታልዋ (ል, não ለ), e 82:20, onde as siglas estavam trocadas (AB ጌዳኢያል, com a argola do ጌ; E ጊዳኢያል). Uso: antes de escrever que a diferença não se vê, achar na página uma ocorrência certa de cada letra candidata, como na L106 para o corpo. Limite: acima de 12x a digitalização borra; a comparação vale mais que o zoom. [diário](DIARIO.md)
+
+### L117: Sufixo plural não faz o nome plural
+
+Data: 12/12/2026. O leitor independente do lote 3 da etapa 9 achou cinco nomes singulares com sufixo de 3ª plural vertidos no plural: ሙፋሮሙ (80:2), ሕሊናሆሙ (80:7), እዝኖሙ (82:3), ክበቦሙ (82:8), ፍሬሆሙ (82:19, com os adjetivos ርሱነ e ብሱለ). Uso: na análise, anotar o número do nome separado do número do sufixo, e conferir isso no passo 5 do método. Limite: nome coletivo singular pode pedir plural em português; então a nota diz. [diário](DIARIO.md)
+
+### L118: Afirmação gramatical de uma nota se testa contra outro caso do livro
+
+Data: 12/12/2026. A nota de 78:7 (lote 2 da etapa 9) dava ብርሃነ, antes de ዚአሁ, como acusativo; o leitor do lote 3 mostrou que ወዘርአ ፡ ዚአሆሙ (80:2), sujeito, tem o mesmo -a, o do construto diante de ዚአ. A nota foi refeita um lote depois. Uso: antes de pôr em nota um caso gramatical tirado da terminação, procurar no livro outra ocorrência da mesma construção com função conhecida. Limite: a terminação sozinha não decide o caso diante de ዚአ. [diário](DIARIO.md)
+
+### L119: Consulta casada por pedaço de raiz cita o verbete errado
+
+Data: 12/12/2026. Os scripts de análise da etapa 9 ligam o verbete do Leslau por um pedaço da palavra; ዕለ casou com ላዕለ e መዋዕል, ሐፅ com የሐፅራ e ዐባ com ዐባር, e a coluna Consulta citou ʿəlat, ḥaṣṣa e ʿabya em palavras que não eram essas. O leitor achou três casos no capítulo 80. Uso: manter no script uma lista de exceções e, antes do leitor, ler a coluna Consulta de cada capítulo contra a palavra da linha. Limite: a lista de exceções cresce a cada livro; não prova que as demais ligações estejam certas. [diário](DIARIO.md)
