@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 68,
+  "versiculo": 1,
+  "forma_recebida": "ኅብኣት",
+  "forma_trabalho": "ኅቡኣት",
+  "contexto": "ትእምርተ ፡ ኵሎሙ ፡ ኅቡኣት ፡ በመጽሐፍ",
+  "fonte": "Dillmann 1851, PDF 47, linha 20 do corpo; p. 41 impressa",
+  "passos_F37": [
+   "imagem ampliada: 10x por um leitor independente (img/cf7_z*.png) e reaberta por mim a 4x (lx/x7a.png): a segunda letra tem o traço lateral à direita do ቡ, igual ao de ኅቡኣት em 68:2 (PDF 47, linha 24)",
+   "aparato: sem lema em 68:1; em 68:2 o aparato dá D ኅብእት para o ኅቡኣት do texto",
+   "dicionário: ኅቡእ, pl. ኅቡኣት, oculto (ḫəbuʾ, em ḫabʾa, Leslau p.255/PDF307)",
+   "registro: troca X77 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "ordem vocálica trocada na transcrição digital",
+  "efeito_no_sentido": "nenhum: as [coisas] ocultas",
+  "data": "11/12/2026"
+ }
+]

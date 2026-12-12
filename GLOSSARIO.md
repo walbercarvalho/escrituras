@@ -1805,3 +1805,31 @@ Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas. Form
 Escolhas contextuais dos capítulos 57 a 61: ሠረገላ, carro (p.512/PDF564); ጸአነ, montar (p.543/PDF595); ስቡሕ, gloriosa (p.483/PDF535); ተሐጕለ, perecer (p.215/PDF267); ድልቅልቅ, estremecimento (p.131/PDF183); ሁከት, perturbação, como ሀውክ (p.220/PDF272); ረዐድ, tremor (p.459/PDF511); ርኁቀ ፡ መዐት, longe da ira (p.467/PDF519); መሀላ, juramento (p.335/PDF387); ሐተታ, inquirição (p.248/PDF300); አንበሪ, monstro (p.64/PDF116); ልጐት, fundo (p.308/PDF360); እምሔው, antepassado (p.23/PDF75); ሙዳቅ, lugar de queda (p.604/PDF656); ምዕራፍ, lugar de repouso (p.69/PDF121); ኆፃ, areia (p.266/PDF318); ድሩግ, ligado (p.141/PDF193); ውሉድ, os nascidos (p.613/PDF665), ao lado de ደቂቅ, filhos; አኅባል, cordas (p.223/PDF275); መስዕ, norte (p.362/PDF414); አምጣን, medidas (p.373/PDF425); መኣሥር, laços (p.44/PDF96); ቀደሰ, santificar (p.422/PDF474); ኂሩት, bondade (p.265/PDF317); አጋእዝት, senhores [?] (p.210/PDF262).
 
 Variações registradas: መንበር, trono no livro, fica assento em 57:2, para a coluna da terra. ክፍል fica porção quando é a parte de alguém (58:2, 58:5) e parte quando divide coisas (60:12, 60:13). ኀይል fica poder em todo o lote. ወልደ ፡ ሰብእ em 60:10 é o vocativo do anjo ao vidente e fica filho do homem, em minúsculas; a grafia espera a confirmação de Walber (F95 trata o título).
+
+## 1 Enoque em ge'ez, capítulos 62 a 66: propostas, 11/12/2026
+
+Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas. Formas em uso no rascunho; aprovação de Walber pendente.
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ወልደ ፡ ብእሲት | walda bəʾsit | Filho da Mulher | título, com ብእሲት, mulher | 62:5 | bəʾsit, p.83/PDF135 | F97. |
+| ወልደ ፡ እጓለ ፡ እመሕያው | walda ʾəgʷāla ʾəmmaḥəyāw | Filho do Homem | título; literalmente filho da prole da mãe dos vivos | 62:7 | F96 | Mesma forma portuguesa de ወልደ ፡ ሰብእ (F95). |
+| ኖኅ | Noh | Noh | Noé | 65:1 | nome; sem verbete | Regra única de nomes. |
+| ቀርን, pl. አቅርንት | qarn | chifre | chifre, imagem de poder | 62:1 | qarn, p.442/PDF494 | |
+| ማሕመም | māḥmam | dores | dores de parto | 62:4 | p.233/PDF285 | DE ሕማም. |
+| ማኅፀን | māḥəḍan | ventre | ventre, útero | 62:4 | p.226/PDF278 | |
+| ሴፈወ | tasaffawa | pôr a esperança | esperar, pôr a esperança | 62:9 | p.489-490/PDF541-542 | |
+| ተፈድየ | tafadya | vingar-se | receber a paga, vingar-se | 62:11 | p.155/PDF207 | |
+| ባዕል | bāʿl | rico | rico, dono | 63:2 | p.84/PDF136 | |
+| ክበድ | kəbad | peso [?] | peso, carga, gravidade | 63:10 | p.273/PDF325 | Dúvida geez-63-10. |
+| ሰይፍ | sayf | espada | espada | 63:11 | p.522/PDF574 | Distinta de መጥባሕት, faca (62:12). |
+| ኅልቀት | ḫəlqat | consumação | fim, consumação, morte | 65:6 | p.261/PDF313 | Distinta de ማኅለቅት, fim. |
+| ኅብራት | ḫəbrat | encantamentos [?] | encantamento, feitiço | 65:6 | p.257/PDF309 | Dúvida geez-65-6. |
+| ሥብኮ | səbko | imagem fundida | fundição, imagem fundida | 65:6 | p.483-484/PDF535-536 | Verbo ሠበከ, fundir. |
+| ናእክ | nāʾk | estanho | chumbo, estanho, liga | 65:8 | p.381/PDF433 | Ao lado de ዐረር, chumbo. |
+| በደረ | badara | sobressair [?] | ir à frente, preceder, sobressair | 65:8 | p.87/PDF139 | Dúvida geez-65-8. |
+| ሒስ | ḥis | censura | repreensão, censura | 65:11 | p.251-252/PDF303-304 | |
+
+Escolhas contextuais dos capítulos 62 a 66: ልዑላን, exaltados, quando são pessoas (62:1), altos com céus (39:1); ዐፀበ, ser penoso, e ተዐፀበ, angustiar-se (62:4); አጔጕዐ, instar (62:10); አርአያ, exemplo em 62:12, figura em 19:3 e 27:3; ሰክረ, embriagar-se (62:12); ልብሰ ፡ ሕይወት, veste da vida (62:15-16); ምጥዋን, entregues (63:1); መኑ ፡ ወሀበ, quem dera (63:5); ተመነየ, desejar (63:6); ምንባር, assento em 63:6, posição em 33:3; በትር, cetro com reino (63:7), cajado em 48:4; ስራሕ, aflição (63:8); ነሥአ ፡ ገጸ, fazer acepção de pessoas, com o literal na nota (63:8); ገጻት, faces (64:1); ሰርሐ, afligir-se (65:3); እስኩ, eis (65:7); ንጹሕ, puro (65:11); ነበረ ፡ ወኀደረ, estar e habitar, quando vêm juntos (66:1).
+
+Variações registradas: አስሐተ fica fazer errar, como em 19:1 e na regra dos capítulos 17 a 21; 54:6 e 64:2, que estavam desencaminhar, passaram a fazer errar na leitura do lote 6. ዘኅቡእ fica o que [é] oculto, com o colchete só no verbo (62:6, 64:2, 65:11). ዐቀበ fica guardar (65:12, 66:2). እምይእዜ fica de agora em diante (62:13, como 50:5 e 53:6). አኀዘ fica possuir com a terra (62:3, 62:6) e tomar com a dor (62:5), com nota.

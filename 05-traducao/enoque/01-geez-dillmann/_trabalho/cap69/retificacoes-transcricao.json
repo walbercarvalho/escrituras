@@ -1,0 +1,56 @@
+[
+ {
+  "capitulo": 69,
+  "versiculo": 2,
+  "forma_recebida": "፲ወ፯ሲማፒሲኤል",
+  "forma_trabalho": "፲ወ፮ሲማፒሲኤል",
+  "contexto": "፲ወ፭ጡርያል ፤ ፲ወ፮ሲማፒሲኤል ፤ ፲ወ፯ይተርኤል",
+  "fonte": "Dillmann 1851, PDF 48, linha 13 do corpo; p. 42 impressa",
+  "passos_F37": [
+   "imagem ampliada: 9x por um leitor independente e reaberta por mim a 4x (lx/x7a.png): o numeral é o sinal ፮, sem o traço de cima do ፯ que vem logo depois em ፲ወ፯ይተርኤል, e igual ao ፮ da margem (PDF 48, linha 21)",
+   "aparato: sem lema para o numeral; os nomes da lista têm variantes (A ሲማፒሴኤል, D ሰማፒሴኤል, E ሲምሲፒኤል)",
+   "dicionário: não se aplica: numeral; a lista conta 15, 16, 17, e a forma recebida repetia 17",
+   "registro: troca X78 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "numeral trocado na transcrição digital",
+  "efeito_no_sentido": "a contagem dos chefes: Simapisiel é o décimo sexto",
+  "data": "11/12/2026"
+ },
+ {
+  "capitulo": 69,
+  "versiculo": 23,
+  "forma_recebida": "ወበህየ ፡ ይትዐቀብ ፡ መዛግብተ ፡ ቃሉ",
+  "forma_trabalho": "ወበህየ ፡ ይትዐቀቡ ፡ መዛግብተ ፡ ቃሉ",
+  "contexto": "ወበህየ ፡ ይትዐቀቡ ፡ መዛግብተ ፡ ቃሉ ፡ ለነጐድጓድ",
+  "fonte": "Dillmann 1851, PDF 49, linha 31 do corpo; p. 43 impressa",
+  "passos_F37": [
+   "imagem ampliada: 10x por um leitor independente e reaberta por mim a 4x (lx/x7a.png): a última letra é ቡ, igual ao de ወይትዐቀቡ (PDF 50, linha 5) e diferente do ብ de ዐቀብ na segunda ocorrência do versículo (PDF 49, linha 33)",
+   "aparato: o aparato dá E ይትዐቀቡ para a segunda ocorrência (bc), em que o texto tem o singular; a primeira não tem lema",
+   "dicionário: ዐቀበ, guardar; ተዐቀበ, ser guardado (ʿaqaba, Leslau p.66/PDF118); o plural concorda com መዛግብት",
+   "registro: troca X79 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "letra final trocada na transcrição digital",
+  "efeito_no_sentido": "o verbo passa ao plural, com os tesouros por sujeito",
+  "data": "11/12/2026"
+ },
+ {
+  "capitulo": 69,
+  "versiculo": 29,
+  "forma_recebida": "ወነገፉ",
+  "forma_trabalho": "ወነገሩ",
+  "contexto": "ወየሐውር ፡ ወነገሩ ፡ ለውእቱ ፡ ወልደ ፡ ብእሲ",
+  "fonte": "Dillmann 1851, PDF 50, linhas 16 e 17 do corpo; p. 44 impressa",
+  "passos_F37": [
+   "imagem ampliada: 12x por um leitor independente e reaberta por mim a 4x (lx/x7b.png): ሩ no começo da linha 17, igual ao de ይንበሩ (PDF 49, linha 2), sem a forma do ፈ",
+   "aparato: o lema do aparato é ወነገሩ (Annotationes, p. 20 / PDF 136, linha 13: A ወይነግር, D ወይነግሩ)",
+   "dicionário: ነገር, palavra (nagar, Leslau p.392/PDF444); ነገፈ, sacudir (nagafa, p.391/PDF443), não cabe na frase",
+   "registro: troca X80 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "letra trocada na transcrição digital",
+  "efeito_no_sentido": "palavra em lugar de um verbo sacudir",
+  "data": "11/12/2026"
+ }
+]

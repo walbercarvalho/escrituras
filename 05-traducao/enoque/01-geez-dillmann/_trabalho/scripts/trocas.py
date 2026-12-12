@@ -154,7 +154,23 @@ EXTRA = [(40, "ርኢኢኩ", "ርኢኩ", "X01",
          (61, "ወይጠበብ", "ወይጠበቡ", "X73",
           "61:7: HaCohen tem ወይጠበብ; a impressão (PDF 41, linha 25 do corpo) traz ወይጠበቡ (etapa 8, cap61/retificacoes-transcricao.json)"),
          (61, "ኪሩቤ ፡ ወሱራፌል", "ኪሩቤል ፡ ወሱራፌል", "X74",
-          "61:10: HaCohen tem ኪሩቤ; a impressão (PDF 42, linha 2 do corpo) traz ኪሩቤል (etapa 8, cap61/retificacoes-transcricao.json)")]
+          "61:10: HaCohen tem ኪሩቤ; a impressão (PDF 42, linha 2 do corpo) traz ኪሩቤል (etapa 8, cap61/retificacoes-transcricao.json)"),
+         (62, "ኵሎ ፡ ኃጥአነ", "ኵሎ ፡ ኃጥኣነ", "X75",
+          "62:2: HaCohen tem ኃጥአነ; a impressão (PDF 42, linha 25 do corpo) traz ኃጥኣነ (etapa 8, cap62/retificacoes-transcricao.json)"),
+         (62, "ወይደነግፅ", "ወይደነግፁ", "X76",
+          "62:5: HaCohen tem ወይደነግፅ; a impressão (PDF 42, linha 33 do corpo) traz ወይደነግፁ (etapa 8, cap62/retificacoes-transcricao.json)"),
+         (68, "ኅብኣት", "ኅቡኣት", "X77",
+          "68:1: HaCohen tem ኅብኣት; a impressão (PDF 47, linha 20 do corpo) traz ኅቡኣት (etapa 8, cap68/retificacoes-transcricao.json)"),
+         (69, "፲ወ፯ሲማፒሲኤል", "፲ወ፮ሲማፒሲኤል", "X78",
+          "69:2: HaCohen tem ፲ወ፯ (17); a impressão (PDF 48, linha 13 do corpo) traz ፲ወ፮ (16), na sequência 15, 16, 17 (etapa 8, cap69/retificacoes-transcricao.json)"),
+         (69, "ወበህየ ፡ ይትዐቀብ ፡ መዛግብተ ፡ ቃሉ", "ወበህየ ፡ ይትዐቀቡ ፡ መዛግብተ ፡ ቃሉ", "X79",
+          "69:23: HaCohen tem ይትዐቀብ na primeira ocorrência; a impressão (PDF 49, linha 31 do corpo) traz ይትዐቀቡ (etapa 8, cap69/retificacoes-transcricao.json)"),
+         (69, "ወነገፉ", "ወነገሩ", "X80",
+          "69:29: HaCohen tem ወነገፉ; a impressão (PDF 50, linhas 16 e 17 do corpo) traz ወነገሩ (etapa 8, cap69/retificacoes-transcricao.json)"),
+         (71, "እም ፡ ፬አጽናፊሁ", "እም፬አጽናፊሁ", "X81",
+          "71:6: HaCohen tem ፡ entre እም e ፬; a impressão (PDF 51, linha 12 do corpo) não tem (etapa 8, cap71/retificacoes-transcricao.json)"),
+         (71, "እለ ፡ ወፅአ ፡ እምነ", "እለ ፡ ወፅኣ ፡ እምነ", "X82",
+          "71:12: HaCohen tem ወፅአ; a impressão (PDF 51, linha 26 do corpo) traz ወፅኣ (etapa 8, cap71/retificacoes-transcricao.json)")]
 
 def trocas(cap, t):
     """Lista de (ini, fim, forma_trabalho, id) no texto t de HaCohen do capítulo, em ordem."""

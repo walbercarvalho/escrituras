@@ -1,0 +1,41 @@
+{
+ "data": "11/12/2026",
+ "arquivo": "leitor-independente.md",
+ "decisoes": [
+  {
+   "n": 1,
+   "decisao": "aceita",
+   "conferencia": "impresso PDF 44, linhas 18 e 19: ወነኀልፍ ፡ እምገጹ, sem ቅድመ; texto e nota: da face dele"
+  },
+  {
+   "n": 2,
+   "decisao": "aceita",
+   "conferencia": "impresso PDF 43, linha 33: ኀጢአቶሙ, singular; texto e nota: o pecado deles"
+  },
+  {
+   "n": 3,
+   "decisao": "aceita",
+   "conferencia": "aparato PDF 133, linha 19: pro አልቦ priore; nota: pelo primeiro አልቦ"
+  },
+  {
+   "n": 4,
+   "decisao": "aceita",
+   "conferencia": "texto: e não há número; nota registra o singular e a variante AE"
+  },
+  {
+   "n": 5,
+   "decisao": "aceita",
+   "conferencia": "impresso PDF 44, linhas 14, 17 e 19: singulares; texto: em todo o feito dele, em toda a obra dele, da nossa obra"
+  },
+  {
+   "n": 6,
+   "decisao": "aceita",
+   "conferencia": "ንእመን, subjuntivo 1pl, como 63:5; texto: para confessarmos"
+  },
+  {
+   "n": 7,
+   "decisao": "recusada",
+   "conferencia": "o literal não se entende sem explicação; fica o sentido no texto e o literal na nota, pela regra de idiomatismo do AGENTS.md"
+  }
+ ]
+}

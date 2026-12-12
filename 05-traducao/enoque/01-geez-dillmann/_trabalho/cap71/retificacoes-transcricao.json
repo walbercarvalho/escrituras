@@ -1,0 +1,38 @@
+[
+ {
+  "capitulo": 71,
+  "versiculo": 6,
+  "forma_recebida": "እም ፡ ፬አጽናፊሁ",
+  "forma_trabalho": "እም፬አጽናፊሁ",
+  "contexto": "ቤት ፡ እሳት ፡ እም፬አጽናፊሁ ፡ ለውእቱ",
+  "fonte": "Dillmann 1851, PDF 51, linha 12 do corpo; p. 45 impressa",
+  "passos_F37": [
+   "imagem ampliada: 10x por um leitor independente e reaberta por mim a 4x (lx/x7b.png): não há ፡ entre እም e o numeral ፬",
+   "aparato: o aparato dá A ፸ (lido com reserva) por ፬; não trata do separador",
+   "dicionário: não se aplica: separador",
+   "registro: troca X81 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "separador acrescentado na transcrição digital",
+  "efeito_no_sentido": "nenhum",
+  "data": "11/12/2026"
+ },
+ {
+  "capitulo": 71,
+  "versiculo": 12,
+  "forma_recebida": "እለ ፡ ወፅአ ፡ እምነ",
+  "forma_trabalho": "እለ ፡ ወፅኣ ፡ እምነ",
+  "contexto": "ወእላ ፡ በረከታት ፡ እለ ፡ ወፅኣ ፡ እምነ ፡ አፉየ",
+  "fonte": "Dillmann 1851, PDF 51, linha 26 do corpo; p. 45 impressa",
+  "passos_F37": [
+   "imagem ampliada: 12x por um leitor independente e reaberta por mim a 4x (lx/x7b.png): a última letra tem a perna direita dobrada do ኣ, como em ኅቡኣት (PDF 47, linha 20), e não o አ de ወፅአ (PDF 52, linha 1)",
+   "aparato: o aparato dá A ወጽኡ (Annotationes, p. 20 / PDF 136, linha 31)",
+   "dicionário: ወፅአ, sair (waḍʾa, Leslau p.605/PDF657, aberto em imagem); ወፅኣ é o perfeito 3fpl, que concorda com በረከታት",
+   "registro: troca X82 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "ordem vocálica trocada na transcrição digital",
+  "efeito_no_sentido": "a forma concorda com o sujeito feminino plural; o sentido não muda",
+  "data": "11/12/2026"
+ }
+]

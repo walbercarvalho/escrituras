@@ -1,0 +1,38 @@
+[
+ {
+  "capitulo": 62,
+  "versiculo": 2,
+  "forma_recebida": "ኃጥአነ",
+  "forma_trabalho": "ኃጥኣነ",
+  "contexto": "ኵሎ ፡ ኃጥኣነ ፡ ወኵሎ ፡ ዐማፅያነ",
+  "fonte": "Dillmann 1851, PDF 42, linha 25 do corpo; p. 36 impressa",
+  "passos_F37": [
+   "imagem ampliada: 9x e 12x (img/cf6_z4.png): a terceira letra tem a perna direita dobrada, igual ao ኣ de ለኃጥኣን (62:13, PDF 43, linhas 20 e 21) e diferente do አ de አፉሁ na mesma linha",
+   "aparato: sem lema",
+   "dicionário: ኃጥእ, pecador, plural ኃጥኣን, da raiz ḫaṭʾa (Leslau p.268/PDF320); a grafia com ኣ é a do livro",
+   "registro: troca X75 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "ordem vocálica trocada na transcrição digital",
+  "efeito_no_sentido": "nenhum: os pecadores, no acusativo",
+  "data": "11/12/2026"
+ },
+ {
+  "capitulo": 62,
+  "versiculo": 5,
+  "forma_recebida": "ወይደነግፅ",
+  "forma_trabalho": "ወይደነግፁ",
+  "contexto": "ወይሬእዩ ፡ መንፈቆሙ ፡ ለመንፈቆሙ ፡ ወይደነግፁ",
+  "fonte": "Dillmann 1851, PDF 42, linha 33 do corpo; p. 36 impressa",
+  "passos_F37": [
+   "imagem ampliada: 9x e 12x (img/cf6_z1.png e cf6_z7.png): a última letra é ፀ com o traço à direita da ordem em u; o ፅ de ዐማፅያነ (PDF 42, linha 25) tem a haste em cima e nada à direita",
+   "aparato: sem lema",
+   "dicionário: ደንገፀ, aterrorizar-se, perturbar-se (dangaṣa, Leslau p.137/PDF189); o plural concorda com ወይሬእዩ e ወያቴሕቱ",
+   "registro: troca X76 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "ordem vocálica trocada na transcrição digital",
+  "efeito_no_sentido": "e se aterrorizarão, no plural",
+  "data": "11/12/2026"
+ }
+]
