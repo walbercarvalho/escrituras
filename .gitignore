@@ -16,3 +16,6 @@ __pycache__/
 # HTML recebido com traducao inglesa moderna, mantido apenas localmente
 01-fontes/jubileus-diversos/hacohen-vanderkam-1989/jubileus-*.html
 01-fontes/jubileus-diversos/hacohen-vanderkam-1989/informacoes.html
+
+# Pasta do site montada por ferramentas/leitura-fluida/publicar.mjs (F102)
+site/
