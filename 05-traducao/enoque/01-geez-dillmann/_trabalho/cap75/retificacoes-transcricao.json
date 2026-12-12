@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 75,
+  "versiculo": 2,
+  "forma_recebida": "በበ ፡ ፫፻ወ፰ወ፬",
+  "forma_trabalho": "በበ፫፻ወ፷ወ፬",
+  "contexto": "ወይትፌጸም ፡ ጥንቃዌ ፡ ዓለም ፡ በበ፫፻ወ፷ወ፬መንበረ ፡ ዓለም ።\n",
+  "fonte": "Dillmann 1851, PDF 69, linha 21 do corpo; p. 51 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (scratchpad/conf75.md, imagens img/cf9b_*.png) e reaberta por mim a 4x (lx/t8.png); o ፷ do impresso (bloco largo de três barras) se distingue do ፰ (corpo estreito com dois pés), comparado pelo leitor com o cabeçalho ፷፰ (47:19) a 14x",
+   "aparato: o aparato não trata do numeral nem do separador",
+   "dicionário: não se aplica: a forma recebida seria de ኀደፈ, remar, pilotar (ḫadafa, Leslau p.257/PDF309, imagem lx/h309b.png), que não cabe em os que moram sobre ela; a do impresso é de ኀደረ, morar, habitar (ḫadara, p.258/PDF310, imagem lx/h310b.png)",
+   "registro: troca X103 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem ፡ depois de በበ e ፰; a impressão (PDF 69, linha 21) cola o numeral e traz ፷ (364)",
+  "efeito_no_sentido": "corrige a forma da palavra",
+  "data": "12/12/2026"
+ }
+]

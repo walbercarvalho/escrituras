@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 73,
+  "versiculo": 5,
+  "forma_recebida": "፯እደ፩ ፡ ወኵሉ",
+  "forma_trabalho": "፯እደ ፡ ፩ወኵሉ",
+  "contexto": "ወመንፈቁ ፡ ርኁቅ ፡ ፯እደ ፡ ፩ወኵሉ ፡ ክበበ ፡ ዚአሁ ፡ በክ ፡ ዘአልቦ",
+  "fonte": "Dillmann 1851, PDF 67, linha 24 do corpo; p. 49 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (scratchpad/conf72.md, imagens img/cf9a_*.png) e reaberta por mim a 4x (lx/t4.png)",
+   "aparato: o aparato dá CD ወ፩ por ፩, o que confirma o ፩ colado a ወኵሉ",
+   "dicionário: não se aplica: separador",
+   "registro: troca X93 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem ፯እደ፩ ፡ ወኵሉ; a impressão (PDF 67, linha 24) traz ፯እደ ፡ ፩ወኵሉ",
+  "efeito_no_sentido": "nenhum",
+  "data": "12/12/2026"
+ }
+]

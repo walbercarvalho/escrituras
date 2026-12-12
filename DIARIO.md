@@ -1250,3 +1250,17 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Nomes novos (26): os anjos de 69:2, os cinco chefes de 69:4-12, Kesbel, Beqa, Aka, Tabat e Hewan (Eva). Glossário e tabela do leitor atualizados.
 - Arquivos: enoque-67.md a enoque-71.md e enoque-60.md; _trabalho/cap67 a cap71 e cap60/dados.json; DECISOES.md (F98); GLOSSARIO.md; REVISAO-PENDENTE.md; PROGRESSO.md; leitores HTML.
 - Pendências: as duas dúvidas; aprovação de Walber dos termos propostos. Etapa 8 encerrada com este lote.
+
+## 12/12/2026: 1 Enoque em ge'ez, capítulos 72 a 74 (etapa 9, lote 1)
+
+- Fonte: Dillmann 1851, capítulos 72 a 74, conferidos na imagem: PDF 52 a 54 e PDF 67 a 69 (impressas 46 a 51). As páginas PDF 55 a 66 são digitalizações repetidas ou ruins; o texto passa da p. 48 (PDF 54) para a p. 49 (PDF 67), e daí a página impressa é o PDF menos 18. Conferência palavra por palavra por um leitor (conf72.md), com as diferenças reabertas por mim a 4x e os numerais ፷ e ፰ comparados a 10x.
+- Trocas F37: X83 a X102 (20), registradas em trocas.py e em cap72 a cap74/retificacoes-transcricao.json: numerais (72:3, 72:6, 72:12, 72:14, 72:26, 74:12, 74:14), letras (72:26 ወመዓልት, 72:32 ወረቡዐ, 74:7 ሰቡዐ, 74:16 ሕፀፁ) e separadores. cortar.py e verificar.py: 1060 versículos, 188 trocas, 0 erros.
+- Aparato: p. 21-23 / PDF 137 a 139; as 120 variantes entraram nas notas (an9.py, erros 0).
+- Análise em capNN/analise.md; primeiro português antes do apoio; Knibb sem omissão nossa. Diferenças de leitura de Knibb em nota: 73:2 (segue AE, o sol), 73:7-8 (seis e sete), 74:9 e o fim de 74:14.
+- Leitor independente (Fable 5.2, dois agentes): 40 propostas, conferidas no impresso e no aparato (leitor-decisoes.json). Mudanças no texto: 72:3 o guia delas, das estrelas, e à direita dela e à esquerda dela, daquela porta; 72:4 o luzeiro que é grande; 72:5 e ilumina; 72:22 dez partes exatamente; 72:25 no oriente na primeira porta; 72:33 o comprimento dela, do dia; 72:34 noite mais que noite; 72:36 que se chama; 73:7 a metade da porção e a metade dela; 74:6 e nele; 74:9 ordenação; 74:12 e 74:17 em justiça; 74:14 para ela só e [?]; 74:16 de oito anos. Notas do aparato corrigidas em 72:14, 72:18, 72:26, 72:28, 72:32, 73:3, 73:6, 73:7, 74:10, 74:13 e 74:15.
+- Coerência: 74:9 tinha ሥርዐት como ordem, contra ordenação em 63:6; igualado.
+- Dúvidas [?]: 3 (72:35 ለእንተ ፡ ፷ይገብእ; 73:5 ፯እደ ፡ ፩; 74:14 a última frase), em REVISAO-PENDENTE (geez-72-35b, geez-73-05, geez-74-14). Resolvidas na imagem: geez-72-35, geez-74-01, geez-74-07.
+- Nomes: nenhum novo (Urel já está no glossário).
+- Arquivos: enoque-72.md a enoque-74.md; _trabalho/cap72 a cap74; fonte/henoch-072 a 074; scripts/trocas.py; GLOSSARIO.md; REVISAO-PENDENTE.md; PROGRESSO.md; leitores HTML.
+- Pendências: as três dúvidas; aprovação de Walber dos termos propostos.
+

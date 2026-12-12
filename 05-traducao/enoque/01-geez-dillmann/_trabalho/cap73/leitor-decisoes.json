@@ -1,0 +1,46 @@
+{
+ "data": "12/12/2026",
+ "arquivo": "cap73/leitor-independente.md",
+ "decisoes": [
+  {
+   "n": 1,
+   "decisao": "aceita com ressalva",
+   "conferencia": "aparato PDF 138, linhas 17 e 18, a 10x: a última letra pode ser ሰ ou ስ; a nota dá ብርሃኑሰ e a ressalva"
+  },
+  {
+   "n": 2,
+   "decisao": "aceita",
+   "conferencia": "aparato PDF 138, linha 20: priore; nota diz pelo primeiro ብርሃኑ"
+  },
+  {
+   "n": 3,
+   "decisao": "aceita",
+   "conferencia": "ወንፍቃ com sufixo: e a metade dela, como ወመንፈቃ em 73:6"
+  },
+  {
+   "n": 4,
+   "decisao": "aceita",
+   "conferencia": "መንፈቀ ፡ እደ: a metade da porção de luz"
+  },
+  {
+   "n": 5,
+   "decisao": "aceita em nota",
+   "conferencia": "ጽባሕ é oriente e manhã no mesmo versículo; nota remete à L111"
+  },
+  {
+   "n": 6,
+   "decisao": "não aceita a troca; registra",
+   "conferencia": "ተዌለጠ fica mudar-se em 73:3, como será mudado em 67:11; a variação com diferir (33:1) vai para o glossário"
+  },
+  {
+   "n": 7,
+   "decisao": "aceita",
+   "conferencia": "aparato PDF 138, linha 23, letra d: o ወርኅ de የዐርብ ፡ ወርኅ; nota diz qual"
+  },
+  {
+   "n": 8,
+   "decisao": "aceita",
+   "conferencia": "cabeçalho: PDF 67, linhas 14 a 32"
+  }
+ ]
+}

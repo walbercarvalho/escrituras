@@ -1,0 +1,128 @@
+[
+ {
+  "capitulo": 78,
+  "versiculo": 8,
+  "forma_recebida": "ወበ ፡ ፲ወ፩የሐፅፅ",
+  "forma_trabalho": "ወበ፲ወ፩የሐፅፅ",
+  "contexto": "ወበዓሥር ፡ የሐፅፅ ፡ ፭ክፍለ ፡ ወበ፲ወ፩የሐፅፅ ፡ ፬ክፍለ ፡ ወበ፲ወ፪የሐፅፅ ፡ ፫ክፍ",
+  "fonte": "Dillmann 1851, PDF 72, linha 27 do corpo; p. 54 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (scratchpad/conf75.md, imagens img/cf9b_*.png) e reaberta por mim a 4x (lx/t9.png)",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: separador",
+   "registro: troca X106 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem ፡ depois de ወበ; a impressão (PDF 72, linha 27) não tem separador",
+  "efeito_no_sentido": "nenhum",
+  "data": "12/12/2026"
+ },
+ {
+  "capitulo": 78,
+  "versiculo": 8,
+  "forma_recebida": "ወበ ፡ ፲ወ፪የሐፅፅ",
+  "forma_trabalho": "ወበ፲ወ፪የሐፅፅ",
+  "contexto": "ክፍለ ፡ ወበ፲ወ፩የሐፅፅ ፡ ፬ክፍለ ፡ ወበ፲ወ፪የሐፅፅ ፡ ፫ክፍለ ፡ ወበ፲ወ፫የሐፅፅ ፡ ፪ወበ",
+  "fonte": "Dillmann 1851, PDF 72, linha 28 do corpo; p. 54 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (scratchpad/conf75.md, imagens img/cf9b_*.png) e reaberta por mim a 4x (lx/t9.png)",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: separador",
+   "registro: troca X107 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem ፡ depois de ወበ; a impressão (PDF 72, linha 28) não tem separador",
+  "efeito_no_sentido": "nenhum",
+  "data": "12/12/2026"
+ },
+ {
+  "capitulo": 78,
+  "versiculo": 8,
+  "forma_recebida": "ወበ ፡ ፲ወ፫የሐፅፅ",
+  "forma_trabalho": "ወበ፲ወ፫የሐፅፅ",
+  "contexto": "ክፍለ ፡ ወበ፲ወ፪የሐፅፅ ፡ ፫ክፍለ ፡ ወበ፲ወ፫የሐፅፅ ፡ ፪ወበ፲ወ፬የሐፅፅ ፡ መንፈቀ ፡ ፯እ",
+  "fonte": "Dillmann 1851, PDF 72, linha 28 do corpo; p. 54 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (scratchpad/conf75.md, imagens img/cf9b_*.png) e reaberta por mim a 4x (lx/t9.png)",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: separador",
+   "registro: troca X108 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem ፡ depois de ወበ; a impressão (PDF 72, linha 28) não tem separador",
+  "efeito_no_sentido": "nenhum",
+  "data": "12/12/2026"
+ },
+ {
+  "capitulo": 78,
+  "versiculo": 8,
+  "forma_recebida": "ወበ ፡ ፲ወ፬የሐፅፅ",
+  "forma_trabalho": "ወበ፲ወ፬የሐፅፅ",
+  "contexto": "ፅፅ ፡ ፫ክፍለ ፡ ወበ፲ወ፫የሐፅፅ ፡ ፪ወበ፲ወ፬የሐፅፅ ፡ መንፈቀ ፡ ፯እድ ፡ ወኵሉ ፡ ብርሃ",
+  "fonte": "Dillmann 1851, PDF 72, linha 28 e 29 do corpo; p. 54 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (scratchpad/conf75.md, imagens img/cf9b_*.png) e reaberta por mim a 4x (lx/t9.png)",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: separador",
+   "registro: troca X109 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem ፡ depois de ወበ; a impressão (PDF 72, linhas 28 e 29) não tem separador",
+  "efeito_no_sentido": "nenhum",
+  "data": "12/12/2026"
+ },
+ {
+  "capitulo": 78,
+  "versiculo": 16,
+  "forma_recebida": "በበ ፡ ፴መዋዕል",
+  "forma_trabalho": "በበ፴መዋዕል",
+  "contexto": "ነ ፡ ሙፃኡ ፡ ፫ወርኀ ፡ ያስተርኢ ፡ በበ፴መዋዕል ፡ ወ፫ወርኀ ፡ ያስተርኢ ፡ በበ፳ወ፱መ",
+  "fonte": "Dillmann 1851, PDF 73, linha 15 e 16 do corpo; p. 55 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (scratchpad/conf75.md, imagens img/cf9b_*.png) e reaberta por mim a 4x (lx/t9.png)",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: separador",
+   "registro: troca X110 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem ፡ depois de በበ; a impressão (PDF 73, linhas 15 e 16) não tem separador",
+  "efeito_no_sentido": "nenhum",
+  "data": "12/12/2026"
+ },
+ {
+  "capitulo": 78,
+  "versiculo": 16,
+  "forma_recebida": "ወ፫ወርኀ ፡ ያስተርኢ ፡ በበ ፡ ፳ወ፱መዋዕል",
+  "forma_trabalho": "ወ፫ወርኀ ፡ ያስተርኢ ፡ በበ፳ወ፱መዋዕል",
+  "contexto": "፫ወርኀ ፡ ያስተርኢ ፡ በበ፴መዋዕል ፡ ወ፫ወርኀ ፡ ያስተርኢ ፡ በበ፳ወ፱መዋዕል ።\n",
+  "fonte": "Dillmann 1851, PDF 73, linha 16 do corpo; p. 55 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (scratchpad/conf75.md, imagens img/cf9b_*.png) e reaberta por mim a 4x (lx/t9.png)",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: separador",
+   "registro: troca X111 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem ፡ depois do segundo በበ; a impressão (PDF 73, linha 16) não tem separador",
+  "efeito_no_sentido": "nenhum",
+  "data": "12/12/2026"
+ },
+ {
+  "capitulo": 78,
+  "versiculo": 17,
+  "forma_recebida": "በበ ፡ ፳ ፡ ከመ",
+  "forma_trabalho": "በበ ፡ ፳ከመ",
+  "contexto": "በሌሊት ፡ ያስተርኢ ፡ በበ ፡ ፳ከመ ፡ ብእሲ ፡ ወመዓልተ ፡ ከመ ፡ ሰማይ",
+  "fonte": "Dillmann 1851, PDF 73, linha 17 do corpo; p. 55 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (scratchpad/conf75.md, imagens img/cf9b_*.png) e reaberta por mim a 4x (lx/t9.png)",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: separador",
+   "registro: troca X112 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem ፡ depois de ፳; a impressão (PDF 73, linha 17) não tem separador",
+  "efeito_no_sentido": "nenhum",
+  "data": "12/12/2026"
+ }
+]

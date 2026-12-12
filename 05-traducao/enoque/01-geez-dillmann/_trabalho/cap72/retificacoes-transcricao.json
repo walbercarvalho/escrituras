@@ -1,0 +1,182 @@
+[
+ {
+  "capitulo": 72,
+  "versiculo": 1,
+  "forma_recebida": "፩፩ ፡ በበሥልጣኖሙ",
+  "forma_trabalho": "፩፩በበሥልጣኖሙ",
+  "contexto": "ዘከመ ፡ ሀለዉ ፡ በበሕዘቢሆሙ ፡ ፩፩በበሥልጣኖሙ ፡ ወበበዘመኖሙ ፡ ፩፩በበስሞሙ ፡ ወሙ",
+  "fonte": "Dillmann 1851, PDF 52, linha 12 do corpo; p. 46 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (scratchpad/conf72.md, imagens img/cf9a_*.png) e reaberta por mim a 4x (lx/t1.png)",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: separador",
+   "registro: troca X83 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem ፡ depois de ፩፩; a impressão (PDF 52, linha 12 do corpo) cola o numeral a በበሥልጣኖሙ",
+  "efeito_no_sentido": "nenhum",
+  "data": "12/12/2026"
+ },
+ {
+  "capitulo": 72,
+  "versiculo": 1,
+  "forma_recebida": "ዘመኖሙ ፡ ፩፩ ፡ በበስሞሙ",
+  "forma_trabalho": "ዘመኖሙ ፡ ፩፩በበስሞሙ",
+  "contexto": "በበሕዘቢሆሙ ፡ ፩፩በበሥልጣኖሙ ፡ ወበበዘመኖሙ ፡ ፩፩በበስሞሙ ፡ ወሙላዳቲሆሙ ፡ ወበበአውራኂሆሙ",
+  "fonte": "Dillmann 1851, PDF 52, linha 13 do corpo; p. 46 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (scratchpad/conf72.md, imagens img/cf9a_*.png) e reaberta por mim a 4x (lx/t1.png)",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: separador",
+   "registro: troca X84 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem ፡ depois de ፩፩; a impressão (PDF 52, linha 13) cola o numeral a በበስሞሙ",
+  "efeito_no_sentido": "nenhum",
+  "data": "12/12/2026"
+ },
+ {
+  "capitulo": 72,
+  "versiculo": 3,
+  "forma_recebida": "ወ፯በምዕራበ",
+  "forma_trabalho": "ወ፮በምዕራበ",
+  "contexto": "እለ ፡ ይመርሕዎሙ ፡ ፮በጽባሕ ፡ ወ፮በምዕራበ ፡ ፀሐይ ፡ ወኩሎሙ ፡ ፩፩እምድኅረ",
+  "fonte": "Dillmann 1851, PDF 52, linha 24 do corpo; p. 46 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (scratchpad/conf72.md, imagens img/cf9a_*.png) e reaberta por mim a 4x (lx/t2.png)",
+   "aparato: o aparato não trata deste numeral",
+   "dicionário: não se aplica: numeral",
+   "registro: troca X85 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem ፯; a impressão (PDF 52, linha 24) traz ፮, igual ao de ፮በጽባሕ na mesma linha",
+  "efeito_no_sentido": "muda o número",
+  "data": "12/12/2026"
+ },
+ {
+  "capitulo": 72,
+  "versiculo": 6,
+  "forma_recebida": "፷እለ",
+  "forma_trabalho": "፮እለ",
+  "contexto": "ራብዕት ፡ እምእልኩ ፡ ኀዋኅው ፡ ፮እለ ፡ መንገለ ፡ ምሥራቀ ፡ ፀሐይ ።\n",
+  "fonte": "Dillmann 1851, PDF 53, linha 2 do corpo; p. 47 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (scratchpad/conf72.md, imagens img/cf9a_*.png) e reaberta por mim a 4x (lx/t2.png)",
+   "aparato: o aparato dá AE ፮ ኀዋኅው, com o mesmo ፮",
+   "dicionário: não se aplica: numeral",
+   "registro: troca X86 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem ፷; a impressão (PDF 53, linha 2) traz ፮",
+  "efeito_no_sentido": "muda o número",
+  "data": "12/12/2026"
+ },
+ {
+  "capitulo": 72,
+  "versiculo": 12,
+  "forma_recebida": "፳እደ",
+  "forma_trabalho": "፪እደ",
+  "contexto": "አሜሃ ፡ ይነውኅ ፡ ዕለት ፡ ፪እደ ፡ ወትከውን ፡ ዕለት ፡ ፲ወ፩ክፍለ",
+  "fonte": "Dillmann 1851, PDF 53, linha 15 do corpo; p. 47 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (scratchpad/conf72.md, imagens img/cf9a_*.png) e reaberta por mim a 4x (lx/t2.png)",
+   "aparato: o aparato não trata deste numeral",
+   "dicionário: não se aplica: numeral",
+   "registro: troca X87 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem ፳; a impressão (PDF 53, linha 15) traz ፪",
+  "efeito_no_sentido": "muda o número",
+  "data": "12/12/2026"
+ },
+ {
+  "capitulo": 72,
+  "versiculo": 14,
+  "forma_recebida": "ወትከውን ፡ ፷ክፍለ",
+  "forma_trabalho": "ወትከውን ፡ ፮ክፍለ",
+  "contexto": "፲ወ፪ክፍለ ፡ ወተኀጽር ፡ ሌሊት ፡ ወትከውን ፡ ፮ክፍለ ።\n",
+  "fonte": "Dillmann 1851, PDF 53, linha 22 do corpo; p. 47 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (scratchpad/conf72.md, imagens img/cf9a_*.png) e reaberta por mim a 4x (lx/t3.png)",
+   "aparato: o aparato não trata deste numeral",
+   "dicionário: não se aplica: numeral",
+   "registro: troca X88 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem ፷; a impressão (PDF 53, linha 22) traz ፮",
+  "efeito_no_sentido": "muda o número",
+  "data": "12/12/2026"
+ },
+ {
+  "capitulo": 72,
+  "versiculo": 23,
+  "forma_recebida": "ኆኅተ ፡ ምሥራቅ ፡ ፴ጽባሐ",
+  "forma_trabalho": "ኆኅተ ፡ ምሥራቅ ፴ጽባሐ",
+  "contexto": "ይወፅእ ፡ ፀሐይ ፡ ውስተ ፡ ካልእ ፡ ኆኅተ ፡ ምሥራቅ ፴ጽባሐ ፡ ወከመዝ ፡ የዐርብ ፡ በካልእ ፡ ኆ",
+  "fonte": "Dillmann 1851, PDF 54, linha 12 do corpo; p. 48 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (scratchpad/conf72.md, imagens img/cf9a_*.png) e reaberta por mim a 4x (lx/t3.png)",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: forma do impresso, sem dúvida de leitura",
+   "registro: troca X89 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem ፡ antes de ፴; a impressão (PDF 54, linha 12) não tem separador",
+  "efeito_no_sentido": "corrige a forma da palavra",
+  "data": "12/12/2026"
+ },
+ {
+  "capitulo": 72,
+  "versiculo": 26,
+  "forma_recebida": "፲ወ፪ ፡ ክፍለ",
+  "forma_trabalho": "፲ወ፪ክፍለ",
+  "contexto": "ለመዓልት ፡ ወትከውን ፡ ሌሊት ፡ ፲ወ፪ክፍለ ፡ ጥንቁቀ ፡ ወመዓልት ፡ ፮ክፍለ ።\n",
+  "fonte": "Dillmann 1851, PDF 54, linha 19 e 20 do corpo; p. 48 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (scratchpad/conf72.md, imagens img/cf9a_*.png) e reaberta por mim a 4x (lx/t3.png)",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: separador",
+   "registro: troca X90 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem ፡ entre ፲ወ፪ e ክፍለ; na impressão a palavra se parte no fim da linha (PDF 54, linhas 19 e 20), sem separador",
+  "efeito_no_sentido": "nenhum",
+  "data": "12/12/2026"
+ },
+ {
+  "capitulo": 72,
+  "versiculo": 26,
+  "forma_recebida": "ወመዓት ፡ ፯ክፍለ",
+  "forma_trabalho": "ወመዓልት ፡ ፮ክፍለ",
+  "contexto": "ሌሊት ፡ ፲ወ፪ክፍለ ፡ ጥንቁቀ ፡ ወመዓልት ፡ ፮ክፍለ ።\n",
+  "fonte": "Dillmann 1851, PDF 54, linha 20 do corpo; p. 48 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (scratchpad/conf72.md, imagens img/cf9a_*.png) e reaberta por mim a 4x (lx/t3.png)",
+   "aparato: o aparato dá E sem ሌሊት e A ፩ por ፪ no mesmo versículo; não trata de ወመዓልት nem de ፮",
+   "dicionário: não se aplica: forma do impresso, sem dúvida de leitura",
+   "registro: troca X91 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem ወመዓት e ፯; a impressão (PDF 54, linha 20) traz ወመዓልት, com ል, e ፮",
+  "efeito_no_sentido": "corrige a forma da palavra",
+  "data": "12/12/2026"
+ },
+ {
+  "capitulo": 72,
+  "versiculo": 32,
+  "forma_recebida": "ወረብዐ",
+  "forma_trabalho": "ወረቡዐ",
+  "contexto": "ዓመት ፡ ጥንቁቀ ፡ መዋዕለ ፡ ፫፻ወ፷ወረቡዐ ።\n",
+  "fonte": "Dillmann 1851, PDF 67, linha 1 do corpo; p. 49 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (scratchpad/conf72.md, imagens img/cf9a_*.png) e reaberta por mim a 4x (lx/t4 e t7.png)",
+   "aparato: o aparato não trata da palavra",
+   "dicionário: não se aplica: forma do impresso, sem dúvida de leitura",
+   "registro: troca X92 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem ወረብዐ; a impressão (PDF 67, linha 1) traz ወረቡዐ",
+  "efeito_no_sentido": "corrige a forma da palavra",
+  "data": "12/12/2026"
+ }
+]
