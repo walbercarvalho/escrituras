@@ -1833,3 +1833,51 @@ Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas. Form
 Escolhas contextuais dos capítulos 62 a 66: ልዑላን, exaltados, quando são pessoas (62:1), altos com céus (39:1); ዐፀበ, ser penoso, e ተዐፀበ, angustiar-se (62:4); አጔጕዐ, instar (62:10); አርአያ, exemplo em 62:12, figura em 19:3 e 27:3; ሰክረ, embriagar-se (62:12); ልብሰ ፡ ሕይወት, veste da vida (62:15-16); ምጥዋን, entregues (63:1); መኑ ፡ ወሀበ, quem dera (63:5); ተመነየ, desejar (63:6); ምንባር, assento em 63:6, posição em 33:3; በትር, cetro com reino (63:7), cajado em 48:4; ስራሕ, aflição (63:8); ነሥአ ፡ ገጸ, fazer acepção de pessoas, com o literal na nota (63:8); ገጻት, faces (64:1); ሰርሐ, afligir-se (65:3); እስኩ, eis (65:7); ንጹሕ, puro (65:11); ነበረ ፡ ወኀደረ, estar e habitar, quando vêm juntos (66:1).
 
 Variações registradas: አስሐተ fica fazer errar, como em 19:1 e na regra dos capítulos 17 a 21; 54:6 e 64:2, que estavam desencaminhar, passaram a fazer errar na leitura do lote 6. ዘኅቡእ fica o que [é] oculto, com o colchete só no verbo (62:6, 64:2, 65:11). ዐቀበ fica guardar (65:12, 66:2). እምይእዜ fica de agora em diante (62:13, como 50:5 e 53:6). አኀዘ fica possuir com a terra (62:3, 62:6) e tomar com a dor (62:5), com nota.
+
+## 1 Enoque em ge'ez, capítulos 67 a 71: propostas, 11/12/2026
+
+Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas. Formas em uso no rascunho; aprovação de Walber pendente.
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| አርስጢቂፋ | Arstiqifa | Arstiqifa | anjo, o segundo | 69:2 | nome; sem verbete | Regra única de nomes. |
+| አርሜን | Armen | Armen | anjo, o terceiro | 69:2 | nome; sem verbete | Regra única de nomes. |
+| ከከባኤል | Kakabael | Kakabael | anjo, o quarto; distinto de Kokabel (8:3) | 69:2 | nome; sem verbete | Regra única de nomes. |
+| ሩምያል | Rumyal | Rumyal | anjo, o sexto | 69:2 | nome; sem verbete | Regra única de nomes. |
+| ኑቃኤል | Nuqael | Nuqael | anjo, o oitavo | 69:2 | nome; sem verbete | Regra única de nomes. |
+| በራቅኤል | Baraqel | Baraqel | anjo, o nono | 69:2 | nome; sem verbete | Regra única de nomes. |
+| በጠርያል | Bataryal | Bataryal | anjo, o décimo segundo | 69:2 | nome; sem verbete | Regra única de nomes. |
+| በሰሳኤል | Basasael | Basasael | anjo, o décimo terceiro | 69:2 | nome; sem verbete | Regra única de nomes. |
+| አናንኤል | Ananel | Ananel | anjo, o décimo quarto; distinto de Anani (6:7) | 69:2 | nome; sem verbete | Regra única de nomes. |
+| ጡርያል | Turyal | Turyal | anjo, o décimo quinto; distinto de Turel | 69:2 | nome; sem verbete | Regra única de nomes. |
+| ሲማፒሲኤል | Simapisiel | Simapisiel | anjo, o décimo sexto (X78) | 69:2 | nome; sem verbete | Regra única de nomes. |
+| ይተርኤል | Yetarel | Yetarel | anjo, o décimo sétimo | 69:2 | nome; sem verbete | Regra única de nomes. |
+| ቱማኤል | Tumael | Tumael | anjo, o décimo oitavo | 69:2 | nome; sem verbete | Regra única de nomes. |
+| ጠርኤል | Tarel | Tarel | anjo, o décimo nono | 69:2 | nome; sem verbete | Regra única de nomes. |
+| ሩማኤል | Rumael | Rumael | anjo, o vigésimo | 69:2 | nome; sem verbete | Regra única de nomes. |
+| ኢዜዜኤል | Izezeel | Izezeel | anjo, o vigésimo primeiro | 69:2 | nome; sem verbete | Regra única de nomes. |
+| ይቁን | Yequn | Yequn | chefe, o primeiro | 69:4 | nome; sem verbete | Regra única de nomes. |
+| አስብኤል | Asbel | Asbel | chefe, o segundo | 69:5 | nome; sem verbete | Regra única de nomes. |
+| ጋድርኤል | Gadrel | Gadrel | chefe, o terceiro | 69:6 | nome; sem verbete | Regra única de nomes. |
+| ፔኔሙዕ | Penemu | Penemu | chefe, o quarto | 69:8 | nome; sem verbete | Regra única de nomes. |
+| ከስድያዕ | Kasdya | Kasdya | chefe, o quinto | 69:12 | nome; sem verbete | Regra única de nomes. |
+| ክስብኤል | Kesbel | Kesbel | chefe do juramento | 69:13 | nome; sem verbete | Regra única de nomes. |
+| ቤቃ | Beqa | Beqa | outro nome de Kesbel | 69:13 | nome; sem verbete | Regra única de nomes. |
+| አካዕ | Aka | Aka | nome do juramento ou de quem o pôs | 69:15 | nome; sem verbete | Regra única de nomes. |
+| ተባዕት | Tabat | Tabat | filho da serpente; ተባዕት é macho (tabāʿt, p.569/PDF621) | 69:12 | nome; sem verbete | Regra única de nomes. |
+| ሔዋን | Hewan | Hewan | Eva | 69:6 | nome; sem verbete | Regra única de nomes. |
+| ወልደ ፡ ብእሲ | walda bəʾsi | Filho do Homem | título | 69:29 | F96 | Em 71:14 sem artigo no ge'ez; a nota registra a leitura filho de homem. |
+| ዕፅ, pl. ዕፀው | ʿəḍ | madeiras | árvore, madeira | 67:2 | ʿəḍ, p.57/PDF109 | O literal fazem madeiras vai em nota. |
+| ፈውስ | faws | cura | cura, remédio; também veneno | 67:8 | p.172/PDF224 | 67:8 e 67:13. |
+| ትእምርት | təʾmərt | sinal | sinal, passagem de livro | 68:1 | p.25/PDF77 | |
+| መሐላ | maḥalā | juramento | juramento | 69:13 | p.335/PDF387 | |
+| ዝብጠት | zəbṭat | golpe | golpe, flagelo | 69:6 | p.631/PDF683 | |
+| ጻእጻእ | ḍāʾḍāʾ | aborto | aborto, feto abortado | 69:12 | p.147/PDF199 | |
+| ላህያት | lāḥəyāt | [coisas] belas | formosura | 69:17 | p.312/PDF364 | |
+| ሰንሰል, pl. ሰናስል | sansal | corrente | corrente | 69:28 | p.508/PDF560 | |
+| ያክንት | yākənt | jacinto | jacinto, a pedra | 71:2 | p.626/PDF678 | |
+| ፀምር | ḍamr | lã | lã | 71:10 | p.150/PDF202 | |
+
+Escolhas contextuais dos capítulos 67 a 71: ዘርአ ፡ ሕይወት, semente de vida (67:2); ዕራቅ, vazio (67:2); ፄና ፡ ተይ, odor de enxofre (67:6); ሰማዕት, testemunho (67:12); ደመረ, reunir (68:1); መሠጠ, arrebatar, e አምዕዐ, enfurecer (68:2); ተዐገሠ, suportar (68:2); አረኅርኀ, abrandar, e ኵልያት, rins (68:3); ድርዕ, couraça, e ወልታ, escudo (69:6); ክርታስ, papel, ማየ ፡ ሕመት, tinta, e ቀለም, pena (69:9-10); ንስከት, mordida (69:12); ኆፃ, areia (69:18); ቀላያት, abismos (69:19); ጊሜ, névoa (69:23); ዐጽፍ, manto (71:1); ልሳን, língua (71:5); ተረጐመ, explicar (71:10); ሥሙር, agradável (71:12).
+
+Variações registradas: አምነ fica crer com objeto (no nome dele, 67:8; na folia, 67:10) e confessar sem objeto (69:24, como 63:5-8). ርእስ fica soma com julgamento (69:27) e chefe com juramento (69:13) e com anjos (71:3). ኅብራት fica lados [?] em 69:22 e encantamentos [?] em 65:6, ambos em dúvida. መንፈስ fica espírito em 70:3 (dois espíritos), com nota de que pode ser vento. አስሐተ fica fazer errar em todo o lote.

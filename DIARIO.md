@@ -1236,3 +1236,17 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Títulos: 62:5 Filho da Mulher (F97); 62:7, 62:9, 62:14 e 63:11 Filho do Homem (F96). Nome novo: Noh (ኖኅ). A tabela do leitor recebeu também Saytan (ሰይጣን), que faltava desde o capítulo 53.
 - Arquivos: enoque-62.md a enoque-66.md e enoque-54.md; _trabalho/cap62 a cap66; scripts/trocas.py; fontes; verificacao.txt; GLOSSARIO.md; REVISAO-PENDENTE.md; PROGRESSO.md; leitores HTML.
 - Pendências: as quatro dúvidas; aprovação de Walber dos termos propostos. Próxima: lote 7, capítulos 67 a 71.
+
+## 11/12/2026: 1 Enoque em ge'ez, capítulos 67 a 71 (etapa 8, lote 7)
+
+- Fonte: Dillmann 1851, capítulos 67 a 71, conferidos na imagem (PDF 46 a 51) a 4x e 5x, com as letras duvidosas ampliadas. Aparato p. 19-21 / PDF 135 a 137: as 153 variantes entraram nas notas (an8.py, erros 0).
+- Trocas F37: X77 a X82 (68:1, 69, 71:6), já no commit do lote 6, com os retificacoes-transcricao.json. Em cap71, o passo do aparato da X81 foi corrigido: A traz ፩, e não ፸ (relido a 12x).
+- Análise em capNN/analise.md; primeiro português antes do apoio; Knibb sem omissão nossa. A diferença de 67:3 (not put them to the test) é o acréscimo ኢይመክር de AE, que Dillmann não tem; vai na nota.
+- Verbos do glossário: አስሐተ ficou fazer errar em todo o lote (67:6, 67:7, 69:4-6, 69:27), como em 19:1, 54:6 e 64:2; አምነ sem objeto ficou confessar em 69:24 (como 63:5-8); አማሰነ ficou corromper em 69:27.
+- Conferência das citações em ge'ez das notas contra a fonte, por script, antes do leitor: cerca de 50 correções (ወ que faltava, letras trocadas).
+- Leitor independente (Fable 5.2, três agentes): 37 propostas, conferidas no impresso, no aparato e no glossário (leitor-decisoes.json): 33 aceitas, 1 em parte, 3 só em nota, nenhuma recusada. Mudanças no texto: 67:2 virá dela; 67:3 na face, e o ponto e vírgula no lugar do ፤; 67:8 para que sejam julgados [na] carne deles; 67:11 há para elas mudança; 68:1 o sinal, do livro da parábola; 68:2 do julgamento dos anjos; 68:3 sobre ela; 68:4 quando se pôs de pé; 68:5 o julgamento que [é] oculto; 69:2 e o segundo dele; 69:3 do governante de cem deles (singular); 69:17 vêm belas, para os vivos, águas; 69:23 [da] luz dele; 69:25 os cursos deles não se corrompem; 69:27 corromperá; nomes novos com o ge'ez entre parênteses na primeira ocorrência, como em 6:7; Tabaet passou a Tabat; 70:3 no meio deles; 71:1 subiu; 71:4 dos luzeiros; 71:5 pedra de neve (o glossário fixa neve para አስሐትያ; o Leslau dá cristal, em nota); 71:6 aquela casa, [de] fogo, porque ቤት não está em construto.
+- Dúvidas [?]: 2 (69:11 ይበልዐኒ; 69:22 ኅብራት), em REVISAO-PENDENTE (geez-69-11, geez-69-22).
+- Títulos: 69:26, 69:27, 69:29 e 71:14 Filho do Homem (F95, F96); a nota de 69:29 dá o literal filho de homem, de varão; a de 71:14 registra que o ge'ez não tem artigo. F98 registrada: 60:10 fica filho do homem em minúsculas, e a nota de 60:10 diz que Walber confirmou.
+- Nomes novos (26): os anjos de 69:2, os cinco chefes de 69:4-12, Kesbel, Beqa, Aka, Tabat e Hewan (Eva). Glossário e tabela do leitor atualizados.
+- Arquivos: enoque-67.md a enoque-71.md e enoque-60.md; _trabalho/cap67 a cap71 e cap60/dados.json; DECISOES.md (F98); GLOSSARIO.md; REVISAO-PENDENTE.md; PROGRESSO.md; leitores HTML.
+- Pendências: as duas dúvidas; aprovação de Walber dos termos propostos. Etapa 8 encerrada com este lote.
