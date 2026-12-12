@@ -1275,3 +1275,18 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Nomes novos: Oryares e Tomas (sol), Asonya, Ebla, Benase e Era (lua), pela regra única de transliteração; no glossário e na tabela do leitor fluido.
 - Arquivos: enoque-75.md a enoque-78.md; _trabalho/cap75 a cap78; GLOSSARIO.md; REVISAO-PENDENTE.md; PROGRESSO.md; ferramentas/leitura-fluida/nomes/enoque-geez.tsv; leitores HTML.
 - Pendências: a dúvida de 77:7; aprovação de Walber dos termos e nomes propostos.
+
+## 12/12/2026: 1 Enoque em ge'ez, capítulos 79 a 82 (etapa 9, lote 3)
+
+- Fonte: Dillmann 1851, capítulos 79 a 82, conferidos na imagem: PDF 73, linha 20, a PDF 77, linha 19. Aparato: PDF 141, linhas 9 a 33, e PDF 142, linhas 1 a 14; as 80 variantes entraram nas notas (an11.py, erros 0).
+- Trocas F37: X113 a X122 (10), registradas em trocas.py e em cap80 e cap82/retificacoes-transcricao.json; a verificação geral dá 1060 versículos, 208 trocas, 0 erros.
+- Análise em capNN/analise.md; primeiro português antes do apoio (primeiro-rascunho.json); Knibb sem omissão nossa. Diferenças de Knibb em nota: 79:4 (Knibb 127, o impresso 177), 80:5 (o carro), 81:1 (Tablets, no plural), 81:3, 81:6 (regained strength), 82:7 (Host), 82:15 (southern Sun), 82:16 (calm).
+- Escolhas: ሰንበታት, semanas, e ጸፍጸፍ, tábua, com a variação registrada no glossário (sábado em 10:17, pavimento em 14:10); ትዔዝዝ, te fortaleças, com as duas raízes em nota; 81:4, nenhum livro de injustiça, porque ኵሉ com o verbo negado nega.
+- Leitor independente (Fable 5.2, dois agentes): 40 propostas, conferidas no impresso, no aparato e no Leslau (leitor-decisoes.json); 38 aceitas (uma em parte), 2 recusadas (80:7 e 80:8, antecedentes diferentes de ዲቤሆሙ; o plural de ይትዐፀዉ fica em nota). Mudanças no texto: ሐፀ fica diminuir (79:5); singulares refeitos (80:2 campo, 80:7 pensamento, 82:3 ouvido, 82:8 círculo, 82:19 o fruto delas, abrasado e maduro); ሜጠ fica voltar e fazer voltar (80:1, 80:2, 80:6, 80:7); 80:8 para que os destrua, a todos; F94 em 82:13, 82:14, 82:17 e 82:20 (os nomes deles, dos guias); 81:10 terminaram de falar; 82:2 às gerações.
+- Aparato lido a 8x a 16x: 81:6 ACDE ወታሰምዕ, com ሰ; 82:19 A ይታልዋ, com ል; 82:20 AB ጌዳኢያል e E ጊዳኢያል (as siglas estavam trocadas); 81:8 E com ኣ.
+- Correção do lote 2: a nota de 78:7 dava ብርሃነ como acusativo; o leitor do lote 3 mostrou que o -a diante de ዚአሁ é o do construto (80:2 ወዘርአ ፡ ዚአሆሙ é sujeito). A nota foi refeita e a decisão 6 do capítulo 78 revista; o texto não mudou.
+- Dúvidas [?]: 3 (79:5, 80:5, 82:16), em REVISAO-PENDENTE (geez-79-05, geez-80-05, geez-82-16).
+- Nomes novos: 16 em 82:13-20 (Melkel, Helemmelek, Meleyal, Narel, Adnarel, Iyasusael, Iylumiel, Melkyal, Tamaani, Berkel, Zalbesael, Heloyasef, Gedael, Keel, Heel, Asfael), pela regra única de transliteração; no glossário e na tabela do leitor fluido.
+- Conferência das citações ge'ez das notas (L113): uma citação errada achada e corrigida (79:4, ታሕፃፂተ de 78:15); o restante são lemas de dicionário, variantes e a forma ዐለት do impresso.
+- Arquivos: enoque-79.md a enoque-82.md, enoque-78.md (nota); _trabalho/cap78 a cap82; fonte 080 e 082; trocas.py; verificacao.txt; GLOSSARIO.md; REVISAO-PENDENTE.md; PROGRESSO.md; ferramentas/leitura-fluida/nomes/enoque-geez.tsv; leitores HTML (82 capítulos, 696 versículos, 59 marcas [?]).
+- Pendências: as três dúvidas; aprovação de Walber dos termos e nomes propostos.

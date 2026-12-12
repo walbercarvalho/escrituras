@@ -67,7 +67,7 @@ Texto de trabalho: _trabalho/fonte/henoch-078.txt, 17 versículos. Fonte: p. 54 
 | ወ፫ትኅምስተ ፡ ብርሃን | E três vezes cinco partes de luz | ትኅምስት, cinco partes, quíntuplo | təḫməst, p.262/PDF314 |
 | ይትወደይ ፡ ውስቴታ | são postas nela | ይትወደይ, singular; ውስቴታ, 3fs |  |
 | እስከ ፡ ዐሡር ፡ ወኃምስ | até o dia dez e cinco; | ዐሡር ፡ ወኃምስ; ኃምስ tem a grafia do ordinal quinto; variante: E ወኀሙስ | ḫāməs, p.262/PDF314 |
-| ይትፌጸም ፡ ብርሃነ ፡ ዚአሁ | completa-se a luz dele, | ብርሃነ, acusativo; ዚአሁ, 3ms |  |
+| ይትፌጸም ፡ ብርሃነ ፡ ዚአሁ | completa-se a luz dele, | ብርሃነ, construto diante de ዚአሁ, 3ms |  |
 | ለትእምርተ ፡ ዓመት | para sinal do ano, | ለትእምርተ ፡ ዓመት | ʿām, ʿāmat, p.62/PDF114; təʾmərt, p.25/PDF77 |
 | ወይከውን ፡ ፫ትኅምስተ | e vem a ser três vezes cinco partes; |  |  |
 | ወይከውን ፡ ወርኅ ፡ በመንፈቀ ፡ ሳብዕት ፡ እድ | e vem a ser a lua com metade da sétima porção. | በመንፈቀ ፡ ሳብዕት ፡ እድ; variante: A መንፈቀ sem በ |  |

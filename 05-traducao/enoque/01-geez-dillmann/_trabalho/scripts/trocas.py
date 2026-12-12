@@ -230,7 +230,27 @@ EXTRA = [(40, "ርኢኢኩ", "ርኢኩ", "X01",
          (78, "ወ፫ወርኀ ፡ ያስተርኢ ፡ በበ ፡ ፳ወ፱መዋዕል", "ወ፫ወርኀ ፡ ያስተርኢ ፡ በበ፳ወ፱መዋዕል", "X111",
           "78:16: HaCohen tem ፡ depois do segundo በበ; a impressão (PDF 73, linha 16) não tem separador (etapa 9, cap78/retificacoes-transcricao.json)"),
          (78, "በበ ፡ ፳ ፡ ከመ", "በበ ፡ ፳ከመ", "X112",
-          "78:17: HaCohen tem ፡ depois de ፳; a impressão (PDF 73, linha 17) não tem separador (etapa 9, cap78/retificacoes-transcricao.json)")]
+          "78:17: HaCohen tem ፡ depois de ፳; a impressão (PDF 73, linha 17) não tem separador (etapa 9, cap78/retificacoes-transcricao.json)"),
+         (80, "ኃጥአን", "ኃጥኣን", "X113",
+          "80:2: HaCohen tem ኃጥአን, com አ; a impressão (PDF 74, linha 6) traz ኣ, como ኃጥኣን em 80:7 (etapa 9, cap80/retificacoes-transcricao.json)"),
+         (80, "ወይመስዎሙ", "ወይመስልዎሙ", "X114",
+          "80:7: HaCohen não tem ል; a impressão (PDF 74, linha 20) traz ወይመስልዎሙ (etapa 9, cap80/retificacoes-transcricao.json)"),
+         (82, "በመዋዕል ፡ ፫፻ወ፰ወ፬", "በመዋዕል ፡ ፫፻ወ፷ወ፬", "X115",
+          "82:6: HaCohen tem ፰; a impressão (PDF 76, linha 5) traz ፷ (364) (etapa 9, cap82/retificacoes-transcricao.json)"),
+         (82, "ወጥንቁቅ ፡ ሐሳብ ፡", "ወጥንቁቅ ፡ ሐሳቡ ፡", "X116",
+          "82:7: HaCohen tem ሐሳብ; a impressão (PDF 76, linha 5) traz ሐሳቡ (etapa 9, cap82/retificacoes-transcricao.json)"),
+         (82, "እለ ፡ የዐርብ ፡", "እለ ፡ የዐርቡ ፡", "X117",
+          "82:9: HaCohen tem የዐርብ; a impressão (PDF 76, linha 12) traz የዐርቡ (etapa 9, cap82/retificacoes-transcricao.json)"),
+         (82, "ለእለ ፡ የዐቅብ ፡", "ለእለ ፡ የዐቅቡ ፡", "X118",
+          "82:10: HaCohen tem የዐቅብ; a impressão (PDF 76, linha 15) traz የዐቅቡ (etapa 9, cap82/retificacoes-transcricao.json)"),
+         (82, "ወለ ፡ ፬እለ", "ወለ፬እለ", "X119",
+          "82:11: HaCohen tem ፡ depois de ወለ; a impressão (PDF 76, linha 21) não tem separador (etapa 9, cap82/retificacoes-transcricao.json)"),
+         (82, "ዘድኅረሆሙ", "ዘድኅሬሆሙ", "X120",
+          "82:18: HaCohen tem ረ; a impressão (PDF 77, linha 9) traz ሬ, como ድኅሬሆሙ em 82:14 (etapa 9, cap82/retificacoes-transcricao.json)"),
+         (82, "መዋዕ ፡ በዲበ", "መዋዕል ፡ በዲበ", "X121",
+          "82:19: HaCohen tem መዋዕ; a impressão (PDF 77, linha 11) traz መዋዕል (etapa 9, cap82/retificacoes-transcricao.json)"),
+         (82, "ወይሁብ ፡", "ወይሁቡ ፡", "X122",
+          "82:19: HaCohen tem ወይሁብ; a impressão (PDF 77, linha 12) traz ወይሁቡ (etapa 9, cap82/retificacoes-transcricao.json)")]
 
 def trocas(cap, t):
     """Lista de (ini, fim, forma_trabalho, id) no texto t de HaCohen do capítulo, em ordem."""

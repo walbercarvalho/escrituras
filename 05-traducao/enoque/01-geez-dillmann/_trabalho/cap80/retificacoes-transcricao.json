@@ -1,0 +1,38 @@
+[
+ {
+  "capitulo": 80,
+  "versiculo": 2,
+  "forma_recebida": "ኃጥአን",
+  "forma_trabalho": "ኃጥኣን",
+  "contexto": "ወበመዋዕለ ፡ ኃጥኣን ፡ ክራማት ፡ የሐፅራ ፡ ወዘርአ ፡ ዚ",
+  "fonte": "Dillmann 1851, PDF 74, linha 6 do corpo; p. 56 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 22x por um leitor independente (conf79.md, imagens img/cf9c_*.png), com a mesma letra comparada noutra palavra da página, e reaberta por mim a 4x (lx/u1.png)",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: a mesma palavra, pecadores, com ኣ ou አ na terceira letra; o impresso usa ኣ também em 80:7 e 82:4",
+   "registro: troca X113 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem ኃጥአን, com አ; a impressão (PDF 74, linha 6) traz ኣ, como ኃጥኣን em 80:7 (etapa 9, cap80/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a forma da palavra",
+  "data": "12/12/2026"
+ },
+ {
+  "capitulo": 80,
+  "versiculo": 7,
+  "forma_recebida": "ወይመስዎሙ",
+  "forma_trabalho": "ወይመስልዎሙ",
+  "contexto": "እምኵሉ ፡ ፍናዊሆሙ ፡ ወይስሕቱ ፡ ወይመስልዎሙ ፡ አማልክተ ።\n",
+  "fonte": "Dillmann 1851, PDF 74, linha 20 do corpo; p. 56 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 22x por um leitor independente (conf79.md, imagens img/cf9c_*.png), com a mesma letra comparada noutra palavra da página, e reaberta por mim a 4x (lx/u1.png)",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: a forma recebida, sem ል, não é forma de verbo; a do impresso é de መሰለ, parecer, ter por semelhante, com sufixo (masala, Leslau p.365/PDF417, imagem lx/m417.png: be like, seem; com sufixo de objeto, parecer a alguém)",
+   "registro: troca X114 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen não tem ል; a impressão (PDF 74, linha 20) traz ወይመስልዎሙ (etapa 9, cap80/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a forma da palavra",
+  "data": "12/12/2026"
+ }
+]

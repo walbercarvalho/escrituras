@@ -1,0 +1,146 @@
+[
+ {
+  "capitulo": 82,
+  "versiculo": 6,
+  "forma_recebida": "በመዋዕል ፡ ፫፻ወ፰ወ፬",
+  "forma_trabalho": "በመዋዕል ፡ ፫፻ወ፷ወ፬",
+  "contexto": "ወ፩በሳድስት ፡ ወይትፌጸም ፡ ዓመት ፡ በመዋዕል ፡ ፫፻ወ፷ወ፬ ።\n",
+  "fonte": "Dillmann 1851, PDF 76, linha 5 do corpo; p. 58 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 22x por um leitor independente (conf79.md, imagens img/cf9c_*.png), com a mesma letra comparada noutra palavra da página, e reaberta por mim a 4x (lx/u1.png)",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: numeral; a conta do ano é 364, como em 75:2 e 82:11",
+   "registro: troca X115 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem ፰; a impressão (PDF 76, linha 5) traz ፷ (364) (etapa 9, cap82/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "muda o número",
+  "data": "12/12/2026"
+ },
+ {
+  "capitulo": 82,
+  "versiculo": 7,
+  "forma_recebida": "ወጥንቁቅ ፡ ሐሳብ ፡",
+  "forma_trabalho": "ወጥንቁቅ ፡ ሐሳቡ ፡",
+  "contexto": "ወአማን ፡ ነገሩ ፡ ወጥንቁቅ ፡ ሐሳቡ ፡ ዘልኩዕ ፡ እስመ ፡ ለብርሃናት ፡ ወለ",
+  "fonte": "Dillmann 1851, PDF 76, linha 5 do corpo; p. 58 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 22x por um leitor independente (conf79.md, imagens img/cf9c_*.png), com a mesma letra comparada noutra palavra da página, e reaberta por mim a 4x (lx/u1.png)",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: ሐሳቡ é ሐሳብ, conta (ḥəssāb, p.245/PDF297), com sufixo 3ms",
+   "registro: troca X116 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem ሐሳብ; a impressão (PDF 76, linha 5) traz ሐሳቡ (etapa 9, cap82/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a forma da palavra",
+  "data": "12/12/2026"
+ },
+ {
+  "capitulo": 82,
+  "versiculo": 9,
+  "forma_recebida": "እለ ፡ የዐርብ ፡",
+  "forma_trabalho": "እለ ፡ የዐርቡ ፡",
+  "contexto": "ቲ ፡ ይእቲ ፡ ሥርዐተ ፡ ከዋክብት ፡ እለ ፡ የዐርቡ ፡ በመካናቲሆሙ ፡ ወበአዝማኒሆሙ ፡ ወበበ",
+  "fonte": "Dillmann 1851, PDF 76, linha 12 do corpo; p. 58 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 22x por um leitor independente (conf79.md, imagens img/cf9c_*.png), com a mesma letra comparada noutra palavra da página, e reaberta por mim a 4x (lx/u2.png)",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: የዐርቡ é o plural 3mpl de ዐረበ, pôr-se (ʿarba, p.69/PDF121), concordando com እለ",
+   "registro: troca X117 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem የዐርብ; a impressão (PDF 76, linha 12) traz የዐርቡ (etapa 9, cap82/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a forma da palavra",
+  "data": "12/12/2026"
+ },
+ {
+  "capitulo": 82,
+  "versiculo": 10,
+  "forma_recebida": "ለእለ ፡ የዐቅብ ፡",
+  "forma_trabalho": "ለእለ ፡ የዐቅቡ ፡",
+  "contexto": "አስማቲሆሙ ፡ ለእለ ፡ ይመርህዎሙ ፡ ለእለ ፡ የዐቅቡ ፡ ወይበውኡ ፡ በአዝማነ ፡ ዚአሆሙ ፡ ወ",
+  "fonte": "Dillmann 1851, PDF 76, linha 15 do corpo; p. 58 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 22x por um leitor independente (conf79.md, imagens img/cf9c_*.png), com a mesma letra comparada noutra palavra da página, e reaberta por mim a 4x (lx/u2.png)",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: የዐቅቡ é o plural 3mpl de ዐቀበ, guardar (ʿaqaba, p.66/PDF118, imagem lx/m417.png), concordando com እለ",
+   "registro: troca X118 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem የዐቅብ; a impressão (PDF 76, linha 15) traz የዐቅቡ (etapa 9, cap82/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a forma da palavra",
+  "data": "12/12/2026"
+ },
+ {
+  "capitulo": 82,
+  "versiculo": 11,
+  "forma_recebida": "ወለ ፡ ፬እለ",
+  "forma_trabalho": "ወለ፬እለ",
+  "contexto": "፲፻እለ ፡ ይፈልጥዎሙ ፡ ለመዋዕል ፡ ወለ፬እለ ፡ ይትዌሰኩ ፡ ዲቤሆሙ ፡ እለ ፡ ይፈ",
+  "fonte": "Dillmann 1851, PDF 76, linha 21 do corpo; p. 58 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 22x por um leitor independente (conf79.md, imagens img/cf9c_*.png), com a mesma letra comparada noutra palavra da página, e reaberta por mim a 4x (lx/u2.png)",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: separador",
+   "registro: troca X119 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem ፡ depois de ወለ; a impressão (PDF 76, linha 21) não tem separador (etapa 9, cap82/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "nenhum",
+  "data": "12/12/2026"
+ },
+ {
+  "capitulo": 82,
+  "versiculo": 18,
+  "forma_recebida": "ዘድኅረሆሙ",
+  "forma_trabalho": "ዘድኅሬሆሙ",
+  "contexto": "ካልእ ፡ መራኂ ፡ ዘድኅሬሆሙ ፡ ህልዕምሜሌክ ፡ ዘይጼውዕዎ ፡ ስሞ",
+  "fonte": "Dillmann 1851, PDF 77, linha 9 do corpo; p. 59 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 22x por um leitor independente (conf79.md, imagens img/cf9c_*.png), com a mesma letra comparada noutra palavra da página, e reaberta por mim a 4x (lx/u3.png)",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: com sufixo a base é dəḫre- (dəḫr, p.129/PDF181)",
+   "registro: troca X120 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem ረ; a impressão (PDF 77, linha 9) traz ሬ, como ድኅሬሆሙ em 82:14 (etapa 9, cap82/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a forma da palavra",
+  "data": "12/12/2026"
+ },
+ {
+  "capitulo": 82,
+  "versiculo": 19,
+  "forma_recebida": "መዋዕ ፡ በዲበ",
+  "forma_trabalho": "መዋዕል ፡ በዲበ",
+  "contexto": "ወእሉ ፡ ትእምርተ ፡ መዋዕል ፡ በዲበ ፡ ምድር ፡ ሐሩር ፡ ወየብስ ፡ ወዕፀ",
+  "fonte": "Dillmann 1851, PDF 77, linha 11 do corpo; p. 59 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 22x por um leitor independente (conf79.md, imagens img/cf9c_*.png), com a mesma letra comparada noutra palavra da página, e reaberta por mim a 4x (lx/u3.png)",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: መዋዕ não é palavra; መዋዕል, dias, plural de መዓልት (p.603/PDF655)",
+   "registro: troca X121 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem መዋዕ; a impressão (PDF 77, linha 11) traz መዋዕል (etapa 9, cap82/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a forma da palavra",
+  "data": "12/12/2026"
+ },
+ {
+  "capitulo": 82,
+  "versiculo": 19,
+  "forma_recebida": "ወይሁብ ፡",
+  "forma_trabalho": "ወይሁቡ ፡",
+  "contexto": "ጽኡ ፡ ፍሬሆሙ ፡ ርሱነ ፡ ወብሱለ ፡ ወይሁቡ ፡ ፍሬሆሙ ፡ ይየብስ ፡ ወአባግዕ ፡ ይታ",
+  "fonte": "Dillmann 1851, PDF 77, linha 12 do corpo; p. 59 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 22x por um leitor independente (conf79.md, imagens img/cf9c_*.png), com a mesma letra comparada noutra palavra da página, e reaberta por mim a 4x (lx/u3.png)",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: ወይሁቡ é o plural 3mpl de ወሀበ, dar, com ዕፀው como sujeito (wahaba, p.609/PDF661, imagem lx/m417.png)",
+   "registro: troca X122 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "HaCohen tem ወይሁብ; a impressão (PDF 77, linha 12) traz ወይሁቡ (etapa 9, cap82/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a forma da palavra",
+  "data": "12/12/2026"
+ }
+]

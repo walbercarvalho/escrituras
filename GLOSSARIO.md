@@ -1913,3 +1913,42 @@ Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas. Form
 Escolhas contextuais dos capítulos 75 a 78: አርእስት, chefes, em አርእስተ ፡ አእላፍ (75:1), como em 71:3; ምንባር, posição, e መንበር, assento (75:1-2); ቅንየታት, os serviços (75:3); እገሪሃ, os raios dela, do sol, com o literal, os pés, em nota: o Leslau registra ʾəgra ḍaḥāy, raio de sol (p.11/PDF63) (75:4); መንፈስ ፡ ጠል, espírito do orvalho (75:5); ገጽ, face, para o lado do oriente (76:2); ድኅር, atrás (76:3); ደምሰሰ, aniquilar, e ድምሳሴ, aniquilamento (76:4-13), como em 54:9; ጽባሓይ e ጽባሓዊ, oriental (76:5, 77:1); ርትዕ, retidão, e ርትዕት, reta (76:6, 76:11); ሐመዳ, geada; አስሐትያ, neve; ደደክ, gelada (76:11-12); ይሰወጡ, derramam-se (77:7, swṭ I, p.521/PDF573), com a outra raiz, misturar-se, em nota; ዐሡር ፡ ወረቡዕ, o dia dez e quatro, e ዐሡር ፡ ወኃምስ, o dia dez e cinco (78:6-7); ሠርቀ, lua nova (78:12); ሰብእ, os humanos (75:2, 77:3), como em 39:1 e 69:4-14.
 
 Variações registradas nos capítulos 75 a 78: ተሌለየ fica separar-se em 75:1 (com complemento de lugar) e distinguir-se em 72:33. የብስ fica terra seca em 76:4 e secura em 76:5, 76:6 e 76:13, onde é o que sai da porta. ኖኀ fica ser alto em 77:4 (montes) e alongar-se em 72:9 (dias). ሰቡዕ é numeral, sete, em 77:8 (ilhas), e sete dias em 74. Na lua, os sufixos masculinos ficam dele, como em 73 e 74; os femininos (ውስቴታ, ብርሃና, ዚአሃ) ficam dela.
+
+## 1 Enoque em ge'ez, capítulos 79 a 82: propostas, 12/12/2026
+
+Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas salvo onde se diz "só pelo OCR". Formas em uso no rascunho; aprovação de Walber pendente. Os nomes seguem a regra única de transliteração (F12, F13): sexta ordem lida e, ou nada quando muda, como a de ክ e ር antes de ኤ (Gabrel, Kesbel).
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ምልክኤል | məlkəʾel | Melkel | guia de uma parte do ano | 82:13 | nome; sem verbete | Knibb Melkiel. |
+| ህልእምሜሌክ, ህልዕምሜሌክ | həlʾəmmelek | Helemmelek | guia de uma parte do ano; chamado sol brilhante | 82:13 | nome; sem verbete | Com እ em 82:13 e ዕ em 82:18; E ወህልምምኤሌክ. |
+| ሜልኤየል | melʾeyal | Meleyal | guia de uma parte do ano | 82:13 | nome; sem verbete | E ወመልኤል; A ወሜልየኤል. |
+| ናሬል | nārel | Narel | guia de uma parte do ano | 82:13 | nome; sem verbete | |
+| አድናርኤል | ʾadnārʾel | Adnarel | guia que segue os guias | 82:14 | nome; sem verbete | E አድርናኤል. Ou guiado: o sufixo de ይመርህዎሙ pode retomar o relativo (nota de 82:14). |
+| ኢየሱሳኤል | ʾiyasusāʾel | Iyasusael | guia que segue os guias | 82:14 | nome; sem verbete | |
+| ኢይሉሚኤል | ʾiylumiʾel | Iylumiel | guia que segue os guias | 82:14 | nome; sem verbete | A ወኢይሉሜኤል. |
+| ምልክያል | məlkəyāl | Melkyal | o que governa no início do ano | 82:15 | nome; sem verbete | Diferente de ምልክኤል (82:13); Knibb Melkiel aos dois; A ምልክያስ. |
+| ተመዓኒ | tamaʿāni | Tamaani | outro nome de Melkyal | 82:15 | nome; sem verbete | O ዓ fica só a, como em Baraqal; Knibb the southern Sun. |
+| ብርክኤል | bərkəʾel | Berkel | guia abaixo de Melkyal | 82:17 | nome; sem verbete | Knibb Berkeel. |
+| ዘልብሳኤል | zalbəsāʾel | Zalbesael | guia abaixo de Melkyal | 82:17 | nome; sem verbete | BC ዜልብሳኤል; A ዜልሳብኤል. |
+| ሄሎያሴፍ | heloyāsef | Heloyasef | chefe de mil acrescentado | 82:17 | nome; sem verbete | A ሄሎያሌፍ. |
+| ጌዳኤል | gedāʾel | Gedael | guia abaixo de Helemmelek | 82:20 | nome; sem verbete | AB ጌዳኢያል; E ጊዳኢያል. |
+| ኬኤል | keʾel | Keel | guia abaixo de Helemmelek | 82:20 | nome; sem verbete | |
+| ሄኤል | heʾel | Heel | guia abaixo de Helemmelek | 82:20 | nome; sem verbete | |
+| አስፋኤል | ʾasfāʾel | Asfael | chefe de mil acrescentado | 82:20 | nome; sem verbete | |
+| ዐባር | ʿabār | seca | secura, esterilidade, fome | 80:5 | p.54/PDF106 | |
+| ኀጸረ, የሐፅራ | ḫaṣara | encurtar-se | ser curto | 80:2 | p.267/PDF319 | O impresso grafa com ሐ e ፅ. |
+| ደኀራዌ, ደኃራዌ | daḫārāwi | tardio | que vem depois | 80:2 | de ድኅር, p.129/PDF181 | A forma não está no Leslau. |
+| ሙፋር | mufār | campo | campo, lavoura | 80:2 | p.606/PDF658 | |
+| ዐዘዘ, ትዔዝዝ | ʿazzaza | fortalecer-se | ser forte, firme | 81:6 | p.81/PDF133 | Com አ seria ordenar (p.53/PDF105); nota em 81:6. |
+| ምዩጥ | məyuṭ | apóstata | o que se virou | 81:8 | de ሜጠ | Sem página consultada. |
+| አንቀጽ, pl. አናቅጽ | ʾanqaṣ | portal | porta, portal | 82:4 | p.31/PDF83 | Diferente de ኆኅት e ኀዋኅው, porta. |
+| ልኩዕ, pl. ልኩዓን | ləkuʾ | registrado | inscrito | 82:6 | p.313/PDF365 | |
+| ሐፍ | haf, ḥaf | suor | calor, suor | 82:16 | p.215/PDF267 | |
+| ሐዘን | ḥazan | tristeza | tristeza, pesar | 82:16 | p.254/PDF306 | [?] (geez-82-16); Knibb calm. |
+| ርሱን | rəsun | abrasado | em brasa, maduro | 82:19 | p.474/PDF526 | |
+| ብሱል | bəsul | maduro | cozido, maduro | 82:19 | p.109/PDF161 | |
+
+Escolhas contextuais dos capítulos 79 a 82: ሰንበታት e ሰንበት, semanas e semana (79:2, 79:4); ክራማት, invernos (80:2, 82:7), como no glossário, com Knibb years em nota; አማልክት, deuses (80:7), com o verbete (ídolos, falsos deuses) em nota; ፈጸሙ, terminaram (81:10); ወይመስልዎሙ, parecer-lhes-ão (80:7); ጸፍጸፈ ፡ ሰማይ, a tábua do céu (81:1-2); ኵሉ com verbo negado, livro algum (81:4); ሰብእየ, a minha gente (81:10); በቅድመ ፡ ዓመት, no início do ano, com o literal em nota (82:15); ኀይል, poder (82:7), com exército em nota.
+
+Variações registradas nos capítulos 79 a 82: ሰንበት fica sábado em 10:17 e semana em 79:2 e 79:4, numa lista de dias, meses e anos. ጸፍጸፍ fica pavimento em 14:10 e tábua em 81:1-2, onde é suporte de escrita. ሰብእ fica os humanos e, com sufixo, a minha gente (81:10). ከልአ fica impedir em 41:9 e reter em 80:2-3 (a chuva, o fruto). ሜጠ fica voltar (80:2, 80:7, 82:8) e, no causativo com objeto, fazer voltar (13:15, 80:1, 80:6).
