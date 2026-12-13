@@ -1,0 +1,38 @@
+[
+ {
+  "capitulo": 90,
+  "versiculo": 1,
+  "forma_recebida": "ይርይዎሙ",
+  "forma_trabalho": "ይርዐይዎሙ",
+  "contexto": "ን ፡ ወባዕዳን ፡ ተመጠውዎሙ ፡ ውስተ ፡ እደዊሆሙ ፡ ከመ ፡ ይርዐይዎሙ ፡ በበጊዜሆሙ ፡ ኵሉ ፡ ኖላውያን ፡ በበጊዜሁ ።",
+  "fonte": "Dillmann 1851, PDF 90, linha 22 do corpo; p. 70 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 24x por um leitor independente (conf90.md, imagens img/c10d_90_23.png, img/c10d_z1.png, img/c10d_z18.png, img/c10d_z20.png), com a mesma letra comparada noutra palavra: A terceira letra é um ዐ simples, igual ao ዐ de ወዐውየውኩ (PDF 90, L29); não tem o sinal no alto que o ዕ de ይርዕ(ዩ) mostra (PDF 90, L20). São seis sinais no impresso (ይ ር ዐ ይ ዎ ሙ) contra cinco na fonte.; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: raʿaya, apascentar, subjuntivo com sufixo; a forma recebida, sem ዐ, não é forma do verbo",
+   "registro: troca X143 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "90:1: HaCohen não tem ዐ; a impressão (PDF 90, linha 22) traz ይርዐይዎሙ (etapa 10, cap90/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a forma do verbo: para apascentá-las",
+  "data": "13/12/2026"
+ },
+ {
+  "capitulo": 90,
+  "versiculo": 21,
+  "forma_recebida": "ለእኩ",
+  "forma_trabalho": "ለእልኩ",
+  "contexto": "ወጸውዖሙ ፡ እግዚእ ፡ ለእልኩ ፡ ፯ጸዓድው ፡ ቀዳማውያን ፡ ወአዘዘ ፡ ከመ ፡ ያምጽኡ ፡ ቅ",
+  "fonte": "Dillmann 1851, PDF 92, linha 13 do corpo; p. 72 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 24x por um leitor independente (conf90.md, imagens img/c10d_92_14.png, img/c10d_z10.png, img/c10d_z19.png), com a mesma letra comparada noutra palavra: O terceiro sinal é ል, igual ao ል de እልኩ em \"እምነ ፡ እልኩ ፡ ከዋክብት\" (PDF 92, L16). O impresso traz quatro sinais (ለ እ ል ኩ).; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: እልኩ, aqueles; a forma recebida não é palavra",
+   "registro: troca X144 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "90:21: HaCohen não tem ል; a impressão (PDF 92, linha 13) traz ለእልኩ (etapa 10, cap90/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a palavra",
+  "data": "13/12/2026"
+ }
+]

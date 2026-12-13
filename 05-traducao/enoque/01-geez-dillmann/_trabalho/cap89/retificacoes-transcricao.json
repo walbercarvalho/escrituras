@@ -1,0 +1,182 @@
+[
+ {
+  "capitulo": 89,
+  "versiculo": 1,
+  "forma_recebida": "ወ ፡ ፩እምእልኩ",
+  "forma_trabalho": "ወ፩እምእልኩ",
+  "contexto": "ወ፩እምእልኩ ፡ ፬ሖረ ፡ ኀበ ፡ እልኩ ፡ አልህምት ፡ ጸዐዳ ፡ ወመሀሮ ፡",
+  "fonte": "Dillmann 1851, PDF 81, linha 15 do corpo; p. 63 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 24x por um leitor independente (conf88.md, imagens img/c10b_z4.png, img/c10b_z6.png), com a mesma letra comparada noutra palavra: a mesma composição, sem separador, de \"ወ ፩ እምእሉ\" em 88:2 (81 L8), que a fonte já escreve ወ፩እምእሉ; antes do ወ só está o ። do título \"ክፍል ፡ ፹፱ ።\"; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: só o separador",
+   "registro: troca X133 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "89:1: HaCohen tem separador depois de ወ; a impressão (PDF 81, linha 15) não tem (etapa 10, cap89/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "não muda o sentido",
+  "data": "13/12/2026"
+ },
+ {
+  "capitulo": 89,
+  "versiculo": 22,
+  "forma_recebida": "ወክብር",
+  "forma_trabalho": "ወክቡር",
+  "contexto": "አባግዒሁ ፡ ተለውዎ ፡ ወገጹ ፡ ስቡሕ ፡ ወግሩም ፡ ራእዩ ፡ ወክቡር ።",
+  "fonte": "Dillmann 1851, PDF 83, linha 19 do corpo; p. 65 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 24x por um leitor independente (conf88.md, imagens img/c10b_83_16.png, img/c10b_z21.png, img/c10b_z23.png, img/c10b_z24.png), com a mesma letra comparada noutra palavra: o ቡ tem o traço na perna direita, igual ao ቡ de ስቡሕ (mesma linha); o ብ de ወአዝእብትሰ (83 L21) tem o traço à esquerda; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: kəbur, honrado, glorioso, adjetivo; a forma recebida ክብር é o nome, honra",
+   "registro: troca X134 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "89:22: HaCohen tem ወክብር; a impressão (PDF 83, linha 19) traz ወክቡር (etapa 10, cap89/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a palavra: honrada, adjetivo",
+  "data": "13/12/2026"
+ },
+ {
+  "capitulo": 89,
+  "versiculo": 25,
+  "forma_recebida": "ድኅረሆሙ",
+  "forma_trabalho": "ድኅሬሆሙ",
+  "contexto": "ገ ፡ ማይ ፡ ወአዝእብት ፡ ተለውዎሙ ፡ ለአባግዕ ፡ ወሮጹ ፡ ድኅሬሆሙ ፡ እልኩ ፡ አዝእብት ፡ በውእቱ ፡ አይገ ፡ ማይ ።",
+  "fonte": "Dillmann 1851, PDF 83, linha 26 do corpo; p. 65 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 24x por um leitor independente (conf88.md, imagens img/c10b_z21.png, img/c10b_z22.png, img/c10b_z23.png, img/c10b_z28.png), com a mesma letra comparada noutra palavra: a letra tem um anel fechado no pé; o ረ de ወረደ (83 L2) e o de ፍጥረቱ (83 L30) não têm anel; o ራ de ራእዩ (83 L20) e o de ተራከብዎሙ (83 L22) têm gancho aberto, não anel. Na página 81, o ሬ de ወእሬኢ (L27) tem o mesmo anel fechado; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: dəḫra, atrás, com sufixo: ድኅሬሆሙ, como em 82:14 (dəḫr, Leslau p.129/PDF181)",
+   "registro: troca X135 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "89:25: HaCohen tem ድኅረሆሙ; a impressão (PDF 83, linha 26) traz ሬ, com o anel no pé, como ድኅሬሆሙ em 82:14 (etapa 10, cap89/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a palavra",
+  "data": "13/12/2026"
+ },
+ {
+  "capitulo": 89,
+  "versiculo": 30,
+  "forma_recebida": "ለእግዚአ፡",
+  "forma_trabalho": "ለእግዚአ ፡",
+  "contexto": "ወእምኔሁ ፡ ርኢክዎ ፡ ለእግዚአ ፡ አባግዕ ፡ ዘቆመ ፡ ቅድሜሆሙ ፡ ወራእዩ ፡ ግሩም ፡ ወኀያል ",
+  "fonte": "Dillmann 1851, PDF 84, linha 6 do corpo; p. 66 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 24x por um leitor independente (conf88.md, imagens img/c10b_84_06.png, img/c10b_z25.png), com a mesma letra comparada noutra palavra: o ፡ tem o mesmo espaçamento dos demais separadores da linha (ex.: \"ቅድሜሆሙ ፡\"); diferença só de espaço, a letra não muda; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: só o espaço antes do separador",
+   "registro: troca X136 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "89:30: HaCohen cola o separador à palavra; a impressão (PDF 84, linha 6) tem o espaço (etapa 10, cap89/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "não muda o sentido",
+  "data": "13/12/2026"
+ },
+ {
+  "capitulo": 89,
+  "versiculo": 39,
+  "forma_recebida": "ሰከብ",
+  "forma_trabalho": "ሰከቡ",
+  "contexto": "አባግዕ ፡ ኵሎሙ ፡ እለ ፡ ይመርሕዎሙ ፡ ተክሎሙ ፡ ለእለ ፡ ሰከቡ ፡ ወመርህዎሙ ።",
+  "fonte": "Dillmann 1851, PDF 85, linha 1 do corpo; p. 67 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 24x por um leitor independente (conf88.md, imagens img/c10b_85_01.png, img/c10b_z26.png, img/c10b_z27.png), com a mesma letra comparada noutra palavra: o ቡ tem o traço na perna direita; o ብ de ወስብሕት (85 L5) tem o traço à esquerda; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: sakaba, perfeito de 3ª m. pl., como o sujeito plural (Leslau p.496/PDF548, só pelo OCR)",
+   "registro: troca X137 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "89:39: HaCohen tem ሰከብ; a impressão (PDF 85, linha 1) traz ሰከቡ (etapa 10, cap89/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a pessoa do verbo: adormeceram, plural",
+  "data": "13/12/2026"
+ },
+ {
+  "capitulo": 89,
+  "versiculo": 47,
+  "forma_recebida": "ለሐ ፡ ርጌ",
+  "forma_trabalho": "ለሐርጌ",
+  "contexto": " ገጹ ፡ ወርኢኩ ፡ እስከ ፡ አውደቅዎ ፡ እልኩ ፡ አክላብ ፡ ለሐርጌ ፡ ቀዳማዊ ።",
+  "fonte": "Dillmann 1851, PDF 85, linha 23 do corpo; p. 67 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 24x por um leitor independente (conf89b.md, imagens img/c10c_z9.png), com a mesma letra comparada noutra palavra: o ፡ antes de ለሐርጌ, depois de \"አክላብ\", aparece com os dois pontos nítidos na mesma linha; entre ሐ e ር não há ponto nenhum; mesma palavra ሐርጌ inteira em \"ዝኩ ፡ ሐርጌ\" (L24); reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: o separador partia ለሐርጌ, ao carneiro",
+   "registro: troca X138 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "89:47: HaCohen tem separador dentro de ለሐርጌ; a impressão (PDF 85, linha 23) não tem (etapa 10, cap89/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "não muda o sentido; junta a palavra",
+  "data": "13/12/2026"
+ },
+ {
+  "capitulo": 89,
+  "versiculo": 49,
+  "forma_recebida": "ኢመ ፡ ሠጡ",
+  "forma_trabalho": "ኢመሠጡ",
+  "contexto": "ልኩ ፡ አራዊት ፡ ማእከለ ፡ አባግዕ ፡ ወምንተኒ ፡ ግሙሩ ፡ ኢመሠጡ ፡ እምኔሆሙ ።",
+  "fonte": "Dillmann 1851, PDF 85, linha 31 do corpo; p. 67 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 24x por um leitor independente (conf89b.md, imagens img/c10c_z12.png), com a mesma letra comparada noutra palavra: os ፡ antes e depois de ኢመሠጡ aparecem nítidos na mesma linha (\"ግሙሩ ፡ ኢመሠጡ ፡ እምኔሆሙ\"); entre መ e ሠ não há ponto; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: o separador partia ኢመሠጡ, não arrebataram",
+   "registro: troca X139 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "89:49: HaCohen tem separador dentro de ኢመሠጡ; a impressão (PDF 85, linha 31) não tem (etapa 10, cap89/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "não muda o sentido; junta a palavra",
+  "data": "13/12/2026"
+ },
+ {
+  "capitulo": 89,
+  "versiculo": 62,
+  "forma_recebida": "ለለ ፡ ፩፩ ፡ ኖላዊ",
+  "forma_trabalho": "ለለ ፡ ፩፩ኖላዊ",
+  "contexto": "የ ፡ ወሚመጠነ ፡ ያሐጕሉ ፡ በርእሶሙ ፡ ወኵሎ ፡ ሐጕሎሙ ፡ ለለ ፡ ፩፩ኖላዊ ፡ ጸሐፍ ፡ ዲቤሆሙ ።",
+  "fonte": "Dillmann 1851, PDF 87, linha 5 do corpo; p. 69 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 24x por um leitor independente (conf89b.md, imagens img/c10c_z28.png), com a mesma letra comparada noutra palavra: o ፡ entre ለለ e ፩፩ está impresso na mesma linha; depois de ፩፩ não há ponto; em \"፩፩ እምኔሆሙ\" (89:70, L33) o numeral também vem sem ፡; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: só o separador depois do numeral",
+   "registro: troca X140 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "89:62: HaCohen tem separador depois do numeral; a impressão (PDF 87, linha 5) não tem (etapa 10, cap89/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "não muda o sentido",
+  "data": "13/12/2026"
+ },
+ {
+  "capitulo": 89,
+  "versiculo": 64,
+  "forma_recebida": "፩፩ ፡ ወአዕርግ",
+  "forma_trabalho": "፩፩ወአዕርግ",
+  "contexto": "ጸሐፍ ፡ ኵሎ ፡ ሐጕሎሙ ፡ ለኖላውያን ፡ በበጊዜሁ ፡ ለለ ፡ ፩፩ወአዕርግ ፡ ኀቤየ ፡ ኵሎ ።",
+  "fonte": "Dillmann 1851, PDF 87, linha 12 do corpo; p. 69 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 24x por um leitor independente (conf89b.md, imagens img/c10c_z29.png), com a mesma letra comparada noutra palavra: o ፡ entre ለለ e ፩፩ está impresso na mesma linha; depois de ፩፩ não há ponto; comparar com \"ፍ ፡\" e \"ኀቤየ ፡\" na mesma linha, que têm os dois pontos; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: só o separador depois do numeral",
+   "registro: troca X141 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "89:64: HaCohen tem separador depois do numeral; a impressão (PDF 87, linha 12) não tem (etapa 10, cap89/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "não muda o sentido",
+  "data": "13/12/2026"
+ },
+ {
+  "capitulo": 89,
+  "versiculo": 69,
+  "forma_recebida": "፩፩ ፡ ይቀትል",
+  "forma_trabalho": "፩፩ይቀትል",
+  "contexto": "ወፈድፋደ ፡ እምሥርዐቶሙ ፡ ፩፩ይቀትል ፡ ወያሐጕል ፡ ወአነ ፡ አኀዝኩ ፡ እብኪ ፡ ወአዐውዩ ፡ ብዙ",
+  "fonte": "Dillmann 1851, PDF 87, linha 26 do corpo; p. 69 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 24x por um leitor independente (conf89b.md, imagens img/c10c_z31.png), com a mesma letra comparada noutra palavra: o ፡ depois de \"እምሥርዐቶሙ\" está impresso na mesma linha; entre ፩፩ e ይቀትል não há ponto; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: só o separador depois do numeral",
+   "registro: troca X142 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "89:69: HaCohen tem separador depois do numeral; a impressão (PDF 87, linha 26) não tem (etapa 10, cap89/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "não muda o sentido",
+  "data": "13/12/2026"
+ }
+]

@@ -1989,3 +1989,37 @@ Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas; Lexi
 | ሕፁፅ | ḥəṣuṣ | baixo | baixo, menor | 87:3 | Dillmann, Lexicon col. 136/PDF92 |  |
 
 Escolhas contextuais dos capítulos 83 a 87: ላህም e ሶር, boi e touro, pela F103; እምኔሆሙ, por causa deles (86:5-6); ዲበ ፡ ቀዳሚ, no princípio (83:11), com o literal em nota.
+
+## 1 Enoque em ge'ez, capítulos 88 a 90: propostas, 13/12/2026
+
+Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas salvo indicação. Formas em uso no rascunho; aprovação de Walber pendente. Nenhum nome próprio novo nestes capítulos.
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ኖላዊ, pl. ኖሎት, ኖላውያን | nolāwi; nolot, nolāwəyān | pastor | pastor | 89:59 | p.398/PDF450 |  |
+| ፀማድ | ḍammād | servidor | servidor, ajudante | 89:59 | p.150/PDF202 | Knibb, companions. |
+| መስቀር | masqar | arca | navio, a arca de Noé | 89:1 | p.510/PDF562 |  |
+| ናህስ | nāhs | telhado | telhado, terraço | 89:2 | p.395/PDF447 |  |
+| ዐፀድ, ዐጸድ | ʿaḍad, ʿaṣad | cercado | cercado, recinto, aprisco | 89:2 | p.74/PDF126 | O Leslau registra as duas grafias, ʿaṣad e (T) ʿaḍad. |
+| አይግ | ʿayg | lago | lago, lagoa | 89:23 | p.79/PDF131 |  |
+| ጽርሕ | ṣərḥ | palácio | aposento alto, câmara, fortaleza, palácio, templo | 89:16 | p.563/PDF615 |  |
+| ውኂዝ | wəḥiz | corrente | corrente, rio, torrente; com ማይ, corrente de água | 89:15 | p.611/PDF663 | O impresso escreve com ኂ. |
+| አናብስት | ʾanābəst | leões | leão (sg. ʿanbasā) | 89:10 | p.64/PDF116 |  |
+| አናምርት | ʾanāmərt | leopardos | leopardo (sg. namr) | 89:10 | p.398/PDF450 | Knibb, tigers. |
+| አክላብ, አካልብት | ʾaklāb, ʾakālbət | cães | cão (sg. kalb) | 89:10 | p.282/PDF334 |  |
+| ሐራውያ, pl. አኅርው | ḥarāwəyā | javali | porco, javali | 89:10 | p.244/PDF296 | Com ገዳም ou ሐቅል, javali do campo. |
+| ቈናጽል | qʷanāṣəl | raposas | raposa, chacal | 89:10 | p.435/PDF487 |  |
+| ግሔ, pl. ግሔያት | gəḥe | damão | damão, hírax | 89:10 | p.186/PDF238 | Knibb, badgers. |
+| ሐንዘር | ḥanzir | porco | porco | 89:10 | p.263/PDF315 |  |
+| አውስት | ʾawəst | aves de rapina | ave de rapina | 89:10 | p.49/PDF101 | Knibb, vultures. |
+| ሆባይ | hobāy | milhafre | espécie de gavião, milhafre | 89:10 | p.214/PDF266 | Em outras línguas etiópicas, macaco. |
+| ፎንቃስ | fonqās | fênix | fênix, águia | 89:10 | p.163/PDF215 | Knibb, eagles. |
+| ቋዕ, pl. ቋዓት | qʷāʿ | corvo | corvo, gralha | 89:10 | p.417/PDF469 |  |
+| ንስር, pl. አንስርት | nasr | águia | águia, abutre, gavião | 90:2 | p.403/PDF455 |  |
+| ተክለ | takla | em lugar de | em lugar de, em paga de | 89:39 | p.573/PDF625 | Homógrafo de ተክል, planta. |
+| ተድላ | tadlā | decoro | decoro, dignidade; prazer | 89:44 | p.132/PDF184 (s.v. dalawa II) |  |
+| ማእድ | māʾədd | mesa | mesa, comida, banquete | 89:50 | p.323/PDF375 |  |
+| ወገረ | wagara | atirar | atirar, apedrejar, lançar | 88:3 | p.608/PDF660 |  |
+| አዝማድ | ʾazmād | espécies | parentes, raça, espécie | 90:38 | p.638/PDF690, só pelo OCR |  |
+
+Variações registradas nos capítulos 88 a 90: መርዔት, pastagem em 89:37 (rebanho no glossário); መሐስዕ, cordeiro em 90:6 a 90:17, nascido de ovelhas (cabrito no glossário); ተሀውከ, perturbar-se em 90:42, com Henok por sujeito (ser sacudido no glossário); ሐጕል e ሐጕለ, destruição e fazer perecer, como em 84:5; ዝእብ, lobo, e ጽዕብ, hiena, pela F104; ዳቤላ, macho, pela F105.

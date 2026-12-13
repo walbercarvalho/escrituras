@@ -1,0 +1,21 @@
+{
+ "data": "13/12/2026",
+ "arquivo": "cap90/leitor-independente.md",
+ "decisoes": [
+  {
+   "n": 1,
+   "decisao": "aceita",
+   "conferencia": "PDF 90, linha 20 e seguintes: መጽኡ é perfeito de 3ª m. pl., sem ከመ. Texto: todas as aves do céu; vieram águias, e aves de rapina, e milhafres, e corvos."
+  },
+  {
+   "n": 2,
+   "decisao": "aceita",
+   "conferencia": "ዘምሉዕ ፡ እሳተ traz o relativo ዘ. Texto: que [era] cheia de fogo."
+  },
+  {
+   "n": 3,
+   "decisao": "dúvida do leitor sem proposta, conferida",
+   "conferencia": "90:19, sigla AE ou AB do aparato (PDF 146, linha 22 do corpo): a 14x a segunda sigla tem os dois bojos fechados, como o B da linha 19 do corpo, e não o entalhe aberto do E da linha 20 (img/v90_ap23z.png, v90_ap20b.png, v90_ap21z.png). Corrigido para AB leem ኵሉ."
+  }
+ ]
+}

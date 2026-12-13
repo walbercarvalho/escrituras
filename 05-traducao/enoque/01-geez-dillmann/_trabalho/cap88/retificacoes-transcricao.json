@@ -1,0 +1,56 @@
+[
+ {
+  "capitulo": 88,
+  "versiculo": 1,
+  "forma_recebida": "፩እምእኩ",
+  "forma_trabalho": "፩እምእልኩ",
+  "contexto": "ወርኢኩ ፡ ፩እምእልኩ ፡ ፬እለ ፡ ወጽኡ ፡ እምቀዳሚ ፡ ወአኀዞ ፡ ለዝኩ ፡ ኮከብ ",
+  "fonte": "Dillmann 1851, PDF 81, linha 3 do corpo; p. 63 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 24x por um leitor independente (conf88.md, imagens img/c10b_81_01.png, img/c10b_z1.png, img/c10b_z4.png), com a mesma letra comparada noutra palavra: o ል tem o mesmo anel no pé que em እልኩ de \"ኀበ ፡ እልኩ\" (81 L16) e em እምእልክቱ (81 L11); reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: እልኩ, aqueles, demonstrativo plural; a forma recebida não é palavra",
+   "registro: troca X130 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "88:1: HaCohen não tem ል; a impressão (PDF 81, linha 3) traz ፩እምእልኩ (etapa 10, cap88/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a palavra",
+  "data": "13/12/2026"
+ },
+ {
+  "capitulo": 88,
+  "versiculo": 1,
+  "forma_recebida": "ወዕፅብ",
+  "forma_trabalho": "ወዕፁብ",
+  "contexto": " ውስተ ፡ ማዕምቅ ፡ ወዝኩ ፡ ማዕምቅ ፡ ጸቢብ ፡ ወዕሙቅ ፡ ወዕፁብ ፡ ወጽልመት ።",
+  "fonte": "Dillmann 1851, PDF 81, linha 6 do corpo; p. 63 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 24x por um leitor independente (conf88.md, imagens img/c10b_z1.png, img/c10b_z7.png, img/c10b_80_16.png), com a mesma letra comparada noutra palavra: o ፀ traz à direita, no meio, o mesmo sinal de \"u\" do ሙ de ወዕሙቅ (mesma linha); o ፀ simples de ፩ዐፀድ (81 L22) não tem sinal. Apoio fora da página: no PDF 80 o ፅ de አውፅኡ (L17, 86:4) tem um traço no alto, e o ፁ de ወደንገፁ (L20, 86:5) tem o sinal à direita, como aqui; reaberta por mim na mesma ampliação; reaberta a 16x depois do leitor independente: no corpo, o gancho do ፁ desce do lado direito do ፀ e, à parte, o ብ tem o seu traço com a bolinha, como em ጸቢብ na mesma linha (img/v88_l6w.png, img/v88_l6z.png)",
+   "aparato: Annotationes, PDF 143, linha 20 do corpo: D lê ወዕፀብ, só com o traço do ብ, sem o gancho do ፁ (img/v88_ap20w.png, 16x; leitor independente, img/liA_tsa3.png). Na preparação do lote o aparato foi lido como D ወዕፁብ, e a troca chegou a ser retirada; a releitura desfez o desacordo",
+   "dicionário: não se aplica: as formas diferem só na ordem vocálica da terceira letra; o sentido, difícil, duro, é o mesmo nas duas",
+   "registro: troca X131 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "88:1: HaCohen tem ወዕፅብ; a impressão (PDF 81, linha 6) traz ወዕፁብ, com o gancho do ፁ e o traço do ብ; o aparato (PDF 143, linha 20) dá D ወዕፀብ, só com o traço do ብ (etapa 10, cap88/retificacoes-transcricao.json; retirada e restaurada em 13/12/2026, leitor independente)",
+  "efeito_no_sentido": "não muda o sentido",
+  "data": "13/12/2026"
+ },
+ {
+  "capitulo": 88,
+  "versiculo": 2,
+  "forma_recebida": "ለእኩ",
+  "forma_trabalho": "ለእልኩ",
+  "contexto": "ወ፩እምእሉ ፡ መልሐ ፡ ሰይፎ ፡ ወወሀቦሙ ፡ ለእልኩ ፡ ነጌያት ፡ ወአግማል ፡ ወአዕዱግ ፡ ወአኀዘ ፡ እንዘ ፡ ይ",
+  "fonte": "Dillmann 1851, PDF 81, linha 7 do corpo; p. 63 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 24x por um leitor independente (conf88.md, imagens img/c10b_81_06.png, img/c10b_z2.png), com a mesma letra comparada noutra palavra: o ል igual ao de እልኩ (81 L16) e ao de ፩እምእልኩ (81 L4); reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: እልኩ, aqueles; a forma recebida não é palavra",
+   "registro: troca X132 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "88:2: HaCohen não tem ል; a impressão (PDF 81, linha 7) traz ለእልኩ (etapa 10, cap88/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a palavra",
+  "data": "13/12/2026"
+ }
+]
