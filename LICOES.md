@@ -645,3 +645,23 @@ Data: 12/12/2026. A nota de 78:7 (lote 2 da etapa 9) dava ብርሃነ, antes de
 ### L119: Consulta casada por pedaço de raiz cita o verbete errado
 
 Data: 12/12/2026. Os scripts de análise da etapa 9 ligam o verbete do Leslau por um pedaço da palavra; ዕለ casou com ላዕለ e መዋዕል, ሐፅ com የሐፅራ e ዐባ com ዐባር, e a coluna Consulta citou ʿəlat, ḥaṣṣa e ʿabya em palavras que não eram essas. O leitor achou três casos no capítulo 80. Uso: manter no script uma lista de exceções e, antes do leitor, ler a coluna Consulta de cada capítulo contra a palavra da linha. Limite: a lista de exceções cresce a cada livro; não prova que as demais ligações estejam certas. [diário](DIARIO.md)
+
+### L120: Leitura do aparato usada contra o corpo também se amplia e se compara
+
+Data: 13/12/2026. Na preparação do lote 2 da etapa 10, o aparato de 88:1 foi lido como D ወዕፁብ, e a troca X131 (corpo ወዕፁብ) foi retirada pela F37, porque uma variante igual ao texto não faria sentido. O leitor independente releu o aparato a 14x, e a 16x ficou claro: D traz ወዕፀብ; o pequeno traço entre o ፀ e o ብ é o do próprio ብ, igual ao de ጸቢብ na mesma linha do corpo, e o corpo tem as duas marcas, o gancho do ፁ e o traço do ብ. A troca foi restaurada. Uso: antes de usar uma forma do aparato para derrubar uma leitura do corpo, ampliar as duas na mesma escala e contar os traços, letra por letra, como na L116. Limite: o ብ deste tipo tem traço à esquerda, e ele se confunde com o gancho do ፁ quando as letras se encostam. [diário](DIARIO.md)
+
+### L121: No gerúndio ge'ez, o sufixo marca o sujeito
+
+Data: 13/12/2026. Em 89:77 (ወነሢኦ ፡ አንበረ ... ኪያሁ ፡ መጽሐፈ) e 90:22 (ወነሢኦሙ), o primeiro rascunho leu o sufixo do gerúndio como objeto (tomando-o, depositou-o), e o objeto saiu duas vezes. O sufixo do gerúndio diz quem faz a ação; o objeto, quando falta, vai entre colchetes: tomando[-o]. Uso: na análise, anotar o sufixo do gerúndio como sujeito e procurar o objeto no verbo principal. Limite: o objeto implícito entre colchetes continua sendo escolha do tradutor. [diário](DIARIO.md)
+
+### L122: Frase ge'ez de uma nota se confere contra o próprio capítulo, não contra o livro
+
+Data: 13/12/2026. A conferência da L113 procura cada palavra ge'ez das notas em qualquer capítulo do livro, e por isso deixou passar frases citadas de memória cujas palavras existem noutros lugares: 89:1 ብእሴ por ሰብአ, 89:15 ወአኀዙ por ወወጠኑ, 89:29 ውስተ ፡ ርእሱ por ዲበ ፡ ድማሑ, 89:33 com a ordem trocada, 89:35 com ወአኀዘ por ወእምዝ ፡ አኀዘ, 88:3 ውስተ ፡ ንቅዐተ por በንቅዐተ. Um segundo teste, frase por frase contra a fonte do capítulo e as variantes dele (chk3.py), achou as seis. Uso: rodar os dois testes antes do leitor; o que sobra deve ser forma de dicionário ou citação marcada de outro capítulo. Limite: o teste não diz se a citação está no versículo certo dentro do capítulo. [diário](DIARIO.md)
+
+### L123: Sufixo antecipado cai mais quando o nome vem antes de ለ
+
+Data: 13/12/2026. O leitor do capítulo 89 achou seis nomes com sufixo de 3ª pessoa seguidos de ለ e do nome que o sufixo antecipa, vertidos sem o pronome: ተክሎሙ ፡ ለእለ (89:39), ሐጕሎሙ ፡ ለለ (89:62), ግብሮሙ ፡ ለኖላውያን (89:63), ሐጕሎሙ ፡ ለኖላውያን (89:64), መብዝኅቶሙ ፡ ለእልኩ (89:66). Nos verbos (enviou-a, à ovelha) a F94 já era seguida; nos nomes, não. Uso: na análise, marcar todo nome com sufixo seguido de ለ e conferir no passo 5 que o português diz a destruição deles, dos pastores. Limite: quando o nome com ለ é dativo e não genitivo, a construção é outra. [diário](DIARIO.md)
+
+### L124: Leitor independente com brief próprio troca de modelo sem perder o lote
+
+Data: 13/12/2026. No lote 2 da etapa 10, os três leitores Fable 5.2 pararam no limite de uso; o capítulo 88 já estava gravado, porque o brief manda gravar cada capítulo ao terminá-lo. O resto foi relido pelo Sonnet 5.5 com o mesmo brief, que traz páginas, linhas e regras, e o leitor continuou independente de quem traduziu. Um dos leitores deixou três rascunhos (mk.sh, f.txt, md39.txt) na pasta do capítulo, e eles entraram no commit do lote; saíram no commit seguinte. Uso: manter o brief completo em arquivo; dizer no brief que rascunhos vão para o scratchpad; antes do commit, listar os arquivos de cada pasta de capítulo. Limite: outro modelo pode achar outro tipo de erro; o diário registra qual modelo leu cada parte. [diário](DIARIO.md)
