@@ -1,0 +1,36 @@
+{
+ "data": "13/12/2026",
+ "arquivo": "cap84/leitor-independente.md",
+ "decisoes": [
+  {
+   "n": 1,
+   "decisao": "aceita",
+   "conferencia": "PDF 78, linha 32: ወኢ፩ ወኢአሐቲ, cada um com ወኢ. Texto: e nem um, e nem uma sabedoria; só saiu, por não estar no ge'ez."
+  },
+  {
+   "n": 2,
+   "decisao": "aceita",
+   "conferencia": "PDF 79, linha 6: ውስተ ፡ ምድር. Texto: na terra."
+  },
+  {
+   "n": 3,
+   "decisao": "aceita",
+   "conferencia": "Aparato, PDF 142, linha 32 do corpo (img/li84ap5.png): não é ር. Variante: BCD ምንባሪከ, com a ressalva de que a imagem não separa ሪ de ሬ."
+  },
+  {
+   "n": 4,
+   "decisao": "aceita",
+   "conferencia": "Sem relativo no ge'ez: a carne [que] te provocou à ira; nota E84-N03."
+  },
+  {
+   "n": 5,
+   "decisao": "aceita",
+   "conferencia": "Nota e análise: imperfeito de 3ª f. sg. de ኀለፈ com sufixo de 2ª m. sg., sujeito ጥበብ."
+  },
+  {
+   "n": 6,
+   "decisao": "aceita",
+   "conferencia": "Aparato do cap. 84: PDF 142, linhas 30 a 32, e PDF 143, linhas 1 e 2, na contagem do corpo."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 84,
+  "versiculo": 3,
+  "forma_recebida": "ወኢ፩ ፡ ወኢአሐቲ",
+  "forma_trabalho": "ወኢ፩ ወኢአሐቲ",
+  "contexto": "ርከ ፡ ወኵሎ ፡ አንተ ፡ ትመልክ ፡ ወኢይጸንዐከ ፡ ግብር ፡ ወኢ፩ ወኢአሐቲ ፡ ጥበብ ፡ ኢተኀልፈከ ፡ ወኢትትመየጥ ፡ እመንበርታ ፡ ምንባ",
+  "fonte": "Dillmann 1851, PDF 78, linha 32 do corpo; p. 60 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf83.md, imagens img/c10a_z4.png), com a mesma letra comparada noutra palavra: o separador aparece como dois pontos nítidos na mesma linha; depois de ፩ há só espaço; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: a mudança é só de separador; ወኢ፩ ወኢአሐቲ fica um só grupo de palavras, o numeral masculino e o feminino",
+   "registro: troca X123 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "84:3: HaCohen tem separador depois de ፩; a impressão (PDF 78, linha 32) não tem (etapa 10, cap84/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "não muda o sentido; muda a divisão das palavras",
+  "data": "13/12/2026"
+ }
+]

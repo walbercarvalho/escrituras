@@ -1,0 +1,74 @@
+[
+ {
+  "capitulo": 85,
+  "versiculo": 2,
+  "forma_recebida": "አብከ",
+  "forma_trabalho": "አቡከ",
+  "contexto": "ማዕ ፡ ነገርየ ፡ ወአጽንን ፡ እዝነከ ፡ ለርእየ ፡ ሕልመ ፡ አቡከ ።",
+  "fonte": "Dillmann 1851, PDF 79, linha 16 do corpo; p. 61 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf83.md, imagens img/c10a_z6.png, img/c10a_z5.png), com a mesma letra comparada noutra palavra: o ቡ tem o traço à direita, no meio da haste, igual ao de outra ocorrência na p. 60 (PDF 78); reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: ʾab, pai, com sufixo de 2ª m. sg. no construto: አቡከ, teu pai (Leslau p.1/PDF53, só pelo OCR); a forma recebida não é a do construto",
+   "registro: troca X124 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "85:2: HaCohen tem አብከ; a impressão (PDF 79, linha 16) traz አቡከ (etapa 10, cap85/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a forma da palavra; teu pai nos dois casos",
+  "data": "13/12/2026"
+ },
+ {
+  "capitulo": 85,
+  "versiculo": 3,
+  "forma_recebida": "አሐ ፡ ቲ",
+  "forma_trabalho": "አሐቲ",
+  "contexto": " ፀዐዳ ፡ ወእምድኅረሁ ፡ ወጽአት ፡ ጣዕዋ ፡ አንስቲያዊት ፡ አሐቲ ፡ ወምስሌሃ ፡ ወጽአ ፡ ካልእ ፡ ጣዕዋ ፡ ወ፩እምኔሆሙ ፡ ኮ",
+  "fonte": "Dillmann 1851, PDF 79, linha 19 do corpo; p. 61 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf83.md, imagens img/c10a_z8.png), com a mesma letra comparada noutra palavra: na mesma linha o separador antes da palavra seguinte tem os dois pontos nítidos; entre አሐ e ቲ não há ponto; a mesma palavra está inteira em 84:3 (PDF 78); reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: ʾaḥatti, uma, feminino (Leslau p.13/PDF65)",
+   "registro: troca X125 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "85:3: HaCohen tem separador dentro de አሐቲ; a impressão (PDF 79, linha 19) não tem (etapa 10, cap85/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "não muda o sentido; junta a palavra",
+  "data": "13/12/2026"
+ },
+ {
+  "capitulo": 85,
+  "versiculo": 8,
+  "forma_recebida": "ወዕጐተ",
+  "forma_trabalho": "ወዕጐልት",
+  "contexto": "፡ ጸዐዳ ፡ ወእምድኅረሁ ፡ ወለደት ፡ አልህምተ ፡ ብዙኃነ ፡ ወዕጐልት ፡ ጸሊማነ ።",
+  "fonte": "Dillmann 1851, PDF 79, linha 32 do corpo; p. 61 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf83.md, imagens img/c10a_z9.png), com a mesma letra comparada noutra palavra: ዕጐልት de 85:6 (PDF 79) tem as mesmas letras, com o ል igual; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: ʾəgʷalt, novilha (Leslau p.11/PDF63); a forma recebida não tem verbete",
+   "registro: troca X126 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "85:8: HaCohen tem ወዕጐተ; a impressão (PDF 79, linha 32) traz ወዕጐልት, como ዕጐልት em 85:6 (etapa 10, cap85/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a palavra: novilhas",
+  "data": "13/12/2026"
+ },
+ {
+  "capitulo": 85,
+  "versiculo": 10,
+  "forma_recebida": "ይመስዎሙ",
+  "forma_trabalho": "ይመስልዎሙ",
+  "contexto": "እንዘ ፡ ይወልዱ ፡ አልህምተ ፡ ብዙኃነ ፡ ጸዐዳ ፡ ወእለ ፡ ይመስልዎሙ ፡ ወተለዎ ፡ ፩ለካልኡ ።",
+  "fonte": "Dillmann 1851, PDF 80, linha 4 do corpo; p. 62 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf83.md, imagens img/c10a_z10.png), com a mesma letra comparada noutra palavra: ይመስልዎ de 85:9 (PDF 80) traz a mesma sequência, com o ል igual; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: masala, assemelhar-se, com sufixo de objeto (Leslau p.365/PDF417); a forma recebida, sem ል, não é forma do verbo",
+   "registro: troca X127 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "85:10: HaCohen não tem ል; a impressão (PDF 80, linha 4) traz ይመስልዎሙ (etapa 10, cap85/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a forma do verbo: se lhes assemelhavam",
+  "data": "13/12/2026"
+ }
+]

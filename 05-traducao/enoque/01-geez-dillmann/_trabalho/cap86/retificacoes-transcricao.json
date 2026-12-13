@@ -1,0 +1,38 @@
+[
+ {
+  "capitulo": 86,
+  "versiculo": 5,
+  "forma_recebida": "ወደንገፅ",
+  "forma_trabalho": "ወደንገፁ",
+  "contexto": "ወኵሎሙ ፡ አልህምት ፡ ፈርህዎሙ ፡ ወደንገፁ ፡ እምኔሆሙ ፡ ወአኀዙ ፡ እንዘ ፡ ይኔዝሩ ፡ በስነኒሆሙ ፡ ",
+  "fonte": "Dillmann 1851, PDF 80, linha 19 do corpo; p. 62 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf83.md, imagens img/c10a_z12.png, img/c10a_z14.png), com a mesma letra comparada noutra palavra: a última letra é ፁ, com o traço à direita, no meio, igual a outra ocorrência na mesma página (PDF 80, linha 31); o ፅ simples não tem traço; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: dangaḍa, aterrorizar-se (Leslau p.137/PDF189); a forma do impresso é o perfeito de 3ª m. pl., como os verbos vizinhos",
+   "registro: troca X128 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "86:5: HaCohen tem ወደንገፅ; a impressão (PDF 80, linha 19) traz ወደንገፁ (etapa 10, cap86/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a pessoa do verbo: aterrorizaram-se, plural",
+  "data": "13/12/2026"
+ },
+ {
+  "capitulo": 86,
+  "versiculo": 6,
+  "forma_recebida": "ለእኩ",
+  "forma_trabalho": "ለእልኩ",
+  "contexto": "ወአኀዙ ፡ እንከ ፡ ይብልዕዎሙ ፡ ለእልኩ ፡ አልህምት ፡ ወነዋ ፡ ኵሎሙ ፡ ውሉደ ፡ ምድር ፡ አኀዙ ፡",
+  "fonte": "Dillmann 1851, PDF 80, linha 21 do corpo; p. 62 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf83.md, imagens img/c10a_z13.png), com a mesma letra comparada noutra palavra: እልኩ de 86:1 e 86:3 (PDF 80) tem o mesmo ል; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: እልኩ, aqueles, demonstrativo plural, como em 86:1 e 86:3; a forma recebida não é palavra",
+   "registro: troca X129 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "86:6: HaCohen não tem ል; a impressão (PDF 80, linha 21) traz ለእልኩ (etapa 10, cap86/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a palavra: àqueles",
+  "data": "13/12/2026"
+ }
+]

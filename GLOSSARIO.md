@@ -1952,3 +1952,40 @@ Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas salvo
 Escolhas contextuais dos capítulos 79 a 82: ሰንበታት e ሰንበት, semanas e semana (79:2, 79:4); ክራማት, invernos (80:2, 82:7), como no glossário, com Knibb years em nota; አማልክት, deuses (80:7), com o verbete (ídolos, falsos deuses) em nota; ፈጸሙ, terminaram (81:10); ወይመስልዎሙ, parecer-lhes-ão (80:7); ጸፍጸፈ ፡ ሰማይ, a tábua do céu (81:1-2); ኵሉ com verbo negado, livro algum (81:4); ሰብእየ, a minha gente (81:10); በቅድመ ፡ ዓመት, no início do ano, com o literal em nota (82:15); ኀይል, poder (82:7), com exército em nota.
 
 Variações registradas nos capítulos 79 a 82: ሰንበት fica sábado em 10:17 e semana em 79:2 e 79:4, numa lista de dias, meses e anos. ጸፍጸፍ fica pavimento em 14:10 e tábua em 81:1-2, onde é suporte de escrita. ሰብእ fica os humanos e, com sufixo, a minha gente (81:10). ከልአ fica impedir em 41:9 e reter em 80:2-3 (a chuva, o fruto). ሜጠ fica voltar (80:2, 80:7, 82:8) e, no causativo com objeto, fazer voltar (13:15, 80:1, 80:6).
+
+## 1 Enoque em ge'ez, capítulos 83 a 87: propostas, 13/12/2026
+
+Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas; Lexicon de Dillmann onde indicado. Formas em uso no rascunho; aprovação de Walber pendente. Edna (85:3) já está no glossário (Jubileus 4:27), com a mesma forma.
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ተነፅኀ, ይትነፃኅ | tanaṣḫa | desabar | desabar, ruir | 83:3 | Dillmann, Lexicon col. 705/PDF377 |  |
+| ተሐየደ, ይትሐየድ | taḥayda | ser arrebatado | ser tomado à força | 83:3 | p.220/PDF272 (ḥeda) |  |
+| ጕንድ, pl. ጕንዳት | gʷənd | tronco | tronco, cepo | 83:4 | p.197/PDF249 |  |
+| ዐውየወ; አውያት | ʿawyawa; ʿawyāt | lamentar(-se); lamentos | gritar de dor, lamentar | 83:6 | p.79/PDF131 | Sem -se em 85:6 (objeto interno); lamentar-se em 86:2 (um com o outro). |
+| መሣክው | masākʷ | janelas | janelas | 83:11 | grafia com ሣ | Nos caps. 72 a 75, መሳክው; mesma palavra. |
+| መለኮት | malakot | divindade | divindade, domínio divino | 84:2 | p.344/PDF396 | Knibb kingly authority. |
+| መከየድ | makyad | escabelo | apoio dos pés | 84:2 | p.301/PDF353 |  |
+| መንበርት | manbart | posição | estado, maneira de estar | 84:3 | p.384/PDF436 | Ao lado de ምንባር, assento. |
+| ደኃሪት | daḫārit | posteridade | fim, posteridade | 84:5 | p.129/PDF181 |  |
+| አጥፍአ | ʾaṭfəʾa | destruir | apagar, extinguir, destruir | 84:5 | p.587/PDF639 |  |
+| አምዕዐ | ʾamʿaʿa | provocar à ira | irritar | 84:6 | p.325/PDF377 |  |
+| ላህም, pl. አልህምት, አልህምታት | lāhm | boi | boi, gado | 85:3 | p.309/PDF361 | F103. |
+| ሶር | sor | touro | touro | 85:9 | p.511/PDF563 | F103. |
+| ጣዕዋ, pl. አጣዕዋ | ṭāʿəwā | bezerro | bezerro | 85:3 | p.584/PDF636 | Com አንስቲያዊት, bezerra fêmea. |
+| ዕጐልት, pl. እጐላት | ʿəgʷalt | novilha | novilha | 85:6 | p.11/PDF63 |  |
+| ጸዐዳ, ፀዐዳ; ጸሊም; ቀይሕ | ṣaʿadā; ṣalim; qayyəḥ | branco; preto; vermelho | cores dos animais | 85:3 |  |  |
+| ጐድአ | gʷadʾa | golpear | golpear, ferir | 85:4 | p.180/PDF232 |  |
+| አርመመ | ʾarmama | fazer calar | calar, silenciar | 85:7 | p.471/PDF523 |  |
+| ምዕያም | məʿyām | curral | curral, aprisco | 86:2 | Dillmann, Lexicon col. 795/PDF422 |  |
+| ምርዓይ | mərʿāy | pasto | pastagem | 86:2 | Dillmann, Lexicon col. 311/PDF180 |  |
+| ኀፍረት, pl. ኀፍረታት | ḫafrat | vergonha | vergonha; os genitais | 86:4 | p.259/PDF311 | Em 86:4, as suas vergonhas. |
+| ፈረስ, pl. አፍራስ | faras | cavalo | cavalo | 86:4 | p.166/PDF218 |  |
+| ነጌ, pl. ነጌያት | nage | elefante | elefante | 86:4 | p.390/PDF442 |  |
+| ገመል, pl. አግማል | gamal | camelo | camelo | 86:4 | p.194/PDF246 |  |
+| አድግ, pl. አዕዱግ | ʾadg | jumento | jumento | 86:4 | p.7/PDF59 |  |
+| ወግአ | wagʾa | escornar | ferir com os chifres | 86:5 | p.607/PDF659 |  |
+| ማኅፈድ | maḫfad | torre | torre | 87:3 | p.338/PDF390 |  |
+| ሕፁፅ | ḥəṣuṣ | baixo | baixo, menor | 87:3 | Dillmann, Lexicon col. 136/PDF92 |  |
+
+Escolhas contextuais dos capítulos 83 a 87: ላህም e ሶር, boi e touro, pela F103; እምኔሆሙ, por causa deles (86:5-6); ዲበ ፡ ቀዳሚ, no princípio (83:11), com o literal em nota.
