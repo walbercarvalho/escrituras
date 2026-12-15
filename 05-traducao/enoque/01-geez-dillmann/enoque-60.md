@@ -59,7 +59,7 @@ E quando vier o dia, e o poder, e o flagelo, e o julgamento que preparou o Senho
 
 ወይትከፈሉ ፡ በይእቲ ፡ ዕለት ፡ ፪አናብርት ፡ አንበሪ ፡ አንስቲያዊት ፡ ዘስማ ፡ ሌዋታን ፡ ከመ ፡ ትኅድር ፡ በልጐተ ፡ ባሕር ፡ መልዕልተ ፡ አንቅዕተ ፡ ማያት ።
 
-E serão repartidos naquele dia dois monstros: um monstro fêmea, cujo nome [é] Lewatan, para que habite no fundo do mar, sobre as fontes das águas;
+E serão repartidos naquele dia dois monstros: um monstro fêmea, cujo nome [é] Lewatan (ሌዋታን, Leviatã), para que habite no fundo do mar, sobre as fontes das águas;
 
 [Nota E60-N02](#e60-n02)
 
@@ -67,7 +67,7 @@ E serão repartidos naquele dia dois monstros: um monstro fêmea, cujo nome [é]
 
 ወለተባዕታይ ፡ ስሙ ፡ ብሔሞት ፡ ዘይእኅዝ ፡ በእንግድዓሁ ፡ በበድው ፡ ዘኢያስተርኢ ፡ ወስሙ ፡ ዴንዳይን ፡ በምሥራቀ ፡ ገነት ፡ በኀበ ፡ ይነብሩ ፡ ኅሩያን ፡ ወጻድቃን ፡ በኀበ ፡ ተመጠወ ፡ እምሔውየ ፡ ዘውእቱ ፡ ሳብዕ ፡ እምነ ፡ አዳም ፡ ቀዳሚሆሙ ፡ ለሰብእ ፡ ዘገብረ ፡ እግዚአ ፡ መናፍስት ።
 
-e do macho, o nome dele [é] Behemot, que ocupa com o peito dele um deserto que não se vê, e o nome dele [é] Dendayn, no oriente do jardim, onde habitam os escolhidos e os justos, onde foi recebido o meu antepassado, que é o sétimo a partir de Adam, o primeiro deles, dos humanos, que fez o Senhor dos espíritos.
+e do macho, o nome dele [é] Behemot (ብሔሞት, Beemote), que ocupa com o peito dele um deserto que não se vê, e o nome dele [é] Dendayn (ዴንዳይን), no oriente do jardim, onde habitam os escolhidos e os justos, onde foi recebido o meu antepassado, que é o sétimo a partir de Adam, o primeiro deles, dos humanos, que fez o Senhor dos espíritos.
 
 [Nota E60-N02](#e60-n02)
 
@@ -147,7 +147,7 @@ E o espírito da neve, o anjo dele é ele, e o espírito do granizo é anjo bom.
 
 ወመንፈሰ ፡ ሐመዳ ፡ ኀደገ ፡ በእንተ ፡ ኀይለ ፡ ዚአሁ ፡ ወመንፈስ ፡ ቦቱ ፡ ባሕቲቱ ፡ ወዘየዐርግ ፡ እምኔሁ ፡ ከመ ፡ ጢስ ፡ ውእቱ ፡ ወስሙ ፡ ደደክ ።
 
-E o espírito da geada deixou [?] por causa do poder dele, e um espírito há nele, só, e o que sobe dele é como fumaça, e o nome dele [é] Dedak.
+E o espírito da geada deixou [?] por causa do poder dele, e um espírito há nele, só, e o que sobe dele é como fumaça, e o nome dele [é] Dedak (ደደክ).
 
 [Nota E60-N04](#e60-n04)
 

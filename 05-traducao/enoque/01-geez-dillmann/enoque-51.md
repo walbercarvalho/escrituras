@@ -11,7 +11,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 ወበእማንቱ ፡ መዋዕል ፡ ታገብእ ፡ ምድር ፡ ማኅፀንታ ፡ ወሲኦል ፡ ታገብእ ፡ ማኅፀንታ ፡ ዘተመጠወት ፡ ወኀጕል ፡ ያገብእ ፡ ዘይፈዲ ።
 
-E naqueles dias a terra devolverá o que lhe foi confiado, e o Siol devolverá o que lhe foi confiado, o que recebeu, e a destruição devolverá o que deve.
+E naqueles dias a terra devolverá o que lhe foi confiado, e o Siol (ሲኦል, Xeol) devolverá o que lhe foi confiado, o que recebeu, e a destruição devolverá o que deve.
 
 [Nota E51-N01](#e51-n01)
 

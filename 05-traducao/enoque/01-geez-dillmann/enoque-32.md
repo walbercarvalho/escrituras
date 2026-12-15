@@ -19,7 +19,7 @@ E depois destes perfumes, para o norte, enquanto eu olhava acima dos montes, vi 
 
 ወእምህየ ፡ ሖርኩ ፡ መልዕልተ ፡ ርእሶሙ ፡ ለእልኩ ፡ አድባር ፡ እንዘ ፡ ርኁቅ ፡ ውእቱ ፡ ለጽባሕ ፡ ወኀለፍኩ ፡ እንተ ፡ ዲበ ፡ ባሕረ ፡ ኤርትራ ፡ ወእምኔሁ ፡ ርኁቀ ፡ ኮንኩ ፡ ወኀለፍኩ ፡ መልዕልቶ ፡ ለመልአክ ፡ ዙጥኤል ።
 
-E dali fui acima da cabeça deles, daqueles montes, enquanto ele [estava] longe, para o oriente; e passei por sobre o mar Ertra, e dele fiquei longe, e passei acima dele, do anjo Zutel.
+E dali fui acima da cabeça deles, daqueles montes, enquanto ele [estava] longe, para o oriente; e passei por sobre o mar Ertra (ኤርትራ, Eritreu), e dele fiquei longe, e passei acima dele, do anjo Zutel (ዙጥኤል, Zotiel).
 
 [Nota E32-N01](#e32-n01)
 

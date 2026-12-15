@@ -59,7 +59,7 @@ E então escrevi o memorial da petição deles e a súplica deles, a respeito do
 
 ወሐዊርየ ፡ ነበርኩ ፡ ዲበ ፡ ማያተ ፡ ዳን ፡ በዳን ፡ እንተ ፡ ይእቲ ፡ እምየማነ ፡ ዓረበ ፡ አርሞን ፡ ወእነብብ ፡ ተዝካረ ፡ ስእለቶሙ ፡ እስከ ፡ ደቀስኩ ።
 
-E, tendo ido, sentei-me sobre as águas de Dan, em Dan, que está à direita do ocidente de Armon, e lia o memorial da petição deles até que adormeci.
+E, tendo ido, sentei-me sobre as águas de Dan (ዳን, Dã), em Dan, que está à direita do ocidente de Armon, e lia o memorial da petição deles até que adormeci.
 
 [Nota E13-N04](#e13-n04)
 
@@ -75,7 +75,7 @@ E eis que um sonho veio a mim, e visões sobre mim caíram, e vi uma visão de f
 
 ወነቂሕየ ፡ መጻእኩ ፡ ኀቤሆሙ ፡ ወኵሎሙ ፡ ጉቡዓነ ፡ ይነብሩ ፡ እንዘ ፡ ይላሕዉ ፡ በኡብልስያኤል ፡ ዘሀለወት ፡ ማእከለ ፡ ሊባኖስ ፡ ወሴኔሴር ፡ እንዘ ፡ ግልቡባን ፡ ገጾሙ ።
 
-E, tendo despertado, vim a eles, e todos eles, reunidos, estavam sentados, enquanto pranteavam, em Ublesyael, que está entre Libanos e Seneser, com os rostos deles cobertos.
+E, tendo despertado, vim a eles, e todos eles, reunidos, estavam sentados, enquanto pranteavam, em Ublesyael (ኡብልስያኤል), que está entre Libanos (ሊባኖስ, Líbano) e Seneser (ሴኔሴር, Senir), com os rostos deles cobertos.
 
 [Nota E13-N05](#e13-n05)
 

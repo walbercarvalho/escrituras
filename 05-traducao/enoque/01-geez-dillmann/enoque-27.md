@@ -19,7 +19,7 @@ Naquele tempo eu disse: Por causa de quê esta terra [é] bendita, e toda ela ch
 
 ውእተ ፡ ጊዜ ፡ አውሥአኒ ፡ ኡራኤል ፡ ፩እመላእክት ፡ ቅዱሳን ፡ ዘሀሎ ፡ ምስሌየ ፡ ወይቤለኒ ፡ ዛቈላ ፡ ርግምት ፡ ለርጉማን ፡ እስከ ፡ ለዓለም ፤ ዝየ ፡ ይትጋብኡ ፡ ኵሎሙ ፡ እለ ፡ ይብሉ ፡ በአፉሆሙ ፡ ላዕለ ፡ እግዚአብሔር ፡ ቃለ ፡ ዘኢይደሉ ፡ ወበእንተ ፡ ስብሐተ ፡ ዚአሁ ፡ ይትናገሩ ፡ ዕፁባተ ፡ ዝየ ፡ ያስተጋብእዎሙ ፡ ወዝየ ፡ ምኵናኖሙ ።
 
-Naquele tempo respondeu-me Urael, um dos anjos santos, que estava comigo, e disse-me: Este vale maldito [é] para os malditos até para sempre; aqui se reunirão todos os que dizem com a sua boca contra Egziabher palavra que não convém, e a respeito da glória dele falam coisas duras; aqui os reunirão, e aqui [é] o lugar do julgamento deles.
+Naquele tempo respondeu-me Urael (ኡራኤል, Uriel), um dos anjos santos, que estava comigo, e disse-me: Este vale maldito [é] para os malditos até para sempre; aqui se reunirão todos os que dizem com a sua boca contra Egziabher palavra que não convém, e a respeito da glória dele falam coisas duras; aqui os reunirão, e aqui [é] o lugar do julgamento deles.
 
 [Nota E27-N01](#e27-n01)
 

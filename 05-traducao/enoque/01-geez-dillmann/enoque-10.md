@@ -11,7 +11,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 ወአሜሃ ፡ ልዑል ፡ ዐቢይ ፡ ወቅዱስ ፡ ተናገረ ፡ ወፈነዎ ፡ ለአርስየላልዩር ፡ ኀበ ፡ ወልደ ፡ ላሜክ ፡ ወይቤሎ ።
 
-E então o Altíssimo, grande e santo, falou, e enviou-o, a Arsyalalyur (አርስየላልዩር), ao filho de Lamek, e disse-lhe:
+E então o Altíssimo, grande e santo, falou, e enviou-o, a Arsyalalyur (አርስየላልዩር), ao filho de Lamek (ላሜክ, Lameque), e disse-lhe:
 
 [Nota E10-N01](#e10-n01)
 
@@ -59,7 +59,7 @@ E no dia grande, o do julgamento, para que seja enviado ao calor.
 
 ወአሕይዋ ፡ ለምድር ፡ እንተ ፡ አማሰኑ ፡ መላእክት ፡ ወሕይወታ ፡ ለምድር ፡ አይድዕ ፡ ከመ ፡ አሐይዋ ፡ ለምድር ፡ ወኢይትኃጐሉ ፡ ኵሎሙ ፡ ውሉደ ፡ ሰብእ ፡ በምሥጢረ ፡ ኵሉ ፡ ዘቀተሉ ፡ ትጉሃን ፡ ወመሀሩ ፡ ለውሉዶሙ ።
 
-E vivifica-a, a terra, que os anjos corromperam, e a vida dela, da terra, anuncia: que eu a vivificarei, a terra, e não perecerão todos os filhos dos humanos pelo mistério de tudo o que mataram [?] os Vigilantes e ensinaram aos seus filhos.
+E vivifica-a, a terra, que os anjos corromperam, e a vida dela, da terra, anuncia: que eu a vivificarei, a terra, e não perecerão todos os filhos dos humanos pelo mistério de tudo o que mataram [?] os Teguhan e ensinaram aos seus filhos.
 
 [Nota E10-N03](#e10-n03)
 
@@ -75,7 +75,7 @@ E corrompeu-se toda a terra pelo ensino da obra dele, de Azazel; e sobre ele esc
 
 ወለገብርኤል ፡ ይቤሎ ፡ እግዚአብሔር ፡ ሑር ፡ ዲቤሆሙ ፡ ለመንዝራን ፡ ወለምኑናን ፡ ወዲበ ፡ ውሉደ ፡ ዘማ ፡ ወአኅጕሎሙ ፡ ለውሉደ ፡ ዘማ ፡ ወለውሉደ ፡ ትጉሃን ፡ እምሰብእ ፡ ወአውፅኦሙ ፡ ወፈንዎሙ ፡ በበይናቲሆሙ ፡ እሙንቱ ፡ ወለሊሆሙ ፡ በቀትል ፡ ይትኀጐሉ ፡ እስመ ፡ ኑኃ ፡ መዋዕል ፡ አልቦሙ ።
 
-E a Gabrel disse-lhe Egziabher: Vai contra eles, os bastardos e os rejeitados, e contra os filhos de fornicador; e destrói-os, os filhos de fornicador e os filhos dos Vigilantes, dentre os humanos; e faze-os sair, e envia-os entre si: eles, e eles mesmos, por matança, perecerão, porque prolongamento de dias não têm.
+E a Gabrel disse-lhe Egziabher: Vai contra eles, os bastardos e os rejeitados, e contra os filhos de fornicador; e destrói-os, os filhos de fornicador e os filhos dos Teguhan, dentre os humanos; e faze-os sair, e envia-os entre si: eles, e eles mesmos, por matança, perecerão, porque prolongamento de dias não têm.
 
 [Nota E10-N04](#e10-n04)
 
@@ -123,7 +123,7 @@ E então arderá [?] e se corromperá; desde agora, com eles, juntos serão pres
 
 ወአኅጕሎሙ ፡ ለኵሎሙ ፡ ነፍሳተ ፡ ተውኔት ፡ ወለውሉዶሙ ፡ ለትጉሃን ፡ እስመ ፡ ገፍዕዎሙ ፡ ለሰብእ ።
 
-E destrói-as, a todas, as almas da folia [?], e os filhos deles, dos Vigilantes, porque os oprimiram, aos humanos.
+E destrói-as, a todas, as almas da folia [?], e os filhos deles, dos Teguhan, porque os oprimiram, aos humanos.
 
 [Nota E10-N06](#e10-n06)
 
@@ -201,7 +201,7 @@ E purificar-se-á a terra de toda corrupção, e de todo pecado, e de todo flage
 
 ### E10-N03: 10:7-8, a terra vivificada e o mistério
 
-ወአሕይዋ ፡ ለምድር: e vivifica-a, a terra (ʾaḥyawa, fazer viver). እንተ ፡ አማሰኑ ፡ መላእክት: que os anjos corromperam (አማሰነ, glossário). ወሕይወታ ፡ ለምድር ፡ አይድዕ: e a vida dela, da terra, anuncia. ከመ ፡ አሐይዋ: que eu a vivificarei, primeira pessoa, com o objeto antecipado pelo sufixo (a terra). በምሥጢረ ፡ ኵሉ ፡ ዘቀተሉ ፡ ትጉሃን: pelo mistério de tudo o que mataram os Vigilantes; Dillmann anota que todos os códices têm ዘቀተሉ, mataram, e que a leitura é falsa, vinda de um verbo grego mal lido; o português segue o texto impresso e marca [?]. Knibb tem o conhecimento que os Vigilantes fizeram conhecer. 10:8: ወማሰነት: e corrompeu-se. በትምህርተ ፡ ግብሩ ፡ ለአዛዝኤል: pelo ensino da obra dele, de Azazel, com o sufixo antecipando o genitivo. ወላዕሌሁ ፡ ጸሐፍ ፡ ኵሎ ፡ ኃጢአተ: e sobre ele escreve todo pecado. Variantes (Aparato de Dillmann, Annotationes, p. 5 impressa / PDF 121, linhas 21 a 25): 10:7, a, B አሕይዋ; b, AC አሕይዋ em lugar de አሐይዋ; A não tem o segundo ለምድር. 10:8, b, D በትእምርት, pelo sinal. Troca F37 em ኃጢአተ: E10-N10.
+ወአሕይዋ ፡ ለምድር: e vivifica-a, a terra (ʾaḥyawa, fazer viver). እንተ ፡ አማሰኑ ፡ መላእክት: que os anjos corromperam (አማሰነ, glossário). ወሕይወታ ፡ ለምድር ፡ አይድዕ: e a vida dela, da terra, anuncia. ከመ ፡ አሐይዋ: que eu a vivificarei, primeira pessoa, com o objeto antecipado pelo sufixo (a terra). በምሥጢረ ፡ ኵሉ ፡ ዘቀተሉ ፡ ትጉሃን: pelo mistério de tudo o que mataram os Teguhan; Dillmann anota que todos os códices têm ዘቀተሉ, mataram, e que a leitura é falsa, vinda de um verbo grego mal lido; o português segue o texto impresso e marca [?]. Knibb tem o conhecimento que os Vigilantes fizeram conhecer. 10:8: ወማሰነት: e corrompeu-se. በትምህርተ ፡ ግብሩ ፡ ለአዛዝኤል: pelo ensino da obra dele, de Azazel, com o sufixo antecipando o genitivo. ወላዕሌሁ ፡ ጸሐፍ ፡ ኵሎ ፡ ኃጢአተ: e sobre ele escreve todo pecado. Variantes (Aparato de Dillmann, Annotationes, p. 5 impressa / PDF 121, linhas 21 a 25): 10:7, a, B አሕይዋ; b, AC አሕይዋ em lugar de አሐይዋ; A não tem o segundo ለምድር. 10:8, b, D በትእምርት, pelo sinal. Troca F37 em ኃጢአተ: E10-N10.
 
 <a id="e10-n04"></a>
 

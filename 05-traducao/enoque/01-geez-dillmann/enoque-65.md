@@ -11,7 +11,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 ወበእማንቱ ፡ መዋዕል ፡ ርእየ ፡ ኖኅ ፡ ምድረ ፡ ከመ ፡ አድነነት ፡ ወከመ ፡ ቅሩብ ፡ ሐጕላ ።
 
-E naqueles dias viu Noh a terra, que se inclinara, e que perto [estava] a destruição dela.
+E naqueles dias viu Noh (ኖኅ, Noé) a terra, que se inclinara, e que perto [estava] a destruição dela.
 
 [Nota E65-N01](#e65-n01)
 

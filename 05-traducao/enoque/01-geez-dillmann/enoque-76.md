@@ -115,7 +115,7 @@ E da porta do meio sai orvalho, e chuva, paz, e bênção; e pela última porta,
 
 ወተፈጸማ ፡ ፲ወ፪ኀዋኅው ፡ ዘ፬ኀዋኅወ ፡ ሰማይ ፡ ወኩሎ ፡ ትእዛዞሙ ፡ ወኵሎ ፡ መቅሠፍቶሙ ፡ ወሰላሞሙ ፡ አርአይኩከ ፡ ወልድየ ፡ ማቱሳላ ።
 
-E completaram-se as doze portas, as das quatro portas do céu; e todo o mandamento delas, e todo o flagelo delas, e a paz delas mostrei-te, meu filho Matusala.
+E completaram-se as doze portas, as das quatro portas do céu; e todo o mandamento delas, e todo o flagelo delas, e a paz delas mostrei-te, meu filho Matusala (ማቱሳላ, Matusalém).
 
 [Nota E76-N02](#e76-n02)
 

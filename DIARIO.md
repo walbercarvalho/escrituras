@@ -1392,3 +1392,10 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Quatro lotes com commit: 3d5229b (91-95), f9365b1 (96-99), c5283b3 (100-104), 213abee (105-108). 205 versículos; 34 trocas F37 (X145 a X178); leitor independente em todos os lotes, 75 propostas, 71 aceitas; 8 marcas [?], em 8 entradas de REVISAO-PENDENTE.md.
 - Tempo real: cerca de 3 h (14/12 21:00 a 22:15 e 15/12 02:55 a 04:50, menos a pausa do limite de uso); previsto, 3 h.
 - Lições L125 a L130 em LICOES.md. Plano atualizado (PLANO-ENOQUE-GEEZ.md, plano/enoque-geez) e republicado no mesmo endereço. Próxima: etapa 12, conferência final do livro.
+
+## 15/12/2026: 1 Enoque em ge'ez, etapa 12 (conferência final do livro)
+
+- Regras de forma conferidas por script nos 108 capítulos (relatório em 05-traducao/enoque/01-geez-dillmann/_trabalho/conferencia-final/RELATORIO.md). F94: 55 nomes sem a glosa ge'ez na primeira ocorrência do livro, mais Sina (1:4) só com (Sinai); corrigidos por script, registro em f94-aplicados.tsv. Matusala, Siol e Abel entraram na tabela de nomes do leitor, com glosa na primeira ocorrência. Teguhan voltou em 10:7, 10:9, 10:15 e 91:15, onde o texto tinha Vigilantes (glossário). F58: nenhuma divergência com Jubileus. Os 10 casos que o teste de ge'ez sem nome achou são falsos ou escolhas registradas.
+- Correspondência: 108 Markdown remontados; enoque-41.md estava velho na lista de termos. Dados, Markdown, estudo e leitor com os mesmos 1060 versículos; 68 versículos com [?], todos em REVISAO-PENDENTE; âncoras e links completos.
+- Leitores HTML e estante gerados de novo. Lições L131 a L133.
+- Pendências: etapa 13 (balanço) e aprovação de Walber.

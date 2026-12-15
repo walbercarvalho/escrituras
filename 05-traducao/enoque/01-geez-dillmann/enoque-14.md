@@ -91,7 +91,7 @@ E entrei na língua de fogo, e aproximei-me de uma casa grande, construída de p
 
 ጠፈሩ ፡ ከመ ፡ ሩፀተ ፡ ከዋክብት ፡ ወመባርቅት ፤ ወማእከሎሙ ፡ ኪሩቤል ፡ ዘእሳት ፡ ወሰማዮሙ ፡ ማይ ።
 
-O seu teto, como o curso das estrelas e os relâmpagos; e entre eles Kirubel de fogo, e o céu deles, água.
+O seu teto, como o curso das estrelas e os relâmpagos; e entre eles Kirubel (ኪሩቤል, querubins) de fogo, e o céu deles, água.
 
 [Nota E14-N06](#e14-n06)
 

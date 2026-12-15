@@ -1,0 +1,8 @@
+versículos nos dados: 1060
+arquivos de trabalho faltando: 0 []
+âncoras de nota sem destino no Markdown: 0 []
+versículos não achados no HTML de estudo: 0 []
+versículos com [?]: 68; sem entrada geez-CC-VV em REVISAO-PENDENTE: 1 ['26:2']
+links de REVISAO-PENDENTE para enoque: 72; sem âncora: 0 []
+capítulos no leitor: 109; no estudo: 108
+travessão longo nos Markdown: 0

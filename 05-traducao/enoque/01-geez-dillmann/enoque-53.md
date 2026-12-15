@@ -27,7 +27,7 @@ E fazem o erro das mãos deles, e tudo aquilo em que se fatigam, para o erro os 
 
 እስመ ፡ ርኢክዎሙ ፡ ለመላእክተ ፡ መቅሠፍት ፡ እንዘ ፡ የሐውሩ ፡ ወያስተዳልዉ ፡ ኵሎ ፡ መባዕላተ ፡ ለሰይጣን ።
 
-Porque os vi, os anjos do flagelo, indo e preparando todos os instrumentos para Saytan.
+Porque os vi, os anjos do flagelo, indo e preparando todos os instrumentos para Saytan (ሰይጣን, Satanás).
 
 [Nota E53-N02](#e53-n02)
 

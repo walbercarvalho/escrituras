@@ -11,7 +11,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 ወይቤለኒ ፡ ኡርኤል ፡ በዝየ ፡ ተደሚሮሙ ፡ መላእክት ፡ ምስለ ፡ አንስት ፡ ይቀውሙ ፡ መናፍስቲሆሙ ፡ ወብዙኃ ፡ ራእየ ፡ ከዊኖሙ ፡ አርኰስዎሙ ፡ ለሰብእ ፡ ወያስሕትዎሙ ፡ ለሰብእ ፡ ከመ ፡ ይሡዑ ፡ ለአጋንንት ፡ ከመ ፡ አማልክት ፡ እስመ ፡ በዕለት ፡ ዐባይ ፡ ኵነኔ ፡ በዘይትኴነኑ ፡ እስከ ፡ ይትፌጸሙ ።
 
-E disse-me Urel: Aqui, tendo-se misturado os anjos com as mulheres, estarão de pé os seus espíritos; e, sendo de muitos aspectos, tornaram-nos impuros, os humanos, e fazem-nos errar, os humanos, para que sacrifiquem aos demônios como [a] deuses; porque no dia grande do julgamento, no qual serão julgados até que sejam consumados.
+E disse-me Urel (ኡርኤል, Uriel): Aqui, tendo-se misturado os anjos com as mulheres, estarão de pé os seus espíritos; e, sendo de muitos aspectos, tornaram-nos impuros, os humanos, e fazem-nos errar, os humanos, para que sacrifiquem aos demônios como [a] deuses; porque no dia grande do julgamento, no qual serão julgados até que sejam consumados.
 
 [Nota E19-N01](#e19-n01)
 

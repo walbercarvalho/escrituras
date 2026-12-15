@@ -27,7 +27,7 @@ E começou Henok, e disse ao seu filho Matusala: A ti te digo, meu filho: ouve a
 
 እንበለ ፡ እንሥአ ፡ ለእምከ ፡ እድና ፡ ርኢኩ ፡ በራእይ ፡ በምስካብየ ፡ ወናሁ ፡ ወጽአ ፡ ላህም ፡ እምድር ፡ ወኮነ ፡ ዝኩ ፡ ላህም ፡ ፀዐዳ ፡ ወእምድኅረሁ ፡ ወጽአት ፡ ጣዕዋ ፡ አንስቲያዊት ፡ አሐቲ ፡ ወምስሌሃ ፡ ወጽአ ፡ ካልእ ፡ ጣዕዋ ፡ ወ፩እምኔሆሙ ፡ ኮነ ፡ ጸሊመ ፡ ወ፩ቀይሐ ።
 
-Antes de eu tomar a tua mãe, Edna, vi em visão no meu leito, e eis que saiu um boi da terra, e era aquele boi branco; e depois dele saiu uma bezerra fêmea, uma, e com ela saiu outro bezerro, e um deles era preto, e um vermelho.
+Antes de eu tomar a tua mãe, Edna (እድና), vi em visão no meu leito, e eis que saiu um boi da terra, e era aquele boi branco; e depois dele saiu uma bezerra fêmea, uma, e com ela saiu outro bezerro, e um deles era preto, e um vermelho.
 
 [Nota E85-N01](#e85-n01)
 

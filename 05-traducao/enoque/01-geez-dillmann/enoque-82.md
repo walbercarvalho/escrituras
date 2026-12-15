@@ -107,7 +107,7 @@ E eles, os chefes de mil, no meio de guia e guiado, acrescenta-se um depois do p
 
 ወእሉ ፡ አስማቲሆሙ ፡ ለመራኅያን ፡ እለ ፡ ይፈልጡ ፡ ፬መክፈልተ ፡ ዓመት ፡ እለ ፡ ሥሩዓን ፡ ምልክኤል ፡ ወህልእምሜሌክ ፡ ወሜልኤየል ፡ ወናሬል ።
 
-E estes [são] os nomes deles, dos guias que dividem as quatro partes do ano, que [estão] ordenados: Melkel, e Helemmelek, e Meleyal, e Narel.
+E estes [são] os nomes deles, dos guias que dividem as quatro partes do ano, que [estão] ordenados: Melkel (ምልክኤል), e Helemmelek (ህልእምሜሌክ), e Meleyal (ሜልኤየል), e Narel (ናሬል).
 
 [Nota E82-N02](#e82-n02)
 
@@ -115,7 +115,7 @@ E estes [são] os nomes deles, dos guias que dividem as quatro partes do ano, qu
 
 ወአስማቲሆሙ ፡ ለእለ ፡ ይመርህዎሙ ፡ አድናርኤል ፡ ወኢየሱሳኤል ፡ ወኢይሉሚኤል ፡ እሉ ፡ ፫እለ ፡ ይተልዉ ፡ ድኅሬሆሙ ፡ ለመራሕያነ ፡ ሥርዐታት ፡ ወ፩ዘይተሉ ፡ ድኅረ ፡ ፫መራኅያነ ፡ ሥርዐታት ፡ እለ ፡ ይተልዉ ፡ ድኅረ ፡ እልክቱ ፡ መራሕያነ ፡ ምቅዋማት ፡ እለ ፡ ይፈልጡ ፡ ፬ክፍለ ፡ ዓመት ።
 
-E os nomes deles, dos que os guiam: Adnarel, e Iyasusael, e Iylumiel; estes três [são] os que seguem atrás deles, dos guias das ordenações; e um que segue atrás dos três guias das ordenações, os que seguem atrás daqueles guias dos postos, os que dividem as quatro partes do ano.
+E os nomes deles, dos que os guiam: Adnarel (አድናርኤል), e Iyasusael (ኢየሱሳኤል), e Iylumiel (ኢይሉሚኤል); estes três [são] os que seguem atrás deles, dos guias das ordenações; e um que segue atrás dos três guias das ordenações, os que seguem atrás daqueles guias dos postos, os que dividem as quatro partes do ano.
 
 [Nota E82-N02](#e82-n02)
 
@@ -123,7 +123,7 @@ E os nomes deles, dos que os guiam: Adnarel, e Iyasusael, e Iylumiel; estes trê
 
 በቅድመ ፡ ዓመት ፡ ቀዳማዊ ፡ ይሠርቅ ፡ ወይመልክ ፡ ምልክያል ፡ ዘይሰመይ ፡ ስሙ ፡ ተመዓኒ ፡ ወፀሐየ ፡ ወኵሎሙ ፡ መዋዕላት ፡ ዘበሥልጣነ ፡ ዚአሁ ፡ እለ ፡ ይመልክ ፡ ፺ወ፩ዕለት ።
 
-No início do ano, primeiro nasce e governa Melkyal, que se chama, o nome dele, Tamaani e Sol; e todos os dias que [estão] no poder dele, em que governa, [são] noventa e um dias.
+No início do ano, primeiro nasce e governa Melkyal (ምልክያል), que se chama, o nome dele, Tamaani (ተመዓኒ) e Sol; e todos os dias que [estão] no poder dele, em que governa, [são] noventa e um dias.
 
 [Nota E82-N03](#e82-n03)
 
@@ -139,7 +139,7 @@ E estes [são] os sinais dos dias que hão de aparecer sobre a terra nos dias do
 
 ወእሉ ፡ አስማቲሆሙ ፡ ለመራኅያን ፡ እለ ፡ መትሕቴሆሙ ፡ ብርክኤል ፡ ዘልብሳኤል ፡ ወካልእ ፡ ዘይትዌሰክ ፡ ርእሰ ፡ ፲፻ስሙ ፡ ሄሎያሴፍ ፡ ወተፈጸመ ፡ መዋዕለ ፡ ሥልጣኑ ፡ ለዝ ።
 
-E estes [são] os nomes deles, dos guias que [estão] abaixo deles: Berkel, Zalbesael; e outro que se acrescenta, chefe de mil, o nome dele: Heloyasef; e completaram-se os dias do poder dele, deste.
+E estes [são] os nomes deles, dos guias que [estão] abaixo deles: Berkel (ብርክኤል), Zalbesael (ዘልብሳኤል); e outro que se acrescenta, chefe de mil, o nome dele: Heloyasef (ሄሎያሴፍ); e completaram-se os dias do poder dele, deste.
 
 [Nota E82-N03](#e82-n03)
 
@@ -163,7 +163,7 @@ E estes [são] os sinais dos dias sobre a terra: ardor e secura; e as árvores f
 
 ወእሉ ፡ እሙንቱ ፡ ስሞሙ ፡ ወሥርዐቶሙ ፡ ወመራኅያኒሆሙ ፡ እለ ፡ መትሕቴሆሙ ፡ ለእሉ ፡ አርእስተ ፡ ፲፻ጌዳኤል ፡ ወኬኤል ፡ ወሄኤል ፡ ወስሙ ፡ ለዘይትዌሰክ ፡ ምስሌሆሙ ፡ ርእሰ ፡ ፲፻አስፋኤል ፡ ወተፈጸመ ፡ መዋዕለ ፡ ሥልጣነ ፡ ዚአሁ ።
 
-E estes são o nome deles, e a ordenação deles, e os guias deles, os que [estão] abaixo deles, destes chefes de mil: Gedael, e Keel, e Heel; e o nome dele, do que se acrescenta com eles, chefe de mil: Asfael; e completaram-se os dias do poder dele.
+E estes são o nome deles, e a ordenação deles, e os guias deles, os que [estão] abaixo deles, destes chefes de mil: Gedael (ጌዳኤል), e Keel (ኬኤል), e Heel (ሄኤል); e o nome dele, do que se acrescenta com eles, chefe de mil: Asfael (አስፋኤል); e completaram-se os dias do poder dele.
 
 [Nota E82-N03](#e82-n03)
 

@@ -23,7 +23,7 @@ Fontes: CATALOGO.md, seção 11.
 
 ## Etapas
 
-Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026) e de 4Q201. Etapas 3 e 4 feitas em 10/12/2026. Etapas 5 a 8 feitas em 10 e 11/12/2026; etapa 9 em 12/12/2026; etapa 10 em 13/12/2026; etapa 11 em 14 e 15/12/2026. Tempo até o fim, somando as previsões das etapas 12 a 14: cerca de 2 h. Tokens do que falta: cerca de 0,5 milhão.
+Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026) e de 4Q201. Etapas 3 e 4 feitas em 10/12/2026. Etapas 5 a 8 feitas em 10 e 11/12/2026; etapa 9 em 12/12/2026; etapa 10 em 13/12/2026; etapa 11 em 14 e 15/12/2026; etapa 12 em 15/12/2026. Tempo até o fim, somando as previsões das etapas 13 e 14: cerca de 1 h 15. Tokens do que falta: cerca de 0,2 milhão.
 
 | Nº | Etapa | Quem | Previsto | Real | Tokens | Modelo | Estado |
 |---|---|---|---|---|---|---|---|
@@ -39,8 +39,8 @@ Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026)
 | 9 | Livro astronômico, 72 a 82, três lotes | Claude | 2 h 30 | ~1 h 35, aproximado (12/12 07:00 a 08:35) | não medido | Opus 5.5 (Fable 5.2 no leitor) | feita: 154 versículos em enoque-72.md a enoque-82.md, três lotes com commit (fa6f6ef, 55503b4, 32388ee), leitor independente em todos (112 propostas), 40 trocas F37 (X83 a X122), 7 marcas [?] em REVISAO-PENDENTE, 22 nomes novos |
 | 10 | Livro dos Sonhos, 83 a 90, dois lotes | Claude | 2 h 30 | ~2 h 10, aproximado (13/12 00:07 a 02:15) | não medido | Opus 5.5 (Fable 5.2 e Sonnet 5.5 no leitor) | feita: 159 versículos em enoque-83.md a enoque-90.md, dois lotes com commit (a0625fc, 0798a4a), leitor independente em todos (54 propostas), 22 trocas F37 (X123 a X144), 5 marcas [?] em 4 entradas de REVISAO-PENDENTE, decisões F103 a F105 |
 | 11 | Epístola de Enoque e final, 91 a 108, quatro lotes | Claude | 3 h | ~3 h, aproximado (14/12 21:00 a 22:15 e 15/12 02:55 a 04:50, menos a pausa do limite de uso) | não medido | Opus 5.5 (Fable 5.2 no leitor) | feita: 205 versículos em enoque-91.md a enoque-108.md, quatro lotes com commit (3d5229b, f9365b1, c5283b3, 213abee), leitor independente em todos (75 propostas, 71 aceitas), 34 trocas F37 (X145 a X178), releitura inteira do 108 pela F37, 8 marcas [?] em REVISAO-PENDENTE; geradores dos leitores corrigidos (capítulos 100 a 104 tinham ficado de fora) |
-| 12 | Conferência final: regras de forma (F11, F13, F58) por script e correspondência entre dados, Markdown, estudo e leitor | Claude | 45 min | | 150–250 mil | Sonnet 5.5 | próxima |
-| 13 | Balanço, lições, registros e commit | Claude | 45 min | | 100–200 mil | Sonnet 5.5 | |
+| 12 | Conferência final: regras de forma (F11, F13, F58) por script e correspondência entre dados, Markdown, estudo e leitor | Claude | 45 min | ~30 min, aproximado (15/12) | não medido | Opus 5.5 (feito) | feita: 58 glosas de nome na primeira ocorrência do livro (F94), Teguhan restaurado em 4 versículos, Matusala, Siol e Abel na tabela do leitor; F58 sem divergência; 1060 versículos iguais em dados, Markdown, estudo e leitor; 68 dúvidas, todas em REVISAO-PENDENTE (relatório em _trabalho/conferencia-final) |
+| 13 | Balanço, lições, registros e commit | Claude | 45 min | | 100–200 mil | Sonnet 5.5 | próxima |
 | 14 | Aprovação de Walber | Walber | ~30 min de leitura | | | | |
 
 ## Ferramentas
@@ -66,6 +66,8 @@ Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026)
 - 10/12/2026, Walber, F93: Lexicon de Dillmann baixado. Impacto: segundo dicionário de ge'ez nas etapas de tradução.
 
 ## Lições
+
+- 15/12/2026, etapa 12: regra de apresentação do livro se confere por lote (L131, 55 nomes sem a glosa da F94); nome fora da tabela do leitor passa sem forma portuguesa (L132, Matusala, Siol, Abel; Teguhan virou Vigilantes em 4 versículos); Markdown se remonta quando os dados mudam depois (L133, enoque-41.md).
 
 - 15/12/2026, etapa 11: o leitor do livro se confere pela contagem de capítulos e versículos (L125); "o dicionário não registra" só depois do verbete inteiro em imagem (L126); cada tradução se confere contra o glossário antes do leitor (L127); locução fixa também deriva (L128); HaCohen lê ቡ como ብ, 13 das 34 trocas (L129); identificador de troca se copia do registro (L130).
 

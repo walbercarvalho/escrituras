@@ -35,7 +35,7 @@ Rufael, um dos anjos santos, o dos espíritos dos humanos.
 
 ራጉኤል ፡ ፩እምነ ፡ መላእክት ፡ ቅዱሳን ፡ ዘይትቤቀሎ ፡ ለዓለም ፡ ወለብርሃናት ።
 
-Raguel, um dos anjos santos, que se vinga do mundo e dos luzeiros.
+Raguel (ራጉኤል), um dos anjos santos, que se vinga do mundo e dos luzeiros.
 
 [Nota E20-N02](#e20-n02)
 
@@ -51,7 +51,7 @@ Mikael, um dos anjos santos, porque sobre o bem dos humanos [é] encarregado, so
 
 ሰረቃኤል ፡ ፩እምነ ፡ መላእክት ፡ ቅዱሳን ፡ ዘዲበ ፡ መናፍስተ ፡ እጓለ ፡ እመሕያው ፡ ዘመናፍስተ ፡ ያኅጥኡ ።
 
-Saraqael, um dos anjos santos, o que [está] sobre os espíritos dos humanos, que fazem pecar os espíritos.
+Saraqael (ሰረቃኤል), um dos anjos santos, o que [está] sobre os espíritos dos humanos, que fazem pecar os espíritos.
 
 [Nota E20-N03](#e20-n03)
 

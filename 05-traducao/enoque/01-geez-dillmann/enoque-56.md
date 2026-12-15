@@ -43,7 +43,7 @@ E então se encherá aquele vale dos escolhidos e amados deles, e chegará ao fi
 
 ወበእማንቱ ፡ መዋዕል ፡ ይትጋብኡ ፡ መላእክት ፡ ወይወድዩ ፡ አርእስቲሆሙ ፡ ለምሥራቅ ፡ ለኀበ ፡ ሰብአ ፡ ጳርቴ ፡ ወሜድ ፡ የሐውስዎሙ ፡ ለነገሥት ፡ ወይበውእ ፡ ላዕሌሆሙ ፡ መንፈሰ ፡ ሀውክ ፡ ወየሀውክዎሙ ፡ እመናብርቲሆሙ ፡ ወይወፅኡ ፡ ከመ ፡ አናብስት ፡ እምስካባቲሆሙ ፡ ወከመ ፡ አዝእብት ፡ ርኁባን ፡ ማእከለ ፡ መርዔተ ፡ ዚአሆሙ ።
 
-E naqueles dias se ajuntarão os anjos e lançarão as cabeças deles para o oriente, para junto do povo de Parte e Med; agitarão os reis, e entrará sobre eles um espírito de perturbação, e os abalarão dos tronos deles, e sairão como leões dos leitos deles e como hienas famintas no meio do rebanho deles.
+E naqueles dias se ajuntarão os anjos e lançarão as cabeças deles para o oriente, para junto do povo de Parte (ጳርቴ, Partos) e Med (ሜድ, Medos); agitarão os reis, e entrará sobre eles um espírito de perturbação, e os abalarão dos tronos deles, e sairão como leões dos leitos deles e como hienas famintas no meio do rebanho deles.
 
 [Nota E56-N02](#e56-n02)
 

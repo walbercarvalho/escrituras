@@ -11,7 +11,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 አስማቱ ፡ ለፀሐይ ፡ ከመዝ ፡ ፩ኦርያሬስ ፡ ወካልኡ ፡ ቶማስ ።
 
-Os nomes dele, do sol, [são] assim: um, Oryares, e o segundo dele, Tomas.
+Os nomes dele, do sol, [são] assim: um, Oryares (ኦርያሬስ), e o segundo dele, Tomas (ቶማስ).
 
 [Nota E78-N01](#e78-n01)
 
@@ -19,7 +19,7 @@ Os nomes dele, do sol, [são] assim: um, Oryares, e o segundo dele, Tomas.
 
 ወለወርኅ ፡ ፬አስማት ፡ ቦቱ ፡ ፩ስሙ ፡ አሶንያ ፡ ወካልእ ፡ እብላ ፡ ወሣልስ ፡ ብናሴ ፡ ወራብዕ ፡ ኤራዕ ።
 
-E para a lua, quatro nomes [há] para ele: um, o nome dele, Asonya, e o segundo, Ebla, e o terceiro, Benase, e o quarto, Era.
+E para a lua, quatro nomes [há] para ele: um, o nome dele, Asonya (አሶንያ), e o segundo, Ebla (እብላ), e o terceiro, Benase (ብናሴ), e o quarto, Era (ኤራዕ).
 
 [Nota E78-N01](#e78-n01)
 

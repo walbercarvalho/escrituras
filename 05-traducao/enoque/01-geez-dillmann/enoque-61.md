@@ -83,7 +83,7 @@ E quando levantar a face dele para julgar o caminho deles, o das [coisas] oculta
 
 ወይጼውዕ ፡ ኵሎ ፡ ኀይለ ፡ ሰማያት ፡ ወኵሎ ፡ ቅዱሳነ ፡ ዘመልዕልት ፡ ወኀይለ ፡ እግዚአብሔር ፡ ኪሩቤል ፡ ወሱራፌል ፡ ወኦፍኒን ፡ ወኵሉ ፡ መላእክተ ፡ ኀይል ፡ ወኵሉ ፡ መላእክተ ፡ አጋእዝት ፡ ወኅሩይ ፡ ወካልእ ፡ ኀይል ፡ እለ ፡ ውስተ ፡ የብስ ፡ ዲበ ፡ ማይ ፡ በይእቲ ፡ ዕለት ፡
 
-E chamará todo o poder dos céus, e todos os santos do alto, e o poder de Egziabher, os Kirubel, e os Surafel, e os Ofnin, e todos os anjos de poder, e todos os anjos dos senhores [?], e o Escolhido, e o outro poder que [estão] na terra seca, sobre a água, naquele dia,
+E chamará todo o poder dos céus, e todos os santos do alto, e o poder de Egziabher, os Kirubel, e os Surafel (ሱራፌል, serafins), e os Ofnin (ኦፍኒን, ofanins), e todos os anjos de poder, e todos os anjos dos senhores [?], e o Escolhido, e o outro poder que [estão] na terra seca, sobre a água, naquele dia,
 
 [Nota E61-N03](#e61-n03)
 

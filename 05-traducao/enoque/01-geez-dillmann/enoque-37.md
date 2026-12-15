@@ -11,7 +11,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 ራእይ ፡ ዘርእየ ፡ ካልአ ፡ ራእየ ፡ ጥበብ ፡ ዘርእየ ፡ ሄኖክ ፡ ወልደ ፡ ያሬድ ፡ ወልደ ፡ መላልኤል ፡ ወልደ ፡ ቃይናን ፡ ወልደ ፡ ሄኖስ ፡ ወልደ ፡ ሴት ፡ ወልደ ፡ አዳም ።
 
-Visão que viu, a segunda visão de sabedoria, que viu Henok, filho de Yared, filho de Malalel, filho de Qaynan, filho de Henos, filho de Set, filho de Adam.
+Visão que viu, a segunda visão de sabedoria, que viu Henok, filho de Yared (ያሬድ, Jarede), filho de Malalel (መላልኤል, Maalalel), filho de Qaynan (ቃይናን, Cainã), filho de Henos (ሄኖስ, Enos), filho de Set (ሴት, Sete), filho de Adam (አዳም, Adão).
 
 [Nota E37-N01](#e37-n01)
 

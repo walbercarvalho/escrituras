@@ -35,7 +35,7 @@ A respeito dos escolhidos eu disse, e respondi a respeito deles, com [?] aquele 
 
 ወእምህየ ፡ ይከይድ ፡ ዲበ ፡ ሲና ፡ ደብር ፡ ወያስተርኢ ፡ በትዕይንቱ ፡ ወያስተርኢ ፡ በጽንዐ ፡ ኀይሉ ፡ እምሰማይ ።
 
-E de lá pisará sobre o monte Sina (Sinai), e aparecerá com o seu acampamento, e aparecerá na força do seu poder, do céu.
+E de lá pisará sobre o monte Sina (ሲና, Sinai), e aparecerá com o seu acampamento, e aparecerá na força do seu poder, do céu.
 
 [Nota E01-N05](#e01-n05)
 

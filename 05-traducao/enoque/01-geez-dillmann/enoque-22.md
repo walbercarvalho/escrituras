@@ -59,7 +59,7 @@ Naquele tempo perguntei-lhe, a Rufael, o anjo que estava comigo, e disse-lhe: Es
 
 ወአውሥአኒ ፡ ወይቤለኒ ፡ እንዘ ፡ ይብል ፡ ዝንቱ ፡ መንፈስ ፡ ውእቱ ፡ ዘይወፅእ ፡ እምአቤል ፡ ዘቀተሎ ፡ ቃየል ፡ እኁሁ ፡ ወይሰኪ ፡ ኪያሁ ፡ እስከ ፡ ሶበ ፡ ይትኃጐል ፡ ዘርኡ ፡ እምገጸ ፡ ምድር ፡ ወእምዘርአ ፡ ሰብእ ፡ ይማስን ፡ ዘርኡ ።
 
-E respondeu-me e disse-me, dizendo: Este é o espírito que sai de Abel, a quem matou Qayal, o irmão dele; e se queixa dele até que pereça a semente dele da face da terra, e da semente dos humanos se corrompa a semente dele.
+E respondeu-me e disse-me, dizendo: Este é o espírito que sai de Abel (አቤል), a quem matou Qayal (ቃየል, Caim), o irmão dele; e se queixa dele até que pereça a semente dele da face da terra, e da semente dos humanos se corrompa a semente dele.
 
 [Nota E22-N02](#e22-n02)
 

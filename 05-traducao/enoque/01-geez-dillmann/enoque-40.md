@@ -75,7 +75,7 @@ E depois disto perguntei-lhe, ao anjo da paz que ia comigo, que me mostrou tudo 
 
 ወይቤለኒ ፡ ዝቀዳማዊ ፡ ውእቱ ፡ መሐሪ ፡ ወርኁቀ ፡ መዓት ፡ ቅዱስ ፡ ሚካኤል ፤ ወካልእ ፡ ዘዲበ ፡ ኵሉ ፡ ሕማም ፡ ወዲበ ፡ ኵሉ ፡ ቍስል ፡ ዘውሉደ ፡ ሰብእ ፡ ውእቱ ፡ ሩፋኤል ፤ ወሣልስ ፡ ዘዲበ ፡ ኵሉ ፡ ኃይል ፡ ውእቱ ፡ ቅዱስ ፡ ገብርኤል ፤ ወራብዕ ፡ ዘዲበ ፡ ንስሓ ፡ ወለተስፋ ፡ እለ ፡ ይወርሱ ፡ ሕይወተ ፡ ዘለዓለም ፡ ውእቱ ፡ ፋኑኤል ።
 
-E disse-me: Este primeiro é o misericordioso e longe de ira, o santo Mikael; e o segundo, o que [está] sobre toda doença e sobre toda ferida dos filhos dos humanos, é Rufael; e o terceiro, o que [está] sobre todo poder, é o santo Gabrel; e o quarto, o que [está] sobre o arrependimento e para a esperança [d]os que herdarão a vida eterna, é Fanuel.
+E disse-me: Este primeiro é o misericordioso e longe de ira, o santo Mikael; e o segundo, o que [está] sobre toda doença e sobre toda ferida dos filhos dos humanos, é Rufael; e o terceiro, o que [está] sobre todo poder, é o santo Gabrel; e o quarto, o que [está] sobre o arrependimento e para a esperança [d]os que herdarão a vida eterna, é Fanuel (ፋኑኤል).
 
 [Nota E40-N03](#e40-n03)
 

@@ -11,7 +11,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 ወእምህየ ፡ ሖርኩ ፡ መንገለ ፡ ጽባሕ ፡ ማእከላ ፡ ለደብረ ፡ መድበራ ፡ ወርኢክዎ ፡ ገዳመ ፡ ባሕቲቶ ።
 
-E dali fui para o lado do oriente, ao meio dela, do monte de Madbara, e vi-o, um deserto, ele só.
+E dali fui para o lado do oriente, ao meio dela, do monte de Madbara (መድበራ, deserto), e vi-o, um deserto, ele só.
 
 [Nota E28-N01](#e28-n01)
 

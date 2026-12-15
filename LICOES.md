@@ -689,3 +689,15 @@ Data: 15/12/2026. Das 34 trocas F37 da etapa 11 (X145 a X178), 13 trocam ብ por
 ### L130: Identificador de troca se copia do registro
 
 Data: 15/12/2026. No lote 4 da etapa 11 as notas citavam X172 a X177 com um número de deslocamento e três trocas com a letra errada (ዐ e ረ em vez de ቡ); os identificadores tinham sido escritos de memória. A conferência contra o registro de trocas corrigiu as notas antes das retificações. Uso: as notas citam o identificador, a forma e a letra tirados do registro por script, e não digitados. Limite: nenhum identificado. [diário](DIARIO.md)
+
+### L131: Regra de apresentação do livro se confere por lote, e não só no fim
+
+Data: 15/12/2026. Na conferência final de 1 Enoque em ge'ez, 55 nomes não tinham a glosa ge'ez que a F94 pede na primeira ocorrência do livro, de Lamek (10:1) a Edna (85:3); depois do capítulo 12 a regra só foi seguida no capítulo 69. É a L097 de novo: a conferência de cada lote olhava a forma do nome, não a apresentação. Uso: rodar conferir-forma.py (05-traducao/enoque/01-geez-dillmann/_trabalho/conferencia-final) no fim de cada lote dos próximos livros, com a tabela do leitor do livro. Limite: o script só vê nomes que estão na tabela (L132). [diário](DIARIO.md)
+
+### L132: Nome fora da tabela do leitor passa sem forma portuguesa
+
+Data: 15/12/2026. Matusala (15 vezes), Siol (8) e Abel (1) estavam no glossário, vindos de Jubileus, mas não na tabela de nomes de 1 Enoque; o leitor os deixava sem o nome português e sem o ge'ez, e a conferência de nomes não os via. Na mesma conferência, Teguhan tinha virado Vigilantes em quatro versículos. Uso: listar por lote as palavras com maiúscula no meio da frase que não estão na tabela; cada nome reaproveitado de outro livro entra na tabela do livro novo no lote em que aparece. Limite: nome no início de frase não aparece nessa lista; conferir contra o ge'ez do glossário. [diário](DIARIO.md)
+
+### L133: Markdown de capítulo se remonta quando os dados mudam depois
+
+Data: 15/12/2026. Ao remontar os 108 capítulos de 1 Enoque, enoque-41.md mudou sem que o capítulo tivesse correção nova: a lista de termos dos dados tinha sido corrigida depois da montagem do lote, e o Markdown ficou velho. Uso: toda correção feita nos dados de um capítulo já montado termina com a montagem desse capítulo; no fechamento do livro, remontar todos e olhar o git status. Limite: nenhum identificado. [diário](DIARIO.md)

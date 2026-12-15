@@ -107,7 +107,7 @@ Porque anjo não impede, e poder não pode impedir, porque o governante a todos 
 
 ## Termos enviados ao glossário
 
-- ይደለዉ, መዳልው: pesar, balança (dalawa, madālǝw, Leslau p.132/PDF184), 41:1.
+- ይደለዉ, መዳልው: ser pesado, balança (tadalwa, madālǝw, Leslau p.132/PDF184), 41:1.
 - ሰሐበ: arrastar (saḥaba, p.492/PDF544), 41:2.
 - መባርቅት: relâmpagos (mabraq, p.106/PDF158), 41:3.
 - ፀበል: pó (ṣabal, p.546/PDF598); ጸግበ: saciar-se (p.549/PDF601), 41:3.
