@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 102,
+  "versiculo": 1,
+  "forma_recebida": "በእማንቱ",
+  "forma_trabalho": "ወበእማንቱ",
+  "contexto": "ወበእማንቱ ፡ መዋዕል ፡ ለእመ ፡ ወደየ ፡ ዲቤክሙ ፡ ዕፅበ ፡ እሳተ ፡",
+  "fonte": "Dillmann 1851, PDF 106, linha 19 do corpo; p. 84 impressa",
+  "passos_F37": [
+   "imagem e errata: errata impressa de Dillmann (Menda typographica, PDF 155), registrada em scripts/trocas.py; o corpo do impresso (PDF 106, linha 19) traz በእማንቱ, como HaCohen, conferido na imagem (conf100.md, img/c11c_z6.png, segunda faixa)",
+   "aparato: a errata (Menda typographica, PDF 155) manda ler ወበእማንቱ por በእማንቱ; o aparato do capítulo não trata deste ponto",
+   "dicionário: não se aplica: a troca acrescenta o ወ, e, que a errata pede; o ወ inicial de capítulo é usual neste livro (ወበውእቱ, ወበእማንቱ em 99:3 e 100:1)",
+   "registro: troca X161 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "102:1: HaCohen e o corpo do impresso (PDF 106, linha 19) trazem በእማንቱ; a errata de Dillmann (Menda typographica, PDF 155: «84. 102, 1. a. ወበእማንቱ pro በእማንቱ») manda ler ወበእማንቱ (etapa 11, cap102/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "acrescenta o e do início do capítulo: E naqueles dias",
+  "data": "15/12/2026"
+ }
+]

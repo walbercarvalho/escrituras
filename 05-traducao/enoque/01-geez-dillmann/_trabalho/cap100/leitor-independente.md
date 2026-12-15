@@ -1,0 +1,9 @@
+# 1 Enoque em ge'ez, capítulo 100: leitor independente
+
+Data: 15/12/2026. Li enoque-100.md contra a fonte de trabalho (fonte/henoch-100.txt) e contra o impresso de Dillmann: PDF 104, linhas 26 a 33 do corpo, e PDF 105, linhas 1 a 29 do corpo, a 3x em duas metades por linha (imagens img/li100_a.png a li100_g.png). O aparato foi lido no PDF 149, linhas 32 a 34, e no PDF 150, linhas 2 a 10, a 4x (img/li100_ap1.png a li100_ap3.png), com o lema ትግበሩ de 100:10 a 10x, comparado com ትገብሩ e ምግባሪክሙ do corpo (img/li100_ap4.png). Por script conferi que o ge'ez dos 13 versículos do .md é idêntico ao da fonte. A fonte confere com o impresso nas letras, nos numerais (በ፩መካን sem separador, em 100:1 e 100:4) e nos separadores; ክቡር de 100:2 tem ቡ no impresso (X159). Os ወ, as preposições repetidas (እም três vezes em 100:10, ዲበ duas vezes em 100:9), os sufixos que antecipam o nome (100:4, 100:7, 100:8) e a pessoa e o número dos verbos estão no português; não achei palavra pulada nem acrescentada sem colchetes. As variantes das três notas conferem com o aparato em lema, sigla, letra e linhas (V. 2, 4, 5, 8, 10, 11, 12 e 13; nenhuma entrada do aparato ficou fora das notas). ምግባሪክሙ, a vossa obra, está igual a 95:5; não há nome próprio no capítulo. Não abri o apoio inglês nem os dicionários. Só há uma observação, de tempo verbal.
+
+## Propostas
+
+| nº | versículo | o que está no texto | proposta | fonte | grau |
+|---|---|---|---|---|---|
+| 1 | 100:2 | "o homem não retém a mão dele" e "o pecador não retém a mão dele", no presente, para ኢይከልእ (duas vezes) | os outros imperfeitos da mesma cena estão no futuro (100:1 se ferirão, cairão; 100:2 matar-se-ão; 100:3 andará, afundará). Ver se convém "não reterá" nas duas ocorrências, ou dizer na nota E100-N01 por que o presente fica | impresso, PDF 104, linhas 29 a 31 do corpo (ኢይከልእ nas linhas 29 e 30-31) | a considerar |

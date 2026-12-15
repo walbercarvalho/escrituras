@@ -1,0 +1,56 @@
+[
+ {
+  "capitulo": 104,
+  "versiculo": 6,
+  "forma_recebida": "ለኃጥአን",
+  "forma_trabalho": "ለኃጥኣን",
+  "contexto": "ወይእዜኒ ፡ ኢትፍርሁ ፡ ጻድቃን ፡ ሶበ ፡ ትሬእይዎሙ ፡ ለኃጥኣን ፡ ይጸንዑ ፡ ወይዴለዉ ፡ በፍትወቶሙ ፡ ወኢትኩኑ ፡ ሱቱፋነ ",
+  "fonte": "Dillmann 1851, PDF 109, linha 2 do corpo; p. 87 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf100.md, imagens img/c11c_z9.png (1ª faixa)), com a mesma letra comparada noutra palavra: ኣ com a perna direita dobrada, igual ao de ኃጥኣን em L6 e L15; certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: ኣ e አ grafam o mesmo som; o impresso traz ኣ, como ኃጥኣን em 104:7 e 104:10",
+   "registro: troca X165 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "104:6: HaCohen tem ለኃጥአን; a impressão (PDF 109, linha 2) traz ለኃጥኣን, ኣ (etapa 11, cap104/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "não muda o sentido",
+  "data": "15/12/2026"
+ },
+ {
+  "capitulo": 104,
+  "versiculo": 7,
+  "forma_recebida": "ኃጥአን ፡ ኢትኅሥሡ",
+  "forma_trabalho": "ኃጥኣን ፡ ኢትኅሥሡ",
+  "contexto": "እስመ ፡ ትብሉ ፡ አንትሙ ፡ ኃጥኣን ፡ ኢትኅሥሡ ፡ ወኢይጸሐፍ ፡ ኵሉ ፡ ኀጢአትነ ፡ ይጽሕፉ ፡ ሀለዉ ፡ ኵሎ",
+  "fonte": "Dillmann 1851, PDF 109, linha 5 do corpo; p. 87 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf100.md, imagens img/c11c_z9.png (2ª faixa)), com a mesma letra comparada noutra palavra: mesma forma de ኣ de L3 e L15; certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: ኣ e አ grafam o mesmo som; o impresso traz ኣ, como ለኃጥኣን em 104:6",
+   "registro: troca X166 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "104:7: HaCohen tem ኃጥአን; a impressão (PDF 109, linha 5) traz ኃጥኣን, ኣ (etapa 11, cap104/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "não muda o sentido",
+  "data": "15/12/2026"
+ },
+ {
+  "capitulo": 104,
+  "versiculo": 11,
+  "forma_recebida": "ወኢያሐፅፅ",
+  "forma_trabalho": "ወኢያሐፅፁ",
+  "contexto": " ፡ ይጽሕፉ ፡ በርትዕ ፡ ዲበ ፡ ልሳናቲሆሙ ፡ ወኢይዌልጡ ፡ ወኢያሐፅፁ ፡ እምነገራትየ ፡ አላ ፡ ኵሎ ፡ በርትዕ ፡ ይጽሕፉ ፡ ኵሎ ",
+  "fonte": "Dillmann 1851, PDF 109, linha 18 do corpo; p. 87 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf100.md, imagens img/c11c_z8.png (4ª faixa)), com a mesma letra comparada noutra palavra: a última letra tem a marca à direita (ፁ) e não tem o botão no alto; a letra anterior, na mesma palavra, é ፅ com o botão no alto e sem marca lateral; certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: አሐፀ, diminuir (Dillmann, Lexicon, ሐጸጸ, cita 104:11), imperfeito de 3ª m. pl., em série com ይጽሕፉ e ይዌልጡ; a forma recebida é singular",
+   "registro: troca X167 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "104:11: HaCohen tem ወኢያሐፅፅ; a impressão (PDF 109, linha 18) traz ወኢያሐፅፁ, ፁ (etapa 11, cap104/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige o número do verbo: e não diminuírem",
+  "data": "15/12/2026"
+ }
+]

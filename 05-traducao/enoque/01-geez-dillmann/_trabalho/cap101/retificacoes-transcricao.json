@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 101,
+  "versiculo": 4,
+  "forma_recebida": "ወይትመነደብ",
+  "forma_trabalho": "ወይትመነደቡ",
+  "contexto": "ሀወኩ ፡ እሞገድ ፡ ወያንቀለቅሉ ፡ እምነፋሳት ፡ አሕማሮሙ ፡ ወይትመነደቡ ።",
+  "fonte": "Dillmann 1851, PDF 106, linha 6 do corpo; p. 84 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf100.md, imagens img/c11c_z3.png (1ª faixa), img/c11c_z13.png (6ª faixa, o ብ de L5)), com a mesma letra comparada noutra palavra: marca à direita do በ (ቡ); em ወአልብክሙ (L5) o ብ tem a marca à esquerda; certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: ተመንደበ, ser afligido, correr perigo (Dillmann, Lexicon, cita 101:4), imperfeito de 3ª m. pl., com ነገሥተ por sujeito, como ይትሀወኩ no mesmo versículo; a forma recebida é singular",
+   "registro: troca X160 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "101:4: HaCohen tem ወይትመነደብ; a impressão (PDF 106, linha 6) traz ወይትመነደቡ, ቡ (etapa 11, cap101/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige o número do verbo: correm perigo",
+  "data": "15/12/2026"
+ }
+]

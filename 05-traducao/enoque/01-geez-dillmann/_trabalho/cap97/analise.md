@@ -145,7 +145,7 @@ Texto de trabalho: _trabalho/fonte/henoch-097.txt, 10 versículos. Fonte: p. 79 
 
 | Palavra | Forma | Função | Consulta |
 |---|---|---|---|
-| ወይእዜኒ | E agora também | ወይእዜኒ, -ኒ |  |
+| ወይእዜኒ | E agora | ወይእዜኒ, -ኒ |  |
 | ንግበር | façamos | ንግበር, subjuntivo 1cp |  |
 | ዘሐለይነ | o que pensamos, | ዘሐለይነ | ḫallaya ኀለየ, (L) ḥallaya ሐለየ, p.262/PDF314 |
 | እስመ | porque | እስመ |  |

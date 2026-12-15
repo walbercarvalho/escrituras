@@ -6,7 +6,7 @@ Texto de trabalho: _trabalho/fonte/henoch-098.txt, 15 versículos. Fonte: p. 80 
 
 | Palavra | Forma | Função | Consulta |
 |---|---|---|---|
-| ወይእዜኒ | E agora também | ወይእዜኒ, numa palavra no impresso (X155) |  |
+| ወይእዜኒ | E agora | ወይእዜኒ, numa palavra no impresso (X155) |  |
 | አነ | eu | አነ |  |
 | እምሕል | juro | እምሕል, imperfeito 1s de መሐለ | maḥala (yəmḥal), p.335/PDF387 |
 | ለክሙ | a vós, | ለክሙ |  |
@@ -194,7 +194,7 @@ Texto de trabalho: _trabalho/fonte/henoch-098.txt, 15 versículos. Fonte: p. 80 
 
 | Palavra | Forma | Função | Consulta |
 |---|---|---|---|
-| ወይእዜኒ | E agora também | ወይእዜኒ |  |
+| ወይእዜኒ | E agora | ወይእዜኒ |  |
 | አእምሩ | sabei | አእምሩ, imperativo |  |
 | ከመ | que | ከመ |  |
 | ድልዋን | preparados | ድልዋን (glossário: ድልው, preparado); variante: E lê መድልዋን por ድልዋን | dəlləw (fem. dəllut); tadallawa, p.132/PDF184 |

@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 100,
+  "versiculo": 2,
+  "forma_recebida": "ክብር",
+  "forma_trabalho": "ክቡር",
+  "contexto": "ይቅትሎ ፡ ወኃጥእ ፡ ኢይከልእ ፡ እዴሁ ፡ እምነ ፡ እኁሁ ፡ ክቡር ፡ እምጎሕ ፡ እስከ ፡ ተዐርብ ፡ ፀሐይ ፡ ወይትቃተሉ ።",
+  "fonte": "Dillmann 1851, PDF 104, linha 31 do corpo; p. 82 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf100.md, imagens img/c11c_z1.png (3ª faixa), img/c11c_z13.png (1ª faixa), img/c11c_104_30.png), com a mesma letra comparada noutra palavra: a marca fica à direita do በ, a meia altura (ቡ); em ብእሲ (L30) e ተዐርብ (L32) a marca do ብ fica à esquerda; certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: ክቡር, honrado (glossário), adjetivo de ክብር; com ክብር o versículo diria honra, sem concordância com ብእሲ",
+   "registro: troca X159 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "100:2: HaCohen tem ክብር; a impressão (PDF 104, linha 31) traz ክቡር, ቡ (etapa 11, cap100/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a palavra: honrado",
+  "data": "15/12/2026"
+ }
+]

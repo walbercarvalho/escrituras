@@ -75,7 +75,7 @@ Ai de vós, que adquiris prata e ouro, o que não foi com justiça, e dizeis: En
 
 ወይእዜኒ ፡ ንግበር ፡ ዘሐለይነ ፡ እስመ ፡ ብሩረ ፡ አስተጋባእነ ፡ ወመላእነ ፡ መዛግብቲነ ፡ ወከመ ፡ ማይ ፡ ብዙኅ ፡ ሐረስተ ፡ አብያቲነ ።
 
-E agora também façamos o que pensamos, porque prata reunimos, e enchemos os nossos tesouros, e como água muita [são] os lavradores das nossas casas.
+E agora façamos o que pensamos, porque prata reunimos, e enchemos os nossos tesouros, e como água muita [são] os lavradores das nossas casas.
 
 [Nota E97-N02](#e97-n02)
 

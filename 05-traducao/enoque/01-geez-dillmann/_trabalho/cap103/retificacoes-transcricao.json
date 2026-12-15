@@ -1,0 +1,56 @@
+[
+ {
+  "capitulo": 103,
+  "versiculo": 10,
+  "forma_recebida": "ወተሐጐልነ ፡ ወአልቦ",
+  "forma_trabalho": "ወተሐጕልነ ፡ ወአልቦ",
+  "contexto": "ወተሐጕልነ ፡ ወአልቦ ፡ ዘረድአነ ፡ በነገር ፡ ወበምግባር ፡ ስእነ ፡ ወኢምንተኒ ",
+  "fonte": "Dillmann 1851, PDF 108, linha 4 do corpo; p. 86 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf100.md, imagens img/c11c_z5.png (1ª faixa L5; 2ª faixa L7; 3ª e 4ª as referências)), com a mesma letra comparada noutra palavra: o sinal é um traço preso ao alto do ገ, sem anel; a segunda ocorrência no mesmo versículo (L7, ወተሐጐልነ) tem o anel solto do ጐ, igual a ወይትሐጐሉ (PDF 106 L10); o traço é como o de ወተሐጕሉ (PDF 107 L11); certeza do leitor: provável; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: ተሐጕለ, perecer, perfeito de 1ª c. pl.; ጕ e ጐ grafam a mesma raiz em ሐጕለ, e a segunda ocorrência do versículo traz ጐ",
+   "registro: troca X162 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "103:10: HaCohen tem ወተሐጐልነ; a impressão (PDF 108, linha 4) traz ወተሐጕልነ, ጕ, com o traço do ጕ e sem o anel do ጐ, na primeira das duas ocorrências do versículo (etapa 11, cap103/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "não muda o sentido",
+  "data": "15/12/2026"
+ },
+ {
+  "capitulo": 103,
+  "versiculo": 12,
+  "forma_recebida": "ወኢመሐፉነ",
+  "forma_trabalho": "ወኢመሐሩነ",
+  "contexto": "፡ ይድጕጹነ ፡ ወለእለ ፡ ይጸልዑነ ፡ አትሐትነ ፡ ክሳደነ ፡ ወኢመሐሩነ ።",
+  "fonte": "Dillmann 1851, PDF 108, linha 12 do corpo; p. 86 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf100.md, imagens img/c11c_z12.png (1ª faixa)), com a mesma letra comparada noutra palavra: a letra é ረ com a marca do u (ሩ); o ፈ de ወፈቀድነ, na mesma linha, tem outra forma (laço fechado); certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: መሐረ, compadecer-se, perfeito de 3ª m. pl. com sufixo de 1ª pl.: e não se compadeceram de nós; a forma recebida não é palavra",
+   "registro: troca X163 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "103:12: HaCohen tem ወኢመሐፉነ; a impressão (PDF 108, linha 12) traz ወኢመሐሩነ, ሩ (etapa 11, cap103/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a palavra: e não se compadeceram de nós",
+  "data": "15/12/2026"
+ },
+ {
+  "capitulo": 103,
+  "versiculo": 15,
+  "forma_recebida": "አንሦኡ",
+  "forma_trabalho": "አንሥኡ",
+  "contexto": "፡ ወይቀትሉነ ፡ ወየኀብኡ ፡ ቀትለነ ፡ ወኢተዘከሩ ፡ ከመ ፡ አንሥኡ ፡ እደዊሆሙ ፡ ላዕሌነ ።",
+  "fonte": "Dillmann 1851, PDF 108, linha 19 do corpo; p. 86 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf100.md, imagens img/c11c_z8.png (2ª faixa), img/c11c_z11.png (1ª faixa, referência)), com a mesma letra comparada noutra palavra: ሥ sem anel, igual ao de ይትኀሠሥ (L29) e ao de ይነሥኡ (PDF 107 L4); certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: አንሥአ, levantar, perfeito de 3ª m. pl., como ይነሥኡ em 102:8; a forma recebida não é palavra",
+   "registro: troca X164 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "103:15: HaCohen tem አንሦኡ; a impressão (PDF 108, linha 19) traz አንሥኡ, ሥ, sem anel (etapa 11, cap103/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a palavra: levantaram",
+  "data": "15/12/2026"
+ }
+]

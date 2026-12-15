@@ -2081,3 +2081,41 @@ Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas salvo
 | ርስት | rəst | herança | herança, posse | 99:14 | p.618/PDF670 |  |
 
 Variações registradas nos capítulos 96 a 99: ምጽላል, ninho em 96:2, de aves (abrigo em 48:2, cabanas em 16:30; Dillmann, nidus avium, col.1258/PDF653); ኀሳር, desonra em 98:10, como em Jubileus 12:5; ሲኦል, Siol em 99:11, como no glossário.
+
+## 1 Enoque em ge'ez, capítulos 100 a 104: propostas, 15/12/2026
+
+Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas salvo indicação; Dillmann 1865 onde indicado. Formas em uso no rascunho; aprovação de Walber pendente. Nenhum nome próprio novo nestes capítulos.
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ተከዚ | takkazi | rio | rio | 100:1 | Dillmann, Lexicon col.568/PDF308 (flumen) | Também nome de um rio da Abissínia; o texto não traz nome. |
+| ጻሕብ | ṣāḥb | aflição | aflição, molestia | 100:7 | Dillmann, Lexicon col.1265/PDF657 | Como em 50:2; o Leslau só dá vaso (p.552/PDF604). Mesma palavra portuguesa de ስራሕ (63:8). |
+| ግፍቱእ | gəftuʾ | perversos | perverso; com ልብ, perverso de coração | 100:8 | Dillmann, Lexicon col.1212/PDF630 |  |
+| ሙዳቅ | mudāq | ruína | lugar da queda, ruína | 100:6 | Dillmann, Lexicon col.931-932/PDF490 |  |
+| ብንተ ፡ ዐይን | bənta ʿayn | pupila do olho | pupila; literalmente filha do olho | 100:5 | p.99/PDF151 |  |
+| ነገሥተ ፡ አሕማር | nagaśta ʾaḥmār | reis dos navios | os que governam os navios | 101:4 | Dillmann, Lexicon col.687-688/PDF368 (navarchi) | Também 101:9. |
+| ሐመር, pl. አሕማር | ḥamar | navios | navio | 101:4 | p.234/PDF286 |  |
+| ሞገድ | mogad | onda | onda | 101:4 | Dillmann, Lexicon col.939-940/PDF494 |  |
+| ተመንደበ | tamandaba | correr perigo; ser afligido | ser afligido, correr perigo | 100:7 | Dillmann, Lexicon col.681-682/PDF365 | Correr perigo em 101:4, dos navios. |
+| ሑሰት | ḥusat | movimento | movimento, agitação | 101:6 | Dillmann, Lexicon col.115-116/PDF82 |  |
+| ተግሣጽ | tagśāṣ | repreensão | repreensão | 101:7 | Dillmann, Lexicon col.1152/PDF600 |  |
+| ኆፃ | ḫoṣā | areia | areia | 101:6 | p.266/PDF318 |  |
+| ዕፅብ | ʿəṣb | calamidade | rigor, calamidade | 102:1 | p.74/PDF126 |  |
+| ተማሀከወ | tamāhkawa | aterrar-se | aterrar-se | 102:1 | Dillmann, Lexicon col.9-10/PDF29 | Também 102:2. |
+| ጐጕአ | gʷagʷʾa | agitar-se | agitar-se, tremer | 102:2 | Dillmann, Lexicon col.1207-1208/PDF628 (trepidare) |  |
+| በቍዔት | baqʷʿet | proveito | proveito, utilidade | 102:6 | Dillmann, Lexicon col.515-516/PDF282 |  |
+| ፈድፋድ | fadfād | vantagem | vantagem | 102:7 | p.155/PDF207 | O advérbio ፈድፋደ continua mais. |
+| ተዐረየ | taʿarraya | ser igual | ser igual | 102:7 | p.72/PDF124 |  |
+| አከለ | ʾakala | bastar | bastar | 102:9 | Dillmann, Lexicon col.783-784/PDF416 (sufficere) | A tabela do Leslau tinha ʾakl, comida, que não cabe. |
+| ልኩዕ | ləkuʾ | gravado | gravado, inscrito | 103:2 | p.313/PDF365 (lakʾa, inscribe) | Particípio passivo; também 108:7. |
+| መርበብት | marbabt | rede | rede | 103:8 | Dillmann, Lexicon col.287-288/PDF168 |  |
+| ተጽዕረ | taṣʿara | ser atormentado | ser atormentado | 103:10 | Dillmann, Lexicon col.1303-1304/PDF676 |  |
+| ድጕጸ | dagʷṣa | vexar | picar; vexar | 103:12 | Dillmann, Lexicon col.1133/PDF591 | Dillmann propõe ler ይደጕጹነ ou ይዴጕጹነ; fica a forma recebida (F37). |
+| ሰከየ | sakaya | acusar | acusar | 103:14 | p.498/PDF550 (sakaya II) | Queixar-se em 7:6 e seguintes (glossário). |
+| ዘርዘረ | zarzara | dispersar | dispersar | 103:15 | p.644/PDF696 |  |
+| ዘነብ | zanab | cauda | cauda | 103:11 | p.640/PDF692 |  |
+| ሐራ ፡ ሰማይ | ḥarā samāy | hostes do céu | hostes celestes | 104:6 | p.240/PDF292 |  |
+| ረኀቀ | raḫqa | afastar-se | afastar-se | 104:6 | p.415/PDF467 |  |
+| ኀሰረ | ḫasra | ser desonrado | ser desonrado | 104:2 | p.265/PDF317 | Da família de ኀሣር, desonra. |
+
+Variações registradas nos capítulos 100 a 104: ነዋኅ, longo em 100:5, com sono (alto no glossário); ፍጥረት, invenção em 104:10, objeto interno de ፈጠረ, inventar (criação no glossário); ስራሕ, aflição em 103:9 e 104:2, como em 63:8; ጻሕብ e ስራሕ ficam ambos aflição, coincidência que vem de 50:2 e 63:8; መልአክ, anjo em 103:14 com [?], pela acepção chefe do Lexicon (col.48/PDF48); ተንሥአ e outros sem mudança. ወይእዜኒ continua E agora, locução fixa; o também que entrou em 97:9, 98:1, 98:10, 100:10, 100:12, 103:1, 103:4, 103:6, 104:2, 104:6, 104:8 e 104:10 saiu. ነፍጸ fica fugir em 102:1 e 103:13, como em 86:6; ጐየ também é fugir (97:3, 103:13). ኵለንታ, todo ele em 101:6, como em 72:4.
