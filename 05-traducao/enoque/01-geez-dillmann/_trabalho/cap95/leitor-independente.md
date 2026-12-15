@@ -1,0 +1,10 @@
+# 1 Enoque em ge'ez, capítulo 95: leitor independente
+
+Data: 14/12/2026. Li enoque-95.md contra a fonte de trabalho (fonte/henoch-095.txt) e contra o impresso de Dillmann: PDF 98, linhas 15 a 29 do corpo (título ክፍል ፡ ፺፭ na linha 15; ክፍል ፡ ፺፮ abre a linha 30), a 3x em duas metades por linha (imagens img/li95_a.png e li95_b.png). O aparato foi lido no PDF 148, linhas 27 a 30, a 3,5x (li95_ap.png). Por script conferi que o ge'ez dos sete versículos do .md é idêntico ao da fonte. A fonte confere com o impresso nas letras e nos separadores; não achei diferença nova. As grafias ጽልዐ (95:2) e አርኡተ (95:7), de que a nota fala, estão assim no impresso. No português, cada ወ tem o seu "e" (nenhum versículo começa com ወ), os sufixos que antecipam o nome estão no texto (ወይርከብክሙ ፡ ለኃጥኣን; ይደልውዋ ፡ ለዐመፃ; ለጻድቃን ፡ ትሰድድዎሙ) e os acréscimos estão em colchetes. As variantes da nota conferem com o aparato nos lemas e nas siglas (95:1 a; 95:2 b, bc; 95:5 b; 95:6 a; 95:7 c, cd); nenhuma ficou de fora. Egziabher está conforme o GLOSSARIO.md. Não abri o apoio inglês nem os dicionários.
+
+## Propostas
+
+| nº | versículo | o que está no texto | proposta | fonte | grau |
+|---|---|---|---|---|---|
+| 1 | 95:2 | ወይርከብክሙ: "E vos achará", futuro | a forma é do subjuntivo (ይርከብ); o imperfeito seria ይረክብ. O português dá o futuro do indicativo. Ver se cabe "e vos ache, aos pecadores, o julgamento" (ou, na sequência de ከመ ፡ ትግበሩ, "e vos achasse"), ou dizer na nota que a forma é do subjuntivo | fonte de trabalho, 95:2; impresso, PDF 98, linha 18 do corpo (ወይርከብክሙ ፡ ለኃጥኣን) | a considerar |
+| 2 | 95:6 e 95:7 | አሌ ፡ ለክሙ ፡ ለሰማዕታተ ፡ ሐሰት ፡ ወለእለ: "Ai de vós, testemunhas de mentira, e dos que"; አሌ ፡ ለክሙ ፡ ለኃጥኣን: "Ai de vós, pecadores" | o ለ se repete depois de ለክሙ (ለሰማዕታተ, ወለእለ, ለኃጥኣን); o português guarda só o de ወለእለ ("e dos que") e trata os outros dois como vocativo, igual a 94:8, em que አብዕልት vem sem ለ. Em 95:2 a mesma construção ficou "vos achará, aos pecadores", e em 94:6, "Ai deles, dos que". Escrever "Ai de vós, das testemunhas de mentira, e dos que a pesam" e "Ai de vós, dos pecadores" | fonte de trabalho, 95:6 e 95:7; impresso, PDF 98, linhas 25 a 27 do corpo | a considerar |

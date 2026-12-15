@@ -1,0 +1,16 @@
+{
+ "data": "15/12/2026",
+ "arquivo": "cap91/leitor-independente.md",
+ "decisoes": [
+  {
+   "n": 1,
+   "decisao": "aceita",
+   "conferencia": "Aparato, PDF 147, linhas 19 e 20: a letra c é do primeiro ወእለ e a d vem depois; a variante ይትቀተሉ cai no segundo ይትኀጐሉ, antes de በመጥባሕት. A nota diz agora a ocorrência."
+  },
+  {
+   "n": 2,
+   "decisao": "aceita",
+   "conferencia": "Cabeçalho: 91:19 começa na linha 30 do corpo do PDF 95 e vai até a 33; corrigido para linha 33."
+  }
+ ]
+}

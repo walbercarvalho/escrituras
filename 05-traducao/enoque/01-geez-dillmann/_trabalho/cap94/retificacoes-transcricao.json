@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 94,
+  "versiculo": 3,
+  "forma_recebida": "ወኢትቅረብ",
+  "forma_trabalho": "ወኢትቅረቡ",
+  "contexto": "ሑሩ ፡ በፍኖት ፡ እኩይ ፡ ወግፍዕ ፡ ወኢበፍናዋተ ፡ ሞት ፡ ወኢትቅረቡ ፡ ኀቤሆሙ ፡ ከመ ፡ ኢትትሐጐሉ ።",
+  "fonte": "Dillmann 1851, PDF 97, linha 27 do corpo; p. 77 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf91.md, imagens c11a_z8.png (1ª e 2ª faixas)), com a mesma letra comparada noutra palavra: o ቡ tem o traço à direita; o ብ de ልብክሙ (L31) tem o traço à esquerda; certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: ቀርበ, aproximar-se, jussivo negativo de 2ª m. pl., como ወኢትቅረቡ em 91:4; a forma recebida é singular, contra o vós do versículo",
+   "registro: troca X150 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "94:3: HaCohen tem ወኢትቅረብ; a impressão (PDF 97, linha 27) traz ወኢትቅረቡ, ቡ (etapa 11, cap94/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige o número do verbo: não vos aproximeis, plural",
+  "data": "14/12/2026"
+ }
+]

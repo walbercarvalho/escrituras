@@ -1,0 +1,56 @@
+[
+ {
+  "capitulo": 93,
+  "versiculo": 1,
+  "forma_recebida": "እመ ፡ ጻሕፍት",
+  "forma_trabalho": "እመጻሕፍት",
+  "contexto": "ወእምድኅረዝ ፡ ኮነ ፡ ሄኖክ ፡ ወአኀዘ ፡ ይትናገር ፡ እመጻሕፍት ።",
+  "fonte": "Dillmann 1851, PDF 96, linha 15 do corpo; p. 76 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf91.md, imagens c11a_z5.png (3ª faixa), c11a_96_16.png), com a mesma letra comparada noutra palavra: igual a እመጻሕፍት em 93:3 (L21), que a fonte de trabalho já traz junto; certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: o separador partia እመጻሕፍት, dos livros, que 93:3 traz junto",
+   "registro: troca X147 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "93:1: HaCohen tem እመ ፡ ጻሕፍት; a impressão (PDF 96, linha 15) traz እመጻሕፍት, sem separador, como እመጻሕፍት em 93:3 (etapa 11, cap93/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "não muda o sentido; junta a palavra",
+  "data": "14/12/2026"
+ },
+ {
+  "capitulo": 93,
+  "versiculo": 4,
+  "forma_recebida": "ዐ ፡ ባይ",
+  "forma_trabalho": "ዐባይ",
+  "contexto": "ወትቀውም ፡ እምድኅሬየ ፡ በካልእት ፡ ሰንበት ፡ ዐባይ ፡ እኪት ፡ ወጕሕሉት ፡ በቈለት ፡ ወባቲ ፡ ትከውን ፡ ፍጻሜ",
+  "fonte": "Dillmann 1851, PDF 96, linha 23 do corpo; p. 76 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf91.md, imagens c11a_96_21.png), com a mesma letra comparada noutra palavra: os separadores vizinhos da linha (depois de ሰንበት e de እኪት) aparecem nítidos; entre ዐ e ባ não há nenhum; certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: ዐባይ, grande, feminino (de ዐቢይ); o separador partia a palavra",
+   "registro: troca X148 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "93:4: HaCohen tem ዐ ፡ ባይ; a impressão (PDF 96, linha 23) traz ዐባይ, sem separador (etapa 11, cap93/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "não muda o sentido; junta a palavra",
+  "data": "14/12/2026"
+ },
+ {
+  "capitulo": 93,
+  "versiculo": 12,
+  "forma_recebida": "ወይሔዮሙ",
+  "forma_trabalho": "ወይሔልዮሙ",
+  "contexto": "፡ ወእመ ፡ አኮ ፡ ዐሪገ ፡ ወይሬኢ ፡ ኵሎ ፡ አክናፊሆሙ ፡ ወይሔልዮሙ ፡ ወእመ ፡ አኮ ፡ ይገብር ፡ ከማሆሙ ።",
+  "fonte": "Dillmann 1851, PDF 97, linha 14 do corpo; p. 77 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf91.md, imagens c11a_z7.png (1ª faixa), c11a_97_11.png), com a mesma letra comparada noutra palavra: seis letras nítidas: ወ ይ ሔ ል ዮ ሙ; o ል é igual ao de ዘይክል (L11, L12, L13); certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: ሐለየ, pensar (glossário: ሕሊና, pensamento), com sufixo de 3ª m. pl.: e os pense; a forma recebida não é forma do verbo",
+   "registro: troca X149 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "93:12: HaCohen tem ወይሔዮሙ; a impressão (PDF 97, linha 14) traz ወይሔልዮሙ, com ል (etapa 11, cap93/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a palavra: e os pense",
+  "data": "14/12/2026"
+ }
+]

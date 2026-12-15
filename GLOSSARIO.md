@@ -2023,3 +2023,28 @@ Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas salvo
 | አዝማድ | ʾazmād | espécies | parentes, raça, espécie | 90:38 | p.638/PDF690, só pelo OCR |  |
 
 Variações registradas nos capítulos 88 a 90: መርዔት, pastagem em 89:37 (rebanho no glossário); መሐስዕ, cordeiro em 90:6 a 90:17, nascido de ovelhas (cabrito no glossário); ተሀውከ, perturbar-se em 90:42, com Henok por sujeito (ser sacudido no glossário); ሐጕል e ሐጕለ, destruição e fazer perecer, como em 84:5; ዝእብ, lobo, e ጽዕብ, hiena, pela F104; ዳቤላ, macho, pela F105.
+
+## 1 Enoque em ge'ez, capítulos 91 a 95: propostas, 15/12/2026
+
+Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas salvo indicação; Dillmann 1865 onde indicado. Formas em uso no rascunho; aprovação de Walber pendente. Nenhum nome próprio novo nestes capítulos.
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ሱታፌ | sutāfe | companhia | participação, comunhão; companheiro | 91:4 | p.517/PDF569; Dillmann, Lexicon col.367-368/PDF208 | O português companhia cobre o abstrato e a pessoa. |
+| ህላዌ | həllāwe | existência | existência, estado, condição | 91:5 | p.218/PDF270 |  |
+| ጽሩፍ, pl. ጽሩፋን | ṣəruf | blasfemos | blasfemo, maldizente | 91:11 | Dillmann, Lexicon col.1330/PDF689 | Da família de ጽርፈት, blasfêmia. |
+| ሳምኒት | sāmənit | oitava | oitava, feminino de sāmən | 91:12 | p.502/PDF554 | O Leslau só dá o masculino. |
+| ጽሉል, pl. ጽሉላን | ṣəllul | escurecidos | escurecido, cego | 93:8 | p.555/PDF607 |  |
+| ኅሪት | ḫərit | escolhida | escolhida, feminino de ኅሩይ | 94:4 | p.265/PDF317 |  |
+| መከራ | makarā | tentação | tentação, provação | 94:5 | p.341/PDF393 | Com ያሜክርዎሙ, tentarão, no mesmo versículo. |
+| ሳረረ | śārara | fundar | fundar, alicerçar | 94:6 | p.534/PDF586 | O texto grafa com ሳ; o Leslau, com ሣ. |
+| ገፍትዐ | gaftəʿa | derrubar | derrubar, revolver | 94:10 | p.184/PDF236 |  |
+| ድቀት | dəqat | queda | queda, ruína | 94:10 | p.604/PDF656 |  |
+| ጽእለት | ṣəʿlat | opróbrio | opróbrio, ignomínia | 94:11 | p.543/PDF595 | Leslau e Dillmann grafam ጽዕለት. |
+| ግዘት, pl. ግዘታት | gəzat | anátemas | anátema, excomunhão | 95:4 | p.212/PDF264 |  |
+| አውገዘ | ʾawgaza | lançar anátema | anatematizar | 95:4 | p.609/PDF661 |  |
+| ቢጽ | biṣ | próximo | companheiro, próximo | 95:5 | p.116/PDF168 |  |
+| ደለወ I | dalawa | pesar | pesar, pôr na balança | 95:6 | p.132/PDF184 | Distinto de ደለወ II, convir (94:1). |
+| አርዑት | ʾarʿut | jugo | jugo | 95:7 | p.36/PDF88 | O impresso grafa አርኡት. |
+
+Variações registradas nos capítulos 91 a 95: ተመጠወ, ser entregue em 91:12 e 95:7 (receber no glossário; Dillmann, tradi, reddi); ተዐገሠ, ter paciência em 93:3 (suportar no glossário, 68:2; Dillmann, cunctari); ኑኀ, comprimento em 93:13 e 93:14 (longura [?] no glossário); ኀይል, poder, também no plural ኃይላት, poderes, 91:16; ክንፍ, borda, 93:12; እሙር, certo, 94:2; አዝማድ, parentes em 91:2 (espécies em 90:38); ለትውልደ ፡ ትውልድ, geração de geração em 93:6, como 63:3 (gerações de geração em 10:12, 10:22 e 39:11).

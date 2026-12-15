@@ -1,0 +1,38 @@
+[
+ {
+  "capitulo": 91,
+  "versiculo": 3,
+  "forma_recebida": "አብክሙ",
+  "forma_trabalho": "አቡክሙ",
+  "contexto": "ዱ ፡ ጽድቀ ፡ ወይቤ ፡ ስምዑ ፡ ደቂቅየ ፡ ኵሎ ፡ ነገረ ፡ አቡክሙ ፡ ወአፅምኡ ፡ በርትዕ ፡ ቃለ ፡ አፉየ ፡ እስመ ፡ አሰምዕ ",
+  "fonte": "Dillmann 1851, PDF 94, linha 19 do corpo; p. 74 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf91.md, imagens c11a_z1.png (1ª faixa), c11a_94_16.png), com a mesma letra comparada noutra palavra: o ቡ tem o traço à direita, a meia altura; o ብ de ወአስተጋብእ (L14) e de ወአስተጋብኦሙ (L18) tem o traço à esquerda, no alto; certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: a forma de ʾab, pai, diante de sufixo é ʾabu-: አቡክሙ, vosso pai, como አቡከ em 85:3 (X124); a forma recebida não é a do nome com sufixo",
+   "registro: troca X145 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "91:3: HaCohen tem አብክሙ; a impressão (PDF 94, linha 19) traz አቡክሙ, ቡ (etapa 11, cap91/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "não muda o sentido: vosso pai",
+  "data": "14/12/2026"
+ },
+ {
+  "capitulo": 91,
+  "versiculo": 11,
+  "forma_recebida": "እምጽፉፋን",
+  "forma_trabalho": "እምጽሩፋን",
+  "contexto": "ሙ ፡ አሥራወ ፡ ዐመፃ ፡ ወኃጥኣን ፡ ይትኀጐሉ ፡ በሰይፍ ፡ እምጽሩፋን ፡ ይትገዘሙ ፡ በኵሉ ፡ መካን ፡ ወእለ ፡ ይሔልይዋ ፡ ለግፍ",
+  "fonte": "Dillmann 1851, PDF 95, linha 9 do corpo; p. 75 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf91.md, imagens c11a_z2.png (3ª faixa), c11a_95_06.png), com a mesma letra comparada noutra palavra: a 3ª letra é ሩ, sem o laço do ፈ, igual ao ሩ de ወሑሩ (L32); o ፋ que vem logo depois, na mesma palavra, e o ፉ de ወይትገደፉ (L6) têm o laço; certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: ጽሩፋን, blasfemos, da família de ጽርፈት, blasfêmia (glossário); a forma recebida não é palavra",
+   "registro: troca X146 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "91:11: HaCohen tem እምጽፉፋን; a impressão (PDF 95, linha 9) traz እምጽሩፋን, ሩ, sem o laço do ፈ (etapa 11, cap91/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a palavra: dentre os blasfemos",
+  "data": "14/12/2026"
+ }
+]

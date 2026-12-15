@@ -294,7 +294,75 @@ EXTRA = [(40, "ርኢኢኩ", "ርኢኩ", "X01",
          (90, "ይርይዎሙ", "ይርዐይዎሙ", "X143",
           "90:1: HaCohen não tem ዐ; a impressão (PDF 90, linha 22) traz ይርዐይዎሙ (etapa 10, cap90/retificacoes-transcricao.json)"),
          (90, "ለእኩ", "ለእልኩ", "X144",
-          "90:21: HaCohen não tem ል; a impressão (PDF 92, linha 13) traz ለእልኩ (etapa 10, cap90/retificacoes-transcricao.json)")]
+          "90:21: HaCohen não tem ል; a impressão (PDF 92, linha 13) traz ለእልኩ (etapa 10, cap90/retificacoes-transcricao.json)"),
+         (91, "አብክሙ", "አቡክሙ", "X145",
+          "91:3: HaCohen tem አብክሙ; a impressão (PDF 94, linha 19) traz አቡክሙ, ቡ (etapa 11, cap91/retificacoes-transcricao.json)"),
+         (91, "እምጽፉፋን", "እምጽሩፋን", "X146",
+          "91:11: HaCohen tem እምጽፉፋን; a impressão (PDF 95, linha 9) traz እምጽሩፋን, ሩ, sem o laço do ፈ (etapa 11, cap91/retificacoes-transcricao.json)"),
+         (93, "እመ ፡ ጻሕፍት", "እመጻሕፍት", "X147",
+          "93:1: HaCohen tem እመ ፡ ጻሕፍት; a impressão (PDF 96, linha 15) traz እመጻሕፍት, sem separador, como እመጻሕፍት em 93:3 (etapa 11, cap93/retificacoes-transcricao.json)"),
+         (93, "ዐ ፡ ባይ", "ዐባይ", "X148",
+          "93:4: HaCohen tem ዐ ፡ ባይ; a impressão (PDF 96, linha 23) traz ዐባይ, sem separador (etapa 11, cap93/retificacoes-transcricao.json)"),
+         (93, "ወይሔዮሙ", "ወይሔልዮሙ", "X149",
+          "93:12: HaCohen tem ወይሔዮሙ; a impressão (PDF 97, linha 14) traz ወይሔልዮሙ, com ል (etapa 11, cap93/retificacoes-transcricao.json)"),
+         (94, "ወኢትቅረብ", "ወኢትቅረቡ", "X150",
+          "94:3: HaCohen tem ወኢትቅረብ; a impressão (PDF 97, linha 27) traz ወኢትቅረቡ, ቡ (etapa 11, cap94/retificacoes-transcricao.json)"),
+         (95, "እምኃጥአን", "እምኃጥኣን", "X151",
+          "95:3: HaCohen tem እምኃጥአን; a impressão (PDF 98, linha 19) traz እምኃጥኣን, ኣ, igual ao de ለኃጥኣን em 95:2 (etapa 11, cap95/retificacoes-transcricao.json)"),
+         (96, "እም ፡ ቅድሜክሙ", "እምቅድሜክሙ", "X152",
+          "96:1: HaCohen tem እም ፡ ቅድሜክሙ; a impressão (PDF 98, linha 31) traz እምቅድሜክሙ, sem separador (etapa 11, cap96/retificacoes-transcricao.json)"),
+         (96, "ብዕክሙ", "ብዕልክሙ", "X153",
+          "96:4: HaCohen tem ብዕክሙ; a impressão (PDF 99, linhas 7 e 8) traz ብዕልክሙ, com ል (etapa 11, cap96/retificacoes-transcricao.json)"),
+         (97, "ትትወሀብ", "ትትወሀቡ", "X154",
+          "97:10: HaCohen tem ትትወሀብ; a impressão (PDF 102, linhas 7 e 8) traz ትትወሀቡ, ቡ (etapa 11, cap97/retificacoes-transcricao.json)"),
+         (98, "ወይእ ፡ ዜኒ", "ወይእዜኒ", "X155",
+          "98:10: HaCohen tem ወይእ ፡ ዜኒ; a impressão (PDF 102, linha 33) traz ወይእዜኒ, sem separador (etapa 11, cap98/retificacoes-transcricao.json)"),
+         (98, "ወትጸግብ", "ወትጸግቡ", "X156",
+          "98:11: HaCohen tem ወትጸግብ; a impressão (PDF 103, linha 6) traz ወትጸግቡ, ቡ (etapa 11, cap98/retificacoes-transcricao.json)"),
+         (98, "አእምፉ", "አእምሩ", "X157",
+          "98:12: HaCohen tem አእምፉ; a impressão (PDF 103, linha 9) traz አእምሩ, ሩ (etapa 11, cap98/retificacoes-transcricao.json)"),
+         (99, "ይድኅፅ", "ይድኅፁ", "X158",
+          "99:5: HaCohen tem ይድኅፅ; a impressão (PDF 103, linhas 30 e 31) traz ይድኅፁ, ፁ (etapa 11, cap99/retificacoes-transcricao.json)"),
+         (100, "ክብር", "ክቡር", "X159",
+          "100:2: HaCohen tem ክብር; a impressão (PDF 104, linha 31) traz ክቡር, ቡ (etapa 11, cap100/retificacoes-transcricao.json)"),
+         (101, "ወይትመነደብ", "ወይትመነደቡ", "X160",
+          "101:4: HaCohen tem ወይትመነደብ; a impressão (PDF 106, linha 6) traz ወይትመነደቡ, ቡ (etapa 11, cap101/retificacoes-transcricao.json)"),
+         (102, "በእማንቱ", "ወበእማንቱ", "X161",
+          "102:1: HaCohen e o corpo do impresso (PDF 106, linha 19) trazem በእማንቱ; a errata de Dillmann (Menda typographica, PDF 155: «84. 102, 1. a. ወበእማንቱ pro በእማንቱ») manda ler ወበእማንቱ (etapa 11, cap102/retificacoes-transcricao.json)"),
+         (103, "ወተሐጐልነ ፡ ወአልቦ", "ወተሐጕልነ ፡ ወአልቦ", "X162",
+          "103:10: HaCohen tem ወተሐጐልነ; a impressão (PDF 108, linha 4) traz ወተሐጕልነ, ጕ, com o traço do ጕ e sem o anel do ጐ, na primeira das duas ocorrências do versículo (etapa 11, cap103/retificacoes-transcricao.json)"),
+         (103, "ወኢመሐፉነ", "ወኢመሐሩነ", "X163",
+          "103:12: HaCohen tem ወኢመሐፉነ; a impressão (PDF 108, linha 12) traz ወኢመሐሩነ, ሩ (etapa 11, cap103/retificacoes-transcricao.json)"),
+         (103, "አንሦኡ", "አንሥኡ", "X164",
+          "103:15: HaCohen tem አንሦኡ; a impressão (PDF 108, linha 19) traz አንሥኡ, ሥ, sem anel (etapa 11, cap103/retificacoes-transcricao.json)"),
+         (104, "ለኃጥአን", "ለኃጥኣን", "X165",
+          "104:6: HaCohen tem ለኃጥአን; a impressão (PDF 109, linha 2) traz ለኃጥኣን, ኣ (etapa 11, cap104/retificacoes-transcricao.json)"),
+         (104, "ኃጥአን ፡ ኢትኅሥሡ", "ኃጥኣን ፡ ኢትኅሥሡ", "X166",
+          "104:7: HaCohen tem ኃጥአን; a impressão (PDF 109, linha 5) traz ኃጥኣን, ኣ (etapa 11, cap104/retificacoes-transcricao.json)"),
+         (104, "ወኢያሐፅፅ", "ወኢያሐፅፁ", "X167",
+          "104:11: HaCohen tem ወኢያሐፅፅ; a impressão (PDF 109, linha 18) traz ወኢያሐፅፁ, ፁ (etapa 11, cap104/retificacoes-transcricao.json)"),
+         (106, "አብነ", "አቡነ", "X168",
+          "106:7: HaCohen tem አብነ; a impressão (PDF 110, linha 15) traz አቡነ, ቡ (etapa 11, cap106/retificacoes-transcricao.json)"),
+         (106, "ዕፅብ", "ዕፁብ", "X169",
+          "106:9: HaCohen tem ዕፅብ; a impressão (PDF 110, linha 22) traz ዕፁብ, ፁ (etapa 11, cap106/retificacoes-transcricao.json)"),
+         (106, "ወአውሰብ", "ወአውሰቡ", "X170",
+          "106:14: HaCohen tem ወአውሰብ; a impressão (PDF 111, linha 4) traz ወአውሰቡ, ቡ (etapa 11, cap106/retificacoes-transcricao.json)"),
+         (108, "ወየዐቅብ", "ወየዐቅቡ", "X171",
+          "108:1: HaCohen tem ወየዐቅብ; a impressão (PDF 111, linha 33) traz ወየዐቅቡ, ቡ (etapa 11, cap108/retificacoes-transcricao.json)"),
+         (108, "እስክ", "እስከ", "X172",
+          "108:3: HaCohen tem እስክ; a impressão (PDF 112, linha 3) traz እስከ, ከ, no começo da linha seguinte (etapa 11, cap108/retificacoes-transcricao.json)"),
+         (108, "ስብሓን", "ስቡሓን", "X173",
+          "108:4: HaCohen tem ስብሓን; a impressão (PDF 112, linha 11) traz ስቡሓን, ቡ (etapa 11, cap108/retificacoes-transcricao.json)"),
+         (108, "ዝስብሕ", "ዝስቡሕ", "X174",
+          "108:5: HaCohen tem ዝስብሕ; a impressão (PDF 112, linha 13) traz ዝስቡሕ, ቡ (etapa 11, cap108/retificacoes-transcricao.json)"),
+         (108, "ይትወዶዩ", "ይትወደዩ", "X175",
+          "108:6: HaCohen tem ይትወዶዩ; a impressão (PDF 112, linha 15) traz ይትወደዩ, ደ, no começo da linha seguinte (etapa 11, cap108/retificacoes-transcricao.json)"),
+         (108, "ወተረክብ", "ወተረክቡ", "X176",
+          "108:9: HaCohen tem ወተረክብ; a impressão (PDF 112, linha 27) traz ወተረክቡ, ቡ (etapa 11, cap108/retificacoes-transcricao.json)"),
+         (108, "ተረክብ ፡ ያፈቅርዎ", "ተረክቡ ፡ ያፈቅርዎ", "X177",
+          "108:10: HaCohen tem ተረክብ; a impressão (PDF 112, linha 30) traz ተረክቡ, ቡ (etapa 11, cap108/retificacoes-transcricao.json)"),
+         (108, "፲፩", "፩፩", "X178",
+          "108:12: HaCohen tem ፲፩; a impressão (PDF 113, linha 4) traz ፩፩, dois ፩ sob um traço só (etapa 11, cap108/retificacoes-transcricao.json)")]
 
 def trocas(cap, t):
     """Lista de (ini, fim, forma_trabalho, id) no texto t de HaCohen do capítulo, em ordem."""
@@ -309,7 +377,10 @@ def trocas(cap, t):
             assert t.count(rec) == 1, (i, t.count(rec))
             a = t.index(rec)
             out.append((a, a + len(rec), trab, i))
-    return sorted(out)
+    out = sorted(out)
+    for x, y in zip(out, out[1:]):
+        assert x[1] <= y[0], ("trocas sobrepostas", x[3], y[3])
+    return out
 
 def aplicar(t, ts, a=0, b=None):
     """Aplica ao trecho t[a:b] as trocas com a <= ini < b (inserção no início do trecho entra nele)."""
