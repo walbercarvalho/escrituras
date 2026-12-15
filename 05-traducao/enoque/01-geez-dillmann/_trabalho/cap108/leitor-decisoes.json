@@ -1,0 +1,36 @@
+{
+ "data": "15/12/2026",
+ "arquivo": "cap108/leitor-independente.md",
+ "decisoes": [
+  {
+   "n": 1,
+   "decisao": "aceita",
+   "conferencia": "108:6, ዘነገረ: ነገረ é contar pela F80, como ነገርኩ em 108:10: o que contou."
+  },
+  {
+   "n": 2,
+   "decisao": "aceita",
+   "conferencia": "108:10, እምኀቤሆሙ: de junto deles, como እምኀበ em 108:7 e እምኀቤሁ em 106:7."
+  },
+  {
+   "n": 3,
+   "decisao": "aceita",
+   "conferencia": "108:12, ለእለ ፡ ያፈቅርዎ é retomado pelo sufixo de ወአወጽኦሙ (F94), como em 108:14: aos que o amam."
+  },
+  {
+   "n": 4,
+   "decisao": "recusada",
+   "conferencia": "108:11, ወእዌልጥ ፡ ለእለ: o verbo não tem sufixo que antecipe o objeto, e o ለ só marca o objeto; mudarei os que fica, e a nota explica."
+  },
+  {
+   "n": 5,
+   "decisao": "aceita",
+   "conferencia": "108:2 termina com ፤ no impresso (PDF 112): ponto e vírgula, como em 108:7 e 108:8."
+  },
+  {
+   "n": 6,
+   "decisao": "aceita",
+   "conferencia": "nota de 108:14: redação corrigida, o sujeito são os justos."
+  }
+ ]
+}

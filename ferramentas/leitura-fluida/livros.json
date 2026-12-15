@@ -96,7 +96,7 @@
     "unidade_plural": "capítulos",
     "pasta": "05-traducao/enoque/01-geez-dillmann",
     "dados": [
-      "_trabalho/cap??/dados.json"
+      "_trabalho/cap*/dados.json"
     ],
     "saida": "enoque-leitura-fluida.html",
     "estudo": "enoque-leitura.html",

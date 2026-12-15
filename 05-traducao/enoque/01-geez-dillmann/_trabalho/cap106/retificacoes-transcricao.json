@@ -1,0 +1,56 @@
+[
+ {
+  "capitulo": 106,
+  "versiculo": 7,
+  "forma_recebida": "አብነ",
+  "forma_trabalho": "አቡነ",
+  "contexto": "፡ ወእስእል ፡ እምኀቤከ ፡ ከመ ፡ ትሑር ፡ ኀበ ፡ ሄኖክ ፡ አቡነ ፡ ወትስማዕ ፡ እምኀቤሁ ፡ አማነ ፡ እስመ ፡ ውእቱ ፡ ምስለ",
+  "fonte": "Dillmann 1851, PDF 110, linha 15 do corpo; p. 88 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf105.md, imagens img/c11d_z1.png), com a mesma letra comparada noutra palavra: ቡ com traço à direita, como em አቡየ (L15); ብ tem o traço à esquerda, como em ሰብእ (L10); certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: አብ, pai, diante de sufixo é አቡ-: አቡነ, nosso pai, como አቡክሙ em 91:3 (X145); a forma recebida não é a do nome com sufixo",
+   "registro: troca X168 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "106:7: HaCohen tem አብነ; a impressão (PDF 110, linha 15) traz አቡነ, ቡ (etapa 11, cap106/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "não muda o sentido: nosso pai",
+  "data": "15/12/2026"
+ },
+ {
+  "capitulo": 106,
+  "versiculo": 9,
+  "forma_recebida": "ዕፅብ",
+  "forma_trabalho": "ዕፁብ",
+  "contexto": " ነገር ፡ ዐቢይ ፡ መጻእኩ ፡ ኀቤከ ፡ ወበእንተ ፡ ራእይ ፡ ዕፁብ ፡ በዘቀረብኩ ።",
+  "fonte": "Dillmann 1851, PDF 110, linha 22 do corpo; p. 88 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf105.md, imagens img/c11d_z2.png, c11d_z5.png, c11d_z9.png), com a mesma letra comparada noutra palavra: a 2ª letra tem topo liso e traço à direita, diferente do ፀ simples de ለፀሐይ (L28) e de ወፀጕረ (L26); o ፅ de ወፅሩፋን (PDF 112, L17) tem botão no topo, que aqui falta. Não achei ፅ na mesma página para comparar; certeza do leitor: provável; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: ዕፁብ, difícil, como ዕፁብ em 88:1 (glossário); a forma recebida não é palavra",
+   "registro: troca X169 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "106:9: HaCohen tem ዕፅብ; a impressão (PDF 110, linha 22) traz ዕፁብ, ፁ (etapa 11, cap106/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a palavra: difícil",
+  "data": "15/12/2026"
+ },
+ {
+  "capitulo": 106,
+  "versiculo": 14,
+  "forma_recebida": "ወአውሰብ",
+  "forma_trabalho": "ወአውሰቡ",
+  "contexto": " ፡ አንስት ፡ ተደመሩ ፡ ወምስሌሆን ፡ ይገብሩ ፡ ኀጢአተ ፡ ወአውሰቡ ፡ እምኔሆን ፡ ወእምኔሆን ፡ ወለዱ ፡ ደቂቀ ።",
+  "fonte": "Dillmann 1851, PDF 111, linha 4 do corpo; p. 89 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf105.md, imagens img/c11d_z3.png), com a mesma letra comparada noutra palavra: ቡ igual ao de አቡየ (L3); ብ de ይገብሩ (L4 e L5) tem o traço do outro lado; certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: አውሰበ, desposar, perfeito de 3ª m. pl., em série com ተደመሩ e ወለዱ; a forma recebida é singular, contra o eles do versículo",
+   "registro: troca X170 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "106:14: HaCohen tem ወአውሰብ; a impressão (PDF 111, linha 4) traz ወአውሰቡ, ቡ (etapa 11, cap106/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige o número do verbo: e desposaram",
+  "data": "15/12/2026"
+ }
+]

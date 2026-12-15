@@ -16,7 +16,7 @@ def pt(t):
     return esc(t).replace("[?]", '<span class="doubt">[?]</span>')
 
 
-caps = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(WORK.glob("cap??/dados.json"))]
+caps = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(WORK.glob("cap*/dados.json"), key=lambda p: int(p.parent.name[3:]))]
 assert caps and caps[0]["capitulo"] == 1
 geez = {}
 for c in caps:

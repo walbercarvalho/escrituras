@@ -2119,3 +2119,35 @@ Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas salvo
 | ኀሰረ | ḫasra | ser desonrado | ser desonrado | 104:2 | p.265/PDF317 | Da família de ኀሣር, desonra. |
 
 Variações registradas nos capítulos 100 a 104: ነዋኅ, longo em 100:5, com sono (alto no glossário); ፍጥረት, invenção em 104:10, objeto interno de ፈጠረ, inventar (criação no glossário); ስራሕ, aflição em 103:9 e 104:2, como em 63:8; ጻሕብ e ስራሕ ficam ambos aflição, coincidência que vem de 50:2 e 63:8; መልአክ, anjo em 103:14 com [?], pela acepção chefe do Lexicon (col.48/PDF48); ተንሥአ e outros sem mudança. ወይእዜኒ continua E agora, locução fixa; o também que entrou em 97:9, 98:1, 98:10, 100:10, 100:12, 103:1, 103:4, 103:6, 104:2, 104:6, 104:8 e 104:10 saiu. ነፍጸ fica fugir em 102:1 e 103:13, como em 86:6; ጐየ também é fugir (97:3, 103:13). ኵለንታ, todo ele em 101:6, como em 72:4.
+
+## 1 Enoque em ge'ez, capítulos 105 a 108: propostas, 15/12/2026
+
+Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas salvo indicação; Dillmann 1865 onde indicado, em imagem salvo indicação. Formas em uso no rascunho; aprovação de Walber pendente. Nenhum nome próprio novo nestes capítulos.
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ዕሤት, pl. ዕሤያት | ʿəśśet | recompensas | recompensa, prêmio | 105:1 | Dillmann, Lexicon col.974/PDF511 |  |
+| ተደመረ (com ምስለ) | tadammara | unir-se | unir-se, associar-se | 105:2 | Dillmann, Lexicon col.1087/PDF568 | Misturar-se em 7:1 e 106:14 (com mulheres). |
+| ድምድማ | damdamā | cabeleira | cabeleira | 106:2 | Dillmann, Lexicon col.1091/PDF570; Leslau p.133/PDF185 |  |
+| መወልዲት | mawaldit | parteira | parteira | 106:3 | p.613/PDF665 | Também 106:11. |
+| ውሉጥ | wəluṭ | mudado | mudado, diverso | 106:5 | Dillmann, Lexicon col.890/PDF469 | Particípio de ወለጠ, mudar (108:11). |
+| እግር, pl. እገር (com ፀሐይ) | ʾəgr | raios (do sol) | raio de sol | 106:5 | p.11/PDF63 (ʾəgra ḍaḥāy); Dillmann, Lexicon col.804/PDF426 | Como em 75:4; pé em outros lugares. Também 106:10. |
+| ኅብር (por ሕብር) | ḥəbr | cor | cor, tez | 106:10 | p.224/PDF276 | Com ኅ o Leslau dá multidão (p.256/PDF308); fica a grafia do impresso. |
+| አኅለፈ | ʾaḫlafa | negligenciar | negligenciar | 106:13 | Dillmann, Lexicon col.581-582/PDF315 |  |
+| ያርብሕ | yārbəḥ | gigantes | gigantes | 106:17 | Dillmann, Lexicon col.286/PDF167 (gigas, gigantes, cita o lugar) | Em Jubileus 7:22 o glossário tem o nome Yarbeh, com dúvida. |
+| ተረፍ | taraf | resto | resto, remanescente | 106:18 | p.579/PDF631 |  |
+| ትውልድ ፡ እምትውልድ | təwlədd ʾəm-təwlədd | geração após geração | geração após geração | 107:1 | Dillmann, Lexicon col.194/PDF121 |  |
+| ተገሐሠ | tagaḥaśa | retirar-se | retirar-se | 107:1 | Leslau gaḫaśa p.188/PDF240 e Dillmann col.1144-1145/PDF596-597, só pela camada de texto | Grafado ትትገሐስ, com ስ, no impresso; como ወተግኅሠት em 89:8. |
+| አስተፈሥሐ | ʾastafaśśəḥa | consolar | consolar | 107:3 | Dillmann, Lexicon col.1349/PDF699 (consolari, cita o lugar) |  |
+| መአብሳን | maʾabbəsān | transgressores | transgressores | 108:2 | p.5/PDF57 (ʾabbasa) | Particípio de አበሰ, transgredir; a forma não foi achada como lema. |
+| ጸንሐ | ṣanḥa | esperar | esperar, aguardar | 108:2 | p.560/PDF612 | Também 108:3. |
+| ደመሰሰ, pass. ተደምሰሰ | damasa | ser apagado | apagar, abolir | 108:3 | p.135/PDF187 |  |
+| ተከበበ | takababa | girar | girar em roda | 108:4 | Dillmann, Lexicon col.848/PDF448 (rotari, cita o lugar) | O Leslau não tem verbete que sirva. |
+| ለፌ ፡ ወለፌ | lafe walafe | para cá e para lá | para um lado e para outro | 108:4 | p.154/PDF206 |  |
+| ብካይ | bəkāy | choro | choro, lamentação | 108:5 | p.94/PDF146 |  |
+| አመከረ | ʾamakkara | provar | provar, pôr à prova | 108:9 | p.341/PDF393 |  |
+| ትዕይርት | taʿayyart | opróbrio | opróbrio, injúria | 108:10 | p.80/PDF132 |  |
+| ወለጠ | wallaṭa | mudar | mudar, transformar | 108:11 | p.614/PDF666 |  |
+| ተወኀወኀ | tawaḫwaḫa | reluzir | reluzir | 108:13 | Dillmann, Lexicon col.883/PDF466 (nitere, cita 108:13 e 108:14) | Resplandecer é ተለሐየ; brilhar é በርሀ. |
+
+Variações registradas nos capítulos 105 a 108: ጽድቅ, verdade em 106:12 e 106:18 (Dillmann, Lexicon col.1313, veritas, cita 106:12), justiça nos outros lugares; ስቡሕ, luminoso em 108:4 e 108:5 (Dillmann, Lexicon col.357, lucidus, splendidus, cita os dois lugares), glorioso em 106:5; ተንሥአ, ser levantado em 106:3 e 106:11 (Dillmann, Lexicon col.637, tolli, suscipi, cita os dois lugares), levantar-se nos outros lugares; ምንባር, habitação em 106:7 (posição em 33:3, assento em 63:6); ተደመረ, unir-se em 105:2 e misturar-se em 106:14; ዓለም, mundo em 108:8, como em 5:25; ወድአ com outro perfeito, já, em 106:13 (Dillmann, Lexicon col.932); ኀለፈ com a lei por objeto, ultrapassar, em 106:14, como em 18:15; ፃዕር, sofrimento, grafado ጻዕር em 108:8; አውያት, lamentos, em 108:5, como em 83:6; ሕማም, dor em 108:5, como em 55:3; ፈተወ, cobiçar, em 108:9; ዘለዓለም, eterno em 108:10, com [?].

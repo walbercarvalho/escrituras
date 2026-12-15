@@ -1,0 +1,146 @@
+[
+ {
+  "capitulo": 108,
+  "versiculo": 1,
+  "forma_recebida": "ወየዐቅብ",
+  "forma_trabalho": "ወየዐቅቡ",
+  "contexto": " ፡ ለወልዱ ፡ ማቱሳላ ፡ ወለእለ ፡ ይመጽኡ ፡ እምድኅሬሁ ፡ ወየዐቅቡ ፡ ሥርዐተ ፡ በደኃሪ ፡ መዋዕል ።",
+  "fonte": "Dillmann 1851, PDF 111, linha 33 do corpo; p. 89 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf105.md, imagens img/c11d_z3.png), com a mesma letra comparada noutra palavra: ቡ igual ao de አቡየ (L3) e ao de ወአውሰቡ (L5); certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: ዐቀበ, guardar (Leslau ʿaqaba p.66/PDF118), imperfeito de 3ª m. pl., em série com ይመጽኡ; a forma recebida é singular",
+   "registro: troca X171 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "108:1: HaCohen tem ወየዐቅብ; a impressão (PDF 111, linha 33) traz ወየዐቅቡ, ቡ (etapa 11, cap108/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige o número do verbo: e guardarão",
+  "data": "15/12/2026"
+ },
+ {
+  "capitulo": 108,
+  "versiculo": 3,
+  "forma_recebida": "እስክ",
+  "forma_trabalho": "እስከ",
+  "contexto": "አንትሙሰ ፡ ጽንሑ ፡ እስከ ፡ ተሐልፍ ፡ ኀጢአት ፡ እስመ ፡ ሀሎ ፡ ስሞሙ ፡ ይደመሰስ ",
+  "fonte": "Dillmann 1851, PDF 112, linha 3 do corpo; p. 90 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf105.md, imagens img/c11d_z4.png, c11d_z5.png), com a mesma letra comparada noutra palavra: ከ igual ao de እስከ (L3) e ao de ከመ; o ክ de መላእክት (L13) e de ኢክህልኩ (L10) tem a barra no alto à direita, que aqui falta; certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: እስከ, até, a forma da preposição em 108:2 e em todo o livro; a forma recebida não é palavra",
+   "registro: troca X172 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "108:3: HaCohen tem እስክ; a impressão (PDF 112, linha 3) traz እስከ, ከ, no começo da linha seguinte (etapa 11, cap108/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "não muda o sentido: até",
+  "data": "15/12/2026"
+ },
+ {
+  "capitulo": 108,
+  "versiculo": 4,
+  "forma_recebida": "ስብሓን",
+  "forma_trabalho": "ስቡሓን",
+  "contexto": "እንዘ ፡ ይነድድ ፡ ስቡሕ ፡ ወይትከበቡ ፡ ከመ ፡ አድባር ፡ ስቡሓን ፡ ወይትሀወኩ ፡ ለፌ ፡ ወለፌ ።",
+  "fonte": "Dillmann 1851, PDF 112, linha 11 do corpo; p. 90 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf105.md, imagens img/c11d_z6.png), com a mesma letra comparada noutra palavra: ቡ igual ao de ስቡሕ (L11) e ao de ወይትከበቡ (L11); certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: ስቡሕ, glorioso, luminoso (Dillmann, Lexicon col.357, cita 108:4 e 108:5), plural ስቡሓን com አድባር; a forma recebida não é palavra",
+   "registro: troca X173 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "108:4: HaCohen tem ስብሓን; a impressão (PDF 112, linha 11) traz ስቡሓን, ቡ (etapa 11, cap108/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a palavra: luminosos",
+  "data": "15/12/2026"
+ },
+ {
+  "capitulo": 108,
+  "versiculo": 5,
+  "forma_recebida": "ዝስብሕ",
+  "forma_trabalho": "ዝስቡሕ",
+  "contexto": "፡ ቅዱሳን ፡ እለ ፡ ምስሌየ ፡ ወእቤሎ ፡ ምንት ፡ ውእቱ ፡ ዝስቡሕ ፡ እስመ ፡ ኢኮነ ፡ ሰማየ ፡ አላ ፡ ላህበ ፡ እሳት ፡ ባሕ",
+  "fonte": "Dillmann 1851, PDF 112, linha 13 do corpo; p. 90 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf105.md, imagens img/c11d_z6.png), com a mesma letra comparada noutra palavra: ቡ igual ao de ስቡሕ (L11); certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: ስቡሕ com ዝ, este luminoso (Dillmann, Lexicon col.357, cita 108:5); a forma recebida não é palavra",
+   "registro: troca X174 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "108:5: HaCohen tem ዝስብሕ; a impressão (PDF 112, linha 13) traz ዝስቡሕ, ቡ (etapa 11, cap108/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a palavra: este luminoso",
+  "data": "15/12/2026"
+ },
+ {
+  "capitulo": 108,
+  "versiculo": 6,
+  "forma_recebida": "ይትወዶዩ",
+  "forma_trabalho": "ይትወደዩ",
+  "contexto": "ወይቤለኒ ፡ ዝንቱ ፡ መካን ፡ ዘትሬኢ ፡ በህየ ፡ ይትወደዩ ፡ መናፍስተ ፡ ኃጥኣን ፡ ወፅሩፋን ፡ ወእለ ፡ ይገብሩ ፡ እ",
+  "fonte": "Dillmann 1851, PDF 112, linha 15 do corpo; p. 90 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf105.md, imagens img/c11d_z6.png, c11d_z9.png), com a mesma letra comparada noutra palavra: ደ simples, igual ao de ደመና (L9); o mesmo verbo aparece como ይትወደዩ em 108:14 (PDF 113, L9). Não achei ዶ na página para contraste; certeza do leitor: provável; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: ተወደየ, ser lançado (Leslau tawadya p.605/PDF657), imperfeito de 3ª m. pl., como ይትወደዩ em 108:14; a forma recebida não é forma do verbo",
+   "registro: troca X175 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "108:6: HaCohen tem ይትወዶዩ; a impressão (PDF 112, linha 15) traz ይትወደዩ, ደ, no começo da linha seguinte (etapa 11, cap108/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a forma do verbo: são lançados",
+  "data": "15/12/2026"
+ },
+ {
+  "capitulo": 108,
+  "versiculo": 9,
+  "forma_recebida": "ወተረክብ",
+  "forma_trabalho": "ወተረክቡ",
+  "contexto": "ፈት ፡ ወዘንተ ፡ ዐቀቡ ፡ ወብዙኃ ፡ አመከሮሙ ፡ እግዚእ ፡ ወተረክቡ ፡ መንፈሳቲሆሙ ፡ በንጽሕ ፡ ከመ ፡ ይባርክዎ ፡ ለስሙ ።",
+  "fonte": "Dillmann 1851, PDF 112, linha 27 do corpo; p. 90 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf105.md, imagens img/c11d_z7.png), com a mesma letra comparada noutra palavra: ቡ igual ao de ዐቀቡ (mesma L28); ብ de ወብዙኃ (L28) tem o traço à esquerda; certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: ተረክበ, ser achado (Leslau tarakba p.469/PDF521), perfeito de 3ª m. pl., com መንፈሳቲሆሙ por sujeito; a forma recebida é singular",
+   "registro: troca X176 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "108:9: HaCohen tem ወተረክብ; a impressão (PDF 112, linha 27) traz ወተረክቡ, ቡ (etapa 11, cap108/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige o número do verbo: foram achados",
+  "data": "15/12/2026"
+ },
+ {
+  "capitulo": 108,
+  "versiculo": 10,
+  "forma_recebida": "ተረክብ ፡ ያፈቅርዎ",
+  "forma_trabalho": "ተረክቡ ፡ ያፈቅርዎ",
+  "contexto": " በመጻሕፍት ፡ ወዐሰዮሙ ፡ ለአርእስቲሆሙ ፡ እስመ ፡ እሉ ፡ ተረክቡ ፡ ያፈቅርዎ ፡ ለሰማይ ፡ እምእስትንፋሶሙ ፡ ዘለዓለም ፡ ወእንዘ ፡ ይትከ",
+  "fonte": "Dillmann 1851, PDF 112, linha 30 do corpo; p. 90 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf105.md, imagens img/c11d_z7.png), com a mesma letra comparada noutra palavra: ቡ igual ao de ወተረክቡ (L28); certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: ተረክበ, ser achado, perfeito de 3ª m. pl., com እሉ, estes, por sujeito e ያፈቅርዎ no plural; a forma recebida é singular",
+   "registro: troca X177 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "108:10: HaCohen tem ተረክብ; a impressão (PDF 112, linha 30) traz ተረክቡ, ቡ (etapa 11, cap108/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige o número do verbo: foram achados",
+  "data": "15/12/2026"
+ },
+ {
+  "capitulo": 108,
+  "versiculo": 12,
+  "forma_recebida": "፲፩",
+  "forma_trabalho": "፩፩",
+  "contexto": "ሃን ፡ ለእለ ፡ ያፈቅርዎ ፡ ለስምየ ፡ ቅዱስ ፡ ወአነብር ፡ ፩፩ውስተ ፡ መንበረ ፡ ክብር ፡ ክብረ ፡ ዚአሁ ።",
+  "fonte": "Dillmann 1851, PDF 113, linha 4 do corpo; p. 91 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf105.md, imagens img/c11d_z8.png), com a mesma letra comparada noutra palavra: dois sinais iguais sob um traço só, cada um igual ao ፩ de ለ ፩ እመላእክት (PDF 112, L12) e de በ ፩ ዓመት (PDF 111, L8); o ፲ dos números de versículo na margem da mesma página (፲፪, ፲፫) tem outra forma; certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: ፩፩, cada um, numeral repetido com sentido distributivo; a forma recebida ፲፩, onze, não tem sentido no versículo",
+   "registro: troca X178 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "108:12: HaCohen tem ፲፩; a impressão (PDF 113, linha 4) traz ፩፩, dois ፩ sob um traço só (etapa 11, cap108/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige o numeral: cada um, e não onze",
+  "data": "15/12/2026"
+ }
+]

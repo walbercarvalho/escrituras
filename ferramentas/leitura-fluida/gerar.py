@@ -174,7 +174,9 @@ def secao(sid, titulo, pequeno, grande, corpo):
 
 def livro_versiculos(f, nomes, cont):
     secoes = []
-    for p in sorted((f["_pasta"]).glob(f["dados"][0])):
+    # ordem numérica: cap100 vem depois de cap99, e não depois de cap10
+    num = lambda p: [int(t) if t.isdigit() else t for t in re.split(r"(\d+)", p.as_posix())]
+    for p in sorted((f["_pasta"]).glob(f["dados"][0]), key=num):
         b = json.loads(p.read_text(encoding="utf-8"))
         cap = b["capitulo"]
         vistos, versos = set(), []
