@@ -1,0 +1,56 @@
+[
+ {
+  "capitulo": 98,
+  "versiculo": 10,
+  "forma_recebida": "ወይእ ፡ ዜኒ",
+  "forma_trabalho": "ወይእዜኒ",
+  "contexto": "ወይእዜኒ ፡ አእምሩ ፡ ከመ ፡ ድልዋን ፡ አንትሙ ፡ ለዕለተ ፡ ሐጕል ",
+  "fonte": "Dillmann 1851, PDF 102, linha 33 do corpo; p. 80 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf96.md, imagens img/c11b_z6.png (faixas 4 e 5), img/c11b_102_31.png), com a mesma letra comparada noutra palavra: sem ponto entre እ e ዜ; mesma palavra inteira em ወይእዜኒ na L10 (98:1) e em ወይ / እዜኒ nas L3 e L4 (97:9); certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: o separador partia ወይእዜኒ, e agora também, que 97:9 e 98:1 trazem junto",
+   "registro: troca X155 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "98:10: HaCohen tem ወይእ ፡ ዜኒ; a impressão (PDF 102, linha 33) traz ወይእዜኒ, sem separador (etapa 11, cap98/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "não muda o sentido; junta a palavra",
+  "data": "14/12/2026"
+ },
+ {
+  "capitulo": 98,
+  "versiculo": 11,
+  "forma_recebida": "ወትጸግብ",
+  "forma_trabalho": "ወትጸግቡ",
+  "contexto": " ፡ እምአይቴ ፡ አንትሙ ፡ ትበልዑ ፡ በሠናይ ፡ ወትሰትዩ ፡ ወትጸግቡ ፡ እስመ ፡ እምኵሉ ፡ ሠናይ ፡ ዘአፈድፈደ ፡ እግዚእነ ፡ ል",
+  "fonte": "Dillmann 1851, PDF 103, linha 6 do corpo; p. 81 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf96.md, imagens img/c11b_z4.png (faixas 1 e 2), img/c11b_103_06.png), com a mesma letra comparada noutra palavra: o ቡ tem o traço lateral à direita; difere do ብ de ወአልብ na L8 e de ልብ na L5; certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: ጸግበ, fartar-se, imperfeito de 2ª m. pl., em série com ትበልዑ e ትሰትዩ; a forma recebida é singular",
+   "registro: troca X156 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "98:11: HaCohen tem ወትጸግብ; a impressão (PDF 103, linha 6) traz ወትጸግቡ, ቡ (etapa 11, cap98/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige o número do verbo: vos fartais",
+  "data": "14/12/2026"
+ },
+ {
+  "capitulo": 98,
+  "versiculo": 12,
+  "forma_recebida": "አእምፉ",
+  "forma_trabalho": "አእምሩ",
+  "contexto": "ብረ ፡ ዐመፃ ፡ ለምንት ፡ ለክሙ ፡ ትሴፈውዋ ፡ ለሠናይት ፡ አእምሩ ፡ ከመ ፡ ሀለወክሙ ፡ ትትወሀቡ ፡ በእዴሆሙ ፡ ለጻድቃን ፡ ",
+  "fonte": "Dillmann 1851, PDF 103, linha 9 do corpo; p. 81 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf96.md, imagens img/c11b_z4.png (faixa 3), img/c11b_z6.png (faixa 5 traz a mesma palavra em 98:10, PDF 102 L34)), com a mesma letra comparada noutra palavra: a letra final é ሩ, igual ao ሩ de ትገብሩ na L6; difere do ፉ de ትጽሕፉ na L16; certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: አእመረ, saber, imperativo de 2ª m. pl., como አእምሩ em 98:10; a forma recebida não é palavra",
+   "registro: troca X157 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "98:12: HaCohen tem አእምፉ; a impressão (PDF 103, linha 9) traz አእምሩ, ሩ (etapa 11, cap98/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a palavra: sabei",
+  "data": "14/12/2026"
+ }
+]

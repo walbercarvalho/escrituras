@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 99,
+  "versiculo": 5,
+  "forma_recebida": "ይድኅፅ",
+  "forma_trabalho": "ይድኅፁ",
+  "contexto": "መስጡ ፡ ደቂቆሙ ፡ ወይገድፍዎሙ ፡ ለደቂቆሙ ፡ ወእምኔሆሙ ፡ ይድኅፁ ፡ ውሉዶሙ ፡ ወእንዘ ፡ ይጠብዉ ፡ ይገድፍዎሙ ፡ ወኢይገብኡ ",
+  "fonte": "Dillmann 1851, PDF 103, linha 30 do corpo; p. 81 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf96.md, imagens img/c11b_z6.png (faixas 1, 2 e 3), img/c11b_z5.png), com a mesma letra comparada noutra palavra: a letra final não tem a haste de cima do ፅ e tem o traço lateral à direita, igual ao de ዑ em ትበልዑ na L7; o ፅ de sexta ordem aparece com haste em ወዘዕፅ no PDF 104 L3; certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: ድኅፀ, escorregar (Leslau p.128), imperfeito de 3ª m. pl., com ውሉዶሙ por sujeito; a forma recebida é singular",
+   "registro: troca X158 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "99:5: HaCohen tem ይድኅፅ; a impressão (PDF 103, linhas 30 e 31) traz ይድኅፁ, ፁ (etapa 11, cap99/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige o número do verbo: escorregarão",
+  "data": "14/12/2026"
+ }
+]

@@ -1348,3 +1348,15 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Arquivos: enoque-91.md a enoque-95.md; _trabalho/cap91 a cap95; fonte 091 a 104, 106 e 108; scripts/trocas.py; verificacao.txt; GLOSSARIO.md; REVISAO-PENDENTE.md; PROGRESSO.md; leitores HTML.
 - Pendências: aprovação de Walber dos termos propostos; decisão sobre 91:6; ver se as entradas anteriores da errata impressa (PDF 155: 1:8, 7:5, 14:8, 16:3, 24:5, 33:3, 62:4, 69:27, 76:12, 78:9, 81:2, 89:49, 89:65) estão aplicadas nos capítulos 1 a 89.
 
+## 15/12/2026: 1 Enoque em ge'ez, capítulos 96 a 99 (etapa 11, lote 2)
+
+- Fonte: Dillmann 1851, capítulos 96 a 99 (os ais da Epístola de Enoque), conferidos na imagem: PDF 98, linha 30, a PDF 104, linha 25 (as PDF 100 e 101 repetem 98 e 99 na digitalização; o texto segue na PDF 102). Aparato: PDF 148, linhas 31 a 34, e PDF 149, linhas 2 a 31; as 64 variantes entraram nas análises e nas notas.
+- Trocas F37: X152 a X158 (7), já aplicadas à fonte no lote 1, registradas agora em cap96 a cap99/retificacoes-transcricao.json: 96:1, 96:4, 97:10, 98:10, 98:11, 98:12 e 99:5.
+- Análise em capNN/analise.md, com o Leslau em imagem (tabela de 202 verbetes feita por um agente) e o Lexicon de Dillmann nas palavras difíceis. O primeiro rascunho de 96 e 97 não é independente do Knibb (incidente registrado no lote 1); o de 98 e 99 foi escrito antes do apoio. Mudanças conferidas no original: 97:3 ao reler (haveis de fazer); 98:2 e 98:10 na conferência do glossário (beleza, e cor; e da desonra); 99:11 Siol; 98:4, 98:8, 99:2 e 99:12 depois do Knibb.
+- Leitor independente (Fable 5.2): 12 propostas, todas conferidas e aceitas (leitor-decisoes.json). Quatro eram leituras de letra no aparato, reabertas por mim a 5x (img/e11_l2a.png e e11_l2b.png): ምጽላሌክሙ (96:2), ወትዌድኡ (96:6), መድልዋን (98:10) e ወየአምርዋ (99:10). No texto: 97:2 certo será; 98:4 e não a colina (F51); 98:7 todo pecado como objeto de vedes, com nota sobre a frase seguinte; 99:4 no dia, o da destruição; 99:7 e [aos] demônios. Notas: a correção de Dillmann em 98:2 (በመንግሥት contra በመንግል de todos os códices) e a quebra de linha da variante de 96:6. Cabeçalho de 96 corrigido.
+- Dúvidas [?]: nenhuma neste lote.
+- Termos novos: 24 no glossário (sereias, caverna, gordura, raiz, oprimir, companheiro, memória, lavrador, beleza, púrpura, fornalha, servo, serva, esterilidade, resgate, duro, impiedade, família, estar na penúria, escorregar, templo, barro, medida, herança). Variação: ምጽላል, ninho em 96:2. Nenhum nome próprio novo.
+- Conferências das citações ge'ez das notas: palavras fora da fonte, 19, todas lemas de dicionário ou formas do aparato; sequências com separador fora da fonte, 0.
+- Arquivos: enoque-96.md a enoque-99.md; _trabalho/cap96 a cap99; GLOSSARIO.md; PROGRESSO.md; leitores HTML.
+- Pendências: aprovação de Walber dos termos propostos; lotes 3 e 4 (100 a 108).
+

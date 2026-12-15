@@ -2048,3 +2048,36 @@ Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas salvo
 | አርዑት | ʾarʿut | jugo | jugo | 95:7 | p.36/PDF88 | O impresso grafa አርኡት. |
 
 Variações registradas nos capítulos 91 a 95: ተመጠወ, ser entregue em 91:12 e 95:7 (receber no glossário; Dillmann, tradi, reddi); ተዐገሠ, ter paciência em 93:3 (suportar no glossário, 68:2; Dillmann, cunctari); ኑኀ, comprimento em 93:13 e 93:14 (longura [?] no glossário); ኀይል, poder, também no plural ኃይላት, poderes, 91:16; ክንፍ, borda, 93:12; እሙር, certo, 94:2; አዝማድ, parentes em 91:2 (espécies em 90:38); ለትውልደ ፡ ትውልድ, geração de geração em 93:6, como 63:3 (gerações de geração em 10:12, 10:22 e 39:11).
+
+## 1 Enoque em ge'ez, capítulos 96 a 99: propostas, 15/12/2026
+
+Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas salvo indicação; Dillmann 1865 onde indicado. Formas em uso no rascunho; aprovação de Walber pendente. Nenhum nome próprio novo nestes capítulos.
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ጼዴናታት | ṣedenāt | sereias | sereia | 96:2 | p.547/PDF599; Dillmann, Lexicon col.1314/PDF681 | E lê ጼዴኔታት. |
+| ንድለት, pl. ንድለታት | nədlat | cavernas | caverna, cova | 96:2 | p.386/PDF438 |  |
+| ሥብሕ | śəbḥ | gordura | gordura | 96:5 | p.525/PDF577 |  |
+| ሥርው | śərw | raiz | raiz | 96:5 | p.535/PDF587 |  |
+| ኰርዐ | kʷarʿa | oprimir | oprimir, ferir | 96:8 | p.289/PDF341 |  |
+| ሱቱፍ, pl. ሱቱፋን | sutuf | companheiros | companheiro, sócio | 97:4 | p.517/PDF569 | Da família de ሱታፌ, companhia (91:4). |
+| ዝክር | zəkr | memória | memória, lembrança | 97:7 | p.636/PDF688 | Distinto de ተዝካር, memorial. |
+| ሐራሲ, pl. ሐረስት | ḥarāsi | lavradores | lavrador | 97:9 | p.243/PDF295; Dillmann, Lexicon col.86/PDF67 |  |
+| ሥን | śən | beleza | beleza, graça | 98:2 | p.532/PDF584 | Adorno fica para ትርሲት. |
+| ሜላት | melāt | púrpura | púrpura | 98:2 | p.345/PDF397 |  |
+| እቶን | ʾəton | fornalha | fornalha, forno | 98:3 | p.46/PDF98 |  |
+| ገብር | gabr | servo | servo, escravo | 98:4 | p.178/PDF230 |  |
+| አመት | ʾamat | serva | serva, escrava | 98:4 | p.26/PDF78 |  |
+| ምክነት | məknat | esterilidade | esterilidade | 98:5 | p.340/PDF392 |  |
+| ቤዛ | bezā | resgate | resgate, redenção | 98:10 | p.117/PDF169 |  |
+| ግዙፍ, pl. ግዙፋን | gəzuf | duros | duro, espesso; com ልብ, duro de coração | 98:11 | p.211/PDF263 |  |
+| ርስዕና, pl. ርስዕናት | rəsʿənnā | impiedades | impiedade | 99:1 | p.474/PDF526 |  |
+| ዘመድ, pl. አዝማድ | zamad | famílias | parentela, família, raça | 99:4 | p.638/PDF690 | Parentes em 91:2, espécies em 90:38. |
+| ጸነሰ, ተጸነሰ | ṣannasa | estar na penúria | estar na penúria, faltar | 99:5 | p.561/PDF613 |  |
+| ድኅፀ | daḫḍa | escorregar | escorregar, cair | 99:5 | p.128/PDF180 |  |
+| ምሕራም, pl. ምሕራማት | məḥrām | templos | templo, santuário | 99:7 | p.242/PDF294 |  |
+| ልሕኵት | ləḥkʷət | barro | barro, argila | 99:7 | p.310/PDF362 |  |
+| መሥፈርት | maśfart | medida | medida | 99:14 | p.489/PDF541 |  |
+| ርስት | rəst | herança | herança, posse | 99:14 | p.618/PDF670 |  |
+
+Variações registradas nos capítulos 96 a 99: ምጽላል, ninho em 96:2, de aves (abrigo em 48:2, cabanas em 16:30; Dillmann, nidus avium, col.1258/PDF653); ኀሳር, desonra em 98:10, como em Jubileus 12:5; ሲኦል, Siol em 99:11, como no glossário.

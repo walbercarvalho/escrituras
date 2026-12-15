@@ -1,0 +1,20 @@
+[
+ {
+  "capitulo": 97,
+  "versiculo": 10,
+  "forma_recebida": "ትትወሀብ",
+  "forma_trabalho": "ትትወሀቡ",
+  "contexto": "፡ በዐመፃ ፡ አጥረይክሙ ፡ ወአንትሙ ፡ ለመርገም ፡ ዐቢይ ፡ ትትወሀቡ ።",
+  "fonte": "Dillmann 1851, PDF 102, linha 7 do corpo; p. 80 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf96.md, imagens img/c11b_z3.png (faixas 1 e 2), img/c11b_102_06.png), com a mesma letra comparada noutra palavra: o ቡ tem o traço lateral à direita, como o ቡ de ኅቡረ na L16; difere do ብ de ብዕል na L7; certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: ተውህበ, ser dado, imperfeito de 2ª m. pl., como ትትወሀቡ em 98:12; a forma recebida é singular, contra o vós do versículo",
+   "registro: troca X154 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "97:10: HaCohen tem ትትወሀብ; a impressão (PDF 102, linhas 7 e 8) traz ትትወሀቡ, ቡ (etapa 11, cap97/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige o número do verbo: sereis dados",
+  "data": "14/12/2026"
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "capitulo": 96,
+  "versiculo": 1,
+  "forma_recebida": "እም ፡ ቅድሜክሙ",
+  "forma_trabalho": "እምቅድሜክሙ",
+  "contexto": "ሰፈዉ ፡ ጻድቃን ፡ እስመ ፡ ፍጡነ ፡ ይትሐጐሉ ፡ ኃጥኣን ፡ እምቅድሜክሙ ፡ ወሥልጣን ፡ ይከውን ፡ ለክሙ ፡ ዲቤሆሙ ፡ በከመ ፡ ፈቀድ",
+  "fonte": "Dillmann 1851, PDF 98, linha 31 do corpo; p. 78 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf96.md, imagens img/c11b_z1.png (faixa 1), img/c11b_98_31.png), com a mesma letra comparada noutra palavra: na mesma linha os separadores de ጐሉ ፡ ኃጥኣን ፡ estão nítidos e entre ም e ቅ não há ponto; mesma grafia unida em እምቅድመ no PDF 99 L4 (96:2); certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: não se aplica: o separador partia እምቅድሜክሙ, de diante de vós, que 96:2 traz junto em እምቅድመ",
+   "registro: troca X152 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "96:1: HaCohen tem እም ፡ ቅድሜክሙ; a impressão (PDF 98, linha 31) traz እምቅድሜክሙ, sem separador (etapa 11, cap96/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "não muda o sentido; junta a palavra",
+  "data": "14/12/2026"
+ },
+ {
+  "capitulo": 96,
+  "versiculo": 4,
+  "forma_recebida": "ብዕክሙ",
+  "forma_trabalho": "ብዕልክሙ",
+  "contexto": "አሌ ፡ ለክሙ ፡ ኃጥኣን ፡ እስመ ፡ ብዕልክሙ ፡ ያመስለክሙ ፡ ጻድቃነ ፡ ወልብክሙ ፡ ይዘልፈክሙ ፡ ከመ ፡",
+  "fonte": "Dillmann 1851, PDF 99, linha 7 do corpo; p. 79 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 16x por um leitor independente (conf96.md, imagens img/c11b_z1.png (faixas 2 e 3), img/c11b_99_06.png), com a mesma letra comparada noutra palavra: o ል é igual ao de ወልብክሙ na L9 e ao de ለክሙ na L8; certeza do leitor: certa; reaberta por mim na mesma ampliação",
+   "aparato: o aparato não trata deste ponto",
+   "dicionário: ብዕል, riqueza (glossário), com sufixo de 2ª m. pl., como ብዕል em 97:10; a forma recebida não é palavra",
+   "registro: troca X153 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen traz a forma recebida",
+  "motivo": "96:4: HaCohen tem ብዕክሙ; a impressão (PDF 99, linhas 7 e 8) traz ብዕልክሙ, com ል (etapa 11, cap96/retificacoes-transcricao.json)",
+  "efeito_no_sentido": "corrige a palavra: a vossa riqueza",
+  "data": "14/12/2026"
+ }
+]

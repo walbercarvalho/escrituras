@@ -1,0 +1,21 @@
+{
+ "data": "15/12/2026",
+ "arquivo": "cap99/leitor-independente.md",
+ "decisoes": [
+  {
+   "n": 1,
+   "decisao": "aceita",
+   "conferencia": "Aparato, PDF 149, linha 31: a segunda letra da variante de AD é የ, sem a perna alongada da quarta ordem. Leitura: ወየአምርዋ."
+  },
+  {
+   "n": 2,
+   "decisao": "aceita",
+   "conferencia": "99:7: o corpo tem ወአጋንንት, sem ለ; a preposição portuguesa vai entre colchetes, e a diferença da variante de D (ወለአጋንንት) fica visível. Texto: e [aos] demônios."
+  },
+  {
+   "n": 3,
+   "decisao": "aceita",
+   "conferencia": "99:4, በዕለት ፡ እንተ ፡ ሐጕል: o relativo እንተ fica expresso, como em 97:3. Texto: no dia, o da destruição."
+  }
+ ]
+}
