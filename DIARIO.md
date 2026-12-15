@@ -1399,3 +1399,9 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Correspondência: 108 Markdown remontados; enoque-41.md estava velho na lista de termos. Dados, Markdown, estudo e leitor com os mesmos 1060 versículos; 68 versículos com [?], todos em REVISAO-PENDENTE; âncoras e links completos.
 - Leitores HTML e estante gerados de novo. Lições L131 a L133.
 - Pendências: etapa 13 (balanço) e aprovação de Walber.
+
+## 15/12/2026: 1 Enoque em ge'ez, etapa 13 (balanço)
+
+- balanco.md escrito em 05-traducao/enoque/01-geez-dillmann, pela relação de LICOES.md: tabela por parte do livro (1060 versículos, 323 notas, 72 marcas [?] em 68 versículos, 178 trocas F37, 650 propostas do leitor e 564 aceitas), contadas por script sobre os dados.
+- Achado ao levantar as fontes das notas: o aparato de Charles 1906 e os fragmentos grego e latino que ele imprime não entraram em nenhuma nota; o plano os previa (pronto quando, item 3). As notas usam o aparato de Dillmann. Fica registrado no balanço como pendência, para Walber decidir.
+- LICOES.md (materiais concluídos), PROGRESSO.md, CATALOGO.md (seção 11) e o plano atualizados. Próxima: etapa 14, aprovação de Walber.
