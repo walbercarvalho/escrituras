@@ -13,7 +13,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 Palavra de bênção de Henok (ሄኖክ, Enoque), como abençoou os escolhidos e os justos que hão de estar no dia da aflição, para a remoção de todos os maus e ímpios.
 
-[Nota E01-N01](#e01-n01)
+[Nota E01-N01](#e01-n01) [Nota E01-C01](#e01-c01)
 
 ## 2
 
@@ -21,7 +21,7 @@ Palavra de bênção de Henok (ሄኖክ, Enoque), como abençoou os escolhidos 
 
 E respondeu e disse Henok, homem justo, que [era] da parte de Egziabher (እግዚአብሔር, Deus), estando os seus olhos abertos, e via a visão santa que [está] nos céus, que me mostraram os anjos; e ouvi deles tudo, e entendi eu o que vejo; e não para esta geração, mas para a geração que virá, distantes [?].
 
-[Nota E01-N02](#e01-n02) [Nota E01-N03](#e01-n03)
+[Nota E01-N02](#e01-n02) [Nota E01-N03](#e01-n03) [Nota E01-C01](#e01-c01)
 
 ## 3
 
@@ -29,7 +29,7 @@ E respondeu e disse Henok, homem justo, que [era] da parte de Egziabher (እግ�
 
 A respeito dos escolhidos eu disse, e respondi a respeito deles, com [?] aquele que sairá, o Santo e Grande, da sua morada, e o Amlak (አምላክ, Deus) do mundo.
 
-[Nota E01-N04](#e01-n04)
+[Nota E01-N04](#e01-n04) [Nota E01-C01](#e01-c01)
 
 ## 4
 
@@ -37,7 +37,7 @@ A respeito dos escolhidos eu disse, e respondi a respeito deles, com [?] aquele 
 
 E de lá pisará sobre o monte Sina (ሲና, Sinai), e aparecerá com o seu acampamento, e aparecerá na força do seu poder, do céu.
 
-[Nota E01-N05](#e01-n05)
+[Nota E01-N05](#e01-n05) [Nota E01-C01](#e01-c01)
 
 ## 5
 
@@ -61,7 +61,7 @@ E se abalarão os montes altos, e serão rebaixadas as colinas altas, e se derre
 
 E a terra afundará, e tudo o que [há] na terra perecerá, e haverá julgamento sobre tudo e sobre os justos, todos eles.
 
-[Nota E01-N08](#e01-n08)
+[Nota E01-N08](#e01-n08) [Nota E01-C01](#e01-c01)
 
 ## 8
 
@@ -69,7 +69,7 @@ E a terra afundará, e tudo o que [há] na terra perecerá, e haverá julgamento
 
 Mas aos justos fará paz para eles, e os guardará, aos escolhidos, e haverá clemência sobre eles; e serão todos eles de Amlak, e prosperarão, e serão abençoados, e brilhará [?] para eles a luz de Amlak.
 
-[Nota E01-N09](#e01-n09)
+[Nota E01-N09](#e01-n09) [Nota E01-C01](#e01-c01)
 
 ## 9
 
@@ -77,7 +77,7 @@ Mas aos justos fará paz para eles, e os guardará, aos escolhidos, e haverá cl
 
 E eis [que] veio com miríades de santos, para fazer julgamento sobre eles, e os destruirá, aos ímpios, e contenderá toda carne por causa de tudo o que fizeram e praticaram contra ele os pecadores e ímpios.
 
-[Nota E01-N10](#e01-n10)
+[Nota E01-N10](#e01-n10) [Nota E01-C01](#e01-c01)
 
 ## Notas do capítulo
 
@@ -152,6 +152,12 @@ Texto-base: Dillmann 1851, p. 1 impressa / PDF 7, na transcrição de HaCohen co
 ### E01-N12: Paralelo aramaico: 4Q201 coluna i
 
 4Q201 i,1-8 conserva partes de 1:1-6 (tradução em 05-traducao/mar-morto/03-enoque-aramaico/4q201-coluna-i.md). Diferenças que mudam o sentido: i,2 tem suas parábolas, onde o ge'ez tem respondeu; i,3 tem palavras de [irin] (vigilantes) e santos, onde o ge'ez tem que me mostraram os anjos; i,4 tem uma geração distante, no singular; i,5 abre frase nova, Sairá o Qaddisha grande, onde o ge'ez tem com aquele que sairá (ver E01-N04); i,7 tem e [tremerão] todas as extremidades. As leituras aramaicas ficam nas notas e não entram no texto etíope.
+
+<a id="e01-c01"></a>
+
+### E01-C01: Charles 1906 e o grego de Gizé
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 2-5 / PDF 40-43, imagens ampliadas: texto etíope de Charles, aparato dos manuscritos (g, m, q, t, u, antigos; β, o grupo mais novo, do tipo do texto de Dillmann) e grego de Gizé. Só o que muda o sentido. 1:1, ለአሰስሎ ፡ ኵሉ ፡ እኩያን ፡ ወረሲዓን: o grego diz remover todos os inimigos, e acrescenta: e os justos serão salvos (p. 3 / PDF 41). 1:2, ወአውሥአ, e respondeu: o grego tem tomando a sua parábola, disse (ἀναλαβὼν τὴν παραβολὴν αὐτοῦ εἶπεν); Charles acha que o etíope traduziu mal a expressão (nota 5, p. 2). No fim do versículo, onde Dillmann tem ትውልድ ፡ ርኁቃን, Charles imprime ርኁቃት sem o segundo ትውልድ, e o grego diz mas para uma [geração] distante eu falo. Toca a dúvida de distantes [?] (geez-1-2). 1:3, ምስለ ፡ ዘይወፅእ: Charles imprime ምስለ sem o ዘ seguinte, e o grego diz e a respeito deles tomei a minha parábola: sairá o Santo, o Grande (Charles marca o meu do grego como corrupto). A palavra ምስለ, com, pode ser ምስል, parábola, mal copiada; Charles sugere isso (nota 5, p. 2). Toca a dúvida de com [?] (geez-1-3). 1:3-4, ወአምላከ ፡ ዓለም: em Dillmann, essas palavras fecham 1:3, e o português diz o Santo e Grande ... e o Amlak do mundo. Charles abre 1:4 com elas, e o grego também: e o Deus do mundo pisará sobre o monte Sinai. Nessa divisão, o Amlak do mundo é quem pisa o monte. Charles nota ainda que todos os manuscritos põem ወ antes de እምህየ, contra o grego (nota 21, p. 2). 1:7-8, ወላዕለ ፡ ጻድቃን ፡ ኵሎሙ, e sobre os justos, todos eles: o grego diz e haverá julgamento contra todos, e com os justos fará a paz. Charles põe as palavras etíopes entre colchetes, como repetição das vizinhas (nota 9, p. 4). No grego, os justos não estão sob o julgamento. 1:8, ወይሀርህ, brilhará [?]: Charles imprime ወይበርህ, e brilhará, sem variante no aparato (p. 4 / PDF 42, imagem ampliada), e o grego diz e aparecerá para eles a luz. Apoia a leitura do português e a dúvida geez-1-8. O grego tem ainda frases que o etíope não tem: proteção e paz sobre os escolhidos, e ele nos ajudará, e fará paz sobre eles (p. 5 / PDF 43). 1:9, ወይትዋቀስ, e contenderá: é a leitura de β. Os manuscritos antigos têm outro verbo, ይዘልፍ e grafias vizinhas (g, m, q, t, u), repreenderá, convencerá, como o grego ἐλέγξαι e Judas 15 (nota 23, p. 4). No fim, o grego e Judas têm ainda e por todas as palavras duras que falaram contra ele os pecadores ímpios; Charles diz que a frase caiu do etíope (nota 25).
 
 ## Termos enviados ao glossário
 

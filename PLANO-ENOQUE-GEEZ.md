@@ -41,7 +41,8 @@ Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026)
 | 11 | Epístola de Enoque e final, 91 a 108, quatro lotes | Claude | 3 h | ~3 h, aproximado (14/12 21:00 a 22:15 e 15/12 02:55 a 04:50, menos a pausa do limite de uso) | não medido | Opus 5.5 (Fable 5.2 no leitor) | feita: 205 versículos em enoque-91.md a enoque-108.md, quatro lotes com commit (3d5229b, f9365b1, c5283b3, 213abee), leitor independente em todos (75 propostas, 71 aceitas), 34 trocas F37 (X145 a X178), releitura inteira do 108 pela F37, 8 marcas [?] em REVISAO-PENDENTE; geradores dos leitores corrigidos (capítulos 100 a 104 tinham ficado de fora) |
 | 12 | Conferência final: regras de forma (F11, F13, F58) por script e correspondência entre dados, Markdown, estudo e leitor | Claude | 45 min | ~30 min, aproximado (15/12) | não medido | Opus 5.5 (feito) | feita: 58 glosas de nome na primeira ocorrência do livro (F94), Teguhan restaurado em 4 versículos, Matusala, Siol e Abel na tabela do leitor; F58 sem divergência; 1060 versículos iguais em dados, Markdown, estudo e leitor; 68 dúvidas, todas em REVISAO-PENDENTE (relatório em _trabalho/conferencia-final) |
 | 13 | Balanço, lições, registros e commit | Claude | 45 min | ~25 min, aproximado (15/12) | não medido | Opus 5.5 (feito) | feita: balanco.md; achado: variantes de Charles 1906 fora das notas |
-| 14 | Aprovação de Walber | Walber | ~30 min de leitura | | | | próxima |
+| 13b | Variantes de Charles 1906 (F106, F107): aparato etíope dos 108 capítulos, grego de 1 a 32 e latim de 106, uma nota por capítulo | Claude | 10 a 15 h | | 8–15 milhões | Opus 5.5 (Fable 5.2 nos leitores) | em andamento: piloto do capítulo 1 aprovado; dez lotes |
+| 14 | Aprovação de Walber | Walber | ~30 min de leitura | | | | depois da 13b |
 
 ## Ferramentas
 
@@ -56,6 +57,7 @@ Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026)
 
 ## Mudanças
 
+- 15/12/2026, Walber, F106 e F107: etapa 13b, variantes de Charles 1906 no livro todo, antes da aprovação. Impacto: 10 a 15 h a mais; o balanço será atualizado no fim dela.
 - 15/12/2026, Claude, etapa 13: o balanço mostrou que o aparato de Charles 1906 e os fragmentos grego e latino não entraram nas notas, como o plano previa. Impacto: item 3 do pronto quando em aberto; Walber decide se vira etapa própria.
 - 15/12/2026, Claude, etapa 11: os geradores dos leitores procuravam só pastas de capítulo de dois dígitos; os capítulos 100 a 104 tinham ficado fora dos leitores no lote 3. Impacto: padrão e ordem corrigidos no lote 4; os leitores têm os 108 capítulos.
 - 14/12/2026, Walber: limite de uso no meio do lote 1 da etapa 11. Impacto: pausa de cerca de 4 h 40; o trabalho continuou do ponto em que parou.
