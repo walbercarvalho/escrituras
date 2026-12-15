@@ -21,7 +21,7 @@ E ali vi aquele que tem cabeça de dias, e a cabeça dele [era] como lã branca;
 
 E perguntei-lhe, a um dos anjos, que ia comigo e que todas as coisas ocultas me mostrou, a respeito daquele Filho do Homem: quem é ele, e de onde é ele, por que com a cabeça de dias anda.
 
-[Nota E46-N01](#e46-n01)
+[Nota E46-N01](#e46-n01) [Nota E46-C01](#e46-c01)
 
 ## 3
 
@@ -29,7 +29,7 @@ E perguntei-lhe, a um dos anjos, que ia comigo e que todas as coisas ocultas me 
 
 E respondeu-me e disse-me: Este é o Filho do Homem que tem justiça, e a justiça com ele habitou, e todos os tesouros do que [é] oculto ele revelará, porque o Senhor dos espíritos a ele escolheu, e cuja porção venceu tudo diante do Senhor dos espíritos, em retidão, para sempre.
 
-[Nota E46-N01](#e46-n01)
+[Nota E46-N01](#e46-n01) [Nota E46-C01](#e46-c01)
 
 ## 4
 
@@ -37,7 +37,7 @@ E respondeu-me e disse-me: Este é o Filho do Homem que tem justiça, e a justi�
 
 E este Filho do Homem que viste os levantará, os reis e os poderosos, dos leitos deles, e os fortes dos tronos deles, e soltará as rédeas dos fortes, e esmigalhará os dentes dos pecadores.
 
-[Nota E46-N01](#e46-n01)
+[Nota E46-N01](#e46-n01) [Nota E46-C01](#e46-c01)
 
 ## 5
 
@@ -45,7 +45,7 @@ E este Filho do Homem que viste os levantará, os reis e os poderosos, dos leito
 
 E os derrubará, os reis, dos tronos deles e do reino deles, porque não o exaltam e não o louvam e não se submetem [reconhecendo] de onde lhes foi dado o reino.
 
-[Nota E46-N02](#e46-n02)
+[Nota E46-N02](#e46-n02) [Nota E46-C01](#e46-c01)
 
 ## 6
 
@@ -61,7 +61,7 @@ E a face dos fortes derrubará, e os encherá a vergonha, e a treva lhes será a
 
 E eles são os que julgam as estrelas do céu e erguem as mãos deles contra o Altíssimo, e pisam sobre a terra seca e habitam nela; e todo o feito deles [é] injustiça, e mostram o feito deles, injustiça, e a força deles [está] sobre a riqueza deles, e a fé deles foi para os deuses que fizeram com as mãos deles, e negaram-no, o nome dele, do Senhor dos espíritos.
 
-[Nota E46-N02](#e46-n02)
+[Nota E46-N02](#e46-n02) [Nota E46-C01](#e46-c01)
 
 ## 8
 
@@ -69,7 +69,7 @@ E eles são os que julgam as estrelas do céu e erguem as mãos deles contra o A
 
 E serão expulsos das casas da congregação dele e dos fiéis, que [estão] suspensos ao nome dele, do Senhor dos espíritos.
 
-[Nota E46-N02](#e46-n02)
+[Nota E46-N02](#e46-n02) [Nota E46-C01](#e46-c01)
 
 ## Notas do capítulo
 
@@ -84,6 +84,12 @@ E serão expulsos das casas da congregação dele e dos fiéis, que [estão] sus
 ### E46-N02: 46:5-8, os reis derrubados
 
 ወይገፈትዖሙ ፡ ለነገሥት: e os derrubará, os reis (gafʿa, oprimir, empurrar; tagafʿa, passivo, p.183/PDF235), com o sufixo antecipando. እስመ ፡ ኢያሌዕልዎ ፡ ወኢይሴብሕዎ ፡ ወኢይገንዩ ፡ እምአይቴ ፡ ተውህበት ፡ ሎሙ ፡ መንግሥት: porque não o exaltam e não o louvam e não se submetem [reconhecendo] de onde lhes foi dado o reino; ganaya é curvar-se, submeter-se, dar graças (p.199/PDF251), e o colchete dá a ligação com a oração seguinte; Knibb, do not humbly acknowledge. 46:6, ወገጸ ፡ ጽኑዓን ፡ ይገፈትዕ: e a face dos fortes derrubará. ወይመልኦሙ ፡ ኀፍረት: e os encherá a vergonha (ḫafrat, p.259/PDF311). ወዕፄያት ፡ ይከውኖሙ ፡ ምስካቦሙ: e os vermes lhes serão o leito deles (ʿəḍe, verme, traça, p.57/PDF109). ወኢይሴፈዉ: e não terão esperança (tasaffawa, esperar, p.489/PDF541). 46:7, ወእሙንቱ ፡ ኮኑ ፡ እለ ፡ ይኴንኑ ፡ ከዋክብተ ፡ ሰማይ: e eles são os que julgam as estrelas do céu; ኮኑ, perfeito de ser, vale aqui como presente de estado. ወያሌዕሉ ፡ እደዊሆሙ ፡ ውስተ ፡ ልዑል: e erguem as mãos deles contra o Altíssimo; ውስተ é para dentro, para, e o contexto dá contra. ወይከይዱ: e pisam (keda, p.301/PDF353). ወያርእዩ ፡ ተግባሮሙ ፡ ዐመፃ: e mostram o feito deles, injustiça. ወኀይሎሙ ፡ ዲበ ፡ ብዕሎሙ: e a força deles [está] sobre a riqueza deles (bəʿl, riqueza, p.84/PDF136). ወሃይማኖቶሙ ፡ ኮነ ፡ ለአማልክት: e a fé deles foi para os deuses. 46:8, ወይሰደዱ ፡ እምአብያተ ፡ ምስትጉቡአ ፡ ዚአሁ: e serão expulsos das casas da congregação dele (mastagʷbāʾ, assembleia, congregação, p.177/PDF229); o dele pode ser o Senhor dos espíritos. ወለመሃይምናን ፡ እለ ፡ ስቁላን ፡ በስሙ: e dos fiéis, que [estão] suspensos ao nome dele (mahayyəmn, crente, fiel, p.221/PDF273; ስቁል como em 38:2); Knibb, who depend on the Name; o ለ de ወለመሃይምናን pode ligar os fiéis a congregação (casas da congregação dele e dos fiéis) ou a expulsos. Variantes (Annotationes, p. 13 impressa / PDF 129, linhas 3 a 9 do corpo): 46:5, b, C ያሌዕልዎ sem ኢ; A acrescenta ሎቱ depois de ወኢይገንዩ; 46:6, b, D ወይገፈትዕ; E ኀፍረተ; A ይከውን; c, A ይከውን; 46:7, a, A sem እለ; c, C sem o primeiro ዲበ (ዲበ ፡ የብስ); d, DE ያርእዩ sem ወ; E sem o segundo ተግባሮሙ ፡ ዐመፃ (depois de ወያርእዩ); e, E ይገብሩ; f, D ወይክህድዎ; E ወይክህዱ; A ስሙ; E ስሞ; 46:8, b, AB እስትጉቡእ; C ምስትጉቡአን; AB ወመሃይምናን, sem ለ.
+
+<a id="e46-c01"></a>
+
+### E46-C01: Charles 1906
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 86-88 / PDF 124-126, imagens ampliadas. 46:2, ለ፩እመላእክት, a um dos anjos: Charles põe as palavras entre cruzes e manda ler, com Volkmar, መልአክ, o anjo, porque nos capítulos 37 a 70 há um só anjo guia (nota 13, p. 86). É conjetura, sem manuscrito. 46:3, ኵሎ ፡ ሞአ, venceu tudo: ኵሎ é acréscimo de t² e de parte de β; os manuscritos antigos e e, f, h¹ e k não o têm (nota 30, p. 86): cuja porção venceu diante do Senhor dos espíritos. 46:4, ያነሥኦሙ, os levantará: Charles marca o verbo com cruz, como corrompido, e põe entre colchetes a primeira linha de 46:5. Uma das linhas repete a outra, e o paralelismo mostra que 46:5a é intrusa, mas é ela que guarda o verbo original, ይገፈትኦሙ, os derrubará; 46:5a teria sido escrita na margem como forma mais correta de 46:4a, e ያነሥኦሙ viria de um grego levantará, tradução de um hebraico errado por fará cair. Charles compara Eclesiástico 10:14, θρόνους ἀρχόντων καθεῖλεν ὁ κύριος, tronos de governantes derrubou o Senhor, e Sabedoria 5:23, περιτρέψει θρόνους δυναστῶν, revirará tronos de poderosos, e manda ler ይገፈትኦሙ em 46:4 (nota 35, p. 86-87). É conjetura, sem manuscrito. 46:7, ወኵሉ ፡ ተግባሮሙ ፡ ዐመፃ ፡ ወያርእዩ ፡ ተግባሮሙ ፡ ዐመፃ: Charles lê uma vez só, ወኵሉ ፡ ተግባሮሙ ፡ ዐመፃ ፡ ያርእዩ, e todo o feito deles mostra injustiça; a repetição que segue falta em q, u, e, n e ,b, e Charles a julga repetição de copista; g e m repetem ወኵሉ ፡ ተግባሮሙ ፡ ዐመፃ, e t e parte de β, ተግባሮሙ ፡ ዐመፃ (nota 7, p. 88). 46:7, እለ ፡ ይኴንኑ ፡ ከዋክብተ ፡ ሰማይ, os que julgam as estrelas do céu: Charles julga a estrofe muito corrompida e a lê por Daniel 8:10. Julgam (κρίνουσι) seria erro, no hebraico, por fazem cair (καταβάλλουσι), e ele manda ler ያወርዱ, fazem descer; ao verbo de pisam sobre a terra seca falta objeto, ይከይድዎሙ, pisam-nas; e ወየኀድሩ ፡ ውስቴታ, e habitam nela, é acréscimo sem sentido (nota 24, p. 87-88). A estrofe que ele propõe diz: e eles são os que erguem as mãos deles contra o Altíssimo, e fazem descer as estrelas do céu, e as pisam sobre a terra seca; e acha possível que erguem as mãos deles contra o Altíssimo seja também acréscimo. É conjetura: os manuscritos têm ይኴንኑ (q, ይትኴነኑ ፡ ወ). 46:8, ወይሰደዱ ፡ እምአብያተ, e serão expulsos das casas: g e t têm ወይሰድዱ, no ativo (nota 13), e g, m, a primeira mão de t e u têm አብያተ, sem እም (nota 14, p. 88). Charles lê assim, e as casas passam a objeto do verbo: e expulsam as casas da congregação dele e os fiéis que estão suspensos ao nome do Senhor dos espíritos.
 
 ## Termos enviados ao glossário
 

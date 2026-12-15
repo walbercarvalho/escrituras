@@ -29,7 +29,7 @@ Porque ele é poderoso em todos os segredos da justiça, e a injustiça como som
 
 E nele habita o espírito de sabedoria, e o espírito do que dá entendimento, e o espírito de ensino e de poder, e o espírito dos que dormiram em justiça.
 
-[Nota E49-N01](#e49-n01)
+[Nota E49-N01](#e49-n01) [Nota E49-C01](#e49-c01)
 
 ## 4
 
@@ -46,6 +46,12 @@ E ele julgará as coisas ocultas, e palavra vã não há quem possa dizer diante
 ### E49-N01: 49:1-4, o espírito que habita no Escolhido
 
 ጥበብ ፡ ተክዕወ: a sabedoria foi derramada; o verbo está no masculino com ጥበብ; BC መንፈሰ ፡ ጥበብ, o espírito de sabedoria, que explica o masculino. ኢተኀልቅ: não se acaba. 49:2, ከመ ፡ ጽላሎት: como sombra (ṣəlālot, sombra, p.555/PDF607). ወምቅዋም ፡ አልቦ: e não tem permanência; ምቅዋም, de ቆመ, é o lugar ou o ato de ficar de pé; Knibb, will have no existence. ቆመ ፡ ኅሩይ: o Escolhido está de pé, perfeito de estado. ለትውልደ ፡ ትውልድ: para geração de geração, literal. 49:3, ወመንፈሰ ፡ ዘያሌቡ: e o espírito do que dá entendimento (ʾalabbawa, dar entendimento, instruir, p.306/PDF358); ዘያሌቡ pode ser o que dá entendimento ou o espírito que dá entendimento (Knibb, the spirit that gives understanding). ትምህርት: ensino, instrução; Knibb, knowledge. ወመንፈሰ ፡ እለ ፡ ኖሙ ፡ በጽድቅ: e o espírito dos que dormiram em justiça (noma, dormir, descansar, morrer, p.409/PDF461); A ዘጽድቅ. 49:4, ወነገረ ፡ በክ ፡ እልቦ ፡ ዘይክል ፡ ብሂለ: e palavra vã não há quem possa dizer (bakk, vazio, inútil; babakk, em vão, p.94/PDF146); o impresso escreve እልቦ, conferido a 8x, pelo comum አልቦ. በከመ ፡ ውእቱ ፡ ፈቀደ: segundo ele quis; o ele pode ser o Senhor dos espíritos (Knibb, His wish) ou o próprio Escolhido. Variantes (Aparato de Dillmann, Annotationes, p. 13 impressa / PDF 129, linhas 24 a 26 do corpo): 49:1, a, BC መንፈሰ ፡ ጥበብ por ጥበብ; 49:2, b, D ኅቡእ; 49:3, b, A sem o primeiro ወመንፈሰ; c, A ዘጽድቅ; 49:4, c, E sem o segundo ውእቱ da linha c, o de በከመ ፡ ውእቱ ፡ ፈቀደ.
+
+<a id="e49-c01"></a>
+
+### E49-C01: Charles 1906
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 92 / PDF 130, imagens ampliadas. 49:3, ወመንፈሰ ፡ ዘያሌቡ, e o espírito do que dá entendimento: g, q, t e u têm ወመንፈስ, sem a marca do construto (nota 21), e então ዘያሌቡ é relativa de espírito: e o espírito que dá entendimento.
 
 ## Termos enviados ao glossário
 

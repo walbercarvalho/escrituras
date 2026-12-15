@@ -21,7 +21,7 @@ E vi outros relâmpagos e as estrelas do céu, e vi como ele os chama, a todos, 
 
 E vi-o: em balança de justiça, como são pesados segundo as luzes deles, segundo a largura dos lugares deles, e o dia do surgir deles, e a volta deles; relâmpago gera relâmpago; e a volta deles segundo o número dos anjos; e a fé deles guardam entre si.
 
-[Nota E43-N01](#e43-n01)
+[Nota E43-N01](#e43-n01) [Nota E43-C01](#e43-c01)
 
 ## 3
 
@@ -37,7 +37,7 @@ E perguntei-lhe, ao anjo que ia comigo, que me mostrou o que [é] oculto: Que s�
 
 E disse-me: Com o que é deles te mostrou o Senhor dos espíritos [?]: estes são os nomes deles, dos justos que habitam sobre a terra seca e creem no nome dele, do Senhor dos espíritos, para todo o sempre.
 
-[Nota E43-N02](#e43-n02)
+[Nota E43-N02](#e43-n02) [Nota E43-C01](#e43-c01)
 
 ## Notas do capítulo
 
@@ -52,6 +52,12 @@ E disse-me: Com o que é deles te mostrou o Senhor dos espíritos [?]: estes sã
 ### E43-N02: 43:3-4, os nomes dos justos
 
 ዘአርአየኒ ፡ ዘኅቡእ: que me mostrou o que [é] oculto. ምንት ፡ እሎንቱ: que são estes? 43:4, ምስለ ፡ ዘዚአሆሙ ፡ አርአየከ ፡ እግዚአ ፡ መናፍስት: com o que é deles te mostrou o Senhor dos espíritos [?]; ምስለ é com, junto de, e ዘዚአሆሙ, o que é deles; a frase não fecha com segurança; A traz ምሳለ, a semelhança, e então: a semelhança deles te mostrou o Senhor dos espíritos, que é a leitura de Knibb, Their likeness, the Lord of Spirits has shown to you; A tem ainda ዘዘዚአሆሙ. እሉ ፡ እሙንቱ ፡ አስማቲሆሙ ፡ ለጻድቃን: estes são os nomes deles, dos justos. ወየአምኑ ፡ በስሙ: e creem no nome dele (ʾamna, crer, confiar, ter fé, p.24/PDF76); A ለስሙ. የኀድሩ: o impresso traz ኀ de primeira ordem, e a transcrição tinha የኅድሩ (troca X60). Variantes (Annotationes, p. 12 impressa / PDF 128, linhas 19 e 20 do corpo): 43:4, a, A ምሳለ por ምስለ; ab, A ዘዘዚአሆሙ; d, A ለስሙ por በስሙ.
+
+<a id="e43-c01"></a>
+
+### E43-C01: Charles 1906
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 84 / PDF 122, imagens ampliadas. 43:2, መብረቅ ፡ መብረቀ ፡ ይወልድ, relâmpago gera relâmpago: é a leitura de t² e de β. g, q e t têm só መብረቀ ፡ ይወልድ, e o sujeito passa a ser a palavra de antes: e a volta deles gera relâmpago (nota 16); m tem በመብረቅ, e u, መብረቅ. 43:4, ምስለ ፡ ዘዚአሆሙ: Charles mantém ምስለ; o corretor de t tem አምሳለ, e a, ምሳለ, a semelhança (nota 25). O aparato registra ምስለ como grafia de ምሳሌ, parábola, em m, q e u em 38:1 (nota 10, p. 77 / PDF 115) e em g, m, t¹ e u em 45:1, onde Charles diz, com Flemming, que pode estar por ምስላ (nota 3, p. 85 / PDF 123). Ler aqui ምስለ do mesmo modo, a semelhança deles te mostrou o Senhor dos espíritos, é aproximação desta revisão; Charles não a faz em 43:4. 43:4, ለጻድቃን, dos justos: é a leitura de β. Os manuscritos antigos têm ለቅዱሳን, dos santos (nota 29).
 
 ## Termos enviados ao glossário
 

@@ -21,7 +21,7 @@ E vi depois disto milhares de milhares e miríades de miríades, e não têm nú
 
 Vi, e nas quatro bordas dele, do Senhor dos espíritos, vi quatro faces, outras, dentre os que estão de pé; e os nomes deles conheci, pois me fez saber os nomes deles o anjo que veio comigo, e todas as coisas ocultas me mostrou.
 
-[Nota E40-N01](#e40-n01)
+[Nota E40-N01](#e40-n01) [Nota E40-C01](#e40-c01)
 
 ## 3
 
@@ -77,7 +77,7 @@ E depois disto perguntei-lhe, ao anjo da paz que ia comigo, que me mostrou tudo 
 
 E disse-me: Este primeiro é o misericordioso e longe de ira, o santo Mikael; e o segundo, o que [está] sobre toda doença e sobre toda ferida dos filhos dos humanos, é Rufael; e o terceiro, o que [está] sobre todo poder, é o santo Gabrel; e o quarto, o que [está] sobre o arrependimento e para a esperança [d]os que herdarão a vida eterna, é Fanuel (ፋኑኤል).
 
-[Nota E40-N03](#e40-n03)
+[Nota E40-N03](#e40-n03) [Nota E40-C01](#e40-c01)
 
 ## 10
 
@@ -85,7 +85,7 @@ E disse-me: Este primeiro é o misericordioso e longe de ira, o santo Mikael; e 
 
 E estes [são] os quatro anjos dele, de Egziabher Altíssimo, e quatro vozes ouvi naqueles dias.
 
-[Nota E40-N03](#e40-n03)
+[Nota E40-N03](#e40-n03) [Nota E40-C01](#e40-c01)
 
 ## Notas do capítulo
 
@@ -106,6 +106,12 @@ E estes [são] os quatro anjos dele, de Egziabher Altíssimo, e quatro vozes ouv
 ### E40-N03: 40:8-10, os nomes dos quatro
 
 ለመልአከ ፡ ሰላም: ao anjo da paz. ዘውእቱ ፡ አርአየኒ ፡ ኵሎ ፡ ዘኅቡእ: que me mostrou tudo o que [é] oculto. መኑ ፡ ውእቶሙ ፡ እሉ ፡ ፬ገጽ: quem são eles, estas quatro faces. ወእለ ፡ ሰማዕኩ ፡ ቃሎሙ ፡ ወጸሐፍክዎሙ: e cuja voz ouvi, e os escrevi. 40:9, መሐሪ ፡ ወርኁቀ ፡ መዓት: o misericordioso e longe de ira (maḥāri, misericordioso, compassivo, p.336/PDF388); longe de ira é o tardio em irar-se, e a expressão fica literal; Knibb, long-suffering. ዘዲበ ፡ ኵሉ ፡ ሕማም ፡ ወዲበ ፡ ኵሉ ፡ ቍስል: o que [está] sobre toda doença e sobre toda ferida (ḥamām, doença, dor, sofrimento, p.233/PDF285; qʷəsl, ferida, chaga, p.446/PDF498). ዘዲበ ፡ ኵሉ ፡ ኃይል: sobre todo poder. ዘዲበ ፡ ንስሓ ፡ ወለተስፋ ፡ እለ ፡ ይወርሱ: sobre o arrependimento e para a esperança [d]os que herdarão (nəssəḥā, arrependimento, penitência, p.402/PDF454; tasfā, esperança, p.490/PDF542). Os nomes: Mikael, Rufael e Gabrel, do glossário; ፋኑኤል, fānuʾel, é nome novo, proposto como Fanuel (Fanuel no leitor), pela regra única dos nomes. 40:10, ፬መላእክቲሁ ፡ ለእግዚአብሔር ፡ ልዑል: os quatro anjos dele, de Egziabher Altíssimo, como em 10:1. Variantes (Annotationes, p. 11 impressa / PDF 127, linhas 27 a 30 do corpo): 40:8, b, C ዘየኀድር, que habita, por ዘየሐውር; c, A sem መኑ; E እለ antes de መኑ; A ለእሉ por እሉ; 40:9, d, A ወውእቱ ፡ ቅዱስ ፡ ሩፋኤል por ውእቱ ፡ ሩፋኤል; e, D ዘዲበ ፡ ኵሉ ፡ ንስሓ ፡ ለተስፋ.
+
+<a id="e40-c01"></a>
+
+### E40-C01: Charles 1906
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 80-81 / PDF 118-119, imagens ampliadas. 40:2, እምእለ ፡ ይቀውሙ, dentre os que estão de pé: é a leitura de t² e de β. g, q, t e u têm ኢይነውሙ, os que não dormem (m, ይነውሙ), no lugar de ይቀውሙ (nota 36, p. 80): quatro faces, outras, dentre os que não dormem. 40:9: nos manuscritos antigos, Mikael e Gabrel não têm ቅዱስ, santo, que é acréscimo de β (notas 27 e 33); o quarto está ዘዲበ ፡ ንስሓ ፡ ለተስፋ, sobre o arrependimento para a esperança dos que herdarão a vida eterna, sem ወ, em g, m, t, u e parte de β (nota 35); e o fim é ዘስሙ ፡ ፋኑኤል, cujo nome é Fanuel, onde β tem ውእቱ (nota 37, p. 81). O nome do quarto, Fanuel, é de q, t, u e β menos h¹; g, m e h¹ têm ሩፋኤል, Rufael, o mesmo nome do segundo (nota 38, p. 81 / PDF 119). 40:10, ለእግዚአብሔር ፡ ልዑል: é a leitura de β. Os manuscritos antigos têm ለእግዚአ ፡ መናፍስት, do Senhor dos espíritos (nota 39, p. 81).
 
 ## Termos enviados ao glossário
 

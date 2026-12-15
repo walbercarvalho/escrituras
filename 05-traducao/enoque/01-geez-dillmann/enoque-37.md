@@ -21,7 +21,7 @@ Visão que viu, a segunda visão de sabedoria, que viu Henok, filho de Yared (�
 
 E este [é] o princípio dela, da palavra de sabedoria, que levantei [para] falar e dizer aos que habitam sobre a terra seca: Ouvi, primeiros, e vede, últimos, a palavra santa, [as] que falo diante do Senhor dos espíritos.
 
-[Nota E37-N02](#e37-n02)
+[Nota E37-N02](#e37-n02) [Nota E37-C01](#e37-c01)
 
 ## 3
 
@@ -29,7 +29,7 @@ E este [é] o princípio dela, da palavra de sabedoria, que levantei [para] fala
 
 Estes, primeiro, é melhor dizer [?], e [a]os últimos também não reteremos o princípio dela, da sabedoria.
 
-[Nota E37-N02](#e37-n02)
+[Nota E37-N02](#e37-n02) [Nota E37-C01](#e37-c01)
 
 ## 4
 
@@ -37,7 +37,7 @@ Estes, primeiro, é melhor dizer [?], e [a]os últimos também não reteremos o 
 
 Até agora não me foi dado [?], de diante do Senhor dos espíritos, o que recebi, sabedoria, segundo pensei, segundo quis o Senhor dos espíritos, de quem me foi dada a porção da vida eterna.
 
-[Nota E37-N03](#e37-n03)
+[Nota E37-N03](#e37-n03) [Nota E37-C01](#e37-c01)
 
 ## 5
 
@@ -66,6 +66,12 @@ E houve em mim três parábolas, e eu [as] levantei, dizendo a eles, aos que hab
 ### E37-N03: 37:4-5, a sabedoria recebida e as três parábolas
 
 እስከ ፡ ይእዜ ፡ ኢተውህበኒ: até agora não me foi dado [?]; o verbo tem o sufixo de primeira pessoa (a mim), e com ele a frase diz que não foi dado a Henok o que ele recebeu; o sentido pedido pelo contexto é o de Knibb, Until now, there has not been given, by the Lord of Spirits, such wisdom as I have received, que lê sem o sufixo ou toma a frase como comparação; o texto fica como está, e a dúvida vai para a revisão. እምቅድመ ፡ እግዚአ ፡ መናፍስት: de diante do Senhor dos espíritos. ዘነሣእኩ ፡ ጥበበ: o que recebi, sabedoria (naśʾa, tomar, receber, p.404/PDF456). በከመ ፡ ሀለይኩ: segundo pensei (ḥallaya, considerar, pensar, refletir, p.262/PDF314, grafado aqui com ሀ); Knibb, In accordance with my insight. ክፍለ ፡ ሕይወት ፡ ዘለዓለም: a porção da vida eterna, como ክፍልየ, a minha porção, em 39:8. 37:5, ወኮኑ ፡ ብየ ፡ ፫ምሳሌ: e houve em mim três parábolas; ብየ é em mim, comigo, e a construção diz posse: tive três parábolas; Knibb, were imparted to me. ምሳሌ: parábola (məssāle, semelhança, comparação, parábola, provérbio, exemplo, p.365/PDF417). ወአነ ፡ አንሣእኩ: e eu [as] levantei (p.404/PDF456), sem sufixo de objeto. እንዘ ፡ እብሎሙ ፡ ለእለ ፡ የኅድሩ ፡ የብሰ: dizendo a eles, aos que habitam a terra seca; የብሰ está no acusativo, sem ዲበ. የኅድሩ (37:5) e የኀድሩ (37:2) ficam como a transcrição: o tipo não separa ነ de ኀ, e a forma recebida é mantida (F37). Variantes (Annotationes, p. 10 impressa / PDF 126, linhas 29 a 31 do corpo): 37:4, b, AE ቅድመ, sem እም; 37:5, a, A ወአንሰ por ወአነ; b, E ዲበ ፡ የብስ por የብሰ.
+
+<a id="e37-c01"></a>
+
+### E37-C01: Charles 1906
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 76 / PDF 114, imagens ampliadas. 37:2, ነገረ ፡ ቅዱሰ, a palavra santa: Charles imprime ነገረ ፡ ቅዱስ, com g, m, t, f(v) e ,b; os outros manuscritos têm ቅዱሰ (nota 37). Sem a marca de acusativo no adjetivo, ነገረ fica em construto, e a frase diz as palavras do Santo, [as] que falo diante do Senhor dos espíritos. 37:3, እሉ ፡ ቀዳሚ ፡ ይኄይስ ፡ ብሂል: Charles mantém o texto e toma እሉ como nominativo solto; de outro modo, diz ele, seria preciso emendar para እለ, os que, ou para ለእሉ, a estes (nota 39). q e t têm ቀዳሜ. A dúvida continua aberta. 37:4, ኢተውህበኒ, não me foi dado: Charles mantém a negação; só a primeira mão de t tem ዘ no lugar de ኢ, ዘተውህበኒ, o que me foi dado (nota 44). A dúvida continua aberta.
 
 ## Termos enviados ao glossário
 

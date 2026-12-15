@@ -37,7 +37,7 @@ E naqueles dias o vi, a cabeça de dias, quando se sentou no trono da glória de
 
 E o coração deles, dos santos, se encherá de alegria, porque chegou o número dela, da justiça, e a oração deles, dos justos, foi ouvida, e o sangue dele, do justo, diante do Senhor dos espíritos foi requerido.
 
-[Nota E47-N01](#e47-n01)
+[Nota E47-N01](#e47-n01) [Nota E47-C01](#e47-c01)
 
 ## Notas do capítulo
 
@@ -46,6 +46,12 @@ E o coração deles, dos santos, se encherá de alegria, porque chegou o número
 ### E47-N01: 47:1-4, a oração e o sangue dos justos
 
 ዐርገት ፡ ጸሎተ ፡ ጻድቃን ፡ ወደመ ፡ ጻድቅ: subiu a oração dos justos e o sangue do justo; o verbo concorda com ጸሎት, e os dois nomes estão no acusativo depois dele, uso que o ge'ez admite para o sujeito posposto; A põe ቅዱሳን depois de ጸሎተ. 47:2, የኀብሩ: se unirão (ḫabara, unir, juntar, Leslau p.257/PDF309). በ፩ቃል: a uma só voz. ወያስተበቍዑ: e suplicarão (ʾastabqʷʿot, súplica, e mastabqʷəʿ, suplicante, p.100/PDF152). ለስሙ: o nome dele, objeto de bendirão; D በስሙ, no nome dele, que é a leitura de Knibb, in the name. ዘተክዕወ: que foi derramado, no singular, concordando com ደም; A ዘተክዕወት. ከመ ፡ ኢትፀራእ: para que não seja anulada, com sujeito feminino, a oração; ጸሎቶሙ pode depender de በእንተ, como está, ou ser o sujeito adiantado de ኢትፀራእ (e a oração deles, dos justos, para que não seja anulada), leitura que AB, sem ወ, favorecem; ḍarʿa é ser anulado, ficar sem efeito, ficar ocioso (p.151/PDF203); no tipo de Dillmann ራ e ሬ não se distinguem, e D ኢይጽሬዕ e E ኢትጽሬዓ escrevem o verbo com ጽ; Knibb, may not cease. ወትዕግሥት ፡ ኢይኩን ፡ ሎሙ ፡ ለዓለም: e a paciência não seja para eles para sempre (təʿgəšt, paciência, perseverança, p.59/PDF111); isto é, que não tenham de esperar para sempre. 47:3, ርኢክዎ ፡ ለርእሰ ፡ መዋዕል: o vi, a cabeça de dias. ወመጻሕፍተ ፡ ሕያዋን: e os livros dos vivos. ወኵሉ ፡ ኀይሉ: e toda a hoste dele; ኀይል é força e também exército. ወዐውደ ፡ ዚአሁ: e o círculo dele; ʿawd é círculo, o que está em volta (ʿoda, rodear, p.77/PDF129), aqui os que o cercam; Knibb, his Council. ዐውደ ፡ ዚአሁ também se deixa ler como preposição, ao redor dele, e então a hoste está acima dos céus e ao redor dele; AB, sem ወ, leem assim. 47:4, ኍልቋ ፡ ለጽድቅ: o número dela, da justiça. ወደሙ ፡ ለጻድቅ ፡ ... ፡ ተፈቅደ: e o sangue dele, do justo, foi requerido; tafaqda é ser querido, ser requerido, ser necessário (p.163/PDF215), e o texto não tem negação; Knibb traduz had not been required, leitura que o impresso e o aparato não sustentam. Variantes (Aparato de Dillmann, Annotationes, p. 13 impressa / PDF 129, linhas 10 a 15 do corpo): 47:1, a, A insere ቅዱሳን depois de ጸሎተ; 47:2, b, C sem ሰማያት; D ያስተበቍዑ sem ወ; c, D በስሙ; d, A ዘተክዕወት; AB ጸሎቶሙ sem ወ; e, D ኢይጽሬዕ; E ኢትጽሬዓ; E በቅድሜሁ ፡ ለእግዚአ; ef, E ኢይትገበር; f, A ኢይከውን; 47:3, c, D ቅድሜሁ sem በ; cd, E ተከሥቱ ፡ በቅድሜሁ; d, AB ዐውደ sem ወ; 47:4, a, A ወልቦሙሰ.
+
+<a id="e47-c01"></a>
+
+### E47-C01: Charles 1906
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 89 / PDF 127, imagens ampliadas. 47:4, በጽሐ, chegou: é a leitura de β. Os manuscritos antigos têm ቀርበ, aproximou-se (nota 35).
 
 ## Termos enviados ao glossário
 

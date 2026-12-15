@@ -29,7 +29,7 @@ Ali vi as moradas deles, dos escolhidos, e as moradas deles, dos santos; e viram
 
 E ali viram os meus olhos as coisas ocultas dos relâmpagos e do trovão, e as coisas ocultas dos ventos, como se repartem para soprarem sobre a terra, e as coisas ocultas das nuvens e do orvalho; e ali vi de onde sai naquele lugar, e dali se saciam [d]o pó da terra [?].
 
-[Nota E41-N02](#e41-n02)
+[Nota E41-N02](#e41-n02) [Nota E41-C01](#e41-c01)
 
 ## 4
 
@@ -37,7 +37,7 @@ E ali viram os meus olhos as coisas ocultas dos relâmpagos e do trovão, e as c
 
 E ali vi tesouros fechados, e deles se repartem os ventos; e o tesouro do granizo, e o tesouro da névoa, e o das nuvens; e a nuvem dele, acima da terra, habita desde antes do mundo.
 
-[Nota E41-N02](#e41-n02)
+[Nota E41-N02](#e41-n02) [Nota E41-C01](#e41-c01)
 
 ## 5
 
@@ -45,7 +45,7 @@ E ali vi tesouros fechados, e deles se repartem os ventos; e o tesouro do graniz
 
 E vi os tesouros do sol e os da lua, de onde saem e para onde voltam, e o retorno deles, glorioso; e como um é mais honrado do que o outro, e o percurso deles, rico [?]; e não ultrapassam o percurso, e não acrescentam, e não diminuem do percurso deles; e a fé deles guardam, um com o outro, no juramento em que permaneceram.
 
-[Nota E41-N03](#e41-n03)
+[Nota E41-N03](#e41-n03) [Nota E41-C01](#e41-c01)
 
 ## 6
 
@@ -61,7 +61,7 @@ E sai primeiro o sol e faz o caminho dele, por mandamento do Senhor dos espírit
 
 E depois disto, o caminho, o oculto e o manifesto, da lua, e o percurso do caminho dele cumpre naquele lugar, de dia e de noite; um ao outro olha diante do Senhor dos espíritos; e dão graças, e louvam, e não descansam, porque a ação de graças deles é repouso para eles.
 
-[Nota E41-N03](#e41-n03)
+[Nota E41-N03](#e41-n03) [Nota E41-C01](#e41-c01)
 
 ## 8
 
@@ -69,7 +69,7 @@ E depois disto, o caminho, o oculto e o manifesto, da lua, e o percurso do camin
 
 Porque o sol brilhante tem nele muitas voltas, para bênção e para maldição; e a corrida do caminho dele, da lua, [é] para os justos luz e para os pecadores treva, no nome dele, do Senhor, que criou entre a luz e entre a treva, e repartiu o espírito deles, dos humanos, e firmou o espírito deles, dos justos, no nome da justiça dele.
 
-[Nota E41-N04](#e41-n04)
+[Nota E41-N04](#e41-n04) [Nota E41-C01](#e41-c01)
 
 ## 9
 
@@ -77,7 +77,7 @@ Porque o sol brilhante tem nele muitas voltas, para bênção e para maldição;
 
 Porque anjo não impede, e poder não pode impedir, porque o governante a todos eles vê, e a estes todos, diante dele, ele julga.
 
-[Nota E41-N04](#e41-n04)
+[Nota E41-N04](#e41-n04) [Nota E41-C01](#e41-c01)
 
 ## Notas do capítulo
 
@@ -104,6 +104,12 @@ Porque anjo não impede, e poder não pode impedir, porque o governante a todos 
 ### E41-N04: 41:8-9, luz para os justos e treva para os pecadores
 
 እስመ ፡ ለፀሐይ ፡ ብሩህ ፡ ብዙኅ ፡ ምያጤ ፡ ቦቱ: porque o sol brilhante tem nele muitas voltas; ለ com ቦቱ, há nele, diz a posse; məyyāṭe é mudança, revolução dos astros (myṭ, p.377/PDF429); Knibb, makes many revolutions. ለበረከት ፡ ወለመርገም: para bênção e para maldição. ወምርዋጸ ፡ ፍኖቱ ፡ ለወርኅ: e a corrida do caminho dele, da lua (marwāṣ, curso, pista, corrida, p.477/PDF529); ምሕዋር fica percurso e ምርዋጽ corrida, para separar as duas palavras. ዘፈጠረ ፡ ማእከለ ፡ ብርሃን ፡ ወማእከለ ፡ ጽልመት: que criou entre a luz e entre a treva, com ማእከለ repetido; o sentido é que fez a separação entre elas, como diz Knibb, who has created a division between light and darkness, sem palavra para divisão no ge'ez. ወከፈለ ፡ መንፈሶሙ ፡ ለሰብእ: e repartiu o espírito deles, dos humanos. ወአጽንዐ ፡ መንፈሶሙ ፡ ለጻድቃን: e firmou o espírito deles, dos justos. በስመ ፡ ጽድቀ ፡ ዚአሁ: no nome da justiça dele. 41:9, እስመ ፡ መልአክ ፡ ኢይከልእ: porque anjo não impede (kalʾa, impedir, p.281/PDF333). ወሥልጣን ፡ ኢይክል ፡ ከሊአ: e poder não pode impedir; ሥልጣን fica poder, como em 25:4, ao lado de ኃይል, poder, em 40:9. እስመ ፡ መኰንን ፡ ለኵሎሙ ፡ ይሬኢ: porque o governante a todos eles vê; መኰንን é governante no glossário (kʷnn), e Knibb põe the judge. ወእሎንተ ፡ ኵሎሙ ፡ በቅድሜሁ ፡ ውእቱ ፡ ይኴንን: e a estes todos, diante dele, ele julga (kʷannana, julgar, governar, p.287/PDF339). Variantes (Annotationes, p. 12 impressa / PDF 128, linhas 12 a 14 do corpo): 41:8, a, DE ፀሐይ, sem ለ; ab, A põe ቦቱ antes de ብዙኅ e acrescenta ምክንያት, causa, antes de ምያጤ; b, E ለመርገም ፡ ወለበረከት, na ordem inversa; 41:9, c, A ወእሎንቱ.
+
+<a id="e41-c01"></a>
+
+### E41-C01: Charles 1906
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 82-83 / PDF 120-121, imagens ampliadas. 41:3, ፀበለ ፡ ምድር, [d]o pó da terra: g, a primeira mão de t e u têm ጽቡለ, q ጽቡላነ, n ፀበላተ (nota 30, p. 82); Charles fica com ጸበለ, de m, t² e β. ጽቡል é adjetivo, poeirento, coberto de pó (Leslau p. 546 / PDF 598). A dúvida continua aberta. 41:4, ወመዝገበ ፡ በረድ: os manuscritos antigos têm መዝገበ ፡ ዘበረድ ፡ ወነፋስ, o tesouro do granizo e do vento; h, o, v e ,b têm ወነፋሳት; o resto de β não tem a palavra (notas 35 e 36, p. 82). 41:5, ብዑል: só u tem ልዑል, alto (nota 46, p. 82); os demais têm ብዑል. A dúvida continua aberta. 41:5, no fim, በመሐላ ፡ ዘነበሩ, no juramento em que permaneceram: ነበሩ é de parte de β; g e m têm ኃደሩ, e q, t, u e outros, ኀደሩ, em que habitaram (nota 1, p. 83). Charles marca a palavra entre cruzes, como corrompida, e diz que a falha pode ter surgido no hebraico, em que juraram se confunde com habitaram; Flemming propõe no grego a troca de ὡρκίσθησαν, foram ajuramentados, por ᾠκίσθησαν, foram estabelecidos [como moradores]. O original diria então o juramento que juraram; é conjetura, sem manuscrito. 41:7, ወእምድኅረዝ ፡ ፍኖት: g, q e u têm ፍኖተ, no acusativo (nota 9), e u e (v) têm antes ርኢኩ, vi; os outros manuscritos não têm o verbo, mas Charles o põe no texto, porque o acusativo e o contexto o pedem (nota 8, p. 83): e depois disto vi o caminho oculto e manifesto da lua. 41:8, ለፀሐይ ፡ ብሩህ, o sol brilhante: ብሩህ é acréscimo de m, t² e β (menos p e y); g, q, u e a primeira mão de t não o têm (nota 21, p. 83). 41:9, መኰንን ፡ ለኵሎሙ ፡ ይሬኢ: Charles imprime ለመኰንን ፡ ለኵሎሙ ፡ ይሬሲ, com outro verbo no lugar de ይሬኢ, vê; ይሬሲ é só de g (nota 33), e ለመኰንን, só de ,a; Charles admite que መኰንን pode ficar se se ler ይሬኢ com quase todos os manuscritos (nota 32, p. 83).
 
 ## Termos enviados ao glossário
 

@@ -13,7 +13,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 E outras [coisas] vi a respeito do relâmpago: como [alguns] dentre as estrelas se levantam e se tornam relâmpago, e não podem deixar [o que está] com eles [?].
 
-[Nota E44-N01](#e44-n01)
+[Nota E44-N01](#e44-n01) [Nota E44-C01](#e44-c01)
 
 ## Notas do capítulo
 
@@ -22,6 +22,12 @@ E outras [coisas] vi a respeito do relâmpago: como [alguns] dentre as estrelas 
 ### E44-N01: 44:1, estrelas que se tornam relâmpago
 
 ወካልኣተ ፡ ርኢኩ: e outras [coisas] vi; ካልኣት é feminino plural usado como neutro; A ወካልእተ; C ወካልኣት. በእንተ ፡ መብረቅ: a respeito do relâmpago, no singular. እፎ ፡ ይቀውሙ ፡ እምከዋክብት: como [alguns] dentre as estrelas se levantam; እም é partitivo, e o colchete dá o sujeito; Knibb, how some of the stars rise. ወይከውኑ ፡ መብረቀ: e se tornam relâmpago. ወኢይክሉ ፡ ኀዲገ ፡ ምስሌሆሙ: e não podem deixar [o que está] com eles [?]; ኀደገ é abandonar, deixar, largar (ḫadaga, p.258/PDF310), e ምስሌሆሙ é com eles; o objeto não está expresso, e a frase pode dizer que não podem largar a forma que têm, que é a leitura de Knibb, but cannot lose their form, ou que não podem ficar para trás com elas, as estrelas. Variantes (Aparato de Dillmann, Annotationes, p. 12 impressa / PDF 128, linha 21 do corpo): a, A ወካልእተ; C ወካልኣት.
+
+<a id="e44-c01"></a>
+
+### E44-C01: Charles 1906
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 84-85 / PDF 122-123, imagens ampliadas. 44:1, ምስሌሆሙ, com eles: Charles imprime ምሳሌሆሙ, a semelhança deles, com o corretor de t, n e y (nota 1, p. 85): e não podem deixar a semelhança deles. Os outros manuscritos têm ምስሌሆሙ, e t traz na margem a glosa መዓርጊሆሙ.
 
 ## Termos enviados ao glossário
 

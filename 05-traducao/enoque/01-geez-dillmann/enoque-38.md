@@ -21,7 +21,7 @@ Primeira parábola. Quando aparecer a congregação dos justos, e forem julgados
 
 e quando aparecer o Justo à face deles, dos justos escolhidos, cujo feito [está] suspenso no Senhor dos espíritos, e aparecer a luz aos justos e aos escolhidos que habitam sobre a terra seca: onde [será] a morada dos pecadores, e onde o lugar de repouso deles, dos que o negaram, ao Senhor dos espíritos? Melhor lhes teria sido se não tivessem nascido.
 
-[Nota E38-N01](#e38-n01)
+[Nota E38-N01](#e38-n01) [Nota E38-C01](#e38-c01)
 
 ## 3
 
@@ -37,7 +37,7 @@ E quando forem reveladas as coisas ocultas deles, dos justos, serão julgados os
 
 E desde agora não serão poderosos, e não exaltados, os que a possuem, a terra; e não poderão ver a face dos santos, porque do Senhor dos espíritos apareceu a luz dele na face dos santos, e justos, e escolhidos.
 
-[Nota E38-N02](#e38-n02)
+[Nota E38-N02](#e38-n02) [Nota E38-C01](#e38-c01)
 
 ## 5
 
@@ -45,7 +45,7 @@ E desde agora não serão poderosos, e não exaltados, os que a possuem, a terra
 
 E os reis poderosos, naquele tempo, serão destruídos e serão entregues na mão dos justos e santos.
 
-[Nota E38-N02](#e38-n02)
+[Nota E38-N02](#e38-n02) [Nota E38-C01](#e38-c01)
 
 ## 6
 
@@ -53,7 +53,7 @@ E os reis poderosos, naquele tempo, serão destruídos e serão entregues na mã
 
 E dali não há quem implore misericórdia junto ao Senhor dos espíritos, porque se esgotou a vida deles.
 
-[Nota E38-N02](#e38-n02)
+[Nota E38-N02](#e38-n02) [Nota E38-C01](#e38-c01)
 
 ## Notas do capítulo
 
@@ -68,6 +68,12 @@ E dali não há quem implore misericórdia junto ao Senhor dos espíritos, porqu
 ### E38-N02: 38:3-6, o fim dos que possuem a terra
 
 ወሶበ ፡ ይትከሠታ ፡ ኅቡኣቲሆሙ ፡ ለጻድቃን: e quando forem reveladas as coisas ocultas deles, dos justos (kaśata, takaśta, ser revelado, aparecer, p.297/PDF349; ḫəbuʾ, escondido, segredo, p.255/PDF307); o verbo está no feminino plural, e D tem ይትከሠት, no singular. ወይትሀወኩ ፡ ረሲዓን: e serão sacudidos os ímpios, como em 38:1. 38:4, ኢይከውኑ ፡ አዚዛነ ፡ ወኢልዑላነ: não serão poderosos, e não exaltados (ʿazziz, poderoso, forte, p.81/PDF133), grafado aqui com አ, em አዚዛነ e አዚዛን (38:5). እለ ፡ ይእኅዝዋ ፡ ለምድር: os que a possuem, a terra, com o sufixo antecipando. እስመ ፡ ለእግዚአ ፡ መናፍስት ፡ ተርእየ ፡ ብርሃኑ: porque do Senhor dos espíritos apareceu a luz dele; o ለ marca o dono da luz, antecipado pelo sufixo de ብርሃኑ, e o perfeito diz o fato como já acontecido. ለገጸ ፡ ቅዱሳን ፡ ወጻድቃን ፡ ወኅሩያን: na face dos santos, e justos, e escolhidos, cada ወ com o seu e. 38:5, ይትኃጐሉ: serão destruídos, como ሕጕለት, destruição. 38:6, ወእምህየ ፡ አልቦ ፡ ዘያስተምህር: e dali não há quem implore misericórdia; ʾastamḥara é implorar piedade, pedir misericórdia, interceder (p.336/PDF388), grafado aqui com ህ; Knibb, no one will be able to seek the Lord of Spirits. ኀበ ፡ እግዚአ ፡ መናፍስት: junto ao Senhor dos espíritos; C acrescenta ሎሙ, para eles, antes de ኀበ. እስመ ፡ ተወድአ ፡ እንቲአሆሙ ፡ ሕይወት: porque se esgotou a vida deles, literalmente a deles, a vida (tawaddaʾa, esgotar-se, chegar ao fim, p.604/PDF656, no glossário). Variantes (Annotationes, p. 11 impressa / PDF 127, linhas 3 a 5 do corpo): 38:3, a, D ይትከሠት; 38:4, bc, D እግዚአ, sem ለ; c, DE ጻድቃን, sem ወ; 38:5, a, A ኢይትኃጐሉ, não serão destruídos; 38:6, b, C ሎሙ antes de ኀበ.
+
+<a id="e38-c01"></a>
+
+### E38-C01: Charles 1906
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 77-78 / PDF 115-116, imagens ampliadas. 38:2, ጻድቅ, o Justo: é a leitura de m e de β. Charles imprime ጽድቅ, a justiça, com g, q, t e u (nota 19, p. 77): e quando aparecer a justiça à face dos justos. 38:4, ለእግዚአ ፡ መናፍስት ፡ ተርእየ ፡ ብርሃኑ: os manuscritos antigos e d não têm ለ antes de እግዚአ (nota 41, p. 77). Charles emenda, sem manuscrito, ተርእየ em አርአየ (nota 42) e, com Flemming, ለ em በ (nota 44); com ብርሃኖ, de q (nota 43), lê: porque o Senhor dos espíritos fez aparecer a luz dele na face dos santos, justos e escolhidos. ወጻድቃን não tem o ወ nos manuscritos antigos, e Charles acha que a palavra pode ser acréscimo (nota 45). 38:5, ወነገሥት ፡ አዚዛን, os reis poderosos: os manuscritos antigos têm ወ antes de poderosos, os reis e os poderosos; t² e β não o têm (nota 2, p. 78). 38:6, አልቦ ፡ ዘያስተምህር ፡ ኀበ ፡ እግዚአ ፡ መናፍስት: os manuscritos antigos, com c, o(v) e ,b, acrescentam ሎሙ, por eles (nota 5), e têm ለእግዚአ no lugar de ኀበ ፡ እግዚአ (nota 6, p. 78): não há quem implore misericórdia por eles ao Senhor dos espíritos.
 
 ## Termos enviados ao glossário
 
