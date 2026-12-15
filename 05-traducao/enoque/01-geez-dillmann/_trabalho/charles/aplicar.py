@@ -1,8 +1,10 @@
-"""F107: põe nos dados de cada capítulo a nota de Charles 1906 conferida (notas-verificadas.json).
+"""F107: põe nos dados de cada capítulo a nota de Charles 1906 conferida (notas-verificadas.json e notas-lote-*.json).
 Uma nota por capítulo, id ENN-C01, ligada aos versículos que ela trata. Rodar de novo substitui a nota."""
 import json, pathlib
 W = pathlib.Path(__file__).resolve().parents[1]
 V = json.loads((W / "charles" / "notas-verificadas.json").read_text(encoding="utf-8"))
+for f in sorted((W / "charles").glob("notas-lote-*.json")):  # notas dos conferentes, por lote
+    V.update(json.loads(f.read_text(encoding="utf-8")))
 for c, n in V.items():
     c = int(c); p = W / f"cap{c:02d}" / "dados.json"
     d = json.loads(p.read_text(encoding="utf-8"))

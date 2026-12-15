@@ -38,6 +38,7 @@ Um arquivo só: 05-traducao/enoque/01-geez-dillmann/_trabalho/charles/propostas-
 ## Regras
 
 - Ge'ez só por scripts Python em UTF-8 (`python -I`). Nunca imprima ge'ez, grego ou hebraico no terminal do Windows: escreva em arquivo e leia com Read.
+- Arquivos temporários seus ficam numa subpasta só sua (por exemplo lote06 ou conf04) dentro da pasta temporária; a pasta é dividida com outros agentes.
 - Não altere nenhum arquivo além do seu propostas-lote-LL.md e dos recortes em charles/img. Não faça commit. Não abra o apoio inglês (Knibb e outros) nem os dicionários; esta leitura é só de Charles.
 - Rascunhos e scripts seus ficam fora do repositório (na sua pasta temporária).
 - Grave o arquivo de propostas ao terminar cada capítulo, não só no fim.

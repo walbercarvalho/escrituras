@@ -13,7 +13,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 E dali fui a outro lugar da terra, e mostrou-me um monte de fogo que chameja dia e noite.
 
-[Nota E24-N01](#e24-n01)
+[Nota E24-N01](#e24-n01) [Nota E24-C01](#e24-c01)
 
 ## 2
 
@@ -21,7 +21,7 @@ E dali fui a outro lugar da terra, e mostrou-me um monte de fogo que chameja dia
 
 E fui para o lado dele, e vi sete montes preciosos, e cada um sendo diverso um do outro, e pedras preciosas e belas, e tudo precioso, e glorioso o aspecto deles e belo o semblante deles; três para o lado do oriente, e firmes um sobre o outro, e três para o lado do sul [?], e firmes um sobre o outro; e vales profundos e tortuosos, um ao outro não se aproximam.
 
-[Nota E24-N01](#e24-n01)
+[Nota E24-N01](#e24-n01) [Nota E24-C01](#e24-c01)
 
 ## 3
 
@@ -29,7 +29,7 @@ E fui para o lado dele, e vi sete montes preciosos, e cada um sendo diverso um d
 
 E o sétimo monte [estava] no meio deles, destes; e a altura deles, porém, assemelham-se todos como assento de trono [?], e cercam-no árvores de fragrância.
 
-[Nota E24-N02](#e24-n02)
+[Nota E24-N02](#e24-n02) [Nota E24-C01](#e24-c01)
 
 ## 4
 
@@ -37,7 +37,7 @@ E o sétimo monte [estava] no meio deles, destes; e a altura deles, porém, asse
 
 E havia entre elas uma árvore [como] jamais me exalou [perfume] [?], e nem uma dentre elas, e outras também como ela não havia; que é fragrante mais que toda fragrância; e a sua folhagem e a sua flor e a sua madeira não murcham para sempre; e o seu fruto também [é] belo, e o seu fruto, porém, [é] como cachos de palmeira.
 
-[Nota E24-N02](#e24-n02)
+[Nota E24-N02](#e24-n02) [Nota E24-C01](#e24-c01)
 
 ## 5
 
@@ -45,7 +45,7 @@ E havia entre elas uma árvore [como] jamais me exalou [perfume] [?], e nem uma 
 
 E naquele tempo eu disse: Eis esta bela árvore, e bela de ver, e agradável a sua folhagem, e o seu fruto também, graça muita para o olhar do rosto.
 
-[Nota E24-N02](#e24-n02)
+[Nota E24-N02](#e24-n02) [Nota E24-C01](#e24-c01)
 
 ## 6
 
@@ -68,6 +68,12 @@ E naquele tempo respondeu-me Mikael, um dos anjos santos e honrados, que comigo 
 ### E24-N02: 24:3-6, o sétimo monte e a árvore
 
 24:3: ወሳብዕ ፡ ደብር: e o sétimo monte. ማእከሎሙ ፡ ለእሎንቱ: no meio deles, destes, o sufixo antecipando o pronome. ወኑኆሙሰ: e a altura deles, porém (nuḫ, comprimento, altura, p.409/PDF461). ይትማሰሉ ፡ ኵሎሙ: assemelham-se todos (tamāsala, parecer-se um com o outro, p.365/PDF417). ከመ ፡ መንበረ ፡ አትሮንስ: como assento de trono [?]; መንበር é assento, cadeira, trono (manbar, p.384/PDF436), e em 18:8 e 25:3 foi trono; አትሮንስ vem do grego thronos, trono; no Leslau, ʾatrons (T) é estante de leitura e remete a ʾatronos (p.47/PDF99), verbete não localizado nas páginas abertas. As duas palavras juntas dizem assento de trono, como em Knibb (the seat of a throne). ወየዐውድዎ: e cercam-no (ʿoda, rodear, p.77/PDF129). ዕፀወ ፡ መዐዛ: árvores de fragrância (ʿəḍ, árvore, madeira, p.57/PDF109; maʿazā, aroma, perfume, fragrância, p.328/PDF380). 24:4: ዕፅ ፡ አልቦ ፡ ግሙራ ፡ አመ ፡ ፄነወኒ: uma árvore [como] jamais me exalou [perfume] [?]; ግሙራ com negação é nunca, de modo nenhum (gəmurā, p.194/PDF246), e ጼነወ é exalar cheiro, ser fragrante (ṣenawa, p.562/PDF614); o sufixo -ni faz de Henok o objeto: a árvore nunca o tinha alcançado com o seu cheiro. Knibb, such as which I have never smelt. ወኢ ፡ ፩እምውስቴቶሙ: e nem uma dentre elas. ወባዕዳንሂ ፡ ዘከማሁ ፡ ኢኮነ: e outras também como ela não havia. ዘይምዕዝ ፡ እምኵሉ ፡ መዐዛ: que é fragrante mais que toda fragrância (maʿza, cheirar bem, p.328/PDF380). ወቈጽሉ ፡ ወጽጌሁ ፡ ወዕፁ: e a sua folhagem e a sua flor e a sua madeira (qʷaṣl, folha, folhagem, p.450/PDF502; ṣage, flor, p.551/PDF603). ኢይጸመሂ ፡ ለዓለም: não murcham para sempre (ṣamhaya, murchar, p.557/PDF609), no singular. ወፍሬሁኒ ፡ ሠናይ: e o seu fruto também [é] belo. ወፍሬሁሰ ፡ ከመ ፡ አስካለ ፡ በቀልት: e o seu fruto, porém, como cachos de palmeira (ʾaskāl, cacho de uvas ou de tâmaras, p.42/PDF94; baqalt, tamareira, p.101/PDF153). 24:5: ወውእተ ፡ ጊዜ: e naquele tempo. ነዋ: eis. ወአዳም ፡ ቈጽሉ: e agradável a sua folhagem; ʾaddām é agradável, aprazível, belo, e na mesma página do Leslau está ʾaddām, Adão (p.7/PDF59): o leitor de ge'ez ouve o nome do primeiro homem junto da árvore. ወፍሬሆኒ: e o seu fruto também, com ሆ no impresso (conferido a 7x e 8x), contra ወፍሬሁኒ de 24:4, com ሁ; a grafia fica como impressa e o aparato não a comenta. ሞገስ ፡ ጥቀ ፡ ለርእየ ፡ ገጽ: graça muita para o olhar do rosto (mogas, favor, graça, encanto, p.333/PDF385). 24:6: ወክቡራን: e honrados. ዘምስሌየ ፡ ሀሎ: que comigo estava. ውእቱ ፡ ዘዲቤሆሙ: ele, o que [está] sobre eles; Knibb, and was in charge of them, e liga a resposta a 25:1. Variantes (Aparato de Dillmann, Annotationes, p. 9 impressa / PDF 125, linhas 5 a 7 do corpo): 24:3, ab, E ወኑኆሙ, sem ሰ; b, D sem ኵሎሙ; 24:4, b, D traz uma forma de ፄነወኒ que não leio com segurança no impresso: a 8x a segunda e a quarta letras são iguais entre si, ነ ou ኒ (o leitor independente lê ፄነወነ), e Dillmann não explica; D ወባዕዳንሰሂ, com ሰ; d, B ወፍሬሁ sem ኒ; 24:5, b, ABD sem ሠናይ antes de ዕፅ; A ሠናይ sem ወ, no segundo ሠናይ.
+
+<a id="e24-c01"></a>
+
+### E24-C01: Charles 1906 e o grego de Gizé
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 60-63 / PDF 98-101, imagens ampliadas. 24:1-2, ደብረ ፡ እሳት e ወሖርኩ ፡ መንገሌሁ, um monte de fogo e fui para o lado dele: o grego de Gizé tem o plural: mostrou-me montes de fogo ardendo (ὄρη πυρὸς καιόμενα) e além deles fui (ἐπέκεινα αὐτῶν ἐπορεύθην) (p. 61 / PDF 99). 24:2, ወአዕባነ ፡ ክቡራነ ፡ ወሠናያነ, e pedras preciosas e belas: o grego liga as pedras aos montes: cujas pedras [são] preciosas na beleza (ὧν οἱ λίθοι ἔντιμοι τῇ καλλονῇ); Charles nota que o etíope está no acusativo, mas com pequena mudança pode ser lido no nominativo (nota 10, p. 61 / PDF 99). 24:2, መንገለ ፡ ሰሜን, para o lado do sul [?]: o grego tem três para o sul (τρία ἐπὶ νότον, p. 61 / PDF 99), como em 26:2 (πρὸς νότον, p. 65 / PDF 103). Apoia sul na dúvida geez-24-2. 24:2, ወጠዋያተ, e tortuosos: o grego tem vales profundos e ásperos (τραχεῖαι), e Charles diz que o etíope supõe σκολιαί, tortuosos (nota 11, p. 61 / PDF 99). 24:3, ወኑኆሙሰ ፡ ይትማሰሉ ፡ ኵሎሙ ፡ ከመ ፡ መንበረ ፡ አትሮንስ, e a altura deles, porém, assemelham-se todos como assento de trono [?]: o grego diz do sétimo monte: e excedia na altura, semelhante a assento de trono (ὑπερεῖχεν τῷ ὕψει, ὅμοιον καθέδρᾳ θρόνου) (p. 61 / PDF 99). Apoia assento de trono (geez-24-3) e põe a comparação só no sétimo monte. Charles imprime ወኖኆሙ ፡ ዘይትማሰሉ ፡ [ኵሎሙ]: ኖኆሙ, que ele iguala a ὑπερεῖχεν αὐτῶν, excedia-os, é de h, o, ,b, e os outros manuscritos têm ኑኆሙሰ; o ዘ é emenda dele do ሰ final, que está em todos os manuscritos; e ele põe ኵሎሙ, todos, entre colchetes, por faltar no grego e em d (notas 47 a 49, p. 61 / PDF 99). 24:3, ዕፀወ ፡ መዐዛ, árvores de fragrância: o grego tem árvores belas (εὐειδῆ), e Charles julga certo o etíope, que supõe εὐώδη, fragrantes (nota 15, p. 61 / PDF 99). 24:4, አልቦ ፡ ግሙራ ፡ አመ ፡ ፄነወኒ, [como] jamais me exalou [perfume] [?]: o grego diz uma árvore que nunca cheirei, e nenhum outro sentiu o cheiro delas, e nenhuma outra [era] semelhante a ela (δένδρον ὃ οὐδέποτε ὠσφράμμαι καὶ οὐδεὶς ἕτερος αὐτῶν ὠσφράνθη, p. 61-63 / PDF 99-101); ὠσφράνθη é emenda de Beer, e o manuscrito grego tem ηὐφράνθη, alegrou-se. Charles explica o etíope ወኢ ፡ ፩እምውስቴቶሙ, e nem uma dentre elas: o grego que o tradutor tinha não trazia o verbo, e ele tomou αὐτῶν, delas, por dentre elas (nota 16, p. 61 / PDF 99). Toca a dúvida geez-24-4. Os manuscritos q e u têm ዘ antes de አልቦ, que Charles imprime (nota 54, p. 61). 24:5, ወሠናይ ፡ ለርእይ e ወፍሬሆኒ, e bela de ver e o seu fruto também: o grego diz como é bela esta árvore, e fragrante, e belas as folhas, e as flores dela belas à vista (p. 63 / PDF 101). Charles marca as duas expressões etíopes como corrompidas: bela de ver supõe εὐειδές, de bela aparência, e o grego εὐῶδες, fragrante, é quase certamente o certo; ፍሬሁ, fruto, é corrupção de ጽጌሁ, flores (notas 9 e 10, p. 62 / PDF 100). ነዋ, eis, só está em β, e Charles manda pôr ከመ, como, pelo grego (nota 6).
 
 ## Termos enviados ao glossário
 

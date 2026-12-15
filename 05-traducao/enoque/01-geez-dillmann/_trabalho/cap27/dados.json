@@ -13,13 +13,15 @@
   "2": {
    "pt": "Naquele tempo respondeu-me Urael (ኡራኤል, Uriel), um dos anjos santos, que estava comigo, e disse-me: Este vale maldito [é] para os malditos até para sempre; aqui se reunirão todos os que dizem com a sua boca contra Egziabher palavra que não convém, e a respeito da glória dele falam coisas duras; aqui os reunirão, e aqui [é] o lugar do julgamento deles.",
    "notas": [
-    "E27-N01"
+    "E27-N01",
+    "E27-C01"
    ]
   },
   "3": {
    "pt": "E nos últimos dias haverá sobre eles a figura do julgamento que [é] em justiça, diante dos justos, para sempre, todos os dias; aqui o bendirão os misericordiosos, ao Senhor da glória, Rei eterno.",
    "notas": [
-    "E27-N02"
+    "E27-N02",
+    "E27-C01"
    ]
   },
   "4": {
@@ -31,7 +33,8 @@
   "5": {
    "pt": "Naquele tempo eu também o bendisse, ao Senhor da glória, e falei-lhe, e mencionei[-o], como convém à grandeza dele.",
    "notas": [
-    "E27-N02"
+    "E27-N02",
+    "E27-C01"
    ]
   }
  },
@@ -45,6 +48,11 @@
    "id": "E27-N02",
    "titulo": "27:3-5, a bênção dos misericordiosos",
    "texto": "27:3: ወበደኃሪ ፡ መዋዕል: e nos últimos dias, literalmente no último dos dias (dəḫāri, último, posterior, Leslau p.129/PDF181). አርአያ ፡ ኵነኔ: a figura do julgamento, como አርአያ em 19:3 (ʾarʾayā, exemplar, semelhança, aparência, figura, p.459/PDF511); Knibb, the spectacle. ዘበጽድቅ: que [é] em justiça. ለዓለም ፡ ኵሎ ፡ መዋዕለ: para sempre, todos os dias; Knibb não traduz ኵሎ ፡ መዋዕለ. ይባርክዎ ፡ መሀርያን ፡ ለእግዚአ ፡ ስብሐት: o bendirão os misericordiosos, ao Senhor da glória, o sufixo antecipando o nome. መሀርያን é plural de maḥāri, misericordioso (maḥara, ter misericórdia, p.336/PDF388), grafado com ሀ em vez de ሐ; mahara com ሀ é ensinar (p.334/PDF386), e mahāri é mestre, mas o plural mestres não cabe na frase; Knibb, the merciful. 27:4: በምሕረት: pela misericórdia (məḥrat, compaixão, perdão, misericórdia, p.336/PDF388); Knibb, on account of his mercy. በከመ ፡ ከፈሎሙ: conforme lhes repartiu (o livro usa conforme e como para በከመ segundo o contexto, como em 5, 14 e 25; kafala, distribuir, repartir, dar uma parte, p.276/PDF328); Knibb acrescenta their lot. 27:5: አነኒ: eu também. ወነገርኩ ፡ ሎቱ: e falei-lhe (nagara, dizer, falar, p.392/PDF444). ወዘከርኩ: e mencionei[-o], sem objeto expresso (zakara, lembrar, mencionar, p.636/PDF688). በከመ ፡ ይደሉ ፡ ለዕበዩ: como convém à grandeza dele (ʿəbay, p.55/PDF107); a grandeza pode ser objeto de convém ou de mencionei; Knibb, and I remembered His majesty, as was fitting. Variantes (Aparato de Dillmann, Annotationes, p. 9 impressa / PDF 125, linhas 22 a 25 do corpo): 27:3, c, D põe በምሕረት depois de ይባርክዎ, como em 27:4; d, A ለእግዚአብሔር por ለእግዚአ ፡ ስብሐት; 27:5, b, D ለእግዚአብሔር por ለእግዚአ ፡ ስብሐት; DE ወሎቱ ፡ ነገርኩ, na ordem inversa."
+  },
+  {
+   "id": "E27-C01",
+   "titulo": "Charles 1906 e o grego de Gizé",
+   "texto": "Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 66-67 / PDF 104-105, imagens ampliadas. 27:2, ወዝየ ፡ ምኵናኖሙ, e aqui [é] o lugar do julgamento deles: o grego diz e aqui será a morada (τὸ οἰκητήριον, p. 67 / PDF 105). Charles imprime ምኵናኒሆሙ, dos manuscritos antigos menos t e u, e diz que talvez as duas formas venham de መካኖሙ, o lugar deles (nota 39, p. 66 / PDF 104; nota 9, p. 67 / PDF 105). 27:3, ይከውን ፡ ላዕሌሆሙ ፡ አርአያ ፡ ኵነኔ, haverá sobre eles a figura do julgamento: o grego liga o começo do versículo a 27:2 e não tem a figura: aqui será a morada, nos últimos tempos, nos dias do julgamento verdadeiro, diante dos justos, por todo o tempo. Charles diz que o etíope supõe haverá a visão (ἔσται ἡ ὅρασις) onde o grego tem nos dias, e por isso começa frase nova (nota 10, p. 67 / PDF 105); e põe ለዓለም entre colchetes, como tradução dobrada de por todo o tempo (nota 41, p. 66 / PDF 104). 27:3, መሀርያን, os misericordiosos: Charles emenda para ምሑራን, os que receberam misericórdia, sem manuscrito; o manuscrito grego tem os ímpios (ἀσεβεῖς), que ele corrige para os piedosos (εὐσεβεῖς) (nota 44, p. 66 / PDF 104; nota 11, p. 67 / PDF 105). 27:5, ወነገርኩ ፡ ሎቱ ፡ ወዘከርኩ, e falei-lhe, e mencionei[-o]: o grego diz e a glória dele declarei, e cantei hinos magnificamente (καὶ τὴν δόξαν αὐτοῦ ἐδήλωσα καὶ ὕμνησα μεγαλοπρεπῶς, p. 67 / PDF 105). Charles emenda ዘከርኩ para ዘመርኩ, cantei, pelo grego e sem manuscrito (q tem ተዘከርኩ), e propõe repor ስብሐተ, glória, antes de ሎቱ (notas 50 e 51, p. 66-67 / PDF 104-105)."
   }
  ],
  "termos_glossario": [

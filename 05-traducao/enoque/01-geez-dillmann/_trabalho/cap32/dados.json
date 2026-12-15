@@ -7,25 +7,29 @@
   "1": {
    "pt": "E depois destes perfumes, para o norte, enquanto eu olhava acima dos montes, vi sete montes cheios de nardo puro, e árvores de fragrância, e canela, e pimenta.",
    "notas": [
-    "E32-N01"
+    "E32-N01",
+    "E32-C01"
    ]
   },
   "2": {
    "pt": "E dali fui acima da cabeça deles, daqueles montes, enquanto ele [estava] longe, para o oriente; e passei por sobre o mar Ertra (ኤርትራ, Eritreu), e dele fiquei longe, e passei acima dele, do anjo Zutel (ዙጥኤል, Zotiel).",
    "notas": [
-    "E32-N01"
+    "E32-N01",
+    "E32-C01"
    ]
   },
   "3": {
    "pt": "E vim ao jardim da justiça, e vi, além deles, daquelas árvores, árvores muitas e grandes, [que] brotam ali, e com o odor delas bom, grandes, e a beleza delas muita, e gloriosas; e a árvore da sabedoria, da qual, comendo eles, a conhecem, a sabedoria grande.",
    "notas": [
-    "E32-N02"
+    "E32-N02",
+    "E32-C01"
    ]
   },
   "4": {
    "pt": "E assemelha-se à alfarrobeira, e o fruto dela [é] como cachos de videira, muito belo; e o odor dela, daquela árvore, vai e chega longe.",
    "notas": [
-    "E32-N02"
+    "E32-N02",
+    "E32-C01"
    ]
   },
   "5": {
@@ -37,7 +41,8 @@
   "6": {
    "pt": "E respondeu-me o anjo santo Rufael, que estava comigo, e disse-me: Esta é a árvore da sabedoria, da qual comeram o teu pai ancião e a tua mãe anciã, que te precederam, e a conheceram, a sabedoria; e abriram-se os olhos deles, e souberam que estavam nus, e foram expulsos do jardim.",
    "notas": [
-    "E32-N02"
+    "E32-N02",
+    "E32-C01"
    ]
   }
  },
@@ -51,6 +56,11 @@
    "id": "E32-N02",
    "titulo": "32:3-6, o jardim da justiça e a árvore da sabedoria",
    "texto": "32:3: ወመጻእኩ ፡ ውስተ ፡ ገነተ ፡ ጽድቅ: e vim ao jardim da justiça (gannat, jardim, jardim do Éden, paraíso, Leslau p.199/PDF251, como em 20:7). ካሐካሐቲሆሙ: além deles (kahaka, kahak, lá, do outro lado, além; com sufixos kahakātihomu, além deles, p.278/PDF330); a palavra foi ampliada a 10x no impresso e confere com a fonte. ለእልክቱ ፡ ዕፀው: daquelas árvores, o sufixo antecipando. ዕፀወ ፡ ብዙኃነ ፡ ወዐቢያነ ፡ ይበቍሉ ፡ በህየ: árvores muitas e grandes, [que] brotam ali (baqʷala, brotar, crescer, p.100/PDF152); ዕፀወ está no acusativo, objeto de ርኢኩ, e o verbo vem sem ዘ. ወእንዘ ፡ ፄናሆሙ ፡ ሠናይ: e com o odor delas bom, literalmente e enquanto o odor delas [é] bom (ṣenā, cheiro bom ou mau, perfume, p.562/PDF614). ዐቢያን ፡ ወስኖሙ ፡ ብዙኅ ፡ ወስቡሓን: grandes, e a beleza delas muita, e gloriosas (śən, beleza, graça, excelência, p.532/PDF584; səbbuḥ, como em 24:2, p.483/PDF535); ዐቢያን e ስቡሓን estão no nominativo plural. ወዕፀ ፡ ጥበብ: e a árvore da sabedoria, no acusativo singular, segundo objeto de ርኢኩ; Knibb, the Trees of Wisdom, no plural. ዘእምኔሁ ፡ በሊዖሙ ፡ የአምርዋ ፡ ለጥበብ ፡ ዐባይ: da qual, comendo eles, a conhecem, a sabedoria grande; በሊዖሙ é o gerúndio de በልዐ com o sufixo do sujeito; o sufixo de የአምርዋ antecipa ለጥበብ, e ዐባይ, grande, vai com sabedoria. 32:4: ወይመስል ፡ ሐመረ ፡ ጽራእ: e assemelha-se à alfarrobeira (ḥomara ṣarāʾ, alfarrobeira, fruto da alfarrobeira, p.234/PDF286; ṣərāʾ, que ocorre em ḥamara ṣarāʾ, p.563/PDF615); Knibb, the carob tree. A segunda letra de ጽራእ foi ampliada a 14x: o laço não distingue ራ de ሬ nesse tipo (o ሬ de ፍሬሁ na mesma linha e o ራ de እቤራዊት em 32:6 têm o mesmo desenho), e fica a forma recebida (F37), que é a do Leslau. ወፍሬሁ ፡ ከመ ፡ አስካለ ፡ ወይን: e o fruto dela [é] como cachos de videira (ʾaskāl, cacho, p.42/PDF94). ጥቀ ፡ ሠናይ: muito belo, como ሠናይ do fruto em 24:4. ወፄናሁ ፡ ለውእቱ ፡ ዕፅ ፡ የሐውር ፡ ወይበጽሕ ፡ ነዊኃ: e o odor dela, daquela árvore, vai e chega longe; ነዊኃ é o acusativo adverbial de ነዊኅ, longo, alto (p.409/PDF461); Knibb, spreads and penetrates afar. 32:5: ሠናይ ፡ ዝዕፅ: bela [é] esta árvore. ወከመ ፡ ሠናይ ፡ ወፍሡሕ ፡ ርእየቱ: e quão bela e agradável [é] a aparência dela; ከመ é exclamativo (faśśuḥ, alegre, jubiloso, agradável, p.168/PDF220; rəʾyat, aparência, vista, semblante, p.459/PDF511). 32:6: ወአውሥአኒ ፡ መልአክ ፡ ቅዱስ ፡ ሩፋኤል ፡ ዘምስሌየ ፡ ሀሎ: e respondeu-me o anjo santo Rufael, que estava comigo (glossário: Rufael; Knibb, Raphael). ዝውእቱ ፡ ዕፀ ፡ ጥበብ: esta é a árvore da sabedoria. በልዑ ፡ አቡከ ፡ አረጋዊ ፡ ወእምከ ፡ እቤራዊት: comeram o teu pai ancião e a tua mãe anciã (ʾaragāwi, velho, idoso, ancião, p.37/PDF89; ʾəberāwi, feminino ʾəberāwit, velho, velha, p.5/PDF57); Knibb, your ancient father and ancient mother. እለ ፡ ቀደሙከ: que te precederam. ወአእመርዋ ፡ ለጥበብ: e a conheceram, a sabedoria, o sufixo antecipando. ወተፈትሐ ፡ አዕይንቲሆሙ: e abriram-se os olhos deles; o verbo está no singular masculino com sujeito plural (tafatḥa, passivo de fatḥa, abrir, soltar, p.170/PDF222). ከመ ፡ ዕራቃኒሆሙ ፡ ሀለዉ: que estavam nus, literalmente que nus deles estavam (ʿərāq, nudez, nu, p.71/PDF123). ወተሰዱ ፡ እምገነት: e foram expulsos do jardim (tasadda, passivo de sadada, banir, expulsar, p.485/PDF537). Variantes (Aparato de Dillmann, Annotationes, p. 10 impressa / PDF 126, linhas 9 a 12 do corpo): 32:3, b, DE ከሐከሐቲሆሙ, com ከ na primeira e na terceira letra (aparato ampliado a 14x; o texto tem ካ); D ለእልኩ por ለእልክቱ; 32:4, a, D ኆመረ, E ሖመረ; 32:5, a, A sem ሠናይ; 32:6, ab, A ቅዱስ ፡ ሩፋኤል ፡ መልአክ ፡ ዘሀሎ ፡ ምስሌየ; b, A acrescenta ዝኩ ፡ ዕፅ depois de ወይቤለኒ; e, BC ዕራቃቲኒሆሙ."
+  },
+  {
+   "id": "E32-C01",
+   "titulo": "Charles 1906 e o grego de Gizé",
+   "texto": "Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 70-75 / PDF 108-113, imagens ampliadas. 32:1, ወዕፀወ ፡ መዐዛ, e árvores de fragrância: o grego diz para o norte, para o oriente, vi sete montes cheios de nardo bom e de lentisco (σχίνου) e de canela e de pimenta (p. 71-73 / PDF 109-111); Charles chama árvores de fragrância de tradução livre de lentisco (nota 1 do grego, p. 72 / PDF 110). O grego junta para o oriente depois de para o norte. 32:2, ርኁቀ ፡ ኮንኩ ... ለመልአክ ፡ ዙጥኤል, fiquei longe ... do anjo Zutel: o grego diz e fui a Akron (ἐπ᾽ Ἄκρων), e dali passei por cima de Zotiel (διέβην ἐπάνω τοῦ Ζωτιήλ), sem anjo (p. 73 / PDF 111). Charles julga ኮንኩ, fiquei, corrupção de ሖርኩ, fui, como no grego (nota 12, p. 72 / PDF 110); anjo falta no grego (nota 14; nota 4 do grego, p. 72). 32:2, እንዘ ፡ ርኁቅ ፡ ውእቱ ፡ ለጽባሕ, enquanto ele [estava] longe, para o oriente: o grego diz sobre os cimos de todos estes montes, ficando [eu] longe, ao oriente da terra (μακρὰν ἀπέχων πρὸς ἀνατολὰς τῆς γῆς): quem está longe é Henok (p. 73 / PDF 111; notas 8 e 9, p. 72 / PDF 110). 32:3, ይበቍሉ ፡ በህየ, [que] brotam ali: o grego tem duas ali (δύω μὲν ἐκεῖ); Charles diz que o etíope supõe φυόμενα, que crescem, e que, se duas fosse certo, faltaria a árvore da vida antes da árvore da sabedoria, o que os capítulos 24 e 25 contrariam (nota 7 do grego, p. 72 / PDF 110). No fim, o grego diz de cujo fruto santo comem (p. 73 / PDF 111). 32:4, ወይመስል ፡ ሐመረ ፡ ጽራእ, e assemelha-se à alfarrobeira: o grego diz aquela árvore [é] semelhante ao pinheiro na altura, e as folhas dela semelhantes [às da] alfarrobeira (στροβιλέᾳ ... κερατίᾳ); Charles diz que a parte do pinheiro caiu do etíope por salto de olho (nota 11 do grego, p. 73 / PDF 111). 32:6, ዘእምኔሁ ፡ በልዑ ፡ አቡከ ፡ አረጋዊ ፡ ወእምከ ፡ እቤራዊት, da qual comeram o teu pai ancião e a tua mãe anciã: o grego de Gizé acaba neste versículo, em da qual comeu o teu pai (ἐξ οὗ ἔφαγεν ὁ πατήρ σου), com o verbo no singular (p. 75 / PDF 113)."
   }
  ],
  "termos_glossario": [
