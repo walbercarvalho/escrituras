@@ -1405,3 +1405,10 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - balanco.md escrito em 05-traducao/enoque/01-geez-dillmann, pela relação de LICOES.md: tabela por parte do livro (1060 versículos, 323 notas, 72 marcas [?] em 68 versículos, 178 trocas F37, 650 propostas do leitor e 564 aceitas), contadas por script sobre os dados.
 - Achado ao levantar as fontes das notas: o aparato de Charles 1906 e os fragmentos grego e latino que ele imprime não entraram em nenhuma nota; o plano os previa (pronto quando, item 3). As notas usam o aparato de Dillmann. Fica registrado no balanço como pendência, para Walber decidir.
 - LICOES.md (materiais concluídos), PROGRESSO.md, CATALOGO.md (seção 11) e o plano atualizados. Próxima: etapa 14, aprovação de Walber.
+
+## 15/12/2026: 1 Enoque em ge'ez, variantes de Charles 1906 (F106), piloto do capítulo 1
+
+- Walber decidiu abrir uma etapa para as variantes de Charles 1906 antes da aprovação (F106).
+- Estrutura de Charles (01-fontes/geez-enoque; página impressa = PDF − 38): páginas pares com o texto etíope dele e o aparato dos manuscritos (g, m, q, t, u antigos; β, o grupo mais novo, que é o tipo de Dillmann); nas páginas ímpares dos capítulos 1 a 32, o grego de Gizé com notas; do 33 em diante, cerca de 155 páginas só etíopes; o latim de 106 no fim. Sem camada de texto útil.
+- Piloto do capítulo 1 (PDF 40 a 43, imagens ampliadas; formas citadas conferidas a 5x a 7x): sete pontos que mudam o sentido, três deles ligados a dúvidas abertas (geez-1-2, 1-3, 1-8). Proposta em _trabalho/charles/piloto-cap01.md; nada mudou no texto. Aguarda Walber aprovar o formato e o alcance.
+
