@@ -1386,3 +1386,9 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Arquivos: enoque-105.md a enoque-108.md; _trabalho/cap105 a cap108; GLOSSARIO.md; REVISAO-PENDENTE.md; PROGRESSO.md; leitores HTML. A linha do lote 3 no PROGRESSO.md foi reescrita para não ler E agora também como forma fixada.
 - Leitores HTML: os dois geradores (ferramentas/gerar-html-enoque.py e a entrada de 1 Enoque em ge'ez em ferramentas/leitura-fluida/livros.json) procuravam só pastas cap?? de dois dígitos, e a ordem era de texto; por isso os capítulos 100 a 104, do lote 3, não tinham entrado nos leitores, embora o diário daquele lote diga que foram gerados. O padrão passou a cap* com ordem numérica, e os leitores agora têm 108 capítulos e 1060 versículos, em ordem.
 - Pendências: aprovação de Walber dos termos propostos; fechamento da etapa 11.
+
+## 15/12/2026: 1 Enoque em ge'ez, etapa 11 concluída (capítulos 91 a 108)
+
+- Quatro lotes com commit: 3d5229b (91-95), f9365b1 (96-99), c5283b3 (100-104), 213abee (105-108). 205 versículos; 34 trocas F37 (X145 a X178); leitor independente em todos os lotes, 75 propostas, 71 aceitas; 8 marcas [?], em 8 entradas de REVISAO-PENDENTE.md.
+- Tempo real: cerca de 3 h (14/12 21:00 a 22:15 e 15/12 02:55 a 04:50, menos a pausa do limite de uso); previsto, 3 h.
+- Lições L125 a L130 em LICOES.md. Plano atualizado (PLANO-ENOQUE-GEEZ.md, plano/enoque-geez) e republicado no mesmo endereço. Próxima: etapa 12, conferência final do livro.

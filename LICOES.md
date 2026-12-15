@@ -665,3 +665,27 @@ Data: 13/12/2026. O leitor do capítulo 89 achou seis nomes com sufixo de 3ª pe
 ### L124: Leitor independente com brief próprio troca de modelo sem perder o lote
 
 Data: 13/12/2026. No lote 2 da etapa 10, os três leitores Fable 5.2 pararam no limite de uso; o capítulo 88 já estava gravado, porque o brief manda gravar cada capítulo ao terminá-lo. O resto foi relido pelo Sonnet 5.5 com o mesmo brief, que traz páginas, linhas e regras, e o leitor continuou independente de quem traduziu. Um dos leitores deixou três rascunhos (mk.sh, f.txt, md39.txt) na pasta do capítulo, e eles entraram no commit do lote; saíram no commit seguinte. Uso: manter o brief completo em arquivo; dizer no brief que rascunhos vão para o scratchpad; antes do commit, listar os arquivos de cada pasta de capítulo. Limite: outro modelo pode achar outro tipo de erro; o diário registra qual modelo leu cada parte. [diário](DIARIO.md)
+
+### L125: Leitor do livro se confere pela contagem de capítulos e versículos
+
+Data: 15/12/2026. Os dois geradores dos leitores de 1 Enoque em ge'ez procuravam pastas cap?? (dois dígitos) e ordenavam como texto. No lote 3 da etapa 11 os capítulos 100 a 104 ficaram de fora dos dois leitores, sem erro, e o diário daquele lote registrou os leitores como gerados; a falta só apareceu no lote 4, quando a contagem não mudou (960 versículos). O padrão passou a cap* com ordem numérica, e os leitores têm 108 capítulos e 1060 versículos. Uso: depois de gerar, comparar a contagem que o gerador imprime com o número de pastas de capítulo e de versículos dos dados. Limite: a contagem certa não prova a ordem; conferir também a sequência dos capítulos no HTML. [diário](DIARIO.md)
+
+### L126: "O dicionário não registra" só depois do verbete inteiro em imagem
+
+Data: 15/12/2026. A nota de 106:5 dizia que o Leslau não registra para እግር outro sentido além de pé. O leitor independente apontou o contrário, e a página 11 aberta em imagem traz no mesmo verbete ʾəgra ḍaḥāy, ray of sunlight, beams of the sun. A camada de texto tinha a linha; a nota tinha sido escrita pela primeira glosa do verbete. Uso: afirmação negativa sobre um dicionário (não registra, só dá) se escreve depois de ler o verbete inteiro, subverbetes incluídos, na imagem. Limite: vale para o Lexicon de Dillmann do mesmo modo. [diário](DIARIO.md)
+
+### L127: Antes do leitor, cada tradução se confere contra o glossário, nomes comuns e verbos
+
+Data: 15/12/2026. No lote 4 da etapa 11 a conferência das traduções contra o GLOSSARIO.md achou cinco formas fora do que o livro já fixara: ultrapassar para ኀለፈ (18:15), lamentos para አውያት (83:6), sofrimento para ፃዕር, cobiçar para ፈተወ e reluzir para ተወኀወኀ, porque resplandecer já é ተለሐየ. Nenhuma era nome próprio. Uso: antes de mandar o lote ao leitor, procurar no glossário o lema de cada palavra de conteúdo do rascunho, e não só os nomes e os verbos marcados (amplia a L112). Limite: palavra que muda de sentido no contexto pode variar, com o motivo registrado. [diário](DIARIO.md)
+
+### L128: Locução fixa também deriva entre lotes
+
+Data: 15/12/2026. ወይእዜኒ é E agora no livro. Nos lotes 2 e 3 da etapa 11 a locução saiu como E agora também em 97:9, 98:1 e 98:10, lendo o -ni como partícula de realce; a conferência do lote 3 voltou os três lugares a E agora. Uso: as locuções fixas do glossário (ወይእዜኒ, ወሶበ, እስመ ናሁ e outras) entram na mesma busca por script das palavras do glossário. Limite: o -ni de realce existe fora da locução, e ali continua a ser traduzido. [diário](DIARIO.md)
+
+### L129: HaCohen lê ቡ como ብ
+
+Data: 15/12/2026. Das 34 trocas F37 da etapa 11 (X145 a X178), 13 trocam ብ por ቡ: a transcrição perde o traço da segunda ordem do ብ no tipo de Dillmann. No capítulo 108 houve oito falhas do mesmo tipo, e a releitura inteira pela F37 não achou outra. Uso: nos capítulos que faltam conferir, listar por script as formas com ብ em que a gramática pede ቡ (3ª pl. do perfeito, -bu em ስቡሕ, አቡ-) e ampliar cada uma na imagem antes da tradução. Limite: a forma recebida fica quando a imagem não decide (F37). [diário](DIARIO.md)
+
+### L130: Identificador de troca se copia do registro
+
+Data: 15/12/2026. No lote 4 da etapa 11 as notas citavam X172 a X177 com um número de deslocamento e três trocas com a letra errada (ዐ e ረ em vez de ቡ); os identificadores tinham sido escritos de memória. A conferência contra o registro de trocas corrigiu as notas antes das retificações. Uso: as notas citam o identificador, a forma e a letra tirados do registro por script, e não digitados. Limite: nenhum identificado. [diário](DIARIO.md)

@@ -23,7 +23,7 @@ Fontes: CATALOGO.md, seção 11.
 
 ## Etapas
 
-Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026) e de 4Q201. Etapas 3 e 4 feitas em 10/12/2026. Etapas 5 a 8 feitas em 10 e 11/12/2026; etapa 9 em 12/12/2026; etapa 10 em 13/12/2026. Tempo até o fim, somando as previsões das etapas 11 a 14: cerca de 5 h. Tokens do que falta: cerca de 2,2 milhões.
+Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026) e de 4Q201. Etapas 3 e 4 feitas em 10/12/2026. Etapas 5 a 8 feitas em 10 e 11/12/2026; etapa 9 em 12/12/2026; etapa 10 em 13/12/2026; etapa 11 em 14 e 15/12/2026. Tempo até o fim, somando as previsões das etapas 12 a 14: cerca de 2 h. Tokens do que falta: cerca de 0,5 milhão.
 
 | Nº | Etapa | Quem | Previsto | Real | Tokens | Modelo | Estado |
 |---|---|---|---|---|---|---|---|
@@ -38,8 +38,8 @@ Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026)
 | 8 | Livro das Parábolas, 37 a 71, sete lotes | Claude | 5 h | ~10 h, aproximado (11/12 09:42 a 23:30, menos a pausa do limite de uso) | não medido | Opus 5.5 (Fable 5.2 no leitor) | feita: 295 versículos em enoque-37.md a enoque-71.md, sete lotes com commit (83c94aa a d5721fe), leitor independente em todos, 35 trocas F37 (X48 a X82), 21 marcas [?] em REVISAO-PENDENTE; títulos decididos por Walber em F95 a F98 |
 | 9 | Livro astronômico, 72 a 82, três lotes | Claude | 2 h 30 | ~1 h 35, aproximado (12/12 07:00 a 08:35) | não medido | Opus 5.5 (Fable 5.2 no leitor) | feita: 154 versículos em enoque-72.md a enoque-82.md, três lotes com commit (fa6f6ef, 55503b4, 32388ee), leitor independente em todos (112 propostas), 40 trocas F37 (X83 a X122), 7 marcas [?] em REVISAO-PENDENTE, 22 nomes novos |
 | 10 | Livro dos Sonhos, 83 a 90, dois lotes | Claude | 2 h 30 | ~2 h 10, aproximado (13/12 00:07 a 02:15) | não medido | Opus 5.5 (Fable 5.2 e Sonnet 5.5 no leitor) | feita: 159 versículos em enoque-83.md a enoque-90.md, dois lotes com commit (a0625fc, 0798a4a), leitor independente em todos (54 propostas), 22 trocas F37 (X123 a X144), 5 marcas [?] em 4 entradas de REVISAO-PENDENTE, decisões F103 a F105 |
-| 11 | Epístola de Enoque e final, 91 a 108, quatro lotes | Claude | 3 h | | 1,5–2 milhões | Opus 5.5 (Fable 5.2 no leitor; Sonnet 5.5 se o Fable estiver no limite), sessão nova | próxima |
-| 12 | Conferência final: regras de forma (F11, F13, F58) por script e correspondência entre dados, Markdown, estudo e leitor | Claude | 45 min | | 150–250 mil | Sonnet 5.5 | |
+| 11 | Epístola de Enoque e final, 91 a 108, quatro lotes | Claude | 3 h | ~3 h, aproximado (14/12 21:00 a 22:15 e 15/12 02:55 a 04:50, menos a pausa do limite de uso) | não medido | Opus 5.5 (Fable 5.2 no leitor) | feita: 205 versículos em enoque-91.md a enoque-108.md, quatro lotes com commit (3d5229b, f9365b1, c5283b3, 213abee), leitor independente em todos (75 propostas, 71 aceitas), 34 trocas F37 (X145 a X178), releitura inteira do 108 pela F37, 8 marcas [?] em REVISAO-PENDENTE; geradores dos leitores corrigidos (capítulos 100 a 104 tinham ficado de fora) |
+| 12 | Conferência final: regras de forma (F11, F13, F58) por script e correspondência entre dados, Markdown, estudo e leitor | Claude | 45 min | | 150–250 mil | Sonnet 5.5 | próxima |
 | 13 | Balanço, lições, registros e commit | Claude | 45 min | | 100–200 mil | Sonnet 5.5 | |
 | 14 | Aprovação de Walber | Walber | ~30 min de leitura | | | | |
 
@@ -56,6 +56,8 @@ Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026)
 
 ## Mudanças
 
+- 15/12/2026, Claude, etapa 11: os geradores dos leitores procuravam só pastas de capítulo de dois dígitos; os capítulos 100 a 104 tinham ficado fora dos leitores no lote 3. Impacto: padrão e ordem corrigidos no lote 4; os leitores têm os 108 capítulos.
+- 14/12/2026, Walber: limite de uso no meio do lote 1 da etapa 11. Impacto: pausa de cerca de 4 h 40; o trabalho continuou do ponto em que parou.
 - 13/12/2026, Claude, etapa 10: o Fable 5.2 atingiu o limite de uso no meio do leitor independente do lote 2; os capítulos 89 e 90 foram lidos pelo Sonnet 5.5, com o mesmo brief. Impacto: o leitor continuou independente; o diário registra o modelo de cada parte.
 - 11/12/2026, Walber, F95 a F98: Filho do Homem para ወልደ ሰብእ, ብእሲ e እጓለ እመሕያው; Filho da Mulher em 62:5; filho do homem em minúsculas em 60:10. Impacto: título fixo no livro; notas de lotes prontos refeitas.
 - 10/12/2026, Walber, F89 e F90: troca do Livro dos Gigantes por 1 Enoque antigo e completo, em ge'ez. Impacto: o livro inteiro, 108 capítulos, em vez de fragmentos.
@@ -64,6 +66,8 @@ Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026)
 - 10/12/2026, Walber, F93: Lexicon de Dillmann baixado. Impacto: segundo dicionário de ge'ez nas etapas de tradução.
 
 ## Lições
+
+- 15/12/2026, etapa 11: o leitor do livro se confere pela contagem de capítulos e versículos (L125); "o dicionário não registra" só depois do verbete inteiro em imagem (L126); cada tradução se confere contra o glossário antes do leitor (L127); locução fixa também deriva (L128); HaCohen lê ቡ como ብ, 13 das 34 trocas (L129); identificador de troca se copia do registro (L130).
 
 - 13/12/2026, etapa 10: leitura do aparato usada contra o corpo também se amplia e se compara (L120, X131 retirada e restaurada); no gerúndio, o sufixo marca o sujeito (L121); frase ge'ez de nota se confere contra o próprio capítulo (L122); sufixo antecipado cai mais em nome antes de ለ (L123); leitor com brief próprio troca de modelo sem perder o lote (L124).
 
