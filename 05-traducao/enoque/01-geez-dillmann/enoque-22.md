@@ -13,7 +13,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 E dali fui a outro lugar, e mostrou-me, no ocidente, um monte grande e alto, e rocha firme, e quatro lugares belos.
 
-[Nota E22-N01](#e22-n01)
+[Nota E22-N01](#e22-n01) [Nota E22-C01](#e22-c01)
 
 ## 2
 
@@ -21,7 +21,7 @@ E dali fui a outro lugar, e mostrou-me, no ocidente, um monte grande e alto, e r
 
 E dentro dele, o que [havia] nele, profundo, e largo, e liso muito; como liso que rola [?], e profundo, e treva para olhar.
 
-[Nota E22-N01](#e22-n01)
+[Nota E22-N01](#e22-n01) [Nota E22-C01](#e22-c01)
 
 ## 3
 
@@ -29,7 +29,7 @@ E dentro dele, o que [havia] nele, profundo, e largo, e liso muito; como liso qu
 
 Naquele tempo respondeu-me Rufael, um dos anjos santos, que estava comigo, e disse-me: Estes lugares belos [são] para que se reúnam sobre eles os espíritos, a alma deles, dos mortos; para eles estes foram criados; aqui reúnem toda alma dos filhos dos humanos.
 
-[Nota E22-N01](#e22-n01)
+[Nota E22-N01](#e22-n01) [Nota E22-C01](#e22-c01)
 
 ## 4
 
@@ -37,7 +37,7 @@ Naquele tempo respondeu-me Rufael, um dos anjos santos, que estava comigo, e dis
 
 E esses lugares, onde os põem, fizeram[-nos] até o dia do julgamento deles e até o tempo do prazo deles; e o prazo é grande, até o tempo do julgamento grande sobre eles.
 
-[Nota E22-N01](#e22-n01)
+[Nota E22-N01](#e22-n01) [Nota E22-C01](#e22-c01)
 
 ## 5
 
@@ -45,7 +45,7 @@ E esses lugares, onde os põem, fizeram[-nos] até o dia do julgamento deles e a
 
 E vi espíritos dos filhos dos humanos, sendo eles mortos, e a voz deles chegava até o céu, e se queixava.
 
-[Nota E22-N02](#e22-n02)
+[Nota E22-N02](#e22-n02) [Nota E22-C01](#e22-c01)
 
 ## 6
 
@@ -69,7 +69,7 @@ E respondeu-me e disse-me, dizendo: Este é o espírito que sai de Abel (አቤ�
 
 E por causa disto, naquele tempo, perguntei acerca dele e acerca do julgamento de tudo, e disse: Por que foi separado um do outro?
 
-[Nota E22-N02](#e22-n02)
+[Nota E22-N02](#e22-n02) [Nota E22-C01](#e22-c01)
 
 ## 9
 
@@ -77,7 +77,7 @@ E por causa disto, naquele tempo, perguntei acerca dele e acerca do julgamento d
 
 E respondeu-me e disse-me: Estes três foram feitos para que separem o espírito deles, dos mortos; e assim foi separada a alma deles, dos justos: esta é a fonte de água, sobre ela, luz.
 
-[Nota E22-N03](#e22-n03)
+[Nota E22-N03](#e22-n03) [Nota E22-C01](#e22-c01)
 
 ## 10
 
@@ -93,7 +93,7 @@ Da mesma maneira foi criado para os pecadores, quando morrem e são sepultados n
 
 E aqui são separadas as almas deles sobre este tormento grande, até o tempo do dia grande do julgamento e do flagelo e do tormento, para os que amaldiçoam, até para sempre, e da vingança para a alma deles; e ali os prenderá até para sempre.
 
-[Nota E22-N03](#e22-n03)
+[Nota E22-N03](#e22-n03) [Nota E22-C01](#e22-c01)
 
 ## 12
 
@@ -101,7 +101,7 @@ E aqui são separadas as almas deles sobre este tormento grande, até o tempo do
 
 E ainda que ele [seja] desde antes do mundo [?], e assim foi separado para a alma deles, dos que se queixam e dos que dão a conhecer acerca da destruição, quando foram mortos nos dias dos pecadores.
 
-[Nota E22-N03](#e22-n03)
+[Nota E22-N03](#e22-n03) [Nota E22-C01](#e22-c01)
 
 ## 13
 
@@ -109,7 +109,7 @@ E ainda que ele [seja] desde antes do mundo [?], e assim foi separado para a alm
 
 Assim foi criado para a alma deles, dos humanos que não foram justos, mas pecadores, que [eram] completos de transgressão, e com os transgressores serão como eles; e a alma deles, porém, não será morta no dia do julgamento, e não se levantarão daqui.
 
-[Nota E22-N03](#e22-n03)
+[Nota E22-N03](#e22-n03) [Nota E22-C01](#e22-c01)
 
 ## 14
 
@@ -117,7 +117,7 @@ Assim foi criado para a alma deles, dos humanos que não foram justos, mas pecad
 
 Naquele tempo bendisse-o, ao Senhor da glória, e disse: Bendito é o meu Senhor, Senhor da glória e da justiça, que domina tudo até para sempre.
 
-[Nota E22-N04](#e22-n04)
+[Nota E22-N04](#e22-n04) [Nota E22-C01](#e22-c01)
 
 ## Notas do capítulo
 
@@ -144,6 +144,12 @@ Naquele tempo bendisse-o, ao Senhor da glória, e disse: Bendito é o meu Senhor
 ### E22-N04: 22:14, a bênção
 
 ባረክዎ ፡ ለእግዚአ ፡ ስብሐት: bendisse-o, ao Senhor da glória, o sufixo antecipando o nome (barraka, p.105/PDF157). ቡሩክ ፡ ውእቱ: bendito é (buruk, p.105/PDF157). ወጽድቅ: e da justiça (ṣədq, p.548/PDF600). ዘኵሎ ፡ ይመልክ: que domina tudo (malaka, dominar, reinar, p.343/PDF395). Variantes (Aparato de Dillmann, Annotationes, p. 8 impressa / PDF 124, linhas 31 e 32 do corpo): 22:14, ab, D ለእግዚአብሔር ፡ እግዚአ, a Egziabher, Senhor, por ለእግዚአ; c, C ኵሎ ፡ ዘይመልክ, na ordem inversa.
+
+<a id="e22-c01"></a>
+
+### E22-C01: Charles 1906 e o grego de Gizé
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 56-61 / PDF 94-99, imagens ampliadas. 22:1, መካናት ፡ ሠናያት, lugares belos: o grego tem lugares ocos (κοῖλοι), e Charles explica o etíope por uma leitura καλοί, belos; o mesmo em 22:3. 22:2: depois de muito lisos o grego tem a mais três deles escuros e um luminoso, e uma fonte de água no meio dele. E eu disse:, e Charles repõe essas palavras no etíope, entre parênteses; o que segue é fala de Henok: Como são lisas estas cavidades, e de todo profundas, e escuras de ver! Em ከመ ፡ ልሙጽ ፡ ዘያንኰረኵር, como liso que rola [?], Charles marca a última palavra: o etíope supõe τὰ κυκλώματα, os círculos, corrupção de τὰ κοιλώματα, as cavidades. O grego não tem e largura (notas 12, 15 e 16, p. 56 / PDF 94; grego, notas 7 e 8, p. 57 / PDF 95). Toca a dúvida geez-22-2. 22:3, ሎሙ ፡ እሎንቱ ፡ ተፈጥሩ, para eles estes foram criados: é a forma de β. Os manuscritos antigos g, q, u têm ሎቱ ፡ ዝንቱ, para isto, no singular; o grego diz para isto mesmo foram determinados (εἰς αὐτὸ τοῦτο ἐκρίθησαν). Belos é, de novo, erro por ocos; o manuscrito t anota na margem እኩያት, maus (notas 22 e 26, p. 56 / PDF 94; grego p. 57 / PDF 95). 22:4, ገብሩ, fizeram[-nos]: Charles marca a palavra como corrompida; só o manuscrito m tem ተገብሩ, foram feitos, que ele chama emenda etíope. O manuscrito grego também tem fizeram, que Charles chama impossível, e o etíope o reproduz ao pé da letra; no grego ele repõe foram feitos. Em ወዕድሜ ፡ ውእቱ ፡ ዐቢይ ፡ እስከ ፡ አመ, e o prazo é grande, até o tempo, o grego tem e até o prazo e o tempo marcado, no qual o grande julgamento haverá sobre eles; Charles dá as duas palavras do meio como intrusas no etíope e, se forem, julga እስከ ፡ አመ, até, erro do grego por no qual (notas 31, 36 e 37, p. 56-57 / PDF 94-95; grego, nota 10, p. 57 / PDF 95). 22:5, መናፍስተ ፡ ውሉደ ፡ ሰብእ, espíritos dos filhos dos humanos: Charles julga o texto corrompido, no grego e no etíope; como Lods mostrou, o resto do versículo e o versículo 6 falam de um só espírito. Ele manda ler, como o grego sugere, o espírito de um humano morto, que se queixava, e a voz dele (nota 40, p. 56-57 / PDF 94-95; grego, nota 12, p. 57 / PDF 95). 22:8, በእንተ ፡ ኵነኔ ፡ ኵሉ, acerca do julgamento de tudo: Charles marca ኵነኔ: o etíope supõe κριμάτων, julgamentos, corrupção de κοιλωμάτων, cavidades, e a posição de ኵሉ depois do nome viria talvez de πάντων no grego. O grego diz perguntei acerca de todas as cavidades, por que foram separadas uma da outra; uma da outra é emenda de Dillmann e de Lods no grego. Os manuscritos g, m, q têm o verbo no plural, e o grego não tem acerca dele e, que Charles dá como intruso no etíope, nem e disse, acréscimo de t² e de β (notas 18 a 21, p. 58 / PDF 96; grego, notas 3 a 5, p. 59 / PDF 97). 22:9, ከመ ፡ ይፍልጡ, para que separem: o manuscrito q tem o passivo ይትፈለጥ, como o grego: foram feitos para se separarem os espíritos dos mortos; e assim foi separado [um] para os espíritos dos justos, aquele em que está a fonte da água, luminosa. Charles repõe pelo grego ለ antes de መንፈሶሙ e emenda, como Flemming, ብርሃን, luz, para ብርህት, luminosa; g e q têm ማየ ፡ ሕይወት, água da vida. No grego, Charles marca três como corrompido: espera-se quatro (notas 25 e 28 a 32, p. 58 / PDF 96; grego, notas 6 e 7, p. 59 / PDF 97). 22:11, ለእለ ፡ ይረግሙ, para os que amaldiçoam: o grego tem dos amaldiçoados, e Charles manda ler ይትረገሙ, os que são amaldiçoados. 22:12, ወእመኒ ፡ ውእቱ ፡ እምቅድመ ፡ ዓለም, e ainda que ele [seja] desde antes do mundo [?]: o grego não tem estas palavras; Charles as põe entre colchetes, no fim do versículo 11, como intrusão etíope (notas 41 e 44, p. 58 / PDF 96; grego, nota 9, p. 59 / PDF 97). Toca a dúvida geez-22-12. 22:13, ኢትትቀተል, não será morta: o grego tem não serão punidos (οὐ τιμωρηθήσονται), e o etíope supõe serão destruídos ou morrerão; Charles diz que a leitura etíope é apoiada por 99:11, 108:3 e Mateus 10:28. O grego tem a mais uma glosa: porque os que aqui foram afligidos são menos castigados (grego, notas 1, p. 61 / PDF 99, e 14, p. 59 / PDF 97). 22:14, ስብሐት ፡ ወጽድቅ, da glória e da justiça: ስብሐት ፡ ወ, da glória e, é acréscimo de q e de β, e ኵሎ, tudo, é de β; os manuscritos antigos têm Bendito o meu Senhor, Senhor da justiça, que domina até para sempre. O grego diz Bendito és, Senhor da justiça, que dominas o mundo (notas 5 a 7, p. 60 / PDF 98; grego, notas 2 e 3, p. 61 / PDF 99).
 
 ## Termos enviados ao glossário
 

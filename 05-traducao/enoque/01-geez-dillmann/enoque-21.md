@@ -13,7 +13,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 E dei a volta até um lugar onde não há o que se faça.
 
-[Nota E21-N01](#e21-n01)
+[Nota E21-N01](#e21-n01) [Nota E21-C01](#e21-c01)
 
 ## 2
 
@@ -21,7 +21,7 @@ E dei a volta até um lugar onde não há o que se faça.
 
 E vi ali uma obra terrível: nem céu alto e nem terra fundada, mas lugar ermo, preparado e terrível.
 
-[Nota E21-N01](#e21-n01)
+[Nota E21-N01](#e21-n01) [Nota E21-C01](#e21-c01)
 
 ## 3
 
@@ -29,7 +29,7 @@ E vi ali uma obra terrível: nem céu alto e nem terra fundada, mas lugar ermo, 
 
 E ali vi sete estrelas do céu, atadas sobre ele, juntas, como montes grandes e como [coisa] de fogo, ardendo.
 
-[Nota E21-N01](#e21-n01)
+[Nota E21-N01](#e21-n01) [Nota E21-C01](#e21-c01)
 
 ## 4
 
@@ -45,7 +45,7 @@ Naquele tempo eu disse: Por causa de que pecado foram atadas, e por causa de que
 
 E disse-me Urel, um dos anjos santos, que [estava] comigo, ele me guiava, e disse: Henok, por causa de quem perguntas, e por causa de quem examinas, e pedes, e te inquietas?
 
-[Nota E21-N02](#e21-n02)
+[Nota E21-N02](#e21-n02) [Nota E21-C01](#e21-c01)
 
 ## 6
 
@@ -53,7 +53,7 @@ E disse-me Urel, um dos anjos santos, que [estava] comigo, ele me guiava, e diss
 
 Estas são, dentre as estrelas, as que ultrapassaram o mandamento de Egziabher Altíssimo, e foram atadas aqui até que se cumpra a miríade da eternidade [?], o número dos dias do seu pecado.
 
-[Nota E21-N02](#e21-n02)
+[Nota E21-N02](#e21-n02) [Nota E21-C01](#e21-c01)
 
 ## 7
 
@@ -61,7 +61,7 @@ Estas são, dentre as estrelas, as que ultrapassaram o mandamento de Egziabher A
 
 E dali fui a outro lugar, mais terrível do que este, e vi uma obra terrível: um fogo grande ali, que arde e chameja; e um corte há nele, o seu limite até o abismo, cheio de colunas de fogo grandes, que os fazem descer; e nem a sua medida e nem a sua grandeza não pude olhar, e fui incapaz de olhar a sua fonte [?].
 
-[Nota E21-N03](#e21-n03)
+[Nota E21-N03](#e21-n03) [Nota E21-C01](#e21-c01)
 
 ## 8
 
@@ -69,7 +69,7 @@ E dali fui a outro lugar, mais terrível do que este, e vi uma obra terrível: u
 
 Naquele tempo eu disse: Como [é] terrível este lugar, e dor para olhar!
 
-[Nota E21-N04](#e21-n04)
+[Nota E21-N04](#e21-n04) [Nota E21-C01](#e21-c01)
 
 ## 9
 
@@ -77,7 +77,7 @@ Naquele tempo eu disse: Como [é] terrível este lugar, e dor para olhar!
 
 Naquele tempo respondeu-me Urel, um dos anjos santos, que estava comigo; respondeu-me e disse-me: Henok, que é o teu temor assim, e o teu espanto, por causa deste lugar terrível e diante da face dele, desta dor?
 
-[Nota E21-N04](#e21-n04)
+[Nota E21-N04](#e21-n04) [Nota E21-C01](#e21-c01)
 
 ## 10
 
@@ -118,6 +118,12 @@ E disse-me: Este lugar [é] a casa da prisão deles, dos anjos, e ali serão ret
 ### E21-N05: Texto-base e trocas F37
 
 Texto-base: Dillmann 1851, p. 13 impressa / PDF 19, e p. 14 impressa / PDF 20, conferido palavra por palavra na imagem. Duas trocas F37 (retificacoes-transcricao.json): ወግፉም para ወግሩም (21:2, X40) e ኅብረ para ኅቡረ (21:3, X39). Em 21:3 o impresso tem ከዋክከተ, erro tipográfico; fica a forma recebida ከዋክብተ, com registro no mesmo arquivo. Apoio: tradução inglesa de Knibb em 02-apoio-ingles (Books Of Enoch - Complete.pdf, p. 12 do PDF), que segue outro manuscrito; aberta só depois do primeiro português (primeiro-rascunho.json). Consultas: _trabalho/cap21/analise.md.
+
+<a id="e21-c01"></a>
+
+### E21-C01: Charles 1906 e o grego de Gizé
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 52-57 / PDF 90-95, imagens ampliadas. 21:2, መካነ ፡ በድው ፡ ዘድልው, lugar ermo, preparado: o grego tem um lugar não preparado (ἀκατασκεύαστον) e terrível. Os manuscritos antigos não têm በድው, ermo, que é de t² e de β; e, menos q, têm ዘኮነ ፡ ድልው. Charles, como Flemming, emenda para ዘአኮ ፡ ድልው, que não está preparado. Em 21:1 o grego usa a mesma palavra: percorri até a [região] não preparada; ali, መካን, lugar, é acréscimo de t² e de β (notas 22, 29 e 30, p. 52-53 / PDF 90-91; grego p. 53 / PDF 91). 21:3, ኅቡረ, juntas: o grego tem atadas e lançadas nele. Charles marca a palavra como corrompida e hesita entre duas explicações: o tradutor teria lido uma forma mutilada de ἐρριμμένους, lançadas; ou a palavra é genuína (ὁμοῦ, juntas) e caiu do grego. Em ወከመ ፡ ዘእሳት, e como [coisa] de fogo, os manuscritos antigos g, q, u têm ወዘ, e Charles emenda pelo grego para ወበእሳት, e em fogo; o grego diz e ardendo em fogo (notas 37, p. 52-53 / PDF 90-91, e 1, p. 54 / PDF 92; grego, nota 1, p. 55 / PDF 93). 21:5, ውእቱ ፡ ይመርሀኒ, ele me guiava: o grego tem e ele os guiava (ἡγεῖτο αὐτῶν), e Charles manda ler ይመርሆሙ, os guiava, comparando 24:6, 72:1 e 74:2. ወትስእል, e pedes, é acréscimo de t, u e β; Charles toma ትጤየቅ e ትጽህቅ, juntos, como versão de buscas com empenho a verdade (τὴν ἀλήθειαν φιλοσπουδεῖς), e o grego diz acerca de que perguntas, ou acerca de que buscas com empenho a verdade (notas 9, 11 e 12, p. 54 / PDF 92; grego, nota 2, p. 55 / PDF 93). 21:6, ትእልፊተ ፡ ዓለም, a miríade da eternidade [?]: o grego tem dez mil anos (μύρια ἔτη), como em 18:16, e Charles corrige ዓለም para ዓም, ano, pelo grego: até que se cumpra uma miríade de anos. ልዑል, Altíssimo, é acréscimo de β; o grego tem a ordem do Senhor (notas 15 e 18, p. 54 / PDF 92; grego, notas 3 e 5, p. 55 / PDF 93). Toca a dúvida geez-21-6. 21:7, ወስእንኩ ፡ ነጽሮ ፡ ዐይኑ, e fui incapaz de olhar a sua fonte [?]: o grego diz nem medida nem largura pude ver, nem conjecturar (οὐδὲ εἰκάσαι); a segunda cópia de Gizé e o etíope têm grandeza, que Charles prefere a largura. Charles dá o segundo verbo olhar como intruso no etíope e imprime ዐይኖ, com o manuscrito u (m ዓይኖ); g tem በአዕይንትየ, com os meus olhos. Antes, em ወሰኑ, o seu limite, os manuscritos antigos têm መካኑ, o seu lugar, e o grego diz o lugar tinha um corte até o abismo (notas 31, 39 e 40, p. 54 / PDF 92; grego, nota 8, p. 55 / PDF 93). Toca a dúvida geez-21-7. 21:8, ወሕማም ፡ ለነጽሮ, e dor para olhar: Charles, como Flemming, emenda para ሕሙም, doloroso, e diz que o etíope supõe ὀδυνηρός; o grego tem terrível de ver (δεινός). 21:9, አውሥአኒ ፡ ወይቤለኒ, respondeu-me e disse-me: no grego a pergunta do anjo acaba em por que temeste assim e te espantaste?, e segue a resposta de Henok: Por causa deste lugar temível e por causa do aspecto terrível. Charles julga o segundo አውሥአኒ deslocado e o repõe depois de ወድንጋፄከ como ወአውሣእኩ, e respondi. No grego, o respondi e a palavra lugar são também repostos por ele: o manuscrito tem respondeu. ሕማም, dor, no fim de 21:9, verte τῆς ὀδύνης, e o grego tem τῆς δεινῆς, terrível; Charles diz que os tradutores etíopes quase sempre vertem δεινός com liberdade (notas 41 e 46, p. 54 / PDF 92, com o fim no pé da p. 55 / PDF 93; notas 4 e 5, p. 56 / PDF 94; grego, nota 10, p. 55 / PDF 93, e notas 1 e 2, p. 57 / PDF 95).
 
 ## Termos enviados ao glossário
 

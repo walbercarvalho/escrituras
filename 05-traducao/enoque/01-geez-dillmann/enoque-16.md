@@ -13,7 +13,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 E a morte dos gigantes também, por onde saíram os espíritos, do corpo: a carne deles seja o que se corrompe, sem julgamento; assim se corromperão até o dia do julgamento grande; desde a eternidade grande se consumará [?], dos Teguhan e dos ímpios.
 
-[Nota E16-N01](#e16-n01)
+[Nota E16-N01](#e16-n01) [Nota E16-C01](#e16-c01)
 
 ## 2
 
@@ -29,7 +29,7 @@ E agora, aos Teguhan que te enviaram para pedires por eles, que antes no céu es
 
 E agora: vós, porém, estivestes no céu, e as coisas ocultas ainda não vos foram reveladas, e um mistério desprezível conhecestes, e isto anunciastes às mulheres na dureza do vosso coração, e por este mistério as mulheres e os humanos multiplicam o mal sobre a terra.
 
-[Nota E16-N02](#e16-n02) [Nota E16-N03](#e16-n03)
+[Nota E16-N02](#e16-n02) [Nota E16-N03](#e16-n03) [Nota E16-C01](#e16-c01)
 
 ## 4
 
@@ -58,6 +58,12 @@ Dize-lhes, pois: Não há para vós paz.
 ### E16-N03: Texto-base e trocas F37
 
 Texto-base: Dillmann 1851, p. 11 impressa / PDF 17, conferido palavra por palavra na imagem. Uma troca F37 (retificacoes-transcricao.json): ያበዝኃ para ያበዝኁ (16:3, X31); a forma recebida é a do códice A no aparato. Apoio: tradução inglesa de Knibb em 02-apoio-ingles (Books Of Enoch - Complete.pdf, p. 5-8 do PDF), que segue outro manuscrito; aberta só depois do primeiro português (primeiro-rascunho.json). Nenhuma omissão minha apareceu. Consultas: _trabalho/cap16/analise.md.
+
+<a id="e16-c01"></a>
+
+### E16-C01: Charles 1906 e o grego de Gizé e de Sincelo
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 44-47 / PDF 82-85, imagens ampliadas. 16:1, እምዓለም ፡ ዐቢይ ፡ ይትፌጸም, desde a eternidade grande se consumará [?]: o grego, nas duas cópias, diz até o dia da consumação, do grande julgamento, no qual a grande era se consumará. Charles corrige እም para አመ, quando, repõe ኵነኔ e lê os dois verbos como destruir, não corromper-se: os espíritos que saem dos gigantes destroem sem julgamento até esse dia. Ele dá እምትጉሃን ፡ ወረሲዓን, dos Teguhan e dos ímpios, como interpolação etíope; os manuscritos g, q, t, u têm no fim ኵሉ ፡ ይትፌጸም, tudo se consumará, como Sincelo, e m e β não têm essas palavras (notas 35 a 45, p. 44 / PDF 82, e 1 e 2, p. 46 / PDF 84; grego p. 45 e 47 / PDF 83 e 85, notas 1, 2 e 10). Toca a dúvida geez-16-1. 16:3, ወምኑነ ፡ ምሥጢረ, um mistério desprezível: o grego tem um mistério, o que veio de Deus (τὸ ἐκ τοῦ θεοῦ γεγενημένον); o etíope supõe ἐξουθενημένον, desprezível. O grego não tem o primeiro e agora, que Charles dá como interpolação, e acrescenta pelo grego ኵሉ, todo (notas 5 e 7, p. 46 / PDF 84; grego, nota 5, p. 47 / PDF 85).
 
 ## Termos enviados ao glossário
 

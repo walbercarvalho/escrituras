@@ -13,7 +13,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 E respondeu-me e disse-me com a sua voz: Ouve, não temas, Henok, homem justo e escriba da justiça; aproxima-te aqui e ouve a minha voz.
 
-[Nota E15-N01](#e15-n01) [Nota E15-N08](#e15-n08)
+[Nota E15-N01](#e15-n01) [Nota E15-N08](#e15-n08) [Nota E15-C01](#e15-c01)
 
 ## 2
 
@@ -37,7 +37,7 @@ Por que deixastes o céu alto e santo, eterno, e com mulheres vos deitastes, e c
 
 E vós, porém, espirituais, santos, viventes de vida eterna, sobre mulheres vos contaminastes, e com sangue de carne gerastes, e por sangue de humanos cobiçastes, e fizestes como eles fazem, carne e sangue, os que morrem e perecem.
 
-[Nota E15-N03](#e15-n03)
+[Nota E15-N03](#e15-n03) [Nota E15-C01](#e15-c01)
 
 ## 5
 
@@ -45,7 +45,7 @@ E vós, porém, espirituais, santos, viventes de vida eterna, sobre mulheres vos
 
 E por causa disto dei-lhes mulheres, para que semeassem nelas e nascessem filhos por meio delas, para que assim se faça obra sobre a terra.
 
-[Nota E15-N03](#e15-n03)
+[Nota E15-N03](#e15-n03) [Nota E15-C01](#e15-c01)
 
 ## 6
 
@@ -61,7 +61,7 @@ E vós, porém, no princípio, éreis espirituais, viventes de vida eterna, que 
 
 E por causa disto não fiz para vós mulheres, pois os espirituais, porém, no céu [é] a sua morada.
 
-[Nota E15-N04](#e15-n04)
+[Nota E15-N04](#e15-n04) [Nota E15-C01](#e15-c01)
 
 ## 8
 
@@ -69,7 +69,7 @@ E por causa disto não fiz para vós mulheres, pois os espirituais, porém, no c
 
 E agora os gigantes, que nasceram de corpo e carne, espíritos maus serão chamados sobre a terra, e na terra será a sua morada.
 
-[Nota E15-N05](#e15-n05)
+[Nota E15-N05](#e15-n05) [Nota E15-C01](#e15-c01)
 
 ## 9
 
@@ -77,7 +77,7 @@ E agora os gigantes, que nasceram de corpo e carne, espíritos maus serão chama
 
 E almas más saíram da carne deles, pois do alto foram criados; dos santos Teguhan foi o seu começo e o primeiro fundamento; espírito mau serão sobre a terra, e espírito dos maus serão chamados.
 
-[Nota E15-N05](#e15-n05)
+[Nota E15-N05](#e15-n05) [Nota E15-C01](#e15-c01)
 
 ## 10
 
@@ -93,7 +93,7 @@ E os espíritos do céu, no céu será a sua morada; e os espíritos da terra, q
 
 E o espírito dos gigantes, nuvens [?], que oprimem, se corrompem, e caem, e contendem, e esmagam sobre a terra, e fazem tristeza, e nada comem de mantimento, e não têm sede, e não se reconhecem [?].
 
-[Nota E15-N06](#e15-n06)
+[Nota E15-N06](#e15-n06) [Nota E15-C01](#e15-c01)
 
 ## 12
 
@@ -101,7 +101,7 @@ E o espírito dos gigantes, nuvens [?], que oprimem, se corrompem, e caem, e con
 
 E não se levantarão estas almas contra os filhos dos humanos e contra as mulheres, pois saíram nos dias de matança e de corrupção.
 
-[Nota E15-N07](#e15-n07)
+[Nota E15-N07](#e15-n07) [Nota E15-C01](#e15-c01)
 
 ## Notas do capítulo
 
@@ -152,6 +152,12 @@ E não se levantarão estas almas contra os filhos dos humanos e contra as mulhe
 ### E15-N08: Texto-base e trocas F37
 
 Texto-base: Dillmann 1851, p. 10-11 impressas / PDF 16-17, conferido palavra por palavra na imagem. Uma troca F37, achada pelo leitor independente (retificacoes-transcricao.json): ውሉዱ para ውሉድ (15:5, X34). ኅደግሙ (15:3) e ወይትኃጐሉ (15:4) foram conferidos em imagem ampliada; o primeiro fica como recebido pela F37, o segundo é confirmado pelo impresso. Apoio: tradução inglesa de Knibb em 02-apoio-ingles (Books Of Enoch - Complete.pdf, p. 5-8 do PDF), que segue outro manuscrito; aberta só depois do primeiro português (primeiro-rascunho.json). Nenhuma omissão minha apareceu. Consultas: _trabalho/cap15/analise.md.
+
+<a id="e15-c01"></a>
+
+### E15-C01: Charles 1906 e o grego de Gizé e de Sincelo
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 40-45 / PDF 78-83, imagens ampliadas. 15:1, በቃሉ ፡ ስማዕ, com a sua voz: Ouve: os manuscritos antigos g, m, q têm ሰማዕኩ, ouvi, e o grego diz e a voz dele ouvi; a fala do Senhor começa em Não temas. Charles corrige também በቃሉ para ወለቃሉ, pelo grego (notas 32 e 33, p. 40 / PDF 78; grego p. 41 / PDF 79). 15:4, በዲበ ፡ አንስት, sobre mulheres: o grego tem com o sangue das mulheres, e Charles julga በዲበ erro por በደመ. Em ወበደመ ፡ ሰብእ ፡ ፈተውክሙ, e por sangue de humanos cobiçastes, o grego diz o mesmo; Charles pensa que esse sangue de humanos talvez venha de um erro do aramaico por como os filhos dos humanos, sugestão que ele atribui a Cowley (notas 10 e 12, p. 42 / PDF 80; grego, nota 4, p. 43 / PDF 81). 15:5, ይትገበር ፡ ግብር, se faça obra: é a leitura de β. Os manuscritos g e t têm ኢይንትግ ፡ ግብር, não falte obra, como o grego: para que não lhes falte toda obra sobre a terra (notas 24 e 25, p. 42 / PDF 80; grego p. 43 / PDF 81). 15:7, መንፈሳውያንሰ, os espirituais, porém: os manuscritos antigos, menos q, têm መንፈሳዊያነ ፡ ሰማይ, os espirituais do céu, como o grego (os espíritos do céu); o porém é de β (notas 35 e 36, p. 42 / PDF 80; grego, nota 9, p. 43 / PDF 81). 15:8, እምነፍስት ፡ ወሥጋ, de corpo e carne: o grego de Gizé e o de Sincelo têm de espíritos e de carne; o manuscrito q tem እመናፍስተ, de espíritos, e g tem እምነፍሳት, de almas. Charles imprime እመናፍስት, emenda a partir de q (nota 39, p. 42 / PDF 80; grego p. 43 / PDF 81). 15:9, እመልዕልት ፡ ተፈጥሩ, do alto foram criados: Gizé tem dos de cima, e Sincelo tem dos humanos vieram a ser, e dos santos vigilantes é o princípio da criação deles. Charles julga dos de cima erro grego por dos humanos, como em Sincelo, e repõe pelo grego um e antes de dos santos Teguhan (notas 49 e 50, p. 42 / PDF 80; grego, nota 14, p. 43 / PDF 81). 15:11, ደመናተ, nuvens [?]: Gizé também tem nuvens (νεφέλας), e Charles marca a palavra nos dois textos; Sincelo tem νεμόμενα, que pastam ou devastam, e Charles explica nuvens por um erro do aramaico. Em ወኀዘነ ፡ ይገብሩ, e fazem tristeza, o grego tem e fazem corridas; o etíope supõe τρόμους, tremores. Em ወኢይጸምዑ, e não têm sede, o grego diz e têm sede, sem negação, e assim o manuscrito m. Em ወኢይትዓወቁ, e não se reconhecem [?], o grego tem e tropeçam; Charles imprime ወይትዐቀፉ, emenda de Dillmann (προσκόπτοντα), e diz que a forma dos manuscritos supõe a palavra grega invisíveis (ἀόρατα) (notas 13, 17, 21 e 22, p. 44 / PDF 82; grego, notas 3, 5 e 7, p. 44-45 / PDF 82-83). Toca as dúvidas geez-15-11a e geez-15-11b. 15:12, ወኢይትነሥኡ, e não se levantarão: os manuscritos m, t, u não têm a negação, e o grego, nas duas cópias, diz e se levantarão estes espíritos contra os filhos dos humanos e das mulheres, porque saíram deles. As palavras nos dias de matança e de corrupção, no grego e em Charles, abrem o capítulo 16: desde os dias de matança (notas 23, 28 e 29, p. 44 / PDF 82; grego p. 45 / PDF 83).
 
 ## Termos enviados ao glossário
 

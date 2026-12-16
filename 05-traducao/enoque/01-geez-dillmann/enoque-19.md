@@ -13,7 +13,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 E disse-me Urel (ኡርኤል, Uriel): Aqui, tendo-se misturado os anjos com as mulheres, estarão de pé os seus espíritos; e, sendo de muitos aspectos, tornaram-nos impuros, os humanos, e fazem-nos errar, os humanos, para que sacrifiquem aos demônios como [a] deuses; porque no dia grande do julgamento, no qual serão julgados até que sejam consumados.
 
-[Nota E19-N01](#e19-n01)
+[Nota E19-N01](#e19-n01) [Nota E19-C01](#e19-c01)
 
 ## 2
 
@@ -21,7 +21,7 @@ E disse-me Urel (ኡርኤል, Uriel): Aqui, tendo-se misturado os anjos com as 
 
 E as mulheres deles também, tendo feito errar os anjos do céu, serão como pacíficas.
 
-[Nota E19-N02](#e19-n02)
+[Nota E19-N02](#e19-n02) [Nota E19-C01](#e19-c01)
 
 ## 3
 
@@ -29,7 +29,7 @@ E as mulheres deles também, tendo feito errar os anjos do céu, serão como pac
 
 E eu, Henok, vi a figura, eu sozinho, as extremidades de tudo; e não há quem tenha visto, dos humanos, como eu vi.
 
-[Nota E19-N02](#e19-n02) [Nota E19-N03](#e19-n03)
+[Nota E19-N02](#e19-n02) [Nota E19-N03](#e19-n03) [Nota E19-C01](#e19-c01)
 
 ## Notas do capítulo
 
@@ -50,6 +50,12 @@ E eu, Henok, vi a figura, eu sozinho, as extremidades de tudo; e não há quem t
 ### E19-N03: Texto-base e trocas F37
 
 Texto-base: Dillmann 1851, p. 13 impressa / PDF 19, conferido palavra por palavra na imagem. Uma troca F37 (retificacoes-transcricao.json): መላ ፡ እክት para መላእክት (19:1, X37); no impresso a palavra só quebra a linha. Apoio: tradução inglesa de Knibb em 02-apoio-ingles (Books Of Enoch - Complete.pdf, p. 11 do PDF), que segue outro manuscrito; aberta só depois do primeiro português (primeiro-rascunho.json). Consultas: _trabalho/cap19/analise.md.
+
+<a id="e19-c01"></a>
+
+### E19-C01: Charles 1906 e o grego de Gizé
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 50-51 / PDF 88-89, imagens ampliadas. 19:1, መናፍስቲሆሙ, os seus espíritos: o grego divide assim: aqui estarão de pé os anjos que se misturaram com as mulheres; e os espíritos deles, tornando-se de muitas formas, arruínam os humanos. O manuscrito m põe o ወ antes de መናፍስቲሆሙ, como o grego, e Charles segue essa divisão. No fim, em እስመ ፡ በዕለት, porque no dia, os manuscritos m e t têm እስከ, até, e Charles imprime እስከ ፡ ዕለተ, até o dia, como o grego: até o grande julgamento. O grego não tem como a deuses nem do dia (notas 39, 41, 45 e 46, p. 50 / PDF 88; grego, notas 10 e 11, p. 51 / PDF 89). 19:2, አስሒቶን, tendo feito errar: o grego diz e as mulheres deles, dos anjos que transgrediram, tornar-se-ão sereias. Charles dá አስሒቶን como erro, corrige para ለስሑታን, dos que erraram, e diz que o etíope supõe πλανήσασαι, corrompido. Em ከመ ፡ ሰላማውያን, como pacíficas, o etíope supõe ὡς εἰρηναῖαι, corrupção de εἰς σειρῆνας, em sereias. ሰማይ, do céu, é acréscimo de t² e de β (notas 47 a 49, p. 50 / PDF 88; grego, notas 12 e 13, p. 51 / PDF 89). 19:3, ዘርእየ, quem tenha visto: os manuscritos antigos, menos t, têm ዘይሬኢ, quem veja, e o grego diz nenhum dos humanos verá como eu vi (nota 55, p. 50 / PDF 88; grego, nota 14, p. 51 / PDF 89).
 
 ## Termos enviados ao glossário
 

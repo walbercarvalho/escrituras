@@ -7,13 +7,15 @@
   "1": {
    "pt": "E estes são os nomes deles, dos que vigiam, os santos anjos.",
    "notas": [
-    "E20-N01"
+    "E20-N01",
+    "E20-C01"
    ]
   },
   "2": {
    "pt": "Urel, um dos anjos santos, porque [é] o do estrondo e o do tremor.",
    "notas": [
-    "E20-N01"
+    "E20-N01",
+    "E20-C01"
    ]
   },
   "3": {
@@ -25,26 +27,30 @@
   "4": {
    "pt": "Raguel (ራጉኤል), um dos anjos santos, que se vinga do mundo e dos luzeiros.",
    "notas": [
-    "E20-N02"
+    "E20-N02",
+    "E20-C01"
    ]
   },
   "5": {
    "pt": "Mikael, um dos anjos santos, porque sobre o bem dos humanos [é] encarregado, sobre o povo.",
    "notas": [
-    "E20-N02"
+    "E20-N02",
+    "E20-C01"
    ]
   },
   "6": {
    "pt": "Saraqael (ሰረቃኤል), um dos anjos santos, o que [está] sobre os espíritos dos humanos, que fazem pecar os espíritos.",
    "notas": [
-    "E20-N03"
+    "E20-N03",
+    "E20-C01"
    ]
   },
   "7": {
    "pt": "Gabrel, um dos anjos santos, o que [está] sobre as serpentes [?], e o que [está] sobre o jardim, e o dos Kirubel.",
    "notas": [
     "E20-N03",
-    "E20-N04"
+    "E20-N04",
+    "E20-C01"
    ]
   }
  },
@@ -68,6 +74,11 @@
    "id": "E20-N04",
    "titulo": "Texto-base e trocas F37",
    "texto": "Texto-base: Dillmann 1851, p. 13 impressa / PDF 19, conferido palavra por palavra na imagem. Uma troca F37 (retificacoes-transcricao.json): አስማ ፡ ቲሆሙ para አስማቲሆሙ (20:1, X38). Apoio: tradução inglesa de Knibb em 02-apoio-ingles (Books Of Enoch - Complete.pdf, p. 12 do PDF), que segue outro manuscrito; aberta só depois do primeiro português (primeiro-rascunho.json). Consultas: _trabalho/cap20/analise.md."
+  },
+  {
+   "id": "E20-C01",
+   "titulo": "Charles 1906 e o grego de Gizé",
+   "texto": "Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 52-53 / PDF 90-91, imagens ampliadas. 20:1-7: o etíope dá seis nomes. O grego diz, no fim, nomes de sete arcanjos, e a segunda cópia de Gizé tem um versículo 8: Remeiel, um dos santos anjos, a quem Deus pôs sobre os que se levantam. Charles julga o versículo genuíno, perdido pela primeira cópia e pelo etíope, porque as duas cópias dizem sete (grego, notas 1 e 17, p. 53 / PDF 91). 20:2, ዘረዓም ፡ ወዘረዓድ, o do estrondo e o do tremor: o grego tem o que está sobre o mundo e o Tártaro. Charles emenda a primeira palavra a partir de ዘለዓለም, dos manuscritos g e q, para o do mundo; a segunda, diz ele, pode remontar a uma transliteração corrompida de Tártaro (notas 4 e 5, p. 52 / PDF 90; grego, nota 3, p. 53 / PDF 91). 20:4, ለዓለም ፡ ወለብርሃናት, do mundo e dos luzeiros: o grego tem o mundo dos luzeiros, sem e; Charles dá o ወ como intruso no etíope e julga o grego certo (nota 8, p. 52 / PDF 90; grego, nota 6, p. 53 / PDF 91). 20:5, ዲበ ፡ ሕዝብ, sobre o povo: o grego diz posto sobre os bens do povo e sobre o caos (χάῳ); o etíope supõe λαῷ, povo, no lugar de caos, e Charles julga caos a leitura certa, porque Uriel preside ao caos (21:1-2) (grego, nota 8, p. 53 / PDF 91). 20:6, ዘመናፍስተ ፡ ያኅጥኡ, que fazem pecar os espíritos: os manuscritos g, m, t têm የኃጥኡ, e o grego diz sobre os espíritos que pecam no espírito. እጓለ ፡ እመሕያው, dos humanos, não está no grego, e Charles o põe entre colchetes como intruso. O nome, no grego, é Sariel (notas 13 e 15 a 18, p. 52 / PDF 90; grego p. 53 / PDF 91). 20:7, አኪስት, serpentes [?]: os manuscritos antigos g, q, t, u têm አክይስት, e o grego tem τῶν δρακόντων, os dragões; a ordem neles é jardim, serpentes, querubins, como no grego (notas 19 e 20, p. 52 / PDF 90; grego p. 53 / PDF 91). Toca a dúvida geez-20-7."
   }
  ],
  "termos_glossario": [

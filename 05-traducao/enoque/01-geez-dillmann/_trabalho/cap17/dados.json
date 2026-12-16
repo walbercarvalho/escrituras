@@ -13,19 +13,22 @@
   "2": {
    "pt": "E levou-me para um lugar de tempestade, e para um monte cujo cimo da sua cabeça chega ao céu.",
    "notas": [
-    "E17-N01"
+    "E17-N01",
+    "E17-C01"
    ]
   },
   "3": {
    "pt": "E vi lugares luminosos e trovão nas extremidades; junto da sua profundeza, arco de fogo, e flecha, e as suas aljavas, e espada de fogo, e os relâmpagos todos.",
    "notas": [
-    "E17-N02"
+    "E17-N02",
+    "E17-C01"
    ]
   },
   "4": {
    "pt": "E tomaram-me até a água da vida, a que se conta, e até o fogo do ocidente, que é o que toma todo ocaso do sol.",
    "notas": [
-    "E17-N03"
+    "E17-N03",
+    "E17-C01"
    ]
   },
   "5": {
@@ -37,13 +40,15 @@
   "6": {
    "pt": "E vi todos os grandes rios, e até a grande treva cheguei, e fui para onde toda carne anda.",
    "notas": [
-    "E17-N04"
+    "E17-N04",
+    "E17-C01"
    ]
   },
   "7": {
    "pt": "E vi os montes das escuridões, os do inverno, e o lugar onde se derrama a água de todo abismo.",
    "notas": [
-    "E17-N04"
+    "E17-N04",
+    "E17-C01"
    ]
   },
   "8": {
@@ -79,6 +84,11 @@
    "id": "E17-N05",
    "titulo": "Texto-base e trocas F37",
    "texto": "Texto-base: Dillmann 1851, p. 11 impressa / PDF 17, e p. 12 impressa / PDF 18, conferido palavra por palavra na imagem. Nenhuma troca F37 neste capítulo. Apoio: tradução inglesa de Knibb em 02-apoio-ingles (Books Of Enoch - Complete.pdf, p. 10 e 11 do PDF), que segue outro manuscrito; aberta só depois do primeiro português (primeiro-rascunho.json). Consultas: _trabalho/cap17/analise.md."
+  },
+  {
+   "id": "E17-C01",
+   "titulo": "Charles 1906 e o grego de Gizé",
+   "texto": "Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 46-49 / PDF 84-87, imagens ampliadas. 17:2, ወወሰደኒ, e levou-me: o manuscrito g tem ወወሰዱኒ, e levaram-me, e o grego continua o plural de 17:1. Em መካን ፡ ዘዐውሎ, lugar de tempestade, o grego tem lugar tenebroso (ζοφώδη); o etíope supõe uma palavra vizinha, γνοφώδη, como em Jó 27:20 na Septuaginta (nota 22, p. 46 / PDF 84; grego, nota 7, p. 47 / PDF 85). 17:3, መካናተ ፡ ብሩሃነ, lugares luminosos: Charles imprime መካናተ, de m, t, u e β, e ብርሃናት, luzeiros, do manuscrito g; g e q têm na primeira palavra መናብርት, tronos. O grego diz o lugar dos luzeiros e os tesouros das estrelas e dos trovões; Charles marca os tesouros das estrelas como ausentes do etíope. Em ውስተ ፡ አጽናፍ ፤ ኀበ ፡ ዕመቁ, nas extremidades, junto da sua profundeza, o grego tem às profundezas do ar, e Charles julga o etíope possivelmente corrompido de አጽናፈ ፡ ዕመቅ, as extremidades da profundeza (τὰ ἄκρα βάθη). ወሰይፈ ፡ እሳት, e espada de fogo, não está no grego (notas 26 a 30, p. 46 / PDF 84; grego, notas 9 e 10, p. 47 / PDF 85). 17:4, ማየ ፡ ሕይወት ፡ ዘይትነገር, a água da vida, a que se conta: o grego só tem até águas vivas. Charles imprime ሕያዋን, vivas, como está no título que o manuscrito g põe antes do capítulo e no grego; todos os manuscritos têm ሕይወት no texto. Ele dá ዘይትነገር como glosa etíope (o manuscrito n tem a palavra com negação). No fogo do ocidente, o etíope supõe que recebe, e o grego tem que fornece; Charles diz que não entende o grego (notas 17 e 36 a 38, p. 46 / PDF 84; grego, nota 11, p. 47 / PDF 85). 17:6, ኀበ ፡ ኵሉ ፡ ዘሥጋ ፡ ያንሶሱ, para onde toda carne anda: o grego tem aonde nenhuma carne anda, com negação, e Charles a repõe no etíope pelo grego; nenhum manuscrito a tem. O grego tem ainda até o grande rio antes de até a grande treva, e não tem todos antes de os grandes rios (notas 44, 47 e 48, p. 46-47 / PDF 84-85; grego, nota 13, p. 47 / PDF 85). 17:7, አድባረ ፡ ቆባራት, os montes das escuridões: o grego tem os ventos das escuridões. Charles julga o etíope certo (a expressão é de Jeremias 13:16, com o Targum) e o grego errado, por troca de palavras parecidas no aramaico (grego, nota 14, p. 47 / PDF 85)."
   }
  ],
  "termos_glossario": [

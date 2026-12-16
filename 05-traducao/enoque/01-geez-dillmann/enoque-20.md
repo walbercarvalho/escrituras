@@ -13,7 +13,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 E estes são os nomes deles, dos que vigiam, os santos anjos.
 
-[Nota E20-N01](#e20-n01)
+[Nota E20-N01](#e20-n01) [Nota E20-C01](#e20-c01)
 
 ## 2
 
@@ -21,7 +21,7 @@ E estes são os nomes deles, dos que vigiam, os santos anjos.
 
 Urel, um dos anjos santos, porque [é] o do estrondo e o do tremor.
 
-[Nota E20-N01](#e20-n01)
+[Nota E20-N01](#e20-n01) [Nota E20-C01](#e20-c01)
 
 ## 3
 
@@ -37,7 +37,7 @@ Rufael, um dos anjos santos, o dos espíritos dos humanos.
 
 Raguel (ራጉኤል), um dos anjos santos, que se vinga do mundo e dos luzeiros.
 
-[Nota E20-N02](#e20-n02)
+[Nota E20-N02](#e20-n02) [Nota E20-C01](#e20-c01)
 
 ## 5
 
@@ -45,7 +45,7 @@ Raguel (ራጉኤል), um dos anjos santos, que se vinga do mundo e dos luzeiros
 
 Mikael, um dos anjos santos, porque sobre o bem dos humanos [é] encarregado, sobre o povo.
 
-[Nota E20-N02](#e20-n02)
+[Nota E20-N02](#e20-n02) [Nota E20-C01](#e20-c01)
 
 ## 6
 
@@ -53,7 +53,7 @@ Mikael, um dos anjos santos, porque sobre o bem dos humanos [é] encarregado, so
 
 Saraqael (ሰረቃኤል), um dos anjos santos, o que [está] sobre os espíritos dos humanos, que fazem pecar os espíritos.
 
-[Nota E20-N03](#e20-n03)
+[Nota E20-N03](#e20-n03) [Nota E20-C01](#e20-c01)
 
 ## 7
 
@@ -61,7 +61,7 @@ Saraqael (ሰረቃኤል), um dos anjos santos, o que [está] sobre os espírit
 
 Gabrel, um dos anjos santos, o que [está] sobre as serpentes [?], e o que [está] sobre o jardim, e o dos Kirubel.
 
-[Nota E20-N03](#e20-n03) [Nota E20-N04](#e20-n04)
+[Nota E20-N03](#e20-n03) [Nota E20-N04](#e20-n04) [Nota E20-C01](#e20-c01)
 
 ## Notas do capítulo
 
@@ -88,6 +88,12 @@ Gabrel, um dos anjos santos, o que [está] sobre as serpentes [?], e o que [est�
 ### E20-N04: Texto-base e trocas F37
 
 Texto-base: Dillmann 1851, p. 13 impressa / PDF 19, conferido palavra por palavra na imagem. Uma troca F37 (retificacoes-transcricao.json): አስማ ፡ ቲሆሙ para አስማቲሆሙ (20:1, X38). Apoio: tradução inglesa de Knibb em 02-apoio-ingles (Books Of Enoch - Complete.pdf, p. 12 do PDF), que segue outro manuscrito; aberta só depois do primeiro português (primeiro-rascunho.json). Consultas: _trabalho/cap20/analise.md.
+
+<a id="e20-c01"></a>
+
+### E20-C01: Charles 1906 e o grego de Gizé
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 52-53 / PDF 90-91, imagens ampliadas. 20:1-7: o etíope dá seis nomes. O grego diz, no fim, nomes de sete arcanjos, e a segunda cópia de Gizé tem um versículo 8: Remeiel, um dos santos anjos, a quem Deus pôs sobre os que se levantam. Charles julga o versículo genuíno, perdido pela primeira cópia e pelo etíope, porque as duas cópias dizem sete (grego, notas 1 e 17, p. 53 / PDF 91). 20:2, ዘረዓም ፡ ወዘረዓድ, o do estrondo e o do tremor: o grego tem o que está sobre o mundo e o Tártaro. Charles emenda a primeira palavra a partir de ዘለዓለም, dos manuscritos g e q, para o do mundo; a segunda, diz ele, pode remontar a uma transliteração corrompida de Tártaro (notas 4 e 5, p. 52 / PDF 90; grego, nota 3, p. 53 / PDF 91). 20:4, ለዓለም ፡ ወለብርሃናት, do mundo e dos luzeiros: o grego tem o mundo dos luzeiros, sem e; Charles dá o ወ como intruso no etíope e julga o grego certo (nota 8, p. 52 / PDF 90; grego, nota 6, p. 53 / PDF 91). 20:5, ዲበ ፡ ሕዝብ, sobre o povo: o grego diz posto sobre os bens do povo e sobre o caos (χάῳ); o etíope supõe λαῷ, povo, no lugar de caos, e Charles julga caos a leitura certa, porque Uriel preside ao caos (21:1-2) (grego, nota 8, p. 53 / PDF 91). 20:6, ዘመናፍስተ ፡ ያኅጥኡ, que fazem pecar os espíritos: os manuscritos g, m, t têm የኃጥኡ, e o grego diz sobre os espíritos que pecam no espírito. እጓለ ፡ እመሕያው, dos humanos, não está no grego, e Charles o põe entre colchetes como intruso. O nome, no grego, é Sariel (notas 13 e 15 a 18, p. 52 / PDF 90; grego p. 53 / PDF 91). 20:7, አኪስት, serpentes [?]: os manuscritos antigos g, q, t, u têm አክይስት, e o grego tem τῶν δρακόντων, os dragões; a ordem neles é jardim, serpentes, querubins, como no grego (notas 19 e 20, p. 52 / PDF 90; grego p. 53 / PDF 91). Toca a dúvida geez-20-7.
 
 ## Termos enviados ao glossário
 

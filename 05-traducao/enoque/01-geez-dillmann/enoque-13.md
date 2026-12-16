@@ -21,7 +21,7 @@ E Henok, tendo passado, disse-lhe, a Azazel: Não haverá para ti paz; um grande
 
 E alívio, e petição, e misericórdia não haverá para ti, por causa de teres ensinado a opressão, e por causa de toda obra de blasfêmia, e opressão, e pecado, que mostraste aos filhos dos humanos.
 
-[Nota E13-N01](#e13-n01) [Nota E13-N06](#e13-n06)
+[Nota E13-N01](#e13-n01) [Nota E13-N06](#e13-n06) [Nota E13-C01](#e13-c01)
 
 ## 3
 
@@ -37,7 +37,7 @@ Então, tendo ido, contei-lhes, a todos eles juntos; e eles temeram, todos eles;
 
 E pediram-me um memorial de petição, que eu escrevesse para eles, para que houvesse para eles remissão, e que eu fizesse subir o memorial da petição deles junto a Egziabher, ao céu.
 
-[Nota E13-N02](#e13-n02)
+[Nota E13-N02](#e13-n02) [Nota E13-C01](#e13-c01)
 
 ## 5
 
@@ -53,7 +53,7 @@ Pois eles não podiam, desde agora, falar, e não levantavam os seus olhos para 
 
 E então escrevi o memorial da petição deles e a súplica deles, a respeito do espírito deles e de cada uma das suas obras, e a respeito do que pediam: que houvesse para eles perdão e longura [?].
 
-[Nota E13-N03](#e13-n03)
+[Nota E13-N03](#e13-n03) [Nota E13-C01](#e13-c01)
 
 ## 7
 
@@ -69,7 +69,7 @@ E, tendo ido, sentei-me sobre as águas de Dan (ዳን, Dã), em Dan, que está 
 
 E eis que um sonho veio a mim, e visões sobre mim caíram, e vi uma visão de flagelo, que eu contasse aos filhos do céu e os repreendesse.
 
-[Nota E13-N04](#e13-n04)
+[Nota E13-N04](#e13-n04) [Nota E13-C01](#e13-c01)
 
 ## 9
 
@@ -124,6 +124,12 @@ E falei diante deles todas as visões que vi no meu sono, e comecei a falar aque
 ### E13-N06: Texto-base e trocas F37
 
 Texto-base: Dillmann 1851, p. 7-8 impressas / PDF 13-14, conferido palavra por palavra na imagem. Uma troca F37 (retificacoes-transcricao.json): ወኀጢአት para ወኃጢአት (13:2, X27). Apoio: tradução inglesa de Knibb em 02-apoio-ingles (Books Of Enoch - Complete.pdf, p. 5-8 do PDF), que segue outro manuscrito; aberta só depois do primeiro português (primeiro-rascunho.json). Nenhuma omissão minha apareceu. Consultas: _trabalho/cap13/analise.md.
+
+<a id="e13-c01"></a>
+
+### E13-C01: Charles 1906 e o grego de Gizé
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 32-35 / PDF 70-73, imagens ampliadas. 13:2, ወምሕረት, e misericórdia: a palavra é acréscimo de manuscritos do grupo β. Os manuscritos antigos e o grego não a têm: e alívio e petição não haverá para ti (nota 41, p. 32 / PDF 70; grego p. 33 / PDF 71). 13:4, ኀበ ፡ እግዚአብሔር ፡ ሰማየ, junto a Egziabher, ao céu: é a leitura de β. Os manuscritos antigos têm ቅድመ ፡ እግዚእ ፡ ሰማይ, diante do Senhor do céu, como o grego (ἐνώπιον Κυρίου τοῦ οὐρανοῦ). No grego Henok lê o memorial diante do Senhor; o etíope fizesse subir supõe ἀνάγω, que Charles julga erro por ἀναγνῶ, eu ler (notas 2 a 4, p. 34 / PDF 72; grego, nota 12, p. 33 / PDF 71). 13:6, ወኑኀተ, e longura [?]: o grego tem ἄφεσις καὶ μακρότης, remissão e longura; Charles não comenta a segunda palavra. O grego não tem e de cada uma das suas obras (p. 35 / PDF 73; aparato, notas 10 a 13, p. 34 / PDF 72). Toca a dúvida geez-13-6. 13:8, እንግር, que eu contasse: o grego tem antes disso e veio uma voz dizendo: Dize aos filhos do céu, para os repreender; e tem visões de ira, no plural. Charles repõe as palavras da voz no etíope, entre parênteses, pelo grego; nenhum manuscrito etíope as tem (notas 26 e 27, p. 34 / PDF 72; grego, notas 5 e 6, p. 35 / PDF 73).
 
 ## Termos enviados ao glossário
 

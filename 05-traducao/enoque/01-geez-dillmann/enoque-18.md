@@ -45,7 +45,7 @@ E vi os ventos que o viram, o céu, que fazem pôr-se o círculo do sol e todas 
 
 E vi os ventos que [estão] sobre a terra, que carregam as nuvens; e vi os caminhos dos anjos; vi na extremidade da terra a firmeza do céu, em cima.
 
-[Nota E18-N02](#e18-n02)
+[Nota E18-N02](#e18-n02) [Nota E18-C01](#e18-c01)
 
 ## 6
 
@@ -53,7 +53,7 @@ E vi os ventos que [estão] sobre a terra, que carregam as nuvens; e vi os camin
 
 E passei para o lado do sul, e arde dia e noite, onde [há] sete montes de pedra preciosa, três para o lado do oriente e três para o lado do sul.
 
-[Nota E18-N03](#e18-n03)
+[Nota E18-N03](#e18-n03) [Nota E18-C01](#e18-c01)
 
 ## 7
 
@@ -61,7 +61,7 @@ E passei para o lado do sul, e arde dia e noite, onde [há] sete montes de pedra
 
 E do lado do oriente, porém, [um] de pedra de cor; e um, porém, de pedra de pérola; e um também, de pedra de cura; e os do lado do sul, de pedra vermelha.
 
-[Nota E18-N03](#e18-n03)
+[Nota E18-N03](#e18-n03) [Nota E18-C01](#e18-c01)
 
 ## 8
 
@@ -69,7 +69,7 @@ E do lado do oriente, porém, [um] de pedra de cor; e um, porém, de pedra de p�
 
 E o do meio, porém, toca até o céu, como o trono dele, de Egziabher, de pedra de peka [?], e o alto dele, do trono, de pedra de safira.
 
-[Nota E18-N03](#e18-n03)
+[Nota E18-N03](#e18-n03) [Nota E18-C01](#e18-c01)
 
 ## 9
 
@@ -77,7 +77,7 @@ E o do meio, porém, toca até o céu, como o trono dele, de Egziabher, de pedra
 
 E fogo que arde vi, e que estava em todos os montes.
 
-[Nota E18-N04](#e18-n04)
+[Nota E18-N04](#e18-n04) [Nota E18-C01](#e18-c01)
 
 ## 10
 
@@ -85,7 +85,7 @@ E fogo que arde vi, e que estava em todos os montes.
 
 E vi ali um lugar, o além dele, da grande terra: ali se ajuntam as águas.
 
-[Nota E18-N04](#e18-n04)
+[Nota E18-N04](#e18-n04) [Nota E18-C01](#e18-c01)
 
 ## 11
 
@@ -93,7 +93,7 @@ E vi ali um lugar, o além dele, da grande terra: ali se ajuntam as águas.
 
 E vi uma fenda da terra, profunda, com as colunas dele, do fogo do céu; e vi dentro delas colunas do céu, de fogo, que descem, e não têm número, e nem para o lado de cima e nem para o lado da profundeza.
 
-[Nota E18-N04](#e18-n04)
+[Nota E18-N04](#e18-n04) [Nota E18-C01](#e18-c01)
 
 ## 12
 
@@ -101,7 +101,7 @@ E vi uma fenda da terra, profunda, com as colunas dele, do fogo do céu; e vi de
 
 E sobre aquela fenda vi um lugar, e nem firmeza do céu sobre ele, e nem fundamento da terra debaixo dele, e nem água não há sobre ele, e nem aves; mas lugar ermo é ele.
 
-[Nota E18-N05](#e18-n05)
+[Nota E18-N05](#e18-n05) [Nota E18-C01](#e18-c01)
 
 ## 13
 
@@ -109,7 +109,7 @@ E sobre aquela fenda vi um lugar, e nem firmeza do céu sobre ele, e nem fundame
 
 E [coisa] terrível vi ali: sete estrelas como grandes montes que ardem, e como espírito que me interroga.
 
-[Nota E18-N05](#e18-n05)
+[Nota E18-N05](#e18-n05) [Nota E18-C01](#e18-c01)
 
 ## 14
 
@@ -125,7 +125,7 @@ Disse o anjo: Este é o lugar do fim dele, do céu e da terra; casa de prisão t
 
 E as estrelas que rolam sobre o fogo, e estas são as que ultrapassaram o mandamento de Egziabher antes do seu nascer, porque não vieram no seu tempo.
 
-[Nota E18-N06](#e18-n06)
+[Nota E18-N06](#e18-n06) [Nota E18-C01](#e18-c01)
 
 ## 16
 
@@ -133,7 +133,7 @@ E as estrelas que rolam sobre o fogo, e estas são as que ultrapassaram o mandam
 
 E irou-se contra elas e atou-as até o tempo do fim do seu pecado, no ano do mistério.
 
-[Nota E18-N06](#e18-n06) [Nota E18-N07](#e18-n07)
+[Nota E18-N06](#e18-n06) [Nota E18-N07](#e18-n07) [Nota E18-C01](#e18-c01)
 
 ## Notas do capítulo
 
@@ -178,6 +178,12 @@ E irou-se contra elas e atou-as até o tempo do fim do seu pecado, no ano do mis
 ### E18-N07: Texto-base e trocas F37
 
 Texto-base: Dillmann 1851, p. 12 impressa / PDF 18, e p. 13 impressa / PDF 19, conferido palavra por palavra na imagem. Uma troca F37 (retificacoes-transcricao.json): ዘእ ፡ ሳት para ዘእሳት (18:11, X36); o separador da transcrição recebida não está no impresso. Apoio: tradução inglesa de Knibb em 02-apoio-ingles (Books Of Enoch - Complete.pdf, p. 11 do PDF), que segue outro manuscrito; aberta só depois do primeiro português (primeiro-rascunho.json). Knibb põe as palavras e como espírito que me interroga no começo de 18:14; aqui ficam em 18:13, na divisão de Dillmann. Consultas: _trabalho/cap18/analise.md.
+
+<a id="e18-c01"></a>
+
+### E18-C01: Charles 1906 e o grego de Gizé
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 48-51 / PDF 86-89, imagens ampliadas. 18:5, ዘይፀውሩ ፡ ደመናተ, que carregam as nuvens: é a leitura de β. Os manuscritos antigos g, q, u têm በደመናት, em nuvens, como o grego (ἐν νεφέλῃ), e Charles marca o texto como corrompido nos dois: falta o que os ventos carregam (notas 18 e 19, p. 48 / PDF 86; grego, nota 6, p. 49 / PDF 87). 18:6, ወይነድድ, e arde: o verbo está sem sujeito. O grego tem e vi um lugar que arde de noite e de dia, e Charles repõe ወርኢኩ ፡ መካነ no etíope pelo grego; o manuscrito g tem ዘይነድድ, que arde (notas 27 e 28, p. 48 / PDF 86; grego p. 49 / PDF 87). 18:7, እብነ ፡ ፈውስ, pedra de cura: o grego tem aqui uma palavra estragada (ταθεν). Charles explica o etíope por uma leitura ἰάσεως, de cura, talvez erro, diz ele com interrogação, por ἰάσπιδος, de jaspe; cita também outras propostas (ὑακίνθου, ἰανθίνου). O nome da pedra fica incerto (grego, nota 13, p. 49 / PDF 87). 18:8, ፔካ, peka [?]: o grego tem φουκά, também transliterado; Charles diz que é uma forma aramaica do hebraico פוך, puk. Os manuscritos etíopes só variam na grafia (grego, nota 15, p. 49 / PDF 87; nota 46, p. 48 / PDF 86). Toca a dúvida geez-18-8. 18:9, ወዘሀሎ ፡ ውስተ ፡ ኵሉ ፡ አድባር, e que estava em todos os montes: o grego diz e além destes montes há um lugar, o fim da grande terra; ali se consumarão os céus. Charles dá a frase etíope como versão errada e corrompida de e além destes montes, com ኵሉ por እሉ; ወርኢኩ ፡ ህየ, e vi ali, como acréscimo etíope; em ማዕዶቱ, o além dele, o etíope supõe πέραν, além, onde o grego tem o fim. 18:10, ማያት, águas: os manuscritos antigos têm ሰማያት, céus, como o grego (notas 51 a 56, p. 48 / PDF 86, e 1, p. 50 / PDF 88; grego, nota 16, p. 49 / PDF 87, e p. 51 / PDF 89). 18:11, ንቅዐተ ፡ ምድር, uma fenda da terra: ምድር é acréscimo de β; o grego tem uma fenda grande. Em አዕማደ ፡ ሰማይ ፡ ዘእሳት, colunas do céu, de fogo, o manuscrito g só tem colunas de fogo. Em ወአልቦሙ ፡ ኍልቍ, e não têm número, o grego tem e não havia medida, nem para a profundeza nem para a altura. O grego de Gizé está falho aqui: Charles acrescenta pelo etíope do fogo do céu, e vi neles colunas, palavras perdidas por salto do olho (notas 3, 5 e 8, p. 50 / PDF 88; grego, nota 1, p. 51 / PDF 89). 18:12, ወዲበ, e sobre aquela fenda: Charles diz que o etíope verte mal o grego além de: o lugar fica além da fenda. No fim, o grego diz mas era lugar ermo e terrível; o manuscrito q tem ወግሩም junto de ermo, e Charles fecha ali o versículo 12, de modo que o 13 começa em vi ali sete estrelas. Onde o etíope tem nem água sobre ele, o grego tem debaixo dele (notas 13, 18 e 21, p. 50 / PDF 88; grego p. 51 / PDF 89). 18:13, ወከመ ፡ መንፈስ ፡ ዘይሴአለኒ, e como espírito que me interroga: Charles marca as palavras como corrompidas. O grego diz acerca das quais, perguntando eu, o anjo disse: quem pergunta é Henok (nota 24, p. 50 / PDF 88; grego, nota 5, p. 51 / PDF 89). 18:15, እምቅድመ ፡ ጽባሖሙ, antes do seu nascer: o grego tem no princípio do nascer delas (ἐν ἀρχῇ). O grego tem a mais uma frase que Charles dá como glosa: porque o lugar fora do céu é vazio (grego, notas 7 e 8, p. 51 / PDF 89). 18:16, በዓመተ ፡ ምሥጢር, no ano do mistério: Charles marca o texto como corrompido. O grego tem dez mil anos (ἐνιαυτῶν μυρίων), e Charles julga o grego certo; o etíope supõe ἐνιαυτῷ μυστηρίου, no ano do mistério. O mesmo número está em 21:6 (nota 36, p. 50 / PDF 88; grego, nota 9, p. 51 / PDF 89).
 
 ## Termos enviados ao glossário
 

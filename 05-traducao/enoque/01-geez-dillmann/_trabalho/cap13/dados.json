@@ -14,7 +14,8 @@
    "pt": "E alívio, e petição, e misericórdia não haverá para ti, por causa de teres ensinado a opressão, e por causa de toda obra de blasfêmia, e opressão, e pecado, que mostraste aos filhos dos humanos.",
    "notas": [
     "E13-N01",
-    "E13-N06"
+    "E13-N06",
+    "E13-C01"
    ]
   },
   "3": {
@@ -26,7 +27,8 @@
   "4": {
    "pt": "E pediram-me um memorial de petição, que eu escrevesse para eles, para que houvesse para eles remissão, e que eu fizesse subir o memorial da petição deles junto a Egziabher, ao céu.",
    "notas": [
-    "E13-N02"
+    "E13-N02",
+    "E13-C01"
    ]
   },
   "5": {
@@ -38,7 +40,8 @@
   "6": {
    "pt": "E então escrevi o memorial da petição deles e a súplica deles, a respeito do espírito deles e de cada uma das suas obras, e a respeito do que pediam: que houvesse para eles perdão e longura [?].",
    "notas": [
-    "E13-N03"
+    "E13-N03",
+    "E13-C01"
    ]
   },
   "7": {
@@ -50,7 +53,8 @@
   "8": {
    "pt": "E eis que um sonho veio a mim, e visões sobre mim caíram, e vi uma visão de flagelo, que eu contasse aos filhos do céu e os repreendesse.",
    "notas": [
-    "E13-N04"
+    "E13-N04",
+    "E13-C01"
    ]
   },
   "9": {
@@ -96,6 +100,11 @@
    "id": "E13-N06",
    "titulo": "Texto-base e trocas F37",
    "texto": "Texto-base: Dillmann 1851, p. 7-8 impressas / PDF 13-14, conferido palavra por palavra na imagem. Uma troca F37 (retificacoes-transcricao.json): ወኀጢአት para ወኃጢአት (13:2, X27). Apoio: tradução inglesa de Knibb em 02-apoio-ingles (Books Of Enoch - Complete.pdf, p. 5-8 do PDF), que segue outro manuscrito; aberta só depois do primeiro português (primeiro-rascunho.json). Nenhuma omissão minha apareceu. Consultas: _trabalho/cap13/analise.md."
+  },
+  {
+   "id": "E13-C01",
+   "titulo": "Charles 1906 e o grego de Gizé",
+   "texto": "Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 32-35 / PDF 70-73, imagens ampliadas. 13:2, ወምሕረት, e misericórdia: a palavra é acréscimo de manuscritos do grupo β. Os manuscritos antigos e o grego não a têm: e alívio e petição não haverá para ti (nota 41, p. 32 / PDF 70; grego p. 33 / PDF 71). 13:4, ኀበ ፡ እግዚአብሔር ፡ ሰማየ, junto a Egziabher, ao céu: é a leitura de β. Os manuscritos antigos têm ቅድመ ፡ እግዚእ ፡ ሰማይ, diante do Senhor do céu, como o grego (ἐνώπιον Κυρίου τοῦ οὐρανοῦ). No grego Henok lê o memorial diante do Senhor; o etíope fizesse subir supõe ἀνάγω, que Charles julga erro por ἀναγνῶ, eu ler (notas 2 a 4, p. 34 / PDF 72; grego, nota 12, p. 33 / PDF 71). 13:6, ወኑኀተ, e longura [?]: o grego tem ἄφεσις καὶ μακρότης, remissão e longura; Charles não comenta a segunda palavra. O grego não tem e de cada uma das suas obras (p. 35 / PDF 73; aparato, notas 10 a 13, p. 34 / PDF 72). Toca a dúvida geez-13-6. 13:8, እንግር, que eu contasse: o grego tem antes disso e veio uma voz dizendo: Dize aos filhos do céu, para os repreender; e tem visões de ira, no plural. Charles repõe as palavras da voz no etíope, entre parênteses, pelo grego; nenhum manuscrito etíope as tem (notas 26 e 27, p. 34 / PDF 72; grego, notas 5 e 6, p. 35 / PDF 73)."
   }
  ],
  "termos_glossario": [

@@ -7,13 +7,15 @@
   "1": {
    "pt": "Este livro [é] a palavra de justiça e a repreensão dos Teguhan, os que [são] desde a eternidade, conforme ordenou o Santo e Grande, naquela visão.",
    "notas": [
-    "E14-N01"
+    "E14-N01",
+    "E14-C01"
    ]
   },
   "2": {
    "pt": "Eu vi no meu sono o que eu agora conto com língua de carne e com o meu espírito, que o Grande deu, boca aos humanos, [para] falarem com ele e entenderem com o coração.",
    "notas": [
-    "E14-N01"
+    "E14-N01",
+    "E14-C01"
    ]
   },
   "3": {
@@ -25,31 +27,36 @@
   "4": {
    "pt": "Eu escrevi a vossa petição, e na minha visão assim aparece: que a vossa petição não se cumprirá para vós em todos os dias do mundo, e o julgamento [está] consumado sobre vós, e não se cumprirá para vós.",
    "notas": [
-    "E14-N02"
+    "E14-N02",
+    "E14-C01"
    ]
   },
   "5": {
    "pt": "E desde agora não subireis ao céu, até toda a eternidade, e na terra foi contado que vos amarre, por todos os dias do mundo.",
    "notas": [
-    "E14-N02"
+    "E14-N02",
+    "E14-C01"
    ]
   },
   "6": {
    "pt": "E antes disto vistes a destruição dos vossos filhos amados, e não tendes a posse deles, mas cairão diante de vós pela espada.",
    "notas": [
-    "E14-N03"
+    "E14-N03",
+    "E14-C01"
    ]
   },
   "7": {
    "pt": "E a vossa petição por eles não se cumprirá, e nem por vós; e vós também, enquanto chorais e suplicais, e não falareis, e nem uma palavra, do livro que escrevi.",
    "notas": [
-    "E14-N03"
+    "E14-N03",
+    "E14-C01"
    ]
   },
   "8": {
    "pt": "E a mim assim uma visão me apareceu: eis que nuvens, na visão, me chamavam, e névoa me chamava, e o curso das estrelas e os relâmpagos me apressavam e me impeliam, e ventos, na visão, me faziam voar e me apressavam.",
    "notas": [
-    "E14-N04"
+    "E14-N04",
+    "E14-C01"
    ]
   },
   "9": {
@@ -81,7 +88,8 @@
   "13": {
    "pt": "E entrei naquela casa, e [era] quente como fogo e frio como granizo, e nenhum deleite e [nenhuma] vida havia nela; temor me cobriu e tremor me tomou.",
    "notas": [
-    "E14-N06"
+    "E14-N06",
+    "E14-C01"
    ]
   },
   "14": {
@@ -112,49 +120,57 @@
   "18": {
    "pt": "E olhei e vi nela um trono alto; e o seu aspecto, como neve, e o seu círculo, como o sol que ilumina, e a voz de Kirubel.",
    "notas": [
-    "E14-N08"
+    "E14-N08",
+    "E14-C01"
    ]
   },
   "19": {
    "pt": "E de debaixo do seu trono grande saíam rios de fogo que ardia, e não podiam olhá-lo.",
    "notas": [
-    "E14-N08"
+    "E14-N08",
+    "E14-C01"
    ]
   },
   "20": {
    "pt": "E o Grande da glória estava sentado sobre ele, e o seu manto, porém, que brilhava mais que o sol, e era mais branco que todo granizo.",
    "notas": [
-    "E14-N09"
+    "E14-N09",
+    "E14-C01"
    ]
   },
   "21": {
    "pt": "E não podia, nem um dos anjos, entrar; e o aspecto da face dele, do Honrado e Glorificado, não podia, nem alguém de carne, vê-lo.",
    "notas": [
-    "E14-N09"
+    "E14-N09",
+    "E14-C01"
    ]
   },
   "22": {
    "pt": "Fogo de fogo que ardia em volta dele, e um fogo grande estava de pé diante dele, e não havia quem se aproximasse dele, dos que [estavam] ao seu redor; miríades de miríades diante dele, e ele, porém, não precisava de conselho santo.",
    "notas": [
-    "E14-N10"
+    "E14-N10",
+    "E14-C01"
    ]
   },
   "23": {
    "pt": "E os santos que se aproximam dele não se afastam de noite e de dia, e não se retiram dele.",
    "notas": [
-    "E14-N10"
+    "E14-N10",
+    "E14-C01"
    ]
   },
   "24": {
    "pt": "E eu estive até então sobre o meu rosto, [com] cobertura [?], enquanto tremia, e o Senhor com a sua boca me chamou e me disse: Aproxima-te aqui, Henok, e à minha palavra santa.",
    "notas": [
-    "E14-N11"
+    "E14-N11",
+    "E14-C01"
    ]
   },
   "25": {
    "pt": "E levantou-me e fez-me aproximar até a porta; e eu, porém, o meu rosto para baixo, olhava.",
    "notas": [
-    "E14-N11"
+    "E14-N11",
+    "E14-C01"
    ]
   }
  },
@@ -218,6 +234,11 @@
    "id": "E14-N12",
    "titulo": "Texto-base e trocas F37",
    "texto": "Texto-base: Dillmann 1851, p. 8-10 impressas / PDF 14-16, conferido palavra por palavra na imagem. Quatro trocas F37 (retificacoes-transcricao.json): ላዐለ para ላዕለ (14:9, X28), ቤት ፡ ዓቢይ para ቤት ፡ ዐቢይ (14:10, X29), ዐበዩ para ዕበዩ (14:16, X30) e ይራደፍድ para ይፈደፍድ (14:16, X32). Três falhas do mesmo tipo levaram à releitura do capítulo inteiro contra o impresso, que achou a X32. Depois do leitor independente, mais duas: እርዕዱ para እርዕድ (14:24, X33) e o ። que fecha 14:1 (X35). Apoio: tradução inglesa de Knibb em 02-apoio-ingles (Books Of Enoch - Complete.pdf, p. 5-8 do PDF), que segue outro manuscrito; aberta só depois do primeiro português (primeiro-rascunho.json). Nenhuma omissão minha apareceu. Diferenças de interpretação ficam nas notas. Consultas: _trabalho/cap14/analise.md."
+  },
+  {
+   "id": "E14-C01",
+   "titulo": "Charles 1906 e o grego de Gizé",
+   "texto": "Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 34-41 / PDF 72-79, imagens ampliadas. 14:1, ዝመጽሐፍ ፡ ቃለ ፡ ጽድቅ, este livro [é] a palavra de justiça: o manuscrito q tem ዝመጽሐፈ, em construto, e o grego tem um título: Livro das palavras de justiça e da repreensão dos vigilantes (nota 39, p. 34 / PDF 72; grego p. 35 / PDF 73). 14:2, ወበመንፈስየ ፡ ዘወሀበ ፡ ዐቢይ ፡ አፈ, com o meu espírito, que o Grande deu, boca: o grego diz com o espírito da minha boca, que o Grande deu aos humanos para falarem. Charles julga possível ler no etíope በመንፈሰ ፡ አፉየ, com o espírito da minha boca, como o grego, e cita 84:1 (notas 49 e 52, p. 34-35 / PDF 72-73; grego, nota 13, p. 35 / PDF 73). 14:4, ወኢይከውነክሙ, e não se cumprirá para vós: o grego acaba em e nem a vossa petição foi aceita, sem o resto do versículo. O manuscrito n completa o último verbo com ሰላም: e não haverá paz para vós (nota 15, p. 36 / PDF 74; grego, nota 4, p. 37 / PDF 75). 14:5, ወውስተ ፡ ምድር ፡ ተነግረ, e na terra foi contado: o grego tem e nas cadeias da terra foi dito que vos amarrem, por todas as gerações da eternidade. Charles diz que o etíope está falho aqui, e manda ler no grego presos (δεσμίοις) em vez de cadeias (nota 20, p. 36 / PDF 74; grego, notas 6 e 7, p. 37 / PDF 75). 14:6, ወአልብክሙ ፡ ጥራያኒሆሙ, e não tendes a posse deles: Charles toma a última palavra como corrupção de ትራፍያኒሆሙ, os restos deles (κατάλειμμα). O grego tem e não haverá para vós proveito deles, e, antes, para que vejais a destruição, não vistes (nota 24, p. 36 / PDF 74; grego, nota 9, p. 37 / PDF 75). 14:7, ወኢትትናገሩ ፡ ወኢምንተኒ ፡ ቃለ, e não falareis, e nem uma palavra: o manuscrito grego também tem a negação (μη), e Charles a emenda para μήν, sim, e lê e, sim, falando toda palavra do escrito que escrevi; a outra saída que ele dá é μὴ λαβόντες, não tendo recebido. No etíope ele deixa ወኢ no texto, mas diz que a negação deve sair aqui e na palavra seguinte. O manuscrito u não tem ወኢትትናገሩ (notas 33 e 34, p. 36 / PDF 74; grego, nota 11, p. 37 / PDF 75). 14:8, ወያጽዕቁኒ, e me impeliam: os manuscritos antigos g, m, q têm ያጽህቁኒ. Charles diz que as duas formas podem verter ἐθορύβαζόν με, me perturbavam, que ele julga tradução errada do original semítico. No fim, onde o etíope repete me apressavam, o grego tem me ergueram para cima e me levaram para dentro do céu; os manuscritos antigos têm ወአንሥኡኒ, e levantaram-me, e Charles junta essas palavras ao versículo 8 (nota 42, p. 36 / PDF 74; notas 3 e 4, p. 38 / PDF 76; grego, notas 13 e 14, p. 37 / PDF 75, e notas 1 e 2, p. 39 / PDF 77). 14:13, ፍግዓ ፡ ወሕይወት, deleite e [nenhuma] vida: os manuscritos antigos, menos t, não têm o ወ: deleite de vida. O grego tem alimento de vida (τροφή), e o etíope supõe τρυφή, deleite; Charles acha difícil decidir e diz que τροφή pode estar certo (nota 28, p. 38 / PDF 76; grego, nota 8, p. 39 / PDF 77). 14:18, ወቃለ ፡ ኪሩቤል, e a voz de Kirubel: o grego tem ὄρος, monte, de querubins, que Charles corrige para ὅρασις, visão; o etíope, diz ele, teria lido ορος e emendado para ὀπός, a voz. Os manuscritos m, q, t, u têm ኪሩቤን. Antes, na roda do trono, o grego e o etíope diferem, e Charles, com Daniel 7:9, acha o sentido do etíope preferível: e a roda dele como sol que brilha (nota 52, p. 38 / PDF 76; grego, notas 14 e 15, p. 39 / PDF 77). 14:19, ዐቢይ, grande, junto ao trono: é acréscimo de β. 14:20, ወኢይክሉ ፡ ርእዮቶ, e não podiam olhá-lo: o grego tem e não pude ver, na primeira pessoa; Charles imprime o singular ኢይክል, que só a mão corretora de t tem. Em ወዐቢየ ፡ ስብሐት, o Grande da glória, os manuscritos antigos têm ወዓቢይ, sem construto, e o grego diz a Glória grande estava sentada sobre ele (notas 54, p. 38 / PDF 76, e 2 a 4, p. 40 / PDF 78; grego p. 39 e 41 / PDF 77 e 79). 14:21, ወራእየ ፡ ገጹ ፡ ለክቡር ፡ ወስቡሕ, e a vista da face dele, do Honrado e Glorificado: os manuscritos g, q, t têm ወርእየ, e ver, ligado ao que vem antes: nenhum anjo podia entrar e ver a face dele. O grego diz por causa da honra e da glória, e Charles acha que ለክቡር ፡ ወስቡሕ é provavelmente erro por በክቡር ፡ ወስቡሕ, como no grego (notas 10 e 12, p. 40 / PDF 78; grego p. 41 / PDF 79). 14:22, እሳት, fogo: os manuscritos antigos têm a palavra uma só vez, fogo que ardia, como o grego. Em ምክረ ፡ ቅድስተ, conselho santo, Charles emenda a primeira palavra para መካሬ, conselheiro (cf. Sirácida 42:21), e diz que o etíope e o grego, que tem e toda palavra dele é obra, são ambos falhos e se completam. A segunda palavra, nos manuscritos g e u, é ወቅድሳተ e abre o versículo 23: e os santos dos santos que se aproximam dele (o grego: os santos dos anjos). 14:23, ወመዓልተ, e de dia, é acréscimo de t² e de β; o grego só tem de noite (notas 15 e 21 a 24, p. 40 / PDF 78; grego, notas 5 e 6, p. 41 / PDF 79). 14:24, ግልባቤ, [com] cobertura [?]: Charles toma a palavra como περίβλημα, corrupção de ግልቡብ, coberto (περιβεβλημένος); o grego tem lançado sobre o meu rosto (βεβλημένος), e Charles julga o grego certo, comparando Daniel 8:17. Em ወለቃልየ ፡ ቅዱስ, e à minha palavra santa, o grego tem e ouve a minha palavra; Charles acha que o etíope supõe ἅγιον, santo, talvez erro, diz ele com interrogação, por ἄκουσον, ouve (notas 25 e 28, p. 40 / PDF 78; grego, notas 7 e 8, p. 41 / PDF 79). Toca a dúvida geez-14-24. 14:25, ወአንሥአኒ, e levantou-me: Charles diz que o etíope é falho aqui e que o grego supre a lacuna: e, aproximando-se de mim, um dos santos me ergueu. No fim, em ገጽየ ፡ ታሕተ ፡ እኔጽር, o meu rosto para baixo, olhava, Charles diz que o verbo não se traduz e talvez seja erro por እጸንን, como o grego ἔκυφον, eu me inclinava (notas 28 e 30, p. 40 / PDF 78; grego p. 41 / PDF 79)."
   }
  ],
  "termos_glossario": [
