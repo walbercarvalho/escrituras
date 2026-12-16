@@ -13,7 +13,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 E os guias deles, dos chefes dos milhares, que [estão] sobre toda a criação e sobre todas as estrelas; e com os quatro que se acrescentam e não se separam da posição deles, segundo toda a conta do ano; e estes servem [nos] quatro dias que não se contam na conta do ano.
 
-[Nota E75-N01](#e75-n01)
+[Nota E75-N01](#e75-n01) [Nota E75-C01](#e75-c01)
 
 ## 2
 
@@ -29,7 +29,7 @@ E por causa deles se desviam neles os humanos, porque eles, os luzeiros, servem 
 
 Porque para sinal, e para os tempos, e para os anos, e para os dias mostrou-me Urel, o anjo, a quem pôs o Senhor da glória, o eterno, sobre todos os luzeiros do céu, no céu e no mundo, para que governem na face do céu, e sejam vistos sobre a terra, e sejam guias para o dia e para a noite: o sol, e a lua, e as estrelas, e todos os serviços que giram em todos os carros do céu.
 
-[Nota E75-N01](#e75-n01)
+[Nota E75-N01](#e75-n01) [Nota E75-C01](#e75-c01)
 
 ## 4
 
@@ -45,7 +45,7 @@ Assim, doze portas abertas mostrou-me Urel no círculo dos carros do sol no céu
 
 E para os ventos, e para o espírito do orvalho, quando se abrem nos tempos, abertas nos céus, sobre as extremidades.
 
-[Nota E75-N02](#e75-n02)
+[Nota E75-N02](#e75-n02) [Nota E75-C01](#e75-c01)
 
 ## 6
 
@@ -53,7 +53,7 @@ E para os ventos, e para o espírito do orvalho, quando se abrem nos tempos, abe
 
 Doze portas vi no céu, nas extremidades da terra, das quais saem o sol, e a lua, e as estrelas, e todas as obras do céu, do oriente e do ocidente.
 
-[Nota E75-N02](#e75-n02)
+[Nota E75-N02](#e75-n02) [Nota E75-C01](#e75-c01)
 
 ## 7
 
@@ -69,7 +69,7 @@ E janelas abertas, muitas, à esquerda dele e à direita dele; e uma janela, no 
 
 E vi carros no céu correndo no mundo, por cima delas e por baixo delas, daquelas portas, nas quais se voltam as estrelas que não se põem.
 
-[Nota E75-N02](#e75-n02)
+[Nota E75-N02](#e75-n02) [Nota E75-C01](#e75-c01)
 
 ## 9
 
@@ -92,6 +92,12 @@ E um os excede, a todos; e ele gira por todo o mundo.
 ### E75-N02: 75:4-9, as portas do sol, as janelas e os carros
 
 75:4, በክበበ ፡ ሰረገላት ፡ ዘጸሐይ: no círculo dos carros do sol, com ጸ no impresso; ክበብ, círculo (kəbab, p.273/PDF325). እገሪሃ ፡ ለጸሐይ: os raios dela, do sol; ao pé da letra, os pés dela. እግር é pé, medida, e o verbete registra a expressão ʾəgra ḍaḥāy, raio de sol (ʾəgr, p.11/PDF63, aberto em imagem); o leitor português não reconhece pés por raios, e por isso o sentido vai no texto e o literal nesta nota; Knibb, rays. O sufixo é feminino aqui, e ፀሐይ é masculino em 75:7. No tipo do impresso ረ e ሪ não se distinguem com segurança; fica a forma recebida (F37). ሞቅ: quentura (moq, p.375/PDF427). እሙራን ፡ ቦሙ: que lhes são certos (ʾəmur, p.25/PDF77), como እሙራት em 74:12. 75:5, ወለመንፈሰ ፡ ጠል ፡ ሶበ: e para o espírito do orvalho, quando; não há ወ antes de ሶበ; መንፈስ é espírito, sopro (manfas, p.389/PDF441), e ጠል, orvalho (ṭall, p.591/PDF643). A frase começa com ለ e não tem verbo principal: os ventos e o espírito do orvalho têm [portas] abertas, pelo sentido de 75:4. 75:7, እምፀጋሙ ፡ ወእምየማኑ: à esquerda dele e à direita dele; os sufixos são masculinos, e o texto não diz a quem se referem (o sol, as portas?). ታመውቅ ፡ ሞቀ: aquece [com] quentura, causativo de mwq (ʾamoqa, p.375/PDF427). ዘከመ ፡ እልኩ ፡ ኀዋኅው: como aquelas portas. ወእለ ፡ ቦሙ ፡ የዐርቡ: e [aquelas] pelas quais se põem. 75:8, እመልዕልቶሙ ፡ ወእመትሕቶሙ: por cima delas e por baixo delas (malʿəlt, p.304/PDF356; matḥət, p.573/PDF625, só pelo OCR); AE omitem ወእመትሕቶሙ, e Knibb segue essa leitura, through the region above those Gates. እለ ፡ ኢየዐርቡ: que não se põem (ʿarba, p.69/PDF121). 75:9, ወ፩የዐብዮሙ ፡ ለኵሎሙ: e um os excede, a todos; o sufixo antecipa ለኵሎሙ (ʿabya, p.55/PDF107). Variantes (Annotationes de Dillmann, p. 23 impressa / PDF 139, linhas 14 a 25, contadas com os títulos de seção): 75:4, E intercala መልአክ depois de ኡርኤል; ርኅዋተ vem em A depois de ኡርኤል e em E depois de መልአክ; B ዘሰማይ por በሰማይ; 75:5, B ርኅዋት; AE በሰማይ; 75:6, ABC ወአጽናፈ por በአጽናፈ; A ወኵሎ por ወኵሉ; E ወኵሎሙ; 75:7, AE እምየማኑ ፡ ወእምፀጋሙ, na ordem inversa; E ዚአሁ; A omite ቦሙ; 75:8, D ርኢኩ sem ወ; AE omitem ወእመትሕቶሙ; BC ይትመየጡ ፡ ቦሙ, na ordem inversa.
+
+<a id="e75-c01"></a>
+
+### E75-C01: Charles 1906
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 142-144 / PDF 180-182, imagens ampliadas. 75:1, ወኢይትሌለዩ ፡ እምንባሮሙ, e não se separam da posição deles: é a leitura de β e de t corrigido. Os antigos têm ምግባር, obra, ofício: እምነ ፡ ምግባሮሙ em m, que Charles imprime, e እምነ ፡ ምግባሩ em g, t (primeira mão) e u; q tem እምነ ፡ ምንባር (nota 25, p. 142 / PDF 180). 75:3, እግዚአ ፡ ስብሐት ፡ ዘለዓለም, o Senhor da glória, o eterno: os manuscritos antigos e l têm ለዓለም, sem ዘ, e a frase pode ser lida a quem o Senhor da glória pôs para sempre sobre todos os luzeiros (nota 18, p. 143 / PDF 181). 75:5, ወለነፋሳት ፡ ወለመንፈሰ ፡ ጠል, e para os ventos e para o espírito do orvalho: Charles marca as três palavras com cruzes, como ininteligíveis neste lugar, e põe o resto do versículo entre colchetes, como repetição por engano do começo de 75:6 (notas 40 e 41, p. 143 / PDF 181). በአዝማን, nos tempos, é só de t corrigido e de β; o texto que Charles imprime, ሶበ ፡ ይትረኃው ፡ ርኅወት ፡ በሰማይ ፡ ዲበ ፡ አጽናፈ, é o de g, e m, q, t e u o têm com pequenas diferenças de grafia (nota 41). 75:6, ፲ወ፪ኀዋኅወ ፡ ርኢኩ, doze portas vi: ርኢኩ, vi, é só de β. Os manuscritos antigos começam por ሶበ ፡ ይትረኃዉ ፡ ዓሥሩ ፡ ወክልኤ ፡ ኃዋኅው, quando se abrem as doze portas, e têm ዲበ ፡ አጽናፈ ፡ ምድር, sobre as extremidades da terra (notas 42, 43 e 44, p. 143 / PDF 181). Para Charles, as palavras entre colchetes no fim de 75:5 repetem por engano este começo de 75:6, que β não tem aqui (notas 41 e 42). 75:8, ወእመትሕቶሙ, e por baixo delas: os manuscritos antigos e parte de β não têm a palavra; Charles a deixa fora do texto (nota 13, p. 144 / PDF 182).
 
 ## Termos enviados ao glossário
 

@@ -13,7 +13,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 Chamam-no, ao vento primeiro, oriental, porque ele é o primeiro; e chamam-no, ao segundo, sul, porque o Altíssimo ali desce, e sobretudo ali desce o Bendito para sempre.
 
-[Nota E77-N01](#e77-n01)
+[Nota E77-N01](#e77-n01) [Nota E77-C01](#e77-c01)
 
 ## 2
 
@@ -21,7 +21,7 @@ Chamam-no, ao vento primeiro, oriental, porque ele é o primeiro; e chamam-no, a
 
 E ao vento do ocidente o nome dele [é] Diminuído, porque ali diminuem todos os luzeiros do céu e descem.
 
-[Nota E77-N01](#e77-n01)
+[Nota E77-N01](#e77-n01) [Nota E77-C01](#e77-c01)
 
 ## 3
 
@@ -61,7 +61,7 @@ E aqueles dois vêm do norte até o mar, e derramam a água deles no mar Ertra, 
 
 E os que restaram, quatro, saem pelo flanco do norte até o mar deles, o mar Ertra, e dois no mar grande se derramam ali, e disseram: deserto [?].
 
-[Nota E77-N02](#e77-n02)
+[Nota E77-N02](#e77-n02) [Nota E77-C01](#e77-c01)
 
 ## 8
 
@@ -69,7 +69,7 @@ E os que restaram, quatro, saem pelo flanco do norte até o mar deles, o mar Ert
 
 Sete ilhas grandes vi no mar e na terra: duas na terra e cinco no mar grande.
 
-[Nota E77-N02](#e77-n02)
+[Nota E77-N02](#e77-n02) [Nota E77-C01](#e77-c01)
 
 ## Notas do capítulo
 
@@ -84,6 +84,12 @@ Sete ilhas grandes vi no mar e na terra: duas na terra e cinco no mar grande.
 ### E77-N02: 77:4-8, os montes, os rios e as ilhas
 
 77:4, ፯አድባረ ፡ ነዋኃነ: sete montes altos (nawwāḫ, p.409/PDF461); እለ ፡ ይነውኁ: que são mais altos; ኖኀ é ser alto, ser longo (noḫa, p.409/PDF461), e em 72:9 ficou alongar-se, dos dias (variação registrada no glossário). ወየኀልፍ ፡ ወየሐውር ፡ መዋዕል ፡ ወዘመን ፡ ወዓመት: e passam e vão dias, e tempo, e ano; os dois verbos estão no singular. 77:5, ፩እምኔሆሙ ፡ ይመጽእ ፡ እምዓረብ: um deles vem do ocidente; Knibb, from the east. AE trazem ይወጽእ, sai, por ይመጽእ. ይክዑ ፡ ማዮ: derrama a água dele; ይክዑ é o singular (kaʿawa, p.272/PDF324), e o plural ይክዕዉ vem em 77:6. 77:6, በባሕረ ፡ ኤርትራ ፡ እምሥራቅ: no mar Ertra, do oriente (glossário). 77:7, በገቦ ፡ መስዕ: pelo flanco do norte (glossário; gabo, p.176/PDF228). ይሰወጡ ፡ በህየ: derramam-se ali; o Leslau tem duas raízes swṭ: I, derramar, esvaziar, e II, acrescentar, misturar (p.521/PDF573). Para rios que chegam ao mar o contexto pede a primeira; a outra leitura seria misturam-se ali. ወይቤሉ ፡ መድበራ: e disseram: deserto [?]. ይቤሉ é o perfeito de dizer, e መድበራ é a forma do verbete, deserto (madbarā, p.329/PDF381). A frase não liga com o que vem antes; Knibb, and not into the wilderness, as some say, lê uma negação que não está no impresso de Dillmann. Fica a dúvida visível. 77:8, ሰቡዐ ፡ ደሰያተ: sete ilhas; ሰቡዕ é o numeral sete com nome feminino (sabuʿ, sabʿ, p.482/PDF534), e ደሴት, ilha (dasset, p.145/PDF197). Em 77:4 e 77:5 o sete vem em algarismo. Variantes (Annotationes de Dillmann, p. 24 impressa / PDF 140, linhas 15 a 24, contadas com os títulos de seção): 77:4, DE ወ፯ por ፯; A ነዋኃት; 77:5, AE ዐበይተ ፡ ርኢኩ ፡ ዲበ ፡ ምድር; B omite ዲበ; D እምኵሉ; AE ይወጽእ por ይመጽእ; 77:6, D ለባሕረ por በባሕረ; 77:7, BC ይወጽኡ ፡ ፬, na ordem inversa; D ይመጽኡ por ይወጽኡ; E እምገቦ por በገቦ; 77:8, AE omitem በምድር depois de ፪.
+
+<a id="e77-c01"></a>
+
+### E77-C01: Charles 1906
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 146-148 / PDF 184-186, imagens ampliadas. 77:1, እስመ ፡ ልዑል ፡ ህየ ፡ ይወርድ, porque o Altíssimo ali desce: Charles iguala አዜብ a דרום e diz que ይወርድ vem de ירד רם, estrago de ידור רם, que ele traduz the most High will dwell, o Altíssimo habitará, num jogo com דרום. Por isso propõe ler የኀድር, sem manuscrito que o tenha (notas 1 e 2, p. 147 / PDF 185). Do mesmo modo, iguala ጽባሓዊ a קדם e ቀዳማዊ a קדמוני, num jogo com קדם (notas 44 e 46, p. 146 / PDF 184). 77:2, ስሙ ፡ ንቱግ, o nome dele [é] Diminuído: Charles marca ንቱግ com cruz, como texto corrompido, e esperaria aqui o terceiro, cujo nome [é] ocidente, ሣልስ ፡ ዘስሙ ፡ ምዕራብ (nota 7, p. 147 / PDF 185). Nenhum manuscrito tem essa forma. 77:7, ወይቤሉ ፡ መድበራ, e disseram: deserto [?]: Charles põe as duas palavras entre colchetes, como interpolação (nota 7, p. 148 / PDF 186). A segunda varia nos antigos: ምብዳረ em g e t, መብደረ em q, e m e u com outras grafias; መድበረ é a forma de β (nota 6). Antes disso, Charles acrescenta por conta dele (ክልኤቱ ፡ እስከ), dois até, porque o texto o pede: dois até o mar Ertra e dois no mar grande (nota 51, p. 147 / PDF 185); g tem አርባዕቱ, quatro, por ክልኤቱ (nota 54). Toca a dúvida geez-77-07. 77:8, ፪በምድር ፡ ወ፭በባሕር ፡ ዐቢይ, duas na terra e cinco no mar grande: é o texto de β, que Charles mantém e apoia em Jubileus 8:29. Os manuscritos antigos g, q, t, u têm no lugar ሰብዑ ፡ ወክልኤ ፡ በባሕረ ፡ ኤርትራ, sete, e duas no mar Ertra, que Charles acha estranho; m junta as duas formas (nota 10, p. 148 / PDF 186).
 
 ## Termos enviados ao glossário
 
