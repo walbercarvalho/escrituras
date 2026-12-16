@@ -21,7 +21,7 @@ E assim ordenou o Senhor aos reis e aos poderosos e aos exaltados e aos que a ha
 
 E sentou-se o Senhor dos espíritos sobre o trono da glória dele, e o espírito da justiça foi derramado sobre ele, e a palavra da boca dele matará todos os pecadores e todos os injustos, e da face dele perecerão.
 
-[Nota E62-N01](#e62-n01)
+[Nota E62-N01](#e62-n01) [Nota E62-C01](#e62-c01)
 
 ## 3
 
@@ -29,7 +29,7 @@ E sentou-se o Senhor dos espíritos sobre o trono da glória dele, e o espírito
 
 E estarão de pé naquele dia todos os reis, e os poderosos, e os exaltados, e os que a possuem, a terra seca, e o verão, e o reconhecerão, como se senta sobre o trono da glória dele; e os justos, em justiça, diante dele serão julgados, e palavra vã não há que seja dita diante dele.
 
-[Nota E62-N01](#e62-n01)
+[Nota E62-N01](#e62-n01) [Nota E62-C01](#e62-c01)
 
 ## 4
 
@@ -45,7 +45,7 @@ E virá sobre eles dor, como [sobre] uma mulher que [está] em dores, e lhe é p
 
 E verão, uma metade deles, a [outra] metade deles, e se aterrorizarão, e abaixarão a face deles, e os tomará a dor, quando o virem, aquele Filho da Mulher, sentado sobre o trono da glória dele.
 
-[Nota E62-N01](#e62-n01)
+[Nota E62-N01](#e62-n01) [Nota E62-C01](#e62-c01)
 
 ## 6
 
@@ -93,7 +93,7 @@ E os instará, pois, ele, o Senhor dos espíritos, para que se apressem e saiam 
 
 E os receberão os anjos do flagelo, para que se vinguem deles, porque os oprimiram, aos filhos dele e aos escolhidos dele.
 
-[Nota E62-N02](#e62-n02)
+[Nota E62-N02](#e62-n02) [Nota E62-C01](#e62-c01)
 
 ## 12
 
@@ -101,7 +101,7 @@ E os receberão os anjos do flagelo, para que se vinguem deles, porque os oprimi
 
 E serão exemplo para os justos e para os escolhidos dele; neles se alegrarão, porque a ira dele, do Senhor dos espíritos, sobre eles repousará, e a faca dele, do Senhor dos espíritos, se embriagará deles.
 
-[Nota E62-N02](#e62-n02)
+[Nota E62-N02](#e62-n02) [Nota E62-C01](#e62-c01)
 
 ## 13
 
@@ -125,7 +125,7 @@ E o Senhor dos espíritos sobre eles habitará, e com aquele Filho do Homem habi
 
 E levantaram-se os justos e escolhidos da terra, e deixaram o abaixar da face deles, e vestiram a veste da vida.
 
-[Nota E62-N03](#e62-n03)
+[Nota E62-N03](#e62-n03) [Nota E62-C01](#e62-c01)
 
 ## 16
 
@@ -133,7 +133,7 @@ E levantaram-se os justos e escolhidos da terra, e deixaram o abaixar da face de
 
 E esta será a veste da vida junto do Senhor dos espíritos; e as vossas vestes também não envelhecerão, e a vossa glória não se acabará diante do Senhor dos espíritos.
 
-[Nota E62-N03](#e62-n03)
+[Nota E62-N03](#e62-n03) [Nota E62-C01](#e62-c01)
 
 ## Notas do capítulo
 
@@ -154,6 +154,12 @@ E esta será a veste da vida junto do Senhor dos espíritos; e as vossas vestes 
 ### E62-N03: 62:13-16, os justos com o Filho do Homem
 
 62:13, ወገጾሙ ፡ ለኃጥኣን ፡ ወለዐማፅያን ፡ ኢይሬእዩ ፡ እምይእዜ: e a face deles, dos pecadores e dos injustos, não verão de agora em diante; እምይእዜ como em 50:5 e 53:6. 62:14, ወምስለ ፡ ዝኩ ፡ ወልደ ፡ እጓለ ፡ እመሕያው ፡ የኀድሩ: e com aquele Filho do Homem habitarão (F96). ወይሰክቡ: e se deitarão (sakaba, p.496/PDF548). 62:15, ወተንሥኡ ... ወኀደጉ ... ወለብሱ: e levantaram-se, e deixaram, e vestiram; os três verbos estão no perfeito, no meio de uma passagem no futuro; Knibb, will have risen. አትሕቶ ፡ ገጾሙ: o abaixar da face deles, infinitivo de አትሐተ (62:5). ልብሰ ፡ ሕይወት: a veste da vida. 62:16, ወውእቱ ፡ ይከውን: e esta será; ውእቱ pode ser demonstrativo ou cópula. በኀበ: junto do; Knibb, from. ወአልባሲክሙኒ: e as vossas vestes também; o -ኒ fica também, e a fala passa à segunda pessoa do plural (balya, envelhecer, p.98/PDF150). ኢየኀልቅ: não se acabará (ḫalqa, p.261/PDF313). Variantes (Annotationes de Dillmann, p. 17 impressa / PDF 133, linhas 5 a 16, contadas com os títulos de seção): 62:15, E ልበ por ወለብሱ ፡ ልብሰ; 62:16, BE ወአልባሲክሙ sem ኒ (o aparato põe a variante sob o versículo 15).
+
+<a id="e62-c01"></a>
+
+### E62-C01: Charles 1906
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 112-114 / PDF 150-152, imagens ampliadas. 62:2, ወነበረ ፡ እግዚአ ፡ መናፍስት, e sentou-se o Senhor dos espíritos: Charles imprime ወአንበሮ, e o Senhor dos espíritos o fez sentar, e diz que é emenda de Dillmann a partir de ወነበረ (nota 9, p. 112 / PDF 150). O texto etíope de Dillmann de 1851, que é a nossa fonte, traz ወነበረ; Charles não diz em que obra Dillmann propôs a emenda, e nenhum manuscrito citado por ele tem ወአንበሮ. Com a emenda, quem se senta é o Escolhido (compare 61:8, አንበሮ ፡ ለኅሩይ). 62:2, ወኵሎ ፡ ዐማፅያነ ፡ ወእምገጹ ፡ ይትኀጐሉ: Charles lê ወኵሎሙ ፡ ዐማፂያን ፡ እምገጹ ፡ ይትሐጐሉ, e todos os injustos, da face dele, perecerão, com os injustos por sujeito de perecerão. ኵሎሙ é de g, q, t (m e β menos n ኵሎ) (nota 14); ዐማፂያን é de g, e q, t, u têm ዐማፅያን, também sem a terminação do acusativo; só m e β têm ዐማፅያነ (nota 15); እምገጹ sem ወ é de α menos t (t እምቅድመ), e β menos e tem ወእምገጹ (nota 16, p. 112 / PDF 150). 62:3, ወጻድቃን ፡ በጽድቅ ፡ ቅድሜሁ ፡ ይትኴነኑ, e os justos, em justiça, diante dele serão julgados: os manuscritos antigos não têm os justos; têm ወጽድቅ ፡ ቅድሜሁ ፡ ይትኴነን, e a justiça diante dele será julgada (nota 21, p. 112 / PDF 150). ይትኴነን é de α menos t e u (t ኢየኃልቅ; u não tem); β menos v ይትኴነኑ (nota 22). Leslau dá para kʷannana julgar, e para o passivo takʷannana ser julgado (p. 287 / PDF 339). 62:5, ወልደ ፡ ብእሲት, Filho da Mulher: os manuscritos antigos, menos m, têm ወልደ ፡ ብእሲ, filho do homem (varão); ብእሲት é de m e β (nota 35, p. 112 / PDF 150). 62:11, ወይትሜጠውዎሙ ፡ መላእክተ ፡ መቅሠፍት, e os receberão os anjos do flagelo: Charles imprime ወይሜጥዎሙ ፡ ለመላእክት ፡ በመቅሠፍት, e os entregará aos anjos para o flagelo. O verbo é emenda de Flemming: g tem ሜጠሙ, q ሜጥዎሙ, t¹ ይሜጥውዎሙ, m, t² e β ይትሜጠውዎሙ (nota 35, p. 113 / PDF 151). ለመላእክት é de g e t (q ለመልአክ; m e β መላእክተ) (nota 36); o በ está em α menos u (nota 37). 62:12, ወመጥባሕቱ ፡ ለእግዚአ ፡ መናፍስት ፡ ትሰክር ፡ እምኔሆሙ: ለእግዚአ ፡ መናፍስት é acréscimo de q e β (nota 12, p. 114 / PDF 152). Charles emenda እምኔሆሙ, deles, para እምደሞሙ, do sangue deles, e põe a palavra antes do verbo: e a faca dele se embriagará do sangue deles; β põe እምኔሆሙ depois de ትሰክር, e q e u não o têm (nota 13). A emenda é de Charles e não está em nenhum manuscrito. 62:15, ወለብሱ ፡ ልብሰ ፡ ሕይወት, e vestirão a veste da vida: os manuscritos antigos e i, n têm ልብሰ ፡ ስብሐት, veste de glória; ሕይወት é de β menos i, n, a (a ሕይወቶሙ) (nota 22, p. 114 / PDF 152). 62:16, ወውእቱ ፡ ይከውን ፡ ልብሰ ፡ ሕይወት ፡ በኀበ: os manuscritos antigos têm ወውእቱ ፡ ይኩን ፡ ልብስክሙ ፡ ልብሰ ፡ ሕይወት ፡ እምኀበ, e esta seja a vossa veste, veste da vida da parte do Senhor dos espíritos. ይኩን é de α menos q (n talvez); q e β menos n ይከውን (nota 23); ልብስክሙ falta em q e β (nota 24); እምኀበ é de α menos t¹ e de t² (t¹ ኀበ; β በኀበ) (nota 26, p. 114 / PDF 152).
 
 ## Termos enviados ao glossário
 

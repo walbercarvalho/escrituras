@@ -21,7 +21,7 @@ E ali viram os meus olhos um vale profundo, e aberta a boca dele; e todos os que
 
 E fazem o erro das mãos deles, e tudo aquilo em que se fatigam, para o erro os pecadores [o] comem; e da face dele, do Senhor dos espíritos, perecerão os pecadores, e da face dela, da terra dele, serão detidos [?], e não se acabarão para todo o sempre.
 
-[Nota E53-N01](#e53-n01)
+[Nota E53-N01](#e53-n01) [Nota E53-C01](#e53-c01)
 
 ## 3
 
@@ -29,7 +29,7 @@ E fazem o erro das mãos deles, e tudo aquilo em que se fatigam, para o erro os 
 
 Porque os vi, os anjos do flagelo, indo e preparando todos os instrumentos para Saytan (ሰይጣን, Satanás).
 
-[Nota E53-N02](#e53-n02)
+[Nota E53-N02](#e53-n02) [Nota E53-C01](#e53-c01)
 
 ## 4
 
@@ -61,7 +61,7 @@ E depois disto o Justo e Escolhido fará aparecer a casa da congregação dele; 
 
 E estas montanhas serão diante da face dele como a terra, e as colinas serão como fonte de água, e os justos descansarão da fadiga dos pecadores.
 
-[Nota E53-N02](#e53-n02)
+[Nota E53-N02](#e53-n02) [Nota E53-C01](#e53-c01)
 
 ## Notas do capítulo
 
@@ -76,6 +76,12 @@ E estas montanhas serão diante da face dele como a terra, e as colinas serão c
 ### E53-N02: 53:3-7, os instrumentos e a casa da congregação
 
 ለመላእክተ ፡ መቅሠፍት: os anjos do flagelo (p.448/PDF500). ወያስተዳልዉ: e preparando (ʾastadallawa, preparar, aprontar, p.132/PDF184), da raiz de ይደለዉ (41:1). መባዕላተ: instrumentos; o Leslau dá māʿabal, pl. maʿābəlt, instrumento, ferramenta, arma, e a forma mabʿal (p.54/PDF106). ለሰይጣን: para Saytan, como no glossário. 53:4, ለመልአከ ፡ ሰላም: ao anjo da paz; o impresso traz ለመልአከ, e a transcrição tinha ለመአከ (troca X61). 53:5, ከመ ፡ ቦቱ ፡ ይትሐጐሉ: para que por isso pereçam; ቦቱ está no singular, e o português o refere ao preparo; Knibb, by means of them. 53:6, ያስተርኢ ፡ ጻድቅ ፡ ወኅሩይ ፡ ቤተ ፡ ምስትጉቡአ ፡ ዚአሁ: o Justo e Escolhido fará aparecer a casa da congregação dele; ያስተርኢ, que em 52:9 é aparecer, tem aqui objeto, ቤተ, e fica causativo (raʾya, p.459/PDF511); ጻድቅ ፡ ወኅሩይ são títulos e recebem maiúscula, como o Escolhido; ምስትጉቡአ é a grafia do impresso para a congregação de 46:8 (mastagʷbāʾ, p.177/PDF229). ኢይትከልኡ: não serão impedidos (kalʾa, impedir, reter; takalʾa, passivo, p.281/PDF333). 53:7, ከመ ፡ ምድር: como a terra; ADE ወኢእሉ, e nem estas, leitura que Knibb segue (will not be firm like the earth). ከመ ፡ ነቅዐ ፡ ማይ: como fonte de água (p.399/PDF451). ወያዐርፉ: e descansarão (ʾaʿrafa, descansar, achar repouso, p.69/PDF121). እምጻማ ፡ ኃጥኣን: da fadiga dos pecadores, isto é, da que os pecadores lhes causam (ṣāmā, p.558/PDF610); o impresso traz እምጻማ, sem separador, e a transcrição tinha እም ፡ ጻማ (troca X62); Knibb, ill-treatment. Variantes (Annotationes, p. 14 impressa / PDF 130, linhas 8 a 12 do corpo): 53:3, a, D ርኢክሙ; ab, AE የኀድሩ por የሐውሩ; b, ABC ወያስተዴልዉ, com ዴ (a 6x); D ያስተዳልዉ, sem ወ; 53:4, c, D ያስተዴልወሙ, forma mais curta, sem ው antes do sufixo (a 6x; a vogal de ወ e a letra depois de ተ não se leem com toda a segurança); 53:5, ab, AE ያስተዳልውዎሙ ፡ እሎንተ; 53:7, a, ADE ወኢእሉ; b, B sem ይከውኑ; bc, E ከመ ፡ ነቅዐ ፡ ማይ ፡ ይከውኑ.
+
+<a id="e53-c01"></a>
+
+### E53-C01: Charles 1906
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 96-97 / PDF 134-135, imagens ampliadas. 53:2, ይትቀወሙ ፡ ወኢየኀልቁ, serão detidos [?], e não se acabarão: Charles imprime ይትቀወሙ, de u, t² e β menos d; os outros variam: g ይትቃውሙ (sic), q ይትቃወሙ, m e d ይቀውሙ, t ይትገኃሡ (nota 29, p. 96 / PDF 134). A forma de t é do verbo que Leslau registra como gәḥśa, retirar-se, afastar-se; no reflexivo, retirar-se, recuar, partir (p. 188 / PDF 240). Charles põe o ኢ entre colchetes, como interpolação: t¹ não o tem, t² e todos os outros têm (nota 30); sem ele, a frase diria e se acabarão para todo o sempre. Ele põe também entre colchetes o segundo ኃጥኣን, por desnecessário (nota 24), e marca uma lacuna entre 53:1 e 53:2. Toca a dúvida geez-53-2. 53:3, እንዘ ፡ የሐውሩ, indo: m, q, t e a, e, h, k têm እንዘ ፡ የኃድሩ, habitando; g e u የሐድር; o resto de β የሐውሩ (nota 33, p. 96 / PDF 134). Os manuscritos antigos e n têm ainda ለኵሎሙ, a todos os anjos do flagelo (nota 32), e ሰይጣን sem ለ, os instrumentos de Saytan; o ለ é de t² e β (nota 3, p. 97 / PDF 135). 53:7, ወእሉ ፡ አድባር ፡ ይከውኑ ፡ በቅድመ ፡ ገጹ: quase todos os manuscritos têm a negação, ወኢእሉ, que só b, c e x omitem (nota 19, p. 97 / PDF 135), e os antigos, menos q, têm ጽድቁ, a justiça dele, em vez de ገጹ, a face dele (nota 23): e estas montanhas não serão, diante da justiça dele, como a terra.
 
 ## Termos enviados ao glossário
 

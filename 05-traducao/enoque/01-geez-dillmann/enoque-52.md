@@ -21,7 +21,7 @@ E depois daqueles dias, naquele lugar onde vi todas as visões do que [é] ocult
 
 e ali viram os meus olhos as [coisas] ocultas do céu, tudo o que há de ser [e] está sobre a terra: montanha de ferro, e montanha de cobre, e montanha de prata, e montanha de ouro, e montanha de metal mole, e montanha de chumbo.
 
-[Nota E52-N01](#e52-n01)
+[Nota E52-N01](#e52-n01) [Nota E52-C01](#e52-c01)
 
 ## 3
 
@@ -45,7 +45,7 @@ E disse-me: Todas estas [coisas] que viste, elas serão para a autoridade do ung
 
 E respondeu-me, dizendo, aquele anjo da paz: Espera um pouco, e verás, e será revelado a ti tudo o que [é] oculto, que plantou o Senhor dos espíritos.
 
-[Nota E52-N01](#e52-n01)
+[Nota E52-N01](#e52-n01) [Nota E52-C01](#e52-c01)
 
 ## 6
 
@@ -77,7 +77,7 @@ E não haverá ferro para a guerra, e nem veste para couraça do peito; não ser
 
 Todas estas serão negadas e irão perecendo da face da terra, quando aparecer o Escolhido diante da face dele, do Senhor dos espíritos.
 
-[Nota E52-N02](#e52-n02)
+[Nota E52-N02](#e52-n02) [Nota E52-C01](#e52-c01)
 
 ## Notas do capítulo
 
@@ -92,6 +92,12 @@ Todas estas serão negadas e irão perecendo da face da terra, quando aparecer o
 ### E52-N02: 52:6-9, nada servirá
 
 መዓረ ፡ ግራ ፡ ዘቅድመ ፡ ገጸ ፡ እሳት: cera do favo que [está] diante da face do fogo, como no glossário (p.200/PDF252; p.326/PDF378); no tipo de Dillmann ራ e ሬ não se distinguem, e fica a forma recebida. ወይከውኑ ፡ ድኩማነ: e serão fracas, com o mesmo serão de ይከውኑ no início do versículo (dakum, fraco, débil, cansado, p.130/PDF182). በቅድመ ፡ እገሪሁ: diante dos pés dele (ʾəgr, pé, p.11/PDF63); E በታሕተ, debaixo. 52:7, ኢበወርቅ ፡ ወኢበብሩር: nem com ouro e nem com prata; o ወ tem o seu e. ድኂነ ፡ ወጐይየ: salvar-se e fugir (daḫna, ser salvo, escapar, p.128/PDF180; gʷayya, fugir, p.209/PDF261). 52:8, ወኢልብስ ፡ ለድርዐ ፡ እንግድዓ: e nem veste para couraça do peito (labs, veste, p.305/PDF357; dərʿ, cota de malha, couraça, e dərʿa ʾəngədʿā, peitoral, p.141/PDF193; ʾəngədʿā, peito, p.29/PDF81). ኢይበቍዕ: não servirá (baqʷʿa, ser útil, p.99/PDF151). ብርት: bronze (bərt, cobre, latão, p.108/PDF160). ወኢናዕክ ፡ ኢይበቍዕ: e nem o estanho servirá; o ኢ do nome e o do verbo dão nem ... servirá. ናዕክ: estanho (nāʾk, chumbo, estanho, liga, p.381/PDF433); ዐረር já é chumbo no mesmo versículo, e o português dá estanho a ናዕክ para não confundir os dois. ወኢይትኌለቍ: e não será contado, isto é, não terá valor; Knibb, will count for nothing. ኢይትፈቀድ: não será requerido (tafaqda, p.163/PDF215, como em 47:4). 52:9, ይትከሐዱ ፡ ወይትኀጐሉ ፡ ሀለዉ: serão negadas e irão perecendo; ተከሕደ é o passivo de ክሕደ, negar, renegar (p.279/PDF331), e o Leslau registra que ሀለወ depois do imperfeito exprime duração no passado ou no futuro (hallawa, p.217/PDF269); Knibb, will be wiped out and destroyed. ለአግዚአ: com አ no impresso, conferido a 8x, por ለእግዚአ; fica a forma recebida. Variantes (Annotationes, p. 14 impressa / PDF 130, linhas 3 a 6 do corpo): 52:6, a, D እሎንቱ, sem ወ; f, E በታሕተ por በቅድመ; 52:7, b, B ኢወርቅ ፡ ወኢብሩር; 52:8, a, D sem ለፀብእ; ABC ወኢልብሰ (a 6x); D ልብሳ, sem ወኢ; b, C በትር por ብርት; A ወኢናክዕ (leitura insegura na imagem, a 4x).
+
+<a id="e52-c01"></a>
+
+### E52-C01: Charles 1906
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 95-96 / PDF 133-134, imagens ampliadas. 52:2, ዘይከውን ፡ ሀሎ ፡ በዲበ ፡ ምድር, que há de ser, está sobre a terra: as palavras sobre a terra são acréscimo de q (sem o በ), t² e β; os outros manuscritos antigos não as têm (nota 9, p. 95 / PDF 133). Em vez de ዘይከውን, Charles imprime ዘይኩን, só de g (nota 8). 52:5, ዘተከለ, que plantou: os manuscritos antigos, menos m, têm ዘከለለ, que cercou; ዘተከለ é de m, t² e β (nota 28, p. 95 / PDF 133). Para ከለለ, Leslau dá rodear, cercar para proteger, cobrir, proteger (Comparative Dictionary of Geʿez, p. 283 / PDF 335). ወትሬኢ, e verás, é acréscimo de β (nota 26). 52:9, ይትከሐዱ ፡ ወይትኀጐሉ, serão negadas e irão perecendo: Charles põe ይትከሐዱ ፡ ወ entre colchetes e supõe que uma só palavra hebraica foi vertida no grego de duas maneiras, ἀπαρνηθήσονται (serão negadas) e ἀφανισθήσονται (serão destruídas), uma delas na margem, e que as duas passaram ao etíope (nota 9, p. 96 / PDF 134). É hipótese de Charles: o grego deste trecho não existe. t¹ tem ኢይትከሐዱ, e u não tem a palavra.
 
 ## Termos enviados ao glossário
 

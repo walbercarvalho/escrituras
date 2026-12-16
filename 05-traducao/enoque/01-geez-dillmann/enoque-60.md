@@ -13,7 +13,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 No ano quinhentos, e no mês sétimo, no dez e quatro do mês, na vida de Henok, naquela semelhança vi que estremecia o céu dos céus com grande estremecimento, e o poder dele, do Altíssimo, e os anjos, milhares de milhares e miríades de miríades, foram perturbados com grande perturbação.
 
-[Nota E60-N01](#e60-n01)
+[Nota E60-N01](#e60-n01) [Nota E60-C01](#e60-c01)
 
 ## 2
 
@@ -21,7 +21,7 @@ No ano quinhentos, e no mês sétimo, no dez e quatro do mês, na vida de Henok,
 
 E então vi a cabeça de dias sentada sobre o trono da glória dele, e os anjos e os justos de pé ao redor dele.
 
-[Nota E60-N01](#e60-n01)
+[Nota E60-N01](#e60-n01) [Nota E60-C01](#e60-c01)
 
 ## 3
 
@@ -29,7 +29,7 @@ E então vi a cabeça de dias sentada sobre o trono da glória dele, e os anjos 
 
 E a mim um grande tremor me tomou, e o temor me agarrou, e o meu lombo dobrou-se e soltou-se, e todo o meu ser se derreteu, e caí sobre a minha face.
 
-[Nota E60-N01](#e60-n01)
+[Nota E60-N01](#e60-n01) [Nota E60-C01](#e60-c01)
 
 ## 4
 
@@ -45,7 +45,7 @@ E enviou o santo Mikael outro anjo santo, um dos anjos santos, e levantou-me; e 
 
 E disse-me o santo Mikael: Por que, [por] uma visão como esta, perturbar-se? Até hoje esteve o dia da misericórdia dele, e ele está misericordioso e longe da ira para com os que habitam sobre a terra seca.
 
-[Nota E60-N01](#e60-n01)
+[Nota E60-N01](#e60-n01) [Nota E60-C01](#e60-c01)
 
 ## 6
 
@@ -53,7 +53,7 @@ E disse-me o santo Mikael: Por que, [por] uma visão como esta, perturbar-se? At
 
 E quando vier o dia, e o poder, e o flagelo, e o julgamento que preparou o Senhor dos espíritos para os que se prostram ao julgamento de justiça, e para os que negam o julgamento de justiça, e para os que tomam o nome dele em vão, e aquele dia foi preparado: para os escolhidos, juramento, e para os pecadores, inquirição.
 
-[Nota E60-N01](#e60-n01)
+[Nota E60-N01](#e60-n01) [Nota E60-C01](#e60-c01)
 
 ## 7
 
@@ -61,7 +61,7 @@ E quando vier o dia, e o poder, e o flagelo, e o julgamento que preparou o Senho
 
 E serão repartidos naquele dia dois monstros: um monstro fêmea, cujo nome [é] Lewatan (ሌዋታን, Leviatã), para que habite no fundo do mar, sobre as fontes das águas;
 
-[Nota E60-N02](#e60-n02)
+[Nota E60-N02](#e60-n02) [Nota E60-C01](#e60-c01)
 
 ## 8
 
@@ -101,7 +101,7 @@ E disse-me o outro anjo, que ia comigo e que no oculto me mostra o primeiro e o 
 
 E como se repartem os espíritos, e como são pesados [?], e como são contadas as fontes e os ventos pelo poder do espírito; e o poder deles, da luz da lua, e como [é] o poder da justiça; e as partes das estrelas, cada uma pelo nome delas; e toda parte é repartida.
 
-[Nota E60-N03](#e60-n03)
+[Nota E60-N03](#e60-n03) [Nota E60-C01](#e60-c01)
 
 ## 13
 
@@ -157,7 +157,7 @@ E o espírito da geada deixou [?] por causa do poder dele, e um espírito há ne
 
 E o espírito da névoa não se une com eles nos tesouros deles, mas tem tesouro para ele só, porque o percurso dele [é] na glória, e na luz, e na treva, e no inverno, e no verão; e o tesouro dela [é] a luz, e o anjo dela é ele.
 
-[Nota E60-N04](#e60-n04)
+[Nota E60-N04](#e60-n04) [Nota E60-C01](#e60-c01)
 
 ## 20
 
@@ -173,7 +173,7 @@ E o espírito do orvalho, a morada dele [é] nos confins do céu, e está ligado
 
 E o espírito dele, da chuva, quando se move do tesouro dele, vêm os anjos e abrem o tesouro e o fazem sair; e quando se espalha sobre toda a terra seca, e quando se une, em todo tempo, com a água que [está] sobre a terra seca.
 
-[Nota E60-N04](#e60-n04)
+[Nota E60-N04](#e60-n04) [Nota E60-C01](#e60-c01)
 
 ## 22
 
@@ -197,7 +197,7 @@ Todas estas [coisas] vi, até o jardim dos justos.
 
 E disse-me o anjo da paz que comigo estava: Estes dois monstros, segundo a grandeza de Egziabher, preparados, serão alimentados, para que o flagelo dele, de Egziabher, não seja em vão; e serão mortos os filhos com as mães deles, e os nascidos com os pais deles.
 
-[Nota E60-N05](#e60-n05)
+[Nota E60-N05](#e60-n05) [Nota E60-C01](#e60-c01)
 
 ## 25
 
@@ -205,7 +205,7 @@ E disse-me o anjo da paz que comigo estava: Estes dois monstros, segundo a grand
 
 Quando repousar o flagelo dele, do Senhor dos espíritos, sobre eles, repousará, para que não venha o flagelo dele, do Senhor dos espíritos, em vão sobre estes; depois haverá julgamento, na misericórdia dele e na paciência dele.
 
-[Nota E60-N05](#e60-n05)
+[Nota E60-N05](#e60-n05) [Nota E60-C01](#e60-c01)
 
 ## Notas do capítulo
 
@@ -238,6 +238,12 @@ Quando repousar o flagelo dele, do Senhor dos espíritos, sobre eles, repousará
 ### E60-N05: 60:24-25, o alimento dos monstros
 
 ዘምስሌየ ፡ ይሄሉ: que comigo estava. ላዕለ ፡ ዕበይ ፡ ዘእግዚአብሔር ፡ ድልዋን: segundo a grandeza de Egziabher, preparados; ላዕለ é sobre, e aqui segundo (ʿəbay, grandeza, p.55/PDF107). ይሴሰዩ: serão alimentados; tasesaya é o passivo de sesaya, alimentar, e também comer (p.517/PDF569). Knibb, will feed them that Punishment of the Lord, outra leitura da frase. ከመ ፡ መቅሠፍቱ ፡ ለእግዚአብሔር ፡ በከ ፡ ኢይኩን: para que o flagelo dele, de Egziabher, não seja em vão, com o sufixo que antecipa, como em 60:25. ደቂቅ: filhos, como no glossário (daqiq, p.140/PDF192); ውሉድ: os nascidos (wəlud, nascido, gerado, filho, p.613/PDF665), para separar as duas palavras. 60:25, ታዐርፍ: repousar, pousar (ʾaʿrafa, p.69/PDF121), repetido no texto. ድኅረ ፡ ትከውን ፡ ኵነኔ: depois haverá julgamento. በምሕረቱ ፡ ወበትዕግሥቱ: na misericórdia dele e na paciência dele, com o በ repetido. Variantes (Annotationes, PDF 132, linhas 17 e 18): 60:24, d, AD sem ኢይኩን; E ኢይምጻእ por ኢይኩን; 60:25, a, AD ወሶበ; b, E outra forma do verbo (lida a 5x como የሀርፉ, sem segurança); D ኢይምጻእ.
+
+<a id="e60-c01"></a>
+
+### E60-C01: Charles 1906
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 103-108 / PDF 141-146, imagens ampliadas. 60:1, በሕይወተ ፡ ሄኖክ, na vida de Henok: todos os manuscritos têm o nome, mas Charles pensa que ele foi posto aqui, no lugar de Noé, por quem editou a obra inteira em hebraico (nota 39, p. 103 / PDF 141). Em 60:8 quem fala chama Henok de meu antepassado, o sétimo a partir de Adam. 60:2, ወሶቤሃ ፡ ርኢኩ, e então vi: as palavras são acréscimo de β; q as põe antes do ወ, e m não tem o ወ (nota 49, p. 103 / PDF 141). Os outros manuscritos antigos dizem só e a cabeça de dias sentava-se sobre o trono da glória dele. 60:3, ወተፈትሐ ፡ ወኵለንታየ ፡ ተመስወ, e soltou-se, e todo o meu ser se derreteu: Charles imprime ወተፈትሐ ፡ ኵልያትየ, e soltaram-se os meus rins. ወተፈትሐ está em t, u e β; g, m e q não o têm, por erro, diz Charles (nota 4, p. 104 / PDF 142). ኵልያትየ é de m e q (m sem o የ) e de f, n, x; g, t, u e o resto de β têm ኵለንታየ (nota 6). Todos os manuscritos, menos u, d, y, põem ወ antes da palavra, e para Charles esse ወ errado levou β a acrescentar ተመስወ, para dar um verbo a ኵለንታየ; g acrescenta ወድቀ (notas 5 e 6). 60:5, ራእይ ፡ ዘከመዝ ፡ ተሀውኮ, [por] uma visão como esta, perturbar-se: g, t¹ e h, l, n, x têm ተሀውከ, e g, u, f, p ተሀወክ; Charles diz que as duas formas, equivalentes, são contrações de ተሀውክከ e ተሀወክከ, segunda pessoa: por que te perturbaste com uma visão como esta?; m ትትሀወክ; t² e parte de β ተሀውኮ (nota 22, p. 104 / PDF 142). ምንት sem በእንተ é de α menos m e q (nota 20), e ርእየ é de g (u ራእየ; m, q e β ራእይ) (nota 21). 60:6, ለእለ ፡ ይሰግዱ, para os que se prostram: só u tem a negação, ኢይሰግዱ, para os que não se prostram ao julgamento de justiça; Charles a adota e diz que já a tinha restaurado na edição de 1893, quando u ainda não era conhecido (nota 28, p. 104 / PDF 142). Para Charles, 60:25 devia vir logo depois deste versículo (nota 36). 60:7, ወይትከፈሉ, e serão repartidos: só m tem ወተካፈሉ, e foram repartidos, e Charles diz que só ele está certo: a separação dos dois monstros não acontece no dia do julgamento, como dizem os outros, mas já aconteceu, como supõe 60:9; α menos m e parte de β têm ወይትከፈሉ, o resto de β ወይትካፈሉ (nota 1, p. 105 / PDF 143). As palavras naquele dia não se referem ao dia do julgamento de 60:8 (nota 2). 60:12, ወእፎ ፡ ይደሉ ፡ ወእፎ ፡ ይትኌለቁ ፡ አንቅዕት ፡ ወነፋሳት, e como são pesados [?] ... as fontes e os ventos: Charles imprime ወእፎ ፡ ይደሉ ፡ ወይኄልቍ ፡ አናቅፀ ፡ መንፈሳት. ይኄልቍ, ativo, e conta, é de g, e Charles diz que a terceira pessoa do singular é apoiada pelo ይደሉ da oração anterior; os outros têm formas passivas (nota 17, p. 106 / PDF 144). አናቅፀ, as portas, é emenda de Charles, com Flemming, do አንቅዕተ de α (β አንቅዕት); nenhum manuscrito tem a forma emendada (nota 18). መንፈሳት é de g e u; m, q, t መናፍስት; β ወነፋሳት (nota 19). Para ይደሉ, Charles segue g, t e β menos n, x, a; m e n ይዴለዉ; q e u ይደሎ; x e a ይደለዉ (nota 15). Toca a dúvida geez-60-12. 60:19, ወመዝገበ ፡ ዚአሃ ፡ ብርሃን ፡ ወመልአካ ፡ ውእቱ, e o tesouro dela [é] a luz, e o anjo dela é ele: os manuscritos antigos dizem só ወመዝገበ ፡ ዚአሃ ፡ መልአክ ፡ ውእቱ, e o tesouro dela é um anjo; t põe መልአክ entre sinais e escreve ብርሃን na margem, e β levou essa glosa para o texto; q põe መልአክ ፡ ውእቱ antes de መዝገበ (nota 22, p. 107 / PDF 145). 60:21, ወሶበ ፡ ይዘራእ ፡ ዲበ ፡ ኵሉ ፡ የብስ ፡ ወሶበ ፡ ይትኀበር: Charles tem uma oração a mais: e quando se espalha sobre toda a terra seca, une-se com a água que [está] sobre a terra seca; e quando se une em todo tempo com a água que [está] sobre a terra seca... A oração está em α menos q (u sem ምስለ ፡ ማይ ፡ ዘዲበ ፡ የብስ) e em b, f, h, i, k, l, n, x, a; q e a, c, d, e, o, y, b não a têm. Para Charles ela não é repetição, e falta a conclusão da frase; ele marca lacuna no fim (nota 42, p. 107 / PDF 145). 60:24, ድልዋን ፡ ይሴሰዩ, preparados, serão alimentados: g tem o ativo ይሴስዩ, alimentarão, e q² aponta para o mesmo com ይሴስይዎ; os outros têm o passivo ይሴሰዩ. Charles julga o ativo certo e marca lacuna depois dele (nota 15, p. 108 / PDF 146). O resto do versículo, de ከመ ፡ መቅሠፍቱ a አበዊሆሙ, ele põe entre colchetes, como repetição de 60:25, em que se perdeu por descuido o ኢትምጻእ (nota 22). Nesse trecho, só b, c e x têm ኢይኩን, para que não seja em vão, e e tem ኢይምጻእ (nota 17); α menos m tem o ativo ወትቀትል, e [o flagelo] matará; m e β têm o passivo (nota 18). 60:25, በከ ፡ ዲበ ፡ እሉ: g e q têm, entre essas palavras, ወትቀትል ፡ ደቂቀ ፡ ምስለ ፡ እማቲሆሙ ፡ ወደቂቀ ፡ ምስለ ፡ አበዊሆሙ, e matará os filhos com as mães deles e os filhos com os pais deles, e m tem o mesmo trecho com o verbo no passivo; t, u e β saltaram ወትቀትል e as onze palavras seguintes (nota 29, p. 108 / PDF 146). Charles põe as palavras ሶበ ፡ ተዓርፍ ፡ መቅሠፍቱ ፡ ለእግዚአ ፡ መናፍስት ፡ ዲበ ፡ እሉ, quando repousar o flagelo do Senhor dos espíritos sobre estes, entre colchetes, como repetição do começo do versículo, mas admite que possam ser a oração que prepara a seguinte (nota 31).
 
 ## Termos enviados ao glossário
 

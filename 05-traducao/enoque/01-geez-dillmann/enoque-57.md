@@ -13,7 +13,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 E aconteceu, depois disto, vi outro acampamento de carros, enquanto humanos montavam sobre eles, e vinham sobre o vento, do oriente e do ocidente, até o meio do dia.
 
-[Nota E57-N01](#e57-n01)
+[Nota E57-N01](#e57-n01) [Nota E57-C01](#e57-c01)
 
 ## 2
 
@@ -21,7 +21,7 @@ E aconteceu, depois disto, vi outro acampamento de carros, enquanto humanos mont
 
 E foi ouvida a voz do estrondo dos carros deles; e quando aconteceu esta perturbação, os santos, do céu, [a] conheceram, e a coluna da terra moveu-se do assento dela, e foi ouvida desde os confins da terra até os confins do céu, num só dia.
 
-[Nota E57-N01](#e57-n01)
+[Nota E57-N01](#e57-n01) [Nota E57-C01](#e57-c01)
 
 ## 3
 
@@ -38,6 +38,12 @@ E caem todos e prostram-se ao Senhor dos espíritos. E este é o fim da segunda 
 ### E57-N01: 57:1-3, os carros sobre o vento
 
 ትዕይንተ ፡ ሠረገላት: acampamento de carros; ትዕይንት fica acampamento, como no glossário (56:1); Knibb, host. ሠረገላ é carro, carroça (saragallā, Leslau p.512/PDF564); 57:2 escreve ሰረገላቲሆሙ com ሰ, e a grafia de cada lugar fica. እንዘ ፡ ይጼአኑ ፡ ሰብእ ፡ ዲቤሆሙ: enquanto humanos montavam sobre eles; እንዘ não tem ወ, e o e fica para ወይመጽኡ; o verbete é ṣaʿana, carregar, e o reflexivo taṣəʿna, ser carregado, montar (p.543/PDF595); a grafia com አ é a variante que o Leslau registra. ሰብእ fica humanos, como no resto do livro. እስከ ፡ መንፈቀ ፡ ዕለት: até o meio do dia, literalmente até a metade do dia (manfaq, metade, p.388/PDF440); Knibb, to the south, que é o sentido de meio-dia como ponto cardeal; o português meio do dia guarda as duas leituras. 57:2, ቃለ ፡ ድምፀ: a voz do estrondo (dəmḍ, ruído, estrondo, p.133/PDF185). ዝሀውክ: esta perturbação, ዝ junto ao nome. ቅዱሳን ፡ እምሰማይ ፡ አእመሩ: os santos, do céu, [a] conheceram; o objeto não está escrito. ወዐምደ ፡ ምድር ፡ ተሐውሰ ፡ እመንበሩ: e a coluna da terra moveu-se do assento dela; ዐምድ é singular, e Knibb tem pillars; መንበር é trono no livro, e aqui, para uma coluna, fica assento, com a variação registrada no glossário. 57:3, ወይወድቁ ፡ ወይሰግዱ: e caem e prostram-se, imperfeito, que pode ser também futuro (Knibb, will fall down). ተፍጻሜተ ፡ ካልእ ፡ ምሳሌ: o fim da segunda parábola (tafṣāmet, fim, cumprimento, p.169/PDF221). Variantes (Annotationes de Dillmann, p. 15 impressa / PDF 131, linhas 8 e 9, contadas com os títulos de seção): 57:1, a, AE ወርኢኩ; b, E ሠረገላተ; 57:2, a, BC sem ቃለ.
+
+<a id="e57-c01"></a>
+
+### E57-C01: Charles 1906
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 102 / PDF 140, imagens ampliadas. 57:1, ዲበ ፡ ነፋስ, sobre o vento: os manuscritos antigos têm o plural ነፋሳት (g, por descuido, ነፍሳት); ነፋስ é de β (nota 10, p. 102 / PDF 140). Charles diz que ዲበ corresponde à preposição hebraica be, que pode ser erro de cópia de ke, como: os carros viriam como ventos (nota 9). É conjectura; nenhum manuscrito etíope a traz. 57:2, እምአጽናፈ ፡ ምድር ፡ እስከ ፡ አጽናፈ ፡ ሰማይ: os manuscritos antigos têm desde os confins do céu, እምአጽናፈ ፡ ሰማይ (nota 20, p. 102 / PDF 140), e, menos q, que não tem as palavras, até os confins, እስከ ፡ አጽናፍ, sem complemento; β tem እስከ ፡ አጽናፈ ፡ ሰማይ (nota 21). A terra é dos manuscritos novos.
 
 ## Termos enviados ao glossário
 
