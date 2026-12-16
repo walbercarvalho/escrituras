@@ -8,38 +8,44 @@
    "pt": "E antes de toda coisa, Henok foi escondido, e não havia quem o conhecesse dentre os filhos dos humanos, onde foi escondido e onde estava e o que aconteceu.",
    "notas": [
     "E12-N01",
-    "E12-N05"
+    "E12-N05",
+    "E12-C01"
    ]
   },
   "2": {
    "pt": "E toda a sua obra [era] com os santos e com os Teguhan, nos seus dias.",
    "notas": [
-    "E12-N02"
+    "E12-N02",
+    "E12-C01"
    ]
   },
   "3": {
    "pt": "E eu, Henok, estava bendizendo-o, ao Senhor grande e ao Rei do mundo, e eis que os Teguhan me chamavam, a mim, a Henok, o escriba, e disseram-me:",
    "notas": [
-    "E12-N02"
+    "E12-N02",
+    "E12-C01"
    ]
   },
   "4": {
    "pt": "Henok, escriba da justiça, vai, anuncia aos Teguhan do céu, que deixaram o céu alto e o lugar santo eterno, e com mulheres se corromperam, e fizeram como fazem os filhos dos humanos, e tomaram para si mulheres, e se corromperam [com] grande corrupção sobre a terra:",
    "notas": [
-    "E12-N03"
+    "E12-N03",
+    "E12-C01"
    ]
   },
   "5": {
    "pt": "E não haverá para eles sobre a terra paz e remissão de pecado, pois não se alegrarão nos seus filhos.",
    "notas": [
     "E12-N04",
-    "E12-N05"
+    "E12-N05",
+    "E12-C01"
    ]
   },
   "6": {
    "pt": "A matança dos seus amados verão, e sobre a destruição dos seus filhos gemerão, e pedirão para sempre, e não haverá para eles misericórdia, nem paz.",
    "notas": [
-    "E12-N04"
+    "E12-N04",
+    "E12-C01"
    ]
   }
  },
@@ -68,6 +74,11 @@
    "id": "E12-N05",
    "titulo": "Texto-base e trocas F37",
    "texto": "Texto-base: Dillmann 1851, p. 7 impressa / PDF 13, conferido palavra por palavra na imagem. Uma troca F37 (retificacoes-transcricao.json): ኀጢአት para ኃጢአት (12:5, X26); o aparato cita o códice B com ኃ. Apoio: tradução inglesa de Knibb em 02-apoio-ingles (Books Of Enoch - Complete.pdf, p. 5-8 do PDF), que segue outro manuscrito; aberta só depois do primeiro português (primeiro-rascunho.json). Nenhuma omissão minha apareceu. Consultas: _trabalho/cap12/analise.md."
+  },
+  {
+   "id": "E12-C01",
+   "titulo": "Charles 1906 e o grego de Gizé",
+   "texto": "Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 30-33 / PDF 68-71, imagens ampliadas. 12:1, እምቅድመ ፡ ኵሉ ፡ ነገር, antes de toda coisa: o grego tem antes destas palavras foi tomado Enoque, e Charles emenda ኵሉ para እሉ, estas, sem manuscrito (nota 52, no pé da p. 31). O verbo ተከብተ, foi escondido, corresponde ao grego foi tomado (nota 1, p. 32). 12:2, ምስለ ፡ ቅዱሳን ፡ ወምስለ ፡ ትጉሃን ፡ በመዋዕለ ፡ ዚአሁ: o grego tem duas frases, e as obras dele [eram] com os vigilantes, e com os santos os dias dele. Os manuscritos antigos têm os Teguhan antes dos santos, como o grego (nota 6, p. 32); todos têm በመዋዕለ, nos dias, e Charles tira o በ por emenda, pelo paralelismo e pelo grego (nota 7). Para ele, ኵሉ, toda, é corrupção de እሉ, que traduzia o artigo grego (nota 5). 12:3, ለእግዚእ ፡ ዐቢይ, ao Senhor grande: o grego tem bendizendo o Senhor da grandeza, o Rei dos séculos, e Charles emenda o etíope para ለእግዚአ ፡ ዕበይ, sem manuscrito (notas 8 e 9, p. 32). O grego tem ainda os vigilantes do Santo Grande. 12:4, ወምቅዋመ: g tem ምቅዋመ sem ወ (nota 17, p. 32), e o grego também faz das duas expressões uma só: o céu alto, o santuário da estação eterna. Onde o etíope tem ውሉደ ፡ ሰብእ, os filhos dos humanos, o grego tem os filhos da terra, e Charles julga ሰብእ erro por የብስ, terra seca (nota 22). No fim, o grego tem com grande destruição destruístes a terra, verbo que Charles marca como corrompido por destruíram (nota 6, p. 33); no etíope, ele suspeita que ማሰኑ esteja por አማሰኑ, corromperam (nota 23, p. 32). 12:5, በዲበ ፡ ምድር, sobre a terra: as palavras faltam em g, m, t, u e n; q e manuscritos de β as têm, em lugares diferentes (nota 24, p. 32). O grego diz e não haverá para vós paz nem remissão; Charles julga certo o para eles do etíope (nota 7, p. 33). 12:5-6, እስመ ፡ ኢይትፌሥሑ ፡ በውሉዶሙ, pois não se alegrarão nos seus filhos: a negação é de t e de β. Os manuscritos g, q e u têm ይትፌሥሑ, sem negação (nota 27, p. 32), e Charles põe a frase no começo de 12:6, com o ወ de g e m (nota 26): e porque se alegram nos seus filhos, a matança dos seus amados verão. O grego diz o mesmo: e daqueles em que se alegram, os seus filhos, a matança dos seus amados verão."
   }
  ],
  "termos_glossario": [

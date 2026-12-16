@@ -21,7 +21,7 @@ E aconteceu, depois que se multiplicaram os filhos dos humanos, naqueles dias na
 
 E viram-nas os anjos, filhos dos céus, e desejaram-nas, e disseram entre si: Vinde, escolhamos para nós mulheres dentre os filhos dos humanos, e geremos para nós filhos.
 
-[Nota E06-N02](#e06-n02)
+[Nota E06-N02](#e06-n02) [Nota E06-C01](#e06-c01)
 
 ## 3
 
@@ -53,7 +53,7 @@ Então juraram todos eles juntos, e anatematizaram todos eles entre si por ele; 
 
 E desceram a Ardis (አርዲስ), que é o seu cume, do monte Armon (አርሞን, Hermom); e chamaram-no monte Armon, porque juraram nele e anatematizaram entre si.
 
-[Nota E06-N06](#e06-n06)
+[Nota E06-N06](#e06-n06) [Nota E06-C01](#e06-c01)
 
 ## 7
 
@@ -61,7 +61,7 @@ E desceram a Ardis (አርዲስ), que é o seu cume, do monte Armon (አርሞ�
 
 E estes [são] os nomes dos seus chefes: Semyaza, que é o chefe deles, Urakibarameel (ኡራኪበራሜኤል), Akibeel (አኪቤኤል), Tamiel (ጣሚኤል), Ramuel (ራሙኤል), Danel (ዳንኤል), Ezeqeel (ኤዜቄኤል), Saraquyal (ሰራቁያል), Asael (አሳኤል), Armers (አርምርስ), Batraal (በጥረአል), Anani (አናንኢ), Zaqebe (ዘቄቤ), Samsaweel (ሰምሳዌኤል), Sartael (ሰርተኤል), Turel (ጡርኤል), Yomyael (ዮምያኤል), Arazyal (አራዝያል).
 
-[Nota E06-N07](#e06-n07)
+[Nota E06-N07](#e06-n07) [Nota E06-C01](#e06-c01)
 
 ## 8
 
@@ -69,7 +69,7 @@ E estes [são] os nomes dos seus chefes: Semyaza, que é o chefe deles, Urakibar
 
 Estes são os seus prefeitos, dos duzentos anjos, e os outros, todos, com eles.
 
-[Nota E06-N08](#e06-n08)
+[Nota E06-N08](#e06-n08) [Nota E06-C01](#e06-c01)
 
 ## Notas do capítulo
 
@@ -126,6 +126,12 @@ O capítulo abre a segunda seção do impresso (ምዕራፍ ፡ ፪). ወኮነ
 ### E06-N09: Texto-base e troca F37
 
 Texto-base: Dillmann 1851, p. 3 impressa / PDF 9, linhas 13 a 33, conferido palavra por palavra na imagem. Duas trocas F37 (retificacoes-transcricao.json): መዋእል para መዋዕል (6:1) e አኪበኤል para አኪቤኤል (6:7, apontada pelo leitor independente). Apoio: tradução inglesa de Knibb em 02-apoio-ingles (Books Of Enoch - Complete.pdf, p. 4-5 do PDF), que segue outro manuscrito; aberta só depois do primeiro português (primeiro-rascunho.json). Consultas: _trabalho/cap06/analise.md. Paralelo aramaico: 4Q201 iii,1-13 (6:4-8), em 05-traducao/mar-morto/03-enoque-aramaico/4q201-coluna-iii.md.
+
+<a id="e06-c01"></a>
+
+### E06-C01: Charles 1906 e o grego de Gizé e de Sincelo
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 12-15 / PDF 50-53, imagens ampliadas. 6:2, ወርእዩ ፡ ኪያሆን ፡ መላእክት: o grego de Gizé concorda com o etíope. O de Sincelo diz e desejaram-nas os vigilantes, e desviaram-se atrás delas, e adiante mulheres dentre as filhas dos homens da terra (p. 13 / PDF 51). 6:6, ውስተ ፡ አርዲስ ፡ ዝውእቱ ፡ ድማሑ, a Ardis, que é o seu cume: o grego de Sincelo diz e eram estes duzentos os que desceram nos dias de Iared ao cume do monte Hermoniim, e chamaram o monte Hermom, porque juraram e se anatematizaram uns aos outros nele; Gizé não tem o versículo. Charles marca o etíope como corrompido: o texto devia ser ዘወረዱ ፡ በመዋዕለ ፡ ያሬድ ፡ ውስተ ፡ ድማሁ ፡ ለደብር ፡ አርሞን, os que desceram nos dias de Yared ao cume do monte Armon; አርዲስ viria de Ἰάρεδ, e ዝውእቱ de ውስተ. Ele vê no trecho um jogo com o nome Yared e o verbo desceram, que supõe uma fonte hebraica (nota 43, p. 13-14). Charles põe e eram todos eles duzentos no começo de 6:6. Toca a hipótese da nota E06-N06. 6:7, os nomes, de ኡራኪበራሜኤል a አራዝያል: Charles lê a lista de outro modo em vários pontos (p. 14 / PDF 52, notas 8 a 23) e remete a uma tabela de nomes no Apêndice (nota 1, p. 15). Para ኡራኪበራሜኤል, g divide o nome em dois depois de ኪ, e Charles o liga a Arakiel, o Ἀρακιήλ de Sincelo (nota 8). Onde Dillmann tem አኪቤኤል, g e m têm ኮከቢኤል, que Charles explica por estrela de Deus (nota 9); onde tem ሰራቁያል, g e m têm በራቂያል, que ele explica por Baraqiel (nota 13); onde tem አርምርስ, g, q e n têm አርማሮስ, que ele liga ao Pharmaros de Sincelo em 8:3 (nota 15). Depois de ጡርኤል o texto teria perdido um nome (nota 21). O último, አራዝያል, volta em 8:3 como አስድርኤል (em Dillmann, አስራድኤል), e para Charles as formas estão todas por ሰሪኤል ou forma próxima, o anjo da lua (nota 23). O grego de Gizé dá vinte nomes depois de Semiaza, e o de Sincelo vinte nomes numerados, o primeiro Semiazas (p. 15 / PDF 53). 6:8, ሀበይቶሙ ፡ ለ፪፻መላእክት, os seus prefeitos, dos duzentos anjos: é a leitura de β e de x. Os manuscritos antigos têm chefes de dez: t e u têm ሀበይተ ፡ ዓሠርት ፡ ዚአሆሙ, e g, m e q formas vizinhas, todas com dez (nota 24, p. 14). O grego de Gizé diz estes são os chefes deles, os dez, e Charles entende chefes de dezenas (nota 2, p. 15). Charles liga ወባዕዳን ፡ ኵሉ ፡ ምስሌሆሙ a 7:1, como Sincelo: estes e os restantes todos tomaram para si mulheres; ele supre እሉ, estes, por Sincelo (nota 25, p. 14) e põe entre colchetes o ወ antes de ነሥኡ (nota 5, p. 15).
 
 ## Termos enviados ao glossário
 

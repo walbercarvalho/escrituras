@@ -8,7 +8,8 @@
    "pt": "E de novo observai os dias do verão, que está o sol sobre ela, diante dela; e vós, porém, procurais abrigo e sombra por causa do calor do sol, e também a terra arde pela quentura do ardor; e vós, porém, não podeis pisá-la, a terra, nem a rocha, por causa do seu calor.",
    "notas": [
     "E04-N01",
-    "E04-N02"
+    "E04-N02",
+    "E04-C01"
    ]
   }
  },
@@ -22,6 +23,11 @@
    "id": "E04-N02",
    "titulo": "Texto-base e trocas F37",
    "texto": "Texto-base: Dillmann 1851, p. 2 impressa / PDF 8, linhas 14 a 18, conferido palavra por palavra na imagem. Duas trocas F37 (retificacoes-transcricao.json): ላእሌሃ para ላዕሌሃ e ዋእያ para ዋዕያ; o impresso tem ዕ nas duas. Forma mantida: ከይዶታ; no recorte ampliado a terceira letra pode ser ደ, mas o traço de baixo não se distingue com segurança, e fica a forma recebida (infinitivo com sufixo, pisá-la). Apoio: tradução inglesa de Knibb em 02-apoio-ingles (Books Of Enoch - Complete.pdf, p. 4-5 do PDF), que segue outro manuscrito; aberta só depois do primeiro português (primeiro-rascunho.json). Consultas: _trabalho/cap04/analise.md."
+  },
+  {
+   "id": "E04-C01",
+   "titulo": "Charles 1906",
+   "texto": "Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 6 / PDF 44, imagens ampliadas. 4:1, በቅድሜሃ, diante dela: é a leitura de t e de β. Os manuscritos g, q e u têm በቀዳሚሃ, no seu princípio, e m tem ቅድሜሃ (nota 36, p. 6): a leitura dos manuscritos antigos é a de tempo, que a nota E04-N01 registra como a outra possível. O grego falta neste capítulo (nota 4, p. 7)."
   }
  ],
  "termos_glossario": [

@@ -13,7 +13,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 E tomaram para si mulheres, e escolheu cada um para si uma a uma; e começaram a entrar junto delas, e misturaram-se com elas, e ensinaram-lhes feitiçarias e encantamentos, e o corte de raízes e de árvores mostraram-lhes.
 
-[Nota E07-N01](#e07-n01)
+[Nota E07-N01](#e07-n01) [Nota E07-C01](#e07-c01)
 
 ## 2
 
@@ -21,7 +21,7 @@ E tomaram para si mulheres, e escolheu cada um para si uma a uma; e começaram a
 
 E elas, porém, conceberam e geraram gigantes grandes, e a sua estatura [era], cada um, [de] três mil côvados.
 
-[Nota E07-N02](#e07-n02)
+[Nota E07-N02](#e07-n02) [Nota E07-C01](#e07-c01)
 
 ## 3
 
@@ -29,7 +29,7 @@ E elas, porém, conceberam e geraram gigantes grandes, e a sua estatura [era], c
 
 Estes comeram todo o labor dos humanos, até que não puderam os humanos sustentá-los.
 
-[Nota E07-N03](#e07-n03)
+[Nota E07-N03](#e07-n03) [Nota E07-C01](#e07-c01)
 
 ## 4
 
@@ -37,7 +37,7 @@ Estes comeram todo o labor dos humanos, até que não puderam os humanos sustent
 
 E voltaram-se os gigantes contra eles, [para] comê-los, aos humanos.
 
-[Nota E07-N03](#e07-n03)
+[Nota E07-N03](#e07-n03) [Nota E07-C01](#e07-c01)
 
 ## 5
 
@@ -45,7 +45,7 @@ E voltaram-se os gigantes contra eles, [para] comê-los, aos humanos.
 
 E começaram a transgredir contra as aves, e sobre os animais, e contra o que se move, e contra os peixes, e a sua carne devoravam entre si, e sangue bebiam dela.
 
-[Nota E07-N04](#e07-n04)
+[Nota E07-N04](#e07-n04) [Nota E07-C01](#e07-c01)
 
 ## 6
 
@@ -92,6 +92,12 @@ Então a terra queixou-se deles, dos injustos.
 ### E07-N06: Texto-base e troca F37
 
 Texto-base: Dillmann 1851, p. 4 impressa / PDF 10, conferido palavra por palavra na imagem. Uma troca F37 (retificacoes-transcricao.json): ዐበይተ para ዐቢይተ (7:2); o impresso tem ቢ, com o traço no pé. A forma recebida também existe (plural de ʿabiy, Leslau p.55/PDF107), e a troca segue só o impresso; o sentido, grandes, não muda. ፴፻ conferido sem troca. Todas as variantes do aparato estão nas notas E07-N01 a E07-N05. Apoio: tradução inglesa de Knibb em 02-apoio-ingles (Books Of Enoch - Complete.pdf, p. 5-8 do PDF), que segue outro manuscrito; aberta só depois do primeiro português (primeiro-rascunho.json). Nenhuma omissão minha apareceu; depois do apoio mudou a construção do fim de 7:1 (E07-N01). Knibb não traduz cada um em 7:2. Consultas: _trabalho/cap07/analise.md. Paralelo aramaico: 4Q201 iii,13-20.
+
+<a id="e07-c01"></a>
+
+### E07-C01: Charles 1906 e o grego de Gizé e de Sincelo
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 14-17 / PDF 52-55, imagens ampliadas. 7:1, ወተደመሩ ፡ ምስሌሆን, e misturaram-se com elas: os dois gregos têm e a contaminar-se nelas; Charles suspeita que o etíope é corrupção de ተገመኑ ou de ይትገመኑ, contaminar-se (nota 2, p. 16; nota 1, p. 17). 7:1, ወዕፀው ፡ አመርዎን: os manuscritos g e q, a primeira mão de t, n e y têm ወዕፀወ, no acusativo (nota 5, p. 16): e o corte de raízes, e as plantas mostraram-lhes. O grego de Gizé diz o mesmo: e cortes de raízes, e as plantas mostraram-lhes. Charles diz que ዕፀው traduz aqui βοτάνας e deve ser entendido como plantas ou arbustos (nota 5). 7:2, ወወለዳ ፡ ረዓይተ ፡ ዐቢይተ: o grego de Sincelo tem aqui três raças: e geraram-lhes três raças: primeiro, gigantes grandes; e os gigantes geraram Nafeleim, e aos Nafeleim nasceram Elioud; e iam crescendo segundo a sua grandeza. Não tem a medida de três mil côvados, que Gizé tem. Charles julga que essas frases são do original e caíram do etíope e de Gizé; ele marca como corrompidos os verbos geraram e nasceram e espera, por Jubileus 7:22, mataram (nota 7, p. 17). 7:3-4, እስከ ፡ ስእንዎሙ ... ወተመይጡ: o grego de Gizé divide de outro modo: os quais devoraram os labores dos homens. E como os homens não puderam supri-los, os gigantes ousaram contra eles, e devoravam os homens. Charles julga que እስከ, até que, vem do grego ὥστε, lido em lugar de ὡς δέ, e como (nota 11, p. 16), que o ወ de ወተመይጡ nasceu do mesmo erro, e que voltaram-se guarda o verbo certo contra o ousaram de Gizé (nota 14, p. 16; nota 4, p. 17). Em 7:4 o manuscrito q tem ወይበልዕዎሙ, e devoravam-nos, como o grego (nota 15, p. 16). 7:5, እምኔሃ, dela: Charles põe a palavra entre colchetes, como repetição de አሜሃ, então, que abre 7:6 (nota 21, p. 16); o grego diz só e bebiam o sangue.
 
 ## Termos enviados ao glossário
 

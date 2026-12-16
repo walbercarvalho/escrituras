@@ -13,7 +13,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 Observai toda a obra que [está] no céu, como não mudam os seus caminhos os luzeiros que [estão] no céu, que cada um nasce e se põe, ordenado [está] cada um no seu tempo, e não se afastam do seu mandamento.
 
-[Nota E02-N01](#e02-n01)
+[Nota E02-N01](#e02-n01) [Nota E02-C01](#e02-c01)
 
 ## 2
 
@@ -21,7 +21,7 @@ Observai toda a obra que [está] no céu, como não mudam os seus caminhos os lu
 
 Vede-a, a terra, e entendei a respeito da obra que se faz sobre ela, desde o princípio até o seu fim, que não se muda toda a sua obra, de Amlak, enquanto aparece.
 
-[Nota E02-N02](#e02-n02)
+[Nota E02-N02](#e02-n02) [Nota E02-C01](#e02-c01)
 
 ## 3
 
@@ -56,6 +56,12 @@ Vede-o, o verão e o inverno, que toda a terra se encheu de água, e nuvem e orv
 ### E02-N04: Texto-base e conferência
 
 Texto-base: Dillmann 1851, p. 2 impressa / PDF 8, linhas 1 a 9, na transcrição de HaCohen com as trocas das etapas 4 e 7, conferida palavra por palavra na imagem do impresso (faixas ampliadas). Nenhuma troca F37 neste capítulo. Todas as variantes do aparato estão nas notas E02-N01 a E02-N03. Apoio: tradução inglesa de Knibb em 02-apoio-ingles (Books Of Enoch - Complete.pdf, p. 4-5 do PDF), que segue outro manuscrito; aberta só depois do primeiro português (primeiro-rascunho.json). Diferença de interpretação: em 2:2, Knibb traduz pela obra, que é a variante AE; o português segue o texto de Dillmann. Consultas: _trabalho/cap02/analise.md. Paralelo aramaico: 4Q201 ii,1-4 (05-traducao/mar-morto/03-enoque-aramaico/4q201-coluna-ii.md).
+
+<a id="e02-c01"></a>
+
+### E02-C01: Charles 1906 e o grego de Gizé
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 6-7 / PDF 44-45, imagens ampliadas. 2:1, ጠየቁ, observai: Charles imprime ጠይቁ, a forma do imperativo, por emenda, e diz que os manuscritos têm ጠየቁ (nota 1, p. 6); o grego tem κατανοήσατε, observai. Em 3:1 e 4:1 o manuscrito u tem ጠይቁ, e em 5:1 os manuscritos g e u; os outros têm ጠየቁ (notas 23 e 33, p. 6; nota 7, p. 8). 2:1, ፍናዊሆሙ ፡ ብርሃናት: os manuscritos m e q têm ብርሃናተ, no acusativo, e Charles supre um ወ antes, pelo grego (nota 3, p. 6): observai ... como não mudam os seus caminhos, e os luzeiros que [estão] no céu. Nessa leitura os luzeiros são objeto de observai, e não sujeito de não mudam. O grego diz o mesmo: como não mudaram os seus caminhos, e os luzeiros que [estão] no céu, como todas [as coisas] nascem e se põem (p. 7 / PDF 45). 2:1, እምትእዛዞሙ, do seu mandamento: é a leitura de β. Os manuscritos antigos têm እምሥርዓቶሙ, da sua ordem (nota 8, p. 6), como o grego τὴν ἰδίαν τάξιν, a sua própria ordem. O grego tem ainda, antes disso, e nas suas festas aparecem, que o etíope não tem. 2:2, ከመ ፡ ኢይትመየጥ ፡ ኵሉ ፡ ግብሩ ፡ ለአምላክ ፡ እንዘ ፡ ያስተርኢ: o grego tem duas frases: como não se muda nenhuma das [coisas] sobre a terra, mas todas as obras de Deus a vós aparecem. Charles acha que o etíope perdeu as palavras do meio por salto entre palavras iguais (nota 13, p. 6) e que, nesse caso, እንዘ, enquanto, entrou depois no lugar de ለክሙ, a vós (nota 15). Para ele, aparece traduz mal um original que queria dizer convém, é próprio (nota 16, p. 6; nota 3, p. 7). Antes disso o grego tem ainda como são perecíveis, que o etíope não tem.
 
 ## Termos enviados ao glossário
 

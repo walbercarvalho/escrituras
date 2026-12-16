@@ -8,19 +8,22 @@
    "pt": "E Azazel (አዛዝኤል) ensinou-os, aos humanos, a fazer espadas e facas e escudo e couraça do peito, e mostrou-lhes o que [é] depois deles [?], e a obra deles: braceletes e ornamento e o pintar com antimônio e o embelezamento das pálpebras, e pedra, de toda pedra, preciosa e escolhida, e todas as tinturas de cor, e a mudança do mundo.",
    "notas": [
     "E08-N01",
-    "E08-N02"
+    "E08-N02",
+    "E08-C01"
    ]
   },
   "2": {
    "pt": "E houve grande impiedade e muita fornicação; e erraram, e corromperam-se todos os seus caminhos.",
    "notas": [
-    "E08-N03"
+    "E08-N03",
+    "E08-C01"
    ]
   },
   "3": {
    "pt": "Amezarak (አሜዛራክ) ensinou todos os encantadores e cortadores de raízes; Armaros (አርማሮስ) soltou encantamentos; e Baraqal (በረቅዓል), os observadores das estrelas; e Kokabel (ኮከብኤል), os sinais; e Temel (ጥምኤል) ensinou a visão da estrela; e Asradel (አስራድኤል) ensinou o curso da lua.",
    "notas": [
-    "E08-N04"
+    "E08-N04",
+    "E08-C01"
    ]
   },
   "4": {
@@ -60,6 +63,11 @@
    "id": "E08-N06",
    "titulo": "Texto-base e troca F37",
    "texto": "Texto-base: Dillmann 1851, p. 4 impressa / PDF 10, conferido palavra por palavra na imagem. Duas trocas F37 (retificacoes-transcricao.json): ዓቢይ para ዐቢይ (8:2), apontada pelo leitor independente e conferida no impresso, e ስብዓታተ para ስብዐታተ (8:3). ወኅሩየ e ወምግባረሆሙ conferidos sem troca. As variantes do aparato estão nas notas E08-N01 a E08-N05; as quatro últimas do capítulo, na PDF 121, entraram depois do leitor independente (E08-N04). Apoio: tradução inglesa de Knibb em 02-apoio-ingles (Books Of Enoch - Complete.pdf, p. 5-8 do PDF), que segue outro manuscrito; aberta só depois do primeiro português (primeiro-rascunho.json). Nenhuma omissão minha apareceu. Diferenças de interpretação: em 8:3 Knibb lê a solução de encantamentos, que o aparato não sustenta (E08-N04); em 8:1 Knibb tem o mundo foi mudado, e o português fica com o nome no acusativo, a mudança do mundo. Consultas: _trabalho/cap08/analise.md."
+  },
+  {
+   "id": "E08-C01",
+   "titulo": "Charles 1906 e o grego de Gizé e de Sincelo",
+   "texto": "Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 16-19 / PDF 54-57, imagens ampliadas. 8:1, ዘእምድኅሬሆሙ, o que [é] depois deles [?]: Charles marca a palavra como corrompida: ela traduz o grego τὰ μετ' αὐτά, as [coisas] depois deles, lido em lugar de τὰ μέταλλα, os metais (nota 30, p. 16). Sincelo tem e os metais da terra e o ouro, como trabalhá-los; Gizé, e mostrou-lhes os metais e o trabalho deles, onde metais é correção de Charles para μεγαλα do manuscrito (nota 5, p. 17). Toca a dúvida de o que [é] depois deles [?] (geez-8-1). 8:1, ወተውላጠ ፡ ዓለም, e a mudança do mundo: Charles põe as palavras entre colchetes. Para ele, e já para Dillmann, ተውላጠ é transliteração corrompida do grego μέταλλα, metais, e a frase é uma segunda tradução de os metais da terra, que Sincelo tem (nota 5, p. 18; nota 2, p. 19). O grego de Gizé termina o versículo em e as tinturas. 8:1, ወእብነ ፡ እምኵሉ ፡ እብን ፡ ክቡረ ፡ ወኅሩየ: Charles diz que እምኵሉ ፡ እብን traduz o grego παντοίους, de toda espécie (nota 36, p. 16); o grego de Gizé tem e pedras escolhidas de toda espécie, com um adjetivo só. Charles põe ወኅሩየ entre colchetes, porque q e os gregos não têm a palavra (nota 2, p. 18). Sincelo acrescenta no fim: e fizeram [isso] para si os filhos dos homens e para as suas filhas, e transgrediram e desviaram os santos. 8:2, ወብዙኅ ፡ ዘምዎ ፤ ወስሕቱ ፡ ወማሰና ፡ ኵሉ ፡ ፍናዊሆሙ: Charles imprime ወኮነ ፡ ርስዓን ፡ [ዓቢይ ፡ ወ]ብዙኅ ፡ ወዘመዉ ... ወማሰኑ ፡ ኵሎ ፡ ፍናዊሆሙ (notas 7 a 13, p. 18). ወዘመዉ, e fornicaram, verbo, é de g, m, u e da primeira mão de t, onde Dillmann tem o nome ዘምዎ, fornicação; ኵሎ, no acusativo, é de g, u e, ao que parece, q, e faz dos caminhos o objeto: e corromperam todos os seus caminhos; a forma ማሰና de Dillmann é de manuscritos de β. Charles põe grande e entre colchetes, porque os gregos não têm. O grego de Gizé diz e houve muita impiedade, e fornicaram, e desviaram-se, e arruinaram-se em todos os seus caminhos; Sincelo, e houve muita impiedade sobre a terra, e arruinaram os seus caminhos. 8:3, ፈትሐ ፡ ስብዐታተ, soltou encantamentos: os manuscritos g, m e q têm ፈቲሐ, o infinitivo (nota 21, p. 18): e Armaros, o soltar de encantamentos, com ensinou subentendido. Os dois gregos dizem o mesmo: Gizé, Armaros, o desligamento de encantamentos; Sincelo, Pharmaros ensinou ... desligamentos de encantamentos. 8:3, አሜዛራክ ፡ መሀረ ፡ ኵሎ ፡ መሳብዕያነ: nos dois gregos o primeiro nome é Semiazas, e ele ensina encantamentos e cortes de raízes, as artes, e não as pessoas; Charles anota que o etíope tem encantadores e cortadores de raízes (nota 3, p. 19). ኵሎ, todos, é acréscimo da segunda mão de t e de β (nota 16, p. 18). Para Charles, ጥምኤል está corrompido, e talvez se deva ler ዘኪኤል, e አስራድኤል está por ሰሪኤል ou forma próxima (notas 26 e 29, p. 18). Sincelo acrescenta os sinais da terra e os sinais do sol."
   }
  ],
  "termos_glossario": [

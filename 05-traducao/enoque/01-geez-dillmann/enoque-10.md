@@ -13,7 +13,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 E então o Altíssimo, grande e santo, falou, e enviou-o, a Arsyalalyur (አርስየላልዩር), ao filho de Lamek (ላሜክ, Lameque), e disse-lhe:
 
-[Nota E10-N01](#e10-n01)
+[Nota E10-N01](#e10-n01) [Nota E10-C01](#e10-c01)
 
 ## 2
 
@@ -21,7 +21,7 @@ E então o Altíssimo, grande e santo, falou, e enviou-o, a Arsyalalyur (አር�
 
 Dize-lhe em meu nome: Esconde-te, e manifesta-lhe o fim que vem, porque perecerá a terra toda, e água de dilúvio virá, está [para vir] sobre toda a terra, e perecerá o que há nela.
 
-[Nota E10-N01](#e10-n01)
+[Nota E10-N01](#e10-n01) [Nota E10-C01](#e10-c01)
 
 ## 3
 
@@ -29,7 +29,7 @@ Dize-lhe em meu nome: Esconde-te, e manifesta-lhe o fim que vem, porque perecer�
 
 E agora ensina-o, para que escape e permaneça a sua semente para toda a terra.
 
-[Nota E10-N01](#e10-n01)
+[Nota E10-N01](#e10-n01) [Nota E10-C01](#e10-c01)
 
 ## 4
 
@@ -45,7 +45,7 @@ E disse-lhe de novo o Senhor, a Rufael (ሩፋኤል): Prende-o, a Azazel, pela 
 
 E lança sobre ele pedras tortuosas e afiadas, e cobre-o de trevas, e ali habite para sempre; e cobre-a, a sua face, para que não veja luz.
 
-[Nota E10-N02](#e10-n02)
+[Nota E10-N02](#e10-n02) [Nota E10-C01](#e10-c01)
 
 ## 6
 
@@ -61,7 +61,7 @@ E no dia grande, o do julgamento, para que seja enviado ao calor.
 
 E vivifica-a, a terra, que os anjos corromperam, e a vida dela, da terra, anuncia: que eu a vivificarei, a terra, e não perecerão todos os filhos dos humanos pelo mistério de tudo o que mataram [?] os Teguhan e ensinaram aos seus filhos.
 
-[Nota E10-N03](#e10-n03)
+[Nota E10-N03](#e10-n03) [Nota E10-C01](#e10-c01)
 
 ## 8
 
@@ -77,7 +77,7 @@ E corrompeu-se toda a terra pelo ensino da obra dele, de Azazel; e sobre ele esc
 
 E a Gabrel disse-lhe Egziabher: Vai contra eles, os bastardos e os rejeitados, e contra os filhos de fornicador; e destrói-os, os filhos de fornicador e os filhos dos Teguhan, dentre os humanos; e faze-os sair, e envia-os entre si: eles, e eles mesmos, por matança, perecerão, porque prolongamento de dias não têm.
 
-[Nota E10-N04](#e10-n04)
+[Nota E10-N04](#e10-n04) [Nota E10-C01](#e10-c01)
 
 ## 10
 
@@ -85,7 +85,7 @@ E a Gabrel disse-lhe Egziabher: Vai contra eles, os bastardos e os rejeitados, e
 
 E todos eles te pedirão, e não será para os seus pais a respeito deles, porque esperam vida eterna, e que vivam, deles, quinhentos invernos.
 
-[Nota E10-N04](#e10-n04)
+[Nota E10-N04](#e10-n04) [Nota E10-C01](#e10-c01)
 
 ## 11
 
@@ -93,7 +93,7 @@ E todos eles te pedirão, e não será para os seus pais a respeito deles, porqu
 
 E a Mikael disse-lhe Egziabher: Anuncia a Semyaza e aos outros que [estão] com ele, que se uniram com mulheres para se corromperem com elas em toda a impureza delas:
 
-[Nota E10-N05](#e10-n05)
+[Nota E10-N05](#e10-n05) [Nota E10-C01](#e10-c01)
 
 ## 12
 
@@ -117,7 +117,7 @@ E naqueles dias levá-los-ão para o abismo do fogo, no tormento, e na casa da p
 
 E então arderá [?] e se corromperá; desde agora, com eles, juntos serão presos até o fim das gerações de geração.
 
-[Nota E10-N06](#e10-n06)
+[Nota E10-N06](#e10-n06) [Nota E10-C01](#e10-c01)
 
 ## 15
 
@@ -125,7 +125,7 @@ E então arderá [?] e se corromperá; desde agora, com eles, juntos serão pres
 
 E destrói-as, a todas, as almas da folia [?], e os filhos deles, dos Teguhan, porque os oprimiram, aos humanos.
 
-[Nota E10-N06](#e10-n06)
+[Nota E10-N06](#e10-n06) [Nota E10-C01](#e10-c01)
 
 ## 16
 
@@ -133,7 +133,7 @@ E destrói-as, a todas, as almas da folia [?], e os filhos deles, dos Teguhan, p
 
 Destrói toda opressão da face da terra, e toda obra má se acabe, e apareça a planta da justiça e da retidão; e será para bênção a obra: justiça e retidão para sempre com alegria plantarão.
 
-[Nota E10-N07](#e10-n07)
+[Nota E10-N07](#e10-n07) [Nota E10-C01](#e10-c01)
 
 ## 17
 
@@ -141,7 +141,7 @@ Destrói toda opressão da face da terra, e toda obra má se acabe, e apareça a
 
 E agora todos os justos darão graças, e serão vivos até que gerem mil, e todos os dias da juventude deles e o sábado deles cumprirão em paz.
 
-[Nota E10-N07](#e10-n07)
+[Nota E10-N07](#e10-n07) [Nota E10-C01](#e10-c01)
 
 ## 18
 
@@ -157,7 +157,7 @@ E naqueles dias será trabalhada toda a terra em justiça, e toda ela será plan
 
 E todas as árvores de regozijo plantarão sobre ela, e plantarão sobre ela videiras; e a videira que for plantada sobre ela dará fruto para fartura; e toda semente que for semeada sobre ela, uma medida dará dez mil, e uma medida de azeitonas dará dez lagares de azeite.
 
-[Nota E10-N08](#e10-n08)
+[Nota E10-N08](#e10-n08) [Nota E10-C01](#e10-c01)
 
 ## 20
 
@@ -181,7 +181,7 @@ E sejam todos os filhos dos humanos justos, e sejam todas as nações adorando e
 
 E purificar-se-á a terra de toda corrupção, e de todo pecado, e de todo flagelo, e de todo tormento; e não tornará [a acontecer] que eu envie sobre ela dilúvio, para gerações de geração e até para sempre.
 
-[Nota E10-N09](#e10-n09)
+[Nota E10-N09](#e10-n09) [Nota E10-C01](#e10-c01)
 
 ## Notas do capítulo
 
@@ -244,6 +244,12 @@ E purificar-se-á a terra de toda corrupção, e de todo pecado, e de todo flage
 ### E10-N10: Texto-base e trocas F37
 
 Texto-base: Dillmann 1851, p. 5-7 impressas / PDF 11-13, conferido palavra por palavra na imagem. Quatro trocas F37 (retificacoes-transcricao.json): ኀጢአተ para ኃጢአተ (10:8), ወኵሎ para ወኵሉ (10:19; o lema do aparato confirma), መስፈርተ para መስፈርት (10:19) e ኀጢአት para ኃጢአት (10:20). Conferidos sem troca: ለአርስየላልዩር e ወፈነዎ (10:1), ግብሩ (10:8), ወኵሎ (10:17), እፈኑ e አይኃ (10:22). Todas as variantes do aparato estão nas notas E10-N01 a E10-N09. Apoio: tradução inglesa de Knibb em 02-apoio-ingles (Books Of Enoch - Complete.pdf, p. 5-8 do PDF), que segue outro manuscrito; aberta só depois do primeiro português (primeiro-rascunho.json). Nenhuma omissão minha apareceu; depois do apoio mudou 10:13 (E10-N05). Depois do leitor independente mudaram 10:9 (o e de ወለሊሆሙ), 10:14 (tempo), 10:16 (ይተክሉ ativo), 10:22 (pessoa de ይደግም) e o pronome de objeto em 10:4, 10:7, 10:9, 10:11 e 10:15 (leitor-decisoes.json). Knibb não tem a segunda metade de 10:16 (a planta da justiça e o resto); o manuscrito dele é outro. Consultas: _trabalho/cap10/analise.md.
+
+<a id="e10-c01"></a>
+
+### E10-C01: Charles 1906 e o grego de Gizé e de Sincelo
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 24-31 / PDF 62-69, imagens ampliadas. 10:1, ለአርስየላልዩር: g tem አሰርየ ፡ ልዩር, em duas palavras, e os outros manuscritos outras formas; Charles diz que todas são corrupções do nome que o grego de Gizé escreve Ἰστραήλ, Istrael, e o de Sincelo Οὐριήλ, Uriel, e que só Uriel é do original (nota 23, p. 24). Gizé: e enviou Istrael ao filho de Lemekh; Sincelo: e enviou Uriel ao filho de Lamekh, dizendo. 10:2, በሎ, dize-lhe: o grego de Sincelo começa por vai a Noe e dize-lhe; Charles supre as palavras no etíope, sem manuscrito, e as julga do original, já perdidas no grego de que o etíope foi traduzido (nota 25, p. 24). Gizé e o etíope não nomeiam Noe. 10:3, ለኵሉ ፡ ምድር, para toda a terra: é a leitura de β. Os manuscritos antigos têm para todas as gerações, ለኵሎሙ (menos t) ፡ ትውልድ (notas 35 e 36, p. 24), como o grego de Gizé: e permanecerá a sua semente por todas as gerações do século. 10:5, ወደይ ፡ ላዕሌሁ, e lança sobre ele: os dois gregos têm e põe debaixo dele pedras ásperas e agudas; Charles nota que o etíope supõe ἐπίθες, põe sobre (nota 6, p. 26; nota 1, p. 27). 10:7, ከመ ፡ አሐይዋ ፡ ለምድር, que eu a vivificarei, a terra: é a forma de q, t e parte de β; g, m e u têm ያሕይዋ, na terceira pessoa, e Charles emenda para o plural pelo grego (nota 18, p. 26): para que a curem. O grego de Gizé diz e a cura da terra anuncia, para que curem a praga; Sincelo tem praga também na primeira vez, e Charles discute a troca entre terra e praga (nota 4, p. 27). O verbo etíope traduz aqui o grego curar: ወአሕይዋ é καὶ ἴασαι, e cura, como em Sincelo (nota 14, p. 26). 10:7, ዘቀተሉ, mataram [?]: o etíope traduz o grego de Gizé, ἐπάταξαν, feriram, que Charles marca como corrompido; Sincelo tem no mistério que disseram os vigilantes, e Charles explica o erro por duas palavras aramaicas parecidas (nota 23, p. 26; nota 6, p. 27). Toca a dúvida de mataram [?] (geez-10-7). 10:9, ይቤሎ ፡ እግዚአብሔር, disse-lhe Egziabher: os manuscritos antigos têm እግዚእ, o Senhor (nota 30, p. 26). O grego de Gizé tem os filhos da fornicação, e Charles julga ዘማ um erro por ዝሙት, fornicação (nota 34, p. 26; nota 10, p. 27). As palavras ለውሉደ ፡ ዘማ ፡ ወ, na segunda vez, são para ele acréscimo do etíope (nota 36), e ወፈንዎሙ, segunda tradução do mesmo verbo (nota 41); o grego diz e destrói os filhos dos vigilantes dentre os homens; envia-os em guerra de destruição. 10:10, ወኵሎሙ ፡ ይስእሉከ, e todos eles te pedirão: é a leitura de β. Os manuscritos g, m, q e u têm ወኵሎ, e t tem ወኵሉ ፡ ዘይሴአሉከ, e tudo o que te pedirem (notas 2 a 4, p. 28); o grego diz e todo pedido não será para os pais deles a respeito deles. Adiante, g, m, t e u têm esperam viver vida eterna (ይኅየዉ, nota 8), e Charles imprime አሐዱ ፡ አሐዱ, cada um, antes de እምኔሆሙ, palavras que q não tem (nota 10), como o grego: e que viverá cada um deles quinhentos anos. 10:11, አይድዕ, anuncia: o etíope traduz o grego de Gizé, δήλωσον, que Charles marca como erro por prende, e para o etíope propõe እስር (nota 15, p. 28; nota 2, p. 29); Sincelo tem vai, Mikhael, prende Semiazas e os outros com ele. Os manuscritos g, t e u têm vai antes do verbo (ሑር em g e t; nota 14, p. 28). 10:14, ወሶቤሃ ፡ ይውዒ ፡ ወይማስን, e então arderá [?] e se corromperá: ወሶቤሃ é da segunda mão de t e de β; os manuscritos antigos têm ወሶበ, e quando, que Charles julga corrupção do grego ὃς ἄν, aquele que (nota 31, p. 28). O manuscrito de Gizé também tem ὅταν, quando, e Charles o corrige para ὃς ἄν pelo de Sincelo (nota 4, p. 29). Sincelo diz e quem for condenado e destruído, desde agora com eles será preso; Gizé tem queimado, que Charles julga erro por condenado, e para o etíope ele propõe ይትኴነን, for condenado (nota 32, p. 28; nota 5, p. 29). Toca a dúvida de arderá [?] (geez-10-14). 10:15, ነፍሳተ ፡ ተውኔት, as almas da folia [?]: o grego de Gizé tem destrói todos os espíritos dos espúrios (τῶν κιβδήλων, nota 38, p. 28), a palavra que em 10:9 o etíope dá por ምኑናን, rejeitados (nota 9, p. 27). Charles emenda ነፍሳተ, almas, para መናፍስተ, espíritos, pelo grego, sem manuscrito (nota 37, p. 28). Toca a dúvida de folia [?] (geez-10-15). 10:16, ለበረከት ፡ ግብር ፤ ጽድቅ ፡ ወርትዕ: os manuscritos antigos, menos m, têm ግብረ, ligado às palavras seguintes (nota 1, p. 30): e será para bênção; a obra da justiça e da retidão para sempre com alegria plantarão. É como Charles entende o trecho, que no grego caiu por salto entre palavras iguais (nota 6, p. 29). 10:17, ይገንዩ, darão graças: é a leitura de β. Os manuscritos antigos têm o verbo fugir, escaparão (nota 7, p. 30), como o grego: e agora todos os justos escaparão. 10:17, ወሰንበተ ፡ ዚአሆሙ, e o sábado deles: o grego também tem os sábados deles, e Charles marca a palavra como corrompida: uma palavra semítica teria sido lida com as vogais erradas, em lugar de a velhice deles, que faria par com a juventude; para o etíope ele propõe ርሥአኒሆሙ (nota 9, p. 30; nota 1, p. 31). É conjectura, sem manuscrito. 10:19, ይገብር ፡ ፍሬ, dará fruto: é a leitura de β, menos l e n. Os manuscritos g, m e t têm ወይነ, vinho, e q ወወይነ (nota 24, p. 30); o grego tem e a videira que plantarem, farão jarros de vinho. No começo do versículo, Charles julga corrompidas, no etíope e no grego, as palavras árvores de regozijo, e não restaura o texto (nota 3, p. 31). 10:22, አይኃ, dilúvio: a palavra é acréscimo de manuscritos de β (nota 44, no pé da p. 31). Os antigos têm só que eu envie sobre ela, e o grego: e não mais enviarei sobre eles, por todas as gerações do século.
 
 ## Termos enviados ao glossário
 

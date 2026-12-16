@@ -21,7 +21,7 @@ E naqueles dias abrirei os tesouros da bênção que [estão] no céu, para faz�
 
 Paz e retidão serão companheiras em todos os dias do mundo e em todas as gerações do mundo.
 
-[Nota E11-N01](#e11-n01) [Nota E11-N02](#e11-n02)
+[Nota E11-N01](#e11-n01) [Nota E11-N02](#e11-n02) [Nota E11-C01](#e11-c01)
 
 ## Notas do capítulo
 
@@ -36,6 +36,12 @@ Paz e retidão serão companheiras em todos os dias do mundo e em todas as gera�
 ### E11-N02: Texto-base e troca F37
 
 Texto-base: Dillmann 1851, p. 7 impressa / PDF 13, conferido palavra por palavra na imagem. Uma troca F37 (retificacoes-transcricao.json): ወርትዐ para ወርትዕ (11:2). Apoio: tradução inglesa de Knibb em 02-apoio-ingles (Books Of Enoch - Complete.pdf, p. 5-8 do PDF), que segue outro manuscrito; aberta só depois do primeiro português (primeiro-rascunho.json). Nenhuma omissão minha apareceu. Consultas: _trabalho/cap11/analise.md.
+
+<a id="e11-c01"></a>
+
+### E11-C01: Charles 1906 e o grego de Gizé
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 30-31 / PDF 68-69, imagens ampliadas. 11:2, ትውልደ ፡ ዓለም, gerações do mundo: o grego tem e por todas as gerações dos homens, e Charles julga que o etíope desdobrou mal uma abreviatura de dos homens (nota 10, p. 31). O grego começa por e então e tem verdade e paz, nesta ordem (nota 9).
 
 ## Termos enviados ao glossário
 

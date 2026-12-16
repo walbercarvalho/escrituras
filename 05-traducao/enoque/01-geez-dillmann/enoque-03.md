@@ -13,7 +13,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 Observai, e vi que todas as árvores, como aparecem como [algo] seco, e todas as suas folhas [estão] caídas, exceto catorze árvores que não perdem [as folhas], que esperam desde o velho até que venha o novo, de dois e de três invernos.
 
-[Nota E03-N01](#e03-n01) [Nota E03-N02](#e03-n02)
+[Nota E03-N01](#e03-n01) [Nota E03-N02](#e03-n02) [Nota E03-C01](#e03-c01)
 
 ## Notas do capítulo
 
@@ -28,6 +28,12 @@ Observai, e vi que todas as árvores, como aparecem como [algo] seco, e todas as
 ### E03-N02: Texto-base, troca F37 e forma mantida
 
 Texto-base: Dillmann 1851, p. 2 impressa / PDF 8, linhas 10 a 13, conferido palavra por palavra na imagem. Três trocas F37 (retificacoes-transcricao.json): ዐፀው para ዕፀው, duas vezes, e ዘኢይትነገፍኡ para ዘኢይትነገፉ. O impresso tem uma só letra depois de ገ: ፈ com um traço longo que sobe pela direita e termina em gancho, diferente do ፍ de ክፍል (linha 10) e do ፋ de ንጉፋት (linha 11) na mesma página e do ፍ das formas de A no aparato; a forma recebida, com ፍኡ, não existe para a raiz ngf, que não tem ʾ. A primeira redação manteve a forma recebida; o leitor independente propôs a troca, e a imagem reaberta a confirmou. O sentido não muda. Apoio: tradução inglesa de Knibb em 02-apoio-ingles (Books Of Enoch - Complete.pdf, p. 4-5 do PDF), que segue outro manuscrito; aberta só depois do primeiro português (primeiro-rascunho.json). Consultas: _trabalho/cap03/analise.md.
+
+<a id="e03-c01"></a>
+
+### E03-C01: Charles 1906 e o grego de Gizé
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 6-7 / PDF 44-45, imagens ampliadas. 3:1, ጠየቁ ፡ ወርኢኩ, observai, e vi: é a leitura de quase todos os manuscritos. O manuscrito u tem ጠይቁ ፡ ወርእዩ, observai e vede (nota 23, p. 6), e o grego diz o mesmo: observai e vede todas as árvores (p. 7 / PDF 45). O grego falta daí até 5:1 (nota 4, p. 7). 3:1, ከመ ፡ ኵሉ ፡ ዕፀው: os manuscritos g, m e q têm ኵሎ ፡ ዕፀወ, no acusativo e sem ከመ (nota 24, p. 6): vede todas as árvores, como aparecem. As árvores passam a objeto do verbo, como no grego. 3:1, እለ ፡ ይጸንሑ, que esperam: Charles imprime አላ, mas, por emenda de Flemming, sem manuscrito (nota 29, p. 6): que não perdem [as folhas], mas esperam. Os manuscritos têm እለ.
 
 ## Termos enviados ao glossário
 

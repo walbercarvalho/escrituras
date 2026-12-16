@@ -14,7 +14,8 @@
    "pt": "Paz e retidão serão companheiras em todos os dias do mundo e em todas as gerações do mundo.",
    "notas": [
     "E11-N01",
-    "E11-N02"
+    "E11-N02",
+    "E11-C01"
    ]
   }
  },
@@ -28,6 +29,11 @@
    "id": "E11-N02",
    "titulo": "Texto-base e troca F37",
    "texto": "Texto-base: Dillmann 1851, p. 7 impressa / PDF 13, conferido palavra por palavra na imagem. Uma troca F37 (retificacoes-transcricao.json): ወርትዐ para ወርትዕ (11:2). Apoio: tradução inglesa de Knibb em 02-apoio-ingles (Books Of Enoch - Complete.pdf, p. 5-8 do PDF), que segue outro manuscrito; aberta só depois do primeiro português (primeiro-rascunho.json). Nenhuma omissão minha apareceu. Consultas: _trabalho/cap11/analise.md."
+  },
+  {
+   "id": "E11-C01",
+   "titulo": "Charles 1906 e o grego de Gizé",
+   "texto": "Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 30-31 / PDF 68-69, imagens ampliadas. 11:2, ትውልደ ፡ ዓለም, gerações do mundo: o grego tem e por todas as gerações dos homens, e Charles julga que o etíope desdobrou mal uma abreviatura de dos homens (nota 10, p. 31). O grego começa por e então e tem verdade e paz, nesta ordem (nota 9)."
   }
  ],
  "termos_glossario": [

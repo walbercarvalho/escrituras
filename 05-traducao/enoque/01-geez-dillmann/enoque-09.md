@@ -13,7 +13,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 E então olharam Mikael (ሚካኤል) e Gabrel (ገብርኤል) e Suryan (ሱርያን) e Uryan (ኡርያን) do céu, e viram muito sangue que se derramava sobre a terra, e toda injustiça que se fazia sobre a terra.
 
-[Nota E09-N01](#e09-n01)
+[Nota E09-N01](#e09-n01) [Nota E09-C01](#e09-c01)
 
 ## 2
 
@@ -21,7 +21,7 @@ E então olharam Mikael (ሚካኤል) e Gabrel (ገብርኤል) e Suryan (ሱ�
 
 E disseram entre si: A voz dos seus clamores, despojada [?], clamou a terra até a porta do céu.
 
-[Nota E09-N02](#e09-n02)
+[Nota E09-N02](#e09-n02) [Nota E09-C01](#e09-c01)
 
 ## 3
 
@@ -29,7 +29,7 @@ E disseram entre si: A voz dos seus clamores, despojada [?], clamou a terra até
 
 E agora, a vós, ó santos do céu, queixam-se as almas dos humanos, dizendo: Fazei entrar para nós o julgamento junto do Altíssimo.
 
-[Nota E09-N03](#e09-n03)
+[Nota E09-N03](#e09-n03) [Nota E09-C01](#e09-c01)
 
 ## 4
 
@@ -37,7 +37,7 @@ E agora, a vós, ó santos do céu, queixam-se as almas dos humanos, dizendo: Fa
 
 E disseram ao Senhor deles, ao Rei: Porque [é] o Senhor deles, dos senhores, e o Amlak deles, dos deuses, e o Rei deles, dos reis; e o trono da tua glória [está] em todas as gerações do mundo, e o teu nome [é] santo e glorificado em todas as gerações do mundo, e bendito e glorificado [és] tu.
 
-[Nota E09-N04](#e09-n04)
+[Nota E09-N04](#e09-n04) [Nota E09-C01](#e09-c01)
 
 ## 5
 
@@ -53,7 +53,7 @@ Fizeste tudo, e o poder de tudo [está] contigo, e tudo [está] descoberto diant
 
 Vê, pois, o que fez Azazel, como ensinou toda injustiça sobre a terra e manifestou as coisas escondidas do mundo, que se fazem nos céus.
 
-[Nota E09-N06](#e09-n06)
+[Nota E09-N06](#e09-n06) [Nota E09-C01](#e09-c01)
 
 ## 7
 
@@ -61,7 +61,7 @@ Vê, pois, o que fez Azazel, como ensinou toda injustiça sobre a terra e manife
 
 E mostrou encantamentos Semyaza, a quem tu deste poder [para] governar os que [estão] com ele, juntos.
 
-[Nota E09-N06](#e09-n06)
+[Nota E09-N06](#e09-n06) [Nota E09-C01](#e09-c01)
 
 ## 8
 
@@ -69,7 +69,7 @@ E mostrou encantamentos Semyaza, a quem tu deste poder [para] governar os que [e
 
 E foram às filhas dos humanos, juntos, e deitaram-se com elas, com aquelas mulheres, e tornaram-se impuros, e manifestaram-lhes estes pecados.
 
-[Nota E09-N07](#e09-n07)
+[Nota E09-N07](#e09-n07) [Nota E09-C01](#e09-c01)
 
 ## 9
 
@@ -77,7 +77,7 @@ E foram às filhas dos humanos, juntos, e deitaram-se com elas, com aquelas mulh
 
 E as mulheres, porém, geraram gigantes, e por isto encheu-se toda a terra de sangue e de injustiça.
 
-[Nota E09-N07](#e09-n07)
+[Nota E09-N07](#e09-n07) [Nota E09-C01](#e09-c01)
 
 ## 10
 
@@ -85,7 +85,7 @@ E as mulheres, porém, geraram gigantes, e por isto encheu-se toda a terra de sa
 
 E agora, eis, clamam as almas que morreram, e queixam-se até a porta do céu, e subiu o seu gemido, e não podem sair de diante da face da injustiça que se faz sobre a terra.
 
-[Nota E09-N08](#e09-n08)
+[Nota E09-N08](#e09-n08) [Nota E09-C01](#e09-c01)
 
 ## 11
 
@@ -93,7 +93,7 @@ E agora, eis, clamam as almas que morreram, e queixam-se até a porta do céu, e
 
 E tu sabes tudo antes que aconteça; e tu sabes isto e o que é deles, e não há o que nos digas, e o que convém que lhes façamos por causa disto.
 
-[Nota E09-N08](#e09-n08)
+[Nota E09-N08](#e09-n08) [Nota E09-C01](#e09-c01)
 
 ## Notas do capítulo
 
@@ -150,6 +150,12 @@ E tu sabes tudo antes que aconteça; e tu sabes isto e o que é deles, e não h�
 ### E09-N09: Texto-base e trocas F37
 
 Texto-base: Dillmann 1851, p. 4-5 impressas / PDF 10-11, conferido palavra por palavra na imagem. Três trocas F37 (retificacoes-transcricao.json): ዓመፃ para ዐመፃ (9:1 e 9:6) e ኵሎ para ኵሉ (9:4). Todas as variantes do aparato estão nas notas E09-N01 a E09-N08. Apoio: tradução inglesa de Knibb em 02-apoio-ingles (Books Of Enoch - Complete.pdf, p. 5-8 do PDF), que segue outro manuscrito; aberta só depois do primeiro português (primeiro-rascunho.json). Nenhuma omissão minha apareceu. Knibb não tem, em 9:4, e o teu nome [é] santo e glorificado em todas as gerações do mundo; o manuscrito dele é outro, e o texto de Dillmann fica. Consultas: _trabalho/cap09/analise.md. Paralelo aramaico: 4Q201 iv,5-11.
+
+<a id="e09-c01"></a>
+
+### E09-C01: Charles 1906 e o grego de Gizé e de Sincelo
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 18-25 / PDF 56-63, imagens ampliadas. 9:1, ወገብርኤል ፡ ወሱርያን ፡ ወኡርያን: é a lista de β. Charles imprime ሚካኤል ፡ ወኡርኤል ፡ ወሩፋኤል ፡ ወገብርኤል, juntando o que g, m e t têm cada um em parte (nota 1, p. 20), e os dois gregos têm os mesmos quatro nomes, nesta ordem: Μιχαήλ, Οὐριήλ, Ῥαφαήλ, Γαβριήλ. 9:2, ዕራቃ, despojada [?]: os dois gregos não têm a palavra; Charles compara 67:2, 84:5 e Isaías 24:1 (nota 10, p. 20). Gizé diz voz dos que clamam sobre a terra; até as portas do céu apelam as almas dos homens. Charles liga até a porta do céu à frase seguinte, como em 9:10, e põe entre colchetes, como acréscimo do etíope, e agora, a vós, santos do céu (nota 15, p. 20; nota 2, p. 21). Toca a dúvida de despojada [?] (geez-9-2). 9:4, ለንጉሥ ፡ እስመ, ao Rei: Porque: os manuscritos antigos têm ለነገሥት, dos reis: ao Senhor deles, dos reis (nota 20, p. 20). Charles julga o trecho corrompido e propõe ler ለዓለማት, dos séculos, como Sincelo, que tem ao Senhor dos séculos; e emenda እስመ, porque, para አንተ, tu, porque os dois gregos abrem a fala com Tu és (notas 20 e 21). Gizé: e disseram ao Senhor: Tu és Senhor dos senhores e o Deus dos deuses e Rei dos séculos; Charles marca dos séculos, em Gizé, como corrompido por dos reis (nota 4, p. 21). 9:6, ርኢኬ, vê, pois: é a leitura de t e de β. Os manuscritos antigos, menos t, têm ርኢከ, viste (nota 8, p. 22), e Sincelo tem vês: a frase passa a constatação, e não pedido. 9:6-7, ወአመረ ፡ ስብዐታተ ፡ ስምያዛ, e mostrou encantamentos Semyaza: ስብዐታተ, encantamentos, é só da segunda mão de t e de β. Os manuscritos antigos têm ሰብእ, homens (q, u), ou formas vizinhas (g, m, t), e não têm o ወ de ወአመረ (nota 15, p. 22). Charles liga አመረ ፡ ሰብእ ao fim de 9:6 e marca o trecho como corrompido: o etíope reproduz um grego já errado, como o de Gizé, que diz e revelou os mistérios do século, os [que estão] no céu, que praticam †conheceram† [os] homens; para Charles, o sentido seria que os homens procuravam conhecer (nota 4, p. 23). Semyaza abre então 9:7 sem verbo próprio: Charles supre ወዘ, e [quanto a] Semyaza, a quem deste o poder, e diz que os males anteriores são todos obra de Azazel (nota 16, p. 22). Gizé: e Semiazas, a quem deste o poder de governar os que estão com ele juntos. 9:8, ኅቡረ, juntos: é leitura de β; q tem በዲበ ፡ ምድር, sobre a terra, e g, m e t በዲበ ፡ ሰብእ, que Charles julga corrupção de terra seca (nota 21, p. 22); o grego de Gizé tem às filhas dos homens da terra. No fim, os manuscritos antigos têm ኵሎ ... ኃጢአተ, todo pecado, como o grego, e revelaram-lhes todos os pecados, onde β tem እሎንተ ፡ ኃጣውአ, estes pecados (notas 24 e 25). Charles nota que እልኩ, aquelas, só traduz o artigo grego (nota 22). 9:9, ወበዝ, e por isto: o manuscrito g tem በዘ, pelos quais (nota 28, p. 22), como o grego de Gizé: e as mulheres geraram titãs, pelos quais toda a terra se encheu de sangue e de injustiça (p. 23 e 25). 9:10, ወኢይክሉ, e não podem: os manuscritos antigos, menos m, têm ወኢይክል, no singular (nota 5, p. 24), e o sujeito é o gemido, como no grego: e subiu o gemido delas, e não pode sair de diante das iniquidades que acontecem sobre a terra. 9:11, ወዘዚአሆሙ, e o que é deles: Charles marca a palavra como corrompida: ela traduz καὶ τὰ εἰς αὐτούς, lido em lugar de καὶ ἐᾷς αὐτούς, e os deixas (nota 12, p. 24). Sincelo diz e os vês e os deixas; em Gizé, e tu vês estas coisas e os deixas, o verbo é correção de Charles para αιας do manuscrito (nota 1, p. 25). No fim, n tem ምንት sem o ወ, como os gregos: e nem a nós dizes o que é preciso fazer-lhes a respeito disto (nota 15, p. 24).
 
 ## Termos enviados ao glossário
 

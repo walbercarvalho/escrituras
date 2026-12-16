@@ -7,19 +7,22 @@
   "1": {
    "pt": "Observai como as árvores se cobrem com o verde das folhas e dão fruto; e entendei a respeito de tudo, e sabei como fez para vós estas [coisas], todas elas, aquele que vive para sempre.",
    "notas": [
-    "E05-N01"
+    "E05-N01",
+    "E05-C01"
    ]
   },
   "2": {
    "pt": "E as suas obras [estão] diante dele, as que acontecem de ano em ano, e todas as suas obras lhe servem, e não se mudam; mas como ordenou Amlak, assim se faz tudo.",
    "notas": [
-    "E05-N02"
+    "E05-N02",
+    "E05-C01"
    ]
   },
   "3": {
    "pt": "E vede como os mares e os rios juntos cumprem a sua obra.",
    "notas": [
-    "E05-N03"
+    "E05-N03",
+    "E05-C01"
    ]
   },
   "4": {
@@ -31,13 +34,15 @@
   "5": {
    "pt": "E por isto vós amaldiçoareis os vossos dias, e os anos da vossa vida pereceram, e se multiplicará a maldição eterna, e não haverá para vós clemência.",
    "notas": [
-    "E05-N05"
+    "E05-N05",
+    "E05-C01"
    ]
   },
   "6": {
    "pt": "Naqueles dias dareis a vossa paz [?] em maldição eterna a todos os justos, e a vós amaldiçoarão os pecadores continuamente, e a vós, juntamente com os pecadores.",
    "notas": [
-    "E05-N06"
+    "E05-N06",
+    "E05-C01"
    ]
   },
   "7": {
@@ -49,13 +54,15 @@
   "8": {
    "pt": "E também quando for dada a eles, aos escolhidos, sabedoria, e todos estes viverão, e não repetirão transgressão, nem por impiedade nem por soberba; mas se humilharão os que têm sabedoria, [e] não voltarão a pecar.",
    "notas": [
-    "E05-N08"
+    "E05-N08",
+    "E05-C01"
    ]
   },
   "9": {
    "pt": "E não serão punidos todos os dias da sua vida, e não morrerão por castigo nem por ira, mas cumprirão o número dos dias da sua vida, e crescerá a sua vida em paz, e os anos da sua alegria se multiplicarão em gozo e em paz eterna, em todos os dias da sua vida.",
    "notas": [
-    "E05-N09"
+    "E05-N09",
+    "E05-C01"
    ]
   }
  },
@@ -109,6 +116,11 @@
    "id": "E05-N10",
    "titulo": "Texto-base, trocas F37 e formas mantidas",
    "texto": "Texto-base: Dillmann 1851, p. 2-3 impressas / PDF 8, linhas 19 a 33, e PDF 9, linhas 1 a 11, conferido palavra por palavra na imagem. Cinco trocas F37 (retificacoes-transcricao.json): ይትክደኑ para ይትከደኑ (5:1; o impresso tem ከ, diferente do ክ de ኢትክሉ três linhas acima; apontada pelo leitor independente); እላ para አላ e ላዐለ para ላዕለ (5:4); መዋእለ para መዋዕለ, duas vezes (5:9). Formas do impresso mantidas: ሰላመ (5:6, ver E05-N06) e አብህርት (5:3, com ህ). Apoio: tradução inglesa de Knibb em 02-apoio-ingles (Books Of Enoch - Complete.pdf, p. 4-5 do PDF), que segue outro manuscrito; aberta só depois do primeiro português (primeiro-rascunho.json). Consultas: _trabalho/cap05/analise.md. Paralelo aramaico: 4Q201 ii,9-16 (5:1-6)."
+  },
+  {
+   "id": "E05-C01",
+   "titulo": "Charles 1906 e o grego de Gizé",
+   "texto": "Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 8-11 / PDF 46-49, imagens ampliadas. 5:1, ገብረ ፡ ለክሙ ፡ እሎንተ ፡ ኵሎሙ, fez para vós estas [coisas], todas elas: é a forma de β. Os manuscritos antigos têm ገበርክሙ ፡ ለእሉንቱ ፡ ኵሎሙ, que Charles marca como corrompida; para ele, a forma de β é um conserto dela, e o texto devia ser ገብሮሙ ፡ ለእሎንቱ ፡ ከማሁ, fê-las assim (nota 11, p. 8; nota 3, p. 9). O grego diz entendei que [o] Deus vivo as fez assim, e vive por todos os séculos, sem para vós; antes, tem a respeito de todas as obras dele onde o etíope tem a respeito de tudo, e para honra e glória depois do fruto (p. 9 / PDF 47). 5:2, ወምግባሩ ፡ ቅድሜሁ: o grego não tem diante dele (ቅድሜሁ) e diz e as obras dele, todas quantas fez, para os séculos, de ano em ano acontecendo todas assim; no fim tem mas como que segundo ordem tudo acontece, e Charles nota que o etíope acrescenta de Deus (nota 5, p. 9). 5:3, ኅቡረ, juntos: Charles diz que a palavra traduz aqui o grego ὁμοίως, do mesmo modo, como em Jó 1:16 (nota 21, p. 8). O grego diz vede como o mar e os rios do mesmo modo cumprem, e não mudam as suas obras das palavras dele; o etíope não tem e não mudam nem das palavras dele. 5:5, ወይበዝኅ ፡ መርገም ፡ ዘለዓለም, e se multiplicará a maldição eterna: é a leitura de β. Os manuscritos antigos, menos q, têm በርግመት, em maldição (nota 39, p. 8), e o grego diz e os anos da vossa perdição se multiplicarão em maldição de séculos. Charles supre no etíope, pelo grego, as palavras os anos da vossa perdição, que nenhum manuscrito tem (nota 37). 5:6, ሰላመ ፡ ዚአክሙ, a vossa paz [?]: é a leitura de β e de uma segunda mão de t. Os manuscritos antigos, menos m, têm ስመ ፡ ዚአክሙ, o vosso nome (nota 2, p. 10): dareis o vosso nome em maldição eterna a todos os justos. O grego tem então serão os vossos nomes para maldição eterna a todos os justos; Charles julga que o dareis do etíope está certo e o grego corrompido, porque a frase vem de Isaías 65:15 (nota 1, p. 10). Toca a dúvida de a vossa paz [?] (geez-5-6). 5:6, ወኪያክሙ ፡ ይረግሙ ፡ ኃጥኣን ፡ ዘልፈ ፡ ወለክሙ ፡ ኅቡረ ፡ ምስለ ፡ ኃጥኣን: o grego diz e por vós amaldiçoarão todos os que amaldiçoam, e todos os pecadores e ímpios por vós jurarão. Charles marca o etíope como corrompido neste ponto: ዘልፈ seria corrupção, ወለክሙ estaria por ወብክሙ, e por vós, e juntamente com seria o grego ὁμοῦ μετά, lido em lugar de ὀμοῦνται, jurarão (notas 5 a 9, p. 10). O grego tem ainda e para todos vós, os pecadores, não haverá salvação, que o etíope não tem e que Charles julga poder ser do original (nota 6, p. 11). 5:8, ወአመሂ, e também quando: Charles imprime ወአሜሃ, e então, por emenda, sem manuscrito (nota 15, p. 10), como o grego τότε: então será dada aos escolhidos sabedoria. 5:8-9, ኢይደግሙ ፡ አብሶ: Charles põe ኢይደግሙ ፡ አብሶ, não voltarão a pecar, no começo de 5:9, com ወ nos manuscritos antigos menos q (nota 22, p. 10), e o grego também abre 5:9 assim: e não transgredirão. Em 5:9, onde o etíope tem ወኢይትኴነኑ, e não serão punidos, o grego tem nem pecarão todos os dias da sua vida; Charles explica a diferença por uma leitura diferente do hebraico (nota 24, p. 10). No fim de 5:8, onde o etíope tem mas se humilharão os que têm sabedoria, o grego tem e haverá no homem iluminado luz, e no homem entendido entendimento, que Charles julga um acréscimo alexandrino (nota 11, p. 11)."
   }
  ],
  "termos_glossario": [
