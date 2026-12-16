@@ -1433,3 +1433,11 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Registros: DECISOES (F108), GLOSSARIO (nota de aprovação), balanço, CATALOGO (seção 11), PROGRESSO, plano (etapa 14 feita).
 - As 71 marcas [?] e as entradas abertas de REVISAO-PENDENTE continuam abertas para a revisão futura (F28).
 
+## 15/12/2026: envio ao GitHub, site e documentação no vault
+
+- Envio: com a ordem de Walber ("Pode enviar"), os 24 commits locais (capítulos 83 a 108, notas de Charles 1906, balanço e F108) foram para o GitHub, walbercarvalho/escrituras, branch master (5d5d57a..8cd65ac). Antes do envio: o remoto não tinha mudado desde 12/12 e só havia arquivos de texto; os arquivos de outras sessões (01-fontes/copta-nag-hammadi, cq9.txt, achar-leslau.txt) ficaram fora.
+- Site: escrituras-alpha.vercel.app atualizou sozinho; a leitura corrida de 1 Enoque vai ao capítulo 108 e traz 90:11 sem [?]. A versão de estudo não sobe ao site (F100, F102).
+- Vault: nota nova Claude Code/23 - Projeto Escrituras.md no vault Walber Watanabe - Pessoal, com linhas nos índices 00 - Leia primeiro e 07 - Projetos. O CLI do Obsidian estava desligado; gravação direta autorizada por Walber e conferida (F110).
+- Inventário de dicionários e referências: usados por material, com arquivo, língua e conversão de página impressa para PDF, e os que estão na pasta sem uso (grego: Abbott-Smith, Strong; copta: Azevedo, Takla, índices Brill; hebraico: DCH IV, La Sor, Biblical Lexicology, Groom). Gravado no vault e na seção 12 do CATALOGO.md. As conversões vieram dos balanços e das notas; conferir no cabeçalho da imagem antes de citar (L069).
+- Decisões registradas: F109 (agentes em série) e F110 (documentação no vault).
+

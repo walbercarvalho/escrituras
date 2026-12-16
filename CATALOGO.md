@@ -464,3 +464,54 @@ Dicionário acrescentado em 10/12/2026 (F93): 03-dicionarios/Dillmann 1865 - Lex
 Versículos (etapa 3, 10/12/2026): 05-traducao/enoque/01-geez-dillmann/_trabalho/fonte/henoch-NNN.txt, texto de HaCohen com as 87 trocas conferidas na etapa 4 e a numeração da margem de Dillmann, 1060 versículos, um por linha; contagens por capítulo e diferenças com Charles em _trabalho/tabela-versiculos.md.
 
 Atualização de 1 Enoque em ge'ez em 15/12/2026 (etapas 5 a 13 do plano): os 108 capítulos em rascunho conferido, enoque-01.md a enoque-108.md, 1060 versículos, 323 notas, 72 marcas [?]; versão de estudo e leitor gerados; [balanço](05-traducao/enoque/01-geez-dillmann/balanco.md). Etapa 13b em 15/12/2026: variantes de Charles 1906 nas notas, uma por capítulo (430 notas, 71 marcas [?]). Livro aprovado por Walber em 15/12/2026 (F108); as dúvidas [?] seguem para a revisão futura (F28).
+
+## 12. Dicionários e referências: uso, conversão de página e o que falta usar, 15/12/2026
+
+Levantamento de 15/12/2026, a pedido de Walber, a partir dos balanços de cada material, das notas e de uma varredura dos PDFs de 01-fontes, 03-dicionarios e 04-referencia. Caminhos relativos à pasta do projeto. "PDF = p + N" converte a página impressa na página do arquivo. Regras que valem para todos: abrir o verbete na imagem e citar página impressa e PDF; dicionário é referência sujeita a erro (F28); tradução inglesa só depois do primeiro português, para achar omissões, nunca como origem (F15).
+
+### 12.1 Dicionários e gramáticas
+
+| Obra | Arquivo | Língua | Usado em | Página |
+|---|---|---|---|---|
+| Leslau, Comparative Dictionary of Ge'ez, 1987 | `01-fontes/jubileus-diversos/Leslau - Comparative Dictionary of Geʿez (1987).pdf` | ge'ez | Jubileus (1258 consultas), 1 Enoque (~500 citações) | PDF = p + 52; achar pela camada de texto, citar pela imagem (L108) |
+| Dillmann, Lexicon linguae aethiopicae, 1865 (F93) | `03-dicionarios/Dillmann 1865 - Lexicon linguae aethiopicae.pdf` | ge'ez (latim) | 1 Enoque (~100 citações), quando o Leslau não basta | coluna = 2 x PDF - 49 |
+| Klein, Comprehensive Etymological Dictionary of the Hebrew Language, 1987 | `03-dicionarios/Ernest Klein - etymological dictionary of the hebrew language.pdf` | hebraico | Regra da Comunidade; palavras hebraicas citadas em 1 Enoque | PDF = p + 16 |
+| Clines, Dictionary of Classical Hebrew (DCH) II | `03-dicionarios/The dictionary of classical Hebrew (Clines...).pdf` | hebraico | Regra da Comunidade | PDF = p + 4 |
+| Clines, DCH VI (Sameh-Pe) | `03-dicionarios/The Dictionary of Classical Hebrew Sameh-Pe (...).pdf` | hebraico | Regra da Comunidade | PDF = p + 1 |
+| Gesenius' Hebrew Grammar (GKC) | `03-dicionarios/Gesenius Hebrew Grammar (...).pdf` | hebraico | Regra da Comunidade (§117) | PDF = p + 24 |
+| Jastrow, Dictionary of the Targumim, 1903, vol. I e II | `03-dicionarios/Marcus Jastrow, ... Vol 1.pdf` e `Vol 2.pdf` | aramaico | Gênesis Apócrifo, 1 Enoque aramaico (118 verbetes) | vol. I: PDF = p + 16; vol. II: PDF = p - 683. Corpus posterior a Qumran: não prova sozinho o sentido |
+
+### 12.2 Textos-base e edições
+
+| Obra | Arquivo | Usada em | Página |
+|---|---|---|---|
+| García Martínez e Tigchelaar, Dead Sea Scrolls Study Edition, 2ª ed., 1999 | `01-fontes/mar-morto/The_Dead_Sea_Scrolls_Study_Edition.pdf` | 1QS, 1Q20, 4Q201 (texto), 4Q216; inglês só para omissões | 1Q20: PDF = p + 25 |
+| Milik, The Books of Enoch: Aramaic Fragments of Qumrân Cave 4, 1976 | `01-fontes/mar-morto/MILIK_Enoch-in-Aramaic-Qumran-Cave-4.pdf` | 4Q201, 4Q202, 4Q204 | PDF = p + 15 |
+| VanderKam, Book of Jubilees: A Critical Text (CSCO 510), 1989 | `01-fontes/jubileus-diversos/James C VanderKam The Book of Jubilees A Critical Text.pdf` | Jubileus (texto e aparato); transcrição HaCohen em `hacohen-vanderkam-1989` | PDF = p + 17 |
+| VanderKam, tradução e notas (CSCO 511) | `01-fontes/jubileus-diversos/1e0e5eb98935c3b2ad5ca1b27e381c27.pdf` | Jubileus, apoio | |
+| Dillmann, Liber Jubilaeorum, 1859 | `01-fontes/jubileus-diversos/liberjubilaeorum00dilluoft.pdf` | Jubileus capítulo 1 | PDF = p + 14 |
+| Dillmann, Liber Henoch aethiopice, 1851 | `01-fontes/geez-enoque/Dillmann 1851 - Liber Henoch aethiopice.pdf`; digitação Jerabek/HaCohen em `hacohen-dillmann-1851`, LET em `let-jerabek` | 1 Enoque (texto, margem, Annotationes) | corpo: PDF = p + 20 a 22 (conferir o cabeçalho) |
+| Charles, The Ethiopic Version of the Book of Enoch, 1906 | `01-fontes/geez-enoque/Charles 1906 - The Ethiopic Version of the Book of Enoch.pdf` | 1 Enoque: aparato, grego de Gizé, Sincelo e vaticano, latim | PDF = p + 38; sem camada de texto útil |
+
+### 12.3 Apoio inglês já usado (`02-apoio-ingles`)
+
+- Knibb, em `Books Of Enoch - Complete.pdf`: 1 Enoque em ge'ez, aberto só depois do primeiro rascunho de cada lote.
+
+### 12.4 Na pasta e ainda não usados
+
+| Obra | Arquivo | Para quê |
+|---|---|---|
+| Abbott-Smith, Manual Greek Lexicon | `03-dicionarios/Koine Greek Dictionary - Abbott-Smith Lexicon.pdf` | grego (Vaticanus, Sinaiticus) |
+| Strong, Greek Dictionary of the New Testament | `03-dicionarios/1997-1997,_Strong_James,_Greek_Dictionary...pdf` | grego, apoio |
+| Azevedo, A Simplified Coptic Dictionary (saídico) | `03-dicionarios/Coptict Dictionary - Azevedo J. ...pdf` | copta saídico e licopolitano (Nag Hammadi) |
+| Takla, Coptic Dictionary (boáirico) | `03-dicionarios/coptict dictionary - English Simplified.pdf` | copta, só apoio (dialeto diferente do de Nag Hammadi) |
+| DCH IV (Yodh-Lamedh) | `03-dicionarios/The Dictionary of Classical Hebrew Yodh-Lamedh (...).pdf` | hebraico |
+| La Sor, Hebrew Handbook; Biblical Lexicology (BZAW 443); Gesenius em djvu | `03-dicionarios/` | hebraico, método |
+| Glossário aramaico-grego-etíope de Milik (p. 367-407) | arquivo de Milik | 1 Enoque aramaico e ge'ez |
+| Groom, Sources for the investigation of meaning in the Hebrew Bible (tese, Open University, 2000) | `03-dicionarios/hebrew reference.pdf` | hebraico, método de sentido (não é dicionário) |
+| Índices das edições Brill de Nag Hammadi (o volume I do Codex I traz "Indices" no título; nos demais volumes, conferir) | `01-fontes/copta-nag-hammadi/` | copta: concordância do próprio corpus, junto com o Azevedo |
+| Cópia do Jastrow vol. I | `01-fontes/jubileus-diversos/14906.pdf` | igual ao de `03-dicionarios`; usar o de lá |
+| Traduções de apoio: KJV, Talmud, Jasher, Schodde (Jubileus), Nag Hammadi Library, Jay Winter, Schodde (Enoque) | `02-apoio-ingles/` | conferência de omissões |
+| Klein do inglês; Asimov | `04-referencia/` | não servem para o hebraico |
+
+As fórmulas marcadas foram tiradas dos balanços e das notas de cada livro; antes de citar, conferir no cabeçalho da imagem (L069).
