@@ -53,7 +53,7 @@ Os carros em que sobe, o vento [os] sopra; e põe-se o sol do céu e volta pelo 
 
 Assim sai no mês primeiro pela porta grande, e sai por aquela, a quarta, daquelas portas, as seis que [estão] do lado do nascer do sol.
 
-[Nota E72-N02](#e72-n02)
+[Nota E72-N02](#e72-n02) [Nota E72-C01](#e72-c01)
 
 ## 7
 
@@ -85,7 +85,7 @@ E naqueles dias alonga-se o dia mais que o dia [anterior], e encurta-se a noite 
 
 E naquele dia alonga-se em dobro o dia mais que a noite, e vem a ser o dia exatamente dez partes, e vem a ser a noite oito partes.
 
-[Nota E72-N03](#e72-n03)
+[Nota E72-N03](#e72-n03) [Nota E72-C01](#e72-c01)
 
 ## 11
 
@@ -101,7 +101,7 @@ E sai o sol daquela quarta porta e põe-se na quarta, e volta à quinta porta do
 
 Então alonga-se o dia duas porções, e vem a ser o dia onze partes, e encurta-se a noite e vem a ser sete partes.
 
-[Nota E72-N03](#e72-n03)
+[Nota E72-N03](#e72-n03) [Nota E72-C01](#e72-c01)
 
 ## 13
 
@@ -149,7 +149,7 @@ E sai o sol do ocidente, daquela sexta porta, e vai ao oriente, e nasce na quint
 
 Naquele dia diminui o dia duas partes, e vem a ser o dia dez partes, e a noite oito partes.
 
-[Nota E72-N03](#e72-n03)
+[Nota E72-N03](#e72-n03) [Nota E72-C01](#e72-c01)
 
 ## 19
 
@@ -165,7 +165,7 @@ E sai o sol daquela quinta porta e põe-se na quinta porta do ocidente, e nasce 
 
 Naquele dia iguala-se o dia com a noite, e vem a ser igual, e vem a ser a noite nove partes, e o dia nove partes.
 
-[Nota E72-N03](#e72-n03)
+[Nota E72-N03](#e72-n03) [Nota E72-C01](#e72-c01)
 
 ## 21
 
@@ -181,7 +181,7 @@ E sai o sol daquela porta e põe-se no ocidente, e volta pelo oriente e sai pela
 
 E naquele dia alonga-se a noite mais que o dia até trinta manhãs, e encurta-se o dia mais que o dia [anterior] até trinta dias, e vem a ser a noite dez partes exatamente, e o dia oito partes.
 
-[Nota E72-N04](#e72-n04)
+[Nota E72-N04](#e72-n04) [Nota E72-C01](#e72-c01)
 
 ## 23
 
@@ -229,7 +229,7 @@ E completou o sol os seus começos, e de novo dá a volta sobre estes seus come�
 
 E naquele dia encurta-se a noite do seu comprimento uma porção, isto é, uma parte, e vem a ser onze partes, e o dia sete partes.
 
-[Nota E72-N04](#e72-n04)
+[Nota E72-N04](#e72-n04) [Nota E72-C01](#e72-c01)
 
 ## 29
 
@@ -285,7 +285,7 @@ Por causa dele alonga-se o percurso dele dia mais que dia, e noite mais que noit
 
 E este é o mandamento dele e o percurso dele, do sol, e a volta dele, quando volta; para aquela, sessenta [vezes] volta e sai [?], aquele que é o luzeiro grande eterno, que se chama sol, para todo o sempre.
 
-[Nota E72-N05](#e72-n05)
+[Nota E72-N05](#e72-n05) [Nota E72-C01](#e72-c01)
 
 ## 36
 
@@ -301,7 +301,7 @@ E este é o que sai, o luzeiro grande, que se chama segundo a aparência dele, c
 
 E assim sai e entra, e não diminui e não descansa, mas corre de dia e de noite no carro; e a luz dele ilumina sete vezes mais que a da lua, e as medidas deles, dos dois, [são] iguais.
 
-[Nota E72-N05](#e72-n05)
+[Nota E72-N05](#e72-n05) [Nota E72-C01](#e72-c01)
 
 ## Notas do capítulo
 
@@ -334,6 +334,12 @@ E assim sai e entra, e não diminui e não descansa, mas corre de dia e de noite
 ### E72-N05: 72:33-37, a lei do sol
 
 72:33, ወኑኃ ፡ ለዕለት ... ወኅጸራ ፡ ለዕለት: e o comprimento dela, do dia ... e a brevidade dela, do dia; ኑኅ e ኅጸር levam o sufixo feminino, que antecipa ለዕለት (F94), como እምኑኃ em 72:28 (nuḫ, p.409/PDF461; ḫəṣar, p.267/PDF319). በምሕዋረ ፡ ፀሐይ ፡ ውእቱ ፡ ይትሌለይ: pelo percurso do sol é que se distinguem; ውእቱ realça, e ይትሌለይ está no singular (talelaya, p.314/PDF366, glosa só pelo OCR); ምሕዋር, percurso, como em 41:5 (məḥwār, p.249/PDF301). 72:34, ይቀርብ: se aproxima (qarba, p.440/PDF492); o verbo está no masculino, e ሌሊት leva verbo feminino neste capítulo: o sujeito pode ser o percurso, e o português fica sem artigo, noite mais que noite; Knibb lê o fim do versículo de outro modo, and nightly shorter. 72:35, ወምሕዋሩ ፡ ለፀሐይ: e o percurso dele, do sol (F94); ወምሕዋሩ foi conferido no impresso. ወምግባኡ: e a volta dele; ምግባእ é volta, retorno, de ገብአ (məgbāʾ, p.177/PDF229). ሶበ ፡ ይገብእ ፡ ለእንተ ፡ ፷ይገብእ ፡ ወይወፅእ: quando volta; para aquela, sessenta [vezes] volta e sai [?]. O numeral ፷, sessenta, foi conferido no impresso (PDF 67, p. 49, linha 5 do corpo); ለእንተ, para aquela, não tem nome feminino perto: pode ser a porta, ou uma conjunção que não achei, e o sentido da frase não fecha. Knibb, as often as it returns; sixty times it returns and rises. A dúvida fica para a revisão (REVISAO-PENDENTE, geez-72-35b). ዘይሰመይ ፡ ፀሐየ: que se chama sol, com ፀሐየ no acusativo (tasamya, p.504/PDF556). 72:36, ዘይሰመይ: que se chama, como em 72:35. በአርአያ ፡ ዚአሁ: segundo a aparência dele (ʾarʾayā, p.459/PDF511); Knibb, named after its appearance. 72:37, ወኢየሐፅፅ ፡ ወኢየዐርፍ: e não diminui e não descansa; o Leslau só tem o causativo አዕረፈ, e a forma do texto começa com የ (ʾaʿrafa, p.69/PDF121). ይረውጽ: corre (roṣa, p.475/PDF527). ፯እደ ፡ ያበርህ ፡ እምዘወርኅ: ilumina sete vezes mais que a da lua; ወብርሃነ ፡ ዚአሁ está no acusativo, que pode ser objeto de ያበርህ (faz brilhar a luz dele) ou acusativo de relação, e o português o deixa como sujeito; aqui እድ é o multiplicador, o -fold do Leslau (p.7/PDF59), e não a fração de 72:12, e fica vezes; o literal é sete porções. ወአምጣኒሆሙ ፡ ለ፪ኤሆሙ ፡ ዘውግ: e as medidas deles, dos dois, [são] iguais; አምጣን, medida, extensão (ʾamṭān, p.373/PDF425); ዘውግ, par, igual (zawg, p.645/PDF697). Variantes (Annotationes de Dillmann, p. 21 impressa / PDF 137, linhas 6 a 32, e p. 22 / PDF 138, linhas 1 a 14, contadas com os títulos de seção): 72:34, B ምሕዋረ por ምሕዋሪሁ; 72:35, B ዝውእቱ por ዘውእቱ (o lema do aparato é ዘውእቱ); B omite ዐቢይ; E ፀሐይ; B omite as três últimas palavras do versículo; 72:36, B omite as seis primeiras palavras do versículo; D acrescenta ትእዛዙ depois de ውእቱ; E ወጽአ por ዘይወጽእ; B እግዚእነ; 72:37, A ይበውእ ፡ ወይወጽእ, na ordem inversa; AE ኢየሐጽጽ sem ወ; E እምወርኅ; D omite ዘውግ.
+
+<a id="e72-c01"></a>
+
+### E72-C01: Charles 1906
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 132-137 / PDF 170-175, imagens ampliadas. 72:6, ወይወፅእ (o segundo): Charles põe ይወፅእ entre colchetes, como intrusão por ditografia; o ወ é de β, que quis acertar a gramática (nota 41, p. 132). እምእልኩ ፡ ኀዋኅው ፡ ፮እለ ፡ መንገለ ፡ ምሥራቀ ፡ ፀሐይ: Charles põe a frase entre colchetes, como glosa explicativa; o እም é de t² e de β, que a ajustaram ao contexto (nota 43). No texto de Charles: assim sai no mês primeiro pela porta grande, aquela que é a quarta. 72:10, ትነውኅ ፡ ካዕበተ ፡ ዕለት ፡ እምሌሊት, alonga-se em dobro o dia mais que a noite: Charles põe ካዕበተ entre colchetes, como interpolação: a palavra quer dizer o dobro, como em 72:14 e 72:26, e não pode ter esse uso aqui; a entrada dela fez cair ተስዓተ ፡ እደ em m, t e β (nota 13, p. 133). Charles imprime, com g, ዕለት ፡ እምሌሊት ፡ ታስዕተ ፡ እደ, o dia mais que a noite a nona porção; q e u têm o numeral ፱, e os outros manuscritos omitem. Para ele é a nona parte do dia inteiro: o dia cresce e a noite diminui 1/18 por mês, e a diferença é 2/18, isto é, 1/9 (nota 15). 72:12, ፪እደ, duas porções: os manuscritos antigos escrevem ክልኤ, e β ፪; Charles marca a palavra com cruz e diz que se esperaria አሐደ ou ፩, uma, porque o dia passa de dez a onze partes (nota 32, p. 133). O mesmo em 72:18. 72:18, ፪ክፍለ, duas partes: Charles marca ክልኤተ com cruz; o dia cresce ou diminui só uma parte, e se deveria ler አሐደ ou ፩ (nota 40, p. 134). 72:20, ወይከውን ፡ ዕሩየ, e vem a ser igual: Charles põe entre colchetes, como tradução repetida de ይትዔረይ, iguala-se (nota 4, p. 135). 72:22, እምዕለት ፡ እስከ ፡ ፴ጽባሕ (o primeiro): até trinta manhãs é de β. Os manuscritos antigos menos m têm no lugar ወሌሊት ፡ እምሌሊት ፡ ትነውኅ, e noite mais que noite se alonga, que Charles imprime (nota 16, p. 135). No fim, onde Dillmann tem እስከ ፡ ፴ዕለት, os manuscritos antigos menos q e mais e, f, l, n têm ጽባሕ, manhãs; q omite (nota 17). 72:28, ፩እደ ፡ ዝውእቱ ፡ ክፍል ፡ ፩, uma porção, isto é, uma parte: g e q têm ተስዓተ, a nona, e u o numeral ፱; Charles imprime ታስዕተ com cruz; uma é de t e de β menos a (a tem ፯; m omite com እደ). Para Charles, a nona, se for original, tem de ser da meia lua, porque a noite e o dia não diminuem nem crescem mais de 1/18, como em 72:16; talvez se deva emendar እምኑኃ, do comprimento, em እመዓልት, do dia (nota 18, p. 136). ዝውእቱ ፡ ክፍለ ፡ አሐደ, isto é, uma parte, é para ele glosa (nota 19). O verbo é ኀፀፀት, diminuiu, em g e q; m e β têm ተሐጽር, e t e u ተሐፀፀ (nota 16). 72:35, ሶበ ፡ ይገብእ ፡ ለእንተ ፡ ፷ይገብእ: o primeiro ይገብእ e o ለእንተ só estão em β (h በእንተ); m tem o primeiro ይገብእ e, depois do segundo, ለእንተዝ (notas 12 e 14, p. 137). Charles imprime, com g, ሶበ ፡ ፷ይገብእ ፡ ወይወፅእ, quando sessenta [vezes] volta e sai; m, q, t e u não têm nem o numeral (nota 13). ዘለዓለም, eterno, é acréscimo de β (nota 16). Toca a dúvida geez-72-35b, que continua aberta. 72:37, በሰረገላ, no carro: é acréscimo de t² e de β; Charles imprime corre de dia e de noite, sem a palavra (nota 29, p. 137). No começo, g tem በከመ ፡ ይወፅእ ፡ ወከመዝ ፡ ይበውእ, como sai, assim entra, que Charles imprime (nota 26).
 
 ## Termos enviados ao glossário
 

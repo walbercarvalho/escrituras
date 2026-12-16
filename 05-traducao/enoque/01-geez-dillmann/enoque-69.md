@@ -21,7 +21,7 @@ E depois deste julgamento os aterrorizarão e os irritarão, porque isto mostrar
 
 E eis os nomes deles, daqueles anjos; e estes são os nomes deles: o primeiro deles, Semyaza; e o segundo dele, Arstiqifa (አርስጢቂፋ); e o terceiro, Armen (አርሜን); e o quarto, Kakabael (ከከባኤል); e o quinto, Turel; e o sexto, Rumyal (ሩምያል); e o sétimo, Danel; e o oitavo, Nuqael (ኑቃኤል); e o nono, Baraqel (በራቅኤል); e o décimo, Azazel; o décimo primeiro, Armers; o décimo segundo, Bataryal (በጠርያል); o décimo terceiro, Basasael (በሰሳኤል); o décimo quarto, Ananel (አናንኤል); o décimo quinto, Turyal (ጡርያል); o décimo sexto, Simapisiel (ሲማፒሲኤል); o décimo sétimo, Yetarel (ይተርኤል); o décimo oitavo, Tumael (ቱማኤል); o décimo nono, Tarel (ጠርኤል); o vigésimo, Rumael (ሩማኤል); o vigésimo primeiro, Izezeel (ኢዜዜኤል).
 
-[Nota E69-N01](#e69-n01)
+[Nota E69-N01](#e69-n01) [Nota E69-C01](#e69-c01)
 
 ## 3
 
@@ -29,7 +29,7 @@ E eis os nomes deles, daqueles anjos; e estes são os nomes deles: o primeiro de
 
 E estes são os chefes dos anjos deles, e os nomes deles, do governante de cem deles, e [do] governante de cinquenta deles, e [do] governante de dez deles.
 
-[Nota E69-N01](#e69-n01)
+[Nota E69-N01](#e69-n01) [Nota E69-C01](#e69-c01)
 
 ## 4
 
@@ -53,7 +53,7 @@ E o segundo, o nome dele [é] Asbel (አስብኤል); este lhes indicou conselh
 
 E o terceiro, o nome dele [é] Gadrel (ጋድርኤል); este é o que mostrou todos os golpes de morte aos filhos dos humanos, e ele a fez errar, a Hewan (ሔዋን), e ele mostrou os instrumentos de morte aos filhos dos humanos, e a couraça, e o escudo, e a espada para a matança, e todos os instrumentos de morte aos filhos dos humanos.
 
-[Nota E69-N02](#e69-n02)
+[Nota E69-N02](#e69-n02) [Nota E69-C01](#e69-c01)
 
 ## 7
 
@@ -93,7 +93,7 @@ Porque não nasceram os humanos para isto, assim, com pena e com tinta firmarem 
 
 Porque não foram criados os humanos senão como os anjos, para que permanecessem justos e puros; e a morte, que tudo corrompe, não os teria tocado; mas por este conhecimento deles perecem, e por este poder me devora [?].
 
-[Nota E69-N02](#e69-n02)
+[Nota E69-N02](#e69-n02) [Nota E69-C01](#e69-c01)
 
 ## 12
 
@@ -101,7 +101,7 @@ Porque não foram criados os humanos senão como os anjos, para que permanecesse
 
 E o quinto, o nome dele [é] Kasdya (ከስድያዕ); este mostrou aos filhos dos humanos todos os golpes maus das almas e dos demônios, e os golpes do aborto no ventre, para que caia, e os golpes da alma, a mordida da serpente, e o golpe que acontece ao meio-dia, o filho dela, da serpente, cujo nome [é] Tabat (ተባዕት).
 
-[Nota E69-N02](#e69-n02)
+[Nota E69-N02](#e69-n02) [Nota E69-C01](#e69-c01)
 
 ## 13
 
@@ -109,7 +109,7 @@ E o quinto, o nome dele [é] Kasdya (ከስድያዕ); este mostrou aos filhos d
 
 E este é o número dele, de Kesbel (ክስብኤል), o chefe do juramento, que [o] mostrou aos santos quando habitava, exaltado, na glória, e o nome dele [é] Beqa (ቤቃ).
 
-[Nota E69-N02](#e69-n02)
+[Nota E69-N02](#e69-n02) [Nota E69-C01](#e69-c01)
 
 ## 14
 
@@ -117,7 +117,7 @@ E este é o número dele, de Kesbel (ክስብኤል), o chefe do juramento, que
 
 E este disse-lhe, ao santo Mikael, que lhes mostrasse o nome oculto, para que o vissem, aquele nome oculto, e para que o mencionassem no juramento, para que tremessem daquele nome e juramento os que mostraram aos filhos dos humanos tudo o [que é] oculto.
 
-[Nota E69-N02](#e69-n02)
+[Nota E69-N02](#e69-n02) [Nota E69-C01](#e69-c01)
 
 ## 15
 
@@ -125,7 +125,7 @@ E este disse-lhe, ao santo Mikael, que lhes mostrasse o nome oculto, para que o 
 
 E este [é] o poder dele, deste juramento, porque é poderoso e firme; e o pôs, este juramento, Aka (አካዕ), na mão dele, do santo Mikael.
 
-[Nota E69-N02](#e69-n02)
+[Nota E69-N02](#e69-n02) [Nota E69-C01](#e69-c01)
 
 ## 16
 
@@ -133,7 +133,7 @@ E este [é] o poder dele, deste juramento, porque é poderoso e firme; e o pôs,
 
 E estes são os segredos dele, deste juramento, e ficaram firmes pelo juramento dele; e o céu foi suspenso antes que fosse criado o mundo, e até para sempre.
 
-[Nota E69-N03](#e69-n03)
+[Nota E69-N03](#e69-n03) [Nota E69-C01](#e69-c01)
 
 ## 17
 
@@ -141,7 +141,7 @@ E estes são os segredos dele, deste juramento, e ficaram firmes pelo juramento 
 
 E por ele a terra foi fundada sobre a água, e dos segredos das montanhas vêm belas, para os vivos, águas, desde a criação do mundo e até para sempre.
 
-[Nota E69-N03](#e69-n03)
+[Nota E69-N03](#e69-n03) [Nota E69-C01](#e69-c01)
 
 ## 18
 
@@ -149,7 +149,7 @@ E por ele a terra foi fundada sobre a água, e dos segredos das montanhas vêm b
 
 E por aquele juramento foi criado o mar, e [como] fundamento dele, para o tempo da ira, pôs para ele areia, e não passa desde a criação do mundo e até para sempre.
 
-[Nota E69-N03](#e69-n03)
+[Nota E69-N03](#e69-n03) [Nota E69-C01](#e69-c01)
 
 ## 19
 
@@ -181,7 +181,7 @@ E por aquele juramento as estrelas completam o curso delas, e os nomes delas ele
 
 E assim, para a água, as almas deles, dos ventos, e de todos os espíritos, e os caminhos deles, de todos os lados [?] dos espíritos.
 
-[Nota E69-N03](#e69-n03)
+[Nota E69-N03](#e69-n03) [Nota E69-C01](#e69-c01)
 
 ## 23
 
@@ -189,7 +189,7 @@ E assim, para a água, as almas deles, dos ventos, e de todos os espíritos, e o
 
 E ali são guardados os tesouros da voz dele, do trovão, e [da] luz dele, do relâmpago; e ali são guardados os tesouros do granizo e da neve, e os tesouros da névoa, e os tesouros da chuva e do orvalho.
 
-[Nota E69-N03](#e69-n03)
+[Nota E69-N03](#e69-n03) [Nota E69-C01](#e69-c01)
 
 ## 24
 
@@ -197,7 +197,7 @@ E ali são guardados os tesouros da voz dele, do trovão, e [da] luz dele, do re
 
 E todos eles confessam e dão graças diante do Senhor dos espíritos, e louvam com toda a força deles, e o sustento deles está em toda ação de graças; e dão graças, e louvam, e exaltam no nome dele, do Senhor dos espíritos, para todo o sempre.
 
-[Nota E69-N03](#e69-n03)
+[Nota E69-N03](#e69-n03) [Nota E69-C01](#e69-c01)
 
 ## 25
 
@@ -205,7 +205,7 @@ E todos eles confessam e dão graças diante do Senhor dos espíritos, e louvam 
 
 E sobre eles se firmou este juramento, e são guardados por ele, e os caminhos deles são guardados, e os cursos deles não se corrompem.
 
-[Nota E69-N03](#e69-n03)
+[Nota E69-N03](#e69-n03) [Nota E69-C01](#e69-c01)
 
 ## 26
 
@@ -221,7 +221,7 @@ E houve para eles grande alegria, e bendisseram, e louvaram, e exaltaram, porque
 
 E sentou-se sobre o trono da glória dele, e a soma dele, do julgamento, foi dada a ele, ao Filho do Homem, e fará passar e corromperá os pecadores da face dela, da terra, e os que o fizeram errar, ao mundo.
 
-[Nota E69-N04](#e69-n04)
+[Nota E69-N04](#e69-n04) [Nota E69-C01](#e69-c01)
 
 ## 28
 
@@ -237,7 +237,7 @@ Com correntes serão amarrados, e na congregação deles, a da corrupção, ser�
 
 E de agora em diante, porém, não haverá o que se corrompa, porque aquele Filho do Homem apareceu e sentou-se sobre o trono da glória dele, e todo mal de diante da face dele passará e irá [embora]; e a palavra dele, daquele Filho do Homem, será firme diante do Senhor dos espíritos. Esta [é] a terceira parábola de Henok.
 
-[Nota E69-N04](#e69-n04)
+[Nota E69-N04](#e69-n04) [Nota E69-C01](#e69-c01)
 
 ## Notas do capítulo
 
@@ -264,6 +264,12 @@ E de agora em diante, porém, não haverá o que se corrompa, porque aquele Filh
 ### E69-N04: 69:26-29, o Filho do Homem e o fecho da terceira parábola
 
 69:26, ወኮኖሙ ፡ ፍሥሐ ፡ ዐቢየ: e houve para eles grande alegria. ወባረኩ: e bendisseram, terceira do plural. ዘተከሥተ ፡ ሎሙ: lhes foi revelado (takaśta, p.297/PDF349). ወልደ ፡ እጓለ ፡ እመሕያው, literalmente filho da prole da mãe dos vivos, fica Filho do Homem (F96), como ወልደ ፡ ሰብእ (F95). 69:27, ወርእሱ ፡ ለኵነኔ: e a soma dele, do julgamento; ርእስ é cabeça, princípio, soma (rəʾs, p.458/PDF510); Knibb, the whole judgment. ሎቱ ፡ ለወልደ ፡ እጓለ ፡ እምሕያው: a ele, ao Filho do Homem; o impresso grafa እምሕያው (F96). ወያኀልፍ ፡ ወያማስን: e fará passar e corromperá; አማሰነ fica corromper, como em 69:5 e 69:11 e no glossário (ʾaḫlafa, p.260/PDF312; ʾamāsana, p.366/PDF418); E ያማስን sem ወ. እምገጻ ፡ ለምድር: da face dela, da terra. ወእለ ፡ አስሐትዎ ፡ ለዓለም: e os que o fizeram errar, ao mundo; em alguns códices estas três palavras vão com 69:28. 69:28, በሰናስል ፡ ይትአሠሩ: com correntes serão amarrados (sansal, p.508/PDF560; taʾasra, p.44/PDF96). ወበማኅበሮሙ ፡ ዘሙስና: e na congregação deles, a da corrupção (musənnā, p.366/PDF418). 69:29, ወእምይእዜሰ: e de agora em diante, porém; ሰ é partícula de realce; AD ወእምይእዜ, e o aparato diz sine com uma letra que parece ዘ, enquanto o texto tem ሰ. ውእቱ ፡ ወልደ ፡ ብእሲ: aquele Filho do Homem (F96); literalmente filho de homem, de varão (bəʾsi, p.83/PDF135). ተርእየ: apareceu. ወየሐውር: e irá [embora], imperfeito. ወነገሩ ፡ ለውእቱ ፡ ወልደ ፡ ብእሲ: e a palavra dele, daquele Filho do Homem; ነገሩ pela troca X80 (nagar, p.392/PDF444). ዝውእቱ ፡ ምሳሌ ፡ ሣልስ ፡ ዘሄኖክ: Esta [é] a terceira parábola de Henok; o fecho vem depois do ። do versículo, e D o omite (śāləs, p.529/PDF581). Variantes (Annotationes de Dillmann, p. 19 impressa / PDF 135, linhas 11 a 33, e p. 20 / PDF 136, linhas 1 a 15, contadas com os títulos de seção): 69:27, E ያማስን sem ወ; D ኃጥኣን; BE እምገጸ ፡ ምድር; em alguns códices as três últimas palavras vão com o versículo seguinte; 69:28, E ወማኅበሮሙ sem በ; E እም por እምቅድመ; D ገጸ ፡ ለምድር; 69:29, AD ወእምይእዜ, sem a partícula final (no aparato a letra depois de sine parece ዘ; o texto tem ሰ); A ዘብእሲ ፡ ወልድ; A ወይነግር; D ወይነግሩ; B omite ወልደ; ADE ወይጸንዕ; D omite as palavras de ዝውእቱ em diante; E omite ሣልስ.
+
+<a id="e69-c01"></a>
+
+### E69-C01: Charles 1906
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 122-127 / PDF 160-165, imagens ampliadas. 69:2, nomes dos anjos: as diferenças de grafia entre os manuscritos ficam de fora. Charles marca com cruz o quinto, o oitavo, o décimo terceiro, o décimo quinto, o vigésimo e o vigésimo primeiro nomes e, sem manuscrito, propõe outro nome para alguns: o quinto, que ele imprime ጡሩኤል com g e n, seria corrupção de ጣሚኤል, como o grego de Gizé Ταμιήλ em 6:7 (nota 24, p. 122); o oitavo, de ዜቂኤል (nota 29); o vigésimo, ሩማኤል, de ዮማኤል (nota 4, p. 123); as formas do vigésimo primeiro podem vir de Σαριήλ (nota 6, p. 123). Do décimo terceiro e do décimo quinto diz só que todas as formas estão corrompidas (notas 35 e 37); do décimo sexto, sem cruz, que o original parece ter sido algo como Σαμψιήλ (nota 38). São conjecturas dele. 69:3, ለመኰንነ ፡ ፻, do governante de cem: o ለ é de β menos e e h. Os manuscritos antigos, com e e h, têm ወ, e Charles imprime e os nomes deles, e o governante de cem deles (nota 9, p. 123). 69:6, ንዋየ ፡ ሞት ፡ ለደቂቀ ፡ ሰብእ (a primeira vez): Charles põe as palavras entre colchetes, como ditografia do fim do versículo (nota 36, p. 123). 69:11, ይበልዐኒ: Charles imprime ይበልዓኒ com cruz, a forma de g, m e de muitos manuscritos de β; t tem ይበልዓ; q, u e a, b, c, d, e têm ይበልዐኒ. Para ele, todas as formas parecem corrompidas, e talvez se deva ler ይትበልዑ, são devorados (nota 18, p. 124). É conjectura, sem manuscrito. A dúvida continua aberta. 69:12, ወዝብጠታተ ፡ ነፍስ, e os golpes da alma: Charles imprime ወ[ዝብጠተ ፡ ነፍስ], no singular com α (β ዝብጠታተ), e põe as palavras entre colchetes, como ditografia do começo do versículo; o ወ liga-se então direto a ንስከተ ፡ አርዌ, e a mordida da serpente (nota 28, p. 124). Para ele, ወዝብጠተ ፡ ዘይከውን ፡ በቀትር, e o golpe que acontece ao meio-dia, deveria vir logo depois de ከመ ፡ ይደቅ, para que caia; compara o Salmo 91:6 (xci. 6 em Charles), no grego δαιμονίου μεσημβρινοῦ, de demônio do meio-dia (nota 30). 69:13, ኍልቁ, o número dele: Charles anota que a palavra traduz um hebraico que aqui deveria ter sido vertido por encargo, função (Halévi), ou que número vem de um hebraico corrompido de outro que quer dizer lei, ofício (Beer) (nota 33, p. 124). የኀድር ፡ ልዑል, habitava, exaltado: os manuscritos antigos menos q têm በልዑል, e Charles imprime assim (q በልዑላን; β ልዑል; nota 38); com a preposição, a frase diz quando habitava em ልዑል, no alto ou no Altíssimo, na glória. 69:14, ያርእዮሙ, que lhes mostrasse: é a leitura de β; os manuscritos antigos têm ያርእዮ, que lhe mostrasse, e q ያርኢ (nota 3, p. 125). ከመ ፡ ይርአይዎ ፡ ለውእቱ ፡ ስም ፡ ኅቡእ, para que o vissem, aquele nome oculto: é acréscimo de β; Charles diz que todos os manuscritos menos g, q e t acrescentam algo aqui (m e u, ይዝክርዎ ፡ ለውእቱ ፡ ስም ፡ እኩይ ፡ ወኅቡእ ፡ ከመ), e imprime, com g, q e t, ከመ ፡ ይዝክርዎ ፡ በማሓላ, para que o mencionassem no juramento (nota 5). 69:15, አካዕ: Charles imprime አካእ e anota que a palavra pode ser corrupção de ቢቃ, o nome do fim de 69:13 (Dillmann ቤቃ), ou o contrário; q tem ልኩዕ (nota 14, p. 125). 69:16-17, ወእስከ ፡ ለዓለም ። ወቦቱ ፡ ምድር: nos manuscritos antigos menos q, ቦቱ, sem ወ, fecha 69:16 (e até para sempre, por ele), e Charles começa 69:17 com ወምድር, e a terra, como g, t e u (notas 21 e 22, p. 125). ወጸንዑ, e ficaram firmes: g, q e u têm ወፀኑዕ, no singular, e firme (nota 18). Depois de ለዝ ፡ ማሓላ Charles imprime cinco pontos, sem nota. 69:17, ላህያት ፡ ለሕያዋን ፡ ማያት, belas, para os vivos, águas: as duas palavras juntas só estão em b, c, x. Os manuscritos antigos menos m e u têm só ላሕያን ፡ ማያት, belas águas, que Charles imprime; m tem ለሐያን; u, l, y e mais um têm só ለኅያዋን, para os vivos (nota 26, p. 125). 69:18, ወመሠረታ, e [como] fundamento dele: Charles marca a palavra com cruz e a tem por corrupção de ወሲኖታ, que ele faz corresponder ao grego ὁρίζειν αὐτήν, delimitá-la, pôr-lhe limite, comparando Jeremias 5:22 (nota 29, p. 125). É conjectura dele. 69:22-24: Charles imprime os três versículos entre colchetes, sem nota que diga o motivo (p. 126 / PDF 164). Em 69:22 ele imprime ኅብራት, sem a vogal final de ኅብራተ, e não registra variante. 69:23, መዛግብተ ፡ ቃሉ, os tesouros da voz dele: a palavra dos tesouros é acréscimo de β; Charles imprime ali são guardadas a voz dele, do trovão, e a luz dele, do relâmpago (nota 17, p. 126). 69:25, ወፍናዊሆሙ ፡ ይትዐቀቡ: Charles põe entre colchetes o segundo ይትዓቀቡ, como ditografia, e o ወ, que entrou por causa dela, e lê e são guardados por ele os caminhos deles (notas 36 e 37, p. 126). 69:27, ወያኀልፍ ፡ ወያማስን ፡ ኃጥኣነ, e fará passar e corromperá os pecadores: Charles imprime com β, mas g, m, t e u não têm ኃጥኣነ, os pecadores; q tem a palavra em outro lugar (nota 7, p. 127). Os manuscritos antigos menos q têm também የኃልፍ, passa, em lugar de ያኃልፍ (nota 4), e g, m e u têm ይማስን, corrompe-se, em lugar de ያማስን (nota 6). Em g, m e u os dois verbos ficam sem objeto: e passa e se corrompe de diante da face da terra; em t, sem objeto escrito: e passa e corrompe. 69:29, ወነገሩ ... ይጸንዕ, e a palavra dele ... será firme: ወነገሩ só está em t e em b, c, e, h, l², n, x. Os outros manuscritos antigos e a maior parte de β têm ወይነግሩ, e dirão (a ወይነግር), e depois ወይፀንዕ, e será firme; Charles imprime assim, com cruz, diz que a leitura mal se sustenta e que ወይነግሩ pode ser corrupção de um nome de que ለውእቱ ፡ ወልደ ፡ ብእሲ dependia; se se aceita a leitura de t, é preciso tirar o ወ e tomar ነገሩ como sujeito de የሐውር e de ይፀንዕ (notas 27 e 30, p. 127). g e n têm ወልደ ፡ ብእሲት, filho de mulher (nota 29).
 
 ## Termos enviados ao glossário
 

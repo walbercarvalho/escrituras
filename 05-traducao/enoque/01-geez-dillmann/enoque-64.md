@@ -21,7 +21,7 @@ E outras faces vi naquele lugar, ocultas.
 
 Ouvi a voz dele, do anjo, dizendo: Estes são os anjos que desceram do céu sobre a terra, e o que [é] oculto revelaram aos filhos dos humanos, e os fizeram errar, aos filhos dos humanos, para que fizessem pecado.
 
-[Nota E64-N01](#e64-n01)
+[Nota E64-N01](#e64-n01) [Nota E64-C01](#e64-c01)
 
 ## Notas do capítulo
 
@@ -30,6 +30,12 @@ Ouvi a voz dele, do anjo, dizendo: Estes são os anjos que desceram do céu sobr
 ### E64-N01: 64:1-2, os anjos que desceram
 
 64:1, ወካልአ ፡ ገጻተ: e outras faces; ካልአ está no singular, com ገጻት no plural; o Leslau dá ገጽ sem plural escrito (gaṣṣ, p.205/PDF257); Knibb, other figures. ኅቡኣተ: ocultas, no fim da frase, como no texto. 64:2, ቃሎ ፡ ለመልአክ: a voz dele, do anjo. ወዘኅቡእ ፡ ከሠቱ: e o que [é] oculto revelaram. ወአስሐትዎሙ: e os fizeram errar, como em 19:1 e no glossário (ʾasḥata, p.494/PDF546). Variantes (Annotationes de Dillmann, p. 18 impressa / PDF 134, linhas 1 a 3, contadas com os títulos de seção): 64:1, E ወካልኣተ (quarta letra ኣ, não totalmente segura); 64:2, C ዘኅቡእ sem ወ; A ወዘበኅቡእ; 64:2, E omite ወአስሐትዎሙ ፡ ለውሉደ ፡ ሰብእ.
+
+<a id="e64-c01"></a>
+
+### E64-C01: Charles 1906
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 117 / PDF 155, imagens ampliadas. 64:2, እምሰማይ, do céu: só t e β têm a palavra; Charles imprime እለ ፡ ወረዱ ፡ ዲበ ፡ ምድር, os que desceram sobre a terra (nota 14).
 
 ## Termos enviados ao glossário
 
