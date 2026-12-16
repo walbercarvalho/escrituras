@@ -1,6 +1,6 @@
 # Balanço: 1 Enoque em ge'ez, edição de Dillmann 1851
 
-Encerrado em 15/12/2026. Estado editorial: rascunho conferido dos 108 capítulos, com o estilo do capítulo 1 aprovado por Walber (F94). A aprovação do texto (etapa 14 do plano) continua pendente, e com ela os termos e nomes propostos. As dúvidas [?] continuam abertas para a revisão futura (F28); este encerramento não as valida.
+Encerrado em 15/12/2026 e atualizado no mesmo dia com a etapa 13b (variantes de Charles 1906, F106 e F107). Estado editorial: rascunho conferido dos 108 capítulos, com o estilo do capítulo 1 aprovado por Walber (F94). A aprovação do texto (etapa 14 do plano) continua pendente, e com ela os termos e nomes propostos. As dúvidas [?] continuam abertas para a revisão futura (F28); este encerramento não as valida.
 
 ## 1. Texto, testemunho e alcance
 
@@ -10,15 +10,15 @@ Encerrado em 15/12/2026. Estado editorial: rascunho conferido dos 108 capítulos
 
 | Parte | Capítulos | Versículos | Notas | Marcas [?] | Versículos com [?] | Trocas F37 | Propostas do leitor | Aceitas |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Capítulo 1 | 1 | 9 | 12 | 3 | 3 | 1 | 9 | 5 |
-| Vigilantes | 35 | 238 | 142 | 28 | 26 | 46 | 185 | 149 |
-| Parábolas | 35 | 295 | 72 | 21 | 21 | 35 | 214 | 189 |
-| Livro astronômico | 11 | 154 | 27 | 7 | 7 | 40 | 112 | 97 |
-| Livro dos Sonhos | 8 | 159 | 30 | 5 | 3 | 22 | 55 | 53 |
-| Epístola e final | 18 | 205 | 40 | 8 | 8 | 34 | 75 | 71 |
-| Total | 108 | 1060 | 323 | 72 | 68 | 178 | 650 | 564 |
+| Capítulo 1 | 1 | 9 | 13 | 3 | 3 | 1 | 9 | 5 |
+| Vigilantes | 35 | 238 | 177 | 28 | 26 | 46 | 185 | 149 |
+| Parábolas | 35 | 295 | 107 | 21 | 21 | 35 | 214 | 189 |
+| Livro astronômico | 11 | 154 | 38 | 7 | 7 | 40 | 112 | 97 |
+| Livro dos Sonhos | 8 | 159 | 37 | 4 | 2 | 23 | 55 | 53 |
+| Epístola e final | 18 | 205 | 58 | 8 | 8 | 34 | 75 | 71 |
+| Total | 108 | 1060 | 430 | 71 | 67 | 179 | 650 | 564 |
 
-Contagem por script sobre os dados dos capítulos (_trabalho/capNN). Uma nota cobre em geral um grupo de versículos; a análise palavra por palavra de cada versículo fica em capNN/analise.md.
+Contagem por script sobre os dados dos capítulos (_trabalho/capNN). As notas incluem 107 notas de Charles 1906 (ENN-C01), uma por capítulo menos o 88, que não teve variante que mude o sentido. Uma nota cobre em geral um grupo de versículos; a análise palavra por palavra de cada versículo fica em capNN/analise.md.
 
 ## 2. Fontes, dicionários e consultas
 
@@ -27,7 +27,7 @@ Contagem por script sobre os dados dos capítulos (_trabalho/capNN). Uma nota co
 - Dillmann, Lexicon linguae aethiopicae, 1865 (03-dicionarios, F93; SHA-256 começa por ffed83ce87e7de78; coluna = 2 × PDF − 49): o uso da palavra quando o Leslau não basta, sobretudo nos casos em que o Lexicon cita o próprio lugar de Henoch; cerca de 100 citações de coluna nas notas.
 - Knibb, em 02-apoio-ingles (Books Of Enoch - Complete.pdf): apoio, aberto só depois do primeiro rascunho de cada lote (primeiro-rascunho.json em cada capítulo). Segue outro manuscrito; serviu para achar omissões e para registrar em nota onde lê diferente. Não foi origem do texto.
 - 4Q201 (já traduzido neste projeto): remetido nas notas dos capítulos 1 a 11, onde a letra conservada toca a leitura (50 remissões; 4Q202 e 4Q204, uma cada).
-- Charles 1906 (01-fontes/geez-enoque): usado na etapa 3 para conferir a contagem de versículos (mesmo total, 1060; divisão diferente nos capítulos 6 e 28). O aparato, os fragmentos gregos (Panópolis, Sincelo) e o latino que ele imprime não foram usados nas notas (seção 8).
+- Charles 1906 (01-fontes/geez-enoque): usado na etapa 3 para conferir a contagem de versículos (mesmo total, 1060; divisão diferente nos capítulos 6 e 28) e, na etapa 13b, lido inteiro nas imagens (PDF 40 a 264): o texto etíope dele, o aparato dos manuscritos (g, ,g, m, q, t, u antigos; β, o grupo do tipo de Dillmann), o grego de Gizé (1 a 32:6), de Sincelo (6 a 10, 15 e 16) e do fragmento vaticano (89:42-49), e o latim de 106 e de Tertuliano (99:6-7). Só o que muda o sentido entrou, numa nota ENN-C01 por capítulo, com página impressa, PDF e número da nota de Charles. Sentidos que essas notas pedem foram conferidos no Leslau e no Klein, com página, imagem aberta.
 - As fontes em 01-fontes, 02 e 03 não mudaram.
 
 ## 3. Escolhas difíceis, ambiguidades e variantes
@@ -54,6 +54,7 @@ Contagem por script sobre os dados dos capítulos (_trabalho/capNN). Uma nota co
 - Citações ge'ez das notas escritas de memória: cerca de 50 no lote 7 das Parábolas (L113) e seis no Livro dos Sonhos (L122), achadas por script contra a fonte e corrigidas.
 - Formas que derivaram do glossário entre lotes: verbos nas Parábolas (L112); cinco palavras no último lote (L127); ወይእዜኒ dado como E agora também em 97:9, 98:1 e 98:10 (L128); Teguhan dado como Vigilantes em 10:7, 10:9, 10:15 e 91:15 (corrigido na conferência final).
 - Conferência final (etapa 12; _trabalho/conferencia-final/RELATORIO.md): 55 nomes sem a glosa ge'ez que a F94 pede na primeira ocorrência do livro, e Sina só com (Sinai), corrigidos (L131); Matusala, Siol e Abel fora da tabela do leitor (L132); enoque-41.md velho em relação aos dados (L133).
+- Etapa 13b (Charles 1906): dez leitores (Fable 5.2) escreveram 563 propostas; cada lote passou por um conferente independente (Opus 5.5) que abriu as imagens: 336 aceitas, 220 corrigidas e 7 recusadas. As correções mais comuns: sigla de manuscrito atribuída a outro, forma de Charles lida errado, nota de Charles citada com número errado, e afirmações que Charles não faz (interpretação do leitor dada como dele). O coordenador conferiu por amostra ao menos uma nota de cada lote na imagem e acrescentou dois pontos (40:9, Rufael em g, m, h¹; 101:5, notas 18 e 19). A leitura de Charles achou um erro da transcrição recebida: 90:11, ወይሠርሩ no impresso de Dillmann, troca X179 (F37), e a dúvida geez-90-11 ficou resolvida.
 - Leitores HTML: os geradores procuravam só pastas de capítulo de dois dígitos, e os capítulos 100 a 104 ficaram fora dos leitores por um lote (L125).
 - Notas com afirmação errada sobre um dicionário (106:5, o Leslau registra ʾəgra ḍaḥāy, raio de sol; L126) e identificadores de troca escritos de memória (L130), corrigidos antes do commit do lote.
 
@@ -74,8 +75,8 @@ L105 a L133 em [LICOES.md](../../../LICOES.md). As que valem para outros livros:
 
 ## 8. Dúvidas abertas e o que falta
 
-- REVISAO-PENDENTE.md: 75 entradas de 1 Enoque em ge'ez; 70 abertas, 1 para revisão futura (geez-D75, 82:18) e 4 resolvidas. No texto, 72 marcas [?] em 68 versículos, todas com entrada.
-- Charles 1906 não entrou nas notas. O plano previa as variantes do aparato de Charles e os fragmentos grego e latino que ele imprime, onde mudam o sentido (pronto quando, item 3). As notas usam só o aparato de Dillmann. Para fechar esse item falta uma etapa própria: ler o aparato de Charles, que não tem camada de texto útil, e os fragmentos grego (Panópolis, Sincelo) e latino (106) nas imagens, e pôr em nota só o que muda o sentido.
+- REVISAO-PENDENTE.md: 75 entradas de 1 Enoque em ge'ez; 69 abertas, 1 para revisão futura (geez-D75, 82:18) e 5 resolvidas (geez-90-11 na etapa 13b). No texto, 71 marcas [?] em 67 versículos, todas com entrada. As 53 entradas que as notas de Charles tocam remetem agora à nota ENN-C01 do capítulo; nenhuma foi dada por resolvida só pelo apoio de Charles.
+- Charles 1906: feito na etapa 13b (seção 2). Pontos que ficaram sem leitura segura na imagem estão nas verificações de cada lote (_trabalho/charles/verificacao-lote-NN.md) e ficaram fora das notas.
 - Paralelos aramaicos fora de 4Q201: 4Q202, 4Q204 a 4Q207 e 4Q212 (Epístola, Apocalipse das Semanas) não foram remetidos fora dos capítulos 1 a 11.
 - Não consultados: o glossário aramaico-grego-etíope de Milik; Flemming 1902; edições críticas modernas (Knibb 1978, Nickelsburg), com direitos reservados e fora da pasta.
 - Aprovação de Walber do texto, dos termos e dos nomes: etapa 14.
@@ -85,6 +86,7 @@ L105 a L133 em [LICOES.md](../../../LICOES.md). As que valem para outros livros:
 - Texto: [enoque-01.md](enoque-01.md) a [enoque-108.md](enoque-108.md), ge'ez acima do português, notas e termos de cada capítulo.
 - Versão de estudo, com o ge'ez e as notas: [enoque-leitura.html](enoque-leitura.html). Leitura corrida: [enoque-leitura-fluida.html](enoque-leitura-fluida.html). [Estante](../../estante.html).
 - Pasta de trabalho (_trabalho): fonte dividida em versículos; numeração e diferenças; por capítulo, análise, dados, primeiro rascunho, leitor independente, decisões sobre as propostas e retificações; imagens; scripts; conferência final.
-- Registros: DIARIO, PROGRESSO, GLOSSARIO, REVISAO-PENDENTE, LICOES, CATALOGO (seção 11), DECISOES (F88 a F105), PLANO-ENOQUE-GEEZ.md e a página do plano.
-- Commits: 0f32223 (escolha) e 812dfcb, 39796f0, 74c0103 (fontes e Lexicon); db3e1f0 (plano); 21fdbc5, 133283a, c3f90ef (diferenças e versículos); eec6b7d e 2564e8c (capítulo 1 e F94); 82cd88f a 0e4fe1c (2 a 36); 83c94aa a d5721fe (37 a 71, com F95 a F97); fa6f6ef, 55503b4, 32388ee (72 a 82); a0625fc, 0798a4a (83 a 90); 3d5229b, f9365b1, c5283b3, 213abee (91 a 108); c250af1 (conferência final); este balanço no commit seguinte.
+- Registros: DIARIO, PROGRESSO, GLOSSARIO, REVISAO-PENDENTE, LICOES, CATALOGO (seção 11), DECISOES (F88 a F107), PLANO-ENOQUE-GEEZ.md e a página do plano.
+- Commits: 0f32223 (escolha) e 812dfcb, 39796f0, 74c0103 (fontes e Lexicon); db3e1f0 (plano); 21fdbc5, 133283a, c3f90ef (diferenças e versículos); eec6b7d e 2564e8c (capítulo 1 e F94); 82cd88f a 0e4fe1c (2 a 36); 83c94aa a d5721fe (37 a 71, com F95 a F97); fa6f6ef, 55503b4, 32388ee (72 a 82); a0625fc, 0798a4a (83 a 90); 3d5229b, f9365b1, c5283b3, 213abee (91 a 108); c250af1 (conferência final); 7bc61af (este balanço); b405af0, b1a9c80 (piloto de Charles, F106 e F107), 9d754cb, 8d0d3de, e41e03c, 2437bb7, 8d98ff7, 03ccdf5, fd05873, e204ce7, 09e0828, b009ffe (notas de Charles, capítulos 2 a 108); a atualização do balanço no commit seguinte.
+- Etapa 13b: _trabalho/charles (brief do leitor e do conferente, propostas, verificações e notas de cada lote, aplicar.py).
 - Correspondência conferida por script na etapa 12: o português dos 1060 versículos está igual nos dados, no Markdown, na versão de estudo e no leitor; âncoras de nota e links de REVISAO-PENDENTE completos. É conferência de arquivo, não validação linguística.
