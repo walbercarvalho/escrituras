@@ -69,7 +69,7 @@ E contei-lhe toda a visão que vi, e disse-me: Quão forte [é o que] viste, meu
 
 E agora, meu filho, levanta-te e suplica-lhe, ao Senhor da glória, porque fiel [és] tu, para que reste um resto sobre a terra, e não a aniquile, a toda a terra.
 
-[Nota E83-N03](#e83-n03)
+[Nota E83-N03](#e83-n03) [Nota E83-C01](#e83-c01)
 
 ## 9
 
@@ -85,7 +85,7 @@ Meu filho, do céu estará tudo isto sobre a terra, e sobre a terra haverá dest
 
 E dali levantei-me, e orei, e supliquei, e a minha oração escrevi para as gerações do mundo; e tudo te mostro, meu filho Matusala.
 
-[Nota E83-N04](#e83-n04)
+[Nota E83-N04](#e83-n04) [Nota E83-C01](#e83-c01)
 
 ## 11
 
@@ -93,7 +93,7 @@ E dali levantei-me, e orei, e supliquei, e a minha oração escrevi para as gera
 
 E quando saí para baixo, e o vi, ao céu, e ao sol saindo do oriente, e a lua descendo no ocidente, e poucas estrelas, e tudo o que conheceu no princípio, e bendisse-o, ao Senhor do julgamento, e a ele dei grandeza, porque fez sair o sol das janelas do oriente, e subiu, e raiou sobre a face do céu, e levantou-se, e vai [pelo] caminho que lhe apareceu.
 
-[Nota E83-N04](#e83-n04)
+[Nota E83-N04](#e83-n04) [Nota E83-C01](#e83-c01)
 
 ## Notas do capítulo
 
@@ -120,6 +120,12 @@ E quando saí para baixo, e o vi, ao céu, e ao sol saindo do oriente, e a lua d
 ### E83-N04: 83:10-11, a oração e o nascer do sol
 
 83:10, ለትውልደ ፡ ዓለም: para as gerações do mundo, como em 82:1; Knibb, for the generations of eternity. 83:11, ወጻእኩ ፡ ታሕተ: saí para baixo. ወለፀሐይ ... ወወርኅ: o sol vem com ለ, marca de objeto, e a lua sem ela. ይወርድ ፡ እምዕራብ: descendo no ocidente; o texto tem እም, de, a partir de, como em እምሥራቅ, do oriente; o literal, descendo do ocidente, fica aqui na nota. ወኵሉ ፡ ዘአእመረ ፡ ዲበ ፡ ቀዳሚ: e tudo o que conheceu no princípio; o literal é sobre o primeiro, com ዲበ, sobre, como no resto do capítulo; no princípio é o sentido; o verbo é 3ª m. sg., sem sujeito expresso; Knibb entende Deus (as He knew it since the beginning); o and the whole Earth de Knibb é a leitura de CD. ዕበየ: grandeza (glossário). እመሣክወ ፡ ምሥራቅ: das janelas do oriente; o impresso traz መሣክው, com ሣ, e em 72 a 75 መሳክው, com ሳ (maskot, masākəw, p.365/PDF417). ወተንሥአ: e levantou-se; ABCE trazem ወአንሥአ. ፍኖተ ፡ እንተ ፡ ተርእየት ፡ ሎቱ: [pelo] caminho que lhe apareceu, como em 36:3; Knibb, the path which has been shown to it. Variantes (Annotationes de Dillmann, p. 26 impressa / PDF 142, linhas 16 a 29): 83:10, D sem ወ (እምኔሁ); C lê አርአየከ por አርእየከ; 83:11, D sem ወ (ወርኅ) (leitura incerta no aparato: a última letra pode ser ኅ ou ኃ); CD acrescentam ምድር ፡ ወኵሉ depois de ወኵሉ; B sem ዘ (አእመረ); ABCE leem ወአንሥአ por ወተንሥአ.
+
+<a id="e83-c01"></a>
+
+### E83-C01: Charles 1906
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 159-161 / PDF 197-199, imagens ampliadas. 83:8, ወኢይደምስሳ ፡ ለኵላ ፡ ምድር, e não a aniquile, a toda a terra: g, m, q e u não têm a frase; Charles a mantém, com dúvida sobre a autenticidade, e admite que ela tenha caído por salto de ምድር a ምድር. Em t e em vários manuscritos novos (d, h, i, k, l, n, o, x, ,a, ,b) ela vem sem a negação: e a aniquile (nota 30, p. 160 / PDF 198). 83:10, ወአስተብቋዕኩ, e supliquei: Charles tem em seguida ወሰአልኩ, e pedi, que só q omite entre os manuscritos dele (nota 4, p. 160 / PDF 198). 83:11, ወኵሉ ፡ ዘአእመረ, e tudo o que conheceu: g, m, q, t e parte dos novos têm antes ወኵሉ ፡ ምድር, e toda a terra, que caiu nos outros por salto de ወኵሉ a ወኵሉ (nota 10, p. 161 / PDF 199). Charles marca ዘአእመረ como corrompido e registra duas explicações de outros: por trás estaria estabeleceu (Margoliouth, por um hebraico mal lido) ou fez (Flemming, ἐποίησεν lido como ἐνόησεν) (nota 12).
 
 ## Termos enviados ao glossário
 

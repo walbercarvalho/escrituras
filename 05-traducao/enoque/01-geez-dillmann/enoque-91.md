@@ -29,7 +29,7 @@ E depois disso foi Matusala, e chamou-os, a todos os irmãos dele, para junto de
 
 E falou-lhes, a todos os filhos dele, justiça, e disse: Ouvi, meus filhos, toda palavra do vosso pai, e escutai com retidão a voz da minha boca; porque eu testemunho sobre vós, e vos conto, meus amados: amai-a, à retidão, e nela andai.
 
-[Nota E91-N01](#e91-n01)
+[Nota E91-N01](#e91-n01) [Nota E91-C01](#e91-c01)
 
 ## 4
 
@@ -37,7 +37,7 @@ E falou-lhes, a todos os filhos dele, justiça, e disse: Ouvi, meus filhos, toda
 
 E não vos aproximeis da retidão com dois corações, e não vos associeis com os que [são] de dois corações; mas andai em justiça, meus filhos, e ela vos guiará por caminhos bons, e a justiça será para vós companhia.
 
-[Nota E91-N01](#e91-n01)
+[Nota E91-N01](#e91-n01) [Nota E91-C01](#e91-c01)
 
 ## 5
 
@@ -53,7 +53,7 @@ Porque sei que se firmará a existência da opressão sobre a terra, e se cumpri
 
 E repetirá outra vez a injustiça, e se cumprirá sobre a terra [?] toda obra de injustiça, e obra de opressão, e transgressão, pela segunda vez.
 
-[Nota E91-N02](#e91-n02)
+[Nota E91-N02](#e91-n02) [Nota E91-C01](#e91-c01)
 
 ## 7
 
@@ -61,7 +61,7 @@ E repetirá outra vez a injustiça, e se cumprirá sobre a terra [?] toda obra d
 
 E se crescer a injustiça, e o pecado, e a blasfêmia, e a opressão, e toda obra, e crescer a perversão, e a transgressão, e a impureza, um flagelo grande haverá do céu sobre todos estes, e sairá o Senhor santo com ira e com flagelo, para fazer julgamento sobre a terra.
 
-[Nota E91-N02](#e91-n02)
+[Nota E91-N02](#e91-n02) [Nota E91-C01](#e91-c01)
 
 ## 8
 
@@ -69,7 +69,7 @@ E se crescer a injustiça, e o pecado, e a blasfêmia, e a opressão, e toda obr
 
 Naqueles dias será cortada a opressão desde as suas raízes, e as raízes da injustiça, com a fraude, e perecerão de debaixo do céu.
 
-[Nota E91-N02](#e91-n02)
+[Nota E91-N02](#e91-n02) [Nota E91-C01](#e91-c01)
 
 ## 9
 
@@ -77,7 +77,7 @@ Naqueles dias será cortada a opressão desde as suas raízes, e as raízes da i
 
 E tudo será dado com as nações [?]; a torre em fogo arderá, e os farão sair de toda a terra, e serão lançados no julgamento do fogo, e perecerão na ira e no julgamento poderoso, que [é] para sempre.
 
-[Nota E91-N02](#e91-n02)
+[Nota E91-N02](#e91-n02) [Nota E91-C01](#e91-c01)
 
 ## 10
 
@@ -93,7 +93,7 @@ E se levantará o justo do sono, e se levantará a sabedoria, e será dada a ele
 
 E depois disso serão cortadas as raízes da injustiça, e os pecadores perecerão pela espada; dentre os blasfemos serão cortados em todo lugar; e os que a pensam, à opressão, e os que a fazem, à blasfêmia, perecerão pela faca.
 
-[Nota E91-N02](#e91-n02)
+[Nota E91-N02](#e91-n02) [Nota E91-C01](#e91-c01)
 
 ## 12
 
@@ -101,7 +101,7 @@ E depois disso serão cortadas as raízes da injustiça, e os pecadores perecer�
 
 E depois disto haverá outra semana, a oitava, a da justiça, e será dada a ela uma espada, para que se faça julgamento e justiça dos que oprimem, e serão entregues os pecadores nas mãos deles, dos justos.
 
-[Nota E91-N03](#e91-n03)
+[Nota E91-N03](#e91-n03) [Nota E91-C01](#e91-c01)
 
 ## 13
 
@@ -125,7 +125,7 @@ E depois disto, na semana nona, nela, o julgamento de justiça será revelado a 
 
 E depois disto, na semana décima, [na] sétima parte [?], nela, o julgamento que [é] para sempre, e será feito dos Teguhan, e o céu eterno, grande, que brotará do meio deles, dos anjos.
 
-[Nota E91-N03](#e91-n03)
+[Nota E91-N03](#e91-n03) [Nota E91-C01](#e91-c01)
 
 ## 16
 
@@ -178,6 +178,12 @@ E agora ouvi, meus filhos, e andai nos caminhos da justiça, e não andeis nos c
 ### E91-N03: 91:12-19, as semanas oitava a décima e a exortação
 
 91:12, ሳምኒት: a oitava, feminino, com ሰንበት; o Leslau só dá o masculino (sāmən, p.502/PDF554). ወይትሜጠዉ ... በእደዊሆሙ ፡ ለጻድቃን: e serão entregues ... nas mãos deles, dos justos (F94, L123); ተመጠወ está no glossário como receber, e aqui o sentido é o passivo de entregar, ser entregue, como em 95:7, que Dillmann cita em tradi, reddi (Lexicon col.225-226/PDF137, só pela camada de texto); Knibb, delivered into the hands of the righteous. 91:13, ያጠርዩ: adquirirão (ʾaṭraya, p.597/PDF649); Dillmann cita o versículo em acquirere. እምጽድቀ ፡ ዚአሆሙ: pela justiça deles; o literal é da justiça deles. ለንጉሥ ፡ ዐቢይ: para o Rei grande. 91:14, ወይጸሐፍ ፡ ለሐጕል ፡ ዓለም: e será escrito para a destruição o mundo; ዓለም pode ser o sujeito (o mundo será inscrito para a destruição) ou fazer par com ሐጕል (a destruição do mundo), e o português guarda a ordem do texto. ተግባረ: feito (glossário). ይኔጽሩ: contemplarão, plural com ሰብእ. 91:15, ዓሥርት ፡ ፯እድ: décima, sétima parte [?]; እድ é mão, e também parte e -vezes (ʾəd, p.7/PDF59, aberto em imagem); a leitura na sétima parte da décima semana segue o sentido parte, e o [?] marca a construção; o feminino ዓሥርት não está no verbete (ʿāśər, p.73/PDF125). ወትትገበር ፡ እምትጉሃን: e será feito dos Teguhan, com እም, de; Knibb, executed on the Watchers. ዘይበቍል ፡ እማእከሎሙ ፡ ለመላእክት: que brotará do meio deles, dos anjos (F94); baqʷala é brotar (p.100/PDF152), dito aqui do céu. 91:16, ኃይላተ ፡ ሰማያት: os poderes dos céus (glossário: ኀይል, poder); o primeiro rascunho tinha forças. ፯ምክዕቢተ: sete vezes (məkʿəbita, -fold, p.271/PDF323); [mais] completa a frase. 91:17, አልቦን ፡ ኍልቍ: não têm número, feminino plural, com semanas. ኢትትበሀል: não será dito, não se falará dele. 91:18, ፍናዋተ ፡ ግፍዕኒ: os caminhos da opressão também, com -ኒ. ዘይመጽእ: o que vem, como em 87:3. 91:19, ይትሐጐሉ: com ሐ, ao lado de ይትኀጐሉ em 91:9 e 91:11; o impresso alterna. Variantes (Annotationes de Dillmann, p. 31 impressa / PDF 147, linhas 12 a 29): 91:12, D lê ትገበር por ይትገበር; D lê ጽድቅ, sem ወ (o corpo tem ወጽድቅ); 91:13, AD leem በተፍጻሜታ, sem ወ; E põe እምጽድቅ ፡ ዚአሆሙ antes de አብያተ (observação sobre o aparato: Última letra de እምጽድቅ: parece ቅ; o corpo tem እምጽድቀ. Não se decide entre ቅ e ቀ); 91:14, E omite ኵሉ antes de ምድር; D lê ይኔጽር (o corpo tem ይኔጽሩ); 91:15, AD leem እደ por እድ; BE leem ይበቍል, sem ዘ; 91:16, E lê ቀደማይ (o corpo tem ቀዳማይ) (observação sobre o aparato: A segunda letra parece ደ, não ዳ); B lê ይመጽእ por ይወጽእ; C lê ወይመጽእ (por ይወጽእ); AE leem ሰማይ por ሰማያት; A omite ለዓለም; 91:17, BCD leem አልቦሙ por አልቦን; 91:18, BC põem ደቂቅየ antes de እብለክሙ; 91:19, BC leem በፍኖት por በፍናዋት, nas duas vezes (o lema do aparato termina em ት; o corpo tem በፍናዋተ); E omite ኵሎሙ.
+
+<a id="e91-c01"></a>
+
+### E91-C01: Charles 1906
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 189-193 / PDF 227-231, imagens ampliadas. 91:3, ለኵሎሙ ፡ ውሉዱ ፡ ጽድቀ, a todos os filhos dele, justiça: g e q têm ውሉደ ፡ ጽድቅ, a todos os filhos da justiça, que Charles imprime; m e u só têm ጽድቀ (nota 40, p. 189 / PDF 227). ስምዑ ፡ ደቂቅየ, ouvi, meus filhos: os antigos têm ደቂቀ ፡ ሄኖክ, filhos de Henok (nota 41). 91:4, ወኢትኅበሩ ፡ ምስለ ፡ እለ ፡ በ፪ልብ, e não vos associeis com os que [são] de dois corações: g e u não têm a frase; Charles a põe entre colchetes, como interpolação (feita no grego ou no hebraico original, pergunta ele), e admite, com dúvida, que em g e u ela tenha caído por salto de ልብ a ልብ; todos os outros manuscritos a têm (nota 11, p. 190 / PDF 228). 91:6, ወትትፌጸም ፡ ዲበ ፡ ምድር ፡ ኵሉ ፡ ግብረ ፡ ዐመፃ, e se cumprirá sobre a terra [?] toda obra de injustiça: nos manuscritos de Charles há um verbo depois de ምድር: ወትትአኀዝ ፡ ኵሉ ፡ ግብረ ፡ ዓመፃ, em m e na maior parte de β, que ele imprime; a, d, i, n têm ትትአኀዝ ፡ ኵላ; q e t, ትእኅዝ ፡ ኵሎ; g, ትእዛዝ ፡ ኵሉ (nota 33, p. 190 / PDF 228). A frase fica em duas partes: e se cumprirá sobre a terra, e será segurada toda obra de injustiça, e opressão, e transgressão, em dobro. O ግብረ antes de ግፍዕ é só de β (nota 34). Toca a dúvida geez-91-6: é o verbo que o Lexicon de Dillmann dá como caído da edição dele. 91:7, ወኵሉ ፡ ግብር, e toda obra: os antigos menos q têm በኵሉ ፡ ተግባር, em toda obra, e Charles imprime assim (notas 38 e 39, p. 190 / PDF 228). 91:8, ወአሥራወ ፡ ዐመፃ ... ወይትሐጐሉ, e as raízes da injustiça ... e perecerão: g e q não têm አሥራወ, e Charles diz que talvez com razão; também não têm ወይትሐጐሉ, que todos os outros acrescentam. Charles os segue: será cortada a opressão desde as suas raízes, e a injustiça com a fraude, de debaixo do céu (notas 17 e 18, p. 191 / PDF 229). 91:9, ወኵሉ ፡ ይትወሀብ ፡ ምስለ ፡ አሕዛብ, e tudo será dado com as nações [?]: Charles imprime as mesmas palavras e não registra variante; só u omite a frase (nota 3, p. 191 / PDF 229). Antes de ማኅፈድ, g, u e o, ,b têm ወ, e a torre (nota 20). A dúvida geez-91-9 fica como está. 91:11: Charles põe o versículo inteiro entre colchetes, como interpolação (nota 34, p. 191 / PDF 229). É juízo dele; os manuscritos o têm, e g só não tem o ወ inicial. 91:12, ኵነኔ ፡ ወጽድቅ, julgamento e justiça: g e d não têm o ወ, ኵነኔ ፡ ጽድቅ, julgamento de justiça, expressão que volta em 91:14, e Charles imprime assim (nota 2, p. 192 / PDF 230). 91:15, ዓሥርት ፡ ፯እድ, décima, [na] sétima parte [?]: g não tem o ፯; q o escreve por extenso, ሳብዕት, sétima; m, ወ፯; t, ሰብዓተ (nota 22, p. 192 / PDF 230). Charles imprime እድ, com q, t, u e a, d, h, i, k, o, ,a, ,b; g, m e b, c, e, f, l, n, x têm እዱ (nota 23). ወትትገበር ፡ እምትጉሃን ፡ ወሰማይ ፡ ዘለዓለም, e será feito dos Teguhan, e o céu eterno: a frase não está em g, m, q, u; Charles a põe entre colchetes, na forma de t corrigido e de i, እምትጉሃነ ፡ ሰማይ, dos Teguhan do céu, e diz que ela caiu nos antigos por salto entre fins iguais ou é glosa da linha seguinte; a primeira mão de t e quase todo β têm a forma de Dillmann (nota 24). ዘይበቍል, que brotará: m e u têm ዘይትቤቀል, que se vinga, que Charles imprime; g, t e β menos y têm ይበቍል, que ele julga provável corrupção de ይበቅል, puniu, de q (nota 26). Toca a dúvida geez-91-15.
 
 ## Termos enviados ao glossário
 

@@ -34,5 +34,23 @@
   "motivo": "90:21: HaCohen não tem ል; a impressão (PDF 92, linha 13) traz ለእልኩ (etapa 10, cap90/retificacoes-transcricao.json)",
   "efeito_no_sentido": "corrige a palavra",
   "data": "13/12/2026"
+ },
+ {
+  "capitulo": 90,
+  "versiculo": 11,
+  "forma_recebida": "ወይሠርፉ",
+  "forma_trabalho": "ወይሠርሩ",
+  "contexto": "ወምስለዝ ፡ ኩሉ ፡ እልኩ ፡ አንስርት ፡ ወአውስት ፡ ወቋዓት ፡ ወሆባይ ፡ እስከ ፡ ይእዜ ፡ ይመስጥዎሙ ፡ ለአባግዕ ፡ ወይሠርሩ ፡ ዲቤሆሙ ፡ ወይበልዕዎሙ ፡ ወአባግዕሰ ፡ ያረምሙ ፡ ወዳቤላት ፡ የዐወይዉ ፡ ወይጸርሑ ።",
+  "fonte": "Dillmann 1851, PDF 91, linha 15 do corpo; p. 71 impressa",
+  "passos_F37": [
+   "imagem ampliada: 5x a 14x pelo conferente do lote 8 de Charles (verificacao-lote-08.md; recortes charles/img/c090-v11-a-conf.png e c090-v11-d-conf.png) e reaberta por mim a 5x: a última letra é igual ao ሩ de ሠረሩ (90:8, PDF 91, linha 6 do corpo) e diferente do ፈ de ፈድፋደ (90:7)",
+   "aparato: as Annotationes não tratam de 90:11 (E lê ይሠርሩ em 90:8, onde o corpo tem ሠረሩ)",
+   "dicionário: a forma recebida não está no Leslau, que tem só sarafa, com ሰ (p. 512 / PDF 564); a forma de trabalho é de śarara, ሠረረ, fly, fly forth, leap upon, rush upon, assault (p. 514 / PDF 566, imagem conferida)",
+   "registro: troca X179 em scripts/trocas.py"
+  ],
+  "testemunhos": "HaCohen e LET trazem a forma recebida; Charles 1906 imprime ወይሰርሩ (p. 183 / PDF 221), sem variante",
+  "motivo": "90:11: a impressão traz ወይሠርሩ; o ፉ está só na transcrição recebida (etapa 13b)",
+  "efeito_no_sentido": "tira a dúvida: lançam-se (voam) sobre elas, o mesmo verbo de 90:8",
+  "data": "15/12/2026"
  }
 ]

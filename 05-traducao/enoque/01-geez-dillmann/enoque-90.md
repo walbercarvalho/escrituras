@@ -13,7 +13,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 E vi até o tempo em que assim apascentaram trinta e sete pastores, e completaram todos cada um o seu tempo, como os primeiros; e outros receberam-nas nas suas mãos, para apascentá-las cada um o seu tempo, todos os pastores, cada um o seu tempo.
 
-[Nota E90-N01](#e90-n01)
+[Nota E90-N01](#e90-n01) [Nota E90-C01](#e90-c01)
 
 ## 2
 
@@ -29,7 +29,7 @@ E depois disto vi na visão todas as aves do céu; vieram águias, e aves de rap
 
 E as ovelhas clamaram porque foram devoradas na sua carne pelas aves; e eu clamei e lamentei no meu sono contra aquele pastor que as apascentava, às ovelhas.
 
-[Nota E90-N01](#e90-n01)
+[Nota E90-N01](#e90-n01) [Nota E90-C01](#e90-c01)
 
 ## 4
 
@@ -53,7 +53,7 @@ E vi até o tempo [em que] apascentaram vinte e três pastores, e completaram ca
 
 E pequenos, porém, cordeiros nasceram daquelas ovelhas brancas, e começaram a abrir os seus olhos e a ver, e a clamar às ovelhas.
 
-[Nota E90-N02](#e90-n02)
+[Nota E90-N02](#e90-n02) [Nota E90-C01](#e90-c01)
 
 ## 7
 
@@ -61,7 +61,7 @@ E pequenos, porém, cordeiros nasceram daquelas ovelhas brancas, e começaram a 
 
 E as ovelhas não lhes clamaram, e não deram ouvidos ao que lhes contaram, mas muito ensurdeceram, e escureceram-se nos seus olhos muito e fortemente.
 
-[Nota E90-N02](#e90-n02)
+[Nota E90-N02](#e90-n02) [Nota E90-C01](#e90-c01)
 
 ## 8
 
@@ -85,15 +85,15 @@ E vi até que saíram para eles chifres, para aqueles cordeiros, e os corvos der
 
 E olhou para elas, e abriram-se os olhos delas, e clamou para elas, às ovelhas; e os machos viram-no, e correram todos até ele.
 
-[Nota E90-N02](#e90-n02)
+[Nota E90-N02](#e90-n02) [Nota E90-C01](#e90-c01)
 
 ## 11
 
-ወምስለዝ ፡ ኩሉ ፡ እልኩ ፡ አንስርት ፡ ወአውስት ፡ ወቋዓት ፡ ወሆባይ ፡ እስከ ፡ ይእዜ ፡ ይመስጥዎሙ ፡ ለአባግዕ ፡ ወይሠርፉ ፡ ዲቤሆሙ ፡ ወይበልዕዎሙ ፡ ወአባግዕሰ ፡ ያረምሙ ፡ ወዳቤላት ፡ የዐወይዉ ፡ ወይጸርሑ ።
+ወምስለዝ ፡ ኩሉ ፡ እልኩ ፡ አንስርት ፡ ወአውስት ፡ ወቋዓት ፡ ወሆባይ ፡ እስከ ፡ ይእዜ ፡ ይመስጥዎሙ ፡ ለአባግዕ ፡ ወይሠርሩ ፡ ዲቤሆሙ ፡ ወይበልዕዎሙ ፡ ወአባግዕሰ ፡ ያረምሙ ፡ ወዳቤላት ፡ የዐወይዉ ፡ ወይጸርሑ ።
 
-E com isto todas aquelas águias, e aves de rapina, e corvos, e milhafres até agora arrebatam-nas, às ovelhas, e lançam-se [?] sobre elas, e devoram-nas; e as ovelhas, porém, ficam caladas, e os machos lamentam e clamam.
+E com isto todas aquelas águias, e aves de rapina, e corvos, e milhafres até agora arrebatam-nas, às ovelhas, e lançam-se sobre elas, e devoram-nas; e as ovelhas, porém, ficam caladas, e os machos lamentam e clamam.
 
-[Nota E90-N02](#e90-n02)
+[Nota E90-N02](#e90-n02) [Nota E90-C01](#e90-c01)
 
 ## 12
 
@@ -117,7 +117,7 @@ E vi-os até que vieram os pastores, e as águias, e aquelas aves de rapina, e m
 
 E vi até que veio aquele homem que escreveu os nomes deles, dos pastores, e faz subir diante dele, do Senhor das ovelhas; e ele ajudou-o, e mostrou-lhe tudo: desceu o seu auxílio para aquele macho.
 
-[Nota E90-N03](#e90-n03)
+[Nota E90-N03](#e90-n03) [Nota E90-C01](#e90-c01)
 
 ## 15
 
@@ -133,7 +133,7 @@ E vi até que veio até eles aquele Senhor das ovelhas com ira, e os que o viram
 
 Todas as águias, e aves de rapina, e corvos, e milhafres reuniram-se, e trouxeram consigo todas as ovelhas do campo, e vieram todos juntos, e ajudaram-se uns aos outros para despedaçá-lo, àquele chifre do macho.
 
-[Nota E90-N03](#e90-n03)
+[Nota E90-N03](#e90-n03) [Nota E90-C01](#e90-c01)
 
 ## 17
 
@@ -165,7 +165,7 @@ E vi até que foi dada às ovelhas uma espada grande, e saíram as ovelhas contr
 
 E vi até que um trono foi construído na terra agradável, e sentou-se sobre ele o Senhor das ovelhas, e tomou todos os livros selados, e abriu-os, àqueles livros, diante do Senhor das ovelhas.
 
-[Nota E90-N04](#e90-n04)
+[Nota E90-N04](#e90-n04) [Nota E90-C01](#e90-c01)
 
 ## 21
 
@@ -173,7 +173,7 @@ E vi até que um trono foi construído na terra agradável, e sentou-se sobre el
 
 E chamou-os, o Senhor, àqueles sete brancos primeiros, e ordenou que trouxessem diante dele, a começar pela estrela primeira que vai à frente daquelas estrelas cujas vergonhas [eram] como as vergonhas dos cavalos, e a estrela primeira que caiu antes; e trouxeram-nos, a todos, diante dele.
 
-[Nota E90-N04](#e90-n04)
+[Nota E90-N04](#e90-n04) [Nota E90-C01](#e90-c01)
 
 ## 22
 
@@ -229,7 +229,7 @@ E vi-as, àquelas ovelhas, ardendo, e os ossos delas ardendo.
 
 E pus-me de pé a olhar até que a enrolou [?], àquela casa velha, e tiraram todas as colunas, e todas as plantas [?] e a beleza daquela casa foram enroladas com ela, e tiraram-na, e lançaram-na num lugar à direita da terra.
 
-[Nota E90-N05](#e90-n05)
+[Nota E90-N05](#e90-n05) [Nota E90-C01](#e90-c01)
 
 ## 29
 
@@ -237,7 +237,7 @@ E pus-me de pé a olhar até que a enrolou [?], àquela casa velha, e tiraram to
 
 E vi o Senhor das ovelhas até que trouxe uma casa nova e maior e mais alta do que aquela primeira, e levantou-a no lugar da primeira que fora enrolada; e todas as colunas dela [eram] novas, e a beleza dela nova e maior do que a primeira, a velha, que tirou; e todas as ovelhas [estavam] no meio dela.
 
-[Nota E90-N05](#e90-n05)
+[Nota E90-N05](#e90-n05) [Nota E90-C01](#e90-c01)
 
 ## 30
 
@@ -253,7 +253,7 @@ E vi-as, a todas as ovelhas que restaram, e todos os animais que [estão] sobre 
 
 E depois disso aqueles três que vestem branco, e tomaram-me pela minha mão, os que antes me fizeram subir, e a mão dele, daquele macho, segurando-me, fizeram-me subir e puseram-me no meio delas, daquelas ovelhas, antes que houvesse o julgamento.
 
-[Nota E90-N05](#e90-n05)
+[Nota E90-N05](#e90-n05) [Nota E90-C01](#e90-c01)
 
 ## 32
 
@@ -277,7 +277,7 @@ E todos os que pereceram e se dispersaram, e todos os animais selvagens do campo
 
 E vi até que a depuseram, àquela espada que foi dada às ovelhas, e fizeram-na voltar para a casa dele, e selou-a diante da face dele, do Senhor; e todas as ovelhas foram encerradas naquela casa, e não as continha.
 
-[Nota E90-N05](#e90-n05)
+[Nota E90-N05](#e90-n05) [Nota E90-C01](#e90-c01)
 
 ## 35
 
@@ -309,7 +309,7 @@ E vi que nasceu um boi branco, e os chifres dele [eram] grandes, e todos os anim
 
 E vi até que foram mudadas todas as espécies deles, e tornaram-se todos bois brancos; e o primeiro no meio deles tornou-se uma palavra [?], e aquela palavra [?] tornou-se um animal grande, e havia na sua cabeça chifres grandes e pretos; e o Senhor das ovelhas alegrou-se por eles e por todos os bois.
 
-[Nota E90-N06](#e90-n06)
+[Nota E90-N06](#e90-n06) [Nota E90-C01](#e90-c01)
 
 ## 39
 
@@ -333,7 +333,7 @@ E esta é a visão que vi enquanto dormia; e acordei, e bendisse-o, ao Senhor da
 
 E depois disso chorei um grande choro, e as minhas lágrimas não pararam, até que não pude suportar, quando vejo, descem sobre aquilo que vi; porque tudo virá e se cumprirá, e tudo, cada um na sua parte, as obras dos humanos, apareceu a mim.
 
-[Nota E90-N06](#e90-n06)
+[Nota E90-N06](#e90-n06) [Nota E90-C01](#e90-c01)
 
 ## 42
 
@@ -355,7 +355,7 @@ E naquela noite lembrei-me dele, do meu sonho primeiro, e por causa dele chorei 
 
 ### E90-N02: 90:6-12, os cordeiros e o chifre
 
-90:6, መሐስዓት: cordeiros; o glossário tem cabrito para መሐስዕ (maḥsəʿ, Leslau p.337/PDF389), e aqui, nascidos de ovelhas brancas, o português varia para cordeiros; Knibb, lambs. ጸዓድው: brancas, plural. 90:7, ኢጸርሕዎሙ: não lhes clamaram, perfeito com sufixo. ወኢያፅምኡ: e não deram ouvidos (ʾaḍmaʿa, listen, give ear, p.149/PDF201). ተጸመሙ: ensurdeceram. ወኀያለ: e fortemente, acusativo adverbial. 90:8, ወአኀዝዎ ፡ ለ፩እምእልኩ ፡ መሐስዕ: e agarraram-no, a um daqueles cordeiros (F94). ወቀጥቀጥዎሙ ፡ ለአባግዕ: e despedaçaram-nas, às ovelhas. 90:9, ወጽአ ፡ ሎሙ ፡ አቅርነት: saíram para eles chifres, com o verbo no singular; አቅርነት, grafia do impresso, e logo depois አቅርንት (qarn, pl. ʾaqrənt, horn, p.442/PDF494). በቈለ: brotou. ፩እምእልኩ ፡ አባግዕ: [em] uma daquelas ovelhas; o texto não tem preposição. 90:10, ዳቤላት: os machos (F105); Knibb, the rams. 90:11, ወይሠርፉ ፡ ዲቤሆሙ: e lançam-se [?] sobre elas; a forma ይሠርፉ não foi achada no Leslau, que tem só sarafa, com ሰ, perfurar (p.512/PDF564, só pelo OCR); Knibb, flying upon them, como se lesse ይሠርሩ, voam; fica a dúvida. 90:12, ይትጋደሉ ፡ ወይትበአሱ: lutam e combatem (tagādala, p.182/PDF234, só pelo OCR; tabāʾasa, fight with one another, struggle, p.82/PDF134). ያእትቱ: remover (89:70). Variantes (Annotationes de Dillmann, pp. 30 e 31 impressas / PDF 146, linha 5, a PDF 147, linha 9): 90:6, AE leem ወንኡሳት em vez de ወንኡሳንሰ.; D traz ወንኡሳን sem ሰ.; AE invertem: ይክሥቱ ፡ አዕይንቲሆሙ (no corpo, አዕይንቲሆሙ ፡ ይክሥቱ).; 90:7, A lê ወአባግዕሰ (no corpo, ወአባግዕ).; E lê ወኢያፅምእዎሙ (no corpo, ወኢያፅምኡ).; B lê ወኀያላን (no corpo, ወኀያለ). (leitura incerta no aparato: a segunda letra pode ser ኀ ou ነ; a última parece ን); 90:8, A traz ርኢኩ sem ወ.; E lê ይሠርሩ (no corpo, ሠረሩ).; 90:9, B lê ወቈዓት (no corpo, ወቋዓት). (leitura incerta no aparato: a segunda letra é ቀ com um anel embaixo, à direita da haste, lido como ቈ; pode ser ቆ); A omite ፩. (leitura incerta no aparato: o aparato não diz qual dos dois ፩ do versículo; a nota segue na linha 14); A traz ዐቢይ ፡ ቀርነ (no corpo, ቀርን ፡ ዐቢይ). (leitura incerta no aparato: a última letra de ዐቢይ pode ser ይ ou ዩ); 90:10, E lê ለቦሙ em vez de ቦሙ.; ADE invertem: ኀቤሁ ፡ ኵሎሙ (no corpo, ኵሎሙ ፡ ኀቤሁ). (leitura incerta no aparato: a letra b está no fim da linha 14 e a nota segue na linha 15); 90:12, E lê ምስሌሆን (no corpo, ምስሌሁ).; A insere ኀቤሆሙ depois de ወፈቀዱ..
+90:6, መሐስዓት: cordeiros; o glossário tem cabrito para መሐስዕ (maḥsəʿ, Leslau p.337/PDF389), e aqui, nascidos de ovelhas brancas, o português varia para cordeiros; Knibb, lambs. ጸዓድው: brancas, plural. 90:7, ኢጸርሕዎሙ: não lhes clamaram, perfeito com sufixo. ወኢያፅምኡ: e não deram ouvidos (ʾaḍmaʿa, listen, give ear, p.149/PDF201). ተጸመሙ: ensurdeceram. ወኀያለ: e fortemente, acusativo adverbial. 90:8, ወአኀዝዎ ፡ ለ፩እምእልኩ ፡ መሐስዕ: e agarraram-no, a um daqueles cordeiros (F94). ወቀጥቀጥዎሙ ፡ ለአባግዕ: e despedaçaram-nas, às ovelhas. 90:9, ወጽአ ፡ ሎሙ ፡ አቅርነት: saíram para eles chifres, com o verbo no singular; አቅርነት, grafia do impresso, e logo depois አቅርንት (qarn, pl. ʾaqrənt, horn, p.442/PDF494). በቈለ: brotou. ፩እምእልኩ ፡ አባግዕ: [em] uma daquelas ovelhas; o texto não tem preposição. 90:10, ዳቤላት: os machos (F105); Knibb, the rams. 90:11, ወይሠርሩ ፡ ዲቤሆሙ: e lançam-se sobre elas; o impresso de Dillmann (PDF 91, linha 15 do corpo) traz ወይሠርሩ, com o mesmo ሩ de ሠረሩ (90:8), e a transcrição recebida tinha ወይሠርፉ, forma que o Leslau não registra; troca X179 (F37, etapa 13b, cap90/retificacoes-transcricao.json). śarara, ሠረረ, fly, leap upon, rush upon, assault (Leslau p.514/PDF566); Charles 1906 imprime ወይሰርሩ (p.183/PDF221); Knibb, flying upon them. 90:12, ይትጋደሉ ፡ ወይትበአሱ: lutam e combatem (tagādala, p.182/PDF234, só pelo OCR; tabāʾasa, fight with one another, struggle, p.82/PDF134). ያእትቱ: remover (89:70). Variantes (Annotationes de Dillmann, pp. 30 e 31 impressas / PDF 146, linha 5, a PDF 147, linha 9): 90:6, AE leem ወንኡሳት em vez de ወንኡሳንሰ.; D traz ወንኡሳን sem ሰ.; AE invertem: ይክሥቱ ፡ አዕይንቲሆሙ (no corpo, አዕይንቲሆሙ ፡ ይክሥቱ).; 90:7, A lê ወአባግዕሰ (no corpo, ወአባግዕ).; E lê ወኢያፅምእዎሙ (no corpo, ወኢያፅምኡ).; B lê ወኀያላን (no corpo, ወኀያለ). (leitura incerta no aparato: a segunda letra pode ser ኀ ou ነ; a última parece ን); 90:8, A traz ርኢኩ sem ወ.; E lê ይሠርሩ (no corpo, ሠረሩ).; 90:9, B lê ወቈዓት (no corpo, ወቋዓት). (leitura incerta no aparato: a segunda letra é ቀ com um anel embaixo, à direita da haste, lido como ቈ; pode ser ቆ); A omite ፩. (leitura incerta no aparato: o aparato não diz qual dos dois ፩ do versículo; a nota segue na linha 14); A traz ዐቢይ ፡ ቀርነ (no corpo, ቀርን ፡ ዐቢይ). (leitura incerta no aparato: a última letra de ዐቢይ pode ser ይ ou ዩ); 90:10, E lê ለቦሙ em vez de ቦሙ.; ADE invertem: ኀቤሁ ፡ ኵሎሙ (no corpo, ኵሎሙ ፡ ኀቤሁ). (leitura incerta no aparato: a letra b está no fim da linha 14 e a nota segue na linha 15); 90:12, E lê ምስሌሆን (no corpo, ምስሌሁ).; A insere ኀቤሆሙ depois de ወፈቀዱ..
 
 <a id="e90-n03"></a>
 
@@ -380,6 +380,12 @@ E naquela noite lembrei-me dele, do meu sonho primeiro, e por causa dele chorei 
 ### E90-N06: 90:37-42, o boi branco e o fim do sonho
 
 90:37, ፩ላህም ፡ ጸዐዳ: um boi branco (F103). 90:38, ተወለጠ ፡ ኵሉ ፡ አዝማዲሆሙ: foram mudadas todas as espécies deles, com o verbo no singular (zamad, kind, species, Leslau p.638/PDF690, só pelo OCR). ኮነ ፡ ነገረ ... ወውእቱ ፡ ነገር: tornou-se uma palavra [?], e aquela palavra [?]; ነገር é palavra, coisa (F80; 83:5); no texto de Dillmann a passagem diz isto, e o sentido é obscuro: um animal que se torna palavra e uma palavra que se torna animal grande com chifres pretos. Knibb traz wild-ox, leitura que não está no ge'ez impresso; outras traduções supõem um nome de animal deformado na transmissão. A dúvida fica visível. E põe ኮነ ፡ ነገረ antes de በማእከሎሙ, e A põe ኮነ. 90:41, ኢክህልኩ ፡ ተዕግሦተ: não pude suportar (taʿaggaśa, bear patiently, endure, Leslau p.59/PDF111, só pelo OCR). ሶበ ፡ እሬኢ ፡ ይወርዱ: quando vejo, descem; ይወርዱ é 3ª pessoa do plural sem sujeito expresso, e o sujeito são as lágrimas; Knibb, When I looked, they ran down. ዲበ ፡ ዝኩ ፡ ዘርኢኩ: sobre aquilo que vi, por causa do que vi. በበ ፡ ክፍሉ: cada um na sua parte (glossário: parte). ምግባረ ፡ ሰብእ: as obras dos humanos (glossário: obra). ተርእየ ፡ ሊተ: apareceu a mim, singular. 90:42, ወተሀወኩ: e perturbei-me; o glossário tem ser sacudido para ተሀውከ; aqui o sujeito é Henok, e o português varia. Variantes (Annotationes de Dillmann, pp. 30 e 31 impressas / PDF 146, linha 5, a PDF 147, linha 9): 90:37, E omite ፩.; E lê ወኵሉ em vez de ወኵሎሙ.; BC leem ወኵሎሙ em vez de ወኵሉ.; 90:38, C lê ወቀዳሚ (no corpo, ወቀዳማዊ). (leitura incerta no aparato: a última letra, no começo da linha 6, é ማ com o pé curvo, lida como ሚ; pode ser ሜ); A põe ኮነ antes de በማእከሎሙ.; E põe ኮነ ፡ ነገረ antes de በማእከሎሙ.; E lê ወበውስተ em vez de ወቦ ፡ ውስተ.; A lê ኵሉ em vez de ኵሎሙ.; 90:41, D traz እምኔሁ sem ወ.; E lê ምግባረ ፡ ለሰብእ (no corpo, ምግባረ ፡ ሰብእ).; 90:42, AD trazem በይእቲ sem ወ.; C lê ተዘከርክዋ (no corpo, ተዘከርክዎ). (leitura incerta no aparato: a última letra é ወ com uma haste reta para baixo no meio, lida como ዋ; ዎ neste tipo tem cauda curva); E lê ወበእንቲአሆሙ (no corpo, ወበእንቲአሁ).; AE leem ወተሀውኩ (no corpo, ወተሀወኩ)..
+
+<a id="e90-c01"></a>
+
+### E90-C01: Charles 1906
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 181-189 / PDF 219-227, imagens ampliadas. 90:1, ፴ወ፯, trinta e sete: é o número de g, t e de β menos k, y; m omite o número; q tem ሠሉስ ፡ ወ፯, e u, እስከ ፡ ሠሉስ ፡ ወ፯; k e y têm ፴ወ e outro algarismo, que a imagem não deixa distinguir com segurança. Charles julga todos corrompidos e diz que se deve ler ፴ወ፭, trinta e cinco (nota 37, p. 181 / PDF 219). É correção dele, sem manuscrito. 90:3, ወአነ ፡ ጸራሕኩ, e eu clamei: é a leitura de t e β (ጸራኅኩ). g, q e u têm ነጸርኩ, olhei, que Charles imprime, e m tem ርኢኩ, vi (nota 22, p. 182 / PDF 220). 90:6, ወንኡሳንሰ, e pequenos, porém: é a leitura de b, c, x; a, e, h, k, n, p, v, w têm ንኡሳት; d, i, l, o, y, ,a, ,b, ንኡሳን. Todos os antigos têm ወነዋ, e eis que, e Charles imprime ወነዋ ፡ መኀስእት ፡ ተወልዱ, e eis que cordeiros nasceram (nota 43, p. 182 / PDF 220). 90:7, ወአባግዕ ፡ ኢጸርሕዎሙ, e as ovelhas não lhes clamaram: é o texto de β. Nos antigos não há as ovelhas, e o verbo varia: q, ጸርኅዎሙ, clamaram a elas, sem negação; g, ኢይጸርኅዎሙ; t, ኢሰምዕዎሙ, não os ouviram; u omite; m, አስርኅዎሙ, que Charles imprime, do causativo que o Leslau registra como ʾasrəḥa, cansar, atormentar, afligir (s.v. sarḥa, p. 513 / PDF 565). Charles pensa que talvez se deva ler o imperfeito ያሰርኅዎሙ, para o qual apontam g, i, l (corrigido) e n, e julga as outras leituras corrupções nascidas de um ኢ posto por engano; em β a corrupção foi adiante e introduziu አባግዕ (nota 2, p. 183 / PDF 221). ዘነገርዎሙ é de β; os antigos menos g têm ነገሮሙ, sem o relativo (nota 3). No fim do versículo, ወኀያለ, fortemente, é ወኀየሉ em g e m, que Charles imprime com sinal de corrupção (nota 8). 90:10, ወተፈትሐ ፡ አዕይንቲሆሙ, e abriram-se os olhos delas: Charles põe a frase entre colchetes, como repetição do fim de 90:9, onde g, m e t acrescentam ወርእየ ፡ አዕይንቲሆሙ; u não a tem (notas 24 e 26, p. 183 / PDF 221). 90:11, ወይሠርፉ ፡ ዲቤሆሙ (forma da transcrição recebida), e lançam-se sobre elas: Charles imprime ወይሰርሩ ፡ ዲቤሆሙ, com ር no fim, o mesmo verbo de 90:8 (ሰረሩ ፡ ዲበ), e não registra variante além da omissão das duas palavras em u (nota 5, p. 183 / PDF 221). O impresso de Dillmann 1851 também tem ሩ no fim: ampliada a 14x, a última letra de ወይሠርሩ (p. 71 impressa / PDF 91) é igual à de ሠረሩ, de 90:8, na mesma página, e diferente do ፈ de ፈድፋደ, de 90:7; o ፉ está só na transcrição recebida. O Leslau dá para sarara voar, lançar-se, saltar sobre, atacar (fly, fly forth, leap upon, rush upon, assault; p. 514 / PDF 566). Com isso, a troca para ወይሠርሩ foi feita no texto de trabalho (F37, X179) e a dúvida geez-90-11 ficou resolvida. 90:14, ረድኦ ፡ ወአርአዮ ፡ ኵሎ ፡ ወረደ ፡ ረድኤቱ, ajudou-o, e mostrou-lhe tudo: desceu o seu auxílio: g tem a mais ወአድኀኖ, e salvou-o, e ለረድኤቱ, para o auxílio dele; Charles segue g e emenda ወረደ, desceu, para መራደ, que iguala ao grego ὁρμή ou ὅρμημα, investida (notas 24, 26 e 27, p. 184 / PDF 222). É emenda dele. 90:16, ወአምጽኡ ፡ ምስሌሆሙ ፡ ኵሎ ፡ አባግዐ ፡ ገዳም, e trouxeram consigo todas as ovelhas do campo: g e q têm ወመጽኡ, e vieram com eles, e Charles imprime assim, com ኵሉ, no nominativo, só de g (notas 36 e 37, p. 184 / PDF 222). Em b, d, n, x e na margem de h, no lugar de ovelhas está አዕዱግ, jumentos (nota 38). 90:20, ወነሥአ ፡ ኵሎ ፡ መጻሕፍተ, e tomou todos os livros: Charles julga ኵሎ corrompido de ካልኡ, o outro: e o outro tomou os livros selados e abriu-os diante do Senhor das ovelhas (nota 25, p. 185 / PDF 223). É correção dele, sem manuscrito. 90:21, ለእልኩ ፡ ፯ጸዓድው, àqueles sete brancos: os antigos têm ሰብእ, homens, antes do número, e Charles imprime ለዝኩ ፡ ሰብእ ፡ ፯ጸዓድው; β não tem a palavra (nota 31, p. 185 / PDF 223). ወለኮከብ ፡ ቀዳማዊ ፡ ዘወድቀ ፡ ቅድመ, e a estrela primeira que caiu antes: Charles põe a frase entre colchetes, como repetição; u não a tem, e g tem ዘወፅአ, que saiu (nota 39). 90:28, ጠምዖ, enrolou [?]: é a leitura da maior parte dos manuscritos; n e p têm ጠወሞ, que Charles imprime com sinal de corrupção; y, ጠውሞ; m, ተሰጥመ; Dillmann propôs ጦሞ, e Charles diz que se deve ler ጦምዎ, no plural (nota 1, p. 187 / PDF 225), do verbo ṭoma, ṭawama, dobrar, enrolar, o mesmo de ተጠውመ adiante (Leslau p. 599 / PDF 651, imagem do verbete conferida). ተክሉ, plantas [?]: g tem o plural አትክልቱ, que Charles imprime; q, ትኩል (nota 6); em 90:29, t e b, n, x acrescentam ወተክላ ፡ ሐዲስ, e a planta dela nova, depois das colunas novas (nota 20). Toca as dúvidas geez-90-28a e geez-90-28b. 90:29, ወኵሎሙ ፡ አባግዕ ፡ ማእከላ, e todas as ovelhas [estavam] no meio dela: m e b, e, f, h, n, p, v, x têm ወእግዚአ, e o Senhor das ovelhas [estava] no meio dela (m sem ወ). Como g e m, os principais representantes das duas leituras, não têm o ወ, Charles julga possível ligar a frase à anterior, emendando para አባግዐ e እማእከላ: [a casa] da qual ele tinha feito sair todas as ovelhas (nota 24, p. 187 / PDF 225). A emenda é sugestão dele; no texto ele imprime como Dillmann. 90:31, እለ ፡ ቀዲሙ ፡ አዕረጉኒ, os que antes me fizeram subir: Charles põe a frase entre colchetes, como glosa explicativa (nota 39, p. 187 / PDF 225). 90:34, ተዐጽዉ, foram encerradas: g tem ተጸውዑ, foram chamadas, com as mesmas letras em outra ordem, e Charles imprime assim; t, h e n têm ተዓፀዉ, e os outros, ተዐጽዉ (nota 18, p. 188 / PDF 226). 90:38, ኮነ ፡ ነገረ, tornou-se uma palavra [?]: Charles marca ነገር como corrompido e explica que o tradutor etíope achou no grego ῥήμ, transliteração do hebraico רְאֵם, boi selvagem, e o tomou por ῥῆμα, palavra; Goldschmidt supõe um hebraico טלה, cordeiro, corrompido em מלה, palavra, o que para Charles tornaria o texto absurdo (nota 38, p. 188 / PDF 226). Nos antigos a ordem é ኮነ ፡ ማእከሎሙ ፡ ነገር, com ነገር no nominativo. No fim, para ዲቤሆሙ, por eles, espera-se ዲቤሁ, por ele, como Beer notou (nota 4, p. 189 / PDF 227). Toca a dúvida geez-90-38. 90:41, ሶበ ፡ እሬኢ ፡ ይወርዱ, quando vejo, descem: g tem እሉ, estas, antes do verbo, e Charles imprime እሉ ፡ ይወርዱ, estas descem (as lágrimas); m tem እለ; q e t, አላ, mas; β menos n não tem a palavra; m, q, t e u não têm እሬኢ, vejo (notas 20 e 21, p. 189 / PDF 227).
 
 ## Termos enviados ao glossário
 

@@ -362,7 +362,9 @@ EXTRA = [(40, "ርኢኢኩ", "ርኢኩ", "X01",
          (108, "ተረክብ ፡ ያፈቅርዎ", "ተረክቡ ፡ ያፈቅርዎ", "X177",
           "108:10: HaCohen tem ተረክብ; a impressão (PDF 112, linha 30) traz ተረክቡ, ቡ (etapa 11, cap108/retificacoes-transcricao.json)"),
          (108, "፲፩", "፩፩", "X178",
-          "108:12: HaCohen tem ፲፩; a impressão (PDF 113, linha 4) traz ፩፩, dois ፩ sob um traço só (etapa 11, cap108/retificacoes-transcricao.json)")]
+          "108:12: HaCohen tem ፲፩; a impressão (PDF 113, linha 4) traz ፩፩, dois ፩ sob um traço só (etapa 11, cap108/retificacoes-transcricao.json)"),
+         (90, "ወይሠርፉ", "ወይሠርሩ", "X179",
+          "90:11: HaCohen tem ወይሠርፉ; a impressão (PDF 91, linha 15 do corpo; p. 71 impressa) traz ወይሠርሩ, com o mesmo ሩ de ሠረሩ (90:8, PDF 91, linha 6); Charles 1906 também (etapa 13b, cap90/retificacoes-transcricao.json)")]
 
 def trocas(cap, t):
     """Lista de (ini, fim, forma_trabalho, id) no texto t de HaCohen do capítulo, em ordem."""

@@ -29,7 +29,7 @@ E começou Henok, e disse ao seu filho Matusala: A ti te digo, meu filho: ouve a
 
 Antes de eu tomar a tua mãe, Edna (እድና), vi em visão no meu leito, e eis que saiu um boi da terra, e era aquele boi branco; e depois dele saiu uma bezerra fêmea, uma, e com ela saiu outro bezerro, e um deles era preto, e um vermelho.
 
-[Nota E85-N01](#e85-n01)
+[Nota E85-N01](#e85-n01) [Nota E85-C01](#e85-c01)
 
 ## 4
 
@@ -53,7 +53,7 @@ E aquele bezerro preto cresceu, e veio com ele aquela bezerra fêmea, e vi que d
 
 E aquela novilha fêmea, aquela primeira, saiu de diante da face daquele boi, o primeiro; procurou-o, àquele bezerro vermelho, e não o achou, e lamentou então lamentos grandes, e procurou-o.
 
-[Nota E85-N02](#e85-n02)
+[Nota E85-N02](#e85-n02) [Nota E85-C01](#e85-c01)
 
 ## 7
 
@@ -61,7 +61,7 @@ E aquela novilha fêmea, aquela primeira, saiu de diante da face daquele boi, o 
 
 E vi até que veio aquele boi primeiro a ela, e a fez calar, e desde aquele tempo não clamou.
 
-[Nota E85-N02](#e85-n02)
+[Nota E85-N02](#e85-n02) [Nota E85-C01](#e85-c01)
 
 ## 8
 
@@ -69,7 +69,7 @@ E vi até que veio aquele boi primeiro a ela, e a fez calar, e desde aquele temp
 
 E depois disto pariu outro boi branco, e depois dele pariu bois muitos e novilhas pretos.
 
-[Nota E85-N03](#e85-n03)
+[Nota E85-N03](#e85-n03) [Nota E85-C01](#e85-c01)
 
 ## 9
 
@@ -106,6 +106,12 @@ E começaram a gerar bois muitos brancos, e os que se lhes assemelhavam, e segui
 ### E85-N03: 85:8-10, os bois brancos
 
 85:8, ወለደት: pariu, 3ª f. sg.: a novilha. ወዕጐልት ፡ ጸሊማነ: e novilhas pretos; HaCohen tem ወዕጐተ, o impresso ወዕጐልት (X126); ዕጐልት vale aqui como plural, sem marca; ጸሊማነ, masculino plural, pode qualificar os dois nomes, e o português põe o adjetivo no masculino depois dos dois. 85:9, ዝኩ ፡ ሶር ፡ ጸዐዳ: aquele touro branco, no nominativo: é o sujeito de ልህቀ, cresceu, e não o objeto de ርኢኩ; daí os dois-pontos depois de no meu sono; C traz o acusativo ሶረ. ሶር: touro (sor I, ox, bull, p.511/PDF563), distinto de ላህም (F103). ወከመዝ ፡ ልህቀ: e assim cresceu. ጸዐዳ: invariável, com nome plural. 85:10, ይመስልዎሙ: HaCohen não tem ል, e o impresso traz ይመስልዎሙ (X127), como ይመስልዎ em 85:9. ወተለዎ ፡ ፩ለካልኡ: e seguiu um ao outro, verbo singular; D ወተለዉ, plural. Variantes (Annotationes de Dillmann, p. 27 impressa / PDF 143, linhas 4 a 10): 85:9, C lê ሶረ por ሶር; B sem ወ (ከመዝ); AE leem ሶር por ሶረ; 85:10, D lê ወተለዉ por ወተለዎ.
+
+<a id="e85-c01"></a>
+
+### E85-C01: Charles 1906
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 163-164 / PDF 201-202, imagens ampliadas. 85:3, ወምስሌሃ ፡ ወጽአ ፡ ካልእ ፡ ጣዕዋ, e com ela saiu outro bezerro: g e n têm ወፅኡ ፡ ክልኤቱ ፡ ጣዕዋ, saíram dois bezerros, e Charles imprime assim; q tem ወወፅአ, e t, ካልአ (notas 29 e 30, p. 163 / PDF 201). 85:6, ወአውየወት ፡ ሶቤሃ, e lamentou então: g tem ኀቤሁ, junto a ele, que Charles imprime, e q tem ዲቤሁ, sobre ele; ሶቤሃ é de m, t e β, e u não tem a palavra (nota 19, p. 164 / PDF 202). 85:7, ኢጸርሐት, não clamou: m, c e i têm ወ no lugar da negação, ወጸርሐት, e clamou; u omite; Charles imprime a negação (nota 28, p. 164 / PDF 202). 85:8, ካልአ ፡ ላህመ, outro boi: g e q têm ክልኤ, dois, e u escreve ፪ depois de ላህመ; Charles imprime ካልአ, com m, t e β (nota 29, p. 164 / PDF 202).
 
 ## Termos enviados ao glossário
 
