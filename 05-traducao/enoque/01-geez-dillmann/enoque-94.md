@@ -13,7 +13,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 E agora vos digo, meus filhos: amai-a, à justiça, e nela andai; porque os caminhos da justiça, convém que os recebam; e os caminhos da injustiça depressa perecerão e diminuirão.
 
-[Nota E94-N01](#e94-n01)
+[Nota E94-N01](#e94-n01) [Nota E94-C01](#e94-c01)
 
 ## 2
 
@@ -29,7 +29,7 @@ E a humanos certos de [uma] geração serão revelados os caminhos da opressão 
 
 E agora a vós digo, aos justos: não andeis no caminho mau e [de] opressão, e não nos caminhos da morte, e não vos aproximeis deles, para que não pereçais.
 
-[Nota E94-N01](#e94-n01)
+[Nota E94-N01](#e94-n01) [Nota E94-C01](#e94-c01)
 
 ## 4
 
@@ -45,7 +45,7 @@ Mas desejai e escolhei para vós a justiça e uma vida escolhida, e andai nos ca
 
 E [que] retenhais no pensamento do vosso coração, e não seja apagada a minha palavra do vosso coração; porque sei que os tentarão os pecadores, aos humanos, para que façam sabedoria má; e todo lugar não se achará para ela, e toda tentação não diminuirá.
 
-[Nota E94-N01](#e94-n01)
+[Nota E94-N01](#e94-n01) [Nota E94-C01](#e94-c01)
 
 ## 6
 
@@ -61,7 +61,7 @@ Ai deles, dos que a constroem, à injustiça, e à opressão, e a fundam, à fra
 
 Ai deles, dos que constroem as casas deles com pecado; porque desde todo o fundamento deles serão derrubados, e pela espada cairão; e os que o adquirem, ao ouro e à prata, no julgamento depressa perecerão.
 
-[Nota E94-N02](#e94-n02)
+[Nota E94-N02](#e94-n02) [Nota E94-C01](#e94-c01)
 
 ## 8
 
@@ -108,6 +108,12 @@ E os vossos justos, naqueles dias, serão opróbrio para os pecadores e para os 
 ### E94-N02: 94:6-11, os ais
 
 94:6, የሐንጽዋ ፡ ለዐመፃ: a constroem, à injustiça (F94). ወይሳርርዋ ፡ ለጕሕሉት: e a fundam, à fraude; o verbo vem com ሳ, onde o Leslau grafa ሣረረ (śārara, p.534/PDF586). ይትነሠቱ: serão derrubados (tanaśta, p.404/PDF456). 94:7, መሰረቶሙ: o fundamento deles, singular, com ሰ onde o Leslau grafa መሠረት (p.369/PDF421). ያጠርይዎ ፡ ለወርቅ: o adquirem, ao ouro (F94). 94:8, አብዕልት: ricos (bāʿl, pl. ʾabʿəlt, p.84/PDF136). ተወከልክሙ: confiastes. ለልዑል ፡ ኢተዘከርክምዎ: do Altíssimo não vos lembrastes, dele; o nome vem antes com ለ e o sufixo o retoma. 94:9, ገበርክምዋ ፡ ለጽርፈት: fizeste-la, à blasfêmia (F94); é o perfeito de 2ª m. pl., fizestes, com o pronome a. ወድልዋነ ፡ ኮንክሙ: e preparados vos tornastes; ድልው é pronto, preparado (glossário). ክዕወተ ፡ ደም: derramamento de sangue (kəʿwata dam, bloodshed, p.272/PDF324). 94:10, ይገፈትዐክሙ: vos derrubará (gaftəʿa, overturn, cast down, p.184/PDF236). ድቀትክሙ: a vossa queda (dəqat, p.604/PDF656). 94:11, ወጻድቃነ ፡ ዚአክሙ: e os vossos justos; Knibb, your righteousness, como se lesse o nome abstrato; o impresso tem o plural de ጻድቅ. ጽእለተ: opróbrio; o Leslau e Dillmann grafam ጽዕለት (ṣəʿlat, reproach, ignominy, p.543/PDF595). Variantes (Annotationes de Dillmann, p. 32 impressa / PDF 148, linhas 20 a 26): 94:7, BC leem ያጠርይዋ (o corpo tem ያጠርይዎ); 94:8, No códice A as oito últimas palavras do versículo aparecem duas vezes; 94:9, BCDE leem ገበርክምዎ (o corpo tem ገበርክምዋ); A lê ወዕለተ pelo segundo ወለዕለተ; 94:10, C lê ይገፍትዐክሙ (o corpo tem ይገፈትዐክሙ); 94:11, D lê ዘይከውኑ por ይከውኑ.
+
+<a id="e94-c01"></a>
+
+### E94-C01: Charles 1906
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 197-198 / PDF 235-236, imagens ampliadas. 94:1, ይደሉ ፡ ይትወከፍዎሙ, convém que os recebam: é a leitura de β. Charles imprime, com g e q, ይደሉ ፡ ወይትወከፍ, são dignos e serão recebidos, e iguala a leitura de g e q ao grego ἄξιαι καὶ δεκταί, dignos e aceitáveis (nota 18, p. 197). 94:3, ወግፍዕ, e [de] opressão: a palavra é acréscimo de β; Charles imprime በፍናዋተ ፡ እኩይ, nos caminhos do mal, sem ela (notas 30 e 31, p. 197). 94:5, ከመ ፡ ይግበሩ ፡ ጥበበ ፡ እኩየ, para que façam sabedoria má: Charles tem o mesmo texto e diz que toma ይግበሩ ፡ እኩየ como má tradução do grego κακοποιεῖν, fazer o mal (nota 10, p. 198). 94:7, ወበሰይፍ ፡ ይወድቁ, e pela espada cairão: Charles põe as duas palavras entre colchetes e não explica o sinal na página; é juízo dele, não leitura de manuscrito (p. 198).
 
 ## Termos enviados ao glossário
 

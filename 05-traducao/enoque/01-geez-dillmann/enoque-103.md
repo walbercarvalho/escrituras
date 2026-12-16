@@ -13,7 +13,7 @@ Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] rem
 
 E agora eu juro a vós, aos justos, pela grande glória dele, e [pela] honra dele, e pelo honrado reino dele, e pela grandeza dele, juro a vós:
 
-[Nota E103-N01](#e103-n01)
+[Nota E103-N01](#e103-n01) [Nota E103-C01](#e103-c01)
 
 ## 2
 
@@ -21,7 +21,7 @@ E agora eu juro a vós, aos justos, pela grande glória dele, e [pela] honra del
 
 Porque eu conheço este mistério, e li na tábua do céu, e vi a escritura dos santos, e achei escrito nele e gravado a respeito deles:
 
-[Nota E103-N01](#e103-n01)
+[Nota E103-N01](#e103-n01) [Nota E103-C01](#e103-c01)
 
 ## 3
 
@@ -29,7 +29,7 @@ Porque eu conheço este mistério, e li na tábua do céu, e vi a escritura dos 
 
 Porque todo bem, e alegria, e honra foi preparado para eles, e foi escrito para os espíritos deles, dos que morreram em justiça; e com muito bem será dado a vós, em paga da vossa fadiga, e a vossa porção [é] mais que a porção dos vivos.
 
-[Nota E103-N01](#e103-n01)
+[Nota E103-N01](#e103-n01) [Nota E103-C01](#e103-c01)
 
 ## 4
 
@@ -37,7 +37,7 @@ Porque todo bem, e alegria, e honra foi preparado para eles, e foi escrito para 
 
 E viverá o vosso espírito, [de vós,] os que morrestes em justiça, e se alegrarão e exultarão os espíritos deles, e o memorial deles de diante da face dele, do Grande, para toda geração do mundo; e agora não a temais, à desonra deles.
 
-[Nota E103-N01](#e103-n01)
+[Nota E103-N01](#e103-n01) [Nota E103-C01](#e103-c01)
 
 ## 5
 
@@ -45,7 +45,7 @@ E viverá o vosso espírito, [de vós,] os que morrestes em justiça, e se alegr
 
 Ai de vós, pecadores, quando morrerdes no vosso pecado, e disserem estes, os que [são] como vós, sobre vós: Bem-aventurados [são] eles, os pecadores; todos os dias deles viram.
 
-[Nota E103-N02](#e103-n02)
+[Nota E103-N02](#e103-n02) [Nota E103-C01](#e103-c01)
 
 ## 6
 
@@ -61,7 +61,7 @@ E agora morreram em bem e em riqueza, e tribulação e matança não viram na vi
 
 Conhecei-los, que ao Siol as farão descer, às almas deles, e más serão, e a tribulação deles grande.
 
-[Nota E103-N02](#e103-n02)
+[Nota E103-N02](#e103-n02) [Nota E103-C01](#e103-c01)
 
 ## 8
 
@@ -77,7 +77,7 @@ E em treva, e em rede, e em chama que arde, ao julgamento grande entrará o voss
 
 Não lhes digais, aos justos e aos bons que estão na vida: Nos dias da nossa aflição fadiga nos fatigamos, e toda aflição vimos, e males muitos achamos, e fomos consumidos, e diminuímos, e tornou-se pequeno o nosso espírito.
 
-[Nota E103-N03](#e103-n03)
+[Nota E103-N03](#e103-n03) [Nota E103-C01](#e103-c01)
 
 ## 10
 
@@ -85,7 +85,7 @@ Não lhes digais, aos justos e aos bons que estão na vida: Nos dias da nossa af
 
 E perecemos, e não houve quem nos ajudasse em palavra e em obra; não pudemos, e nada achamos; e fomos atormentados, e perecemos, e não esperamos ver vida dia após dia.
 
-[Nota E103-N03](#e103-n03)
+[Nota E103-N03](#e103-n03) [Nota E103-C01](#e103-c01)
 
 ## 11
 
@@ -93,7 +93,7 @@ E perecemos, e não houve quem nos ajudasse em palavra e em obra; não pudemos, 
 
 E esperamos ser cabeça, e viemos a ser cauda; fatigamo-nos enquanto trabalhávamos, e não tivemos poder sobre a nossa fadiga; e viemos a ser alimentos para os pecadores, e os injustos fizeram pesar sobre nós o jugo deles.
 
-[Nota E103-N03](#e103-n03)
+[Nota E103-N03](#e103-n03) [Nota E103-C01](#e103-c01)
 
 ## 12
 
@@ -117,7 +117,7 @@ E quisemos ir de junto deles, para fugirmos e descansarmos, e não achamos para 
 
 E acusamo-los junto aos anjos [?] na nossa tribulação, e clamamos contra os que nos devoram, e o clamor nosso não veem, e não querem ouvir a nossa voz.
 
-[Nota E103-N03](#e103-n03)
+[Nota E103-N03](#e103-n03) [Nota E103-C01](#e103-c01)
 
 ## 15
 
@@ -125,7 +125,7 @@ E acusamo-los junto aos anjos [?] na nossa tribulação, e clamamos contra os qu
 
 E os ajudam, aos que nos roubam e nos devoram, e aos que nos diminuíram, e escondem a opressão deles, e não tiram de nós o jugo deles, mas nos devoram, e nos dispersam, e nos matam, e escondem a nossa matança, e não se lembraram de que levantaram as mãos deles contra nós.
 
-[Nota E103-N03](#e103-n03)
+[Nota E103-N03](#e103-n03) [Nota E103-C01](#e103-c01)
 
 ## Notas do capítulo
 
@@ -146,6 +146,12 @@ E os ajudam, aos que nos roubam e nos devoram, e aos que nos diminuíram, e esco
 ### E103-N03: 103:9-15, a queixa dos justos que estão na vida
 
 103:9, ኢትበልዎሙ ፡ ለጻድቃን ፡ ወለኄራን ፡ እለ ፡ ሀለዉ ፡ ውስተ ፡ ሕይወት: não lhes digais, aos justos e aos bons que estão na vida (F94); a fala que segue é a dos justos vivos, e o texto não diz quem a cita. በመዋዕለ ፡ ስራሕነ: nos dias da nossa aflição, como em 63:8 (sarḥa, toil, p.513/PDF565). ጻማ ፡ ጻመውነ: fadiga nos fatigamos, acusativo interno (ṣāmā, p.558/PDF610). ወተወዳዕነ ፡ ወውሕድነ ፡ ወንዕሰት ፡ መንፈስነ: e fomos consumidos, e diminuímos, e tornou-se pequeno o nosso espírito. 103:10, ወተሐጕልነ: e perecemos, com ጕ no impresso na primeira ocorrência, leitura provável (X162); a segunda tem ጐ, e as duas grafias são da mesma raiz. ዘረድአነ: quem nos ajudasse. ስእነ: não pudemos (saʾna, p.480/PDF532, pelo OCR). ወተፅዕርነ: e fomos atormentados (Dillmann, ተጽዕረ, cruciari, graviter affligi, cita o lugar, col.1303-1304/PDF676, imagem do leitor do Leslau). ዕለተ ፡ እምዕለት: dia após dia, literalmente dia desde dia. 103:11, ንኩን ፡ ርእስ ፡ ወኮነ ፡ ዘነበ: ser cabeça, e viemos a ser cauda; ኮነ é a grafia da 1ª pl. do perfeito (konna), como ስእነ, não pudemos, em 103:10, e também a da 3ª m. sg. (kona); o contexto é todo de 1ª pl., e o português segue essa leitura; com a 3ª sg., a frase diria veio a ser cauda, sem sujeito expresso; Knibb, but became the tail. O mesmo vale para ወኮነ ፡ መባልዕተ, e viemos a ser alimentos. ለኃጥኣን ፡ ወዐማፅያን: para os pecadores, e os injustos ...; ወዐማፅያን pode ser o sujeito de አክበዱ, como no português, ou o segundo termo de ለኃጥኣን (para os pecadores e os injustos), e então አክበዱ fica sem sujeito expresso. ኢሰለጥነ ፡ ዲበ ፡ ጻማነ: não tivemos poder sobre a nossa fadiga (Dillmann, ሰልጠ, potestatem habere, com ዲበ, cita 103:11, col.233-234/PDF141, pela camada de texto). መባልዕተ: alimentos, como em 98:2. አክበዱ ... አርዑተ ፡ ዚአሆሙ: fizeram pesar o jugo deles (glossário: jugo). 103:12, ይድጕጹነ: nos vexam; Dillmann dá ድጕጸ, picar, ferir, e em sentido figurado vexare, citando este versículo, e acrescenta que ali se deve ler ይደጕጹነ ou ይዴጕጹነ (col.1133/PDF591, aberto em imagem); a forma recebida fica (F37). ወኢመሐሩነ: e não se compadeceram de nós, com ሩ no impresso (X163). 103:13, ንንፍጽ ፡ ወናዕርፍ: fugirmos e descansarmos; ነፍጸ é fugir, como em 86:6, 89:49, 90:15 e 90:19 e em 102:1 (nafṣa, p.389/PDF441, na análise de 86:6), e ጐየ, logo adiante, também fica fugir, como em 97:3; os dois verbos já têm a mesma palavra portuguesa no livro (ʿarafa, p.69/PDF121). ኀበ ፡ ንጐይይ: para onde fugíssemos (Dillmann cita 103:13 em ድኅነ, col.1111/PDF580, pela camada de texto). 103:14, ወሰከይናሆሙ: e acusamo-los (sakaya II, accuse, complain of, p.498/PDF550). ኀበ ፡ መላእክት: junto aos anjos [?]; መልአክ é mensageiro e anjo, e Dillmann dá também, como terceira acepção, legatus, princeps, praefectus, procurator, dux (Lexicon col.48/PDF48, aberto em imagem); em 103:15 os mesmos ajudam os que roubam os justos, o que cabe em chefes e não cabe bem em anjos; Knibb, the rulers. O português fica com a palavra do glossário e marca a dúvida (F28). ወጽራሐ ፡ ዚአነ ፡ ኢይሬእዩ: e o clamor nosso não veem. 103:15, ወይረድእዎሙ ፡ ለእለ ፡ የሀይዱነ: e os ajudam, aos que nos roubam (F94; hyd, p.220/PDF272). አውሐዱነ: nos diminuíram, causativo. ወይዘርዝሩነ: e nos dispersam (zarzara, p.644/PDF696; Dillmann, dispergere, cita o lugar, col.1047-1048/PDF548, pela camada de texto). አንሥኡ ፡ እደዊሆሙ: levantaram as mãos deles, com ሥ no impresso (X164). Variantes (Annotationes de Dillmann, p. 34 e 35 impressas / PDF 150, linha 27, a PDF 151, linha 8): 103:9, E lê ወእኩያተ (por ወእከያተ); ACD leem ወንዕስት (por ወንዕሰት); 103:10, D lê ዘይረድአነ (por ዘረድአነ); E lê ወተጸዕርነ, com ጸ (por ወተፅዕርነ); D omite as cinco últimas palavras do versículo; 103:11, D omite a primeira palavra do versículo; 103:12, DE sem ወ em ተሰልጡ; AC omitem ወእለ ፡ ይድጕጹነ ፡ ወለእለ ፡ ይጸልዑነ; E lê ወኢምሕሩነ (por ወኢመሐሩነ) (o aparato marca a palavra só pela letra c; a palavra do corpo é ወኢመሐሩነ, com a troca X163); 103:14, E lê ይበልዑ, sem o sufixo; 103:15, E sem ወ em የኀብኡ (ወየኀብኡ ocorre duas vezes no versículo e o aparato não diz qual; a nota fica na primeira, a 7ª palavra).
+
+<a id="e103-c01"></a>
+
+### E103-C01: Charles 1906
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 213-216 / PDF 251-254, imagens ampliadas. 103:1, በዐቢይ ፡ ስብሐቱ ፡ ወክብሩ ፡ ወበክቡር ፡ መንግሥቱ, pela grande glória dele, e [pela] honra dele, e pelo honrado reino dele: é a leitura de β menos y. Charles imprime, com g e ,g (,g sem o ለ antes de ዐቢይ), በስብሐቱ ፡ ለዐቢይ ፡ ወለክቡር ፡ ወዕዙዝ, pela glória dele, do Grande e do Honrado, e poderoso, antes de መንግሥቱ: Grande e Honrado passam a títulos daquele por quem se jura, e há uma palavra a mais, ዕዙዝ, poderoso; m, q e t têm በስብሐቱ ፡ ለዐቢይ ፡ ወበክቡር ፡ መንግሥቱ (nota 46, p. 213). 103:2, ጽሕፈተ ፡ ቅዱሳን, a escritura dos santos: é a leitura de ,g, m e β menos x. Charles imprime ጽሕፈተ ፡ ቅድስተ, a escritura santa, com q; g e t têm ቅድሳተ (nota 51). ዘንተ, este, é acréscimo de t e β menos y (nota 49, p. 213). 103:3, ወበብዙኅ ፡ ሠናይ, e com muito bem: é a leitura de β. Charles imprime, com ,g, ወብዙኅ ፡ ሠናይ, e muito bem será dado a vós; g e t têm ወብዙኅ ፡ ወሠናይ, muito e bom (nota 9, p. 214). 103:4, መናፍስቲሆሙ ፡ ወተዝካሮሙ ፡ እምቅድመ ፡ ገጹ, os espíritos deles, e o memorial deles de diante da face dele: os manuscritos antigos têm aqui um verbo negado que β não tem, ወኢይትሐጐሉ, e não perecerão (g, q, t e u; ,g e m em outras grafias); no nome seguinte, a primeira mão de t tem ወኢተዝካሮሙ, nem o memorial deles, e g, m e q têm outras formas com negação. Charles imprime ወኢይትሐጐሉ ፡ መንፈሳቲሆሙ ፡ ወኢተዝካሮሙ ፡ እምቅድመ ፡ ገጹ ፡ ለዐቢይ, e não perecerão os espíritos deles, nem o memorial deles, de diante da face dele, do Grande (notas 20 e 22, p. 214). 103:5, ኃጥኣን ... በኀጢአትክሙ, pecadores ... no vosso pecado: os manuscritos antigos têm ምውታን ፡ ኃጥኣን, pecadores mortos (,g, m, q e t; g, ሙታን), e በብዕለ ፡ ኃጢአትክሙ, na riqueza do vosso pecado (todos menos q); u e β no primeiro lugar, q e β no segundo, não têm as palavras (notas 26 e 27, p. 214). 103:7, ለነፍሳቲሆሙ, às almas deles: Charles imprime ለመናፍስቲክሙ, aos vossos espíritos, na 2ª pessoa, como መንፈስክሙ em 103:8. A nota 38 só escreve a 2ª pessoa por extenso para m, ለመንፈሳቲክሙ, numa frase em outra ordem; dos manuscritos que dá para a leitura do texto (g, ,g, q e u), g e ,g têm ለመናፍስቲሆሙ, aos espíritos deles, e u omite a palavra, de modo que, pela nota, a 2ª pessoa fica com q; a mesma nota dá a ,g também ለነፍሳቲሆሙ (nota 38, p. 214). 103:9, በመዋዕለ ፡ ስራሕነ, nos dias da nossa aflição: g, q, u e a primeira mão de t têm ሥራሖሙ, da aflição deles; e ,g põe os verbos e os sufixos de 103:9 a 103:15 na 3ª pessoa, salvo poucos casos em 103:14-15. Charles diz que só a 3ª pessoa deixaria o sentido muito mais claro, mas que o peso dos manuscritos obriga a aceitar a 1ª (nota 13, p. 215). 103:10, በነገር ፡ ወበምግባር ፡ ስእነ ፡ ወኢምንተኒ, em palavra e em obra; não pudemos, e nada: é a leitura de t e β. Os outros manuscritos antigos não têm ወበምግባር ፡ ስእነ; Charles imprime, com m, በነገር ፡ ወኢበምንትኒ, em palavra, e nem em coisa alguma (nota 24, p. 215). 103:11, ለኃጥኣን ፡ ወዐማፅያን ፡ አክበዱ, para os pecadores, e os injustos fizeram pesar: os manuscritos antigos, menos u, têm ወለዐማፅያን, e para os injustos, com o ለ repetido, e os injustos ficam ao lado dos pecadores; g põe ainda ወ antes de አክበዱ, e fizeram pesar (notas 41 e 42, p. 215). 103:14, ኀበ ፡ መላእክት, junto aos anjos [?]: o aparato de Charles não tem variante para a palavra. Na nota a 103:15 ele diz que os rulers, chefes, são o sujeito de todos os verbos principais, o que supõe መላእክት entendido como chefes (nota 33, p. 216). Toca a dúvida geez-103-14. Depois de ወጸራሕነ, e clamamos, g acrescenta ወገዐርነ, e lamentamos, que Charles imprime (nota 20, p. 216). 103:15, አላ ፡ ይበልዑነ, mas nos devoram: é a leitura de q, t e β. Charles imprime ለእለ ፡ ይበልዑነ, com m (g, ,g, f, o e ,b, እለ): o jugo deles, dos que nos devoram, e nos dispersam, e nos matam. Ele diz que a frase seguinte, e escondem a nossa matança, mostra que as palavras depois de jugo falam dos inimigos dos justos, e não dos chefes (nota 33, p. 216).
 
 ## Termos enviados ao glossário
 

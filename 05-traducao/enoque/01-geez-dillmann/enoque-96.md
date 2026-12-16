@@ -21,7 +21,7 @@ Esperai, justos, porque depressa perecerão os pecadores de diante de vós, e po
 
 E no dia da tribulação deles, dos pecadores, se erguerão e se levantarão como águias os filhotes vossos, e mais que [o das] aves de rapina será o vosso ninho; e subireis e entrareis nas cavernas da terra e nas fendas da rocha para sempre, como damões, de diante dos injustos; e gemerão sobre vós, e chorarão como sereias.
 
-[Nota E96-N01](#e96-n01)
+[Nota E96-N01](#e96-n01) [Nota E96-C01](#e96-c01)
 
 ## 3
 
@@ -37,7 +37,7 @@ E vós, porém, não temais, os que sofrestes, porque cura haverá para vós, e 
 
 Ai de vós, pecadores, porque a vossa riqueza vos faz parecer justos, e o vosso coração vos repreende de que pecadores sois; e esta palavra será sobre vós testemunho para memorial dos males.
 
-[Nota E96-N02](#e96-n02)
+[Nota E96-N02](#e96-n02) [Nota E96-C01](#e96-c01)
 
 ## 5
 
@@ -45,7 +45,7 @@ Ai de vós, pecadores, porque a vossa riqueza vos faz parecer justos, e o vosso 
 
 Ai de vós, que comeis a gordura do trigo, e bebeis a força da raiz da fonte, e os pisais, aos humildes, com o vosso poder.
 
-[Nota E96-N02](#e96-n02)
+[Nota E96-N02](#e96-n02) [Nota E96-C01](#e96-c01)
 
 ## 6
 
@@ -53,7 +53,7 @@ Ai de vós, que comeis a gordura do trigo, e bebeis a força da raiz da fonte, e
 
 Ai de vós, que bebeis água em todo o tempo, porque depressa sereis pagos, e vos esgotareis, e secareis, porque abandonastes a fonte da vida.
 
-[Nota E96-N02](#e96-n02)
+[Nota E96-N02](#e96-n02) [Nota E96-C01](#e96-c01)
 
 ## 7
 
@@ -84,6 +84,12 @@ Ai de vós, poderosos, que com poder o oprimis, ao justo, porque virá o dia da 
 ### E96-N02: 96:4-8, os ais aos ricos e aos poderosos
 
 96:4, ብዕልክሙ: a vossa riqueza, com ል no impresso (X153; bəʿl, p.84/PDF136). ያመስለክሙ ፡ ጻድቃነ: vos faz parecer justos; ʾamsala é fazer parecer, ter por (p.365/PDF417, causativo só pelo OCR), e Dillmann separa 96:4, speciem praebere, de 98:7, putare (Lexicon, só pela camada de texto). ይዘልፈክሙ: vos repreende (glossário: repreender; p.636/PDF688); o verbo inclui acusar e convencer de culpa. ለተዝካረ ፡ እከያት: para memorial dos males (glossário: memorial, 13:4; tazkār, p.636/PDF688). 96:5, ሥብሐ ፡ ስርናይ: a gordura do trigo; ሥብሕ é gordura (śəbḥ, p.525/PDF577), e Dillmann põe este versículo em adeps tritici, a melhor parte do trigo (Lexicon col.248/PDF148, aberto em imagem pelo leitor do Leslau). ኀይለ ፡ ሥርወ ፡ ነቅዕ: a força da raiz da fonte; ሥርው é raiz, origem (p.535/PDF587); Knibb, the best of the water. ወትከይድዎሙ ፡ ለትሑታን: e os pisais, aos humildes (F94; ትሑት, p.572/PDF624). 96:6, ትትፈደዩ: sereis pagos, como em 95:5. ወትትዌድኡ: e vos esgotareis (tawadʾa, p.604/PDF656, só pelo OCR). ወትየብሱ: e secareis (yabsa, p.626/PDF678). 96:7, ወጕሕሉተ: e fraude (glossário; p.187/PDF239). ወጽርፈተ: e blasfêmia (ḍərfat, p.152/PDF204, grafado com ፀ no Leslau). 96:8, ትኰርዕዎ ፡ ለጻድቅ: o oprimis, ao justo (F94); kʷarʿa é bater na cabeça com o punho, e daí oprimir (p.289/PDF341), e Dillmann põe 96:8 no sentido figurado, vi opprimere (Lexicon col.840/PDF444, aberto em imagem pelo leitor do Leslau). ኀጕልክሙ: com ኀ, e a frase fecha com ፤. በዕለተ ፡ ኵነኔ ፡ ዚአክሙ: no dia do julgamento vosso. Variantes (Annotationes de Dillmann, p. 32 impressa / PDF 148, linhas 31 a 34): 96:4, BD leem ይዛለፈክሙ (o corpo tem ይዘልፈክሙ) (observação sobre o aparato: A segunda letra parece ዛ); 96:6, B lê ወትዌድኡ (o corpo tem ወትትዌድኡ) (observação sobre o aparato: A palavra quebra entre as linhas 32 e 33 (ወትዌ | ድኡ)); BC leem ወትኤብሱ por ወትየብሱ (observação sobre o aparato: A terceira letra da variante parece ኤ, mas pode ser outra ordem de አ); 96:8, A lê ኀያል por ኀያላን; A lê ትኰርሕዎ (o corpo tem ትኰርዕዎ); C lê ትኰርህዕዎ (o corpo tem ትኰርዕዎ); A lê ይመጽኡ (o corpo tem ይመጽኣ).
+
+<a id="e96-c01"></a>
+
+### E96-C01: Charles 1906
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 200-201 / PDF 238-239, imagens ampliadas. 96:2, ወይበክዩ ፡ ከመ ፡ ጼዴናታት, e chorarão como sereias: ከመ, como, é de q, t e β. Charles imprime, sem ele, com g e m, ወይበክዩ ፡ ጼዴናት, e chorarão as sereias, e as sereias passam a sujeito do verbo; g, m e q têm ainda o verbo no singular, ይበኪ (notas 32 e 33, p. 200). 96:4, ለተዝካረ ፡ እከያት, para memorial dos males: é a leitura de β. Charles imprime እኩያን, dos maus, com g e t; m, q e u têm እኩያት (nota 7, p. 201). 96:5, ኀይለ ፡ ሥርወ ፡ ነቅዕ, a força da raiz da fonte: Charles põe as três palavras entre cruzes, como corrompidas. Na ordem de q, que lê ኀይለ ፡ እክል ፡ ሥርወ, elas valeriam o grego ἰσχὺν πηγῆς ῥίζης, força de fonte de raiz, que ele supõe nascido, com dúvida, de um hebraico corrompido no lugar de de vinho temperado, e compara Cântico 8:2 (nota 8, p. 201). 96:6, በኵሉ ፡ ጊዜ, em todo o tempo: Charles julga a expressão corrompida e supõe, com dúvida, um hebraico em todo tempo mal lido no lugar de de toda fonte, dito em oposição a ነቅዐ ፡ ሕይወት, a fonte da vida, no fim do versículo (nota 10, p. 201).
 
 ## Termos enviados ao glossário
 

@@ -21,7 +21,7 @@ E naqueles dias, se lançar sobre vós calamidade, fogo, para onde fugireis, e o
 
 E todos os luzeiros serão sacudidos com temor grande, e toda a terra se aterrará, e tremerá, e se agitará.
 
-[Nota E102-N01](#e102-n01)
+[Nota E102-N01](#e102-n01) [Nota E102-C01](#e102-c01)
 
 ## 3
 
@@ -37,7 +37,7 @@ E todos os anjos cumprirão o mandamento deles, e quererão esconder-se de diant
 
 Não temais vós, almas dos justos, e esperai o dia da vossa morte em justiça.
 
-[Nota E102-N02](#e102-n02)
+[Nota E102-N02](#e102-n02) [Nota E102-C01](#e102-c01)
 
 ## 5
 
@@ -45,7 +45,7 @@ Não temais vós, almas dos justos, e esperai o dia da vossa morte em justiça.
 
 E não vos entristeçais, porque desceu a vossa alma a grande tribulação, e lamento, e gemido, e ao Siol em tristeza, e não achou a vossa carne, na vossa vida, conforme a vossa bondade, mas então, no dia em que vos tornastes pecadores, e no dia da maldição e do flagelo.
 
-[Nota E102-N02](#e102-n02)
+[Nota E102-N02](#e102-n02) [Nota E102-C01](#e102-c01)
 
 ## 6
 
@@ -85,7 +85,7 @@ Digo-vos, a vós, pecadores: basta-vos comer e beber, e despojar os humanos, e r
 
 Viste-los, aos justos, como foi o fim deles paz? Porque toda opressão não foi achada neles até o dia da morte deles.
 
-[Nota E102-N02](#e102-n02)
+[Nota E102-N02](#e102-n02) [Nota E102-C01](#e102-c01)
 
 ## 11
 
@@ -108,6 +108,12 @@ E pereceram, e tornaram-se como os que não foram, e desceram ao Siol as almas d
 ### E102-N02: 102:4-11, as almas dos justos e a fala dos pecadores
 
 102:4, ወተሰፈዉ ፡ ዕለተ ፡ ሞትክሙ ፡ በጽድቅ: e esperai o dia da vossa morte em justiça; Knibb traduz outro texto, you who have died in righteousness. 102:5, ወረደት ፡ ነፍስክሙ: desceu a vossa alma; ውስተ e ወውስተ ፡ ሲኦል ficam com a mesma preposição: a grande tribulação ... e ao Siol. ወገዓር ፡ ወናእክ: e lamento, e gemido (gəʿar, p.174/PDF226; nāʾk, p.381/PDF433; Dillmann, ናእክ, gemitus, cita o lugar, col.665/PDF357, pela camada de texto). ኂሩትክሙ: a vossa bondade, como em 92:3. አላ ፡ እንከ ፡ በዕለት ፡ እንተ ፡ ባቲ ፡ ኮንክሙ ፡ ኃጥኣነ: mas então, no dia em que vos tornastes pecadores; ኃጥኣነ é acusativo de predicado; a frase é dura e parece pedir que vós sejam os pecadores, e o português não a suaviza; Knibb, que traduz um texto mais curto, não tem esta parte. 102:6, ከመ ፡ ሞትነ: como nós morremos, perfeito. በምግባሮሙ: na obra deles, no singular, como ምግባሪክሙ em 100:7. በቍዔቶሙ: o proveito deles; Dillmann, በቍዔት, usus, utilitas, cita o lugar (col.515-516/PDF282, imagem do leitor do Leslau). 102:7, ፈድፋዶሙ ፡ እምኔነ: a vantagem deles sobre nós (fadfād, p.155/PDF207). ተዐረይነ: somos iguais, perfeito (taʿarraya, be equal, p.72/PDF124). 102:8, እሙንቱሂ: eles também, com ሂ. 102:9, አከለክሙ: basta-vos; é o perfeito de አከለ, bastar, com sufixo de pessoa, e Dillmann dá sufficere, satis esse, com acusativo de pessoa (col.783-784/PDF416, pela camada de texto); a tabela do Leslau tinha ʾakl, comida, que não cabe na forma. ወአዕርቆተ ፡ ሰብእ: e despojar os humanos; Dillmann, አዕረቀ, nudare, e a acepção privare com este versículo (col.961-962/PDF505, imagem do leitor do Leslau, com leitura parcial da citação). ወሐይድ: e roubo (hyd, p.220/PDF272). ወአጥርዮተ ፡ ንዋይ: e adquirir bens (verbete não achado no Leslau; o sentido é o corrente de አጥረየ). 102:10, ርኢክምዎሙኑ ፡ ለጻድቃን: viste-los, aos justos (F94), com ኑ interrogativo; Knibb, But you saw. ሰላመ: paz, acusativo de predicado. 102:11, ዘኢኮኑ: os que não foram, como em 99:2. Variantes (Annotationes de Dillmann, p. 34 impressa / PDF 150, linhas 21 a 26): 102:4, C lê እለ por ዕለተ; 102:5, C lê በእንተ por በከመ; A lê ኃጥኣን por ኃጥኣነ; 102:6, BCD leem ወምንተ por ወምንት; 102:8, D lê ወሞቱ por ሞቱ; 102:9, A omite አንትሙ; A lê ወርእየተ (por ወርእዮተ); E lê ወርእየ (por ወርእዮተ); 102:10, ADE sem ኑ em ርኢክምዎሙ; 102:11, E lê ወወረደ (por ወወረዱ) (observação sobre o aparato: última letra ደ ou ዱ; na imagem parece ደ).
+
+<a id="e102-c01"></a>
+
+### E102-C01: Charles 1906
+
+Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 212-213 / PDF 250-251, imagens ampliadas. 102:2, ይትሀወኩ, serão sacudidos: é a leitura de β. Os manuscritos antigos, menos u, têm ይትመሀከዉ, se aterrarão, o verbo que 102:1 usa para os pecadores (nota 13, p. 212). 102:4, ዕለተ ፡ ሞትክሙ, o dia da vossa morte: é a leitura de parte de β (a, b, d, e, o, x, ,b). Charles imprime እለ ፡ ሞትክሙ, os que morrestes, com m e c, f, h, i, k, l, n, x, ,a; g, q, t e u têm እለ ፡ ሞቱ, os que morreram, e ,g ነፍሰ ፡ እለ ፡ ሞቱ: e esperai, [vós,] os que morrestes em justiça (nota 28, p. 212). 102:5, ውስተ ፡ ዐቢይ ፡ ምንዳቤ ፡ ወገዓር ፡ ወናእክ ፡ ወ, a grande tribulação, e lamento, e gemido, e: as palavras são acréscimo de t e β; os outros manuscritos têm só ውስተ ፡ ሲኦል ፡ በሐዘን, ao Siol em tristeza (nota 32). Em እስመ, porque, g e ,g leem እመ, se (nota 30, p. 212). Mais adiante, em አላ ፡ እንከ ፡ በዕለት ፡ እንተ ፡ ባቲ ፡ ኮንክሙ ፡ ኃጥኣነ, mas então, no dia em que vos tornastes pecadores, Charles julga o texto corrompido e o corrige por conjetura, sem manuscrito, para አላ ፡ ጽንሑ ፡ ለዕለት ፡ እንተ ፡ ኵነኔ ፡ ኃጥኣን, mas aguardai o dia do julgamento dos pecadores. ጽንሑ, aguardai, substitui እንከ, de ,g, m, q, t e β (g, ባቲ ፡ እንከ), palavra que para ele não tem sentido ali; ele compara 108:2 e 108:3, onde os justos são mandados aguardar (nota 36). ለዕለት substitui በዕለት de ,g, t e β, e g, m e q têm forma vizinha, também com በ (nota 37). ባቲ é acréscimo de ,g e β; g, m, q e t não o têm (nota 38). ኵነኔ, julgamento, substitui ኮንክሙ (,g, ኢኮንክሙ, não vos tornastes), porque o contexto pede um nome (nota 39). ኃጥኣን, no nominativo, é de g, q e a, e os outros têm ኃጥኣነ; Charles acha que a palavra pode ser glosa e que a entrada dela no texto levou ኵነኔ a ኵነኔክሙ e daí a ኮንክሙ (nota 40, p. 212). 102:10, ተፍጻሜቶሙ ፡ ሰላመ, o fim deles paz: ሰላመ é acréscimo de β; os manuscritos antigos têm só እፎ ፡ ኮነ ፡ ተፍጻሜቶሙ, como foi o fim deles (nota 32). Em ርኢክምዎሙኑ, g, ,g e q leem ርኢክዎሙ, eu os vi (nota 30); no fim, os antigos, menos ,g, têm እስከ ፡ ሞቱ, até que morreram, onde ,g e β têm እስከ ፡ ዕለተ ፡ ሞቶሙ (nota 39, p. 213).
 
 ## Termos enviados ao glossário
 

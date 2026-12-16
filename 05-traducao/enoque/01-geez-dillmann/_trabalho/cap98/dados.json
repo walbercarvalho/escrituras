@@ -7,13 +7,15 @@
   "1": {
    "pt": "E agora eu juro a vós, aos sábios e aos insensatos, que muito vereis sobre a terra.",
    "notas": [
-    "E98-N01"
+    "E98-N01",
+    "E98-C01"
    ]
   },
   "2": {
    "pt": "Porque beleza poreis sobre vós, vós, homens, mais que as mulheres, e cor mais que a virgem, em realeza, e em grandeza, e em poder, e em prata, e ouro, e púrpura, e honra, e alimentos; como água serão derramados.",
    "notas": [
-    "E98-N01"
+    "E98-N01",
+    "E98-C01"
    ]
   },
   "3": {
@@ -43,7 +45,8 @@
   "7": {
    "pt": "E não penseis no vosso espírito, e não digais no vosso coração que não sabeis e não vedes todo pecado; no céu é escrito, está em cada dia diante dele, do Altíssimo.",
    "notas": [
-    "E98-N01"
+    "E98-N01",
+    "E98-C01"
    ]
   },
   "8": {
@@ -55,7 +58,8 @@
   "9": {
    "pt": "Ai de vós, insensatos, porque perecereis pela vossa insensatez, e aos sábios não os ouvis, e o bem não vos achará.",
    "notas": [
-    "E98-N02"
+    "E98-N02",
+    "E98-C01"
    ]
   },
   "10": {
@@ -91,7 +95,8 @@
   "15": {
    "pt": "Ai de vós, que escreveis palavra de mentira e palavra dos ímpios, porque eles escrevem a mentira deles para que a ouçam e não a esqueçam, a insensatez; e não haverá para eles paz, mas morte morrerão depressa.",
    "notas": [
-    "E98-N02"
+    "E98-N02",
+    "E98-C01"
    ]
   }
  },
@@ -105,6 +110,11 @@
    "id": "E98-N02",
    "titulo": "98:9-15, os ais aos insensatos",
    "texto": "98:9, በእበድክሙ: pela vossa insensatez (ʾəbad, p.3/PDF55). ወሠናይ ፡ ኢይረክበክሙ: e o bem não vos achará; o bem é o sujeito. 98:10, ወይእዜኒ: uma palavra só no impresso (X155). ድልዋን: preparados (glossário: preparado). ቤዛ: resgate (p.117/PDF169). ወኀሳር: e da desonra (glossário: desonra, Jubileus 12:5; ḫasār, p.265-266/PDF317-318); o primeiro rascunho tinha ignomínia. 98:11, ግዙፋነ ፡ ልብ: duros de coração; ግዙፍ é grosso, espesso, e com coração o Leslau dá presunçoso, e o verbo com coração é endurecer-se, obstinar-se (gəzuf, p.211/PDF263); Dillmann põe 98:11 em obfirmatus (Lexicon col.1194/PDF621, aberto em imagem pelo leitor do Leslau); Knibb, stubborn of heart. ደመ: sangue (p.133/PDF185). እምአይቴ ... በሠናይ: donde ... bem; o literal é com bem. ወትጸግቡ: e vos fartais, plural no impresso (X156; ṣagba, p.549/PDF601). ዘአፈድፈደ: que fez abundar, causativo. 98:12, ታፈቅርዋ ፡ ለግብረ ፡ ዐመፃ: a amais, a obra da injustiça (F94). ትሴፈውዋ ፡ ለሠናይት: a esperais, a boa [coisa] (F94); o adjetivo está no feminino. አእምሩ: sabei, com ሩ no impresso (X157). ሀለወክሙ ፡ ትትወሀቡ: haveis de ser dados. ይመትሩ ፡ ክሣውዲክሙ: cortarão os vossos pescoços (matara, p.372/PDF424; kəsād, p.296/PDF348). 98:13, መቃብር: sepultura; a forma é plural, e o Leslau avisa que vale também por singular (p.419/PDF471). ኢይትከረይ: não será cavada (takarya, p.294-295/PDF346-347). 98:14, ታበጥሉ: anulais (ʾabṭala, p.113/PDF165). ተስፋ ፡ ሕይወት: esperança de vida (p.490/PDF542). 98:15, ወኢይርስእዋ ፡ ለእበድ: e não a esqueçam, a insensatez (F94); ረስዐ é esquecer e também agir impiamente (rasʿa, p.473/PDF525), e a forma com እ é a grafia (T) do Leslau; Knibb, continue their folly. ሞተ ፡ ይመውቱ: morte morrerão, nome e verbo da mesma raiz (p.375/PDF427); a repetição fica. Variantes (Annotationes de Dillmann, p. 33 impressa / PDF 149, linhas 7 a 18): 98:9, A lê ኢትስምዕዎሙ (o corpo tem ኢትሰምዕዎሙ); 98:10, E lê መድልዋን por ድልዋን; CDE leem በዕለተ por ለዕለተ; ADE leem ትሐየዉ (o corpo tem ተሐይዉ); B lê ትሐይዉ (sic); 98:11, D omite ዲበ; 98:12, BC leem ታፈቅርዎ (o corpo tem ታፈቅርዋ); BCD leem ለሠናይ (o corpo tem ለሠናይት); 98:15, D lê ይስምዕዋ ፡ ወኢይረስዕዋ (o corpo tem ይስምዕዋ ፡ ወኢይርስእዋ)."
+  },
+  {
+   "id": "E98-C01",
+   "titulo": "Charles 1906",
+   "texto": "Charles, The Ethiopic Version of the Book of Enoch, 1906, p. 203-205 / PDF 241-243, imagens ampliadas. 98:1, ወለአብዳን, e aos insensatos: Charles imprime o mesmo, com m, u e β menos a; g, ,g, q e t têm ወኢለአብዳን, e não aos insensatos (nota 10, p. 203). 98:2, በመንግሥት, em realeza: Charles imprime a palavra sem variante e diz que በመንግል, palavra que não existe (vox nulla), é acréscimo da segunda mão de t e de β menos x, depois de እምድንግል; os manuscritos antigos não têm በመንግል (nota 17, p. 203). 98:7, ኵሎ ፡ ኀጢአተ, todo pecado, no acusativo: Charles imprime, só com g, o nominativo ኵሉ ፡ ኃጢአት, e todo pecado passa a sujeito de ይጸሐፍ: e não vedes; todo pecado no céu é escrito (nota 22, p. 204). 98:9, ኢትሰምዕዎሙ, não os ouvis: é a leitura de t e β. Charles imprime ትረስዕዎሙ, os esqueceis, com ,g (g, ትርስዕዎሙ); m tem ኢተአምርዎሙ, não os conheceis, e q ኢትርዕይዎሙ (nota 30, p. 204). 98:15, ከመ ፡ ይስምዕዋ ፡ ወኢይርስእዋ ፡ ለእበድ, para que a ouçam e não a esqueçam, a insensatez: é a leitura de β. Os manuscritos antigos têm ይስምዑ, sem sufixo, e ለባዕድ, ao outro, e g, q, t e u leem ወይርሥዕዎ, sem a negação; Charles imprime ከመ ፡ ይስምዑ ፡ ወይርሥዕዎ ፡ ለባዕድ, para que ouçam e o esqueçam, ao outro (notas 32 a 34, p. 205)."
   }
  ],
  "termos_glossario": [
