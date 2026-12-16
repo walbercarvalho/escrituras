@@ -1425,3 +1425,11 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Conferência final por script: 107 capítulos com nota, âncoras presentes nos 107 Markdown e no HTML de estudo, nenhum travessão longo, os 53 identificadores de dúvida citados existem em REVISAO-PENDENTE. HTML de estudo: 108 capítulos, 1060 versículos, 71 marcas [?].
 - Balanço atualizado (balanco.md, seções 1, 2, 5, 8 e 9). Lições L134 e L135.
 - Pendente: aprovação de Walber (etapa 14).
+
+## 15/12/2026: 1 Enoque em ge'ez, etapa 14 (aprovação)
+
+- Walber leu e respondeu "Aprovo o livro" (F108). A aprovação cobre o texto dos 108 capítulos, os termos das seções de 1 Enoque em ge'ez do GLOSSARIO.md e os nomes de ferramentas/leitura-fluida/nomes/enoque-geez.tsv.
+- Estado dos 108 capítulos trocado nos dados para "aprovado por Walber (F108, 15/12/2026); dúvidas [?] pendentes (F28)"; Markdown remontado, versão de estudo e leitor gerados de novo (108 capítulos, 1060 versículos, 71 marcas [?]). O título da versão de estudo deixou de dizer rascunho.
+- Registros: DECISOES (F108), GLOSSARIO (nota de aprovação), balanço, CATALOGO (seção 11), PROGRESSO, plano (etapa 14 feita).
+- As 71 marcas [?] e as entradas abertas de REVISAO-PENDENTE continuam abertas para a revisão futura (F28).
+

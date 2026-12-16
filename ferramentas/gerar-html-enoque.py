@@ -31,7 +31,7 @@ css = re.search(r"<style>(.*?)</style>", (ROOT / "05-traducao/jubileus/01-edicao
 nv = sum(len(c["versiculos"]) for c in caps)
 marks = sum(v["pt"].count("[?]") for c in caps for v in c["versiculos"].values())
 out = ('<!doctype html>\n<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-       f'<title>1 Enoque em ge’ez: capítulos {caps[0]["capitulo"]} a {caps[-1]["capitulo"]}, rascunho</title><style>{css}</style></head><body><main>')
+       f'<title>1 Enoque em ge’ez: capítulos {caps[0]["capitulo"]} a {caps[-1]["capitulo"]}, aprovado (F108)</title><style>{css}</style></head><body><main>')
 out += ('<header><div class="kicker">መጽሐፈ ሄኖክ</div><h1>1 Enoque</h1><p class="meta">Livro de Henok · ge’ez de Dillmann (1851) · Português do Brasil</p>'
         f'<div class="stats"><span class="draft">Rascunho conferido</span><span>{len(caps)} capítulos, {nv} versículos</span><span>{marks} marcas de dúvida</span></div>'
         '<p class="notice">Texto-base: Liber Henoch aethiopice, Dillmann 1851, na transcrição de HaCohen conferida na imagem do impresso; trocas de letra registradas em _trabalho. Texto em elaboração: as dúvidas e a aprovação de Walber continuam pendentes.</p><nav>')

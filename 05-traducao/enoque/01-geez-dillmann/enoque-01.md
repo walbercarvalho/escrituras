@@ -3,7 +3,7 @@
 Capítulo: 1.
 Texto-base: ge'ez de Dillmann 1851 (Liber Henoch aethiopice), conferido na imagem do impresso; transcrição de HaCohen com trocas registradas em _trabalho.
 Data: 10/12/2026.
-Estado: rascunho conferido; dúvidas [?] e aprovação de estilo de Walber pendentes (primeiro capítulo do livro).
+Estado: aprovado por Walber (F108, 15/12/2026); dúvidas [?] pendentes (F28).
 Comparação: primeiro português escrito do ge'ez antes de abrir o apoio (Knibb); diferenças do primeiro rascunho em _trabalho/cap01/primeiro-rascunho.json.
 Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] remete às notas e à revisão futura.
 

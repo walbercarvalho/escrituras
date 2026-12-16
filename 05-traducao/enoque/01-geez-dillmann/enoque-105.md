@@ -3,7 +3,7 @@
 Capítulo: 105.
 Texto-base: ge'ez de Dillmann 1851 (Liber Henoch aethiopice), conferido na imagem do impresso; transcrição de HaCohen com trocas registradas em _trabalho.
 Data: 15/12/2026.
-Estado: rascunho conferido; dúvidas [?] pendentes (F28).
+Estado: aprovado por Walber (F108, 15/12/2026); dúvidas [?] pendentes (F28).
 Comparação: primeiro português escrito do ge'ez antes de abrir o apoio (Knibb); diferenças do primeiro rascunho em _trabalho/cap105/primeiro-rascunho.json.
 Formato: ge'ez acima do português; palavras acrescentadas em colchetes; [?] remete às notas e à revisão futura.
 

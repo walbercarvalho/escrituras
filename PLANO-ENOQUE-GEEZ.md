@@ -23,7 +23,7 @@ Fontes: CATALOGO.md, seção 11.
 
 ## Etapas
 
-Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026) e de 4Q201. Etapas 3 e 4 feitas em 10/12/2026. Etapas 5 a 8 feitas em 10 e 11/12/2026; etapa 9 em 12/12/2026; etapa 10 em 13/12/2026; etapa 11 em 14 e 15/12/2026; etapas 12 e 13 em 15/12/2026. Etapa 13b (variantes de Charles 1906, achadas fora das notas no balanço) feita em 15/12/2026. Falta a etapa 14, a leitura de Walber (cerca de 30 min).
+Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026) e de 4Q201. Etapas 3 e 4 feitas em 10/12/2026. Etapas 5 a 8 feitas em 10 e 11/12/2026; etapa 9 em 12/12/2026; etapa 10 em 13/12/2026; etapa 11 em 14 e 15/12/2026; etapas 12 e 13 em 15/12/2026. Etapa 13b (variantes de Charles 1906, achadas fora das notas no balanço) feita em 15/12/2026. Etapa 14 feita em 15/12/2026: livro aprovado por Walber (F108). Plano concluído.
 
 | Nº | Etapa | Quem | Previsto | Real | Tokens | Modelo | Estado |
 |---|---|---|---|---|---|---|---|
@@ -42,7 +42,7 @@ Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026)
 | 12 | Conferência final: regras de forma (F11, F13, F58) por script e correspondência entre dados, Markdown, estudo e leitor | Claude | 45 min | ~30 min, aproximado (15/12) | não medido | Opus 5.5 (feito) | feita: 58 glosas de nome na primeira ocorrência do livro (F94), Teguhan restaurado em 4 versículos, Matusala, Siol e Abel na tabela do leitor; F58 sem divergência; 1060 versículos iguais em dados, Markdown, estudo e leitor; 68 dúvidas, todas em REVISAO-PENDENTE (relatório em _trabalho/conferencia-final) |
 | 13 | Balanço, lições, registros e commit | Claude | 45 min | ~25 min, aproximado (15/12) | não medido | Opus 5.5 (feito) | feita: balanco.md; achado: variantes de Charles 1906 fora das notas |
 | 13b | Variantes de Charles 1906 (F106, F107): aparato etíope dos 108 capítulos, grego de 1 a 32 e latim de 106, uma nota por capítulo | Claude | 10 a 15 h | ~7 h, aproximado (15/12, das 11 às 23 h, com duas paradas por limite de uso) | não medido | Opus 5.5 (Fable 5.2 nos leitores; Opus 5.5 nos conferentes) | feita: 107 notas de Charles, 563 propostas (336 aceitas, 220 corrigidas, 7 recusadas); 90:11 corrigido (X179) |
-| 14 | Aprovação de Walber | Walber | ~30 min de leitura | | | | próxima |
+| 14 | Aprovação de Walber | Walber | ~30 min de leitura | não medido (15/12) | | | feita: livro aprovado (F108) |
 
 ## Ferramentas
 
@@ -57,6 +57,7 @@ Estimativas de ordem de grandeza, tiradas de Jubileus em ge'ez (07 a 09/12/2026)
 
 ## Mudanças
 
+- 15/12/2026, Walber, F108: 1 Enoque em ge'ez aprovado (texto, termos e nomes). Impacto: plano concluído; as dúvidas [?] seguem para a revisão futura (F28).
 - 15/12/2026, Walber: agentes um de cada vez, depois de duas paradas por limite de uso com agentes em paralelo na etapa 13b. Impacto: lotes em série; a etapa terminou no mesmo dia.
 - 15/12/2026, Walber, F106 e F107: etapa 13b, variantes de Charles 1906 no livro todo, antes da aprovação. Impacto: 10 a 15 h a mais; o balanço será atualizado no fim dela.
 - 15/12/2026, Claude, etapa 13: o balanço mostrou que o aparato de Charles 1906 e os fragmentos grego e latino não entraram nas notas, como o plano previa. Impacto: item 3 do pronto quando em aberto; Walber decide se vira etapa própria.

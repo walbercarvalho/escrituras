@@ -2151,3 +2151,7 @@ Texto-base: Dillmann 1851 (F90). Dicionário: Leslau 1987, imagens abertas salvo
 | ተወኀወኀ | tawaḫwaḫa | reluzir | reluzir | 108:13 | Dillmann, Lexicon col.883/PDF466 (nitere, cita 108:13 e 108:14) | Resplandecer é ተለሐየ; brilhar é በርሀ. |
 
 Variações registradas nos capítulos 105 a 108: ጽድቅ, verdade em 106:12 e 106:18 (Dillmann, Lexicon col.1313, veritas, cita 106:12), justiça nos outros lugares; ስቡሕ, luminoso em 108:4 e 108:5 (Dillmann, Lexicon col.357, lucidus, splendidus, cita os dois lugares), glorioso em 106:5; ተንሥአ, ser levantado em 106:3 e 106:11 (Dillmann, Lexicon col.637, tolli, suscipi, cita os dois lugares), levantar-se nos outros lugares; ምንባር, habitação em 106:7 (posição em 33:3, assento em 63:6); ተደመረ, unir-se em 105:2 e misturar-se em 106:14; ዓለም, mundo em 108:8, como em 5:25; ወድአ com outro perfeito, já, em 106:13 (Dillmann, Lexicon col.932); ኀለፈ com a lei por objeto, ultrapassar, em 106:14, como em 18:15; ፃዕር, sofrimento, grafado ጻዕር em 108:8; አውያት, lamentos, em 108:5, como em 83:6; ሕማም, dor em 108:5, como em 55:3; ፈተወ, cobiçar, em 108:9; ዘለዓለም, eterno em 108:10, com [?].
+
+## 1 Enoque em ge'ez: aprovação, 15/12/2026
+
+Os termos e nomes das seções de 1 Enoque em ge'ez acima (capítulo 1 a capítulos 105 a 108), na forma registrada, e os nomes da tabela ferramentas/leitura-fluida/nomes/enoque-geez.tsv foram aprovados por Walber com o livro (F108). Leituras marcadas com [?] continuam abertas (F28).

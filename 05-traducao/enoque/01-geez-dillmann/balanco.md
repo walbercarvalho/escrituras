@@ -1,6 +1,6 @@
 # Balanço: 1 Enoque em ge'ez, edição de Dillmann 1851
 
-Encerrado em 15/12/2026 e atualizado no mesmo dia com a etapa 13b (variantes de Charles 1906, F106 e F107). Estado editorial: rascunho conferido dos 108 capítulos, com o estilo do capítulo 1 aprovado por Walber (F94). A aprovação do texto (etapa 14 do plano) continua pendente, e com ela os termos e nomes propostos. As dúvidas [?] continuam abertas para a revisão futura (F28); este encerramento não as valida.
+Encerrado em 15/12/2026 e atualizado no mesmo dia com a etapa 13b (variantes de Charles 1906, F106 e F107). Estado editorial: aprovado por Walber em 15/12/2026 (F108, etapa 14 do plano), com o texto dos 108 capítulos, os termos do glossário e os nomes novos do livro; o estilo do capítulo 1 já fora aprovado (F94). As dúvidas [?] continuam abertas para a revisão futura (F28); a aprovação não as valida.
 
 ## 1. Texto, testemunho e alcance
 
@@ -43,7 +43,7 @@ Contagem por script sobre os dados dos capítulos (_trabalho/capNN). As notas in
 ## 4. Glossário
 
 - 23 seções de 1 Enoque em ge'ez no GLOSSARIO.md, com cerca de 300 linhas de proposta (termo, transliteração, forma no texto, sentido, primeira ocorrência, página do Leslau ou coluna do Lexicon) e os parágrafos de variação de cada lote.
-- Nomes: 122 formas na tabela do leitor (ferramentas/leitura-fluida/nomes/enoque-geez.tsv). Nomes que o livro tem em comum com Jubileus seguem a forma aprovada lá (F58); a conferência final achou nenhuma divergência. Nomes novos deste livro (os chefes dos Vigilantes, os guias do ano no Livro astronômico, os anjos das Parábolas) são propostas: nenhum foi aprovado por Walber.
+- Nomes: 122 formas na tabela do leitor (ferramentas/leitura-fluida/nomes/enoque-geez.tsv). Nomes que o livro tem em comum com Jubileus seguem a forma aprovada lá (F58); a conferência final achou nenhuma divergência. Nomes novos deste livro (os chefes dos Vigilantes, os guias do ano no Livro astronômico, os anjos das Parábolas) foram propostos aqui e aprovados com o livro (F108).
 - Variações registradas no glossário com o motivo, entre elas: ጽድቅ justiça e verdade (106:12, 106:18); ስቡሕ glorioso e luminoso (108:4-5); መድበራ nome do monte (28:1) e deserto [?] (77:7); ደደክ nome do espírito da geada (60:18) e gelada (76:12); Qayal, com ል, onde Jubileus tem Qayan.
 
 ## 5. Erros encontrados e corrigidos
@@ -64,6 +64,8 @@ Contagem por script sobre os dados dos capítulos (_trabalho/capNN). As notas in
 - F91 e F92: download de Dillmann (digital e imagem), Charles 1906 e da versão LET.
 - F93: download do Lexicon de Dillmann.
 - F94: estilo do capítulo 1 aprovado como padrão do livro.
+- F106 e F107: etapa das variantes de Charles 1906, no livro todo, no formato do piloto do capítulo 1.
+- F108: livro aprovado (texto, termos e nomes), com as dúvidas [?] abertas para a revisão futura.
 - F95 a F98: Filho do Homem e as formas do título.
 - F103 a F105: boi e touro, lobo e hiena, macho.
 - Pedidos de seguir para cada etapa e lote do plano, de 10 a 15/12/2026.
@@ -79,14 +81,14 @@ L105 a L133 em [LICOES.md](../../../LICOES.md). As que valem para outros livros:
 - Charles 1906: feito na etapa 13b (seção 2). Pontos que ficaram sem leitura segura na imagem estão nas verificações de cada lote (_trabalho/charles/verificacao-lote-NN.md) e ficaram fora das notas.
 - Paralelos aramaicos fora de 4Q201: 4Q202, 4Q204 a 4Q207 e 4Q212 (Epístola, Apocalipse das Semanas) não foram remetidos fora dos capítulos 1 a 11.
 - Não consultados: o glossário aramaico-grego-etíope de Milik; Flemming 1902; edições críticas modernas (Knibb 1978, Nickelsburg), com direitos reservados e fora da pasta.
-- Aprovação de Walber do texto, dos termos e dos nomes: etapa 14.
+- Aprovação de Walber do texto, dos termos e dos nomes: dada em 15/12/2026 (F108).
 
 ## 9. Entregas e histórico
 
 - Texto: [enoque-01.md](enoque-01.md) a [enoque-108.md](enoque-108.md), ge'ez acima do português, notas e termos de cada capítulo.
 - Versão de estudo, com o ge'ez e as notas: [enoque-leitura.html](enoque-leitura.html). Leitura corrida: [enoque-leitura-fluida.html](enoque-leitura-fluida.html). [Estante](../../estante.html).
 - Pasta de trabalho (_trabalho): fonte dividida em versículos; numeração e diferenças; por capítulo, análise, dados, primeiro rascunho, leitor independente, decisões sobre as propostas e retificações; imagens; scripts; conferência final.
-- Registros: DIARIO, PROGRESSO, GLOSSARIO, REVISAO-PENDENTE, LICOES, CATALOGO (seção 11), DECISOES (F88 a F107), PLANO-ENOQUE-GEEZ.md e a página do plano.
-- Commits: 0f32223 (escolha) e 812dfcb, 39796f0, 74c0103 (fontes e Lexicon); db3e1f0 (plano); 21fdbc5, 133283a, c3f90ef (diferenças e versículos); eec6b7d e 2564e8c (capítulo 1 e F94); 82cd88f a 0e4fe1c (2 a 36); 83c94aa a d5721fe (37 a 71, com F95 a F97); fa6f6ef, 55503b4, 32388ee (72 a 82); a0625fc, 0798a4a (83 a 90); 3d5229b, f9365b1, c5283b3, 213abee (91 a 108); c250af1 (conferência final); 7bc61af (este balanço); b405af0, b1a9c80 (piloto de Charles, F106 e F107), 9d754cb, 8d0d3de, e41e03c, 2437bb7, 8d98ff7, 03ccdf5, fd05873, e204ce7, 09e0828, b009ffe (notas de Charles, capítulos 2 a 108); a atualização do balanço no commit seguinte.
+- Registros: DIARIO, PROGRESSO, GLOSSARIO, REVISAO-PENDENTE, LICOES, CATALOGO (seção 11), DECISOES (F88 a F108), PLANO-ENOQUE-GEEZ.md e a página do plano.
+- Commits: 0f32223 (escolha) e 812dfcb, 39796f0, 74c0103 (fontes e Lexicon); db3e1f0 (plano); 21fdbc5, 133283a, c3f90ef (diferenças e versículos); eec6b7d e 2564e8c (capítulo 1 e F94); 82cd88f a 0e4fe1c (2 a 36); 83c94aa a d5721fe (37 a 71, com F95 a F97); fa6f6ef, 55503b4, 32388ee (72 a 82); a0625fc, 0798a4a (83 a 90); 3d5229b, f9365b1, c5283b3, 213abee (91 a 108); c250af1 (conferência final); 7bc61af (este balanço); b405af0, b1a9c80 (piloto de Charles, F106 e F107), 9d754cb, 8d0d3de, e41e03c, 2437bb7, 8d98ff7, 03ccdf5, fd05873, e204ce7, 09e0828, b009ffe (notas de Charles, capítulos 2 a 108); 42e8d8f (balanço da etapa 13b); a aprovação (F108) no commit seguinte.
 - Etapa 13b: _trabalho/charles (brief do leitor e do conferente, propostas, verificações e notas de cada lote, aplicar.py).
 - Correspondência conferida por script na etapa 12: o português dos 1060 versículos está igual nos dados, no Markdown, na versão de estudo e no leitor; âncoras de nota e links de REVISAO-PENDENTE completos. É conferência de arquivo, não validação linguística.
