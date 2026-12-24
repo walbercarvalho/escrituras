@@ -21,7 +21,7 @@ def estudo(d):
         s += [f"**{p},{l['numero']}**", "", l["original"], "", l["portugues"], ""]
     s += ["## Diferenças de sinal e de quebra de linha entre Dilley e Layton", ""]
     s += [f"- {x}" for x in d["diferencas_layton"]]
-    s += ["", "Nenhuma muda o sentido. Fica o texto de Dilley.", "", "## Notas", ""]
+    s += ["", d.get("fecho_diferencas", "Nenhuma muda o sentido. Fica o texto de Dilley."), "", "## Notas", ""]
     for n in d["notas"]:
         s += [f"<a id=\"{n['id'].lower()}\"></a>**{n['id']}** ({n['linhas']}). {n['texto']}", ""]
     s += ["## Termos novos enviados ao glossário", ""] + [f"- {t}" for t in d["termos_novos"]] + [""]

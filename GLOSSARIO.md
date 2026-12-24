@@ -2181,3 +2181,61 @@ Copta da edição de Dilley (Coptic Scriptorium), conferido na imagem de Layton.
 | ⲣ̄ϣⲡⲏⲣⲉ | ficar maravilhado | maravilhar-se | 32,18 | Azevedo p. 137 / PDF 183 |  |
 | ⲣ̄ϣⲟⲣⲡ ⲉ- | preceder | ser primeiro, ir adiante | 32,22 | Azevedo p. 141 / PDF 187 | Também 32,24. |
 | ϩⲟⲩⲛ, ⲃⲟⲗ (ⲃⲁⲗ) | interior, exterior | parte de dentro, parte de fora | 32,25-26 | Azevedo p. 163 / PDF 209; p. 12 / PDF 58 | O Azevedo dá estas duas frases como exemplo, sem indicar a origem. ⲃⲁⲗ por ⲃⲟⲗ: Layton, introdução, item 17. |
+
+## Evangelho de Tomé (NHC II,2), páginas 33 a 37: propostas, 24/12/2026
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ⲓ̈ⲁⲕⲱⲃⲟⲥ | Iakōbos | Iakobos (Tiago) | nome pessoal, do hebraico Yaaqov | 34,29 | Abbott-Smith p. 211 / PDF 225 (Ἰάκωβος) | O texto diz só o justo; não diz qual Iakobos é (T34-N12). |
+| ⲥⲓⲙⲱⲛ ⲡⲉⲧⲣⲟⲥ | Simōn Petros | Simon Petros (Simão Pedro) | nome pessoal; Petros, pedra | 34,33 | Abbott-Smith p. 406 / PDF 420 (Σίμων); Abbott-Smith p. 359 / PDF 373 (Πέτρος) | T34-N14. |
+| ⲙⲁⲑⲑⲁⲓⲟⲥ | Maththaios | Matthaios (Mateus) | nome pessoal | 35,1 | Abbott-Smith p. 275 / PDF 289 (Μαθθαῖος) | Layton começa o nome em 34,34. |
+| ⲙⲁⲣⲓϩⲁⲙ | Marihām | Mariham (Maria) | nome pessoal, do hebraico Miryam | 36,34 | Abbott-Smith p. 278 / PDF 292 (Μαρία, Μαριάμ) | O texto não diz qual Maria é (T36-N11). |
+
+### Escolhas lexicais das páginas 33 a 37
+
+| Original | Forma no texto | Sentido | Primeira ocorrência | Consulta | Observação |
+|---|---|---|---|---|---|
+| ⲉⲓⲱⲧ | Pai; pai | pai | 33,2 | Azevedo p. 28 / PDF 74 | Maiúscula proposta em Pai vivente e o vosso Pai; minúscula em 36,2-3 (T33-N02). |
+| ⲉⲓⲙⲉ | saber | saber, entender | 33,1 | Azevedo p. 26 / PDF 72 | Também 37,7. |
+| ⲥⲟⲟⲩⲛ | conhecer; saber | conhecer, saber | 32,26-27 | Azevedo p. 91 / PDF 137 | Conhecer com objeto; saber quando segue que (34,26 e 35,34). |
+| ⲙⲛ̄ⲧϩⲏⲕⲉ | pobreza | pobreza | 33,4 | Azevedo p. 155 / PDF 201 |  |
+| ϣⲏⲣⲉ ϣⲏⲙ | criancinha | criança pequena | 33,7 | Azevedo p. 132 / PDF 178 | Também 37,1. |
+| ⲕⲟⲩⲉⲓ | pequeno | pequeno, jovem | 33,7 | Azevedo p. 36 / PDF 82 | Também 33,32, 33,35, 37,20 e 37,23. |
+| ⲧⲟⲡⲟⲥ; ⲙⲁ | lugar | lugar | 33,8; 34,28 | Abbott-Smith p. 448 / PDF 462 (τόπος); Azevedo p. 44 / PDF 90 (ⲙⲁ) | Duas palavras com a mesma tradução, registrado. |
+| ⲟⲩⲁ ⲟⲩⲱⲧ | um só | um único, um e o mesmo | 33,10 | Azevedo p. 118 / PDF 164 | Também 37,29-30. |
+| ϭⲱⲗⲡ ⲉⲃⲟⲗ | revelar; descobrir | descobrir, revelar | 33,12 | Azevedo p. 184 / PDF 230 | Descobrir em 36,11, com os discípulos por sujeito (T36-N04). |
+| ⲟⲩⲱⲛϩ ⲉⲃⲟⲗ | manifestar-se | revelar, tornar claro, declarar | 33,13 | Azevedo p. 118 / PDF 164 | Separado de ϭⲱⲗⲡ (T33-N06). |
+| ⲙⲁⲑⲏⲧⲏⲥ | discípulo | discípulo | 33,14 | Abbott-Smith p. 275 / PDF 289 |  |
+| ⲛⲏⲥⲧⲉⲩⲉ; ϣⲗⲏⲗ; ⲉⲗⲉⲏⲙⲟⲥⲩⲛⲏ | jejuar; orar; esmola | jejuar; orar; misericórdia, esmola | 33,15-16 | Abbott-Smith p. 302 / PDF 316; Azevedo p. 134 / PDF 180; Abbott-Smith p. 145 / PDF 159 | As três voltam em 35,15-18. |
+| ⲙⲁⲕⲁⲣⲓⲟⲥ | bem-aventurado | bem-aventurado, feliz | 33,23-24 | Abbott-Smith p. 275 / PDF 289 | Também 36,14 e 36,17. |
+| ⲃⲏⲧ (de ⲃⲱⲧⲉ) | abominável | poluir, abominar | 33,26 | Azevedo p. 14 / PDF 60 | T33-N11. |
+| ⲣⲱⲙⲉ; ϩⲟⲟⲩⲧ; ⲥϩⲓⲙⲉ | homem; macho; mulher | ser humano; macho; mulher | 33,6; 37,29; 35,29 | Azevedo p. 81 / PDF 127; Azevedo p. 160 / PDF 206; Azevedo p. 97 / PDF 143 | ϩⲟⲟⲩⲧ não é homem no sentido de ser humano (T37-N12). |
+| ⲣⲙⲛ̄ϩⲏⲧ | sensato | pessoa de coração, de mente | 33,30 | Azevedo p. 81 / PDF 127 (ⲣⲙ̄ⲛ̄-); Azevedo p. 151 / PDF 197 (ϩⲏⲧ) | Também 33,34 e 35,2 (T33-N14). |
+| ⲧⲛ̄ⲧⲱⲛ; ⲉⲓⲛⲉ | ser semelhante; parecer-se | comparar, ser semelhante; assemelhar-se | 33,29; 34,32 | Azevedo p. 104 / PDF 150; Azevedo p. 26 / PDF 72 | Dois verbos, duas palavras. |
+| ⲕⲁϩ; ⲥⲱϣⲉ; ⲭⲱⲣⲁ | terra; campo; região | terra, solo, país; campo; região | 34,8; 37,1; 35,21 | Azevedo p. 31 / PDF 77; Azevedo p. 96 / PDF 142; Abbott-Smith p. 486 / PDF 500 (χώρα) |  |
+| ⲥⲟⲧⲉ | medida [?] | sem verbete com este sentido | 34,13 | Azevedo p. 91 / PDF 137 (remissões) | Sentido só do contexto (T34-N05). |
+| ⲕⲟⲥⲙⲟⲥ | mundo | mundo | 34,15 | Abbott-Smith p. 255 / PDF 269 |  |
+| ⲡⲁⲣⲁⲅⲉ | passar | passar | 34,16 | Abbott-Smith p. 338 / PDF 352 (παράγω) |  |
+| ⲟⲩⲟⲉⲓⲛ | luz | luz | 34,21-22 | Azevedo p. 116 / PDF 162 |  |
+| ⲇⲓⲕⲁⲓⲟⲥ | justo | justo | 34,29 | Abbott-Smith p. 116 / PDF 130 |  |
+| ⲁⲅⲅⲉⲗⲟⲥ | anjo | mensageiro, anjo | 34,33-34 | Abbott-Smith p. 4 / PDF 18 | T34-N14. |
+| ⲫⲓⲗⲟⲥⲟⲫⲟⲥ | filósofo | filósofo | 35,1-2 | Abbott-Smith p. 471 / PDF 485 |  |
+| ⲥⲁϩ | mestre | escriba, mestre | 35,3 | Azevedo p. 84 / PDF 130 |  |
+| ⲛⲟⲃⲉ | pecado | pecado | 35,16 | Azevedo p. 61 / PDF 107 |  |
+| ⲡ︤ⲛ︥︤ⲁ︥ (ⲡⲛⲉⲩⲙⲁ) | espírito | espírito | 35,19 | Abbott-Smith p. 367 / PDF 381 | Aqui, os vossos espíritos; não é nome divino. |
+| ϫⲱϩⲙ̄ | contaminar | contaminar | 35,25 | Azevedo p. 176 / PDF 222 |  |
+| ϫⲡⲟ | gerar | gerar, adquirir | 35,16 | Azevedo p. 173 / PDF 219 | Também 35,28. |
+| ⲟⲩⲱϣⲧ | adorar | saudar, adorar | 35,30 | Azevedo p. 120 / PDF 166 |  |
+| ⲙⲟⲛⲁⲭⲟⲥ | solitário | só, solitário; no copta cristão, monge | 36,4-5 | Azevedo p. 51 / PDF 97 (monge); Abbott-Smith p. 296 / PDF 310 (μόνος; sem verbete μοναχός) | Forma à espera de Walber (T36-N02). |
+| ⲱϩⲉ ⲉⲣⲁⲧ= | ficar de pé | pôr-se de pé, permanecer | 36,4 | Azevedo p. 127 / PDF 173 | Também 36,15. |
+| ϩⲏⲧ | coração | coração, mente | 36,8 | Azevedo p. 151 / PDF 197 |  |
+| ⲁⲣⲭⲏ; ϩⲁⲏ | princípio; fim | princípio; fim, último | 36,12; 36,10 | Abbott-Smith p. 62 / PDF 76; Azevedo p. 145 / PDF 191 | O códice escreve também ⲑⲁϩⲏ (T36-N05). |
+| ⲡⲁⲣⲁⲇⲓⲥⲟⲥ | paraíso | paraíso | 36,22 | Abbott-Smith p. 338 / PDF 352 |  |
+| ⲙⲛ̄ⲧⲉⲣⲟ ⲛⲙ̄ⲡⲏⲩⲉ | reino dos céus | reino dos céus | 36,27 | Azevedo p. 80 / PDF 126; Azevedo p. 72 / PDF 118 |  |
+| ⲥⲕⲉⲡⲏ | abrigo | abrigo, cobertura | 36,33 | Abbott-Smith p. 408 / PDF 422 (σκέπασμα; sem verbete σκέπη) |  |
+| ϫⲟⲉⲓⲥ | dono | senhor, dono | 37,2 | Azevedo p. 172 / PDF 218 | Donos de um campo e de uma casa, não título (T37-N02). |
+| ⲣⲉϥϫⲓⲟⲩⲉ; ⲗⲏⲥⲧⲏⲥ | ladrão; salteador | ladrão; salteador | 37,8; 37,13 | Azevedo p. 170 / PDF 216; Abbott-Smith p. 268 / PDF 282 | Duas palavras (T37-N03). |
+| ⲭⲣⲉⲓⲁ | necessidade | necessidade; assunto | 37,14 | Abbott-Smith p. 483 / PDF 497 | T37-N07. |
+| ⲉⲡⲓⲥⲧⲏⲙⲱⲛ | entendido | conhecedor, entendido | 37,16-17 | Abbott-Smith p. 174 / PDF 188 |  |
+| ⲥⲁ | lado | lado, parte | 37,26 | Azevedo p. 82 / PDF 128 | T37-N11. |
+| ϩⲓⲕⲱⲛ | imagem | imagem | 37,34 | Abbott-Smith p. 131 / PDF 145 (εἰκών) |  |

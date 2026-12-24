@@ -33,8 +33,8 @@ Estimativas de ordem de grandeza, tiradas de 1QS e de 1 Enoque em ge'ez. O Tomé
 | 3 | Preparar: arquivo de trabalho por página, com dito e lema; mapas de página do Azevedo e do Brill; fragmentos gregos localizados | Claude | 1 h | ~15 min | 200–350 mil | Sonnet 5.5 | feita |
 | 4 | Página 32 (prólogo, ditos 1 e 2, começo do 3): imagem Brill, análise, Azevedo, tradução, conferência, grego de P. Oxy. 654 em nota, leitor independente | Claude | 1 h 30 | ~1 h 30 (1 h do leitor independente) | 300–500 mil | Opus 5.5 (Fable 5.2 no leitor) | feita |
 | 5 | Walber ajusta o estilo da página 32 | Walber | 15 min | ~5 min | | | feita: aprovado sem ajuste (F116) |
-| 6 | Lote 1: páginas 33 a 37 | Claude | 5 h | | 1,5–2,5 mi | Opus 5.5 (Fable 5.2 no leitor) | próxima |
-| 7 | Lote 2: páginas 38 a 42 | Claude | 4 h 30 | | 1,5–2,5 mi | Opus 5.5 (Fable 5.2 no leitor) | pendente |
+| 6 | Lote 1: páginas 33 a 37 | Claude | 5 h | ~1 h (~16 min do leitor independente) | 1,5–2,5 mi (previsto; não medido) | Opus 5.5 e 5.6 (Fable 5.2 no leitor) | feita |
+| 7 | Lote 2: páginas 38 a 42 | Claude | 4 h 30 | | 1,5–2,5 mi | Opus 5.5 (Fable 5.2 no leitor) | próxima |
 | 8 | Lote 3: páginas 43 a 47 | Claude | 4 h 30 | | 1,5–2,5 mi | Opus 5.5 (Fable 5.2 no leitor) | pendente |
 | 9 | Lote 4: páginas 48 a 51 e subtítulo | Claude | 3 h 30 | | 1–2 mi | Opus 5.5 (Fable 5.2 no leitor) | pendente |
 | 10 | Conferência final por script | Claude | 45 min | | 200–400 mil | Sonnet 5.5 | pendente |
@@ -60,3 +60,6 @@ A avaliar: Coptic Dictionary Online (CC-BY-SA), se a página 32 mostrar verbetes
 
 - gerar.py do leitor passou a aceitar página em algarismos; ferramentas/gerar-html-tome.py faz a versão de estudo. Leitores dos outros livros conferidos: saíram idênticos.
 - L136: contar no arquivo antes de afirmar o que a fonte digital marca; cada afirmação de nota aponta a página que a diz.
+- Lote 1 (páginas 33 a 37): cerca de 1 h, contra 5 h previstas. As previsões dos lotes 2 a 4 ficam como estão até o segundo lote confirmar o ritmo.
+- L137: ler o leitor em texto corrido depois de gerar; nome composto com linha própria na tabela; hífen não fica no fim da linha. A glosa citada de um dicionário é a que ele dá.
+- À espera de Walber: maiúscula em Pai; solitários (36,4-5); forma do copta em 34,15, 34,24-25, 35,2 e 36,15; o artigo de 37,29-30.

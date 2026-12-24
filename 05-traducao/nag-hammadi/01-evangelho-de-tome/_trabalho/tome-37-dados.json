@@ -1,0 +1,323 @@
+{
+ "material": "Evangelho de Tomé",
+ "testemunho": "Nag Hammadi, Códice II, tratado 2 (NHC II,2)",
+ "coluna": "37",
+ "pagina": "37",
+ "linhas_codice": "37,1-35",
+ "ditos": "fim do 21 e 22 (o dito 21 começa em 36,33; o 22 termina em 37,35)",
+ "fonte": "01-fontes/copta-nag-hammadi/coptic-scriptorium-tome/thomas_gospel.xml (Paul Dilley, Coptic Scriptorium 6.2.0, CC-BY 4.0; F112).",
+ "conferencia": "Layton, em Nag Hammadi Codex II,2-7, vol. I (Brill), p. 62 / PDF 67 (copta de 37,1-35 e aparato); introdução, p. 10-13 / PDF 15-18. Estes ditos não têm fragmento grego em P. Oxy. 654, que termina no dito 7.",
+ "data": "24/12/2026",
+ "estado": "rascunho conferido, com as propostas do leitor independente já conferidas na fonte",
+ "linhas": [
+  {
+   "numero": "1",
+   "original": "ⲛ̄ϩⲛ̄ϣⲏⲣⲉ ϣⲏⲙ⳿ ⲉⲩϭⲉⲗⲓⲧ⳿ ⲁⲩⲥⲱϣⲉ ⲉⲧ",
+   "analise": "ⲛ̄ϩⲛ̄ϣⲏⲣⲉ ϣⲏⲙ⳿: com, artigo indefinido plural e ϣⲏⲣⲉ ϣⲏⲙ, criancinha (Azevedo p. 132 / PDF 178), como em 33,7. ⲉⲩϭⲉⲗⲓⲧ⳿: circunstancial do estativo de ϭⲟⲉⲓⲗⲉ, habitar, estar de passagem (Azevedo p. 181 / PDF 227). ⲁⲩⲥⲱϣⲉ: ⲁ por ⲉ (Layton, introdução, item 18, p. 11 / PDF 16), um campo (Azevedo p. 96 / PDF 142). ⲉⲧ|ⲱⲟⲩ ⲁⲛ ⲧⲉ: que não é deles.",
+   "portugues": "com criancinhas que habitam num campo que não é"
+  },
+  {
+   "numero": "2",
+   "original": "ⲱⲟⲩ ⲁⲛ ⲧⲉ ϩⲟⲧⲁⲛ ⲉⲩϣⲁⲉⲓ ⲛ̄ϭⲓⲛ̄ϫⲟⲉⲓⲥ",
+   "analise": "ⲉⲧ|ⲱⲟⲩ ⲁⲛ ⲧⲉ: que não é deles, com ⲡⲱ= (Azevedo p. 74 / PDF 120); delas, das criancinhas. ϩⲟⲧⲁⲛ ⲉⲩϣⲁⲉⲓ: quando, condicional de ⲉⲓ, vir (Azevedo p. 25 / PDF 71). ⲛ̄ϭⲓⲛ̄ϫⲟⲉⲓⲥ: sujeito posposto, os senhores, os donos (Azevedo p. 172 / PDF 218).",
+   "portugues": "delas. Quando vierem os donos"
+  },
+  {
+   "numero": "3",
+   "original": "ⲛ̄ⲧⲥⲱϣⲉ ⲥⲉⲛⲁϫⲟⲟⲥ ϫⲉⲕⲉⲧⲛ̄ⲥⲱϣⲉ",
+   "analise": "ⲛ̄ⲧⲥⲱϣⲉ: do campo (Azevedo p. 96 / PDF 142). ⲥⲉⲛⲁϫⲟⲟⲥ: futuro, eles dirão (Azevedo p. 174 / PDF 220). ϫⲉⲕⲉ: abre a fala; imperativo de ⲕⲱ ⲉⲃⲟⲗ, soltar, deixar (Azevedo p. 36 / PDF 82). ⲧⲛ̄ⲥⲱϣⲉ: o nosso campo.",
+   "portugues": "do campo, dirão: Deixai-nos"
+  },
+  {
+   "numero": "4",
+   "original": "ⲉⲃⲟⲗ ⲛⲁⲛ ⲛ̄ⲧⲟⲟⲩ ⲥⲉⲕⲁⲕⲁϩⲏⲩ ⲙ̄ⲡⲟⲩⲙ̄ⲧⲟ",
+   "analise": "ⲉⲃⲟⲗ ⲛⲁⲛ: parte do verbo deixar, e a nós. ⲛ̄ⲧⲟⲟⲩ: elas, pronome independente, realçado. ⲥⲉⲕⲁⲕⲁϩⲏⲩ: presente de ⲕⲱⲕ ⲁϩⲏⲩ, despir-se (Azevedo p. 37 / PDF 83). ⲙ̄ⲡⲟⲩⲙ̄ⲧⲟ: na presença deles.",
+   "portugues": "o nosso campo. Elas se despem diante"
+  },
+  {
+   "numero": "5",
+   "original": "ⲉⲃⲟⲗ ⲉⲧⲣⲟⲩⲕⲁⲁⲥ ⲉⲃⲟⲗ ⲛⲁⲩ ⲛ̄ⲥⲉϯⲧⲟⲩ",
+   "analise": "ⲉⲃⲟⲗ: parte de diante de (Azevedo p. 54 / PDF 100). ⲉⲧⲣⲟⲩⲕⲁⲁⲥ ⲉⲃⲟⲗ ⲛⲁⲩ: para que elas (Azevedo p. 105 / PDF 151) o deixem (Azevedo p. 36 / PDF 82) a eles, com ⲥ, o campo. ⲛ̄ⲥⲉϯⲧⲟⲩ|ⲥⲱϣⲉ: conjuntivo, e deem.",
+   "portugues": "deles, para lho deixarem e lhes darem o"
+  },
+  {
+   "numero": "6",
+   "original": "ⲥⲱϣⲉ ⲛⲁⲩ ⲇⲓⲁⲧⲟⲩⲧⲟ ϯϫⲱ ⲙⲙⲟⲥ ϫⲉⲉϥ⳿ϣⲁ",
+   "analise": "ⲧⲟⲩ|ⲥⲱϣⲉ ⲛⲁⲩ: o campo deles, a eles. ⲇⲓⲁⲧⲟⲩⲧⲟ: grego διὰ τοῦτο, por isso. ϯϫⲱ ⲙⲙⲟⲥ: presente, eu digo (Azevedo p. 174 / PDF 220); ⲥ antecipa a fala e cai. ϫⲉⲉϥ⳿ϣⲁ: abre a fala; condicional, se ele.",
+   "portugues": "campo deles. Por isso digo: Se"
+  },
+  {
+   "numero": "7",
+   "original": "ⲉⲓⲙⲉ ⲛ̄ϭⲓⲡϫⲉⲥϩⲛ̄ⲏⲉⲓ ϫⲉϥⲛⲏⲩ ⲛ̄ϭⲓ",
+   "analise": "ⲉⲓⲙⲉ: saber (Azevedo p. 26 / PDF 72). ⲛ̄ϭⲓⲡϫⲉⲥϩⲛ̄ⲏⲉⲓ: sujeito posposto, o senhor da casa, ϫⲉⲥ- forma curta de ϫⲟⲉⲓⲥ (Azevedo p. 172 / PDF 218) e ⲏⲓ, casa (Azevedo p. 24 / PDF 70). ϫⲉϥⲛⲏⲩ: que ele vem, estativo de ⲉⲓ (Azevedo p. 25 / PDF 71). ⲛ̄ϭⲓ: sujeito em 37,8.",
+   "portugues": "o dono da casa souber que vem"
+  },
+  {
+   "numero": "8",
+   "original": "ⲡⲣⲉϥϫⲓⲟⲩⲉ ϥⲛⲁⲣⲟⲉⲓⲥ ⲉⲙⲡⲁⲧⲉϥ⳿ⲉⲓ ⲛ̄ϥⲧⲙ",
+   "analise": "ⲡⲣⲉϥϫⲓⲟⲩⲉ: o ladrão, de ϫⲓⲟⲩⲉ, roubar (Azevedo p. 170 / PDF 216). ϥⲛⲁⲣⲟⲉⲓⲥ: futuro de ⲣⲟⲉⲓⲥ, vigiar (Azevedo p. 80 / PDF 126). ⲉⲙⲡⲁⲧⲉϥ⳿ⲉⲓ: antes que ele venha. ⲛ̄ϥⲧⲙ|ⲕⲁⲁϥ̂: conjuntivo negativo, com ⲧⲙ̄- (Azevedo p. 103 / PDF 149).",
+   "portugues": "o ladrão, vigiará antes que ele venha e não"
+  },
+  {
+   "numero": "9",
+   "original": "ⲕⲁⲁϥ̂ ⲉϣⲟϫⲧ⳿ ⲉϩⲟⲩⲛ ⲉⲡⲉϥⲏⲉⲓ ⲛ̄ⲧⲉⲧⲉϥ⳿",
+   "analise": "ⲕⲁⲁϥ̂: deixar (Azevedo p. 36 / PDF 82), com ϥ, o ladrão. ⲉϣⲟϫⲧ⳿: furar, escavar (Azevedo p. 137 / PDF 183). ⲉϩⲟⲩⲛ ⲉⲡⲉϥⲏⲉⲓ: para dentro da sua casa (Azevedo p. 163 / PDF 209) (Azevedo p. 24 / PDF 70). ⲛ̄ⲧⲉⲧⲉϥ⳿|ⲙⲛ̄ⲧⲉⲣⲟ: de, o seu reino.",
+   "portugues": "o deixará furar para dentro da sua casa do seu"
+  },
+  {
+   "numero": "10",
+   "original": "ⲙⲛ̄ⲧⲉⲣⲟ ⲉⲧⲣⲉϥϥⲓ ⲛ̄ⲛⲉϥ̂ⲥⲕⲉⲩⲟⲥ ⲛ̄ⲧⲱⲧⲛ̄",
+   "analise": "ⲙⲛ̄ⲧⲉⲣⲟ: reino (Azevedo p. 80 / PDF 126). ⲉⲧⲣⲉϥϥⲓ: para que ele leve (Azevedo p. 105 / PDF 151) (Azevedo p. 144 / PDF 190). ⲛ̄ⲛⲉϥ̂ⲥⲕⲉⲩⲟⲥ: os seus utensílios, bens, grego σκεῦος (Abbott-Smith p. 408 / PDF 422). ⲛ̄ⲧⲱⲧⲛ̄: vós, realçado.",
+   "portugues": "reino, para levar os seus bens. Vós,"
+  },
+  {
+   "numero": "11",
+   "original": "ⲇⲉ ⲣⲟⲉⲓⲥ ϩⲁⲧⲉϩⲏ ⲙ̄ⲡⲕⲟⲥⲙⲟⲥ ⲙⲟⲩⲣ⳿ ⲙ̄",
+   "analise": "ⲇⲉ: porém. ⲣⲟⲉⲓⲥ: imperativo de vigiar (Azevedo p. 80 / PDF 126). ϩⲁⲧⲉϩⲏ ⲙ̄ⲡⲕⲟⲥⲙⲟⲥ: diante de, antes de (Azevedo p. 150 / PDF 196) o mundo (Abbott-Smith p. 255 / PDF 269) (nota T37-N05). ⲙⲟⲩⲣ⳿ ⲙ̄|ⲙⲱⲧⲛ̄: imperativo de ⲙⲟⲩⲣ, cingir (Azevedo p. 55 / PDF 101), a vós.",
+   "portugues": "porém, vigiai diante do mundo. Cingi-vos"
+  },
+  {
+   "numero": "12",
+   "original": "ⲙⲱⲧⲛ̄ ⲉϫⲛ̄ⲛⲉⲧⲛ̄ϯⲡⲉ ϩⲛ̄ⲛⲟⲩⲛⲟϭ ⲛ̄ⲇⲩ",
+   "analise": "ⲙⲱⲧⲛ̄: vos. ⲉϫⲛ̄ⲛⲉⲧⲛ̄ϯⲡⲉ: sobre os vossos lombos (Azevedo p. 103 / PDF 149). ϩⲛ̄ⲛⲟⲩⲛⲟϭ: com uma grande (Azevedo p. 61 / PDF 107); ⲛ dobrado diante de ⲟⲩ (Layton, introdução, item 22.8, p. 12 / PDF 17). ⲛ̄ⲇⲩ|ⲛⲁⲙⲓⲥ: partido entre as linhas.",
+   "portugues": "sobre os vossos lombos com uma grande"
+  },
+  {
+   "numero": "13",
+   "original": "ⲛⲁⲙⲓⲥ ϣⲓⲛⲁ ϫⲉⲛⲉⲛ̄ⲗⲏⲥⲧⲏⲥ ϩⲉ ⲉϩⲓⲏ ⲉⲉⲓ",
+   "analise": "ⲇⲩ|ⲛⲁⲙⲓⲥ: grego δύναμις, força, poder (Abbott-Smith p. 123 / PDF 137). ϣⲓⲛⲁ ϫⲉ: grego ἵνα, para que, com ϫⲉ. ⲛⲉⲛ̄ⲗⲏⲥⲧⲏⲥ ϩⲉ: ⲛⲉ por ⲛ̄ⲛⲉ-, futuro terceiro negativo (Azevedo p. 61 / PDF 107); os salteadores, λῃστής (Abbott-Smith p. 268 / PDF 282), não achem (Azevedo p. 149 / PDF 195). ⲉϩⲓⲏ: caminho (Azevedo p. 153 / PDF 199), sem artigo. ⲉⲉⲓ: para vir (Azevedo p. 25 / PDF 71).",
+   "portugues": "força, para que os salteadores não achem caminho para vir"
+  },
+  {
+   "numero": "14",
+   "original": "ϣⲁⲣⲱⲧⲛ̄ ⲉⲡⲉⲓⲧⲉⲭⲣⲉⲓⲁ ⲉⲧⲉⲧⲛ̄ϭⲱϣⲧ⳿",
+   "analise": "ϣⲁⲣⲱⲧⲛ̄: até vós. ⲉⲡⲉⲓ: grego ἐπεί, visto que (Abbott-Smith p. 165 / PDF 179), como em 35,5. ⲧⲉⲭⲣⲉⲓⲁ: a necessidade, grego χρεία (Abbott-Smith p. 483 / PDF 497). ⲉⲧⲉⲧⲛ̄ϭⲱϣⲧ⳿: que vós esperais, ϭⲱϣⲧ ⲉⲃⲟⲗ ϩⲏⲧ= (Azevedo p. 185 / PDF 231).",
+   "portugues": "a vós, visto que a necessidade que esperais,"
+  },
+  {
+   "numero": "15",
+   "original": "ⲉⲃⲟⲗ ϩⲏⲧⲥ︦ ⲥⲉⲛⲁϩⲉ · ⲉⲣⲟⲥ · ⲙⲁⲣⲉϥϣⲱⲡⲉ",
+   "analise": "ⲉⲃⲟⲗ ϩⲏⲧⲥ︦: fim de esperar, com ⲥ, que retoma a necessidade e não se repete. ⲥⲉⲛⲁϩⲉ ⲉⲣⲟⲥ: futuro, eles a acharão (Azevedo p. 149 / PDF 195). ⲙⲁⲣⲉϥϣⲱⲡⲉ: optativo de ϣⲱⲡⲉ, vir a estar (Azevedo p. 140 / PDF 186).",
+   "portugues": "eles a acharão. Que esteja"
+  },
+  {
+   "numero": "16",
+   "original": "ϩⲛ̄ⲧⲉⲧⲛ̄ⲙⲏⲧⲉ ⲛ̄ϭⲓⲟⲩⲣⲱⲙⲉ ⲛⲉⲡⲓⲥⲧⲏ",
+   "analise": "ϩⲛ̄ⲧⲉⲧⲛ̄ⲙⲏⲧⲉ: no vosso meio (Azevedo p. 48 / PDF 94). ⲛ̄ϭⲓⲟⲩⲣⲱⲙⲉ: sujeito posposto, um homem (Azevedo p. 81 / PDF 127). ⲛⲉⲡⲓⲥⲧⲏ|ⲙⲱⲛ: grego ἐπιστήμων, conhecedor, entendido (Abbott-Smith p. 174 / PDF 188).",
+   "portugues": "no vosso meio um homem entendido."
+  },
+  {
+   "numero": "17",
+   "original": "ⲙⲱⲛ ⲛ̄ⲧⲁⲣⲉⲡⲕⲁⲣⲡⲟⲥ ⲡⲱϩ ⲁϥⲉⲓ ϩⲛ̄ⲛⲟⲩ",
+   "analise": "ⲛ̄ⲧⲁⲣⲉⲡⲕⲁⲣⲡⲟⲥ ⲡⲱϩ: temporal, quando o fruto (Abbott-Smith p. 231 / PDF 245) alcançou, amadureceu (Azevedo p. 76 / PDF 122). ⲁϥⲉⲓ: perfeito de ⲉⲓ, vir (Azevedo p. 25 / PDF 71); ele, sem nome. ϩⲛ̄ⲛⲟⲩ|ϭⲉⲡⲏ: em uma pressa.",
+   "portugues": "Quando o fruto amadureceu, ele veio com"
+  },
+  {
+   "numero": "18",
+   "original": "ϭⲉⲡⲏ ⲉⲡⲉϥⲁⲥϩ ϩⲛ̄ⲧⲉϥϭⲓϫ ⲁϥϩⲁⲥϥ ⲡⲉ",
+   "analise": "ϭⲉⲡⲏ: pressa (Azevedo p. 179 / PDF 225). ⲉⲡⲉϥⲁⲥϩ ϩⲛ̄ⲧⲉϥϭⲓϫ: circunstancial sem verbo, a sua foice (Azevedo p. 127 / PDF 173) [estando] na sua mão (Azevedo p. 180 / PDF 226). ⲁϥϩⲁⲥϥ: perfeito de ⲱϩⲥ, ceifar (Azevedo p. 127 / PDF 173), com ϥ, o fruto. ⲡⲉ|ⲧⲉⲟⲩⲛ̄: aquele que tem.",
+   "portugues": "pressa, a sua foice na sua mão, ceifou-o. Aquele"
+  },
+  {
+   "numero": "19",
+   "original": "ⲧⲉⲟⲩⲛ̄ⲙⲁⲁϫⲉ ⲙ̄ⲙⲟϥ ⲉⲥⲱⲧⲙ̄ ⲙⲁⲣⲉϥⲥⲱⲧⲙ̄",
+   "analise": "ⲡⲉ|ⲧⲉⲟⲩⲛ̄ⲙⲁⲁϫⲉ ⲙ̄ⲙⲟϥ: aquele que tem ouvido (Azevedo p. 44 / PDF 90). ⲉⲥⲱⲧⲙ̄: para ouvir (Azevedo p. 95 / PDF 141). ⲙⲁⲣⲉϥⲥⲱⲧⲙ̄: que ele ouça. A mesma frase de 34,2-3.",
+   "portugues": "que tem ouvidos para ouvir, que ouça."
+  },
+  {
+   "numero": "20",
+   "ditos": [
+    "22"
+   ],
+   "original": "ⲁⲓ︤ⲥ︥ ⲛⲁⲩ ⲁϩⲛ̄ⲕⲟⲩⲉⲓ ⲉⲩϫⲓⲉⲣⲱⲧⲉ ⲡⲉϫⲁϥ ⲛ̄",
+   "analise": "ⲁⲓ︤ⲥ︥ ⲛⲁⲩ: perfeito, Iesous viu (Azevedo p. 58 / PDF 104). ⲁϩⲛ̄ⲕⲟⲩⲉⲓ: ⲁ por ⲉ, objeto de ver (Layton, introdução, item 18, p. 11 / PDF 16); pequenos (Azevedo p. 36 / PDF 82), artigo indefinido plural. ⲉⲩϫⲓⲉⲣⲱⲧⲉ: circunstancial de ϫⲓ, tomar (Azevedo p. 169 / PDF 215), com ⲉⲣⲱⲧⲉ, leite (Azevedo p. 20 / PDF 66). ⲡⲉϫⲁϥ ⲛ̄: disse a; o português não repete o sujeito, já nomeado.",
+   "portugues": "(22) Iesous viu pequenos que tomavam leite. Disse"
+  },
+  {
+   "numero": "21",
+   "original": "ⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ ϫⲉⲛⲉⲉⲓⲕⲟⲩⲉⲓ ⲉⲧϫⲓⲉⲣⲱ",
+   "analise": "ⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ: os seus discípulos (Abbott-Smith p. 275 / PDF 289). ϫⲉⲛⲉⲉⲓⲕⲟⲩⲉⲓ: abre a fala; estes pequenos (Azevedo p. 36 / PDF 82). ⲉⲧϫⲓⲉⲣⲱ|ⲧⲉ: relativo presente, que tomam leite.",
+   "portugues": "aos seus discípulos: Estes pequenos que tomam"
+  },
+  {
+   "numero": "22",
+   "original": "ⲧⲉ ⲉⲩⲧⲛ̄ⲧⲱⲛ ⲁⲛⲉⲧⲃⲏⲕ ⲉϩⲟⲩⲛ ⲁⲧⲙⲛ̄",
+   "analise": "ⲉⲣⲱ|ⲧⲉ: leite (Azevedo p. 20 / PDF 66). ⲉⲩⲧⲛ̄ⲧⲱⲛ: segundo presente do estativo, são semelhantes (Azevedo p. 104 / PDF 150). ⲁⲛⲉⲧⲃⲏⲕ ⲉϩⲟⲩⲛ: ⲁ por ⲉ (Layton, introdução, item 18, p. 11 / PDF 16), aos que entram, estativo de ⲃⲱⲕ, ir (Azevedo p. 13 / PDF 59), com para dentro (Azevedo p. 163 / PDF 209). ⲁⲧⲙⲛ̄|ⲧⲉⲣⲟ: ao reino.",
+   "portugues": "leite são semelhantes aos que entram no"
+  },
+  {
+   "numero": "23",
+   "original": "ⲧⲉⲣⲟ ⲡⲉϫⲁⲩ ⲛⲁϥ⳿ ϫⲉⲉⲉⲓⲉⲛⲟ ⲛ̄ⲕⲟⲩⲉⲓ ⲧⲛ̄",
+   "analise": "ⲙⲛ̄|ⲧⲉⲣⲟ: reino (Azevedo p. 80 / PDF 126). ⲡⲉϫⲁⲩ ⲛⲁϥ⳿: disseram-lhe. ϫⲉⲉⲉⲓⲉ: abre a fala; então, que também abre pergunta (Azevedo p. 25 / PDF 71). ⲛⲟ ⲛ̄ⲕⲟⲩⲉⲓ: por ⲉⲛⲟ, sendo nós pequenos, com um só ⲉ (Layton, introdução, item 21.1, p. 12 / PDF 17), que cita 37,23; estativo de ⲉⲓⲣⲉ, ser (Azevedo p. 27 / PDF 73). ⲧⲛ̄|ⲛⲁⲃⲱⲕ⳿: futuro, nós.",
+   "portugues": "reino. Disseram-lhe: Então, sendo pequenos,"
+  },
+  {
+   "numero": "24",
+   "original": "ⲛⲁⲃⲱⲕ⳿ ⲉϩⲟⲩⲛ ⲉⲧⲙⲛ̄ⲧⲉⲣⲟ ⲡⲉϫⲉⲓⲏ︤ⲥ︥ ⲛⲁⲩ",
+   "analise": "ⲛⲁⲃⲱⲕ⳿ ⲉϩⲟⲩⲛ: ir (Azevedo p. 13 / PDF 59) para dentro (Azevedo p. 163 / PDF 209), entrar. ⲉⲧⲙⲛ̄ⲧⲉⲣⲟ: no reino. ⲡⲉϫⲉⲓⲏ︤ⲥ︥ ⲛⲁⲩ: disse-lhes Iesous, com a abreviatura ⲓⲏⲥ, como em 35,4.",
+   "portugues": "entraremos no reino? Disse-lhes Iesous:"
+  },
+  {
+   "numero": "25",
+   "original": "ϫⲉϩⲟⲧⲁⲛ ⲉⲧⲉⲧⲛ̄ϣⲁⲣ̄ⲡⲥⲛⲁⲩ ⲟⲩⲁ ⲁⲩⲱ ⲉ",
+   "analise": "ϩⲟⲧⲁⲛ ⲉⲧⲉⲧⲛ̄ϣⲁⲣ̄: quando, condicional de ⲉⲓⲣⲉ, fazer (Azevedo p. 27 / PDF 73). ⲡⲥⲛⲁⲩ ⲟⲩⲁ: os dois (Azevedo p. 89 / PDF 135), um (Azevedo p. 113 / PDF 159) (Layton, i.e. ⲛ̄ⲟⲩⲁ). ⲁⲩⲱ: e. ⲉ|ⲧⲉⲧⲛ̄ϣⲁⲣ̄: segundo condicional, sem outro ϩⲟⲧⲁⲛ; o quando da linha vale para os dois.",
+   "portugues": "Quando fizerdes dos dois um, e"
+  },
+  {
+   "numero": "26",
+   "original": "ⲧⲉⲧⲛ̄ϣⲁⲣ̄ⲡⲥⲁ ⲛϩⲟⲩⲛ ⲛ̄ⲑⲉ ⲙ̄ⲡⲥⲁ ⲛⲃⲟⲗ",
+   "analise": "ⲡⲥⲁ ⲛϩⲟⲩⲛ: o lado (Azevedo p. 82 / PDF 128) de dentro (Azevedo p. 163 / PDF 209), interior, como em 32,25. ⲛ̄ⲑⲉ: como (Azevedo p. 63 / PDF 109). ⲙ̄ⲡⲥⲁ ⲛⲃⲟⲗ: o lado de fora (Azevedo p. 12 / PDF 58), exterior.",
+   "portugues": "fizerdes o lado interior como o lado exterior"
+  },
+  {
+   "numero": "27",
+   "original": "ⲁⲩⲱ ⲡⲥⲁ ⲛⲃⲟⲗ ⲛ̄ⲑⲉ ⲙ̄ⲡⲥⲁ ⲛϩⲟⲩⲛ ⲁⲩⲱ ⲡⲥⲁ ⲛ",
+   "analise": "ⲁⲩⲱ ⲡⲥⲁ ⲛⲃⲟⲗ ⲛ̄ⲑⲉ ⲙ̄ⲡⲥⲁ ⲛϩⲟⲩⲛ: e o lado exterior como o lado interior. ⲁⲩⲱ: e. ⲡⲥⲁ ⲛ|ⲧⲡⲉ: o lado de cima.",
+   "portugues": "e o lado exterior como o lado interior, e o lado de"
+  },
+  {
+   "numero": "28",
+   "original": "ⲧⲡⲉ ⲛ̄ⲑⲉ ⲙ̄ⲡⲥⲁ ⲙⲡⲓⲧⲛ̄ ⲁⲩⲱ ϣⲓⲛⲁ ⲉⲧⲉ",
+   "analise": "ⲧⲡⲉ: o alto, de céu (Azevedo p. 72 / PDF 118). ⲛ̄ⲑⲉ ⲙ̄ⲡⲥⲁ ⲙⲡⲓⲧⲛ̄: como o lado de baixo, de ⲉⲓⲧⲛ̄, chão (Azevedo p. 27 / PDF 73). ⲁⲩⲱ: e. ϣⲓⲛⲁ: grego ἵνα, para que. ⲉⲧⲉ|ⲧⲛⲁⲉⲓⲣⲉ: segundo futuro, façais.",
+   "portugues": "cima como o lado de baixo, e para que"
+  },
+  {
+   "numero": "29",
+   "original": "ⲧⲛⲁⲉⲓⲣⲉ ⲙ̄ⲫⲟ·ⲟⲩⲧ ⲙⲛ̄ⲧⲥϩⲓⲙⲉ ⲙ̄ⲡⲓⲟⲩⲁ",
+   "analise": "ⲧⲛⲁⲉⲓⲣⲉ: fazer (Azevedo p. 27 / PDF 73). ⲙ̄ⲫⲟ·ⲟⲩⲧ ⲙⲛ̄ⲧⲥϩⲓⲙⲉ: o macho (Azevedo p. 160 / PDF 206) e, à letra com, a mulher (Azevedo p. 97 / PDF 143). ⲙ̄ⲡⲓⲟⲩⲁ: um (Azevedo p. 113 / PDF 159), com o artigo ⲡⲓ-, o um, esse um.",
+   "portugues": "façais do macho e da mulher um"
+  },
+  {
+   "numero": "30",
+   "original": "ⲟⲩⲱⲧ · ϫⲉⲕⲁⲁⲥ ⲛⲉⲫⲟⲟⲩⲧ · ⲣ̄ϩⲟⲟⲩⲧ · ⲛ̄ⲧⲉ",
+   "analise": "ⲟⲩⲱⲧ: único (Azevedo p. 118 / PDF 164); com ⲟⲩⲁ, um só, como em 33,10. ϫⲉⲕⲁⲁⲥ: para que. ⲛⲉⲫⲟⲟⲩⲧ ⲣ̄ϩⲟⲟⲩⲧ: ⲛⲉ por ⲛ̄ⲛⲉ-, negativo (Azevedo p. 61 / PDF 107); o macho não seja macho (Azevedo p. 160 / PDF 206). ⲛ̄ⲧⲉ: conjuntivo, continua a negação (nota T37-N12).",
+   "portugues": "só, para que o macho não seja macho [nem]"
+  },
+  {
+   "numero": "31",
+   "original": "ⲧⲥϩⲓⲙⲉ ⲣ̄ⲥϩⲓⲙⲉ ϩⲟⲧⲁⲛ ⲉⲧⲉⲧⲛ̄ϣⲁⲉⲓⲣⲉ",
+   "analise": "ⲧⲥϩⲓⲙⲉ ⲣ̄ⲥϩⲓⲙⲉ: a mulher seja mulher (Azevedo p. 97 / PDF 143). ϩⲟⲧⲁⲛ ⲉⲧⲉⲧⲛ̄ϣⲁⲉⲓⲣⲉ: quando fizerdes (Azevedo p. 27 / PDF 73), sem ⲁⲩⲱ.",
+   "portugues": "a mulher seja mulher; quando fizerdes"
+  },
+  {
+   "numero": "32",
+   "original": "ⲛ̄ϩⲛ̄ⲃⲁⲗ ⲉⲡⲙⲁ ⲛ̄ⲟⲩⲃⲁⲗ · ⲁⲩⲱ ⲟⲩϭⲓϫ⳿",
+   "analise": "ⲛ̄ϩⲛ̄ⲃⲁⲗ: olhos (Azevedo p. 10 / PDF 56), artigo indefinido plural. ⲉⲡⲙⲁ ⲛ̄: no lugar de (Azevedo p. 44 / PDF 90). ⲟⲩⲃⲁⲗ: um olho. ⲁⲩⲱ: e. ⲟⲩϭⲓϫ⳿: uma mão (Azevedo p. 180 / PDF 226).",
+   "portugues": "olhos no lugar de um olho, e uma mão"
+  },
+  {
+   "numero": "33",
+   "original": "ⲉⲡⲙⲁ ⲛ̄ⲛⲟⲩϭⲓϫ · ⲁⲩⲱ ⲟⲩ ⲉⲣⲏⲧⲉ ⲉⲡⲙⲁ",
+   "analise": "ⲉⲡⲙⲁ ⲛ̄ⲛⲟⲩϭⲓϫ: no lugar de uma mão, com ⲛ̄ dobrado (Layton, introdução, item 22.1, p. 12 / PDF 17). ⲁⲩⲱ: e. ⲟⲩ ⲉⲣⲏⲧⲉ: um pé (Azevedo p. 114 / PDF 160), com ⲟⲩ por ⲟⲩⲟⲩ (Layton, introdução, item 21.1, p. 12 / PDF 17), que cita 37,33-34. ⲉⲡⲙⲁ: no lugar.",
+   "portugues": "no lugar de uma mão, e um pé no lugar"
+  },
+  {
+   "numero": "34",
+   "original": "ⲛ̄ⲟⲩⲉⲣⲏⲧⲉ ⲟⲩϩⲓⲕⲱⲛ · ⲉⲡⲙⲁ ⲛ̄ⲟⲩϩⲓⲕⲱⲛ",
+   "analise": "ⲛ̄ⲟⲩⲉⲣⲏⲧⲉ: de um pé (Azevedo p. 114 / PDF 160). ⲟⲩϩⲓⲕⲱⲛ ⲉⲡⲙⲁ ⲛ̄ⲟⲩϩⲓⲕⲱⲛ: uma imagem no lugar de uma imagem, grego εἰκών (Abbott-Smith p. 131 / PDF 145); sem ⲁⲩⲱ.",
+   "portugues": "de um pé, uma imagem no lugar de uma imagem,"
+  },
+  {
+   "numero": "35",
+   "original": "ⲧⲟⲧⲉ ⲧⲉⲧⲛⲁⲃⲱⲕ̂ ⲉϩⲟⲩⲛ [ⲉⲧ]ⲙⲛ̄[ⲧⲉⲣ]ⲟ⳿",
+   "analise": "ⲧⲟⲧⲉ: então, grego τότε (Abbott-Smith p. 448 / PDF 462), como em 32,27. ⲧⲉⲧⲛⲁⲃⲱⲕ̂ ⲉϩⲟⲩⲛ: futuro, entrareis (Azevedo p. 13 / PDF 59) (Azevedo p. 163 / PDF 209). [ⲉⲧ]ⲙⲛ̄[ⲧⲉⲣ]ⲟ⳿: no reino (Azevedo p. 80 / PDF 126); as letras entre colchetes são restauração de editor (nota T37-N14).",
+   "portugues": "então entrareis no [rei]no."
+  }
+ ],
+ "diferencas_layton": [
+  "37,35: Dilley [ⲉⲧ]ⲙⲛ̄[ⲧⲉⲣ]ⲟ⳿; Layton ⲉ[ⲧ]ⲙⲛ̄[ⲧⲉⲣ]ⲟ', com pontos sob ⲉ e ⲙⲛ.",
+  "37,13: Layton ⲛⲉ ⲛⲗⲏⲥⲧⲏⲥ, sem o traço sobre o ⲛ.",
+  "37,16: Layton ⲛ̄ⲉⲡⲓⲥⲧⲏ, com traço; Dilley ⲛⲉⲡⲓⲥⲧⲏ.",
+  "37,15: Layton ⲥⲉⲛⲁϩⲉ' ⲉⲣⲟⲥ, com apóstrofo; Dilley põe pontos ·.",
+  "37,29, 37,30, 37,32, 37,33 e 37,34: Layton tem apóstrofo onde Dilley põe o ponto ·.",
+  "37,19 e 37,22: Layton ⲙ̄ⲙⲟϥ' e ⲁⲛⲉⲧⲃⲏⲕ', com apóstrofo.",
+  "37,27 e 37,34: Layton ⲡⲥⲁ(ⲛ) e ϩⲓⲕⲱ(ⲛ), com o ⲛ escrito como traço.",
+  "Quebras de linha, só de lugar: Layton ⲉⲧⲱ|ⲟⲩ (1/2), ⲙ̄ⲡⲟⲩⲙ̄|ⲧⲟ (4/5), ⲉϥ'|ϣⲁⲉⲓⲙⲉ (6/7) e ⲛ̄ϥⲧⲙ̄|ⲕⲁⲁϥ' (8/9)."
+ ],
+ "fecho_diferencas": "Nenhuma muda o sentido; na última linha os dois restauram a mesma palavra. Fica o texto de Dilley.",
+ "notas": [
+  {
+   "id": "T37-N01",
+   "linhas": "37,1-2",
+   "texto": "Criancinhas que habitam. ϭⲟⲉⲓⲗⲉ é morar, e também hospedar-se, estar de passagem (Azevedo p. 181 / PDF 227); o campo é de outros, e as duas ideias cabem."
+  },
+  {
+   "id": "T37-N02",
+   "linhas": "37,2-6",
+   "texto": "Os donos do campo. ϫⲟⲉⲓⲥ é senhor e também dono (Azevedo p. 172 / PDF 218); aqui são donos de um campo, no plural, e não é título. Em copta os pronomes de 37,4-6 são todos eles, e não se distingue pela forma quem deixa o campo a quem. A tradução entende que as criancinhas se despem e que elas deixam o campo aos donos; o elas do português é interpretação, apoiada em ⲛ̄ⲧⲟⲟⲩ, que muda o sujeito. O copta repete a mesma ideia com deixar e com dar."
+  },
+  {
+   "id": "T37-N03",
+   "linhas": "37,6-9",
+   "texto": "Dono da casa e ladrão. ⲣⲉϥϫⲓⲟⲩⲉ, quem rouba, é ladrão; ⲗⲏⲥⲧⲏⲥ, em 37,13, é palavra grega para quem rouba com violência (Abbott-Smith p. 268 / PDF 282), e fica salteador, para não juntar as duas palavras."
+  },
+  {
+   "id": "T37-N04",
+   "linhas": "37,9-10",
+   "texto": "Da sua casa do seu reino. O códice tem as duas expressões seguidas. Layton registra que Leipoldt suprime do seu reino, como acréscimo; Dilley mantém, e a tradução também."
+  },
+  {
+   "id": "T37-N05",
+   "linhas": "37,10-11",
+   "texto": "Vigiai diante do mundo. ϩⲁⲧⲉϩⲏ é diante de e também antes de (Azevedo p. 150 / PDF 196); em 36,18 o contexto é de tempo, e aqui a tradução escolhe o lugar. O sentido pode ser estar em guarda contra o mundo."
+  },
+  {
+   "id": "T37-N06",
+   "linhas": "37,11-13",
+   "texto": "Cingi-vos sobre os vossos lombos. É a imagem de quem prende a roupa para o trabalho ou para a luta. ϯⲡⲉ, lombos, tem as mesmas letras de ϯⲡⲉ, gosto, de provar da morte (36,16), mas é outra palavra."
+  },
+  {
+   "id": "T37-N07",
+   "linhas": "37,14-15",
+   "texto": "A necessidade que esperais, eles a acharão. ⲭⲣⲉⲓⲁ é necessidade, coisa necessária, e também assunto (Abbott-Smith p. 483 / PDF 497); o texto não diz qual é. Eles podem ser os salteadores, os últimos nomeados, ou ninguém em particular: a terceira pessoa do plural sem sujeito nomeado vale também por passivo, será achada, como em 35,17. A frase é difícil também em copta, e a tradução fica literal."
+  },
+  {
+   "id": "T37-N08",
+   "linhas": "37,17-18",
+   "texto": "Ele veio com pressa. O texto não diz quem vem; pode ser o homem entendido de 37,16. A sua foice na sua mão é uma frase sem verbo em copta."
+  },
+  {
+   "id": "T37-N09",
+   "linhas": "37,20-22",
+   "texto": "Pequenos que tomavam leite. ϫⲓ-ⲉⲣⲱⲧⲉ é, à letra, tomar leite; aqui, crianças de peito que mamam. ⲕⲟⲩⲉⲓ é pequeno, a mesma palavra dos peixes pequenos de 33,32, e por isso não se traduz por criança."
+  },
+  {
+   "id": "T37-N10",
+   "linhas": "37,23-24",
+   "texto": "Então, sendo pequenos. ⲉⲉⲓⲉ pode abrir uma pergunta ou uma conclusão. O códice escreve ⲉⲉⲓⲉⲛⲟ, que Layton entende como ⲉⲉⲓⲉ ⲉⲛⲟ, com um ⲉ em vez de dois."
+  },
+  {
+   "id": "T37-N11",
+   "linhas": "37,25-28",
+   "texto": "Dos dois um. ⲡⲥⲛⲁⲩ, os dois, com artigo, é a mesma expressão de 34,23, e ⲟⲩⲁ, um, também está lá. Lado traduz ⲥⲁ, lado, parte (Azevedo p. 82 / PDF 128), que o copta repete em cada expressão; interior e exterior seguem 32,25-26, onde a palavra lado não aparece."
+  },
+  {
+   "id": "T37-N12",
+   "linhas": "37,28-31",
+   "texto": "Macho e mulher. O copta tem ϩⲟⲟⲩⲧ, macho, e não ⲣⲱⲙⲉ, homem, ser humano; e ⲥϩⲓⲙⲉ, mulher. O português guarda a diferença. Um só, em 37,29-30, tem aqui o artigo ⲡⲓ-, o um só, que falta em 33,10; o português não o mostra. Seja macho traduz ⲣ̄-ϩⲟⲟⲩⲧ, fazer-se, ser macho. [nem]: a negação está só no primeiro verbo, e o segundo a continua. A frase começa com para que, no meio de uma série de quando, e volta a quando em 37,31; o português guarda a quebra."
+  },
+  {
+   "id": "T37-N13",
+   "linhas": "37,31-34",
+   "texto": "Olhos no lugar de um olho. O copta tem o plural olhos no primeiro membro e o singular nos outros, e assim fica. Uma imagem no lugar de uma imagem vem sem e."
+  },
+  {
+   "id": "T37-N14",
+   "linhas": "37,35",
+   "texto": "No reino. As letras ⲉⲧ e ⲧⲉⲣ faltam no papiro; restam ⲙⲛ e ⲟ. A restauração é a mesma em Dilley e em Layton e repete 37,24. Layton lê também o ⲉ inicial, com ponto de dúvida."
+  }
+ ],
+ "termos_novos": [
+  "ⲥⲱϣⲉ, campo",
+  "ϫⲟⲉⲓⲥ, dono",
+  "ⲣⲉϥϫⲓⲟⲩⲉ, ladrão; ⲗⲏⲥⲧⲏⲥ, salteador",
+  "ⲥⲕⲉⲩⲟⲥ, bens",
+  "ⲇⲩⲛⲁⲙⲓⲥ, força",
+  "ⲭⲣⲉⲓⲁ, necessidade",
+  "ⲉⲡⲓⲥⲧⲏⲙⲱⲛ, entendido",
+  "ⲕⲟⲩⲉⲓ, pequeno",
+  "ⲥⲁ, lado",
+  "ϩⲟⲟⲩⲧ, macho; ⲥϩⲓⲙⲉ, mulher",
+  "ϩⲓⲕⲱⲛ, imagem"
+ ]
+}

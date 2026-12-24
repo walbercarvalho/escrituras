@@ -1037,3 +1037,12 @@ Material: 1 Enoque em ge'ez, texto de Dillmann 1851 (transcrição de HaCohen co
 | geez-100-9 | 100:9, እለ ፡ ግብረ ፡ ረሳዕክሙ | que, [em] obra, agistes impiamente [?]: ረሳዕክሙ é perfeito de 2ª m. pl. de ረስዐ; ግብረ fica como acusativo de referência, função que não está clara; Knibb, that you have impiously done. Charles 1906: ver [enoque-100.md, E100-C01](05-traducao/enoque/01-geez-dillmann/enoque-100.md#e100-c01). | [enoque-100.md, E100-N03](05-traducao/enoque/01-geez-dillmann/enoque-100.md#e100-n03) | Aberta |
 | geez-103-14 | 103:14, ኀበ ፡ መላእክት | junto aos anjos [?]: o Lexicon (col.48/PDF48) dá também chefe, prefeito para መልአክ; Knibb, rulers; em 104:3 a mesma questão fica só na nota. Charles 1906: ver [enoque-103.md, E103-C01](05-traducao/enoque/01-geez-dillmann/enoque-103.md#e103-c01). | [enoque-103.md, E103-N03](05-traducao/enoque/01-geez-dillmann/enoque-103.md#e103-n03) | Aberta |
 | geez-108-10 | 108:10, እምእስትንፋሶሙ ፡ ዘለዓለም | mais do que o fôlego deles eterno [?]: ዘለዓለም é eterno no glossário, mas pode ser do mundo, como ዓለም em 108:8 (Knibb, their life in the world), ou ir com amando (para sempre) ou com o céu. Charles 1906: ver [enoque-108.md, E108-C01](05-traducao/enoque/01-geez-dillmann/enoque-108.md#e108-c01). | [enoque-108.md, E108-N03](05-traducao/enoque/01-geez-dillmann/enoque-108.md#e108-n03) | Aberta |
+
+## Evangelho de Tomé (NHC II,2), copta, páginas 33 a 37, 24/12/2026
+
+Material: Evangelho de Tomé, Códice II de Nag Hammadi, texto digital de Dilley conferido na imagem de Layton. Página 32 sem [?]; páginas 33 a 37 com um [?] no texto (34,13). A linha 35,14 fica sem [?] porque as duas leituras dão a mesma frase portuguesa, e entra aqui porque Layton marca o texto como corrompido.
+
+| Identificação | Passagem | O que revisar | Nota da entrega | Estado |
+|---|---|---|---|---|
+| tome-34-13 | 34,12-13, ⲁϥ-ⲉⲓ ⲛ̄ⲥⲉ ⲉⲥⲟⲧⲉ | Veio a sessenta por medida [?]: ⲥⲟⲧⲉ não tem no Azevedo sentido de medida (p. 91 / PDF 137, três remissões); o verbo ⲁϥⲉⲓ ⲛ̄ pode estar corrompido (aparato de Layton, p. 56 / PDF 61). | [tome-34.md, T34-N05](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-34.md#t34-n05) | Aberta |
+| tome-35-14 | 35,13-14, ⲛ̄ⲥⲣⲱϩⲕ | E vos queimará: o verbo está no feminino, e fogo é masculino; Layton marca o ponto como corrompido (p. 58 / PDF 63). O português não muda. | [tome-35.md, T35-N06](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-35.md#t35-n06) | Aberta |

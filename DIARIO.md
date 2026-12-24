@@ -1465,3 +1465,16 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Nomes novos (F13): Iesous, Didymos, Ioudas, Thomas; no leitor Jesus, Dídimo, Judas, Tomé (nomes/tome.tsv). Termos no glossário: palavras, interpretação, reino, o Todo, céu e outros.
 - Leitor: ficha nova em livros.json (formato rolo, unidade página); gerar.py aceita página em algarismos além de coluna romana e põe o nome da unidade no título; os leitores dos outros cinco livros saíram idênticos (L104). ferramentas/gerar-html-tome.py gera a versão de estudo tome-leitura.html.
 - Pendências: ajuste de estilo de Walber na página 32, com a escolha de 32,10 e as perguntas da F45 sobre os nomes de Deus e de Jesus em copta; decidir se 01-fontes/copta-nag-hammadi/coptic-scriptorium-tome/ entra no git; corrigir em extrair.py a palavra partida pela quebra de linha em palavras.tsv antes do lote 33-37.
+
+## 24/12/2026: Evangelho de Tomé, lote 1, páginas 33 a 37
+
+- Unidades: 33,1 a 37,35, do fim do dito 3 ao dito 22; 175 linhas, 66 notas. Arquivos: tome-33.md a tome-37.md e, em _trabalho, dados, análise e ficha de conferência de cada página.
+- Fonte: texto digital de Dilley, conferido em imagem com Layton, p. 54 a 62 / PDF 59 a 67. Nenhuma troca F37. As diferenças de sinal, de letra (34,15, 34,24-25, 35,2 e 36,15) e de quebra de linha estão listadas em cada página, e o português não muda por causa delas. Letras restauradas entre colchetes no português: [bai]xo (33,35), esta[rão] (35,36) e [rei]no (37,35).
+- Grego: P. Oxy. 654, só as letras conservadas (Attridge, p. 114-116 / PDF 119-121), em nota na página 33; o fragmento termina no dito 7.
+- Consultas em imagem: Azevedo e Abbott-Smith, com página em cada linha da análise e no glossário. Sem verbete para o que o texto pede: ⲥⲟⲧⲉ, medida (34,13, com [?]), e μοναχός no Abbott-Smith (36,4-5).
+- Conferência palavra por palavra: 13, 11, 7, 9 e 6 ⲁⲩⲱ, cada um com o seu "e"; os outros "e" estão explicados nas fichas. Apoio inglês lido sem achar omissão.
+- Leitor independente (Fable 5.2): 20 propostas em tome-33-37-leitor-independente.md, conferidas uma a uma na fonte. Entraram, entre outras: por causa de quem (34,29-30), encheu a sua mão (34,4), aves e homem sem artigo (36,33 e 36,9), cair (36,31), as duas leituras de eles (37,15) e não tardará no lugar de não hesitará (33,5), porque hesitar vem do grego e não do Azevedo. Não entraram: tirar ali de 36,22 e trocar Eu vos darei em 36,5; o motivo está na ficha da página 36.
+- Nomes novos: Iakobos, Simon Petros, Matthaios e Mariham; no leitor, Tiago, Simão Pedro, Mateus e Maria (nomes/tome.tsv). Termos novos no GLOSSARIO.md.
+- Leitores: tome-leitura.html e tome-leitura-fluida.html gerados; os dos outros seis livros saíram idênticos (L104). Na releitura do leitor apareceram dois defeitos, corrigidos: o nome composto e o hífen no fim da linha (L137).
+- gerar_md.py: a frase que fecha a lista de diferenças passa a vir dos dados da página; tome-32.md saiu idêntico.
+- Pendências para Walber: maiúscula em Pai (33,2; 35,31); solitários para ⲙⲟⲛⲁⲭⲟⲥ (36,4-5); qual forma do copta mostrar em 34,15, 34,24-25, 35,2 e 36,15, a de Dilley ou a de Layton; mostrar ou não o artigo de ⲡⲓⲟⲩⲁ ⲟⲩⲱⲧ, o um só (37,29-30). Em REVISAO-PENDENTE: 34,13 e 35,14.

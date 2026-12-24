@@ -1,0 +1,328 @@
+{
+ "material": "Evangelho de Tomé",
+ "testemunho": "Nag Hammadi, Códice II, tratado 2 (NHC II,2)",
+ "coluna": "35",
+ "pagina": "35",
+ "linhas_codice": "35,1-36",
+ "ditos": "fim do 13, 14, 15 e início do 16 (o dito 13 começa em 34,30; o 16 continua em 36,1)",
+ "fonte": "01-fontes/copta-nag-hammadi/coptic-scriptorium-tome/thomas_gospel.xml (Paul Dilley, Coptic Scriptorium 6.2.0, CC-BY 4.0; F112).",
+ "conferencia": "Layton, em Nag Hammadi Codex II,2-7, vol. I (Brill), p. 58 / PDF 63 (copta de 35,1-26 e aparato) e p. 60 / PDF 65 (35,26-36); introdução, p. 10-13 / PDF 15-18. Estes ditos não têm fragmento grego em P. Oxy. 654, que termina no dito 7.",
+ "data": "24/12/2026",
+ "estado": "rascunho conferido, com as propostas do leitor independente já conferidas na fonte",
+ "linhas": [
+  {
+   "numero": "1",
+   "original": "ⲙⲁⲑ⳿ⲑⲁⲓⲟⲥ ϫⲉⲉⲕⲉⲓⲛⲉ ⲛ̄ⲟⲩⲣⲱⲙⲉ ⲙ̄ⲫⲓⲗⲟⲥⲟ",
+   "analise": "ⲙⲁⲑ⳿ⲑⲁⲓⲟⲥ: sujeito de disse-lhe, de 34,34; nome grego Μαθθαῖος (Abbott-Smith p. 275 / PDF 289). ϫⲉⲉⲕⲉⲓⲛⲉ: tu te pareces (Azevedo p. 26 / PDF 72). ⲛ̄ⲟⲩⲣⲱⲙⲉ: com um homem (Azevedo p. 81 / PDF 127). ⲙ̄ⲫⲓⲗⲟⲥⲟ|ⲫⲟⲥ: grego φιλόσοφος, filósofo (Abbott-Smith p. 471 / PDF 485).",
+   "portugues": "Matthaios (ⲙⲁⲑⲑⲁⲓⲟⲥ, Mateus): Pareces-te com um homem filósofo,"
+  },
+  {
+   "numero": "2",
+   "original": "ⲫⲟⲥ ⲛ̄ⲣⲛ̄ⲛ̄ϩⲏⲧ⳿ ⲡⲉϫⲁϥ ⲛⲁϥ ⲛ̄ϭⲓⲑⲱⲙⲁⲥ",
+   "analise": "ⲛ̄ⲣⲛ̄ⲛ̄ϩⲏⲧ⳿: sensato, por ⲛ̄ⲣⲙ̄ⲛ̄ϩⲏⲧ, como em 33,30; lema de Dilley ⲣⲙⲛϩⲏⲧ. ⲡⲉϫⲁϥ ⲛⲁϥ ⲛ̄ϭⲓⲑⲱⲙⲁⲥ: disse-lhe Thomas; Θωμᾶς (Abbott-Smith p. 211 / PDF 225).",
+   "portugues": "sensato. Disse-lhe Thomas:"
+  },
+  {
+   "numero": "3",
+   "original": "ϫⲉⲡⲥⲁϩ ϩⲟⲗⲱⲥ ⲧⲁⲧⲁⲡⲣⲟ ⲛⲁϣ⟨ϣ⟩ⲁⲡϥ⳿ ⲁⲛ",
+   "analise": "ⲡⲥⲁϩ: o mestre, usado para chamar; ⲥⲁϩ, escriba, mestre (Azevedo p. 84 / PDF 130). ϩⲟⲗⲱⲥ: grego ὅλως, com negação, de modo nenhum (Abbott-Smith p. 316 / PDF 330). ⲧⲁⲧⲁⲡⲣⲟ: a minha boca (Azevedo p. 99 / PDF 145). ⲛⲁϣ⟨ϣ⟩ⲁⲡϥ⳿ ⲁⲛ: futuro negado com ϣ, poder, e ϣⲁⲡ= de ϣⲱⲡ, receber, conter, aceitar (Azevedo p. 140 / PDF 186); o segundo ϣ é acréscimo de editor. O ϥ antecipa o que vem em 35,4 e cai.",
+   "portugues": "Mestre, a minha boca de modo nenhum poderá aceitar"
+  },
+  {
+   "numero": "4",
+   "original": "ⲉⲧⲣⲁϫⲟⲟⲥ ϫⲉⲉⲕⲉⲓⲛⲉ ⲛ̄ⲛⲓⲙ⳿ ⲡⲉϫⲉⲓⲏ︤ⲥ︥",
+   "analise": "ⲉⲧⲣⲁϫⲟⲟⲥ: que eu diga (Azevedo p. 105 / PDF 151) (Azevedo p. 174 / PDF 220). ϫⲉⲉⲕⲉⲓⲛⲉ ⲛ̄ⲛⲓⲙ⳿: com quem te pareces, como em 34,32. ⲡⲉϫⲉⲓⲏ︤ⲥ︥: disse Iesous, aqui com a abreviatura ⲓⲏⲥ em vez de ⲓⲥ.",
+   "portugues": "que eu diga com quem te pareces. Disse Iesous:"
+  },
+  {
+   "numero": "5",
+   "original": "ϫⲉⲁⲛⲟⲕ⳿ ⲡⲉⲕ⳿ⲥⲁϩ ⲁⲛ ⲉⲡⲉⲓⲁⲕⲥⲱ ⲁⲕϯϩⲉ",
+   "analise": "ⲁⲛⲟⲕ⳿ ⲡⲉⲕ⳿ⲥⲁϩ ⲁⲛ: frase nominal negada, eu não o teu mestre; [sou] acrescentado. ⲉⲡⲉⲓ: grego ἐπεί, visto que. ⲁⲕⲥⲱ: perfeito de ⲥⲱ, beber (Azevedo p. 94 / PDF 140). ⲁⲕϯϩⲉ: perfeito de ϯϩⲉ, embriagar-se (Azevedo p. 103 / PDF 149).",
+   "portugues": "Eu não [sou] o teu mestre; visto que bebeste, embriagaste-te"
+  },
+  {
+   "numero": "6",
+   "original": "ⲉⲃⲟⲗ ϩⲛ̄ⲧⲡⲏⲅⲏ ⲉⲧⲃⲣ̄ⲃⲣⲉ ⲧⲁⲉⲓ ⲁⲛⲟⲕ⳿",
+   "analise": "ⲉⲃⲟⲗ ϩⲛ̄: de, a partir de. ⲧⲡⲏⲅⲏ: grego πηγή, fonte (Abbott-Smith p. 359 / PDF 373). ⲉⲧⲃⲣ̄ⲃⲣⲉ: relativo de ⲃⲣ̄ⲃⲣ̄, ferver, borbulhar (Azevedo p. 13 / PDF 59). ⲧⲁⲉⲓ ⲁⲛⲟⲕ⳿: esta, eu; o relativo segue em 35,7.",
+   "portugues": "da fonte que borbulha, esta que eu"
+  },
+  {
+   "numero": "7",
+   "original": "ⲛ̄ⲧⲁⲉⲓϣⲓⲧⲥ︥ ⲁⲩⲱ ⲁϥϫⲓⲧϥ̅ ⲁϥⲁⲛⲁⲭⲱⲣⲉⲓ",
+   "analise": "ⲛ̄ⲧⲁⲉⲓϣⲓⲧⲥ︥: que medi, perfeito relativo de ϣⲓ, medir (Azevedo p. 133 / PDF 179), com ⲥ, a fonte, que não se repete. ⲁⲩⲱ: e. ⲁϥϫⲓⲧϥ̅: perfeito de ϫⲓ, tomar (Azevedo p. 169 / PDF 215), com ϥ, ele. ⲁϥⲁⲛⲁⲭⲱⲣⲉⲓ: perfeito do grego ἀναχωρέω, retirar-se (Abbott-Smith p. 35 / PDF 49).",
+   "portugues": "medi. E o tomou, retirou-se,"
+  },
+  {
+   "numero": "8",
+   "original": "ⲁϥϫⲱ ⲛⲁϥ ⲛ̄ϣⲟⲙⲧ̂ ⲛ̄ϣⲁϫⲉ ⲛ̄ⲧⲁⲣⲉⲑⲱ",
+   "analise": "ⲁϥϫⲱ ⲛⲁϥ: perfeito de ϫⲱ, dizer (Azevedo p. 174 / PDF 220), a ele. ⲛ̄ϣⲟⲙⲧ̂ ⲛ̄ϣⲁϫⲉ: três (Azevedo p. 136 / PDF 182) palavras (Azevedo p. 130 / PDF 176), mesma palavra de 32,10. ⲛ̄ⲧⲁⲣⲉⲑⲱ|ⲙⲁⲥ: temporal, quando Thomas; o nome está partido entre as linhas.",
+   "portugues": "disse-lhe três palavras. Quando Thomas,"
+  },
+  {
+   "numero": "9",
+   "original": "ⲙⲁⲥ ⲇⲉ ⲉⲓ ϣⲁⲛⲉϥ⳿ϣⲃⲉⲉⲣ⳿ ⲁⲩϫⲛⲟⲩϥ⳿ ϫⲉ",
+   "analise": "ⲇⲉ: porém. ⲉⲓ ϣⲁⲛⲉϥ⳿ϣⲃⲉⲉⲣ⳿: vir (Azevedo p. 25 / PDF 71) a, os seus companheiros; ϣⲃⲏⲣ, companheiro, amigo (Azevedo p. 130 / PDF 176). ⲁⲩϫⲛⲟⲩϥ⳿: perguntaram-lhe (Azevedo p. 171 / PDF 217).",
+   "portugues": "porém, veio aos seus companheiros, perguntaram-lhe:"
+  },
+  {
+   "numero": "10",
+   "original": "ⲛ̄ⲧⲁⲓ︤ⲥ︥ ϫⲟⲟⲥ ϫⲉⲟⲩ ⲛⲁⲕ⳿ ⲡⲉϫⲁϥ̂ ⲛⲁⲩ ⲛ̄ϭⲓ",
+   "analise": "ⲛ̄ⲧⲁⲓ︤ⲥ︥ ϫⲟⲟⲥ ϫⲉⲟⲩ ⲛⲁⲕ⳿: segundo perfeito, Iesous disse o quê a ti; ⲟⲩ, que (Azevedo p. 113 / PDF 159). ⲡⲉϫⲁϥ̂ ⲛⲁⲩ ⲛ̄ϭⲓ: disse-lhes; sujeito em 35,11.",
+   "portugues": "O que te disse Iesous? Disse-lhes"
+  },
+  {
+   "numero": "11",
+   "original": "ⲑⲱⲙⲁⲥ ϫⲉⲉⲓϣⲁⲛ̂ϫⲱ ⲛⲏⲧⲛ̄ ⲟⲩⲁ ϩⲛ̄ⲛ̄ϣⲁ",
+   "analise": "ⲑⲱⲙⲁⲥ: Thomas. ϫⲉⲉⲓϣⲁⲛ̂ϫⲱ: abre a fala; condicional, primeira pessoa, com um só ⲉ por dois (Layton, introdução, item 21.1, p. 12 / PDF 17), que cita 35,11. ⲛⲏⲧⲛ̄: a vós. ⲟⲩⲁ: uma (Azevedo p. 113 / PDF 159), sem o ⲛ̄ de objeto (Layton, introdução, item 23.1, p. 13 / PDF 18), que cita esta linha. ϩⲛ̄ⲛ̄ϣⲁ|ϫⲉ: dentre as palavras.",
+   "portugues": "Thomas: Se eu vos disser uma das palavras"
+  },
+  {
+   "numero": "12",
+   "original": "ϫⲉ ⲛ̄ⲧⲁϥϫⲟⲟⲩ ⲛⲁⲉⲓ ⲧⲉⲧⲛⲁϥⲓⲱⲛⲉ ⲛ̄ⲧⲉ",
+   "analise": "ⲛ̄ⲧⲁϥϫⲟⲟⲩ ⲛⲁⲉⲓ: que ele disse a mim (Azevedo p. 174 / PDF 220); ⲟⲩ, as, não se repete. ⲧⲉⲧⲛⲁϥⲓⲱⲛⲉ: futuro de ϥⲓ, levar, tomar (Azevedo p. 144 / PDF 190), com ⲱⲛⲉ, pedra (Azevedo p. 125 / PDF 171), sem artigo. ⲛ̄ⲧⲉ|ⲧⲛ̄: conjuntivo, e vós.",
+   "portugues": "que ele me disse, tomareis pedras e"
+  },
+  {
+   "numero": "13",
+   "original": "ⲧⲛ̄ⲛⲟⲩϫⲉ ⲉⲣⲟⲉⲓ ⲁⲩⲱ ⲛ̄ⲧⲉⲟⲩⲕⲱϩⲧ⳿ ⲉⲓ ⲉ",
+   "analise": "ⲛⲟⲩϫⲉ ⲉⲣⲟⲉⲓ: lançar (Azevedo p. 65 / PDF 111) a mim, contra mim; [as] acrescentado. ⲁⲩⲱ: e. ⲛ̄ⲧⲉⲟⲩⲕⲱϩⲧ⳿ ⲉⲓ ⲉ|ⲃⲟⲗ: conjuntivo, um fogo (Azevedo p. 39 / PDF 85) sair.",
+   "portugues": "[as] lançareis contra mim, e um fogo sairá"
+  },
+  {
+   "numero": "14",
+   "ditos": [
+    "14"
+   ],
+   "original": "ⲃⲟⲗ ϩⲛ̄ⲛ̄ⲱⲛⲉ ⲛ̄ⲥⲣⲱϩⲕ⳿ ⲙ̄ⲙⲱⲧⲛ̄ ⲡⲉϫⲉ",
+   "analise": "ϩⲛ̄ⲛ̄ⲱⲛⲉ: de dentro das pedras (Azevedo p. 125 / PDF 171). ⲛ̄ⲥⲣⲱϩⲕ⳿ ⲙ̄ⲙⲱⲧⲛ̄: conjuntivo, e ela queimar a vós; ⲣⲱϩⲕ por ⲣⲱⲕϩ, queimar (Azevedo p. 81 / PDF 127). O sujeito ⲥ, feminino, não combina com fogo, masculino (nota T35-N06). ⲡⲉϫⲉ|ⲓ︤ⲥ︥: disse Iesous.",
+   "portugues": "das pedras e vos queimará. (14) Disse-lhes"
+  },
+  {
+   "numero": "15",
+   "original": "ⲓ︤ⲥ︥ ⲛⲁⲩ ϫⲉⲉⲧⲉⲧⲛ̄ϣⲁⲛⲣ̄ⲛⲏⲥⲧⲉⲩⲉ ⲧⲉⲧⲛⲁ",
+   "analise": "ⲓ︤ⲥ︥ ⲛⲁⲩ: Iesous, a eles. ⲉⲧⲉⲧⲛ̄ϣⲁⲛⲣ̄ⲛⲏⲥⲧⲉⲩⲉ: condicional, com ⲣ̄ auxiliar (Layton, introdução, item 7, p. 10 / PDF 15) e νηστεύω, jejuar (Abbott-Smith p. 302 / PDF 316). ⲧⲉⲧⲛⲁ|ϫⲡⲟ: futuro, completa-se em 35,16.",
+   "portugues": "Iesous: Se jejuardes,"
+  },
+  {
+   "numero": "16",
+   "original": "ϫⲡⲟ ⲛⲏⲧⲛ̄ ⲛ̄ⲛⲟⲩⲛⲟⲃⲉ ⲁⲩⲱ ⲉⲧⲉⲧⲛ̄ϣⲁ(ⲛ)",
+   "analise": "ϫⲡⲟ ⲛⲏⲧⲛ̄: gerar, adquirir (Azevedo p. 173 / PDF 219) para vós. ⲛ̄ⲛⲟⲩⲛⲟⲃⲉ: um pecado (Azevedo p. 61 / PDF 107); o ⲛ dobrado diante de ⲟⲩ é só grafia (Layton, introdução, item 22.1, p. 12 / PDF 17). ⲁⲩⲱ: e. ⲉⲧⲉⲧⲛ̄ϣⲁ(ⲛ): condicional, se vós; o (ⲛ) está no códice como traço.",
+   "portugues": "gerareis para vós um pecado; e, se"
+  },
+  {
+   "numero": "17",
+   "original": "ϣⲗⲏⲗ⳿ ⲥⲉⲛⲁⲣ̄ⲕⲁⲧⲁⲕⲣⲓⲛⲉ ⲙ̄ⲙⲱⲧⲛ̄ ⲁⲩⲱ",
+   "analise": "ϣⲗⲏⲗ⳿: orar (Azevedo p. 134 / PDF 180). ⲥⲉⲛⲁⲣ̄ⲕⲁⲧⲁⲕⲣⲓⲛⲉ ⲙ̄ⲙⲱⲧⲛ̄: futuro com eles, indefinido, ⲣ̄ auxiliar e κατακρίνω, condenar (Abbott-Smith p. 234 / PDF 248), que continua na página seguinte do dicionário; vos condenarão. ⲁⲩⲱ: e.",
+   "portugues": "orardes, vos condenarão; e,"
+  },
+  {
+   "numero": "18",
+   "original": "ⲉⲧⲉⲧⲛ̄ϣⲁⲛϯⲉⲗⲉⲏⲙⲟⲥⲩⲛⲏ ⲉⲧⲉⲧⲛⲁⲉⲓ",
+   "analise": "ⲉⲧⲉⲧⲛ̄ϣⲁⲛϯⲉⲗⲉⲏⲙⲟⲥⲩⲛⲏ: condicional de dar esmola (Abbott-Smith p. 145 / PDF 159), como em 33,16. ⲉⲧⲉⲧⲛⲁⲉⲓ|ⲣⲉ: segundo futuro de ⲉⲓⲣⲉ, fazer (Azevedo p. 27 / PDF 73).",
+   "portugues": "se derdes esmola, fareis"
+  },
+  {
+   "numero": "19",
+   "original": "ⲣⲉ ⲛ̄ⲟⲩⲕⲁⲕⲟⲛ ⲛ̄ⲛⲉⲧⲙⲡ︤ⲛ︥︤ⲁ︥ ⲁⲩⲱ ⲉⲧⲉⲧⲛ̄",
+   "analise": "ⲛ̄ⲟⲩⲕⲁⲕⲟⲛ: um mal, grego κακόν (Abbott-Smith p. 227 / PDF 241). ⲛ̄ⲛⲉⲧⲙⲡ︤ⲛ︥︤ⲁ︥: aos vossos espíritos (Layton, i.e. ⲛ̄ⲛⲉⲧⲛ̄ⲡⲛⲁ); ⲡ︤ⲛ︥︤ⲁ︥ é a abreviatura com traço de πνεῦμα, espírito (Abbott-Smith p. 367 / PDF 381). ⲁⲩⲱ: e. ⲉⲧⲉⲧⲛ̄|ϣⲁⲛ: condicional.",
+   "portugues": "um mal aos vossos espíritos. E, se"
+  },
+  {
+   "numero": "20",
+   "original": "ϣⲁⲛⲃⲱⲕ⳿ ⲉϩⲟⲩⲛ ⲉⲕⲁϩ ⲛⲓⲙ ⲁⲩⲱ ⲛ̄ⲧⲉⲧⲙ̄ⲙⲟⲟϣⲉ",
+   "analise": "ϣⲁⲛⲃⲱⲕ⳿ ⲉϩⲟⲩⲛ: ir (Azevedo p. 13 / PDF 59) para dentro (Azevedo p. 163 / PDF 209), entrar. ⲉⲕⲁϩ ⲛⲓⲙ: em toda, em qualquer terra (Azevedo p. 31 / PDF 77). ⲁⲩⲱ ⲛ̄ⲧⲉⲧⲙ̄ⲙⲟⲟϣⲉ: e, com ⲁⲩⲱ e conjuntivo; andar (Azevedo p. 52 / PDF 98); ⲙ̄ por ⲛ̄ antes de ⲙ (Layton, i.e. ⲛ̄ⲧⲉⲧⲛ̄).",
+   "portugues": "entrardes em qualquer terra e andardes"
+  },
+  {
+   "numero": "21",
+   "original": "ϩⲛ̄ⲛ̄ⲭⲱⲣⲁ ⲉⲩϣⲁⲣ̄ⲡⲁⲣⲁⲇⲉⲭⲉ",
+   "analise": "ϩⲛ̄ⲛ̄ⲭⲱⲣⲁ: nas, pelas, grego χώρα, terra, região (Abbott-Smith p. 486 / PDF 500). ⲉⲩϣⲁⲣ̄ⲡⲁⲣⲁⲇⲉⲭⲉ: condicional, eles, ⲣ̄ auxiliar e παραδέχομαι, receber (Abbott-Smith p. 339 / PDF 353).",
+   "portugues": "pelas regiões, se vos receberem,"
+  },
+  {
+   "numero": "22",
+   "original": "ⲙ̄ⲙⲱⲧⲛ̄ ⲡⲉⲧⲟⲩⲛⲁⲕⲁⲁϥ ϩⲁⲣⲱⲧⲛ̄ ⲟⲩⲟⲙϥ̅",
+   "analise": "ⲙ̄ⲙⲱⲧⲛ̄: a vós, objeto de receberem. ⲡⲉⲧⲟⲩⲛⲁⲕⲁⲁϥ: o que eles puserem, futuro de ⲕⲱ, pôr, deixar (Azevedo p. 36 / PDF 82); ϥ não se repete. ϩⲁⲣⲱⲧⲛ̄: diante de vós, à letra debaixo da vossa boca (Azevedo p. 80 / PDF 126). ⲟⲩⲟⲙϥ̅: imperativo de comer (Azevedo p. 118 / PDF 164), com ϥ, o.",
+   "portugues": "o que puserem diante de vós, comei-o;"
+  },
+  {
+   "numero": "23",
+   "original": "ⲛⲉⲧϣⲱⲛⲉ ⲛ̄ϩⲏⲧⲟⲩ ⲉⲣⲓⲑⲉⲣⲁⲡⲉⲩⲉ ⲙ̄ⲙⲟ",
+   "analise": "ⲛⲉⲧϣⲱⲛⲉ: os que adoecem, os que estão doentes (Azevedo p. 140 / PDF 186). ⲛ̄ϩⲏⲧⲟⲩ: entre eles. ⲉⲣⲓⲑⲉⲣⲁⲡⲉⲩⲉ: imperativo de ⲣ̄, ⲉⲣⲓ-, com θεραπεύω, servir, curar (Abbott-Smith p. 206 / PDF 220). ⲙ̄ⲙⲟ|ⲟⲩ: a eles.",
+   "portugues": "os que estão doentes entre eles, curai-os."
+  },
+  {
+   "numero": "24",
+   "original": "ⲟⲩ ⲡⲉⲧⲛⲁⲃⲱⲕ ⲅⲁⲣ⳿ ⲉϩⲟⲩⲛ ϩⲛ̄ⲧⲉⲧⲛ̄ⲧⲁⲡⲣⲟ",
+   "analise": "ⲡⲉⲧⲛⲁⲃⲱⲕ ⲅⲁⲣ⳿ ⲉϩⲟⲩⲛ: pois o que irá para dentro; futuro relativo. ϩⲛ̄ⲧⲉⲧⲛ̄ⲧⲁⲡⲣⲟ: na vossa boca (Azevedo p. 99 / PDF 145).",
+   "portugues": "Pois o que entrar na vossa boca"
+  },
+  {
+   "numero": "25",
+   "original": "ϥⲛⲁϫⲱϩⲙ̄ⲧⲏⲩⲧⲛ̄ ⲁⲛ⳿ ⲁⲗⲗⲁ ⲡⲉⲧ",
+   "analise": "ϥⲛⲁϫⲱϩⲙ̄ⲧⲏⲩⲧⲛ̄ ⲁⲛ⳿: futuro negado de ϫⲱϩⲙ̄, contaminar (Azevedo p. 176 / PDF 222), a vós. ⲁⲗⲗⲁ: grego ἀλλά, mas. ⲡⲉⲧ: o que.",
+   "portugues": "não vos contaminará, mas o que"
+  },
+  {
+   "numero": "26",
+   "original": "ⲛ̄ⲛⲏⲩ ⲉⲃⲟⲗ⳿ ϩⲛ̄ⲧⲉⲧⲛ̄ⲧⲁⲡⲣⲟ ⲛ̄ⲧⲟϥ ⲡⲉ",
+   "analise": "ⲛ̄ⲛⲏⲩ ⲉⲃⲟⲗ⳿: estativo de ⲉⲓ, vir (Azevedo p. 25 / PDF 71), com ⲉⲃⲟⲗ: sai. ϩⲛ̄ⲧⲉⲧⲛ̄ⲧⲁⲡⲣⲟ: da vossa boca. ⲛ̄ⲧⲟϥ ⲡⲉ|ⲧⲛⲁ: ele, isso é o que; ⲛ̄ⲧⲟϥ, ele, e também antes, pelo contrário (Azevedo p. 63 / PDF 109).",
+   "portugues": "sai da vossa boca, isso é o que"
+  },
+  {
+   "numero": "27",
+   "ditos": [
+    "15"
+   ],
+   "original": "ⲧⲛⲁϫⲁϩⲙ̄ⲧⲏⲩⲧⲛ ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉϩⲟⲧⲁⲛ",
+   "analise": "ⲧⲛⲁϫⲁϩⲙ̄ⲧⲏⲩⲧⲛ: futuro de ϫⲱϩⲙ̄, forma ϫⲁϩⲙ= (Azevedo p. 176 / PDF 222). ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉ: disse Iesous. ϩⲟⲧⲁⲛ: quando.",
+   "portugues": "vos contaminará. (15) Disse Iesous: Quando"
+  },
+  {
+   "numero": "28",
+   "original": "ⲉⲧⲉⲧⲛ̄ϣⲁⲛⲛⲁⲩ ⲉⲡⲉⲧⲉⲙ̄ⲡⲟⲩϫⲡⲟϥ⳿",
+   "analise": "ⲉⲧⲉⲧⲛ̄ϣⲁⲛⲛⲁⲩ: condicional de ⲛⲁⲩ, ver (Azevedo p. 58 / PDF 104). ⲉⲡⲉⲧⲉⲙ̄ⲡⲟⲩϫⲡⲟϥ⳿: aquele que não geraram a ele, perfeito negativo de ϫⲡⲟ, gerar (Azevedo p. 173 / PDF 219), com sujeito eles, indefinido (nota T35-N10).",
+   "portugues": "virdes aquele que não foi gerado"
+  },
+  {
+   "numero": "29",
+   "original": "ⲉⲃⲟⲗ ϩⲛ̄ⲧⲥϩⲓⲙⲉ ⲡⲉϩⲧ⳿ⲧⲏⲩⲧⲛ̄ ⲉϫⲙ̄",
+   "analise": "ⲉⲃⲟⲗ ϩⲛ̄ⲧⲥϩⲓⲙⲉ: de, a partir da mulher (Azevedo p. 97 / PDF 143), com artigo definido. ⲡⲉϩⲧ⳿ⲧⲏⲩⲧⲛ̄: imperativo de ⲡⲱϩⲧ, prostrar (Azevedo p. 76 / PDF 122), a vós. ⲉϫⲙ̄: sobre.",
+   "portugues": "da mulher, prostrai-vos sobre"
+  },
+  {
+   "numero": "30",
+   "original": "ⲡⲉⲧⲛ̄ϩⲟ ⲛ̄ⲧⲉⲧⲛ̄ⲟⲩⲱϣⲧ ⲛⲁϥ̂ ⲡⲉⲧⲙ̄ⲙⲁⲩ",
+   "analise": "ⲡⲉⲧⲛ̄ϩⲟ: o vosso rosto (Azevedo p. 157 / PDF 203). ⲛ̄ⲧⲉⲧⲛ̄ⲟⲩⲱϣⲧ ⲛⲁϥ̂: conjuntivo, e saudai, adorai (Azevedo p. 120 / PDF 166) a ele. ⲡⲉⲧⲙ̄ⲙⲁⲩ: aquele.",
+   "portugues": "o vosso rosto e adorai-o; aquele"
+  },
+  {
+   "numero": "31",
+   "ditos": [
+    "16"
+   ],
+   "original": "ⲡⲉ ⲡⲉⲧⲛ̄ⲉⲓⲱⲧ⳿ ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉⲧⲁⲭⲁ",
+   "analise": "ⲡⲉ ⲡⲉⲧⲛ̄ⲉⲓⲱⲧ⳿: é o vosso pai (Azevedo p. 28 / PDF 74). ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉ: disse Iesous. ⲧⲁⲭⲁ: grego τάχα, talvez (Abbott-Smith p. 440 / PDF 454).",
+   "portugues": "é o vosso Pai. (16) Disse Iesous: Talvez"
+  },
+  {
+   "numero": "32",
+   "original": "ⲉⲩⲙⲉⲉⲩⲉ ⲛ̄ϭⲓⲣ̄ⲣⲱⲙⲉ ϫⲉⲛ̄ⲧⲁⲉⲓⲉⲓ ⲉⲛⲟⲩϫⲉ",
+   "analise": "ⲉⲩⲙⲉⲉⲩⲉ: eles pensam (Azevedo p. 47 / PDF 93), segundo presente. ⲛ̄ϭⲓⲣ̄ⲣⲱⲙⲉ: sujeito posposto, os homens (Azevedo p. 81 / PDF 127). ϫⲉⲛ̄ⲧⲁⲉⲓⲉⲓ: que eu vim, segundo perfeito de ⲉⲓ (Azevedo p. 25 / PDF 71). ⲉⲛⲟⲩϫⲉ: para lançar (Azevedo p. 65 / PDF 111).",
+   "portugues": "pensem os homens que vim lançar"
+  },
+  {
+   "numero": "33",
+   "original": "ⲛ̄ⲟⲩⲉⲓⲣⲏⲛⲏ ⲉϫⲙ̄ⲡⲕⲟⲥⲙⲟⲥ ⲁⲩⲱ",
+   "analise": "ⲛ̄ⲟⲩⲉⲓⲣⲏⲛⲏ: uma paz, grego εἰρήνη (Abbott-Smith p. 132 / PDF 146). ⲉϫⲙ̄ⲡⲕⲟⲥⲙⲟⲥ: sobre o mundo (Abbott-Smith p. 255 / PDF 269). ⲁⲩⲱ: e.",
+   "portugues": "uma paz sobre o mundo, e"
+  },
+  {
+   "numero": "34",
+   "original": "ⲥⲉⲥⲟⲟⲩⲛ ⲁⲛ ϫⲉⲛ̄ⲧⲁⲉⲓⲉⲓ ⲁⲛⲟⲩϫⲉ ⲛ̄ϩⲛ̄",
+   "analise": "ⲥⲉⲥⲟⲟⲩⲛ ⲁⲛ: não sabem (Azevedo p. 91 / PDF 137). ϫⲉⲛ̄ⲧⲁⲉⲓⲉⲓ ⲁⲛⲟⲩϫⲉ: que vim lançar, com ⲁ por ⲉ (Layton, introdução, item 18, p. 11 / PDF 16). ⲛ̄ϩⲛ̄|ⲡⲱⲣϫ⳿: objeto, com artigo indefinido plural.",
+   "portugues": "não sabem que vim lançar"
+  },
+  {
+   "numero": "35",
+   "original": "ⲡⲱⲣϫ⳿ ⲉϫⲛ̄ⲡⲕⲁϩ ⲟⲩⲕⲱϩⲧ ⲟⲩⲥⲏϥⲉ⳿",
+   "analise": "ⲡⲱⲣϫ⳿: divisão (Azevedo p. 75 / PDF 121). ⲉϫⲛ̄ⲡⲕⲁϩ: sobre a terra (Azevedo p. 31 / PDF 77). ⲟⲩⲕⲱϩⲧ: um fogo (Azevedo p. 39 / PDF 85). ⲟⲩⲥⲏϥⲉ⳿: uma espada (Azevedo p. 86 / PDF 132).",
+   "portugues": "divisões sobre a terra, um fogo, uma espada,"
+  },
+  {
+   "numero": "36",
+   "original": "ⲟⲩⲡⲟⲗⲉⲙⲟⲥ ⲟⲩⲛ̄ϯⲟⲩ ⲅⲁⲣ ⲛⲁϣⲱ[ⲡⲉ]",
+   "analise": "ⲟⲩⲡⲟⲗⲉⲙⲟⲥ: uma guerra, grego πόλεμος (Abbott-Smith p. 370 / PDF 384). ⲟⲩⲛ̄ϯⲟⲩ ⲅⲁⲣ: ⲟⲩⲛ̄, há, com sujeito indefinido, cinco (Azevedo p. 103 / PDF 149), e γάρ, pois. ⲛⲁϣⲱ[ⲡⲉ]: futuro de ϣⲱⲡⲉ, vir a ser, vir a estar (Azevedo p. 140 / PDF 186); estarão. As letras ⲡⲉ estão apagadas (nota T35-N12).",
+   "portugues": "uma guerra. Pois cinco esta[rão]"
+  }
+ ],
+ "diferencas_layton": [
+  "35,2: Layton lê ⲛ̄ⲣⲙ̄ⲛ̄ϩⲏⲧ'; Dilley tem ⲛ̄ⲣⲛ̄ⲛ̄ϩⲏⲧ⳿, com lema ⲣⲙⲛϩⲏⲧ. Mesma palavra; provável engano de digitação do arquivo digital.",
+  "35,14: Layton põe a cruz de texto corrompido antes de ⲛ̄ⲥⲣⲱϩⲕ'; as letras são as mesmas.",
+  "35,36: Dilley ⲛⲁϣⲱ[ⲡⲉ]; Layton ⲛⲁϣⲱⲡⲉ, com pontos sob ϣⲱⲡⲉ.",
+  "35,1: Layton põe ponto sob o ⲩ de ⲟⲩⲣⲱⲙⲉ; o nome começa em 34,34 na divisão de Layton.",
+  "35,3: o acréscimo ⟨ϣ⟩ é o mesmo nos dois.",
+  "35,35: Layton ⲟⲩⲕⲱϩⲧ' com apóstrofo.",
+  "35,27: Layton ⲧⲏⲩⲧⲛ̄, com traço.",
+  "Quebras de linha, só de lugar: Layton ⲛ̄ⲧⲉⲧⲙ̄|ⲙⲟⲟϣⲉ (20/21), ⲧⲉⲧⲛ̄ⲧⲁ|ⲡⲣⲟ (24/25), ⲡⲉⲧⲛ̄|ⲛⲏⲩ (25/26), ⲡⲉⲧⲙ̄|ⲙⲁⲩ (30/31) e ⲉⲛⲟⲩ|ϫⲉ (32/33)."
+ ],
+ "fecho_diferencas": "A diferença de letra de 35,2 não muda o sentido: as duas formas são a mesma palavra. Em 35,14 os dois têm o mesmo texto, que Layton considera corrompido (nota T35-N06). Fica o texto de Dilley.",
+ "notas": [
+  {
+   "id": "T35-N01",
+   "linhas": "34,34-35,2",
+   "texto": "Matthaios. O nome é o grego Μαθθαῖος (Abbott-Smith p. 275 / PDF 289). Filósofo é a palavra grega. Sensato traduz ⲣⲙⲛ̄ϩⲏⲧ, como em 33,30 e 33,34; o arquivo de Dilley tem ⲣⲛ̄ⲛ̄ϩⲏⲧ, mas o lema dele é ⲣⲙⲛϩⲏⲧ e Layton lê ⲣⲙ̄ⲛ̄ϩⲏⲧ na imagem."
+  },
+  {
+   "id": "T35-N02",
+   "linhas": "35,3",
+   "texto": "Mestre. ⲥⲁϩ é escriba, mestre (Azevedo p. 84 / PDF 130). No códice falta um ϣ em ⲛⲁϣ⟨ϣ⟩ⲁⲡϥ; o acréscimo é de editor, em Dilley e em Layton. Sem ele a frase diria: a minha boca não o aceitará."
+  },
+  {
+   "id": "T35-N03",
+   "linhas": "35,4-7",
+   "texto": "Eu não o teu mestre. Em 35,4 o códice escreve o nome abreviado com três letras, ⲓⲏ︤ⲥ︥, e não com duas, como nas outras linhas; o mesmo em 37,24. A frase copta não tem verbo. Da fonte pode ligar-se a bebeste ou a embriagaste-te: a ordem do copta permite as duas, e o português guarda a mesma ordem. Que eu medi: ϣⲓ é medir (Azevedo p. 133 / PDF 179); o texto não explica o que é medir a fonte."
+  },
+  {
+   "id": "T35-N04",
+   "linhas": "35,7-8",
+   "texto": "E o tomou. O copta tem três verbos seguidos sem ⲁⲩⲱ entre eles, tomou, retirou-se, disse, e o português também. Os pronomes não têm nome: quem toma é Iesous e quem é tomado é Thomas, pela frase seguinte."
+  },
+  {
+   "id": "T35-N05",
+   "linhas": "35,8-14",
+   "texto": "As três palavras. ϣⲁϫⲉ é a mesma palavra de 32,10 e 32,13, palavra ou dito. O texto não diz quais são."
+  },
+  {
+   "id": "T35-N06",
+   "linhas": "35,13-14",
+   "texto": "E vos queimará. O códice tem ⲛ̄ⲥⲣⲱϩⲕ, e ela queimará, no feminino, mas fogo é masculino em copta. Layton marca o ponto com a cruz de texto corrompido e registra a correção ⲛ̄ϥ, e ele, de Guillaumont, e ⲣⲱϩⲕ por ⲣⲱⲕϩ, queimar. O português não mostra o gênero do sujeito, e as duas leituras dão a mesma frase."
+  },
+  {
+   "id": "T35-N07",
+   "linhas": "35,14-20",
+   "texto": "Dito 14. A resposta fala do jejum, da oração e da esmola, na mesma ordem das perguntas do dito 6 (33,14-18). Vos condenarão tem sujeito eles, indefinido, e equivale a sereis condenados; fica o literal, como em 32,27. Gerareis para vós um pecado: ϫⲡⲟ é gerar e também adquirir (Azevedo p. 173 / PDF 219); a mesma palavra está em 35,28."
+  },
+  {
+   "id": "T35-N08",
+   "linhas": "35,20-23",
+   "texto": "Terra e regiões. ⲕⲁϩ é terra e também país; χώρα é região, campo fora da cidade (Abbott-Smith p. 486 / PDF 500). O copta põe se vos receberem sem ligação com o que vem antes, e o português também. Puserem diante de vós: ϩⲁⲣⲱⲧⲛ̄ é, à letra, sob a vossa boca."
+  },
+  {
+   "id": "T35-N09",
+   "linhas": "35,24-27",
+   "texto": "Isso é o que. ⲛ̄ⲧⲟϥ pode ser o pronome ele, isso, ou a partícula antes, pelo contrário (Azevedo p. 63 / PDF 109). Aqui, depois de o que sai da vossa boca, fica o pronome."
+  },
+  {
+   "id": "T35-N10",
+   "linhas": "35,27-31",
+   "texto": "Aquele que não foi gerado da mulher. O copta tem aquele que não geraram, com sujeito indefinido; a passiva foi preciso, porque aquele que não geraram da mulher não se entende. O vosso Pai: o copta não tem maiúsculas; a de Pai segue 33,2 (T33-N02) e depende de Walber."
+  },
+  {
+   "id": "T35-N11",
+   "linhas": "35,31-36",
+   "texto": "Uma paz, um fogo, uma espada, uma guerra. O copta põe o artigo indefinido em cada palavra e não liga a lista com e; o português faz o mesmo. Lançar é ⲛⲟⲩϫⲉ, a mesma palavra de 34,14."
+  },
+  {
+   "id": "T35-N12",
+   "linhas": "35,36",
+   "texto": "Letras apagadas. Dilley põe entre colchetes o fim de ⲛⲁϣⲱ[ⲡⲉ]; Layton lê todas as letras, com pontos que indicam leitura duvidosa. A mesma palavra vem inteira em 36,1. O português segue os colchetes de Dilley."
+  }
+ ],
+ "termos_novos": [
+  "Matthaios (ⲙⲁⲑⲑⲁⲓⲟⲥ, Mateus)",
+  "ⲫⲓⲗⲟⲥⲟⲫⲟⲥ, filósofo",
+  "ⲥⲁϩ, mestre",
+  "ⲡⲏⲅⲏ, fonte",
+  "ϣⲃⲏⲣ, companheiro",
+  "ⲛⲟⲃⲉ, pecado",
+  "ⲕⲁⲧⲁⲕⲣⲓⲛⲉ, condenar",
+  "ⲡⲛⲉⲩⲙⲁ (ⲡ︤ⲛ︥︤ⲁ︥), espírito",
+  "ⲭⲱⲣⲁ, região",
+  "ϫⲱϩⲙ̄, contaminar",
+  "ϫⲡⲟ, gerar",
+  "ⲟⲩⲱϣⲧ, adorar",
+  "ⲡⲱⲣϫ, divisão",
+  "ⲉⲓⲣⲏⲛⲏ, paz; ⲡⲟⲗⲉⲙⲟⲥ, guerra"
+ ]
+}
