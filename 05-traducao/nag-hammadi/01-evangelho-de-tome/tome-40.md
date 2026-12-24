@@ -15,7 +15,7 @@
 
 ⲉⲡϣⲏⲣⲉ ⲙ̄ⲡⲉⲧⲟⲛϩ ⲁⲩⲱ ⲧⲉⲧⲛⲁⲣ̄
 
-o filho do vivente, e não
+o Filho do vivente, e não
 
 **40,2**
 
@@ -177,7 +177,7 @@ blasfemar contra o Pai, perdoarão a ele; e
 
 ⲡⲉⲧⲁϫⲉⲟⲩⲁ ⲉⲡϣⲏⲣⲉ ⲥⲉⲛⲁⲕⲱ ⲉⲃⲟⲗ
 
-aquele que blasfemar contra o filho, perdoarão
+aquele que blasfemar contra o Filho, perdoarão
 
 **40,29**
 
@@ -226,7 +226,7 @@ Nenhuma muda o sentido, fora o acréscimo de 40,21, que está em nota. Fica o te
 
 ## Notas
 
-<a id="t40-n01"></a>**T40-N01** (40,1-2). O filho do vivente. A frase começa em 39,34, vereis. Vivente é o mesmo termo de 32,10 e 33,2. Filho está com minúscula, como em 40,28; a escolha da maiúscula é de Walber.
+<a id="t40-n01"></a>**T40-N01** (40,1-2). O Filho do vivente. A frase começa em 39,34, vereis. Vivente é o mesmo termo de 32,10 e 33,2. Filho está com maiúscula, como em 40,28, por escolha de Walber (F125); o copta não tem maiúsculas.
 
 <a id="t40-n02"></a>**T40-N02** (40,2-7). Grego do dito 38. P. Oxy. 655, coluna ii, linhas 2 a 10, conserva só a primeira ou as primeiras letras de cada linha, λέ[, ο[, τ[, γ[, κα[, ν[, κα[, ημ[ e σε[ (Attridge p. 122-123 / PDF 127-128). Nada se pode tirar delas para o sentido.
 
@@ -248,7 +248,7 @@ Nenhuma muda o sentido, fora o acréscimo de 40,21, que está em nota. Fica o te
 
 <a id="t40-n11"></a>**T40-N11** (40,24-26). Amam a árvore, odeiam o seu fruto. O copta não põe e entre os dois membros de cada par; a tradução também não.
 
-<a id="t40-n12"></a>**T40-N12** (40,26-31). Blasfemar contra o Pai, o filho, o espírito santo. ϫⲉ ⲟⲩⲁ é dizer blasfêmia (Azevedo p. 113 / PDF 159), e perdoar é ⲕⲱ ⲉⲃⲟⲗ, soltar, deixar ir (p. 36 / PDF 82), com sujeito indefinido. Pai segue a F119. Filho e espírito santo ficam por ora com minúscula, porque nenhuma decisão os cobre; a escolha é de Walber.
+<a id="t40-n12"></a>**T40-N12** (40,26-31). Blasfemar contra o Pai, o Filho, o espírito santo. ϫⲉ ⲟⲩⲁ é dizer blasfêmia (Azevedo p. 113 / PDF 159), e perdoar é ⲕⲱ ⲉⲃⲟⲗ, soltar, deixar ir (p. 36 / PDF 82), com sujeito indefinido. Pai segue a F119, e Filho a F125. Espírito santo fica por ora com minúscula, porque nenhuma decisão o cobre; a escolha é de Walber.
 
 <a id="t40-n13"></a>**T40-N13** (40,31-34). Espinhos de camelo. ⲥⲣ̄ϭⲁⲙⲟⲩⲗ junta espinho (ⲥⲟⲩⲣⲉ, Azevedo p. 93 / PDF 139) e camelo (p. 177 / PDF 223): é nome de uma planta espinhosa. Espinhos, sozinho, em 40,32, é outra palavra, ϣⲟⲛⲧⲉ, a mesma de 34,9-10. Não dão fruto tem por sujeito as duas plantas. O pois, em copta, está no começo de 40,34.
 

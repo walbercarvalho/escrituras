@@ -7,9 +7,9 @@ Azevedo: página impressa = PDF − 46. Abbott-Smith: página impressa = PDF −
 
 ⲉⲡϣⲏⲣⲉ ⲙ̄ⲡⲉⲧⲟⲛϩ ⲁⲩⲱ ⲧⲉⲧⲛⲁⲣ̄
 
-ⲉⲡϣⲏⲣⲉ: o filho (Azevedo p. 132 / PDF 178), objeto de ver. ⲙ̄ⲡⲉⲧⲟⲛϩ: do vivente, estativo de ⲱⲛϩ, viver (Azevedo p. 126 / PDF 172). ⲁⲩⲱ: e. ⲧⲉⲧⲛⲁⲣ̄|ϩⲟⲧⲉ: futuro, vós fareis.
+ⲉⲡϣⲏⲣⲉ: o filho (Azevedo p. 132 / PDF 178), objeto de ver; Filho, com maiúscula (F125). ⲙ̄ⲡⲉⲧⲟⲛϩ: do vivente, estativo de ⲱⲛϩ, viver (Azevedo p. 126 / PDF 172). ⲁⲩⲱ: e. ⲧⲉⲧⲛⲁⲣ̄|ϩⲟⲧⲉ: futuro, vós fareis.
 
-Português: o filho do vivente, e não
+Português: o Filho do vivente, e não
 
 ## 40,2
 
@@ -223,9 +223,9 @@ Português: blasfemar contra o Pai, perdoarão a ele; e
 
 ⲡⲉⲧⲁϫⲉⲟⲩⲁ ⲉⲡϣⲏⲣⲉ ⲥⲉⲛⲁⲕⲱ ⲉⲃⲟⲗ
 
-ⲡⲉⲧⲁϫⲉⲟⲩⲁ: aquele que disser blasfêmia (Azevedo p. 113 / PDF 159). ⲉⲡϣⲏⲣⲉ: contra o filho (Azevedo p. 132 / PDF 178). ⲥⲉⲛⲁⲕⲱ ⲉⲃⲟⲗ|: perdoarão (Azevedo p. 36 / PDF 82).
+ⲡⲉⲧⲁϫⲉⲟⲩⲁ: aquele que disser blasfêmia (Azevedo p. 113 / PDF 159). ⲉⲡϣⲏⲣⲉ: contra o filho (Azevedo p. 132 / PDF 178); Filho, com maiúscula (F125). ⲥⲉⲛⲁⲕⲱ ⲉⲃⲟⲗ|: perdoarão (Azevedo p. 36 / PDF 82).
 
-Português: aquele que blasfemar contra o filho, perdoarão
+Português: aquele que blasfemar contra o Filho, perdoarão
 
 ## 40,29
 

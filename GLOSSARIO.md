@@ -2347,6 +2347,7 @@ Convenções fixadas no capítulo 1 (PS1-N11, PS1-N16): ϫⲱ ⲙ̅ⲙⲟⲥ ...
 | ⲧⲁⲕⲟ | perecer; destruir | destruir; perecer | 40,16; 41,22 | Azevedo p. 98 / PDF 144 | Perecer sem objeto; destruir com objeto. |
 | ϫⲉ ⲟⲩⲁ | blasfemar | dizer blasfêmia | 40,26-27 | Azevedo p. 113 / PDF 159 |  |
 | ⲕⲱ ⲉⲃⲟⲗ | perdoar | soltar, perdoar | 40,27 | Azevedo p. 36 / PDF 82 | T40-N12. |
+| ϣⲏⲣⲉ | Filho; filho | filho | 36,3 | Azevedo p. 132 / PDF 178 | Maiúscula em 40,1 e 40,28, escolhida por Walber (F125; T40-N01); minúscula em 36,3 e no plural (38,25 e 42,3). |
 | ⲡⲛ︤ⲁ︥ ⲉⲧⲟⲩⲁⲁⲃ | espírito santo | espírito que é santo | 40,29 | Abbott-Smith p. 367 / PDF 381; Azevedo p. 116 / PDF 162 | Minúscula provisória; escolha de Walber (T40-N12). |
 | ϣⲟⲛⲧⲉ; ⲥⲣ̄ϭⲁⲙⲟⲩⲗ | espinho; espinhos de camelo | espinho; planta espinhosa | 34,9-10; 40,33 | Azevedo p. 136 / PDF 182; Azevedo p. 93 / PDF 139; Azevedo p. 177 / PDF 223 | T40-N13. |
 | ⲉⲓⲛⲉ | trazer | trazer, produzir | 40,34 | Azevedo p. 26 / PDF 72 |  |

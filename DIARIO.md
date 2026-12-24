@@ -1540,3 +1540,4 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Nomes novos: Iohannes, o Batista, Adam e Israel; no leitor, João, Adão e Israel. Nos dois lugares em que aparece, o nome Iohannes o Batista é cortado pelo fim da linha do códice, e por isso a tabela do leitor tem só Iohannes. Termos novos no GLOSSARIO.md.
 - Leitores: tome-leitura.html e tome-leitura-fluida.html gerados; os dos outros seis livros saíram idênticos (L104). A estante passou de 6 para 11 páginas.
 - Pendências para Walber: maiúscula em filho (40,1 e 40,28) e em espírito santo (40,29), que a F119 não cobre. Em REVISAO-PENDENTE: 39,34 e 41,9.
+- Resposta de Walber no mesmo dia: Filho com maiúscula em 40,1 e 40,28 (F125). Continua aberta a pergunta sobre espírito santo (40,29).

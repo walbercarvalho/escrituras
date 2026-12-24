@@ -65,4 +65,4 @@ A avaliar: Coptic Dictionary Online (CC-BY-SA), se a página 32 mostrar verbetes
 - Escolhas de Walber para o lote 1, todas feitas: solitários em 36,4-5 (F117); Pai com maiúscula (F119); copta de Layton em 34,15, 34,24-25, 35,2 e 36,15 (F121); um só em 37,29-30 (F122).
 - Lote 2 (páginas 38 a 42): cerca de 50 min, contra 4 h 30 previstas. O ritmo do lote 1 se confirmou; as previsões dos lotes 3 e 4 caem para 1 h 15 e 1 h.
 - L142: antes do leitor independente, listar por script cada palavra copta com o português que recebeu nas páginas novas e nas anteriores.
-- Em aberto para Walber, do lote 2: maiúscula em filho (40,1 e 40,28) e em espírito santo (40,29).
+- Escolhas de Walber para o lote 2: Filho com maiúscula em 40,1 e 40,28 (F125). Em aberto: maiúscula em espírito santo (40,29).
