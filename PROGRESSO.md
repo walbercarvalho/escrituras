@@ -510,3 +510,8 @@ Escopo A+B+C+D decidido por Walber (F49). [Plano da revisão](PLANO-REVISAO-JUBI
 ## Publicação do leitor, 12/12/2026
 
 Estante e leitores no ar em https://escrituras-alpha.vercel.app; repositório público em https://github.com/walbercarvalho/escrituras (F99 a F102). Cada envio ao GitHub republica o site; passo a passo em ferramentas/leitura-fluida/PUBLICAR.md.
+
+## Evangelho de Tomé (NHC II,2)
+
+- 24/12/2026: tratado escolhido por Walber (F111); copta digital da edição de Paul Dilley (Coptic Scriptorium 6.2.0, CC-BY 4.0) baixado para 01-fontes/copta-nag-hammadi/coptic-scriptorium-tome/ (F112), ainda fora do git; unidade de trabalho, a página do códice, 32 a 51 (F113). Plano: PLANO-TOME.md e https://claude.ai/artifact/LS4eBoEzkt6KDGC4xhNxA1.
+- 24/12/2026: página 32 (linhas 32,10 a 32,27, prólogo, ditos 1 e 2 e começo do 3) traduzida e conferida em rascunho: 18 linhas, 14 notas, nenhum [?]. Texto conferido na imagem de Layton; grego de P. Oxy. 654 só pelas letras conservadas. Leitor independente com 14 propostas, 13 aceitas depois de conferidas e uma (o vivente ou que vive) para Walber. Versão de estudo 05-traducao/nag-hammadi/01-evangelho-de-tome/tome-32.md e tome-leitura.html; leitor fluido tome-leitura-fluida.html, na estante. Parada para o ajuste de estilo de Walber antes do lote 33-37.

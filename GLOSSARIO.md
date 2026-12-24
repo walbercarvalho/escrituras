@@ -2155,3 +2155,29 @@ Variações registradas nos capítulos 105 a 108: ጽድቅ, verdade em 106:12 e
 ## 1 Enoque em ge'ez: aprovação, 15/12/2026
 
 Os termos e nomes das seções de 1 Enoque em ge'ez acima (capítulo 1 a capítulos 105 a 108), na forma registrada, e os nomes da tabela ferramentas/leitura-fluida/nomes/enoque-geez.tsv foram aprovados por Walber com o livro (F108). Leituras marcadas com [?] continuam abertas (F28).
+
+## Evangelho de Tomé (NHC II,2), página 32: propostas, 24/12/2026
+
+Copta da edição de Dilley (Coptic Scriptorium), conferido na imagem de Layton. Nomes na forma grega transliterada (F13), porque o copta os registra na forma grega; no leitor fluido entra a forma portuguesa corrente (F44, tabela ferramentas/leitura-fluida/nomes/tome.tsv). Azevedo: página impressa = PDF − 46; Abbott-Smith: página impressa = PDF − 14. Propostas à espera do ajuste de estilo de Walber.
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ⲓ︤ⲥ︥ (ⲓⲏⲥⲟⲩⲥ) | Iēsous | Iesous (Jesus) | nome pessoal | 32,10 | Abbott-Smith p. 215 / PDF 229 (Ἰησοῦς) | O códice escreve só a abreviatura com traço (nomen sacrum); a forma cheia é o lema de Dilley. Forma no leitor e nomes de Deus em copta ainda pela pergunta 4 da F45. |
+| ⲇⲓⲇⲩⲙⲟⲥ | Didymos | Didymos (Dídimo) | gêmeo, em grego | 32,11 | Abbott-Smith p. 114 / PDF 128 (sobrenome do apóstolo Thomas) | Nota de sentido na primeira ocorrência (T32-N03). |
+| ⲓ̈ⲟⲩⲇⲁⲥ | Ioudas | Ioudas (Judas) | nome pessoal | 32,12 | Abbott-Smith p. 218 / PDF 232 (Ἰούδας) |  |
+| ⲑⲱⲙⲁⲥ | Thōmas | Thomas (Tomé) | gêmeo, do hebraico | 32,12 | Abbott-Smith p. 211 / PDF 225 (Θωμᾶς) | Mesmo sentido de Didymos (T32-N03). |
+
+### Escolhas lexicais da página 32
+
+| Original | Forma no texto | Sentido | Primeira ocorrência | Consulta | Observação |
+|---|---|---|---|---|---|
+| ϣⲁϫⲉ | palavras | palavra, dito, coisa | 32,10 | Azevedo p. 130 / PDF 176 | Grego λόγοι. Também 32,13. |
+| ϩⲉⲣⲙⲏⲛⲉⲓⲁ | interpretação | interpretação | 32,13 | Abbott-Smith p. 180 / PDF 194 (ἑρμηνεία) | Palavra grega no copta; traduzida, não preservada. |
+| ⲙⲛ̄ⲧⲉⲣⲟ (lema ⲙⲛⲧⲣⲣⲟ) | reino | reino | 32,21 | Azevedo p. 80 / PDF 126 | Feminino em copta; o pronome ⲥ que o retoma vira ele. Também 32,25. |
+| ⲡⲧⲏⲣϥ | o Todo | o todo, tudo; uso gnóstico | 32,19 | Azevedo p. 102 / PDF 148 | Maiúscula proposta (T32-N07). |
+| ⲡⲉ | céu | céu | 32,21 | Azevedo p. 72 / PDF 118 | Singular no copta, singular no português. |
+| ⲉⲉⲓⲉ e ⲧⲟⲧⲉ | então | conjunção da consequência; o grego τότε | 32,21; 32,27 | Azevedo p. 25 / PDF 71 (ⲉⲉⲓⲉ) | Duas palavras com a mesma tradução, registrado (T32-N14). |
+| ϣⲧⲟⲣⲧⲣ̄ | ficar perturbado | perturbar, ser perturbado | 32,17 | Azevedo p. 138 / PDF 184 | As duas formas da linha 17 com a mesma tradução. |
+| ⲣ̄ϣⲡⲏⲣⲉ | ficar maravilhado | maravilhar-se | 32,18 | Azevedo p. 137 / PDF 183 |  |
+| ⲣ̄ϣⲟⲣⲡ ⲉ- | preceder | ser primeiro, ir adiante | 32,22 | Azevedo p. 141 / PDF 187 | Também 32,24. |
+| ϩⲟⲩⲛ, ⲃⲟⲗ (ⲃⲁⲗ) | interior, exterior | parte de dentro, parte de fora | 32,25-26 | Azevedo p. 163 / PDF 209; p. 12 / PDF 58 | O Azevedo dá estas duas frases como exemplo, sem indicar a origem. ⲃⲁⲗ por ⲃⲟⲗ: Layton, introdução, item 17. |

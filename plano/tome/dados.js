@@ -1,0 +1,81 @@
+// ============================ DADOS (troque só este bloco) ============================
+// Plano do Evangelho de Tomé em copta (F111 a F113), projeto Escrituras, a partir do modelo C:/Users/walbe/.claude/modelos/plano-em-etapas.html.
+// Campos explicados no LEIA-ME do modelo (C:/Users/walbe/.claude/modelos/LEIA-ME-plano-em-etapas.md).
+const CONFIG = {
+  kicker: "Projeto Escrituras · Evangelho de Tomé, Nag Hammadi II,2 (F111 a F113) · plano em etapas",
+  titulo: "Evangelho de Tomé em copta: Códice II de Nag Hammadi",
+  objetivo: {
+    texto: "Traduzir direto do copta, em rascunho conferido, o Evangelho de Tomé inteiro (Códice II de Nag Hammadi, páginas 32 a 51, prólogo e 114 ditos), com os fragmentos gregos de Oxirrinco em nota onde mudam o sentido, leitor e balanço. É o primeiro texto copta do projeto.",
+    pronto: [
+      "As 20 páginas traduzidas pelo método do AGENTS.md (análise, Azevedo com página, conferência palavra por palavra, leitor independente por lote), com o estilo da página 32 aprovado por Walber",
+      "Cada linha com página e linha do códice; o texto digital de Dilley conferido na imagem Brill, com as letras restauradas marcadas entre colchetes e as trocas registradas (F37)",
+      "As diferenças dos fragmentos gregos (P. Oxy. 1, 654 e 655) que mudam o sentido só em nota",
+      "Glossário, REVISAO-PENDENTE, leitor do livro e estante gerados a cada lote; DIARIO, PROGRESSO, LICOES e balanço escritos; commit por lote",
+    ],
+  },
+  escopo: {
+    dentro: [
+      "Evangelho de Tomé, NHC II páginas 32 (linha 10) a 51 (linha 28): texto digital de Paul Dilley (Coptic Scriptorium 6.2.0, CC-BY 4.0, F112), conferido nas imagens da edição Brill de Layton (NHC II,2-7, vol. I, PDF 57 em diante)",
+      "Unidade de trabalho: a página do códice (F113), com o número do dito marcado onde começa; quatro lotes depois da página 32",
+      "Notas de variante com os fragmentos gregos de Oxirrinco (P. Oxy. 1, 654, 655), que estão no mesmo volume Brill, quando mudam o sentido",
+      "Nomes e termos pelo GLOSSARIO.md; nomes na forma grega em que o copta os recebeu (F13); entradas novas para o copta",
+      "Leitor (F45) e estante gerados no fim de cada lote",
+    ],
+    fora: [
+      "Os outros tratados de Nag Hammadi: ficam na fila; só o Tomé tem copta digital livre encontrado (F111)",
+      "Tradução dos fragmentos gregos como texto próprio: ficam em nota (AGENTS.md, um manuscrito só)",
+      "Tradução inglesa e notas de Layton, Lambdin e Attridge (Brill): direitos reservados; só o texto antigo e o aparato são consultados",
+      "Sistema de validação das dúvidas [?]: fica para o outro projeto (F28)",
+    ],
+  },
+  tokens: "≈ 8 a 12 milhões",
+  linhas: ["Principal", "Em paralelo"],
+  notaTabela: "Modelo sugerido pela matriz canônica do vault (nota 11), sempre com a versão: Opus 5.5 no julgamento, Sonnet 5.5 na execução, Haiku 5.5 no que é mecânico e dá para conferir, Fable 5.2 como revisor independente. Desvio = real menos previsto.",
+  econNota: "Propostas neste plano, 24/12/2026",
+  otimizacoes: [
+    {tag: "Qualidade", titulo: "Lemas da fonte guiam o dicionário", texto: "O arquivo de Dilley traz o lema e a classe de cada palavra: a consulta ao Azevedo parte do lema, e o verbete é aberto em imagem antes de citar (o OCR do Azevedo é ilegível)."},
+    {tag: "Qualidade", titulo: "Imagem Brill em toda página", texto: "O arquivo digital marca só parte das letras restauradas (colchetes e ponto sob a letra, páginas 33 a 51); cada página é lida contra a imagem de Layton antes da tradução, para pôr os colchetes e achar diferenças de leitura (F37)."},
+    {tag: "Qualidade", titulo: "Leitor independente em cada lote", texto: "Cada lote é relido por um leitor sem a conversa (Fable 5.2), um agente por vez (F109), que só escreve propostas com página e linha; cada proposta é conferida contra o copta antes de entrar (L088)."},
+    {tag: "Tokens", titulo: "Uma sessão nova por lote", texto: "Os lotes 33-37, 38-42, 43-47 e 48-51 podem começar cada um numa sessão nova, pelo FONTE.md, pelas F111 a F113, pelo GLOSSARIO.md e por este plano."},
+  ],
+  rodape: "Estimativas de ordem de grandeza, tiradas de 1QS (283 linhas) e de 1 Enoque em ge'ez (1060 versículos). O Tomé tem 670 linhas e 6.521 palavras na fonte; o copta e o Azevedo são novos no projeto, o que pesa nas primeiras páginas. O tempo real vem dos horários dos arquivos e da conversa. Versão em Markdown: PLANO-TOME.md na pasta do projeto.",
+};
+const TAREFAS = [
+  {n: "0", nome: "Tratado escolhido por Walber (F111)", curto: "Escolha", quem: "b", st: "feita", est: 0, estTxt: "sem previsão", real: 25, realTxt: "~25 min (levantamento dos onze PDFs e busca de edição digital)", tok: "~250 mil", mod: "Opus 5.5 (feito)", k: "opus", pq: "Onze PDFs sem copta legível; só o Tomé com copta digital livre"},
+  {n: "1", nome: "Fonte baixada (F112) e unidade de trabalho (F113)", curto: "Fonte", quem: "b", st: "feita", dep: ["0"], est: 0, estTxt: "sem previsão", real: 15, realTxt: "~15 min", tok: "~100 mil", mod: "Opus 5.5 (feito)", k: "opus", pq: "thomas_gospel.xml com FONTE.md; 20 páginas, 670 linhas; o tratado começa na linha 10 da página 32 (imagem Brill, PDF 57); a correspondência das 18 linhas se fecha na etapa 3"},
+  {n: "2", nome: "Plano em etapas", curto: "Plano", quem: "c", st: "feita", dep: ["1"], est: 20, estTxt: "20 min", real: 10, realTxt: "~10 min", tok: "60–100 mil", mod: "Opus 5.5", k: "sonnet", pq: "Modelo pronto; só dados"},
+  {n: "3", nome: "Preparar: arquivo de trabalho por página, linha a linha, com dito e lema; mapa de páginas do Azevedo e do volume Brill; localizar os fragmentos gregos", curto: "Preparo", quem: "c", st: "feita", dep: ["2"], est: 60, estTxt: "1 h", real: 15, realTxt: "~15 min (extrair.py: linhas.tsv e palavras.tsv; mapas de página do Azevedo, do Abbott-Smith e do volume Brill)", tok: "200–350 mil", mod: "Sonnet 5.5", k: "sonnet", pq: "Trabalho mecânico e conferível por script; a unidade fica fixa antes da primeira página"},
+  {n: "4", nome: "Página 32 (prólogo, ditos 1 e 2 e início do 3, que segue na 33): imagem Brill, análise, Azevedo, tradução, conferência palavra por palavra, grego de P. Oxy. 654 em nota, leitor independente", curto: "P. 32", quem: "c", st: "feita", dep: ["3"], est: 90, estTxt: "1 h 30", real: 90, realTxt: "~1 h 30 (inclui ~1 h do leitor independente: 14 propostas, 13 aceitas)", tok: "300–500 mil", mod: "Opus 5.5 (Fable 5.2 no leitor)", k: "opus", pq: "Primeira unidade do livro e primeiro copta do projeto: fixa o formato que Walber vai aprovar"},
+  {n: "5", nome: "Walber ajusta o estilo da página 32", curto: "Estilo", quem: "w", st: "proxima", dep: ["4"], est: 15, estTxt: "15 min", tok: "~10 mil", mod: "", k: "", pq: "Parada do AGENTS.md no primeiro capítulo de cada livro; pode trazer as perguntas do copta que a F45 deixou para depois (nomes de Deus no leitor)"},
+  {n: "6", nome: "Lote 1: páginas 33 a 37, com leitor independente e leitor do livro", curto: "33-37", quem: "c", st: "pendente", dep: ["5"], est: 300, estTxt: "5 h", tok: "1,5–2,5 mi", mod: "Opus 5.5 (Fable 5.2 no leitor)", k: "opus", pq: "Cinco páginas de cerca de 35 linhas; julgamento linguístico", sessao: "Sessão nova para o lote"},
+  {n: "7", nome: "Lote 2: páginas 38 a 42", curto: "38-42", quem: "c", st: "pendente", dep: ["6"], est: 270, estTxt: "4 h 30", tok: "1,5–2,5 mi", mod: "Opus 5.5 (Fable 5.2 no leitor)", k: "opus", pq: "Vocabulário já em parte no glossário", sessao: "Sessão nova para o lote"},
+  {n: "8", nome: "Lote 3: páginas 43 a 47", curto: "43-47", quem: "c", st: "pendente", dep: ["7"], est: 270, estTxt: "4 h 30", tok: "1,5–2,5 mi", mod: "Opus 5.5 (Fable 5.2 no leitor)", k: "opus", pq: "Idem", sessao: "Sessão nova para o lote"},
+  {n: "9", nome: "Lote 4: páginas 48 a 51 e subtítulo final", curto: "48-51", quem: "c", st: "pendente", dep: ["8"], est: 210, estTxt: "3 h 30", tok: "1–2 mi", mod: "Opus 5.5 (Fable 5.2 no leitor)", k: "opus", pq: "Quatro páginas, a última com 28 linhas", sessao: "Sessão nova para o lote"},
+  {n: "10", nome: "Conferência final: regras de forma por script, correspondência entre dados, Markdown, estudo e leitor", curto: "Conferência", quem: "c", st: "pendente", dep: ["9"], est: 45, estTxt: "45 min", tok: "200–400 mil", mod: "Sonnet 5.5", k: "sonnet", pq: "Conferível por script (L097, L131)"},
+  {n: "11", nome: "Balanço, lições, registros e commit", curto: "Balanço", quem: "c", st: "pendente", dep: ["10"], est: 45, estTxt: "45 min", tok: "150–300 mil", mod: "Opus 5.5", k: "opus", pq: "Relação de LICOES.md; lições do primeiro copta para os outros tratados"},
+  {n: "12", nome: "Aprovação de Walber", curto: "Aprovação", quem: "w", st: "pendente", dep: ["11"], est: 30, estTxt: "~30 min de leitura, a critério dele", tok: "", mod: "", k: "", pq: "Ler o leitor e aprovar ou mandar ajustes; dúvidas [?] seguem para a revisão futura (F28)"},
+];
+const FERRAMENTAS = [
+  {nome: "Python 3.14 com PyMuPDF (.etapa0-deps)", tipo: "Programa", etapas: ["0", "1", "3", "4", "6", "7", "8", "9", "10"], quando: "Extração do TEI, imagens das páginas, contagens, geração", porque: "Copta só por script em UTF-8, nunca pelo terminal"},
+  {nome: "thomas_gospel.xml, Dilley (01-fontes/copta-nag-hammadi/coptic-scriptorium-tome)", tipo: "Fonte", etapas: ["3", "4", "6", "7", "8", "9"], quando: "Texto-base, com lema e classe de cada palavra", porque: "Único copta digital livre do tratado (F112)"},
+  {nome: "Brill, NHC II,2-7 vol. I, edição de Layton (01-fontes/copta-nag-hammadi)", tipo: "Fonte", etapas: ["1", "3", "4", "6", "7", "8", "9"], quando: "Conferência de cada página em imagem; colchetes; aparato; fragmentos gregos", porque: "O arquivo digital marca só parte das restaurações (F37)"},
+  {nome: "Azevedo, A Simplified Coptic Dictionary, saídico (03-dicionarios)", tipo: "Fonte", etapas: ["4", "6", "7", "8", "9"], quando: "Todo termo do glossário e toda hesitação, aberto em imagem", porque: "Dicionário de copta saídico do projeto; OCR ilegível"},
+  {nome: "Takla, boáirico (03-dicionarios)", tipo: "Fonte", etapas: ["4", "6", "7", "8", "9"], quando: "Só apoio", porque: "Outro dialeto"},
+  {nome: "Nag Hammadi Library em inglês (02-apoio-ingles)", tipo: "Fonte", etapas: ["4", "6", "7", "8", "9"], quando: "Conferir omissões", porque: "Nunca origem do português"},
+  {nome: "Gerador do leitor (ferramentas/leitura-fluida)", tipo: "Programa", etapas: ["4", "6", "7", "8", "9", "10"], quando: "Fim de cada lote", porque: "F45"},
+  {nome: "Agentes (subagentes), um por vez", tipo: "Ferramenta do Claude", etapas: ["4", "6", "7", "8", "9"], quando: "Leitor independente de cada lote", porque: "L088; F109"},
+  {nome: "plano-em-etapas", tipo: "Skill", etapas: ["2", "11"], quando: "Ao fim de cada etapa", porque: "Mantém este plano"},
+];
+const RECOMENDADAS = [
+  {nome: "Coptic Dictionary Online (TLA e Coptic Scriptorium, CC-BY-SA)", tipo: "Avaliar depois", para: "Etapas 4 a 9", porque: "O Azevedo é pequeno e o OCR é ilegível; um dicionário digital de saídico com lemas iguais aos da fonte ajudaria a achar o verbete. Pede decisão de Walber e F14 antes de baixar.", como: "Perguntar se a página 32 mostrar verbetes faltando no Azevedo."},
+];
+const MUDANCAS = [
+  {data: "24/12", tipo: "Decisão", quem: "Walber", oque: "F111 a F113: Evangelho de Tomé; download do copta de Dilley; página do códice como unidade", porque: "Pedido de escolher e traduzir um livro de Nag Hammadi", impacto: [{em: "Escopo", txt: "20 páginas, 4 lotes depois da página 32", sentido: ""}]},
+  {data: "24/12", tipo: "Ferramenta", quem: "Claude", oque: "gerar.py do leitor aceita página em algarismos; gerar-html-tome.py faz a versão de estudo", porque: "O formato rolo só conhecia colunas em número romano", impacto: [{em: "Qualidade", tx: "Leitores dos outros cinco livros conferidos: saíram idênticos (L104)"}]},
+];
+const LICOES = [
+  {fase: "Fonte", data: "24/12", titulo: "Conferir a camada de texto antes de buscar fora", texto: "Os onze PDFs coptas têm 0 caracteres coptas na camada de texto (script); o catálogo já dizia que o OCR era ilegível, e a contagem confirmou para todos."},
+  {fase: "Fonte", data: "24/12", titulo: "Numeração de linha da fonte digital se confere na imagem", texto: "Dilley numera a página 32 de 1 a 18; a imagem Brill mostra que o tratado começa na linha 10 do códice (linhas 1 a 3 do arquivo = 10 a 12). Nas páginas 33 a 51 o arquivo começa na linha 1."},
+  {fase: "P. 32", data: "24/12", titulo: "Contar no arquivo antes de dizer o que a fonte marca (L136)", texto: "A primeira redação da F112 dizia que o TEI não marcava restaurações; a contagem achou 89 linhas marcadas (páginas 33 a 51). O leitor independente achou três notas com fonte errada; cada afirmação de nota aponta a página que a diz."},
+];
+// ======================================================================================

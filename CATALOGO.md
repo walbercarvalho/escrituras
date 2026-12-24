@@ -73,7 +73,7 @@ Todas trazem o texto copta e a tradução inglesa. O inglês sai limpo na extra�
 | Arquivo (em 01-fontes/copta-nag-hammadi, salvo indicação) | Conteúdo |
 |---|---|
 | Nag Hammadi Codex I (The Jung Codex), vol. I (textos) e vol. II (notas) | Oração do Apóstolo Paulo, Apócrifo de Tiago, Evangelho da Verdade, Tratado sobre a Ressurreição, Tratado Tripartite |
-| Nag Hammadi Codex II,2-7, vol. I | Evangelho de Tomé, Evangelho de Filipe, Hipóstase dos Arcontes |
+| Nag Hammadi Codex II,2-7, vol. I | Evangelho de Tomé, Evangelho de Filipe, Hipóstase dos Arcontes. O Tomé tem também copta digital em 01-fontes/copta-nag-hammadi/coptic-scriptorium-tome/ (F112) |
 | Nag Hammadi Codex II,2-7, vol. II | Sobre a Origem do Mundo, Exegese da Alma, Livro de Tomé o Atleta |
 | Nag Hammadi Codices III,2 and IV,2 | Evangelho dos Egípcios |
 | Nag Hammadi Codices III,3-4 and V,1 | Eugnostos e Sofia de Jesus Cristo |
@@ -175,7 +175,7 @@ Walber decidiu ordenar pela idade do manuscrito, do mais antigo para o mais rece
 | 2 | Manuscritos do Mar Morto, rolos bíblicos | século III a.C. ao I d.C. | por exemplo o Grande Rolo de Isaías (1QIsa-a) | não está na pasta | Buscar edição digital (F14) |
 | 3 | Codex Vaticanus | século IV | Novo Testamento grego, de Mateus a Hebreus 9:14 (volume que está na pasta) | 01-fontes/grego-vaticanus/Codex Vaticanus.pdf | Só imagem; buscar edição digital (F14) |
 | 4 | Codex Sinaiticus | século IV | Antigo Testamento grego (parcial, com Tobias, Judite, Sabedoria, Sirácida e Macabeus), Novo Testamento completo, Epístola de Barnabé, Pastor de Hermas | Tischendorf vol. 2, 3 e 4 | Só imagem; buscar edição digital (F14) |
-| 5 | Códices de Nag Hammadi | século IV | os tratados listados na seção 3.3 | edições Brill | Copta só em imagem; buscar edição digital (F14) |
+| 5 | Códices de Nag Hammadi | século IV | os tratados listados na seção 3.3 | edições Brill; Evangelho de Tomé também em 01-fontes/copta-nag-hammadi/coptic-scriptorium-tome/ | Evangelho de Tomé (II,2): escolhido por Walber (F111), copta digital de Dilley baixado (F112), em tradução por página do códice (F113); página 32 traduzida em 24/12/2026. Demais tratados: copta só em imagem; nenhuma edição digital livre encontrada em 24/12/2026 (F14) |
 | 6 | Códice Askew e Códice Bruce | datação discutida, entre os séculos IV e VI | Pistis Sophia; Livros de Jeú e o Texto sem Título | edições Brill; Pistis Sophia também em 01-fontes/copta-outros/coptic-scriptorium-pistis-sophia/ | Pistis Sophia: copta digital baixado em 24/12/2026 (F114), amostra conferida contra a imagem da Brill, pronta para tradução, à espera da escolha de Walber. Códice Bruce: copta só em imagem; buscar edição digital (F14) |
 | 7 | Manuscritos gregos das Sentenças de Sexto | séculos X e XIV (Patmiensis 263 e Vaticanus Graecus 742) | Sentenças de Sexto | Chadwick | OCR do grego a conferir |
 | 8 | Códice de Leningrado | 1008 ou 1009 d.C. | Tanakh completo, 39 livros | UXLC (Tanach.txt.zip) | Pronto |
@@ -187,7 +187,7 @@ Consequência da ordem escolhida: o trabalho começa pelos textos não bíblicos
 
 Texto grego digital do Antigo e do Novo Testamento. Ler unciais direto da imagem, página por página, é lento e sujeito a erro. Existem transcrições digitais do Sinaiticus e edições gregas em domínio público que resolvem isso.
 
-Texto copta digital de Nag Hammadi, pelo mesmo motivo.
+Texto copta digital de Nag Hammadi, pelo mesmo motivo. Achado em 24/12/2026 só para o Evangelho de Tomé (F112).
 
 Texto em ge'ez de 1 Enoque e um dicionário de ge'ez. Jubileus agora tem a edição etíope de Dillmann, 1859, em imagem, recebida em 07/12/2026; falta uma transcrição confiável e o léxico. As traduções inglesas continuam sendo apoio, nunca a origem do português.
 

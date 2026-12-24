@@ -246,14 +246,17 @@ def livro_rolo(f, nomes, cont):
                 extras.append(d)
             else:
                 colunas.append(d)
-    colunas.sort(key=lambda d: romano(d.get("coluna") or d.get("unidade")))
+    # coluna em número romano (Mar Morto) ou página do códice em algarismos (Nag Hammadi)
+    num = lambda c: int(c) if c.isdigit() else romano(c)
+    colunas.sort(key=lambda d: num(d.get("coluna") or d.get("unidade")))
     secoes = []
     for d in colunas:
         col = d.get("coluna") or d.get("unidade")
-        cap = romano(col)
+        cap = num(col)
         corpo = paragrafos(d["linhas"], cap, col, lambda n: f"{col},{n}", lambda n: f"{f['prefixo']} {col},{n}",
                            lambda n: f"linha-{col}-{n}", nomes, set(), cont, quebras_vacat(d), ctx)
-        secoes.append(secao(f"c{col}", f"Coluna {col}", "Coluna", col, corpo))
+        uni = f["unidade"].capitalize()
+        secoes.append(secao(f"c{col}", f"{uni} {col}", uni, col, corpo))
     for d in extras:
         sigla = f.get("sigla_extra", "Fragmentos")
         corpo, vistos = [], set()
