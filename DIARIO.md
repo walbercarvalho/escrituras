@@ -1557,3 +1557,16 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Não conferido: Petermann (1851), a tradução alemã de Schmidt e o dicionário de Crum, que não estão na pasta; a p. 191 do Steindorff citada pelo leitor em 6:5; MacDermot só pela camada de texto.
 - Tempo real do lote: cerca de 1 h 30 min (das 14:20 às 15:50), do começo ao commit, com 23 minutos do leitor independente. Plano atualizado (etapa 6 em andamento). Nada enviado ao GitHub.
 - Resposta de Walber no mesmo dia: os paralelos com os evangelhos ficam fora das notas (F127).
+
+## 24/12/2026: Evangelho de Tomé, lote 3, páginas 43 a 47
+
+- Unidades: 43,1 a 47,34, do fim do dito 57 ao começo do 86, que segue na página 48; 171 linhas, 72 notas. Arquivos: tome-43.md a tome-47.md e, em _trabalho, dados, análise e ficha de conferência de cada página.
+- Fonte: texto digital de Dilley, conferido em imagem com Layton, p. 74 a 84 / PDF 79 a 89. Sete diferenças de letra (43,11, 44,28, 45,32, 45,33, 46,20, 47,2 e 47,10): o copta mostrado é o de Layton (F121), a forma recebida fica em original_recebido, e o português não muda. Em 46,20 o arquivo recebido tem uma letra latina na correção do copista.
+- Grego: P. Oxy. 1, linhas 27 a 30 (Attridge, p. 119-120 / PDF 124-125), que traz o fim do dito 77 junto ao dito 30, em nota. Do dito 78 em diante não há fragmento grego conhecido, segundo Layton (p. 82 / PDF 87).
+- Consultas em imagem: Azevedo e Abbott-Smith, com página nas notas e na análise; LSJ para ζιζάνιον e χρήστης; Takla para ϫⲱⲧ (PDF 169).
+- Conferência palavra por palavra: 3, 4, 2, 3 e 8 ⲁⲩⲱ, cada um com o seu "e"; os outros "e" estão explicados nas fichas. Lista por lema antes do leitor (L142). Apoio inglês lido sem achar omissão.
+- Leitor independente (Fable 5.2): 30 propostas em tome-43-47-leitor-independente.md, conferidas uma a uma na fonte; resultado na seção 9 de cada ficha. No texto entraram: bebedouro no lugar de poço (46,10), um "e" para cada verbo em 44,5-6, para dentro de um repouso (43,21), sobre um leito (43,24), farei jantar (44,24), disse-o (45,8), no outro (45,11), para que (46,2 e 46,8), para fora (46,9), não há ninguém (46,10), estão manifestas (47,20), não [provaria] (47,33) e colchetes em 43,12, 45,26, 46,12 e 46,21. Aceita só em parte: o tempo de era um sábio (46,17) fica, com nota.
+- 46,10: a primeira versão trazia poço [?], que é a correção de outros editores. Layton explica a palavra do códice pela forma saídica ϭⲱⲧ e pela boáirica ϫⲱⲧ; o Azevedo e o Takla registram as duas como bebedouro. A dúvida saiu do texto, e poço ficou na nota (L144).
+- Nomes novos: Salome (Salomé) e Ioudaia (Judeia no leitor). Termos novos no GLOSSARIO.md.
+- Leitores: tome-leitura.html e tome-leitura-fluida.html gerados; os dos outros livros saíram idênticos (L104). A estante passou de 11 para 16 páginas.
+- Pendência para Walber: maiúscula ou minúscula em senhor (46,8). Em REVISAO-PENDENTE: 43,14, 43,26, 43,32, 45,9, 45,24 e 46,11.

@@ -1,0 +1,349 @@
+{
+ "material": "Evangelho de Tomé",
+ "testemunho": "Nag Hammadi, Códice II, tratado 2 (NHC II,2)",
+ "coluna": "47",
+ "pagina": "47",
+ "linhas_codice": "47,1-34",
+ "ditos": "fim do 78 e 79 a 85, e começo do 86 (o dito 86 começa em 47,34 e termina na página 48)",
+ "fonte": "01-fontes/copta-nag-hammadi/coptic-scriptorium-tome/thomas_gospel.xml (Paul Dilley, Coptic Scriptorium 6.2.0, CC-BY 4.0; F112).",
+ "conferencia": "Layton, em Nag Hammadi Codex II,2-7, vol. I (Brill), p. 82 e 84 / PDF 87 e 89 (copta de 47,1-34 e aparato); introdução, p. 10-13 / PDF 15-18. Os ditos desta página não têm fragmento grego em Oxirrinco.",
+ "data": "24/12/2026",
+ "estado": "rascunho conferido, com as propostas do leitor independente já conferidas na fonte",
+ "linhas": [
+  {
+   "numero": "1",
+   "original": "ⲥⲧⲁⲛⲟⲥ ⲛⲁⲉⲓ ⲉⲛ[ⲉ]ϣ̣ⲧ̣ⲏ̣ⲛ̣ ⲉ̣[ⲧ]",
+   "analise": "ⲙⲉⲅⲓ|ⲥⲧⲁⲛⲟⲥ: grandes, nobres, grego μεγιστᾶνες (Abbott-Smith p. 281 / PDF 295). ⲛⲁⲉⲓ: estes. ⲉⲛ[ⲉ]ϣ̣ⲧ̣ⲏ̣ⲛ̣ ⲉ̣[ⲧ]|: circunstancial, as vestes (Azevedo p. 138 / PDF 184) que.",
+   "portugues": "nobres? Estes [têm] as vestes"
+  },
+  {
+   "numero": "2",
+   "original_recebido": "ϭⲏⲛ ϩⲓⲱⲟⲩ ⲁⲩⲱ ⲥⲉⲛ̣[ⲁ]ϣ̣ⲥⲟⲩⲛ",
+   "original": "ϭⲏⲛ ϩⲓⲱⲟⲩ ⲁⲩⲱ ⲥⲉⲛ̣[ⲁ]ϣⲥ̄ⲥⲟⲩⲛ",
+   "analise": "ϭⲏⲛ: são macias, estativo de ϭⲛⲟⲛ (Azevedo p. 181 / PDF 227). ϩⲓⲱⲟⲩ: sobre eles, vestidas neles (Azevedo p. 152 / PDF 198). ⲁⲩⲱ: e. ⲥⲉⲛ̣[ⲁ]ϣⲥ̄ⲥⲟⲩⲛ|: futuro com ϣ, poderão conhecer (Azevedo p. 91 / PDF 137) (nota T47-N02).",
+   "portugues": "macias sobre si, e não poderão conhecer"
+  },
+  {
+   "numero": "3",
+   "ditos": [
+    "79"
+   ],
+   "original": "ⲧⲙⲉ ⲁⲛ ⲡⲉϫⲉⲟⲩⲥϩⲓⲙ̣[ⲉ] ⲛⲁϥ ϩⲙ̄",
+   "analise": "ⲧⲙⲉ: a verdade (Azevedo p. 46 / PDF 92). ⲁⲛ: não. ⲡⲉϫⲉⲟⲩⲥϩⲓⲙ̣[ⲉ] ⲛⲁϥ: disse uma mulher (Azevedo p. 97 / PDF 143) a ele. ϩⲙ̄|-: em.",
+   "portugues": "a verdade. (79) Disse-lhe uma mulher na"
+  },
+  {
+   "numero": "4",
+   "original": "ⲡⲙⲏϣⲉ ϫⲉⲛⲉⲉⲓⲁⲧⲥ̣ [ⲛ̄]ⲑϩⲏ ⲛ̄",
+   "analise": "ⲡⲙⲏϣⲉ: a multidão (Azevedo p. 48 / PDF 94). ϫⲉⲛⲉⲉⲓⲁⲧⲥ̣: abre a fala; bem-aventurado, feliz (Azevedo p. 58 / PDF 104). [ⲛ̄]ⲑϩⲏ: o ventre (Azevedo p. 150 / PDF 196); Layton, i.e. ⲛ̄ⲑⲏ. ⲛ̄|-: que.",
+   "portugues": "multidão: Bem-aventurado o ventre que"
+  },
+  {
+   "numero": "5",
+   "original": "ⲧⲁϩϥⲓ ϩⲁⲣⲟⲕ ⲁⲩⲱ ⲛ̄ⲕⲓ[ⲃ]ⲉ ⲉⲛⲧⲁϩ",
+   "analise": "ⲧⲁϩϥⲓ ϩⲁⲣⲟⲕ: perfeito relativo, carregou (Azevedo p. 144 / PDF 190) a ti. ⲁⲩⲱ: e. ⲛ̄ⲕⲓ[ⲃ]ⲉ: os peitos, os seios (Azevedo p. 18 / PDF 64). ⲉⲛⲧⲁϩ|-: perfeito relativo, que.",
+   "portugues": "te carregou e os seios que"
+  },
+  {
+   "numero": "6",
+   "original": "ⲥⲁ[[ϩ]]ⲛⲟⲩϣⲕ ⲡⲉϫⲁϥ ⲛⲁ[ⲥ] ϫⲉⲛⲉ",
+   "analise": "ⲥⲁ[[ϩ]]ⲛⲟⲩϣⲕ: alimentaram, criaram (Azevedo p. 82 / PDF 128) a ti; o copista escreveu ϩ e o cancelou. ⲡⲉϫⲁϥ ⲛⲁ[ⲥ]: disse a ela. ϫⲉⲛⲉ|-: abre a fala.",
+   "portugues": "te alimentaram. Disse-lhe:"
+  },
+  {
+   "numero": "7",
+   "original": "ⲉⲓⲁⲧⲟⲩ ⲛ̄ⲛⲉⲛⲧⲁϩⲥⲱ̣ⲧⲙ̄ ⲁ:",
+   "analise": "ⲛⲉ|ⲉⲓⲁⲧⲟⲩ: bem-aventurados, felizes (Azevedo p. 58 / PDF 104). ⲛ̄ⲛⲉⲛⲧⲁϩⲥⲱ̣ⲧⲙ̄: perfeito relativo, os que ouviram (Azevedo p. 95 / PDF 141). ⲁ:|-: a.",
+   "portugues": "Bem-aventurados os que ouviram a"
+  },
+  {
+   "numero": "8",
+   "original": "ⲡⲗⲟⲅⲟⲥ ⲙ̄ⲡⲉⲓⲱⲧ ⲁⲩ̣ⲁⲣⲉϩ ⲉⲣⲟϥ",
+   "analise": "ⲡⲗⲟⲅⲟⲥ: a palavra, grego λόγος (Abbott-Smith p. 270 / PDF 284). ⲙ̄ⲡⲉⲓⲱⲧ: do pai (Azevedo p. 28 / PDF 74); Pai, com maiúscula (F119). ⲁⲩ̣ⲁⲣⲉϩ ⲉⲣⲟϥ|: perfeito, guardaram (Azevedo p. 147 / PDF 193) a ela.",
+   "portugues": "palavra do Pai [e] a guardaram"
+  },
+  {
+   "numero": "9",
+   "original": "ϩⲛ̄ⲟⲩⲙⲉ ⲟⲩⲛ̄ϩⲛ̄ϩⲟⲟⲩ ⲅⲁⲣ ⲛⲁϣⲱⲡⲉ",
+   "analise": "ϩⲛ̄ⲟⲩⲙⲉ: em verdade (Azevedo p. 46 / PDF 92). ⲟⲩⲛ̄ϩⲛ̄ϩⲟⲟⲩ ⲅⲁⲣ ⲛⲁϣⲱⲡⲉ|: pois há dias (Azevedo p. 159 / PDF 205), futuro, que virão a ser (Azevedo p. 140 / PDF 186).",
+   "portugues": "em verdade. Pois haverá dias"
+  },
+  {
+   "numero": "10",
+   "original_recebido": "ⲛ̄ⲧⲉⲧⲛ̄ϫⲟⲟⲥ ϫⲉⲛⲉⲉⲓⲁⲧϥ︦ ⲛ̄ⲑϩⲏ ⲧⲁⲉⲓ",
+   "original": "ⲛ̄ⲧⲉⲧⲛ̄ϫⲟⲟⲥ ϫⲉⲛⲉⲉⲓⲁⲧⲥ̄ ⲛ̄ⲑϩⲏ ⲧⲁⲉⲓ",
+   "analise": "ⲛ̄ⲧⲉⲧⲛ̄ϫⲟⲟⲥ: conjuntivo, e direis (Azevedo p. 174 / PDF 220). ϫⲉⲛⲉⲉⲓⲁⲧⲥ̄: abre a fala; bem-aventurado (Azevedo p. 58 / PDF 104), no feminino, como em 47,4. ⲛ̄ⲑϩⲏ: o ventre (Azevedo p. 150 / PDF 196). ⲧⲁⲉⲓ|: esta.",
+   "portugues": "e direis: Bem-aventurado o ventre, este"
+  },
+  {
+   "numero": "11",
+   "original": "ⲉⲧⲉⲙ̄ⲡⲥⲱ ⲁⲩⲱ ⲛ̄ⲕⲓⲃⲉ ⲛⲁⲉⲓ ⲉⲙⲡⲟⲩ",
+   "analise": "ⲉⲧⲉⲙ̄ⲡⲥⲱ: perfeito negativo relativo, que não concebeu (Azevedo p. 127 / PDF 173); Layton, i.e. ⲙ̄ⲡⲥ̄ⲱⲱ. ⲁⲩⲱ: e. ⲛ̄ⲕⲓⲃⲉ: os seios (Azevedo p. 18 / PDF 64). ⲛⲁⲉⲓ ⲉⲙⲡⲟⲩ|-: estes, perfeito negativo, que não.",
+   "portugues": "que não concebeu, e os seios, estes que não"
+  },
+  {
+   "numero": "12",
+   "ditos": [
+    "80"
+   ],
+   "original": "ϯⲉⲣⲱⲧⲉ ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉⲡⲉⲛⲧⲁϩⲥⲟⲩⲱⲛ",
+   "analise": "ϯⲉⲣⲱⲧⲉ: dar leite, amamentar (Azevedo p. 20 / PDF 66). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ϫⲉⲡⲉⲛⲧⲁϩⲥⲟⲩⲱⲛ|: abre a fala; perfeito relativo, aquele que conheceu (Azevedo p. 91 / PDF 137).",
+   "portugues": "deram leite. (80) Disse Iesous: Aquele que conheceu"
+  },
+  {
+   "numero": "13",
+   "original": "ⲡⲕⲟⲥⲙⲟⲥ ⲁϥϩⲉ ⲉⲡⲥⲱⲙⲁ ⲡⲉⲛⲧⲁϩϩⲉ",
+   "analise": "ⲡⲕⲟⲥⲙⲟⲥ: o mundo (Abbott-Smith p. 255 / PDF 269). ⲁϥϩⲉ ⲉⲡⲥⲱⲙⲁ: perfeito, achou, deu com (Azevedo p. 149 / PDF 195) o corpo (Abbott-Smith p. 437 / PDF 451). ⲡⲉⲛⲧⲁϩϩⲉ|: perfeito relativo, aquele que achou (Azevedo p. 149 / PDF 195).",
+   "portugues": "o mundo achou o corpo; aquele, porém, que achou"
+  },
+  {
+   "numero": "14",
+   "original": "ⲇⲉ ⲉⲡⲥⲱⲙⲁ ⲡⲕⲟⲥⲙⲟⲥ ⲙ̄ⲡϣⲁ ⲙ̄ⲙⲟϥ⳿",
+   "analise": "ⲇⲉ: porém. ⲉⲡⲥⲱⲙⲁ: o corpo (Abbott-Smith p. 437 / PDF 451). ⲡⲕⲟⲥⲙⲟⲥ: o mundo (Abbott-Smith p. 255 / PDF 269). ⲙ̄ⲡϣⲁ ⲙ̄ⲙⲟϥ⳿| ⲁⲛ⳿: presente negativo, não é digno (Azevedo p. 53 / PDF 99) dele.",
+   "portugues": "o corpo, o mundo não é digno"
+  },
+  {
+   "numero": "15",
+   "ditos": [
+    "81"
+   ],
+   "original": "ⲁⲛ⳿ ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉⲡⲉⲛⲧⲁϩⲣ̄ⲣⲙ̄ⲙⲁⲟ ⲙⲁ",
+   "analise": "ⲁⲛ⳿: não. ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ϫⲉⲡⲉⲛⲧⲁϩⲣ̄ⲣⲙ̄ⲙⲁⲟ: abre a fala; perfeito relativo, aquele que se tornou rico (Azevedo p. 79 / PDF 125). ⲙⲁ|ⲣⲉϥ-: optativo, que ele.",
+   "portugues": "dele. (81) Disse Iesous: Aquele que se tornou rico, que"
+  },
+  {
+   "numero": "16",
+   "original": "ⲣⲉϥⲣ̄ⲣⲣⲟ ⲁⲩⲱ ⲡⲉⲧⲉⲩⲛ̄ⲧⲁϥ⳿ ⲛ̄ⲟⲩⲇⲩⲛⲁ",
+   "analise": "ⲣⲉϥⲣ̄ⲣⲣⲟ: que se torne rei, reine (Azevedo p. 80 / PDF 126). ⲁⲩⲱ: e. ⲡⲉⲧⲉⲩⲛ̄ⲧⲁϥ⳿: aquele que tem (Azevedo p. 115 / PDF 161). ⲛ̄ⲟⲩⲇⲩⲛⲁ|ⲙⲓⲥ: um poder, uma força, grego δύναμις (Abbott-Smith p. 123 / PDF 137).",
+   "portugues": "reine; e aquele que tem um poder,"
+  },
+  {
+   "numero": "17",
+   "ditos": [
+    "82"
+   ],
+   "original": "ⲙⲓⲥ ⲙⲁⲣⲉϥⲁⲣⲛⲁ ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉⲡⲉⲧϩⲏⲛ",
+   "analise": "ⲙⲁⲣⲉϥⲁⲣⲛⲁ: optativo, que negue, renuncie, grego ἀρνέομαι (Abbott-Smith p. 59 / PDF 73). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ϫⲉⲡⲉⲧϩⲏⲛ|: abre a fala; aquele que está perto, estativo de ϩⲱⲛ (Azevedo p. 164 / PDF 210).",
+   "portugues": "que renuncie. (82) Disse Iesous: Aquele que está perto"
+  },
+  {
+   "numero": "18",
+   "original": "ⲉⲣⲟⲉⲓ ⲉϥϩⲏⲛ ⲉⲧⲥⲁⲧⲉ ⲁⲩⲱ ⲡⲉⲧⲟⲩⲏⲩ⳿",
+   "analise": "ⲉⲣⲟⲉⲓ: de mim. ⲉϥϩⲏⲛ ⲉⲧⲥⲁⲧⲉ: presente segundo, está perto (Azevedo p. 164 / PDF 210) do fogo (Azevedo p. 84 / PDF 130). ⲁⲩⲱ: e. ⲡⲉⲧⲟⲩⲏⲩ⳿|: aquele que está longe, estativo de ⲟⲩⲉ (Azevedo p. 114 / PDF 160).",
+   "portugues": "de mim está perto do fogo, e aquele que está longe"
+  },
+  {
+   "numero": "19",
+   "ditos": [
+    "83"
+   ],
+   "original": "ⲙ̄ⲙⲟⲉⲓ ϥⲟⲩⲏⲩ ⲛ̄ⲧⲙⲛ̄ⲧⲉⲣⲟ ⲡⲉϫⲉⲓ︤ⲥ︥",
+   "analise": "ⲙ̄ⲙⲟⲉⲓ: de mim. ϥⲟⲩⲏⲩ: presente, está longe (Azevedo p. 114 / PDF 160). ⲛ̄ⲧⲙⲛ̄ⲧⲉⲣⲟ: do reino (Azevedo p. 80 / PDF 126). ⲡⲉϫⲉⲓ︤ⲥ︥|: disse Iesous.",
+   "portugues": "de mim está longe do reino. (83) Disse Iesous:"
+  },
+  {
+   "numero": "20",
+   "original": "ϫⲉⲛϩⲓⲕⲱⲛ ⲥⲉⲟⲩⲟⲛϩ ⲉⲃⲟⲗ ⲙ̄ⲡⲣⲱ",
+   "analise": "ϫⲉⲛϩⲓⲕⲱⲛ: abre a fala; as imagens, grego εἰκών (Abbott-Smith p. 131 / PDF 145). ⲥⲉⲟⲩⲟⲛϩ ⲉⲃⲟⲗ: presente, estão manifestas (Azevedo p. 118 / PDF 164). ⲙ̄ⲡⲣⲱ|ⲙⲉ: ao homem (Azevedo p. 81 / PDF 127).",
+   "portugues": "As imagens estão manifestas ao homem,"
+  },
+  {
+   "numero": "21",
+   "original": "ⲙⲉ ⲁⲩⲱ ⲡⲟⲩⲟⲉⲓⲛ ⲉⲧⲛ̄ϩⲏⲧⲟⲩ ϥϩⲏⲡ⳿",
+   "analise": "ⲁⲩⲱ: e. ⲡⲟⲩⲟⲉⲓⲛ ⲉⲧⲛ̄ϩⲏⲧⲟⲩ: a luz (Azevedo p. 116 / PDF 162) que está dentro delas (Azevedo p. 150 / PDF 196). ϥϩⲏⲡ⳿|: presente, está oculta, estativo de ϩⲱⲡ (Azevedo p. 164 / PDF 210).",
+   "portugues": "e a luz que está nelas está oculta"
+  },
+  {
+   "numero": "22",
+   "original": "ϩⲛ̄ⲑⲓⲕⲱⲛ ⲙ̄ⲡⲟⲩⲟⲉⲓⲛ ⲙ̄ⲡⲉⲓⲱⲧ ϥⲛⲁ",
+   "analise": "ϩⲛ̄ⲑⲓⲕⲱⲛ: na imagem (Abbott-Smith p. 131 / PDF 145). ⲙ̄ⲡⲟⲩⲟⲉⲓⲛ: da luz (Azevedo p. 116 / PDF 162). ⲙ̄ⲡⲉⲓⲱⲧ: do pai (Azevedo p. 28 / PDF 74); Pai, com maiúscula (F119). ϥⲛⲁ|-: futuro, terceira pessoa masculina (nota T47-N12).",
+   "portugues": "na imagem da luz do Pai."
+  },
+  {
+   "numero": "23",
+   "original": "ϭⲱⲗⲡ⳿ ⲉⲃⲟⲗ ⲁⲩⲱ ⲧⲉϥϩⲓⲕⲱⲛ ϩⲏⲡ⳿",
+   "analise": "ϭⲱⲗⲡ⳿ ⲉⲃⲟⲗ: revelar-se (Azevedo p. 184 / PDF 230). ⲁⲩⲱ: e. ⲧⲉϥϩⲓⲕⲱⲛ: a sua imagem (Abbott-Smith p. 131 / PDF 145). ϩⲏⲡ⳿|: está oculta (Azevedo p. 164 / PDF 210).",
+   "portugues": "Revelar-se-á, e a sua imagem está oculta"
+  },
+  {
+   "numero": "24",
+   "ditos": [
+    "84"
+   ],
+   "original": "ⲉⲃⲟⲗ ϩⲓⲧⲛ̄ⲡⲉϥ̂ⲟⲩⲟⲉⲓⲛ ⲡⲉϫⲉⲓ︤ⲥ︥ ⲛ̄ϩⲟ",
+   "analise": "ⲉⲃⲟⲗ ϩⲓⲧⲛ̄ⲡⲉϥ̂ⲟⲩⲟⲉⲓⲛ: por meio (Azevedo p. 154 / PDF 200) da sua luz (Azevedo p. 116 / PDF 162). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ⲛ̄ϩⲟ|ⲟⲩ: nos dias.",
+   "portugues": "por meio da sua luz. (84) Disse Iesous: Nos"
+  },
+  {
+   "numero": "25",
+   "original": "ⲟⲩ ⲉⲧⲉⲧⲛ̄ⲛⲁⲩ ⲉⲡⲉⲧⲛ̄ⲉⲓⲛⲉ ϣⲁⲣⲉⲧⲛ̄",
+   "analise": "ϩⲟ|ⲟⲩ: dias (Azevedo p. 159 / PDF 205). ⲉⲧⲉⲧⲛ̄ⲛⲁⲩ: vós vedes (Azevedo p. 58 / PDF 104). ⲉⲡⲉⲧⲛ̄ⲉⲓⲛⲉ: a vossa semelhança, aspecto (Azevedo p. 26 / PDF 72). ϣⲁⲣⲉⲧⲛ̄|-: habitual, vós.",
+   "portugues": "dias [em que] vedes a vossa semelhança,"
+  },
+  {
+   "numero": "26",
+   "original": "ⲣⲁϣⲉ ϩⲟⲧⲁⲛ ⲇⲉ ⲉⲧⲉⲧⲛ̄ϣⲁⲛⲛⲁⲩ ·",
+   "analise": "ⲣⲁϣⲉ: alegrar-se (Azevedo p. 78 / PDF 124). ϩⲟⲧⲁⲛ ⲇⲉ: grego ὅταν, quando (Azevedo p. 159 / PDF 205), porém. ⲉⲧⲉⲧⲛ̄ϣⲁⲛⲛⲁⲩ|: condicional, virdes (Azevedo p. 58 / PDF 104).",
+   "portugues": "vos alegrais; quando, porém, virdes"
+  },
+  {
+   "numero": "27",
+   "original": "ⲁⲛⲉⲧⲛ̄ϩⲓⲕⲱⲛ⳿ ⲛ̄ⲧⲁϩϣⲱⲡⲉ ϩⲓⲧⲉⲧⲛⲉ",
+   "analise": "ⲁⲛⲉⲧⲛ̄ϩⲓⲕⲱⲛ⳿: as vossas imagens (Abbott-Smith p. 131 / PDF 145), com ⲁ por ⲉ (Layton, introdução, item 18, p. 11 / PDF 16). ⲛ̄ⲧⲁϩϣⲱⲡⲉ: perfeito relativo, que vieram a ser (Azevedo p. 140 / PDF 186). ϩⲓⲧⲉⲧⲛⲉ|ϩⲏ: antes, à vossa frente.",
+   "portugues": "as vossas imagens que vieram a ser antes"
+  },
+  {
+   "numero": "28",
+   "original": "ϩⲏ ⲟⲩⲧⲉ ⲙⲁⲩⲙⲟⲩ ⲟⲩⲧⲉ ⲙⲁⲩⲟⲩⲱⲛϩ",
+   "analise": "ϩⲏ: frente, começo (Azevedo p. 150 / PDF 196). ⲟⲩⲧⲉ ⲙⲁⲩⲙⲟⲩ: grego οὔτε, nem; habitual negativo, não morrem (Azevedo p. 54 / PDF 100). ⲟⲩⲧⲉ ⲙⲁⲩⲟⲩⲱⲛϩ| ⲉⲃⲟⲗ: nem se manifestam (Azevedo p. 118 / PDF 164).",
+   "portugues": "de vós, [que] nem morrem nem se manifestam,"
+  },
+  {
+   "numero": "29",
+   "ditos": [
+    "85"
+   ],
+   "original": "ⲉⲃⲟⲗ ⲧⲉⲧⲛⲁϥⲓ ϩⲁⲟⲩⲏⲣ⳿ ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉ",
+   "analise": "ⲉⲃⲟⲗ: parte de manifestar-se. ⲧⲉⲧⲛⲁϥⲓ ϩⲁⲟⲩⲏⲣ⳿: futuro, carregareis (Azevedo p. 144 / PDF 190) quanto (Azevedo p. 115 / PDF 161). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ϫⲉ|: abre a fala.",
+   "portugues": "quanto carregareis! (85) Disse Iesous:"
+  },
+  {
+   "numero": "30",
+   "original": "ⲛ̄ⲧⲁⲁⲇⲁⲙ ϣⲱⲡⲉ ⲉⲃⲟⲗ ϩⲛ̄ⲛⲟⲩⲛⲟϭ",
+   "analise": "ⲛ̄ⲧⲁⲁⲇⲁⲙ ϣⲱⲡⲉ: segundo perfeito, Adam (Abbott-Smith p. 8 / PDF 22) veio a ser (Azevedo p. 140 / PDF 186). ⲉⲃⲟⲗ ϩⲛ̄ⲛⲟⲩⲛⲟϭ|: de dentro de um grande (Azevedo p. 61 / PDF 107); ⲛ dobrado (Layton, introdução, item 22.1, p. 12 / PDF 17).",
+   "portugues": "Adam veio a ser de um grande"
+  },
+  {
+   "numero": "31",
+   "original": "ⲛ̄ⲇⲩⲛⲁⲙⲓⲥ ⲙⲛ̄ⲟⲩⲛⲟϭ̣ ⲙ̣̄ⲙⲛ̄ⲧⲣⲙ̄ⲙⲁ",
+   "analise": "ⲛ̄ⲇⲩⲛⲁⲙⲓⲥ: poder, força (Abbott-Smith p. 123 / PDF 137). ⲙⲛ̄ⲟⲩⲛⲟϭ̣: com, e (Azevedo p. 50 / PDF 96) uma grande (Azevedo p. 61 / PDF 107). ⲙ̣̄ⲙⲛ̄ⲧⲣⲙ̄ⲙⲁ|ⲟ: riqueza (Azevedo p. 79 / PDF 125).",
+   "portugues": "poder e uma grande riqueza,"
+  },
+  {
+   "numero": "32",
+   "original": "ⲟ ⲁⲩⲱ ⲙ̄ⲡⲉϥϣⲱⲡⲉ ⲉ̣[ϥⲙ]ⲡ̣ϣⲁ ⲙ̄ⲙⲱ",
+   "analise": "ⲁⲩⲱ: e. ⲙ̄ⲡⲉϥϣⲱⲡⲉ: perfeito negativo, não veio a ser (Azevedo p. 140 / PDF 186). ⲉ̣[ϥⲙ]ⲡ̣ϣⲁ: sendo digno (Azevedo p. 53 / PDF 99), com letras restauradas por editor. ⲙ̄ⲙⲱ|ⲧⲛ̄: de vós.",
+   "portugues": "e não se tornou [dig]no de vós."
+  },
+  {
+   "numero": "33",
+   "original": "ⲧⲛ̄ ⲛⲉⲩⲁⲝⲓⲟⲥ ⲅⲁⲣ ⲡⲉ [ⲛⲉϥⲛⲁϫⲓ] ϯ̣ⲡ̣[ⲉ",
+   "analise": "ⲛⲉⲩⲁⲝⲓⲟⲥ ⲅⲁⲣ ⲡⲉ: pois, se fosse digno, grego ἄξιος (Abbott-Smith p. 43 / PDF 57), condição irreal; Layton, i.e. ⲉⲛⲉⲩⲁⲝⲓⲟⲥ. [ⲛⲉϥⲛⲁϫⲓ] ϯ̣ⲡ̣[ⲉ|: não provaria (Azevedo p. 108 / PDF 154), com letras restauradas por editor.",
+   "portugues": "Pois, se fosse digno, não [provaria]"
+  },
+  {
+   "numero": "34",
+   "ditos": [
+    "86"
+   ],
+   "original": "ⲁⲛ ⲙ̄ⲡⲙⲟⲩ ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉ̣[ⲛ̄ⲃⲁϣⲟⲣ ⲟⲩ",
+   "analise": "ⲁⲛ: não. ⲙ̄ⲡⲙⲟⲩ: da morte (Azevedo p. 54 / PDF 100). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ϫⲉ̣[ⲛ̄ⲃⲁϣⲟⲣ: abre a fala; as raposas (Azevedo p. 11 / PDF 57), restaurado por editor. ⲟⲩ|-: começo de têm, que segue em 48,1.",
+   "portugues": "da morte. (86) Disse Iesous: [As raposas]"
+  }
+ ],
+ "diferencas_layton": [
+  "47,2: Dilley ⲥⲉⲛ̣[ⲁ]ϣ̣ⲥⲟⲩⲛ; Layton ⲥⲉⲛ̣[ⲁ]ϣⲥ̄ⲥⲟⲩⲛ, com ⲥ̄ acrescentado acima da linha. Conferido na imagem; o copta mostrado é o de Layton.",
+  "47,10: Dilley ⲛⲉⲉⲓⲁⲧϥ︦; Layton ⲛⲉⲉⲓⲁⲧⲥ̄. Conferido na imagem; o copta mostrado é o de Layton.",
+  "47,7: Dilley ⲁ:, com dois-pontos; Layton ⲁ', com apóstrofo.",
+  "47,6: os dois editores marcam o ϩ cancelado pelo copista.",
+  "47,11: Layton anota que se esperaria ⲉⲧⲉ ⲙ̄ⲡⲟⲩ no lugar de ⲉⲙⲡⲟⲩ, com o mesmo sentido.",
+  "Em várias linhas, diferença só de sinal: o ⲛ final escrito por traço, traços sobre letras e apóstrofos."
+ ],
+ "fecho_diferencas": "Nenhuma muda o sentido. Em 47,2 e 47,10 fica a letra de Layton (F121); nas outras, o texto de Dilley.",
+ "notas": [
+  {
+   "id": "T47-N01",
+   "linhas": "47,1-9",
+   "texto": "Outra letra. Layton anota que as linhas de 47,1 até o fim de 47,8 foram escritas com letra diferente, e que a letra de antes volta em 47,9, em verdade."
+  },
+  {
+   "id": "T47-N02",
+   "linhas": "46,32-47,3",
+   "texto": "Os vossos nobres. μεγιστᾶνες são os homens principais, os nobres (Abbott-Smith p. 281 / PDF 295). Estes têm as vestes macias: à letra, estes, as vestes macias estando sobre eles; pode também completar a pergunta, os vossos nobres, estes que têm as vestes macias sobre si. O códice, em 47,2, tem um ⲥ̄ acrescentado acima da linha, que Layton mostra e tem por talvez corrompido; o verbo é ⲥⲟⲟⲩⲛ, conhecer."
+  },
+  {
+   "id": "T47-N03",
+   "linhas": "47,3-6",
+   "texto": "Bem-aventurado o ventre. ⲛⲉⲉⲓⲁⲧ⸗ é a palavra copta para bem-aventurado, feliz (Azevedo p. 58 / PDF 104); nos outros ditos o texto usa a grega μακάριος. Carregou é ϥⲓ, o verbo de 43,12. ⲥⲁⲛⲟⲩϣ é alimentar, criar (p. 82 / PDF 128)."
+  },
+  {
+   "id": "T47-N04",
+   "linhas": "47,6-9",
+   "texto": "Os que ouviram e guardaram. O copta põe o segundo verbo sem e, sem que: ouviram a palavra do Pai, guardaram-na; [e] fecha a frase em português. λόγος é palavra e também discurso (Abbott-Smith p. 270 / PDF 284); nos outros lugares palavra é a copta ϣⲁϫⲉ. Fica com minúscula, como em 32,10."
+  },
+  {
+   "id": "T47-N05",
+   "linhas": "47,9-12",
+   "texto": "Que não concebeu. ⲱⲱ é conceber, estar grávida (Azevedo p. 127 / PDF 173). Em 47,10 Dilley imprime bem-aventurado com o pronome masculino, e Layton com o feminino, que concorda com ventre. Dar leite é amamentar (p. 20 / PDF 66)."
+  },
+  {
+   "id": "T47-N06",
+   "linhas": "47,12-15",
+   "texto": "O corpo. O dito é o de 42,30-32 com outra palavra: ali cadáver, πτῶμα, aqui corpo, σῶμα. Layton registra que Guillaumont corrige corpo em cadáver, para igualar os dois; o códice tem ⲥⲱⲙⲁ nas duas vezes, e a tradução o segue. O corpo tem aqui o artigo definido."
+  },
+  {
+   "id": "T47-N07",
+   "linhas": "47,15-17",
+   "texto": "Um poder. δύναμις é poder, força (Abbott-Smith p. 123 / PDF 137): em 37,12-13 é força, com que se cinge alguém; aqui e em 47,31, ao lado de reinar e de riqueza, é poder. Reine é o verbo de 32,19."
+  },
+  {
+   "id": "T47-N08",
+   "linhas": "47,17",
+   "texto": "Que renuncie. ἀρνέομαι é negar, dizer não, recusar (Abbott-Smith p. 59-60 / PDF 73-74). O objeto não é dito: pode ser o poder ou o mundo."
+  },
+  {
+   "id": "T47-N09",
+   "linhas": "47,17-19",
+   "texto": "Perto do fogo. ⲥⲁⲧⲉ é fogo (Azevedo p. 84 / PDF 130); em 34,14 e 35,13 fogo é ⲕⲱϩⲧ. Duas palavras, uma tradução. As duas partes da frase têm formas diferentes de presente, sem diferença que o português mostre."
+  },
+  {
+   "id": "T47-N10",
+   "linhas": "47,19-20",
+   "texto": "As imagens estão manifestas. O verbo está no estado, como oculta em 47,21 e 47,23; em 47,28 é a ação, se manifestam."
+  },
+  {
+   "id": "T47-N11",
+   "linhas": "47,21-22",
+   "texto": "Está oculta na imagem da luz do Pai. O ponto depois de Pai é da tradução. Também se pode dividir assim: a luz que está nelas está oculta. Na imagem da luz do Pai, ele se revelará."
+  },
+  {
+   "id": "T47-N12",
+   "linhas": "47,22-24",
+   "texto": "Revelar-se-á. O pronome é masculino em copta: pode ser a luz ou o Pai, os dois masculinos em copta; não a imagem, que é feminina. O português deixa o sujeito sem nome para não escolher. A sua imagem e a sua luz têm a mesma ambiguidade. Oculta por meio da sua luz: escondida pela própria luz."
+  },
+  {
+   "id": "T47-N13",
+   "linhas": "47,24-29",
+   "texto": "Semelhança e imagens. Semelhança é a palavra copta ⲉⲓⲛⲉ, aspecto (Azevedo p. 26 / PDF 72); imagens é a grega εἰκών. O texto opõe as duas, e o português também. Manifestar-se é o verbo de 47,20. [que]: o copta não liga as frases; Layton esperava ali o circunstancial, ⲉⲙⲁⲩ. Quanto carregareis pode ser exclamação ou pergunta: quanto suportareis? ϥⲓ ϩⲁ é carregar, como em 47,5."
+  },
+  {
+   "id": "T47-N14",
+   "linhas": "47,29-34",
+   "texto": "Adam veio a ser de um grande poder. O perfeito segundo pode realçar de um grande poder; o português fica simples (T38-N12). O códice usa duas palavras para digno, a copta ⲙ̄ⲡϣⲁ e a grega ἄξιος, como em 42,29 e 42,32. Se fosse digno: o códice tem ⲛⲉⲩⲁⲝⲓⲟⲥ, à letra era digno; Layton entende ⲉⲛⲉⲩⲁⲝⲓⲟⲥ, se fosse digno, que a frase seguinte pede. O fim de 47,33 está em lacuna; a restauração é igual em Dilley e em Layton. Provar da morte é a expressão de 32,14."
+  },
+  {
+   "id": "T47-N15",
+   "linhas": "47,34",
+   "texto": "As raposas. O fim da linha está perdido. As palavras vêm da restauração dos editores, apoiada nos paralelos de Mateus 8,20 e Lucas 9,58 que Layton cita; o dito segue em 48,1."
+  }
+ ],
+ "termos_novos": [
+  "ⲙⲉⲅⲓⲥⲧⲁⲛⲟⲥ, nobre",
+  "ⲙⲉ, verdade",
+  "ⲙⲏⲏϣⲉ, multidão",
+  "ⲛⲉⲉⲓⲁⲧ⸗, bem-aventurado",
+  "ϩⲏ, ventre",
+  "ⲉⲕⲓⲃⲉ, seio",
+  "ⲥⲁⲁⲛϣ̄, alimentar",
+  "ⲗⲟⲅⲟⲥ, palavra",
+  "ⲱⲱ, conceber",
+  "ϯⲉⲣⲱⲧⲉ, dar leite",
+  "ⲣ̄ⲣⲙ̄ⲙⲁⲟ, tornar-se rico",
+  "ⲁⲣⲛⲁ, renunciar",
+  "ϩⲱⲛ; ⲟⲩⲉ, estar perto; estar longe",
+  "ⲥⲁⲧⲉ, fogo",
+  "ⲉⲓⲛⲉ, semelhança",
+  "ⲟⲩⲏⲣ, quanto",
+  "ⲃⲁϣⲟⲣ, raposa"
+ ]
+}

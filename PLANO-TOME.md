@@ -35,8 +35,8 @@ Estimativas de ordem de grandeza, tiradas de 1QS e de 1 Enoque em ge'ez. O Tomé
 | 5 | Walber ajusta o estilo da página 32 | Walber | 15 min | ~5 min | | | feita: aprovado sem ajuste (F116) |
 | 6 | Lote 1: páginas 33 a 37 | Claude | 5 h | ~1 h (~16 min do leitor independente) | 1,5–2,5 mi (previsto; não medido) | Opus 5.5 e 5.6 (Fable 5.2 no leitor) | feita |
 | 7 | Lote 2: páginas 38 a 42 | Claude | 4 h 30 | ~50 min (~18 min do leitor independente) | 1,5–2,5 mi (previsto; não medido) | Opus 5.6 (Fable 5.2 no leitor) | feita |
-| 8 | Lote 3: páginas 43 a 47 | Claude | 1 h 15 (era 4 h 30) | | 1,5–2,5 mi | Opus 5.6 (Fable 5.2 no leitor) | próxima |
-| 9 | Lote 4: páginas 48 a 51 e subtítulo | Claude | 1 h (era 3 h 30) | | 1–2 mi | Opus 5.6 (Fable 5.2 no leitor) | pendente |
+| 8 | Lote 3: páginas 43 a 47 | Claude | 1 h 15 (era 4 h 30) | ~1 h (~20 min do leitor independente) | 1,5–2,5 mi (previsto; não medido) | Opus 5.6 (Fable 5.2 no leitor) | feita |
+| 9 | Lote 4: páginas 48 a 51 e subtítulo | Claude | 1 h (era 3 h 30) | | 1–2 mi | Opus 5.6 (Fable 5.2 no leitor) | próxima |
 | 10 | Conferência final por script | Claude | 45 min | | 200–400 mil | Sonnet 5.5 | pendente |
 | 11 | Balanço, lições, registros e commit | Claude | 45 min | | 150–300 mil | Opus 5.5 | pendente |
 | 12 | Aprovação de Walber | Walber | ~30 min | | | | pendente |
@@ -66,3 +66,6 @@ A avaliar: Coptic Dictionary Online (CC-BY-SA), se a página 32 mostrar verbetes
 - Lote 2 (páginas 38 a 42): cerca de 50 min, contra 4 h 30 previstas. O ritmo do lote 1 se confirmou; as previsões dos lotes 3 e 4 caem para 1 h 15 e 1 h.
 - L142: antes do leitor independente, listar por script cada palavra copta com o português que recebeu nas páginas novas e nas anteriores.
 - Escolhas de Walber para o lote 2: Filho com maiúscula em 40,1 e 40,28 (F125) e Espírito Santo em 40,29 (F126).
+- Lote 3 (páginas 43 a 47): cerca de 1 h de trabalho, contra 1 h 15 prevista, sem contar uma pausa de 2 h 30. A previsão do lote 4 fica em 1 h.
+- L144: palavra que o editor explica por outro dialeto se procura no dicionário pela forma desse dialeto, antes de aceitar a correção de outros editores.
+- Em aberto para Walber, do lote 3: maiúscula ou minúscula em senhor (46,8).

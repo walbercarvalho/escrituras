@@ -2458,3 +2458,104 @@ Formas verbais abertas no Steindorff neste lote: conjuntivo (§ 280 e 281, p. 13
 | ϫⲁϫⲉ | inimigo | inimigo | 42,35 | Azevedo p. 168 / PDF 214 |  |
 | ⲛⲟⲩϫⲉ | lançar | lançar | 33,30 | Azevedo p. 65 / PDF 111 | Também 35,32, 38,15-16, 41,19 e 41,21 (T41-N10). |
 | ϥⲓ | levar; tomar; tirar | levantar, carregar, levar, tirar | 37,10 | Azevedo p. 144 / PDF 190 | Tomar com vestes e cruz (39,31; 42,28); tirar em 40,18; levar em 37,10. ϫⲓ também é tomar (39,22; 40,8), registrado. |
+
+## Evangelho de Tomé (NHC II,2), páginas 43 a 47: propostas, 24/12/2026
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ⲥⲁⲗⲱⲙⲏ | Salōmē | Salome (Salomé) | nome pessoal; o dicionário o liga a shalom, paz | 43,25 | Abbott-Smith p. 401 / PDF 415 (Σαλώμη) | Forma do códice no estudo, Salomé no leitor (T43-N12). |
+| ⲓⲟⲩⲇⲁⲓⲁ (ⲉϯⲟⲩⲇⲁⲓⲁ) | Ioudaia | Ioudaia (Judeia) | nome de terra | 43,13 | Abbott-Smith p. 218 / PDF 232 (Ἰουδαία) | O códice escreve o artigo ⲧ e o ⲓ juntos em ϯ. Forma do códice no estudo, Judeia no leitor. |
+| ⲥⲁⲙⲁⲣⲉⲓⲧⲏⲥ | Samareitēs | samaritano | nome de povo, traduzido | 43,12 | Abbott-Smith p. 401 / PDF 415 (Σαμαρείτης) | Minúscula, como judeu e fariseu. |
+
+### Escolhas lexicais das páginas 43 a 47
+
+| Original | Forma no texto | Sentido | Primeira ocorrência | Consulta | Observação |
+|---|---|---|---|---|---|
+| ⲥⲓⲧⲉ | semear | lançar, semear | 43,1 | Azevedo p. 87 / PDF 133 | Semear também traduz ϫⲟ (44,5; T44-N03). |
+| ⲍⲓⲍⲁⲛⲓⲟⲛ | joio | erva parecida com o trigo | 43,1 | Abbott-Smith p. 196 / PDF 210 (ζιζάνιον) | T43-N01. |
+| ϩⲱⲱⲗⲉ | arrancar | colher, arrancar | 43,2 | Azevedo p. 166 / PDF 212 | T43-N02. |
+| ⲥⲟⲩⲟ | trigo | trigo | 43,5 | Azevedo p. 93 / PDF 139 |  |
+| ⲱϩⲥ | colheita; ceifar | ceifar; ceifa, colheita | 43,6; 44,5 | Azevedo p. 127 / PDF 173 | O nome é colheita, o verbo ceifar; também 46,6 e 46,9 (T43-N02). |
+| ⲣⲱⲕϩ | queimar | queimar | 43,7 | Azevedo p. 81 / PDF 127 |  |
+| ϩⲓⲥⲉ | esforçar-se | cansar-se, afligir-se; labor | 43,8 | Azevedo p. 154 / PDF 200 | Ou sofrer (T43-N05); esforço em 34,2. |
+| ϭⲱϣⲧ ⲛ̄ⲥⲁ | olhar para | olhar atrás de, olhar para | 43,9 | Azevedo p. 185 / PDF 231 | Com ⲉⲃⲟⲗ ϩⲏⲧ⸗ é esperar (42,11; T43-N06). |
+| ϩⲓⲉⲓⲃ | cordeiro | cordeiro | 43,13 | Azevedo p. 153 / PDF 199 |  |
+| ⲙ̄ⲡⲕⲱⲧⲉ | em volta [?] | arredores; ao redor de, a respeito de | 43,14 | Azevedo p. 38 / PDF 84 | Dúvida em 43,14 (T43-N08); sem dúvida em 46,10. |
+| ⲙⲟⲩⲟⲩⲧ | matar | matar | 43,16 | Azevedo p. 55 / PDF 101 |  |
+| ⲥⲙⲟⲧ | modo | forma, modo | 43,19 | Azevedo p. 88 / PDF 134 |  |
+| ⲙ̄ⲧⲟⲛ | repousar | repousar | 43,23 | Azevedo p. 54 / PDF 100 | O nome repouso é o grego ἀνάπαυσις. |
+| ϭⲗⲟϭ | leito | leito, cama, esquife | 43,24 | Azevedo p. 180 / PDF 226 | T43-N11. |
+| ⲧⲣⲁⲡⲉⲍⲁ | mesa | mesa | 43,28 | Abbott-Smith p. 449 / PDF 463 (τράπεζα) |  |
+| ϣⲱϣ (ϣⲏϣ) | ser igual | ser igual | 43,29 | Azevedo p. 142 / PDF 188 | T43-N15. |
+| ϣⲱϥ (ϣⲏϥ) | devastar [?] | devastar, destruir | 43,32 | Azevedo p. 142 / PDF 188 | Talvez erro por ϣⲏϣ (T43-N16). |
+| ⲡⲱϣ (ⲡⲏϣ); ⲡⲱϣⲉ; ⲣⲉϥⲡⲱϣⲉ | dividir; divisor | dividir; o que divide | 43,34; 46,2; 46,4 | Azevedo p. 75 / PDF 121 | T46-N01. |
+| ⲙⲩⲥⲧⲏⲣⲓⲟⲛ | mistério | mistério, segredo | 43,35 | Abbott-Smith p. 298 / PDF 312 (μυστήριον) | Mesma palavra na Pistis Sophia. |
+| ⲟⲩⲛⲁⲙ; ϩⲃⲟⲩⲣ | direita; esquerda | mão direita; mão esquerda | 44,1; 44,2 | Azevedo p. 115 / PDF 161; Azevedo p. 149 / PDF 195 | T44-N01. |
+| ⲡⲗⲟⲩⲥⲓⲟⲥ; ⲣ̄ⲣⲙ̄ⲙⲁⲟ | rico; tornar-se rico | rico; ser rico | 44,3; 47,15 | Abbott-Smith p. 366 / PDF 380 (πλούσιος); Azevedo p. 79 / PDF 125 |  |
+| ⲭⲣⲏⲙⲁ; ⲣ̄ⲭⲣⲱ | posses; usar | bens, riquezas, dinheiro; usar | 44,4 | Abbott-Smith p. 483 / PDF 497 (χρῆμα, χράομαι) | Mesma raiz em grego (T44-N02). |
+| ϫⲟ; ⲧⲱϭⲉ | semear; plantar | semear, plantar; plantar | 44,5; 44,6 | Azevedo p. 171 / PDF 217; Azevedo p. 110 / PDF 156 | Também 40,14 para ⲧⲱϭⲉ. |
+| ⲁϩⲟ (plural ⲉϩⲱⲣ) | depósito | tesouro, casa do tesouro, depósito | 44,6 | Azevedo p. 9 / PDF 55 | Tesouro em 41,1 e 46,20; depósito quando guarda fruto (T44-N03). |
+| ⲣ̄ϭⲣⲱϩ | ter falta | estar em falta | 44,7 | Azevedo p. 183 / PDF 229 | Também 45,20. |
+| ϣⲙ̄ⲙⲟ | hóspede | estranho, estrangeiro | 44,11 | Azevedo p. 135 / PDF 181 | O contexto decide (T44-N06). |
+| ⲥⲟⲃⲧⲉ | preparar | preparar | 44,11 | Azevedo p. 89 / PDF 135 |  |
+| ⲇⲉⲓⲡⲛⲟⲛ; ⲣ̄ⲇⲓⲡⲛⲉⲓ | jantar | jantar, refeição principal; jantar (verbo) | 44,12; 44,34 | Abbott-Smith p. 100 / PDF 114 (δεῖπνον, δειπνέω) |  |
+| ϫⲟⲟⲩ | enviar | enviar | 44,12 | Azevedo p. 173 / PDF 219 |  |
+| ⲧⲱϩⲙ̄ | convidar | chamar, convocar, convidar | 44,13 | Azevedo p. 110 / PDF 156 |  |
+| ϩⲟⲙⲛ̄ⲧ | dinheiro | cobre, dinheiro | 44,15 | Azevedo p. 158 / PDF 204 | Diferente de ⲭⲣⲏⲙⲁ, posses. |
+| ⲉⲙⲡⲟⲣⲟⲥ; ⲉϣⲱⲧ | comerciante; mercador | mercador | 44,16; 44,34 | Abbott-Smith p. 149 / PDF 163 (ἔμπορος); Azevedo p. 141 / PDF 187 | Duas palavras em português para as duas do códice (T44-N08). |
+| ⲟⲩⲉϩⲥⲁϩⲛⲉ | dar ordem | ordenar | 44,17 | Azevedo p. 84 / PDF 130 |  |
+| ⲡⲁⲣⲁⲓⲧⲉⲓ | pedir dispensa | escusar-se, pedir dispensa | 44,17 | Abbott-Smith p. 340 / PDF 354 (παραιτέομαι) | Quatro vezes no dito 64. |
+| ⲧⲟⲟⲩ; ϯ ⲉⲃⲟⲗ | comprar; vender | comprar; dar para fora, vender | 44,20; 46,17 | Azevedo p. 105 / PDF 151; Azevedo p. 102 / PDF 148 | Comprador é ⲣⲉϥⲧⲟⲟⲩ (44,34). |
+| ⲁⲓⲧⲉⲓ | pedir | pedir | 44,21 | Abbott-Smith p. 14 / PDF 28 (αἰτέω) |  |
+| ϩⲏⲙⲉⲣⲁ | dia | dia | 44,21 | Abbott-Smith p. 199 / PDF 213 (ἡμέρα) | Mesmo português de ϩⲟⲟⲩ; registrado (T44-N09). |
+| ⲥⲣ̄ϥⲉ | ter tempo | estar desocupado, ter tempo | 44,21 | Azevedo p. 92 / PDF 138 |  |
+| ϣⲃⲏⲣ | amigo | amigo, companheiro | 44,23 | Azevedo p. 130 / PDF 176 | Companheiros em 35,9 (T44-N10). |
+| ⲣ̄ϣⲉⲗⲉⲉⲧ; ⲙⲁ ⲛ̄ϣⲉⲗⲉⲉⲧ | casar-se; câmara nupcial | fazer casamento; câmara nupcial | 44,24; 46,13 | Azevedo p. 131 / PDF 177 | T46-N06. |
+| ⲕⲱⲙⲏ | aldeia | aldeia | 44,28 | Abbott-Smith p. 262 / PDF 276 (κώμη) | Mesmo português de ϯⲙⲉ, 39,6 (T44-N11). |
+| ϣⲱⲙ | tributo | tributo | 44,28 | Azevedo p. 140 / PDF 186 | Homônimo de verão, 36,23. |
+| ⲭⲣⲏⲥⲧⲟⲥ | bondoso | bom, bondoso | 45,1 | Abbott-Smith p. 484 / PDF 498 (χρηστός) | Restauração; ἀγαθός é bom (T45-N01). |
+| ⲙⲁ ⲛ̄ⲉⲗⲟⲟⲗⲉ | vinha | lugar de uvas, vinha | 45,2 | Azevedo p. 18 / PDF 64 | Videira em 40,13 é ⲃⲉ ⲛ̄ⲉⲗⲟⲟⲗⲉ. |
+| ⲟⲩⲟⲉⲓⲉ | lavrador | lavrador | 45,2 | Azevedo p. 115 / PDF 161 |  |
+| ⲁⲙⲁϩⲧⲉ; ϭⲱⲡⲉ | agarrar; prender | agarrar; prender | 45,6; 45,15 | Azevedo p. 3 / PDF 49; Azevedo p. 184 / PDF 230 | T45-N03. |
+| ϩⲓⲟⲩⲉ | bater | bater | 45,7 | Azevedo p. 155 / PDF 201 |  |
+| ⲙⲉϣⲁⲕ | talvez | talvez | 45,9 | Azevedo p. 48 / PDF 94 |  |
+| ⲕⲗⲏⲣⲟⲛⲟⲙⲟⲥ | herdeiro | herdeiro | 45,14 | Abbott-Smith p. 249 / PDF 263 (κληρονόμος) |  |
+| ⲧⲥ̄ⲧⲟ ⲉⲃⲟⲗ | rejeitar | rejeitar | 45,18 | Azevedo p. 106 / PDF 152 |  |
+| ⲱⲛⲉ ⲛ̄ⲕⲱϩ | pedra de canto | pedra; canto, ângulo | 45,19 | Azevedo p. 125 / PDF 171; Azevedo p. 35 / PDF 81 | T45-N07. |
+| ⲇⲓⲱⲕⲉ | perseguir | perseguir | 45,22 | Abbott-Smith p. 119 / PDF 133 (διώκω) |  |
+| ϩⲕⲟ; ⲧⲥ̄ⲓⲟ | ter fome; saciar | ter fome; saciar | 45,28; 45,29 | Azevedo p. 155 / PDF 201; Azevedo p. 106 / PDF 152 |  |
+| ⲡⲏ | aquele; aquilo | aquele, aquilo | 43,14; 45,30 | Azevedo p. 72 / PDF 118 | T45-N12. |
+| ⲧⲟⲩϫⲟ | salvar | salvar | 45,31 | Azevedo p. 107 / PDF 153 |  |
+| ϣⲟⲣϣⲣ̄ | destruir | derrubar, destruir | 45,34 | Azevedo p. 137 / PDF 183 | Destruir também traduz ⲧⲁⲕⲟ (41,22; 46,22); registrado. |
+| ϩⲛⲁⲁⲩ | bens | vaso, coisa, bem | 46,2 | Azevedo p. 157 / PDF 203 | Bens em 37,10 (T46-N01). |
+| ⲙⲏ | acaso | partícula de pergunta | 46,5 | Abbott-Smith p. 289 / PDF 303 (μή) |  |
+| ⲉⲣⲅⲁⲧⲏⲥ | trabalhador | trabalhador | 46,7 | Abbott-Smith p. 178 / PDF 192 (ἐργάτης) |  |
+| ⲥⲟⲡⲥ̄ | rogar | rogar | 46,7 | Azevedo p. 91 / PDF 137 |  |
+| ϫⲱⲧⲉ (ϭⲱⲧ) | bebedouro | bebedouro, cocho | 46,10 | Azevedo p. 185 / PDF 231 (ϭⲱⲧ); Takla PDF 169 (ϫⲱⲧ) | Outros editores leem poço (T46-N05). |
+| ϣⲱⲛⲉ | doença [?] | doença | 46,11 | Azevedo p. 140 / PDF 186 | Talvez erro por ϣⲱⲧⲉ, poço (T46-N05). |
+| ⲫⲟⲣⲧⲓⲟⲛ | carga | carga, fardo | 46,15 | Abbott-Smith p. 473 / PDF 487 (φορτίον) |  |
+| ⲙⲁⲣⲅⲁⲣⲓⲧⲏⲥ | pérola | pérola | 46,16 | Abbott-Smith p. 278 / PDF 292 (μαργαρίτης) |  |
+| ⲥⲁⲃⲉ | sábio | sábio | 46,17 | Azevedo p. 82 / PDF 128 | Sensato é ⲣⲙ̄ⲛ̄ϩⲏⲧ (33,29). |
+| ⲱϫⲛ̄; ⲙⲟⲩⲛ ⲉⲃⲟⲗ | acabar-se; permanecer | cessar, acabar; permanecer | 46,20 | Azevedo p. 127 / PDF 173; Azevedo p. 55 / PDF 101 |  |
+| ϫⲟⲟⲗⲉⲥ; ϥⲛ̄ⲧ | traça; verme | traça; verme | 46,21; 46,22 | Azevedo p. 172 / PDF 218; Azevedo p. 144 / PDF 190 | Verme também em 34,10. |
+| ⲧϩⲛⲟ | aproximar-se | fazer aproximar | 46,21 | Azevedo p. 111 / PDF 157 |  |
+| ⲡⲱϩ | chegar; fender | alcançar, chegar; rasgar, fender | 46,26 | Azevedo p. 76 / PDF 122 | Duas palavras iguais em copta (T46-N12). |
+| ϣⲉ | lenho | madeira, lenho | 46,26 | Azevedo p. 131 / PDF 177 |  |
+| ⲕⲁϣ; ⲧⲏⲩ | cana; vento | cana; vento | 46,29; 46,30 | Azevedo p. 31 / PDF 77; Azevedo p. 102 / PDF 148 |  |
+| ϭⲛⲟⲛ (ϭⲏⲛ) | ser macio | ser macio | 46,31 | Azevedo p. 181 / PDF 227 |  |
+| ⲣ̄ⲣⲟ | rei; reinar | rei; reinar | 46,32; 47,16 | Azevedo p. 80 / PDF 126 | Reinar também em 32,19. |
+| ⲙⲉⲅⲓⲥⲧⲁⲛⲟⲥ | nobre | homem principal, nobre | 46,32 | Abbott-Smith p. 281 / PDF 295 (μεγιστᾶνες) | T47-N02. |
+| ⲙⲉ | verdade | verdade | 45,27; 47,3 | Azevedo p. 46 / PDF 92 |  |
+| ⲙⲏⲏϣⲉ | multidão | multidão | 47,4 | Azevedo p. 48 / PDF 94 |  |
+| ⲛⲉⲉⲓⲁⲧ⸗ | bem-aventurado | bem-aventurado, feliz | 47,4 | Azevedo p. 58 / PDF 104 | Mesmo português de ⲙⲁⲕⲁⲣⲓⲟⲥ; registrado (T47-N03). |
+| ϩⲏ; ⲉⲕⲓⲃⲉ | ventre; seio | ventre; seio | 45,29; 47,5 | Azevedo p. 150 / PDF 196; Azevedo p. 18 / PDF 64 |  |
+| ⲥⲁⲁⲛϣ̄ | alimentar | alimentar, criar | 47,6 | Azevedo p. 82 / PDF 128 |  |
+| ⲗⲟⲅⲟⲥ | palavra | palavra | 47,8 | Abbott-Smith p. 270 / PDF 284 (λόγος) | Mesmo português de ϣⲁϫⲉ; registrado (T47-N04). |
+| ⲱⲱ; ϯⲉⲣⲱⲧⲉ | conceber; dar leite | conceber; amamentar | 47,11; 47,12 | Azevedo p. 127 / PDF 173; Azevedo p. 20 / PDF 66 |  |
+| ⲇⲩⲛⲁⲙⲓⲥ | poder | poder, força | 47,16 | Abbott-Smith p. 123 / PDF 137 (δύναμις) | Força em 37,12-13 (T47-N07). |
+| ⲁⲣⲛⲁ | renunciar | negar, renunciar | 47,17 | Abbott-Smith p. 59 / PDF 73 (ἀρνέομαι) | T47-N08. |
+| ϩⲱⲛ (ϩⲏⲛ); ⲟⲩⲉ (ⲟⲩⲏⲩ) | estar perto; estar longe | estar perto; estar longe | 47,17; 47,18 | Azevedo p. 164 / PDF 210; Azevedo p. 114 / PDF 160 |  |
+| ⲥⲁⲧⲉ | fogo | fogo | 47,18 | Azevedo p. 84 / PDF 130 | Mesmo português de ⲕⲱϩⲧ; registrado (T47-N09). |
+| ⲉⲓⲛⲉ | semelhança | semelhança, aspecto | 47,25 | Azevedo p. 26 / PDF 72 | Imagem é ⲉⲓⲕⲱⲛ (T47-N13). |
+| ⲟⲩⲏⲣ | quanto | quanto | 47,29 | Azevedo p. 115 / PDF 161 |  |
+| ⲃⲁϣⲟⲣ | raposa | raposa | 47,34 | Azevedo p. 11 / PDF 57 | Palavra em lacuna, restaurada. |

@@ -1082,3 +1082,16 @@ Material: Evangelho de Tomé, Códice II de Nag Hammadi, texto digital de Dilley
 |---|---|---|---|---|
 | tome-39-34 | 39,33-34, ϫⲟⲡϫⲡ | E as pisardes [?]: o Azevedo dá sentir, apalpar (p. 166 / PDF 212; remissão na p. 172 / PDF 218), e o Takla, boáirico, também; pisar vem só do contexto. | [tome-39.md, T39-N16](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-39.md#t39-n16) | Aberta |
 | tome-41-9 | 41,8-9, ⲛⲟⲩⲱϭⲡ ⲛ̄ϭⲓ ⲛⲉϥⲃⲁⲗ | Para que não se quebrem os seus olhos [?]: quebrar com os olhos por sujeito não tem sentido claro, não se sabe de quem são os olhos, e Layton anota que o verbo pode estar corrompido (p. 70 / PDF 75). | [tome-41.md, T41-N05](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-41.md#t41-n05) | Aberta |
+
+## Evangelho de Tomé (NHC II,2), copta, páginas 43 a 47, 24/12/2026
+
+Material: Evangelho de Tomé, Códice II de Nag Hammadi, texto digital de Dilley conferido na imagem de Layton. Seis [?] no texto; em cinco deles Layton marca a passagem como corrompida.
+
+| Identificação | Passagem | O que revisar | Nota da entrega | Estado |
+|---|---|---|---|---|
+| tome-43-14 | 43,14-15, ⲡⲏ ⲙ̄ⲡⲕⲱⲧⲉ ⲙ̄ⲡⲉϩⲓⲉⲓⲃ | Aquele [está] em volta [?] do cordeiro: frase sem verbo, corrompida segundo Layton; Guillaumont supõe a pergunta por que ele leva o cordeiro consigo? | [tome-43.md, T43-N08](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-43.md#t43-n08) | Aberta |
+| tome-43-26 | 43,26, ϩⲱⲥ ⲉⲃⲟⲗ ϩⲛ̄ⲟⲩⲁ | Como [vindo] de um [?]: corrompida segundo Layton; as explicações registradas são como um estranho, como de quem e como de alguém. | [tome-43.md, T43-N13](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-43.md#t43-n13) | Aberta |
+| tome-43-32 | 43,32, ⲉϥϣⲏϥ | Devastado [?]: a letra do códice; com ϣⲏϣ, igual, faria par com dividido (Guillaumont, com hesitação). | [tome-43.md, T43-N16](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-43.md#t43-n16) | Aberta |
+| tome-45-9 | 45,9-10, ⲙ̄ⲡⲉϥⲥⲟⲩⲱⲛⲟⲩ | Talvez ele não os tenha conhecido [?]: a letra do códice; com ⲙ̄ⲡⲟⲩⲥⲟⲩⲱⲛϥ seria eles não o conheceram (Guillaumont). | [tome-45.md, T45-N04](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-45.md#t45-n04) | Aberta |
+| tome-45-24 | 45,23-24, ϩⲙ̄ⲡⲙⲁ ⲉⲛⲧⲁⲩⲇⲓⲱⲕⲉ ⲙ̄ⲙⲱⲧⲛ̄ | Não acharão lugar no lugar em que vos perseguiram [?]: sentido sem clareza; Guillaumont e Quecke supõem textos diferentes. | [tome-45.md, T45-N09](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-45.md#t45-n09) | Aberta |
+| tome-46-11 | 46,11, ⲧϣⲱⲛⲉ | Doença [?]: a letra do códice (Azevedo p. 140 / PDF 186); Layton manda corrigir para ϣⲱⲧⲉ, poço, com Guillaumont. | [tome-46.md, T46-N05](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-46.md#t46-n05) | Aberta |
