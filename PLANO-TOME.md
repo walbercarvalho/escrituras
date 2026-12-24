@@ -34,9 +34,9 @@ Estimativas de ordem de grandeza, tiradas de 1QS e de 1 Enoque em ge'ez. O Tomé
 | 4 | Página 32 (prólogo, ditos 1 e 2, começo do 3): imagem Brill, análise, Azevedo, tradução, conferência, grego de P. Oxy. 654 em nota, leitor independente | Claude | 1 h 30 | ~1 h 30 (1 h do leitor independente) | 300–500 mil | Opus 5.5 (Fable 5.2 no leitor) | feita |
 | 5 | Walber ajusta o estilo da página 32 | Walber | 15 min | ~5 min | | | feita: aprovado sem ajuste (F116) |
 | 6 | Lote 1: páginas 33 a 37 | Claude | 5 h | ~1 h (~16 min do leitor independente) | 1,5–2,5 mi (previsto; não medido) | Opus 5.5 e 5.6 (Fable 5.2 no leitor) | feita |
-| 7 | Lote 2: páginas 38 a 42 | Claude | 4 h 30 | | 1,5–2,5 mi | Opus 5.5 (Fable 5.2 no leitor) | próxima |
-| 8 | Lote 3: páginas 43 a 47 | Claude | 4 h 30 | | 1,5–2,5 mi | Opus 5.5 (Fable 5.2 no leitor) | pendente |
-| 9 | Lote 4: páginas 48 a 51 e subtítulo | Claude | 3 h 30 | | 1–2 mi | Opus 5.5 (Fable 5.2 no leitor) | pendente |
+| 7 | Lote 2: páginas 38 a 42 | Claude | 4 h 30 | ~50 min (~18 min do leitor independente) | 1,5–2,5 mi (previsto; não medido) | Opus 5.6 (Fable 5.2 no leitor) | feita |
+| 8 | Lote 3: páginas 43 a 47 | Claude | 1 h 15 (era 4 h 30) | | 1,5–2,5 mi | Opus 5.6 (Fable 5.2 no leitor) | próxima |
+| 9 | Lote 4: páginas 48 a 51 e subtítulo | Claude | 1 h (era 3 h 30) | | 1–2 mi | Opus 5.6 (Fable 5.2 no leitor) | pendente |
 | 10 | Conferência final por script | Claude | 45 min | | 200–400 mil | Sonnet 5.5 | pendente |
 | 11 | Balanço, lições, registros e commit | Claude | 45 min | | 150–300 mil | Opus 5.5 | pendente |
 | 12 | Aprovação de Walber | Walber | ~30 min | | | | pendente |
@@ -63,3 +63,6 @@ A avaliar: Coptic Dictionary Online (CC-BY-SA), se a página 32 mostrar verbetes
 - Lote 1 (páginas 33 a 37): cerca de 1 h, contra 5 h previstas. As previsões dos lotes 2 a 4 ficam como estão até o segundo lote confirmar o ritmo.
 - L137: ler o leitor em texto corrido depois de gerar; nome composto com linha própria na tabela; hífen não fica no fim da linha. A glosa citada de um dicionário é a que ele dá.
 - Escolhas de Walber para o lote 1, todas feitas: solitários em 36,4-5 (F117); Pai com maiúscula (F119); copta de Layton em 34,15, 34,24-25, 35,2 e 36,15 (F121); um só em 37,29-30 (F122).
+- Lote 2 (páginas 38 a 42): cerca de 50 min, contra 4 h 30 previstas. O ritmo do lote 1 se confirmou; as previsões dos lotes 3 e 4 caem para 1 h 15 e 1 h.
+- L142: antes do leitor independente, listar por script cada palavra copta com o português que recebeu nas páginas novas e nas anteriores.
+- Em aberto para Walber, do lote 2: maiúscula em filho (40,1 e 40,28) e em espírito santo (40,29).

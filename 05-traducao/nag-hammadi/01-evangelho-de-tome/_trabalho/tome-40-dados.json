@@ -1,0 +1,338 @@
+{
+ "material": "Evangelho de Tomé",
+ "testemunho": "Nag Hammadi, Códice II, tratado 2 (NHC II,2)",
+ "coluna": "40",
+ "pagina": "40",
+ "linhas_codice": "40,1-34",
+ "ditos": "fim do 37 e 38 a 44, e começo do 45 (o dito 45 começa em 40,31 e termina em 41,6)",
+ "fonte": "01-fontes/copta-nag-hammadi/coptic-scriptorium-tome/thomas_gospel.xml (Paul Dilley, Coptic Scriptorium 6.2.0, CC-BY 4.0; F112).",
+ "conferencia": "Layton, em Nag Hammadi Codex II,2-7, vol. I (Brill), p. 68 e 70 / PDF 73 e 75 (copta de 40,1-34 e aparato); introdução, p. 10-13 / PDF 15-18. Fragmentos gregos, na edição de Attridge do mesmo volume: P. Oxy. 655, coluna ii, ditos 37 a 39 (p. 122-124 / PDF 127-129).",
+ "data": "24/12/2026",
+ "estado": "rascunho conferido, com as propostas do leitor independente já conferidas na fonte",
+ "linhas": [
+  {
+   "numero": "1",
+   "original": "ⲉⲡϣⲏⲣⲉ ⲙ̄ⲡⲉⲧⲟⲛϩ ⲁⲩⲱ ⲧⲉⲧⲛⲁⲣ̄",
+   "analise": "ⲉⲡϣⲏⲣⲉ: o filho (Azevedo p. 132 / PDF 178), objeto de ver. ⲙ̄ⲡⲉⲧⲟⲛϩ: do vivente, estativo de ⲱⲛϩ, viver (Azevedo p. 126 / PDF 172). ⲁⲩⲱ: e. ⲧⲉⲧⲛⲁⲣ̄|ϩⲟⲧⲉ: futuro, vós fareis.",
+   "portugues": "o filho do vivente, e não"
+  },
+  {
+   "numero": "2",
+   "ditos": [
+    "38"
+   ],
+   "original": "ϩⲟⲧⲉ ⲁⲛ ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉϩⲁϩ ⲛ̄ⲥⲟⲡ · ⲁⲧⲉⲧⲛ̄",
+   "analise": "ϩⲟⲧⲉ ⲁⲛ: medo (Azevedo p. 159 / PDF 205), não; ⲣ̄ϩⲟⲧⲉ, temer. ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ϩⲁϩ ⲛ̄ⲥⲟⲡ: muitas (Azevedo p. 148 / PDF 194) vezes (Azevedo p. 90 / PDF 136). ⲁⲧⲉⲧⲛ̄|: perfeito, vós.",
+   "portugues": "temereis. (38) Disse Iesous: Muitas vezes"
+  },
+  {
+   "numero": "3",
+   "original": "ⲣ̄ⲉⲡⲓⲑⲩⲙⲉⲓ ⲉⲥⲱⲧⲙ̄ ⲁⲛⲉⲉⲓϣⲁϫⲉ ⲛⲁⲉⲓ ·",
+   "analise": "ⲣ̄ⲉⲡⲓⲑⲩⲙⲉⲓ: desejar (Azevedo p. 19 / PDF 65) (Abbott-Smith p. 170 / PDF 184), com ⲣ̄ auxiliar (Layton, introdução, item 7, p. 10 / PDF 15). ⲉⲥⲱⲧⲙ̄: ouvir (Azevedo p. 95 / PDF 141). ⲁⲛⲉⲉⲓϣⲁϫⲉ: estas palavras (Azevedo p. 130 / PDF 176), com ⲁ por ⲉ (Layton, introdução, item 18, p. 11 / PDF 16). ⲛⲁⲉⲓ: estas, pronome (Azevedo p. 58 / PDF 104).",
+   "portugues": "desejastes ouvir estas palavras, estas"
+  },
+  {
+   "numero": "4",
+   "original": "ⲉϯϫⲱ ⲙ̄ⲙⲟⲟⲩ ⲛⲏⲧⲛ̄ ⲁⲩⲱ ⲙⲛ̄ⲧⲏⲧⲛ̄",
+   "analise": "ⲉϯϫⲱ ⲙ̄ⲙⲟⲟⲩ: que eu digo, com o retomado as e caído. ⲛⲏⲧⲛ̄: a vós. ⲁⲩⲱ: e. ⲙⲛ̄ⲧⲏⲧⲛ̄|: não tendes (Azevedo p. 115 / PDF 161).",
+   "portugues": "que vos digo, e não tendes"
+  },
+  {
+   "numero": "5",
+   "original": "ⲕⲉⲟⲩⲁ ⲉⲥⲟⲧⲙⲟⲩ ⲛ̄ⲧⲟⲟⲧϥ︦ ⲟⲩⲛ̄ϩⲛ̄",
+   "analise": "ⲕⲉⲟⲩⲁ: um outro (Azevedo p. 32 / PDF 78) (Azevedo p. 113 / PDF 159). ⲉⲥⲟⲧⲙⲟⲩ: para ouvi-las (Azevedo p. 95 / PDF 141). ⲛ̄ⲧⲟⲟⲧϥ︦: da mão dele, da parte dele (Azevedo p. 62 / PDF 108), isto é, desse outro. ⲟⲩⲛ̄ϩⲛ̄|: há, com sujeito indefinido plural.",
+   "portugues": "outro de quem ouvi-las. Haverá"
+  },
+  {
+   "numero": "6",
+   "original": "ϩⲟⲟⲩ ⲛⲁϣⲱⲡⲉ ⲛ̄ⲧⲉⲧⲛ̄ϣⲓⲛⲉ ⲛ̄ⲥⲱⲉⲓ ⲧⲉ",
+   "analise": "ϩⲟⲟⲩ: dias (Azevedo p. 159 / PDF 205). ⲛⲁϣⲱⲡⲉ: futuro, virão a ser, haverá (Azevedo p. 140 / PDF 186). ⲛ̄ⲧⲉⲧⲛ̄ϣⲓⲛⲉ ⲛ̄ⲥⲱⲉⲓ: conjuntivo, e buscareis (Azevedo p. 133 / PDF 179) atrás de mim. ⲧⲉ|ⲧⲛⲁ-: futuro, vós.",
+   "portugues": "dias, e me buscareis; não me"
+  },
+  {
+   "numero": "7",
+   "ditos": [
+    "39"
+   ],
+   "original": "ⲧⲛⲁϩⲉ ⲁⲛ⳿ ⲉⲣⲟⲉⲓ⳿ ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉⲙ̄ⲫⲁⲣⲓⲥⲁⲓ",
+   "analise": "ϩⲉ ⲁⲛ⳿ ⲉⲣⲟⲉⲓ⳿: não me achareis (Azevedo p. 149 / PDF 195), sem ⲁⲩⲱ antes. ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ⲙ̄ⲫⲁⲣⲓⲥⲁⲓ|ⲟⲥ: os fariseus (Abbott-Smith p. 466 / PDF 480), com ⲙ̄ por ⲛ̄, artigo plural.",
+   "portugues": "achareis. (39) Disse Iesous: Os fariseus"
+  },
+  {
+   "numero": "8",
+   "original": "ⲟⲥ ⲙⲛ̄ⲛⲅⲣⲁⲙⲙⲁⲧⲉⲩⲥ ⲁⲩϫⲓ ⲛ̄ϣⲁϣⲧ⳿ ·",
+   "analise": "ⲙⲛ̄: com, e (Azevedo p. 50 / PDF 96). ⲛⲅⲣⲁⲙⲙⲁⲧⲉⲩⲥ: os escribas (Azevedo p. 15 / PDF 61) (Abbott-Smith p. 95 / PDF 109). ⲁⲩϫⲓ: perfeito, tomaram, receberam (Azevedo p. 169 / PDF 215). ⲛ̄ϣⲁϣⲧ⳿: as chaves (Azevedo p. 137 / PDF 183).",
+   "portugues": "e os escribas tomaram as chaves"
+  },
+  {
+   "numero": "9",
+   "original": "ⲛ̄ⲧⲅⲛⲱⲥⲓⲥ ⲁⲩϩⲟⲡⲟⲩ ⲟⲩⲧⲉ ⲙ̄ⲡⲟⲩⲃⲱⲕ⳿",
+   "analise": "ⲛ̄ⲧⲅⲛⲱⲥⲓⲥ: do conhecimento, grego γνῶσις (Abbott-Smith p. 94 / PDF 108). ⲁⲩϩⲟⲡⲟⲩ: perfeito, ocultaram-nas (Azevedo p. 164 / PDF 210). ⲟⲩⲧⲉ: grego οὔτε, nem (Azevedo p. 117 / PDF 163). ⲙ̄ⲡⲟⲩⲃⲱⲕ⳿|: perfeito negativo, não foram (Azevedo p. 13 / PDF 59).",
+   "portugues": "do conhecimento, ocultaram-nas. Nem entraram,"
+  },
+  {
+   "numero": "10",
+   "original": "ⲉϩⲟⲩⲛ ⲁⲩⲱ ⲛⲉⲧⲟⲩⲱϣ ⲉⲃⲱⲕ⳿ ⲉϩⲟⲩⲛ ⲙ̄",
+   "analise": "ⲉϩⲟⲩⲛ: para dentro (Azevedo p. 163 / PDF 209); ⲃⲱⲕ ⲉϩⲟⲩⲛ, entrar. ⲁⲩⲱ: e. ⲛⲉⲧⲟⲩⲱϣ: os que querem (Azevedo p. 119 / PDF 165), presente relativo, depois de passado (nota T40-N05). ⲉⲃⲱⲕ⳿ ⲉϩⲟⲩⲛ: entrar. ⲙ̄|ⲡⲟⲩ-: não.",
+   "portugues": "e os que queriam entrar, não"
+  },
+  {
+   "numero": "11",
+   "original": "ⲡⲟⲩⲕⲁⲁⲩ ⲛ̄ⲧⲱⲧⲛ̄ ⲇⲉ ϣⲱⲡⲉ ⲙ̄ⲫⲣⲟⲛⲓⲙⲟⲥ",
+   "analise": "ⲡⲟⲩⲕⲁⲁⲩ: perfeito negativo, não os deixaram (Azevedo p. 36 / PDF 82). ⲛ̄ⲧⲱⲧⲛ̄ ⲇⲉ: vós, porém. ϣⲱⲡⲉ: imperativo, vinde a ser, tornai-vos (Azevedo p. 140 / PDF 186). ⲙ̄ⲫⲣⲟⲛⲓⲙⲟⲥ: prudentes (Abbott-Smith p. 474 / PDF 488).",
+   "portugues": "os deixaram. Vós, porém, tornai-vos prudentes"
+  },
+  {
+   "numero": "12",
+   "original": "ⲛ̄ⲑⲉ ⲛ̄ⲛϩⲟϥ⳿ ⲁⲩⲱ ⲛ̄ⲁⲕⲉⲣⲁⲓⲟⲥ ⲛ̄ⲑⲉ ⲛ̄ⲛ̄",
+   "analise": "ⲛ̄ⲑⲉ ⲛ̄ⲛϩⲟϥ⳿: como (Azevedo p. 63 / PDF 109) as serpentes (Azevedo p. 160 / PDF 206). ⲁⲩⲱ: e. ⲛ̄ⲁⲕⲉⲣⲁⲓⲟⲥ: simples, sem mistura (Abbott-Smith p. 17 / PDF 31). ⲛ̄ⲑⲉ ⲛ̄ⲛ̄|: como as.",
+   "portugues": "como as serpentes, e simples como as"
+  },
+  {
+   "numero": "13",
+   "ditos": [
+    "40"
+   ],
+   "original": "ϭⲣⲟⲙ⳿ⲡⲉ ⲡⲉϫⲉⲓ︤ⲥ︥ ⲟⲩⲃⲉⲛⲉⲗⲟⲟⲗⲉ ⲁⲩ",
+   "analise": "ϭⲣⲟⲙ⳿ⲡⲉ: pombas (Azevedo p. 183 / PDF 229). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous, sem ϫⲉ. ⲟⲩⲃⲉⲛⲉⲗⲟⲟⲗⲉ: uma videira, ⲃⲱ ⲛ̄ⲉⲗⲟⲟⲗⲉ (Azevedo p. 18 / PDF 64) (Azevedo p. 13 / PDF 59), posta à frente. ⲁⲩ|ⲧⲟϭⲥ: perfeito, eles.",
+   "portugues": "pombas. (40) Disse Iesous: Uma videira, plantaram-na"
+  },
+  {
+   "numero": "14",
+   "original": "ⲧⲟϭⲥ ⲙ̄ⲡⲥⲁ ⲛⲃⲟⲗ ⲙ̄ⲡⲉⲓⲱⲧ⳿ ⲁⲩⲱ ⲉⲥⲧⲁ⳿",
+   "analise": "ⲧⲟϭⲥ: plantar (Azevedo p. 110 / PDF 156), com ⲥ, ela. ⲙ̄ⲡⲥⲁ ⲛⲃⲟⲗ: do lado (Azevedo p. 82 / PDF 128) de fora (Azevedo p. 12 / PDF 58). ⲙ̄ⲡⲉⲓⲱⲧ⳿: do pai (Azevedo p. 28 / PDF 74); Pai, com maiúscula (F119). ⲁⲩⲱ: e. ⲉⲥⲧⲁ⳿|: circunstancial, estando ela.",
+   "portugues": "fora do Pai, e, não estando"
+  },
+  {
+   "numero": "15",
+   "original": "ϫⲣⲏⲩ ⲁⲛ ⲥⲉⲛⲁⲡⲟⲣⲕⲥ︦ ϩⲁⲧⲉⲥⲛⲟⲩⲛⲉ ⲛ̄ⲥ",
+   "analise": "ϫⲣⲏⲩ ⲁⲛ: não firmada, estativo de ⲧⲁϫⲣⲟ (Azevedo p. 100 / PDF 146). ⲥⲉⲛⲁⲡⲟⲣⲕⲥ︦: futuro, a arrancarão (Azevedo p. 75 / PDF 121). ϩⲁⲧⲉⲥⲛⲟⲩⲛⲉ: pela sua raiz (Azevedo p. 63 / PDF 109). ⲛ̄ⲥ|: conjuntivo, e ela.",
+   "portugues": "firmada, a arrancarão pela sua raiz, e ela"
+  },
+  {
+   "numero": "16",
+   "ditos": [
+    "41"
+   ],
+   "original": "ⲧⲁⲕⲟ ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉⲡⲉⲧⲉⲩⲛⲧⲁϥ · ϩⲛ̄ⲧⲉϥ⳿",
+   "analise": "ⲧⲁⲕⲟ: perecer, destruir-se (Azevedo p. 98 / PDF 144). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ⲡⲉⲧⲉⲩⲛⲧⲁϥ: aquele que tem (Azevedo p. 115 / PDF 161). ϩⲛ̄ⲧⲉϥ⳿|: na sua.",
+   "portugues": "perecerá. (41) Disse Iesous: Aquele que tem na sua"
+  },
+  {
+   "numero": "17",
+   "original": "ϭⲓϫ ⲥⲉⲛⲁϯ ⲛⲁϥ⳿ ⲁⲩⲱ ⲡⲉⲧⲉⲙⲛ̄ⲧⲁϥ ⲡⲕⲉ",
+   "analise": "ϭⲓϫ: mão (Azevedo p. 180 / PDF 226). ⲥⲉⲛⲁϯ ⲛⲁϥ⳿: futuro, darão (Azevedo p. 102 / PDF 148) a ele. ⲁⲩⲱ: e. ⲡⲉⲧⲉⲙⲛ̄ⲧⲁϥ: aquele que não tem (Azevedo p. 115 / PDF 161). ⲡⲕⲉ|: também o, até o (Azevedo p. 32 / PDF 78).",
+   "portugues": "mão, darão a ele; e aquele que não tem, até o"
+  },
+  {
+   "numero": "18",
+   "original": "ϣⲏⲙ ⲉⲧⲟⲩⲛ̄ⲧⲁϥ⳿ ⲥⲉⲛⲁϥⲓⲧϥ̄ ⲛ̄ⲧⲟⲟⲧϥ̄",
+   "analise": "ϣⲏⲙ: pouco (Azevedo p. 132 / PDF 178). ⲉⲧⲟⲩⲛ̄ⲧⲁϥ⳿: que ele tem (Azevedo p. 115 / PDF 161); Layton, i.e. ⲉⲧⲛ̄ⲧⲁϥ ou ⲉⲧⲉⲩⲛ̄ⲧⲁϥϥ. ⲥⲉⲛⲁϥⲓⲧϥ̄: futuro, o tirarão (Azevedo p. 144 / PDF 190). ⲛ̄ⲧⲟⲟⲧϥ̄: da mão dele, dele (Azevedo p. 62 / PDF 108).",
+   "portugues": "pouco que tem tirarão dele."
+  },
+  {
+   "numero": "19",
+   "ditos": [
+    "42"
+   ],
+   "original": "ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉϣⲱⲡⲉ ⲉⲧⲉⲧⲛⲣ̄ⲡⲁⲣⲁⲅⲉ",
+   "analise": "ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ϣⲱⲡⲉ: imperativo, vinde a ser, tornai-vos (Azevedo p. 140 / PDF 186). ⲉⲧⲉⲧⲛⲣ̄ⲡⲁⲣⲁⲅⲉ: circunstancial, passando vós, grego παράγω (Azevedo p. 70 / PDF 116) (Abbott-Smith p. 338 / PDF 352) (nota T40-N09).",
+   "portugues": "(42) Disse Iesous: Tornai-vos passantes."
+  },
+  {
+   "numero": "20",
+   "ditos": [
+    "43"
+   ],
+   "original": "ⲡⲉϫⲁⲩ ⲛⲁϥ⳿ ⲛ̄ϭⲓⲛⲉϥ⳿ⲙⲁⲑⲏⲧⲏⲥ ϫⲉⲛ̄ⲧⲁⲕ",
+   "analise": "ⲡⲉϫⲁⲩ ⲛⲁϥ⳿ ⲛ̄ϭⲓⲛⲉϥ⳿ⲙⲁⲑⲏⲧⲏⲥ: disseram-lhe, os seus discípulos (Azevedo p. 65 / PDF 111) (Abbott-Smith p. 275 / PDF 289). ϫⲉⲛ̄ⲧⲁⲕ: abre a fala; tu.",
+   "portugues": "(43) Disseram-lhe os seus discípulos: Quem [és]"
+  },
+  {
+   "numero": "21",
+   "original": "ⲛⲓⲙ⳿ ⲉⲕϫⲱ ⲛ̄ⲛⲁⲓ̈ ⲛⲁⲛ⳿ ϩⲛ̄ⲛⲉϯϫⲱ ⲙ̄",
+   "analise": "ⲛⲓⲙ⳿: quem (Azevedo p. 60 / PDF 106), sem verbo ser no copta. ⲉⲕϫⲱ: circunstancial, dizendo tu (Azevedo p. 174 / PDF 220). ⲛ̄ⲛⲁⲓ̈ ⲛⲁⲛ⳿: estas, a nós. ϩⲛ̄ⲛⲉϯϫⲱ: nas [coisas] que eu digo (Azevedo p. 160 / PDF 206).",
+   "portugues": "tu, que nos dizes estas [coisas]? No que"
+  },
+  {
+   "numero": "22",
+   "original": "ⲙⲟⲟⲩ ⲛⲏⲧⲛ̄ ⲛ̄ⲧⲉⲧⲛ̄ⲉⲓⲙⲉ ⲁⲛ ϫⲉⲁⲛⲟⲕ⳿",
+   "analise": "ⲙ̄|ⲙⲟⲟⲩ ⲛⲏⲧⲛ̄: o retomado as, que cai; a vós. ⲛ̄ⲧⲉⲧⲛ̄ⲉⲓⲙⲉ ⲁⲛ: presente negativo, não sabeis, não percebeis (Azevedo p. 26 / PDF 72). ϫⲉⲁⲛⲟⲕ⳿|: que eu.",
+   "portugues": "vos digo não sabeis quem"
+  },
+  {
+   "numero": "23",
+   "original": "ⲛⲓⲙ ⲁⲗⲗⲁ ⲛ̄ⲧⲱⲧⲛ̄ ⲁⲧⲉⲧⲛ̄ϣⲱⲡⲉ ⲛ̄ⲑⲉ ⲛ̄",
+   "analise": "ⲛⲓⲙ: quem. ⲁⲗⲗⲁ: mas (Azevedo p. 3 / PDF 49). ⲛ̄ⲧⲱⲧⲛ̄: vós, realçado. ⲁⲧⲉⲧⲛ̄ϣⲱⲡⲉ: perfeito, vos tornastes (Azevedo p. 140 / PDF 186). ⲛ̄ⲑⲉ ⲛ̄|: como (Azevedo p. 63 / PDF 109).",
+   "portugues": "eu [sou]; mas vós vos tornastes como"
+  },
+  {
+   "numero": "24",
+   "original": "ⲛⲓⲓ̈ⲟⲩⲇⲁⲓⲟⲥ ϫⲉⲥⲉⲙⲉ ⲙ̄ⲡϣⲏⲛ ⲥⲉⲙⲟⲥ",
+   "analise": "ⲛⲓⲓ̈ⲟⲩⲇⲁⲓⲟⲥ: os judeus (Azevedo p. 29 / PDF 75) (Abbott-Smith p. 217 / PDF 231), com o artigo ⲛⲓ-. ϫⲉⲥⲉⲙⲉ: porque amam (Azevedo p. 46 / PDF 92). ⲙ̄ⲡϣⲏⲛ: a árvore (Azevedo p. 132 / PDF 178). ⲥⲉⲙⲟⲥ|ⲧⲉ: odeiam (Azevedo p. 52 / PDF 98), sem e.",
+   "portugues": "os judeus, porque amam a árvore, odeiam"
+  },
+  {
+   "numero": "25",
+   "original": "ⲧⲉ ⲙ̄ⲡⲉϥⲕⲁⲣⲡⲟⲥ ⲁⲩⲱ ⲥⲉⲙⲉ ⲙ̄ⲡⲕⲁⲣⲡⲟⲥ",
+   "analise": "ⲙ̄ⲡⲉϥⲕⲁⲣⲡⲟⲥ: o fruto (Azevedo p. 31 / PDF 77) (Abbott-Smith p. 231 / PDF 245) dela, da árvore. ⲁⲩⲱ: e. ⲥⲉⲙⲉ: amam (Azevedo p. 46 / PDF 92). ⲙ̄ⲡⲕⲁⲣⲡⲟⲥ: o fruto.",
+   "portugues": "o seu fruto, e amam o fruto,"
+  },
+  {
+   "numero": "26",
+   "ditos": [
+    "44"
+   ],
+   "original": "ⲥⲉⲙⲟⲥⲧⲉ ⲙ̄ⲡϣⲏⲛ ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉⲡⲉⲧⲁϫⲉ",
+   "analise": "ⲥⲉⲙⲟⲥⲧⲉ ⲙ̄ⲡϣⲏⲛ: odeiam a árvore, sem e. ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ⲡⲉⲧⲁϫⲉ|ⲟⲩⲁ: aquele que dirá; Layton, em saídico ⲡⲉⲧⲛⲁϫⲉ, futuro.",
+   "portugues": "odeiam a árvore. (44) Disse Iesous: Aquele que"
+  },
+  {
+   "numero": "27",
+   "original": "ⲟⲩⲁ ⲁⲡⲉⲓⲱⲧ⳿ ⲥⲉⲛⲁⲕⲱ ⲉⲃⲟⲗ ⲛⲁϥ⳿ ⲁⲩⲱ",
+   "analise": "ⲟⲩⲁ: blasfêmia (Azevedo p. 113 / PDF 159). ⲁⲡⲉⲓⲱⲧ⳿: contra o pai, com ⲁ por ⲉ (Layton, introdução, item 18, p. 11 / PDF 16); Pai, com maiúscula (F119). ⲥⲉⲛⲁⲕⲱ ⲉⲃⲟⲗ ⲛⲁϥ⳿: futuro, soltarão, perdoarão (Azevedo p. 36 / PDF 82) a ele. ⲁⲩⲱ: e.",
+   "portugues": "blasfemar contra o Pai, perdoarão a ele; e"
+  },
+  {
+   "numero": "28",
+   "original": "ⲡⲉⲧⲁϫⲉⲟⲩⲁ ⲉⲡϣⲏⲣⲉ ⲥⲉⲛⲁⲕⲱ ⲉⲃⲟⲗ",
+   "analise": "ⲡⲉⲧⲁϫⲉⲟⲩⲁ: aquele que disser blasfêmia (Azevedo p. 113 / PDF 159). ⲉⲡϣⲏⲣⲉ: contra o filho (Azevedo p. 132 / PDF 178). ⲥⲉⲛⲁⲕⲱ ⲉⲃⲟⲗ|: perdoarão (Azevedo p. 36 / PDF 82).",
+   "portugues": "aquele que blasfemar contra o filho, perdoarão"
+  },
+  {
+   "numero": "29",
+   "original": "ⲛⲁϥ⳿ ⲡⲉⲧⲁϫⲉⲟⲩⲁ ⲇⲉ ⲁⲡⲡⲛ︤ⲁ︥ ⲉⲧⲟⲩⲁⲁⲃ",
+   "analise": "ⲛⲁϥ⳿: a ele. ⲡⲉⲧⲁϫⲉⲟⲩⲁ ⲇⲉ: aquele que disser blasfêmia, porém. ⲁⲡⲡⲛ︤ⲁ︥: contra o espírito (Abbott-Smith p. 367 / PDF 381). ⲉⲧⲟⲩⲁⲁⲃ|: que é santo, estativo de ⲟⲩⲟⲡ (Azevedo p. 116 / PDF 162).",
+   "portugues": "a ele; aquele, porém, que blasfemar contra o espírito santo,"
+  },
+  {
+   "numero": "30",
+   "original": "ⲥⲉⲛⲁⲕⲱ ⲁⲛ ⲉⲃⲟⲗ ⲛⲁϥ⳿ ⲟⲩⲧⲉ ϩⲙ̄ⲡⲕⲁϩ",
+   "analise": "ⲥⲉⲛⲁⲕⲱ ⲁⲛ ⲉⲃⲟⲗ ⲛⲁϥ⳿: futuro negativo, não perdoarão a ele (Azevedo p. 36 / PDF 82). ⲟⲩⲧⲉ: nem (Azevedo p. 117 / PDF 163). ϩⲙ̄ⲡⲕⲁϩ|: na terra (Azevedo p. 31 / PDF 77).",
+   "portugues": "não perdoarão a ele, nem na terra"
+  },
+  {
+   "numero": "31",
+   "ditos": [
+    "45"
+   ],
+   "original": "ⲟⲩⲧⲉ ϩⲛ̄ⲧⲡⲉ ⲡⲉϫⲉⲓ︤ⲥ︥ ⲙⲁⲩϫⲉⲗⲉ",
+   "analise": "ⲟⲩⲧⲉ ϩⲛ̄ⲧⲡⲉ: nem no céu (Azevedo p. 72 / PDF 118). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous, sem ϫⲉ. ⲙⲁⲩϫⲉⲗⲉ|: habitual negativo, não colhem, de ϫⲱⲱⲗⲉ (Azevedo p. 176 / PDF 222).",
+   "portugues": "nem no céu. (45) Disse Iesous: Não colhem"
+  },
+  {
+   "numero": "32",
+   "original": "ⲉⲗⲟⲟⲗⲉ ⲉⲃⲟⲗ ϩⲛ̄ϣⲟⲛⲧⲉ ⲟⲩⲧⲉ ⲙⲁⲩⲕⲱⲧϥ⳿",
+   "analise": "ⲉⲗⲟⲟⲗⲉ: uvas (Azevedo p. 18 / PDF 64). ⲉⲃⲟⲗ ϩⲛ̄ϣⲟⲛⲧⲉ: de espinhos (Azevedo p. 136 / PDF 182). ⲟⲩⲧⲉ: nem. ⲙⲁⲩⲕⲱⲧϥ⳿|: habitual negativo, não apanham, não juntam (Azevedo p. 38 / PDF 84).",
+   "portugues": "uvas de espinhos, nem apanham"
+  },
+  {
+   "numero": "33",
+   "original": "ⲕⲛ̄ⲧⲉ ⲉⲃⲟⲗ ϩⲛ̄ⲥⲣ̄ϭⲁⲙⲟⲩⲗ⳿ ⲙⲁⲩϯⲕⲁⲣⲡⲟⲥ",
+   "analise": "ⲕⲛ̄ⲧⲉ: figos (Azevedo p. 34 / PDF 80). ⲉⲃⲟⲗ ϩⲛ̄ⲥⲣ̄ϭⲁⲙⲟⲩⲗ⳿: de espinhos (Azevedo p. 93 / PDF 139) de camelo (Azevedo p. 177 / PDF 223), nome de planta. ⲙⲁⲩϯⲕⲁⲣⲡⲟⲥ|: habitual negativo, não dão (Azevedo p. 102 / PDF 148) fruto.",
+   "portugues": "figos de espinhos de camelo, pois não dão"
+  },
+  {
+   "numero": "34",
+   "original": "ⲅⲁⲣ [ⲟⲩⲁ]ⲅⲁⲑⲟⲥ ⲣ̄ⲣⲱⲙⲉ ϣⲁϥⲉⲓⲛⲉ ⲛ̄",
+   "analise": "ⲅⲁⲣ: pois, que se liga à frase de 40,33. [ⲟⲩⲁ]ⲅⲁⲑⲟⲥ ⲣ̄ⲣⲱⲙⲉ: um bom (Abbott-Smith p. 2 / PDF 16) homem (Azevedo p. 81 / PDF 127), com as primeiras letras restauradas. ϣⲁϥⲉⲓⲛⲉ ⲛ̄|: habitual, ele traz (Azevedo p. 26 / PDF 72).",
+   "portugues": "fruto. [Um b]om homem traz"
+  }
+ ],
+ "diferencas_layton": [
+  "40,21: Layton acrescenta ⟨ⲡⲉϫⲉ ⲓ̅ⲥ̅ ⲛⲁⲩ ϫⲉ⟩, disse-lhes Iesous, antes de ϩⲛ̄ⲛⲉϯϫⲱ; Dilley não.",
+  "40,34: Dilley ⲅⲁⲣ [ⲟⲩⲁ]ⲅⲁⲑⲟⲥ; Layton ⲅⲁⲣ ⲟⲩⲁⲅⲁⲑⲟⲥ, com pontos sob as letras.",
+  "40,8, 40,16, 40,18 e 40,19: Layton tem traço sobre ⲛ em ⲛ̄ⲅⲣⲁⲙⲙⲁⲧⲉⲩⲥ, ⲡⲉⲧⲉⲩⲛ̄ⲧⲁϥ e ⲉⲧⲉⲧⲛ̄ⲣ̄ⲡⲁⲣⲁⲅⲉ, que falta em Dilley; em 40,18, ⲛ̄ⲧⲟⲟⲧϥ com apóstrofo.",
+  "Em várias linhas, Layton tem apóstrofo onde Dilley põe o ponto ·."
+ ],
+ "fecho_diferencas": "Nenhuma muda o sentido, fora o acréscimo de 40,21, que está em nota. Fica o texto de Dilley.",
+ "notas": [
+  {
+   "id": "T40-N01",
+   "linhas": "40,1-2",
+   "texto": "O filho do vivente. A frase começa em 39,34, vereis. Vivente é o mesmo termo de 32,10 e 33,2. Filho está com minúscula, como em 40,28; a escolha da maiúscula é de Walber."
+  },
+  {
+   "id": "T40-N02",
+   "linhas": "40,2-7",
+   "texto": "Grego do dito 38. P. Oxy. 655, coluna ii, linhas 2 a 10, conserva só a primeira ou as primeiras letras de cada linha, λέ[, ο[, τ[, γ[, κα[, ν[, κα[, ημ[ e σε[ (Attridge p. 122-123 / PDF 127-128). Nada se pode tirar delas para o sentido."
+  },
+  {
+   "id": "T40-N03",
+   "linhas": "40,3-4",
+   "texto": "Estas palavras, estas que vos digo. O copta repete o demonstrativo, e o português também."
+  },
+  {
+   "id": "T40-N04",
+   "linhas": "40,5-7",
+   "texto": "E me buscareis; não me achareis. O verbo buscar está ligado por conjuntivo, que dá e em português; entre buscareis e achareis o copta não tem ligação. Para Haverá dias, o copta diz há dias que virão a ser."
+  },
+  {
+   "id": "T40-N05",
+   "linhas": "40,7-11",
+   "texto": "As chaves do conhecimento. ϣⲟϣⲧ é chave (Azevedo p. 137 / PDF 183), aqui no plural pelo artigo. Tomaram traduz ϫⲓ, que é tomar e também receber (p. 169 / PDF 215). Os que queriam é, à letra, os que querem: o presente relativo do copta vale pelo tempo do verbo principal, que é passado. Do grego restam só começos e pedaços de linha (P. Oxy. 655, coluna ii, linhas 11 a 23; Attridge p. 123-124 / PDF 128-129). Onde o copta diz os que queriam entrar, o grego conserva εἰσερ[, restaurado εἰσερ[χομένους], os que entram (linha 18)."
+  },
+  {
+   "id": "T40-N06",
+   "linhas": "40,11-13",
+   "texto": "Prudentes e simples. φρόνιμος é prudente, sensato (Abbott-Smith p. 474 / PDF 488); para o copta ⲣⲙⲛ̄ϩⲏⲧ a tradução usa sensato, em 35,2. ἀκέραιος é sem mistura, puro, sem malícia (p. 17 / PDF 31)."
+  },
+  {
+   "id": "T40-N07",
+   "linhas": "40,13-16",
+   "texto": "Plantaram-na. O sujeito é eles, indefinido, e equivale a foi plantada; o mesmo vale para a arrancarão. Fora do Pai é, à letra, do lado de fora do Pai. Firmada é a mesma palavra de 39,9."
+  },
+  {
+   "id": "T40-N08",
+   "linhas": "40,16-18",
+   "texto": "Até o pouco que tem. ⲡⲕⲉϣⲏⲙ é também o pouco, até o pouco. O sujeito de darão e de tirarão é indefinido."
+  },
+  {
+   "id": "T40-N09",
+   "linhas": "40,19",
+   "texto": "Tornai-vos passantes. O dito tem só um verbo, tornar-se, e o circunstancial de παράγω, passar, passar adiante (Azevedo p. 70 / PDF 116; Abbott-Smith p. 338 / PDF 352). O mesmo verbo grego está em 34,16-17, onde o céu passará. O texto não diz por onde se passa nem o que se deixa. Outra leitura possível junta os dois verbos: vinde a ser enquanto passais."
+  },
+  {
+   "id": "T40-N10",
+   "linhas": "40,20-23",
+   "texto": "No que vos digo. O códice passa da pergunta dos discípulos à resposta sem dizer quem fala. Layton acrescenta entre ⟨ ⟩ disse-lhes Iesous (Guillaumont, e de modo parecido Leipoldt); Dilley não o põe, e a tradução também não. A resposta pode ser também uma pergunta: no que vos digo não sabeis quem eu [sou]? O copta não marca a diferença, e fica a afirmação. ϩⲛ̄, em, admite também por: pelo que vos digo."
+  },
+  {
+   "id": "T40-N11",
+   "linhas": "40,24-26",
+   "texto": "Amam a árvore, odeiam o seu fruto. O copta não põe e entre os dois membros de cada par; a tradução também não."
+  },
+  {
+   "id": "T40-N12",
+   "linhas": "40,26-31",
+   "texto": "Blasfemar contra o Pai, o filho, o espírito santo. ϫⲉ ⲟⲩⲁ é dizer blasfêmia (Azevedo p. 113 / PDF 159), e perdoar é ⲕⲱ ⲉⲃⲟⲗ, soltar, deixar ir (p. 36 / PDF 82), com sujeito indefinido. Pai segue a F119. Filho e espírito santo ficam por ora com minúscula, porque nenhuma decisão os cobre; a escolha é de Walber."
+  },
+  {
+   "id": "T40-N13",
+   "linhas": "40,31-34",
+   "texto": "Espinhos de camelo. ⲥⲣ̄ϭⲁⲙⲟⲩⲗ junta espinho (ⲥⲟⲩⲣⲉ, Azevedo p. 93 / PDF 139) e camelo (p. 177 / PDF 223): é nome de uma planta espinhosa. Espinhos, sozinho, em 40,32, é outra palavra, ϣⲟⲛⲧⲉ, a mesma de 34,9-10. Não dão fruto tem por sujeito as duas plantas. O pois, em copta, está no começo de 40,34."
+  },
+  {
+   "id": "T40-N14",
+   "linhas": "40,34",
+   "texto": "Um bom homem. O começo da linha está danificado: Dilley restaura [ⲟⲩⲁ]ⲅⲁⲑⲟⲥ, e Layton lê as mesmas letras com pontos de dúvida. ⲉⲓⲛⲉ é trazer, também produzir (Azevedo p. 26 / PDF 72); traz volta em 41,2 e 41,5."
+  }
+ ],
+ "termos_novos": [
+  "ⲉⲡⲓⲑⲩⲙⲉⲓ, desejar",
+  "ⲫⲁⲣⲓⲥⲁⲓⲟⲥ, fariseu",
+  "ⲅⲣⲁⲙⲙⲁⲧⲉⲩⲥ, escriba",
+  "ϣⲟϣⲧ, chave",
+  "ⲅⲛⲱⲥⲓⲥ, conhecimento",
+  "ⲫⲣⲟⲛⲓⲙⲟⲥ; ⲁⲕⲉⲣⲁⲓⲟⲥ, prudente; simples",
+  "ϩⲟϥ; ϭⲣⲟⲟⲙⲡⲉ, serpente; pomba",
+  "ⲃⲱ ⲛ̄ⲉⲗⲟⲟⲗⲉ; ⲉⲗⲟⲟⲗⲉ; ⲕⲛ̄ⲧⲉ, videira; uva; figo",
+  "ⲧⲁⲕⲟ, perecer; destruir",
+  "ⲡⲁⲣⲁⲅⲉ, passar",
+  "ⲓⲟⲩⲇⲁⲓⲟⲥ, judeu",
+  "ϫⲉ ⲟⲩⲁ, blasfemar",
+  "ⲕⲱ ⲉⲃⲟⲗ, perdoar",
+  "ⲡⲛⲉⲩⲙⲁ ⲉⲧⲟⲩⲁⲁⲃ, espírito santo",
+  "ⲥⲣ̄ϭⲁⲙⲟⲩⲗ, espinhos de camelo"
+ ]
+}

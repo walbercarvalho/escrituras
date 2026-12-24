@@ -2290,3 +2290,84 @@ Copta do Coptic Scriptorium (corpus pistis.sophia, sobre Petermann 1851), confer
 | ⲡⲗⲏⲣⲱⲙⲁ | plērōma | plenitude | πλήρωμα: o que enche, o que está cheio, plenitude | 1:48 | Strong 4138 / PDF 384 | Passou ao português como pleroma; aqui traduzida. |
 
 Convenções fixadas no capítulo 1 (PS1-N11, PS1-N16): ϫⲱ ⲙ̅ⲙⲟⲥ ... ϫⲉ não traduz o anúncio da fala; ⲙⲛ̅ entre nomes é e; ⲁⲩⲱ ⲙⲛ̅ é e mais (Azevedo p. 50 / PDF 96). Marca [?] nas palavras gregas sem verbete: critério na PS1-N09.
+
+## Evangelho de Tomé (NHC II,2), páginas 38 a 42: propostas, 24/12/2026
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ⲁⲇⲁⲙ | Adam | Adam (Adão) | nome pessoal; em hebraico, também homem | 41,6 | Abbott-Smith p. 8 / PDF 22 (Ἀδάμ) | Mesma forma dos outros livros. |
+| ⲓ̈ⲱϩⲁⲛⲛⲏⲥ (ⲡⲃⲁⲡⲧⲓⲥⲧⲏⲥ) | Iōhannēs | Iohannes (João), o Batista | nome pessoal; o que batiza | 41,6-7 | Abbott-Smith p. 221 / PDF 235 (Ἰωάννης); Abbott-Smith p. 75 / PDF 89 (βαπτιστής) | O copta escreve ϩ dentro do nome, e o estudo o guarda (T41-N03). |
+| ⲓⲥⲣⲁⲏⲗ | Israēl | Israel | nome de povo | 42,14 | Azevedo p. 29 / PDF 75; Abbott-Smith p. 219 / PDF 233 (Ἰσραήλ) | Igual no estudo e no leitor; por isso não entra na tabela de nomes do leitor. |
+| ⲓ̈ⲟⲩⲇⲁⲓⲟⲥ | Ioudaios | judeu | nome de povo, traduzido | 40,24 | Azevedo p. 29 / PDF 75; Abbott-Smith p. 217 / PDF 231 (Ἰουδαῖος) | Plural, os judeus. |
+| ⲫⲁⲣⲓⲥⲁⲓⲟⲥ | Pharisaios | fariseu | nome de grupo, traduzido | 40,7-8 | Abbott-Smith p. 466 / PDF 480 (Φαρισαῖος) | Plural, os fariseus. |
+
+### Escolhas lexicais das páginas 38 a 42
+
+| Original | Forma no texto | Sentido | Primeira ocorrência | Consulta | Observação |
+|---|---|---|---|---|---|
+| ⲧⲥⲁⲃⲟ | mostrar | ensinar, mostrar | 38,4 | Azevedo p. 106 / PDF 152 |  |
+| ⲁⲛⲁⲅⲕⲏ | necessário | necessidade, coação | 38,5 | Abbott-Smith p. 28 / PDF 42 | É necessário; necessidade fica para ⲭⲣⲉⲓⲁ (T38-N03). |
+| ⲣⲙ̄ⲟⲩⲟⲉⲓⲛ | homem de luz | homem de luz | 38,8 | Azevedo p. 81 / PDF 127; Azevedo p. 116 / PDF 162 |  |
+| ⲕⲁⲕⲉ | escuridão | escuridão | 38,10 | Azevedo p. 30 / PDF 76 |  |
+| ⲥⲟⲛ; ⲥⲱⲛⲉ | irmão; irmã | irmão; irmã | 38,11; 42,28 | Azevedo p. 90 / PDF 136; Azevedo p. 94 / PDF 140 |  |
+| ⲯⲩⲭⲏ | alma | alma, vida | 38,11 | Azevedo p. 124 / PDF 170; Abbott-Smith p. 488 / PDF 502 | Também 38,24 (T38-N06). |
+| ⲧⲏⲣⲉⲓ | guardar | vigiar, guardar | 38,11 | Abbott-Smith p. 445 / PDF 459 (τηρέω) | Mesmo português de ϩⲁⲣⲉϩ, 34,15; registrado. |
+| ϫⲏ; ⲥⲟⲓ | cisco; trave | lasca, partícula; viga | 38,12; 38,13 | Azevedo p. 169 / PDF 215; Azevedo p. 90 / PDF 136 |  |
+| ⲛⲁⲩ ⲉⲃⲟⲗ | poder ver | ser capaz de ver | 38,16 | Azevedo p. 58 / PDF 104 | Também 38,26 (T38-N07). |
+| ⲥⲁⲃⲃⲁⲧⲟⲛ | sábado | sábado | 38,19 | Azevedo p. 82 / PDF 128; Abbott-Smith p. 399 / PDF 413 | O códice escreve também ⲥⲁⲙⲃⲁⲧⲟⲛ (T38-N09). |
+| ⲥⲁⲣⲝ; ⲥⲱⲙⲁ | carne; corpo | carne; corpo | 38,22; 38,33 | Azevedo p. 84 / PDF 130; Azevedo p. 94 / PDF 140; Abbott-Smith p. 402 / PDF 416; Abbott-Smith p. 437 / PDF 451 |  |
+| ϯϩⲉ | embriagar-se | embriagar-se | 38,23 | Azevedo p. 103 / PDF 149 | Também 35,5 e 38,29. |
+| ϣⲟⲩⲉⲓⲧ | vazio | estar vazio | 38,27 | Azevedo p. 138 / PDF 184 | Também 38,29. |
+| ⲙⲉⲧⲁⲛⲟⲉⲓ | arrepender-se | mudar de pensamento, arrepender-se | 38,31 | Abbott-Smith p. 287 / PDF 301 | T38-N13. |
+| ϣⲡⲏⲣⲉ | maravilha | maravilha, espanto | 38,32 | Azevedo p. 137 / PDF 183 | O verbo é maravilhar-se (38,34), como em 32,18. |
+| ⲙⲛ̄ⲧⲣⲙ̄ⲙⲁⲟ | riqueza | riqueza | 39,1 | Azevedo p. 79 / PDF 125 |  |
+| ⲛⲟⲩⲧⲉ | deus | deus | 39,3 | Azevedo p. 63 / PDF 109 | Plural e comum (T39-N02). O nome de Deus ainda não apareceu no texto do Tomé traduzido. |
+| ⲡⲣⲟⲫⲏⲧⲏⲥ | profeta | profeta | 39,5 | Azevedo p. 74 / PDF 120; Abbott-Smith p. 390 / PDF 404 | Também 42,14. |
+| ϯⲙⲉ; ⲡⲟⲗⲓⲥ | aldeia; cidade | aldeia; cidade | 39,6; 39,8 | Azevedo p. 103 / PDF 149; Azevedo p. 74 / PDF 120; Abbott-Smith p. 370 / PDF 384 | T39-N04. |
+| ⲥⲁⲉⲓⲛ | médico | médico | 39,6 | Azevedo p. 83 / PDF 129 |  |
+| ⲧⲁϫⲣⲏⲩ (de ⲧⲁϫⲣⲟ) | firmado | firmar, tornar forte | 39,9 | Azevedo p. 100 / PDF 146 | Também 40,14-15. |
+| ⲙⲛ̄ϭⲟⲙ | não é possível | não há poder | 39,9 | Azevedo p. 181 / PDF 227 | Também 39,20, 41,13 e 41,14 (T39-N06). |
+| ⲧⲁϣⲉⲟⲉⲓϣ | proclamar | anunciar, proclamar | 39,12 | Azevedo p. 68 / PDF 114 |  |
+| ⲙⲁⲁϫⲉ (m.); ⲙⲁⲁϫⲉ (f.) | ouvido; alqueire | ouvido; medida de secos | 34,2; 39,14 | Azevedo p. 44 / PDF 90 | Duas palavras (T39-N09). |
+| ϩⲏⲃⲥ; ⲗⲩⲭⲛⲓⲁ | lâmpada; candelabro | lâmpada; suporte de lâmpada | 39,13; 39,15 | Azevedo p. 151 / PDF 197; Abbott-Smith p. 273 / PDF 287 |  |
+| ⲥⲱⲕ ϩⲏⲧ= | conduzir | puxar à frente de | 32,20 | Azevedo p. 94 / PDF 140 | Também 39,18-19. |
+| ϫⲱⲱⲣⲉ | forte | forte | 39,21-22 | Azevedo p. 173 / PDF 219 |  |
+| ⲡⲱⲱⲛⲉ ⲉⲃⲟⲗ | remover; mudar-se | mudar, transferir, remover | 39,23; 41,26 | Azevedo p. 75 / PDF 121 | Remover com objeto; mudar-se sem objeto. |
+| ϥⲓ-ⲣⲟⲟⲩϣ | preocupar-se | ter cuidado, inquietação | 39,24 | Azevedo p. 80 / PDF 126 |  |
+| ϣⲓⲡⲉ | envergonhar-se | ter vergonha; vergonha | 39,31 | Azevedo p. 133 / PDF 179 | T39-N15. |
+| ϣⲧⲏⲛ | veste | veste, túnica | 39,31 | Azevedo p. 138 / PDF 184 | Também 41,22. |
+| ϫⲟⲡϫⲡ | pisar [?] | sentir, apalpar | 39,34 | Azevedo p. 166 / PDF 212; Azevedo p. 172 / PDF 218 (remissão) | Sentido só do contexto (T39-N16). |
+| ⲉⲡⲓⲑⲩⲙⲉⲓ | desejar | desejar | 40,3 | Azevedo p. 19 / PDF 65; Abbott-Smith p. 170 / PDF 184 | Também 41,18. |
+| ⲅⲣⲁⲙⲙⲁⲧⲉⲩⲥ | escriba | escriba | 40,8 | Azevedo p. 15 / PDF 61; Abbott-Smith p. 95 / PDF 109 |  |
+| ϣⲟϣⲧ | chave | chave | 40,8 | Azevedo p. 137 / PDF 183 |  |
+| ⲅⲛⲱⲥⲓⲥ | conhecimento | conhecimento | 40,9 | Abbott-Smith p. 94 / PDF 108 |  |
+| ⲫⲣⲟⲛⲓⲙⲟⲥ; ⲁⲕⲉⲣⲁⲓⲟⲥ | prudente; simples | prudente, sensato; sem mistura, sem malícia | 40,11; 40,12 | Abbott-Smith p. 474 / PDF 488; Abbott-Smith p. 17 / PDF 31 | T40-N06. |
+| ϩⲟϥ; ϭⲣⲟⲟⲙⲡⲉ | serpente; pomba | serpente; pomba | 40,12; 40,13 | Azevedo p. 160 / PDF 206; Azevedo p. 183 / PDF 229 |  |
+| ⲃⲱ ⲛ̄ⲉⲗⲟⲟⲗⲉ; ⲉⲗⲟⲟⲗⲉ; ⲕⲛ̄ⲧⲉ | videira; uva; figo | videira; uva; figo | 40,13; 40,32; 40,33 | Azevedo p. 18 / PDF 64; Azevedo p. 34 / PDF 80 |  |
+| ⲧⲁⲕⲟ | perecer; destruir | destruir; perecer | 40,16; 41,22 | Azevedo p. 98 / PDF 144 | Perecer sem objeto; destruir com objeto. |
+| ϫⲉ ⲟⲩⲁ | blasfemar | dizer blasfêmia | 40,26-27 | Azevedo p. 113 / PDF 159 |  |
+| ⲕⲱ ⲉⲃⲟⲗ | perdoar | soltar, perdoar | 40,27 | Azevedo p. 36 / PDF 82 | T40-N12. |
+| ⲡⲛ︤ⲁ︥ ⲉⲧⲟⲩⲁⲁⲃ | espírito santo | espírito que é santo | 40,29 | Abbott-Smith p. 367 / PDF 381; Azevedo p. 116 / PDF 162 | Minúscula provisória; escolha de Walber (T40-N12). |
+| ϣⲟⲛⲧⲉ; ⲥⲣ̄ϭⲁⲙⲟⲩⲗ | espinho; espinhos de camelo | espinho; planta espinhosa | 34,9-10; 40,33 | Azevedo p. 136 / PDF 182; Azevedo p. 93 / PDF 139; Azevedo p. 177 / PDF 223 | T40-N13. |
+| ⲉⲓⲛⲉ | trazer | trazer, produzir | 40,34 | Azevedo p. 26 / PDF 72 |  |
+| ⲁϩⲟ | tesouro | tesouro, depósito | 41,1 | Azevedo p. 9 / PDF 55 |  |
+| ⲁⲅⲁⲑⲟⲥ; ⲕⲁⲕⲟⲥ; ⲡⲟⲛⲏⲣⲟⲥ; ϩⲟⲟⲩ | bom, bem; mau; perverso; ruim | bom; mau; perverso; ruim | 40,34; 41,1; 41,2; 41,3 | Abbott-Smith p. 2 / PDF 16; Abbott-Smith p. 227 / PDF 241; Abbott-Smith p. 372 / PDF 386; Azevedo p. 159 / PDF 205 | Quatro palavras (T41-N01). |
+| ϫⲓⲥⲉ | alto; ser alto | erguer; ser exaltado | 39,9 | Azevedo p. 170 / PDF 216 | Também 41,8 e 41,12. |
+| ⲟⲩⲱϭⲡ | quebrar [?] | quebrar, partir | 41,9 | Azevedo p. 120 / PDF 166 | Com os olhos por sujeito (T41-N05). |
+| ϩⲙϩⲁⲗ | servo | servo, escravo | 41,15 | Azevedo p. 146 / PDF 192 |  |
+| ϫⲟⲉⲓⲥ | senhor | senhor, dono | 41,15 | Azevedo p. 172 / PDF 218 | Dono em 37,2; aqui, senhor de um servo. |
+| ⲏⲣⲡ; ⲁⲥⲕⲟⲥ | vinho; odre | vinho; odre | 38,30; 41,19-20 | Azevedo p. 24 / PDF 70; Azevedo p. 7 / PDF 53; Abbott-Smith p. 64 / PDF 78 |  |
+| ⲃⲣⲣⲉ; ϣⲁⲉⲓ | novo | novo, jovem; novo | 41,19; 41,23 | Azevedo p. 13 / PDF 59; Azevedo p. 129 / PDF 175 | Duas palavras com a mesma tradução, registrado (T41-N12). |
+| ⲧⲟⲉⲓⲥ | remendo | pedaço de pano, remendo | 41,22 | Azevedo p. 104 / PDF 150 |  |
+| ⲉⲓⲣⲏⲛⲏ | paz | paz | 35,33 | Abbott-Smith p. 132 / PDF 146 | Também 41,24. |
+| ⲙⲁⲉⲓⲛ | sinal | sinal, marca | 42,5 | Azevedo p. 44 / PDF 90 |  |
+| ⲕⲓⲙ; ⲁⲛⲁⲡⲁⲩⲥⲓⲥ | movimento; repouso | mover; cessação, descanso | 42,6; 42,7 | Azevedo p. 33 / PDF 79; Abbott-Smith p. 32 / PDF 46 |  |
+| ⲥⲃ̄ⲃⲉ | circuncisão; circuncidar | circuncidar; circuncisão | 42,19 | Azevedo p. 84 / PDF 130 |  |
+| ⲱⲫⲉⲗⲉⲓ; ϭⲛ̄ϩⲏⲩ | ser útil; achar proveito | ajudar, aproveitar; achar proveito | 42,19; 42,22 | Abbott-Smith p. 491 / PDF 505; Azevedo p. 152 / PDF 198 |  |
+| ⲙⲟⲥⲧⲉ | odiar | odiar | 40,24-25 | Azevedo p. 52 / PDF 98 | Também 42,25 e 42,27. |
+| ⲥⲧⲁⲩⲣⲟⲥ | cruz | estaca; cruz | 42,28 | Azevedo p. 92 / PDF 138; Abbott-Smith p. 415 / PDF 429 | Escrita com o sinal ⳁ (T42-N12). |
+| ⲁⲝⲓⲟⲥ; ⲙ̄ⲡϣⲁ | digno | digno | 42,29; 42,32 | Abbott-Smith p. 43 / PDF 57; Azevedo p. 53 / PDF 99 | Duas palavras com a mesma tradução, registrado. |
+| ⲡⲧⲱⲙⲁ | cadáver | corpo caído, cadáver | 42,31 | Abbott-Smith p. 393 / PDF 407 | T42-N13. |
+| ϫⲁϫⲉ | inimigo | inimigo | 42,35 | Azevedo p. 168 / PDF 214 |  |
+| ⲛⲟⲩϫⲉ | lançar | lançar | 33,30 | Azevedo p. 65 / PDF 111 | Também 35,32, 38,15-16, 41,19 e 41,21 (T41-N10). |
+| ϥⲓ | levar; tomar; tirar | levantar, carregar, levar, tirar | 37,10 | Azevedo p. 144 / PDF 190 | Tomar com vestes e cruz (39,31; 42,28); tirar em 40,18; levar em 37,10. ϫⲓ também é tomar (39,22; 40,8), registrado. |

@@ -1,0 +1,343 @@
+{
+ "material": "Evangelho de Tomé",
+ "testemunho": "Nag Hammadi, Códice II, tratado 2 (NHC II,2)",
+ "coluna": "42",
+ "pagina": "42",
+ "linhas_codice": "42,1-35",
+ "ditos": "fim do 50 e 51 a 56, e começo do 57 (o dito 57 começa em 42,32 e termina em 43,7)",
+ "fonte": "01-fontes/copta-nag-hammadi/coptic-scriptorium-tome/thomas_gospel.xml (Paul Dilley, Coptic Scriptorium 6.2.0, CC-BY 4.0; F112).",
+ "conferencia": "Layton, em Nag Hammadi Codex II,2-7, vol. I (Brill), p. 72 e 74 / PDF 77 e 79 (copta de 42,1-35 e aparato); introdução, p. 10-13 / PDF 15-18. Os ditos desta página não têm fragmento grego em Oxirrinco.",
+ "data": "24/12/2026",
+ "estado": "rascunho conferido, com as propostas do leitor independente já conferidas na fonte",
+ "linhas": [
+  {
+   "numero": "1",
+   "original": "ⲁⲩⲱ ⲁϥⲟⲩⲱⲛϩ ⲉ[ⲃ]ⲟⲗ ϩⲛ̄ⲧⲟⲩϩⲓⲕⲱⲛ ⲉⲩ",
+   "analise": "ⲁⲩⲱ: e. ⲁϥⲟⲩⲱⲛϩ ⲉ[ⲃ]ⲟⲗ: perfeito, manifestou-se (Azevedo p. 118 / PDF 164). ϩⲛ̄ⲧⲟⲩϩⲓⲕⲱⲛ: na imagem deles, grego εἰκών (Abbott-Smith p. 131 / PDF 145). ⲉⲩ|ϣⲁ-: condicional, se eles.",
+   "portugues": "e se manifestou na imagem deles. Se"
+  },
+  {
+   "numero": "2",
+   "original": "ϣⲁϫⲟⲟⲥ ⲛⲏⲧⲛ̄ ϫⲉⲛ̄ⲧⲱⲧⲛ̄ ⲡⲉ ϫⲟⲟⲥ",
+   "analise": "ϣⲁϫⲟⲟⲥ ⲛⲏⲧⲛ̄: disserem (Azevedo p. 174 / PDF 220) a vós. ϫⲉⲛ̄ⲧⲱⲧⲛ̄ ⲡⲉ: abre a fala; vós é, sois vós (nota T42-N02). ϫⲟⲟⲥ|: imperativo, dizei (Azevedo p. 174 / PDF 220).",
+   "portugues": "vos disserem: Sois vós?, dizei:"
+  },
+  {
+   "numero": "3",
+   "original": "ϫⲉⲁⲛⲟⲛ ⲛⲉϥϣⲏⲣⲉ ⲁⲩⲱ ⲁⲛⲟⲛ ⲛ̄ⲥⲱⲧⲡ⳿",
+   "analise": "ϫⲉⲁⲛⲟⲛ ⲛⲉϥϣⲏⲣⲉ: abre a fala; nós, os seus filhos (Azevedo p. 132 / PDF 178), sem verbo ser. ⲁⲩⲱ: e. ⲁⲛⲟⲛ ⲛ̄ⲥⲱⲧⲡ⳿|: nós, os escolhidos (Azevedo p. 95 / PDF 141).",
+   "portugues": "Nós [somos] os seus filhos, e nós [somos] os escolhidos"
+  },
+  {
+   "numero": "4",
+   "original": "ⲙ̄ⲡⲉⲓⲱⲧ ⲉⲧⲟⲛϩ ⲉⲩϣⲁⲛϫⲛⲉⲧⲏⲩⲧⲛ̄",
+   "analise": "ⲙ̄ⲡⲉⲓⲱⲧ ⲉⲧⲟⲛϩ: do pai (Azevedo p. 28 / PDF 74) que vive (Azevedo p. 126 / PDF 172); Pai, com maiúscula (F119). ⲉⲩϣⲁⲛϫⲛⲉⲧⲏⲩⲧⲛ̄|: condicional, se perguntarem (Azevedo p. 171 / PDF 217) a vós (Azevedo p. 102 / PDF 148).",
+   "portugues": "do Pai vivente. Se vos perguntarem:"
+  },
+  {
+   "numero": "5",
+   "original": "ϫⲉⲟⲩ ⲡⲉ ⲡⲙⲁⲉⲓⲛ ⲙ̄ⲡⲉⲧⲛ̄ⲉⲓⲱⲧ ⲉⲧϩⲛ̄",
+   "analise": "ϫⲉⲟⲩ ⲡⲉ: abre a fala; o quê (Azevedo p. 113 / PDF 159) é. ⲡⲙⲁⲉⲓⲛ: o sinal (Azevedo p. 44 / PDF 90). ⲙ̄ⲡⲉⲧⲛ̄ⲉⲓⲱⲧ: do vosso pai (Azevedo p. 28 / PDF 74); Pai, com maiúscula (F119). ⲉⲧϩⲛ̄|: que está em.",
+   "portugues": "Qual é o sinal do vosso Pai que está em"
+  },
+  {
+   "numero": "6",
+   "original": "ⲧⲏⲩⲧⲛ̄ ϫⲟⲟⲥ ⲉⲣⲟⲟⲩ ϫⲉⲟⲩⲕⲓⲙ ⲡⲉ ⲙⲛ̄",
+   "analise": "ⲧⲏⲩⲧⲛ̄: vós (Azevedo p. 102 / PDF 148). ϫⲟⲟⲥ ⲉⲣⲟⲟⲩ: imperativo, dizei (Azevedo p. 174 / PDF 220) a eles, com ⲉ- no lugar de ⲛⲁ-. ϫⲉⲟⲩⲕⲓⲙ ⲡⲉ: abre a fala; um movimento (Azevedo p. 33 / PDF 79) é. ⲙⲛ̄|: com, e (Azevedo p. 50 / PDF 96).",
+   "portugues": "vós?, dizei-lhes: É um movimento e"
+  },
+  {
+   "numero": "7",
+   "ditos": [
+    "51"
+   ],
+   "original": "ⲟⲩⲁⲛⲁⲡⲁⲩⲥⲓⲥ ⲡⲉϫⲁⲩ ⲛⲁ·ϥ ⲛ̄ϭⲓⲛⲉϥⲙⲁ",
+   "analise": "ⲟⲩⲁⲛⲁⲡⲁⲩⲥⲓⲥ: um repouso, grego ἀνάπαυσις (Abbott-Smith p. 32 / PDF 46). ⲡⲉϫⲁⲩ ⲛⲁ·ϥ: disseram-lhe. ⲛ̄ϭⲓⲛⲉϥⲙⲁ|ⲑⲏⲧⲏⲥ: sujeito (Azevedo p. 65 / PDF 111), os seus.",
+   "portugues": "um repouso. (51) Disseram-lhe os seus"
+  },
+  {
+   "numero": "8",
+   "original": "ⲑⲏⲧⲏⲥ ϫⲉⲁϣ ⲛ̄ϩⲟⲟⲩ ⲉⲧⲁⲛⲁⲡⲁⲩⲥⲓⲥ ⲛ̄",
+   "analise": "ⲙⲁ|ⲑⲏⲧⲏⲥ: discípulos (Abbott-Smith p. 275 / PDF 289). ϫⲉⲁϣ ⲛ̄ϩⲟⲟⲩ: abre a fala; em que dia (Azevedo p. 159 / PDF 205). ⲉⲧⲁⲛⲁⲡⲁⲩⲥⲓⲥ: segundo futuro com o repouso (Abbott-Smith p. 32 / PDF 46). ⲛ̄|: de.",
+   "portugues": "discípulos: Em que dia o repouso"
+  },
+  {
+   "numero": "9",
+   "original": "ⲛⲉⲧⲙⲟⲟⲩⲧ⳿ ⲛⲁϣⲱⲡⲉ ⲁⲩⲱ ⲁϣ ⲛ̄ϩⲟⲟⲩ",
+   "analise": "ⲛⲉⲧⲙⲟⲟⲩⲧ⳿: os que estão mortos, estativo de ⲙⲟⲩ (Azevedo p. 54 / PDF 100). ⲛⲁϣⲱⲡⲉ: futuro, virá a ser (Azevedo p. 140 / PDF 186). ⲁⲩⲱ: e. ⲁϣ ⲛ̄ϩⲟⲟⲩ: em que dia (Azevedo p. 159 / PDF 205).",
+   "portugues": "dos que estão mortos virá a ser, e em que dia"
+  },
+  {
+   "numero": "10",
+   "original": "ⲉⲡⲕⲟⲥⲙⲟⲥ ⲃ︦ⲃⲣ̄ⲣⲉ ⲛⲏⲩ ⲡⲉϫⲁϥ ⲛⲁⲩ ϫⲉ",
+   "analise": "ⲉⲡⲕⲟⲥⲙⲟⲥ ⲃ︦ⲃⲣ̄ⲣⲉ: o mundo (Abbott-Smith p. 255 / PDF 269) novo (Azevedo p. 13 / PDF 59). ⲛⲏⲩ: vem, estativo de ⲉⲓ (Azevedo p. 60 / PDF 106), que pode ser vem ou está para vir. ⲡⲉϫⲁϥ ⲛⲁⲩ: disse-lhes; ele, sem nome. ϫⲉ|: abre a fala.",
+   "portugues": "vem o mundo novo? Disse-lhes:"
+  },
+  {
+   "numero": "11",
+   "original": "ⲧⲏ ⲉⲧⲉⲧⲛ̄ϭⲱϣⲧ⳿ ⲉⲃⲟⲗ ϩⲏⲧⲥ︦ ⲁⲥⲉⲓ ⲁⲗⲗⲁ",
+   "analise": "ⲧⲏ: aquela, demonstrativo feminino (Azevedo p. 72 / PDF 118) (nota T42-N06). ⲉⲧⲉⲧⲛ̄ϭⲱϣⲧ⳿ ⲉⲃⲟⲗ ϩⲏⲧⲥ︦: que vós esperais, olhais (Azevedo p. 185 / PDF 231) para a frente dela (Azevedo p. 150 / PDF 196). ⲁⲥⲉⲓ: perfeito, veio (Azevedo p. 25 / PDF 71). ⲁⲗⲗⲁ: mas.",
+   "portugues": "Aquilo que esperais veio, mas"
+  },
+  {
+   "numero": "12",
+   "ditos": [
+    "52"
+   ],
+   "original": "ⲛ̄ⲧⲱⲧⲛ̄ ⲧⲉⲧⲛ̄ⲥⲟⲟⲩⲛ ⲁⲛ ⲙ̄ⲙⲟⲥ ⲡⲉϫⲁⲩ",
+   "analise": "ⲛ̄ⲧⲱⲧⲛ̄: vós, realçado. ⲧⲉⲧⲛ̄ⲥⲟⲟⲩⲛ ⲁⲛ ⲙ̄ⲙⲟⲥ: presente negativo, não a conheceis (Azevedo p. 91 / PDF 137). ⲡⲉϫⲁⲩ|: disseram.",
+   "portugues": "vós não o conheceis. (52) Disseram-lhe"
+  },
+  {
+   "numero": "13",
+   "original": "ⲛⲁϥ ⲛ̄ϭⲓⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ ϫⲉϫⲟⲩⲧⲁϥⲧⲉ",
+   "analise": "ⲛⲁϥ: a ele. ⲛ̄ϭⲓⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ: os seus discípulos (Abbott-Smith p. 275 / PDF 289). ϫⲉϫⲟⲩⲧⲁϥⲧⲉ: abre a fala; vinte (Azevedo p. 174 / PDF 220) e quatro (Azevedo p. 144 / PDF 190).",
+   "portugues": "os seus discípulos: Vinte e quatro"
+  },
+  {
+   "numero": "14",
+   "original": "ⲙ̄ⲡⲣⲟⲫⲏⲧⲏⲥ ⲁⲩϣⲁϫⲉ ϩⲙ̄ⲡⲓⲥⲣⲁⲏⲗ⳿",
+   "analise": "ⲙ̄ⲡⲣⲟⲫⲏⲧⲏⲥ: profetas (Azevedo p. 74 / PDF 120) (Abbott-Smith p. 390 / PDF 404). ⲁⲩϣⲁϫⲉ: perfeito, falaram (Azevedo p. 130 / PDF 176). ϩⲙ̄ⲡⲓⲥⲣⲁⲏⲗ⳿: em Israel (Azevedo p. 29 / PDF 75) (Abbott-Smith p. 219 / PDF 233), com artigo em copta.",
+   "portugues": "profetas falaram em Israel,"
+  },
+  {
+   "numero": "15",
+   "original": "ⲁⲩⲱ ⲁⲩϣⲁϫⲉ ⲧⲏⲣⲟⲩ ϩⲣⲁⲓ̈ ⲛ̄ϩⲏⲧⲕ⳿ ⲡⲉ",
+   "analise": "ⲁⲩⲱ: e. ⲁⲩϣⲁϫⲉ ⲧⲏⲣⲟⲩ: perfeito, falaram todos (Azevedo p. 102 / PDF 148). ϩⲣⲁⲓ̈ ⲛ̄ϩⲏⲧⲕ⳿: dentro de ti, em ti (Azevedo p. 160 / PDF 206) (nota T42-N07). ⲡⲉ|ϫⲁϥ: disse.",
+   "portugues": "e todos falaram em ti."
+  },
+  {
+   "numero": "16",
+   "original": "ϫⲁϥ ⲛⲁⲩ ϫⲉⲁⲧⲉⲧⲛ̄ⲕⲱ ⲙ̄ⲡⲉⲧⲟⲛϩ ⲙ̄ⲡⲉ",
+   "analise": "ϫⲁϥ ⲛⲁⲩ: ele a eles. ϫⲉⲁⲧⲉⲧⲛ̄ⲕⲱ: abre a fala; perfeito, deixastes, pusestes de lado (Azevedo p. 36 / PDF 82). ⲙ̄ⲡⲉⲧⲟⲛϩ: o vivente (Azevedo p. 126 / PDF 172). ⲙ̄ⲡⲉ|ⲧⲛ̄-: na vossa.",
+   "portugues": "Disse-lhes: Deixastes o vivente diante"
+  },
+  {
+   "numero": "17",
+   "original": "ⲧⲛ̄ⲙ̄ⲧⲟ ⲉⲃⲟⲗ ⲁⲩⲱ ⲁⲧⲉⲧⲛ̄ϣⲁϫⲉ ϩⲁⲛⲉⲧ",
+   "analise": "ⲧⲛ̄ⲙ̄ⲧⲟ ⲉⲃⲟⲗ: na vossa presença, diante de vós (Azevedo p. 54 / PDF 100). ⲁⲩⲱ: e. ⲁⲧⲉⲧⲛ̄ϣⲁϫⲉ: perfeito, falastes (Azevedo p. 130 / PDF 176). ϩⲁⲛⲉⲧ|: a respeito dos que.",
+   "portugues": "de vós, e falastes a respeito dos que"
+  },
+  {
+   "numero": "18",
+   "ditos": [
+    "53"
+   ],
+   "original": "ⲙⲟⲟⲩⲧ⳿ ⲡⲉϫⲁⲩ ⲛⲁϥ ⲛ̄ϭⲓⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ",
+   "analise": "ⲙⲟⲟⲩⲧ⳿: estão mortos (Azevedo p. 54 / PDF 100), como em 42,9. ⲡⲉϫⲁⲩ ⲛⲁϥ: disseram-lhe. ⲛ̄ϭⲓⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ: os seus discípulos (Abbott-Smith p. 275 / PDF 289).",
+   "portugues": "estão mortos. (53) Disseram-lhe os seus discípulos:"
+  },
+  {
+   "numero": "19",
+   "original": "ϫⲉⲡⲥⲃ︦ⲃⲉ ⲣ̄ⲱⲫⲉⲗⲉⲓ ⲏ ⟨ⲙ̄⟩ⲙⲟⲛ ⲡⲉϫⲁϥ⳿",
+   "analise": "ϫⲉⲡⲥⲃ︦ⲃⲉ: abre a fala; a circuncisão (Azevedo p. 84 / PDF 130). ⲣ̄ⲱⲫⲉⲗⲉⲓ: ser útil, dar proveito, grego ὠφελέω (Abbott-Smith p. 491 / PDF 505), com ⲣ̄ auxiliar (Layton, introdução, item 7, p. 10 / PDF 15). ⲏ: grego ἤ, ou. ⟨ⲙ̄⟩ⲙⲟⲛ: não (Azevedo p. 50 / PDF 96). ⲡⲉϫⲁϥ⳿|: disse ele.",
+   "portugues": "A circuncisão é útil ou não? Disse-lhes:"
+  },
+  {
+   "numero": "20",
+   "original": "ⲛⲁⲩ ϫⲉⲛⲉϥⲣ̄ⲱⲫⲉⲗⲉⲓ ⲛⲉⲡⲟⲩⲉⲓⲱⲧ⳿ ⲛⲁ",
+   "analise": "ⲛⲁⲩ: a eles. ϫⲉⲛⲉϥⲣ̄ⲱⲫⲉⲗⲉⲓ ⲛⲉ-: abre a fala; condição irreal, se fosse útil (Abbott-Smith p. 491 / PDF 505). ⲡⲟⲩⲉⲓⲱⲧ⳿: o pai deles (Azevedo p. 28 / PDF 74); aqui pai de família, com minúscula (F119). ⲛⲁ|-: futuro.",
+   "portugues": "Se fosse útil, o pai deles os"
+  },
+  {
+   "numero": "21",
+   "original": "ϫⲡⲟⲟⲩ ⲉⲃⲟⲗ ϩⲛ̄ⲧⲟⲩⲙⲁⲁⲩ ⲉⲩⲥⲃ︦ⲃⲏⲩ",
+   "analise": "ϫⲡⲟⲟⲩ: gerar (Azevedo p. 173 / PDF 219), a eles. ⲉⲃⲟⲗ ϩⲛ̄ⲧⲟⲩⲙⲁⲁⲩ: de dentro da mãe deles (Azevedo p. 44 / PDF 90). ⲉⲩⲥⲃ︦ⲃⲏⲩ: circunstancial do estativo de ⲥⲃ̄ⲃⲉ, estando circuncidados (Azevedo p. 84 / PDF 130).",
+   "portugues": "geraria da mãe deles circuncidados."
+  },
+  {
+   "numero": "22",
+   "original": "ⲁⲗⲗⲁ ⲡⲥⲃ︦ⲃⲉ ⲙ̄ⲙⲉ ϩⲙ̄ⲡⲛ︤ⲁ︥ ⲁϥϭⲛ̄ϩⲏⲩ",
+   "analise": "ⲁⲗⲗⲁ: mas (Azevedo p. 3 / PDF 49). ⲡⲥⲃ︦ⲃⲉ ⲙ̄ⲙⲉ: a circuncisão (Azevedo p. 84 / PDF 130) de verdade (Azevedo p. 46 / PDF 92). ϩⲙ̄ⲡⲛ︤ⲁ︥: no espírito (Abbott-Smith p. 367 / PDF 381); Layton, i.e. ⲡⲡⲛ︤ⲁ︥. ⲁϥϭⲛ̄ϩⲏⲩ: perfeito, achou (Azevedo p. 180 / PDF 226) proveito (Azevedo p. 152 / PDF 198).",
+   "portugues": "Mas a circuncisão verdadeira, no espírito, achou proveito"
+  },
+  {
+   "numero": "23",
+   "ditos": [
+    "54"
+   ],
+   "original": "ⲧⲏⲣϥ ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉϩⲛ̄ⲙⲁⲕⲁⲣⲓⲟⲥ ⲛⲉ ⲛϩⲏ",
+   "analise": "ⲧⲏⲣϥ: todo, inteiro (Azevedo p. 102 / PDF 148) (nota T42-N10). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ϩⲛ̄ⲙⲁⲕⲁⲣⲓⲟⲥ ⲛⲉ: bem-aventurados são (Abbott-Smith p. 275 / PDF 289). ⲛϩⲏ|ⲕⲉ: os pobres.",
+   "portugues": "por inteiro. (54) Disse Iesous: Bem-aventurados são os"
+  },
+  {
+   "numero": "24",
+   "original": "ⲕⲉ ϫⲉⲧⲱⲧⲛ̄ ⲧⲉ ⲧⲙⲛ̄ⲧⲉⲣⲟ ⲛⲙ̄ⲡⲏⲩⲉ",
+   "analise": "ϩⲏ|ⲕⲉ: pobres (Azevedo p. 155 / PDF 201). ϫⲉⲧⲱⲧⲛ̄ ⲧⲉ: porque vosso, o que é vosso (Azevedo p. 74 / PDF 120), é. ⲧⲙⲛ̄ⲧⲉⲣⲟ: o reino (Azevedo p. 80 / PDF 126). ⲛⲙ̄ⲡⲏⲩⲉ: dos céus (Azevedo p. 72 / PDF 118).",
+   "portugues": "pobres, porque vosso é o reino dos céus."
+  },
+  {
+   "numero": "25",
+   "ditos": [
+    "55"
+   ],
+   "original": "ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉⲡⲉⲧⲁⲙⲉⲥⲧⲉⲡⲉϥ⳿ⲉⲓⲱⲧ⳿",
+   "analise": "ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ⲡⲉⲧⲁⲙⲉⲥⲧⲉ-: aquele que odiar (Azevedo p. 52 / PDF 98); Layton, em saídico ⲡⲉⲧⲛⲁⲙⲉⲥⲧⲉ, futuro. ⲡⲉϥ⳿ⲉⲓⲱⲧ⳿|: o seu pai (Azevedo p. 28 / PDF 74), pai de família, com minúscula (F119).",
+   "portugues": "(55) Disse Iesous: Aquele que não odiar o seu pai"
+  },
+  {
+   "numero": "26",
+   "original": "ⲁⲛ⳿ ⲙⲛ̄ⲧⲉϥⲙⲁⲁⲩ ϥⲛⲁϣⲣ̄ⲙⲁⲑⲏⲧⲏⲥ ⲁⲛ ⲛⲁ",
+   "analise": "ⲁⲛ⳿: não, que nega odiar. ⲙⲛ̄ⲧⲉϥⲙⲁⲁⲩ: com, e a sua mãe (Azevedo p. 44 / PDF 90). ϥⲛⲁϣⲣ̄ⲙⲁⲑⲏⲧⲏⲥ ⲁⲛ: futuro com ϣ, não poderá ser, fazer-se discípulo (Abbott-Smith p. 275 / PDF 289). ⲛⲁ|ⲉⲓ: para mim.",
+   "portugues": "e a sua mãe não poderá ser discípulo para"
+  },
+  {
+   "numero": "27",
+   "original": "ⲉⲓ ⲁⲩⲱ ⲛ̄ϥⲙⲉⲥⲧⲉⲛⲉϥ̂ⲥⲛⲏⲩ · ⲙⲛ̄",
+   "analise": "ⲛⲁ|ⲉⲓ: para mim. ⲁⲩⲱ: e. ⲛ̄ϥⲙⲉⲥⲧⲉ-: conjuntivo, odiar (Azevedo p. 52 / PDF 98), sem negação escrita. ⲛⲉϥ̂ⲥⲛⲏⲩ: os seus irmãos, plural de ⲥⲟⲛ (Azevedo p. 90 / PDF 136). ⲙⲛ̄|: com, e.",
+   "portugues": "mim; e [aquele que não] odiar os seus irmãos e"
+  },
+  {
+   "numero": "28",
+   "original": "ⲛⲉϥⲥⲱⲛⲉ ⲛ̄ϥϥⲉⲓ ⲙⲡⲉϥⲥⳁⲟⲥ ⲛ̄ⲧⲁϩⲉ",
+   "analise": "ⲛⲉϥⲥⲱⲛⲉ: as suas irmãs (Azevedo p. 94 / PDF 140). ⲛ̄ϥϥⲉⲓ: conjuntivo, e levantar, carregar, tomar (Azevedo p. 144 / PDF 190). ⲙⲡⲉϥⲥⳁⲟⲥ: a sua cruz (Azevedo p. 92 / PDF 138) (Abbott-Smith p. 415 / PDF 429). ⲛ̄ⲧⲁϩⲉ: do meu modo, como eu (Azevedo p. 149 / PDF 195).",
+   "portugues": "as suas irmãs, e [não] tomar a sua cruz como eu,"
+  },
+  {
+   "numero": "29",
+   "ditos": [
+    "56"
+   ],
+   "original": "ϥⲛⲁϣⲱⲡⲉ ⲁⲛ ⲉϥⲟ ⲛ̄ⲁⲝⲓⲟⲥ ⲛⲁⲉⲓ ⲡⲉ",
+   "analise": "ϥⲛⲁϣⲱⲡⲉ ⲁⲛ: futuro negativo, não virá a ser (Azevedo p. 140 / PDF 186). ⲉϥⲟ ⲛ̄ⲁⲝⲓⲟⲥ: sendo digno (Abbott-Smith p. 43 / PDF 57); com ϣⲱⲡⲉ, tornar-se digno, como em 41,10-11. ⲛⲁⲉⲓ: a mim, de mim. ⲡⲉ|ϫⲉ-: disse.",
+   "portugues": "não se tornará digno de mim. (56) Disse"
+  },
+  {
+   "numero": "30",
+   "original": "ϫⲉⲓ︤ⲥ︥ ϫⲉⲡⲉⲧⲁϩⲥⲟⲩⲱⲛⲡⲕⲟⲥⲙⲟⲥ ⲁϥ⳿",
+   "analise": "ⲓ︤ⲥ︥: Iesous (Abbott-Smith p. 215 / PDF 229). ⲡⲉⲧⲁϩⲥⲟⲩⲱⲛ-: perfeito relativo, aquele que conheceu (Azevedo p. 91 / PDF 137), com ⲛⲧⲁϩ (Layton, introdução, item 12, p. 10 / PDF 15). ⲡⲕⲟⲥⲙⲟⲥ: o mundo (Abbott-Smith p. 255 / PDF 269). ⲁϥ⳿|: perfeito, ele.",
+   "portugues": "Iesous: Aquele que conheceu o mundo"
+  },
+  {
+   "numero": "31",
+   "original": "ϩⲉ ⲉⲩⲡⲧⲱⲙⲁ ⲁⲩⲱ ⲡⲉⲛⲧⲁϩϩⲉⲉ ⲁⲡⲧⲱ",
+   "analise": "ϩⲉ ⲉⲩⲡⲧⲱⲙⲁ: achou, deu com (Azevedo p. 149 / PDF 195) um cadáver, grego πτῶμα (nota T42-N13). ⲁⲩⲱ: e. ⲡⲉⲛⲧⲁϩϩⲉⲉ: aquele que achou, perfeito relativo (Layton, introdução, item 12, p. 10 / PDF 15). ⲁⲡⲧⲱ|ⲙⲁ: um cadáver.",
+   "portugues": "achou um cadáver, e aquele que achou um"
+  },
+  {
+   "numero": "32",
+   "ditos": [
+    "57"
+   ],
+   "original": "ⲙⲁ ⲡⲕⲟⲥⲙⲟⲥ ⲙ̄ⲡϣⲁ ⲙ̄ⲙⲟϥ ⲁⲛ ⲡⲉ",
+   "analise": "ⲡⲧⲱ|ⲙⲁ: cadáver. ⲡⲕⲟⲥⲙⲟⲥ: o mundo (Abbott-Smith p. 255 / PDF 269). ⲙ̄ⲡϣⲁ ⲙ̄ⲙⲟϥ ⲁⲛ: presente negativo, não é digno (Azevedo p. 53 / PDF 99) dele. ⲡⲉ|ϫⲉ-: disse.",
+   "portugues": "cadáver, o mundo não é digno dele. (57) Disse"
+  },
+  {
+   "numero": "33",
+   "original": "ϫⲉⲓ︤ⲥ︥ ϫⲉⲧⲙⲛ̄ⲧⲉⲣⲟ ⲙ̄ⲡⲉⲓⲱⲧ ⲉⲥⲧ⟨ⲛ̄⟩ⲧⲱ(ⲛ)",
+   "analise": "ⲓ︤ⲥ︥: Iesous (Abbott-Smith p. 215 / PDF 229). ϫⲉⲧⲙⲛ̄ⲧⲉⲣⲟ ⲙ̄ⲡⲉⲓⲱⲧ: abre a fala; o reino (Azevedo p. 80 / PDF 126) do pai (Azevedo p. 28 / PDF 74); Pai, com maiúscula (F119). ⲉⲥⲧ⟨ⲛ̄⟩ⲧⲱ(ⲛ)|: estativo de ⲧⲟⲛⲧⲛ̄, é semelhante (Azevedo p. 104 / PDF 150).",
+   "portugues": "Iesous: O reino do Pai é semelhante"
+  },
+  {
+   "numero": "34",
+   "original": "ⲁⲩⲣⲱⲙⲉ ⲉⲩⲛ̄ⲧⲁϥ ⲙ̄ⲙⲁⲩ ⲛ̄ⲛⲟⲩϭⲣⲟϭ",
+   "analise": "ⲁⲩⲣⲱⲙⲉ: a um homem (Azevedo p. 81 / PDF 127), com ⲁ por ⲉ (Layton, introdução, item 18, p. 11 / PDF 16). ⲉⲩⲛ̄ⲧⲁϥ ⲙ̄ⲙⲁⲩ: circunstancial, tendo ele (Azevedo p. 115 / PDF 161) ali; tinha, pelo verbo passado que segue em 42,35. ⲛ̄ⲛⲟⲩϭⲣⲟϭ: uma semente (Azevedo p. 183 / PDF 229); ⲛ dobrado (Layton, introdução, item 22.1, p. 12 / PDF 17).",
+   "portugues": "a um homem que tinha uma semente"
+  },
+  {
+   "numero": "35",
+   "original": "ⲉ̣ⲛ̣[ⲁⲛⲟ]ⲩϥ⳿ ⲁⲡⲉϥϫⲁϫⲉ ⲉⲓ ⲛ̄ⲧⲟⲩϣⲏ⳿",
+   "analise": "ⲉⲛ[ⲁⲛⲟ]ⲩϥ⳿: que é boa (Azevedo p. 58 / PDF 104), com letras restauradas por editor. ⲁⲡⲉϥϫⲁϫⲉ ⲉⲓ: perfeito, o seu inimigo (Azevedo p. 168 / PDF 214) veio (Azevedo p. 25 / PDF 71). ⲛ̄ⲧⲟⲩϣⲏ⳿: de noite (Azevedo p. 121 / PDF 167).",
+   "portugues": "[bo]a. O seu inimigo veio de noite"
+  }
+ ],
+ "diferencas_layton": [
+  "42,1: Dilley ⲁⲩⲱ e ⲉ[ⲃ]ⲟⲗ sem pontos; Layton com pontos sob letras de ⲁⲩⲱ, ⲉ[ⲃ]ⲟⲗ e ϩⲛ̄.",
+  "42,19: Dilley ⟨ⲙ̄⟩ⲙⲟⲛ, com ⲙ̄ de editor; Layton lê ⲙ̄ⲙⲟⲛ.",
+  "42,33: Dilley ⲉⲥⲧ⟨ⲛ̄⟩ⲧⲱ(ⲛ), com ⲛ̄ de editor; Layton lê ⲉⲥⲧⲛ̄ⲧⲱ(ⲛ).",
+  "42,35: Layton põe ponto também sob ⲩ de ⲉⲛ[ⲁⲛⲟ]ⲩϥ.",
+  "42,28: Layton ⲙ̄ⲡⲉϥⲥⳁⲟⲥ, com traço sobre ⲙ, que falta em Dilley.",
+  "Quebra de linha, só de lugar: Layton ⲁⲛ|ⲛⲁⲉⲓ (26/27).",
+  "Em várias linhas, Layton tem apóstrofo onde Dilley põe o ponto ·."
+ ],
+ "fecho_diferencas": "Nenhuma muda o sentido. Fica o texto de Dilley.",
+ "notas": [
+  {
+   "id": "T42-N01",
+   "linhas": "42,1",
+   "texto": "Na imagem deles. ϩⲓⲕⲱⲛ é o grego εἰκών, imagem, a mesma palavra de 37,34. O texto não diz quem são eles: podem ser os filhos da luz ou as imagens em que a luz aparece."
+  },
+  {
+   "id": "T42-N02",
+   "linhas": "42,1-3",
+   "texto": "Sois vós? O códice tem ⲛ̄ⲧⲱⲧⲛ̄ ⲡⲉ, vós é, que se entende como pergunta, sois vós?, ou como afirmação, sois vós. Layton registra a emenda ⲛⲓⲙ no lugar de ⲡⲉ (Guillaumont, Doresse), que daria quem sois vós?, pergunta que combina melhor com a resposta. A tradução segue o códice."
+  },
+  {
+   "id": "T42-N03",
+   "linhas": "42,3-4",
+   "texto": "Os seus filhos. O pronome seus é singular, ele: a luz de 41,33-35, masculina em copta, ou o Pai vivente, que vem logo depois."
+  },
+  {
+   "id": "T42-N04",
+   "linhas": "42,5-6",
+   "texto": "O sinal do vosso Pai que está em vós. Que está em vós pode ligar-se a sinal ou a Pai, em copta e em português. Dizei-lhes: O copta tem ⲉⲣⲟⲟⲩ, e não ⲛⲁⲩ como em 41,32; o sentido é o mesmo."
+  },
+  {
+   "id": "T42-N05",
+   "linhas": "42,7-9",
+   "texto": "O repouso dos mortos. Os que estão mortos é a forma de 34,18. ἀνάπαυσις é cessação, descanso (Abbott-Smith p. 32 / PDF 46), a mesma palavra de 42,7. O códice tem repouso, e não ressurreição."
+  },
+  {
+   "id": "T42-N06",
+   "linhas": "42,10-12",
+   "texto": "Aquilo que esperais. O demonstrativo copta ⲧⲏ é feminino, aquela, e se liga a ⲁⲛⲁⲡⲁⲩⲥⲓⲥ, repouso, feminino, e não a mundo, masculino. Em português repouso é masculino, e aquilo deixa o sentido inteiro: o que esperais, o repouso, veio. ϭⲱϣⲧ ⲉⲃⲟⲗ ϩⲏⲧ⸗ é, à letra, olhar para diante de, aguardar (Azevedo p. 185 / PDF 231)."
+  },
+  {
+   "id": "T42-N07",
+   "linhas": "42,13-15",
+   "texto": "Falaram em ti. ϩⲣⲁⲓ ⲛ̄ϩⲏⲧ⸗ é dentro de (Azevedo p. 160 / PDF 206). Pode ser falaram por meio de ti, ou falaram de ti, a teu respeito; em português falar em alguém guarda as duas ideias. Para a respeito dos mortos, em 42,17, o copta usa outra preposição, ϩⲁ. Israel tem a mesma forma no copta e em português."
+  },
+  {
+   "id": "T42-N08",
+   "linhas": "42,16-18",
+   "texto": "Deixastes o vivente diante de vós. Diante de vós se liga a vivente, que está diante deles, ou a deixastes. ⲕⲱ é pôr, deixar (Azevedo p. 36 / PDF 82)."
+  },
+  {
+   "id": "T42-N09",
+   "linhas": "42,19-21",
+   "texto": "Se fosse útil. O copta tem o pretérito com o futuro, que faz condição irreal. ὠφελέω é ajudar, dar proveito (Abbott-Smith p. 491 / PDF 505). O pai deles não diz quem são eles: os homens em geral, ou os judeus."
+  },
+  {
+   "id": "T42-N10",
+   "linhas": "42,22-23",
+   "texto": "Proveito por inteiro. ⲧⲏⲣϥ pode ligar-se a proveito, todo o proveito, ou à circuncisão, que foi toda ela de proveito. Verdadeira é ⲙ̄ⲙⲉ, de verdade (Azevedo p. 46 / PDF 92). Espírito fica com minúscula, como em 38,32: o contraste é com o corpo."
+  },
+  {
+   "id": "T42-N11",
+   "linhas": "42,23-24",
+   "texto": "O reino dos céus. A mesma forma está em 36,27, no dito 20; em outros lugares o tratado diz só o reino, e em 42,33 diz o reino do Pai. O pronome muda de os pobres, eles, para vosso, vós; a tradução guarda a mudança."
+  },
+  {
+   "id": "T42-N12",
+   "linhas": "42,25-29",
+   "texto": "Odiar e tomar a cruz. A negação está escrita só na primeira frase, e vale também para os dois conjuntivos que seguem; por isso [aquele que não] e [não] entram entre colchetes. ⲙⲟⲥⲧⲉ é odiar (Azevedo p. 52 / PDF 98), sem atenuação. Discípulo para mim guarda o dativo do copta; o sentido é meu discípulo. A palavra cruz está escrita em abreviatura com o sinal ⳁ, um τ e um ρ juntos. Como eu é, à letra, do meu modo. Não se tornará digno guarda o verbo ϣⲱⲡⲉ, como em 41,10-11."
+  },
+  {
+   "id": "T42-N13",
+   "linhas": "42,30-32",
+   "texto": "Achou um cadáver. πτῶμα é o que caiu, corpo caído, cadáver (Abbott-Smith p. 393 / PDF 407; o léxico Liddell-Scott-Jones diz o mesmo). Na segunda vez o códice escreve ⲁⲡⲧⲱⲙⲁ, que tem um ⲡ só: pode ser a um cadáver, sem artigo escrito, ou ao cadáver, com o artigo ⲡ unido à palavra. O códice traz ϩⲉⲉ, com um ϩ acrescentado acima da linha, no lugar de ϩⲉ."
+  },
+  {
+   "id": "T42-N14",
+   "linhas": "42,32-35",
+   "texto": "A semente boa. A parábola segue em 43,1-7. As primeiras letras de 42,35 estão danificadas; a restauração ⲉⲛ[ⲁⲛⲟ]ⲩϥ, que é boa, é igual em Dilley e em Layton, que se apoia em 43,1-2. Semente é ϭⲣⲟϭ, a mesma de 34,10 e 36,30. Tinha é, à letra, tendo, forma sem tempo próprio; o passado vem do verbo seguinte, veio."
+  }
+ ],
+ "termos_novos": [
+  "ⲙⲁⲉⲓⲛ, sinal",
+  "ⲕⲓⲙ, movimento",
+  "ⲁⲛⲁⲡⲁⲩⲥⲓⲥ, repouso",
+  "ⲓⲥⲣⲁⲏⲗ, Israel",
+  "ⲥⲃ̄ⲃⲉ, circuncisão; circuncidar",
+  "ⲱⲫⲉⲗⲉⲓ, ser útil",
+  "ϭⲛ̄ϩⲏⲩ, achar proveito",
+  "ϩⲏⲕⲉ, pobre",
+  "ⲧⲙⲛ̄ⲧⲉⲣⲟ ⲛ̄ⲙ̄ⲡⲏⲩⲉ, reino dos céus",
+  "ⲙⲟⲥⲧⲉ, odiar",
+  "ⲥⲧⲁⲩⲣⲟⲥ, cruz",
+  "ⲁⲝⲓⲟⲥ; ⲙ̄ⲡϣⲁ, digno",
+  "ⲡⲧⲱⲙⲁ, cadáver",
+  "ϫⲁϫⲉ, inimigo"
+ ]
+}

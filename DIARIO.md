@@ -1527,3 +1527,16 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Walber leu o relato da consulta a Steindorff e respondeu: "mantenha \"foi ... que\" no livro inteiro". Registrado como F124 em DECISOES.md.
 - Atualizados: nota PS1-N12, seção 7 da conferência do capítulo 1, pendência ps-1-10 do REVISAO-PENDENTE.md (decidida), linha de convenções do capítulo no GLOSSARIO.md, FONTE.md da gramática, PROGRESSO.md, plano e nota de passagem. A sessão do lote 2 a 6 foi avisada.
 - Capítulo 1 remontado (51 frases, 10 trocas, 39 notas, 0 avisos). Nenhuma palavra da tradução mudou.
+
+## 24/12/2026: Evangelho de Tomé, lote 2, páginas 38 a 42
+
+- Unidades: 38,1 a 42,35, do dito 23 ao começo do 57; 172 linhas, 76 notas. Arquivos: tome-38.md a tome-42.md e, em _trabalho, dados, análise e ficha de conferência de cada página.
+- Fonte: texto digital de Dilley, conferido em imagem com Layton, p. 64 a 74 / PDF 69 a 79. Cinco diferenças de letra (38,13, 41,13, 41,19, 41,21 e 41,23): o copta mostrado é o de Layton (F121), a forma recebida fica em original_recebido, e o português não muda. Em 41,13 o arquivo recebido tem um o latino no lugar do copta; há outra letra latina em 46,20, para o lote 3.
+- Grego: P. Oxy. 1 e 655, só as letras conservadas (Attridge, p. 117-124 / PDF 122-129), em nota: ditos 24 e 26 a 39. Diferenças de sentido anotadas: jejuar ao mundo, sem Deus no dito 30, pátria no 31, um ouvido só no 33 e o dito 36 mais longo.
+- Consultas em imagem: Azevedo, Abbott-Smith e Steindorff, com página nas notas e na análise; LSJ para πτῶμα e πάλιν; Takla só como apoio, para ϫⲟⲡϫⲡ.
+- Conferência palavra por palavra: 6, 4, 8, 9 e 7 ⲁⲩⲱ, cada um com o seu "e"; os outros "e" estão explicados nas fichas. Apoio inglês lido sem achar omissão.
+- Leitor independente (Fable 5.2): 21 propostas em tome-38-42-leitor-independente.md, conferidas uma a uma na fonte. No texto entraram: que está em vós (42,5-6), não se tornará digno (42,29), traz para fora (41,5) e lançam vinho (41,19 e 41,21). Não entraram: elevar-se em 41,12 e o peso no complemento em 39,15; o motivo está nas fichas das páginas 41 e 39. O § 328 do Steindorff (p. 154 / PDF 180) traz quase a mesma frase de 39,15 e a lê como habitual simples.
+- Tempo segundo: no Tomé fica traduzido como passado, presente ou futuro simples, com nota (T38-N12); a F124 vale só para a Pistis Sophia.
+- Nomes novos: Iohannes, o Batista, Adam e Israel; no leitor, João, Adão e Israel. Nos dois lugares em que aparece, o nome Iohannes o Batista é cortado pelo fim da linha do códice, e por isso a tabela do leitor tem só Iohannes. Termos novos no GLOSSARIO.md.
+- Leitores: tome-leitura.html e tome-leitura-fluida.html gerados; os dos outros seis livros saíram idênticos (L104). A estante passou de 6 para 11 páginas.
+- Pendências para Walber: maiúscula em filho (40,1 e 40,28) e em espírito santo (40,29), que a F119 não cobre. Em REVISAO-PENDENTE: 39,34 e 41,9.

@@ -1,0 +1,349 @@
+{
+ "material": "Evangelho de Tomé",
+ "testemunho": "Nag Hammadi, Códice II, tratado 2 (NHC II,2)",
+ "coluna": "41",
+ "pagina": "41",
+ "linhas_codice": "41,1-35",
+ "ditos": "fim do 45 e 46 a 49, e começo do 50 (o dito 50 começa em 41,30 e termina em 42,7)",
+ "fonte": "01-fontes/copta-nag-hammadi/coptic-scriptorium-tome/thomas_gospel.xml (Paul Dilley, Coptic Scriptorium 6.2.0, CC-BY 4.0; F112).",
+ "conferencia": "Layton, em Nag Hammadi Codex II,2-7, vol. I (Brill), p. 70 e 72 / PDF 75 e 77 (copta de 41,1-35 e aparato); introdução, p. 10-13 / PDF 15-18. Os ditos desta página não têm fragmento grego em Oxirrinco.",
+ "data": "24/12/2026",
+ "estado": "rascunho conferido, com as propostas do leitor independente já conferidas na fonte",
+ "linhas": [
+  {
+   "numero": "1",
+   "original": "ⲟⲩⲁⲅⲁⲑⲟⲛ ⲉⲃⲟⲗ ϩⲙⲡⲉϥⲉϩⲟ ⲟⲩⲕⲁ[ⲕⲟ]ⲥ",
+   "analise": "ⲟⲩⲁⲅⲁⲑⲟⲛ: um bem, coisa boa (Abbott-Smith p. 2 / PDF 16). ⲉⲃⲟⲗ ϩⲙⲡⲉϥⲉϩⲟ: de dentro do seu tesouro (Azevedo p. 9 / PDF 55). ⲟⲩⲕⲁ[ⲕⲟ]ⲥ|: um mau (Abbott-Smith p. 227 / PDF 241).",
+   "portugues": "um bem do seu tesouro; um m[a]u"
+  },
+  {
+   "numero": "2",
+   "original": "ⲣ̄ⲣⲱⲙⲉ ϣⲁϥⲉⲓⲛⲉ ⲛ̄ϩⲛ̄ⲡⲟⲛⲏⲣⲟⲛ ⲉⲃⲟⲗ",
+   "analise": "ⲣ̄ⲣⲱⲙⲉ: homem (Azevedo p. 81 / PDF 127). ϣⲁϥⲉⲓⲛⲉ: habitual, ele traz (Azevedo p. 26 / PDF 72). ⲛ̄ϩⲛ̄ⲡⲟⲛⲏⲣⲟⲛ: [coisas] perversas, plural indefinido (Azevedo p. 74 / PDF 120) (Abbott-Smith p. 372 / PDF 386). ⲉⲃⲟⲗ|: de.",
+   "portugues": "homem traz [coisas] perversas"
+  },
+  {
+   "numero": "3",
+   "original": "ϩⲙ̄ⲡⲉϥⲉϩⲟ ⲉⲑⲟⲟⲩ ⲉⲧϩⲛ̄ⲡⲉϥϩⲏⲧ⳿ ⲁⲩ",
+   "analise": "ϩⲙ̄ⲡⲉϥⲉϩⲟ: do seu tesouro (Azevedo p. 9 / PDF 55). ⲉⲑⲟⲟⲩ: que é ruim, ϩⲟⲟⲩ (Azevedo p. 159 / PDF 205). ⲉⲧϩⲛ̄ⲡⲉϥϩⲏⲧ⳿: que está no seu coração (Azevedo p. 151 / PDF 197). ⲁⲩ|ⲱ: e.",
+   "portugues": "do seu tesouro ruim, que está no seu coração, e"
+  },
+  {
+   "numero": "4",
+   "original": "ⲱ ⲛ̄ϥϫⲱ ⲛ̄ϩⲛ̄ⲡⲟⲛⲏⲣⲟⲛ ⲉⲃⲟⲗ ⲅⲁⲣ ϩⲙ̄",
+   "analise": "ⲛ̄ϥϫⲱ: conjuntivo, e diz (Azevedo p. 174 / PDF 220). ⲛ̄ϩⲛ̄ⲡⲟⲛⲏⲣⲟⲛ: [coisas] perversas (Abbott-Smith p. 372 / PDF 386). ⲉⲃⲟⲗ ⲅⲁⲣ ϩⲙ̄|: pois de dentro de.",
+   "portugues": "diz [coisas] perversas; pois da"
+  },
+  {
+   "numero": "5",
+   "original": "ⲫⲟⲩⲟ ⲙⲫⲏⲧ⳿ ϣⲁϥ·ⲉⲓⲛⲉ ⲉⲃⲟⲗ ⲛ̄ϩⲛ̄ⲡⲟ",
+   "analise": "ⲫⲟⲩⲟ: o excesso, a abundância, ϩⲟⲩⲟ (Azevedo p. 163 / PDF 209). ⲙⲫⲏⲧ⳿: do coração (Azevedo p. 151 / PDF 197). ϣⲁϥ·ⲉⲓⲛⲉ ⲉⲃⲟⲗ: habitual, ele traz para fora (Azevedo p. 26 / PDF 72). ⲛ̄ϩⲛ̄ⲡⲟ|-: coisas.",
+   "portugues": "abundância do coração traz para fora [coisas]"
+  },
+  {
+   "numero": "6",
+   "ditos": [
+    "46"
+   ],
+   "original": "ⲛⲏⲣⲟⲛ ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉϫⲓⲛⲁⲇⲁⲙ ϣⲁⲓ̈ⲱϩⲁⲛ",
+   "analise": "ⲡⲟ|ⲛⲏⲣⲟⲛ: perversas (Azevedo p. 74 / PDF 120). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ϫⲓⲛⲁⲇⲁⲙ: desde (Azevedo p. 170 / PDF 216) Adam (Abbott-Smith p. 8 / PDF 22). ϣⲁⲓ̈ⲱϩⲁⲛ|ⲛⲏⲥ: até Iohannes (Abbott-Smith p. 221 / PDF 235).",
+   "portugues": "perversas. (46) Disse Iesous: Desde Adam (ⲁⲇⲁⲙ, Adão) até Iohannes (ⲓ̈ⲱϩⲁⲛⲛⲏⲥ, João)"
+  },
+  {
+   "numero": "7",
+   "original": "ⲛⲏⲥ ⲡⲃⲁⲡⲧⲓⲥⲧⲏⲥ ϩⲛ̄ⲛ̄ϫⲡⲟ ⲛ̄ⲛ̄ϩⲓⲟⲙⲉ",
+   "analise": "ⲡⲃⲁⲡⲧⲓⲥⲧⲏⲥ: o Batista, o que batiza, o que imerge (Abbott-Smith p. 75 / PDF 89). ϩⲛ̄ⲛ̄ϫⲡⲟ: entre os gerados, os nascidos (Azevedo p. 173 / PDF 219). ⲛ̄ⲛ̄ϩⲓⲟⲙⲉ: das mulheres (Azevedo p. 97 / PDF 143).",
+   "portugues": "o Batista, entre os gerados das mulheres,"
+  },
+  {
+   "numero": "8",
+   "original": "ⲙⲛ̄ⲡⲉⲧϫⲟⲥⲉ ⲁⲓ̈ⲱϩⲁⲛⲛⲏⲥ ⲡⲃⲁⲡⲧⲓ",
+   "analise": "ⲙⲛ̄ⲡⲉⲧϫⲟⲥⲉ: não há quem seja alto, exaltado, estativo de ϫⲓⲥⲉ (Azevedo p. 170 / PDF 216). ⲁⲓ̈ⲱϩⲁⲛⲛⲏⲥ: mais que Iohannes, com ⲁ por ⲉ (Layton, introdução, item 18, p. 11 / PDF 16). ⲡⲃⲁⲡⲧⲓ|-: o Batista.",
+   "portugues": "não há ninguém mais alto que Iohannes"
+  },
+  {
+   "numero": "9",
+   "original": "ⲥⲧⲏⲥ ϣⲓⲛⲁ ϫⲉⲛⲟⲩⲱϭⲡ · ⲛ̄ϭⲓⲛⲉϥⲃⲁⲗ",
+   "analise": "ⲥⲧⲏⲥ: fim de Batista. ϣⲓⲛⲁ ϫⲉ-: grego ἵνα, para que. ⲛⲟⲩⲱϭⲡ: negativo, não se quebrem (Azevedo p. 120 / PDF 166) (nota T41-N05). ⲛ̄ϭⲓⲛⲉϥⲃⲁⲗ: os seus olhos (Azevedo p. 10 / PDF 56).",
+   "portugues": "o Batista, para que não se quebrem os seus olhos [?]."
+  },
+  {
+   "numero": "10",
+   "original": "ⲁⲉⲓϫⲟⲟⲥ ⲇⲉ ϫⲉⲡⲉⲧⲛⲁϣⲱⲡⲉ ϩⲛ̄ⲧⲏⲩ",
+   "analise": "ⲁⲉⲓϫⲟⲟⲥ ⲇⲉ: perfeito, eu disse (Azevedo p. 174 / PDF 220), porém. ϫⲉ: abre a fala. ⲡⲉⲧⲛⲁϣⲱⲡⲉ: aquele que se tornar, vier a ser (Azevedo p. 140 / PDF 186). ϩⲛ̄ⲧⲏⲩ|ⲧⲛ̄: entre.",
+   "portugues": "Eu disse, porém: Aquele entre"
+  },
+  {
+   "numero": "11",
+   "original": "ⲧⲛ̄ ⲉϥⲟ ⲛ̄ⲕⲟⲩⲉⲓ ϥⲛⲁⲥⲟⲩⲱⲛⲧⲙⲛ̄ⲧⲉ",
+   "analise": "ⲧⲛ̄: vós (Azevedo p. 102 / PDF 148). ⲉϥⲟ ⲛ̄ⲕⲟⲩⲉⲓ: sendo ele pequeno (Azevedo p. 27 / PDF 73) (Azevedo p. 36 / PDF 82). ϥⲛⲁⲥⲟⲩⲱⲛ-: futuro, conhecerá (Azevedo p. 91 / PDF 137). ⲧⲙⲛ̄ⲧⲉ|ⲣⲟ: o reino.",
+   "portugues": "vós que se tornar pequeno conhecerá o reino"
+  },
+  {
+   "numero": "12",
+   "ditos": [
+    "47"
+   ],
+   "original": "ⲣⲟ ⲁⲩⲱ ϥⲛⲁϫⲓⲥⲉ ⲁⲓ̈ⲱϩⲁⲛⲛⲏⲥ ⲡⲉϫⲉⲓ︤ⲥ︥",
+   "analise": "ⲧⲙⲛ̄ⲧⲉ|ⲣⲟ: o reino (Azevedo p. 80 / PDF 126). ⲁⲩⲱ: e. ϥⲛⲁϫⲓⲥⲉ: futuro, será alto, se erguerá (Azevedo p. 170 / PDF 216). ⲁⲓ̈ⲱϩⲁⲛⲛⲏⲥ: mais que Iohannes (Layton, introdução, item 18, p. 11 / PDF 16). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous.",
+   "portugues": "e será mais alto que Iohannes. (47) Disse Iesous:"
+  },
+  {
+   "numero": "13",
+   "original_recebido": "ϫⲉⲙⲛ̄ϭⲟⲙ ⲛ̄ⲧⲉⲟⲩⲣⲱⲙⲉ ⲧⲉⲗⲟ ⲁϩⲧo",
+   "original": "ϫⲉⲙⲛ̄ϭⲟⲙ ⲛ̄ⲧⲉⲟⲩⲣⲱⲙⲉ ⲧⲉⲗⲟ ⲁϩⲧⲟ",
+   "analise": "ⲙⲛ̄ϭⲟⲙ: não há poder, não é possível (Azevedo p. 181 / PDF 227). ⲛ̄ⲧⲉⲟⲩⲣⲱⲙⲉ: conjuntivo, que um homem (Azevedo p. 81 / PDF 127). ⲧⲉⲗⲟ ⲁϩⲧⲟ|: suba, monte (Azevedo p. 98 / PDF 144) em cavalo (Azevedo p. 162 / PDF 208), com ⲁ por ⲉ (Layton, introdução, item 18, p. 11 / PDF 16).",
+   "portugues": "Não é possível que um homem monte dois"
+  },
+  {
+   "numero": "14",
+   "original": "ⲥⲛⲁⲩ ⲛ̄ϥϫⲱⲗⲕ⳿ ⲙ̄ⲡⲓⲧⲉ ⲥⲛ̄ⲧⲉ ⲁⲩⲱ ⲙⲛ̄",
+   "analise": "ⲥⲛⲁⲩ: dois (Azevedo p. 89 / PDF 135). ⲛ̄ϥϫⲱⲗⲕ⳿: conjuntivo, e estique (Azevedo p. 174 / PDF 220). ⲙ̄ⲡⲓⲧⲉ ⲥⲛ̄ⲧⲉ: dois arcos (Azevedo p. 73 / PDF 119), com o numeral feminino. ⲁⲩⲱ: e. ⲙⲛ̄|ϭⲟⲙ⳿: não é.",
+   "portugues": "cavalos e estique dois arcos, e não é"
+  },
+  {
+   "numero": "15",
+   "original": "ϭⲟⲙ⳿ ⲛ̄ⲧⲉⲟⲩϩⲙϩ︤ⲁ︥︤ⲗ︥ ϣⲙ̄ϣⲉϫⲟⲉⲓⲥ ⲥⲛⲁⲩ",
+   "analise": "ϭⲟⲙ⳿: possível (Azevedo p. 181 / PDF 227). ⲛ̄ⲧⲉⲟⲩϩⲙϩ︤ⲁ︥︤ⲗ︥: conjuntivo, que um servo, escravo (Azevedo p. 146 / PDF 192). ϣⲙ̄ϣⲉ: sirva (Azevedo p. 135 / PDF 181). ϫⲟⲉⲓⲥ ⲥⲛⲁⲩ: dois senhores (Azevedo p. 172 / PDF 218).",
+   "portugues": "possível que um servo sirva a dois senhores,"
+  },
+  {
+   "numero": "16",
+   "original": "ⲏ ϥⲛⲁⲣ̄ⲧⲓⲙⲁ ⲙ̄ⲡⲟⲩⲁ · ⲁⲩⲱ ⲡⲕⲉⲟⲩⲁ ϥⲛⲁ",
+   "analise": "ⲏ: grego ἤ, ou. ϥⲛⲁⲣ̄ⲧⲓⲙⲁ: futuro de τιμάω, honrar (Abbott-Smith p. 445 / PDF 459), com ⲣ̄ auxiliar (Layton, introdução, item 7, p. 10 / PDF 15). ⲙ̄ⲡⲟⲩⲁ: a um, ao um (Azevedo p. 113 / PDF 159). ⲁⲩⲱ: e. ⲡⲕⲉⲟⲩⲁ: o outro (Azevedo p. 32 / PDF 78). ϥⲛⲁ|: futuro, ele.",
+   "portugues": "ou honrará a um, e ao outro"
+  },
+  {
+   "numero": "17",
+   "original": "ⲣ̄ϩⲩⲃⲣⲓⲍⲉ ⲙ̄ⲙⲟϥ⳿ ⲙⲁⲣⲉⲣⲱⲙⲉ ⲥⲉⲣ̄ⲡ ⲁⲥ",
+   "analise": "ⲣ̄ϩⲩⲃⲣⲓⲍⲉ ⲙ̄ⲙⲟϥ⳿: insultar, ultrajar (Abbott-Smith p. 453 / PDF 467), a ele. ⲙⲁⲣⲉⲣⲱⲙⲉ: habitual negativo, homem (Azevedo p. 81 / PDF 127) nenhum. ⲥⲉⲣ̄ⲡ ⲁⲥ: beber (Azevedo p. 94 / PDF 140) vinho (Azevedo p. 24 / PDF 70) velho (Azevedo p. 7 / PDF 53).",
+   "portugues": "insultará. Homem nenhum bebe vinho velho"
+  },
+  {
+   "numero": "18",
+   "original": "ⲁⲩⲱ ⲛ̄ⲧⲉⲩⲛⲟⲩ ⲛ̄ϥ⳿ⲉⲡⲓⲑⲩⲙⲉⲓ ⲁⲥⲱⲏⲣⲡ⳿",
+   "analise": "ⲁⲩⲱ: e. ⲛ̄ⲧⲉⲩⲛⲟⲩ: na hora, logo (Azevedo p. 115 / PDF 161). ⲛ̄ϥ⳿ⲉⲡⲓⲑⲩⲙⲉⲓ: conjuntivo, deseje (Azevedo p. 19 / PDF 65) (Abbott-Smith p. 170 / PDF 184). ⲁⲥⲱⲏⲣⲡ⳿|: beber (Azevedo p. 94 / PDF 140) vinho (Azevedo p. 24 / PDF 70), com ⲁ por ⲉ (Layton, introdução, item 18, p. 11 / PDF 16).",
+   "portugues": "e na mesma hora deseja beber vinho"
+  },
+  {
+   "numero": "19",
+   "original_recebido": "ⲃ︦ⲃⲣⲣⲉ ⲁⲩⲱ ⲙⲁⲩⲛⲟⲩϫ⳿ⲏⲣⲡ⳿ ⲛ̄ⲃⲣ̄ⲣⲉ ⲉⲁⲥ",
+   "original": "ⲃ︦ⲃⲣⲣⲉ ⲁⲩⲱ ⲙⲁⲩⲛⲟⲩϫ⳿ⲏⲣⲡ⳿ ⲃ︦ⲃⲣ̄ⲣⲉ ⲉⲁⲥ",
+   "analise": "ⲃ︦ⲃⲣ̄ⲣⲉ: novo (Azevedo p. 13 / PDF 59), com ⲃ por ⲛ diante de ⲃ. ⲁⲩⲱ: e. ⲙⲁⲩⲛⲟⲩϫ⳿ⲏⲣⲡ⳿: habitual negativo, não lançam (Azevedo p. 65 / PDF 111) vinho. ⲃ︦ⲃⲣ̄ⲣⲉ: novo. ⲉⲁⲥ|ⲕⲟⲥ: em odres.",
+   "portugues": "novo; e não lançam vinho novo em odres"
+  },
+  {
+   "numero": "20",
+   "original": "ⲕⲟⲥ ⲛ̄ⲁⲥ ϫⲉⲕⲁⲁⲥ ⲛ̄ⲛⲟⲩⲡⲱϩ ⲁⲩⲱ ⲙⲁⲩ",
+   "analise": "ⲁⲥ|ⲕⲟⲥ: odre (Azevedo p. 7 / PDF 53) (Abbott-Smith p. 64 / PDF 78), sem artigo. ⲛ̄ⲁⲥ: velho (Azevedo p. 7 / PDF 53). ϫⲉⲕⲁⲁⲥ: para que (Azevedo p. 168 / PDF 214). ⲛ̄ⲛⲟⲩⲡⲱϩ: optativo negativo (Azevedo p. 61 / PDF 107), não se rasguem, se partam (Azevedo p. 76 / PDF 122). ⲁⲩⲱ: e. ⲙⲁⲩ|: não.",
+   "portugues": "velhos, para que não se rasguem; e não"
+  },
+  {
+   "numero": "21",
+   "original_recebido": "ⲛⲉϫ⳿ⲏⲣⲡ⳿ ⲛ̄ⲁⲥ ⲉⲁⲥⲕⲟⲥ ⲛ̄ⲃⲣ̄ⲣⲉ ϣⲓⲛⲁ ϫⲉ",
+   "original": "ⲛⲉϫ⳿ⲏⲣⲡ⳿ ⲛ̄ⲁⲥ ⲉⲁⲥⲕⲟⲥ ⲃ︦ⲃⲣ̄ⲣⲉ ϣⲓⲛⲁ ϫⲉ",
+   "analise": "ⲛⲉϫ⳿ⲏⲣⲡ⳿ ⲛ̄ⲁⲥ: lançar (Azevedo p. 65 / PDF 111) vinho velho (Azevedo p. 7 / PDF 53). ⲉⲁⲥⲕⲟⲥ: em odre (Azevedo p. 7 / PDF 53). ⲃ︦ⲃⲣ̄ⲣⲉ: novo (Azevedo p. 13 / PDF 59). ϣⲓⲛⲁ ϫⲉ|: grego ἵνα, para que.",
+   "portugues": "lançam vinho velho em odre novo, para que"
+  },
+  {
+   "numero": "22",
+   "original": "ⲛⲉϥⲧⲉⲕⲁϥ⳿ ⲙⲁⲩϫ︤ⲗ︥ϭⲧⲟⲉⲓⲥ ⲛ̄ⲁⲥ ⲁϣⲧⲏ(ⲛ)",
+   "analise": "ⲛⲉϥⲧⲉⲕⲁϥ⳿: optativo negativo, não o destrua (Azevedo p. 98 / PDF 144) (nota T41-N11). ⲙⲁⲩϫ︤ⲗ︥ϭ-: habitual negativo, não costuram (Azevedo p. 174 / PDF 220) (nota T41-N12). ⲧⲟⲉⲓⲥ ⲛ̄ⲁⲥ: remendo (Azevedo p. 104 / PDF 150) velho (Azevedo p. 7 / PDF 53). ⲁϣⲧⲏ(ⲛ): em veste (Azevedo p. 138 / PDF 184).",
+   "portugues": "não o destrua. Não costuram remendo velho em veste"
+  },
+  {
+   "numero": "23",
+   "original_recebido": "ⲛ̄ϣⲁⲓ ⲉⲡⲉⲓⲟⲩⲛⲟⲩⲡⲱϩ ⲛⲁϣⲱⲡⲉ",
+   "original": "ⲛ̄ϣⲁⲉⲓ ⲉⲡⲉⲓⲟⲩⲛⲟⲩⲡⲱϩ ⲛⲁϣⲱⲡⲉ",
+   "analise": "ⲛ̄ϣⲁⲉⲓ: nova (Azevedo p. 129 / PDF 175). ⲉⲡⲉⲓ: grego ἐπεί, visto que (Azevedo p. 19 / PDF 65) (Abbott-Smith p. 165 / PDF 179). ⲟⲩⲛⲟⲩⲡⲱϩ: há um rasgão (Azevedo p. 76 / PDF 122). ⲛⲁϣⲱⲡⲉ: futuro, que virá a ser (Azevedo p. 140 / PDF 186).",
+   "portugues": "nova, visto que haverá um rasgão."
+  },
+  {
+   "numero": "24",
+   "ditos": [
+    "48"
+   ],
+   "original": "ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉⲉⲣϣⲁⲥⲛⲁⲩ ⲣ̄ⲉⲓⲣⲏⲛⲏ ⲙⲛ̄",
+   "analise": "ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ⲉⲣϣⲁⲥⲛⲁⲩ: condicional, se dois (Azevedo p. 89 / PDF 135). ⲣ̄ⲉⲓⲣⲏⲛⲏ: fizerem (Azevedo p. 27 / PDF 73) paz (Abbott-Smith p. 132 / PDF 146). ⲙⲛ̄|: com (Azevedo p. 50 / PDF 96).",
+   "portugues": "(48) Disse Iesous: Se dois fizerem paz um com"
+  },
+  {
+   "numero": "25",
+   "original": "ⲛⲟⲩⲉⲣⲏⲩ ϩⲙ̄ⲡⲉⲓⲏⲉⲓ ⲟⲩⲱⲧ⳿ ⲥⲉⲛⲁϫⲟⲟⲥ",
+   "analise": "ⲛⲟⲩⲉⲣⲏⲩ: um ao outro (Azevedo p. 20 / PDF 66). ϩⲙ̄ⲡⲉⲓⲏⲉⲓ: nesta casa (Azevedo p. 24 / PDF 70). ⲟⲩⲱⲧ⳿: única, uma só, a mesma (Azevedo p. 118 / PDF 164); Layton, i.e. ⲛ̄ⲟⲩⲱⲧ. ⲥⲉⲛⲁϫⲟⲟⲥ: futuro, dirão (Azevedo p. 174 / PDF 220).",
+   "portugues": "o outro nesta única casa, dirão"
+  },
+  {
+   "numero": "26",
+   "original": "ⲙ̄ⲡⲧⲁⲩ ϫⲉⲡⲱⲱⲛⲉ ⲉⲃⲟⲗ ⲁⲩⲱ ϥⲛⲁⲡⲱ",
+   "analise": "ⲙ̄ⲡⲧⲁⲩ: ao monte (Azevedo p. 105 / PDF 151). ϫⲉⲡⲱⲱⲛⲉ ⲉⲃⲟⲗ: imperativo, muda-te, remove-te (Azevedo p. 75 / PDF 121). ⲁⲩⲱ: e. ϥⲛⲁⲡⲱ|ⲱⲛⲉ: futuro, ele.",
+   "portugues": "ao monte: Muda-te, e ele se"
+  },
+  {
+   "numero": "27",
+   "ditos": [
+    "49"
+   ],
+   "original": "ⲱⲛⲉ ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉϩⲉⲛⲙⲁⲕⲁⲣⲓⲟⲥ ⲛⲉ ⲛ",
+   "analise": "ⲡⲱ|ⲱⲛⲉ: mudar-se (Azevedo p. 75 / PDF 121). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ϩⲉⲛⲙⲁⲕⲁⲣⲓⲟⲥ ⲛⲉ: bem-aventurados (Abbott-Smith p. 275 / PDF 289) são. ⲛ|ⲙⲟⲛⲁⲭⲟⲥ: os.",
+   "portugues": "mudará. (49) Disse Iesous: Bem-aventurados são os"
+  },
+  {
+   "numero": "28",
+   "original": "ⲙⲟⲛⲁⲭⲟⲥ ⲁⲩⲱ ⲉⲧⲥⲟⲧⲡ⳿ ϫⲉⲧⲉⲧⲛⲁ",
+   "analise": "ⲙⲟⲛⲁⲭⲟⲥ: solitários, como em 36,5 (F117). ⲁⲩⲱ: e. ⲉⲧⲥⲟⲧⲡ⳿: que são escolhidos, estativo de ⲥⲱⲧⲡ (Azevedo p. 95 / PDF 141). ϫⲉⲧⲉⲧⲛⲁ|ϩⲉ: porque, futuro, vós.",
+   "portugues": "solitários e escolhidos, porque"
+  },
+  {
+   "numero": "29",
+   "original": "ϩⲉ ⲁⲧⲙⲛ̄ⲧⲉⲣⲟ ϫⲉⲛ̄ⲧⲱⲧⲛ̄ ϩⲛ̄ⲉⲃⲟⲗ",
+   "analise": "ϩⲉ ⲁⲧⲙⲛ̄ⲧⲉⲣⲟ: achar (Azevedo p. 149 / PDF 195) o reino (Azevedo p. 80 / PDF 126), com ⲁ por ⲉ (Layton, introdução, item 18, p. 11 / PDF 16). ϫⲉⲛ̄ⲧⲱⲧⲛ̄: porque vós. ϩⲛ̄ⲉⲃⲟⲗ|: uns de dentro, com o artigo indefinido plural; o copta não tem verbo ser.",
+   "portugues": "achareis o reino, porque vós [sois] de dentro"
+  },
+  {
+   "numero": "30",
+   "ditos": [
+    "50"
+   ],
+   "original": "ⲛ̄ϩⲏⲧⲥ︦ ⲡⲁⲗⲓⲛ ⲉⲧⲉⲧⲛⲁⲃⲱⲕ⳿ ⲉⲙⲁⲩ ⲡⲉ",
+   "analise": "ⲛ̄ϩⲏⲧⲥ︦: dele (Azevedo p. 150 / PDF 196), no feminino, como reino em copta. ⲡⲁⲗⲓⲛ: grego πάλιν, de novo (Abbott-Smith p. 335 / PDF 349). ⲉⲧⲉⲧⲛⲁⲃⲱⲕ⳿: segundo futuro, ireis (Azevedo p. 13 / PDF 59). ⲉⲙⲁⲩ: para lá. ⲡⲉ|ϫⲉ-: disse.",
+   "portugues": "dele; de novo ireis para lá. (50) Disse"
+  },
+  {
+   "numero": "31",
+   "original": "ϫⲉⲓ︤ⲥ︥ ϫⲉⲉⲩϣⲁⲛϫⲟⲟⲥ ⲛⲏⲧⲛ̄ ϫⲉⲛ̄ⲧⲁ",
+   "analise": "ⲓ︤ⲥ︥: Iesous (Abbott-Smith p. 215 / PDF 229). ⲉⲩϣⲁⲛϫⲟⲟⲥ ⲛⲏⲧⲛ̄: condicional, se disserem (Azevedo p. 174 / PDF 220) a vós. ϫⲉⲛ̄ⲧⲁ|ⲧⲉⲧⲛ̄-: abre a fala; segundo perfeito, vós.",
+   "portugues": "Iesous: Se vos disserem: De onde"
+  },
+  {
+   "numero": "32",
+   "original": "ⲧⲉⲧⲛ̄ϣⲱⲡⲉ ⲉⲃⲟⲗ ⲧⲱⲛ ϫⲟⲟⲥ ⲛⲁⲩ",
+   "analise": "ϣⲱⲡⲉ: vir a ser (Azevedo p. 140 / PDF 186). ⲉⲃⲟⲗ ⲧⲱⲛ: de onde (Azevedo p. 108 / PDF 154). ϫⲟⲟⲥ ⲛⲁⲩ: imperativo, dizei (Azevedo p. 174 / PDF 220) a eles.",
+   "portugues": "viestes a ser?, dizei-lhes:"
+  },
+  {
+   "numero": "33",
+   "original": "ϫⲉⲛ̄ⲧⲁⲛⲉⲓ ⲉⲃⲟⲗ ϩⲙ̄ⲡⲟⲩⲟⲉⲓⲛ ⲡⲙⲁ",
+   "analise": "ϫⲉⲛ̄ⲧⲁⲛⲉⲓ: abre a fala; segundo perfeito, viemos (Azevedo p. 25 / PDF 71). ⲉⲃⲟⲗ ϩⲙ̄ⲡⲟⲩⲟⲉⲓⲛ: de dentro da luz (Azevedo p. 116 / PDF 162). ⲡⲙⲁ: o lugar (Azevedo p. 44 / PDF 90).",
+   "portugues": "Viemos da luz, o lugar"
+  },
+  {
+   "numero": "34",
+   "original": "ⲉⲛⲧⲁⲡⲟⲩⲟⲉⲓⲛ ϣⲱⲡⲉ ⲙ̄ⲙⲁⲩ ⲉⲃⲟⲗ",
+   "analise": "ⲉⲛⲧⲁⲡⲟⲩⲟⲉⲓⲛ: perfeito relativo, em que a luz (Azevedo p. 116 / PDF 162). ϣⲱⲡⲉ ⲙ̄ⲙⲁⲩ: veio a ser (Azevedo p. 140 / PDF 186) ali; o ali retoma lugar e cai. ⲉⲃⲟⲗ|: por.",
+   "portugues": "em que a luz veio a ser por meio"
+  },
+  {
+   "numero": "35",
+   "original": "ϩⲓⲧⲟⲟⲧϥ⳿ ⲟⲩⲁⲁⲧϥ⳿ ⲁϥⲱϩ[ⲉ ⲉⲣⲁⲧϥ]",
+   "analise": "ϩⲓⲧⲟⲟⲧϥ⳿: por meio dela (Azevedo p. 154 / PDF 200). ⲟⲩⲁⲁⲧϥ⳿: ela só, ela mesma (Azevedo p. 113 / PDF 159). ⲁϥⲱϩ[ⲉ ⲉⲣⲁⲧϥ]: perfeito, ficou de pé (Azevedo p. 127 / PDF 173), com o fim restaurado por editor.",
+   "portugues": "dela mesma. Ela fic[ou de pé]"
+  }
+ ],
+ "diferencas_layton": [
+  "41,13: o arquivo de Dilley tem ⲁϩⲧo com o o latino no fim; fica ⲁϩⲧⲟ, como na imagem.",
+  "41,19: Dilley ⲛ̄ⲃⲣ̄ⲣⲉ depois de ⲏⲣⲡ; Layton ⲃ︦ⲃⲣ̄ⲣⲉ. Conferido na imagem; o copta mostrado é o de Layton.",
+  "41,21: Dilley ⲛ̄ⲃⲣ̄ⲣⲉ; Layton ⲃ︦ⲃⲣ̄ⲣⲉ. Conferido na imagem; o copta mostrado é o de Layton.",
+  "41,23: Dilley ⲛ̄ϣⲁⲓ; Layton ⲛ̄ϣⲁⲉⲓ. Conferido na imagem; o copta mostrado é o de Layton.",
+  "41,1: Dilley ⲟⲩⲕⲁ[ⲕⲟ]ⲥ e ϩⲙ; Layton ⲟⲩⲕⲁⲕ[ⲟⲥ] e ϩⲙ̄, com ponto sob ⲙ.",
+  "41,1 e 41,33: Layton registra duas correções do próprio copista, ⲉ de ⲉϩⲟ, escrito sobre ϩ, e ⲓ de ⲉⲓ, esquecido e depois acrescentado.",
+  "41,6: Layton ⲓ̈ⲱϩⲁ(ⲛ), com o ⲛ final escrito por traço; Dilley ⲓ̈ⲱϩⲁⲛ.",
+  "41,34: Layton põe pontos sob as letras de ⲙ̄ⲙⲁⲩ; Dilley não.",
+  "Em várias linhas, Layton tem apóstrofo onde Dilley põe o ponto ·."
+ ],
+ "fecho_diferencas": "Nenhuma muda o sentido. Em 41,13, 41,19, 41,21 e 41,23 fica a letra de Layton (F121); nas outras, o texto de Dilley.",
+ "notas": [
+  {
+   "id": "T41-N01",
+   "linhas": "41,1-6",
+   "texto": "Bem, mau, perverso, ruim. São quatro palavras: ἀγαθός, bom, que na forma neutra ἀγαθόν é um bem; κακός, mau (Abbott-Smith p. 227 / PDF 241); πονηρόν, perverso (p. 372 / PDF 386); e o copta ϩⲟⲟⲩ, ruim (Azevedo p. 159-160 / PDF 205-206). O português as distingue. No plural, [coisas] fica entre colchetes. O fim da linha 41,1 está danificado: Dilley restaura ⲟⲩⲕⲁ[ⲕⲟ]ⲥ, Layton ⲟⲩⲕⲁⲕ[ⲟⲥ]."
+  },
+  {
+   "id": "T41-N02",
+   "linhas": "41,4-6",
+   "texto": "Da abundância do coração. ϩⲟⲩⲟ é sobra, excedente (Azevedo p. 163 / PDF 209). O sujeito de traz é o homem mau. Traz para fora: o copta tem ⲉⲃⲟⲗ duas vezes, a primeira em da abundância e a segunda no verbo."
+  },
+  {
+   "id": "T41-N03",
+   "linhas": "41,6-12",
+   "texto": "Iohannes o Batista. O copta escreve ⲓ̈ⲱϩⲁⲛⲛⲏⲥ, do grego Ἰωάννης, com ϩ; o estudo guarda a escrita copta, e o leitor corrido traz João. Batista é, em grego, o que batiza, o que imerge (Abbott-Smith p. 75 / PDF 89). Adam é o primeiro homem do Gênesis; em hebraico o nome é também a palavra homem."
+  },
+  {
+   "id": "T41-N04",
+   "linhas": "41,7-8",
+   "texto": "Os gerados das mulheres. ϫⲡⲟ é gerar, dar à luz, e também adquirir (Azevedo p. 173 / PDF 219); aqui são os nascidos de mulher. Mais alto é, à letra, alto em relação a."
+  },
+  {
+   "id": "T41-N05",
+   "linhas": "41,8-9",
+   "texto": "Para que não se quebrem os seus olhos [?]. O verbo ⲟⲩⲱϭⲡ é quebrar, partir (Azevedo p. 120 / PDF 166), e o sentido da frase com os olhos por sujeito não é claro. Pode ser uma expressão para baixar os olhos por respeito. O Azevedo não traz expressão com quebrar e olho; no verbete olho (p. 10 / PDF 56) dá só ⲁⲧⲃⲁⲗ, sem olho, com o sentido de sem vergonha, o que liga olho e respeito, mas não resolve a frase. Também não se sabe se os olhos são de quem é comparado com Iohannes ou do próprio Iohannes. Layton anota que ⲛⲟⲩⲱϭⲡ está talvez corrompido; Guillaumont lia ⲛⲟⲩⲟⲩⲱϭⲡ. A dúvida está em REVISAO-PENDENTE.md."
+  },
+  {
+   "id": "T41-N06",
+   "linhas": "41,10-12",
+   "texto": "Se tornar pequeno. ⲕⲟⲩⲉⲓ é pequeno, a palavra dos pequenos que tomam leite em 37,20-22. Em 41,8 mais alto traduz um estado, ϫⲟⲥⲉ, é alto; em 41,12 o copta tem o verbo no futuro, ϥⲛⲁϫⲓⲥⲉ, será alto ou se elevará. O português repete mais alto porque a raiz é a mesma."
+  },
+  {
+   "id": "T41-N07",
+   "linhas": "41,13-14",
+   "texto": "Estique dois arcos. ϫⲱⲗⲕ é estender, esticar (Azevedo p. 174 / PDF 220): armar o arco."
+  },
+  {
+   "id": "T41-N08",
+   "linhas": "41,16-17",
+   "texto": "Ou honrará a um. O copta diz ou, e depois põe uma só alternativa; não há a segunda, ou insultará a um e honrará o outro. A tradução guarda a frase como está. Layton nada acrescenta."
+  },
+  {
+   "id": "T41-N09",
+   "linhas": "41,17-18",
+   "texto": "Homem nenhum. ⲣⲱⲙⲉ sem artigo, com verbo negativo, é ninguém; o português guarda homem."
+  },
+  {
+   "id": "T41-N10",
+   "linhas": "41,19-21",
+   "texto": "Lançam vinho. O verbo é ⲛⲟⲩϫⲉ, lançar (Azevedo p. 65 / PDF 111), o mesmo de 38,15; aqui, pôr o vinho no odre. O códice escreve ⲃ︦ⲃⲣ̄ⲣⲉ, com ⲃ duas vezes, também em 42,10; o arquivo de Dilley tem ⲛ̄ⲃⲣ̄ⲣⲉ em 41,19 e 41,21, e fica a letra de Layton (F121)."
+  },
+  {
+   "id": "T41-N11",
+   "linhas": "41,21-22",
+   "texto": "Para que não o destrua. Os dois pronomes são ele, e em copta vinho e odre são masculinos: o vinho pode destruir o odre, ou o odre o vinho. O português deixa a frase aberta."
+  },
+  {
+   "id": "T41-N12",
+   "linhas": "41,22-23",
+   "texto": "Não costuram remendo velho em veste nova. ϫⲗϭ- é forma curta que o Azevedo não traz com essas letras. As mais próximas são ϫⲱⲗⲕ, estender, costurar (p. 174 / PDF 220), e ϭⲱⲗϫ, prender, aderir (p. 184 / PDF 230); com as duas o sentido é o mesmo, coser ou pregar o remendo. ϣⲁⲉⲓ é outra palavra para novo, diferente da que acompanha vinho e odre; o português usa novo nos dois casos."
+  },
+  {
+   "id": "T41-N13",
+   "linhas": "41,24-27",
+   "texto": "Nesta única casa. ⲟⲩⲱⲧ é um só, único, e também o mesmo (Azevedo p. 118 / PDF 164): pode ser nesta mesma casa. O verbo de muda-te é o de 39,23, que ali, com objeto, é remover."
+  },
+  {
+   "id": "T41-N14",
+   "linhas": "41,27-30",
+   "texto": "Os solitários e escolhidos. Solitário é ⲙⲟⲛⲁⲭⲟⲥ (F117). Os dois termos têm um artigo só: são as mesmas pessoas. De dentro dele retoma o reino, que é feminino em copta. Layton anota que sois dele pode estar por uma forma com pronome escrito, com o mesmo sentido. Ireis, em 41,30, tem a forma do futuro segundo; o português não a distingue do futuro simples."
+  },
+  {
+   "id": "T41-N15",
+   "linhas": "41,30-35",
+   "texto": "Por meio dela mesma. ⲟⲩⲁⲁ⸗ é só, sozinho, mesmo (Azevedo p. 113 / PDF 159): a luz veio a ser por si só. O pronome masculino que segue, ela ficou de pé, é da luz, masculina em copta. O fim da linha 41,35 está perdido, e a restauração é igual em Dilley e em Layton. Viestes a ser e viemos são perfeitos segundos, traduzidos por passado simples (T38-N12)."
+  }
+ ],
+ "termos_novos": [
+  "ⲁϩⲟ, tesouro",
+  "ⲁⲅⲁⲑⲟⲥ; ⲡⲟⲛⲏⲣⲟⲥ, bom, bem; perverso",
+  "ⲉⲓⲛⲉ, trazer",
+  "ⲓ̈ⲱϩⲁⲛⲛⲏⲥ ⲡⲃⲁⲡⲧⲓⲥⲧⲏⲥ, Iohannes o Batista",
+  "ⲁⲇⲁⲙ, Adam",
+  "ϫⲡⲟ ⲛ̄ⲛ̄ϩⲓⲟⲙⲉ, gerados das mulheres",
+  "ⲟⲩⲱϭⲡ, quebrar [?]",
+  "ϩⲙϩⲁⲗ, servo",
+  "ϫⲟⲉⲓⲥ, dono; senhor",
+  "ⲏⲣⲡ, vinho",
+  "ⲃⲣⲣⲉ; ϣⲁⲉⲓ, novo",
+  "ⲁⲥⲕⲟⲥ, odre",
+  "ⲧⲟⲉⲓⲥ, remendo",
+  "ⲧⲟⲟⲩ, monte",
+  "ⲡⲁⲗⲓⲛ, de novo"
+ ]
+}
