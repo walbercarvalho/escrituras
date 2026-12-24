@@ -83,6 +83,7 @@ Todas trazem o texto copta e a tradução inglesa. O inglês sai limpo na extra�
 | Nag Hammadi Codices IX and X | Melquisedeque, Pensamento de Norea, Testemunho da Verdade, Marsanes |
 | Nag Hammadi Codices XI, XII, XIII | Interpretação do Conhecimento, Exposição Valentiniana, Alógenes, Hipsifrone, Sentenças de Sexto (copta), Protenoia Trimórfica |
 | 01-fontes/copta-outros/Pistis Sophia.pdf | Códice Askew, texto de Schmidt com tradução de MacDermot, 826 páginas |
+| 01-fontes/copta-outros/coptic-scriptorium-pistis-sophia/ | Pistis Sophia, texto copta digital: Coptic SCRIPTORIUM sobre o texto do Projeto Marcion (edição de Petermann, 1851), livros 1 a 4 e pós-escrito, 148 capítulos, 28 arquivos TEI XML, 119.506 palavras, CC-BY 4.0; baixado em 24/12/2026 (F114); origem, conferência de amostra e limites em FONTE.md |
 | 01-fontes/copta-outros/The Books of Jeu and the Untitled Text in the Bruce Codex.pdf | Códice Bruce, mesma série, 371 páginas |
 
 Faltam na coleção os volumes dos códices IV, V (restante), VI e VII (restante), além do Apócrifo de João (II,1).
@@ -175,7 +176,7 @@ Walber decidiu ordenar pela idade do manuscrito, do mais antigo para o mais rece
 | 3 | Codex Vaticanus | século IV | Novo Testamento grego, de Mateus a Hebreus 9:14 (volume que está na pasta) | 01-fontes/grego-vaticanus/Codex Vaticanus.pdf | Só imagem; buscar edição digital (F14) |
 | 4 | Codex Sinaiticus | século IV | Antigo Testamento grego (parcial, com Tobias, Judite, Sabedoria, Sirácida e Macabeus), Novo Testamento completo, Epístola de Barnabé, Pastor de Hermas | Tischendorf vol. 2, 3 e 4 | Só imagem; buscar edição digital (F14) |
 | 5 | Códices de Nag Hammadi | século IV | os tratados listados na seção 3.3 | edições Brill | Copta só em imagem; buscar edição digital (F14) |
-| 6 | Códice Askew e Códice Bruce | datação discutida, entre os séculos IV e VI | Pistis Sophia; Livros de Jeú e o Texto sem Título | edições Brill | Copta só em imagem; buscar edição digital (F14) |
+| 6 | Códice Askew e Códice Bruce | datação discutida, entre os séculos IV e VI | Pistis Sophia; Livros de Jeú e o Texto sem Título | edições Brill; Pistis Sophia também em 01-fontes/copta-outros/coptic-scriptorium-pistis-sophia/ | Pistis Sophia: copta digital baixado em 24/12/2026 (F114), amostra conferida contra a imagem da Brill, pronta para tradução, à espera da escolha de Walber. Códice Bruce: copta só em imagem; buscar edição digital (F14) |
 | 7 | Manuscritos gregos das Sentenças de Sexto | séculos X e XIV (Patmiensis 263 e Vaticanus Graecus 742) | Sentenças de Sexto | Chadwick | OCR do grego a conferir |
 | 8 | Códice de Leningrado | 1008 ou 1009 d.C. | Tanakh completo, 39 livros | UXLC (Tanach.txt.zip) | Pronto |
 | 9 | Obras com fontes ainda a completar | variável | 1 Enoque completo, 2 Enoque, 3 Enoque, Sefer haYashar, Talmud Babilônico; Jubileus em preparação comparada (F33) | Jubileus: Dillmann 1859 em ge'ez e fragmentos hebraicos; demais obras conforme levantamento | Jubileus: prólogo e capítulos 1-50 traduzidos de 07 a 09/12/2026 e revistos de 09 a 10/12/2026 (F49), estado rascunho revisto, [balanço](05-traducao/jubileus/01-edicao-comparada/balanco.md); demais originais a buscar (F15) |
@@ -208,7 +209,7 @@ Escrituras/
     grego-vaticanus/      Codex Vaticanus.pdf
     grego-outros/         Chadwick H. - The Sentences of Sextus.pdf
     copta-nag-hammadi/    os dez volumes de Nag Hammadi e o Apocalipse de Pedro
-    copta-outros/         Pistis Sophia.pdf, The Books of Jeu...pdf
+    copta-outros/         Pistis Sophia.pdf, The Books of Jeu...pdf, coptic-scriptorium-pistis-sophia/ (28 arquivos TEI XML e FONTE.md)
   02-apoio-ingles/        KJV, os três Enoque, Jubileus, Jasher, Talmud
   03-dicionarios/         Klein (hebraico), Abbott-Smith, Strong, Azevedo (saídico), Takla (boáirico)
   04-referencia/          Asimov, Klein (inglês)
@@ -238,6 +239,7 @@ Os nomes dos arquivos foram preservados. Esta relação fornece os caminhos exat
 ### 01-fontes/copta-outros
 
 - 01-fontes/copta-outros/Pistis Sophia.pdf
+- 01-fontes/copta-outros/coptic-scriptorium-pistis-sophia/ (FONTE.md e 28 arquivos pistis.sophia_*.xml)
 - 01-fontes/copta-outros/The Books of Jeu and the Untitled Text in the Bruce Codex.pdf
 
 ### 01-fontes/grego-outros
