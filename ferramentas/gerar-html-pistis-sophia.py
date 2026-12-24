@@ -58,7 +58,7 @@ def generate():
 <p class="source">Projeto Escrituras · versão de estudo · {escaped(data[-1]["data"])}</p>
 <h1>Pistis Sophia</h1>
 <p>Códice Askew (Londres, British Library, Add MS 5114) · quatro livros, 148 capítulos · copta saídico</p>
-<p class="status"><strong>Rascunho em andamento.</strong> Capítulos traduzidos e conferidos: {", ".join(nums)}. Há {duv} marcas de dúvida, abertas para a revisão futura (F28). Aguarda o ajuste de estilo de Walber no primeiro capítulo.</p>
+<p class="status"><strong>Rascunho em andamento.</strong> Capítulos traduzidos e conferidos: {", ".join(nums)}. Há {duv} marcas de dúvida, abertas para a revisão futura (F28). Estilo do primeiro capítulo aprovado por Walber (F118).</p>
 <p>Copta acima do português, com capítulo e frase da fonte digital. As notas, as trocas registradas na linha copta e as diferenças com o impresso ficam ao fim de cada capítulo.</p>
 <p class="conventions"><strong>Convenções:</strong> [palavras], acrescentadas para a frase fechar em português ou supridas pelo editor; <span class="doubt">[?]</span>, dúvida para revisão; termo preservado com a escrita original e o sentido entre parênteses na primeira vez do capítulo. Texto-base: corpus pistis.sophia do Coptic Scriptorium (CC-BY 4.0), conferido na imagem da edição de Carl Schmidt (Brill).</p>
 <nav aria-label="Escolher capítulo">"""]

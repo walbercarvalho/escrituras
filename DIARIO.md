@@ -1478,7 +1478,7 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Leitores: tome-leitura.html e tome-leitura-fluida.html gerados; os dos outros seis livros saíram idênticos (L104). Na releitura do leitor apareceram dois defeitos, corrigidos: o nome composto e o hífen no fim da linha (L137).
 - gerar_md.py: a frase que fecha a lista de diferenças passa a vir dos dados da página; tome-32.md saiu idêntico.
 - Pendências para Walber: maiúscula em Pai (33,2; 35,31); solitários para ⲙⲟⲛⲁⲭⲟⲥ (36,4-5); qual forma do copta mostrar em 34,15, 34,24-25, 35,2 e 36,15, a de Dilley ou a de Layton; mostrar ou não o artigo de ⲡⲓⲟⲩⲁ ⲟⲩⲱⲧ, o um só (37,29-30). Em REVISAO-PENDENTE: 34,13 e 35,14.
-- Resposta de Walber no mesmo dia: solitários em 36,4-5 (F117). As outras três perguntas continuam abertas.
+- Resposta de Walber no mesmo dia: solitários em 36,4-5 (F117) e Pai com maiúscula em 33,2 e 35,31 (F119). As outras duas perguntas continuam abertas.
 
 ## 24/12/2026: Pistis Sophia, plano e capítulo 1 (parada para o estilo)
 
@@ -1493,3 +1493,9 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Registros: GLOSSARIO.md (seção do capítulo 1, 43 linhas), REVISAO-PENDENTE.md (6 linhas), PROGRESSO.md, LICOES.md (L138 e L139), CATALOGO.md (fila). Leitor (F45): ficha pistis-sophia em ferramentas/leitura-fluida/livros.json, tabela nomes/pistis-sophia.tsv (Iesous, Jesus), leitor e estante gerados; a geração refez também o leitor do Evangelho de Tomé com as páginas que a outra sessão já tinha em disco, e esse arquivo ficou fora do commit.
 - Entregue: 05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-001.md, pistis-sophia-leitura.html, pistis-sophia-leitura-fluida.html.
 - Pendências: ajuste de estilo de Walber no capítulo 1 (maiúsculas dos nomes das realidades; termos gregos traduzidos ou preservados; améns e decanos com ou sem parênteses; e mais; d[o]); decisão sobre baixar um léxico grego fora do Novo Testamento e uma gramática copta (F14); Petermann não aberto; nota 23 do vault a atualizar no fim da etapa (F110).
+
+## 24/12/2026: Pistis Sophia, estilo do capítulo 1 aprovado (F118)
+
+- Walber respondeu "Estilo aprovado" à pergunta sobre o estilo do capítulo 1, sem pedir ajuste. Registrado como F118 em DECISOES.md, com a lista das escolhas mostradas a ele.
+- Atualizados: estado do capítulo (cabeçalho, versão de estudo, leitor), notas PS1-N36 e PS1-N38, seção do capítulo no GLOSSARIO.md, fila do CATALOGO.md, PROGRESSO.md e o plano (etapa 5 feita).
+- Pendências: as cinco dúvidas [?] e a dúvida de análise do REVISAO-PENDENTE.md; pergunta a Walber sobre o léxico grego e a gramática copta (F14); lote dos capítulos 2 a 6.

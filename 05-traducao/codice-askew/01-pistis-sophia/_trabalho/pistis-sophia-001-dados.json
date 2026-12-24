@@ -6,7 +6,7 @@
  "fonte": "01-fontes/copta-outros/coptic-scriptorium-pistis-sophia/ (Coptic Scriptorium, corpus pistis.sophia 6.2.0, CC-BY 4.0; texto do Marcion Project sobre a edição de Petermann, 1851; F114), arquivo do capítulo 1. Extração: _trabalho/extrair.py, 51 frases; 397 palavras como a fonte as escreve e 32 sinais de pontuação (911 unidades na análise morfológica da fonte).",
  "conferencia": "Schmidt e MacDermot, Pistis Sophia (Brill, Nag Hammadi Studies 9), copta de Schmidt p. 1 a 4 / PDF 22, 24, 26 e 28, lido em imagem, palavra por palavra, com o aparato; linhas das diferenças ampliadas a 400 dpi (F37). Traduções de apoio, só depois do português pronto: a inglesa antiga embutida na fonte digital e a de MacDermot (PDF 23, 25, 27 e 29).",
  "data": "24/12/2026",
- "estado": "rascunho conferido contra o impresso e relido por leitor independente (32 propostas, cada uma conferida antes de entrar); aguarda o ajuste de estilo de Walber (primeira unidade do livro); dúvidas [?] pendentes (F28).",
+ "estado": "rascunho conferido contra o impresso e relido por leitor independente (32 propostas, cada uma conferida antes de entrar); estilo aprovado por Walber em 24/12/2026 (F118); dúvidas [?] pendentes (F28).",
  "capitulo": 1,
  "registros": [
   {
@@ -590,7 +590,7 @@
   {
    "id": "PS1-N36",
    "frases": "1:1-51",
-   "texto": "Maiúsculas e pontuação. O copta não tem maiúsculas. Fora o Todo (F116) e o começo das frases e das falas, os nomes das realidades do texto (primeiro mistério, primeira ordenança, grande luz, tesouro da luz, grande invisível) ficam em minúsculas, à espera do ajuste de estilo de Walber. A pontuação portuguesa é da tradução; os pontos da fonte digital (· e .) estão na linha copta. O impresso tem alguns pontos que a fonte digital não tem (lista de diferenças)."
+   "texto": "Maiúsculas e pontuação. O copta não tem maiúsculas. Fora o Todo (F116) e o começo das frases e das falas, os nomes das realidades do texto (primeiro mistério, primeira ordenança, grande luz, tesouro da luz, grande invisível) ficam em minúsculas; Walber aprovou esse estilo (F118). A pontuação portuguesa é da tradução; os pontos da fonte digital (· e .) estão na linha copta. O impresso tem alguns pontos que a fonte digital não tem (lista de diferenças)."
   },
   {
    "id": "PS1-N37",
@@ -600,7 +600,7 @@
   {
    "id": "PS1-N38",
    "frases": "1:34",
-   "texto": "Améns. ϩⲁⲙⲏⲛ é a palavra amém; o Azevedo (p. 3 / PDF 49, verbete ⲁⲙⲏⲛ (ϩⲁⲙⲏⲛ)) dá surely, fórmula solene em oração, juramento e maldição, e, como advérbio, de fato, em verdade. No texto é nome de seres (os três améns, os sete améns); fica a palavra portuguesa no plural. Se améns e decanos devem levar o original e o sentido entre parênteses, como éons e arcontes (F11), é ponto para o ajuste de estilo de Walber."
+   "texto": "Améns. ϩⲁⲙⲏⲛ é a palavra amém; o Azevedo (p. 3 / PDF 49, verbete ⲁⲙⲏⲛ (ϩⲁⲙⲏⲛ)) dá surely, fórmula solene em oração, juramento e maldição, e, como advérbio, de fato, em verdade. No texto é nome de seres (os três améns, os sete améns); fica a palavra portuguesa no plural. Se améns e decanos devem levar o original e o sentido entre parênteses, como éons e arcontes (F11), foi ponto levado a Walber no ajuste de estilo; ele aprovou o capítulo sem os parênteses (F118)."
   },
   {
    "id": "PS1-N39",

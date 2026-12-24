@@ -32,8 +32,8 @@ Estimativas de ordem de grandeza. O ritmo previsto dos livros (cerca de 7 minuto
 | 2 | Plano em etapas | Claude | 20 min | ~15 min | 80–120 mil | Opus 5.5 | feita |
 | 3 | Preparar: arquivo de trabalho por capítulo e ferramentas de recorte, dicionário e montagem; mapa de páginas e índice do Azevedo ficam por capítulo, no glossário | Claude | 30 min | ~25 min | 150–300 mil | Sonnet 5.5 | feita |
 | 4 | Capítulo 1 (51 frases, 397 palavras; Schmidt p. 1 a 4) | Claude | 1 h 30 | ~1 h 40 | 600 mil–1 mi | Opus 5.5 (Fable 5.2 no leitor) | feita |
-| 5 | Walber ajusta o estilo do capítulo 1 | Walber | 20 min | | ~10 mil | | próxima |
-| 6 | Livro 1: capítulos 2 a 62 (37.156 palavras), cerca de 15 lotes | Claude | ~43 h | | 30–55 mi | Opus 5.5 (Fable 5.2 no leitor) | pendente, sessão nova por lote |
+| 5 | Walber ajusta o estilo do capítulo 1 | Walber | 20 min | ~5 min | ~10 mil | | feita (F118) |
+| 6 | Livro 1: capítulos 2 a 62 (37.156 palavras), cerca de 15 lotes | Claude | ~43 h | | 30–55 mi | Opus 5.5 (Fable 5.2 no leitor) | próxima, sessão nova por lote |
 | 7 | Livro 2: capítulos 63 a 101 (39.843 palavras), cerca de 16 lotes | Claude | ~46 h | | 30–60 mi | Opus 5.5 (Fable 5.2 no leitor) | pendente, sessão nova por lote |
 | 8 | Livro 3: capítulos 102 a 135 (31.210 palavras), cerca de 13 lotes | Claude | ~36 h | | 25–45 mi | Opus 5.5 (Fable 5.2 no leitor) | pendente, sessão nova por lote |
 | 9 | Livro 4: capítulos 136 a 148 e pós-escrito (10.386 palavras), cerca de 5 lotes | Claude | ~12 h | | 8–15 mi | Opus 5.5 (Fable 5.2 no leitor) | pendente, sessão nova por lote |
@@ -57,6 +57,7 @@ Avaliar depois, com decisão de Walber: Coptic Dictionary Online, se o Azevedo f
 ## Mudanças
 
 - 24/12/2026, Walber: F114 (baixar o copta do Coptic Scriptorium) e F115 (traduzir agora, em paralelo com o Evangelho de Tomé).
+- 24/12/2026, Walber: F118, estilo do capítulo 1 aprovado sem ajuste.
 - 24/12/2026, Claude: o preparo ficou por capítulo, sem índice geral do Azevedo nem mapa geral de páginas; a página de cada palavra entra no glossário quando é aberta.
 
 ## Lições

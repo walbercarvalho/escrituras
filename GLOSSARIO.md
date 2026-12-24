@@ -2195,7 +2195,7 @@ Copta da edição de Dilley (Coptic Scriptorium), conferido na imagem de Layton.
 
 | Original | Forma no texto | Sentido | Primeira ocorrência | Consulta | Observação |
 |---|---|---|---|---|---|
-| ⲉⲓⲱⲧ | Pai; pai | pai | 33,2 | Azevedo p. 28 / PDF 74 | Maiúscula proposta em Pai vivente e o vosso Pai; minúscula em 36,2-3 (T33-N02). |
+| ⲉⲓⲱⲧ | Pai; pai | pai | 33,2 | Azevedo p. 28 / PDF 74 | Maiúscula em Pai vivente e o vosso Pai, escolhida por Walber (F119; T33-N02); minúscula em 36,2-3. |
 | ⲉⲓⲙⲉ | saber | saber, entender | 33,1 | Azevedo p. 26 / PDF 72 | Também 37,7. |
 | ⲥⲟⲟⲩⲛ | conhecer; saber | conhecer, saber | 32,26-27 | Azevedo p. 91 / PDF 137 | Conhecer com objeto; saber quando segue que (34,26 e 35,34). |
 | ⲙⲛ̄ⲧϩⲏⲕⲉ | pobreza | pobreza | 33,4 | Azevedo p. 155 / PDF 201 |  |
@@ -2242,12 +2242,12 @@ Copta da edição de Dilley (Coptic Scriptorium), conferido na imagem de Layton.
 
 ## Pistis Sophia (Códice Askew), capítulo 1: propostas, 24/12/2026
 
-Copta do Coptic Scriptorium (corpus pistis.sophia, sobre Petermann 1851), conferido na imagem de Schmidt (Brill). Nomes na forma grega transliterada (F13); no leitor fluido entra a forma portuguesa corrente (F44, tabela ferramentas/leitura-fluida/nomes/pistis-sophia.tsv). Azevedo: página impressa = PDF − 46, aberto em imagem. Abbott-Smith: página impressa = PDF − 14, aberto em imagem. Strong grego (AGES 1997): número do verbete e página do PDF, lido pela camada de texto. Palavra grega comum dentro do copta é traduzida, como no Evangelho de Tomé; éon e arconte ficam como termos preservados (F11). Propostas à espera do ajuste de estilo de Walber.
+Copta do Coptic Scriptorium (corpus pistis.sophia, sobre Petermann 1851), conferido na imagem de Schmidt (Brill). Nomes na forma grega transliterada (F13); no leitor fluido entra a forma portuguesa corrente (F44, tabela ferramentas/leitura-fluida/nomes/pistis-sophia.tsv). Azevedo: página impressa = PDF − 46, aberto em imagem. Abbott-Smith: página impressa = PDF − 14, aberto em imagem. Strong grego (AGES 1997): número do verbete e página do PDF, lido pela camada de texto. Palavra grega comum dentro do copta é traduzida, como no Evangelho de Tomé; éon e arconte ficam como termos preservados (F11). Estilo do capítulo aprovado por Walber em 24/12/2026 (F118).
 
 | Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
 |---|---|---|---|---|---|---|
 | ⲓ̅ⲥ̅ (ⲓⲏⲥⲟⲩⲥ) | Iēsous | Iesous (Jesus) | nome pessoal | 1:1 | forma já fixada no Evangelho de Tomé (32,10) | Nomen sacrum; o códice só escreve a abreviatura. |
-| ⲡϣⲟⲣⲡ̅ ⲛ̅ⲧⲱϣ, ⲡϣⲣ̅ⲡ̅ⲧⲱϣ | pshorp ntōsh | a primeira ordenança | ⲧⲱϣ: limitar, determinar, designar; ordenança, destino | 1:3 | Azevedo p. 110 / PDF 156 (ⲧⲱϣ); p. 141 / PDF 187 (ϣⲟⲣⲡ) | Outras traduções possíveis: determinação, limite (PS1-N04). Minúsculas à espera de Walber. |
+| ⲡϣⲟⲣⲡ̅ ⲛ̅ⲧⲱϣ, ⲡϣⲣ̅ⲡ̅ⲧⲱϣ | pshorp ntōsh | a primeira ordenança | ⲧⲱϣ: limitar, determinar, designar; ordenança, destino | 1:3 | Azevedo p. 110 / PDF 156 (ⲧⲱϣ); p. 141 / PDF 187 (ϣⲟⲣⲡ) | Outras traduções possíveis: determinação, limite (PS1-N04). Minúsculas aprovadas (F118). |
 | ⲡϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ | pshorp mmystērion | o primeiro mistério | μυστήριον: segredo, mistério | 1:4 | Strong 3466 / PDF 315 | Palavra grega traduzida. O mesmo que o último e o vigésimo quarto mistério (1:11). |
 | ⲧⲟⲡⲟⲥ | topos | lugar | τόπος: ponto, local, lugar | 1:3 | Strong 5117 / PDF 484 | O Azevedo não traz a palavra (p. 105 / PDF 151). |
 | ⲕⲁⲧⲁⲡⲉⲧⲁⲥⲙⲁ | katapetasma | véu | καταπέτασμα: véu, cortina do Templo | 1:5 | Abbott-Smith p. 237 / PDF 251; Strong 2665 / PDF 251 | O Azevedo não traz a palavra (p. 31 / PDF 77). |
@@ -2281,7 +2281,7 @@ Copta do Coptic Scriptorium (corpus pistis.sophia, sobre Petermann 1851), confer
 | ⲥⲫⲁⲓⲣⲁ | sphaira | esferas | sem verbete; esfera é a mesma palavra | 1:26 | nenhuma na pasta | |
 | ⲥⲱⲧⲏⲣ ⲛ̅ϩⲁⲧⲣⲉⲉⲩ | sōtēr nhatreeu | salvador gêmeo | σωτήρ: salvador; ϩⲁⲧⲣⲉ: gêmeos | 1:32 | Azevedo p. 95 / PDF 141 e p. 148 / PDF 194; Strong 4990 / PDF 470 | Ao pé da letra, salvador de gêmeos (PS1-N26). |
 | ⲁⲗⲟⲩ | alou | menino | criança pequena, rapaz | 1:33 | Azevedo p. 3 / PDF 49 | Masculino no texto. |
-| ϩⲁⲙⲏⲛ | hamēn | améns | amém: certamente, fórmula solene em oração, juramento e maldição | 1:34 | Azevedo p. 3 / PDF 49 (ⲁⲙⲏⲛ, ϩⲁⲙⲏⲛ) | No texto é nome de seres. Parênteses da F11: ponto para Walber (PS1-N38). |
+| ϩⲁⲙⲏⲛ | hamēn | améns | amém: certamente, fórmula solene em oração, juramento e maldição | 1:34 | Azevedo p. 3 / PDF 49 (ⲁⲙⲏⲛ, ϩⲁⲙⲏⲛ) | No texto é nome de seres. Sem os parênteses da F11, como decanos (F118; PS1-N38). |
 | ϣⲏⲛ | shēn | árvores | árvore | 1:35 | Azevedo p. 132 / PDF 178 | |
 | ⲫⲩⲗⲁⲝ | phylax | guarda | φύλαξ: vigia, sentinela | 1:31 | Strong 5441 / PDF 517 | O Azevedo não traz a palavra (p. 122 / PDF 168). |
 | ⲕⲉ | ke | outro; os outros (ⲡⲕⲉ-) | outro, diferente; com artigo, também | 1:36 | Azevedo p. 32 / PDF 78 | ⲡⲕⲉⲥⲁϣϥ̅: os outros sete, ou também os sete (PS1-N37). |
