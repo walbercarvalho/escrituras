@@ -258,7 +258,7 @@ Nenhuma muda o sentido; na última linha os dois restauram a mesma palavra. Fica
 
 <a id="t37-n11"></a>**T37-N11** (37,25-28). Dos dois um. ⲡⲥⲛⲁⲩ, os dois, com artigo, é a mesma expressão de 34,23, e ⲟⲩⲁ, um, também está lá. Lado traduz ⲥⲁ, lado, parte (Azevedo p. 82 / PDF 128), que o copta repete em cada expressão; interior e exterior seguem 32,25-26, onde a palavra lado não aparece.
 
-<a id="t37-n12"></a>**T37-N12** (37,28-31). Macho e mulher. O copta tem ϩⲟⲟⲩⲧ, macho, e não ⲣⲱⲙⲉ, homem, ser humano; e ⲥϩⲓⲙⲉ, mulher. O português guarda a diferença. Um só, em 37,29-30, tem aqui o artigo ⲡⲓ-, o um só, que falta em 33,10; o português não o mostra. Seja macho traduz ⲣ̄-ϩⲟⲟⲩⲧ, fazer-se, ser macho. [nem]: a negação está só no primeiro verbo, e o segundo a continua. A frase começa com para que, no meio de uma série de quando, e volta a quando em 37,31; o português guarda a quebra.
+<a id="t37-n12"></a>**T37-N12** (37,28-31). Macho e mulher. O copta tem ϩⲟⲟⲩⲧ, macho, e não ⲣⲱⲙⲉ, homem, ser humano; e ⲥϩⲓⲙⲉ, mulher. O português guarda a diferença. Um só, em 37,29-30, tem aqui o artigo ⲡⲓ-, o um só, que falta em 33,10; o português não o mostra, por escolha de Walber (F122). Seja macho traduz ⲣ̄-ϩⲟⲟⲩⲧ, fazer-se, ser macho. [nem]: a negação está só no primeiro verbo, e o segundo a continua. A frase começa com para que, no meio de uma série de quando, e volta a quando em 37,31; o português guarda a quebra.
 
 <a id="t37-n13"></a>**T37-N13** (37,31-34). Olhos no lugar de um olho. O copta tem o plural olhos no primeiro membro e o singular nos outros, e assim fica. Uma imagem no lugar de uma imagem vem sem e.
 

@@ -60,4 +60,4 @@ Um agente (Fable 5.2), com brief próprio, releu as páginas 33 a 37 contra o co
 
 - P2, aceita: T37-N07 registra as duas leituras de eles.
 - P3, aceita: sai o segundo quando, que o copta não tem (37,25-26).
-- P4, para Walber, com nota já posta: o artigo de ⲡⲓⲟⲩⲁ ⲟⲩⲱⲧ (T37-N12).
+- P4, decidida por Walber (F122): o texto fica um só, e o artigo de ⲡⲓⲟⲩⲁ ⲟⲩⲱⲧ é explicado em nota (T37-N12).

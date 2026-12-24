@@ -2202,7 +2202,7 @@ Copta da edição de Dilley (Coptic Scriptorium), conferido na imagem de Layton.
 | ϣⲏⲣⲉ ϣⲏⲙ | criancinha | criança pequena | 33,7 | Azevedo p. 132 / PDF 178 | Também 37,1. |
 | ⲕⲟⲩⲉⲓ | pequeno | pequeno, jovem | 33,7 | Azevedo p. 36 / PDF 82 | Também 33,32, 33,35, 37,20 e 37,23. |
 | ⲧⲟⲡⲟⲥ; ⲙⲁ | lugar | lugar | 33,8; 34,28 | Abbott-Smith p. 448 / PDF 462 (τόπος); Azevedo p. 44 / PDF 90 (ⲙⲁ) | Duas palavras com a mesma tradução, registrado. |
-| ⲟⲩⲁ ⲟⲩⲱⲧ | um só | um único, um e o mesmo | 33,10 | Azevedo p. 118 / PDF 164 | Também 37,29-30. |
+| ⲟⲩⲁ ⲟⲩⲱⲧ | um só | um único, um e o mesmo | 33,10 | Azevedo p. 118 / PDF 164 | Também 37,29-30, onde tem artigo, explicado em nota (F122; T37-N12). |
 | ϭⲱⲗⲡ ⲉⲃⲟⲗ | revelar; descobrir | descobrir, revelar | 33,12 | Azevedo p. 184 / PDF 230 | Descobrir em 36,11, com os discípulos por sujeito (T36-N04). |
 | ⲟⲩⲱⲛϩ ⲉⲃⲟⲗ | manifestar-se | revelar, tornar claro, declarar | 33,13 | Azevedo p. 118 / PDF 164 | Separado de ϭⲱⲗⲡ (T33-N06). |
 | ⲙⲁⲑⲏⲧⲏⲥ | discípulo | discípulo | 33,14 | Abbott-Smith p. 275 / PDF 289 |  |
