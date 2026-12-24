@@ -524,3 +524,4 @@ Estante e leitores no ar em https://escrituras-alpha.vercel.app; repositório p�
 - 24/12/2026: estilo do capítulo 1 aprovado por Walber (F118). Seguem os capítulos 2 a 6.
 - 24/12/2026: léxico grego Liddell-Scott-Jones baixado (F120) e consultado para os termos gregos do capítulo 1; três marcas [?] retiradas (espaço, assistentes, decanos); ficam duas no texto (emissões, De que lugar) e duas dúvidas sem marca no REVISAO-PENDENTE.md.
 - 24/12/2026: gramática copta de Steindorff (1904) baixada (F123) e consultada para as formas verbais do capítulo 1: não tinha dito e costumava dizer confirmados, dúvida de análise ps-1-45 fechada; ponto novo aberto sobre a tradução do tempo segundo (ps-1-10), sem marca no texto.
+- 24/12/2026: Walber decidiu manter foi ... que para o tempo segundo no livro inteiro (F124); pendência ps-1-10 fechada.

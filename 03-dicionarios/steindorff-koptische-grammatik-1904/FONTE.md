@@ -38,6 +38,6 @@ O PDF tem 376 páginas e camada de texto. O copta sai ilegível na camada de tex
 
 ## Limites
 
-- Gramática de 1904. A descrição dos tempos segundos como frases com peso no complemento é posterior e não está nela: para Steindorff o perfeito II é um perfeito simples (§ 300). Onde a gramática diverge da análise usada na tradução, a divergência vai em nota e para o REVISAO-PENDENTE.md.
+- Gramática de 1904. A descrição dos tempos segundos como frases com peso no complemento é posterior e não está nela: para Steindorff o perfeito II é um perfeito simples (§ 300). Onde a gramática diverge da análise usada na tradução, a divergência vai em nota e para o REVISAO-PENDENTE.md. Na Pistis Sophia, Walber decidiu manter foi ... que para o tempo segundo no livro inteiro (F124).
 - Os nomes dos tempos são os da época (praesens consuetudinis para o hábito, Zustandssatz para a oração de circunstância).
 - Gramática é referência sujeita a erro e limites (F28).

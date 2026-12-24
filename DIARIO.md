@@ -1521,3 +1521,9 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Atualizados: notas PS1-N09, N12, N18, N32 e N33, análises das frases, cabeçalho, linha de convenções do capítulo no GLOSSARIO.md, REVISAO-PENDENTE.md, CATALOGO.md, PROGRESSO.md, LICOES.md (L141), plano. Capítulo remontado (51 frases, 10 trocas, 39 notas, 0 avisos); estudo e leitor gerados de novo.
 - Não conferido: os demais parágrafos da gramática; o § 469 e os § 505 e seguintes, a que os parágrafos lidos remetem; ⲙ̅ⲡⲩⲗⲏ e ⲛ̅ⲛ̅ⲁϩⲟⲣⲁⲧⲟⲥ.
 - Pendências: lote dos capítulos 2 a 6; nota 23 do vault (F110).
+
+## 24/12/2026: Pistis Sophia, tempo segundo com foi ... que no livro inteiro (F124)
+
+- Walber leu o relato da consulta a Steindorff e respondeu: "mantenha \"foi ... que\" no livro inteiro". Registrado como F124 em DECISOES.md.
+- Atualizados: nota PS1-N12, seção 7 da conferência do capítulo 1, pendência ps-1-10 do REVISAO-PENDENTE.md (decidida), linha de convenções do capítulo no GLOSSARIO.md, FONTE.md da gramática, PROGRESSO.md, plano e nota de passagem. A sessão do lote 2 a 6 foi avisada.
+- Capítulo 1 remontado (51 frases, 10 trocas, 39 notas, 0 avisos). Nenhuma palavra da tradução mudou.

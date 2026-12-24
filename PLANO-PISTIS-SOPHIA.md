@@ -62,6 +62,7 @@ Avaliar depois, com decisão de Walber: Coptic Dictionary Online, se o Azevedo f
 - 24/12/2026, Walber: F118, estilo do capítulo 1 aprovado sem ajuste.
 - 24/12/2026, Walber: F120, baixar o léxico grego Liddell-Scott-Jones do Perseus. Três marcas [?] retiradas do capítulo 1; cerca de 15 min, fora das etapas.
 - 24/12/2026, Walber: F123, baixar a gramática copta de Steindorff (1904). Uma dúvida de análise fechada; uma divergência aberta sobre o tempo segundo; cerca de 20 min, fora das etapas.
+- 24/12/2026, Walber: F124, tempo segundo traduzido por foi ... que no livro inteiro, contra a leitura de passado simples de Steindorff.
 - 24/12/2026, Claude: o preparo ficou por capítulo, sem índice geral do Azevedo nem mapa geral de páginas; a página de cada palavra entra no glossário quando é aberta.
 
 ## Lições

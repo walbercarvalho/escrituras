@@ -111,7 +111,7 @@ Walber autorizou o download (F123). PDF em 03-dicionarios/steindorff-koptische-g
 |---|---|---|---|
 | ⲉⲛⲉⲙ̅ⲡⲉ, ⲛⲉⲙ̅ⲡϥ̅ ... ⲡⲉ (1:18 e as outras) | § 319 e 320, p. 150 e 151 / PDF 176 e 177 | ⲛⲉ, com a variante ⲉⲛⲉ, na frente de ⲙ̅ⲡⲉ- e outros auxiliares, dá pretérito ou mais-que-perfeito; cita a frase 1:18 da Pistis Sophia com a tradução Jesus não tinha dito aos seus discípulos | não tinha dito confirmado; dúvida ps-1-45 fechada nesta parte; PS1-N18 |
 | ⲉϣⲁϥϫⲟⲟⲥ (1:45), ⲉϣⲁⲣⲉ (1:49) | § 302, p. 144 / PDF 170; § 326, p. 153 / PDF 179; § 328, p. 154 / PDF 180 | ϣⲁϥ: ação habitual, no presente e mais raramente no passado; ⲉϣⲁⲣⲉ-: hábito em oração de circunstância, e também em frase independente (exemplo com ⲁⲗⲗⲁ, Mateus 5:15) | costumava dizer mantido; dúvida ps-1-45 fechada; PS1-N33 |
-| ⲛ̅ⲧⲁⲓ̈ⲉⲓ̅ (1:10, 1:45), perfeito II | § 298 a 300, p. 143 / PDF 169 | forma ⲛ̅ⲧⲁ-; sentido de perfeito simples, em narração, com o exemplo ⲛ̅ⲧⲁⲓ̈ⲉⲓ, eu vim | diverge de foi ... que; texto mantido (F118); ponto novo ps-1-10 no REVISAO-PENDENTE.md; PS1-N12 |
+| ⲛ̅ⲧⲁⲓ̈ⲉⲓ̅ (1:10, 1:45), perfeito II | § 298 a 300, p. 143 / PDF 169 | forma ⲛ̅ⲧⲁ-; sentido de perfeito simples, em narração, com o exemplo ⲛ̅ⲧⲁⲓ̈ⲉⲓ, eu vim | diverge de foi ... que; texto mantido (F118); ponto ps-1-10 do REVISAO-PENDENTE.md, fechado por decisão de Walber: foi ... que no livro inteiro (F124); PS1-N12 |
 | ⲡⲓ- em ⲡⲓϣⲟⲣⲡ̅ (1:7) | fim do § 95, p. 46 / PDF 72 | ⲡⲓ-, ϯ-, ⲛⲓ- usados muitas vezes como artigo, com sentido enfraquecido | confirma a PS1-N09 |
 | ⲉⲧⲙ̅ⲙⲁⲩ | § 96, p. 46 / PDF 72 | aquele, com o nome; ao pé da letra, que [está] lá | confirma aquele |
 | ⲁϣ (1:44) | § 97, p. 46 e 47 / PDF 72 e 73 | só interrogativo: quem? o quê? qual? | o [?] de 1:44 fica; PS1-N32 |
