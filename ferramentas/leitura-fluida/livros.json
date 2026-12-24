@@ -121,5 +121,25 @@
     "saida": "tome-leitura-fluida.html",
     "estudo": "tome-leitura.html",
     "sobre": "Versão de leitura do rascunho traduzido do copta do Códice II de Nag Hammadi (edição de Paul Dilley, conferida na imagem da edição de Layton), em andamento e ainda sem aprovação. Nomes na forma portuguesa corrente; na primeira vez em cada página, a forma do texto e o copta entre parênteses. As linhas do códice correm em texto corrido; o número pequeno marca onde cada linha começa, e o número do dito fica entre parênteses onde ele começa. Em cinza, palavras acrescentadas para a frase fechar em português; o ponto de interrogação pequeno marca dúvida aberta. As diferenças com o grego de P. Oxy. 654 estão nas notas da versão de estudo."
+  },
+  {
+    "id": "pistis-sophia",
+    "chave": "ps",
+    "titulo": "Pistis Sophia",
+    "subtitulo": "Códice Askew · Livros I a IV",
+    "original": "ⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ",
+    "lingua": "copta",
+    "prefixo": "Pistis Sophia",
+    "cor": "#3f4f6b",
+    "formato": "versiculos",
+    "unidade": "capítulo",
+    "unidade_plural": "capítulos",
+    "pasta": "05-traducao/codice-askew/01-pistis-sophia",
+    "dados": [
+      "_trabalho/pistis-sophia-*-dados.json"
+    ],
+    "saida": "pistis-sophia-leitura-fluida.html",
+    "estudo": "pistis-sophia-leitura.html",
+    "sobre": "Versão de leitura do rascunho traduzido do copta do Códice Askew (texto digital do Coptic Scriptorium, conferido na imagem da edição de Carl Schmidt), em andamento e ainda sem aprovação. Nomes na forma portuguesa corrente; na primeira vez em cada capítulo, a forma do texto e o copta entre parênteses. Uma frase por linha, com o número da frase da fonte digital. Em cinza, palavras acrescentadas para a frase fechar em português ou supridas pelo editor; o ponto de interrogação pequeno marca dúvida aberta. As notas, as trocas de leitura e as diferenças com o impresso estão na versão de estudo."
   }
 ]

@@ -1,0 +1,69 @@
+# Plano: Pistis Sophia em copta, Códice Askew (F114, F115)
+
+Página do plano: https://claude.ai/artifact/7TqBGdPtkJ5b8cdLwPrhxZ (privada). Dados em plano/pistis-sophia/dados.js; montagem com `montar_plano.py` do modelo em C:/Users/walbe/.claude/modelos/. Ao fim de cada etapa, atualizar os dados, montar, publicar o mesmo arquivo e atualizar este Markdown. Depois de montar, repor na página a linha `<meta name="claude:search" ...>` logo abaixo do título, que o modelo não traz.
+
+## Objetivo
+
+Traduzir direto do copta saídico, em rascunho conferido, a Pistis Sophia inteira (Códice Askew, Biblioteca Britânica Add MS 5114: livros 1 a 4 e pós-escrito, 148 capítulos, 119.506 palavras na fonte), com leitor e balanço. É o maior livro do projeto até aqui.
+
+Pronto quando:
+
+- os 148 capítulos e o pós-escrito estiverem traduzidos pelo método do AGENTS.md (análise, Azevedo com página, conferência palavra por palavra, leitor independente por lote), com o estilo do capítulo 1 aprovado por Walber;
+- cada capítulo estiver conferido contra a imagem da Brill (texto de Schmidt), com a página de Schmidt anotada e as diferenças de leitura registradas (F37);
+- os termos coptas forem os mesmos do Evangelho de Tomé no GLOSSARIO.md, sem duas formas para a mesma palavra;
+- glossário, REVISAO-PENDENTE, leitor do livro e estante estiverem gerados a cada lote, e DIARIO, PROGRESSO, LICOES e balanço escritos, com commit por lote.
+
+## Escopo
+
+Dentro: capítulos 1 a 148 e pós-escrito, no texto digital do Coptic Scriptorium sobre o Projeto Marcion, que segue Petermann 1851 (CC-BY 4.0, F114), conferido nas imagens da edição Brill de Schmidt e MacDermot; o capítulo como unidade, com a frase numerada da fonte dentro dele; lotes de até cinco capítulos e cerca de 2.500 palavras; os salmos e as Odes de Salomão citados, como estão no copta do códice; nomes e termos pelo GLOSSARIO.md, alinhados com o Evangelho de Tomé; leitor (F45) e estante a cada lote.
+
+Fora: Livros de Jeú e Texto sem Título (Códice Bruce, copta só em imagem, na fila); a tradução e as notas inglesas de MacDermot e as inglesas antigas que vêm dentro do arquivo (Mead, Horner), que só servem para achar omissão (F15); edição crítica própria (onde Petermann e Schmidt divergem, a diferença vai em nota); sistema de validação das dúvidas (F28).
+
+Fontes: 01-fontes/copta-outros/coptic-scriptorium-pistis-sophia/FONTE.md.
+
+## Etapas
+
+Estimativas de ordem de grandeza. O ritmo previsto dos livros (cerca de 7 minutos por 100 palavras da fonte) vem do tempo real da busca e da amostra deste livro e da página 32 do Evangelho de Tomé; o capítulo 1 levou cerca de 2 horas com as ferramentas feitas na hora, e a previsão dos livros se refaz depois do primeiro lote. As contagens de palavras da fonte são de partes de palavra e sinais (911 no capítulo 1, para 397 palavras escritas).
+
+| Nº | Etapa | Quem | Previsto | Real | Tokens | Modelo | Estado |
+|---|---|---|---|---|---|---|---|
+| 0 | Busca da edição digital, download (F114) e amostra contra a Brill | os dois | sem previsão | ~15 min | ~300 mil | Opus 5.5 | feita |
+| 1 | Decisão de traduzir agora (F115) | Walber | sem previsão | ~2 min | | | feita |
+| 2 | Plano em etapas | Claude | 20 min | ~15 min | 80–120 mil | Opus 5.5 | feita |
+| 3 | Preparar: arquivo de trabalho por capítulo e ferramentas de recorte, dicionário e montagem; mapa de páginas e índice do Azevedo ficam por capítulo, no glossário | Claude | 30 min | ~25 min | 150–300 mil | Sonnet 5.5 | feita |
+| 4 | Capítulo 1 (51 frases, 397 palavras; Schmidt p. 1 a 4) | Claude | 1 h 30 | ~1 h 40 | 600 mil–1 mi | Opus 5.5 (Fable 5.2 no leitor) | feita |
+| 5 | Walber ajusta o estilo do capítulo 1 | Walber | 20 min | | ~10 mil | | próxima |
+| 6 | Livro 1: capítulos 2 a 62 (37.156 palavras), cerca de 15 lotes | Claude | ~43 h | | 30–55 mi | Opus 5.5 (Fable 5.2 no leitor) | pendente, sessão nova por lote |
+| 7 | Livro 2: capítulos 63 a 101 (39.843 palavras), cerca de 16 lotes | Claude | ~46 h | | 30–60 mi | Opus 5.5 (Fable 5.2 no leitor) | pendente, sessão nova por lote |
+| 8 | Livro 3: capítulos 102 a 135 (31.210 palavras), cerca de 13 lotes | Claude | ~36 h | | 25–45 mi | Opus 5.5 (Fable 5.2 no leitor) | pendente, sessão nova por lote |
+| 9 | Livro 4: capítulos 136 a 148 e pós-escrito (10.386 palavras), cerca de 5 lotes | Claude | ~12 h | | 8–15 mi | Opus 5.5 (Fable 5.2 no leitor) | pendente, sessão nova por lote |
+| 10 | Conferência final por script e uniformidade dos termos | Claude | 2 h | | 0,5–1 mi | Sonnet 5.5 | pendente |
+| 11 | Balanço, lições, registros, nota do vault e commit | Claude | 1 h | | 200–400 mil | Opus 5.5 | pendente |
+| 12 | Aprovação de Walber | Walber | a critério dele | | | | pendente |
+
+Total previsto do que falta: cerca de 143 horas de trabalho do agente e de 100 a 180 milhões de tokens.
+
+## Ferramentas
+
+- Python 3.14 com PyMuPDF (.etapa0-deps): extração, imagens das páginas, contagens.
+- Fonte: 01-fontes/copta-outros/coptic-scriptorium-pistis-sophia (28 arquivos TEI, com lema e classe de cada palavra).
+- Conferência: 01-fontes/copta-outros/Pistis Sophia.pdf (Brill). O número de Schmidt vem no alto da página copta; a página copta fica uma página do PDF antes da inglesa.
+- Azevedo (saídico), aberto em imagem; página impressa = PDF menos 46. Abbott-Smith para as palavras gregas; página impressa = PDF menos 14.
+- Gerador do leitor (ferramentas/leitura-fluida), no fim de cada lote.
+- Leitor independente: um subagente por vez (F109, L088).
+
+Avaliar depois, com decisão de Walber: Coptic Dictionary Online, se o Azevedo falhar em verbetes; Petermann 1851 em imagem, se as diferenças contra Schmidt pesarem no sentido; um léxico grego fora do Novo Testamento (Liddell-Scott-Jones, domínio público) e uma gramática copta saídica de domínio público, que faltaram no capítulo 1 (F14).
+
+## Mudanças
+
+- 24/12/2026, Walber: F114 (baixar o copta do Coptic Scriptorium) e F115 (traduzir agora, em paralelo com o Evangelho de Tomé).
+- 24/12/2026, Claude: o preparo ficou por capítulo, sem índice geral do Azevedo nem mapa geral de páginas; a página de cada palavra entra no glossário quando é aberta.
+
+## Lições
+
+- Listar o repositório antes de buscar na web: a lista de pastas do Coptic Scriptorium mostrou pistis-sophia; a busca na web não.
+- Edição declarada no cabeçalho não é a edição do texto: o cabeçalho cita Petermann e Schmidt, a nota diz Marcion sobre Petermann, e a amostra confirmou diferenças.
+- Na Brill, o número de Schmidt vem no alto da página copta; o do pé é o da Brill.
+- A contagem de palavras do corpus é de partes de palavra: 911 unidades e 397 palavras escritas no capítulo 1.
+- O leitor independente derrubou notas, não tradução: um verbete dado como ausente estava no Abbott-Smith, uma nota de aparato estava ligada à linha errada e uma troca mudava o número.
+- Registros compartilhados com outra sessão: reler o fim do arquivo antes de gravar e levar só o próprio trecho no commit.

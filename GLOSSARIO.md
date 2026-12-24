@@ -2239,3 +2239,54 @@ Copta da edição de Dilley (Coptic Scriptorium), conferido na imagem de Layton.
 | ⲉⲡⲓⲥⲧⲏⲙⲱⲛ | entendido | conhecedor, entendido | 37,16-17 | Abbott-Smith p. 174 / PDF 188 |  |
 | ⲥⲁ | lado | lado, parte | 37,26 | Azevedo p. 82 / PDF 128 | T37-N11. |
 | ϩⲓⲕⲱⲛ | imagem | imagem | 37,34 | Abbott-Smith p. 131 / PDF 145 (εἰκών) |  |
+
+## Pistis Sophia (Códice Askew), capítulo 1: propostas, 24/12/2026
+
+Copta do Coptic Scriptorium (corpus pistis.sophia, sobre Petermann 1851), conferido na imagem de Schmidt (Brill). Nomes na forma grega transliterada (F13); no leitor fluido entra a forma portuguesa corrente (F44, tabela ferramentas/leitura-fluida/nomes/pistis-sophia.tsv). Azevedo: página impressa = PDF − 46, aberto em imagem. Abbott-Smith: página impressa = PDF − 14, aberto em imagem. Strong grego (AGES 1997): número do verbete e página do PDF, lido pela camada de texto. Palavra grega comum dentro do copta é traduzida, como no Evangelho de Tomé; éon e arconte ficam como termos preservados (F11). Propostas à espera do ajuste de estilo de Walber.
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ⲓ̅ⲥ̅ (ⲓⲏⲥⲟⲩⲥ) | Iēsous | Iesous (Jesus) | nome pessoal | 1:1 | forma já fixada no Evangelho de Tomé (32,10) | Nomen sacrum; o códice só escreve a abreviatura. |
+| ⲡϣⲟⲣⲡ̅ ⲛ̅ⲧⲱϣ, ⲡϣⲣ̅ⲡ̅ⲧⲱϣ | pshorp ntōsh | a primeira ordenança | ⲧⲱϣ: limitar, determinar, designar; ordenança, destino | 1:3 | Azevedo p. 110 / PDF 156 (ⲧⲱϣ); p. 141 / PDF 187 (ϣⲟⲣⲡ) | Outras traduções possíveis: determinação, limite (PS1-N04). Minúsculas à espera de Walber. |
+| ⲡϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ | pshorp mmystērion | o primeiro mistério | μυστήριον: segredo, mistério | 1:4 | Strong 3466 / PDF 315 | Palavra grega traduzida. O mesmo que o último e o vigésimo quarto mistério (1:11). |
+| ⲧⲟⲡⲟⲥ | topos | lugar | τόπος: ponto, local, lugar | 1:3 | Strong 5117 / PDF 484 | O Azevedo não traz a palavra (p. 105 / PDF 151). |
+| ⲕⲁⲧⲁⲡⲉⲧⲁⲥⲙⲁ | katapetasma | véu | καταπέτασμα: véu, cortina do Templo | 1:5 | Abbott-Smith p. 237 / PDF 251; Strong 2665 / PDF 251 | O Azevedo não traz a palavra (p. 31 / PDF 77). |
+| ϩⲟⲩⲛ (ⲙ̅ⲡϩⲟⲩⲛ ⲛ̅, ⲙ̅ⲫⲟⲩⲛ ⲛ̅) | houn | no interior de | interior, parte de dentro | 1:5 | consulta do Evangelho de Tomé: Azevedo p. 163 / PDF 209, não reaberta | Mesma tradução do Tomé (interior). |
+| ⲭⲱⲣⲏⲙⲁ | chōrēma | espaço [?] | χωρέω: dar espaço, conter; χώρα: terra, região, espaço de território | 1:7 | Strong 5562 e 5561 / PDF 530; Azevedo p. 123 / PDF 169 (ⲭⲱⲣⲁ) | Sem verbete próprio na pasta; [?] até a consulta a um léxico grego mais amplo. |
+| ϩⲁⲧⲉϩⲏ | hatehē | antes de | na frente de, diante de | 1:7 | Azevedo p. 145 / PDF 191 e p. 151 / PDF 197 | Guarda lugar e ordem. |
+| ⲉⲓⲛⲉ | eine | semelhança | semelhança, aspecto, forma | 1:8 | Azevedo p. 26 / PDF 72 | ⲙ̅ⲡⲓⲛⲉ: na semelhança ou da semelhança (PS1-N10). |
+| ϭⲣⲟⲟⲙⲡⲉ | chroompe | pomba | pomba, pombo | 1:8 | Azevedo p. 183 / PDF 229 | |
+| ⲉⲓⲙⲉ; ⲛⲟⲓ̈ | eime; noi | saber; compreender | saber, entender; νοέω, compreender | 1:12 | Azevedo p. 26 / PDF 72; Strong 3539 / PDF 322 | Duas palavras, duas traduções. |
+| ⲕⲉⲫⲁⲗⲏ; ⲁⲡⲉ | kephalē; ape | cabeça | cabeça | 1:13; 1:14 | Strong 2776 / PDF 261; Azevedo p. 6 / PDF 52 | Palavra grega e palavra copta com a mesma tradução, registrado (PS1-N14). |
+| ⲡⲧⲏⲣϥ̅; ⲛⲓⲡⲧⲏⲣϥ̅ | ptērf; niptērf | o Todo; os Todos | o todo, tudo | 1:13; 1:49 | forma já fixada no Evangelho de Tomé (F116) | Plural com ⲛⲓ- em 1:49. |
+| ϫⲱⲕ | jōk | consumação | terminar, completar, cumprir; acabamento, fim; total | 1:15 | Azevedo p. 174 / PDF 220 | Outras traduções possíveis: completude, acabamento. Plenitude fica para πλήρωμα. |
+| ⲕⲱⲧⲉ ⲉ | kōte e | rodear | andar em volta, cercar | 1:16 | Azevedo p. 38 / PDF 84 | |
+| ⲭⲁⲣⲁⲅⲙⲏ | charagmē | marcas | χάραγμα: marca impressa ou gravada | 1:16 | Abbott-Smith p. 479 / PDF 493 e Strong 5480 / PDF 522 (χάραγμα) | Os dicionários da pasta só têm a forma χάραγμα. Outras traduções possíveis: incisões, impressões. |
+| ⲡⲛⲟϭ ⲛ̅ⲟⲩⲟⲉⲓⲛ | pnoch nouoein | a grande luz | ⲟⲩⲟⲉⲓⲛ: luz | 1:16 | Azevedo p. 116 / PDF 162 | Masculino em copta (o grande de luz). |
+| ⲡⲁⲣⲁⲥⲧⲁⲧⲏⲥ | parastatēs | assistentes [?] | παρίστημι: ficar ao lado, estar à mão, ajudar | 1:17 | Strong 3936 / PDF 364 (παρίστημι) | Sem verbete próprio na pasta; [?] até a consulta a um léxico grego mais amplo. |
+| ⲡⲉⲑⲏⲥⲁⲩⲣⲟⲥ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ | pethēsauros mpouoein | o tesouro da luz | θησαυρός: depósito, tesouro | 1:17 | Strong 2344 / PDF 220 | No texto é um lugar. |
+| ⲥⲱⲣ ⲉⲃⲟⲗ | sōr ebol | extensão; estender | espalhar, estender, distribuir; o estender, a disposição | 1:18 | Azevedo p. 95 / PDF 141 | Outra tradução possível: disposição. |
+| ⲡⲛⲟϭ ⲛ̅ⲁϩⲟⲣⲁⲧⲟⲥ | pnoch nahoratos | o grande invisível | ἀόρατος: invisível | 1:18 | Strong 517 / PDF 49 | |
+| ⲧⲣⲓⲇⲩⲛⲁⲙⲓⲥ | tridynamis | de tríplice poder | τρι-, três; δύναμις, força, poder | 1:19 | Strong 1411 / PDF 132 (δύναμις) | Sem verbete próprio na pasta. |
+| ⲁⲓⲱⲛ | aiōn | éons (ⲁⲓⲱⲛ, "eras, mundos") | αἰών: era, tempo sem fim, mundo | 1:20 | Strong 165 / PDF 17 | Termo preservado na forma portuguesa (F11): no texto são regiões e os seres delas. |
+| ⲧⲁⲝⲓⲥ | taxis | ordem | τάξις: ordem, arranjo, posto | 1:20 | Azevedo p. 99 / PDF 145; Abbott-Smith p. 439 / PDF 453 | |
+| ⲡⲣⲟⲃⲟⲗⲏ, pl. ⲡⲣⲟⲃⲟⲗⲟⲟⲩⲉ | probolē | emissões [?] | προβάλλω: lançar para a frente, fazer brotar | 1:21 | Strong 4261 / PDF 396 (προβάλλω) | Sem verbete próprio na pasta; a tradução corrente é emanações; [?] até a consulta a um léxico grego mais amplo. |
+| ⲁⲅⲉⲛⲛⲏⲧⲟⲥ; ⲁⲩⲧⲟⲅⲉⲛⲏⲥ; ⲅⲉⲛⲛⲏⲧⲟⲥ | agennētos; autogenēs; gennētos | não gerados; autogerados; gerados | γεννητός: nascido, gerado | 1:22; 1:23 | Strong 1084 e 1080 / PDF 101 | Os dois primeiros sem verbete próprio na pasta. |
+| ⲫⲱⲥⲧⲏⲣ | phōstēr | luminares | φωστήρ: o que ilumina, luminar | 1:23 | Strong 5458 / PDF 519 | |
+| ⲭⲱⲣⲓⲥⲥⲩⲛⲍⲩⲅⲟⲥ | chōrissynzygos | sem consorte | χωρίς, sem; σύζυγος, posto no mesmo jugo, companheiro | 1:23 | Azevedo p. 123 / PDF 169; Strong 5565 / PDF 531 e 4805 / PDF 451 | |
+| ⲁⲣⲭⲱⲛ | archōn | arcontes (ⲁⲣⲭⲱⲛ, "governantes") | ἄρχων: primeiro em posto ou poder, chefe, governante | 1:24 | Strong 758 / PDF 71 | Termo preservado na forma portuguesa (F11): nome de uma classe de seres. |
+| ⲉⲝⲟⲩⲥⲓⲁ | exousia | autoridades | ἐξουσία: autoridade, poder | 1:24 | Strong 1849 / PDF 172 | |
+| ⲇⲉⲕⲁⲛⲟⲥ | dekanos | decanos [?] | sem verbete; δέκα: dez | 1:26 | Strong 1176 / PDF 110 (δέκα); o Azevedo não traz a palavra (p. 16 / PDF 62) | [?] até a consulta a um léxico grego mais amplo. |
+| ⲗⲓⲧⲟⲩⲣⲅⲟⲥ | litourgos | ministros | λειτουργός: servidor público, ministro | 1:26 | Strong 3011 / PDF 282 | |
+| ⲥⲫⲁⲓⲣⲁ | sphaira | esferas | sem verbete; esfera é a mesma palavra | 1:26 | nenhuma na pasta | |
+| ⲥⲱⲧⲏⲣ ⲛ̅ϩⲁⲧⲣⲉⲉⲩ | sōtēr nhatreeu | salvador gêmeo | σωτήρ: salvador; ϩⲁⲧⲣⲉ: gêmeos | 1:32 | Azevedo p. 95 / PDF 141 e p. 148 / PDF 194; Strong 4990 / PDF 470 | Ao pé da letra, salvador de gêmeos (PS1-N26). |
+| ⲁⲗⲟⲩ | alou | menino | criança pequena, rapaz | 1:33 | Azevedo p. 3 / PDF 49 | Masculino no texto. |
+| ϩⲁⲙⲏⲛ | hamēn | améns | amém: certamente, fórmula solene em oração, juramento e maldição | 1:34 | Azevedo p. 3 / PDF 49 (ⲁⲙⲏⲛ, ϩⲁⲙⲏⲛ) | No texto é nome de seres. Parênteses da F11: ponto para Walber (PS1-N38). |
+| ϣⲏⲛ | shēn | árvores | árvore | 1:35 | Azevedo p. 132 / PDF 178 | |
+| ⲫⲩⲗⲁⲝ | phylax | guarda | φύλαξ: vigia, sentinela | 1:31 | Strong 5441 / PDF 517 | O Azevedo não traz a palavra (p. 122 / PDF 168). |
+| ⲕⲉ | ke | outro; os outros (ⲡⲕⲉ-) | outro, diferente; com artigo, também | 1:36 | Azevedo p. 32 / PDF 78 | ⲡⲕⲉⲥⲁϣϥ̅: os outros sete, ou também os sete (PS1-N37). |
+| ϩⲁⲡⲗⲱⲥ | haplōs | simplesmente | ἁπλῶς: de modo simples, sinceramente | 1:41 | Abbott-Smith p. 47 / PDF 61; Azevedo p. 147 / PDF 193 (ϩⲁⲡⲗⲟⲩⲥ) | As traduções de apoio leem em geral. |
+| ⲉⲧⲃⲉ | etbe | sobre; por causa de | por causa de; a respeito de | 1:16; 1:43 | Azevedo p. 21 / PDF 67 | Sobre com o assunto de dizer; por causa de com disto (PS1-N31). |
+| ⲡⲗⲏⲣⲱⲙⲁ | plērōma | plenitude | πλήρωμα: o que enche, o que está cheio, plenitude | 1:48 | Strong 4138 / PDF 384 | Passou ao português como pleroma; aqui traduzida. |
+
+Convenções fixadas no capítulo 1 (PS1-N11, PS1-N16): ϫⲱ ⲙ̅ⲙⲟⲥ ... ϫⲉ não traduz o anúncio da fala; ⲙⲛ̅ entre nomes é e; ⲁⲩⲱ ⲙⲛ̅ é e mais (Azevedo p. 50 / PDF 96). Marca [?] nas palavras gregas sem verbete: critério na PS1-N09.

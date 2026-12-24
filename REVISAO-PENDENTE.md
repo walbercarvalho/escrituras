@@ -1046,3 +1046,16 @@ Material: Evangelho de Tomé, Códice II de Nag Hammadi, texto digital de Dilley
 |---|---|---|---|---|
 | tome-34-13 | 34,12-13, ⲁϥ-ⲉⲓ ⲛ̄ⲥⲉ ⲉⲥⲟⲧⲉ | Veio a sessenta por medida [?]: ⲥⲟⲧⲉ não tem no Azevedo sentido de medida (p. 91 / PDF 137, três remissões); o verbo ⲁϥⲉⲓ ⲛ̄ pode estar corrompido (aparato de Layton, p. 56 / PDF 61). | [tome-34.md, T34-N05](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-34.md#t34-n05) | Aberta |
 | tome-35-14 | 35,13-14, ⲛ̄ⲥⲣⲱϩⲕ | E vos queimará: o verbo está no feminino, e fogo é masculino; Layton marca o ponto como corrompido (p. 58 / PDF 63). O português não muda. | [tome-35.md, T35-N06](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-35.md#t35-n06) | Aberta |
+
+## Pistis Sophia (Códice Askew), capítulo 1, 24/12/2026
+
+Material: Pistis Sophia, Códice Askew, texto-base do Coptic Scriptorium conferido na imagem de Schmidt (F114). Capítulo 1 em rascunho conferido. As cinco primeiras linhas têm [?] no texto; a sexta é dúvida de análise, sem marca no texto, porque as palavras da tradução não mudam.
+
+| Identificação | Passagem | O que revisar | Nota da entrega | Estado |
+|---|---|---|---|---|
+| ps-1-7 | 1:7, ⲭⲱⲣⲏⲙⲁ | espaço [?]: χώρημα não tem verbete nos dicionários da pasta; o sentido vem de χωρέω (Strong 5562) e de χώρα (Azevedo p. 123; Strong 5561). Conferir num léxico grego mais amplo. | [pistis-sophia-001.md, PS1-N09](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-001.md#ps1-n09) | Aberta |
+| ps-1-17 | 1:17 e 1:37, ⲡⲁⲣⲁⲥⲧⲁⲧⲏⲥ | assistentes [?]: παραστάτης sem verbete na pasta; o sentido vem de παρίστημι (Strong 3936). Conferir num léxico grego mais amplo. | [pistis-sophia-001.md, PS1-N17](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-001.md#ps1-n17) | Aberta |
+| ps-1-21 | 1:21 e 1:29, ⲡⲣⲟⲃⲟⲗⲟⲟⲩⲉ | emissões [?]: προβολή sem verbete na pasta; o sentido vem de προβάλλω (Strong 4261); a tradução corrente é emanações. Conferir num léxico grego mais amplo. | [pistis-sophia-001.md, PS1-N21](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-001.md#ps1-n21) | Aberta |
+| ps-1-26 | 1:26, ⲇⲉⲕⲁⲛⲟⲥ | decanos [?]: δεκανός sem verbete na pasta; fica a forma portuguesa da própria palavra. Conferir o sentido num léxico grego mais amplo. | [pistis-sophia-001.md, PS1-N23](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-001.md#ps1-n23) | Aberta |
+| ps-1-44 | 1:44, ϩⲛ̅ⲁϣ ⲛ̅ⲧⲟⲡⲟⲥ | De que [?] lugar eu saí: ⲁϣ é interrogativo no Azevedo (p. 8); as duas traduções de apoio leem tal e tal lugar, como afirmação, uso que o Azevedo não registra. | [pistis-sophia-001.md, PS1-N32](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-001.md#ps1-n32) | Aberta |
+| ps-1-45 | 1:45 e 1:49, ⲉϣⲁϥϫⲟⲟⲥ, ⲉϣⲁⲣⲉ; 1:18, 1:28, 1:37 e 1:44, ⲉⲛⲉⲙ̅ⲡⲉ | costumava dizer; não tinha dito: a função do ⲉ na frente do hábito e do pretérito não foi conferida (circunstância ou tempo segundo); não há gramática copta na pasta. | [pistis-sophia-001.md, PS1-N33](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-001.md#ps1-n33) | Aberta |

@@ -1,0 +1,10 @@
+{
+ "material": "Pistis Sophia",
+ "testemunho": "Códice Askew (Londres, British Library, Add MS 5114)",
+ "livro": "Pistis Sophia (nome tradicional do tratado), Livro I. O manuscrito não põe título no começo do Livro I; a divisão em capítulos é dos editores.",
+ "trecho": "capítulo 1, frases 1:1 a 1:51 (numeração da fonte digital). Em Schmidt: p. 1, l. 1, a p. 4, l. 11. Páginas do códice ⲁ a ⲇ; pelo impresso ampliado, a segunda coluna de ⲁ começa dentro de 1:11 (depois de ⲉⲧⲉ ⲛ̅ⲧⲟϥ ⲡⲉ; Schmidt p. 1, l. 12), a página ⲃ dentro de 1:18 (depois de ⲙ̅ⲡⲥⲱⲣ ⲉⲃⲟⲗ; p. 2, l. 7), a segunda coluna de ⲃ depois do ⲁⲩⲱ de 1:27 (p. 2, l. 18), a página ⲅ no fim de 1:34 (p. 3, l. 6), a segunda coluna de ⲅ dentro de 1:41 (p. 3, l. 17) e a página ⲇ dentro de 1:48 (p. 4, l. 5); as marcas de coluna da fonte digital ficam uma frase antes e são aproximadas.",
+ "fonte": "01-fontes/copta-outros/coptic-scriptorium-pistis-sophia/ (Coptic Scriptorium, corpus pistis.sophia 6.2.0, CC-BY 4.0; texto do Marcion Project sobre a edição de Petermann, 1851; F114), arquivo do capítulo 1. Extração: _trabalho/extrair.py, 51 frases; 397 palavras como a fonte as escreve e 32 sinais de pontuação (911 unidades na análise morfológica da fonte).",
+ "conferencia": "Schmidt e MacDermot, Pistis Sophia (Brill, Nag Hammadi Studies 9), copta de Schmidt p. 1 a 4 / PDF 22, 24, 26 e 28, lido em imagem, palavra por palavra, com o aparato; linhas das diferenças ampliadas a 400 dpi (F37). Traduções de apoio, só depois do português pronto: a inglesa antiga embutida na fonte digital e a de MacDermot (PDF 23, 25, 27 e 29).",
+ "data": "24/12/2026",
+ "estado": "rascunho conferido contra o impresso e relido por leitor independente (32 propostas, cada uma conferida antes de entrar); aguarda o ajuste de estilo de Walber (primeira unidade do livro); dúvidas [?] pendentes (F28)."
+}

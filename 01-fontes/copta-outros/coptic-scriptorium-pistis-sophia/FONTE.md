@@ -21,14 +21,14 @@
 
 ## Conferência de amostra contra a imagem da Brill (24/12/2026)
 
-Imagem: Pistis Sophia.pdf (Schmidt e MacDermot, Brill, 1978), páginas renderizadas a 170 dpi. A página copta fica uma página do PDF antes da inglesa correspondente.
+Imagem: Pistis Sophia.pdf (Schmidt e MacDermot, Brill, 1978), páginas renderizadas a 170 dpi. A página copta fica uma página do PDF antes da inglesa correspondente. O número de Schmidt vem no alto da página copta; o número no pé é o da Brill.
 
-Amostra 1: capítulo 1, frases 1 a 14 do corpus, contra a página 2 de Schmidt, linhas 1 a 16 (PDF 22).
+Amostra 1: capítulo 1, frases 1 a 14 do corpus, contra a página 1 de Schmidt, linhas 1 a 16 (página 2 da Brill, PDF 22).
 - Todas as palavras presentes e na mesma ordem.
 - 1 diferença de letra: linha 4 de Schmidt, a Brill imprime ⲙ̅ⲡϣⲣ̅ⲡ̅-ⲧⲱϣ; o corpus traz ⲛ̅ⲛ̅ϣⲣ̅ⲡ̅ⲧⲱϣ.
 - 5 traços supralineares ausentes no corpus (por exemplo ϣⲁⲛⲧⲟⲡⲟⲥ por ϣⲁ ⲛ̅ⲧⲟⲡⲟⲥ, ⲙⲡⲕⲁⲧⲁⲡⲉⲧⲁⲥⲙⲁ por ⲙ̅ⲡⲕⲁⲧⲁⲡⲉⲧⲁⲥⲙⲁ) e 1 divisão de palavra diferente (ⲉⲧϩⲁⲧⲉ ϩⲏ por ⲉⲧϩⲁⲧⲉϩⲏ).
 
-Amostra 2: capítulo 136, frases 1 a 9 do corpus, contra a página 353 de Schmidt, linhas 1 a 25 (PDF 726).
+Amostra 2: capítulo 136, frases 1 a 9 do corpus, contra a página 353 de Schmidt, linhas 1 a 25 (página 706 da Brill, PDF 726).
 - Todas as palavras presentes e na mesma ordem, com três diferenças:
   - linha 1: a Brill imprime ⲛ̅ⲧⲉⲣⲟⲩⲥ⳨ⲟⲩ, com o sinal da cruz (⳨) dentro do verbo; o corpus traz ⲛ̅ⲧⲉⲣⲟⲩⲥⲟⲩ̅, sem o sinal;
   - linha 2: a Brill imprime ⲛⲉⲧⲙⲟⲟⲩⲧ; o corpus traz ⲛⲉⲧⲙⲟⲟⲧ;
