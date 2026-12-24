@@ -237,7 +237,7 @@ A diferença de 36,15 não muda o sentido: é a mesma palavra, com uma letra que
 
 <a id="t36-n01"></a>**T36-N01** (35,36-36,3). Contra. ⲉϫⲛ̄ é sobre, e assim foi traduzido em 35,33 e 35,35; aqui, entre três e dois, pai e filho, depois de guerra, o sentido é contra. O copta repete a preposição em cada par, e o português também.
 
-<a id="t36-n02"></a>**T36-N02** (36,4-5). Ficarão de pé, sendo solitários. ⲱϩⲉ ⲉⲣⲁⲧ= é pôr-se de pé, estar de pé, permanecer (Azevedo p. 127 / PDF 173); a mesma expressão volta em 36,15. Solitários traduz ⲙⲟⲛⲁⲭⲟⲥ, palavra grega μοναχός, da família de μόνος, só, solitário (Abbott-Smith p. 296 / PDF 310; o dicionário não tem μοναχός). O Azevedo dá monge (p. 51 / PDF 97), sentido que a palavra tem no copta cristão; aqui fica o sentido de base, porque o dito fala de quem se separa da casa, e o texto não descreve um monge. A escolha fica aberta para Walber.
+<a id="t36-n02"></a>**T36-N02** (36,4-5). Ficarão de pé, sendo solitários. ⲱϩⲉ ⲉⲣⲁⲧ= é pôr-se de pé, estar de pé, permanecer (Azevedo p. 127 / PDF 173); a mesma expressão volta em 36,15. Solitários traduz ⲙⲟⲛⲁⲭⲟⲥ, palavra grega μοναχός, da família de μόνος, só, solitário (Abbott-Smith p. 296 / PDF 310; o dicionário não tem μοναχός). O Azevedo dá monge (p. 51 / PDF 97), sentido que a palavra tem no copta cristão; aqui fica o sentido de base, porque o dito fala de quem se separa da casa, e o texto não descreve um monge. Forma escolhida por Walber (F117).
 
 <a id="t36-n03"></a>**T36-N03** (36,5-9). O que olho não viu. Olho, ouvido e mão vêm sem artigo em copta, e o português os deixa assim. Homem também vem sem artigo em copta. Não subiu ao coração de homem: ⲉⲓ ⲉϩⲣⲁⲓ̈ ϩⲓ é vir para cima sobre; coração, ϩⲏⲧ, é também mente (Azevedo p. 151 / PDF 197).
 

@@ -56,7 +56,7 @@ The Nag Hammadi Library in English, tradução de Lambdin, p. 128-129 / PDF 144-
 
 ## 8. Dúvidas [?]
 
-Nenhuma marcada no texto. A forma portuguesa de ⲙⲟⲛⲁⲭⲟⲥ fica para Walber (T36-N02).
+Nenhuma marcada no texto. A forma portuguesa de ⲙⲟⲛⲁⲭⲟⲥ, solitário, foi escolhida por Walber (F117, T36-N02).
 
 ## 9. Leitor independente
 

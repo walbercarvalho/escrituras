@@ -1478,6 +1478,7 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Leitores: tome-leitura.html e tome-leitura-fluida.html gerados; os dos outros seis livros saíram idênticos (L104). Na releitura do leitor apareceram dois defeitos, corrigidos: o nome composto e o hífen no fim da linha (L137).
 - gerar_md.py: a frase que fecha a lista de diferenças passa a vir dos dados da página; tome-32.md saiu idêntico.
 - Pendências para Walber: maiúscula em Pai (33,2; 35,31); solitários para ⲙⲟⲛⲁⲭⲟⲥ (36,4-5); qual forma do copta mostrar em 34,15, 34,24-25, 35,2 e 36,15, a de Dilley ou a de Layton; mostrar ou não o artigo de ⲡⲓⲟⲩⲁ ⲟⲩⲱⲧ, o um só (37,29-30). Em REVISAO-PENDENTE: 34,13 e 35,14.
+- Resposta de Walber no mesmo dia: solitários em 36,4-5 (F117). As outras três perguntas continuam abertas.
 
 ## 24/12/2026: Pistis Sophia, plano e capítulo 1 (parada para o estilo)
 

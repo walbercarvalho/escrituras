@@ -2226,7 +2226,7 @@ Copta da edição de Dilley (Coptic Scriptorium), conferido na imagem de Layton.
 | ϫⲱϩⲙ̄ | contaminar | contaminar | 35,25 | Azevedo p. 176 / PDF 222 |  |
 | ϫⲡⲟ | gerar | gerar, adquirir | 35,16 | Azevedo p. 173 / PDF 219 | Também 35,28. |
 | ⲟⲩⲱϣⲧ | adorar | saudar, adorar | 35,30 | Azevedo p. 120 / PDF 166 |  |
-| ⲙⲟⲛⲁⲭⲟⲥ | solitário | só, solitário; no copta cristão, monge | 36,4-5 | Azevedo p. 51 / PDF 97 (monge); Abbott-Smith p. 296 / PDF 310 (μόνος; sem verbete μοναχός) | Forma à espera de Walber (T36-N02). |
+| ⲙⲟⲛⲁⲭⲟⲥ | solitário | só, solitário; no copta cristão, monge | 36,4-5 | Azevedo p. 51 / PDF 97 (monge); Abbott-Smith p. 296 / PDF 310 (μόνος; sem verbete μοναχός) | Forma escolhida por Walber (F117; T36-N02). |
 | ⲱϩⲉ ⲉⲣⲁⲧ= | ficar de pé | pôr-se de pé, permanecer | 36,4 | Azevedo p. 127 / PDF 173 | Também 36,15. |
 | ϩⲏⲧ | coração | coração, mente | 36,8 | Azevedo p. 151 / PDF 197 |  |
 | ⲁⲣⲭⲏ; ϩⲁⲏ | princípio; fim | princípio; fim, último | 36,12; 36,10 | Abbott-Smith p. 62 / PDF 76; Azevedo p. 145 / PDF 191 | O códice escreve também ⲑⲁϩⲏ (T36-N05). |

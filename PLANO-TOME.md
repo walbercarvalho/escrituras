@@ -62,4 +62,4 @@ A avaliar: Coptic Dictionary Online (CC-BY-SA), se a página 32 mostrar verbetes
 - L136: contar no arquivo antes de afirmar o que a fonte digital marca; cada afirmação de nota aponta a página que a diz.
 - Lote 1 (páginas 33 a 37): cerca de 1 h, contra 5 h previstas. As previsões dos lotes 2 a 4 ficam como estão até o segundo lote confirmar o ritmo.
 - L137: ler o leitor em texto corrido depois de gerar; nome composto com linha própria na tabela; hífen não fica no fim da linha. A glosa citada de um dicionário é a que ele dá.
-- À espera de Walber: maiúscula em Pai; solitários (36,4-5); forma do copta em 34,15, 34,24-25, 35,2 e 36,15; o artigo de 37,29-30.
+- À espera de Walber: maiúscula em Pai; forma do copta em 34,15, 34,24-25, 35,2 e 36,15; o artigo de 37,29-30.
