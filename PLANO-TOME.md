@@ -32,8 +32,8 @@ Estimativas de ordem de grandeza, tiradas de 1QS e de 1 Enoque em ge'ez. O Tomé
 | 2 | Plano em etapas | Claude | 20 min | ~10 min | 60–100 mil | Opus 5.5 | feita |
 | 3 | Preparar: arquivo de trabalho por página, com dito e lema; mapas de página do Azevedo e do Brill; fragmentos gregos localizados | Claude | 1 h | ~15 min | 200–350 mil | Sonnet 5.5 | feita |
 | 4 | Página 32 (prólogo, ditos 1 e 2, começo do 3): imagem Brill, análise, Azevedo, tradução, conferência, grego de P. Oxy. 654 em nota, leitor independente | Claude | 1 h 30 | ~1 h 30 (1 h do leitor independente) | 300–500 mil | Opus 5.5 (Fable 5.2 no leitor) | feita |
-| 5 | Walber ajusta o estilo da página 32 | Walber | 15 min | | | | próxima |
-| 6 | Lote 1: páginas 33 a 37 | Claude | 5 h | | 1,5–2,5 mi | Opus 5.5 (Fable 5.2 no leitor) | pendente |
+| 5 | Walber ajusta o estilo da página 32 | Walber | 15 min | ~5 min | | | feita: aprovado sem ajuste (F116) |
+| 6 | Lote 1: páginas 33 a 37 | Claude | 5 h | | 1,5–2,5 mi | Opus 5.5 (Fable 5.2 no leitor) | próxima |
 | 7 | Lote 2: páginas 38 a 42 | Claude | 4 h 30 | | 1,5–2,5 mi | Opus 5.5 (Fable 5.2 no leitor) | pendente |
 | 8 | Lote 3: páginas 43 a 47 | Claude | 4 h 30 | | 1,5–2,5 mi | Opus 5.5 (Fable 5.2 no leitor) | pendente |
 | 9 | Lote 4: páginas 48 a 51 e subtítulo | Claude | 3 h 30 | | 1–2 mi | Opus 5.5 (Fable 5.2 no leitor) | pendente |

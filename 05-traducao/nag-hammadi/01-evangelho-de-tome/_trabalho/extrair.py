@@ -2,7 +2,7 @@
 
 Saídas em _trabalho/fonte/:
   linhas.tsv   pagina, linha_codice, linha_arquivo, ditos que começam na linha, texto (grupos ligados separados por espaço)
-  palavras.tsv pagina, linha_codice, dito, parte, grupo, forma, lema, classe, lingua
+  palavras.tsv pagina, linha_codice (17-18 quando a palavra atravessa a quebra), dito, parte, grupo, forma, lema, classe, lingua
 Na página 32 o arquivo numera as linhas de 1 a 18; no códice o tratado começa na linha 10 (imagem Brill, PDF 57).
 """
 import sys, os, xml.etree.ElementTree as ET
@@ -25,7 +25,7 @@ def chave():
     return (estado['pag'], estado['lin'])
 
 def pedaco(txt):
-    txt = (txt or '').strip()
+    txt = ''.join((txt or '').split())   # o XML às vezes quebra a linha dentro da palavra
     if not txt or estado['lin'] is None:
         return
     linhas.setdefault(chave(), []).append((estado['grupo'], txt))
@@ -51,11 +51,11 @@ def anda(el, w=None):
     if dito_pendente and w is not None and estado['lin'] is not None:
         inicio.setdefault(chave(), []).extend(dito_pendente); dito_pendente.clear()
     if w is not None and el.text and el.text.strip():
-        pedaco(el.text); w['forma'] += el.text.strip()
+        pedaco(el.text); w['forma'] += ''.join(el.text.split()); w['fim'] = estado['lin']
     for filho in el:
         anda(filho, w)
         if w is not None and filho.tail and filho.tail.strip():
-            pedaco(filho.tail); w['forma'] += filho.tail.strip()
+            pedaco(filho.tail); w['forma'] += ''.join(filho.tail.split()); w['fim'] = estado['lin']
 
 anda(body)
 
@@ -71,5 +71,7 @@ with open(os.path.join(SAIDA, 'linhas.tsv'), 'w', encoding='utf-8', newline='\n'
 with open(os.path.join(SAIDA, 'palavras.tsv'), 'w', encoding='utf-8', newline='\n') as f:
     f.write('pagina\tlinha\tdito\tparte\tgrupo\tforma\tlema\tclasse\tlingua\n')
     for w in palavras:
+        if w.get('fim') not in (None, w['lin']):
+            w['lin'] = f"{w['lin']}-{w['fim']}"
         f.write('\t'.join(str(w[k]) for k in ('pag', 'lin', 'dito', 'parte', 'grupo', 'forma', 'lema', 'classe', 'lingua')) + '\n')
 print('linhas', len(linhas), 'palavras', len(palavras), 'ditos', len(set(w['dito'] for w in palavras)))
