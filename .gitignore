@@ -27,3 +27,6 @@ site/
 
 # Lexico Liddell-Scott-Jones do Perseus (284 MB), mantido apenas localmente; o FONTE.md entra
 03-dicionarios/lsj-perseus/*.xml
+
+# Texto extraido (OCR) da gramatica de Steindorff, mantido apenas localmente
+03-dicionarios/steindorff-koptische-grammatik-1904/*_djvu.txt

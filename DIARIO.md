@@ -1510,3 +1510,14 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Atualizados: notas PS1-N09, N16, N17, N19, N21, N23 e N29, análises das frases, cabeçalho, seção do capítulo no GLOSSARIO.md (dez linhas), REVISAO-PENDENTE.md, CATALOGO.md, PROGRESSO.md, LICOES.md (L140), plano. Capítulo remontado (51 frases, 10 trocas, 39 notas, 0 avisos); estudo, leitor e estante gerados de novo.
 - Não conferido: o LSJ foi lido pelo texto digital, não pela imagem do impresso; as citações de autores dentro dos verbetes não foram abertas.
 - Pendências: pergunta a Walber sobre uma gramática copta de uso livre (F14); lote dos capítulos 2 a 6; nota 23 do vault (F110).
+
+## 24/12/2026: gramática copta de Steindorff (F123) e formas verbais do capítulo 1 da Pistis Sophia
+
+- Busca (F14): Georg Steindorff, Koptische Grammatik, 2ª edição, Berlim, 1904, exemplar de Princeton no Archive.org (koptischegrammat00stei_1), em alemão, domínio público. Mostrada a Walber em pergunta de múltipla escolha; resposta: "Pode baixar (Recomendado)", registrada como F123.
+- Download para 03-dicionarios/steindorff-koptische-grammatik-1904/: PDF de 21.980.747 bytes, 376 páginas, e o texto extraído do Archive.org; SHA-256 no FONTE.md. Folha de rosto vista em imagem (PDF 9). Página impressa = PDF menos 26.
+- Parágrafos abertos em imagem, a 130 dpi: fim do § 95 e § 96 e 97 (p. 46 e 47), § 298 a 302 (p. 143 e 144), § 318 a 328 (p. 150 a 154, menos a p. 152). Tabela com o efeito de cada um em 05-traducao/codice-askew/01-pistis-sophia/_trabalho/pistis-sophia-001-conferencia.md, seção 7.
+- Resultado no capítulo 1: a gramática cita a própria frase 1:18 (ⲉⲛⲉⲙ̅ⲡⲉⲓ̅ⲥ̅ ϫⲱ ⲉⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ, Jesus não tinha dito aos seus discípulos; § 320) e dá ⲉⲛⲉ como variante de ⲛⲉ; dá ⲉϣⲁⲣⲉ- como hábito em oração de circunstância e em frase independente (§ 326 e 328). A dúvida de análise ps-1-45 foi fechada, sem mudança de tradução. ⲁϣ só aparece como interrogativo (§ 97): o [?] de 1:44 fica.
+- Divergência registrada: Steindorff dá ao perfeito II o sentido de perfeito simples (§ 300); a tradução usa foi ... que (PS1-N12), pela descrição posterior dos tempos segundos, que não está em nenhum livro da pasta. Texto mantido, por ser o estilo aprovado (F118); ponto aberto ps-1-10 no REVISAO-PENDENTE.md, para a revisão de Walber (F28).
+- Atualizados: notas PS1-N09, N12, N18, N32 e N33, análises das frases, cabeçalho, linha de convenções do capítulo no GLOSSARIO.md, REVISAO-PENDENTE.md, CATALOGO.md, PROGRESSO.md, LICOES.md (L141), plano. Capítulo remontado (51 frases, 10 trocas, 39 notas, 0 avisos); estudo e leitor gerados de novo.
+- Não conferido: os demais parágrafos da gramática; o § 469 e os § 505 e seguintes, a que os parágrafos lidos remetem; ⲙ̅ⲡⲩⲗⲏ e ⲛ̅ⲛ̅ⲁϩⲟⲣⲁⲧⲟⲥ.
+- Pendências: lote dos capítulos 2 a 6; nota 23 do vault (F110).

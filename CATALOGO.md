@@ -108,6 +108,7 @@ Faltam na coleção os volumes dos códices IV, V (restante), VI e VII (restante
 | 03-dicionarios/Koine Greek Dictionary - Abbott-Smith Lexicon.pdf | Grego do Novo Testamento | Indica os equivalentes hebraicos usados na Septuaginta. |
 | 03-dicionarios/1997-1997,_Strong_James,_Greek_Dictionary_of_the_New_Testament,_GR.pdf | Grego do Novo Testamento | Numeração de Strong. Texto limpo. |
 | 03-dicionarios/lsj-perseus/ (27 arquivos XML e FONTE.md) | Grego antigo, fora do Novo Testamento | Liddell-Scott-Jones, A Greek-English Lexicon, 9ª edição, Oxford, 1940, texto digital do Perseus Digital Library, CC BY-SA 4.0, baixado em 24/12/2026 (F120). 283.628.944 bytes, fora do git. Busca por ferramentas/lsj_achar.py; citar arquivo e identificador do verbete. |
+| 03-dicionarios/steindorff-koptische-grammatik-1904/ (PDF, texto extraído e FONTE.md) | Copta saídico, gramática | Georg Steindorff, Koptische Grammatik, 2ª edição, Berlim, 1904, em alemão; exemplar de Princeton no Archive.org, domínio público, baixado em 24/12/2026 (F123). 376 páginas PDF; página impressa = PDF − 26. Copta legível só na imagem; citar parágrafo e página. Folha de rosto conferida (PDF 9). |
 | 03-dicionarios/Coptict Dictionary - Azevedo J. - A Simplified Coptic Dictionary. Sahidic Dialect.pdf | Copta saídico | Referência para Nag Hammadi. OCR ruim; consultar pela imagem. |
 | 03-dicionarios/coptict dictionary - English Simplified.pdf | Copta boáirico | Apoio. Texto limpo em transliteração. |
 
@@ -507,6 +508,7 @@ Levantamento de 15/12/2026, a pedido de Walber, a partir dos balanços de cada m
 | Abbott-Smith, Manual Greek Lexicon | `03-dicionarios/Koine Greek Dictionary - Abbott-Smith Lexicon.pdf` | grego (Vaticanus, Sinaiticus) |
 | Strong, Greek Dictionary of the New Testament | `03-dicionarios/1997-1997,_Strong_James,_Greek_Dictionary...pdf` | grego, apoio |
 | Liddell-Scott-Jones, A Greek-English Lexicon, 9ª ed., texto digital do Perseus (F120, acrescentado em 24/12/2026) | `03-dicionarios/lsj-perseus/` | grego fora do Novo Testamento: palavras gregas dentro do copta (Pistis Sophia, Nag Hammadi) e livros gregos |
+| Steindorff, Koptische Grammatik, 1904 (F123, acrescentado em 24/12/2026) | `03-dicionarios/steindorff-koptische-grammatik-1904/` | copta saídico, gramática (em alemão): Pistis Sophia e Nag Hammadi; PDF = p + 26 |
 | Azevedo, A Simplified Coptic Dictionary (saídico) | `03-dicionarios/Coptict Dictionary - Azevedo J. ...pdf` | copta saídico e licopolitano (Nag Hammadi) |
 | Takla, Coptic Dictionary (boáirico) | `03-dicionarios/coptict dictionary - English Simplified.pdf` | copta, só apoio (dialeto diferente do de Nag Hammadi) |
 | DCH IV (Yodh-Lamedh) | `03-dicionarios/The Dictionary of Classical Hebrew Yodh-Lamedh (...).pdf` | hebraico |

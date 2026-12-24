@@ -76,7 +76,7 @@ Depois das mudanças o capítulo foi remontado (montar.py: 51 frases, 10 trocas,
 ## 5. O que não foi conferido
 
 - Petermann (1851) e a cópia do Marcion Project.
-- Gramática copta: não há nenhuma na pasta. As leituras de forma verbal e de artigo (tempo segundo, ⲉ antes do aoristo, ⲉⲛⲉⲙ̅ⲡⲉ, ⲙ̅ⲡⲩⲗⲏ, ⲛ̅ⲛ̅ⲁϩⲟⲣⲁⲧⲟⲥ) ficam sem página.
+- Gramática copta: não havia nenhuma na pasta no fechamento do capítulo. Tempo segundo, ⲉ antes do aoristo e ⲉⲛⲉⲙ̅ⲡⲉ foram conferidos depois (seção 7, Steindorff, F123); ⲙ̅ⲡⲩⲗⲏ e ⲛ̅ⲛ̅ⲁϩⲟⲣⲁⲧⲟⲥ continuam sem página.
 - Léxico grego fora do Novo Testamento: faltava no fechamento do capítulo; resolvido na seção 6 (LSJ, F120).
 - Azevedo: verbetes ⲧⲱⲟⲩⲛ, ⲙⲉⲉⲩⲉ, ⲛⲟϭ, ϫⲟⲉⲓⲥ, ⲥⲃⲱ e o começo de ϣⲱⲡⲉ (p. 140) não abertos; ϩⲟⲩⲛ e ⲧⲏⲣ= são consultas da sessão do Evangelho de Tomé, não reabertas.
 - Strong: lido só pela camada de texto do PDF.
@@ -102,3 +102,18 @@ Walber autorizou o download do léxico Liddell-Scott-Jones do Perseus (F120). Os
 Resultado: três marcas [?] retiradas (1:7, 1:17, 1:26); ficam duas (1:21 emissões, 1:44 De que lugar). Nenhuma palavra da tradução mudou. O capítulo foi remontado e os leitores gerados de novo.
 
 Não conferido: o LSJ foi lido pelo texto digital do Perseus, não pela imagem do impresso; as citações de autores dentro dos verbetes não foram abertas.
+
+## 7. Consulta à gramática de Steindorff depois da aprovação do estilo (24/12/2026)
+
+Walber autorizou o download (F123). PDF em 03-dicionarios/steindorff-koptische-grammatik-1904/; folha de rosto vista em imagem (PDF 9); página impressa = PDF menos 26, conferido em três páginas (46, 143, 150). O texto extraído serviu só para achar as páginas; cada parágrafo citado foi lido na imagem da página, a 130 dpi.
+
+| Ponto | Parágrafo e página | O que a gramática diz | Efeito |
+|---|---|---|---|
+| ⲉⲛⲉⲙ̅ⲡⲉ, ⲛⲉⲙ̅ⲡϥ̅ ... ⲡⲉ (1:18 e as outras) | § 319 e 320, p. 150 e 151 / PDF 176 e 177 | ⲛⲉ, com a variante ⲉⲛⲉ, na frente de ⲙ̅ⲡⲉ- e outros auxiliares, dá pretérito ou mais-que-perfeito; cita a frase 1:18 da Pistis Sophia com a tradução Jesus não tinha dito aos seus discípulos | não tinha dito confirmado; dúvida ps-1-45 fechada nesta parte; PS1-N18 |
+| ⲉϣⲁϥϫⲟⲟⲥ (1:45), ⲉϣⲁⲣⲉ (1:49) | § 302, p. 144 / PDF 170; § 326, p. 153 / PDF 179; § 328, p. 154 / PDF 180 | ϣⲁϥ: ação habitual, no presente e mais raramente no passado; ⲉϣⲁⲣⲉ-: hábito em oração de circunstância, e também em frase independente (exemplo com ⲁⲗⲗⲁ, Mateus 5:15) | costumava dizer mantido; dúvida ps-1-45 fechada; PS1-N33 |
+| ⲛ̅ⲧⲁⲓ̈ⲉⲓ̅ (1:10, 1:45), perfeito II | § 298 a 300, p. 143 / PDF 169 | forma ⲛ̅ⲧⲁ-; sentido de perfeito simples, em narração, com o exemplo ⲛ̅ⲧⲁⲓ̈ⲉⲓ, eu vim | diverge de foi ... que; texto mantido (F118); ponto novo ps-1-10 no REVISAO-PENDENTE.md; PS1-N12 |
+| ⲡⲓ- em ⲡⲓϣⲟⲣⲡ̅ (1:7) | fim do § 95, p. 46 / PDF 72 | ⲡⲓ-, ϯ-, ⲛⲓ- usados muitas vezes como artigo, com sentido enfraquecido | confirma a PS1-N09 |
+| ⲉⲧⲙ̅ⲙⲁⲩ | § 96, p. 46 / PDF 72 | aquele, com o nome; ao pé da letra, que [está] lá | confirma aquele |
+| ⲁϣ (1:44) | § 97, p. 46 e 47 / PDF 72 e 73 | só interrogativo: quem? o quê? qual? | o [?] de 1:44 fica; PS1-N32 |
+
+Não conferido: os demais parágrafos; o § 469 (perfeito II em perguntas) e os § 505 e seguintes (ⲉ na oração relativa), a que os parágrafos lidos remetem; ⲙ̅ⲡⲩⲗⲏ e ⲛ̅ⲛ̅ⲁϩⲟⲣⲁⲧⲟⲥ.

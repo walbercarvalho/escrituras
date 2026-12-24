@@ -63,13 +63,13 @@ const FERRAMENTAS = [
   {nome: "Azevedo, A Simplified Coptic Dictionary, saídico (03-dicionarios)", tipo: "Fonte", etapas: ["3", "4", "6", "7", "8", "9"], quando: "Todo termo do glossário e toda hesitação, aberto em imagem", porque: "Dicionário de copta saídico do projeto; OCR ilegível; página impressa = PDF menos 46"},
   {nome: "Abbott-Smith (03-dicionarios)", tipo: "Fonte", etapas: ["4", "6", "7", "8", "9"], quando: "Palavras gregas dentro do copta", porque: "O livro usa muito vocabulário grego; página impressa = PDF menos 14"},
   {nome: "Liddell-Scott-Jones, texto digital do Perseus (03-dicionarios/lsj-perseus; ferramentas/lsj_achar.py)", tipo: "Fonte", etapas: ["6", "7", "8", "9"], quando: "Palavras gregas que o Abbott-Smith e o Strong não trazem", porque: "Cobre o grego fora do Novo Testamento (F120); cita-se arquivo e identificador do verbete"},
+  {nome: "Steindorff, Koptische Grammatik, 1904 (03-dicionarios/steindorff-koptische-grammatik-1904)", tipo: "Fonte", etapas: ["6", "7", "8", "9"], quando: "Formas verbais e de artigo, aberta em imagem pelo parágrafo", porque: "Única gramática copta da pasta (F123); página impressa = PDF menos 26; em alemão, de 1904"},
   {nome: "Gerador do leitor (ferramentas/leitura-fluida)", tipo: "Programa", etapas: ["4", "6", "7", "8", "9", "10"], quando: "Fim de cada lote", porque: "F45"},
   {nome: "Agentes (subagentes), um por vez", tipo: "Ferramenta do Claude", etapas: ["4", "6", "7", "8", "9"], quando: "Leitor independente de cada lote", porque: "L088; F109"},
   {nome: "plano-em-etapas", tipo: "Skill", etapas: ["2", "11"], quando: "Ao fim de cada etapa", porque: "Mantém este plano"},
 ];
 const RECOMENDADAS = [
   {nome: "Coptic Dictionary Online (TLA e Coptic Scriptorium)", tipo: "Avaliar depois", para: "Etapas 4 a 9", porque: "O Azevedo é pequeno e o OCR é ilegível; um dicionário digital de saídico com lemas iguais aos da fonte ajudaria a achar o verbete. A licença não foi conferida. Pede decisão de Walber e F14 antes de baixar.", como: "Perguntar se o capítulo 1 mostrar verbetes faltando no Azevedo."},
-  {nome: "Gramática copta saídica de domínio público", tipo: "Avaliar depois", para: "Etapas 6 a 9", porque: "Não há gramática na pasta; as leituras de forma verbal do capítulo 1 ficaram sem página. Baixar depende do sim de Walber (F14)."},
   {nome: "Petermann 1851 em imagem (Archive.org)", tipo: "Avaliar depois", para: "Etapas 4 a 9", porque: "Serviria para saber se uma diferença entre a fonte digital e Schmidt vem de Petermann ou de erro de cópia do Projeto Marcion. Só vale se as diferenças pesarem no sentido.", como: "Perguntar depois do livro 1, com a contagem das diferenças."},
 ];
 const MUDANCAS = [
@@ -77,6 +77,7 @@ const MUDANCAS = [
   {data: "24/12", tipo: "Qualidade", quem: "Claude", oque: "Preparo feito por capítulo: sem índice geral do Azevedo nem mapa geral de páginas", porque: "O Azevedo é imagem; a página de cada palavra entra no glossário quando é aberta", impacto: [{em: "Tempo", txt: "o índice cresce com os lotes, sem etapa própria", sentido: ""}]},
   {data: "24/12", tipo: "Decisão", quem: "Walber", oque: "F118: estilo do capítulo 1 aprovado sem ajuste", porque: "Parada do método no primeiro capítulo do livro", impacto: [{em: "Qualidade", txt: "as convenções do capítulo 1 valem para os 147 seguintes", sentido: ""}]},
   {data: "24/12", tipo: "Decisão", quem: "Walber", oque: "F120: baixar o léxico grego Liddell-Scott-Jones do Perseus", porque: "Nove termos gregos do capítulo 1 não tinham verbete na pasta", impacto: [{em: "Qualidade", txt: "três marcas [?] retiradas do capítulo 1; fica uma por falta de sentido no léxico", sentido: ""}, {em: "Tempo", txt: "cerca de 15 min, fora das etapas", sentido: ""}]},
+  {data: "24/12", tipo: "Decisão", quem: "Walber", oque: "F123: baixar a gramática copta de Steindorff (1904)", porque: "As formas verbais do capítulo 1 ficaram sem página de gramática", impacto: [{em: "Qualidade", txt: "uma dúvida de análise fechada; uma divergência aberta sobre o tempo segundo (foi ... que)", sentido: ""}, {em: "Tempo", txt: "cerca de 20 min, fora das etapas", sentido: ""}]},
 ];
 const LICOES = [
   {fase: "Fonte", data: "24/12", titulo: "Listar o repositório antes de buscar na web", texto: "A busca na web não mostrou o corpus; a lista de pastas do repositório do Coptic Scriptorium no GitHub mostrou pistis-sophia de imediato."},
@@ -86,5 +87,6 @@ const LICOES = [
   {fase: "Cap. 1", data: "24/12", titulo: "Leitor independente derruba nota, não só tradução", texto: "As 32 propostas não acharam palavra pulada; acharam um verbete dado como ausente que estava no Abbott-Smith, uma nota de aparato ligada à linha errada e uma troca que mudava o número. Cada afirmação de nota aponta a página que a diz."},
   {fase: "Cap. 1", data: "24/12", titulo: "Registros compartilhados: gravar pelo fim e separar os trechos no commit", texto: "A sessão do Evangelho de Tomé gravou nos mesmos registros no mesmo minuto e tomou o número da lição. Antes de gravar, reler o fim do arquivo; no commit, levar só o próprio trecho."},
   {fase: "Cap. 1", data: "24/12", titulo: "Verbete no léxico não tira o [?] sozinho", texto: "Com o Liddell-Scott-Jones, três dúvidas do capítulo 1 fecharam. Duas palavras têm verbete sem o sentido do texto (προβολή, χαραγμή): a marca ou a nota ficam. Buscar também a forma vizinha quando o lema não aparece."},
+  {fase: "Cap. 1", data: "24/12", titulo: "Abrir a gramática antes de escrever que a função não foi conferida", texto: "Steindorff cita a própria frase 1:18 da Pistis Sophia e fechou a dúvida do pretérito em dez minutos. Também diverge da tradução no tempo segundo: o ponto ficou em nota e nas pendências, sem troca no texto aprovado."},
 ];
 // ======================================================================================

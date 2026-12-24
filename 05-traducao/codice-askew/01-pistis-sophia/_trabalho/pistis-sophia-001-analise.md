@@ -78,7 +78,7 @@ Português: dizendo Iesous aos seus discípulos:
 
 ϫⲉⲛ̅ⲧⲁⲓ̈ⲉⲓ̅ ⲉⲃⲟⲗ ϩⲙ̅ⲡϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲉⲧⲙ̅ⲙⲁⲩ
 
-ϫⲉ: abre a fala. ⲛ̅ⲧⲁⲓ̈ⲉⲓ̅: perfeito II (tempo segundo), 1ª sing., de ⲉⲓ, vir, ir; com ⲉⲃⲟⲗ, sair; o tempo segundo põe o peso no complemento, daí foi de ... que (PS1-N12). ⲉⲃⲟⲗ ϩⲙ̅: para fora de, de. ⲡϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ: o primeiro mistério. ⲉⲧⲙ̅ⲙⲁⲩ: que [está] lá, aquele.
+ϫⲉ: abre a fala. ⲛ̅ⲧⲁⲓ̈ⲉⲓ̅: perfeito II (tempo segundo), 1ª sing., de ⲉⲓ, vir, ir; com ⲉⲃⲟⲗ, sair; na leitura seguida aqui, o tempo segundo põe o peso no complemento, daí foi de ... que; Steindorff (§ 298 a 300, p. 143 / PDF 169) lhe dá o sentido de perfeito simples (PS1-N12). ⲉⲃⲟⲗ ϩⲙ̅: para fora de, de. ⲡϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ: o primeiro mistério. ⲉⲧⲙ̅ⲙⲁⲩ: que [está] lá, aquele (Steindorff § 96, p. 46 / PDF 72).
 
 Português: Foi daquele primeiro mistério que eu saí,
 
@@ -142,7 +142,7 @@ Português: e mais os cinco assistentes, e mais todo o tesouro da luz.
 
 ⲁⲩⲱ ⲟⲛ ⲉⲛⲉⲙ̅ⲡⲉⲓ̅ⲥ̅ ϫⲱ ⲉⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ ⲙ̅ⲡⲥⲱⲣ ⲉⲃⲟⲗ ⲧⲏⲣϥ̅ ⲛ̅ⲛ̅ⲧⲟⲡⲟⲥ ⲧⲏⲣⲟⲩ ⲙ̅ⲡⲛⲟϭ ⲛ̅ⲁϩⲟⲣⲁⲧⲟⲥ
 
-ⲁⲩⲱ ⲟⲛ: e ainda (Azevedo p. 8 / PDF 54: ⲁⲩⲱ ⲟⲛ, moreover). ⲉⲛⲉⲙ̅ⲡⲉⲓ̅ⲥ̅ ϫⲱ: ⲉ, de função não conferida (PS1-N18), o pretérito ⲛⲉ e o perfeito negativo ⲙ̅ⲡⲉ, com sujeito nominal: Iesous não tinha dito. ⲉⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ: ⲉ, a: aos seus discípulos; a fonte digital tem ⲙⲁⲑⲏⲑⲏⲥ; troca registrada. ⲙ̅ⲡⲥⲱⲣ ⲉⲃⲟⲗ: marca de objeto, artigo e ⲥⲱⲣ ⲉⲃⲟⲗ como nome (Azevedo p. 95 / PDF 141: verbo, com ou sem ⲉⲃⲟⲗ, to scatter, spread, extend, distribute; nome m., spreading, laying out): a extensão (PS1-N18). ⲧⲏⲣϥ̅: toda ela. ⲛ̅ⲛ̅ⲧⲟⲡⲟⲥ ⲧⲏⲣⲟⲩ: de todos os lugares. ⲙ̅ⲡⲛⲟϭ ⲛ̅ⲁϩⲟⲣⲁⲧⲟⲥ: do grande, e o grego ἀόρατος (Strong 517, PDF 49: invisible), com o ϩ que o copta põe entre as vogais: do grande invisível; a fonte digital tem ⲙ̅ⲡⲛⲟ[ϭ ⲛ̅]ⲛ̅ⲁϩⲟⲣⲁⲧⲟⲥ, com colchetes e um ⲛ̅ a mais; troca registrada.
+ⲁⲩⲱ ⲟⲛ: e ainda (Azevedo p. 8 / PDF 54: ⲁⲩⲱ ⲟⲛ, moreover). ⲉⲛⲉⲙ̅ⲡⲉⲓ̅ⲥ̅ ϫⲱ: ⲉⲛⲉ, variante do auxiliar de pretérito ⲛⲉ (Steindorff § 319, p. 150 / PDF 176; PS1-N18), e o perfeito negativo ⲙ̅ⲡⲉ, com sujeito nominal: Iesous não tinha dito. ⲉⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ: ⲉ, a: aos seus discípulos; a fonte digital tem ⲙⲁⲑⲏⲑⲏⲥ; troca registrada. ⲙ̅ⲡⲥⲱⲣ ⲉⲃⲟⲗ: marca de objeto, artigo e ⲥⲱⲣ ⲉⲃⲟⲗ como nome (Azevedo p. 95 / PDF 141: verbo, com ou sem ⲉⲃⲟⲗ, to scatter, spread, extend, distribute; nome m., spreading, laying out): a extensão (PS1-N18). ⲧⲏⲣϥ̅: toda ela. ⲛ̅ⲛ̅ⲧⲟⲡⲟⲥ ⲧⲏⲣⲟⲩ: de todos os lugares. ⲙ̅ⲡⲛⲟϭ ⲛ̅ⲁϩⲟⲣⲁⲧⲟⲥ: do grande, e o grego ἀόρατος (Strong 517, PDF 49: invisible), com o ϩ que o copta põe entre as vogais: do grande invisível; a fonte digital tem ⲙ̅ⲡⲛⲟ[ϭ ⲛ̅]ⲛ̅ⲁϩⲟⲣⲁⲧⲟⲥ, com colchetes e um ⲛ̅ a mais; troca registrada.
 
 Português: E ainda, Iesous não tinha dito aos seus discípulos toda a extensão de todos os lugares do grande invisível
 
@@ -358,7 +358,7 @@ Português: E não tinha dito aos seus discípulos: De que [?] lugar eu saí, at
 
 ⲁⲗⲗⲁ ⲉϣⲁϥϫⲟⲟⲥ ⲛⲁⲩ ⲉϥϯⲥⲃⲱ ⲛⲁⲩ ϫⲉⲛ̅ⲧⲁⲓ̈ⲉⲓ̅ ⲉⲃⲟⲗ ϩⲙ̅ⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲉⲧⲙ̅ⲙⲁⲩ
 
-ⲁⲗⲗⲁ: mas. ⲉϣⲁϥϫⲟⲟⲥ: aoristo (hábito) ϣⲁϥ com ⲉ na frente, de função não conferida (PS1-N33), e ϫⲟⲟⲥ: costumava dizer. ⲛⲁⲩ: lhes. ⲉϥϯⲥⲃⲱ ⲛⲁⲩ: ensinando-lhes. ϫⲉ: abre a fala. ⲛ̅ⲧⲁⲓ̈ⲉⲓ̅ ⲉⲃⲟⲗ ϩⲙ̅ⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲉⲧⲙ̅ⲙⲁⲩ: perfeito II: foi daquele mistério que eu saí; a fonte digital tem ⲉⲃⲟⲗ ⲙ̅ⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ, sem ϩ; troca registrada (PS1-N33).
+ⲁⲗⲗⲁ: mas. ⲉϣⲁϥϫⲟⲟⲥ: aoristo (hábito) ϣⲁϥ com ⲉ na frente, forma que Steindorff dá para a oração de circunstância e também para a frase independente (§ 326 e 328, p. 153 e 154 / PDF 179 e 180; PS1-N33), e ϫⲟⲟⲥ: costumava dizer. ⲛⲁⲩ: lhes. ⲉϥϯⲥⲃⲱ ⲛⲁⲩ: ensinando-lhes. ϫⲉ: abre a fala. ⲛ̅ⲧⲁⲓ̈ⲉⲓ̅ ⲉⲃⲟⲗ ϩⲙ̅ⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲉⲧⲙ̅ⲙⲁⲩ: perfeito II: foi daquele mistério que eu saí; a fonte digital tem ⲉⲃⲟⲗ ⲙ̅ⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ, sem ϩ; troca registrada (PS1-N33).
 
 Português: Mas costumava dizer-lhes, ensinando-lhes: Foi daquele mistério que eu saí.
 
