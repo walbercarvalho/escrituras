@@ -260,7 +260,7 @@ A diferença de letra de 35,2 não muda o sentido: as duas formas são a mesma p
 
 <a id="t35-n09"></a>**T35-N09** (35,24-27). Isso é o que. ⲛ̄ⲧⲟϥ pode ser o pronome ele, isso, ou a partícula antes, pelo contrário (Azevedo p. 63 / PDF 109). Aqui, depois de o que sai da vossa boca, fica o pronome.
 
-<a id="t35-n10"></a>**T35-N10** (35,27-31). Aquele que não foi gerado da mulher. O copta tem aquele que não geraram, com sujeito indefinido; a passiva foi preciso, porque aquele que não geraram da mulher não se entende. O vosso Pai: o copta não tem maiúsculas; a de Pai segue 33,2 (T33-N02) e depende de Walber.
+<a id="t35-n10"></a>**T35-N10** (35,27-31). Aquele que não foi gerado da mulher. O copta tem aquele que não geraram, com sujeito indefinido; a passiva foi preciso, porque aquele que não geraram da mulher não se entende. O vosso Pai: o copta não tem maiúsculas; a de Pai segue 33,2 (T33-N02; F119).
 
 <a id="t35-n11"></a>**T35-N11** (35,31-36). Uma paz, um fogo, uma espada, uma guerra. O copta põe o artigo indefinido em cada palavra e não liga a lista com e; o português faz o mesmo. Lançar é ⲛⲟⲩϫⲉ, a mesma palavra de 34,14.
 
