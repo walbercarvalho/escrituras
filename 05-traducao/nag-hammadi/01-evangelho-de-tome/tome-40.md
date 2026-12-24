@@ -183,7 +183,7 @@ aquele que blasfemar contra o Filho, perdoarão
 
 ⲛⲁϥ⳿ ⲡⲉⲧⲁϫⲉⲟⲩⲁ ⲇⲉ ⲁⲡⲡⲛ︤ⲁ︥ ⲉⲧⲟⲩⲁⲁⲃ
 
-a ele; aquele, porém, que blasfemar contra o espírito santo,
+a ele; aquele, porém, que blasfemar contra o Espírito Santo,
 
 **40,30**
 
@@ -248,7 +248,7 @@ Nenhuma muda o sentido, fora o acréscimo de 40,21, que está em nota. Fica o te
 
 <a id="t40-n11"></a>**T40-N11** (40,24-26). Amam a árvore, odeiam o seu fruto. O copta não põe e entre os dois membros de cada par; a tradução também não.
 
-<a id="t40-n12"></a>**T40-N12** (40,26-31). Blasfemar contra o Pai, o Filho, o espírito santo. ϫⲉ ⲟⲩⲁ é dizer blasfêmia (Azevedo p. 113 / PDF 159), e perdoar é ⲕⲱ ⲉⲃⲟⲗ, soltar, deixar ir (p. 36 / PDF 82), com sujeito indefinido. Pai segue a F119, e Filho a F125. Espírito santo fica por ora com minúscula, porque nenhuma decisão o cobre; a escolha é de Walber.
+<a id="t40-n12"></a>**T40-N12** (40,26-31). Blasfemar contra o Pai, o Filho, o Espírito Santo. ϫⲉ ⲟⲩⲁ é dizer blasfêmia (Azevedo p. 113 / PDF 159), e perdoar é ⲕⲱ ⲉⲃⲟⲗ, soltar, deixar ir (p. 36 / PDF 82), com sujeito indefinido. As maiúsculas são escolha de Walber: Pai (F119), Filho (F125) e Espírito Santo (F126); o copta não tem maiúsculas. À letra, o copta diz o espírito que é santo.
 
 <a id="t40-n13"></a>**T40-N13** (40,31-34). Espinhos de camelo. ⲥⲣ̄ϭⲁⲙⲟⲩⲗ junta espinho (ⲥⲟⲩⲣⲉ, Azevedo p. 93 / PDF 139) e camelo (p. 177 / PDF 223): é nome de uma planta espinhosa. Espinhos, sozinho, em 40,32, é outra palavra, ϣⲟⲛⲧⲉ, a mesma de 34,9-10. Não dão fruto tem por sujeito as duas plantas. O pois, em copta, está no começo de 40,34.
 
@@ -269,5 +269,5 @@ Nenhuma muda o sentido, fora o acréscimo de 40,21, que está em nota. Fica o te
 - ⲓⲟⲩⲇⲁⲓⲟⲥ, judeu
 - ϫⲉ ⲟⲩⲁ, blasfemar
 - ⲕⲱ ⲉⲃⲟⲗ, perdoar
-- ⲡⲛⲉⲩⲙⲁ ⲉⲧⲟⲩⲁⲁⲃ, espírito santo
+- ⲡⲛⲉⲩⲙⲁ ⲉⲧⲟⲩⲁⲁⲃ, Espírito Santo
 - ⲥⲣ̄ϭⲁⲙⲟⲩⲗ, espinhos de camelo

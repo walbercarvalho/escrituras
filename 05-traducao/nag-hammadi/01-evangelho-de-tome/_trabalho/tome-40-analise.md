@@ -231,9 +231,9 @@ Português: aquele que blasfemar contra o Filho, perdoarão
 
 ⲛⲁϥ⳿ ⲡⲉⲧⲁϫⲉⲟⲩⲁ ⲇⲉ ⲁⲡⲡⲛ︤ⲁ︥ ⲉⲧⲟⲩⲁⲁⲃ
 
-ⲛⲁϥ⳿: a ele. ⲡⲉⲧⲁϫⲉⲟⲩⲁ ⲇⲉ: aquele que disser blasfêmia, porém. ⲁⲡⲡⲛ︤ⲁ︥: contra o espírito (Abbott-Smith p. 367 / PDF 381). ⲉⲧⲟⲩⲁⲁⲃ|: que é santo, estativo de ⲟⲩⲟⲡ (Azevedo p. 116 / PDF 162).
+ⲛⲁϥ⳿: a ele. ⲡⲉⲧⲁϫⲉⲟⲩⲁ ⲇⲉ: aquele que disser blasfêmia, porém. ⲁⲡⲡⲛ︤ⲁ︥: contra o espírito (Abbott-Smith p. 367 / PDF 381). ⲉⲧⲟⲩⲁⲁⲃ|: que é santo, estativo de ⲟⲩⲟⲡ (Azevedo p. 116 / PDF 162); Espírito Santo, com maiúsculas (F126).
 
-Português: a ele; aquele, porém, que blasfemar contra o espírito santo,
+Português: a ele; aquele, porém, que blasfemar contra o Espírito Santo,
 
 ## 40,30
 
