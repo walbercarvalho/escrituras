@@ -13,9 +13,9 @@ Português: Matthaios (ⲙⲁⲑⲑⲁⲓⲟⲥ, Mateus): Pareces-te com um home
 
 ## 35,2
 
-ⲫⲟⲥ ⲛ̄ⲣⲛ̄ⲛ̄ϩⲏⲧ⳿ ⲡⲉϫⲁϥ ⲛⲁϥ ⲛ̄ϭⲓⲑⲱⲙⲁⲥ
+ⲫⲟⲥ ⲛ̄ⲣⲙ̄ⲛ̄ϩⲏⲧ⳿ ⲡⲉϫⲁϥ ⲛⲁϥ ⲛ̄ϭⲓⲑⲱⲙⲁⲥ
 
-ⲛ̄ⲣⲛ̄ⲛ̄ϩⲏⲧ⳿: sensato, por ⲛ̄ⲣⲙ̄ⲛ̄ϩⲏⲧ, como em 33,30; lema de Dilley ⲣⲙⲛϩⲏⲧ. ⲡⲉϫⲁϥ ⲛⲁϥ ⲛ̄ϭⲓⲑⲱⲙⲁⲥ: disse-lhe Thomas; Θωμᾶς (Abbott-Smith p. 211 / PDF 225).
+ⲛ̄ⲣⲙ̄ⲛ̄ϩⲏⲧ⳿: sensato, como em 33,30; forma de Layton (F121), e o lema de Dilley é o mesmo, ⲣⲙⲛϩⲏⲧ. ⲡⲉϫⲁϥ ⲛⲁϥ ⲛ̄ϭⲓⲑⲱⲙⲁⲥ: disse-lhe Thomas; Θωμᾶς (Abbott-Smith p. 211 / PDF 225).
 
 Português: sensato. Disse-lhe Thomas:
 

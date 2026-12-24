@@ -19,7 +19,7 @@ Matthaios (ⲙⲁⲑⲑⲁⲓⲟⲥ, Mateus): Pareces-te com um homem filósofo,
 
 **35,2**
 
-ⲫⲟⲥ ⲛ̄ⲣⲛ̄ⲛ̄ϩⲏⲧ⳿ ⲡⲉϫⲁϥ ⲛⲁϥ ⲛ̄ϭⲓⲑⲱⲙⲁⲥ
+ⲫⲟⲥ ⲛ̄ⲣⲙ̄ⲛ̄ϩⲏⲧ⳿ ⲡⲉϫⲁϥ ⲛⲁϥ ⲛ̄ϭⲓⲑⲱⲙⲁⲥ
 
 sensato. Disse-lhe Thomas:
 
@@ -229,7 +229,7 @@ uma guerra. Pois cinco esta[rão]
 
 ## Diferenças de sinal e de quebra de linha entre Dilley e Layton
 
-- 35,2: Layton lê ⲛ̄ⲣⲙ̄ⲛ̄ϩⲏⲧ'; Dilley tem ⲛ̄ⲣⲛ̄ⲛ̄ϩⲏⲧ⳿, com lema ⲣⲙⲛϩⲏⲧ. Mesma palavra; provável engano de digitação do arquivo digital.
+- 35,2: trocado (F121). Recebido de Dilley: ⲛ̄ⲣⲛ̄ⲛ̄ϩⲏⲧ⳿, com lema ⲣⲙⲛϩⲏⲧ. No texto: ⲛ̄ⲣⲙ̄ⲛ̄ϩⲏⲧ⳿, de Layton (p. 58 / PDF 63). Mesma palavra; provável engano de digitação do arquivo digital.
 - 35,14: Layton põe a cruz de texto corrompido antes de ⲛ̄ⲥⲣⲱϩⲕ'; as letras são as mesmas.
 - 35,36: Dilley ⲛⲁϣⲱ[ⲡⲉ]; Layton ⲛⲁϣⲱⲡⲉ, com pontos sob ϣⲱⲡⲉ.
 - 35,1: Layton põe ponto sob o ⲩ de ⲟⲩⲣⲱⲙⲉ; o nome começa em 34,34 na divisão de Layton.
@@ -238,7 +238,7 @@ uma guerra. Pois cinco esta[rão]
 - 35,27: Layton ⲧⲏⲩⲧⲛ̄, com traço.
 - Quebras de linha, só de lugar: Layton ⲛ̄ⲧⲉⲧⲙ̄|ⲙⲟⲟϣⲉ (20/21), ⲧⲉⲧⲛ̄ⲧⲁ|ⲡⲣⲟ (24/25), ⲡⲉⲧⲛ̄|ⲛⲏⲩ (25/26), ⲡⲉⲧⲙ̄|ⲙⲁⲩ (30/31) e ⲉⲛⲟⲩ|ϫⲉ (32/33).
 
-A diferença de letra de 35,2 não muda o sentido: as duas formas são a mesma palavra. Em 35,14 os dois têm o mesmo texto, que Layton considera corrompido (nota T35-N06). Fica o texto de Dilley.
+A diferença de letra de 35,2 não muda o sentido: as duas formas são a mesma palavra. Em 35,14 os dois têm o mesmo texto, que Layton considera corrompido (nota T35-N06). Em 35,2 fica a forma de Layton (F121); no resto, o texto de Dilley.
 
 ## Notas
 

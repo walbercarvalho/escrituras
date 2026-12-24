@@ -117,9 +117,9 @@ Português: estará o fim. Bem-aventurado
 
 ## 36,15
 
-ⲡⲉⲧⲛⲁϩⲱϩⲉ ⲉⲣⲁⲧϥ̅ ϩⲛ̄ⲧⲁⲣⲭⲏ ⲁⲩⲱ
+ⲡⲉⲧⲛⲁ⟦ϩ⟧ⲱϩⲉ ⲉⲣⲁⲧϥ̅ ϩⲛ̄ⲧⲁⲣⲭⲏ ⲁⲩⲱ
 
-ⲡⲉⲧⲛⲁϩⲱϩⲉ ⲉⲣⲁⲧϥ̅: relativo de futuro de ⲱϩⲉ ⲉⲣⲁⲧ=, ficar de pé (Azevedo p. 127 / PDF 173), como em 36,4; o copista escreveu ϩⲱϩⲉ e cancelou o primeiro ϩ, segundo Layton. ϩⲛ̄ⲧⲁⲣⲭⲏ: no princípio. ⲁⲩⲱ: e.
+ⲡⲉⲧⲛⲁ⟦ϩ⟧ⲱϩⲉ ⲉⲣⲁⲧϥ̅: relativo de futuro de ⲱϩⲉ ⲉⲣⲁⲧ=, ficar de pé (Azevedo p. 127 / PDF 173), como em 36,4; o copista escreveu ϩⲱϩⲉ e cancelou o primeiro ϩ, segundo Layton. ϩⲛ̄ⲧⲁⲣⲭⲏ: no princípio. ⲁⲩⲱ: e.
 
 Português: aquele que ficar de pé no princípio, e
 

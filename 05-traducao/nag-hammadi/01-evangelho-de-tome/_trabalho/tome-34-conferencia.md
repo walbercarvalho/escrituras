@@ -4,7 +4,7 @@ Data: 24/12/2026. Original percorrido palavra por palavra contra o português de
 
 ## 1. Texto de Dilley contra a imagem de Layton
 
-Layton, Brill NHC II,2-7, vol. I, p. 56 / PDF 61 (34,1-22) e p. 58 / PDF 63 (34,22-34), ampliados. Linhas: 34 no arquivo, 34 no códice (34,1 a 34,34). Duas diferenças de letra (34,15 e 34,24-25) e uma emenda (34,32), sem mudança de sentido, registradas na versão de estudo.
+Layton, Brill NHC II,2-7, vol. I, p. 56 / PDF 61 (34,1-22) e p. 58 / PDF 63 (34,22-34), ampliados. Linhas: 34 no arquivo, 34 no códice (34,1 a 34,34). Duas diferenças de letra (34,15 e 34,24-25) e uma emenda (34,32), sem mudança de sentido, registradas na versão de estudo. Em 34,15 e 34,24-25 o copta mostrado é o de Layton (F121).
 
 ## 2. Cada ⲁⲩⲱ tem o seu "e" (F51)
 
@@ -19,7 +19,7 @@ Contagem por script.
 | 34,11 | ⲁⲩⲱ ⲁϩⲛ̄ⲕⲟⲟⲩⲉ ϩⲉ | E outros caíram sobre |
 | 34,12 | ⲁⲩⲱ ⲁϥϯⲕⲁⲣⲡⲟⲥ ⲉϩⲣⲁⲓ̈ | e ela deu fruto |
 | 34,13 | ⲁⲩⲱ ϣⲉϫⲟⲩⲱⲧ⳿ ⲉⲥⲟⲧⲉ | e cento e vinte |
-| 34,15 | ⲁⲩⲱ ⲉⲓⲥϩⲏⲏⲧⲉ ϯϩⲁⲣⲉϩ | e eis que o |
+| 34,15 | ⲁⲩⲱ ⲉⲓⲥϩⲏⲏⲧⲉ ϯⲁⲣⲉϩ | e eis que o |
 | 34,17 | ⲁⲩⲱ ⲧⲉⲧⲛ̄ⲧⲡⲉ ⲙ̄ⲙⲟⲥ | e aquele que está |
 | 34,18 | ⲁⲩⲱ ⲛⲉⲧⲙⲟⲟⲩⲧ ⲥⲉⲟⲛϩ | e os que estão |
 | 34,18 | ⲁⲩⲱ ⲛⲉⲧⲟⲛϩ ⲥⲉⲛⲁⲙⲟⲩ | e os viventes não |
@@ -67,4 +67,4 @@ Um agente (Fable 5.2), com brief próprio, releu as páginas 33 a 37 contra o co
 - P1, aceita: por causa de quem, e não por quem (34,29-30).
 - P6, aceita: encheu a sua mão (34,4).
 - P11, aceita: 35,20 sai da lista da T34-N13, porque tem ⲁⲩⲱ.
-- P15, para Walber: qual forma do copta mostrar em 34,15, 34,24-25, 35,2 e 36,15; as diferenças estão registradas e o português não muda.
+- P15, decidida por Walber (F121): o copta de 34,15, 34,24-25, 35,2 e 36,15 passa à forma de Layton; o português não muda.

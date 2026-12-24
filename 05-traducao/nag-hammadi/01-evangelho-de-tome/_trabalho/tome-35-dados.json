@@ -18,8 +18,9 @@
   },
   {
    "numero": "2",
-   "original": "ⲫⲟⲥ ⲛ̄ⲣⲛ̄ⲛ̄ϩⲏⲧ⳿ ⲡⲉϫⲁϥ ⲛⲁϥ ⲛ̄ϭⲓⲑⲱⲙⲁⲥ",
-   "analise": "ⲛ̄ⲣⲛ̄ⲛ̄ϩⲏⲧ⳿: sensato, por ⲛ̄ⲣⲙ̄ⲛ̄ϩⲏⲧ, como em 33,30; lema de Dilley ⲣⲙⲛϩⲏⲧ. ⲡⲉϫⲁϥ ⲛⲁϥ ⲛ̄ϭⲓⲑⲱⲙⲁⲥ: disse-lhe Thomas; Θωμᾶς (Abbott-Smith p. 211 / PDF 225).",
+   "original_recebido": "ⲫⲟⲥ ⲛ̄ⲣⲛ̄ⲛ̄ϩⲏⲧ⳿ ⲡⲉϫⲁϥ ⲛⲁϥ ⲛ̄ϭⲓⲑⲱⲙⲁⲥ",
+   "original": "ⲫⲟⲥ ⲛ̄ⲣⲙ̄ⲛ̄ϩⲏⲧ⳿ ⲡⲉϫⲁϥ ⲛⲁϥ ⲛ̄ϭⲓⲑⲱⲙⲁⲥ",
+   "analise": "ⲛ̄ⲣⲙ̄ⲛ̄ϩⲏⲧ⳿: sensato, como em 33,30; forma de Layton (F121), e o lema de Dilley é o mesmo, ⲣⲙⲛϩⲏⲧ. ⲡⲉϫⲁϥ ⲛⲁϥ ⲛ̄ϭⲓⲑⲱⲙⲁⲥ: disse-lhe Thomas; Θωμᾶς (Abbott-Smith p. 211 / PDF 225).",
    "portugues": "sensato. Disse-lhe Thomas:"
   },
   {
@@ -237,7 +238,7 @@
   }
  ],
  "diferencas_layton": [
-  "35,2: Layton lê ⲛ̄ⲣⲙ̄ⲛ̄ϩⲏⲧ'; Dilley tem ⲛ̄ⲣⲛ̄ⲛ̄ϩⲏⲧ⳿, com lema ⲣⲙⲛϩⲏⲧ. Mesma palavra; provável engano de digitação do arquivo digital.",
+  "35,2: trocado (F121). Recebido de Dilley: ⲛ̄ⲣⲛ̄ⲛ̄ϩⲏⲧ⳿, com lema ⲣⲙⲛϩⲏⲧ. No texto: ⲛ̄ⲣⲙ̄ⲛ̄ϩⲏⲧ⳿, de Layton (p. 58 / PDF 63). Mesma palavra; provável engano de digitação do arquivo digital.",
   "35,14: Layton põe a cruz de texto corrompido antes de ⲛ̄ⲥⲣⲱϩⲕ'; as letras são as mesmas.",
   "35,36: Dilley ⲛⲁϣⲱ[ⲡⲉ]; Layton ⲛⲁϣⲱⲡⲉ, com pontos sob ϣⲱⲡⲉ.",
   "35,1: Layton põe ponto sob o ⲩ de ⲟⲩⲣⲱⲙⲉ; o nome começa em 34,34 na divisão de Layton.",
@@ -246,7 +247,7 @@
   "35,27: Layton ⲧⲏⲩⲧⲛ̄, com traço.",
   "Quebras de linha, só de lugar: Layton ⲛ̄ⲧⲉⲧⲙ̄|ⲙⲟⲟϣⲉ (20/21), ⲧⲉⲧⲛ̄ⲧⲁ|ⲡⲣⲟ (24/25), ⲡⲉⲧⲛ̄|ⲛⲏⲩ (25/26), ⲡⲉⲧⲙ̄|ⲙⲁⲩ (30/31) e ⲉⲛⲟⲩ|ϫⲉ (32/33)."
  ],
- "fecho_diferencas": "A diferença de letra de 35,2 não muda o sentido: as duas formas são a mesma palavra. Em 35,14 os dois têm o mesmo texto, que Layton considera corrompido (nota T35-N06). Fica o texto de Dilley.",
+ "fecho_diferencas": "A diferença de letra de 35,2 não muda o sentido: as duas formas são a mesma palavra. Em 35,14 os dois têm o mesmo texto, que Layton considera corrompido (nota T35-N06). Em 35,2 fica a forma de Layton (F121); no resto, o texto de Dilley.",
  "notas": [
   {
    "id": "T35-N01",

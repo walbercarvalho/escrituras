@@ -4,7 +4,7 @@ Data: 24/12/2026. Original percorrido palavra por palavra contra o português de
 
 ## 1. Texto de Dilley contra a imagem de Layton
 
-Layton, Brill NHC II,2-7, vol. I, p. 58 / PDF 63 (35,1-26) e p. 60 / PDF 65 (35,26-36), ampliados. Linhas: 36 no arquivo, 36 no códice (35,1 a 35,36). Uma diferença de letra (35,2), sem mudança de sentido. Letras em lacuna em Dilley: ⲡⲉ, em 35,36, que Layton lê com pontos.
+Layton, Brill NHC II,2-7, vol. I, p. 58 / PDF 63 (35,1-26) e p. 60 / PDF 65 (35,26-36), ampliados. Linhas: 36 no arquivo, 36 no códice (35,1 a 35,36). Uma diferença de letra (35,2), sem mudança de sentido; o copta mostrado é o de Layton (F121). Letras em lacuna em Dilley: ⲡⲉ, em 35,36, que Layton lê com pontos.
 
 ## 2. Cada ⲁⲩⲱ tem o seu "e" (F51)
 
@@ -61,6 +61,6 @@ Nenhuma marcada no texto. A forma ⲛ̄ⲥⲣⲱϩⲕ (35,14), que Layton dá co
 Um agente (Fable 5.2), com brief próprio, releu as páginas 33 a 37 contra o copta, a imagem de Layton e os dicionários: [tome-33-37-leitor-independente.md](tome-33-37-leitor-independente.md), 20 propostas. Cada uma foi conferida na fonte antes de entrar (L088). As desta página:
 
 - P14, em parte: o sinal sob ⲟⲩⲣⲱⲙⲉ (35,1) é um ponto impresso sob o ⲩ, visto em imagem ampliada cinco vezes (Layton p. 58 / PDF 63); já estava registrado.
-- P15, para Walber: forma do copta em 35,2.
+- P15, decidida por Walber (F121): forma de Layton em 35,2.
 - P16, aceita: a abreviatura de três letras em 35,4 e 37,24 (T35-N03).
 - P19, aceita: Disse-lhes Iesous, como em 34,27 e 37,24.

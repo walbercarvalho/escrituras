@@ -97,7 +97,7 @@ estará o fim. Bem-aventurado
 
 **36,15**
 
-ⲡⲉⲧⲛⲁϩⲱϩⲉ ⲉⲣⲁⲧϥ̅ ϩⲛ̄ⲧⲁⲣⲭⲏ ⲁⲩⲱ
+ⲡⲉⲧⲛⲁ⟦ϩ⟧ⲱϩⲉ ⲉⲣⲁⲧϥ̅ ϩⲛ̄ⲧⲁⲣⲭⲏ ⲁⲩⲱ
 
 aquele que ficar de pé no princípio, e
 
@@ -223,7 +223,7 @@ discípulos com quem se parecem? Ele disse: Parecem-se
 
 ## Diferenças de sinal e de quebra de linha entre Dilley e Layton
 
-- 36,15: Dilley tem ⲡⲉⲧⲛⲁϩⲱϩⲉ; Layton mostra que o copista cancelou o ϩ que vem depois de ⲛⲁ, ⲡⲉⲧⲛⲁ⟦ϩ⟧ⲱϩⲉ. A palavra é ⲱϩⲉ, como em 36,4.
+- 36,15: trocado (F121). Recebido de Dilley: ⲡⲉⲧⲛⲁϩⲱϩⲉ. No texto: ⲡⲉⲧⲛⲁ⟦ϩ⟧ⲱϩⲉ, de Layton (p. 60 / PDF 65); os colchetes duplos marcam o ϩ que o copista cancelou. A palavra é ⲱϩⲉ, como em 36,4.
 - 36,4: Dilley tem um ponto · depois de ⲁⲩⲱ, que Layton não tem.
 - 36,29: o acréscimo ⟨ⲥ⟩ é o mesmo nos dois; Layton registra também ⟨ⲉⲥ⟩, de Guillaumont.
 - 36,35: Layton põe ponto sob o ⲧ de ⲧⲏⲥ, letra lida com dúvida.
@@ -231,7 +231,7 @@ discípulos com quem se parecem? Ele disse: Parecem-se
 - 36,18: Layton põe apóstrofo dentro de ⲡⲉⲛ'ⲧⲁϩϣⲱⲡⲉ.
 - Quebras de linha, só de lugar: Layton ϭⲙ̄|ϭⲱⲙϥ' (7/8), ϫⲟ|ⲟⲥ (9/10), ⲛⲉⲉⲓⲱ|ⲛⲉ (20/21), ⲡⲁⲣⲁ'|ⲇⲓⲥⲟⲥ (22/23) e ⲡⲁ|ⲣⲁ (29/30).
 
-A diferença de 36,15 não muda o sentido: é a mesma palavra, com uma letra que o copista cancelou. Fica o texto de Dilley.
+A diferença de 36,15 não muda o sentido: é a mesma palavra, com uma letra que o copista cancelou. Em 36,15 fica a forma de Layton (F121); no resto, o texto de Dilley.
 
 ## Notas
 

@@ -97,7 +97,7 @@ a sessenta por medida [?] e cento e vinte por medida.
 
 **34,15**
 
-ⲡⲕⲟⲥⲙⲟⲥ ⲁⲩⲱ ⲉⲓⲥϩⲏⲏⲧⲉ ϯϩⲁⲣⲉϩ ⲉⲣⲟϥ⳿
+ⲡⲕⲟⲥⲙⲟⲥ ⲁⲩⲱ ⲉⲓⲥϩⲏⲏⲧⲉ ϯⲁⲣⲉϩ ⲉⲣⲟϥ⳿
 
 o mundo, e eis que o guardo
 
@@ -151,13 +151,13 @@ um, fizestes os dois. Quando, porém,
 
 **34,24**
 
-ⲉⲧⲉⲧⲛ̄ϣⲁϣⲱⲡⲉ ⲛ̄ⲥⲛⲁⲩ · ⲟⲩ ⲡⲉⲧ
+ⲉⲧⲉⲧⲛ̄ϣⲁϣⲱⲡⲉ ⲛ̄ⲥⲛⲁⲩ · ⲟⲩ ⲡⲉ ⲉⲧⲉ
 
 vos tornardes dois, que
 
 **34,25**
 
-ⲉⲧⲛ̄ⲛⲁⲁϥ · ⲡⲉϫⲉⲙ̄ⲙⲁⲑⲏⲧⲏⲥ ⲛ̄ⲓ︤ⲥ︥ ϫⲉⲧⲛ̄
+ⲧⲛ̄ⲛⲁⲁϥ · ⲡⲉϫⲉⲙ̄ⲙⲁⲑⲏⲧⲏⲥ ⲛ̄ⲓ︤ⲥ︥ ϫⲉⲧⲛ̄
 
 fareis? (12) Disseram os discípulos a Iesous:
 
@@ -217,8 +217,8 @@ justo. Disse-lhe
 
 ## Diferenças de sinal e de quebra de linha entre Dilley e Layton
 
-- 34,15: Layton lê ϯⲁⲣⲉϩ, sem o ϩ inicial, e anota que é o mesmo que ϯϩⲁⲣⲉϩ; Dilley tem ϯϩⲁⲣⲉϩ. Mesmo verbo.
-- 34,24-25: Layton lê ⲟⲩ ⲡⲉ ⲉⲧⲉ|ⲧⲛ̄ⲛⲁⲁϥ; Dilley, ⲟⲩ ⲡⲉⲧ|ⲉⲧⲛ̄ⲛⲁⲁϥ. Mesma frase, que fareis.
+- 34,15: trocado (F121). Recebido de Dilley: ϯϩⲁⲣⲉϩ. No texto: ϯⲁⲣⲉϩ, de Layton (p. 56 / PDF 61), que anota ser o mesmo que ϯϩⲁⲣⲉϩ. Motivo: é a forma escrita no códice.
+- 34,24-25: trocado (F121). Recebido de Dilley: ⲟⲩ ⲡⲉⲧ|ⲉⲧⲛ̄ⲛⲁⲁϥ. No texto: ⲟⲩ ⲡⲉ ⲉⲧⲉ|ⲧⲛ̄ⲛⲁⲁϥ, de Layton (p. 58 / PDF 63). Mesma frase, que fareis.
 - 34,32: Dilley completa uma letra, ϫⲉⲉ⟨ⲓ⟩ⲉⲓⲛⲉ; Layton guarda ⲉⲉⲓⲛⲉ, como no códice.
 - 34,34 e 35,1: Layton põe ⲙⲁⲑ' no fim da página 34 e ⲑⲁⲓⲟⲥ no começo da 35; Dilley põe o nome inteiro em 35,1.
 - 34,34: Layton põe ponto sob o ⲅ de ⲅⲉⲗⲟⲥ, letra lida com dúvida.
@@ -230,7 +230,7 @@ justo. Disse-lhe
 - 34,24: Layton ⲥⲛⲁⲩ' com apóstrofo; Dilley põe o ponto ·.
 - Quebra de linha, só de lugar: Layton ⲛⲁⲣ̄ⲡⲁ|ⲣⲁⲅⲉ (16/17).
 
-As duas diferenças de letra (34,15 e 34,24-25) e a emenda de 34,32 não mudam o sentido. Fica o texto de Dilley.
+As duas diferenças de letra (34,15 e 34,24-25) e a emenda de 34,32 não mudam o sentido. Em 34,15 e 34,24-25 fica a forma de Layton (F121); no resto, o texto de Dilley.
 
 ## Notas
 

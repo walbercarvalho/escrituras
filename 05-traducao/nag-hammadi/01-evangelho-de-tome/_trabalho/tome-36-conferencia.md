@@ -4,7 +4,7 @@ Data: 24/12/2026. Original percorrido palavra por palavra contra o português de
 
 ## 1. Texto de Dilley contra a imagem de Layton
 
-Layton, Brill NHC II,2-7, vol. I, p. 60 / PDF 65 (36,1-33) e p. 62 / PDF 67 (36,33-35), ampliados. Linhas: 35 no arquivo, 35 no códice (36,1 a 36,35). Uma diferença de letra (36,15), o ϩ cancelado pelo copista. Acréscimo de editor ⟨ⲥ⟩ em 36,29, igual nos dois.
+Layton, Brill NHC II,2-7, vol. I, p. 60 / PDF 65 (36,1-33) e p. 62 / PDF 67 (36,33-35), ampliados. Linhas: 35 no arquivo, 35 no códice (36,1 a 36,35). Uma diferença de letra (36,15), o ϩ cancelado pelo copista; o copta mostrado é o de Layton (F121). Acréscimo de editor ⟨ⲥ⟩ em 36,29, igual nos dois.
 
 ## 2. Cada ⲁⲩⲱ tem o seu "e" (F51)
 
@@ -67,5 +67,5 @@ Um agente (Fable 5.2), com brief próprio, releu as páginas 33 a 37 contra o co
 - P8, não aceita: o motivo dado não vale, porque 34,2 e 37,18-19 têm ⲙ̄ⲙⲟϥ, e não ⲙ̄ⲙⲁⲩ (Layton p. 56 / PDF 61 e p. 62 / PDF 67); ali fica, com a T36-N08.
 - P10, aceita: cair, como nas outras frases com ϩⲟⲧⲁⲛ (36,30-31).
 - P14, aceita: quebra de linha 36,7-8 na lista de diferenças.
-- P15, para Walber: forma do copta em 36,15.
+- P15, decidida por Walber (F121): forma de Layton em 36,15.
 - P20, não aceita: o copta traz o sujeito eu no próprio verbo, ϯⲛⲁϯ, e o português precisa de uma palavra antes de vos no começo da fala.

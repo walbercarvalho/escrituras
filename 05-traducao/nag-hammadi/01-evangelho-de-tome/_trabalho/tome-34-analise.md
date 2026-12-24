@@ -117,9 +117,9 @@ Português: (10) Disse Iesous: Lancei um fogo sobre
 
 ## 34,15
 
-ⲡⲕⲟⲥⲙⲟⲥ ⲁⲩⲱ ⲉⲓⲥϩⲏⲏⲧⲉ ϯϩⲁⲣⲉϩ ⲉⲣⲟϥ⳿
+ⲡⲕⲟⲥⲙⲟⲥ ⲁⲩⲱ ⲉⲓⲥϩⲏⲏⲧⲉ ϯⲁⲣⲉϩ ⲉⲣⲟϥ⳿
 
-ⲡⲕⲟⲥⲙⲟⲥ: grego κόσμος, mundo (Abbott-Smith p. 255 / PDF 269). ⲁⲩⲱ: e. ⲉⲓⲥϩⲏⲏⲧⲉ: eis (Azevedo p. 27 / PDF 73). ϯϩⲁⲣⲉϩ ⲉⲣⲟϥ⳿: presente de ϩⲁⲣⲉϩ, guardar (Azevedo p. 147 / PDF 193), com ϥ, masculino: o fogo ou o mundo (nota T34-N06). Layton lê no códice ϯⲁⲣⲉϩ, sem ϩ, forma da mesma palavra.
+ⲡⲕⲟⲥⲙⲟⲥ: grego κόσμος, mundo (Abbott-Smith p. 255 / PDF 269). ⲁⲩⲱ: e. ⲉⲓⲥϩⲏⲏⲧⲉ: eis (Azevedo p. 27 / PDF 73). ϯⲁⲣⲉϩ ⲉⲣⲟϥ⳿: presente de ϩⲁⲣⲉϩ, guardar (Azevedo p. 147 / PDF 193), com ϥ, masculino: o fogo ou o mundo (nota T34-N06). Forma do códice, sem o primeiro ϩ, lida por Layton (F121).
 
 Português: o mundo, e eis que o guardo
 
@@ -189,17 +189,17 @@ Português: um, fizestes os dois. Quando, porém,
 
 ## 34,24
 
-ⲉⲧⲉⲧⲛ̄ϣⲁϣⲱⲡⲉ ⲛ̄ⲥⲛⲁⲩ · ⲟⲩ ⲡⲉⲧ
+ⲉⲧⲉⲧⲛ̄ϣⲁϣⲱⲡⲉ ⲛ̄ⲥⲛⲁⲩ · ⲟⲩ ⲡⲉ ⲉⲧⲉ
 
-ⲉⲧⲉⲧⲛ̄ϣⲁϣⲱⲡⲉ ⲛ̄ⲥⲛⲁⲩ: condicional de ϣⲱⲡⲉ, tornar-se (Azevedo p. 140 / PDF 186), dois, aqui sem artigo. ⲟⲩ ⲡⲉⲧ: que é o que; completa-se em 34,25.
+ⲉⲧⲉⲧⲛ̄ϣⲁϣⲱⲡⲉ ⲛ̄ⲥⲛⲁⲩ: condicional de ϣⲱⲡⲉ, tornar-se (Azevedo p. 140 / PDF 186), dois, aqui sem artigo. ⲟⲩ ⲡⲉ ⲉⲧⲉ: que é o que; completa-se em 34,25.
 
 Português: vos tornardes dois, que
 
 ## 34,25
 
-ⲉⲧⲛ̄ⲛⲁⲁϥ · ⲡⲉϫⲉⲙ̄ⲙⲁⲑⲏⲧⲏⲥ ⲛ̄ⲓ︤ⲥ︥ ϫⲉⲧⲛ̄
+ⲧⲛ̄ⲛⲁⲁϥ · ⲡⲉϫⲉⲙ̄ⲙⲁⲑⲏⲧⲏⲥ ⲛ̄ⲓ︤ⲥ︥ ϫⲉⲧⲛ̄
 
-ⲡⲉⲧ|ⲉⲧⲛ̄ⲛⲁⲁϥ: o que fareis, futuro de ⲉⲓⲣⲉ (Azevedo p. 27 / PDF 73). ⲡⲉϫⲉⲙ̄ⲙⲁⲑⲏⲧⲏⲥ: disseram os discípulos (Abbott-Smith p. 275 / PDF 289); o ⲙ̄ é o artigo plural. ⲛ̄ⲓ︤ⲥ︥: a Iesous. ϫⲉⲧⲛ̄: abre a fala; sujeito nós, completa-se em 34,26.
+ⲉⲧⲉ|ⲧⲛ̄ⲛⲁⲁϥ: o que fareis, futuro de ⲉⲓⲣⲉ (Azevedo p. 27 / PDF 73). ⲡⲉϫⲉⲙ̄ⲙⲁⲑⲏⲧⲏⲥ: disseram os discípulos (Abbott-Smith p. 275 / PDF 289); o ⲙ̄ é o artigo plural. ⲛ̄ⲓ︤ⲥ︥: a Iesous. ϫⲉⲧⲛ̄: abre a fala; sujeito nós, completa-se em 34,26.
 
 Português: fareis? (12) Disseram os discípulos a Iesous:
 

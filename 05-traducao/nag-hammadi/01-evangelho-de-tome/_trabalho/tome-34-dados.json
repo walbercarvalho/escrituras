@@ -102,8 +102,9 @@
   },
   {
    "numero": "15",
-   "original": "ⲡⲕⲟⲥⲙⲟⲥ ⲁⲩⲱ ⲉⲓⲥϩⲏⲏⲧⲉ ϯϩⲁⲣⲉϩ ⲉⲣⲟϥ⳿",
-   "analise": "ⲡⲕⲟⲥⲙⲟⲥ: grego κόσμος, mundo (Abbott-Smith p. 255 / PDF 269). ⲁⲩⲱ: e. ⲉⲓⲥϩⲏⲏⲧⲉ: eis (Azevedo p. 27 / PDF 73). ϯϩⲁⲣⲉϩ ⲉⲣⲟϥ⳿: presente de ϩⲁⲣⲉϩ, guardar (Azevedo p. 147 / PDF 193), com ϥ, masculino: o fogo ou o mundo (nota T34-N06). Layton lê no códice ϯⲁⲣⲉϩ, sem ϩ, forma da mesma palavra.",
+   "original_recebido": "ⲡⲕⲟⲥⲙⲟⲥ ⲁⲩⲱ ⲉⲓⲥϩⲏⲏⲧⲉ ϯϩⲁⲣⲉϩ ⲉⲣⲟϥ⳿",
+   "original": "ⲡⲕⲟⲥⲙⲟⲥ ⲁⲩⲱ ⲉⲓⲥϩⲏⲏⲧⲉ ϯⲁⲣⲉϩ ⲉⲣⲟϥ⳿",
+   "analise": "ⲡⲕⲟⲥⲙⲟⲥ: grego κόσμος, mundo (Abbott-Smith p. 255 / PDF 269). ⲁⲩⲱ: e. ⲉⲓⲥϩⲏⲏⲧⲉ: eis (Azevedo p. 27 / PDF 73). ϯⲁⲣⲉϩ ⲉⲣⲟϥ⳿: presente de ϩⲁⲣⲉϩ, guardar (Azevedo p. 147 / PDF 193), com ϥ, masculino: o fogo ou o mundo (nota T34-N06). Forma do códice, sem o primeiro ϩ, lida por Layton (F121).",
    "portugues": "o mundo, e eis que o guardo"
   },
   {
@@ -159,8 +160,9 @@
   },
   {
    "numero": "24",
-   "original": "ⲉⲧⲉⲧⲛ̄ϣⲁϣⲱⲡⲉ ⲛ̄ⲥⲛⲁⲩ · ⲟⲩ ⲡⲉⲧ",
-   "analise": "ⲉⲧⲉⲧⲛ̄ϣⲁϣⲱⲡⲉ ⲛ̄ⲥⲛⲁⲩ: condicional de ϣⲱⲡⲉ, tornar-se (Azevedo p. 140 / PDF 186), dois, aqui sem artigo. ⲟⲩ ⲡⲉⲧ: que é o que; completa-se em 34,25.",
+   "original_recebido": "ⲉⲧⲉⲧⲛ̄ϣⲁϣⲱⲡⲉ ⲛ̄ⲥⲛⲁⲩ · ⲟⲩ ⲡⲉⲧ",
+   "original": "ⲉⲧⲉⲧⲛ̄ϣⲁϣⲱⲡⲉ ⲛ̄ⲥⲛⲁⲩ · ⲟⲩ ⲡⲉ ⲉⲧⲉ",
+   "analise": "ⲉⲧⲉⲧⲛ̄ϣⲁϣⲱⲡⲉ ⲛ̄ⲥⲛⲁⲩ: condicional de ϣⲱⲡⲉ, tornar-se (Azevedo p. 140 / PDF 186), dois, aqui sem artigo. ⲟⲩ ⲡⲉ ⲉⲧⲉ: que é o que; completa-se em 34,25.",
    "portugues": "vos tornardes dois, que"
   },
   {
@@ -168,8 +170,9 @@
    "ditos": [
     "12"
    ],
-   "original": "ⲉⲧⲛ̄ⲛⲁⲁϥ · ⲡⲉϫⲉⲙ̄ⲙⲁⲑⲏⲧⲏⲥ ⲛ̄ⲓ︤ⲥ︥ ϫⲉⲧⲛ̄",
-   "analise": "ⲡⲉⲧ|ⲉⲧⲛ̄ⲛⲁⲁϥ: o que fareis, futuro de ⲉⲓⲣⲉ (Azevedo p. 27 / PDF 73). ⲡⲉϫⲉⲙ̄ⲙⲁⲑⲏⲧⲏⲥ: disseram os discípulos (Abbott-Smith p. 275 / PDF 289); o ⲙ̄ é o artigo plural. ⲛ̄ⲓ︤ⲥ︥: a Iesous. ϫⲉⲧⲛ̄: abre a fala; sujeito nós, completa-se em 34,26.",
+   "original_recebido": "ⲉⲧⲛ̄ⲛⲁⲁϥ · ⲡⲉϫⲉⲙ̄ⲙⲁⲑⲏⲧⲏⲥ ⲛ̄ⲓ︤ⲥ︥ ϫⲉⲧⲛ̄",
+   "original": "ⲧⲛ̄ⲛⲁⲁϥ · ⲡⲉϫⲉⲙ̄ⲙⲁⲑⲏⲧⲏⲥ ⲛ̄ⲓ︤ⲥ︥ ϫⲉⲧⲛ̄",
+   "analise": "ⲉⲧⲉ|ⲧⲛ̄ⲛⲁⲁϥ: o que fareis, futuro de ⲉⲓⲣⲉ (Azevedo p. 27 / PDF 73). ⲡⲉϫⲉⲙ̄ⲙⲁⲑⲏⲧⲏⲥ: disseram os discípulos (Abbott-Smith p. 275 / PDF 289); o ⲙ̄ é o artigo plural. ⲛ̄ⲓ︤ⲥ︥: a Iesous. ϫⲉⲧⲛ̄: abre a fala; sujeito nós, completa-se em 34,26.",
    "portugues": "fareis? (12) Disseram os discípulos a Iesous:"
   },
   {
@@ -231,8 +234,8 @@
   }
  ],
  "diferencas_layton": [
-  "34,15: Layton lê ϯⲁⲣⲉϩ, sem o ϩ inicial, e anota que é o mesmo que ϯϩⲁⲣⲉϩ; Dilley tem ϯϩⲁⲣⲉϩ. Mesmo verbo.",
-  "34,24-25: Layton lê ⲟⲩ ⲡⲉ ⲉⲧⲉ|ⲧⲛ̄ⲛⲁⲁϥ; Dilley, ⲟⲩ ⲡⲉⲧ|ⲉⲧⲛ̄ⲛⲁⲁϥ. Mesma frase, que fareis.",
+  "34,15: trocado (F121). Recebido de Dilley: ϯϩⲁⲣⲉϩ. No texto: ϯⲁⲣⲉϩ, de Layton (p. 56 / PDF 61), que anota ser o mesmo que ϯϩⲁⲣⲉϩ. Motivo: é a forma escrita no códice.",
+  "34,24-25: trocado (F121). Recebido de Dilley: ⲟⲩ ⲡⲉⲧ|ⲉⲧⲛ̄ⲛⲁⲁϥ. No texto: ⲟⲩ ⲡⲉ ⲉⲧⲉ|ⲧⲛ̄ⲛⲁⲁϥ, de Layton (p. 58 / PDF 63). Mesma frase, que fareis.",
   "34,32: Dilley completa uma letra, ϫⲉⲉ⟨ⲓ⟩ⲉⲓⲛⲉ; Layton guarda ⲉⲉⲓⲛⲉ, como no códice.",
   "34,34 e 35,1: Layton põe ⲙⲁⲑ' no fim da página 34 e ⲑⲁⲓⲟⲥ no começo da 35; Dilley põe o nome inteiro em 35,1.",
   "34,34: Layton põe ponto sob o ⲅ de ⲅⲉⲗⲟⲥ, letra lida com dúvida.",
@@ -244,7 +247,7 @@
   "34,24: Layton ⲥⲛⲁⲩ' com apóstrofo; Dilley põe o ponto ·.",
   "Quebra de linha, só de lugar: Layton ⲛⲁⲣ̄ⲡⲁ|ⲣⲁⲅⲉ (16/17)."
  ],
- "fecho_diferencas": "As duas diferenças de letra (34,15 e 34,24-25) e a emenda de 34,32 não mudam o sentido. Fica o texto de Dilley.",
+ "fecho_diferencas": "As duas diferenças de letra (34,15 e 34,24-25) e a emenda de 34,32 não mudam o sentido. Em 34,15 e 34,24-25 fica a forma de Layton (F121); no resto, o texto de Dilley.",
  "notas": [
   {
    "id": "T34-N01",
