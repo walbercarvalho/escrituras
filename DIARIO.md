@@ -1556,3 +1556,4 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Pendências para Walber: em REVISAO-PENDENTE, 4:16 (arremesso [?]) e, sem marca no texto, 4:17, 2:8, 6:2 e 6:5. Decidir se os paralelos com os evangelhos entram em nota.
 - Não conferido: Petermann (1851), a tradução alemã de Schmidt e o dicionário de Crum, que não estão na pasta; a p. 191 do Steindorff citada pelo leitor em 6:5; MacDermot só pela camada de texto.
 - Tempo real do lote: cerca de 1 h 30 min (das 14:20 às 15:50), do começo ao commit, com 23 minutos do leitor independente. Plano atualizado (etapa 6 em andamento). Nada enviado ao GitHub.
+- Resposta de Walber no mesmo dia: os paralelos com os evangelhos ficam fora das notas (F127).

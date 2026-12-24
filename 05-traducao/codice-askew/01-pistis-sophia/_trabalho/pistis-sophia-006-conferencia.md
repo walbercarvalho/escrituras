@@ -42,7 +42,7 @@ Leitor independente do lote (15 propostas em pistis-sophia-002-006-leitor-indepe
 | P2, ϩⲛ̅ⲟⲩ ⲛ̅ⲧⲟϥ ⲛⲉ em 6:5 | Azevedo p. 150 / PDF 196, em imagem: ϩⲉⲛ-, ϩⲛ̅-, artigo indefinido do plural; p. 113 / PDF 159: ⲟⲩ com artigo indefinido. A p. 191 do Steindorff, citada pelo leitor, não foi reaberta por mim | Aceita, com mudança de texto: o que são, por sua vez; a leitura em que são (apoios; divisão de Schmidt) fica na PS6-N04 e no REVISAO-PENDENTE.md, sem marca |
 | P4, relativa presa a vestimenta em 6:11 | Linha copta e Schmidt p. 9, l. 9 a 13, recorte: o sujeito ⲛ̅ϭⲓⲫⲁⲉ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ vem no fim, seguido de ⲉⲧⲉⲛ̅ⲧⲟϥ ⲡⲉ | Aceita: ainda não me enviou a minha vestimenta o último mistério, que é o vigésimo quarto mistério; PS6-N08 |
 | P13, ⲁⲩⲱ ⲟⲛ em 6:2 | Capítulo 1, 1:18: E ainda | Aceita: e ainda ficou perturbado o mundo todo |
-| P11, paralelos com Mateus 5:12 e 28:18 e João 16:25 | Não conferidos contra o grego | Não entrou: são indicações da edição de MacDermot (direitos reservados); fica para decisão de Walber |
+| P11, paralelos com Mateus 5:12 e 28:18 e João 16:25 | Não conferidos contra o grego | Não entrou: são indicações da edição de MacDermot (direitos reservados); Walber decidiu deixar de fora (F127) |
 
 Estado depois das mudanças (montar.py): 13 frases, 2 trocas, 9 notas, 0 avisos; marcas [?] no texto: 0.
 

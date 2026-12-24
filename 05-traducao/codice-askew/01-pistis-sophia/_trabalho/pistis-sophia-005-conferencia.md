@@ -37,7 +37,7 @@ Leitor independente do lote (15 propostas em pistis-sophia-002-006-leitor-indepe
 | Proposta | Conferência | Resultado |
 |---|---|---|
 | P15, que lido como relativo em 5:2 | Linha copta: ϫⲉⲁⲩϣⲧⲟⲣⲧⲣ̅, com o sujeito eles no verbo | Aceita: que eles ficaram perturbados; PS5-N03 |
-| P11, paralelo com Mateus 14:27 e Marcos 6:50 | Não conferido contra o grego | Não entrou: é indicação da edição de MacDermot (direitos reservados); fica para decisão de Walber |
+| P11, paralelo com Mateus 14:27 e Marcos 6:50 | Não conferido contra o grego | Não entrou: é indicação da edição de MacDermot (direitos reservados); Walber decidiu deixar de fora (F127) |
 
 Estado depois das mudanças (montar.py): 2 frases, 0 trocas, 4 notas, 0 avisos; marcas [?] no texto: 0.
 
