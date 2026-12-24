@@ -33,7 +33,7 @@ Estimativas de ordem de grandeza. O ritmo previsto dos livros (cerca de 7 minuto
 | 3 | Preparar: arquivo de trabalho por capítulo e ferramentas de recorte, dicionário e montagem; mapa de páginas e índice do Azevedo ficam por capítulo, no glossário | Claude | 30 min | ~25 min | 150–300 mil | Sonnet 5.5 | feita |
 | 4 | Capítulo 1 (51 frases, 397 palavras; Schmidt p. 1 a 4) | Claude | 1 h 30 | ~1 h 40 | 600 mil–1 mi | Opus 5.5 (Fable 5.2 no leitor) | feita |
 | 5 | Walber ajusta o estilo do capítulo 1 | Walber | 20 min | ~5 min | ~10 mil | | feita (F118) |
-| 6 | Livro 1: capítulos 2 a 62 (37.156 palavras), cerca de 15 lotes | Claude | ~43 h | | 30–55 mi | Opus 5.5 (Fable 5.2 no leitor) | próxima, sessão nova por lote |
+| 6 | Livro 1: capítulos 2 a 62 (37.156 palavras), cerca de 15 lotes. Lote 1 feito em 24/12/2026: capítulos 2 a 6 (73 frases, 1.731 palavras da fonte) | Claude | ~35 h para o que falta (capítulos 7 a 62; a previsão inicial da etapa era ~43 h) | ~1 h 30 no lote 1 | 30–55 mi | Opus 5.5 (Fable 5.2 no leitor) | em andamento, sessão nova por lote |
 | 7 | Livro 2: capítulos 63 a 101 (39.843 palavras), cerca de 16 lotes | Claude | ~46 h | | 30–60 mi | Opus 5.5 (Fable 5.2 no leitor) | pendente, sessão nova por lote |
 | 8 | Livro 3: capítulos 102 a 135 (31.210 palavras), cerca de 13 lotes | Claude | ~36 h | | 25–45 mi | Opus 5.5 (Fable 5.2 no leitor) | pendente, sessão nova por lote |
 | 9 | Livro 4: capítulos 136 a 148 e pós-escrito (10.386 palavras), cerca de 5 lotes | Claude | ~12 h | | 8–15 mi | Opus 5.5 (Fable 5.2 no leitor) | pendente, sessão nova por lote |
@@ -41,7 +41,7 @@ Estimativas de ordem de grandeza. O ritmo previsto dos livros (cerca de 7 minuto
 | 11 | Balanço, lições, registros, nota do vault e commit | Claude | 1 h | | 200–400 mil | Opus 5.5 | pendente |
 | 12 | Aprovação de Walber | Walber | a critério dele | | | | pendente |
 
-Total previsto do que falta: cerca de 143 horas de trabalho do agente e de 100 a 180 milhões de tokens.
+Total previsto do que falta: cerca de 134 horas de trabalho do agente e de 100 a 180 milhões de tokens. Ritmo medido no lote 1: 5,2 minutos por 100 palavras da fonte, contra 7 previstos; o resto do livro 1 foi refeito a 6; os livros 2 a 4 não mudaram.
 
 ## Ferramentas
 
@@ -75,3 +75,5 @@ Avaliar depois, com decisão de Walber: Coptic Dictionary Online, se o Azevedo f
 - Palavra grega com verbete no léxico não perde o [?] sozinha: o verbete precisa trazer o sentido usado (προβολή e χαραγμή não trazem).
 - Abrir a gramática antes de escrever que a função de uma forma não foi conferida: Steindorff cita a própria frase 1:18.
 - Registros compartilhados com outra sessão: reler o fim do arquivo antes de gravar e levar só o próprio trecho no commit.
+- Ritmo medido no lote 1 (capítulos 2 a 6): 5,2 minutos por 100 palavras da fonte, com 23 minutos do leitor independente; é um lote só, de narrativa simples, e por isso só o resto do livro 1 foi refeito.
+- O leitor independente acerta onde a releitura não acerta: sujeito copta posto no fim e seguido de relativa (6:11), nota que diz nenhum dicionário sem abrir o boáirico (4:16), relativa no presente levada ao passado (4:7). Procurar esses três casos antes de chamar o leitor.

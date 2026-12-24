@@ -2291,6 +2291,92 @@ Copta do Coptic Scriptorium (corpus pistis.sophia, sobre Petermann 1851), confer
 
 Convenções fixadas no capítulo 1 (PS1-N11, PS1-N16): ϫⲱ ⲙ̅ⲙⲟⲥ ... ϫⲉ não traduz o anúncio da fala; ⲙⲛ̅ entre nomes é e; ⲁⲩⲱ ⲙⲛ̅ é e mais (Azevedo p. 50 / PDF 96). Marca [?] nas palavras gregas sem verbete: critério na PS1-N09.
 
+## Pistis Sophia (Códice Askew), capítulos 2 a 6: propostas, 24/12/2026
+
+Mesmas fontes e convenções da seção do capítulo 1 (acima). Azevedo: página impressa = PDF − 46, aberto em imagem; onde a página vem da sessão do Evangelho de Tomé e não foi reaberta, está dito. Strong pela camada de texto; LSJ pelo arquivo e identificador; Steindorff por parágrafo e página (impressa = PDF − 26), em imagem. As formas do capítulo 1 valem sem repetição aqui.
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ⲡⲧⲟⲟⲩ ⲛ̅ⲛ̅ϫⲟⲉⲓⲧ | ptoou nnjoeit | o monte das Oliveiras | ⲧⲟⲟⲩ: monte; ϫⲟⲉⲓⲧ: oliveira, azeitona | 2:1 | Azevedo p. 105 / PDF 151 (ⲧⲟⲟⲩ); p. 172 / PDF 218 (ϫⲟⲉⲓⲧ) | Nome de lugar formado de duas palavras comuns do copta; traduzido. Também 6:11 e 6:13. |
+| ⲧⲱⲃⲉ | Tōbe | Tobe (ⲧⲱⲃⲉ, quinto mês do ano copta) | nome do quinto mês do ano copta | 2:6 | Azevedo p. 107 / PDF 153 | Termo preservado, com o sentido entre parênteses na primeira ocorrência (F11). A correspondência com o nosso calendário não foi conferida (PS2-N07). Também 3:7 e 3:11. |
+| ϩⲣⲁⲃⲃⲉⲓ | hrabbei | rabi (ϩⲣⲁⲃⲃⲉⲓ, "mestre") | ῥαββί, do hebraico: meu grande, mestre | 6:5 | Strong 4461 / PDF 418 | Forma do glossário geral (rabi, primeira linha da tabela de termos). O copta escreve o grego com ϩ. |
+| ⲙⲁⲕⲁⲣⲓⲟⲥ | makarios | bem-aventurado | μακάριος: feliz, ditoso | 2:2 | Strong 3107 / PDF 291; LSJ arquivo 13, n64586 | Forma do Evangelho de Tomé. |
+| ⲣⲁϣⲉ; ⲧⲉⲗⲏⲗ | rashe; telēl | alegrar-se, alegria; exultar | ⲣⲁϣⲉ: alegrar-se; ⲧⲉⲗⲏⲗ: regozijar-se, exultar | 2:1 | Azevedo p. 78 / PDF 124; p. 101 / PDF 147 | Dois verbos, duas palavras (PS2-N03). Também 6:4 e 6:6. |
+| ⲉⲙⲁϣⲟ; ⲉⲙⲁⲧⲉ | emasho; emate | muito; grandemente | ⲉⲙⲁϣⲟ: muito, grandemente; ⲉⲙⲁⲧⲉ: muito | 2:1; 4:10 | Azevedo p. 46 / PDF 92 (ⲙⲁϣⲟ); p. 18 / PDF 64 (ⲉⲙⲁⲧⲉ) | Dois advérbios, duas palavras (PS4-N04). ⲙ̅ⲙⲁⲧⲉ continua somente. |
+| ⲟⲟϩ; ⲣⲏ; ⲉⲃⲟⲧ | ooh; rē; ebot | lua; sol; mês | | 2:6; 2:8; 2:6 | Azevedo p. 69 / PDF 115; p. 78 / PDF 124; p. 17 / PDF 63 | ⲥⲟⲩⲙⲛ̅ⲧⲏ ⲙ̅ⲡⲟⲟϩ: o quinze da lua (ⲙⲛ̅ⲧⲏ, p. 51 / PDF 97). |
+| ⲃⲁⲥⲓⲥ | basis | base | βάσις: passo; pé; aquilo sobre que se está, base, pedestal | 2:8 | Azevedo p. 10 / PDF 56; Strong 939 / PDF 88; LSJ arquivo 2, n19563 | MacDermot traduz path e anota lit. basis (PS2-N08). |
+| ⲇⲩⲛⲁⲙⲓⲥ; ϭⲟⲙ | dynamis; chom | poder; força | δύναμις: poder, força; ϭⲟⲙ: força, poder | 2:9; 2:15 | Strong 1411 / PDF 132; LSJ arquivo 4, n28569; Azevedo p. 181 / PDF 227 | A palavra grega e a copta dizem a mesma coisa em 2:9 e 2:15; ficam duas palavras para o leitor ver a troca (PS2-N09). ⲧⲣⲓⲇⲩⲛⲁⲙⲓⲥ do capítulo 1 é de tríplice poder. |
+| ⲣ̅-ⲟⲩⲟⲉⲓⲛ | r-ouoein | luzir | fazer luz, brilhar | 2:9 | Azevedo p. 116 / PDF 162 | Guarda a raiz de luz (ⲟⲩⲟⲉⲓⲛ). |
+| ϣⲓ; ⲁⲧϯϣⲓ ⲉⲣⲟϥ | shi; attishi erof | medida; sem medida | ϣⲓ: medir, medida | 2:10; 2:25 | Azevedo p. 133 / PDF 179; p. 7 / PDF 53 (ⲁⲧ-) | ⲉⲙⲛ̅ϣⲓ ⲉ: não havendo medida para. |
+| ⲉⲃⲟⲗ ⲛ̅ (causa) | ebol n | em razão de | para fora de, a partir de | 2:19 | Azevedo p. 57 / PDF 103 | Fica separado de ⲉⲧⲃⲉ, por causa de (PS2-N15). Também 2:20 e 6:2. |
+| ϩⲧⲟⲙⲧⲙ̅ | htomtm | escurecer | escurecer, ficar escuro | 2:20 | Azevedo p. 162 / PDF 208 | Também 6:2. |
+| ⲁⲕⲧⲓⲛ | aktin | raios | ἀκτίς: raio (de luz, do sol) | 2:21 | LSJ arquivo 1, n3751 | Não está no Strong. O copta escreve ⲁⲕⲧⲓⲛ, forma de nominativo que o LSJ registra. |
+| ϣⲏϣ | shēsh | igual | qualitativo de ϣⲱϣ: ser igual, nivelado | 2:22 | Azevedo p. 142 / PDF 188 | Com ⲙⲛ̅ (2:22, 4:11) e com ⲟⲩⲃⲉ (4:17). |
+| ⲙⲓⲛⲉ ⲙⲓⲛⲉ; ⲧⲩⲡⲟⲥ ⲧⲩⲡⲟⲥ | mine mine; typos typos | de várias espécies; de vários tipos | ⲙⲓⲛⲉ: espécie, qualidade, maneira; a repetição diz a variedade | 2:23; 2:24 | Azevedo p. 49 / PDF 95 | ⲧⲩⲡⲟⲥ continua tipo (capítulo 1). |
+| ⲥⲟⲧⲡ̅ ⲉ; ⲟⲩⲟⲧⲃ̅ ⲉ | sotp e; ouotb e | ser mais excelente do que; superar | ⲥⲱⲧⲡ̅: escolher, Q escolhido, excelente; ⲟⲩⲱⲧⲃ̅: passar, Q superar | 2:25; 4:12 | Azevedo p. 95 / PDF 141; p. 119 / PDF 165 | Dois verbos, duas palavras (PS4-N05). |
+| ⲧⲙ̅ⲡⲥⲟⲡ | tmpsop | muitas vezes | ⲥⲟⲡ: vez | 2:25 | Azevedo p. 91 / PDF 137 (remissão na p. 103 / PDF 149) | O sentido se apoia só nesse registro; a formação não está explicada (PS2-N18). Também 4:12, 4:14 e 4:18. |
+| ⲉⲟⲟⲩ | eoou | glória | glória, honra | 2:25 | Azevedo p. 19 / PDF 65 | Também 6:1 e 6:3. |
+| ϫⲓ | ji | receber; alcançar | tomar, receber; chegar a | 2:4; 2:26 | Azevedo p. 169 / PDF 215 | Alcançar em 2:26, onde a luz vai da terra aos céus (PS2-N19). |
+| ϩⲟⲧⲉ; ⲣ̅-ϩⲟⲧⲉ; ⲟ ⲛ̅ϩⲟⲧⲉ | hote; r-hote; o nhote | medo; ter medo; estar com medo | medo, temor | 2:27; 4:3; 4:1 | Azevedo p. 159 / PDF 205; p. 68 / PDF 114 (ⲟ ⲛ̅) | |
+| ϣⲧⲟⲣⲧⲣ̅ | shtortr | ficar perturbado; perturbação | perturbar, agitar; perturbação | 2:27 | forma do Evangelho de Tomé: Azevedo p. 138 / PDF 184, não reaberta | Verbo e nome com a mesma raiz em 5:2. |
+| ϣⲏⲙ ϣⲏⲙ; ⲛ̅ⲟⲩϣⲏⲙ; ⲛ̅ⲟⲩⲕⲟⲩⲓ̈ | shēm shēm; noushēm; noukoui | pouco a pouco; um pouco; um pouco | ϣⲏⲙ: pequeno, pouco; ⲕⲟⲩⲓ: pequeno, pouco | 3:1; 2:5; 6:11 | Azevedo p. 132 / PDF 178; p. 36 / PDF 82 | As duas palavras coptas dão um pouco. |
+| ⲧⲟⲓ̈ⲗⲉ; ϩⲱⲗ | toile; hōl | elevar-se; voar | ⲧⲟⲓⲗⲉ: subir, elevar-se; ϩⲱⲗ: voar | 3:2 | Azevedo p. 104 / PDF 150; p. 164 / PDF 210 | O texto dá as duas palavras ligadas por ou (PS3-N02). |
+| ϫⲓⲥⲉ | jise | altura | altura; elevar | 3:2 | Azevedo p. 170 / PDF 216 | Também 3:12 e 6:9. |
+| ϭⲱϣⲧ̅ ⲛ̅ⲥⲁ | chōsht nsa | olhar atrás de | ϭⲱϣⲧ̅: olhar; ⲛ̅ⲥⲁ: atrás de, depois de | 3:3 | Azevedo p. 185 / PDF 231; p. 82 / PDF 128 | |
+| ⲃⲱⲕ ⲉϩⲣⲁⲓ̈ | bōk ehrai | subir | ⲃⲱⲕ: ir; ⲉϩⲣⲁⲓ̈: para cima | 3:4 | Azevedo p. 13 / PDF 59; p. 160 / PDF 206 | ⲃⲱⲕ sozinho é ir (6:5, 6:6). |
+| ⲥⲓⲅⲏ | sigē | silêncio | σιγή: silêncio | 3:5 | Strong 4602 / PDF 431; LSJ arquivo 21, n93968 | |
+| ϣⲟⲟⲡ | shoop | existir; estar; haver | qualitativo de ϣⲱⲡⲉ: existir, estar | 2:14 | capítulo 1 | Existir é a forma do capítulo 1. Variações deste lote, com o motivo: estar para o estado das pessoas (3:5, em um grande silêncio); haver para o terremoto (4:3); a luz que ele é ou era (2:10, 2:18, 4:9, 6:2), com a outra leitura em nota (PS2-N10). |
+| ⲛⲟⲉⲓⲛ; ⲕⲓⲙ; ⲕⲙ̅ⲧⲟ | noein; kim; kmto | agitar-se; mover-se; terremoto | ⲛⲟⲉⲓⲛ: tremer, agitar-se; ⲕⲓⲙ: mover; ⲕⲙ̅ⲧⲟ: tremor de terra | 3:8; 3:9; 4:3 | Azevedo p. 61 / PDF 107; p. 33 / PDF 79 | Três palavras coptas, três portuguesas. |
+| ⲟⲩⲏϩ ϩⲓϫⲛ̅ | ouēh hijn | habitar sobre | ⲟⲩⲱϩ, Q ⲟⲩⲏϩ: morar; ϩⲓϫⲛ̅: sobre | 3:9 | Azevedo p. 120 / PDF 166; p. 155 / PDF 201 | |
+| ⲙⲉϣⲁⲕ | meshak | talvez | talvez | 3:10 | Azevedo p. 48 / PDF 94 | Também 4:4. |
+| ϭⲱⲗ | chōl | enrolar | enrolar, recolher | 3:10 | Azevedo p. 183 e 184 / PDF 229 e 230 | Vão enrolar o mundo: 3ª pessoa do plural sem sujeito (PS3-N07). |
+| ⲕⲁ-ⲧⲟⲟⲧ= ⲉⲃⲟⲗ | ka-toot ebol | cessar | soltar a mão: desistir, cessar | 3:11 | Azevedo p. 108 / PDF 154 | Também 3:13. |
+| ϫⲡ̅ϣⲟⲙⲧⲉ; ϫⲡ̅ⲯⲓⲧⲉ | jpshomte; jppsite | a terceira hora; a nona hora | ϫⲡ̅-: hora (com número); ϣⲟⲙⲧⲉ: três; ⲯⲓⲧⲉ: nove | 3:11 | Azevedo p. 173 / PDF 219; p. 135 e 136 / PDF 181 e 182; p. 124 / PDF 170 | ⲟⲩⲛⲟⲩ, hora (3:8): p. 115 / PDF 161. |
+| ⲙ̅ⲡⲉϥⲣⲁⲥⲧⲉ | mpefraste | do dia seguinte | ⲣⲁⲥⲧⲉ: amanhã; com possessivo, o dia seguinte | 3:11 | Azevedo p. 78 / PDF 124 | |
+| ϩⲩⲙⲛⲉⲩⲉ | hymneue | cantar hinos | ὑμνέω: cantar hinos, louvar | 3:12 | Azevedo p. 162 / PDF 208; Strong 5214 / PDF 495; LSJ arquivo 23, n106707 | O LSJ não tem ὑμνεύω; o sentido é o de ὑμνέω. |
+| ⲡⲥⲁ ⲛϩⲟⲩⲛ ⲛ̅ⲧⲉⲛⲓⲥⲁ ⲛϩⲟⲩⲛ | psa nhoun nte nisa nhoun | o interior dos interiores | ⲥⲁ ⲛ̅ ϩⲟⲩⲛ: lado de dentro, interior | 3:12 | Azevedo p. 163 / PDF 209 | Minúsculas, como as demais realidades (F118). |
+| ϩⲣⲟⲟⲩ | hroou | som | voz, som | 3:13 | Azevedo p. 161 / PDF 207 | As traduções de apoio têm vozes. Vozes do capítulo 1 traduz φωνή. |
+| ϩⲱⲥⲧⲉ | hōste | de modo que | ὥστε: de modo que | 3:13 | Strong 5620 / PDF 538 | Também 4:9. |
+| ⲣⲓⲙⲉ | rime | chorar | chorar | 4:3 | Azevedo p. 79 / PDF 125 | |
+| ⲁⲣⲁ | ara | porventura | ἆρα: partícula de pergunta | 4:3 | Azevedo p. 6 / PDF 52; Strong 687 / PDF 64 | |
+| ⲃⲱⲗ ⲉⲃⲟⲗ | bōl ebol | dissolver | soltar, desfazer, dissolver, abolir | 4:4 | Azevedo p. 13 / PDF 59 | As traduções de apoio têm destroy. |
+| ⲛⲁⲩ (nome) | nau | momento | tempo, hora, momento | 4:6 | Azevedo p. 58 / PDF 104 | Fica separado de hora (ⲟⲩⲛⲟⲩ, ϫⲡ̅-) e de tempo (ⲟⲩⲟⲉⲓϣ). Também 4:8, 6:6 e 6:9. |
+| ⲟⲩⲱⲛ | ouōn | abrir | abrir | 4:6 | Azevedo p. 118 / PDF 164 | |
+| ⲙⲛ̅ϣϭⲟⲙ | mnshchom | não é possível | não há poder de | 4:9 | Azevedo p. 182 / PDF 228 | |
+| ⲣⲙ̅ⲛ̅ⲕⲟⲥⲙⲟⲥ | rmnkosmos | homem d[o] mundo | ⲣⲙ̅-: homem de; κόσμος: mundo | 4:9 | Azevedo p. 79 / PDF 125; Strong 2889 / PDF 271; LSJ arquivo 11, n59339 | Mundo é a forma do Evangelho de Tomé. |
+| ϩⲟⲓ̈ⲛⲉ | hoine | alguns | alguns, certos | 4:12 | Azevedo p. 158 / PDF 204 | |
+| ϩⲉ | he | maneira | maneira, modo | 4:14 | Azevedo p. 149 / PDF 195 | Mesma palavra do capítulo 1 (a maneira em que). |
+| ⲙⲏⲧⲉ | mēte | meio | meio | 4:15 | Azevedo p. 48 / PDF 94 | |
+| ⲥⲓⲧⲉ | site | arremesso [?] | verbo: lançar, arremessar, semear; o nome feminino do texto não tem verbete | 4:16 | Azevedo p. 87 / PDF 133; p. 86 / PDF 132 | Dúvida aberta (PS4-N07; REVISAO-PENDENTE, ps-4-16). O dicionário boáirico da pasta dá o nome masculino coisa lançada (PDF 97). Apoios: ray (MacDermot), glory (inglês da fonte). |
+| ⲕⲱ, ⲕⲁⲁ=, Q ⲕⲏ | kō, kaa, kē | deixar; jazer | pôr, colocar; deixar; Q estar posto, jazer | 4:16; 6:12 | Azevedo p. 36 / PDF 82 | Jazer no qualitativo (4:16); deixar em 6:12 (PS6-N09). |
+| ⲛⲁⲏⲧ | naēt | misericordioso | que tem piedade | 5:2 | Azevedo p. 58 / PDF 104; p. 57 / PDF 103 (ⲛⲁ) | Título de Iesous; também 6:6. |
+| ϩⲁⲗϭ̅ϩⲏⲧ | halchhēt | doce de coração | ϩⲗⲟϭ: ser doce; ϩⲏⲧ: coração | 5:2 | Azevedo p. 155 / PDF 201 | As traduções de apoio têm tender-hearted. |
+| ⲧⲱⲕ ⲛ̅ϩⲏⲧ | tōk nhēt | ser firme de coração; ficar firme de coração | ⲧⲱⲕ: ser forte, firme; com ⲛ̅ϩⲏⲧ, tomar coragem | 5:2 | Azevedo p. 107 / PDF 153 | Literal mantido (PS5-N04). Também 6:4. |
+| ⲥⲱⲕ | sōk | puxar | puxar, arrastar, atrair, levar | 6:1 | Azevedo p. 94 / PDF 140 | Com ⲉⲣⲟ=: puxar para si. Também 6:3. |
+| ⲉⲙⲙⲟⲛ | emmon | com efeito | ⲙ̅ⲙⲟⲛ: pois, em verdade; negação: não; se não, senão | 6:2 | Azevedo p. 50 / PDF 96 | As duas traduções de apoio leem senão (PS6-N02). |
+| ⲡⲱϩⲧ, ⲡⲁϩⲧ= | pōht | prostrar-se | dobrar, curvar, prostrar | 6:4 | Azevedo p. 76 / PDF 122 | |
+| ϩⲓⲟⲩⲥⲟⲡ | hiousop | de uma vez | juntos, de uma vez | 6:4 | Azevedo p. 90 / PDF 136; p. 155 / PDF 201 | |
+| ⲟⲩⲱϣⲧ̅ | ouōsht | adorar | saudar, beijar; adorar | 6:4 | Azevedo p. 120 / PDF 166 | Forma do Evangelho de Tomé. |
+| ⲇⲓⲁⲕⲟⲛⲓⲁ | diakonia | serviço | διακονία: serviço, ministério | 6:5 | Strong 1248 / PDF 116; LSJ arquivo 4, n24992 | Ministros do capítulo 1 traduz λειτουργός. Também 6:11 e 6:12. |
+| ϩⲛ̅ⲟⲩ | hnou | o que (no plural) | ϩⲛ̅-, artigo indefinido do plural, com o interrogativo ⲟⲩ | 6:5 | Azevedo p. 150 / PDF 196 (ϩⲉⲛ-, ϩⲛ̅-); p. 113 / PDF 159 (ⲟⲩ) | A outra leitura é a preposição ϩⲛ̅: em que (apoios; divisão de Schmidt). Sem marca no texto; REVISAO-PENDENTE, ps-6-5 (PS6-N04). |
+| ⲛ̅ⲧⲟϥ (advérbio) | ntof | por sua vez | mas, antes, por outro lado; ainda | 6:5 | Azevedo p. 63 / PDF 109 | PS6-N04. |
+| ⲁⲩⲱ ⲟⲛ | auō on | e ainda | ⲟⲛ: de novo, também, ainda | 6:2 | Azevedo p. 68 / PDF 114 | Como em 1:18. |
+| ⲡⲁⲣⲣⲏⲥⲓⲁ | parrēsia | franqueza (ϩⲛ̅ⲟⲩⲡⲁⲣⲣⲏⲥⲓⲁ: com franqueza) | παρρησία: liberdade de falar, franqueza | 6:7 | Strong 3954 / PDF 365; LSJ arquivo 17, n79828 | |
+| ⲁⲣⲭⲏ | archē | princípio | ἀρχή: começo, princípio | 6:7 | Azevedo p. 7 / PDF 53; Strong 746 / PDF 70; LSJ arquivo 1, n15893 | Forma do Evangelho de Tomé. |
+| ⲁⲗⲏⲑⲉⲓⲁ | alētheia | verdade | ἀλήθεια: verdade | 6:7 | Strong 225 / PDF 22; LSJ arquivo 1, n4071 | ⲡⲧⲟⲡⲟⲥ ⲛ̅ⲧⲁⲗⲏⲑⲉⲓⲁ: o lugar da verdade (6:9). |
+| ϩⲟ ϩⲓ ϩⲟ | ho hi ho | face a face | ϩⲟ: face, rosto | 6:8 | Azevedo p. 157 / PDF 203 | |
+| ⲁϫⲛ̅; ⲡⲁⲣⲁⲃⲟⲗⲏ | ajn; parabolē | sem; parábola | ⲁϫⲛ̅: sem; παραβολή: comparação, parábola | 6:8 | Azevedo p. 9 / PDF 55; p. 70 / PDF 116; Strong 3850 / PDF 355; LSJ arquivo 17, n77817 | Parábola é a forma dos outros livros. |
+| ϩⲱⲡ, ϩⲉⲡ- | hōp | esconder | esconder, ocultar | 6:9 | Azevedo p. 164 / PDF 210 | |
+| ⲛⲁ- (possessivo absoluto) | na- | as [coisas] de | os de, o que pertence a | 6:9 | Azevedo p. 70 / PDF 116 | |
+| ⲡⲓⲁⲧϣⲁϫⲉ ⲉⲣⲟϥ | piatshaje erof | o inefável | aquele de quem não se fala | 6:10 | Azevedo p. 7 / PDF 53 (ⲁⲧ-) | Literal em nota (PS6-N07). Minúscula (F118). |
+| ϩⲓⲧⲛ̅ | hitn | por meio de | pela mão de, por meio de, por | 6:10 | Azevedo p. 154 / PDF 200 | |
+| ϩⲱⲃ ⲛⲓⲙ | hōb nim | toda coisa | ϩⲱⲃ: obra, coisa, assunto | 6:10 | Azevedo p. 163 / PDF 209 | |
+| ⲧⲁⲩⲟ; ⲧⲛ̅ⲛⲟⲟⲩ, ⲧⲛⲟⲟⲩ | tauo; tnnoou | mandar; enviar | ⲧⲁⲩⲟ: enviar, pôr para fora, proferir; ⲧⲛ̅ⲛⲟⲟⲩ: enviar | 6:11 | Azevedo p. 99 / PDF 145; p. 104 / PDF 150 | Dois verbos, duas palavras (PS6-N08). |
+| ⲉⲛⲇⲩⲙⲁ | endyma | vestimenta | ἔνδυμα: o que se veste, roupa | 6:11 | Strong 1742 / PDF 163; LSJ arquivo 5, n35305 | Veste já traduz ϣⲧⲏⲛ no Evangelho de Tomé. |
+| ⲟⲩⲟⲉⲓϣ | ouoeish | tempo | tempo, ocasião | 6:12 | Azevedo p. 116 / PDF 162 | |
+
+Formas verbais abertas no Steindorff neste lote: conjuntivo (§ 280 e 281, p. 135 / PDF 161: 6:6 e 6:10); infinitivo causativo (§ 307, p. 146 / PDF 172: 6:10); finalis ⲧⲁⲣⲛ̅ (§ 308 e 309, p. 146 e 147 / PDF 172 e 173: 6:1); ⲙ̅ⲡⲁⲧⲉ-, ainda não (§ 315 e 316, p. 149 / PDF 175: 4:17, 6:11, 6:12); ⲛ̅ⲧⲉⲣⲉ-, oração de tempo (§ 496 e 497, p. 217 / PDF 243). Recíproco ⲉⲣⲏⲩ com quatro preposições, cada uma com a sua tradução: ⲙⲛ̅, uns com os outros; ϩⲓ, uns junto dos outros; ⲉϫⲛ̅, uns sobre os outros; ⲉϩⲟⲩⲛ ⲉ, uns para os outros (Azevedo p. 20 / PDF 66).
+
 ## Evangelho de Tomé (NHC II,2), páginas 38 a 42: propostas, 24/12/2026
 
 | Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |

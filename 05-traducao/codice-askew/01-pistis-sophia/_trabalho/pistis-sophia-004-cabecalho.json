@@ -1,0 +1,10 @@
+{
+ "material": "Pistis Sophia",
+ "testemunho": "Códice Askew (Londres, British Library, Add MS 5114)",
+ "livro": "Pistis Sophia (nome tradicional do tratado), Livro I. O manuscrito não põe título no começo do Livro I; a divisão em capítulos é dos editores.",
+ "trecho": "capítulo 4, frases 4:1 a 4:18 (numeração da fonte digital). Em Schmidt: p. 6, l. 24, a p. 8, l. 2. Páginas do códice ⲋ a ⲏ; pelo impresso ampliado, a página ⲍ começa dentro de 4:2 (entre os dois ⲉⲙⲁϣⲟ; Schmidt p. 7, l. 1), a segunda coluna de ⲍ dentro de 4:10 (no meio de ⲛ̅ⲟⲩⲟⲉⲓⲛ; p. 7, l. 12) e a página ⲏ dentro de 4:17 (depois de ⲡⲉⲛⲧⲁϥ; p. 7, l. 22); as marcas de coluna da fonte digital são aproximadas.",
+ "fonte": "01-fontes/copta-outros/coptic-scriptorium-pistis-sophia/ (Coptic Scriptorium, corpus pistis.sophia 6.2.0, CC-BY 4.0; texto do Marcion Project sobre a edição de Petermann, 1851; F114), arquivo do capítulo 4. Extração: _trabalho/extrair.py, 18 frases; 169 palavras como a fonte as escreve e 21 sinais de pontuação (381 unidades na análise morfológica da fonte).",
+ "conferencia": "Schmidt e MacDermot, Pistis Sophia (Brill, Nag Hammadi Studies 9), copta de Schmidt p. 6 a 8 / PDF 32, 34 e 36, lido em imagem, palavra por palavra, com o aparato; linhas das diferenças ampliadas a 400 dpi (F37). Traduções de apoio, só depois do português pronto: a inglesa antiga embutida na fonte digital e a de MacDermot (PDF 33, 35 e 37). Dicionários abertos em imagem: Azevedo (página impressa = PDF menos 46); Strong pela camada de texto; léxico Liddell-Scott-Jones (03-dicionarios/lsj-perseus/; F120), citado com o número do arquivo e o identificador do verbete. Gramática: Steindorff, Koptische Grammatik, 2ª edição, 1904 (F123), aberta em imagem; página impressa = PDF menos 26.",
+ "data": "24/12/2026",
+ "estado": "rascunho conferido contra o impresso e relido por leitor independente; uma dúvida [?] pendente (4:16; F28); aprovação de Walber pendente."
+}

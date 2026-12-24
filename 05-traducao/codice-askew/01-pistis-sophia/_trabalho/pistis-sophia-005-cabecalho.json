@@ -1,0 +1,10 @@
+{
+ "material": "Pistis Sophia",
+ "testemunho": "Códice Askew (Londres, British Library, Add MS 5114)",
+ "livro": "Pistis Sophia (nome tradicional do tratado), Livro I. O manuscrito não põe título no começo do Livro I; a divisão em capítulos é dos editores.",
+ "trecho": "capítulo 5, frases 5:1 e 5:2 (numeração da fonte digital). Em Schmidt: p. 8, l. 3 a 7. Página ⲏ do códice, primeira coluna.",
+ "fonte": "01-fontes/copta-outros/coptic-scriptorium-pistis-sophia/ (Coptic Scriptorium, corpus pistis.sophia 6.2.0, CC-BY 4.0; texto do Marcion Project sobre a edição de Petermann, 1851; F114), arquivo do capítulo 5. Extração: _trabalho/extrair.py, 2 frases; 28 palavras como a fonte as escreve e 4 sinais de pontuação (63 unidades na análise morfológica da fonte).",
+ "conferencia": "Schmidt e MacDermot, Pistis Sophia (Brill, Nag Hammadi Studies 9), copta de Schmidt p. 8 / PDF 36, lido em imagem, palavra por palavra, sem nota de aparato para estas linhas; linhas ampliadas a 400 dpi. Traduções de apoio, só depois do português pronto: a inglesa antiga embutida na fonte digital e a de MacDermot (PDF 37). Dicionários abertos em imagem: Azevedo (página impressa = PDF menos 46); Strong pela camada de texto; léxico Liddell-Scott-Jones (03-dicionarios/lsj-perseus/; F120), citado com o número do arquivo e o identificador do verbete. Gramática: Steindorff, Koptische Grammatik, 2ª edição, 1904 (F123), aberta em imagem; página impressa = PDF menos 26.",
+ "data": "24/12/2026",
+ "estado": "rascunho conferido contra o impresso e relido por leitor independente; sem marca [?]; aprovação de Walber pendente."
+}
