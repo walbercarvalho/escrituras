@@ -14,9 +14,9 @@ Português: Aconteceu, pois, quando os discípulos ouviram esta palavra, dissera
 
 ⲉⲙⲙⲟⲛ ⲁⲛⲉⲛⲃⲁⲗ ϩⲧⲟⲙⲧⲙ̅ ⲁⲩⲱ ⲁⲛϣⲧⲟⲣⲧⲣ̅ ⲁⲩⲱ ⲟⲛ ⲁϥϣⲧⲟⲣⲧⲣ̅ ⲛ̅ϭⲓⲡⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ̅ ⲉⲃⲟⲗ ⲙ̅ⲡⲛⲟϭ ⲛ̅ⲟⲩⲟⲉⲓⲛ ⲉⲧϣⲟⲟⲡ ⲙ̅ⲙⲟⲕ :
 
-ⲉⲙⲙⲟⲛ: ⲉ com ⲙ̅ⲙⲟⲛ; o Azevedo (p. 50 / PDF 96) tem dois verbetes: advérbio ou conjunção, for, for surely, verily; e negação, no, com (ⲉϣⲱⲡⲉ) ⲙ̅ⲙⲟⲛ, if not, otherwise. Aqui dá a razão do pedido: com efeito (PS6-N02). ⲁⲛⲉⲛⲃⲁⲗ ϩⲧⲟⲙⲧⲙ̅: perfeito I com sujeito nominal, os nossos olhos, e ϩⲧⲟⲙⲧⲙ̅, escurecer (Azevedo p. 162 / PDF 208): os nossos olhos escureceram. ⲁⲩⲱ: e. ⲁⲛϣⲧⲟⲣⲧⲣ̅: perfeito I, 1ª pl.: ficamos perturbados. ⲁⲩⲱ ⲟⲛ: e, com ⲟⲛ (Azevedo p. 68 / PDF 114: again, also, still, further, yet): e ainda, como em 1:18. ⲁϥϣⲧⲟⲣⲧⲣ̅ ⲛ̅ϭⲓⲡⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ̅: perfeito I, 3ª m. sing., com o sujeito depois: ficou perturbado o mundo todo. ⲉⲃⲟⲗ ⲙ̅ⲡⲛⲟϭ ⲛ̅ⲟⲩⲟⲉⲓⲛ: em razão da grande luz, como em 2:19 (PS2-N15). ⲉⲧϣⲟⲟⲡ ⲙ̅ⲙⲟⲕ: relativo, ϣⲟⲟⲡ, e ⲙ̅ⲙⲟⲕ, 2ª m. sing.: que és, ao pé da letra que existe como tu; a outra leitura é que existe em ti (PS2-N10).
+ⲉⲙⲙⲟⲛ: ⲉ com ⲙ̅ⲙⲟⲛ; o Azevedo (p. 50 / PDF 96) tem dois verbetes: advérbio ou conjunção, for, for surely, verily; e negação, no, com (ⲉϣⲱⲡⲉ) ⲙ̅ⲙⲟⲛ, if not, otherwise. Aqui dá a razão do pedido: com efeito (PS6-N02). ⲁⲛⲉⲛⲃⲁⲗ ϩⲧⲟⲙⲧⲙ̅: perfeito I com sujeito nominal, os nossos olhos, e ϩⲧⲟⲙⲧⲙ̅, escurecer (Azevedo p. 162 / PDF 208): os nossos olhos escureceram. ⲁⲩⲱ: e. ⲁⲛϣⲧⲟⲣⲧⲣ̅: perfeito I, 1ª pl.: ficamos perturbados. ⲁⲩⲱ ⲟⲛ: e, com ⲟⲛ (Azevedo p. 68 / PDF 114: again, also, still, further, yet): e ainda, como em 1:18. ⲁϥϣⲧⲟⲣⲧⲣ̅ ⲛ̅ϭⲓⲡⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ̅: perfeito I, 3ª m. sing., com o sujeito depois: ficou perturbado o mundo todo. ⲉⲃⲟⲗ ⲙ̅ⲡⲛⲟϭ ⲛ̅ⲟⲩⲟⲉⲓⲛ: em razão da grande luz, como em 2:19 (PS2-N15). ⲉⲧϣⲟⲟⲡ ⲙ̅ⲙⲟⲕ: relativo, ϣⲟⲟⲡ, e ⲙ̅ⲙⲟⲕ, 2ª m. sing., com a luz por sujeito do relativo: que existe em ti; a outra leitura é que és, ao pé da letra que existe como tu (PS6-N02).
 
-Português: Com efeito, os nossos olhos escureceram e ficamos perturbados, e ainda ficou perturbado o mundo todo em razão da grande luz que és.
+Português: Com efeito, os nossos olhos escureceram e ficamos perturbados, e ainda ficou perturbado o mundo todo em razão da grande luz que existe em ti.
 
 ## 6:3
 

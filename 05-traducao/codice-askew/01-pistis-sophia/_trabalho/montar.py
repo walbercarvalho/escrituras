@@ -34,7 +34,7 @@ def le_fonte(cap):
         if not linha.strip():
             continue
         ref, _aq, texto = linha.split("\t", 2)
-        texto = re.sub(r"\s*\{AQ\d+\}\s*", " ", texto).strip()
+        texto = re.sub(r"\s*\{AQ\d+\}\s*", " ", texto).replace("|||", "[...]").strip()  # ||| é a lacuna da fonte digital (10:3)
         c, f = ref.split(".")
         frases.append([f"{c}:{f}", texto])
     return frases
@@ -76,13 +76,16 @@ def monta(cap):
     por_ref = dict((a, b) for a, b in frases)
     for t in r["trocas"]:
         palavras = por_ref[t["ref"]].split(" ")
-        achos = [i for i, p in enumerate(palavras) if esqueleto(p) == t["esqueleto"]]
+        alvo = t["esqueleto"].split(" ")  # a troca pode pegar mais de uma palavra seguida
+        n = len(alvo)
+        achos = [i for i in range(len(palavras) - n + 1) if [esqueleto(p) for p in palavras[i:i + n]] == alvo]
         if len(achos) != 1:
             avisos.append(f"troca {t['ref']} {t['esqueleto']!r}: {len(achos)} ocorrências")
             t["recebida"] = "?"
             continue
-        t["recebida"] = palavras[achos[0]]
-        palavras[achos[0]] = t["trabalho"]
+        i = achos[0]
+        t["recebida"] = " ".join(palavras[i:i + n])
+        palavras[i:i + n] = [t["trabalho"]]
         por_ref[t["ref"]] = " ".join(palavras)
     registros = []
     for ref, _ in frases:
@@ -137,6 +140,8 @@ def estudo(d):
           "Os arquivos de 01-fontes não mudam. Cada troca foi feita depois de ampliar a página do impresso, olhar o aparato e conferir a forma; onde ficou dúvida, vale a forma recebida.", "",
           "| Frase | Forma recebida (fonte digital) | Forma de trabalho | Onde está no impresso | Motivo |", "|---|---|---|---|---|"]
     s += [f"| {t['ref']} | {t['recebida']} | {t['trabalho']} | {t['onde']} | {t['motivo']} |" for t in d["trocas"]]
+    if not d["trocas"]:
+        s = s[:-2] + ["Nenhuma troca neste capítulo."]
     s += ["", "## Diferenças entre a fonte digital e Schmidt que não viraram troca", ""]
     s += [f"- {x}" for x in d["diferencas"]]
     s += ["", "## Notas", ""]

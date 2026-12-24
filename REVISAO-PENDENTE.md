@@ -1095,3 +1095,14 @@ Material: Evangelho de Tomé, Códice II de Nag Hammadi, texto digital de Dilley
 | tome-45-9 | 45,9-10, ⲙ̄ⲡⲉϥⲥⲟⲩⲱⲛⲟⲩ | Talvez ele não os tenha conhecido [?]: a letra do códice; com ⲙ̄ⲡⲟⲩⲥⲟⲩⲱⲛϥ seria eles não o conheceram (Guillaumont). | [tome-45.md, T45-N04](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-45.md#t45-n04) | Aberta |
 | tome-45-24 | 45,23-24, ϩⲙ̄ⲡⲙⲁ ⲉⲛⲧⲁⲩⲇⲓⲱⲕⲉ ⲙ̄ⲙⲱⲧⲛ̄ | Não acharão lugar no lugar em que vos perseguiram [?]: sentido sem clareza; Guillaumont e Quecke supõem textos diferentes. | [tome-45.md, T45-N09](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-45.md#t45-n09) | Aberta |
 | tome-46-11 | 46,11, ⲧϣⲱⲛⲉ | Doença [?]: a letra do códice (Azevedo p. 140 / PDF 186); Layton manda corrigir para ϣⲱⲧⲉ, poço, com Guillaumont. | [tome-46.md, T46-N05](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-46.md#t46-n05) | Aberta |
+
+## Pistis Sophia (Códice Askew), capítulos 7 a 11, 24/12/2026
+
+Material: Pistis Sophia, Códice Askew, texto-base do Coptic Scriptorium conferido na imagem de Schmidt (F114). Capítulos 7 a 11 em rascunho conferido e relido por leitor independente. Duas marcas [?] no texto: ps-10-2 e emissões em 10:12, que repete a pendência do capítulo 1 (PS1-N21) e não ganha linha nova. As outras três linhas não têm marca no texto.
+
+| Identificação | Passagem | O que revisar | Nota da entrega | Estado |
+|---|---|---|---|---|
+| ps-10-2 | 10:2, ϩⲛ̅ϯⲏ ⲡⲥϩⲁⲓ̈ | Em cinco [?] [palavras] de escrita: ϯⲏ é lido como numeral pela análise da fonte digital, mas o Azevedo só registra cinco como ϯⲟⲩ, ϯⲉ e ϯ (p. 103 / PDF 149). O impresso divide ϯⲏⲡ ⲥϩⲁⲓ̈ (p. 16, l. 17). A favor de cinco: seguem cinco grupos de letras. Conferir no dicionário de Crum, que não está na pasta. | [pistis-sophia-010.md, PS10-N02](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-010.md#ps10-n02) | Aberta |
+| ps-7-19 | 7:19, ϩⲁⲧⲛ̅ⲉϩⲏ | Antes de nós, sem marca no texto: é a letra do manuscrito; as duas traduções de apoio têm antes de mim, e a mesma frase segue com o meu caminho, no singular. | [pistis-sophia-007.md, PS7-N14](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-007.md#ps7-n14) | Aberta |
+| ps-10-4 | 10:4, ⲛ̅ⲧⲟⲕ ⲡⲉ ⲡϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ | Tu és o primeiro mistério, sem marca no texto: a fonte digital tem ⲛ̅ⲧⲟϥ, ele; o impresso de Schmidt tem ⲛ̅ⲧⲟⲕ, tu (p. 17), conferido na imagem por mim e pelo leitor independente (F37). A troca muda o sentido. Conferir na imagem do códice, que não está na pasta. | [pistis-sophia-010.md, PS10-N05](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-010.md#ps10-n05) | Aberta |
+| ps-11-1 | 11:1, ⲉⲛⲉⲓ̈ϣⲟⲟⲡ ⲙ̅ⲙⲟϥ | A luz que eu era, sem marca no texto: é a forma corrigida pelo copista. Schmidt propõe ⲉⲛⲉϥϣⲟⲟⲡ ⲙ̅ⲙⲟⲓ̈, a luz que estava em mim (aparato da p. 20, l. 17). | [pistis-sophia-011.md, PS11-N02](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-011.md#ps11-n02) | Aberta |

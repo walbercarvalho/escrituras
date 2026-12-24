@@ -1,0 +1,161 @@
+ἀγαθός	grc.lsj.perseus-eng1.xml	n260	chave a)gaqo/s
+a)ga^qo/s [a^g], h/, o/n, Lacon. a)gaso/s Ar. Lys. 1301 , Cypr. a)zaqo/s GDI 57 :— good: of persons, well-born, gentle, opp. kako/s, deilo/s, oi(=a/ te toi=s a)gaqoi=si paradrw/wsi xe/rhes Od. 15.324 , cf. Il. 1.275 ; a)fneio/s t' a). te Il. 13.664 , cf. Od. 18.276 ; patro\s d' ei)/m' a)gaqoi=o, qea\ de/ me gei/nato mh/thr Il. 21.109 , cf. Od. 4.611 ; kako\s e)c a). Thgn. 190 , cf. 57 sq.; prau\+s a)stoi=s, ou) fqone/wn a)gaqoi=s Pi. P. 3.71 , cf. 2.96 , 4.285 ; ti/s a)\n eu)/patris w(=de bla/stoi; ou)dei\s tw=n a). ktl. S. El. 1082 ; oi(/ t' a). pro\s tw=n a)genw=n katanikw=ntai Id. Fr. 84 
+
+ἅπαξ	grc.lsj.perseus-eng1.xml	n11433	chave a(/pac
+a(/pac [a^p], Adv. once, once only, once for all, first in Od. , o(/te t' a)/lloi a(/. qnh/|skous' a)/nqrwpoi 12.22 ; a(/. . . a)po\ qumo\n o)le/ssai ib. 350 ; a)palla/xqhq' a(/. E. Cyc. 600 ; ou)x a(/. mo/non more than once, A. Pr. 211 ; a(/. . . kou)xi\ di/s S. OC 1208 ; polla/kis kai\ ou)xi\ a(/. Hdt. 7.46 ; polla/kis te kou)x a(/. S. OT 1275 ; mh\ a(/. a)lla\ polla/kis Antipho 1.3 , cf. Pl. Lg. 711a ; mh\ di/s, a)ll' a(/. mo/non Arist. Pol. 1299a10 ; of the self-creation of *nou=s, th\n poi/hsin au(tou= . . a(/. ei)=nai Plot. 6.8.21 ; a(/. e)/ti yet this once, A. Ag. 1322 ; to\ a(/. tou=to
+
+ἅπαξαπλῶς	grc.lsj.perseus-eng1.xml	n11435	chave a)pacaplw=s
+a)pac-aplw=s, Adv., strengthd. for a(plw=s, in general, Hierocl. p.51A. , PLips. 27.29 (ii A.D.), S.E. M. 7.428 , Luc. Peregr. 3 , etc.
+
+ἀπειλή	grc.lsj.perseus-eng1.xml	n11701	chave a)peilh/
+a)peil-h/, h(, mostly in pl., boastful promises, boasts, pou= toi a)peilai\ a(\s . . u(pi/sxeo oi)nopota/zwn; Il. 20.83 ; me/xri tw=n a)peilw=n gennai=os Lib. Or. 59.118 , cf. Eust. 704.28 . commonly in pl., threats, pou= toi a)peilai\ oi)/xontai ta\s *trwsi\n a)pei/leon ui(=es *)axaiw=n; Il. 13.219 ; ou)de\ . . lh/qet' a)peila/wn ta\s a)ntiqe/w| *)odush=i prw=ton e)phpei/lhsen Od. 13.126 , cf. Il. 16.200 , Hdt. 6.32 ; eu)qu/nein a)peilai=s kai\ plhgai=s Pl. Prt. 325d , cf. A. Pr. 175 (lyr.): in sg., S. Ant. 753 , Th. 4.126 ; a)peilh=s e(/neka toi=s e)n tw=| *tarta/rw| Arist. APo. 94b33 . 
+
+ἁπλῶς	grc.lsj.perseus-eng1.xml	n12227	chave a(plw=s
+a(pl-w=s, Adv. of a(plou=s, singly, in one way, me/nein a(. e)n th=| au(tou= morfh=| Pl. R. 381c , etc.; a(. le/gesqai in one sense, opp. pollaxw=s, Arist. Top. 158b10 ; a(. lego/mena, opp. sumpleko/mena, Id. Metaph. 1014a19 , cf. Ph. 195b15 ; opp. kat' a)llh/lwn le/gesqai, without distinction of subject and predicate, Metaph. 1041b1 ; e)sqloi\ me\n ga\r a(. pantodapw=s de\ kakoi/ Poët. ap. EN 1106b35 , etc. simply, plainly, a)ll' a(. fra/son A. Supp. 464 ; a(. ti fra/zous' Id. Ch. 121 ; a(. ei)pei=n Isoc. 4.154 ; lalei=n Anaxil. 22.23 . openly, frankly, Isoc. 3.52 , X. HG 4.1.37 ; in good f
+
+ἄρχω	grc.lsj.perseus-eng1.xml	n16051	chave a)/rxw
+a)/rxw, Ep. inf. a)rxe/menai Il. 20.154 : impf. h)=rxon ib. 2.378 , etc.; Dor. a)=rxon Pi. O. 10(11).51 : fut. a)/rcw Od. 4.667 , A. Pr. 940 , Th. 1.144 : aor. h)=rca, Ep. a)/rca Od. 14.230 , etc.: pf. h)=rxa CIG 3487.14 (Thyatira), Decr. ap. Plu. 2.851f :— Med. , Od. 8.90 , etc.; non-thematic part. a)/rxmenos Call. Aet. 3.1.56 , al.: impf., Il. 9.93 , Hdt. 5.28 : fut. a)/rcomai (in med. sense, v. infr.) Il. 9.97 , E. IA 442 , X. Cyr. 8.8.2 ; Dor. a)rceu=mai Theoc. 7.95 : aor. h)rca/mhn Od. 23.310 , etc.:— Pass. , pf. h)=rgmai only in med. sense, v. infr. 1.2 : aor. h)/rxqhn, a)rxqh=nai Th. 6.
+
+βαπτιστής	grc.lsj.perseus-eng2.xml	n19324	chave baptisth/s
+bapt-isth/s, ou=, o(, one that dips: baptizer, o( b. the Baptist, Ev.Matt. 3.1 , cf. J. AJ 18.5.2 , etc.: metaph. of the Passion, Ev.Luc. 12.50 .
+
+γένος	grc.lsj.perseus-eng3.xml	n21920	chave ge/nos
+ge/nos, eos or ous, to/, race, stock, kin, a)mfote/roisin o(mo\n g. h)d' i)/a pa/trh Il. 13.354 ; ai(=ma/ te kai\ g. Od. 8.583 ; u(mete/rou d' ou)k e)/sti ge/neos basileu/teron 15.533 ; ge/nos pate/rwn ai)sxune/men Il. 6.209 ; g. a)po/lwle tokh/wn Od. 4.62 ; o(/qi toi ge/nos e)sti\ kai\ au)th=| 6.35 : freq. abs. in acc., e)c *)iqa/khs ge/nos ei)mi/ from Ithaca I am by race, 15.267 , cf. Il. 5.544 , 896 , S. Ph. 239 , etc.; in Att. freq. with the Art., podapo\s to\ ge/nos ei)= ; Ar. Pax 186 , cf. Pl. Sph. 216a : so in dat., ge/nei poli=tai D. 23.24 ; ge/nei ui(o/s, opp. an adopted son, Id. 44.
+
+γνῶσις	grc.lsj.perseus-eng3.xml	n22535	chave gnw=sis
+gnw=sis, ews, h(, seeking to know, inquiry, investigation, esp. judicial, ta\s tw=n dikasthri/wn g. D. 18.224 ; th\n kata\ tou= diaithtou= g. Id. 21.92 , cf. 7.9 , Lycurg. 141 ; g. peri\ th=s di/khs PHib. 1.92.13 (iii B. C.). result of investigation, decision, PPetr. 3p.118 (iii B. C.). knowing, knowledge, Heraclit. 56 ; opp. a)gnwsi/h, Hp. Vict. 1.23 (dub.); opp. a)/gnoia, Pl. R. 478c ; h( ai)/sqhsis g. tis Arist. GA 731a33 : pl., *qeo\s gnw/sewn ku/rios LXX 1 Ki. 2.3 . higher, esoteric knowledge, 1 Ep.Cor. 8.7 , 10 , Ep.Eph. 3.19 , etc.; xarisa/menos h(mi=n nou=n, lo/gon, gnw=sin PMag.Par
+
+δεξιός	grc.lsj.perseus-eng4.xml	n24084	chave decio/s
+decio/s, a/, o/n, on the right hand or side, opp. a)ristero/s, d. mazo/s, glouto/s, w)=mos, Il. 4.481 , 5.66 , Od. 17.462 ; to\ d. (sc. ke/ras) the right of an army, X. Ages. 2.9 , etc.: freq. in adverb. usages, e)pi\ decia/ on or to the right, nwmh=sai bw=n Il. 7.238 , cf. Hdt. 1.51 ; e)n tw=| e)pi\ d. tou= o)pisqodo/mou IG 12.92.55 ; e)pi\ decio/fin ( Ep. gen.) towards the right, Il. 13.308 ; xeiro\s ei)s ta\ d. S. Fr. 598 , cf. Arist. Pr. 943b29 ; a)po\ tw=n d. Id. Cael. 284b28 ; e)n toi=s d. Ev.Marc. 16.5 ; e)k deciw=n Hero Aut. 26.4 , Ev.Matt. 20.21 , al.; e)pi\ d. xeiro/s Theoc. 25.18
+
+διάκονος	grc.lsj.perseus-eng4.xml	n24999	chave dia/konos
+dia/konos [a_], Ion. dih/konos, o(, later dia/kwn (q.v.):— servant, Hdt. 4.71 , 72 , PFlor. 121.3 (iii A.D.), etc.; messenger, A. Pr. 942 , S. Ph. 497 ; o)/rniqa kai\ kh/ruka kai\ d. Id. Fr. 133 :—as fem., Ar. Ec. 1116 , D. 24.197 . attendant or official in a temple or religious guild, Inscr.Magn. 109 , 217 , IG 9(1).486 (Acarnania, ii/i B.C.), 4.774.12 (Troezen, iii B.C.): fem., CIG 3037 (Metropolis in Lydia):—esp. in the Christian church, deacon, 1 Ep.Ti. 3.8 , etc., POxy. 1162.3 (iv A.D.): fem., deaconess, Ep.Rom. 16.1 . as Adj., servile, menial, e)pisth/mh Pl. Plt. 290c : irreg. Com
+
+διωγμός	grc.lsj.perseus-eng4.xml	n27749	chave diwgmo/s
+diwg-mo/s, o(, the chase, X. Cyr. 1.4.21 , etc. pursuit, D.S. 4.13 , al., Ael. Tact. 34.4 , Iamb. VP 31.191 . persecution, harassing, in pl., A. Supp. 148 , 1046 , E. Or. 412 ; also in later Prose, Plu. 2.483a : sg., Ev.Matt. 13.21 , Act.Ap. 8.1 .
+
+ἐλάχιστος	grc.lsj.perseus-eng5.xml	n33494	chave e)la/xistos
+e)la^/xist-os [a^], h, on , Sup. of e)laxu/s: Comp. e)la/sswn (q.v.):— smallest, least, freq. with a neg., ge/ras, du/namis ou)k e)., h.Merc. 573 , Hdt. 7.168 , etc.; lo/gou e)laxi/stou of least account, Id. 1.143 ; e)laxi/stou e)de/hse diafqei=rai narrowly missed destroying them, Th. 2.77 ; peri\ e)laxi/stou poiei=sqai Pl. Ap. 30a ; par' e)la/xiston e)poi/hsen au)tou\s a)faireqh=nai D. 17.22 . of Time, shortest, di' e)laxi/stou (sc. xro/nou) Th. 3.39 ; di' e)laxi/sths boulh=s with shortest deliberation, Id. 1.138 . of Number, fewest, Pl. R. 378a ; e). to\n a)riqmo/n Arist. Pol. 1312
+
+ἐπειδή	grc.lsj.perseus-eng5.xml	n38471	chave e)peidh/
+e)peidh/, e)peidh/per, v. e)pei/.
+
+κέλευσις	grc.lsj.perseus-eng11.xml	n56483	chave ke/leusis
+ke/l-eusis, ews, h(, command, Plu. 2.32c (pl.), Plot. 4.8.2 : freq. in Inscrr. and Pap., kata\ ke/leusin qeou= OGI 589 (Syria), cf. 455.3 (Aphrodisias, i B.C.), BGU 286.9 (iv A.D.), etc.; e)k keleu/sew/s tinos IGRom. 4.214 (Ilium, iii/iv A.D.); a)po\ k. CIG 5187b3 (Ptolemais, v/vi A.D.).
+
+κελεύω	grc.lsj.perseus-eng11.xml	n56496	chave keleu/w
+keleu/w, Ep. impf. ke/leuon Il. 23.767 : fut. keleu/s-sw, Ep. inf. - se/menai Od. 4.274 : aor. e)ke/leusa, Ep. ke/l- Il. 20.4 : pf. keke/leuka Lys. 1.34 , Luc. Demon. 44 :— Med. , aor. e)keleusa/mhn Hp. Nat.Puer. 13 : more freq. in compds. dia-, e)pi-, para-keleu/omai (q.v.):— Pass. , fut. -eusqh/somai D.C. 68.9 : aor. e)keleu/sqhn Hdt. 7.9 .a/, S. OC 738 , Th. 7.70 : pf. keke/leusmai X. Cyr. 8.3.14 , Luc. Sacr. 11 : plpf. e)keke/leusto D.C. 78.4 (e)keleu/qhn v.l. in Hdt. 7.9 .a/, and keke/leumai IG 22.1121.13 (iv A.D.), v.l. in App. BC 5.141 are later forms). (A lengthd. form of ke/lomai,
+
+κέρασμα	grc.lsj.perseus-eng11.xml	n56737	chave ke/rasma
+ke/rasma, atos, to/, mixture, Zeno Stoic. 1.36 ; melw=n Iamb. VP 15.64 (pl.). drink poured out (cf. kera/nnumi 1.1 ), IGRom. 4.696 (Hieropolis); oi)/nou a)kra/tou k. LXX Ps. 74(75).8 . mixed disease, Gal. 9.675 .
+
+κίνδυνος	grc.lsj.perseus-eng11.xml	n57457	chave ki/ndunos
+ki/ndun-os, o(, heterocl. dat. ki/ndu_ni (as if from ki/ndun) Alc. 138 , cf. Sapph. 161 :— danger, hazard, venture, whether abstract or concrete, pa=si/n toi k. e)p' e)/rgmasin Thgn. 585 , cf. 637 ; o( me/gas k. a)/nalkin ou) fw=ta lamba/nei Pi. O. 1.81 ; k. gale/hs danger of or from her, Batr. 9 ; k. a)u+ta=s Pi. N. 9.35 ; to\n k. th=s ma/xhs Th. 2.71 ; ki/ndunon a)narripte/ein to run a risk, Hdt. 7.50 , etc.; r(i=yai E. Rh. 154 ; ka)na\ ki/ndunon balw= A. Th. 1033 ; ki/ndunon a)nalabe/sqai, u(podu/esqai, Hdt. 3.69 , X. Cyr. 1.5.12 ; ai)/resqai, a)/rasqai, a)rei=sqai, E. Heracl. 504 ,
+
+κρᾶσις	grc.lsj.perseus-eng11.xml	n59660	chave kra=sis
+kra=sis ews , h( ( Ion. krh=sis Hp. Vict. 1.32 ): (kera/nnumi):— mixing, blending of things which form a compound, as wine and water, opp. mechanical mixture (defined as an ei)=dos mi/cews in which the constituents are liquids, Arist. Top. 122b26 , cf. Stoic. 2.153 ; peri\ kra/sews, title of work by Alex.Aphr. ): first in A. , th\n deute/ran ge k. h(/rwsin ne/mw Fr. 55 , cf. Staphyl. 9 , Ath. 10.426b (pl.); kra/seis h)pi/wn a)kesma/twn modes of compounding . . , A. Pr. 482 ; h( tw=n e)nanti/wn k. Pl. Lg. 889c ; th\n tw=n neu/rwn fu/sin e)c o)stou= kai\ sarko\s kra/sews . . sunekera/sato Id
+
+μείρομαι	grc.lsj.perseus-eng13.xml	n65755	chave mei/romai1
+mei/romai (A), Hes. Op. 578 (a)po-), imper. mei/reo Il. 9.616 ; elsewh. in Hom. and Hes. only 3 sg. e)/mmore (which is prob. aor. (v. infr. II) and was so understood by later Ep. Poets, who have 2 sg. e)/mmores A.R. 3.4 ; 3 pl. e)/mmoron cited by EM 335.24 , e)c-e/mmoron Nic. Th. 791 : but pf. 3 pl. e)mmo/ranti: teteu/xasi Hsch. ); we also have (as if from more/w) fut. morh/sw EM 335.23 : pf. memo/rhka Nic. Al. 213 ; for pass. forms v. infr. III:—receive as one's portion, with collat. notion of its being one's due: c. acc., kai\ h(/misu mei/reo timh=s take half the honour as thy due, 
+
+μείρομαι	grc.lsj.perseus-eng13.xml	n65756	chave mei/romai2
+mei/romai (B), = i(mei/romai , c. gen., Nic. Th. 402 , Inscr.Perg. 203 .
+
+μέλος	grc.lsj.perseus-eng13.xml	n66187	chave me/los
+me/los, eos, to/, limb, in early writers always in pl., Il. 7.131 , Pi. N. 1.47 , etc. (kata\ me/los is corrupt for kata\ me/ros in h.Merc. 419 ); mele/wn e)/ntosqe within my bodily frame, A. Pers. 991 (lyr.), cf. Eu. 265 (lyr.); kata\ me/lh (-ea) limb by limb, like melei+sti/ , Pi. O. 1.49 , Hdt. 1.119 ; ta\ tou= sw/matos me/lh kai\ me/rh Pl. Lg. 795e ; me/lh poiei=n dismember, LXX 2 Ma. 1.16 : later in sg., AP 9.141 , Gal. UP 12.3 ,al.; h( kata\ me/los tomh/ Str. 2.1.30 . metaph., e)sme\n . . a)llh/lwn me/lh Ep.Rom. 12.5 , cf. 1 Ep.Cor. 6.15 . features, form, ou)ke/t' e)gw\ . . gone/wn m. 
+
+μέρος	grc.lsj.perseus-eng13.xml	n66342	chave me/ros
+me/ros, eos, to/, (mei/romai) first in h.Cer. 399 (v. infr. IV), h.Merc. 53 (v. infr. II. 2 ):— share, portion, Pi. O. 8.77 , Hdt. 1.145 , Berl.Sitzb. 1927.167 (Cyrene), etc.; me/ros e)/xonta *mousa=n B. 3.71 ; e)/xei do/mwn m. E. Ph. 483 ; ktea/nwn m. A. Ag. 1574 (anap.); sumbale/sqai to\ m. D. 41.11 ; ta\ m. tinw=n komi/zesqai ibid.; labei=n th=s meqo/dou to\ m. Arist. Pol. 1295a3 ; of work put out to contract, allotment, IG 22.463.7 , 26 . heritage, lot, destiny, meqe/cein ta/fou m. A. Ag. 507 ; e)/xeton koinou= qana/tou m. S. Ant. 147 (anap.); tou=to ga\r . . spa/nion m. is a rare portio
+
+μέσος	grc.lsj.perseus-eng13.xml	n66494	chave me/sos
+me/sos, h, on, also Arc. (v. i)me/sos, mesako/qen); Ep. me/ssos (also Aeol. , Sapph. 1.12 , IG 11(4).1064b32 , and Lyr., Pi. P. 4.224 , and sts. in Trag., E. HF 403 (lyr.), S. OC 1247 (lyr.), Tr. 635 (lyr.), Ant. 1223 , 1236 , Fr. 255.5 ), Boeot. , Cret. me/ttos, IG 7.2420.20 (iii B. C.), GDI 5000 ii b 2 (v B. C.):—middle, in the middle, of Space, esp. with Nouns, of the middle point or part, m. sa/kos Il. 7.258 ; i(sti/on 1.481 ; ou)rano/s zenith, Od. 4.400 ; m. a)ph/nhs from mid chariot, S. OT 812 ; e)n ai)qe/ri m. in mid-air, Id. Ant. 416 ; m. metw/pw| in the middle of the forehead, PRyl.
+
+μηνυτής	grc.lsj.perseus-eng13.xml	n67496	chave mhnuth/s
+mhn-u_th/s, ou=, Dor. ma_nu_ta/s, a=, o(, bringing to light, m. xro/nos E. Hipp. 1051 . Subst., one who brings information, toi=s me/llousin a)poqanei=sqai m. gene/sqai Lys. 12.32 , cf. Jul. Or. 5.167b : mostly in legal sense, informer, Th. 1.132 , etc.; as epith. of Heracles, Vit.Soph; a)dikh/matos Antipho 2.2.5 ; m. kata/ tinos Id. 5.24 , And. 1.19 , Lys. 13.2 ; kata\ sautou= m. e)pi\ toi=s sumba=si gegonw/s D. 18.284 ; tw=n a)pokteina/ntwn Antipho 2.4.3 ; of a woman, Cratin. 428 .
+
+οἶκος	grc.lsj.perseus-eng16.xml	n72357	chave oi)=kos1
+oi)=kos, o(, house, not only of built houses, but of any dwelling-place, as that of Achilles at Troy (v. klisi/a), Il. 24.471 , 572 , cf. S. Aj. 65 ; of the Cyclops' cave, Od. 9.478 ; of a tent, LXX Ge. 31.33 ; oi)=kon i(ka/netai is coming home, Od. 23.7 ; ei)s or e)s oi)=kon A. Eu. 459 , S. Ph. 240 ; pro\s oi)=kon A. Ag. 867 , S. OT 1491 , etc. ; kat' oi)=kon Id. El. 929 , etc. ; kat' oi)=kon e)n do/mois Id. Tr. 689 ; oi( kat' oi)=kon ib. 934 ; ai( kat' oi)=kon kakopragi/ai Th. 2.60 ; ta)\n oi)/kw| A. Ch. 579 ; e)n oi)/kw| kaqeu/dein Antipho 2.1.4 , 8 ; oi( e)n oi)/kw| PCair.Zen. 93.10 (i
+
+οἶκος	grc.lsj.perseus-eng16.xml	n72358	chave oi)ko/s2
+oi)ko/s, v. e)/oika.
+
+ὅριον	grc.lsj.perseus-eng16.xml	n75096	chave o(/rion
+o(/rion, to/, = o(/ros , Dim. only in form, boundary, limit, Hp. Off. 3 , Schwyzer 664.4 (Orchom. Arc. , iv B.C.), Epigr.Gr. 978.12 (Philae), POxy. 2134.18 (ii A.D.): mostly in pl., boundaries, bounds, frontier, E. Tr. 375 , D. 18.230 , PCair.Zen. 251.3 (iii B.C.), Supp.Epigr. 3.378B11 (Delph., ii/i B.C.) ; e)pi\ toi=s o(. on the frontier, Th. 2.12 , And. 1.45 ; o(/ria keleu/qou limits of a road, i.e. the road itself, S. Fr. 721 (dub.); mh\ kinei/tw gh=s o(/. mhdei/s Pl. Lg. 842e ; territories, LXX Ex. 10.4 , al. Astrol., a subdivision of a zodiacal sign, appropriated to a planet, Ptol. Tet
+
+ὅρος	grc.lsj.perseus-eng16.xml	n75306	chave o)/ros1
+o)/ros, eos , to/: gen. pl. o)re/wn (the form proper to Ion. and other dialects) is required by the metre in E. Ba. 719 (iamb.) and freq. in lyr. verse, as S. OT 1106 , and is alone used in LXX, Ge. 8.5 , al., cf. IG 7.2225.18 (ii B. C.), Apoc. 6.15 ; but o)rw=n (the Att. form) is required in A. Pr. 719 , 811 , Fr. 342 , E. Ba. 791 , and occurs in Th. 3.24 , Pl. Criti. 111c , SIG 888.120 (Scaptopara, iii A. D.), etc.: the Ep. and Lyr.forms ou)/reos, ou)/rei+, ou)/rea, ou)/resi prob. have ou)r- metri gr. for o)r- (so w)/rea, w)/reos metri gr. in Dor. , Theoc. 1.77 , 115 , 4.35 , Hymn.Is. 162 
+
+ὅρος	grc.lsj.perseus-eng16.xml	n75307	chave o)ro/s2
+o)ro/s, o(, the watery or serous part of milk, whey, nai=on d' o)rw=| a)/ggea pa/nta Od. 9.222 ; o)ro\n pi/nwn 17.225 , cf. Hp. Mul. 1.29 , Acut. 2 , Arist. HA 521b27 , al., Eust. 1626.1 , 1818.23 . the watery part or serum of the blood, Pl. Ti. 83d . the watery part of wood-tar, o)ro\s pi/sshs Hp. Ulc. 12 , Thphr. HP 3.9.2 , Paul.Aeg. 3.74 . spermatiko\s o)ro/s seminal fluid, Placit. 5.23 :—the form o)rro/s is f.l. in Hp. Il.cc., Arist. l.c., Ruf. Ren.Ves. 14 , etc.; the form ou)ro/s was coined by Nic. Th. 708 . (Cf. Skt. sarás, Adj. 'fluid', Lat. serum.)
+
+ὅρος	grc.lsj.perseus-eng16.xml	n75308	chave o(/ros
+o(/ros, Corc. o)/rvos IG 9(1).698.1 (written o)/rbos 700.1 ); Cret. and Arg. w)=ros SIG 685.59 , Mnemos. 42.332 ; Heracl. o)/ros Tab.Heracl. 1.53 , al., cf. a)/ntoros; Ion. ou)=ros GDI 5518 and 5493b25 , Democr. 4 , Hdt. (v. infr.) (also Theraean IG 12(3).436 ); Megarian o)/rros (?) Berl.Sitzb. 1888.885 , cf. o(more/w: o(:—boundary, landmark, a)mf' ou)/roisi du/' a)ne/re dhria/asqon Il. 12.421 ; li/qon . . , to/n r(' a)/ndres pro/teroi qe/san e)/mmenai ou)=ron a)rou/rhs 21.405 ; e)gw\ de\ tou/twn w(/sper e)n metaixmi/w| o(/. kate/sthn Sol. ap. Arist. Ath. 12.5 : the regions separated by the b
+
+παραλήπτης	grc.lsj.perseus-eng17.xml	n78319	chave paralhpth/s
+paralhp-th/s, later paralhp-lhmpth/s, ou=, o(, receiver of dues, Peripl.M.Rubr. 19 , OGI 202.4 (Egypt, i B.C. /i A.D.), BGU 381.1 (ii/iii A. D.) ; p. si/tou receiver of soldiers' allowances, Ostr. 1135 , al.(iii A. D.).
+
+παραλήπτωρ	grc.lsj.perseus-eng17.xml	n78322	chave paralh/ptwr
+paralh/p-twr, oros, o(, inheritor, Herm. ap. Stob. 1.49.44 . (in form -lh/mptwr) = paralhpth/s , dub. in PRein. 42.12 (i/ii A. D.).
+
+παρθένος	grc.lsj.perseus-eng17.xml	n79572	chave *parqe/nos
+*parqe/nos at Chersonesus, IPE 12.352.49 (ii B. C.).
+
+παρθένος	grc.lsj.perseus-eng17.xml	n79595	chave parqe/nos
+parqe/nos, Lacon. parse/nos Ar. Lys. 1263 (lyr.). h(, maiden, girl, Il. 22.127 , etc. ; ai( a)/qliai p. e)mai/ my unhappy girls, S. OT 1462 , cf. Ar. Eq. 1302 ; also gunh\ parqe/nos Hes. Th. 514 ; p. ko/ra, of the Sphinx, dub. in E. Ph. 1730 (lyr.); quga/thr p. X. Cyr. 4.6.9 ; of Persephone, E. Hel. 1342 (lyr.), cf. S. Fr. 804 ; virgin, opp. gunh/, Id. Tr. 148 , Theoc. 27.65 . of unmarried women who are not virgins, Il. 2.514 , Pi. P. 3.34 , S. Tr. 1219 , Ar. Nu. 530 . *parqe/nos, h( , the Virgin Goddess, as a title of Athena at Athens, Paus. 5.11.10 , 10.34.8 (hence of an Att. coin be
+
+πλήν	grc.lsj.perseus-eng17.xml	n83818	chave plh/n
+plh/n, Dor. and Aeol. pla/n SIG 56.3 (Argos, vB.C.), 421.7 (Thermum, iii B. C.), IG 9(1).333.4 ( Locr. , v B. C.), Berl.Sitzb. 1927.158 (Cyrene), Schwyzer 633.16 , 19 (Eresus, ii/i B. C.): Prep. with gen., except, save, pa/ntwn *faih/kwn plh/n g' au)tou= *laoda/mantos Od. 8.207 ; ti/s e)/tlh . . p. *(hraklh=os; Hes. Sc. 74 , cf. A. Pr. 914 , IG 12.6.108 , etc.: with ge, S. El. 909 , etc.; u(peggu/ous p. qana/tou liable to any punishment short of death, Hdt. 5.71 ; e)pitre/yai peri\ sfw=n au)tw=n p. qana/tou save in respect of death, Th. 4.54 ; skuleu/ein tou\s teleuth/santas p. o(/plwn of anyt
+
+πρεσβευτής	grc.lsj.perseus-eng17.xml	n86291	chave presbeuth/s
+presb-euth/s, ou=, o(, ambassador, IG 12.22.27 , Th. 5.4 , Pl. Lg. 941a , POxy. 933.31 (ii A. D.), etc.: pl. presbeutai/ is at first less freq., later more freq., than pre/sbeis, presbeuta\s pa/ntas u(ma=s h(mei=s oi( pre/sbeis poiou=men And. 3.41 , cf. Th. 8.77 (interpol.), IG 22.858.6 (iii B. C.), 1224.26 (ii B. C.), Alciphr. 2.2 . agent or commissioner, u(pe/r tinos D. 45.64 . = Lat. legatus, staff officer, etc., Plb. 35.4.5 , Plu. Mar. 7 , etc.; p. kai\ a)ntistra/thgos, = legatus pro praetore, IG 14.1121 , etc.
+
+προέρχομαι	grc.lsj.perseus-eng17.xml	n87417	chave proe/rxomai
+proe/rxomai (pro/eimi serves as fut.), aor. proh=lqon: pf. proelh/lu^qa Men. 113.2 :—go forward, advance, Hdt. 1.207 , 9.14 ; e)s to\ o(malo/n Th. 5.65 ; e)s to\ ple/on Id. 2.21 ; e)k tou= xwri/ou X. HG 7.5.25 ; e)pi\ to\ bh=ma D.H. 8.58 : abs., proelqw/n, = Att. parelqw/n, having come forward to speak, Plb. 4.14.7 ; proelqw\n o( kh=ruc e)kh/rutte . . Aeschin. 3.154 ; p. ei)s to\n dh=mon SIG 742.49 (Ephesus, i B.C.): c. acc. cogn., p. h(merhsi/an o(do/n Pl. R. 616b ; kata\ th\n o(do/n X. An. 4.2.16 . come forth, pla/gia p. ta\ e)/mbrua Arist. HA 576a24 ; p. mhtro/s to be born, Olym
+
+προηγέομαι	grc.lsj.perseus-eng17.xml	n87468	chave prohge/omai
+prohg-e/omai, go first and lead the way, Hdt. 2.48 , 7.40 , X. Lac. 13.2 , etc.; tini for a person, i.e. guide him, tw=| qew=| Ar. Pl. 1195 , cf. X. Cyr. 2.1.1 ; p. th\n [o(do/n] Id. An. 6.5.10 ; of troops, form the van, Id. Cyr. 4.2.27 ; p. pa=si [toi=s posi/n] to have all in front, Arist. IA 714a4 . precede logically, tinos S.E. P. 1.210 . c. gen., take the lead of, tw=n proo/dwn a)/llous proo/dous . . prohgei=sqai X. Eq.Mag. 4.5 ; p. th=s pomph=s Plb. 12.13.11 ; of the planets in retrograde motion, get ahead of, a)planw=n a)ste/rwn Gem. 12.22 : later c. acc., a)llh/lous p. th=| 
+
+προπάτωρ	grc.lsj.perseus-eng17.xml	n88265	chave propa/twr
+propa/twr [a^], oros, o(, (path/r) first founder of a family, forefather, Pi. N. 4.89 , Hdt. 2.161 , 9.122 , E. Or. 1441 (lyr.); w)= *zeu=, progo/nwn propa/twr S. Aj. 387 (lyr., s.v.l.); opp. path/r, Pl. Lg. 931d ; ancestor of a tribe, OGI 446.3 (Phrygia); qeo\s o( p. Herm. ap. Stob. 1.49.44 , cf.Id.ib. 3.11.31 , IGRom. 4.1213 , 1215 (Thyatira); *dio/nusos o( p. th=s po/lews D.Chr. 39.8 , cf. BCH 4.157 (Erythrae); primal god, PMag.Par. 1.1988 , PMag. Leid.V. 7.26 ; p. tw=n e)n gene/sei dhmiourgo\n prota/ttousi Iamb. Myst. 8.4 : in pl., ancestors, forefathers, Hdt. 2.169 , Pl. Lg. 717e 
+
+προφήτης	grc.lsj.perseus-eng17.xml	n90679	chave profh/ths
+profh/t-hs, ou, Dor. and Boeot. profa/tas [a_], a, Pi. (v. infr.), Corinn. Supp. 2.68 : o(: (pro/, fhmi/):— prop. one who speaks for a god and interprets his will to man, *dio\s p. interpreter, expounder of the will of Zeus, of Tiresias, Pi. N. 1.60 ; *ba/kxou p., perh. of Orpheus, E. Rh. 972 ; [*dionu/sou] p., of the Bacchae, Id. Ba. 551 (lyr.); *nhre/ws p., of Glaucus, Id. Or. 364 ; esp. of the Delphic Apollo, *dio\s p. e)sti\ *loci/as patro/s A. Eu. 19 ; of the minister and interpreter at Delphi, Hdt. 8.36 , 37 ; at the Ptoön, ib. 135 , IG 7.4135.13 (ii B.C.); cf. profh=tis. title o
+
+πύλη	grc.lsj.perseus-eng17.xml	n91489	chave pu/lh
+pu/lh [u^], h( , prop. one wing of a pair of double gates, o)li/gon ti parakli/nantes th\n e(te/rhn p. Hdt. 3.156 : mostly in pl., gates of a town (whereas qu/ra = house-door), *skaiai\ p. Il. 3.145 , etc.; p. eu)= a)rarui/as 7.339 ; pu/ka stibarw=s a)rarui/as 12.454 ; peptame/nas e)n xersi\ p. e)/xete 21.531 ; a)/nesa/n te p. kai\ a)pw=san o)xh=as ib. 537 ; p. a)noi=cai A. Ag. 604 ; p. klh=|sai Pl. R. 560c (the Art. is freq. omitted even in Prose): pl. of several gates, A. Th. 125 ; e)n pu/lais in or at the gates, ib. 160 , 213 (both lyr.), al.; pro\s pu/lais ib. 377 , 457 ; e)pi\ tai=s pu/la
+
+σταυρόω	grc.lsj.perseus-eng21.xml	n96300	chave stauro/w
+staur-o/w, (stauro/s) fence with pales, Th. 7.25 ; s. ta\ ba/qh cu/lois D.S. 24.1 :— Pass. , Th. 6.100 . crucify, Plb. 1.86.4 , Ev.Matt. 20.19 , Critodem. in Cat.Cod.Astr. 8(4).200 : metaph., s. th\n sa/rka crucify it, destroy its power, Ep.Gal. 5.24 , cf. 6.14 : h(=los e)staurwme/nos nail from a cross, as amulet, Asclep.Jun. ap. Alex.Trall. 1.15 .
+
+στερέωμα	grc.lsj.perseus-eng21.xml	n96569	chave stere/wma
+stere/-wma, atos, to/, solid body, Hp. Flat. 8 , Anaxag. ap. Placit. 2.25.9 . a)/u+la s. immaterial solids, Dam. Pr. 425 , cf. 205 . foundation or framework, e.g. the skeleton, on which the body is, as it were, built, Arist. PA 655a22 ; sterew/matos e(/neka tou= peritrh/tou to strengthen it, Hero Bel. 95.8 : metaph., solid part, strength of an army, LXX 1 Ma. 9.14 ; also, ratification, e)pistolh=s ib. Es. 9.29 ; steadfastness, th=s pi/stews Ep.Col. 2.5 . = stei=ra (of a ship), Thphr. HP 5.7.3 . firmament, i.e. the sky, the heaven above, LXX Ge. 1.6 , Ez. 1.22 , al.; to\n tw=n ou)rani/w
+
+σφαῖρα	grc.lsj.perseus-eng21.xml	n101560	chave sfai=ra^
+sfai=ra^, as, h(, ball, sfai/rh| pai/zein play at ball, Od. 6.100 ; sfai=ran e)/rriye ib. 115 ; s. kalh\n meta\ xersi\n e(/lonto 8.372 ; sfai/rh| a)n' i)qu\n peirh/santo ib. 377 ; w(/sper sfai=ran e)kdeca/menos to\n lo/gon Pl. Euthd. 277b ; r(apth\ s. AP 12.44 ( Glauc. ), cf. Nicom.Com. 1.25 , Antiph. 234 ; dia\ sfai/ras . . e)kponh=sai to\ sw=ma Gal. 6.134 , cf. Sor. 1.49 , 93 ; h( dia\ th=s s. o)/rxhsis Ath. 1.14d : metaph., sfai=ran e)poi/hse th\n ou)si/an (cf. sustroggu/llw) Alex. 246.3 : prov., s. kata\ pranou=s, of accelerating motion, Eust. 249.1 . any globe, Parm. 8.43 ; sphere, 
+
+τύπος	grc.lsj.perseus-eng22.xml	n105941	chave tu/pos
+tu/p-os [u^], o(, (tu/ptw) blow, t. a)nti/tupos Orac. ap. Hdt. 1.67 ; beat of horses' hoofs, v.l. for ktu\pos in X. Eq. 11.12 ; ai)qeri/ou pata/goio t. brontai=on a)kou/wn Nonn. D. 20.351 ; so perh. na/bla t. Sopat. 16 . the effect of a blow or of pressure: impression of a seal, tu/poi sfendo/nhs xrushla/tou E. Hipp. 862 , cf. Pl. Tht. 192a , 194b , Chrysipp.Stoic. 2.23 , Luc. Alex. 21 ; t. e)nshmh/nasqai/ tini Pl. R. 377b ; stamp on a coin, ta\ a)kribh= to\n t. Luc. Hist.Conscr. 10 , cf. Hero *Mens. 60 , Hsch. s.v. *kuzikhnoi stath=res; on a branding-iron, o)/ t. tou= kauth=ros e)/stw a)lw
+
+ὕλη	grc.lsj.perseus-eng23.xml	n106601	chave u(/lh
+u(/lh [u_], h(, forest, woodland, Il. 11.155 , Od. 17.316 , Ep.Jac. 3.5 , etc.; gh=n . . dase/an u(/lh| pantoi/h| Hdt. 4.21 ; a)p' u(/lhs a)gri/hs zw/ein Id. 1.203 ; u(/la a)ergo/s virgin forest, Berl.Sitzb. 1927.167 (Cyrene); ta\ de/ndra kai\ u(/lh fruit-trees and forest-trees, Th. 4.69 (cf.de/ndron); not only of forest-trees, but also of copse, brushwood, undergrowth (cf. u(/lhma), directly opp. to timber-trees, X. An. 1.5.1 , Oec. 16.13 , 17.12 , PSI 6.577.8 (iii B. C.), Sor. 1.40 : also in pl., h.Cer. 386 , Hecat. 291 J. , Mosch. 3.88 , Plb. 5.7.10 , D.S. 3.48 , D.H. Th. 6 , Str. 5.1.12 , 
+
+ὑμνέω	grc.lsj.perseus-eng23.xml	n106707	chave u(mne/w
+u(mn-e/w, Ep. u(mnei/w Hes. Op. 2 ; Ep. 3 pl. u(mneu=sin h.Ap. 190 ; fem. part. u(mneu=sa Hes. Th. 11 ; Aeol. inf. u)/mnhn to be restored for u(mnei=n in Alc. 5.2 ; Lacon. 1 pl. subj. u(mni/wmes Ar. Lys. 1305 (lyr.): Aeol. 3 pl. impf. u)/mnhn Sapph. Supp. 20c . 6 : fut. u(mnh/sw Pi. Parth. 2.11 : (u(/mnos): with acc. of person or thing sung of, sing of, first in Hes. Th. 11 , 33 , freq. in h.Hom. (h.Ap. 178 , al.), Lyr. ( Sapph. l.c., Alc. l.c., Pi. N. 10.2 , al., B. 10.13 , al.), and Trag. ( E. IT 367 , etc.; qrh/nois . . s' u(mnh/somen Id. Rh. 976 ): also in Prose, celebrate in a hymn, c
+
+φορέω	grc.lsj.perseus-eng24.xml	n112102	chave fore/w
+for-e/w, Ep. subj. 3 sg. fore/h|si Od. 5.328 , 9.10 ; Ep. inf. forh=nai (as if from *fo/rhmi) Il. 2.107 , 7.149 , Od. 17.224 ; forh/menai Il. 15.310 : impf. e)fo/reo<*>n Od. 22.456 , 3 sg. e)fo/rei Il. 4.137 ; Ion. fore/eskon 2.770 , 13.372 : fut. forh/sw Scol. 9 (cf. Ar. Lys. 632 ), X. Vect. 4.32 ; later fore/sw LXX Pr. 16.23 : aor. e)fo/rhsa IG 42(1).121.95 (Epid., iv B. C.), Call. Dian. 213 , Ep. fo/rhsa Il. 19.11 , (dia-, e)k-) Is. 6.43 , 42 ; later e)fo/resa LXX Si. 11.5 , f.l. in Is. 4.7 , Aristid. Or. 48(24).80 , Sammelb. 7247.33 (iii/iv A. D.):— Med. , fut. forh/somai Hsch. ; in pas
+
+φύλαξ	grc.lsj.perseus-eng24.xml	n112551	chave fu/lac
+fu/lac [u^], a^kos, o(, also h( (v. infr.): (fula/ssw):— watcher, guard, sentinel, Hom. (only in Il. , always masc. and in pl.), fu/lakes a)/ndres 9.477 ; h(gemo/nes fula/kwn ib. 85 , cf. 10.58 ; freq. in Trag. and Att. ( Hdt. uses fulako/s, exc. in signf. 11 ), fu/lak' e)pe/sthsen boi/+ A. Supp. 303 ; new\s sh=s f. S. Ph. 543 ; dra/konta mh/lwn f. Id. Tr. 1100 , al.; f. tou= tei/xous Th. 2.78 , cf. IG 12.44.14 , al.; f. kata\ ta\s pu/las X. HG 4.4.8 ; fu/laka katasth=sai Lys. 19.31 ; oi( f. the garrison, Th. 6.100 , X. An. 4.2.5 , etc.; fu/lakes tou= sw/matos body-guards, Pl. R. 566b ; o( 
+
+φωνή	grc.lsj.perseus-eng24.xml	n112833	chave fwnh/
+fwn-h/, h(, sound, tone, prop., the sound of the voice, whether of men or animals with lungs and throat ( h( fwnh\ yo/fos ti/s e)stin e)myu/xou Arist. de An. 420b5 , cf. 29 , HA 535a27 , PA 664b1 ); opp. fqo/ggos (v. fqo/ggos 11 ): mostly of human beings, speech, voice, utterance, f. a)/rrhktos Il. 2.490 ; a)teire/a f. 17.555 ; f. de/ oi( ai)qe/r' i(/kanen, of Ajax' battle-cry, 15.686 ; of the battle-cry of an army, *trw/wn kai\ *)axaiw=n . . f. deino\n a)u+sa/ntwn 14.400 : pl., of the cries of market-people, X. Cyr. 1.2.3 ; o( to/nos th=s f. Id. Cyn. 6.20 , D. 18.280 , Aeschin. 3.209 ; o)cei
+
+χωρίς	grc.lsj.perseus-eng25.xml	n115213	chave xwri/s
+xwri/s, Adv., also xwri/, q. v.: (v. xh=ros):— separately, apart, once in Il., 7.470 ; x. me\n pro/gonoi, x. de\ me/tassai, x. d' au)=q' e(/rsai Od. 9.221 , cf. 4.130 , Sapph. Supp. 20a . 16 , IG 12.108.32 , al.; x. h( timh\ qew=n A. Ag. 637 ; kei=tai x. o( nekro/s Hdt. 4.62 ; x. peri\ au)tw=n e(ka/stou oi( no/moi kei=ntai Antipho 5.10 ; xi/lia ta/lanta . . x. qe/sqai set them apart, in reserve, Th. 2.24 ; x. oi)kei=n live apart, have an independent establishment, D. 4.36 , 47.72 ; x. geno/menoi being separated, X. Cyr. 4.1.18 ; x. a)p' a)llh/lwn Parm. 8.56 , Pl. Phd. 98c ; mh/ me x. ai)tiw
+
+ψυχή	grc.lsj.perseus-eng26.xml	n115887	chave yuxh/
+yu_x-h/, h(, life, lu/qh y. te me/nos te Il. 5.296 , etc.; y. tekai\ ai)w/n 16.453 , cf. Od. 9.523 ; qumou= kai\ y. Il. 11.334 , Od. 21.154 ; laukani/hn, i(/na te yuxh=s w)/kistos o)/leqros Il. 22.325 ; yuxa\s parqe/menoi at hazard of their lives, Od. 3.74 , 9.255 ; ai)ei\ e)mh\n y. paraballo/menos Il. 9.322 ; li/ssou' u(pe\r y. kai\ gou/nwn by your life, 22.338 ; so a)nti\ y. S. OC 1326 : but peri\ y. to save their life, Od. 9.423 ; peri/ te yuxe/wn e)ma/xonto 22.245 ; peri\ y. qe/on *(/ektoros Il. 22.161 ; tre/xwn peri\ th=s y. Hdt. 9.37 ; th=s e)mh=s peri\ y. A. Eu. 115 , cf. E. Hel. 946 ,
+
+NAO ACHADOS: παραλήμπτωρ παραλήμπτης παραληπτήρ κερασμός προελεύθω προσβευτής προηγούμενος εἱμαρμένη εἱμαρμένος
+

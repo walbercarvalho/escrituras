@@ -1570,3 +1570,20 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Nomes novos: Salome (Salomé) e Ioudaia (Judeia no leitor). Termos novos no GLOSSARIO.md.
 - Leitores: tome-leitura.html e tome-leitura-fluida.html gerados; os dos outros livros saíram idênticos (L104). A estante passou de 11 para 16 páginas.
 - Pendência para Walber: maiúscula ou minúscula em senhor (46,8). Em REVISAO-PENDENTE: 43,14, 43,26, 43,32, 45,9, 45,24 e 46,11.
+
+## 24/12/2026: Pistis Sophia, lote 3, capítulos 7 a 11
+
+- Unidades: 7:1 a 11:6; 27, 8, 2, 25 e 6 frases (68), 1.429 palavras, 54 notas. Arquivos: pistis-sophia-007.md a pistis-sophia-011.md e, em _trabalho, rascunho, cabeçalho, dados, análise, avisos e ficha de conferência de cada capítulo. O montar.py termina com 0 avisos nos cinco.
+- Fonte: texto digital do Coptic Scriptorium, conferido antes da tradução na imagem de Schmidt (Brill), p. 9, l. 22, a p. 21, l. 11 / PDF 38 a 62, com o aparato. Dezesseis trocas de leitura (F37), com página e linha na tabela de cada capítulo: 7:2, 7:3, 7:11, 7:14, 7:19, 8:4, 8:6, 9:1, 10:2, 10:3, 10:4, 10:7, 10:8, 10:9, 10:11 e 10:15. O leitor independente conferiu as 16 de novo na imagem. As que pesam no sentido: 7:14 (doze forças dos doze salvadores), 8:4 (todos os éons), 9:1 (consumação, não lavagem), 10:3 e 10:4 (tu, não ele).
+- Consultas: Azevedo e Abbott-Smith em imagem, com a página de cada verbete na análise e nas notas; Strong pela camada de texto; LSJ por arquivo e identificador; Steindorff § 287 (p. 138 / PDF 164) para o futuro II; dicionário boáirico só como apoio, em 10:5.
+- Conferência palavra por palavra: 24, 14, 7, 35 e 13 ⲁⲩⲱ (93), cada um com o seu "e"; os outros "e" estão explicados nas fichas. Lista por lema antes do leitor (L142); frases negativas de dicionário reabertas antes do leitor (L143).
+- Apoio inglês (MacDermot pela camada de texto e o inglês da fonte digital), lido depois do português: nenhuma omissão. Mudaram com o apoio: esperamos por ti (10:5 e 10:20) e ainda é mais um pouco de tempo (9:1 e 10:24).
+- Leitor independente (um agente, cerca de 17 minutos): 20 propostas em pistis-sophia-007-011-leitor-independente.md, conferidas uma a uma e aceitas. No texto: d[os] doze salvadores (7:6 e 7:14); no ventre (7:7); que os arcontes da altura trarão (7:8); na esfera (8:3); porque é por meio de vós que o mundo será salvo (8:8); um só (10:3); [A] primeira (10:12); não [o] tendo sabido (10:19 e 11:4); a grande luz que existe em mim (11:2). Nas notas: a correção do copista em 11:1, que estava descrita ao contrário; a citação do LSJ em 7:22; e acréscimos nas listas de diferenças.
+- Lote anterior: 6:2 passou de a grande luz que és para a grande luz que existe em ti, porque tem a mesma construção de 11:2. A outra leitura fica em PS6-N02.
+- Erros meus achados antes do leitor: remissões a frases e notas dos capítulos 1 a 6 escritas de memória e erradas, corrigidas por script; uma cópia errada em 7:19 que passou pela primeira conferência de imagem (L145).
+- Nomes novos: Gabriel, Elisabet (Isabel), Iohannes (João), Iao, Helias (Elias), Christos (Cristo), Maria, Barbelo e Sabaoth, com as formas do leitor na tabela pistis-sophia.tsv. Termos novos no GLOSSARIO.md.
+- Leitores: pistis-sophia-leitura.html e pistis-sophia-leitura-fluida.html gerados com os onze capítulos; estante gerada de novo; os leitores dos outros livros saíram idênticos.
+- Ferramenta: montar.py aceita troca de mais de uma palavra, escreve [...] onde a fonte marca falta de texto e diz quando não há troca.
+- Pendências para Walber: em REVISAO-PENDENTE, 10:2 (cinco [?]) e, sem marca no texto, 7:19, 10:4 e 11:1.
+- Não conferido: Petermann (1851), a tradução alemã de Schmidt e o dicionário de Crum, que não estão na pasta; a imagem do códice; MacDermot só pela camada de texto.
+- Tempo real do lote: cerca de 1 h 5 min de trabalho (das 16:04 às 16:17 e das 18:47 às 19:40), com 17 minutos do leitor independente. Plano atualizado. Nada enviado ao GitHub.

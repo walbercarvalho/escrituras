@@ -44,6 +44,8 @@ Leitor independente do lote (15 propostas em pistis-sophia-002-006-leitor-indepe
 | P13, ⲁⲩⲱ ⲟⲛ em 6:2 | Capítulo 1, 1:18: E ainda | Aceita: e ainda ficou perturbado o mundo todo |
 | P11, paralelos com Mateus 5:12 e 28:18 e João 16:25 | Não conferidos contra o grego | Não entrou: são indicações da edição de MacDermot (direitos reservados); Walber decidiu deixar de fora (F127) |
 
+Mudança posterior, com o lote 7 a 11: em 6:2, a grande luz que és passou a a grande luz que existe em ti, pela mesma construção de 11:2 (proposta P2 de pistis-sophia-007-011-leitor-independente.md). A outra leitura fica em PS6-N02.
+
 Estado depois das mudanças (montar.py): 13 frases, 2 trocas, 9 notas, 0 avisos; marcas [?] no texto: 0.
 
 ## 5. O que não foi conferido
