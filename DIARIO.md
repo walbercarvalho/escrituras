@@ -1499,3 +1499,14 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Walber respondeu "Estilo aprovado" à pergunta sobre o estilo do capítulo 1, sem pedir ajuste. Registrado como F118 em DECISOES.md, com a lista das escolhas mostradas a ele.
 - Atualizados: estado do capítulo (cabeçalho, versão de estudo, leitor), notas PS1-N36 e PS1-N38, seção do capítulo no GLOSSARIO.md, fila do CATALOGO.md, PROGRESSO.md e o plano (etapa 5 feita).
 - Pendências: as cinco dúvidas [?] e a dúvida de análise do REVISAO-PENDENTE.md; pergunta a Walber sobre o léxico grego e a gramática copta (F14); lote dos capítulos 2 a 6.
+
+## 24/12/2026: léxico grego Liddell-Scott-Jones (F120) e revisão dos termos gregos do capítulo 1 da Pistis Sophia
+
+- Busca (F14): o Liddell-Scott-Jones, 9ª edição (Oxford, 1940), existe em texto digital do Perseus Digital Library, no repositório PerseusDL/lexica do GitHub, 27 arquivos TEI XML, CC BY-SA 4.0. Mostrado a Walber em pergunta de múltipla escolha; resposta: "Pode baixar (Recomendado)", registrada como F120.
+- Download para 03-dicionarios/lsj-perseus/, do commit b1f73c0867 do repositório; tamanho de cada arquivo conferido contra a lista do repositório (283.628.944 bytes no total); SHA-256 de cada um no FONTE.md da pasta. Os XML ficam fora do git (regra nova no .gitignore); o FONTE.md entra.
+- Ferramenta nova: ferramentas/lsj_achar.py acha o verbete pelo lema em letras gregas, sem depender dos acentos, e grava o texto do verbete num arquivo (L140).
+- Consulta dos dez termos gregos do capítulo 1 que não tinham verbete próprio na pasta ou tinham nota de sentido: χώρημα, παραστάτης, προβολή, δεκανός, τριδύναμις, χαραγμή, ἀγέννητος, αὐτογενής, σφαῖρα, ἁπλῶς. Tabela com arquivo, identificador e efeito em 05-traducao/codice-askew/01-pistis-sophia/_trabalho/pistis-sophia-001-conferencia.md, seção 6.
+- Resultado: três marcas [?] retiradas (1:7 espaço, 1:17 assistentes, 1:26 decanos), porque o verbete dá o sentido usado. A marca de 1:21 (emissões) fica: o verbete de προβολή não registra o uso do texto. Achado novo: para a forma χαραγμή o LSJ só registra pão, num papiro tardio; marcas vem de χάραγμα, e o ponto entrou no REVISAO-PENDENTE.md (ps-1-16), sem marca no texto. Nenhuma palavra da tradução mudou.
+- Atualizados: notas PS1-N09, N16, N17, N19, N21, N23 e N29, análises das frases, cabeçalho, seção do capítulo no GLOSSARIO.md (dez linhas), REVISAO-PENDENTE.md, CATALOGO.md, PROGRESSO.md, LICOES.md (L140), plano. Capítulo remontado (51 frases, 10 trocas, 39 notas, 0 avisos); estudo, leitor e estante gerados de novo.
+- Não conferido: o LSJ foi lido pelo texto digital, não pela imagem do impresso; as citações de autores dentro dos verbetes não foram abertas.
+- Pendências: pergunta a Walber sobre uma gramática copta de uso livre (F14); lote dos capítulos 2 a 6; nota 23 do vault (F110).

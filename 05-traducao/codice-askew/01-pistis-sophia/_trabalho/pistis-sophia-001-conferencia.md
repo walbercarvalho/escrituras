@@ -77,7 +77,28 @@ Depois das mudanças o capítulo foi remontado (montar.py: 51 frases, 10 trocas,
 
 - Petermann (1851) e a cópia do Marcion Project.
 - Gramática copta: não há nenhuma na pasta. As leituras de forma verbal e de artigo (tempo segundo, ⲉ antes do aoristo, ⲉⲛⲉⲙ̅ⲡⲉ, ⲙ̅ⲡⲩⲗⲏ, ⲛ̅ⲛ̅ⲁϩⲟⲣⲁⲧⲟⲥ) ficam sem página.
-- Léxico grego fora do Novo Testamento: χώρημα, παραστάτης, προβολή, δεκανός, τριδύναμις, χαραγμή, ἀγέννητος, αὐτογενής e σφαῖρα não têm verbete próprio nos dicionários da pasta.
+- Léxico grego fora do Novo Testamento: faltava no fechamento do capítulo; resolvido na seção 6 (LSJ, F120).
 - Azevedo: verbetes ⲧⲱⲟⲩⲛ, ⲙⲉⲉⲩⲉ, ⲛⲟϭ, ϫⲟⲉⲓⲥ, ⲥⲃⲱ e o começo de ϣⲱⲡⲉ (p. 140) não abertos; ϩⲟⲩⲛ e ⲧⲏⲣ= são consultas da sessão do Evangelho de Tomé, não reabertas.
 - Strong: lido só pela camada de texto do PDF.
 - Traços por cima das letras: não comparados um a um.
+
+## 6. Consulta ao LSJ depois da aprovação do estilo (24/12/2026)
+
+Walber autorizou o download do léxico Liddell-Scott-Jones do Perseus (F120). Os 27 arquivos foram baixados para 03-dicionarios/lsj-perseus/ e o tamanho de cada um conferido contra a lista do repositório (283.628.944 bytes). Busca por ferramentas/lsj_achar.py, que ignora acentos; o texto de cada verbete foi lido inteiro no arquivo de saída.
+
+| Palavra | Verbete do LSJ (arquivo, identificador) | O que o verbete dá | Efeito |
+|---|---|---|---|
+| χώρημα | 25, n115202 | space, room; cavity; receptacle | espaço fica; [?] retirado em 1:7; PS1-N09 |
+| παραστάτης | 17, n78808 | one who stands by or near; comrade; assistant, supporter | assistentes fica; [?] retirado em 1:17; PS1-N17 |
+| προβολή | 17, n86845 | putting forward; putting forth; projection; thing held before one | o uso do texto não está no verbete; [?] fica em 1:21; PS1-N21 |
+| δεκανός | 4, n23854 | decurio; police officer in Egypt; na astrologia, decans | decanos fica; [?] retirado em 1:26; PS1-N23 |
+| τριδύναμις | não achado; τριδύναμος em 22, n104901 | of three powers or faculties | de tríplice poder fica; PS1-N19 |
+| χαραγμή | 25, n113331; χάραγμα em 25, n113330 | χαραγμή: loaf, num papiro dos séculos V-VI; χάραγμα: any mark engraved, imprinted, or branded | marcas fica, pelo verbete de χάραγμα; ponto novo no REVISAO-PENDENTE.md, sem marca no texto; PS1-N16 |
+| ἀγέννητος | 1, n460 | unbegotten, unborn; unoriginated | não gerados fica |
+| αὐτογενής | 1, n17634 | self-produced | autogerados fica |
+| σφαῖρα | 21, n101560 | ball; globe, sphere; hollow sphere, das esferas dos astros | esferas fica; PS1-N23 |
+| ἁπλῶς | 1, n12227 | simply, plainly; absolutely; in a word; generally | simplesmente fica; em geral, das traduções de apoio, é sentido registrado; PS1-N29 |
+
+Resultado: três marcas [?] retiradas (1:7, 1:17, 1:26); ficam duas (1:21 emissões, 1:44 De que lugar). Nenhuma palavra da tradução mudou. O capítulo foi remontado e os leitores gerados de novo.
+
+Não conferido: o LSJ foi lido pelo texto digital do Perseus, não pela imagem do impresso; as citações de autores dentro dos verbetes não foram abertas.

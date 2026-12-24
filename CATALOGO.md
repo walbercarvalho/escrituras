@@ -107,6 +107,7 @@ Faltam na coleção os volumes dos códices IV, V (restante), VI e VII (restante
 | 03-dicionarios/Ernest Klein - etymological dictionary of the hebrew language.pdf | Hebraico | Referência de consulta para o hebraico, sujeita a erros e limites (F28). Texto pesquisável, com OCR irregular nas letras hebraicas. |
 | 03-dicionarios/Koine Greek Dictionary - Abbott-Smith Lexicon.pdf | Grego do Novo Testamento | Indica os equivalentes hebraicos usados na Septuaginta. |
 | 03-dicionarios/1997-1997,_Strong_James,_Greek_Dictionary_of_the_New_Testament,_GR.pdf | Grego do Novo Testamento | Numeração de Strong. Texto limpo. |
+| 03-dicionarios/lsj-perseus/ (27 arquivos XML e FONTE.md) | Grego antigo, fora do Novo Testamento | Liddell-Scott-Jones, A Greek-English Lexicon, 9ª edição, Oxford, 1940, texto digital do Perseus Digital Library, CC BY-SA 4.0, baixado em 24/12/2026 (F120). 283.628.944 bytes, fora do git. Busca por ferramentas/lsj_achar.py; citar arquivo e identificador do verbete. |
 | 03-dicionarios/Coptict Dictionary - Azevedo J. - A Simplified Coptic Dictionary. Sahidic Dialect.pdf | Copta saídico | Referência para Nag Hammadi. OCR ruim; consultar pela imagem. |
 | 03-dicionarios/coptict dictionary - English Simplified.pdf | Copta boáirico | Apoio. Texto limpo em transliteração. |
 
@@ -191,7 +192,7 @@ Texto copta digital de Nag Hammadi, pelo mesmo motivo. Achado em 24/12/2026 só 
 
 Texto em ge'ez de 1 Enoque e um dicionário de ge'ez. Jubileus agora tem a edição etíope de Dillmann, 1859, em imagem, recebida em 07/12/2026; falta uma transcrição confiável e o léxico. As traduções inglesas continuam sendo apoio, nunca a origem do português.
 
-Um léxico grego que cubra a Septuaginta. Jastrow I-II foi recebido em 06/12/2026; ver atualização abaixo. O Abbott-Smith e o Strong cobrem só o vocabulário do Novo Testamento.
+Um léxico grego que cubra a Septuaginta. Jastrow I-II foi recebido em 06/12/2026; ver atualização abaixo. O Abbott-Smith e o Strong cobrem só o vocabulário do Novo Testamento. Atualização de 24/12/2026 (F120): o Liddell-Scott-Jones do Perseus está em 03-dicionarios/lsj-perseus/; é léxico do grego antigo em geral e cita a Septuaginta nos verbetes (sigla LXX, 5.565 vezes no texto), mas não é um léxico próprio da Septuaginta.
 
 Os manuscritos bíblicos do Mar Morto (por exemplo o Grande Rolo de Isaías) não estão na Study Edition, que traz só os textos não bíblicos.
 
@@ -505,6 +506,7 @@ Levantamento de 15/12/2026, a pedido de Walber, a partir dos balanços de cada m
 |---|---|---|
 | Abbott-Smith, Manual Greek Lexicon | `03-dicionarios/Koine Greek Dictionary - Abbott-Smith Lexicon.pdf` | grego (Vaticanus, Sinaiticus) |
 | Strong, Greek Dictionary of the New Testament | `03-dicionarios/1997-1997,_Strong_James,_Greek_Dictionary...pdf` | grego, apoio |
+| Liddell-Scott-Jones, A Greek-English Lexicon, 9ª ed., texto digital do Perseus (F120, acrescentado em 24/12/2026) | `03-dicionarios/lsj-perseus/` | grego fora do Novo Testamento: palavras gregas dentro do copta (Pistis Sophia, Nag Hammadi) e livros gregos |
 | Azevedo, A Simplified Coptic Dictionary (saídico) | `03-dicionarios/Coptict Dictionary - Azevedo J. ...pdf` | copta saídico e licopolitano (Nag Hammadi) |
 | Takla, Coptic Dictionary (boáirico) | `03-dicionarios/coptict dictionary - English Simplified.pdf` | copta, só apoio (dialeto diferente do de Nag Hammadi) |
 | DCH IV (Yodh-Lamedh) | `03-dicionarios/The Dictionary of Classical Hebrew Yodh-Lamedh (...).pdf` | hebraico |

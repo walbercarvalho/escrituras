@@ -24,3 +24,6 @@ site/
 05-traducao/**/_trabalho/img/
 # Traducao inglesa antiga que vem dentro do corpus copta, extraida so para conferir omissoes
 05-traducao/**/_trabalho/fonte/*-ingles-da-fonte.txt
+
+# Lexico Liddell-Scott-Jones do Perseus (284 MB), mantido apenas localmente; o FONTE.md entra
+03-dicionarios/lsj-perseus/*.xml

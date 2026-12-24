@@ -54,9 +54,9 @@ Português: que é o vigésimo quarto mistério, para fora e para baixo,
 
 ⲛⲁⲓ̈ ⲉⲧϣⲟⲟⲡ ϩⲙ̅ⲡⲙⲉϩⲥⲛⲁⲩ ⲛ̅ⲭⲱⲣⲏⲙⲁ ⲛ̅ⲧⲉⲡⲓϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲉⲧϩⲁⲧⲉ ϩⲏ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲛⲓⲙ ·
 
-ⲛⲁⲓ̈: demonstrativo plural: estes. ⲉⲧϣⲟⲟⲡ: relativo e ϣⲟⲟⲡ, qualitativo de ϣⲱⲡⲉ, existir, estar (Azevedo p. 141 / PDF 187, fim do verbete: como nome, existence, being): que existem. ϩⲙ̅: em. ⲡⲙⲉϩⲥⲛⲁⲩ: o segundo. ⲛ̅ⲭⲱⲣⲏⲙⲁ: grego χώρημα, sem verbete no Azevedo (p. 123 / PDF 169), no Strong e no Abbott-Smith; do verbo χωρέω (Strong 5562, PDF 530: to be in, give space; to hold, admit): espaço [?] (PS1-N09). ⲛ̅ⲧⲉ: de. ⲡⲓϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ: ⲡⲓ, forma do artigo com leve valor demonstrativo, traduzida como artigo: o primeiro mistério. ⲉⲧϩⲁⲧⲉ ϩⲏ: relativo e ϩⲁⲧⲉϩⲏ, na frente de, antes de (ϩⲁ com ϩⲏ, parte da frente; Azevedo p. 145 / PDF 191 e p. 151 / PDF 197: in front of, before). ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲛⲓⲙ: de todo mistério (ⲛⲓⲙ, todo, cada, com nome no singular).
+ⲛⲁⲓ̈: demonstrativo plural: estes. ⲉⲧϣⲟⲟⲡ: relativo e ϣⲟⲟⲡ, qualitativo de ϣⲱⲡⲉ, existir, estar (Azevedo p. 141 / PDF 187, fim do verbete: como nome, existence, being): que existem. ϩⲙ̅: em. ⲡⲙⲉϩⲥⲛⲁⲩ: o segundo. ⲛ̅ⲭⲱⲣⲏⲙⲁ: grego χώρημα (LSJ, arquivo 25, n115202: space, room; cavity; receptacle), sem verbete no Azevedo (p. 123 / PDF 169), no Strong e no Abbott-Smith; do verbo χωρέω (Strong 5562, PDF 530: to be in, give space; to hold, admit): espaço (PS1-N09). ⲛ̅ⲧⲉ: de. ⲡⲓϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ: ⲡⲓ, forma do artigo com leve valor demonstrativo, traduzida como artigo: o primeiro mistério. ⲉⲧϩⲁⲧⲉ ϩⲏ: relativo e ϩⲁⲧⲉϩⲏ, na frente de, antes de (ϩⲁ com ϩⲏ, parte da frente; Azevedo p. 145 / PDF 191 e p. 151 / PDF 197: in front of, before). ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲛⲓⲙ: de todo mistério (ⲛⲓⲙ, todo, cada, com nome no singular).
 
-Português: estes que existem no segundo espaço [?] do primeiro mistério, que [está] antes de todo mistério:
+Português: estes que existem no segundo espaço do primeiro mistério, que [está] antes de todo mistério:
 
 ## 1:8
 
@@ -126,7 +126,7 @@ Português: e pensavam que ele é a consumação de todas as consumações,
 
 ⲉⲃⲟⲗ ϫ̅ⲉⲛⲉⲣⲉⲓ̅ⲥ̅ ϫⲱ ⲙ̅ⲙⲟⲥ ⲛⲁⲩ ⲡⲉ ⲉⲧⲃⲉⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲉⲧⲙ̅ⲙⲁⲩ ϫⲉⲛ̅ⲧⲟϥ ⲡⲉⲧⲕⲱⲧⲉ ⲉⲡϣⲟⲣⲡ̅ ⲛ̅ⲧⲱϣ ⲙⲛ̅ⲡϯⲟⲩ ⲛ̅ⲭⲁⲣⲁⲅⲙⲏ ⲁⲩⲱ ⲙⲛ̅ⲡⲛⲟϭ ⲛ̅ⲟⲩⲟⲉⲓⲛ
 
-ⲉⲃⲟⲗ ϫⲉ: porque. ⲛⲉⲣⲉⲓ̅ⲥ̅ ϫⲱ ... ⲡⲉ: imperfeito com sujeito nominal: Iesous dizia. ⲙ̅ⲙⲟⲥ: objeto que anuncia a fala (PS1-N11). ⲛⲁⲩ: lhes. ⲉⲧⲃⲉ: sobre, por causa de. ⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲉⲧⲙ̅ⲙⲁⲩ: aquele mistério; a fonte digital tem ⲧⲙⲩⲥⲧⲏⲣⲓⲟⲛ, com artigo feminino; troca registrada. ϫⲉ: que. ⲛ̅ⲧⲟϥ ⲡⲉⲧⲕⲱⲧⲉ: frase com realce do sujeito: é ele o que rodeia; ⲕⲱⲧⲉ ⲉ: rodear, cercar (Azevedo p. 38 / PDF 84: to turn, go around; ⲕⲱⲧⲉ ⲉ, to surround). ⲡϣⲟⲣⲡ̅ ⲛ̅ⲧⲱϣ: a primeira ordenança. ⲙⲛ̅: com, e; entre nomes é o e do copta. ⲡϯⲟⲩ: artigo sing. e ϯⲟⲩ, cinco; a fonte digital tem ⲛϯⲟⲩ, com artigo plural; troca registrada. ⲛ̅ⲭⲁⲣⲁⲅⲙⲏ: grego χαραγμή; os dicionários da pasta têm χάραγμα (Abbott-Smith p. 479 / PDF 493: stamp, impress, mark; thing graven; Strong 5480, PDF 522): marcas (PS1-N16). ⲁⲩⲱ ⲙⲛ̅: e com: e mais (PS1-N16). ⲡⲛⲟϭ ⲛ̅ⲟⲩⲟⲉⲓⲛ: o grande de luz: a grande luz (ⲟⲩⲟⲉⲓⲛ: Azevedo p. 116 / PDF 162: light).
+ⲉⲃⲟⲗ ϫⲉ: porque. ⲛⲉⲣⲉⲓ̅ⲥ̅ ϫⲱ ... ⲡⲉ: imperfeito com sujeito nominal: Iesous dizia. ⲙ̅ⲙⲟⲥ: objeto que anuncia a fala (PS1-N11). ⲛⲁⲩ: lhes. ⲉⲧⲃⲉ: sobre, por causa de. ⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲉⲧⲙ̅ⲙⲁⲩ: aquele mistério; a fonte digital tem ⲧⲙⲩⲥⲧⲏⲣⲓⲟⲛ, com artigo feminino; troca registrada. ϫⲉ: que. ⲛ̅ⲧⲟϥ ⲡⲉⲧⲕⲱⲧⲉ: frase com realce do sujeito: é ele o que rodeia; ⲕⲱⲧⲉ ⲉ: rodear, cercar (Azevedo p. 38 / PDF 84: to turn, go around; ⲕⲱⲧⲉ ⲉ, to surround). ⲡϣⲟⲣⲡ̅ ⲛ̅ⲧⲱϣ: a primeira ordenança. ⲙⲛ̅: com, e; entre nomes é o e do copta. ⲡϯⲟⲩ: artigo sing. e ϯⲟⲩ, cinco; a fonte digital tem ⲛϯⲟⲩ, com artigo plural; troca registrada. ⲛ̅ⲭⲁⲣⲁⲅⲙⲏ: grego χαραγμή; o Abbott-Smith e o Strong têm χάραγμα (Abbott-Smith p. 479 / PDF 493: stamp, impress, mark; thing graven; Strong 5480, PDF 522); o LSJ dá para χάραγμα any mark engraved, imprinted, or branded (arquivo 25, n113330) e só registra χαραγμή como loaf, num papiro dos séculos V-VI (n113331): marcas (PS1-N16). ⲁⲩⲱ ⲙⲛ̅: e com: e mais (PS1-N16). ⲡⲛⲟϭ ⲛ̅ⲟⲩⲟⲉⲓⲛ: o grande de luz: a grande luz (ⲟⲩⲟⲉⲓⲛ: Azevedo p. 116 / PDF 162: light).
 
 Português: porque Iesous lhes dizia sobre aquele mistério que é ele o que rodeia a primeira ordenança e as cinco marcas, e mais a grande luz,
 
@@ -134,9 +134,9 @@ Português: porque Iesous lhes dizia sobre aquele mistério que é ele o que rod
 
 ⲁⲩⲱ ⲙⲛ̅ⲡϯⲟⲩ ⲙ̅ⲡⲁⲣⲁⲥⲧⲁⲧⲏⲥ ⲁⲩⲱ ⲙⲛ̅ⲡⲉⲑⲏⲥⲁⲩⲣⲟⲥ ⲧⲏⲣϥ̅ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ .
 
-ⲁⲩⲱ ⲙⲛ̅: e mais. ⲡϯⲟⲩ ⲙ̅ⲡⲁⲣⲁⲥⲧⲁⲧⲏⲥ: os cinco; grego παραστάτης, sem verbete no Azevedo (p. 71 / PDF 117), no Strong e no Abbott-Smith; do verbo παρίστημι (Strong 3936, PDF 364: to stand beside; to be at hand, aid, assist): os que ficam ao lado, assistentes [?] (PS1-N17). ⲁⲩⲱ ⲙⲛ̅: e mais. ⲡⲉⲑⲏⲥⲁⲩⲣⲟⲥ: artigo e o grego θησαυρός (Strong 2344, PDF 220: a deposit, wealth, treasure): o tesouro. ⲧⲏⲣϥ̅: todo ele: todo o tesouro. ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ: da luz.
+ⲁⲩⲱ ⲙⲛ̅: e mais. ⲡϯⲟⲩ ⲙ̅ⲡⲁⲣⲁⲥⲧⲁⲧⲏⲥ: os cinco; grego παραστάτης (LSJ, arquivo 17, n78808: one who stands by or near; comrade; assistant, supporter), sem verbete no Azevedo (p. 71 / PDF 117), no Strong e no Abbott-Smith; do verbo παρίστημι (Strong 3936, PDF 364: to stand beside; to be at hand, aid, assist): os que ficam ao lado, assistentes (PS1-N17). ⲁⲩⲱ ⲙⲛ̅: e mais. ⲡⲉⲑⲏⲥⲁⲩⲣⲟⲥ: artigo e o grego θησαυρός (Strong 2344, PDF 220: a deposit, wealth, treasure): o tesouro. ⲧⲏⲣϥ̅: todo ele: todo o tesouro. ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ: da luz.
 
-Português: e mais os cinco assistentes [?], e mais todo o tesouro da luz.
+Português: e mais os cinco assistentes, e mais todo o tesouro da luz.
 
 ## 1:18
 
@@ -150,7 +150,7 @@ Português: E ainda, Iesous não tinha dito aos seus discípulos toda a extensã
 
 ⲙⲛ̅ⲡϣⲟⲙⲛ̅ⲧ̅ ⲛⲧⲣⲓⲇⲩⲛⲁⲙⲓⲥ ⲙⲛ̅ⲡϫⲟⲩⲧⲁϥⲧⲉ ⲛ̅ⲁϩⲟⲣⲁⲧⲟⲥ
 
-ⲙⲛ̅: e (com); liga ao genitivo anterior sem repetir a marca; o de de dos vem da contração portuguesa (PS1-N19). ⲡϣⲟⲙⲛ̅ⲧ̅: os três. ⲛ̅ⲧⲣⲓⲇⲩⲛⲁⲙⲓⲥ: grego τριδύναμις, sem verbete nos dicionários da pasta; τρι-, três, e δύναμις (Strong 1411, PDF 132: force, power): de três poderes, de tríplice poder. ⲙⲛ̅: e. ⲡϫⲟⲩⲧⲁϥⲧⲉ ⲛ̅ⲁϩⲟⲣⲁⲧⲟⲥ: os vinte e quatro invisíveis.
+ⲙⲛ̅: e (com); liga ao genitivo anterior sem repetir a marca; o de de dos vem da contração portuguesa (PS1-N19). ⲡϣⲟⲙⲛ̅ⲧ̅: os três. ⲛ̅ⲧⲣⲓⲇⲩⲛⲁⲙⲓⲥ: grego τριδύναμις, forma sem verbete; o LSJ tem o adjetivo τριδύναμος (arquivo 22, n104901: of three powers or faculties); τρι-, três, e δύναμις (Strong 1411, PDF 132: force, power): de três poderes, de tríplice poder. ⲙⲛ̅: e. ⲡϫⲟⲩⲧⲁϥⲧⲉ ⲛ̅ⲁϩⲟⲣⲁⲧⲟⲥ: os vinte e quatro invisíveis.
 
 Português: e dos três de tríplice poder e dos vinte e quatro invisíveis
 
@@ -166,7 +166,7 @@ Português: e todos os seus lugares e os seus éons (ⲁⲓⲱⲛ, "eras, mundos
 
 ⲛⲁⲓ̈ ⲉⲧⲉⲛ̅ⲧⲟⲟⲩ ⲛⲉ ⲛⲉⲡⲣⲟⲃⲟⲗⲟⲟⲩⲉ ⲙ̅ⲡⲛⲟϭ ⲛ̅ⲁϩⲟⲣⲁⲧⲟⲥ
 
-ⲛⲁⲓ̈: estes. ⲉⲧⲉⲛ̅ⲧⲟⲟⲩ ⲛⲉ: relativa de frase nominal no plural: que são. ⲛⲉⲡⲣⲟⲃⲟⲗⲟⲟⲩⲉ: artigo plural e o plural copta (-ⲟⲟⲩⲉ) do grego προβολή, sem verbete no Azevedo (p. 74 / PDF 120), no Strong e no Abbott-Smith; do verbo προβάλλω (Strong 4261, PDF 396: to throw forward, put forward, shoot forth): o que é lançado para fora, emissões [?] (PS1-N21). ⲙ̅ⲡⲛⲟϭ ⲛ̅ⲁϩⲟⲣⲁⲧⲟⲥ: do grande invisível.
+ⲛⲁⲓ̈: estes. ⲉⲧⲉⲛ̅ⲧⲟⲟⲩ ⲛⲉ: relativa de frase nominal no plural: que são. ⲛⲉⲡⲣⲟⲃⲟⲗⲟⲟⲩⲉ: artigo plural e o plural copta (-ⲟⲟⲩⲉ) do grego προβολή (LSJ, arquivo 17, n86845: putting forward; putting forth, de um broto; projection, prominence; thing held before one; o verbete não registra o uso do texto), sem verbete no Azevedo (p. 74 / PDF 120), no Strong e no Abbott-Smith; do verbo προβάλλω (Strong 4261, PDF 396: to throw forward, put forward, shoot forth): o que é lançado para fora, emissões [?] (PS1-N21). ⲙ̅ⲡⲛⲟϭ ⲛ̅ⲁϩⲟⲣⲁⲧⲟⲥ: do grande invisível.
 
 Português: estes que são as emissões [?] do grande invisível,
 
@@ -174,7 +174,7 @@ Português: estes que são as emissões [?] do grande invisível,
 
 ⲁⲩⲱ ⲙⲛ̅ⲛⲉⲩⲁⲅ̇ⲅⲉⲛⲛⲏⲧⲟⲥ ⲁⲩⲱ ⲙⲛ̅ⲛⲉⲩⲁⲩⲧⲟⲅⲉⲛⲏⲥ
 
-ⲁⲩⲱ ⲙⲛ̅: e mais. ⲛⲉⲩⲁⲅ̇ⲅⲉⲛⲛⲏⲧⲟⲥ: os seus, e o grego ἀγέννητος, sem verbete próprio; ἀ- negativo e γεννητός (Strong 1084, PDF 101: born; de γεννάω, Strong 1080, to procreate, beget): não gerados; o primeiro ⲅ leva ponto de anulação (PS1-N22). ⲁⲩⲱ ⲙⲛ̅: e mais. ⲛⲉⲩⲁⲩⲧⲟⲅⲉⲛⲏⲥ: grego αὐτογενής, sem verbete próprio; αὐτο-, por si mesmo, e a raiz de γεννάω: autogerados.
+ⲁⲩⲱ ⲙⲛ̅: e mais. ⲛⲉⲩⲁⲅ̇ⲅⲉⲛⲛⲏⲧⲟⲥ: os seus, e o grego ἀγέννητος (LSJ, arquivo 1, n460: unbegotten, unborn; unoriginated); ἀ- negativo e γεννητός (Strong 1084, PDF 101: born; de γεννάω, Strong 1080, to procreate, beget): não gerados; o primeiro ⲅ leva ponto de anulação (PS1-N22). ⲁⲩⲱ ⲙⲛ̅: e mais. ⲛⲉⲩⲁⲩⲧⲟⲅⲉⲛⲏⲥ: grego αὐτογενής (LSJ, arquivo 1, n17634: self-produced); αὐτο-, por si mesmo, e a raiz de γεννάω: autogerados.
 
 Português: e mais os seus não gerados, e mais os seus autogerados,
 
@@ -206,9 +206,9 @@ Português: e os seus senhores e os seus arcanjos
 
 ⲙⲛ̅ⲛⲉⲩⲁⲅⲅⲉⲗⲟⲥ ⲙⲛ̅ⲛⲉⲩⲇⲉⲕⲁⲛⲟⲥ ⲙⲛ̅ⲛⲉⲩⲗⲓⲧⲟⲩⲣⲅⲟⲥ ⲙⲛ̅ⲛ̅ⲟⲓⲕⲟⲥ ⲧⲏⲣⲟⲩ ⲛ̅ⲧⲉⲛⲉⲩⲥⲫⲁⲓⲣⲁ ·
 
-ⲙⲛ̅ⲛⲉⲩⲁⲅⲅⲉⲗⲟⲥ: grego ἄγγελος (Strong 32, PDF 4: a messenger; an angel): anjos. ⲙⲛ̅ⲛⲉⲩⲇⲉⲕⲁⲛⲟⲥ: grego δεκανός, sem verbete no Azevedo (p. 16 / PDF 62), no Strong e no Abbott-Smith: decanos [?] (PS1-N23). ⲙⲛ̅ⲛⲉⲩⲗⲓⲧⲟⲩⲣⲅⲟⲥ: grego λειτουργός (Strong 3011, PDF 282: a public servant, functionary, minister): ministros. ⲙⲛ̅ⲛ̅ⲟⲓⲕⲟⲥ ⲧⲏⲣⲟⲩ: e todas as, com o grego οἶκος (Strong 3624, PDF 331: a dwelling, house): casas. ⲛ̅ⲧⲉⲛⲉⲩⲥⲫⲁⲓⲣⲁ (a fonte digital tem um ponto por cima do ⲛ; troca registrada): de, e as suas, com o grego σφαῖρα, sem verbete nos dicionários da pasta; a palavra portuguesa esfera vem dela: das suas esferas.
+ⲙⲛ̅ⲛⲉⲩⲁⲅⲅⲉⲗⲟⲥ: grego ἄγγελος (Strong 32, PDF 4: a messenger; an angel): anjos. ⲙⲛ̅ⲛⲉⲩⲇⲉⲕⲁⲛⲟⲥ: grego δεκανός (LSJ, arquivo 4, n23854: na astrologia, decans, thirty-six divinities each of whom presided over ten degrees of the zodiac; também decurio e police officer in Egypt), sem verbete no Azevedo (p. 16 / PDF 62), no Strong e no Abbott-Smith: decanos (PS1-N23). ⲙⲛ̅ⲛⲉⲩⲗⲓⲧⲟⲩⲣⲅⲟⲥ: grego λειτουργός (Strong 3011, PDF 282: a public servant, functionary, minister): ministros. ⲙⲛ̅ⲛ̅ⲟⲓⲕⲟⲥ ⲧⲏⲣⲟⲩ: e todas as, com o grego οἶκος (Strong 3624, PDF 331: a dwelling, house): casas. ⲛ̅ⲧⲉⲛⲉⲩⲥⲫⲁⲓⲣⲁ (a fonte digital tem um ponto por cima do ⲛ; troca registrada): de, e as suas, com o grego σφαῖρα (LSJ, arquivo 21, n101560: ball; any globe, sphere; hollow sphere, das esferas que giram em volta da terra levando os astros); a palavra portuguesa esfera vem dela: das suas esferas.
 
-Português: e os seus anjos e os seus decanos [?] e os seus ministros e todas as casas das suas esferas,
+Português: e os seus anjos e os seus decanos e os seus ministros e todas as casas das suas esferas,
 
 ## 1:27
 
@@ -326,7 +326,7 @@ Português: nem, sobre a primeira ordenança, em que lugar foram trazidas.
 
 ⲁⲗⲗⲁ ϩⲁⲡⲗⲱⲥ ⲛⲉϥϣⲁϫⲉ ⲛⲙ̅ⲙⲁⲩ ⲙ̅ⲙⲁⲧⲉ ⲡⲉ ⲉϥϯⲥⲃⲱ ⲛⲁⲩ ϫⲉⲥⲉϣⲟⲟⲡ ·
 
-ⲁⲗⲗⲁ: mas. ϩⲁⲡⲗⲱⲥ: grego ἁπλῶς (Abbott-Smith p. 47 / PDF 61: simply, sincerely, graciously; Azevedo p. 147 / PDF 193, ϩⲁⲡⲗⲟⲩⲥ: simple, frank, sincere; Strong 574, PDF 54, só com o sentido de Tiago 1:5): simplesmente (PS1-N29). ⲛⲉϥϣⲁϫⲉ ... ⲡⲉ: imperfeito, 3ª m. sing.: falava. ⲛⲙ̅ⲙⲁⲩ: com eles. ⲙ̅ⲙⲁⲧⲉ: somente (Azevedo p. 50 / PDF 96: greatly, only). ⲉϥϯⲥⲃⲱ ⲛⲁⲩ: ensinando-lhes. ϫⲉⲥⲉϣⲟⲟⲡ: que, e o presente, 3ª pl., de ϣⲟⲟⲡ: que existem.
+ⲁⲗⲗⲁ: mas. ϩⲁⲡⲗⲱⲥ: grego ἁπλῶς (LSJ, arquivo 1, n12227: singly, in one way; simply, plainly; absolutely; in a word; generally; Abbott-Smith p. 47 / PDF 61: simply, sincerely, graciously; Azevedo p. 147 / PDF 193, ϩⲁⲡⲗⲟⲩⲥ: simple, frank, sincere; Strong 574, PDF 54, só com o sentido de Tiago 1:5): simplesmente (PS1-N29). ⲛⲉϥϣⲁϫⲉ ... ⲡⲉ: imperfeito, 3ª m. sing.: falava. ⲛⲙ̅ⲙⲁⲩ: com eles. ⲙ̅ⲙⲁⲧⲉ: somente (Azevedo p. 50 / PDF 96: greatly, only). ⲉϥϯⲥⲃⲱ ⲛⲁⲩ: ensinando-lhes. ϫⲉⲥⲉϣⲟⲟⲡ: que, e o presente, 3ª pl., de ϣⲟⲟⲡ: que existem.
 
 Português: Mas simplesmente falava com eles somente, ensinando-lhes que existem;
 

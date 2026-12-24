@@ -3,9 +3,9 @@
 - Livro: Pistis Sophia (nome tradicional do tratado), Livro I. O manuscrito não põe título no começo do Livro I; a divisão em capítulos é dos editores.
 - Trecho: capítulo 1, frases 1:1 a 1:51 (numeração da fonte digital). Em Schmidt: p. 1, l. 1, a p. 4, l. 11. Páginas do códice ⲁ a ⲇ; pelo impresso ampliado, a segunda coluna de ⲁ começa dentro de 1:11 (depois de ⲉⲧⲉ ⲛ̅ⲧⲟϥ ⲡⲉ; Schmidt p. 1, l. 12), a página ⲃ dentro de 1:18 (depois de ⲙ̅ⲡⲥⲱⲣ ⲉⲃⲟⲗ; p. 2, l. 7), a segunda coluna de ⲃ depois do ⲁⲩⲱ de 1:27 (p. 2, l. 18), a página ⲅ no fim de 1:34 (p. 3, l. 6), a segunda coluna de ⲅ dentro de 1:41 (p. 3, l. 17) e a página ⲇ dentro de 1:48 (p. 4, l. 5); as marcas de coluna da fonte digital ficam uma frase antes e são aproximadas.
 - Texto-base: 01-fontes/copta-outros/coptic-scriptorium-pistis-sophia/ (Coptic Scriptorium, corpus pistis.sophia 6.2.0, CC-BY 4.0; texto do Marcion Project sobre a edição de Petermann, 1851; F114), arquivo do capítulo 1. Extração: _trabalho/extrair.py, 51 frases; 397 palavras como a fonte as escreve e 32 sinais de pontuação (911 unidades na análise morfológica da fonte).
-- Conferência: Schmidt e MacDermot, Pistis Sophia (Brill, Nag Hammadi Studies 9), copta de Schmidt p. 1 a 4 / PDF 22, 24, 26 e 28, lido em imagem, palavra por palavra, com o aparato; linhas das diferenças ampliadas a 400 dpi (F37). Traduções de apoio, só depois do português pronto: a inglesa antiga embutida na fonte digital e a de MacDermot (PDF 23, 25, 27 e 29).
+- Conferência: Schmidt e MacDermot, Pistis Sophia (Brill, Nag Hammadi Studies 9), copta de Schmidt p. 1 a 4 / PDF 22, 24, 26 e 28, lido em imagem, palavra por palavra, com o aparato; linhas das diferenças ampliadas a 400 dpi (F37). Traduções de apoio, só depois do português pronto: a inglesa antiga embutida na fonte digital e a de MacDermot (PDF 23, 25, 27 e 29). Palavras gregas fora do Novo Testamento: léxico Liddell-Scott-Jones, 9ª edição (Oxford, 1940), texto digital do Perseus Digital Library (http://www.perseus.tufts.edu/; repositório PerseusDL/lexica; CC BY-SA 4.0; F120), em 03-dicionarios/lsj-perseus/, citado como LSJ, com o número do arquivo e o identificador do verbete; consulta feita em 24/12/2026, depois da aprovação do estilo.
 - Data: 24/12/2026.
-- Estado: rascunho conferido contra o impresso e relido por leitor independente (32 propostas, cada uma conferida antes de entrar); estilo aprovado por Walber em 24/12/2026 (F118); dúvidas [?] pendentes (F28).
+- Estado: rascunho conferido contra o impresso e relido por leitor independente (32 propostas, cada uma conferida antes de entrar); estilo aprovado por Walber em 24/12/2026 (F118); três marcas [?] retiradas em 24/12/2026 com a consulta ao LSJ (espaço, assistentes, decanos; F120); duas dúvidas [?] pendentes (F28).
 - Convenções: copta acima do português; a referência é capítulo:frase da fonte digital; [palavras] acrescentadas para a frase fechar em português ou supridas pelo editor; [?] dúvida aberta (F28); termo preservado com a escrita original e o sentido entre parênteses na primeira vez do capítulo (F11).
 - Análise frase a frase e páginas dos dicionários: [_trabalho](_trabalho/).
 
@@ -51,7 +51,7 @@ que é o vigésimo quarto mistério, para fora e para baixo,
 
 ⲛⲁⲓ̈ ⲉⲧϣⲟⲟⲡ ϩⲙ̅ⲡⲙⲉϩⲥⲛⲁⲩ ⲛ̅ⲭⲱⲣⲏⲙⲁ ⲛ̅ⲧⲉⲡⲓϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲉⲧϩⲁⲧⲉ ϩⲏ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲛⲓⲙ ·
 
-estes que existem no segundo espaço [?] do primeiro mistério, que [está] antes de todo mistério:
+estes que existem no segundo espaço do primeiro mistério, que [está] antes de todo mistério:
 
 **1:8**
 
@@ -111,7 +111,7 @@ porque Iesous lhes dizia sobre aquele mistério que é ele o que rodeia a primei
 
 ⲁⲩⲱ ⲙⲛ̅ⲡϯⲟⲩ ⲙ̅ⲡⲁⲣⲁⲥⲧⲁⲧⲏⲥ ⲁⲩⲱ ⲙⲛ̅ⲡⲉⲑⲏⲥⲁⲩⲣⲟⲥ ⲧⲏⲣϥ̅ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ .
 
-e mais os cinco assistentes [?], e mais todo o tesouro da luz.
+e mais os cinco assistentes, e mais todo o tesouro da luz.
 
 **1:18**
 
@@ -165,7 +165,7 @@ e os seus senhores e os seus arcanjos
 
 ⲙⲛ̅ⲛⲉⲩⲁⲅⲅⲉⲗⲟⲥ ⲙⲛ̅ⲛⲉⲩⲇⲉⲕⲁⲛⲟⲥ ⲙⲛ̅ⲛⲉⲩⲗⲓⲧⲟⲩⲣⲅⲟⲥ ⲙⲛ̅ⲛ̅ⲟⲓⲕⲟⲥ ⲧⲏⲣⲟⲩ ⲛ̅ⲧⲉⲛⲉⲩⲥⲫⲁⲓⲣⲁ ·
 
-e os seus anjos e os seus decanos [?] e os seus ministros e todas as casas das suas esferas,
+e os seus anjos e os seus decanos e os seus ministros e todas as casas das suas esferas,
 
 **1:27**
 
@@ -366,7 +366,7 @@ Os arquivos de 01-fontes não mudam. Cada troca foi feita depois de ampliar a p�
 
 <a id="ps1-n08"></a>**PS1-N08** (1:6). Que é; para fora e para baixo. O copta diz que é de duas maneiras, com ⲛ̅ⲧⲟϥ (1:6, 1:11, 1:33) e sem ele (segunda metade de 1:11); o pronome é exigido pela construção e não leva ênfase, por isso não aparece em português. Para fora e para baixo traduz ⲉⲃⲟⲗ ⲁⲩⲱ ⲉⲡⲉⲥⲏⲧ palavra por palavra: o primeiro mistério é o vigésimo quarto para quem conta de dentro para fora e de cima para baixo. A fonte digital tem um ponto entre ⲉⲃⲟⲗ e ⲁⲩⲱ.
 
-<a id="ps1-n09"></a>**PS1-N09** (1:7). Espaço [?]; antes de. χώρημα não tem verbete em nenhum dicionário da pasta: o Azevedo não traz a palavra (p. 123 / PDF 169), e o Strong e o Abbott-Smith só cobrem o grego do Novo Testamento. Espaço vem do verbo χωρέω, dar espaço, conter (Strong 5562); da mesma família, o Azevedo tem ⲭⲱⲣⲁ, terra, país, região (p. 123 / PDF 169), e o Strong tem χώρα, espaço de território (5561, PDF 530); a marca [?] fica até a consulta a um léxico grego mais amplo (REVISAO-PENDENTE.md). ϩⲁⲧⲉϩⲏ é, ao pé da letra, na frente de; antes de guarda a ordem e o lugar ao mesmo tempo. ⲡⲓ- em ⲡⲓϣⲟⲣⲡ̅ é uma forma do artigo com leve valor de aquele; foi traduzida como artigo, porque aquele já traduz ⲉⲧⲙ̅ⲙⲁⲩ. Critério da marca [?] nas palavras gregas sem verbete: leva a marca a palavra cujo sentido só vem da raiz e pode ser outro (espaço, assistentes, emissões, decanos); não leva a que é formada de partes que têm verbete (de tríplice poder, não gerados, autogerados), a que só difere na terminação (marcas) e a que é a mesma palavra em português (esferas). A marca aparece na primeira vez e vale para todas as ocorrências do capítulo (assistentes em 1:37, emissões em 1:29).
+<a id="ps1-n09"></a>**PS1-N09** (1:7). Espaço; antes de. χώρημα não tem verbete no Azevedo (p. 123 / PDF 169), no Strong nem no Abbott-Smith, que só cobrem o grego do Novo Testamento. O LSJ (arquivo 25, n115202) dá space, room (espaço, lugar para caber); cavity (cavidade); e receptacle (recipiente, com genitivo do que é contido). Espaço é o primeiro sentido; recipiente é a outra leitura possível. Da mesma família, o Strong tem χωρέω, dar espaço, conter (5562), e χώρα, espaço de território (5561, PDF 530), e o Azevedo tem ⲭⲱⲣⲁ, terra, país, região (p. 123 / PDF 169). A marca [?] que a palavra levava foi retirada em 24/12/2026, com a consulta ao LSJ (F120). ϩⲁⲧⲉϩⲏ é, ao pé da letra, na frente de; antes de guarda a ordem e o lugar ao mesmo tempo. ⲡⲓ- em ⲡⲓϣⲟⲣⲡ̅ é uma forma do artigo com leve valor de aquele; foi traduzida como artigo, porque aquele já traduz ⲉⲧⲙ̅ⲙⲁⲩ. Critério da marca [?] nas palavras gregas: leva a marca a palavra cujo sentido no texto nenhum dicionário da pasta registra (emissões); não leva a que tem verbete com o sentido usado (espaço, assistentes, decanos, não gerados, autogerados, esferas), a que é formada de partes que têm verbete (de tríplice poder) e a que só difere na terminação de uma palavra com verbete (marcas, PS1-N16). A marca aparece na primeira vez e vale para todas as ocorrências do capítulo (emissões em 1:29).
 
 <a id="ps1-n10"></a>**PS1-N10** (1:8). Na semelhança de pomba. ⲙ̅ⲡⲓⲛⲉ pode ser na semelhança (ⲙ̅ como a preposição em) ou da semelhança (ⲙ̅ como marca de genitivo: o pai da semelhança de pomba). O texto fica com a primeira leitura; a segunda é possível. ⲉⲓⲛⲉ é semelhança, aspecto, forma (Azevedo p. 26 / PDF 72); pomba está sem artigo no copta.
 
@@ -380,21 +380,21 @@ Os arquivos de 01-fontes não mudam. Cada troca foi feita depois de ampliar a p�
 
 <a id="ps1-n15"></a>**PS1-N15** (1:15). Consumação. ϫⲱⲕ é terminar, completar, cumprir, e como nome, acabamento, fim; total; cumprimento (Azevedo p. 174 / PDF 220). Consumação junta acabamento e fim, e deixa plenitude para o grego πλήρωμα de 1:48. Outras traduções possíveis: completude, acabamento.
 
-<a id="ps1-n16"></a>**PS1-N16** (1:16). Rodeia; marcas; e mais. ⲕⲱⲧⲉ ⲉ é andar em volta de, cercar (Azevedo p. 38 / PDF 84). χαραγμή não tem verbete nos dicionários da pasta; eles trazem χάραγμα, da mesma raiz: marca impressa ou gravada (Abbott-Smith p. 479 / PDF 493; Strong 5480). Outras traduções possíveis: incisões, impressões. Convenção para as listas: ⲙⲛ̅ entre nomes é o e do copta (ao pé da letra, com; Azevedo p. 50 / PDF 96: with, together with; conj. and, joining nouns; sometimes ⲁⲩⲱ ⲙⲛ̅) e vira e; ⲁⲩⲱ ⲙⲛ̅ (e com) vira e mais, para que cada ⲁⲩⲱ tenha o seu e (F51) sem escrever e e. Texto: duas trocas registradas nesta frase (ⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ e ⲡϯⲟⲩ), sem mudança de sentido.
+<a id="ps1-n16"></a>**PS1-N16** (1:16). Rodeia; marcas; e mais. ⲕⲱⲧⲉ ⲉ é andar em volta de, cercar (Azevedo p. 38 / PDF 84). χαραγμή: o Abbott-Smith e o Strong só trazem χάραγμα, da mesma raiz: marca impressa ou gravada (Abbott-Smith p. 479 / PDF 493; Strong 5480). O LSJ dá para χάραγμα qualquer marca gravada, impressa ou feita a ferro (arquivo 25, n113330) e registra a forma χαραγμή uma vez só, como pão, num papiro dos séculos V-VI (n113331), sentido que não cabe na lista desta frase. Marcas vem, portanto, de χάραγμα e do verbo χαράσσω, não de um verbete da própria forma; o ponto está no REVISAO-PENDENTE.md, sem marca no texto. Outras traduções possíveis: incisões, impressões. Convenção para as listas: ⲙⲛ̅ entre nomes é o e do copta (ao pé da letra, com; Azevedo p. 50 / PDF 96: with, together with; conj. and, joining nouns; sometimes ⲁⲩⲱ ⲙⲛ̅) e vira e; ⲁⲩⲱ ⲙⲛ̅ (e com) vira e mais, para que cada ⲁⲩⲱ tenha o seu e (F51) sem escrever e e. Texto: duas trocas registradas nesta frase (ⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ e ⲡϯⲟⲩ), sem mudança de sentido.
 
-<a id="ps1-n17"></a>**PS1-N17** (1:17). Assistentes [?]; tesouro. παραστάτης não tem verbete nos dicionários da pasta (o Azevedo não traz, p. 71 / PDF 117). Assistentes vem do verbo παρίστημι, ficar ao lado, estar à mão, ajudar (Strong 3936); a marca [?] fica até a consulta a um léxico grego mais amplo. θησαυρός é depósito, tesouro (Strong 2344): no texto é um lugar, o tesouro da luz.
+<a id="ps1-n17"></a>**PS1-N17** (1:17). Assistentes; tesouro. παραστάτης não tem verbete no Azevedo (p. 71 / PDF 117), no Strong nem no Abbott-Smith. O LSJ (arquivo 17, n78808) dá: o que fica ao lado ou perto; companheiro de fileira, camarada; assistant, supporter (ajudante, o que apoia), dito também dos deuses; e ajudante de magistrados. Assistentes é esse sentido, e é o do verbo παρίστημι, ficar ao lado, estar à mão, ajudar (Strong 3936). A marca [?] que a palavra levava foi retirada em 24/12/2026, com a consulta ao LSJ (F120). θησαυρός é depósito, tesouro (Strong 2344): no texto é um lugar, o tesouro da luz.
 
 <a id="ps1-n18"></a>**PS1-N18** (1:18). Extensão; não tinha dito. ⲥⲱⲣ ⲉⲃⲟⲗ é espalhar, estender, distribuir, e como nome o estender, a disposição (Azevedo p. 95 / PDF 141). O nome fica extensão e o verbo estender (estão estendidos, 1:20) em todo o capítulo. Outra tradução possível: disposição. ⲛⲉⲙ̅ⲡϥ̅ ... ⲡⲉ é o perfeito negativo recuado para o passado: não tinha dito. O capítulo tem duas formas: ⲛⲉⲙ̅ⲡϥ̅, sempre com ⲡⲉ depois (1:30 a 1:32, 1:34, 1:35, 1:38, 1:39, 1:42), e ⲉⲛⲉⲙ̅ⲡⲉ ou ⲉⲛⲉⲙ̅ⲡϥ̅, com um ⲉ a mais e sem ⲡⲉ (1:18, 1:28, 1:37, 1:44). A função desse ⲉ não foi conferida, porque não há gramática copta na pasta; as duas formas ficam com a mesma tradução. Dizer leva aqui objeto direto (dizer a extensão), como no copta. Texto: duas trocas registradas (ⲙⲁⲑⲏⲧⲏⲥ e ⲙ̅ⲡⲛⲟϭ ⲛ̅ⲁϩⲟⲣⲁⲧⲟⲥ); a segunda tira da fonte digital um ⲛ̅ que faria do grande dos invisíveis.
 
-<a id="ps1-n19"></a>**PS1-N19** (1:19-20). E dos três de tríplice poder; e todos os seus lugares. ⲙⲛ̅ liga os três e os vinte e quatro ao grande invisível, o nome mais próximo, sem repetir a marca de genitivo; o de de dos é da contração portuguesa. O copta segue com o mesmo ⲙⲛ̅ até 1:27 e não marca corte nenhum. A tradução faz um: genitivo até 1:19 (lugares do grande invisível e dos três e dos vinte e quatro) e, a partir de 1:20, lista sem de, que se lê como objeto de dizer. A outra leitura continua o genitivo: [a extensão] de todos os seus lugares e dos seus éons. τριδύναμις não tem verbete nos dicionários da pasta; é formada de τρι-, três, e δύναμις, força, poder (Strong 1411). ⲡϣⲟⲙⲛ̅ⲧ ⲛ̅ⲧⲣⲓⲇⲩⲛⲁⲙⲓⲥ tem a forma de número mais coisa contada, como os cinco assistentes e os vinte e quatro invisíveis; de tríplice poder diz o que cada um dos três é, e esse de não é genitivo. Manuscrito (nota da linha 8 do aparato de Schmidt, p. 2): o ⲙⲛ̅ⲧ de ⲡϣⲟⲙⲛ̅ⲧ está sobre rasura e o ⲛ̅ de ⲛ̅ⲧⲣⲓⲇⲩⲛⲁⲙⲓⲥ foi posto na margem.
+<a id="ps1-n19"></a>**PS1-N19** (1:19-20). E dos três de tríplice poder; e todos os seus lugares. ⲙⲛ̅ liga os três e os vinte e quatro ao grande invisível, o nome mais próximo, sem repetir a marca de genitivo; o de de dos é da contração portuguesa. O copta segue com o mesmo ⲙⲛ̅ até 1:27 e não marca corte nenhum. A tradução faz um: genitivo até 1:19 (lugares do grande invisível e dos três e dos vinte e quatro) e, a partir de 1:20, lista sem de, que se lê como objeto de dizer. A outra leitura continua o genitivo: [a extensão] de todos os seus lugares e dos seus éons. τριδύναμις não tem verbete; o LSJ tem o adjetivo τριδύναμος, de três poderes ou faculdades (arquivo 22, n104901). A palavra é formada de τρι-, três, e δύναμις, força, poder (Strong 1411). ⲡϣⲟⲙⲛ̅ⲧ ⲛ̅ⲧⲣⲓⲇⲩⲛⲁⲙⲓⲥ tem a forma de número mais coisa contada, como os cinco assistentes e os vinte e quatro invisíveis; de tríplice poder diz o que cada um dos três é, e esse de não é genitivo. Manuscrito (nota da linha 8 do aparato de Schmidt, p. 2): o ⲙⲛ̅ⲧ de ⲡϣⲟⲙⲛ̅ⲧ está sobre rasura e o ⲛ̅ de ⲛ̅ⲧⲣⲓⲇⲩⲛⲁⲙⲓⲥ foi posto na margem.
 
 <a id="ps1-n20"></a>**PS1-N20** (1:20). Éons. αἰών é era, tempo sem fim, mundo (Strong 165). No texto os éons são regiões e os seres que as ocupam, e nenhuma palavra portuguesa comum cobre isso; fica o termo preservado na forma portuguesa éon, com o sentido entre parênteses na primeira vez do capítulo (F11).
 
-<a id="ps1-n21"></a>**PS1-N21** (1:21). Emissões [?]. προβολή não tem verbete nos dicionários da pasta (o Azevedo não traz, p. 74 / PDF 120). Emissões vem do verbo προβάλλω, lançar para a frente, fazer brotar (Strong 4261). A tradução corrente do termo é emanações, que troca a imagem (emanar é escorrer de). A marca [?] fica até a consulta a um léxico grego mais amplo.
+<a id="ps1-n21"></a>**PS1-N21** (1:21). Emissões [?]. προβολή não tem verbete no Azevedo (p. 74 / PDF 120), no Strong nem no Abbott-Smith. O LSJ (arquivo 17, n86845) dá o ato de pôr à frente (a lança em guarda, um nome para eleição, um caso diante da assembleia), o brotar de um broto (putting forth), a coisa que avança (saliência, promontório) e a coisa posta à frente como defesa. O verbete não registra o uso do texto, em que as προβολαί são seres que saem de outro. Emissões vem do sentido de pôr para fora e do verbo προβάλλω, lançar para a frente, fazer brotar (Strong 4261). A tradução corrente do termo é emanações, que troca a imagem (emanar é escorrer de). A marca [?] fica, porque o sentido do texto não está em nenhum dicionário da pasta (REVISAO-PENDENTE.md).
 
 <a id="ps1-n22"></a>**PS1-N22** (1:22-23). Não gerados, autogerados, gerados, luminares, sem consorte. ἀγέννητος e αὐτογενής não têm verbete próprio; γεννητός é nascido, gerado (Strong 1084), de γεννάω, gerar (Strong 1080). No manuscrito o primeiro ⲅ de ⲁⲅⲅⲉⲛⲛⲏⲧⲟⲥ foi anulado por um ponto (aparato de Schmidt, p. 2). φωστήρ é o que ilumina, luminar (Strong 5458). ⲭⲱⲣⲓⲥⲥⲩⲛⲍⲩⲅⲟⲥ junta χωρίς, sem (Azevedo p. 123 / PDF 169), e σύζυγος, posto no mesmo jugo, companheiro (Strong 4805): os que não têm par.
 
-<a id="ps1-n23"></a>**PS1-N23** (1:24-26). Arcontes, autoridades, senhores, decanos [?], ministros, casas, esferas. ἄρχων é o primeiro em posto ou poder, chefe, governante (Strong 758); fica como termo preservado, arcontes, com o sentido entre parênteses (F11), porque no texto é o nome de uma classe de seres. Senhores é a palavra copta ϫⲟⲉⲓⲥ. δεκανός não tem verbete em nenhum dicionário da pasta; decanos é a forma portuguesa da própria palavra, e o sentido fica por conferir num léxico grego mais amplo (marca [?]); da mesma raiz o Strong só tem δέκα, dez (1176, PDF 110). σφαῖρα também não tem verbete; esfera é a mesma palavra em português.
+<a id="ps1-n23"></a>**PS1-N23** (1:24-26). Arcontes, autoridades, senhores, decanos, ministros, casas, esferas. ἄρχων é o primeiro em posto ou poder, chefe, governante (Strong 758); fica como termo preservado, arcontes, com o sentido entre parênteses (F11), porque no texto é o nome de uma classe de seres. Senhores é a palavra copta ϫⲟⲉⲓⲥ. δεκανός não tem verbete no Azevedo, no Strong nem no Abbott-Smith (da mesma raiz o Strong só tem δέκα, dez; 1176, PDF 110). O LSJ (arquivo 4, n23854) dá, na astrologia, decans: trinta e seis divindades, cada uma à frente de dez graus do zodíaco; e ainda decurião e oficial de polícia no Egito. Decanos é a forma portuguesa da própria palavra; o sentido astrológico combina com as esferas da mesma frase. A marca [?] que a palavra levava foi retirada em 24/12/2026, com a consulta ao LSJ (F120). σφαῖρα: o LSJ (arquivo 21, n101560) dá bola, globo, esfera e, na física antiga, as esferas ocas que giram em volta da terra levando os astros; esfera é a mesma palavra em português.
 
 <a id="ps1-n24"></a>**PS1-N24** (1:30). Segundo [a] ordem de cada um. τάξις está sem artigo depois de κατά; o [a] fecha a frase em português. O manuscrito tem ⲙ̅ⲡⲟⲩⲁⲁ ⲡⲟⲩⲁ, com um ⲁ a mais na virada da linha (aparato de Schmidt, p. 2); Schmidt imprime ⲙ̅ⲡⲟⲩⲁ ⲡⲟⲩⲁ. O sentido é o mesmo. Os seus salvadores: salvadores das emissões do tesouro de 1:29.
 
@@ -406,7 +406,7 @@ Os arquivos de 01-fontes não mudam. Cada troca foi feita depois de ampliar a p�
 
 <a id="ps1-n28"></a>**PS1-N28** (1:37). De que tipo; em que lugar foram trazidos. τύπος é marca de golpe, forma, figura, modelo (Strong 5179); tipo é a mesma palavra em português. ⲛ̅ⲧⲁⲩⲛ̅ⲧⲟⲩ é, ao pé da letra, os trouxeram, com um eles sem sujeito, que é a maneira copta de dizer foram trazidos. ϩⲛ̅ é em, dentro de: em que lugar. Depois de trazer, o em pode dizer também para dentro de; as traduções de apoio leem para que lugar. Vale para 1:38 e 1:40. Em 1:40 o copta tem o plural sem gênero (os trouxeram); o feminino plural do português (foram trazidas) junta as cinco marcas de 1:39 e a primeira ordenança, e é escolha da tradução.
 
-<a id="ps1-n29"></a>**PS1-N29** (1:41). Simplesmente. ἁπλῶς é o advérbio de ἁπλοῦς, simples: o Abbott-Smith dá simply, sincerely, graciously para o advérbio e simple, single para o adjetivo (p. 47 / PDF 61), e o Azevedo dá simple, frank, sincere para ϩⲁⲡⲗⲟⲩⲥ (p. 147 / PDF 193). O Strong (574) só registra o sentido de Tiago 1:5. As traduções de apoio leem em geral. Somente traduz ⲙ̅ⲙⲁⲧⲉ (Azevedo p. 50 / PDF 96: greatly, only), aqui e em 1:3.
+<a id="ps1-n29"></a>**PS1-N29** (1:41). Simplesmente. ἁπλῶς é o advérbio de ἁπλοῦς, simples: o Abbott-Smith dá simply, sincerely, graciously para o advérbio e simple, single para o adjetivo (p. 47 / PDF 61), e o Azevedo dá simple, frank, sincere para ϩⲁⲡⲗⲟⲩⲥ (p. 147 / PDF 193). O Strong (574) só registra o sentido de Tiago 1:5. O LSJ (arquivo 1, n12227) dá, entre outros sentidos, simply, plainly (de modo simples, sem rodeios); absolutely; in a word; e generally (em geral), em oposição a com mais clareza. As traduções de apoio leem em geral, que é este último sentido e também cabe na frase: falava em termos gerais, sem a extensão e a ordem de 1:42. Fica simplesmente, com a outra leitura registrada aqui. Somente traduz ⲙ̅ⲙⲁⲧⲉ (Azevedo p. 50 / PDF 96: greatly, only), aqui e em 1:3.
 
 <a id="ps1-n30"></a>**PS1-N30** (1:42). A ordem dos seus lugares. Texto: troca registrada (ⲙⲛ̅ⲧⲧⲁⲝⲓⲥ, com o artigo que o impresso tem). O a de não a tinha dito traduz o objeto ⲥ de ϫⲟⲟⲥ, que retoma a extensão e a ordem postas na frente. A eles traduz ⲉⲣⲟⲟⲩ, que nas outras frases é lhes; aqui o lhes não cabe ao lado do a.
 
@@ -435,14 +435,14 @@ Os arquivos de 01-fontes não mudam. Cada troca foi feita depois de ampliar a p�
 - primeiro mistério (ⲡϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ)
 - lugar (ⲧⲟⲡⲟⲥ)
 - véu (ⲕⲁⲧⲁⲡⲉⲧⲁⲥⲙⲁ)
-- espaço [?] (ⲭⲱⲣⲏⲙⲁ)
+- espaço (ⲭⲱⲣⲏⲙⲁ)
 - semelhança (ⲉⲓⲛⲉ)
 - o Todo (ⲡⲧⲏⲣϥ̅): forma já fixada no Evangelho de Tomé; os Todos (ⲛⲓⲡⲧⲏⲣϥ̅)
 - consumação (ϫⲱⲕ)
 - rodear (ⲕⲱⲧⲉ ⲉ)
 - marcas (ⲭⲁⲣⲁⲅⲙⲏ)
 - grande luz (ⲡⲛⲟϭ ⲛ̅ⲟⲩⲟⲉⲓⲛ)
-- assistentes [?] (ⲡⲁⲣⲁⲥⲧⲁⲧⲏⲥ)
+- assistentes (ⲡⲁⲣⲁⲥⲧⲁⲧⲏⲥ)
 - tesouro da luz (ⲡⲉⲑⲏⲥⲁⲩⲣⲟⲥ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ)
 - extensão, estender (ⲥⲱⲣ ⲉⲃⲟⲗ)
 - grande invisível (ⲡⲛⲟϭ ⲛ̅ⲁϩⲟⲣⲁⲧⲟⲥ)
@@ -455,7 +455,7 @@ Os arquivos de 01-fontes não mudam. Cada troca foi feita depois de ampliar a p�
 - sem consorte (ⲭⲱⲣⲓⲥⲥⲩⲛⲍⲩⲅⲟⲥ)
 - arcontes (ⲁⲣⲭⲱⲛ, "governantes"): termo preservado
 - autoridades (ⲉⲝⲟⲩⲥⲓⲁ)
-- decanos [?] (ⲇⲉⲕⲁⲛⲟⲥ)
+- decanos (ⲇⲉⲕⲁⲛⲟⲥ)
 - ministros (ⲗⲓⲧⲟⲩⲣⲅⲟⲥ)
 - esferas (ⲥⲫⲁⲓⲣⲁ)
 - salvador gêmeo (ⲥⲱⲧⲏⲣ ⲛ̅ϩⲁⲧⲣⲉⲉⲩ)

@@ -49,15 +49,17 @@ Total previsto do que falta: cerca de 143 horas de trabalho do agente e de 100 a
 - Fonte: 01-fontes/copta-outros/coptic-scriptorium-pistis-sophia (28 arquivos TEI, com lema e classe de cada palavra).
 - Conferência: 01-fontes/copta-outros/Pistis Sophia.pdf (Brill). O número de Schmidt vem no alto da página copta; a página copta fica uma página do PDF antes da inglesa.
 - Azevedo (saídico), aberto em imagem; página impressa = PDF menos 46. Abbott-Smith para as palavras gregas; página impressa = PDF menos 14.
+- Liddell-Scott-Jones, texto digital do Perseus (03-dicionarios/lsj-perseus, F120), para as palavras gregas fora do Novo Testamento; busca por ferramentas/lsj_achar.py; cita-se arquivo e identificador do verbete.
 - Gerador do leitor (ferramentas/leitura-fluida), no fim de cada lote.
 - Leitor independente: um subagente por vez (F109, L088).
 
-Avaliar depois, com decisão de Walber: Coptic Dictionary Online, se o Azevedo falhar em verbetes; Petermann 1851 em imagem, se as diferenças contra Schmidt pesarem no sentido; um léxico grego fora do Novo Testamento (Liddell-Scott-Jones, domínio público) e uma gramática copta saídica de domínio público, que faltaram no capítulo 1 (F14).
+Avaliar depois, com decisão de Walber: Coptic Dictionary Online, se o Azevedo falhar em verbetes; Petermann 1851 em imagem, se as diferenças contra Schmidt pesarem no sentido; uma gramática copta saídica de domínio público, que faltou no capítulo 1 (F14).
 
 ## Mudanças
 
 - 24/12/2026, Walber: F114 (baixar o copta do Coptic Scriptorium) e F115 (traduzir agora, em paralelo com o Evangelho de Tomé).
 - 24/12/2026, Walber: F118, estilo do capítulo 1 aprovado sem ajuste.
+- 24/12/2026, Walber: F120, baixar o léxico grego Liddell-Scott-Jones do Perseus. Três marcas [?] retiradas do capítulo 1; cerca de 15 min, fora das etapas.
 - 24/12/2026, Claude: o preparo ficou por capítulo, sem índice geral do Azevedo nem mapa geral de páginas; a página de cada palavra entra no glossário quando é aberta.
 
 ## Lições
@@ -67,4 +69,5 @@ Avaliar depois, com decisão de Walber: Coptic Dictionary Online, se o Azevedo f
 - Na Brill, o número de Schmidt vem no alto da página copta; o do pé é o da Brill.
 - A contagem de palavras do corpus é de partes de palavra: 911 unidades e 397 palavras escritas no capítulo 1.
 - O leitor independente derrubou notas, não tradução: um verbete dado como ausente estava no Abbott-Smith, uma nota de aparato estava ligada à linha errada e uma troca mudava o número.
+- Palavra grega com verbete no léxico não perde o [?] sozinha: o verbete precisa trazer o sentido usado (προβολή e χαραγμή não trazem).
 - Registros compartilhados com outra sessão: reler o fim do arquivo antes de gravar e levar só o próprio trecho no commit.
