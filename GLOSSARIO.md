@@ -2407,7 +2407,7 @@ Formas verbais abertas no Steindorff neste lote: conjuntivo (§ 280 e 281, p. 13
 | ⲙⲉⲧⲁⲛⲟⲉⲓ | arrepender-se | mudar de pensamento, arrepender-se | 38,31 | Abbott-Smith p. 287 / PDF 301 | T38-N13. |
 | ϣⲡⲏⲣⲉ | maravilha | maravilha, espanto | 38,32 | Azevedo p. 137 / PDF 183 | O verbo é maravilhar-se (38,34), como em 32,18. |
 | ⲙⲛ̄ⲧⲣⲙ̄ⲙⲁⲟ | riqueza | riqueza | 39,1 | Azevedo p. 79 / PDF 125 |  |
-| ⲛⲟⲩⲧⲉ | deus | deus | 39,3 | Azevedo p. 63 / PDF 109 | Plural e comum em 39,3-4 (T39-N02). No singular, com artigo, só em 49,30: Deus, forma provisória à espera de Walber (T49-N12). |
+| ⲛⲟⲩⲧⲉ | deus | deus | 39,3 | Azevedo p. 63 / PDF 109 | Plural e comum em 39,3-4 (T39-N02). No singular, com artigo, só em 49,30: Deus, com maiúscula (F129; T49-N12). |
 | ⲡⲣⲟⲫⲏⲧⲏⲥ | profeta | profeta | 39,5 | Azevedo p. 74 / PDF 120; Abbott-Smith p. 390 / PDF 404 | Também 42,14. |
 | ϯⲙⲉ; ⲡⲟⲗⲓⲥ | aldeia; cidade | aldeia; cidade | 39,6; 39,8 | Azevedo p. 103 / PDF 149; Azevedo p. 74 / PDF 120; Abbott-Smith p. 370 / PDF 384 | T39-N04. |
 | ⲥⲁⲉⲓⲛ | médico | médico | 39,6 | Azevedo p. 83 / PDF 129 |  |
