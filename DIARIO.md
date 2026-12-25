@@ -1569,7 +1569,7 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - 46,10: a primeira versão trazia poço [?], que é a correção de outros editores. Layton explica a palavra do códice pela forma saídica ϭⲱⲧ e pela boáirica ϫⲱⲧ; o Azevedo e o Takla registram as duas como bebedouro. A dúvida saiu do texto, e poço ficou na nota (L144).
 - Nomes novos: Salome (Salomé) e Ioudaia (Judeia no leitor). Termos novos no GLOSSARIO.md.
 - Leitores: tome-leitura.html e tome-leitura-fluida.html gerados; os dos outros livros saíram idênticos (L104). A estante passou de 11 para 16 páginas.
-- Pendência para Walber: maiúscula ou minúscula em senhor (46,8). Em REVISAO-PENDENTE: 43,14, 43,26, 43,32, 45,9, 45,24 e 46,11.
+- Resposta de Walber em 25/12/2026: senhor com minúscula em 46,8 (F128). Em REVISAO-PENDENTE: 43,14, 43,26, 43,32, 45,9, 45,24 e 46,11.
 
 ## 24/12/2026: Pistis Sophia, lote 3, capítulos 7 a 11
 

@@ -2442,7 +2442,7 @@ Formas verbais abertas no Steindorff neste lote: conjuntivo (§ 280 e 281, p. 13
 | ϫⲓⲥⲉ | alto; ser alto | erguer; ser exaltado | 39,9 | Azevedo p. 170 / PDF 216 | Também 41,8 e 41,12. |
 | ⲟⲩⲱϭⲡ | quebrar [?] | quebrar, partir | 41,9 | Azevedo p. 120 / PDF 166 | Com os olhos por sujeito (T41-N05). |
 | ϩⲙϩⲁⲗ | servo | servo, escravo | 41,15 | Azevedo p. 146 / PDF 192 |  |
-| ϫⲟⲉⲓⲥ | senhor | senhor, dono | 41,15 | Azevedo p. 172 / PDF 218 | Dono em 37,2; aqui, senhor de um servo. |
+| ϫⲟⲉⲓⲥ | senhor | senhor, dono | 41,15 | Azevedo p. 172 / PDF 218 | Dono em 37,2; aqui, senhor de um servo. Em 46,8, senhor da colheita, com minúscula (F128; T46-N04). |
 | ⲏⲣⲡ; ⲁⲥⲕⲟⲥ | vinho; odre | vinho; odre | 38,30; 41,19-20 | Azevedo p. 24 / PDF 70; Azevedo p. 7 / PDF 53; Abbott-Smith p. 64 / PDF 78 |  |
 | ⲃⲣⲣⲉ; ϣⲁⲉⲓ | novo | novo, jovem; novo | 41,19; 41,23 | Azevedo p. 13 / PDF 59; Azevedo p. 129 / PDF 175 | Duas palavras com a mesma tradução, registrado (T41-N12). |
 | ⲧⲟⲉⲓⲥ | remendo | pedaço de pano, remendo | 41,22 | Azevedo p. 104 / PDF 150 |  |

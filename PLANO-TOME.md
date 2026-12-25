@@ -68,4 +68,4 @@ A avaliar: Coptic Dictionary Online (CC-BY-SA), se a página 32 mostrar verbetes
 - Escolhas de Walber para o lote 2: Filho com maiúscula em 40,1 e 40,28 (F125) e Espírito Santo em 40,29 (F126).
 - Lote 3 (páginas 43 a 47): cerca de 1 h de trabalho, contra 1 h 15 prevista, sem contar uma pausa de 2 h 30. A previsão do lote 4 fica em 1 h.
 - L144: palavra que o editor explica por outro dialeto se procura no dicionário pela forma desse dialeto, antes de aceitar a correção de outros editores.
-- Em aberto para Walber, do lote 3: maiúscula ou minúscula em senhor (46,8).
+- Escolha de Walber para o lote 3: senhor com minúscula em 46,8 (F128).
