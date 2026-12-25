@@ -2774,3 +2774,58 @@ Termos:
 | ⲡⲱⲣϣ ⲉⲃⲟⲗ | estar estendido | estender, espalhar | 51,17 | Azevedo p. 75 / PDF 121 |  |
 | ⲥⲱⲕ | conduzir | puxar, conduzir | 51,21 | Azevedo p. 94 / PDF 140 | Puxar em 33,31 (T51-N12). |
 | ⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲡⲕⲁⲧⲁ | evangelho segundo | boa notícia; segundo | 51,27 | Abbott-Smith p. 184 / PDF 198 (εὐαγγέλιον); Abbott-Smith p. 232 / PDF 246 (κατά) | T51-N13. |
+
+## Pistis Sophia (Códice Askew), capítulos 17 a 21: propostas, 25/12/2026
+
+Mesmas fontes e convenções das seções anteriores do livro. Azevedo: página impressa = PDF − 46, em imagem; Strong pela camada de texto; LSJ pelo arquivo e identificador. As formas dos capítulos 1 a 16 valem sem repetição aqui.
+
+Nomes de pessoas e lugares (F10, F12 e F13):
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ⲙⲁⲣⲓϩⲁⲙ | Mariham | Mariham (Maria) | nome pessoal, do hebraico Miryam | 17:2 | Abbott-Smith p. 278 / PDF 292 | Forma do Evangelho de Tomé. Alterna com ⲙⲁⲣⲓⲁ, Maria, para a mesma pessoa (19:1, 20:4, 21:2); cada forma fica onde aparece. O texto não diz qual Maria é (PS17-N02). |
+| ⲏⲥⲁⲓ̈ⲁⲥ | Ēsaias | Esaias (Isaías) | Ἠσαΐας, o profeta | 18:14 | Abbott-Smith p. 200 / PDF 214 | A forma do texto é a grega. |
+| ⲕⲏⲙⲉ | Kēme | Keme (Egito) | Egito | 18:14 | Azevedo p. 34 / PDF 80 | Em 18:20 o texto diz que Keme são os arcontes (PS18-N10). |
+
+Termos:
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Página do dicionário | Observação |
+|---|---|---|---|---|---|---|
+| ⲙⲁⲁϫⲉ | maaje | ouvidos | ouvido | 17:1 | Azevedo p. 44 / PDF 90 | Singular sem artigo no copta; plural em português, como no Evangelho de Tomé. |
+| ⲉⲓⲱⲣⲙ̅ ⲉⲃⲟⲗ | eiōrm ebol | olhar com espanto para fora | olhar com surpresa, com espanto | 17:2 | Azevedo p. 28 / PDF 74 | |
+| ⲁⲏⲣ | aēr | ar | ἀήρ | 17:2 | Strong 109 / PDF 11; LSJ arquivo 1, n1872 | |
+| ⲛⲁⲩ (nome) | nau | tempo | tempo, hora, momento | 17:2 | Azevedo p. 58 / PDF 104 | Só em pelo tempo de uma hora; nos outros lugares, momento (PS17-N03). |
+| ⲥⲟⲩⲧⲱⲛ (de ⲥⲟⲟⲩⲧⲛ̅) | soutōn | direito | estar reto, esticado; direito | 17:5 | Azevedo p. 91 / PDF 137 | Dito do coração. |
+| ⲙⲛ̅ⲧⲉⲣⲟ ⲛ̅ⲙ̅ⲡⲏⲩⲉ | mntero nmpēue | reino dos céus | | 17:5 | Azevedo p. 80 / PDF 126 | Também 18:22. |
+| ⲧⲥⲁⲃⲟ | tsabo | ensinar | tornar sábio, ensinar, mostrar | 18:6 | Azevedo p. 106 / PDF 152 | No Evangelho de Tomé (38,4), mostrar; aqui o objeto são mistérios (PS18-N04). Também 20:3. |
+| ϩⲱⲃ, pl. ϩⲃⲏⲩⲉ | hōb | obra; coisa | coisa, obra, trabalho | 18:6 | Azevedo p. 163 / PDF 209 | Obra quando se faz ou se consuma; coisa em toda coisa e coisa nenhuma. Prática fica para ⲡⲣⲁⲝⲓⲥ. |
+| ⲁⲛⲟⲙⲟⲛ | anomon | sem lei | ἄνομος: sem lei, ímpio | 18:7 | Strong 459 / PDF 43; LSJ arquivo 1, n9250 | |
+| ϭⲉ (com negação) | che | mais | não mais | 18:8 | Azevedo p. 178 / PDF 224 | Sem negação, pois. |
+| ⲣⲉϥⲕⲁⲟⲩⲛⲟⲩ | refkaounou | astrólogo | o que põe a hora | 18:10 | Azevedo p. 115 / PDF 161; p. 78 / PDF 124 | PS18-N06. |
+| ⲣⲉϥϣⲓⲛⲉ | refshine | adivinho | o que pergunta, o que busca | 18:10 | Azevedo p. 133 / PDF 179 | PS18-N06. |
+| ⲧⲁⲙⲟ | tamo | informar | dizer, informar | 18:10 | Azevedo p. 99 / PDF 145 | |
+| ⲧⲁⲩⲟ | tauo | proferir | enviar, pôr para fora, proclamar | 18:14 | Azevedo p. 99 / PDF 145 | Também 21:8. |
+| ⲡⲛⲁⲧⲓⲕⲏ (o códice: ⲡⲛⲓⲧⲓⲕⲏ) | pnatikē | espiritual | πνευματικός | 18:14 | Strong 4152 / PDF 385; LSJ arquivo 17, n84039 | Leitura de Schmidt (PS18-N08). |
+| ⲟⲣⲁⲥⲓⲥ | horasis | visão | ὅρασις: vista, visão | 18:14 | Strong 3706 / PDF 339; LSJ arquivo 16, n74726 | |
+| ⲡⲣⲟⲫⲏⲧⲉⲩⲉ | prophēteue | profetizar | προφητεύω | 18:17 | Strong 4395 / PDF 410; LSJ arquivo 17, n90678 | |
+| ϩⲩⲗⲓⲕⲟⲛ | hylikon | material | ὑλικός | 18:21 | LSJ arquivo 23, n106622 | De ὕλη, matéria. |
+| ϫⲟⲕⲣ̅ (de ϫⲱⲕⲣ̅) | jokr | temperado [?] | salgar, temperar | 18:22 | Azevedo p. 174 / PDF 220 | Dúvida aberta (PS18-N14; REVISAO-PENDENTE, ps-18-22). |
+| ⲉⲩⲅⲉ | euge | muito bem | εὖγε | 19:1 | LSJ arquivo 5, n43535 | |
+| ϫⲛⲟⲩ; ϣⲓⲛⲉ | jnou; shine | perguntar; perguntar, buscar | perguntar; buscar, perguntar | 19:6; 19:7 | Azevedo p. 171 / PDF 217; p. 133 / PDF 179 | ϣⲓⲛⲉ ⲛ̅ⲥⲁ, buscar (19:7); ϣⲓⲛⲉ com a pessoa, perguntar a (21:9). |
+| ⲥⲱϣⲧ̅ | sōsht | impedir | parar, impedir | 20:3 | Azevedo p. 96 / PDF 142 | |
+| ⲗⲟⲉⲓϭⲉ | loeiche | pretexto [?] | causa, motivo, pretexto | 20:4 | Azevedo p. 42 / PDF 88 | Dúvida aberta (PS20-N03; REVISAO-PENDENTE, ps-20-4). |
+| ⲱⲣϫ̅ | ōrj | segurança | firmeza, certeza | 20:5 | Azevedo p. 126 / PDF 172 | Com segurança. Também 21:8 e 21:9. |
+| ϩⲉ ⲉ; ϭⲓⲛⲉ; ⲁⲡⲁⲛⲧⲁ ⲉ | he e; chine; apanta e | achar; achar; encontrar | dar com; achar; ἀπαντάω: ir ao encontro | 21:3; 21:7; 21:4 | Azevedo p. 149 / PDF 195; p. 180 / PDF 226; Strong 528 / PDF 49; LSJ arquivo 1, n11411 | ⲁⲡⲁⲛⲧⲁ sem complemento, cumprir-se (21:3; PS21-N02). |
+| ϫⲓ-ⲙⲉ, ϫⲓ-ⲧⲙⲉ | ji-me | dizer a verdade | dizer a verdade | 21:4 | Azevedo p. 46 / PDF 92 | PS21-N04. |
+| ⲕⲧⲟ | kto | fazer voltar-se | fazer virar | 21:4 | Azevedo p. 36 / PDF 82 | Virar fica para ⲡⲱⲱⲛⲉ. |
+| ⲕⲟⲟϩ | kooh | ângulo | canto, ângulo | 21:4 | Azevedo p. 35 / PDF 81 | Quatro e três ângulos (PS21-N05). |
+| ⲥⲙⲟⲧ | smot | modo | forma, semelhança, modo | 21:4 | Azevedo p. 88 / PDF 134 | Oito modos; de outro modo (21:11). |
+| ⲱⲡ | ōp | cálculo | conta, cálculo | 21:7 | Azevedo p. 126 / PDF 172 | |
+| ϭⲓⲛⲙⲟⲟϣⲉ | chinmooshe | percurso | modo de andar | 21:7 | | De ⲙⲟⲟϣⲉ, andar (PS21-N06). |
+| ϯϩⲧⲏ= | ti htē= | prestar atenção | observar, dar atenção | 21:8 | Azevedo p. 152 / PDF 198 | |
+| ⲟⲩⲉⲧ- ... ⲟⲩⲉⲧ- | ouet- | uns são ... outros são | um é, outro é | 21:11 | Azevedo p. 119 / PDF 165 | |
+| ⲡⲁⲣⲁ | para | ao contrário de | παρά | 21:11 | Strong 3844 / PDF 354 | Nas comparações, mais do que (2:2, 19:1). |
+| ϩⲃⲁ, ⲣ̅ϩⲃⲁ | hba | aflição, afligir | dificuldade, aflição | 21:12 | Azevedo p. 148 / PDF 194 | |
+| ⲡⲗⲁⲛⲏ, ⲡⲗⲁⲛⲁ; ⲥⲱⲣⲙ̅ | planē; sōrm | engano, enganar-se; extravio, extraviar-se | πλάνη, πλανάω; perder o caminho | 21:15; 21:21 | Strong 4106 e 4105 / PDF 381; LSJ arquivo 17, n83468 e n83467; Azevedo p. 95 / PDF 141 | Duas famílias, duas palavras; extraviar-se é a forma do Evangelho de Tomé. |
+| ⲥⲭⲏⲙⲁ | schēma | figura | σχῆμα: forma, figura; na astrologia, aspecto | 21:18 | Strong 4976 / PDF 469; LSJ arquivo 21, n101851 | PS21-N10. |
+| ϭⲓⲛⲙⲟⲩϩ ⲉⲃⲟⲗ | chinmouh ebol | completar-se [?] | de ⲙⲟⲩϩ: encher, completar; olhar; arder | 21:19 | Azevedo p. 56 / PDF 102 | Dúvida aberta (PS21-N11; REVISAO-PENDENTE, ps-21-19). |

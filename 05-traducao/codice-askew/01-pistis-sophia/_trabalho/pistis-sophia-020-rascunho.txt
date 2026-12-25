@@ -1,0 +1,45 @@
+# Pistis Sophia, capítulo 20: rascunho de trabalho (português, análise, notas, trocas).
+# O copta de cada frase vem de fonte/cap-020.txt; montar.py junta tudo em pistis-sophia-020-dados.json.
+# Marcas: "=== ref" abre a frase; "PT:" português; "AN:" análise; "%%%" troca F37; "+++" diferença não trocada;
+# "### id | frases | texto" nota; "***" termo novo.
+
+=== 20:1
+PT: Disse ela: Meu senhor,
+AN: Ⲍ: sinal de parágrafo, sem tradução. ⲡⲉϫⲁⲥ: disse, 3ª f. sing.: disse ela. ⲡⲁϫⲟⲉⲓⲥ: meu senhor.
+
+=== 20:2
+PT: todo homem que conhece o mistério da magia de todos os arcontes (ⲁⲣⲭⲱⲛ, "governantes") de todos os éons (ⲁⲓⲱⲛ, "eras, mundos"),
+AN: ⲣⲱⲙⲉ ⲛⲓⲙ ⲉⲧⲥⲟⲟⲩⲛ̅: todo homem, relativo do presente, de ⲥⲟⲟⲩⲛ̅, conhecer (Azevedo p. 91 / PDF 137: to know): que conhece. ⲙ̅ⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲛ̅ⲧⲙⲁⲅⲓⲁ: o mistério da magia. ⲛ̅ⲛ̅ⲁⲣⲭⲱⲛ ⲧⲏⲣⲟⲩ ⲛ̅ⲛⲁⲓⲱⲛ ⲧⲏⲣⲟⲩ: de todos os arcontes de todos os éons.
+
+=== 20:3
+PT: e a magia dos arcontes do destino e dos da esfera, segundo a maneira em que os anjos que transgrediram lhas ensinaram, e se os invocarem nos seus mistérios, que são as suas magias ruins, para impedir as obras que são boas: eles as consumarão neste momento ou não?
+AN: ⲙⲛ̅ⲧⲙⲁⲅⲓⲁ ⲛ̅ⲛ̅ⲁⲣⲭⲱⲛ ⲛ̅ⲑⲓⲙⲁⲣⲙⲉⲛⲏ: e a magia dos arcontes do destino. ⲙⲛ̅ⲛⲁⲧⲉⲥⲫⲁⲓⲣⲁ: e os da esfera (ⲛⲁ-). ⲕⲁⲧⲁⲑⲉ ⲉⲛⲧⲁⲩⲧⲥⲁⲃⲟⲟⲩ ⲉⲣⲟⲟⲩ: segundo a maneira em que lhas ensinaram (18:6). ⲛ̅ϭⲓⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ⲉⲛⲧⲁⲩⲡⲁⲣⲁⲃⲁ: os anjos que transgrediram. ⲁⲩⲱ ⲉⲩϣⲁⲛⲉⲡⲓⲕⲁⲗⲉⲓ ⲙ̅ⲙⲟⲟⲩ ϩⲛ̅ⲛⲉⲩⲙⲩⲥⲧⲏⲣⲓⲟⲛ: e se os invocarem nos seus mistérios (15:6). ⲉⲧⲉⲛⲉⲩⲙⲁⲅⲓⲁ ⲛⲉ ⲉⲑⲟⲟⲩ: que são as suas magias ruins. ⲉⲥⲱϣⲧ̅: para impedir (Azevedo p. 96 / PDF 142: to stop, hinder). ⲉⲛⲉϩⲃⲏⲩⲉ ⲉⲧⲛⲁⲛⲟⲩⲟⲩ: as obras que são boas (Azevedo p. 58 / PDF 104: ⲛⲁⲛⲟⲩ=, to be good, fair, just). ⲥⲉⲛⲁϫⲟⲕⲟⲩ ⲉⲃⲟⲗ: futuro I, 3ª pl., com objeto da 3ª pl.: eles as consumarão. ⲙ̅ⲡⲉⲓ̈ ⲛⲁⲩ: neste momento. ϫⲛ̅ⲙ̅ⲙⲟⲛ: ou não (Azevedo p. 171 / PDF 217: or not).
+
+=== 20:4
+PT: E respondeu Iesous (ⲓ̅ⲥ̅, Jesus); disse a Maria: Não as consumarão na maneira em que as consumavam desde o início, porque tirei uma terça parte da sua força; mas farão um pretexto [?] entre os que conhecem os mistérios da magia do décimo terceiro éon. E se invocarem os mistérios da magia dos que existem no décimo terceiro éon,
+AN: Ⲍ: sinal de parágrafo, sem tradução. ⲁϥⲟⲩⲱϣⲃ̅ ⲇⲉ ⲛ̅ϭⲓⲓ̅ⲥ̅ ⲡⲉϫⲁϥ ⲙ̅ⲙⲁⲣⲓⲁ: e respondeu Iesous; disse a Maria. ⲛ̅ⲥⲉⲛⲁϫⲟⲕⲟⲩ ⲁⲛ ⲉⲃⲟⲗ: futuro I negado, 3ª pl., com objeto da 3ª pl.: não as consumarão. ⲛ̅ⲑⲉ ⲉⲛⲉⲩϫⲱⲕ ⲙ̅ⲙⲟⲟⲩ ⲉⲃⲟⲗ: na maneira em que, imperfeito, 3ª pl.: as consumavam. ϫⲓⲛⲛ̅ϣⲟⲣⲡ̅: desde o início (7:1). ϫⲉⲁⲓ̈ϥⲓ ⲛ̅ⲟⲩⲟⲩⲱⲛ ⲛ̅ϣⲟⲙⲛ̅ⲧ ϩⲛ̅ⲧⲉⲩϭⲟⲙ: porque tirei uma terça parte da sua força (15:5). ⲁⲗⲗⲁ ⲥⲉⲛⲁⲉⲓⲣⲉ ⲛ̅ⲟⲩⲗⲟⲉⲓϭⲉ: mas, futuro I, 3ª pl., de ⲉⲓⲣⲉ, fazer, com ⲗⲟⲉⲓϭⲉ (Azevedo p. 42 / PDF 88: cause, reason, excuse): farão um pretexto [?]. ϩⲛ̅ⲛⲉⲧⲥⲟⲟⲩⲛ̅ ⲛ̅ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲛ̅ⲧⲙⲁⲅⲓⲁ: em, entre os que conhecem os mistérios da magia. ⲙ̅ⲡⲙⲉϩⲙⲛ̅ⲧϣⲟⲙⲧⲉ ⲛ̅ⲁⲓⲱⲛ: do décimo terceiro éon (10:17). ⲁⲩⲱ ⲉⲩϣⲁⲛⲉⲡⲓⲕⲁⲗⲓ ⲛ̅ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲛ̅ⲧⲙⲁⲅⲓⲁ: e se invocarem os mistérios da magia. ⲛ̅ⲛⲉⲧϣⲟⲟⲡ ϩⲙ̅ⲡⲙⲉϩⲙⲛ̅ⲧϣⲟⲙⲧⲉ ⲛ̅ⲛⲁⲓⲱⲛ: dos que existem no décimo terceiro éon.
+
+=== 20:5
+PT: eles os consumarão bem, com segurança, porque não tirei força daquele lugar, segundo o comando do primeiro mistério.
+AN: ⲥⲉⲛⲁϫⲟⲕⲟⲩ ⲉⲃⲟⲗ ⲕⲁⲗⲱⲥ: eles os consumarão, com o advérbio grego καλῶς (Strong 2573, PDF 242: well): bem. ϩⲛ̅ⲟⲩⲱⲣϫ̅: com segurança (Azevedo p. 126 / PDF 172: with assurance, with certainty). ⲉⲃⲟⲗ ϫⲉⲙ̅ⲡⲓϥⲓϭⲟⲙ: porque, perfeito I negativo, 1ª sing.: não tirei força. ϩⲙ̅ⲡⲧⲟⲡⲟⲥ ⲉⲧⲙ̅ⲙⲁⲩ: em, de dentro de, aquele lugar: daquele lugar. ⲕⲁⲧⲁⲧⲕⲉⲗⲉⲩⲥⲓⲥ ⲙ̅ⲡϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ: segundo o comando do primeiro mistério (7:6).
+
+# Trocas F37: ref | esqueleto da forma recebida (letras sem traços) | forma de trabalho | onde está no impresso | motivo
+
+# Diferenças entre a fonte digital e Schmidt que não viraram troca
++++ Pontos, apóstrofos, traços por cima das letras e divisão das palavras: diferem como no capítulo 1 (convenções de edição); fica a fonte digital. A pontuação do português é da tradução.
++++ Marcas de página do códice: pelo impresso, a segunda coluna da página ⲕⲏ começa em 20:4, dentro de ⲥⲉⲛⲁⲉⲓⲣⲉ (p. 29, l. 21). A marca {AQ} da fonte digital é aproximada.
++++ Não conferido: se cada diferença vem da edição de Petermann (1851), da cópia do Marcion Project ou de emenda de Schmidt. Petermann não foi aberto.
+
+# Notas
+### PS20-N01 | 20:2-3 | Todo homem que conhece [...] e se os invocarem. A pergunta começa no singular e passa ao plural, e a frase inicial fica sem verbo próprio; o copta é assim. Os da esfera: os arcontes da esfera. Invocados são os arcontes; os que ensinam são os anjos (18:6).
+### PS20-N02 | 20:3-4 | Eles as consumarão. O pronome copta é da 3ª pessoa do plural e não diz se é masculino ou feminino. A tradução o liga às magias, a palavra mais próxima que serve; pode retomar também os mistérios, como em 20:5. Impedir as obras que são boas: ⲥⲱϣⲧ̅ é parar, impedir. Neste momento: agora, depois do que Iesous fez nos capítulos 15 e 16.
+### PS20-N03 | 20:4 | Farão um pretexto [?] entre os que conhecem. ⲗⲟⲉⲓϭⲉ é causa, motivo, pretexto (Azevedo p. 42 / PDF 88); fazer um ⲗⲟⲉⲓϭⲉ não está no dicionário, que traz dar e achar um ⲗⲟⲉⲓϭⲉ; na locução com dar põe também ocasião, e farão uma ocasião entre os que conhecem é outra leitura possível. ϩⲛ̅ é em, entre, e também por meio de. As duas traduções de apoio entendem que eles vão tomar emprestado dos que conhecem, sentido que o Azevedo não dá. A ideia geral é a mesma: vão recorrer aos que conhecem os mistérios do décimo terceiro éon, de onde a força não foi tirada. A tradução guarda as palavras e marca a dúvida.
+### PS20-N04 | 20:4-5 | Consumarão bem, com segurança. O objeto de 20:5 são os mistérios do décimo terceiro éon, e por isso o português diz os. ⲱⲣϫ̅ é firmeza, segurança, certeza (Azevedo p. 126 / PDF 172); com certeza, em português, diz outra coisa. Não tirei força daquele lugar: o décimo terceiro éon.
+
+# Termos novos
+*** impedir (ⲥⲱϣⲧ̅)
+*** ser bom (ⲛⲁⲛⲟⲩ=)
+*** ou não (ϫⲛ̅ⲙ̅ⲙⲟⲛ)
+*** pretexto (ⲗⲟⲉⲓϭⲉ)
+*** bem (ⲕⲁⲗⲱⲥ)
+*** com segurança (ϩⲛ̅ⲟⲩⲱⲣϫ̅)

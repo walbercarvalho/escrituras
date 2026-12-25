@@ -263,7 +263,7 @@ Em 49,3 e 49,20 fica a leitura de Layton (F121); nas outras, o texto de Dilley. 
 
 <a id="t49-n11"></a>**T49-N11** (49,27-28). Uma [moeda de] ouro. O copta diz um ouro; o Azevedo registra ouro, dinheiro, moeda (p. 63 / PDF 109). Os que pertencem a Kaisar são os homens de César. Kaisar é nome próprio na origem e título do imperador romano; fica na forma do copta (F13), com a forma portuguesa na primeira vez.
 
-<a id="t49-n12"></a>**T49-N12** (49,29-31). As [coisas] de Deus a Deus. ⲡⲛⲟⲩⲧⲉ é, à letra, o deus, com artigo. É a única vez que a palavra aparece no singular neste evangelho; em 39,3-4 está no plural, deuses. Deus, com maiúscula, é a forma provisória, à espera de Walber. Em 49,30 falta e entre as duas frases, como no copta; o e está só em 49,31.
+<a id="t49-n12"></a>**T49-N12** (49,29-31). As [coisas] de Deus a Deus. ⲡⲛⲟⲩⲧⲉ é, à letra, o deus, com artigo. É a única vez que a palavra aparece no singular neste evangelho; em 39,3-4 está no plural, deuses. Deus, com maiúscula, é escolha de Walber (F129). Em 49,30 falta e entre as duas frases, como no copta; o e está só em 49,31.
 
 <a id="t49-n13"></a>**T49-N13** (49,32-36). Odiar e amar. A primeira metade é parecida com o dito 55 (42,25-27), com como eu a mais. O copta diz à minha maneira, do meu modo. Amar é ⲙⲉ, escrito aqui ⲙⲣ̄ⲣⲉ. Pai e mãe ficam com minúscula nas duas metades, como em 42,25-26; se na segunda metade são o Pai e a Mãe divinos, o texto não diz. Layton cita Lucas 14,27 para ser discípulo.
 

@@ -1,0 +1,56 @@
+# Pistis Sophia, capítulo 19: rascunho de trabalho (português, análise, notas, trocas).
+# O copta de cada frase vem de fonte/cap-019.txt; montar.py junta tudo em pistis-sophia-019-dados.json.
+# Marcas: "=== ref" abre a frase; "PT:" português; "AN:" análise; "%%%" troca F37; "+++" diferença não trocada;
+# "### id | frases | texto" nota; "***" termo novo.
+
+=== 19:1
+PT: Aconteceu, pois, quando Maria acabou de dizer estas palavras, ele disse: Muito bem, Maria! Porque tu és bem-aventurada, mais do que toda mulher que [está] sobre a terra, porque és tu que serás plenitude de todas as plenitudes e consumação de todas as consumações.
+AN: Ⲍ: sinal de parágrafo, sem tradução. ⲁⲥϣⲱⲡⲉ ϭⲉ ⲛ̅ⲧⲉⲣⲉⲙⲁⲣⲓⲁ ⲟⲩⲱ ⲉⲥϫⲱ ⲛ̅ⲛⲉⲓ̈ϣⲁϫⲉ: aconteceu, pois, quando Maria acabou de dizer estas palavras (9:1). ⲡⲉϫⲁϥ: disse, 3ª m. sing.: ele disse. ⲉⲩⲅⲉ: advérbio grego εὖγε, muito bem! (LSJ arquivo 5, n43535: good! well said! well done!). ϫⲉⲛ̅ⲧⲉⲟⲩⲙⲁⲕⲁⲣⲓⲟⲥ ⲛ̅ⲧⲟ: porque, 2ª f. sing., com artigo indefinido: tu és uma bem-aventurada, com o pronome repetido. ⲡⲁⲣⲁⲥϩⲓⲙⲉ ⲛⲓⲙ ⲉⲧϩⲓϫⲙ̅ⲡⲕⲁϩ: mais do que toda mulher que [está] sobre a terra (ⲡⲁⲣⲁ, 2:2). ϫⲉⲛ̅ⲧⲟ ⲧⲉⲧⲛⲁϣⲱⲡⲉ ⲙ̅ⲡⲗⲏⲣⲱⲙⲁ: porque tu, cópula feminina e relativo do futuro, de ϣⲱⲡⲉ ⲛ̅, tornar-se: és tu que serás plenitude. ⲛ̅ⲧⲉⲛⲓⲡⲗⲏⲣⲱⲙⲁ ⲧⲏⲣⲟⲩ: de todas as plenitudes. ⲁⲩⲱ ⲛ̅ϫⲱⲕ ⲛ̅ⲧⲉⲛⲓϫⲱⲕ ⲧⲏⲣⲟⲩ: e consumação de todas as consumações (9:1).
+
+=== 19:2
+PT: E quando Maria ouviu o salvador dizendo estas palavras,
+AN: Ⲍ: sinal de parágrafo, sem tradução. ⲛ̅ⲧⲉⲣⲉⲙⲁⲣⲓⲁ ⲇⲉ ⲥⲱⲧⲙ̅ ⲉⲡⲥⲱⲧⲏⲣ: e, oração de tempo com sujeito nominal: quando Maria ouviu o salvador. ⲉϥϫⲱ ⲛ̅ⲛⲉⲓ̈ϣⲁϫⲉ: circunstancial, 3ª m. sing.: dizendo estas palavras.
+
+=== 19:3
+PT: exultou muito, e veio diante de Iesous (ⲓ̅ⲥ̅, Jesus), prostrou-se na sua presença,
+AN: ⲁⲥⲧⲉⲗⲏⲗ ⲙ̅ⲙⲟⲥ ⲉⲙⲁϣⲟ: perfeito I, 3ª f. sing., reflexivo, de ⲧⲉⲗⲏⲗ (2:1): exultou muito. ⲁⲩⲱ ⲁⲥⲉⲓ̅ ⲉⲑⲏ ⲛ̅ⲓ̅ⲥ̅: e veio para a frente de (Azevedo p. 150 / PDF 196: ϩⲏ, front, forepart) Iesous: veio diante de. ⲁⲥⲡⲁϩⲧⲥ̅: prostrou-se (6:4). ⲙ̅ⲡⲉϥⲙ̅ⲧⲟ ⲉⲃⲟⲗ: na sua presença (11:4).
+
+=== 19:4
+PT: adorou os seus pés.
+AN: ⲁⲥⲟⲩⲱϣⲧ̅ ⲛ̅ⲛⲉϥⲟⲩⲉⲣⲏⲧⲉ: perfeito I, 3ª f. sing., de ⲟⲩⲱϣⲧ̅ (6:4), com ⲛ̅ e pés (Azevedo p. 114 / PDF 160: foot): adorou os seus pés.
+
+=== 19:5
+PT: Disse-lhe: Meu senhor,
+AN: ⲡⲉϫⲁⲥ ⲛⲁϥ: disse-lhe, 3ª f. sing. a ele. ⲡⲁϫⲟⲉⲓⲥ: meu senhor.
+
+=== 19:6
+PT: ouve-me, e eu te perguntarei sobre esta palavra, não tendo tu ainda falado conosco sobre os lugares aos quais foste.
+AN: ⲥⲱⲧⲙ̅ ⲉⲣⲟⲓ̈: imperativo: ouve-me. ⲧⲁϫⲛⲟⲩⲕ: conjuntivo, 1ª sing., de ϫⲛⲟⲩ (Azevedo p. 171 / PDF 217: to ask, question), com objeto da 2ª m. sing.: e eu te perguntarei. ⲉⲡⲉⲓ̈ϣⲁϫⲉ: sobre esta palavra. ⲉⲙⲡⲁⲧⲕ̅ϣⲁϫⲉ ⲛⲙ̅ⲙⲁⲛ: circunstancial de ainda não (4:17), 2ª m. sing.: não tendo tu ainda falado conosco. ⲉⲛⲧⲟⲡⲟⲥ ⲉⲛⲧⲁⲕⲃⲱⲕ ⲉⲣⲟⲟⲩ: sobre os lugares, relativo do perfeito, 2ª m. sing.: aos quais foste.
+
+=== 19:7
+PT: Respondeu Iesous; disse a Mariham: Fala com franqueza e não tenhas medo; toda coisa que buscas, eu a revelarei a ti.
+AN: Ⲍ: sinal de parágrafo, sem tradução. ⲁϥⲟⲩⲱϣⲃ̅ ⲛ̅ϭⲓⲓ̅ⲥ̅ ⲡⲉϫⲁϥ ⲙ̅ⲙⲁⲣⲓϩⲁⲙ: respondeu Iesous; disse a Mariham (17:4). ϣⲁϫⲉ ϩⲛ̅ⲟⲩⲡⲁⲣϩⲏⲥⲓⲁ: fala com franqueza. ⲁⲩⲱ ⲙ̅ⲡⲣ̅ⲣ̅ϩⲟⲧⲉ: e, imperativo negativo: não tenhas medo (5:2). ϩⲱⲃ ⲛⲓⲙ ⲉⲣⲉϣⲓⲛⲉ ⲛ̅ⲥⲱⲟⲩ: toda coisa, com presente da 2ª f. sing. de ϣⲓⲛⲉ ⲛ̅ⲥⲁ (Azevedo p. 133 / PDF 179: to seek, ask for): que buscas. ϯⲛⲁϭⲟⲗⲡⲟⲩ ⲛⲉ ⲉⲃⲟⲗ: futuro I, 1ª sing., de ϭⲱⲗⲡ ⲉⲃⲟⲗ (2:3), com objeto da 3ª pl. e a ti, feminino: eu a revelarei a ti.
+
+# Trocas F37: ref | esqueleto da forma recebida (letras sem traços) | forma de trabalho | onde está no impresso | motivo
+
+# Diferenças entre a fonte digital e Schmidt que não viraram troca
++++ 19:7: aparato da linha 8 da p. 29: no manuscrito, ⲃ̅ na margem superior direita, no fim do segundo caderno. A fonte digital não o registra.
++++ Pontos, apóstrofos, traços por cima das letras e divisão das palavras: diferem como no capítulo 1 (convenções de edição); fica a fonte digital. A pontuação do português é da tradução.
++++ Marcas de página do códice: pelo impresso, a página ⲕⲏ começa em 19:7, antes de ⲁⲩⲱ (p. 29, l. 8). As marcas {AQ} da fonte digital são aproximadas.
++++ Não conferido: se cada diferença vem da edição de Petermann (1851), da cópia do Marcion Project ou de emenda de Schmidt. Petermann não foi aberto.
+
+# Notas
+### PS19-N01 | 19:1 | Ele disse; muito bem. O copta não diz quem fala; pela sequência, é Iesous. εὖγε é a palavra de aprovação dada a quem acabou de falar bem (LSJ arquivo 5, n43535).
+### PS19-N02 | 19:1 | Serás plenitude de todas as plenitudes. ϣⲱⲡⲉ ⲛ̅ é vir a ser, tornar-se. Plenitude e consumação vêm sem artigo definido visível. São as palavras de 9:1, onde elas são os mistérios que Iesous promete; aqui são Maria. Bem-aventurada: o copta usa a forma masculina do grego com artigo indefinido, uma [pessoa] bem-aventurada; em 17:4 usa a forma feminina.
+### PS19-N03 | 19:1-7 | Maria e Mariham. As duas formas aparecem no mesmo capítulo para a mesma pessoa, e a tradução guarda as duas (PS17-N02).
+### PS19-N04 | 19:4 | Adorou os seus pés. ⲟⲩⲱϣⲧ̅ é saudar, beijar e adorar (Azevedo p. 120 / PDF 166). Os pés são o complemento do verbo, não o lugar; beijou os seus pés é também possível. A tradução guarda adorar, como em 6:4.
+### PS19-N05 | 19:6 | E eu te perguntarei sobre esta palavra. O copta liga os dois verbos sem e, pelo conjuntivo. Esta palavra pode ser a que ela vai dizer no capítulo 20. Não tendo tu ainda falado: antes de falares conosco.
+### PS19-N06 | 19:7 | Toda coisa que buscas. ϣⲓⲛⲉ ⲛ̅ⲥⲁ é buscar, procurar saber. O copta retoma toda coisa com o pronome no plural.
+
+# Termos novos
+*** Maria (ⲙⲁⲣⲓⲁ, a discípula)
+*** muito bem (ⲉⲩⲅⲉ)
+*** mulher (ⲥϩⲓⲙⲉ)
+*** pé (ⲟⲩⲉⲣⲏⲧⲉ)
+*** perguntar (ϫⲛⲟⲩ)
+*** buscar (ϣⲓⲛⲉ ⲛ̅ⲥⲁ)

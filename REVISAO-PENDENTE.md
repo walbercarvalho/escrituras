@@ -1128,3 +1128,15 @@ Material: Evangelho de Tomé, Códice II de Nag Hammadi, texto digital de Dilley
 | tome-50-9 | 50,9, ⲁⲩⲱ ⲛ̄ϥⲙⲟⲩⲣ | E se cinja: Dilley transcreve ⲁⲩⲱ, Layton não (p. 90 / PDF 95). Conferir na imagem do códice, que não está na pasta; o português não muda. | [tome-50.md, T50-N03](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-50.md#t50-n03) | Aberta |
 | tome-51-5 | 51,4-5, ⲡⲉⲛⲧⲁϩϭⲓⲛⲉ … ⲛ̄ϥⲣ̄ⲣⲙ̄ⲙⲁⲟ | Aquele que achou o mundo e se tornou rico: Layton marca a frase como corrompida e propõe duas correções, aquele que achar e se tornar rico ou aquele que achou e se tornou rico. | [tome-51.md, T51-N03](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-51.md#t51-n03) | Aberta |
 | tome-51-8 | 51,8-10, ⲟⲩⲭ ϩⲟⲧⲓ ⲉⲓ︤ⲥ︥ ϫⲱ ⲙ̄ⲙⲟⲥ | Não é que Iesous diz [?]: pergunta que espera sim ou negação; possivelmente corrompida segundo Layton. | [tome-51.md, T51-N05](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-51.md#t51-n05) | Aberta |
+
+## Pistis Sophia (Códice Askew), capítulos 17 a 21, 25/12/2026
+
+Material: Pistis Sophia, Códice Askew, texto-base do Coptic Scriptorium conferido na imagem de Schmidt (F114). Capítulos 17 a 21 em rascunho conferido e relido por leitor independente. Três marcas [?] no texto: ps-18-22, ps-20-4 e ps-21-19. As outras duas linhas não têm marca no texto.
+
+| Identificação | Passagem | O que revisar | Nota da entrega | Estado |
+|---|---|---|---|---|
+| ps-18-22 | 18:22, ϫⲟⲕⲣ̅ | Coração temperado [?] para dentro do reino dos céus: o Azevedo só dá salgar, temperar (p. 174 / PDF 220). As duas traduções de apoio leem dirigido ou erguido. Conferir no dicionário de Crum, que não está na pasta. | [pistis-sophia-018.md, PS18-N14](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-018.md#ps18-n14) | Aberta |
+| ps-20-4 | 20:4, ⲥⲉⲛⲁⲉⲓⲣⲉ ⲛ̅ⲟⲩⲗⲟⲉⲓϭⲉ | Farão um pretexto [?]: ⲗⲟⲉⲓϭⲉ é causa, motivo, pretexto (Azevedo p. 42 / PDF 88); a locução com fazer não está no verbete. As duas traduções de apoio leem tomar emprestado. | [pistis-sophia-020.md, PS20-N03](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-020.md#ps20-n03) | Aberta |
+| ps-21-19 | 21:19, ϭⲓⲛⲙⲟⲩϩ ⲉⲃⲟⲗ | Em todo o seu completar-se [?]: ⲙⲟⲩϩ é encher, olhar ou arder (Azevedo p. 56 / PDF 102), e a forma com ⲉⲃⲟⲗ não está no verbete. | [pistis-sophia-021.md, PS21-N11](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-021.md#ps21-n11) | Aberta |
+| ps-18-15 | 18:15, ⲛ̅ϩⲏⲧⲟⲩ | De dentro do seu ventre, ou de dentro deles: a forma é a mesma. | [pistis-sophia-018.md, PS18-N11](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-018.md#ps18-n11) | Aberta |
+| ps-18-21 | 18:21, ⲉⲧⲃⲉⲧϭⲟⲙ ⲛ̅ⲟⲩⲟⲉⲓⲛ | Por causa da força de luz: ligada ao que vem depois, como na tradução, ou ao que vem antes (não sabereis mais). | [pistis-sophia-018.md, PS18-N13](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-018.md#ps18-n13) | Aberta |

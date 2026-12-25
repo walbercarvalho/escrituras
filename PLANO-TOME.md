@@ -71,4 +71,4 @@ A avaliar: Coptic Dictionary Online (CC-BY-SA), se a página 32 mostrar verbetes
 - Escolha de Walber para o lote 3: senhor com minúscula em 46,8 (F128).
 - 25/12/2026, lote 4 (páginas 48 a 51 e título final): cerca de 40 min, contra 1 h prevista. O texto inteiro do tratado está em rascunho.
 - L147: em dito com paralelo nos evangelhos, desconfiar da frase que soa conhecida; o verbete aberto decide. Na imagem, conferir também se falta uma palavra inteira.
-- Em aberto para Walber, do lote 4: a forma do nome de Deus (49,30), filho do homem (48,2) e pai e mãe (50,17 e 49,32-50,1).
+- Escolha de Walber para o lote 4: Deus em 49,30 (F129). Em aberto: filho do homem (48,2) e pai e mãe (50,17 e 49,32-50,1).
