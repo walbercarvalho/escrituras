@@ -2195,7 +2195,7 @@ Copta da edição de Dilley (Coptic Scriptorium), conferido na imagem de Layton.
 
 | Original | Forma no texto | Sentido | Primeira ocorrência | Consulta | Observação |
 |---|---|---|---|---|---|
-| ⲉⲓⲱⲧ | Pai; pai | pai | 33,2 | Azevedo p. 28 / PDF 74 | Maiúscula em Pai vivente e o vosso Pai, escolhida por Walber (F119; T33-N02); minúscula em 36,2-3. |
+| ⲉⲓⲱⲧ | Pai; pai | pai | 33,2 | Azevedo p. 28 / PDF 74 | Maiúscula em Pai vivente e o vosso Pai, escolhida por Walber (F119; T33-N02); minúscula em 36,2-3 e, com mãe, em 49,32-50,1 e 50,17 (F131). |
 | ⲉⲓⲙⲉ | saber | saber, entender | 33,1 | Azevedo p. 26 / PDF 72 | Também 37,7. |
 | ⲥⲟⲟⲩⲛ | conhecer; saber | conhecer, saber | 32,26-27 | Azevedo p. 91 / PDF 137 | Conhecer com objeto; saber quando segue que (34,26 e 35,34). |
 | ⲙⲛ̄ⲧϩⲏⲕⲉ | pobreza | pobreza | 33,4 | Azevedo p. 155 / PDF 201 |  |

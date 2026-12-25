@@ -265,7 +265,7 @@ Em 49,3 e 49,20 fica a leitura de Layton (F121); nas outras, o texto de Dilley. 
 
 <a id="t49-n12"></a>**T49-N12** (49,29-31). As [coisas] de Deus a Deus. ⲡⲛⲟⲩⲧⲉ é, à letra, o deus, com artigo. É a única vez que a palavra aparece no singular neste evangelho; em 39,3-4 está no plural, deuses. Deus, com maiúscula, é escolha de Walber (F129). Em 49,30 falta e entre as duas frases, como no copta; o e está só em 49,31.
 
-<a id="t49-n13"></a>**T49-N13** (49,32-36). Odiar e amar. A primeira metade é parecida com o dito 55 (42,25-27), com como eu a mais. O copta diz à minha maneira, do meu modo. Amar é ⲙⲉ, escrito aqui ⲙⲣ̄ⲣⲉ. Pai e mãe ficam com minúscula nas duas metades, como em 42,25-26; se na segunda metade são o Pai e a Mãe divinos, o texto não diz. Layton cita Lucas 14,27 para ser discípulo.
+<a id="t49-n13"></a>**T49-N13** (49,32-36). Odiar e amar. A primeira metade é parecida com o dito 55 (42,25-27), com como eu a mais. O copta diz à minha maneira, do meu modo. Amar é ⲙⲉ, escrito aqui ⲙⲣ̄ⲣⲉ. Pai e mãe ficam com minúscula nas duas metades, por escolha de Walber (F131), como em 42,25-26; se na segunda metade são o Pai e a Mãe divinos, o texto não diz. Layton cita Lucas 14,27 para ser discípulo.
 
 <a id="t49-n14"></a>**T49-N14** (49,36-50,1). A minha mãe [...]. Faltam oito ou nove letras no fim de 49,36 e duas no começo de 50,1. Layton propõe, com hesitação, que a frase começasse com deu-me. A tradução guarda a lacuna; ver T50-N01.
 

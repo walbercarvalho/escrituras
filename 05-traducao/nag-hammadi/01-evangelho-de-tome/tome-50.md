@@ -244,7 +244,7 @@ Em 50,3 e 50,8 fica a leitura de Layton (F121); em 50,9 e nas outras, o texto de
 
 <a id="t50-n05"></a>**T50-N05** (50,14-15). Da câmara nupcial. Aqui a palavra é a grega νυμφών; em 46,13 é a expressão copta ⲙⲁ ⲛ̄ϣⲉⲗⲉⲉⲧ, lugar da noiva. O sentido é o mesmo, e o português usa a mesma expressão. A diferença fica nesta nota.
 
-<a id="t50-n06"></a>**T50-N06** (50,16-18). O pai e a mãe. O texto não diz de quem são o pai e a mãe: podem ser os da família ou o Pai e a Mãe divinos, de 49,36-50,1. A minúscula é provisória, à espera de Walber. Chamá-lo-ão vale também por será chamado. Leipoldt propõe acrescentar não, aquele que não conhecer, e Kasser, com hesitação, trocar prostituta por homem; Layton só registra as duas propostas. Filho tem artigo em copta, prostituta não.
+<a id="t50-n06"></a>**T50-N06** (50,16-18). O pai e a mãe. O texto não diz de quem são o pai e a mãe: podem ser os da família ou o Pai e a Mãe divinos, de 49,36-50,1. A minúscula é escolha de Walber (F131). Chamá-lo-ão vale também por será chamado. Leipoldt propõe acrescentar não, aquele que não conhecer, e Kasser, com hesitação, trocar prostituta por homem; Layton só registra as duas propostas. Filho tem artigo em copta, prostituta não.
 
 <a id="t50-n07"></a>**T50-N07** (50,18-22). Fizerdes dos dois um. É a construção de 37,25, no dito 22; a promessa do monte é a de 41,24-27, no dito 48. Filhos do homem é o plural da expressão de 48,2, com o homem no singular.
 
