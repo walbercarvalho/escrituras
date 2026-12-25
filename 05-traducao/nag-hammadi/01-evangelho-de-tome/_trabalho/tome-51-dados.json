@@ -1,0 +1,284 @@
+{
+ "material": "Evangelho de Tomé",
+ "testemunho": "Nag Hammadi, Códice II, tratado 2 (NHC II,2)",
+ "coluna": "51",
+ "pagina": "51",
+ "linhas_codice": "51,1-28",
+ "ditos": "fim do 109, ditos 110 a 114, e o título final (51,27-28)",
+ "fonte": "01-fontes/copta-nag-hammadi/coptic-scriptorium-tome/thomas_gospel.xml (Paul Dilley, Coptic Scriptorium 6.2.0, CC-BY 4.0; F112).",
+ "conferencia": "Layton, em Nag Hammadi Codex II,2-7, vol. I (Brill), p. 92 / PDF 97 (copta de 51,1-28 e aparato); introdução, p. 10-13 / PDF 15-18.",
+ "data": "25/12/2026",
+ "estado": "rascunho conferido, com as propostas do leitor independente já conferidas na fonte",
+ "linhas": [
+  {
+   "numero": "1",
+   "original": "ⲧⲥⲱϣⲉ ⲉⲧⲙⲙⲁⲩ ⲁϥⲧⲁ̣ⲁ̣[ⲥ ⲉⲃⲟ]ⲗ̣ ̣ⲁ̣ⲩ̣ⲱ̣ ̣ⲡ̣[ⲉⲛ]ⲧ",
+   "analise": "ⲧⲥⲱϣⲉ ⲉⲧⲙⲙⲁⲩ: aquele campo (Azevedo p. 96 / PDF 142). ⲁϥⲧⲁ̣ⲁ̣[ⲥ ⲉⲃⲟ]ⲗ̣: perfeito, vendeu-o, deu para fora (Azevedo p. 102 / PDF 148), com letras restauradas por editor. ⲁ̣ⲩ̣ⲱ̣: e. ⲡ̣[ⲉⲛ]ⲧ|ⲁϩ-: perfeito relativo (Layton, introdução, item 12, p. 10 / PDF 15), aquele que.",
+   "portugues": "aquele campo, ven[de]u-o, e a[que]le que"
+  },
+  {
+   "numero": "2",
+   "original": "ⲁϩⲧⲟⲟⲩⲥ ⲁϥⲉⲓ ⲉϥⲥⲕⲁⲉⲓ ⲁ̣[ϥϩ]ⲉ ⲁⲡⲉϩⲟ ⲁϥ̣",
+   "analise": "ⲁϩⲧⲟⲟⲩⲥ: que o comprou (Azevedo p. 105 / PDF 151). ⲁϥⲉⲓ: perfeito, veio (Azevedo p. 25 / PDF 71). ⲉϥⲥⲕⲁⲉⲓ: circunstancial, arando (Azevedo p. 87 / PDF 133). ⲁ̣[ϥϩ]ⲉ: perfeito, achou (Azevedo p. 149 / PDF 195), com letras restauradas por editor. ⲁⲡⲉϩⲟ: o tesouro (Azevedo p. 9 / PDF 55), com ⲁ por ⲉ (Layton, introdução, item 18, p. 11 / PDF 16). ⲁϥ̣|: ele.",
+   "portugues": "o comprou veio arando, [ach]ou o tesouro,"
+  },
+  {
+   "numero": "3",
+   "original_recebido": "ⲁⲣⲭⲉⲓ ⲛ̄ϯϩⲟⲙⲧ⳿ ⲉⲧⲙⲏⲥⲉ ⲛ̣[ⲛⲉⲧ]ⲟⲩⲟϣⲟⲩ",
+   "original": "ⲁⲣⲭⲉⲓ ⲛ̄ϯϩⲟⲙⲧ⳿ ⲉⲧⲙⲏⲥⲉ ⲛ̄[ⲛⲉ]ⲧϥ̄ⲟⲩⲟϣⲟⲩ",
+   "analise": "ⲁⲣⲭⲉⲓ: começou, grego ἄρχω (Abbott-Smith p. 63 / PDF 77). ⲛ̄ϯϩⲟⲙⲧ⳿: a dar (Azevedo p. 102 / PDF 148) dinheiro (Azevedo p. 158 / PDF 204). ⲉⲧⲙⲏⲥⲉ: a juro (Azevedo p. 49 / PDF 95). ⲛ̄[ⲛⲉ]ⲧϥ̄ⲟⲩⲟϣⲟⲩ: àqueles que ele quer (Azevedo p. 119 / PDF 165), com letras restauradas por editor.",
+   "portugues": "começou a dar dinheiro a juro à[queles] que ele quer."
+  },
+  {
+   "numero": "4",
+   "ditos": [
+    "110"
+   ],
+   "original": "ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉⲡⲉⲛⲧⲁϩϭⲓⲛⲉ̣ [ⲙ̄]ⲡⲕⲟⲥⲙⲟⲥ",
+   "analise": "ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ϫⲉⲡⲉⲛⲧⲁϩϭⲓⲛⲉ̣: abre a fala; perfeito relativo (Layton, introdução, item 12, p. 10 / PDF 15), aquele que achou (Azevedo p. 180 / PDF 226). [ⲙ̄]ⲡⲕⲟⲥⲙⲟⲥ: o mundo (Abbott-Smith p. 255 / PDF 269).",
+   "portugues": "(110) Disse Iesous: Aquele que achou o mundo"
+  },
+  {
+   "numero": "5",
+   "original": "ⲛ̄ϥⲣ̄ⲣⲙ̄ⲙⲁⲟ ⲙⲁⲣⲉϥⲁⲣⲛⲁ ⲙⲡ̣ⲕⲟⲥⲙⲟⲥ",
+   "analise": "ⲛ̄ϥⲣ̄ⲣⲙ̄ⲙⲁⲟ: conjuntivo, e se tornou rico (Azevedo p. 79 / PDF 125). ⲙⲁⲣⲉϥⲁⲣⲛⲁ: optativo, que renuncie, grego ἀρνέομαι (Abbott-Smith p. 59 / PDF 73). ⲙⲡ̣ⲕⲟⲥⲙⲟⲥ: ao mundo (Abbott-Smith p. 255 / PDF 269).",
+   "portugues": "e se tornou rico, que renuncie ao mundo."
+  },
+  {
+   "numero": "6",
+   "ditos": [
+    "111"
+   ],
+   "original": "ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉⲙ̄ⲡⲏⲩⲉ ⲛⲁϭⲱⲗ · ⲁ̣ⲩ̣ⲱ ⲡⲕⲁϩ",
+   "analise": "ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ϫⲉⲙ̄ⲡⲏⲩⲉ: abre a fala; os céus, plural de ⲡⲉ (Azevedo p. 72 / PDF 118). ⲛⲁϭⲱⲗ: futuro, se enrolarão (Azevedo p. 184 / PDF 230). ⲁ̣ⲩ̣ⲱ: e. ⲡⲕⲁϩ|: a terra (Azevedo p. 31 / PDF 77).",
+   "portugues": "(111) Disse Iesous: Os céus se enrolarão, e a terra,"
+  },
+  {
+   "numero": "7",
+   "original": "ⲙ̄ⲡⲉⲧⲛⲙ̄ⲧⲟ ⲉⲃⲟⲗ⳿ ⲁⲩⲱ ⲡⲉⲧⲟⲛϩ ⲉⲃⲟⲗ ϩⲛ̄",
+   "analise": "ⲙ̄ⲡⲉⲧⲛⲙ̄ⲧⲟ ⲉⲃⲟⲗ⳿: na vossa presença, diante de vós (Azevedo p. 54 / PDF 100). ⲁⲩⲱ: e. ⲡⲉⲧⲟⲛϩ: aquele que vive, o vivente (Azevedo p. 126 / PDF 172). ⲉⲃⲟⲗ ϩⲛ̄|: de dentro de, a partir de.",
+   "portugues": "diante de vós, e aquele que vive a partir do"
+  },
+  {
+   "numero": "8",
+   "original": "ⲡⲉⲧⲟⲛϩ ϥⲛⲁⲛⲁⲩ ⲁⲛ ⲉⲙⲟⲩ ⲟⲩⲭ ϩⲟⲧⲓ ⲉ ⲓ︤ⲥ︥",
+   "analise": "ⲡⲉⲧⲟⲛϩ: o vivente (Azevedo p. 126 / PDF 172). ϥⲛⲁⲛⲁⲩ ⲁⲛ: futuro negativo, não verá (Azevedo p. 58 / PDF 104). ⲉⲙⲟⲩ: morte (Azevedo p. 54 / PDF 100), sem artigo. ⲟⲩⲭ ϩⲟⲧⲓ: grego οὐχ ὅτι, não é que (Abbott-Smith p. 326 / PDF 340) (nota T51-N05). ⲉ ⲓ︤ⲥ︥|: circunstancial, Iesous.",
+   "portugues": "vivente não verá morte. Não é que [?] Iesous"
+  },
+  {
+   "numero": "9",
+   "original": "ϫⲱ ⲙ̄ⲙⲟⲥ ϫⲉⲡⲉⲧⲁϩⲉ ⲉⲣⲟϥ⳿ ⲟⲩⲁⲁϥ ⲡⲕⲟⲥ",
+   "analise": "ϫⲱ ⲙ̄ⲙⲟⲥ: dizendo (Azevedo p. 174 / PDF 220). ϫⲉⲡⲉⲧⲁϩⲉ: abre a fala; aquele que achou (Azevedo p. 149 / PDF 195) (nota T51-N06). ⲉⲣⲟϥ⳿ ⲟⲩⲁⲁϥ: a si mesmo (Azevedo p. 113 / PDF 159). ⲡⲕⲟⲥ|ⲙⲟⲥ: o mundo (Abbott-Smith p. 255 / PDF 269).",
+   "portugues": "diz: Aquele que achou a si mesmo, o mundo"
+  },
+  {
+   "numero": "10",
+   "ditos": [
+    "112"
+   ],
+   "original": "ⲙⲟⲥ ⲙ̄ⲡϣⲁ ⲙ̄ⲙⲟϥ⳿ ⲁⲛ ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉⲟⲩⲟⲉⲓ",
+   "analise": "ⲙⲟⲥ: fim de mundo. ⲙ̄ⲡϣⲁ ⲙ̄ⲙⲟϥ⳿ ⲁⲛ: presente negativo, não é digno (Azevedo p. 53 / PDF 99) dele. ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ϫⲉⲟⲩⲟⲉⲓ|: abre a fala; ai (Azevedo p. 116 / PDF 162).",
+   "portugues": "não é digno dele? (112) Disse Iesous: Ai"
+  },
+  {
+   "numero": "11",
+   "original": "ⲛ̄ⲧⲥⲁⲣⲝ⳿ ⲧⲁⲉⲓ ⲉⲧⲟϣⲉ ⲛ̄ⲧⲯⲩⲭⲏ ⲟⲩⲟⲉⲓ",
+   "analise": "ⲛ̄ⲧⲥⲁⲣⲝ⳿: da carne, grego σάρξ (Abbott-Smith p. 402 / PDF 416). ⲧⲁⲉⲓ ⲉⲧⲟϣⲉ: esta que depende, está pendurada, estativo de ⲉⲓϣⲉ (Azevedo p. 28 / PDF 74). ⲛ̄ⲧⲯⲩⲭⲏ: da alma (Azevedo p. 124 / PDF 170). ⲟⲩⲟⲉⲓ|: ai (Azevedo p. 116 / PDF 162).",
+   "portugues": "da carne, esta que depende da alma! Ai"
+  },
+  {
+   "numero": "12",
+   "ditos": [
+    "113"
+   ],
+   "original": "ⲛ̄ⲧⲯⲩⲭⲏ ⲧⲁⲉⲓ ⲉⲧⲟϣⲉ ⲛ̄ⲧⲥⲁⲣⲝ ⲡⲉϫⲁⲩ",
+   "analise": "ⲛ̄ⲧⲯⲩⲭⲏ: da alma (Azevedo p. 124 / PDF 170). ⲧⲁⲉⲓ ⲉⲧⲟϣⲉ: esta que depende (Azevedo p. 28 / PDF 74). ⲛ̄ⲧⲥⲁⲣⲝ: da carne (Abbott-Smith p. 402 / PDF 416). ⲡⲉϫⲁⲩ|: disseram.",
+   "portugues": "da alma, esta que depende da carne! (113) Disseram-lhe"
+  },
+  {
+   "numero": "13",
+   "original": "ⲛⲁϥ ⲛ̄ϭⲓⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ ϫⲉⲧⲙⲛ̄ⲧⲉⲣⲟ",
+   "analise": "ⲛⲁϥ: a ele. ⲛ̄ϭⲓⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ: sujeito posposto, os seus discípulos (Abbott-Smith p. 275 / PDF 289). ϫⲉⲧⲙⲛ̄ⲧⲉⲣⲟ|: abre a fala; o reino (Azevedo p. 80 / PDF 126).",
+   "portugues": "os seus discípulos: O reino"
+  },
+  {
+   "numero": "14",
+   "original": "ⲉⲥⲛ̄ⲛⲏⲩ ⲛ̄ⲁϣ ⲛ̄ϩⲟⲟⲩ ⲉⲥⲛ̄ⲛⲏⲩ ⲁⲛ ϩⲛ̄ⲟⲩ",
+   "analise": "ⲉⲥⲛ̄ⲛⲏⲩ: segundo presente de ⲉⲓ, vem (Azevedo p. 25 / PDF 71). ⲛ̄ⲁϣ ⲛ̄ϩⲟⲟⲩ: em que dia (Azevedo p. 159 / PDF 205). ⲉⲥⲛ̄ⲛⲏⲩ ⲁⲛ: segundo presente negativo, não é que vem (Azevedo p. 25 / PDF 71). ϩⲛ̄ⲟⲩ|: em uma, com.",
+   "portugues": "vem em que dia? Não vem com"
+  },
+  {
+   "numero": "15",
+   "original": "ϭⲱϣⲧ ⲉⲃⲟⲗ⳿ ⲉⲩⲛⲁϫⲟⲟⲥ ⲁⲛ ϫⲉⲉⲓⲥϩⲏⲏ",
+   "analise": "ϭⲱϣⲧ ⲉⲃⲟⲗ⳿: olhar para fora, esperar (Azevedo p. 185 / PDF 231). ⲉⲩⲛⲁϫⲟⲟⲥ ⲁⲛ: segundo futuro negativo, não dirão (Azevedo p. 174 / PDF 220). ϫⲉⲉⲓⲥϩⲏⲏ|ⲧⲉ: abre a fala; eis (Azevedo p. 27 / PDF 73).",
+   "portugues": "espera; não dirão: Eis[-o]"
+  },
+  {
+   "numero": "16",
+   "original": "ⲧⲉ ⲙ̄ⲡⲓⲥⲁ ⲏ ⲉⲓⲥϩⲏⲏⲧⲉ ⲧⲏ ⲁⲗⲗⲁ ⲧⲙⲛ̄ⲧⲉⲣⲟ",
+   "analise": "ⲙ̄ⲡⲓⲥⲁ: neste, naquele lado (Azevedo p. 82 / PDF 128), com ⲡⲓ- (Azevedo p. 73 / PDF 119). ⲏ: grego ἤ, ou (Azevedo p. 24 / PDF 70). ⲉⲓⲥϩⲏⲏⲧⲉ ⲧⲏ: eis (Azevedo p. 27 / PDF 73) aquele, demonstrativo feminino, como reino em copta (Azevedo p. 72 / PDF 118). ⲁⲗⲗⲁ: mas (Azevedo p. 3 / PDF 49). ⲧⲙⲛ̄ⲧⲉⲣⲟ: o reino (Azevedo p. 80 / PDF 126).",
+   "portugues": "deste lado, ou: Eis[-o], aquele; mas o reino"
+  },
+  {
+   "numero": "17",
+   "original": "ⲙ̄ⲡⲉⲓⲱⲧ̂ ⲉⲥⲡⲟⲣϣ⳿ ⲉⲃⲟⲗ ϩⲓϫⲙ̄ⲡⲕⲁϩ ⲁⲩⲱ",
+   "analise": "ⲙ̄ⲡⲉⲓⲱⲧ̂: do pai (Azevedo p. 28 / PDF 74), Pai (F119). ⲉⲥⲡⲟⲣϣ⳿ ⲉⲃⲟⲗ: estativo de ⲡⲱⲣϣ, está estendido, espalhado (Azevedo p. 75 / PDF 121). ϩⲓϫⲙ̄ⲡⲕⲁϩ: sobre (Azevedo p. 174 / PDF 220) a terra (Azevedo p. 31 / PDF 77). ⲁⲩⲱ: e.",
+   "portugues": "do Pai está estendido sobre a terra, e"
+  },
+  {
+   "numero": "18",
+   "ditos": [
+    "114"
+   ],
+   "original": "ⲣ̄ⲣⲱⲙⲉ ⲛⲁⲩ ⲁⲛ ⲉⲣⲟⲥ ⲡⲉϫⲉⲥⲓ̈ⲙⲱⲛ ⲡⲉⲧⲣⲟⲥ",
+   "analise": "ⲣ̄ⲣⲱⲙⲉ: os homens (Azevedo p. 81 / PDF 127). ⲛⲁⲩ ⲁⲛ ⲉⲣⲟⲥ: presente negativo, não o veem (Azevedo p. 58 / PDF 104). ⲡⲉϫⲉⲥⲓ̈ⲙⲱⲛ ⲡⲉⲧⲣⲟⲥ: disse Simon (Abbott-Smith p. 406 / PDF 420) Petros (Abbott-Smith p. 359 / PDF 373).",
+   "portugues": "os homens não o veem. (114) Disse Simon Petros"
+  },
+  {
+   "numero": "19",
+   "original": "ⲛⲁⲩ ϫⲉⲙⲁⲣⲉⲙⲁⲣⲓϩⲁⲙ ⲉⲓ ⲉⲃⲟⲗ ⲛϩⲏⲧⲛ",
+   "analise": "ⲛⲁⲩ: a eles. ϫⲉⲙⲁⲣⲉⲙⲁⲣⲓϩⲁⲙ: abre a fala; optativo, que Mariham (Abbott-Smith p. 278 / PDF 292). ⲉⲓ ⲉⲃⲟⲗ: vir para fora, sair (Azevedo p. 25 / PDF 71). ⲛϩⲏⲧⲛ: de dentro de nós, de entre nós (Azevedo p. 150 / PDF 196).",
+   "portugues": "a eles: Que Mariham saia de entre nós,"
+  },
+  {
+   "numero": "20",
+   "original": "ϫⲉⲛ̄ⲥϩⲓⲟⲙⲉ ⲙ̄ⲡϣⲁ ⲁⲛ⳿ ⲙ̄ⲡⲱⲛϩ ⲡⲉϫⲉⲓ︤ⲥ︥",
+   "analise": "ϫⲉⲛ̄ⲥϩⲓⲟⲙⲉ: porque as mulheres, plural de ⲥϩⲓⲙⲉ (Azevedo p. 97 / PDF 143). ⲙ̄ⲡϣⲁ ⲁⲛ⳿: presente negativo, não são dignas (Azevedo p. 53 / PDF 99). ⲙ̄ⲡⲱⲛϩ: da vida (Azevedo p. 126 / PDF 172). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous.",
+   "portugues": "porque as mulheres não são dignas da vida. Disse Iesous:"
+  },
+  {
+   "numero": "21",
+   "original": "ϫⲉⲉⲓⲥϩⲏⲏⲧⲉ ⲁⲛⲟⲕ⳿ ϯⲛⲁⲥⲱⲕ⳿ ⲙ̄ⲙⲟⲥ ϫⲉ",
+   "analise": "ϫⲉⲉⲓⲥϩⲏⲏⲧⲉ: abre a fala; eis (Azevedo p. 27 / PDF 73). ⲁⲛⲟⲕ⳿: eu, realçado. ϯⲛⲁⲥⲱⲕ⳿ ⲙ̄ⲙⲟⲥ: futuro, eu a puxarei, a conduzirei (Azevedo p. 94 / PDF 140). ϫⲉ|ⲕⲁⲁⲥ: para que.",
+   "portugues": "Eis que eu a conduzirei, para"
+  },
+  {
+   "numero": "22",
+   "original": "ⲕⲁⲁⲥ ⲉⲉⲓⲛⲁⲁⲥ ⲛ̄ϩⲟⲟⲩⲧ ϣⲓⲛⲁ ⲉⲥⲛⲁϣⲱ",
+   "analise": "ⲕⲁⲁⲥ: fim de para que. ⲉⲉⲓⲛⲁⲁⲥ: segundo futuro, eu a faça (Azevedo p. 27 / PDF 73); Layton, i.e. ⲉⲓⲛⲁⲁⲁⲥ (Layton, introdução, item 21.1, p. 12 / PDF 17). ⲛ̄ϩⲟⲟⲩⲧ: macho (Azevedo p. 160 / PDF 206). ϣⲓⲛⲁ ⲉⲥⲛⲁϣⲱ|ⲡⲉ: grego ἵνα, para que ela se torne (Azevedo p. 140 / PDF 186).",
+   "portugues": "que eu a faça macho, para que ela se torne"
+  },
+  {
+   "numero": "23",
+   "original": "ⲡⲉ ϩⲱⲱⲥ ⲛ̄ⲟⲩⲡⲛ︤ⲁ︥ ⲉϥⲟⲛϩ ⲉϥⲉⲓⲛⲉ ⲙ̄",
+   "analise": "ⲡⲉ: fim de tornar-se. ϩⲱⲱⲥ: ela também, por sua parte (Azevedo p. 166 / PDF 212). ⲛ̄ⲟⲩⲡⲛ︤ⲁ︥: um espírito (Abbott-Smith p. 367 / PDF 381). ⲉϥⲟⲛϩ: circunstancial, que vive, vivente (Azevedo p. 126 / PDF 172). ⲉϥⲉⲓⲛⲉ ⲙ̄|: circunstancial, que se parece (Azevedo p. 26 / PDF 72).",
+   "portugues": "ela também um espírito vivente, que se parece"
+  },
+  {
+   "numero": "24",
+   "original": "ⲙⲱⲧⲛ ⲛ̄ϩⲟⲟⲩⲧ ϫⲉⲥϩⲓⲙⲉ ⲛⲓⲙ⳿ ⲉⲥⲛⲁⲁⲥ",
+   "analise": "ⲙⲱⲧⲛ: convosco. ⲛ̄ϩⲟⲟⲩⲧ: machos (Azevedo p. 160 / PDF 206). ϫⲉⲥϩⲓⲙⲉ ⲛⲓⲙ⳿: porque toda mulher (Azevedo p. 97 / PDF 143). ⲉⲥⲛⲁⲁⲥ: futuro, que se fizer (Azevedo p. 27 / PDF 73); Layton, i.e. ⲉⲥⲛⲁⲁⲁⲥ (Layton, introdução, item 21.1, p. 12 / PDF 17).",
+   "portugues": "convosco, machos; porque toda mulher que se fizer"
+  },
+  {
+   "numero": "25",
+   "original": "ⲛ̄ϩⲟⲟⲩⲧ̂ ⲥⲛⲁⲃⲱⲕ⳿ ⲉϩⲟⲩⲛ ⲉⲧⲙⲛ̄ⲧⲉⲣⲟ",
+   "analise": "ⲛ̄ϩⲟⲟⲩⲧ̂: macho (Azevedo p. 160 / PDF 206). ⲥⲛⲁⲃⲱⲕ⳿ ⲉϩⲟⲩⲛ: futuro, irá (Azevedo p. 13 / PDF 59) para dentro (Azevedo p. 163 / PDF 209). ⲉⲧⲙⲛ̄ⲧⲉⲣⲟ|: no reino (Azevedo p. 80 / PDF 126).",
+   "portugues": "macho entrará no reino"
+  },
+  {
+   "numero": "26",
+   "original": "ⲛⲙ̄ⲡⲏⲩⲉ",
+   "analise": "ⲛⲙ̄ⲡⲏⲩⲉ: dos céus, plural de ⲡⲉ (Azevedo p. 72 / PDF 118).",
+   "portugues": "dos céus."
+  },
+  {
+   "numero": "27",
+   "ditos": [
+    "subtitle"
+   ],
+   "original": "ⲡⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ",
+   "analise": "ⲡⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ: o evangelho, a boa notícia, grego εὐαγγέλιον (Abbott-Smith p. 184 / PDF 198).",
+   "portugues": "O evangelho"
+  },
+  {
+   "numero": "28",
+   "original": "ⲡⲕⲁⲧⲁ ⲑⲱⲙⲁⲥ",
+   "analise": "ⲡⲕⲁⲧⲁ: o [que é] segundo, grego κατά, com o artigo repetido (Abbott-Smith p. 232 / PDF 246). ⲑⲱⲙⲁⲥ: Thomas (Abbott-Smith p. 211 / PDF 225).",
+   "portugues": "segundo Thomas."
+  }
+ ],
+ "diferencas_layton": [
+  "51,3: Dilley ⲛ̣[ⲛⲉⲧ]ⲟⲩⲟϣⲟⲩ; Layton ⲛ̄[ⲛⲉ]ⲧϥ̄ⲟⲩⲟϣⲟⲩ. Conferido na imagem; o copta mostrado é o de Layton. A diferença muda o sentido (T51-N02).",
+  "51,4-5: Layton põe a frase entre cruzes; Dilley não.",
+  "51,14: Layton acrescenta ⟨ⲡⲉϫⲉ ⲓⲥ ϫⲉ⟩ (Leipoldt); Dilley não tem o acréscimo.",
+  "Em várias linhas, diferença só de sinal: pontos sob letras, o ⲛ final escrito por traço, traços sobre letras e apóstrofos."
+ ],
+ "fecho_diferencas": "Em 51,3 fica a leitura de Layton (F121), e a diferença muda o sentido (T51-N02); nas outras, o texto de Dilley, sem mudança de sentido.",
+ "notas": [
+  {
+   "id": "T51-N01",
+   "linhas": "51,1-3",
+   "texto": "Veio arando. O sujeito é o comprador. O códice põe os verbos um depois do outro, sem e: veio, achou, começou."
+  },
+  {
+   "id": "T51-N02",
+   "linhas": "51,3",
+   "texto": "À[queles] que ele quer. Dilley restaura ⲛ[ⲛⲉⲧ]ⲟⲩⲟϣⲟⲩ, que seria aos que os querem; Layton lê, com letra visível, ⲛ̄[ⲛⲉ]ⲧϥ̄ⲟⲩⲟϣⲟⲩ, aos que ele quer. A tradução segue Layton (F121). O verbo está no presente em copta, dentro de uma narração no passado, e o português guarda o presente. Dar dinheiro a juro é a expressão de 48,35-49,1, onde é proibido."
+  },
+  {
+   "id": "T51-N03",
+   "linhas": "51,4-5",
+   "texto": "Aquele que achou o mundo e se tornou rico. O dito é próximo do 81 (47,14-17), que traz só se tornou rico e renuncie, e do 80 (47,12-15), que tem achou. Layton põe a frase entre cruzes: depois de um perfeito, o conjuntivo não é a forma esperada, e ele propõe aquele que achar e se tornar rico, ou aquele que achou e se tornou rico. O português segue a segunda, que não muda as letras do primeiro verbo."
+  },
+  {
+   "id": "T51-N04",
+   "linhas": "51,6-8",
+   "texto": "Se enrolarão. ϭⲱⲗ é enrolar, e com ⲉⲃⲟⲗ voltar atrás (Azevedo p. 184 / PDF 230). E a terra fica ligada a os céus; Guillaumont troca o e por com. Aquele que vive a partir do vivente: ⲡⲉⲧⲟⲛϩ aparece duas vezes, e a segunda é o vivente do prólogo (32,10; F116). O copta diz de dentro de, a partir de. Vivente fica com minúscula."
+  },
+  {
+   "id": "T51-N05",
+   "linhas": "51,8-10",
+   "texto": "Não é que [?] Iesous diz. A leitura ⲟⲩⲭ ϩⲟⲧⲓ, grego οὐχ ὅτι, foi decifrada por Böhlig. Layton tem a frase por possivelmente corrompida: depois de οὐχ ὅτι se esperaria mas. O português lê como pergunta que espera sim, porque Iesous diz a mesma coisa do mundo em 47,14-15 e em 42,31-32. Sem a pergunta, a frase negaria que Iesous o diz. O copta não tem sinal de pergunta, e a dúvida está em REVISAO-PENDENTE.md."
+  },
+  {
+   "id": "T51-N06",
+   "linhas": "51,9",
+   "texto": "Aquele que achou a si mesmo. ⲡⲉⲧⲁϩⲉ pode ser perfeito, aquele que achou, com ⲉⲧⲁ, forma que Layton registra no dialeto (introdução, item 12, p. 10 / PDF 15), ou futuro, aquele que achar, com ⲁ por ⲛⲁ (item 9, na mesma página). Layton lista as linhas do futuro com ⲁ e não põe esta entre elas; por isso fica achou. A si mesmo é, à letra, a ele só."
+  },
+  {
+   "id": "T51-N07",
+   "linhas": "51,10-12",
+   "texto": "A carne, esta que depende da alma. É o verbo de 48,5-6, aqui escrito com ⲟ. O espaço em branco de 51,11 vem de defeito do papiro."
+  },
+  {
+   "id": "T51-N08",
+   "linhas": "51,12-14",
+   "texto": "O reino vem em que dia? A pergunta é próxima da de 42,7-10. Falta no códice quem responde: Leipoldt acrescenta disse Iesous antes de não vem, e Layton põe o acréscimo no texto, entre sinais; a tradução guarda o códice, e a troca de voz fica marcada só pela pergunta. O segundo presente pode realçar em que dia e com espera (T38-N12)."
+  },
+  {
+   "id": "T51-N09",
+   "linhas": "51,14-16",
+   "texto": "Com espera. ϭⲱϣⲧ ⲉⲃⲟⲗ é o verbo de 42,11, esperar, olhar para fora, usado aqui como nome: o reino não vem enquanto se fica olhando à espera dele; não quer dizer que vem sem demora. Deste lado e aquele não são um par exato: ⲡⲓ- pode ser deste ou daquele, e ⲧⲏ é aquele, pronome que retoma o reino, feminino em copta. O copta diz só eis deste lado, ou eis aquele; [-o] é acréscimo."
+  },
+  {
+   "id": "T51-N10",
+   "linhas": "51,16-18",
+   "texto": "Está estendido. ⲡⲱⲣϣ é estender, espalhar. O reino do Pai, com maiúscula (F119)."
+  },
+  {
+   "id": "T51-N11",
+   "linhas": "51,18-20",
+   "texto": "Simon Petros e Mariham. São os nomes de 34,33 e 36,34. Que saia de entre nós. A frase sobre as mulheres é de Simon Petros; o texto fica como está, sem suavizar."
+  },
+  {
+   "id": "T51-N12",
+   "linhas": "51,21-26",
+   "texto": "Eis que eu a conduzirei. ⲥⲱⲕ é puxar, conduzir, o verbo de 32,20. Macho e mulher são as palavras de 37,29-31, no dito 22, onde os dois se tornam um só. Que se parece convosco, machos: machos se refere a vós. Toda mulher que se fizer macho entrará no reino dos céus fecha o texto dos ditos."
+  },
+  {
+   "id": "T51-N13",
+   "linhas": "51,27-28",
+   "texto": "O evangelho segundo Thomas. É o título escrito no fim da obra, em linhas separadas. O copta repete o artigo, o evangelho, o segundo Thomas. Este título não tem fragmento grego; Layton remete ao testemunho antigo que traz em grego τὸ κατὰ Θωμᾶν εὐαγγέλιον. No começo da obra (32,10-12) o texto se apresenta como palavras ocultas, sem a palavra evangelho."
+  }
+ ],
+ "termos_novos": [
+  "ⲥⲕⲁⲉⲓ, arar",
+  "ⲁⲣⲭⲉⲓ, começar",
+  "ϭⲱⲗ, enrolar-se",
+  "ⲟⲩⲭ ϩⲟⲧⲓ, não é que [?]",
+  "ⲡⲱⲣϣ ⲉⲃⲟⲗ, estar estendido",
+  "ⲥⲱⲕ, conduzir",
+  "ⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲡⲕⲁⲧⲁ, evangelho segundo"
+ ]
+}

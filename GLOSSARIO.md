@@ -2407,7 +2407,7 @@ Formas verbais abertas no Steindorff neste lote: conjuntivo (§ 280 e 281, p. 13
 | ⲙⲉⲧⲁⲛⲟⲉⲓ | arrepender-se | mudar de pensamento, arrepender-se | 38,31 | Abbott-Smith p. 287 / PDF 301 | T38-N13. |
 | ϣⲡⲏⲣⲉ | maravilha | maravilha, espanto | 38,32 | Azevedo p. 137 / PDF 183 | O verbo é maravilhar-se (38,34), como em 32,18. |
 | ⲙⲛ̄ⲧⲣⲙ̄ⲙⲁⲟ | riqueza | riqueza | 39,1 | Azevedo p. 79 / PDF 125 |  |
-| ⲛⲟⲩⲧⲉ | deus | deus | 39,3 | Azevedo p. 63 / PDF 109 | Plural e comum (T39-N02). O nome de Deus ainda não apareceu no texto do Tomé traduzido. |
+| ⲛⲟⲩⲧⲉ | deus | deus | 39,3 | Azevedo p. 63 / PDF 109 | Plural e comum em 39,3-4 (T39-N02). No singular, com artigo, só em 49,30: Deus, forma provisória à espera de Walber (T49-N12). |
 | ⲡⲣⲟⲫⲏⲧⲏⲥ | profeta | profeta | 39,5 | Azevedo p. 74 / PDF 120; Abbott-Smith p. 390 / PDF 404 | Também 42,14. |
 | ϯⲙⲉ; ⲡⲟⲗⲓⲥ | aldeia; cidade | aldeia; cidade | 39,6; 39,8 | Azevedo p. 103 / PDF 149; Azevedo p. 74 / PDF 120; Abbott-Smith p. 370 / PDF 384 | T39-N04. |
 | ⲥⲁⲉⲓⲛ | médico | médico | 39,6 | Azevedo p. 83 / PDF 129 |  |
@@ -2691,3 +2691,86 @@ Termos:
 | ⲉⲡⲓⲥⲕⲟⲡⲟⲥ | episkopos | supervisor | ἐπίσκοπος: o que vigia sobre | 15:12 | Strong 1985 / PDF 186; LSJ arquivo 5, n40888 | O supervisor da luz. Não é o bispo da igreja (PS15-N11). |
 | ⲁⲧⲁⲕⲧⲓ | atakti | amotinar-se | ἀτακτέω: sair da ordem, levantar-se em motim | 16:1 | Strong 812 / PDF 76; LSJ arquivo 2, n16941 | |
 | ⲉϩⲏⲧ= | ehēt= | contra | diante de; contra | 16:1 | Azevedo p. 151 / PDF 197 | |
+
+## Evangelho de Tomé (NHC II,2), páginas 48 a 51: propostas, 25/12/2026
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ⲕⲁⲓⲥⲁⲣ | Kaisar | Kaisar (César) | nome próprio romano, título do imperador | 49,28 | Abbott-Smith p. 226 / PDF 240 (Καῖσαρ) | Forma do códice no estudo, César no leitor (T49-N11). |
+
+### Escolhas lexicais das páginas 48 a 51
+
+| Original | Forma no texto | Sentido | Primeira ocorrência | Consulta | Observação |
+|---|---|---|---|---|---|
+| ⲃⲏⲃ; ⲙⲁϩ | toca; ninho | cova, toca de animal; ninho | 48,1; 48,2 | Azevedo p. 11 / PDF 57; Azevedo p. 46 / PDF 92 | T48-N01. |
+| ϣⲏⲣⲉ ⲙ̄ⲡⲣⲱⲙⲉ | filho do homem | filho do homem | 48,2; 50,20 | Azevedo p. 132 / PDF 178; Azevedo p. 81 / PDF 127 | Minúscula provisória, à espera de Walber (T48-N02). |
+| ⲣⲓⲕⲉ | inclinar | inclinar, dobrar | 48,3 | Azevedo p. 79 / PDF 125 |  |
+| ⲁⲡⲉ | cabeça | cabeça | 48,3 | Azevedo p. 6 / PDF 52 |  |
+| ⲧⲁⲗⲁⲓⲡⲱⲣⲟⲥ | miserável | aflito, miserável | 48,4 | Abbott-Smith p. 439 / PDF 453 (ταλαίπωρος) | T48-N03. |
+| ⲉⲓϣⲉ (ⲁϣⲉ, ⲟϣⲉ) | depender | pendurar; estar suspenso, depender | 48,5; 51,11 | Azevedo p. 28 / PDF 74 | T48-N03. |
+| ⲁⲅⲅⲉⲗⲟⲥ | anjo | mensageiro, anjo | 34,34; 48,7 | Abbott-Smith p. 4 / PDF 18 (ἄγγελος) | T48-N04. |
+| ⲉⲓⲱ (ⲉⲓⲱⲉ) | lavar | lavar | 48,13 | Azevedo p. 28 / PDF 74 |  |
+| ⲡⲟⲧⲏⲣⲓⲟⲛ | copo | copo, taça | 48,14 | Abbott-Smith p. 375 / PDF 389 (ποτήριον) | T48-N06. |
+| ⲛⲟⲉⲓ | entender | perceber, entender | 48,14 | Abbott-Smith p. 303 / PDF 317 (νοέω) |  |
+| ⲧⲁⲙⲓⲟ | fazer | fazer, criar, preparar | 48,15 | Azevedo p. 98 / PDF 144 | Fazer é também ⲉⲓⲣⲉ, o verbo comum (T48-N06). |
+| ⲛⲁϩⲃ̄ | jugo | jugo | 48,18 | Azevedo p. 64 / PDF 110 |  |
+| ⲙⲛ̄ⲧϫⲟⲉⲓⲥ | senhorio | condição de senhor, domínio | 48,18 | Azevedo p. 172 / PDF 218 | T48-N07. |
+| ⲣⲙ̄ⲣⲁϣ | manso | pessoa mansa | 48,18 | Azevedo p. 78 / PDF 124 |  |
+| ⲭⲣⲏⲥⲧⲟⲥ (de coisa) | bom | bom, útil, agradável | 48,17 | Abbott-Smith p. 484 / PDF 498 (χρηστός) | De pessoa é bondoso, 45,1 (T48-N07). |
+| ⲡⲓⲥⲧⲉⲩⲉ | crer | crer | 48,21 | Abbott-Smith p. 361 / PDF 375 (πιστεύω) |  |
+| ⲡⲓⲣⲁⲍⲉ | pôr à prova | pôr à prova, testar, tentar | 48,22 | Abbott-Smith p. 351 / PDF 365 (πειράζω) | T48-N09. |
+| ϩⲟ | face | rosto, face | 48,22 | Azevedo p. 157 / PDF 203 | Rosto em 33,11 e 35,30, de pessoa (T48-N09). |
+| ⲕⲁⲓⲣⲟⲥ | tempo | tempo certo, ocasião | 48,24 | Abbott-Smith p. 226 / PDF 240 (καιρός) | T48-N09. |
+| ϩⲛⲁ⸗ | agradar | vontade, agrado | 48,29 | Azevedo p. 157 / PDF 203 | T48-N10. |
+| ⲡⲉⲧⲟⲩⲁⲁⲃ | o que é santo | o que é santo | 48,30 | Azevedo p. 116 / PDF 162 |  |
+| ⲟⲩϩⲟⲣ (plural ⲟⲩϩⲟⲟⲣ) | cão | cão | 48,30; 50,3 | Azevedo p. 121 / PDF 167 |  |
+| ⲕⲟⲡⲣⲓⲁ | monte de esterco | monte de esterco | 48,31 | Abbott-Smith p. 254 / PDF 268 (κοπρία) |  |
+| ⲉϣⲱ (plural ⲉϣⲁⲩ) | porca | porca | 48,32 | Azevedo p. 22 / PDF 68; Coptic Dictionary Online C767 | Porco é ⲣⲓⲣ (T48-N12). |
+| ⲧⲱϩⲙ ⲉϩⲟⲩⲛ | bater (à porta) | chamar, bater | 48,34 | Azevedo p. 110 / PDF 156 | Convidar em 44,13 (T48-N13). Em lacuna, restaurado. |
+| ⲟⲩⲱⲛ | abrir | abrir | 48,34 | Azevedo p. 118 / PDF 164 |  |
+| ⲙⲏⲥⲉ | juro | juro | 49,1; 51,3 | Azevedo p. 49 / PDF 95 |  |
+| ⲥⲁⲉⲓⲣ | fermento [?] | fermento (ⲥⲓⲣ, ⲥⲉⲣⲉ); a forma ⲥⲁⲉⲓⲣ é a de colostro, manteiga | 49,4 | Azevedo p. 87 / PDF 133; Coptic Dictionary Online C3685 | T49-N03. |
+| ϣⲱⲧⲉ | massa | farinha, massa | 49,5 | Azevedo p. 141 / PDF 187 | T49-N04. |
+| ⲟⲉⲓⲕ | pão | pão | 49,5 | Azevedo p. 68 / PDF 114 |  |
+| ϭⲗⲙⲉⲉⲓ | jarro | jarro, vaso | 49,8 | Coptic Dictionary Online C7662 | Não está no Azevedo nem no Takla (T49-N05). |
+| ⲙⲁⲁϫⲉ (do jarro) | asa | orelha, ouvido; asa | 49,10 | Azevedo p. 44 / PDF 90 | T49-N05. |
+| ⲛⲟⲉⲓⲧ | farinha | farinha | 49,9 | Azevedo p. 61 / PDF 107 |  |
+| ⲟⲩⲱϭⲡ | quebrar-se | quebrar | 49,10 | Azevedo p. 120 / PDF 166 |  |
+| ϣⲟⲩⲟ | derramar-se | derramar, esvaziar | 49,11 | Azevedo p. 138 / PDF 184 | Vazio é ϣⲟⲩⲉⲓⲧ (38,27; 49,15). |
+| ⲉⲓⲙⲉ | perceber | saber, entender | 49,12 | Azevedo p. 26 / PDF 72 | Saber nas outras linhas (33,1; 49,19); perceber ao lado de ⲥⲟⲟⲩⲛ (T49-N06). |
+| ⲡⲉⲥⲏⲧ (ⲁⲡⲉⲥⲏⲧ) | no chão | chão; para baixo | 49,14 | Azevedo p. 20 / PDF 66 | Para baixo em 33,35, 34,8 e 39,20 (T49-N07). |
+| ϩⲓⲥⲉ | transtorno | cansaço, aflição, labor | 49,13 | Azevedo p. 154 / PDF 200 | Esforço em 34,2 e esforçar-se em 43,8 e 50,26 (T49-N06). |
+| ϣⲱⲗⲙ | sacar | puxar, brandir | 49,17 | Azevedo p. 140 / PDF 186 |  |
+| ⲥⲏϥⲉ | espada | espada | 35,35; 49,18 | Azevedo p. 86 / PDF 132 |  |
+| ϫⲱⲧⲉ | cravar | furar, penetrar | 49,18 | Azevedo p. 175 / PDF 221 | Homônimo de ϫⲱⲧⲉ, bebedouro, 46,10. |
+| ϫⲟ | parede | parede | 49,18 | Azevedo p. 172 / PDF 218 | Homônimo de semear, 44,5. |
+| ⲧⲱⲕ ⲉϩⲟⲩⲛ | ser firme | ser forte, manter-se firme | 49,19 | Azevedo p. 107 / PDF 153 | T49-N08. |
+| ϩⲱⲧⲃ | matar | matar | 49,20 | Azevedo p. 165 / PDF 211 | Mesmo português de ⲙⲟⲩⲟⲩⲧ; registrado (T49-N09). |
+| ⲟⲩⲱϣ (nome) | vontade | querer, vontade | 49,24 | Azevedo p. 119 / PDF 165 | O verbo é querer. |
+| ⲛⲟⲩⲃ | [moeda de] ouro | ouro, dinheiro, moeda | 49,27 | Azevedo p. 63 / PDF 109 | T49-N11. |
+| ⲱⲡ (ⲏⲡ) | pertencer | contar; pertencer | 49,28 | Azevedo p. 126 / PDF 172 |  |
+| ϣⲓⲧⲉ | exigir | exigir | 49,28 | Azevedo p. 134 / PDF 180 |  |
+| ⲙⲉ (ⲙⲣ̄ⲣⲉ) | amar | amar | 49,34 | Azevedo p. 46 / PDF 92 |  |
+| ⲟⲩⲟⲉⲓ | ai | ai | 50,2; 51,10 | Azevedo p. 116 / PDF 162 |  |
+| ⲛ̄ⲕⲟⲧⲕ | estar deitado | deitar-se, dormir | 50,3 | Azevedo p. 61 / PDF 107 | T50-N02. |
+| ⲟⲩⲟⲛⲉϥ (ⲟⲩⲟⲙϥ) | manjedoura | manjedoura | 50,4 | Azevedo p. 116 / PDF 162 | T50-N02. |
+| ⲉϩⲉ (plural ⲉϩⲟⲟⲩ) | boi | boi, vaca | 50,4 | Azevedo p. 22 / PDF 68 |  |
+| ⲙⲉⲣⲟⲥ | parte | parte | 50,7 | Abbott-Smith p. 284 / PDF 298 (μέρος) | T50-N03. |
+| ⲧⲱⲟⲩⲛ; ⲥⲱⲟⲩϩ | levantar-se; reunir | levantar-se; reunir | 50,8 | Azevedo p. 109 / PDF 155; Azevedo p. 95 / PDF 141 |  |
+| ϫⲣⲟ | vencer | vencer, prevalecer | 50,13 | Azevedo p. 173 / PDF 219 |  |
+| ⲛⲩⲙⲫⲓⲟⲥ; ⲛⲩⲙⲫⲱⲛ | noivo; câmara nupcial | noivo; câmara nupcial | 50,14; 50,15 | Abbott-Smith p. 306 / PDF 320 (νυμφίος, νυμφών) | Mesmo português de ⲙⲁ ⲛ̄ϣⲉⲗⲉⲉⲧ, 46,13; registrado (T50-N05). |
+| ⲙⲟⲩⲧⲉ | chamar | chamar | 50,17 | Azevedo p. 55 / PDF 101 |  |
+| ⲡⲟⲣⲛⲏ | prostituta | prostituta | 50,18 | Abbott-Smith p. 373 / PDF 387 (πόρνη) |  |
+| ϣⲱⲥ; ⲉⲥⲟⲟⲩ | pastor; ovelha | pastor; ovelha | 50,23; 50,24 | Azevedo p. 141 / PDF 187; Azevedo p. 20 / PDF 66 |  |
+| ⲥⲱⲣⲙ | extraviar-se | desviar-se, perder-se | 50,24 | Azevedo p. 95 / PDF 141 |  |
+| ⲡⲁⲣⲁ | mais do que | além de, mais do que | 50,27 | Abbott-Smith p. 337 / PDF 351 (παρά) |  |
+| ⲟⲩⲱϣ (de pessoa) | querer | querer, amar | 50,27 | Azevedo p. 119 / PDF 165 | T50-N08. |
+| ⲁⲧⲥⲟⲟⲩⲛ | sem saber | sem conhecimento | 50,33 | Azevedo p. 91 / PDF 137 |  |
+| ⲥⲕⲁⲓ (ⲥⲕⲁⲉⲓ) | arar | arar | 51,2 | Azevedo p. 87 / PDF 133 |  |
+| ⲁⲣⲭⲉⲓ | começar | começar | 51,3 | Abbott-Smith p. 63 / PDF 77 (ἄρχω) |  |
+| ϭⲱⲗ | enrolar-se | enrolar | 51,6 | Azevedo p. 184 / PDF 230 | T51-N04. |
+| ⲟⲩⲭ ϩⲟⲧⲓ | não é que [?] | não que | 51,8 | Abbott-Smith p. 326 / PDF 340 (ὅτι) | T51-N05. |
+| ϭⲱϣⲧ ⲉⲃⲟⲗ (nome) | espera | espera, olhar para fora | 51,15 | Azevedo p. 185 / PDF 231 | Esperar em 42,11 (T51-N09). |
+| ⲡⲱⲣϣ ⲉⲃⲟⲗ | estar estendido | estender, espalhar | 51,17 | Azevedo p. 75 / PDF 121 |  |
+| ⲥⲱⲕ | conduzir | puxar, conduzir | 51,21 | Azevedo p. 94 / PDF 140 | Puxar em 33,31 (T51-N12). |
+| ⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲡⲕⲁⲧⲁ | evangelho segundo | boa notícia; segundo | 51,27 | Abbott-Smith p. 184 / PDF 198 (εὐαγγέλιον); Abbott-Smith p. 232 / PDF 246 (κατά) | T51-N13. |

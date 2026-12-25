@@ -1,0 +1,357 @@
+{
+ "material": "Evangelho de Tomé",
+ "testemunho": "Nag Hammadi, Códice II, tratado 2 (NHC II,2)",
+ "coluna": "48",
+ "pagina": "48",
+ "linhas_codice": "48,1-35",
+ "ditos": "fim do 86, ditos 87 a 94, e começo do 95 (o dito 95 começa em 48,35 e termina em 49,2)",
+ "fonte": "01-fontes/copta-nag-hammadi/coptic-scriptorium-tome/thomas_gospel.xml (Paul Dilley, Coptic Scriptorium 6.2.0, CC-BY 4.0; F112).",
+ "conferencia": "Layton, em Nag Hammadi Codex II,2-7, vol. I (Brill), p. 84 e 86 / PDF 89 e 91 (copta de 48,1-35 e aparato); introdução, p. 10-13 / PDF 15-18. Coptic Dictionary Online (KELLIA), https://coptic-dictionary.org, lema C767 (ⲉϣⲱ), consultado em 25/12/2026. Os ditos 78 a 114 não têm fragmento grego (p. 82 / PDF 87).",
+ "data": "25/12/2026",
+ "estado": "rascunho conferido, com as propostas do leitor independente já conferidas na fonte",
+ "linhas": [
+  {
+   "numero": "1",
+   "original": "ⲛ̄ⲧ]ⲁ̣ⲩ̣ ̣ⲛ̣ⲟ̣ⲩ̣[ⲃⲏ]ⲃ̣ ̣ⲁ̣ⲩ̣ⲱ̣ ⲛϩⲁⲗⲁⲧⲉ ⲟⲩⲛ̄ⲧⲁⲩ",
+   "analise": "ⲟⲩ|ⲛ̄ⲧ]ⲁ̣ⲩ̣: elas têm (Azevedo p. 115 / PDF 161), com letras restauradas por editor; o verbo começa em 47,34. ⲛ̣ⲟ̣ⲩ̣[ⲃⲏ]ⲃ̣: as suas tocas; ⲃⲏⲃ, cova, buraco, toca de animais (Azevedo p. 11 / PDF 57). ⲁ̣ⲩ̣ⲱ̣: e. ⲛϩⲁⲗⲁⲧⲉ: artigo plural e ϩⲁⲗⲏⲧ, ave (Azevedo p. 146 / PDF 192). ⲟⲩⲛ̄ⲧⲁⲩ: elas têm (Azevedo p. 115 / PDF 161).",
+   "portugues": "[t]êm as suas to[ca]s, e as aves têm"
+  },
+  {
+   "numero": "2",
+   "original": "ⲙⲙⲁⲩ ⲙ̄ⲡ̣[̣ⲉ]ⲩⲙⲁϩ ⲡϣⲏⲣⲉ ⲇⲉ ⲙ̄ⲡⲣⲱⲙⲉ",
+   "analise": "ⲙⲙⲁⲩ: ali, que completa ter e cai. ⲙ̄ⲡ[ⲉ]ⲩⲙⲁϩ: o ninho delas; ⲙⲁϩ, ninho (Azevedo p. 46 / PDF 92). ⲡϣⲏⲣⲉ ⲇⲉ ⲙ̄ⲡⲣⲱⲙⲉ: o filho (Azevedo p. 132 / PDF 178), porém, do homem (Azevedo p. 81 / PDF 127) (nota T48-N02).",
+   "portugues": "o seu ninho; o filho do homem, porém,"
+  },
+  {
+   "numero": "3",
+   "original": "ⲙⲛ̄ⲧⲁϥ⳿ ⲛⲛ̣[ⲟ]ⲩⲙⲁ ⲉⲣⲓⲕⲉ ⲛ̄ⲧⲉϥ⳿ⲁⲡⲉ ⲛ̄ϥ⳿",
+   "analise": "ⲙⲛ̄ⲧⲁϥ⳿: ele não tem (Azevedo p. 115 / PDF 161). ⲛⲛ̣[ⲟ]ⲩⲙⲁ: um lugar (Azevedo p. 44 / PDF 90), com ⲛ dobrado (Layton, introdução, item 22.1, p. 12 / PDF 17). ⲉⲣⲓⲕⲉ: para inclinar (Azevedo p. 79 / PDF 125). ⲛ̄ⲧⲉϥ⳿ⲁⲡⲉ: a sua cabeça (Azevedo p. 6 / PDF 52). ⲛ̄ϥ⳿|: conjuntivo, e ele.",
+   "portugues": "não tem lugar para inclinar a sua cabeça e"
+  },
+  {
+   "numero": "4",
+   "ditos": [
+    "87"
+   ],
+   "original": "ⲙ̄ⲧⲟⲛ · ⲙ̄[ⲙⲟ]ϥ̣ ⲡⲉϫⲁϥ ⲛ̄ϭⲓⲓ︤ⲥ︥ ϫⲉⲟⲩⲧⲁⲗⲁⲓ",
+   "analise": "ⲙ̄ⲧⲟⲛ ⲙ̄[ⲙⲟ]ϥ̣: repousar (Azevedo p. 54 / PDF 100), reflexivo, dar repouso a si. ⲡⲉϫⲁϥ ⲛ̄ϭⲓⲓ︤ⲥ︥: disse (Azevedo p. 72 / PDF 118), com o sujeito posposto, Iesous. ϫⲉⲟⲩⲧⲁⲗⲁⲓ|ⲡⲱⲣⲟⲛ: abre a fala; grego ταλαίπωρον, aflito, miserável (Abbott-Smith p. 439 / PDF 453).",
+   "portugues": "repousar. (87) Disse Iesous: Miserável"
+  },
+  {
+   "numero": "5",
+   "original": "ⲡⲱⲣⲟⲛ⳿ ⲡⲉ̣ ⲡⲥⲱⲙⲁ ⲉⲧⲁϣⲉ ⲛ̄ⲟⲩⲥⲱⲙⲁ⳿",
+   "analise": "ⲡⲉ̣: é. ⲡⲥⲱⲙⲁ: o corpo (Abbott-Smith p. 437 / PDF 451). ⲉⲧⲁϣⲉ: relativo e estativo ⲁϣⲉ de ⲉⲓϣⲉ, estar pendurado, depender (Azevedo p. 28 / PDF 74). ⲛ̄ⲟⲩⲥⲱⲙⲁ⳿: de um corpo.",
+   "portugues": "é o corpo que depende de um corpo,"
+  },
+  {
+   "numero": "6",
+   "original": "ⲁⲩⲱ ⲟⲩⲧ̣ⲁ̣ⲗ̣ⲁⲓⲡⲱⲣⲟⲥ ⲧⲉ ⲧ̂ⲯⲩⲭⲏ ⲉⲧⲁϣⲉ",
+   "analise": "ⲁⲩⲱ: e. ⲟⲩⲧ̣ⲁ̣ⲗ̣ⲁⲓⲡⲱⲣⲟⲥ ⲧⲉ: miserável (Abbott-Smith p. 439 / PDF 453) é. ⲧ̂ⲯⲩⲭⲏ: a alma (Azevedo p. 124 / PDF 170). ⲉⲧⲁϣⲉ: que depende (Azevedo p. 28 / PDF 74).",
+   "portugues": "e miserável é a alma que depende"
+  },
+  {
+   "numero": "7",
+   "ditos": [
+    "88"
+   ],
+   "original": "ⲛ̄ⲛⲁⲉⲓ ⲙ̣ⲡ̣ⲥⲛⲁⲩ ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉⲛ̄ⲁⲅⲅⲉⲗⲟⲥ",
+   "analise": "ⲛ̄ⲛⲁⲉⲓ: destes. ⲙ̣ⲡ̣ⲥⲛⲁⲩ: os dois (Azevedo p. 89 / PDF 135). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ϫⲉⲛ̄ⲁⲅⲅⲉⲗⲟⲥ: abre a fala; os mensageiros, os anjos, grego ἄγγελος (Abbott-Smith p. 4 / PDF 18).",
+   "portugues": "destes dois. (88) Disse Iesous: Os anjos"
+  },
+  {
+   "numero": "8",
+   "original": "ⲛⲏⲩ ϣⲁⲣⲱⲧⲛ̄ ⲙⲛ̄ⲛ̄ⲡⲣⲟⲫⲏⲧⲏⲥ ⲁⲩⲱ ⲥⲉ",
+   "analise": "ⲛⲏⲩ: estativo de ⲉⲓ, vir (Azevedo p. 25 / PDF 71). ϣⲁⲣⲱⲧⲛ̄: até vós. ⲙⲛ̄ⲛ̄ⲡⲣⲟⲫⲏⲧⲏⲥ: com, e (Azevedo p. 50 / PDF 96) os profetas (Azevedo p. 74 / PDF 120) (Abbott-Smith p. 390 / PDF 404). ⲁⲩⲱ: e. ⲥⲉ|ⲛⲁϯ: futuro, eles darão.",
+   "portugues": "vêm a vós com os profetas, e"
+  },
+  {
+   "numero": "9",
+   "original": "ⲛⲁϯ ⲛⲏⲧⲛ̄ ⲛ̄ⲛⲉⲧⲉⲩⲛ̄ⲧⲏⲧⲛ̄ⲥⲉ ⲁⲩⲱ",
+   "analise": "ⲛⲁϯ ⲛⲏⲧⲛ̄: darão (Azevedo p. 102 / PDF 148) a vós. ⲛ̄ⲛⲉⲧⲉⲩⲛ̄ⲧⲏⲧⲛ̄ⲥⲉ: as que tendes (Azevedo p. 115 / PDF 161), com ⲥⲉ, pronome de objeto, as. ⲁⲩⲱ: e.",
+   "portugues": "vos darão as [coisas] que tendes; e"
+  },
+  {
+   "numero": "10",
+   "original": "ⲛ̄ⲧⲱⲧⲛ̄ ϩⲱⲧ̂ⲧⲏⲩⲧⲛ̄ ⲛⲉⲧⲛ̄ⲧⲟⲧ⳿ⲧⲏⲛⲉ",
+   "analise": "ⲛ̄ⲧⲱⲧⲛ̄ ϩⲱⲧ̂ⲧⲏⲩⲧⲛ̄: vós, vós também, por vossa parte (Azevedo p. 166 / PDF 212). ⲛⲉⲧⲛ̄ⲧⲟⲧ⳿ⲧⲏⲛⲉ: as que [estão] na vossa mão (Azevedo p. 102 / PDF 148).",
+   "portugues": "vós também, as que estão na vossa mão,"
+  },
+  {
+   "numero": "11",
+   "original": "ⲧⲁⲁⲩ ⲛⲁⲩ ⲛ̄ⲧⲉⲧⲛ̄ϫⲟⲟⲥ ⲛⲏⲧⲛ̄ ϫⲉⲁϣ ⲛ̄",
+   "analise": "ⲧⲁⲁⲩ ⲛⲁⲩ: imperativo de ϯ, dar (Azevedo p. 102 / PDF 148), dai-as a eles. ⲛ̄ⲧⲉⲧⲛ̄ϫⲟⲟⲥ ⲛⲏⲧⲛ̄: conjuntivo, e dizei (Azevedo p. 174 / PDF 220) a vós. ϫⲉⲁϣ ⲛ̄|: abre a fala; que.",
+   "portugues": "dai-as a eles, e dizei a vós [mesmos]: Em que"
+  },
+  {
+   "numero": "12",
+   "original": "ϩⲟⲟⲩ ⲡⲉⲧⲟⲩⲛ̄ⲛⲏⲩ ⲛ̄ⲥⲉϫⲓⲡⲉⲧⲉⲡⲱⲟⲩ",
+   "analise": "ϩⲟⲟⲩ: dia (Azevedo p. 159 / PDF 205). ⲡⲉⲧⲟⲩⲛ̄ⲛⲏⲩ: é que eles vêm (Azevedo p. 25 / PDF 71). ⲛ̄ⲥⲉϫⲓ: conjuntivo, e tomem, recebam (Azevedo p. 169 / PDF 215). ⲡⲉⲧⲉⲡⲱⲟⲩ: o que é deles; Layton, i.e. ⲡⲉⲧⲉ ⲡⲱⲟⲩ ⲡⲉ.",
+   "portugues": "dia é que eles vêm e tomam o que é deles?"
+  },
+  {
+   "numero": "13",
+   "ditos": [
+    "89"
+   ],
+   "original": "ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉⲉⲧⲃⲉⲟⲩ ⲧⲉⲧⲛ̄ⲉⲓⲱⲉ ⲙ̄ⲡⲥⲁ ⲛ",
+   "analise": "ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ϫⲉⲉⲧⲃⲉⲟⲩ: abre a fala; por causa de quê (Azevedo p. 21 / PDF 67). ⲧⲉⲧⲛ̄ⲉⲓⲱⲉ: presente, vós lavais (Azevedo p. 28 / PDF 74). ⲙ̄ⲡⲥⲁ ⲛ|ⲃⲟⲗ: o lado (Azevedo p. 82 / PDF 128) de fora.",
+   "portugues": "(89) Disse Iesous: Por que lavais o lado"
+  },
+  {
+   "numero": "14",
+   "original": "ⲃⲟⲗ ⲙ̄ⲡⲡⲟⲧⲏⲣⲓⲟⲛ ⲧⲉⲧⲛ̄ⲣ̄ⲛⲟⲉⲓ ⲁⲛ ϫⲉ",
+   "analise": "ⲃⲟⲗ: a parte de fora (Azevedo p. 12 / PDF 58). ⲙ̄ⲡⲡⲟⲧⲏⲣⲓⲟⲛ: do copo, grego ποτήριον (Abbott-Smith p. 375 / PDF 389). ⲧⲉⲧⲛ̄ⲣ̄ⲛⲟⲉⲓ ⲁⲛ: presente negativo, não entendeis, grego νοέω (Abbott-Smith p. 303 / PDF 317), com ⲣ̄ auxiliar (Layton, introdução, item 7, p. 10 / PDF 15). ϫⲉ: que.",
+   "portugues": "exterior do copo? Não entendeis que"
+  },
+  {
+   "numero": "15",
+   "original": "ⲡⲉⲛⲧⲁϩⲧⲁⲙⲓⲟ ⲙ̄ⲡⲥⲁ ⲛϩⲟⲩⲛ ⲛ̄ⲧⲟϥ ⲟⲛ",
+   "analise": "ⲡⲉⲛⲧⲁϩⲧⲁⲙⲓⲟ: perfeito relativo (Layton, introdução, item 12, p. 10 / PDF 15), aquele que fez, criou, preparou (Azevedo p. 98 / PDF 144). ⲙ̄ⲡⲥⲁ ⲛϩⲟⲩⲛ: o lado (Azevedo p. 82 / PDF 128) de dentro (Azevedo p. 163 / PDF 209). ⲛ̄ⲧⲟϥ ⲟⲛ: ele também (Azevedo p. 68 / PDF 114).",
+   "portugues": "aquele que fez o lado interior, ele também [é]"
+  },
+  {
+   "numero": "16",
+   "ditos": [
+    "90"
+   ],
+   "original": "ⲡⲉⲛⲧⲁϥⲧⲁⲙⲓⲟ ⲙ̄ⲡⲥⲁ ⲛⲃⲟⲗ · ⲡⲉϫⲉⲓⲏ︤ⲥ︥",
+   "analise": "ⲡⲉⲛⲧⲁϥⲧⲁⲙⲓⲟ: perfeito relativo, aquele que fez (Azevedo p. 98 / PDF 144). ⲙ̄ⲡⲥⲁ ⲛⲃⲟⲗ: o lado (Azevedo p. 82 / PDF 128) de fora (Azevedo p. 12 / PDF 58). ⲡⲉϫⲉⲓⲏ︤ⲥ︥: disse Iesous, com três letras na abreviatura.",
+   "portugues": "aquele que fez o lado exterior? (90) Disse Iesous:"
+  },
+  {
+   "numero": "17",
+   "original": "ϫⲉⲁⲙⲏⲉⲓⲧⲛ̄ ϣⲁⲣⲟⲉⲓ̂ ϫⲉⲟⲩⲭⲣⲏⲥⲧⲟⲥ",
+   "analise": "ϫⲉⲁⲙⲏⲉⲓⲧⲛ̄: abre a fala; imperativo plural de ⲉⲓ, vinde (Azevedo p. 25 / PDF 71). ϣⲁⲣⲟⲉⲓ̂: a mim. ϫⲉⲟⲩⲭⲣⲏⲥⲧⲟⲥ: porque bom, grego χρηστός (Abbott-Smith p. 484 / PDF 498).",
+   "portugues": "Vinde a mim, porque bom"
+  },
+  {
+   "numero": "18",
+   "original": "ⲡⲉ ⲡⲁⲛⲁϩⲃ ⲁⲩⲱ ⲧⲁⲙⲛ︤ⲧ︥ϫⲟⲉⲓⲥ ⲟⲩⲣⲙ̄",
+   "analise": "ⲡⲉ: é. ⲡⲁⲛⲁϩⲃ: o meu jugo (Azevedo p. 64 / PDF 110). ⲁⲩⲱ: e. ⲧⲁⲙⲛ︤ⲧ︥ϫⲟⲉⲓⲥ: o meu senhorio, a condição de senhor (Azevedo p. 172 / PDF 218). ⲟⲩⲣⲙ̄|ⲣⲁϣ ⲧⲉ: é pessoa mansa (Azevedo p. 78 / PDF 124).",
+   "portugues": "é o meu jugo, e o meu senhorio é manso,"
+  },
+  {
+   "numero": "19",
+   "original": "ⲣⲁϣ ⲧⲉ ⲁⲩⲱ ⲧⲉⲧⲛⲁϩⲉ ⲁⲩⲁⲛⲁ{ⲩ}ⲡⲁ⟨ⲩ⟩ⲥⲓⲥ ⲛⲏ",
+   "analise": "ⲣⲁϣ ⲧⲉ: fim de manso, com o verbo ser. ⲁⲩⲱ: e. ⲧⲉⲧⲛⲁϩⲉ: futuro, achareis (Azevedo p. 149 / PDF 195). ⲁⲩⲁⲛⲁ{ⲩ}ⲡⲁ⟨ⲩ⟩ⲥⲓⲥ: um repouso, grego ἀνάπαυσις (Abbott-Smith p. 32 / PDF 46), com letras corrigidas por editor e ⲁ por ⲉ (Layton, introdução, item 18, p. 11 / PDF 16). ⲛⲏ|ⲧⲛ̄: para vós.",
+   "portugues": "e achareis um repouso para vós."
+  },
+  {
+   "numero": "20",
+   "ditos": [
+    "91"
+   ],
+   "original": "ⲧⲛ̄ ⲡⲉϫⲁⲩ ⲛⲁϥ⳿ ϫⲉϫⲟⲟⲥ ⲉⲣⲟⲛ ϫⲉ",
+   "analise": "ⲧⲛ̄: fim de para vós. ⲡⲉϫⲁⲩ ⲛⲁϥ⳿: disseram-lhe. ϫⲉϫⲟⲟⲥ ⲉⲣⲟⲛ: abre a fala; imperativo, dize (Azevedo p. 174 / PDF 220) a nós. ϫⲉ: que, abre o que se diz.",
+   "portugues": "(91) Disseram-lhe: Dize-nos"
+  },
+  {
+   "numero": "21",
+   "original": "ⲛ̄ⲧⲕⲛⲓⲙ ϣⲓⲛⲁ ⲉⲛⲁⲣ̄ⲡⲓⲥⲧⲉⲩⲉ ⲉⲣⲟⲕ⳿ ⲡⲉ",
+   "analise": "ⲛ̄ⲧⲕⲛⲓⲙ: quem és tu. ϣⲓⲛⲁ: grego ἵνα, para que. ⲉⲛⲁⲣ̄ⲡⲓⲥⲧⲉⲩⲉ: futuro, creiamos, grego πιστεύω (Abbott-Smith p. 361 / PDF 375), com ⲣ̄ auxiliar (Layton, introdução, item 7, p. 10 / PDF 15). ⲉⲣⲟⲕ⳿: em ti. ⲡⲉ|ϫⲁϥ: disse.",
+   "portugues": "quem és tu, para que creiamos em ti."
+  },
+  {
+   "numero": "22",
+   "original": "ϫⲁϥ ⲛⲁⲩ ϫⲉⲧⲉⲧⲛ̄ⲣ̄ⲡⲓⲣⲁⲍⲉ ⲙ̄ⲡϩⲟ ⲛ̄ⲧⲡⲉ",
+   "analise": "ϫⲁϥ ⲛⲁⲩ: disse a eles. ϫⲉⲧⲉⲧⲛ̄ⲣ̄ⲡⲓⲣⲁⲍⲉ: abre a fala; presente, pondes à prova, grego πειράζω (Abbott-Smith p. 351 / PDF 365). ⲙ̄ⲡϩⲟ: o rosto, a face (Azevedo p. 157 / PDF 203). ⲛ̄ⲧⲡⲉ: do céu (Azevedo p. 72 / PDF 118).",
+   "portugues": "Disse-lhes: Pondes à prova a face do céu"
+  },
+  {
+   "numero": "23",
+   "original": "ⲙⲛ̄ⲡⲕⲁϩ ⲁⲩⲱ ⲡⲉⲧⲛ̄ⲡⲉⲧⲛ̄ⲙⲧⲟ ⲉⲃⲟⲗ⳿",
+   "analise": "ⲙⲛ̄ⲡⲕⲁϩ: com, e (Azevedo p. 50 / PDF 96) a terra (Azevedo p. 31 / PDF 77). ⲁⲩⲱ: e. ⲡⲉⲧⲛ̄ⲡⲉⲧⲛ̄ⲙⲧⲟ ⲉⲃⲟⲗ⳿: o que [está] na vossa presença, diante de vós (Azevedo p. 54 / PDF 100).",
+   "portugues": "e da terra, e o que está diante de vós"
+  },
+  {
+   "numero": "24",
+   "original": "ⲙ̄ⲡⲉⲧⲛ̄ⲥⲟⲩⲱⲛϥ⳿ ⲁⲩⲱ ⲡⲉⲉⲓⲕⲁⲓⲣⲟⲥ ⲧⲉⲧⲛ̄",
+   "analise": "ⲙ̄ⲡⲉⲧⲛ̄ⲥⲟⲩⲱⲛϥ⳿: perfeito negativo, não o conhecestes (Azevedo p. 91 / PDF 137). ⲁⲩⲱ: e. ⲡⲉⲉⲓⲕⲁⲓⲣⲟⲥ: este tempo, grego καιρός (Abbott-Smith p. 226 / PDF 240). ⲧⲉⲧⲛ̄|: vós.",
+   "portugues": "não o conhecestes, e este tempo"
+  },
+  {
+   "numero": "25",
+   "ditos": [
+    "92"
+   ],
+   "original": "ⲥⲟⲟⲩⲛ ⲁⲛ ⲛ̄ⲣ̄ⲡⲓⲣⲁⲍⲉ ⲙ̄ⲙⲟϥ⳿ ⲡⲉϫⲉ",
+   "analise": "ⲥⲟⲟⲩⲛ ⲁⲛ: presente negativo, não sabeis (Azevedo p. 91 / PDF 137). ⲛ̄ⲣ̄ⲡⲓⲣⲁⲍⲉ ⲙ̄ⲙⲟϥ⳿: pô-lo à prova (Abbott-Smith p. 351 / PDF 365). ⲡⲉϫⲉ|: disse.",
+   "portugues": "não o sabeis pôr à prova. (92) Disse"
+  },
+  {
+   "numero": "26",
+   "original": "ⲓ︤ⲥ︥ ϫⲉϣⲓⲛⲉ ⲁⲩⲱ ⲧⲉⲧⲛⲁϭⲓⲛⲉ ⲁⲗⲗⲁ ⲛⲉ",
+   "analise": "ⲓ︤ⲥ︥: Iesous (Abbott-Smith p. 215 / PDF 229). ϫⲉϣⲓⲛⲉ: abre a fala; imperativo, buscai (Azevedo p. 133 / PDF 179). ⲁⲩⲱ: e. ⲧⲉⲧⲛⲁϭⲓⲛⲉ: futuro, achareis (Azevedo p. 180 / PDF 226). ⲁⲗⲗⲁ: mas (Azevedo p. 3 / PDF 49). ⲛⲉ|ⲧⲁ-: as que.",
+   "portugues": "Iesous: Buscai, e achareis. Mas as [coisas]"
+  },
+  {
+   "numero": "27",
+   "original": "ⲧⲁⲧⲉⲧⲛ̄ϫⲛⲟⲩⲉⲓ ⲉⲣⲟⲟⲩ ⲛ̄ⲛⲓϩⲟⲟⲩ ⲉⲙ̄ⲡⲓ",
+   "analise": "ⲧⲁⲧⲉⲧⲛ̄ϫⲛⲟⲩⲉⲓ ⲉⲣⲟⲟⲩ: perfeito relativo, que me perguntastes (Azevedo p. 171 / PDF 217) a respeito delas. ⲛ̄ⲛⲓϩⲟⲟⲩ: naqueles dias (Azevedo p. 159 / PDF 205), com ⲛⲓ-, demonstrativo afastado (Azevedo p. 73 / PDF 119). ⲉⲙ̄ⲡⲓ|-: circunstancial do perfeito negativo, não tendo eu.",
+   "portugues": "que me perguntastes naqueles dias, não as tendo eu"
+  },
+  {
+   "numero": "28",
+   "original": "ϫⲟⲟⲩ ⲛⲏⲧⲛ̄ ⲙ̄ⲫⲟⲟⲩ ⲉⲧⲙ̄ⲙⲁⲩ ⲧⲉⲛⲟⲩ ⲉ",
+   "analise": "ϫⲟⲟⲩ ⲛⲏⲧⲛ̄: dito (Azevedo p. 174 / PDF 220) a vós, com o objeto as. ⲙ̄ⲫⲟⲟⲩ ⲉⲧⲙ̄ⲙⲁⲩ: naquele dia (Azevedo p. 159 / PDF 205). ⲧⲉⲛⲟⲩ: agora (Azevedo p. 115 / PDF 161). ⲉ|ϩⲛⲁⲓ̈: é da minha vontade.",
+   "portugues": "dito a vós naquele dia, agora"
+  },
+  {
+   "numero": "29",
+   "original": "ϩⲛⲁⲓ̈ ⲉϫⲟⲟⲩ ⲁⲩⲱ ⲧⲉⲧⲛ̄ϣⲓⲛⲉ ⲁⲛ⳿ ⲛ̄ⲥⲱ",
+   "analise": "ϩⲛⲁⲓ̈: ϩⲛⲁ⸗, vontade, desejo; impessoal, agrada, aqui agrada-me (Azevedo p. 157 / PDF 203). ⲉϫⲟⲟⲩ: dizê-las (Azevedo p. 174 / PDF 220). ⲁⲩⲱ: e. ⲧⲉⲧⲛ̄ϣⲓⲛⲉ ⲁⲛ⳿ ⲛ̄ⲥⲱ|ⲟⲩ: presente negativo, não as buscais (Azevedo p. 133 / PDF 179).",
+   "portugues": "me agrada dizê-las, e não as buscais."
+  },
+  {
+   "numero": "30",
+   "ditos": [
+    "93"
+   ],
+   "original_recebido": "ⲟⲩ ϫⲉⲙ̄ⲡⲣ̄ϯⲡⲉⲧⲟⲩⲁⲁⲃ ⲛ̄ⲛⲟⲩϩⲟⲟⲣ⳿ ϫⲉⲕⲁⲥ",
+   "original": "ⲟⲩ ⲙ̄ⲡⲣ̄ϯⲡⲉⲧⲟⲩⲁⲁⲃ ⲛ̄ⲛⲟⲩϩⲟⲟⲣ⳿ ϫⲉⲕⲁⲥ",
+   "analise": "ⲟⲩ: fim de as. ⲙ̄ⲡⲣ̄ϯ: imperativo negativo, não deis (Azevedo p. 102 / PDF 148). ⲡⲉⲧⲟⲩⲁⲁⲃ: o que é santo (Azevedo p. 116 / PDF 162). ⲛ̄ⲛⲟⲩϩⲟⲟⲣ⳿: aos cães, plural de ⲟⲩϩⲟⲣ (Azevedo p. 121 / PDF 167). ϫⲉⲕⲁⲥ: para que.",
+   "portugues": "(93) Não deis o que é santo aos cães, para que"
+  },
+  {
+   "numero": "31",
+   "original": "ⲛⲟⲩⲛⲟϫⲟⲩ ⲉⲧⲕⲟⲡⲣⲓⲁ ⲙ̄ⲡⲣ̄ⲛⲟⲩϫⲉ ⲛⲙ̄",
+   "analise": "ⲛⲟⲩⲛⲟϫⲟⲩ: ⲛ[ⲛ]ⲟⲩ-, futuro terceiro negativo (Azevedo p. 61 / PDF 107), não os lancem (Azevedo p. 65 / PDF 111). ⲉⲧⲕⲟⲡⲣⲓⲁ: ao monte de esterco, grego κοπρία (Abbott-Smith p. 254 / PDF 268). ⲙ̄ⲡⲣ̄ⲛⲟⲩϫⲉ: imperativo negativo, não lanceis (Azevedo p. 65 / PDF 111). ⲛⲙ̄|: as.",
+   "portugues": "não os lancem no monte de esterco. Não lanceis as"
+  },
+  {
+   "numero": "32",
+   "original": "ⲙⲁⲣⲅⲁⲣⲓⲧⲏ̣[ⲥ ⲛ̄]ⲛ̣ⲉϣⲁⲩ ϣⲓⲛⲁ ϫⲉⲛⲟⲩⲁⲁϥ ·",
+   "analise": "ⲙⲁⲣⲅⲁⲣⲓⲧⲏ̣[ⲥ: pérolas, grego μαργαρίτης (Abbott-Smith p. 278 / PDF 292). ⲛ̄]ⲛ̣ⲉϣⲁⲩ: às porcas, plural de ⲉϣⲱ, porca, nome feminino (Azevedo p. 22 / PDF 68). ϣⲓⲛⲁ ϫⲉ: para que. ⲛⲟⲩⲁⲁϥ: futuro terceiro negativo (Azevedo p. 61 / PDF 107), não o façam (Azevedo p. 27 / PDF 73).",
+   "portugues": "pérolas às porcas, para que não o façam"
+  },
+  {
+   "numero": "33",
+   "ditos": [
+    "94"
+   ],
+   "original": "ⲛ̣ⲗ̣ⲁ̣[...] [ⲡⲉϫ]ⲉ̣ⲓⲥ ⲡⲉⲧϣⲓⲛⲉ ϥⲛⲁϭⲓⲛⲉ",
+   "analise": "ⲛ̣ⲗ̣ⲁ̣[...]: palavra perdida depois de ⲗⲁ (nota T48-N12). [ⲡⲉϫ]ⲉ̣ⲓⲥ: disse Iesous, com letras restauradas por editor. ⲡⲉⲧϣⲓⲛⲉ: aquele que busca (Azevedo p. 133 / PDF 179). ϥⲛⲁϭⲓⲛⲉ: futuro, achará (Azevedo p. 180 / PDF 226).",
+   "portugues": "[...]. (94) [Diss]e Iesous: Aquele que busca achará;"
+  },
+  {
+   "numero": "34",
+   "original": "[ⲡⲉⲧⲧⲱϩⲙ ⲉ]ϩ̣ⲟⲩⲛ ⲥⲉⲛⲁⲟⲩⲱⲛ ⲛⲁϥ⳿",
+   "analise": "[ⲡⲉⲧⲧⲱϩⲙ: aquele que bate, de ⲧⲱϩⲙ, chamar, bater (Azevedo p. 110 / PDF 156), restaurado por editor. ⲉ]ϩ̣ⲟⲩⲛ: para dentro (Azevedo p. 163 / PDF 209). ⲥⲉⲛⲁⲟⲩⲱⲛ ⲛⲁϥ⳿: futuro, abrirão (Azevedo p. 118 / PDF 164) para ele.",
+   "portugues": "[aquele que bate para] dentro, abrirão para ele."
+  },
+  {
+   "numero": "35",
+   "ditos": [
+    "95"
+   ],
+   "original": "[ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉ]ⲉ̣ϣⲱⲡⲉ ⲟⲩⲛ̄ⲧⲏⲧⲛ̄ ϩⲟⲙⲧ⳿",
+   "analise": "[ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉ: disse Iesous, restaurado por editor. ]ⲉ̣ϣⲱⲡⲉ: se. ⲟⲩⲛ̄ⲧⲏⲧⲛ̄: tendes (Azevedo p. 115 / PDF 161). ϩⲟⲙⲧ⳿: moedas, dinheiro, cobre (Azevedo p. 158 / PDF 204).",
+   "portugues": "(95) [Disse Iesous:] Se tendes dinheiro,"
+  }
+ ],
+ "diferencas_layton": [
+  "48,30: Dilley imprime ϫⲉⲙ̄ⲡⲣ̄ϯ; em Layton o ϫⲉ faz parte do acréscimo ⟨ⲡⲉϫⲉ ⲓⲥ ϫⲉ⟩ e não está no códice. Conferido na imagem; o copta mostrado é o de Layton, sem o acréscimo.",
+  "48,1: colchetes em lugares diferentes, ⲛⲟⲩ[ⲃⲏ]ⲃ em Dilley e ⲛⲟⲩ[ⲃ]ⲏⲃ em Layton.",
+  "48,19: Dilley corrige no texto, ⲁⲩⲁⲛⲁ{ⲩ}ⲡⲁ⟨ⲩ⟩ⲥⲓⲥ; Layton imprime a letra do códice, ⲁⲩⲁⲛⲁⲩⲡⲁⲥⲓⲥ, depois de uma cruz, e manda corrigir do mesmo modo.",
+  "48,33: Layton dá o tamanho da lacuna depois de ⲗⲁ, duas letras e meia.",
+  "Em várias linhas, diferença só de sinal: pontos sob letras, o ⲛ final escrito por traço, traços sobre letras e apóstrofos."
+ ],
+ "fecho_diferencas": "Em 48,30 fica a forma de Layton, sem o ϫⲉ que não está no códice (F121); nas outras, o texto de Dilley. Nenhuma das outras muda o sentido.",
+ "notas": [
+  {
+   "id": "T48-N01",
+   "linhas": "48,1-2",
+   "texto": "As suas tocas, o seu ninho. O começo da linha está restaurado, com apoio em Mateus 8,20 e Lucas 9,58, que Layton cita. Layton observa que ⲛⲟⲩ, as suas, não pode ser lido ⲛⲉⲩ. Tocas está no plural e ninho no singular, como no copta."
+  },
+  {
+   "id": "T48-N02",
+   "linhas": "48,2-4",
+   "texto": "O filho do homem. A expressão pode ser o título que Iesous dá a si mesmo ou dizer simplesmente o ser humano, e o copta não separa as duas leituras nem tem maiúsculas. A minúscula é provisória, à espera de Walber; em 50,20 a mesma expressão está no plural, filhos do homem. Inclinar a cabeça é deitar a cabeça. Repousar é o verbo de 43,23."
+  },
+  {
+   "id": "T48-N03",
+   "linhas": "48,4-7",
+   "texto": "O corpo que depende de um corpo. ⲁϣⲉ é o estado de pendurar: estar pendurado, estar suspenso, depender (Azevedo p. 28 / PDF 74). O dito 112 (51,10-12) usa o mesmo verbo com carne e alma. Destes dois não diz quais são; podem ser os dois corpos da frase anterior. Miserável é ταλαίπωρος, aflito, infeliz."
+  },
+  {
+   "id": "T48-N04",
+   "linhas": "48,7-10",
+   "texto": "Os anjos vêm a vós com os profetas. ἄγγελος é mensageiro e anjo (Abbott-Smith p. 4 / PDF 18); anjo é a forma já usada em 34,33-34, e mensageiro é possível. ⲙⲛ̄ é com e também e; entre dois nomes seguidos o português usa e (48,23), e aqui, onde os profetas vêm depois do verbo, fica com. O verbo está no presente e pode valer para o futuro. As [coisas] que tendes: o pronome é plural e não diz de que se fala."
+  },
+  {
+   "id": "T48-N05",
+   "linhas": "48,10-12",
+   "texto": "Vós também. Na vossa mão está no singular em copta. Layton lembra a proposta de Leipoldt, com hesitação, de corrigir e dizei, 48,11, para e que eles digam. O texto do códice faz sentido e fica. Dizei a vós [mesmos] é, à letra, dizei a vós. Eles, em 48,12, são os anjos e os profetas."
+  },
+  {
+   "id": "T48-N06",
+   "linhas": "48,13-16",
+   "texto": "O copo. ποτήριον é copo, taça (Abbott-Smith p. 375 / PDF 389). Fez traduz ⲧⲁⲙⲓⲟ, fazer, criar, preparar, que não é o verbo comum de fazer: pode falar do oleiro ou de quem criou o ser humano. [é]: o copta liga ele também e aquele que fez sem verbo."
+  },
+  {
+   "id": "T48-N07",
+   "linhas": "48,17-20",
+   "texto": "Bom é o meu jugo. χρηστός, dito de pessoa, é bondoso, e assim ficou em 45,1; dito de coisa, é bom, útil, agradável (Abbott-Smith p. 484 / PDF 498), e a palavra portuguesa muda por isso. Senhorio é a condição de senhor, o domínio. Manso é, à letra, pessoa mansa. Guillaumont corrige χρηστός para a forma neutra; o sentido não muda."
+  },
+  {
+   "id": "T48-N08",
+   "linhas": "48,19",
+   "texto": "Um repouso. O códice escreve ⲁⲩⲁⲛⲁⲩⲡⲁⲥⲓⲥ, com um ⲩ fora do lugar, e Layton põe uma cruz antes da palavra. Dilley corrige para ⲁⲩⲁⲛⲁⲡⲁⲩⲥⲓⲥ, como Guillaumont, e Layton manda fazer a mesma correção. É a palavra de 42,7-8 e de 43,21. O espaço em branco de 48,20 vem de defeito do papiro."
+  },
+  {
+   "id": "T48-N09",
+   "linhas": "48,20-25",
+   "texto": "Pondes à prova a face do céu e da terra. πειράζω é pôr à prova, testar, tentar (Abbott-Smith p. 351 / PDF 365). Face traduz ϩⲟ, que em 33,11 e 35,30 é o rosto de uma pessoa; aqui é o aspecto do céu e da terra. O que está diante de vós pode ser pessoa ou coisa: o copta usa o masculino, e o português guarda as duas leituras. Este tempo é καιρός, o tempo certo, a ocasião. Creiamos em ti: a pergunta de quem fala não diz quem são eles."
+  },
+  {
+   "id": "T48-N10",
+   "linhas": "48,25-30",
+   "texto": "As [coisas] que me perguntastes. À letra, as [coisas] sobre as quais me perguntastes naqueles dias, sem que eu as tivesse dito a vós naquele dia. O copta passa de dias a dia. Me agrada é ϩⲛⲁ⸗, vontade: é da minha vontade dizê-las."
+  },
+  {
+   "id": "T48-N11",
+   "linhas": "48,30-31",
+   "texto": "Não deis o que é santo aos cães. Em 48,30 Layton acrescenta Disse Iesous no começo do dito 93, entre sinais de que o códice não tem essas palavras; Dilley imprime só o ϫⲉ do acréscimo. O ϫⲉ não está no códice, e o copta mostrado e o português ficam sem ele. Os, em não os lancem, é plural em copta, embora o que é santo esteja no singular. Quem lança são os cães, ou outras pessoas: não os lancem pode valer por não sejam lançados."
+  },
+  {
+   "id": "T48-N12",
+   "linhas": "48,32-33",
+   "texto": "Às porcas, para que não o façam [...]. ⲉϣⲱ é porca, nome feminino (Azevedo p. 22 / PDF 68; também no Coptic Dictionary Online, lema C767), e o copta tem outra palavra para porco, ⲣⲓⲣ. O plural pode valer pelos porcos em geral, como em Mateus 7,6; a tradução guarda o que o dicionário dá. O fim da frase está perdido: depois de ⲗⲁ faltam duas ou três letras. Layton tem a restauração por incerta e lista as propostas: ⲗⲁ[ϫⲧⲉ] (Suarez); ⲗⲁ[ⲁⲩ], nada, que daria não o reduzam a nada (Leipoldt, com hesitação); ⲗⲁ[ⲕϩ] ou ⲗⲁ[ⲕⲙ̄], do próprio Layton, também com hesitação e com apoio no boáirico de Levítico 2,6. Layton nota também que se esperaria os façam, no plural, por serem pérolas. A tradução guarda a lacuna."
+  },
+  {
+   "id": "T48-N13",
+   "linhas": "48,33-35",
+   "texto": "Aquele que bate. As palavras entre colchetes são restauração dos editores; Layton cita Mateus 7,8 e Lucas 11,10, em que a mesma frase tem o verbo bater. ⲧⲱϩⲙ é também o verbo de convidar, em 44,13-30; com para dentro, é bater à porta (Azevedo p. 110 / PDF 156)."
+  },
+  {
+   "id": "T48-N14",
+   "linhas": "48,35",
+   "texto": "Dinheiro. ϩⲟⲙⲧ é cobre, moeda; em copta segue singular na forma e tem pronome plural em 49,2. Layton registra que, depois desta linha, a folha seguinte do códice ficou toda em branco e não foi contada na paginação, e que por isso é possível que falte texto depois de dinheiro."
+  }
+ ],
+ "termos_novos": [
+  "ⲃⲏⲃ, toca",
+  "ⲙⲁϩ, ninho",
+  "ϣⲏⲣⲉ ⲙ̄ⲡⲣⲱⲙⲉ, filho do homem",
+  "ⲣⲓⲕⲉ, inclinar",
+  "ⲁⲡⲉ, cabeça",
+  "ⲧⲁⲗⲁⲓⲡⲱⲣⲟⲥ, miserável",
+  "ⲁϣⲉ, depender",
+  "ⲉⲓⲱⲉ, lavar",
+  "ⲡⲟⲧⲏⲣⲓⲟⲛ, copo",
+  "ⲛⲟⲉⲓ, entender",
+  "ⲧⲁⲙⲓⲟ, fazer",
+  "ⲛⲁϩⲃ, jugo",
+  "ⲙⲛ̄ⲧϫⲟⲉⲓⲥ, senhorio",
+  "ⲣⲙ̄ⲣⲁϣ, manso",
+  "ⲡⲓⲥⲧⲉⲩⲉ, crer",
+  "ⲡⲓⲣⲁⲍⲉ, pôr à prova",
+  "ⲕⲁⲓⲣⲟⲥ, tempo",
+  "ϩⲛⲁ⸗, agradar",
+  "ⲡⲉⲧⲟⲩⲁⲁⲃ, o que é santo",
+  "ⲟⲩϩⲟⲣ, cão",
+  "ⲕⲟⲡⲣⲓⲁ, monte de esterco",
+  "ⲉϣⲱ, porca",
+  "ⲟⲩⲱⲛ, abrir"
+ ]
+}

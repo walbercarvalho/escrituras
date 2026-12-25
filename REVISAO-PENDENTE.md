@@ -1117,3 +1117,14 @@ Material: Pistis Sophia, Códice Askew, texto-base do Coptic Scriptorium conferi
 | ps-15-3 | 15:3 e 15:4, ϩⲙ̅ⲡⲟⲩⲟⲉⲓⲛ | Guerrear na luz, ao pé da letra; as duas traduções de apoio leem contra a luz, e 16:1 diz contra com outra preposição. | [pistis-sophia-015.md, PS15-N04](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-015.md#ps15-n04) | Aberta |
 | ps-15-6 | 15:5 a 15:8, os possessivos e o sujeito de não possam | As suas práticas, os seus mistérios, as suas magias: dos homens, dos anjos ou dos invocados. Quem não pode consumar: os invocados ou os homens. O copta não decide. | [pistis-sophia-015.md, PS15-N07](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-015.md#ps15-n07) | Aberta |
 | ps-15-9 | 15:9, ⲁⲩϫⲱⲕ | E consumaram: a letra do manuscrito. Schmidt manda ler ⲉⲩϫⲱⲕ, consumando (aparato da p. 25, l. 18), como em 15:10 e 16:3. | [pistis-sophia-015.md, PS15-N08](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-015.md#ps15-n08) | Aberta |
+
+## Evangelho de Tomé (NHC II,2), copta, páginas 48 a 51, 25/12/2026
+
+Material: Evangelho de Tomé, Códice II de Nag Hammadi, texto digital de Dilley conferido na imagem de Layton. Dois [?] no texto. A linha 50,9 entra pela letra do códice, sem efeito no português. A linha 51,4-5 não leva [?], porque o português é uma das duas correções de Layton, e entra aqui porque ele marca a passagem como corrompida.
+
+| Identificação | Passagem | O que revisar | Nota da entrega | Estado |
+|---|---|---|---|---|
+| tome-49-4 | 49,4, ⲛ̄ⲥⲁⲉⲓⲣ | Fermento [?]: a forma do códice é, nos dicionários, a da palavra colostro, manteiga; fermento é ⲥⲓⲣ, ⲥⲉⲣⲉ (Azevedo p. 87 / PDF 133; Coptic Dictionary Online C3685). O sentido vem da massa e dos pães. | [tome-49.md, T49-N03](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-49.md#t49-n03) | Aberta |
+| tome-50-9 | 50,9, ⲁⲩⲱ ⲛ̄ϥⲙⲟⲩⲣ | E se cinja: Dilley transcreve ⲁⲩⲱ, Layton não (p. 90 / PDF 95). Conferir na imagem do códice, que não está na pasta; o português não muda. | [tome-50.md, T50-N03](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-50.md#t50-n03) | Aberta |
+| tome-51-5 | 51,4-5, ⲡⲉⲛⲧⲁϩϭⲓⲛⲉ … ⲛ̄ϥⲣ̄ⲣⲙ̄ⲙⲁⲟ | Aquele que achou o mundo e se tornou rico: Layton marca a frase como corrompida e propõe duas correções, aquele que achar e se tornar rico ou aquele que achou e se tornou rico. | [tome-51.md, T51-N03](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-51.md#t51-n03) | Aberta |
+| tome-51-8 | 51,8-10, ⲟⲩⲭ ϩⲟⲧⲓ ⲉⲓ︤ⲥ︥ ϫⲱ ⲙ̄ⲙⲟⲥ | Não é que Iesous diz [?]: pergunta que espera sim ou negação; possivelmente corrompida segundo Layton. | [tome-51.md, T51-N05](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-51.md#t51-n05) | Aberta |

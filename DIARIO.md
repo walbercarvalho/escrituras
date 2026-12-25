@@ -1601,3 +1601,14 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Pendências para Walber: em REVISAO-PENDENTE, sem marca no texto, 14:8, 15:3, 15:5 a 15:8 e 15:9.
 - Não conferido: Petermann (1851), a tradução alemã de Schmidt e o dicionário de Crum, que não estão na pasta; a imagem do códice; MacDermot só pela camada de texto.
 - Tempo real do lote: cerca de 25 minutos (das 0:46 às 1:11). Plano atualizado. Nada enviado ao GitHub.
+
+## 25/12/2026: Evangelho de Tomé, lote 4, páginas 48 a 51 e título final
+
+- Unidades: 48,1 a 51,28, do fim do dito 86 ao 114, com o título (51,27-28); 134 linhas, 53 notas. Arquivos: tome-48.md a tome-51.md e, em _trabalho, dados, análise e ficha de conferência de cada página. O texto inteiro do tratado, 32,10 a 51,28, está em rascunho.
+- Fonte: texto digital de Dilley, conferido em imagem com Layton, p. 84 a 92 / PDF 89 a 97. Seis diferenças de letra (48,30, 49,3, 49,20, 50,3, 50,8 e 51,3) em que o copta mostrado é o de Layton (F121); a de 51,3 muda o sentido: aqueles que ele quer. Em 50,9 Dilley tem ⲁⲩⲱ, e, e Layton não; resta dúvida, e fica a forma de Dilley (F37). Os acréscimos de editor em 48,30, 49,32 e 51,14 não entram no texto.
+- Consultas em imagem: Azevedo e Abbott-Smith, com página nas notas e na análise. Coptic Dictionary Online para três palavras: ϭⲗⲙⲉⲉⲓ, jarro (C7662), que não está no Azevedo nem no Takla; ⲥⲁⲉⲓⲣ (C3685); ⲉϣⲱ (C767).
+- Conferência palavra por palavra: 10, 3, 6 e 4 ⲁⲩⲱ, cada um com o seu "e"; os outros "e" estão explicados nas fichas. Lista por lema antes do leitor (L142). Apoio inglês lido depois do português, sem achar omissão.
+- Leitor independente (Fable 5.2): 20 propostas em tome-48-51-leitor-independente.md, conferidas uma a uma na fonte; resultado na seção 9 de cada ficha. No texto entraram: porcas no lugar de porcos (48,32), não os lancem (48,31), na vossa mão (48,10), [oc]ultou-o (49,4), fez disso (49,5), dei[xa] (50,5), eis[-o] (51,15-16) e o lugar do [?] em 51,8. Nas notas: o aparato de 49,13 e de 50,1, que eu tinha lido mal, e a diferença de 50,9, que eu não tinha visto. Não aceita: tirar no chão de 49,14, porque o Azevedo dá esse sentido (p. 20 / PDF 66).
+- Nome novo: Kaisar (César no leitor). Termos novos no GLOSSARIO.md.
+- Leitores: tome-leitura.html e tome-leitura-fluida.html gerados; os dos outros livros saíram idênticos (L104). A estante passou de 16 para 20 páginas.
+- Pendências para Walber: a forma do nome de Deus (49,30), filho do homem com minúscula ou maiúscula (48,2) e pai e mãe com minúscula ou maiúscula (50,17 e 49,32-50,1). Em REVISAO-PENDENTE: 49,4, 50,9, 51,4-5 e 51,8.
