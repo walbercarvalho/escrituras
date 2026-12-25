@@ -2981,3 +2981,102 @@ Termos:
 | ⲡⲁϣⲉ | pashe | metade | metade | 31:4 | Azevedo p. 76 / PDF 122 | |
 | ⲕⲁⲕⲉ | kake | escuridão | escuridão | 31:4 | Azevedo p. 30 / PDF 76 | Como no Evangelho de Tomé. |
 | ϩⲱϫ | hōj | oprimir | apertar, atormentar, oprimir | 31:6 | Azevedo p. 166 / PDF 212 | Ficar apertado é ⲑⲗⲓⲃⲉ (26:5). |
+
+## Pistis Sophia (Códice Askew), capítulos 32 a 36: propostas, 25/12/2026
+
+Mesmas fontes e convenções das seções anteriores do livro. Azevedo: página impressa = PDF − 46, em imagem; Strong pela camada de texto; Abbott-Smith em imagem; LSJ pelo arquivo e identificador. As formas dos capítulos 1 a 31 valem sem repetição aqui.
+
+Nomes de pessoas e lugares (F10, F12 e F13):
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ⲇⲁⲩⲉⲓⲇ | Daueid | Daueid | Davi, rei de Israel; aqui, o profeta dos salmos | 33:2 | Abbott-Smith p. 98 / PDF 112 | Glosa Davi só na primeira ocorrência do livro. |
+| ⲡⲉⲧⲣⲟⲥ | Petros | Petros | Pedro, discípulo | 36:3 | Abbott-Smith p. 359 / PDF 373 | Como no Evangelho de Tomé. |
+| ⲓ̅ⲏ̅ⲗ̅ | Israēl (abreviado) | Israel | Israel | 33:7 | Abbott-Smith p. 219 / PDF 233; Azevedo p. 29 / PDF 75 | No copta, com artigo. |
+| ⲥⲓⲱⲛ | Siōn | Sion | Sião, o monte e a cidade de Jerusalém | 33:18 | Abbott-Smith p. 407 / PDF 421 | PS33-N24. |
+| ϯⲟⲩⲇⲁⲓⲁ, ⲓ̈ⲟⲩⲇⲁⲓⲁ | Ioudaia | Ioudaia | Judeia | 33:18 | Abbott-Smith p. 218 / PDF 232 | ϯ junta o artigo ⲧ e o ⲓ̈ do nome. |
+
+Termos:
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Página do dicionário | Observação |
+|---|---|---|---|---|---|---|
+| ⲙⲉⲧⲁⲛⲟⲓⲁ, ⲙⲉⲧⲁⲛⲟⲓ̈ | metanoia, metanoi | arrependimento; arrepender-se | mudar de pensamento, arrepender-se | 32:1; 32:14 | Azevedo p. 47 / PDF 93; Strong 3341 e 3340 / PDF 304 e 303 | É também o texto que ela diz (PS32-N01). |
+| ⲡⲓⲥⲧⲉⲩⲉ | pisteue | crer | ter fé, crer | 32:1 | Strong 4100 / PDF 380 | Ao lado de confiar (ⲛⲁϩⲧⲉ), PS32-N02. |
+| ⲛⲁϩⲧⲉ | nahte | confiar | crer, confiar | 32:5 | Azevedo p. 59 / PDF 105 | O copta; crer fica para o grego. |
+| ⲃⲟⲏⲑⲓⲁ, ⲃⲟⲏⲑⲓ, ⲃⲟⲏⲑⲟⲥ | boēthia, boēthi, boēthos | auxílio; auxiliar; auxiliador | ajuda, socorro | 32:5; 36:14 | Strong 996 e 998 / PDF 93; LSJ arquivo 2, n20213 |  |
+| ϫⲓⲛϭⲟⲛⲥ̅ | jinchons | violência | violência, injustiça | 32:5 | Azevedo p. 182 / PDF 228 | Em uma violência, com o artigo do copta. |
+| ⲙⲛ̅ⲧⲃⲁⲗ-ϩⲏⲧ | mntbal-hēt | simplicidade | coração aberto, sem malícia | 32:6 | Azevedo p. 152 / PDF 198 | PS32-N07. |
+| ϣⲱⲱⲧ | shōōt | ter falta | cortar; faltar, carecer | 32:6 | Azevedo p. 141 / PDF 187 | PS32-N08. |
+| ⲁⲫⲟⲣⲙⲏ | aphormē | ocasião | ponto de partida, ocasião, pretexto | 32:6 | Strong 874 / PDF 82; LSJ arquivo 1, n18460 | PS32-N09. |
+| ⲗⲟⲉⲓϭⲉ | loeiche | motivo | causa, razão, desculpa | 32:6 | Azevedo p. 42 / PDF 88 | Em 20:4, pretexto [?]. |
+| ϣⲓⲡⲉ, ϫⲓ-ϣⲓⲡⲉ | shipe, ji-shipe | vergonha; envergonhar-se | ter vergonha | 32:6; 33:6 | Azevedo p. 133 / PDF 179 |  |
+| ϩⲱⲃⲥ̅ | hōbs | cobrir | cobrir, vestir | 32:6 | Azevedo p. 164 / PDF 210 |  |
+| ⲣ̅-ϣⲙ̅ⲙⲟ | r-shmmo | tornar-se estranho | ser estrangeiro, afastar-se | 32:6 | Azevedo p. 135 / PDF 181 |  |
+| ⲕⲱϩ | kōh | zelo; ter zelo | ciúme, inveja, zelo | 32:6; 33:8 | Azevedo p. 39 / PDF 85 | PS32-N10. |
+| ⲙⲁ ⲛ̅ϣⲱⲡⲉ | ma nshōpe | morada | lugar de estar | 32:6 | Azevedo p. 140 / PDF 186 |  |
+| ⲕⲱⲙϣ̅ | kōmsh | zombar | zombar, ridicularizar | 32:6 | Azevedo p. 37 / PDF 83 |  |
+| ⲥⲕⲱⲡⲧⲉ | skōpte | escarnecer | zombar | 32:7 | LSJ arquivo 21, n95432 | Grego; zombar é o copta. |
+| ⲥⲱⲃⲉ | sōbe | rir de | rir, zombar | 35:4 | Azevedo p. 94 / PDF 140 |  |
+| ⲛⲁ | na | piedade | ter piedade; misericórdia | 32:9 | Azevedo p. 57 / PDF 103 | ⲁⲧⲛⲁ, sem piedade (35:5). |
+| ⲙⲛ̅ⲧⲛⲁⲏⲧ | mntnaēt | misericórdia | piedade, caridade | 32:10 | Azevedo p. 57 / PDF 103 | ⲛⲁⲏⲧ já era misericordioso (6:6). |
+| ⲱⲙⲥ̅ | ōms | afundar | afundar, submergir | 32:9 | Azevedo p. 125 / PDF 171 | Com e sem objeto. |
+| ϩⲱϣ, ϩⲏϣ | hōsh, hēsh | angústia; estar angustiado | afligir; aflição | 32:10 | Azevedo p. 166 / PDF 212 | Oprimir fica para ϩⲱϫ (31:6). |
+| ϫⲟ | jo | lançar [?] | semear, plantar; gastar, enviar, lançar | 32:10; 32:13 | Azevedo p. 171 / PDF 217 | Dois verbetes; dúvida aberta (PS32-N14). |
+| ⲭⲣⲱ | chrō | tratar | usar, agir com alguém | 32:10 | Strong 5530 / PDF 527 |  |
+| ϭⲟⲣϭⲥ̅ | chorchs | cilada | laço, emboscada; presa | 32:12 | Azevedo p. 184 / PDF 230 | Nome do verbo de 30:9. |
+| ϭⲗⲟⲙⲗⲙ̅ | chlomlm | enredar-se | torcer-se, enredar-se | 32:12 | Azevedo p. 180 / PDF 226 |  |
+| ⲧⲟⲩⲉⲓⲟ, ⲧⲱⲱⲃⲉ | toueio, tōōbe | retribuir; retribuição | devolver, pagar | 32:12; 33:14 | Azevedo p. 106 / PDF 152, p. 109 / PDF 155 | ⲧⲟⲩⲉⲓⲟ é também afastar (PS32-N18). |
+| ⲥⲕⲁⲛⲇⲁⲗⲓⲍⲉ, ⲥⲕⲁⲛⲇⲁⲗⲟⲛ | skandalize, skandalon | tropeçar; tropeço | fazer cair, armadilha | 32:12; 33:14 | Azevedo p. 87 / PDF 133; Strong 4624 e 4625 / PDF 433 |  |
+| ϫⲓ-ⲕⲃⲁ | ji-kba | vingança | vingar, vingança | 32:13 | Azevedo p. 32 / PDF 78 | PS32-N19. |
+| ϩⲁⲡ | hap | julgamento | juízo, sentença | 32:13 | Azevedo p. 147 / PDF 193 |  |
+| ⲁⲥⲉⲃⲏⲥ | asebēs | ímpio | irreverente, ímpio | 32:13 | Strong 765 / PDF 71 |  |
+| ⲑⲃ̅ⲃⲓⲟ | thbbio | humilhar; humilhação | tornar humilde | 32:13 | Azevedo p. 111 / PDF 157 |  |
+| ⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ, ⲇⲓⲕⲁⲓⲟⲥ | dikaiosynē, dikaios | justiça; justo | retidão, justiça | 32:14; 33:17 | Strong 1343 e 1342 / PDF 126 |  |
+| ⲕⲗⲏⲣⲟⲥ, ⲕⲗⲏⲣⲟⲛⲟⲙⲓ | klēros, klēronomi | porção; herdar | sorte, porção; herdar | 32:14; 32:16 | Strong 2819 e 2816 / PDF 265 e 264 | Parte fica para ⲙⲉⲣⲟⲥ. |
+| ϩⲩⲙⲛⲟⲥ | hymnos | hino | hino | 32:14 | Strong 5215 / PDF 495 |  |
+| ⲣ̅-ⲁⲛⲁ⸗ | r-ana | agradar | agradar | 32:14 | Azevedo p. 4 / PDF 50 |  |
+| ⲥⲙⲟⲩ | smou | bendizer; bênção | bendizer, louvar | 32:16; 33:18 | Azevedo p. 89 / PDF 135 |  |
+| ⲡⲛⲟⲩⲧⲉ | pnoute | Deus | deus | 32:16 | Azevedo p. 63 / PDF 109 | Maiúscula provisória, à espera de Walber; minúscula em deus Authades, o deus delas e um deus de proteção (PS32-N27). |
+| ⲯⲁⲗⲙⲟⲥ, ⲯⲁⲗⲗⲉ | psalmos, psalle | salmo; cantar | tocar, cantar | 33:2; 33:8 | Strong 5568 e 5567 / PDF 532; LSJ arquivo 26, n115310 |  |
+| ⲛⲏⲫⲉ | nēphe | deixar sóbrio | estar sóbrio | 33:2 | Strong 3525 / PDF 321; LSJ arquivo 14, n70813 | PS33-N02. |
+| ⲧⲟⲩϫⲟ | toujo | livrar | salvar, livrar | 33:2 | Azevedo p. 107 / PDF 153 | No Evangelho de Tomé, salvar; aqui vem ao lado de ⲛⲟⲩϩⲙ̅ (PS33-N15). |
+| ⲧⲱⲗⲥ̅ | tōls | atolar-se | prender-se, afundar | 33:3 | Azevedo p. 108 / PDF 154 |  |
+| ⲗⲟⲓϩⲉ, ⲟⲙⲉ | loihe, ome | lodo; barro | lama | 33:3; 33:10 | Azevedo p. 42 / PDF 88, p. 68 / PDF 114 |  |
+| ⲛⲟⲩⲛ | noun | abismo | abismo, profundeza | 33:3 | Azevedo p. 63 / PDF 109 |  |
+| ϣⲱⲕ, ϣⲓⲕ | shōk, shik | fundo; profundeza | cavar fundo, ser fundo | 33:4; 33:10 | Azevedo p. 139 / PDF 185, p. 133 / PDF 179 | 33:4 é leitura corrigida [?] (PS33-N05). |
+| ϩⲁⲧⲏⲩ, ⲃⲉⲣⲱ | hatēu, berō | redemoinho [de vento, de águas] | redemoinho | 33:4; 33:10 | Azevedo p. 102 / PDF 148, p. 11 / PDF 57 | O segundo vem com ⲙ̅ⲙⲟⲟⲩ, de águas. |
+| ϫⲓ-ϣⲕⲁⲕ ⲉⲃⲟⲗ | ji-shkak ebol | gritar | gritar | 33:4 | Azevedo p. 134 / PDF 180 | Clamar fica para ⲱϣ ⲉⲃⲟⲗ. |
+| ⲕⲱ ⲛ̅ ϩⲧⲏ⸗ | kō n-htē | pôr o coração em | confiar em | 33:4 | Azevedo p. 152 / PDF 198 |  |
+| ⲙⲛ̅ⲧⲁⲧϩⲏⲧ | mntathēt | insensatez | falta de entendimento | 33:6 | Azevedo p. 152 / PDF 198 |  |
+| ϩⲩⲡⲟⲙⲓⲛⲉ, ϩⲩⲡⲟⲙⲟⲛⲏ | hypomine, hypomonē | perseverar à espera de; perseverança | ficar firme, aguentar | 33:6; 36:12 | Azevedo p. 162 / PDF 208; Strong 5278 e 5281 / PDF 502 | PS33-N08. |
+| ⲟⲩⲱⲗⲥ̅ | ouōls | abater; abatimento | humilhar, curvar | 33:7 | Azevedo p. 118 / PDF 164 |  |
+| ⲛⲟϭⲛⲉϭ | nochnech | insultar; insulto | censurar, zombar | 33:8 | Azevedo p. 62 / PDF 108 | PS33-N09. |
+| ⲕⲱⲗϫ̅ | kōlj | curvar | dobrar, curvar | 33:8 | Azevedo p. 37 / PDF 83 |  |
+| ϫⲓ ⲛ̅ ϩⲣⲁ⸗ | ji nhra | entreter-se com [?] | divertir-se, conversar; gritar | 33:8 | Azevedo p. 157 / PDF 203, p. 161 / PDF 207 | PS33-N12. |
+| ⲭⲣⲏⲥⲧⲟⲥ | chrēstos | bondoso | útil, bom, bondoso | 33:11 | Strong 5543 / PDF 529; LSJ arquivo 25, n114706 | Boa fica para ⲛⲁⲛⲟⲩ- (32:10). |
+| ⲥⲱⲧⲉ | sōte | resgatar | resgatar, remir | 33:12 | Azevedo p. 95 / PDF 141 |  |
+| ⲧⲁⲗⲁⲓⲡⲱⲣⲓⲁ | talaipōria | miséria | miséria, aflição | 33:13 | Strong 5004 / PDF 472; LSJ arquivo 22, n102216 |  |
+| ⲥⲟⲗⲥⲗ̅ | solsl | consolar | consolar, animar | 33:14 | Azevedo p. 90 / PDF 136 |  |
+| ⲡⲁϣ | pash | armadilha | laço, armadilha | 33:14 | Azevedo p. 71 / PDF 117 |  |
+| ⲟⲣⲅⲏ, ϭⲱⲛⲧ̅ | orgē, chōnt | cólera; ira | ira | 33:15; 32:6 | Strong 3709 / PDF 339; Azevedo p. 184 / PDF 230 | PS33-N19; irar-se em 24:2. |
+| ⲡⲁⲧⲁⲥⲥⲉ, ⲥⲁϣ | patasse, sash | ferir; ferida | bater, golpe | 33:16; 33:17 | Strong 3960 / PDF 366; Azevedo p. 96 / PDF 142 |  |
+| ⲁⲛⲟⲙⲓⲁ, ⲡⲁⲣⲁⲛⲟⲙⲟⲥ | anomia, paranomos | transgressão; transgressor | falta de lei; fora da lei | 33:17; 36:12 | Azevedo p. 5 / PDF 51, p. 71 / PDF 117 | ⲁⲛⲟⲙⲟⲛ é sem lei (18:7). |
+| ϩⲱⲇⲏ, ⲉⲩⲫⲣⲁⲛⲉ | hōdē, euphrane | cântico; regozijar-se | canto; alegrar-se | 33:18 | Strong 5603 e 2165 / PDF 536 e 203 | Alegrar-se fica para ⲣⲁϣⲉ. |
+| ⲉⲓⲛⲉ | eine | grilhão | corrente, algema | 33:18 | Azevedo p. 26 / PDF 72 | PS33-N23. |
+| ⲥⲡⲉⲣⲙⲁ | sperma | semente | semente, descendência | 33:18 | Azevedo p. 92 / PDF 138; Strong 4690 / PDF 439 |  |
+| ⲙⲁⲕⲁⲣⲓⲍⲉ, ⲅⲉⲛⲉⲁ | makarize, genea | chamar bem-aventurado; geração | declarar feliz; geração | 34:2 | Strong 3106 e 1074 / PDF 291 e 100 |  |
+| ⲣⲓⲕⲉ | rike | inclinar | dobrar, inclinar | 35:4 | Azevedo p. 79 / PDF 125 |  |
+| ⲣⲟⲉⲓⲥ, ϩⲁⲣⲉϩ | roeis, hareh | vigiar | vigiar, guardar | 35:4; 36:14 | Azevedo p. 80 / PDF 126, p. 147 / PDF 193 | ϩⲁⲣⲉϩ é guardar em outros lugares (PS36-N12). |
+| ⲁⲙⲁϩⲧⲉ | amahte | agarrar; fechar; possuir | segurar, prender, dominar | 35:4; 33:10; 33:18 | Azevedo p. 3 / PDF 49 | Varia com o complemento: a pessoa, a boca, a terra. |
+| ⲙⲛ̅ⲧⲁⲧϭⲟⲙ | mntatchom | falta de força | falta de força, fraqueza | 35:6 | Azevedo p. 181 / PDF 227 | Nome de ficar sem força (26:1). |
+| ϭⲱⲱⲗⲉ | chōōle | vestir-se | vestir, cobrir | 35:6 | Azevedo p. 185 / PDF 231 | PS35-N08. |
+| ⲃⲣ̅ⲃⲣ̅ | brbr | ferver | ferver | 36:5 | Azevedo p. 13 / PDF 59 |  |
+| ⲛⲟⲏⲙⲁ | noēma | pensamento | pensamento, sentido | 36:7 | Strong 3540 / PDF 322; LSJ arquivo 14, n70911 | PS36-N04. |
+| ⲛⲁϣⲧⲉ, ⲧⲁϫⲣⲟ | nashte, tajro | proteção; firmeza, firmar | força, proteção; firmar | 36:12 | Azevedo p. 65 / PDF 111, p. 100 / PDF 146 |  |
+| ⲙⲁ ⲙ̅ⲡⲱⲧ | ma mpōt | lugar de refúgio | lugar para onde fugir | 36:12 | Azevedo p. 75 / PDF 121 | PS36-N08. |
+| ⲣⲉϥⲣ̅-ⲛⲟⲃⲉ | refr-nobe | pecador | pecador | 36:12 | Azevedo p. 61 / PDF 107 |  |
+| ϩⲉⲗⲡⲓⲥ | helpis | esperança | esperança | 36:12 | Azevedo p. 150 / PDF 196; Strong 1680 / PDF 157 |  |
+| ⲣ̅-ⲡⲙⲉⲉⲩⲉ | r-pmeeue | lembrança | lembrar-se; lembrança | 36:13 | Azevedo p. 47 / PDF 93 |  |
+| ⲥⲟϭ | soch | tolo | tolo | 36:13 | Azevedo p. 91 / PDF 137 | PS36-N11. |
+| ϫⲓ-ϣⲟϫⲛⲉ | ji-shojne | tomar conselho | aconselhar-se | 36:14 | Azevedo p. 137 / PDF 183 |  |
+| ⲇⲓⲁⲃⲁⲗⲗⲉ | diaballe | caluniar | acusar, caluniar | 36:14 | Strong 1225 / PDF 114; LSJ arquivo 4, n24523 |  |

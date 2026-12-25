@@ -1,0 +1,30 @@
+# Pistis Sophia, capítulo 34: rascunho de trabalho (português, análise, notas, trocas).
+# O copta de cada frase vem de fonte/cap-034.txt; montar.py junta tudo em pistis-sophia-034-dados.json.
+# Marcas: "=== ref" abre a frase; "PT:" português; "AN:" análise; "%%%" troca F37; "+++" diferença não trocada;
+# "### id | frases | texto" nota; "***" termo novo.
+
+=== 34:1
+PT: Aconteceu, pois, quando Mariham acabou de dizer estas palavras a Iesous (ⲓ̅ⲥ̅, Jesus) no meio dos discípulos, disse-lhe: Meu senhor, esta é a solução do mistério do arrependimento da Pistis Sophia.
+AN: ⲁⲥϣⲱⲡⲉ ϭⲉ ⲛ̅ⲧⲉⲣⲉⲙⲁⲣⲓϩⲁⲙ ⲟⲩⲱ ⲉⲥϫⲱ ⲛ̅ⲛⲉⲓ̈ϣⲁϫⲉ ⲉⲓ̅ⲥ̅: aconteceu, pois, temporal com sujeito nominal, de ⲟⲩⲱ (Azevedo p. 117 / PDF 163: to cease, finish) com circunstancial (8:1): quando Mariham acabou de dizer estas palavras a Iesous. ϩⲛ̅ⲧⲙⲏⲧⲉ ⲛ̅ⲙ̅ⲙⲁⲑⲏⲧⲏⲥ: no meio dos discípulos. ⲡⲉϫⲁⲥ ⲛⲁϥ: disse-lhe. ϫⲉⲡⲁϫⲟⲉⲓⲥ: meu senhor. ⲡⲁⲓ̈ ⲡⲉ ⲡⲃⲱⲗ ⲙ̅ⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲛ̅ⲧⲙⲉⲧⲁⲛⲟⲓⲁ ⲛ̅ⲧⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ: na forma do impresso, oração nominal, com ⲃⲱⲗ, solução (10:2), e μετάνοια (32:1): esta é a solução do mistério do arrependimento da Pistis Sophia.
+
+=== 34:2
+PT: Aconteceu, pois, quando Iesous ouviu Mariham dizendo estas palavras, disse-lhe: Muito bem, Mariham, a bem-aventurada, a plenitude, ou a plenitude toda bem-aventurada, esta que chamarão bem-aventurada em toda geração.
+AN: ⲁⲥϣⲱⲡⲉ ϭⲉ ⲛ̅ⲧⲉⲣⲉⲓ̅ⲥ̅ ⲥⲱⲧⲙ̅ ⲉⲙⲁⲣⲓϩⲁⲙ ⲉⲥϫⲱ ⲛ̅ⲛⲉⲓ̈ϣⲁϫⲉ: aconteceu, pois, temporal com sujeito nominal e circunstancial, 3ª f. sing.: quando Iesous ouviu Mariham dizendo estas palavras. ⲡⲉϫⲁϥ ⲛⲁⲥ: disse-lhe. ϫⲉⲉⲩⲅⲉ ⲙⲁⲣⲓϩⲁⲙ ⲧⲙⲁⲕⲁⲣⲓⲁ: o grego εὖγε (19:1) e μακαρία com artigo (17:4): muito bem, Mariham, a bem-aventurada. ⲧⲉ ⲡⲗⲏⲣⲱⲙⲁ: πλήρωμα (1:48) com o artigo feminino ⲧⲉ: a plenitude. ⲏ̀ ⲧⲡⲁⲛⲙⲁⲕⲁⲣⲓⲟⲥ ⲙ̅ⲡⲗⲏⲣⲱⲙⲁ: ou, com artigo feminino e um composto grego de πᾶς, todo, e μακάριος (Strong 3107, PDF 291: supremely blest, fortunate), como qualidade de πλήρωμα: ou a plenitude toda bem-aventurada. ⲧⲁⲓ̈ ⲉⲧⲟⲩⲛⲁⲙⲁⲕⲁⲣⲓⲍⲉ ⲙ̅ⲙⲟⲥ ϩⲛ̅ⲅⲉⲛⲉⲁ ⲛⲓⲙ: relativo do futuro, 3ª pl. sem sujeito dito, do grego μακαρίζω (Strong 3106, PDF 291: to beatify, pronounce fortunate; LSJ arquivo 13, n64584: bless, pronounce happy), com γενεά (Strong 1074, PDF 100: a generation, age): esta que chamarão bem-aventurada em toda geração.
+
+# Trocas F37: ref | esqueleto da forma recebida (letras sem traços) | forma de trabalho | onde está no impresso | motivo
+%%% 34:1 | ⲡⲃⲱⲻⲙⲩⲥⲧⲏⲣⲓⲟⲛ | ⲡⲃⲱⲗ ⲙ̅ⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ | Schmidt p. 56, l. 8 (PDF 132), ampliada | O impresso tem ⲡⲃⲱⲗ ⟨ⲙ̅ⲡ⟩ⲙⲩⲥⲧⲏⲣⲓⲟⲛ. Aparato da linha 8: no manuscrito, ⲙ̅ⲡ está em letra pequena na margem direita, com um sinal na esquerda. A fonte digital pôs um sinal no lugar das letras ⲗ ⲙ̅ⲡ. A frase é a de 36:7: ⲡⲃⲱⲗ ⲙ̅ⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ.
+
+# Diferenças entre a fonte digital e Schmidt que não viraram troca
++++ 34:1 e 34:2: o sinal Ⲍ da fonte digital é, no impresso, um sinal de começo de seção; não é letra do texto.
++++ Pontos, apóstrofos, traços por cima das letras e divisão das palavras: diferem como no capítulo 1 (convenções de edição); fica a fonte digital. A pontuação do português é da tradução.
++++ Marcas de página do códice: pelo impresso, a página ⲛⲅ começa na p. 56, l. 10, em 34:2. As marcas {AQ} da fonte digital são aproximadas.
++++ Não conferido: se cada diferença vem da edição de Petermann (1851), da cópia do Marcion Project ou de emenda de Schmidt. Petermann não foi aberto.
+
+# Notas
+### PS34-N01 | 34:1 | A solução do mistério. A mesma palavra de 10:2: desatar, soltar, e daí solução, interpretação. No capítulo 33 Maria citou o salmo, e é ele a solução daquilo que a Pistis Sophia disse.
+### PS34-N02 | 34:2 | A plenitude. A palavra grega leva aqui o artigo feminino, porque fala de Mariham. Em 19:1 Iesous já tinha dito que ela será plenitude de todas as plenitudes. O ou está na fonte: são dois modos de dizer a mesma coisa.
+### PS34-N03 | 34:2 | Chamarão bem-aventurada. O copta não diz quem chamará.
+
+# Termos novos
+*** chamar bem-aventurado (ⲙⲁⲕⲁⲣⲓⲍⲉ)
+*** geração (ⲅⲉⲛⲉⲁ)

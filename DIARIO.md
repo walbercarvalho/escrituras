@@ -1693,3 +1693,18 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Pendências para Walber: em REVISAO-PENDENTE, 31:3, com marca no texto; 27:6, 29:3, 29:4 e 31:4, sem marca.
 - Não conferido: Petermann (1851), a tradução alemã de Schmidt e o dicionário de Crum, que não estão na pasta; a imagem do códice; MacDermot só pela camada de texto.
 - Tempo real do lote: cerca de 35 minutos (das 8:41 às 9:15). Plano atualizado. Nada enviado ao GitHub: a ordem da F134 valeu só para o envio até o capítulo 26.
+
+## 25/12/2026: Pistis Sophia, lote 8, capítulos 32 a 36
+
+- Unidades: 32:1 a 36:16; 16, 18, 2, 7 e 16 frases (59), 1.512 palavras, 78 notas. Arquivos: pistis-sophia-032.md a pistis-sophia-036.md e, em _trabalho, rascunho, cabeçalho, dados, análise, avisos e ficha de conferência de cada capítulo. O montar.py termina com 0 avisos nos cinco.
+- Fonte: texto digital do Coptic Scriptorium, conferido na imagem de Schmidt (Brill), p. 46, l. 22, a p. 60, l. 4 / PDF 112 a 140, com o aparato. Dezesseis trocas de leitura (F37): seis no capítulo 32, cinco no 33, uma no 34 e quatro no 35. Os cinco capítulos foram lidos inteiros contra o impresso, palavra por palavra, antes da tradução.
+- Consultas: Azevedo em imagem, com a página de cada verbete na análise e nas notas; Abbott-Smith em imagem para Davi, Pedro, Sião, Judeia e Israel; Strong pela camada de texto; LSJ por arquivo e identificador (fonte/lsj-032-036.txt).
+- Salmos: os capítulos 33 e 36 trazem em copta os salmos 68 e 70 da Bíblia grega (69 e 71 nas Bíblias que seguem o hebraico). A tradução segue o copta do manuscrito e não foi acertada com a Septuaginta nem com Almeida; algumas notas apontam onde o copta se afasta da forma conhecida, sem comparação sistemática.
+- Conferência palavra por palavra: 56, 17, 0, 16 e 7 ⲁⲩⲱ (96), cada um com o seu "e". As remissões foram tiradas por script e lidas pelo sentido: cerca de quinze apontavam para a frase errada e foram corrigidas (L153).
+- Apoio inglês (MacDermot pela camada de texto e o inglês da fonte digital), lido depois do português: nenhuma omissão.
+- Leitor independente (um agente, cerca de 9 minutos): 22 propostas em pistis-sophia-032-036-leitor-independente.md, todas conferidas e aceitas, uma com outra redação. No texto mudaram catorze frases; as que pesam no sentido: 35:4, tirar toda a minha luz de mim (e não a luz que está em mim) e ela abandonou o seu mistério; 33:13, és tu que conheces; 33:7, senhor das forças passa a abrir o pedido seguinte; 36:9, profetizou a respeito dela. O leitor conferiu de novo na imagem as 16 trocas e não achou outra diferença; das páginas do Azevedo citadas, abriu 14, e as glosas conferem.
+- Nomes novos: Daueid, Petros, Israel, Sion e Ioudaia, na tabela pistis-sophia.tsv. Termos novos no GLOSSARIO.md.
+- Leitores: pistis-sophia-leitura.html e pistis-sophia-leitura-fluida.html gerados com os trinta e seis capítulos; estante gerada de novo.
+- Pendências para Walber: Deus com maiúscula ou minúscula na Pistis Sophia (PS32-N27; a F129 decidiu só o Evangelho de Tomé); e, em REVISAO-PENDENTE, 32:10, 33:4, 33:8 e 35:4, com marca no texto; sem marca, 33:17 e 36:9.
+- Não conferido: Petermann (1851), a tradução alemã de Schmidt, o dicionário de Crum e a edição da Septuaginta para os dois salmos; a imagem do códice; MacDermot só pela camada de texto.
+- Tempo real do lote: cerca de 45 minutos (das 9:20 às 10:05). Plano atualizado. Nada enviado ao GitHub: a ordem da F134 valeu só para o envio até o capítulo 26.

@@ -1164,3 +1164,16 @@ Material: Pistis Sophia, Códice Askew, texto-base do Coptic Scriptorium conferi
 | ps-29-3 | 29:3, 30:5, 30:7, 30:9 e 31:2, ⲁⲩⲑⲁⲇⲏⲥ | Authades como nome próprio, escolha do agente; em algumas frases pode ser só o adjetivo, arrogante. | [pistis-sophia-029.md, PS29-N04](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-029.md#ps29-n04) | Aberta |
 | ps-29-4 | 29:4, ⲡⲉⲩⲥⲱⲣ ⲉⲃⲟⲗ | A sua extensão: dos de tríplice poder, destas mesmas [coisas] ou das emissões. | [pistis-sophia-029.md, PS29-N06](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-029.md#ps29-n06) | Aberta |
 | ps-31-4 | 31:4, ⲁⲥϣⲱⲡⲉ ⲛ̅ⲟⲩⲁⲣⲭⲱⲛ | Tornou-se um arconte de face de leão: a matéria da Sophia ou a grande força. | [pistis-sophia-031.md, PS31-N09](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-031.md#ps31-n09) | Aberta |
+
+## Pistis Sophia (Códice Askew), capítulos 32 a 36, 25/12/2026
+
+Material: Pistis Sophia, Códice Askew, texto-base do Coptic Scriptorium conferido na imagem de Schmidt (F114). Capítulos 32 a 36 em rascunho conferido e relido por leitor independente. Cinco marcas [?] no texto, em quatro palavras; as duas últimas linhas são de leitura, sem marca.
+
+| Identificação | Passagem | O que revisar | Nota da entrega | Estado |
+|---|---|---|---|---|
+| ps-32-10 | 32:10 e 32:13, ϫⲟ | Os que me lançaram [?] em todos estes males: o dicionário tem dois verbos com a mesma escrita, semear e lançar, enviar. | [pistis-sophia-032.md, PS32-N14](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-032.md#ps32-n14) | Aberta |
+| ps-33-4 | 33:4, ⲛⲉϫⲏⲕ | Os [lugares] fundos [?] do mar: a forma do manuscrito não está no dicionário; a tradução segue a leitura de Schmidt, ⲛⲉⲧϣⲏⲕ (aparato da p. 53, l. 2). | [pistis-sophia-033.md, PS33-N05](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-033.md#ps33-n05) | Aberta |
+| ps-33-8 | 33:8, ϫⲓ ⲛ̅ϩⲣⲁⲩ | Entretinham-se comigo [?]: divertir-se à custa dele, falar dele ou gritar contra ele. | [pistis-sophia-033.md, PS33-N12](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-033.md#ps33-n12) | Aberta |
+| ps-35-4 | 35:4, ⲕⲁⲁⲧ | A luz me [?] deixou para trás: o manuscrito tem me, e Schmidt manda ler a (aparato da p. 57, l. 25). | [pistis-sophia-035.md, PS35-N07](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-035.md#ps35-n07) | Aberta |
+| ps-33-17 | 33:17, ⲁⲩⲟⲩⲉϩ | Acrescentaram uma transgressão: no manuscrito são os perseguidores; Schmidt pensa, com talvez, em um pedido a Deus: acrescenta. | [pistis-sophia-033.md, PS33-N20](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-033.md#ps33-n20) | Aberta |
+| ps-36-9 | 36:9, ϩⲁⲣⲟⲥ | Profetizou a respeito dela: a Pistis Sophia, como em 33:2, ou o arrependimento, que é feminino em copta. | [pistis-sophia-036.md, PS36-N05](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-036.md#ps36-n05) | Aberta |
