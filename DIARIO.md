@@ -1665,3 +1665,8 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Registrado: estado das páginas 32 a 51, cinco títulos do glossário, balanço, lições, catálogo, progresso, plano e os textos de apresentação da versão de estudo e do leitor corrido. O texto português não mudou.
 - Continuam abertas as 14 dúvidas do Tomé em REVISAO-PENDENTE (F28). Continuam sem decisão a entrada do texto copta digital no git e a nota 23 do vault pessoal.
 - Nada enviado ao GitHub.
+
+## 25/12/2026: nota 23 do vault pessoal, Evangelho de Tomé
+
+- Com a resposta de Walber "Pode atualizar", a nota Claude Code/23 - Projeto Escrituras.md recebeu o estado do Tomé, seis lições do livro em cinco itens, os dicionários e as edições usados e o script de conferência. A linha da Pistis Sophia não foi tocada. A interface de linha de comando do Obsidian está desligada; a gravação foi direta no arquivo, com cópia antes e comparação depois.
+- CATALOGO.md, seção 12.4: índices do Codex II,2-7 no fim do volume I (PDF 265 em diante).

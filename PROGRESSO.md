@@ -522,6 +522,7 @@ Estante e leitores no ar em https://escrituras-alpha.vercel.app; repositório p�
 - 25/12/2026, etapa 10: conferência final das 20 páginas (670 linhas, 281 notas, 114 ditos), 0 erros de forma no fim. Texto digital conferido palavra por palavra com a imagem de Layton nas páginas 32 a 47, o que completa o tratado. Mudaram quatro linhas: 36,28, 36,35, 40,32 e 42,35; 16 linhas novas no glossário. Relatório em _trabalho/conferencia-final/RELATORIO.md. Tempo real: cerca de 15 min. Próxima: balanço (etapa 11) e aprovação de Walber (etapa 12).
 - 25/12/2026, etapa 11: balanço em 05-traducao/nag-hammadi/01-evangelho-de-tome/balanco.md e lição L151. Corrigidas duas notas da página 32, duas linhas do glossário e o registro de 49,20; o texto português não mudou. Tempo real: cerca de 5 min. O tratado está em rascunho conferido; falta só a aprovação de Walber (etapa 12).
 - 25/12/2026, etapa 12: Walber aprovou o texto, os termos e os nomes (F132). Plano do livro encerrado. Seguem abertas as 14 dúvidas em REVISAO-PENDENTE.
+- 25/12/2026: nota 23 do vault pessoal atualizada com o Tomé, com autorização de Walber.
 
 ## Pistis Sophia (Códice Askew)
 

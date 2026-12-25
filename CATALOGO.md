@@ -515,7 +515,7 @@ Levantamento de 15/12/2026, a pedido de Walber, a partir dos balanços de cada m
 | La Sor, Hebrew Handbook; Biblical Lexicology (BZAW 443); Gesenius em djvu | `03-dicionarios/` | hebraico, método |
 | Glossário aramaico-grego-etíope de Milik (p. 367-407) | arquivo de Milik | 1 Enoque aramaico e ge'ez |
 | Groom, Sources for the investigation of meaning in the Hebrew Bible (tese, Open University, 2000) | `03-dicionarios/hebrew reference.pdf` | hebraico, método de sentido (não é dicionário) |
-| Índices das edições Brill de Nag Hammadi (o volume I do Codex I traz "Indices" no título; nos demais volumes, conferir) | `01-fontes/copta-nag-hammadi/` | copta: concordância do próprio corpus, junto com o Azevedo |
+| Índices das edições Brill de Nag Hammadi (Codex I: volume I, com "Indices" no título; Codex II,2-7: no fim do volume I, PDF 265 em diante; nos demais volumes, conferir) | `01-fontes/copta-nag-hammadi/` | copta: concordância do próprio corpus, junto com o Azevedo |
 | Cópia do Jastrow vol. I | `01-fontes/jubileus-diversos/14906.pdf` | igual ao de `03-dicionarios`; usar o de lá |
 | Traduções de apoio: KJV, Talmud, Jasher, Schodde (Jubileus), Nag Hammadi Library, Jay Winter, Schodde (Enoque) | `02-apoio-ingles/` | conferência de omissões |
 | Klein do inglês; Asimov | `04-referencia/` | não servem para o hebraico |
