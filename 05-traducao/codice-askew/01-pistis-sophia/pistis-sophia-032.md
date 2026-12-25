@@ -191,7 +191,7 @@ Os arquivos de 01-fontes não mudam. Cada troca foi feita depois de ampliar a p�
 
 <a id="ps32-n26"></a>**PS32-N26** (32:16). E as matérias, e todos os que [estão] nelas. As matérias já estavam no começo da frase, em 32:15. Podem ser parte dos que bendizem, retomada, ou parte daquilo de que ele é senhor. A ambiguidade foi mantida.
 
-<a id="ps32-n27"></a>**PS32-N27** (32:16). Deus. É a palavra copta comum para deus, no singular e com artigo, como em 49,30 do Evangelho de Tomé, em que Walber escolheu a maiúscula (F129). Aquela decisão vale só para Tomé; a maiúscula aqui é provisória e espera a resposta dele.
+<a id="ps32-n27"></a>**PS32-N27** (32:16). Deus. É a palavra copta comum para deus, no singular e com artigo, como em 49,30 do Evangelho de Tomé, em que Walber escolheu a maiúscula (F129). Ele escolheu o mesmo para a Pistis Sophia (F135). Deus Authades, o deus delas (32:13) e um deus de proteção (36:12) ficam com minúscula.
 
 <a id="ps32-n28"></a>**PS32-N28** (32:16). No nome dele; estarão nela. Dele pode ser de Deus ou da luz, que é masculina em copta. Nela é feminino em copta: a cidade; a palavra feminina mais próxima, porém, é alma.
 

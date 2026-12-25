@@ -1708,3 +1708,8 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Pendências para Walber: Deus com maiúscula ou minúscula na Pistis Sophia (PS32-N27; a F129 decidiu só o Evangelho de Tomé); e, em REVISAO-PENDENTE, 32:10, 33:4, 33:8 e 35:4, com marca no texto; sem marca, 33:17 e 36:9.
 - Não conferido: Petermann (1851), a tradução alemã de Schmidt, o dicionário de Crum e a edição da Septuaginta para os dois salmos; a imagem do códice; MacDermot só pela camada de texto.
 - Tempo real do lote: cerca de 45 minutos (das 9:20 às 10:05). Plano atualizado. Nada enviado ao GitHub: a ordem da F134 valeu só para o envio até o capítulo 26.
+
+## 25/12/2026: Pistis Sophia, Deus com maiúscula (F135)
+
+- Walber escolheu a maiúscula para Deus nos salmos e em 32:16. O texto já estava assim, provisoriamente, e não mudou. Fecha a pendência do lote 8 sobre a PS32-N27.
+- Atualizados: DECISOES.md, a nota PS32-N27, a linha do GLOSSARIO.md e os leitores gerados de novo. As dúvidas do REVISAO-PENDENTE.md continuam abertas. Nada enviado ao GitHub.

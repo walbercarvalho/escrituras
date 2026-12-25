@@ -3036,7 +3036,7 @@ Termos:
 | ϩⲩⲙⲛⲟⲥ | hymnos | hino | hino | 32:14 | Strong 5215 / PDF 495 |  |
 | ⲣ̅-ⲁⲛⲁ⸗ | r-ana | agradar | agradar | 32:14 | Azevedo p. 4 / PDF 50 |  |
 | ⲥⲙⲟⲩ | smou | bendizer; bênção | bendizer, louvar | 32:16; 33:18 | Azevedo p. 89 / PDF 135 |  |
-| ⲡⲛⲟⲩⲧⲉ | pnoute | Deus | deus | 32:16 | Azevedo p. 63 / PDF 109 | Maiúscula provisória, à espera de Walber; minúscula em deus Authades, o deus delas e um deus de proteção (PS32-N27). |
+| ⲡⲛⲟⲩⲧⲉ | pnoute | Deus | deus | 32:16 | Azevedo p. 63 / PDF 109 | Maiúscula por decisão de Walber (F135); minúscula em deus Authades, o deus delas e um deus de proteção (PS32-N27). |
 | ⲯⲁⲗⲙⲟⲥ, ⲯⲁⲗⲗⲉ | psalmos, psalle | salmo; cantar | tocar, cantar | 33:2; 33:8 | Strong 5568 e 5567 / PDF 532; LSJ arquivo 26, n115310 |  |
 | ⲛⲏⲫⲉ | nēphe | deixar sóbrio | estar sóbrio | 33:2 | Strong 3525 / PDF 321; LSJ arquivo 14, n70813 | PS33-N02. |
 | ⲧⲟⲩϫⲟ | toujo | livrar | salvar, livrar | 33:2 | Azevedo p. 107 / PDF 153 | No Evangelho de Tomé, salvar; aqui vem ao lado de ⲛⲟⲩϩⲙ̅ (PS33-N15). |
