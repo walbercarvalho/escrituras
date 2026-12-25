@@ -1,0 +1,153 @@
+{
+ "material": "Pistis Sophia",
+ "testemunho": "Códice Askew (Londres, British Library, Add MS 5114)",
+ "livro": "Pistis Sophia (nome tradicional do tratado), Livro I. O manuscrito não põe título no começo do Livro I; a divisão em capítulos é dos editores.",
+ "trecho": "capítulo 23, frases 23:1 a 23:11 (numeração da fonte digital). Em Schmidt: p. 32, l. 21, a p. 33, l. 15. Páginas do códice ⲗⲁ e ⲗⲃ; as mudanças de página e de coluna, pelo impresso ampliado, estão na lista de diferenças.",
+ "fonte": "01-fontes/copta-outros/coptic-scriptorium-pistis-sophia/ (Coptic Scriptorium, corpus pistis.sophia 6.2.0, CC-BY 4.0; texto do Marcion Project sobre a edição de Petermann, 1851; F114), arquivo do capítulo 23. Extração: _trabalho/extrair.py, 11 frases; 102 palavras como a fonte as escreve e 18 sinais de pontuação (258 unidades na análise morfológica da fonte).",
+ "conferencia": "Schmidt e MacDermot, Pistis Sophia (Brill, Nag Hammadi Studies 9), copta de Schmidt p. 32 e 33 / PDF 84 e 86, lido em imagem, palavra por palavra, com o aparato; linhas das diferenças ampliadas a 400 dpi (F37). Traduções de apoio, só depois do português pronto: a inglesa antiga embutida na fonte digital e a de MacDermot (PDF 85 e 87). Dicionários abertos em imagem: Azevedo (página impressa = PDF menos 46); Abbott-Smith (página impressa = PDF menos 14); Strong pela camada de texto; léxico Liddell-Scott-Jones (03-dicionarios/lsj-perseus/; F120), citado com o número do arquivo e o identificador do verbete. Gramática: Steindorff, Koptische Grammatik, 2ª edição, 1904 (F123), aberta em imagem; página impressa = PDF menos 26.",
+ "data": "25/12/2026",
+ "estado": "rascunho conferido contra o impresso e relido por leitor independente; aprovação de Walber pendente.",
+ "capitulo": 23,
+ "registros": [
+  {
+   "unidade": "23:1",
+   "original": "Ⲍ ⲁϥⲟⲩⲱϣⲃ̅ ⲇⲉ ⲛ̅ϭⲓⲓ̅ⲥ̅ ⲡⲉϫⲁϥ ⲙ̅ⲫⲓⲗⲓⲡⲡⲟⲥ ⲙⲛ̅ⲙ̅ⲙⲁⲑⲏⲧⲏⲥ ⲧⲏⲣⲟⲩ ϩⲓⲛⲉⲩⲉⲣⲏⲩ .",
+   "analise": "Ⲍ: sinal de parágrafo, sem tradução. ⲁϥⲟⲩⲱϣⲃ̅ ⲇⲉ ⲛ̅ϭⲓⲓ̅ⲥ̅ ⲡⲉϫⲁϥ ⲙ̅ⲫⲓⲗⲓⲡⲡⲟⲥ: e respondeu Iesous; disse a Filippos. ⲙⲛ̅ⲙ̅ⲙⲁⲑⲏⲧⲏⲥ ⲧⲏⲣⲟⲩ: e a todos os discípulos. ϩⲓⲛⲉⲩⲉⲣⲏⲩ: ϩⲓ com o recíproco (Azevedo p. 20 / PDF 66: each other, together): juntos.",
+   "portugues": "E respondeu Iesous (ⲓ̅ⲥ̅, Jesus); disse a Filippos e a todos os discípulos juntos:"
+  },
+  {
+   "unidade": "23:2",
+   "original": "ϫⲉⲛ̅ⲧⲁⲓ̈ⲡⲱⲱⲛⲉ",
+   "analise": "ϫⲉⲛ̅ⲧⲁⲓ̈ⲡⲱⲱⲛⲉ: dois-pontos; perfeito II, 1ª sing., de ⲡⲱⲱⲛⲉ, com o destaque no complemento de 23:3 (F124): foi [...] que virei. O português troca a ordem das duas frases.",
+   "portugues": "Foi para uma salvação de todas as almas"
+  },
+  {
+   "unidade": "23:3",
+   "original": "ⲛ̅ⲧⲉⲩϭⲓⲛⲙⲟⲟϣⲉ ⲉⲩⲟⲩϫⲁⲓ̈ ⲛ̅ⲛⲉⲯⲩⲭⲟⲟⲩⲉ ⲧⲏⲣⲟⲩ ·",
+   "analise": "ⲛ̅ⲧⲉⲩϭⲓⲛⲙⲟⲟϣⲉ: o seu percurso (21:7), dos arcontes. ⲉⲩⲟⲩϫⲁⲓ̈ ⲛ̅ⲛⲉⲯⲩⲭⲟⲟⲩⲉ ⲧⲏⲣⲟⲩ: ⲉ com o artigo indefinido e ⲟⲩϫⲁⲓ (22:8): para uma salvação de todas as almas.",
+   "portugues": "que virei o seu percurso."
+  },
+  {
+   "unidade": "23:4",
+   "original": "ϩⲁⲙⲏⲛ ϩⲁⲙⲏⲛ ϯϫⲱ ⲙ̅ⲙⲟⲥ ⲛⲏⲧⲛ̅ ϫⲉⲛ̅ⲥⲁⲃⲏⲗ ϫⲉⲁⲓ̈ⲡⲱⲱⲛⲉ ⲛ̅ⲧⲉⲩϭⲓⲛⲙⲟⲟϣⲉ ⲛ̅ⲛⲉⲩⲛⲁⲧⲁⲕⲟ ⲡⲉ ⲛ̅ⲟⲩⲙⲏⲏϣⲉ ⲙ̅ⲯⲩⲭⲏ ·",
+   "analise": "ϩⲁⲙⲏⲛ ϩⲁⲙⲏⲛ ϯϫⲱ ⲙ̅ⲙⲟⲥ ⲛⲏⲧⲛ̅: amém, duas vezes; presente I, 1ª sing.: digo-vos. ϫⲉⲛ̅ⲥⲁⲃⲏⲗ ϫⲉⲁⲓ̈ⲡⲱⲱⲛⲉ: ⲛ̅ⲥⲁⲃⲏⲗ ϫⲉ, a não ser que (Azevedo p. 83 / PDF 129: except that, unless, if not), com perfeito I, 1ª sing.: se eu não tivesse virado. ⲛ̅ⲧⲉⲩϭⲓⲛⲙⲟⲟϣⲉ: o seu percurso. ⲛ̅ⲛⲉⲩⲛⲁⲧⲁⲕⲟ ⲡⲉ: imperfeito do futuro, 3ª pl., de ⲧⲁⲕⲟ (8:5; Azevedo p. 98 / PDF 144: to destroy, to perish): teriam destruído. ⲛ̅ⲟⲩⲙⲏⲏϣⲉ ⲙ̅ⲯⲩⲭⲏ: uma multidão de almas (7:9).",
+   "portugues": "Amém, amém, digo-vos: Se eu não tivesse virado o seu percurso, teriam destruído uma multidão de almas,"
+  },
+  {
+   "unidade": "23:5",
+   "original": "ⲁⲩⲱ ⲛⲉⲩⲛⲁⲣ̅ ⲟⲩⲛⲟϭ ⲛ̅ⲭⲣⲟⲛⲟⲥ ⲡⲉ ⲉⲙⲡⲟⲩⲃⲱⲗ ⲉⲃⲟⲗ ⲛ̅ϭⲓⲛ̅ⲁⲣⲭⲱⲛ ⲛ̅ⲛⲁⲓⲱⲛ ·",
+   "analise": "ⲁⲩⲱ ⲛⲉⲩⲛⲁⲣ̅ ⲟⲩⲛⲟϭ ⲛ̅ⲭⲣⲟⲛⲟⲥ ⲡⲉ: e, imperfeito do futuro, 3ª pl., de ⲉⲓⲣⲉ, dito do tempo que se passa (15:9), com χρόνος (LSJ arquivo 25, n114753; Strong 5550, PDF 529: time): teriam passado um grande tempo. ⲉⲙⲡⲟⲩⲃⲱⲗ ⲉⲃⲟⲗ ⲛ̅ϭⲓⲛ̅ⲁⲣⲭⲱⲛ ⲛ̅ⲛⲁⲓⲱⲛ: circunstancial do perfeito negativo, 3ª pl., de ⲃⲱⲗ ⲉⲃⲟⲗ (11:3; Azevedo p. 13 / PDF 59), com o sujeito depois: não se tendo dissolvido os arcontes dos éons.",
+   "portugues": "e teriam passado um grande tempo, não se tendo dissolvido os arcontes (ⲁⲣⲭⲱⲛ, \"governantes\") dos éons (ⲁⲓⲱⲛ, \"eras, mundos\")"
+  },
+  {
+   "unidade": "23:6",
+   "original": "ⲁⲩⲱ ⲛ̅ⲁⲣⲭⲱⲛ ⲛ̅ⲑⲓⲙⲁⲣⲙⲉⲛⲏ · ⲙⲛ̅ⲧⲉⲥⲫⲁⲓⲣⲁ · ⲁⲩⲱ ⲙⲛ̅ⲛⲉⲩⲧⲟⲡⲟⲥ ⲧⲏⲣⲟⲩ ⲙⲛ̅ⲛⲉⲩⲙ̅ⲡⲏⲩⲉ ⲧⲏⲣⲟⲩ · ⲙⲛ̅ⲛⲉⲩⲁⲓⲱⲛ ⲧⲏⲣⲟⲩ ·",
+   "analise": "ⲁⲩⲱ ⲛ̅ⲁⲣⲭⲱⲛ ⲛ̅ⲑⲓⲙⲁⲣⲙⲉⲛⲏ ⲙⲛ̅ⲧⲉⲥⲫⲁⲓⲣⲁ: e os arcontes do destino e da esfera. ⲁⲩⲱ ⲙⲛ̅ⲛⲉⲩⲧⲟⲡⲟⲥ ⲧⲏⲣⲟⲩ: e mais todos os seus lugares. ⲙⲛ̅ⲛⲉⲩⲙ̅ⲡⲏⲩⲉ ⲧⲏⲣⲟⲩ: e todos os seus céus. ⲙⲛ̅ⲛⲉⲩⲁⲓⲱⲛ ⲧⲏⲣⲟⲩ: e todos os seus éons.",
+   "portugues": "e os arcontes do destino e da esfera, e mais todos os seus lugares e todos os seus céus e todos os seus éons."
+  },
+  {
+   "unidade": "23:7",
+   "original": "ⲁⲩⲱ ⲛⲉⲣⲉⲛⲉⲯⲩⲭⲟⲟⲩⲉ ⲛⲁⲣ̅ⲟⲩⲛⲟϭ ⲙ̅ⲙⲏⲏϣⲉ ⲛ̅ⲟⲩⲟⲉⲓϣ ⲛ̅ⲃⲟⲗ ⲧⲁⲓ̈ · ⲁⲩⲱ ⲛⲉϥⲛⲁⲱⲥⲕ̅ ⲡⲉ ⲉϫⲱⲕ ⲛ̅ϭⲓⲡⲁⲣⲓⲑⲙⲟⲥ ⲛ̅ⲛⲉⲯⲩⲭⲟⲟⲩⲉ ⲛ̅ⲧⲉⲗⲉⲓⲟⲛ ·",
+   "analise": "ⲁⲩⲱ ⲛⲉⲣⲉⲛⲉⲯⲩⲭⲟⲟⲩⲉ ⲛⲁⲣ̅ⲟⲩⲛⲟϭ ⲙ̅ⲙⲏⲏϣⲉ ⲛ̅ⲟⲩⲟⲉⲓϣ: e, imperfeito do futuro com sujeito nominal: as almas teriam passado uma grande multidão de tempo (ⲟⲩⲟⲉⲓϣ, 6:12; Azevedo p. 116 / PDF 162). ⲛ̅ⲃⲟⲗ ⲧⲁⲓ̈: ⲛ̅ ⲃⲟⲗ, fora (Azevedo p. 12 / PDF 58: outside), e ⲧⲁⲓ, aqui (p. 98 / PDF 144: here): fora daqui. ⲁⲩⲱ ⲛⲉϥⲛⲁⲱⲥⲕ̅ ⲡⲉ ⲉϫⲱⲕ: e, imperfeito do futuro, 3ª m. sing., de ⲱⲥⲕ̅ (p. 126 / PDF 172: to continue, be prolonged, delay), com ϫⲱⲕ (2:7): teria demorado a consumar-se. ⲛ̅ϭⲓⲡⲁⲣⲓⲑⲙⲟⲥ ⲛ̅ⲛⲉⲯⲩⲭⲟⲟⲩⲉ ⲛ̅ⲧⲉⲗⲉⲓⲟⲛ: sujeito depois, do grego ἀριθμός (LSJ arquivo 1, n15047; Strong 706, PDF 66: number) e τέλειος (LSJ arquivo 22, n102930; Strong 5046, PDF 476: complete, perfect): o número das almas perfeitas.",
+   "portugues": "E as almas teriam passado uma grande multidão de tempo fora daqui, e teria demorado a consumar-se o número das almas perfeitas,"
+  },
+  {
+   "unidade": "23:8",
+   "original": "ⲛⲁⲓ̈ ⲉⲧⲛⲁⲱⲡ ⲉϩⲟⲩⲛ ⲉⲧⲉⲕⲗⲏⲣⲟⲛⲟⲙⲓⲁ ⲙ̅ⲡϫⲓⲥⲉ ϩⲓⲧⲛ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲁⲩⲱ ⲛ̅ⲥⲉϣⲱⲡⲉ ϩⲙ̅ⲡⲉⲑⲏⲥⲁⲩⲣⲟⲥ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ ·",
+   "analise": "ⲛⲁⲓ̈ ⲉⲧⲛⲁⲱⲡ ⲉϩⲟⲩⲛ: demonstrativo plural com relativo do futuro, de ⲱⲡ, contar (Azevedo p. 126 / PDF 172): estas que serão contadas para dentro. ⲉⲧⲉⲕⲗⲏⲣⲟⲛⲟⲙⲓⲁ ⲙ̅ⲡϫⲓⲥⲉ: do grego κληρονομία (LSJ arquivo 11, n57876; Strong 2817, PDF 265: inheritance): da herança da altura. ϩⲓⲧⲛ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ: por meio dos mistérios (Azevedo p. 154 / PDF 200). ⲁⲩⲱ ⲛ̅ⲥⲉϣⲱⲡⲉ ϩⲙ̅ⲡⲉⲑⲏⲥⲁⲩⲣⲟⲥ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ: e, conjuntivo, 3ª pl., ficar (21:15): e ficarão no tesouro da luz.",
+   "portugues": "estas que serão contadas para dentro da herança da altura por meio dos mistérios e ficarão no tesouro da luz."
+  },
+  {
+   "unidade": "23:9",
+   "original": "ⲉⲧⲃⲉⲡⲁⲓ̈ ϭⲉ ⲁⲓ̈ⲡⲱⲱⲛⲉ ⲛ̅ⲧⲉⲩϭⲓⲛⲙⲟⲟϣⲉ ϫⲉⲉⲩⲉⲣ̅ϩⲃⲁ · ⲁⲩⲱ ⲛ̅ⲥⲉϣⲧⲟⲣⲧⲣ̅ ⲛ̅ⲥⲉⲕⲱ ⲉⲃⲟⲗ ⲛ̅ⲧϭⲟⲙ ·",
+   "analise": "ⲉⲧⲃⲉⲡⲁⲓ̈ ϭⲉ ⲁⲓ̈ⲡⲱⲱⲛⲉ ⲛ̅ⲧⲉⲩϭⲓⲛⲙⲟⲟϣⲉ: por causa disto, pois, virei o percurso deles. ϫⲉⲉⲩⲉⲣ̅ϩⲃⲁ: para que, futuro III, 3ª pl.: se aflijam (21:21). ⲁⲩⲱ ⲛ̅ⲥⲉϣⲧⲟⲣⲧⲣ̅: e, conjuntivo, 3ª pl.: fiquem perturbados. ⲛ̅ⲥⲉⲕⲱ ⲉⲃⲟⲗ ⲛ̅ⲧϭⲟⲙ: conjuntivo, 3ª pl., de ⲕⲱ ⲉⲃⲟⲗ (Azevedo p. 36 e 37 / PDF 82 e 83: to release, let go, forgive): soltem a força.",
+   "portugues": "Por causa disto, pois, virei o percurso deles, para que se aflijam e fiquem perturbados e soltem a força,"
+  },
+  {
+   "unidade": "23:10",
+   "original": "ⲧⲁⲓ̈ ⲉⲧϣⲟⲟⲡ ϩⲛ̅ⲑⲩⲗⲏ ⲙ̅ⲡⲉⲩⲕⲟⲥⲙⲟⲥ ⲧⲁⲓ̈ ⲉϣⲁⲩⲁⲁⲥ ⲙ̅ⲯⲩⲭⲏ ·",
+   "analise": "ⲧⲁⲓ̈ ⲉⲧϣⲟⲟⲡ ϩⲛ̅ⲑⲩⲗⲏ ⲙ̅ⲡⲉⲩⲕⲟⲥⲙⲟⲥ: demonstrativo feminino, dito da força: esta que existe na matéria (18:21) do seu mundo. ⲧⲁⲓ̈ ⲉϣⲁⲩⲁⲁⲥ ⲙ̅ⲯⲩⲭⲏ: relativo do aoristo, 3ª pl., de ⲉⲓⲣⲉ: esta que costumam fazer alma.",
+   "portugues": "esta que existe na matéria do seu mundo, esta que costumam fazer alma,"
+  },
+  {
+   "unidade": "23:11",
+   "original": "ϫⲉⲉⲩⲉⲥⲟⲧⲃⲟⲩ ϩⲛ̅ⲟⲩϭⲉⲡⲏ ⲁⲩⲱ ⲛ̅ⲥⲉⲱⲗ ⲉϩⲣⲁⲓ̈ ⲛ̅ⲛⲉⲧⲛⲁⲟⲩϫⲁⲓ̈ · ⲛ̅ⲧⲟⲟⲩ ⲙⲛ̅ⲧϭⲟⲙ ⲧⲏⲣⲥ̅ · ⲁⲩⲱ ⲛ̅ⲥⲉⲃⲱⲗ ⲉⲃⲟⲗ ϩⲛ̅ⲟⲩϭⲉⲡⲏ ⲛ̅ϭⲓⲛⲉⲧⲛⲁⲟⲩϫⲁⲓ̈ ⲁⲛ ·",
+   "analise": "ϫⲉⲉⲩⲉⲥⲟⲧⲃⲟⲩ ϩⲛ̅ⲟⲩϭⲉⲡⲏ: para que, futuro III, 3ª pl. sem sujeito, de ⲥⲱⲧϥ̅, escrito com ⲃ (Azevedo p. 95 / PDF 141: to purify, filter), com objeto da 3ª pl.: sejam purificados com pressa (10:20; p. 179 / PDF 225). ⲁⲩⲱ ⲛ̅ⲥⲉⲱⲗ ⲉϩⲣⲁⲓ̈: e, conjuntivo, 3ª pl., de ⲱⲗ ⲉϩⲣⲁⲓ (10:3; p. 125 / PDF 171): recolham para cima, dito na passiva: sejam recolhidos. ⲛ̅ⲛⲉⲧⲛⲁⲟⲩϫⲁⲓ̈: os que, relativo do futuro, de ⲟⲩϫⲁⲓ: os que se salvarão. ⲛ̅ⲧⲟⲟⲩ ⲙⲛ̅ⲧϭⲟⲙ ⲧⲏⲣⲥ̅: eles e toda a força. ⲁⲩⲱ ⲛ̅ⲥⲉⲃⲱⲗ ⲉⲃⲟⲗ ϩⲛ̅ⲟⲩϭⲉⲡⲏ: e, conjuntivo, 3ª pl.: se dissolvam com pressa. ⲛ̅ϭⲓⲛⲉⲧⲛⲁⲟⲩϫⲁⲓ̈ ⲁⲛ: sujeito depois: os que não se salvarão.",
+   "portugues": "para que sejam purificados com pressa e sejam recolhidos para cima os que se salvarão, eles e toda a força, e se dissolvam com pressa os que não se salvarão."
+  }
+ ],
+ "trocas": [],
+ "diferencas": [
+  "23:4: o impresso tem ⲁⲓ̈ⲡⲱⲱⲙⲉ, com ⲙ (p. 32, l. 25, ampliada), e a fonte digital ⲁⲓ̈ⲡⲱⲱⲛⲉ, virar, que é a palavra de 23:2 e 23:9. O aparato não diz nada sobre ela. Fica a fonte digital, que dá a palavra conhecida.",
+  "23:4: aparato da linha 25 da p. 32: no manuscrito, o segundo ⲟ de ⲙⲟⲟϣⲉ foi acrescentado por cima; e o manuscrito e a fonte digital têm ⲛ̅ⲛⲉⲩⲛⲁⲧⲁⲕⲟ, onde Schmidt manda ler ⲛⲉⲩⲛⲁⲧⲁⲕⲟ. O português é o do imperfeito do futuro, que as duas formas dão.",
+  "23:5 e 23:6: o traço por cima do ⲛ antes de ⲁⲣⲭⲱⲛ e de ⲁⲓⲱⲛ difere entre o impresso e a fonte digital. As palavras são as mesmas.",
+  "23:11: aparato da linha 14 da p. 33: o manuscrito e a fonte digital têm ⲛ̅ⲛⲉⲧⲛⲁⲟⲩϫⲁⲓ̈; Schmidt manda ler ⲛ̅ϭⲓ ⲛⲉⲧⲛⲁⲟⲩϫⲁⲓ̈, com a marca de sujeito. Ver PS23-N08.",
+  "Pontos, apóstrofos, traços por cima das letras e divisão das palavras: diferem como no capítulo 1 (convenções de edição); fica a fonte digital. A pontuação do português é da tradução.",
+  "Marcas de página do códice: pelo impresso, a página ⲗⲃ começa em 23:7, dentro de ⲙ̅ⲙⲏⲏϣⲉ (p. 33, l. 6). As marcas {AQ} da fonte digital são aproximadas.",
+  "Não conferido: se cada diferença vem da edição de Petermann (1851), da cópia do Marcion Project ou de emenda de Schmidt. Petermann não foi aberto."
+ ],
+ "notas": [
+  {
+   "id": "PS23-N01",
+   "frases": "23:1",
+   "texto": "Juntos. ϩⲓⲛⲉⲩⲉⲣⲏⲩ, ao pé da letra, uns junto dos outros, que é a tradução de 3:8 e 15:4. Aqui diz que a resposta é para todos ao mesmo tempo, e o Azevedo dá também together (p. 20 / PDF 66)."
+  },
+  {
+   "id": "PS23-N02",
+   "frases": "23:2-3",
+   "texto": "Foi para uma salvação [...] que virei. O copta tem o tempo segundo, que põe o peso no complemento (F124). A fonte corta a frase em duas depois do verbo; o português precisou trocar a ordem das duas partes. O seu percurso é o dos arcontes, como mostram 22:7 e 23:5."
+  },
+  {
+   "id": "PS23-N03",
+   "frases": "23:4",
+   "texto": "Se eu não tivesse virado. ⲛ̅ⲥⲁⲃⲏⲗ ϫⲉ é a não ser que, com o perfeito: a não ser que eu tenha virado. ⲧⲁⲕⲟ é destruir e também perecer; com o objeto, uma multidão de almas, é destruir. Quem teria destruído parecem ser os arcontes; a 3ª pessoa do plural copta serve também para o passivo: uma multidão de almas teria sido destruída."
+  },
+  {
+   "id": "PS23-N04",
+   "frases": "23:5-7",
+   "texto": "Tempo e tempo. ⲭⲣⲟⲛⲟⲥ (23:5) é palavra grega; ⲟⲩⲟⲉⲓϣ (23:7), copta. As duas foram traduzidas por tempo, e ⲟⲩⲟⲉⲓϣ já tem essa forma desde 6:12. Uma grande multidão de tempo: ao pé da letra; ⲙⲏⲏϣⲉ é multidão, grande número, a mesma palavra de 23:4."
+  },
+  {
+   "id": "PS23-N05",
+   "frases": "23:7",
+   "texto": "Fora daqui. ⲛ̅ⲃⲟⲗ ⲧⲁⲓ̈ é fora deste lugar. Uma das traduções de apoio entende as almas demoradas fora do lugar de que se fala, o tesouro da luz. O texto não diz qual é o lugar. A expressão volta em 24:5."
+  },
+  {
+   "id": "PS23-N06",
+   "frases": "23:7-8",
+   "texto": "O número das almas perfeitas. ἀριθμός é número, e o texto conta com um número certo de almas que se completa. ⲱⲡ ⲉϩⲟⲩⲛ é contar para dentro, incluir na conta; o copta tem a forma ativa sem objeto. Consumar-se é ϫⲱⲕ, aqui sem ⲉⲃⲟⲗ (Azevedo p. 174 / PDF 220)."
+  },
+  {
+   "id": "PS23-N07",
+   "frases": "23:9-10",
+   "texto": "Soltem a força [...] que costumam fazer alma. ⲕⲱ ⲉⲃⲟⲗ é soltar, largar, e também perdoar (7:20). Os arcontes soltam a força de luz que têm presa na matéria. A frase costumam fazer alma não diz quem faz; o capítulo 25 diz que são os ministros dos arcontes (25:15-16)."
+  },
+  {
+   "id": "PS23-N08",
+   "frases": "23:11",
+   "texto": "Sejam purificados; sejam recolhidos para cima os que se salvarão. O copta tem os purifiquem e recolham, sem dizer quem; o português usa a passiva nos dois verbos. O texto recebido põe os que se salvarão como objeto: alguém os recolhe. Com a emenda de Schmidt seriam o sujeito: e se recolham para cima os que se salvarão. A tradução segue o texto recebido, sem dizer quem recolhe. ⲥⲱⲧϥ̅ é filtrar, coar, purificar; o copta não distingue o gênero no plural, e os purificados podem ser as almas de 23:8. Eles e toda a força: a força de 23:9."
+  }
+ ],
+ "termos_novos": [
+  "amém, amém, digo-vos (ϩⲁⲙⲏⲛ ϩⲁⲙⲏⲛ ϯϫⲱ ⲙ̅ⲙⲟⲥ ⲛⲏⲧⲛ̅)",
+  "se não (ⲛ̅ⲥⲁⲃⲏⲗ ϫⲉ)",
+  "multidão (ⲙⲏⲏϣⲉ)",
+  "tempo (ⲭⲣⲟⲛⲟⲥ)",
+  "fora daqui (ⲛ̅ⲃⲟⲗ ⲧⲁⲓ)",
+  "demorar (ⲱⲥⲕ̅)",
+  "número (ⲁⲣⲓⲑⲙⲟⲥ)",
+  "almas perfeitas (ⲛⲉⲯⲩⲭⲟⲟⲩⲉ ⲛ̅ⲧⲉⲗⲉⲓⲟⲛ)",
+  "contar para dentro (ⲱⲡ ⲉϩⲟⲩⲛ)",
+  "herança (ⲕⲗⲏⲣⲟⲛⲟⲙⲓⲁ)",
+  "soltar (ⲕⲱ ⲉⲃⲟⲗ)",
+  "purificar (ⲥⲱⲧϥ̅)"
+ ],
+ "contagem": {
+  "ⲁⲩⲱ": 9,
+  "ⲟⲩⲇⲉ": 0,
+  "ⲁⲗⲗⲁ": 0,
+  "e": 16,
+  "nem": 0,
+  "mas": 0
+ }
+}

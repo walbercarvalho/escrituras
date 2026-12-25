@@ -1140,3 +1140,15 @@ Material: Pistis Sophia, Códice Askew, texto-base do Coptic Scriptorium conferi
 | ps-21-19 | 21:19, ϭⲓⲛⲙⲟⲩϩ ⲉⲃⲟⲗ | Em todo o seu completar-se [?]: ⲙⲟⲩϩ é encher, olhar ou arder (Azevedo p. 56 / PDF 102), e a forma com ⲉⲃⲟⲗ não está no verbete. | [pistis-sophia-021.md, PS21-N11](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-021.md#ps21-n11) | Aberta |
 | ps-18-15 | 18:15, ⲛ̅ϩⲏⲧⲟⲩ | De dentro do seu ventre, ou de dentro deles: a forma é a mesma. | [pistis-sophia-018.md, PS18-N11](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-018.md#ps18-n11) | Aberta |
 | ps-18-21 | 18:21, ⲉⲧⲃⲉⲧϭⲟⲙ ⲛ̅ⲟⲩⲟⲉⲓⲛ | Por causa da força de luz: ligada ao que vem depois, como na tradução, ou ao que vem antes (não sabereis mais). | [pistis-sophia-018.md, PS18-N13](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-018.md#ps18-n13) | Aberta |
+
+## Pistis Sophia (Códice Askew), capítulos 22 a 26, 25/12/2026
+
+Material: Pistis Sophia, Códice Askew, texto-base do Coptic Scriptorium conferido na imagem de Schmidt (F114). Capítulos 22 a 26 em rascunho conferido e relido por leitor independente. Duas marcas [?] no texto: ps-25-12 e ps-26-6. As outras três linhas não têm marca no texto.
+
+| Identificação | Passagem | O que revisar | Nota da entrega | Estado |
+|---|---|---|---|---|
+| ps-25-12 | 25:12, ⲉⲡⲓⲥⲡⲟⲩⲇⲁⲥⲧⲏⲥ | O apressador [?]: uma palavra só, ἐπισπουδαστής, ou aquele com σπουδαστής, o que apoia. O texto não diz se é um ser ou uma peça sobre os arcontes. | [pistis-sophia-025.md, PS25-N07](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-025.md#ps25-n07) | Aberta |
+| ps-26-6 | 26:6, ⲉⲙⲡⲉⲓϫⲱⲕ | Não tendo eu consumado [?] o número das almas perfeitas: a letra do manuscrito. Schmidt manda ler ϣⲁⲡϫⲱⲕ, até a consumação (aparato da p. 37, l. 4). | [pistis-sophia-026.md, PS26-N08](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-026.md#ps26-n08) | Aberta |
+| ps-23-11 | 23:11, ⲛ̅ⲛⲉⲧⲛⲁⲟⲩϫⲁⲓ̈ | Os que se salvarão como quem é recolhido, pela letra do manuscrito, ou como quem se recolhe, pela emenda de Schmidt. | [pistis-sophia-023.md, PS23-N08](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-023.md#ps23-n08) | Aberta |
+| ps-25-18 | 25:18, ϣⲁϥϥⲓ e ϣⲁⲩⲥⲟⲃⲧⲉ | E ele costuma tirar: a letra do manuscrito, sem sujeito claro na frase; Schmidt manda ler o plural (aparato da p. 35, l. 13). Preparar está sem objeto. | [pistis-sophia-025.md, PS25-N10](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-025.md#ps25-n10) | Aberta |
+| ps-26-5 | 26:5, ⲕⲱ ⲉⲃⲟⲗ ⲛ̅ϭⲓⲛⲉⲩⲕⲩⲕⲗⲟⲥ | Fazer que os círculos deles soltem: soltar sem objeto, com os círculos por sujeito. As duas traduções de apoio leem que os arcontes largam os círculos. | [pistis-sophia-026.md, PS26-N07](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-026.md#ps26-n07) | Aberta |

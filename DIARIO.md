@@ -1636,3 +1636,17 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Leitores: tome-leitura.html e tome-leitura-fluida.html gerados. O gerador tocou também no leitor da Pistis Sophia e na estante, por causa dos capítulos novos da outra sessão; esses dois arquivos ficaram fora deste commit.
 - Não refeito: os verbetes já citados nas análises. Os 11 [?] continuam em REVISAO-PENDENTE.
 - Tempo real: cerca de 15 minutos, contra 45 previstos. Plano atualizado. Nada enviado ao GitHub.
+
+## 25/12/2026: Pistis Sophia, lote 6, capítulos 22 a 26
+
+- Unidades: 22:1 a 26:6; 8, 11, 5, 21 e 6 frases (51), 658 palavras, 39 notas. Arquivos: pistis-sophia-022.md a pistis-sophia-026.md e, em _trabalho, rascunho, cabeçalho, dados, análise, avisos e ficha de conferência de cada capítulo. O montar.py termina com 0 avisos nos cinco.
+- Fonte: texto digital do Coptic Scriptorium, conferido antes da tradução na imagem de Schmidt (Brill), p. 32, l. 5, a p. 37, l. 5 / PDF 84 a 94, com o aparato. Duas trocas de leitura (F37): 25:2 (divisão das palavras: ir em busca, e não luz) e 26:5 (Melchisedek com a letra do impresso). O leitor independente conferiu as duas de novo na imagem.
+- Consultas: Azevedo e Abbott-Smith em imagem, com a página de cada verbete na análise e nas notas; Strong pela camada de texto; LSJ por arquivo e identificador.
+- Conferência palavra por palavra: 3, 9, 3, 31 e 20 ⲁⲩⲱ (66), cada um com o seu "e". Remissões, números do LSJ e os casos da L146 tirados por script antes do leitor.
+- Apoio inglês (MacDermot pela camada de texto e o inglês da fonte digital), lido depois do português: nenhuma omissão e nenhuma mudança no texto; três notas ganharam uma leitura alternativa (23:4, 25:13 e 26:5).
+- Leitor independente (um agente, cerca de 6 minutos): 15 propostas em pistis-sophia-022-026-leitor-independente.md, conferidas uma a uma e aceitas; três entraram com outra redação (25:10; 26:1 e 26:6; 26:5). No texto: sejam recolhidos (23:11); estavam sem colchetes (25:6); a ordem de 25:10; costumam lançá-las (25:21); permanecendo [nisso] (26:1 e 26:6); os círculos deles e de dentro do sopro (26:5); a negação repetida nos quatro verbos (26:6), a mais importante, porque sem ela o português dizia o contrário.
+- Nomes novos: Filippos (Filipe) e Melchisedek (Melquisedeque), na tabela pistis-sophia.tsv. Termos novos no GLOSSARIO.md.
+- Leitores: pistis-sophia-leitura.html e pistis-sophia-leitura-fluida.html gerados com os vinte e seis capítulos; estante gerada de novo.
+- Pendências para Walber: em REVISAO-PENDENTE, 25:12 e 26:6, com marca no texto; 23:11, 25:18 e 26:5, sem marca.
+- Não conferido: Petermann (1851), a tradução alemã de Schmidt e o dicionário de Crum, que não estão na pasta; a imagem do códice; MacDermot só pela camada de texto.
+- Tempo real do lote: cerca de 25 minutos (das 1:51 às 2:16). Plano atualizado. Nada enviado ao GitHub.

@@ -2852,3 +2852,70 @@ Termos:
 | ⲡⲗⲁⲛⲏ, ⲡⲗⲁⲛⲁ; ⲥⲱⲣⲙ̅ | planē; sōrm | engano, enganar-se; extravio, extraviar-se | πλάνη, πλανάω; perder o caminho | 21:15; 21:21 | Strong 4106 e 4105 / PDF 381; LSJ arquivo 17, n83468 e n83467; Azevedo p. 95 / PDF 141 | Duas famílias, duas palavras; extraviar-se é a forma do Evangelho de Tomé. |
 | ⲥⲭⲏⲙⲁ | schēma | figura | σχῆμα: forma, figura; na astrologia, aspecto | 21:18 | Strong 4976 / PDF 469; LSJ arquivo 21, n101851 | PS21-N10. |
 | ϭⲓⲛⲙⲟⲩϩ ⲉⲃⲟⲗ | chinmouh ebol | completar-se [?] | de ⲙⲟⲩϩ: encher, completar; olhar; arder | 21:19 | Azevedo p. 56 / PDF 102 | Dúvida aberta (PS21-N11; REVISAO-PENDENTE, ps-21-19). |
+
+## Pistis Sophia (Códice Askew), capítulos 22 a 26: propostas, 25/12/2026
+
+Mesmas fontes e convenções das seções anteriores do livro. Azevedo: página impressa = PDF − 46, em imagem; Strong pela camada de texto; LSJ pelo arquivo e identificador. As formas dos capítulos 1 a 21 valem sem repetição aqui.
+
+Nomes de pessoas (F10, F12 e F13):
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ⲫⲓⲗⲓⲡⲡⲟⲥ | Philippos | Filippos (Filipe) | Φίλιππος, nome grego | 22:1 | LSJ arquivo 24, n111042 | A grafia com F segue a F13. |
+| ⲙⲉⲗϫⲓⲥⲉⲇⲉⲕ | Meljisedek | Melchisedek (Melquisedeque) | Μελχισεδέκ, do hebraico | 25:8 | Abbott-Smith p. 283 / PDF 297 | A fonte escreve ϫ onde o grego tem χ; a transliteração ch segue o grego (PS25-N04). Em 26:5 a fonte digital tem ⲭ, trocado pela letra do impresso (F37). |
+
+Termos:
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Página do dicionário | Observação |
+|---|---|---|---|---|---|---|
+| ⲉⲓ ⲉⲑⲏ | ei ethē | vir à frente | vir para a frente | 22:2 | Azevedo p. 111 / PDF 157 | |
+| ⲥϩⲁⲓ | s-hai | escrever | escrever | 22:1 | Azevedo p. 96 e 97 / PDF 142 e 143 | |
+| ϭⲓⲛⲙⲟⲩⲣ | chinmour | atamento | ato ou modo de atar | 22:6 | Azevedo p. 179 e 55 / PDF 225 e 101 | Sem verbete próprio; prefixo ϭⲓⲛ- com ⲙⲟⲩⲣ (PS22-N04). |
+| ⲇⲣⲟⲙⲟⲥ | dromos | curso | δρόμος: corrida, curso | 22:7 | Strong 1408 / PDF 132; LSJ arquivo 4, n28433 | Percurso fica para ϭⲓⲛⲙⲟⲟϣⲉ (21:7). |
+| ⲟⲩϫⲁⲓ | oujai | salvação; salvar-se | ficar são, inteiro, salvo | 22:8 | Azevedo p. 121 / PDF 167 | Outro verbo, ⲛⲟⲩϩⲙ̅, é o salvar de 7:8 (PS22-N06). |
+| ϩⲓⲛⲉⲩⲉⲣⲏⲩ | hineuerēu | juntos | uns junto dos outros | 23:1 | Azevedo p. 20 / PDF 66 | Uns junto dos outros em 3:8 e 15:4; varia pelo contexto (PS23-N01). |
+| ⲛ̅ⲥⲁⲃⲏⲗ ϫⲉ | nsabēl je | se não | a não ser que | 23:4 | Azevedo p. 83 / PDF 129 | |
+| ⲭⲣⲟⲛⲟⲥ | chronos | tempo | χρόνος | 23:5 | Strong 5550 / PDF 529; LSJ arquivo 25, n114753 | Mesma palavra portuguesa de ⲟⲩⲟⲉⲓϣ (6:12; PS23-N04). |
+| ⲛ̅ⲃⲟⲗ ⲧⲁⲓ | nbol tai | fora daqui | fora deste lugar | 23:7 | Azevedo p. 12 e 98 / PDF 58 e 144 | |
+| ⲱⲥⲕ̅ | ōsk | demorar | demorar, prolongar-se | 23:7 | Azevedo p. 126 / PDF 172 | |
+| ⲁⲣⲓⲑⲙⲟⲥ | arithmos | número | ἀριθμός | 23:7 | Strong 706 / PDF 66; LSJ arquivo 1, n15047 | |
+| ⲧⲉⲗⲉⲓⲟⲛ, ⲧⲉⲗⲓⲟⲛ | teleion | perfeito | τέλειος: completo, perfeito | 23:7 | Strong 5046 / PDF 476; LSJ arquivo 22, n102930 | |
+| ⲱⲡ ⲉϩⲟⲩⲛ | ōp ehoun | contar para dentro | contar, incluir na conta | 23:8 | Azevedo p. 126 / PDF 172 | |
+| ⲕⲗⲏⲣⲟⲛⲟⲙⲓⲁ | klēronomia | herança | κληρονομία | 23:8 | Strong 2817 / PDF 265; LSJ arquivo 11, n57876 | |
+| ⲕⲱ ⲉⲃⲟⲗ | kō ebol | soltar | soltar, largar, perdoar | 23:9 | Azevedo p. 36 e 37 / PDF 82 e 83 | Perdoar em 7:20, com pecado; em 26:5, sem objeto (PS26-N07). |
+| ⲥⲱⲧϥ̅, ⲥⲱⲧⲃ̅ | sōtf | purificar; o purificado; purificador | filtrar, coar, purificar | 23:11 | Azevedo p. 95 / PDF 141 | ⲣⲉϥⲥⲱⲧⲃ̅, purificador, em 25:18. |
+| ⲛⲉⲥⲱ⸗ | nesō | ser belo | ser belo | 24:1 | Azevedo p. 59 / PDF 105 | |
+| ϭⲓⲛϣⲁϫⲉ | chinshaje | fala | o falar, a fala | 24:1 | Azevedo p. 179 / PDF 225 | |
+| ⲁⲛⲉⲭⲉ | aneche | suportar | ἀνέχομαι: aguentar, suportar | 24:2 | Azevedo p. 5 / PDF 51; Strong 430 / PDF 41; LSJ arquivo 1, n8575 | |
+| ϭⲱⲛⲧ̅ | chōnt | irar-se | irar-se | 24:2 | Azevedo p. 184 / PDF 230 | |
+| ⲟⲩⲉϩ-ϩⲓⲥⲉ | oueh-hise | causar fadiga | dar trabalho, incomodar | 24:2 | Azevedo p. 154 / PDF 200 | Fadiga desde 7:8. |
+| ⲙⲛ̅ⲧϣⲁⲛϩⲧⲏϥ | mntshanhtēf | compaixão | piedade, compaixão | 24:3 | Azevedo p. 152 / PDF 198 | Misericordioso fica para ⲛⲁⲏⲧ (5:2). |
+| ϯ-ⲟⲩⲟⲉⲓ ⲛ̅ⲥⲁ | ti-ouoei nsa | ir em busca de | sair à procura | 25:2 | Azevedo p. 115 / PDF 161 | Divisão de palavras do impresso (F37). |
+| ⲙⲛ̅ⲧⲁⲕⲣⲓⲃⲏⲥ | mntakribēs | exatidão | ἀκριβής: exato, preciso | 25:2 | Strong 195 / PDF 19; LSJ arquivo 1, n3466 | |
+| ϫⲓ-ⲥⲙⲏ | ji-smē | escutar | prestar ouvido | 25:4 | Azevedo p. 88 / PDF 134 | Ouvir fica para ⲥⲱⲧⲙ̅. |
+| ⲥⲫⲣⲁⲅⲓⲥ | sphragis | selo | σφραγίς: selo, marca do selo | 25:6 | Strong 4973 / PDF 469; LSJ arquivo 21, n101731 | |
+| ⲉⲡⲓⲥⲡⲟⲩⲇⲁⲥⲧⲏⲥ | epispoudastēs | apressador [?] | ἐπισπουδαστής: o que faz andar um trabalho; ou ⲡⲓ- com σπουδαστής | 25:12 | LSJ arquivo 5, n40949, e arquivo 21, n96103 | Dúvida aberta (PS25-N07; REVISAO-PENDENTE, ps-25-12). |
+| ⲕⲩⲕⲗⲟⲥ | kyklos | círculo | κύκλος: círculo; órbita dos astros | 25:12 | Strong 2945 / PDF 275; LSJ arquivo 11, n60646 | |
+| ⲕⲱⲧⲉ, ϭⲓⲛⲕⲱⲧⲉ | kōte | girar; o girar | virar, girar | 25:12; 25:20 | Azevedo p. 38 / PDF 84 | Com ⲉ, rodear (1:16; 26:6). |
+| ⲙⲟⲩⲉⲓⲟⲟⲩⲉ | moueiooue | águas (dos olhos) | plural de ⲙⲟⲟⲩ, água | 25:13 | Azevedo p. 52 / PDF 98 | As lágrimas (PS25-N08). |
+| ϥⲱⲧⲉ | fōte | suor | suor | 25:13 | Azevedo p. 144 / PDF 190 | |
+| ⲥⲱⲟⲩϩ ⲉϩⲟⲩⲛ | sōouh ehoun | reunir | juntar, recolher | 25:15 | Azevedo p. 95 e 96 / PDF 141 e 142 | Recolher para cima fica para ⲱⲗ ⲉϩⲣⲁⲓ (10:3). |
+| ⲧⲃ̅ⲛⲏ | tbnē | gado | animal doméstico | 25:16 | Azevedo p. 100 / PDF 146 | |
+| ϫⲁⲧⲃⲉ, ϫⲁⲧϥⲉ | jatbe | réptil | cobra, réptil, verme | 25:16 | Azevedo p. 167 / PDF 213 | |
+| ⲑⲏⲣⲓⲟⲛ | thērion | fera | θηρίον: animal selvagem | 25:16 | Strong 2342 / PDF 220; LSJ arquivo 9, n48760 | |
+| ϩⲁⲗⲏⲧ | halēt | ave | ave | 25:16 | Azevedo p. 146 / PDF 192 | |
+| ⲥⲟⲣⲙ̅ | sorm | borra | borra do vinho ou do azeite | 25:19 | Azevedo p. 91 / PDF 137 | Não é ⲥⲱⲣⲙ̅, extraviar-se (21:15). |
+| ⲥⲃⲟⲕ | sbok | diminuir | ficar pouco, pequeno | 26:1 | Azevedo p. 85 / PDF 131 | Cinco verbos de perder força, uma palavra para cada um (PS26-N02). |
+| ϭⲱϫⲃ̅ | chōjb | minguar | ser menos, diminuir | 26:1 | Azevedo p. 185 / PDF 231 | |
+| ⲁⲧⲟⲛⲓ | atoni | afrouxar | ἀτονέω: estar frouxo, exausto | 26:1 | LSJ arquivo 1, n17144 | |
+| ⲣ̅-ⲁⲧϭⲟⲙ | r-atchom | ficar sem força | tornar-se sem força | 26:1 | Azevedo p. 181 / PDF 227 (ϭⲟⲙ) | |
+| ⲁⲣⲭⲓ | archi | começar | ἄρχομαι | 26:2 | Strong 756 / PDF 71; LSJ arquivo 1, n16051 | |
+| ⲱϫⲛ̅ | ōjn | acabar | cessar, acabar, perecer | 26:2 | Azevedo p. 127 / PDF 173 | |
+| ⲣ̅-ϭⲱⲃ | r-chōb | enfraquecer | ficar fraco | 26:2 | Azevedo p. 178 / PDF 224 | |
+| ⲯⲏⲫⲟⲥ | psēphos | cômputo | ψῆφος: pedrinha de contar, conta | 26:5 | Strong 5586 / PDF 533; LSJ arquivo 26, n115675 | Cálculo fica para ⲱⲡ (21:7). |
+| ⲛ̅ⲧⲉⲩⲛⲟⲩ | nteunou | imediatamente | na hora | 26:5 | Azevedo p. 115 / PDF 161 | |
+| ⲑⲗⲓⲃⲉ | thlibe | ficar apertado | θλίβω: apertar, oprimir | 26:5 | Azevedo p. 111 / PDF 157; Strong 2346 / PDF 221; LSJ arquivo 9, n48896 | |
+| ⲥⲓⲧⲉ | site | arremessar | lançar, semear | 26:5 | Azevedo p. 87 / PDF 133 | Semear em 7:19; lançar fica para ⲛⲟⲩϫⲉ. |
+| ⲛ̅ⲥⲁⲃⲟⲗ ⲛ̅- | nsabol n- | para longe de | fora de, longe de | 26:5 | Azevedo p. 12 / PDF 58 | |
+| ⲙⲟⲩⲛ (ⲉⲃⲟⲗ) | moun | permanecer [nisso] | continuar a fazer | 26:1 | Azevedo p. 55 / PDF 101 | Permanecer traduz também ϭⲱ, ϭⲉⲉⲧ (14:7; 25:7; Azevedo p. 183 / PDF 229). |
+| ⲱⲙⲕ̅ | ōmk | engolir | engolir | 26:6 | Azevedo p. 125 / PDF 171 | |

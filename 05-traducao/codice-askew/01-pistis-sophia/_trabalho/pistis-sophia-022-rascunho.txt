@@ -1,0 +1,60 @@
+# Pistis Sophia, capítulo 22: rascunho de trabalho (português, análise, notas, trocas).
+# O copta de cada frase vem de fonte/cap-022.txt; montar.py junta tudo em pistis-sophia-022-dados.json.
+# Marcas: "=== ref" abre a frase; "PT:" português; "AN:" análise; "%%%" troca F37; "+++" diferença não trocada;
+# "### id | frases | texto" nota; "***" termo novo.
+
+=== 22:1
+PT: Aconteceu, pois, quando Iesous (ⲓ̅ⲥ̅, Jesus) acabou de dizer estas palavras, estando Filippos (Filipe) sentado, escrevendo toda palavra que Iesous dizia:
+AN: Ⲍ: sinal de parágrafo, sem tradução. ⲁⲥϣⲱⲡⲉ ϭⲉ ⲛ̅ⲧⲉⲣⲉⲓ̅ⲥ̅ ⲟⲩⲱ ⲉϥϫⲱ ⲛ̅ⲛⲉⲓ̈ϣⲁϫⲉ: aconteceu, pois, quando Iesous acabou de dizer estas palavras (9:1). ⲉⲣⲉⲫⲓⲗⲓⲡⲡⲟⲥ ϩⲙⲟⲟⲥ: circunstancial com sujeito nominal, Φίλιππος (LSJ arquivo 24, n111042), e ϩⲙⲟⲟⲥ (2:1; Azevedo p. 156 / PDF 202): estando Filippos sentado. ⲉϥⲥϩⲁⲓ̈: circunstancial, 3ª m. sing., de ⲥϩⲁⲓ (Azevedo p. 96 e 97 / PDF 142 e 143: to write): escrevendo. ⲛ̅ϣⲁϫⲉ ⲛⲓⲙ ⲉⲧⲉⲣⲉⲓ̅ⲥ̅ ϫⲱ ⲙ̅ⲙⲟⲟⲩ: toda palavra, relativo do presente com sujeito nominal: que Iesous dizia.
+
+=== 22:2
+PT: aconteceu, pois, depois destas [coisas], Filippos veio à frente, prostrou-se, adorou os pés de Iesous,
+AN: ⲁⲥϣⲱⲡⲉ ϭⲉ ⲙⲛ̅ⲛ̅ⲥⲁⲛⲁⲓ̈: aconteceu, pois, depois destas [coisas] (8:1). ⲁⲫⲓⲗⲓⲡⲡⲟⲥ ⲉⲓ̈ ⲉⲑⲏ: perfeito I com sujeito nominal, de ⲉⲓ, com ⲉⲑⲏ, para a frente (Azevedo p. 111 / PDF 157: forward, ahead): Filippos veio à frente. ⲁϥⲡⲁϩⲧ̅ϥ̅: prostrou-se (6:4). ⲁϥⲟⲩⲱϣⲧ̅ ⲉⲛⲟⲩⲉⲣⲏⲧⲉ ⲛ̅ⲓ̅ⲥ̅: adorou os pés de Iesous (19:4), com ⲉ no lugar de ⲛ̅.
+
+=== 22:3
+PT: dizendo: Meu senhor, o salvador, dá-me a autoridade para eu falar na tua presença e te perguntar sobre esta palavra, não tendo tu ainda falado conosco sobre os lugares aos quais foste por causa do teu serviço.
+AN: ⲉϥϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉⲡⲁϫⲟⲉⲓⲥ ⲡⲥⲱⲧⲏⲣ: dizendo: meu senhor, o salvador. ϯⲧⲉⲝⲟⲩⲥⲓⲁ ⲛⲁⲓ̈: imperativo de ϯ, dar, com o artigo e ἐξουσία (9:1): dá-me a autoridade. ⲉⲧⲣⲁϣⲁϫⲉ ⲙ̅ⲡⲉⲕⲙ̅ⲧⲟ ⲉⲃⲟⲗ: infinitivo causativo, 1ª sing.: para eu falar na tua presença (11:4). ⲁⲩⲱ ⲛ̅ⲧⲁϫⲛⲟⲩⲕ ⲉⲡⲉⲓ̈ϣⲁϫⲉ: e, conjuntivo, 1ª sing., de ϫⲛⲟⲩ (19:6): e te perguntar sobre esta palavra. ⲉⲙⲡⲁⲧⲕ̅ϣⲁϫⲉ ⲛⲙ̅ⲙⲁⲛ ⲉⲛⲧⲟⲡⲟⲥ ⲉⲛⲧⲁⲕⲃⲱⲕ ⲉⲣⲟⲟⲩ: não tendo tu ainda falado conosco sobre os lugares aos quais foste (19:6). ⲉⲧⲃⲉⲧⲉⲕⲇⲓⲁⲕⲟⲛⲓⲁ: por causa do teu serviço (6:5).
+
+=== 22:4
+PT: Respondeu o salvador misericordioso;
+AN: ⲁϥⲟⲩⲱϣⲃ̅ ⲛ̅ϭⲓⲡⲥⲱⲧⲏⲣ ⲛ̅ⲛⲁⲏⲧ: perfeito I, com o sujeito depois: respondeu o salvador; ⲛⲁⲏⲧ preso ao nome por ⲛ̅: misericordioso (5:2).
+
+=== 22:5
+PT: disse a Filippos: A autoridade [está] dada a ti para proferires a palavra que quiseres.
+AN: ⲡⲉϫⲁϥ ⲙ̅ⲫⲓⲗⲓⲡⲡⲟⲥ: disse a Filippos. ϫⲉⲧⲉⲝⲟⲩⲥⲓⲁ ⲧⲟ ⲛⲁⲕ: dois-pontos; ⲧⲟ, qualitativo de ϯ (Azevedo p. 102 / PDF 148: to give), a ti: a autoridade [está] dada a ti. ⲉⲧⲁⲩⲉⲡϣⲁϫⲉ: ⲉ com ⲧⲁⲩⲉ-, forma presa de ⲧⲁⲩⲟ, proferir (21:8; Azevedo p. 99 / PDF 145): para proferires a palavra. ⲉⲧⲉϩⲛⲁⲕ: que quiseres (7:25; Azevedo p. 157 / PDF 203).
+
+=== 22:6
+PT: E respondeu Filippos; disse a Iesous: Meu senhor, por causa de que mistério viraste o atamento dos arcontes (ⲁⲣⲭⲱⲛ, "governantes") e os seus éons (ⲁⲓⲱⲛ, "eras, mundos") e o seu destino e a sua esfera e todos os seus lugares,
+AN: ⲁϥⲟⲩⲱϣⲃ̅ ⲇⲉ ⲛ̅ϭⲓⲫⲓⲗⲓⲡⲡⲟⲥ ⲡⲉϫⲁϥ ⲛ̅ⲓ̅ⲥ̅: e respondeu Filippos; disse a Iesous. ϫⲉⲡⲁϫⲟⲉⲓⲥ: meu senhor. ⲉⲧⲃⲉⲁϣ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ: por causa de que mistério. ⲁⲕⲡⲱⲱⲛⲉ: perfeito I, 2ª m. sing., de ⲡⲱⲱⲛⲉ (15:9): viraste. ⲛ̅ⲧϭⲓⲛⲙⲟⲩⲣ ⲛ̅ⲛⲁⲣⲭⲱⲛ: ϭⲓⲛ-, prefixo de nome de ação (Azevedo p. 179 / PDF 225), com ⲙⲟⲩⲣ, atar (p. 55 / PDF 101: to bind): o atamento dos arcontes. ⲙⲛ̅ⲛⲉⲩⲁⲓⲱⲛ: e os seus éons. ⲙⲛ̅ⲧⲉⲩϩⲓⲙⲁⲣⲙⲉⲛⲏ ⲙⲛ̅ⲧⲉⲩⲥⲫⲁⲓⲣⲁ: e o seu destino e a sua esfera. ⲙⲛ̅ⲛⲉⲩⲧⲟⲡⲟⲥ ⲧⲏⲣⲟⲩ: e todos os seus lugares.
+
+=== 22:7
+PT: e em uma aflição fizeste que se afligissem no seu percurso, e se enganaram no seu curso?
+AN: ⲁⲩⲱ ϩⲛ̅ⲟⲩϩⲃⲁ ⲁⲕⲧⲣⲉⲩⲣ̅ϩⲃⲁ: e, o nome posto na frente e o verbo da mesma raiz, no causativo, 2ª m. sing. com 3ª pl. (21:12, 21:21): em uma aflição fizeste que se afligissem. ϩⲛ̅ⲧⲉⲩϭⲓⲛⲙⲟⲟϣⲉ: no seu percurso (21:7). ⲁⲩⲱ ⲁⲩⲡⲗⲁⲛⲁ: e se enganaram (21:21). ϩⲙ̅ⲡⲉⲩⲇⲣⲟⲙⲟⲥ: do grego δρόμος (LSJ arquivo 4, n28433: course, race; dito também do curso dos astros; Strong 1408, PDF 132): no seu curso.
+
+=== 22:8
+PT: Foi por causa da salvação do mundo, pois, que lhes fizeste isto, ou não?
+AN: ⲛ̅ⲧⲁⲕⲣ̅ⲡⲁⲓ̈ ϭⲉ ⲛⲁⲩ: perfeito II, 2ª m. sing., de ⲉⲓⲣⲉ, com o destaque no complemento (F124): foi [...], pois, que lhes fizeste isto. ⲉⲧⲃⲉⲡⲟⲩϫⲁⲓ̈ ⲙ̅ⲡⲕⲟⲥⲙⲟⲥ: ⲟⲩϫⲁⲓ (Azevedo p. 121 / PDF 167: to become whole, sound, safe, saved; n. health, safety): por causa da salvação do mundo. ϫⲛ̅ⲙ̅ⲙⲟⲛ: ou não (20:3; Azevedo p. 171 / PDF 217).
+
+# Trocas F37: ref | esqueleto da forma recebida (letras sem traços) | forma de trabalho | onde está no impresso | motivo
+
+# Diferenças entre a fonte digital e Schmidt que não viraram troca
++++ 22:6: o impresso tem ⲛ̅ⲛ̅ⲁⲣⲭⲱⲛ, com traço nos dois ⲛ (p. 32, l. 16, ampliada), e a fonte digital ⲛ̅ⲛⲁⲣⲭⲱⲛ, com traço só no primeiro. As letras são as mesmas.
++++ Pontos, apóstrofos, traços por cima das letras e divisão das palavras: diferem como no capítulo 1 (convenções de edição); fica a fonte digital. A pontuação do português é da tradução.
++++ Marcas de página do códice: pelo impresso, a página ⲗⲁ começa em 22:1, depois de ϫⲱ (p. 32, l. 7); a sua segunda coluna, em 22:7, depois de ⲁⲕⲧⲣⲉⲩⲣ̅ϩⲃⲁ (p. 32, l. 18). As marcas {AQ} da fonte digital são aproximadas.
++++ Não conferido: se cada diferença vem da edição de Petermann (1851), da cópia do Marcion Project ou de emenda de Schmidt. Petermann não foi aberto.
+
+# Notas
+### PS22-N01 | 22:1 | Filippos (Filipe). Nome grego, Φίλιππος (LSJ arquivo 24, n111042), na forma da fonte. Sentado, escrevendo: o copta tem dois verbos no circunstancial, que diz o que acontecia ao mesmo tempo. Que Iesous dizia: o presente copta dentro de uma frase passada.
+### PS22-N02 | 22:1-2 | Aconteceu, pois, [...] aconteceu, pois. A frase de 22:1 não se fecha no copta; 22:2 recomeça com as mesmas palavras. A tradução não a completa.
+### PS22-N03 | 22:3 | Dá-me a autoridade. ἐξουσία é poder, permissão, autoridade; o português guarda a palavra usada para os poderes do alto (9:1). Aqui o sentido é licença. Esta palavra: o copta tem o singular, como em 19:6.
+### PS22-N04 | 22:6 | O atamento dos arcontes. ϭⲓⲛⲙⲟⲩⲣ é o ato ou o modo de atar; não tem verbete próprio no Azevedo, e o sentido vem do prefixo ϭⲓⲛ- e do verbo. A frase aponta para os laços em que os arcontes estão atados (11:3); o capítulo 25 conta que foi Ieou quem os atou (25:6). Também se pode ler o modo como estão atados. E o copta deixa ler o atamento dos arcontes e dos seus éons e do seu destino e da sua esfera: ⲙⲛ̅ pode ligar os nomes a atamento ou a arcontes.
+### PS22-N05 | 22:7 | Percurso e curso. Duas palavras: ϭⲓⲛⲙⲟⲟϣⲉ, copta, o modo de andar, e δρόμος, grego, corrida, curso. Em uma aflição fizeste que se afligissem: nome e verbo da mesma raiz, como em 21:12 (PS21-N09).
+### PS22-N06 | 22:8 | Por causa da salvação do mundo [...] ou não? ⲟⲩϫⲁⲓ é ficar são, ficar inteiro, salvar-se. Outro verbo, ⲛⲟⲩϩⲙ̅, é o salvar de 7:8 e 8:8. A tradução usa a família de salvar para os dois; o glossário registra a diferença. O texto não diz se a pergunta é dúvida ou pedido de explicação.
+
+# Termos novos
+*** Filippos (ⲫⲓⲗⲓⲡⲡⲟⲥ)
+*** vir à frente (ⲉⲓ ⲉⲑⲏ)
+*** escrever (ⲥϩⲁⲓ)
+*** atamento (ϭⲓⲛⲙⲟⲩⲣ)
+*** curso (ⲇⲣⲟⲙⲟⲥ)
+*** salvação, salvar-se (ⲟⲩϫⲁⲓ)

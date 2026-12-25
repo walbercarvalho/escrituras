@@ -1,0 +1,87 @@
+{
+ "material": "Pistis Sophia",
+ "testemunho": "Códice Askew (Londres, British Library, Add MS 5114)",
+ "livro": "Pistis Sophia (nome tradicional do tratado), Livro I. O manuscrito não põe título no começo do Livro I; a divisão em capítulos é dos editores.",
+ "trecho": "capítulo 24, frases 24:1 a 24:5 (numeração da fonte digital). Em Schmidt: p. 33, l. 16, a p. 34, l. 1. Página do códice ⲗⲃ; as mudanças de página e de coluna, pelo impresso ampliado, estão na lista de diferenças.",
+ "fonte": "01-fontes/copta-outros/coptic-scriptorium-pistis-sophia/ (Coptic Scriptorium, corpus pistis.sophia 6.2.0, CC-BY 4.0; texto do Marcion Project sobre a edição de Petermann, 1851; F114), arquivo do capítulo 24. Extração: _trabalho/extrair.py, 5 frases; 64 palavras como a fonte as escreve e 11 sinais de pontuação (159 unidades na análise morfológica da fonte).",
+ "conferencia": "Schmidt e MacDermot, Pistis Sophia (Brill, Nag Hammadi Studies 9), copta de Schmidt p. 33 e 34 / PDF 86 e 88, lido em imagem, palavra por palavra, com o aparato; linhas das diferenças ampliadas a 400 dpi (F37). Traduções de apoio, só depois do português pronto: a inglesa antiga embutida na fonte digital e a de MacDermot (PDF 87 e 89). Dicionários abertos em imagem: Azevedo (página impressa = PDF menos 46); Abbott-Smith (página impressa = PDF menos 14); Strong pela camada de texto; léxico Liddell-Scott-Jones (03-dicionarios/lsj-perseus/; F120), citado com o número do arquivo e o identificador do verbete. Gramática: Steindorff, Koptische Grammatik, 2ª edição, 1904 (F123), aberta em imagem; página impressa = PDF menos 26.",
+ "data": "25/12/2026",
+ "estado": "rascunho conferido contra o impresso e relido por leitor independente; aprovação de Walber pendente.",
+ "capitulo": 24,
+ "registros": [
+  {
+   "unidade": "24:1",
+   "original": "Ⲍ ⲁⲥϣⲱⲡⲉ ϭⲉ ⲛ̅ⲧⲉⲣⲉⲓ̅ⲥ̅ ⲟⲩⲱ ⲉϥϫⲱ ⲛ̅ⲛⲉⲓ̈ϣⲁϫⲉ ⲉⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ ⲁⲥⲉ̅ⲓ ⲉⲑⲏ ⲛ̅ϭⲓⲙⲁⲣⲓⲁ ⲧⲉⲧⲛⲉⲥⲱⲥ ϩⲛ̅ⲧⲉⲥϭⲓⲛϣⲁϫⲉ . ⲁⲩⲱ ⲧⲙⲁⲕⲁⲣⲓⲁ ⲁⲥⲡⲁϩ̅ⲧ̅ⲥ̅ ⲉϫⲛ̅ⲛ̅ⲟⲩⲉⲣⲏⲧⲉ ⲛ̅ⲓ̅ⲥ̅ .",
+   "analise": "Ⲍ: sinal de parágrafo, sem tradução. ⲁⲥϣⲱⲡⲉ ϭⲉ ⲛ̅ⲧⲉⲣⲉⲓ̅ⲥ̅ ⲟⲩⲱ ⲉϥϫⲱ ⲛ̅ⲛⲉⲓ̈ϣⲁϫⲉ ⲉⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ: aconteceu, pois, quando Iesous acabou de dizer estas palavras aos seus discípulos (9:1). ⲁⲥⲉ̅ⲓ ⲉⲑⲏ ⲛ̅ϭⲓⲙⲁⲣⲓⲁ: perfeito I, com o sujeito depois: Maria veio à frente (22:2). ⲧⲉⲧⲛⲉⲥⲱⲥ ϩⲛ̅ⲧⲉⲥϭⲓⲛϣⲁϫⲉ: a que é bela (Azevedo p. 59 / PDF 105: ⲛⲉⲥⲱ⸗, to be beautiful) na sua fala (p. 179 / PDF 225: ϭⲓⲛϣⲁϫⲉ, saying, speech). ⲁⲩⲱ ⲧⲙⲁⲕⲁⲣⲓⲁ ⲁⲥⲡⲁϩ̅ⲧ̅ⲥ̅: e a bem-aventurada (17:4), perfeito I, 3ª f. sing.: prostrou-se (19:3). ⲉϫⲛ̅ⲛ̅ⲟⲩⲉⲣⲏⲧⲉ ⲛ̅ⲓ̅ⲥ̅: sobre os pés de Iesous.",
+   "portugues": "Aconteceu, pois, quando Iesous (ⲓ̅ⲥ̅, Jesus) acabou de dizer estas palavras aos seus discípulos, Maria, a que é bela na sua fala, veio à frente, e a bem-aventurada prostrou-se sobre os pés de Iesous."
+  },
+  {
+   "unidade": "24:2",
+   "original": "ⲡⲉϫⲁⲥ ϫⲉⲡⲁϫⲟⲉⲓⲥ ⲁⲛⲉⲭⲉ ⲙ̅ⲙⲟⲓ̈ ⲛ̅ⲧⲁϣⲁϫⲉ ⲙ̅ⲡⲉⲕⲙ̅ⲧⲟ ⲉⲃⲟⲗ · ⲁⲩⲱ ⲙ̅ⲡⲣ̅ϭⲱⲛⲧ̅ ⲉⲣⲟⲓ̈ ϫⲉϯⲟⲩⲉϩϩⲓⲥⲉ ⲉⲣⲟⲕ ⲛ̅ⲟⲩⲙⲏⲏϣⲉ ⲛ̅ⲥⲟⲡ ⲉⲓ̈ϣⲓⲛⲉ ⲙ̅ⲙⲟⲕ ·",
+   "analise": "ⲡⲉϫⲁⲥ ϫⲉⲡⲁϫⲟⲉⲓⲥ: disse: meu senhor. ⲁⲛⲉⲭⲉ ⲙ̅ⲙⲟⲓ̈: imperativo do grego ἀνέχω, ἀνέχομαι (LSJ arquivo 1, n8575: suffer, bear with; Strong 430, PDF 41; Azevedo p. 5 / PDF 51: endure, put up with): suporta-me. ⲛ̅ⲧⲁϣⲁϫⲉ ⲙ̅ⲡⲉⲕⲙ̅ⲧⲟ ⲉⲃⲟⲗ: conjuntivo, 1ª sing.: e eu falarei na tua presença. ⲁⲩⲱ ⲙ̅ⲡⲣ̅ϭⲱⲛⲧ̅ ⲉⲣⲟⲓ̈: e, imperativo negativo, de ϭⲱⲛⲧ̅ (Azevedo p. 184 / PDF 230: to be angry): não te ires contra mim. ϫⲉϯⲟⲩⲉϩϩⲓⲥⲉ ⲉⲣⲟⲕ: porque, presente I, 1ª sing., de ⲟⲩⲉϩ-ϩⲓⲥⲉ (p. 154 / PDF 200: to give trouble): te causo fadiga (7:8). ⲛ̅ⲟⲩⲙⲏⲏϣⲉ ⲛ̅ⲥⲟⲡ: muitas vezes (7:9). ⲉⲓ̈ϣⲓⲛⲉ ⲙ̅ⲙⲟⲕ: circunstancial, 1ª sing., de ϣⲓⲛⲉ (19:7): perguntando-te.",
+   "portugues": "Disse: Meu senhor, suporta-me, e eu falarei na tua presença, e não te ires contra mim, porque te causo fadiga muitas vezes, perguntando-te."
+  },
+  {
+   "unidade": "24:3",
+   "original": "ⲁϥⲟⲩⲱϣⲃ̅ ⲛ̅ϭⲓⲡⲥⲱⲧⲏⲣ ϩⲛ̅ⲟⲩⲙⲛ̅ⲧϣⲁⲛϩⲧⲏϥ ⲡⲉϫⲁϥ ⲙ̅ⲙⲁⲣⲓⲁ ϫⲉⲁϫⲓⲡϣⲁϫⲉ ⲉⲧⲉϩⲛⲉ · ⲁⲩⲱ ⲁⲛⲟⲕ ϯⲛⲁϭⲟⲗⲡϥ̅ ⲛⲉ ⲉⲃⲟⲗ . ϩⲛ̅ⲟⲩⲡⲁⲣⲣⲏⲥⲓⲁ :",
+   "analise": "ⲁϥⲟⲩⲱϣⲃ̅ ⲛ̅ϭⲓⲡⲥⲱⲧⲏⲣ: respondeu o salvador. ϩⲛ̅ⲟⲩⲙⲛ̅ⲧϣⲁⲛϩⲧⲏϥ: ⲙⲛ̅ⲧ-, prefixo de nome abstrato, com ϣⲛ̅-ϩⲧⲏ⸗ (Azevedo p. 152 / PDF 198: to have pity; pity, mercy): em uma compaixão. ⲡⲉϫⲁϥ ⲙ̅ⲙⲁⲣⲓⲁ: disse a Maria. ϫⲉⲁϫⲓⲡϣⲁϫⲉ ⲉⲧⲉϩⲛⲉ: ⲁϫⲓ-, imperativo de ϫⲱ (p. 174 / PDF 220): dize a palavra; ⲉⲧⲉϩⲛⲉ, com a 2ª f. sing.: que quiseres (22:5). ⲁⲩⲱ ⲁⲛⲟⲕ ϯⲛⲁϭⲟⲗⲡϥ̅ ⲛⲉ ⲉⲃⲟⲗ: e eu, futuro I, 1ª sing., de ϭⲱⲗⲡ̅ ⲉⲃⲟⲗ (19:7; p. 184 / PDF 230): a revelarei a ti. ϩⲛ̅ⲟⲩⲡⲁⲣⲣⲏⲥⲓⲁ: com franqueza (6:7).",
+   "portugues": "Respondeu o salvador em uma compaixão; disse a Maria: Dize a palavra que quiseres, e eu a revelarei a ti com franqueza."
+  },
+  {
+   "unidade": "24:4",
+   "original": "ⲁⲥⲟⲩⲱϣⲃ̅ ⲇⲉ ⲛ̅ϭⲓⲙⲁⲣⲓⲁ ⲡⲉϫⲁⲥ ⲛ̅ⲓ̅ⲥ̅ ϫⲉⲡⲁϫⲟⲉⲓⲥ ·",
+   "analise": "ⲁⲥⲟⲩⲱϣⲃ̅ ⲇⲉ ⲛ̅ϭⲓⲙⲁⲣⲓⲁ: e respondeu Maria. ⲡⲉϫⲁⲥ ⲛ̅ⲓ̅ⲥ̅ ϫⲉⲡⲁϫⲟⲉⲓⲥ: disse a Iesous: meu senhor.",
+   "portugues": "E respondeu Maria; disse a Iesous: Meu senhor,"
+  },
+  {
+   "unidade": "24:5",
+   "original": "ⲛ̅ⲁϣ ⲛ̅ϩⲉ ⲛⲉⲣⲉⲛⲉⲯⲩⲭⲟⲟⲩⲉ ⲛⲁⲱⲥⲕ̅ ⲃ̅ⲃⲟⲗ ⲧⲁⲓ̈ · ⲏ̅ ⲉⲩⲛⲁⲥⲟⲧϥⲟⲩ ⲛ̅ⲧⲟϥ ϩⲛ̅ⲟⲩϭⲉⲡⲏ ⲛ̅ⲁϣ ⲛ̅ⲥⲙⲟⲧ ·",
+   "analise": "ⲛ̅ⲁϣ ⲛ̅ϩⲉ: de que maneira (11:4). ⲛⲉⲣⲉⲛⲉⲯⲩⲭⲟⲟⲩⲉ ⲛⲁⲱⲥⲕ̅: imperfeito do futuro com sujeito nominal: as almas teriam demorado (23:7). ⲃ̅ⲃⲟⲗ ⲧⲁⲓ̈: ⲛ̅ⲃⲟⲗ com o ⲛ̅ assimilado ao ⲃ: fora daqui (23:7). ⲏ̅ ⲉⲩⲛⲁⲥⲟⲧϥⲟⲩ ⲛ̅ⲧⲟϥ: ou, futuro II, 3ª pl. sem sujeito, com objeto da 3ª pl., de ⲥⲱⲧϥ̅ (23:11): é que serão purificadas; ⲛ̅ⲧⲟϥ, por sua vez (6:5). ϩⲛ̅ⲟⲩϭⲉⲡⲏ: com pressa. ⲛ̅ⲁϣ ⲛ̅ⲥⲙⲟⲧ: de que modo (21:4).",
+   "portugues": "de que maneira as almas teriam demorado fora daqui? Ou, por sua vez, de que modo é que serão purificadas com pressa?"
+  }
+ ],
+ "trocas": [],
+ "diferencas": [
+  "Pontos, apóstrofos, traços por cima das letras e divisão das palavras: diferem como no capítulo 1 (convenções de edição); fica a fonte digital. A pontuação do português é da tradução.",
+  "Marcas de página do códice: pelo impresso, a segunda coluna da página ⲗⲃ começa em 24:2, dentro de ⲡⲉϫⲁⲥ (p. 33, l. 19). As marcas {AQ} da fonte digital são aproximadas.",
+  "Não conferido: se cada diferença vem da edição de Petermann (1851), da cópia do Marcion Project ou de emenda de Schmidt. Petermann não foi aberto."
+ ],
+ "notas": [
+  {
+   "id": "PS24-N01",
+   "frases": "24:1",
+   "texto": "A que é bela na sua fala. ⲛⲉⲥⲱ⸗ é ser belo; ϭⲓⲛϣⲁϫⲉ é o falar, a fala, o modo de falar. A bem-aventurada é o nome que Iesous lhe deu em 17:4."
+  },
+  {
+   "id": "PS24-N02",
+   "frases": "24:2",
+   "texto": "Suporta-me, e eu falarei. O copta liga ao imperativo um conjuntivo, que pode ser lido também como suporta que eu fale. O verbo é grego, ἀνέχομαι, aguentar com paciência. Te causo fadiga: ao pé da letra, acrescento fadiga a ti, com a palavra de 7:8."
+  },
+  {
+   "id": "PS24-N03",
+   "frases": "24:3",
+   "texto": "Em uma compaixão. ⲙⲛ̅ⲧϣⲁⲛϩⲧⲏϥ é da família de coração (ϩⲏⲧ, ϩⲧⲏ⸗). Fica separada de misericordioso (ⲛⲁⲏⲧ, 5:2 e 22:4). Eu a revelarei: a palavra que Maria disser, isto é, a resposta a ela."
+  },
+  {
+   "id": "PS24-N04",
+   "frases": "24:5",
+   "texto": "De que maneira [...] de que modo. ϩⲉ e ⲥⲙⲟⲧ são duas palavras, e o português usa duas. A primeira pergunta retoma 23:7, e a segunda, 23:11. Serão purificadas: o copta diz as purificarão, sem dizer quem. Fora daqui: ver PS23-N05."
+  }
+ ],
+ "termos_novos": [
+  "ser belo (ⲛⲉⲥⲱ⸗)",
+  "fala (ϭⲓⲛϣⲁϫⲉ)",
+  "suportar (ⲁⲛⲉⲭⲉ)",
+  "irar-se (ϭⲱⲛⲧ̅)",
+  "causar fadiga (ⲟⲩⲉϩ-ϩⲓⲥⲉ)",
+  "compaixão (ⲙⲛ̅ⲧϣⲁⲛϩⲧⲏϥ)"
+ ],
+ "contagem": {
+  "ⲁⲩⲱ": 3,
+  "ⲟⲩⲇⲉ": 0,
+  "ⲁⲗⲗⲁ": 0,
+  "e": 5,
+  "nem": 0,
+  "mas": 0
+ }
+}
