@@ -1674,3 +1674,7 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 ## 25/12/2026: Evangelho de Tomé, texto copta no git (F133)
 
 - Entraram no git thomas_gospel.xml e FONTE.md, sem alteração; o SHA-256 do arquivo guardado no git é o do FONTE.md.
+
+## 25/12/2026: envio do Tomé e da Pistis Sophia ao GitHub (F134)
+
+- Antes do envio: nenhuma senha ou chave conhecida achada nos commits a enviar; a montagem do site foi testada numa cópia do commit, com a estante e os sete leitores.

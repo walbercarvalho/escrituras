@@ -524,6 +524,7 @@ Estante e leitores no ar em https://escrituras-alpha.vercel.app; repositório p�
 - 25/12/2026, etapa 12: Walber aprovou o texto, os termos e os nomes (F132). Plano do livro encerrado. Seguem abertas as 14 dúvidas em REVISAO-PENDENTE.
 - 25/12/2026: nota 23 do vault pessoal atualizada com o Tomé, com autorização de Walber.
 - 25/12/2026: texto copta de Dilley no git (F133).
+- 25/12/2026: envio ao GitHub autorizado, com o leitor do Tomé e o da Pistis Sophia (capítulos 1 a 26) no site (F134).
 
 ## Pistis Sophia (Códice Askew)
 
