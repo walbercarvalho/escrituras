@@ -1713,3 +1713,10 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 
 - Walber escolheu a maiúscula para Deus nos salmos e em 32:16. O texto já estava assim, provisoriamente, e não mudou. Fecha a pendência do lote 8 sobre a PS32-N27.
 - Atualizados: DECISOES.md, a nota PS32-N27, a linha do GLOSSARIO.md e os leitores gerados de novo. As dúvidas do REVISAO-PENDENTE.md continuam abertas. Nada enviado ao GitHub.
+
+## 25/12/2026: Dictionary of Qumran Aramaic (Cook) integrado
+
+- Walber pediu para integrar ao projeto o PDF Dictionary of Qumran Aramaic, de Edward M. Cook (Eisenbrauns, 2015). Cópia feita da pasta Downloads para 03-dicionarios/, com o nome recebido, como os demais arquivos desse tipo. O original continua em Downloads.
+- Conferido: 290 páginas PDF; folha de rosto e dados editoriais nas páginas PDF 5-6; página impressa = PDF menos 24 (PDF 101 = p. 77, PDF 201 = p. 177); camada de texto com hebraico quadrado nos verbetes; SHA-256 registrado no CATALOGO.md, seção 3.5.
+- O PDF fica fora do git pela regra do .gitignore. A obra tem direitos reservados: consultar e citar página, sem copiar verbetes para o texto final.
+- Uso: léxico próprio do aramaico de Qumran, para 1QapGen, 4Q201 e os próximos textos aramaicos, ao lado do Jastrow. Nenhum verbete foi consultado nesta inspeção.
