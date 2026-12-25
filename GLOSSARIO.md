@@ -48,7 +48,7 @@ Registrado em 05/12/2026. Formas propostas em uso, sem apagar as ocorrências se
 - עול: injustiça (III,19-21), distinguida de verdade, perversidade e mentira.
 - מלאך: mensageiro (III,20-24); o campo lexical inclui anjo. Não é um nome pessoal.
 - סוד: conselho reservado (II,25); assembleia/segredo são alternativas do campo.
-- נדה: impureza; águas de impureza é expressão ritual, esclarecida nas notas.
+- נדה: impureza; מי נדה, literalmente águas de impureza, fica águas de purificação (III,4.9; IV,21), porque é a água que remove a impureza (F112).
 - תעודה: determinações [?] em III,10.16; permanece a dúvida de I,9. As novas consultas de סאון e דוכי estão registradas abaixo; as propostas continuam sujeitas à revisão futura.
 
 - תולדות: gerações em III,13.19, após consulta adicional ao Klein p. 694 / PDF 710. Origens foi a opção anterior; natureza permanece alternativa contextual em nota. מעון: morada, p. 365 / PDF 381; não substituir pelo sentido de uma raiz proposta etimologicamente.
@@ -123,7 +123,7 @@ Variações e escolhas contextuais registradas:
 - רצה/רצון: satisfazer a culpa [?], VIII,3; vontade [?], VIII,6; aceitação, VIII,10 e IX,4-5; vontade, IX,13.24; aceitar voluntariamente, IX,24; ter prazer [?], IX,25. Klein p. 626-627 / PDF 642-643. Os encaixes e objetos diferem; nenhuma dessas formas determina sozinha as demais. Ver notas para alternativas.
 - תמים: íntegro/integridade nos contextos de conduta; Klein p. 706 / PDF 722. Não expandir para perfeição doutrinária.
 - טהרה: pureza [?] em VIII,17.24 conserva a dúvida técnica anterior. בור כפיו, pureza das mãos em IX,15, é outra expressão, com בור, Klein p. 82 / PDF 98; não recebeu automaticamente a hipótese alimentar.
-- ביד רמה: com mão elevada [?], VIII,17.22 e IX,1; imagem de ação deliberada/desafiadora. רום, Klein p. 611 / PDF 627. Não confundir com ברמיה, com engano, VIII,22.
+- ביד רמה: com mão elevada [em desafio], V,12, VIII,17.22 e IX,1 (F112); imagem de ação deliberada/desafiadora. רום, Klein p. 611 / PDF 627. Não confundir com ברמיה, com engano, VIII,22.
 - למוד: medir [?] em IX,13, com alternativa aprender. Klein מדד p. 318 / PDF 334 e למד p. 302 / PDF 318. A relação com pesar favorece medir; a grafia e a ausência de vogais impedem certeza.
 - עושיו: seus fazedores [?] em IX,26 conserva a forma plural aparente; seu Criador é alternativa contextual, adotada pelo inglês. Klein עשה p. 488 / PDF 504 não resolve a morfologia nem o número do referente.
 

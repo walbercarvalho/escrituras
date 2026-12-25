@@ -1441,3 +1441,11 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Inventário de dicionários e referências: usados por material, com arquivo, língua e conversão de página impressa para PDF, e os que estão na pasta sem uso (grego: Abbott-Smith, Strong; copta: Azevedo, Takla, índices Brill; hebraico: DCH IV, La Sor, Biblical Lexicology, Groom). Gravado no vault e na seção 12 do CATALOGO.md. As conversões vieram dos balanços e das notas; conferir no cabeçalho da imagem antes de citar (L069).
 - Decisões registradas: F109 (agentes em série) e F110 (documentação no vault).
 
+## 25/12/2026: Regra da Comunidade, correções das auditorias do portal (F112)
+
+- Fonte dos achados: auditorias independentes do Codex (24/12) e do Antigravity (25/12) no projeto do portal, avaliadas contra o hebraico de cada linha. Walber aprovou as 13 correções, com antes e depois.
+- Mudaram 19 linhas: I,10; III,4.9.18.19; IV,15.21.22; V,12.18; VI,27; VII,16; VIII,17.22; IX,1; X,21.22; XI,1.6. O original não mudou.
+- As notas dessas passagens dizem o que mudou e guardam a forma literal. O campo de análise dos dados, anterior à tradução, e os registros de conferência de 05 e 06/12 ficaram como foram escritos.
+- Saíram quatro marcas [?]: VIII,17, VIII,22 e IX,1 (mão elevada) e XI,6 (sabedoria oculta). A de VI,27 continua. REVISAO-PENDENTE.md e GLOSSARIO.md atualizados.
+- Nenhum dicionário foi aberto de novo. Em VI,27, o apoio é o paralelo de 1 Samuel 25:26.33; em III,4, o uso de מי נדה como água que purifica.
+- Leitura de estudo, leitor e estante gerados de novo. Nada foi publicado.

@@ -98,7 +98,7 @@ acabarem-se, sem remanescente nem escape para eles.
 
 vacat באלה תולדות כול בני איש ובמפלגיהן ינחלו כול צבאותם לדורותם ובדרכיהן יתהלכו וכול פעולת
 
-Nestas [estão] as gerações de todos os filhos de homem, e nas divisões delas herdarão todas as suas hostes por suas gerações, e nos caminhos delas andarão. E toda atividade de
+Nestas [estão] as gerações de todos os filhos de homem, e nas divisões delas todas as suas hostes terão herança por suas gerações, e nos caminhos delas andarão. E toda atividade de
 
 **IV,16**
 
@@ -134,13 +134,13 @@ o tempo do juízo determinado. E então El purificará, por sua verdade, todas a
 
 בשרו ולטהרו ברוח קודש מכול עלילות רשעה ויז עליו רוח אמת כמי נדה מכול תועבות שקר והתגולל
 
-sua carne e purificá-lo por ruach de santidade de todas as ações de perversidade; e aspergirá sobre ele ruach de verdade como águas de impureza, [purificando-o] de todas as abominações de mentira e do revolver-se
+sua carne e purificá-lo por ruach de santidade de todas as ações de perversidade; e aspergirá sobre ele ruach de verdade como águas de purificação, [purificando-o] de todas as abominações de mentira e do revolver-se
 
 **IV,22**
 
 ברוח נדה להבין ישרים בדעת עליון וחכמת בני שמים להשכיל תמימי דרך כיא בם בחר אל לברית עולמים
 
-em ruach de impureza, para dar entendimento aos retos no conhecimento de Elyon (עליון, "Altíssimo") e [na] sabedoria dos filhos de shamayim (שמים, "céus"), para dar entendimento aos íntegros de caminho, pois neles escolheu El para aliança de eternidade.
+em ruach de impureza, para dar entendimento aos retos no conhecimento de Elyon (עליון, "Altíssimo") e [na] sabedoria dos filhos de shamayim (שמים, "céus"), para dar entendimento aos íntegros de caminho, pois a eles escolheu El para aliança de eternidade.
 
 **IV,23**
 
@@ -218,7 +218,7 @@ A releitura comparada corrigiu na ira da indignação de El [com] vinganças par
 
 **N13 | IV,15-17.25**
 
-[?] בד בבד fica uma ao lado da outra em IV,16 e IV,25. Klein, בד, p. 63 / PDF 79, documenta parte/porção e a família de separação, mas não decide esta fórmula em 1QS. O apoio lê partes iguais. A forma em uso não afirma igualdade de força, duração ou valor entre as duas ruchot; essas conclusões não decorrem automaticamente da expressão. תולדות continua gerações, conforme III,13.19 e Klein p. 694 / PDF 710. As divisões alternam sufixos de gênero no testemunho; não se normalizou o original para uniformizá-los.
+[?] בד בבד fica uma ao lado da outra em IV,16 e IV,25. Klein, בד, p. 63 / PDF 79, documenta parte/porção e a família de separação, mas não decide esta fórmula em 1QS. O apoio lê partes iguais. A forma em uso não afirma igualdade de força, duração ou valor entre as duas ruchot; essas conclusões não decorrem automaticamente da expressão. תולדות continua gerações, conforme III,13.19 e Klein p. 694 / PDF 710. As divisões alternam sufixos de gênero no testemunho; não se normalizou o original para uniformizá-los. Em IV,15, todas as suas hostes é o sujeito de ינחלו, terão herança, e não a coisa herdada (revisto em 25/12/2026, F112).
 
 **N14 | IV,19**
 
@@ -230,11 +230,11 @@ A releitura comparada corrigiu na ira da indignação de El [com] vinganças par
 
 **N16 | IV,21-22**
 
-Águas de impureza conserva a expressão מי נדה e a nota ritual já registrada em III,4.9: água empregada para remover impureza. Ruach de santidade, de verdade e de impureza continuam distintas. [Purificando-o] explicita em português a ligação do meio de aspersão com a remoção expressa por מ; é suplemento, não um verbo adicional no hebraico. Revolver-se em ruach de impureza continua o גלל de IV,19, sem apagar a imagem pela tradução de apoio.
+Águas de purificação dá o sentido de מי נדה, literalmente águas de impureza, como em III,4.9: água empregada para remover impureza (revisto em 25/12/2026, F112). Ruach de santidade, de verdade e de impureza continuam distintas. [Purificando-o] explicita em português a ligação do meio de aspersão com a remoção expressa por מ; é suplemento, não um verbo adicional no hebraico. Revolver-se em ruach de impureza continua o גלל de IV,19, sem apagar a imagem pela tradução de apoio.
 
 **N17 | IV,22**
 
-עליון é o título Elyon, Altíssimo, conforme F10-F12; Klein p. 473 / PDF 489 registra alto/superior e o título. שמים passa a shamayim, céus, conforme a entrada já prevista no glossário, agora com consulta efetiva ao Klein p. 666 / PDF 682. Não se atribui à palavra a etimologia popular águas elevadas. Filhos de shamayim mantém a designação do original sem substituí-la por anjos.
+עליון é o título Elyon, Altíssimo, conforme F10-F12; Klein p. 473 / PDF 489 registra alto/superior e o título. שמים passa a shamayim, céus, conforme a entrada já prevista no glossário, agora com consulta efetiva ao Klein p. 666 / PDF 682. Não se atribui à palavra a etimologia popular águas elevadas. Filhos de shamayim mantém a designação do original sem substituí-la por anjos. Em בם בחר, a preposição ב introduz quem é escolhido: a eles escolheu, no lugar de neles escolheu (revisto em 25/12/2026, F112).
 
 **N18 | IV,23**
 

@@ -34,7 +34,7 @@
       "numero": 4,
       "original": "לוא יתחשב לוא יזכה בכפורים ולוא יטהר במי נדה ולוא יתקדש בימים",
       "analise": "לוא יתחשב: חשב Hithpael 3ms negado; encerra a avaliação anterior. לוא יזכה בכפורים: זכה Qal 3ms + כפור plural, não ficará puro por expiações. ולוא יטהר: טהר Qal 3ms, purificar-se, במי נדה, águas de impureza. ולוא יתקדש: קדש Hithpael, santificar-se. בימים, nos mares, não dias neste paralelo hídrico.",
-      "portugues": "não será contado. Não ficará puro por expiações e não se purificará com águas de impureza, e não se santificará nos mares"
+      "portugues": "não será contado. Não ficará puro por expiações e não se purificará com águas de purificação, e não se santificará nos mares"
     },
     {
       "numero": 5,
@@ -64,7 +64,7 @@
       "numero": 9,
       "original": "בשרו להזות במי נדה ולהתקדש במי דוכי ויהכין פעמיו להלכת תמים",
       "analise": "בשרו: carne dele, sujeito de יטהר anterior. להזות: נזה Hiphil infinitivo, aspergir; במי נדה: águas de impureza. ולהתקדש: קדש Hithpael infinitivo, santificar-se. במי דוכי: ב instrumental + מי, plural construto de água, + דוכי, substantivo no campo de pureza; DCH II p. 437 / PDF 441 cita a ocorrência. Águas de pureza [?] é a proposta revista. ויהכין: כון Hiphil 3ms, preparar/firmar. פעמיו: passos dele. להלכת תמים: הלך infinitivo, andar íntegro.",
-      "portugues": "sua carne, para aspergir com águas de impureza e santificar-se com águas de pureza [?]. E firmará seus passos para andar íntegro"
+      "portugues": "sua carne, para aspergir com águas de purificação e santificar-se com águas de pureza [?]. E firmará seus passos para andar íntegro"
     },
     {
       "numero": 10,
@@ -118,13 +118,13 @@
       "numero": 18,
       "original": "תבל וישם לו שתי רוחות להתהלך בם עד מועד פקודתו הנה רוחות",
       "analise": "תבל: mundo, completa o domínio humano. וישם לו: שים Qal 3ms, pôs para ele. שתי רוחות: duas ruchot, numeral feminino. להתהלך בם: הלך Hithpael infinitivo, andar nelas; sufixo masculino retoma רוח, que admite dois gêneros. עד מועד פקודתו: até o tempo da visitação dele. הנה רוחות: eis ruchot, identificação na linha 19.",
-      "portugues": "mundo, e pôs para ele duas ruchot, para andar nelas até o tempo de sua visitação. Eis as ruchot:"
+      "portugues": "mundo, e pôs para ele duas ruchot, para andar nelas até o tempo de sua visitação. Eis as ruchot"
     },
     {
       "numero": 19,
       "original": "האמת והעול במעון אור תולדות האמת וממקור חושך תולדות העול",
       "analise": "האמת והעול: a verdade e a injustiça, nomes coordenados. במעון אור: morada de luz. תולדות האמת: origens da verdade, ילד. וממקור חושך: e de fonte de escuridão. תולדות העול: origens da injustiça. Frases nominais sem foi/criou expressos.",
-      "portugues": "a verdade e a injustiça. Em morada de luz [estão] as gerações da verdade; e de fonte de escuridão, as gerações da injustiça."
+      "portugues": "da verdade e da injustiça. Em morada de luz [estão] as gerações da verdade; e de fonte de escuridão, as gerações da injustiça."
     },
     {
       "numero": 20,
@@ -200,7 +200,7 @@
     {
       "id": "N5",
       "linhas": "III,4-9",
-      "texto": "Águas de impureza traduz מי נדה literalmente; no contexto são águas usadas em relação à remoção da impureza, não uma afirmação de que a água contamina. Klein נדה, p. 405 / PDF 421. O texto condiciona a eficácia dos atos de purificação à conduta. Impuro, impuro foi mantido, assim como mares e rios. Não se adiciona um rito que o texto não especifica."
+      "texto": "Águas de purificação dá o sentido de מי נדה, literalmente águas de impureza: no contexto são águas usadas para remover a impureza, e a forma literal, usada antes, fazia entender que a água contamina (revisto em 25/12/2026, F112). Klein נדה, p. 405 / PDF 421. O texto condiciona a eficácia dos atos de purificação à conduta. Impuro, impuro foi mantido, assim como mares e rios. Não se adiciona um rito que o texto não especifica."
     },
     {
       "id": "N6",
@@ -255,7 +255,7 @@
     {
       "id": "N16",
       "linhas": "III,18-21",
-      "texto": "As duas ruchot são qualificadas como verdade e injustiça. O apoio usa deceit para עול; conservou-se injustiça para não fundir עול com mentira. A luz tem morada (מעון) e a escuridão, fonte (מקור); não se uniformizaram as duas imagens. Príncipe de luzes conserva o plural אורים. Mensageiro verte מלאך, Klein p. 348 / PDF 364, cujo campo inclui mensageiro divino/anjo; o título não é substituído por um nome pessoal não escrito. עול, Klein p. 466 / PDF 482, registra injustiça; מעון, p. 365 / PDF 381, morada/habitação. A etimologia proposta de מעון não autoriza substituir morada por fonte."
+      "texto": "As duas ruchot são da verdade e da injustiça: רוחות, no fim de 18, liga-se a האמת והעול, no começo de 19. A redação anterior as igualava à verdade e à injustiça (revisto em 25/12/2026, F112). O apoio usa deceit para עול; conservou-se injustiça para não fundir עול com mentira. A luz tem morada (מעון) e a escuridão, fonte (מקור); não se uniformizaram as duas imagens. Príncipe de luzes conserva o plural אורים. Mensageiro verte מלאך, Klein p. 348 / PDF 364, cujo campo inclui mensageiro divino/anjo; o título não é substituído por um nome pessoal não escrito. עול, Klein p. 466 / PDF 482, registra injustiça; מעון, p. 365 / PDF 381, morada/habitação. A etimologia proposta de מעון não autoriza substituir morada por fonte."
     },
     {
       "id": "N17",

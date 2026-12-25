@@ -80,7 +80,7 @@ no caminho de perversidade, pois não foram contados em sua aliança, pois não 
 
 בם לאש<ש>מה והנגלות עשו ביד רמה לעלות אף למשפט ולנקום נקם באלות ברית לעשות בם {מ}שפטים
 
-para culpa, e [quanto às] reveladas, agiram com mão elevada, para levantar ira para juízo e vingar vingança pelas maldições da aliança, para executar neles juízos
+para culpa, e [quanto às] reveladas, agiram com mão elevada [em desafio], para levantar ira para juízo e vingar vingança pelas maldições da aliança, para executar neles juízos
 
 **V,13**
 
@@ -116,7 +116,7 @@ que não seja mediante preço, conforme está escrito: Afastai-vos do ser humano
 
 כול אשר לוא נחשבו בבריתו להבדיל אותם ואת כול אשר להם ולוא ישען איש הקודש על כול מעשי
 
-todos os que não foram contados em sua aliança, [é preciso] separar a eles e a tudo que lhes pertence. E não se apoie homem de santidade em todas as obras de
+todos os que não foram contados em sua aliança, [é preciso] separar a eles e a tudo que lhes pertence. E não se apoie homem de santidade em nenhuma das obras de
 
 **V,19**
 
@@ -198,7 +198,7 @@ Juramento de obrigação conserva שבועת אסר; Klein אסר, p. 45 / PDF 6
 
 **N8 | V,11-12**
 
-Em לאש<ש>מה, os sinais angulares da edição propõem retirar o ש excedente; em {מ}שפטים, as chaves registram cancelamento do copista. A tradução culpa e juízos acompanha as leituras assim distinguidas. Klein שפט, p. 675 / PDF 691, registra o substantivo em plural para juízos/punições; a falta do מ não foi resolvida inserindo-o de volta no original. Mão elevada é a imagem de ביד רמה, para agir em desafio; o apoio explica seu sentido por desrespeito. Vingar vingança conserva a repetição da fonte.
+Em לאש<ש>מה, os sinais angulares da edição propõem retirar o ש excedente; em {מ}שפטים, as chaves registram cancelamento do copista. A tradução culpa e juízos acompanha as leituras assim distinguidas. Klein שפט, p. 675 / PDF 691, registra o substantivo em plural para juízos/punições; a falta do מ não foi resolvida inserindo-o de volta no original. Mão elevada é a imagem de ביד רמה, para agir em desafio; [em desafio] dá o sentido no texto (revisto em 25/12/2026, F112). O apoio explica seu sentido por desrespeito. Vingar vingança conserva a repetição da fonte.
 
 **N9 | V,13**
 
@@ -214,7 +214,7 @@ O apoio identifica as citações como Ex 23:7 e Is 2:22. A tradução foi feita 
 
 **N12 | V,16-19**
 
-Que não seja mediante preço mantém a restrição de V,17, sem converter a sequência em proibição absoluta de toda troca. As negativas de comer, beber e tomar continuam distintas. Vapor conserva הבל e sua imagem de vacuidade; o apoio interpreta inutilidade. O original não foi trocado por um nome diferente para obter essa explicação. [É preciso] em V,18 assinala a ligação portuguesa acrescentada à construção infinitiva de separação.
+Que não seja mediante preço mantém a restrição de V,17, sem converter a sequência em proibição absoluta de toda troca. As negativas de comer, beber e tomar continuam distintas. Vapor conserva הבל e sua imagem de vacuidade; o apoio interpreta inutilidade. O original não foi trocado por um nome diferente para obter essa explicação. [É preciso] em V,18 assinala a ligação portuguesa acrescentada à construção infinitiva de separação. Na mesma linha, a negação com כול é total: em nenhuma das obras, no lugar de em todas as obras (revisto em 25/12/2026, F112).
 
 **N13 | V,20**
 

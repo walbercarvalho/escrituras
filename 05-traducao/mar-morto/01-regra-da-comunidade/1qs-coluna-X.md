@@ -182,15 +182,15 @@ contra os que voltam da transgressão, e não terei misericórdia
 
 על כול סוררי דרך לוא אנחם בנכאים עד תום דרכם ובליעל לוא אשמור בלבבי ולוא ישמע בפי
 
-de todos os que se desviam do caminho;\
+de nenhum dos que se desviam do caminho;\
 não terei consolo nas aflições [?], até o fim do caminho deles.\
-E Beliyyaal (בליעל, perversidade, desvalor)
+E Beliyyaal (בליעל, perversidade, desvalor)\
+não guardarei em meu coração; e não se ouvirão em minha boca
 
 **X,22**
 
 נבלות וכחש עוון ומרמות וכזבים לוא ימצאו בשפתי ופרי קודש בלשוני ושקוצים
 
-não guardarei em meu coração; e não se ouvirão em minha boca\
 insensatezes, nem mentira culpável [?], nem enganos;\
 e falsidades não serão encontradas em meus lábios.\
 E fruto de santidade [estará] em minha língua; e abominações
@@ -358,7 +358,7 @@ A imagem PDF 121 conserva ש supralinear em שחת e substitui טור באף ל�
 
 Passagem: X,20.
 
-Retirar a cólera dos injustos e não guardar cólera contra os que voltam são enunciados distintos. ארצה fica aceitarei, sem objeto inventado; a referência pessoal e o sentido de favor são discutíveis. Consulta anterior רצה, Klein p. 626-627 / PDF 642-643. Não suavizei a recusa de misericórdia.
+Retirar a cólera dos injustos e não guardar cólera contra os que voltam são enunciados distintos. ארצה fica aceitarei, sem objeto inventado; a referência pessoal e o sentido de favor são discutíveis. Consulta anterior רצה, Klein p. 626-627 / PDF 642-643. Não suavizei a recusa de misericórdia. A negação com כול, no começo de 21, é total: de nenhum dos que se desviam, no lugar de todos os que se desviam (revisto em 25/12/2026, F112).
 
 ### N23
 

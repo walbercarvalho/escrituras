@@ -17,7 +17,7 @@
 aos que erram na ruach (רוח, espírito) entendimento,\
 e para dar entendimento aos curvados, com instrução;\
 e para retribuir humildade [?] diante dos elevados de ruach,\
-e com ruach quebrantada aos homens da
+e com ruach quebrantada aos homens do
 
 **XI,2**
 
@@ -58,9 +58,8 @@ dos mistérios de sua maravilha no que existe eternamente.
 
 הביטה עיני תושיה אשר נסתרה מאנוש דעה ומזמת ערמה מבני אדם מקור צדקה ומקוה
 
-Meu olho contemplou sabedoria;\
-conhecimento que ficou oculto ao mortal [?]\
-e propósito de prudência, aos filhos de homem;\
+Meu olho contemplou sabedoria que ficou oculta ao mortal,\
+conhecimento e propósito de prudência, [ocultos] aos filhos de homem;\
 fonte de justiça e reservatório [?] de
 
 **XI,7**
@@ -240,7 +239,7 @@ Fonte, juízo, luz e mistérios formam sequência nominal. בהויא עולם a
 
 Passagem: XI,6.
 
-Conhecimento que ficou oculto ao mortal [?] reordena אשר נסתרה מאנוש דעה; o feminino נסתרה pode retomar תושיה, sabedoria, enquanto דעה é aposição ou objeto de contemplou. O rascunho qualificava mortal com de conhecimento sem preposição suficiente. A relação dos nomes continua aberta. תושיה: Klein p. 696 / PDF 712. Incluído o waw supralinear de מאנוש.
+Sabedoria que ficou oculta ao mortal: o feminino נסתרה retoma תושיה, sabedoria, que vem logo antes, e דעה, conhecimento, abre a aposição. [Ocultos] é suplemento português: supre o verbo em מבני אדם. A redação anterior, conhecimento que ficou oculto ao mortal [?], reordenava a frase; o [?] saiu (revisto em 25/12/2026, F112). תושיה: Klein p. 696 / PDF 712. Incluído o waw supralinear de מאנוש.
 
 ### N9
 

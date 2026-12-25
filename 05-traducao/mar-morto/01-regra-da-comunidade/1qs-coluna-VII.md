@@ -116,7 +116,7 @@ dias. E aquele que tirar sua mão esquerda para gesticular [?] com ela será pen
 
 והבדילהו שנה אחת מטהרת הרבים ונענש ואיש ברבים ילך רכיל לש{ו}לח הואה מאתם
 
-[o encarregado] o separará por um ano da pureza [?] dos muitos, e será penalizado. E o homem que andar em maledicência contra os muitos: [é] para expulsar de entre eles
+[o encarregado] o separará por um ano da pureza [?] dos muitos, e será penalizado. E o homem que andar em maledicência contra os muitos: ele [é] para ser expulso de entre eles
 
 **VII,17**
 
@@ -262,7 +262,7 @@ Gesticular [?] para לשוח: Klein שוח p. 644 / PDF 660 registra andar/refle
 
 ### N15: VII,15-16
 
-Andar em maledicência, רכיל/רכל, Klein p. 618 / PDF 634. O texto distingue ofensa a um companheiro de ofensa aos muitos. A primeira recebe um ano fora da pureza [?], a segunda, expulsão sem retorno. A dúvida técnica de pureza é a de VI N11, Klein p. 240 / PDF 256.
+Andar em maledicência, רכיל/רכל, Klein p. 618 / PDF 634. O texto distingue ofensa a um companheiro de ofensa aos muitos. A primeira recebe um ano fora da pureza [?], a segunda, expulsão sem retorno. Ele, em VII,16, traduz o pronome הואה, que faltava (revisto em 25/12/2026, F112). A dúvida técnica de pureza é a de VI N11, Klein p. 240 / PDF 256.
 
 <a id="n16"></a>
 

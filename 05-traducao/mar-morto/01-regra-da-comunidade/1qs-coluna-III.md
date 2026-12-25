@@ -32,7 +32,7 @@ em seu retorno [?]. E não será justo ao buscar a obstinação de seu coração
 
 לוא יתחשב לוא יזכה בכפורים ולוא יטהר במי נדה ולוא יתקדש בימים
 
-não será contado. Não ficará puro por expiações e não se purificará com águas de impureza, e não se santificará nos mares
+não será contado. Não ficará puro por expiações e não se purificará com águas de purificação, e não se santificará nos mares
 
 **III,5**
 
@@ -62,7 +62,7 @@ as suas iniquidades; e pela ruach de retidão e humildade será expiado seu peca
 
 בשרו להזות במי נדה ולהתקדש במי דוכי ויהכין פעמיו להלכת תמים
 
-sua carne, para aspergir com águas de impureza e santificar-se com águas de pureza [?]. E firmará seus passos para andar íntegro
+sua carne, para aspergir com águas de purificação e santificar-se com águas de pureza [?]. E firmará seus passos para andar íntegro
 
 **III,10**
 
@@ -116,13 +116,13 @@ e, ao existirem para suas determinações [?], conforme o pensamento de sua gló
 
 תבל וישם לו שתי רוחות להתהלך בם עד מועד פקודתו הנה רוחות
 
-mundo, e pôs para ele duas ruchot, para andar nelas até o tempo de sua visitação. Eis as ruchot:
+mundo, e pôs para ele duas ruchot, para andar nelas até o tempo de sua visitação. Eis as ruchot
 
 **III,19**
 
 האמת והעול במעון אור תולדות האמת וממקור חושך תולדות העול
 
-a verdade e a injustiça. Em morada de luz [estão] as gerações da verdade; e de fonte de escuridão, as gerações da injustiça.
+da verdade e da injustiça. Em morada de luz [estão] as gerações da verdade; e de fonte de escuridão, as gerações da injustiça.
 
 **III,20**
 
@@ -186,7 +186,7 @@ A coluna começa continuando II,26: sua alma é sujeito de rejeitou. ביסור�
 
 **N5 | III,4-9**
 
-Águas de impureza traduz מי נדה literalmente; no contexto são águas usadas em relação à remoção da impureza, não uma afirmação de que a água contamina. Klein נדה, p. 405 / PDF 421. O texto condiciona a eficácia dos atos de purificação à conduta. Impuro, impuro foi mantido, assim como mares e rios. Não se adiciona um rito que o texto não especifica.
+Águas de purificação dá o sentido de מי נדה, literalmente águas de impureza: no contexto são águas usadas para remover a impureza, e a forma literal, usada antes, fazia entender que a água contamina (revisto em 25/12/2026, F112). Klein נדה, p. 405 / PDF 421. O texto condiciona a eficácia dos atos de purificação à conduta. Impuro, impuro foi mantido, assim como mares e rios. Não se adiciona um rito que o texto não especifica.
 
 **N6 | III,6**
 
@@ -230,7 +230,7 @@ A revisão separou não há [como] alterar de Em sua mão [estão] os juízos de
 
 **N16 | III,18-21**
 
-As duas ruchot são qualificadas como verdade e injustiça. O apoio usa deceit para עול; conservou-se injustiça para não fundir עול com mentira. A luz tem morada (מעון) e a escuridão, fonte (מקור); não se uniformizaram as duas imagens. Príncipe de luzes conserva o plural אורים. Mensageiro verte מלאך, Klein p. 348 / PDF 364, cujo campo inclui mensageiro divino/anjo; o título não é substituído por um nome pessoal não escrito. עול, Klein p. 466 / PDF 482, registra injustiça; מעון, p. 365 / PDF 381, morada/habitação. A etimologia proposta de מעון não autoriza substituir morada por fonte.
+As duas ruchot são da verdade e da injustiça: רוחות, no fim de 18, liga-se a האמת והעול, no começo de 19. A redação anterior as igualava à verdade e à injustiça (revisto em 25/12/2026, F112). O apoio usa deceit para עול; conservou-se injustiça para não fundir עול com mentira. A luz tem morada (מעון) e a escuridão, fonte (מקור); não se uniformizaram as duas imagens. Príncipe de luzes conserva o plural אורים. Mensageiro verte מלאך, Klein p. 348 / PDF 364, cujo campo inclui mensageiro divino/anjo; o título não é substituído por um nome pessoal não escrito. עול, Klein p. 466 / PDF 482, registra injustiça; מעון, p. 365 / PDF 381, morada/habitação. A etimologia proposta de מעון não autoriza substituir morada por fonte.
 
 **N17 | III,22-25**
 

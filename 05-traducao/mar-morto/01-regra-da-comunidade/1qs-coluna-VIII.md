@@ -112,7 +112,7 @@ e conforme revelaram os profetas por sua ruach de santidade. E todo homem dos ho
 
 היחד אשר יסור מכול המצוה דבר ביד רמה אל יגע בטהרת אנשי הקודש
 
-da comunidade, que se desviar de qualquer coisa ordenada, com mão elevada [?], não toque na pureza [?] dos homens da santidade,
+da comunidade, que se desviar de qualquer coisa ordenada, com mão elevada [em desafio], não toque na pureza [?] dos homens da santidade,
 
 **VIII,18**
 
@@ -142,7 +142,7 @@ Todo o que entra no conselho da santidade, os que andam com integridade de camin
 
 אשר יעבר דבר מתורת מושה ביד רמה או ברמיה ישלחהו מעצת היחד
 
-que transgredir alguma palavra da instrução de Mosheh, com mão elevada [?] ou com engano, [o encarregado] o enviará para fora do conselho da comunidade,
+que transgredir alguma palavra da instrução de Mosheh, com mão elevada [em desafio] ou com engano, [o encarregado] o enviará para fora do conselho da comunidade,
 
 **VIII,23**
 
@@ -300,7 +300,7 @@ A citação corresponde a Yeshayahu 40,3, mas o texto seguido continua sendo 1QS
 
 Passagem: VIII,16-19.
 
-Por sua ruach de santidade mantém o possessivo da fonte sem resolver doutrina. Com mão elevada [?], ביד רמה, é expressão figurada de ação deliberada ou desafiadora; רום, elevar-se, Klein p. 611 / PDF 627. A imagem foi mantida, com o sentido em nota; não confundir רמה com רמיה, engano, de 22.
+Por sua ruach de santidade mantém o possessivo da fonte sem resolver doutrina. Com mão elevada, ביד רמה, é expressão figurada de ação deliberada ou desafiadora; רום, elevar-se, Klein p. 611 / PDF 627. A imagem foi mantida, com o sentido no texto, [em desafio], e o [?] saiu (revisto em 25/12/2026, F112); não confundir רמה com רמיה, engano, de 22.
 
 ### N22
 
