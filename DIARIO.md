@@ -1741,3 +1741,9 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - A pasta local estava 41 commits atrás do GitHub, que já tinha o Evangelho de Tomé e a Pistis Sophia. Os dois históricos foram juntados sem descartar nada.
 - As decisões do portal tinham recebido os números F111 e F112, já usados no GitHub para o Evangelho de Tomé. Passaram a F138 e F139. As mensagens dos commits 37097b9 e c04676d ainda citam os números antigos.
 - gerar.py --exportar pula os livros em copta, com aviso: o formato do portal ainda não os recebe.
+
+## 25/12/2026: exportação do modelo do leitor para o portal (F140)
+
+- gerar.py --exportar <pasta> passou a gravar também modelo/modelo.html, modelo/leitor.css e modelo/leitor.js, cópias das três peças do leitor. A exportação para se uma delas estiver alterada sem commit.
+- Conferência: os cinco leitores exportados saíram iguais, byte a byte, aos que o portal já tinha; as três peças exportadas são iguais às desta pasta, com quebra de linha simples. Rodar gerar.py sem o modo de exportação não foi alterado.
+- Nenhum texto mudou. Nada foi enviado ao GitHub.

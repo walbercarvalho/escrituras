@@ -4,7 +4,9 @@ Uso: python ferramentas/leitura-fluida/gerar.py                      (gera todos
      python ferramentas/leitura-fluida/gerar.py --exportar <pasta>   (só exporta para o portal; não gera nada em 05-traducao)
 
 A exportação grava na pasta indicada, para cada livro, <id>.json com o mesmo texto do leitor (formato
-exportacao-oficina/1, descrito no projeto do portal) e <id>.html, cópia do leitor já gerado.
+exportacao-oficina/1, descrito no projeto do portal) e <id>.html, cópia do leitor já gerado. Na subpasta
+modelo/ vão as três peças que montam o leitor (modelo.html, leitor.css e leitor.js), para o portal montar
+com elas o leitor de outros livros (F140).
 
 Cada livro tem uma ficha em livros.json e uma tabela de nomes em nomes/<id>.tsv. O texto sai dos
 arquivos _trabalho/*-dados.json do livro; a versão de estudo e o glossário não mudam. A página de
@@ -336,6 +338,7 @@ def gera_estante(livros):
 # ---------- exportação para o portal ----------
 
 IDIOMAS = {"ge’ez": "gez", "hebraico": "he", "aramaico": "arc"}
+PECAS = ("modelo.html", "leitor.css", "leitor.js")
 PALAVRAS_ORIGINAIS = re.compile(r"[\u0590-\u05FF\u1200-\u137F]+(?:[ \u05BE][\u0590-\u05FF\u1200-\u137F]+)*")
 MARCAS = re.compile(r"\x01([^\x02]*)\x02|\x03([^\x04]*)\x04|(\[\?\])|(\[(?:\.\.\.|…)\])|\[([^\[\]]+)\]|(\n)")
 
@@ -433,7 +436,7 @@ def exporta_rolo(f, nomes, cont, idioma):
 def exporta(livros, pasta):
     """Grava um JSON e uma cópia do leitor por livro. Exige os textos no git, para o commit gravado dizer a verdade."""
     git = lambda *c: subprocess.run(["git", "-C", str(ROOT), *c], capture_output=True, text=True, encoding="utf-8", check=True).stdout.strip()
-    onde = ["--", *[f["pasta"] for f in livros], *[(AQUI / x).relative_to(ROOT).as_posix() for x in ("nomes", "livros.json")]]
+    onde = ["--", *[f["pasta"] for f in livros], *[(AQUI / x).relative_to(ROOT).as_posix() for x in ("nomes", "livros.json", *PECAS)]]
     # diff, e não status: logo depois de gerar, o status acusa arquivo que só mudou a quebra de linha
     soltos = "\n".join(filter(None, (git("diff", "--name-only", "HEAD", *onde), git("ls-files", "--others", "--exclude-standard", *onde))))
     if soltos:
@@ -454,6 +457,10 @@ def exporta(livros, pasta):
         (pasta / f"{f['id']}.json").write_text(json.dumps(dados, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
         (pasta / f"{f['id']}.html").write_text((f["_pasta"] / f["saida"]).read_text(encoding="utf-8"), encoding="utf-8", newline="\n")
         print("exportado", f["id"], len(divisoes), "divisões,", sum(len(d["unidades"]) for d in divisoes), "unidades")
+    (pasta / "modelo").mkdir(exist_ok=True)
+    for x in PECAS:
+        (pasta / "modelo" / x).write_text((AQUI / x).read_text(encoding="utf-8"), encoding="utf-8", newline="\n")
+    print("exportado o modelo do leitor:", ", ".join(PECAS))
 
 
 def main():
