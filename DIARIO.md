@@ -1650,3 +1650,11 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Pendências para Walber: em REVISAO-PENDENTE, 25:12 e 26:6, com marca no texto; 23:11, 25:18 e 26:5, sem marca.
 - Não conferido: Petermann (1851), a tradução alemã de Schmidt e o dicionário de Crum, que não estão na pasta; a imagem do códice; MacDermot só pela camada de texto.
 - Tempo real do lote: cerca de 25 minutos (das 1:51 às 2:16). Plano atualizado. Nada enviado ao GitHub.
+
+## 25/12/2026: Evangelho de Tomé, balanço (etapa 11)
+
+- Entrega: 05-traducao/nag-hammadi/01-evangelho-de-tome/balanco.md, com as nove partes pedidas em LICOES.md. Estado: rascunho conferido; aprovação de Walber pendente (etapa 12).
+- Conferência do balanço: contagens por script nos dados das páginas; as notas citadas existem e dizem o que o balanço afirma; os commits existem; as 14 dúvidas do Tomé seguem abertas em REVISAO-PENDENTE; o português das 670 linhas é igual nos dados e no leitor corrido, fora a forma dos nomes e as reticências das lacunas. Resultado das 105 propostas refeito pela seção 9 das vinte fichas: 90 aceitas, 8 em parte, 3 decididas por Walber e 4 não aceitas.
+- Corrigido no caminho: T32-N02 e T32-N07 e duas linhas do glossário, que ainda tratavam o vivente, o Todo e a forma do nome Jesus como escolhas em aberto (F116); o registro das diferenças da página 49, porque em 49,20 só a letra de Layton dá matar. Azevedo p. 165 e 166 / PDF 211 e 212 abertos em imagem: não há verbete para a forma de Dilley. O texto português não mudou.
+- Registros: L151 e o parágrafo do Tomé em LICOES.md; CATALOGO.md com o estado do livro e o uso do Azevedo, do Abbott-Smith e do Takla; plano atualizado. conferir-forma.py acusa agora nota com pergunta já respondida; resultado, 0 erros.
+- Tempo real: cerca de 5 minutos, contra 45 previstos. Nada enviado ao GitHub.

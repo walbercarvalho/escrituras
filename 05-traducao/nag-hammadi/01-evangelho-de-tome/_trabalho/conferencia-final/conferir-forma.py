@@ -55,6 +55,7 @@ for p,d in D.items():
             if f'tome-{p}-{l["numero"]}' not in RP and k not in RP: e(k,'[?] fora de REVISAO-PENDENTE')
     if aberto: e(p,'colchete aberto no fim da página')
     for n in d['notas']:
+        if re.search(r'Walber pode|para o ajuste|a decidir|para Walber',n['texto']): e(n['id'],'pergunta já respondida na nota')
         if n['texto'] not in md: e(n['id'],'nota diferente no Markdown')
         if re.sub(r'\s+',' ',n['texto']) not in EL: e(n['id'],'nota fora do HTML')
         a=re.findall(r'\d+,\d+',n['linhas'])

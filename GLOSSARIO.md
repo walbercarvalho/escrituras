@@ -2158,11 +2158,11 @@ Os termos e nomes das seções de 1 Enoque em ge'ez acima (capítulo 1 a capítu
 
 ## Evangelho de Tomé (NHC II,2), página 32: propostas, 24/12/2026
 
-Copta da edição de Dilley (Coptic Scriptorium), conferido na imagem de Layton. Nomes na forma grega transliterada (F13), porque o copta os registra na forma grega; no leitor fluido entra a forma portuguesa corrente (F44, tabela ferramentas/leitura-fluida/nomes/tome.tsv). Azevedo: página impressa = PDF − 46; Abbott-Smith: página impressa = PDF − 14. Propostas à espera do ajuste de estilo de Walber.
+Copta da edição de Dilley (Coptic Scriptorium), conferido na imagem de Layton. Nomes na forma grega transliterada (F13), porque o copta os registra na forma grega; no leitor fluido entra a forma portuguesa corrente (F44, tabela ferramentas/leitura-fluida/nomes/tome.tsv). Azevedo: página impressa = PDF − 46; Abbott-Smith: página impressa = PDF − 14. Estilo da página aprovado por Walber (F116).
 
 | Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
 |---|---|---|---|---|---|---|
-| ⲓ︤ⲥ︥ (ⲓⲏⲥⲟⲩⲥ) | Iēsous | Iesous (Jesus) | nome pessoal | 32,10 | Abbott-Smith p. 215 / PDF 229 (Ἰησοῦς) | O códice escreve só a abreviatura com traço (nomen sacrum); a forma cheia é o lema de Dilley. Forma no leitor e nomes de Deus em copta ainda pela pergunta 4 da F45. |
+| ⲓ︤ⲥ︥ (ⲓⲏⲥⲟⲩⲥ) | Iēsous | Iesous (Jesus) | nome pessoal | 32,10 | Abbott-Smith p. 215 / PDF 229 (Ἰησοῦς) | O códice escreve só a abreviatura com traço (nomen sacrum); a forma cheia é o lema de Dilley. Jesus no leitor (F116); para Deus, ver 49,30 (F129). |
 | ⲇⲓⲇⲩⲙⲟⲥ | Didymos | Didymos (Dídimo) | gêmeo, em grego | 32,11 | Abbott-Smith p. 114 / PDF 128 (sobrenome do apóstolo Thomas) | Nota de sentido na primeira ocorrência (T32-N03). |
 | ⲓ̈ⲟⲩⲇⲁⲥ | Ioudas | Ioudas (Judas) | nome pessoal | 32,12 | Abbott-Smith p. 218 / PDF 232 (Ἰούδας) |  |
 | ⲑⲱⲙⲁⲥ | Thōmas | Thomas (Tomé) | gêmeo, do hebraico | 32,12 | Abbott-Smith p. 211 / PDF 225 (Θωμᾶς) | Mesmo sentido de Didymos (T32-N03). |

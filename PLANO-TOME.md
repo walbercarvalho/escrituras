@@ -38,8 +38,8 @@ Estimativas de ordem de grandeza, tiradas de 1QS e de 1 Enoque em ge'ez. O Tomé
 | 8 | Lote 3: páginas 43 a 47 | Claude | 1 h 15 (era 4 h 30) | ~1 h (~20 min do leitor independente) | 1,5–2,5 mi (previsto; não medido) | Opus 5.6 (Fable 5.2 no leitor) | feita |
 | 9 | Lote 4: páginas 48 a 51 e título final | Claude | 1 h (era 3 h 30) | ~40 min (~16 min do leitor independente) | 1–2 mi (previsto; não medido) | Opus 5.6 (Fable 5.2 no leitor) | feita |
 | 10 | Conferência final por script | Claude | 45 min | ~15 min | 200–400 mil (previsto; não medido) | Opus 5.6 | feita |
-| 11 | Balanço, lições, registros e commit | Claude | 45 min | | 150–300 mil | Opus 5.5 | próxima |
-| 12 | Aprovação de Walber | Walber | ~30 min | | | | pendente |
+| 11 | Balanço, lições, registros e commit | Claude | 45 min | ~5 min | 150–300 mil (previsto; não medido) | Opus 5.6 | feita |
+| 12 | Aprovação de Walber | Walber | ~30 min | | | | próxima |
 
 ## Ferramentas
 
@@ -74,3 +74,5 @@ A avaliar: Coptic Dictionary Online (CC-BY-SA), se a página 32 mostrar verbetes
 - Escolhas de Walber para o lote 4: Deus em 49,30 (F129), filho do homem com minúscula em 48,2 (F130) e pai e mãe com minúscula em 49,32-50,1 e 50,17 (F131).
 - 25/12/2026, conferência final: cerca de 15 min, contra 45 min previstos. Quatro linhas mudadas (36,28, 36,35, 40,32 e 42,35) e 16 linhas novas no glossário; 0 erros de forma no fim.
 - L149: conferir por script, ao fim de cada lote, que cada termo novo tem linha no glossário; ler em sequência o fim de uma página e o começo da outra.
+- 25/12/2026, balanço: cerca de 5 min, contra 45 min previstos. Duas notas da página 32 e o registro de 49,20 corrigidos; o texto português não mudou. Falta só a aprovação de Walber.
+- L151: levar a resposta de Walber à nota que fazia a pergunta; conferir na fonte cada frase do balanço.

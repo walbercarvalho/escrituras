@@ -4,7 +4,7 @@ Data: 25/12/2026. Original percorrido palavra por palavra contra o português de
 
 ## 1. Texto de Dilley contra a imagem de Layton
 
-Layton, Brill NHC II,2-7, vol. I, p. 86 / PDF 91 (49,1-6) e p. 88 / PDF 93 (49,7-36), ampliados. Linhas: 36 no arquivo, 36 no códice (49,1 a 49,36). Duas diferenças de letra (49,3 e 49,20), sem mudança de sentido; o copta mostrado é o de Layton (F121). Letras em lacuna em 49,1-9, 49,11, 49,32, 49,34 e 49,35, que os dois editores restauram igual ou com pequenas diferenças de colchete; o fim de 49,36 está perdido.
+Layton, Brill NHC II,2-7, vol. I, p. 86 / PDF 91 (49,1-6) e p. 88 / PDF 93 (49,7-36), ampliados. Linhas: 36 no arquivo, 36 no códice (49,1 a 49,36). Duas diferenças de letra: 49,3, sem mudança de sentido, e 49,20, em que só a letra de Layton dá matar (T49-N09); o copta mostrado é o de Layton (F121). Letras em lacuna em 49,1-9, 49,11, 49,32, 49,34 e 49,35, que os dois editores restauram igual ou com pequenas diferenças de colchete; o fim de 49,36 está perdido.
 
 ## 2. Cada ⲁⲩⲱ tem o seu "e" (F51)
 

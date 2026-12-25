@@ -177,7 +177,7 @@ Walber decidiu ordenar pela idade do manuscrito, do mais antigo para o mais rece
 | 2 | Manuscritos do Mar Morto, rolos bíblicos | século III a.C. ao I d.C. | por exemplo o Grande Rolo de Isaías (1QIsa-a) | não está na pasta | Buscar edição digital (F14) |
 | 3 | Codex Vaticanus | século IV | Novo Testamento grego, de Mateus a Hebreus 9:14 (volume que está na pasta) | 01-fontes/grego-vaticanus/Codex Vaticanus.pdf | Só imagem; buscar edição digital (F14) |
 | 4 | Codex Sinaiticus | século IV | Antigo Testamento grego (parcial, com Tobias, Judite, Sabedoria, Sirácida e Macabeus), Novo Testamento completo, Epístola de Barnabé, Pastor de Hermas | Tischendorf vol. 2, 3 e 4 | Só imagem; buscar edição digital (F14) |
-| 5 | Códices de Nag Hammadi | século IV | os tratados listados na seção 3.3 | edições Brill; Evangelho de Tomé também em 01-fontes/copta-nag-hammadi/coptic-scriptorium-tome/ | Evangelho de Tomé (II,2): escolhido por Walber (F111), copta digital de Dilley baixado (F112), em tradução por página do códice (F113); páginas 32 a 51, o tratado inteiro, traduzidas em rascunho em 25/12/2026. Demais tratados: copta só em imagem; nenhuma edição digital livre encontrada em 24/12/2026 (F14) |
+| 5 | Códices de Nag Hammadi | século IV | os tratados listados na seção 3.3 | edições Brill; Evangelho de Tomé também em 01-fontes/copta-nag-hammadi/coptic-scriptorium-tome/ | Evangelho de Tomé (II,2): escolhido por Walber (F111), copta digital de Dilley baixado (F112), em tradução por página do códice (F113); páginas 32 a 51, o tratado inteiro, em rascunho conferido em 25/12/2026, com balanço; aprovação de Walber pendente. Demais tratados: copta só em imagem; nenhuma edição digital livre encontrada em 24/12/2026 (F14) |
 | 6 | Códice Askew e Códice Bruce | datação discutida, entre os séculos IV e VI | Pistis Sophia; Livros de Jeú e o Texto sem Título | edições Brill; Pistis Sophia também em 01-fontes/copta-outros/coptic-scriptorium-pistis-sophia/ | Pistis Sophia: copta digital baixado em 24/12/2026 (F114), amostra conferida contra a imagem da Brill; em tradução desde 24/12/2026 (F115): capítulos 1 a 26 de 148 em rascunho (341 frases), estilo aprovado por Walber (F118); lotes de até cinco capítulos a seguir. Códice Bruce: copta só em imagem; buscar edição digital (F14) |
 | 7 | Manuscritos gregos das Sentenças de Sexto | séculos X e XIV (Patmiensis 263 e Vaticanus Graecus 742) | Sentenças de Sexto | Chadwick | OCR do grego a conferir |
 | 8 | Códice de Leningrado | 1008 ou 1009 d.C. | Tanakh completo, 39 livros | UXLC (Tanach.txt.zip) | Pronto |
@@ -505,12 +505,12 @@ Levantamento de 15/12/2026, a pedido de Walber, a partir dos balanços de cada m
 
 | Obra | Arquivo | Para quê |
 |---|---|---|
-| Abbott-Smith, Manual Greek Lexicon | `03-dicionarios/Koine Greek Dictionary - Abbott-Smith Lexicon.pdf` | grego (Vaticanus, Sinaiticus) |
+| Abbott-Smith, Manual Greek Lexicon | `03-dicionarios/Koine Greek Dictionary - Abbott-Smith Lexicon.pdf` | grego (Vaticanus, Sinaiticus); palavras gregas do copta: já usado no Evangelho de Tomé, 24 e 25/12/2026; PDF = p + 14 |
 | Strong, Greek Dictionary of the New Testament | `03-dicionarios/1997-1997,_Strong_James,_Greek_Dictionary...pdf` | grego, apoio |
 | Liddell-Scott-Jones, A Greek-English Lexicon, 9ª ed., texto digital do Perseus (F120, acrescentado em 24/12/2026) | `03-dicionarios/lsj-perseus/` | grego fora do Novo Testamento: palavras gregas dentro do copta (Pistis Sophia, Nag Hammadi) e livros gregos |
 | Steindorff, Koptische Grammatik, 1904 (F123, acrescentado em 24/12/2026) | `03-dicionarios/steindorff-koptische-grammatik-1904/` | copta saídico, gramática (em alemão): Pistis Sophia e Nag Hammadi; PDF = p + 26 |
-| Azevedo, A Simplified Coptic Dictionary (saídico) | `03-dicionarios/Coptict Dictionary - Azevedo J. ...pdf` | copta saídico e licopolitano (Nag Hammadi) |
-| Takla, Coptic Dictionary (boáirico) | `03-dicionarios/coptict dictionary - English Simplified.pdf` | copta, só apoio (dialeto diferente do de Nag Hammadi) |
+| Azevedo, A Simplified Coptic Dictionary (saídico) | `03-dicionarios/Coptict Dictionary - Azevedo J. ...pdf` | copta saídico e licopolitano (Nag Hammadi): já usado no Evangelho de Tomé, 24 e 25/12/2026; PDF = p + 46 |
+| Takla, Coptic Dictionary (boáirico) | `03-dicionarios/coptict dictionary - English Simplified.pdf` | copta, só apoio (dialeto diferente do de Nag Hammadi): já usado no Evangelho de Tomé, 24 e 25/12/2026, em três notas |
 | DCH IV (Yodh-Lamedh) | `03-dicionarios/The Dictionary of Classical Hebrew Yodh-Lamedh (...).pdf` | hebraico |
 | La Sor, Hebrew Handbook; Biblical Lexicology (BZAW 443); Gesenius em djvu | `03-dicionarios/` | hebraico, método |
 | Glossário aramaico-grego-etíope de Milik (p. 367-407) | arquivo de Milik | 1 Enoque aramaico e ge'ez |

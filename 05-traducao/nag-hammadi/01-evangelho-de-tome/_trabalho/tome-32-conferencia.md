@@ -70,6 +70,6 @@ Um agente (Fable 5.2), com brief próprio, releu a página contra o copta, a ima
 - P11, aceita: a fonte de ⲃⲁⲗ = ⲃⲟⲗ é Layton, introdução, item 17, p. 11 / PDF 16 (conferido); os itens 9 e 10 citam 32,13 e 32,14 e entraram em T32-N05 e T32-N06.
 - P12, aceita: o Azevedo dá o transitivo; ficar perturbado vem do uso sem objeto.
 - P13, aceita: o Abbott-Smith dá só o hebraico para Θωμᾶς.
-- P14, para Walber: o vivente ou que vive, para ⲉⲧⲟⲛϩ (T32-N02).
+- P14, para Walber: o vivente ou que vive, para ⲉⲧⲟⲛϩ (T32-N02). Ficou o vivente, com o estilo aprovado (F116).
 
 Fora das propostas, o leitor viu que em fonte/palavras.tsv a palavra partida pela quebra de linha fica toda na linha de cima; linhas.tsv e os dados estão certos. Corrigir no extrair.py antes do lote 33-37.
