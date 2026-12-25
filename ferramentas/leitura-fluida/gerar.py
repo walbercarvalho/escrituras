@@ -1,6 +1,10 @@
 """Gera o leitor de cada livro traduzido e a estante (F44 e F45).
 
-Uso: python ferramentas/leitura-fluida/gerar.py   (gera todos os livros e a estante)
+Uso: python ferramentas/leitura-fluida/gerar.py                      (gera todos os livros e a estante)
+     python ferramentas/leitura-fluida/gerar.py --exportar <pasta>   (só exporta para o portal; não gera nada em 05-traducao)
+
+A exportação grava na pasta indicada, para cada livro, <id>.json com o mesmo texto do leitor (formato
+exportacao-oficina/1, descrito no projeto do portal) e <id>.html, cópia do leitor já gerado.
 
 Cada livro tem uma ficha em livros.json e uma tabela de nomes em nomes/<id>.tsv. O texto sai dos
 arquivos _trabalho/*-dados.json do livro; a versão de estudo e o glossário não mudam. A página de
@@ -25,6 +29,8 @@ from pathlib import Path
 import html
 import json
 import re
+import subprocess
+import sys
 
 AQUI = Path(__file__).resolve().parent
 ROOT = AQUI.parent.parent
@@ -324,8 +330,133 @@ def gera_estante(livros):
     print("estante", len(livros), "livros")
 
 
+# ---------- exportação para o portal ----------
+
+IDIOMAS = {"ge’ez": "gez", "hebraico": "he", "aramaico": "arc"}
+PALAVRAS_ORIGINAIS = re.compile(r"[\u0590-\u05FF\u1200-\u137F]+(?:[ \u05BE][\u0590-\u05FF\u1200-\u137F]+)*")
+MARCAS = re.compile(r"\x01([^\x02]*)\x02|\x03([^\x04]*)\x04|(\[\?\])|(\[(?:\.\.\.|…)\])|\[([^\[\]]+)\]|(\n)")
+
+
+def nos(texto, idioma):
+    """O texto já com os nomes trocados, em trechos e marcas: as mesmas que marca() transforma em HTML."""
+    saida, pos = [], 0
+    for m in MARCAS.finditer(texto):
+        if m.start() > pos:
+            saida.append(texto[pos:m.start()])
+        original, versalete, duvida, lacuna, acrescimo, _ = m.groups()
+        if original is not None:
+            no = {"t": "original", "c": original.strip().removeprefix("(").removesuffix(")")}
+            escrita = PALAVRAS_ORIGINAIS.findall(no["c"])
+            if len(escrita) == 1:
+                no.update(texto=escrita[0], idioma=idioma)
+        elif versalete is not None:
+            no = {"t": "versalete", "c": versalete}
+        elif duvida:
+            no = {"t": "duvida"}
+        elif lacuna:
+            no = {"t": "lacuna"}
+        elif acrescimo is not None:
+            no = {"t": "acrescimo", "c": nos(acrescimo, idioma)}
+        else:
+            no = {"t": "quebra"}
+        saida.append(no)
+        pos = m.end()
+    if pos < len(texto):
+        saida.append(texto[pos:])
+    return saida
+
+
+def exporta_versiculos(f, nomes, cont, idioma):
+    divisoes = []
+    num = lambda p: [int(t) if t.isdigit() else t for t in re.split(r"(\d+)", p.as_posix())]
+    for p in sorted(f["_pasta"].glob(f["dados"][0]), key=num):
+        b = json.loads(p.read_text(encoding="utf-8"))
+        cap, vistos, versos = b["capitulo"], set(), []
+        regs = b.get("registros") or [{"unidade": f"{cap}:{k}", "portugues": v["pt"]} for k, v in b["versiculos"].items()]
+        for r in regs:
+            conteudo = nos(nomes.troca(r["portugues"], cap, vistos, cont), idioma)
+            if r["unidade"] == "prologo":
+                divisoes.append({"id": "prologo", "tipo": "prologo", "rotulo": "Prólogo", "estado": b.get("estado"), "unidades": [
+                    {"n": "1", "ref": "Prólogo", "rotulo": f"{f['titulo']}, prólogo", "conteudo": conteudo}]})
+                continue
+            v = r["unidade"].split(":")[1]
+            versos.append({"n": v, "ref": f"{cap}:{v}", "rotulo": f"{f['prefixo']} {cap}:{v}", "conteudo": conteudo})
+        divisoes.append({"id": str(cap), "tipo": "capitulo", "rotulo": f"Capítulo {cap}", "estado": b.get("estado"), "unidades": versos})
+    return divisoes
+
+
+def exporta_linhas(linhas, cap, nomes, vistos, cont, idioma, antes, ctx, faz):
+    """As linhas de uma coluna ou fragmento, com o número do parágrafo em que cada uma cai (como em paragrafos())."""
+    unidades, textos, par = [], [], 1
+    for l in linhas:
+        num = str(l["numero"])
+        abre = bool(unidades) and int(re.match(r"\d+", num).group()) in antes
+        par += abre
+        texto = nomes.troca(l["portugues"], cap, vistos, cont, ctx[0])
+        if nomes.contrai_anterior and unidades and not abre:
+            prep, novo = nomes.contrai_anterior
+            textos[-1] = re.sub(r"\b" + prep + r"(\]?)$", novo + r"\1", textos[-1])
+        ctx[0] = l["portugues"]
+        textos.append(texto)
+        unidades.append({**faz(num), "paragrafo": par, **({"equivale_declarado": l["versos"]} if l.get("versos") else {})})
+    for u, texto in zip(unidades, textos):
+        u["conteudo"] = nos(texto, idioma)
+    return unidades
+
+
+def exporta_rolo(f, nomes, cont, idioma):
+    colunas, extras, ctx, divisoes = [], [], [""], []
+    for padrao in f["dados"]:
+        for p in sorted(f["_pasta"].glob(padrao)):
+            d = json.loads(p.read_text(encoding="utf-8"))
+            (extras if "unidades" in d else colunas).append(d)
+    colunas.sort(key=lambda d: romano(d.get("coluna") or d.get("unidade")))
+    for d in colunas:
+        col = d.get("coluna") or d.get("unidade")
+        divisoes.append({"id": col, "tipo": "coluna", "rotulo": f"Coluna {col}", "estado": d.get("estado"), "unidades": exporta_linhas(
+            d["linhas"], romano(col), nomes, set(), cont, idioma, quebras_vacat(d), ctx,
+            lambda n: {"n": n, "ref": f"{col},{n}", "rotulo": f"{f['prefixo']} {col},{n}"})})
+    for d in extras:
+        sigla, vistos, unidades = f.get("sigla_extra", "Fragmentos"), set(), []
+        for i, u in enumerate(d["unidades"], 1):
+            fr = u["fragmento"]
+            unidades += [{**x, "paragrafo": i} for x in exporta_linhas(
+                u["linhas"], 999, nomes, vistos, cont, idioma, (), ctx,
+                lambda n: {"n": n, "ref": f"{fr},{n}", "rotulo": f"{sigla} {fr},{n}", "grupo": fr})]
+        divisoes.append({"id": sigla, "tipo": "apendice", "rotulo": f.get("titulo_extra", sigla), "estado": d.get("estado"), "unidades": unidades})
+    return divisoes
+
+
+def exporta(livros, pasta):
+    """Grava um JSON e uma cópia do leitor por livro. Exige os textos no git, para o commit gravado dizer a verdade."""
+    git = lambda *c: subprocess.run(["git", "-C", str(ROOT), *c], capture_output=True, text=True, encoding="utf-8", check=True).stdout.strip()
+    onde = ["--", *[f["pasta"] for f in livros], *[(AQUI / x).relative_to(ROOT).as_posix() for x in ("nomes", "livros.json")]]
+    # diff, e não status: logo depois de gerar, o status acusa arquivo que só mudou a quebra de linha
+    soltos = "\n".join(filter(None, (git("diff", "--name-only", "HEAD", *onde), git("ls-files", "--others", "--exclude-standard", *onde))))
+    if soltos:
+        sys.exit("Há textos ou leitores alterados sem commit; a exportação precisa deles no git:\n" + soltos)
+    commit = git("rev-parse", "HEAD")
+    pasta.mkdir(parents=True, exist_ok=True)
+    for f in livros:
+        f["_pasta"] = ROOT / f["pasta"]
+        nomes = Nomes(AQUI / "nomes" / f"{f['id']}.tsv")
+        cont = {"trocas": 0, "parenteses": 0, "parenteses_antigos": 0, "preposicoes": 0}
+        faz = {"versiculos": exporta_versiculos, "rolo": exporta_rolo}[f["formato"]]
+        divisoes = faz(f, nomes, cont, IDIOMAS[f["lingua"]])
+        dados = {"esquema": "exportacao-oficina/1", "livro": f["id"], "chave": f["chave"], "formato": f["formato"], "titulo": f["titulo"],
+                 "subtitulo": f["subtitulo"], "titulo_original": f.get("original") or None, "lingua": f["lingua"], "commit": commit, "divisoes": divisoes}
+        (pasta / f"{f['id']}.json").write_text(json.dumps(dados, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+        (pasta / f"{f['id']}.html").write_text((f["_pasta"] / f["saida"]).read_text(encoding="utf-8"), encoding="utf-8", newline="\n")
+        print("exportado", f["id"], len(divisoes), "divisões,", sum(len(d["unidades"]) for d in divisoes), "unidades")
+
+
 def main():
     livros = json.loads((AQUI / "livros.json").read_text(encoding="utf-8"))
+    if sys.argv[1:]:
+        if len(sys.argv) != 3 or sys.argv[1] != "--exportar":
+            sys.exit(__doc__.split("\n\n")[1])
+        exporta(livros, Path(sys.argv[2]))
+        return
     for f in livros:
         gera_livro(f)
     gera_estante(livros)

@@ -1441,6 +1441,12 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Inventário de dicionários e referências: usados por material, com arquivo, língua e conversão de página impressa para PDF, e os que estão na pasta sem uso (grego: Abbott-Smith, Strong; copta: Azevedo, Takla, índices Brill; hebraico: DCH IV, La Sor, Biblical Lexicology, Groom). Gravado no vault e na seção 12 do CATALOGO.md. As conversões vieram dos balanços e das notas; conferir no cabeçalho da imagem antes de citar (L069).
 - Decisões registradas: F109 (agentes em série) e F110 (documentação no vault).
 
+## 24/12/2026: exportação dos livros para o portal (F111)
+
+- gerar.py ganhou o modo --exportar <pasta>. Ele para se houver texto, tabela de nomes ou leitor alterado sem commit, porque o arquivo exportado leva o número do commit.
+- Conferência: o gerador antigo e o novo, rodados numa cópia da pasta, produziram a estante e os cinco leitores iguais byte a byte. A exportação trouxe 3.081 unidades.
+- Nada mudou em 05-traducao.
+
 ## 25/12/2026: Regra da Comunidade, correções das auditorias do portal (F112)
 
 - Fonte dos achados: auditorias independentes do Codex (24/12) e do Antigravity (25/12) no projeto do portal, avaliadas contra o hebraico de cada linha. Walber aprovou as 13 correções, com antes e depois.
