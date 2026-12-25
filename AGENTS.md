@@ -50,7 +50,7 @@ Os arquivos de 01-fontes, 02, 03 e 04 são somente leitura.
 2. Analise cada versículo antes de traduzir: palavras, raiz, forma gramatical, função na frase. Essa análise fica no arquivo de notas do capítulo.
 3. Consulte o dicionário da língua certa abrindo o PDF no verbete, e anote a página:
    - hebraico: "Ernest Klein - etymological dictionary of the hebrew language.pdf". O Klein do inglês não serve para isso.
-   - aramaico: o Klein do hebraico registra cognatos aramaicos, mas não é um dicionário de aramaico. Proponha ao Walber baixar o Jastrow, que é de domínio público, antes do primeiro texto aramaico.
+   - aramaico: Cook, "Dictionary of Qumran Aramaic", para os textos de Qumran; Jastrow para o vocabulário targúmico e talmúdico. O Klein do hebraico registra cognatos aramaicos, mas não é um dicionário de aramaico.
    - grego: Abbott-Smith e Strong.
    - copta saídico e licopolitano: Azevedo. O Takla é boáirico e entra só como apoio.
    A consulta é obrigatória para todo termo que entra no glossário e para toda palavra em que você hesitou ou divergiu das traduções de apoio.
