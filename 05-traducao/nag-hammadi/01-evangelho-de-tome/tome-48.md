@@ -235,7 +235,7 @@ Em 48,30 fica a forma de Layton, sem o ϫⲉ que não está no códice (F121); n
 
 <a id="t48-n01"></a>**T48-N01** (48,1-2). As suas tocas, o seu ninho. O começo da linha está restaurado, com apoio em Mateus 8,20 e Lucas 9,58, que Layton cita. Layton observa que ⲛⲟⲩ, as suas, não pode ser lido ⲛⲉⲩ. Tocas está no plural e ninho no singular, como no copta.
 
-<a id="t48-n02"></a>**T48-N02** (48,2-4). O filho do homem. A expressão pode ser o título que Iesous dá a si mesmo ou dizer simplesmente o ser humano, e o copta não separa as duas leituras nem tem maiúsculas. A minúscula é provisória, à espera de Walber; em 50,20 a mesma expressão está no plural, filhos do homem. Inclinar a cabeça é deitar a cabeça. Repousar é o verbo de 43,23.
+<a id="t48-n02"></a>**T48-N02** (48,2-4). O filho do homem. A expressão pode ser o título que Iesous dá a si mesmo ou dizer simplesmente o ser humano, e o copta não separa as duas leituras nem tem maiúsculas. A minúscula é escolha de Walber (F130); em 50,20 a mesma expressão está no plural, filhos do homem. Inclinar a cabeça é deitar a cabeça. Repousar é o verbo de 43,23.
 
 <a id="t48-n03"></a>**T48-N03** (48,4-7). O corpo que depende de um corpo. ⲁϣⲉ é o estado de pendurar: estar pendurado, estar suspenso, depender (Azevedo p. 28 / PDF 74). O dito 112 (51,10-12) usa o mesmo verbo com carne e alma. Destes dois não diz quais são; podem ser os dois corpos da frase anterior. Miserável é ταλαίπωρος, aflito, infeliz.
 

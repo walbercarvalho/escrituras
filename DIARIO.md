@@ -1611,7 +1611,7 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Leitor independente (Fable 5.2): 20 propostas em tome-48-51-leitor-independente.md, conferidas uma a uma na fonte; resultado na seção 9 de cada ficha. No texto entraram: porcas no lugar de porcos (48,32), não os lancem (48,31), na vossa mão (48,10), [oc]ultou-o (49,4), fez disso (49,5), dei[xa] (50,5), eis[-o] (51,15-16) e o lugar do [?] em 51,8. Nas notas: o aparato de 49,13 e de 50,1, que eu tinha lido mal, e a diferença de 50,9, que eu não tinha visto. Não aceita: tirar no chão de 49,14, porque o Azevedo dá esse sentido (p. 20 / PDF 66).
 - Nome novo: Kaisar (César no leitor). Termos novos no GLOSSARIO.md.
 - Leitores: tome-leitura.html e tome-leitura-fluida.html gerados; os dos outros livros saíram idênticos (L104). A estante passou de 16 para 20 páginas.
-- Resposta de Walber em 25/12/2026: Deus em 49,30 (F129). Pendências para Walber: filho do homem com minúscula ou maiúscula (48,2) e pai e mãe com minúscula ou maiúscula (50,17 e 49,32-50,1). Em REVISAO-PENDENTE: 49,4, 50,9, 51,4-5 e 51,8.
+- Resposta de Walber em 25/12/2026: Deus em 49,30 (F129) e filho do homem com minúscula em 48,2 (F130). Pendência para Walber: pai e mãe com minúscula ou maiúscula (50,17 e 49,32-50,1). Em REVISAO-PENDENTE: 49,4, 50,9, 51,4-5 e 51,8.
 
 ## 25/12/2026: Pistis Sophia, lote 5, capítulos 17 a 21
 

@@ -2703,7 +2703,7 @@ Termos:
 | Original | Forma no texto | Sentido | Primeira ocorrência | Consulta | Observação |
 |---|---|---|---|---|---|
 | ⲃⲏⲃ; ⲙⲁϩ | toca; ninho | cova, toca de animal; ninho | 48,1; 48,2 | Azevedo p. 11 / PDF 57; Azevedo p. 46 / PDF 92 | T48-N01. |
-| ϣⲏⲣⲉ ⲙ̄ⲡⲣⲱⲙⲉ | filho do homem | filho do homem | 48,2; 50,20 | Azevedo p. 132 / PDF 178; Azevedo p. 81 / PDF 127 | Minúscula provisória, à espera de Walber (T48-N02). |
+| ϣⲏⲣⲉ ⲙ̄ⲡⲣⲱⲙⲉ | filho do homem | filho do homem | 48,2; 50,20 | Azevedo p. 132 / PDF 178; Azevedo p. 81 / PDF 127 | Com minúscula (F130; T48-N02). No 1 Enoque o título é Filho do Homem (F95, F96). |
 | ⲣⲓⲕⲉ | inclinar | inclinar, dobrar | 48,3 | Azevedo p. 79 / PDF 125 |  |
 | ⲁⲡⲉ | cabeça | cabeça | 48,3 | Azevedo p. 6 / PDF 52 |  |
 | ⲧⲁⲗⲁⲓⲡⲱⲣⲟⲥ | miserável | aflito, miserável | 48,4 | Abbott-Smith p. 439 / PDF 453 (ταλαίπωρος) | T48-N03. |
