@@ -1678,3 +1678,18 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 ## 25/12/2026: envio do Tomé e da Pistis Sophia ao GitHub (F134)
 
 - Antes do envio: nenhuma senha ou chave conhecida achada nos commits a enviar; a montagem do site foi testada numa cópia do commit, com a estante e os sete leitores.
+
+## 25/12/2026: Pistis Sophia, lote 7, capítulos 27 a 31
+
+- Unidades: 27:1 a 31:6; 13, 8, 8, 10 e 6 frases (45), 1.224 palavras, 63 notas. Arquivos: pistis-sophia-027.md a pistis-sophia-031.md e, em _trabalho, rascunho, cabeçalho, dados, análise, avisos e ficha de conferência de cada capítulo. O montar.py termina com 0 avisos nos cinco.
+- Fonte: texto digital do Coptic Scriptorium, conferido na imagem de Schmidt (Brill), p. 37, l. 5, a p. 46, l. 22 / PDF 94 a 112, com o aparato. Doze trocas de leitura (F37): 27:8 (duas); 28:4; 28:7; 30:3; 30:6; 30:8; 30:9 (três); 31:2 e 31:4. As que pesam no sentido: 30:6, querendo ser senhor, e não quis; 31:2, não tinha sabido; 31:4, o décimo segundo éon, e não os doze. A de 31:4 escapou da primeira conferência e só apareceu na comparação com a página inglesa, que tem nota sobre o ordinal; a linha foi ampliada, e a troca segue o copta do impresso. O leitor independente conferiu as doze de novo.
+- Os capítulos 30 e 31 foram lidos inteiros contra o impresso duas vezes: pelo agente, antes da tradução, e pelo leitor.
+- Consultas: Azevedo em imagem, com a página de cada verbete na análise e nas notas; Strong pela camada de texto; LSJ por arquivo e identificador.
+- Conferência palavra por palavra: 28, 14, 6, 17 e 11 ⲁⲩⲱ (76), cada um com o seu "e". Remissões, números do LSJ e os casos da L146 tirados por script antes do leitor, e as remissões lidas pelo sentido.
+- Apoio inglês (MacDermot pela camada de texto e o inglês da fonte digital), lido depois do português: nenhuma omissão. Diferenças mantidas nas fichas de conferência de 27, 30 e 31.
+- Leitor independente (um agente, cerca de 9 minutos): 21 propostas em pistis-sophia-027-031-leitor-independente.md, conferidas uma a uma e aceitas; três entraram com outra redação (27:8, 31:3 e a nota de 31:4). O que mais mudou: o ela e o ele escritos onde o verbo copta marca o gênero e o português deixava ler outro sujeito (29:5, 30:6, 30:8, 30:9); dentro do lugar, no lugar de no lugar de, que se lia em vez de (30:2, 30:3); abandonou os mistérios deles (30:4); tirar da Sophia (31:6).
+- Nomes novos: Pistis Sophia e Sophia, Authades e Ialdabaoth, na tabela pistis-sophia.tsv. A forma Authades, como nome, é proposta do agente, à espera de Walber. Termos novos no GLOSSARIO.md.
+- Leitores: pistis-sophia-leitura.html e pistis-sophia-leitura-fluida.html gerados com os trinta e um capítulos; estante gerada de novo.
+- Pendências para Walber: em REVISAO-PENDENTE, 31:3, com marca no texto; 27:6, 29:3, 29:4 e 31:4, sem marca.
+- Não conferido: Petermann (1851), a tradução alemã de Schmidt e o dicionário de Crum, que não estão na pasta; a imagem do códice; MacDermot só pela camada de texto.
+- Tempo real do lote: cerca de 35 minutos (das 8:41 às 9:15). Plano atualizado. Nada enviado ao GitHub: a ordem da F134 valeu só para o envio até o capítulo 26.

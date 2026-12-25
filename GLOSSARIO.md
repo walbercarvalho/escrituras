@@ -2919,3 +2919,65 @@ Termos:
 | ⲛ̅ⲥⲁⲃⲟⲗ ⲛ̅- | nsabol n- | para longe de | fora de, longe de | 26:5 | Azevedo p. 12 / PDF 58 | |
 | ⲙⲟⲩⲛ (ⲉⲃⲟⲗ) | moun | permanecer [nisso] | continuar a fazer | 26:1 | Azevedo p. 55 / PDF 101 | Permanecer traduz também ϭⲱ, ϭⲉⲉⲧ (14:7; 25:7; Azevedo p. 183 / PDF 229). |
 | ⲱⲙⲕ̅ | ōmk | engolir | engolir | 26:6 | Azevedo p. 125 / PDF 171 | |
+
+## Pistis Sophia (Códice Askew), capítulos 27 a 31: propostas, 25/12/2026
+
+Mesmas fontes e convenções das seções anteriores do livro. Azevedo: página impressa = PDF − 46, em imagem; Strong pela camada de texto; LSJ pelo arquivo e identificador. As formas dos capítulos 1 a 26 valem sem repetição aqui.
+
+Nomes de pessoas (F10, F12 e F13). As duas primeiras formas são proposta do agente, à espera de Walber:
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ, ⲥⲟⲫⲓⲁ | Pistis Sophia, Sophia | Pistis Sophia; Sophia | πίστις, fé; σοφία, sabedoria | 29:1; 30:10 | Strong 4102 / PDF 380 e 4678 / PDF 438; LSJ arquivo 17, n83319, e arquivo 21, n95641 | Glosa "Fé Sabedoria" só na primeira ocorrência do livro (PS29-N01). |
+| ⲁⲩⲑⲁⲇⲏⲥ, ⲁⲩⲑⲁⲧⲏⲥ | Authadēs | Authades | αὐθάδης: que só agrada a si mesmo, arrogante, teimoso | 29:3 | Strong 829 / PDF 77; LSJ arquivo 1, n17353 | Nome do terceiro de tríplice poder; em 30:5, 30:7, 30:9 e 31:2 pode ser só o adjetivo (PS29-N04). |
+| ⲓ̈ⲁⲗⲇⲁⲃⲁⲱⲑ | Ialdabaōth | Ialdabaoth | nome de um arconte do caos | 31:4 | Sem verbete consultado | O texto não explica o nome (PS31-N10). |
+
+Termos:
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Página do dicionário | Observação |
+|---|---|---|---|---|---|---|
+| ⲟⲩⲱⲙ | ouōm | comer | comer, consumir | 27:1 | Azevedo p. 118 / PDF 164 | Engolir fica para ⲱⲙⲕ̅ (26:6). |
+| ⲣ̅-ⲣ̅ⲣⲟ, ⲟ ⲛ̅ⲣ̅ⲣⲟ | r-rro | reinar | ser rei, governar | 27:1 | Azevedo p. 80 / PDF 126 | Como no Evangelho de Tomé. |
+| ⲧⲱϩⲙ̅ | tōhm | convocar | chamar, convocar, convidar | 27:3 | Azevedo p. 110 / PDF 156 | No Evangelho de Tomé, convidar; aqui é para um serviço (PS27-N05). |
+| ⲟⲩⲱϣ, ⲟⲩⲉϣ- | ouōsh | querer | querer, desejar | 27:5 | Azevedo p. 119 / PDF 165 | |
+| ⲕⲁⲧⲉⲭⲉ | kateche | reter | κατέχω: segurar com firmeza | 27:5 | Strong 2722 / PDF 256; LSJ arquivo 11, n55905 | |
+| ϩⲁⲧⲏ⸗ | hatē | junto de | com, perto, ao lado | 27:5 | Azevedo p. 148 / PDF 194 | |
+| ⲙ̅ⲡ⸗ϩⲟⲧ ⲉⲃⲟⲗ | mp-hot ebol | defronte de | na presença de, perto de | 27:6 | Azevedo p. 159 / PDF 205 (sem ⲉⲃⲟⲗ) | Posição entre astros (PS27-N08; REVISAO-PENDENTE, ps-27-6). |
+| ϭⲓⲛϭⲱϣⲧ̅ | chinchōsht | o olhar | o ato de olhar | 27:7 | Azevedo p. 185 / PDF 231 | Prefixo ϭⲓⲛ- com ϭⲱϣⲧ̅. |
+| ⲧⲥⲃⲕⲟ, ⲧⲥⲃⲕⲉ- | tsbko | diminuir | tornar pequeno | 27:8 | Azevedo p. 106 / PDF 152 | Causativo de ⲥⲃⲟⲕ, diminuir (26:1). |
+| ⲁⲥⲁⲓ | asai | ficar leve | ficar leve, aliviar-se | 27:8 | Azevedo p. 7 / PDF 53 | |
+| ⲭⲣⲟⲛⲟⲥ | chronos | período (tempo em 23:5) | χρόνος: espaço de tempo | 27:8 | Strong 5550 / PDF 529 | Período só ao lado de ⲟⲩⲟⲉⲓϣ, tempo, ou na mesma passagem (PS27-N13). |
+| ⲥⲱⲧⲡ̅ | sōtp | escolhido | escolher; escolhido | 27:10 | Azevedo p. 95 / PDF 141 | Escolher em 7:5. |
+| ⲁⲛϩⲁⲗⲓⲥⲕⲉ | anhaliske | ser consumido | ἀναλίσκω: gastar, consumir | 27:10 | Azevedo p. 6 / PDF 52; Strong 355 / PDF 34; LSJ arquivo 1, n6905 | Consumar fica para ϫⲱⲕ ⲉⲃⲟⲗ. |
+| ⲕⲱϩⲧ̅ | kōht | fogo | fogo | 27:10 | Azevedo p. 39 / PDF 85 | |
+| ⲥⲁⲣⲝ | sarx | carne | σάρξ | 27:10 | Strong 4561 / PDF 428; LSJ arquivo 21, n93388 | Como no Evangelho de Tomé. |
+| ⲙⲛ̅ⲧⲛⲟϭ | mntnoch | grandeza | grandeza | 27:13 | Azevedo p. 61 / PDF 107 (ⲛⲟϭ) | |
+| ⲱϣ ⲉⲃⲟⲗ | ōsh ebol | clamar | soltar a voz, gritar | 28:4 | Azevedo p. 127 / PDF 173 | |
+| ⲙⲛ̅ⲧϭⲱⲃ | mntchōb | fraqueza | fraqueza | 28:5 | Azevedo p. 178 / PDF 224 (ϭⲱⲃ) | |
+| ⲑⲉⲱⲣⲓ | theōri | contemplar | θεωρέω: olhar como espectador | 28:5 | Strong 2334 / PDF 220; LSJ arquivo 9, n48579 | |
+| ⲗⲩⲡⲉⲓ, ⲗⲩⲡⲓ | lypei | entristecer-se | λυπέω: afligir, entristecer | 29:2 | Strong 3076 / PDF 288; LSJ arquivo 12, n64151 | Afligir-se fica para ⲣ̅-ϩⲃⲁ (21:15). |
+| ⲣ̅-ϩⲏⲃⲉ | r-hēbe | lamentar-se | estar de luto, lamentar | 29:2 | Azevedo p. 151 / PDF 197 | |
+| ϩⲱⲧⲣ̅ ⲉ, ϩⲟⲧⲣ̅ | hōtr e | unido a | unir, emparelhar | 29:6 | Azevedo p. 165 / PDF 211 | |
+| ⲥⲩⲛⲍⲩⲅⲟⲥ | synzygos | consorte | σύζυγος: posto no mesmo jugo | 29:6 | LSJ arquivo 21, n98067 | Sem consorte em 1:23. |
+| ⲣ̅- com número | r- | perfazer | chegar a um número | 29:7 | ver 15:9 | Passar, com medida de tempo (15:9). |
+| ⲡⲣⲟⲃⲁⲗⲉ ⲉⲃⲟⲗ | probale ebol | emitir | προβάλλω: lançar para a frente | 29:7 | Strong 4261 / PDF 396; LSJ arquivo 17, n86767 | Verbo de emissão (1:21), com a mesma dúvida. |
+| ⲥⲟⲛ, pl. ⲥⲛⲏⲩ | son | irmão | irmão | 30:3 | Azevedo p. 90 / PDF 136 | |
+| ⲉⲡⲓⲑⲩⲙⲓ | epithymi | desejar | ἐπιθυμέω | 30:4 | Strong 1937 / PDF 181; LSJ arquivo 5, n39482 | Como no Evangelho de Tomé. |
+| ⲗⲟ com circunstancial | lo | cessar de | parar de fazer | 30:4 | Azevedo p. 42 / PDF 88 | Com ϩⲛ̅, abandonar (10:24; 30:4). |
+| ⲙⲟⲥⲧⲉ, ⲙⲉⲥⲧⲱ⸗ | moste | odiar | odiar | 30:4 | Azevedo p. 52 / PDF 98 | Como no Evangelho de Tomé. |
+| ⲣ̅-ⲁⲧⲥⲱⲧⲙ̅ | r-atsōtm | desobedecer | não ouvir, desobedecer | 30:5 | Azevedo p. 95 / PDF 141 | |
+| ⲣ̅-ϫⲟⲉⲓⲥ ⲉϫⲛ̅ | r-joeis ejn | ser senhor sobre | dominar | 30:6 | ver 15:9 | |
+| ⲟⲩⲱϩ ⲛ̅ⲥⲁ | ouōh nsa | seguir | ir atrás de | 30:8 | Azevedo p. 120 / PDF 166 | |
+| ⲙⲟⲩⲓ | moui | leão | leão | 30:8 | Azevedo p. 54 / PDF 100 | De face de leão: ⲛ̅ϩⲟ ⲙ̅ⲙⲟⲩⲓ. |
+| ⲛ̅ϣⲟⲧ, ⲛⲁϣⲧ̅ | nshot | duro | ser duro, forte, difícil | 30:9 | Azevedo p. 65 / PDF 111 | |
+| ⲙⲉⲣⲟⲥ ⲙ̅ⲡⲉⲥⲏⲧ | meros mpesēt | partes de baixo | μέρος, parte | 30:9 | Strong 3313 / PDF 301; LSJ arquivo 13, n66342 | |
+| ⲭⲁⲟⲥ | chaos | caos | χάος | 30:9 | LSJ arquivo 25, n113325 | Nome dos lugares de baixo (PS30-N10). |
+| ϭⲱⲣϭ̅ ⲉ | chōrch e | armar cilada a | caçar, ficar à espreita | 30:9 | Azevedo p. 184 / PDF 230 | |
+| ϣⲓⲛⲉ ⲛ̅ⲥⲁ | shine nsa | buscar | procurar | 30:9 | ver 19:7 | |
+| ⲱϩⲉ, ⲁϩⲉ | ōhe | estar de pé | ficar de pé, manter-se | 30:9 | Azevedo p. 127 / PDF 173 | |
+| ⲇⲓⲱⲕⲉ | diōke | perseguir | διώκω | 30:10 | Strong 1377 / PDF 129; LSJ arquivo 4, n27764 | Como no Evangelho de Tomé. |
+| ⲧⲁⲙⲓⲟ | tamio | fazer | fazer, criar | 31:3 | Azevedo p. 98 / PDF 144 | Fazer é também ⲉⲓⲣⲉ. |
+| ϯ-ⲡ⸗ⲟⲩⲟⲉⲓ | ti-p-ouoei | avançar | avançar, ir ao encontro | 31:4 | Azevedo p. 115 / PDF 161 | Com ⲛ̅ⲥⲁ, ir em busca de (25:2). |
+| ⲡⲁϣⲉ | pashe | metade | metade | 31:4 | Azevedo p. 76 / PDF 122 | |
+| ⲕⲁⲕⲉ | kake | escuridão | escuridão | 31:4 | Azevedo p. 30 / PDF 76 | Como no Evangelho de Tomé. |
+| ϩⲱϫ | hōj | oprimir | apertar, atormentar, oprimir | 31:6 | Azevedo p. 166 / PDF 212 | Ficar apertado é ⲑⲗⲓⲃⲉ (26:5). |

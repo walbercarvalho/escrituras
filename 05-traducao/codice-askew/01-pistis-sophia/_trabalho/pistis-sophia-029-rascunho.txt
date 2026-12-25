@@ -1,0 +1,69 @@
+# Pistis Sophia, capítulo 29: rascunho de trabalho (português, análise, notas, trocas).
+# O copta de cada frase vem de fonte/cap-029.txt; montar.py junta tudo em pistis-sophia-029-dados.json.
+# Marcas: "=== ref" abre a frase; "PT:" português; "AN:" análise; "%%%" troca F37; "+++" diferença não trocada;
+# "### id | frases | texto" nota; "***" termo novo.
+
+=== 29:1
+PT: Aconteceu, pois, depois destas [coisas], vim para a altura, até os véus do décimo terceiro éon (ⲁⲓⲱⲛ, "era, mundo"). Aconteceu, pois, quando vim sobre os seus véus, puxaram-se por si mesmos, abriram-se para mim. Vim para dentro do décimo terceiro éon; encontrei a Pistis Sophia (ⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ, "Fé Sabedoria") abaixo do décimo terceiro éon, ela só, não havendo nenhum deles junto dela.
+AN: ⲁⲥϣⲱⲡⲉ ϭⲉ ⲙⲛ̅ⲛ̅ⲥⲁⲛⲁⲓ̈: aconteceu, pois, depois destas [coisas]. ⲁⲓ̈ⲉⲓ̅ ⲉⲡϫⲓⲥⲉ: perfeito I, 1ª sing.: vim para a altura. ϣⲁⲛ̅ⲕⲁⲧⲁⲡⲉⲧⲁⲥⲙⲁ ⲙ̅ⲡⲙⲉϩⲙ̅ⲛ̅ⲧ̅ϣⲟⲙⲧⲉ ⲛ̅ⲛⲁⲓⲱⲛ: até os véus (1:5) do décimo terceiro éon (10:17). ⲛ̅ⲧⲉⲣⲓⲉⲓ̅ ⲉϫⲛ̅ⲛⲉⲩⲕⲁⲧⲁⲡⲉⲧⲁⲥⲙⲁ: temporal, 1ª sing., com ⲉϫⲛ̅, sobre: quando vim sobre os seus véus. ⲁⲩⲥⲱⲕ ⲙⲁⲩⲁⲁⲩ: perfeito I, 3ª pl., de ⲥⲱⲕ (14:2; Azevedo p. 94 / PDF 140: to pull, draw): puxaram-se por si mesmos. ⲁⲩⲟⲩⲱⲛ ⲛⲁⲓ̈: abriram-se para mim. ⲁⲓ̈ⲉⲓ̅ ⲉϩⲟⲩⲛ ⲉⲡⲙⲉϩⲙ̅ⲛ̅ⲧ̅ϣⲟⲙⲧⲉ ⲛ̅ⲛⲁⲓⲱⲛ: vim para dentro do décimo terceiro éon. ⲁⲓ̈ϩⲉ ⲉⲧⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ: perfeito I, 1ª sing., de ϩⲉ ⲉ, encontrar, com os gregos πίστις (Strong 4102, PDF 380; LSJ arquivo 17, n83319: trust, faith) e σοφία (Strong 4678, PDF 438; LSJ arquivo 21, n95641): encontrei a Pistis Sophia. ⲉⲥϩⲙ̇̅ⲡⲉⲥⲏⲧ ⲙ̅ⲡⲙⲉϩⲙ̅ⲛ̅ⲧ̅ϣⲟⲙⲧⲉ ⲛ̅ⲁⲓⲱⲛ: circunstancial, 3ª f. sing., com ⲙ̅ⲡⲉⲥⲏⲧ, abaixo (Azevedo p. 20 / PDF 66): abaixo do décimo terceiro éon. ⲛ̅ⲧⲟⲥ ⲙⲁⲩⲁⲁⲥ: ela só. ⲉⲙⲛ̅ⲟⲩⲟⲛ ⲙ̅ⲙⲟⲟⲩ ϩⲁⲧⲏⲥ: circunstancial negativo, com ⲟⲩⲟⲛ (Azevedo p. 116 / PDF 162: someone; neg., no one) e ϩⲁⲧⲏ⸗ (p. 148 / PDF 194): não havendo nenhum deles junto dela.
+
+=== 29:2
+PT: Ora, estava sentada naquele lugar, entristecendo-se e lamentando-se, porque não a tinham levado ao décimo terceiro éon, o seu lugar que [está] na altura.
+AN: ⲛⲉⲥϩⲙⲟⲟⲥ ⲇⲉ ⲡⲉ ⲙ̅ⲡⲙⲁ ⲉⲧⲙ̅ⲙⲁⲩ: imperfeito, 3ª f. sing., de ϩⲙⲟⲟⲥ (4:1): ora, estava sentada naquele lugar. ⲉⲥⲗⲩⲡⲉⲓ: circunstancial, 3ª f. sing., do grego λυπέω (Strong 3076, PDF 288: to distress; to be sad; LSJ arquivo 12, n64151): entristecendo-se. ⲁⲩⲱ ⲉⲥⲣ̅ϩⲏⲃⲉ: e, circunstancial, de ⲣ̅-ϩⲏⲃⲉ (Azevedo p. 151 / PDF 197: to grieve, be in pain; to mourn): lamentando-se. ϫⲉⲙ̅ⲡⲟⲩϫⲓⲧⲥ̅ ⲉⲡⲙⲉϩⲙ̅ⲛ̅ⲧ̅ϣⲟⲙⲧⲉ ⲛ̅ⲁⲓⲱⲛ: porque, perfeito I negativo, 3ª pl., de ϫⲓ (25:19), com objeto da 3ª f. sing.: não a tinham levado ao décimo terceiro éon. ⲡⲉⲥⲧⲟⲡⲟⲥ ⲉⲧⲙ̅ⲡϫⲓⲥⲉ: o seu lugar que [está] na altura.
+
+=== 29:3
+PT: E ainda se entristecia por causa das fadigas que lhe fez o Authades (ⲁⲩⲑⲁⲇⲏⲥ, "arrogante"), este que é um dos três de tríplice poder.
+AN: ⲁⲩⲱ ⲟⲛ ⲛⲉⲥⲗⲩⲡⲓ ⲡⲉ: e ainda, imperfeito, 3ª f. sing.: se entristecia. ⲉⲧⲃⲉⲛ̅ϩⲓⲥⲉ ⲉⲛⲧⲁϥⲁⲁⲩ ⲛⲁⲥ: por causa das fadigas (7:8; Azevedo p. 154 / PDF 200: weariness, distress, trouble), com relativo do perfeito, 3ª m. sing., de ⲉⲓⲣⲉ: que lhe fez. ⲛ̅ϭⲓⲡⲁⲩⲑⲁⲇⲏⲥ: sujeito depois, do grego αὐθάδης (Strong 829, PDF 77: self-pleasing, arrogant; LSJ arquivo 1, n17353: self-willed, stubborn): o Authades. ⲡⲁⲓ̈ ⲉⲧⲉⲟⲩⲁ ⲡⲉ ϩⲙ̅ⲡϣⲟⲙ̅ⲛ̅ⲧ̅ ⲛ̅ⲧⲣⲓⲇⲩⲛⲁⲙⲟⲥ: este que é um dos três de tríplice poder (14:7).
+
+=== 29:4
+PT: Estas [coisas], porém, quando eu falar convosco sobre a sua extensão, eu vos direi o mistério: como estas [coisas] lhe aconteceram. Aconteceu, pois, quando a Pistis Sophia me viu, luzindo eu muito, muito, não havendo medida para a luz que existia em mim,
+AN: ⲛⲁⲓ̈ ⲇⲉ: estas [coisas], porém. ⲉⲓ̈ϣⲁⲛϣⲁϫⲉ ⲛⲙ̅ⲙⲏⲧⲛ̅: condicional, 1ª sing.: quando eu falar convosco. ⲉⲧⲃⲉⲡⲉⲩⲥⲱⲣ ⲉⲃⲟⲗ: ⲥⲱⲣ ⲉⲃⲟⲗ como nome, com possessivo da 3ª pl. (1:18; Azevedo p. 95 / PDF 141: spreading, laying out): sobre a sua extensão. ϯⲛⲁϫⲱ ⲉⲣⲱⲧⲛ̅ ⲙ̅ⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ: futuro I, 1ª sing.: eu vos direi o mistério (9:1). ϫⲉⲡⲱⲥ ⲁⲛⲁⲓ̈ ϣⲱⲡⲉ ⲙ̅ⲙⲟⲥ: πῶς (12:6), com perfeito I e sujeito nominal: como estas [coisas] lhe aconteceram. ⲛ̅ⲧⲉⲣⲉⲥⲛⲁⲩ ⲉⲣⲟⲓ̈ ⲛ̅ϭⲓⲧⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ: temporal, 3ª f. sing., com o sujeito depois: quando a Pistis Sophia me viu. ⲉⲓ̈ⲟ ⲛ̅ⲟⲩⲟⲉⲓⲛ ⲉⲙⲁϣⲟ ⲉⲙⲁϣⲟ: luzindo eu muito, muito. ⲉⲙⲛ̅ϣⲓ ⲉⲡⲟⲩⲟⲉⲓⲛ ⲉⲛⲉϥϣⲟⲟⲡ ⲙ̅ⲙⲟⲓ̈: não havendo medida para a luz que existia em mim (27:4).
+
+=== 29:5
+PT: ficou em uma grande perturbação, e olhou para a luz da minha vestimenta; viu o mistério do seu nome na minha vestimenta, e toda a glória do mistério dele, porque ela existia primeiro no lugar da altura, no décimo terceiro éon, mas costumava cantar hinos à luz que [está] na altura, esta que viu no véu do tesouro da luz. Aconteceu, pois, quando permaneceu cantando hinos à luz que [está] na altura,
+AN: ⲁⲥϣⲱⲡⲉ ϩⲛ̅ⲟⲩⲛⲟϭ ⲛ̅ϣⲧⲟⲣⲧⲣ̅: perfeito I, 3ª f. sing.: ficou em uma grande perturbação (14:6). ⲁⲩⲱ ⲁⲥϭⲱϣⲧ̅ ⲉⲃⲟⲗ ϩⲙ̅ⲡⲟⲩⲟⲉⲓⲛ̅ ⲙ̅ⲡⲁⲉⲛⲇⲩⲙⲁ: e, de ϭⲱϣⲧ̅ ⲉⲃⲟⲗ (Azevedo p. 185 / PDF 231: to look, glance), com ϩⲙ̅: olhou para a luz da minha vestimenta. ⲁⲥⲛⲁⲩ ⲉⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲙ̅ⲙ̅ⲡⲉⲥⲣⲁⲛ ϩⲙ̅ⲡⲁⲉⲛⲇⲩⲙⲁ: viu o mistério do seu nome na minha vestimenta (28:3). ⲁⲩⲱ ⲙⲛ̅ⲡⲉⲟⲟⲩ ⲧⲏⲣϥ̅ ⲙ̅ⲡⲉϥⲙⲩⲥⲧⲏⲣⲓⲟⲛ: e toda a glória do mistério dele, com possessivo da 3ª m. sing. ϫⲉⲛⲉⲥϣⲟⲟⲡ ⲛ̅ϣⲟⲣⲡ̅ ⲡⲉ: porque, imperfeito, 3ª f. sing., com ⲛ̅ϣⲟⲣⲡ̅ (27:6): ela existia primeiro. ϩⲙ̅ⲡⲧⲟⲡⲟⲥ ⲙ̅ⲡϫⲓⲥⲉ: no lugar da altura. ⲁⲗⲗⲁ ⲛⲉϣⲁⲥϩⲩⲙⲛⲉⲩⲉ ⲡⲉ: mas, aoristo do passado, 3ª f. sing.: costumava cantar hinos (11:5). ⲉⲡⲟⲩⲟⲉⲓⲛ ⲉⲧⲙ̅ⲡϫⲓⲥⲉ: à luz que [está] na altura. ⲡⲁⲓ̈ ⲉⲛⲧⲁⲥⲛⲁⲩ ⲉⲣⲟϥ ϩⲙ̅ⲡⲕⲁⲧⲁⲡⲉⲧⲁⲥⲙⲁ ⲙ̅ⲡⲉⲑⲏⲥⲁⲩⲣⲟⲥ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ: esta que viu no véu do tesouro da luz. ⲛ̅ⲧⲉⲣⲉⲥϭⲱ ⲉⲥϩⲩⲙⲛⲉⲩⲉ: temporal, 3ª f. sing., de ϭⲱ (27:2): quando permaneceu cantando hinos.
+
+=== 29:6
+PT: todos os arcontes (ⲁⲣⲭⲱⲛ, "governantes") olharam, os que [estão] junto dos dois grandes de tríplice poder, e mais o invisível dela que [está] unido a ela, e também as vinte e duas emissões invisíveis, visto que a Pistis Sophia e o seu consorte,
+AN: ⲁⲛⲁⲣⲭⲱⲛ ⲧⲏⲣⲟⲩ ϭⲱϣⲧ̅: perfeito I com sujeito nominal: olharam todos os arcontes. ⲉⲧϩⲁⲧⲙ̅ⲡⲛⲟϭ ⲥⲛⲁⲩ ⲛ̅ⲧⲣⲓⲇⲩⲛⲁⲙⲟⲥ: relativo, com ϩⲁⲧⲛ̅ (Azevedo p. 148 / PDF 194: beside, with, near): que [estão] junto dos dois grandes de tríplice poder. ⲁⲩⲱ ⲙⲛ̅ⲡⲉⲥⲁϩⲟⲣⲁⲧⲟⲥ ⲉⲧϩⲟⲧ̅ⲣ̅ ⲉⲣⲟⲥ: e mais, do grego ἀόρατος (1:18; LSJ arquivo 1, n11136), com possessivo da 3ª f. sing., e relativo do qualitativo de ϩⲱⲧⲣ̅ (Azevedo p. 165 / PDF 211: to join; to be in harmony): o invisível dela que [está] unido a ela. ⲁⲩⲱ ⲡⲕⲉϫⲟⲩⲧⲥⲛⲟⲟⲩⲥ ⲙ̅ⲡⲣⲟⲃⲟⲗⲏ ⲛ̅ⲁϩⲟⲣⲁⲧⲟⲥ: e, com ⲕⲉ, também, outro: também as vinte e duas emissões (1:21; LSJ arquivo 17, n86845) invisíveis. ⲉⲡⲉⲓⲇⲏ ⲧⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ ⲙⲛ̅ⲡⲉⲥⲥⲩⲛⲍⲩⲅⲟⲥ: visto que a Pistis Sophia e o seu consorte (σύζυγος, LSJ arquivo 21, n98067: paired, united).
+
+=== 29:7
+PT: eles e também as vinte e duas emissões, costumam perfazer vinte e quatro emissões, estas que emitiu o grande antepassado invisível,
+AN: ⲛ̅ⲧⲟⲟⲩ ⲙⲛ̅ⲡⲕⲉϫⲟⲩⲧⲥⲛⲟⲟⲩⲥ ⲙ̅ⲡⲣⲟⲃⲟⲗⲏ: eles e também as vinte e duas emissões. ϣⲁⲩⲣ̅ϫⲟⲩⲧⲁϥⲧⲉ ⲙ̅ⲡⲣⲟⲃⲟⲗⲏ: aoristo, 3ª pl., de ⲣ̅- com o número: costumam perfazer vinte e quatro emissões. ⲛⲁⲓ̈ ⲉⲛⲧⲁϥⲡⲣⲟⲃⲁⲗⲉ ⲙ̅ⲙⲟⲟⲩ ⲉⲃⲟⲗ: relativo do perfeito, 3ª m. sing., do grego προβάλλω (LSJ arquivo 17, n86767; Strong 4261, PDF 396): estas que emitiu. ⲛ̅ϭⲓⲡⲛⲟϭ ⲙ̅ⲡⲣⲟⲡⲁⲧⲱⲣ ⲛ̅ⲁϩⲟⲣⲁⲧⲟⲥ: sujeito depois: o grande antepassado invisível (14:6).
+
+=== 29:8
+PT: ele e os dois grandes de tríplice poder.
+AN: ⲛ̅ⲧⲟϥ ⲙⲛ̅ⲡⲛⲟϭ ⲥⲛⲁⲩ ⲛ̅ⲧⲣⲓⲇⲩⲛⲁⲙⲟⲥ: ele e os dois grandes de tríplice poder; continua o sujeito de 29:7.
+
+# Trocas F37: ref | esqueleto da forma recebida (letras sem traços) | forma de trabalho | onde está no impresso | motivo
+
+# Diferenças entre a fonte digital e Schmidt que não viraram troca
++++ 29:1: aparato da linha 2 da p. 42: o manuscrito tinha ⲉⲥϩⲙ̅ⲡⲉⲥⲏⲧ; o ϩ foi riscado e o ⲙ̅ anulado; Schmidt manda ler ⲉⲥⲙ̅ⲡⲉⲥⲏⲧ. A fonte digital guarda a forma anterior. O sentido é o mesmo: abaixo; 30:2 tem ⲉⲥⲙ̅ⲡⲉⲥⲏⲧ na mesma frase.
++++ 29:5: aparato da linha 14 da p. 42: o manuscrito tinha ⲁⲩϭⲱϣⲧ̅, olharam; o ⲩ foi raspado e nada foi posto no lugar; Schmidt completa ⲁ⟨ⲥ⟩ϭⲱϣⲧ̅, e a fonte digital também tem ⲁⲥ, olhou.
++++ 29:5: aparato da linha 15 da p. 42: o manuscrito e a fonte digital têm ⲙ̅ⲙ̅ⲡⲉⲥⲣⲁⲛ, com o ⲙ̅ repetido. O sentido não muda.
++++ 29:5: aparato da linha 18 da p. 42: no manuscrito, o ϩ de ⲛⲉϣⲁⲥϩⲩⲙⲛⲉⲩⲉ foi acrescentado por cima.
++++ Pontos, apóstrofos, traços por cima das letras e divisão das palavras: diferem como no capítulo 1 (convenções de edição); fica a fonte digital. A pontuação do português é da tradução.
++++ Marcas de página do códice: pelo impresso, a segunda coluna da página ⲙ começa em 29:1, em ⲉⲡⲙⲉϩⲙ̅ⲛ̅ⲧ̅ϣⲟⲙⲧⲉ (p. 42, l. 1); a página ⲙⲁ, em 29:5, antes de ⲁⲩⲱ ⲁⲥϭⲱϣⲧ̅ (p. 42, l. 14); a sua segunda coluna, em 29:7, dentro de ⲡⲣⲟⲃⲟⲗⲏ (p. 43, l. 4). As marcas {AQ} da fonte digital são aproximadas.
++++ Não conferido: se cada diferença vem da edição de Petermann (1851), da cópia do Marcion Project ou de emenda de Schmidt. Petermann não foi aberto.
+
+# Notas
+### PS29-N01 | 29:1 | Pistis Sophia. É a primeira vez que ela aparece no livro que hoje leva o seu nome. São duas palavras gregas, fé e sabedoria, usadas como nome de pessoa, com artigo no copta. Ficam em português na forma da fonte, com o sentido entre parênteses na primeira ocorrência, como os outros nomes (F13). Mais adiante (30:10) a fonte diz só a Sophia.
+### PS29-N02 | 29:1 | Quando vim sobre os seus véus; não havendo nenhum deles. Seus e deles estão no plural na fonte, e o éon, no singular: são os que vivem no décimo terceiro éon. Abaixo do décimo terceiro éon: ela está fora do seu lugar, como explica 29:2.
+### PS29-N03 | 29:2 | Entristecendo-se e lamentando-se. O primeiro verbo é o grego λυπέω, a tristeza; o segundo, o copta ⲣ̅-ϩⲏⲃⲉ, o luto e o lamento. Naquele lugar: aqui o copta tem ⲙⲁ, e no fim da frase, ⲧⲟⲡⲟⲥ; os dois são lugar em português.
+### PS29-N04 | 29:3 | O Authades. αὐθάδης é um adjetivo grego: arrogante, o que só agrada a si mesmo, teimoso. A fonte o usa com artigo, como nome deste ser, um dos três de tríplice poder. Fica como nome, com o sentido entre parênteses na primeira ocorrência. Quando vem junto de o grande de tríplice poder (30:5), também pode ser lido só como adjetivo: o grande e arrogante de tríplice poder.
+### PS29-N05 | 29:3 | Fadigas. ϩⲓⲥⲉ é cansaço, sofrimento, trabalho penoso; é a palavra de 7:8, as fadigas do mundo.
+### PS29-N06 | 29:4 | Estas [coisas], porém. O começo da frase fica solto na fonte: a palavra estas é retomada no fim, em como estas [coisas] lhe aconteceram. A sua extensão: a dos de tríplice poder, a destas mesmas [coisas] ou a das emissões, que só aparecem em 29:6; o copta diz deles, ou delas.
+### PS29-N07 | 29:5 | Olhou para a luz. Ao pé da letra, olhou para fora, na luz da minha vestimenta. Toda a glória do mistério dele: dele, no masculino, é o nome ou a vestimenta, e não ela.
+### PS29-N08 | 29:5 | Porque ela existia primeiro no lugar da altura, no décimo terceiro éon, mas costumava. Existia: o verbo é da 3ª pessoa do feminino, ela. A tradução guarda o mas da fonte, que não opõe bem as duas partes.
+### PS29-N09 | 29:6 | A frase dos arcontes. O verbo olharam tem um sujeito longo, e a fonte não diz para onde olharam. O invisível dela [...] unido a ela é, ao que parece, o seu consorte, de que fala o fim da frase; ϩⲱⲧⲣ̅ é unir, emparelhar. Também as vinte e duas: ⲕⲉ pode ser também ou outras.
+### PS29-N10 | 29:6-8 | Vinte e quatro emissões. A conta é da fonte: a Pistis Sophia e o seu consorte, com mais vinte e duas. São os vinte e quatro invisíveis de 1:19. Perfazer: ⲣ̅- com um número, chegar a ele. Emitiu: προβάλλω, lançar para a frente, é o verbo do nome emissão (1:21); a dúvida sobre este nome continua a de PS1-N21.
+
+# Termos novos
+*** Pistis Sophia (ⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ)
+*** Authades (ⲁⲩⲑⲁⲇⲏⲥ)
+*** entristecer-se (ⲗⲩⲡⲉⲓ)
+*** lamentar-se (ⲣ̅-ϩⲏⲃⲉ)
+*** unido a (ϩⲟⲧⲣ̅ ⲉ)
+*** consorte (ⲥⲩⲛⲍⲩⲅⲟⲥ)
+*** perfazer (ⲣ̅- com número)
+*** emitir (ⲡⲣⲟⲃⲁⲗⲉ ⲉⲃⲟⲗ)

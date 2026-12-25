@@ -1152,3 +1152,15 @@ Material: Pistis Sophia, Códice Askew, texto-base do Coptic Scriptorium conferi
 | ps-23-11 | 23:11, ⲛ̅ⲛⲉⲧⲛⲁⲟⲩϫⲁⲓ̈ | Os que se salvarão como quem é recolhido, pela letra do manuscrito, ou como quem se recolhe, pela emenda de Schmidt. | [pistis-sophia-023.md, PS23-N08](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-023.md#ps23-n08) | Aberta |
 | ps-25-18 | 25:18, ϣⲁϥϥⲓ e ϣⲁⲩⲥⲟⲃⲧⲉ | E ele costuma tirar: a letra do manuscrito, sem sujeito claro na frase; Schmidt manda ler o plural (aparato da p. 35, l. 13). Preparar está sem objeto. | [pistis-sophia-025.md, PS25-N10](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-025.md#ps25-n10) | Aberta |
 | ps-26-5 | 26:5, ⲕⲱ ⲉⲃⲟⲗ ⲛ̅ϭⲓⲛⲉⲩⲕⲩⲕⲗⲟⲥ | Fazer que os círculos deles soltem: soltar sem objeto, com os círculos por sujeito. As duas traduções de apoio leem que os arcontes largam os círculos. | [pistis-sophia-026.md, PS26-N07](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-026.md#ps26-n07) | Aberta |
+
+## Pistis Sophia (Códice Askew), capítulos 27 a 31, 25/12/2026
+
+Material: Pistis Sophia, Códice Askew, texto-base do Coptic Scriptorium conferido na imagem de Schmidt (F114). Capítulos 27 a 31 em rascunho conferido e relido por leitor independente. Uma marca [?] no texto: ps-31-3. As outras quatro linhas não têm marca no texto.
+
+| Identificação | Passagem | O que revisar | Nota da entrega | Estado |
+|---|---|---|---|---|
+| ps-31-3 | 31:3, ⲉϩⲉⲩⲙⲛ̅ⲧⲛⲟϭ | Pensou em uma grandeza [?]: as letras ϩⲉ parecem apagadas no manuscrito, e a tradução segue Schmidt. Com elas, lê-se pensou em encontrar uma grandeza (aparato da p. 46, l. 6). | [pistis-sophia-031.md, PS31-N05](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-031.md#ps31-n05) | Aberta |
+| ps-27-6 | 27:6, 27:7 e 28:7, ⲙ̅ⲡⲉⲩϩⲟⲧ ⲉⲃⲟⲗ | Os que [estão] defronte deles: posição entre astros. O dicionário tem a expressão sem ⲉⲃⲟⲗ. | [pistis-sophia-027.md, PS27-N08](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-027.md#ps27-n08) | Aberta |
+| ps-29-3 | 29:3, 30:5, 30:7, 30:9 e 31:2, ⲁⲩⲑⲁⲇⲏⲥ | Authades como nome próprio, escolha do agente; em algumas frases pode ser só o adjetivo, arrogante. | [pistis-sophia-029.md, PS29-N04](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-029.md#ps29-n04) | Aberta |
+| ps-29-4 | 29:4, ⲡⲉⲩⲥⲱⲣ ⲉⲃⲟⲗ | A sua extensão: dos de tríplice poder, destas mesmas [coisas] ou das emissões. | [pistis-sophia-029.md, PS29-N06](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-029.md#ps29-n06) | Aberta |
+| ps-31-4 | 31:4, ⲁⲥϣⲱⲡⲉ ⲛ̅ⲟⲩⲁⲣⲭⲱⲛ | Tornou-se um arconte de face de leão: a matéria da Sophia ou a grande força. | [pistis-sophia-031.md, PS31-N09](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-031.md#ps31-n09) | Aberta |

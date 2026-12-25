@@ -1,0 +1,227 @@
+{
+ "material": "Pistis Sophia",
+ "testemunho": "Códice Askew (Londres, British Library, Add MS 5114)",
+ "livro": "Pistis Sophia (nome tradicional do tratado), Livro I. O manuscrito não põe título no começo do Livro I; a divisão em capítulos é dos editores.",
+ "trecho": "capítulo 30, frases 30:1 a 30:10 (numeração da fonte digital). Em Schmidt: p. 43, l. 7, a p. 45, l. 13. Páginas do códice ⲙⲁ a ⲙⲅ; as mudanças de página e de coluna, pelo impresso ampliado, estão na lista de diferenças.",
+ "fonte": "01-fontes/copta-outros/coptic-scriptorium-pistis-sophia/ (Coptic Scriptorium, corpus pistis.sophia 6.2.0, CC-BY 4.0; texto do Marcion Project sobre a edição de Petermann, 1851; F114), arquivo do capítulo 30. Extração: _trabalho/extrair.py, 10 frases; 306 palavras como a fonte as escreve e 53 sinais de pontuação (782 unidades na análise morfológica da fonte).",
+ "conferencia": "Schmidt e MacDermot, Pistis Sophia (Brill, Nag Hammadi Studies 9), copta de Schmidt p. 43 a 45 / PDF 106, 108 e 110, lido em imagem, palavra por palavra, com o aparato; linhas das diferenças ampliadas a 400 dpi (F37). Traduções de apoio, só depois do português pronto: a inglesa antiga embutida na fonte digital e a de MacDermot (PDF 107, 109 e 111). Dicionários abertos em imagem: Azevedo (página impressa = PDF menos 46); Abbott-Smith (página impressa = PDF menos 14); Strong pela camada de texto; léxico Liddell-Scott-Jones (03-dicionarios/lsj-perseus/; F120), citado com o número do arquivo e o identificador do verbete. Gramática: Steindorff, Koptische Grammatik, 2ª edição, 1904 (F123), aberta em imagem; página impressa = PDF menos 26.",
+ "data": "25/12/2026",
+ "estado": "rascunho conferido contra o impresso e relido por leitor independente; aprovação de Walber pendente.",
+ "capitulo": 30,
+ "registros": [
+  {
+   "unidade": "30:1",
+   "original": "Ⲍ ⲁⲥϣⲱⲡⲉ ϭⲉ ⲉⲣⲉⲓ̅ⲥ̅ ϫⲱ ⲛ̅ⲛⲁⲓ̈ ⲉⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ .",
+   "analise": "ⲁⲥϣⲱⲡⲉ ϭⲉ ⲉⲣⲉⲓ̅ⲥ̅ ϫⲱ ⲛ̅ⲛⲁⲓ̈: aconteceu, pois, circunstancial com sujeito nominal: dizendo Iesous estas [coisas]. ⲉⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ: aos seus discípulos.",
+   "portugues": "Aconteceu, pois, dizendo Iesous (ⲓ̅ⲥ̅, Jesus) estas [coisas] aos seus discípulos,"
+  },
+  {
+   "unidade": "30:2",
+   "original": "ⲁⲥⲉⲓ̅ ⲉⲑⲏ ⲛ̅ϭⲓⲙⲁⲣⲓϩⲁⲙ ⲡⲉϫⲁⲥ ϫⲉⲡⲁϫⲟⲉⲓⲥ · ⲁⲓ̈ⲥⲱⲧⲙ̅ ⲉⲣⲟⲕ ⲙ̅ⲡⲓⲟⲩⲟⲉⲓϣ ⲉⲕϫⲱ ⲙ̅ⲙⲟⲥ . ϫⲉⲧⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ ⲟⲩⲉⲃⲟⲗ ϩⲱⲱⲥ ⲧⲉ ϩⲙ̅ⲡϫⲟⲩⲧⲁϥⲧⲉ ⲙ̅ⲡⲣⲟⲃⲟⲗⲏ · ⲁⲩⲱ ⲡⲱⲥ ⲛⲥ̅ϣⲟⲟⲡ ⲁⲛ ϩⲙ̅ⲡⲉⲩⲧⲟⲡⲟⲥ · ⲁⲗⲗⲁ ⲁⲕϫⲟⲟⲥ ϫⲉⲁⲓ̈ϭⲛ̅ⲧⲥ̅ ⲉⲥⲙ̅ⲡⲉⲥⲏⲧ ⲙ̅ⲡⲙⲉϩⲙ̅ⲛ̅ⲧ̅ϣⲟⲙⲧⲉ ⲛ̅ⲁⲓⲱⲛ ·",
+   "analise": "ⲁⲥⲉⲓ̅ ⲉⲑⲏ ⲛ̅ϭⲓⲙⲁⲣⲓϩⲁⲙ: perfeito I, 3ª f. sing., de ⲉⲓ ⲉⲑⲏ (19:3; Azevedo p. 150 / PDF 196: forward, ahead): veio à frente Mariham. ⲡⲉϫⲁⲥ ϫⲉⲡⲁϫⲟⲉⲓⲥ: disse: meu senhor. ⲁⲓ̈ⲥⲱⲧⲙ̅ ⲉⲣⲟⲕ ⲙ̅ⲡⲓⲟⲩⲟⲉⲓϣ ⲉⲕϫⲱ ⲙ̅ⲙⲟⲥ: perfeito I, 1ª sing., com circunstancial da 2ª m. sing.: ouvi-te naquele tempo dizendo. ϫⲉⲧⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ ⲟⲩⲉⲃⲟⲗ ϩⲱⲱⲥ ⲧⲉ ϩⲙ̅ⲡϫⲟⲩⲧⲁϥⲧⲉ ⲙ̅ⲡⲣⲟⲃⲟⲗⲏ: oração nominal com ⲟⲩⲉⲃⲟⲗ ϩⲛ̅, um dentre (7:10): a Pistis Sophia é também ela uma das vinte e quatro emissões. ⲁⲩⲱ ⲡⲱⲥ ⲛⲥ̅ϣⲟⲟⲡ ⲁⲛ ϩⲙ̅ⲡⲉⲩⲧⲟⲡⲟⲥ: e, πῶς (12:6), presente I negado, 3ª f. sing.: como não está ela dentro do lugar delas. ⲁⲗⲗⲁ ⲁⲕϫⲟⲟⲥ: mas disseste. ϫⲉⲁⲓ̈ϭⲛ̅ⲧⲥ̅ ⲉⲥⲙ̅ⲡⲉⲥⲏⲧ: perfeito I, 1ª sing., de ϭⲓⲛⲉ (7:19), com circunstancial: encontrei-a abaixo (29:1).",
+   "portugues": "Mariham veio à frente; disse: Meu senhor, ouvi-te naquele tempo dizendo: A Pistis Sophia é também ela uma das vinte e quatro emissões. E como não está ela dentro do lugar delas? Mas disseste: Encontrei-a abaixo do décimo terceiro éon (ⲁⲓⲱⲛ, \"era, mundo\")."
+  },
+  {
+   "unidade": "30:3",
+   "original": "Ⲍ ⲁϥⲟⲩⲱϣⲃ̅ ⲛ̅ϭⲓⲓ̅ⲥ̅ ⲡⲉϫⲁϥ ⲛ̅ⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ · ϫⲉⲁⲥϣⲱⲡⲉ ⲉⲣⲉⲧⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ ϩⲙ̅ⲡⲙⲉϩⲙ̅ⲛ̅ⲧ̅ϣⲟⲙⲧⲉ ⲛ̅ⲛⲁⲓⲱⲛ ϩⲙ̅ⲡⲧⲟⲡⲟⲥ ⲛ̅ⲛⲉⲥⲥⲛⲏⲩ ⲧⲏⲣⲟⲩ ⲛⲓⲁϩⲟⲣⲁⲧⲟⲥ ⲉⲧⲉⲛ̅ⲧⲟⲟⲩ ⲛⲉ ⲧϫⲟⲩⲧⲁϥⲧⲉ ⲙ̅ⲡⲣⲟⲃⲟⲗⲏ ⲛ̅ⲧⲉⲡⲛⲟϭ ⲛ̅ⲁϩⲟⲣⲁⲧⲟⲥ · ⲁⲥϣⲱⲡⲉ ϭⲉ ϩⲓⲧⲙ̅ⲡⲧⲱϣ ⲙ̅ⲡϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ .",
+   "analise": "ⲁϥⲟⲩⲱϣⲃ̅ ⲛ̅ϭⲓⲓ̅ⲥ̅ ⲡⲉϫⲁϥ ⲛ̅ⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ: respondeu Iesous; disse aos seus discípulos. ϫⲉⲁⲥϣⲱⲡⲉ ⲉⲣⲉⲧⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ ϩⲙ̅ⲡⲙⲉϩⲙ̅ⲛ̅ⲧ̅ϣⲟⲙⲧⲉ ⲛ̅ⲛⲁⲓⲱⲛ: circunstancial com sujeito nominal: aconteceu, estando a Pistis Sophia no décimo terceiro éon. ϩⲙ̅ⲡⲧⲟⲡⲟⲥ ⲛ̅ⲛⲉⲥⲥⲛⲏⲩ ⲧⲏⲣⲟⲩ: dentro do lugar de todos os seus irmãos (ⲥⲛⲏⲩ, plural de ⲥⲟⲛ; Azevedo p. 90 / PDF 136: brother). ⲛⲓⲁϩⲟⲣⲁⲧⲟⲥ: os invisíveis. ⲉⲧⲉⲛ̅ⲧⲟⲟⲩ ⲛⲉ ⲧϫⲟⲩⲧⲁϥⲧⲉ ⲙ̅ⲡⲣⲟⲃⲟⲗⲏ: que são as vinte e quatro emissões. ⲛ̅ⲧⲉⲡⲛⲟϭ ⲛ̅ⲁϩⲟⲣⲁⲧⲟⲥ: do grande invisível (1:18). ⲁⲥϣⲱⲡⲉ ϭⲉ ϩⲓⲧⲙ̅ⲡⲧⲱϣ ⲙ̅ⲡϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ: aconteceu, pois, por meio da ordenança (1:3; ⲧⲱϣ, Azevedo p. 110 / PDF 156) do primeiro mistério.",
+   "portugues": "Respondeu Iesous; disse aos seus discípulos: Aconteceu, estando a Pistis Sophia no décimo terceiro éon, dentro do lugar de todos os seus irmãos, os invisíveis, que são as vinte e quatro emissões do grande invisível, aconteceu, pois, por meio da ordenança do primeiro mistério,"
+  },
+  {
+   "unidade": "30:4",
+   "original": "ⲁⲥϭⲱϣⲧ̅ ⲉⲡϫⲓⲥⲉ ⲛ̅ϭⲓⲧⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ ⲁⲥⲛⲁⲩ ⲉⲡⲟⲩⲟⲉⲓⲛ ⲙ̅ⲡⲕⲁⲧⲁⲡⲉⲧⲁⲥⲙⲁ ⲙ̅ⲡⲉⲑⲏⲥⲁⲩⲣⲟⲥ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ · ⲁⲩⲱ ⲁⲥⲉⲡⲓⲑⲩⲙⲓ ⲉⲃⲱⲕ ⲉⲡⲧⲟⲡⲟⲥ ⲉⲧⲙ̅ⲙⲁⲩ . ⲁⲩⲱ ⲙ̅ⲡⲥ̅ϭⲙ̅ϭⲟⲙ ⲉⲃⲱⲕ ⲉⲡⲧⲟⲡⲟⲥ ⲉⲧⲙ̅ⲙⲁⲩ . ⲁⲥⲗⲟ ⲇⲉ ⲉⲥⲉⲓⲣⲉ ⲙ̅ⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲙ̅ⲡⲙⲉϩⲙ̅ⲛ̅ⲧ̅ϣⲟⲙⲧⲉ ⲛ̅ⲁⲓⲱⲛ · ⲁⲗⲗⲁ ⲛⲉⲥϩⲩⲙⲛⲉⲩⲉ ⲡⲉ ⲉⲡⲟⲩⲟⲉⲓⲛ ⲙ̅ⲡϫⲓⲥⲉ ⲡⲉⲛⲧⲁⲥⲛⲁⲩ ⲉⲣⲟϥ ϩⲙ̅ⲡⲟⲩⲟⲉⲓⲛ ⲙ̅ⲡⲕⲁⲧⲁⲡⲉⲧⲁⲥⲙⲁ ⲙ̅ⲡⲉⲑⲏⲥⲁⲩⲣⲟⲥ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ . ⲁⲥϣⲱⲡⲉ ϭⲉ ⲉⲥϩⲩⲙⲛⲉⲩⲉ ⲉⲡⲧⲟⲡⲟⲥ ⲙ̅ⲡϫⲓⲥⲉ . ⲁⲛⲁⲣⲭⲱⲛ ⲧⲏⲣⲟⲩ ⲉⲧϣⲟⲟⲡ ϩⲙ̅ⲡⲙ̅ⲛ̅ⲧ̅ⲥⲛⲟⲟⲩⲥ ⲛ̅ⲁⲓⲱⲛ ⲁⲩⲙⲉⲥⲧⲱⲥ ⲛⲁⲓ̈ ⲉⲧⲙ̅ⲡⲉⲥⲏⲧ . ⲉⲃⲟⲗ ϫⲉⲁⲥⲗⲟ ϩⲛ̅ⲛⲉⲩⲙⲩⲥⲧⲏⲣⲓⲟⲛ . ⲁⲩⲱ ⲉⲃⲟⲗ ϫⲉⲁⲥⲟⲩⲉϣⲃⲱⲕ ⲉⲡϫⲓⲥⲉ ⲛ̅ⲥⲣ̅ ϩⲓϫⲱⲟⲩ ⲧⲏⲣⲟⲩ ·",
+   "analise": "ⲁⲥϭⲱϣⲧ̅ ⲉⲡϫⲓⲥⲉ ⲛ̅ϭⲓⲧⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ: perfeito I, 3ª f. sing., com o sujeito depois: a Pistis Sophia olhou para a altura. ⲁⲥⲛⲁⲩ ⲉⲡⲟⲩⲟⲉⲓⲛ ⲙ̅ⲡⲕⲁⲧⲁⲡⲉⲧⲁⲥⲙⲁ ⲙ̅ⲡⲉⲑⲏⲥⲁⲩⲣⲟⲥ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ: viu a luz do véu do tesouro da luz. ⲁⲩⲱ ⲁⲥⲉⲡⲓⲑⲩⲙⲓ ⲉⲃⲱⲕ ⲉⲡⲧⲟⲡⲟⲥ ⲉⲧⲙ̅ⲙⲁⲩ: e, do grego ἐπιθυμέω (Strong 1937, PDF 181: to set the heart upon, long for; LSJ arquivo 5, n39482): desejou ir àquele lugar. ⲁⲩⲱ ⲙ̅ⲡⲥ̅ϭⲙ̅ϭⲟⲙ ⲉⲃⲱⲕ: e, perfeito I negativo, 3ª f. sing.: não pôde ir. ⲁⲥⲗⲟ ⲇⲉ ⲉⲥⲉⲓⲣⲉ ⲙ̅ⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ: de ⲗⲟ com circunstancial (Azevedo p. 42 / PDF 88: to stop doing, no longer do): ora, cessou de fazer o mistério. ⲁⲗⲗⲁ ⲛⲉⲥϩⲩⲙⲛⲉⲩⲉ ⲡⲉ ⲉⲡⲟⲩⲟⲉⲓⲛ ⲙ̅ⲡϫⲓⲥⲉ: mas, imperfeito: cantava hinos à luz da altura. ⲡⲉⲛⲧⲁⲥⲛⲁⲩ ⲉⲣⲟϥ: relativo do perfeito com artigo: a que viu. ⲉⲥϩⲩⲙⲛⲉⲩⲉ ⲉⲡⲧⲟⲡⲟⲥ ⲙ̅ⲡϫⲓⲥⲉ: circunstancial: cantando ela hinos ao lugar da altura. ⲁⲛⲁⲣⲭⲱⲛ ⲧⲏⲣⲟⲩ ⲉⲧϣⲟⲟⲡ ϩⲙ̅ⲡⲙ̅ⲛ̅ⲧ̅ⲥⲛⲟⲟⲩⲥ ⲛ̅ⲁⲓⲱⲛ ⲁⲩⲙⲉⲥⲧⲱⲥ: perfeito I, de ⲙⲟⲥⲧⲉ (Azevedo p. 52 / PDF 98: to hate): todos os arcontes que existem nos doze éons a odiaram. ⲛⲁⲓ̈ ⲉⲧⲙ̅ⲡⲉⲥⲏⲧ: estes que [estão] abaixo. ⲉⲃⲟⲗ ϫⲉⲁⲥⲗⲟ ϩⲛ̅ⲛⲉⲩⲙⲩⲥⲧⲏⲣⲓⲟⲛ: ⲗⲟ com ϩⲛ̅ (10:24; o mesmo verbete: to leave, quit): porque abandonou os mistérios deles. ⲁⲩⲱ ⲉⲃⲟⲗ ϫⲉⲁⲥⲟⲩⲉϣⲃⲱⲕ ⲉⲡϫⲓⲥⲉ: e porque, de ⲟⲩⲱϣ (27:5): quis ir para a altura. ⲛ̅ⲥⲣ̅ϩⲓϫⲱⲟⲩ ⲧⲏⲣⲟⲩ: conjuntivo, 3ª f. sing., de ⲣ̅- com ϩⲓϫⲱ⸗, sobre: e ficar sobre todos eles.",
+   "portugues": "a Pistis Sophia olhou para a altura; viu a luz do véu do tesouro da luz, e desejou ir àquele lugar, e não pôde ir àquele lugar. Ora, cessou de fazer o mistério do décimo terceiro éon, mas cantava hinos à luz da altura, a que viu na luz do véu do tesouro da luz. Aconteceu, pois, cantando ela hinos ao lugar da altura, todos os arcontes (ⲁⲣⲭⲱⲛ, \"governantes\") que existem nos doze éons a odiaram, estes que [estão] abaixo, porque abandonou os mistérios deles, e porque quis ir para a altura e ficar sobre todos eles."
+  },
+  {
+   "unidade": "30:5",
+   "original": "ⲉⲧⲃⲉⲡⲁⲓ̈ ϭⲉ ⲁⲩϭⲱⲛⲧ̅ ⲉⲣⲟⲥ ⲁⲩⲱ ⲁⲩⲙⲉⲥⲧⲱⲥ · ⲁⲩⲱ ⲡⲛⲟϭ ⲛ̅ⲧⲣⲓⲇⲩⲛⲁⲙⲟⲥ ⲛ̅ⲁⲩⲑⲁⲇⲏⲥ ⲉⲧⲉⲡⲙⲉϩϣⲟⲙ̅ⲛ̅ⲧ̅ ⲡⲉ ⲛ̅ⲧⲣⲓⲇⲩⲛⲁⲙⲟⲥ ⲡⲁⲓ̈ ⲉⲧϣⲟⲟⲡ ϩⲙ̅ⲡⲙⲉϩⲙⲛ̅ⲧϣⲟⲙⲧⲉ ⲛ̅ⲁⲓⲱⲛ ⲡⲁⲓ̈ ⲉⲛⲧⲁϥⲣ̅ⲁⲧⲥⲱⲧⲙ̅ ⲉⲙ̅ⲡϥ̅ⲡⲣⲟⲃⲁⲗⲗⲉ ⲉⲃⲟⲗ ⲙ̅ⲡⲥⲱⲧϥ̅ ⲧⲏⲣϥ̅ ⲛ̅ⲧⲉϥϭⲟⲙ ⲉⲧⲛ̅ϩⲏⲧϥ̅ .",
+   "analise": "ⲉⲧⲃⲉⲡⲁⲓ̈ ϭⲉ ⲁⲩϭⲱⲛⲧ̅ ⲉⲣⲟⲥ: por causa disto, pois, perfeito I, 3ª pl., de ϭⲱⲛⲧ̅ (24:2; Azevedo p. 184 / PDF 230: to be angry): iraram-se contra ela. ⲁⲩⲱ ⲁⲩⲙⲉⲥⲧⲱⲥ: e odiaram-na. ⲁⲩⲱ ⲡⲛⲟϭ ⲛ̅ⲧⲣⲓⲇⲩⲛⲁⲙⲟⲥ ⲛ̅ⲁⲩⲑⲁⲇⲏⲥ: e o grande Authades de tríplice poder (29:3). ⲉⲧⲉⲡⲙⲉϩϣⲟⲙ̅ⲛ̅ⲧ̅ ⲡⲉ ⲛ̅ⲧⲣⲓⲇⲩⲛⲁⲙⲟⲥ: que é o terceiro de tríplice poder. ⲡⲁⲓ̈ ⲉⲧϣⲟⲟⲡ ϩⲙ̅ⲡⲙⲉϩⲙⲛ̅ⲧϣⲟⲙⲧⲉ ⲛ̅ⲁⲓⲱⲛ: este que existe no décimo terceiro éon. ⲡⲁⲓ̈ ⲉⲛⲧⲁϥⲣ̅ⲁⲧⲥⲱⲧⲙ̅: relativo do perfeito, 3ª m. sing., de ⲣ̅-ⲁⲧⲥⲱⲧⲙ̅ (Azevedo p. 95 / PDF 141: to be disobedient): este que desobedeceu. ⲉⲙ̅ⲡϥ̅ⲡⲣⲟⲃⲁⲗⲗⲉ ⲉⲃⲟⲗ: circunstancial do perfeito I negativo: não tendo emitido (29:7). ⲙ̅ⲡⲥⲱⲧϥ̅ ⲧⲏⲣϥ̅ ⲛ̅ⲧⲉϥϭⲟⲙ ⲉⲧⲛ̅ϩⲏⲧϥ̅: todo o purificado (25:10) da sua força que [está] nele.",
+   "portugues": "Por causa disto, pois, iraram-se contra ela e odiaram-na. E o grande Authades de tríplice poder, que é o terceiro de tríplice poder, este que existe no décimo terceiro éon, este que desobedeceu, não tendo emitido todo o purificado da sua força que [está] nele,"
+  },
+  {
+   "unidade": "30:6",
+   "original": "ⲟⲩⲇⲉ ⲙ̅ⲡϥ̅ϯⲡⲥⲱⲧϥ̅ ⲙ̅ⲡⲉϥⲟⲩⲟⲉⲓⲛ ⲙ̅ⲡⲉⲟⲩⲟⲉⲓϣ ⲉⲛⲧⲁⲛⲁⲣⲭⲱⲛ ϯⲡⲉⲩⲥⲱⲧϥ̅ ⲛ̅ϩⲏⲧϥ̅ ⲉϥⲟⲩⲉϣⲣ̅ϫⲟⲉⲓⲥ ⲉϩⲣⲁⲓ̈ ⲉϫⲙ̅ⲡⲙⲉϩⲙⲛ̅ⲧϣⲟⲙⲧⲉ ⲛ̅ⲁⲓⲱⲛ ⲧⲏⲣϥ̅ ⲙⲛ̅ⲛⲉⲧϣⲟⲟⲡ ⲉⲡⲉϥⲉⲥⲏⲧ · ⲁⲥϣⲱⲡⲉ ϭⲉ ⲛ̅ⲧⲉⲣⲉⲛ̅ⲁⲣⲭⲱⲛ ⲙ̅ⲡⲙ̅ⲛ̅ⲧ̅ⲥⲛⲟⲟⲩⲥ ⲛ̅ⲁⲓⲱⲛ ⲛ̅ⲧⲉⲣⲟⲩϭⲱⲛⲧ̅ ⲉⲧⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ . ⲧⲁⲓ̈ ⲉⲧⲙ̅ⲡⲉⲩⲉⲧⲡⲉ .",
+   "analise": "ⲟⲩⲇⲉ ⲙ̅ⲡϥ̅ϯⲡⲥⲱⲧϥ̅ ⲙ̅ⲡⲉϥⲟⲩⲟⲉⲓⲛ: perfeito I negativo, 3ª m. sing., de ϯ: nem tendo dado o purificado da sua luz. ⲙ̅ⲡⲉⲟⲩⲟⲉⲓϣ ⲉⲛⲧⲁⲛⲁⲣⲭⲱⲛ ϯⲡⲉⲩⲥⲱⲧϥ̅ ⲛ̅ϩⲏⲧϥ̅: relativo do perfeito, com ⲛ̅ϩⲏⲧϥ̅ a retomar tempo: no tempo em que os arcontes deram o purificado deles. ⲉϥⲟⲩⲉϣⲣ̅ϫⲟⲉⲓⲥ: circunstancial, 3ª m. sing., de ⲟⲩⲱϣ com ⲣ̅-ϫⲟⲉⲓⲥ (15:9): querendo ele ser senhor. ⲉϩⲣⲁⲓ̈ ⲉϫⲙ̅ⲡⲙⲉϩⲙⲛ̅ⲧϣⲟⲙⲧⲉ ⲛ̅ⲁⲓⲱⲛ ⲧⲏⲣϥ̅: sobre todo o décimo terceiro éon. ⲙⲛ̅ⲛⲉⲧϣⲟⲟⲡ ⲉⲡⲉϥⲉⲥⲏⲧ: e os que existem abaixo dele. ⲁⲥϣⲱⲡⲉ ϭⲉ ⲛ̅ⲧⲉⲣⲉⲛ̅ⲁⲣⲭⲱⲛ ⲙ̅ⲡⲙ̅ⲛ̅ⲧ̅ⲥⲛⲟⲟⲩⲥ ⲛ̅ⲁⲓⲱⲛ ⲛ̅ⲧⲉⲣⲟⲩϭⲱⲛⲧ̅ ⲉⲧⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ: temporal, começada duas vezes (15:1): aconteceu, pois, quando os arcontes dos doze éons, quando se iraram contra a Pistis Sophia. ⲧⲁⲓ̈ ⲉⲧⲙ̅ⲡⲉⲩⲉⲧⲡⲉ: ⲙ̅ⲡ⸗ⲉⲧⲡⲉ, acima de (Azevedo p. 72 / PDF 118: above): esta que [está] acima deles.",
+   "portugues": "nem tendo dado o purificado da sua luz no tempo em que os arcontes deram o purificado deles, querendo ele ser senhor sobre todo o décimo terceiro éon e os que existem abaixo dele. Aconteceu, pois, quando os arcontes dos doze éons, quando se iraram contra a Pistis Sophia, esta que [está] acima deles,"
+  },
+  {
+   "unidade": "30:7",
+   "original": "ⲁⲩⲙⲉⲥⲧⲱⲥ ⲉⲙⲁⲧⲉ · ⲁⲩⲱ ⲡⲛⲟϭ ⲛ̅ⲧⲣⲓⲇⲩⲛⲁⲙⲟⲥ ⲛ̅ⲁⲩⲑⲁⲇⲏⲥ ⲡⲁⲓ̈ ⲉⲛⲧⲁⲓ̈ⲟⲩⲱ ⲉⲓ̈ϫⲱ ⲙ̅ⲙⲟⲥ ⲛⲏⲧⲛ̅ ⲧⲉⲛⲟⲩ ⲉⲧⲃⲏⲏⲧϥ̅ ·",
+   "analise": "ⲁⲩⲙⲉⲥⲧⲱⲥ ⲉⲙⲁⲧⲉ: odiaram-na grandemente. ⲁⲩⲱ ⲡⲛⲟϭ ⲛ̅ⲧⲣⲓⲇⲩⲛⲁⲙⲟⲥ ⲛ̅ⲁⲩⲑⲁⲇⲏⲥ: e o grande Authades de tríplice poder. ⲡⲁⲓ̈ ⲉⲛⲧⲁⲓ̈ⲟⲩⲱ ⲉⲓ̈ϫⲱ ⲙ̅ⲙⲟⲥ ⲛⲏⲧⲛ̅ ⲧⲉⲛⲟⲩ ⲉⲧⲃⲏⲏⲧϥ̅: relativo do perfeito, 1ª sing., de ⲟⲩⲱ, acabar (8:5): este sobre quem acabei de vos falar agora.",
+   "portugues": "odiaram-na grandemente. E o grande Authades de tríplice poder, este sobre quem acabei de vos falar agora,"
+  },
+  {
+   "unidade": "30:8",
+   "original": "ⲁϥⲟⲩⲱϩ ϩⲱⲱϥ ⲛ̅ⲥⲁⲛ̅ⲁⲣⲭⲱⲛ ⲙ̅ⲡⲙ̅ⲛ̅ⲧ̅ⲥⲛⲟⲟⲩⲥ ⲛ̅ⲁⲓⲱⲛ · ⲁⲩⲱ ⲁϥϭⲱⲛⲧ̅ ϩⲱⲱϥ ⲉⲧⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ · ⲁⲩⲱ ⲁϥⲙⲉⲥⲧⲱⲥ ⲉⲙⲁⲧⲉ · ϫⲉⲁⲥⲙⲉⲉⲩⲉ ⲉⲃⲱⲕ ⲉⲡⲟⲩⲟⲉⲓⲛ ⲡⲁⲓ̈ ⲉⲧϫⲟⲥⲉ ⲉⲣⲟϥ · ⲁⲩⲱ ⲁϥⲡⲣⲟⲃⲁⲗⲉ ⲉⲃⲟⲗ ⲛ̅ϩⲏⲧϥ̅ . ⲛ̅ⲟⲩⲛⲟϭ ⲛ̅ϭⲟⲙ ⲛ̅ϩⲟ ⲙ̅ⲙⲟⲩⲓ̈ . ⲁⲩⲱ ⲉⲃⲟⲗ ϩⲛ̅ⲧⲉϥϩⲩⲗⲏ ⲉⲧⲛ̅ϩⲏⲧϥ̅ .",
+   "analise": "ⲁϥⲟⲩⲱϩ ϩⲱⲱϥ ⲛ̅ⲥⲁⲛ̅ⲁⲣⲭⲱⲛ: perfeito I, 3ª m. sing., de ⲟⲩⲱϩ ⲛ̅ⲥⲁ (Azevedo p. 120 / PDF 166: to follow), com ϩⲱⲱϥ, também ele: seguiu também ele os arcontes. ⲁⲩⲱ ⲁϥϭⲱⲛⲧ̅ ϩⲱⲱϥ ⲉⲧⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ: e irou-se também ele contra a Pistis Sophia. ⲁⲩⲱ ⲁϥⲙⲉⲥⲧⲱⲥ ⲉⲙⲁⲧⲉ: e odiou-a grandemente. ϫⲉⲁⲥⲙⲉⲉⲩⲉ ⲉⲃⲱⲕ ⲉⲡⲟⲩⲟⲉⲓⲛ: porque, 3ª f. sing., ela pensou em ir à luz. ⲡⲁⲓ̈ ⲉⲧϫⲟⲥⲉ ⲉⲣⲟϥ: relativo do qualitativo de ϫⲓⲥⲉ (Azevedo p. 170 / PDF 216: to be exalted), com ⲉ de comparação: esta que é mais alta do que ele. ⲁⲩⲱ ⲁϥⲡⲣⲟⲃⲁⲗⲉ ⲉⲃⲟⲗ ⲛ̅ϩⲏⲧϥ̅: e emitiu de si. ⲛ̅ⲟⲩⲛⲟϭ ⲛ̅ϭⲟⲙ ⲛ̅ϩⲟ ⲙ̅ⲙⲟⲩⲓ̈: uma grande força de face (6:8) de leão (Azevedo p. 54 / PDF 100: lion). ⲁⲩⲱ ⲉⲃⲟⲗ ϩⲛ̅ⲧⲉϥϩⲩⲗⲏ ⲉⲧⲛ̅ϩⲏⲧϥ̅: e da sua matéria que [está] nele; continua em 30:9.",
+   "portugues": "seguiu também ele os arcontes dos doze éons, e irou-se também ele contra a Pistis Sophia e odiou-a grandemente, porque ela pensou em ir à luz, esta que é mais alta do que ele. E emitiu de si uma grande força de face de leão; e da sua matéria que [está] nele"
+  },
+  {
+   "unidade": "30:9",
+   "original": "ⲁϥⲡⲣⲟⲃⲁⲗⲉ ⲉⲃⲟⲗ ⲛ̅ⲕⲉⲙⲏⲏϣⲉ ⲙ̅ⲡⲣⲟⲃⲟⲗⲏ ⲛ̅ϩⲩⲗⲓⲕⲏ ⲉⲩⲛⲁϣⲧ̅ ⲉⲙⲁⲧⲉ . ⲁⲩⲱ ⲁϥϫⲟⲟⲩⲥⲟⲩ ⲉⲛⲧⲟⲡⲟⲥ ⲙ̅ⲡⲉⲥⲏⲧ . ⲉⲙ̅ⲙⲉⲣⲟⲥ ⲙ̅ⲡⲉⲭⲁⲟⲥ · ϫⲉⲉⲩⲉϭⲱⲣϭ̅ ⲉⲧⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ ⲙ̅ⲙⲁⲩ · ⲁⲩⲱ ⲛ̅ⲥⲉϥⲓⲧⲉⲥϭⲟⲙ ⲛ̅ϩⲏⲧⲥ̅ · ⲉⲃⲟⲗ ϫⲉⲁⲥⲙⲉⲉⲩⲉ ⲉⲃⲱⲕ ⲉⲡϫⲓⲥⲉ · ⲡⲁⲓ̈ ⲉⲧϩⲓϫⲱⲟⲩ ⲧⲏⲣⲟⲩ · ⲁⲩⲱ ϫⲉⲁⲥⲗⲟ ⲟⲛ ⲉⲥⲉⲓⲣⲉ ⲙ̅ⲡⲉⲩⲙⲩⲥⲧⲏⲣⲓⲟⲛ · ⲁⲗⲗⲁ ⲁⲥϭⲱ ⲉⲥⲣ̅ϩⲏⲃⲉ ⲉⲥϣⲓⲛⲉ ⲛ̅ⲥⲁⲡⲟⲩⲟⲉⲓⲛ ⲉⲛⲧⲁⲥⲛⲁⲩ ⲉⲣⲟϥ · ⲁⲩⲱ ⲁⲩⲙⲉⲥⲧⲱⲥ ⲛ̅ϭⲓⲛ̅ⲁⲣⲭⲱⲛ ⲉⲧⲁϩⲉ ⲏ̅ ⲉⲧϭⲉⲉⲧ ⲉⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲉⲩⲉⲓⲣⲉ ⲙ̅ⲙⲟϥ · ⲁⲩⲱ ⲟⲛ ⲁⲩⲙⲉⲥⲧⲱⲥ ⲛ̅ϭⲓⲛⲉⲫⲩⲗⲁⲝ ⲧⲏⲣⲟⲩ · ⲉⲧϩⲓⲣⲛ̅ ⲙ̅ⲡⲩⲗⲏ ⲛ̅ⲛⲁⲓⲱⲛ · ⲁⲥϣⲱⲡⲉ ϭⲉ ⲙⲛ̅ⲛ̅ⲥⲁⲛⲁⲓ̈ ⲉⲃⲟⲗ ϩⲓⲧⲙ̅ⲡⲧⲱϣ ⲙ̅ⲡϣⲟⲣⲡ̅ ⲛ̅ⲧⲱϣ . ⲁⲡⲓⲛⲟϭ ⲛ̅ⲁⲩⲑⲁⲧⲏⲥ ⲛ̅ⲧⲣⲓⲇⲩⲛⲁⲙⲟⲥ ⲉⲟⲩⲁ ⲡⲉ ϩⲙ̅ⲡϣⲟⲙⲛ̅ⲧ ⲛ̅ⲧⲣⲓⲇⲩⲛⲁⲙⲟⲥ .",
+   "analise": "ⲁϥⲡⲣⲟⲃⲁⲗⲉ ⲉⲃⲟⲗ ⲛ̅ⲕⲉⲙⲏⲏϣⲉ ⲙ̅ⲡⲣⲟⲃⲟⲗⲏ ⲛ̅ϩⲩⲗⲓⲕⲏ: emitiu uma outra multidão de emissões materiais. ⲉⲩⲛⲁϣⲧ̅ ⲉⲙⲁⲧⲉ: circunstancial do qualitativo de ⲛ̅ϣⲟⲧ (Azevedo p. 65 / PDF 111: to be hard, harsh, difficult): sendo elas grandemente duras. ⲁⲩⲱ ⲁϥϫⲟⲟⲩⲥⲟⲩ ⲉⲛⲧⲟⲡⲟⲥ ⲙ̅ⲡⲉⲥⲏⲧ: e, de ϫⲟⲟⲩ (25:16): enviou-as aos lugares de baixo. ⲉⲙ̅ⲙⲉⲣⲟⲥ ⲙ̅ⲡⲉⲭⲁⲟⲥ: gregos μέρος (Strong 3313, PDF 301) e χάος (LSJ arquivo 25, n113325): às partes do caos. ϫⲉⲉⲩⲉϭⲱⲣϭ̅ ⲉⲧⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ ⲙ̅ⲙⲁⲩ: ϫⲉ com futuro III, 3ª pl., de ϭⲱⲣϭ̅ (Azevedo p. 184 / PDF 230: to hunt, lie in ambush for), com ⲙ̅ⲙⲁⲩ, ali: para que armem cilada ali à Pistis Sophia. ⲁⲩⲱ ⲛ̅ⲥⲉϥⲓⲧⲉⲥϭⲟⲙ ⲛ̅ϩⲏⲧⲥ̅: e, conjuntivo: tirem dela a sua força. ⲉⲃⲟⲗ ϫⲉⲁⲥⲙⲉⲉⲩⲉ ⲉⲃⲱⲕ ⲉⲡϫⲓⲥⲉ: porque ela pensou em ir para a altura. ⲡⲁⲓ̈ ⲉⲧϩⲓϫⲱⲟⲩ ⲧⲏⲣⲟⲩ: esta que [está] sobre todos eles. ⲁⲩⲱ ϫⲉⲁⲥⲗⲟ ⲟⲛ ⲉⲥⲉⲓⲣⲉ ⲙ̅ⲡⲉⲩⲙⲩⲥⲧⲏⲣⲓⲟⲛ: e porque cessou ainda de fazer o mistério deles. ⲁⲗⲗⲁ ⲁⲥϭⲱ ⲉⲥⲣ̅ϩⲏⲃⲉ: mas permaneceu lamentando-se (29:2). ⲉⲥϣⲓⲛⲉ ⲛ̅ⲥⲁⲡⲟⲩⲟⲉⲓⲛ ⲉⲛⲧⲁⲥⲛⲁⲩ ⲉⲣⲟϥ: ϣⲓⲛⲉ ⲛ̅ⲥⲁ (19:7): buscando a luz que viu. ⲁⲩⲱ ⲁⲩⲙⲉⲥⲧⲱⲥ ⲛ̅ϭⲓⲛ̅ⲁⲣⲭⲱⲛ ⲉⲧⲁϩⲉ ⲏ̅ ⲉⲧϭⲉⲉⲧ: relativos dos qualitativos de ⲱϩⲉ (Azevedo p. 127 / PDF 173: to stand, remain) e de ϭⲱ (25:7): e odiaram-na os arcontes que estão de pé ou que permanecem. ⲉⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲉⲩⲉⲓⲣⲉ ⲙ̅ⲙⲟϥ: no mistério, fazendo-o. ⲁⲩⲱ ⲟⲛ ⲁⲩⲙⲉⲥⲧⲱⲥ ⲛ̅ϭⲓⲛⲉⲫⲩⲗⲁⲝ ⲧⲏⲣⲟⲩ: e ainda, com φύλαξ (1:31; Strong 5441, PDF 517): a odiaram todos os guardas. ⲉⲧϩⲓⲣⲛ̅ⲙ̅ⲡⲩⲗⲏ ⲛ̅ⲛⲁⲓⲱⲛ: ϩⲓⲣⲛ̅ (Azevedo p. 154 / PDF 200: at the entrance of), com πύλη (Strong 4439, PDF 415): que [estão] à entrada das portas dos éons. ⲉⲃⲟⲗ ϩⲓⲧⲙ̅ⲡⲧⲱϣ ⲙ̅ⲡϣⲟⲣⲡ̅ ⲛ̅ⲧⲱϣ: por meio da ordenança da primeira ordenança. ⲁⲡⲓⲛⲟϭ ⲛ̅ⲁⲩⲑⲁⲧⲏⲥ ⲛ̅ⲧⲣⲓⲇⲩⲛⲁⲙⲟⲥ: o grande Authades de tríplice poder. ⲉⲟⲩⲁ ⲡⲉ ϩⲙ̅ⲡϣⲟⲙⲛ̅ⲧ ⲛ̅ⲧⲣⲓⲇⲩⲛⲁⲙⲟⲥ: circunstancial da oração nominal: que é um dos três de tríplice poder.",
+   "portugues": "emitiu uma outra multidão de emissões materiais, sendo elas grandemente duras, e enviou-as aos lugares de baixo, às partes do caos, para que armem cilada ali à Pistis Sophia e tirem dela a sua força, porque ela pensou em ir para a altura, esta que [está] sobre todos eles, e porque cessou ainda de fazer o mistério deles, mas permaneceu lamentando-se, buscando a luz que viu. E os arcontes que estão de pé ou que permanecem no mistério, fazendo-o, odiaram-na; e ainda todos os guardas que [estão] à entrada das portas dos éons a odiaram. Aconteceu, pois, depois destas [coisas], por meio da ordenança da primeira ordenança, o grande Authades de tríplice poder, que é um dos três de tríplice poder,"
+  },
+  {
+   "unidade": "30:10",
+   "original": "ⲁϥⲇⲓⲱⲕⲉ ⲛ̅ⲧⲥⲟⲫⲓⲁ ϩⲣⲁⲓ̈ ϩⲙ̅ⲡⲙⲉϩⲙⲛ̅ⲧϣⲟⲙⲧⲉ ⲛ̅ⲁⲓⲱⲛ ⲉⲧⲣⲉⲥϭⲱϣⲧ̅ ⲉⲙⲙⲉⲣⲟⲥ ⲙ̅ⲡⲉⲥⲏⲧ . ϫⲉⲉⲥⲉⲛⲁⲩ ⲉⲧⲉϥⲇⲩⲛⲁⲙⲓⲥ ⲛ̅ⲟⲩⲟⲉⲓⲛ ⲙ̅ⲡⲙⲁ ⲉⲧⲙ̅ⲙⲁⲩ . ⲧⲁⲓ̈ ⲉⲧⲟ ⲛ̅ϩⲟ ⲙ̅ⲙⲟⲩⲓ̈ . ⲁⲩⲱ ⲛ̅ⲥⲉⲡⲓⲑⲩⲙⲓ ⲉⲣⲟⲥ . ⲛⲥ̅ⲉⲓ̅ ⲉⲡⲧⲟⲡⲟⲥ ⲉⲧⲙ̅ⲙⲁⲩ ⲛ̅ⲥⲉϥⲓ ⲙ̅ⲡⲉⲥⲟⲩⲟⲉⲓⲛ ⲛ̅ϩⲏⲧⲥ̅ .",
+   "analise": "ⲁϥⲇⲓⲱⲕⲉ ⲛ̅ⲧⲥⲟⲫⲓⲁ: perfeito I, 3ª m. sing., do grego διώκω (Strong 1377, PDF 129: to pursue; LSJ arquivo 4, n27764): perseguiu a Sophia. ϩⲣⲁⲓ̈ ϩⲙ̅ⲡⲙⲉϩⲙⲛ̅ⲧϣⲟⲙⲧⲉ ⲛ̅ⲁⲓⲱⲛ: no décimo terceiro éon. ⲉⲧⲣⲉⲥϭⲱϣⲧ̅ ⲉⲙⲙⲉⲣⲟⲥ ⲙ̅ⲡⲉⲥⲏⲧ: ⲉ com infinitivo causativo, 3ª f. sing.: para ela olhar para as partes de baixo. ϫⲉⲉⲥⲉⲛⲁⲩ ⲉⲧⲉϥⲇⲩⲛⲁⲙⲓⲥ ⲛ̅ⲟⲩⲟⲉⲓⲛ ⲙ̅ⲡⲙⲁ ⲉⲧⲙ̅ⲙⲁⲩ: ϫⲉ com futuro III, 3ª f. sing., com possessivo masculino e δύναμις (2:9; Strong 1411, PDF 132): para que veja naquele lugar o poder de luz dele. ⲧⲁⲓ̈ ⲉⲧⲟ ⲛ̅ϩⲟ ⲙ̅ⲙⲟⲩⲓ̈: este que é de face de leão. ⲁⲩⲱ ⲛ̅ⲥⲉⲡⲓⲑⲩⲙⲓ ⲉⲣⲟⲥ: e, conjuntivo, 3ª f. sing.: o deseje. ⲛⲥ̅ⲉⲓ̅ ⲉⲡⲧⲟⲡⲟⲥ ⲉⲧⲙ̅ⲙⲁⲩ: venha àquele lugar. ⲛ̅ⲥⲉϥⲓ ⲙ̅ⲡⲉⲥⲟⲩⲟⲉⲓⲛ ⲛ̅ϩⲏⲧⲥ̅: conjuntivo, 3ª pl.: e tirem dela a sua luz.",
+   "portugues": "perseguiu a Sophia no décimo terceiro éon, para ela olhar para as partes de baixo, para que veja naquele lugar o poder de luz dele, este que é de face de leão, e o deseje, venha àquele lugar, e tirem dela a sua luz."
+  }
+ ],
+ "trocas": [
+  {
+   "ref": "30:3",
+   "esqueleto": "ⲛⲉ ϫⲟⲩⲧⲁϥⲧⲉ",
+   "trabalho": "ⲛⲉ ⲧϫⲟⲩⲧⲁϥⲧⲉ",
+   "onde": "Schmidt p. 43, l. 16 (PDF 106), ampliada",
+   "motivo": "O impresso tem o artigo ⲧ, que falta na fonte digital: as vinte e quatro emissões. Sem lema no aparato.",
+   "recebida": "ⲛⲉ ϫⲟⲩⲧⲁϥⲧⲉ"
+  },
+  {
+   "ref": "30:6",
+   "esqueleto": "ⲁϥⲟⲩⲉϣⲣϫⲟⲉⲓⲥ",
+   "trabalho": "ⲉϥⲟⲩⲉϣⲣ̅ϫⲟⲉⲓⲥ",
+   "onde": "Schmidt p. 44, l. 10 (PDF 108), ampliada",
+   "motivo": "O impresso tem ⲉ no começo: querendo. A fonte digital tem ⲁ: quis. Sem lema no aparato.",
+   "recebida": "ⲁϥⲟⲩⲉϣⲣ̅ϫⲟⲉⲓⲥ"
+  },
+  {
+   "ref": "30:8",
+   "esqueleto": "ϩⲱⲱϥ ⲧⲡⲓⲥⲧⲓⲥ",
+   "trabalho": "ϩⲱⲱϥ ⲉⲧⲡⲓⲥⲧⲓⲥ",
+   "onde": "Schmidt p. 44, l. 17 (PDF 108), ampliada",
+   "motivo": "O impresso tem a preposição ⲉ, que falta na fonte digital. Sem lema no aparato. ϭⲱⲛⲧ̅ pede ⲉ, como em 24:2 e 30:6.",
+   "recebida": "ϩⲱⲱϥ ⲧⲡⲓⲥⲧⲓⲥ"
+  },
+  {
+   "ref": "30:9",
+   "esqueleto": "ⲉⲉⲡⲓⲣⲓ",
+   "trabalho": "ⲉⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ",
+   "onde": "Schmidt p. 45, l. 4 (PDF 110), ampliada",
+   "motivo": "O impresso tem ⲉⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ. Aparato da linha 4: o manuscrito tem ⲉⲡ e um sinal de abreviatura. A forma recebida não é palavra copta; o contexto (o mistério deles, fazer o mistério) confirma a leitura.",
+   "recebida": "ⲉⲉⲡⲓⲣⲓ"
+  },
+  {
+   "ref": "30:9",
+   "esqueleto": "ⲁⲙⲉⲥⲧⲱⲥ",
+   "trabalho": "ⲁⲩⲙⲉⲥⲧⲱⲥ",
+   "onde": "Schmidt p. 45, l. 5 (PDF 110), ampliada",
+   "motivo": "O impresso tem ⲁ⟨ⲩ⟩ⲙⲉⲥⲧⲱⲥ. Aparato da linha 5: o manuscrito tem ⲁⲙⲉⲥⲧⲱⲥ; ler ⲁⲩⲙⲉⲥⲧⲱⲥ. Falta o pronome do plural, odiaram; a mesma forma está completa pouco antes.",
+   "recebida": "ⲁⲙⲉⲥⲧⲱⲥ"
+  },
+  {
+   "ref": "30:9",
+   "esqueleto": "ϩⲙϣⲟⲙⲛⲧ",
+   "trabalho": "ϩⲙ̅ⲡϣⲟⲙⲛ̅ⲧ",
+   "onde": "Schmidt p. 45, l. 8 (PDF 110), ampliada",
+   "motivo": "O impresso tem o artigo ⲡ, que falta na fonte digital: dos três, como em 29:3. Sem lema no aparato.",
+   "recebida": "ϩⲙ̅ϣⲟⲙⲛ̅ⲧ"
+  }
+ ],
+ "diferencas": [
+  "30:2: aparato da linha 10 da p. 43: o manuscrito e a fonte digital têm ⲡϫⲟⲩⲧⲁϥⲧⲉ, com artigo masculino; Schmidt manda ler ⲧϫⲟⲩⲧⲁϥⲧⲉ, feminino. O sentido não muda.",
+  "30:5: a fonte digital tem ⲡⲣⲟⲃⲁⲗⲗⲉ, com dois ⲗ; o impresso, ⲡⲣⲟⲃⲁⲗⲉ (p. 44, l. 7). O sentido não muda.",
+  "30:6: o impresso tem ⲡⲙⲉϩⲙ̅ⲧ̅ϣⲟⲙⲧⲉ, sem o ⲛ (p. 44, l. 10-11, ampliada), sem lema no aparato; a fonte digital tem ⲡⲙⲉϩⲙⲛ̅ⲧϣⲟⲙⲧⲉ. O sentido não muda.",
+  "30:9: a fonte digital tem ⲁⲩⲑⲁⲧⲏⲥ, com ⲧ; o impresso, ⲁⲩⲑⲁⲇⲏⲥ (p. 45, l. 7). É o mesmo nome.",
+  "Pontos, apóstrofos, traços por cima das letras e divisão das palavras: diferem como no capítulo 1 (convenções de edição); fica a fonte digital. A pontuação do português é da tradução.",
+  "Marcas de página do códice: pelo impresso, a página ⲙⲃ começa em 30:3, antes de ϭⲉ (p. 43, l. 17); a sua segunda coluna, em 30:5, antes de ⲁⲩⲱ ⲡⲛⲟϭ (p. 44, l. 4); a página ⲙⲅ, em 30:8, antes de ϩⲱⲱϥ (p. 44, l. 16); a sua segunda coluna, em 30:9, antes de ⲉⲧⲁϩⲉ (p. 45, l. 4). As marcas {AQ} da fonte digital são aproximadas.",
+  "Capítulo com seis trocas: pela regra de AGENTS.md (três ou mais falhas do mesmo tipo), foi lido inteiro contra o impresso, palavra por palavra, antes da tradução.",
+  "Não conferido: se cada diferença vem da edição de Petermann (1851), da cópia do Marcion Project ou de emenda de Schmidt. Petermann não foi aberto."
+ ],
+ "notas": [
+  {
+   "id": "PS30-N01",
+   "frases": "30:2",
+   "texto": "Naquele tempo. Mariham lembra uma fala anterior de Iesous; em 29:6-8 ele diz que a Pistis Sophia e o seu consorte completam as vinte e quatro emissões. Dentro do lugar delas: o lugar das emissões; o plural copta serve para deles e para delas. O português diz dentro do lugar, aqui e em 30:3, porque no lugar de também quer dizer em vez de."
+  },
+  {
+   "id": "PS30-N02",
+   "frases": "30:3",
+   "texto": "Irmãos. ⲥⲛⲏⲩ é o plural de irmão; serve também para irmãos e irmãs. São os invisíveis, as outras emissões."
+  },
+  {
+   "id": "PS30-N03",
+   "frases": "30:3",
+   "texto": "Aconteceu [...] aconteceu, pois. A fonte abre a frase duas vezes, como em 15:1, e a tradução repete."
+  },
+  {
+   "id": "PS30-N04",
+   "frases": "30:4",
+   "texto": "Abandonou os mistérios deles. ⲗⲟ com ϩⲛ̅ é largar, abandonar, como em 10:24, 11:3 e 12:7; pouco antes, com o verbo fazer, é cessar de fazer. Deles: dos arcontes. O português diz deles e não seus para não se ler os mistérios dela."
+  },
+  {
+   "id": "PS30-N05",
+   "frases": "30:4-5",
+   "texto": "Ficar sobre todos eles. ⲣ̅- com ϩⲓϫⲱ⸗, estar acima; pode ser só a posição ou o mando. É um dos motivos que o texto dá para o ódio dos arcontes; o Authades, por sua vez, quer ser senhor sobre o décimo terceiro éon (30:6)."
+  },
+  {
+   "id": "PS30-N06",
+   "frases": "30:5",
+   "texto": "O grande Authades de tríplice poder. Ao pé da letra, o grande de tríplice poder ⲛ̅ⲁⲩⲑⲁⲇⲏⲥ: o nome próprio ou o adjetivo arrogante. Ver PS29-N04. Em 29:6 os dois grandes de tríplice poder são os outros dois; este é o terceiro."
+  },
+  {
+   "id": "PS30-N07",
+   "frases": "30:5-6",
+   "texto": "Não tendo emitido todo o purificado. O purificado da força e da luz é a parte coada que os arcontes entregam (25:10). O Authades guardou a sua. A frase sobre ele fica sem verbo principal: começa em 30:5, para em 30:6, onde o relato volta aos arcontes, e só recomeça em 30:7-8. A fonte é assim."
+  },
+  {
+   "id": "PS30-N08",
+   "frases": "30:8",
+   "texto": "Porque ela pensou em ir à luz. O verbo é feminino na fonte: ela, a Pistis Sophia. Mais alta do que ele: a luz é mais alta do que o Authades."
+  },
+  {
+   "id": "PS30-N09",
+   "frases": "30:8",
+   "texto": "De face de leão. ϩⲟ é face, rosto. A força é uma emissão do Authades; em 30:10 o mesmo ser é chamado com a palavra grega, poder (ⲇⲩⲛⲁⲙⲓⲥ)."
+  },
+  {
+   "id": "PS30-N10",
+   "frases": "30:9",
+   "texto": "Caos. É a palavra grega χάος, aqui o nome dos lugares de baixo. O LSJ dá, entre outros sentidos, o abismo de baixo e a escuridão sem fim; aqui o texto só diz que fica nos lugares de baixo, e não o descreve ainda."
+  },
+  {
+   "id": "PS30-N11",
+   "frases": "30:9",
+   "texto": "Armem cilada. ϭⲱⲣϭ̅ é caçar, ficar à espreita. Ali: nos lugares de baixo."
+  },
+  {
+   "id": "PS30-N12",
+   "frases": "30:9",
+   "texto": "Estão de pé ou permanecem no mistério. São dois verbos juntos com ou; o primeiro é estar de pé, manter-se, o segundo, ficar, continuar. São os arcontes que seguem fazendo o que ela deixou de fazer. No manuscrito a palavra mistério está abreviada."
+  },
+  {
+   "id": "PS30-N13",
+   "frases": "30:9",
+   "texto": "Da ordenança da primeira ordenança. A palavra ⲧⲱϣ está duas vezes na fonte. Em 30:3 era a ordenança do primeiro mistério."
+  },
+  {
+   "id": "PS30-N14",
+   "frases": "30:10",
+   "texto": "Perseguiu a Sophia. διώκω é perseguir, correr atrás. É a primeira vez que a fonte a chama só de Sophia. Tirem dela: o verbo está no plural; parecem ser as emissões enviadas em 30:9, ou é uma forma de passiva: e lhe seja tirada a luz."
+  }
+ ],
+ "termos_novos": [
+  "vir à frente (ⲉⲓ ⲉⲑⲏ)",
+  "irmão (ⲥⲟⲛ, pl. ⲥⲛⲏⲩ)",
+  "desejar (ⲉⲡⲓⲑⲩⲙⲓ)",
+  "cessar de (ⲗⲟ com circunstancial)",
+  "odiar (ⲙⲟⲥⲧⲉ)",
+  "desobedecer (ⲣ̅-ⲁⲧⲥⲱⲧⲙ̅)",
+  "seguir (ⲟⲩⲱϩ ⲛ̅ⲥⲁ)",
+  "leão (ⲙⲟⲩⲓ)",
+  "duro (ⲛⲁϣⲧ̅)",
+  "caos (ⲭⲁⲟⲥ)",
+  "armar cilada (ϭⲱⲣϭ̅ ⲉ)",
+  "perseguir (ⲇⲓⲱⲕⲉ)"
+ ],
+ "contagem": {
+  "ⲁⲩⲱ": 17,
+  "ⲟⲩⲇⲉ": 1,
+  "ⲁⲗⲗⲁ": 3,
+  "e": 22,
+  "nem": 1,
+  "mas": 3
+ }
+}

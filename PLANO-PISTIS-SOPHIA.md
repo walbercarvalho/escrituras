@@ -33,7 +33,7 @@ Estimativas de ordem de grandeza. O ritmo previsto dos livros (cerca de 7 minuto
 | 3 | Preparar: arquivo de trabalho por capítulo e ferramentas de recorte, dicionário e montagem; mapa de páginas e índice do Azevedo ficam por capítulo, no glossário | Claude | 30 min | ~25 min | 150–300 mil | Sonnet 5.5 | feita |
 | 4 | Capítulo 1 (51 frases, 397 palavras; Schmidt p. 1 a 4) | Claude | 1 h 30 | ~1 h 40 | 600 mil–1 mi | Opus 5.5 (Fable 5.2 no leitor) | feita |
 | 5 | Walber ajusta o estilo do capítulo 1 | Walber | 20 min | ~5 min | ~10 mil | | feita (F118) |
-| 6 | Livro 1: capítulos 2 a 62 (37.156 palavras), cerca de 15 lotes. Lote 1 feito em 24/12/2026: capítulos 2 a 6 (73 frases, 1.731 palavras da fonte). Lote 2 feito em 24/12/2026: capítulos 7 a 11 (68 frases, 3.434 palavras da fonte). Lote 3 feito em 25/12/2026: capítulos 12 a 16 (37 frases, 1.607 palavras da fonte). Lote 4 feito em 25/12/2026: capítulos 17 a 21 (61 frases, 1.873 palavras da fonte). Lote 5 feito em 25/12/2026: capítulos 22 a 26 (51 frases, 1.681 palavras da fonte) | Claude | ~18 h para o que falta (capítulos 27 a 62, 26.830 palavras; a previsão inicial da etapa era ~43 h) | ~1 h 30 no lote 1; ~1 h 05 no lote 2; ~25 min no lote 3; ~30 min no lote 4; ~25 min no lote 5 | 30–55 mi | Opus 5.5 (Fable 5.2 no leitor) | em andamento, sessão nova por lote |
+| 6 | Livro 1: capítulos 2 a 62 (37.156 palavras), cerca de 15 lotes. Lote 1 feito em 24/12/2026: capítulos 2 a 6 (73 frases, 1.731 palavras da fonte). Lote 2 feito em 24/12/2026: capítulos 7 a 11 (68 frases, 3.434 palavras da fonte). Lote 3 feito em 25/12/2026: capítulos 12 a 16 (37 frases, 1.607 palavras da fonte). Lote 4 feito em 25/12/2026: capítulos 17 a 21 (61 frases, 1.873 palavras da fonte). Lote 5 feito em 25/12/2026: capítulos 22 a 26 (51 frases, 1.681 palavras da fonte). Lote 6 feito em 25/12/2026: capítulos 27 a 31 (45 frases, 3.170 palavras da fonte) | Claude | ~16 h para o que falta (capítulos 32 a 62, 23.660 palavras; a previsão inicial da etapa era ~43 h) | ~1 h 30 no lote 1; ~1 h 05 no lote 2; ~25 min no lote 3; ~30 min no lote 4; ~25 min no lote 5; ~35 min no lote 6 | 30–55 mi | Opus 5.5 (Fable 5.2 no leitor) | em andamento, sessão nova por lote |
 | 7 | Livro 2: capítulos 63 a 101 (39.843 palavras), cerca de 16 lotes | Claude | ~46 h | | 30–60 mi | Opus 5.5 (Fable 5.2 no leitor) | pendente, sessão nova por lote |
 | 8 | Livro 3: capítulos 102 a 135 (31.210 palavras), cerca de 13 lotes | Claude | ~36 h | | 25–45 mi | Opus 5.5 (Fable 5.2 no leitor) | pendente, sessão nova por lote |
 | 9 | Livro 4: capítulos 136 a 148 e pós-escrito (10.386 palavras), cerca de 5 lotes | Claude | ~12 h | | 8–15 mi | Opus 5.5 (Fable 5.2 no leitor) | pendente, sessão nova por lote |
@@ -41,7 +41,7 @@ Estimativas de ordem de grandeza. O ritmo previsto dos livros (cerca de 7 minuto
 | 11 | Balanço, lições, registros, nota do vault e commit | Claude | 1 h | | 200–400 mil | Opus 5.5 | pendente |
 | 12 | Aprovação de Walber | Walber | a critério dele | | | | pendente |
 
-Total previsto do que falta: cerca de 117 horas de trabalho do agente e de 100 a 180 milhões de tokens. Ritmo medido: 5,2 minutos por 100 palavras da fonte no lote 1, 1,9 no lote 2, 1,6 no lote 3, 1,6 no lote 4 e 1,5 no lote 5, contra 7 previstos; o resto do livro 1 foi refeito a 4; os livros 2 a 4 não mudaram.
+Total previsto do que falta: cerca de 115 horas de trabalho do agente e de 100 a 180 milhões de tokens. Ritmo medido: 5,2 minutos por 100 palavras da fonte no lote 1, 1,9 no lote 2, 1,6 no lote 3, 1,6 no lote 4, 1,5 no lote 5 e 1,1 no lote 6, contra 7 previstos; o resto do livro 1 foi refeito a 4; os livros 2 a 4 não mudaram.
 
 ## Ferramentas
 
@@ -85,3 +85,5 @@ Avaliar depois, com decisão de Walber: Coptic Dictionary Online, se o Azevedo f
 - Seu cola no sujeito mais próximo: quando o possessivo copta é de outra pessoa ou número que o sujeito, escrever dele ou deles (21:7).
 - Ritmo medido no lote 5 (capítulos 22 a 26): 1,5 minutos por 100 palavras da fonte, com 6 minutos do leitor independente. A previsão do resto do livro 1 fica em 4.
 - Em copta a negação passa aos verbos seguintes; em português o não se repete quando o sujeito muda (26:6).
+- Ritmo medido no lote 6 (capítulos 27 a 31): 1,1 minutos por 100 palavras da fonte, com 9 minutos do leitor independente. A previsão do resto do livro 1 fica em 4.
+- O verbo copta diz ele ou ela; quando há dois sujeitos possíveis, o português escreve o pronome (30:6 e 30:8).
