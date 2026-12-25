@@ -1587,3 +1587,17 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Pendências para Walber: em REVISAO-PENDENTE, 10:2 (cinco [?]) e, sem marca no texto, 7:19, 10:4 e 11:1.
 - Não conferido: Petermann (1851), a tradução alemã de Schmidt e o dicionário de Crum, que não estão na pasta; a imagem do códice; MacDermot só pela camada de texto.
 - Tempo real do lote: cerca de 1 h 5 min de trabalho (das 16:04 às 16:17 e das 18:47 às 19:40), com 17 minutos do leitor independente. Plano atualizado. Nada enviado ao GitHub.
+
+## 25/12/2026: Pistis Sophia, lote 4, capítulos 12 a 16
+
+- Unidades: 12:1 a 16:3; 8, 6, 8, 12 e 3 frases (37), 643 palavras, 33 notas. Arquivos: pistis-sophia-012.md a pistis-sophia-016.md e, em _trabalho, rascunho, cabeçalho, dados, análise, avisos e ficha de conferência de cada capítulo. O montar.py termina com 0 avisos nos cinco.
+- Fonte: texto digital do Coptic Scriptorium, conferido antes da tradução na imagem de Schmidt (Brill), p. 21, l. 11, a p. 26, l. 9 / PDF 62 a 72, com o aparato. Sete trocas de leitura (F37): 12:6; 14:3 (duas); 14:4 (duas); 15:4 e 15:9. A que pesa no sentido: 14:4, os anjos dos éons, e não os anjos e os éons. O leitor independente conferiu as sete de novo na imagem e não achou outra diferença.
+- Consultas: Azevedo em imagem, com a página de cada verbete na análise e nas notas; Strong pela camada de texto; LSJ por arquivo e identificador; Steindorff § 312, 408 e 485 (futuro III negativo, para que, condicional), § 95 e 150 (artigo) e § 319 e 320 (mais-que-perfeito).
+- Conferência palavra por palavra: 10, 9, 16, 13 e 4 ⲁⲩⲱ (52), cada um com o seu "e". Lista por lema dos capítulos 1 a 16 e remissões tiradas por script antes do leitor (L142, L145): nenhuma remissão quebrada.
+- Apoio inglês (MacDermot pela camada de texto e o inglês da fonte digital), lido depois do português: nenhuma omissão e nenhuma mudança.
+- Leitor independente (um agente, cerca de 8 minutos): 14 propostas em pistis-sophia-012-016-leitor-independente.md, conferidas uma a uma e aceitas. No texto: uma terça parte da força de todos eles (15:5) e o sujeito Ieou antes do verbo (15:12). Nas notas e na análise: duas páginas do Azevedo e um parágrafo do Steindorff citados errado, e leituras alternativas que faltavam.
+- Nomes novos: Adamas e Ieou, na tabela pistis-sophia.tsv. Termos novos no GLOSSARIO.md.
+- Leitores: pistis-sophia-leitura.html e pistis-sophia-leitura-fluida.html gerados com os dezesseis capítulos; estante gerada de novo.
+- Pendências para Walber: em REVISAO-PENDENTE, sem marca no texto, 14:8, 15:3, 15:5 a 15:8 e 15:9.
+- Não conferido: Petermann (1851), a tradução alemã de Schmidt e o dicionário de Crum, que não estão na pasta; a imagem do códice; MacDermot só pela camada de texto.
+- Tempo real do lote: cerca de 25 minutos (das 0:46 às 1:11). Plano atualizado. Nada enviado ao GitHub.

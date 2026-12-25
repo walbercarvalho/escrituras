@@ -1106,3 +1106,14 @@ Material: Pistis Sophia, Códice Askew, texto-base do Coptic Scriptorium conferi
 | ps-7-19 | 7:19, ϩⲁⲧⲛ̅ⲉϩⲏ | Antes de nós, sem marca no texto: é a letra do manuscrito; as duas traduções de apoio têm antes de mim, e a mesma frase segue com o meu caminho, no singular. | [pistis-sophia-007.md, PS7-N14](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-007.md#ps7-n14) | Aberta |
 | ps-10-4 | 10:4, ⲛ̅ⲧⲟⲕ ⲡⲉ ⲡϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ | Tu és o primeiro mistério, sem marca no texto: a fonte digital tem ⲛ̅ⲧⲟϥ, ele; o impresso de Schmidt tem ⲛ̅ⲧⲟⲕ, tu (p. 17), conferido na imagem por mim e pelo leitor independente (F37). A troca muda o sentido. Conferir na imagem do códice, que não está na pasta. | [pistis-sophia-010.md, PS10-N05](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-010.md#ps10-n05) | Aberta |
 | ps-11-1 | 11:1, ⲉⲛⲉⲓ̈ϣⲟⲟⲡ ⲙ̅ⲙⲟϥ | A luz que eu era, sem marca no texto: é a forma corrigida pelo copista. Schmidt propõe ⲉⲛⲉϥϣⲟⲟⲡ ⲙ̅ⲙⲟⲓ̈, a luz que estava em mim (aparato da p. 20, l. 17). | [pistis-sophia-011.md, PS11-N02](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-011.md#ps11-n02) | Aberta |
+
+## Pistis Sophia (Códice Askew), capítulos 12 a 16, 25/12/2026
+
+Material: Pistis Sophia, Códice Askew, texto-base do Coptic Scriptorium conferido na imagem de Schmidt (F114). Capítulos 12 a 16 em rascunho conferido e relido por leitor independente. Nenhuma marca [?] no texto: as palavras são claras, e a dúvida é de leitura da frase.
+
+| Identificação | Passagem | O que revisar | Nota da entrega | Estado |
+|---|---|---|---|---|
+| ps-14-8 | 14:8, ⲛ̅ϣⲙⲟⲩⲛ ⲛ̅ϣⲟ ⲙⲛ̅ⲥⲁϣϥ̅ ⲛ̅ϣⲉ ⲛ̅ⲧⲃⲁ | Oito mil e setecentas miríades de vezes: 8.700 vezes dez mil, ou oito mil e mais setecentas miríades. No manuscrito há letras apagadas neste ponto (aparato da p. 24, l. 18). | [pistis-sophia-014.md, PS14-N09](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-014.md#ps14-n09) | Aberta |
+| ps-15-3 | 15:3 e 15:4, ϩⲙ̅ⲡⲟⲩⲟⲉⲓⲛ | Guerrear na luz, ao pé da letra; as duas traduções de apoio leem contra a luz, e 16:1 diz contra com outra preposição. | [pistis-sophia-015.md, PS15-N04](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-015.md#ps15-n04) | Aberta |
+| ps-15-6 | 15:5 a 15:8, os possessivos e o sujeito de não possam | As suas práticas, os seus mistérios, as suas magias: dos homens, dos anjos ou dos invocados. Quem não pode consumar: os invocados ou os homens. O copta não decide. | [pistis-sophia-015.md, PS15-N07](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-015.md#ps15-n07) | Aberta |
+| ps-15-9 | 15:9, ⲁⲩϫⲱⲕ | E consumaram: a letra do manuscrito. Schmidt manda ler ⲉⲩϫⲱⲕ, consumando (aparato da p. 25, l. 18), como em 15:10 e 16:3. | [pistis-sophia-015.md, PS15-N08](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-015.md#ps15-n08) | Aberta |

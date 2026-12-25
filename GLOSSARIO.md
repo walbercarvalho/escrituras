@@ -2638,3 +2638,56 @@ Termos:
 | ⲉⲣⲛ̅ | ern | à entrada de | | 11:1 | Azevedo p. 80 / PDF 126 | |
 | ⲙ̅ⲡⲙ̅ⲧⲟ ⲉⲃⲟⲗ | mpmto ebol | na presença de | | 11:4 | Azevedo p. 54 / PDF 100 | |
 | ⲟⲩⲱⲧⲃ̅ | ouōtb | passar por | atravessar, mudar de lugar | 11:4 | Azevedo p. 119 / PDF 165 | |
+
+## Pistis Sophia (Códice Askew), capítulos 12 a 16: propostas, 25/12/2026
+
+Mesmas fontes e convenções das seções anteriores do livro. Azevedo: página impressa = PDF − 46, em imagem; Strong pela camada de texto; LSJ pelo arquivo e identificador. As formas dos capítulos 1 a 11 valem sem repetição aqui.
+
+Nomes de figuras (F10, F12 e F13):
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ⲁⲇⲁⲙⲁⲥ | Adamas | Adamas | ἀδάμας, em grego: o que não se doma; o metal mais duro | 15:3 | LSJ arquivo 1, n1144 | O grande tirano. O texto não explica o nome, e a fonte digital o classifica como hebraico (PS15-N03). |
+| ⲓ̅ⲉ̅ⲟ̅ⲩ̅ | Ieou | Ieou | nome de uma figura do texto | 15:12 | Azevedo p. 29 / PDF 75 e LSJ: sem verbete | Escrito com traço por cima, como os nomes sagrados (PS15-N11). |
+
+Termos:
+
+| Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
+|---|---|---|---|---|---|---|
+| ⲕⲱ ⲛ̅ⲥⲁ | kō nsa | deixar para trás | deixar atrás de si | 12:1 | Azevedo p. 37 / PDF 83 | Abandonar é ⲗⲟ ϩⲛ̅ (10:24). Também 13:1 e 14:1. |
+| ϩⲙⲉⲯⲓⲧ ⲛ̅ⲕⲱⲃ ⲛ̅ⲥⲟⲡ | hmepsit nkōb nsop | quarenta e nove vezes | ϩⲙⲉ: quarenta; ⲯⲓⲧ: nove; ⲕⲱⲃ: dobro; ⲥⲟⲡ: vez | 12:1 | Azevedo p. 156 / PDF 202; p. 124 / PDF 170; p. 37 / PDF 83; p. 90 / PDF 136 | Também 13:3, 14:3 e, com outro número, 14:8. |
+| ⲡⲱϩ ⲉ; ⲡⲱϩ ϣⲁ | pōh e; pōh sha | chegar a; chegar até | alcançar | 12:2; 14:6 | Azevedo p. 76 / PDF 122 | |
+| ⲙⲁⲩⲁⲁ= | mauaa= | por si mesmo | ele mesmo, ele sozinho | 12:2 | Azevedo p. 46 / PDF 92 | Das portas e dos véus. Também 14:2. |
+| ⲡⲱⲥ | pōs | como? | πῶς | 12:6 | Azevedo p. 75 / PDF 121; Strong 4459 / PDF 417 | ⲛ̅ⲁϣ ⲛ̅ϩⲉ é de que maneira (11:4 e 13:5). |
+| ϩⲉ | he | cair | cair | 13:4 | Azevedo p. 149 / PDF 195 | Também 14:5 e 15:4. |
+| ⲛⲟⲩⲧⲉ | noute | deus | deus | 14:4 | Azevedo p. 63 / PDF 109 | Aqui no plural: os deuses dos éons, com minúscula. |
+| ⲧⲩⲣⲁⲛⲛⲟⲥ | tyrannos | tirano | τύραννος: o que governa sem lei que o limite | 14:4 | LSJ arquivo 22, n105974 | Também 15:3. |
+| ⲥⲡⲓⲛⲑⲏⲣ | spinthēr | centelha | σπινθήρ: faísca | 14:4 | LSJ arquivo 21, n95944 | Sem verbete no Strong. |
+| ⲧⲣⲓⲇⲩⲛⲁⲙⲟⲥ | tridynamos | de tríplice poder | τριδύναμος | 14:4 | LSJ arquivo 22, n104901 | Nos capítulos 1 e 10 o copta escreve ⲧⲣⲓⲇⲩⲛⲁⲙⲓⲥ. |
+| ϭⲱ | chō | permanecer | ficar, continuar | 14:7 | Azevedo p. 183 / PDF 229 | |
+| ⲡⲱⲧ, ⲡⲏⲧ | pōt, pēt | correr | correr, fugir | 14:7 | Azevedo p. 75 / PDF 121 | Também 15:2. |
+| ⲉⲡⲓⲥⲁ ⲙⲛ̅ⲡⲁⲓ̈ | episa mnpai | para este lado e aquele | | 14:7 | Azevedo p. 82 / PDF 128 | Também 15:2. |
+| ϣⲱⲧⲙ̅, ϣⲧⲁⲙ | shōtm, shtam | fechar | fechar, selar | 14:7 | Azevedo p. 141 / PDF 187 | |
+| ⲕⲟⲥⲙⲏⲥⲓⲥ | kosmēsis | arranjo | κόσμησις: pôr em ordem, arranjo; adorno | 14:7 | LSJ arquivo 11, n59297 | Ordem é ⲧⲁⲝⲓⲥ; ordenança, ⲧⲱϣ. Também 15:2. |
+| ⲧⲃⲁ | tba | miríade | dez mil | 14:8 | Azevedo p. 100 / PDF 146 | |
+| ⲛⲁⲁ= ⲉ | naa= e | ser maior do que | ser grande | 14:8 | Azevedo p. 58 / PDF 104 | |
+| ϩⲓⲧⲟⲟⲧ= ⲉ | hitoot= e | pôr-se a | pôr a mão, começar | 15:3 | Azevedo p. 155 / PDF 201 | Começar é ⲁⲣⲭⲉⲥⲑⲁⲓ. |
+| ⲡⲟⲗⲉⲙⲉⲓ, ⲡⲟⲗⲉⲙⲓ | polemei, polemi | guerrear | πολεμέω: fazer guerra | 15:3 | Strong 4170 / PDF 387; LSJ arquivo 17, n84410 | Com ϩⲛ̅, na luz (PS15-N04); com ⲉϩⲏⲧ=, contra a luz (16:1). |
+| ⲉⲡϫⲓⲛϫⲏ | epjinjē | em vão | em vão, sem motivo | 15:3 | Azevedo p. 170 / PDF 216 | |
+| ⲥⲱϣⲙ̅ | sōshm | desfalecer | perder as forças, desanimar | 15:4 | Azevedo p. 96 / PDF 142 | |
+| ⲣⲙ̅ⲛ̅ⲕⲁϩ | rmnkah | homem da terra | homem da terra | 15:4 | Azevedo p. 31 / PDF 77 | |
+| ϥⲓ; ⲟⲩⲱⲛ ⲛ̅ϣⲟⲙⲛ̅ⲧ | fi; ouōn nshomnt | tirar; terça parte | levar, tirar; uma parte de três | 15:5 | Azevedo p. 144 / PDF 190; p. 118 / PDF 164 | O Azevedo dá a fração na ordem ϣⲟⲙⲛ̅ⲧ ⲛ̅ⲟⲩⲱⲛ (PS15-N06). Também 16:2. |
+| ⲉⲛⲉⲣⲅⲓ | energi | operar | ἐνεργέω: estar em ação | 15:5 | Strong 1754 / PDF 164; LSJ arquivo 5, n35419 | |
+| ⲡⲣⲁⲝⲓⲥ | praxis | prática | πρᾶξις: ato, prática; nos papiros, operação mágica | 15:5 | Strong 4234 / PDF 393; LSJ arquivo 17, n86184 | Com ⲉⲑⲟⲟⲩ: práticas ruins. Também 15:8, 15:12 e 16:2. |
+| ϩⲟⲟⲩ | hoou | ruim | ser mau | 15:5 | Azevedo p. 159 e 160 / PDF 205 e 206 | |
+| ⲉⲡⲓⲕⲁⲗⲉⲓ | epikalei | invocar | ἐπικαλέω | 15:6 | Strong 1941 / PDF 181; LSJ arquivo 5, n39550 | Também 15:8. |
+| ⲡⲁⲣⲁⲃⲁ | paraba | transgredir | παραβαίνω | 15:7 | Strong 3845 / PDF 354; LSJ arquivo 17, n77764 | |
+| ⲙⲁⲅⲓⲁ | magia | magia | μαγεία | 15:7 | Strong 3095 / PDF 290; LSJ arquivo 13, n64415 | |
+| ⲡⲱⲱⲛⲉ | pōōne | virar | virar; transferir, mudar | 15:9 | Azevedo p. 75 / PDF 121 | Com ⲉⲃⲟⲗ, no Evangelho de Tomé: remover, mudar-se. Também 16:3. |
+| ⲕⲱⲧⲉ, ⲕⲏⲧ | kōte, kēt | voltado | virar, girar | 15:9 | Azevedo p. 38 / PDF 84 | Com ⲉϩⲃⲟⲩⲣ, para a esquerda; com ⲉⲟⲩⲛⲁⲙ, para a direita (16:3). Em 1:16, rodear. |
+| ϩⲃⲟⲩⲣ | hbour | esquerda | | 15:9 | Azevedo p. 149 / PDF 195 | Também 15:12 e 16:3. |
+| ⲁⲡⲟⲧⲉⲗⲉⲥⲙⲁ | apotelesma | efeito | ἀποτέλεσμα: resultado; na astrologia, efeito da posição dos astros | 15:9 | LSJ arquivo 2, n14014 | Também 15:10, 15:12 e 16:3 (PS15-N09). |
+| ⲛ̅ⲛⲁⲩ ⲛⲓⲙ | nnau nim | em todo momento | sempre | 15:12 | Azevedo p. 58 / PDF 104 | |
+| ⲉⲡⲓⲥⲕⲟⲡⲟⲥ | episkopos | supervisor | ἐπίσκοπος: o que vigia sobre | 15:12 | Strong 1985 / PDF 186; LSJ arquivo 5, n40888 | O supervisor da luz. Não é o bispo da igreja (PS15-N11). |
+| ⲁⲧⲁⲕⲧⲓ | atakti | amotinar-se | ἀτακτέω: sair da ordem, levantar-se em motim | 16:1 | Strong 812 / PDF 76; LSJ arquivo 2, n16941 | |
+| ⲉϩⲏⲧ= | ehēt= | contra | diante de; contra | 16:1 | Azevedo p. 151 / PDF 197 | |

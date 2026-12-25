@@ -1,0 +1,31 @@
+# Pistis Sophia, capítulo 16: rascunho de trabalho (português, análise, notas, trocas).
+# O copta de cada frase vem de fonte/cap-016.txt; montar.py junta tudo em pistis-sophia-016-dados.json.
+# Marcas: "=== ref" abre a frase; "PT:" português; "AN:" análise; "%%%" troca F37; "+++" diferença não trocada;
+# "### id | frases | texto" nota; "***" termo novo.
+
+=== 16:1
+PT: Aconteceu, pois, quando vim ao seu lugar, amotinaram-se e guerrearam contra a luz;
+AN: ⲁⲥϣⲱⲡⲉ ϭⲉ ⲛ̅ⲧⲉⲣⲓⲉⲓ̅ ⲉⲡⲉⲩⲧⲟⲡⲟⲥ: aconteceu, pois, oração de tempo, 1ª sing.: quando vim ao seu lugar, possessivo da 3ª pl. ⲁⲩⲁⲧⲁⲕⲧⲓ: perfeito I, 3ª pl., do grego ἀτακτέω (Strong 812, PDF 76: behave disorderly; LSJ arquivo 2, n16941: to be undisciplined; raise a riot or rebellion): amotinaram-se. ⲁⲩⲱ ⲁⲩⲡⲟⲗⲉⲙⲉⲓ: e guerrearam (15:3). ⲉϩⲏⲧϥ̅ ⲙ̅ⲡⲟⲩⲟⲓ̈ⲛ: diante de, contra (Azevedo p. 151 / PDF 197: in front of; before, against), a luz.
+
+=== 16:2
+PT: tirei uma terça parte da sua força, para que não possam consumar as suas práticas ruins.
+AN: ⲁⲓ̈ϥⲓ ⲛ̅ⲟⲩ ⲟⲩⲱⲛ ⲛ̅ϣⲟⲙⲛ̅ⲧ: tirei uma terça parte (15:5). ⲛ̅ⲧⲉⲧⲉⲩϭⲟⲙ: genitivo ⲛ̅ⲧⲉ: da sua força. ϫⲉⲛ̅ⲛⲉⲩⲉϣϭⲙ̅ϭⲟⲙ ⲉ: ϫⲉ, para que, com futuro III negativo, 3ª pl., de ϭⲙ̅ϭⲟⲙ, poder (7:8): para que não possam. ϫⲱⲕ ⲉⲃⲟⲗ ⲛ̅ⲛⲉⲩⲡⲣⲁⲝⲓⲥ ⲉⲑⲟⲟⲩ: consumar as suas práticas ruins (15:8).
+
+=== 16:3
+PT: E o destino e a esfera, sobre os quais eles são senhores, virei-os, e deixei-os olhando para a esquerda seis meses, consumando os seus efeitos, e deixei-os outros seis meses voltados para a direita, consumando os seus efeitos.
+AN: ⲁⲩⲱ ⲑⲓⲙⲁⲣⲙⲉⲛⲏ ⲙⲛ̅ⲧⲉⲥⲫⲁⲓⲣⲁ ⲉⲧⲟⲩⲟ̅ ⲛϫⲟⲉⲓⲥ ⲉⲣⲟⲟⲩ ⲁⲓ̈ⲡⲟⲟⲛⲟⲩ: e o destino e a esfera, sobre os quais eles são senhores, virei-os (15:9). ⲁⲩⲱ ⲁⲓ̈ⲕⲁⲁⲩ ⲉⲩϭⲱϣⲧ̅ ⲉϩⲃⲟⲩⲣ ⲛ̅ⲥⲟⲟⲩ ⲛ̅ⲉⲃⲟⲧ: e, perfeito I, 1ª sing., de ⲕⲱ: e deixei-os olhando para a esquerda seis meses (15:12). ⲉⲩϫⲱⲕ ⲉⲃⲟⲗ ⲛ̅ⲛⲉⲩⲁⲡⲟⲧⲉⲗⲉⲥⲙⲁ: consumando os seus efeitos. ⲁⲩⲱ ⲁⲓ̈ⲕⲁⲁⲩ ⲛ̅ⲕⲉⲥⲟⲟⲩ ⲛ̅ⲉⲃⲟⲧ: e deixei-os outros seis meses (ⲕⲉ, outro; Azevedo p. 32 / PDF 78). ⲉⲩⲕⲏⲧ ⲉⲟⲩⲛⲁⲙ: voltados para a direita (15:9). ⲉⲩϫⲱⲕ ⲉⲃⲟⲗ ⲛ̅ⲛⲉⲩⲁⲡⲟⲧⲉⲗⲉⲥⲙⲁ: consumando os seus efeitos.
+
+# Trocas F37: ref | esqueleto da forma recebida (letras sem traços) | forma de trabalho | onde está no impresso | motivo
+
+# Diferenças entre a fonte digital e Schmidt que não viraram troca
++++ Pontos, apóstrofos, traços por cima das letras e divisão das palavras: diferem como no capítulo 1 (convenções de edição); fica a fonte digital. A pontuação do português é da tradução.
++++ Marcas de página do códice: pelo impresso, a página ⲕⲉ começa dentro de 16:3, no meio de ⲉⲧⲟⲩⲟ̅ (p. 26, l. 5). A marca {AQ} da fonte digital é aproximada.
++++ Não conferido: se cada diferença vem da edição de Petermann (1851), da cópia do Marcion Project ou de emenda de Schmidt. Petermann não foi aberto.
+
+# Notas
+### PS16-N01 | 16:1 | Ao seu lugar; amotinaram-se; contra a luz. O texto não diz de quem é o lugar; pela sequência, é o dos tiranos e dos éons do capítulo 15, e o capítulo parece contar de novo, em resumo, 15:3 a 15:10. ἀτακτέω é sair da ordem (ⲧⲁⲝⲓⲥ, da mesma raiz), dito do soldado sem disciplina e de quem se levanta em motim (LSJ arquivo 2, n16941). ⲉϩⲏⲧϥ̅ é diante de e contra (Azevedo p. 151 / PDF 197); com guerrear, contra. Em 15:3 e 15:4 a preposição é outra (PS15-N04).
+### PS16-N02 | 16:2-3 | Terça parte; virei-os; outros seis meses. As palavras são as de 15:5 a 15:10. Aqui os verbos olhar e estar voltado trocam de lado: em 15:9 e 15:10 o destino e a esfera estão voltados para a esquerda e olham para a direita; aqui olham para a esquerda e estão voltados para a direita. A tradução guarda a troca. Nas duas metades do ano o texto diz aqui consumando, o que apoia a leitura que Schmidt propõe para 15:9 (PS15-N08).
+
+# Termos novos
+*** amotinar-se (ⲁⲧⲁⲕⲧⲓ)
+*** contra (ⲉϩⲏⲧ=)
