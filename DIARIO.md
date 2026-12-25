@@ -1670,3 +1670,7 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 
 - Com a resposta de Walber "Pode atualizar", a nota Claude Code/23 - Projeto Escrituras.md recebeu o estado do Tomé, seis lições do livro em cinco itens, os dicionários e as edições usados e o script de conferência. A linha da Pistis Sophia não foi tocada. A interface de linha de comando do Obsidian está desligada; a gravação foi direta no arquivo, com cópia antes e comparação depois.
 - CATALOGO.md, seção 12.4: índices do Codex II,2-7 no fim do volume I (PDF 265 em diante).
+
+## 25/12/2026: Evangelho de Tomé, texto copta no git (F133)
+
+- Entraram no git thomas_gospel.xml e FONTE.md, sem alteração; o SHA-256 do arquivo guardado no git é o do FONTE.md.

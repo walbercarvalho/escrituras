@@ -113,7 +113,6 @@ Tempo: cerca de 6 h 25 de trabalho da escolha à conferência final, com os leit
 - REVISAO-PENDENTE.md: 14 entradas do Tomé, todas abertas. Onze têm [?] no texto: 34,13, 39,34, 41,9, 43,14, 43,26, 43,32, 45,9, 45,24, 46,11, 49,4 e 51,8. Três não têm marca, porque o português não muda ou segue uma das correções registradas: 35,14, 50,9 e 51,4-5.
 - Não consultados, por não estarem na pasta: a imagem do códice (Facsimile Edition), que resolveria 50,9, e o dicionário de Crum, a que o Azevedo e Layton remetem.
 - Os índices da edição da Brill, no fim do volume I (PDF 265 em diante), não constam como consultados em nenhum registro do Tomé; a concordância foi feita pelos lemas do arquivo de Dilley. Vale abri-los no próximo tratado do Códice II, que não tem esse arquivo.
-- A pasta 01-fontes/copta-nag-hammadi/coptic-scriptorium-tome está fora do git. A entrada dela é decisão de Walber que a F116 deixou em aberto.
 
 ## 9. Entregas e histórico
 
