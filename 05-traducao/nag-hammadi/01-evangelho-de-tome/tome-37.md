@@ -5,7 +5,7 @@
 - Texto-base: 01-fontes/copta-nag-hammadi/coptic-scriptorium-tome/thomas_gospel.xml (Paul Dilley, Coptic Scriptorium 6.2.0, CC-BY 4.0; F112).
 - Conferência: Layton, em Nag Hammadi Codex II,2-7, vol. I (Brill), p. 62 / PDF 67 (copta de 37,1-35 e aparato); introdução, p. 10-13 / PDF 15-18. Estes ditos não têm fragmento grego em P. Oxy. 654, que termina no dito 7.
 - Data: 24/12/2026.
-- Estado: rascunho conferido, com as propostas do leitor independente já conferidas na fonte; dúvidas [?] pendentes (F28).
+- Estado: rascunho conferido, aprovado por Walber (F132), com as propostas do leitor independente já conferidas na fonte; dúvidas [?] pendentes (F28).
 - Convenções: copta acima do português; o número do dito entre parênteses onde ele começa (F113); [palavras] acrescentadas para a frase fechar em português; [?] dúvida.
 - Análise linha a linha e páginas dos dicionários: [_trabalho](_trabalho/).
 

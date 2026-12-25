@@ -55,7 +55,7 @@ nav a {padding: .25rem .75rem; border: 1px solid #c9c0b1; border-radius: .3rem}
 <p class="source">Projeto Escrituras · versão de estudo · __DATA__</p>
 <h1>Evangelho de Tomé</h1>
 <p>Nag Hammadi, Códice II, tratado 2 (NHC II,2) · páginas 32 a 51 do códice · copta saídico com traços licopolitanos</p>
-<p class="status"><strong>Rascunho em andamento.</strong> Páginas traduzidas e conferidas: __PAGS__. Há __DUV__ marcas de dúvida, abertas para a revisão futura (F28). Aguarda o ajuste de estilo de Walber na primeira página.</p>
+<p class="status"><strong>Rascunho conferido do tratado inteiro, aprovado por Walber em 25/12/2026 (F132).</strong> Páginas traduzidas e conferidas: __PAGS__. Há __DUV__ marcas de dúvida, abertas para a revisão futura (F28).</p>
 <p>Copta acima do português, com página e linha do códice. O número do dito fica entre parênteses onde ele começa. As notas ficam ao fim de cada página; as diferenças com o grego de P. Oxy. 654 estão nas notas, nunca no texto.</p>
 <p class="conventions"><strong>Convenções:</strong> [palavras], acrescentadas para a frase fechar em português; <span class="doubt">[?]</span>, dúvida para revisão. Texto-base: edição de Paul Dilley no Coptic Scriptorium (CC-BY 4.0), conferida na imagem da edição de Layton (Brill).</p>
 <nav aria-label="Escolher página">"""]

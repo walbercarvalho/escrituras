@@ -1,6 +1,6 @@
 # Balanço: Evangelho de Tomé, copta, Códice II de Nag Hammadi
 
-Encerrado em 25/12/2026. Estado editorial: rascunho conferido do tratado inteiro. O estilo da página 32 foi aprovado por Walber (F116). A aprovação do texto, dos termos e dos nomes está pendente (etapa 12 do plano). As dúvidas [?] continuam abertas para a revisão futura (F28); este encerramento não as valida.
+Encerrado em 25/12/2026. Estado editorial: rascunho conferido do tratado inteiro. O estilo da página 32 foi aprovado por Walber (F116). Texto, termos e nomes aprovados por Walber no mesmo dia (F132). As dúvidas [?] continuam abertas para a revisão futura (F28); nem este encerramento nem a aprovação as validam.
 
 ## 1. Texto, testemunho e alcance
 
@@ -87,7 +87,8 @@ Passagens que Layton marca como corrompidas ou possivelmente corrompidas: 34,12-
 - F121: em diferença de letra, o copta mostrado é o de Layton.
 - F128: senhor com minúscula em 46,8. F129: Deus em 49,30. F130: filho do homem com minúscula em 48,2. F131: pai e mãe com minúscula em 49,32-50,1 e 50,17.
 - F120 e F123, pedidas para a Pistis Sophia, deram ao projeto o léxico grego e a gramática copta usados também aqui.
-- Aprovadas são as decisões acima. Continuam propostas: o texto como um todo, os outros termos e nomes do glossário e as variações registradas.
+- F132: aprovação do tratado inteiro, com os termos e os nomes do glossário.
+- Ficam fora da aprovação as dúvidas da seção 8, que seguem para a revisão futura (F28).
 
 ## 7. Lições
 
@@ -113,7 +114,6 @@ Tempo: cerca de 6 h 25 de trabalho da escolha à conferência final, com os leit
 - Não consultados, por não estarem na pasta: a imagem do códice (Facsimile Edition), que resolveria 50,9, e o dicionário de Crum, a que o Azevedo e Layton remetem.
 - Os índices da edição da Brill, no fim do volume I (PDF 265 em diante), não constam como consultados em nenhum registro do Tomé; a concordância foi feita pelos lemas do arquivo de Dilley. Vale abri-los no próximo tratado do Códice II, que não tem esse arquivo.
 - A pasta 01-fontes/copta-nag-hammadi/coptic-scriptorium-tome está fora do git. A entrada dela é decisão de Walber que a F116 deixou em aberto.
-- Aprovação de Walber do texto, dos termos e dos nomes: pendente (etapa 12).
 
 ## 9. Entregas e histórico
 

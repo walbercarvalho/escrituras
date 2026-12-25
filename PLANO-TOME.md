@@ -39,7 +39,7 @@ Estimativas de ordem de grandeza, tiradas de 1QS e de 1 Enoque em ge'ez. O Tomé
 | 9 | Lote 4: páginas 48 a 51 e título final | Claude | 1 h (era 3 h 30) | ~40 min (~16 min do leitor independente) | 1–2 mi (previsto; não medido) | Opus 5.6 (Fable 5.2 no leitor) | feita |
 | 10 | Conferência final por script | Claude | 45 min | ~15 min | 200–400 mil (previsto; não medido) | Opus 5.6 | feita |
 | 11 | Balanço, lições, registros e commit | Claude | 45 min | ~5 min | 150–300 mil (previsto; não medido) | Opus 5.6 | feita |
-| 12 | Aprovação de Walber | Walber | ~30 min | | | | próxima |
+| 12 | Aprovação de Walber | Walber | ~30 min | ~10 min | | | feita: aprovado (F132) |
 
 ## Ferramentas
 
@@ -76,3 +76,4 @@ A avaliar: Coptic Dictionary Online (CC-BY-SA), se a página 32 mostrar verbetes
 - L149: conferir por script, ao fim de cada lote, que cada termo novo tem linha no glossário; ler em sequência o fim de uma página e o começo da outra.
 - 25/12/2026, balanço: cerca de 5 min, contra 45 min previstos. Duas notas da página 32 e o registro de 49,20 corrigidos; o texto português não mudou. Falta só a aprovação de Walber.
 - L151: levar a resposta de Walber à nota que fazia a pergunta; conferir na fonte cada frase do balanço.
+- 25/12/2026, Walber, F132: texto, termos e nomes aprovados. Plano encerrado. As 14 dúvidas em REVISAO-PENDENTE seguem para a revisão futura (F28).

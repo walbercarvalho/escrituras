@@ -5,7 +5,7 @@
 - Texto-base: 01-fontes/copta-nag-hammadi/coptic-scriptorium-tome/thomas_gospel.xml (Paul Dilley, Coptic Scriptorium 6.2.0, CC-BY 4.0; F112). Na página 32 o arquivo numera as linhas de 1 a 18; aqui elas levam o número do códice, 10 a 27.
 - Conferência: Layton, em Nag Hammadi Codex II,2-7, vol. I (Brill), p. 52 / PDF 57 (copta de 32,10-26 e aparato) e p. 54 / PDF 59 (fim de 32,26 e 32,27); introdução, p. 10-11 / PDF 15-16; grego de P. Oxy. 654 por Attridge, mesmo volume, p. 113-114 / PDF 118-119, só as letras conservadas (L102).
 - Data: 24/12/2026.
-- Estado: rascunho conferido, com as propostas do leitor independente já conferidas na fonte; dúvidas [?] pendentes (F28).
+- Estado: rascunho conferido, aprovado por Walber (F132), com as propostas do leitor independente já conferidas na fonte; dúvidas [?] pendentes (F28).
 - Convenções: copta acima do português; o número do dito entre parênteses onde ele começa (F113); [palavras] acrescentadas para a frase fechar em português; [?] dúvida.
 - Análise linha a linha e páginas dos dicionários: [_trabalho](_trabalho/).
 

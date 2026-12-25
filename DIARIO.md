@@ -1658,3 +1658,10 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Corrigido no caminho: T32-N02 e T32-N07 e duas linhas do glossário, que ainda tratavam o vivente, o Todo e a forma do nome Jesus como escolhas em aberto (F116); o registro das diferenças da página 49, porque em 49,20 só a letra de Layton dá matar. Azevedo p. 165 e 166 / PDF 211 e 212 abertos em imagem: não há verbete para a forma de Dilley. O texto português não mudou.
 - Registros: L151 e o parágrafo do Tomé em LICOES.md; CATALOGO.md com o estado do livro e o uso do Azevedo, do Abbott-Smith e do Takla; plano atualizado. conferir-forma.py acusa agora nota com pergunta já respondida; resultado, 0 erros.
 - Tempo real: cerca de 5 minutos, contra 45 previstos. Nada enviado ao GitHub.
+
+## 25/12/2026: Evangelho de Tomé, aprovação de Walber (etapa 12)
+
+- Resposta de Walber à pergunta "Você aprova o Evangelho de Tomé como está?": "Aprovo o texto" (F132). O plano do livro está encerrado.
+- Registrado: estado das páginas 32 a 51, cinco títulos do glossário, balanço, lições, catálogo, progresso, plano e os textos de apresentação da versão de estudo e do leitor corrido. O texto português não mudou.
+- Continuam abertas as 14 dúvidas do Tomé em REVISAO-PENDENTE (F28). Continuam sem decisão a entrada do texto copta digital no git e a nota 23 do vault pessoal.
+- Nada enviado ao GitHub.

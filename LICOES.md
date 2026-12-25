@@ -107,7 +107,7 @@ Jubileus, texto crítico etíope de VanderKam (CSCO510), pela transcrição de R
 
 1 Enoque aramaico, testemunho 4Q201 (4QEna ar), Study Edition conferida em Milik 1976: rascunho conferido das colunas i a vi (1 Enoque 1:1-11:1) em 10/12/2026, 78 registros de linha (64 com letras aramaicas), 50 notas e 6 marcas [?]; paralelos 4Q202 e 4Q204 só em nota. Estilo da coluna i aprovado na F86 e rascunho aprovado na F87; nomes e dúvidas pendentes. Lições L100 a L104. [Balanço](05-traducao/mar-morto/03-enoque-aramaico/balanco.md). O encerramento não valida as dúvidas de F28.
 
-Evangelho de Tomé, copta, Nag Hammadi II,2, pela edição digital de Dilley conferida na imagem de Layton: rascunho conferido das páginas 32 a 51 em 24 e 25/12/2026, 670 linhas, 114 ditos, 281 notas e 11 marcas [?]; 22 trocas de letra (F121); leitor independente em todos os lotes (105 propostas, 90 aceitas, 8 em parte). Estilo da página 32 aprovado na F116; termos, nomes e aprovação do texto pendentes. Lições L136, L137, L142, L144, L147, L149 e L151. [Balanço](05-traducao/nag-hammadi/01-evangelho-de-tome/balanco.md). O encerramento não valida as dúvidas de F28.
+Evangelho de Tomé, copta, Nag Hammadi II,2, pela edição digital de Dilley conferida na imagem de Layton: rascunho conferido das páginas 32 a 51 em 24 e 25/12/2026, 670 linhas, 114 ditos, 281 notas e 11 marcas [?]; 22 trocas de letra (F121); leitor independente em todos os lotes (105 propostas, 90 aceitas, 8 em parte). Estilo da página 32 aprovado na F116; texto, termos e nomes aprovados na F132. Lições L136, L137, L142, L144, L147, L149 e L151. [Balanço](05-traducao/nag-hammadi/01-evangelho-de-tome/balanco.md). O encerramento não valida as dúvidas de F28.
 
 
 ## Lições verificadas no lote 1QS II-III

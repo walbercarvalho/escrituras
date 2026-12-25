@@ -2156,7 +2156,7 @@ Variações registradas nos capítulos 105 a 108: ጽድቅ, verdade em 106:12 e
 
 Os termos e nomes das seções de 1 Enoque em ge'ez acima (capítulo 1 a capítulos 105 a 108), na forma registrada, e os nomes da tabela ferramentas/leitura-fluida/nomes/enoque-geez.tsv foram aprovados por Walber com o livro (F108). Leituras marcadas com [?] continuam abertas (F28).
 
-## Evangelho de Tomé (NHC II,2), página 32: propostas, 24/12/2026
+## Evangelho de Tomé (NHC II,2), página 32: aprovados por Walber (F132), propostos em 24/12/2026
 
 Copta da edição de Dilley (Coptic Scriptorium), conferido na imagem de Layton. Nomes na forma grega transliterada (F13), porque o copta os registra na forma grega; no leitor fluido entra a forma portuguesa corrente (F44, tabela ferramentas/leitura-fluida/nomes/tome.tsv). Azevedo: página impressa = PDF − 46; Abbott-Smith: página impressa = PDF − 14. Estilo da página aprovado por Walber (F116).
 
@@ -2182,7 +2182,7 @@ Copta da edição de Dilley (Coptic Scriptorium), conferido na imagem de Layton.
 | ⲣ̄ϣⲟⲣⲡ ⲉ- | preceder | ser primeiro, ir adiante | 32,22 | Azevedo p. 141 / PDF 187 | Também 32,24. |
 | ϩⲟⲩⲛ, ⲃⲟⲗ (ⲃⲁⲗ) | interior, exterior | parte de dentro, parte de fora | 32,25-26 | Azevedo p. 163 / PDF 209; p. 12 / PDF 58 | O Azevedo dá estas duas frases como exemplo, sem indicar a origem. ⲃⲁⲗ por ⲃⲟⲗ: Layton, introdução, item 17. |
 
-## Evangelho de Tomé (NHC II,2), páginas 33 a 37: propostas, 24/12/2026
+## Evangelho de Tomé (NHC II,2), páginas 33 a 37: aprovados por Walber (F132), propostos em 24/12/2026
 
 | Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
 |---|---|---|---|---|---|---|
@@ -2377,7 +2377,7 @@ Mesmas fontes e convenções da seção do capítulo 1 (acima). Azevedo: página
 
 Formas verbais abertas no Steindorff neste lote: conjuntivo (§ 280 e 281, p. 135 / PDF 161: 6:6 e 6:10); infinitivo causativo (§ 307, p. 146 / PDF 172: 6:10); finalis ⲧⲁⲣⲛ̅ (§ 308 e 309, p. 146 e 147 / PDF 172 e 173: 6:1); ⲙ̅ⲡⲁⲧⲉ-, ainda não (§ 315 e 316, p. 149 / PDF 175: 4:17, 6:11, 6:12); ⲛ̅ⲧⲉⲣⲉ-, oração de tempo (§ 496 e 497, p. 217 / PDF 243). Recíproco ⲉⲣⲏⲩ com quatro preposições, cada uma com a sua tradução: ⲙⲛ̅, uns com os outros; ϩⲓ, uns junto dos outros; ⲉϫⲛ̅, uns sobre os outros; ⲉϩⲟⲩⲛ ⲉ, uns para os outros (Azevedo p. 20 / PDF 66).
 
-## Evangelho de Tomé (NHC II,2), páginas 38 a 42: propostas, 24/12/2026
+## Evangelho de Tomé (NHC II,2), páginas 38 a 42: aprovados por Walber (F132), propostos em 24/12/2026
 
 | Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
 |---|---|---|---|---|---|---|
@@ -2459,7 +2459,7 @@ Formas verbais abertas no Steindorff neste lote: conjuntivo (§ 280 e 281, p. 13
 | ⲛⲟⲩϫⲉ | lançar | lançar | 33,30 | Azevedo p. 65 / PDF 111 | Também 35,32, 38,15-16, 41,19 e 41,21 (T41-N10). |
 | ϥⲓ | levar; tomar; tirar | levantar, carregar, levar, tirar | 37,10 | Azevedo p. 144 / PDF 190 | Tomar com vestes e cruz (39,31; 42,28); tirar em 40,18; levar em 37,10. ϫⲓ também é tomar (39,22; 40,8), registrado. |
 
-## Evangelho de Tomé (NHC II,2), páginas 43 a 47: propostas, 24/12/2026
+## Evangelho de Tomé (NHC II,2), páginas 43 a 47: aprovados por Walber (F132), propostos em 24/12/2026
 
 | Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
 |---|---|---|---|---|---|---|
@@ -2692,7 +2692,7 @@ Termos:
 | ⲁⲧⲁⲕⲧⲓ | atakti | amotinar-se | ἀτακτέω: sair da ordem, levantar-se em motim | 16:1 | Strong 812 / PDF 76; LSJ arquivo 2, n16941 | |
 | ⲉϩⲏⲧ= | ehēt= | contra | diante de; contra | 16:1 | Azevedo p. 151 / PDF 197 | |
 
-## Evangelho de Tomé (NHC II,2), páginas 48 a 51: propostas, 25/12/2026
+## Evangelho de Tomé (NHC II,2), páginas 48 a 51: aprovados por Walber (F132), propostos em 25/12/2026
 
 | Original | Transliteração | Forma no texto | Sentido | Primeira ocorrência | Consulta | Limite |
 |---|---|---|---|---|---|---|
