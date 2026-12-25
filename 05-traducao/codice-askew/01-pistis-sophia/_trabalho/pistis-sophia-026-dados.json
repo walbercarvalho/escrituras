@@ -1,0 +1,139 @@
+{
+ "material": "Pistis Sophia",
+ "testemunho": "Códice Askew (Londres, British Library, Add MS 5114)",
+ "livro": "Pistis Sophia (nome tradicional do tratado), Livro I. O manuscrito não põe título no começo do Livro I; a divisão em capítulos é dos editores.",
+ "trecho": "capítulo 26, frases 26:1 a 26:6 (numeração da fonte digital). Em Schmidt: p. 35, l. 24, a p. 37, l. 5. Páginas do códice ⲗⲇ e ⲗⲉ; as mudanças de página e de coluna, pelo impresso ampliado, estão na lista de diferenças.",
+ "fonte": "01-fontes/copta-outros/coptic-scriptorium-pistis-sophia/ (Coptic Scriptorium, corpus pistis.sophia 6.2.0, CC-BY 4.0; texto do Marcion Project sobre a edição de Petermann, 1851; F114), arquivo do capítulo 26. Extração: _trabalho/extrair.py, 6 frases; 159 palavras como a fonte as escreve e 35 sinais de pontuação (394 unidades na análise morfológica da fonte).",
+ "conferencia": "Schmidt e MacDermot, Pistis Sophia (Brill, Nag Hammadi Studies 9), copta de Schmidt p. 35 a 37 / PDF 90, 92 e 94, lido em imagem, palavra por palavra, com o aparato; linhas das diferenças ampliadas a 400 dpi (F37). Traduções de apoio, só depois do português pronto: a inglesa antiga embutida na fonte digital e a de MacDermot (PDF 91, 93 e 95). Dicionários abertos em imagem: Azevedo (página impressa = PDF menos 46); Abbott-Smith (página impressa = PDF menos 14); Strong pela camada de texto; léxico Liddell-Scott-Jones (03-dicionarios/lsj-perseus/; F120), citado com o número do arquivo e o identificador do verbete. Gramática: Steindorff, Koptische Grammatik, 2ª edição, 1904 (F123), aberta em imagem; página impressa = PDF menos 26.",
+ "data": "25/12/2026",
+ "estado": "rascunho conferido contra o impresso e relido por leitor independente; aprovação de Walber pendente.",
+ "capitulo": 26,
+ "registros": [
+  {
+   "unidade": "26:1",
+   "original": "ⲛⲁⲓ̈ ϭⲉ ⲛⲉⲩϫⲱⲕ ⲉⲃⲟⲗ ⲙ̅ⲙⲟⲟⲩ ⲡⲉ ⲉⲩⲙⲏⲛ : ϩⲁⲑⲏ ⲉⲙⲡⲁⲧⲉⲧⲉⲩϭⲟⲙ ⲥⲃⲟⲕ ϩⲣⲁⲓ̈ ⲛ̅ϩⲏⲧⲟⲩ · ⲁⲩⲱ ⲛ̅ⲥⲉϭⲱϫⲃ̅ · ⲁⲩⲱ ⲛ̅ⲥⲉⲁⲧⲟⲛⲓ · ⲏ̅ ⲛ̅ⲥⲉⲣ̅ⲁⲧϭⲟⲙ ·",
+   "analise": "ⲛⲁⲓ̈ ϭⲉ ⲛⲉⲩϫⲱⲕ ⲉⲃⲟⲗ ⲙ̅ⲙⲟⲟⲩ ⲡⲉ: estas [coisas], pois, imperfeito, 3ª pl., de ϫⲱⲕ ⲉⲃⲟⲗ: consumavam-nas (15:9). ⲉⲩⲙⲏⲛ: circunstancial, 3ª pl., do qualitativo de ⲙⲟⲩⲛ (21:5; Azevedo p. 55 / PDF 101: to remain, last): permanecendo. ϩⲁⲑⲏ ⲉⲙⲡⲁⲧⲉⲧⲉⲩϭⲟⲙ ⲥⲃⲟⲕ: antes de, com sujeito nominal, de ⲥⲃⲟⲕ (p. 85 / PDF 131: to become few, small; reduced): a força deles ter diminuído. ϩⲣⲁⲓ̈ ⲛ̅ϩⲏⲧⲟⲩ: neles. ⲁⲩⲱ ⲛ̅ⲥⲉϭⲱϫⲃ̅: e, conjuntivo, 3ª pl., de ϭⲱϫⲃ̅ (p. 185 / PDF 231: to be small, less, diminish): e de minguarem. ⲁⲩⲱ ⲛ̅ⲥⲉⲁⲧⲟⲛⲓ: e, conjuntivo, do grego ἀτονέω (LSJ arquivo 1, n17144: to be relaxed, exhausted): e de afrouxarem. ⲏ̅ ⲛ̅ⲥⲉⲣ̅ⲁⲧϭⲟⲙ: ou, conjuntivo, de ⲣ̅-ⲁⲧϭⲟⲙ, com ⲁⲧ-, sem: de ficarem sem força.",
+   "portugues": "Estas [coisas], pois, consumavam-nas permanecendo [nisso], antes de a força deles ter diminuído neles e de minguarem e de afrouxarem ou de ficarem sem força."
+  },
+  {
+   "unidade": "26:2",
+   "original": "ⲁⲥϣⲱⲡⲉ ϭⲉ ⲛ̅ⲧⲉⲣⲟⲩⲣ̅ⲁⲧϭⲟⲙ ⲁⲩⲱ ⲁⲧⲉⲩϭⲟⲙ ⲁⲣⲭⲓ ⲛ̅ⲱϫⲛ̅ ϩⲣⲁⲓ̈ ⲛ̅ϩⲏⲧⲟⲩ ⲁⲩⲱ ⲛ̅ⲥⲉⲣ̅ϭⲱⲃ ϩⲛ̅ⲧⲉⲩϭⲟⲙ · ⲁⲩⲱ ⲛϥ̅ⲱϫⲛ̅ ⲛ̅ϭⲓⲡⲉⲩⲟⲩⲟⲉⲓⲛ ⲉⲧϣⲟⲟⲡ ϩⲙ̅ⲡⲉⲩⲧⲟⲡⲟⲥ ·",
+   "analise": "ⲁⲥϣⲱⲡⲉ ϭⲉ ⲛ̅ⲧⲉⲣⲟⲩⲣ̅ⲁⲧϭⲟⲙ: aconteceu, pois, oração de tempo, 3ª pl.: quando ficaram sem força. ⲁⲩⲱ ⲁⲧⲉⲩϭⲟⲙ ⲁⲣⲭⲓ ⲛ̅ⲱϫⲛ̅: e, perfeito I com sujeito nominal, do grego ἄρχω, ἄρχομαι (LSJ arquivo 1, n16051; Strong 756, PDF 71: to begin), e ⲱϫⲛ̅ (Azevedo p. 127 / PDF 173: to cease, finish, stop, perish): a força deles começou a acabar. ϩⲣⲁⲓ̈ ⲛ̅ϩⲏⲧⲟⲩ: neles. ⲁⲩⲱ ⲛ̅ⲥⲉⲣ̅ϭⲱⲃ ϩⲛ̅ⲧⲉⲩϭⲟⲙ: e, conjuntivo, 3ª pl., de ⲣ̅-ϭⲱⲃ (p. 178 / PDF 224: to become weak): enfraqueceram na sua força. ⲁⲩⲱ ⲛϥ̅ⲱϫⲛ̅ ⲛ̅ϭⲓⲡⲉⲩⲟⲩⲟⲉⲓⲛ: e, conjuntivo, 3ª m. sing., com o sujeito depois: acabou a luz deles. ⲉⲧϣⲟⲟⲡ ϩⲙ̅ⲡⲉⲩⲧⲟⲡⲟⲥ: que existe no seu lugar.",
+   "portugues": "Aconteceu, pois, quando ficaram sem força, e a força deles começou a acabar neles, e enfraqueceram na sua força, e acabou a luz deles que existe no seu lugar,"
+  },
+  {
+   "unidade": "26:3",
+   "original": "ⲁⲩⲱ ⲛ̅ⲧⲉⲧⲉⲩⲙ̅ⲛ̅ⲧ̅ⲉⲣⲟ ⲃⲱⲗ ⲉⲃⲟⲗ · ⲁⲩⲱ ⲛ̅ⲧⲉⲡⲧⲏⲣϥ̅ ⲱⲗ ⲉϩⲣⲁⲓ̈ ϩⲛ̅ⲟⲩϭⲉⲡⲏ ·",
+   "analise": "ⲁⲩⲱ ⲛ̅ⲧⲉⲧⲉⲩⲙ̅ⲛ̅ⲧ̅ⲉⲣⲟ ⲃⲱⲗ ⲉⲃⲟⲗ: e, conjuntivo com sujeito nominal, o reino deles: o seu reino se dissolveu. ⲁⲩⲱ ⲛ̅ⲧⲉⲡⲧⲏⲣϥ̅ ⲱⲗ ⲉϩⲣⲁⲓ̈: e, conjuntivo: o Todo (Azevedo p. 102 / PDF 148) se recolheu para cima (23:11). ϩⲛ̅ⲟⲩϭⲉⲡⲏ: com pressa.",
+   "portugues": "e o seu reino se dissolveu, e o Todo se recolheu para cima com pressa,"
+  },
+  {
+   "unidade": "26:4",
+   "original": "ⲁⲥϣⲱⲡⲉ ϭⲉ ⲛ̅ⲧⲉⲣⲟⲩⲉⲓⲙⲉ ⲉⲛⲁⲓ̈ ϩⲣⲁⲓ̈ ϩⲙ̅ⲡⲉⲟⲩⲟⲉⲓϣ .",
+   "analise": "ⲁⲥϣⲱⲡⲉ ϭⲉ ⲛ̅ⲧⲉⲣⲟⲩⲉⲓⲙⲉ ⲉⲛⲁⲓ̈: aconteceu, pois, oração de tempo, 3ª pl.: quando souberam destas [coisas]. ϩⲣⲁⲓ̈ ϩⲙ̅ⲡⲉⲟⲩⲟⲉⲓϣ: no tempo.",
+   "portugues": "aconteceu, pois, quando souberam destas [coisas] no tempo,"
+  },
+  {
+   "unidade": "26:5",
+   "original": "ⲁⲩⲱ ⲉϥϣⲁⲛϣⲱⲡⲉ ⲛ̅ϭⲓⲡⲁⲣⲓⲑⲙⲟⲥ ⲛ̅ⲧⲉⲯⲏⲫⲟⲥ ⲙ̅ⲙⲉⲗϫⲓⲥⲉⲇⲉⲕ · ⲡ̅ⲡⲁⲣⲁⲗⲏⲙⲡⲧⲱⲣ · ⲛⲉϣⲁϥⲉⲓ̅ ⲟⲛ ⲉⲃⲟⲗ ⲡⲉ . ⲛϥ̅ⲃⲱⲕ ⲉϩⲟⲩⲛ ⲉⲧⲙⲏⲧⲉ ⲛ̅ⲛ̅ⲁⲣⲭⲱⲛ ⲛ̅ⲛⲁⲓⲱⲛ ⲧⲏⲣⲟⲩ · ⲁⲩⲱ ⲉⲧⲙⲏⲧⲉ ⲛ̅ⲛ̅ⲁⲣⲭⲱⲛ ⲧⲏⲣⲟⲩ ⲛ̅ⲑⲓⲙⲁⲣⲙⲉⲛⲏ . ⲙⲛ̅ⲛⲁⲧⲉⲥⲫⲁⲓⲣⲁ · ⲁⲩⲱ ϣⲁϥϣⲧ̅ⲣⲧⲱⲣⲟⲩ · ⲛϥ̅ⲧⲣⲉⲩ ⲕⲱ ⲉⲃⲟⲗ ⲛ̅ϭⲓⲛⲉⲩⲕⲩⲕⲗⲟⲥ ϩⲛ̅ⲟⲩϭⲉⲡⲏ · ⲁⲩⲱ ⲛ̅ⲧⲉⲩⲛⲟⲩ ϣⲁⲩⲑⲗⲓⲃⲉ ⲛ̅ⲥⲉⲥⲓⲧⲉ ⲛ̅ⲧϭⲟⲙ ⲛ̅ⲥⲁⲃⲟⲗ ⲙ̅ⲙⲟⲟⲩ · ⲉⲃⲟⲗ ϩⲙ̅ⲡⲛⲓϥⲉ ⲛ̅ⲧⲉⲩⲧⲁⲡⲣⲟ · ⲁⲩⲱ ⲉⲃⲟⲗ ϩⲛ̅ⲙ̅ⲙⲟⲩⲉⲓⲟⲟⲩⲉ ⲛ̅ⲛⲉⲩⲃⲁⲗ · ⲁⲩⲱ ⲉⲃⲟⲗ ϩⲛ̅ⲛ̅ϥⲱⲧⲉ ⲛ̅ⲛⲉⲩⲥⲱⲙⲁ ·",
+   "analise": "ⲁⲩⲱ ⲉϥϣⲁⲛϣⲱⲡⲉ ⲛ̅ϭⲓⲡⲁⲣⲓⲑⲙⲟⲥ: e, condicional, 3ª m. sing., com o sujeito depois: quando acontecia o número (25:8). ⲛ̅ⲧⲉⲯⲏⲫⲟⲥ ⲙ̅ⲙⲉⲗϫⲓⲥⲉⲇⲉⲕ: do grego ψῆφος (LSJ arquivo 26, n115675: pebble used for reckoning, cipher, number; Strong 5586, PDF 533): do cômputo de Melchisedek. ⲡ̅ⲡⲁⲣⲁⲗⲏⲙⲡⲧⲱⲣ: o recebedor [da luz]. ⲛⲉϣⲁϥⲉⲓ̅ ⲟⲛ ⲉⲃⲟⲗ ⲡⲉ: aoristo do passado, 3ª m. sing.: ele costumava ainda sair. ⲛϥ̅ⲃⲱⲕ ⲉϩⲟⲩⲛ: conjuntivo: e ir para dentro. ⲉⲧⲙⲏⲧⲉ ⲛ̅ⲛ̅ⲁⲣⲭⲱⲛ ⲛ̅ⲛⲁⲓⲱⲛ ⲧⲏⲣⲟⲩ: ao meio dos arcontes de todos os éons. ⲁⲩⲱ ⲉⲧⲙⲏⲧⲉ ⲛ̅ⲛ̅ⲁⲣⲭⲱⲛ ⲧⲏⲣⲟⲩ ⲛ̅ⲑⲓⲙⲁⲣⲙⲉⲛⲏ ⲙⲛ̅ⲛⲁⲧⲉⲥⲫⲁⲓⲣⲁ: e ao meio de todos os arcontes do destino e dos da esfera. ⲁⲩⲱ ϣⲁϥϣⲧ̅ⲣⲧⲱⲣⲟⲩ: e, aoristo, 3ª m. sing.: costuma perturbá-los. ⲛϥ̅ⲧⲣⲉⲩ ⲕⲱ ⲉⲃⲟⲗ ⲛ̅ϭⲓⲛⲉⲩⲕⲩⲕⲗⲟⲥ: conjuntivo com infinitivo causativo da 3ª pl., de ⲕⲱ ⲉⲃⲟⲗ (23:9), com o sujeito depois: e fazer que os círculos deles soltem. ϩⲛ̅ⲟⲩϭⲉⲡⲏ: com pressa. ⲁⲩⲱ ⲛ̅ⲧⲉⲩⲛⲟⲩ: e imediatamente (Azevedo p. 115 / PDF 161). ϣⲁⲩⲑⲗⲓⲃⲉ: aoristo, 3ª pl., do grego θλίβω (LSJ arquivo 9, n48896; Strong 2346, PDF 221: to press, afflict; Azevedo p. 111 / PDF 157): costumam ficar apertados. ⲛ̅ⲥⲉⲥⲓⲧⲉ ⲛ̅ⲧϭⲟⲙ: conjuntivo, 3ª pl., de ⲥⲓⲧⲉ (4:16, 7:19): e arremessar a força. ⲛ̅ⲥⲁⲃⲟⲗ ⲙ̅ⲙⲟⲟⲩ: (Azevedo p. 12 / PDF 58: outside of, beyond, away from): para longe de si. ⲉⲃⲟⲗ ϩⲙ̅ⲡⲛⲓϥⲉ ⲛ̅ⲧⲉⲩⲧⲁⲡⲣⲟ: de dentro do sopro da sua boca (25:13). ⲁⲩⲱ ⲉⲃⲟⲗ ϩⲛ̅ⲙ̅ⲙⲟⲩⲉⲓⲟⲟⲩⲉ ⲛ̅ⲛⲉⲩⲃⲁⲗ: e de dentro das águas dos seus olhos. ⲁⲩⲱ ⲉⲃⲟⲗ ϩⲛ̅ⲛ̅ϥⲱⲧⲉ ⲛ̅ⲛⲉⲩⲥⲱⲙⲁ: e de dentro dos suores dos seus corpos.",
+   "portugues": "e quando acontecia o número do cômputo de Melchisedek, o recebedor [da luz], ele costumava ainda sair e ir para dentro, ao meio dos arcontes (ⲁⲣⲭⲱⲛ, \"governantes\") de todos os éons (ⲁⲓⲱⲛ, \"eras, mundos\") e ao meio de todos os arcontes do destino e dos da esfera; e costuma perturbá-los e fazer que os círculos deles soltem com pressa. E imediatamente costumam ficar apertados e arremessar a força para longe de si, de dentro do sopro da sua boca e de dentro das águas dos seus olhos e de dentro dos suores dos seus corpos."
+  },
+  {
+   "unidade": "26:6",
+   "original": "ⲁⲩⲱ ϣⲁϥⲥⲟⲧϥⲟⲩ ⲛ̅ϭⲓⲙⲉⲗϫⲓⲥⲉⲇⲉⲕ ⲡ̅ⲡⲁⲣⲁⲗⲏⲙⲡⲧⲱⲣ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ ⲕⲁⲧⲁⲑⲉ ⲉϣⲁϥⲁⲁⲥ ⲉϥⲙⲏⲛ ⲉⲃⲟⲗ · ⲁⲩⲱ ⲛϥ̅ϫⲓⲡⲉⲩⲟⲩⲟⲉⲓⲛ ⲉⲡⲉⲑⲏⲥⲁⲩⲣⲟⲥ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ · ⲁⲩⲱ ⲑⲩⲗⲏ ⲙ̅ⲡⲉⲩⲥⲟⲣⲙ̅ . ϣⲁⲣⲉⲛ̅ⲁⲣⲭⲱⲛ ⲧⲏⲣⲟⲩ ⲛ̅ⲁⲓⲱⲛ · ⲁⲩⲱ ⲛⲁⲣⲭⲱⲛ ⲛ̅ⲑⲓⲙⲁⲣⲙⲉⲛⲏ ⲙⲛ̅ⲛⲁⲧⲉⲥⲫⲁⲓⲣⲁ ϣⲁⲩⲕⲱⲧⲉ ⲉⲣⲟⲥ ⲛ̅ⲥⲉⲱⲙ̅ⲕ ⲙ̅ⲙⲟⲥ · ⲁⲩⲱ ⲙⲉⲩⲕⲁⲁⲩ ⲉⲉⲓ̅ ⲉⲣ̅ⲯⲩⲭⲏ ϩⲙ̅ⲡⲕⲟⲥⲙⲟⲥ · ϣⲁⲩⲱⲙⲕ̅ ϭⲉ ⲛ̅ⲧⲉⲩϩⲩⲗⲏ · ϫⲉⲛ̅ⲛⲉⲩⲣ̅ⲁⲧϭⲟⲙ · ⲛ̅ⲥⲉⲁⲧⲟⲛⲓ · ⲁⲩⲱ ⲛ̅ⲧⲉⲧⲉⲩϭⲟⲙ ⲱϫⲛ̅ ϩⲣⲁⲓ̈ ⲛ̅ϩⲏⲧⲟⲩ · ⲁⲩⲱ ⲛ̅ⲧⲉⲧⲉⲩⲙⲛ̅ⲧⲉⲣⲟ ⲃⲱⲗ ⲉⲃⲟⲗ · ⲁⲗⲗⲁ ϣⲁⲩⲟⲙⲕ̅ⲥ̅ ϫⲉⲛ̅ⲛⲉⲩⲃⲱⲗ ⲉⲃⲟⲗ ⲁⲗⲗⲁ ϫⲉⲉⲩⲉⲱⲥⲕ̅ ⲛ̅ⲥⲉⲣ̅ⲟⲩⲛⲟϭ ⲛ̅ⲟⲩⲟⲉⲓϣ ⲉⲙⲡⲉⲓϫⲱⲕ ⲙ̅ⲡⲁⲣⲓⲑⲙⲟⲥ ⲛ̅ⲛⲉⲯⲩⲭⲟⲟⲩⲉ ⲛ̅ⲧⲉⲗⲓⲟⲛ · ⲛⲁⲓ̈ ⲉⲧⲛⲁϣⲱⲡⲉ ϩⲙ̅ⲡⲉⲑⲏⲥⲁⲩⲣⲟⲥ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ ·",
+   "analise": "ⲁⲩⲱ ϣⲁϥⲥⲟⲧϥⲟⲩ ⲛ̅ϭⲓⲙⲉⲗϫⲓⲥⲉⲇⲉⲕ ⲡ̅ⲡⲁⲣⲁⲗⲏⲙⲡⲧⲱⲣ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ: e, aoristo, 3ª m. sing., de ⲥⲱⲧϥ̅ (23:11), com objeto da 3ª pl. e o sujeito depois: Melchisedek, o recebedor da luz, costuma purificá-las. ⲕⲁⲧⲁⲑⲉ ⲉϣⲁϥⲁⲁⲥ: segundo a maneira em que, relativo do aoristo, 3ª m. sing.: costuma fazê-lo. ⲉϥⲙⲏⲛ ⲉⲃⲟⲗ: circunstancial: permanecendo (26:1). ⲁⲩⲱ ⲛϥ̅ϫⲓⲡⲉⲩⲟⲩⲟⲉⲓⲛ ⲉⲡⲉⲑⲏⲥⲁⲩⲣⲟⲥ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ: e, conjuntivo, 3ª m. sing., de ϫⲓ: levar a luz deles ao tesouro da luz (25:14). ⲁⲩⲱ ⲑⲩⲗⲏ ⲙ̅ⲡⲉⲩⲥⲟⲣⲙ̅: e a matéria da borra deles (25:19). ϣⲁⲣⲉⲛ̅ⲁⲣⲭⲱⲛ ⲧⲏⲣⲟⲩ ⲛ̅ⲁⲓⲱⲛ: aoristo com sujeito nominal: todos os arcontes d[os] éons, sem o artigo do plural na fonte (25:16). ⲁⲩⲱ ⲛⲁⲣⲭⲱⲛ ⲛ̅ⲑⲓⲙⲁⲣⲙⲉⲛⲏ ⲙⲛ̅ⲛⲁⲧⲉⲥⲫⲁⲓⲣⲁ: e os arcontes do destino e os da esfera. ϣⲁⲩⲕⲱⲧⲉ ⲉⲣⲟⲥ: o aoristo recomeça, 3ª pl., de ⲕⲱⲧⲉ ⲉ (1:16; Azevedo p. 38 / PDF 84): costumam rodeá-la. ⲛ̅ⲥⲉⲱⲙ̅ⲕ ⲙ̅ⲙⲟⲥ: conjuntivo, de ⲱⲙⲕ̅ (p. 125 / PDF 171: to swallow): e engoli-la. ⲁⲩⲱ ⲙⲉⲩⲕⲁⲁⲩ: e, aoristo negativo, 3ª pl., de ⲕⲱ, com objeto da 3ª pl.: não costumam deixá-las. ⲉⲉⲓ̅ ⲉⲣ̅ⲯⲩⲭⲏ ϩⲙ̅ⲡⲕⲟⲥⲙⲟⲥ: vir a tornar-se alma no mundo. ϣⲁⲩⲱⲙⲕ̅ ϭⲉ ⲛ̅ⲧⲉⲩϩⲩⲗⲏ: aoristo: costumam, pois, engolir a matéria deles. ϫⲉⲛ̅ⲛⲉⲩⲣ̅ⲁⲧϭⲟⲙ: para que, futuro III negativo, 3ª pl.: não fiquem sem força. ⲛ̅ⲥⲉⲁⲧⲟⲛⲓ: conjuntivo, que continua a negação, como os dois seguintes: e não afrouxem. ⲁⲩⲱ ⲛ̅ⲧⲉⲧⲉⲩϭⲟⲙ ⲱϫⲛ̅ ϩⲣⲁⲓ̈ ⲛ̅ϩⲏⲧⲟⲩ: e, conjuntivo: a força deles não acabe neles. ⲁⲩⲱ ⲛ̅ⲧⲉⲧⲉⲩⲙⲛ̅ⲧⲉⲣⲟ ⲃⲱⲗ ⲉⲃⲟⲗ: e, conjuntivo: o seu reino não se dissolva. ⲁⲗⲗⲁ ϣⲁⲩⲟⲙⲕ̅ⲥ̅: mas, aoristo, com objeto do feminino, a matéria: costumam engoli-la. ϫⲉⲛ̅ⲛⲉⲩⲃⲱⲗ ⲉⲃⲟⲗ: para que não se dissolvam. ⲁⲗⲗⲁ ϫⲉⲉⲩⲉⲱⲥⲕ̅: mas, para que, futuro III, 3ª pl., de ⲱⲥⲕ̅ (23:7): demorem. ⲛ̅ⲥⲉⲣ̅ⲟⲩⲛⲟϭ ⲛ̅ⲟⲩⲟⲉⲓϣ: conjuntivo: e passem um grande tempo (23:5). ⲉⲙⲡⲉⲓϫⲱⲕ ⲙ̅ⲡⲁⲣⲓⲑⲙⲟⲥ ⲛ̅ⲛⲉⲯⲩⲭⲟⲟⲩⲉ ⲛ̅ⲧⲉⲗⲓⲟⲛ: a forma recebida se lê como circunstancial do perfeito negativo, 1ª sing., de ϫⲱⲕ: não tendo eu consumado [?] o número das almas perfeitas (23:7). ⲛⲁⲓ̈ ⲉⲧⲛⲁϣⲱⲡⲉ ϩⲙ̅ⲡⲉⲑⲏⲥⲁⲩⲣⲟⲥ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ: estas que ficarão no tesouro da luz (23:8).",
+   "portugues": "E Melchisedek, o recebedor da luz, costuma purificá-las, segundo a maneira em que costuma fazê-lo, permanecendo [nisso], e levar a luz deles ao tesouro da luz. E a matéria da borra deles, todos os arcontes d[os] éons e os arcontes do destino e os da esfera costumam rodeá-la e engoli-la, e não costumam deixá-las vir a tornar-se alma no mundo. Costumam, pois, engolir a matéria deles, para que não fiquem sem força e não afrouxem, e a força deles não acabe neles, e o seu reino não se dissolva; mas costumam engoli-la para que não se dissolvam, mas para que demorem e passem um grande tempo, não tendo eu consumado [?] o número das almas perfeitas, estas que ficarão no tesouro da luz."
+  }
+ ],
+ "trocas": [
+  {
+   "ref": "26:5",
+   "esqueleto": "ⲙⲙⲉⲗⲭⲓⲥⲉⲇⲉⲕ",
+   "trabalho": "ⲙ̅ⲙⲉⲗϫⲓⲥⲉⲇⲉⲕ",
+   "onde": "Schmidt p. 36, l. 9 (PDF 92), ampliada",
+   "motivo": "O impresso tem ϫ, como nas outras ocorrências do nome (25:8, 25:14, 25:18, 26:6), comparado com o ϫ e o ⲭ da mesma página; a fonte digital tem ⲭ só aqui. Sem lema no aparato para a letra. O nome não tem verbete no Azevedo. Erro de cópia da fonte digital.",
+   "recebida": "ⲙ̅ⲙⲉⲗⲭⲓⲥⲉⲇⲉⲕ"
+  }
+ ],
+ "diferencas": [
+  "26:1: aparato da linha 25 da p. 35: o manuscrito e a fonte digital têm ⲉⲩⲙⲏⲛ; Schmidt lembra que em outros lugares está ⲉⲩⲙⲏⲛ ⲉⲃⲟⲗ. O português é o mesmo.",
+  "26:2: o impresso tem ⲁⲣϫⲓ, com ϫ (p. 36, l. 3, ampliada), e a fonte digital ⲁⲣⲭⲓ, com ⲭ, que é a escrita do verbo grego ἄρχω. A palavra é a mesma; fica a fonte digital.",
+  "26:5: aparato da linha 9 da p. 36: depois de ⲡ̅ⲡⲁⲣⲁⲗⲏⲙⲡⲧⲱⲣ, Schmidt supre ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ, da luz, que falta no manuscrito e na fonte digital. No português está entre colchetes.",
+  "26:6: aparato da linha 21 da p. 36: o manuscrito e a fonte digital têm ⲛ̅ⲁⲓⲱⲛ; Schmidt manda ler ⲛ̅ⲛ̅ⲁⲓⲱⲛ, dos éons. O artigo está entre colchetes no português.",
+  "26:6: aparato da linha 4 da p. 37: o manuscrito e a fonte digital têm ⲉⲙⲡⲉⲓϫⲱⲕ; Schmidt manda ler ϣⲁⲡϫⲱⲕ, até a consumação. Ver PS26-N08.",
+  "Pontos, apóstrofos, traços por cima das letras e divisão das palavras: diferem como no capítulo 1 (convenções de edição); fica a fonte digital. A pontuação do português é da tradução.",
+  "Marcas de página do códice: pelo impresso, a página ⲗⲉ começa em 26:3, antes de ⲉϩⲣⲁⲓ̈ (p. 36, l. 6); a sua segunda coluna, em 26:6, antes de ⲛϥ̅ϫⲓⲡⲉⲩⲟⲩⲟⲉⲓⲛ (p. 36, l. 19). As marcas {AQ} da fonte digital são aproximadas.",
+  "Não conferido: se cada diferença vem da edição de Petermann (1851), da cópia do Marcion Project ou de emenda de Schmidt. Petermann não foi aberto."
+ ],
+ "notas": [
+  {
+   "id": "PS26-N01",
+   "frases": "26:1",
+   "texto": "Consumavam-nas permanecendo [nisso]. ⲙⲟⲩⲛ é permanecer, durar; com outro verbo diz que a ação não para: faziam-no sem cessar. Quem consumava parecem ser os ministros e os recebedores do capítulo 25; o copta tem só a 3ª pessoa do plural, e podem ser também os arcontes, de quem a frase fala em seguida. Antes de a força deles ter diminuído: a força é a dos arcontes."
+  },
+  {
+   "id": "PS26-N02",
+   "frases": "26:1-2",
+   "texto": "Cinco modos de perder a força. ⲥⲃⲟⲕ, diminuir; ϭⲱϫⲃ̅, minguar; ἀτονέω, afrouxar; ⲣ̅-ⲁⲧϭⲟⲙ, ficar sem força; ⲣ̅-ϭⲱⲃ, enfraquecer. A tradução dá uma palavra a cada um. ⲱϫⲛ̅ é acabar."
+  },
+  {
+   "id": "PS26-N03",
+   "frases": "26:2-3",
+   "texto": "Enfraqueceram [...] acabou [...] se dissolveu [...] se recolheu. Os verbos copta estão no conjuntivo, que continua o verbo de antes; pode-se ler também como continuação de começou: começou a acabar, e eles a enfraquecer. A tradução os põe no passado, como o verbo principal."
+  },
+  {
+   "id": "PS26-N04",
+   "frases": "26:3",
+   "texto": "O Todo se recolheu para cima. ⲡⲧⲏⲣϥ̅ é o todo, tudo; no livro é também um nome de realidade divina (9:1), e por isso a maiúscula se mantém. Aqui pode ser só tudo: tudo o que eles tinham de luz."
+  },
+  {
+   "id": "PS26-N05",
+   "frases": "26:4-5",
+   "texto": "Quando souberam destas [coisas] no tempo. A frase fica sem fim no copta: aconteceu, quando souberam, e 26:5 começa outra. O texto não diz o que os arcontes fizeram; isso só aparece em 26:6, onde engolem a matéria. Também a frase de 26:2 e 26:3 (aconteceu, quando ficaram sem força) não se fecha com clareza: 26:4 recomeça com aconteceu, pois."
+  },
+  {
+   "id": "PS26-N06",
+   "frases": "26:5",
+   "texto": "O número do cômputo. ψῆφος é a pedrinha de contar, e daí conta, cômputo. É a hora marcada de Melchisedek, chamada em 25:8 o tempo do número. O recebedor [da luz]: a fonte não tem da luz, que Schmidt supre pelos outros lugares."
+  },
+  {
+   "id": "PS26-N07",
+   "frases": "26:5",
+   "texto": "Fazer que os círculos deles soltem. São os círculos dos arcontes: o possessivo copta é do plural. O verbo é o de soltar a força (23:9), aqui sem objeto e com os círculos como sujeito. Pode ser que soltem a força ou que se soltem; as duas traduções de apoio entendem que os arcontes largam os seus círculos, mas a fonte marca círculos como sujeito (ⲛ̅ϭⲓ). Ficar apertados: θλίβω é apertar, oprimir. Para longe de si: ao pé da letra, fora deles."
+  },
+  {
+   "id": "PS26-N08",
+   "frases": "26:6",
+   "texto": "Não tendo eu consumado [?] o número das almas perfeitas. A fonte tem ⲉⲙⲡⲉⲓϫⲱⲕ, que se deixa ler como uma forma do verbo na primeira pessoa, dita por Iesous. Schmidt manda ler ϣⲁⲡϫⲱⲕ, até a consumação do número: demorem e passem um grande tempo até a consumação. Pela emenda, a frase fica mais fácil e combina com 23:7. A tradução segue a fonte e marca a dúvida."
+  },
+  {
+   "id": "PS26-N09",
+   "frases": "26:6",
+   "texto": "Purificá-las; não costumam deixá-las. O primeiro pronome está no plural, mas em 26:5 a força está no singular. Pode retomar a força junto com o sopro, as águas e os suores, ou as forças de 25:14, onde a frase é a mesma, ou os arcontes. O segundo está no plural, embora a matéria esteja no singular antes; a fonte tem o mesmo desacordo de 25:15. Rodeá-la: ⲕⲱⲧⲉ ⲉ é rodear, e também virar-se para. Para que não: o copta nega só o primeiro verbo, e os outros três continuam a negação; o português repete o não. Engolem a sua própria matéria para não perderem o que resta de força."
+  }
+ ],
+ "termos_novos": [
+  "diminuir (ⲥⲃⲟⲕ)",
+  "minguar (ϭⲱϫⲃ̅)",
+  "afrouxar (ⲁⲧⲟⲛⲓ)",
+  "ficar sem força (ⲣ̅-ⲁⲧϭⲟⲙ)",
+  "enfraquecer (ⲣ̅-ϭⲱⲃ)",
+  "começar (ⲁⲣⲭⲓ)",
+  "acabar (ⲱϫⲛ̅)",
+  "cômputo (ⲯⲏⲫⲟⲥ)",
+  "imediatamente (ⲛ̅ⲧⲉⲩⲛⲟⲩ)",
+  "ficar apertado (ⲑⲗⲓⲃⲉ)",
+  "arremessar (ⲥⲓⲧⲉ)",
+  "para longe de (ⲛ̅ⲥⲁⲃⲟⲗ ⲛ̅-)",
+  "engolir (ⲱⲙⲕ̅)"
+ ],
+ "contagem": {
+  "ⲁⲩⲱ": 20,
+  "ⲟⲩⲇⲉ": 0,
+  "ⲁⲗⲗⲁ": 2,
+  "e": 28,
+  "nem": 0,
+  "mas": 2
+ }
+}

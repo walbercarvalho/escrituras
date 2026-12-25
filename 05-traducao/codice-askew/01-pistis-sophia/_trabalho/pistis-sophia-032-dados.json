@@ -1,0 +1,352 @@
+{
+ "material": "Pistis Sophia",
+ "testemunho": "Códice Askew (Londres, British Library, Add MS 5114)",
+ "livro": "Pistis Sophia (nome tradicional do tratado), Livro I. O manuscrito não põe título no começo do Livro I; a divisão em capítulos é dos editores.",
+ "trecho": "capítulo 32, frases 32:1 a 32:16 (numeração da fonte digital). Em Schmidt: p. 46, l. 22, a p. 52, l. 7. Páginas do códice ⲙⲉ a ⲙⲑ; as mudanças de página e de coluna, pelo impresso ampliado, estão na lista de diferenças.",
+ "fonte": "01-fontes/copta-outros/coptic-scriptorium-pistis-sophia/ (Coptic Scriptorium, corpus pistis.sophia 6.2.0, CC-BY 4.0; texto do Marcion Project sobre a edição de Petermann, 1851; F114), arquivo do capítulo 32. Extração: _trabalho/extrair.py, 16 frases; 646 palavras como a fonte as escreve e 123 sinais de pontuação (1624 unidades na análise morfológica da fonte).",
+ "conferencia": "Schmidt e MacDermot, Pistis Sophia (Brill, Nag Hammadi Studies 9), copta de Schmidt p. 46 a 52 / PDF 112, 114, 116, 118, 120, 122 e 124, lido em imagem, palavra por palavra, com o aparato; linhas das diferenças ampliadas a 400 dpi (F37). Traduções de apoio, só depois do português pronto: a inglesa antiga embutida na fonte digital e a de MacDermot (PDF 113, 115, 117, 119, 121, 123 e 125). Dicionários abertos em imagem: Azevedo (página impressa = PDF menos 46); Abbott-Smith (página impressa = PDF menos 14); Strong pela camada de texto; léxico Liddell-Scott-Jones (03-dicionarios/lsj-perseus/; F120), citado com o número do arquivo e o identificador do verbete. Gramática: Steindorff, Koptische Grammatik, 2ª edição, 1904 (F123), aberta em imagem; página impressa = PDF menos 26.",
+ "data": "25/12/2026",
+ "estado": "rascunho conferido contra o impresso e relido por leitor independente; aprovação de Walber pendente.",
+ "capitulo": 32,
+ "registros": [
+  {
+   "unidade": "32:1",
+   "original": "ⲁⲥⲱϣ ⲉⲃⲟⲗ ⲉⲙⲁϣⲟ ⲉⲙⲁϣⲟ ⲛ̅ϭⲓⲧⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ · ⲁⲥⲱϣ ⲉϩⲣⲁⲓ̈ ⲉⲡⲟⲩⲟⲓ̈ⲛ ⲛ̅ⲧⲉⲛⲓⲟⲩⲟⲉⲓⲛ · ⲡⲁⲓ̈ ⲉⲛⲧⲁⲥⲛⲁⲩ ⲉⲣⲟϥ ϫⲓⲛⲛ̅ϣⲟⲣⲡ̅ ⲉⲁⲥⲡⲓⲥⲧⲉⲩⲉ ⲉⲣⲟϥ . ⲁⲩⲱ ⲁⲥϫⲱ ⲛ̅ⲧⲉⲓ̈ⲙⲉⲧⲁⲛⲟⲓⲁ ⲉⲥϫⲱ ⲙ̅ⲙⲟⲥ ⲛ̅ⲧⲉⲓ̈ϩⲉ . ϫⲉⲡⲟⲩⲟⲉⲓⲛ ⲛ̅ⲧⲉⲛⲓⲟⲩⲟⲉⲓⲛ̅ ⲡⲁⲓ̈ ⲉⲛⲧⲁⲓ̈ⲡⲓⲥⲧⲉⲩⲉ ⲉⲣⲟϥ ϫⲓⲛⲛ̅ϣⲟⲣⲡ̅ ·",
+   "analise": "ⲁⲥⲱϣ ⲉⲃⲟⲗ ⲉⲙⲁϣⲟ ⲉⲙⲁϣⲟ: perfeito I, 3ª f. sing., de ⲱϣ ⲉⲃⲟⲗ (28:4): clamou muito, muito. ⲛ̅ϭⲓⲧⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ: sujeito depois do verbo: a Pistis Sophia. ⲁⲥⲱϣ ⲉϩⲣⲁⲓ̈ ⲉⲡⲟⲩⲟⲓ̈ⲛ ⲛ̅ⲧⲉⲛⲓⲟⲩⲟⲉⲓⲛ: com ⲉϩⲣⲁⲓ̈ ⲉ (Azevedo p. 160 / PDF 206: upward): clamou para cima, à luz das luzes (31:3). ⲡⲁⲓ̈ ⲉⲛⲧⲁⲥⲛⲁⲩ ⲉⲣⲟϥ ϫⲓⲛⲛ̅ϣⲟⲣⲡ̅: esta que viu desde o início (31:2). ⲉⲁⲥⲡⲓⲥⲧⲉⲩⲉ ⲉⲣⲟϥ: circunstancial do perfeito, 3ª f. sing., do grego πιστεύω (Strong 4100, PDF 380: to have faith): tendo crido nela. ⲁⲩⲱ ⲁⲥϫⲱ ⲛ̅ⲧⲉⲓ̈ⲙⲉⲧⲁⲛⲟⲓⲁ: e, de ϫⲱ (Azevedo p. 174 / PDF 220: to say; to sing), com o demonstrativo f. e o grego μετάνοια (Azevedo p. 47 / PDF 93: repentance; Strong 3341, PDF 304: compunction, reformation, reversal): disse este arrependimento. ⲉⲥϫⲱ ⲙ̅ⲙⲟⲥ ⲛ̅ⲧⲉⲓ̈ϩⲉ: circunstancial, 3ª f. sing.: dizendo desta maneira. ϫⲉⲡⲟⲩⲟⲉⲓⲛ ⲛ̅ⲧⲉⲛⲓⲟⲩⲟⲉⲓⲛ̅: abre a fala, com o artigo do vocativo: luz das luzes. ⲡⲁⲓ̈ ⲉⲛⲧⲁⲓ̈ⲡⲓⲥⲧⲉⲩⲉ ⲉⲣⲟϥ ϫⲓⲛⲛ̅ϣⲟⲣⲡ̅: relativo do perfeito, 1ª sing.: esta em que cri desde o início.",
+   "portugues": "A Pistis Sophia clamou muito, muito; clamou para cima, à luz das luzes, esta que viu desde o início, tendo crido nela. E disse este arrependimento, dizendo desta maneira: Luz das luzes, esta em que cri desde o início,"
+  },
+  {
+   "unidade": "32:2",
+   "original": "ⲥⲱⲧⲙ̅ ϭⲉ ⲧⲉⲛⲟⲩ ⲡⲟⲩⲟⲉⲓⲛ ⲉⲧⲁⲙⲉⲧⲁⲛⲟⲓⲁ · ⲛⲁϩⲙⲉⲧ ⲡⲟⲩⲟⲉⲓⲛ ϫⲉⲁϩⲉⲛⲙⲉⲉⲩⲉ ⲉⲩϩⲟⲟⲩ ⲉⲓ̅ ⲉϩⲟⲩⲛ ⲉⲣⲟⲓ̈ . ⲁⲓ̈ϭⲱϣⲧ̅ ⲱ̅ ⲡⲟⲩⲟⲉⲓⲛ ⲉⲛⲙⲉⲣⲟⲥ ⲉⲧⲙ̅ⲡⲉⲥⲏⲧ .",
+   "analise": "ⲥⲱⲧⲙ̅ ϭⲉ ⲧⲉⲛⲟⲩ ⲡⲟⲩⲟⲉⲓⲛ ⲉⲧⲁⲙⲉⲧⲁⲛⲟⲓⲁ: imperativo de ⲥⲱⲧⲙ̅ ⲉ: ouve, pois, agora, luz, o meu arrependimento. ⲛⲁϩⲙⲉⲧ ⲡⲟⲩⲟⲉⲓⲛ: imperativo de ⲛⲟⲩϩⲙ̅ (Azevedo p. 64 / PDF 110: to save, deliver, rescue), com objeto da 1ª sing.: salva-me, luz. ϫⲉⲁϩⲉⲛⲙⲉⲉⲩⲉ ⲉⲩϩⲟⲟⲩ ⲉⲓ̅ ⲉϩⲟⲩⲛ ⲉⲣⲟⲓ̈: ϫⲉ, perfeito I com sujeito nominal, artigo indefinido plural, ⲙⲉⲉⲩⲉ, pensamento (3:10), e ϩⲟⲟⲩ, ser ruim (15:5): porque pensamentos ruins vieram para dentro de mim. ⲁⲓ̈ϭⲱϣⲧ̅ ⲱ̅ ⲡⲟⲩⲟⲉⲓⲛ: perfeito I, 1ª sing., com a interjeição grega ὦ: olhei, ó luz. ⲉⲛⲙⲉⲣⲟⲥ ⲉⲧⲙ̅ⲡⲉⲥⲏⲧ: ⲉ, para, artigo plural e μέρος (30:9): para as partes de baixo.",
+   "portugues": "ouve, pois, agora, luz, o meu arrependimento. Salva-me, luz, porque pensamentos ruins vieram para dentro de mim. Olhei, ó luz, para as partes de baixo;"
+  },
+  {
+   "unidade": "32:3",
+   "original": "ⲁⲓ̈ⲛⲁⲩ ⲉⲩⲟⲩⲟⲉⲓⲛ ⲙ̅ⲡⲙⲁ ⲉⲧⲙ̅ⲙⲁⲩ ⲉⲓ̈ⲙⲉⲉⲩⲉ ϫⲉⲉⲓ̈ⲛⲁⲃⲱⲕ ⲉⲡⲧⲟⲡⲟⲥ ⲉⲧⲙ̅ⲙⲁⲩ",
+   "analise": "ⲁⲓ̈ⲛⲁⲩ ⲉⲩⲟⲩⲟⲉⲓⲛ ⲙ̅ⲡⲙⲁ ⲉⲧⲙ̅ⲙⲁⲩ: perfeito I, 1ª sing.: vi uma luz naquele lugar. ⲉⲓ̈ⲙⲉⲉⲩⲉ ϫⲉⲉⲓ̈ⲛⲁⲃⲱⲕ ⲉⲡⲧⲟⲡⲟⲥ ⲉⲧⲙ̅ⲙⲁⲩ: circunstancial, 1ª sing., de ⲙⲉⲉⲩⲉ, e futuro: pensando: irei àquele lugar (31:3).",
+   "portugues": "vi uma luz naquele lugar, pensando: Irei àquele lugar,"
+  },
+  {
+   "unidade": "32:4",
+   "original": "ⲛ̅ⲧⲁϥⲓ ⲡⲟⲩⲟⲉⲓⲛ ⲉⲧⲙ̅ⲙⲁⲩ · ⲁⲩⲱ ⲁⲓ̈ⲃⲱⲕ ⲁⲓ̈ϣⲱⲡⲉ ϩⲙ̅ⲡⲕⲁⲕⲉ · ⲉⲧϩⲙ̅ⲡⲉⲭⲁⲟⲥ ⲙ̅ⲡⲉⲥⲏⲧ · ⲁⲩⲱ ⲙ̅ⲡⲓⲉϣϭⲙ̅ϭⲟⲙ ⲉϩⲱⲗ ⲉⲃⲟⲗ · ⲉⲃⲱⲕ ⲉⲡⲁⲧⲟⲡⲟⲥ ⲉⲃⲟⲗ ϫⲉⲁⲓ̈ϩⲱϫ ϩⲛ̅ⲛⲉⲡⲣⲟⲃⲟⲗⲟⲟⲩⲉ ⲧⲏⲣⲟⲩ ⲙ̅ⲡⲓⲁⲩⲑⲁⲇⲏⲥ · ⲁⲩⲱ ϯϭⲟⲙ ⲛ̅ϩⲟ ⲙ̅ⲙⲟⲩⲓ̈ ⲁⲥϥⲓⲡⲁⲟⲩⲟⲉⲓⲛ ⲉⲧⲛ̅ϩⲏⲧ ·",
+   "analise": "ⲛ̅ⲧⲁϥⲓ ⲡⲟⲩⲟⲉⲓⲛ ⲉⲧⲙ̅ⲙⲁⲩ: conjuntivo, 1ª sing., que continua o futuro, de ϥⲓ (31:3): e tomarei aquela luz. ⲁⲩⲱ ⲁⲓ̈ⲃⲱⲕ ⲁⲓ̈ϣⲱⲡⲉ ϩⲙ̅ⲡⲕⲁⲕⲉ: perfeito I, 1ª sing., de ⲃⲱⲕ e ϣⲱⲡⲉ: e fui; fiquei na escuridão (31:4). ⲉⲧϩⲙ̅ⲡⲉⲭⲁⲟⲥ ⲙ̅ⲡⲉⲥⲏⲧ: relativa sem verbo: que [está] no caos de baixo. ⲁⲩⲱ ⲙ̅ⲡⲓⲉϣϭⲙ̅ϭⲟⲙ ⲉϩⲱⲗ ⲉⲃⲟⲗ: e, perfeito negativo, 1ª sing., de ⲉϣ e ϭⲙ̅-ϭⲟⲙ (Azevedo p. 182 / PDF 228: to find strength, be able, prevail), com ϩⲱⲗ ⲉⲃⲟⲗ (Azevedo p. 164 / PDF 210: to fly forth): não pude voar para fora. ⲉⲃⲱⲕ ⲉⲡⲁⲧⲟⲡⲟⲥ: infinitivo com ⲉ: ir ao meu lugar. ⲉⲃⲟⲗ ϫⲉⲁⲓ̈ϩⲱϫ ϩⲛ̅ⲛⲉⲡⲣⲟⲃⲟⲗⲟⲟⲩⲉ ⲧⲏⲣⲟⲩ ⲙ̅ⲡⲓⲁⲩⲑⲁⲇⲏⲥ: porque, perfeito I, 1ª sing., de ϩⲱϫ sem objeto (31:6), com ϩⲛ̅, em, no meio de, e ⲡⲓ-, artigo de leve valor demonstrativo (PS1-N09): fiquei oprimida em todas as emissões do Authades. ⲁⲩⲱ ϯϭⲟⲙ ⲛ̅ϩⲟ ⲙ̅ⲙⲟⲩⲓ̈: e, com ϯ-: a força de face de leão (31:4). ⲁⲥϥⲓⲡⲁⲟⲩⲟⲉⲓⲛ ⲉⲧⲛ̅ϩⲏⲧ: perfeito I, 3ª f. sing., de ϥⲓ (31:6): tirou a minha luz que [estava] em mim.",
+   "portugues": "e tomarei aquela luz. E fui; fiquei na escuridão que [está] no caos de baixo, e não pude voar para fora, ir ao meu lugar, porque fiquei oprimida em todas as emissões do Authades. E a força de face de leão tirou a minha luz que [estava] em mim."
+  },
+  {
+   "unidade": "32:5",
+   "original": "ⲁⲩⲱ ⲁⲓ̈ⲱϣ ⲉⲃⲟⲗ ⲉⲩⲃⲟⲏⲑⲓⲁ · ⲁⲩⲱ ⲙ̅ⲡⲉⲡⲁϩⲣⲟⲟⲩ ⲉⲓ̅ ⲉϩⲣⲁⲓ̈ ϩⲙ̅ⲡⲕⲁⲕⲉ · ⲁⲩⲱ ⲁⲓ̈ϭⲱϣⲧ̅ ⲉⲡϫⲓⲥⲉ · ϫⲉⲉϥⲉⲃⲟⲏⲑⲓ ⲉⲣⲟⲓ̈ ⲛ̅ϭⲓⲡⲟⲩⲟⲉⲓⲛ ⲉⲛⲧⲁⲓ̈ⲛⲁϩⲧⲉ ⲉⲣⲟϥ · ⲁⲩⲱ ⲛ̅ⲧⲉⲣⲓϭⲱϣⲧ̅ ⲉⲡϫⲓⲥⲉ ⲁⲓ̈ⲛⲁⲩ ⲉⲛⲁⲣⲭⲱⲛ ⲧⲏⲣⲟⲩ ⲛ̅ⲛⲁⲓⲱⲛ ⲉⲛⲁϣⲱⲟⲩ · ⲁⲩⲱ ⲉⲩϭⲱϣⲧ̅ ⲉϩⲣⲁⲓ̈ ⲉϫⲱⲓ̈ ⲉⲩⲣⲁϣⲉ ⲙ̅ⲙⲟⲓ̈ ⲉⲙ̅ⲡⲓⲣ̅ⲗⲁⲁⲩ ⲛⲁⲩ ⲉⲡⲉⲑⲟⲟⲩ · ⲁⲗⲗⲁ ⲛⲉⲩⲙⲟⲥⲧⲉ ⲙ̅ⲙⲟⲓ̈ ⲡⲉ ⲉⲡϫⲓⲛϫⲏ · ⲁⲩⲱ ⲛ̅ⲧⲉⲣⲟⲩⲛⲁⲩ ⲉⲛⲁⲣⲭⲱⲛ ⲛ̅ⲛⲁⲓⲱⲛ ⲉⲩⲣⲁϣⲉ ⲙ̅ⲙⲟⲓ̈ . ⲛ̅ϭⲓⲛⲉⲡⲣⲟⲃⲟⲗⲟⲟⲩⲉ ⲙ̅ⲡⲁⲩⲑⲁⲇⲏⲥ . ⲁⲩⲉⲓⲙⲉ ϫⲉⲛ̅ⲥⲉⲛⲁⲃⲟⲏⲑⲓ ⲉⲣⲟⲓ̈ ⲁⲛ ⲛ̅ϭⲓⲛ̅ⲁⲣⲭⲱⲛ ⲛ̅ⲁⲓⲱⲛ ⲁⲩⲱ ⲁⲩⲧⲱⲕ ⲛ̅ϩⲏⲧ ⲛ̅ϭⲓⲛⲉⲡⲣⲟⲃⲟⲗⲟⲟⲩⲉ ⲉⲧⲙ̅ⲙⲁⲩ · ⲛⲁⲓ̈ ⲉⲛⲉⲩϩⲱϫ ⲙ̅ⲙⲟⲓ̈ ϩⲛ̅ⲟⲩϫⲓⲛϭⲟⲛⲥ̅ · ⲁⲩⲱ ⲡⲟⲩⲟⲉⲓⲛ ⲉⲧⲉⲙ̅ⲡⲓϥⲓⲧϥ̅ ⲁⲛⲟⲕ ⲛ̅ⲧⲟⲟⲧⲟⲩ .",
+   "analise": "ⲁⲩⲱ ⲁⲓ̈ⲱϣ ⲉⲃⲟⲗ ⲉⲩⲃⲟⲏⲑⲓⲁ: e clamei, com ⲉ, por, artigo indefinido e o grego βοήθεια (Strong 996, PDF 93: aid, help): por um auxílio. ⲁⲩⲱ ⲙ̅ⲡⲉⲡⲁϩⲣⲟⲟⲩ ⲉⲓ̅ ⲉϩⲣⲁⲓ̈ ϩⲙ̅ⲡⲕⲁⲕⲉ: e, perfeito negativo com sujeito nominal, a minha voz (ϩⲣⲟⲟⲩ: Azevedo p. 161 / PDF 207), e ⲉⲓ ⲉϩⲣⲁⲓ̈, subir, com ϩⲛ̅, de (30:9): não subiu da escuridão. ⲁⲩⲱ ⲁⲓ̈ϭⲱϣⲧ̅ ⲉⲡϫⲓⲥⲉ: e olhei para a altura. ϫⲉⲉϥⲉⲃⲟⲏⲑⲓ ⲉⲣⲟⲓ̈ ⲛ̅ϭⲓⲡⲟⲩⲟⲉⲓⲛ: ϫⲉ com futuro III, 3ª m. sing., do grego βοηθέω (LSJ arquivo 2, n20213: to come to aid, succour, assist): para que me auxiliasse a luz. ⲉⲛⲧⲁⲓ̈ⲛⲁϩⲧⲉ ⲉⲣⲟϥ: relativo do perfeito, 1ª sing., de ⲛⲁϩⲧⲉ (Azevedo p. 59 / PDF 105: to believe, trust): em que confiei. ⲁⲩⲱ ⲛ̅ⲧⲉⲣⲓϭⲱϣⲧ̅ ⲉⲡϫⲓⲥⲉ: temporal, 1ª sing.: e quando olhei para a altura. ⲁⲓ̈ⲛⲁⲩ ⲉⲛⲁⲣⲭⲱⲛ ⲧⲏⲣⲟⲩ ⲛ̅ⲛⲁⲓⲱⲛ: vi todos os arcontes dos éons. ⲉⲛⲁϣⲱⲟⲩ: circunstancial (2:21): sendo eles muitos. ⲁⲩⲱ ⲉⲩϭⲱϣⲧ̅ ⲉϩⲣⲁⲓ̈ ⲉϫⲱⲓ̈: e, circunstancial, 3ª pl., com ⲉϩⲣⲁⲓ̈ ⲉϫⲛ̅, sobre, de cima (2:15): olhavam sobre mim. ⲉⲩⲣⲁϣⲉ ⲙ̅ⲙⲟⲓ̈: circunstancial de ⲣⲁϣⲉ (Azevedo p. 78 / PDF 124: to rejoice, exult; to mock, ridicule): alegrando-se de mim. ⲉⲙ̅ⲡⲓⲣ̅ⲗⲁⲁⲩ ⲛⲁⲩ ⲉⲡⲉⲑⲟⲟⲩ: circunstancial do perfeito negativo, 1ª sing., de ⲉⲓⲣⲉ, com ⲗⲁⲁⲩ, nada, e ⲡⲉⲑⲟⲟⲩ, o que é ruim, o mal: não lhes tendo eu feito nada de mal. ⲁⲗⲗⲁ ⲛⲉⲩⲙⲟⲥⲧⲉ ⲙ̅ⲙⲟⲓ̈ ⲡⲉ ⲉⲡϫⲓⲛϫⲏ: mas, imperfeito, 3ª pl., de ⲙⲟⲥⲧⲉ (30:4), e ⲉⲡϫⲓⲛϫⲏ (15:3; Azevedo p. 170 / PDF 216: in vain, for no reason): odiavam-me em vão. ⲁⲩⲱ ⲛ̅ⲧⲉⲣⲟⲩⲛⲁⲩ ⲉⲛⲁⲣⲭⲱⲛ ⲛ̅ⲛⲁⲓⲱⲛ ⲉⲩⲣⲁϣⲉ ⲙ̅ⲙⲟⲓ̈: temporal, 3ª pl.: e quando viram os arcontes dos éons alegrando-se de mim. ⲛ̅ϭⲓⲛⲉⲡⲣⲟⲃⲟⲗⲟⲟⲩⲉ ⲙ̅ⲡⲁⲩⲑⲁⲇⲏⲥ: sujeito depois: as emissões do Authades. ⲁⲩⲉⲓⲙⲉ ϫⲉⲛ̅ⲥⲉⲛⲁⲃⲟⲏⲑⲓ ⲉⲣⲟⲓ̈ ⲁⲛ ⲛ̅ϭⲓⲛ̅ⲁⲣⲭⲱⲛ ⲛ̅ⲁⲓⲱⲛ: souberam que, futuro negativo, 3ª pl.: os arcontes d[os] éons não me auxiliarão; o segundo nome está sem artigo. ⲁⲩⲱ ⲁⲩⲧⲱⲕ ⲛ̅ϩⲏⲧ ⲛ̅ϭⲓⲛⲉⲡⲣⲟⲃⲟⲗⲟⲟⲩⲉ ⲉⲧⲙ̅ⲙⲁⲩ: e, de ⲧⲱⲕ ⲛ̅ ϩⲏⲧ (6:4; Azevedo p. 107 / PDF 153: to take courage, rely): ficaram firmes de coração aquelas emissões. ⲛⲁⲓ̈ ⲉⲛⲉⲩϩⲱϫ ⲙ̅ⲙⲟⲓ̈ ϩⲛ̅ⲟⲩϫⲓⲛϭⲟⲛⲥ̅: relativo do imperfeito, 3ª pl., com ϫⲓ ⲛ̅ ϭⲟⲛⲥ̅ como nome (Azevedo p. 182 / PDF 228: violence, iniquity): estas que me oprimiam em uma violência. ⲁⲩⲱ ⲡⲟⲩⲟⲉⲓⲛ ⲉⲧⲉⲙ̅ⲡⲓϥⲓⲧϥ̅ ⲁⲛⲟⲕ ⲛ̅ⲧⲟⲟⲧⲟⲩ: e, relativo do perfeito negativo, 1ª sing., de ϥⲓ, com ⲛ̅ⲧⲟⲟⲧ⸗, da mão de (7:6), e o pronome de realce: a luz que eu não tinha tomado delas.",
+   "portugues": "E clamei por um auxílio, e a minha voz não subiu da escuridão. E olhei para a altura, para que me auxiliasse a luz em que confiei. E quando olhei para a altura, vi todos os arcontes (ⲁⲣⲭⲱⲛ, \"governantes\") dos éons (ⲁⲓⲱⲛ, \"eras, mundos\"), sendo eles muitos, e olhavam sobre mim, alegrando-se de mim, não lhes tendo eu feito nada de mal; mas odiavam-me em vão. E quando as emissões do Authades viram os arcontes dos éons alegrando-se de mim, souberam que os arcontes d[os] éons não me auxiliarão. E ficaram firmes de coração aquelas emissões, estas que me oprimiam em uma violência; e a luz que eu não tinha tomado delas,"
+  },
+  {
+   "unidade": "32:6",
+   "original": "ⲁⲩϥⲓⲧϥ̅ ⲛ̅ⲧⲟⲟⲧ · ⲧⲉⲛⲟⲩ ϭⲉ ⲡⲟⲩⲟⲉⲓⲛ ⲛ̅ⲧⲁⲗⲏⲑⲓⲁ ⲕⲥⲟⲟⲩⲛ̅ ϫⲉⲛ̅ⲧⲁⲓ̈ⲣ̅ ⲛⲁⲓ̈ ϩⲛ̅ⲧⲁⲙ̅ⲛ̅ⲧ̅ⲃⲁⲗ ϩⲏⲧ . ⲉⲓ̈ⲙⲉⲉⲩⲉ ϫⲉⲉϥⲏⲡ ⲉⲣⲟⲕ ⲛ̅ϭⲓⲡⲟⲩⲟⲉⲓⲛ ⲛ̅ϩⲟ ⲙ̅ⲙⲟⲩⲓ̈ ⲁⲩⲱ ⲡⲛⲟⲃⲉ ⲉⲛⲧⲁⲓ̈ⲁⲁϥ ϥⲟⲩⲟⲛϩ̅ ⲙ̅ⲡⲉⲕⲙ̅ⲧⲟ ⲉⲃⲟⲗ · ⲙ̅ⲡⲣ̅ⲧⲣⲁϣⲱⲱⲧ ϭⲉ ⲡϫⲟⲉⲓⲥ · ϫⲉⲛ̅ⲧⲁⲓ̈ⲛⲁϩⲧⲉ ⲉⲡⲉⲕⲟⲩⲟⲉⲓⲛ ϫⲓⲛⲛ̅ϣⲟⲣⲡ̅ · ⲡϫⲟⲉⲓⲥ ⲡⲟⲩⲟⲉⲓⲛ ⲛ̅ⲧⲉⲛϭⲟⲙ · ⲙ̅ⲡⲣ̅ⲧⲣⲁϣⲱⲱⲧ ϭⲉ ⲙ̅ⲡⲁⲟⲩⲟⲉⲓⲛ · ϫⲉⲉⲧⲃⲉ ⲧⲉⲕⲁⲫⲟⲣⲙⲏ ⲙⲛ̅ⲡⲉⲕⲟⲩⲟⲉⲓⲛ ⲛ̅ⲧⲁⲓ̈ϣⲱⲡⲉ ϩⲙ̅ⲡⲉⲓ̈ϩⲱϫ · ⲁⲩⲱ ⲁⲩϣⲓⲡⲉ ϩⲱⲃⲥ̅ ⲉⲃⲟⲗ ⲉϫⲱⲓ̈ . ⲁⲩⲱ ⲉⲧⲃⲉⲧⲗⲟⲉⲓϭⲉ ⲙ̅ⲡⲉⲕⲟⲩⲟⲉⲓⲛ . ⲁⲓ̈ⲣ̅ϣⲙ̅ⲙⲟ ⲉⲛⲁⲥⲛⲏⲩ ⲛⲓⲁϩⲟⲣⲁⲧⲟⲥ . ⲁⲩⲱ ⲙⲛ̅ⲛⲉ ⲡⲣⲟⲃⲟⲗⲟⲟⲩⲉ ⲛⲟϭ ⲛ̅ⲧⲉⲧ̅ⲃ̅ⲁ̅ⲣ̅ⲃ̅ⲏ̅ⲗ̅ⲱ̅ · ⲛ̅ⲧⲁ ⲛⲁⲓ̈ ϣⲱⲡⲉ ⲙ̅ⲙⲟⲓ̈ ⲱ̅ ⲡⲟⲩⲟⲉⲓⲛ ϫⲉⲁⲓ̈ⲕⲱϩ ⲉⲡⲉⲕⲙⲁ ⲛ̅ϣⲱⲡⲉ · ⲁⲩⲱ ⲁϥⲉⲓ̅ ⲉϩⲣⲁⲓ̈ ⲉϫⲱⲓ̈ ⲛ̅ϭⲓⲡϭⲱⲛⲧ̅ ⲙ̅ⲡⲁⲩⲑⲁⲇⲏⲥ ⲡⲁⲓ̈ ⲉⲧⲉⲙ̅ⲡϥ̅ⲥⲱⲧⲙ̅ ⲛ̅ⲥⲁⲧⲉⲕⲕⲉⲗⲉⲩⲥⲓⲥ ⲉⲧⲣⲉϥⲡⲣⲟⲃⲁⲗⲉ ⲉⲃⲟⲗ ϩⲛ̅ⲧⲉⲡⲣⲟⲃⲟⲗⲏ ⲛ̅ⲧⲉϥϭⲟⲙ ⲉⲃⲟⲗ ϫⲉⲁⲓ̈ϣⲱⲡⲉ ϩⲙ̅ⲡⲉϥⲁⲓⲱⲛ ⲉⲛϯⲉⲓⲣⲉ ⲁⲛ ⲙ̅ⲡⲉϥⲙⲩⲥⲧⲏⲣⲓⲟⲛ · ⲁⲩⲱ ⲛⲉⲩⲕⲱⲙϣ̅ ⲙ̅ⲙⲟⲓ̈ ⲡⲉ :",
+   "analise": "ⲁⲩϥⲓⲧϥ̅ ⲛ̅ⲧⲟⲟⲧ: perfeito I, 3ª pl., de ϥⲓ, com objeto da 3ª m. sing., a luz, e ⲛ̅ⲧⲟⲟⲧ⸗: tomaram-na de mim. ⲧⲉⲛⲟⲩ ϭⲉ ⲡⲟⲩⲟⲉⲓⲛ ⲛ̅ⲧⲁⲗⲏⲑⲓⲁ: com ἀλήθεια (7:3): agora, pois, luz da verdade. ⲕⲥⲟⲟⲩⲛ̅ ϫⲉⲛ̅ⲧⲁⲓ̈ⲣ̅ ⲛⲁⲓ̈ ϩⲛ̅ⲧⲁⲙ̅ⲛ̅ⲧ̅ⲃⲁⲗ ϩⲏⲧ: presente, 2ª m. sing., ϫⲉ e perfeito II, 1ª sing., com ⲙⲛ̅ⲧⲃⲁⲗ-ϩⲏⲧ (Azevedo p. 152 / PDF 198: guilelessness; ⲃⲁⲗ-ϩⲏⲧ, open, simple, sincere): tu sabes que foi na minha simplicidade que fiz estas [coisas] (F124). ⲉⲓ̈ⲙⲉⲉⲩⲉ ϫⲉⲉϥⲏⲡ ⲉⲣⲟⲕ ⲛ̅ϭⲓⲡⲟⲩⲟⲉⲓⲛ ⲛ̅ϩⲟ ⲙ̅ⲙⲟⲩⲓ̈: circunstancial, 1ª sing.; presente II, 3ª m. sing., do qualitativo ⲏⲡ de ⲱⲡ (Azevedo p. 126 / PDF 172: to count, be numbered among): pensando que é a ti que pertence a luz de face de leão. ⲁⲩⲱ ⲡⲛⲟⲃⲉ ⲉⲛⲧⲁⲓ̈ⲁⲁϥ: e, ⲛⲟⲃⲉ (Azevedo p. 61 / PDF 107: sin), com relativo do perfeito, 1ª sing.: o pecado que fiz. ϥⲟⲩⲟⲛϩ̅ ⲙ̅ⲡⲉⲕⲙ̅ⲧⲟ ⲉⲃⲟⲗ: presente, qualitativo de ⲟⲩⲱⲛϩ̅ (Azevedo p. 118 / PDF 164: to reveal, make clear): está manifesto na tua presença (24:2). ⲙ̅ⲡⲣ̅ⲧⲣⲁϣⲱⲱⲧ ϭⲉ ⲡϫⲟⲉⲓⲥ: imperativo negativo com infinitivo causativo, 1ª sing., de ϣⲱⲱⲧ (Azevedo p. 141 / PDF 187: to cut; to lack, to want): não deixes, pois, que eu tenha falta, senhor. ϫⲉⲛ̅ⲧⲁⲓ̈ⲛⲁϩⲧⲉ ⲉⲡⲉⲕⲟⲩⲟⲉⲓⲛ ϫⲓⲛⲛ̅ϣⲟⲣⲡ̅: perfeito II, 1ª sing.: porque foi desde o início que confiei na tua luz. ⲡϫⲟⲉⲓⲥ ⲡⲟⲩⲟⲉⲓⲛ ⲛ̅ⲧⲉⲛϭⲟⲙ: ⲛ̅ⲧⲉ e artigo plural: senhor, luz das forças. ⲙ̅ⲡⲣ̅ⲧⲣⲁϣⲱⲱⲧ ϭⲉ ⲙ̅ⲡⲁⲟⲩⲟⲉⲓⲛ: não deixes, pois, que eu tenha falta da minha luz. ϫⲉⲉⲧⲃⲉ ⲧⲉⲕⲁⲫⲟⲣⲙⲏ ⲙⲛ̅ⲡⲉⲕⲟⲩⲟⲉⲓⲛ ⲛ̅ⲧⲁⲓ̈ϣⲱⲡⲉ ϩⲙ̅ⲡⲉⲓ̈ϩⲱϫ: porque, com o grego ἀφορμή (Strong 874, PDF 82: a starting-point, an opportunity, occasion; LSJ arquivo 1, n18460: starting-point, origin, occasion or pretext), perfeito II e ϩⲱϫ como nome: foi por causa da tua ocasião e da tua luz que fiquei nesta opressão. ⲁⲩⲱ ⲁⲩϣⲓⲡⲉ ϩⲱⲃⲥ̅ ⲉⲃⲟⲗ ⲉϫⲱⲓ̈: e, perfeito I com sujeito nominal, ⲟⲩ-, uma, ϣⲓⲡⲉ (Azevedo p. 133 / PDF 179: to be ashamed; shame), e ϩⲱⲃⲥ̅ ⲉⲃⲟⲗ ⲉϫⲛ̅ (Azevedo p. 164 / PDF 210: to cover): uma vergonha me cobriu. ⲁⲩⲱ ⲉⲧⲃⲉⲧⲗⲟⲉⲓϭⲉ ⲙ̅ⲡⲉⲕⲟⲩⲟⲉⲓⲛ: e, com ⲗⲟⲉⲓϭⲉ (20:4; Azevedo p. 42 / PDF 88: cause, reason, excuse): por causa do motivo da tua luz. ⲁⲓ̈ⲣ̅ϣⲙ̅ⲙⲟ ⲉⲛⲁⲥⲛⲏⲩ ⲛⲓⲁϩⲟⲣⲁⲧⲟⲥ: perfeito I, 1ª sing., de ⲣ̅-ϣⲙ̅ⲙⲟ (Azevedo p. 135 / PDF 181: to become a stranger, be estranged), com aposto: tornei-me estranha aos meus irmãos, os invisíveis (30:3). ⲁⲩⲱ ⲙⲛ̅ⲛⲉ ⲡⲣⲟⲃⲟⲗⲟⲟⲩⲉ ⲛⲟϭ ⲛ̅ⲧⲉⲧⲃⲁⲣⲃⲏⲗⲱ: e mais às grandes emissões de Barbelo (8:2). ⲛ̅ⲧⲁ ⲛⲁⲓ̈ ϣⲱⲡⲉ ⲙ̅ⲙⲟⲓ̈ ⲱ̅ ⲡⲟⲩⲟⲉⲓⲛ ϫⲉⲁⲓ̈ⲕⲱϩ ⲉⲡⲉⲕⲙⲁ ⲛ̅ϣⲱⲡⲉ: perfeito II com ϣⲱⲡⲉ ⲙ̅ⲙⲟ⸗, acontecer a (28:1), e ⲕⲱϩ (Azevedo p. 39 / PDF 85: to become jealous, envious; zealous, eager) com ⲙⲁ ⲛ̅ϣⲱⲡⲉ, lugar de estar, morada (Azevedo p. 140 / PDF 186, em ϣⲱⲡⲉ): foi porque tive zelo pela tua morada que estas [coisas] me aconteceram, ó luz. ⲁⲩⲱ ⲁϥⲉⲓ̅ ⲉϩⲣⲁⲓ̈ ⲉϫⲱⲓ̈ ⲛ̅ϭⲓⲡϭⲱⲛⲧ̅ ⲙ̅ⲡⲁⲩⲑⲁⲇⲏⲥ: e, ϭⲱⲛⲧ̅ como nome (Azevedo p. 184 / PDF 230: wrath): veio sobre mim a ira do Authades. ⲡⲁⲓ̈ ⲉⲧⲉⲙ̅ⲡϥ̅ⲥⲱⲧⲙ̅ ⲛ̅ⲥⲁⲧⲉⲕⲕⲉⲗⲉⲩⲥⲓⲥ: relativo do perfeito negativo, de ⲥⲱⲧⲙ̅ ⲛ̅ⲥⲁ, dar ouvidos a, obedecer (Azevedo p. 95 / PDF 141; em 30:5 a fonte o chama de desobediente): este que não obedeceu ao teu comando (7:2). ⲉⲧⲣⲉϥⲡⲣⲟⲃⲁⲗⲉ ⲉⲃⲟⲗ ϩⲛ̅ⲧⲉⲡⲣⲟⲃⲟⲗⲏ ⲛ̅ⲧⲉϥϭⲟⲙ: ⲉ com infinitivo causativo, 3ª m. sing.: de emitir da emissão da força dele. ⲉⲃⲟⲗ ϫⲉⲁⲓ̈ϣⲱⲡⲉ ϩⲙ̅ⲡⲉϥⲁⲓⲱⲛ: porque fiquei no éon dele. ⲉⲛϯⲉⲓⲣⲉ ⲁⲛ ⲙ̅ⲡⲉϥⲙⲩⲥⲧⲏⲣⲓⲟⲛ: circunstancial do presente negativo, 1ª sing.: não fazendo eu o mistério dele. ⲁⲩⲱ ⲛⲉⲩⲕⲱⲙϣ̅ ⲙ̅ⲙⲟⲓ̈ ⲡⲉ: e, imperfeito, 3ª pl., de ⲕⲱⲙϣ̅ (Azevedo p. 37 / PDF 83: to mock, scorn, ridicule): zombavam de mim.",
+   "portugues": "tomaram-na de mim. Agora, pois, luz da verdade, tu sabes que foi na minha simplicidade que fiz estas [coisas], pensando que é a ti que pertence a luz de face de leão. E o pecado que fiz está manifesto na tua presença. Não deixes, pois, que eu tenha falta, senhor, porque foi desde o início que confiei na tua luz. Senhor, luz das forças, não deixes, pois, que eu tenha falta da minha luz, porque foi por causa da tua ocasião e da tua luz que fiquei nesta opressão, e uma vergonha me cobriu. E por causa do motivo da tua luz tornei-me estranha aos meus irmãos, os invisíveis, e mais às grandes emissões de Barbelo. Foi porque tive zelo pela tua morada que estas [coisas] me aconteceram, ó luz; e veio sobre mim a ira do Authades, este que não obedeceu ao teu comando de emitir da emissão da força dele, porque fiquei no éon dele, não fazendo eu o mistério dele. E zombavam de mim"
+  },
+  {
+   "unidade": "32:7",
+   "original": "ⲛ̅ϭⲓⲛ̅ⲁⲣⲭⲱⲛ ⲧⲏⲣⲟⲩ ⲛ̅ⲁⲓⲱⲛ · ⲁⲩⲱ ⲁⲓ̈ϣⲱⲡⲉ ϩⲙ̅ⲡⲧⲟⲡⲟⲥ ⲉⲧⲙ̅ⲙⲁⲩ ⲉⲓ̈ⲣ̅ϩⲏⲃⲉ ⲉⲓ̈ϣⲓⲛⲉ ⲛ̅ⲥⲁⲡⲟⲩⲟⲉⲓⲛ ⲉⲛⲧⲁⲓ̈ⲛⲁⲩ ⲉⲣⲟϥ ϩⲙ̅ⲡϫⲓⲥⲉ ⲁⲩⲱ ⲛⲉⲩϣⲓⲛⲉ ⲛ̅ⲥⲱⲓ̈ ⲡⲉ ⲛ̅ϭⲓⲛⲉ ⲫⲩⲗⲁⲝ ⲛ̅ⲙ̅ⲡⲩⲗⲏ ⲛ̅ⲛⲁⲓⲱⲛ ⲁⲩⲱ ⲛⲉⲩⲥⲕⲱⲡⲧⲉ ⲙ̅ⲙⲟⲓ̈ ⲧⲏⲣⲟⲩ ⲡⲉ ⲛ̅ϭⲓⲛⲉⲧⲧⲁϩⲉ ϩⲙ̅ⲡⲉⲩⲙⲩⲥⲧⲏⲣⲓⲟⲛ ·",
+   "analise": "ⲛ̅ϭⲓⲛ̅ⲁⲣⲭⲱⲛ ⲧⲏⲣⲟⲩ ⲛ̅ⲁⲓⲱⲛ: sujeito de 32:6: todos os arcontes d[os] éons. ⲁⲩⲱ ⲁⲓ̈ϣⲱⲡⲉ ϩⲙ̅ⲡⲧⲟⲡⲟⲥ ⲉⲧⲙ̅ⲙⲁⲩ: e fiquei naquele lugar. ⲉⲓ̈ⲣ̅ϩⲏⲃⲉ ⲉⲓ̈ϣⲓⲛⲉ ⲛ̅ⲥⲁⲡⲟⲩⲟⲉⲓⲛ: circunstanciais, 1ª sing. (30:9): lamentando-me, buscando a luz. ⲉⲛⲧⲁⲓ̈ⲛⲁⲩ ⲉⲣⲟϥ ϩⲙ̅ⲡϫⲓⲥⲉ: relativo do perfeito: que vi na altura. ⲁⲩⲱ ⲛⲉⲩϣⲓⲛⲉ ⲛ̅ⲥⲱⲓ̈ ⲡⲉ ⲛ̅ϭⲓⲛⲉ ⲫⲩⲗⲁⲝ ⲛ̅ⲙ̅ⲡⲩⲗⲏ ⲛ̅ⲛⲁⲓⲱⲛ: e, imperfeito, 3ª pl., de ϣⲓⲛⲉ ⲛ̅ⲥⲁ, com φύλαξ (1:31) e πύλη (10:15): buscavam-me os guardas das portas dos éons. ⲁⲩⲱ ⲛⲉⲩⲥⲕⲱⲡⲧⲉ ⲙ̅ⲙⲟⲓ̈ ⲧⲏⲣⲟⲩ ⲡⲉ: e, imperfeito, 3ª pl., do grego σκώπτω (LSJ arquivo 21, n95432: mock, jeer, scoff at): escarneciam de mim todos. ⲛ̅ϭⲓⲛⲉⲧⲧⲁϩⲉ ϩⲙ̅ⲡⲉⲩⲙⲩⲥⲧⲏⲣⲓⲟⲛ: lido ⲛⲉⲧⲁϩⲉ, com Schmidt, de ⲱϩⲉ, ⲁϩⲉ (30:9; Azevedo p. 127 / PDF 173: to stand, remain): os que permanecem no mistério deles.",
+   "portugues": "todos os arcontes d[os] éons. E fiquei naquele lugar, lamentando-me, buscando a luz que vi na altura. E buscavam-me os guardas das portas dos éons, e escarneciam de mim todos os que permanecem no mistério deles."
+  },
+  {
+   "unidade": "32:8",
+   "original": "ⲁⲛⲟⲕ ⲇⲉ ⲛⲉⲓ̈ϭⲱϣⲧ̅ ⲉϩⲣⲁⲓ̈ ⲉⲡϫⲓⲥⲉ · ⲉϩⲣⲁⲓ̈ ⲉⲣⲟⲕ ⲡⲟⲩⲟⲓ̈ⲛ . ⲁⲩⲱ ⲁⲓ̈ⲛⲁϩⲧⲉ ⲉⲣⲟⲕ ⲧⲉⲛⲟⲩ ϭⲉ ⲡⲟⲩⲟⲓ̈ⲛ ⲛ̅ⲧⲉⲛⲓⲟⲩⲟⲉⲓⲛ ϯϩⲏϫ ϩⲣⲁⲓ̈ ϩⲙ̅ⲡⲕⲁⲕⲉ ⲛ̅ⲧⲉⲛⲉⲭⲁⲟⲥ ⲉϣϫⲉ ⲕⲟⲩⲱϣ ϭⲉ ⲉⲉⲓ̅ ⲉⲛⲁϩⲙⲉⲧ .",
+   "analise": "ⲁⲛⲟⲕ ⲇⲉ ⲛⲉⲓ̈ϭⲱϣⲧ̅ ⲉϩⲣⲁⲓ̈ ⲉⲡϫⲓⲥⲉ: eu, porém, imperfeito, 1ª sing.: olhava para cima, para a altura. ⲉϩⲣⲁⲓ̈ ⲉⲣⲟⲕ ⲡⲟⲩⲟⲓ̈ⲛ: para cima, para ti, luz. ⲁⲩⲱ ⲁⲓ̈ⲛⲁϩⲧⲉ ⲉⲣⲟⲕ: e confiei em ti (32:5). ⲧⲉⲛⲟⲩ ϭⲉ ⲡⲟⲩⲟⲓ̈ⲛ ⲛ̅ⲧⲉⲛⲓⲟⲩⲟⲉⲓⲛ: agora, pois, luz das luzes. ϯϩⲏϫ ϩⲣⲁⲓ̈ ϩⲙ̅ⲡⲕⲁⲕⲉ ⲛ̅ⲧⲉⲛⲉⲭⲁⲟⲥ: presente, 1ª sing., do qualitativo de ϩⲱϫ (Azevedo p. 166 / PDF 212), e caos com artigo plural: estou oprimida na escuridão dos caos. ⲉϣϫⲉ ⲕⲟⲩⲱϣ ϭⲉ ⲉⲉⲓ̅ ⲉⲛⲁϩⲙⲉⲧ: ⲉϣϫⲉ, se (6:1), presente, 2ª m. sing., e dois infinitivos com ⲉ: se queres, pois, vir salvar-me.",
+   "portugues": "Eu, porém, olhava para cima, para a altura, para cima, para ti, luz; e confiei em ti. Agora, pois, luz das luzes, estou oprimida na escuridão dos caos. Se queres, pois, vir salvar-me,"
+  },
+  {
+   "unidade": "32:9",
+   "original": "ⲟⲩⲛⲟϭ ⲡⲉ ⲡⲉⲕⲛⲁ̅ ⲥⲱⲧⲙ̅ ⲉⲣⲟⲓ̈ ϩⲛ̅ⲟⲩⲙⲉ . ⲁⲩⲱ ⲛⲅ̅ⲛⲟⲩϩⲙ̅ ⲙ̅ⲙⲟⲓ̈ · ⲛⲁϩⲙⲉⲧ ⲉⲃⲟⲗ ϩⲛ̅ⲑⲩⲗⲏ ⲙ̅ⲡⲉⲓ̈ⲕⲁⲕⲉ ϫⲉⲛ̅ⲛⲁⲱⲙⲥ̅ ⲛ̅ϩⲏⲧϥ̅ ϫⲉⲕⲁⲥ ⲉⲓ̈ⲉⲛⲟⲩϩⲙ̅ ⲉⲛⲉⲡⲣⲟⲃⲟⲗⲟⲟⲩⲉ ⲙ̅ⲡⲁⲩⲑⲁⲇⲏⲥ ⲛ̅ⲛⲟⲩⲧⲉ · ⲛⲁⲓ̈ ⲉⲧϩⲱϫ ⲙ̅ⲙⲟⲓ̈ · ⲁⲩⲱ ⲉⲃⲟⲗ ϩⲛ̅ⲛⲉⲩⲡⲉⲑⲟⲟⲩ . ⲙ̅ⲡⲣ̅ⲧⲣⲉⲡⲉⲓ̈ⲕⲁⲕⲉ ⲟⲙⲉⲥⲧ̅ · ⲁⲩⲱ ⲧⲉⲓ̈ϭⲟⲙ ⲛ̅ϩⲁ ⲙ̅ⲙⲟⲩⲓ̈ . ⲙ̅ⲡⲣ̅ⲧⲣⲉⲥⲱⲙⲕ̅ ⲛ̅ⲧⲁϭⲟⲙ ⲧⲏⲣⲥ̅ ϣⲁⲃⲟⲗ · ⲁⲩⲱ ⲙ̅ⲡⲣ̅ⲧⲣⲉⲡⲉⲓ̈ⲭⲁⲟⲥ ϩⲱⲃⲥ̅ ⲉⲃⲟⲗ ⲉϫⲛ̅ⲧⲁϭⲟⲙ ·",
+   "analise": "ⲟⲩⲛⲟϭ ⲡⲉ ⲡⲉⲕⲛⲁ̅: oração nominal com ⲛⲁ (Azevedo p. 57 / PDF 103: to have pity; pity, mercy): grande é a tua piedade. ⲥⲱⲧⲙ̅ ⲉⲣⲟⲓ̈ ϩⲛ̅ⲟⲩⲙⲉ: imperativo; ⲙⲉ, verdade: ouve-me em verdade. ⲁⲩⲱ ⲛⲅ̅ⲛⲟⲩϩⲙ̅ ⲙ̅ⲙⲟⲓ̈: e, conjuntivo, 2ª m. sing., que continua o imperativo: e salva-me. ⲛⲁϩⲙⲉⲧ ⲉⲃⲟⲗ ϩⲛ̅ⲑⲩⲗⲏ ⲙ̅ⲡⲉⲓ̈ⲕⲁⲕⲉ: salva-me da matéria desta escuridão. ϫⲉⲛ̅ⲛⲁⲱⲙⲥ̅ ⲛ̅ϩⲏⲧϥ̅: ϫⲉ com futuro III negativo, 1ª sing., de ⲱⲙⲥ̅ (Azevedo p. 125 / PDF 171: to sink, submerge): para que eu não afunde nela; o pronome é m., a escuridão. ϫⲉⲕⲁⲥ ⲉⲓ̈ⲉⲛⲟⲩϩⲙ̅ ⲉⲛⲉⲡⲣⲟⲃⲟⲗⲟⲟⲩⲉ: futuro III, 1ª sing., sem objeto, com ⲉ, de: para que eu seja salva das emissões. ⲙ̅ⲡⲁⲩⲑⲁⲇⲏⲥ ⲛ̅ⲛⲟⲩⲧⲉ: com ⲛⲟⲩⲧⲉ como atributo (Azevedo p. 63 / PDF 109: god): do deus Authades. ⲛⲁⲓ̈ ⲉⲧϩⲱϫ ⲙ̅ⲙⲟⲓ̈: estas que me oprimem. ⲁⲩⲱ ⲉⲃⲟⲗ ϩⲛ̅ⲛⲉⲩⲡⲉⲑⲟⲟⲩ: e dos males delas. ⲙ̅ⲡⲣ̅ⲧⲣⲉⲡⲉⲓ̈ⲕⲁⲕⲉ ⲟⲙⲉⲥⲧ̅: imperativo negativo com causativo, de ⲱⲙⲥ̅ com objeto da 1ª sing.: não deixes que esta escuridão me afunde. ⲁⲩⲱ ⲧⲉⲓ̈ϭⲟⲙ ⲛ̅ϩⲁ ⲙ̅ⲙⲟⲩⲓ̈: e, objeto adiantado, com ϩⲁ por ϩⲟ: esta força de face de leão. ⲙ̅ⲡⲣ̅ⲧⲣⲉⲥⲱⲙⲕ̅ ⲛ̅ⲧⲁϭⲟⲙ ⲧⲏⲣⲥ̅ ϣⲁⲃⲟⲗ: de ⲱⲙⲕ̅ (31:4), 3ª f. sing., e ϣⲁⲃⲟⲗ (Azevedo p. 65 / PDF 111: ⲛ̅ϣⲁⲃⲟⲗ, outside, to the end, forever): não deixes que ela engula toda a minha força até o fim. ⲁⲩⲱ ⲙ̅ⲡⲣ̅ⲧⲣⲉⲡⲉⲓ̈ⲭⲁⲟⲥ ϩⲱⲃⲥ̅ ⲉⲃⲟⲗ ⲉϫⲛ̅ⲧⲁϭⲟⲙ: e não deixes que este caos cubra a minha força (32:6).",
+   "portugues": "grande é a tua piedade: ouve-me em verdade. E salva-me. Salva-me da matéria desta escuridão, para que eu não afunde nela, para que eu seja salva das emissões do deus Authades, estas que me oprimem, e dos males delas. Não deixes que esta escuridão me afunde; e esta força de face de leão, não deixes que ela engula toda a minha força até o fim; e não deixes que este caos cubra a minha força."
+  },
+  {
+   "unidade": "32:10",
+   "original": "ⲥⲱⲧⲙ̅ ⲉⲣⲟⲓ̈ ⲡⲟⲩⲟⲉⲓⲛ ϫⲉⲛⲁⲛⲟⲩ ⲡⲉⲕⲛⲁ̅ ⲁⲩⲱ ϭⲱϣⲧ̅ ⲉϩⲣⲁⲓ̈ ⲉϫⲱⲓ̈ ⲕⲁⲧⲁⲡⲁϣⲁⲓ̈ ⲛ̅ⲙⲛ̅ⲧⲛⲁⲏⲧ ⲙ̅ⲡⲉⲕⲟⲩⲟⲓ̈ⲛ · ⲙ̅ⲡⲣ̅ⲕⲱⲧⲉ ⲙ̅ⲡⲉⲕϩⲟ ⲛ̅ⲥⲁⲃⲟⲗ ⲙ̅ⲙⲟⲓ̈ ϫⲉϯϩⲏϣ ⲉⲙⲁⲧⲉ · ϭⲉⲡⲏ ⲥⲱⲧⲙ̅ ⲉⲣⲟⲓ̈ . ⲁⲩⲱ ⲛ̅ⲅⲛⲟⲩϩⲙ̅ ⲛ̅ⲧⲁϭⲟⲙ · ⲛⲁϩⲙⲉⲧ ⲉⲧⲃⲉ ⲛ̅ⲁⲣⲭⲱⲛ ⲉⲧⲙⲟⲥⲧⲉ ⲙ̅ⲙⲟⲓ̈ ϫⲉⲛ̅ⲧⲟⲕ ⲡⲉⲧⲥⲟⲟⲩⲛ̅ ⲙ̅ⲡⲁϩⲱϫ · ⲙⲛ̅ⲡⲁϩⲱϣ ⲙ̅ⲛⲫⲱϣ ⲛ̅ⲧⲁϭⲟⲙ · ⲉⲛⲧⲁⲩϥⲓⲧⲥ̅ ⲛ̅ⲧⲟⲟⲧ̅ · ⲥⲉϣⲟⲟⲡ ⲙ̅ⲡⲉⲕⲙ̅ⲧⲟ ⲉⲃⲟⲗ · ⲛ̅ϭⲓⲛⲉⲛⲧⲁⲩϫⲟⲓ̈ ϩⲛ̅ⲛⲉⲓ̈ⲡⲉⲑⲟⲟⲩ ⲧⲏⲣⲟⲩ · ⲭⲣⲱ ⲛⲁⲩ ⲕⲁⲧⲁⲡⲉⲧⲉϩⲛⲁⲕ ·",
+   "analise": "ⲥⲱⲧⲙ̅ ⲉⲣⲟⲓ̈ ⲡⲟⲩⲟⲉⲓⲛ: ouve-me, luz. ϫⲉⲛⲁⲛⲟⲩ ⲡⲉⲕⲛⲁ̅: ⲛⲁⲛⲟⲩ- (Azevedo p. 58 / PDF 104: to be good): porque boa é a tua piedade. ⲁⲩⲱ ϭⲱϣⲧ̅ ⲉϩⲣⲁⲓ̈ ⲉϫⲱⲓ̈: e olha sobre mim (32:5). ⲕⲁⲧⲁⲡⲁϣⲁⲓ̈ ⲛ̅ⲙⲛ̅ⲧⲛⲁⲏⲧ ⲙ̅ⲡⲉⲕⲟⲩⲟⲓ̈ⲛ: κατά, ⲁϣⲁⲓ como nome (Azevedo p. 8 / PDF 54: to become many, multiply; multitude, amount) e ⲙⲛ̅ⲧⲛⲁ-ⲏⲧ (Azevedo p. 57 / PDF 103: pity, charity): segundo a multidão da misericórdia da tua luz. ⲙ̅ⲡⲣ̅ⲕⲱⲧⲉ ⲙ̅ⲡⲉⲕϩⲟ ⲛ̅ⲥⲁⲃⲟⲗ ⲙ̅ⲙⲟⲓ̈: imperativo negativo de ⲕⲱⲧⲉ (15:9; Azevedo p. 38 / PDF 84: to turn), com ϩⲟ (Azevedo p. 157 / PDF 203: face) e ⲛ̅ⲥⲁⲃⲟⲗ ⲛ̅ (26:5): não voltes a tua face para longe de mim. ϫⲉϯϩⲏϣ ⲉⲙⲁⲧⲉ: presente, 1ª sing., do qualitativo de ϩⲱϣ (Azevedo p. 166 / PDF 212: to distress, overwhelm, afflict; n., distress): porque estou muito angustiada. ϭⲉⲡⲏ ⲥⲱⲧⲙ̅ ⲉⲣⲟⲓ̈: ϭⲉⲡⲏ (10:20): apressa-te, ouve-me. ⲁⲩⲱ ⲛ̅ⲅⲛⲟⲩϩⲙ̅ ⲛ̅ⲧⲁϭⲟⲙ: e, conjuntivo: salva a minha força. ⲛⲁϩⲙⲉⲧ ⲉⲧⲃⲉ ⲛ̅ⲁⲣⲭⲱⲛ ⲉⲧⲙⲟⲥⲧⲉ ⲙ̅ⲙⲟⲓ̈: salva-me por causa dos arcontes que me odeiam. ϫⲉⲛ̅ⲧⲟⲕ ⲡⲉⲧⲥⲟⲟⲩⲛ̅ ⲙ̅ⲡⲁϩⲱϫ: oração fendida: porque és tu que conheces a minha opressão. ⲙⲛ̅ⲡⲁϩⲱϣ ⲙ̅ⲛⲫⲱϣ ⲛ̅ⲧⲁϭⲟⲙ: duas vezes ⲙⲛ̅ e ϩⲱϣ, a segunda com o artigo, ⲫ por ⲡϩ: e a minha angústia e a angústia da minha força. ⲉⲛⲧⲁⲩϥⲓⲧⲥ̅ ⲛ̅ⲧⲟⲟⲧ̅: relativo do perfeito, 3ª pl.: que tomaram de mim (32:6). ⲥⲉϣⲟⲟⲡ ⲙ̅ⲡⲉⲕⲙ̅ⲧⲟ ⲉⲃⲟⲗ: presente, 3ª pl., de ϣⲟⲟⲡ: estão na tua presença. ⲛ̅ϭⲓⲛⲉⲛⲧⲁⲩϫⲟⲓ̈ ϩⲛ̅ⲛⲉⲓ̈ⲡⲉⲑⲟⲟⲩ ⲧⲏⲣⲟⲩ: sujeito depois, relativo do perfeito de ϫⲟ com objeto da 1ª sing.; Azevedo p. 171 / PDF 217 tem dois verbos ϫⲟ: to sow, plant, e to spend, send, dispose of, put forth: os que me lançaram [?] em todos estes males (PS32-N14). ⲭⲣⲱ ⲛⲁⲩ ⲕⲁⲧⲁⲡⲉⲧⲉϩⲛⲁⲕ: imperativo do grego χράομαι (Strong 5530, PDF 527: to employ, to act towards one in a given manner), com ⲡⲉⲧ ⲉϩⲛⲁ⸗ (22:5; Azevedo p. 157 / PDF 203: that which pleases): trata-os segundo o que quiseres.",
+   "portugues": "Ouve-me, luz, porque boa é a tua piedade, e olha sobre mim segundo a multidão da misericórdia da tua luz. Não voltes a tua face para longe de mim, porque estou muito angustiada. Apressa-te, ouve-me e salva a minha força. Salva-me por causa dos arcontes que me odeiam, porque és tu que conheces a minha opressão e a minha angústia e a angústia da minha força, que tomaram de mim. Estão na tua presença os que me lançaram [?] em todos estes males; trata-os segundo o que quiseres."
+  },
+  {
+   "unidade": "32:11",
+   "original": "ⲁⲧⲁϭⲟⲙ ϭⲱϣⲧ̅ ⲉⲃⲟⲗ ϩⲛ̅ⲧⲙⲏⲧⲉ ⲛ̅ⲛⲉⲭⲁⲟⲥ · ⲁⲩⲱ ϩⲛ̅ⲧⲙⲏⲧⲉ ⲛ̅ⲛⲕⲁⲕⲉ · ⲁⲓ̈ϭⲱϣⲧ̅ ⲉⲃⲟⲗ ϩⲏⲧϥ̅ ⲙ̅ⲡⲁⲥⲩⲛⲍⲩⲅⲟⲥ . ϫⲉⲉϥⲛⲏⲩ ⲛ̅ϥⲙⲓϣⲉ ⲉϫⲱⲓ̈ . ⲁⲩⲱ ⲙ̅ⲡϥ̅ⲉⲓ̅ · ⲁⲩⲱ ⲛⲉⲁⲓ̈ϭⲱϣⲧ̅ ⲡⲉ ϫⲉⲉϥⲛⲏⲩ ⲛ̅ϥ̅ϯϭⲟⲙ ⲛⲁⲓ̈ · ⲁⲩⲱ ⲙ̅ⲡⲓϩⲉ ⲉⲣⲟϥ · ⲁⲩⲱ ⲛ̅ⲧⲉⲣⲓϣⲓⲛⲉ ⲛ̅ⲥⲁⲡⲟⲩⲟⲉⲓⲛ . ⲁⲩϯ ⲛⲁⲓ̈ ⲛ̅ⲟⲩⲕⲁⲕⲉ · ⲁⲩⲱ ⲛ̅ⲧⲉⲣⲓϣⲓⲛⲉ ⲛ̅ⲥⲁⲧⲁϭⲟⲙ . ⲁⲩϯ ⲛⲁⲓ̈ ⲛ̅ⲟⲩϩⲩⲗⲏ · ⲧⲉⲛⲟⲩ ϭⲉ ⲡⲟⲩⲟⲉⲓⲛ ⲛ̅ⲧⲉⲛⲓⲟⲩⲟⲓ̈ⲛ . ⲡⲕⲁⲕⲉ . ⲙⲛ̅ⲑⲩⲗⲏ · ⲉⲛⲧⲁⲩⲛ̅ⲧⲟⲩ ⲉϫⲱⲓ̈ ⲛ̅ϭⲓⲛⲉⲡⲣⲟⲃⲟⲗⲟⲟⲩⲉ ⲙ̅ⲡⲁⲩⲑⲁⲧⲏⲥ ·",
+   "analise": "ⲁⲧⲁϭⲟⲙ ϭⲱϣⲧ̅ ⲉⲃⲟⲗ ϩⲛ̅ⲧⲙⲏⲧⲉ ⲛ̅ⲛⲉⲭⲁⲟⲥ: perfeito I com sujeito nominal, de ϭⲱϣⲧ̅ (Azevedo p. 185 / PDF 231: to look), e ⲙⲏⲧⲉ (Azevedo p. 49 / PDF 95: midst): a minha força olhou do meio dos caos. ⲁⲩⲱ ϩⲛ̅ⲧⲙⲏⲧⲉ ⲛ̅ⲛⲕⲁⲕⲉ: e do meio das escuridões, no plural. ⲁⲓ̈ϭⲱϣⲧ̅ ⲉⲃⲟⲗ ϩⲏⲧϥ̅ ⲙ̅ⲡⲁⲥⲩⲛⲍⲩⲅⲟⲥ: ϭⲱϣⲧ̅ ⲉⲃⲟⲗ ϩⲏⲧ⸗, olhar diante de alguém, esperar por ele: olhei à espera do meu consorte (29:6). ϫⲉⲉϥⲛⲏⲩ ⲛ̅ϥⲙⲓϣⲉ ⲉϫⲱⲓ̈: ϫⲉ com qualitativo de ⲉⲓ e conjuntivo, 3ª m. sing., de ⲙⲓϣⲉ (Azevedo p. 49 / PDF 95: to fight, struggle, attack), com ⲉϫⲛ̅, por: que viesse e lutasse por mim. ⲁⲩⲱ ⲙ̅ⲡϥ̅ⲉⲓ̅: e não veio. ⲁⲩⲱ ⲛⲉⲁⲓ̈ϭⲱϣⲧ̅ ⲡⲉ: e, mais-que-perfeito, 1ª sing.: tinha olhado. ϫⲉⲉϥⲛⲏⲩ ⲛ̅ϥ̅ϯϭⲟⲙ ⲛⲁⲓ̈: com ϯ-ϭⲟⲙ (Azevedo p. 182 / PDF 228: to give power): [à espera de] que viesse e me desse força. ⲁⲩⲱ ⲙ̅ⲡⲓϩⲉ ⲉⲣⲟϥ: e, de ϩⲉ ⲉ (29:1): não o encontrei. ⲁⲩⲱ ⲛ̅ⲧⲉⲣⲓϣⲓⲛⲉ ⲛ̅ⲥⲁⲡⲟⲩⲟⲉⲓⲛ: e, temporal, 1ª sing.: quando busquei a luz. ⲁⲩϯ ⲛⲁⲓ̈ ⲛ̅ⲟⲩⲕⲁⲕⲉ: deram-me uma escuridão, na forma do impresso. ⲁⲩⲱ ⲛ̅ⲧⲉⲣⲓϣⲓⲛⲉ ⲛ̅ⲥⲁⲧⲁϭⲟⲙ: e quando busquei a minha força. ⲁⲩϯ ⲛⲁⲓ̈ ⲛ̅ⲟⲩϩⲩⲗⲏ: deram-me uma matéria. ⲧⲉⲛⲟⲩ ϭⲉ ⲡⲟⲩⲟⲉⲓⲛ ⲛ̅ⲧⲉⲛⲓⲟⲩⲟⲓ̈ⲛ: agora, pois, luz das luzes. ⲡⲕⲁⲕⲉ ⲙⲛ̅ⲑⲩⲗⲏ: a escuridão e a matéria. ⲉⲛⲧⲁⲩⲛ̅ⲧⲟⲩ ⲉϫⲱⲓ̈ ⲛ̅ϭⲓⲛⲉⲡⲣⲟⲃⲟⲗⲟⲟⲩⲉ ⲙ̅ⲡⲁⲩⲑⲁⲧⲏⲥ: relativo do perfeito, 3ª pl., de ⲉⲓⲛⲉ, trazer (7:20), com objeto da 3ª pl.: que as emissões do Authades trouxeram sobre mim.",
+   "portugues": "A minha força olhou do meio dos caos e do meio das escuridões. Olhei à espera do meu consorte, que viesse e lutasse por mim, e não veio. E tinha olhado, [à espera de] que viesse e me desse força, e não o encontrei. E quando busquei a luz, deram-me uma escuridão; e quando busquei a minha força, deram-me uma matéria. Agora, pois, luz das luzes, a escuridão e a matéria que as emissões do Authades trouxeram sobre mim,"
+  },
+  {
+   "unidade": "32:12",
+   "original": "ⲙⲁⲣⲟⲩϣⲱⲡⲉ ⲛⲁⲩ ⲉⲩϭⲟⲣϭⲥ̅ ⲁⲩⲱ ⲙⲁⲣⲟⲩϭⲗⲟⲙⲗⲙ̅ ⲉϩⲟⲩⲛ ⲉⲣⲟⲟⲩ ⲁⲩⲱ ⲛ̅ⲅ̅ⲧⲟⲩⲉⲓⲟ ⲛⲁⲩ ⲁⲩⲱ ⲛ̅ⲥⲉⲥⲕⲁⲛⲇⲁⲗⲓⲍⲉ ⲛ̅ⲥⲉⲧⲙ̅ⲃⲱⲕ ⲉⲡⲧⲟⲡⲟⲥ ⲙ̅ⲡⲉⲩⲁⲩⲑⲁⲧⲏⲥ ·",
+   "analise": "ⲙⲁⲣⲟⲩϣⲱⲡⲉ ⲛⲁⲩ ⲉⲩϭⲟⲣϭⲥ̅: jussivo, 3ª pl. (17:1), com ϭⲟⲣϭⲥ̅ (Azevedo p. 184 / PDF 230: snare, ambush): que se tornem para elas uma cilada (30:9). ⲁⲩⲱ ⲙⲁⲣⲟⲩϭⲗⲟⲙⲗⲙ̅ ⲉϩⲟⲩⲛ ⲉⲣⲟⲟⲩ: e, jussivo, 3ª pl., de ϭⲗⲟⲙⲗⲙ̅ (Azevedo p. 180 / PDF 226: to be twisted, involved, complicated; to embrace), com ⲉϩⲟⲩⲛ ⲉⲣⲟⲟⲩ, para dentro delas, a escuridão e a matéria: que elas se enredem ali dentro. ⲁⲩⲱ ⲛ̅ⲅ̅ⲧⲟⲩⲉⲓⲟ ⲛⲁⲩ: e, conjuntivo, 2ª m. sing., de ⲧⲟⲩⲉⲓⲟ (Azevedo p. 106 / PDF 152: to remove, move away; to repay, give back): retribui-lhes. ⲁⲩⲱ ⲛ̅ⲥⲉⲥⲕⲁⲛⲇⲁⲗⲓⲍⲉ: e, conjuntivo, 3ª pl., do grego σκανδαλίζω (Azevedo p. 87 / PDF 133: to cause to stumble, to offend; LSJ arquivo 21, n94549: cause to stumble; Abbott-Smith p. 407 / PDF 421): que elas tropecem; o que elas fica escrito, porque tropecem, depois de retribui-lhes, também se lê como ordem. ⲛ̅ⲥⲉⲧⲙ̅ⲃⲱⲕ ⲉⲡⲧⲟⲡⲟⲥ ⲙ̅ⲡⲉⲩⲁⲩⲑⲁⲧⲏⲥ: conjuntivo negativo, 3ª pl.: e não vão ao lugar do Authades delas.",
+   "portugues": "que se tornem para elas uma cilada, e que elas se enredem ali dentro; e retribui-lhes, e que elas tropecem e não vão ao lugar do Authades delas."
+  },
+  {
+   "unidade": "32:13",
+   "original": "ⲙⲁⲣⲟⲩϭⲱ ϩⲙ̅ⲡⲕⲁⲕⲉ ⲛ̅ⲥⲉⲧⲙ̅ⲛⲁⲩ ⲉⲃⲟⲗ ⲉⲡⲟⲩⲟⲉⲓⲛ · ⲙⲁⲣⲟⲩϭⲱϣⲧ̅ ⲉⲡⲉⲭⲁⲟⲥ ⲛ̅ⲛⲁⲩ ⲛⲓⲙ · ⲁⲩⲱ ⲙ̅ⲡⲣ̅ⲧⲣⲉⲩϭⲱϣⲧ̅ ⲉⲡϫⲓⲥⲉ · ⲁⲛⲓⲛⲉ ⲉϩⲣⲁⲓ̈ ⲉϫⲱⲟⲩ ⲙ̅ⲡⲉⲩϫⲓⲕⲃⲁ · ⲁⲩⲱ ⲙⲁⲣⲉϥⲧⲁϩⲟⲟⲩ ⲛ̅ϭⲓⲡⲉⲕϩⲁⲡ · ⲙ̅ⲡⲣ̅ⲧⲣⲉⲩ ⲃⲱⲕ ⲉⲡⲉⲩⲧⲟⲡⲟⲥ ϫⲓⲛⲙ̅ⲡⲉⲓ̈ ⲛⲁⲩ · ϩⲁⲧⲙ̅ⲡⲉⲩⲁⲩⲑⲁⲇⲏⲥ ⲛ̅ⲛⲟⲩⲧⲉ · ⲁⲩⲱ ⲙ̅ⲡⲣ̅ⲧⲣⲉⲛⲉϥⲡⲣⲟⲃⲟⲗⲟⲟⲩⲉ ⲃⲱⲕ ⲉⲛⲉⲩⲧⲟⲡⲟⲥ ϫⲓⲛⲙ̅ⲡⲉⲓ̈ ⲛⲁⲩ · ϫⲉⲟⲩⲁⲥⲉⲃⲏⲥ ⲡⲉ · ⲁⲩⲱ ⲟⲩⲁⲩⲑⲁⲧⲏⲥ ⲡⲉ ⲡⲉⲩⲛⲟⲩⲧⲉ ⲁⲩⲱ ⲛⲉϥⲙⲉⲉⲩⲉ ⲡⲉ ϫⲉⲛ̅ⲧⲁϥⲣ̅ ⲛⲉⲓ̈ⲡⲉⲑⲟⲟⲩ ⲉⲃⲟⲗ ϩⲓⲧⲟⲟⲧϥ̅ ⲉⲛϥ̅ⲥⲟⲟⲩⲛ̅ ⲣⲱ ⲁⲛ ϫⲉ ⲛ̅ⲥⲁⲃⲏⲗ ϫⲉⲁⲩⲑⲃ̅ⲃⲓⲟⲓ̈ ⲕⲁⲧⲁⲡⲉⲕⲧⲱϣ ⲛ̅ⲛⲉϥⲛⲁϣϭⲙ̅ϭⲟⲙ ⲉⲣⲟⲓ̈ ⲁⲛ ⲡⲉ · ⲁⲗⲗⲁ ⲛ̅ⲧⲉⲣⲉⲕⲑⲃ̅ⲃⲓⲟⲓ̈ ϩⲓⲧⲙ̅ⲡⲉⲕⲧⲱϣ . ⲁⲩⲇⲓⲱⲕⲉ ⲙ̅ⲙⲟⲓ̈ ⲛ̅ϩⲟⲩⲟ · ⲁⲩⲱ ⲁⲛⲉⲩⲡⲣⲟⲃⲟⲗⲟⲟⲩⲉ ⲟⲩⲉϩ ϩⲓⲥⲉ ⲉϫⲙ̅ⲡⲁⲑⲃ̅ⲃⲓⲟ · ⲁⲩⲱ ⲁⲩϥⲓ ⲛ̅ⲟⲩϭⲟⲙ ⲛ̅ⲟⲩⲟⲉⲓⲛ ⲛ̅ϩⲏⲧ · ⲁⲩⲱ ⲟⲛ ⲁⲩϩⲓⲧⲟⲟⲧⲟⲩ ⲛ̅ⲟⲩⲱϩⲙ̅ · ⲁⲩϩⲱϫ ⲙ̅ⲙⲟⲓ̈ ⲉⲙⲁϣⲟ ⲉⲧⲣⲉⲩϥⲓ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ ⲧⲏⲣϥ̅ ⲉⲧⲛ̅ϩⲏⲧ ⲉⲧⲃⲉ ⲛⲉⲛⲧⲁⲩϫⲟⲓ̈ ⲛ̅ϩⲏⲧⲟⲩ ·",
+   "analise": "ⲙⲁⲣⲟⲩϭⲱ ϩⲙ̅ⲡⲕⲁⲕⲉ: jussivo, 3ª pl., de ϭⲱ (Azevedo p. 183 / PDF 229: to remain): que elas permaneçam na escuridão. ⲛ̅ⲥⲉⲧⲙ̅ⲛⲁⲩ ⲉⲃⲟⲗ ⲉⲡⲟⲩⲟⲉⲓⲛ: conjuntivo negativo, 3ª pl.: e não vejam a luz. ⲙⲁⲣⲟⲩϭⲱϣⲧ̅ ⲉⲡⲉⲭⲁⲟⲥ ⲛ̅ⲛⲁⲩ ⲛⲓⲙ: que olhem para o caos em todo momento (15:12). ⲁⲩⲱ ⲙ̅ⲡⲣ̅ⲧⲣⲉⲩϭⲱϣⲧ̅ ⲉⲡϫⲓⲥⲉ: e não deixes que olhem para a altura. ⲁⲛⲓⲛⲉ ⲉϩⲣⲁⲓ̈ ⲉϫⲱⲟⲩ ⲙ̅ⲡⲉⲩϫⲓⲕⲃⲁ: imperativo de ⲉⲓⲛⲉ, com ϫⲓ-ⲕⲃⲁ como nome (Azevedo p. 32 / PDF 78: to take vengeance; retribution) e possessivo da 3ª pl.: traz sobre elas a vingança delas. ⲁⲩⲱ ⲙⲁⲣⲉϥⲧⲁϩⲟⲟⲩ ⲛ̅ϭⲓⲡⲉⲕϩⲁⲡ: e, jussivo, 3ª m. sing., de ⲧⲁϩⲟ (Azevedo p. 100 / PDF 146: to reach, attain, arrest, befall), com ϩⲁⲡ (Azevedo p. 147 / PDF 193: judgment, verdict, punishment): que as alcance o teu julgamento. ⲙ̅ⲡⲣ̅ⲧⲣⲉⲩ ⲃⲱⲕ ⲉⲡⲉⲩⲧⲟⲡⲟⲥ ϫⲓⲛⲙ̅ⲡⲉⲓ̈ ⲛⲁⲩ: não deixes que vão ao lugar delas, desde este momento (18:11). ϩⲁⲧⲙ̅ⲡⲉⲩⲁⲩⲑⲁⲇⲏⲥ ⲛ̅ⲛⲟⲩⲧⲉ: ϩⲁⲧⲛ̅ (29:1): junto do deus Authades delas (32:9). ⲁⲩⲱ ⲙ̅ⲡⲣ̅ⲧⲣⲉⲛⲉϥⲡⲣⲟⲃⲟⲗⲟⲟⲩⲉ ⲃⲱⲕ ⲉⲛⲉⲩⲧⲟⲡⲟⲥ ϫⲓⲛⲙ̅ⲡⲉⲓ̈ ⲛⲁⲩ: e não deixes que as emissões dele vão aos lugares delas, desde este momento. ϫⲉⲟⲩⲁⲥⲉⲃⲏⲥ ⲡⲉ: oração nominal, com o grego ἀσεβής (Strong 765, PDF 71: irreverent, impious, wicked): porque é um ímpio. ⲁⲩⲱ ⲟⲩⲁⲩⲑⲁⲧⲏⲥ ⲡⲉ ⲡⲉⲩⲛⲟⲩⲧⲉ: e, com artigo indefinido, αὐθάδης como palavra comum (29:3): é um arrogante o deus delas. ⲁⲩⲱ ⲛⲉϥⲙⲉⲉⲩⲉ ⲡⲉ ϫⲉⲛ̅ⲧⲁϥⲣ̅ ⲛⲉⲓ̈ⲡⲉⲑⲟⲟⲩ ⲉⲃⲟⲗ ϩⲓⲧⲟⲟⲧϥ̅: e, imperfeito, 3ª m. sing., e perfeito II: ele pensava que foi por si mesmo que fez estes males. ⲉⲛϥ̅ⲥⲟⲟⲩⲛ̅ ⲣⲱ ⲁⲛ ϫⲉ: circunstancial negativo com a partícula ⲣⲱ, mesmo (PS1-N31): não sabendo mesmo que. ⲛ̅ⲥⲁⲃⲏⲗ ϫⲉⲁⲩⲑⲃ̅ⲃⲓⲟⲓ̈ ⲕⲁⲧⲁⲡⲉⲕⲧⲱϣ: ⲛ̅ⲥⲁⲃⲏⲗ ϫⲉ (27:10), perfeito I, 3ª pl., de ⲑⲃ̅ⲃⲓⲟ (Azevedo p. 111 / PDF 157: to make humble, humiliate; humility) e ⲧⲱϣ (30:3): se não me tivessem humilhado segundo a tua ordenança. ⲛ̅ⲛⲉϥⲛⲁϣϭⲙ̅ϭⲟⲙ ⲉⲣⲟⲓ̈ ⲁⲛ ⲡⲉ: imperfeito do futuro negativo, 3ª m. sing., de ϭⲙ̅-ϭⲟⲙ ⲉ, ter força contra (32:4): ele não poderia contra mim. ⲁⲗⲗⲁ ⲛ̅ⲧⲉⲣⲉⲕⲑⲃ̅ⲃⲓⲟⲓ̈ ϩⲓⲧⲙ̅ⲡⲉⲕⲧⲱϣ: mas, temporal, 2ª m. sing.: quando me humilhaste por meio da tua ordenança. ⲁⲩⲇⲓⲱⲕⲉ ⲙ̅ⲙⲟⲓ̈ ⲛ̅ϩⲟⲩⲟ: perseguiram-me (30:10), com ⲛ̅ϩⲟⲩⲟ, mais: ainda mais. ⲁⲩⲱ ⲁⲛⲉⲩⲡⲣⲟⲃⲟⲗⲟⲟⲩⲉ ⲟⲩⲉϩ ϩⲓⲥⲉ ⲉϫⲙ̅ⲡⲁⲑⲃ̅ⲃⲓⲟ: e, com possessivo da 3ª pl., ⲟⲩⲱϩ ⲉϫⲛ̅ (8:6; Azevedo p. 120 / PDF 166: to add to) e ϩⲓⲥⲉ (7:8): as emissões deles acrescentaram fadiga à minha humilhação. ⲁⲩⲱ ⲁⲩϥⲓ ⲛ̅ⲟⲩϭⲟⲙ ⲛ̅ⲟⲩⲟⲉⲓⲛ ⲛ̅ϩⲏⲧ: e tiraram uma força de luz de mim. ⲁⲩⲱ ⲟⲛ ⲁⲩϩⲓⲧⲟⲟⲧⲟⲩ ⲛ̅ⲟⲩⲱϩⲙ̅ ⲁⲩϩⲱϫ ⲙ̅ⲙⲟⲓ̈ ⲉⲙⲁϣⲟ: e ainda, ϩⲓⲧⲟⲟⲧ⸗ (31:6) com ⲟⲩⲱϩⲙ̅ (Azevedo p. 120 / PDF 166: to repeat, do again) e outro perfeito I: ainda se puseram de novo a oprimir-me muito. ⲉⲧⲣⲉⲩϥⲓ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ ⲧⲏⲣϥ̅ ⲉⲧⲛ̅ϩⲏⲧ: ⲉ com infinitivo causativo, 3ª pl.: para tirarem toda a luz que [está] em mim. ⲉⲧⲃⲉ ⲛⲉⲛⲧⲁⲩϫⲟⲓ̈ ⲛ̅ϩⲏⲧⲟⲩ: ϫⲟ, como em 32:10, com ⲛ̅ϩⲏⲧⲟⲩ, neles: por causa daqueles em que me lançaram [?].",
+   "portugues": "Que elas permaneçam na escuridão e não vejam a luz; que olhem para o caos em todo momento, e não deixes que olhem para a altura. Traz sobre elas a vingança delas, e que as alcance o teu julgamento. Não deixes que vão ao lugar delas, desde este momento, junto do deus Authades delas; e não deixes que as emissões dele vão aos lugares delas, desde este momento, porque é um ímpio e é um arrogante o deus delas. E ele pensava que foi por si mesmo que fez estes males, não sabendo mesmo que, se não me tivessem humilhado segundo a tua ordenança, ele não poderia contra mim; mas quando me humilhaste por meio da tua ordenança, perseguiram-me ainda mais, e as emissões deles acrescentaram fadiga à minha humilhação. E tiraram uma força de luz de mim, e ainda se puseram de novo a oprimir-me muito, para tirarem toda a luz que [está] em mim. Por causa daqueles em que me lançaram [?],"
+  },
+  {
+   "unidade": "32:14",
+   "original": "ⲙ̅ⲡⲣ̅ⲧⲣⲉⲩⲃⲱⲕ ⲉϩⲣⲁⲓ̈ ⲉⲡⲙⲉϩⲙ̅ⲛ̅ⲧ̅ϣⲟⲙⲧⲉ ⲛ̅ⲁⲓⲱⲛ ⲡⲧⲟⲡⲟⲥ ⲛ̅ⲧⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ · ⲁⲩⲱ ⲙ̅ⲡⲣ̅ⲧⲣⲉⲩⲱⲡ ⲉϩⲟⲩⲛ ⲉⲡⲉⲕⲗⲏⲣⲟⲥ ⲛ̅ⲛⲉⲧⲟⲩⲥⲱⲧϥ̅ ⲙ̅ⲙⲟⲟⲩ · ⲙⲛ̅ⲡⲉⲩⲟⲩⲟⲓ̈ⲛ · ⲁⲩⲱ ⲙ̅ⲡⲣ̅ⲧⲣⲉⲩⲱⲡ ⲉϩⲟⲩⲛ ⲉⲛⲉⲧⲛⲁⲙⲉⲧⲁⲛⲟⲓ̈ ϩⲛ̅ⲟⲩϭⲉⲡⲏ · ⲉⲧⲣⲉⲩϫⲓⲙⲩⲥⲧⲏⲣⲓⲟⲛ ϩⲛ̅ⲟⲩϭⲉⲡⲏ ϩⲙ̅ⲡⲟⲩⲟⲉⲓⲛ · ⲉⲃⲟⲗ ϫⲉⲁⲩϥⲓ ⲡⲁⲟⲩⲟⲉⲓⲛ ⲁⲛⲟⲕ ⲛ̅ϩⲏⲧ · ⲁⲩⲱ ⲁⲧⲁϭⲟⲙ ⲁⲣϫⲉⲓ ⲛ̅ⲱϫⲛ̅ ϩⲣⲁⲓ̈ ⲛ̅ϩⲏⲧ · ⲁⲩⲱ ⲁⲓ̈ϣⲱⲱⲧ ⲙ̅ⲡⲁⲟⲩⲟⲉⲓⲛ · ⲧⲉⲛⲟⲩ ϭⲉ ⲡⲟⲩⲟⲉⲓⲛ ⲉⲧⲛ̅ϩⲏⲧⲕ̅ⲡⲉⲧϣⲟⲟⲡ ⲛⲙ̅ⲙⲁⲓ̈ ϯϩⲩⲙⲛⲉⲩⲉ ⲉⲡⲉⲕⲣⲁⲛ ⲡⲟⲩⲟⲓ̈ⲛ ϩⲛ̅ⲟⲩⲉⲟⲟⲩ · ⲁⲩⲱ ⲡⲁϩⲩⲙⲛⲟⲥ ⲡⲟⲩⲟⲉⲓⲛ ⲙⲁⲣⲉϥⲣⲁⲛⲁⲕ ⲛ̅ⲑⲉ ⲛ̅ⲟⲩⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲉϥⲟⲩⲟⲧⲃ̅ ·",
+   "analise": "ⲙ̅ⲡⲣ̅ⲧⲣⲉⲩⲃⲱⲕ ⲉϩⲣⲁⲓ̈ ⲉⲡⲙⲉϩⲙ̅ⲛ̅ⲧ̅ϣⲟⲙⲧⲉ ⲛ̅ⲁⲓⲱⲛ: não deixes que elas vão para cima, ao décimo terceiro éon. ⲡⲧⲟⲡⲟⲥ ⲛ̅ⲧⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ: aposto, com δικαιοσύνη (Strong 1343, PDF 126: equity, righteousness): o lugar da justiça. ⲁⲩⲱ ⲙ̅ⲡⲣ̅ⲧⲣⲉⲩⲱⲡ ⲉϩⲟⲩⲛ ⲉⲡⲉⲕⲗⲏⲣⲟⲥ: e, ⲱⲡ ⲉϩⲟⲩⲛ (23:8) com κλῆρος (Strong 2819, PDF 265: lot, portion; LSJ arquivo 11, n57881): não deixes que sejam contadas para dentro da porção. ⲛ̅ⲛⲉⲧⲟⲩⲥⲱⲧϥ̅ ⲙ̅ⲙⲟⲟⲩ: relativo, 3ª pl. sem sujeito dito, de ⲥⲱⲧϥ̅ (Azevedo p. 95 / PDF 141: to purify, filter): dos que são purificados. ⲙⲛ̅ⲡⲉⲩⲟⲩⲟⲓ̈ⲛ: e da luz deles. ⲁⲩⲱ ⲙ̅ⲡⲣ̅ⲧⲣⲉⲩⲱⲡ ⲉϩⲟⲩⲛ ⲉⲛⲉⲧⲛⲁⲙⲉⲧⲁⲛⲟⲓ̈ ϩⲛ̅ⲟⲩϭⲉⲡⲏ: e, relativo do futuro do grego μετανοέω (Strong 3340, PDF 303: to think differently, repent) e ϩⲛ̅ⲟⲩϭⲉⲡⲏ (10:20): não deixes que sejam contadas para dentro dos que se arrependerão com pressa. ⲉⲧⲣⲉⲩϫⲓⲙⲩⲥⲧⲏⲣⲓⲟⲛ ϩⲛ̅ⲟⲩϭⲉⲡⲏ ϩⲙ̅ⲡⲟⲩⲟⲉⲓⲛ: para receberem mistério com pressa na luz. ⲉⲃⲟⲗ ϫⲉⲁⲩϥⲓ ⲡⲁⲟⲩⲟⲉⲓⲛ ⲁⲛⲟⲕ ⲛ̅ϩⲏⲧ: com pronome de realce: porque tiraram a minha luz de mim. ⲁⲩⲱ ⲁⲧⲁϭⲟⲙ ⲁⲣϫⲉⲓ ⲛ̅ⲱϫⲛ̅ ϩⲣⲁⲓ̈ ⲛ̅ϩⲏⲧ: e, do grego ἄρχω, começar (Strong 756, PDF 71: to commence), com ⲱϫⲛ̅ (26:2): a minha força começou a acabar em mim. ⲁⲩⲱ ⲁⲓ̈ϣⲱⲱⲧ ⲙ̅ⲡⲁⲟⲩⲟⲉⲓⲛ: e tive falta da minha luz (32:6). ⲧⲉⲛⲟⲩ ϭⲉ ⲡⲟⲩⲟⲉⲓⲛ ⲉⲧⲛ̅ϩⲏⲧⲕ̅: relativa sem verbo: agora, pois, luz que [está] em ti. ⲡⲉⲧϣⲟⲟⲡ ⲛⲙ̅ⲙⲁⲓ̈: relativo com artigo, em aposto: a que está comigo. ϯϩⲩⲙⲛⲉⲩⲉ ⲉⲡⲉⲕⲣⲁⲛ ⲡⲟⲩⲟⲓ̈ⲛ ϩⲛ̅ⲟⲩⲉⲟⲟⲩ: presente, 1ª sing., de ϩⲩⲙⲛⲉⲩⲉ (3:12): canto hinos ao teu nome, luz, em uma glória (2:25). ⲁⲩⲱ ⲡⲁϩⲩⲙⲛⲟⲥ ⲡⲟⲩⲟⲉⲓⲛ ⲙⲁⲣⲉϥⲣⲁⲛⲁⲕ: e, com ὕμνος (Strong 5215, PDF 495: a hymn, religious ode) e jussivo de ⲣ̅-ⲁⲛⲁ⸗ (Azevedo p. 4 / PDF 50: ⲁⲛⲁⲓ, ⲁⲛⲁ⸗, to become pleasing): o meu hino, luz, que ele te agrade. ⲛ̅ⲑⲉ ⲛ̅ⲟⲩⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲉϥⲟⲩⲟⲧⲃ̅: qualitativo de ⲟⲩⲱⲧⲃ̅ (4:12; Azevedo p. 119 / PDF 165: Q, to surpass): como um mistério que supera.",
+   "portugues": "não deixes que elas vão para cima, ao décimo terceiro éon, o lugar da justiça, e não deixes que sejam contadas para dentro da porção dos que são purificados, e da luz deles; e não deixes que sejam contadas para dentro dos que se arrependerão com pressa, para receberem mistério com pressa na luz, porque tiraram a minha luz de mim, e a minha força começou a acabar em mim, e tive falta da minha luz. Agora, pois, luz que [está] em ti, a que está comigo, canto hinos ao teu nome, luz, em uma glória. E o meu hino, luz, que ele te agrade, como um mistério que supera,"
+  },
+  {
+   "unidade": "32:15",
+   "original": "ⲡⲁⲓ̈ ⲉⲧϫⲓ ⲉϩⲟⲩⲛ ⲉⲙⲡⲩⲗⲏ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ ⲡⲁⲓ̈ ⲉⲧⲟⲩⲛⲁϫⲟⲟϥ ⲛ̅ϭⲓⲛⲉⲧⲛⲁⲙⲉⲧⲁⲛⲟⲉⲓ · ⲁⲩⲱ ⲛ̅ⲥⲉⲥⲱⲧϥ̅ ⲙ̅ⲡⲉϥⲟⲩⲟⲉⲓⲛ · ⲧⲉⲛⲟⲩ ϭⲉ ⲙⲁⲣⲉⲛ̅ϩⲩⲗⲏ ⲧⲏⲣⲟⲩ ⲣⲁϣⲉ · ϣⲓⲛⲉ ⲧⲏⲣⲧⲛ̅ ⲛ̅ⲥⲁⲡⲟⲩⲟⲓ̈ⲛ ⲧⲁⲣⲉⲥⲱⲛϩ̅ ⲛ̅ϭⲓⲧϭⲟⲙ ⲛ̅ⲧⲉⲧⲙ̅ⲯⲩⲭⲏ ⲉⲧϩⲛ̅ⲧⲏⲩⲧⲛ̅ · ϫⲉⲁⲡⲟⲩⲟⲉⲓⲛ ⲥⲱⲧⲙ̅ ⲉⲛϩⲩⲗⲏ · ⲁⲩⲱ ⲛϥ̅ⲛⲁⲕⲁ ⲗⲁⲁⲩ ⲁⲛ ⲛ̅ϩⲩⲗⲏ ⲉⲙ̅ⲡϥ̅ⲥⲟⲧϥⲟⲩ · ⲙⲁⲣⲉⲛⲉⲯⲩⲭⲟⲟⲩⲉ ⲙⲛ̅ⲛ̅ϩⲩⲗⲏ .",
+   "analise": "ⲡⲁⲓ̈ ⲉⲧϫⲓ ⲉϩⲟⲩⲛ ⲉⲙⲡⲩⲗⲏ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ: relativo de ϫⲓ ⲉϩⲟⲩⲛ (Azevedo p. 169 / PDF 215: to lead to, introduce to): este que conduz para dentro das portas da luz. ⲡⲁⲓ̈ ⲉⲧⲟⲩⲛⲁϫⲟⲟϥ ⲛ̅ϭⲓⲛⲉⲧⲛⲁⲙⲉⲧⲁⲛⲟⲉⲓ: relativo do futuro, 3ª pl., de ϫⲱ, com o sujeito depois: este que dirão os que se arrependerão. ⲁⲩⲱ ⲛ̅ⲥⲉⲥⲱⲧϥ̅ ⲙ̅ⲡⲉϥⲟⲩⲟⲉⲓⲛ: e, conjuntivo, 3ª pl.: e purificarão a luz dele. ⲧⲉⲛⲟⲩ ϭⲉ ⲙⲁⲣⲉⲛ̅ϩⲩⲗⲏ ⲧⲏⲣⲟⲩ ⲣⲁϣⲉ: jussivo com sujeito nominal: agora, pois, que todas as matérias se alegrem. ϣⲓⲛⲉ ⲧⲏⲣⲧⲛ̅ ⲛ̅ⲥⲁⲡⲟⲩⲟⲓ̈ⲛ: imperativo, com ⲧⲏⲣ⸗ da 2ª pl.: buscai todos a luz. ⲧⲁⲣⲉⲥⲱⲛϩ̅ ⲛ̅ϭⲓⲧϭⲟⲙ ⲛ̅ⲧⲉⲧⲙ̅ⲯⲩⲭⲏ: finalis, 3ª f. sing. (10:25), de ⲱⲛϩ̅ (Azevedo p. 126 / PDF 172: to live, be alive), com possessivo da 2ª pl. e alma no singular: para que viva a força da vossa alma. ⲉⲧϩⲛ̅ⲧⲏⲩⲧⲛ̅: relativa, na forma do impresso: que [está] em vós. ϫⲉⲁⲡⲟⲩⲟⲉⲓⲛ ⲥⲱⲧⲙ̅ ⲉⲛϩⲩⲗⲏ: porque a luz ouviu as matérias. ⲁⲩⲱ ⲛϥ̅ⲛⲁⲕⲁ ⲗⲁⲁⲩ ⲁⲛ ⲛ̅ϩⲩⲗⲏ: e, futuro negativo, 3ª m. sing., de ⲕⲱ, deixar (6:12): não deixará matéria nenhuma. ⲉⲙ̅ⲡϥ̅ⲥⲟⲧϥⲟⲩ: circunstancial do perfeito negativo, com objeto da 3ª pl.: não a tendo purificado. ⲙⲁⲣⲉⲛⲉⲯⲩⲭⲟⲟⲩⲉ ⲙⲛ̅ⲛ̅ϩⲩⲗⲏ: jussivo com sujeito nominal; o verbo vem em 32:16: que as almas e as matérias.",
+   "portugues": "este que conduz para dentro das portas da luz, este que dirão os que se arrependerão, e purificarão a luz dele. Agora, pois, que todas as matérias se alegrem; buscai todos a luz, para que viva a força da vossa alma que [está] em vós, porque a luz ouviu as matérias, e não deixará matéria nenhuma, não a tendo purificado. Que as almas e as matérias"
+  },
+  {
+   "unidade": "32:16",
+   "original": "ⲥⲙⲟⲩ ⲉⲡϫⲟⲉⲓⲥ ⲛ̅ⲁⲓⲱⲛ ⲧⲏⲣⲟⲩ · ⲙⲛ̅ⲛ̅ϩⲩⲗⲏ . ⲙⲛ̅ⲛⲉⲧⲛ̅ϩⲏⲧⲟⲩ ⲧⲏⲣⲟⲩ · ϫⲉⲡⲛⲟⲩⲧⲉ ⲛⲁⲛⲟⲩϩⲙ̅ ⲛ̅ⲧⲉⲩⲯⲩⲭⲏ ⲉⲃⲟⲗ ϩⲛ̅ϩⲩⲗⲏ ⲛⲓⲙ · ⲁⲩⲱ ⲥⲉⲛⲁⲥⲟⲃⲧⲉ ⲛ̅ⲟⲩⲡⲟⲗⲓⲥ ϩⲣⲁⲓ̈ ϩⲙ̅ⲡⲟⲩⲟⲉⲓⲛ · ⲁⲩⲱ ⲛⲉⲯⲩⲭⲟⲟⲩⲉ ⲧⲏⲣⲟⲩ ⲉⲧⲛⲁⲛⲟⲩϩⲙ̅ · ⲥⲉⲛⲁⲟⲩⲱϩ ϩⲛ̅ⲧⲡⲟⲗⲓⲥ ⲉⲧⲙ̅ⲙⲁⲩ . ⲛ̅ⲥⲉⲕⲗⲏⲣⲟⲛⲟⲙⲓ ⲙ̅ⲙⲟⲥ ⲁⲩⲱ ⲧⲉⲯⲩⲭⲏ ⲛ̅ⲛⲉⲧⲛⲁϫⲓⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲥⲛⲁϣⲱⲡⲉ ϩⲙ̅ⲡⲧⲟⲡⲟⲥ ⲉⲧⲙ̅ⲙⲁⲩ · ⲁⲩⲱ ⲛⲉⲛⲧⲁⲩϫⲓ ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ϩⲙ̅ⲡⲉϥⲣⲁⲛ ⲥⲉⲛⲁϣⲱⲡⲉ ⲛ̅ϩⲏⲧⲥ̅ :",
+   "analise": "ⲥⲙⲟⲩ ⲉⲡϫⲟⲉⲓⲥ ⲛ̅ⲁⲓⲱⲛ ⲧⲏⲣⲟⲩ: verbo do jussivo de 32:15, ⲥⲙⲟⲩ ⲉ (Azevedo p. 89 / PDF 135: to bless; blessing, praise): bendigam o senhor de todos os éons. ⲙⲛ̅ⲛ̅ϩⲩⲗⲏ ⲙⲛ̅ⲛⲉⲧⲛ̅ϩⲏⲧⲟⲩ ⲧⲏⲣⲟⲩ: dois ⲙⲛ̅: e as matérias, e todos os que [estão] nelas. ϫⲉⲡⲛⲟⲩⲧⲉ ⲛⲁⲛⲟⲩϩⲙ̅ ⲛ̅ⲧⲉⲩⲯⲩⲭⲏ ⲉⲃⲟⲗ ϩⲛ̅ϩⲩⲗⲏ ⲛⲓⲙ: futuro com sujeito nominal, ⲛⲟⲩⲧⲉ no singular, com artigo, e alma no singular com possessivo da 3ª pl.: porque Deus salvará a alma deles de toda matéria. ⲁⲩⲱ ⲥⲉⲛⲁⲥⲟⲃⲧⲉ ⲛ̅ⲟⲩⲡⲟⲗⲓⲥ ϩⲣⲁⲓ̈ ϩⲙ̅ⲡⲟⲩⲟⲉⲓⲛ: e, futuro, 3ª pl., de ⲥⲟⲃⲧⲉ (7:20; Azevedo p. 89 / PDF 135: to prepare), com πόλις (Strong 4172, PDF 387: a town): prepararão uma cidade na luz. ⲁⲩⲱ ⲛⲉⲯⲩⲭⲟⲟⲩⲉ ⲧⲏⲣⲟⲩ ⲉⲧⲛⲁⲛⲟⲩϩⲙ̅: e todas as almas que serão salvas. ⲥⲉⲛⲁⲟⲩⲱϩ ϩⲛ̅ⲧⲡⲟⲗⲓⲥ ⲉⲧⲙ̅ⲙⲁⲩ: futuro, 3ª pl., de ⲟⲩⲱϩ, habitar (Azevedo p. 120 / PDF 166: to put; dwell): habitarão naquela cidade. ⲛ̅ⲥⲉⲕⲗⲏⲣⲟⲛⲟⲙⲓ ⲙ̅ⲙⲟⲥ: conjuntivo, 3ª pl., do grego κληρονομέω (Strong 2816, PDF 264: to be an heir to, inherit): e a herdarão. ⲁⲩⲱ ⲧⲉⲯⲩⲭⲏ ⲛ̅ⲛⲉⲧⲛⲁϫⲓⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲥⲛⲁϣⲱⲡⲉ ϩⲙ̅ⲡⲧⲟⲡⲟⲥ ⲉⲧⲙ̅ⲙⲁⲩ: e, futuro, 3ª f. sing.: a alma dos que receberão mistério estará naquele lugar. ⲁⲩⲱ ⲛⲉⲛⲧⲁⲩϫⲓ ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ϩⲙ̅ⲡⲉϥⲣⲁⲛ: e, relativo do perfeito, com ⲣⲁⲛ (Azevedo p. 77 / PDF 123: name) e possessivo da 3ª m. sing., na forma do impresso: os que receberam mistério no nome dele. ⲥⲉⲛⲁϣⲱⲡⲉ ⲛ̅ϩⲏⲧⲥ̅: futuro, 3ª pl., com pronome f. sing.: estarão nela.",
+   "portugues": "bendigam o senhor de todos os éons, e as matérias, e todos os que [estão] nelas, porque Deus salvará a alma deles de toda matéria. E prepararão uma cidade na luz, e todas as almas que serão salvas habitarão naquela cidade e a herdarão. E a alma dos que receberão mistério estará naquele lugar, e os que receberam mistério no nome dele estarão nela."
+  }
+ ],
+ "trocas": [
+  {
+   "ref": "32:5",
+   "esqueleto": "ⲉⲧⲁⲓⲛⲁϩⲧⲉ",
+   "trabalho": "ⲉⲛⲧⲁⲓ̈ⲛⲁϩⲧⲉ",
+   "onde": "Schmidt p. 47, l. 17 (PDF 114), ampliada",
+   "motivo": "O impresso tem ⲉⲛⲧⲁⲓ̈-, relativo do perfeito, como em 32:1: em que confiei. A fonte digital perdeu o ⲛ. Sem lema no aparato.",
+   "recebida": "ⲉ̅ⲧⲁⲓ̈ⲛⲁϩⲧⲉ"
+  },
+  {
+   "ref": "32:8",
+   "esqueleto": "ⲉⲉⲓⲛⲁϩⲙⲉⲧ",
+   "trabalho": "ⲉⲉⲓ̅ ⲉⲛⲁϩⲙⲉⲧ",
+   "onde": "Schmidt p. 49, l. 4 (PDF 118), ampliada",
+   "motivo": "O impresso tem a preposição ⲉ diante de ⲛⲁϩⲙⲉⲧ: vir salvar-me. A fonte digital a perdeu. Sem lema no aparato.",
+   "recebida": "ⲉⲉⲓ̅ⲛⲁϩⲙⲉⲧ"
+  },
+  {
+   "ref": "32:10",
+   "esqueleto": "ⲥⲁⲃⲟⲗ",
+   "trabalho": "ⲛ̅ⲥⲁⲃⲟⲗ",
+   "onde": "Schmidt p. 49, l. 16 (PDF 118), ampliada",
+   "motivo": "O impresso tem ⲛ̅ⲥⲁⲃⲟⲗ, a forma do dicionário e de 26:5: para longe de. Sem lema no aparato.",
+   "recebida": "ⲥⲁⲃⲟⲗ"
+  },
+  {
+   "ref": "32:11",
+   "esqueleto": "ⲛⲟⲩⲉ ⲛⲧⲁⲕⲁⲕⲉ",
+   "trabalho": "ⲛ̅ⲟⲩⲕⲁⲕⲉ",
+   "onde": "Schmidt p. 50, l. 3 (PDF 120), ampliada",
+   "motivo": "O impresso tem ⲛ̅ⲟⲩⲕⲁⲕⲉ, uma escuridão, paralelo a ⲛ̅ⲟⲩϩⲩⲗⲏ, uma matéria. A forma recebida não dá palavra. Sem lema no aparato.",
+   "recebida": "ⲛ̅ⲟⲩⲉ ⲛⲧⲁⲕⲁⲕⲉ"
+  },
+  {
+   "ref": "32:15",
+   "esqueleto": "ⲉⲧⲛϩⲛⲧⲏⲩⲧⲛ",
+   "trabalho": "ⲉⲧϩⲛ̅ⲧⲏⲩⲧⲛ̅",
+   "onde": "Schmidt p. 51, l. 21 (PDF 122), ampliada",
+   "motivo": "O impresso tem ⲉⲧϩⲛ̅-. Aparato da linha 21: o manuscrito tem ⲉⲧⲛ̅ϩⲛ̅, com o primeiro ⲛ riscado. A troca segue a correção do próprio manuscrito.",
+   "recebida": "ⲉⲧⲛ̇̅ϩⲛ̅ⲧⲏⲩⲧⲛ̅"
+  },
+  {
+   "ref": "32:16",
+   "esqueleto": "ϩⲙⲛⲉϥⲣⲁⲛ",
+   "trabalho": "ϩⲙ̅ⲡⲉϥⲣⲁⲛ",
+   "onde": "Schmidt p. 52, l. 7 (PDF 124), ampliada",
+   "motivo": "O impresso tem ϩⲙ̅ⲡⲉϥⲣⲁⲛ, no nome dele. O ϩⲙ̅ da fonte digital, com ⲙ, já pede o ⲡ do artigo singular. Sem lema no aparato.",
+   "recebida": "ϩⲙ̅ⲛⲉϥⲣⲁⲛ"
+  }
+ ],
+ "diferencas": [
+  "32:2: aparato da linha 7 da p. 47: o manuscrito e a fonte digital têm ⲉⲛⲙⲉⲣⲟⲥ; Schmidt manda ler ⲉⲙⲙⲉⲣⲟⲥ. É a mesma palavra: para as partes.",
+  "32:5: aparato da linha 20 da p. 47: o manuscrito e a fonte digital têm ⲉⲡⲉⲑⲟⲟⲩ; Schmidt manda ler ⲙ̅ⲡⲉⲑⲟⲟⲩ. O sentido, nada de mal, é o mesmo.",
+  "32:6: aparato da linha 12 da p. 48: o manuscrito e a fonte digital têm ⲛⲟϭ; Schmidt manda ler ⲛ̅ⲛⲟϭ, grandes. O sentido não muda.",
+  "32:7: aparato da linha 25 da p. 48: o manuscrito e a fonte digital têm ⲛⲉⲧⲧⲁϩⲉ; Schmidt manda ler ⲛⲉⲧⲁϩⲉ, os que permanecem, como em 30:9. A tradução segue essa leitura; a letra repetida fica como está na fonte.",
+  "32:9: a fonte digital e o impresso têm ⲛ̅ϩⲁ ⲙ̅ⲙⲟⲩⲓ̈ (p. 49, l. 10); nas outras vezes, ⲛ̅ϩⲟ, de face. É a mesma expressão.",
+  "32:10: aparato da linha 14 da p. 49: o manuscrito e a fonte digital têm ⲛ̅ⲙⲛ̅ⲧⲛⲁⲏⲧ; Schmidt manda ler ⲛ̅ⲧⲙⲛ̅ⲧⲛⲁⲏⲧ, com o artigo: da misericórdia.",
+  "32:10: a fonte digital tem ⲙ̅ⲛⲫⲱϣ; o impresso, ⲙⲛ̅ⲫⲱϣ. Só o lugar do traço muda.",
+  "32:11, 32:12 e 32:13: a fonte digital tem ⲁⲩⲑⲁⲧⲏⲥ, com ⲧ; o impresso, ⲁⲩⲑⲁⲇⲏⲥ (p. 50, l. 8, 11 e 20). É o mesmo nome, como em 31:2.",
+  "32:14: na segunda vez, a fonte digital tem ϩⲛ̅ⲟⲩϭⲉⲡⲏ; o impresso, ϩⲛ̅ⲟⲩϭⲡⲏ (p. 51, l. 9). É a mesma expressão, com pressa.",
+  "O capítulo teve seis trocas, das quais quatro são letras perdidas ou a mais na fonte digital. Por isso foi relido inteiro contra o impresso, palavra por palavra, antes da tradução.",
+  "Schmidt numera os versículos deste hino, de 1 a 36, na margem do impresso; a fonte digital não traz esses números, e a referência aqui é a da frase.",
+  "Pontos, apóstrofos, traços por cima das letras e divisão das palavras: diferem como no capítulo 1 (convenções de edição); fica a fonte digital. A pontuação do português é da tradução.",
+  "Marcas de página do códice: pelo impresso, a segunda coluna da página ⲙⲉ começa na p. 47, l. 12; a página ⲙⲋ, na p. 48, l. 1, e a sua segunda coluna, na l. 16; a página ⲙⲍ, na p. 49, l. 8, e a segunda coluna, na l. 25; a página ⲙⲏ, na p. 50, l. 16, e a segunda coluna, na p. 51, l. 4; a página ⲙⲑ, na p. 51, l. 18, e a segunda coluna, na p. 52, l. 6. As marcas {AQ} da fonte digital são aproximadas.",
+  "Não conferido: se cada diferença vem da edição de Petermann (1851), da cópia do Marcion Project ou de emenda de Schmidt. Petermann não foi aberto."
+ ],
+ "notas": [
+  {
+   "id": "PS32-N01",
+   "frases": "32:1",
+   "texto": "Arrependimento. A palavra grega μετάνοια é mudança de pensamento. No Evangelho de Tomé o verbo da mesma família já ficou como arrepender-se (38,31). Aqui o arrependimento é também um texto que se diz: em 33:1 a fonte o chama de hino."
+  },
+  {
+   "id": "PS32-N02",
+   "frases": "32:1",
+   "texto": "Crer e confiar. A fonte usa dois verbos para a mesma relação com a luz: o grego πιστεύω, que ficou crer, e o copta ⲛⲁϩⲧⲉ, que ficou confiar (32:5). O nome Pistis, fé, é da família do primeiro."
+  },
+  {
+   "id": "PS32-N03",
+   "frases": "32:1",
+   "texto": "Luz é masculina em copta, e a fala se dirige a ela como a um tu masculino. Ele e dele, neste capítulo, muitas vezes são a luz; em português ficaram ela e dela."
+  },
+  {
+   "id": "PS32-N04",
+   "frases": "32:4",
+   "texto": "Fiquei oprimida em todas as emissões. A preposição é em: no meio delas ou por causa delas."
+  },
+  {
+   "id": "PS32-N05",
+   "frases": "32:5",
+   "texto": "Não subiu da escuridão. A preposição serve para em e para de: a voz ficou na escuridão ou não saiu dela."
+  },
+  {
+   "id": "PS32-N06",
+   "frases": "32:5",
+   "texto": "Alegrando-se de mim. O verbo é alegrar-se e, conforme o dicionário, também zombar. A frase diz que se alegravam à custa dela."
+  },
+  {
+   "id": "PS32-N07",
+   "frases": "32:6",
+   "texto": "Na minha simplicidade. Ao pé da letra, coração aberto, solto: sem malícia. Pensando que é a ti que pertence: o texto põe o peso em a ti."
+  },
+  {
+   "id": "PS32-N08",
+   "frases": "32:6",
+   "texto": "Não deixes que eu tenha falta. O verbo é cortar e também faltar, ter falta. Na segunda vez diz de quê: da minha luz."
+  },
+  {
+   "id": "PS32-N09",
+   "frases": "32:6",
+   "texto": "Por causa da tua ocasião. A palavra grega ἀφορμή é ponto de partida, ocasião, pretexto. Mais abaixo, por causa do motivo da tua luz tem a palavra copta que em 20:4 ficou pretexto [?]; ali o sentido era incerto, e aqui motivo serve sem dificuldade. As duas frases dizem que foi pela luz que ela sofreu."
+  },
+  {
+   "id": "PS32-N10",
+   "frases": "32:6",
+   "texto": "Tive zelo pela tua morada. O verbo serve para ciúme, inveja e zelo. A palavra volta em 33:8 como o zelo da tua casa."
+  },
+  {
+   "id": "PS32-N11",
+   "frases": "32:6",
+   "texto": "Não obedeceu ao teu comando de emitir. O teu é da luz, com quem ela fala. Em 30:5 a fonte já tinha dito que o Authades desobedeceu, não emitindo todo o purificado da sua força."
+  },
+  {
+   "id": "PS32-N12",
+   "frases": "32:9",
+   "texto": "Deus Authades. A fonte põe a palavra deus como qualidade do Authades: o Authades que é deus. Fica com minúscula, por ser um dos deuses dos éons, e não o Deus de 32:16."
+  },
+  {
+   "id": "PS32-N13",
+   "frases": "32:9",
+   "texto": "Afunde nela. O pronome, masculino em copta, aponta para a escuridão, e não para a matéria."
+  },
+  {
+   "id": "PS32-N14",
+   "frases": "32:10; 32:13",
+   "texto": "Os que me lançaram [?]. O verbo está escrito ϫⲟ, e o dicionário tem dois iguais: semear, plantar, e gastar, enviar, lançar. A tradução seguiu o segundo. Com o primeiro seria os que me semearam em todos estes males. A dúvida vale para as duas frases (REVISAO-PENDENTE.md)."
+  },
+  {
+   "id": "PS32-N15",
+   "frases": "32:11",
+   "texto": "Olhei à espera de. A expressão copta é olhar para a frente de alguém, isto é, esperar por ele. Na frase seguinte a fonte repete o verbo olhar, com o mesmo sentido, sem dizer de novo que ela esperava; por isso à espera de vai entre colchetes."
+  },
+  {
+   "id": "PS32-N16",
+   "frases": "32:11",
+   "texto": "Deram-me uma escuridão. Deram, sem sujeito dito, aqui e na frase seguinte."
+  },
+  {
+   "id": "PS32-N17",
+   "frases": "32:12",
+   "texto": "Que se tornem para elas uma cilada. O que se torna cilada são a escuridão e a matéria de 32:11; elas são as emissões do Authades. Ali dentro: a fonte diz para dentro delas, da escuridão e da matéria."
+  },
+  {
+   "id": "PS32-N18",
+   "frases": "32:12",
+   "texto": "Retribui-lhes. O verbo pode ser também afastar."
+  },
+  {
+   "id": "PS32-N19",
+   "frases": "32:13",
+   "texto": "A vingança delas. É a vingança que lhes cabe, a que é contra elas. O possessivo copta não diz mais do que isso."
+  },
+  {
+   "id": "PS32-N20",
+   "frases": "32:13",
+   "texto": "É um arrogante. É a mesma palavra que dá nome ao Authades (29:3), agora com o artigo um: aqui ela qualifica, e por isso foi traduzida."
+  },
+  {
+   "id": "PS32-N21",
+   "frases": "32:13",
+   "texto": "As emissões deles. No meio da frase o possessivo passa para o plural sem dizer de quem. Pode ser dos arcontes, ou de todos os que a perseguiram. A tradução não escolhe."
+  },
+  {
+   "id": "PS32-N22",
+   "frases": "32:13",
+   "texto": "Por causa daqueles em que me lançaram. Pela frase de 32:10, aqueles são os males. A fonte digital põe estas palavras no fim de 32:13; podem ligar-se ao que vem antes ou ao que vem depois."
+  },
+  {
+   "id": "PS32-N23",
+   "frases": "32:14",
+   "texto": "A luz que [está] em ti, a que está comigo. A fonte junta as duas expressões sem ligação. Outra leitura: luz, em ti está o que está comigo. Um pouco antes, e da luz deles pode ligar-se à porção, como na tradução, ou à purificação: os que são purificados, e com eles a luz deles."
+  },
+  {
+   "id": "PS32-N24",
+   "frases": "32:14",
+   "texto": "Que supera. O verbo não diz o que o mistério supera. Em 4:12, com o complemento, ficou superar."
+  },
+  {
+   "id": "PS32-N25",
+   "frases": "32:15",
+   "texto": "A luz dele. O pronome é masculino: pode ser do mistério ou do hino. A fonte não diz."
+  },
+  {
+   "id": "PS32-N26",
+   "frases": "32:16",
+   "texto": "E as matérias, e todos os que [estão] nelas. As matérias já estavam no começo da frase, em 32:15. Podem ser parte dos que bendizem, retomada, ou parte daquilo de que ele é senhor. A ambiguidade foi mantida."
+  },
+  {
+   "id": "PS32-N27",
+   "frases": "32:16",
+   "texto": "Deus. É a palavra copta comum para deus, no singular e com artigo, como em 49,30 do Evangelho de Tomé, em que Walber escolheu a maiúscula (F129). Ele escolheu o mesmo para a Pistis Sophia (F135). Deus Authades, o deus delas (32:13) e um deus de proteção (36:12) ficam com minúscula."
+  },
+  {
+   "id": "PS32-N28",
+   "frases": "32:16",
+   "texto": "No nome dele; estarão nela. Dele pode ser de Deus ou da luz, que é masculina em copta. Nela é feminino em copta: a cidade; a palavra feminina mais próxima, porém, é alma."
+  }
+ ],
+ "termos_novos": [
+  "arrependimento (ⲙⲉⲧⲁⲛⲟⲓⲁ)",
+  "confiar (ⲛⲁϩⲧⲉ)",
+  "auxílio, auxiliar (ⲃⲟⲏⲑⲓⲁ, ⲃⲟⲏⲑⲓ)",
+  "violência (ϫⲓⲛϭⲟⲛⲥ̅)",
+  "simplicidade (ⲙⲛ̅ⲧⲃⲁⲗ-ϩⲏⲧ)",
+  "ter falta (ϣⲱⲱⲧ)",
+  "ocasião (ⲁⲫⲟⲣⲙⲏ)",
+  "vergonha (ϣⲓⲡⲉ); cobrir (ϩⲱⲃⲥ̅)",
+  "tornar-se estranho (ⲣ̅-ϣⲙ̅ⲙⲟ)",
+  "zelo, ter zelo (ⲕⲱϩ)",
+  "morada (ⲙⲁ ⲛ̅ϣⲱⲡⲉ)",
+  "zombar (ⲕⲱⲙϣ̅); escarnecer (ⲥⲕⲱⲡⲧⲉ)",
+  "piedade (ⲛⲁ); misericórdia (ⲙⲛ̅ⲧⲛⲁⲏⲧ)",
+  "afundar (ⲱⲙⲥ̅)",
+  "angústia, estar angustiado (ϩⲱϣ, ϩⲏϣ)",
+  "tropeçar (ⲥⲕⲁⲛⲇⲁⲗⲓⲍⲉ)",
+  "julgamento (ϩⲁⲡ); vingança (ϫⲓ-ⲕⲃⲁ)",
+  "ímpio (ⲁⲥⲉⲃⲏⲥ)",
+  "humilhar, humilhação (ⲑⲃ̅ⲃⲓⲟ)",
+  "justiça (ⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ)",
+  "porção (ⲕⲗⲏⲣⲟⲥ); herdar (ⲕⲗⲏⲣⲟⲛⲟⲙⲓ)",
+  "hino (ϩⲩⲙⲛⲟⲥ)",
+  "agradar (ⲣ̅-ⲁⲛⲁ⸗)",
+  "bendizer (ⲥⲙⲟⲩ)",
+  "Deus (ⲡⲛⲟⲩⲧⲉ, no singular)"
+ ],
+ "contagem": {
+  "ⲁⲩⲱ": 56,
+  "ⲟⲩⲇⲉ": 0,
+  "ⲁⲗⲗⲁ": 2,
+  "e": 70,
+  "nem": 0,
+  "mas": 2
+ }
+}

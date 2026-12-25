@@ -19,3 +19,14 @@ __pycache__/
 
 # Pasta do site montada por ferramentas/leitura-fluida/publicar.mjs (F102)
 site/
+
+# Imagens de paginas de edicoes e dicionarios renderizadas para conferencia, mantidas apenas localmente
+05-traducao/**/_trabalho/img/
+# Traducao inglesa antiga que vem dentro do corpus copta, extraida so para conferir omissoes
+05-traducao/**/_trabalho/fonte/*-ingles-da-fonte.txt
+
+# Lexico Liddell-Scott-Jones do Perseus (284 MB), mantido apenas localmente; o FONTE.md entra
+03-dicionarios/lsj-perseus/*.xml
+
+# Texto extraido (OCR) da gramatica de Steindorff, mantido apenas localmente
+03-dicionarios/steindorff-koptische-grammatik-1904/*_djvu.txt

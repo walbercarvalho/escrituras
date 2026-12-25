@@ -1,0 +1,48 @@
+# Pistis Sophia, capítulo 17: rascunho de trabalho (português, análise, notas, trocas).
+# O copta de cada frase vem de fonte/cap-017.txt; montar.py junta tudo em pistis-sophia-017-dados.json.
+# Marcas: "=== ref" abre a frase; "PT:" português; "AN:" análise; "%%%" troca F37; "+++" diferença não trocada;
+# "### id | frases | texto" nota; "***" termo novo.
+
+=== 17:1
+PT: Estas [coisas], pois, quando as disse aos seus discípulos, disse-lhes: Aquele que tem ouvidos para ouvir, que ouça.
+AN: ⲛⲁⲓ̈ ϭⲉ ⲛ̅ⲧⲉⲣⲉϥϫⲟⲟⲩ: estas, pois, oração de tempo, 3ª m. sing., de ϫⲱ, dizer, com objeto da 3ª pl.: quando as disse. ⲉⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ: aos seus discípulos. ⲡⲉϫⲁϥ ⲛⲁⲩ: disse-lhes. ⲡⲉⲧⲉⲟⲩⲛ̅ⲙⲁⲁϫⲉ ⲙ̅ⲙⲟϥ: ao pé da letra, aquele em que há ouvido (Azevedo p. 44 / PDF 90: ear), sem artigo. ⲉⲥⲱⲧⲙ̅: para ouvir. ⲙⲁⲣⲉϥⲥⲱⲧⲙ̅: jussivo, 3ª m. sing.: que ouça.
+
+=== 17:2
+PT: Aconteceu, pois, quando Mariham (Maria) ouviu estas palavras, dizendo-as o salvador, olhou com espanto para fora, no ar, pelo tempo de uma hora.
+AN: ⲁⲥϣⲱⲡⲉ ϭⲉ ⲛ̅ⲧⲉⲣⲉⲙⲁⲣⲓϩⲁⲙ ⲥⲱⲧⲙ̅ ⲉⲛⲉⲓ̈ϣⲁϫⲉ: aconteceu, pois, quando Mariham ouviu estas palavras. ⲉϥϫⲱ ⲙ̅ⲙⲟⲟⲩ ⲛ̅ϭⲓⲡⲥⲱⲧⲏⲣ: circunstancial, 3ª m. sing., com sujeito depois: dizendo-as o salvador. ⲁⲥⲉⲓⲱⲣⲙ̅ ⲉⲃⲟⲗ: perfeito I, 3ª f. sing., de ⲉⲓⲱⲣⲙ̅ (Azevedo p. 28 / PDF 74: to look with surprise, with astonishment), com ⲉⲃⲟⲗ, para fora: olhou com espanto para fora. ϩⲙ̅ⲡⲁⲏⲣ: no ar (ἀήρ; Strong 109, PDF 11; LSJ arquivo 1, n1872). ⲙ̅ⲡⲛⲁⲩ ⲛ̅ⲟⲩⲟⲩⲛⲟⲩ: no tempo de uma hora (Azevedo p. 58 / PDF 104: ⲛⲁⲩ, time, hour; p. 115 / PDF 161: ⲟⲩⲛⲟⲩ, hour, moment).
+
+=== 17:3
+PT: Disse: Meu senhor, comanda-me que eu fale com franqueza.
+AN: ⲡⲉϫⲁⲥ: disse, 3ª f. sing. ⲡⲁϫⲟⲉⲓⲥ: meu senhor, com o possessivo da 1ª sing. ⲕⲉⲗⲉⲩⲉ ⲛⲁⲓ̈: imperativo do grego κελεύω (8:8): comanda-me. ⲛ̅ⲧⲁϣⲁϫⲉ: conjuntivo, 1ª sing.: que eu fale. ϩⲛ̅ⲟⲩⲡⲁⲣϩⲏⲥⲓⲁ: com franqueza (6:7).
+
+=== 17:4
+PT: Respondeu Iesous (ⲓ̅ⲥ̅, Jesus), o misericordioso; disse a Mariham: Mariham, a bem-aventurada, esta que consumarei em todos os mistérios dos da altura,
+AN: Ⲍ: sinal de parágrafo, sem tradução. ⲁϥⲟⲩⲱϣⲃ̅ ⲛ̅ϭⲓⲓ̅ⲥ̅ ⲡⲛⲁⲏⲧ: respondeu Iesous, o misericordioso (6:6). ⲡⲉϫⲁϥ ⲙ̅ⲙⲁⲣⲓϩⲁⲙ: disse a Mariham. ⲙⲁⲣⲓϩⲁⲙ ⲧⲙⲁⲕⲁⲣⲓⲁ: Mariham, a bem-aventurada, com o feminino grego μακαρία e artigo. ⲧⲁⲓ̈ ⲉⲓ̈ⲛⲁϫⲟⲕⲥ̅ ⲉⲃⲟⲗ: demonstrativo feminino com o futuro, 1ª sing., de ϫⲱⲕ ⲉⲃⲟⲗ, consumar, com objeto da 3ª f. sing.: esta que consumarei. ϩⲛ̅ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲧⲏⲣⲟⲩ ⲛ̅ⲧⲉⲛⲁⲡϫⲓⲥⲉ: em todos os mistérios dos da altura (ⲛⲁ-, os de; 10:2).
+
+=== 17:5
+PT: fala com franqueza, porque és tu aquela cujo coração [está] direito para dentro do reino dos céus, mais do que todos os teus irmãos.
+AN: ϣⲁϫⲉ ϩⲛ̅ⲟⲩⲡⲁⲣϩⲏⲥⲓⲁ: imperativo: fala com franqueza. ϫⲉⲛ̅ⲧⲟ, forma de trabalho: porque, com o pronome da 2ª f. sing.: porque tu. ⲧⲉⲧⲉⲣⲉⲡⲉⲥϩⲏⲧ: cópula feminina e relativo: és aquela cujo coração. ⲥⲟⲩⲧⲱⲛ: qualitativo de ⲥⲟⲟⲩⲧⲛ̅ (Azevedo p. 91 / PDF 137: to make straight, straighten; to be right): está direito. ⲉϩⲟⲩⲛ ⲉⲧⲙⲛ̅ⲧⲉⲣⲟ ⲛ̅ⲙ̅ⲡⲏⲩⲉ: para dentro do reino dos céus (Azevedo p. 80 / PDF 126, no glossário). ⲛ̅ϩⲟⲩⲟ ⲉⲛⲟⲩⲥⲛⲏⲩ ⲧⲏⲣⲟⲩ: mais do que todos os teus irmãos, possessivo da 2ª f. sing.
+
+# Trocas F37: ref | esqueleto da forma recebida (letras sem traços) | forma de trabalho | onde está no impresso | motivo
+%%% 17:5 | ⲛⲧⲟ | ϫⲉⲛ̅ⲧⲟ | Schmidt p. 26, l. 19 (PDF 72), linha ampliada; o aparato da página não registra a palavra | O impresso tem ϩⲛ̅ ⲟⲩⲡⲁⲣϩⲏⲥⲓⲁ ϫⲉ ⲛ̅ⲧⲟ. A fonte digital pula ϫⲉ, porque, e a frase fica sem ligação.
+
+# Diferenças entre a fonte digital e Schmidt que não viraram troca
++++ Pontos, apóstrofos, traços por cima das letras e divisão das palavras: diferem como no capítulo 1 (convenções de edição); fica a fonte digital. A pontuação do português é da tradução.
++++ Marcas de página do códice: pelo impresso, a segunda coluna da página ⲕⲉ começa em 17:4, depois de ⲛ̅ⲧⲉ (p. 26, l. 18). A marca {AQ} da fonte digital é aproximada.
++++ Não conferido: se cada diferença vem da edição de Petermann (1851), da cópia do Marcion Project ou de emenda de Schmidt. Petermann não foi aberto.
+
+# Notas
+### PS17-N01 | 17:1 | Aquele que tem ouvidos para ouvir, que ouça. O copta diz, ao pé da letra, aquele em que há ouvido; ouvido vem sem artigo, e o português usa o plural, como no Evangelho de Tomé (34,2-3; 37,18-19). Quem fala é Iesous, que contava aos discípulos o que aconteceu nos capítulos 7 a 16.
+### PS17-N02 | 17:2-4 | Mariham. ⲙⲁⲣⲓϩⲁⲙ é a forma copta de Μαριάμ, Maria, do hebraico (Abbott-Smith p. 278 / PDF 292). Nos capítulos 19 a 21 a mesma mulher é chamada ora Mariham, ora Maria (ⲙⲁⲣⲓⲁ), e a tradução guarda cada forma onde ela aparece. O texto não diz qual Maria é. Em 8:2, a mãe de Iesous é chamada Maria (ⲙⲁⲣⲓⲁ).
+### PS17-N03 | 17:2 | Olhou com espanto para fora, no ar. ⲉⲓⲱⲣⲙ̅ é olhar com surpresa, com espanto (Azevedo p. 28 / PDF 74); ⲉⲃⲟⲗ, para fora, dá a ideia do olhar perdido ao longe. No ar, e não para o ar: o copta tem ϩⲛ̅, em. Pelo tempo de uma hora: ⲛⲁⲩ foi traduzido momento até aqui; com hora, momento de uma hora não se entende, e a tradução usa tempo. ⲟⲩⲛⲟⲩ é hora, e também momento, instante.
+### PS17-N04 | 17:4 | Esta que consumarei. ϫⲱⲕ ⲉⲃⲟⲗ é levar até o fim, completar; dito de pessoa, como em 9:1 (eu vos consumarei). O verbo não traz a marca comum do relativo, e a frase pode ser lida também como eu a consumarei. Dos da altura: ⲛⲁ- é os de, seres ou coisas (em 6:9, as [coisas] da altura).
+### PS17-N05 | 17:5 | Coração direito para dentro do reino dos céus. ⲥⲟⲩⲧⲱⲛ é estar reto, direito, esticado para um lado; ⲉϩⲟⲩⲛ ⲉ é para dentro de. A imagem é a do coração que aponta para o reino. Em 18:22 a frase volta com outro verbo (PS18-N14). Texto: porque está no impresso e falta na fonte digital (troca registrada).
+
+# Termos novos
+*** Mariham (ⲙⲁⲣⲓϩⲁⲙ)
+*** ouvido (ⲙⲁⲁϫⲉ)
+*** olhar com espanto (ⲉⲓⲱⲣⲙ̅)
+*** ar (ⲁⲏⲣ)
+*** direito (ⲥⲟⲩⲧⲱⲛ)
+*** reino dos céus (ⲙⲛ̅ⲧⲉⲣⲟ ⲛ̅ⲙ̅ⲡⲏⲩⲉ)
+*** irmão (ⲥⲟⲛ)

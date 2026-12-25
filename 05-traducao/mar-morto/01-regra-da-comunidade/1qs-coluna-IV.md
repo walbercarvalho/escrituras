@@ -218,7 +218,7 @@ A releitura comparada corrigiu na ira da indignação de El [com] vinganças par
 
 **N13 | IV,15-17.25**
 
-[?] בד בבד fica uma ao lado da outra em IV,16 e IV,25. Klein, בד, p. 63 / PDF 79, documenta parte/porção e a família de separação, mas não decide esta fórmula em 1QS. O apoio lê partes iguais. A forma em uso não afirma igualdade de força, duração ou valor entre as duas ruchot; essas conclusões não decorrem automaticamente da expressão. תולדות continua gerações, conforme III,13.19 e Klein p. 694 / PDF 710. As divisões alternam sufixos de gênero no testemunho; não se normalizou o original para uniformizá-los. Em IV,15, todas as suas hostes é o sujeito de ינחלו, terão herança, e não a coisa herdada (revisto em 25/12/2026, F112).
+[?] בד בבד fica uma ao lado da outra em IV,16 e IV,25. Klein, בד, p. 63 / PDF 79, documenta parte/porção e a família de separação, mas não decide esta fórmula em 1QS. O apoio lê partes iguais. A forma em uso não afirma igualdade de força, duração ou valor entre as duas ruchot; essas conclusões não decorrem automaticamente da expressão. תולדות continua gerações, conforme III,13.19 e Klein p. 694 / PDF 710. As divisões alternam sufixos de gênero no testemunho; não se normalizou o original para uniformizá-los. Em IV,15, todas as suas hostes é o sujeito de ינחלו, terão herança, e não a coisa herdada (revisto em 25/12/2026, F139).
 
 **N14 | IV,19**
 
@@ -230,11 +230,11 @@ A releitura comparada corrigiu na ira da indignação de El [com] vinganças par
 
 **N16 | IV,21-22**
 
-Águas de purificação dá o sentido de מי נדה, literalmente águas de impureza, como em III,4.9: água empregada para remover impureza (revisto em 25/12/2026, F112). Ruach de santidade, de verdade e de impureza continuam distintas. [Purificando-o] explicita em português a ligação do meio de aspersão com a remoção expressa por מ; é suplemento, não um verbo adicional no hebraico. Revolver-se em ruach de impureza continua o גלל de IV,19, sem apagar a imagem pela tradução de apoio.
+Águas de purificação dá o sentido de מי נדה, literalmente águas de impureza, como em III,4.9: água empregada para remover impureza (revisto em 25/12/2026, F139). Ruach de santidade, de verdade e de impureza continuam distintas. [Purificando-o] explicita em português a ligação do meio de aspersão com a remoção expressa por מ; é suplemento, não um verbo adicional no hebraico. Revolver-se em ruach de impureza continua o גלל de IV,19, sem apagar a imagem pela tradução de apoio.
 
 **N17 | IV,22**
 
-עליון é o título Elyon, Altíssimo, conforme F10-F12; Klein p. 473 / PDF 489 registra alto/superior e o título. שמים passa a shamayim, céus, conforme a entrada já prevista no glossário, agora com consulta efetiva ao Klein p. 666 / PDF 682. Não se atribui à palavra a etimologia popular águas elevadas. Filhos de shamayim mantém a designação do original sem substituí-la por anjos. Em בם בחר, a preposição ב introduz quem é escolhido: a eles escolheu, no lugar de neles escolheu (revisto em 25/12/2026, F112).
+עליון é o título Elyon, Altíssimo, conforme F10-F12; Klein p. 473 / PDF 489 registra alto/superior e o título. שמים passa a shamayim, céus, conforme a entrada já prevista no glossário, agora com consulta efetiva ao Klein p. 666 / PDF 682. Não se atribui à palavra a etimologia popular águas elevadas. Filhos de shamayim mantém a designação do original sem substituí-la por anjos. Em בם בחר, a preposição ב introduz quem é escolhido: a eles escolheu, no lugar de neles escolheu (revisto em 25/12/2026, F139).
 
 **N18 | IV,23**
 

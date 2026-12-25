@@ -262,7 +262,7 @@ Gesticular [?] para לשוח: Klein שוח p. 644 / PDF 660 registra andar/refle
 
 ### N15: VII,15-16
 
-Andar em maledicência, רכיל/רכל, Klein p. 618 / PDF 634. O texto distingue ofensa a um companheiro de ofensa aos muitos. A primeira recebe um ano fora da pureza [?], a segunda, expulsão sem retorno. Ele, em VII,16, traduz o pronome הואה, que faltava (revisto em 25/12/2026, F112). A dúvida técnica de pureza é a de VI N11, Klein p. 240 / PDF 256.
+Andar em maledicência, רכיל/רכל, Klein p. 618 / PDF 634. O texto distingue ofensa a um companheiro de ofensa aos muitos. A primeira recebe um ano fora da pureza [?], a segunda, expulsão sem retorno. Ele, em VII,16, traduz o pronome הואה, que faltava (revisto em 25/12/2026, F139). A dúvida técnica de pureza é a de VI N11, Klein p. 240 / PDF 256.
 
 <a id="n16"></a>
 

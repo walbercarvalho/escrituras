@@ -1,0 +1,116 @@
+# Pistis Sophia, capítulo 4: rascunho de trabalho (português, análise, notas, trocas).
+# O copta de cada frase vem de fonte/cap-004.txt; montar.py junta tudo em pistis-sophia-004-dados.json.
+# Marcas: "=== ref" abre a frase; "PT:" português; "AN:" análise; "%%%" troca F37; "+++" diferença não trocada;
+# "### id | frases | texto" nota; "***" termo novo.
+
+=== 4:1
+PT: Ora, os discípulos estavam sentados uns junto dos outros, estando com medo,
+AN: ⲙ̅ⲙⲁⲑⲏⲧⲏⲥ: artigo plural e μαθητής: os discípulos, sujeito posto na frente. ⲇⲉ: partícula δέ (Azevedo p. 16 / PDF 62: but, however; sem tradução quando abre assunto novo): ora, a palavra de 1:1. ⲛⲉⲩϩⲙⲟⲟⲥ ⲡⲉ: imperfeito, 3ª pl., de ϩⲙⲟⲟⲥ, estar sentado: estavam sentados. ϩⲓⲛⲉⲩⲉⲣⲏⲩ: ϩⲓ e o recíproco: uns junto dos outros, como em 3:8. ⲉⲩⲟ̅ ⲛ̅ϩⲟⲧⲉ: circunstancial, 3ª pl., de ⲟ ⲛ̅ (qualitativo de ⲉⲓⲣⲉ, ser; Azevedo p. 68 / PDF 114) e ϩⲟⲧⲉ, medo (Azevedo p. 159 / PDF 205: ⲣ̅-ϩⲟⲧⲉ, qualitativo ⲟ ⲛ̅ ϩⲟⲧⲉ, to be afraid): estando com medo.
+
+=== 4:2
+PT: e tinham ficado perturbados muito, muito.
+AN: ⲁⲩⲱ: e. ⲛⲉⲁⲩϣⲧⲟⲣⲧⲣ̅ ⲡⲉ: ⲛⲉ diante do perfeito I, 3ª pl., de ϣⲧⲟⲣⲧⲣ̅, com ⲡⲉ: mais-que-perfeito (Steindorff § 319 a 321, abertos no capítulo 1): tinham ficado perturbados. A fonte digital tem ⲛⲉ no lugar de ⲡⲉ; troca registrada. ⲉⲙⲁϣⲟ ⲉⲙⲁϣⲟ: muito, muito.
+
+=== 4:3
+PT: Ora, tinham medo por causa do grande terremoto que havia, e choravam uns com os outros, dizendo: O que é, porventura, o que acontecerá?
+AN: ⲛⲉⲩⲣ̅ϩⲟⲧⲉ ... ⲡⲉ: imperfeito, 3ª pl., de ⲣ̅-ϩⲟⲧⲉ, ao pé da letra fazer medo, ter medo: tinham medo. ⲇⲉ: ora. ⲉⲧⲃⲉ: por causa de (capítulo 1). ⲡⲛⲟϭ ⲛ̅ⲕⲙ̅ⲧⲟ: o grande, e ⲕⲙ̅ⲧⲟ (Azevedo p. 33 / PDF 79, em ⲕⲓⲙ: ⲕⲙ̅-ⲧⲟ, earthquake; remissão na p. 34 / PDF 80): o grande terremoto. ⲉⲧϣⲟⲟⲡ: relativo e ϣⲟⲟⲡ, existir: que existia: que havia (PS4-N01). ⲁⲩⲱ: e. ⲛⲉⲩⲣⲓⲙⲉ ⲡⲉ: imperfeito de ⲣⲓⲙⲉ (Azevedo p. 79 / PDF 125: to weep, moan, wail, lament): choravam. ⲙⲛ̅ⲛⲉⲩⲉⲣⲏⲩ: uns com os outros. ⲉⲩϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ: dizendo, e os dois-pontos. ⲟⲩ: interrogativo (Azevedo p. 113 / PDF 159: what? who?): o que. ⲁⲣⲁ: grego ἆρα (Azevedo p. 6 / PDF 52: introduces question; Strong 687, PDF 64, partícula de pergunta; 686, partícula de inferência): porventura. ⲡⲉⲧⲛⲁϣⲱⲡⲉ: ⲡ, relativo ⲉⲧ, futuro ⲛⲁ e ϣⲱⲡⲉ, acontecer: o que acontecerá. A frase é ⲟⲩ com a relativa: o que é o que acontecerá.
+
+=== 4:4
+PT: Talvez o salvador vá dissolver todos os lugares.
+AN: ⲙⲉϣⲁⲕ: talvez (Azevedo p. 48 / PDF 94). ⲉⲣⲉⲡⲥⲱⲧⲏⲣ ⲛⲁⲃⲱⲗ ⲉⲃⲟⲗ: futuro com ⲉⲣⲉ e sujeito nominal (circunstancial ou futuro II, como em 3:10), o salvador, e ⲃⲱⲗ ⲉⲃⲟⲗ (Azevedo p. 13 / PDF 59: ⲃⲱⲗ, to loose, unfasten, untie; com ⲉⲃⲟⲗ, to explain; to weaken; to abolish, annul; to dissolve; to die, perish): vá dissolver. ⲛ̅ⲛ̅ⲧⲟⲡⲟⲥ ⲧⲏⲣⲟⲩ: marca de objeto, artigo plural, τόπος, todos: todos os lugares.
+
+=== 4:5
+PT: Estas [coisas], pois, dizendo-as eles, chorando uns para os outros,
+AN: Ⲍ: sinal de parágrafo. ⲛⲁⲓ̈: estas [coisas], objeto na frente. ϭⲉ: pois. ⲉⲩϫⲱ ⲙ̅ⲙⲟⲟⲩ: circunstancial de ϫⲱ, 3ª pl., com ⲙ̅ⲙⲟⲟⲩ, que retoma o objeto: dizendo-as eles. ⲉⲩⲣⲓⲙⲉ: circunstancial de ⲣⲓⲙⲉ: chorando. ⲉϩⲟⲩⲛ ⲉⲛⲉⲩⲉⲣⲏⲩ: ⲉϩⲟⲩⲛ ⲉ (Azevedo p. 163 / PDF 209: to, toward, into) e o recíproco: uns para os outros.
+
+=== 4:6
+PT: no momento da nona hora do dia seguinte os céus se abriram, e viram Iesous vindo para baixo, luzindo muito, muito,
+AN: ⲙ̅ⲡⲛⲁⲩ: ⲙ̅, em, artigo e ⲛⲁⲩ (Azevedo p. 58 / PDF 104: time, hour): no momento. ⲛ̅ϫⲡ̅ⲯⲓⲧⲉ: genitivo, hora e nove: da nona hora (Azevedo p. 173 / PDF 219: ⲙ̅ ⲡⲛⲁⲩ ⲛ̅ ϫⲡ̅-, at about the ... hour). ⲙ̅ⲡⲉϥⲣⲁⲥⲧⲉ: do dia seguinte. ⲁⲙ̅ⲡⲏⲩⲉ ⲟⲩⲱⲛ: perfeito I com sujeito nominal, os céus, e ⲟⲩⲱⲛ (Azevedo p. 118 / PDF 164: to open): os céus se abriram. ⲁⲩⲱ: e. ⲁⲩⲛⲁⲩ ⲉⲓ̅ⲥ̅: perfeito I, 3ª pl., de ⲛⲁⲩ ⲉ, ver: viram Iesous. ⲉϥⲛⲏⲩ: circunstancial, 3ª m. sing., de ⲛⲏⲩ, qualitativo de ⲉⲓ (Azevedo p. 25 / PDF 71: ⲉⲓ, qualitativo ⲛⲏⲩ, to come, go): vindo. ⲉⲡⲉⲥⲏⲧ: para baixo (Azevedo p. 20 / PDF 66). ⲉϥⲣ̅ⲟⲩⲟⲉⲓⲛ: circunstancial de ⲣ̅-ⲟⲩⲟⲉⲓⲛ: luzindo. ⲉⲙⲁϣⲟ ⲉⲙⲁϣⲟ: muito, muito.
+
+=== 4:7
+PT: não havendo medida para a sua luz, em que ele existe.
+AN: ⲉⲙⲛ̅ϣⲓ ⲉ: não havendo medida para. ⲡⲉϥⲟⲩⲟⲓ̈ⲛ: possessivo da 3ª m. sing. e ⲟⲩⲟⲓ̈ⲛ, outra escrita de ⲟⲩⲟⲉⲓⲛ: a sua luz. ⲉⲧϥ̅ϣⲟⲟⲡ ⲛ̅ϩⲏⲧϥ̅: relativo com presente, 3ª m. sing., ϣⲟⲟⲡ, existir, e ⲛ̅ϩⲏⲧϥ̅, nela: em que ele existe; a relativa está no presente, como ⲉⲧⲥ̅ⲟ em 2:10 (que ele é), e a tradução guarda o presente; em 2:19 e 4:9 o copta marca o passado (ⲉⲛⲉϥϣⲟⲟⲡ), e a tradução tem existia e era.
+
+=== 4:8
+PT: Pois luzia mais do que [n]o momento em que subiu aos céus,
+AN: ⲛⲉϥⲣ̅ⲟⲩⲟⲉⲓⲛ: imperfeito, 3ª m. sing., sem ⲡⲉ: luzia. ⲅⲁⲣ: pois, no começo da oração (PS2-N11). ⲛ̅ϩⲟⲩⲟ ⲉ: mais do que (Azevedo p. 163 / PDF 209: ⲛ̅ ϩⲟⲩⲟ ⲉ, more than). ⲡⲛⲁⲩ: o momento; a análise da fonte digital lê ⲉⲡⲛⲁⲩ como verbo ver, mas é ⲉ, do que, com o nome ⲛⲁⲩ. ⲉⲛⲧⲁϥⲃⲱⲕ ⲉϩⲣⲁⲓ̈ ⲉⲙⲡⲏⲩⲉ: relativo do perfeito, 3ª m. sing., de ⲃⲱⲕ ⲉϩⲣⲁⲓ̈, subir, e ⲉ com ⲙ̅ⲡⲏⲩⲉ, os céus: em que subiu aos céus. O [n] de no é da tradução: o copta compara com o momento.
+
+=== 4:9
+PT: de modo que não era possível a homem d[o] mundo falar da luz que ele era.
+AN: ϩⲱⲥⲧⲉ: de modo que. ⲛⲉ ⲙⲛ̅ϣϭⲟⲙ: ⲛⲉ do imperfeito diante de ⲙⲛ̅-ϣϭⲟⲙ, não há poder (Azevedo p. 182 / PDF 228, em ϭⲟⲙ: ⲟⲩⲛ̅-ϣϭⲟⲙ ⲙ̅ⲙⲟ=, is able; negativo ⲙⲛ̅-ϣϭⲟⲙ ⲙ̅ⲙⲟ=): não era possível. ⲛ̅ⲣⲙ̅ⲛ̅ⲕⲟⲥⲙⲟⲥ: ⲛ̅, a, e ⲣⲙ̅ⲛ̅-, homem de (Azevedo p. 79 / PDF 125: ⲣⲙ̅-, remissão a ⲣⲱⲙⲉ), com κόσμος, sem artigo: a homem d[o] mundo. ⲉϣⲁϫⲉ ⲉ: ⲉ com o infinitivo, falar, e ⲉ, de, a respeito de: falar de. ⲡⲟⲩⲟⲉⲓⲛ ⲉⲛⲉϥϣⲟⲟⲡ ⲙ̅ⲙⲟϥ: a luz que ele era, como em 2:18 (PS2-N10).
+
+=== 4:10
+PT: E lançava para fora raios de luz grandemente, grandemente, não havendo medida para os seus raios.
+AN: ⲁⲩⲱ: e. ⲛⲉϥⲛⲉϫⲁⲕⲧⲓⲛ ... ⲉⲃⲟⲗ ⲡⲉ: imperfeito, 3ª m. sing., de ⲛⲉϫ-, forma presa de ⲛⲟⲩϫⲉ, lançar, com o objeto ⲁⲕⲧⲓⲛ, raios, sem artigo, e ⲉⲃⲟⲗ, para fora: lançava para fora raios. ⲛ̅ⲟⲩⲟⲉⲓⲛ: de luz. ⲉⲙⲁⲧⲉ ⲉⲙⲁⲧⲉ: advérbio repetido (Azevedo p. 18 / PDF 64: ⲉⲙⲁⲧⲉ, very; p. 50 / PDF 96: ⲙ̅ⲙⲁⲧⲉ, greatly, only): grandemente, grandemente; outra palavra que ⲉⲙⲁϣⲟ, muito. ⲉⲙⲛ̅ϣⲓ ⲉⲛⲉϥⲁⲕⲧⲓⲛ: não havendo medida para os seus raios.
+
+=== 4:11
+PT: E a sua luz não era igual consigo mesma,
+AN: ⲁⲩⲱ: e. ⲛⲉⲣⲉⲡⲉϥⲟⲩⲟⲉⲓⲛ ⲛⲉϥϣⲏϣ ⲁⲛ ⲡⲉ: imperfeito com sujeito nominal, retomado por pronome, ϣⲏϣ, ser igual, e a negação ⲁⲛ: a sua luz não era igual. ⲙⲛ̅ⲛⲉϥⲉⲣⲏⲩ: ⲙⲛ̅, com, e o recíproco com possessivo do singular (os seus companheiros): as partes da luz umas com as outras: consigo mesma (PS4-N04).
+
+=== 4:12
+PT: mas era de várias espécies e era de vários tipos, superando alguns aos outros muitas vezes.
+AN: ⲁⲗⲗⲁ: mas. ⲛⲉϥⲟ ⲙ̅ⲙⲓⲛⲉ ⲙⲓⲛⲉ ⲡⲉ: era de várias espécies, como em 2:23. ⲁⲩⲱ: e. ⲛⲉϥⲟ̅ ⲛ̅ⲧⲩⲡⲟⲥ ⲧⲩⲡⲟⲥ ⲡⲉ: era de vários tipos, como em 2:24. ⲉⲣⲉϩⲟⲓ̈ⲛⲉ ⲟⲩⲟⲧⲃ̅: circunstancial com sujeito ϩⲟⲓ̈ⲛⲉ (Azevedo p. 158 / PDF 204: some, certain) e ⲟⲩⲟⲧⲃ̅, qualitativo de ⲟⲩⲱⲧⲃ̅ (Azevedo p. 119 / PDF 165: to pass through; to change; ⲟⲩⲱⲧⲃ̅ ⲉ, to surpass; qualitativo, to surpass): superando alguns. ⲉⲛⲉⲩⲉⲣⲏⲩ: ⲉ e o recíproco: aos outros. ⲧⲙ̅ⲡⲥⲟⲡ: muitas vezes (PS2-N18).
+
+=== 4:13
+PT: E a luz toda estava junta.
+AN: ⲁⲩⲱ: e. ⲛⲉⲣⲉⲡⲟⲩⲟⲉⲓⲛ ⲧⲏⲣϥ̅ ... ⲡⲉ: imperfeito com sujeito nominal, a luz, toda: a luz toda estava. ϩⲓⲛⲉϥⲉⲣⲏⲩ: ϩⲓ e o recíproco com possessivo do singular, junto dos seus companheiros (Azevedo p. 20 / PDF 66: -ⲉⲣⲏⲩ, each other, together, mutually): junta (PS4-N04).
+
+=== 4:14
+PT: Era de três maneiras, e uma superava a outra muitas vezes.
+AN: ⲛⲉϥⲟ̅ ⲛ̅ϣⲟⲙⲧⲉ ⲛ̅ϩⲉ ⲡⲉ: imperfeito de ⲟ ⲛ̅, ser, ϣⲟⲙⲧⲉ, três no feminino, e ϩⲉ (Azevedo p. 149 / PDF 195: way, habit, manner, fashion): era de três maneiras. ⲁⲩⲱ: e. ⲛⲉⲣⲉⲟⲩⲉⲓ ⲟⲩⲟⲧⲃ̅ ⲉⲟⲩⲉⲓ ⲡⲉ: imperfeito com sujeito ⲟⲩⲉⲓ, uma (feminino de ⲟⲩⲁ; Azevedo p. 113 / PDF 159: ⲟⲩⲁ, f. ⲟⲩⲉⲓ, one; ⲟⲩⲁ ... ⲟⲩⲁ, one ... and the other), ⲟⲩⲟⲧⲃ̅ ⲉ, superar, e ⲟⲩⲉⲓ: uma superava a outra. ⲧⲙ̅ⲡⲥⲟⲡ: muitas vezes.
+
+=== 4:15
+PT: A segunda, que [está] no meio, superava a primeira, que [está] embaixo, e a terceira, que [está] acima de todas elas, superava as duas que [estão] na parte de baixo.
+AN: ⲧⲙⲉϩⲥⲛ̅ⲧⲉ: artigo f., ⲙⲉϩ-, que faz o ordinal (Azevedo p. 46 / PDF 92: ⲙⲁϩ-, prefix forming the ordinal number; f. ⲙⲁϩ-ⲥⲛ̅ⲧⲉ, 2nd), e ⲥⲛ̅ⲧⲉ, duas: a segunda. ⲉⲧϩⲛ̅ⲧⲙⲏⲧⲉ: relativo, ϩⲛ̅, em, e ⲧⲙⲏⲧⲉ (Azevedo p. 48 / PDF 94: middle, center, midst): que [está] no meio. ⲛⲉⲥⲟⲩⲟⲧⲃ̅ ⲡⲉ: imperfeito, 3ª f. sing., de ⲟⲩⲟⲧⲃ̅: superava. ⲉⲧⲉϩⲟⲩⲉⲓⲧⲉ: ⲉ, artigo f. ⲧⲉ e ϩⲟⲩⲉⲓⲧⲉ, feminino de ϩⲟⲩⲉⲓⲧ (Azevedo p. 162 / PDF 208: first, foremost): a primeira. ⲉⲧⲙ̅ⲡⲉⲥⲏⲧ: relativo e ⲙ̅ⲡⲉⲥⲏⲧ, embaixo (Azevedo p. 20 / PDF 66: below): que [está] embaixo. ⲁⲩⲱ: e. ⲧⲙⲉϩϣⲟⲙⲧⲉ: a terceira. ⲉⲧϩⲓⲧⲡⲉ ⲙ̅ⲙⲟⲟⲩ ⲧⲏⲣⲟⲩ: relativo, ϩⲓⲧⲡⲉ ⲛ̅ (Azevedo p. 72 / PDF 118, em ⲡⲉ: ϩⲓ ⲧⲡⲉ, as prep., above), ⲙ̅ⲙⲟⲟⲩ, delas, e ⲧⲏⲣⲟⲩ: que [está] acima de todas elas. ⲛⲉⲥⲟⲩⲟⲧⲃ̅ ⲡⲉ: superava. ⲉⲧⲥ̅ⲛ̅ⲧⲉ: ⲉ, artigo f. sing. e ⲥⲛ̅ⲧⲉ, duas: as duas. ⲉⲧϩⲙ̅ⲡⲉⲥⲏⲧ: relativo, ϩⲙ̅, em, e ⲡⲉⲥⲏⲧ, a parte de baixo: que [estão] na parte de baixo; é a forma do manuscrito, que Schmidt corrige (PS4-N06).
+
+=== 4:16
+PT: E o primeiro arremesso [?] jaz, [o] que [está] abaixo de todas elas,
+AN: ⲁⲩⲱ: e. ⲧϣⲟⲣⲡ̅: artigo f. e ϣⲟⲣⲡ̅, primeiro: a primeira. ⲛ̅ⲥⲓⲧⲉ: ⲛ̅ que liga o adjetivo ao nome, e ⲥⲓⲧⲉ. O Azevedo tem ⲥⲓⲧⲉ como verbo (p. 87 / PDF 133: ⲥⲓⲧⲉ, ⲥⲉⲧ-, ⲥⲁⲧ=, to throw, cast, toss, hurl; to sow), como nome masculino de animal (ⲥⲓⲧ, ⲥⲓⲧⲉ, basilisk, serpent, dragon) e como nome de uma fase do figo (p. 86 / PDF 132: ⲥⲉⲧⲏ, ⲥⲓⲧⲉ, ⲥⲛ̅ⲧⲉ). Aqui é nome feminino, de uma das três maneiras da luz; nenhum dos três verbetes dá esse uso; o dicionário boáirico da pasta dá o nome masculino coisa lançada (verbete ⲥⲓϯ, PDF 97). A tradução toma o sentido do verbo, lançar, arremessar, como nome: arremesso [?] (PS4-N07). ⲕⲏ: qualitativo de ⲕⲱ (Azevedo p. 36 / PDF 82: to put, place, set; qualitativo, to be situated, to lie): jaz. ⲉⲧⲙ̅ⲡⲉⲥⲏⲧ ⲙ̅ⲙⲟⲟⲩ ⲧⲏⲣⲟⲩ: relativo, ⲙ̅ⲡⲉⲥⲏⲧ ⲛ̅, abaixo de, ⲙ̅ⲙⲟⲟⲩ, delas, ⲧⲏⲣⲟⲩ, todas: que [está] abaixo de todas elas; a relativa vem depois do verbo, sem nome a que se prenda, e o [o] é da tradução.
+
+=== 4:17
+PT: sendo ele da semelhança da luz, a que veio sobre Iesous, não tendo ele ainda subido aos céus, e sendo igual a ela somente na sua luz.
+AN: ⲉⲥⲟ ⲙ̅ⲡⲓⲛⲉ: circunstancial, 3ª f. sing. (retoma ⲧϣⲟⲣⲡ̅ ⲛ̅ⲥⲓⲧⲉ; em português, ele, o arremesso), de ⲟ ⲛ̅, ser, artigo ⲡ e ⲉⲓⲛⲉ, semelhança (capítulo 1, 1:8): sendo da semelhança. ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ: da luz. ⲡⲉⲛⲧⲁϥⲉⲓ̈ ⲉϫⲛ̅ⲓ̅ⲥ̅: ⲡ com o relativo do perfeito, 3ª m. sing., de ⲉⲓ ⲉϫⲛ̅ (Azevedo p. 25 / PDF 71: ⲉⲓ ⲉϫⲛ̅, arrive at): o que veio sobre Iesous; em português, a que, porque retoma luz. ⲉⲙⲡⲁⲧϥ̅ⲃⲱⲕ ⲉϩⲣⲁⲓ̈ ⲉⲙⲡⲏⲩⲉ: circunstancial ⲉ diante de ⲙ̅ⲡⲁⲧϥ̅, ainda não (Steindorff § 315 e 316, p. 149 / PDF 175: habe noch nicht, bin noch nicht), e ⲃⲱⲕ ⲉϩⲣⲁⲓ̈, subir: não tendo ele ainda subido aos céus, isto é, antes de ele subir. ⲁⲩⲱ: e. ⲉϥϣⲏϣ: circunstancial, 3ª m. sing., de ϣⲏϣ, ser igual: sendo igual; o sujeito é masculino (PS4-N08). ⲟⲩⲃⲏϥ: ⲟⲩⲃⲉ com sufixo da 3ª m. sing. (Azevedo p. 114 / PDF 160: toward, opposite, against): diante dele, a ele: a ela, a luz. ⲙ̅ⲙⲁⲧⲉ: somente (Azevedo p. 50 / PDF 96: greatly, only). ϩⲙ̅ⲡⲉϥⲟⲩⲟⲉⲓⲛ: em, a sua luz: na sua luz.
+
+=== 4:18
+PT: E as três maneiras de luz eram de várias espécies de luz e eram de vários tipos, superando algumas a outras muitas vezes.
+AN: ⲁⲩⲱ: e. ⲧϣⲟⲙⲧⲉ ⲛ̅ϩⲉ: artigo f. sing., três, e maneira: as três maneiras. ⲛⲟⲩⲟⲉⲓⲛ: de luz (sem traço sobre o ⲛ na fonte digital). ⲛⲉⲩⲟ ⲙ̅ⲙⲓⲛⲉ ⲙⲓⲛⲉ ... ⲡⲉ: imperfeito, 3ª pl., de ⲟ ⲛ̅: eram de várias espécies. ⲛ̅ⲟⲩⲟⲉⲓⲛ: de luz. ⲁⲩⲱ: e. ⲛⲉⲩⲟ̅ ⲛ̅ⲧⲩⲡⲟⲥ ⲧⲩⲡⲟⲥ ⲡⲉ: eram de vários tipos. ⲉⲣⲉϩⲟⲓ̈ⲛⲉ ⲟⲩⲟⲧⲃ̅ ⲉϩⲟⲓ̈ⲛⲉ: circunstancial, alguns, superar, e ⲉ com ϩⲟⲓ̈ⲛⲉ, a alguns: superando algumas a outras. ⲧⲙ̅ⲡⲥⲟⲡ: muitas vezes.
+
+# Trocas F37: ref | esqueleto da forma recebida (letras sem traços) | forma de trabalho | onde está no impresso | motivo
+%%% 4:2 | ⲛⲉ | ⲡⲉ | Schmidt p. 6, l. 25 (PDF 32), ampliada a 400 dpi | O impresso tem ⲛⲉⲁⲩϣⲧⲟⲣⲧⲣ̅ ⲡⲉ, com ⲡ, comparado com os ⲡⲉ e ⲛⲉ das linhas vizinhas. Sem lema no aparato. ⲛⲉ existe como partícula do plural, mas depois de ⲛⲉⲁⲩ o que fecha a forma é ⲡⲉ, como em 2:17 e 2:20. Erro de cópia da fonte digital; não muda a tradução.
+
+# Diferenças entre a fonte digital e Schmidt que não viraram troca
++++ 4:15: a fonte digital tem um ponto entre ⲉⲧⲉϩⲟⲩⲉⲓⲧⲉ e ⲉⲧⲙ̅ⲡⲉⲥⲏⲧ; o impresso não tem (p. 7, l. 19). A relativa se liga à palavra anterior.
++++ 4:15: a fonte digital tem ⲉⲧϩⲙ̅ⲡⲉⲥⲏⲧ no fim da frase; Schmidt imprime ⲉⲧ[ϩ]ⲙ̅ⲡⲉⲥⲏⲧ, com o ϩ entre colchetes (letra a tirar; p. 7, l. 20 e 21), e anota no aparato da linha 21: MS ⲉⲧϩⲙ̅ⲡⲉⲥⲏⲧ; read ⲧⲏ ⲉⲧⲙ̅ⲡⲉⲥⲏⲧ, or ⲉⲧⲕⲏ ⲙ̅ⲡⲉⲥⲏⲧ. Fica a forma do manuscrito (PS4-N06). A linha 21 do impresso tem também o ⲕⲏ ⲉⲧⲙ̅ⲡⲉⲥⲏⲧ de 4:16; o lema da nota, com ϩ, é a forma de 4:15 (PS4-N07).
++++ 4:7: a fonte digital tem ⲡⲉϥⲟⲩⲟⲓ̈ⲛ, sem ⲉ; conferido no impresso (p. 7, l. 8): a mesma forma.
++++ 4:18: a fonte digital tem ⲛⲟⲩⲟⲉⲓⲛ sem traço; só o sinal.
++++ Pontos, apóstrofos, traços por cima das letras e divisão das palavras: diferem como no capítulo 1 (convenções de edição); fica a fonte digital. A pontuação do português é da tradução.
++++ Marcas de página do códice: pelo impresso, a página ⲍ começa dentro de 4:2, entre os dois ⲉⲙⲁϣⲟ (p. 7, l. 1), a segunda coluna de ⲍ dentro de 4:10, no meio de ⲛ̅ⲟⲩⲟⲉⲓⲛ (p. 7, l. 12), e a página ⲏ dentro de 4:17, depois de ⲡⲉⲛⲧⲁϥ (p. 7, l. 22). As marcas {AQ} da fonte digital ficam em 4:2, 4:9 e 4:17 e são aproximadas.
++++ Não conferido: se cada diferença vem da edição de Petermann (1851), da cópia do Marcion Project ou de emenda de Schmidt. Petermann não foi aberto.
+
+# Notas
+### PS4-N01 | 4:1-3 | Estando com medo, tinham medo; o terremoto que havia. O copta diz o medo de duas maneiras: ⲟ ⲛ̅ϩⲟⲧⲉ, ser de medo, estar com medo (4:1), e ⲣ̅-ϩⲟⲧⲉ, fazer medo, ter medo (4:3); o Azevedo dá as duas pela mesma expressão (p. 159 / PDF 205: to be afraid). ⲕⲙ̅ⲧⲟ é terremoto (p. 33 / PDF 79), da raiz de ⲕⲓⲙ, mover-se (3:9). ⲉⲧϣⲟⲟⲡ é que existe; de um acontecimento o português diz que havia, e a variação está registrada no glossário. Ora traduz ⲇⲉ em 4:1 e 4:3, como em 1:1.
+### PS4-N02 | 4:3-4 | O que é, porventura, o que acontecerá; vá dissolver. ⲁⲣⲁ é a partícula grega ἆρα, que marca a pergunta (Azevedo p. 6 / PDF 52); porventura faz o mesmo em português. O Strong tem duas palavras, ἄρα (686), de inferência (então, portanto), e ἆρα (687), de pergunta; o copta escreve as duas do mesmo jeito, e a outra leitura é o que é, então, o que acontecerá. ⲃⲱⲗ ⲉⲃⲟⲗ é soltar, desatar, e daí anular, dissolver, perecer (p. 13 / PDF 59). Vá dissolver traduz o futuro depois de talvez, como em 3:10.
+### PS4-N03 | 4:5-6 | Dizendo-as eles; no momento da nona hora; vindo para baixo. 4:5 é uma oração de circunstância que prepara 4:6: enquanto diziam isto, chorando, os céus se abriram. A fonte digital corta o período aí. Uns para os outros traduz ⲉϩⲟⲩⲛ ⲉ (para dentro de, em direção a; Azevedo p. 163 / PDF 209): choravam voltados uns para os outros. ⲙ̅ⲡⲛⲁⲩ ⲛ̅ϫⲡ̅ⲯⲓⲧⲉ é, ao pé da letra, no tempo da hora nove; o Azevedo (p. 173 / PDF 219) dá a expressão por at about the ... hour, por volta da hora tal. A nona hora do dia seguinte é a mesma de 3:11 e 3:13. Quem viu Iesous foram os discípulos. Vindo para baixo traduz ⲉϥⲛⲏⲩ ⲉⲡⲉⲥⲏⲧ: ⲉⲓ é vir, e a tradução guarda o verbo.
+### PS4-N04 | 4:9-13 | Não era possível a homem d[o] mundo; grandemente; igual consigo mesma; junta. ⲙⲛ̅ϣϭⲟⲙ é, ao pé da letra, não há força de poder; a expressão é a maneira copta de dizer não é possível (Azevedo p. 182 / PDF 228). ⲣⲙ̅ⲛ̅ⲕⲟⲥⲙⲟⲥ é homem de mundo, sem artigo: gente deste mundo. Falar da luz: ⲉ, a respeito de; em 2:10 a frase paralela dizia não havendo medida. ⲉⲙⲁⲧⲉ (4:10, 5:1) vai como grandemente, para ficar separada de ⲉⲙⲁϣⲟ, muito; o Azevedo dá very para a primeira e very, greatly para a segunda (p. 18 / PDF 64 e p. 46 / PDF 92). Em 4:11 e 4:13 o recíproco vem com possessivo do singular: ⲙⲛ̅ⲛⲉϥⲉⲣⲏⲩ, com os seus companheiros, e ϩⲓⲛⲉϥⲉⲣⲏⲩ, junto dos seus companheiros. Quer dizer as partes da luz entre si: a luz não era igual de uma parte a outra (4:11), e toda ela estava reunida (4:13). O sentido vai no texto (consigo mesma; junta) e o literal fica aqui. Em 2:22 a mesma frase tinha por sujeito os raios, no plural.
+### PS4-N05 | 4:12, 4:14, 4:18 | Superar. ⲟⲩⲟⲧⲃ̅ ⲉ é ultrapassar, superar (Azevedo p. 119 / PDF 165). Em 2:25 a frase paralela usa outro verbo, ⲥⲟⲧⲡ̅ ⲉ, ser mais excelente do que. ϩⲟⲓ̈ⲛⲉ é alguns (p. 158 / PDF 204); ϩⲟⲓ̈ⲛⲉ ... ⲉϩⲟⲓ̈ⲛⲉ, alguns a alguns, vai como algumas a outras (4:18), e ⲟⲩⲉⲓ ... ⲉⲟⲩⲉⲓ, uma a uma, como uma a outra (4:14; o Azevedo, p. 113 / PDF 159, dá ⲟⲩⲁ ... ⲟⲩⲁ por um ... e o outro). Em 4:12, alguns são partes da luz, sem nome expresso; em 4:18 são as maneiras, e por isso o feminino. ϩⲉ é maneira (p. 149 / PDF 195), como em 1:20.
+### PS4-N06 | 4:15 | A segunda, a primeira, a terceira; as duas que [estão] na parte de baixo. As três maneiras da luz estão em camadas: a primeira embaixo, a segunda no meio, a terceira acima de todas. O copta usa duas palavras para primeira: ϩⲟⲩⲉⲓⲧⲉ aqui e ϣⲟⲣⲡ̅ em 4:16 e no capítulo 1; a tradução não tem como separar. Texto: no fim da frase o manuscrito tem ⲉⲧϩⲙ̅ⲡⲉⲥⲏⲧ, que [estão] na parte de baixo (ϩⲙ̅, em, com ⲡⲉⲥⲏⲧ, a parte de baixo). Schmidt tira o ϩ e lê ⲉⲧⲙ̅ⲡⲉⲥⲏⲧ, que [estão] embaixo, como na primeira metade da frase; no aparato propõe ainda ler ⲧⲏ ⲉⲧⲙ̅ⲡⲉⲥⲏⲧ (aquela que [está] embaixo) ou ⲉⲧⲕⲏ ⲙ̅ⲡⲉⲥⲏⲧ (que jaz embaixo). A tradução segue o manuscrito; a diferença de sentido é pequena. O lema da nota do aparato traz o ϩ, que só a forma de 4:15 tem; a mesma linha 21 traz o ⲕⲏ ⲉⲧⲙ̅ⲡⲉⲥⲏⲧ de 4:16, e a segunda leitura proposta usa essas palavras em outra ordem (PS4-N07). A fonte digital põe um ponto antes do primeiro ⲉⲧⲙ̅ⲡⲉⲥⲏⲧ, que o impresso não tem.
+### PS4-N07 | 4:16 | O primeiro arremesso [?] jaz. Dúvida aberta. ⲧϣⲟⲣⲡ̅ ⲛ̅ⲥⲓⲧⲉ é a primeira ⲥⲓⲧⲉ, nome feminino que diz a mais baixa das três maneiras da luz. O Azevedo tem ⲥⲓⲧⲉ como verbo, lançar, arremessar, semear (p. 87 / PDF 133), com o nome ⲥⲟⲧⲉ, flecha, dardo, no mesmo verbete, e ainda como nome de um animal (basilisco, serpente) e como fase do figo (p. 86 / PDF 132); não registra um nome feminino que caiba aqui. O dicionário boáirico da pasta, que é só apoio (verbete ⲥⲓϯ, PDF 96 e 97, em imagem), dá, depois do verbo lançar, semear, o nome masculino coisa lançada, semente (Thing thrown, seed), e ⲥⲉⲧⲉⲃⲣⲏϫ, relâmpago. É o sentido que a tradução tomou, mas em outro dialeto e no masculino; a marca [?] fica. A tradução toma o verbo como nome: o que a luz lança, um arremesso, na linha de lançava para fora raios (4:10). Outra possibilidade, não provada: o verbete da fase do figo mostra as escritas ⲥⲓⲧⲉ e ⲥⲛ̅ⲧⲉ para a mesma palavra, e o Azevedo tem ⲥⲛ̅ⲧⲉ, alicerce, fundamento (p. 95 / PDF 141); a leitura seria o primeiro alicerce jaz abaixo de todas, o que combinaria com o verbo jazer. Fica a forma do manuscrito, sem troca. A sintaxe também é difícil: depois de ⲕⲏ, jaz, vem uma relativa (que [está] abaixo de todas elas) sem nome a que se prenda. As duas traduções de apoio leem o verbo dentro da relativa (which was below them all; which was placed below them all), como se o copta fosse ⲉⲧⲕⲏ ⲙ̅ⲡⲉⲥⲏⲧ ⲙ̅ⲙⲟⲟⲩ ⲧⲏⲣⲟⲩ: o primeiro arremesso [?], que jaz abaixo de todas elas, com 4:16 e 4:17 em uma oração só. Essas palavras, nessa ordem, são a segunda leitura que Schmidt propõe no aparato da linha 21 da p. 7, cujo lema é a forma de 4:15; a linha 21 tem as duas frases, e não é seguro se a proposta vale também para 4:16. A tradução segue a ordem do manuscrito. As duas traduções de apoio, lidas depois, não fecham a dúvida: MacDermot tem ray, raio (PDF 35), e a tradução inglesa que acompanha a fonte digital tem glory, glória; nenhuma das duas diz de onde tira o sentido. A passagem vai para REVISAO-PENDENTE.md.
+### PS4-N08 | 4:17 | Da semelhança da luz; não tendo ele ainda subido; igual a ela somente na sua luz. ⲉⲥⲟ ⲙ̅ⲡⲓⲛⲉ ⲛ̅ é ser da semelhança de; ⲉⲓⲛⲉ é semelhança, como em 1:8. A luz que veio sobre Iesous é a de 2:15 e 3:1. ⲉⲙⲡⲁⲧϥ̅ⲃⲱⲕ é a forma do ainda não (Steindorff § 315 e 316, p. 149 / PDF 175): quando ele ainda não tinha subido, isto é, antes de subir. Em e sendo igual a ela, o copta tem dois pronomes masculinos (ⲉϥϣⲏϣ ⲟⲩⲃⲏϥ): o sujeito não pode ser ⲧϣⲟⲣⲡ̅ ⲛ̅ⲥⲓⲧⲉ, que é feminino, a não ser que a concordância tenha passado para luz (ⲟⲩⲟⲉⲓⲛ, masculino). As leituras são: a primeira maneira é igual à luz de antes somente na sua luz; ou a luz de antes era igual a ele (Iesous) somente na luz dele. Há uma terceira leitura: os dois pronomes retomam a mesma luz de antes, que seria igual somente a si mesma na sua luz (é a da tradução inglesa da fonte digital: like only itself). ⲙ̅ⲙⲁⲧⲉ é somente e também grandemente (Azevedo p. 50 / PDF 96: greatly, only); com o segundo sentido a frase diz muito igual a ela na sua luz, que é a leitura de MacDermot (quite equal to it). A tradução fica com a primeira leitura: em português o segundo sendo continua o sujeito do primeiro (o arremesso), e a ela é a luz que veio sobre Iesous. As outras leituras ficam aqui e a passagem vai para a revisão.
+### PS4-N09 | 4:18 | As três maneiras de luz. O copta põe o artigo no singular diante do número (ⲧϣⲟⲙⲧⲉ ⲛ̅ϩⲉ), como é regra com os números. De luz vem duas vezes (as três maneiras de luz, várias espécies de luz), e a tradução repete.
+
+# Termos novos
+*** terremoto (ⲕⲙ̅ⲧⲟ)
+*** chorar (ⲣⲓⲙⲉ)
+*** porventura (ⲁⲣⲁ)
+*** dissolver (ⲃⲱⲗ ⲉⲃⲟⲗ)
+*** momento (ⲛⲁⲩ, nome)
+*** abrir (ⲟⲩⲱⲛ)
+*** não é possível (ⲙⲛ̅ϣϭⲟⲙ)
+*** homem do mundo (ⲣⲙ̅ⲛ̅ⲕⲟⲥⲙⲟⲥ)
+*** grandemente (ⲉⲙⲁⲧⲉ)
+*** superar (ⲟⲩⲟⲧⲃ̅ ⲉ)
+*** alguns (ϩⲟⲓ̈ⲛⲉ)
+*** maneira (ϩⲉ)
+*** meio (ⲙⲏⲧⲉ)
+*** arremesso [?] (ⲥⲓⲧⲉ)
+*** jazer (ⲕⲏ)

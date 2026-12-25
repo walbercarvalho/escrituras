@@ -52,7 +52,7 @@ Inventário atual: 106 linhas com [?], contendo 123 ocorrências do marcador. A 
 | 1QS-VI-05 | [1QS VI,25](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VI.md) | A exclusão da pureza [?] mantém a questão técnica de N11. | [N17](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VI.md#n17) | Revisão futura |
 | 1QS-VI-06 | [1QS VI,26](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VI.md) | Desfazer o fundamento [?] traduz לפרוע את יסוד עמיתו. | [N18](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VI.md#n18) | Revisão futura |
 | 1QS-VI-07 | [1QS VI,26](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VI.md) | Rebelando-se [?] para באמרות: proposta de ligação a מרה, com grafia/forma particular; Klein p. | [N19](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VI.md#n19) | Revisão futura |
-| 1QS-VI-08 | [1QS VI,27](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VI.md) | [E] sua mão trouxer salvação para ele [?]: ישע Hiphil salvar/ajudar, Klein p. | [N20](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VI.md#n20) | Revisão futura; redação trocada em 25/12/2026 (F112), dúvida mantida |
+| 1QS-VI-08 | [1QS VI,27](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VI.md) | [E] sua mão trouxer salvação para ele [?]: ישע Hiphil salvar/ajudar, Klein p. | [N20](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VI.md#n20) | Revisão futura; redação trocada em 25/12/2026 (F139), dúvida mantida |
 | 1QS-VII-01 | [1QS VII,1](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VII.md) | Por terror diante da aflição [?] traduz להבעת מצרה. | [N1](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VII.md#n1) | Revisão futura |
 | 1QS-VII-02 | [1QS VII,3](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VII.md) | Por sua pessoa [?] para על נפשו conserva a dificuldade: pode indicar punição que atinge sua vida ou sua pessoa, não apenas afastamento ritual. | [N3](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VII.md#n3) | Revisão futura |
 | 1QS-VII-03 | [1QS VII,3](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VII.md) | Por sua pessoa [?] para על נפשו conserva a dificuldade: pode indicar punição que atinge sua vida ou sua pessoa, não apenas afastamento ritual. | [N3](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VII.md#n3) | Revisão futura |
@@ -82,13 +82,13 @@ Inventário atual: 106 linhas com [?], contendo 123 ocorrências do marcador. A 
 | 1QS-VIII-10 | [1QS VIII,12](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | Por temor de uma ruach que recua [?]. | [N15](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n15) | Revisão futura |
 | 1QS-VIII-11 | [1QS VIII,13](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | A expressão nestas ordenações é supralinear na fonte; foi ligada à existência da comunidade antes da separação. | [N16](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n16) | Revisão futura |
 | 1QS-VIII-12 | [1QS VIII,13](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | Caminho dele [?]. | [N17](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n17) | Revisão futura |
-| 1QS-VIII-13 | [1QS VIII,17](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | Por sua ruach de santidade mantém o possessivo da fonte sem resolver doutrina. | [N21](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n21) | Resolvida em 25/12/2026 (F112): com mão elevada [em desafio], sem [?] |
+| 1QS-VIII-13 | [1QS VIII,17](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | Por sua ruach de santidade mantém o possessivo da fonte sem resolver doutrina. | [N21](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n21) | Resolvida em 25/12/2026 (F139): com mão elevada [em desafio], sem [?] |
 | 1QS-VIII-14 | [1QS VIII,17](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | Pureza [?] retoma a questão técnica de VI N11 e VII N18. | [N22](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n22) | Revisão futura |
-| 1QS-VIII-15 | [1QS VIII,22](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | Por sua ruach de santidade mantém o possessivo da fonte sem resolver doutrina. | [N21](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n21) | Resolvida em 25/12/2026 (F112): com mão elevada [em desafio], sem [?] |
+| 1QS-VIII-15 | [1QS VIII,22](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | Por sua ruach de santidade mantém o possessivo da fonte sem resolver doutrina. | [N21](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n21) | Resolvida em 25/12/2026 (F139): com mão elevada [em desafio], sem [?] |
 | 1QS-VIII-16 | [1QS VIII,24](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | Pureza [?] retoma a questão técnica de VI N11 e VII N18. | [N22](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n22) | Revisão futura |
 | 1QS-VIII-17 | [1QS VIII,25](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | Examinarão o juízo mantém דרשו המשפט como redação jurídica. | [N25](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n25) | Revisão futura |
 | 1QS-VIII-18 | [1QS VIII,25](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md) | Não [será consultado] [?] segue [יש]אל como Niphal. | [N26](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-VIII.md#n26) | Revisão futura |
-| 1QS-IX-01 | [1QS IX,1](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md) | A seção continua VIII,24-27. | [N1](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md#n1) | Resolvida em 25/12/2026 (F112): com mão elevada [em desafio], sem [?] |
+| 1QS-IX-01 | [1QS IX,1](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md) | A seção continua VIII,24-27. | [N1](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md#n1) | Resolvida em 25/12/2026 (F139): com mão elevada [em desafio], sem [?] |
 | 1QS-IX-02 | [1QS IX,3](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md) | Para fundamento [?] de ruach de santidade. | [N3](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md#n3) | Revisão futura |
 | 1QS-IX-03 | [1QS IX,4](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md) | [Mais] que a carne ... | [N5](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md#n5) | Revisão futura |
 | 1QS-IX-04 | [1QS IX,7](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md) | Sairá o lote [?]. | [N9](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-IX.md#n9) | Revisão futura |
@@ -123,7 +123,7 @@ Inventário atual: 106 linhas com [?], contendo 123 ocorrências do marcador. A 
 | 1QS-XI-03 | [1QS XI,3](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-XI.md) | ואורת לבבי [?] ficou e a luz de meu coração, oração nominal/elíptica. אורה é nome feminino de luz, Klein p. 14 / PDF 30, mas o verbete não resolve אורת nem fornece verbo iluminar nesta frase | N4 | Revisão futura |
 | 1QS-XI-04 | [1QS XI,4](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-XI.md) | ברז נהיה | N5 | Revisão futura |
 | 1QS-XI-05 | [1QS XI,4](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-XI.md) | יזד עזרע recebe a proposta editorial (יזדעזע). [Tremerá] [?] depende dessa correção; não é uma forma verbal regular conservada. O sujeito pode ser caminho ou o orante por concordância de sen | N6 | Revisão futura |
-| 1QS-XI-06 | [1QS XI,6](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-XI.md) | Conhecimento que ficou oculto ao mortal [?] reordena אשר נסתרה מאנוש דעה; o feminino נסתרה pode retomar תושיה, sabedoria, enquanto דעה é aposição ou objeto de contemplou. O rascunho qualific | N8 | Resolvida em 25/12/2026 (F112): sabedoria que ficou oculta ao mortal, sem [?] |
+| 1QS-XI-06 | [1QS XI,6](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-XI.md) | Conhecimento que ficou oculto ao mortal [?] reordena אשר נסתרה מאנוש דעה; o feminino נסתרה pode retomar תושיה, sabedoria, enquanto דעה é aposição ou objeto de contemplou. O rascunho qualific | N8 | Resolvida em 25/12/2026 (F139): sabedoria que ficou oculta ao mortal, sem [?] |
 | 1QS-XI-07 | [1QS XI,6](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-XI.md) | מקוה [?] admite reservatório/reunião de águas e esperança, Klein p. 378 / PDF 394. Fonte e nascente favorecem reservatório de força na imagem; esperança de força continua alternativa. O verb | N9 | Revisão futura |
 | 1QS-XI-08 | [1QS XI,8](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-XI.md) | סוד em conselho reservado e em fundamento [?] podem ser homógrafos distintos. Consulta anterior DCH VI p. 125-128 / PDF 126-129, especialmente p. 128, cita 1QS XI,8; não foi declarada nova l | N12 | Revisão futura |
 | 1QS-XI-09 | [1QS XI,9](05-traducao/mar-morto/01-regra-da-comunidade/1qs-coluna-XI.md) | ואני לאדם רשעה [?] admite pertença à humanidade de perversidade, [pertenço], mas a distribuição nominal é incerta. [Pertencem] em 10 explicita elipse após culpas, transgressões e pecados em  | N13 | Revisão futura |
@@ -1037,3 +1037,143 @@ Material: 1 Enoque em ge'ez, texto de Dillmann 1851 (transcrição de HaCohen co
 | geez-100-9 | 100:9, እለ ፡ ግብረ ፡ ረሳዕክሙ | que, [em] obra, agistes impiamente [?]: ረሳዕክሙ é perfeito de 2ª m. pl. de ረስዐ; ግብረ fica como acusativo de referência, função que não está clara; Knibb, that you have impiously done. Charles 1906: ver [enoque-100.md, E100-C01](05-traducao/enoque/01-geez-dillmann/enoque-100.md#e100-c01). | [enoque-100.md, E100-N03](05-traducao/enoque/01-geez-dillmann/enoque-100.md#e100-n03) | Aberta |
 | geez-103-14 | 103:14, ኀበ ፡ መላእክት | junto aos anjos [?]: o Lexicon (col.48/PDF48) dá também chefe, prefeito para መልአክ; Knibb, rulers; em 104:3 a mesma questão fica só na nota. Charles 1906: ver [enoque-103.md, E103-C01](05-traducao/enoque/01-geez-dillmann/enoque-103.md#e103-c01). | [enoque-103.md, E103-N03](05-traducao/enoque/01-geez-dillmann/enoque-103.md#e103-n03) | Aberta |
 | geez-108-10 | 108:10, እምእስትንፋሶሙ ፡ ዘለዓለም | mais do que o fôlego deles eterno [?]: ዘለዓለም é eterno no glossário, mas pode ser do mundo, como ዓለም em 108:8 (Knibb, their life in the world), ou ir com amando (para sempre) ou com o céu. Charles 1906: ver [enoque-108.md, E108-C01](05-traducao/enoque/01-geez-dillmann/enoque-108.md#e108-c01). | [enoque-108.md, E108-N03](05-traducao/enoque/01-geez-dillmann/enoque-108.md#e108-n03) | Aberta |
+
+## Evangelho de Tomé (NHC II,2), copta, páginas 33 a 37, 24/12/2026
+
+Material: Evangelho de Tomé, Códice II de Nag Hammadi, texto digital de Dilley conferido na imagem de Layton. Página 32 sem [?]; páginas 33 a 37 com um [?] no texto (34,13). A linha 35,14 fica sem [?] porque as duas leituras dão a mesma frase portuguesa, e entra aqui porque Layton marca o texto como corrompido.
+
+| Identificação | Passagem | O que revisar | Nota da entrega | Estado |
+|---|---|---|---|---|
+| tome-34-13 | 34,12-13, ⲁϥ-ⲉⲓ ⲛ̄ⲥⲉ ⲉⲥⲟⲧⲉ | Veio a sessenta por medida [?]: ⲥⲟⲧⲉ não tem no Azevedo sentido de medida (p. 91 / PDF 137, três remissões); o verbo ⲁϥⲉⲓ ⲛ̄ pode estar corrompido (aparato de Layton, p. 56 / PDF 61). | [tome-34.md, T34-N05](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-34.md#t34-n05) | Aberta |
+| tome-35-14 | 35,13-14, ⲛ̄ⲥⲣⲱϩⲕ | E vos queimará: o verbo está no feminino, e fogo é masculino; Layton marca o ponto como corrompido (p. 58 / PDF 63). O português não muda. | [tome-35.md, T35-N06](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-35.md#t35-n06) | Aberta |
+
+## Pistis Sophia (Códice Askew), capítulo 1, 24/12/2026
+
+Material: Pistis Sophia, Códice Askew, texto-base do Coptic Scriptorium conferido na imagem de Schmidt (F114). Capítulo 1 em rascunho conferido. Em 24/12/2026, com a consulta ao léxico Liddell-Scott-Jones (LSJ, F120), três das cinco marcas [?] foram retiradas (ps-1-7, ps-1-17, ps-1-26); têm [?] no texto ps-1-21 e ps-1-44. Sem marca no texto: ps-1-16 (verbete), aberta; ps-1-10 (tempo segundo), decidida por Walber (F124); ps-1-45 (análise), resolvida com a gramática de Steindorff (F123).
+
+| Identificação | Passagem | O que revisar | Nota da entrega | Estado |
+|---|---|---|---|---|
+| ps-1-7 | 1:7, ⲭⲱⲣⲏⲙⲁ | espaço [?]: χώρημα não tinha verbete nos dicionários da pasta; o sentido vinha de χωρέω (Strong 5562) e de χώρα (Azevedo p. 123; Strong 5561). | [pistis-sophia-001.md, PS1-N09](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-001.md#ps1-n09) | Resolvida em 24/12/2026: o LSJ (arquivo 25, n115202) dá space, room; cavity; receptacle. Fica espaço, sem [?]; recipiente é a outra leitura possível. |
+| ps-1-17 | 1:17 e 1:37, ⲡⲁⲣⲁⲥⲧⲁⲧⲏⲥ | assistentes [?]: παραστάτης sem verbete na pasta; o sentido vinha de παρίστημι (Strong 3936). | [pistis-sophia-001.md, PS1-N17](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-001.md#ps1-n17) | Resolvida em 24/12/2026: o LSJ (arquivo 17, n78808) dá one who stands by or near; comrade; assistant, supporter. Fica assistentes, sem [?]. |
+| ps-1-21 | 1:21 e 1:29, ⲡⲣⲟⲃⲟⲗⲟⲟⲩⲉ | emissões [?]: o LSJ (arquivo 17, n86845) dá para προβολή pôr à frente, brotar, saliência, coisa posta à frente, e não registra o uso do texto (seres que saem de outro); o sentido vem de pôr para fora e de προβάλλω (Strong 4261); a tradução corrente é emanações. Conferir num léxico do grego cristão e gnóstico. | [pistis-sophia-001.md, PS1-N21](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-001.md#ps1-n21) | Aberta |
+| ps-1-26 | 1:26, ⲇⲉⲕⲁⲛⲟⲥ | decanos [?]: δεκανός sem verbete na pasta; ficava a forma portuguesa da própria palavra. | [pistis-sophia-001.md, PS1-N23](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-001.md#ps1-n23) | Resolvida em 24/12/2026: o LSJ (arquivo 4, n23854) dá, na astrologia, trinta e seis divindades, cada uma à frente de dez graus do zodíaco. Fica decanos, sem [?]. |
+| ps-1-44 | 1:44, ϩⲛ̅ⲁϣ ⲛ̅ⲧⲟⲡⲟⲥ | De que [?] lugar eu saí: ⲁϣ é interrogativo no Azevedo (p. 8); as duas traduções de apoio leem tal e tal lugar, como afirmação, uso que o Azevedo não registra. | [pistis-sophia-001.md, PS1-N32](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-001.md#ps1-n32) | Aberta |
+| ps-1-45 | 1:45 e 1:49, ⲉϣⲁϥϫⲟⲟⲥ, ⲉϣⲁⲣⲉ; 1:18, 1:28, 1:37 e 1:44, ⲉⲛⲉⲙ̅ⲡⲉ | costumava dizer; não tinha dito: a função do ⲉ na frente do hábito e do pretérito não tinha sido conferida (circunstância ou tempo segundo), por falta de gramática copta na pasta. | [pistis-sophia-001.md, PS1-N33](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-001.md#ps1-n33) | Resolvida em 24/12/2026: Steindorff, § 319 e 320 (p. 150 e 151), ⲉⲛⲉ é variante de ⲛⲉ, e a gramática cita a frase 1:18 como Jesus não tinha dito; § 326 e 328 (p. 153 e 154), ⲉϣⲁⲣⲉ- é o hábito em oração de circunstância e também em frase independente. Tradução mantida (PS1-N18, PS1-N33). |
+| ps-1-16 | 1:16, 1:39, ⲭⲁⲣⲁⲅⲙⲏ | marcas, sem marca no texto: para a forma χαραγμή o LSJ só registra pão, num papiro dos séculos V-VI (arquivo 25, n113331); o sentido usado é o de χάραγμα, marca gravada, impressa ou feita a ferro (LSJ n113330; Abbott-Smith p. 479; Strong 5480). Conferir a forma num léxico do grego cristão e gnóstico. | [pistis-sophia-001.md, PS1-N16](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-001.md#ps1-n16) | Aberta |
+| ps-1-10 | 1:10 e 1:45, ⲛ̅ⲧⲁⲓ̈ⲉⲓ̅ | Foi daquele [primeiro] mistério que eu saí, sem marca no texto: a tradução lê o perfeito II como frase com peso no complemento; Steindorff (§ 298 a 300, p. 143) lhe dá o sentido de perfeito simples (Eu saí daquele mistério). A descrição seguida na tradução não está em nenhum livro da pasta. Vale para todo tempo segundo do livro. | [pistis-sophia-001.md, PS1-N12](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-001.md#ps1-n12) | Decidida em 24/12/2026 (F124): Walber mandou manter foi ... que no livro inteiro. |
+
+## Pistis Sophia (Códice Askew), capítulos 2 a 6, 24/12/2026
+
+Material: Pistis Sophia, Códice Askew, texto-base do Coptic Scriptorium conferido na imagem de Schmidt (F114). Capítulos 2 a 6 em rascunho conferido e relido por leitor independente. Uma marca [?] no texto (ps-4-16). As outras quatro linhas não têm marca no texto, porque as duas leituras estão nos dicionários da pasta; ficam aqui para a escolha de Walber.
+
+| Identificação | Passagem | O que revisar | Nota da entrega | Estado |
+|---|---|---|---|---|
+| ps-4-16 | 4:16, ⲧϣⲟⲣⲡ̅ ⲛ̅ⲥⲓⲧⲉ ⲕⲏ ⲉⲧⲙ̅ⲡⲉⲥⲏⲧ | O primeiro arremesso [?] jaz: ⲥⲓⲧⲉ é aqui nome feminino de uma das três maneiras da luz. O Azevedo só tem o verbo lançar, arremessar, semear (p. 87 / PDF 133), com o nome ⲥⲟⲧⲉ, flecha; o dicionário boáirico da pasta, que é só apoio, dá o nome masculino coisa lançada, semente (PDF 96 e 97). As traduções de apoio têm ray e glory. Outra saída é ler ⲥⲛ̅ⲧⲉ, alicerce. Há ainda a ordem das palavras: os apoios leem o primeiro arremesso, que jaz abaixo de todas elas, como a segunda emenda do aparato de Schmidt (p. 7, l. 21), cujo lema é a forma de 4:15. Conferir no dicionário de Crum, que não está na pasta. | [pistis-sophia-004.md, PS4-N07](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-004.md#ps4-n07) | Aberta |
+| ps-4-17 | 4:17, ⲉϥϣⲏϣ ⲟⲩⲃⲏϥ ⲙ̅ⲙⲁⲧⲉ | E sendo igual a ela somente na sua luz, sem marca no texto: os dois pronomes são masculinos e o nome anterior é feminino; há três leituras de quem é igual a quem, e ⲙ̅ⲙⲁⲧⲉ é somente e também grandemente (Azevedo p. 50 / PDF 96). MacDermot: quite equal to it; inglês da fonte: like only itself. | [pistis-sophia-004.md, PS4-N08](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-004.md#ps4-n08) | Aberta |
+| ps-2-8 | 2:8, ⲃⲁⲥⲓⲥ | Da sua base, sem marca no texto: βάσις é passo, pé e também base, pedestal (LSJ, arquivo 2, n19563); o Azevedo dá human foot; course (p. 10 / PDF 56). A outra leitura é o sol saiu no seu curso. | [pistis-sophia-002.md, PS2-N08](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-002.md#ps2-n08) | Aberta |
+| ps-6-2 | 6:2, ⲉⲙⲙⲟⲛ | Com efeito, sem marca no texto: as duas traduções de apoio leem senão (otherwise), com os verbos no presente; o copta tem os verbos no perfeito. | [pistis-sophia-006.md, PS6-N02](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-006.md#ps6-n02) | Aberta |
+| ps-6-5 | 6:5, ϩⲛ̅ⲟⲩ ⲛ̅ⲧⲟϥ ⲛⲉ | Ou o que são, por sua vez, sem marca no texto: a tradução lê ϩⲛ̅- como o artigo indefinido do plural com o interrogativo ⲟⲩ (Azevedo p. 150 / PDF 196 e p. 113 / PDF 159). A outra leitura é a preposição em: em que são, por que razão; é a das duas traduções de apoio e a da divisão de palavras de Schmidt (p. 8, l. 19). No capítulo 2 o artigo do plural vem escrito ϩⲉⲛ. | [pistis-sophia-006.md, PS6-N04](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-006.md#ps6-n04) | Aberta |
+
+## Evangelho de Tomé (NHC II,2), copta, páginas 38 a 42, 24/12/2026
+
+Material: Evangelho de Tomé, Códice II de Nag Hammadi, texto digital de Dilley conferido na imagem de Layton. Dois [?] no texto.
+
+| Identificação | Passagem | O que revisar | Nota da entrega | Estado |
+|---|---|---|---|---|
+| tome-39-34 | 39,33-34, ϫⲟⲡϫⲡ | E as pisardes [?]: o Azevedo dá sentir, apalpar (p. 166 / PDF 212; remissão na p. 172 / PDF 218), e o Takla, boáirico, também; pisar vem só do contexto. | [tome-39.md, T39-N16](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-39.md#t39-n16) | Aberta |
+| tome-41-9 | 41,8-9, ⲛⲟⲩⲱϭⲡ ⲛ̄ϭⲓ ⲛⲉϥⲃⲁⲗ | Para que não se quebrem os seus olhos [?]: quebrar com os olhos por sujeito não tem sentido claro, não se sabe de quem são os olhos, e Layton anota que o verbo pode estar corrompido (p. 70 / PDF 75). | [tome-41.md, T41-N05](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-41.md#t41-n05) | Aberta |
+
+## Evangelho de Tomé (NHC II,2), copta, páginas 43 a 47, 24/12/2026
+
+Material: Evangelho de Tomé, Códice II de Nag Hammadi, texto digital de Dilley conferido na imagem de Layton. Seis [?] no texto; em cinco deles Layton marca a passagem como corrompida.
+
+| Identificação | Passagem | O que revisar | Nota da entrega | Estado |
+|---|---|---|---|---|
+| tome-43-14 | 43,14-15, ⲡⲏ ⲙ̄ⲡⲕⲱⲧⲉ ⲙ̄ⲡⲉϩⲓⲉⲓⲃ | Aquele [está] em volta [?] do cordeiro: frase sem verbo, corrompida segundo Layton; Guillaumont supõe a pergunta por que ele leva o cordeiro consigo? | [tome-43.md, T43-N08](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-43.md#t43-n08) | Aberta |
+| tome-43-26 | 43,26, ϩⲱⲥ ⲉⲃⲟⲗ ϩⲛ̄ⲟⲩⲁ | Como [vindo] de um [?]: corrompida segundo Layton; as explicações registradas são como um estranho, como de quem e como de alguém. | [tome-43.md, T43-N13](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-43.md#t43-n13) | Aberta |
+| tome-43-32 | 43,32, ⲉϥϣⲏϥ | Devastado [?]: a letra do códice; com ϣⲏϣ, igual, faria par com dividido (Guillaumont, com hesitação). | [tome-43.md, T43-N16](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-43.md#t43-n16) | Aberta |
+| tome-45-9 | 45,9-10, ⲙ̄ⲡⲉϥⲥⲟⲩⲱⲛⲟⲩ | Talvez ele não os tenha conhecido [?]: a letra do códice; com ⲙ̄ⲡⲟⲩⲥⲟⲩⲱⲛϥ seria eles não o conheceram (Guillaumont). | [tome-45.md, T45-N04](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-45.md#t45-n04) | Aberta |
+| tome-45-24 | 45,23-24, ϩⲙ̄ⲡⲙⲁ ⲉⲛⲧⲁⲩⲇⲓⲱⲕⲉ ⲙ̄ⲙⲱⲧⲛ̄ | Não acharão lugar no lugar em que vos perseguiram [?]: sentido sem clareza; Guillaumont e Quecke supõem textos diferentes. | [tome-45.md, T45-N09](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-45.md#t45-n09) | Aberta |
+| tome-46-11 | 46,11, ⲧϣⲱⲛⲉ | Doença [?]: a letra do códice (Azevedo p. 140 / PDF 186); Layton manda corrigir para ϣⲱⲧⲉ, poço, com Guillaumont. | [tome-46.md, T46-N05](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-46.md#t46-n05) | Aberta |
+
+## Pistis Sophia (Códice Askew), capítulos 7 a 11, 24/12/2026
+
+Material: Pistis Sophia, Códice Askew, texto-base do Coptic Scriptorium conferido na imagem de Schmidt (F114). Capítulos 7 a 11 em rascunho conferido e relido por leitor independente. Duas marcas [?] no texto: ps-10-2 e emissões em 10:12, que repete a pendência do capítulo 1 (PS1-N21) e não ganha linha nova. As outras três linhas não têm marca no texto.
+
+| Identificação | Passagem | O que revisar | Nota da entrega | Estado |
+|---|---|---|---|---|
+| ps-10-2 | 10:2, ϩⲛ̅ϯⲏ ⲡⲥϩⲁⲓ̈ | Em cinco [?] [palavras] de escrita: ϯⲏ é lido como numeral pela análise da fonte digital, mas o Azevedo só registra cinco como ϯⲟⲩ, ϯⲉ e ϯ (p. 103 / PDF 149). O impresso divide ϯⲏⲡ ⲥϩⲁⲓ̈ (p. 16, l. 17). A favor de cinco: seguem cinco grupos de letras. Conferir no dicionário de Crum, que não está na pasta. | [pistis-sophia-010.md, PS10-N02](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-010.md#ps10-n02) | Aberta |
+| ps-7-19 | 7:19, ϩⲁⲧⲛ̅ⲉϩⲏ | Antes de nós, sem marca no texto: é a letra do manuscrito; as duas traduções de apoio têm antes de mim, e a mesma frase segue com o meu caminho, no singular. | [pistis-sophia-007.md, PS7-N14](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-007.md#ps7-n14) | Aberta |
+| ps-10-4 | 10:4, ⲛ̅ⲧⲟⲕ ⲡⲉ ⲡϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ | Tu és o primeiro mistério, sem marca no texto: a fonte digital tem ⲛ̅ⲧⲟϥ, ele; o impresso de Schmidt tem ⲛ̅ⲧⲟⲕ, tu (p. 17), conferido na imagem por mim e pelo leitor independente (F37). A troca muda o sentido. Conferir na imagem do códice, que não está na pasta. | [pistis-sophia-010.md, PS10-N05](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-010.md#ps10-n05) | Aberta |
+| ps-11-1 | 11:1, ⲉⲛⲉⲓ̈ϣⲟⲟⲡ ⲙ̅ⲙⲟϥ | A luz que eu era, sem marca no texto: é a forma corrigida pelo copista. Schmidt propõe ⲉⲛⲉϥϣⲟⲟⲡ ⲙ̅ⲙⲟⲓ̈, a luz que estava em mim (aparato da p. 20, l. 17). | [pistis-sophia-011.md, PS11-N02](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-011.md#ps11-n02) | Aberta |
+
+## Pistis Sophia (Códice Askew), capítulos 12 a 16, 25/12/2026
+
+Material: Pistis Sophia, Códice Askew, texto-base do Coptic Scriptorium conferido na imagem de Schmidt (F114). Capítulos 12 a 16 em rascunho conferido e relido por leitor independente. Nenhuma marca [?] no texto: as palavras são claras, e a dúvida é de leitura da frase.
+
+| Identificação | Passagem | O que revisar | Nota da entrega | Estado |
+|---|---|---|---|---|
+| ps-14-8 | 14:8, ⲛ̅ϣⲙⲟⲩⲛ ⲛ̅ϣⲟ ⲙⲛ̅ⲥⲁϣϥ̅ ⲛ̅ϣⲉ ⲛ̅ⲧⲃⲁ | Oito mil e setecentas miríades de vezes: 8.700 vezes dez mil, ou oito mil e mais setecentas miríades. No manuscrito há letras apagadas neste ponto (aparato da p. 24, l. 18). | [pistis-sophia-014.md, PS14-N09](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-014.md#ps14-n09) | Aberta |
+| ps-15-3 | 15:3 e 15:4, ϩⲙ̅ⲡⲟⲩⲟⲉⲓⲛ | Guerrear na luz, ao pé da letra; as duas traduções de apoio leem contra a luz, e 16:1 diz contra com outra preposição. | [pistis-sophia-015.md, PS15-N04](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-015.md#ps15-n04) | Aberta |
+| ps-15-6 | 15:5 a 15:8, os possessivos e o sujeito de não possam | As suas práticas, os seus mistérios, as suas magias: dos homens, dos anjos ou dos invocados. Quem não pode consumar: os invocados ou os homens. O copta não decide. | [pistis-sophia-015.md, PS15-N07](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-015.md#ps15-n07) | Aberta |
+| ps-15-9 | 15:9, ⲁⲩϫⲱⲕ | E consumaram: a letra do manuscrito. Schmidt manda ler ⲉⲩϫⲱⲕ, consumando (aparato da p. 25, l. 18), como em 15:10 e 16:3. | [pistis-sophia-015.md, PS15-N08](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-015.md#ps15-n08) | Aberta |
+
+## Evangelho de Tomé (NHC II,2), copta, páginas 48 a 51, 25/12/2026
+
+Material: Evangelho de Tomé, Códice II de Nag Hammadi, texto digital de Dilley conferido na imagem de Layton. Dois [?] no texto. A linha 50,9 entra pela letra do códice, sem efeito no português. A linha 51,4-5 não leva [?], porque o português é uma das duas correções de Layton, e entra aqui porque ele marca a passagem como corrompida.
+
+| Identificação | Passagem | O que revisar | Nota da entrega | Estado |
+|---|---|---|---|---|
+| tome-49-4 | 49,4, ⲛ̄ⲥⲁⲉⲓⲣ | Fermento [?]: a forma do códice é, nos dicionários, a da palavra colostro, manteiga; fermento é ⲥⲓⲣ, ⲥⲉⲣⲉ (Azevedo p. 87 / PDF 133; Coptic Dictionary Online C3685). O sentido vem da massa e dos pães. | [tome-49.md, T49-N03](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-49.md#t49-n03) | Aberta |
+| tome-50-9 | 50,9, ⲁⲩⲱ ⲛ̄ϥⲙⲟⲩⲣ | E se cinja: Dilley transcreve ⲁⲩⲱ, Layton não (p. 90 / PDF 95). Conferir na imagem do códice, que não está na pasta; o português não muda. | [tome-50.md, T50-N03](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-50.md#t50-n03) | Aberta |
+| tome-51-5 | 51,4-5, ⲡⲉⲛⲧⲁϩϭⲓⲛⲉ … ⲛ̄ϥⲣ̄ⲣⲙ̄ⲙⲁⲟ | Aquele que achou o mundo e se tornou rico: Layton marca a frase como corrompida e propõe duas correções, aquele que achar e se tornar rico ou aquele que achou e se tornou rico. | [tome-51.md, T51-N03](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-51.md#t51-n03) | Aberta |
+| tome-51-8 | 51,8-10, ⲟⲩⲭ ϩⲟⲧⲓ ⲉⲓ︤ⲥ︥ ϫⲱ ⲙ̄ⲙⲟⲥ | Não é que Iesous diz [?]: pergunta que espera sim ou negação; possivelmente corrompida segundo Layton. | [tome-51.md, T51-N05](05-traducao/nag-hammadi/01-evangelho-de-tome/tome-51.md#t51-n05) | Aberta |
+
+## Pistis Sophia (Códice Askew), capítulos 17 a 21, 25/12/2026
+
+Material: Pistis Sophia, Códice Askew, texto-base do Coptic Scriptorium conferido na imagem de Schmidt (F114). Capítulos 17 a 21 em rascunho conferido e relido por leitor independente. Três marcas [?] no texto: ps-18-22, ps-20-4 e ps-21-19. As outras duas linhas não têm marca no texto.
+
+| Identificação | Passagem | O que revisar | Nota da entrega | Estado |
+|---|---|---|---|---|
+| ps-18-22 | 18:22, ϫⲟⲕⲣ̅ | Coração temperado [?] para dentro do reino dos céus: o Azevedo só dá salgar, temperar (p. 174 / PDF 220). As duas traduções de apoio leem dirigido ou erguido. Conferir no dicionário de Crum, que não está na pasta. | [pistis-sophia-018.md, PS18-N14](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-018.md#ps18-n14) | Aberta |
+| ps-20-4 | 20:4, ⲥⲉⲛⲁⲉⲓⲣⲉ ⲛ̅ⲟⲩⲗⲟⲉⲓϭⲉ | Farão um pretexto [?]: ⲗⲟⲉⲓϭⲉ é causa, motivo, pretexto (Azevedo p. 42 / PDF 88); a locução com fazer não está no verbete. As duas traduções de apoio leem tomar emprestado. | [pistis-sophia-020.md, PS20-N03](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-020.md#ps20-n03) | Aberta |
+| ps-21-19 | 21:19, ϭⲓⲛⲙⲟⲩϩ ⲉⲃⲟⲗ | Em todo o seu completar-se [?]: ⲙⲟⲩϩ é encher, olhar ou arder (Azevedo p. 56 / PDF 102), e a forma com ⲉⲃⲟⲗ não está no verbete. | [pistis-sophia-021.md, PS21-N11](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-021.md#ps21-n11) | Aberta |
+| ps-18-15 | 18:15, ⲛ̅ϩⲏⲧⲟⲩ | De dentro do seu ventre, ou de dentro deles: a forma é a mesma. | [pistis-sophia-018.md, PS18-N11](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-018.md#ps18-n11) | Aberta |
+| ps-18-21 | 18:21, ⲉⲧⲃⲉⲧϭⲟⲙ ⲛ̅ⲟⲩⲟⲉⲓⲛ | Por causa da força de luz: ligada ao que vem depois, como na tradução, ou ao que vem antes (não sabereis mais). | [pistis-sophia-018.md, PS18-N13](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-018.md#ps18-n13) | Aberta |
+
+## Pistis Sophia (Códice Askew), capítulos 22 a 26, 25/12/2026
+
+Material: Pistis Sophia, Códice Askew, texto-base do Coptic Scriptorium conferido na imagem de Schmidt (F114). Capítulos 22 a 26 em rascunho conferido e relido por leitor independente. Duas marcas [?] no texto: ps-25-12 e ps-26-6. As outras três linhas não têm marca no texto.
+
+| Identificação | Passagem | O que revisar | Nota da entrega | Estado |
+|---|---|---|---|---|
+| ps-25-12 | 25:12, ⲉⲡⲓⲥⲡⲟⲩⲇⲁⲥⲧⲏⲥ | O apressador [?]: uma palavra só, ἐπισπουδαστής, ou aquele com σπουδαστής, o que apoia. O texto não diz se é um ser ou uma peça sobre os arcontes. | [pistis-sophia-025.md, PS25-N07](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-025.md#ps25-n07) | Aberta |
+| ps-26-6 | 26:6, ⲉⲙⲡⲉⲓϫⲱⲕ | Não tendo eu consumado [?] o número das almas perfeitas: a letra do manuscrito. Schmidt manda ler ϣⲁⲡϫⲱⲕ, até a consumação (aparato da p. 37, l. 4). | [pistis-sophia-026.md, PS26-N08](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-026.md#ps26-n08) | Aberta |
+| ps-23-11 | 23:11, ⲛ̅ⲛⲉⲧⲛⲁⲟⲩϫⲁⲓ̈ | Os que se salvarão como quem é recolhido, pela letra do manuscrito, ou como quem se recolhe, pela emenda de Schmidt. | [pistis-sophia-023.md, PS23-N08](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-023.md#ps23-n08) | Aberta |
+| ps-25-18 | 25:18, ϣⲁϥϥⲓ e ϣⲁⲩⲥⲟⲃⲧⲉ | E ele costuma tirar: a letra do manuscrito, sem sujeito claro na frase; Schmidt manda ler o plural (aparato da p. 35, l. 13). Preparar está sem objeto. | [pistis-sophia-025.md, PS25-N10](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-025.md#ps25-n10) | Aberta |
+| ps-26-5 | 26:5, ⲕⲱ ⲉⲃⲟⲗ ⲛ̅ϭⲓⲛⲉⲩⲕⲩⲕⲗⲟⲥ | Fazer que os círculos deles soltem: soltar sem objeto, com os círculos por sujeito. As duas traduções de apoio leem que os arcontes largam os círculos. | [pistis-sophia-026.md, PS26-N07](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-026.md#ps26-n07) | Aberta |
+
+## Pistis Sophia (Códice Askew), capítulos 27 a 31, 25/12/2026
+
+Material: Pistis Sophia, Códice Askew, texto-base do Coptic Scriptorium conferido na imagem de Schmidt (F114). Capítulos 27 a 31 em rascunho conferido e relido por leitor independente. Uma marca [?] no texto: ps-31-3. As outras quatro linhas não têm marca no texto.
+
+| Identificação | Passagem | O que revisar | Nota da entrega | Estado |
+|---|---|---|---|---|
+| ps-31-3 | 31:3, ⲉϩⲉⲩⲙⲛ̅ⲧⲛⲟϭ | Pensou em uma grandeza [?]: as letras ϩⲉ parecem apagadas no manuscrito, e a tradução segue Schmidt. Com elas, lê-se pensou em encontrar uma grandeza (aparato da p. 46, l. 6). | [pistis-sophia-031.md, PS31-N05](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-031.md#ps31-n05) | Aberta |
+| ps-27-6 | 27:6, 27:7 e 28:7, ⲙ̅ⲡⲉⲩϩⲟⲧ ⲉⲃⲟⲗ | Os que [estão] defronte deles: posição entre astros. O dicionário tem a expressão sem ⲉⲃⲟⲗ. | [pistis-sophia-027.md, PS27-N08](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-027.md#ps27-n08) | Aberta |
+| ps-29-3 | 29:3, 30:5, 30:7, 30:9 e 31:2, ⲁⲩⲑⲁⲇⲏⲥ | Authades como nome próprio, escolha do agente; em algumas frases pode ser só o adjetivo, arrogante. | [pistis-sophia-029.md, PS29-N04](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-029.md#ps29-n04) | Aberta |
+| ps-29-4 | 29:4, ⲡⲉⲩⲥⲱⲣ ⲉⲃⲟⲗ | A sua extensão: dos de tríplice poder, destas mesmas [coisas] ou das emissões. | [pistis-sophia-029.md, PS29-N06](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-029.md#ps29-n06) | Aberta |
+| ps-31-4 | 31:4, ⲁⲥϣⲱⲡⲉ ⲛ̅ⲟⲩⲁⲣⲭⲱⲛ | Tornou-se um arconte de face de leão: a matéria da Sophia ou a grande força. | [pistis-sophia-031.md, PS31-N09](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-031.md#ps31-n09) | Aberta |
+
+## Pistis Sophia (Códice Askew), capítulos 32 a 36, 25/12/2026
+
+Material: Pistis Sophia, Códice Askew, texto-base do Coptic Scriptorium conferido na imagem de Schmidt (F114). Capítulos 32 a 36 em rascunho conferido e relido por leitor independente. Cinco marcas [?] no texto, em quatro palavras; as duas últimas linhas são de leitura, sem marca.
+
+| Identificação | Passagem | O que revisar | Nota da entrega | Estado |
+|---|---|---|---|---|
+| ps-32-10 | 32:10 e 32:13, ϫⲟ | Os que me lançaram [?] em todos estes males: o dicionário tem dois verbos com a mesma escrita, semear e lançar, enviar. | [pistis-sophia-032.md, PS32-N14](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-032.md#ps32-n14) | Aberta |
+| ps-33-4 | 33:4, ⲛⲉϫⲏⲕ | Os [lugares] fundos [?] do mar: a forma do manuscrito não está no dicionário; a tradução segue a leitura de Schmidt, ⲛⲉⲧϣⲏⲕ (aparato da p. 53, l. 2). | [pistis-sophia-033.md, PS33-N05](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-033.md#ps33-n05) | Aberta |
+| ps-33-8 | 33:8, ϫⲓ ⲛ̅ϩⲣⲁⲩ | Entretinham-se comigo [?]: divertir-se à custa dele, falar dele ou gritar contra ele. | [pistis-sophia-033.md, PS33-N12](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-033.md#ps33-n12) | Aberta |
+| ps-35-4 | 35:4, ⲕⲁⲁⲧ | A luz me [?] deixou para trás: o manuscrito tem me, e Schmidt manda ler a (aparato da p. 57, l. 25). | [pistis-sophia-035.md, PS35-N07](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-035.md#ps35-n07) | Aberta |
+| ps-33-17 | 33:17, ⲁⲩⲟⲩⲉϩ | Acrescentaram uma transgressão: no manuscrito são os perseguidores; Schmidt pensa, com talvez, em um pedido a Deus: acrescenta. | [pistis-sophia-033.md, PS33-N20](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-033.md#ps33-n20) | Aberta |
+| ps-36-9 | 36:9, ϩⲁⲣⲟⲥ | Profetizou a respeito dela: a Pistis Sophia, como em 33:2, ou o arrependimento, que é feminino em copta. | [pistis-sophia-036.md, PS36-N05](05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-036.md#ps36-n05) | Aberta |

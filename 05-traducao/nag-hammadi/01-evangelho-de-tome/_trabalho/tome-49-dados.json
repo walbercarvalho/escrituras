@@ -1,0 +1,354 @@
+{
+ "material": "Evangelho de Tomé",
+ "testemunho": "Nag Hammadi, Códice II, tratado 2 (NHC II,2)",
+ "coluna": "49",
+ "pagina": "49",
+ "linhas_codice": "49,1-36",
+ "ditos": "fim do 95, ditos 96 a 100, e o 101, que termina em 50,1",
+ "fonte": "01-fontes/copta-nag-hammadi/coptic-scriptorium-tome/thomas_gospel.xml (Paul Dilley, Coptic Scriptorium 6.2.0, CC-BY 4.0; F112).",
+ "conferencia": "Layton, em Nag Hammadi Codex II,2-7, vol. I (Brill), p. 86 e 88 / PDF 91 e 93 (copta de 49,1-36 e aparato); introdução, p. 10-13 / PDF 15-18. Coptic Dictionary Online (KELLIA), https://coptic-dictionary.org, lemas C7662 (ϭⲗⲙⲁⲓ) e C3685 (ⲥⲓⲣ), consultados em 25/12/2026.",
+ "data": "25/12/2026",
+ "estado": "rascunho conferido, aprovado por Walber (F132), com as propostas do leitor independente já conferidas na fonte",
+ "linhas": [
+  {
+   "numero": "1",
+   "original": "ⲙ̄ⲡⲣ̄ϯ ⲉⲧⲙⲏⲥⲉ ⲁⲗⲗⲁ ϯ̣ ⲙ̣[ⲙⲟϥ] ⲙ̣ⲡ̣ⲉ̣ⲧ̣",
+   "analise": "ⲙ̄ⲡⲣ̄ϯ: imperativo negativo, não deis (Azevedo p. 102 / PDF 148). ⲉⲧⲙⲏⲥⲉ: ao juro (Azevedo p. 49 / PDF 95). ⲁⲗⲗⲁ: mas (Azevedo p. 3 / PDF 49). ϯ̣: imperativo, dai (Azevedo p. 102 / PDF 148). ⲙ̣[ⲙⲟϥ]: o, restaurado por editor (nota T49-N01). ⲙ̣ⲡ̣ⲉ̣ⲧ̣|: àquele que.",
+   "portugues": "não deis a juro, mas dai-[o] àquele"
+  },
+  {
+   "numero": "2",
+   "ditos": [
+    "96"
+   ],
+   "original": "[ⲉ]ⲧⲛⲁϫⲓⲧⲟⲩ ⲁⲛ ⲛ̄ⲧⲟⲟⲧϥ⳿ ⲡ̣[ⲉϫ]ⲉ̣ⲓ︤ⲥ︥ ϫⲉⲧⲙ︤ⲛ︥",
+   "analise": "[ⲉ]ⲧⲛⲁϫⲓⲧⲟⲩ ⲁⲛ: relativo de futuro negativo, que não recebereis (Azevedo p. 169 / PDF 215), com o objeto os; o ⲉ é de editor. ⲛ̄ⲧⲟⲟⲧϥ⳿: da mão dele (Azevedo p. 102 / PDF 148). ⲡ̣[ⲉϫ]ⲉ̣ⲓ︤ⲥ︥: disse Iesous. ϫⲉⲧⲙ︤ⲛ︥|ⲧⲉⲣⲟ: abre a fala; o reino (Azevedo p. 80 / PDF 126).",
+   "portugues": "de cuja mão não os recebereis. (96) Disse Iesous: O reino"
+  },
+  {
+   "numero": "3",
+   "original_recebido": "ⲧⲉⲣⲟ ⲙ̄ⲡⲉⲓⲱⲧ̂ ⲉⲥⲧⲛ̄ⲧⲱ[ⲛ ⲉⲩ]ⲥϩⲓⲙⲉ",
+   "original": "ⲧⲉⲣⲟ ⲙ̄ⲡⲉⲓⲱⲧ̂ ⲉⲥⲧⲛ̄ⲧⲱ[ⲛ ⲁⲩ]ⲥϩⲓⲙⲉ",
+   "analise": "ⲧⲉⲣⲟ: fim de reino. ⲙ̄ⲡⲉⲓⲱⲧ̂: do pai (Azevedo p. 28 / PDF 74); Pai, com maiúscula (F119). ⲉⲥⲧⲛ̄ⲧⲱ[ⲛ: estativo de ⲧⲟⲛⲧⲛ̄, é semelhante (Azevedo p. 104 / PDF 150). ⲁⲩ]ⲥϩⲓⲙⲉ: a uma mulher (Azevedo p. 97 / PDF 143), com ⲁ por ⲉ (Layton, introdução, item 18, p. 11 / PDF 16), restaurado por editor.",
+   "portugues": "do Pai é semelh[ante a uma] mulher:"
+  },
+  {
+   "numero": "4",
+   "original": "ⲁⲥϫⲓ ⲛ̄ⲟⲩⲕⲟⲩⲉⲓ ⲛ̄ⲥⲁⲉⲓⲣ ⲁ[ⲥϩ]ⲟ̣ⲡϥ⳿ ϩⲛ̄",
+   "analise": "ⲁⲥϫⲓ: perfeito, tomou (Azevedo p. 169 / PDF 215); Layton, i.e. ⲉⲁⲥϫⲓ, tendo tomado. ⲛ̄ⲟⲩⲕⲟⲩⲉⲓ: um pouco (Azevedo p. 36 / PDF 82). ⲛ̄ⲥⲁⲉⲓⲣ: de fermento [?]; ⲥⲓⲣ, fermento (Azevedo p. 87 / PDF 133) (nota T49-N03). ⲁ[ⲥϩ]ⲟ̣ⲡϥ⳿: perfeito, ocultou-o (Azevedo p. 164 / PDF 210), com letras restauradas por editor. ϩⲛ̄|: em.",
+   "portugues": "tomou um pouco de fermento [?], [oc]ultou-o em"
+  },
+  {
+   "numero": "5",
+   "original": "ⲟⲩϣⲱⲧⲉ ⲁⲥⲁⲁϥ ⲛ̄ϩⲛ̄ⲛⲟ[ϭ ⲛ]ⲛⲟⲉⲓⲕ⳿",
+   "analise": "ⲟⲩϣⲱⲧⲉ: uma massa, farinha (Azevedo p. 141 / PDF 187). ⲁⲥⲁⲁϥ: perfeito, fez (Azevedo p. 27 / PDF 73) disso. ⲛ̄ϩⲛ̄ⲛⲟ[ϭ: grandes (Azevedo p. 61 / PDF 107), com artigo indefinido plural. ⲛ]ⲛⲟⲉⲓⲕ⳿: pães (Azevedo p. 68 / PDF 114), com ⲛ dobrado (Layton, introdução, item 22.1, p. 12 / PDF 17).",
+   "portugues": "uma massa, fez disso gran[des] pães."
+  },
+  {
+   "numero": "6",
+   "original": "ⲡⲉⲧⲉⲩⲙ̄ⲙⲁⲁϫⲉ ⲙ̄ⲙⲟϥ ⲙⲁ[ⲣⲉ]ϥ̣ⲥⲱⲧⲙ̄",
+   "analise": "ⲡⲉⲧⲉⲩⲙ̄ⲙⲁⲁϫⲉ ⲙ̄ⲙⲟϥ: aquele a quem há ouvido (Azevedo p. 44 / PDF 90). ⲙⲁ[ⲣⲉ]ϥ̣ⲥⲱⲧⲙ̄: optativo, que ouça (Azevedo p. 95 / PDF 141).",
+   "portugues": "Aquele que tem ouvidos, que ou[ça]."
+  },
+  {
+   "numero": "7",
+   "ditos": [
+    "97"
+   ],
+   "original": "ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉⲧⲙⲛ̄ⲧⲉⲣⲟ ⲙ̄ⲡⲉ̣[ⲓⲱⲧ ⲉⲥ]ⲧⲛ̄",
+   "analise": "ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ϫⲉⲧⲙⲛ̄ⲧⲉⲣⲟ: abre a fala; o reino (Azevedo p. 80 / PDF 126). ⲙ̄ⲡⲉ̣[ⲓⲱⲧ: do pai (Azevedo p. 28 / PDF 74), Pai (F119). ⲉⲥ]ⲧⲛ̄|ⲧⲱⲛ: é semelhante (Azevedo p. 104 / PDF 150).",
+   "portugues": "(97) Disse Iesous: O reino do P[ai é] semelhante"
+  },
+  {
+   "numero": "8",
+   "original": "ⲧⲱⲛ ⲁⲩⲥϩⲓⲙⲉ ⲉⲥϥⲓ ϩⲁⲟⲩϭⲗ̣[ⲙⲉⲉⲓ] ⲉϥ⳿",
+   "analise": "ⲧⲱⲛ: fim de semelhante. ⲁⲩⲥϩⲓⲙⲉ: a uma mulher (Azevedo p. 97 / PDF 143), com ⲁ por ⲉ (Layton, introdução, item 18, p. 11 / PDF 16). ⲉⲥϥⲓ ϩⲁ: circunstancial, levando, carregando (Azevedo p. 144 / PDF 190). ⲟⲩϭⲗ̣[ⲙⲉⲉⲓ]: um jarro (nota T49-N05), com letras restauradas por editor. ⲉϥ⳿|: circunstancial, ele.",
+   "portugues": "a uma mulher que levava um jar[ro]"
+  },
+  {
+   "numero": "9",
+   "original": "ⲙⲉϩ ⲛ̄ⲛⲟⲉⲓⲧ⳿ ⲉⲥⲙⲟⲟϣⲉ ϩ̣[ⲓⲧⲉ]ϩⲓⲏ ·",
+   "analise": "ⲙⲉϩ: estativo de ⲙⲟⲩϩ, cheio (Azevedo p. 56 / PDF 102). ⲛ̄ⲛⲟⲉⲓⲧ⳿: de farinha (Azevedo p. 61 / PDF 107). ⲉⲥⲙⲟⲟϣⲉ: circunstancial, andando ela (Azevedo p. 52 / PDF 98). ϩ̣[ⲓⲧⲉ]ϩⲓⲏ: no caminho (Azevedo p. 153 / PDF 199), com letras restauradas por editor.",
+   "portugues": "cheio de farinha. Andando [pelo] caminho,"
+  },
+  {
+   "numero": "10",
+   "original": "ⲉⲥⲟⲩⲏⲟⲩ ⲁⲡⲙⲁⲁϫⲉ ⲙ̄ⲡϭⲗ︦ⲙⲉⲉⲓ ⲟⲩⲱϭⲡ",
+   "analise": "ⲉⲥⲟⲩⲏⲟⲩ: circunstancial, estando longe (Azevedo p. 114 / PDF 160). ⲁⲡⲙⲁⲁϫⲉ: perfeito, a orelha, a asa (Azevedo p. 44 / PDF 90). ⲙ̄ⲡϭⲗ︦ⲙⲉⲉⲓ: do jarro (nota T49-N05). ⲟⲩⲱϭⲡ: quebrar-se (Azevedo p. 120 / PDF 166).",
+   "portugues": "estando ela longe, a asa do jarro se quebrou;"
+  },
+  {
+   "numero": "11",
+   "original": "· ⲁⲡⲛⲟⲉⲓⲧ ϣⲟⲩⲟ ⲛ̄ⲥⲱⲥ̣ [ϩ]ⲓ̣ⲧⲉϩⲓ",
+   "analise": "ⲁⲡⲛⲟⲉⲓⲧ: perfeito, a farinha (Azevedo p. 61 / PDF 107). ϣⲟⲩⲟ: derramar-se (Azevedo p. 138 / PDF 184). ⲛ̄ⲥⲱⲥ̣: atrás dela (Azevedo p. 82 / PDF 128). [ϩ]ⲓ̣ⲧⲉϩⲓ|ⲏ: no caminho (Azevedo p. 153 / PDF 199).",
+   "portugues": "a farinha se derramou atrás dela [p]elo caminho."
+  },
+  {
+   "numero": "12",
+   "original": "ⲏ ⲛⲉⲥⲥⲟⲟⲩⲛ ⲁⲛ ⲡⲉ ⲛⲉⲙ̄ⲡⲉⲥⲉⲓⲙⲉ",
+   "analise": "ⲏ: fim de caminho. ⲛⲉⲥⲥⲟⲟⲩⲛ ⲁⲛ ⲡⲉ: imperfeito negativo, não sabia (Azevedo p. 91 / PDF 137). ⲛⲉⲙ̄ⲡⲉⲥⲉⲓⲙⲉ: pretérito do perfeito negativo, não percebera (Azevedo p. 26 / PDF 72).",
+   "portugues": "Ela não sabia, não percebera"
+  },
+  {
+   "numero": "13",
+   "original": "ⲉϩⲓⲥⲉ ⲛ̄ⲧⲁⲣⲉⲥⲡⲱϩ ⲉϩⲟⲩⲛ ⲉⲡⲉⲥⲏⲉⲓ",
+   "analise": "ⲉϩⲓⲥⲉ: transtorno, aflição, labor (Azevedo p. 154 / PDF 200). ⲛ̄ⲧⲁⲣⲉⲥⲡⲱϩ: temporal, quando ela chegou (Azevedo p. 76 / PDF 122). ⲉϩⲟⲩⲛ: para dentro (Azevedo p. 163 / PDF 209). ⲉⲡⲉⲥⲏⲉⲓ: à sua casa (Azevedo p. 24 / PDF 70).",
+   "portugues": "transtorno. Quando chegou dentro da sua casa,"
+  },
+  {
+   "numero": "14",
+   "original": "ⲁⲥⲕⲁⲡϭⲗ︦ⲙⲉⲉⲓ ⲁⲡⲉⲥⲏⲧ · ⲁⲥϩⲉ ⲉⲣⲟϥ ⲉϥ⳿",
+   "analise": "ⲁⲥⲕⲁⲡϭⲗ︦ⲙⲉⲉⲓ: perfeito, pôs (Azevedo p. 36 / PDF 82) o jarro. ⲁⲡⲉⲥⲏⲧ: ao chão (Azevedo p. 20 / PDF 66), com ⲁ por ⲉ (Layton, introdução, item 18, p. 11 / PDF 16). ⲁⲥϩⲉ ⲉⲣⲟϥ: perfeito, achou-o (Azevedo p. 149 / PDF 195). ⲉϥ⳿|: circunstancial, ele.",
+   "portugues": "pôs o jarro no chão, achou-o"
+  },
+  {
+   "numero": "15",
+   "ditos": [
+    "98"
+   ],
+   "original": "ϣⲟⲩⲉⲓⲧ · ⲡⲉϫⲉⲓ︤ⲥ︥ ⲧⲙⲛ̄ⲧⲉⲣⲟ ⲙ̄ⲡⲉⲓⲱⲧ⳿",
+   "analise": "ϣⲟⲩⲉⲓⲧ: estativo de ϣⲟⲩⲟ, estar vazio (Azevedo p. 138 / PDF 184). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous, sem ϫⲉ. ⲧⲙⲛ̄ⲧⲉⲣⲟ: o reino (Azevedo p. 80 / PDF 126). ⲙ̄ⲡⲉⲓⲱⲧ⳿: do pai (Azevedo p. 28 / PDF 74), Pai (F119).",
+   "portugues": "vazio. (98) Disse Iesous: O reino do Pai"
+  },
+  {
+   "numero": "16",
+   "original": "ⲉⲥⲧⲛ̄ⲧⲱⲛ ⲉⲩⲣⲱⲙⲉ ⲉϥⲟⲩⲱϣ ⲉⲙⲟⲩⲧ",
+   "analise": "ⲉⲥⲧⲛ̄ⲧⲱⲛ: é semelhante (Azevedo p. 104 / PDF 150). ⲉⲩⲣⲱⲙⲉ: a um homem (Azevedo p. 81 / PDF 127). ⲉϥⲟⲩⲱϣ: circunstancial, querendo ele (Azevedo p. 119 / PDF 165). ⲉⲙⲟⲩⲧ|: matar (Azevedo p. 55 / PDF 101).",
+   "portugues": "é semelhante a um homem que queria matar"
+  },
+  {
+   "numero": "17",
+   "original": "ⲟⲩⲣⲱⲙⲉ ⲙ̄ⲙⲉⲅⲓⲥⲧⲁⲛⲟⲥ ⲁϥϣⲱⲗⲙ⳿ ⲛ̄",
+   "analise": "ⲟⲩⲣⲱⲙⲉ: um homem (Azevedo p. 81 / PDF 127). ⲙ̄ⲙⲉⲅⲓⲥⲧⲁⲛⲟⲥ: nobre, grego μεγιστᾶνες (Abbott-Smith p. 281 / PDF 295), como em 46,32-47,1. ⲁϥϣⲱⲗⲙ⳿ ⲛ̄|: perfeito, puxou, sacou (Azevedo p. 140 / PDF 186).",
+   "portugues": "um homem nobre. Sacou"
+  },
+  {
+   "numero": "18",
+   "original": "ⲧⲥⲏϥⲉ ϩⲙ̄ⲡⲉϥⲏⲉⲓ ⲁϥϫⲟⲧⲥ︦ ⲛ̄ⲧϫⲟ ϫⲉⲕⲁⲁⲥ",
+   "analise": "ⲧⲥⲏϥⲉ: a espada (Azevedo p. 86 / PDF 132). ϩⲙ̄ⲡⲉϥⲏⲉⲓ: na sua casa (Azevedo p. 24 / PDF 70). ⲁϥϫⲟⲧⲥ︦: perfeito de ϫⲱⲧⲉ, furar, penetrar (Azevedo p. 175 / PDF 221), com o objeto a. ⲛ̄ⲧϫⲟ: na parede (Azevedo p. 172 / PDF 218). ϫⲉⲕⲁⲁⲥ: para que.",
+   "portugues": "a espada na sua casa, cravou-a na parede, para"
+  },
+  {
+   "numero": "19",
+   "original": "ⲉϥⲛⲁⲉⲓⲙⲉ ϫⲉⲧⲉϥϭⲓϫ⳿ ⲛⲁⲧⲱⲕ⳿",
+   "analise": "ⲉϥⲛⲁⲉⲓⲙⲉ: segundo futuro, ele soubesse (Azevedo p. 26 / PDF 72). ϫⲉ: que, se. ⲧⲉϥϭⲓϫ⳿: a sua mão (Azevedo p. 180 / PDF 226). ⲛⲁⲧⲱⲕ⳿|: futuro, será forte, firme (Azevedo p. 107 / PDF 153).",
+   "portugues": "que soubesse se a sua mão seria"
+  },
+  {
+   "numero": "20",
+   "original_recebido": "ⲉϩⲟⲩⲛ ⲧⲟⲧⲉ ⲁϥϩⲱⲧⲙ̄ ⲙ̄ⲡⲙⲉⲅⲓⲥⲧⲁⲛⲟⲥ",
+   "original": "ⲉϩⲟⲩⲛ ⲧⲟⲧⲉ ⲁϥϩⲱⲧⲃ̄ ⲙ̄ⲡⲙⲉⲅⲓⲥⲧⲁⲛⲟⲥ",
+   "analise": "ⲉϩⲟⲩⲛ: para dentro (Azevedo p. 163 / PDF 209), que completa ⲧⲱⲕ, manter-se firme (Azevedo p. 107 / PDF 153). ⲧⲟⲧⲉ: então (Abbott-Smith p. 448 / PDF 462). ⲁϥϩⲱⲧⲃ̄: perfeito, matou (Azevedo p. 165 / PDF 211). ⲙ̄ⲡⲙⲉⲅⲓⲥⲧⲁⲛⲟⲥ: o nobre (Abbott-Smith p. 281 / PDF 295).",
+   "portugues": "firme. Então matou o nobre."
+  },
+  {
+   "numero": "21",
+   "ditos": [
+    "99"
+   ],
+   "original": "ⲡⲉϫⲉⲙ̄ⲙⲁⲑⲏⲧⲏⲥ ⲛⲁϥ ϫⲉⲛⲉⲕ·ⲥⲛⲏⲩ",
+   "analise": "ⲡⲉϫⲉⲙ̄ⲙⲁⲑⲏⲧⲏⲥ ⲛⲁϥ: disseram os discípulos (Abbott-Smith p. 275 / PDF 289) a ele. ϫⲉⲛⲉⲕ·ⲥⲛⲏⲩ: abre a fala; os teus irmãos (Azevedo p. 90 / PDF 136).",
+   "portugues": "(99) Disseram-lhe os discípulos: Os teus irmãos"
+  },
+  {
+   "numero": "22",
+   "original": "ⲙⲛ̄ⲧⲉⲕⲙⲁⲁⲩ ⲥⲉⲁϩⲉⲣⲁⲧⲟⲩ ϩⲓⲡⲥⲁ ⲛ",
+   "analise": "ⲙⲛ̄ⲧⲉⲕⲙⲁⲁⲩ: com, e (Azevedo p. 50 / PDF 96) a tua mãe (Azevedo p. 44 / PDF 90). ⲥⲉⲁϩⲉⲣⲁⲧⲟⲩ: presente de ⲱϩⲉ ⲉⲣⲁⲧ⸗, estão de pé (Azevedo p. 127 / PDF 173). ϩⲓⲡⲥⲁ ⲛ|ⲃⲟⲗ: do lado (Azevedo p. 82 / PDF 128).",
+   "portugues": "e a tua mãe estão de pé do lado"
+  },
+  {
+   "numero": "23",
+   "original": "ⲃⲟⲗ ⲡⲉϫⲁϥ ⲛⲁⲩ ϫⲉⲛⲉⲧⲛ̄ⲛⲉⲉⲓⲙⲁ",
+   "analise": "ⲃⲟⲗ: a parte de fora (Azevedo p. 12 / PDF 58). ⲡⲉϫⲁϥ ⲛⲁⲩ: disse-lhes. ϫⲉⲛⲉⲧⲛ̄ⲛⲉⲉⲓⲙⲁ: abre a fala; os que [estão] neste lugar, aqui, com ⲛⲉⲉⲓⲙⲁ por ⲡⲉⲉⲓⲙⲁ (Layton, introdução, item 19, p. 11 / PDF 16).",
+   "portugues": "de fora. Disse-lhes: Os que estão aqui"
+  },
+  {
+   "numero": "24",
+   "original": "ⲉϯⲣⲉ ⲙ̄ⲡⲟⲩⲱϣ ⲙ̄ⲡⲁⲉⲓⲱⲧ⳿ ⲛⲁⲉⲓ ⲛⲉ",
+   "analise": "ⲉϯⲣⲉ: relativo, que fazem (Azevedo p. 27 / PDF 73); Layton, i.e. ⲉⲧⲉⲓⲣⲉ. ⲙ̄ⲡⲟⲩⲱϣ: a vontade, o querer (Azevedo p. 119 / PDF 165). ⲙ̄ⲡⲁⲉⲓⲱⲧ⳿: do meu pai (Azevedo p. 28 / PDF 74), Pai (F119). ⲛⲁⲉⲓ ⲛⲉ: estes são.",
+   "portugues": "que fazem a vontade do meu Pai, estes são"
+  },
+  {
+   "numero": "25",
+   "original": "ⲛⲁⲥⲛⲏⲩ ⲙⲛ̄ⲧⲁⲙⲁⲁⲩ ⲛ̄ⲧⲟⲟⲩ ⲡⲉ ⲉⲧⲛⲁ",
+   "analise": "ⲛⲁⲥⲛⲏⲩ: os meus irmãos (Azevedo p. 90 / PDF 136). ⲙⲛ̄ⲧⲁⲙⲁⲁⲩ: com, e (Azevedo p. 50 / PDF 96) a minha mãe (Azevedo p. 44 / PDF 90). ⲛ̄ⲧⲟⲟⲩ ⲡⲉ: são eles. ⲉⲧⲛⲁ|-: relativo de futuro.",
+   "portugues": "os meus irmãos e a minha mãe. São eles que"
+  },
+  {
+   "numero": "26",
+   "original": "ⲃⲱⲕ⳿ ⲉϩⲟⲩⲛ ⲉⲧⲙⲛ̄ⲧⲉⲣⲟ ⲙ̄ⲡⲁⲉⲓⲱⲧ⳿",
+   "analise": "ⲃⲱⲕ⳿ ⲉϩⲟⲩⲛ: ir (Azevedo p. 13 / PDF 59) para dentro (Azevedo p. 163 / PDF 209), entrar. ⲉⲧⲙⲛ̄ⲧⲉⲣⲟ: no reino (Azevedo p. 80 / PDF 126). ⲙ̄ⲡⲁⲉⲓⲱⲧ⳿: do meu pai (Azevedo p. 28 / PDF 74), Pai (F119).",
+   "portugues": "entrarão no reino do meu Pai."
+  },
+  {
+   "numero": "27",
+   "ditos": [
+    "100"
+   ],
+   "original": "ⲁⲩⲧⲥⲉⲃⲉⲓ︤ⲥ︥ ⲁⲩⲛⲟⲩⲃ ⲁⲩⲱ ⲡⲉϫⲁⲩ ⲛⲁϥ⳿",
+   "analise": "ⲁⲩⲧⲥⲉⲃⲉⲓ︤ⲥ︥: perfeito de ⲧⲥⲁⲃⲟ, mostrar, ensinar (Azevedo p. 106 / PDF 152), a Iesous. ⲁⲩⲛⲟⲩⲃ: um ouro, moeda (Azevedo p. 63 / PDF 109), com ⲁ por ⲉ (Layton, introdução, item 18, p. 11 / PDF 16). ⲁⲩⲱ: e. ⲡⲉϫⲁⲩ ⲛⲁϥ⳿: disseram-lhe.",
+   "portugues": "(100) Mostraram a Iesous uma [moeda de] ouro, e disseram-lhe:"
+  },
+  {
+   "numero": "28",
+   "original": "ϫⲉⲛⲉⲧⲏⲡ · ⲁⲕⲁⲓⲥⲁⲣ⳿ ⲥⲉϣⲓⲧⲉ ⲙ̄ⲙⲟⲛ ⲛ̄",
+   "analise": "ϫⲉⲛⲉⲧⲏⲡ: abre a fala; os que pertencem, estativo ⲏⲡ de ⲱⲡ, contar (Azevedo p. 126 / PDF 172). ⲁⲕⲁⲓⲥⲁⲣ⳿: a César, grego Καῖσαρ (Abbott-Smith p. 226 / PDF 240), com ⲁ por ⲉ (Layton, introdução, item 18, p. 11 / PDF 16). ⲥⲉϣⲓⲧⲉ ⲙ̄ⲙⲟⲛ: presente, exigem (Azevedo p. 134 / PDF 180) de nós. ⲛ̄|: os.",
+   "portugues": "Os que pertencem a Kaisar (ⲕⲁⲓⲥⲁⲣ, César) exigem de nós"
+  },
+  {
+   "numero": "29",
+   "original": "ⲛ̄ϣⲱⲙ⳿ ⲡⲉϫⲁϥ ⲛⲁⲩ ϫⲉϯⲛⲁⲕⲁⲓⲥⲁⲣ⳿",
+   "analise": "ⲛ̄ϣⲱⲙ⳿: os tributos (Azevedo p. 140 / PDF 186). ⲡⲉϫⲁϥ ⲛⲁⲩ: disse-lhes. ϫⲉϯ: abre a fala; imperativo, dai (Azevedo p. 102 / PDF 148). ⲛⲁⲕⲁⲓⲥⲁⲣ⳿: as de César.",
+   "portugues": "os tributos. Disse-lhes: Dai as [coisas] de Kaisar"
+  },
+  {
+   "numero": "30",
+   "original": "ⲛ̄ⲕⲁⲓⲥⲁⲣ ϯⲛⲁⲡⲛⲟⲩⲧⲉ ⲙ̄ⲡⲛⲟⲩⲧⲉ",
+   "analise": "ⲛ̄ⲕⲁⲓⲥⲁⲣ: a César (Abbott-Smith p. 226 / PDF 240). ϯ: imperativo, dai (Azevedo p. 102 / PDF 148). ⲛⲁⲡⲛⲟⲩⲧⲉ: as do deus (Azevedo p. 63 / PDF 109). ⲙ̄ⲡⲛⲟⲩⲧⲉ: ao deus (Azevedo p. 63 / PDF 109) (nota T49-N12).",
+   "portugues": "a Kaisar, dai as [coisas] de Deus a Deus,"
+  },
+  {
+   "numero": "31",
+   "original": "ⲁⲩⲱ ⲡⲉⲧⲉⲡⲱⲉⲓ ⲡⲉ ⲙⲁⲧⲛ̄ⲛⲁⲉⲓϥ",
+   "analise": "ⲁⲩⲱ: e. ⲡⲉⲧⲉⲡⲱⲉⲓ ⲡⲉ: o que é meu. ⲙⲁⲧⲛ̄ⲛⲁⲉⲓϥ: imperativo de ϯ, dar (Azevedo p. 102 / PDF 148), na forma ⲙⲁ, dai a mim o.",
+   "portugues": "e o que é meu, dai-o a mim."
+  },
+  {
+   "numero": "32",
+   "ditos": [
+    "101"
+   ],
+   "original": "ⲡⲉⲧⲁⲙⲉⲥⲧⲉⲡⲉϥⲉⲓ̣[ⲱ]ⲧ⳿ ⲁ̣ⲛ ⲙⲛ̄ⲧⲉϥ⳿",
+   "analise": "ⲡⲉⲧⲁⲙⲉⲥⲧⲉ: aquele que odiar (Azevedo p. 52 / PDF 98), com ⲁ por ⲛⲁ do futuro (Layton, introdução, item 9, p. 10 / PDF 15). ⲡⲉϥⲉⲓ̣[ⲱ]ⲧ⳿: o seu pai (Azevedo p. 28 / PDF 74), pai de família, com minúscula. ⲁ̣ⲛ: não. ⲙⲛ̄ⲧⲉϥ⳿|: com, e (Azevedo p. 50 / PDF 96) a sua.",
+   "portugues": "(101) Aquele que não odiar o seu pai e a sua"
+  },
+  {
+   "numero": "33",
+   "original": "ⲙⲁⲁⲩ ⲛ̄ⲧⲁϩⲉ ϥⲛⲁϣⲣ̄ⲙ̣[ⲁⲑⲏⲧ]ⲏ̣ⲥ̣ ̣ⲛ̣ⲁ̣ⲉⲓ ⲁ(ⲛ)",
+   "analise": "ⲙⲁⲁⲩ: mãe (Azevedo p. 44 / PDF 90). ⲛ̄ⲧⲁϩⲉ: à minha maneira (Azevedo p. 149 / PDF 195). ϥⲛⲁϣⲣ̄ⲙ̣[ⲁⲑⲏⲧ]ⲏ̣ⲥ̣: futuro com ϣ, não poderá ser, fazer-se discípulo (Abbott-Smith p. 275 / PDF 289). ⲛ̣ⲁ̣ⲉⲓ: para mim. ⲁ(ⲛ): não.",
+   "portugues": "mãe como eu não poderá ser discí[pul]o para mim,"
+  },
+  {
+   "numero": "34",
+   "original": "ⲁⲩⲱ ⲡⲉⲧⲁⲙⲣ̄ⲣⲉⲡⲉ[ϥⲉⲓⲱⲧ ⲁⲛ ⲙ]ⲛ̣̄ⲧ̣ⲉϥ",
+   "analise": "ⲁⲩⲱ: e. ⲡⲉⲧⲁⲙⲣ̄ⲣⲉ: aquele que amar (Azevedo p. 46 / PDF 92), com ⲁ por ⲛⲁ do futuro (Layton, introdução, item 9, p. 10 / PDF 15); Layton, i.e. ⲡⲉⲧⲛⲁⲙⲣ̄ⲣⲉ. ⲡⲉ[ϥⲉⲓⲱⲧ ⲁⲛ ⲙ]ⲛ̣̄ⲧ̣ⲉϥ|: o seu pai (Azevedo p. 28 / PDF 74), não, e (Azevedo p. 50 / PDF 96) a sua, restaurado por editor.",
+   "portugues": "e aquele que [não] amar o [seu pai e] a sua"
+  },
+  {
+   "numero": "35",
+   "original": "ⲙⲁⲁⲩ ⲛ̄ⲧⲁϩⲉ ϥⲛⲁϣⲣ̄ⲙ[ⲁⲑⲏⲧⲏⲥ ⲛⲁ]",
+   "analise": "ⲙⲁⲁⲩ: mãe (Azevedo p. 44 / PDF 90). ⲛ̄ⲧⲁϩⲉ: à minha maneira (Azevedo p. 149 / PDF 195). ϥⲛⲁϣⲣ̄ⲙ[ⲁⲑⲏⲧⲏⲥ: futuro com ϣ, não poderá ser discípulo (Abbott-Smith p. 275 / PDF 289), com letras restauradas por editor. ⲛⲁ]|ⲉⲓ: para mim.",
+   "portugues": "mãe como eu não poderá ser dis[cípulo para]"
+  },
+  {
+   "numero": "36",
+   "original": "ⲉⲓ ⲁⲛ ⲧⲁⲙⲁⲁⲩ ⲅⲁⲣ ⲛ̄ⲧⲁⲥ̣[.........]",
+   "analise": "ⲉⲓ: fim de para mim. ⲁⲛ: não. ⲧⲁⲙⲁⲁⲩ ⲅⲁⲣ: pois a minha mãe (Azevedo p. 44 / PDF 90). ⲛ̄ⲧⲁⲥ̣[...]: segundo perfeito ou relativo, ela; o verbo está perdido.",
+   "portugues": "mim. Pois a minha mãe [...]"
+  }
+ ],
+ "diferencas_layton": [
+  "49,3: Dilley restaura ⲉⲥⲧⲛ̄ⲧⲱ[ⲛ ⲉⲩ]ⲥϩⲓⲙⲉ; Layton [ⲛ ⲁⲩ]ⲥϩⲓⲙⲉ, com a preposição ⲁ do dialeto, como em 49,8. O copta mostrado é o de Layton; o sentido é o mesmo.",
+  "49,20: Dilley ⲁϥϩⲱⲧⲙ̄; Layton ⲁϥϩⲱⲧⲃ̄, matou. Conferido na imagem; o copta mostrado é o de Layton.",
+  "49,7 e 49,10: colchetes e quebra de linha em lugares diferentes; em 49,10 Layton imprime o primeiro ⲉ de ⲙ̄ⲡϭⲗ̄ⲙ[ⲉ]ⲉⲓ entre colchetes e quebra a linha depois de ⲟⲩ, dentro de ⲟⲩⲱϭⲡ.",
+  "49,24: Layton anota ⲉϯⲣⲉ como ⲉⲧⲉⲓⲣⲉ; os dois editores imprimem ⲉϯⲣⲉ.",
+  "49,32: colchetes em lugares diferentes. Layton acrescenta antes de aquele que a frase Disse Iesous, que não está no códice (Guillaumont); a tradução não a põe.",
+  "49,33: Layton marca o ⲉ de ϩⲉ escrito acima da linha.",
+  "Em várias linhas, diferença só de sinal: pontos sob letras, o ⲛ final escrito por traço, traços sobre letras e apóstrofos."
+ ],
+ "fecho_diferencas": "Em 49,3 e 49,20 fica a leitura de Layton (F121); nas outras, o texto de Dilley. A de 49,20 muda a palavra: a forma de Dilley não tem verbete no Azevedo (p. 165-166 / PDF 211-212) e não dá matar (T49-N09). As outras não mudam o sentido.",
+ "notas": [
+  {
+   "id": "T49-N01",
+   "linhas": "49,1-2",
+   "texto": "Dai-[o] àquele de cuja mão não os recebereis. O pronome restaurado é proposta de Layton; Suarez põe ali dinheiro. Dinheiro é singular em copta, e os, em 49,2, é plural, as moedas. O ⲉ de ⲡⲉⲧⲉⲧⲛⲁ, aquele que vós, está restaurado; Layton o põe no fim de 49,1, e Dilley no começo de 49,2. De cuja mão é, à letra, da mão dele, que pode dizer só dele."
+  },
+  {
+   "id": "T49-N02",
+   "linhas": "49,2-5",
+   "texto": "É semelhante a uma mulher: tomou. O códice tem tomou, no perfeito simples; Layton entende tendo tomado e compara os ditos 57, 76 e 97. O português guarda as frases soltas do copta, sem e. Layton cita Mateus 13,33 e Lucas 13,20, onde também se esconde o fermento. O verbo é ϩⲱⲡ, ocultar, o de 33,13 e de 50,30."
+  },
+  {
+   "id": "T49-N03",
+   "linhas": "49,4",
+   "texto": "Um pouco de fermento [?]. O Azevedo separa duas palavras vizinhas (p. 87 / PDF 133): ⲥⲓⲣ, com a forma ⲥⲉⲣ(ⲉ), fermento, e ⲥⲓⲣ, com a forma ⲥⲁⲉⲓⲣ(ⲉ), que é a do códice, colostro, manteiga. O Coptic Dictionary Online também dá ⲥⲁⲉⲓⲣ, tirada do dicionário de Crum, só no verbete de manteiga e colostro (lema C3685), com remissão ao outro ⲥⲓⲣ, fermento. O sentido fermento vem da frase: põe-se em massa, e o resultado são pães grandes. Os paralelos citados por Layton falam de fermento. A dúvida é só da forma e está em REVISAO-PENDENTE.md."
+  },
+  {
+   "id": "T49-N04",
+   "linhas": "49,5",
+   "texto": "Fez disso grandes pães. O pronome copta é masculino e pode ser o fermento ou a massa, os dois masculinos em copta; disso deixa as duas leituras. ϣⲱⲧⲉ é farinha ou massa (Azevedo p. 141 / PDF 187). Grandes e pães têm letras restauradas (MacRae)."
+  },
+  {
+   "id": "T49-N05",
+   "linhas": "49,7-11",
+   "texto": "Um jarro. ϭⲗⲙⲉⲉⲓ não está no Azevedo nem no Takla. O Coptic Dictionary Online registra ϭⲗⲙⲁⲓ, ϭⲉⲗⲙⲁⲓ, jarro, vaso (lema C7662), com remissão ao Crum. A asa é, em copta, a orelha do jarro, a mesma palavra de ouvidos em 49,6; o português usa asa porque orelha de jarro não se entende. Pelo caminho está restaurado em 49,9: Layton propõe no caminho, e Suarez em um caminho. ϩⲓ é sobre, em."
+  },
+  {
+   "id": "T49-N06",
+   "linhas": "49,10-13",
+   "texto": "Estando ela longe. O texto não diz longe de quê. Com a restauração de Suarez em 49,9, em um caminho, a palavra longe pode ligar-se a caminho: andando por um caminho longo. Saber é ⲥⲟⲟⲩⲛ; perceber é ⲉⲓⲙⲉ, que nas outras linhas é saber (33,1 e 49,19) e aqui muda porque os dois verbos estão na mesma linha. Ela não sabia, não percebera transtorno: ϩⲓⲥⲉ é cansaço, aflição, dificuldade (Azevedo p. 154 / PDF 200), a palavra de 34,2 e de 43,8, onde é esforço; aqui é o dano que lhe aconteceu. Lefort, citado por Garitte, propõe acrescentar antes de ϩⲓⲥⲉ a partícula ⲉⲓⲙⲏ, a não ser: não percebera [nada], a não ser transtorno."
+  },
+  {
+   "id": "T49-N07",
+   "linhas": "49,14-15",
+   "texto": "Achou-o vazio. No chão é ⲉⲡⲉⲥⲏⲧ, à letra ao chão (ⲉⲥⲏⲧ, chão: Azevedo p. 20 / PDF 66), que com verbo de lançar ou cair é para baixo (33,35, 34,8 e 39,20). Vazio é a palavra de 38,27 e 38,29, dita dos homens que vêm ao mundo vazios. Não há no fim deste dito a frase aquele que tem ouvidos."
+  },
+  {
+   "id": "T49-N08",
+   "linhas": "49,15-20",
+   "texto": "Um homem nobre. É a palavra de 46,32-47,1. Sacou é puxar, brandir a espada. Cravou-a: o verbo é furar, penetrar, e o objeto escrito é ela, a espada. A sua mão seria firme: ⲧⲱⲕ é ser forte, firme; com ⲉϩⲟⲩⲛ, manter-se firme, aguentar (Azevedo p. 107 / PDF 153). O copta diz soubesse que, sem distinguir de se."
+  },
+  {
+   "id": "T49-N09",
+   "linhas": "49,16-20",
+   "texto": "Dois verbos de matar. Em 49,16 está ⲙⲟⲩⲟⲩⲧ, o verbo de 43,16 e 45,7; em 49,20, ϩⲱⲧⲃ na leitura de Layton, que o Azevedo dá como matar (p. 165 / PDF 211). Dilley transcreve ⲁϥϩⲱⲧⲙ̄, forma que não dá esse sentido. O português usa matar nos dois lugares."
+  },
+  {
+   "id": "T49-N10",
+   "linhas": "49,21-26",
+   "texto": "O meu Pai. A maiúscula segue F119. Os que estão aqui: ⲛⲉⲉⲓⲙⲁ é forma do dialeto do códice por neste lugar, e Layton cita esta linha (introdução, item 19, p. 11 / PDF 16). A vontade é a palavra do verbo querer."
+  },
+  {
+   "id": "T49-N11",
+   "linhas": "49,27-28",
+   "texto": "Uma [moeda de] ouro. O copta diz um ouro; o Azevedo registra ouro, dinheiro, moeda (p. 63 / PDF 109). Os que pertencem a Kaisar são os homens de César. Kaisar é nome próprio na origem e título do imperador romano; fica na forma do copta (F13), com a forma portuguesa na primeira vez."
+  },
+  {
+   "id": "T49-N12",
+   "linhas": "49,29-31",
+   "texto": "As [coisas] de Deus a Deus. ⲡⲛⲟⲩⲧⲉ é, à letra, o deus, com artigo. É a única vez que a palavra aparece no singular neste evangelho; em 39,3-4 está no plural, deuses. Deus, com maiúscula, é escolha de Walber (F129). Em 49,30 falta e entre as duas frases, como no copta; o e está só em 49,31."
+  },
+  {
+   "id": "T49-N13",
+   "linhas": "49,32-36",
+   "texto": "Odiar e amar. A primeira metade é parecida com o dito 55 (42,25-27), com como eu a mais. O copta diz à minha maneira, do meu modo. Amar é ⲙⲉ, escrito aqui ⲙⲣ̄ⲣⲉ. Pai e mãe ficam com minúscula nas duas metades, por escolha de Walber (F131), como em 42,25-26; se na segunda metade são o Pai e a Mãe divinos, o texto não diz. Layton cita Lucas 14,27 para ser discípulo."
+  },
+  {
+   "id": "T49-N14",
+   "linhas": "49,36-50,1",
+   "texto": "A minha mãe [...]. Faltam oito ou nove letras no fim de 49,36 e duas no começo de 50,1. Layton propõe, com hesitação, que a frase começasse com deu-me. A tradução guarda a lacuna; ver T50-N01."
+  }
+ ],
+ "termos_novos": [
+  "ⲙⲏⲥⲉ, juro",
+  "ⲥⲁⲉⲓⲣ, fermento [?]",
+  "ϣⲱⲧⲉ, massa",
+  "ⲟⲉⲓⲕ, pão",
+  "ϭⲗⲙⲉⲉⲓ, jarro",
+  "ⲛⲟⲉⲓⲧ, farinha",
+  "ⲟⲩⲱϭⲡ, quebrar",
+  "ϣⲟⲩⲟ, derramar",
+  "ϣⲱⲗⲙ, sacar",
+  "ϫⲱⲧⲉ, cravar",
+  "ϫⲟ, parede",
+  "ⲧⲱⲕ, ser firme",
+  "ϩⲱⲧⲃ, matar",
+  "ⲟⲩⲱϣ, vontade",
+  "ⲛⲟⲩⲃ, ouro",
+  "ⲱⲡ, pertencer",
+  "ⲕⲁⲓⲥⲁⲣ, Kaisar",
+  "ϣⲓⲧⲉ, exigir",
+  "ⲡⲛⲟⲩⲧⲉ, Deus",
+  "ⲙⲉ, amar"
+ ]
+}

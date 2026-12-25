@@ -1,0 +1,384 @@
+{
+ "material": "Pistis Sophia",
+ "testemunho": "Códice Askew (Londres, British Library, Add MS 5114)",
+ "livro": "Pistis Sophia (nome tradicional do tratado), Livro I. O manuscrito não põe título no começo do Livro I; a divisão em capítulos é dos editores.",
+ "trecho": "capítulo 7, frases 7:1 a 7:27 (numeração da fonte digital). Em Schmidt: p. 9, l. 22, a p. 13, l. 14. Páginas do códice ⲓ a ⲓⲅ; as mudanças de página e de coluna, pelo impresso ampliado, estão na lista de diferenças. A frase 7:1 continua 6:13.",
+ "fonte": "01-fontes/copta-outros/coptic-scriptorium-pistis-sophia/ (Coptic Scriptorium, corpus pistis.sophia 6.2.0, CC-BY 4.0; texto do Marcion Project sobre a edição de Petermann, 1851; F114), arquivo do capítulo 7. Extração: _trabalho/extrair.py, 27 frases; 452 palavras como a fonte as escreve e 49 sinais de pontuação (1.124 unidades na análise morfológica da fonte).",
+ "conferencia": "Schmidt e MacDermot, Pistis Sophia (Brill, Nag Hammadi Studies 9), copta de Schmidt p. 9 a 13 / PDF 38, 40, 42, 44 e 46, lido em imagem, palavra por palavra, com o aparato; linhas das diferenças ampliadas a 400 dpi (F37). Traduções de apoio, só depois do português pronto: a inglesa antiga embutida na fonte digital e a de MacDermot (PDF 39, 41, 43, 45 e 47). Dicionários abertos em imagem: Azevedo (página impressa = PDF menos 46); Abbott-Smith (página impressa = PDF menos 14); Strong pela camada de texto; léxico Liddell-Scott-Jones (03-dicionarios/lsj-perseus/; F120), citado com o número do arquivo e o identificador do verbete. Gramática: Steindorff, Koptische Grammatik, 2ª edição, 1904 (F123), aberta em imagem; página impressa = PDF menos 26.",
+ "data": "24/12/2026",
+ "estado": "rascunho conferido contra o impresso e relido por leitor independente; aprovação de Walber pendente.",
+ "capitulo": 7,
+ "registros": [
+  {
+   "unidade": "7:1",
+   "original": "ⲁⲥϣⲱⲡⲉ ⲉⲣⲉⲡⲣⲏ ⲛⲏⲩ ⲉϩⲣⲁⲓ̈ ϩⲛ̅ⲙ̅ⲙⲁ ⲛ̅ϣⲁ · ⲙⲛ̅ⲛ̅ⲥⲱⲥ ϭⲉ ⲉⲃⲟⲗ ϩⲓⲧⲟⲟⲧϥ̅ ⲙ̅ⲡⲓϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ · ⲡⲁⲓ̈ ⲉⲛⲉϥϣⲟⲟⲡ ϫⲓⲛⲛ̅ϣⲟⲣⲡ̅ ⲡⲁⲓ̈ ⲉⲛⲧⲁⲡⲧⲏⲣϥ̅ ϣⲱⲡⲉ ⲉⲧⲃⲏⲏⲧϥ̅ · ⲡⲁⲓ̈ ⲉⲛⲧⲁⲓ̈ⲉⲓ̅ ϩⲱ ⲉⲃⲟⲗ ⲛ̅ϩⲏⲧϥ̅ ⲧⲉⲛⲟⲩ · ⲙ̅ⲡⲓⲟⲩⲟⲉⲓϣ ⲁⲛ ⲉⲙⲡⲁⲧⲟⲩⲥⲧⲁⲩⲣⲟⲩ̅ ⲙ̅ⲙⲟⲓ̈ ⲁⲗⲗⲁ ⲧⲉⲛⲟⲩ ·",
+   "analise": "ⲁⲥϣⲱⲡⲉ: aconteceu; fecha o período começado em 6:11. ⲉⲣⲉⲡⲣⲏ ⲛⲏⲩ ⲉϩⲣⲁⲓ̈: circunstancial com sujeito nominal, o sol (2:8), ⲛⲏⲩ, qualitativo de ⲉⲓ, estar vindo (Azevedo p. 60 / PDF 106), e ⲉϩⲣⲁⲓ̈, para cima: vindo o sol para cima. ϩⲛ̅ⲙ̅ⲙⲁ ⲛ̅ϣⲁ: em, artigo plural, ⲙⲁ, lugar (Azevedo p. 44 / PDF 90) e ϣⲁ, nascer do sol (p. 128 / PDF 174: to rise, appear, of the solar disk; ⲙⲁ ⲛ̅ ϣⲁ, the east): nos lugares do nascente. ⲙⲛ̅ⲛ̅ⲥⲱⲥ: depois disso (Azevedo p. 50 / PDF 96: afterwards). ϭⲉ: pois. ⲉⲃⲟⲗ ϩⲓⲧⲟⲟⲧϥ̅ ⲙ̅ⲡⲓϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ: por meio dele, do primeiro mistério (6:10). ⲡⲁⲓ̈ ⲉⲛⲉϥϣⲟⲟⲡ: relativo do imperfeito, 3ª m. sing., de ϣⲟⲟⲡ: este que existia. ϫⲓⲛⲛ̅ϣⲟⲣⲡ̅: ϫⲓⲛ, desde, e ϣⲟⲣⲡ, primeiro, começo (Azevedo p. 141 / PDF 187): desde o início; princípio fica para ⲁⲣⲭⲏ. ⲡⲁⲓ̈ ⲉⲛⲧⲁⲡⲧⲏⲣϥ̅ ϣⲱⲡⲉ ⲉⲧⲃⲏⲏⲧϥ̅: relativo do perfeito com sujeito nominal, o Todo, ϣⲱⲡⲉ, vir a existir, e por causa dele: este por causa do qual o Todo veio a existir. ⲡⲁⲓ̈ ⲉⲛⲧⲁⲓ̈ⲉⲓ̅ ϩⲱ ⲉⲃⲟⲗ ⲛ̅ϩⲏⲧϥ̅ ⲧⲉⲛⲟⲩ: relativo do perfeito, 1ª sing., de ⲉⲓ ⲉⲃⲟⲗ, sair, ϩⲱ, eu também (Azevedo p. 166 / PDF 212: ϩⲱⲱ=, myself, too, for my part), de dentro dele, e ⲧⲉⲛⲟⲩ, agora (p. 115 / PDF 161): este do qual eu também saí agora. ⲙ̅ⲡⲓⲟⲩⲟⲉⲓϣ ⲁⲛ: naquele tempo (Azevedo p. 73 / PDF 119: ⲙ̅ ⲡⲓⲟⲩⲟⲉⲓϣ, at that time), com ⲁⲛ, não. ⲉⲙⲡⲁⲧⲟⲩⲥⲧⲁⲩⲣⲟⲩ̅ ⲙ̅ⲙⲟⲓ̈: ⲙ̅ⲡⲁⲧⲉ, ainda não (Steindorff § 315 e 316, p. 149 / PDF 175), com ⲉ, 3ª pl. sem sujeito, e o grego σταυρόω (Strong 4717, PDF 442: to impale on the cross; LSJ, arquivo 21, n96300): em que ainda não me tinham crucificado. ⲁⲗⲗⲁ ⲧⲉⲛⲟⲩ: mas agora.",
+   "portugues": "aconteceu, vindo o sol para cima nos lugares do nascente; depois disso, pois, por meio do primeiro mistério, este que existia desde o início, este por causa do qual o Todo veio a existir, este do qual eu também saí agora, não naquele tempo em que ainda não me tinham crucificado, mas agora,"
+  },
+  {
+   "unidade": "7:2",
+   "original": "ⲁⲥϣⲱⲡⲉ ϩⲓⲧⲛ̅ⲧⲕⲉⲗⲉⲩⲥⲓⲥ ⲙ̅ⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲉⲧⲙ̅ⲙⲁⲩ ⲁϥⲧⲛ̅ⲛⲟⲟⲩ ⲛⲁⲓ̈ ⲛ̅ⲡⲁⲉⲛⲇⲩⲙⲁ ⲛ̅ⲟⲩⲟⲉⲓⲛ ⲡⲁⲓ̈ ⲉⲛⲧⲁϥⲧⲁⲁϥ ⲛⲁⲓ̈ ϫⲓⲛϣⲟⲣⲡ̅ ⲡⲁⲓ̈ ⲉⲛⲧⲁⲓ̈ⲕⲁⲁϥ ϩⲙ̅ⲫⲁⲉ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲉⲧⲉⲛ̅ⲧⲟϥ ⲡⲉ ⲡⲙⲉϩϫⲟⲩⲧⲁϥⲧⲉ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ϫⲓⲛⲛ̅ϩⲟⲩⲛ ⲉⲃⲟⲗ ⲛⲁⲓ̈ ⲉⲧϣⲟⲟⲡ ϩⲛ̅ⲛ̅ⲧⲁⲝⲓⲥ ⲛ̅ⲧⲉⲡⲙⲉϩⲥⲛⲁⲩ ⲛ̅ⲭⲱⲣⲏⲙⲁ ⲛ̅ⲧⲉⲡⲓϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ·",
+   "analise": "ⲁⲥϣⲱⲡⲉ: aconteceu, repetido. ϩⲓⲧⲛ̅ⲧⲕⲉⲗⲉⲩⲥⲓⲥ: por meio de, artigo f. e o grego κέλευσις (LSJ, arquivo 11, n56483: command; Strong tem o verbo, 2753, PDF 259): por meio do comando; ordem já traduz τάξις. ⲙ̅ⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲉⲧⲙ̅ⲙⲁⲩ: daquele mistério. ⲁϥⲧⲛ̅ⲛⲟⲟⲩ ⲛⲁⲓ̈: perfeito I, 3ª m. sing.: enviou-me. ⲛ̅ⲡⲁⲉⲛⲇⲩⲙⲁ ⲛ̅ⲟⲩⲟⲉⲓⲛ: marca de objeto, possessivo da 1ª sing., vestimenta, de luz; a fonte digital tem ⲛ̅ϭ̇ⲓ̇ⲡⲁⲉⲛⲇⲩⲙⲁ, com ϭⲓ marcado; troca registrada (PS7-N03). ⲡⲁⲓ̈ ⲉⲛⲧⲁϥⲧⲁⲁϥ ⲛⲁⲓ̈: relativo do perfeito, 3ª m. sing., de ϯ, dar: esta que ele me deu. ϫⲓⲛϣⲟⲣⲡ̅: desde o início, aqui sem ⲛ̅. ⲡⲁⲓ̈ ⲉⲛⲧⲁⲓ̈ⲕⲁⲁϥ: esta que deixei (6:12). ϩⲙ̅ⲫⲁⲉ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ: no último mistério. ⲉⲧⲉⲛ̅ⲧⲟϥ ⲡⲉ ⲡⲙⲉϩϫⲟⲩⲧⲁϥⲧⲉ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ: que é o vigésimo quarto mistério. ϫⲓⲛⲛ̅ϩⲟⲩⲛ ⲉⲃⲟⲗ: desde dentro para fora; 2:13 e 6:11 têm ϣⲁⲃⲟⲗ, até fora. ⲛⲁⲓ̈ ⲉⲧϣⲟⲟⲡ ϩⲛ̅ⲛ̅ⲧⲁⲝⲓⲥ ⲛ̅ⲧⲉⲡⲙⲉϩⲥⲛⲁⲩ ⲛ̅ⲭⲱⲣⲏⲙⲁ ⲛ̅ⲧⲉⲡⲓϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ: estes que existem nas ordens do segundo espaço do primeiro mistério, como em 2:14.",
+   "portugues": "aconteceu, por meio do comando daquele mistério, enviou-me a minha vestimenta de luz, esta que ele me deu desde o início, esta que deixei no último mistério, que é o vigésimo quarto mistério, desde dentro para fora, estes que existem nas ordens do segundo espaço do primeiro mistério."
+  },
+  {
+   "unidade": "7:3",
+   "original": "ⲡⲉⲛⲇⲩⲙⲁ ⲟⲓ̈ⲛ ϭⲉ ⲉⲧⲙ̅ⲙⲁⲩ ⲁⲛⲟⲕ ⲡⲉⲛⲧⲁⲓ̈ⲕⲁⲁϥ ϩⲙ̅ⲫⲁⲉ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ϣⲁⲛⲧϥ̅ϫⲱⲕ ⲉⲃⲟⲗ ⲛ̅ϭⲓⲡⲉⲟⲩⲟⲉⲓϣ ⲉⲧⲣⲁⲧⲁⲁϥ ϩⲓⲱⲱⲧ . ⲁⲩⲱ ⲛ̅ⲧⲁⲁⲣⲭⲉⲥⲑⲁⲓ ⲉⲧⲣⲁϣⲁϫⲉ ⲙⲛ̅ⲡⲅⲉⲛⲟⲥ ⲛ̅ⲧⲙⲛ̅ⲧⲣⲱⲙⲉ ⲁⲩⲱ ⲛ̅ⲧⲁϭⲟⲗⲡⲟⲩ ⲛⲁⲩ ⲉⲃⲟⲗ ⲧⲏⲣⲟⲩ ϫⲓⲛⲧⲁⲣⲭⲏ ⲛ̅ⲧⲁⲗⲏⲑⲓⲁ ϩⲉⲱⲥ ϣⲁⲡⲉⲥϫⲱⲕ ⲁⲩⲱ ⲛ̅ⲧⲁϣⲁϫⲉ ⲛⲙ̅ⲙⲁⲩ ϫⲓⲛⲡⲥⲁ ⲛϩⲟⲩⲛ ⲛ̅ⲧⲉⲛⲓⲥⲁ ⲛϩⲟⲩⲛ ϩⲉⲱⲥ ϣⲁⲡⲥⲁ ⲛⲃⲟⲗ ⲛ̅ⲧⲉⲛⲓⲥⲁ ⲛⲃⲟⲗ ⲁⲩⲱ ϫⲓⲛⲡⲥⲁ ⲛⲃⲟⲗ ⲛ̅ⲧⲉⲛⲓⲥⲁ ⲛⲃⲟⲗ ϩⲉⲱⲥ ϣⲁⲡⲥⲁ ⲛϩⲟⲩⲛ ⲛ̅ⲧⲉⲛⲓⲥⲁ ⲛϩⲟⲩⲛ ·",
+   "analise": "ⲡⲉⲛⲇⲩⲙⲁ ⲟⲓ̈ⲛ ϭⲉ ⲉⲧⲙ̅ⲙⲁⲩ: artigo e vestimenta, ⲟⲓ̈ⲛ, luz, escrito na margem do manuscrito, ϭⲉ, pois, e aquela: aquela vestimenta [de] luz, pois; troca registrada (PS7-N03). ⲁⲛⲟⲕ ⲡⲉⲛⲧⲁⲓ̈ⲕⲁⲁϥ: eu, e ⲡⲉⲛⲧⲁ-, aquele que, com o perfeito da 1ª sing. de ⲕⲁⲁ=: fui eu que a deixei. ϩⲙ̅ⲫⲁⲉ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ: no último mistério. ϣⲁⲛⲧϥ̅ϫⲱⲕ ⲉⲃⲟⲗ ⲛ̅ϭⲓⲡⲉⲟⲩⲟⲉⲓϣ: limitativo com o sujeito depois: até se consumar o tempo. ⲉⲧⲣⲁⲧⲁⲁϥ ϩⲓⲱⲱⲧ: infinitivo causativo, 1ª sing., de ϯ com ϩⲓ, pôr sobre, vestir (Azevedo p. 102 / PDF 148: + ϩⲓ, to dress in, put on): de eu a vestir. ⲁⲩⲱ ⲛ̅ⲧⲁⲁⲣⲭⲉⲥⲑⲁⲓ: e, conjuntivo, 1ª sing. (Steindorff § 280, p. 135 / PDF 161), do grego ἄρχομαι (Azevedo p. 7 / PDF 53: ⲁⲣⲭⲓ, to begin; Strong 756, PDF 71: to commence; LSJ, arquivo 1, n16051): e eu começar. ⲉⲧⲣⲁϣⲁϫⲉ ⲙⲛ̅ⲡⲅⲉⲛⲟⲥ ⲛ̅ⲧⲙⲛ̅ⲧⲣⲱⲙⲉ: a falar com, artigo e γένος (Strong 1085, PDF 101: kin, race; LSJ, arquivo 3, n21920: race, stock, kin), de ⲧⲙⲛ̅ⲧⲣⲱⲙⲉ, prefixo de nome abstrato (Azevedo p. 50 / PDF 96) e homem: a falar com a raça da humanidade. ⲁⲩⲱ ⲛ̅ⲧⲁϭⲟⲗⲡⲟⲩ ⲛⲁⲩ ⲉⲃⲟⲗ ⲧⲏⲣⲟⲩ: e, conjuntivo, 1ª sing., de ϭⲱⲗⲡ ⲉⲃⲟⲗ, revelar (2:3), com objeto da 3ª pl., a eles, todas: e eu lhes revelar todas [as coisas]. ϫⲓⲛⲧⲁⲣⲭⲏ ⲛ̅ⲧⲁⲗⲏⲑⲓⲁ: desde o princípio da verdade (6:7). ϩⲉⲱⲥ ϣⲁⲡⲉⲥϫⲱⲕ: o grego ἕως (LSJ, arquivo 5, n46043: until, till) e o copta ϣⲁ, dizendo a mesma coisa: até a sua consumação. ⲁⲩⲱ ⲛ̅ⲧⲁϣⲁϫⲉ ⲛⲙ̅ⲙⲁⲩ: e eu falar com eles. ϫⲓⲛⲡⲥⲁ ⲛϩⲟⲩⲛ ⲛ̅ⲧⲉⲛⲓⲥⲁ ⲛϩⲟⲩⲛ: desde o interior dos interiores (3:12). ϩⲉⲱⲥ ϣⲁⲡⲥⲁ ⲛⲃⲟⲗ ⲛ̅ⲧⲉⲛⲓⲥⲁ ⲛⲃⲟⲗ: até o lado de fora (ⲥⲁ, lado, Azevedo p. 82 / PDF 128) dos lados de fora: até o exterior dos exteriores. ⲁⲩⲱ ϫⲓⲛ ... ϩⲉⲱⲥ ϣⲁ: e desde o exterior dos exteriores até o interior dos interiores.",
+   "portugues": "Aquela vestimenta [de] luz, pois, fui eu que a deixei no último mistério até se consumar o tempo de eu a vestir e eu começar a falar com a raça da humanidade, e eu lhes revelar todas [as coisas] desde o princípio da verdade até a sua consumação, e eu falar com eles desde o interior dos interiores até o exterior dos exteriores, e desde o exterior dos exteriores até o interior dos interiores."
+  },
+  {
+   "unidade": "7:4",
+   "original": "ⲣⲁϣⲉ ϭⲉ ⲛ̅ⲧⲉⲗⲏⲗ · ⲁⲩⲱ ⲛ̅ⲧⲉⲧⲛ̅ⲣ̅ϩⲟⲩⲉ ⲣⲁϣⲉ · ϫⲉⲛ̅ⲧⲱⲧⲛ̅ ⲛⲉⲛⲧⲁⲩⲧⲁⲁⲥ ⲛⲏⲧⲛ̅ ⲉⲧⲣⲁϣⲁϫⲉ ⲛⲙ̅ⲙⲏⲧⲛ̅ ⲛ̅ϣⲟⲣⲡ̅ ϫⲓⲛⲧⲁⲣⲭⲏ ⲛ̅ⲧⲁⲗⲏⲑⲓⲁ · ϩⲉⲱⲥ ϣⲁⲡⲉⲥϫⲱⲕ ·",
+   "analise": "ⲣⲁϣⲉ ϭⲉ: imperativo e pois: alegrai-vos, pois. ⲛ̅ⲧⲉⲗⲏⲗ: forma do manuscrito, sem a pessoa; Schmidt imprime ⲛ̅⟨ⲧⲉⲧⲛ̅⟩ⲧⲉⲗⲏⲗ, conjuntivo como em 6:6: exultai (PS7-N05). ⲁⲩⲱ ⲛ̅ⲧⲉⲧⲛ̅ⲣ̅ϩⲟⲩⲉ ⲣⲁϣⲉ: e, conjuntivo, 2ª pl., de ⲣ̅-ϩⲟⲩⲉ (Azevedo p. 163 / PDF 209: to exceed, do more), com ⲣⲁϣⲉ: e alegrai-vos mais ainda. ϫⲉⲛ̅ⲧⲱⲧⲛ̅ ⲛⲉⲛⲧⲁⲩⲧⲁⲁⲥ ⲛⲏⲧⲛ̅: porque, vós, e ⲛⲉⲛⲧⲁ-, aqueles que, perfeito, 3ª pl. sem sujeito, de ϯ, dar, com ⲥ, isso, e a vós: sois vós aqueles a quem o deram; vai pela passiva, foi dado. ⲉⲧⲣⲁϣⲁϫⲉ ⲛⲙ̅ⲙⲏⲧⲛ̅ ⲛ̅ϣⲟⲣⲡ̅: infinitivo causativo, 1ª sing.: que eu fale convosco primeiro. ϫⲓⲛⲧⲁⲣⲭⲏ ⲛ̅ⲧⲁⲗⲏⲑⲓⲁ ϩⲉⲱⲥ ϣⲁⲡⲉⲥϫⲱⲕ: desde o princípio da verdade até a sua consumação.",
+   "portugues": "Alegrai-vos, pois, exultai, e alegrai-vos mais ainda, porque sois vós aqueles a quem foi dado que eu fale convosco primeiro, desde o princípio da verdade até a sua consumação."
+  },
+  {
+   "unidade": "7:5",
+   "original": "ⲉⲧⲃⲉⲡⲁⲓ̈ ⲣⲱ ⲁⲓ̈ⲥⲉⲧⲡ̅ⲧⲏⲩⲧⲛ̅ ϫⲓⲛⲛ̅ϣⲟⲣⲡ̅ ⲉⲃⲟⲗ ϩⲓⲧⲟⲟⲧϥ̅ ⲙ̅ⲡϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲣⲁϣⲉ ϭⲉ ⲛ̅ⲧⲉⲧⲛ̅ⲧⲉⲗⲏⲗ ϫⲉⲛ̅ⲧⲉⲣⲓⲉⲓ̈ ⲉⲓ̈ⲛⲏⲩ ⲉⲃⲟⲗ ⲉⲡⲕⲟⲥⲙⲟⲥ ϫⲓⲛⲛ̅ϣⲟⲣⲡ̅ ⲁⲓ̈ⲉⲓⲛⲉ ⲙ̅ⲙⲛ̅ⲧⲥⲛⲟⲟⲩⲥ ⲛ̅ϭⲟⲙ ⲛⲙ̅ⲙⲁⲓ̈ ⲕⲁⲧⲁⲑⲉ ⲉⲛⲧⲁⲓ̈ϫⲟⲟⲥ ⲉⲣⲱⲧⲛ̅ ϫⲓⲛⲛ̅ϣⲟⲣⲡ̅ ·",
+   "analise": "ⲉⲧⲃⲉⲡⲁⲓ̈ ⲣⲱ: por causa disto mesmo (1:43). ⲁⲓ̈ⲥⲉⲧⲡ̅ⲧⲏⲩⲧⲛ̅: perfeito I, 1ª sing., de ⲥⲱⲧⲡ̅, escolher (Azevedo p. 95 / PDF 141), com objeto da 2ª pl.: vos escolhi. ϫⲓⲛⲛ̅ϣⲟⲣⲡ̅: desde o início. ⲉⲃⲟⲗ ϩⲓⲧⲟⲟⲧϥ̅ ⲙ̅ⲡϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ: por meio do primeiro mistério. ⲣⲁϣⲉ ϭⲉ ⲛ̅ⲧⲉⲧⲛ̅ⲧⲉⲗⲏⲗ: alegrai-vos, pois, e exultai; o e está na forma do conjuntivo, como em 6:6. ϫⲉⲛ̅ⲧⲉⲣⲓⲉⲓ̈: porque, oração de tempo, 1ª sing., de ⲉⲓ: quando vim. ⲉⲓ̈ⲛⲏⲩ ⲉⲃⲟⲗ ⲉⲡⲕⲟⲥⲙⲟⲥ: circunstancial de ⲛⲏⲩ, para fora, para o mundo: vindo para fora, para o mundo. ϫⲓⲛⲛ̅ϣⲟⲣⲡ̅: desde o início; no copta vem antes de trouxe, e pode prender-se ao que vem antes ou ao que vem depois (PS7-N06). ⲁⲓ̈ⲉⲓⲛⲉ ⲙ̅ⲙⲛ̅ⲧⲥⲛⲟⲟⲩⲥ ⲛ̅ϭⲟⲙ ⲛⲙ̅ⲙⲁⲓ̈: perfeito I, 1ª sing., de ⲉⲓⲛⲉ (Azevedo p. 26 / PDF 72: to bring, bear), doze forças, sem artigo definido, e comigo: trouxe comigo doze forças. ⲕⲁⲧⲁⲑⲉ ⲉⲛⲧⲁⲓ̈ϫⲟⲟⲥ ⲉⲣⲱⲧⲛ̅ ϫⲓⲛⲛ̅ϣⲟⲣⲡ̅: segundo a maneira (1:36), relativo do perfeito, 1ª sing., de ϫⲱ, dizer: segundo a maneira em que vos disse desde o início.",
+   "portugues": "Por causa disto mesmo vos escolhi desde o início por meio do primeiro mistério. Alegrai-vos, pois, e exultai, porque, quando vim, vindo para fora, para o mundo, trouxe comigo doze forças desde o início, segundo a maneira em que vos disse desde o início,"
+  },
+  {
+   "unidade": "7:6",
+   "original": "ⲉⲛⲧⲁⲓ̈ϫⲓⲧⲟⲩ ⲛ̅ⲧⲟⲟⲧⲟⲩ ⲙ̅ⲙⲛ̅ⲧⲥⲛⲟⲟⲩⲥ ⲛ̅ⲥⲱⲧⲏⲣ ⲛ̅ⲧⲉⲡⲉⲑⲏⲥⲁⲩⲣⲟⲥ ⲛ̅ⲟⲩⲟⲉⲓⲛ ⲕⲁⲧⲁⲧⲕⲉⲗⲉⲩⲥⲓⲥ ⲙ̅ⲡⲓϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ·",
+   "analise": "ⲉⲛⲧⲁⲓ̈ϫⲓⲧⲟⲩ ⲛ̅ⲧⲟⲟⲧⲟⲩ: relativo do perfeito, 1ª sing., de ϫⲓ (Azevedo p. 169 / PDF 215: to take, receive, accept), com objeto da 3ª pl. (as forças), e ⲛ̅ⲧⲛ̅, ⲛ̅ⲧⲟⲟⲧ=, da mão de (p. 62 / PDF 108): que recebi de. ⲙ̅ⲙⲛ̅ⲧⲥⲛⲟⲟⲩⲥ ⲛ̅ⲥⲱⲧⲏⲣ: de doze salvadores, sem artigo no copta: d[os] doze salvadores (1:30). ⲛ̅ⲧⲉⲡⲉⲑⲏⲥⲁⲩⲣⲟⲥ ⲛ̅ⲟⲩⲟⲉⲓⲛ: do tesouro de luz, aqui sem artigo diante de luz; o costume do livro é o tesouro da luz. ⲕⲁⲧⲁⲧⲕⲉⲗⲉⲩⲥⲓⲥ ⲙ̅ⲡⲓϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ: segundo o comando do primeiro mistério.",
+   "portugues": "que recebi d[os] doze salvadores do tesouro de luz, segundo o comando do primeiro mistério."
+  },
+  {
+   "unidade": "7:7",
+   "original": "ⲛⲁⲓ̈ ϭⲉ ⲁⲓ̈ⲛⲟϫⲟⲩ ⲉⲧⲕⲁⲗⲁϩⲏ ⲛ̅ⲧⲉⲧⲛ̅ⲙⲁⲁⲩ ϫⲓⲛⲉⲓ̈ⲛⲏⲩ ⲉⲡⲕⲟⲥⲙⲟⲥ ⲉⲧⲉⲛⲁⲓ̈ ⲛⲉⲧϩⲛ̅ⲡⲉⲧⲛ̅ⲥⲱⲙⲁ ⲙ̅ⲡⲟⲟⲩ ·",
+   "analise": "ⲛⲁⲓ̈ ϭⲉ: estas, pois, objeto na frente. ⲁⲓ̈ⲛⲟϫⲟⲩ: perfeito I, 1ª sing., de ⲛⲟⲩϫⲉ, lançar (2:21), com objeto da 3ª pl.: lancei-as. ⲉⲧⲕⲁⲗⲁϩⲏ: ⲉ e artigo f. com ⲕⲁⲗⲁϩⲏ (Azevedo p. 30 / PDF 76: womb; belly), sem ⲉϩⲟⲩⲛ, para dentro: no ventre. ⲛ̅ⲧⲉⲧⲛ̅ⲙⲁⲁⲩ: de, possessivo f. sing. da 2ª pl. e ⲙⲁⲁⲩ, mãe (p. 44 / PDF 90): da vossa mãe, no singular, uma para cada um. ϫⲓⲛⲉⲓ̈ⲛⲏⲩ ⲉⲡⲕⲟⲥⲙⲟⲥ: ϫⲓⲛ, desde, com o circunstancial de ⲛⲏⲩ: desde quando eu estava vindo, isto é, vindo eu ao mundo (PS7-N06). ⲉⲧⲉⲛⲁⲓ̈ ⲛⲉⲧϩⲛ̅ⲡⲉⲧⲛ̅ⲥⲱⲙⲁ ⲙ̅ⲡⲟⲟⲩ: que são estas as que [estão] em, possessivo da 2ª pl., σῶμα, corpo (Strong 4983, PDF 470; forma do Evangelho de Tomé), hoje: são estas que [estão] no vosso corpo hoje.",
+   "portugues": "Estas, pois, lancei-as no ventre da vossa mãe, vindo eu ao mundo; são estas que [estão] no vosso corpo hoje."
+  },
+  {
+   "unidade": "7:8",
+   "original": "ⲛ̅ⲧⲁⲩϯ ⲅⲁⲣ ⲛ̅ⲛⲉⲓ̈ϭⲟⲙ ⲉⲣⲱⲧⲛ̅ ⲡⲁⲣⲁⲡⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ̅ · ϫⲉⲛ̅ⲧⲱⲧⲛ̅ ⲛⲉⲧⲛⲁⲛⲟⲩϩⲙ̅ ⲙ̅ⲡⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ̅ ⲁⲩⲱ ϫⲉⲕⲁⲥ ⲉⲧⲉⲧⲛⲉϣϭⲙ̅ϭⲟⲙ ⲛ̅ⲧⲱⲟⲩⲛ ϩⲁⲧⲁⲡⲓⲗⲏ ⲛ̅ⲛ̅ⲁⲣⲭⲱⲛ ⲙ̅ⲡⲕⲟⲥⲙⲟⲥ ⲁⲩⲱ ⲙⲛ̅ⲛ̅ϩⲓⲥⲉ ⲙ̅ⲡⲕⲟⲥⲙⲟⲥ ⲁⲩⲱ ⲙⲛ̅ⲛⲉⲩⲕⲓⲛⲇⲩⲛⲟⲥ ⲁⲩⲱ ⲙⲛ̅ⲛⲉⲩⲇⲓⲱⲅⲙⲟⲥ ⲧⲏⲣⲟⲩ ⲉⲧⲟⲩⲛⲁⲛ̅ⲧⲟⲩ ⲉϫⲱⲧⲛ̅ ⲛ̅ϭⲓⲛ̅ⲁⲣⲭⲱⲛ ⲙ̅ⲡϫⲓⲥⲉ ·",
+   "analise": "ⲛ̅ⲧⲁⲩϯ ⲅⲁⲣ: perfeito II (tempo segundo), 3ª pl. sem sujeito, de ϯ, dar, e pois: pois foi ... que deram (F124). ⲛ̅ⲛⲉⲓ̈ϭⲟⲙ: estas forças. ⲉⲣⲱⲧⲛ̅: ⲉ com a 2ª pl., para vós, dentro de vós; o destinatário costuma ser ⲛⲏⲧⲛ̅: a vós (PS7-N08). ⲡⲁⲣⲁⲡⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ̅: παρά, mais do que (2:2), o mundo todo. ϫⲉⲛ̅ⲧⲱⲧⲛ̅ ⲛⲉⲧⲛⲁⲛⲟⲩϩⲙ̅ ⲙ̅ⲡⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ̅: porque, vós, os que, futuro de ⲛⲟⲩϩⲙ̅ (Azevedo p. 64 / PDF 110: to save, deliver, rescue), o mundo todo: sois vós os que salvareis o mundo todo. ⲁⲩⲱ ϫⲉⲕⲁⲥ ⲉⲧⲉⲧⲛⲉϣϭⲙ̅ϭⲟⲙ: e, para que, futuro III, 2ª pl., de ϭⲙ̅-ϭⲟⲙ com ϣ (Azevedo p. 181 e 182 / PDF 227 e 228: to find strength, be able): e para que possais. ⲛ̅ⲧⲱⲟⲩⲛ ϩⲁ: levantar debaixo de, suportar (Azevedo p. 109 / PDF 155: ⲧⲱⲟⲩⲛ ϩⲁ, to lift up, bear). ⲧⲁⲡⲓⲗⲏ ⲛ̅ⲛ̅ⲁⲣⲭⲱⲛ ⲙ̅ⲡⲕⲟⲥⲙⲟⲥ: o grego ἀπειλή (Strong 547, PDF 51: menace; LSJ, arquivo 1, n11701): a ameaça dos arcontes do mundo. ⲁⲩⲱ ⲙⲛ̅ⲛ̅ϩⲓⲥⲉ ⲙ̅ⲡⲕⲟⲥⲙⲟⲥ: ϩⲓⲥⲉ (Azevedo p. 154 / PDF 200: weariness, distress, trouble, labour): e mais as fadigas do mundo. ⲁⲩⲱ ⲙⲛ̅ⲛⲉⲩⲕⲓⲛⲇⲩⲛⲟⲥ: κίνδυνος (Strong 2794, PDF 263: danger; LSJ, arquivo 11, n57457): e mais os seus perigos (deles). ⲁⲩⲱ ⲙⲛ̅ⲛⲉⲩⲇⲓⲱⲅⲙⲟⲥ ⲧⲏⲣⲟⲩ: διωγμός (Strong 1375, PDF 128: persecution; LSJ, arquivo 4, n27749): e mais todas as suas perseguições. ⲉⲧⲟⲩⲛⲁⲛ̅ⲧⲟⲩ ⲉϫⲱⲧⲛ̅ ⲛ̅ϭⲓⲛ̅ⲁⲣⲭⲱⲛ ⲙ̅ⲡϫⲓⲥⲉ: relativo do futuro, 3ª pl., de ⲉⲓⲛⲉ, trazer, com objeto da 3ª pl., sobre vós, e o sujeito depois, sem ⲛⲁⲓ̈, estas: que os arcontes da altura trarão sobre vós.",
+   "portugues": "Pois foi a vós, mais do que ao mundo todo, que deram estas forças, porque sois vós os que salvareis o mundo todo, e para que possais suportar a ameaça dos arcontes (ⲁⲣⲭⲱⲛ, \"governantes\") do mundo, e mais as fadigas do mundo, e mais os seus perigos, e mais todas as suas perseguições, que os arcontes da altura trarão sobre vós."
+  },
+  {
+   "unidade": "7:9",
+   "original": "ⲁⲓ̈ϫⲟⲟⲥ ⲅⲁⲣ ⲛⲏⲧⲛ̅ ⲛ̅ⲟⲩⲙⲏⲏϣⲉ ⲛ̅ⲥⲟⲡ ϫⲉⲧϭⲟⲙ ⲉⲧϣⲟⲟⲡ ⲛ̅ϩⲏⲧⲧⲏⲩⲧⲛ̅ · ⲛ̅ⲧⲁⲓ̈ⲛ̅ⲧⲥ̅ ⲉⲃⲟⲗ ϩⲙ̅ⲡⲙⲛ̅ⲧⲥⲛⲟⲟⲩⲥ ⲛ̅ⲥⲱⲧⲏⲣ · ⲛⲁⲓ̈ ⲉⲧϣⲟⲟⲡ ϩⲙ̅ⲡⲉⲑⲏⲥⲁⲩⲣⲟⲥ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ ·",
+   "analise": "ⲁⲓ̈ϫⲟⲟⲥ ⲅⲁⲣ ⲛⲏⲧⲛ̅: perfeito I, 1ª sing.: pois eu vos disse. ⲛ̅ⲟⲩⲙⲏⲏϣⲉ ⲛ̅ⲥⲟⲡ: uma multidão de vezes (Azevedo p. 48 / PDF 94: ⲙⲏⲏϣⲉ, crowd, multitude; many): muitas vezes. ϫⲉⲧϭⲟⲙ ⲉⲧϣⲟⲟⲡ ⲛ̅ϩⲏⲧⲧⲏⲩⲧⲛ̅: que a força que existe em vós, na frente. ⲛ̅ⲧⲁⲓ̈ⲛ̅ⲧⲥ̅ ⲉⲃⲟⲗ ϩⲙ̅ⲡⲙⲛ̅ⲧⲥⲛⲟⲟⲩⲥ ⲛ̅ⲥⲱⲧⲏⲣ: perfeito II, 1ª sing., de ⲉⲓⲛⲉ, trazer, com objeto da 3ª f. sing., de dentro dos doze salvadores: foi dos doze salvadores que a trouxe. ⲛⲁⲓ̈ ⲉⲧϣⲟⲟⲡ ϩⲙ̅ⲡⲉⲑⲏⲥⲁⲩⲣⲟⲥ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ: estes que existem no tesouro da luz.",
+   "portugues": "Pois eu vos disse muitas vezes que a força que existe em vós, foi dos doze salvadores que a trouxe, estes que existem no tesouro da luz."
+  },
+  {
+   "unidade": "7:10",
+   "original": "ⲉⲧⲃⲉⲡⲁⲓ̈ ⲣⲱ ⲁⲓ̈ϫⲟⲟⲥ ⲛⲏⲧⲛ̅ ϫⲓⲛⲛ̅ϣⲟⲣⲡ̅ ϫⲉⲛ̅ⲧⲱⲧⲛ̅ ⲛ̅ⲧⲉⲧⲛ̅ ϩⲉⲛⲉⲃⲟⲗ ⲁⲛ ϩⲙ̅ⲡⲕⲟⲥⲙⲟⲥ · ⲡⲁⲓ̈ ϩⲱ ⲁⲛⲟⲕ ⲁⲛⲅⲟⲩ ⲉⲃⲟⲗ ⲁⲛ ⲛ̅ϩⲏⲧϥ̅ ·",
+   "analise": "ⲉⲧⲃⲉⲡⲁⲓ̈ ⲣⲱ ⲁⲓ̈ϫⲟⲟⲥ ⲛⲏⲧⲛ̅ ϫⲓⲛⲛ̅ϣⲟⲣⲡ̅: por causa disto mesmo vos disse desde o início. ϫⲉⲛ̅ⲧⲱⲧⲛ̅ ⲛ̅ⲧⲉⲧⲛ̅ ϩⲉⲛⲉⲃⲟⲗ ⲁⲛ ϩⲙ̅ⲡⲕⲟⲥⲙⲟⲥ: que, vós, frase nominal com ⲛ̅ⲧⲉⲧⲛ̅, vós, ϩⲉⲛⲉⲃⲟⲗ ϩⲛ̅, uns saídos de, e ⲁⲛ, não: que vós não sois do mundo. ⲡⲁⲓ̈: este, o mundo. ϩⲱ ⲁⲛⲟⲕ ⲁⲛⲅⲟⲩ ⲉⲃⲟⲗ ⲁⲛ ⲛ̅ϩⲏⲧϥ̅: eu também, eu, ⲁⲛⲅ̅, eu sou, ⲟⲩⲉⲃⲟⲗ, um saído, não, de dentro dele: do qual eu também não sou. A fonte digital separa ⲁⲛⲅⲟⲩ ⲉⲃⲟⲗ; o impresso, ⲁⲛⲅ̅ ⲟⲩⲉⲃⲟⲗ; as letras são as mesmas.",
+   "portugues": "Por causa disto mesmo vos disse desde o início que vós não sois do mundo, este do qual eu também não sou."
+  },
+  {
+   "unidade": "7:11",
+   "original": "ⲣⲱⲙⲉ ⲅⲁⲣ ⲛⲓⲙ ⲉⲧϩⲙ̅ⲡⲕⲟⲥⲙⲟⲥ · ⲛ̅ⲧⲁⲩϫⲓⲯⲩⲭⲏ ⲉⲃⲟⲗ ϩⲛ̅ⲧϭⲟⲙ ⲛ̅ⲛ̅ⲁⲣⲭⲱⲛ ⲛ̅ⲛ̅ⲁⲓⲱⲛ ·",
+   "analise": "ⲣⲱⲙⲉ ⲅⲁⲣ ⲛⲓⲙ ⲉⲧϩⲙ̅ⲡⲕⲟⲥⲙⲟⲥ: todo homem, pois, que [está] no mundo. ⲛ̅ⲧⲁⲩϫⲓⲯⲩⲭⲏ: perfeito II, 3ª pl. (concorda com o sentido de todo homem; em português, recebeu), de ϫⲓ, e ψυχή, alma (Azevedo p. 124 / PDF 170; forma do Evangelho de Tomé), sem artigo: foi ... que recebeu alma. ⲉⲃⲟⲗ ϩⲛ̅ ⲧϭⲟⲙ ⲛ̅ⲛ̅ⲁⲣⲭⲱⲛ ⲛ̅ⲛ̅ⲁⲓⲱⲛ: de dentro de, a força, dos arcontes, dos éons: da força dos arcontes dos éons. A fonte digital tem ϩⲛ̅ⲛ̅ⲛ̅ⲁⲣⲭⲱⲛ, sem a força; troca registrada (PS7-N09).",
+   "portugues": "Pois todo homem que [está] no mundo, foi da força dos arcontes dos éons (ⲁⲓⲱⲛ, \"eras, mundos\") que recebeu alma."
+  },
+  {
+   "unidade": "7:12",
+   "original": "ⲧϭⲟⲙ ⲇⲉ ⲉⲧϣⲟⲟⲡ ϩⲛ̅ⲧⲏⲩⲧⲛ̅ ⲟⲩⲉⲃⲟⲗ ⲙ̅ⲙⲟⲓ̈ ⲧⲉ ·",
+   "analise": "ⲧϭⲟⲙ ⲇⲉ ⲉⲧϣⲟⲟⲡ ϩⲛ̅ⲧⲏⲩⲧⲛ̅: ora, a força que existe em vós. ⲟⲩⲉⲃⲟⲗ ⲙ̅ⲙⲟⲓ̈ ⲧⲉ: frase nominal, uma saída de mim, com ⲧⲉ, é: é de mim.",
+   "portugues": "Ora, a força que existe em vós é de mim."
+  },
+  {
+   "unidade": "7:13",
+   "original": "ⲛ̅ⲧⲱⲧⲛ̅ ⲇⲉ ⲉⲣⲉⲧⲉⲧⲛ̅ⲯⲩⲭⲏ ⲏⲡ ⲉⲡϫⲓⲥⲉ ·",
+   "analise": "ⲛ̅ⲧⲱⲧⲛ̅ ⲇⲉ: ora, vós. ⲉⲣⲉⲧⲉⲧⲛ̅ⲯⲩⲭⲏ ⲏⲡ: presente II com sujeito nominal, a vossa alma (singular), e ⲏⲡ, qualitativo de ⲱⲡ (Azevedo p. 126 / PDF 172: Q, to be ascribed, related, belonging to). ⲉⲡϫⲓⲥⲉ: à altura: é à altura que a vossa alma pertence.",
+   "portugues": "Ora, vós, é à altura que a vossa alma pertence."
+  },
+  {
+   "unidade": "7:14",
+   "original": "ⲛ̅ⲧⲁⲓ̈ⲛ̅ⲙⲛ̅ⲧⲥⲛⲟⲟⲩⲥ ⲛ̅ϭⲟⲙ ⲛ̅ⲧⲉ ⲓ̅ⲃ̅ ⲛ̅ⲥⲱⲧⲏⲣ ⲙ̅ⲡⲉⲑⲏⲥⲁⲩⲣⲟⲥ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ ⲉⲁⲓ̈ϫⲓⲧⲟⲩ ⲉⲃⲟⲗ ϩⲙ̅ⲡⲙⲉⲣⲟⲥ ⲛ̅ⲧⲁϭⲟⲙ ⲧⲉⲛⲧⲁⲩϫⲓⲧⲥ̅ ⲛ̅ϣⲟⲣⲡ̅ ·",
+   "analise": "ⲛ̅ⲧⲁⲓ̈ⲛ̅ⲙⲛ̅ⲧⲥⲛⲟⲟⲩⲥ ⲛ̅ϭⲟⲙ: perfeito II, 1ª sing., de ⲉⲓⲛⲉ, trazer, e doze forças: foram doze forças que eu trouxe. ⲛ̅ⲧⲉ ⲓ̅ⲃ̅ ⲛ̅ⲥⲱⲧⲏⲣ: de, o número 12 escrito em cifra, salvadores, sem artigo no copta: d[os] doze salvadores. As palavras ⲛ̅ϭⲟⲙ ⲛ̅ⲧⲉ ⲓ̅ⲃ̅ estão nas margens do manuscrito e faltam na fonte digital; troca registrada (PS7-N10). ⲙ̅ⲡⲉⲑⲏⲥⲁⲩⲣⲟⲥ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ: do tesouro da luz. ⲉⲁⲓ̈ϫⲓⲧⲟⲩ ⲉⲃⲟⲗ ϩⲙ̅ⲡⲙⲉⲣⲟⲥ: circunstancial do perfeito, 1ª sing., de ϫⲓ, com ⲉⲃⲟⲗ ϩⲛ̅, tirar de dentro de, e μέρος (Azevedo p. 47 / PDF 93: part, portion; Strong 3313, PDF 301; LSJ, arquivo 13, n66342): tendo-as tomado da parte. ⲛ̅ⲧⲁϭⲟⲙ: da minha força. ⲧⲉⲛⲧⲁⲩϫⲓⲧⲥ̅ ⲛ̅ϣⲟⲣⲡ̅: a que, perfeito, 3ª pl., de ϫⲓ, primeiro: a que receberam primeiro; Schmidt propõe ⲧⲉⲛⲧⲁⲓ̈ϫⲓⲧⲥ̅, a que recebi (PS7-N10).",
+   "portugues": "Foram doze forças d[os] doze salvadores do tesouro da luz que eu trouxe, tendo-as tomado da parte da minha força, a que receberam primeiro."
+  },
+  {
+   "unidade": "7:15",
+   "original": "ⲁⲩⲱ ⲛ̅ⲧⲉⲣⲓⲉⲓ̅ ⲉⲓ̈ⲛⲏⲩ ⲉⲡⲕⲟⲥⲙⲟⲥ ⲁⲓ̈ⲉⲓ̅ ⲉⲧⲙⲏⲧⲉ ⲛ̅ⲛⲁⲣⲭⲱⲛ ⲛ̅ⲧⲉⲥⲫⲁⲓⲣⲁ ·",
+   "analise": "ⲁⲩⲱ: e. ⲛ̅ⲧⲉⲣⲓⲉⲓ̅ ⲉⲓ̈ⲛⲏⲩ ⲉⲡⲕⲟⲥⲙⲟⲥ: quando vim, vindo ao mundo, como em 7:5, aqui sem ⲉⲃⲟⲗ. ⲁⲓ̈ⲉⲓ̅ ⲉⲧⲙⲏⲧⲉ: vim ao meio (4:15). ⲛ̅ⲛⲁⲣⲭⲱⲛ ⲛ̅ⲧⲉⲥⲫⲁⲓⲣⲁ: dos arcontes da esfera (1:26).",
+   "portugues": "E quando vim, vindo ao mundo, vim ao meio dos arcontes da esfera."
+  },
+  {
+   "unidade": "7:16",
+   "original": "ⲁⲓ̈ⲣ̅ⲡⲓⲛⲉ ⲛ̅ⲅⲁⲃⲣⲓⲏⲗ ⲡⲁⲅⲅⲉⲗⲟⲥ ⲛ̅ⲧⲉⲛⲁⲓⲱⲛ ⲁⲩⲱ ⲙ̅ⲡⲟⲩⲥⲟⲩⲱⲛⲧ̅ ⲛ̅ϭⲓⲛ̅ⲁⲣⲭⲱⲛ ⲛ̅ⲛ̅ⲁⲓⲱⲛ ·",
+   "analise": "ⲁⲓ̈ⲣ̅ⲡⲓⲛⲉ: perfeito I, 1ª sing., de ⲣ̅-, fazer (ⲉⲓⲣⲉ, Azevedo p. 27 / PDF 73), com ⲡ e ⲉⲓⲛⲉ, semelhança (p. 26 / PDF 72: likeness, aspect, form): fiz a semelhança, tomei a semelhança. ⲛ̅ⲅⲁⲃⲣⲓⲏⲗ: Γαβριήλ (Abbott-Smith p. 86 / PDF 100: nome hebraico, the archangel Gabriel). ⲡⲁⲅⲅⲉⲗⲟⲥ ⲛ̅ⲧⲉⲛⲁⲓⲱⲛ: o anjo dos éons. ⲁⲩⲱ: e. ⲙ̅ⲡⲟⲩⲥⲟⲩⲱⲛⲧ̅: perfeito I negativo, 3ª pl., de ⲥⲟⲟⲩⲛ (Azevedo p. 91 / PDF 137: to know, recognize), com objeto da 1ª sing.: não me reconheceram. ⲛ̅ϭⲓⲛ̅ⲁⲣⲭⲱⲛ ⲛ̅ⲛ̅ⲁⲓⲱⲛ: sujeito depois: os arcontes dos éons.",
+   "portugues": "Tomei a semelhança de Gabriel, o anjo dos éons, e não me reconheceram os arcontes dos éons,"
+  },
+  {
+   "unidade": "7:17",
+   "original": "ⲁⲗⲗⲁ ⲛⲉⲩⲙⲉⲉⲩⲉ ⲡⲉ ϫⲉⲁⲛⲟⲕ ⲡⲉ ⲅⲁⲃⲣⲓⲏⲗ ⲡⲁⲅⲅⲉⲗⲟⲥ ·",
+   "analise": "ⲁⲗⲗⲁ: mas. ⲛⲉⲩⲙⲉⲉⲩⲉ ⲡⲉ: imperfeito, 3ª pl.: pensavam. ϫⲉⲁⲛⲟⲕ ⲡⲉ ⲅⲁⲃⲣⲓⲏⲗ ⲡⲁⲅⲅⲉⲗⲟⲥ: que, frase nominal, eu sou Gabriel, o anjo; o presente fica, como em 1:13.",
+   "portugues": "mas pensavam que eu sou Gabriel, o anjo."
+  },
+  {
+   "unidade": "7:18",
+   "original": "ⲁⲥϣⲱⲡⲉ ϭⲉ ⲛ̅ⲧⲉⲣⲓⲉⲓ̅ ⲉⲧⲙⲏⲧⲉ ⲛ̅ⲛ̅ⲁⲣⲭⲱⲛ ⲛ̅ⲛ̅ⲁⲓⲱⲛ · ⲁⲓ̈ϭⲱϣⲧ̅ ⲉⲡⲉⲥⲏⲧ ⲉⲡⲕⲟⲥⲙⲟⲥ ⲛ̅ⲧⲉⲧⲙⲛ̅ⲧⲣⲱⲙⲉ · ϩⲓⲧⲛ̅ⲧⲕⲉⲗⲉⲩⲥⲓⲥ ⲙ̅ⲡϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ·",
+   "analise": "ⲁⲥϣⲱⲡⲉ ϭⲉ: aconteceu, pois. ⲛ̅ⲧⲉⲣⲓⲉⲓ̅ ⲉⲧⲙⲏⲧⲉ ⲛ̅ⲛ̅ⲁⲣⲭⲱⲛ ⲛ̅ⲛ̅ⲁⲓⲱⲛ: quando vim ao meio dos arcontes dos éons. ⲁⲓ̈ϭⲱϣⲧ̅ ⲉⲡⲉⲥⲏⲧ: perfeito I, 1ª sing., de ϭⲱϣⲧ̅, olhar (3:3), para baixo. ⲉⲡⲕⲟⲥⲙⲟⲥ ⲛ̅ⲧⲉⲧⲙⲛ̅ⲧⲣⲱⲙⲉ: para o mundo da humanidade. ϩⲓⲧⲛ̅ⲧⲕⲉⲗⲉⲩⲥⲓⲥ ⲙ̅ⲡϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ: por meio do comando do primeiro mistério.",
+   "portugues": "Aconteceu, pois, quando vim ao meio dos arcontes dos éons, olhei para baixo, para o mundo da humanidade, por meio do comando do primeiro mistério."
+  },
+  {
+   "unidade": "7:19",
+   "original": "ⲁⲓ̈ϭⲓⲛⲉ ⲛ̅ⲉⲗⲓⲥⲁⲃⲉⲧ ⲧⲙⲁⲁⲩ ⲛ̅ⲓ̈ⲱϩⲁⲛⲛⲏⲥ ⲡⲃⲁⲡⲧⲓⲥⲧⲏⲥ ϩⲁⲑⲏ ⲉⲙⲡⲁⲧⲥ̅ⲱ̅ⲱ̅ ⲙ̅ⲙⲟϥ ⲁⲓ̈ⲥⲓⲧⲉ ⲛ̅ⲟⲩϭⲟⲙ ⲉϩⲟⲩⲛ ⲉⲣⲟⲥ ⲧⲁⲓ̈ ⲉⲛⲧⲁⲓ̈ϫⲓⲧⲥ̅ ⲛ̅ⲧⲟⲟⲧϥ̅ ⲙ̅ⲡⲕⲟⲩⲓ̈ ⲛ̅ⲓ̈ⲁ̅ⲱ̅ ⲡⲁⲅⲁⲑⲟⲥ ⲡⲉⲧϩⲛ̅ⲧⲙⲉⲥⲟⲥ ϫⲉⲉϥⲉϣϭⲙ̅ϭⲟⲙ ⲛ̅ⲧⲁϣⲉⲟⲉⲓϣ ϩⲁⲧⲛ̅ⲉϩⲏ ·",
+   "analise": "ⲁⲓ̈ϭⲓⲛⲉ: perfeito I, 1ª sing., de ϭⲓⲛⲉ (Azevedo p. 180 / PDF 226: to find): encontrei. ⲛ̅ⲉⲗⲓⲥⲁⲃⲉⲧ ⲧⲙⲁⲁⲩ ⲛ̅ⲓ̈ⲱϩⲁⲛⲛⲏⲥ ⲡⲃⲁⲡⲧⲓⲥⲧⲏⲥ: Ἐλεισάβετ (Abbott-Smith p. 145 / PDF 159), a mãe, de Ἰωάνης (p. 221 / PDF 235), βαπτιστής (p. 75 / PDF 89: a baptizer: of John the Baptist; LSJ, arquivo 2, n19324): Elisabet, a mãe de Iohannes, o Batista. ϩⲁⲑⲏ ⲉⲙⲡⲁⲧⲥ̅ⲱ̅ⲱ̅ ⲙ̅ⲙⲟϥ: ϩⲁⲑⲏ, antes, conjunção com ⲙ̅ⲡⲁⲧⲉ- (Azevedo p. 150 / PDF 196), e ⲱⲱ (p. 127 / PDF 173: to be pregnant, conceive), 3ª f. sing., com ele por objeto: antes de ela o ter concebido. ⲁⲓ̈ⲥⲓⲧⲉ ⲛ̅ⲟⲩϭⲟⲙ: perfeito I, 1ª sing., de ⲥⲓⲧⲉ (Azevedo p. 87 / PDF 133: to throw, cast, sow), uma força: semeei uma força; a fonte digital tem ⲁⲓ̈ⲥⲓⲧⲥ̅; troca registrada. ⲉϩⲟⲩⲛ ⲉⲣⲟⲥ: para dentro dela. ⲧⲁⲓ̈ ⲉⲛⲧⲁⲓ̈ϫⲓⲧⲥ̅ ⲛ̅ⲧⲟⲟⲧϥ̅ ⲙ̅ⲡⲕⲟⲩⲓ̈ ⲛ̅ⲓ̈ⲁ̅ⲱ̅: esta que recebi do pequeno (Azevedo p. 36 / PDF 82) Iao. ⲡⲁⲅⲁⲑⲟⲥ: ἀγαθός, o bom (LSJ, arquivo 1, n260; forma do Evangelho de Tomé). ⲡⲉⲧϩⲛ̅ⲧⲙⲉⲥⲟⲥ: o que [está] em, artigo f. e μέσος (Strong 3319, PDF 301: middle; LSJ, arquivo 13, n66494): no meio. ϫⲉⲉϥⲉϣϭⲙ̅ϭⲟⲙ: para que, futuro III, 3ª m. sing.: para que ele possa. ⲛ̅ⲧⲁϣⲉⲟⲉⲓϣ: proclamar (Azevedo p. 68 / PDF 114; forma do Evangelho de Tomé). ϩⲁⲧⲛ̅ⲉϩⲏ: ϩⲁ, possessivo e ϩⲏ, ⲉϩⲏ, frente (Azevedo p. 150 / PDF 196: ϩⲁ ⲧ(=)ϩⲏ, in front of, before, of time or place); ⲧⲛ̅- é o possessivo da 1ª pl.: antes de nós (PS7-N14).",
+   "portugues": "Encontrei Elisabet (Isabel), a mãe de Iohannes (João), o Batista, antes de ela o ter concebido; semeei uma força para dentro dela, esta que recebi do pequeno Iao, o bom, o que [está] no meio, para que ele possa proclamar antes de nós"
+  },
+  {
+   "unidade": "7:20",
+   "original": "ⲁⲩⲱ ⲛ̅ϥⲥⲟⲃⲧⲉ ⲛ̅ⲧⲁϩⲓⲏ · ⲁⲩⲱ ⲛϥ̅ⲃⲁⲡⲧⲓⲍⲉ ϩⲛ̅ⲟⲩⲙⲟⲟⲩ ⲛ̅ⲕⲁⲛⲟⲃⲉ ⲉⲃⲟⲗ ⲧϭⲟⲙ ϭⲉ ⲉⲧⲙ̅ⲙⲁⲩ ⲛ̅ⲧⲟⲥ ⲡⲉⲧϣⲟⲟⲡ ϩⲛ̅ⲡⲥⲱⲙⲁ ⲛ̅ⲓ̈ⲱϩⲁⲛⲛⲏⲥ ·",
+   "analise": "ⲁⲩⲱ ⲛ̅ϥⲥⲟⲃⲧⲉ ⲛ̅ⲧⲁϩⲓⲏ: e, conjuntivo, 3ª m. sing., de ⲥⲟⲃⲧⲉ (Azevedo p. 89 / PDF 135: to prepare, make ready), possessivo da 1ª sing. e ϩⲓⲏ (p. 153 / PDF 199: road, path, way): e preparar o meu caminho. ⲁⲩⲱ ⲛϥ̅ⲃⲁⲡⲧⲓⲍⲉ: e, conjuntivo, 3ª m. sing., de βαπτίζω (Azevedo p. 10 / PDF 56: to baptize; Strong 907, PDF 86): e batizar. ϩⲛ̅ⲟⲩⲙⲟⲟⲩ ⲛ̅ⲕⲁⲛⲟⲃⲉ ⲉⲃⲟⲗ: em uma água (Azevedo p. 52 / PDF 98), de ⲕⲁ-ⲛⲟⲃⲉ ⲉⲃⲟⲗ, deixar ir pecado, perdoar (p. 37 / PDF 83; ⲛⲟⲃⲉ, p. 61 / PDF 107: sin): em uma água de perdoar pecado. ⲧϭⲟⲙ ϭⲉ ⲉⲧⲙ̅ⲙⲁⲩ: aquela força, pois. ⲛ̅ⲧⲟⲥ ⲡⲉⲧϣⲟⲟⲡ ϩⲛ̅ⲡⲥⲱⲙⲁ ⲛ̅ⲓ̈ⲱϩⲁⲛⲛⲏⲥ: ela, a que existe, no corpo de Iohannes: é ela que existe no corpo de Iohannes; Schmidt anota que ⲡⲉⲧϣⲟⲟⲡ devia ser ⲧⲉⲧϣⲟⲟⲡ, no feminino; em português não muda.",
+   "portugues": "e preparar o meu caminho e batizar em uma água de perdoar pecado. Aquela força, pois, é ela que existe no corpo de Iohannes."
+  },
+  {
+   "unidade": "7:21",
+   "original": "ⲁⲩⲱ ⲟⲛ ⲉⲡⲙⲁ ⲛ̅ⲧⲉⲯⲩⲭⲏ ⲛ̅ⲛ̅ⲁⲣⲭⲱⲛ ⲉϥⲏⲡ ⲉϫⲓⲧⲥ̅ ·",
+   "analise": "ⲁⲩⲱ ⲟⲛ: e ainda. ⲉⲡⲙⲁ ⲛ̅ⲧⲉⲯⲩⲭⲏ: ⲉⲡⲙⲁ ⲛ̅ (Azevedo p. 44 / PDF 90: instead of, in the place of), a alma: em lugar da alma. ⲛ̅ⲛ̅ⲁⲣⲭⲱⲛ: dos arcontes. ⲉϥⲏⲡ ⲉϫⲓⲧⲥ̅: circunstancial, 3ª m. sing., de ⲏⲡ ⲉ (7:13: pertencer a), com o infinitivo de ϫⲓ e objeto f. sing., a alma: pertencendo-lhe recebê-la: que lhe cabia receber.",
+   "portugues": "E ainda, em lugar da alma dos arcontes, que lhe cabia receber,"
+  },
+  {
+   "unidade": "7:22",
+   "original": "ⲁⲓ̈ϭⲓⲛⲉ ⲛ̅ⲧⲉⲯⲩⲭⲏ ⲛ̅ϩⲏⲗⲓⲁⲥ ⲡⲉⲡⲣⲟⲫⲏⲧⲏⲥ ϩⲛ̅ⲛⲁⲓⲱⲛ ⲛ̅ⲧⲉⲥⲫⲁⲓⲣⲁ ⲁⲩⲱ ⲁⲓ̈ϫⲓⲧϥ̅ ⲉϩⲟⲩⲛ ⲁⲩⲱ ⲁⲓ̈ϫⲓⲧⲉϥⲯⲩⲭⲏ ⲟⲛ ⲁⲓ̈ⲛ̅ⲧⲥ̅ ⲛ̅ⲧⲡⲁⲣⲑⲉⲛⲟⲥ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ ⲁⲩⲱ ⲁⲥⲧⲁⲁⲥ ⲛ̅ⲛⲉⲥⲡⲁⲣⲁⲗⲏⲙⲡⲧⲱⲣ ⲁⲩⲛ̅ⲧⲥ̅ ⲉⲧⲉⲥⲫⲁⲓⲣⲁ ⲛ̅ⲛ̅ⲁⲣⲭⲱⲛ ⲁⲩⲱ ⲁⲩⲛⲟϫⲥ̅ ⲉϩⲟⲩⲛ ⲉⲧⲕⲁⲗⲁϩⲏ ⲛ̅ⲉⲗⲓⲥⲁⲃⲉⲧ ·",
+   "analise": "ⲁⲓ̈ϭⲓⲛⲉ ⲛ̅ⲧⲉⲯⲩⲭⲏ ⲛ̅ϩⲏⲗⲓⲁⲥ: encontrei a alma de Ἠλείας (Abbott-Smith p. 199 / PDF 213: Elijah; registra também a forma com espírito áspero, que o ϩ copta escreve). ⲡⲉⲡⲣⲟⲫⲏⲧⲏⲥ: o profeta (Azevedo p. 74 / PDF 120; Strong 4396, PDF 410; forma do Evangelho de Tomé). ϩⲛ̅ⲛⲁⲓⲱⲛ ⲛ̅ⲧⲉⲥⲫⲁⲓⲣⲁ: nos éons da esfera. ⲁⲩⲱ ⲁⲓ̈ϫⲓⲧϥ̅ ⲉϩⲟⲩⲛ: e, perfeito I, 1ª sing., de ϫⲓ, tomar, com objeto m. sing. (Helias, não a alma, que é f.), para dentro: e tomei-o para dentro. ⲁⲩⲱ ⲁⲓ̈ϫⲓⲧⲉϥⲯⲩⲭⲏ ⲟⲛ: e tomei ainda a sua alma. ⲁⲓ̈ⲛ̅ⲧⲥ̅ ⲛ̅ⲧⲡⲁⲣⲑⲉⲛⲟⲥ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ: perfeito I de ⲉⲓⲛⲉ, trazer, com objeto f. sing., à virgem (παρθένος, LSJ, arquivo 17, n79595: maiden, girl) da luz: trouxe-a à virgem da luz. ⲁⲩⲱ ⲁⲥⲧⲁⲁⲥ ⲛ̅ⲛⲉⲥⲡⲁⲣⲁⲗⲏⲙⲡⲧⲱⲣ: e, perfeito I, 3ª f. sing., de ϯ, dar, com objeto f. sing., aos seus παραλήμπτορες (LSJ, arquivo 17, n78322, παραλήπτωρ, e n78319, παραλήπτης: o que recebe): e ela a deu aos seus recebedores. ⲁⲩⲛ̅ⲧⲥ̅ ⲉⲧⲉⲥⲫⲁⲓⲣⲁ ⲛ̅ⲛ̅ⲁⲣⲭⲱⲛ: trouxeram-na à esfera dos arcontes. ⲁⲩⲱ ⲁⲩⲛⲟϫⲥ̅ ⲉϩⲟⲩⲛ ⲉⲧⲕⲁⲗⲁϩⲏ ⲛ̅ⲉⲗⲓⲥⲁⲃⲉⲧ: e lançaram-na para dentro do ventre de Elisabet.",
+   "portugues": "encontrei a alma de Helias (Elias), o profeta, nos éons da esfera; e tomei-o para dentro, e tomei ainda a sua alma, trouxe-a à virgem da luz, e ela a deu aos seus recebedores; trouxeram-na à esfera dos arcontes, e lançaram-na para dentro do ventre de Elisabet."
+  },
+  {
+   "unidade": "7:23",
+   "original": "ⲧϭⲟⲙ ⲇⲉ ⲙ̅ⲡⲕⲟⲩⲓ̈ ⲛ̅ⲓ̈ⲁⲱ̅ ⲡⲁⲧⲙⲉⲥⲟⲥ ⲁⲩⲱ ⲧⲉⲯⲩⲭⲏ ⲛ̅ϩⲏⲗⲓⲁⲥ ⲡⲉⲡⲣⲟⲫⲏⲧⲏⲥ ⲛ̅ⲧⲟⲟⲩ ⲛⲉⲧⲙⲏⲣ ϩⲙ̅ⲡⲥⲱⲙⲁ ⲛ̅ⲓ̈ⲱϩⲁⲛⲛⲏⲥ ⲡⲃⲁⲡⲧⲓⲥⲧⲏⲥ ·",
+   "analise": "ⲧϭⲟⲙ ⲇⲉ ⲙ̅ⲡⲕⲟⲩⲓ̈ ⲛ̅ⲓ̈ⲁⲱ̅: ora, a força do pequeno Iao. ⲡⲁⲧⲙⲉⲥⲟⲥ: ⲡⲁ-, o de (Azevedo p. 70 / PDF 116), o meio: o do meio. ⲁⲩⲱ ⲧⲉⲯⲩⲭⲏ ⲛ̅ϩⲏⲗⲓⲁⲥ ⲡⲉⲡⲣⲟⲫⲏⲧⲏⲥ: e a alma de Helias, o profeta. ⲛ̅ⲧⲟⲟⲩ ⲛⲉⲧⲙⲏⲣ: elas, as que, qualitativo de ⲙⲟⲩⲣ (Azevedo p. 55 / PDF 101: to bind, tie; Q, to be bound): são elas que [estão] atadas. ϩⲙ̅ⲡⲥⲱⲙⲁ ⲛ̅ⲓ̈ⲱϩⲁⲛⲛⲏⲥ ⲡⲃⲁⲡⲧⲓⲥⲧⲏⲥ: no corpo de Iohannes, o Batista.",
+   "portugues": "Ora, a força do pequeno Iao, o do meio, e a alma de Helias, o profeta, são elas que [estão] atadas no corpo de Iohannes, o Batista."
+  },
+  {
+   "unidade": "7:24",
+   "original": "ⲉⲧⲃⲉⲡⲁⲓ̈ ϭⲉ ⲁⲧⲉⲧⲛ̅ⲣ̅ϩⲏⲧ ⲥⲛⲁⲩ ⲙ̅ⲡⲓⲟⲩⲟⲉⲓϣ ⲛ̅ⲧⲉⲣⲓϫⲟⲟⲥ ⲛⲏⲧⲛ̅ ϫⲉⲁϥϫⲟⲟⲥ ⲛ̅ϭⲓⲓ̈ⲱϩⲁⲛⲛⲏⲥ ϫⲉⲁⲛⲟⲕ ⲁⲛ ⲡⲉ ⲡⲉⲭ̅ⲥ̅ · ⲁⲩⲱ ⲁⲧⲉⲧⲛ̅ϫⲟⲟⲥ ⲛⲁⲓ̈ ϫⲉϥⲥⲏϩ ϩⲛ̅ⲧⲉⲅⲣⲁⲫⲏ ϫⲉⲉⲣϣⲁⲛⲡⲉⲭⲥ̅ ⲉⲓ̅ ⲉϥⲛⲏⲩ · ϥⲛⲏⲩ ⲛ̅ϭⲓϩⲏⲗⲓⲁⲥ ϩⲁⲧⲉϥϩⲏ · ⲁⲩⲱ ⲛϥ̅ⲥⲟⲃⲧⲉ ⲛ̅ⲧⲉϥϩⲓⲏ ·",
+   "analise": "ⲉⲧⲃⲉⲡⲁⲓ̈ ϭⲉ: por causa disto, pois. ⲁⲧⲉⲧⲛ̅ⲣ̅ϩⲏⲧ ⲥⲛⲁⲩ: perfeito I, 2ª pl., de ⲣ̅-ϩⲏⲧ ⲥⲛⲁⲩ, fazer dois corações (Azevedo p. 152 / PDF 198: to be doubtful, hesitant): duvidastes. ⲙ̅ⲡⲓⲟⲩⲟⲉⲓϣ: naquele tempo. ⲛ̅ⲧⲉⲣⲓϫⲟⲟⲥ ⲛⲏⲧⲛ̅: quando eu vos disse. ϫⲉⲁϥϫⲟⲟⲥ ⲛ̅ϭⲓⲓ̈ⲱϩⲁⲛⲛⲏⲥ: que, perfeito I, 3ª m. sing., com o sujeito depois: que Iohannes disse. ϫⲉⲁⲛⲟⲕ ⲁⲛ ⲡⲉ ⲡⲉⲭ̅ⲥ̅: dois-pontos, eu, não, sou, o Christos (χριστός, Abbott-Smith p. 484 / PDF 498: anointed; the Messiah, the Christ; LSJ, arquivo 25, n114725): Eu não sou o Christos. ⲁⲩⲱ ⲁⲧⲉⲧⲛ̅ϫⲟⲟⲥ ⲛⲁⲓ̈: e me dissestes. ϫⲉϥⲥⲏϩ ϩⲛ̅ⲧⲉⲅⲣⲁⲫⲏ: presente I, 3ª m. sing. impessoal, qualitativo de ⲥϩⲁⲓ (Azevedo p. 96 e 97 / PDF 142 e 143: to write), na γραφή (Strong 1124, PDF 105: scripture): está escrito na escritura. ϫⲉⲉⲣϣⲁⲛⲡⲉⲭⲥ̅ ⲉⲓ̅: condicional com sujeito nominal: quando (se) o Christos vier. ⲉϥⲛⲏⲩ: circunstancial de ⲛⲏⲩ, 3ª m. sing.: vindo ele, como em 7:5 e 7:15. ϥⲛⲏⲩ ⲛ̅ϭⲓϩⲏⲗⲓⲁⲥ ϩⲁⲧⲉϥϩⲏ: presente I, com o sujeito depois, antes dele: Helias vem antes dele. ⲁⲩⲱ ⲛϥ̅ⲥⲟⲃⲧⲉ ⲛ̅ⲧⲉϥϩⲓⲏ: e, conjuntivo, 3ª m. sing.: e prepara o seu caminho.",
+   "portugues": "Por causa disto, pois, duvidastes naquele tempo, quando eu vos disse que Iohannes disse: Eu não sou o Christos (ⲭ̅ⲥ̅, Cristo); e me dissestes: Está escrito na escritura: Quando o Christos vier, vindo ele, Helias vem antes dele e prepara o seu caminho."
+  },
+  {
+   "unidade": "7:25",
+   "original": "ⲁⲛⲟⲕ ⲇⲉ ⲛ̅ⲧⲉⲣⲉⲧⲉⲧⲛ̅ϫⲉⲛⲁⲓ̈ ⲛⲁⲓ̈ ⲁⲓ̈ϫⲟⲟⲥ ⲛⲏⲧⲛ̅ ϫⲉⲁϥⲉⲓ ⲙⲉⲛ ⲛ̅ϭⲓϩⲏⲗⲓⲁⲥ · ⲁⲩⲱ ⲁϥⲥⲟⲃⲧⲉ ⲛ̅ϩⲱⲃ ⲛⲓⲙ ⲕⲁⲧⲁⲑⲉ ⲉⲧⲥⲏϩ · ⲁⲩⲱ ⲁⲩⲉⲓⲣⲉ ⲛⲁϥ ⲛ̅ⲑⲉ ⲉⲧⲉϩⲛⲁⲩ ·",
+   "analise": "ⲁⲛⲟⲕ ⲇⲉ: ora, eu. ⲛ̅ⲧⲉⲣⲉⲧⲉⲧⲛ̅ϫⲉⲛⲁⲓ̈ ⲛⲁⲓ̈: oração de tempo, 2ª pl., de ϫⲱ, dizer, estas [coisas], a mim: quando me dissestes estas [coisas]. ⲁⲓ̈ϫⲟⲟⲥ ⲛⲏⲧⲛ̅ ϫⲉ: eu vos disse, e os dois-pontos. ⲁϥⲉⲓ ⲙⲉⲛ ⲛ̅ϭⲓϩⲏⲗⲓⲁⲥ: perfeito I, 3ª m. sing., de ⲉⲓ, o grego μέν (Azevedo p. 47 / PDF 93; Strong 3303, PDF 300: properly indicative of affirmation or concession, in fact) e o sujeito: veio, de fato, Helias. ⲁⲩⲱ ⲁϥⲥⲟⲃⲧⲉ ⲛ̅ϩⲱⲃ ⲛⲓⲙ: e preparou toda coisa (6:10). ⲕⲁⲧⲁⲑⲉ ⲉⲧⲥⲏϩ: segundo a maneira em que está escrito. ⲁⲩⲱ ⲁⲩⲉⲓⲣⲉ ⲛⲁϥ: e, perfeito I, 3ª pl. sem sujeito, de ⲉⲓⲣⲉ, fazer (Azevedo p. 27 / PDF 73), a ele: e fizeram com ele. ⲛ̅ⲑⲉ ⲉⲧⲉϩⲛⲁⲩ: na maneira que, ϩⲛⲉ-, ϩⲛⲁ= (Azevedo p. 157 / PDF 203: will, desire, be willing), com a 3ª pl.: na maneira que quiseram; a forma copta não marca passado (PS7-N18).",
+   "portugues": "Ora, eu, quando me dissestes estas [coisas], eu vos disse: Veio, de fato, Helias, e preparou toda coisa, segundo a maneira em que está escrito, e fizeram com ele na maneira que quiseram."
+  },
+  {
+   "unidade": "7:26",
+   "original": "ⲁⲩⲱ ⲛ̅ⲧⲉⲣⲉⲓⲉⲓⲙⲉ ϫⲉⲙ̅ⲡⲉⲧⲛ̅ⲛⲟⲓ̈ ϫⲉⲛ̅ⲧⲁⲓϫⲟⲟⲥ ⲛⲏⲧⲛ̅ ⲉⲧⲃⲉ ⲧⲉⲯⲩⲭⲏ ⲛ̅ϩⲏⲗⲓⲁⲥ ⲉⲧⲙⲏⲣ ϩⲛ̅ⲓ̈ⲱϩⲁⲛⲛⲏⲥ ⲡⲃⲁⲡⲧⲓⲥⲧⲏⲥ .",
+   "analise": "ⲁⲩⲱ ⲛ̅ⲧⲉⲣⲉⲓⲉⲓⲙⲉ: e quando eu soube. ϫⲉⲙ̅ⲡⲉⲧⲛ̅ⲛⲟⲓ̈: que, perfeito I negativo, 2ª pl., de ⲛⲟⲓ̈, compreender (1:12): que não compreendestes. ϫⲉⲛ̅ⲧⲁⲓϫⲟⲟⲥ ⲛⲏⲧⲛ̅ ⲉⲧⲃⲉ ⲧⲉⲯⲩⲭⲏ ⲛ̅ϩⲏⲗⲓⲁⲥ: que, perfeito II, 1ª sing.: que foi sobre a alma de Helias que eu vos disse (F124). ⲉⲧⲙⲏⲣ ϩⲛ̅ⲓ̈ⲱϩⲁⲛⲛⲏⲥ ⲡⲃⲁⲡⲧⲓⲥⲧⲏⲥ: relativo com o qualitativo de ⲙⲟⲩⲣ: que [está] atada em Iohannes, o Batista.",
+   "portugues": "E quando eu soube que não compreendestes que foi sobre a alma de Helias, que [está] atada em Iohannes, o Batista, que eu vos disse,"
+  },
+  {
+   "unidade": "7:27",
+   "original": "ⲁⲓ̈ⲟⲩⲱϣⲃ̅ ⲛⲏⲧⲛ̅ ϩⲛ̅ⲡϣⲁϫⲉ ϩⲛ̅ⲟⲩⲡⲁⲣⲣⲏⲥⲓⲁ ⲛ̅ϩⲟ ⲙⲛ̅ϩⲟ ϫⲉⲉϣϫⲉ ⲉϩⲛⲏⲧⲛ̅ ⲉϫⲓⲓ̈ⲱϩⲁⲛⲛⲏⲥ ⲡⲃⲁⲡⲧⲓⲥⲧⲏⲥ . ⲛ̅ⲧⲟϥ ⲡⲉ ϩⲏⲗⲓⲁⲥ ⲡⲉⲛⲧⲁⲓ̈ϫⲟⲟϥ ϫⲉϥⲛⲏⲩ ·",
+   "analise": "ⲁⲓ̈ⲟⲩⲱϣⲃ̅ ⲛⲏⲧⲛ̅: perfeito I, 1ª sing., de ⲟⲩⲱϣⲃ̅ (Azevedo p. 119 / PDF 165: to answer): respondi-vos. ϩⲛ̅ⲡϣⲁϫⲉ: na palavra, no falar. ϩⲛ̅ⲟⲩⲡⲁⲣⲣⲏⲥⲓⲁ: com franqueza (6:7). ⲛ̅ϩⲟ ⲙⲛ̅ϩⲟ: face com face (Azevedo p. 157 / PDF 203: face to face): face a face, como ϩⲟ ϩⲓ ϩⲟ em 6:8. ϫⲉⲉϣϫⲉ ⲉϩⲛⲏⲧⲛ̅: dois-pontos, ⲉϣϫⲉ, se (6:1), e ⲉϩⲛⲉ- com a 2ª pl., querer (7:25): se quereis. ⲉϫⲓⲓ̈ⲱϩⲁⲛⲛⲏⲥ ⲡⲃⲁⲡⲧⲓⲥⲧⲏⲥ: ⲉ e ϫⲓ, tomar, receber, aceitar (Azevedo p. 169 / PDF 215): receber Iohannes, o Batista. ⲛ̅ⲧⲟϥ ⲡⲉ ϩⲏⲗⲓⲁⲥ: ele é Helias. ⲡⲉⲛⲧⲁⲓ̈ϫⲟⲟϥ ϫⲉϥⲛⲏⲩ: aquele que, perfeito, 1ª sing., de ϫⲱ, que, presente I, vem: aquele que eu disse que vem.",
+   "portugues": "respondi-vos na palavra, com franqueza, face a face: Se quereis receber Iohannes, o Batista, ele é Helias, aquele que eu disse que vem."
+  }
+ ],
+ "trocas": [
+  {
+   "ref": "7:2",
+   "esqueleto": "ⲛϭⲓⲡⲁⲉⲛⲇⲩⲙⲁ",
+   "trabalho": "ⲛ̅ⲡⲁⲉⲛⲇⲩⲙⲁ",
+   "onde": "Schmidt p. 10, l. 4 (PDF 40), ampliada a 400 dpi",
+   "motivo": "O impresso tem ⲛ̅ⲡⲁⲉⲛⲇⲩⲙⲁ. Aparato da linha 4: o manuscrito tinha ⲛ̅ϭⲓ ⲡⲁⲉⲛⲇⲩⲙⲁ e ϭⲓ foi apagado pelo copista; Schmidt propõe ler ⲙ̅ⲡⲁⲉⲛⲇⲩⲙⲁ. A fonte digital copia as duas letras com o ponto que as marca como apagadas. Com ⲛ̅ϭⲓ, a vestimenta seria o sujeito de enviou; sem, é o objeto.",
+   "recebida": "ⲛ̅ϭ̇ⲓ̇ⲡⲁⲉⲛⲇⲩⲙⲁ"
+  },
+  {
+   "ref": "7:3",
+   "esqueleto": "ⲡⲉⲛⲇⲩⲙⲁ",
+   "trabalho": "ⲡⲉⲛⲇⲩⲙⲁ ⲟⲓ̈ⲛ",
+   "onde": "Schmidt p. 10, l. 9 (PDF 40), ampliada a 400 dpi",
+   "motivo": "O impresso tem ⲡⲉⲛⲇⲩⲙⲁ ⟨ⲛ̅ⲟⲩ⟩ⲟⲓ̈ⲛ ϭⲉ. Aparato da linha 9: ⲟⲓ̈ⲛ está na margem do manuscrito, antes de ϭⲉ; ler ⲛ̅ⲟⲩⲟⲓ̈ⲛ. Falta na fonte digital. Entram só as letras do manuscrito; o suprimento de Schmidt fica em nota.",
+   "recebida": "ⲡⲉⲛⲇⲩⲙⲁ"
+  },
+  {
+   "ref": "7:11",
+   "esqueleto": "ϩⲛⲛⲛⲁⲣⲭⲱⲛ",
+   "trabalho": "ϩⲛ̅ⲧϭⲟⲙ ⲛ̅ⲛ̅ⲁⲣⲭⲱⲛ",
+   "onde": "Schmidt p. 11, l. 21 (PDF 42), ampliada a 400 dpi",
+   "motivo": "O impresso tem ϩⲛ̅ ⲧϭⲟⲙ ⲛ̅ⲛ̅ⲁⲣⲭⲱⲛ. Aparato da linha 21: ⲧϭⲟⲙ escrito sobre rasura. A fonte digital pula a palavra e deixa três ⲛ̅ seguidos, que não têm leitura gramatical.",
+   "recebida": "ϩⲛ̅ⲛ̅ⲛ̅ⲁⲣⲭⲱⲛ"
+  },
+  {
+   "ref": "7:14",
+   "esqueleto": "ⲛⲧⲁⲓⲛⲙⲛⲧⲥⲛⲟⲟⲩⲥ",
+   "trabalho": "ⲛ̅ⲧⲁⲓ̈ⲛ̅ⲙⲛ̅ⲧⲥⲛⲟⲟⲩⲥ ⲛ̅ϭⲟⲙ ⲛ̅ⲧⲉ ⲓ̅ⲃ̅",
+   "onde": "Schmidt p. 11, l. 23 e 24 (PDF 42), ampliadas a 400 dpi",
+   "motivo": "O impresso tem ⲛ̅ⲧⲁⲓ̈ⲛ̅ⲙⲛ̅ⲧⲥⲛⲟⲟⲩⲥ ⲛ̅ϭⲟⲙ ⲛ̅ⲧⲉ ⲓ̅ⲃ̅ ⲛ̅ⲥⲱⲧⲏⲣ. Aparato: ϭⲟⲙ ⲛ̅ⲧⲉ ⲓ̅ⲃ̅ ⲛ̅ acrescentado nas margens pela mesma mão. Sem as palavras da margem, a frase diria que Iesous trouxe doze salvadores; com elas, doze forças dos doze salvadores, como em 7:5 e 7:6.",
+   "recebida": "ⲛ̅ⲧⲁⲓ̈ⲛ̅ⲙⲛ̅ⲧⲥⲛⲟⲟⲩⲥ"
+  },
+  {
+   "ref": "7:19",
+   "esqueleto": "ⲁⲓⲥⲓⲧⲥ",
+   "trabalho": "ⲁⲓ̈ⲥⲓⲧⲉ",
+   "onde": "Schmidt p. 12, l. 10 (PDF 44), ampliada a 400 dpi",
+   "motivo": "O impresso tem ⲁⲓ̈ⲥⲓⲧⲉ, com ⲉ no fim, comparado com os ⲉ e os ⲥ̅ da mesma linha e da seguinte. Sem lema no aparato. ⲥⲓⲧⲉ é a forma do verbo no dicionário (Azevedo p. 87 / PDF 133). Com ⲥ̅, haveria um pronome (a ela) a mais: semeei-a de uma força.",
+   "recebida": "ⲁⲓ̈ⲥⲓⲧⲥ̅"
+  }
+ ],
+ "diferencas": [
+  "7:1: Schmidt anota no aparato da p. 10 que o manuscrito tem ⲉⲛⲧⲁⲓ̈, com ⲉⲓ acrescentado por cima; a fonte digital traz ⲉⲛⲧⲁⲓ̈ⲉⲓ̅, já com o acréscimo. ⲥⲧⲁⲩⲣⲟⲩ está abreviado no manuscrito com o sinal da cruz.",
+  "7:2: aparato da linha 5 da p. 10: o manuscrito tem ϫⲓⲛ ϣⲟⲣⲡ̅; Schmidt acha melhor ϫⲓⲛ ⲛ̅ϣⲟⲣⲡ̅. Fica a forma do manuscrito; o sentido é o mesmo.",
+  "7:4: o manuscrito e a fonte digital têm ⲛ̅ⲧⲉⲗⲏⲗ; Schmidt imprime ⲛ̅⟨ⲧⲉⲧⲛ̅⟩ⲧⲉⲗⲏⲗ (p. 10, l. 18). Fica a forma do manuscrito (PS7-N05).",
+  "7:10: a fonte digital separa ⲁⲛⲅⲟⲩ ⲉⲃⲟⲗ; o impresso, ⲁⲛⲅ̅ ⲟⲩⲉⲃⲟⲗ. Só a divisão muda.",
+  "Aparato sem efeito no texto: 7:8, o manuscrito tinha ⲉⲧⲉⲧⲛⲉⲉϣϭⲙ̅ϭⲟⲙ, com um ⲉ apagado (p. 11, l. 11); 7:10, ⲁⲛⲅ sem o traço (p. 11, l. 19); 7:25, ⲛ de ⲙⲉⲛ acrescentado por cima (p. 13, l. 8).",
+  "7:14: o manuscrito e a fonte digital têm ⲧⲉⲛⲧⲁⲩϫⲓⲧⲥ̅; Schmidt anota: ler ⲧⲉⲛⲧⲁⲓ̈ϫⲓⲧⲥ̅ (p. 12, l. 2). Fica a forma do manuscrito (PS7-N10).",
+  "7:20: o manuscrito e a fonte digital têm ⲡⲉⲧϣⲟⲟⲡ e ϩⲛ̅ⲡⲥⲱⲙⲁ; Schmidt anota: ler ⲧⲉⲧϣⲟⲟⲡ e ϩⲙ̅ (p. 12, l. 15). A tradução é a mesma.",
+  "7:27: o manuscrito e a fonte digital têm ϩⲛ̅ⲡϣⲁϫⲉ; Schmidt anota: ler ϩⲙ̅ ⲡϣⲁϫⲉ (p. 13, l. 12). A tradução é a mesma.",
+  "Pontos, apóstrofos, traços por cima das letras e divisão das palavras: diferem como no capítulo 1 (convenções de edição); fica a fonte digital. A pontuação do português é da tradução.",
+  "Marcas de página do códice: pelo impresso, a segunda coluna de ⲓ começa dentro de 7:2, em ⲡⲓϣⲟⲣⲡ̅ (p. 10, l. 9), a página ⲓⲁ na p. 10, l. 20, a segunda coluna de ⲓⲁ na p. 11, l. 11, a página ⲓⲃ dentro de 7:12, depois de ⲉⲧϣⲟⲟⲡ (p. 11, l. 22), a segunda coluna de ⲓⲃ dentro de 7:19 (p. 12, l. 9), a página ⲓⲅ dentro de 7:22 (p. 12, l. 20) e a segunda coluna de ⲓⲅ dentro de 7:26 (p. 13, l. 11). As marcas {AQ} da fonte digital são aproximadas.",
+  "Não conferido: se cada diferença vem da edição de Petermann (1851), da cópia do Marcion Project ou de emenda de Schmidt. Petermann não foi aberto."
+ ],
+ "notas": [
+  {
+   "id": "PS7-N01",
+   "frases": "7:1-2",
+   "texto": "O fim do período de 6:11 a 7:2; os lugares do nascente. O capítulo começa no meio da frase: em 6:11 a 6:13 Iesous conta que estava sentado e pensava, e o que aconteceu só vem aqui. O copta retoma o verbo duas vezes (ⲁⲥϣⲱⲡⲉ em 7:1 e em 7:2), e a tradução guarda a repetição. ⲙⲁ ⲛ̅ϣⲁ é o lugar de nascer, o oriente (Azevedo p. 128 / PDF 174); o copta tem o plural. Vir para cima traduz ⲉⲓ ⲉϩⲣⲁⲓ̈; subir fica para ⲃⲱⲕ ⲉϩⲣⲁⲓ̈ (3:4). Desde o início traduz ϫⲓⲛⲛ̅ϣⲟⲣⲡ̅ (desde o primeiro, desde antes); princípio traduz ἀρχή."
+  },
+  {
+   "id": "PS7-N02",
+   "frases": "7:1",
+   "texto": "Veio a existir; não naquele tempo em que ainda não me tinham crucificado. ϣⲱⲡⲉ é acontecer, tornar-se, vir a existir; o qualitativo ϣⲟⲟⲡ é existir. ⲡⲓⲟⲩⲟⲉⲓϣ, com o artigo ⲡⲓ, é aquele tempo (Azevedo p. 73 / PDF 119). Tinham crucificado é 3ª pessoa do plural sem sujeito: eu ainda não fora crucificado."
+  },
+  {
+   "id": "PS7-N03",
+   "frases": "7:2-3",
+   "texto": "O comando; a vestimenta de luz; o texto corrigido no manuscrito. κέλευσις é o ato de mandar, a ordem dada; vai como comando porque ordem já traduz τάξις (arranjo, posto) e ordenança traduz ⲧⲱϣ. Quem envia é o mistério: ⲁϥⲧⲛ̅ⲛⲟⲟⲩ, ele enviou. A fonte digital copia ⲛ̅ϭⲓ, a partícula que anuncia o sujeito, mas as duas letras estão apagadas no manuscrito (troca registrada, F37). Em 7:3 a palavra luz está na margem do manuscrito, escrita ⲟⲓ̈ⲛ, sem a preposição; Schmidt lê ⲛ̅ⲟⲩⲟⲓ̈ⲛ, de luz, e o [de] da tradução é esse suprimento. Desde dentro para fora: aqui ⲉⲃⲟⲗ, em 2:13 e 6:11 ϣⲁⲃⲟⲗ, até fora. Estes que existem: PS6-N09."
+  },
+  {
+   "id": "PS7-N04",
+   "frases": "7:3",
+   "texto": "Vestir; a raça da humanidade; todas [as coisas]; o exterior dos exteriores. ϯ ϩⲓⲱⲱ= é pôr sobre si, vestir. γένος é raça, estirpe, gênero; a raça da humanidade é o gênero humano. ⲧⲏⲣⲟⲩ, todas, não tem o nome a que se refere; [as coisas] é da tradução. ϩⲉⲱⲥ ϣⲁ junta o grego e o copta que dizem até; em português um só basta. ⲡⲥⲁ ⲛⲃⲟⲗ ⲛ̅ⲧⲉⲛⲓⲥⲁ ⲛⲃⲟⲗ é o contrário de o interior dos interiores (3:12): ao pé da letra, o lado de fora dos lados de fora."
+  },
+  {
+   "id": "PS7-N05",
+   "frases": "7:4",
+   "texto": "Alegrai-vos, pois, exultai; aqueles a quem foi dado. O manuscrito tem ⲛ̅ⲧⲉⲗⲏⲗ, forma incompleta; Schmidt supre a pessoa (ⲛ̅⟨ⲧⲉⲧⲛ̅⟩ⲧⲉⲗⲏⲗ), como em 6:6 e 7:5: seria e exultai. A tradução segue o manuscrito e deixa o verbo sem o e. ⲣ̅-ϩⲟⲩⲉ é fazer mais, exceder: alegrai-vos ainda mais do que já vos alegrais. Foi dado: o copta diz deram isso a vós, 3ª pessoa do plural sem sujeito; vai pela passiva porque, em português, a quem o deram ficaria sem leitura."
+  },
+  {
+   "id": "PS7-N06",
+   "frases": "7:5; 7:7",
+   "texto": "Quando vim, vindo; desde o início; vindo eu ao mundo; a vossa mãe. ⲛ̅ⲧⲉⲣⲓⲉⲓ̅ ⲉⲓ̈ⲛⲏⲩ junta o verbo vir duas vezes (também 7:15 e, na 3ª pessoa, 7:24); a repetição é do texto. Em 7:5, desde o início vem entre para o mundo e trouxe comigo, e não há pontuação que o prenda a um dos lados: vindo para o mundo desde o início, ou desde o início trouxe comigo doze forças. A tradução fica com a segunda leitura. Em 7:7, ϫⲓⲛ com o circunstancial é desde que eu vinha, enquanto eu vinha. Mãe e corpo estão no singular: a mãe e o corpo de cada um."
+  },
+  {
+   "id": "PS7-N07",
+   "frases": "7:6; 7:9; 7:14",
+   "texto": "Receber e tomar. ϫⲓ é tomar, receber, aceitar (Azevedo p. 169 / PDF 215). Com ⲛ̅ⲧⲛ̅, da mão de, vai receber (7:6, 7:19); com ⲉⲃⲟⲗ ϩⲛ̅, de dentro de, e com ⲉϩⲟⲩⲛ, para dentro, vai tomar (7:14, 7:22). Exceção: em 8:4, ⲉⲃⲟⲗ ϩⲛ̅ se prende a parte (a vossa parte da força), e ϫⲓ fica receber. O tesouro de luz (7:6) vem sem artigo; em 7:9 e 7:14 é o tesouro da luz."
+  },
+  {
+   "id": "PS7-N08",
+   "frases": "7:8",
+   "texto": "Foi a vós que deram; salvareis o mundo todo; suportar; que os arcontes trarão. ⲛ̅ⲧⲁⲩϯ é tempo segundo (F124). ⲉⲣⲱⲧⲛ̅, em vez de ⲛⲏⲧⲛ̅, pode dizer dentro de vós: foi em vós que puseram estas forças. ⲡⲁⲣⲁ é mais do que, e também em vez de; mais do que é a forma de 2:2. ⲧⲱⲟⲩⲛ ϩⲁ é levantar-se debaixo de um peso, suportar. ϩⲓⲥⲉ é cansaço, aflição, trabalho pesado. Os seus perigos e as suas perseguições: deles, no plural, isto é, dos arcontes. Dois grupos de arcontes aparecem na frase: os do mundo e os da altura."
+  },
+  {
+   "id": "PS7-N09",
+   "frases": "7:10-13",
+   "texto": "Não sois do mundo; todo homem recebeu alma; à altura pertence. ⲉⲃⲟⲗ ϩⲛ̅ em frase nominal é saído de, proveniente de; o português diz ser de. 7:11: no manuscrito a palavra força (ⲧϭⲟⲙ) está escrita sobre uma rasura; a fonte digital não a tem (troca registrada, F37). O verbo está no plural (receberam), pelo sentido de todo homem; em português a concordância pede o singular. ⲛ̅ⲧⲁⲩ- pode ser também relativo (todo homem que recebeu alma), mas então a frase ficaria sem verbo principal. 7:13: ⲏⲡ ⲉ é ser contado com, pertencer a; ⲉⲣⲉ- é presente segundo, e por isso é à altura que. A vossa alma: singular, a de cada um."
+  },
+  {
+   "id": "PS7-N10",
+   "frases": "7:14",
+   "texto": "Doze forças dos doze salvadores; a que receberam primeiro. As palavras forças dos doze (ⲛ̅ϭⲟⲙ ⲛ̅ⲧⲉ ⲓ̅ⲃ̅) foram escritas nas margens pelo próprio copista e faltam na fonte digital (troca registrada, F37). A que receberam primeiro: o manuscrito tem a 3ª pessoa do plural, que também vale por passiva (a que foi recebida primeiro); Schmidt propõe a 1ª do singular, a que recebi primeiro. A tradução segue o manuscrito. A parte (μέρος) da minha força: a relação entre as doze forças dos salvadores e a força de Iesous não está explicada no texto."
+  },
+  {
+   "id": "PS7-N11",
+   "frases": "7:15-18",
+   "texto": "O meio dos arcontes; tomei a semelhança; reconheceram; que eu sou. ⲣ̅-ⲡⲓⲛⲉ é, ao pé da letra, fazer a semelhança. ⲥⲟⲟⲩⲛ é conhecer (forma do Evangelho de Tomé) e também reconhecer (Azevedo p. 91 / PDF 137), que é o caso de quem não percebe quem está à sua frente. O presente em que eu sou é do copta, como nas falas do capítulo 1. Gabriel: grego Γαβριήλ, do hebraico; Abbott-Smith (p. 86 / PDF 100) dá o sentido hero of God, herói de Deus. É a mesma forma do nome tradicional."
+  },
+  {
+   "id": "PS7-N12",
+   "frases": "7:19",
+   "texto": "Os nomes de 7:19-24. Os nomes ficam na forma em que o texto grego dentro do copta os escreve (F13), com o tradicional entre parênteses na primeira vez do livro: Elisabet (Isabel), Iohannes (João; a forma do Evangelho de Tomé), Helias (Elias; o copta escreve o nome com ϩ, como a forma grega com aspiração que o Abbott-Smith registra), Christos (Cristo). Christos quer dizer ungido (Abbott-Smith p. 484 / PDF 498); o copta o abrevia, como nome sagrado. Iao (ⲓ̈ⲁⲱ, com traço por cima, sinal de nome) não tem verbete no Strong nem no LSJ; fica transliterado (F10), sem nota de sentido."
+  },
+  {
+   "id": "PS7-N13",
+   "frases": "7:19",
+   "texto": "Semeei uma força para dentro dela; no meio. ⲥⲓⲧⲉ é lançar e semear (Azevedo p. 87 / PDF 133); lançar já traduz ⲛⲟⲩϫⲉ, usado em 7:7 e 7:22. É a mesma raiz do nome ⲥⲓⲧⲉ de 4:16 (arremesso [?]). ⲙⲉⲥⲟⲥ é a palavra grega para meio, aqui nome de um lugar, com artigo feminino; ⲙⲏⲧⲉ (7:15, 7:18) é a copta. As duas têm a mesma tradução, registrado. O bom: ἀγαθός, dito de Iao aqui e de Sabaoth em 8:3."
+  },
+  {
+   "id": "PS7-N14",
+   "frases": "7:19-20",
+   "texto": "Antes de nós; o meu caminho; uma água de perdoar pecado. O manuscrito e o impresso têm ϩⲁⲧⲛ̅ⲉϩⲏ, com o possessivo da 1ª pessoa do plural; a mesma expressão, escrita ϩⲁⲧⲉⲛⲉϩⲏ, está em 10:10, onde quem fala são vários. Aqui quem fala é Iesous, e logo depois vem o meu caminho (ⲧⲁϩⲓⲏ), no singular. As duas traduções de apoio têm antes de mim. A tradução segue a letra do manuscrito, sem marca no texto; a ocorrência vai para a revisão. ⲕⲁ-ⲛⲟⲃⲉ ⲉⲃⲟⲗ é deixar ir pecado, perdoar (perdoar é a forma do Evangelho de Tomé)."
+  },
+  {
+   "id": "PS7-N15",
+   "frases": "7:21-22",
+   "texto": "Em lugar da alma; que lhe cabia receber; tomei-o para dentro; os seus recebedores. ⲏⲡ é o mesmo verbo de 7:13, pertencer; com infinitivo, caber a alguém fazer alguma coisa. Ele é Iohannes. ⲁⲓ̈ϫⲓⲧϥ̅ tem pronome masculino: tomei-o, a Helias; a alma vem em seguida (e tomei ainda a sua alma). ϫⲓ ⲉϩⲟⲩⲛ é também levar para, introduzir (Azevedo p. 169 / PDF 215): levei-o para dentro é a outra leitura. παραλήμπτωρ: o LSJ dá παραλήπτωρ como herdeiro e, na forma com μ, como igual a παραλήπτης, o que recebe tributos (arquivo 17, n78322 e n78319), com dúvida. A tradução recebedores guarda a ligação com receber. A virgem da luz: παρθένος, com artigo; minúsculas (F118)."
+  },
+  {
+   "id": "PS7-N16",
+   "frases": "7:24",
+   "texto": "Duvidastes; Eu não sou o Christos; quando o Christos vier, vindo ele. ⲣ̅-ϩⲏⲧ ⲥⲛⲁⲩ é, ao pé da letra, fazer dois corações, ficar de coração dividido (Azevedo p. 152 / PDF 198). ⲉⲣϣⲁⲛ- é a condicional: quando vier ou se vier. A fala dos discípulos tem outra fala dentro (a da escritura), e os dois-pontos se encaixam como no copta."
+  },
+  {
+   "id": "PS7-N17",
+   "frases": "7:25",
+   "texto": "De fato; toda coisa; fizeram com ele. μέν marca a primeira parte de um contraste ou uma concessão; de fato. ⲁⲩⲉⲓⲣⲉ ⲛⲁϥ é fizeram a ele; o sujeito não está dito."
+  },
+  {
+   "id": "PS7-N18",
+   "frases": "7:25; 7:27",
+   "texto": "Quiseram; se quereis. ⲉϩⲛⲁ= é a vontade de alguém, sem marca de tempo; em 7:25 o passado vem de fizeram, em 7:27 vai no presente."
+  },
+  {
+   "id": "PS7-N19",
+   "frases": "7:26-27",
+   "texto": "Que [está] atada; na palavra; aquele que eu disse que vem. ⲙⲏⲣ é estar amarrado, preso (Azevedo p. 55 / PDF 101); as mesmas forças e almas são atadas no corpo em 8:4. Na palavra: no falar; a mesma expressão abre os capítulos 8 e 9. ϩⲟ ⲙⲛ̅ϩⲟ (face com face) e ϩⲟ ϩⲓ ϩⲟ (6:8, face sobre face) têm a mesma tradução; o Azevedo dá as duas como face to face."
+  }
+ ],
+ "termos_novos": [
+  "nascente (ⲙⲁ ⲛ̅ϣⲁ)",
+  "desde o início (ϫⲓⲛⲛ̅ϣⲟⲣⲡ̅)",
+  "vir a existir (ϣⲱⲡⲉ)",
+  "agora (ⲧⲉⲛⲟⲩ)",
+  "crucificar (ⲥⲧⲁⲩⲣⲟⲩ)",
+  "comando (ⲕⲉⲗⲉⲩⲥⲓⲥ)",
+  "vestir (ϯ ϩⲓⲱⲱ=)",
+  "começar (ⲁⲣⲭⲉⲥⲑⲁⲓ)",
+  "raça da humanidade (ⲅⲉⲛⲟⲥ ⲛ̅ⲧⲙⲛ̅ⲧⲣⲱⲙⲉ)",
+  "o exterior dos exteriores (ⲡⲥⲁ ⲛⲃⲟⲗ ⲛ̅ⲧⲉⲛⲓⲥⲁ ⲛⲃⲟⲗ)",
+  "escolher (ⲥⲱⲧⲡ̅)",
+  "trazer (ⲉⲓⲛⲉ)",
+  "ventre (ⲕⲁⲗⲁϩⲏ)",
+  "mãe (ⲙⲁⲁⲩ)",
+  "corpo (ⲥⲱⲙⲁ)",
+  "salvar (ⲛⲟⲩϩⲙ̅)",
+  "suportar (ⲧⲱⲟⲩⲛ ϩⲁ)",
+  "ameaça (ⲁⲡⲓⲗⲏ)",
+  "fadigas (ϩⲓⲥⲉ)",
+  "perigos (ⲕⲓⲛⲇⲩⲛⲟⲥ)",
+  "perseguições (ⲇⲓⲱⲅⲙⲟⲥ)",
+  "alma (ⲯⲩⲭⲏ)",
+  "pertencer (ⲏⲡ ⲉ)",
+  "parte (ⲙⲉⲣⲟⲥ)",
+  "Gabriel (ⲅⲁⲃⲣⲓⲏⲗ)",
+  "Elisabet (ⲉⲗⲓⲥⲁⲃⲉⲧ, Isabel)",
+  "Iohannes, o Batista (ⲓ̈ⲱϩⲁⲛⲛⲏⲥ ⲡⲃⲁⲡⲧⲓⲥⲧⲏⲥ, João)",
+  "o pequeno Iao (ⲡⲕⲟⲩⲓ̈ ⲛ̅ⲓ̈ⲁⲱ̅)",
+  "Helias (ϩⲏⲗⲓⲁⲥ, Elias)",
+  "Christos (ⲭ̅ⲥ̅, Cristo)",
+  "conceber (ⲱⲱ)",
+  "semear (ⲥⲓⲧⲉ)",
+  "meio (ⲙⲉⲥⲟⲥ)",
+  "o bom (ⲁⲅⲁⲑⲟⲥ)",
+  "preparar (ⲥⲟⲃⲧⲉ)",
+  "caminho (ϩⲓⲏ)",
+  "batizar (ⲃⲁⲡⲧⲓⲍⲉ)",
+  "perdoar pecado (ⲕⲁ-ⲛⲟⲃⲉ ⲉⲃⲟⲗ)",
+  "em lugar de (ⲉⲡⲙⲁ ⲛ̅)",
+  "profeta (ⲡⲣⲟⲫⲏⲧⲏⲥ)",
+  "virgem da luz (ⲧⲡⲁⲣⲑⲉⲛⲟⲥ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ)",
+  "recebedores (ⲡⲁⲣⲁⲗⲏⲙⲡⲧⲱⲣ)",
+  "atar (ⲙⲟⲩⲣ, ⲙⲏⲣ)",
+  "duvidar (ⲣ̅-ϩⲏⲧ ⲥⲛⲁⲩ)",
+  "escritura (ⲅⲣⲁⲫⲏ)",
+  "querer (ⲉϩⲛⲉ-, ⲉϩⲛⲁ=)",
+  "responder (ⲟⲩⲱϣⲃ̅)"
+ ],
+ "contagem": {
+  "ⲁⲩⲱ": 24,
+  "ⲟⲩⲇⲉ": 0,
+  "ⲁⲗⲗⲁ": 2,
+  "e": 25,
+  "nem": 0,
+  "mas": 2
+ }
+}

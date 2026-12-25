@@ -1,0 +1,140 @@
+# Pistis Sophia, capítulo 21: rascunho de trabalho (português, análise, notas, trocas).
+# O copta de cada frase vem de fonte/cap-021.txt; montar.py junta tudo em pistis-sophia-021-dados.json.
+# Marcas: "=== ref" abre a frase; "PT:" português; "AN:" análise; "%%%" troca F37; "+++" diferença não trocada;
+# "### id | frases | texto" nota; "***" termo novo.
+
+=== 21:1
+PT: Ora, aconteceu, quando Iesous (ⲓ̅ⲥ̅, Jesus) acabou de dizer estas palavras,
+AN: Ⲍ: sinal de parágrafo, sem tradução. ⲁⲥϣⲱⲡⲉ ⲇⲉ ⲛ̅ⲧⲉⲣⲉⲓ̅ⲥ̅ ⲟⲩⲱ ⲉϥϫⲱ ⲛ̅ⲛⲉⲓ̈ϣⲁϫⲉ: ora, aconteceu, quando Iesous acabou de dizer estas palavras (9:1).
+
+=== 21:2
+PT: continuou ainda Maria; disse: Meu senhor, então os astrólogos e os adivinhos, então não informarão os homens do que lhes acontecerá, desde este momento?
+AN: ⲁⲥⲟⲩⲱϩ ⲟⲛ ⲉⲧⲟⲟⲧⲥ̅ ⲛ̅ϭⲓⲙⲁⲣⲓⲁ: continuou ainda Maria (8:1). ⲡⲉϫⲁⲥ ϫⲉⲡⲁϫⲟⲉⲓⲥ: disse: meu senhor. ⲉⲓ̈ⲉ: partícula de conclusão e de pergunta (Azevedo p. 25 / PDF 71): então. ⲛ̅ⲣⲉϥⲕⲁⲟⲩⲛⲟⲩ ⲙⲛ̅ⲛ̅ⲣⲉϥϣⲓⲛⲉ: os astrólogos e os adivinhos (18:10). ⲉⲓ̈ⲉ ⲛ̅ⲥⲉⲛⲁⲧⲁⲙⲉⲛ̅ⲣⲱⲙⲉ ⲁⲛ: a partícula repetida, futuro I negado, 3ª pl., de ⲧⲁⲙⲟ: então não informarão os homens. ⲉⲡⲉⲧⲛⲁϣⲱⲡⲉ ⲙ̅ⲙⲟⲟⲩ: do que lhes acontecerá. ϫⲓⲛⲙ̅ⲡⲉⲓ̈ⲛⲁⲩ: desde este momento.
+
+=== 21:3
+PT: E respondeu Iesous; disse a Maria: Se os astrólogos, se acharem o destino e a esfera voltados para a esquerda, segundo a sua primeira extensão, as suas palavras costumam cumprir-se, e dirão o que convém que aconteça.
+AN: ⲁϥⲟⲩⲱϣⲃ̅ ⲇⲉ ⲛ̅ϭⲓⲓ̅ⲥ̅ ⲡⲉϫⲁϥ ⲙ̅ⲙⲁⲣⲓⲁ: e respondeu Iesous; disse a Maria. ϫⲉⲉⲣⲉϣⲁⲛⲛ̅ⲣⲉϥⲕⲁⲟⲩⲛⲟⲩ: condicional com sujeito nominal: se os astrólogos. ⲉⲩϣⲁⲛϩⲉ ⲉⲑⲓⲙⲁⲣⲙⲉⲛⲏ ⲙⲛ̅ⲧⲉⲥⲫⲁⲓⲣⲁ: a condicional recomeça, 3ª pl., de ϩⲉ ⲉ (Azevedo p. 149 / PDF 195: to find, chance upon): se acharem o destino e a esfera. ⲉⲩⲕⲏⲧ ⲉϩⲃⲟⲩⲣ: voltados para a esquerda (15:9). ⲕⲁⲧⲁⲡⲉⲩϣⲟⲣⲡ̅ ⲛ̅ⲥⲱⲣ ⲉⲃⲟⲗ: segundo a sua primeira extensão (1:18; Azevedo p. 95 / PDF 141). ϣⲁⲣⲉⲛⲉⲩϣⲁϫⲉ ⲁⲡⲁⲛⲧⲁ: aoristo com sujeito nominal, do grego ἀπαντάω, ir ao encontro (LSJ arquivo 1, n11411: meet, encounter; sem complemento, happen, occur, turn out; Strong 528, PDF 49): as suas palavras costumam cumprir-se. ⲁⲩⲱ ⲥⲉⲛⲁϫⲱ ⲙ̅ⲡⲉⲧⲉϣϣⲉ ⲉϣⲱⲡⲉ: e, futuro I, 3ª pl.: dirão o que convém (Azevedo p. 142 / PDF 188: it is fitting, proper) que aconteça.
+
+=== 21:4
+PT: Se, porém, encontrarem o destino ou a esfera voltados para a direita, não costumam dizer coisa nenhuma de verdade, porque fiz voltarem-se os seus efeitos e os seus quatro ângulos e os seus três ângulos e os seus oito modos,
+AN: ⲉⲩϣⲁⲛⲁⲡⲁⲛⲧⲁ ⲇⲉ ⲉⲑⲓⲙⲁⲣⲙⲉⲛⲏ ⲏ̅ ⲉⲧⲉⲥⲫⲁⲓⲣⲁ: porém, condicional, 3ª pl., de ἀπαντάω com ⲉ: se encontrarem o destino ou a esfera. ⲉⲩⲕⲏⲧ ⲉⲟⲩⲛⲁⲙ: voltados para a direita. ⲙⲉⲩϫⲓⲗⲁⲁⲩ ⲛ̅ϩⲱⲃ ⲙ̅ⲙⲉ: aoristo negativo, 3ª pl., de ϫⲓ, forma de ϫⲱ em dizer a verdade (Azevedo p. 46 / PDF 92: ϫⲉ-, ϫⲓ-(ⲧ)ⲙⲉ, to speak the truth): não costumam dizer coisa nenhuma de verdade. ⲉⲃⲟⲗ ϫⲉⲁⲓ̈ⲕⲧⲟ: porque, perfeito I, 1ª sing., de ⲕⲧⲟ (Azevedo p. 36 / PDF 82: to cause to turn): fiz voltarem-se. ⲛ̅ⲛⲉⲩⲁⲡⲟⲧⲉⲗⲉⲥⲙⲁ: os seus efeitos. ⲙⲛ̅ⲛⲉⲩϥⲧⲟⲟⲩ ⲛ̅ⲕⲟⲟϩ: e os seus quatro (Azevedo p. 144 / PDF 190) ângulos (p. 35 / PDF 81: angle, corner). ⲙⲛ̅ⲛⲉⲩϣⲟⲙⲛ̅ⲧ ⲛ̅ⲕⲟⲟϩ: e os seus três ângulos. ⲙⲛ̅ⲡⲉⲩϣⲙⲟⲩⲛ ⲛ̅ⲥⲙⲟⲧ: e os seus oito (p. 135 / PDF 181) modos (p. 88 / PDF 134: form, likeness, pattern, sort).
+
+=== 21:5
+PT: visto que os seus efeitos permaneciam desde o início voltados para a esquerda, e os seus quatro ângulos e os seus três ângulos e os seus oito modos.
+AN: ⲉⲡⲉⲓⲇⲏ: conjunção grega ἐπειδή (Strong 1894, PDF 177): visto que. ⲛⲉⲩⲙⲏⲛ ⲉⲃⲟⲗ ⲡⲉ ⲛ̅ϭⲓⲛⲉⲩⲁⲡⲟⲧⲉⲗⲉⲥⲙⲁ: imperfeito, qualitativo de ⲙⲟⲩⲛ ⲉⲃⲟⲗ (Azevedo p. 55 / PDF 101: to remain, last, endure): os seus efeitos permaneciam. ϫⲓⲛⲛ̅ϣⲟⲣⲡ̅: desde o início. ⲉⲩⲕⲏⲧ ⲉϩⲃⲟⲩⲣ: voltados para a esquerda. ⲙⲛ̅ⲛⲉⲩϥⲧⲟⲟⲩ ⲛ̅ⲕⲟⲟϩ ⲙⲛ̅ⲛⲉⲩϣⲟⲙⲛ̅ⲧ ⲛ̅ⲕⲟⲟϩ ⲙⲛ̅ⲡⲉⲩϣⲙⲟⲩⲛ ⲛ̅ⲥⲙⲟⲧ: e os seus quatro ângulos e os seus três ângulos e os seus oito modos.
+
+=== 21:6
+PT: Agora, porém, fiz que passassem seis meses voltados para a esquerda e seis meses voltados para a direita.
+AN: ⲧⲉⲛⲟⲩ ⲇⲉ ⲁⲓ̈ⲧⲣⲉⲩⲣ̅ⲥⲟⲟⲩ ⲛ̅ⲉⲃⲟⲧ: agora, porém, causativo, 1ª sing.: fiz que passassem seis meses (15:9). ⲉⲩⲕⲏⲧ ⲉϩⲃⲟⲩⲣ: voltados para a esquerda. ⲁⲩⲱ ⲥⲟⲟⲩ ⲛ̅ⲉⲃⲟⲧ ⲉⲩⲕⲏⲧ ⲉⲟⲩⲛⲁⲙ: e seis meses voltados para a direita.
+
+=== 21:7
+PT: Aquele, pois, que achar o cálculo deles desde o tempo em que os virei, tendo-os posto para passarem seis meses olhando para as suas partes da esquerda e seis meses olhando para os seus percursos da direita,
+AN: ⲡⲉⲧⲛⲁϭⲓⲛⲉ ϭⲉ ⲙ̅ⲡⲉⲩⲱⲡ: aquele, pois, que, futuro, de ϭⲓⲛⲉ (Azevedo p. 180 / PDF 226: to find): achar o cálculo deles (p. 126 / PDF 172: ⲱⲡ, count, reckoning). ϫⲓⲛⲙ̅ⲡⲉⲟⲩⲟⲉⲓϣ ⲉⲛⲧⲁⲓ̈ⲡⲟⲟⲛⲟⲩ: desde o tempo, relativo do perfeito, 1ª sing., de ⲡⲱⲱⲛⲉ: em que os virei. ⲉⲁⲓ̈ⲕⲁⲁⲩ ⲉⲧⲣⲉⲩⲣ̅ⲥⲟⲟⲩ ⲛ̅ⲉⲃⲟⲧ: circunstancial do perfeito, 1ª sing., de ⲕⲱ, pôr, deixar (Azevedo p. 36 / PDF 82), com infinitivo causativo: tendo-os posto para passarem seis meses. ⲉⲩϭⲱϣⲧ̅ ⲉⲛⲉⲩⲙⲉⲣⲟⲥ ⲛ̅ϩⲃⲟⲩⲣ: olhando para as suas partes (μέρος, 7:14) da esquerda. ⲁⲩⲱ ⲥⲟⲟⲩ ⲛ̅ⲉⲃⲟⲧ ⲉⲩϭⲱϣⲧ̅ ⲉⲛⲉⲩϭⲓⲛⲙⲟⲟϣⲉ ⲛ̅ⲟⲩⲛⲁⲙ: e seis meses olhando para os seus percursos da direita (ϭⲓⲛ-, prefixo de nome de ação, com ⲙⲟⲟϣⲉ, andar).
+
+=== 21:8
+PT: aquele, pois, que prestar atenção a eles desta maneira saberá os efeitos deles com segurança e proferirá toda coisa que farão.
+AN: ⲡⲉⲧⲛⲁϯϩⲧⲏϥ ϭⲉ ⲛⲁⲩ: aquele, pois, que, futuro, de ϯ-ϩⲧⲏ= (Azevedo p. 152 / PDF 198: to observe, pay attention to, heed): prestar atenção a eles. ⲛ̅ⲧⲉⲓ̈ϩⲉ: desta maneira. ϥⲛⲁⲉⲓⲙⲉ ⲉⲛⲉⲩⲁⲡⲟⲧⲉⲗⲉⲥⲙⲁ ϩⲛ̅ⲟⲩⲱⲣϫ̅: futuro I, 3ª m. sing.: saberá os efeitos deles com segurança (20:5). ⲁⲩⲱ ϥⲛⲁⲧⲁⲩⲉϩⲱⲃ ⲛⲓⲙ: e, futuro I, de ⲧⲁⲩⲟ (18:14): proferirá toda coisa. ⲉⲧⲟⲩⲛⲁⲁⲁⲩ: relativo do futuro, 3ª pl.: que farão.
+
+=== 21:9
+PT: Da mesma maneira também os adivinhos, se invocarem o nome dos arcontes (ⲁⲣⲭⲱⲛ, "governantes") e os encontrarem olhando para a esquerda, toda coisa sobre a qual perguntarem aos seus decanos, eles lhas dirão com segurança.
+AN: ϩⲟⲙⲟⲓⲱⲥ ⲟⲛ: advérbio grego ὁμοίως (Strong 3668, PDF 335: likewise): da mesma maneira também. ⲛ̅ⲣⲉϥϣⲓⲛⲉ: os adivinhos. ⲉⲩϣⲁⲛⲉⲡⲓⲕⲁⲗⲓ ⲙ̅ⲡⲣⲁⲛ ⲛ̅ⲛ̅ⲁⲣⲭⲱⲛ: se invocarem o nome dos arcontes. ⲛ̅ⲥⲉⲁⲡⲁⲛⲧⲁ ⲉⲣⲟⲟⲩ: conjuntivo, 3ª pl.: e os encontrarem. ⲉⲩϭⲱϣⲧ̅ ⲉϩⲃⲟⲩⲣ: olhando para a esquerda. ϩⲱⲃ ⲛⲓⲙ ⲉⲧⲟⲩⲛⲁϣⲓⲛⲉ ⲛ̅ⲛⲉⲩⲇⲉⲕⲁⲛⲟⲥ ⲉⲧⲃⲏⲏⲧⲟⲩ: toda coisa, relativo do futuro, 3ª pl., de ϣⲓⲛⲉ, perguntar (Azevedo p. 133 / PDF 179: to ask someone about): sobre a qual perguntarem aos seus decanos (1:26). ⲥⲉⲛⲁϫⲟⲟⲩ ⲉⲣⲟⲟⲩ ϩⲛ̅ⲟⲩⲱⲣϫ̅: futuro I, 3ª pl., com objeto e destinatário da 3ª pl.: eles lhas dirão com segurança.
+
+=== 21:10
+PT: Se, por sua vez, os seus adivinhos, se invocarem os seus nomes, estando eles olhando para a direita,
+AN: ⲉϣⲱⲡⲉ ⲛ̅ⲧⲟϥ ⲉⲣϣⲁⲛⲛⲉⲩⲣⲉϥϣⲓⲛⲉ: se, por sua vez (6:5), condicional com sujeito nominal: os seus adivinhos. ⲉⲩϣⲁⲛⲉⲡⲓⲕⲁⲗⲓ ⲛ̅ⲛⲉⲩⲣⲁⲛ: a condicional recomeça: se invocarem os seus nomes. ⲉⲩϭⲱϣⲧ̅ ⲉⲟⲩⲛⲁⲙ: circunstancial, 3ª pl.: estando eles olhando para a direita.
+
+=== 21:11
+PT: não os ouvirão, porque é de outro modo que olham, ao contrário da sua primeira ordenança, em que os estabeleceu Ieou, visto que uns são os seus nomes, estando voltados para a esquerda, e outros são os seus nomes, estando voltados para a direita.
+AN: ⲛ̅ⲥⲉⲛⲁⲥⲱⲧⲙ̅ ⲉⲣⲟⲟⲩ ⲁⲛ: futuro I negado, 3ª pl.: não os ouvirão. ⲉⲃⲟⲗ ϫⲉⲉⲩϭⲱϣⲧ̅ ⲛ̅ⲕⲉⲥⲙⲟⲧ: porque, presente II, 3ª pl., com outro modo: é de outro modo que olham (F124). ⲡⲁⲣⲁⲡⲉⲩϣⲟⲣⲡ̅ ⲛ̅ⲧⲱϣ: grego παρά (Strong 3844, PDF 354: contrary to): ao contrário da sua primeira ordenança (1:3). ⲉⲛⲧⲁϥⲥ̅ⲙ̅ⲛ̅ⲧ̅ⲟⲩ ⲛ̅ϩⲏⲧϥ̅ ⲛ̅ϭⲓⲓ̅ⲉ̅ⲟ̅ⲩ̅: relativo do perfeito, 3ª m. sing., de ⲥⲙⲓⲛⲉ (Azevedo p. 88 / PDF 134: to establish, set up): em que os estabeleceu Ieou (15:12). ⲉⲡⲉⲓⲇⲏ: visto que. ⲟⲩⲉⲧⲛⲉⲩⲣⲁⲛ ⲉⲩⲕⲏⲧ ⲉϩⲃⲟⲩⲣ ⲁⲩⲱ ⲟⲩⲉⲧⲛⲉⲩⲣⲁⲛ ⲉⲩⲕⲏⲧ ⲉⲟⲩⲛⲁⲙ: ⲟⲩⲉⲧ- repetido (Azevedo p. 119 / PDF 165: the one is, the other is): uns são os seus nomes, estando voltados para a esquerda, e outros são os seus nomes, estando voltados para a direita.
+
+=== 21:12
+PT: E se os invocarem voltados para a direita, não lhes dirão a verdade, mas em uma aflição os afligirão e em uma ameaça os ameaçarão.
+AN: ⲁⲩⲱ ⲉⲩϣⲁⲛⲉⲡⲓⲕⲁⲗⲉⲓ ⲙ̅ⲙⲟⲟⲩ ⲉⲩⲕⲏⲧ ⲉⲟⲩⲛⲁⲙ: e se os invocarem voltados para a direita. ⲛ̅ⲥⲉⲛⲁϫⲓⲧⲙⲉ ⲉⲣⲟⲟⲩ ⲁⲛ: futuro I negado, 3ª pl., de ϫⲓ-ⲧⲙⲉ (Azevedo p. 46 / PDF 92): não lhes dirão a verdade. ⲁⲗⲗⲁ ϩⲛ̅ⲟⲩϩⲃⲁ ⲥⲉⲛⲁⲣ̅ϩⲃⲁ ⲙ̅ⲙⲟⲟⲩ: mas, nome e verbo da mesma raiz (Azevedo p. 148 / PDF 194: difficulty, distress, trouble), posto na frente: em uma aflição os afligirão. ⲁⲩⲱ ϩⲛ̅ⲟⲩⲁⲡⲉⲓⲗⲏ ⲥⲉⲛⲁⲁⲡⲉⲓⲗⲓ ⲉⲣⲟⲟⲩ: e, do grego ἀπειλή e ἀπειλέω (Strong 547 e 546, PDF 51; LSJ arquivo 1, n11701 e n11700): em uma ameaça (7:8) os ameaçarão.
+
+=== 21:13
+PT: Os que não conhecem, pois, o percurso deles, estando eles voltados para a direita,
+AN: ⲛⲉⲧⲥⲟⲟⲩⲛ̅ ϭⲉ ⲁⲛ: os que, relativo do presente negado, pois: os que não conhecem. ⲛ̅ⲧⲉⲩϭⲓⲛⲙⲟⲟϣⲉ: o percurso deles (21:7), do destino e da esfera. ⲉⲩⲕⲏⲧ ⲉⲟⲩⲛⲁⲙ: estando eles voltados para a direita.
+
+=== 21:14
+PT: e mais os seus três ângulos, e mais os seus quatro ângulos, e todos os seus modos, não acharão nada de verdade,
+AN: ⲁⲩⲱ ⲙⲛ̅ⲛⲉⲩϣⲟⲙⲛ̅ⲧ ⲛ̅ⲕⲟⲟϩ: e mais os seus três ângulos. ⲁⲩⲱ ⲙⲛ̅ⲛⲉⲩϥⲧⲟⲟⲩ ⲛ̅ⲕⲟⲟϩ: e mais os seus quatro ângulos. ⲙⲛ̅ⲛⲉⲩⲥⲙⲟⲧ ⲧⲏⲣⲟⲩ: e todos os seus modos. ⲥⲉⲛⲁϭⲛ̅ⲗⲁⲁⲩ ⲁⲛ ⲙ̅ⲙⲉ: futuro I negado, 3ª pl., de ϭⲓⲛⲉ: não acharão nada de verdade.
+
+=== 21:15
+PT: mas afligir-se-ão em uma grande aflição, e ficarão em um grande engano, e extraviar-se-ão em um grande extravio,
+AN: ⲁⲗⲗⲁ ⲥⲉⲛⲁⲣ̅ϩⲃⲁ ϩⲛ̅ⲟⲩⲛⲟϭ ⲛ̅ϩⲃⲁ: mas, futuro I, 3ª pl.: afligir-se-ão em uma grande aflição. ⲁⲩⲱ ⲥⲉⲛⲁϣⲱⲡⲉ ϩⲛ̅ⲟⲩⲛⲟϭ ⲙ̅ⲡⲗⲁⲛⲏ: e ficarão em um grande engano (2:27; πλάνη; Strong 4106, PDF 381: error, delusion, deceit; LSJ arquivo 17, n83468: going astray). ⲁⲩⲱ ⲥⲉⲛⲁⲥⲱⲣⲙ̅ ϩⲛ̅ⲟⲩⲛⲟϭ ⲛ̅ⲥⲱⲣⲙ̅: e, verbo e nome da mesma raiz (Azevedo p. 95 / PDF 141: to mislead, err, lose; as noun, error): extraviar-se-ão em um grande extravio.
+
+=== 21:16
+PT: porque as obras que costumavam fazer naquele tempo nos seus quatro ângulos, voltados para a esquerda,
+AN: ⲉⲃⲟⲗ ϫⲉⲛⲉϩⲃⲏⲩⲉ ⲉϣⲁⲩⲁⲁⲩ: porque as obras, relativo do aoristo, 3ª pl., de ⲉⲓⲣⲉ, que diz o costume: que costumavam fazer. ⲙ̅ⲡⲓⲟⲩⲟⲉⲓϣ: naquele tempo. ϩⲛ̅ⲛⲉⲩϥⲧⲟⲟⲩ ⲛ̅ⲕⲟⲟϩ ⲉⲩⲕⲏⲧ ⲉϩⲃⲟⲩⲣ: nos seus quatro ângulos, voltados para a esquerda.
+
+=== 21:17
+PT: e nos seus três ângulos, e nos seus oito modos, estes em que permaneciam fazendo-as, voltados para a esquerda,
+AN: ⲁⲩⲱ ϩⲛ̅ⲛⲉⲩϣⲟⲙⲛ̅ⲧ ⲛ̅ⲕⲟⲟϩ: e nos seus três ângulos. ⲁⲩⲱ ϩⲙ̅ⲡⲉⲩϣⲙⲟⲩⲛ ⲛ̅ⲥⲙⲟⲧ: e nos seus oito modos. ⲛⲁⲓ̈ ⲉⲛⲉⲩⲙⲏⲛ ⲉⲃⲟⲗ ⲛ̅ϩⲏⲧⲟⲩ: demonstrativo plural com relativo do imperfeito: estes em que permaneciam. ⲉⲩⲉⲓⲣⲉ ⲙ̅ⲙⲟⲟⲩ: circunstancial, 3ª pl. (Azevedo p. 55 / PDF 101: ⲙⲟⲩⲛ com circunstancial, to continue doing): fazendo-as. ⲉⲩⲕⲏⲧ ⲛ̅ϩⲃⲟⲩⲣ: voltados para a esquerda, com ⲛ̅ no lugar de ⲉ.
+
+=== 21:18
+PT: virei-as agora, e fiz que passassem seis meses fazendo todas as suas figuras voltados para a direita,
+AN: ⲁⲓ̈ⲡⲟⲟⲛⲟⲩ ⲧⲉⲛⲟⲩ: perfeito I, 1ª sing., de ⲡⲱⲱⲛⲉ, com objeto da 3ª pl., que retoma as obras de 21:16: virei-as agora. ⲁⲩⲱ ⲁⲓ̈ⲧⲣⲉⲩⲣ̅ⲥⲟⲟⲩ ⲛ̅ⲉⲃⲟⲧ: e fiz que passassem seis meses. ⲉⲩⲉⲓⲣⲉ ⲛ̅ⲛⲉⲩⲥⲭⲏⲙⲁ ⲧⲏⲣⲟⲩ: circunstancial: fazendo todas as suas figuras (σχῆμα; Strong 4976, PDF 469: figure; LSJ arquivo 21, n101851: form, shape, figure; na astrologia, aspect). ⲉⲩⲕⲏⲧ ⲉⲟⲩⲛⲁⲙ: voltados para a direita.
+
+=== 21:19
+PT: para que se aflijam em uma aflição em todo o seu completar-se [?].
+AN: ϫⲉⲕⲁⲥ ⲉⲩⲛⲁⲣ̅ϩⲃⲁ ϩⲛ̅ⲟⲩϩⲃⲁ: para que, futuro II, 3ª pl. (Azevedo p. 168 / PDF 214: ϫⲉⲕⲁⲥ com futuro III ou II): se aflijam em uma aflição. ϩⲛ̅ⲧⲉⲩϭⲓⲛⲙⲟⲩϩ ⲉⲃⲟⲗ ⲧⲏⲣⲥ̅: em todo o seu, nome de ação com ϭⲓⲛ-, de ⲙⲟⲩϩ, verbo que pode ser encher, completar; olhar; ou arder, luzir (Azevedo p. 56 / PDF 102): o seu completar-se [?].
+
+=== 21:20
+PT: E ainda fiz que passassem seis meses voltados para a esquerda, fazendo as obras dos seus efeitos e todas as suas figuras,
+AN: ⲁⲩⲱ ⲟⲛ ⲁⲓ̈ⲧⲣⲉⲩⲣ̅ⲥⲟⲟⲩ ⲛ̅ⲉⲃⲟⲧ ⲉⲩⲕⲏⲧ ⲉϩⲃⲟⲩⲣ: e ainda fiz que passassem seis meses voltados para a esquerda. ⲉⲩⲉⲓⲣⲉ ⲛ̅ⲛⲉϩⲃⲏⲩⲉ ⲛ̅ⲛⲉⲩⲁⲡⲟⲧⲉⲗⲉⲥⲙⲁ: fazendo as obras dos seus efeitos. ⲙⲛ̅ⲛⲉⲩⲥⲭⲏⲙⲁ ⲧⲏⲣⲟⲩ: e todas as suas figuras.
+
+=== 21:21
+PT: para que em uma aflição se aflijam, e em um engano se enganem os arcontes que existem nos éons (ⲁⲓⲱⲛ, "eras, mundos") e nas suas esferas e nos seus céus
+AN: ϫⲉⲕⲁⲥ ϩⲛ̅ⲟⲩϩⲃⲁ ⲉⲩⲉⲣ̅ϩⲃⲁ: para que, futuro III, 3ª pl.: em uma aflição se aflijam. ⲁⲩⲱ ϩⲛ̅ⲟⲩⲡⲗⲁⲛⲏ ⲉⲩⲉⲡⲗⲁⲛⲁ: e, do grego πλανάω (Strong 4105, PDF 381: go astray, deceive, err; LSJ arquivo 17, n83467): em um engano se enganem. ⲛ̅ϭⲓⲛⲁⲣⲭⲱⲛ ⲉⲧϣⲟⲟⲡ ϩⲛ̅ⲛⲁⲓⲱⲛ: sujeito depois: os arcontes que existem nos éons. ⲁⲩⲱ ϩⲛ̅ⲛⲉⲩⲥⲫⲁⲓⲣⲁ ⲁⲩⲱ ϩⲛ̅ⲛⲉⲩⲙ̅ⲡⲏⲩⲉ: e nas suas esferas e nos seus céus.
+
+=== 21:22
+PT: e em todos os seus lugares, para que não compreendam o seu próprio percurso.
+AN: ⲁⲩⲱ ϩⲛ̅ⲛⲉⲩⲧⲟⲡⲟⲥ ⲧⲏⲣⲟⲩ: e em todos os seus lugares. ϫⲉⲕⲁⲥ ⲛ̅ⲛⲉⲩⲛⲟⲓ̈: para que, futuro III negativo, 3ª pl.: não compreendam. ⲛ̅ⲧⲉⲩϭⲓⲛⲙⲟⲟϣⲉ ⲙ̅ⲙⲓⲛⲙ̅ⲙⲟⲟⲩ: o seu próprio percurso, com ⲙ̅ⲙⲓⲛ ⲙ̅ⲙⲟ= (Azevedo p. 50 / PDF 96: own, self).
+
+# Trocas F37: ref | esqueleto da forma recebida (letras sem traços) | forma de trabalho | onde está no impresso | motivo
+
+# Diferenças entre a fonte digital e Schmidt que não viraram troca
++++ 21:3: aparato da linha 9 da p. 30: no manuscrito, ⲅ̅ na margem superior esquerda, no começo do terceiro caderno. A fonte digital não o registra.
++++ 21:17: aparato da linha 20 da p. 31: o manuscrito e a fonte digital têm ⲉⲩⲕⲏⲧ ⲛ̅ϩⲃⲟⲩⲣ; Schmidt manda ler ⲉϩⲃⲟⲩⲣ, como nas outras frases. O português é o mesmo.
++++ 21:21: o impresso tem ⲛ̅ⲁⲣⲭⲱⲛ, e a fonte digital ⲛⲁⲣⲭⲱⲛ, sem o traço. A palavra é a mesma.
++++ Pontos, apóstrofos, traços por cima das letras e divisão das palavras: diferem como no capítulo 1 (convenções de edição); fica a fonte digital. A pontuação do português é da tradução.
++++ Marcas de página do códice: pelo impresso, a página ⲕⲑ começa em 21:3, antes de ⲉϩⲃⲟⲩⲣ (p. 30, l. 9); a sua segunda coluna, em 21:7, dentro de ⲁⲓ̈ⲡⲟⲟⲛⲟⲩ (p. 30, l. 21); a página ⲗ, em 21:11, antes de ⲉⲩⲕⲏⲧ (p. 31, l. 7); a sua segunda coluna, em 21:17, depois de ⲛ̅ϩⲏⲧⲟⲩ (p. 31, l. 20). As marcas {AQ} da fonte digital são aproximadas.
++++ Não conferido: se cada diferença vem da edição de Petermann (1851), da cópia do Marcion Project ou de emenda de Schmidt. Petermann não foi aberto.
+
+# Notas
+### PS21-N01 | 21:2 | Então [...], então não informarão. ⲉⲓ̈ⲉ introduz a conclusão e também a pergunta (Azevedo p. 25 / PDF 71); o copta a repete depois do sujeito. O texto não traz sinal de pergunta; a resposta de 21:3 mostra que é uma.
+### PS21-N02 | 21:3-4 | As suas palavras costumam cumprir-se. ἀπαντάω é ir ao encontro, encontrar; sem complemento, dar-se, acontecer (LSJ arquivo 1, n11411). O texto usa o mesmo verbo de dois modos: em 21:3 sem complemento, dito das palavras (elas acontecem, dão certo), e em 21:4 e 21:9 com complemento, encontrar. O português precisou de duas palavras. O que convém que aconteça: ⲉϣϣⲉ é convir, dever.
+### PS21-N03 | 21:3 | Se os astrólogos, se acharem. A condição começa com o sujeito e recomeça com o pronome, como em 15:6. Achar (ϩⲉ ⲉ) e encontrar (ἀπαντάω) são dois verbos. Voltados refere-se ao destino e à esfera. Primeira extensão: o modo como foram estendidos no começo.
+### PS21-N04 | 21:4 | Coisa nenhuma de verdade; fiz voltarem-se. Dizer a verdade é ϫⲓ-ⲙⲉ ou ϫⲓ-ⲧⲙⲉ (Azevedo p. 46 / PDF 92), onde ϫⲓ está por ϫⲱ, dizer; a fonte digital classifica ϫⲓ como receber, e a frase pode ser lida também como não costumam receber coisa nenhuma de verdade. ⲕⲧⲟ é fazer virar, da família de voltado (ⲕⲏⲧ); virar é ⲡⲱⲱⲛⲉ (21:7, 21:18).
+### PS21-N05 | 21:4-17 | Quatro ângulos, três ângulos, oito modos. ⲕⲟⲟϩ é canto, ponta, ângulo. O texto fala como a astrologia antiga: os quatro ângulos e os três ângulos parecem ser as posições dos astros em quadrado e em triângulo, e os oito modos (ⲥⲙⲟⲧ, forma, modo) seriam as suas configurações. O texto não o explica, e nenhum dicionário da pasta registra as expressões; a leitura astrológica é uma dedução. O copta diz o seu oito de modos, no singular.
+### PS21-N06 | 21:7 | Achar o cálculo deles. ⲱⲡ é conta, cálculo. Deles e os virei: o destino e a esfera. Partes da esquerda e percursos da direita: ⲙⲉⲣⲟⲥ e ϭⲓⲛⲙⲟⲟϣⲉ, o modo de andar, a marcha. O texto põe palavras diferentes para os dois lados; o sentido pode ser o mesmo. A frase começa em 21:7 e é retomada em 21:8 com aquele, pois.
+### PS21-N07 | 21:8-9 | Proferirá toda coisa que farão; eles lhas dirão. Farão: o destino e a esfera, ou os arcontes. Quem diz são os decanos; quem ouve são os adivinhos. O copta tem só eles nos dois lugares.
+### PS21-N08 | 21:10-11 | Os seus adivinhos; os seus nomes; não os ouvirão. Os seus adivinhos podem ser os dos homens ou os dos arcontes; os seus nomes são os dos arcontes. Quem não ouvirá são os arcontes ou os decanos. ⲡⲁⲣⲁ foi traduzido mais do que nas comparações (2:2); aqui é o contrário de. A sua primeira ordenança é a ordem dada a eles por Ieou, não a primeira ordenança que é um ser (1:3); o copta usa a mesma expressão com o possessivo.
+### PS21-N09 | 21:12-21 | Em uma aflição os afligirão. O copta põe o nome e o verbo da mesma raiz, para dar força: ϩⲃⲁ é dificuldade, aflição, embaraço (Azevedo p. 148 / PDF 194). A tradução repete a raiz em aflição e afligir, ameaça e ameaçar, extravio e extraviar-se, engano e enganar-se. São duas famílias diferentes para o erro: πλάνη, engano, e ⲥⲱⲣⲙ̅, perder o caminho.
+### PS21-N10 | 21:16-18 | As obras que costumavam fazer [...] virei-as. O aoristo diz o costume sem dizer o tempo; naquele tempo o põe no passado. A frase é longa: as obras, em 21:16, são retomadas por virei-as em 21:18. O pronome copta serve também para os ângulos e os modos, ou para os próprios arcontes. Figuras (σχῆμα) é, na astrologia, o aspecto dos astros (LSJ arquivo 21, n101851).
+### PS21-N11 | 21:19 | Em todo o seu completar-se [?]. ϭⲓⲛⲙⲟⲩϩ ⲉⲃⲟⲗ não está no Azevedo. ⲙⲟⲩϩ é a forma de três verbos (p. 56 / PDF 102): encher, completar; olhar; arder, luzir. Com completar, o sentido seria o da volta que os astros fazem até o fim, e as duas traduções de apoio vão por esse caminho. Olhar também combina com o capítulo, que diz olhando para a esquerda e para a direita. A dúvida fica marcada.
+### PS21-N12 | 21:22 | O seu próprio percurso. O copta tem o singular, como em 21:13; em 21:7 tem o plural. Quem não compreende são os arcontes.
+
+# Termos novos
+*** então (ⲉⲓ̈ⲉ)
+*** achar (ϩⲉ ⲉ)
+*** cumprir-se; encontrar (ⲁⲡⲁⲛⲧⲁ)
+*** convir (ⲉϣϣⲉ)
+*** dizer a verdade (ϫⲓ-ⲧⲙⲉ, ϫⲓ-ⲙⲉ)
+*** fazer voltar-se (ⲕⲧⲟ)
+*** ângulo (ⲕⲟⲟϩ)
+*** oito modos (ϣⲙⲟⲩⲛ ⲛ̅ⲥⲙⲟⲧ)
+*** permanecer (ⲙⲟⲩⲛ ⲉⲃⲟⲗ)
+*** cálculo (ⲱⲡ)
+*** percurso (ϭⲓⲛⲙⲟⲟϣⲉ)
+*** prestar atenção (ϯϩⲧⲏ=)
+*** da mesma maneira (ϩⲟⲙⲟⲓⲱⲥ)
+*** estabelecer (ⲥⲙⲓⲛⲉ)
+*** uns são, outros são (ⲟⲩⲉⲧ- ... ⲟⲩⲉⲧ-)
+*** ao contrário de (ⲡⲁⲣⲁ)
+*** afligir, aflição (ⲣ̅ϩⲃⲁ, ϩⲃⲁ)
+*** ameaçar (ⲁⲡⲉⲓⲗⲓ)
+*** engano, enganar-se (ⲡⲗⲁⲛⲏ, ⲡⲗⲁⲛⲁ)
+*** extraviar-se, extravio (ⲥⲱⲣⲙ̅)
+*** figura (ⲥⲭⲏⲙⲁ)
+*** completar-se (ϭⲓⲛⲙⲟⲩϩ ⲉⲃⲟⲗ)

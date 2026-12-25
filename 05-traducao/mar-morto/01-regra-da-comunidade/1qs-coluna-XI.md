@@ -239,7 +239,7 @@ Fonte, juízo, luz e mistérios formam sequência nominal. בהויא עולם a
 
 Passagem: XI,6.
 
-Sabedoria que ficou oculta ao mortal: o feminino נסתרה retoma תושיה, sabedoria, que vem logo antes, e דעה, conhecimento, abre a aposição. [Ocultos] é suplemento português: supre o verbo em מבני אדם. A redação anterior, conhecimento que ficou oculto ao mortal [?], reordenava a frase; o [?] saiu (revisto em 25/12/2026, F112). תושיה: Klein p. 696 / PDF 712. Incluído o waw supralinear de מאנוש.
+Sabedoria que ficou oculta ao mortal: o feminino נסתרה retoma תושיה, sabedoria, que vem logo antes, e דעה, conhecimento, abre a aposição. [Ocultos] é suplemento português: supre o verbo em מבני אדם. A redação anterior, conhecimento que ficou oculto ao mortal [?], reordenava a frase; o [?] saiu (revisto em 25/12/2026, F139). תושיה: Klein p. 696 / PDF 712. Incluído o waw supralinear de מאנוש.
 
 ### N9
 

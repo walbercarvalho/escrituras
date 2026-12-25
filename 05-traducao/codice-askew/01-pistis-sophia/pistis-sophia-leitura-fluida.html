@@ -1,0 +1,1403 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="sistema">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Pistis Sophia: leitura fluida</title>
+<script>
+(function () {
+  var P = { tema: "sistema", fonte: "georgia", tam: null, linha: "normal", margem: "normal", alinha: "justificado", modo: "paginas", n: "1", numeros: "sim", original: "sim", marcas: "sim" };
+  var T = [15, 16, 17, 18, 19, 20, 22, 24, 26, 29, 32];
+  function tamPadrao() { return innerWidth < 520 ? 3 : 4; }
+  function aplica(p) {
+    var r = document.documentElement;
+    for (var k in P) { if (k !== "tam" && k !== "n") r.setAttribute("data-" + k, p[k] || P[k]); }
+    r.setAttribute("data-n", p.n === "2" && innerWidth >= 900 && p.modo !== "rolagem" ? "2" : "1");
+    r.style.setProperty("--fs", T[p.tam == null ? tamPadrao() : p.tam] + "px");
+  }
+  var s = {};
+  try { s = JSON.parse(localStorage.getItem("leitor-prefs") || localStorage.getItem("jub-prefs")) || {}; } catch (e) {}
+  var p = {};
+  for (var k in P) p[k] = k in s ? s[k] : P[k];
+  window.JUB = { PADRAO: P, TAMS: T, tamPadrao: tamPadrao, aplica: aplica, prefs: p, total: 445, "chave": "ps", "titulo": "Pistis Sophia", "no": "no capítulo", "estudo": "pistis-sophia-leitura.html" };
+  aplica(p);
+})();
+</script>
+<style>
+/* Leitor de Jubileus no estilo de leitor eletrônico. Gerado em linha pelo gerar-leitura-fluida-jubileus.py. */
+:root, [data-tema="branco"] { --bg: #ffffff; --fg: #1c1c1c; --soft: #8b8b8b; --line: #e7e7e7; --panel: #fbfbfb; --hl: #fff0a0; --acc: #b5651d; --sombra: rgba(0,0,0,.16); }
+[data-tema="sepia"] { --bg: #f5edda; --fg: #4b3a29; --soft: #9a8670; --line: #e3d5b8; --panel: #faf4e6; --hl: #f0d985; --acc: #a5561b; --sombra: rgba(60,40,10,.18); }
+[data-tema="verde"] { --bg: #d4e8cf; --fg: #1e2d1e; --soft: #5f7a5c; --line: #b9d3b2; --panel: #e2f0de; --hl: #f3e48f; --acc: #8a5a12; --sombra: rgba(20,50,20,.18); }
+[data-tema="preto"] { color-scheme: dark; --bg: #000000; --fg: #cdcdcd; --soft: #777777; --line: #262626; --panel: #111111; --hl: #4d4100; --acc: #d08a4a; --sombra: rgba(0,0,0,.6); }
+@media (prefers-color-scheme: dark) {
+  [data-tema="sistema"] { color-scheme: dark; --bg: #000000; --fg: #cdcdcd; --soft: #777777; --line: #262626; --panel: #111111; --hl: #4d4100; --acc: #d08a4a; --sombra: rgba(0,0,0,.6); }
+}
+:root { --fs: 19px; --lh: 1.65; --mx: clamp(20px, 7vw, 96px); --maxw: calc(var(--fs) * 34); --alinha: justify;
+  --ff: Georgia, Cambria, "Ebrima", "Nyala", "Noto Sans Ethiopic", serif;
+  --ui: system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Ebrima", sans-serif; }
+[data-fonte="palatino"] { --ff: "Palatino Linotype", "Book Antiqua", Palatino, "Ebrima", "Nyala", serif; }
+[data-fonte="sans"] { --ff: "Segoe UI", system-ui, Roboto, "Helvetica Neue", Arial, "Ebrima", "Nyala", sans-serif; }
+[data-linha="compacto"] { --lh: 1.45; }
+[data-linha="amplo"] { --lh: 1.95; }
+[data-margem="estreita"] { --mx: clamp(12px, 3vw, 40px); }
+[data-margem="larga"] { --mx: clamp(32px, 13vw, 220px); }
+[data-alinha="esquerda"] { --alinha: left; }
+[data-n="2"] { --maxw: calc(var(--fs) * 72); }
+[hidden] { display: none !important; }
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--fg); }
+body { font-family: var(--ff); -webkit-tap-highlight-color: transparent; transition: background .2s, color .2s; }
+button { font: inherit; color: inherit; }
+
+/* área de leitura */
+#leitor { position: fixed; top: 46px; bottom: 44px; left: 0; right: 0; margin: 0 auto; width: min(calc(100vw - 2 * var(--mx)), var(--maxw)); overflow: hidden; }
+#fluxo { font-size: var(--fs); line-height: var(--lh); column-fill: auto; will-change: transform; }
+#fluxo.anima { transition: transform .26s cubic-bezier(.2,.7,.3,1); }
+@media (prefers-reduced-motion: reduce) { #fluxo.anima { transition: none; } }
+[data-modo="paginas"] section.cap:not(.atual) { display: none; }
+[data-modo="paginas"] body { touch-action: pinch-zoom; overflow: hidden; }
+[data-modo="rolagem"] #leitor { width: 100%; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+[data-modo="rolagem"] #fluxo { width: min(calc(100vw - 2 * var(--mx)), var(--maxw)); margin: 0 auto; }
+[data-modo="rolagem"] #fluxo { columns: auto !important; height: auto !important; transform: none !important; padding-bottom: 40vh; }
+[data-modo="rolagem"] section.cap { padding-top: 1em; }
+
+h2.titulo { font-weight: normal; text-align: center; margin: 1.6em 0 1.4em; break-after: avoid; }
+h2.titulo small { display: block; font: 600 .6em/1 var(--ui); letter-spacing: .25em; text-transform: uppercase; color: var(--soft); margin-bottom: .7em; }
+h2.titulo span { font-size: 1.6em; }
+p.vs { margin: 0 0 .35em; text-align: var(--alinha); hyphens: auto; orphans: 2; widows: 2; border-radius: 3px; }
+p.prologo { font-style: italic; margin-bottom: 1.2em; }
+span.v { display: inline-block; min-width: 1.7em; font: .6em/1 var(--ui); color: var(--soft); vertical-align: .3em; user-select: none; }
+.a { color: var(--soft); }
+sup.d { font: .6em/1 var(--ui); color: var(--acc); vertical-align: .55em; margin-left: .05em; }
+.orig { color: var(--soft); font-size: .92em; }
+[data-numeros="nao"] span.v { display: none; }
+[data-original="nao"] .orig { display: none; }
+[data-marcas="nao"] .a { color: inherit; }
+[data-marcas="nao"] sup.d { display: none; }
+.vs.destaque { background: var(--hl); box-shadow: 0 0 0 2px var(--hl); }
+.vs.piscar { animation: piscar 1.6s ease-out; }
+@keyframes piscar { 0%, 30% { background: var(--hl); box-shadow: 0 0 0 4px var(--hl); } 100% { background: transparent; box-shadow: none; } }
+
+/* capa */
+.capa { min-height: var(--h, 70vh); display: flex; flex-direction: column; justify-content: center; text-align: center; break-after: column; padding: 0 .5em; }
+.capa h1 { font-weight: normal; font-size: 2.6em; line-height: 1.1; margin: 0 0 .25em; letter-spacing: .02em; }
+.capa .sob { font-style: italic; color: var(--soft); margin: 0 0 .2em; }
+.capa .geez { color: var(--soft); margin: 0 0 1.6em; font-size: 1.05em; }
+.capa .sobre { font: .78em/1.55 var(--ui); color: var(--soft); text-align: left; max-width: 30em; margin: 0 auto 1.6em; }
+.capa .comecar { align-self: center; font: 600 .8em var(--ui); letter-spacing: .08em; text-transform: uppercase; padding: .8em 1.6em; border-radius: 99px; border: 1px solid var(--fg); background: transparent; cursor: pointer; }
+[data-modo="rolagem"] .capa { height: auto; padding: 4em .5em; }
+
+/* cabeçalho discreto e rodapé de progresso */
+#cabeca { position: fixed; top: 0; left: 0; right: 0; height: 46px; display: flex; align-items: center; justify-content: center; font: 12px var(--ui); color: var(--soft); letter-spacing: .04em; pointer-events: none; }
+#rodape { position: fixed; bottom: 0; left: 0; right: 0; height: 44px; display: flex; align-items: center; justify-content: space-between; padding: 0 max(16px, calc((100vw - var(--maxw)) / 2)); font: 12px var(--ui); color: var(--soft); pointer-events: none; }
+#rodape #rod-dir { font-variant-numeric: tabular-nums; }
+#rod-esq { pointer-events: auto; cursor: pointer; padding: 8px 0; }
+#prog { position: fixed; left: 0; bottom: 0; height: 2px; background: var(--soft); opacity: .45; width: 0; transition: width .3s; }
+
+/* barra superior e controle de progresso, visíveis ao tocar no centro */
+#topo, #controle { position: fixed; left: 0; right: 0; background: var(--panel); z-index: 20; transition: transform .22s, opacity .22s; opacity: 0; pointer-events: none; font-family: var(--ui); }
+#topo { top: 0; height: 52px; display: flex; align-items: center; gap: 2px; padding: 0 8px; border-bottom: 1px solid var(--line); transform: translateY(-100%); }
+#topo .tit { flex: 1; text-align: center; font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#controle { bottom: 0; padding: 12px max(16px, calc((100vw - 40em) / 2)) 14px; border-top: 1px solid var(--line); transform: translateY(100%); font-size: 12px; color: var(--soft); }
+#controle .linha { display: flex; justify-content: space-between; margin-top: 6px; font-variant-numeric: tabular-nums; }
+#controle input[type="range"] { width: 100%; accent-color: var(--fg); }
+#controle .nav { display: flex; gap: 8px; margin-top: 8px; }
+#controle .nav button { flex: 1; padding: 7px 0; border: 1px solid var(--line); border-radius: 8px; background: transparent; cursor: pointer; font-size: 12px; }
+.chrome #topo, .chrome #controle { opacity: 1; transform: none; pointer-events: auto; }
+.ic { width: 44px; height: 44px; border: 0; background: transparent; border-radius: 10px; display: grid; place-items: center; cursor: pointer; color: var(--fg); }
+.ic:hover { background: var(--line); }
+.ic svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.ic.ativo svg { fill: currentColor; }
+.ic .aa { font: 600 17px Georgia, serif; }
+
+/* véu, gavetas e painéis */
+#veu { position: fixed; inset: 0; background: rgba(0,0,0,.28); opacity: 0; pointer-events: none; transition: opacity .2s; z-index: 30; }
+#veu.on { opacity: 1; pointer-events: auto; }
+.gaveta { position: fixed; top: 0; bottom: 0; left: 0; width: min(380px, 88vw); background: var(--panel); z-index: 40; transform: translateX(-102%); transition: transform .25s cubic-bezier(.2,.7,.3,1); display: flex; flex-direction: column; font-family: var(--ui); visibility: hidden; transition: transform .25s cubic-bezier(.2,.7,.3,1), visibility 0s .25s; }
+.gaveta.dir { left: auto; right: 0; transform: translateX(102%); }
+.gaveta.on { transform: none; visibility: visible; transition: transform .25s cubic-bezier(.2,.7,.3,1); box-shadow: 4px 0 24px var(--sombra); }
+.gaveta.dir.on { box-shadow: -4px 0 24px var(--sombra); }
+.gaveta header { display: flex; align-items: center; gap: 6px; padding: 10px 10px 6px 16px; }
+.gaveta header h3 { flex: 1; margin: 0; font-size: 16px; }
+.abas { display: flex; gap: 4px; padding: 0 12px 8px; border-bottom: 1px solid var(--line); }
+.abas button { flex: 1; padding: 8px 0; border: 0; border-radius: 8px; background: transparent; cursor: pointer; font-size: 13px; color: var(--soft); }
+.abas button[aria-selected="true"] { background: var(--line); color: var(--fg); font-weight: 600; }
+.lista { flex: 1; overflow-y: auto; padding: 6px 8px 24px; margin: 0; list-style: none; }
+.lista li > button { display: block; width: 100%; text-align: left; padding: 10px 10px; border: 0; background: transparent; border-radius: 8px; cursor: pointer; }
+.lista li > button:hover { background: var(--line); }
+.lista li.atual > button { background: var(--line); font-weight: 600; }
+.lista .ref { font-size: 13px; font-weight: 600; }
+.lista .trecho { display: block; font-size: 12.5px; color: var(--soft); margin-top: 2px; line-height: 1.4; font-weight: normal; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.lista mark { background: var(--hl); color: inherit; border-radius: 2px; }
+.lista li { position: relative; }
+.lista .tira { position: absolute; right: 6px; top: 8px; width: 30px; height: 30px; border: 0; background: transparent; color: var(--soft); cursor: pointer; border-radius: 6px; font-size: 18px; line-height: 1; }
+.lista .tira:hover { background: var(--line); color: var(--fg); }
+.estudo { display: block; padding: 12px 16px 16px; border-top: 1px solid var(--line); font-size: 13px; color: var(--soft); text-decoration: none; }
+.estudo:hover { color: var(--fg); }
+.vazio { padding: 24px 16px; font-size: 13px; color: var(--soft); line-height: 1.5; }
+#busca-campo { margin: 4px 12px 8px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--fg); font: 15px var(--ui); outline: none; }
+#busca-campo:focus { border-color: var(--soft); }
+#busca-info { padding: 0 16px 6px; font-size: 12px; color: var(--soft); border-bottom: 1px solid var(--line); }
+
+#aa { position: fixed; z-index: 40; top: 60px; right: 10px; width: min(360px, calc(100vw - 20px)); max-height: calc(100vh - 80px); overflow-y: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 10px 34px var(--sombra); padding: 14px 16px 16px; font-family: var(--ui); opacity: 0; transform: translateY(-8px) scale(.98); pointer-events: none; transition: opacity .18s, transform .18s; }
+#aa.on { opacity: 1; transform: none; pointer-events: auto; }
+@media (max-width: 600px) { #aa { top: auto; bottom: 0; right: 0; left: 0; width: 100%; border-radius: 16px 16px 0 0; max-height: 75vh; transform: translateY(20px); } }
+#aa h4 { margin: 12px 0 6px; font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--soft); }
+#aa h4:first-child { margin-top: 0; }
+.op { display: flex; gap: 6px; }
+.op button { flex: 1; min-height: 38px; border: 1px solid var(--line); border-radius: 9px; background: transparent; cursor: pointer; font-size: 13px; padding: 4px 2px; }
+.op button[aria-pressed="true"] { border-color: var(--fg); box-shadow: inset 0 0 0 1px var(--fg); font-weight: 600; }
+.temas button { height: 46px; font-size: 12px; }
+.temas button[data-v="branco"] { background: #fff; color: #1c1c1c; }
+.temas button[data-v="sepia"] { background: #f5edda; color: #4b3a29; }
+.temas button[data-v="verde"] { background: #d4e8cf; color: #1e2d1e; }
+.temas button[data-v="preto"] { background: #000; color: #cdcdcd; }
+.temas button[data-v="sistema"] { background: linear-gradient(135deg, #fff 50%, #000 50%); color: transparent; position: relative; }
+.temas button[data-v="sistema"]::after { content: "Auto"; position: absolute; inset: auto 0 3px; font-size: 10px; color: #888; }
+.fontes button[data-v="georgia"] { font: 16px Georgia, serif; }
+.fontes button[data-v="palatino"] { font: 16px "Palatino Linotype", "Book Antiqua", Palatino, serif; }
+.fontes button[data-v="sans"] { font: 15px "Segoe UI", system-ui, sans-serif; }
+.tam { display: flex; align-items: center; gap: 10px; }
+.tam button { width: 46px; height: 38px; border: 1px solid var(--line); border-radius: 9px; background: transparent; cursor: pointer; font-family: Georgia, serif; }
+.tam .pontos { flex: 1; display: flex; justify-content: space-between; align-items: center; }
+.tam .pontos i { width: 6px; height: 6px; border-radius: 50%; background: var(--line); }
+.tam .pontos i.on { background: var(--fg); }
+.chk { display: flex; align-items: center; justify-content: space-between; padding: 7px 0; font-size: 14px; cursor: pointer; }
+.chk input { width: 38px; height: 22px; appearance: none; background: var(--line); border-radius: 99px; position: relative; cursor: pointer; transition: background .15s; margin: 0; flex: none; }
+.chk input::after { content: ""; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: var(--bg); transition: left .15s; box-shadow: 0 1px 2px rgba(0,0,0,.3); }
+.chk input:checked { background: var(--fg); }
+.chk input:checked::after { left: 19px; }
+.restaurar { margin-top: 12px; width: 100%; padding: 9px; border: 1px solid var(--line); border-radius: 9px; background: transparent; cursor: pointer; font-size: 13px; color: var(--soft); }
+
+/* seleção e aviso */
+#sel-pop { position: fixed; z-index: 50; display: none; gap: 2px; padding: 4px; background: var(--fg); color: var(--bg); border-radius: 10px; box-shadow: 0 6px 20px var(--sombra); font-family: var(--ui); }
+#sel-pop.on { display: flex; }
+#sel-pop button { border: 0; background: transparent; color: var(--bg); padding: 8px 12px; border-radius: 7px; cursor: pointer; font-size: 13px; }
+#sel-pop button:hover { background: rgba(127,127,127,.3); }
+#aviso { position: fixed; left: 50%; bottom: 64px; transform: translate(-50%, 20px); background: var(--fg); color: var(--bg); padding: 9px 16px; border-radius: 99px; font: 13px var(--ui); opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; z-index: 60; }
+#aviso.on { opacity: 1; transform: translate(-50%, 0); }
+#marcador-canto { position: fixed; top: 0; right: max(14px, calc((100vw - var(--maxw)) / 2 - 10px)); width: 16px; height: 30px; background: var(--acc); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 76%, 0 100%); opacity: 0; transition: opacity .2s; z-index: 5; pointer-events: none; }
+#marcador-canto.on { opacity: .85; }
+
+/* livros em rolo: as linhas correm em parágrafos, com o número da linha pequeno no ponto onde cada uma começa */
+p.par { margin: 0 0 .9em; text-align: var(--alinha); hyphens: auto; orphans: 2; widows: 2; }
+p.par span.v { min-width: 0; margin: 0 .3em 0 .25em; }
+p.par > span.vs:first-child span.v { margin-left: 0; }
+.lac { color: var(--soft); }
+.vl { font-variant-caps: small-caps; letter-spacing: .02em; }
+.fr { display: block; font: 600 .62em/1.2 var(--ui); letter-spacing: .12em; text-transform: uppercase; color: var(--soft); margin: 1.4em 0 .6em; }
+</style>
+</head>
+<body>
+<div id="cabeca"></div>
+<main id="leitor"><div id="fluxo">
+<section class="cap" id="capa" data-titulo="">
+<div class="capa">
+<h1>Pistis Sophia</h1>
+<p class="sob">Códice Askew · Livros I a IV</p>
+<p class="geez">ⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ</p>
+<p class="sobre">Versão de leitura do rascunho traduzido do copta do Códice Askew (texto digital do Coptic Scriptorium, conferido na imagem da edição de Carl Schmidt), em andamento e ainda sem aprovação. Nomes na forma portuguesa corrente; na primeira vez em cada capítulo, a forma do texto e o copta entre parênteses. Uma frase por linha, com o número da frase da fonte digital. Em cinza, palavras acrescentadas para a frase fechar em português ou supridas pelo editor; o ponto de interrogação pequeno marca dúvida aberta. As notas, as trocas de leitura e as diferenças com o impresso estão na versão de estudo. Toque na margem direita, deslize ou use as setas para virar a página; toque no centro, ou leve o mouse ao alto da tela, para abrir o menu.</p>
+<button class="comecar" id="comecar" type="button">Começar a ler</button>
+</div>
+</section>
+<section class="cap" id="c1" data-titulo="Capítulo 1"><h2 class="titulo"><small>Capítulo</small><span>1</span></h2>
+<p class="vs" id="v1-1" data-ref="1:1" data-rl="Pistis Sophia 1:1"><span class="v">1</span>Ora, aconteceu, depois que Jesus<span class="orig"> (Iesous, ⲓ̅ⲥ̅)</span> se levantou dentre os mortos,</p>
+<p class="vs" id="v1-2" data-ref="1:2" data-rl="Pistis Sophia 1:2"><span class="v">2</span>e ele passou onze anos falando com os seus discípulos</p>
+<p class="vs" id="v1-3" data-ref="1:3" data-rl="Pistis Sophia 1:3"><span class="v">3</span>e ensinando-lhes somente até os lugares da primeira ordenança</p>
+<p class="vs" id="v1-4" data-ref="1:4" data-rl="Pistis Sophia 1:4"><span class="v">4</span>e até os lugares do primeiro mistério,</p>
+<p class="vs" id="v1-5" data-ref="1:5" data-rl="Pistis Sophia 1:5"><span class="v">5</span>este que <span class="a" title="acrescentado ou reconstruído">está</span> no interior do véu que <span class="a" title="acrescentado ou reconstruído">está</span> no interior da primeira ordenança,</p>
+<p class="vs" id="v1-6" data-ref="1:6" data-rl="Pistis Sophia 1:6"><span class="v">6</span>que é o vigésimo quarto mistério, para fora e para baixo,</p>
+<p class="vs" id="v1-7" data-ref="1:7" data-rl="Pistis Sophia 1:7"><span class="v">7</span>estes que existem no segundo espaço do primeiro mistério, que <span class="a" title="acrescentado ou reconstruído">está</span> antes de todo mistério:</p>
+<p class="vs" id="v1-8" data-ref="1:8" data-rl="Pistis Sophia 1:8"><span class="v">8</span>o pai na semelhança de pomba,</p>
+<p class="vs" id="v1-9" data-ref="1:9" data-rl="Pistis Sophia 1:9"><span class="v">9</span>dizendo Jesus aos seus discípulos:</p>
+<p class="vs" id="v1-10" data-ref="1:10" data-rl="Pistis Sophia 1:10"><span class="v">10</span>Foi daquele primeiro mistério que eu saí,</p>
+<p class="vs" id="v1-11" data-ref="1:11" data-rl="Pistis Sophia 1:11"><span class="v">11</span>que é o último mistério, que é o vigésimo quarto;</p>
+<p class="vs" id="v1-12" data-ref="1:12" data-rl="Pistis Sophia 1:12"><span class="v">12</span>e do qual os discípulos não souberam e não compreenderam que há algo no interior daquele mistério.</p>
+<p class="vs" id="v1-13" data-ref="1:13" data-rl="Pistis Sophia 1:13"><span class="v">13</span>Mas pensavam sobre aquele mistério que ele é a cabeça do Todo</p>
+<p class="vs" id="v1-14" data-ref="1:14" data-rl="Pistis Sophia 1:14"><span class="v">14</span>e a cabeça de todos os que existem,</p>
+<p class="vs" id="v1-15" data-ref="1:15" data-rl="Pistis Sophia 1:15"><span class="v">15</span>e pensavam que ele é a consumação de todas as consumações,</p>
+<p class="vs" id="v1-16" data-ref="1:16" data-rl="Pistis Sophia 1:16"><span class="v">16</span>porque Jesus lhes dizia sobre aquele mistério que é ele o que rodeia a primeira ordenança e as cinco marcas, e mais a grande luz,</p>
+<p class="vs" id="v1-17" data-ref="1:17" data-rl="Pistis Sophia 1:17"><span class="v">17</span>e mais os cinco assistentes, e mais todo o tesouro da luz.</p>
+<p class="vs" id="v1-18" data-ref="1:18" data-rl="Pistis Sophia 1:18"><span class="v">18</span>E ainda, Jesus não tinha dito aos seus discípulos toda a extensão de todos os lugares do grande invisível</p>
+<p class="vs" id="v1-19" data-ref="1:19" data-rl="Pistis Sophia 1:19"><span class="v">19</span>e dos três de tríplice poder e dos vinte e quatro invisíveis</p>
+<p class="vs" id="v1-20" data-ref="1:20" data-rl="Pistis Sophia 1:20"><span class="v">20</span>e todos os seus lugares e os seus éons (ⲁⲓⲱⲛ, "eras, mundos") e todas as suas ordens, na maneira em que estão estendidos,</p>
+<p class="vs" id="v1-21" data-ref="1:21" data-rl="Pistis Sophia 1:21"><span class="v">21</span>estes que são as emissões <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> do grande invisível,</p>
+<p class="vs" id="v1-22" data-ref="1:22" data-rl="Pistis Sophia 1:22"><span class="v">22</span>e mais os seus não gerados, e mais os seus autogerados,</p>
+<p class="vs" id="v1-23" data-ref="1:23" data-rl="Pistis Sophia 1:23"><span class="v">23</span>e mais os seus gerados, e mais os seus luminares, e mais os seus sem consorte,</p>
+<p class="vs" id="v1-24" data-ref="1:24" data-rl="Pistis Sophia 1:24"><span class="v">24</span>e mais os seus arcontes (ⲁⲣⲭⲱⲛ, "governantes") e as suas autoridades</p>
+<p class="vs" id="v1-25" data-ref="1:25" data-rl="Pistis Sophia 1:25"><span class="v">25</span>e os seus senhores e os seus arcanjos</p>
+<p class="vs" id="v1-26" data-ref="1:26" data-rl="Pistis Sophia 1:26"><span class="v">26</span>e os seus anjos e os seus decanos e os seus ministros e todas as casas das suas esferas,</p>
+<p class="vs" id="v1-27" data-ref="1:27" data-rl="Pistis Sophia 1:27"><span class="v">27</span>e mais todas as ordens de cada um deles.</p>
+<p class="vs" id="v1-28" data-ref="1:28" data-rl="Pistis Sophia 1:28"><span class="v">28</span>E Jesus não tinha dito aos seus discípulos</p>
+<p class="vs" id="v1-29" data-ref="1:29" data-rl="Pistis Sophia 1:29"><span class="v">29</span>toda a extensão das emissões do tesouro, nem as suas ordens, na maneira em que estão estendidas,</p>
+<p class="vs" id="v1-30" data-ref="1:30" data-rl="Pistis Sophia 1:30"><span class="v">30</span>nem lhes tinha dito os seus salvadores, segundo <span class="a" title="acrescentado ou reconstruído">a</span> ordem de cada um, na maneira em que são,</p>
+<p class="vs" id="v1-31" data-ref="1:31" data-rl="Pistis Sophia 1:31"><span class="v">31</span>nem lhes tinha dito qual guarda é o que <span class="a" title="acrescentado ou reconstruído">está</span> à entrada de cada uma <span class="a" title="acrescentado ou reconstruído">das portas</span> do tesouro da luz,</p>
+<p class="vs" id="v1-32" data-ref="1:32" data-rl="Pistis Sophia 1:32"><span class="v">32</span>nem lhes tinha dito o lugar d<span class="a" title="acrescentado ou reconstruído">o</span> salvador gêmeo,</p>
+<p class="vs" id="v1-33" data-ref="1:33" data-rl="Pistis Sophia 1:33"><span class="v">33</span>que é o menino do menino.</p>
+<p class="vs" id="v1-34" data-ref="1:34" data-rl="Pistis Sophia 1:34"><span class="v">34</span>E não lhes tinha dito o lugar dos três améns, em que lugar estão estendidos.</p>
+<p class="vs" id="v1-35" data-ref="1:35" data-rl="Pistis Sophia 1:35"><span class="v">35</span>E não lhes tinha dito em que lugar estão estendidas as cinco árvores,</p>
+<p class="vs" id="v1-36" data-ref="1:36" data-rl="Pistis Sophia 1:36"><span class="v">36</span>nem os outros sete améns, que são as sete vozes, qual é o lugar deles, segundo a maneira em que estão estendidos.</p>
+<p class="vs" id="v1-37" data-ref="1:37" data-rl="Pistis Sophia 1:37"><span class="v">37</span>E Jesus não tinha dito aos seus discípulos de que tipo são os cinco assistentes, ou em que lugar foram trazidos,</p>
+<p class="vs" id="v1-38" data-ref="1:38" data-rl="Pistis Sophia 1:38"><span class="v">38</span>nem lhes tinha dito de que maneira a grande luz se estendeu, ou em que lugar foi trazida,</p>
+<p class="vs" id="v1-39" data-ref="1:39" data-rl="Pistis Sophia 1:39"><span class="v">39</span>nem lhes tinha dito as cinco marcas,</p>
+<p class="vs" id="v1-40" data-ref="1:40" data-rl="Pistis Sophia 1:40"><span class="v">40</span>nem, sobre a primeira ordenança, em que lugar foram trazidas.</p>
+<p class="vs" id="v1-41" data-ref="1:41" data-rl="Pistis Sophia 1:41"><span class="v">41</span>Mas simplesmente falava com eles somente, ensinando-lhes que existem;</p>
+<p class="vs" id="v1-42" data-ref="1:42" data-rl="Pistis Sophia 1:42"><span class="v">42</span>mas a extensão deles e a ordem dos seus lugares, não a tinha dito a eles segundo a maneira em que existem.</p>
+<p class="vs" id="v1-43" data-ref="1:43" data-rl="Pistis Sophia 1:43"><span class="v">43</span>Por causa disto mesmo não souberam que existe outro lugar no interior daquele mistério.</p>
+<p class="vs" id="v1-44" data-ref="1:44" data-rl="Pistis Sophia 1:44"><span class="v">44</span>E não tinha dito aos seus discípulos: De que <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> lugar eu saí, até eu entrar naquele mistério, até eu proceder dele.</p>
+<p class="vs" id="v1-45" data-ref="1:45" data-rl="Pistis Sophia 1:45"><span class="v">45</span>Mas costumava dizer-lhes, ensinando-lhes: Foi daquele mistério que eu saí.</p>
+<p class="vs" id="v1-46" data-ref="1:46" data-rl="Pistis Sophia 1:46"><span class="v">46</span>Por causa disto, pois, pensavam sobre aquele mistério que ele é a consumação de todas as consumações,</p>
+<p class="vs" id="v1-47" data-ref="1:47" data-rl="Pistis Sophia 1:47"><span class="v">47</span>e que ele é a cabeça do Todo,</p>
+<p class="vs" id="v1-48" data-ref="1:48" data-rl="Pistis Sophia 1:48"><span class="v">48</span>e que ele é <span class="a" title="acrescentado ou reconstruído">a</span> plenitude toda,</p>
+<p class="vs" id="v1-49" data-ref="1:49" data-rl="Pistis Sophia 1:49"><span class="v">49</span>visto que Jesus costumava dizer aos seus discípulos: Aquele mistério, é ele o que rodeia os Todos,</p>
+<p class="vs" id="v1-50" data-ref="1:50" data-rl="Pistis Sophia 1:50"><span class="v">50</span>todos os que eu vos disse desde o dia em que me encontrei convosco até o dia de hoje.</p>
+<p class="vs" id="v1-51" data-ref="1:51" data-rl="Pistis Sophia 1:51"><span class="v">51</span>Por causa disto, pois, os discípulos pensavam que não existe nada no interior daquele mistério.</p>
+</section>
+<section class="cap" id="c2" data-titulo="Capítulo 2"><h2 class="titulo"><small>Capítulo</small><span>2</span></h2>
+<p class="vs" id="v2-1" data-ref="2:1" data-rl="Pistis Sophia 2:1"><span class="v">1</span>Aconteceu, pois, estando os discípulos sentados uns com os outros sobre o monte das Oliveiras, dizendo estas palavras e alegrando-se em uma grande alegria e exultando muito,</p>
+<p class="vs" id="v2-2" data-ref="2:2" data-rl="Pistis Sophia 2:2"><span class="v">2</span>e dizendo uns aos outros: Nós <span class="a" title="acrescentado ou reconstruído">somos</span> bem-aventurados, nós, mais do que todos os homens que <span class="a" title="acrescentado ou reconstruído">estão</span> sobre a terra,</p>
+<p class="vs" id="v2-3" data-ref="2:3" data-rl="Pistis Sophia 2:3"><span class="v">3</span>porque o salvador nos revelou estas <span class="a" title="acrescentado ou reconstruído">coisas</span>,</p>
+<p class="vs" id="v2-4" data-ref="2:4" data-rl="Pistis Sophia 2:4"><span class="v">4</span>e recebemos a plenitude e a consumação toda.</p>
+<p class="vs" id="v2-5" data-ref="2:5" data-rl="Pistis Sophia 2:5"><span class="v">5</span>Estas <span class="a" title="acrescentado ou reconstruído">coisas</span>, diziam-nas uns aos outros, estando Jesus<span class="orig"> (Iesous, ⲓ̅ⲥ̅)</span> sentado, afastado deles um pouco.</p>
+<p class="vs" id="v2-6" data-ref="2:6" data-rl="Pistis Sophia 2:6"><span class="v">6</span>Ora, aconteceu, no quinze da lua do mês de Tobe (ⲧⲱⲃⲉ, quinto mês do ano copta),</p>
+<p class="vs" id="v2-7" data-ref="2:7" data-rl="Pistis Sophia 2:7"><span class="v">7</span>que é o dia em que a lua costuma consumar-se,</p>
+<p class="vs" id="v2-8" data-ref="2:8" data-rl="Pistis Sophia 2:8"><span class="v">8</span>naquele dia, pois, quando o sol saiu da sua base,</p>
+<p class="vs" id="v2-9" data-ref="2:9" data-rl="Pistis Sophia 2:9"><span class="v">9</span>saiu depois dele um grande poder de luz, luzindo muito, muito,</p>
+<p class="vs" id="v2-10" data-ref="2:10" data-rl="Pistis Sophia 2:10"><span class="v">10</span>não havendo medida para a luz que ele é,</p>
+<p class="vs" id="v2-11" data-ref="2:11" data-rl="Pistis Sophia 2:11"><span class="v">11</span>pois foi da luz das luzes que ele saiu,</p>
+<p class="vs" id="v2-12" data-ref="2:12" data-rl="Pistis Sophia 2:12"><span class="v">12</span>e foi do último mistério que ele saiu,</p>
+<p class="vs" id="v2-13" data-ref="2:13" data-rl="Pistis Sophia 2:13"><span class="v">13</span>que é o vigésimo quarto mistério, desde dentro até fora,</p>
+<p class="vs" id="v2-14" data-ref="2:14" data-rl="Pistis Sophia 2:14"><span class="v">14</span>estes que existem nas ordens do segundo espaço do primeiro mistério.</p>
+<p class="vs" id="v2-15" data-ref="2:15" data-rl="Pistis Sophia 2:15"><span class="v">15</span>Ora, ela, aquela força de luz, veio sobre Jesus e o rodeou todo,</p>
+<p class="vs" id="v2-16" data-ref="2:16" data-rl="Pistis Sophia 2:16"><span class="v">16</span>estando ele sentado, afastado dos seus discípulos,</p>
+<p class="vs" id="v2-17" data-ref="2:17" data-rl="Pistis Sophia 2:17"><span class="v">17</span>e ele tinha luzido muito, muito,</p>
+<p class="vs" id="v2-18" data-ref="2:18" data-rl="Pistis Sophia 2:18"><span class="v">18</span>não havendo medida para a luz que ele era.</p>
+<p class="vs" id="v2-19" data-ref="2:19" data-rl="Pistis Sophia 2:19"><span class="v">19</span>E os discípulos não tinham visto Jesus em razão da grande luz em que ele existia, ou que ele era,</p>
+<p class="vs" id="v2-20" data-ref="2:20" data-rl="Pistis Sophia 2:20"><span class="v">20</span>pois os seus olhos tinham escurecido em razão da grande luz em que ele existia.</p>
+<p class="vs" id="v2-21" data-ref="2:21" data-rl="Pistis Sophia 2:21"><span class="v">21</span>Mas viam somente a luz, lançando para fora muitos raios de luz.</p>
+<p class="vs" id="v2-22" data-ref="2:22" data-rl="Pistis Sophia 2:22"><span class="v">22</span>E os raios de luz não eram iguais uns com os outros,</p>
+<p class="vs" id="v2-23" data-ref="2:23" data-rl="Pistis Sophia 2:23"><span class="v">23</span>e a luz era de várias espécies</p>
+<p class="vs" id="v2-24" data-ref="2:24" data-rl="Pistis Sophia 2:24"><span class="v">24</span>e era de vários tipos, desde baixo para cima,</p>
+<p class="vs" id="v2-25" data-ref="2:25" data-rl="Pistis Sophia 2:25"><span class="v">25</span>sendo um mais excelente do que outro muitas vezes, em uma grande glória de luz sem medida.</p>
+<p class="vs" id="v2-26" data-ref="2:26" data-rl="Pistis Sophia 2:26"><span class="v">26</span>Alcançava desde a parte de baixo da terra até os céus.</p>
+<p class="vs" id="v2-27" data-ref="2:27" data-rl="Pistis Sophia 2:27"><span class="v">27</span>E quando os discípulos viram aquela luz, ficaram em um grande medo e em uma grande perturbação.</p>
+</section>
+<section class="cap" id="c3" data-titulo="Capítulo 3"><h2 class="titulo"><small>Capítulo</small><span>3</span></h2>
+<p class="vs" id="v3-1" data-ref="3:1" data-rl="Pistis Sophia 3:1"><span class="v">1</span>Aconteceu, pois, quando aquela força de luz veio sobre Jesus<span class="orig"> (Iesous, ⲓ̅ⲥ̅)</span>, ela o rodeou todo, pouco a pouco.</p>
+<p class="vs" id="v3-2" data-ref="3:2" data-rl="Pistis Sophia 3:2"><span class="v">2</span>Então Jesus se elevou, ou voou, para a altura, tendo luzido muito, muito, em luz, não havendo medida para ela.</p>
+<p class="vs" id="v3-3" data-ref="3:3" data-rl="Pistis Sophia 3:3"><span class="v">3</span>E os discípulos olhavam atrás dele, não falando nenhum deles,</p>
+<p class="vs" id="v3-4" data-ref="3:4" data-rl="Pistis Sophia 3:4"><span class="v">4</span>até ele subir ao céu.</p>
+<p class="vs" id="v3-5" data-ref="3:5" data-rl="Pistis Sophia 3:5"><span class="v">5</span>Mas estavam todos em um grande silêncio.</p>
+<p class="vs" id="v3-6" data-ref="3:6" data-rl="Pistis Sophia 3:6"><span class="v">6</span>Estas <span class="a" title="acrescentado ou reconstruído">coisas</span>, pois, foi no quinze da lua que aconteceram,</p>
+<p class="vs" id="v3-7" data-ref="3:7" data-rl="Pistis Sophia 3:7"><span class="v">7</span>o dia em que ela costuma consumar-se, do mês de Tobe (ⲧⲱⲃⲉ, quinto mês do ano copta).</p>
+<p class="vs" id="v3-8" data-ref="3:8" data-rl="Pistis Sophia 3:8"><span class="v">8</span>Aconteceu, pois, quando Jesus subiu ao céu, depois de três horas, ficaram perturbadas todas as forças dos céus e agitaram-se todas, umas junto das outras,</p>
+<p class="vs" id="v3-9" data-ref="3:9" data-rl="Pistis Sophia 3:9"><span class="v">9</span>elas e todos os seus éons (ⲁⲓⲱⲛ, "eras, mundos") e todos os seus lugares e mais todas as suas ordens, e a terra toda se moveu com todos os que habitam sobre ela.</p>
+<p class="vs" id="v3-10" data-ref="3:10" data-rl="Pistis Sophia 3:10"><span class="v">10</span>E ficaram perturbados todos os homens que <span class="a" title="acrescentado ou reconstruído">estão</span> no mundo, e os discípulos também, e todos pensavam que talvez vão enrolar o mundo.</p>
+<p class="vs" id="v3-11" data-ref="3:11" data-rl="Pistis Sophia 3:11"><span class="v">11</span>E não tinham cessado todas as forças que <span class="a" title="acrescentado ou reconstruído">estão</span> nos céus de estar perturbadas, elas e o mundo todo, e todos se moviam uns sobre os outros, desde a terceira hora do quinze da lua de Tobe até a nona hora do dia seguinte.</p>
+<p class="vs" id="v3-12" data-ref="3:12" data-rl="Pistis Sophia 3:12"><span class="v">12</span>E todos os anjos e os seus arcanjos e mais todas as forças da altura, todos cantavam hinos ao interior dos interiores,</p>
+<p class="vs" id="v3-13" data-ref="3:13" data-rl="Pistis Sophia 3:13"><span class="v">13</span>de modo que o mundo todo ouvia o som deles, não tendo eles cessado até a nona hora do dia seguinte.</p>
+</section>
+<section class="cap" id="c4" data-titulo="Capítulo 4"><h2 class="titulo"><small>Capítulo</small><span>4</span></h2>
+<p class="vs" id="v4-1" data-ref="4:1" data-rl="Pistis Sophia 4:1"><span class="v">1</span>Ora, os discípulos estavam sentados uns junto dos outros, estando com medo,</p>
+<p class="vs" id="v4-2" data-ref="4:2" data-rl="Pistis Sophia 4:2"><span class="v">2</span>e tinham ficado perturbados muito, muito.</p>
+<p class="vs" id="v4-3" data-ref="4:3" data-rl="Pistis Sophia 4:3"><span class="v">3</span>Ora, tinham medo por causa do grande terremoto que havia, e choravam uns com os outros, dizendo: O que é, porventura, o que acontecerá?</p>
+<p class="vs" id="v4-4" data-ref="4:4" data-rl="Pistis Sophia 4:4"><span class="v">4</span>Talvez o salvador vá dissolver todos os lugares.</p>
+<p class="vs" id="v4-5" data-ref="4:5" data-rl="Pistis Sophia 4:5"><span class="v">5</span>Estas <span class="a" title="acrescentado ou reconstruído">coisas</span>, pois, dizendo-as eles, chorando uns para os outros,</p>
+<p class="vs" id="v4-6" data-ref="4:6" data-rl="Pistis Sophia 4:6"><span class="v">6</span>no momento da nona hora do dia seguinte os céus se abriram, e viram Jesus<span class="orig"> (Iesous, ⲓ̅ⲥ̅)</span> vindo para baixo, luzindo muito, muito,</p>
+<p class="vs" id="v4-7" data-ref="4:7" data-rl="Pistis Sophia 4:7"><span class="v">7</span>não havendo medida para a sua luz, em que ele existe.</p>
+<p class="vs" id="v4-8" data-ref="4:8" data-rl="Pistis Sophia 4:8"><span class="v">8</span>Pois luzia mais do que <span class="a" title="acrescentado ou reconstruído">n</span>o momento em que subiu aos céus,</p>
+<p class="vs" id="v4-9" data-ref="4:9" data-rl="Pistis Sophia 4:9"><span class="v">9</span>de modo que não era possível a homem d<span class="a" title="acrescentado ou reconstruído">o</span> mundo falar da luz que ele era.</p>
+<p class="vs" id="v4-10" data-ref="4:10" data-rl="Pistis Sophia 4:10"><span class="v">10</span>E lançava para fora raios de luz grandemente, grandemente, não havendo medida para os seus raios.</p>
+<p class="vs" id="v4-11" data-ref="4:11" data-rl="Pistis Sophia 4:11"><span class="v">11</span>E a sua luz não era igual consigo mesma,</p>
+<p class="vs" id="v4-12" data-ref="4:12" data-rl="Pistis Sophia 4:12"><span class="v">12</span>mas era de várias espécies e era de vários tipos, superando alguns aos outros muitas vezes.</p>
+<p class="vs" id="v4-13" data-ref="4:13" data-rl="Pistis Sophia 4:13"><span class="v">13</span>E a luz toda estava junta.</p>
+<p class="vs" id="v4-14" data-ref="4:14" data-rl="Pistis Sophia 4:14"><span class="v">14</span>Era de três maneiras, e uma superava a outra muitas vezes.</p>
+<p class="vs" id="v4-15" data-ref="4:15" data-rl="Pistis Sophia 4:15"><span class="v">15</span>A segunda, que <span class="a" title="acrescentado ou reconstruído">está</span> no meio, superava a primeira, que <span class="a" title="acrescentado ou reconstruído">está</span> embaixo, e a terceira, que <span class="a" title="acrescentado ou reconstruído">está</span> acima de todas elas, superava as duas que <span class="a" title="acrescentado ou reconstruído">estão</span> na parte de baixo.</p>
+<p class="vs" id="v4-16" data-ref="4:16" data-rl="Pistis Sophia 4:16"><span class="v">16</span>E o primeiro arremesso <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> jaz, <span class="a" title="acrescentado ou reconstruído">o</span> que <span class="a" title="acrescentado ou reconstruído">está</span> abaixo de todas elas,</p>
+<p class="vs" id="v4-17" data-ref="4:17" data-rl="Pistis Sophia 4:17"><span class="v">17</span>sendo ele da semelhança da luz, a que veio sobre Jesus, não tendo ele ainda subido aos céus, e sendo igual a ela somente na sua luz.</p>
+<p class="vs" id="v4-18" data-ref="4:18" data-rl="Pistis Sophia 4:18"><span class="v">18</span>E as três maneiras de luz eram de várias espécies de luz e eram de vários tipos, superando algumas a outras muitas vezes.</p>
+</section>
+<section class="cap" id="c5" data-titulo="Capítulo 5"><h2 class="titulo"><small>Capítulo</small><span>5</span></h2>
+<p class="vs" id="v5-1" data-ref="5:1" data-rl="Pistis Sophia 5:1"><span class="v">1</span>Ora, aconteceu, quando os discípulos viram estas <span class="a" title="acrescentado ou reconstruído">coisas</span>, tiveram medo grandemente e ficaram perturbados.</p>
+<p class="vs" id="v5-2" data-ref="5:2" data-rl="Pistis Sophia 5:2"><span class="v">2</span>Jesus<span class="orig"> (Iesous, ⲓ̅ⲥ̅)</span>, pois, o misericordioso e o doce de coração, quando viu os seus discípulos, que eles ficaram perturbados em uma grande perturbação, falou com eles, dizendo: Sede firmes de coração; sou eu; não tenhais medo.</p>
+</section>
+<section class="cap" id="c6" data-titulo="Capítulo 6"><h2 class="titulo"><small>Capítulo</small><span>6</span></h2>
+<p class="vs" id="v6-1" data-ref="6:1" data-rl="Pistis Sophia 6:1"><span class="v">1</span>Aconteceu, pois, quando os discípulos ouviram esta palavra, disseram: Senhor, se és tu, puxa para ti a tua luz de glória, para que possamos ficar de pé.</p>
+<p class="vs" id="v6-2" data-ref="6:2" data-rl="Pistis Sophia 6:2"><span class="v">2</span>Com efeito, os nossos olhos escureceram e ficamos perturbados, e ainda ficou perturbado o mundo todo em razão da grande luz que existe em ti.</p>
+<p class="vs" id="v6-3" data-ref="6:3" data-rl="Pistis Sophia 6:3"><span class="v">3</span>Então Jesus<span class="orig"> (Iesous, ⲓ̅ⲥ̅)</span> puxou para si a glória da sua luz.</p>
+<p class="vs" id="v6-4" data-ref="6:4" data-rl="Pistis Sophia 6:4"><span class="v">4</span>E quando isto aconteceu, todos os discípulos ficaram firmes de coração, vieram aos pés de Jesus, prostraram-se todos de uma vez, adoraram-no, alegrando-se em uma grande alegria.</p>
+<p class="vs" id="v6-5" data-ref="6:5" data-rl="Pistis Sophia 6:5"><span class="v">5</span>Disseram-lhe: Rabi (ϩⲣⲁⲃⲃⲉⲓ, "mestre"), para onde foi que foste? Ou o que é o teu serviço em que foste? Ou o que são, por sua vez, todas estas perturbações e todos estes terremotos que aconteceram?</p>
+<p class="vs" id="v6-6" data-ref="6:6" data-rl="Pistis Sophia 6:6"><span class="v">6</span>Então disse-lhes Jesus, o misericordioso: Alegrai-vos e exultai desde este momento, porque fui até os lugares dos quais saí.</p>
+<p class="vs" id="v6-7" data-ref="6:7" data-rl="Pistis Sophia 6:7"><span class="v">7</span>Desde hoje em diante, pois, falarei convosco com franqueza, desde o princípio da verdade até a sua consumação.</p>
+<p class="vs" id="v6-8" data-ref="6:8" data-rl="Pistis Sophia 6:8"><span class="v">8</span>E falarei convosco face a face, sem parábola.</p>
+<p class="vs" id="v6-9" data-ref="6:9" data-rl="Pistis Sophia 6:9"><span class="v">9</span>Não esconderei de vós nada, desde este momento, das <span class="a" title="acrescentado ou reconstruído">coisas</span> da altura e <span class="a" title="acrescentado ou reconstruído">d</span>as <span class="a" title="acrescentado ou reconstruído">coisas</span> do lugar da verdade.</p>
+<p class="vs" id="v6-10" data-ref="6:10" data-rl="Pistis Sophia 6:10"><span class="v">10</span>Pois deram-me autoridade, por meio do inefável e por meio do primeiro mistério de todos os mistérios, para eu falar convosco desde o princípio até a plenitude, e desde dentro até fora, e desde fora até dentro. Ouvi, pois, e eu vos direi toda coisa.</p>
+<p class="vs" id="v6-11" data-ref="6:11" data-rl="Pistis Sophia 6:11"><span class="v">11</span>Aconteceu, estando eu sentado, afastado de vós um pouco, sobre o monte das Oliveiras, pensando sobre as ordens do serviço por causa do qual me mandaram, que ele se consumou e ainda não me enviou a minha vestimenta o último mistério, que é o vigésimo quarto mistério, desde dentro até fora,</p>
+<p class="vs" id="v6-12" data-ref="6:12" data-rl="Pistis Sophia 6:12"><span class="v">12</span>estes que existem no segundo espaço do primeiro mistério, na ordem daquele espaço. Aconteceu, pois, quando eu soube que se consumou a ordem do serviço por causa do qual vim, e não me tendo ainda aquele mistério enviado a minha vestimenta, esta que deixei nele até se consumar o seu tempo,</p>
+<p class="vs" id="v6-13" data-ref="6:13" data-rl="Pistis Sophia 6:13"><span class="v">13</span>estas <span class="a" title="acrescentado ou reconstruído">coisas</span>, pois, pensando eu sobre elas, estando sentado sobre o monte das Oliveiras, afastado de vós um pouco,</p>
+</section>
+<section class="cap" id="c7" data-titulo="Capítulo 7"><h2 class="titulo"><small>Capítulo</small><span>7</span></h2>
+<p class="vs" id="v7-1" data-ref="7:1" data-rl="Pistis Sophia 7:1"><span class="v">1</span>aconteceu, vindo o sol para cima nos lugares do nascente; depois disso, pois, por meio do primeiro mistério, este que existia desde o início, este por causa do qual o Todo veio a existir, este do qual eu também saí agora, não naquele tempo em que ainda não me tinham crucificado, mas agora,</p>
+<p class="vs" id="v7-2" data-ref="7:2" data-rl="Pistis Sophia 7:2"><span class="v">2</span>aconteceu, por meio do comando daquele mistério, enviou-me a minha vestimenta de luz, esta que ele me deu desde o início, esta que deixei no último mistério, que é o vigésimo quarto mistério, desde dentro para fora, estes que existem nas ordens do segundo espaço do primeiro mistério.</p>
+<p class="vs" id="v7-3" data-ref="7:3" data-rl="Pistis Sophia 7:3"><span class="v">3</span>Aquela vestimenta <span class="a" title="acrescentado ou reconstruído">de</span> luz, pois, fui eu que a deixei no último mistério até se consumar o tempo de eu a vestir e eu começar a falar com a raça da humanidade, e eu lhes revelar todas <span class="a" title="acrescentado ou reconstruído">as coisas</span> desde o princípio da verdade até a sua consumação, e eu falar com eles desde o interior dos interiores até o exterior dos exteriores, e desde o exterior dos exteriores até o interior dos interiores.</p>
+<p class="vs" id="v7-4" data-ref="7:4" data-rl="Pistis Sophia 7:4"><span class="v">4</span>Alegrai-vos, pois, exultai, e alegrai-vos mais ainda, porque sois vós aqueles a quem foi dado que eu fale convosco primeiro, desde o princípio da verdade até a sua consumação.</p>
+<p class="vs" id="v7-5" data-ref="7:5" data-rl="Pistis Sophia 7:5"><span class="v">5</span>Por causa disto mesmo vos escolhi desde o início por meio do primeiro mistério. Alegrai-vos, pois, e exultai, porque, quando vim, vindo para fora, para o mundo, trouxe comigo doze forças desde o início, segundo a maneira em que vos disse desde o início,</p>
+<p class="vs" id="v7-6" data-ref="7:6" data-rl="Pistis Sophia 7:6"><span class="v">6</span>que recebi d<span class="a" title="acrescentado ou reconstruído">os</span> doze salvadores do tesouro de luz, segundo o comando do primeiro mistério.</p>
+<p class="vs" id="v7-7" data-ref="7:7" data-rl="Pistis Sophia 7:7"><span class="v">7</span>Estas, pois, lancei-as no ventre da vossa mãe, vindo eu ao mundo; são estas que <span class="a" title="acrescentado ou reconstruído">estão</span> no vosso corpo hoje.</p>
+<p class="vs" id="v7-8" data-ref="7:8" data-rl="Pistis Sophia 7:8"><span class="v">8</span>Pois foi a vós, mais do que ao mundo todo, que deram estas forças, porque sois vós os que salvareis o mundo todo, e para que possais suportar a ameaça dos arcontes (ⲁⲣⲭⲱⲛ, "governantes") do mundo, e mais as fadigas do mundo, e mais os seus perigos, e mais todas as suas perseguições, que os arcontes da altura trarão sobre vós.</p>
+<p class="vs" id="v7-9" data-ref="7:9" data-rl="Pistis Sophia 7:9"><span class="v">9</span>Pois eu vos disse muitas vezes que a força que existe em vós, foi dos doze salvadores que a trouxe, estes que existem no tesouro da luz.</p>
+<p class="vs" id="v7-10" data-ref="7:10" data-rl="Pistis Sophia 7:10"><span class="v">10</span>Por causa disto mesmo vos disse desde o início que vós não sois do mundo, este do qual eu também não sou.</p>
+<p class="vs" id="v7-11" data-ref="7:11" data-rl="Pistis Sophia 7:11"><span class="v">11</span>Pois todo homem que <span class="a" title="acrescentado ou reconstruído">está</span> no mundo, foi da força dos arcontes dos éons (ⲁⲓⲱⲛ, "eras, mundos") que recebeu alma.</p>
+<p class="vs" id="v7-12" data-ref="7:12" data-rl="Pistis Sophia 7:12"><span class="v">12</span>Ora, a força que existe em vós é de mim.</p>
+<p class="vs" id="v7-13" data-ref="7:13" data-rl="Pistis Sophia 7:13"><span class="v">13</span>Ora, vós, é à altura que a vossa alma pertence.</p>
+<p class="vs" id="v7-14" data-ref="7:14" data-rl="Pistis Sophia 7:14"><span class="v">14</span>Foram doze forças d<span class="a" title="acrescentado ou reconstruído">os</span> doze salvadores do tesouro da luz que eu trouxe, tendo-as tomado da parte da minha força, a que receberam primeiro.</p>
+<p class="vs" id="v7-15" data-ref="7:15" data-rl="Pistis Sophia 7:15"><span class="v">15</span>E quando vim, vindo ao mundo, vim ao meio dos arcontes da esfera.</p>
+<p class="vs" id="v7-16" data-ref="7:16" data-rl="Pistis Sophia 7:16"><span class="v">16</span>Tomei a semelhança de Gabriel<span class="orig"> (ⲅⲁⲃⲣⲓⲏⲗ)</span>, o anjo dos éons, e não me reconheceram os arcontes dos éons,</p>
+<p class="vs" id="v7-17" data-ref="7:17" data-rl="Pistis Sophia 7:17"><span class="v">17</span>mas pensavam que eu sou Gabriel, o anjo.</p>
+<p class="vs" id="v7-18" data-ref="7:18" data-rl="Pistis Sophia 7:18"><span class="v">18</span>Aconteceu, pois, quando vim ao meio dos arcontes dos éons, olhei para baixo, para o mundo da humanidade, por meio do comando do primeiro mistério.</p>
+<p class="vs" id="v7-19" data-ref="7:19" data-rl="Pistis Sophia 7:19"><span class="v">19</span>Encontrei Isabel<span class="orig"> (Elisabet, ⲉⲗⲓⲥⲁⲃⲉⲧ)</span>, a mãe de João<span class="orig"> (Iohannes, ⲓ̈ⲱϩⲁⲛⲛⲏⲥ)</span>, o Batista, antes de ela o ter concebido; semeei uma força para dentro dela, esta que recebi do pequeno Iao<span class="orig"> (ⲓ̈ⲁⲱ̅)</span>, o bom, o que <span class="a" title="acrescentado ou reconstruído">está</span> no meio, para que ele possa proclamar antes de nós</p>
+<p class="vs" id="v7-20" data-ref="7:20" data-rl="Pistis Sophia 7:20"><span class="v">20</span>e preparar o meu caminho e batizar em uma água de perdoar pecado. Aquela força, pois, é ela que existe no corpo de João.</p>
+<p class="vs" id="v7-21" data-ref="7:21" data-rl="Pistis Sophia 7:21"><span class="v">21</span>E ainda, em lugar da alma dos arcontes, que lhe cabia receber,</p>
+<p class="vs" id="v7-22" data-ref="7:22" data-rl="Pistis Sophia 7:22"><span class="v">22</span>encontrei a alma de Elias<span class="orig"> (Helias, ϩⲏⲗⲓⲁⲥ)</span>, o profeta, nos éons da esfera; e tomei-o para dentro, e tomei ainda a sua alma, trouxe-a à virgem da luz, e ela a deu aos seus recebedores; trouxeram-na à esfera dos arcontes, e lançaram-na para dentro do ventre de Isabel.</p>
+<p class="vs" id="v7-23" data-ref="7:23" data-rl="Pistis Sophia 7:23"><span class="v">23</span>Ora, a força do pequeno Iao, o do meio, e a alma de Elias, o profeta, são elas que <span class="a" title="acrescentado ou reconstruído">estão</span> atadas no corpo de João, o Batista.</p>
+<p class="vs" id="v7-24" data-ref="7:24" data-rl="Pistis Sophia 7:24"><span class="v">24</span>Por causa disto, pois, duvidastes naquele tempo, quando eu vos disse que João disse: Eu não sou o Cristo<span class="orig"> (Christos, ⲭ̅ⲥ̅)</span>; e me dissestes: Está escrito na escritura: Quando o Cristo vier, vindo ele, Elias vem antes dele e prepara o seu caminho.</p>
+<p class="vs" id="v7-25" data-ref="7:25" data-rl="Pistis Sophia 7:25"><span class="v">25</span>Ora, eu, quando me dissestes estas <span class="a" title="acrescentado ou reconstruído">coisas</span>, eu vos disse: Veio, de fato, Elias, e preparou toda coisa, segundo a maneira em que está escrito, e fizeram com ele na maneira que quiseram.</p>
+<p class="vs" id="v7-26" data-ref="7:26" data-rl="Pistis Sophia 7:26"><span class="v">26</span>E quando eu soube que não compreendestes que foi sobre a alma de Elias, que <span class="a" title="acrescentado ou reconstruído">está</span> atada em João, o Batista, que eu vos disse,</p>
+<p class="vs" id="v7-27" data-ref="7:27" data-rl="Pistis Sophia 7:27"><span class="v">27</span>respondi-vos na palavra, com franqueza, face a face: Se quereis receber João, o Batista, ele é Elias, aquele que eu disse que vem.</p>
+</section>
+<section class="cap" id="c8" data-titulo="Capítulo 8"><h2 class="titulo"><small>Capítulo</small><span>8</span></h2>
+<p class="vs" id="v8-1" data-ref="8:1" data-rl="Pistis Sophia 8:1"><span class="v">1</span>Continuou ainda Jesus<span class="orig"> (Iesous, ⲓ̅ⲥ̅)</span> na palavra; disse: Aconteceu, pois, depois destas <span class="a" title="acrescentado ou reconstruído">coisas</span>, por meio do comando do primeiro mistério,</p>
+<p class="vs" id="v8-2" data-ref="8:2" data-rl="Pistis Sophia 8:2"><span class="v">2</span>olhei ainda para baixo, sobre o mundo da humanidade; encontrei Maria<span class="orig"> (ⲙⲁⲣⲓⲁ)</span>, esta a quem costumam chamar minha mãe, segundo o corpo da matéria. Falei ainda com ela segundo o tipo de Gabriel<span class="orig"> (ⲅⲁⲃⲣⲓⲏⲗ)</span>; e quando ela se voltou para a altura, para mim, lancei para dentro dela a primeira força, a que recebi de Barbelo<span class="orig"> (ⲃⲁⲣⲃⲏⲗⲱ)</span>, que é o corpo de que me revesti na altura; e em lugar da alma,</p>
+<p class="vs" id="v8-3" data-ref="8:3" data-rl="Pistis Sophia 8:3"><span class="v">3</span>lancei para dentro dela a força, a que recebi do grande Sabaoth<span class="orig"> (ⲥⲁⲃⲁⲱⲑ)</span>, o bom, este que existe no lugar da direita. E as doze forças dos doze salvadores do tesouro da luz, as que recebi dos doze servidores que <span class="a" title="acrescentado ou reconstruído">estão</span> no meio, lancei-as na esfera dos arcontes (ⲁⲣⲭⲱⲛ, "governantes"). E os decanos dos arcontes e os seus ministros</p>
+<p class="vs" id="v8-4" data-ref="8:4" data-rl="Pistis Sophia 8:4"><span class="v">4</span>pensavam que são almas dos arcontes; e trouxeram-nas os ministros; atei-as no corpo da vossa mãe. E quando o vosso tempo se consumou, geraram-vos no mundo, não havendo alma dos arcontes em vós. E recebestes a vossa parte da força, esta que para dentro da mistura soprou o último assistente, esta que <span class="a" title="acrescentado ou reconstruído">está</span> misturada com todos os invisíveis e todos os arcontes e todos os éons (ⲁⲓⲱⲛ, "eras, mundos");</p>
+<p class="vs" id="v8-5" data-ref="8:5" data-rl="Pistis Sophia 8:5"><span class="v">5</span>uma vez por todas, simplesmente, ela está misturada no mundo da destruição, que é a mistura; esta que trouxe de mim desde o início, lancei-a para dentro da primeira ordenança; e a primeira ordenança lançou uma parte dela para dentro da grande luz; e a grande luz lançou uma parte do que recebeu para dentro dos cinco assistentes; e o último assistente tomou uma parte do que recebeu, lançou-a para dentro da mistura; e ela veio a existir em todos os que existem na mistura, segundo a maneira em que acabei de vos dizer.</p>
+<p class="vs" id="v8-6" data-ref="8:6" data-rl="Pistis Sophia 8:6"><span class="v">6</span>Estas <span class="a" title="acrescentado ou reconstruído">coisas</span>, pois, dizia-as Jesus aos seus discípulos sobre o monte das Oliveiras. Continuou, pois, ainda Jesus na palavra com os seus discípulos: Alegrai-vos e exultai e acrescentai alegria à vossa alegria, porque se consumaram os tempos de eu vestir a minha vestimenta, esta que estava preparada para mim desde o início,</p>
+<p class="vs" id="v8-7" data-ref="8:7" data-rl="Pistis Sophia 8:7"><span class="v">7</span>esta que deixei no último mistério até o tempo da sua consumação.</p>
+<p class="vs" id="v8-8" data-ref="8:8" data-rl="Pistis Sophia 8:8"><span class="v">8</span>Ora, o tempo da sua consumação é o tempo em que comandarão, por meio do primeiro mistério, que eu fale convosco desde o princípio da verdade até a sua consumação, e desde o interior dos interiores, porque é por meio de vós que o mundo será salvo. Alegrai-vos, pois, e exultai, porque sois bem-aventurados, mais do que todos os homens que <span class="a" title="acrescentado ou reconstruído">estão</span> sobre a terra, porque sois vós os que salvareis o mundo todo.</p>
+</section>
+<section class="cap" id="c9" data-titulo="Capítulo 9"><h2 class="titulo"><small>Capítulo</small><span>9</span></h2>
+<p class="vs" id="v9-1" data-ref="9:1" data-rl="Pistis Sophia 9:1"><span class="v">1</span>Aconteceu, pois, quando Jesus<span class="orig"> (Iesous, ⲓ̅ⲥ̅)</span> acabou de dizer estas palavras aos seus discípulos, continuou ainda na palavra; disse-lhes: Eis, pois, que me revesti da minha vestimenta, e deram-me toda autoridade por meio do primeiro mistério. Ainda é mais um pouco de tempo, e eu vos direi o mistério do Todo e a plenitude do Todo; e não esconderei de vós nada desde este momento, mas em consumação eu vos consumarei em toda plenitude e em toda consumação e em todo mistério, que são a consumação de todas as consumações, e a plenitude de todas as plenitudes, e o conhecimento de todos os conhecimentos, estes que existem na minha vestimenta. Eu vos direi todos os mistérios, desde o exterior dos exteriores até o interior dos interiores.</p>
+<p class="vs" id="v9-2" data-ref="9:2" data-rl="Pistis Sophia 9:2"><span class="v">2</span>Contudo, ouvi, e eu vos direi toda coisa que me aconteceu.</p>
+</section>
+<section class="cap" id="c10" data-titulo="Capítulo 10"><h2 class="titulo"><small>Capítulo</small><span>10</span></h2>
+<p class="vs" id="v10-1" data-ref="10:1" data-rl="Pistis Sophia 10:1"><span class="v">1</span>Aconteceu, pois, quando o sol veio para cima nos lugares do nascente, veio para baixo um grande poder de luz, estando a minha vestimenta nele, esta que deixei no vigésimo quarto mistério, segundo a maneira em que acabei de vos dizer agora.</p>
+<p class="vs" id="v10-2" data-ref="10:2" data-rl="Pistis Sophia 10:2"><span class="v">2</span>E encontrei um mistério na minha vestimenta, escrito em cinco <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> <span class="a" title="acrescentado ou reconstruído">palavras</span> de escrita dos da altura: zamaza maoz zaracha mao zai, cuja solução é esta: Mistério que <span class="a" title="acrescentado ou reconstruído">está</span> fora, no mundo, este por causa do qual o Todo veio a existir,</p>
+<p class="vs" id="v10-3" data-ref="10:3" data-rl="Pistis Sophia 10:3"><span class="v">3</span>este é todo o sair e todo o recolher para cima; este que estendeu todas as extensões e todos os que <span class="a" title="acrescentado ou reconstruído">estão</span> nelas; e este por causa do qual todo mistério veio a existir, e mais todos os seus lugares: vem para cima até nós, porque nós somos os teus membros companheiros. Ora, nós todos, contigo também ainda, nós somos um só, e tu és um só.</p>
+<p class="vs" id="v10-4" data-ref="10:4" data-rl="Pistis Sophia 10:4"><span class="v">4</span>Tu és o primeiro mistério, que veio a existir desde o início no inefável, antes de ele ter procedido; e o nome daquele somos nós todos.</p>
+<p class="vs" id="v10-5" data-ref="10:5" data-rl="Pistis Sophia 10:5"><span class="v">5</span>Agora, pois, nós todos, de uma vez, esperamos por ti junto do último limite, que é o último mistério desde dentro.</p>
+<p class="vs" id="v10-6" data-ref="10:6" data-rl="Pistis Sophia 10:6"><span class="v">6</span>Ele também é uma parte de nós.</p>
+<p class="vs" id="v10-7" data-ref="10:7" data-rl="Pistis Sophia 10:7"><span class="v">7</span>Agora, pois, nós te enviamos a tua vestimenta, que é a tua mesma desde o início, esta que deixaste na última fronteira, que é o último mistério desde dentro, até se consumar o seu tempo, segundo o comando do primeiro mistério.</p>
+<p class="vs" id="v10-8" data-ref="10:8" data-rl="Pistis Sophia 10:8"><span class="v">8</span>Eis que se consumou o seu tempo; veste-a.</p>
+<p class="vs" id="v10-9" data-ref="10:9" data-rl="Pistis Sophia 10:9"><span class="v">9</span>Vem até nós, porque estamos todos de pé para ti, para vestirmos em ti o primeiro mistério e toda a sua glória, por meio do comando dele mesmo, tendo-o dado a nós o primeiro mistério, sendo ele duas vestimentas, para que o vistamos em ti,</p>
+<p class="vs" id="v10-10" data-ref="10:10" data-rl="Pistis Sophia 10:10"><span class="v">10</span>à parte esta que te enviamos, porque és digno delas, visto que tu és o que é primeiro em relação a nós, e existes antes de nós.</p>
+<p class="vs" id="v10-11" data-ref="10:11" data-rl="Pistis Sophia 10:11"><span class="v">11</span>Por causa disto, pois, o primeiro mistério te enviou por meio de nós o mistério de toda a sua glória, sendo ele duas vestimentas.</p>
+<p class="vs" id="v10-12" data-ref="10:12" data-rl="Pistis Sophia 10:12"><span class="v">12</span><span class="a" title="acrescentado ou reconstruído">A</span> primeira, de fato, é nela que <span class="a" title="acrescentado ou reconstruído">está</span> toda a glória de todos os nomes de todos os mistérios e todas as emissões <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> das ordens dos espaços do inefável.</p>
+<p class="vs" id="v10-13" data-ref="10:13" data-rl="Pistis Sophia 10:13"><span class="v">13</span>E a segunda vestimenta, é nela que <span class="a" title="acrescentado ou reconstruído">está</span> toda a glória do nome de todos os mistérios e todas as emissões, estas que existem nas ordens dos dois espaços do primeiro mistério.</p>
+<p class="vs" id="v10-14" data-ref="10:14" data-rl="Pistis Sophia 10:14"><span class="v">14</span>E esta vestimenta que te enviamos agora, é nela que <span class="a" title="acrescentado ou reconstruído">está</span> a glória do nome do mistério do anunciador, que é a primeira ordenança,</p>
+<p class="vs" id="v10-15" data-ref="10:15" data-rl="Pistis Sophia 10:15"><span class="v">15</span>e o mistério das cinco marcas, e o mistério do grande embaixador do inefável, que é a grande luz, e mais o mistério dos cinco guias, estes que são os cinco assistentes; e ainda existe naquela vestimenta a glória do nome do mistério de todas as ordens das emissões do tesouro da luz, e mais os seus salvadores, e mais as ordens das ordens, que são os sete améns, e que são as sete vozes, e mais as cinco árvores, e mais os três améns, e mais o salvador gêmeo, que são o menino do menino, e mais o mistério dos nove guardas das três portas do tesouro da luz.</p>
+<p class="vs" id="v10-16" data-ref="10:16" data-rl="Pistis Sophia 10:16"><span class="v">16</span>E ainda é nela que <span class="a" title="acrescentado ou reconstruído">está</span> toda a glória do nome que <span class="a" title="acrescentado ou reconstruído">está</span> na direita, e todos os que existem no meio.</p>
+<p class="vs" id="v10-17" data-ref="10:17" data-rl="Pistis Sophia 10:17"><span class="v">17</span>E ainda é nela que <span class="a" title="acrescentado ou reconstruído">está</span> toda a glória do nome do grande invisível, que é o grande antepassado, e mais <span class="a" title="acrescentado ou reconstruído">o</span> mistério dos três de tríplice poder, e mais o mistério de todo o seu lugar, e mais o mistério de todos os seus invisíveis e todos os que existem no décimo terceiro éon (ⲁⲓⲱⲛ, "era, mundo"), e mais o nome dos doze éons, e mais todos os seus arcontes (ⲁⲣⲭⲱⲛ, "governantes"), e mais todos os seus arcanjos, e mais todos os seus anjos, e mais todos os que existem nos doze éons,</p>
+<p class="vs" id="v10-18" data-ref="10:18" data-rl="Pistis Sophia 10:18"><span class="v">18</span>e todo o mistério do nome de todos os que existem no destino e todos os céus, e todo o mistério do nome de todos os que existem na esfera, e mais os seus firmamentos e todos os que <span class="a" title="acrescentado ou reconstruído">estão</span> neles, e mais todos os seus lugares.</p>
+<p class="vs" id="v10-19" data-ref="10:19" data-rl="Pistis Sophia 10:19"><span class="v">19</span>Eis, pois, que te enviamos aquela vestimenta, não <span class="a" title="acrescentado ou reconstruído">o</span> tendo sabido ninguém, desde a primeira ordenança para baixo, porque a glória da sua luz estava escondida nela, e as esferas e todos os lugares desde a primeira ordenança para baixo.</p>
+<p class="vs" id="v10-20" data-ref="10:20" data-rl="Pistis Sophia 10:20"><span class="v">20</span>Apressa-te, pois, veste esta vestimenta, vem até nós, porque esperamos por ti, para vestirmos em ti as tuas duas vestimentas, por meio do comando do primeiro mistério, estas que existem para ti desde o início junto do primeiro mistério, até se consumar o tempo, este que <span class="a" title="acrescentado ou reconstruído">está</span> determinado por meio do inefável.</p>
+<p class="vs" id="v10-21" data-ref="10:21" data-rl="Pistis Sophia 10:21"><span class="v">21</span>Eis, pois, que se consumou o tempo.</p>
+<p class="vs" id="v10-22" data-ref="10:22" data-rl="Pistis Sophia 10:22"><span class="v">22</span>Vem, pois, até nós com pressa, para que as vistamos em ti, até consumares todo o serviço da consumação do primeiro mistério, este que <span class="a" title="acrescentado ou reconstruído">está</span> determinado por meio do inefável.</p>
+<p class="vs" id="v10-23" data-ref="10:23" data-rl="Pistis Sophia 10:23"><span class="v">23</span>Vem, pois, até nós com pressa, para que as vistamos em ti, segundo o comando do primeiro mistério.</p>
+<p class="vs" id="v10-24" data-ref="10:24" data-rl="Pistis Sophia 10:24"><span class="v">24</span>Pois ainda é mais um pouco de tempo, mínimo: tu vens a nós, e abandonarás o mundo.</p>
+<p class="vs" id="v10-25" data-ref="10:25" data-rl="Pistis Sophia 10:25"><span class="v">25</span>Vem, pois, com pressa, para que recebas toda a tua glória, que é a glória do primeiro mistério.</p>
+</section>
+<section class="cap" id="c11" data-titulo="Capítulo 11"><h2 class="titulo"><small>Capítulo</small><span>11</span></h2>
+<p class="vs" id="v11-1" data-ref="11:1" data-rl="Pistis Sophia 11:1"><span class="v">1</span>Aconteceu, pois, eu, quando vi o mistério de todas estas palavras na vestimenta que ele me enviou, vesti-a naquela hora, e luzi muito, muito, e voei para a altura, e vim à entrada da porta do firmamento, luzindo muito, muito, não havendo medida para a luz que eu era.</p>
+<p class="vs" id="v11-2" data-ref="11:2" data-rl="Pistis Sophia 11:2"><span class="v">2</span>E ficaram perturbadas umas sobre as outras as portas do firmamento; abriram-se todas de uma vez. E todos os arcontes (ⲁⲣⲭⲱⲛ, "governantes") e todas as autoridades e todos os anjos que <span class="a" title="acrescentado ou reconstruído">estão</span> nele ficaram todos perturbados de uma vez por causa da grande luz que existe em mim.</p>
+<p class="vs" id="v11-3" data-ref="11:3" data-rl="Pistis Sophia 11:3"><span class="v">3</span>E olharam para a vestimenta de luz que <span class="a" title="acrescentado ou reconstruído">está</span> sobre mim, que está luzindo; viram o mistério sobre o qual <span class="a" title="acrescentado ou reconstruído">está</span> o seu nome; tiveram medo grandemente, grandemente. E dissolveram-se todos os seus laços, estes em que <span class="a" title="acrescentado ou reconstruído">estão</span> atados, e cada um abandonou a sua ordem.</p>
+<p class="vs" id="v11-4" data-ref="11:4" data-rl="Pistis Sophia 11:4"><span class="v">4</span>E prostraram-se todos na minha presença, adoraram, dizendo: De que maneira passou por nós o senhor do Todo, não <span class="a" title="acrescentado ou reconstruído">o</span> tendo nós sabido?</p>
+<p class="vs" id="v11-5" data-ref="11:5" data-rl="Pistis Sophia 11:5"><span class="v">5</span>E cantaram hinos todos de uma vez ao interior dos interiores.</p>
+<p class="vs" id="v11-6" data-ref="11:6" data-rl="Pistis Sophia 11:6"><span class="v">6</span>Ora, eu, não me viam, mas viam a luz somente, e estavam em um grande medo, e estavam perturbados grandemente, e cantaram hinos ao interior dos interiores.</p>
+</section>
+<section class="cap" id="c12" data-titulo="Capítulo 12"><h2 class="titulo"><small>Capítulo</small><span>12</span></h2>
+<p class="vs" id="v12-1" data-ref="12:1" data-rl="Pistis Sophia 12:1"><span class="v">1</span>Ora, deixei aquele lugar para trás; vim para cima, para a primeira esfera, luzindo muito, muito, mais do que a maneira em que luzi no firmamento, quarenta e nove vezes.</p>
+<p class="vs" id="v12-2" data-ref="12:2" data-rl="Pistis Sophia 12:2"><span class="v">2</span>Aconteceu, pois, quando cheguei à porta da primeira esfera, ficaram perturbadas as suas portas e abriram-se por si mesmas de uma vez.</p>
+<p class="vs" id="v12-3" data-ref="12:3" data-rl="Pistis Sophia 12:3"><span class="v">3</span>Entrei nas casas da esfera, luzindo muito, muito, não havendo medida para a luz que existe em mim.</p>
+<p class="vs" id="v12-4" data-ref="12:4" data-rl="Pistis Sophia 12:4"><span class="v">4</span>E ficaram perturbados uns sobre os outros todos os arcontes (ⲁⲣⲭⲱⲛ, "governantes") e todos os que existem naquela esfera, e viram a grande luz que existe em mim.</p>
+<p class="vs" id="v12-5" data-ref="12:5" data-rl="Pistis Sophia 12:5"><span class="v">5</span>E olharam para a minha vestimenta; viram o mistério do seu nome nela, e ficaram perturbados mais ainda.</p>
+<p class="vs" id="v12-6" data-ref="12:6" data-rl="Pistis Sophia 12:6"><span class="v">6</span>E ficaram em um grande medo, dizendo: Como passou por nós o senhor do Todo, não <span class="a" title="acrescentado ou reconstruído">o</span> tendo nós sabido?</p>
+<p class="vs" id="v12-7" data-ref="12:7" data-rl="Pistis Sophia 12:7"><span class="v">7</span>E dissolveram-se todos os seus laços, e mais os seus lugares e as suas ordens; e cada um abandonou a sua ordem.</p>
+<p class="vs" id="v12-8" data-ref="12:8" data-rl="Pistis Sophia 12:8"><span class="v">8</span>Prostraram-se todos de uma vez, adoraram na minha presença, ou na presença da minha vestimenta. E cantaram hinos todos de uma vez ao interior dos interiores, estando em um grande medo e uma grande perturbação.</p>
+</section>
+<section class="cap" id="c13" data-titulo="Capítulo 13"><h2 class="titulo"><small>Capítulo</small><span>13</span></h2>
+<p class="vs" id="v13-1" data-ref="13:1" data-rl="Pistis Sophia 13:1"><span class="v">1</span>E deixei para trás aquele lugar; vim até a porta da segunda esfera, esta que é o destino.</p>
+<p class="vs" id="v13-2" data-ref="13:2" data-rl="Pistis Sophia 13:2"><span class="v">2</span>Ora, ficaram perturbadas todas as suas portas e abriram-se umas junto das outras. E fui para dentro das casas do destino, luzindo muito, muito, não havendo medida para a luz que existe em mim;</p>
+<p class="vs" id="v13-3" data-ref="13:3" data-rl="Pistis Sophia 13:3"><span class="v">3</span>pois eu luzia no destino, mais do que <span class="a" title="acrescentado ou reconstruído">n</span>a esfera, quarenta e nove vezes.</p>
+<p class="vs" id="v13-4" data-ref="13:4" data-rl="Pistis Sophia 13:4"><span class="v">4</span>E ficaram perturbados todos os arcontes (ⲁⲣⲭⲱⲛ, "governantes") e todos os que existem no destino, e caíram uns sobre os outros; ficaram em um grande medo, grandemente, vendo a grande luz existindo em mim.</p>
+<p class="vs" id="v13-5" data-ref="13:5" data-rl="Pistis Sophia 13:5"><span class="v">5</span>E olharam para a minha vestimenta de luz; viram o mistério do seu nome na minha vestimenta, e ficaram perturbados mais ainda; ficaram em um grande medo, dizendo: De que maneira passou por nós o senhor do Todo, não <span class="a" title="acrescentado ou reconstruído">o</span> tendo nós sabido? E dissolveram-se todos os laços dos seus lugares e das suas ordens e das suas casas; vieram todos de uma vez, prostraram-se, adoraram na minha presença.</p>
+<p class="vs" id="v13-6" data-ref="13:6" data-rl="Pistis Sophia 13:6"><span class="v">6</span>E cantaram hinos todos de uma vez ao interior dos interiores, estando em um grande medo e uma grande perturbação.</p>
+</section>
+<section class="cap" id="c14" data-titulo="Capítulo 14"><h2 class="titulo"><small>Capítulo</small><span>14</span></h2>
+<p class="vs" id="v14-1" data-ref="14:1" data-rl="Pistis Sophia 14:1"><span class="v">1</span>E deixei aquele lugar para trás; vim para cima, para os grandes éons (ⲁⲓⲱⲛ, "eras, mundos") dos arcontes (ⲁⲣⲭⲱⲛ, "governantes"); vim à entrada dos seus véus, e mais das suas portas, luzindo muito, muito, e não havendo medida para a luz que existe em mim.</p>
+<p class="vs" id="v14-2" data-ref="14:2" data-rl="Pistis Sophia 14:2"><span class="v">2</span>Aconteceu, pois, quando cheguei aos doze éons, ficaram perturbados uns sobre os outros os seus véus, e mais as suas portas; puxaram-se por si mesmos os véus,</p>
+<p class="vs" id="v14-3" data-ref="14:3" data-rl="Pistis Sophia 14:3"><span class="v">3</span>e as suas portas abriram-se umas sobre as outras. E fui para dentro dos seus éons, luzindo muito, muito, não havendo medida para a luz que existe em mim, mais do que a luz em que luzi nas casas do destino, quarenta e nove vezes.</p>
+<p class="vs" id="v14-4" data-ref="14:4" data-rl="Pistis Sophia 14:4"><span class="v">4</span>E todos os anjos dos éons e os seus arcanjos e os seus arcontes e os seus deuses e os seus senhores e as suas autoridades, e mais os seus tiranos e as suas forças e as suas centelhas e os seus luminares e os seus sem consorte e os seus invisíveis, e mais os seus antepassados e os seus de tríplice poder viram-me luzindo muito, muito, não havendo medida para a luz que existe em mim.</p>
+<p class="vs" id="v14-5" data-ref="14:5" data-rl="Pistis Sophia 14:5"><span class="v">5</span>E ficaram perturbados uns sobre os outros. E um grande medo caiu sobre eles, vendo eles a grande luz que existia em mim.</p>
+<p class="vs" id="v14-6" data-ref="14:6" data-rl="Pistis Sophia 14:6"><span class="v">6</span>E a sua grande perturbação e o seu grande medo chegaram até o lugar do grande antepassado invisível, e mais dos três grandes de tríplice poder.</p>
+<p class="vs" id="v14-7" data-ref="14:7" data-rl="Pistis Sophia 14:7"><span class="v">7</span>Ora, por meio do grande medo da sua perturbação, permaneceu correndo para este lado e aquele no seu lugar o grande antepassado, ele e os três de tríplice poder, e não puderam fechar todos os seus lugares por causa do grande medo em que estavam. E moveram todos os seus éons de uma vez, e todas as suas esferas e todos os seus arranjos, tendo medo e estando perturbados grandemente por causa da grande luz que existia em mim, não na maneira do tempo em que existia em mim, estando eu sobre a terra da humanidade, quando veio sobre mim a vestimenta de luz.</p>
+<p class="vs" id="v14-8" data-ref="14:8" data-rl="Pistis Sophia 14:8"><span class="v">8</span>Pois não era possível ao mundo suportar a luz na maneira em que ela é na sua verdade; senão, o mundo se dissolverá, e todos os que <span class="a" title="acrescentado ou reconstruído">estão</span> sobre ele, de uma vez. Mas a luz que existia em mim nos doze éons é maior do que a que veio a existir em mim no mundo, junto de vós, oito mil e setecentas miríades de vezes.</p>
+</section>
+<section class="cap" id="c15" data-titulo="Capítulo 15"><h2 class="titulo"><small>Capítulo</small><span>15</span></h2>
+<p class="vs" id="v15-1" data-ref="15:1" data-rl="Pistis Sophia 15:1"><span class="v">1</span>Aconteceu, pois, quando todos os que existem nos doze éons (ⲁⲓⲱⲛ, "eras, mundos"), quando viram a grande luz que existia em mim,</p>
+<p class="vs" id="v15-2" data-ref="15:2" data-rl="Pistis Sophia 15:2"><span class="v">2</span>ficaram todos perturbados uns sobre os outros e correram para este lado e aquele nos éons. E moveram-se uns sobre os outros todos os éons e todos os céus e todo o seu arranjo por causa do grande medo que lhes aconteceu, porque não souberam do mistério que aconteceu.</p>
+<p class="vs" id="v15-3" data-ref="15:3" data-rl="Pistis Sophia 15:3"><span class="v">3</span>E o Adamas<span class="orig"> (ⲁⲇⲁⲙⲁⲥ)</span>, o grande tirano, e todos os tiranos que existem em todos os éons, puseram-se a guerrear em vão na luz. E não souberam com quem guerreavam, porque não viam nada senão a luz que supera muito.</p>
+<p class="vs" id="v15-4" data-ref="15:4" data-rl="Pistis Sophia 15:4"><span class="v">4</span>Aconteceu, pois, quando guerrearam na luz, desfaleceram todos uns junto dos outros e caíram para baixo nos éons; ficaram na maneira dos homens da terra que estão mortos, não havendo sopro neles.</p>
+<p class="vs" id="v15-5" data-ref="15:5" data-rl="Pistis Sophia 15:5"><span class="v">5</span>E tirei uma terça parte da força de todos eles, para que não operem nas suas práticas ruins,</p>
+<p class="vs" id="v15-6" data-ref="15:6" data-rl="Pistis Sophia 15:6"><span class="v">6</span>e para que, se os homens que <span class="a" title="acrescentado ou reconstruído">estão</span> no mundo, se os invocarem nos seus mistérios,</p>
+<p class="vs" id="v15-7" data-ref="15:7" data-rl="Pistis Sophia 15:7"><span class="v">7</span>estes que os anjos que transgrediram trouxeram para baixo, estes que são as suas magias,</p>
+<p class="vs" id="v15-8" data-ref="15:8" data-rl="Pistis Sophia 15:8"><span class="v">8</span>para que, pois, se os invocarem nas suas práticas ruins, não possam consumá-las.</p>
+<p class="vs" id="v15-9" data-ref="15:9" data-rl="Pistis Sophia 15:9"><span class="v">9</span>E o destino e a esfera, sobre os quais eles são senhores, virei-os, e fiz que passassem seis meses voltados para a esquerda, e consumaram os seus efeitos,</p>
+<p class="vs" id="v15-10" data-ref="15:10" data-rl="Pistis Sophia 15:10"><span class="v">10</span>e seis meses olhando para a direita, consumando os seus efeitos.</p>
+<p class="vs" id="v15-11" data-ref="15:11" data-rl="Pistis Sophia 15:11"><span class="v">11</span>Ora, foi por meio do comando da primeira ordenança e por meio do comando do primeiro mistério</p>
+<p class="vs" id="v15-12" data-ref="15:12" data-rl="Pistis Sophia 15:12"><span class="v">12</span>que Ieou<span class="orig"> (ⲓ̅ⲉ̅ⲟ̅ⲩ̅)</span>, o supervisor da luz, os tinha deixado olhando para a esquerda em todo momento, consumando os seus efeitos, e mais as suas práticas.</p>
+</section>
+<section class="cap" id="c16" data-titulo="Capítulo 16"><h2 class="titulo"><small>Capítulo</small><span>16</span></h2>
+<p class="vs" id="v16-1" data-ref="16:1" data-rl="Pistis Sophia 16:1"><span class="v">1</span>Aconteceu, pois, quando vim ao seu lugar, amotinaram-se e guerrearam contra a luz;</p>
+<p class="vs" id="v16-2" data-ref="16:2" data-rl="Pistis Sophia 16:2"><span class="v">2</span>tirei uma terça parte da sua força, para que não possam consumar as suas práticas ruins.</p>
+<p class="vs" id="v16-3" data-ref="16:3" data-rl="Pistis Sophia 16:3"><span class="v">3</span>E o destino e a esfera, sobre os quais eles são senhores, virei-os, e deixei-os olhando para a esquerda seis meses, consumando os seus efeitos, e deixei-os outros seis meses voltados para a direita, consumando os seus efeitos.</p>
+</section>
+<section class="cap" id="c17" data-titulo="Capítulo 17"><h2 class="titulo"><small>Capítulo</small><span>17</span></h2>
+<p class="vs" id="v17-1" data-ref="17:1" data-rl="Pistis Sophia 17:1"><span class="v">1</span>Estas <span class="a" title="acrescentado ou reconstruído">coisas</span>, pois, quando as disse aos seus discípulos, disse-lhes: Aquele que tem ouvidos para ouvir, que ouça.</p>
+<p class="vs" id="v17-2" data-ref="17:2" data-rl="Pistis Sophia 17:2"><span class="v">2</span>Aconteceu, pois, quando Maria<span class="orig"> (Mariham, ⲙⲁⲣⲓϩⲁⲙ)</span> ouviu estas palavras, dizendo-as o salvador, olhou com espanto para fora, no ar, pelo tempo de uma hora.</p>
+<p class="vs" id="v17-3" data-ref="17:3" data-rl="Pistis Sophia 17:3"><span class="v">3</span>Disse: Meu senhor, comanda-me que eu fale com franqueza.</p>
+<p class="vs" id="v17-4" data-ref="17:4" data-rl="Pistis Sophia 17:4"><span class="v">4</span>Respondeu Jesus<span class="orig"> (Iesous, ⲓ̅ⲥ̅)</span>, o misericordioso; disse a Maria: Maria, a bem-aventurada, esta que consumarei em todos os mistérios dos da altura,</p>
+<p class="vs" id="v17-5" data-ref="17:5" data-rl="Pistis Sophia 17:5"><span class="v">5</span>fala com franqueza, porque és tu aquela cujo coração <span class="a" title="acrescentado ou reconstruído">está</span> direito para dentro do reino dos céus, mais do que todos os teus irmãos.</p>
+</section>
+<section class="cap" id="c18" data-titulo="Capítulo 18"><h2 class="titulo"><small>Capítulo</small><span>18</span></h2>
+<p class="vs" id="v18-1" data-ref="18:1" data-rl="Pistis Sophia 18:1"><span class="v">1</span>Então disse Maria<span class="orig"> (Mariham, ⲙⲁⲣⲓϩⲁⲙ)</span> ao salvador: Meu senhor, a palavra que nos disseste: Aquele que tem ouvidos para ouvir, que ouça,</p>
+<p class="vs" id="v18-2" data-ref="18:2" data-rl="Pistis Sophia 18:2"><span class="v">2</span>tu o dizes para que compreendamos a palavra que disseste.</p>
+<p class="vs" id="v18-3" data-ref="18:3" data-rl="Pistis Sophia 18:3"><span class="v">3</span>Ouve, pois, meu senhor, e eu o direi com franqueza.</p>
+<p class="vs" id="v18-4" data-ref="18:4" data-rl="Pistis Sophia 18:4"><span class="v">4</span>A palavra que disseste: Tirei uma terça parte da força dos arcontes (ⲁⲣⲭⲱⲛ, "governantes") de todos os éons (ⲁⲓⲱⲛ, "eras, mundos"),</p>
+<p class="vs" id="v18-5" data-ref="18:5" data-rl="Pistis Sophia 18:5"><span class="v">5</span>e: Virei o seu destino e a sua esfera, estes sobre os quais eles são senhores,</p>
+<p class="vs" id="v18-6" data-ref="18:6" data-rl="Pistis Sophia 18:6"><span class="v">6</span>para que, se a raça dos homens os invocar nos seus mistérios, estes que os anjos que transgrediram lhes ensinaram, para eles consumarem as suas obras ruins</p>
+<p class="vs" id="v18-7" data-ref="18:7" data-rl="Pistis Sophia 18:7"><span class="v">7</span>e sem lei, no mistério da sua magia,</p>
+<p class="vs" id="v18-8" data-ref="18:8" data-rl="Pistis Sophia 18:8"><span class="v">8</span>para que não possam mais, desde este momento, consumar as suas obras sem lei,</p>
+<p class="vs" id="v18-9" data-ref="18:9" data-rl="Pistis Sophia 18:9"><span class="v">9</span>porque tiraste a sua força deles</p>
+<p class="vs" id="v18-10" data-ref="18:10" data-rl="Pistis Sophia 18:10"><span class="v">10</span>e dos seus astrólogos e dos seus adivinhos e dos que costumam informar os homens que <span class="a" title="acrescentado ou reconstruído">estão</span> no mundo sobre toda coisa que acontecerá,</p>
+<p class="vs" id="v18-11" data-ref="18:11" data-rl="Pistis Sophia 18:11"><span class="v">11</span>para que não compreendam, desde este momento, <span class="a" title="acrescentado ou reconstruído">como</span> informá-los de coisa nenhuma que acontecerá, porque viraste as suas esferas,</p>
+<p class="vs" id="v18-12" data-ref="18:12" data-rl="Pistis Sophia 18:12"><span class="v">12</span>e fizeste que passassem seis meses voltados para a esquerda, consumando os seus efeitos,</p>
+<p class="vs" id="v18-13" data-ref="18:13" data-rl="Pistis Sophia 18:13"><span class="v">13</span>e outros seis meses olhando para a direita, consumando os seus efeitos.</p>
+<p class="vs" id="v18-14" data-ref="18:14" data-rl="Pistis Sophia 18:14"><span class="v">14</span>Sobre esta palavra, pois, meu senhor, que disse desta maneira a força que <span class="a" title="acrescentado ou reconstruído">está</span> em Isaías<span class="orig"> (Esaias, ⲏⲥⲁⲓ̈ⲁⲥ)</span>, o profeta, e foi em uma parábola espiritual que ela a proferiu naquele tempo, falando sobre a visão do Egito<span class="orig"> (Keme, ⲕⲏⲙⲉ)</span>:</p>
+<p class="vs" id="v18-15" data-ref="18:15" data-rl="Pistis Sophia 18:15"><span class="v">15</span>Onde <span class="a" title="acrescentado ou reconstruído">estão</span>, pois, Egito, onde <span class="a" title="acrescentado ou reconstruído">estão</span> os teus adivinhos e os teus astrólogos e os que costumam chamar de dentro da terra e os que costumam chamar de dentro do seu ventre?</p>
+<p class="vs" id="v18-16" data-ref="18:16" data-rl="Pistis Sophia 18:16"><span class="v">16</span>Que te informem, pois, desde este momento, das obras que fará o senhor Sabaoth<span class="orig"> (ⲥⲁⲃⲁⲱⲑ)</span>.</p>
+<p class="vs" id="v18-17" data-ref="18:17" data-rl="Pistis Sophia 18:17"><span class="v">17</span>Foi antes de tu vires, pois, que profetizou a força que <span class="a" title="acrescentado ou reconstruído">está</span> em Isaías, o profeta; foi a teu respeito que profetizou:</p>
+<p class="vs" id="v18-18" data-ref="18:18" data-rl="Pistis Sophia 18:18"><span class="v">18</span>Tirarás a força dos arcontes dos éons e virarás a sua esfera e o seu destino, para que não saibam nada desde este momento.</p>
+<p class="vs" id="v18-19" data-ref="18:19" data-rl="Pistis Sophia 18:19"><span class="v">19</span>Por causa disto mesmo ela disse: Não sabereis mais o que é o que o senhor Sabaoth fará,</p>
+<p class="vs" id="v18-20" data-ref="18:20" data-rl="Pistis Sophia 18:20"><span class="v">20</span>que é: Ninguém entre os arcontes saberá as <span class="a" title="acrescentado ou reconstruído">coisas</span> que farás desde este momento, eles que são o Egito,</p>
+<p class="vs" id="v18-21" data-ref="18:21" data-rl="Pistis Sophia 18:21"><span class="v">21</span>porque eles são a matéria. Foi a teu respeito, pois, que a força que <span class="a" title="acrescentado ou reconstruído">está</span> em Isaías profetizou naquele tempo, dizendo: Não sabereis mais, desde este momento, as <span class="a" title="acrescentado ou reconstruído">coisas</span> que fará o senhor Sabaoth. Por causa da força de luz que recebeste de Sabaoth, o bom, este que existe no lugar da direita, esta que existe no teu corpo material hoje,</p>
+<p class="vs" id="v18-22" data-ref="18:22" data-rl="Pistis Sophia 18:22"><span class="v">22</span>por causa disto, pois, tu nos disseste, meu senhor Jesus<span class="orig"> (Iesous, ⲓ̅ⲥ̅)</span>: Aquele que tem ouvidos para ouvir, que ouça, para que saibas quem é aquele cujo coração <span class="a" title="acrescentado ou reconstruído">está</span> temperado <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> para dentro do reino dos céus.</p>
+</section>
+<section class="cap" id="c19" data-titulo="Capítulo 19"><h2 class="titulo"><small>Capítulo</small><span>19</span></h2>
+<p class="vs" id="v19-1" data-ref="19:1" data-rl="Pistis Sophia 19:1"><span class="v">1</span>Aconteceu, pois, quando Maria<span class="orig"> (ⲙⲁⲣⲓⲁ)</span> acabou de dizer estas palavras, ele disse: Muito bem, Maria! Porque tu és bem-aventurada, mais do que toda mulher que <span class="a" title="acrescentado ou reconstruído">está</span> sobre a terra, porque és tu que serás plenitude de todas as plenitudes e consumação de todas as consumações.</p>
+<p class="vs" id="v19-2" data-ref="19:2" data-rl="Pistis Sophia 19:2"><span class="v">2</span>E quando Maria ouviu o salvador dizendo estas palavras,</p>
+<p class="vs" id="v19-3" data-ref="19:3" data-rl="Pistis Sophia 19:3"><span class="v">3</span>exultou muito, e veio diante de Jesus<span class="orig"> (Iesous, ⲓ̅ⲥ̅)</span>, prostrou-se na sua presença,</p>
+<p class="vs" id="v19-4" data-ref="19:4" data-rl="Pistis Sophia 19:4"><span class="v">4</span>adorou os seus pés.</p>
+<p class="vs" id="v19-5" data-ref="19:5" data-rl="Pistis Sophia 19:5"><span class="v">5</span>Disse-lhe: Meu senhor,</p>
+<p class="vs" id="v19-6" data-ref="19:6" data-rl="Pistis Sophia 19:6"><span class="v">6</span>ouve-me, e eu te perguntarei sobre esta palavra, não tendo tu ainda falado conosco sobre os lugares aos quais foste.</p>
+<p class="vs" id="v19-7" data-ref="19:7" data-rl="Pistis Sophia 19:7"><span class="v">7</span>Respondeu Jesus; disse a Maria<span class="orig"> (Mariham, ⲙⲁⲣⲓϩⲁⲙ)</span>: Fala com franqueza e não tenhas medo; toda coisa que buscas, eu a revelarei a ti.</p>
+</section>
+<section class="cap" id="c20" data-titulo="Capítulo 20"><h2 class="titulo"><small>Capítulo</small><span>20</span></h2>
+<p class="vs" id="v20-1" data-ref="20:1" data-rl="Pistis Sophia 20:1"><span class="v">1</span>Disse ela: Meu senhor,</p>
+<p class="vs" id="v20-2" data-ref="20:2" data-rl="Pistis Sophia 20:2"><span class="v">2</span>todo homem que conhece o mistério da magia de todos os arcontes (ⲁⲣⲭⲱⲛ, "governantes") de todos os éons (ⲁⲓⲱⲛ, "eras, mundos"),</p>
+<p class="vs" id="v20-3" data-ref="20:3" data-rl="Pistis Sophia 20:3"><span class="v">3</span>e a magia dos arcontes do destino e dos da esfera, segundo a maneira em que os anjos que transgrediram lhas ensinaram, e se os invocarem nos seus mistérios, que são as suas magias ruins, para impedir as obras que são boas: eles as consumarão neste momento ou não?</p>
+<p class="vs" id="v20-4" data-ref="20:4" data-rl="Pistis Sophia 20:4"><span class="v">4</span>E respondeu Jesus<span class="orig"> (Iesous, ⲓ̅ⲥ̅)</span>; disse a Maria<span class="orig"> (ⲙⲁⲣⲓⲁ)</span>: Não as consumarão na maneira em que as consumavam desde o início, porque tirei uma terça parte da sua força; mas farão um pretexto <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> entre os que conhecem os mistérios da magia do décimo terceiro éon. E se invocarem os mistérios da magia dos que existem no décimo terceiro éon,</p>
+<p class="vs" id="v20-5" data-ref="20:5" data-rl="Pistis Sophia 20:5"><span class="v">5</span>eles os consumarão bem, com segurança, porque não tirei força daquele lugar, segundo o comando do primeiro mistério.</p>
+</section>
+<section class="cap" id="c21" data-titulo="Capítulo 21"><h2 class="titulo"><small>Capítulo</small><span>21</span></h2>
+<p class="vs" id="v21-1" data-ref="21:1" data-rl="Pistis Sophia 21:1"><span class="v">1</span>Ora, aconteceu, quando Jesus<span class="orig"> (Iesous, ⲓ̅ⲥ̅)</span> acabou de dizer estas palavras,</p>
+<p class="vs" id="v21-2" data-ref="21:2" data-rl="Pistis Sophia 21:2"><span class="v">2</span>continuou ainda Maria<span class="orig"> (ⲙⲁⲣⲓⲁ)</span>; disse: Meu senhor, então os astrólogos e os adivinhos, então não informarão os homens do que lhes acontecerá, desde este momento?</p>
+<p class="vs" id="v21-3" data-ref="21:3" data-rl="Pistis Sophia 21:3"><span class="v">3</span>E respondeu Jesus; disse a Maria: Se os astrólogos, se acharem o destino e a esfera voltados para a esquerda, segundo a sua primeira extensão, as suas palavras costumam cumprir-se, e dirão o que convém que aconteça.</p>
+<p class="vs" id="v21-4" data-ref="21:4" data-rl="Pistis Sophia 21:4"><span class="v">4</span>Se, porém, encontrarem o destino ou a esfera voltados para a direita, não costumam dizer coisa nenhuma de verdade, porque fiz voltarem-se os seus efeitos e os seus quatro ângulos e os seus três ângulos e os seus oito modos,</p>
+<p class="vs" id="v21-5" data-ref="21:5" data-rl="Pistis Sophia 21:5"><span class="v">5</span>visto que os seus efeitos permaneciam desde o início voltados para a esquerda, e os seus quatro ângulos e os seus três ângulos e os seus oito modos.</p>
+<p class="vs" id="v21-6" data-ref="21:6" data-rl="Pistis Sophia 21:6"><span class="v">6</span>Agora, porém, fiz que passassem seis meses voltados para a esquerda e seis meses voltados para a direita.</p>
+<p class="vs" id="v21-7" data-ref="21:7" data-rl="Pistis Sophia 21:7"><span class="v">7</span>Aquele, pois, que achar o cálculo deles desde o tempo em que os virei, tendo-os posto para passarem seis meses olhando para as suas partes da esquerda e seis meses olhando para os seus percursos da direita,</p>
+<p class="vs" id="v21-8" data-ref="21:8" data-rl="Pistis Sophia 21:8"><span class="v">8</span>aquele, pois, que prestar atenção a eles desta maneira saberá os efeitos deles com segurança e proferirá toda coisa que farão.</p>
+<p class="vs" id="v21-9" data-ref="21:9" data-rl="Pistis Sophia 21:9"><span class="v">9</span>Da mesma maneira também os adivinhos, se invocarem o nome dos arcontes (ⲁⲣⲭⲱⲛ, "governantes") e os encontrarem olhando para a esquerda, toda coisa sobre a qual perguntarem aos seus decanos, eles lhas dirão com segurança.</p>
+<p class="vs" id="v21-10" data-ref="21:10" data-rl="Pistis Sophia 21:10"><span class="v">10</span>Se, por sua vez, os seus adivinhos, se invocarem os seus nomes, estando eles olhando para a direita,</p>
+<p class="vs" id="v21-11" data-ref="21:11" data-rl="Pistis Sophia 21:11"><span class="v">11</span>não os ouvirão, porque é de outro modo que olham, ao contrário da sua primeira ordenança, em que os estabeleceu Ieou<span class="orig"> (ⲓ̅ⲉ̅ⲟ̅ⲩ̅)</span>, visto que uns são os seus nomes, estando voltados para a esquerda, e outros são os seus nomes, estando voltados para a direita.</p>
+<p class="vs" id="v21-12" data-ref="21:12" data-rl="Pistis Sophia 21:12"><span class="v">12</span>E se os invocarem voltados para a direita, não lhes dirão a verdade, mas em uma aflição os afligirão e em uma ameaça os ameaçarão.</p>
+<p class="vs" id="v21-13" data-ref="21:13" data-rl="Pistis Sophia 21:13"><span class="v">13</span>Os que não conhecem, pois, o percurso deles, estando eles voltados para a direita,</p>
+<p class="vs" id="v21-14" data-ref="21:14" data-rl="Pistis Sophia 21:14"><span class="v">14</span>e mais os seus três ângulos, e mais os seus quatro ângulos, e todos os seus modos, não acharão nada de verdade,</p>
+<p class="vs" id="v21-15" data-ref="21:15" data-rl="Pistis Sophia 21:15"><span class="v">15</span>mas afligir-se-ão em uma grande aflição, e ficarão em um grande engano, e extraviar-se-ão em um grande extravio,</p>
+<p class="vs" id="v21-16" data-ref="21:16" data-rl="Pistis Sophia 21:16"><span class="v">16</span>porque as obras que costumavam fazer naquele tempo nos seus quatro ângulos, voltados para a esquerda,</p>
+<p class="vs" id="v21-17" data-ref="21:17" data-rl="Pistis Sophia 21:17"><span class="v">17</span>e nos seus três ângulos, e nos seus oito modos, estes em que permaneciam fazendo-as, voltados para a esquerda,</p>
+<p class="vs" id="v21-18" data-ref="21:18" data-rl="Pistis Sophia 21:18"><span class="v">18</span>virei-as agora, e fiz que passassem seis meses fazendo todas as suas figuras voltados para a direita,</p>
+<p class="vs" id="v21-19" data-ref="21:19" data-rl="Pistis Sophia 21:19"><span class="v">19</span>para que se aflijam em uma aflição em todo o seu completar-se <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>.</p>
+<p class="vs" id="v21-20" data-ref="21:20" data-rl="Pistis Sophia 21:20"><span class="v">20</span>E ainda fiz que passassem seis meses voltados para a esquerda, fazendo as obras dos seus efeitos e todas as suas figuras,</p>
+<p class="vs" id="v21-21" data-ref="21:21" data-rl="Pistis Sophia 21:21"><span class="v">21</span>para que em uma aflição se aflijam, e em um engano se enganem os arcontes que existem nos éons (ⲁⲓⲱⲛ, "eras, mundos") e nas suas esferas e nos seus céus</p>
+<p class="vs" id="v21-22" data-ref="21:22" data-rl="Pistis Sophia 21:22"><span class="v">22</span>e em todos os seus lugares, para que não compreendam o seu próprio percurso.</p>
+</section>
+<section class="cap" id="c22" data-titulo="Capítulo 22"><h2 class="titulo"><small>Capítulo</small><span>22</span></h2>
+<p class="vs" id="v22-1" data-ref="22:1" data-rl="Pistis Sophia 22:1"><span class="v">1</span>Aconteceu, pois, quando Jesus<span class="orig"> (Iesous, ⲓ̅ⲥ̅)</span> acabou de dizer estas palavras, estando Filipe<span class="orig"> (Filippos, ⲫⲓⲗⲓⲡⲡⲟⲥ)</span> sentado, escrevendo toda palavra que Jesus dizia:</p>
+<p class="vs" id="v22-2" data-ref="22:2" data-rl="Pistis Sophia 22:2"><span class="v">2</span>aconteceu, pois, depois destas <span class="a" title="acrescentado ou reconstruído">coisas</span>, Filipe veio à frente, prostrou-se, adorou os pés de Jesus,</p>
+<p class="vs" id="v22-3" data-ref="22:3" data-rl="Pistis Sophia 22:3"><span class="v">3</span>dizendo: Meu senhor, o salvador, dá-me a autoridade para eu falar na tua presença e te perguntar sobre esta palavra, não tendo tu ainda falado conosco sobre os lugares aos quais foste por causa do teu serviço.</p>
+<p class="vs" id="v22-4" data-ref="22:4" data-rl="Pistis Sophia 22:4"><span class="v">4</span>Respondeu o salvador misericordioso;</p>
+<p class="vs" id="v22-5" data-ref="22:5" data-rl="Pistis Sophia 22:5"><span class="v">5</span>disse a Filipe: A autoridade <span class="a" title="acrescentado ou reconstruído">está</span> dada a ti para proferires a palavra que quiseres.</p>
+<p class="vs" id="v22-6" data-ref="22:6" data-rl="Pistis Sophia 22:6"><span class="v">6</span>E respondeu Filipe; disse a Jesus: Meu senhor, por causa de que mistério viraste o atamento dos arcontes (ⲁⲣⲭⲱⲛ, "governantes") e os seus éons (ⲁⲓⲱⲛ, "eras, mundos") e o seu destino e a sua esfera e todos os seus lugares,</p>
+<p class="vs" id="v22-7" data-ref="22:7" data-rl="Pistis Sophia 22:7"><span class="v">7</span>e em uma aflição fizeste que se afligissem no seu percurso, e se enganaram no seu curso?</p>
+<p class="vs" id="v22-8" data-ref="22:8" data-rl="Pistis Sophia 22:8"><span class="v">8</span>Foi por causa da salvação do mundo, pois, que lhes fizeste isto, ou não?</p>
+</section>
+<section class="cap" id="c23" data-titulo="Capítulo 23"><h2 class="titulo"><small>Capítulo</small><span>23</span></h2>
+<p class="vs" id="v23-1" data-ref="23:1" data-rl="Pistis Sophia 23:1"><span class="v">1</span>E respondeu Jesus<span class="orig"> (Iesous, ⲓ̅ⲥ̅)</span>; disse a Filipe<span class="orig"> (Filippos, ⲫⲓⲗⲓⲡⲡⲟⲥ)</span> e a todos os discípulos juntos:</p>
+<p class="vs" id="v23-2" data-ref="23:2" data-rl="Pistis Sophia 23:2"><span class="v">2</span>Foi para uma salvação de todas as almas</p>
+<p class="vs" id="v23-3" data-ref="23:3" data-rl="Pistis Sophia 23:3"><span class="v">3</span>que virei o seu percurso.</p>
+<p class="vs" id="v23-4" data-ref="23:4" data-rl="Pistis Sophia 23:4"><span class="v">4</span>Amém, amém, digo-vos: Se eu não tivesse virado o seu percurso, teriam destruído uma multidão de almas,</p>
+<p class="vs" id="v23-5" data-ref="23:5" data-rl="Pistis Sophia 23:5"><span class="v">5</span>e teriam passado um grande tempo, não se tendo dissolvido os arcontes (ⲁⲣⲭⲱⲛ, "governantes") dos éons (ⲁⲓⲱⲛ, "eras, mundos")</p>
+<p class="vs" id="v23-6" data-ref="23:6" data-rl="Pistis Sophia 23:6"><span class="v">6</span>e os arcontes do destino e da esfera, e mais todos os seus lugares e todos os seus céus e todos os seus éons.</p>
+<p class="vs" id="v23-7" data-ref="23:7" data-rl="Pistis Sophia 23:7"><span class="v">7</span>E as almas teriam passado uma grande multidão de tempo fora daqui, e teria demorado a consumar-se o número das almas perfeitas,</p>
+<p class="vs" id="v23-8" data-ref="23:8" data-rl="Pistis Sophia 23:8"><span class="v">8</span>estas que serão contadas para dentro da herança da altura por meio dos mistérios e ficarão no tesouro da luz.</p>
+<p class="vs" id="v23-9" data-ref="23:9" data-rl="Pistis Sophia 23:9"><span class="v">9</span>Por causa disto, pois, virei o percurso deles, para que se aflijam e fiquem perturbados e soltem a força,</p>
+<p class="vs" id="v23-10" data-ref="23:10" data-rl="Pistis Sophia 23:10"><span class="v">10</span>esta que existe na matéria do seu mundo, esta que costumam fazer alma,</p>
+<p class="vs" id="v23-11" data-ref="23:11" data-rl="Pistis Sophia 23:11"><span class="v">11</span>para que sejam purificados com pressa e sejam recolhidos para cima os que se salvarão, eles e toda a força, e se dissolvam com pressa os que não se salvarão.</p>
+</section>
+<section class="cap" id="c24" data-titulo="Capítulo 24"><h2 class="titulo"><small>Capítulo</small><span>24</span></h2>
+<p class="vs" id="v24-1" data-ref="24:1" data-rl="Pistis Sophia 24:1"><span class="v">1</span>Aconteceu, pois, quando Jesus<span class="orig"> (Iesous, ⲓ̅ⲥ̅)</span> acabou de dizer estas palavras aos seus discípulos, Maria<span class="orig"> (ⲙⲁⲣⲓⲁ)</span>, a que é bela na sua fala, veio à frente, e a bem-aventurada prostrou-se sobre os pés de Jesus.</p>
+<p class="vs" id="v24-2" data-ref="24:2" data-rl="Pistis Sophia 24:2"><span class="v">2</span>Disse: Meu senhor, suporta-me, e eu falarei na tua presença, e não te ires contra mim, porque te causo fadiga muitas vezes, perguntando-te.</p>
+<p class="vs" id="v24-3" data-ref="24:3" data-rl="Pistis Sophia 24:3"><span class="v">3</span>Respondeu o salvador em uma compaixão; disse a Maria: Dize a palavra que quiseres, e eu a revelarei a ti com franqueza.</p>
+<p class="vs" id="v24-4" data-ref="24:4" data-rl="Pistis Sophia 24:4"><span class="v">4</span>E respondeu Maria; disse a Jesus: Meu senhor,</p>
+<p class="vs" id="v24-5" data-ref="24:5" data-rl="Pistis Sophia 24:5"><span class="v">5</span>de que maneira as almas teriam demorado fora daqui? Ou, por sua vez, de que modo é que serão purificadas com pressa?</p>
+</section>
+<section class="cap" id="c25" data-titulo="Capítulo 25"><h2 class="titulo"><small>Capítulo</small><span>25</span></h2>
+<p class="vs" id="v25-1" data-ref="25:1" data-rl="Pistis Sophia 25:1"><span class="v">1</span>E respondeu Jesus<span class="orig"> (Iesous, ⲓ̅ⲥ̅)</span>; disse a Maria<span class="orig"> (ⲙⲁⲣⲓⲁ)</span>: Muito bem, Maria!</p>
+<p class="vs" id="v25-2" data-ref="25:2" data-rl="Pistis Sophia 25:2"><span class="v">2</span>Perguntas bem, no perguntar que é bom, e vais em busca de toda coisa com segurança e com exatidão.</p>
+<p class="vs" id="v25-3" data-ref="25:3" data-rl="Pistis Sophia 25:3"><span class="v">3</span>Agora, pois, não esconderei de vós nada desde este momento, mas revelarei a vós toda coisa com segurança e com franqueza.</p>
+<p class="vs" id="v25-4" data-ref="25:4" data-rl="Pistis Sophia 25:4"><span class="v">4</span>Ouve, pois, Maria, e escutai vós, todos os discípulos:</p>
+<p class="vs" id="v25-5" data-ref="25:5" data-rl="Pistis Sophia 25:5"><span class="v">5</span>Antes de eu ter proclamado a todos os arcontes (ⲁⲣⲭⲱⲛ, "governantes") dos éons (ⲁⲓⲱⲛ, "eras, mundos"), e mais a todos os arcontes do destino e da esfera,</p>
+<p class="vs" id="v25-6" data-ref="25:6" data-rl="Pistis Sophia 25:6"><span class="v">6</span>estavam todos atados nos seus laços e nas suas esferas e nos seus selos, segundo a maneira em que Ieou<span class="orig"> (ⲓ̅ⲉ̅ⲟ̅ⲩ̅)</span>, o supervisor da luz, os atou desde o início;</p>
+<p class="vs" id="v25-7" data-ref="25:7" data-rl="Pistis Sophia 25:7"><span class="v">7</span>e cada um deles permanecia na sua ordem, e cada um andava segundo o seu curso, segundo a maneira em que Ieou, o supervisor da luz, os pôs.</p>
+<p class="vs" id="v25-8" data-ref="25:8" data-rl="Pistis Sophia 25:8"><span class="v">8</span>E quando vinha o tempo do número de Melquisedeque<span class="orig"> (Melchisedek, ⲙⲉⲗϫⲓⲥⲉⲇⲉⲕ)</span>,</p>
+<p class="vs" id="v25-9" data-ref="25:9" data-rl="Pistis Sophia 25:9"><span class="v">9</span>o grande recebedor de luz, ele costumava vir ao meio dos éons e de todos os arcontes que <span class="a" title="acrescentado ou reconstruído">estão</span> atados na esfera e no destino,</p>
+<p class="vs" id="v25-10" data-ref="25:10" data-rl="Pistis Sophia 25:10"><span class="v">10</span>e costuma tirar de todos os arcontes dos éons e de todos os arcontes do destino e dos da esfera o purificado da luz,</p>
+<p class="vs" id="v25-11" data-ref="25:11" data-rl="Pistis Sophia 25:11"><span class="v">11</span>pois costumava tirar dali o que os perturba.</p>
+<p class="vs" id="v25-12" data-ref="25:12" data-rl="Pistis Sophia 25:12"><span class="v">12</span>E costuma mover o apressador <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> que <span class="a" title="acrescentado ou reconstruído">está</span> sobre eles e fazer que eles girem os seus círculos com pressa,</p>
+<p class="vs" id="v25-13" data-ref="25:13" data-rl="Pistis Sophia 25:13"><span class="v">13</span>e costuma tirar a força deles, que <span class="a" title="acrescentado ou reconstruído">está</span> neles, e o sopro da sua boca, e mais as águas dos seus olhos, e mais os suores dos seus corpos.</p>
+<p class="vs" id="v25-14" data-ref="25:14" data-rl="Pistis Sophia 25:14"><span class="v">14</span>E Melquisedeque, o recebedor da luz, costuma purificar aquelas forças e levar a luz deles ao tesouro da luz.</p>
+<p class="vs" id="v25-15" data-ref="25:15" data-rl="Pistis Sophia 25:15"><span class="v">15</span>E a matéria de todos eles juntos, os ministros de todos os arcontes costumam reuni-las;</p>
+<p class="vs" id="v25-16" data-ref="25:16" data-rl="Pistis Sophia 25:16"><span class="v">16</span>e os ministros de todos os arcontes do destino e os ministros da esfera, estes que <span class="a" title="acrescentado ou reconstruído">estão</span> abaixo d<span class="a" title="acrescentado ou reconstruído">os</span> éons, costumam tomá-las e fazê-las alma de homem e de gado e de réptil e de fera e de ave, e enviá-las a este mundo da humanidade.</p>
+<p class="vs" id="v25-17" data-ref="25:17" data-rl="Pistis Sophia 25:17"><span class="v">17</span>E ainda os recebedores do sol e os recebedores da lua, quando olham para o céu e veem as figuras dos percursos dos éons e as figuras do destino e as da esfera,</p>
+<p class="vs" id="v25-18" data-ref="25:18" data-rl="Pistis Sophia 25:18"><span class="v">18</span>e ele costuma tirar deles a força da luz; e os recebedores do sol costumam preparar<span class="a" title="acrescentado ou reconstruído">-se</span> e deixá-la até a darem aos recebedores de Melquisedeque, o purificador de luz.</p>
+<p class="vs" id="v25-19" data-ref="25:19" data-rl="Pistis Sophia 25:19"><span class="v">19</span>E a borra material deles, costumam levá-la à esfera que <span class="a" title="acrescentado ou reconstruído">está</span> abaixo dos éons e fazê-la alma de homem,</p>
+<p class="vs" id="v25-20" data-ref="25:20" data-rl="Pistis Sophia 25:20"><span class="v">20</span>e ainda costumam fazê-la réptil e gado e fera e ave, segundo o círculo dos arcontes daquela esfera e segundo todas as figuras do seu girar.</p>
+<p class="vs" id="v25-21" data-ref="25:21" data-rl="Pistis Sophia 25:21"><span class="v">21</span>E costumam lançá-las a este mundo da humanidade, e elas se tornam alma naquele lugar, segundo a maneira em que acabei de vos dizer.</p>
+</section>
+<section class="cap" id="c26" data-titulo="Capítulo 26"><h2 class="titulo"><small>Capítulo</small><span>26</span></h2>
+<p class="vs" id="v26-1" data-ref="26:1" data-rl="Pistis Sophia 26:1"><span class="v">1</span>Estas <span class="a" title="acrescentado ou reconstruído">coisas</span>, pois, consumavam-nas permanecendo <span class="a" title="acrescentado ou reconstruído">nisso</span>, antes de a força deles ter diminuído neles e de minguarem e de afrouxarem ou de ficarem sem força.</p>
+<p class="vs" id="v26-2" data-ref="26:2" data-rl="Pistis Sophia 26:2"><span class="v">2</span>Aconteceu, pois, quando ficaram sem força, e a força deles começou a acabar neles, e enfraqueceram na sua força, e acabou a luz deles que existe no seu lugar,</p>
+<p class="vs" id="v26-3" data-ref="26:3" data-rl="Pistis Sophia 26:3"><span class="v">3</span>e o seu reino se dissolveu, e o Todo se recolheu para cima com pressa,</p>
+<p class="vs" id="v26-4" data-ref="26:4" data-rl="Pistis Sophia 26:4"><span class="v">4</span>aconteceu, pois, quando souberam destas <span class="a" title="acrescentado ou reconstruído">coisas</span> no tempo,</p>
+<p class="vs" id="v26-5" data-ref="26:5" data-rl="Pistis Sophia 26:5"><span class="v">5</span>e quando acontecia o número do cômputo de Melquisedeque<span class="orig"> (Melchisedek, ⲙⲉⲗϫⲓⲥⲉⲇⲉⲕ)</span>, o recebedor <span class="a" title="acrescentado ou reconstruído">da luz</span>, ele costumava ainda sair e ir para dentro, ao meio dos arcontes (ⲁⲣⲭⲱⲛ, "governantes") de todos os éons (ⲁⲓⲱⲛ, "eras, mundos") e ao meio de todos os arcontes do destino e dos da esfera; e costuma perturbá-los e fazer que os círculos deles soltem com pressa. E imediatamente costumam ficar apertados e arremessar a força para longe de si, de dentro do sopro da sua boca e de dentro das águas dos seus olhos e de dentro dos suores dos seus corpos.</p>
+<p class="vs" id="v26-6" data-ref="26:6" data-rl="Pistis Sophia 26:6"><span class="v">6</span>E Melquisedeque, o recebedor da luz, costuma purificá-las, segundo a maneira em que costuma fazê-lo, permanecendo <span class="a" title="acrescentado ou reconstruído">nisso</span>, e levar a luz deles ao tesouro da luz. E a matéria da borra deles, todos os arcontes d<span class="a" title="acrescentado ou reconstruído">os</span> éons e os arcontes do destino e os da esfera costumam rodeá-la e engoli-la, e não costumam deixá-las vir a tornar-se alma no mundo. Costumam, pois, engolir a matéria deles, para que não fiquem sem força e não afrouxem, e a força deles não acabe neles, e o seu reino não se dissolva; mas costumam engoli-la para que não se dissolvam, mas para que demorem e passem um grande tempo, não tendo eu consumado <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> o número das almas perfeitas, estas que ficarão no tesouro da luz.</p>
+</section>
+<section class="cap" id="c27" data-titulo="Capítulo 27"><h2 class="titulo"><small>Capítulo</small><span>27</span></h2>
+<p class="vs" id="v27-1" data-ref="27:1" data-rl="Pistis Sophia 27:1"><span class="v">1</span>Aconteceu, pois, os arcontes (ⲁⲣⲭⲱⲛ, "governantes") dos éons (ⲁⲓⲱⲛ, "eras, mundos") e os do destino e os da esfera permanecendo <span class="a" title="acrescentado ou reconstruído">nisso</span>, fazendo deste tipo, voltando-se, comendo a borra da sua matéria, não as tendo deixado tornar-se alma no mundo da humanidade, para que demorem reinando e as forças, estas que são força neles, que são as almas, passem um grande tempo fora daqui.</p>
+<p class="vs" id="v27-2" data-ref="27:2" data-rl="Pistis Sophia 27:2"><span class="v">2</span>Estas <span class="a" title="acrescentado ou reconstruído">coisas</span>, pois, permaneceram fazendo-as por dois círculos, permanecendo <span class="a" title="acrescentado ou reconstruído">nisso</span>.</p>
+<p class="vs" id="v27-3" data-ref="27:3" data-rl="Pistis Sophia 27:3"><span class="v">3</span>Aconteceu, pois, quando vim, estando para subir ao serviço por causa do qual me convocaram, por meio do comando do primeiro mistério,</p>
+<p class="vs" id="v27-4" data-ref="27:4" data-rl="Pistis Sophia 27:4"><span class="v">4</span>vim para cima, ao meio dos tiranos dos arcontes dos doze éons, estando a minha vestimenta de luz sobre mim, luzindo eu muito, muito, não havendo medida para a luz que existia em mim. Aconteceu, pois, quando aqueles tiranos viram a grande luz que existe em mim,</p>
+<p class="vs" id="v27-5" data-ref="27:5" data-rl="Pistis Sophia 27:5"><span class="v">5</span>o grande Adamas<span class="orig"> (ⲁⲇⲁⲙⲁⲥ)</span>, o tirano, e todos os tiranos dos doze éons começaram todos a guerrear com a luz da minha vestimenta, querendo retê-la junto de si, para que demorem ainda no seu reino.</p>
+<p class="vs" id="v27-6" data-ref="27:6" data-rl="Pistis Sophia 27:6"><span class="v">6</span>Estas <span class="a" title="acrescentado ou reconstruído">coisas</span>, pois, faziam-nas não sabendo com quem guerreavam. Quando, pois, se amotinaram, tendo guerreado com a luz, então eu, segundo o comando do primeiro mistério, virei os percursos e os cursos dos seus éons, e os percursos do seu destino e da sua esfera. E fiz que passassem seis meses olhando para três ângulos da esquerda, e para os quatro ângulos, e para os que <span class="a" title="acrescentado ou reconstruído">estão</span> defronte deles, e para as suas oito figuras, segundo a maneira mesma em que eram primeiro.</p>
+<p class="vs" id="v27-7" data-ref="27:7" data-rl="Pistis Sophia 27:7"><span class="v">7</span>Ora, o seu girar ou o seu olhar, virei-o para outra ordem; e fiz que passassem outros seis meses olhando para as obras dos seus efeitos nos quatro ângulos da direita, e nos seus três ângulos, e nos que <span class="a" title="acrescentado ou reconstruído">estão</span> defronte deles, e nas suas oito figuras. E fiz que se afligissem em uma grande aflição, e fiz que se enganassem em um engano os arcontes d<span class="a" title="acrescentado ou reconstruído">os</span> éons e todos os arcontes do destino e os da esfera, e perturbei-os grandemente. E não puderam mais, desde este momento, voltar-se para a borra da sua matéria para a engolirem, para que os seus lugares demorem permanecendo, e para que passem um grande tempo reinando. Mas, quando tirei uma terça parte das suas forças, virei as suas esferas, para que passassem um tempo olhando para a esquerda e passassem outro tempo olhando para a direita. Virei todo o seu percurso e todo o seu curso.</p>
+<p class="vs" id="v27-8" data-ref="27:8" data-rl="Pistis Sophia 27:8"><span class="v">8</span>E fiz que se apressasse o percurso do seu curso, para que sejam purificados com pressa e sejam recolhidos para cima com pressa. E diminuí os seus círculos, e fiz que ficasse leve o seu percurso, e ele se apressou muito. E afligiram-se no seu percurso, e não puderam, desde este momento, engolir a matéria da borra do purificado da sua luz. E ainda diminuí os seus tempos e os seus períodos, para que se consume com pressa o número perfeito das almas que receberão mistério, estas que ficarão no tesouro da luz.</p>
+<p class="vs" id="v27-9" data-ref="27:9" data-rl="Pistis Sophia 27:9"><span class="v">9</span>Se eu não tivesse, pois, virado os seus cursos,</p>
+<p class="vs" id="v27-10" data-ref="27:10" data-rl="Pistis Sophia 27:10"><span class="v">10</span>e se eu não tivesse diminuído os seus períodos, não teriam deixado alma nenhuma vir ao mundo, por causa da matéria da borra deles, que engolem, e teriam destruído uma multidão de almas. Por causa disto, pois, eu vos disse naquele tempo: Eu diminuí os tempos por causa dos meus escolhidos; senão, não haveria alma nenhuma que pudesse salvar-se. Ora, foi por causa do número perfeito das almas que receberão mistério, que são os escolhidos, que diminuí os tempos e os períodos. E se eu não tivesse diminuído os seus períodos, nenhuma alma material se teria salvado, mas teriam sido consumidas no fogo, este que existe na carne dos arcontes.</p>
+<p class="vs" id="v27-11" data-ref="27:11" data-rl="Pistis Sophia 27:11"><span class="v">11</span>Esta, pois, é a palavra sobre a qual me perguntas com exatidão.</p>
+<p class="vs" id="v27-12" data-ref="27:12" data-rl="Pistis Sophia 27:12"><span class="v">12</span>Ora, aconteceu, quando Jesus<span class="orig"> (Iesous, ⲓ̅ⲥ̅)</span> acabou de dizer estas palavras aos seus discípulos, prostraram-se todos de uma vez,</p>
+<p class="vs" id="v27-13" data-ref="27:13" data-rl="Pistis Sophia 27:13"><span class="v">13</span>adoraram-no e disseram-lhe: Nós <span class="a" title="acrescentado ou reconstruído">somos</span> bem-aventurados, mais do que todo homem, tendo-nos tu revelado estas grandes grandezas.</p>
+</section>
+<section class="cap" id="c28" data-titulo="Capítulo 28"><h2 class="titulo"><small>Capítulo</small><span>28</span></h2>
+<p class="vs" id="v28-1" data-ref="28:1" data-rl="Pistis Sophia 28:1"><span class="v">1</span>Continuou ainda Jesus<span class="orig"> (Iesous, ⲓ̅ⲥ̅)</span> na palavra; disse aos seus discípulos: Ouvi, ouvi sobre as palavras que me aconteceram entre os arcontes (ⲁⲣⲭⲱⲛ, "governantes") dos doze éons (ⲁⲓⲱⲛ, "eras, mundos") e todos os seus arcontes e os seus senhores e as suas autoridades e os seus anjos e os seus arcanjos.</p>
+<p class="vs" id="v28-2" data-ref="28:2" data-rl="Pistis Sophia 28:2"><span class="v">2</span>Quando, pois, viram a vestimenta de luz que <span class="a" title="acrescentado ou reconstruído">está</span> sobre mim,</p>
+<p class="vs" id="v28-3" data-ref="28:3" data-rl="Pistis Sophia 28:3"><span class="v">3</span>eles e os seus sem consorte, cada um deles viu o mistério do seu nome, existindo ele na minha vestimenta de luz, esta que <span class="a" title="acrescentado ou reconstruído">está</span> sobre mim; prostraram-se todos juntos, adoraram a vestimenta de luz que <span class="a" title="acrescentado ou reconstruído">está</span> sobre mim,</p>
+<p class="vs" id="v28-4" data-ref="28:4" data-rl="Pistis Sophia 28:4"><span class="v">4</span>e clamaram todos de uma vez, dizendo: Como passou por nós o senhor do Todo, não <span class="a" title="acrescentado ou reconstruído">o</span> tendo nós sabido? E cantaram hinos todos de uma vez ao interior dos interiores. E todos os seus de tríplice poder e os seus grandes antepassados, e os seus não gerados e os seus autogerados e os seus gerados e os seus deuses e as suas centelhas e os seus luminares, uma vez por todas, simplesmente, e todos os seus grandes</p>
+<p class="vs" id="v28-5" data-ref="28:5" data-rl="Pistis Sophia 28:5"><span class="v">5</span>viram os tiranos do seu lugar, tendo a força deles diminuído neles, e ficaram em uma fraqueza, e ficaram também eles em um grande medo, não havendo medida para ele. E contemplavam o mistério do seu nome na minha vestimenta, e tinham-se posto a vir e adorar o mistério do seu nome que <span class="a" title="acrescentado ou reconstruído">está</span> na minha vestimenta, e não puderam, por causa da grande luz que existe comigo. Mas foi afastados de mim um pouco que adoraram; ora, foi a luz da minha vestimenta que adoraram. E clamaram todos de uma vez, cantando hinos ao interior dos interiores.</p>
+<p class="vs" id="v28-6" data-ref="28:6" data-rl="Pistis Sophia 28:6"><span class="v">6</span>Aconteceu, pois, quando estas <span class="a" title="acrescentado ou reconstruído">coisas</span> aconteceram aos tiranos que existem entre os arcontes, desfaleceram todos, caíram para baixo nos seus éons e ficaram na maneira dos homens do mundo que estão mortos, não havendo sopro neles,</p>
+<p class="vs" id="v28-7" data-ref="28:7" data-rl="Pistis Sophia 28:7"><span class="v">7</span>na maneira em que também fizeram no momento em que tirei deles a sua força. Aconteceu, pois, depois destas <span class="a" title="acrescentado ou reconstruído">coisas</span>, quando saí daqueles éons, cada um de todos os que existem nos doze éons, ataram-se todos às suas ordens, e consumaram as suas obras segundo a maneira em que os pus, para passarem seis meses voltados para a esquerda, fazendo as suas obras nos seus quatro ângulos e nos seus três ângulos e nos que <span class="a" title="acrescentado ou reconstruído">estão</span> defronte deles, e ainda para passarem outros seis meses olhando para a direita, e para os seus três ângulos e os seus quatro ângulos e os que <span class="a" title="acrescentado ou reconstruído">estão</span> defronte deles.</p>
+<p class="vs" id="v28-8" data-ref="28:8" data-rl="Pistis Sophia 28:8"><span class="v">8</span>Esta é também a maneira em que andarão os que existem no destino e na esfera.</p>
+</section>
+<section class="cap" id="c29" data-titulo="Capítulo 29"><h2 class="titulo"><small>Capítulo</small><span>29</span></h2>
+<p class="vs" id="v29-1" data-ref="29:1" data-rl="Pistis Sophia 29:1"><span class="v">1</span>Aconteceu, pois, depois destas <span class="a" title="acrescentado ou reconstruído">coisas</span>, vim para a altura, até os véus do décimo terceiro éon (ⲁⲓⲱⲛ, "era, mundo"). Aconteceu, pois, quando vim sobre os seus véus, puxaram-se por si mesmos, abriram-se para mim. Vim para dentro do décimo terceiro éon; encontrei a Pistis Sophia<span class="orig"> (ⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ, "Fé Sabedoria")</span> abaixo do décimo terceiro éon, ela só, não havendo nenhum deles junto dela.</p>
+<p class="vs" id="v29-2" data-ref="29:2" data-rl="Pistis Sophia 29:2"><span class="v">2</span>Ora, estava sentada naquele lugar, entristecendo-se e lamentando-se, porque não a tinham levado ao décimo terceiro éon, o seu lugar que <span class="a" title="acrescentado ou reconstruído">está</span> na altura.</p>
+<p class="vs" id="v29-3" data-ref="29:3" data-rl="Pistis Sophia 29:3"><span class="v">3</span>E ainda se entristecia por causa das fadigas que lhe fez o Authades<span class="orig"> (ⲁⲩⲑⲁⲇⲏⲥ, "arrogante")</span>, este que é um dos três de tríplice poder.</p>
+<p class="vs" id="v29-4" data-ref="29:4" data-rl="Pistis Sophia 29:4"><span class="v">4</span>Estas <span class="a" title="acrescentado ou reconstruído">coisas</span>, porém, quando eu falar convosco sobre a sua extensão, eu vos direi o mistério: como estas <span class="a" title="acrescentado ou reconstruído">coisas</span> lhe aconteceram. Aconteceu, pois, quando a Pistis Sophia me viu, luzindo eu muito, muito, não havendo medida para a luz que existia em mim,</p>
+<p class="vs" id="v29-5" data-ref="29:5" data-rl="Pistis Sophia 29:5"><span class="v">5</span>ficou em uma grande perturbação, e olhou para a luz da minha vestimenta; viu o mistério do seu nome na minha vestimenta, e toda a glória do mistério dele, porque ela existia primeiro no lugar da altura, no décimo terceiro éon, mas costumava cantar hinos à luz que <span class="a" title="acrescentado ou reconstruído">está</span> na altura, esta que viu no véu do tesouro da luz. Aconteceu, pois, quando permaneceu cantando hinos à luz que <span class="a" title="acrescentado ou reconstruído">está</span> na altura,</p>
+<p class="vs" id="v29-6" data-ref="29:6" data-rl="Pistis Sophia 29:6"><span class="v">6</span>todos os arcontes (ⲁⲣⲭⲱⲛ, "governantes") olharam, os que <span class="a" title="acrescentado ou reconstruído">estão</span> junto dos dois grandes de tríplice poder, e mais o invisível dela que <span class="a" title="acrescentado ou reconstruído">está</span> unido a ela, e também as vinte e duas emissões invisíveis, visto que a Pistis Sophia e o seu consorte,</p>
+<p class="vs" id="v29-7" data-ref="29:7" data-rl="Pistis Sophia 29:7"><span class="v">7</span>eles e também as vinte e duas emissões, costumam perfazer vinte e quatro emissões, estas que emitiu o grande antepassado invisível,</p>
+<p class="vs" id="v29-8" data-ref="29:8" data-rl="Pistis Sophia 29:8"><span class="v">8</span>ele e os dois grandes de tríplice poder.</p>
+</section>
+<section class="cap" id="c30" data-titulo="Capítulo 30"><h2 class="titulo"><small>Capítulo</small><span>30</span></h2>
+<p class="vs" id="v30-1" data-ref="30:1" data-rl="Pistis Sophia 30:1"><span class="v">1</span>Aconteceu, pois, dizendo Jesus<span class="orig"> (Iesous, ⲓ̅ⲥ̅)</span> estas <span class="a" title="acrescentado ou reconstruído">coisas</span> aos seus discípulos,</p>
+<p class="vs" id="v30-2" data-ref="30:2" data-rl="Pistis Sophia 30:2"><span class="v">2</span>Maria<span class="orig"> (Mariham, ⲙⲁⲣⲓϩⲁⲙ)</span> veio à frente; disse: Meu senhor, ouvi-te naquele tempo dizendo: A Pistis Sophia<span class="orig"> (ⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ)</span> é também ela uma das vinte e quatro emissões. E como não está ela dentro do lugar delas? Mas disseste: Encontrei-a abaixo do décimo terceiro éon (ⲁⲓⲱⲛ, "era, mundo").</p>
+<p class="vs" id="v30-3" data-ref="30:3" data-rl="Pistis Sophia 30:3"><span class="v">3</span>Respondeu Jesus; disse aos seus discípulos: Aconteceu, estando a Pistis Sophia no décimo terceiro éon, dentro do lugar de todos os seus irmãos, os invisíveis, que são as vinte e quatro emissões do grande invisível, aconteceu, pois, por meio da ordenança do primeiro mistério,</p>
+<p class="vs" id="v30-4" data-ref="30:4" data-rl="Pistis Sophia 30:4"><span class="v">4</span>a Pistis Sophia olhou para a altura; viu a luz do véu do tesouro da luz, e desejou ir àquele lugar, e não pôde ir àquele lugar. Ora, cessou de fazer o mistério do décimo terceiro éon, mas cantava hinos à luz da altura, a que viu na luz do véu do tesouro da luz. Aconteceu, pois, cantando ela hinos ao lugar da altura, todos os arcontes (ⲁⲣⲭⲱⲛ, "governantes") que existem nos doze éons a odiaram, estes que <span class="a" title="acrescentado ou reconstruído">estão</span> abaixo, porque abandonou os mistérios deles, e porque quis ir para a altura e ficar sobre todos eles.</p>
+<p class="vs" id="v30-5" data-ref="30:5" data-rl="Pistis Sophia 30:5"><span class="v">5</span>Por causa disto, pois, iraram-se contra ela e odiaram-na. E o grande Authades<span class="orig"> (ⲁⲩⲑⲁⲇⲏⲥ)</span> de tríplice poder, que é o terceiro de tríplice poder, este que existe no décimo terceiro éon, este que desobedeceu, não tendo emitido todo o purificado da sua força que <span class="a" title="acrescentado ou reconstruído">está</span> nele,</p>
+<p class="vs" id="v30-6" data-ref="30:6" data-rl="Pistis Sophia 30:6"><span class="v">6</span>nem tendo dado o purificado da sua luz no tempo em que os arcontes deram o purificado deles, querendo ele ser senhor sobre todo o décimo terceiro éon e os que existem abaixo dele. Aconteceu, pois, quando os arcontes dos doze éons, quando se iraram contra a Pistis Sophia, esta que <span class="a" title="acrescentado ou reconstruído">está</span> acima deles,</p>
+<p class="vs" id="v30-7" data-ref="30:7" data-rl="Pistis Sophia 30:7"><span class="v">7</span>odiaram-na grandemente. E o grande Authades de tríplice poder, este sobre quem acabei de vos falar agora,</p>
+<p class="vs" id="v30-8" data-ref="30:8" data-rl="Pistis Sophia 30:8"><span class="v">8</span>seguiu também ele os arcontes dos doze éons, e irou-se também ele contra a Pistis Sophia e odiou-a grandemente, porque ela pensou em ir à luz, esta que é mais alta do que ele. E emitiu de si uma grande força de face de leão; e da sua matéria que <span class="a" title="acrescentado ou reconstruído">está</span> nele</p>
+<p class="vs" id="v30-9" data-ref="30:9" data-rl="Pistis Sophia 30:9"><span class="v">9</span>emitiu uma outra multidão de emissões materiais, sendo elas grandemente duras, e enviou-as aos lugares de baixo, às partes do caos, para que armem cilada ali à Pistis Sophia e tirem dela a sua força, porque ela pensou em ir para a altura, esta que <span class="a" title="acrescentado ou reconstruído">está</span> sobre todos eles, e porque cessou ainda de fazer o mistério deles, mas permaneceu lamentando-se, buscando a luz que viu. E os arcontes que estão de pé ou que permanecem no mistério, fazendo-o, odiaram-na; e ainda todos os guardas que <span class="a" title="acrescentado ou reconstruído">estão</span> à entrada das portas dos éons a odiaram. Aconteceu, pois, depois destas <span class="a" title="acrescentado ou reconstruído">coisas</span>, por meio da ordenança da primeira ordenança, o grande Authades de tríplice poder, que é um dos três de tríplice poder,</p>
+<p class="vs" id="v30-10" data-ref="30:10" data-rl="Pistis Sophia 30:10"><span class="v">10</span>perseguiu a Sophia<span class="orig"> (ⲥⲟⲫⲓⲁ)</span> no décimo terceiro éon, para ela olhar para as partes de baixo, para que veja naquele lugar o poder de luz dele, este que é de face de leão, e o deseje, venha àquele lugar, e tirem dela a sua luz.</p>
+</section>
+<section class="cap" id="c31" data-titulo="Capítulo 31"><h2 class="titulo"><small>Capítulo</small><span>31</span></h2>
+<p class="vs" id="v31-1" data-ref="31:1" data-rl="Pistis Sophia 31:1"><span class="v">1</span>Aconteceu, pois, depois destas <span class="a" title="acrescentado ou reconstruído">coisas</span>,</p>
+<p class="vs" id="v31-2" data-ref="31:2" data-rl="Pistis Sophia 31:2"><span class="v">2</span>ela olhou para baixo; viu a força de luz dele nas partes de baixo, e não tinha sabido que é a do Authades<span class="orig"> (ⲁⲩⲑⲁⲇⲏⲥ)</span> de tríplice poder, mas pensava sobre ela que é da luz, a que viu desde o início na altura,</p>
+<p class="vs" id="v31-3" data-ref="31:3" data-rl="Pistis Sophia 31:3"><span class="v">3</span>esta que é do véu do tesouro da luz. E pensou em si: Irei àquele lugar sem o meu consorte, e tomarei a luz, e a farei para mim éons (ⲁⲓⲱⲛ, "eras, mundos") de luz, para que eu possa ir à luz das luzes, esta que <span class="a" title="acrescentado ou reconstruído">está</span> na altura das alturas. Estas <span class="a" title="acrescentado ou reconstruído">coisas</span>, pois, pensando ela sobre elas, saiu do seu lugar d<span class="a" title="acrescentado ou reconstruído">o</span> décimo terceiro éon, e veio para baixo, ao décimo segundo éon. Os arcontes (ⲁⲣⲭⲱⲛ, "governantes") dos éons perseguiram-na, e iraram-se contra ela, porque pensou em uma grandeza <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>.</p>
+<p class="vs" id="v31-4" data-ref="31:4" data-rl="Pistis Sophia 31:4"><span class="v">4</span>Ora, saiu ainda do décimo segundo éon; veio aos lugares do caos, e avançou para a força de luz de face de leão, para a engolir. Ora, todas as emissões materiais do Authades a rodearam, e a grande força de luz de face de leão engoliu os poderes de luz <span class="a" title="acrescentado ou reconstruído">que estavam</span> na Sophia<span class="orig"> (ⲥⲟⲫⲓⲁ)</span>, e purificou a luz dela, engoliu-a; e a matéria dela, lançaram-na para fora, para o caos. Tornou-se um arconte de face de leão no caos, cuja metade é fogo e cuja outra metade é escuridão, que é Ialdabaoth<span class="orig"> (ⲓ̈ⲁⲗⲇⲁⲃⲁⲱⲑ)</span>, este que eu vos disse muitas vezes.</p>
+<p class="vs" id="v31-5" data-ref="31:5" data-rl="Pistis Sophia 31:5"><span class="v">5</span>Quando, pois, estas <span class="a" title="acrescentado ou reconstruído">coisas</span> aconteceram, a Sophia enfraqueceu muito, muito.</p>
+<p class="vs" id="v31-6" data-ref="31:6" data-rl="Pistis Sophia 31:6"><span class="v">6</span>E ainda aquela força de luz de face de leão pôs-se a tirar da Sophia todas as forças de luz, e todas as forças materiais do Authades rodearam a Sophia de uma vez, oprimiram-na.</p>
+</section>
+<section class="cap" id="c32" data-titulo="Capítulo 32"><h2 class="titulo"><small>Capítulo</small><span>32</span></h2>
+<p class="vs" id="v32-1" data-ref="32:1" data-rl="Pistis Sophia 32:1"><span class="v">1</span>A Pistis Sophia<span class="orig"> (ⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ)</span> clamou muito, muito; clamou para cima, à luz das luzes, esta que viu desde o início, tendo crido nela. E disse este arrependimento, dizendo desta maneira: Luz das luzes, esta em que cri desde o início,</p>
+<p class="vs" id="v32-2" data-ref="32:2" data-rl="Pistis Sophia 32:2"><span class="v">2</span>ouve, pois, agora, luz, o meu arrependimento. Salva-me, luz, porque pensamentos ruins vieram para dentro de mim. Olhei, ó luz, para as partes de baixo;</p>
+<p class="vs" id="v32-3" data-ref="32:3" data-rl="Pistis Sophia 32:3"><span class="v">3</span>vi uma luz naquele lugar, pensando: Irei àquele lugar,</p>
+<p class="vs" id="v32-4" data-ref="32:4" data-rl="Pistis Sophia 32:4"><span class="v">4</span>e tomarei aquela luz. E fui; fiquei na escuridão que <span class="a" title="acrescentado ou reconstruído">está</span> no caos de baixo, e não pude voar para fora, ir ao meu lugar, porque fiquei oprimida em todas as emissões do Authades<span class="orig"> (ⲁⲩⲑⲁⲇⲏⲥ)</span>. E a força de face de leão tirou a minha luz que <span class="a" title="acrescentado ou reconstruído">estava</span> em mim.</p>
+<p class="vs" id="v32-5" data-ref="32:5" data-rl="Pistis Sophia 32:5"><span class="v">5</span>E clamei por um auxílio, e a minha voz não subiu da escuridão. E olhei para a altura, para que me auxiliasse a luz em que confiei. E quando olhei para a altura, vi todos os arcontes (ⲁⲣⲭⲱⲛ, "governantes") dos éons (ⲁⲓⲱⲛ, "eras, mundos"), sendo eles muitos, e olhavam sobre mim, alegrando-se de mim, não lhes tendo eu feito nada de mal; mas odiavam-me em vão. E quando as emissões do Authades viram os arcontes dos éons alegrando-se de mim, souberam que os arcontes d<span class="a" title="acrescentado ou reconstruído">os</span> éons não me auxiliarão. E ficaram firmes de coração aquelas emissões, estas que me oprimiam em uma violência; e a luz que eu não tinha tomado delas,</p>
+<p class="vs" id="v32-6" data-ref="32:6" data-rl="Pistis Sophia 32:6"><span class="v">6</span>tomaram-na de mim. Agora, pois, luz da verdade, tu sabes que foi na minha simplicidade que fiz estas <span class="a" title="acrescentado ou reconstruído">coisas</span>, pensando que é a ti que pertence a luz de face de leão. E o pecado que fiz está manifesto na tua presença. Não deixes, pois, que eu tenha falta, senhor, porque foi desde o início que confiei na tua luz. Senhor, luz das forças, não deixes, pois, que eu tenha falta da minha luz, porque foi por causa da tua ocasião e da tua luz que fiquei nesta opressão, e uma vergonha me cobriu. E por causa do motivo da tua luz tornei-me estranha aos meus irmãos, os invisíveis, e mais às grandes emissões de Barbelo<span class="orig"> (ⲃⲁⲣⲃⲏⲗⲱ)</span>. Foi porque tive zelo pela tua morada que estas <span class="a" title="acrescentado ou reconstruído">coisas</span> me aconteceram, ó luz; e veio sobre mim a ira do Authades, este que não obedeceu ao teu comando de emitir da emissão da força dele, porque fiquei no éon dele, não fazendo eu o mistério dele. E zombavam de mim</p>
+<p class="vs" id="v32-7" data-ref="32:7" data-rl="Pistis Sophia 32:7"><span class="v">7</span>todos os arcontes d<span class="a" title="acrescentado ou reconstruído">os</span> éons. E fiquei naquele lugar, lamentando-me, buscando a luz que vi na altura. E buscavam-me os guardas das portas dos éons, e escarneciam de mim todos os que permanecem no mistério deles.</p>
+<p class="vs" id="v32-8" data-ref="32:8" data-rl="Pistis Sophia 32:8"><span class="v">8</span>Eu, porém, olhava para cima, para a altura, para cima, para ti, luz; e confiei em ti. Agora, pois, luz das luzes, estou oprimida na escuridão dos caos. Se queres, pois, vir salvar-me,</p>
+<p class="vs" id="v32-9" data-ref="32:9" data-rl="Pistis Sophia 32:9"><span class="v">9</span>grande é a tua piedade: ouve-me em verdade. E salva-me. Salva-me da matéria desta escuridão, para que eu não afunde nela, para que eu seja salva das emissões do deus Authades, estas que me oprimem, e dos males delas. Não deixes que esta escuridão me afunde; e esta força de face de leão, não deixes que ela engula toda a minha força até o fim; e não deixes que este caos cubra a minha força.</p>
+<p class="vs" id="v32-10" data-ref="32:10" data-rl="Pistis Sophia 32:10"><span class="v">10</span>Ouve-me, luz, porque boa é a tua piedade, e olha sobre mim segundo a multidão da misericórdia da tua luz. Não voltes a tua face para longe de mim, porque estou muito angustiada. Apressa-te, ouve-me e salva a minha força. Salva-me por causa dos arcontes que me odeiam, porque és tu que conheces a minha opressão e a minha angústia e a angústia da minha força, que tomaram de mim. Estão na tua presença os que me lançaram <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> em todos estes males; trata-os segundo o que quiseres.</p>
+<p class="vs" id="v32-11" data-ref="32:11" data-rl="Pistis Sophia 32:11"><span class="v">11</span>A minha força olhou do meio dos caos e do meio das escuridões. Olhei à espera do meu consorte, que viesse e lutasse por mim, e não veio. E tinha olhado, <span class="a" title="acrescentado ou reconstruído">à espera de</span> que viesse e me desse força, e não o encontrei. E quando busquei a luz, deram-me uma escuridão; e quando busquei a minha força, deram-me uma matéria. Agora, pois, luz das luzes, a escuridão e a matéria que as emissões do Authades trouxeram sobre mim,</p>
+<p class="vs" id="v32-12" data-ref="32:12" data-rl="Pistis Sophia 32:12"><span class="v">12</span>que se tornem para elas uma cilada, e que elas se enredem ali dentro; e retribui-lhes, e que elas tropecem e não vão ao lugar do Authades delas.</p>
+<p class="vs" id="v32-13" data-ref="32:13" data-rl="Pistis Sophia 32:13"><span class="v">13</span>Que elas permaneçam na escuridão e não vejam a luz; que olhem para o caos em todo momento, e não deixes que olhem para a altura. Traz sobre elas a vingança delas, e que as alcance o teu julgamento. Não deixes que vão ao lugar delas, desde este momento, junto do deus Authades delas; e não deixes que as emissões dele vão aos lugares delas, desde este momento, porque é um ímpio e é um arrogante o deus delas. E ele pensava que foi por si mesmo que fez estes males, não sabendo mesmo que, se não me tivessem humilhado segundo a tua ordenança, ele não poderia contra mim; mas quando me humilhaste por meio da tua ordenança, perseguiram-me ainda mais, e as emissões deles acrescentaram fadiga à minha humilhação. E tiraram uma força de luz de mim, e ainda se puseram de novo a oprimir-me muito, para tirarem toda a luz que <span class="a" title="acrescentado ou reconstruído">está</span> em mim. Por causa daqueles em que me lançaram <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>,</p>
+<p class="vs" id="v32-14" data-ref="32:14" data-rl="Pistis Sophia 32:14"><span class="v">14</span>não deixes que elas vão para cima, ao décimo terceiro éon, o lugar da justiça, e não deixes que sejam contadas para dentro da porção dos que são purificados, e da luz deles; e não deixes que sejam contadas para dentro dos que se arrependerão com pressa, para receberem mistério com pressa na luz, porque tiraram a minha luz de mim, e a minha força começou a acabar em mim, e tive falta da minha luz. Agora, pois, luz que <span class="a" title="acrescentado ou reconstruído">está</span> em ti, a que está comigo, canto hinos ao teu nome, luz, em uma glória. E o meu hino, luz, que ele te agrade, como um mistério que supera,</p>
+<p class="vs" id="v32-15" data-ref="32:15" data-rl="Pistis Sophia 32:15"><span class="v">15</span>este que conduz para dentro das portas da luz, este que dirão os que se arrependerão, e purificarão a luz dele. Agora, pois, que todas as matérias se alegrem; buscai todos a luz, para que viva a força da vossa alma que <span class="a" title="acrescentado ou reconstruído">está</span> em vós, porque a luz ouviu as matérias, e não deixará matéria nenhuma, não a tendo purificado. Que as almas e as matérias</p>
+<p class="vs" id="v32-16" data-ref="32:16" data-rl="Pistis Sophia 32:16"><span class="v">16</span>bendigam o senhor de todos os éons, e as matérias, e todos os que <span class="a" title="acrescentado ou reconstruído">estão</span> nelas, porque Deus salvará a alma deles de toda matéria. E prepararão uma cidade na luz, e todas as almas que serão salvas habitarão naquela cidade e a herdarão. E a alma dos que receberão mistério estará naquele lugar, e os que receberam mistério no nome dele estarão nela.</p>
+</section>
+<section class="cap" id="c33" data-titulo="Capítulo 33"><h2 class="titulo"><small>Capítulo</small><span>33</span></h2>
+<p class="vs" id="v33-1" data-ref="33:1" data-rl="Pistis Sophia 33:1"><span class="v">1</span>Aconteceu, pois, dizendo Jesus<span class="orig"> (Iesous, ⲓ̅ⲥ̅)</span> estas palavras aos seus discípulos, disse-lhes: Este é o hino que a Pistis Sophia<span class="orig"> (ⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ)</span> disse no seu primeiro arrependimento, arrependendo-se por causa do seu pecado e dizendo toda coisa que lhe aconteceu. Agora, pois, aquele que tem ouvidos para ouvir, que ouça.</p>
+<p class="vs" id="v33-2" data-ref="33:2" data-rl="Pistis Sophia 33:2"><span class="v">2</span>Maria<span class="orig"> (ⲙⲁⲣⲓⲁ)</span> veio ainda à frente; disse: Meu senhor, o meu homem de luz tem ouvidos, e ouço na minha força de luz, e deixou-me sóbria o teu espírito que <span class="a" title="acrescentado ou reconstruído">está</span> comigo. Ouve, pois, e eu falarei sobre o arrependimento que a Pistis Sophia disse, dizendo o seu pecado e todas as <span class="a" title="acrescentado ou reconstruído">coisas</span> que lhe aconteceram. Foi por meio de Davi<span class="orig"> (Daueid, ⲇⲁⲩⲉⲓⲇ)</span>, o profeta, que a tua força de luz profetizou a respeito dela naquele tempo, no sexagésimo oitavo salmo: Deus, livra-me, porque águas vieram para dentro, até a minha alma.</p>
+<p class="vs" id="v33-3" data-ref="33:3" data-rl="Pistis Sophia 33:3"><span class="v">3</span>Atolei-me ou afundei no lodo do abismo, e não havia força.</p>
+<p class="vs" id="v33-4" data-ref="33:4" data-rl="Pistis Sophia 33:4"><span class="v">4</span>Vim aos <span class="a" title="acrescentado ou reconstruído">lugares</span> fundos <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> do mar; foi um redemoinho de vento que me afundou. Cansei-me, gritando; foi a minha garganta que ficou rouca. Os meus olhos acabaram, pondo eu o meu coração em Deus.</p>
+<p class="vs" id="v33-5" data-ref="33:5" data-rl="Pistis Sophia 33:5"><span class="v">5</span>Os que me odeiam em vão multiplicaram-se mais do que os cabelos da minha cabeça.</p>
+<p class="vs" id="v33-6" data-ref="33:6" data-rl="Pistis Sophia 33:6"><span class="v">6</span>Os meus inimigos, os que me perseguem em uma violência, ficaram fortes. As <span class="a" title="acrescentado ou reconstruído">coisas</span> que não roubei, exigiram-nas de mim. Deus, foste tu que conheceste a minha insensatez, e os meus pecados não se esconderam de ti. Não deixes que se envergonhem por minha causa os que perseveram à tua espera, senhor.</p>
+<p class="vs" id="v33-7" data-ref="33:7" data-rl="Pistis Sophia 33:7"><span class="v">7</span>Senhor das forças, não deixes que sejam abatidos por minha causa os que te buscam, senhor, Deus de Israel,</p>
+<p class="vs" id="v33-8" data-ref="33:8" data-rl="Pistis Sophia 33:8"><span class="v">8</span>Deus das forças, porque por tua causa carreguei sobre mim um insulto; a vergonha cobriu a minha face. Tornei-me estranho aos meus irmãos, estranho aos filhos da minha mãe, porque foi o zelo da tua casa que me comeu; os insultos dos que me insultam caíram sobre mim. Curvei a minha alma em um jejum; <span class="a" title="acrescentado ou reconstruído">isto</span> se tornou para mim um insulto. Vesti um pano de saco; tornei-me para eles uma parábola. Entretinham-se comigo <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> os que estão sentados às portas, e cantavam contra mim os que bebem o vinho.</p>
+<p class="vs" id="v33-9" data-ref="33:9" data-rl="Pistis Sophia 33:9"><span class="v">9</span>Eu, porém, orava com a minha alma para cima, a ti, senhor.</p>
+<p class="vs" id="v33-10" data-ref="33:10" data-rl="Pistis Sophia 33:10"><span class="v">10</span>É o tempo do que queres, Deus. Na multidão da tua piedade, ouve a minha salvação em verdade. Livra-me deste barro, para que eu não me atole nele. Que eu me salve dos que me odeiam e da profundeza das águas. Não deixes que um redemoinho de águas me afunde; não deixes que o abismo me engula; não deixes que um poço feche a sua boca sobre mim.</p>
+<p class="vs" id="v33-11" data-ref="33:11" data-rl="Pistis Sophia 33:11"><span class="v">11</span>Ouve-me, senhor, porque a tua piedade é bondosa; segundo a multidão da tua compaixão, olha sobre mim. Não vires a tua face para longe do teu servo, porque estou apertado.</p>
+<p class="vs" id="v33-12" data-ref="33:12" data-rl="Pistis Sophia 33:12"><span class="v">12</span>Ouve-me com pressa; presta atenção à minha alma e resgata-a. Salva-me por causa dos meus inimigos,</p>
+<p class="vs" id="v33-13" data-ref="33:13" data-rl="Pistis Sophia 33:13"><span class="v">13</span>pois és tu que conheces o meu insulto e a minha vergonha e o meu abatimento; todos os que me apertam <span class="a" title="acrescentado ou reconstruído">estão</span> na tua presença. O meu coração olhou à espera de um insulto e de uma miséria.</p>
+<p class="vs" id="v33-14" data-ref="33:14" data-rl="Pistis Sophia 33:14"><span class="v">14</span>Olhei à espera de quem se entristecerá comigo, não o encontrei; e quem me consolará, não o encontrei. Deram um amargor para a minha comida; deram-me a beber um vinagre na minha sede. Que a mesa deles se torne, na presença deles, uma cilada, e uma armadilha, e uma retribuição, e um tropeço. E curva as costas deles sempre.</p>
+<p class="vs" id="v33-15" data-ref="33:15" data-rl="Pistis Sophia 33:15"><span class="v">15</span>Derrama sobre eles a tua cólera, e que a ira da tua cólera os alcance.</p>
+<p class="vs" id="v33-16" data-ref="33:16" data-rl="Pistis Sophia 33:16"><span class="v">16</span>Que a morada deles se torne deserta, e não haja quem habite nas moradas deles, porque aquele a quem feriste,</p>
+<p class="vs" id="v33-17" data-ref="33:17" data-rl="Pistis Sophia 33:17"><span class="v">17</span>perseguiram-no; acrescentaram à dor da ferida deles; acrescentaram uma transgressão às transgressões deles. E não deixes que entrem na tua justiça. Que sejam apagados do livro dos que vivem, e não deixes que sejam escritos com os justos.</p>
+<p class="vs" id="v33-18" data-ref="33:18" data-rl="Pistis Sophia 33:18"><span class="v">18</span>Eu sou um pobre que também está em dor. Foi a salvação da tua face, Deus, que me recebeu a si. Bendirei o nome de Deus em um cântico, e o exaltarei em uma bênção. Agradará a Deus mais do que um bezerro novo, que lança chifre e casco. Que os pobres vejam e se regozijem. Buscai Deus, para que vivam as vossas almas, porque o senhor ouviu os pobres, e não desprezou os que <span class="a" title="acrescentado ou reconstruído">estão</span> no grilhão de cobre. Que bendigam o senhor os céus e a terra, o mar e todos os que <span class="a" title="acrescentado ou reconstruído">estão</span> nele, porque Deus salvará Sião<span class="orig"> (Sion, ⲥⲓⲱⲛ)</span>, e construirão as cidades da Judeia<span class="orig"> (Ioudaia, ⲓ̈ⲟⲩⲇⲁⲓⲁ)</span>, e habitarão ali, e a herdarão. A semente dos servos dele a possuirá, e os que amam o nome dele habitarão nela.</p>
+</section>
+<section class="cap" id="c34" data-titulo="Capítulo 34"><h2 class="titulo"><small>Capítulo</small><span>34</span></h2>
+<p class="vs" id="v34-1" data-ref="34:1" data-rl="Pistis Sophia 34:1"><span class="v">1</span>Aconteceu, pois, quando Maria<span class="orig"> (Mariham, ⲙⲁⲣⲓϩⲁⲙ)</span> acabou de dizer estas palavras a Jesus<span class="orig"> (Iesous, ⲓ̅ⲥ̅)</span> no meio dos discípulos, disse-lhe: Meu senhor, esta é a solução do mistério do arrependimento da Pistis Sophia<span class="orig"> (ⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ)</span>.</p>
+<p class="vs" id="v34-2" data-ref="34:2" data-rl="Pistis Sophia 34:2"><span class="v">2</span>Aconteceu, pois, quando Jesus ouviu Maria dizendo estas palavras, disse-lhe: Muito bem, Maria, a bem-aventurada, a plenitude, ou a plenitude toda bem-aventurada, esta que chamarão bem-aventurada em toda geração.</p>
+</section>
+<section class="cap" id="c35" data-titulo="Capítulo 35"><h2 class="titulo"><small>Capítulo</small><span>35</span></h2>
+<p class="vs" id="v35-1" data-ref="35:1" data-rl="Pistis Sophia 35:1"><span class="v">1</span>Continuou ainda Jesus<span class="orig"> (Iesous, ⲓ̅ⲥ̅)</span> na palavra; disse: Continuou ainda a Pistis Sophia<span class="orig"> (ⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ)</span>;</p>
+<p class="vs" id="v35-2" data-ref="35:2" data-rl="Pistis Sophia 35:2"><span class="v">2</span>cantou um outro segundo arrependimento, dizendo desta maneira: Luz das luzes, foi em ti que cri;</p>
+<p class="vs" id="v35-3" data-ref="35:3" data-rl="Pistis Sophia 35:3"><span class="v">3</span>não me deixes na escuridão até a consumação do meu tempo.</p>
+<p class="vs" id="v35-4" data-ref="35:4" data-rl="Pistis Sophia 35:4"><span class="v">4</span>Auxilia-me e salva-me nos teus mistérios. Inclina para mim o teu ouvido e salva-me. Que a força da tua luz me salve, e carrega-me para os éons (ⲁⲓⲱⲛ, "eras, mundos") que são altos, porque és tu que me salvarás e me levarás à altura dos teus éons. Salva-me, luz, da mão desta força de face de leão e da mão das emissões do deus Authades<span class="orig"> (ⲁⲩⲑⲁⲇⲏⲥ)</span>, porque és tu a luz: foi na tua luz que cri, e foi mesmo na tua luz que confiei desde o início. E cri nela desde a hora em que ela me emitiu; e foste tu mesmo que fizeste com que me emitissem. E eu também cri na tua luz desde o início. E quando cri em ti, os arcontes (ⲁⲣⲭⲱⲛ, "governantes") dos éons riam de mim, dizendo: Ela abandonou o seu mistério. És tu que me salvarás, e és tu o meu salvador, e és tu o meu mistério, luz. A minha boca encheu-se de glória, para que eu diga o mistério da tua grandeza em todo tempo. Agora, pois, luz, não me deixes no caos na consumação de todo o meu tempo; não me deixes para trás, luz, porque tiraram de mim toda a minha força de luz, e rodearam-me todas as emissões do Authades. Quiseram tirar toda a minha luz de mim, até o fim, e vigiaram a minha força, dizendo umas às outras de uma vez: A luz me <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> deixou para trás; agarrai-a, e tiremos toda a luz que <span class="a" title="acrescentado ou reconstruído">está</span> nela.</p>
+<p class="vs" id="v35-5" data-ref="35:5" data-rl="Pistis Sophia 35:5"><span class="v">5</span>Por causa disto, pois, luz, não me abandones; volta-te, luz, e salva-me da mão destes sem piedade.</p>
+<p class="vs" id="v35-6" data-ref="35:6" data-rl="Pistis Sophia 35:6"><span class="v">6</span>Que caiam e fiquem sem força estes que querem tirar a minha força. Que se vistam da escuridão e fiquem em uma falta de força estes que querem tirar a minha força de luz de mim.</p>
+<p class="vs" id="v35-7" data-ref="35:7" data-rl="Pistis Sophia 35:7"><span class="v">7</span>Este, pois, é o segundo arrependimento que a Pistis Sophia disse, cantando hinos para cima, à luz.</p>
+</section>
+<section class="cap" id="c36" data-titulo="Capítulo 36"><h2 class="titulo"><small>Capítulo</small><span>36</span></h2>
+<p class="vs" id="v36-1" data-ref="36:1" data-rl="Pistis Sophia 36:1"><span class="v">1</span>Aconteceu, pois, quando Jesus<span class="orig"> (Iesous, ⲓ̅ⲥ̅)</span> acabou de dizer estas palavras aos seus discípulos,</p>
+<p class="vs" id="v36-2" data-ref="36:2" data-rl="Pistis Sophia 36:2"><span class="v">2</span>disse: Compreendeis de que maneira falo convosco?</p>
+<p class="vs" id="v36-3" data-ref="36:3" data-rl="Pistis Sophia 36:3"><span class="v">3</span>Pedro<span class="orig"> (Petros, ⲡⲉⲧⲣⲟⲥ)</span> saltou para a frente; disse a Jesus: Meu senhor,</p>
+<p class="vs" id="v36-4" data-ref="36:4" data-rl="Pistis Sophia 36:4"><span class="v">4</span>não poderemos suportar esta mulher, tomando ela o lugar de nós, e não deixou nenhum de nós falar, mas fala muitas vezes.</p>
+<p class="vs" id="v36-5" data-ref="36:5" data-rl="Pistis Sophia 36:5"><span class="v">5</span>Respondeu Jesus; disse aos seus discípulos: Aquele em quem ferver a força do seu espírito, para que compreenda o que digo,</p>
+<p class="vs" id="v36-6" data-ref="36:6" data-rl="Pistis Sophia 36:6"><span class="v">6</span>que venha à frente e fale.</p>
+<p class="vs" id="v36-7" data-ref="36:7" data-rl="Pistis Sophia 36:7"><span class="v">7</span>Contudo, pois, tu, Pedro: vejo a tua força em ti compreendendo a solução do mistério do arrependimento que a Pistis Sophia<span class="orig"> (ⲡⲓⲥⲧⲓⲥ ⲥⲟⲫⲓⲁ)</span> disse. Agora, pois, tu, Pedro, dize o pensamento do arrependimento dela no meio dos teus irmãos.</p>
+<p class="vs" id="v36-8" data-ref="36:8" data-rl="Pistis Sophia 36:8"><span class="v">8</span>Respondeu, porém, Pedro; disse a Jesus: Senhor,</p>
+<p class="vs" id="v36-9" data-ref="36:9" data-rl="Pistis Sophia 36:9"><span class="v">9</span>ouve, e eu direi o pensamento do arrependimento dela. Foi por meio de Davi<span class="orig"> (Daueid, ⲇⲁⲩⲉⲓⲇ)</span>, o profeta, que a tua força profetizou a respeito dela naquele tempo, dizendo o arrependimento dela no septuagésimo salmo: Deus, meu Deus, confiei em ti;</p>
+<p class="vs" id="v36-10" data-ref="36:10" data-rl="Pistis Sophia 36:10"><span class="v">10</span>não deixes que eu me envergonhe para sempre.</p>
+<p class="vs" id="v36-11" data-ref="36:11" data-rl="Pistis Sophia 36:11"><span class="v">11</span>Livra-me na tua justiça e salva-me.</p>
+<p class="vs" id="v36-12" data-ref="36:12" data-rl="Pistis Sophia 36:12"><span class="v">12</span>Inclina para mim o teu ouvido e livra-me. Torna-te para mim um deus de proteção e um lugar firme, para me livrar, porque és tu a minha firmeza e o meu lugar de refúgio. Meu Deus, livra-me da mão do pecador, e da mão do transgressor e do ímpio, porque és tu, senhor, a minha perseverança. Senhor, tu és a minha esperança desde a minha juventude.</p>
+<p class="vs" id="v36-13" data-ref="36:13" data-rl="Pistis Sophia 36:13"><span class="v">13</span>Firmei-me sobre ti desde o ventre; tu me trouxeste para fora do ventre da minha mãe. É em ti a minha lembrança em todo tempo. Tornei-me como os tolos para uma multidão;</p>
+<p class="vs" id="v36-14" data-ref="36:14" data-rl="Pistis Sophia 36:14"><span class="v">14</span>tu és o meu auxiliador e a minha firmeza; tu és o meu salvador, senhor. A minha boca encheu-se de bênção, para que eu bendiga a glória da tua grandeza o dia inteiro. Não me lances fora em um tempo de velhice; quando a minha alma se acabar, não me deixes para trás, porque os meus inimigos disseram o mal contra mim, e os que vigiam a minha alma tomaram conselho contra a minha alma, dizendo de uma vez: Deus o deixou para trás; correi e alcançai-o, porque não há quem o salve. Deus, presta atenção ao meu auxílio. Que se envergonhem e se acabem os que caluniam a minha alma.</p>
+<p class="vs" id="v36-15" data-ref="36:15" data-rl="Pistis Sophia 36:15"><span class="v">15</span>Que se vistam de uma vergonha e de um abatimento os que buscam males contra mim.</p>
+<p class="vs" id="v36-16" data-ref="36:16" data-rl="Pistis Sophia 36:16"><span class="v">16</span>Esta, pois, é a solução do segundo arrependimento que a Pistis Sophia disse.</p>
+</section>
+</div></main>
+
+<div id="rodape"><span id="rod-esq" title="Toque para alternar a informação"></span><span id="rod-dir"></span></div>
+<div id="prog"></div>
+<div id="marcador-canto"></div>
+
+<header id="topo">
+<button class="ic" id="bt-sumario" type="button" title="Sumário, marcadores e destaques (T)" aria-label="Sumário"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h11"/></svg></button>
+<div class="tit" id="topo-tit">Pistis Sophia</div>
+<button class="ic" id="bt-busca" type="button" title="Buscar no texto (/)" aria-label="Buscar"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>
+<button class="ic" id="bt-aa" type="button" title="Aparência do texto (A)" aria-label="Aparência"><span class="aa">Aa</span></button>
+<button class="ic" id="bt-marca" type="button" title="Marcar esta página (B)" aria-label="Marcador"><svg viewBox="0 0 24 24"><path d="M7 3.5h10v17l-5-4-5 4z"/></svg></button>
+</header>
+
+<div id="controle">
+<input type="range" id="ctl-faixa" min="0" max="444" step="1" value="0" aria-label="Posição no livro">
+<div class="linha"><span id="ctl-ref"></span><span id="ctl-pct"></span></div>
+<div class="nav"><button type="button" id="ctl-ant">‹ Capítulo anterior</button><button type="button" id="ctl-voltar" hidden></button><button type="button" id="ctl-prox">Próximo capítulo ›</button></div>
+</div>
+
+<div id="veu"></div>
+
+<aside id="gaveta-sumario" class="gaveta" aria-label="Sumário">
+<header><h3>Pistis Sophia</h3><button class="ic fecha" type="button" aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+<div class="abas" role="tablist"><button type="button" data-aba="sumario" aria-selected="true">Sumário</button><button type="button" data-aba="marcadores" aria-selected="false">Marcadores</button><button type="button" data-aba="destaques" aria-selected="false">Destaques</button></div>
+<ul class="lista" id="lista-sumario"></ul>
+<a class="estudo" href="pistis-sophia-leitura.html">Versão de estudo, com notas e copta</a>
+<a class="estudo" href="../../estante.html">Estante: todos os livros</a>
+</aside>
+
+<aside id="gaveta-busca" class="gaveta dir" aria-label="Busca">
+<header><h3>Buscar</h3><button class="ic fecha" type="button" aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+<input id="busca-campo" type="search" placeholder="Palavra ou nome (sem acento também serve)" autocomplete="off" spellcheck="false">
+<div id="busca-info"></div>
+<ul class="lista" id="lista-busca"></ul>
+</aside>
+
+<div id="aa" role="dialog" aria-label="Aparência do texto">
+<h4>Tema</h4>
+<div class="op temas" data-p="tema"><button type="button" data-v="branco">Branco</button><button type="button" data-v="sepia">Sépia</button><button type="button" data-v="verde">Verde</button><button type="button" data-v="preto">Preto</button><button type="button" data-v="sistema" title="Segue o claro ou escuro do sistema">Auto</button></div>
+<h4>Fonte</h4>
+<div class="op fontes" data-p="fonte"><button type="button" data-v="georgia">Georgia</button><button type="button" data-v="palatino">Palatino</button><button type="button" data-v="sans">Sem serifa</button></div>
+<h4>Tamanho</h4>
+<div class="tam"><button type="button" data-t="-1" style="font-size:13px" aria-label="Diminuir">A</button><div class="pontos" id="pontos"></div><button type="button" data-t="1" style="font-size:21px" aria-label="Aumentar">A</button></div>
+<h4>Espaçamento entre linhas</h4>
+<div class="op" data-p="linha"><button type="button" data-v="compacto">Compacto</button><button type="button" data-v="normal">Normal</button><button type="button" data-v="amplo">Amplo</button></div>
+<h4>Margens</h4>
+<div class="op" data-p="margem"><button type="button" data-v="estreita">Estreitas</button><button type="button" data-v="normal">Normais</button><button type="button" data-v="larga">Largas</button></div>
+<h4>Alinhamento</h4>
+<div class="op" data-p="alinha"><button type="button" data-v="justificado">Justificado</button><button type="button" data-v="esquerda">À esquerda</button></div>
+<h4>Leitura</h4>
+<div class="op" data-p="modo"><button type="button" data-v="paginas">Páginas</button><button type="button" data-v="rolagem">Rolagem</button></div>
+<div class="op" data-p="n" id="op-n" style="margin-top:6px"><button type="button" data-v="1">Uma página</button><button type="button" data-v="2">Duas páginas</button></div>
+<h4>Mostrar</h4>
+<label class="chk">Números dos versículos <input type="checkbox" data-p="numeros"></label>
+<label class="chk">Forma original entre parênteses <input type="checkbox" data-p="original"></label>
+<label class="chk">Marcas de tradução (cinza e ?) <input type="checkbox" data-p="marcas"></label>
+<button type="button" class="restaurar" id="restaurar">Restaurar o padrão</button>
+</div>
+
+<div id="sel-pop"><button type="button" data-a="destacar">Destacar</button><button type="button" data-a="copiar">Copiar</button><button type="button" data-a="buscar">Buscar</button><button type="button" data-a="estudo">Ver no estudo</button></div>
+<div id="aviso" role="status"></div>
+<script>
+/* Leitor dos livros traduzidos: páginas, sumário, busca, marcadores, destaques e ajustes de aparência.
+   Os dados do livro (título, prefixo das referências, unidade, versão de estudo) vêm de window.JUB. */
+(function () {
+  "use strict";
+  var D = document, R = D.documentElement, J = window.JUB, prefs = J.prefs;
+  function $(s, r) { return (r || D).querySelector(s); }
+  function $$(s, r) { return Array.prototype.slice.call((r || D).querySelectorAll(s)); }
+
+  /* Armazenamento no navegador; quando ele recusa (página aberta como data:), fica só na memória. */
+  var MEM = {};
+  function ler(k, padrao) {
+    try { var v = localStorage.getItem(J.chave + "-" + k); if (v !== null) return JSON.parse(v); }
+    catch (e) { if (k in MEM) return MEM[k]; }
+    return padrao;
+  }
+  function grava(k, v) {
+    MEM[k] = v;
+    /* a aparência vale para todos os livros; posição, marcadores e destaques, para cada livro */
+    try { localStorage.setItem(k === "prefs" ? "leitor-prefs" : J.chave + "-" + k, JSON.stringify(v)); } catch (e) {}
+  }
+
+  var leitor = $("#leitor"), fluxo = $("#fluxo");
+  var secoes = $$("section.cap", fluxo);
+  var VS = $$(".vs", fluxo), N = VS.length;
+  var acumulado = [], totalPal = 0;
+  VS.forEach(function (el, i) {
+    el._i = i;
+    el._sec = el.closest("section");
+    var num = $(".v", el);
+    el._texto = num ? el.textContent.slice(num.textContent.length) : el.textContent;
+    el._pal = (el._texto.match(/\S+/g) || []).length;
+    acumulado.push(totalPal);
+    totalPal += el._pal;
+  });
+  function ref(el) { return el ? el.getAttribute("data-ref") : ""; }
+  function refLonga(el) { return el.getAttribute("data-rl") || ref(el); }
+  function cauda(r) { return r.split(/[:,]/).pop(); }
+
+  var sec = null, pagina = 0, paginas = 1, passo = 1, mapa = [], ancora = null;
+  /* leitura: o ponto que o leitor escolheu ou alcançou virando páginas; os relayouts voltam a ele */
+  var leitura = null;
+  var historico = [];
+  var marcadores = ler("marcadores", []), destaques = ler("destaques", []);
+  var ppm = ler("ppm", 200), rodModo = ler("rodape", 0);
+  var suave = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+
+  function modoPag() { return R.getAttribute("data-modo") !== "rolagem"; }
+  function aberto() { return !!$(".gaveta.on") || $("#aa").classList.contains("on"); }
+
+  /* ---------- paginação ---------- */
+  function medir() {
+    if (!modoPag()) { fluxo.removeAttribute("style"); return; }
+    var W = leitor.clientWidth, H = leitor.clientHeight;
+    var dois = R.getAttribute("data-n") === "2";
+    var G = dois ? Math.max(40, Math.round(W * 0.06)) : 60;
+    passo = W + G;
+    fluxo.style.width = W + "px";
+    fluxo.style.height = H + "px";
+    fluxo.style.columnCount = dois ? "2" : "1";
+    fluxo.style.columnGap = G + "px";
+    fluxo.style.setProperty("--h", H + "px");
+  }
+  var faixaRange = D.createRange();
+  function faixa(el) {
+    faixaRange.selectNodeContents(el);
+    var rs = faixaRange.getClientRects();
+    if (!rs.length) rs = el.getClientRects();
+    if (!rs.length) return { ini: 0, fim: 0 };
+    var b = fluxo.getBoundingClientRect().left;
+    return { ini: Math.floor((rs[0].left - b + 2) / passo), fim: Math.floor((rs[rs.length - 1].left - b + 2) / passo) };
+  }
+  function abreSecao(s) {
+    if (sec === s) return;
+    if (sec) sec.classList.remove("atual");
+    sec = s;
+    sec.classList.add("atual");
+  }
+  function mapear() {
+    mapa = $$(".vs", sec).map(function (el) { var f = faixa(el); return { el: el, ini: f.ini, fim: f.fim }; });
+    var ult = sec.lastElementChild;
+    paginas = Math.max(1, (mapa.length ? mapa[mapa.length - 1].fim : faixa(ult).fim) + 1);
+  }
+  function mostra(p, anima) {
+    pagina = Math.max(0, Math.min(p, paginas - 1));
+    fluxo.classList.toggle("anima", !!anima);
+    fluxo.style.transform = "translateX(" + (-pagina * passo) + "px)";
+    atualiza();
+    leitura = ancora;
+  }
+  function irPara(el, anima) {
+    if (!el) return;
+    var s = el.tagName === "SECTION" ? el : el.closest("section");
+    if (modoPag()) {
+      if (s !== sec) { abreSecao(s); mapear(); anima = false; }
+      mostra(el === s ? 0 : faixa(el).ini, anima);
+    } else {
+      sec = s;
+      var alvo = el === s ? s : el;
+      leitor.scrollTop += alvo.getBoundingClientRect().top - leitor.getBoundingClientRect().top - (el === s ? 0 : 12);
+      atualiza();
+    }
+    leitura = el;
+  }
+  function refaz(alvo) {
+    alvo = alvo || leitura || secoes[0];
+    medir();
+    if (modoPag()) {
+      var s = alvo.tagName === "SECTION" ? alvo : alvo.closest("section");
+      if (sec) sec.classList.remove("atual");
+      sec = null;
+      abreSecao(s);
+      mapear();
+    }
+    irPara(alvo, false);
+  }
+
+  /* ---------- virar a página ---------- */
+  var ultimaVirada = Date.now();
+  function palavrasDaPagina(p) {
+    var t = 0;
+    mapa.forEach(function (m) { if (m.ini <= p && m.fim >= p) t += m.el._pal / (m.fim - m.ini + 1); });
+    return t;
+  }
+  function aprende() {
+    var agora = Date.now(), dt = agora - ultimaVirada;
+    ultimaVirada = agora;
+    if (!modoPag() || dt < 4000 || dt > 180000) return;
+    var pal = palavrasDaPagina(pagina);
+    if (pal < 20) return;
+    var taxa = pal / (dt / 60000);
+    ppm = Math.max(80, Math.min(600, ppm * 0.85 + taxa * 0.15));
+    grava("ppm", Math.round(ppm));
+  }
+  function proxima() {
+    if (!modoPag()) { leitor.scrollBy({ top: leitor.clientHeight * 0.9, behavior: suave }); return; }
+    if (pagina < paginas - 1) { aprende(); mostra(pagina + 1, true); return; }
+    var i = secoes.indexOf(sec);
+    if (i < secoes.length - 1) { aprende(); abreSecao(secoes[i + 1]); mapear(); mostra(0, false); }
+    else aviso("Fim do texto traduzido até aqui");
+  }
+  function anterior() {
+    if (!modoPag()) { leitor.scrollBy({ top: -leitor.clientHeight * 0.9, behavior: suave }); return; }
+    ultimaVirada = Date.now();
+    if (pagina > 0) { mostra(pagina - 1, true); return; }
+    var i = secoes.indexOf(sec);
+    if (i > 0) { abreSecao(secoes[i - 1]); mapear(); mostra(paginas - 1, false); }
+  }
+  function capituloAnterior() {
+    var s = secaoAtual(), i = secoes.indexOf(s);
+    var primeiro = $(".vs", s);
+    var noInicio = !ancora || ancora === s || ancora === primeiro && (!modoPag() || pagina === 0);
+    salvaHistorico();
+    irPara(noInicio && i > 0 ? secoes[i - 1] : s);
+  }
+  function proximoCapitulo() {
+    var i = secoes.indexOf(secaoAtual());
+    if (i < secoes.length - 1) { salvaHistorico(); irPara(secoes[i + 1]); }
+  }
+  function secaoAtual() { return ancora ? (ancora.tagName === "SECTION" ? ancora : ancora._sec) : secoes[0]; }
+
+  /* ---------- estado e rodapé ---------- */
+  function ancoraRolagem() {
+    var topo = leitor.getBoundingClientRect().top + 4;
+    var capa = secoes[0];
+    if (capa.getBoundingClientRect().bottom > topo + 60) return capa;
+    var lo = 0, hi = N - 1;
+    while (lo < hi) {
+      var m = (lo + hi) >> 1;
+      if (VS[m].getBoundingClientRect().bottom > topo) hi = m; else lo = m + 1;
+    }
+    return VS[lo];
+  }
+  function versosNaPagina() {
+    if (!modoPag()) return ancora && ancora._sec ? [ancora] : [];
+    return mapa.filter(function (m) { return m.ini <= pagina && m.fim >= pagina; }).map(function (m) { return m.el; });
+  }
+  function minutos(pal) {
+    var m = pal / ppm;
+    if (m < 1) return "menos de 1 min";
+    if (m < 60) return Math.round(m) + " min";
+    var h = Math.floor(m / 60), r = Math.round(m % 60);
+    return h + " h" + (r ? " " + r + " min" : "");
+  }
+  var tSalva = 0;
+  function atualiza() {
+    if (modoPag()) {
+      /* âncora: o primeiro versículo que começa nesta página; se nenhum começa, o que continua da anterior */
+      var comeca = null, continua = null;
+      for (var i = 0; i < mapa.length; i++) {
+        var m = mapa[i];
+        if (m.ini === pagina) { comeca = m.el; break; }
+        if (m.ini > pagina) break;
+        if (m.fim >= pagina && !continua) continua = m.el;
+      }
+      ancora = comeca || continua || sec;
+    } else {
+      ancora = ancoraRolagem();
+      sec = ancora.tagName === "SECTION" ? ancora : ancora._sec;
+    }
+    var s = secaoAtual(), titulo = s.getAttribute("data-titulo") || "";
+    $("#cabeca").textContent = titulo;
+    $("#topo-tit").textContent = titulo ? J.titulo + " · " + titulo : J.titulo;
+
+    var vis = versosNaPagina(), ult = vis.length ? vis[vis.length - 1] : null;
+    var lidas = ult ? acumulado[ult._i] + ult._pal : (ancora && ancora._sec ? acumulado[ancora._i] : 0);
+    if (!ult && ancora && ancora.tagName === "SECTION" && ancora !== secoes[0]) { var pv = $(".vs", ancora); lidas = pv ? acumulado[pv._i] : 0; }
+    var pct = Math.round(100 * lidas / totalPal);
+    $("#prog").style.width = pct + "%";
+    $("#rod-dir").textContent = s === secoes[0] ? "" : pct + "%";
+
+    var esq = "";
+    if (s !== secoes[0]) {
+      var i0 = ancora && ancora._sec ? ancora._i : ($(".vs", s) || VS[0])._i;
+      var ultSec = $$(".vs", s).pop();
+      var modo = rodModo % 4;
+      if (!modoPag() && modo === 2) modo = 3;
+      if (modo === 0) esq = minutos(acumulado[ultSec._i] + ultSec._pal - acumulado[i0]) + " restantes " + J.no;
+      else if (modo === 1) esq = minutos(totalPal - acumulado[i0]) + " restantes no livro";
+      else if (modo === 2) esq = "Página " + (pagina + 1) + " de " + paginas + " " + J.no;
+      else esq = "Posição " + (i0 + 1) + " de " + N;
+    }
+    $("#rod-esq").textContent = esq;
+
+    var faixaCtl = $("#ctl-faixa");
+    if (D.activeElement !== faixaCtl) faixaCtl.value = ancora && ancora._sec ? ancora._i : 0;
+    $("#ctl-ref").textContent = ancora && ancora._sec ? ref(ancora) : (s === secoes[0] ? "Capa" : titulo);
+    $("#ctl-pct").textContent = pct + "% lido";
+    var voltar = $("#ctl-voltar");
+    if (historico.length) {
+      var h = D.getElementById(historico[historico.length - 1]);
+      voltar.hidden = false;
+      voltar.textContent = "Voltar a " + (h && h._sec ? ref(h) : (h && h.getAttribute("data-titulo")) || "capa");
+    } else voltar.hidden = true;
+
+    var marcado = vis.some(function (el) { return marcadores.indexOf(el.id) >= 0; });
+    $("#marcador-canto").classList.toggle("on", marcado);
+    $("#bt-marca").classList.toggle("ativo", marcado);
+
+    clearTimeout(tSalva);
+    tSalva = setTimeout(function () { if (leitura) grava("pos", leitura.id); }, 300);
+  }
+
+  /* ---------- histórico de saltos ---------- */
+  function salvaHistorico() {
+    if (!ancora) return;
+    if (historico[historico.length - 1] !== ancora.id) historico.push(ancora.id);
+    if (historico.length > 30) historico.shift();
+  }
+  function volta() {
+    var id = historico.pop();
+    var el = id && D.getElementById(id);
+    if (el) irPara(el); else atualiza();
+  }
+
+  /* ---------- menus ---------- */
+  function mostraMenu(sim) { D.body.classList.toggle("chrome", sim); }
+  function fechaPaineis() {
+    $$(".gaveta.on").forEach(function (g) { g.classList.remove("on"); });
+    $("#veu").classList.remove("on");
+    $("#aa").classList.remove("on");
+    escondePop();
+  }
+  function fechaTudo() { fechaPaineis(); mostraMenu(false); }
+  function abreGaveta(id) {
+    fechaPaineis();
+    mostraMenu(false);
+    $(id).classList.add("on");
+    $("#veu").classList.add("on");
+  }
+
+  /* ---------- toques, deslizes, roda e teclado ---------- */
+  var IGNORA = "#topo,#controle,.gaveta,#aa,#sel-pop,#rod-esq,#veu,button,a,input,label,sup.d";
+  var x0 = null, y0 = 0;
+  D.addEventListener("pointerdown", function (e) {
+    if (e.button || e.target.closest(IGNORA)) { x0 = null; return; }
+    x0 = e.clientX; y0 = e.clientY;
+  });
+  D.addEventListener("pointerup", function (e) {
+    if (x0 === null) return;
+    var dx = e.clientX - x0, dy = e.clientY - y0;
+    x0 = null;
+    if (temSelecao()) return;
+    if (aberto()) { fechaPaineis(); return; }
+    if (modoPag() && Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.4) { mostraMenu(false); if (dx < 0) proxima(); else anterior(); return; }
+    if (Math.abs(dx) > 8 || Math.abs(dy) > 8) return;
+    if (D.body.classList.contains("chrome") && e.pointerType !== "mouse") { mostraMenu(false); return; }
+    var w = innerWidth;
+    if (!modoPag()) { mostraMenu(true); return; }
+    if (e.clientX < w * 0.28) anterior();
+    else if (e.clientX > w * 0.62) proxima();
+    else mostraMenu(!D.body.classList.contains("chrome"));
+  });
+
+  /* Com mouse, a barra de cima e o controle de baixo aparecem quando o ponteiro chega perto da borda
+     de cima ou de baixo, e somem sozinhos depois de um tempo parado longe deles. */
+  var tMenu = 0;
+  function agendaFecha(ms) {
+    clearTimeout(tMenu);
+    tMenu = setTimeout(function () {
+      if (aberto() || D.activeElement === $("#ctl-faixa") || $("#topo:hover, #controle:hover")) { agendaFecha(1500); return; }
+      mostraMenu(false);
+    }, ms || 2200);
+  }
+  D.addEventListener("pointermove", function (e) {
+    if (e.pointerType !== "mouse" || aberto()) return;
+    var perto = e.clientY < 90 || e.clientY > innerHeight - 120;
+    if (perto) { mostraMenu(true); agendaFecha(); }
+  });
+  D.addEventListener("pointercancel", function () { x0 = null; });
+
+  var rUlt = 0, rBloq = false, rAc = 0;
+  addEventListener("wheel", function (e) {
+    if (!modoPag() || e.ctrlKey || e.target.closest(".gaveta,#aa")) return;
+    e.preventDefault();
+    var t = Date.now();
+    if (t - rUlt > 220) { rBloq = false; rAc = 0; }
+    rUlt = t;
+    if (rBloq) return;
+    rAc += Math.abs(e.deltaY) >= Math.abs(e.deltaX) ? e.deltaY : e.deltaX;
+    if (Math.abs(rAc) >= 30) { rBloq = true; escondePop(); if (rAc > 0) proxima(); else anterior(); }
+  }, { passive: false });
+
+  D.addEventListener("keydown", function (e) {
+    if (e.target.matches && e.target.matches("input[type=search]")) { if (e.key === "Escape") fechaTudo(); return; }
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    var k = e.key, pag = modoPag();
+    if (k === "Escape") { fechaTudo(); return; }
+    if (aberto() && k !== "/") return;
+    var faz = true;
+    if (k === "ArrowRight" || k === "PageDown" || (pag && k === "ArrowDown")) proxima();
+    else if (k === "ArrowLeft" || k === "PageUp" || (pag && k === "ArrowUp")) anterior();
+    else if (k === " ") { if (e.shiftKey) anterior(); else proxima(); }
+    else if (!pag && k === "ArrowDown") leitor.scrollBy({ top: 70 });
+    else if (!pag && k === "ArrowUp") leitor.scrollBy({ top: -70 });
+    else if (k === "Home") irPara(secaoAtual());
+    else if (k === "End") { var vs = $$(".vs", secaoAtual()); irPara(vs[vs.length - 1]); }
+    else if (k === "/") abreBusca();
+    else if (k === "t" || k === "T") abreSumario("sumario");
+    else if (k === "b" || k === "B") alternaMarcador();
+    else if (k === "a" || k === "A") abreAa();
+    else faz = false;
+    if (faz) e.preventDefault();
+  });
+
+  var rolagemPendente = false;
+  leitor.addEventListener("scroll", function () {
+    if (modoPag() || rolagemPendente) return;
+    rolagemPendente = true;
+    requestAnimationFrame(function () { rolagemPendente = false; atualiza(); leitura = ancora; escondePop(); });
+  });
+
+  /* ---------- barra superior e controle ---------- */
+  $("#bt-sumario").addEventListener("click", function () { abreSumario("sumario"); });
+  $("#bt-busca").addEventListener("click", abreBusca);
+  $("#bt-aa").addEventListener("click", function (e) { e.stopPropagation(); if ($("#aa").classList.contains("on")) fechaPaineis(); else abreAa(); });
+  $("#bt-marca").addEventListener("click", alternaMarcador);
+  $("#veu").addEventListener("click", fechaPaineis);
+  $$(".gaveta .fecha").forEach(function (b) { b.addEventListener("click", fechaPaineis); });
+  $("#comecar").addEventListener("click", function () { irPara(secoes[1]); });
+  $("#rod-esq").addEventListener("click", function () { rodModo = (rodModo + 1) % 4; if (!modoPag() && rodModo === 2) rodModo = 3; grava("rodape", rodModo); atualiza(); });
+  var faixaCtl = $("#ctl-faixa");
+  faixaCtl.addEventListener("input", function () { $("#ctl-ref").textContent = ref(VS[+faixaCtl.value]); });
+  faixaCtl.addEventListener("change", function () { salvaHistorico(); irPara(VS[+faixaCtl.value]); faixaCtl.blur(); });
+  $("#ctl-ant").addEventListener("click", capituloAnterior);
+  $("#ctl-prox").addEventListener("click", proximoCapitulo);
+  $("#ctl-voltar").addEventListener("click", volta);
+
+  /* ---------- sumário, marcadores e destaques ---------- */
+  function esc(t) { return t.replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function trecho(t, n) { t = t.replace(/\s+/g, " ").trim(); return t.length > n ? t.slice(0, n).replace(/\s+\S*$/, "") + "…" : t; }
+  var abaAtual = "sumario";
+  function abreSumario(aba) {
+    abaAtual = aba || abaAtual;
+    $$("#gaveta-sumario .abas button").forEach(function (b) { b.setAttribute("aria-selected", String(b.dataset.aba === abaAtual)); });
+    var ul = $("#lista-sumario"), html = "";
+    if (abaAtual === "sumario") {
+      var atual = secaoAtual();
+      secoes.slice(1).forEach(function (s) {
+        var pv = $(".vs", s);
+        html += '<li' + (s === atual ? ' class="atual"' : "") + '><button type="button" data-ir="' + s.id + '"><span class="ref">' + esc(s.getAttribute("data-titulo")) + '</span><span class="trecho">' + esc(trecho(pv ? pv._texto : "", 110)) + "</span></button></li>";
+      });
+    } else {
+      var lista = (abaAtual === "marcadores" ? marcadores : destaques).map(function (id) { return D.getElementById(id); }).filter(Boolean);
+      lista.sort(function (a, b) { return a._i - b._i; });
+      lista.forEach(function (el) {
+        html += '<li><button type="button" data-ir="' + el.id + '"><span class="ref">' + esc(ref(el)) + '</span><span class="trecho">' + esc(trecho(el._texto, 140)) + '</span></button><button type="button" class="tira" data-tira="' + el.id + '" aria-label="Remover">×</button></li>';
+      });
+      if (!lista.length) html = '<li class="vazio">' + (abaAtual === "marcadores"
+        ? "Nenhum marcador ainda. Toque no centro da página e use o ícone de marcador no alto, ou a tecla B."
+        : "Nenhum destaque ainda. Selecione um trecho do texto e escolha Destacar.") + "</li>";
+    }
+    ul.innerHTML = html;
+    if (!$("#gaveta-sumario").classList.contains("on")) abreGaveta("#gaveta-sumario");
+    var a = $("li.atual", ul);
+    if (a) a.scrollIntoView({ block: "center" });
+  }
+  $$("#gaveta-sumario .abas button").forEach(function (b) { b.addEventListener("click", function () { abreSumario(b.dataset.aba); }); });
+  function cliqueLista(e) {
+    var tira = e.target.closest("[data-tira]");
+    if (tira) {
+      var id = tira.dataset.tira;
+      if (abaAtual === "marcadores") { marcadores = marcadores.filter(function (x) { return x !== id; }); grava("marcadores", marcadores); }
+      else { destaques = destaques.filter(function (x) { return x !== id; }); grava("destaques", destaques); pintaDestaques(); }
+      abreSumario(abaAtual);
+      atualiza();
+      return;
+    }
+    var b = e.target.closest("[data-ir]");
+    if (!b) return;
+    var el = D.getElementById(b.dataset.ir);
+    salvaHistorico();
+    fechaTudo();
+    irPara(el);
+    if (el.classList.contains("vs")) pisca(el);
+  }
+  $("#lista-sumario").addEventListener("click", cliqueLista);
+  $("#lista-busca").addEventListener("click", cliqueLista);
+
+  function alternaMarcador() {
+    var vis = versosNaPagina();
+    var ja = vis.filter(function (el) { return marcadores.indexOf(el.id) >= 0; }).map(function (el) { return el.id; });
+    if (ja.length) {
+      marcadores = marcadores.filter(function (x) { return ja.indexOf(x) < 0; });
+      aviso("Marcador removido");
+    } else if (ancora && ancora._sec) {
+      marcadores.push(ancora.id);
+      aviso("Marcador em " + ref(ancora));
+    } else return;
+    grava("marcadores", marcadores);
+    atualiza();
+  }
+  function pintaDestaques() { VS.forEach(function (el) { el.classList.toggle("destaque", destaques.indexOf(el.id) >= 0); }); }
+  function pisca(el) { el.classList.remove("piscar"); void el.offsetWidth; el.classList.add("piscar"); }
+
+  /* ---------- busca ---------- */
+  var indice = null;
+  function normaliza(t) {
+    var s = "", mapaPos = [];
+    for (var i = 0; i < t.length; i++) {
+      var n = t[i].normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+      for (var j = 0; j < n.length; j++) { s += n[j]; mapaPos.push(i); }
+    }
+    return { s: s, m: mapaPos };
+  }
+  function abreBusca(termo) {
+    abreGaveta("#gaveta-busca");
+    var c = $("#busca-campo");
+    if (typeof termo === "string") { c.value = termo; busca(); }
+    setTimeout(function () { c.focus(); c.select(); }, 60);
+  }
+  var tBusca = 0;
+  $("#busca-campo").addEventListener("input", function () { clearTimeout(tBusca); tBusca = setTimeout(busca, 180); });
+  function busca() {
+    var q = $("#busca-campo").value.trim(), ul = $("#lista-busca"), info = $("#busca-info");
+    if (q.length < 2) { ul.innerHTML = ""; info.textContent = q ? "Digite ao menos duas letras." : ""; return; }
+    if (!indice) indice = VS.map(function (el) { var n = normaliza(el._texto); return { el: el, t: el._texto, s: n.s, m: n.m }; });
+    var nq = normaliza(q).s, html = "", total = 0, ocorr = 0;
+    indice.forEach(function (it) {
+      var p = it.s.indexOf(nq);
+      if (p < 0) return;
+      total++;
+      for (var k = p; k >= 0; k = it.s.indexOf(nq, k + nq.length)) ocorr++;
+      if (total > 300) return;
+      var a = it.m[p], b = it.m[p + nq.length - 1] + 1;
+      var ini = Math.max(0, a - 55), fim = Math.min(it.t.length, b + 70);
+      var antes = it.t.slice(ini, a), depois = it.t.slice(b, fim);
+      if (ini > 0) antes = "…" + antes.replace(/^\S*\s/, "");
+      if (fim < it.t.length) depois = depois.replace(/\s\S*$/, "") + "…";
+      html += '<li><button type="button" data-ir="' + it.el.id + '"><span class="ref">' + esc(ref(it.el)) + '</span><span class="trecho">' + esc(antes) + "<mark>" + esc(it.t.slice(a, b)) + "</mark>" + esc(depois) + "</span></button></li>";
+    });
+    ul.innerHTML = html;
+    info.textContent = total ? ocorr + (ocorr === 1 ? " ocorrência" : " ocorrências") + " em " + total + (total === 1 ? " versículo" : " versículos") + (total > 300 ? " (mostrando 300)" : "") : "Nenhum resultado.";
+  }
+
+  /* ---------- seleção: destacar, copiar, buscar, ver no estudo ---------- */
+  var pop = $("#sel-pop"), selAtual = null;
+  function temSelecao() { var s = getSelection(); return s && !s.isCollapsed && s.toString().trim().length > 0; }
+  function versoDe(n) { var e = n && (n.nodeType === 1 ? n : n.parentElement); return e ? e.closest(".vs") : null; }
+  function escondePop() { pop.classList.remove("on"); selAtual = null; }
+  var tSel = 0;
+  D.addEventListener("selectionchange", function () { clearTimeout(tSel); tSel = setTimeout(avaliaSelecao, 160); });
+  function avaliaSelecao() {
+    if (!temSelecao()) { escondePop(); return; }
+    var s = getSelection(), r = s.getRangeAt(0);
+    if (!fluxo.contains(r.commonAncestorContainer)) { escondePop(); return; }
+    var a = versoDe(r.startContainer) || versoDe(r.endContainer), b = versoDe(r.endContainer) || a;
+    if (!a) { escondePop(); return; }
+    var lista = VS.slice(Math.min(a._i, b._i), Math.max(a._i, b._i) + 1);
+    selAtual = { versos: lista, texto: s.toString().replace(/\s+/g, " ").trim() };
+    var todos = lista.every(function (el) { return destaques.indexOf(el.id) >= 0; });
+    $('[data-a="destacar"]', pop).textContent = todos ? "Remover destaque" : "Destacar";
+    $('[data-a="buscar"]', pop).hidden = selAtual.texto.length > 40;
+    pop.classList.add("on");
+    var rc = r.getBoundingClientRect(), pw = pop.offsetWidth, ph = pop.offsetHeight;
+    var top = rc.top - ph - 10;
+    if (top < 8) top = rc.bottom + 10;
+    pop.style.top = Math.min(top, innerHeight - ph - 8) + "px";
+    pop.style.left = Math.max(8, Math.min(innerWidth - pw - 8, rc.left + rc.width / 2 - pw / 2)) + "px";
+  }
+  ["pointerdown", "mousedown"].forEach(function (t) { pop.addEventListener(t, function (e) { e.preventDefault(); }); });
+  pop.addEventListener("click", function (e) {
+    var b = e.target.closest("button");
+    if (!b || !selAtual) return;
+    var a = b.dataset.a, vs = selAtual.versos, texto = selAtual.texto;
+    var r = vs.length > 1 ? refLonga(vs[0]) + "–" + cauda(ref(vs[vs.length - 1])) : refLonga(vs[0]);
+    if (vs.length > 1 && vs[0]._sec !== vs[vs.length - 1]._sec) r = refLonga(vs[0]) + " a " + ref(vs[vs.length - 1]);
+    if (a === "destacar") {
+      var todos = vs.every(function (el) { return destaques.indexOf(el.id) >= 0; });
+      vs.forEach(function (el) {
+        var i = destaques.indexOf(el.id);
+        if (todos && i >= 0) destaques.splice(i, 1);
+        if (!todos && i < 0) destaques.push(el.id);
+      });
+      grava("destaques", destaques);
+      pintaDestaques();
+      aviso(todos ? "Destaque removido" : "Destaque salvo");
+    } else if (a === "copiar") {
+      copia("“" + texto + "” (" + r + ")");
+    } else if (a === "buscar") {
+      getSelection().removeAllRanges();
+      escondePop();
+      abreBusca(texto);
+      return;
+    } else if (a === "estudo") {
+      window.open(J.estudo + "#" + (vs[0].getAttribute("data-e") || vs[0].id), "_blank");
+    }
+    getSelection().removeAllRanges();
+    escondePop();
+  });
+  function copia(t) {
+    function reserva() {
+      var ta = D.createElement("textarea");
+      ta.value = t; ta.style.position = "fixed"; ta.style.opacity = "0";
+      D.body.appendChild(ta); ta.select();
+      try { D.execCommand("copy"); aviso("Copiado com a referência"); } catch (e) { aviso("Não foi possível copiar"); }
+      ta.remove();
+    }
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(t).then(function () { aviso("Copiado com a referência"); }, reserva);
+    else reserva();
+  }
+  var tAviso = 0;
+  function aviso(t) {
+    var a = $("#aviso");
+    a.textContent = t;
+    a.classList.add("on");
+    clearTimeout(tAviso);
+    tAviso = setTimeout(function () { a.classList.remove("on"); }, 1700);
+  }
+
+  /* ---------- painel Aa ---------- */
+  function tamAtual() { return prefs.tam == null ? J.tamPadrao() : prefs.tam; }
+  function marcaAa() {
+    $$("#aa .op").forEach(function (g) {
+      var v = g.dataset.p === "n" ? prefs.n : prefs[g.dataset.p];
+      $$("button", g).forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.v === v)); });
+    });
+    $$("#aa .chk input").forEach(function (c) { c.checked = prefs[c.dataset.p] === "sim"; });
+    var t = tamAtual(), html = "";
+    J.TAMS.forEach(function (px, i) { html += '<i class="' + (i <= t ? "on" : "") + '" data-i="' + i + '" title="' + px + ' px"></i>'; });
+    $("#pontos").innerHTML = html;
+    $("#op-n").hidden = innerWidth < 900 || prefs.modo === "rolagem";
+  }
+  function muda(k, v) {
+    var alvo = leitura;
+    prefs[k] = v;
+    grava("prefs", prefs);
+    J.aplica(prefs);
+    marcaAa();
+    refaz(alvo);
+  }
+  function abreAa() { fechaPaineis(); mostraMenu(true); marcaAa(); $("#aa").classList.add("on"); }
+  $$("#aa .op").forEach(function (g) {
+    g.addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) muda(g.dataset.p, b.dataset.v); });
+  });
+  $$("#aa .chk input").forEach(function (c) { c.addEventListener("change", function () { muda(c.dataset.p, c.checked ? "sim" : "nao"); }); });
+  $$("#aa .tam > button").forEach(function (b) {
+    b.addEventListener("click", function () { muda("tam", Math.max(0, Math.min(J.TAMS.length - 1, tamAtual() + Number(b.dataset.t)))); });
+  });
+  $("#pontos").addEventListener("click", function (e) { var i = e.target.closest("i"); if (i) muda("tam", Number(i.dataset.i)); });
+  $("#restaurar").addEventListener("click", function () {
+    for (var k in J.PADRAO) prefs[k] = J.PADRAO[k];
+    muda("tam", null);
+  });
+  D.addEventListener("pointerdown", function (e) {
+    if ($("#aa").classList.contains("on") && !e.target.closest("#aa,#bt-aa")) { $("#aa").classList.remove("on"); }
+  }, true);
+  if (window.matchMedia) {
+    var mq = matchMedia("(prefers-color-scheme: dark)");
+    if (mq.addEventListener) mq.addEventListener("change", function () { if (prefs.tema === "sistema") atualiza(); });
+  }
+
+  /* ---------- tamanho da janela ---------- */
+  var tRes = 0, largura = innerWidth, altura = innerHeight;
+  addEventListener("resize", function () {
+    clearTimeout(tRes);
+    tRes = setTimeout(function () {
+      if (innerWidth === largura && innerHeight === altura) return;
+      largura = innerWidth; altura = innerHeight;
+      var alvo = leitura;
+      J.aplica(prefs);
+      marcaAa();
+      refaz(alvo);
+    }, 140);
+  });
+
+  /* ---------- início ---------- */
+  pintaDestaques();
+  var hash = decodeURIComponent((location.hash || "").slice(1));
+  var inicial = (hash && D.getElementById(hash)) || D.getElementById(ler("pos", "") || "capa") || secoes[0];
+  if (inicial.tagName !== "SECTION" && !inicial.classList.contains("vs")) inicial = inicial.closest("section") || secoes[0];
+  refaz(inicial);
+  /* ao abrir, mostra a barra por alguns segundos para o leitor saber onde ficam as opções */
+  mostraMenu(true);
+  agendaFecha(3500);
+  if (D.fonts && D.fonts.ready) D.fonts.ready.then(function () { refaz(leitura); });
+})();
+</script>
+</body>
+</html>

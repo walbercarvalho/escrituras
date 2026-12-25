@@ -1,0 +1,342 @@
+{
+ "material": "Evangelho de Tomé",
+ "testemunho": "Nag Hammadi, Códice II, tratado 2 (NHC II,2)",
+ "coluna": "38",
+ "pagina": "38",
+ "linhas_codice": "38,1-34",
+ "ditos": "23 a 28 e começo do 29 (o dito 29 começa em 38,31 e termina em 39,2)",
+ "fonte": "01-fontes/copta-nag-hammadi/coptic-scriptorium-tome/thomas_gospel.xml (Paul Dilley, Coptic Scriptorium 6.2.0, CC-BY 4.0; F112).",
+ "conferencia": "Layton, em Nag Hammadi Codex II,2-7, vol. I (Brill), p. 64 e 66 / PDF 69 e 71 (copta de 38,1-34 e aparato); introdução, p. 10-13 / PDF 15-18. Fragmentos gregos, na edição de Attridge do mesmo volume: P. Oxy. 655, fragmento d, dito 24 (p. 117 / PDF 122); P. Oxy. 1, ditos 26 a 29 (p. 118-119 / PDF 123-124).",
+ "data": "24/12/2026",
+ "estado": "rascunho conferido, aprovado por Walber (F132), com as propostas do leitor independente já conferidas na fonte",
+ "linhas": [
+  {
+   "numero": "1",
+   "ditos": [
+    "23"
+   ],
+   "original": "ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉϯⲛⲁⲥⲉⲧⲡⲧⲏⲛⲉ ⲟⲩⲁ ⲉⲃⲟⲗ",
+   "analise": "ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous (Azevedo p. 72 / PDF 118) (Abbott-Smith p. 215 / PDF 229). ϫⲉ: abre a fala (Azevedo p. 168 / PDF 214). ϯⲛⲁⲥⲉⲧⲡⲧⲏⲛⲉ: futuro, eu escolherei (Azevedo p. 95 / PDF 141) vós, com ⲧⲏⲛⲉ por ⲧⲏⲩⲧⲛ̄ (Azevedo p. 102 / PDF 148). ⲟⲩⲁ ⲉⲃⲟⲗ: um (Azevedo p. 113 / PDF 159) de dentro de.",
+   "portugues": "(23) Disse Iesous: Eu vos escolherei, um dentre"
+  },
+  {
+   "numero": "2",
+   "original": "ϩⲛ̄ϣⲟ ⲁⲩⲱ ⲥⲛⲁⲩ ⲉⲃⲟⲗ ϩⲛ̄ⲧⲃⲁ ⲁⲩⲱ",
+   "analise": "ϩⲛ̄ϣⲟ: de dentro de mil (Azevedo p. 136 / PDF 182). ⲁⲩⲱ: e. ⲥⲛⲁⲩ ⲉⲃⲟⲗ ϩⲛ̄ⲧⲃⲁ: dois (Azevedo p. 89 / PDF 135) de dentro de dez mil (Azevedo p. 100 / PDF 146). ⲁⲩⲱ: e.",
+   "portugues": "mil, e dois dentre dez mil, e"
+  },
+  {
+   "numero": "3",
+   "ditos": [
+    "24"
+   ],
+   "original": "ⲥⲉⲛⲁⲱϩⲉ ⲉⲣⲁⲧⲟⲩ ⲉⲩⲟ ⲟⲩⲁ ⲟⲩⲱⲧ · ⲡⲉ",
+   "analise": "ⲥⲉⲛⲁⲱϩⲉ ⲉⲣⲁⲧⲟⲩ: futuro, eles ficarão de pé (Azevedo p. 127 / PDF 173), como em 36,4. ⲉⲩⲟ: circunstancial do estativo de ⲉⲓⲣⲉ, ser (Azevedo p. 27 / PDF 73). ⲟⲩⲁ ⲟⲩⲱⲧ: um só (Azevedo p. 118 / PDF 164); Layton, i.e. ⲛ̄ⲟⲩⲁ ⲛ̄ⲟⲩⲱⲧ. ⲡⲉ|ϫⲉ: disse, disseram.",
+   "portugues": "ficarão de pé, sendo um só. (24) Disseram"
+  },
+  {
+   "numero": "4",
+   "original": "ϫⲉⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ ϫⲉⲙⲁⲧⲥⲉⲃⲟⲛ⳿ ⲉⲡⲧⲟ",
+   "analise": "ⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ: os seus discípulos (Abbott-Smith p. 275 / PDF 289). ϫⲉ: abre a fala. ⲙⲁⲧⲥⲉⲃⲟⲛ⳿: imperativo de ⲧⲥⲁⲃⲟ, ensinar, mostrar (Azevedo p. 106 / PDF 152), a nós. ⲉⲡⲧⲟ|ⲡⲟⲥ: o lugar (Abbott-Smith p. 448 / PDF 462), grego τόπος.",
+   "portugues": "os seus discípulos: Mostra-nos o lugar"
+  },
+  {
+   "numero": "5",
+   "original": "ⲡⲟⲥ ⲉⲧⲕⲙ̄ⲙⲁⲩ ⲉⲡⲉⲓⲧⲁⲛⲁⲅⲕⲏ ⲉⲣⲟⲛ ⲧⲉ",
+   "analise": "ⲉⲧⲕⲙ̄ⲙⲁⲩ: em que tu [estás] ali; o lugar se repete com ⲙ̄ⲙⲁⲩ e cai. ⲉⲡⲉⲓ: grego ἐπεί, visto que (Abbott-Smith p. 165 / PDF 179). ⲧⲁⲛⲁⲅⲕⲏ ⲉⲣⲟⲛ ⲧⲉ: é a necessidade para nós, grego ἀνάγκη (Abbott-Smith p. 28 / PDF 42).",
+   "portugues": "em que estás, visto que nos é necessário"
+  },
+  {
+   "numero": "6",
+   "original": "ⲉⲧⲣⲛ̄ϣⲓⲛⲉ ⲛⲥⲱϥ⳿ ⲡⲉϫⲁϥ̂ ⲛⲁⲩ ϫⲉⲡⲉⲧⲉⲩ",
+   "analise": "ⲉⲧⲣⲛ̄ϣⲓⲛⲉ: que nós (Azevedo p. 105 / PDF 151) busquemos (Azevedo p. 133 / PDF 179). ⲛⲥⲱϥ⳿: atrás dele, o; no masculino, como lugar (Azevedo p. 62 / PDF 108). ⲡⲉϫⲁϥ̂ ⲛⲁⲩ: disse-lhes; ele, sem nome. ⲡⲉⲧⲉⲩ|ⲛ̄: aquele que tem.",
+   "portugues": "que o busquemos. Disse-lhes: Aquele que tem"
+  },
+  {
+   "numero": "7",
+   "original": "ⲛ̄ⲙⲁⲁϫⲉ ⲙ̄ⲙⲟϥ ⲙⲁⲣⲉϥ · ⲥⲱⲧⲙ̄ ⲟⲩⲛ̄ⲟⲩ",
+   "analise": "ⲙⲁⲁϫⲉ ⲙ̄ⲙⲟϥ: ouvido (Azevedo p. 44 / PDF 90), com o retomado e caído. ⲙⲁⲣⲉϥ · ⲥⲱⲧⲙ̄: optativo, que ele ouça (Azevedo p. 95 / PDF 141). ⲟⲩⲛ̄ⲟⲩ|ⲟⲉⲓⲛ: há (Azevedo p. 115 / PDF 161) luz (Azevedo p. 116 / PDF 162), sem artigo escrito.",
+   "portugues": "ouvidos, que ouça. Há luz"
+  },
+  {
+   "numero": "8",
+   "original": "ⲟⲉⲓⲛ⳿ ϣⲟⲟⲡ · ⲙ̄ⲫⲟⲩⲛ ⲛ̄ⲛⲟⲩⲣ̄ⲙ̄ⲟⲩⲟⲉⲓⲛ",
+   "analise": "ⲟⲩ|ⲟⲉⲓⲛ⳿ ϣⲟⲟⲡ: luz, existindo, estativo de ϣⲱⲡⲉ (Azevedo p. 140 / PDF 186). ⲙ̄ⲫⲟⲩⲛ: no interior (Azevedo p. 163 / PDF 209). ⲛ̄ⲛⲟⲩⲣ̄ⲙ̄ⲟⲩⲟⲉⲓⲛ: de um homem de luz, com ⲣⲙ̄- (Azevedo p. 81 / PDF 127); ⲛ dobrado (Layton, introdução, item 22.1, p. 12 / PDF 17).",
+   "portugues": "que existe dentro de um homem de luz,"
+  },
+  {
+   "numero": "9",
+   "original": "ⲁⲩⲱ ϥⲣ̄ⲟⲩⲟⲉⲓⲛ ⲉⲡⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ⳿ ⲉϥⲧⲙ̄",
+   "analise": "ⲁⲩⲱ: e. ϥⲣ̄ⲟⲩⲟⲉⲓⲛ: presente, ele faz luz, ilumina (Azevedo p. 116 / PDF 162) (nota T38-N05). ⲉⲡⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ⳿: o mundo (Abbott-Smith p. 255 / PDF 269) todo (Azevedo p. 102 / PDF 148). ⲉϥⲧⲙ̄|: condicional negativo, se ele não (Azevedo p. 103 / PDF 149).",
+   "portugues": "e ilumina o mundo todo. Se não"
+  },
+  {
+   "numero": "10",
+   "ditos": [
+    "25"
+   ],
+   "original": "ⲣ̄ⲟⲩⲟⲉⲓⲛ⳿ ⲟⲩⲕⲁⲕⲉ ⲡⲉ ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉⲙⲉⲣⲉ",
+   "analise": "ⲣ̄ⲟⲩⲟⲉⲓⲛ⳿: iluminar (Azevedo p. 116 / PDF 162). ⲟⲩⲕⲁⲕⲉ ⲡⲉ: é escuridão (Azevedo p. 30 / PDF 76). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ⲙⲉⲣⲉ|: imperativo de ⲙⲉ, amar (Azevedo p. 46 / PDF 92).",
+   "portugues": "ilumina, é escuridão. (25) Disse Iesous: Ama"
+  },
+  {
+   "numero": "11",
+   "original": "ⲡⲉⲕⲥⲟⲛ ⲛ̄ⲑⲉ ⲛ̄ⲧⲉⲕ⳿ⲯⲩⲭⲏ ⲉⲣⲓⲧⲏⲣⲉⲓ ⲙ̄ⲙⲟϥ",
+   "analise": "ⲡⲉⲕⲥⲟⲛ: o teu irmão (Azevedo p. 90 / PDF 136). ⲛ̄ⲑⲉ: como (Azevedo p. 63 / PDF 109). ⲛ̄ⲧⲉⲕ⳿ⲯⲩⲭⲏ: a tua alma (Azevedo p. 124 / PDF 170) (Abbott-Smith p. 488 / PDF 502). ⲉⲣⲓⲧⲏⲣⲉⲓ ⲙ̄ⲙⲟϥ: imperativo com ⲉⲣⲓ- e o grego τηρέω, guardar (Abbott-Smith p. 445 / PDF 459), a ele.",
+   "portugues": "o teu irmão como a tua alma, guarda-o"
+  },
+  {
+   "numero": "12",
+   "ditos": [
+    "26"
+   ],
+   "original": "ⲛ̄ⲑⲉ ⲛ̄ⲧⲉⲗⲟⲩ ⲙ̄ⲡⲉⲕ⳿ⲃⲁⲗ⳿ ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉⲡϫⲏ",
+   "analise": "ⲛ̄ⲑⲉ ⲛ̄ⲧⲉⲗⲟⲩ: como a pupila, ⲁⲗⲱ, ⲁⲗⲟⲩ (Azevedo p. 3 / PDF 49). ⲙ̄ⲡⲉⲕ⳿ⲃⲁⲗ⳿: do teu olho (Azevedo p. 10 / PDF 56). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ⲡϫⲏ: o cisco, lasca de palha ou serragem (Azevedo p. 169 / PDF 215).",
+   "portugues": "como a pupila do teu olho. (26) Disse Iesous: O cisco"
+  },
+  {
+   "numero": "13",
+   "original_recebido": "ⲉⲧϩⲙ̄ⲡⲃⲁⲗ ⲙ̄ⲡⲉⲕ⳿ⲥⲟⲛ ⲕⲛⲁⲩ ⲉⲣⲟϥ̂ ⲡⲥⲟⲓ",
+   "original": "ⲉⲧϩⲙ̄ⲡⲃⲁⲗ ⲙ̄ⲡⲉⲕ⳿ⲥⲟⲛ ⲕⲛⲁⲩ ⲉⲣⲟϥ̂ ⲡⲥⲟⲉⲓ",
+   "analise": "ⲉⲧϩⲙ̄ⲡⲃⲁⲗ ⲙ̄ⲡⲉⲕ⳿ⲥⲟⲛ: que está no olho do teu irmão. ⲕⲛⲁⲩ ⲉⲣⲟϥ̂: presente, tu o vês (Azevedo p. 58 / PDF 104), com o objeto antecipado. ⲡⲥⲟⲉⲓ: a trave, viga (Azevedo p. 90 / PDF 136).",
+   "portugues": "que está no olho do teu irmão, tu o vês; a trave,"
+  },
+  {
+   "numero": "14",
+   "original": "ⲇⲉ ⲉⲧϩⲙ̄ⲡⲉⲕⲃⲁⲗ⳿ ⲕⲛⲁⲩ ⲁⲛ ⲉⲣⲟϥ⳿ ϩⲟⲧⲁⲛ",
+   "analise": "ⲇⲉ: porém. ⲉⲧϩⲙ̄ⲡⲉⲕⲃⲁⲗ⳿: que está no teu olho. ⲕⲛⲁⲩ ⲁⲛ ⲉⲣⲟϥ⳿: presente negativo, tu não a vês. ϩⲟⲧⲁⲛ|: grego ὅταν, quando (Azevedo p. 159 / PDF 205).",
+   "portugues": "porém, que está no teu olho, não a vês. Quando"
+  },
+  {
+   "numero": "15",
+   "original": "ⲉⲕϣⲁⲛⲛⲟⲩϫⲉ ⲙ̄ⲡⲥⲟⲉⲓ ⲉⲃⲟⲗ ϩⲙ̄ⲡⲉⲕ⳿",
+   "analise": "ⲉⲕϣⲁⲛⲛⲟⲩϫⲉ: condicional, tu lançares (Azevedo p. 65 / PDF 111). ⲙ̄ⲡⲥⲟⲉⲓ: a trave (Azevedo p. 90 / PDF 136). ⲉⲃⲟⲗ ϩⲙ̄ⲡⲉⲕ⳿|: para fora de, o teu.",
+   "portugues": "lançares a trave para fora do teu"
+  },
+  {
+   "numero": "16",
+   "original": "ⲃⲁⲗ⳿ · ⲧⲟⲧⲉ ⲕⲛⲁⲛⲁⲩ ⲉⲃⲟⲗ ⲉⲛⲟⲩϫⲉ ⲙ̄ⲡϫⲏ",
+   "analise": "ⲃⲁⲗ⳿: olho (Azevedo p. 10 / PDF 56). ⲧⲟⲧⲉ: então (Abbott-Smith p. 448 / PDF 462). ⲕⲛⲁⲛⲁⲩ ⲉⲃⲟⲗ: futuro de ⲛⲁⲩ ⲉⲃⲟⲗ, poder ver (Azevedo p. 58 / PDF 104). ⲉⲛⲟⲩϫⲉ ⲙ̄ⲡϫⲏ: para lançar o cisco.",
+   "portugues": "olho, então poderás ver para lançar o cisco"
+  },
+  {
+   "numero": "17",
+   "ditos": [
+    "27"
+   ],
+   "original": "ⲉⲃⲟⲗ ϩⲙ̄ⲡⲃⲁⲗ ⲙ̄ⲡⲉⲕⲥⲟⲛ ⲉⲧⲉ⟨ⲧⲛ̄⟩ⲧⲙ̄ⲣ̄ⲛⲏ",
+   "analise": "ⲉⲃⲟⲗ ϩⲙ̄ⲡⲃⲁⲗ ⲙ̄ⲡⲉⲕⲥⲟⲛ: para fora do olho do teu irmão. ⲉⲧⲉ⟨ⲧⲛ̄⟩ⲧⲙ̄ⲣ̄ⲛⲏ|ⲥⲧⲉⲩⲉ: condicional negativo, se não jejuardes (Abbott-Smith p. 302 / PDF 316); ⟨ⲧⲛ̄⟩ é acréscimo de editor.",
+   "portugues": "para fora do olho do teu irmão. (27) Se não jejuardes"
+  },
+  {
+   "numero": "18",
+   "original": "ⲥⲧⲉⲩⲉ ⲉⲡⲕⲟⲥⲙⲟⲥ ⲧⲉⲧⲛⲁϩⲉ ⲁⲛ⳿ ⲉⲧⲙⲛⲧⲉ",
+   "analise": "ⲉⲡⲕⲟⲥⲙⲟⲥ: a, para com o mundo (Abbott-Smith p. 255 / PDF 269) (nota T38-N08). ⲧⲉⲧⲛⲁϩⲉ ⲁⲛ⳿: futuro negativo, não achareis (Azevedo p. 149 / PDF 195). ⲉⲧⲙⲛⲧⲉ|ⲣⲟ: o reino (Azevedo p. 80 / PDF 126).",
+   "portugues": "ao mundo, não achareis o reino;"
+  },
+  {
+   "numero": "19",
+   "original": "ⲣⲟ ⲉⲧⲉⲧⲛ̄ⲧⲙ̄ⲉⲓⲣⲉ ⲙ̄ⲡⲥⲁⲙⲃⲁⲧⲟⲛ ⲛ̄ⲥⲁⲃ⳿",
+   "analise": "ⲉⲧⲉⲧⲛ̄ⲧⲙ̄ⲉⲓⲣⲉ: condicional negativo, se não fizerdes (Azevedo p. 27 / PDF 73). ⲙ̄ⲡⲥⲁⲙⲃⲁⲧⲟⲛ: o sábado (Azevedo p. 82 / PDF 128) (Abbott-Smith p. 399 / PDF 413), com ⲙ na grafia. ⲛ̄ⲥⲁⲃ⳿|: em sábado, partido entre as linhas.",
+   "portugues": "se não fizerdes do sábado"
+  },
+  {
+   "numero": "20",
+   "ditos": [
+    "28"
+   ],
+   "original": "ⲃⲁⲧⲟⲛ ⲛ̄ⲧⲉⲧⲛⲁⲛⲁⲩ ⲁⲛ ⲉⲡⲉⲓⲱⲧ⳿ ⲡⲉϫⲉ",
+   "analise": "ⲥⲁⲃ|ⲃⲁⲧⲟⲛ: sábado (Azevedo p. 82 / PDF 128), sem artigo. ⲛ̄ⲧⲉⲧⲛⲁⲛⲁⲩ ⲁⲛ: futuro negativo, não vereis (Azevedo p. 58 / PDF 104). ⲉⲡⲉⲓⲱⲧ⳿: o pai (Azevedo p. 28 / PDF 74); Pai, com maiúscula (F119). ⲡⲉϫⲉ|: disse.",
+   "portugues": "sábado, não vereis o Pai. (28) Disse"
+  },
+  {
+   "numero": "21",
+   "original": "ⲓ︤ⲥ︥ ϫⲉⲁⲉⲓⲱϩⲉ ⲉⲣⲁⲧ⳿ ϩⲛ̄ⲧⲙⲏⲧⲉ ⲙ̄ⲡⲕⲟⲥ",
+   "analise": "ⲓ︤ⲥ︥: Iesous. ϫⲉⲁⲉⲓⲱϩⲉ ⲉⲣⲁⲧ⳿: perfeito, fiquei de pé (Azevedo p. 127 / PDF 173). ϩⲛ̄ⲧⲙⲏⲧⲉ: no meio (Azevedo p. 48 / PDF 94). ⲙ̄ⲡⲕⲟⲥ|ⲙⲟⲥ: do mundo.",
+   "portugues": "Iesous: Fiquei de pé no meio do"
+  },
+  {
+   "numero": "22",
+   "original": "ⲙⲟⲥ ⲁⲩⲱ ⲁⲉⲓⲟⲩⲱⲛϩ ⲉⲃⲟⲗ ⲛⲁⲩ ϩⲛ̄ⲥⲁⲣⲝ",
+   "analise": "ⲕⲟⲥ|ⲙⲟⲥ: mundo (Abbott-Smith p. 255 / PDF 269). ⲁⲩⲱ: e. ⲁⲉⲓⲟⲩⲱⲛϩ ⲉⲃⲟⲗ ⲛⲁⲩ: perfeito, manifestei-me (Azevedo p. 118 / PDF 164) a eles. ϩⲛ̄ⲥⲁⲣⲝ: em carne (Azevedo p. 84 / PDF 130) (Abbott-Smith p. 402 / PDF 416), sem artigo.",
+   "portugues": "mundo, e manifestei-me a eles em carne."
+  },
+  {
+   "numero": "23",
+   "original": "ⲁⲉⲓϩⲉ ⲉⲣⲟⲟⲩ ⲧⲏⲣⲟⲩ ⲉⲩⲧⲁϩⲉ ⲙ̄ⲡⲓϩⲉ ⲉⲗⲁ",
+   "analise": "ⲁⲉⲓϩⲉ ⲉⲣⲟⲟⲩ ⲧⲏⲣⲟⲩ: perfeito, achei-os (Azevedo p. 149 / PDF 195) a todos (Azevedo p. 102 / PDF 148). ⲉⲩⲧⲁϩⲉ: circunstancial do estativo de ϯϩⲉ, embriagar-se (Azevedo p. 103 / PDF 149). ⲙ̄ⲡⲓϩⲉ ⲉⲗⲁ|ⲁⲩ: perfeito negativo, não achei nenhum (Azevedo p. 40 / PDF 86).",
+   "portugues": "Achei-os a todos embriagados; não achei nenhum"
+  },
+  {
+   "numero": "24",
+   "original": "ⲁⲩ ⲛ̄ϩⲏⲧⲟⲩ ⲉϥⲟⲃⲉ ⲁⲩⲱ ⲁⲧⲁⲯⲩⲭⲏ ϯⲧⲕⲁⲥ",
+   "analise": "ⲛ̄ϩⲏⲧⲟⲩ: entre eles (Azevedo p. 150 / PDF 196). ⲉϥⲟⲃⲉ: circunstancial do estativo de ⲉⲓⲃⲉ, ter sede (Azevedo p. 25 / PDF 71). ⲁⲩⲱ: e. ⲁⲧⲁⲯⲩⲭⲏ ϯⲧⲕⲁⲥ: perfeito, a minha alma (Azevedo p. 124 / PDF 170) sentiu dor; à letra, deu dor (Azevedo p. 103 / PDF 149) (nota T38-N11).",
+   "portugues": "entre eles com sede. E a minha alma sentiu dor"
+  },
+  {
+   "numero": "25",
+   "original": "ⲉϫⲛ̄ⲛ̄ϣⲏⲣⲉ ⲛ̄ⲣ̄ⲣⲱⲙⲉ ϫⲉϩⲛ̄ⲃⲗ︦ⲗⲉⲉⲩ",
+   "analise": "ⲉϫⲛ̄ⲛ̄ϣⲏⲣⲉ: sobre (Azevedo p. 22 / PDF 68) os filhos (Azevedo p. 132 / PDF 178). ⲛ̄ⲣ̄ⲣⲱⲙⲉ: dos homens (Azevedo p. 81 / PDF 127), com ⲣ por ⲛ diante de ⲣ. ϫⲉϩⲛ̄ⲃⲗ︦ⲗⲉⲉⲩ|ⲉ ⲛⲉ: porque são cegos, plural de ⲃⲗ̄ⲗⲉ (Azevedo p. 12 / PDF 58).",
+   "portugues": "sobre os filhos dos homens, porque são cegos"
+  },
+  {
+   "numero": "26",
+   "original": "ⲉ ⲛⲉ ϩⲙ̄ⲡⲟⲩϩⲏⲧ⳿ ⲁⲩⲱ ⲥⲉⲛⲁⲩ ⲉⲃⲟⲗ ⲁⲛ",
+   "analise": "ⲛⲉ: são. ϩⲙ̄ⲡⲟⲩϩⲏⲧ⳿: no coração deles (Azevedo p. 151 / PDF 197). ⲁⲩⲱ: e. ⲥⲉⲛⲁⲩ ⲉⲃⲟⲗ ⲁⲛ: presente negativo de ⲛⲁⲩ ⲉⲃⲟⲗ, poder ver (Azevedo p. 58 / PDF 104), como em 38,16.",
+   "portugues": "no seu coração, e não podem ver;"
+  },
+  {
+   "numero": "27",
+   "original": "ϫⲉⲛ̄ⲧⲁⲩⲉⲓ ⲉⲡⲕⲟⲥⲙⲟⲥ ⲉⲩϣⲟⲩⲉⲓⲧ⳿ · ⲉⲩ",
+   "analise": "ϫⲉⲛ̄ⲧⲁⲩⲉⲓ: porque vieram, perfeito com ⲛ̄ⲧⲁ- (Azevedo p. 25 / PDF 71). ⲉⲡⲕⲟⲥⲙⲟⲥ: ao mundo. ⲉⲩϣⲟⲩⲉⲓⲧ⳿: circunstancial do estativo de ϣⲟⲩⲟ, estar vazio (Azevedo p. 138 / PDF 184). ⲉⲩ|ϣⲓⲛⲉ: circunstancial, buscando.",
+   "portugues": "porque vieram ao mundo vazios, buscando"
+  },
+  {
+   "numero": "28",
+   "original": "ϣⲓⲛⲉ ⲟⲛ ⲉⲧⲣⲟⲩⲉⲓ ⲉⲃⲟⲗ ϩⲙ̄ⲡⲕⲟⲥⲙⲟⲥ",
+   "analise": "ϣⲓⲛⲉ: buscar (Azevedo p. 133 / PDF 179). ⲟⲛ: também, de novo, ainda (Azevedo p. 68 / PDF 114). ⲉⲧⲣⲟⲩⲉⲓ ⲉⲃⲟⲗ: que eles saiam (Azevedo p. 105 / PDF 151) (Azevedo p. 25 / PDF 71). ϩⲙ̄ⲡⲕⲟⲥⲙⲟⲥ: do mundo.",
+   "portugues": "também sair do mundo"
+  },
+  {
+   "numero": "29",
+   "original": "ⲉⲩϣⲟⲩⲉⲓⲧ⳿ ⲡⲗⲏⲛ ⲧⲉⲛⲟⲩ ⲥⲉⲧⲟϩⲉ ϩⲟ",
+   "analise": "ⲉⲩϣⲟⲩⲉⲓⲧ⳿: vazios (Azevedo p. 138 / PDF 184), a mesma palavra de 38,27. ⲡⲗⲏⲛ: grego πλήν, contudo (Abbott-Smith p. 365 / PDF 379). ⲧⲉⲛⲟⲩ: agora (Azevedo p. 115 / PDF 161). ⲥⲉⲧⲟϩⲉ: presente do estativo, estão embriagados (Azevedo p. 103 / PDF 149). ϩⲟ|ⲧⲁⲛ: quando.",
+   "portugues": "vazios. Contudo, agora estão embriagados;"
+  },
+  {
+   "numero": "30",
+   "original": "ⲧⲁⲛ ⲉⲩϣⲁⲛⲛⲉϩⲡⲟⲩⲏⲣⲡ⳿ ⲧⲟⲧⲉ ⲥⲉⲛⲁⲣ̄",
+   "analise": "ϩⲟ|ⲧⲁⲛ ⲉⲩϣⲁⲛⲛⲉϩ-: quando, condicional de ⲛⲟⲩϩⲉ, sacudir, lançar de si (Azevedo p. 64 / PDF 110). ⲡⲟⲩⲏⲣⲡ⳿: o vinho deles (Azevedo p. 24 / PDF 70). ⲧⲟⲧⲉ: então (Abbott-Smith p. 448 / PDF 462). ⲥⲉⲛⲁⲣ̄|: futuro, eles.",
+   "portugues": "quando sacudirem o seu vinho, então se"
+  },
+  {
+   "numero": "31",
+   "ditos": [
+    "29"
+   ],
+   "original": "ⲙⲉⲧⲁⲛⲟⲉⲓ ⲡⲉϫⲉⲓ︤ⲥ︥ ⲉϣϫⲉⲛ̄ⲧⲁⲧⲥⲁⲣⲝ⳿",
+   "analise": "ⲙⲉⲧⲁⲛⲟⲉⲓ: grego μετανοέω, mudar de pensamento, arrepender-se (Abbott-Smith p. 287 / PDF 301). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ⲉϣϫⲉⲛ̄ⲧⲁⲧⲥⲁⲣⲝ⳿|: se (Azevedo p. 22 / PDF 68) a carne (Azevedo p. 84 / PDF 130), com o perfeito ⲛ̄ⲧⲁ-.",
+   "portugues": "arrependerão. (29) Disse Iesous: Se a carne"
+  },
+  {
+   "numero": "32",
+   "original": "ϣⲱⲡⲉ ⲉⲧⲃⲉⲡⲛ︤ⲁ︥ ⲟⲩϣⲡⲏⲣⲉ ⲧⲉ ⲉϣ",
+   "analise": "ϣⲱⲡⲉ: vir a ser (Azevedo p. 140 / PDF 186). ⲉⲧⲃⲉⲡⲛ︤ⲁ︥: por causa de (Azevedo p. 21 / PDF 67) o espírito (Azevedo p. 73 / PDF 119) (Abbott-Smith p. 367 / PDF 381); Layton, i.e. ⲡⲡⲛ︤ⲁ︥, com artigo. ⲟⲩϣⲡⲏⲣⲉ ⲧⲉ: é uma maravilha (Azevedo p. 137 / PDF 183). ⲉϣ|ϫⲉ: se.",
+   "portugues": "veio a ser por causa do espírito, é uma maravilha; se"
+  },
+  {
+   "numero": "33",
+   "original": "ϫⲉ ⲡⲛ︤ⲁ︥ ⲇⲉ ⲉⲧⲃⲉⲡⲥⲱⲙⲁ ⲟⲩϣⲡⲏⲣⲉ",
+   "analise": "ⲉϣ|ϫⲉ ⲡⲛ︤ⲁ︥ ⲇⲉ: se o espírito, porém; o verbo não se repete. ⲉⲧⲃⲉⲡⲥⲱⲙⲁ: por causa do corpo (Azevedo p. 94 / PDF 140) (Abbott-Smith p. 437 / PDF 451). ⲟⲩϣⲡⲏⲣⲉ|: uma maravilha.",
+   "portugues": "o espírito, porém, por causa do corpo, é uma maravilha"
+  },
+  {
+   "numero": "34",
+   "original": "ⲛ̄ϣⲡⲏⲣⲉ ⲡⲉ ⲁⲗⲗⲁ ⲁⲛⲟⲕ⳿ ϯⲣ̄ϣⲡⲏⲣⲉ",
+   "analise": "ⲛ̄ϣⲡⲏⲣⲉ ⲡⲉ: de maravilha, é. ⲁⲗⲗⲁ: mas (Azevedo p. 3 / PDF 49). ⲁⲛⲟⲕ⳿ ϯⲣ̄ϣⲡⲏⲣⲉ: eu, realçado; presente, eu me maravilho (Azevedo p. 137 / PDF 183), como em 32,18.",
+   "portugues": "de maravilha. Mas eu me maravilho"
+  }
+ ],
+ "diferencas_layton": [
+  "38,13: Dilley ⲡⲥⲟⲓ; Layton ⲡⲥⲟⲉⲓ. Conferido na imagem; o copta mostrado é o de Layton.",
+  "38,17: Layton acrescenta ⟨ⲡⲉϫⲉ ⲓ̅ⲥ̅ ϫⲉ⟩, disse Iesous, antes de ⲉⲧⲉⲧⲛ̄ (de Guillaumont, com o grego); Dilley não. O acréscimo ⟨ⲧⲛ̄⟩ é igual nos dois.",
+  "38,8: Dilley ⲛ̄ⲛⲟⲩⲣ̄ⲙ̄ⲟⲩⲟⲉⲓⲛ, com traço sobre ⲣ e ⲙ; Layton ⲛ̄ⲛⲟⲩⲣⲙ̄ⲟⲩⲟⲉⲓⲛ, com traço só sobre ⲙ.",
+  "38,6 e 38,18: Layton ⲛ̄ⲥⲱϥ' e ⲉⲧⲙⲛ̄ⲧⲉ, com traço sobre ⲛ, que falta em Dilley.",
+  "38,1 e 38,34: Layton põe ponto de leitura duvidosa sob ⲧ de ⲥⲉⲧⲡ e sob ⲣ de ϣⲡⲏⲣⲉ; Dilley não.",
+  "Em várias linhas, Layton tem apóstrofo onde Dilley põe o ponto ·."
+ ],
+ "fecho_diferencas": "Nenhuma muda o sentido. Em 38,13 fica a letra de Layton (F121); nas outras, o texto de Dilley.",
+ "notas": [
+  {
+   "id": "T38-N01",
+   "linhas": "38,1-3",
+   "texto": "Um dentre mil. ⲉⲃⲟⲗ ϩⲛ̄ é de dentro de, de entre. Vos, no plural, é o objeto do verbo, e um e dois vêm depois como explicação. Ficarão de pé, sendo um só repete as expressões de 36,4 (T36-N02) e de 33,10; o copta não diz diante de quem."
+  },
+  {
+   "id": "T38-N02",
+   "linhas": "38,3-9",
+   "texto": "Grego do dito 24. O fragmento d de P. Oxy. 655 (Attridge p. 117 / PDF 122) conserva só fins de linha: φ]ωτεινῷ, luminoso, κ]όσμῳ, mundo, e letras soltas. Nada muda o sentido do copta."
+  },
+  {
+   "id": "T38-N03",
+   "linhas": "38,4-6",
+   "texto": "O lugar em que estás. ⲙⲁⲧⲥⲉⲃⲟⲛ é imperativo de ⲧⲥⲁⲃⲟ, tornar sábio, ensinar, mostrar (Azevedo p. 106 / PDF 152). ⲁⲛⲁⲅⲕⲏ é necessidade, e também coação (Abbott-Smith p. 28 / PDF 42); o português diz nos é necessário para não repetir necessidade, que em 37,14 traduz ⲭⲣⲉⲓⲁ."
+  },
+  {
+   "id": "T38-N04",
+   "linhas": "38,7-8",
+   "texto": "Há luz que existe dentro de um homem de luz. ⲣⲙ̄ⲟⲩⲟⲉⲓⲛ é homem de luz, com a forma curta de ⲣⲱⲙⲉ (Azevedo p. 81 / PDF 127), como ⲣⲙⲛ̄ϩⲏⲧ, sensato. O texto diz homem de luz, e não homem iluminado."
+  },
+  {
+   "id": "T38-N05",
+   "linhas": "38,9-10",
+   "texto": "E ilumina. O sujeito copta é ϥ, ele, que pode ser a luz ou o homem de luz, as duas palavras masculinas em copta. O português não põe pronome, e as duas leituras continuam abertas. O mesmo vale para se não ilumina, é escuridão."
+  },
+  {
+   "id": "T38-N06",
+   "linhas": "38,10-12",
+   "texto": "Como a tua alma. ⲯⲩⲭⲏ é alma e também vida (Abbott-Smith p. 488 / PDF 502). Guarda traduz o grego τηρέω (Abbott-Smith p. 445 / PDF 459); em 34,15 guardo traduz o verbo copta ϩⲁⲣⲉϩ, com o mesmo sentido. O dito 25 não tem fragmento grego."
+  },
+  {
+   "id": "T38-N07",
+   "linhas": "38,12-17",
+   "texto": "Cisco e trave. ϫⲏ é partícula de palha ou serragem (Azevedo p. 169 / PDF 215) e ⲥⲟⲓ é viga de madeira (p. 90 / PDF 136). Poderás ver traduz ⲛⲁⲩ ⲉⲃⲟⲗ, que o dicionário dá como ser capaz de ver (p. 58 / PDF 104); a mesma expressão volta em 38,26. Do grego (P. Oxy. 1, linhas 1 a 4; Attridge p. 118 / PDF 123) resta o fim do dito, com o mesmo sentido. Em 38,13 o arquivo de Dilley tem ⲡⲥⲟⲓ, e a imagem de Layton tem ⲡⲥⲟⲉⲓ, como em 38,15; fica a de Layton (F121)."
+  },
+  {
+   "id": "T38-N08",
+   "linhas": "38,17-18",
+   "texto": "Se não jejuardes ao mundo. O códice começa o dito 27 sem disse Iesous. Layton acrescenta a fórmula entre ⟨ ⟩, com base no grego, que tem λέγει Ἰ(ησοῦ)ς; Dilley não a põe, e a tradução também não. O copta tem ⲉⲡⲕⲟⲥⲙⲟⲥ, a, para com o mundo; o grego tem νηστεύσηται τὸν κόσμον (Attridge, i.e. νηστεύσητε), jejuardes o mundo. O sentido parece ser abster-se do mundo; fica o literal. O grego diz τὴν βασιλείαν τοῦ θ(εο)ῦ, o reino de Deus, e o copta só o reino (P. Oxy. 1, linhas 4 a 8; Attridge p. 118 / PDF 123)."
+  },
+  {
+   "id": "T38-N09",
+   "linhas": "38,19-20",
+   "texto": "Fizerdes do sábado sábado. O copta escreve o mesmo nome de duas formas, ⲥⲁⲙⲃⲁⲧⲟⲛ e ⲥⲁⲃⲃⲁⲧⲟⲛ, a primeira com artigo e a segunda sem. O grego tem σαββατίσητε τὸ σάββατον, guardardes o sábado como sábado (linhas 8 a 11). A frase pode querer dizer guardar de verdade o sábado, e o texto não explica como. O grego põe e antes de se não; o copta não põe."
+  },
+  {
+   "id": "T38-N10",
+   "linhas": "38,20-23",
+   "texto": "Em carne. ⲥⲁⲣⲝ vem sem artigo, como no grego ἐν σαρκί. Manifestei-me traduz ⲟⲩⲱⲛϩ ⲉⲃⲟⲗ, como em 33,13; o grego tem ὤφθην, fui visto (P. Oxy. 1, linhas 11 a 14; Attridge p. 118-119 / PDF 123-124)."
+  },
+  {
+   "id": "T38-N11",
+   "linhas": "38,24-25",
+   "texto": "Sentiu dor sobre os filhos dos homens. ϯ-ⲧⲕⲁⲥ é, à letra, dar dor (Azevedo p. 103 / PDF 149, que o traduz por causar dor); aqui a alma é o sujeito e não há quem receba a dor, e o grego conserva πονεῖ ἡ ψυχή μου ἐπὶ, a minha alma sofre por, no presente (linhas 17 a 19). O copta põe a frase no passado. Filhos dos homens é, à letra, os filhos dos homens; equivale a seres humanos."
+  },
+  {
+   "id": "T38-N12",
+   "linhas": "38,25-29",
+   "texto": "Cegos no seu coração. Do grego restam ὅτι τυφλοί εἰσιν τῇ καρδίᾳ αὐτῶ[ν], porque são cegos no coração deles, e o começo de veem (linhas 20 e 21), onde o papiro para; o [não] ali é restauração. ⲟⲛ pode ser também ou de novo: buscam também sair, ou buscam sair de novo. Os dois porque vêm de ϫⲉ; o segundo pode também depender de não podem ver. Em vieram, 38,27, o copta tem o perfeito segundo, ⲛ̄ⲧⲁⲩ-. O Steindorff dá o perfeito segundo como passado simples (§ 300, p. 143 / PDF 169), e assim está no texto; a descrição posterior, que põe o peso no complemento, não está em nenhum livro da pasta e só foi adotada na Pistis Sophia (F124)."
+  },
+  {
+   "id": "T38-N13",
+   "linhas": "38,29-31",
+   "texto": "Sacudirem o seu vinho. ⲛⲟⲩϩⲉ é sacudir, lançar fora (Azevedo p. 64 / PDF 110); a imagem é a de quem se livra da embriaguez. Arrepender-se é μετανοέω, primeiro mudar de pensamento (Abbott-Smith p. 287 / PDF 301)."
+  },
+  {
+   "id": "T38-N14",
+   "linhas": "38,31-34",
+   "texto": "Carne, espírito, corpo. ⲡⲛ︤ⲁ︥ começa com ⲡ, que é também o artigo o; o códice escreve um ⲡ só, e Layton entende o artigo nas duas vezes. Espírito fica com minúscula, por estar ao lado de carne e corpo, como em 35,19. A segunda metade não repete o verbo veio a ser. Maravilha de maravilha guarda a repetição do copta; a gramática permite também a mais maravilhosa das maravilhas. Veio a ser, em 38,31, é também perfeito segundo (T38-N12). Em 38,34 Layton registra a emenda ⲧⲉ por ⲡⲉ, de Guillaumont, sem mudança de sentido."
+  },
+  {
+   "id": "T38-N15",
+   "linhas": "38,31 a 39,2",
+   "texto": "Grego do dito 29. Em P. Oxy. 1, linha 22, resta só o fim, ...]η[ν τ]ὴν πτωχεία(ν), a pobreza (Attridge p. 119 / PDF 124), com o mesmo sentido do copta."
+  }
+ ],
+ "termos_novos": [
+  "ϣⲟ; ⲧⲃⲁ, mil; dez mil",
+  "ⲧⲥⲁⲃⲟ, mostrar",
+  "ⲁⲛⲁⲅⲕⲏ, necessário",
+  "ⲕⲁⲕⲉ, escuridão",
+  "ⲥⲟⲛ; ⲥⲱⲛⲉ, irmão; irmã",
+  "ⲯⲩⲭⲏ, alma",
+  "ϫⲏ; ⲥⲟⲓ, cisco; trave",
+  "ⲛⲁⲩ ⲉⲃⲟⲗ, poder ver",
+  "ⲥⲁⲃⲃⲁⲧⲟⲛ, sábado",
+  "ⲥⲁⲣⲝ; ⲥⲱⲙⲁ, carne; corpo",
+  "ϯϩⲉ, embriagar-se",
+  "ϣⲟⲩⲉⲓⲧ, vazio",
+  "ⲙⲉⲧⲁⲛⲟⲉⲓ, arrepender-se",
+  "ϣⲡⲏⲣⲉ, maravilha; maravilhar-se"
+ ]
+}

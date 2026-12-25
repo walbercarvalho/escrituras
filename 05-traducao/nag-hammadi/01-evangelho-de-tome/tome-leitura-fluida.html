@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="sistema">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Evangelho de Tomé: leitura fluida</title>
+<script>
+(function () {
+  var P = { tema: "sistema", fonte: "georgia", tam: null, linha: "normal", margem: "normal", alinha: "justificado", modo: "paginas", n: "1", numeros: "sim", original: "sim", marcas: "sim" };
+  var T = [15, 16, 17, 18, 19, 20, 22, 24, 26, 29, 32];
+  function tamPadrao() { return innerWidth < 520 ? 3 : 4; }
+  function aplica(p) {
+    var r = document.documentElement;
+    for (var k in P) { if (k !== "tam" && k !== "n") r.setAttribute("data-" + k, p[k] || P[k]); }
+    r.setAttribute("data-n", p.n === "2" && innerWidth >= 900 && p.modo !== "rolagem" ? "2" : "1");
+    r.style.setProperty("--fs", T[p.tam == null ? tamPadrao() : p.tam] + "px");
+  }
+  var s = {};
+  try { s = JSON.parse(localStorage.getItem("leitor-prefs") || localStorage.getItem("jub-prefs")) || {}; } catch (e) {}
+  var p = {};
+  for (var k in P) p[k] = k in s ? s[k] : P[k];
+  window.JUB = { PADRAO: P, TAMS: T, tamPadrao: tamPadrao, aplica: aplica, prefs: p, total: 670, "chave": "tome", "titulo": "Evangelho de Tomé", "no": "na página", "estudo": "tome-leitura.html" };
+  aplica(p);
+})();
+</script>
+<style>
+/* Leitor de Jubileus no estilo de leitor eletrônico. Gerado em linha pelo gerar-leitura-fluida-jubileus.py. */
+:root, [data-tema="branco"] { --bg: #ffffff; --fg: #1c1c1c; --soft: #8b8b8b; --line: #e7e7e7; --panel: #fbfbfb; --hl: #fff0a0; --acc: #b5651d; --sombra: rgba(0,0,0,.16); }
+[data-tema="sepia"] { --bg: #f5edda; --fg: #4b3a29; --soft: #9a8670; --line: #e3d5b8; --panel: #faf4e6; --hl: #f0d985; --acc: #a5561b; --sombra: rgba(60,40,10,.18); }
+[data-tema="verde"] { --bg: #d4e8cf; --fg: #1e2d1e; --soft: #5f7a5c; --line: #b9d3b2; --panel: #e2f0de; --hl: #f3e48f; --acc: #8a5a12; --sombra: rgba(20,50,20,.18); }
+[data-tema="preto"] { color-scheme: dark; --bg: #000000; --fg: #cdcdcd; --soft: #777777; --line: #262626; --panel: #111111; --hl: #4d4100; --acc: #d08a4a; --sombra: rgba(0,0,0,.6); }
+@media (prefers-color-scheme: dark) {
+  [data-tema="sistema"] { color-scheme: dark; --bg: #000000; --fg: #cdcdcd; --soft: #777777; --line: #262626; --panel: #111111; --hl: #4d4100; --acc: #d08a4a; --sombra: rgba(0,0,0,.6); }
+}
+:root { --fs: 19px; --lh: 1.65; --mx: clamp(20px, 7vw, 96px); --maxw: calc(var(--fs) * 34); --alinha: justify;
+  --ff: Georgia, Cambria, "Ebrima", "Nyala", "Noto Sans Ethiopic", serif;
+  --ui: system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Ebrima", sans-serif; }
+[data-fonte="palatino"] { --ff: "Palatino Linotype", "Book Antiqua", Palatino, "Ebrima", "Nyala", serif; }
+[data-fonte="sans"] { --ff: "Segoe UI", system-ui, Roboto, "Helvetica Neue", Arial, "Ebrima", "Nyala", sans-serif; }
+[data-linha="compacto"] { --lh: 1.45; }
+[data-linha="amplo"] { --lh: 1.95; }
+[data-margem="estreita"] { --mx: clamp(12px, 3vw, 40px); }
+[data-margem="larga"] { --mx: clamp(32px, 13vw, 220px); }
+[data-alinha="esquerda"] { --alinha: left; }
+[data-n="2"] { --maxw: calc(var(--fs) * 72); }
+[hidden] { display: none !important; }
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--fg); }
+body { font-family: var(--ff); -webkit-tap-highlight-color: transparent; transition: background .2s, color .2s; }
+button { font: inherit; color: inherit; }
+
+/* área de leitura */
+#leitor { position: fixed; top: 46px; bottom: 44px; left: 0; right: 0; margin: 0 auto; width: min(calc(100vw - 2 * var(--mx)), var(--maxw)); overflow: hidden; }
+#fluxo { font-size: var(--fs); line-height: var(--lh); column-fill: auto; will-change: transform; }
+#fluxo.anima { transition: transform .26s cubic-bezier(.2,.7,.3,1); }
+@media (prefers-reduced-motion: reduce) { #fluxo.anima { transition: none; } }
+[data-modo="paginas"] section.cap:not(.atual) { display: none; }
+[data-modo="paginas"] body { touch-action: pinch-zoom; overflow: hidden; }
+[data-modo="rolagem"] #leitor { width: 100%; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+[data-modo="rolagem"] #fluxo { width: min(calc(100vw - 2 * var(--mx)), var(--maxw)); margin: 0 auto; }
+[data-modo="rolagem"] #fluxo { columns: auto !important; height: auto !important; transform: none !important; padding-bottom: 40vh; }
+[data-modo="rolagem"] section.cap { padding-top: 1em; }
+
+h2.titulo { font-weight: normal; text-align: center; margin: 1.6em 0 1.4em; break-after: avoid; }
+h2.titulo small { display: block; font: 600 .6em/1 var(--ui); letter-spacing: .25em; text-transform: uppercase; color: var(--soft); margin-bottom: .7em; }
+h2.titulo span { font-size: 1.6em; }
+p.vs { margin: 0 0 .35em; text-align: var(--alinha); hyphens: auto; orphans: 2; widows: 2; border-radius: 3px; }
+p.prologo { font-style: italic; margin-bottom: 1.2em; }
+span.v { display: inline-block; min-width: 1.7em; font: .6em/1 var(--ui); color: var(--soft); vertical-align: .3em; user-select: none; }
+.a { color: var(--soft); }
+sup.d { font: .6em/1 var(--ui); color: var(--acc); vertical-align: .55em; margin-left: .05em; }
+.orig { color: var(--soft); font-size: .92em; }
+[data-numeros="nao"] span.v { display: none; }
+[data-original="nao"] .orig { display: none; }
+[data-marcas="nao"] .a { color: inherit; }
+[data-marcas="nao"] sup.d { display: none; }
+.vs.destaque { background: var(--hl); box-shadow: 0 0 0 2px var(--hl); }
+.vs.piscar { animation: piscar 1.6s ease-out; }
+@keyframes piscar { 0%, 30% { background: var(--hl); box-shadow: 0 0 0 4px var(--hl); } 100% { background: transparent; box-shadow: none; } }
+
+/* capa */
+.capa { min-height: var(--h, 70vh); display: flex; flex-direction: column; justify-content: center; text-align: center; break-after: column; padding: 0 .5em; }
+.capa h1 { font-weight: normal; font-size: 2.6em; line-height: 1.1; margin: 0 0 .25em; letter-spacing: .02em; }
+.capa .sob { font-style: italic; color: var(--soft); margin: 0 0 .2em; }
+.capa .geez { color: var(--soft); margin: 0 0 1.6em; font-size: 1.05em; }
+.capa .sobre { font: .78em/1.55 var(--ui); color: var(--soft); text-align: left; max-width: 30em; margin: 0 auto 1.6em; }
+.capa .comecar { align-self: center; font: 600 .8em var(--ui); letter-spacing: .08em; text-transform: uppercase; padding: .8em 1.6em; border-radius: 99px; border: 1px solid var(--fg); background: transparent; cursor: pointer; }
+[data-modo="rolagem"] .capa { height: auto; padding: 4em .5em; }
+
+/* cabeçalho discreto e rodapé de progresso */
+#cabeca { position: fixed; top: 0; left: 0; right: 0; height: 46px; display: flex; align-items: center; justify-content: center; font: 12px var(--ui); color: var(--soft); letter-spacing: .04em; pointer-events: none; }
+#rodape { position: fixed; bottom: 0; left: 0; right: 0; height: 44px; display: flex; align-items: center; justify-content: space-between; padding: 0 max(16px, calc((100vw - var(--maxw)) / 2)); font: 12px var(--ui); color: var(--soft); pointer-events: none; }
+#rodape #rod-dir { font-variant-numeric: tabular-nums; }
+#rod-esq { pointer-events: auto; cursor: pointer; padding: 8px 0; }
+#prog { position: fixed; left: 0; bottom: 0; height: 2px; background: var(--soft); opacity: .45; width: 0; transition: width .3s; }
+
+/* barra superior e controle de progresso, visíveis ao tocar no centro */
+#topo, #controle { position: fixed; left: 0; right: 0; background: var(--panel); z-index: 20; transition: transform .22s, opacity .22s; opacity: 0; pointer-events: none; font-family: var(--ui); }
+#topo { top: 0; height: 52px; display: flex; align-items: center; gap: 2px; padding: 0 8px; border-bottom: 1px solid var(--line); transform: translateY(-100%); }
+#topo .tit { flex: 1; text-align: center; font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#controle { bottom: 0; padding: 12px max(16px, calc((100vw - 40em) / 2)) 14px; border-top: 1px solid var(--line); transform: translateY(100%); font-size: 12px; color: var(--soft); }
+#controle .linha { display: flex; justify-content: space-between; margin-top: 6px; font-variant-numeric: tabular-nums; }
+#controle input[type="range"] { width: 100%; accent-color: var(--fg); }
+#controle .nav { display: flex; gap: 8px; margin-top: 8px; }
+#controle .nav button { flex: 1; padding: 7px 0; border: 1px solid var(--line); border-radius: 8px; background: transparent; cursor: pointer; font-size: 12px; }
+.chrome #topo, .chrome #controle { opacity: 1; transform: none; pointer-events: auto; }
+.ic { width: 44px; height: 44px; border: 0; background: transparent; border-radius: 10px; display: grid; place-items: center; cursor: pointer; color: var(--fg); }
+.ic:hover { background: var(--line); }
+.ic svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.ic.ativo svg { fill: currentColor; }
+.ic .aa { font: 600 17px Georgia, serif; }
+
+/* véu, gavetas e painéis */
+#veu { position: fixed; inset: 0; background: rgba(0,0,0,.28); opacity: 0; pointer-events: none; transition: opacity .2s; z-index: 30; }
+#veu.on { opacity: 1; pointer-events: auto; }
+.gaveta { position: fixed; top: 0; bottom: 0; left: 0; width: min(380px, 88vw); background: var(--panel); z-index: 40; transform: translateX(-102%); transition: transform .25s cubic-bezier(.2,.7,.3,1); display: flex; flex-direction: column; font-family: var(--ui); visibility: hidden; transition: transform .25s cubic-bezier(.2,.7,.3,1), visibility 0s .25s; }
+.gaveta.dir { left: auto; right: 0; transform: translateX(102%); }
+.gaveta.on { transform: none; visibility: visible; transition: transform .25s cubic-bezier(.2,.7,.3,1); box-shadow: 4px 0 24px var(--sombra); }
+.gaveta.dir.on { box-shadow: -4px 0 24px var(--sombra); }
+.gaveta header { display: flex; align-items: center; gap: 6px; padding: 10px 10px 6px 16px; }
+.gaveta header h3 { flex: 1; margin: 0; font-size: 16px; }
+.abas { display: flex; gap: 4px; padding: 0 12px 8px; border-bottom: 1px solid var(--line); }
+.abas button { flex: 1; padding: 8px 0; border: 0; border-radius: 8px; background: transparent; cursor: pointer; font-size: 13px; color: var(--soft); }
+.abas button[aria-selected="true"] { background: var(--line); color: var(--fg); font-weight: 600; }
+.lista { flex: 1; overflow-y: auto; padding: 6px 8px 24px; margin: 0; list-style: none; }
+.lista li > button { display: block; width: 100%; text-align: left; padding: 10px 10px; border: 0; background: transparent; border-radius: 8px; cursor: pointer; }
+.lista li > button:hover { background: var(--line); }
+.lista li.atual > button { background: var(--line); font-weight: 600; }
+.lista .ref { font-size: 13px; font-weight: 600; }
+.lista .trecho { display: block; font-size: 12.5px; color: var(--soft); margin-top: 2px; line-height: 1.4; font-weight: normal; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.lista mark { background: var(--hl); color: inherit; border-radius: 2px; }
+.lista li { position: relative; }
+.lista .tira { position: absolute; right: 6px; top: 8px; width: 30px; height: 30px; border: 0; background: transparent; color: var(--soft); cursor: pointer; border-radius: 6px; font-size: 18px; line-height: 1; }
+.lista .tira:hover { background: var(--line); color: var(--fg); }
+.estudo { display: block; padding: 12px 16px 16px; border-top: 1px solid var(--line); font-size: 13px; color: var(--soft); text-decoration: none; }
+.estudo:hover { color: var(--fg); }
+.vazio { padding: 24px 16px; font-size: 13px; color: var(--soft); line-height: 1.5; }
+#busca-campo { margin: 4px 12px 8px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--fg); font: 15px var(--ui); outline: none; }
+#busca-campo:focus { border-color: var(--soft); }
+#busca-info { padding: 0 16px 6px; font-size: 12px; color: var(--soft); border-bottom: 1px solid var(--line); }
+
+#aa { position: fixed; z-index: 40; top: 60px; right: 10px; width: min(360px, calc(100vw - 20px)); max-height: calc(100vh - 80px); overflow-y: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 10px 34px var(--sombra); padding: 14px 16px 16px; font-family: var(--ui); opacity: 0; transform: translateY(-8px) scale(.98); pointer-events: none; transition: opacity .18s, transform .18s; }
+#aa.on { opacity: 1; transform: none; pointer-events: auto; }
+@media (max-width: 600px) { #aa { top: auto; bottom: 0; right: 0; left: 0; width: 100%; border-radius: 16px 16px 0 0; max-height: 75vh; transform: translateY(20px); } }
+#aa h4 { margin: 12px 0 6px; font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--soft); }
+#aa h4:first-child { margin-top: 0; }
+.op { display: flex; gap: 6px; }
+.op button { flex: 1; min-height: 38px; border: 1px solid var(--line); border-radius: 9px; background: transparent; cursor: pointer; font-size: 13px; padding: 4px 2px; }
+.op button[aria-pressed="true"] { border-color: var(--fg); box-shadow: inset 0 0 0 1px var(--fg); font-weight: 600; }
+.temas button { height: 46px; font-size: 12px; }
+.temas button[data-v="branco"] { background: #fff; color: #1c1c1c; }
+.temas button[data-v="sepia"] { background: #f5edda; color: #4b3a29; }
+.temas button[data-v="verde"] { background: #d4e8cf; color: #1e2d1e; }
+.temas button[data-v="preto"] { background: #000; color: #cdcdcd; }
+.temas button[data-v="sistema"] { background: linear-gradient(135deg, #fff 50%, #000 50%); color: transparent; position: relative; }
+.temas button[data-v="sistema"]::after { content: "Auto"; position: absolute; inset: auto 0 3px; font-size: 10px; color: #888; }
+.fontes button[data-v="georgia"] { font: 16px Georgia, serif; }
+.fontes button[data-v="palatino"] { font: 16px "Palatino Linotype", "Book Antiqua", Palatino, serif; }
+.fontes button[data-v="sans"] { font: 15px "Segoe UI", system-ui, sans-serif; }
+.tam { display: flex; align-items: center; gap: 10px; }
+.tam button { width: 46px; height: 38px; border: 1px solid var(--line); border-radius: 9px; background: transparent; cursor: pointer; font-family: Georgia, serif; }
+.tam .pontos { flex: 1; display: flex; justify-content: space-between; align-items: center; }
+.tam .pontos i { width: 6px; height: 6px; border-radius: 50%; background: var(--line); }
+.tam .pontos i.on { background: var(--fg); }
+.chk { display: flex; align-items: center; justify-content: space-between; padding: 7px 0; font-size: 14px; cursor: pointer; }
+.chk input { width: 38px; height: 22px; appearance: none; background: var(--line); border-radius: 99px; position: relative; cursor: pointer; transition: background .15s; margin: 0; flex: none; }
+.chk input::after { content: ""; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: var(--bg); transition: left .15s; box-shadow: 0 1px 2px rgba(0,0,0,.3); }
+.chk input:checked { background: var(--fg); }
+.chk input:checked::after { left: 19px; }
+.restaurar { margin-top: 12px; width: 100%; padding: 9px; border: 1px solid var(--line); border-radius: 9px; background: transparent; cursor: pointer; font-size: 13px; color: var(--soft); }
+
+/* seleção e aviso */
+#sel-pop { position: fixed; z-index: 50; display: none; gap: 2px; padding: 4px; background: var(--fg); color: var(--bg); border-radius: 10px; box-shadow: 0 6px 20px var(--sombra); font-family: var(--ui); }
+#sel-pop.on { display: flex; }
+#sel-pop button { border: 0; background: transparent; color: var(--bg); padding: 8px 12px; border-radius: 7px; cursor: pointer; font-size: 13px; }
+#sel-pop button:hover { background: rgba(127,127,127,.3); }
+#aviso { position: fixed; left: 50%; bottom: 64px; transform: translate(-50%, 20px); background: var(--fg); color: var(--bg); padding: 9px 16px; border-radius: 99px; font: 13px var(--ui); opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; z-index: 60; }
+#aviso.on { opacity: 1; transform: translate(-50%, 0); }
+#marcador-canto { position: fixed; top: 0; right: max(14px, calc((100vw - var(--maxw)) / 2 - 10px)); width: 16px; height: 30px; background: var(--acc); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 76%, 0 100%); opacity: 0; transition: opacity .2s; z-index: 5; pointer-events: none; }
+#marcador-canto.on { opacity: .85; }
+
+/* livros em rolo: as linhas correm em parágrafos, com o número da linha pequeno no ponto onde cada uma começa */
+p.par { margin: 0 0 .9em; text-align: var(--alinha); hyphens: auto; orphans: 2; widows: 2; }
+p.par span.v { min-width: 0; margin: 0 .3em 0 .25em; }
+p.par > span.vs:first-child span.v { margin-left: 0; }
+.lac { color: var(--soft); }
+.vl { font-variant-caps: small-caps; letter-spacing: .02em; }
+.fr { display: block; font: 600 .62em/1.2 var(--ui); letter-spacing: .12em; text-transform: uppercase; color: var(--soft); margin: 1.4em 0 .6em; }
+</style>
+</head>
+<body>
+<div id="cabeca"></div>
+<main id="leitor"><div id="fluxo">
+<section class="cap" id="capa" data-titulo="">
+<div class="capa">
+<h1>Evangelho de Tomé</h1>
+<p class="sob">Nag Hammadi, Códice II · NHC II,2</p>
+<p class="geez">ⲡⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲡⲕⲁⲧⲁ ⲑⲱⲙⲁⲥ</p>
+<p class="sobre">Versão de leitura do rascunho traduzido do copta do Códice II de Nag Hammadi (edição de Paul Dilley, conferida na imagem da edição de Layton); rascunho aprovado por Walber, com dúvidas ainda abertas. Nomes na forma portuguesa corrente; na primeira vez em cada página, a forma do texto e o copta entre parênteses. As linhas do códice correm em texto corrido; o número pequeno marca onde cada linha começa, e o número do dito fica entre parênteses onde ele começa. Em cinza, palavras acrescentadas para a frase fechar em português; o ponto de interrogação pequeno marca dúvida aberta. As diferenças com o grego de P. Oxy. 654 estão nas notas da versão de estudo. Toque na margem direita, deslize ou use as setas para virar a página; toque no centro, ou leve o mouse ao alto da tela, para abrir o menu.</p>
+<button class="comecar" id="comecar" type="button">Começar a ler</button>
+</div>
+</section>
+<section class="cap" id="c32" data-titulo="Página 32"><h2 class="titulo"><small>Página</small><span>32</span></h2>
+<p class="par"><span class="vs" id="v32-10" data-ref="32,10" data-rl="NHC II 32,10" data-e="linha-32-10"><span class="v">10</span>(Prólogo) Estas são as palavras ocultas que Jesus<span class="orig"> (Iesous, ⲓ︤ⲥ︥)</span>, o vivente, </span><span class="vs" id="v32-11" data-ref="32,11" data-rl="NHC II 32,11" data-e="linha-32-11"><span class="v">11</span>disse; e as escreveu Dídimo<span class="orig"> (Didymos, ⲇⲓⲇⲩⲙⲟⲥ)</span> </span><span class="vs" id="v32-12" data-ref="32,12" data-rl="NHC II 32,12" data-e="linha-32-12"><span class="v">12</span>Judas<span class="orig"> (Ioudas, ⲓ̈ⲟⲩⲇⲁⲥ)</span> Tomé<span class="orig"> (Thomas, ⲑⲱⲙⲁⲥ)</span>. (1) E ele disse: Aquele que </span><span class="vs" id="v32-13" data-ref="32,13" data-rl="NHC II 32,13" data-e="linha-32-13"><span class="v">13</span>achar a interpretação destas palavras </span><span class="vs" id="v32-14" data-ref="32,14" data-rl="NHC II 32,14" data-e="linha-32-14"><span class="v">14</span>não provará da morte. (2) Disse Jesus: Que não </span><span class="vs" id="v32-15" data-ref="32,15" data-rl="NHC II 32,15" data-e="linha-32-15"><span class="v">15</span>cesse aquele que busca de buscar, até que </span><span class="vs" id="v32-16" data-ref="32,16" data-rl="NHC II 32,16" data-e="linha-32-16"><span class="v">16</span>ache; e, quando achar, </span><span class="vs" id="v32-17" data-ref="32,17" data-rl="NHC II 32,17" data-e="linha-32-17"><span class="v">17</span>ficará perturbado; e, se ficar perturbado, </span><span class="vs" id="v32-18" data-ref="32,18" data-rl="NHC II 32,18" data-e="linha-32-18"><span class="v">18</span>ficará maravilhado, e </span><span class="vs" id="v32-19" data-ref="32,19" data-rl="NHC II 32,19" data-e="linha-32-19"><span class="v">19</span>reinará sobre o Todo. (3) Disse Jesus: Se </span><span class="vs" id="v32-20" data-ref="32,20" data-rl="NHC II 32,20" data-e="linha-32-20"><span class="v">20</span>vos disserem os que vos conduzem: </span><span class="vs" id="v32-21" data-ref="32,21" data-rl="NHC II 32,21" data-e="linha-32-21"><span class="v">21</span>Eis que o reino <span class="a" title="acrescentado ou reconstruído">está</span> no céu, então </span><span class="vs" id="v32-22" data-ref="32,22" data-rl="NHC II 32,22" data-e="linha-32-22"><span class="v">22</span>as aves do céu vos precederão. </span><span class="vs" id="v32-23" data-ref="32,23" data-rl="NHC II 32,23" data-e="linha-32-23"><span class="v">23</span>Se vos disserem: Ele <span class="a" title="acrescentado ou reconstruído">está</span> no </span><span class="vs" id="v32-24" data-ref="32,24" data-rl="NHC II 32,24" data-e="linha-32-24"><span class="v">24</span>mar, então os peixes vos precederão. </span><span class="vs" id="v32-25" data-ref="32,25" data-rl="NHC II 32,25" data-e="linha-32-25"><span class="v">25</span>Mas o reino <span class="a" title="acrescentado ou reconstruído">está</span> no vosso interior, e </span><span class="vs" id="v32-26" data-ref="32,26" data-rl="NHC II 32,26" data-e="linha-32-26"><span class="v">26</span>ele <span class="a" title="acrescentado ou reconstruído">está</span> no vosso exterior. Quando </span><span class="vs" id="v32-27" data-ref="32,27" data-rl="NHC II 32,27" data-e="linha-32-27"><span class="v">27</span>conhecerdes a vós <span class="a" title="acrescentado ou reconstruído">mesmos</span>, então vos conhecerão </span></p>
+</section>
+<section class="cap" id="c33" data-titulo="Página 33"><h2 class="titulo"><small>Página</small><span>33</span></h2>
+<p class="par"><span class="vs" id="v33-1" data-ref="33,1" data-rl="NHC II 33,1" data-e="linha-33-1"><span class="v">1</span>e sabereis que vós sois </span><span class="vs" id="v33-2" data-ref="33,2" data-rl="NHC II 33,2" data-e="linha-33-2"><span class="v">2</span>os filhos do Pai vivente. Se, porém, </span><span class="vs" id="v33-3" data-ref="33,3" data-rl="NHC II 33,3" data-e="linha-33-3"><span class="v">3</span>não conhecerdes a vós <span class="a" title="acrescentado ou reconstruído">mesmos</span>, então </span><span class="vs" id="v33-4" data-ref="33,4" data-rl="NHC II 33,4" data-e="linha-33-4"><span class="v">4</span>estais em pobreza, e vós </span><span class="vs" id="v33-5" data-ref="33,5" data-rl="NHC II 33,5" data-e="linha-33-5"><span class="v">5</span>sois a pobreza. (4) Disse Jesus<span class="orig"> (Iesous, ⲓ︤ⲥ︥)</span>: Não tardará </span><span class="vs" id="v33-6" data-ref="33,6" data-rl="NHC II 33,6" data-e="linha-33-6"><span class="v">6</span>o homem velho em seus dias em perguntar </span><span class="vs" id="v33-7" data-ref="33,7" data-rl="NHC II 33,7" data-e="linha-33-7"><span class="v">7</span>a uma pequena criancinha de sete </span><span class="vs" id="v33-8" data-ref="33,8" data-rl="NHC II 33,8" data-e="linha-33-8"><span class="v">8</span>dias a respeito do lugar da vida, e </span><span class="vs" id="v33-9" data-ref="33,9" data-rl="NHC II 33,9" data-e="linha-33-9"><span class="v">9</span>viverá, porque muitos primeiros serão </span><span class="vs" id="v33-10" data-ref="33,10" data-rl="NHC II 33,10" data-e="linha-33-10"><span class="v">10</span>últimos, e se tornarão um só. (5) Disse Jesus: </span><span class="vs" id="v33-11" data-ref="33,11" data-rl="NHC II 33,11" data-e="linha-33-11"><span class="v">11</span>Conhece o que está diante do teu rosto, </span><span class="vs" id="v33-12" data-ref="33,12" data-rl="NHC II 33,12" data-e="linha-33-12"><span class="v">12</span>e o que está oculto de ti se revelará </span><span class="vs" id="v33-13" data-ref="33,13" data-rl="NHC II 33,13" data-e="linha-33-13"><span class="v">13</span>a ti; pois não há nada oculto que não se manifestará. </span><span class="vs" id="v33-14" data-ref="33,14" data-rl="NHC II 33,14" data-e="linha-33-14"><span class="v">14</span>(6) Perguntaram-lhe os seus discípulos, </span><span class="vs" id="v33-15" data-ref="33,15" data-rl="NHC II 33,15" data-e="linha-33-15"><span class="v">15</span>disseram-lhe: Queres que jejuemos? </span><span class="vs" id="v33-16" data-ref="33,16" data-rl="NHC II 33,16" data-e="linha-33-16"><span class="v">16</span>E qual é o modo <span class="a" title="acrescentado ou reconstruído">em que</span> oraremos? Daremos esmola? </span><span class="vs" id="v33-17" data-ref="33,17" data-rl="NHC II 33,17" data-e="linha-33-17"><span class="v">17</span>E observaremos que </span><span class="vs" id="v33-18" data-ref="33,18" data-rl="NHC II 33,18" data-e="linha-33-18"><span class="v">18</span>comida? Disse Jesus: Não mintais, e </span><span class="vs" id="v33-19" data-ref="33,19" data-rl="NHC II 33,19" data-e="linha-33-19"><span class="v">19</span>o que odiais, não façais, porque </span><span class="vs" id="v33-20" data-ref="33,20" data-rl="NHC II 33,20" data-e="linha-33-20"><span class="v">20</span>todas <span class="a" title="acrescentado ou reconstruído">as coisas</span> estão reveladas diante </span><span class="vs" id="v33-21" data-ref="33,21" data-rl="NHC II 33,21" data-e="linha-33-21"><span class="v">21</span>do céu; pois não há nada oculto que não se </span><span class="vs" id="v33-22" data-ref="33,22" data-rl="NHC II 33,22" data-e="linha-33-22"><span class="v">22</span>manifestará, e não há nada coberto que </span><span class="vs" id="v33-23" data-ref="33,23" data-rl="NHC II 33,23" data-e="linha-33-23"><span class="v">23</span>permanecerá sem ser revelado. (7) Disse Jesus: Bem-aventurado </span><span class="vs" id="v33-24" data-ref="33,24" data-rl="NHC II 33,24" data-e="linha-33-24"><span class="v">24</span>é o leão, este que </span><span class="vs" id="v33-25" data-ref="33,25" data-rl="NHC II 33,25" data-e="linha-33-25"><span class="v">25</span>o homem comerá, e o leão se </span><span class="vs" id="v33-26" data-ref="33,26" data-rl="NHC II 33,26" data-e="linha-33-26"><span class="v">26</span>tornará homem; e é abominável o </span><span class="vs" id="v33-27" data-ref="33,27" data-rl="NHC II 33,27" data-e="linha-33-27"><span class="v">27</span>homem, este que o leão comerá, e </span><span class="vs" id="v33-28" data-ref="33,28" data-rl="NHC II 33,28" data-e="linha-33-28"><span class="v">28</span>o leão se tornará homem. (8) E ele </span><span class="vs" id="v33-29" data-ref="33,29" data-rl="NHC II 33,29" data-e="linha-33-29"><span class="v">29</span>disse: O homem é semelhante a um pescador </span><span class="vs" id="v33-30" data-ref="33,30" data-rl="NHC II 33,30" data-e="linha-33-30"><span class="v">30</span>sensato, este que lançou a sua rede </span><span class="vs" id="v33-31" data-ref="33,31" data-rl="NHC II 33,31" data-e="linha-33-31"><span class="v">31</span>ao mar. Puxou-a para cima, </span><span class="vs" id="v33-32" data-ref="33,32" data-rl="NHC II 33,32" data-e="linha-33-32"><span class="v">32</span>do mar, cheia de peixes pequenos. </span><span class="vs" id="v33-33" data-ref="33,33" data-rl="NHC II 33,33" data-e="linha-33-33"><span class="v">33</span>Entre eles achou um peixe grande, bom, </span><span class="vs" id="v33-34" data-ref="33,34" data-rl="NHC II 33,34" data-e="linha-33-34"><span class="v">34</span>o pescador sensato. Lançou </span><span class="vs" id="v33-35" data-ref="33,35" data-rl="NHC II 33,35" data-e="linha-33-35"><span class="v">35</span>todos os peixes pequenos fora, para <span class="a" title="acrescentado ou reconstruído">bai</span>xo, </span></p>
+</section>
+<section class="cap" id="c34" data-titulo="Página 34"><h2 class="titulo"><small>Página</small><span>34</span></h2>
+<p class="par"><span class="vs" id="v34-1" data-ref="34,1" data-rl="NHC II 34,1" data-e="linha-34-1"><span class="v">1</span>ao mar; escolheu o peixe </span><span class="vs" id="v34-2" data-ref="34,2" data-rl="NHC II 34,2" data-e="linha-34-2"><span class="v">2</span>grande sem esforço. Aquele que tem ouvidos </span><span class="vs" id="v34-3" data-ref="34,3" data-rl="NHC II 34,3" data-e="linha-34-3"><span class="v">3</span>para ouvir, que ouça. (9) Disse Jesus<span class="orig"> (Iesous, ⲓ︤ⲥ︥)</span>: Eis que </span><span class="vs" id="v34-4" data-ref="34,4" data-rl="NHC II 34,4" data-e="linha-34-4"><span class="v">4</span>saiu o que semeia; encheu a sua mão, </span><span class="vs" id="v34-5" data-ref="34,5" data-rl="NHC II 34,5" data-e="linha-34-5"><span class="v">5</span>lançou. Alguns, por um lado, caíram sobre o caminho; </span><span class="vs" id="v34-6" data-ref="34,6" data-rl="NHC II 34,6" data-e="linha-34-6"><span class="v">6</span>vieram as aves, recolheram-nos. Outros </span><span class="vs" id="v34-7" data-ref="34,7" data-rl="NHC II 34,7" data-e="linha-34-7"><span class="v">7</span>caíram sobre a rocha e não lançaram raiz </span><span class="vs" id="v34-8" data-ref="34,8" data-rl="NHC II 34,8" data-e="linha-34-8"><span class="v">8</span>para baixo, à terra, e não produziram espiga para </span><span class="vs" id="v34-9" data-ref="34,9" data-rl="NHC II 34,9" data-e="linha-34-9"><span class="v">9</span>cima, ao céu. E outros caíram sobre os </span><span class="vs" id="v34-10" data-ref="34,10" data-rl="NHC II 34,10" data-e="linha-34-10"><span class="v">10</span>espinhos; sufocaram a semente, e o verme os comeu. </span><span class="vs" id="v34-11" data-ref="34,11" data-rl="NHC II 34,11" data-e="linha-34-11"><span class="v">11</span>E outros caíram sobre a terra boa, </span><span class="vs" id="v34-12" data-ref="34,12" data-rl="NHC II 34,12" data-e="linha-34-12"><span class="v">12</span>e ela deu fruto bom para cima, ao céu. Veio </span><span class="vs" id="v34-13" data-ref="34,13" data-rl="NHC II 34,13" data-e="linha-34-13"><span class="v">13</span>a sessenta por medida <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> e cento e vinte por medida. </span><span class="vs" id="v34-14" data-ref="34,14" data-rl="NHC II 34,14" data-e="linha-34-14"><span class="v">14</span>(10) Disse Jesus: Lancei um fogo sobre </span><span class="vs" id="v34-15" data-ref="34,15" data-rl="NHC II 34,15" data-e="linha-34-15"><span class="v">15</span>o mundo, e eis que o guardo </span><span class="vs" id="v34-16" data-ref="34,16" data-rl="NHC II 34,16" data-e="linha-34-16"><span class="v">16</span>até que arda. (11) Disse Jesus: Este céu passará, </span><span class="vs" id="v34-17" data-ref="34,17" data-rl="NHC II 34,17" data-e="linha-34-17"><span class="v">17</span>e aquele que está acima dele passará, </span><span class="vs" id="v34-18" data-ref="34,18" data-rl="NHC II 34,18" data-e="linha-34-18"><span class="v">18</span>e os que estão mortos não vivem, e os viventes </span><span class="vs" id="v34-19" data-ref="34,19" data-rl="NHC II 34,19" data-e="linha-34-19"><span class="v">19</span>não morrerão. Nos dias <span class="a" title="acrescentado ou reconstruído">em que</span> comíeis </span><span class="vs" id="v34-20" data-ref="34,20" data-rl="NHC II 34,20" data-e="linha-34-20"><span class="v">20</span>o que está morto, fazíeis dele o que </span><span class="vs" id="v34-21" data-ref="34,21" data-rl="NHC II 34,21" data-e="linha-34-21"><span class="v">21</span>vive. Quando vierdes a estar na </span><span class="vs" id="v34-22" data-ref="34,22" data-rl="NHC II 34,22" data-e="linha-34-22"><span class="v">22</span>luz, que fareis? No dia <span class="a" title="acrescentado ou reconstruído">em que</span> éreis </span><span class="vs" id="v34-23" data-ref="34,23" data-rl="NHC II 34,23" data-e="linha-34-23"><span class="v">23</span>um, fizestes os dois. Quando, porém, </span><span class="vs" id="v34-24" data-ref="34,24" data-rl="NHC II 34,24" data-e="linha-34-24"><span class="v">24</span>vos tornardes dois, que </span><span class="vs" id="v34-25" data-ref="34,25" data-rl="NHC II 34,25" data-e="linha-34-25"><span class="v">25</span>fareis? (12) Disseram os discípulos a Jesus: </span><span class="vs" id="v34-26" data-ref="34,26" data-rl="NHC II 34,26" data-e="linha-34-26"><span class="v">26</span>Sabemos que irás de nós; quem é </span><span class="vs" id="v34-27" data-ref="34,27" data-rl="NHC II 34,27" data-e="linha-34-27"><span class="v">27</span>aquele que será grande sobre nós? Disse-lhes Jesus: </span><span class="vs" id="v34-28" data-ref="34,28" data-rl="NHC II 34,28" data-e="linha-34-28"><span class="v">28</span><span class="a" title="acrescentado ou reconstruído">No</span> lugar a que viestes, ireis </span><span class="vs" id="v34-29" data-ref="34,29" data-rl="NHC II 34,29" data-e="linha-34-29"><span class="v">29</span>a Tiago<span class="orig"> (Iakobos, ⲓ̈ⲁⲕⲱⲃⲟⲥ)</span>, o justo, este por causa de quem </span><span class="vs" id="v34-30" data-ref="34,30" data-rl="NHC II 34,30" data-e="linha-34-30"><span class="v">30</span>o céu e a terra vieram a ser. (13) Disse Jesus </span><span class="vs" id="v34-31" data-ref="34,31" data-rl="NHC II 34,31" data-e="linha-34-31"><span class="v">31</span>aos seus discípulos: Comparai-me e </span><span class="vs" id="v34-32" data-ref="34,32" data-rl="NHC II 34,32" data-e="linha-34-32"><span class="v">32</span>dizei-me com quem me pareço. Disse-lhe </span><span class="vs" id="v34-33" data-ref="34,33" data-rl="NHC II 34,33" data-e="linha-34-33"><span class="v">33</span>Simão Pedro<span class="orig"> (Simon Petros, ⲥⲓⲙⲱⲛ ⲡⲉⲧⲣⲟⲥ)</span>: Pareces-te com um anjo </span><span class="vs" id="v34-34" data-ref="34,34" data-rl="NHC II 34,34" data-e="linha-34-34"><span class="v">34</span>justo. Disse-lhe </span></p>
+</section>
+<section class="cap" id="c35" data-titulo="Página 35"><h2 class="titulo"><small>Página</small><span>35</span></h2>
+<p class="par"><span class="vs" id="v35-1" data-ref="35,1" data-rl="NHC II 35,1" data-e="linha-35-1"><span class="v">1</span>Mateus<span class="orig"> (Matthaios, ⲙⲁⲑⲑⲁⲓⲟⲥ)</span>: Pareces-te com um homem filósofo, </span><span class="vs" id="v35-2" data-ref="35,2" data-rl="NHC II 35,2" data-e="linha-35-2"><span class="v">2</span>sensato. Disse-lhe Tomé<span class="orig"> (Thomas, ⲑⲱⲙⲁⲥ)</span>: </span><span class="vs" id="v35-3" data-ref="35,3" data-rl="NHC II 35,3" data-e="linha-35-3"><span class="v">3</span>Mestre, a minha boca de modo nenhum poderá aceitar </span><span class="vs" id="v35-4" data-ref="35,4" data-rl="NHC II 35,4" data-e="linha-35-4"><span class="v">4</span>que eu diga com quem te pareces. Disse Jesus<span class="orig"> (Iesous, ⲓ︤ⲥ︥)</span>: </span><span class="vs" id="v35-5" data-ref="35,5" data-rl="NHC II 35,5" data-e="linha-35-5"><span class="v">5</span>Eu não <span class="a" title="acrescentado ou reconstruído">sou</span> o teu mestre; visto que bebeste, embriagaste-te </span><span class="vs" id="v35-6" data-ref="35,6" data-rl="NHC II 35,6" data-e="linha-35-6"><span class="v">6</span>da fonte que borbulha, esta que eu </span><span class="vs" id="v35-7" data-ref="35,7" data-rl="NHC II 35,7" data-e="linha-35-7"><span class="v">7</span>medi. E o tomou, retirou-se, </span><span class="vs" id="v35-8" data-ref="35,8" data-rl="NHC II 35,8" data-e="linha-35-8"><span class="v">8</span>disse-lhe três palavras. Quando Tomé, </span><span class="vs" id="v35-9" data-ref="35,9" data-rl="NHC II 35,9" data-e="linha-35-9"><span class="v">9</span>porém, veio aos seus companheiros, perguntaram-lhe: </span><span class="vs" id="v35-10" data-ref="35,10" data-rl="NHC II 35,10" data-e="linha-35-10"><span class="v">10</span>O que te disse Jesus? Disse-lhes </span><span class="vs" id="v35-11" data-ref="35,11" data-rl="NHC II 35,11" data-e="linha-35-11"><span class="v">11</span>Tomé: Se eu vos disser uma das palavras </span><span class="vs" id="v35-12" data-ref="35,12" data-rl="NHC II 35,12" data-e="linha-35-12"><span class="v">12</span>que ele me disse, tomareis pedras e </span><span class="vs" id="v35-13" data-ref="35,13" data-rl="NHC II 35,13" data-e="linha-35-13"><span class="v">13</span><span class="a" title="acrescentado ou reconstruído">as</span> lançareis contra mim, e um fogo sairá </span><span class="vs" id="v35-14" data-ref="35,14" data-rl="NHC II 35,14" data-e="linha-35-14"><span class="v">14</span>das pedras e vos queimará. (14) Disse-lhes </span><span class="vs" id="v35-15" data-ref="35,15" data-rl="NHC II 35,15" data-e="linha-35-15"><span class="v">15</span>Jesus: Se jejuardes, </span><span class="vs" id="v35-16" data-ref="35,16" data-rl="NHC II 35,16" data-e="linha-35-16"><span class="v">16</span>gerareis para vós um pecado; e, se </span><span class="vs" id="v35-17" data-ref="35,17" data-rl="NHC II 35,17" data-e="linha-35-17"><span class="v">17</span>orardes, vos condenarão; e, </span><span class="vs" id="v35-18" data-ref="35,18" data-rl="NHC II 35,18" data-e="linha-35-18"><span class="v">18</span>se derdes esmola, fareis </span><span class="vs" id="v35-19" data-ref="35,19" data-rl="NHC II 35,19" data-e="linha-35-19"><span class="v">19</span>um mal aos vossos espíritos. E, se </span><span class="vs" id="v35-20" data-ref="35,20" data-rl="NHC II 35,20" data-e="linha-35-20"><span class="v">20</span>entrardes em qualquer terra e andardes </span><span class="vs" id="v35-21" data-ref="35,21" data-rl="NHC II 35,21" data-e="linha-35-21"><span class="v">21</span>pelas regiões, se vos receberem, </span><span class="vs" id="v35-22" data-ref="35,22" data-rl="NHC II 35,22" data-e="linha-35-22"><span class="v">22</span>o que puserem diante de vós, comei-o; </span><span class="vs" id="v35-23" data-ref="35,23" data-rl="NHC II 35,23" data-e="linha-35-23"><span class="v">23</span>os que estão doentes entre eles, curai-os. </span><span class="vs" id="v35-24" data-ref="35,24" data-rl="NHC II 35,24" data-e="linha-35-24"><span class="v">24</span>Pois o que entrar na vossa boca </span><span class="vs" id="v35-25" data-ref="35,25" data-rl="NHC II 35,25" data-e="linha-35-25"><span class="v">25</span>não vos contaminará, mas o que </span><span class="vs" id="v35-26" data-ref="35,26" data-rl="NHC II 35,26" data-e="linha-35-26"><span class="v">26</span>sai da vossa boca, isso é o que </span><span class="vs" id="v35-27" data-ref="35,27" data-rl="NHC II 35,27" data-e="linha-35-27"><span class="v">27</span>vos contaminará. (15) Disse Jesus: Quando </span><span class="vs" id="v35-28" data-ref="35,28" data-rl="NHC II 35,28" data-e="linha-35-28"><span class="v">28</span>virdes aquele que não foi gerado </span><span class="vs" id="v35-29" data-ref="35,29" data-rl="NHC II 35,29" data-e="linha-35-29"><span class="v">29</span>da mulher, prostrai-vos sobre </span><span class="vs" id="v35-30" data-ref="35,30" data-rl="NHC II 35,30" data-e="linha-35-30"><span class="v">30</span>o vosso rosto e adorai-o; aquele </span><span class="vs" id="v35-31" data-ref="35,31" data-rl="NHC II 35,31" data-e="linha-35-31"><span class="v">31</span>é o vosso Pai. (16) Disse Jesus: Talvez </span><span class="vs" id="v35-32" data-ref="35,32" data-rl="NHC II 35,32" data-e="linha-35-32"><span class="v">32</span>pensem os homens que vim lançar </span><span class="vs" id="v35-33" data-ref="35,33" data-rl="NHC II 35,33" data-e="linha-35-33"><span class="v">33</span>uma paz sobre o mundo, e </span><span class="vs" id="v35-34" data-ref="35,34" data-rl="NHC II 35,34" data-e="linha-35-34"><span class="v">34</span>não sabem que vim lançar </span><span class="vs" id="v35-35" data-ref="35,35" data-rl="NHC II 35,35" data-e="linha-35-35"><span class="v">35</span>divisões sobre a terra, um fogo, uma espada, </span><span class="vs" id="v35-36" data-ref="35,36" data-rl="NHC II 35,36" data-e="linha-35-36"><span class="v">36</span>uma guerra. Pois cinco esta<span class="a" title="acrescentado ou reconstruído">rão</span> </span></p>
+</section>
+<section class="cap" id="c36" data-titulo="Página 36"><h2 class="titulo"><small>Página</small><span>36</span></h2>
+<p class="par"><span class="vs" id="v36-1" data-ref="36,1" data-rl="NHC II 36,1" data-e="linha-36-1"><span class="v">1</span>numa casa; três estarão contra </span><span class="vs" id="v36-2" data-ref="36,2" data-rl="NHC II 36,2" data-e="linha-36-2"><span class="v">2</span>dois, e dois contra três, o pai </span><span class="vs" id="v36-3" data-ref="36,3" data-rl="NHC II 36,3" data-e="linha-36-3"><span class="v">3</span>contra o filho, e o filho contra o pai, </span><span class="vs" id="v36-4" data-ref="36,4" data-rl="NHC II 36,4" data-e="linha-36-4"><span class="v">4</span>e ficarão de pé, sendo </span><span class="vs" id="v36-5" data-ref="36,5" data-rl="NHC II 36,5" data-e="linha-36-5"><span class="v">5</span>solitários. (17) Disse Jesus<span class="orig"> (Iesous, ⲓ︤ⲥ︥)</span>: Eu vos darei o que </span><span class="vs" id="v36-6" data-ref="36,6" data-rl="NHC II 36,6" data-e="linha-36-6"><span class="v">6</span>olho não viu, e o que ouvido </span><span class="vs" id="v36-7" data-ref="36,7" data-rl="NHC II 36,7" data-e="linha-36-7"><span class="v">7</span>não ouviu, e o que mão não tocou, </span><span class="vs" id="v36-8" data-ref="36,8" data-rl="NHC II 36,8" data-e="linha-36-8"><span class="v">8</span>e não subiu ao coração </span><span class="vs" id="v36-9" data-ref="36,9" data-rl="NHC II 36,9" data-e="linha-36-9"><span class="v">9</span>de homem. (18) Disseram os discípulos a Jesus: Dize-nos: </span><span class="vs" id="v36-10" data-ref="36,10" data-rl="NHC II 36,10" data-e="linha-36-10"><span class="v">10</span>O nosso fim, de que </span><span class="vs" id="v36-11" data-ref="36,11" data-rl="NHC II 36,11" data-e="linha-36-11"><span class="v">11</span>modo será? Disse Jesus: Pois descobristes </span><span class="vs" id="v36-12" data-ref="36,12" data-rl="NHC II 36,12" data-e="linha-36-12"><span class="v">12</span>o princípio, para que busqueis </span><span class="vs" id="v36-13" data-ref="36,13" data-rl="NHC II 36,13" data-e="linha-36-13"><span class="v">13</span>o fim? Porque no lugar em que está o princípio, ali </span><span class="vs" id="v36-14" data-ref="36,14" data-rl="NHC II 36,14" data-e="linha-36-14"><span class="v">14</span>estará o fim. Bem-aventurado </span><span class="vs" id="v36-15" data-ref="36,15" data-rl="NHC II 36,15" data-e="linha-36-15"><span class="v">15</span>aquele que ficar de pé no princípio, e </span><span class="vs" id="v36-16" data-ref="36,16" data-rl="NHC II 36,16" data-e="linha-36-16"><span class="v">16</span>conhecerá o fim, e não provará </span><span class="vs" id="v36-17" data-ref="36,17" data-rl="NHC II 36,17" data-e="linha-36-17"><span class="v">17</span>da morte. (19) Disse Jesus: Bem-aventurado </span><span class="vs" id="v36-18" data-ref="36,18" data-rl="NHC II 36,18" data-e="linha-36-18"><span class="v">18</span>aquele que veio a ser antes que viesse </span><span class="vs" id="v36-19" data-ref="36,19" data-rl="NHC II 36,19" data-e="linha-36-19"><span class="v">19</span>a ser. Se vos tornardes para mim discípulos </span><span class="vs" id="v36-20" data-ref="36,20" data-rl="NHC II 36,20" data-e="linha-36-20"><span class="v">20</span>e ouvirdes as minhas palavras, estas </span><span class="vs" id="v36-21" data-ref="36,21" data-rl="NHC II 36,21" data-e="linha-36-21"><span class="v">21</span>pedras vos servirão. Pois tendes </span><span class="vs" id="v36-22" data-ref="36,22" data-rl="NHC II 36,22" data-e="linha-36-22"><span class="v">22</span>ali cinco árvores no paraíso </span><span class="vs" id="v36-23" data-ref="36,23" data-rl="NHC II 36,23" data-e="linha-36-23"><span class="v">23</span>que não se movem no verão <span class="a" title="acrescentado ou reconstruído">nem</span> no inverno, </span><span class="vs" id="v36-24" data-ref="36,24" data-rl="NHC II 36,24" data-e="linha-36-24"><span class="v">24</span>e as suas folhas não caem. Aquele que </span><span class="vs" id="v36-25" data-ref="36,25" data-rl="NHC II 36,25" data-e="linha-36-25"><span class="v">25</span>as conhecer não provará da morte. </span><span class="vs" id="v36-26" data-ref="36,26" data-rl="NHC II 36,26" data-e="linha-36-26"><span class="v">26</span>(20) Disseram os discípulos a Jesus: Dize-nos: </span><span class="vs" id="v36-27" data-ref="36,27" data-rl="NHC II 36,27" data-e="linha-36-27"><span class="v">27</span>O reino dos céus, a quem </span><span class="vs" id="v36-28" data-ref="36,28" data-rl="NHC II 36,28" data-e="linha-36-28"><span class="v">28</span>é semelhante? Disse-lhes: É semelhante </span><span class="vs" id="v36-29" data-ref="36,29" data-rl="NHC II 36,29" data-e="linha-36-29"><span class="v">29</span>a um grão de mostarda; é menor que </span><span class="vs" id="v36-30" data-ref="36,30" data-rl="NHC II 36,30" data-e="linha-36-30"><span class="v">30</span>todas as sementes; quando, porém, </span><span class="vs" id="v36-31" data-ref="36,31" data-rl="NHC II 36,31" data-e="linha-36-31"><span class="v">31</span>cair sobre a terra em que trabalham, ela </span><span class="vs" id="v36-32" data-ref="36,32" data-rl="NHC II 36,32" data-e="linha-36-32"><span class="v">32</span>produz um grande ramo e se torna </span><span class="vs" id="v36-33" data-ref="36,33" data-rl="NHC II 36,33" data-e="linha-36-33"><span class="v">33</span>abrigo para aves do céu. (21) Disse </span><span class="vs" id="v36-34" data-ref="36,34" data-rl="NHC II 36,34" data-e="linha-36-34"><span class="v">34</span>Maria<span class="orig"> (Mariham, ⲙⲁⲣⲓϩⲁⲙ)</span> a Jesus: Os teus </span><span class="vs" id="v36-35" data-ref="36,35" data-rl="NHC II 36,35" data-e="linha-36-35"><span class="v">35</span>discípulos com quem se parecem? Disse: Parecem-se </span></p>
+</section>
+<section class="cap" id="c37" data-titulo="Página 37"><h2 class="titulo"><small>Página</small><span>37</span></h2>
+<p class="par"><span class="vs" id="v37-1" data-ref="37,1" data-rl="NHC II 37,1" data-e="linha-37-1"><span class="v">1</span>com criancinhas que habitam num campo que não é </span><span class="vs" id="v37-2" data-ref="37,2" data-rl="NHC II 37,2" data-e="linha-37-2"><span class="v">2</span>delas. Quando vierem os donos </span><span class="vs" id="v37-3" data-ref="37,3" data-rl="NHC II 37,3" data-e="linha-37-3"><span class="v">3</span>do campo, dirão: Deixai-nos </span><span class="vs" id="v37-4" data-ref="37,4" data-rl="NHC II 37,4" data-e="linha-37-4"><span class="v">4</span>o nosso campo. Elas se despem diante </span><span class="vs" id="v37-5" data-ref="37,5" data-rl="NHC II 37,5" data-e="linha-37-5"><span class="v">5</span>deles, para lho deixarem e lhes darem o </span><span class="vs" id="v37-6" data-ref="37,6" data-rl="NHC II 37,6" data-e="linha-37-6"><span class="v">6</span>campo deles. Por isso digo: Se </span><span class="vs" id="v37-7" data-ref="37,7" data-rl="NHC II 37,7" data-e="linha-37-7"><span class="v">7</span>o dono da casa souber que vem </span><span class="vs" id="v37-8" data-ref="37,8" data-rl="NHC II 37,8" data-e="linha-37-8"><span class="v">8</span>o ladrão, vigiará antes que ele venha e não </span><span class="vs" id="v37-9" data-ref="37,9" data-rl="NHC II 37,9" data-e="linha-37-9"><span class="v">9</span>o deixará furar para dentro da sua casa do seu </span><span class="vs" id="v37-10" data-ref="37,10" data-rl="NHC II 37,10" data-e="linha-37-10"><span class="v">10</span>reino, para levar os seus bens. Vós, </span><span class="vs" id="v37-11" data-ref="37,11" data-rl="NHC II 37,11" data-e="linha-37-11"><span class="v">11</span>porém, vigiai diante do mundo. Cingi-vos </span><span class="vs" id="v37-12" data-ref="37,12" data-rl="NHC II 37,12" data-e="linha-37-12"><span class="v">12</span>sobre os vossos lombos com uma grande </span><span class="vs" id="v37-13" data-ref="37,13" data-rl="NHC II 37,13" data-e="linha-37-13"><span class="v">13</span>força, para que os salteadores não achem caminho para vir </span><span class="vs" id="v37-14" data-ref="37,14" data-rl="NHC II 37,14" data-e="linha-37-14"><span class="v">14</span>a vós, visto que a necessidade que esperais, </span><span class="vs" id="v37-15" data-ref="37,15" data-rl="NHC II 37,15" data-e="linha-37-15"><span class="v">15</span>eles a acharão. Que esteja </span><span class="vs" id="v37-16" data-ref="37,16" data-rl="NHC II 37,16" data-e="linha-37-16"><span class="v">16</span>no vosso meio um homem entendido. </span><span class="vs" id="v37-17" data-ref="37,17" data-rl="NHC II 37,17" data-e="linha-37-17"><span class="v">17</span>Quando o fruto amadureceu, ele veio com </span><span class="vs" id="v37-18" data-ref="37,18" data-rl="NHC II 37,18" data-e="linha-37-18"><span class="v">18</span>pressa, a sua foice na sua mão, ceifou-o. Aquele </span><span class="vs" id="v37-19" data-ref="37,19" data-rl="NHC II 37,19" data-e="linha-37-19"><span class="v">19</span>que tem ouvidos para ouvir, que ouça. </span><span class="vs" id="v37-20" data-ref="37,20" data-rl="NHC II 37,20" data-e="linha-37-20"><span class="v">20</span>(22) Jesus<span class="orig"> (Iesous, ⲓ︤ⲥ︥)</span> viu pequenos que tomavam leite. Disse </span><span class="vs" id="v37-21" data-ref="37,21" data-rl="NHC II 37,21" data-e="linha-37-21"><span class="v">21</span>aos seus discípulos: Estes pequenos que tomam </span><span class="vs" id="v37-22" data-ref="37,22" data-rl="NHC II 37,22" data-e="linha-37-22"><span class="v">22</span>leite são semelhantes aos que entram no </span><span class="vs" id="v37-23" data-ref="37,23" data-rl="NHC II 37,23" data-e="linha-37-23"><span class="v">23</span>reino. Disseram-lhe: Então, sendo pequenos, </span><span class="vs" id="v37-24" data-ref="37,24" data-rl="NHC II 37,24" data-e="linha-37-24"><span class="v">24</span>entraremos no reino? Disse-lhes Jesus: </span><span class="vs" id="v37-25" data-ref="37,25" data-rl="NHC II 37,25" data-e="linha-37-25"><span class="v">25</span>Quando fizerdes dos dois um, e </span><span class="vs" id="v37-26" data-ref="37,26" data-rl="NHC II 37,26" data-e="linha-37-26"><span class="v">26</span>fizerdes o lado interior como o lado exterior </span><span class="vs" id="v37-27" data-ref="37,27" data-rl="NHC II 37,27" data-e="linha-37-27"><span class="v">27</span>e o lado exterior como o lado interior, e o lado de </span><span class="vs" id="v37-28" data-ref="37,28" data-rl="NHC II 37,28" data-e="linha-37-28"><span class="v">28</span>cima como o lado de baixo, e para que </span><span class="vs" id="v37-29" data-ref="37,29" data-rl="NHC II 37,29" data-e="linha-37-29"><span class="v">29</span>façais do macho e da mulher um </span><span class="vs" id="v37-30" data-ref="37,30" data-rl="NHC II 37,30" data-e="linha-37-30"><span class="v">30</span>só, para que o macho não seja macho <span class="a" title="acrescentado ou reconstruído">nem</span> </span><span class="vs" id="v37-31" data-ref="37,31" data-rl="NHC II 37,31" data-e="linha-37-31"><span class="v">31</span>a mulher seja mulher; quando fizerdes </span><span class="vs" id="v37-32" data-ref="37,32" data-rl="NHC II 37,32" data-e="linha-37-32"><span class="v">32</span>olhos no lugar de um olho, e uma mão </span><span class="vs" id="v37-33" data-ref="37,33" data-rl="NHC II 37,33" data-e="linha-37-33"><span class="v">33</span>no lugar de uma mão, e um pé no lugar </span><span class="vs" id="v37-34" data-ref="37,34" data-rl="NHC II 37,34" data-e="linha-37-34"><span class="v">34</span>de um pé, uma imagem no lugar de uma imagem, </span><span class="vs" id="v37-35" data-ref="37,35" data-rl="NHC II 37,35" data-e="linha-37-35"><span class="v">35</span>então entrareis no <span class="a" title="acrescentado ou reconstruído">rei</span>no. </span></p>
+</section>
+<section class="cap" id="c38" data-titulo="Página 38"><h2 class="titulo"><small>Página</small><span>38</span></h2>
+<p class="par"><span class="vs" id="v38-1" data-ref="38,1" data-rl="NHC II 38,1" data-e="linha-38-1"><span class="v">1</span>(23) Disse Jesus<span class="orig"> (Iesous, ⲓ︤ⲥ︥)</span>: Eu vos escolherei, um dentre </span><span class="vs" id="v38-2" data-ref="38,2" data-rl="NHC II 38,2" data-e="linha-38-2"><span class="v">2</span>mil, e dois dentre dez mil, e </span><span class="vs" id="v38-3" data-ref="38,3" data-rl="NHC II 38,3" data-e="linha-38-3"><span class="v">3</span>ficarão de pé, sendo um só. (24) Disseram </span><span class="vs" id="v38-4" data-ref="38,4" data-rl="NHC II 38,4" data-e="linha-38-4"><span class="v">4</span>os seus discípulos: Mostra-nos o lugar </span><span class="vs" id="v38-5" data-ref="38,5" data-rl="NHC II 38,5" data-e="linha-38-5"><span class="v">5</span>em que estás, visto que nos é necessário </span><span class="vs" id="v38-6" data-ref="38,6" data-rl="NHC II 38,6" data-e="linha-38-6"><span class="v">6</span>que o busquemos. Disse-lhes: Aquele que tem </span><span class="vs" id="v38-7" data-ref="38,7" data-rl="NHC II 38,7" data-e="linha-38-7"><span class="v">7</span>ouvidos, que ouça. Há luz </span><span class="vs" id="v38-8" data-ref="38,8" data-rl="NHC II 38,8" data-e="linha-38-8"><span class="v">8</span>que existe dentro de um homem de luz, </span><span class="vs" id="v38-9" data-ref="38,9" data-rl="NHC II 38,9" data-e="linha-38-9"><span class="v">9</span>e ilumina o mundo todo. Se não </span><span class="vs" id="v38-10" data-ref="38,10" data-rl="NHC II 38,10" data-e="linha-38-10"><span class="v">10</span>ilumina, é escuridão. (25) Disse Jesus: Ama </span><span class="vs" id="v38-11" data-ref="38,11" data-rl="NHC II 38,11" data-e="linha-38-11"><span class="v">11</span>o teu irmão como a tua alma, guarda-o </span><span class="vs" id="v38-12" data-ref="38,12" data-rl="NHC II 38,12" data-e="linha-38-12"><span class="v">12</span>como a pupila do teu olho. (26) Disse Jesus: O cisco </span><span class="vs" id="v38-13" data-ref="38,13" data-rl="NHC II 38,13" data-e="linha-38-13"><span class="v">13</span>que está no olho do teu irmão, tu o vês; a trave, </span><span class="vs" id="v38-14" data-ref="38,14" data-rl="NHC II 38,14" data-e="linha-38-14"><span class="v">14</span>porém, que está no teu olho, não a vês. Quando </span><span class="vs" id="v38-15" data-ref="38,15" data-rl="NHC II 38,15" data-e="linha-38-15"><span class="v">15</span>lançares a trave para fora do teu </span><span class="vs" id="v38-16" data-ref="38,16" data-rl="NHC II 38,16" data-e="linha-38-16"><span class="v">16</span>olho, então poderás ver para lançar o cisco </span><span class="vs" id="v38-17" data-ref="38,17" data-rl="NHC II 38,17" data-e="linha-38-17"><span class="v">17</span>para fora do olho do teu irmão. (27) Se não jejuardes </span><span class="vs" id="v38-18" data-ref="38,18" data-rl="NHC II 38,18" data-e="linha-38-18"><span class="v">18</span>ao mundo, não achareis o reino; </span><span class="vs" id="v38-19" data-ref="38,19" data-rl="NHC II 38,19" data-e="linha-38-19"><span class="v">19</span>se não fizerdes do sábado </span><span class="vs" id="v38-20" data-ref="38,20" data-rl="NHC II 38,20" data-e="linha-38-20"><span class="v">20</span>sábado, não vereis o Pai. (28) Disse </span><span class="vs" id="v38-21" data-ref="38,21" data-rl="NHC II 38,21" data-e="linha-38-21"><span class="v">21</span>Jesus: Fiquei de pé no meio do </span><span class="vs" id="v38-22" data-ref="38,22" data-rl="NHC II 38,22" data-e="linha-38-22"><span class="v">22</span>mundo, e manifestei-me a eles em carne. </span><span class="vs" id="v38-23" data-ref="38,23" data-rl="NHC II 38,23" data-e="linha-38-23"><span class="v">23</span>Achei-os a todos embriagados; não achei nenhum </span><span class="vs" id="v38-24" data-ref="38,24" data-rl="NHC II 38,24" data-e="linha-38-24"><span class="v">24</span>entre eles com sede. E a minha alma sentiu dor </span><span class="vs" id="v38-25" data-ref="38,25" data-rl="NHC II 38,25" data-e="linha-38-25"><span class="v">25</span>sobre os filhos dos homens, porque são cegos </span><span class="vs" id="v38-26" data-ref="38,26" data-rl="NHC II 38,26" data-e="linha-38-26"><span class="v">26</span>no seu coração, e não podem ver; </span><span class="vs" id="v38-27" data-ref="38,27" data-rl="NHC II 38,27" data-e="linha-38-27"><span class="v">27</span>porque vieram ao mundo vazios, buscando </span><span class="vs" id="v38-28" data-ref="38,28" data-rl="NHC II 38,28" data-e="linha-38-28"><span class="v">28</span>também sair do mundo </span><span class="vs" id="v38-29" data-ref="38,29" data-rl="NHC II 38,29" data-e="linha-38-29"><span class="v">29</span>vazios. Contudo, agora estão embriagados; </span><span class="vs" id="v38-30" data-ref="38,30" data-rl="NHC II 38,30" data-e="linha-38-30"><span class="v">30</span>quando sacudirem o seu vinho, então se </span><span class="vs" id="v38-31" data-ref="38,31" data-rl="NHC II 38,31" data-e="linha-38-31"><span class="v">31</span>arrependerão. (29) Disse Jesus: Se a carne </span><span class="vs" id="v38-32" data-ref="38,32" data-rl="NHC II 38,32" data-e="linha-38-32"><span class="v">32</span>veio a ser por causa do espírito, é uma maravilha; se </span><span class="vs" id="v38-33" data-ref="38,33" data-rl="NHC II 38,33" data-e="linha-38-33"><span class="v">33</span>o espírito, porém, por causa do corpo, é uma maravilha </span><span class="vs" id="v38-34" data-ref="38,34" data-rl="NHC II 38,34" data-e="linha-38-34"><span class="v">34</span>de maravilha. Mas eu me maravilho </span></p>
+</section>
+<section class="cap" id="c39" data-titulo="Página 39"><h2 class="titulo"><small>Página</small><span>39</span></h2>
+<p class="par"><span class="vs" id="v39-1" data-ref="39,1" data-rl="NHC II 39,1" data-e="linha-39-1"><span class="v">1</span>disto: com<span class="a" title="acrescentado ou reconstruído">o</span> esta grande riqueza </span><span class="vs" id="v39-2" data-ref="39,2" data-rl="NHC II 39,2" data-e="linha-39-2"><span class="v">2</span>habitou nesta pobreza. (30) Disse Jesus<span class="orig"> (Iesous, ⲓ︤ⲥ︥)</span>: </span><span class="vs" id="v39-3" data-ref="39,3" data-rl="NHC II 39,3" data-e="linha-39-3"><span class="v">3</span><span class="a" title="acrescentado ou reconstruído">No</span> lugar em que há três deuses, são </span><span class="vs" id="v39-4" data-ref="39,4" data-rl="NHC II 39,4" data-e="linha-39-4"><span class="v">4</span>deuses; <span class="a" title="acrescentado ou reconstruído">no</span> lugar em que há dois ou um, eu </span><span class="vs" id="v39-5" data-ref="39,5" data-rl="NHC II 39,5" data-e="linha-39-5"><span class="v">5</span>estou com ele. (31) Disse Jesus: Não há profeta </span><span class="vs" id="v39-6" data-ref="39,6" data-rl="NHC II 39,6" data-e="linha-39-6"><span class="v">6</span>aceito na sua aldeia; médico não cura </span><span class="vs" id="v39-7" data-ref="39,7" data-rl="NHC II 39,7" data-e="linha-39-7"><span class="v">7</span>os que o conhecem. (32) Disse Jesus: </span><span class="vs" id="v39-8" data-ref="39,8" data-rl="NHC II 39,8" data-e="linha-39-8"><span class="v">8</span>Uma cidade que edificam sobre um monte </span><span class="vs" id="v39-9" data-ref="39,9" data-rl="NHC II 39,9" data-e="linha-39-9"><span class="v">9</span>alto, firmada, não é possível que caia </span><span class="vs" id="v39-10" data-ref="39,10" data-rl="NHC II 39,10" data-e="linha-39-10"><span class="v">10</span>nem poderá ficar oculta. (33) Disse Jesus: O que </span><span class="vs" id="v39-11" data-ref="39,11" data-rl="NHC II 39,11" data-e="linha-39-11"><span class="v">11</span>ouvires no teu ouvido, no outro </span><span class="vs" id="v39-12" data-ref="39,12" data-rl="NHC II 39,12" data-e="linha-39-12"><span class="v">12</span>ouvido, proclama-o sobre os vossos </span><span class="vs" id="v39-13" data-ref="39,13" data-rl="NHC II 39,13" data-e="linha-39-13"><span class="v">13</span>telhados. Pois ninguém acende lâmpada e a </span><span class="vs" id="v39-14" data-ref="39,14" data-rl="NHC II 39,14" data-e="linha-39-14"><span class="v">14</span>põe debaixo de alqueire, nem a põe em lugar </span><span class="vs" id="v39-15" data-ref="39,15" data-rl="NHC II 39,15" data-e="linha-39-15"><span class="v">15</span>oculto, mas a põe sobre o candelabro, </span><span class="vs" id="v39-16" data-ref="39,16" data-rl="NHC II 39,16" data-e="linha-39-16"><span class="v">16</span>para que todo aquele que entra </span><span class="vs" id="v39-17" data-ref="39,17" data-rl="NHC II 39,17" data-e="linha-39-17"><span class="v">17</span>e que sai veja a sua </span><span class="vs" id="v39-18" data-ref="39,18" data-rl="NHC II 39,18" data-e="linha-39-18"><span class="v">18</span>luz. (34) Disse Jesus: Um cego, se conduzir </span><span class="vs" id="v39-19" data-ref="39,19" data-rl="NHC II 39,19" data-e="linha-39-19"><span class="v">19</span>um cego, caem os dois </span><span class="vs" id="v39-20" data-ref="39,20" data-rl="NHC II 39,20" data-e="linha-39-20"><span class="v">20</span>para baixo, numa cova. (35) Disse Jesus: Não é possível </span><span class="vs" id="v39-21" data-ref="39,21" data-rl="NHC II 39,21" data-e="linha-39-21"><span class="v">21</span>que alguém entre na casa do </span><span class="vs" id="v39-22" data-ref="39,22" data-rl="NHC II 39,22" data-e="linha-39-22"><span class="v">22</span>forte e a tome à força, a não ser que amarre </span><span class="vs" id="v39-23" data-ref="39,23" data-rl="NHC II 39,23" data-e="linha-39-23"><span class="v">23</span>as suas mãos; então removerá </span><span class="vs" id="v39-24" data-ref="39,24" data-rl="NHC II 39,24" data-e="linha-39-24"><span class="v">24</span>a sua casa. (36) Disse Jesus: Não vos preocupeis desde </span><span class="vs" id="v39-25" data-ref="39,25" data-rl="NHC II 39,25" data-e="linha-39-25"><span class="v">25</span>a manhã até a tarde e desde a tarde </span><span class="vs" id="v39-26" data-ref="39,26" data-rl="NHC II 39,26" data-e="linha-39-26"><span class="v">26</span>até a manhã com o que poreis sobre </span><span class="vs" id="v39-27" data-ref="39,27" data-rl="NHC II 39,27" data-e="linha-39-27"><span class="v">27</span>vós. (37) Disseram os seus discípulos: Em que </span><span class="vs" id="v39-28" data-ref="39,28" data-rl="NHC II 39,28" data-e="linha-39-28"><span class="v">28</span>dia te manifestarás a nós, e em que </span><span class="vs" id="v39-29" data-ref="39,29" data-rl="NHC II 39,29" data-e="linha-39-29"><span class="v">29</span>dia te veremos? Disse Jesus: Quando </span><span class="vs" id="v39-30" data-ref="39,30" data-rl="NHC II 39,30" data-e="linha-39-30"><span class="v">30</span>vos despirdes sem vos terdes </span><span class="vs" id="v39-31" data-ref="39,31" data-rl="NHC II 39,31" data-e="linha-39-31"><span class="v">31</span>envergonhado, e tomardes as vossas vestes </span><span class="vs" id="v39-32" data-ref="39,32" data-rl="NHC II 39,32" data-e="linha-39-32"><span class="v">32</span>e as puserdes debaixo dos vossos </span><span class="vs" id="v39-33" data-ref="39,33" data-rl="NHC II 39,33" data-e="linha-39-33"><span class="v">33</span>pés, como as pequenas criancinhas, e </span><span class="vs" id="v39-34" data-ref="39,34" data-rl="NHC II 39,34" data-e="linha-39-34"><span class="v">34</span>as pisardes <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, entã<span class="a" title="acrescentado ou reconstruído">o ver</span>eis </span></p>
+</section>
+<section class="cap" id="c40" data-titulo="Página 40"><h2 class="titulo"><small>Página</small><span>40</span></h2>
+<p class="par"><span class="vs" id="v40-1" data-ref="40,1" data-rl="NHC II 40,1" data-e="linha-40-1"><span class="v">1</span>o Filho do vivente, e não </span><span class="vs" id="v40-2" data-ref="40,2" data-rl="NHC II 40,2" data-e="linha-40-2"><span class="v">2</span>temereis. (38) Disse Jesus<span class="orig"> (Iesous, ⲓ︤ⲥ︥)</span>: Muitas vezes </span><span class="vs" id="v40-3" data-ref="40,3" data-rl="NHC II 40,3" data-e="linha-40-3"><span class="v">3</span>desejastes ouvir estas palavras, estas </span><span class="vs" id="v40-4" data-ref="40,4" data-rl="NHC II 40,4" data-e="linha-40-4"><span class="v">4</span>que vos digo, e não tendes </span><span class="vs" id="v40-5" data-ref="40,5" data-rl="NHC II 40,5" data-e="linha-40-5"><span class="v">5</span>outro de quem ouvi-las. Haverá </span><span class="vs" id="v40-6" data-ref="40,6" data-rl="NHC II 40,6" data-e="linha-40-6"><span class="v">6</span>dias, e me buscareis; não me </span><span class="vs" id="v40-7" data-ref="40,7" data-rl="NHC II 40,7" data-e="linha-40-7"><span class="v">7</span>achareis. (39) Disse Jesus: Os fariseus </span><span class="vs" id="v40-8" data-ref="40,8" data-rl="NHC II 40,8" data-e="linha-40-8"><span class="v">8</span>e os escribas tomaram as chaves </span><span class="vs" id="v40-9" data-ref="40,9" data-rl="NHC II 40,9" data-e="linha-40-9"><span class="v">9</span>do conhecimento, ocultaram-nas. Nem entraram, </span><span class="vs" id="v40-10" data-ref="40,10" data-rl="NHC II 40,10" data-e="linha-40-10"><span class="v">10</span>e os que queriam entrar, não </span><span class="vs" id="v40-11" data-ref="40,11" data-rl="NHC II 40,11" data-e="linha-40-11"><span class="v">11</span>os deixaram. Vós, porém, tornai-vos prudentes </span><span class="vs" id="v40-12" data-ref="40,12" data-rl="NHC II 40,12" data-e="linha-40-12"><span class="v">12</span>como as serpentes, e simples como as </span><span class="vs" id="v40-13" data-ref="40,13" data-rl="NHC II 40,13" data-e="linha-40-13"><span class="v">13</span>pombas. (40) Disse Jesus: Uma videira, plantaram-na </span><span class="vs" id="v40-14" data-ref="40,14" data-rl="NHC II 40,14" data-e="linha-40-14"><span class="v">14</span>fora do Pai, e, não estando </span><span class="vs" id="v40-15" data-ref="40,15" data-rl="NHC II 40,15" data-e="linha-40-15"><span class="v">15</span>firmada, a arrancarão pela sua raiz, e ela </span><span class="vs" id="v40-16" data-ref="40,16" data-rl="NHC II 40,16" data-e="linha-40-16"><span class="v">16</span>perecerá. (41) Disse Jesus: Aquele que tem na sua </span><span class="vs" id="v40-17" data-ref="40,17" data-rl="NHC II 40,17" data-e="linha-40-17"><span class="v">17</span>mão, darão a ele; e aquele que não tem, até o </span><span class="vs" id="v40-18" data-ref="40,18" data-rl="NHC II 40,18" data-e="linha-40-18"><span class="v">18</span>pouco que tem tirarão dele. </span><span class="vs" id="v40-19" data-ref="40,19" data-rl="NHC II 40,19" data-e="linha-40-19"><span class="v">19</span>(42) Disse Jesus: Tornai-vos passantes. </span><span class="vs" id="v40-20" data-ref="40,20" data-rl="NHC II 40,20" data-e="linha-40-20"><span class="v">20</span>(43) Disseram-lhe os seus discípulos: Quem <span class="a" title="acrescentado ou reconstruído">és</span> </span><span class="vs" id="v40-21" data-ref="40,21" data-rl="NHC II 40,21" data-e="linha-40-21"><span class="v">21</span>tu, que nos dizes estas <span class="a" title="acrescentado ou reconstruído">coisas</span>? No que </span><span class="vs" id="v40-22" data-ref="40,22" data-rl="NHC II 40,22" data-e="linha-40-22"><span class="v">22</span>vos digo não sabeis quem </span><span class="vs" id="v40-23" data-ref="40,23" data-rl="NHC II 40,23" data-e="linha-40-23"><span class="v">23</span>eu <span class="a" title="acrescentado ou reconstruído">sou</span>; mas vós vos tornastes como </span><span class="vs" id="v40-24" data-ref="40,24" data-rl="NHC II 40,24" data-e="linha-40-24"><span class="v">24</span>os judeus, porque amam a árvore, odeiam </span><span class="vs" id="v40-25" data-ref="40,25" data-rl="NHC II 40,25" data-e="linha-40-25"><span class="v">25</span>o seu fruto, e amam o fruto, </span><span class="vs" id="v40-26" data-ref="40,26" data-rl="NHC II 40,26" data-e="linha-40-26"><span class="v">26</span>odeiam a árvore. (44) Disse Jesus: Aquele que </span><span class="vs" id="v40-27" data-ref="40,27" data-rl="NHC II 40,27" data-e="linha-40-27"><span class="v">27</span>blasfemar contra o Pai, perdoarão a ele; e </span><span class="vs" id="v40-28" data-ref="40,28" data-rl="NHC II 40,28" data-e="linha-40-28"><span class="v">28</span>aquele que blasfemar contra o Filho, perdoarão </span><span class="vs" id="v40-29" data-ref="40,29" data-rl="NHC II 40,29" data-e="linha-40-29"><span class="v">29</span>a ele; aquele, porém, que blasfemar contra o Espírito Santo, </span><span class="vs" id="v40-30" data-ref="40,30" data-rl="NHC II 40,30" data-e="linha-40-30"><span class="v">30</span>não perdoarão a ele, nem na terra </span><span class="vs" id="v40-31" data-ref="40,31" data-rl="NHC II 40,31" data-e="linha-40-31"><span class="v">31</span>nem no céu. (45) Disse Jesus: Não colhem </span><span class="vs" id="v40-32" data-ref="40,32" data-rl="NHC II 40,32" data-e="linha-40-32"><span class="v">32</span>uvas de espinhos, nem recolhem </span><span class="vs" id="v40-33" data-ref="40,33" data-rl="NHC II 40,33" data-e="linha-40-33"><span class="v">33</span>figos de espinhos de camelo, pois não dão </span><span class="vs" id="v40-34" data-ref="40,34" data-rl="NHC II 40,34" data-e="linha-40-34"><span class="v">34</span>fruto. <span class="a" title="acrescentado ou reconstruído">Um b</span>om homem traz </span></p>
+</section>
+<section class="cap" id="c41" data-titulo="Página 41"><h2 class="titulo"><small>Página</small><span>41</span></h2>
+<p class="par"><span class="vs" id="v41-1" data-ref="41,1" data-rl="NHC II 41,1" data-e="linha-41-1"><span class="v">1</span>um bem do seu tesouro; um m<span class="a" title="acrescentado ou reconstruído">a</span>u </span><span class="vs" id="v41-2" data-ref="41,2" data-rl="NHC II 41,2" data-e="linha-41-2"><span class="v">2</span>homem traz <span class="a" title="acrescentado ou reconstruído">coisas</span> perversas </span><span class="vs" id="v41-3" data-ref="41,3" data-rl="NHC II 41,3" data-e="linha-41-3"><span class="v">3</span>do seu tesouro ruim, que está no seu coração, e </span><span class="vs" id="v41-4" data-ref="41,4" data-rl="NHC II 41,4" data-e="linha-41-4"><span class="v">4</span>diz <span class="a" title="acrescentado ou reconstruído">coisas</span> perversas; pois da </span><span class="vs" id="v41-5" data-ref="41,5" data-rl="NHC II 41,5" data-e="linha-41-5"><span class="v">5</span>abundância do coração traz para fora <span class="a" title="acrescentado ou reconstruído">coisas</span> </span><span class="vs" id="v41-6" data-ref="41,6" data-rl="NHC II 41,6" data-e="linha-41-6"><span class="v">6</span>perversas. (46) Disse Jesus<span class="orig"> (Iesous, ⲓ︤ⲥ︥)</span>: Desde Adão<span class="orig"> (Adam, ⲁⲇⲁⲙ)</span> até João<span class="orig"> (Iohannes, ⲓ̈ⲱϩⲁⲛⲛⲏⲥ)</span> </span><span class="vs" id="v41-7" data-ref="41,7" data-rl="NHC II 41,7" data-e="linha-41-7"><span class="v">7</span>o Batista, entre os gerados das mulheres, </span><span class="vs" id="v41-8" data-ref="41,8" data-rl="NHC II 41,8" data-e="linha-41-8"><span class="v">8</span>não há ninguém mais alto que João </span><span class="vs" id="v41-9" data-ref="41,9" data-rl="NHC II 41,9" data-e="linha-41-9"><span class="v">9</span>o Batista, para que não se quebrem os seus olhos <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>. </span><span class="vs" id="v41-10" data-ref="41,10" data-rl="NHC II 41,10" data-e="linha-41-10"><span class="v">10</span>Eu disse, porém: Aquele entre </span><span class="vs" id="v41-11" data-ref="41,11" data-rl="NHC II 41,11" data-e="linha-41-11"><span class="v">11</span>vós que se tornar pequeno conhecerá o reino </span><span class="vs" id="v41-12" data-ref="41,12" data-rl="NHC II 41,12" data-e="linha-41-12"><span class="v">12</span>e será mais alto que João. (47) Disse Jesus: </span><span class="vs" id="v41-13" data-ref="41,13" data-rl="NHC II 41,13" data-e="linha-41-13"><span class="v">13</span>Não é possível que um homem monte dois </span><span class="vs" id="v41-14" data-ref="41,14" data-rl="NHC II 41,14" data-e="linha-41-14"><span class="v">14</span>cavalos e estique dois arcos, e não é </span><span class="vs" id="v41-15" data-ref="41,15" data-rl="NHC II 41,15" data-e="linha-41-15"><span class="v">15</span>possível que um servo sirva a dois senhores, </span><span class="vs" id="v41-16" data-ref="41,16" data-rl="NHC II 41,16" data-e="linha-41-16"><span class="v">16</span>ou honrará a um, e ao outro </span><span class="vs" id="v41-17" data-ref="41,17" data-rl="NHC II 41,17" data-e="linha-41-17"><span class="v">17</span>insultará. Homem nenhum bebe vinho velho </span><span class="vs" id="v41-18" data-ref="41,18" data-rl="NHC II 41,18" data-e="linha-41-18"><span class="v">18</span>e na mesma hora deseja beber vinho </span><span class="vs" id="v41-19" data-ref="41,19" data-rl="NHC II 41,19" data-e="linha-41-19"><span class="v">19</span>novo; e não lançam vinho novo em odres </span><span class="vs" id="v41-20" data-ref="41,20" data-rl="NHC II 41,20" data-e="linha-41-20"><span class="v">20</span>velhos, para que não se rasguem; e não </span><span class="vs" id="v41-21" data-ref="41,21" data-rl="NHC II 41,21" data-e="linha-41-21"><span class="v">21</span>lançam vinho velho em odre novo, para que </span><span class="vs" id="v41-22" data-ref="41,22" data-rl="NHC II 41,22" data-e="linha-41-22"><span class="v">22</span>não o destrua. Não costuram remendo velho em veste </span><span class="vs" id="v41-23" data-ref="41,23" data-rl="NHC II 41,23" data-e="linha-41-23"><span class="v">23</span>nova, visto que haverá um rasgão. </span><span class="vs" id="v41-24" data-ref="41,24" data-rl="NHC II 41,24" data-e="linha-41-24"><span class="v">24</span>(48) Disse Jesus: Se dois fizerem paz um com </span><span class="vs" id="v41-25" data-ref="41,25" data-rl="NHC II 41,25" data-e="linha-41-25"><span class="v">25</span>o outro nesta única casa, dirão </span><span class="vs" id="v41-26" data-ref="41,26" data-rl="NHC II 41,26" data-e="linha-41-26"><span class="v">26</span>ao monte: Muda-te, e ele se </span><span class="vs" id="v41-27" data-ref="41,27" data-rl="NHC II 41,27" data-e="linha-41-27"><span class="v">27</span>mudará. (49) Disse Jesus: Bem-aventurados são os </span><span class="vs" id="v41-28" data-ref="41,28" data-rl="NHC II 41,28" data-e="linha-41-28"><span class="v">28</span>solitários e escolhidos, porque </span><span class="vs" id="v41-29" data-ref="41,29" data-rl="NHC II 41,29" data-e="linha-41-29"><span class="v">29</span>achareis o reino, porque vós <span class="a" title="acrescentado ou reconstruído">sois</span> de dentro </span><span class="vs" id="v41-30" data-ref="41,30" data-rl="NHC II 41,30" data-e="linha-41-30"><span class="v">30</span>dele; de novo ireis para lá. (50) Disse </span><span class="vs" id="v41-31" data-ref="41,31" data-rl="NHC II 41,31" data-e="linha-41-31"><span class="v">31</span>Jesus: Se vos disserem: De onde </span><span class="vs" id="v41-32" data-ref="41,32" data-rl="NHC II 41,32" data-e="linha-41-32"><span class="v">32</span>viestes a ser?, dizei-lhes: </span><span class="vs" id="v41-33" data-ref="41,33" data-rl="NHC II 41,33" data-e="linha-41-33"><span class="v">33</span>Viemos da luz, o lugar </span><span class="vs" id="v41-34" data-ref="41,34" data-rl="NHC II 41,34" data-e="linha-41-34"><span class="v">34</span>em que a luz veio a ser por meio </span><span class="vs" id="v41-35" data-ref="41,35" data-rl="NHC II 41,35" data-e="linha-41-35"><span class="v">35</span>dela mesma. Ela fic<span class="a" title="acrescentado ou reconstruído">ou de pé</span> </span></p>
+</section>
+<section class="cap" id="c42" data-titulo="Página 42"><h2 class="titulo"><small>Página</small><span>42</span></h2>
+<p class="par"><span class="vs" id="v42-1" data-ref="42,1" data-rl="NHC II 42,1" data-e="linha-42-1"><span class="v">1</span>e se manifestou na imagem deles. Se </span><span class="vs" id="v42-2" data-ref="42,2" data-rl="NHC II 42,2" data-e="linha-42-2"><span class="v">2</span>vos disserem: Sois vós?, dizei: </span><span class="vs" id="v42-3" data-ref="42,3" data-rl="NHC II 42,3" data-e="linha-42-3"><span class="v">3</span>Nós <span class="a" title="acrescentado ou reconstruído">somos</span> os seus filhos, e nós <span class="a" title="acrescentado ou reconstruído">somos</span> os escolhidos </span><span class="vs" id="v42-4" data-ref="42,4" data-rl="NHC II 42,4" data-e="linha-42-4"><span class="v">4</span>do Pai vivente. Se vos perguntarem: </span><span class="vs" id="v42-5" data-ref="42,5" data-rl="NHC II 42,5" data-e="linha-42-5"><span class="v">5</span>Qual é o sinal do vosso Pai que está em </span><span class="vs" id="v42-6" data-ref="42,6" data-rl="NHC II 42,6" data-e="linha-42-6"><span class="v">6</span>vós?, dizei-lhes: É um movimento e </span><span class="vs" id="v42-7" data-ref="42,7" data-rl="NHC II 42,7" data-e="linha-42-7"><span class="v">7</span>um repouso. (51) Disseram-lhe os seus </span><span class="vs" id="v42-8" data-ref="42,8" data-rl="NHC II 42,8" data-e="linha-42-8"><span class="v">8</span>discípulos: Em que dia o repouso </span><span class="vs" id="v42-9" data-ref="42,9" data-rl="NHC II 42,9" data-e="linha-42-9"><span class="v">9</span>dos que estão mortos virá a ser, e em que dia </span><span class="vs" id="v42-10" data-ref="42,10" data-rl="NHC II 42,10" data-e="linha-42-10"><span class="v">10</span>vem o mundo novo? Disse-lhes: </span><span class="vs" id="v42-11" data-ref="42,11" data-rl="NHC II 42,11" data-e="linha-42-11"><span class="v">11</span>Aquilo que esperais veio, mas </span><span class="vs" id="v42-12" data-ref="42,12" data-rl="NHC II 42,12" data-e="linha-42-12"><span class="v">12</span>vós não o conheceis. (52) Disseram-lhe </span><span class="vs" id="v42-13" data-ref="42,13" data-rl="NHC II 42,13" data-e="linha-42-13"><span class="v">13</span>os seus discípulos: Vinte e quatro </span><span class="vs" id="v42-14" data-ref="42,14" data-rl="NHC II 42,14" data-e="linha-42-14"><span class="v">14</span>profetas falaram em Israel, </span><span class="vs" id="v42-15" data-ref="42,15" data-rl="NHC II 42,15" data-e="linha-42-15"><span class="v">15</span>e todos falaram em ti. </span><span class="vs" id="v42-16" data-ref="42,16" data-rl="NHC II 42,16" data-e="linha-42-16"><span class="v">16</span>Disse-lhes: Deixastes o vivente diante </span><span class="vs" id="v42-17" data-ref="42,17" data-rl="NHC II 42,17" data-e="linha-42-17"><span class="v">17</span>de vós, e falastes a respeito dos que </span><span class="vs" id="v42-18" data-ref="42,18" data-rl="NHC II 42,18" data-e="linha-42-18"><span class="v">18</span>estão mortos. (53) Disseram-lhe os seus discípulos: </span><span class="vs" id="v42-19" data-ref="42,19" data-rl="NHC II 42,19" data-e="linha-42-19"><span class="v">19</span>A circuncisão é útil ou não? Disse-lhes: </span><span class="vs" id="v42-20" data-ref="42,20" data-rl="NHC II 42,20" data-e="linha-42-20"><span class="v">20</span>Se fosse útil, o pai deles os </span><span class="vs" id="v42-21" data-ref="42,21" data-rl="NHC II 42,21" data-e="linha-42-21"><span class="v">21</span>geraria da mãe deles circuncidados. </span><span class="vs" id="v42-22" data-ref="42,22" data-rl="NHC II 42,22" data-e="linha-42-22"><span class="v">22</span>Mas a circuncisão verdadeira, no espírito, achou proveito </span><span class="vs" id="v42-23" data-ref="42,23" data-rl="NHC II 42,23" data-e="linha-42-23"><span class="v">23</span>por inteiro. (54) Disse Jesus<span class="orig"> (Iesous, ⲓ︤ⲥ︥)</span>: Bem-aventurados são os </span><span class="vs" id="v42-24" data-ref="42,24" data-rl="NHC II 42,24" data-e="linha-42-24"><span class="v">24</span>pobres, porque vosso é o reino dos céus. </span><span class="vs" id="v42-25" data-ref="42,25" data-rl="NHC II 42,25" data-e="linha-42-25"><span class="v">25</span>(55) Disse Jesus: Aquele que não odiar o seu pai </span><span class="vs" id="v42-26" data-ref="42,26" data-rl="NHC II 42,26" data-e="linha-42-26"><span class="v">26</span>e a sua mãe não poderá ser discípulo para </span><span class="vs" id="v42-27" data-ref="42,27" data-rl="NHC II 42,27" data-e="linha-42-27"><span class="v">27</span>mim; e <span class="a" title="acrescentado ou reconstruído">aquele que não</span> odiar os seus irmãos e </span><span class="vs" id="v42-28" data-ref="42,28" data-rl="NHC II 42,28" data-e="linha-42-28"><span class="v">28</span>as suas irmãs, e <span class="a" title="acrescentado ou reconstruído">não</span> tomar a sua cruz como eu, </span><span class="vs" id="v42-29" data-ref="42,29" data-rl="NHC II 42,29" data-e="linha-42-29"><span class="v">29</span>não se tornará digno de mim. (56) Disse </span><span class="vs" id="v42-30" data-ref="42,30" data-rl="NHC II 42,30" data-e="linha-42-30"><span class="v">30</span>Jesus: Aquele que conheceu o mundo </span><span class="vs" id="v42-31" data-ref="42,31" data-rl="NHC II 42,31" data-e="linha-42-31"><span class="v">31</span>achou um cadáver, e aquele que achou um </span><span class="vs" id="v42-32" data-ref="42,32" data-rl="NHC II 42,32" data-e="linha-42-32"><span class="v">32</span>cadáver, o mundo não é digno dele. (57) Disse </span><span class="vs" id="v42-33" data-ref="42,33" data-rl="NHC II 42,33" data-e="linha-42-33"><span class="v">33</span>Jesus: O reino do Pai é semelhante </span><span class="vs" id="v42-34" data-ref="42,34" data-rl="NHC II 42,34" data-e="linha-42-34"><span class="v">34</span>a um homem que tinha uma semente </span><span class="vs" id="v42-35" data-ref="42,35" data-rl="NHC II 42,35" data-e="linha-42-35"><span class="v">35</span><span class="a" title="acrescentado ou reconstruído">bo</span>a. O seu inimigo veio de noite. </span></p>
+</section>
+<section class="cap" id="c43" data-titulo="Página 43"><h2 class="titulo"><small>Página</small><span>43</span></h2>
+<p class="par"><span class="vs" id="v43-1" data-ref="43,1" data-rl="NHC II 43,1" data-e="linha-43-1"><span class="v">1</span>Semeou um joio sobre a semente </span><span class="vs" id="v43-2" data-ref="43,2" data-rl="NHC II 43,2" data-e="linha-43-2"><span class="v">2</span>boa. O homem não os deixou arrancar </span><span class="vs" id="v43-3" data-ref="43,3" data-rl="NHC II 43,3" data-e="linha-43-3"><span class="v">3</span>o joio. Disse-lhes: Para que não </span><span class="vs" id="v43-4" data-ref="43,4" data-rl="NHC II 43,4" data-e="linha-43-4"><span class="v">4</span>vades <span class="a" title="acrescentado ou reconstruído">dizendo</span>: Arrancaremos o joio, </span><span class="vs" id="v43-5" data-ref="43,5" data-rl="NHC II 43,5" data-e="linha-43-5"><span class="v">5</span>e arranqueis o trigo com ele. Pois no dia </span><span class="vs" id="v43-6" data-ref="43,6" data-rl="NHC II 43,6" data-e="linha-43-6"><span class="v">6</span>da colheita os joios se manifestarão; </span><span class="vs" id="v43-7" data-ref="43,7" data-rl="NHC II 43,7" data-e="linha-43-7"><span class="v">7</span>eles os arrancarão e os queimarão. (58) Disse Jesus<span class="orig"> (Iesous, ⲓ︤ⲥ︥)</span>: </span><span class="vs" id="v43-8" data-ref="43,8" data-rl="NHC II 43,8" data-e="linha-43-8"><span class="v">8</span>Bem-aventurado é o homem que se esforçou; </span><span class="vs" id="v43-9" data-ref="43,9" data-rl="NHC II 43,9" data-e="linha-43-9"><span class="v">9</span>achou a vida. (59) Disse Jesus: Olhai para o </span><span class="vs" id="v43-10" data-ref="43,10" data-rl="NHC II 43,10" data-e="linha-43-10"><span class="v">10</span>vivente enquanto estais vivos, para que não morrais </span><span class="vs" id="v43-11" data-ref="43,11" data-rl="NHC II 43,11" data-e="linha-43-11"><span class="v">11</span>e busqueis vê-lo, e não podereis </span><span class="vs" id="v43-12" data-ref="43,12" data-rl="NHC II 43,12" data-e="linha-43-12"><span class="v">12</span>vê<span class="a" title="acrescentado ou reconstruído">-lo</span>. (60) <span class="a" title="acrescentado ou reconstruído">Viram</span> um samaritano que levava </span><span class="vs" id="v43-13" data-ref="43,13" data-rl="NHC II 43,13" data-e="linha-43-13"><span class="v">13</span>um cordeiro, entrando na Judeia<span class="orig"> (Ioudaia, ⲓⲟⲩⲇⲁⲓⲁ)</span>. Disse </span><span class="vs" id="v43-14" data-ref="43,14" data-rl="NHC II 43,14" data-e="linha-43-14"><span class="v">14</span>aos seus discípulos: Aquele <span class="a" title="acrescentado ou reconstruído">está</span> em volta <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> </span><span class="vs" id="v43-15" data-ref="43,15" data-rl="NHC II 43,15" data-e="linha-43-15"><span class="v">15</span>do cordeiro. Disseram-lhe: Para que </span><span class="vs" id="v43-16" data-ref="43,16" data-rl="NHC II 43,16" data-e="linha-43-16"><span class="v">16</span>o mate e o coma. Disse-lhes: Enquanto </span><span class="vs" id="v43-17" data-ref="43,17" data-rl="NHC II 43,17" data-e="linha-43-17"><span class="v">17</span>está vivo, não o comerá, mas se o matar </span><span class="vs" id="v43-18" data-ref="43,18" data-rl="NHC II 43,18" data-e="linha-43-18"><span class="v">18</span>e ele se tornar um cadáver. Disseram: </span><span class="vs" id="v43-19" data-ref="43,19" data-rl="NHC II 43,19" data-e="linha-43-19"><span class="v">19</span>De outro modo não poderá fazê-lo. Disse-lhes: </span><span class="vs" id="v43-20" data-ref="43,20" data-rl="NHC II 43,20" data-e="linha-43-20"><span class="v">20</span>Vós também, buscai um </span><span class="vs" id="v43-21" data-ref="43,21" data-rl="NHC II 43,21" data-e="linha-43-21"><span class="v">21</span>lugar para vós, para dentro de um repouso, </span><span class="vs" id="v43-22" data-ref="43,22" data-rl="NHC II 43,22" data-e="linha-43-22"><span class="v">22</span>para que não vos torneis cadáver e vos </span><span class="vs" id="v43-23" data-ref="43,23" data-rl="NHC II 43,23" data-e="linha-43-23"><span class="v">23</span>comam. (61) Disse Jesus: Dois repousarão </span><span class="vs" id="v43-24" data-ref="43,24" data-rl="NHC II 43,24" data-e="linha-43-24"><span class="v">24</span>sobre um leito: um morrerá, um </span><span class="vs" id="v43-25" data-ref="43,25" data-rl="NHC II 43,25" data-e="linha-43-25"><span class="v">25</span>viverá. Disse Salomé<span class="orig"> (Salome, ⲥⲁⲗⲱⲙⲏ)</span>: Quem <span class="a" title="acrescentado ou reconstruído">és</span> tu, </span><span class="vs" id="v43-26" data-ref="43,26" data-rl="NHC II 43,26" data-e="linha-43-26"><span class="v">26</span>homem? Como <span class="a" title="acrescentado ou reconstruído">vindo</span> de um <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, subiste sobre </span><span class="vs" id="v43-27" data-ref="43,27" data-rl="NHC II 43,27" data-e="linha-43-27"><span class="v">27</span>o meu leito e comeste da minha </span><span class="vs" id="v43-28" data-ref="43,28" data-rl="NHC II 43,28" data-e="linha-43-28"><span class="v">28</span>mesa. Disse-lhe Jesus: Eu sou </span><span class="vs" id="v43-29" data-ref="43,29" data-rl="NHC II 43,29" data-e="linha-43-29"><span class="v">29</span>aquele que existe a partir do que é igual; deram-me </span><span class="vs" id="v43-30" data-ref="43,30" data-rl="NHC II 43,30" data-e="linha-43-30"><span class="v">30</span>das <span class="a" title="acrescentado ou reconstruído">coisas</span> do meu Pai. Eu <span class="a" title="acrescentado ou reconstruído">sou</span> a tua </span><span class="vs" id="v43-31" data-ref="43,31" data-rl="NHC II 43,31" data-e="linha-43-31"><span class="v">31</span>discípula. Por isso digo: </span><span class="vs" id="v43-32" data-ref="43,32" data-rl="NHC II 43,32" data-e="linha-43-32"><span class="v">32</span>Quando ele se tornar devastado <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, ele se encherá </span><span class="vs" id="v43-33" data-ref="43,33" data-rl="NHC II 43,33" data-e="linha-43-33"><span class="v">33</span>de luz; quando, porém, se tornar </span><span class="vs" id="v43-34" data-ref="43,34" data-rl="NHC II 43,34" data-e="linha-43-34"><span class="v">34</span>dividido, ele se encherá de escuridão. (62) Disse Jesus: Digo </span><span class="vs" id="v43-35" data-ref="43,35" data-rl="NHC II 43,35" data-e="linha-43-35"><span class="v">35</span>os meus mistérios aos que <span class="a" title="acrescentado ou reconstruído">são dignos</span> dos </span></p>
+</section>
+<section class="cap" id="c44" data-titulo="Página 44"><h2 class="titulo"><small>Página</small><span>44</span></h2>
+<p class="par"><span class="vs" id="v44-1" data-ref="44,1" data-rl="NHC II 44,1" data-e="linha-44-1"><span class="v">1</span><span class="a" title="acrescentado ou reconstruído">meus</span> mistérios. O que a tua direita fizer, </span><span class="vs" id="v44-2" data-ref="44,2" data-rl="NHC II 44,2" data-e="linha-44-2"><span class="v">2</span>não saiba a tua esquerda o que ela faz. (63) Disse Jesus<span class="orig"> (Iesous, ⲓ︤ⲥ︥)</span>: </span><span class="vs" id="v44-3" data-ref="44,3" data-rl="NHC II 44,3" data-e="linha-44-3"><span class="v">3</span>Havia um homem rico que tinha </span><span class="vs" id="v44-4" data-ref="44,4" data-rl="NHC II 44,4" data-e="linha-44-4"><span class="v">4</span>muitas posses. Disse: Usarei as </span><span class="vs" id="v44-5" data-ref="44,5" data-rl="NHC II 44,5" data-e="linha-44-5"><span class="v">5</span>minhas posses para que eu semeie e ceife </span><span class="vs" id="v44-6" data-ref="44,6" data-rl="NHC II 44,6" data-e="linha-44-6"><span class="v">6</span>e plante e encha os meus depósitos de </span><span class="vs" id="v44-7" data-ref="44,7" data-rl="NHC II 44,7" data-e="linha-44-7"><span class="v">7</span>fruto, para que eu não tenha falta de nada. Estas <span class="a" title="acrescentado ou reconstruído">coisas</span> </span><span class="vs" id="v44-8" data-ref="44,8" data-rl="NHC II 44,8" data-e="linha-44-8"><span class="v">8</span>ele pensava no seu coração; e </span><span class="vs" id="v44-9" data-ref="44,9" data-rl="NHC II 44,9" data-e="linha-44-9"><span class="v">9</span>naquela noite morreu. Aquele que tem ouvidos, </span><span class="vs" id="v44-10" data-ref="44,10" data-rl="NHC II 44,10" data-e="linha-44-10"><span class="v">10</span>que ouça. (64) Disse Jesus: Um homem </span><span class="vs" id="v44-11" data-ref="44,11" data-rl="NHC II 44,11" data-e="linha-44-11"><span class="v">11</span>tinha hóspedes; e, quando preparou </span><span class="vs" id="v44-12" data-ref="44,12" data-rl="NHC II 44,12" data-e="linha-44-12"><span class="v">12</span>o jantar, enviou o seu servo para que </span><span class="vs" id="v44-13" data-ref="44,13" data-rl="NHC II 44,13" data-e="linha-44-13"><span class="v">13</span>convidasse os hóspedes. Foi ao </span><span class="vs" id="v44-14" data-ref="44,14" data-rl="NHC II 44,14" data-e="linha-44-14"><span class="v">14</span>primeiro, disse-lhe: O meu senhor te convida. </span><span class="vs" id="v44-15" data-ref="44,15" data-rl="NHC II 44,15" data-e="linha-44-15"><span class="v">15</span>Disse: Tenho dinheiro </span><span class="vs" id="v44-16" data-ref="44,16" data-rl="NHC II 44,16" data-e="linha-44-16"><span class="v">16</span>com comerciantes; vêm a mim à tarde; </span><span class="vs" id="v44-17" data-ref="44,17" data-rl="NHC II 44,17" data-e="linha-44-17"><span class="v">17</span>irei e lhes darei ordens. Peço dispensa </span><span class="vs" id="v44-18" data-ref="44,18" data-rl="NHC II 44,18" data-e="linha-44-18"><span class="v">18</span>do jantar. Foi a outro, </span><span class="vs" id="v44-19" data-ref="44,19" data-rl="NHC II 44,19" data-e="linha-44-19"><span class="v">19</span>disse-lhe: O meu senhor te convidou. </span><span class="vs" id="v44-20" data-ref="44,20" data-rl="NHC II 44,20" data-e="linha-44-20"><span class="v">20</span>Disse-lhe: Comprei uma casa, e </span><span class="vs" id="v44-21" data-ref="44,21" data-rl="NHC II 44,21" data-e="linha-44-21"><span class="v">21</span>pedem-me um dia; não terei tempo. </span><span class="vs" id="v44-22" data-ref="44,22" data-rl="NHC II 44,22" data-e="linha-44-22"><span class="v">22</span>Veio a outro, disse-lhe: O meu senhor </span><span class="vs" id="v44-23" data-ref="44,23" data-rl="NHC II 44,23" data-e="linha-44-23"><span class="v">23</span>te convida. Disse-lhe: O meu amigo </span><span class="vs" id="v44-24" data-ref="44,24" data-rl="NHC II 44,24" data-e="linha-44-24"><span class="v">24</span>vai casar-se, e eu farei jantar; </span><span class="vs" id="v44-25" data-ref="44,25" data-rl="NHC II 44,25" data-e="linha-44-25"><span class="v">25</span>não poderei vir. Peço dispensa do jantar. </span><span class="vs" id="v44-26" data-ref="44,26" data-rl="NHC II 44,26" data-e="linha-44-26"><span class="v">26</span>Foi a outro, disse-lhe: O meu senhor </span><span class="vs" id="v44-27" data-ref="44,27" data-rl="NHC II 44,27" data-e="linha-44-27"><span class="v">27</span>te convida. Disse-lhe: Comprei </span><span class="vs" id="v44-28" data-ref="44,28" data-rl="NHC II 44,28" data-e="linha-44-28"><span class="v">28</span>uma aldeia; vou receber tributo, não poderei </span><span class="vs" id="v44-29" data-ref="44,29" data-rl="NHC II 44,29" data-e="linha-44-29"><span class="v">29</span>vir. Peço dispensa. Veio o servo, disse </span><span class="vs" id="v44-30" data-ref="44,30" data-rl="NHC II 44,30" data-e="linha-44-30"><span class="v">30</span>ao seu senhor: Os que convidaste para </span><span class="vs" id="v44-31" data-ref="44,31" data-rl="NHC II 44,31" data-e="linha-44-31"><span class="v">31</span>o jantar pediram dispensa. Disse o senhor </span><span class="vs" id="v44-32" data-ref="44,32" data-rl="NHC II 44,32" data-e="linha-44-32"><span class="v">32</span>ao seu servo: Vai para o lado de fora, aos caminhos; </span><span class="vs" id="v44-33" data-ref="44,33" data-rl="NHC II 44,33" data-e="linha-44-33"><span class="v">33</span>os que achares, traze-os, para que </span><span class="vs" id="v44-34" data-ref="44,34" data-rl="NHC II 44,34" data-e="linha-44-34"><span class="v">34</span>jantem. Os compradores e os mercadores </span><span class="vs" id="v44-35" data-ref="44,35" data-rl="NHC II 44,35" data-e="linha-44-35"><span class="v">35</span>não <span class="a" title="acrescentado ou reconstruído">entrar</span>ão nos lugares do meu Pai. </span></p>
+</section>
+<section class="cap" id="c45" data-titulo="Página 45"><h2 class="titulo"><small>Página</small><span>45</span></h2>
+<p class="par"><span class="vs" id="v45-1" data-ref="45,1" data-rl="NHC II 45,1" data-e="linha-45-1"><span class="v">1</span>(65) Disse: Um homem bon<span class="a" title="acrescentado ou reconstruído">doso tinha</span> </span><span class="vs" id="v45-2" data-ref="45,2" data-rl="NHC II 45,2" data-e="linha-45-2"><span class="v">2</span>uma vinha. Deu-a a lavradores </span><span class="vs" id="v45-3" data-ref="45,3" data-rl="NHC II 45,3" data-e="linha-45-3"><span class="v">3</span>para que trabalhassem nela e ele tomasse o seu fruto </span><span class="vs" id="v45-4" data-ref="45,4" data-rl="NHC II 45,4" data-e="linha-45-4"><span class="v">4</span>das mãos deles. Enviou o seu servo para </span><span class="vs" id="v45-5" data-ref="45,5" data-rl="NHC II 45,5" data-e="linha-45-5"><span class="v">5</span>que os lavradores lhe dessem o fruto </span><span class="vs" id="v45-6" data-ref="45,6" data-rl="NHC II 45,6" data-e="linha-45-6"><span class="v">6</span>da vinha. Agarraram o seu servo, </span><span class="vs" id="v45-7" data-ref="45,7" data-rl="NHC II 45,7" data-e="linha-45-7"><span class="v">7</span>bateram nele; mais um pouco, e o matariam. </span><span class="vs" id="v45-8" data-ref="45,8" data-rl="NHC II 45,8" data-e="linha-45-8"><span class="v">8</span>O servo foi, disse-o ao seu senhor. Disse </span><span class="vs" id="v45-9" data-ref="45,9" data-rl="NHC II 45,9" data-e="linha-45-9"><span class="v">9</span>o seu senhor: Talvez ele não os tenha conhecido <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>. </span><span class="vs" id="v45-10" data-ref="45,10" data-rl="NHC II 45,10" data-e="linha-45-10"><span class="v">10</span>Enviou outro servo; os lavradores bateram </span><span class="vs" id="v45-11" data-ref="45,11" data-rl="NHC II 45,11" data-e="linha-45-11"><span class="v">11</span>no outro. Então o senhor enviou </span><span class="vs" id="v45-12" data-ref="45,12" data-rl="NHC II 45,12" data-e="linha-45-12"><span class="v">12</span>o seu filho. Disse: Talvez se envergonhem </span><span class="vs" id="v45-13" data-ref="45,13" data-rl="NHC II 45,13" data-e="linha-45-13"><span class="v">13</span>diante do meu filho. Aqueles lavradores, visto que </span><span class="vs" id="v45-14" data-ref="45,14" data-rl="NHC II 45,14" data-e="linha-45-14"><span class="v">14</span>sabem que ele é o herdeiro </span><span class="vs" id="v45-15" data-ref="45,15" data-rl="NHC II 45,15" data-e="linha-45-15"><span class="v">15</span>da vinha, prenderam-no, mataram-no. </span><span class="vs" id="v45-16" data-ref="45,16" data-rl="NHC II 45,16" data-e="linha-45-16"><span class="v">16</span>Aquele que tem ouvidos, que ouça. (66) Disse </span><span class="vs" id="v45-17" data-ref="45,17" data-rl="NHC II 45,17" data-e="linha-45-17"><span class="v">17</span>Jesus<span class="orig"> (Iesous, ⲓ︤ⲥ︥)</span>: Mostrai-me a pedra, esta que </span><span class="vs" id="v45-18" data-ref="45,18" data-rl="NHC II 45,18" data-e="linha-45-18"><span class="v">18</span>rejeitaram os que edificam; ela é a </span><span class="vs" id="v45-19" data-ref="45,19" data-rl="NHC II 45,19" data-e="linha-45-19"><span class="v">19</span>pedra de canto. (67) Disse Jesus: Aquele que conhece o Todo, </span><span class="vs" id="v45-20" data-ref="45,20" data-rl="NHC II 45,20" data-e="linha-45-20"><span class="v">20</span>tendo ele mesmo falta, tem falta do lugar todo. </span><span class="vs" id="v45-21" data-ref="45,21" data-rl="NHC II 45,21" data-e="linha-45-21"><span class="v">21</span>(68) Disse Jesus: Bem-aventurados <span class="a" title="acrescentado ou reconstruído">sois</span> vós quando </span><span class="vs" id="v45-22" data-ref="45,22" data-rl="NHC II 45,22" data-e="linha-45-22"><span class="v">22</span>vos odiarem e vos perseguirem; </span><span class="vs" id="v45-23" data-ref="45,23" data-rl="NHC II 45,23" data-e="linha-45-23"><span class="v">23</span>e não acharão lugar no lugar </span><span class="vs" id="v45-24" data-ref="45,24" data-rl="NHC II 45,24" data-e="linha-45-24"><span class="v">24</span>em que vos perseguiram <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>. (69) Disse </span><span class="vs" id="v45-25" data-ref="45,25" data-rl="NHC II 45,25" data-e="linha-45-25"><span class="v">25</span>Jesus: Bem-aventurados são estes a quem perseguiram </span><span class="vs" id="v45-26" data-ref="45,26" data-rl="NHC II 45,26" data-e="linha-45-26"><span class="v">26</span>no coração deles; aqueles <span class="a" title="acrescentado ou reconstruído">são</span> </span><span class="vs" id="v45-27" data-ref="45,27" data-rl="NHC II 45,27" data-e="linha-45-27"><span class="v">27</span>os que conheceram o Pai em verdade. </span><span class="vs" id="v45-28" data-ref="45,28" data-rl="NHC II 45,28" data-e="linha-45-28"><span class="v">28</span>Bem-aventurados os que têm fome, para que </span><span class="vs" id="v45-29" data-ref="45,29" data-rl="NHC II 45,29" data-e="linha-45-29"><span class="v">29</span>saciem o ventre daquele que quer. (70) Disse Jesus: </span><span class="vs" id="v45-30" data-ref="45,30" data-rl="NHC II 45,30" data-e="linha-45-30"><span class="v">30</span>Quando gerardes aquilo em vós, isto </span><span class="vs" id="v45-31" data-ref="45,31" data-rl="NHC II 45,31" data-e="linha-45-31"><span class="v">31</span>que tendes vos salvará; se </span><span class="vs" id="v45-32" data-ref="45,32" data-rl="NHC II 45,32" data-e="linha-45-32"><span class="v">32</span>não tendes aquilo em vós, isto que </span><span class="vs" id="v45-33" data-ref="45,33" data-rl="NHC II 45,33" data-e="linha-45-33"><span class="v">33</span>não tendes em vós vos <span class="a" title="acrescentado ou reconstruído">ma</span>tará. </span><span class="vs" id="v45-34" data-ref="45,34" data-rl="NHC II 45,34" data-e="linha-45-34"><span class="v">34</span>(71) Disse Jesus: Destrui<span class="a" title="acrescentado ou reconstruído">rei esta</span> casa, </span><span class="vs" id="v45-35" data-ref="45,35" data-rl="NHC II 45,35" data-e="linha-45-35"><span class="v">35</span>e ninguém poderá edificá-la <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span>. </span></p>
+</section>
+<section class="cap" id="c46" data-titulo="Página 46"><h2 class="titulo"><small>Página</small><span>46</span></h2>
+<p class="par"><span class="vs" id="v46-1" data-ref="46,1" data-rl="NHC II 46,1" data-e="linha-46-1"><span class="v">1</span>(72) <span class="a" title="acrescentado ou reconstruído">Dis</span>se-lhe um ho<span class="a" title="acrescentado ou reconstruído">me</span>m: Dize aos meus irmãos </span><span class="vs" id="v46-2" data-ref="46,2" data-rl="NHC II 46,2" data-e="linha-46-2"><span class="v">2</span>para que dividam os bens do meu pai </span><span class="vs" id="v46-3" data-ref="46,3" data-rl="NHC II 46,3" data-e="linha-46-3"><span class="v">3</span>comigo. Disse-lhe: Ó homem, quem </span><span class="vs" id="v46-4" data-ref="46,4" data-rl="NHC II 46,4" data-e="linha-46-4"><span class="v">4</span>me fez divisor? Voltou-se para os </span><span class="vs" id="v46-5" data-ref="46,5" data-rl="NHC II 46,5" data-e="linha-46-5"><span class="v">5</span>seus discípulos, disse-lhes: Acaso </span><span class="vs" id="v46-6" data-ref="46,6" data-rl="NHC II 46,6" data-e="linha-46-6"><span class="v">6</span>sou divisor? (73) Disse Jesus<span class="orig"> (Iesous, ⲓ︤ⲥ︥)</span>: A colheita, </span><span class="vs" id="v46-7" data-ref="46,7" data-rl="NHC II 46,7" data-e="linha-46-7"><span class="v">7</span>por um lado, é muita; os trabalhadores, porém, são poucos. Rogai, </span><span class="vs" id="v46-8" data-ref="46,8" data-rl="NHC II 46,8" data-e="linha-46-8"><span class="v">8</span>porém, ao senhor para que lance trabalhadores </span><span class="vs" id="v46-9" data-ref="46,9" data-rl="NHC II 46,9" data-e="linha-46-9"><span class="v">9</span>para fora, para a colheita. (74) Disse: Senhor, há </span><span class="vs" id="v46-10" data-ref="46,10" data-rl="NHC II 46,10" data-e="linha-46-10"><span class="v">10</span>muitos em volta do bebedouro; não há ninguém, porém, na </span><span class="vs" id="v46-11" data-ref="46,11" data-rl="NHC II 46,11" data-e="linha-46-11"><span class="v">11</span>doença <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>. (75) Disse Jesus: Há muitos de pé </span><span class="vs" id="v46-12" data-ref="46,12" data-rl="NHC II 46,12" data-e="linha-46-12"><span class="v">12</span>à porta, mas os solitários <span class="a" title="acrescentado ou reconstruído">são</span> os que entrarão </span><span class="vs" id="v46-13" data-ref="46,13" data-rl="NHC II 46,13" data-e="linha-46-13"><span class="v">13</span>na câmara nupcial. (76) Disse Jesus: </span><span class="vs" id="v46-14" data-ref="46,14" data-rl="NHC II 46,14" data-e="linha-46-14"><span class="v">14</span>O reino do Pai é semelhante a um homem </span><span class="vs" id="v46-15" data-ref="46,15" data-rl="NHC II 46,15" data-e="linha-46-15"><span class="v">15</span>mercador que tinha uma carga, </span><span class="vs" id="v46-16" data-ref="46,16" data-rl="NHC II 46,16" data-e="linha-46-16"><span class="v">16</span>tendo achado uma pérola. Aquele mercador </span><span class="vs" id="v46-17" data-ref="46,17" data-rl="NHC II 46,17" data-e="linha-46-17"><span class="v">17</span>era um sábio: vendeu a carga, </span><span class="vs" id="v46-18" data-ref="46,18" data-rl="NHC II 46,18" data-e="linha-46-18"><span class="v">18</span>comprou para si aquela pérola </span><span class="vs" id="v46-19" data-ref="46,19" data-rl="NHC II 46,19" data-e="linha-46-19"><span class="v">19</span>única. Vós também, buscai o </span><span class="vs" id="v46-20" data-ref="46,20" data-rl="NHC II 46,20" data-e="linha-46-20"><span class="v">20</span>tesouro que não se acaba, que permanece, </span><span class="vs" id="v46-21" data-ref="46,21" data-rl="NHC II 46,21" data-e="linha-46-21"><span class="v">21</span><span class="a" title="acrescentado ou reconstruído">no</span> lugar de que traça não se aproxima </span><span class="vs" id="v46-22" data-ref="46,22" data-rl="NHC II 46,22" data-e="linha-46-22"><span class="v">22</span>para comer, nem verme destrói. (77) Disse </span><span class="vs" id="v46-23" data-ref="46,23" data-rl="NHC II 46,23" data-e="linha-46-23"><span class="v">23</span>Jesus: Eu sou a luz, esta que está sobre </span><span class="vs" id="v46-24" data-ref="46,24" data-rl="NHC II 46,24" data-e="linha-46-24"><span class="v">24</span>todos eles. Eu sou o Todo. O Todo </span><span class="vs" id="v46-25" data-ref="46,25" data-rl="NHC II 46,25" data-e="linha-46-25"><span class="v">25</span>saiu de mim, e o Todo </span><span class="vs" id="v46-26" data-ref="46,26" data-rl="NHC II 46,26" data-e="linha-46-26"><span class="v">26</span>chegou a mim. Fendei um lenho: eu </span><span class="vs" id="v46-27" data-ref="46,27" data-rl="NHC II 46,27" data-e="linha-46-27"><span class="v">27</span><span class="a" title="acrescentado ou reconstruído">estou</span> ali. Levantai a pedra, e </span><span class="vs" id="v46-28" data-ref="46,28" data-rl="NHC II 46,28" data-e="linha-46-28"><span class="v">28</span>me achareis ali. (78) Disse Jesus: Por que </span><span class="vs" id="v46-29" data-ref="46,29" data-rl="NHC II 46,29" data-e="linha-46-29"><span class="v">29</span>saístes ao campo? Para ver uma cana </span><span class="vs" id="v46-30" data-ref="46,30" data-rl="NHC II 46,30" data-e="linha-46-30"><span class="v">30</span>movida pelo vento, e para ver </span><span class="vs" id="v46-31" data-ref="46,31" data-rl="NHC II 46,31" data-e="linha-46-31"><span class="v">31</span>um ho<span class="a" title="acrescentado ou reconstruído">me</span>m que tem vestes macias sobre si, </span><span class="vs" id="v46-32" data-ref="46,32" data-rl="NHC II 46,32" data-e="linha-46-32"><span class="v">32</span><span class="a" title="acrescentado ou reconstruído">como os vossos</span> reis e os vossos </span></p>
+</section>
+<section class="cap" id="c47" data-titulo="Página 47"><h2 class="titulo"><small>Página</small><span>47</span></h2>
+<p class="par"><span class="vs" id="v47-1" data-ref="47,1" data-rl="NHC II 47,1" data-e="linha-47-1"><span class="v">1</span>nobres? Estes <span class="a" title="acrescentado ou reconstruído">têm</span> as vestes </span><span class="vs" id="v47-2" data-ref="47,2" data-rl="NHC II 47,2" data-e="linha-47-2"><span class="v">2</span>macias sobre si, e não poderão conhecer </span><span class="vs" id="v47-3" data-ref="47,3" data-rl="NHC II 47,3" data-e="linha-47-3"><span class="v">3</span>a verdade. (79) Disse-lhe uma mulher na </span><span class="vs" id="v47-4" data-ref="47,4" data-rl="NHC II 47,4" data-e="linha-47-4"><span class="v">4</span>multidão: Bem-aventurado o ventre que </span><span class="vs" id="v47-5" data-ref="47,5" data-rl="NHC II 47,5" data-e="linha-47-5"><span class="v">5</span>te carregou e os seios que </span><span class="vs" id="v47-6" data-ref="47,6" data-rl="NHC II 47,6" data-e="linha-47-6"><span class="v">6</span>te alimentaram. Disse-lhe: </span><span class="vs" id="v47-7" data-ref="47,7" data-rl="NHC II 47,7" data-e="linha-47-7"><span class="v">7</span>Bem-aventurados os que ouviram a </span><span class="vs" id="v47-8" data-ref="47,8" data-rl="NHC II 47,8" data-e="linha-47-8"><span class="v">8</span>palavra do Pai <span class="a" title="acrescentado ou reconstruído">e</span> a guardaram </span><span class="vs" id="v47-9" data-ref="47,9" data-rl="NHC II 47,9" data-e="linha-47-9"><span class="v">9</span>em verdade. Pois haverá dias </span><span class="vs" id="v47-10" data-ref="47,10" data-rl="NHC II 47,10" data-e="linha-47-10"><span class="v">10</span>e direis: Bem-aventurado o ventre, este </span><span class="vs" id="v47-11" data-ref="47,11" data-rl="NHC II 47,11" data-e="linha-47-11"><span class="v">11</span>que não concebeu, e os seios, estes que não </span><span class="vs" id="v47-12" data-ref="47,12" data-rl="NHC II 47,12" data-e="linha-47-12"><span class="v">12</span>deram leite. (80) Disse Jesus<span class="orig"> (Iesous, ⲓ︤ⲥ︥)</span>: Aquele que conheceu </span><span class="vs" id="v47-13" data-ref="47,13" data-rl="NHC II 47,13" data-e="linha-47-13"><span class="v">13</span>o mundo achou o corpo; aquele, porém, que achou </span><span class="vs" id="v47-14" data-ref="47,14" data-rl="NHC II 47,14" data-e="linha-47-14"><span class="v">14</span>o corpo, o mundo não é digno </span><span class="vs" id="v47-15" data-ref="47,15" data-rl="NHC II 47,15" data-e="linha-47-15"><span class="v">15</span>dele. (81) Disse Jesus: Aquele que se tornou rico, que </span><span class="vs" id="v47-16" data-ref="47,16" data-rl="NHC II 47,16" data-e="linha-47-16"><span class="v">16</span>reine; e aquele que tem um poder, </span><span class="vs" id="v47-17" data-ref="47,17" data-rl="NHC II 47,17" data-e="linha-47-17"><span class="v">17</span>que renuncie. (82) Disse Jesus: Aquele que está perto </span><span class="vs" id="v47-18" data-ref="47,18" data-rl="NHC II 47,18" data-e="linha-47-18"><span class="v">18</span>de mim está perto do fogo, e aquele que está longe </span><span class="vs" id="v47-19" data-ref="47,19" data-rl="NHC II 47,19" data-e="linha-47-19"><span class="v">19</span>de mim está longe do reino. (83) Disse Jesus: </span><span class="vs" id="v47-20" data-ref="47,20" data-rl="NHC II 47,20" data-e="linha-47-20"><span class="v">20</span>As imagens estão manifestas ao homem, </span><span class="vs" id="v47-21" data-ref="47,21" data-rl="NHC II 47,21" data-e="linha-47-21"><span class="v">21</span>e a luz que está nelas está oculta </span><span class="vs" id="v47-22" data-ref="47,22" data-rl="NHC II 47,22" data-e="linha-47-22"><span class="v">22</span>na imagem da luz do Pai. </span><span class="vs" id="v47-23" data-ref="47,23" data-rl="NHC II 47,23" data-e="linha-47-23"><span class="v">23</span>Revelar-se-á, e a sua imagem está oculta </span><span class="vs" id="v47-24" data-ref="47,24" data-rl="NHC II 47,24" data-e="linha-47-24"><span class="v">24</span>por meio da sua luz. (84) Disse Jesus: Nos </span><span class="vs" id="v47-25" data-ref="47,25" data-rl="NHC II 47,25" data-e="linha-47-25"><span class="v">25</span>dias <span class="a" title="acrescentado ou reconstruído">em que</span> vedes a vossa semelhança, </span><span class="vs" id="v47-26" data-ref="47,26" data-rl="NHC II 47,26" data-e="linha-47-26"><span class="v">26</span>vos alegrais; quando, porém, virdes </span><span class="vs" id="v47-27" data-ref="47,27" data-rl="NHC II 47,27" data-e="linha-47-27"><span class="v">27</span>as vossas imagens que vieram a ser antes </span><span class="vs" id="v47-28" data-ref="47,28" data-rl="NHC II 47,28" data-e="linha-47-28"><span class="v">28</span>de vós, <span class="a" title="acrescentado ou reconstruído">que</span> nem morrem nem se manifestam, </span><span class="vs" id="v47-29" data-ref="47,29" data-rl="NHC II 47,29" data-e="linha-47-29"><span class="v">29</span>quanto carregareis! (85) Disse Jesus: </span><span class="vs" id="v47-30" data-ref="47,30" data-rl="NHC II 47,30" data-e="linha-47-30"><span class="v">30</span>Adão<span class="orig"> (Adam, ⲁⲇⲁⲙ)</span> veio a ser de um grande </span><span class="vs" id="v47-31" data-ref="47,31" data-rl="NHC II 47,31" data-e="linha-47-31"><span class="v">31</span>poder e uma grande riqueza, </span><span class="vs" id="v47-32" data-ref="47,32" data-rl="NHC II 47,32" data-e="linha-47-32"><span class="v">32</span>e não se tornou <span class="a" title="acrescentado ou reconstruído">dig</span>no de vós. </span><span class="vs" id="v47-33" data-ref="47,33" data-rl="NHC II 47,33" data-e="linha-47-33"><span class="v">33</span>Pois, se fosse digno, não <span class="a" title="acrescentado ou reconstruído">provaria</span> </span><span class="vs" id="v47-34" data-ref="47,34" data-rl="NHC II 47,34" data-e="linha-47-34"><span class="v">34</span>da morte. (86) Disse Jesus: <span class="a" title="acrescentado ou reconstruído">As raposas</span> </span></p>
+</section>
+<section class="cap" id="c48" data-titulo="Página 48"><h2 class="titulo"><small>Página</small><span>48</span></h2>
+<p class="par"><span class="vs" id="v48-1" data-ref="48,1" data-rl="NHC II 48,1" data-e="linha-48-1"><span class="v">1</span><span class="a" title="acrescentado ou reconstruído">t</span>êm as suas to<span class="a" title="acrescentado ou reconstruído">ca</span>s, e as aves têm </span><span class="vs" id="v48-2" data-ref="48,2" data-rl="NHC II 48,2" data-e="linha-48-2"><span class="v">2</span>o seu ninho; o filho do homem, porém, </span><span class="vs" id="v48-3" data-ref="48,3" data-rl="NHC II 48,3" data-e="linha-48-3"><span class="v">3</span>não tem lugar para inclinar a sua cabeça e </span><span class="vs" id="v48-4" data-ref="48,4" data-rl="NHC II 48,4" data-e="linha-48-4"><span class="v">4</span>repousar. (87) Disse Jesus<span class="orig"> (Iesous, ⲓ︤ⲥ︥)</span>: Miserável </span><span class="vs" id="v48-5" data-ref="48,5" data-rl="NHC II 48,5" data-e="linha-48-5"><span class="v">5</span>é o corpo que depende de um corpo, </span><span class="vs" id="v48-6" data-ref="48,6" data-rl="NHC II 48,6" data-e="linha-48-6"><span class="v">6</span>e miserável é a alma que depende </span><span class="vs" id="v48-7" data-ref="48,7" data-rl="NHC II 48,7" data-e="linha-48-7"><span class="v">7</span>destes dois. (88) Disse Jesus: Os anjos </span><span class="vs" id="v48-8" data-ref="48,8" data-rl="NHC II 48,8" data-e="linha-48-8"><span class="v">8</span>vêm a vós com os profetas, e </span><span class="vs" id="v48-9" data-ref="48,9" data-rl="NHC II 48,9" data-e="linha-48-9"><span class="v">9</span>vos darão as <span class="a" title="acrescentado ou reconstruído">coisas</span> que tendes; e </span><span class="vs" id="v48-10" data-ref="48,10" data-rl="NHC II 48,10" data-e="linha-48-10"><span class="v">10</span>vós também, as que estão na vossa mão, </span><span class="vs" id="v48-11" data-ref="48,11" data-rl="NHC II 48,11" data-e="linha-48-11"><span class="v">11</span>dai-as a eles, e dizei a vós <span class="a" title="acrescentado ou reconstruído">mesmos</span>: Em que </span><span class="vs" id="v48-12" data-ref="48,12" data-rl="NHC II 48,12" data-e="linha-48-12"><span class="v">12</span>dia é que eles vêm e tomam o que é deles? </span><span class="vs" id="v48-13" data-ref="48,13" data-rl="NHC II 48,13" data-e="linha-48-13"><span class="v">13</span>(89) Disse Jesus: Por que lavais o lado </span><span class="vs" id="v48-14" data-ref="48,14" data-rl="NHC II 48,14" data-e="linha-48-14"><span class="v">14</span>exterior do copo? Não entendeis que </span><span class="vs" id="v48-15" data-ref="48,15" data-rl="NHC II 48,15" data-e="linha-48-15"><span class="v">15</span>aquele que fez o lado interior, ele também <span class="a" title="acrescentado ou reconstruído">é</span> </span><span class="vs" id="v48-16" data-ref="48,16" data-rl="NHC II 48,16" data-e="linha-48-16"><span class="v">16</span>aquele que fez o lado exterior? (90) Disse Jesus: </span><span class="vs" id="v48-17" data-ref="48,17" data-rl="NHC II 48,17" data-e="linha-48-17"><span class="v">17</span>Vinde a mim, porque bom </span><span class="vs" id="v48-18" data-ref="48,18" data-rl="NHC II 48,18" data-e="linha-48-18"><span class="v">18</span>é o meu jugo, e o meu senhorio é manso, </span><span class="vs" id="v48-19" data-ref="48,19" data-rl="NHC II 48,19" data-e="linha-48-19"><span class="v">19</span>e achareis um repouso para vós. </span><span class="vs" id="v48-20" data-ref="48,20" data-rl="NHC II 48,20" data-e="linha-48-20"><span class="v">20</span>(91) Disseram-lhe: Dize-nos </span><span class="vs" id="v48-21" data-ref="48,21" data-rl="NHC II 48,21" data-e="linha-48-21"><span class="v">21</span>quem és tu, para que creiamos em ti. </span><span class="vs" id="v48-22" data-ref="48,22" data-rl="NHC II 48,22" data-e="linha-48-22"><span class="v">22</span>Disse-lhes: Pondes à prova a face do céu </span><span class="vs" id="v48-23" data-ref="48,23" data-rl="NHC II 48,23" data-e="linha-48-23"><span class="v">23</span>e da terra, e o que está diante de vós </span><span class="vs" id="v48-24" data-ref="48,24" data-rl="NHC II 48,24" data-e="linha-48-24"><span class="v">24</span>não o conhecestes, e este tempo </span><span class="vs" id="v48-25" data-ref="48,25" data-rl="NHC II 48,25" data-e="linha-48-25"><span class="v">25</span>não o sabeis pôr à prova. (92) Disse </span><span class="vs" id="v48-26" data-ref="48,26" data-rl="NHC II 48,26" data-e="linha-48-26"><span class="v">26</span>Jesus: Buscai, e achareis. Mas as <span class="a" title="acrescentado ou reconstruído">coisas</span> </span><span class="vs" id="v48-27" data-ref="48,27" data-rl="NHC II 48,27" data-e="linha-48-27"><span class="v">27</span>que me perguntastes naqueles dias, não as tendo eu </span><span class="vs" id="v48-28" data-ref="48,28" data-rl="NHC II 48,28" data-e="linha-48-28"><span class="v">28</span>dito a vós naquele dia, agora </span><span class="vs" id="v48-29" data-ref="48,29" data-rl="NHC II 48,29" data-e="linha-48-29"><span class="v">29</span>me agrada dizê-las, e não as buscais. </span><span class="vs" id="v48-30" data-ref="48,30" data-rl="NHC II 48,30" data-e="linha-48-30"><span class="v">30</span>(93) Não deis o que é santo aos cães, para que </span><span class="vs" id="v48-31" data-ref="48,31" data-rl="NHC II 48,31" data-e="linha-48-31"><span class="v">31</span>não os lancem no monte de esterco. Não lanceis as </span><span class="vs" id="v48-32" data-ref="48,32" data-rl="NHC II 48,32" data-e="linha-48-32"><span class="v">32</span>pérolas às porcas, para que não o façam </span><span class="vs" id="v48-33" data-ref="48,33" data-rl="NHC II 48,33" data-e="linha-48-33"><span class="v">33</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span>. (94) <span class="a" title="acrescentado ou reconstruído">Diss</span>e Jesus: Aquele que busca achará; </span><span class="vs" id="v48-34" data-ref="48,34" data-rl="NHC II 48,34" data-e="linha-48-34"><span class="v">34</span><span class="a" title="acrescentado ou reconstruído">aquele que bate para</span> dentro, abrirão para ele. </span><span class="vs" id="v48-35" data-ref="48,35" data-rl="NHC II 48,35" data-e="linha-48-35"><span class="v">35</span>(95) <span class="a" title="acrescentado ou reconstruído">Disse Jesus:</span> Se tendes dinheiro, </span></p>
+</section>
+<section class="cap" id="c49" data-titulo="Página 49"><h2 class="titulo"><small>Página</small><span>49</span></h2>
+<p class="par"><span class="vs" id="v49-1" data-ref="49,1" data-rl="NHC II 49,1" data-e="linha-49-1"><span class="v">1</span>não deis a juro, mas dai-<span class="a" title="acrescentado ou reconstruído">o</span> àquele </span><span class="vs" id="v49-2" data-ref="49,2" data-rl="NHC II 49,2" data-e="linha-49-2"><span class="v">2</span>de cuja mão não os recebereis. (96) Disse Jesus<span class="orig"> (Iesous, ⲓ︤ⲥ︥)</span>: O reino </span><span class="vs" id="v49-3" data-ref="49,3" data-rl="NHC II 49,3" data-e="linha-49-3"><span class="v">3</span>do Pai é semelh<span class="a" title="acrescentado ou reconstruído">ante a uma</span> mulher: </span><span class="vs" id="v49-4" data-ref="49,4" data-rl="NHC II 49,4" data-e="linha-49-4"><span class="v">4</span>tomou um pouco de fermento <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup>, <span class="a" title="acrescentado ou reconstruído">oc</span>ultou-o em </span><span class="vs" id="v49-5" data-ref="49,5" data-rl="NHC II 49,5" data-e="linha-49-5"><span class="v">5</span>uma massa, fez disso gran<span class="a" title="acrescentado ou reconstruído">des</span> pães. </span><span class="vs" id="v49-6" data-ref="49,6" data-rl="NHC II 49,6" data-e="linha-49-6"><span class="v">6</span>Aquele que tem ouvidos, que ou<span class="a" title="acrescentado ou reconstruído">ça</span>. </span><span class="vs" id="v49-7" data-ref="49,7" data-rl="NHC II 49,7" data-e="linha-49-7"><span class="v">7</span>(97) Disse Jesus: O reino do P<span class="a" title="acrescentado ou reconstruído">ai é</span> semelhante </span><span class="vs" id="v49-8" data-ref="49,8" data-rl="NHC II 49,8" data-e="linha-49-8"><span class="v">8</span>a uma mulher que levava um jar<span class="a" title="acrescentado ou reconstruído">ro</span> </span><span class="vs" id="v49-9" data-ref="49,9" data-rl="NHC II 49,9" data-e="linha-49-9"><span class="v">9</span>cheio de farinha. Andando <span class="a" title="acrescentado ou reconstruído">pelo</span> caminho, </span><span class="vs" id="v49-10" data-ref="49,10" data-rl="NHC II 49,10" data-e="linha-49-10"><span class="v">10</span>estando ela longe, a asa do jarro se quebrou; </span><span class="vs" id="v49-11" data-ref="49,11" data-rl="NHC II 49,11" data-e="linha-49-11"><span class="v">11</span>a farinha se derramou atrás dela <span class="a" title="acrescentado ou reconstruído">p</span>elo caminho. </span><span class="vs" id="v49-12" data-ref="49,12" data-rl="NHC II 49,12" data-e="linha-49-12"><span class="v">12</span>Ela não sabia, não percebera </span><span class="vs" id="v49-13" data-ref="49,13" data-rl="NHC II 49,13" data-e="linha-49-13"><span class="v">13</span>transtorno. Quando chegou dentro da sua casa, </span><span class="vs" id="v49-14" data-ref="49,14" data-rl="NHC II 49,14" data-e="linha-49-14"><span class="v">14</span>pôs o jarro no chão, achou-o </span><span class="vs" id="v49-15" data-ref="49,15" data-rl="NHC II 49,15" data-e="linha-49-15"><span class="v">15</span>vazio. (98) Disse Jesus: O reino do Pai </span><span class="vs" id="v49-16" data-ref="49,16" data-rl="NHC II 49,16" data-e="linha-49-16"><span class="v">16</span>é semelhante a um homem que queria matar </span><span class="vs" id="v49-17" data-ref="49,17" data-rl="NHC II 49,17" data-e="linha-49-17"><span class="v">17</span>um homem nobre. Sacou </span><span class="vs" id="v49-18" data-ref="49,18" data-rl="NHC II 49,18" data-e="linha-49-18"><span class="v">18</span>a espada na sua casa, cravou-a na parede, para </span><span class="vs" id="v49-19" data-ref="49,19" data-rl="NHC II 49,19" data-e="linha-49-19"><span class="v">19</span>que soubesse se a sua mão seria </span><span class="vs" id="v49-20" data-ref="49,20" data-rl="NHC II 49,20" data-e="linha-49-20"><span class="v">20</span>firme. Então matou o nobre. </span><span class="vs" id="v49-21" data-ref="49,21" data-rl="NHC II 49,21" data-e="linha-49-21"><span class="v">21</span>(99) Disseram-lhe os discípulos: Os teus irmãos </span><span class="vs" id="v49-22" data-ref="49,22" data-rl="NHC II 49,22" data-e="linha-49-22"><span class="v">22</span>e a tua mãe estão de pé do lado </span><span class="vs" id="v49-23" data-ref="49,23" data-rl="NHC II 49,23" data-e="linha-49-23"><span class="v">23</span>de fora. Disse-lhes: Os que estão aqui </span><span class="vs" id="v49-24" data-ref="49,24" data-rl="NHC II 49,24" data-e="linha-49-24"><span class="v">24</span>que fazem a vontade do meu Pai, estes são </span><span class="vs" id="v49-25" data-ref="49,25" data-rl="NHC II 49,25" data-e="linha-49-25"><span class="v">25</span>os meus irmãos e a minha mãe. São eles que </span><span class="vs" id="v49-26" data-ref="49,26" data-rl="NHC II 49,26" data-e="linha-49-26"><span class="v">26</span>entrarão no reino do meu Pai. </span><span class="vs" id="v49-27" data-ref="49,27" data-rl="NHC II 49,27" data-e="linha-49-27"><span class="v">27</span>(100) Mostraram a Jesus uma <span class="a" title="acrescentado ou reconstruído">moeda de</span> ouro, e disseram-lhe: </span><span class="vs" id="v49-28" data-ref="49,28" data-rl="NHC II 49,28" data-e="linha-49-28"><span class="v">28</span>Os que pertencem a César<span class="orig"> (Kaisar, ⲕⲁⲓⲥⲁⲣ)</span> exigem de nós </span><span class="vs" id="v49-29" data-ref="49,29" data-rl="NHC II 49,29" data-e="linha-49-29"><span class="v">29</span>os tributos. Disse-lhes: Dai as <span class="a" title="acrescentado ou reconstruído">coisas</span> de César </span><span class="vs" id="v49-30" data-ref="49,30" data-rl="NHC II 49,30" data-e="linha-49-30"><span class="v">30</span>a César, dai as <span class="a" title="acrescentado ou reconstruído">coisas</span> de Deus a Deus, </span><span class="vs" id="v49-31" data-ref="49,31" data-rl="NHC II 49,31" data-e="linha-49-31"><span class="v">31</span>e o que é meu, dai-o a mim. </span><span class="vs" id="v49-32" data-ref="49,32" data-rl="NHC II 49,32" data-e="linha-49-32"><span class="v">32</span>(101) Aquele que não odiar o seu pai e a sua </span><span class="vs" id="v49-33" data-ref="49,33" data-rl="NHC II 49,33" data-e="linha-49-33"><span class="v">33</span>mãe como eu não poderá ser discí<span class="a" title="acrescentado ou reconstruído">pul</span>o para mim, </span><span class="vs" id="v49-34" data-ref="49,34" data-rl="NHC II 49,34" data-e="linha-49-34"><span class="v">34</span>e aquele que <span class="a" title="acrescentado ou reconstruído">não</span> amar o <span class="a" title="acrescentado ou reconstruído">seu pai e</span> a sua </span><span class="vs" id="v49-35" data-ref="49,35" data-rl="NHC II 49,35" data-e="linha-49-35"><span class="v">35</span>mãe como eu não poderá ser dis<span class="a" title="acrescentado ou reconstruído">cípulo para</span> </span><span class="vs" id="v49-36" data-ref="49,36" data-rl="NHC II 49,36" data-e="linha-49-36"><span class="v">36</span>mim. Pois a minha mãe <span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span> </span></p>
+</section>
+<section class="cap" id="c50" data-titulo="Página 50"><h2 class="titulo"><small>Página</small><span>50</span></h2>
+<p class="par"><span class="vs" id="v50-1" data-ref="50,1" data-rl="NHC II 50,1" data-e="linha-50-1"><span class="v">1</span><span class="lac" title="lacuna"><span class="a" title="acrescentado ou reconstruído">…</span></span>; a minha mã<span class="a" title="acrescentado ou reconstruído">e</span> verdadeira, porém, deu-me a vida. </span><span class="vs" id="v50-2" data-ref="50,2" data-rl="NHC II 50,2" data-e="linha-50-2"><span class="v">2</span>(102) Disse Jesus<span class="orig"> (Iesous, ⲓ︤ⲥ︥)</span>: <span class="a" title="acrescentado ou reconstruído">A</span>i deles, os fariseus, porque </span><span class="vs" id="v50-3" data-ref="50,3" data-rl="NHC II 50,3" data-e="linha-50-3"><span class="v">3</span>se parecem com um cão deitado sobre a </span><span class="vs" id="v50-4" data-ref="50,4" data-rl="NHC II 50,4" data-e="linha-50-4"><span class="v">4</span>manjedoura de bois, porque nem come </span><span class="vs" id="v50-5" data-ref="50,5" data-rl="NHC II 50,5" data-e="linha-50-5"><span class="v">5</span>nem dei<span class="a" title="acrescentado ou reconstruído">xa</span> os bois comerem. (103) Disse Jesus: </span><span class="vs" id="v50-6" data-ref="50,6" data-rl="NHC II 50,6" data-e="linha-50-6"><span class="v">6</span>Bem-aven<span class="a" title="acrescentado ou reconstruído">tu</span>rado é o homem, este que sabe </span><span class="vs" id="v50-7" data-ref="50,7" data-rl="NHC II 50,7" data-e="linha-50-7"><span class="v">7</span>e<span class="a" title="acrescentado ou reconstruído">m que</span> parte os salteadores entram, </span><span class="vs" id="v50-8" data-ref="50,8" data-rl="NHC II 50,8" data-e="linha-50-8"><span class="v">8</span>para que se levante e reúna o seu </span><span class="vs" id="v50-9" data-ref="50,9" data-rl="NHC II 50,9" data-e="linha-50-9"><span class="v">9</span>rei<span class="a" title="acrescentado ou reconstruído">no</span>, e se cinja sobre os seus </span><span class="vs" id="v50-10" data-ref="50,10" data-rl="NHC II 50,10" data-e="linha-50-10"><span class="v">10</span>lombos antes que entrem. (104) Disseram </span><span class="vs" id="v50-11" data-ref="50,11" data-rl="NHC II 50,11" data-e="linha-50-11"><span class="v">11</span>a Jesus: Vem, e oremos hoje </span><span class="vs" id="v50-12" data-ref="50,12" data-rl="NHC II 50,12" data-e="linha-50-12"><span class="v">12</span>e jejuemos. Disse Jesus: Qual, pois, </span><span class="vs" id="v50-13" data-ref="50,13" data-rl="NHC II 50,13" data-e="linha-50-13"><span class="v">13</span>é o pecado que eu fiz? Ou venceram-me </span><span class="vs" id="v50-14" data-ref="50,14" data-rl="NHC II 50,14" data-e="linha-50-14"><span class="v">14</span>em quê? Mas, quando o noivo sair </span><span class="vs" id="v50-15" data-ref="50,15" data-rl="NHC II 50,15" data-e="linha-50-15"><span class="v">15</span>da câmara nupcial, então que jejuem </span><span class="vs" id="v50-16" data-ref="50,16" data-rl="NHC II 50,16" data-e="linha-50-16"><span class="v">16</span>e que orem. (105) Disse Jesus: Aquele </span><span class="vs" id="v50-17" data-ref="50,17" data-rl="NHC II 50,17" data-e="linha-50-17"><span class="v">17</span>que conhecer o pai e a mãe, chamá-lo-ão </span><span class="vs" id="v50-18" data-ref="50,18" data-rl="NHC II 50,18" data-e="linha-50-18"><span class="v">18</span>o filho de prostituta. (106) Disse Jesus: </span><span class="vs" id="v50-19" data-ref="50,19" data-rl="NHC II 50,19" data-e="linha-50-19"><span class="v">19</span>Quando fizerdes dos dois um, vos tornareis </span><span class="vs" id="v50-20" data-ref="50,20" data-rl="NHC II 50,20" data-e="linha-50-20"><span class="v">20</span>filhos do homem, e, se </span><span class="vs" id="v50-21" data-ref="50,21" data-rl="NHC II 50,21" data-e="linha-50-21"><span class="v">21</span>disserdes: Monte, muda-te, ele se </span><span class="vs" id="v50-22" data-ref="50,22" data-rl="NHC II 50,22" data-e="linha-50-22"><span class="v">22</span>mudará. (107) Disse Jesus: O reino é semelhante </span><span class="vs" id="v50-23" data-ref="50,23" data-rl="NHC II 50,23" data-e="linha-50-23"><span class="v">23</span>a um homem pastor que tinha cem </span><span class="vs" id="v50-24" data-ref="50,24" data-rl="NHC II 50,24" data-e="linha-50-24"><span class="v">24</span>ovelhas. Uma dentre elas se extraviou, sendo a maior. </span><span class="vs" id="v50-25" data-ref="50,25" data-rl="NHC II 50,25" data-e="linha-50-25"><span class="v">25</span>Deixou as noventa e nove, buscou aquela uma </span><span class="vs" id="v50-26" data-ref="50,26" data-rl="NHC II 50,26" data-e="linha-50-26"><span class="v">26</span>até achá-la. Quando se tinha esforçado, disse </span><span class="vs" id="v50-27" data-ref="50,27" data-rl="NHC II 50,27" data-e="linha-50-27"><span class="v">27</span>à ovelha: Eu te quero mais do que as noventa e nove. </span><span class="vs" id="v50-28" data-ref="50,28" data-rl="NHC II 50,28" data-e="linha-50-28"><span class="v">28</span>(108) Disse Jesus: Aquele que beber da minha boca </span><span class="vs" id="v50-29" data-ref="50,29" data-rl="NHC II 50,29" data-e="linha-50-29"><span class="v">29</span>se tornará como eu; eu também me tornarei </span><span class="vs" id="v50-30" data-ref="50,30" data-rl="NHC II 50,30" data-e="linha-50-30"><span class="v">30</span>ele, e as <span class="a" title="acrescentado ou reconstruído">coisas</span> ocultas se manifestarão a ele. </span><span class="vs" id="v50-31" data-ref="50,31" data-rl="NHC II 50,31" data-e="linha-50-31"><span class="v">31</span>(109) Disse Jesus: O reino é semelhante a um </span><span class="vs" id="v50-32" data-ref="50,32" data-rl="NHC II 50,32" data-e="linha-50-32"><span class="v">32</span>homem que tinha no seu campo um </span><span class="vs" id="v50-33" data-ref="50,33" data-rl="NHC II 50,33" data-e="linha-50-33"><span class="v">33</span>tesouro ocul<span class="a" title="acrescentado ou reconstruído">to</span>, sem saber dele. E, </span><span class="vs" id="v50-34" data-ref="50,34" data-rl="NHC II 50,34" data-e="linha-50-34"><span class="v">34</span><span class="a" title="acrescentado ou reconstruído">depois que</span> morreu, deixou-o ao seu </span><span class="vs" id="v50-35" data-ref="50,35" data-rl="NHC II 50,35" data-e="linha-50-35"><span class="v">35</span><span class="a" title="acrescentado ou reconstruído">filho. O</span> filho não sabia. Tomou </span></p>
+</section>
+<section class="cap" id="c51" data-titulo="Página 51"><h2 class="titulo"><small>Página</small><span>51</span></h2>
+<p class="par"><span class="vs" id="v51-1" data-ref="51,1" data-rl="NHC II 51,1" data-e="linha-51-1"><span class="v">1</span>aquele campo, ven<span class="a" title="acrescentado ou reconstruído">de</span>u-o, e a<span class="a" title="acrescentado ou reconstruído">que</span>le que </span><span class="vs" id="v51-2" data-ref="51,2" data-rl="NHC II 51,2" data-e="linha-51-2"><span class="v">2</span>o comprou veio arando, <span class="a" title="acrescentado ou reconstruído">ach</span>ou o tesouro, </span><span class="vs" id="v51-3" data-ref="51,3" data-rl="NHC II 51,3" data-e="linha-51-3"><span class="v">3</span>começou a dar dinheiro a juro à<span class="a" title="acrescentado ou reconstruído">queles</span> que ele quer. </span><span class="vs" id="v51-4" data-ref="51,4" data-rl="NHC II 51,4" data-e="linha-51-4"><span class="v">4</span>(110) Disse Jesus<span class="orig"> (Iesous, ⲓ︤ⲥ︥)</span>: Aquele que achou o mundo </span><span class="vs" id="v51-5" data-ref="51,5" data-rl="NHC II 51,5" data-e="linha-51-5"><span class="v">5</span>e se tornou rico, que renuncie ao mundo. </span><span class="vs" id="v51-6" data-ref="51,6" data-rl="NHC II 51,6" data-e="linha-51-6"><span class="v">6</span>(111) Disse Jesus: Os céus se enrolarão, e a terra, </span><span class="vs" id="v51-7" data-ref="51,7" data-rl="NHC II 51,7" data-e="linha-51-7"><span class="v">7</span>diante de vós, e aquele que vive a partir do </span><span class="vs" id="v51-8" data-ref="51,8" data-rl="NHC II 51,8" data-e="linha-51-8"><span class="v">8</span>vivente não verá morte. Não é que <sup class="d" title="dúvida aberta, ver versão de estudo">?</sup> Jesus </span><span class="vs" id="v51-9" data-ref="51,9" data-rl="NHC II 51,9" data-e="linha-51-9"><span class="v">9</span>diz: Aquele que achou a si mesmo, o mundo </span><span class="vs" id="v51-10" data-ref="51,10" data-rl="NHC II 51,10" data-e="linha-51-10"><span class="v">10</span>não é digno dele? (112) Disse Jesus: Ai </span><span class="vs" id="v51-11" data-ref="51,11" data-rl="NHC II 51,11" data-e="linha-51-11"><span class="v">11</span>da carne, esta que depende da alma! Ai </span><span class="vs" id="v51-12" data-ref="51,12" data-rl="NHC II 51,12" data-e="linha-51-12"><span class="v">12</span>da alma, esta que depende da carne! (113) Disseram-lhe </span><span class="vs" id="v51-13" data-ref="51,13" data-rl="NHC II 51,13" data-e="linha-51-13"><span class="v">13</span>os seus discípulos: O reino </span><span class="vs" id="v51-14" data-ref="51,14" data-rl="NHC II 51,14" data-e="linha-51-14"><span class="v">14</span>vem em que dia? Não vem com </span><span class="vs" id="v51-15" data-ref="51,15" data-rl="NHC II 51,15" data-e="linha-51-15"><span class="v">15</span>espera; não dirão: Eis<span class="a" title="acrescentado ou reconstruído">-o</span> </span><span class="vs" id="v51-16" data-ref="51,16" data-rl="NHC II 51,16" data-e="linha-51-16"><span class="v">16</span>deste lado, ou: Eis<span class="a" title="acrescentado ou reconstruído">-o</span>, aquele; mas o reino </span><span class="vs" id="v51-17" data-ref="51,17" data-rl="NHC II 51,17" data-e="linha-51-17"><span class="v">17</span>do Pai está estendido sobre a terra, e </span><span class="vs" id="v51-18" data-ref="51,18" data-rl="NHC II 51,18" data-e="linha-51-18"><span class="v">18</span>os homens não o veem. (114) Disse Simão Pedro<span class="orig"> (Simon Petros, ⲥⲓⲙⲱⲛ ⲡⲉⲧⲣⲟⲥ)</span> </span><span class="vs" id="v51-19" data-ref="51,19" data-rl="NHC II 51,19" data-e="linha-51-19"><span class="v">19</span>a eles: Que Maria<span class="orig"> (Mariham, ⲙⲁⲣⲓϩⲁⲙ)</span> saia de entre nós, </span><span class="vs" id="v51-20" data-ref="51,20" data-rl="NHC II 51,20" data-e="linha-51-20"><span class="v">20</span>porque as mulheres não são dignas da vida. Disse Jesus: </span><span class="vs" id="v51-21" data-ref="51,21" data-rl="NHC II 51,21" data-e="linha-51-21"><span class="v">21</span>Eis que eu a conduzirei, para </span><span class="vs" id="v51-22" data-ref="51,22" data-rl="NHC II 51,22" data-e="linha-51-22"><span class="v">22</span>que eu a faça macho, para que ela se torne </span><span class="vs" id="v51-23" data-ref="51,23" data-rl="NHC II 51,23" data-e="linha-51-23"><span class="v">23</span>ela também um espírito vivente, que se parece </span><span class="vs" id="v51-24" data-ref="51,24" data-rl="NHC II 51,24" data-e="linha-51-24"><span class="v">24</span>convosco, machos; porque toda mulher que se fizer </span><span class="vs" id="v51-25" data-ref="51,25" data-rl="NHC II 51,25" data-e="linha-51-25"><span class="v">25</span>macho entrará no reino </span><span class="vs" id="v51-26" data-ref="51,26" data-rl="NHC II 51,26" data-e="linha-51-26"><span class="v">26</span>dos céus. </span><span class="vs" id="v51-27" data-ref="51,27" data-rl="NHC II 51,27" data-e="linha-51-27"><span class="v">27</span>O evangelho </span><span class="vs" id="v51-28" data-ref="51,28" data-rl="NHC II 51,28" data-e="linha-51-28"><span class="v">28</span>segundo Tomé<span class="orig"> (Thomas, ⲑⲱⲙⲁⲥ)</span>. </span></p>
+</section>
+</div></main>
+
+<div id="rodape"><span id="rod-esq" title="Toque para alternar a informação"></span><span id="rod-dir"></span></div>
+<div id="prog"></div>
+<div id="marcador-canto"></div>
+
+<header id="topo">
+<button class="ic" id="bt-sumario" type="button" title="Sumário, marcadores e destaques (T)" aria-label="Sumário"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h11"/></svg></button>
+<div class="tit" id="topo-tit">Evangelho de Tomé</div>
+<button class="ic" id="bt-busca" type="button" title="Buscar no texto (/)" aria-label="Buscar"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>
+<button class="ic" id="bt-aa" type="button" title="Aparência do texto (A)" aria-label="Aparência"><span class="aa">Aa</span></button>
+<button class="ic" id="bt-marca" type="button" title="Marcar esta página (B)" aria-label="Marcador"><svg viewBox="0 0 24 24"><path d="M7 3.5h10v17l-5-4-5 4z"/></svg></button>
+</header>
+
+<div id="controle">
+<input type="range" id="ctl-faixa" min="0" max="669" step="1" value="0" aria-label="Posição no livro">
+<div class="linha"><span id="ctl-ref"></span><span id="ctl-pct"></span></div>
+<div class="nav"><button type="button" id="ctl-ant">‹ Página anterior</button><button type="button" id="ctl-voltar" hidden></button><button type="button" id="ctl-prox">Próxima página ›</button></div>
+</div>
+
+<div id="veu"></div>
+
+<aside id="gaveta-sumario" class="gaveta" aria-label="Sumário">
+<header><h3>Evangelho de Tomé</h3><button class="ic fecha" type="button" aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+<div class="abas" role="tablist"><button type="button" data-aba="sumario" aria-selected="true">Sumário</button><button type="button" data-aba="marcadores" aria-selected="false">Marcadores</button><button type="button" data-aba="destaques" aria-selected="false">Destaques</button></div>
+<ul class="lista" id="lista-sumario"></ul>
+<a class="estudo" href="tome-leitura.html">Versão de estudo, com notas e copta</a>
+<a class="estudo" href="../../estante.html">Estante: todos os livros</a>
+</aside>
+
+<aside id="gaveta-busca" class="gaveta dir" aria-label="Busca">
+<header><h3>Buscar</h3><button class="ic fecha" type="button" aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+<input id="busca-campo" type="search" placeholder="Palavra ou nome (sem acento também serve)" autocomplete="off" spellcheck="false">
+<div id="busca-info"></div>
+<ul class="lista" id="lista-busca"></ul>
+</aside>
+
+<div id="aa" role="dialog" aria-label="Aparência do texto">
+<h4>Tema</h4>
+<div class="op temas" data-p="tema"><button type="button" data-v="branco">Branco</button><button type="button" data-v="sepia">Sépia</button><button type="button" data-v="verde">Verde</button><button type="button" data-v="preto">Preto</button><button type="button" data-v="sistema" title="Segue o claro ou escuro do sistema">Auto</button></div>
+<h4>Fonte</h4>
+<div class="op fontes" data-p="fonte"><button type="button" data-v="georgia">Georgia</button><button type="button" data-v="palatino">Palatino</button><button type="button" data-v="sans">Sem serifa</button></div>
+<h4>Tamanho</h4>
+<div class="tam"><button type="button" data-t="-1" style="font-size:13px" aria-label="Diminuir">A</button><div class="pontos" id="pontos"></div><button type="button" data-t="1" style="font-size:21px" aria-label="Aumentar">A</button></div>
+<h4>Espaçamento entre linhas</h4>
+<div class="op" data-p="linha"><button type="button" data-v="compacto">Compacto</button><button type="button" data-v="normal">Normal</button><button type="button" data-v="amplo">Amplo</button></div>
+<h4>Margens</h4>
+<div class="op" data-p="margem"><button type="button" data-v="estreita">Estreitas</button><button type="button" data-v="normal">Normais</button><button type="button" data-v="larga">Largas</button></div>
+<h4>Alinhamento</h4>
+<div class="op" data-p="alinha"><button type="button" data-v="justificado">Justificado</button><button type="button" data-v="esquerda">À esquerda</button></div>
+<h4>Leitura</h4>
+<div class="op" data-p="modo"><button type="button" data-v="paginas">Páginas</button><button type="button" data-v="rolagem">Rolagem</button></div>
+<div class="op" data-p="n" id="op-n" style="margin-top:6px"><button type="button" data-v="1">Uma página</button><button type="button" data-v="2">Duas páginas</button></div>
+<h4>Mostrar</h4>
+<label class="chk">Números dos versículos <input type="checkbox" data-p="numeros"></label>
+<label class="chk">Forma original entre parênteses <input type="checkbox" data-p="original"></label>
+<label class="chk">Marcas de tradução (cinza e ?) <input type="checkbox" data-p="marcas"></label>
+<button type="button" class="restaurar" id="restaurar">Restaurar o padrão</button>
+</div>
+
+<div id="sel-pop"><button type="button" data-a="destacar">Destacar</button><button type="button" data-a="copiar">Copiar</button><button type="button" data-a="buscar">Buscar</button><button type="button" data-a="estudo">Ver no estudo</button></div>
+<div id="aviso" role="status"></div>
+<script>
+/* Leitor dos livros traduzidos: páginas, sumário, busca, marcadores, destaques e ajustes de aparência.
+   Os dados do livro (título, prefixo das referências, unidade, versão de estudo) vêm de window.JUB. */
+(function () {
+  "use strict";
+  var D = document, R = D.documentElement, J = window.JUB, prefs = J.prefs;
+  function $(s, r) { return (r || D).querySelector(s); }
+  function $$(s, r) { return Array.prototype.slice.call((r || D).querySelectorAll(s)); }
+
+  /* Armazenamento no navegador; quando ele recusa (página aberta como data:), fica só na memória. */
+  var MEM = {};
+  function ler(k, padrao) {
+    try { var v = localStorage.getItem(J.chave + "-" + k); if (v !== null) return JSON.parse(v); }
+    catch (e) { if (k in MEM) return MEM[k]; }
+    return padrao;
+  }
+  function grava(k, v) {
+    MEM[k] = v;
+    /* a aparência vale para todos os livros; posição, marcadores e destaques, para cada livro */
+    try { localStorage.setItem(k === "prefs" ? "leitor-prefs" : J.chave + "-" + k, JSON.stringify(v)); } catch (e) {}
+  }
+
+  var leitor = $("#leitor"), fluxo = $("#fluxo");
+  var secoes = $$("section.cap", fluxo);
+  var VS = $$(".vs", fluxo), N = VS.length;
+  var acumulado = [], totalPal = 0;
+  VS.forEach(function (el, i) {
+    el._i = i;
+    el._sec = el.closest("section");
+    var num = $(".v", el);
+    el._texto = num ? el.textContent.slice(num.textContent.length) : el.textContent;
+    el._pal = (el._texto.match(/\S+/g) || []).length;
+    acumulado.push(totalPal);
+    totalPal += el._pal;
+  });
+  function ref(el) { return el ? el.getAttribute("data-ref") : ""; }
+  function refLonga(el) { return el.getAttribute("data-rl") || ref(el); }
+  function cauda(r) { return r.split(/[:,]/).pop(); }
+
+  var sec = null, pagina = 0, paginas = 1, passo = 1, mapa = [], ancora = null;
+  /* leitura: o ponto que o leitor escolheu ou alcançou virando páginas; os relayouts voltam a ele */
+  var leitura = null;
+  var historico = [];
+  var marcadores = ler("marcadores", []), destaques = ler("destaques", []);
+  var ppm = ler("ppm", 200), rodModo = ler("rodape", 0);
+  var suave = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+
+  function modoPag() { return R.getAttribute("data-modo") !== "rolagem"; }
+  function aberto() { return !!$(".gaveta.on") || $("#aa").classList.contains("on"); }
+
+  /* ---------- paginação ---------- */
+  function medir() {
+    if (!modoPag()) { fluxo.removeAttribute("style"); return; }
+    var W = leitor.clientWidth, H = leitor.clientHeight;
+    var dois = R.getAttribute("data-n") === "2";
+    var G = dois ? Math.max(40, Math.round(W * 0.06)) : 60;
+    passo = W + G;
+    fluxo.style.width = W + "px";
+    fluxo.style.height = H + "px";
+    fluxo.style.columnCount = dois ? "2" : "1";
+    fluxo.style.columnGap = G + "px";
+    fluxo.style.setProperty("--h", H + "px");
+  }
+  var faixaRange = D.createRange();
+  function faixa(el) {
+    faixaRange.selectNodeContents(el);
+    var rs = faixaRange.getClientRects();
+    if (!rs.length) rs = el.getClientRects();
+    if (!rs.length) return { ini: 0, fim: 0 };
+    var b = fluxo.getBoundingClientRect().left;
+    return { ini: Math.floor((rs[0].left - b + 2) / passo), fim: Math.floor((rs[rs.length - 1].left - b + 2) / passo) };
+  }
+  function abreSecao(s) {
+    if (sec === s) return;
+    if (sec) sec.classList.remove("atual");
+    sec = s;
+    sec.classList.add("atual");
+  }
+  function mapear() {
+    mapa = $$(".vs", sec).map(function (el) { var f = faixa(el); return { el: el, ini: f.ini, fim: f.fim }; });
+    var ult = sec.lastElementChild;
+    paginas = Math.max(1, (mapa.length ? mapa[mapa.length - 1].fim : faixa(ult).fim) + 1);
+  }
+  function mostra(p, anima) {
+    pagina = Math.max(0, Math.min(p, paginas - 1));
+    fluxo.classList.toggle("anima", !!anima);
+    fluxo.style.transform = "translateX(" + (-pagina * passo) + "px)";
+    atualiza();
+    leitura = ancora;
+  }
+  function irPara(el, anima) {
+    if (!el) return;
+    var s = el.tagName === "SECTION" ? el : el.closest("section");
+    if (modoPag()) {
+      if (s !== sec) { abreSecao(s); mapear(); anima = false; }
+      mostra(el === s ? 0 : faixa(el).ini, anima);
+    } else {
+      sec = s;
+      var alvo = el === s ? s : el;
+      leitor.scrollTop += alvo.getBoundingClientRect().top - leitor.getBoundingClientRect().top - (el === s ? 0 : 12);
+      atualiza();
+    }
+    leitura = el;
+  }
+  function refaz(alvo) {
+    alvo = alvo || leitura || secoes[0];
+    medir();
+    if (modoPag()) {
+      var s = alvo.tagName === "SECTION" ? alvo : alvo.closest("section");
+      if (sec) sec.classList.remove("atual");
+      sec = null;
+      abreSecao(s);
+      mapear();
+    }
+    irPara(alvo, false);
+  }
+
+  /* ---------- virar a página ---------- */
+  var ultimaVirada = Date.now();
+  function palavrasDaPagina(p) {
+    var t = 0;
+    mapa.forEach(function (m) { if (m.ini <= p && m.fim >= p) t += m.el._pal / (m.fim - m.ini + 1); });
+    return t;
+  }
+  function aprende() {
+    var agora = Date.now(), dt = agora - ultimaVirada;
+    ultimaVirada = agora;
+    if (!modoPag() || dt < 4000 || dt > 180000) return;
+    var pal = palavrasDaPagina(pagina);
+    if (pal < 20) return;
+    var taxa = pal / (dt / 60000);
+    ppm = Math.max(80, Math.min(600, ppm * 0.85 + taxa * 0.15));
+    grava("ppm", Math.round(ppm));
+  }
+  function proxima() {
+    if (!modoPag()) { leitor.scrollBy({ top: leitor.clientHeight * 0.9, behavior: suave }); return; }
+    if (pagina < paginas - 1) { aprende(); mostra(pagina + 1, true); return; }
+    var i = secoes.indexOf(sec);
+    if (i < secoes.length - 1) { aprende(); abreSecao(secoes[i + 1]); mapear(); mostra(0, false); }
+    else aviso("Fim do texto traduzido até aqui");
+  }
+  function anterior() {
+    if (!modoPag()) { leitor.scrollBy({ top: -leitor.clientHeight * 0.9, behavior: suave }); return; }
+    ultimaVirada = Date.now();
+    if (pagina > 0) { mostra(pagina - 1, true); return; }
+    var i = secoes.indexOf(sec);
+    if (i > 0) { abreSecao(secoes[i - 1]); mapear(); mostra(paginas - 1, false); }
+  }
+  function capituloAnterior() {
+    var s = secaoAtual(), i = secoes.indexOf(s);
+    var primeiro = $(".vs", s);
+    var noInicio = !ancora || ancora === s || ancora === primeiro && (!modoPag() || pagina === 0);
+    salvaHistorico();
+    irPara(noInicio && i > 0 ? secoes[i - 1] : s);
+  }
+  function proximoCapitulo() {
+    var i = secoes.indexOf(secaoAtual());
+    if (i < secoes.length - 1) { salvaHistorico(); irPara(secoes[i + 1]); }
+  }
+  function secaoAtual() { return ancora ? (ancora.tagName === "SECTION" ? ancora : ancora._sec) : secoes[0]; }
+
+  /* ---------- estado e rodapé ---------- */
+  function ancoraRolagem() {
+    var topo = leitor.getBoundingClientRect().top + 4;
+    var capa = secoes[0];
+    if (capa.getBoundingClientRect().bottom > topo + 60) return capa;
+    var lo = 0, hi = N - 1;
+    while (lo < hi) {
+      var m = (lo + hi) >> 1;
+      if (VS[m].getBoundingClientRect().bottom > topo) hi = m; else lo = m + 1;
+    }
+    return VS[lo];
+  }
+  function versosNaPagina() {
+    if (!modoPag()) return ancora && ancora._sec ? [ancora] : [];
+    return mapa.filter(function (m) { return m.ini <= pagina && m.fim >= pagina; }).map(function (m) { return m.el; });
+  }
+  function minutos(pal) {
+    var m = pal / ppm;
+    if (m < 1) return "menos de 1 min";
+    if (m < 60) return Math.round(m) + " min";
+    var h = Math.floor(m / 60), r = Math.round(m % 60);
+    return h + " h" + (r ? " " + r + " min" : "");
+  }
+  var tSalva = 0;
+  function atualiza() {
+    if (modoPag()) {
+      /* âncora: o primeiro versículo que começa nesta página; se nenhum começa, o que continua da anterior */
+      var comeca = null, continua = null;
+      for (var i = 0; i < mapa.length; i++) {
+        var m = mapa[i];
+        if (m.ini === pagina) { comeca = m.el; break; }
+        if (m.ini > pagina) break;
+        if (m.fim >= pagina && !continua) continua = m.el;
+      }
+      ancora = comeca || continua || sec;
+    } else {
+      ancora = ancoraRolagem();
+      sec = ancora.tagName === "SECTION" ? ancora : ancora._sec;
+    }
+    var s = secaoAtual(), titulo = s.getAttribute("data-titulo") || "";
+    $("#cabeca").textContent = titulo;
+    $("#topo-tit").textContent = titulo ? J.titulo + " · " + titulo : J.titulo;
+
+    var vis = versosNaPagina(), ult = vis.length ? vis[vis.length - 1] : null;
+    var lidas = ult ? acumulado[ult._i] + ult._pal : (ancora && ancora._sec ? acumulado[ancora._i] : 0);
+    if (!ult && ancora && ancora.tagName === "SECTION" && ancora !== secoes[0]) { var pv = $(".vs", ancora); lidas = pv ? acumulado[pv._i] : 0; }
+    var pct = Math.round(100 * lidas / totalPal);
+    $("#prog").style.width = pct + "%";
+    $("#rod-dir").textContent = s === secoes[0] ? "" : pct + "%";
+
+    var esq = "";
+    if (s !== secoes[0]) {
+      var i0 = ancora && ancora._sec ? ancora._i : ($(".vs", s) || VS[0])._i;
+      var ultSec = $$(".vs", s).pop();
+      var modo = rodModo % 4;
+      if (!modoPag() && modo === 2) modo = 3;
+      if (modo === 0) esq = minutos(acumulado[ultSec._i] + ultSec._pal - acumulado[i0]) + " restantes " + J.no;
+      else if (modo === 1) esq = minutos(totalPal - acumulado[i0]) + " restantes no livro";
+      else if (modo === 2) esq = "Página " + (pagina + 1) + " de " + paginas + " " + J.no;
+      else esq = "Posição " + (i0 + 1) + " de " + N;
+    }
+    $("#rod-esq").textContent = esq;
+
+    var faixaCtl = $("#ctl-faixa");
+    if (D.activeElement !== faixaCtl) faixaCtl.value = ancora && ancora._sec ? ancora._i : 0;
+    $("#ctl-ref").textContent = ancora && ancora._sec ? ref(ancora) : (s === secoes[0] ? "Capa" : titulo);
+    $("#ctl-pct").textContent = pct + "% lido";
+    var voltar = $("#ctl-voltar");
+    if (historico.length) {
+      var h = D.getElementById(historico[historico.length - 1]);
+      voltar.hidden = false;
+      voltar.textContent = "Voltar a " + (h && h._sec ? ref(h) : (h && h.getAttribute("data-titulo")) || "capa");
+    } else voltar.hidden = true;
+
+    var marcado = vis.some(function (el) { return marcadores.indexOf(el.id) >= 0; });
+    $("#marcador-canto").classList.toggle("on", marcado);
+    $("#bt-marca").classList.toggle("ativo", marcado);
+
+    clearTimeout(tSalva);
+    tSalva = setTimeout(function () { if (leitura) grava("pos", leitura.id); }, 300);
+  }
+
+  /* ---------- histórico de saltos ---------- */
+  function salvaHistorico() {
+    if (!ancora) return;
+    if (historico[historico.length - 1] !== ancora.id) historico.push(ancora.id);
+    if (historico.length > 30) historico.shift();
+  }
+  function volta() {
+    var id = historico.pop();
+    var el = id && D.getElementById(id);
+    if (el) irPara(el); else atualiza();
+  }
+
+  /* ---------- menus ---------- */
+  function mostraMenu(sim) { D.body.classList.toggle("chrome", sim); }
+  function fechaPaineis() {
+    $$(".gaveta.on").forEach(function (g) { g.classList.remove("on"); });
+    $("#veu").classList.remove("on");
+    $("#aa").classList.remove("on");
+    escondePop();
+  }
+  function fechaTudo() { fechaPaineis(); mostraMenu(false); }
+  function abreGaveta(id) {
+    fechaPaineis();
+    mostraMenu(false);
+    $(id).classList.add("on");
+    $("#veu").classList.add("on");
+  }
+
+  /* ---------- toques, deslizes, roda e teclado ---------- */
+  var IGNORA = "#topo,#controle,.gaveta,#aa,#sel-pop,#rod-esq,#veu,button,a,input,label,sup.d";
+  var x0 = null, y0 = 0;
+  D.addEventListener("pointerdown", function (e) {
+    if (e.button || e.target.closest(IGNORA)) { x0 = null; return; }
+    x0 = e.clientX; y0 = e.clientY;
+  });
+  D.addEventListener("pointerup", function (e) {
+    if (x0 === null) return;
+    var dx = e.clientX - x0, dy = e.clientY - y0;
+    x0 = null;
+    if (temSelecao()) return;
+    if (aberto()) { fechaPaineis(); return; }
+    if (modoPag() && Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.4) { mostraMenu(false); if (dx < 0) proxima(); else anterior(); return; }
+    if (Math.abs(dx) > 8 || Math.abs(dy) > 8) return;
+    if (D.body.classList.contains("chrome") && e.pointerType !== "mouse") { mostraMenu(false); return; }
+    var w = innerWidth;
+    if (!modoPag()) { mostraMenu(true); return; }
+    if (e.clientX < w * 0.28) anterior();
+    else if (e.clientX > w * 0.62) proxima();
+    else mostraMenu(!D.body.classList.contains("chrome"));
+  });
+
+  /* Com mouse, a barra de cima e o controle de baixo aparecem quando o ponteiro chega perto da borda
+     de cima ou de baixo, e somem sozinhos depois de um tempo parado longe deles. */
+  var tMenu = 0;
+  function agendaFecha(ms) {
+    clearTimeout(tMenu);
+    tMenu = setTimeout(function () {
+      if (aberto() || D.activeElement === $("#ctl-faixa") || $("#topo:hover, #controle:hover")) { agendaFecha(1500); return; }
+      mostraMenu(false);
+    }, ms || 2200);
+  }
+  D.addEventListener("pointermove", function (e) {
+    if (e.pointerType !== "mouse" || aberto()) return;
+    var perto = e.clientY < 90 || e.clientY > innerHeight - 120;
+    if (perto) { mostraMenu(true); agendaFecha(); }
+  });
+  D.addEventListener("pointercancel", function () { x0 = null; });
+
+  var rUlt = 0, rBloq = false, rAc = 0;
+  addEventListener("wheel", function (e) {
+    if (!modoPag() || e.ctrlKey || e.target.closest(".gaveta,#aa")) return;
+    e.preventDefault();
+    var t = Date.now();
+    if (t - rUlt > 220) { rBloq = false; rAc = 0; }
+    rUlt = t;
+    if (rBloq) return;
+    rAc += Math.abs(e.deltaY) >= Math.abs(e.deltaX) ? e.deltaY : e.deltaX;
+    if (Math.abs(rAc) >= 30) { rBloq = true; escondePop(); if (rAc > 0) proxima(); else anterior(); }
+  }, { passive: false });
+
+  D.addEventListener("keydown", function (e) {
+    if (e.target.matches && e.target.matches("input[type=search]")) { if (e.key === "Escape") fechaTudo(); return; }
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    var k = e.key, pag = modoPag();
+    if (k === "Escape") { fechaTudo(); return; }
+    if (aberto() && k !== "/") return;
+    var faz = true;
+    if (k === "ArrowRight" || k === "PageDown" || (pag && k === "ArrowDown")) proxima();
+    else if (k === "ArrowLeft" || k === "PageUp" || (pag && k === "ArrowUp")) anterior();
+    else if (k === " ") { if (e.shiftKey) anterior(); else proxima(); }
+    else if (!pag && k === "ArrowDown") leitor.scrollBy({ top: 70 });
+    else if (!pag && k === "ArrowUp") leitor.scrollBy({ top: -70 });
+    else if (k === "Home") irPara(secaoAtual());
+    else if (k === "End") { var vs = $$(".vs", secaoAtual()); irPara(vs[vs.length - 1]); }
+    else if (k === "/") abreBusca();
+    else if (k === "t" || k === "T") abreSumario("sumario");
+    else if (k === "b" || k === "B") alternaMarcador();
+    else if (k === "a" || k === "A") abreAa();
+    else faz = false;
+    if (faz) e.preventDefault();
+  });
+
+  var rolagemPendente = false;
+  leitor.addEventListener("scroll", function () {
+    if (modoPag() || rolagemPendente) return;
+    rolagemPendente = true;
+    requestAnimationFrame(function () { rolagemPendente = false; atualiza(); leitura = ancora; escondePop(); });
+  });
+
+  /* ---------- barra superior e controle ---------- */
+  $("#bt-sumario").addEventListener("click", function () { abreSumario("sumario"); });
+  $("#bt-busca").addEventListener("click", abreBusca);
+  $("#bt-aa").addEventListener("click", function (e) { e.stopPropagation(); if ($("#aa").classList.contains("on")) fechaPaineis(); else abreAa(); });
+  $("#bt-marca").addEventListener("click", alternaMarcador);
+  $("#veu").addEventListener("click", fechaPaineis);
+  $$(".gaveta .fecha").forEach(function (b) { b.addEventListener("click", fechaPaineis); });
+  $("#comecar").addEventListener("click", function () { irPara(secoes[1]); });
+  $("#rod-esq").addEventListener("click", function () { rodModo = (rodModo + 1) % 4; if (!modoPag() && rodModo === 2) rodModo = 3; grava("rodape", rodModo); atualiza(); });
+  var faixaCtl = $("#ctl-faixa");
+  faixaCtl.addEventListener("input", function () { $("#ctl-ref").textContent = ref(VS[+faixaCtl.value]); });
+  faixaCtl.addEventListener("change", function () { salvaHistorico(); irPara(VS[+faixaCtl.value]); faixaCtl.blur(); });
+  $("#ctl-ant").addEventListener("click", capituloAnterior);
+  $("#ctl-prox").addEventListener("click", proximoCapitulo);
+  $("#ctl-voltar").addEventListener("click", volta);
+
+  /* ---------- sumário, marcadores e destaques ---------- */
+  function esc(t) { return t.replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function trecho(t, n) { t = t.replace(/\s+/g, " ").trim(); return t.length > n ? t.slice(0, n).replace(/\s+\S*$/, "") + "…" : t; }
+  var abaAtual = "sumario";
+  function abreSumario(aba) {
+    abaAtual = aba || abaAtual;
+    $$("#gaveta-sumario .abas button").forEach(function (b) { b.setAttribute("aria-selected", String(b.dataset.aba === abaAtual)); });
+    var ul = $("#lista-sumario"), html = "";
+    if (abaAtual === "sumario") {
+      var atual = secaoAtual();
+      secoes.slice(1).forEach(function (s) {
+        var pv = $(".vs", s);
+        html += '<li' + (s === atual ? ' class="atual"' : "") + '><button type="button" data-ir="' + s.id + '"><span class="ref">' + esc(s.getAttribute("data-titulo")) + '</span><span class="trecho">' + esc(trecho(pv ? pv._texto : "", 110)) + "</span></button></li>";
+      });
+    } else {
+      var lista = (abaAtual === "marcadores" ? marcadores : destaques).map(function (id) { return D.getElementById(id); }).filter(Boolean);
+      lista.sort(function (a, b) { return a._i - b._i; });
+      lista.forEach(function (el) {
+        html += '<li><button type="button" data-ir="' + el.id + '"><span class="ref">' + esc(ref(el)) + '</span><span class="trecho">' + esc(trecho(el._texto, 140)) + '</span></button><button type="button" class="tira" data-tira="' + el.id + '" aria-label="Remover">×</button></li>';
+      });
+      if (!lista.length) html = '<li class="vazio">' + (abaAtual === "marcadores"
+        ? "Nenhum marcador ainda. Toque no centro da página e use o ícone de marcador no alto, ou a tecla B."
+        : "Nenhum destaque ainda. Selecione um trecho do texto e escolha Destacar.") + "</li>";
+    }
+    ul.innerHTML = html;
+    if (!$("#gaveta-sumario").classList.contains("on")) abreGaveta("#gaveta-sumario");
+    var a = $("li.atual", ul);
+    if (a) a.scrollIntoView({ block: "center" });
+  }
+  $$("#gaveta-sumario .abas button").forEach(function (b) { b.addEventListener("click", function () { abreSumario(b.dataset.aba); }); });
+  function cliqueLista(e) {
+    var tira = e.target.closest("[data-tira]");
+    if (tira) {
+      var id = tira.dataset.tira;
+      if (abaAtual === "marcadores") { marcadores = marcadores.filter(function (x) { return x !== id; }); grava("marcadores", marcadores); }
+      else { destaques = destaques.filter(function (x) { return x !== id; }); grava("destaques", destaques); pintaDestaques(); }
+      abreSumario(abaAtual);
+      atualiza();
+      return;
+    }
+    var b = e.target.closest("[data-ir]");
+    if (!b) return;
+    var el = D.getElementById(b.dataset.ir);
+    salvaHistorico();
+    fechaTudo();
+    irPara(el);
+    if (el.classList.contains("vs")) pisca(el);
+  }
+  $("#lista-sumario").addEventListener("click", cliqueLista);
+  $("#lista-busca").addEventListener("click", cliqueLista);
+
+  function alternaMarcador() {
+    var vis = versosNaPagina();
+    var ja = vis.filter(function (el) { return marcadores.indexOf(el.id) >= 0; }).map(function (el) { return el.id; });
+    if (ja.length) {
+      marcadores = marcadores.filter(function (x) { return ja.indexOf(x) < 0; });
+      aviso("Marcador removido");
+    } else if (ancora && ancora._sec) {
+      marcadores.push(ancora.id);
+      aviso("Marcador em " + ref(ancora));
+    } else return;
+    grava("marcadores", marcadores);
+    atualiza();
+  }
+  function pintaDestaques() { VS.forEach(function (el) { el.classList.toggle("destaque", destaques.indexOf(el.id) >= 0); }); }
+  function pisca(el) { el.classList.remove("piscar"); void el.offsetWidth; el.classList.add("piscar"); }
+
+  /* ---------- busca ---------- */
+  var indice = null;
+  function normaliza(t) {
+    var s = "", mapaPos = [];
+    for (var i = 0; i < t.length; i++) {
+      var n = t[i].normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+      for (var j = 0; j < n.length; j++) { s += n[j]; mapaPos.push(i); }
+    }
+    return { s: s, m: mapaPos };
+  }
+  function abreBusca(termo) {
+    abreGaveta("#gaveta-busca");
+    var c = $("#busca-campo");
+    if (typeof termo === "string") { c.value = termo; busca(); }
+    setTimeout(function () { c.focus(); c.select(); }, 60);
+  }
+  var tBusca = 0;
+  $("#busca-campo").addEventListener("input", function () { clearTimeout(tBusca); tBusca = setTimeout(busca, 180); });
+  function busca() {
+    var q = $("#busca-campo").value.trim(), ul = $("#lista-busca"), info = $("#busca-info");
+    if (q.length < 2) { ul.innerHTML = ""; info.textContent = q ? "Digite ao menos duas letras." : ""; return; }
+    if (!indice) indice = VS.map(function (el) { var n = normaliza(el._texto); return { el: el, t: el._texto, s: n.s, m: n.m }; });
+    var nq = normaliza(q).s, html = "", total = 0, ocorr = 0;
+    indice.forEach(function (it) {
+      var p = it.s.indexOf(nq);
+      if (p < 0) return;
+      total++;
+      for (var k = p; k >= 0; k = it.s.indexOf(nq, k + nq.length)) ocorr++;
+      if (total > 300) return;
+      var a = it.m[p], b = it.m[p + nq.length - 1] + 1;
+      var ini = Math.max(0, a - 55), fim = Math.min(it.t.length, b + 70);
+      var antes = it.t.slice(ini, a), depois = it.t.slice(b, fim);
+      if (ini > 0) antes = "…" + antes.replace(/^\S*\s/, "");
+      if (fim < it.t.length) depois = depois.replace(/\s\S*$/, "") + "…";
+      html += '<li><button type="button" data-ir="' + it.el.id + '"><span class="ref">' + esc(ref(it.el)) + '</span><span class="trecho">' + esc(antes) + "<mark>" + esc(it.t.slice(a, b)) + "</mark>" + esc(depois) + "</span></button></li>";
+    });
+    ul.innerHTML = html;
+    info.textContent = total ? ocorr + (ocorr === 1 ? " ocorrência" : " ocorrências") + " em " + total + (total === 1 ? " versículo" : " versículos") + (total > 300 ? " (mostrando 300)" : "") : "Nenhum resultado.";
+  }
+
+  /* ---------- seleção: destacar, copiar, buscar, ver no estudo ---------- */
+  var pop = $("#sel-pop"), selAtual = null;
+  function temSelecao() { var s = getSelection(); return s && !s.isCollapsed && s.toString().trim().length > 0; }
+  function versoDe(n) { var e = n && (n.nodeType === 1 ? n : n.parentElement); return e ? e.closest(".vs") : null; }
+  function escondePop() { pop.classList.remove("on"); selAtual = null; }
+  var tSel = 0;
+  D.addEventListener("selectionchange", function () { clearTimeout(tSel); tSel = setTimeout(avaliaSelecao, 160); });
+  function avaliaSelecao() {
+    if (!temSelecao()) { escondePop(); return; }
+    var s = getSelection(), r = s.getRangeAt(0);
+    if (!fluxo.contains(r.commonAncestorContainer)) { escondePop(); return; }
+    var a = versoDe(r.startContainer) || versoDe(r.endContainer), b = versoDe(r.endContainer) || a;
+    if (!a) { escondePop(); return; }
+    var lista = VS.slice(Math.min(a._i, b._i), Math.max(a._i, b._i) + 1);
+    selAtual = { versos: lista, texto: s.toString().replace(/\s+/g, " ").trim() };
+    var todos = lista.every(function (el) { return destaques.indexOf(el.id) >= 0; });
+    $('[data-a="destacar"]', pop).textContent = todos ? "Remover destaque" : "Destacar";
+    $('[data-a="buscar"]', pop).hidden = selAtual.texto.length > 40;
+    pop.classList.add("on");
+    var rc = r.getBoundingClientRect(), pw = pop.offsetWidth, ph = pop.offsetHeight;
+    var top = rc.top - ph - 10;
+    if (top < 8) top = rc.bottom + 10;
+    pop.style.top = Math.min(top, innerHeight - ph - 8) + "px";
+    pop.style.left = Math.max(8, Math.min(innerWidth - pw - 8, rc.left + rc.width / 2 - pw / 2)) + "px";
+  }
+  ["pointerdown", "mousedown"].forEach(function (t) { pop.addEventListener(t, function (e) { e.preventDefault(); }); });
+  pop.addEventListener("click", function (e) {
+    var b = e.target.closest("button");
+    if (!b || !selAtual) return;
+    var a = b.dataset.a, vs = selAtual.versos, texto = selAtual.texto;
+    var r = vs.length > 1 ? refLonga(vs[0]) + "–" + cauda(ref(vs[vs.length - 1])) : refLonga(vs[0]);
+    if (vs.length > 1 && vs[0]._sec !== vs[vs.length - 1]._sec) r = refLonga(vs[0]) + " a " + ref(vs[vs.length - 1]);
+    if (a === "destacar") {
+      var todos = vs.every(function (el) { return destaques.indexOf(el.id) >= 0; });
+      vs.forEach(function (el) {
+        var i = destaques.indexOf(el.id);
+        if (todos && i >= 0) destaques.splice(i, 1);
+        if (!todos && i < 0) destaques.push(el.id);
+      });
+      grava("destaques", destaques);
+      pintaDestaques();
+      aviso(todos ? "Destaque removido" : "Destaque salvo");
+    } else if (a === "copiar") {
+      copia("“" + texto + "” (" + r + ")");
+    } else if (a === "buscar") {
+      getSelection().removeAllRanges();
+      escondePop();
+      abreBusca(texto);
+      return;
+    } else if (a === "estudo") {
+      window.open(J.estudo + "#" + (vs[0].getAttribute("data-e") || vs[0].id), "_blank");
+    }
+    getSelection().removeAllRanges();
+    escondePop();
+  });
+  function copia(t) {
+    function reserva() {
+      var ta = D.createElement("textarea");
+      ta.value = t; ta.style.position = "fixed"; ta.style.opacity = "0";
+      D.body.appendChild(ta); ta.select();
+      try { D.execCommand("copy"); aviso("Copiado com a referência"); } catch (e) { aviso("Não foi possível copiar"); }
+      ta.remove();
+    }
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(t).then(function () { aviso("Copiado com a referência"); }, reserva);
+    else reserva();
+  }
+  var tAviso = 0;
+  function aviso(t) {
+    var a = $("#aviso");
+    a.textContent = t;
+    a.classList.add("on");
+    clearTimeout(tAviso);
+    tAviso = setTimeout(function () { a.classList.remove("on"); }, 1700);
+  }
+
+  /* ---------- painel Aa ---------- */
+  function tamAtual() { return prefs.tam == null ? J.tamPadrao() : prefs.tam; }
+  function marcaAa() {
+    $$("#aa .op").forEach(function (g) {
+      var v = g.dataset.p === "n" ? prefs.n : prefs[g.dataset.p];
+      $$("button", g).forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.v === v)); });
+    });
+    $$("#aa .chk input").forEach(function (c) { c.checked = prefs[c.dataset.p] === "sim"; });
+    var t = tamAtual(), html = "";
+    J.TAMS.forEach(function (px, i) { html += '<i class="' + (i <= t ? "on" : "") + '" data-i="' + i + '" title="' + px + ' px"></i>'; });
+    $("#pontos").innerHTML = html;
+    $("#op-n").hidden = innerWidth < 900 || prefs.modo === "rolagem";
+  }
+  function muda(k, v) {
+    var alvo = leitura;
+    prefs[k] = v;
+    grava("prefs", prefs);
+    J.aplica(prefs);
+    marcaAa();
+    refaz(alvo);
+  }
+  function abreAa() { fechaPaineis(); mostraMenu(true); marcaAa(); $("#aa").classList.add("on"); }
+  $$("#aa .op").forEach(function (g) {
+    g.addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) muda(g.dataset.p, b.dataset.v); });
+  });
+  $$("#aa .chk input").forEach(function (c) { c.addEventListener("change", function () { muda(c.dataset.p, c.checked ? "sim" : "nao"); }); });
+  $$("#aa .tam > button").forEach(function (b) {
+    b.addEventListener("click", function () { muda("tam", Math.max(0, Math.min(J.TAMS.length - 1, tamAtual() + Number(b.dataset.t)))); });
+  });
+  $("#pontos").addEventListener("click", function (e) { var i = e.target.closest("i"); if (i) muda("tam", Number(i.dataset.i)); });
+  $("#restaurar").addEventListener("click", function () {
+    for (var k in J.PADRAO) prefs[k] = J.PADRAO[k];
+    muda("tam", null);
+  });
+  D.addEventListener("pointerdown", function (e) {
+    if ($("#aa").classList.contains("on") && !e.target.closest("#aa,#bt-aa")) { $("#aa").classList.remove("on"); }
+  }, true);
+  if (window.matchMedia) {
+    var mq = matchMedia("(prefers-color-scheme: dark)");
+    if (mq.addEventListener) mq.addEventListener("change", function () { if (prefs.tema === "sistema") atualiza(); });
+  }
+
+  /* ---------- tamanho da janela ---------- */
+  var tRes = 0, largura = innerWidth, altura = innerHeight;
+  addEventListener("resize", function () {
+    clearTimeout(tRes);
+    tRes = setTimeout(function () {
+      if (innerWidth === largura && innerHeight === altura) return;
+      largura = innerWidth; altura = innerHeight;
+      var alvo = leitura;
+      J.aplica(prefs);
+      marcaAa();
+      refaz(alvo);
+    }, 140);
+  });
+
+  /* ---------- início ---------- */
+  pintaDestaques();
+  var hash = decodeURIComponent((location.hash || "").slice(1));
+  var inicial = (hash && D.getElementById(hash)) || D.getElementById(ler("pos", "") || "capa") || secoes[0];
+  if (inicial.tagName !== "SECTION" && !inicial.classList.contains("vs")) inicial = inicial.closest("section") || secoes[0];
+  refaz(inicial);
+  /* ao abrir, mostra a barra por alguns segundos para o leitor saber onde ficam as opções */
+  mostraMenu(true);
+  agendaFecha(3500);
+  if (D.fonts && D.fonts.ready) D.fonts.ready.then(function () { refaz(leitura); });
+})();
+</script>
+</body>
+</html>

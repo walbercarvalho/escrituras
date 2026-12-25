@@ -1,0 +1,339 @@
+{
+ "material": "Evangelho de Tomé",
+ "testemunho": "Nag Hammadi, Códice II, tratado 2 (NHC II,2)",
+ "coluna": "45",
+ "pagina": "45",
+ "linhas_codice": "45,1-35",
+ "ditos": "65 a 71 (o dito 71 termina na lacuna de 45,35)",
+ "fonte": "01-fontes/copta-nag-hammadi/coptic-scriptorium-tome/thomas_gospel.xml (Paul Dilley, Coptic Scriptorium 6.2.0, CC-BY 4.0; F112).",
+ "conferencia": "Layton, em Nag Hammadi Codex II,2-7, vol. I (Brill), p. 78 e 80 / PDF 83 e 85 (copta de 45,1-35 e aparato); introdução, p. 10-13 / PDF 15-18. Os ditos desta página não têm fragmento grego em Oxirrinco.",
+ "data": "24/12/2026",
+ "estado": "rascunho conferido, aprovado por Walber (F132), com as propostas do leitor independente já conferidas na fonte",
+ "linhas": [
+  {
+   "numero": "1",
+   "ditos": [
+    "65"
+   ],
+   "original": "ⲡⲉϫⲁϥ ϫⲉⲟⲩⲣⲱⲙⲉ ⲛⲭⲣ̣ⲏ̣[ⲥⲧⲟ]ⲥ̣ ⲛⲉⲩⲛ[ⲧⲁϥ]",
+   "analise": "ⲡⲉϫⲁϥ: disse; ele, sem nome. ϫⲉⲟⲩⲣⲱⲙⲉ: abre a fala; um homem (Azevedo p. 81 / PDF 127). ⲛⲭⲣ̣ⲏ̣[ⲥⲧⲟ]ⲥ̣: bom, bondoso, grego χρηστός (Abbott-Smith p. 484 / PDF 498), com letras restauradas por editor. ⲛⲉⲩⲛ[ⲧⲁϥ]|: pretérito, tinha (Azevedo p. 115 / PDF 161).",
+   "portugues": "(65) Disse: Um homem bon[doso tinha]"
+  },
+  {
+   "numero": "2",
+   "original": "ⲛ̄ⲟⲩⲙⲁ ⲛ̄ⲉⲗⲟⲟⲗⲉ ⲁϥⲧⲁ⳿ⲁϥ ⲛ̄ϩ̣ⲛⲟⲩⲟⲉⲓⲉ",
+   "analise": "ⲛ̄ⲟⲩⲙⲁ ⲛ̄ⲉⲗⲟⲟⲗⲉ: um lugar (Azevedo p. 44 / PDF 90) de uvas (Azevedo p. 18 / PDF 64), uma vinha. ⲁϥⲧⲁ⳿ⲁϥ: perfeito, deu-a (Azevedo p. 102 / PDF 148). ⲛ̄ϩ̣ⲛⲟⲩⲟⲉⲓⲉ|: a uns lavradores (Azevedo p. 115 / PDF 161).",
+   "portugues": "uma vinha. Deu-a a lavradores"
+  },
+  {
+   "numero": "3",
+   "original": "ϣⲓⲛⲁ ⲉⲩⲛⲁⲣ̄ϩⲱⲃ⳿ ⲉⲣⲟϥ⳿ ⲛ̄ϥϫⲓ ⲙ̣̄ⲡⲉϥⲕⲁⲣ⳿",
+   "analise": "ϣⲓⲛⲁ ⲉⲩⲛⲁⲣ̄ϩⲱⲃ⳿ ⲉⲣⲟϥ⳿: grego ἵνα, para que trabalhassem (Azevedo p. 163 / PDF 209) nela. ⲛ̄ϥϫⲓ: conjuntivo, e ele tomasse, recebesse (Azevedo p. 169 / PDF 215). ⲙ̣̄ⲡⲉϥⲕⲁⲣ⳿|ⲡⲟⲥ: o seu fruto (Abbott-Smith p. 231 / PDF 245).",
+   "portugues": "para que trabalhassem nela e ele tomasse o seu fruto"
+  },
+  {
+   "numero": "4",
+   "original": "ⲡⲟⲥ ⲛ̄ⲧⲟⲟⲧⲟⲩ ⲁϥϫⲟⲟⲩ ⲙ̄ⲡⲉϥϩⲙϩ︤ⲁ︥︤ⲗ︥ ϫⲉ",
+   "analise": "ⲛ̄ⲧⲟⲟⲧⲟⲩ: da mão deles, deles (Azevedo p. 62 / PDF 108). ⲁϥϫⲟⲟⲩ: perfeito, enviou (Azevedo p. 173 / PDF 219). ⲙ̄ⲡⲉϥϩⲙϩ︤ⲁ︥︤ⲗ︥: o seu servo (Azevedo p. 146 / PDF 192). ϫⲉ|ⲕⲁⲁⲥ: para.",
+   "portugues": "das mãos deles. Enviou o seu servo para"
+  },
+  {
+   "numero": "5",
+   "original": "ⲕⲁⲁⲥ ⲉⲛⲟⲩⲟⲉⲓⲉ ⲛⲁϯ ⲛⲁϥ⳿ ⲙ̄ⲡⲕⲁⲣⲡⲟⲥ ⲙ̄",
+   "analise": "ⲕⲁⲁⲥ: que (Azevedo p. 168 / PDF 214). ⲉⲛⲟⲩⲟⲉⲓⲉ ⲛⲁϯ ⲛⲁϥ⳿: futuro, os lavradores (Azevedo p. 115 / PDF 161) dessem (Azevedo p. 102 / PDF 148) a ele. ⲙ̄ⲡⲕⲁⲣⲡⲟⲥ: o fruto (Abbott-Smith p. 231 / PDF 245). ⲙ̄|-: de.",
+   "portugues": "que os lavradores lhe dessem o fruto"
+  },
+  {
+   "numero": "6",
+   "original": "ⲡⲙⲁ ⲛ̄ⲉⲗⲟⲟⲗⲉ ⲁⲩⲉⲙⲁϩⲧⲉ ⲙ̄ⲡⲉϥϩⲙ̄ϩ︤ⲁ︥︤ⲗ︥",
+   "analise": "ⲡⲙⲁ ⲛ̄ⲉⲗⲟⲟⲗⲉ: a vinha (Azevedo p. 18 / PDF 64). ⲁⲩⲉⲙⲁϩⲧⲉ: perfeito, agarraram (Azevedo p. 3 / PDF 49). ⲙ̄ⲡⲉϥϩⲙ̄ϩ︤ⲁ︥︤ⲗ︥|: o seu servo (Azevedo p. 146 / PDF 192).",
+   "portugues": "da vinha. Agarraram o seu servo,"
+  },
+  {
+   "numero": "7",
+   "original": "ⲁⲩϩⲓⲟⲩⲉ ⲉⲣⲟϥ⳿ ⲛⲉⲕⲉⲕⲟⲩⲉⲓ ⲡⲉ ⲛ̄ⲥⲉ⳿ⲙⲟⲟⲩⲧϥ⳿",
+   "analise": "ⲁⲩϩⲓⲟⲩⲉ ⲉⲣⲟϥ⳿: perfeito, bateram (Azevedo p. 155 / PDF 201) nele. ⲛⲉⲕⲉⲕⲟⲩⲉⲓ ⲡⲉ: pretérito, era ainda um pouco (Azevedo p. 36 / PDF 82); Layton, i.e. ⲉⲛⲉ ⲕⲉⲕⲟⲩⲉⲓ ⲡⲉ. ⲛ̄ⲥⲉ⳿ⲙⲟⲟⲩⲧϥ⳿|: conjuntivo, e o matassem (Azevedo p. 55 / PDF 101).",
+   "portugues": "bateram nele; mais um pouco, e o matariam."
+  },
+  {
+   "numero": "8",
+   "original": "ⲁⲡϩⲙϩ︤ⲁ︥︤ⲗ︥ ⲃⲱⲕ⳿ ⲁϥϫⲟⲟⲥ ⲉⲡⲉϥϫⲟⲉⲓⲥ ⲡⲉ",
+   "analise": "ⲁⲡϩⲙϩ︤ⲁ︥︤ⲗ︥ ⲃⲱⲕ⳿: perfeito, o servo (Azevedo p. 146 / PDF 192) foi (Azevedo p. 13 / PDF 59). ⲁϥϫⲟⲟⲥ: perfeito, disse-o (Azevedo p. 174 / PDF 220), com pronome e sem fala depois. ⲉⲡⲉϥϫⲟⲉⲓⲥ: ao seu senhor (Azevedo p. 172 / PDF 218). ⲡⲉ|ϫⲉ-: disse.",
+   "portugues": "O servo foi, disse-o ao seu senhor. Disse"
+  },
+  {
+   "numero": "9",
+   "original": "ϫⲉⲡⲉϥϫⲟⲉⲓⲥ ϫⲉⲙⲉϣⲁⲕ⳿ ⲙ̣̄ⲡⲉϥ⳿ⲥⲟⲩⲱ",
+   "analise": "ⲡⲉϥϫⲟⲉⲓⲥ: o seu senhor (Azevedo p. 172 / PDF 218). ϫⲉⲙⲉϣⲁⲕ⳿: abre a fala; talvez (Azevedo p. 48 / PDF 94). ⲙ̣̄ⲡⲉϥ⳿ⲥⲟⲩⲱ|ⲛⲟⲩ: perfeito negativo, ele não os conheceu (Azevedo p. 91 / PDF 137) (nota T45-N04).",
+   "portugues": "o seu senhor: Talvez ele não os tenha conhecido [?]."
+  },
+  {
+   "numero": "10",
+   "original": "ⲛⲟⲩ ⲁϥϫⲟⲟⲩ ⲛ̄ⲕⲉϩⲙϩ︤ⲁ︥︤ⲗ︥ ⲁⲛⲟⲩⲟⲉⲓⲉ ϩⲓ",
+   "analise": "ⲁϥϫⲟⲟⲩ: perfeito, enviou (Azevedo p. 173 / PDF 219). ⲛ̄ⲕⲉϩⲙϩ︤ⲁ︥︤ⲗ︥: outro (Azevedo p. 32 / PDF 78) servo (Azevedo p. 146 / PDF 192). ⲁⲛⲟⲩⲟⲉⲓⲉ ϩⲓ|ⲟⲩⲉ: perfeito, os lavradores (Azevedo p. 115 / PDF 161) bateram (Azevedo p. 155 / PDF 201).",
+   "portugues": "Enviou outro servo; os lavradores bateram"
+  },
+  {
+   "numero": "11",
+   "original": "ⲟⲩⲉ ⲉⲡⲕⲉⲟⲩⲁ ⲧⲟⲧⲉ ⲁⲡϫⲟⲉⲓⲥ ϫⲟⲟⲩ ⲙ̄",
+   "analise": "ⲉⲡⲕⲉⲟⲩⲁ: no outro (Azevedo p. 32 / PDF 78). ⲧⲟⲧⲉ: grego τότε, então (Abbott-Smith p. 448 / PDF 462). ⲁⲡϫⲟⲉⲓⲥ ϫⲟⲟⲩ: perfeito, o senhor (Azevedo p. 172 / PDF 218) enviou (Azevedo p. 173 / PDF 219). ⲙ̄|-: objeto.",
+   "portugues": "no outro. Então o senhor enviou"
+  },
+  {
+   "numero": "12",
+   "original": "ⲡⲉϥϣⲏⲣⲉ ⲡⲉϫⲁϥ⳿ ϫⲉⲙⲉϣⲁⲕ⳿ ⲥⲉⲛⲁϣⲓⲡⲉ",
+   "analise": "ⲡⲉϥϣⲏⲣⲉ: o seu filho (Azevedo p. 132 / PDF 178). ⲡⲉϫⲁϥ⳿: disse. ϫⲉⲙⲉϣⲁⲕ⳿: abre a fala; talvez (Azevedo p. 48 / PDF 94). ⲥⲉⲛⲁϣⲓⲡⲉ|: futuro, se envergonharão (Azevedo p. 133 / PDF 179).",
+   "portugues": "o seu filho. Disse: Talvez se envergonhem"
+  },
+  {
+   "numero": "13",
+   "original": "ϩⲏⲧϥ⳿ ⲙ̄ⲡⲁϣⲏⲣⲉ ⲁⲛ⳿ⲟⲩⲟⲉⲓⲉ ⲉⲧⲙ̄ⲙⲁⲩ ⲉⲡⲉⲓ",
+   "analise": "ϩⲏⲧϥ⳿ ⲙ̄ⲡⲁϣⲏⲣⲉ: diante dele (Azevedo p. 150 / PDF 196), do meu filho (Azevedo p. 132 / PDF 178). ⲁⲛ⳿ⲟⲩⲟⲉⲓⲉ ⲉⲧⲙ̄ⲙⲁⲩ: perfeito, aqueles lavradores (Azevedo p. 115 / PDF 161). ⲉⲡⲉⲓ|: grego ἐπεί, visto que (Abbott-Smith p. 165 / PDF 179).",
+   "portugues": "diante do meu filho. Aqueles lavradores, visto que"
+  },
+  {
+   "numero": "14",
+   "original": "ⲥⲉⲥⲟⲟⲩⲛ ϫⲉⲛ̄ⲧⲟϥ ⲡⲉ ⲡⲉⲕⲗⲏⲣⲟⲛⲟⲙⲟⲥ",
+   "analise": "ⲥⲉⲥⲟⲟⲩⲛ: presente, sabem (Azevedo p. 91 / PDF 137). ϫⲉⲛ̄ⲧⲟϥ ⲡⲉ: que ele é. ⲡⲉⲕⲗⲏⲣⲟⲛⲟⲙⲟⲥ|: o herdeiro, grego κληρονόμος (Abbott-Smith p. 249 / PDF 263).",
+   "portugues": "sabem que ele é o herdeiro"
+  },
+  {
+   "numero": "15",
+   "original": "ⲙ̄ⲡⲙⲁ ⲛ̄ⲉⲗⲟⲟⲗⲉ ⲁⲩϭⲟⲡϥ⳿ ⲁⲩⲙⲟⲟⲩⲧϥ⳿",
+   "analise": "ⲙ̄ⲡⲙⲁ ⲛ̄ⲉⲗⲟⲟⲗⲉ: da vinha (Azevedo p. 18 / PDF 64). ⲁⲩϭⲟⲡϥ⳿: perfeito, prenderam-no (Azevedo p. 184 / PDF 230). ⲁⲩⲙⲟⲟⲩⲧϥ⳿|: perfeito, mataram-no (Azevedo p. 55 / PDF 101).",
+   "portugues": "da vinha, prenderam-no, mataram-no."
+  },
+  {
+   "numero": "16",
+   "ditos": [
+    "66"
+   ],
+   "original": "ⲡⲉⲧⲉⲩⲙ̄ⲙⲁⲁϫⲉ ⲙ̄ⲙⲟϥ̂ ⲙⲁⲣⲉϥⲥⲱⲧⲙ̄ ⲡⲉ",
+   "analise": "ⲡⲉⲧⲉⲩⲙ̄ⲙⲁⲁϫⲉ ⲙ̄ⲙⲟϥ̂: aquele a quem há ouvido (Azevedo p. 44 / PDF 90). ⲙⲁⲣⲉϥⲥⲱⲧⲙ̄: optativo, que ouça (Azevedo p. 95 / PDF 141). ⲡⲉ|ϫⲉ-: disse.",
+   "portugues": "Aquele que tem ouvidos, que ouça. (66) Disse"
+  },
+  {
+   "numero": "17",
+   "original": "ϫⲉⲓ︤ⲥ︥ ϫⲉⲙⲁⲧⲥⲉⲃⲟⲉⲓ ⲉⲡⲱⲛⲉ ⲡⲁⲉⲓ ⲛ̄ⲧⲁⲩ",
+   "analise": "ⲓ︤ⲥ︥: Iesous (Abbott-Smith p. 215 / PDF 229). ϫⲉⲙⲁⲧⲥⲉⲃⲟⲉⲓ: abre a fala; imperativo, ensinai-me, mostrai-me (Azevedo p. 106 / PDF 152). ⲉⲡⲱⲛⲉ: a pedra (Azevedo p. 125 / PDF 171). ⲡⲁⲉⲓ ⲛ̄ⲧⲁⲩ|-: esta que eles, perfeito relativo.",
+   "portugues": "Iesous: Mostrai-me a pedra, esta que"
+  },
+  {
+   "numero": "18",
+   "original": "ⲥⲧⲟϥ̂ ⲉⲃⲟⲗ⳿ ⲛ̄ϭⲓⲛⲉⲧ⳿ⲕⲱⲧ⳿ ⲛ̄ⲧⲟϥ ⲡⲉ ⲡ",
+   "analise": "ⲥⲧⲟϥ̂ ⲉⲃⲟⲗ⳿: rejeitar, mandar de volta (Azevedo p. 106 / PDF 152). ⲛ̄ϭⲓⲛⲉⲧ⳿ⲕⲱⲧ⳿: os que edificam (Azevedo p. 38 / PDF 84), sujeito posposto (Azevedo p. 65 / PDF 111). ⲛ̄ⲧⲟϥ ⲡⲉ: ela é. ⲡ|-: a.",
+   "portugues": "rejeitaram os que edificam; ela é a"
+  },
+  {
+   "numero": "19",
+   "ditos": [
+    "67"
+   ],
+   "original": "ⲱⲱⲛⲉ ⲛ̄ⲕⲱϩ ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉⲡⲉⲧⲥⲟⲟⲩⲛ ⲙ̄ⲡⲧⲏⲣϥ⳿",
+   "analise": "ⲱⲱⲛⲉ ⲛ̄ⲕⲱϩ: pedra (Azevedo p. 125 / PDF 171) de canto, de ângulo (Azevedo p. 35 / PDF 81). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ϫⲉⲡⲉⲧⲥⲟⲟⲩⲛ: abre a fala; aquele que conhece (Azevedo p. 91 / PDF 137). ⲙ̄ⲡⲧⲏⲣϥ⳿|: o Todo (Azevedo p. 102 / PDF 148).",
+   "portugues": "pedra de canto. (67) Disse Iesous: Aquele que conhece o Todo,"
+  },
+  {
+   "numero": "20",
+   "original": "ⲉϥⲣ̄ϭⲣⲱϩ ⲟⲩⲁⲁϥ ⟨ϥ⟩ⲣ̄ϭⲣⲱϩ ⲙ̄ⲡⲙⲁ ⲧⲏⲣϥ⳿",
+   "analise": "ⲉϥⲣ̄ϭⲣⲱϩ: circunstancial, tendo falta (Azevedo p. 183 / PDF 229). ⲟⲩⲁⲁϥ: ele só, ele mesmo (Azevedo p. 113 / PDF 159). ⟨ϥ⟩ⲣ̄ϭⲣⲱϩ: presente, ele tem falta (Azevedo p. 183 / PDF 229), com o pronome acrescentado por editor. ⲙ̄ⲡⲙⲁ ⲧⲏⲣϥ⳿|: do lugar (Azevedo p. 44 / PDF 90) todo (Azevedo p. 102 / PDF 148).",
+   "portugues": "tendo ele mesmo falta, tem falta do lugar todo."
+  },
+  {
+   "numero": "21",
+   "ditos": [
+    "68"
+   ],
+   "original": "ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉⲛⲧⲱⲧⲛ ϩⲙⲙⲁⲕⲁⲣⲓⲟⲥ ϩⲟⲧⲁ(ⲛ)",
+   "analise": "ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ϫⲉⲛⲧⲱⲧⲛ: abre a fala; vós. ϩⲙⲙⲁⲕⲁⲣⲓⲟⲥ: bem-aventurados (Abbott-Smith p. 275 / PDF 289), sem verbo ser. ϩⲟⲧⲁ(ⲛ)|: grego ὅταν, quando (Azevedo p. 159 / PDF 205).",
+   "portugues": "(68) Disse Iesous: Bem-aventurados [sois] vós quando"
+  },
+  {
+   "numero": "22",
+   "original": "ⲉⲩϣⲁⲛⲙⲉⲥⲧⲉⲧⲏⲩⲧⲛ̄ ⲛ̄ⲥⲉⲣ̄ⲇⲓⲱⲕⲉ ⲙ̄",
+   "analise": "ⲉⲩϣⲁⲛⲙⲉⲥⲧⲉⲧⲏⲩⲧⲛ̄: condicional, odiarem (Azevedo p. 52 / PDF 98) a vós (Azevedo p. 102 / PDF 148). ⲛ̄ⲥⲉⲣ̄ⲇⲓⲱⲕⲉ ⲙ̄|ⲙⲱⲧⲛ̄: conjuntivo, e vos perseguirem, grego διώκω (Abbott-Smith p. 119 / PDF 133), com ⲣ̄ auxiliar (Layton, introdução, item 7, p. 10 / PDF 15).",
+   "portugues": "vos odiarem e vos perseguirem;"
+  },
+  {
+   "numero": "23",
+   "original": "ⲙⲱⲧⲛ̄ ⲁⲩⲱ ⲥⲉⲛⲁϩⲉ ⲁⲛ ⲉⲧⲟⲡⲟⲥ ϩⲙ̄ⲡⲙⲁ",
+   "analise": "ⲁⲩⲱ: e. ⲥⲉⲛⲁϩⲉ ⲁⲛ: futuro negativo, não acharão (Azevedo p. 149 / PDF 195). ⲉⲧⲟⲡⲟⲥ: lugar (Abbott-Smith p. 448 / PDF 462). ϩⲙ̄ⲡⲙⲁ|: no lugar (Azevedo p. 44 / PDF 90).",
+   "portugues": "e não acharão lugar no lugar"
+  },
+  {
+   "numero": "24",
+   "ditos": [
+    "69"
+   ],
+   "original": "ⲉⲛⲧⲁⲩⲇⲓⲱⲕⲉ ⲙ̄ⲙⲱⲧⲛ̄ ϩⲣⲁⲓ̈ ⲛ̄ϩⲏⲧϥ̅ ⲡⲉϫⲉ",
+   "analise": "ⲉⲛⲧⲁⲩⲇⲓⲱⲕⲉ ⲙ̄ⲙⲱⲧⲛ̄: perfeito relativo, em que vos perseguiram (Abbott-Smith p. 119 / PDF 133). ϩⲣⲁⲓ̈ ⲛ̄ϩⲏⲧϥ̅: dentro dele (Azevedo p. 160 / PDF 206); retoma lugar e cai. ⲡⲉϫⲉ|-: disse.",
+   "portugues": "em que vos perseguiram [?]. (69) Disse"
+  },
+  {
+   "numero": "25",
+   "original": "ⲓ︤ⲥ︥ ϩⲙ̄ⲙⲁⲕⲁⲣⲓⲟⲥ ⲛⲉ ⲛⲁⲉⲓ ⲛ̄ⲧⲁⲩⲇⲓⲱⲕⲉ",
+   "analise": "ⲓ︤ⲥ︥: Iesous (Abbott-Smith p. 215 / PDF 229). ϩⲙ̄ⲙⲁⲕⲁⲣⲓⲟⲥ ⲛⲉ: bem-aventurados são (Abbott-Smith p. 275 / PDF 289). ⲛⲁⲉⲓ ⲛ̄ⲧⲁⲩⲇⲓⲱⲕⲉ| ⲙ̄ⲙⲟⲟⲩ: estes que perseguiram (Abbott-Smith p. 119 / PDF 133).",
+   "portugues": "Iesous: Bem-aventurados são estes a quem perseguiram"
+  },
+  {
+   "numero": "26",
+   "original": "ⲙ̄ⲙⲟⲟⲩ ϩⲣⲁⲓ̈ ϩⲙ̄ⲡⲟⲩϩⲏⲧ ⲛⲉⲧⲙ̄ⲙⲁⲩ⳿",
+   "analise": "ⲙ̄ⲙⲟⲟⲩ: a eles. ϩⲣⲁⲓ̈ ϩⲙ̄ⲡⲟⲩϩⲏⲧ: dentro do coração deles (Azevedo p. 151 / PDF 197); Layton, i.e. ⲡⲉⲩϩⲏⲧ. ⲛⲉⲧⲙ̄ⲙⲁⲩ⳿|: aqueles.",
+   "portugues": "no coração deles; aqueles [são]"
+  },
+  {
+   "numero": "27",
+   "original": "ⲛⲉⲛⲧⲁϩⲥⲟⲩⲱⲛⲡⲉⲓⲱⲧ⳿ ϩⲛ̄ⲟⲩⲙⲉ ϩⲙ̄",
+   "analise": "ⲛⲉⲛⲧⲁϩⲥⲟⲩⲱⲛⲡⲉⲓⲱⲧ⳿: perfeito relativo, os que conheceram (Azevedo p. 91 / PDF 137) o pai (Azevedo p. 28 / PDF 74); Pai, com maiúscula (F119). ϩⲛ̄ⲟⲩⲙⲉ: em verdade (Azevedo p. 46 / PDF 92). ϩⲙ̄|-: artigo plural de bem-aventurados.",
+   "portugues": "os que conheceram o Pai em verdade."
+  },
+  {
+   "numero": "28",
+   "original": "ⲙⲁⲕⲁⲣⲓⲟⲥ ⲛⲉⲧϩⲕⲁⲉⲓⲧ⳿ ϣⲓⲛⲁ ⲉⲩⲛⲁ",
+   "analise": "ⲙⲁⲕⲁⲣⲓⲟⲥ: bem-aventurados (Abbott-Smith p. 275 / PDF 289), sem verbo ser. ⲛⲉⲧϩⲕⲁⲉⲓⲧ⳿: os que têm fome, estativo de ϩⲕⲟ (Azevedo p. 155 / PDF 201). ϣⲓⲛⲁ ⲉⲩⲛⲁ|-: grego ἵνα, para que eles.",
+   "portugues": "Bem-aventurados os que têm fome, para que"
+  },
+  {
+   "numero": "29",
+   "ditos": [
+    "70"
+   ],
+   "original": "ⲧⲥⲓⲟ ⲛ̄ⲑϩⲏ ⲙ̄ⲡⲉⲧⲟⲩⲱϣ ⲡⲉϫⲉⲓ︤ⲥ︥ ϩⲟ",
+   "analise": "ⲧⲥⲓⲟ: saciar (Azevedo p. 106 / PDF 152). ⲛ̄ⲑϩⲏ: o ventre (Azevedo p. 150 / PDF 196); Layton, i.e. ⲛ̄ⲑⲏ. ⲙ̄ⲡⲉⲧⲟⲩⲱϣ: daquele que quer (Azevedo p. 119 / PDF 165). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ϩⲟ|ⲧⲁⲛ: quando.",
+   "portugues": "saciem o ventre daquele que quer. (70) Disse Iesous:"
+  },
+  {
+   "numero": "30",
+   "original": "ⲧⲁⲛ ⲉⲧⲉⲧⲛ̄ϣⲁϫⲡⲉⲡⲏ ϩⲛ̄ⲧⲏⲩⲧⲛ̄ ⲡⲁⲓ̈",
+   "analise": "ϩⲟ|ⲧⲁⲛ ⲉⲧⲉⲧⲛ̄ϣⲁϫⲡⲉⲡⲏ: grego ὅταν, quando (Azevedo p. 159 / PDF 205); condicional, gerardes (Azevedo p. 173 / PDF 219) aquilo (Azevedo p. 72 / PDF 118). ϩⲛ̄ⲧⲏⲩⲧⲛ̄: em vós (Azevedo p. 102 / PDF 148). ⲡⲁⲓ̈|: isto.",
+   "portugues": "Quando gerardes aquilo em vós, isto"
+  },
+  {
+   "numero": "31",
+   "original": "ⲉⲧⲉⲩⲛ̄ⲧⲏⲧⲛ︤ϥ̅ ϥⲛⲁⲧⲟⲩϫⲉⲧⲏⲩⲧⲛ̄ ⲉϣⲱ",
+   "analise": "ⲉⲧⲉⲩⲛ̄ⲧⲏⲧⲛ︤ϥ̅: que vós tendes (Azevedo p. 115 / PDF 161). ϥⲛⲁⲧⲟⲩϫⲉⲧⲏⲩⲧⲛ̄: futuro, salvará (Azevedo p. 107 / PDF 153) a vós (Azevedo p. 102 / PDF 148). ⲉϣⲱ|ⲡⲉ: se.",
+   "portugues": "que tendes vos salvará; se"
+  },
+  {
+   "numero": "32",
+   "original_recebido": "ⲡⲉ ⲙⲛ̄ⲧⲛ̄ ⲡⲏ ϩⲛ̄ⲧ[ⲏ]ⲩⲧⲛ ⲡⲁⲉⲓ ⲉⲧⲉ",
+   "original": "ⲡⲉ ⲙⲛ̄ⲧⲏⲧⲛ̄ ⲡⲏ ϩⲛ̄ⲧ[ⲏ]ⲩⲧⲛ ⲡⲁⲉⲓ ⲉⲧⲉ",
+   "analise": "ⲡⲉ: fim de se. ⲙⲛ̄ⲧⲏⲧⲛ̄ ⲡⲏ: não tendes (Azevedo p. 115 / PDF 161) aquilo (Azevedo p. 72 / PDF 118). ϩⲛ̄ⲧ[ⲏ]ⲩⲧⲛ: em vós (Azevedo p. 102 / PDF 148). ⲡⲁⲉⲓ ⲉⲧⲉ|: isto que.",
+   "portugues": "não tendes aquilo em vós, isto que"
+  },
+  {
+   "numero": "33",
+   "original_recebido": "ⲙⲛ̄ⲧⲛ︤ϥ̅ ϩⲛ̄ⲧⲏⲛⲉ ϥ̣[ⲛⲁⲙ]ⲟ̣ⲩ̣ⲧ̣⳿ⲧⲏⲛⲉ",
+   "original": "ⲙⲛ̄ⲧⲏⲧⲛ︤ϥ ϩⲛ̄ⲧⲏⲛⲉ ϥ̣[ⲛⲁⲙ]ⲟ̣ⲩ̣ⲧ̣⳿ⲧⲏⲛⲉ",
+   "analise": "ⲙⲛ̄ⲧⲏⲧⲛ︤ϥ: que vós não tendes (Azevedo p. 115 / PDF 161). ϩⲛ̄ⲧⲏⲛⲉ: em vós, outra forma de ⲧⲏⲩⲧⲛ̄. ϥ̣[ⲛⲁⲙ]ⲟ̣ⲩ̣ⲧ̣⳿ⲧⲏⲛⲉ|: futuro, matará (Azevedo p. 55 / PDF 101) a vós, com letras restauradas por editor.",
+   "portugues": "não tendes em vós vos [ma]tará."
+  },
+  {
+   "numero": "34",
+   "ditos": [
+    "71"
+   ],
+   "original": "ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉϯⲛⲁϣⲟⲣ[ϣⲣ ⲙⲡⲉⲉ]ⲓ̣ⲏ̣ⲉⲓ",
+   "analise": "ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ϫⲉϯⲛⲁϣⲟⲣ[ϣⲣ: abre a fala; futuro, destruirei, derrubarei (Azevedo p. 137 / PDF 183). ⲙⲡⲉⲉ]ⲓ̣ⲏ̣ⲉⲓ|: esta casa (Azevedo p. 24 / PDF 70), com esta restaurado por editor.",
+   "portugues": "(71) Disse Iesous: Destrui[rei esta] casa,"
+  },
+  {
+   "numero": "35",
+   "original": "ⲁⲩⲱ ⲙⲛ̄ⲗⲁⲁⲩ ⲛⲁϣⲕⲟⲧϥ . [........]",
+   "analise": "ⲁⲩⲱ: e. ⲙⲛ̄ⲗⲁⲁⲩ: não há ninguém (Azevedo p. 40 / PDF 86). ⲛⲁϣⲕⲟⲧϥ: futuro com ϣ, poderá edificá-la (Azevedo p. 38 / PDF 84). [........]: lacuna do códice.",
+   "portugues": "e ninguém poderá edificá-la [...]."
+  }
+ ],
+ "diferencas_layton": [
+  "45,32: Dilley ⲙⲛ̄ⲧⲛ̄; Layton ⲙⲛ̄ⲧⲏⲧⲛ̄. Conferido na imagem; o copta mostrado é o de Layton.",
+  "45,33: Dilley ⲙⲛ̄ⲧⲛ︤ϥ̅; Layton ⲙⲛ̄ⲧⲏⲧⲛ︤ϥ. Conferido na imagem; o copta mostrado é o de Layton.",
+  "45,35: Dilley marca oito pontos de lacuna; Layton calcula de seis letras e meia a oito, com um vestígio que só pode ser de ⲅ, ⲏ, ⲓ, ⲕ, ⲙ, ⲛ ou ⲡ.",
+  "45,21: Layton põe traços em ⲛ̄ⲧⲱⲧⲛ̄ e ϩⲙ̄ⲙⲁⲕⲁⲣⲓⲟⲥ, que faltam em Dilley.",
+  "Em várias linhas, diferença só de sinal: o ⲛ final escrito por traço e apóstrofos."
+ ],
+ "fecho_diferencas": "Nenhuma muda o sentido. Em 45,32 e 45,33 fica a letra de Layton (F121); nas outras, o texto de Dilley.",
+ "notas": [
+  {
+   "id": "T45-N01",
+   "linhas": "45,1-2",
+   "texto": "Um homem bondoso. Restam ⲭⲣⲏ no começo e ⲥ no fim. Dilley e Layton restauram ⲭⲣⲏ[ⲥⲧⲟ]ⲥ, bom, bondoso (Abbott-Smith p. 484 / PDF 498), palavra diferente do ἀγαθός de 40,34. Observação da conferência: por espaço caberia também ⲭⲣⲏ[ⲥⲧⲏ]ⲥ, χρήστης, credor, palavra que o léxico Liddell-Scott-Jones registra; fica a restauração dos dois editores."
+  },
+  {
+   "id": "T45-N02",
+   "linhas": "45,2-7",
+   "texto": "Uma vinha. À letra, um lugar de uvas. Lavradores é ⲟⲩⲟⲉⲓⲉ (Azevedo p. 115-116 / PDF 161-162). O português põe ele em 45,3 para mostrar que quem toma o fruto é o dono. Das mãos deles é a preposição da mão, deles."
+  },
+  {
+   "id": "T45-N03",
+   "linhas": "45,6-7",
+   "texto": "Mais um pouco, e o matariam. O copta diz era ainda um pouco, e o matassem. Agarrar é ⲁⲙⲁϩⲧⲉ (Azevedo p. 3 / PDF 49); prender, em 45,15, é ϭⲱⲡⲉ (p. 184 / PDF 230)."
+  },
+  {
+   "id": "T45-N04",
+   "linhas": "45,8-10",
+   "texto": "Talvez ele não os tenha conhecido [?]. O códice tem ⲙ̄ⲡⲉϥⲥⲟⲩⲱⲛⲟⲩ, ele não os conheceu: o servo não teria reconhecido os lavradores. Layton marca como corrompido e manda corrigir, com Guillaumont, que hesita, para ⲙ̄ⲡⲟⲩⲥⲟⲩⲱⲛϥ, eles não o conheceram, que combina melhor com a história. A tradução segue o códice, e a dúvida está em REVISAO-PENDENTE.md."
+  },
+  {
+   "id": "T45-N05",
+   "linhas": "45,11-15",
+   "texto": "O senhor enviou o seu filho. ϫⲟⲉⲓⲥ é dono e senhor; o português fica com senhor em todo o dito. Envergonhar-se diante de alguém é ter respeito por ele; o verbo é o de 39,31. O copta diz sabem, no presente, dentro da narração, e a tradução guarda o tempo."
+  },
+  {
+   "id": "T45-N06",
+   "linhas": "45,16-17",
+   "texto": "Mostrai-me a pedra. O verbo é ⲧⲥⲁⲃⲟ, ensinar, mostrar, o de 38,4. A forma do imperativo não diz se é mostra-me ou mostrai-me; os discípulos são muitos, e fica o plural."
+  },
+  {
+   "id": "T45-N07",
+   "linhas": "45,18-19",
+   "texto": "Pedra de canto. ⲕⲱϩ é canto, ângulo (Azevedo p. 35 / PDF 81). O copta não diz se é a pedra do alicerce ou a do alto."
+  },
+  {
+   "id": "T45-N08",
+   "linhas": "45,19-20",
+   "texto": "Tendo ele mesmo falta. ⲟⲩⲁⲁϥ é ele só, ele mesmo (Azevedo p. 113 / PDF 159). Pode ser tendo falta de si mesmo, sem conhecer a si, ou tendo falta ele sozinho. Ter falta é a expressão de 44,7. O segundo pronome, ele, falta no códice, e Layton o acrescenta; Emmel divide as letras de outro modo: tendo falta de um, teve falta do lugar todo. O lugar todo guarda a palavra lugar; pode valer por tudo."
+  },
+  {
+   "id": "T45-N09",
+   "linhas": "45,21-24",
+   "texto": "E não acharão lugar no lugar em que vos perseguiram [?]. O copta tem duas palavras para lugar, a grega τόπος e a copta ⲙⲁ, e o português só uma. O sentido não é claro. Layton registra duas explicações: seria corrupção de achareis um lugar onde não sereis perseguidos (Guillaumont), ou não se achará lugar onde não fostes perseguidos (Quecke). A tradução segue o códice, e a dúvida está em REVISAO-PENDENTE.md."
+  },
+  {
+   "id": "T45-N10",
+   "linhas": "45,24-27",
+   "texto": "A quem perseguiram no coração deles. No coração deles pode ser o lugar em que foram perseguidos, por dentro, ou o coração de quem perseguiu. O sujeito eles é indefinido: vale por foram perseguidos. Aqueles são os que conheceram: o copta não tem o verbo ser, e por isso [são]."
+  },
+  {
+   "id": "T45-N11",
+   "linhas": "45,27-29",
+   "texto": "Para que saciem o ventre daquele que quer. O códice tem ⲑϩⲏ, o ventre, com um ϩ a mais. Layton registra a correção de Guillaumont, com outra terminação: para que se encha o ventre deles com o que querem. O sujeito de saciem pode ser indefinido: seja saciado o ventre daquele que quer."
+  },
+  {
+   "id": "T45-N12",
+   "linhas": "45,29-33",
+   "texto": "Aquilo e isto. ⲡⲏ é aquele, aquilo (Azevedo p. 72 / PDF 118), a mesma palavra de 43,14; o texto não diz o que é. Gerar é ϫⲡⲟ, que é também adquirir. As letras do meio de 45,33 estão em lacuna."
+  },
+  {
+   "id": "T45-N13",
+   "linhas": "45,34-35",
+   "texto": "Esta casa. Só restam as letras finais de casa; [esta] é restauração de Leipoldt, que Layton aceita com hesitação. Depois de edificá-la há uma lacuna de seis a oito letras, com um resto de letra; o aparato de Layton não registra proposta para completá-la. ⲕⲱⲧ é edificar, o verbo de 45,18."
+  }
+ ],
+ "termos_novos": [
+  "ⲭⲣⲏⲥⲧⲟⲥ, bondoso",
+  "ⲙⲁ ⲛ̄ⲉⲗⲟⲟⲗⲉ, vinha",
+  "ⲟⲩⲟⲉⲓⲉ, lavrador",
+  "ⲁⲙⲁϩⲧⲉ; ϭⲱⲡⲉ, agarrar; prender",
+  "ϩⲓⲟⲩⲉ, bater",
+  "ⲙⲉϣⲁⲕ, talvez",
+  "ⲕⲗⲏⲣⲟⲛⲟⲙⲟⲥ, herdeiro",
+  "ⲧⲥ̄ⲧⲟ ⲉⲃⲟⲗ, rejeitar",
+  "ⲱⲛⲉ ⲛ̄ⲕⲱϩ, pedra de canto",
+  "ⲇⲓⲱⲕⲉ, perseguir",
+  "ϩⲕⲟ, ter fome",
+  "ⲧⲥ̄ⲓⲟ, saciar",
+  "ⲡⲏ, aquele; aquilo",
+  "ⲧⲟⲩϫⲟ, salvar",
+  "ϣⲟⲣϣⲣ̄, destruir"
+ ]
+}

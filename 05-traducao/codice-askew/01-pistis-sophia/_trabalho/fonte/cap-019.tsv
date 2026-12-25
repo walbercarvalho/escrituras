@@ -1,0 +1,173 @@
+frase	grupo	forma	lema	classe	lingua
+1	1	Ⲍ	ⲍ	PUNCT	
+1	2	ⲁ	ⲁ	APST	
+1	2	ⲥ	ⲛⲧⲟⲥ	PPERS	
+1	2	ϣⲱⲡⲉ	ϣⲱⲡⲉ	V	
+1	3	ϭⲉ	ϭⲉ	PTC	
+1	4	ⲛ̅ⲧⲉⲣⲉ	ⲛⲧⲉⲣⲉ	APREC	
+1	4	ⲙⲁⲣⲓⲁ	ⲙⲁⲣⲓⲁ	NPROP	Hebrew
+1	5	ⲟⲩⲱ	ⲟⲩⲱ	V	
+1	6	ⲉ	ⲉⲣⲉ	CCIRC	
+1	6	ⲥ	ⲛⲧⲟⲥ	PPERS	
+1	6	ϫⲱ	ϫⲱ	V	
+1	7	ⲛ̅	ⲛ	PREP	
+1	7	ⲛⲉⲓ̈	ⲡⲉⲓ	PDEM	
+1	7	ϣⲁϫⲉ	ϣⲁϫⲉ	N	
+1	8	.	.	PUNCT	
+1	9	ⲡⲉϫⲁ	ⲡⲉϫⲉ	VBD	
+1	9	ϥ	ⲛⲧⲟϥ	PPERS	
+1	10	ϫⲉ	ϫⲉ	CONJ	
+1	10	ⲉⲩⲅⲉ	ⲉⲩⲅⲉ	ADV	Greek
+1	11	ⲙⲁⲣⲓⲁ	ⲙⲁⲣⲓⲁ	NPROP	Hebrew
+1	12	·	·	PUNCT	
+1	13	ϫⲉ	ϫⲉ	CONJ	
+1	13	ⲛ̅ⲧⲉ	ⲛⲧⲉ	ACONJ	
+1	13	ⲟⲩ	ⲟⲩ	ART	
+1	13	ⲙⲁⲕⲁⲣⲓⲟⲥ	ⲙⲁⲕⲁⲣⲓⲟⲥ	N	Greek
+1	14	ⲛ̅ⲧⲟ	ⲛⲧⲟ	PPERI	
+1	15	ⲡⲁⲣⲁ	ⲡⲁⲣⲁ	PREP	Greek
+1	15	ⲥϩⲓⲙⲉ	ⲥϩⲓⲙⲉ	N	
+1	16	ⲛⲓⲙ	ⲛⲓⲙ	PINT	
+1	17	ⲉⲧ	ⲉⲧⲉⲣⲉ	CREL	
+1	17	ϩⲓϫⲙ̅	ϩⲓϫⲛ	PREP	
+1	17	ⲡ	ⲡ	ART	
+1	17	ⲕⲁϩ	ⲕⲁϩ	N	
+1	18	·	·	PUNCT	
+1	19	ϫⲉ	ϫⲉ	CONJ	
+1	19	ⲛ̅ⲧⲟ	ⲛⲧⲟ	PPERI	
+1	20	ⲧ	ⲧⲉ	COP	
+1	20	ⲉⲧ	ⲉⲧⲉⲣⲉ	CREL	
+1	20	ⲛⲁ	ⲛⲁ	FUT	
+1	20	ϣⲱⲡⲉ	ϣⲱⲡⲉ	V	
+1	21	ⲙ̅	ⲛ	PREP	
+1	21	ⲡⲗⲏⲣⲱⲙⲁ	ⲡⲗⲏⲣⲱⲙⲁ	N	Greek
+1	22	ⲛ̅ⲧⲉ	ⲛⲧⲉ	PREP	
+1	22	ⲛⲓ	ⲡⲓ	PDEM	
+1	22	ⲡⲗⲏⲣⲱⲙⲁ	ⲡⲗⲏⲣⲱⲙⲁ	N	Greek
+1	23	ⲧⲏⲣ	ⲧⲏⲣ	IMOD	
+1	23	ⲟⲩ	ⲛⲧⲟⲟⲩ	PPERO	
+1	24	·	·	PUNCT	
+1	25	ⲁⲩⲱ	ⲁⲩⲱ	CONJ	
+1	26	ⲛ̅	ⲡ	ART	
+1	26	ϫⲱⲕ	ϫⲱⲕ	N	
+1	27	ⲛ̅ⲧⲉ	ⲛⲧⲉ	PREP	
+1	27	ⲛⲓ	ⲡⲓ	PDEM	
+1	27	ϫⲱⲕ	ϫⲱⲕ	N	
+1	28	ⲧⲏⲣ	ⲧⲏⲣ	IMOD	
+1	28	ⲟⲩ	ⲛⲧⲟⲟⲩ	PPERO	
+1	29	·	·	PUNCT	
+2	1	Ⲍ	ⲍ	PUNCT	
+2	2	ⲛ̅ⲧⲉⲣⲉ	ⲛⲧⲉⲣⲉ	APREC	
+2	2	ⲙⲁⲣⲓⲁ	ⲙⲁⲣⲓⲁ	NPROP	Hebrew
+2	3	ⲇⲉ	ⲇⲉ	PTC	Greek
+2	4	ⲥⲱⲧⲙ̅	ⲥⲱⲧⲙ	V	
+2	5	ⲉ	ⲉ	PREP	
+2	5	ⲡ	ⲡ	ART	
+2	5	ⲥⲱⲧⲏⲣ	ⲥⲱⲧⲏⲣ	N	Greek
+2	6	ⲉ	ⲉⲣⲉ	CCIRC	
+2	6	ϥ	ⲛⲧⲟϥ	PPERS	
+2	6	ϫⲱ	ϫⲱ	V	
+2	7	ⲛ̅	ⲛ	PREP	
+2	7	ⲛⲉⲓ̈	ⲡⲉⲓ	PDEM	
+2	7	ϣⲁϫⲉ	ϣⲁϫⲉ	N	
+2	8	.	.	PUNCT	
+3	1	ⲁ	ⲁ	APST	
+3	1	ⲥ	ⲛⲧⲟⲥ	PPERS	
+3	1	ⲧⲉⲗⲏⲗ	ⲧⲉⲗⲏⲗ	V	
+3	2	ⲙ̅ⲙⲟ	ⲛ	PREP	
+3	2	ⲥ	ⲛⲧⲟⲥ	PPERO	
+3	3	ⲉⲙⲁϣⲟ	ⲉⲙⲁϣⲟ	ADV	
+3	4	ⲁⲩⲱ	ⲁⲩⲱ	CONJ	
+3	5	ⲁ	ⲁ	APST	
+3	5	ⲥ	ⲛⲧⲟⲥ	PPERS	
+3	5	ⲉⲓ̅	ⲉⲓ	V	
+3	6	ⲉ	ⲉ	PREP	
+3	6	ⲑ	ⲡ	ART	
+3	6	ⲏ	ϩⲏ	N	
+3	7	ⲛ̅	ⲛ	PREP	
+3	7	ⲓ̅ⲥ̅	ⲓⲏⲥⲟⲩⲥ	NPROP	Hebrew
+3	8	ⲁ	ⲁ	APST	
+3	8	ⲥ	ⲛⲧⲟⲥ	PPERS	
+3	8	ⲡⲁϩⲧ	ⲡⲱϩⲧ	V	
+3	8	ⲥ̅	ⲛⲧⲟⲥ	PPERO	
+3	9	ⲙ̅	ⲛ	PREP	
+3	9	ⲡⲉϥ	ⲡⲉϥ	PPOS	
+3	9	ⲙ̅ⲧⲟ	ⲙⲧⲟ	N	
+3	10	ⲉⲃⲟⲗ	ⲉⲃⲟⲗ	ADV	
+3	11	.	.	PUNCT	
+4	1	ⲁ	ⲁ	APST	
+4	1	ⲥ	ⲛⲧⲟⲥ	PPERS	
+4	1	ⲟⲩⲱϣⲧ̅	ⲟⲩⲱϣⲧ	V	
+4	2	ⲛ̅	ⲛ	PREP	
+4	2	ⲛⲉϥ	ⲡⲉϥ	PPOS	
+4	2	ⲟⲩⲉⲣⲏⲧⲉ	ⲟⲩⲉⲣⲏⲧⲉ	N	
+4	3	·	·	PUNCT	
+5	1	ⲡⲉϫⲁ	ⲡⲉϫⲉ	VBD	
+5	1	ⲥ	ⲛⲧⲟⲥ	PPERS	
+5	2	ⲛⲁ	ⲛⲁ	PREP	
+5	2	ϥ	ⲛⲧⲟϥ	PPERO	
+5	3	ϫⲉ	ϫⲉ	CONJ	
+5	3	ⲡⲁ	ⲡⲁ	PPOS	
+5	3	ϫⲟⲉⲓⲥ	ϫⲟⲉⲓⲥ	N	
+5	4	.	.	PUNCT	
+6	1	ⲥⲱⲧⲙ̅	ⲥⲱⲧⲙ	V	
+6	2	ⲉⲣⲟ	ⲉ	PREP	
+6	2	ⲓ̈	ⲁⲛⲟⲕ	PPERO	
+6	3	ⲧⲁ	ⲛⲧⲉ_ⲁⲛⲟⲕ	ACONJ_PPERS	
+6	3	ϫⲛⲟⲩ	ϫⲛⲟⲩ	V	
+6	3	ⲕ	ⲛⲧⲟⲕ	PPERO	
+6	4	ⲉ	ⲉ	PREP	
+6	4	ⲡⲉⲓ̈	ⲡⲉⲓ	PDEM	
+6	4	ϣⲁϫⲉ	ϣⲁϫⲉ	N	
+6	5	·	·	PUNCT	
+6	6	ⲉ	ⲉⲣⲉ	CFOC	
+6	6	ⲙⲡⲁⲧ	ⲙⲡⲁⲧⲉ	ANY	
+6	6	ⲕ̅	ⲛⲧⲟⲕ	PPERS	
+6	6	ϣⲁϫⲉ	ϣⲁϫⲉ	V	
+6	7	ⲛⲙ̅ⲙⲁ	ⲙⲛ	PREP	
+6	7	ⲛ	ⲁⲛⲟⲛ	PPERO	
+6	8	ⲉ	ⲉ	PREP	
+6	8	ⲛ	ⲡ	ART	
+6	8	ⲧⲟⲡⲟⲥ	ⲧⲟⲡⲟⲥ	N	Greek
+6	9	ⲉⲛⲧ	ⲉⲧⲉⲣⲉ	CREL	
+6	9	ⲁ	ⲁ	APST	
+6	9	ⲕ	ⲛⲧⲟⲕ	PPERS	
+6	9	ⲃⲱⲕ	ⲃⲱⲕ	V	
+6	10	ⲉⲣⲟ	ⲉ	PREP	
+6	10	ⲟⲩ	ⲛⲧⲟⲟⲩ	PPERO	
+6	11	·	·	PUNCT	
+7	1	Ⲍ	ⲍ	PUNCT	
+7	2	ⲁ	ⲁ	APST	
+7	2	ϥ	ⲛⲧⲟϥ	PPERS	
+7	2	ⲟⲩⲱϣⲃ̅	ⲟⲩⲱϣⲃ	V	
+7	3	ⲛ̅ϭⲓ	ⲛϭⲓ	PTC	
+7	3	ⲓ̅ⲥ̅	ⲓⲏⲥⲟⲩⲥ	NPROP	Hebrew
+7	4	ⲡⲉϫⲁ	ⲡⲉϫⲉ	VBD	
+7	4	ϥ	ⲛⲧⲟϥ	PPERS	
+7	5	ⲙ̅	ⲛ	PREP	
+7	5	ⲙⲁⲣⲓϩⲁⲙ	ⲙⲁⲣⲓϩⲁⲙ	NPROP	Hebrew
+7	6	{AQ55}		QUEBRA	
+7	7	ϫⲉ	ϫⲉ	CONJ	
+7	7	ϣⲁϫⲉ	ϣⲁϫⲉ	V	
+7	8	ϩⲛ̅	ϩⲛ	PREP	
+7	8	ⲟⲩ	ⲟⲩ	ART	
+7	8	ⲡⲁⲣϩⲏⲥⲓⲁ	ⲡⲁⲣϩⲏⲥⲓⲁ	N	Greek
+7	9	·	·	PUNCT	
+7	10	ⲁⲩⲱ	ⲁⲩⲱ	CONJ	
+7	11	ⲙ̅ⲡⲣ̅	ⲙⲡⲣ	NEG	
+7	11	ⲣ̅ϩⲟⲧⲉ	ⲣϩⲟⲧⲉ	V	
+7	12	.	.	PUNCT	
+7	13	ϩⲱⲃ	ϩⲱⲃ	N	
+7	14	ⲛⲓⲙ	ⲛⲓⲙ	PINT	
+7	15	ⲉⲣⲉ	ⲉⲣⲉ	CCIRC	
+7	15	ϣⲓⲛⲉ	ϣⲓⲛⲉ	V	
+7	16	ⲛ̅ⲥⲱ	ⲛⲥⲁ	PREP	
+7	16	ⲟⲩ	ⲛⲧⲟⲟⲩ	PPERO	
+7	17	.	.	PUNCT	
+7	18	ϯ	ⲁⲛⲟⲕ	PPERS	
+7	18	ⲛⲁ	ⲛⲁ	FUT	
+7	18	ϭⲟⲗⲡ	ϭⲱⲗⲡ	V	
+7	18	ⲟⲩ	ⲛⲧⲟⲟⲩ	PPERO	
+7	19	ⲛⲉ	ⲛⲉⲣⲉ	CPRET	
+7	20	ⲉⲃⲟⲗ	ⲉⲃⲟⲗ	ADV	
+7	21	.	.	PUNCT	

@@ -1,0 +1,10 @@
+{
+ "material": "Pistis Sophia",
+ "testemunho": "Códice Askew (Londres, British Library, Add MS 5114)",
+ "livro": "Pistis Sophia (nome tradicional do tratado), Livro I. O manuscrito não põe título no começo do Livro I; a divisão em capítulos é dos editores.",
+ "trecho": "capítulo 6, frases 6:1 a 6:13 (numeração da fonte digital). Em Schmidt: p. 8, l. 8, a p. 9, l. 22. Páginas do códice ⲏ a ⲓ; pelo impresso ampliado, a segunda coluna de ⲏ começa dentro de 6:1 (depois de ⲧⲁ em ⲧⲁⲣⲛ̅ⲉϣⲁϩⲉⲣⲁⲧⲛ̅; Schmidt p. 8, l. 10), a página ⲑ dentro de 6:6 (depois de ϫⲉ; p. 8, l. 22), a segunda coluna de ⲑ dentro de 6:11 (depois de ⲙ̅ⲙⲱⲧⲛ̅; p. 9, l. 9) e a página ⲓ dentro de 6:13 (depois de ⲉⲓ̈ϩⲙⲟⲟⲥ; p. 9, l. 21); as marcas de coluna da fonte digital são aproximadas. A frase 6:13 continua no capítulo 7.",
+ "fonte": "01-fontes/copta-outros/coptic-scriptorium-pistis-sophia/ (Coptic Scriptorium, corpus pistis.sophia 6.2.0, CC-BY 4.0; texto do Marcion Project sobre a edição de Petermann, 1851; F114), arquivo do capítulo 6. Extração: _trabalho/extrair.py, 13 frases; 204 palavras como a fonte as escreve e 23 sinais de pontuação (493 unidades na análise morfológica da fonte).",
+ "conferencia": "Schmidt e MacDermot, Pistis Sophia (Brill, Nag Hammadi Studies 9), copta de Schmidt p. 8 e 9 / PDF 36 e 38, lido em imagem, palavra por palavra, com o aparato; linhas das diferenças ampliadas a 400 dpi (F37). Traduções de apoio, só depois do português pronto: a inglesa antiga embutida na fonte digital e a de MacDermot (PDF 37 e 39). Dicionários abertos em imagem: Azevedo (página impressa = PDF menos 46); Strong pela camada de texto; léxico Liddell-Scott-Jones (03-dicionarios/lsj-perseus/; F120), citado com o número do arquivo e o identificador do verbete. Gramática: Steindorff, Koptische Grammatik, 2ª edição, 1904 (F123), aberta em imagem; página impressa = PDF menos 26.",
+ "data": "24/12/2026",
+ "estado": "rascunho conferido contra o impresso e relido por leitor independente; sem marca [?]; aprovação de Walber pendente."
+}

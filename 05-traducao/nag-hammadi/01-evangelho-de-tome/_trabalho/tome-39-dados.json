@@ -1,0 +1,363 @@
+{
+ "material": "Evangelho de Tomé",
+ "testemunho": "Nag Hammadi, Códice II, tratado 2 (NHC II,2)",
+ "coluna": "39",
+ "pagina": "39",
+ "linhas_codice": "39,1-34",
+ "ditos": "fim do 29 e 30 a 36, e começo do 37 (o dito 37 começa em 39,27 e termina em 40,2)",
+ "fonte": "01-fontes/copta-nag-hammadi/coptic-scriptorium-tome/thomas_gospel.xml (Paul Dilley, Coptic Scriptorium 6.2.0, CC-BY 4.0; F112).",
+ "conferencia": "Layton, em Nag Hammadi Codex II,2-7, vol. I (Brill), p. 66 e 68 / PDF 71 e 73 (copta de 39,1-34 e aparato); introdução, p. 10-13 / PDF 15-18. Fragmentos gregos, na edição de Attridge do mesmo volume: P. Oxy. 1, ditos 30 a 33 (p. 119-121 / PDF 124-126); P. Oxy. 655, coluna i, ditos 36 e 37 (p. 121-122 / PDF 126-127).",
+ "data": "24/12/2026",
+ "estado": "rascunho conferido, aprovado por Walber (F132), com as propostas do leitor independente já conferidas na fonte",
+ "linhas": [
+  {
+   "numero": "1",
+   "original": "ⲙ̄ⲡⲁⲉⲓ ϫⲉⲡⲱ[ⲥ] ⲁⲧⲉⲉⲓⲛⲟϭ ⲙ̄ⲙ︤ⲛ︥︤ⲧ︥ⲣⲙ̄ⲙⲁ",
+   "analise": "ⲙ̄ⲡⲁⲉⲓ: disto, objeto de maravilhar-se. ϫⲉⲡⲱ[ⲥ]: abre a fala; grego πῶς, como (Abbott-Smith p. 395 / PDF 409) (Azevedo p. 75 / PDF 121). ⲁⲧⲉⲉⲓⲛⲟϭ: perfeito com o sujeito, esta grande (Azevedo p. 61 / PDF 107). ⲙ̄ⲙ︤ⲛ︥︤ⲧ︥ⲣⲙ̄ⲙⲁ|ⲟ: riqueza (Azevedo p. 79 / PDF 125).",
+   "portugues": "disto: com[o] esta grande riqueza"
+  },
+  {
+   "numero": "2",
+   "ditos": [
+    "30"
+   ],
+   "original": "ⲟ ⲁⲥⲟⲩⲱϩ ϩⲛ̄ⲧⲉⲉⲓⲙ︤ⲛ︥︤ⲧ︥ϩⲏⲕⲉ ⲡⲉϫⲉⲓ︤ⲥ︥",
+   "analise": "ⲁⲥⲟⲩⲱϩ: perfeito, ela habitou (Azevedo p. 120 / PDF 166). ϩⲛ̄ⲧⲉⲉⲓⲙ︤ⲛ︥︤ⲧ︥ϩⲏⲕⲉ: nesta pobreza (Azevedo p. 155 / PDF 201), como em 33,4. ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous.",
+   "portugues": "habitou nesta pobreza. (30) Disse Iesous:"
+  },
+  {
+   "numero": "3",
+   "original": "ϫⲉⲡⲙⲁ ⲉⲩⲛ̄ϣⲟⲙⲧ ⲛⲛⲟⲩⲧⲉ ⲙ̄ⲙⲁⲩ ϩⲛ̄",
+   "analise": "ϫⲉⲡⲙⲁ: abre a fala; o lugar (Azevedo p. 44 / PDF 90), sem preposição. ⲉⲩⲛ̄ϣⲟⲙⲧ: em que há três (Azevedo p. 136 / PDF 182) (nota T39-N02). ⲛⲛⲟⲩⲧⲉ: deuses (Azevedo p. 63 / PDF 109). ⲙ̄ⲙⲁⲩ: ali, que retoma o lugar e cai. ϩⲛ̄|: artigo indefinido plural.",
+   "portugues": "[No] lugar em que há três deuses, são"
+  },
+  {
+   "numero": "4",
+   "original": "ⲛⲟⲩⲧⲉ ⲛⲉ ⲡⲙⲁ ⲉⲩⲛ̄ⲥⲛⲁⲩ ⲏ ⲟⲩⲁ ⲁⲛⲟⲕ⳿",
+   "analise": "ⲛⲟⲩⲧⲉ ⲛⲉ: deuses, são. ⲡⲙⲁ ⲉⲩⲛ̄ⲥⲛⲁⲩ: o lugar em que há dois (Azevedo p. 89 / PDF 135). ⲏ: grego ἤ, ou. ⲟⲩⲁ: um (Azevedo p. 113 / PDF 159). ⲁⲛⲟⲕ⳿: eu, realçado.",
+   "portugues": "deuses; [no] lugar em que há dois ou um, eu"
+  },
+  {
+   "numero": "5",
+   "ditos": [
+    "31"
+   ],
+   "original": "ϯϣⲟⲟⲡ⳿ ⲛⲙⲙⲁϥ · ⲡⲉϫⲉⲓ︤ⲥ︥ ⲙⲛ̄ⲡⲣⲟⲫⲏ",
+   "analise": "ϯϣⲟⲟⲡ⳿: presente do estativo, eu estou (Azevedo p. 140 / PDF 186). ⲛⲙⲙⲁϥ: com ele (Azevedo p. 50 / PDF 96). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ⲙⲛ̄ⲡⲣⲟⲫⲏ|ⲧⲏⲥ: não há (Azevedo p. 50 / PDF 96) profeta (Azevedo p. 74 / PDF 120) (Abbott-Smith p. 390 / PDF 404).",
+   "portugues": "estou com ele. (31) Disse Iesous: Não há profeta"
+  },
+  {
+   "numero": "6",
+   "original": "ⲧⲏⲥ ϣⲏⲡ · ϩⲙ̄ⲡⲉϥϯⲙⲉ ⲙⲁⲣⲉⲥⲟⲉⲓⲛ ⲣ̄ⲑⲉ",
+   "analise": "ϣⲏⲡ: estativo de ϣⲱⲡ, receber, aceitar (Azevedo p. 140 / PDF 186). ϩⲙ̄ⲡⲉϥϯⲙⲉ: na sua aldeia (Azevedo p. 103 / PDF 149). ⲙⲁⲣⲉⲥⲟⲉⲓⲛ: habitual negativo com médico, ⲥⲁⲉⲓⲛ (Azevedo p. 83 / PDF 129), sem artigo. ⲣ̄ⲑⲉ|ⲣⲁⲡⲉⲩⲉ: curar (Abbott-Smith p. 206 / PDF 220).",
+   "portugues": "aceito na sua aldeia; médico não cura"
+  },
+  {
+   "numero": "7",
+   "ditos": [
+    "32"
+   ],
+   "original": "ⲣⲁⲡⲉⲩⲉ ⲛ̄ⲛⲉⲧ⳿ⲥⲟⲟⲩⲛ ⲙ̄ⲙⲟϥ⳿ ⲡⲉϫⲉⲓ︤ⲥ︥",
+   "analise": "ⲛ̄ⲛⲉⲧ⳿ⲥⲟⲟⲩⲛ ⲙ̄ⲙⲟϥ⳿: os que o conhecem (Azevedo p. 91 / PDF 137). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous.",
+   "portugues": "os que o conhecem. (32) Disse Iesous:"
+  },
+  {
+   "numero": "8",
+   "original": "ϫⲉⲟⲩⲡⲟⲗⲓⲥ ⲉⲩⲕⲱⲧ ⲙ̄ⲙⲟⲥ ϩⲓϫⲛ̄ⲟⲩⲧⲟ",
+   "analise": "ϫⲉⲟⲩⲡⲟⲗⲓⲥ: abre a fala; uma cidade (Azevedo p. 74 / PDF 120) (Abbott-Smith p. 370 / PDF 384). ⲉⲩⲕⲱⲧ ⲙ̄ⲙⲟⲥ: circunstancial, edificando-a eles, com sujeito indefinido (Azevedo p. 38 / PDF 84). ϩⲓϫⲛ̄ⲟⲩⲧⲟ|ⲟⲩ: sobre (Azevedo p. 174 / PDF 220) um monte (Azevedo p. 105 / PDF 151).",
+   "portugues": "Uma cidade que edificam sobre um monte"
+  },
+  {
+   "numero": "9",
+   "original": "ⲟⲩ ⲉϥϫⲟⲥⲉ ⲉⲥⲧⲁϫⲣⲏⲩ ⲙⲛ̄ϭⲟⲙ ⲛ̄ⲥϩⲉ",
+   "analise": "ⲉϥϫⲟⲥⲉ: circunstancial do estativo de ϫⲓⲥⲉ, estar alto (Azevedo p. 170 / PDF 216), no masculino: o monte. ⲉⲥⲧⲁϫⲣⲏⲩ: circunstancial do estativo de ⲧⲁϫⲣⲟ, firmar (Azevedo p. 100 / PDF 146), no feminino: a cidade. ⲙⲛ̄ϭⲟⲙ ⲛ̄ⲥϩⲉ: não há poder (Azevedo p. 181 / PDF 227) que ela caia, conjuntivo (Azevedo p. 149 / PDF 195).",
+   "portugues": "alto, firmada, não é possível que caia"
+  },
+  {
+   "numero": "10",
+   "ditos": [
+    "33"
+   ],
+   "original": "ⲟⲩⲇⲉ ⲥⲛⲁϣϩⲱⲡ⳿ ⲁⲛ ⲡⲉϫⲉⲓ︤ⲥ︥ ⲡⲉⲧ⳿ⲕⲛⲁ",
+   "analise": "ⲟⲩⲇⲉ: grego οὐδέ, nem. ⲥⲛⲁϣϩⲱⲡ⳿ ⲁⲛ: futuro com ϣ, poder, ela não poderá ocultar-se (Azevedo p. 164 / PDF 210). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ⲡⲉⲧ⳿ⲕⲛⲁ|: o que tu, futuro.",
+   "portugues": "nem poderá ficar oculta. (33) Disse Iesous: O que"
+  },
+  {
+   "numero": "11",
+   "original": "ⲥⲱⲧⲙ̄ ⲉⲣⲟϥ ϩⲙ̄ⲡⲉⲕ⳿ⲙⲁⲁϫⲉ ϩⲙ̄ⲡⲕⲉⲙⲁ",
+   "analise": "ⲥⲱⲧⲙ̄ ⲉⲣⲟϥ: ouvir (Azevedo p. 95 / PDF 141), com o retomado e caído. ϩⲙ̄ⲡⲉⲕ⳿ⲙⲁⲁϫⲉ: no teu ouvido (Azevedo p. 44 / PDF 90). ϩⲙ̄ⲡⲕⲉⲙⲁ|ⲁϫⲉ: no outro (Azevedo p. 32 / PDF 78) (nota T39-N08).",
+   "portugues": "ouvires no teu ouvido, no outro"
+  },
+  {
+   "numero": "12",
+   "original": "ⲁϫⲉ ⲧⲁϣⲉⲟⲉⲓϣ⳿ ⲙ̄ⲙⲟϥ · ϩⲓϫⲛ̄ⲛⲉⲧⲛϫⲉ",
+   "analise": "ⲙⲁ|ⲁϫⲉ: ouvido (Azevedo p. 44 / PDF 90). ⲧⲁϣⲉⲟⲉⲓϣ⳿ ⲙ̄ⲙⲟϥ: imperativo, anunciar, proclamar (Azevedo p. 68 / PDF 114), a ele. ϩⲓϫⲛ̄ⲛⲉⲧⲛϫⲉ|ⲛⲉⲡⲱⲣ⳿: sobre (Azevedo p. 174 / PDF 220) os vossos.",
+   "portugues": "ouvido, proclama-o sobre os vossos"
+  },
+  {
+   "numero": "13",
+   "original": "ⲛⲉⲡⲱⲣ⳿ ⲙⲁⲣⲉⲗⲁⲁⲩ⳿ · ⲅⲁⲣ ϫⲉⲣⲉϩⲏⲃ︤ⲥ︥ ⲛ̄ϥ⳿",
+   "analise": "ϫⲉ|ⲛⲉⲡⲱⲣ⳿: telhado (Azevedo p. 169 / PDF 215). ⲙⲁⲣⲉⲗⲁⲁⲩ⳿ · ⲅⲁⲣ: habitual negativo, ninguém (Azevedo p. 40 / PDF 86), pois. ϫⲉⲣⲉϩⲏⲃ︤ⲥ︥: acender (Azevedo p. 169 / PDF 215) lâmpada (Azevedo p. 151 / PDF 197), sem artigo. ⲛ̄ϥ⳿|ⲕⲁⲁϥ: conjuntivo, e.",
+   "portugues": "telhados. Pois ninguém acende lâmpada e a"
+  },
+  {
+   "numero": "14",
+   "original": "ⲕⲁⲁϥ · ϩⲁⲙⲁⲁϫⲉ ⲟⲩⲇⲉ ⲙⲁϥⲕⲁⲁϥ · ϩⲙ̄ⲙⲁ",
+   "analise": "ⲕⲁⲁϥ: pôr (Azevedo p. 36 / PDF 82), com ϥ, a lâmpada. ϩⲁⲙⲁⲁϫⲉ: debaixo de alqueire, ⲙⲁⲁϫⲉ feminino, medida de secos (Azevedo p. 44 / PDF 90). ⲟⲩⲇⲉ: nem. ⲙⲁϥⲕⲁⲁϥ: habitual negativo, não a põe. ϩⲙ̄ⲙⲁ: em lugar (Azevedo p. 44 / PDF 90), sem artigo.",
+   "portugues": "põe debaixo de alqueire, nem a põe em lugar"
+  },
+  {
+   "numero": "15",
+   "original": "ⲉϥϩⲏⲡ⳿ · ⲁⲗⲗⲁ ⲉϣⲁⲣⲉϥⲕⲁⲁϥ⳿ ϩⲓϫⲛ̄ⲧⲗⲩ",
+   "analise": "ⲉϥϩⲏⲡ⳿: circunstancial do estativo de ϩⲱⲡ, estar oculto (Azevedo p. 164 / PDF 210). ⲁⲗⲗⲁ: mas. ⲉϣⲁⲣⲉϥⲕⲁⲁϥ⳿: habitual com ⲉ- na frente, ele a põe (nota T39-N09). ϩⲓϫⲛ̄ⲧⲗⲩ|ⲭⲛⲓⲁ: sobre (Azevedo p. 174 / PDF 220) o candelabro, grego λυχνία (Abbott-Smith p. 273 / PDF 287).",
+   "portugues": "oculto, mas a põe sobre o candelabro,"
+  },
+  {
+   "numero": "16",
+   "original": "ⲭⲛⲓⲁ ϫⲉⲕⲁⲁⲥ ⲟⲩⲟⲛ ⲛⲓⲙ⳿ ⲉⲧⲃⲏⲕ⳿ ⲉϩⲟⲩⲛ",
+   "analise": "ϫⲉⲕⲁⲁⲥ: para que (Azevedo p. 168 / PDF 214). ⲟⲩⲟⲛ ⲛⲓⲙ⳿: todo aquele (Azevedo p. 116 / PDF 162). ⲉⲧⲃⲏⲕ⳿ ⲉϩⲟⲩⲛ: que entra, estativo de ⲃⲱⲕ, ir (Azevedo p. 13 / PDF 59), para dentro (Azevedo p. 163 / PDF 209).",
+   "portugues": "para que todo aquele que entra"
+  },
+  {
+   "numero": "17",
+   "original": "ⲁⲩⲱ ⲉⲧⲛ̄ⲛⲏⲩ ⲉⲃⲟⲗ ⲉⲩⲛⲁⲛⲁⲩ ⲁⲡⲉϥⲟⲩ",
+   "analise": "ⲁⲩⲱ: e. ⲉⲧⲛ̄ⲛⲏⲩ ⲉⲃⲟⲗ: que sai, estativo de ⲉⲓ, vir (Azevedo p. 25 / PDF 71). ⲉⲩⲛⲁⲛⲁⲩ: futuro depois de para que, eles vejam (Azevedo p. 58 / PDF 104); o português põe o singular de todo aquele. ⲁⲡⲉϥⲟⲩ|ⲟⲉⲓⲛ: a sua luz, ⲁ por ⲉ (Layton, introdução, item 18, p. 11 / PDF 16).",
+   "portugues": "e que sai veja a sua"
+  },
+  {
+   "numero": "18",
+   "ditos": [
+    "34"
+   ],
+   "original": "ⲟⲉⲓⲛ ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉⲟⲩⲃⲗ︦ⲗⲉ ⲉϥϣⲁⲛ⳿ⲥⲱⲕ⳿",
+   "analise": "ⲟⲩ|ⲟⲉⲓⲛ: luz (Azevedo p. 116 / PDF 162). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ϫⲉⲟⲩⲃⲗ︦ⲗⲉ: abre a fala; um cego (Azevedo p. 12 / PDF 58). ⲉϥϣⲁⲛ⳿ⲥⲱⲕ⳿: condicional, se ele conduzir (Azevedo p. 94 / PDF 140).",
+   "portugues": "luz. (34) Disse Iesous: Um cego, se conduzir"
+  },
+  {
+   "numero": "19",
+   "original": "ϩⲏⲧϥ⳿ ⲛ̄ⲛⲟⲩⲃⲗ︦ⲗⲉ ϣⲁⲩϩⲉ ⲙ̄ⲡⲉⲥⲛⲁⲩ⳿ ·",
+   "analise": "ϩⲏⲧϥ⳿ ⲛ̄ⲛⲟⲩⲃⲗ︦ⲗⲉ: à frente dele (Azevedo p. 150 / PDF 196), de um cego; ⲥⲱⲕ ϩⲏⲧ= é conduzir, como em 32,20. ϣⲁⲩϩⲉ: habitual, caem (Azevedo p. 149 / PDF 195). ⲙ̄ⲡⲉⲥⲛⲁⲩ⳿: os dois (Azevedo p. 89 / PDF 135).",
+   "portugues": "um cego, caem os dois"
+  },
+  {
+   "numero": "20",
+   "ditos": [
+    "35"
+   ],
+   "original": "ⲉⲡⲉⲥⲏⲧ · ⲉⲩϩⲓⲉⲓⲧ⳿ · ⲡⲉϫⲉⲓ︤ⲥ︥ ⲙⲛ̄ϭⲟⲙ⳿",
+   "analise": "ⲉⲡⲉⲥⲏⲧ: para baixo (Azevedo p. 20 / PDF 66). ⲉⲩϩⲓⲉⲓⲧ⳿: a uma cova (Azevedo p. 153 / PDF 199). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ⲙⲛ̄ϭⲟⲙ⳿: não há poder, não é possível (Azevedo p. 181 / PDF 227).",
+   "portugues": "para baixo, numa cova. (35) Disse Iesous: Não é possível"
+  },
+  {
+   "numero": "21",
+   "original": "ⲛ̄ⲧⲉⲟⲩⲁ ⲃⲱⲕ⳿ ⲉϩⲟⲩⲛ ⲉⲡⲏⲉⲓ ⲙ̄ⲡϫⲱ",
+   "analise": "ⲛ̄ⲧⲉⲟⲩⲁ ⲃⲱⲕ⳿ ⲉϩⲟⲩⲛ: conjuntivo, que um (Azevedo p. 113 / PDF 159) vá (Azevedo p. 13 / PDF 59) para dentro (Azevedo p. 163 / PDF 209). ⲉⲡⲏⲉⲓ: na casa (Azevedo p. 24 / PDF 70). ⲙ̄ⲡϫⲱ|ⲱⲣⲉ: do forte.",
+   "portugues": "que alguém entre na casa do"
+  },
+  {
+   "numero": "22",
+   "original": "ⲱⲣⲉ ⲛ̄ϥϫⲓⲧϥ⳿ ⲛ̄ϫⲛⲁϩ ⲉⲓⲙⲏⲧⲓ ⲛ̄ϥⲙⲟⲩⲣ",
+   "analise": "ϫⲱ|ⲱⲣⲉ: forte (Azevedo p. 173 / PDF 219). ⲛ̄ϥϫⲓⲧϥ⳿: conjuntivo, e a tome (Azevedo p. 169 / PDF 215) (nota T39-N12). ⲛ̄ϫⲛⲁϩ: com força (Azevedo p. 171 / PDF 217). ⲉⲓⲙⲏⲧⲓ: grego εἰ μή τι, a não ser que (Azevedo p. 26 / PDF 72) (Abbott-Smith p. 130 / PDF 144). ⲛ̄ϥⲙⲟⲩⲣ: conjuntivo, amarre (Azevedo p. 55 / PDF 101).",
+   "portugues": "forte e a tome à força, a não ser que amarre"
+  },
+  {
+   "numero": "23",
+   "original": "ⲛ̄ⲛⲉϥϭⲓϫ⳿ ⲧⲟⲧⲉ ϥⲛⲁⲡⲱⲱⲛⲉ ⲉⲃⲟⲗ",
+   "analise": "ⲛ̄ⲛⲉϥϭⲓϫ⳿: as suas mãos (Azevedo p. 180 / PDF 226). ⲧⲟⲧⲉ: então (Abbott-Smith p. 448 / PDF 462). ϥⲛⲁⲡⲱⲱⲛⲉ ⲉⲃⲟⲗ: futuro de ⲡⲱⲱⲛⲉ, mudar, com ⲉⲃⲟⲗ remover (Azevedo p. 75 / PDF 121).",
+   "portugues": "as suas mãos; então removerá"
+  },
+  {
+   "numero": "24",
+   "ditos": [
+    "36"
+   ],
+   "original": "ⲙ̄ⲡⲉϥⲏⲉⲓ ⲡⲉϫⲉⲓ︤ⲥ︥ ⲙⲛ̄ϥⲓⲣⲟⲟⲩϣ ϫⲓ(ⲛ)",
+   "analise": "ⲙ̄ⲡⲉϥⲏⲉⲓ: a sua casa (Azevedo p. 24 / PDF 70), objeto. ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ⲙⲛ̄ϥⲓⲣⲟⲟⲩϣ: imperativo negativo, ⲙⲛ̄- por ⲙ̄ⲡⲣ̄- (Azevedo p. 53 / PDF 99), de ϥⲓ-ⲣⲟⲟⲩϣ, ter cuidado, preocupar-se (Azevedo p. 80 / PDF 126). ϫⲓ(ⲛ): desde (Azevedo p. 170 / PDF 216).",
+   "portugues": "a sua casa. (36) Disse Iesous: Não vos preocupeis desde"
+  },
+  {
+   "numero": "25",
+   "original": "ϩⲧⲟⲟⲩⲉ ϣⲁⲣⲟⲩϩⲉ ⲁⲩⲱ ϫⲓⲛϩⲓⲣⲟⲩϩⲉ",
+   "analise": "ϩⲧⲟⲟⲩⲉ: manhã (Azevedo p. 162 / PDF 208). ϣⲁⲣⲟⲩϩⲉ: até a tarde (Azevedo p. 81 / PDF 127). ⲁⲩⲱ: e. ϫⲓⲛϩⲓⲣⲟⲩϩⲉ: desde a tarde.",
+   "portugues": "a manhã até a tarde e desde a tarde"
+  },
+  {
+   "numero": "26",
+   "original": "ϣⲁϩⲧⲟⲟⲩⲉ ϫⲉⲟⲩ ⲡⲉ⟨ⲧ⟩ⲉⲧⲛⲁⲧⲁⲁϥ ϩⲓⲱⲧ⳿",
+   "analise": "ϣⲁϩⲧⲟⲟⲩⲉ: até a manhã (Azevedo p. 162 / PDF 208). ϫⲉⲟⲩ ⲡⲉ⟨ⲧ⟩ⲉⲧⲛⲁⲧⲁⲁϥ: [dizendo] que é o que poreis (Azevedo p. 102 / PDF 148); ⟨ⲧ⟩ é acréscimo de editor. ϩⲓⲱⲧ⳿|ⲧⲏⲩⲧⲛ̄: sobre vós, vestireis (Azevedo p. 152 / PDF 198).",
+   "portugues": "até a manhã com o que poreis sobre"
+  },
+  {
+   "numero": "27",
+   "ditos": [
+    "37"
+   ],
+   "original": "ⲧⲏⲩⲧⲛ̄ ⲡⲉϫⲉⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ ϫⲉⲁϣ ⲛ̄",
+   "analise": "ⲧⲏⲩⲧⲛ̄: vós (Azevedo p. 102 / PDF 148). ⲡⲉϫⲉⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ: disseram os seus discípulos (Abbott-Smith p. 275 / PDF 289). ϫⲉⲁϣ ⲛ̄|: abre a fala; em que.",
+   "portugues": "vós. (37) Disseram os seus discípulos: Em que"
+  },
+  {
+   "numero": "28",
+   "original": "ϩⲟⲟⲩ ⲉⲕⲛⲁⲟⲩⲱⲛϩ ⲉⲃⲟⲗ ⲛⲁⲛ ⲁⲩⲱ ⲁϣ",
+   "analise": "ϩⲟⲟⲩ: dia (Azevedo p. 159 / PDF 205). ⲉⲕⲛⲁⲟⲩⲱⲛϩ ⲉⲃⲟⲗ ⲛⲁⲛ: segundo futuro, te manifestarás (Azevedo p. 118 / PDF 164) a nós. ⲁⲩⲱ: e. ⲁϣ|: em que.",
+   "portugues": "dia te manifestarás a nós, e em que"
+  },
+  {
+   "numero": "29",
+   "original": "ⲛ̄ϩⲟⲟⲩ ⲉⲛⲁⲛⲁⲩ ⲉⲣⲟⲕ⳿ ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉϩⲟ",
+   "analise": "ⲛ̄ϩⲟⲟⲩ: dia (Azevedo p. 159 / PDF 205). ⲉⲛⲁⲛⲁⲩ ⲉⲣⲟⲕ⳿: segundo futuro, te veremos (Azevedo p. 58 / PDF 104). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ϩⲟ|ⲧⲁⲛ: quando (Azevedo p. 159 / PDF 205).",
+   "portugues": "dia te veremos? Disse Iesous: Quando"
+  },
+  {
+   "numero": "30",
+   "original": "ⲧⲁⲛ ⲉⲧⲉⲧⲛ̄ϣⲁⲕⲉⲕⲧⲏⲩⲧⲛ̄ ⲉϩⲏⲩ ⲙ̄ⲡⲉ",
+   "analise": "ⲉⲧⲉⲧⲛ̄ϣⲁⲕⲉⲕⲧⲏⲩⲧⲛ̄ ⲉϩⲏⲩ: condicional de ⲕⲱⲕ ⲁϩⲏⲩ, despir-se (Azevedo p. 37 / PDF 83), como em 37,4. ⲙ̄ⲡⲉ|ⲧⲛ̄: perfeito negativo; Layton, i.e. ⲉⲙⲡⲉⲧⲛ̄, sem que vós (nota T39-N15).",
+   "portugues": "vos despirdes sem vos terdes"
+  },
+  {
+   "numero": "31",
+   "original": "ⲧⲛ̄ϣⲓⲡⲉ ⲁⲩⲱ ⲛ̄ⲧⲉⲧⲛ̄ϥⲓ ⲛ̄ⲛⲉⲧⲛ̄ϣⲧⲏⲛ",
+   "analise": "ϣⲓⲡⲉ: envergonhar-se (Azevedo p. 133 / PDF 179). ⲁⲩⲱ: e. ⲛ̄ⲧⲉⲧⲛ̄ϥⲓ: conjuntivo de ϥⲓ, levar, tomar (Azevedo p. 144 / PDF 190). ⲛ̄ⲛⲉⲧⲛ̄ϣⲧⲏⲛ: as vossas vestes, túnicas (Azevedo p. 138 / PDF 184).",
+   "portugues": "envergonhado, e tomardes as vossas vestes"
+  },
+  {
+   "numero": "32",
+   "original": "ⲛ̄ⲧⲉⲧⲛ̄ⲕⲁⲁⲩ ϩⲁⲡⲉⲥⲏⲧ⳿ · ⲛ̄ⲛⲉⲧⲛ̄ⲟⲩⲉⲣⲏ",
+   "analise": "ⲛ̄ⲧⲉⲧⲛ̄ⲕⲁⲁⲩ: conjuntivo de ⲕⲱ, pôr (Azevedo p. 36 / PDF 82), com ⲟⲩ, as vestes. ϩⲁⲡⲉⲥⲏⲧ⳿ ⲛ̄: debaixo de, com ⲉⲥⲏⲧ, chão (Azevedo p. 20 / PDF 66). ⲛⲉⲧⲛ̄ⲟⲩⲉⲣⲏ|ⲧⲉ: os vossos.",
+   "portugues": "e as puserdes debaixo dos vossos"
+  },
+  {
+   "numero": "33",
+   "original": "ⲧⲉ ⲛ̄ⲑⲉ ⲛ̄ⲛⲓⲕⲟⲩⲉⲓ ⲛ̄ϣⲏⲣⲉ ϣⲏⲙ⳿ ⲛ̄ⲧⲉⲧ",
+   "analise": "ⲟⲩⲉⲣⲏ|ⲧⲉ: pés (Azevedo p. 114 / PDF 160). ⲛ̄ⲑⲉ: como (Azevedo p. 63 / PDF 109). ⲛ̄ⲛⲓⲕⲟⲩⲉⲓ ⲛ̄ϣⲏⲣⲉ ϣⲏⲙ⳿: as pequenas (Azevedo p. 36 / PDF 82) criancinhas (Azevedo p. 132 / PDF 178), como em 33,7. ⲛ̄ⲧⲉⲧ|ⲛ̄: conjuntivo, e.",
+   "portugues": "pés, como as pequenas criancinhas, e"
+  },
+  {
+   "numero": "34",
+   "original": "ⲛ̄ϫⲟⲡϫ︦ⲡ︦ · ⲙ̄ⲙⲟⲟⲩ ⲧⲟⲧ[ⲉ] [ⲧⲉⲧⲛ̄]ⲁⲛⲁⲩ",
+   "analise": "ϫⲟⲡϫ︦ⲡ︦ ⲙ̄ⲙⲟⲟⲩ: pisar [?] (nota T39-N16), com as vestes por objeto. ⲧⲟⲧ[ⲉ]: então (Abbott-Smith p. 448 / PDF 462). [ⲧⲉⲧⲛ̄]ⲁⲛⲁⲩ: futuro, vereis (Azevedo p. 58 / PDF 104), com o começo restaurado por editor.",
+   "portugues": "as pisardes [?], entã[o ver]eis"
+  }
+ ],
+ "diferencas_layton": [
+  "39,1: Dilley ⲡⲱ[ⲥ] ⲁⲧⲉⲉⲓ; Layton ⲡⲱⲥ ⲁⲧⲉⲉⲓ, com pontos sob ⲥ, ⲧ, ⲉ e ⲉ.",
+  "39,34: Dilley ⲧⲟⲧ[ⲉ] [ⲧⲉⲧⲛ̄]ⲁⲛⲁⲩ; Layton ⲧⲟⲧⲉ [ⲧⲉⲧ]ⲛⲁⲛⲁⲩ, com pontos sob ⲉ, ⲛ, ⲁ, ⲛ e ⲁ.",
+  "39,3 e 39,12: Layton ⲛ̄ⲛⲟⲩⲧⲉ e ⲛⲉⲧⲛ̄ϫⲉ, com traço sobre ⲛ, que falta em Dilley.",
+  "39,26: o acréscimo ⟨ⲧ⟩ é igual nos dois.",
+  "Quebra de linha, só de lugar: Layton ⲛ̄ⲧⲉ|ⲧⲛ̄ (33/34).",
+  "Em várias linhas, Layton tem apóstrofo onde Dilley põe o ponto ·."
+ ],
+ "fecho_diferencas": "Nenhuma muda o sentido. Fica o texto de Dilley.",
+ "notas": [
+  {
+   "id": "T39-N01",
+   "linhas": "38,34 a 39,2",
+   "texto": "Esta grande riqueza nesta pobreza. ⲟⲩⲱϩ é pôr e também habitar (Azevedo p. 120 / PDF 166). O texto não diz com outras palavras o que são a riqueza e a pobreza. O pronome ⲡⲁⲉⲓ, disto, anuncia a frase que começa com como. O ⲥ de ⲡⲱⲥ está danificado: Dilley o restaura, Layton o lê com ponto."
+  },
+  {
+   "id": "T39-N02",
+   "linhas": "39,3-5",
+   "texto": "Três deuses. O copta diz [no] lugar em que há três deuses, são deuses, frase que não se explica. O grego conservado diz outra coisa: [ὅπ]ου ἐὰν ὦσιν [τρ]ε[ῖς], ε[ἰσὶ]ν ἄθεοι, onde houver [três], são sem deus, com letras duvidosas em ἄθεοι, e a seguir [ὅ]που ε[ἷς] ἐστιν μόνος, onde um está só, [λ]έγω, digo, eu estou com el[e] (P. Oxy. 1, linhas 23 a 27; Attridge p. 119 / PDF 124). O grego fala de um só, e o copta de dois ou um. O grego continua com levanta a pedra e me acharás ali, fende o lenho, e eu estou ali, que no copta vem no dito 77. Deuses é aqui nome comum no plural, e não o nome de Deus. Layton anota que ⲉⲩⲛ̄ talvez seja ⲉⲧⲉⲩⲛ̄, em que há; a tradução entende assim."
+  },
+  {
+   "id": "T39-N03",
+   "linhas": "39,5",
+   "texto": "Com ele. O pronome é singular, embora a frase fale de dois ou um."
+  },
+  {
+   "id": "T39-N04",
+   "linhas": "39,5-7",
+   "texto": "Na sua aldeia. ϯⲙⲉ é aldeia, povoado (Azevedo p. 103 / PDF 149); o grego tem π(ατ)ρίδι, terra natal (P. Oxy. 1, linhas 30 a 35; Attridge p. 120 / PDF 125). Médico não cura guarda a falta de artigo do copta; o grego tem nem médico faz curas nos que o conhecem."
+  },
+  {
+   "id": "T39-N05",
+   "linhas": "39,8-10",
+   "texto": "A cidade no monte. Que edificam tem sujeito eles, indefinido, e equivale a edificada. Alto, no masculino, é do monte; firmada, no feminino, é da cidade. O grego tem ἐπ' ἄκρον [ὄ]ρους ὑψηλοῦ, no cume de um monte alto (P. Oxy. 1, linhas 36 a 41; Attridge p. 120 / PDF 125)."
+  },
+  {
+   "id": "T39-N06",
+   "linhas": "39,9 e 39,20",
+   "texto": "Não é possível. ⲙⲛ̄ϭⲟⲙ é, à letra, não há poder (Azevedo p. 181 / PDF 227). A mesma expressão volta em 41,13 e 41,14-15, com o mesmo português. Em 39,10 o copta usa outra forma, ϣ com o futuro, e o português muda para poderá."
+  },
+  {
+   "id": "T39-N07",
+   "linhas": "39,10-12",
+   "texto": "O que ouvires. O copta põe o objeto antes e o repete com o, e o português também, como em 35,22."
+  },
+  {
+   "id": "T39-N08",
+   "linhas": "39,11-12",
+   "texto": "No teu ouvido, no outro ouvido. O copta tem no teu ouvido, no outro ouvido, sem ligação entre as duas expressões. No outro ouvido pode ligar-se a ouvires ou a proclama-o. Layton anota que as palavras talvez devam ser suprimidas (Wilson, Haenchen), como repetição de copista. O grego conservado fala de um ouvido só: ἀκούεις [ε]ἰς τὸ ἓν ὠτίον σου, ouves no teu ouvido um, com letras duvidosas (P. Oxy. 1, linhas 41 e 42; Attridge p. 121 / PDF 126). Dilley mantém, e a tradução também. Proclama-o é imperativo sem marca de número: pode ser proclama-o, como ouvires, ou proclamai-o, como vossos telhados."
+  },
+  {
+   "id": "T39-N09",
+   "linhas": "39,13-17",
+   "texto": "Lâmpada, alqueire, candelabro. ⲙⲁⲁϫⲉ, em 39,14, tem as mesmas letras de ouvido, de 39,11-12, mas é outra palavra, feminina, uma medida para grãos e frutos (Azevedo p. 44 / PDF 90). Alqueire é o nome português de uma medida desse tipo. O jogo entre as duas palavras não passa para o português. Em a põe sobre o candelabro, o verbo é o habitual com ⲉ- na frente. O Steindorff registra essa forma em oração independente, com o sentido do habitual simples, e o exemplo dele é quase esta mesma frase, do Mateus copta 5,15 (§ 328, p. 154 / PDF 180)."
+  },
+  {
+   "id": "T39-N10",
+   "linhas": "39,16-17",
+   "texto": "Veja a sua luz. O copta tem o plural, eles vejam, com todo aquele por sujeito, e escreve a sua luz com ⲁ no lugar de ⲉ."
+  },
+  {
+   "id": "T39-N11",
+   "linhas": "39,18-20",
+   "texto": "O cego que conduz. Conduzir traduz ⲥⲱⲕ ϩⲏⲧ=, puxar à frente de, a mesma expressão de 32,20. Caem para baixo é repetição do copta."
+  },
+  {
+   "id": "T39-N12",
+   "linhas": "39,20-24",
+   "texto": "E a tome à força. O pronome ϥ é masculino, e casa e forte são masculinos em copta: pode ser tomar a casa ou dominar o forte. O português tem de escolher e entende a casa, a última coisa em que ele entra; a outra leitura é e o tome à força. Forte vem com artigo: o homem forte. Removerá a sua casa: ⲡⲱⲱⲛⲉ ⲉⲃⲟⲗ é remover, mudar de lugar (Azevedo p. 75 / PDF 121), com casa por objeto. O sentido parece ser levar o que está na casa; o texto não diz isso, e fica o literal."
+  },
+  {
+   "id": "T39-N13",
+   "linhas": "39,24-27",
+   "texto": "Não vos preocupeis. O que poreis sobre vós é o que vestireis. O grego do dito 36 é bem mais longo. Restam, entre lacunas, τί φά[γητε], o que comereis, τί ἐνδύ[ση]σθε, o que vestireis, e uma comparação com lírios que não cardam nem fiam, e depois τίς ἂν προσθ⟨εί⟩η ἐπὶ τὴν εἱλικίαν, quem acrescentaria à estatura, e ele vos dará a vossa veste (P. Oxy. 655, coluna i, linhas 1 a 17; Attridge p. 121-122 / PDF 126-127). Nada disso está no copta. Layton registra a hipótese de uma omissão acidental depois de até a manhã (Kasser). Com o que vem do verbo preocupar-se em português; o copta abre uma pergunta indireta, o que é que poreis."
+  },
+  {
+   "id": "T39-N14",
+   "linhas": "39,27-29",
+   "texto": "Em que dia te manifestarás. Manifestar-se é ⲟⲩⲱⲛϩ ⲉⲃⲟⲗ, como em 38,22. O grego do dito 37 tem disseram-lhe os seus discípulos, e só diz, sem o nome de Iesous (P. Oxy. 655, coluna i, linhas 17 a 23; Attridge p. 122 / PDF 127)."
+  },
+  {
+   "id": "T39-N15",
+   "linhas": "39,30-31",
+   "texto": "Sem vos terdes envergonhado. O códice escreve ⲙ̄ⲡⲉⲧⲛ̄ϣⲓⲡⲉ, que pode ser lido de dois modos: não vos envergonhastes, com o verbo, ou da vossa vergonha, com o nome, e então a frase seria quando vos despirdes da vossa vergonha. Layton entende ⲉⲙⲡⲉⲧⲛ̄ϣⲓⲡⲉ, sem que vos envergonheis, e o grego apoia o verbo: ὅταν ἐκδύσησθε καὶ μὴ αἰσχυνθῆτε, quando vos despirdes e não vos envergonhardes. A tradução segue o verbo."
+  },
+  {
+   "id": "T39-N16",
+   "linhas": "39,31-34",
+   "texto": "Pisardes [?]. O Azevedo remete ϫⲟⲡϫⲡ (p. 172 / PDF 218) a ϩϫⲟⲡϫⲡ, que traduz por sentir, apalpar (p. 166 / PDF 212); Dilley dá o mesmo lema. Esse sentido não se ajusta bem a vestes postas debaixo dos pés. O Takla, dicionário do boáirico usado só como apoio, dá para a forma correspondente ϫⲟⲙϫⲉⲙ tocar, apalpar (p. 166 do PDF), e para pisar traz outros verbos (p. 110, 159 e 161 do PDF). Pisar vem só do contexto, debaixo dos vossos pés. A dúvida está em REVISAO-PENDENTE.md."
+  },
+  {
+   "id": "T39-N17",
+   "linhas": "39,33",
+   "texto": "As pequenas criancinhas. ⲛⲓ-, artigo plural, aponta as criancinhas em geral, como em aquelas criancinhas que todos conhecem; o português põe só as."
+  },
+  {
+   "id": "T39-N18",
+   "linhas": "39,34",
+   "texto": "Então vereis. Faltam letras no fim da linha. Dilley restaura ⲧⲟⲧ[ⲉ] [ⲧⲉⲧⲛ̄]ⲁⲛⲁⲩ; Layton lê algumas dessas letras com pontos de dúvida e restaura [ⲧⲉⲧ]ⲛⲁⲛⲁⲩ. O sentido é o mesmo."
+  }
+ ],
+ "termos_novos": [
+  "ⲙⲛ̄ⲧⲣⲙ̄ⲙⲁⲟ, riqueza",
+  "ⲟⲩⲱϩ, habitar",
+  "ⲛⲟⲩⲧⲉ, deus",
+  "ⲡⲣⲟⲫⲏⲧⲏⲥ, profeta",
+  "ϯⲙⲉ; ⲡⲟⲗⲓⲥ, aldeia; cidade",
+  "ⲥⲁⲉⲓⲛ, médico",
+  "ⲧⲁϫⲣⲟ, firmar",
+  "ⲙⲛ̄ϭⲟⲙ, não é possível",
+  "ⲧⲁϣⲉⲟⲉⲓϣ, proclamar",
+  "ⲙⲁⲁϫⲉ, ouvido; alqueire",
+  "ϩⲏⲃⲥ; ⲗⲩⲭⲛⲓⲁ, lâmpada; candelabro",
+  "ⲥⲱⲕ ϩⲏⲧ=, conduzir",
+  "ϫⲱⲱⲣⲉ, forte",
+  "ⲡⲱⲱⲛⲉ, remover; mudar-se",
+  "ϥⲓ-ⲣⲟⲟⲩϣ, preocupar-se",
+  "ϣⲓⲡⲉ, envergonhar-se",
+  "ϣⲧⲏⲛ, veste",
+  "ϫⲟⲡϫⲡ, pisar [?]"
+ ]
+}

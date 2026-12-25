@@ -186,7 +186,7 @@ A coluna começa continuando II,26: sua alma é sujeito de rejeitou. ביסור�
 
 **N5 | III,4-9**
 
-Águas de purificação dá o sentido de מי נדה, literalmente águas de impureza: no contexto são águas usadas para remover a impureza, e a forma literal, usada antes, fazia entender que a água contamina (revisto em 25/12/2026, F112). Klein נדה, p. 405 / PDF 421. O texto condiciona a eficácia dos atos de purificação à conduta. Impuro, impuro foi mantido, assim como mares e rios. Não se adiciona um rito que o texto não especifica.
+Águas de purificação dá o sentido de מי נדה, literalmente águas de impureza: no contexto são águas usadas para remover a impureza, e a forma literal, usada antes, fazia entender que a água contamina (revisto em 25/12/2026, F139). Klein נדה, p. 405 / PDF 421. O texto condiciona a eficácia dos atos de purificação à conduta. Impuro, impuro foi mantido, assim como mares e rios. Não se adiciona um rito que o texto não especifica.
 
 **N6 | III,6**
 
@@ -230,7 +230,7 @@ A revisão separou não há [como] alterar de Em sua mão [estão] os juízos de
 
 **N16 | III,18-21**
 
-As duas ruchot são da verdade e da injustiça: רוחות, no fim de 18, liga-se a האמת והעול, no começo de 19. A redação anterior as igualava à verdade e à injustiça (revisto em 25/12/2026, F112). O apoio usa deceit para עול; conservou-se injustiça para não fundir עול com mentira. A luz tem morada (מעון) e a escuridão, fonte (מקור); não se uniformizaram as duas imagens. Príncipe de luzes conserva o plural אורים. Mensageiro verte מלאך, Klein p. 348 / PDF 364, cujo campo inclui mensageiro divino/anjo; o título não é substituído por um nome pessoal não escrito. עול, Klein p. 466 / PDF 482, registra injustiça; מעון, p. 365 / PDF 381, morada/habitação. A etimologia proposta de מעון não autoriza substituir morada por fonte.
+As duas ruchot são da verdade e da injustiça: רוחות, no fim de 18, liga-se a האמת והעול, no começo de 19. A redação anterior as igualava à verdade e à injustiça (revisto em 25/12/2026, F139). O apoio usa deceit para עול; conservou-se injustiça para não fundir עול com mentira. A luz tem morada (מעון) e a escuridão, fonte (מקור); não se uniformizaram as duas imagens. Príncipe de luzes conserva o plural אורים. Mensageiro verte מלאך, Klein p. 348 / PDF 364, cujo campo inclui mensageiro divino/anjo; o título não é substituído por um nome pessoal não escrito. עול, Klein p. 466 / PDF 482, registra injustiça; מעון, p. 365 / PDF 381, morada/habitação. A etimologia proposta de מעון não autoriza substituir morada por fonte.
 
 **N17 | III,22-25**
 

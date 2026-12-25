@@ -1441,13 +1441,293 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Inventário de dicionários e referências: usados por material, com arquivo, língua e conversão de página impressa para PDF, e os que estão na pasta sem uso (grego: Abbott-Smith, Strong; copta: Azevedo, Takla, índices Brill; hebraico: DCH IV, La Sor, Biblical Lexicology, Groom). Gravado no vault e na seção 12 do CATALOGO.md. As conversões vieram dos balanços e das notas; conferir no cabeçalho da imagem antes de citar (L069).
 - Decisões registradas: F109 (agentes em série) e F110 (documentação no vault).
 
-## 24/12/2026: exportação dos livros para o portal (F111)
+## 24/12/2026: Pistis Sophia, busca da edição digital, download e amostra (F114, F115)
+
+- Pedido de Walber: "sim, passe a Pistis Sophia como candidata em um novo chat". Ponto de partida: 01-fontes/copta-outros/Pistis Sophia.pdf (Schmidt e MacDermot, Brill, 1978, 826 páginas) tem o copta só em imagem; a camada de texto é o inglês.
+- Busca (F14). Achado: Coptic SCRIPTORIUM, corpus pistis.sophia, texto republicado do Projeto Marcion, que segue Petermann (1851); livros 1 a 4 e pós-escrito, saídico, CC-BY 4.0. Vistos e não propostos: o arquivo do próprio Projeto Marcion no SourceForge (mesmo texto, formato de banco de dados, licença não conferida); Petermann 1851 e Schmidt 1925 no Archive.org (676 e 510 imagens, leitura automática de caracteres não conferida). No Thesaurus Linguae Aegyptiae a busca não trouxe a Pistis Sophia; o site não foi aberto.
+- Decisão de Walber: "Pode baixar (Recomendado)" (F114). Baixados 28 arquivos TEI XML (7.293.480 bytes, tamanhos iguais aos do repositório) para 01-fontes/copta-outros/coptic-scriptorium-pistis-sophia/, do commit 6fb51458 do repositório CopticScriptorium/corpora. Origem, licença, SHA-256 de cada arquivo e limites em FONTE.md, na mesma pasta.
+- Medido por script: 148 capítulos (div1), 119.506 palavras, 55.792 grupos, 2.323 frases, 676.773 letras coptas, 715 marcas de quebra numeradas de AQ1 a AQ693, sem quebra de linha.
+- Amostra contra a imagem da Brill, duas páginas. Capítulo 1, frases 1 a 14, contra Schmidt p. 1, linhas 1 a 16 (página 2 da Brill, PDF 22): palavras todas presentes e na ordem; 1 diferença de letra (linha 4), 5 traços supralineares ausentes, 1 divisão de palavra. Capítulo 136, frases 1 a 9, contra Schmidt p. 353, linhas 1 a 25 (página 706 da Brill, PDF 726): 3 diferenças (o sinal da cruz ausente no verbo da linha 1, uma letra a menos na linha 2, dois ⲓ̈ⲁⲱ onde a Brill imprime três, linha 22). Detalhe em FONTE.md. Não verificado: se cada diferença vem de Petermann, do Marcion ou de emenda de Schmidt.
+- Achado da amostra: a marca AQ do corpus é a coluna do códice (AQ2 cai na coluna b da página 1 do manuscrito), posta no começo da frase e não no ponto exato. A página copta da Brill fica uma página do PDF antes da inglesa correspondente.
+- Decisão de Walber: "Traduzir agora" (F115); a recomendação do agente era esperar o Evangelho de Tomé. Segue o plano em etapas e a primeira unidade (capítulo 1), com parada para ajuste de estilo.
+- CATALOGO.md atualizado (seções 3.3, 4, 6 e lista de 01-fontes/copta-outros).
+- Pendências: escolher a unidade de trabalho dos lotes; conferir cada unidade contra a imagem (F37); alinhar os termos coptas com o glossário do Evangelho de Tomé, que outra sessão está traduzindo.
+
+## 24/12/2026: Evangelho de Tomé, escolha, fonte e página 32 (F111 a F113)
+
+- Pedido de Walber pela sessão principal: abrir um chat para escolher um livro de Nag Hammadi e traduzir. Os onze PDFs de 01-fontes/copta-nag-hammadi e os dicionários Azevedo e Takla têm 0 caracteres coptas na camada de texto (contagem por script). No Coptic Scriptorium, só o corpus thomas-gospel é de Nag Hammadi; para Filipe, Verdade e Apócrifo de João não se achou edição digital livre.
+- Escolha de Walber: Evangelho de Tomé (F111). Download autorizado (F112): thomas_gospel.xml, commit e624efd do repositório CopticScriptorium/corpora, SHA-256 1bf29e47...2149, com FONTE.md. O thomas_gospel.tt, baixado por engano, foi apagado. Unidade: a página do códice (F113).
+- Extração: _trabalho/extrair.py gera fonte/linhas.tsv (670 linhas) e fonte/palavras.tsv (6.521 palavras, 116 divisões: prólogo, ditos 1 a 114 e subtítulo). Na página 32 o arquivo numera as linhas de 1 a 18, que são 32,10 a 32,27 no códice (Layton p. 52 / PDF 57; a p. 33 começa em ⲧⲏⲛⲉ, p. 54 / PDF 59). Nas páginas 33 a 51 o número do arquivo é o do códice.
+- Página 32 contra a imagem de Layton: nenhuma letra diferente; oito diferenças de sinal e de quebra de linha, listadas no estudo. Correção da F112 e do FONTE.md: o arquivo marca, sim, parte das restaurações (89 linhas, páginas 33 a 51; nenhuma na 32).
+- Consultas em imagem: Azevedo (página impressa = PDF − 46) em 28 verbetes; Abbott-Smith (página impressa = PDF − 14) em Δίδυμος p. 114, ἑρμηνεία p. 180, θάλασσα p. 201-202, Θωμᾶς p. 211, Ἰησοῦς p. 215, Ἰούδας p. 218; introdução de Layton, itens 9, 10, 13 e 17 (p. 10-11 / PDF 15-16); grego de Attridge, p. 113-114 / PDF 118-119.
+- Tradução: _trabalho/tome-32-dados.json (análise por linha, português, notas T32-N01 a N14); _trabalho/gerar_md.py gera tome-32.md e tome-32-analise.md. Conferência palavra por palavra em tome-32-conferencia.md: seis ⲁⲩⲱ, seis "e"; colchetes só em [está] (quatro vezes) e [mesmos]. Apoio inglês (Lambdin, p. 126 / PDF 142) sem omissão; diferença anotada na passiva de 32,27.
+- Leitor independente (Fable 5.2): 14 propostas, todas conferidas na fonte; 13 aceitas (omissão do grego na linha certa, variantes gregas faltantes, ele [está] em 32,26, fontes erradas em três notas, análise de 32,19 e 32,21) e uma para Walber (o vivente ou que vive em 32,10). Lição L136.
+- Nomes novos (F13): Iesous, Didymos, Ioudas, Thomas; no leitor Jesus, Dídimo, Judas, Tomé (nomes/tome.tsv). Termos no glossário: palavras, interpretação, reino, o Todo, céu e outros.
+- Leitor: ficha nova em livros.json (formato rolo, unidade página); gerar.py aceita página em algarismos além de coluna romana e põe o nome da unidade no título; os leitores dos outros cinco livros saíram idênticos (L104). ferramentas/gerar-html-tome.py gera a versão de estudo tome-leitura.html.
+- Pendências: ajuste de estilo de Walber na página 32, com a escolha de 32,10 e as perguntas da F45 sobre os nomes de Deus e de Jesus em copta; decidir se 01-fontes/copta-nag-hammadi/coptic-scriptorium-tome/ entra no git; corrigir em extrair.py a palavra partida pela quebra de linha em palavras.tsv antes do lote 33-37.
+
+## 24/12/2026: Evangelho de Tomé, lote 1, páginas 33 a 37
+
+- Unidades: 33,1 a 37,35, do fim do dito 3 ao dito 22; 175 linhas, 66 notas. Arquivos: tome-33.md a tome-37.md e, em _trabalho, dados, análise e ficha de conferência de cada página.
+- Fonte: texto digital de Dilley, conferido em imagem com Layton, p. 54 a 62 / PDF 59 a 67. Nenhuma troca F37. As diferenças de sinal, de letra (34,15, 34,24-25, 35,2 e 36,15) e de quebra de linha estão listadas em cada página, e o português não muda por causa delas. Letras restauradas entre colchetes no português: [bai]xo (33,35), esta[rão] (35,36) e [rei]no (37,35).
+- Grego: P. Oxy. 654, só as letras conservadas (Attridge, p. 114-116 / PDF 119-121), em nota na página 33; o fragmento termina no dito 7.
+- Consultas em imagem: Azevedo e Abbott-Smith, com página em cada linha da análise e no glossário. Sem verbete para o que o texto pede: ⲥⲟⲧⲉ, medida (34,13, com [?]), e μοναχός no Abbott-Smith (36,4-5).
+- Conferência palavra por palavra: 13, 11, 7, 9 e 6 ⲁⲩⲱ, cada um com o seu "e"; os outros "e" estão explicados nas fichas. Apoio inglês lido sem achar omissão.
+- Leitor independente (Fable 5.2): 20 propostas em tome-33-37-leitor-independente.md, conferidas uma a uma na fonte. Entraram, entre outras: por causa de quem (34,29-30), encheu a sua mão (34,4), aves e homem sem artigo (36,33 e 36,9), cair (36,31), as duas leituras de eles (37,15) e não tardará no lugar de não hesitará (33,5), porque hesitar vem do grego e não do Azevedo. Não entraram: tirar ali de 36,22 e trocar Eu vos darei em 36,5; o motivo está na ficha da página 36.
+- Nomes novos: Iakobos, Simon Petros, Matthaios e Mariham; no leitor, Tiago, Simão Pedro, Mateus e Maria (nomes/tome.tsv). Termos novos no GLOSSARIO.md.
+- Leitores: tome-leitura.html e tome-leitura-fluida.html gerados; os dos outros seis livros saíram idênticos (L104). Na releitura do leitor apareceram dois defeitos, corrigidos: o nome composto e o hífen no fim da linha (L137).
+- gerar_md.py: a frase que fecha a lista de diferenças passa a vir dos dados da página; tome-32.md saiu idêntico.
+- Pendências para Walber: maiúscula em Pai (33,2; 35,31); solitários para ⲙⲟⲛⲁⲭⲟⲥ (36,4-5); qual forma do copta mostrar em 34,15, 34,24-25, 35,2 e 36,15, a de Dilley ou a de Layton; mostrar ou não o artigo de ⲡⲓⲟⲩⲁ ⲟⲩⲱⲧ, o um só (37,29-30). Em REVISAO-PENDENTE: 34,13 e 35,14.
+- Resposta de Walber no mesmo dia: solitários em 36,4-5 (F117) e Pai com maiúscula em 33,2 e 35,31 (F119). Copta de Layton em 34,15, 34,24-25, 35,2 e 36,15 (F121), com a forma recebida de Dilley na lista de diferenças e no campo original_recebido dos dados; os arquivos de 01-fontes não mudaram. Um só em 37,29-30, com o artigo em nota (F122). As quatro perguntas do lote estão respondidas.
+
+## 24/12/2026: Pistis Sophia, plano e capítulo 1 (parada para o estilo)
+
+- Plano em etapas (skill plano-em-etapas): plano/pistis-sophia/dados.js e plano.html, PLANO-PISTIS-SOPHIA.md, artefato https://claude.ai/artifact/7TqBGdPtkJ5b8cdLwPrhxZ. Unidade: capítulo dos editores, 148 no total, em lotes de até cinco; referência capítulo:frase da fonte digital.
+- Ferramentas do livro, em 05-traducao/codice-askew/01-pistis-sophia/_trabalho/: extrair.py (capítulo do TEI para um arquivo por frase, com lema e classe de cada palavra e o inglês antigo que vem na fonte, guardado à parte), recorte.py (faixa de página da Brill a 400 dpi), dic.py (página do Azevedo ou do Abbott-Smith em imagem), strong_achar.py (verbete do Strong pela camada de texto), montar.py (junta fonte, rascunho e cabeçalho; gera dados, versão de estudo e análise; confere ⲁⲩⲱ, ⲟⲩⲇⲉ e ⲁⲗⲗⲁ contra e, nem e mas). ferramentas/gerar-html-pistis-sophia.py gera a versão de estudo em HTML.
+- Fonte e páginas: capítulo 1 = frases 1:1 a 1:51 do corpus = Schmidt p. 1, l. 1, a p. 4, l. 11 = PDF 22, 24, 26 e 28 da Brill (copta em imagem); inglês de MacDermot nas páginas PDF 23, 25, 27 e 29.
+- Texto: a fonte digital foi lida contra o impresso palavra por palavra. Todas as palavras presentes e na ordem. 10 trocas registradas depois de ampliar a linha (F37): artigo singular em 1:3 e 1:16 (duas), ⲙⲁⲑⲏⲧⲏⲥ em 1:18, ⲙ̅ⲡⲛⲟϭ ⲛ̅ⲁϩⲟⲣⲁⲧⲟⲥ em 1:18 (duas palavras; tira colchetes e um ⲛ̅ que faria plural), traço em vez de ponto em 1:26, ϩⲛ̅ⲁϣ em 1:34, artigo em 1:42, ϩⲙ̅ em 1:45. Formas do manuscrito mantidas contra emenda de Schmidt em 1:5, 1:30, 1:31 e 1:48, com nota. Os arquivos de 01-fontes não mudaram.
+- Dicionários abertos: Azevedo em imagem (39 páginas; lista na análise e no glossário); Abbott-Smith em imagem (p. 47, 237, 439, 479); Strong pela camada de texto (43 verbetes). O Azevedo quase não traz o vocabulário grego técnico; o Strong e o Abbott-Smith só cobrem o Novo Testamento. Sem verbete próprio na pasta: χώρημα, παραστάτης, προβολή, δεκανός, τριδύναμις, χαραγμή, ἀγέννητος, αὐτογενής, σφαῖρα.
+- Tradução: 51 frases; convenções nas notas PS1-N11 (ϫⲱ ⲙ̅ⲙⲟⲥ ... ϫⲉ), N12 (tempo segundo como foi ... que), N16 (ⲙⲛ̅ como e; ⲁⲩⲱ ⲙⲛ̅ como e mais), N36 (minúsculas, fora o Todo). Palavras gregas comuns traduzidas, como no Evangelho de Tomé (F116); éons e arcontes como termos preservados (F11). Análise frase a frase em _trabalho/pistis-sophia-001-analise.md.
+- Conferências (registro em _trabalho/pistis-sophia-001-conferencia.md): contagens por script sem aviso (ⲁⲩⲱ 26, ⲟⲩⲇⲉ 8, ⲁⲗⲗⲁ 4); comparação com as duas traduções de apoio depois do português pronto, sem omissão, com uma correção minha (em que lugar, 1:37, 1:38, 1:40); leitor independente (um agente, L088) com 32 propostas, cada uma conferida na imagem, no dicionário ou por script antes de entrar. As mais pesadas: ἁπλῶς está no Abbott-Smith e no Azevedo, e a nota dizia que não; a nota do aparato sobre ⲛ̅ⲁϣ tem o número da linha de 1:35, não de 1:34; a troca de 1:18 tira um ⲛ̅ e muda o sentido possível; ⲡⲕⲉⲥⲁϣϥ̅ pode ser também os sete. O leitor não achou palavra pulada nem forma verbal errada.
+- Dúvidas: 5 marcas [?] no texto (espaço, assistentes, emissões, decanos, De que lugar) e uma dúvida de análise (o ⲉ antes do hábito e do pretérito), todas no REVISAO-PENDENTE.md.
+- Registros: GLOSSARIO.md (seção do capítulo 1, 43 linhas), REVISAO-PENDENTE.md (6 linhas), PROGRESSO.md, LICOES.md (L138 e L139), CATALOGO.md (fila). Leitor (F45): ficha pistis-sophia em ferramentas/leitura-fluida/livros.json, tabela nomes/pistis-sophia.tsv (Iesous, Jesus), leitor e estante gerados; a geração refez também o leitor do Evangelho de Tomé com as páginas que a outra sessão já tinha em disco, e esse arquivo ficou fora do commit.
+- Entregue: 05-traducao/codice-askew/01-pistis-sophia/pistis-sophia-001.md, pistis-sophia-leitura.html, pistis-sophia-leitura-fluida.html.
+- Pendências: ajuste de estilo de Walber no capítulo 1 (maiúsculas dos nomes das realidades; termos gregos traduzidos ou preservados; améns e decanos com ou sem parênteses; e mais; d[o]); decisão sobre baixar um léxico grego fora do Novo Testamento e uma gramática copta (F14); Petermann não aberto; nota 23 do vault a atualizar no fim da etapa (F110).
+
+## 24/12/2026: Pistis Sophia, estilo do capítulo 1 aprovado (F118)
+
+- Walber respondeu "Estilo aprovado" à pergunta sobre o estilo do capítulo 1, sem pedir ajuste. Registrado como F118 em DECISOES.md, com a lista das escolhas mostradas a ele.
+- Atualizados: estado do capítulo (cabeçalho, versão de estudo, leitor), notas PS1-N36 e PS1-N38, seção do capítulo no GLOSSARIO.md, fila do CATALOGO.md, PROGRESSO.md e o plano (etapa 5 feita).
+- Pendências: as cinco dúvidas [?] e a dúvida de análise do REVISAO-PENDENTE.md; pergunta a Walber sobre o léxico grego e a gramática copta (F14); lote dos capítulos 2 a 6.
+
+## 24/12/2026: léxico grego Liddell-Scott-Jones (F120) e revisão dos termos gregos do capítulo 1 da Pistis Sophia
+
+- Busca (F14): o Liddell-Scott-Jones, 9ª edição (Oxford, 1940), existe em texto digital do Perseus Digital Library, no repositório PerseusDL/lexica do GitHub, 27 arquivos TEI XML, CC BY-SA 4.0. Mostrado a Walber em pergunta de múltipla escolha; resposta: "Pode baixar (Recomendado)", registrada como F120.
+- Download para 03-dicionarios/lsj-perseus/, do commit b1f73c0867 do repositório; tamanho de cada arquivo conferido contra a lista do repositório (283.628.944 bytes no total); SHA-256 de cada um no FONTE.md da pasta. Os XML ficam fora do git (regra nova no .gitignore); o FONTE.md entra.
+- Ferramenta nova: ferramentas/lsj_achar.py acha o verbete pelo lema em letras gregas, sem depender dos acentos, e grava o texto do verbete num arquivo (L140).
+- Consulta dos dez termos gregos do capítulo 1 que não tinham verbete próprio na pasta ou tinham nota de sentido: χώρημα, παραστάτης, προβολή, δεκανός, τριδύναμις, χαραγμή, ἀγέννητος, αὐτογενής, σφαῖρα, ἁπλῶς. Tabela com arquivo, identificador e efeito em 05-traducao/codice-askew/01-pistis-sophia/_trabalho/pistis-sophia-001-conferencia.md, seção 6.
+- Resultado: três marcas [?] retiradas (1:7 espaço, 1:17 assistentes, 1:26 decanos), porque o verbete dá o sentido usado. A marca de 1:21 (emissões) fica: o verbete de προβολή não registra o uso do texto. Achado novo: para a forma χαραγμή o LSJ só registra pão, num papiro tardio; marcas vem de χάραγμα, e o ponto entrou no REVISAO-PENDENTE.md (ps-1-16), sem marca no texto. Nenhuma palavra da tradução mudou.
+- Atualizados: notas PS1-N09, N16, N17, N19, N21, N23 e N29, análises das frases, cabeçalho, seção do capítulo no GLOSSARIO.md (dez linhas), REVISAO-PENDENTE.md, CATALOGO.md, PROGRESSO.md, LICOES.md (L140), plano. Capítulo remontado (51 frases, 10 trocas, 39 notas, 0 avisos); estudo, leitor e estante gerados de novo.
+- Não conferido: o LSJ foi lido pelo texto digital, não pela imagem do impresso; as citações de autores dentro dos verbetes não foram abertas.
+- Pendências: pergunta a Walber sobre uma gramática copta de uso livre (F14); lote dos capítulos 2 a 6; nota 23 do vault (F110).
+
+## 24/12/2026: gramática copta de Steindorff (F123) e formas verbais do capítulo 1 da Pistis Sophia
+
+- Busca (F14): Georg Steindorff, Koptische Grammatik, 2ª edição, Berlim, 1904, exemplar de Princeton no Archive.org (koptischegrammat00stei_1), em alemão, domínio público. Mostrada a Walber em pergunta de múltipla escolha; resposta: "Pode baixar (Recomendado)", registrada como F123.
+- Download para 03-dicionarios/steindorff-koptische-grammatik-1904/: PDF de 21.980.747 bytes, 376 páginas, e o texto extraído do Archive.org; SHA-256 no FONTE.md. Folha de rosto vista em imagem (PDF 9). Página impressa = PDF menos 26.
+- Parágrafos abertos em imagem, a 130 dpi: fim do § 95 e § 96 e 97 (p. 46 e 47), § 298 a 302 (p. 143 e 144), § 318 a 328 (p. 150 a 154, menos a p. 152). Tabela com o efeito de cada um em 05-traducao/codice-askew/01-pistis-sophia/_trabalho/pistis-sophia-001-conferencia.md, seção 7.
+- Resultado no capítulo 1: a gramática cita a própria frase 1:18 (ⲉⲛⲉⲙ̅ⲡⲉⲓ̅ⲥ̅ ϫⲱ ⲉⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ, Jesus não tinha dito aos seus discípulos; § 320) e dá ⲉⲛⲉ como variante de ⲛⲉ; dá ⲉϣⲁⲣⲉ- como hábito em oração de circunstância e em frase independente (§ 326 e 328). A dúvida de análise ps-1-45 foi fechada, sem mudança de tradução. ⲁϣ só aparece como interrogativo (§ 97): o [?] de 1:44 fica.
+- Divergência registrada: Steindorff dá ao perfeito II o sentido de perfeito simples (§ 300); a tradução usa foi ... que (PS1-N12), pela descrição posterior dos tempos segundos, que não está em nenhum livro da pasta. Texto mantido, por ser o estilo aprovado (F118); ponto aberto ps-1-10 no REVISAO-PENDENTE.md, para a revisão de Walber (F28).
+- Atualizados: notas PS1-N09, N12, N18, N32 e N33, análises das frases, cabeçalho, linha de convenções do capítulo no GLOSSARIO.md, REVISAO-PENDENTE.md, CATALOGO.md, PROGRESSO.md, LICOES.md (L141), plano. Capítulo remontado (51 frases, 10 trocas, 39 notas, 0 avisos); estudo e leitor gerados de novo.
+- Não conferido: os demais parágrafos da gramática; o § 469 e os § 505 e seguintes, a que os parágrafos lidos remetem; ⲙ̅ⲡⲩⲗⲏ e ⲛ̅ⲛ̅ⲁϩⲟⲣⲁⲧⲟⲥ.
+- Pendências: lote dos capítulos 2 a 6; nota 23 do vault (F110).
+
+## 24/12/2026: Pistis Sophia, tempo segundo com foi ... que no livro inteiro (F124)
+
+- Walber leu o relato da consulta a Steindorff e respondeu: "mantenha \"foi ... que\" no livro inteiro". Registrado como F124 em DECISOES.md.
+- Atualizados: nota PS1-N12, seção 7 da conferência do capítulo 1, pendência ps-1-10 do REVISAO-PENDENTE.md (decidida), linha de convenções do capítulo no GLOSSARIO.md, FONTE.md da gramática, PROGRESSO.md, plano e nota de passagem. A sessão do lote 2 a 6 foi avisada.
+- Capítulo 1 remontado (51 frases, 10 trocas, 39 notas, 0 avisos). Nenhuma palavra da tradução mudou.
+
+## 24/12/2026: Evangelho de Tomé, lote 2, páginas 38 a 42
+
+- Unidades: 38,1 a 42,35, do dito 23 ao começo do 57; 172 linhas, 76 notas. Arquivos: tome-38.md a tome-42.md e, em _trabalho, dados, análise e ficha de conferência de cada página.
+- Fonte: texto digital de Dilley, conferido em imagem com Layton, p. 64 a 74 / PDF 69 a 79. Cinco diferenças de letra (38,13, 41,13, 41,19, 41,21 e 41,23): o copta mostrado é o de Layton (F121), a forma recebida fica em original_recebido, e o português não muda. Em 41,13 o arquivo recebido tem um o latino no lugar do copta; há outra letra latina em 46,20, para o lote 3.
+- Grego: P. Oxy. 1 e 655, só as letras conservadas (Attridge, p. 117-124 / PDF 122-129), em nota: ditos 24 e 26 a 39. Diferenças de sentido anotadas: jejuar ao mundo, sem Deus no dito 30, pátria no 31, um ouvido só no 33 e o dito 36 mais longo.
+- Consultas em imagem: Azevedo, Abbott-Smith e Steindorff, com página nas notas e na análise; LSJ para πτῶμα e πάλιν; Takla só como apoio, para ϫⲟⲡϫⲡ.
+- Conferência palavra por palavra: 6, 4, 8, 9 e 7 ⲁⲩⲱ, cada um com o seu "e"; os outros "e" estão explicados nas fichas. Apoio inglês lido sem achar omissão.
+- Leitor independente (Fable 5.2): 21 propostas em tome-38-42-leitor-independente.md, conferidas uma a uma na fonte. No texto entraram: que está em vós (42,5-6), não se tornará digno (42,29), traz para fora (41,5) e lançam vinho (41,19 e 41,21). Não entraram: elevar-se em 41,12 e o peso no complemento em 39,15; o motivo está nas fichas das páginas 41 e 39. O § 328 do Steindorff (p. 154 / PDF 180) traz quase a mesma frase de 39,15 e a lê como habitual simples.
+- Tempo segundo: no Tomé fica traduzido como passado, presente ou futuro simples, com nota (T38-N12); a F124 vale só para a Pistis Sophia.
+- Nomes novos: Iohannes, o Batista, Adam e Israel; no leitor, João, Adão e Israel. Nos dois lugares em que aparece, o nome Iohannes o Batista é cortado pelo fim da linha do códice, e por isso a tabela do leitor tem só Iohannes. Termos novos no GLOSSARIO.md.
+- Leitores: tome-leitura.html e tome-leitura-fluida.html gerados; os dos outros seis livros saíram idênticos (L104). A estante passou de 6 para 11 páginas.
+- Pendências para Walber: maiúscula em filho (40,1 e 40,28) e em espírito santo (40,29), que a F119 não cobre. Em REVISAO-PENDENTE: 39,34 e 41,9.
+- Resposta de Walber no mesmo dia: Filho com maiúscula em 40,1 e 40,28 (F125) e Espírito Santo com maiúsculas em 40,29 (F126).
+
+## 24/12/2026: Pistis Sophia, lote 2, capítulos 2 a 6
+
+- Unidades: 2:1 a 6:13; 27, 13, 18, 2 e 13 frases (73), 745 palavras, 52 notas. Arquivos: pistis-sophia-002.md a pistis-sophia-006.md e, em _trabalho, rascunho, cabeçalho, dados, análise, avisos e ficha de conferência de cada capítulo. O montar.py termina com 0 avisos nos cinco.
+- Fonte: texto digital do Coptic Scriptorium, conferido antes da tradução na imagem de Schmidt (Brill), p. 4, l. 12, a p. 9, l. 22 / PDF 28 a 38, com o aparato. Cinco trocas de leitura (F37), cada uma com página e linha: 2:13 (p. 5, l. 3), 3:9 (p. 6, l. 11), 4:2 (p. 6, l. 25), 6:5 (p. 8, l. 20 e 21) e 6:11 (p. 9, l. 12). Nenhuma muda o sentido. As demais diferenças (pontos, traços, marcas de página do códice) estão listadas em cada capítulo.
+- Consultas em imagem: Azevedo, com a página de cada verbete na análise e nas notas; Strong pela camada de texto e LSJ por arquivo e identificador para os termos gregos; Steindorff para o conjuntivo, o infinitivo causativo, o finalis, o ainda não e a oração de tempo (§ 280-281, 307, 308-309, 315-316, 496-497). O dicionário boáirico da pasta entrou só como apoio, em 4:16. Verbetes vindos da sessão do Evangelho de Tomé e não reabertos estão ditos no glossário.
+- Conferência palavra por palavra: 13, 10, 13, 2 e 10 ⲁⲩⲱ (48), cada um com o seu "e"; os outros "e" (ⲙⲛ̅ entre nomes, conjuntivo) estão explicados nas fichas. Constância com o capítulo 1 conferida pela lista de lemas (L142).
+- Apoio inglês (MacDermot pela camada de texto e o inglês da fonte digital), lido depois do português: nenhuma omissão. Mudaram com o apoio: deixei em 6:12 (ⲕⲱ também é deixar; Azevedo p. 36 / PDF 82) e por sua vez em 6:5. As diferenças de interpretação mantidas têm nota.
+- Leitor independente (um agente, cerca de 23 minutos): 15 propostas em pistis-sophia-002-006-leitor-independente.md, conferidas uma a uma na imagem e nos dicionários. No texto entraram: parêntese de Tobe em 3:7 (F11); pensavam que talvez vão enrolar o mundo (3:10); em que ele existe (4:7); que eles ficaram perturbados (5:2); e ainda (6:2); o que são, por sua vez (6:5); ainda não me enviou a minha vestimenta o último mistério, que é o vigésimo quarto mistério (6:11). Nas notas: a emenda do aparato da p. 7, l. 21, e a ordem de 4:16; as três leituras de 4:17; o dicionário boáirico em 4:16; a segunda coluna da página ⲇ do códice. Não entraram: os paralelos com os evangelhos que a edição de MacDermot indica (não conferidos contra o grego).
+- Tempo segundo: foi ... que em 2:11, 2:12, 3:6 e 6:5 (F124).
+- Nomes: nenhum nome novo de pessoa. Tobe, rabi e o monte das Oliveiras têm a mesma forma no estudo e no leitor, e a tabela de nomes do leitor não mudou (só Iesous, Jesus). Termos novos no GLOSSARIO.md.
+- Leitores: pistis-sophia-leitura.html e pistis-sophia-leitura-fluida.html gerados com os seis capítulos; estante gerada de novo.
+- Pendências para Walber: em REVISAO-PENDENTE, 4:16 (arremesso [?]) e, sem marca no texto, 4:17, 2:8, 6:2 e 6:5. Decidir se os paralelos com os evangelhos entram em nota.
+- Não conferido: Petermann (1851), a tradução alemã de Schmidt e o dicionário de Crum, que não estão na pasta; a p. 191 do Steindorff citada pelo leitor em 6:5; MacDermot só pela camada de texto.
+- Tempo real do lote: cerca de 1 h 30 min (das 14:20 às 15:50), do começo ao commit, com 23 minutos do leitor independente. Plano atualizado (etapa 6 em andamento). Nada enviado ao GitHub.
+- Resposta de Walber no mesmo dia: os paralelos com os evangelhos ficam fora das notas (F127).
+
+## 24/12/2026: Evangelho de Tomé, lote 3, páginas 43 a 47
+
+- Unidades: 43,1 a 47,34, do fim do dito 57 ao começo do 86, que segue na página 48; 171 linhas, 72 notas. Arquivos: tome-43.md a tome-47.md e, em _trabalho, dados, análise e ficha de conferência de cada página.
+- Fonte: texto digital de Dilley, conferido em imagem com Layton, p. 74 a 84 / PDF 79 a 89. Sete diferenças de letra (43,11, 44,28, 45,32, 45,33, 46,20, 47,2 e 47,10): o copta mostrado é o de Layton (F121), a forma recebida fica em original_recebido, e o português não muda. Em 46,20 o arquivo recebido tem uma letra latina na correção do copista.
+- Grego: P. Oxy. 1, linhas 27 a 30 (Attridge, p. 119-120 / PDF 124-125), que traz o fim do dito 77 junto ao dito 30, em nota. Do dito 78 em diante não há fragmento grego conhecido, segundo Layton (p. 82 / PDF 87).
+- Consultas em imagem: Azevedo e Abbott-Smith, com página nas notas e na análise; LSJ para ζιζάνιον e χρήστης; Takla para ϫⲱⲧ (PDF 169).
+- Conferência palavra por palavra: 3, 4, 2, 3 e 8 ⲁⲩⲱ, cada um com o seu "e"; os outros "e" estão explicados nas fichas. Lista por lema antes do leitor (L142). Apoio inglês lido sem achar omissão.
+- Leitor independente (Fable 5.2): 30 propostas em tome-43-47-leitor-independente.md, conferidas uma a uma na fonte; resultado na seção 9 de cada ficha. No texto entraram: bebedouro no lugar de poço (46,10), um "e" para cada verbo em 44,5-6, para dentro de um repouso (43,21), sobre um leito (43,24), farei jantar (44,24), disse-o (45,8), no outro (45,11), para que (46,2 e 46,8), para fora (46,9), não há ninguém (46,10), estão manifestas (47,20), não [provaria] (47,33) e colchetes em 43,12, 45,26, 46,12 e 46,21. Aceita só em parte: o tempo de era um sábio (46,17) fica, com nota.
+- 46,10: a primeira versão trazia poço [?], que é a correção de outros editores. Layton explica a palavra do códice pela forma saídica ϭⲱⲧ e pela boáirica ϫⲱⲧ; o Azevedo e o Takla registram as duas como bebedouro. A dúvida saiu do texto, e poço ficou na nota (L144).
+- Nomes novos: Salome (Salomé) e Ioudaia (Judeia no leitor). Termos novos no GLOSSARIO.md.
+- Leitores: tome-leitura.html e tome-leitura-fluida.html gerados; os dos outros livros saíram idênticos (L104). A estante passou de 11 para 16 páginas.
+- Resposta de Walber em 25/12/2026: senhor com minúscula em 46,8 (F128). Em REVISAO-PENDENTE: 43,14, 43,26, 43,32, 45,9, 45,24 e 46,11.
+
+## 24/12/2026: Pistis Sophia, lote 3, capítulos 7 a 11
+
+- Unidades: 7:1 a 11:6; 27, 8, 2, 25 e 6 frases (68), 1.429 palavras, 54 notas. Arquivos: pistis-sophia-007.md a pistis-sophia-011.md e, em _trabalho, rascunho, cabeçalho, dados, análise, avisos e ficha de conferência de cada capítulo. O montar.py termina com 0 avisos nos cinco.
+- Fonte: texto digital do Coptic Scriptorium, conferido antes da tradução na imagem de Schmidt (Brill), p. 9, l. 22, a p. 21, l. 11 / PDF 38 a 62, com o aparato. Dezesseis trocas de leitura (F37), com página e linha na tabela de cada capítulo: 7:2, 7:3, 7:11, 7:14, 7:19, 8:4, 8:6, 9:1, 10:2, 10:3, 10:4, 10:7, 10:8, 10:9, 10:11 e 10:15. O leitor independente conferiu as 16 de novo na imagem. As que pesam no sentido: 7:14 (doze forças dos doze salvadores), 8:4 (todos os éons), 9:1 (consumação, não lavagem), 10:3 e 10:4 (tu, não ele).
+- Consultas: Azevedo e Abbott-Smith em imagem, com a página de cada verbete na análise e nas notas; Strong pela camada de texto; LSJ por arquivo e identificador; Steindorff § 287 (p. 138 / PDF 164) para o futuro II; dicionário boáirico só como apoio, em 10:5.
+- Conferência palavra por palavra: 24, 14, 7, 35 e 13 ⲁⲩⲱ (93), cada um com o seu "e"; os outros "e" estão explicados nas fichas. Lista por lema antes do leitor (L142); frases negativas de dicionário reabertas antes do leitor (L143).
+- Apoio inglês (MacDermot pela camada de texto e o inglês da fonte digital), lido depois do português: nenhuma omissão. Mudaram com o apoio: esperamos por ti (10:5 e 10:20) e ainda é mais um pouco de tempo (9:1 e 10:24).
+- Leitor independente (um agente, cerca de 17 minutos): 20 propostas em pistis-sophia-007-011-leitor-independente.md, conferidas uma a uma e aceitas. No texto: d[os] doze salvadores (7:6 e 7:14); no ventre (7:7); que os arcontes da altura trarão (7:8); na esfera (8:3); porque é por meio de vós que o mundo será salvo (8:8); um só (10:3); [A] primeira (10:12); não [o] tendo sabido (10:19 e 11:4); a grande luz que existe em mim (11:2). Nas notas: a correção do copista em 11:1, que estava descrita ao contrário; a citação do LSJ em 7:22; e acréscimos nas listas de diferenças.
+- Lote anterior: 6:2 passou de a grande luz que és para a grande luz que existe em ti, porque tem a mesma construção de 11:2. A outra leitura fica em PS6-N02.
+- Erros meus achados antes do leitor: remissões a frases e notas dos capítulos 1 a 6 escritas de memória e erradas, corrigidas por script; uma cópia errada em 7:19 que passou pela primeira conferência de imagem (L145).
+- Nomes novos: Gabriel, Elisabet (Isabel), Iohannes (João), Iao, Helias (Elias), Christos (Cristo), Maria, Barbelo e Sabaoth, com as formas do leitor na tabela pistis-sophia.tsv. Termos novos no GLOSSARIO.md.
+- Leitores: pistis-sophia-leitura.html e pistis-sophia-leitura-fluida.html gerados com os onze capítulos; estante gerada de novo; os leitores dos outros livros saíram idênticos.
+- Ferramenta: montar.py aceita troca de mais de uma palavra, escreve [...] onde a fonte marca falta de texto e diz quando não há troca.
+- Pendências para Walber: em REVISAO-PENDENTE, 10:2 (cinco [?]) e, sem marca no texto, 7:19, 10:4 e 11:1.
+- Não conferido: Petermann (1851), a tradução alemã de Schmidt e o dicionário de Crum, que não estão na pasta; a imagem do códice; MacDermot só pela camada de texto.
+- Tempo real do lote: cerca de 1 h 5 min de trabalho (das 16:04 às 16:17 e das 18:47 às 19:40), com 17 minutos do leitor independente. Plano atualizado. Nada enviado ao GitHub.
+
+## 25/12/2026: Pistis Sophia, lote 4, capítulos 12 a 16
+
+- Unidades: 12:1 a 16:3; 8, 6, 8, 12 e 3 frases (37), 643 palavras, 33 notas. Arquivos: pistis-sophia-012.md a pistis-sophia-016.md e, em _trabalho, rascunho, cabeçalho, dados, análise, avisos e ficha de conferência de cada capítulo. O montar.py termina com 0 avisos nos cinco.
+- Fonte: texto digital do Coptic Scriptorium, conferido antes da tradução na imagem de Schmidt (Brill), p. 21, l. 11, a p. 26, l. 9 / PDF 62 a 72, com o aparato. Sete trocas de leitura (F37): 12:6; 14:3 (duas); 14:4 (duas); 15:4 e 15:9. A que pesa no sentido: 14:4, os anjos dos éons, e não os anjos e os éons. O leitor independente conferiu as sete de novo na imagem e não achou outra diferença.
+- Consultas: Azevedo em imagem, com a página de cada verbete na análise e nas notas; Strong pela camada de texto; LSJ por arquivo e identificador; Steindorff § 312, 408 e 485 (futuro III negativo, para que, condicional), § 95 e 150 (artigo) e § 319 e 320 (mais-que-perfeito).
+- Conferência palavra por palavra: 10, 9, 16, 13 e 4 ⲁⲩⲱ (52), cada um com o seu "e". Lista por lema dos capítulos 1 a 16 e remissões tiradas por script antes do leitor (L142, L145): nenhuma remissão quebrada.
+- Apoio inglês (MacDermot pela camada de texto e o inglês da fonte digital), lido depois do português: nenhuma omissão e nenhuma mudança.
+- Leitor independente (um agente, cerca de 8 minutos): 14 propostas em pistis-sophia-012-016-leitor-independente.md, conferidas uma a uma e aceitas. No texto: uma terça parte da força de todos eles (15:5) e o sujeito Ieou antes do verbo (15:12). Nas notas e na análise: duas páginas do Azevedo e um parágrafo do Steindorff citados errado, e leituras alternativas que faltavam.
+- Nomes novos: Adamas e Ieou, na tabela pistis-sophia.tsv. Termos novos no GLOSSARIO.md.
+- Leitores: pistis-sophia-leitura.html e pistis-sophia-leitura-fluida.html gerados com os dezesseis capítulos; estante gerada de novo.
+- Pendências para Walber: em REVISAO-PENDENTE, sem marca no texto, 14:8, 15:3, 15:5 a 15:8 e 15:9.
+- Não conferido: Petermann (1851), a tradução alemã de Schmidt e o dicionário de Crum, que não estão na pasta; a imagem do códice; MacDermot só pela camada de texto.
+- Tempo real do lote: cerca de 25 minutos (das 0:46 às 1:11). Plano atualizado. Nada enviado ao GitHub.
+
+## 25/12/2026: Evangelho de Tomé, lote 4, páginas 48 a 51 e título final
+
+- Unidades: 48,1 a 51,28, do fim do dito 86 ao 114, com o título (51,27-28); 134 linhas, 53 notas. Arquivos: tome-48.md a tome-51.md e, em _trabalho, dados, análise e ficha de conferência de cada página. O texto inteiro do tratado, 32,10 a 51,28, está em rascunho.
+- Fonte: texto digital de Dilley, conferido em imagem com Layton, p. 84 a 92 / PDF 89 a 97. Seis diferenças de letra (48,30, 49,3, 49,20, 50,3, 50,8 e 51,3) em que o copta mostrado é o de Layton (F121); a de 51,3 muda o sentido: aqueles que ele quer. Em 50,9 Dilley tem ⲁⲩⲱ, e, e Layton não; resta dúvida, e fica a forma de Dilley (F37). Os acréscimos de editor em 48,30, 49,32 e 51,14 não entram no texto.
+- Consultas em imagem: Azevedo e Abbott-Smith, com página nas notas e na análise. Coptic Dictionary Online para três palavras: ϭⲗⲙⲉⲉⲓ, jarro (C7662), que não está no Azevedo nem no Takla; ⲥⲁⲉⲓⲣ (C3685); ⲉϣⲱ (C767).
+- Conferência palavra por palavra: 10, 3, 6 e 4 ⲁⲩⲱ, cada um com o seu "e"; os outros "e" estão explicados nas fichas. Lista por lema antes do leitor (L142). Apoio inglês lido depois do português, sem achar omissão.
+- Leitor independente (Fable 5.2): 20 propostas em tome-48-51-leitor-independente.md, conferidas uma a uma na fonte; resultado na seção 9 de cada ficha. No texto entraram: porcas no lugar de porcos (48,32), não os lancem (48,31), na vossa mão (48,10), [oc]ultou-o (49,4), fez disso (49,5), dei[xa] (50,5), eis[-o] (51,15-16) e o lugar do [?] em 51,8. Nas notas: o aparato de 49,13 e de 50,1, que eu tinha lido mal, e a diferença de 50,9, que eu não tinha visto. Não aceita: tirar no chão de 49,14, porque o Azevedo dá esse sentido (p. 20 / PDF 66).
+- Nome novo: Kaisar (César no leitor). Termos novos no GLOSSARIO.md.
+- Leitores: tome-leitura.html e tome-leitura-fluida.html gerados; os dos outros livros saíram idênticos (L104). A estante passou de 16 para 20 páginas.
+- Resposta de Walber em 25/12/2026: Deus em 49,30 (F129) e filho do homem com minúscula em 48,2 (F130), pai e mãe com minúscula em 49,32-50,1 e 50,17 (F131). Em REVISAO-PENDENTE: 49,4, 50,9, 51,4-5 e 51,8.
+
+## 25/12/2026: Pistis Sophia, lote 5, capítulos 17 a 21
+
+- Unidades: 17:1 a 21:22; 5, 22, 7, 5 e 22 frases (61), 701 palavras, 41 notas. Arquivos: pistis-sophia-017.md a pistis-sophia-021.md e, em _trabalho, rascunho, cabeçalho, dados, análise, avisos e ficha de conferência de cada capítulo. O montar.py termina com 0 avisos nos cinco.
+- Fonte: texto digital do Coptic Scriptorium, conferido antes da tradução na imagem de Schmidt (Brill), p. 26, l. 10, a p. 32, l. 4 / PDF 72 a 84, com o aparato. Três trocas de leitura (F37): 17:5 (falta porque na fonte), 18:1 (ⲛⲁⲛ por extenso) e 18:16 (Sabaoth com a letra certa). O leitor independente conferiu as três de novo na imagem e não achou outra diferença no texto.
+- Consultas: Azevedo e Abbott-Smith em imagem, com a página de cada verbete na análise e nas notas; Strong pela camada de texto; LSJ por arquivo e identificador.
+- Conferência palavra por palavra: 0, 6, 3, 2 e 19 ⲁⲩⲱ (30), cada um com o seu "e". Remissões, números do LSJ e os casos da L146 tirados por script antes do leitor. O script mostra se a remissão existe; três remissões que existiam mas apontavam a frase errada foram achadas pelo leitor (P15).
+- Apoio inglês (MacDermot pela camada de texto e o inglês da fonte digital), lido depois do português: nenhuma omissão. Mudaram com o apoio, depois de reler o verbete: do seu ventre (18:15), cumprir-se (21:3) e completar-se [?] (21:19).
+- Leitor independente (um agente, cerca de 8 minutos): 18 propostas em pistis-sophia-017-021-leitor-independente.md, conferidas uma a uma e aceitas. No texto: tu o dizes para que compreendamos (18:2); a raça dos homens antes do verbo (18:6) e os anjos também (18:6 e 20:3); sobre esta palavra (18:14); foi a teu respeito que profetizou (18:17); eles que são Keme (18:20); adorou os seus pés (19:4); fiz voltarem-se (21:4); o cálculo, os efeitos e o percurso deles (21:7, 21:8 e 21:13); ficarão em um grande engano (21:15); o seu próprio percurso (21:22). Nos registros: o lugar de uma mudança de coluna e os números dos cadernos, que o aparato informa e não estão na margem do impresso.
+- Nomes novos: Mariham (Maria), Esaias (Isaías) e Keme (Egito), na tabela pistis-sophia.tsv. Termos novos no GLOSSARIO.md.
+- Leitores: pistis-sophia-leitura.html e pistis-sophia-leitura-fluida.html gerados com os vinte e um capítulos; estante gerada de novo.
+- Pendências para Walber: em REVISAO-PENDENTE, 18:22, 20:4 e 21:19, com marca no texto; 18:15 e 18:21, sem marca.
+- Não conferido: o texto de Isaías a que o capítulo 18 se refere; Petermann (1851), a tradução alemã de Schmidt e o dicionário de Crum, que não estão na pasta; a imagem do códice; MacDermot só pela camada de texto.
+- Tempo real do lote: cerca de 30 minutos (das 1:11 às 1:40). Plano atualizado. Nada enviado ao GitHub.
+
+## 25/12/2026: Evangelho de Tomé, conferência final das 20 páginas (etapa 10)
+
+- Unidades: 32,10 a 51,28 inteiro; 670 linhas, 281 notas, 114 ditos. Relatório em 05-traducao/nag-hammadi/01-evangelho-de-tome/_trabalho/conferencia-final/RELATORIO.md, com o script conferir-forma.py e o resultado dele, 0 erros.
+- Conferências: forma por script; Dilley contra a imagem de Layton, palavra por palavra, nas páginas 32 a 47 (PDF 57 a 89), sem palavra a mais ou a menos fora dos registros; português contra a glosa da análise nas mesmas páginas; concordância de 707 lemas no tratado inteiro; cabeçalhos dos 20 arquivos.
+- Texto mudado em quatro linhas: Disse-lhes (36,28) e Disse (36,35), como nas outras ocorrências; recolhem no lugar de apanham (40,32), o verbo de 34,6, com o Azevedo p. 38 / PDF 84 aberto em imagem; ponto final em 42,35. Nota T41-N09 completada; estado da página 32 atualizado.
+- Glossário: 16 linhas novas, com 18 termos; dezessete estavam nas listas das páginas e não tinham chegado ao glossário.
+- Leitores: tome-leitura.html e tome-leitura-fluida.html gerados. O gerador tocou também no leitor da Pistis Sophia e na estante, por causa dos capítulos novos da outra sessão; esses dois arquivos ficaram fora deste commit.
+- Não refeito: os verbetes já citados nas análises. Os 11 [?] continuam em REVISAO-PENDENTE.
+- Tempo real: cerca de 15 minutos, contra 45 previstos. Plano atualizado. Nada enviado ao GitHub.
+
+## 25/12/2026: Pistis Sophia, lote 6, capítulos 22 a 26
+
+- Unidades: 22:1 a 26:6; 8, 11, 5, 21 e 6 frases (51), 658 palavras, 39 notas. Arquivos: pistis-sophia-022.md a pistis-sophia-026.md e, em _trabalho, rascunho, cabeçalho, dados, análise, avisos e ficha de conferência de cada capítulo. O montar.py termina com 0 avisos nos cinco.
+- Fonte: texto digital do Coptic Scriptorium, conferido antes da tradução na imagem de Schmidt (Brill), p. 32, l. 5, a p. 37, l. 5 / PDF 84 a 94, com o aparato. Duas trocas de leitura (F37): 25:2 (divisão das palavras: ir em busca, e não luz) e 26:5 (Melchisedek com a letra do impresso). O leitor independente conferiu as duas de novo na imagem.
+- Consultas: Azevedo e Abbott-Smith em imagem, com a página de cada verbete na análise e nas notas; Strong pela camada de texto; LSJ por arquivo e identificador.
+- Conferência palavra por palavra: 3, 9, 3, 31 e 20 ⲁⲩⲱ (66), cada um com o seu "e". Remissões, números do LSJ e os casos da L146 tirados por script antes do leitor.
+- Apoio inglês (MacDermot pela camada de texto e o inglês da fonte digital), lido depois do português: nenhuma omissão e nenhuma mudança no texto; três notas ganharam uma leitura alternativa (23:4, 25:13 e 26:5).
+- Leitor independente (um agente, cerca de 6 minutos): 15 propostas em pistis-sophia-022-026-leitor-independente.md, conferidas uma a uma e aceitas; três entraram com outra redação (25:10; 26:1 e 26:6; 26:5). No texto: sejam recolhidos (23:11); estavam sem colchetes (25:6); a ordem de 25:10; costumam lançá-las (25:21); permanecendo [nisso] (26:1 e 26:6); os círculos deles e de dentro do sopro (26:5); a negação repetida nos quatro verbos (26:6), a mais importante, porque sem ela o português dizia o contrário.
+- Nomes novos: Filippos (Filipe) e Melchisedek (Melquisedeque), na tabela pistis-sophia.tsv. Termos novos no GLOSSARIO.md.
+- Leitores: pistis-sophia-leitura.html e pistis-sophia-leitura-fluida.html gerados com os vinte e seis capítulos; estante gerada de novo.
+- Pendências para Walber: em REVISAO-PENDENTE, 25:12 e 26:6, com marca no texto; 23:11, 25:18 e 26:5, sem marca.
+- Não conferido: Petermann (1851), a tradução alemã de Schmidt e o dicionário de Crum, que não estão na pasta; a imagem do códice; MacDermot só pela camada de texto.
+- Tempo real do lote: cerca de 25 minutos (das 1:51 às 2:16). Plano atualizado. Nada enviado ao GitHub.
+
+## 25/12/2026: Evangelho de Tomé, balanço (etapa 11)
+
+- Entrega: 05-traducao/nag-hammadi/01-evangelho-de-tome/balanco.md, com as nove partes pedidas em LICOES.md. Estado: rascunho conferido; aprovação de Walber pendente (etapa 12).
+- Conferência do balanço: contagens por script nos dados das páginas; as notas citadas existem e dizem o que o balanço afirma; os commits existem; as 14 dúvidas do Tomé seguem abertas em REVISAO-PENDENTE; o português das 670 linhas é igual nos dados e no leitor corrido, fora a forma dos nomes e as reticências das lacunas. Resultado das 105 propostas refeito pela seção 9 das vinte fichas: 90 aceitas, 8 em parte, 3 decididas por Walber e 4 não aceitas.
+- Corrigido no caminho: T32-N02 e T32-N07 e duas linhas do glossário, que ainda tratavam o vivente, o Todo e a forma do nome Jesus como escolhas em aberto (F116); o registro das diferenças da página 49, porque em 49,20 só a letra de Layton dá matar. Azevedo p. 165 e 166 / PDF 211 e 212 abertos em imagem: não há verbete para a forma de Dilley. O texto português não mudou.
+- Registros: L151 e o parágrafo do Tomé em LICOES.md; CATALOGO.md com o estado do livro e o uso do Azevedo, do Abbott-Smith e do Takla; plano atualizado. conferir-forma.py acusa agora nota com pergunta já respondida; resultado, 0 erros.
+- Tempo real: cerca de 5 minutos, contra 45 previstos. Nada enviado ao GitHub.
+
+## 25/12/2026: Evangelho de Tomé, aprovação de Walber (etapa 12)
+
+- Resposta de Walber à pergunta "Você aprova o Evangelho de Tomé como está?": "Aprovo o texto" (F132). O plano do livro está encerrado.
+- Registrado: estado das páginas 32 a 51, cinco títulos do glossário, balanço, lições, catálogo, progresso, plano e os textos de apresentação da versão de estudo e do leitor corrido. O texto português não mudou.
+- Continuam abertas as 14 dúvidas do Tomé em REVISAO-PENDENTE (F28). Continuam sem decisão a entrada do texto copta digital no git e a nota 23 do vault pessoal.
+- Nada enviado ao GitHub.
+
+## 25/12/2026: nota 23 do vault pessoal, Evangelho de Tomé
+
+- Com a resposta de Walber "Pode atualizar", a nota Claude Code/23 - Projeto Escrituras.md recebeu o estado do Tomé, seis lições do livro em cinco itens, os dicionários e as edições usados e o script de conferência. A linha da Pistis Sophia não foi tocada. A interface de linha de comando do Obsidian está desligada; a gravação foi direta no arquivo, com cópia antes e comparação depois.
+- CATALOGO.md, seção 12.4: índices do Codex II,2-7 no fim do volume I (PDF 265 em diante).
+
+## 25/12/2026: Evangelho de Tomé, texto copta no git (F133)
+
+- Entraram no git thomas_gospel.xml e FONTE.md, sem alteração; o SHA-256 do arquivo guardado no git é o do FONTE.md.
+
+## 25/12/2026: envio do Tomé e da Pistis Sophia ao GitHub (F134)
+
+- Antes do envio: nenhuma senha ou chave conhecida achada nos commits a enviar; a montagem do site foi testada numa cópia do commit, com a estante e os sete leitores.
+
+## 25/12/2026: Pistis Sophia, lote 7, capítulos 27 a 31
+
+- Unidades: 27:1 a 31:6; 13, 8, 8, 10 e 6 frases (45), 1.224 palavras, 63 notas. Arquivos: pistis-sophia-027.md a pistis-sophia-031.md e, em _trabalho, rascunho, cabeçalho, dados, análise, avisos e ficha de conferência de cada capítulo. O montar.py termina com 0 avisos nos cinco.
+- Fonte: texto digital do Coptic Scriptorium, conferido na imagem de Schmidt (Brill), p. 37, l. 5, a p. 46, l. 22 / PDF 94 a 112, com o aparato. Doze trocas de leitura (F37): 27:8 (duas); 28:4; 28:7; 30:3; 30:6; 30:8; 30:9 (três); 31:2 e 31:4. As que pesam no sentido: 30:6, querendo ser senhor, e não quis; 31:2, não tinha sabido; 31:4, o décimo segundo éon, e não os doze. A de 31:4 escapou da primeira conferência e só apareceu na comparação com a página inglesa, que tem nota sobre o ordinal; a linha foi ampliada, e a troca segue o copta do impresso. O leitor independente conferiu as doze de novo.
+- Os capítulos 30 e 31 foram lidos inteiros contra o impresso duas vezes: pelo agente, antes da tradução, e pelo leitor.
+- Consultas: Azevedo em imagem, com a página de cada verbete na análise e nas notas; Strong pela camada de texto; LSJ por arquivo e identificador.
+- Conferência palavra por palavra: 28, 14, 6, 17 e 11 ⲁⲩⲱ (76), cada um com o seu "e". Remissões, números do LSJ e os casos da L146 tirados por script antes do leitor, e as remissões lidas pelo sentido.
+- Apoio inglês (MacDermot pela camada de texto e o inglês da fonte digital), lido depois do português: nenhuma omissão. Diferenças mantidas nas fichas de conferência de 27, 30 e 31.
+- Leitor independente (um agente, cerca de 9 minutos): 21 propostas em pistis-sophia-027-031-leitor-independente.md, conferidas uma a uma e aceitas; três entraram com outra redação (27:8, 31:3 e a nota de 31:4). O que mais mudou: o ela e o ele escritos onde o verbo copta marca o gênero e o português deixava ler outro sujeito (29:5, 30:6, 30:8, 30:9); dentro do lugar, no lugar de no lugar de, que se lia em vez de (30:2, 30:3); abandonou os mistérios deles (30:4); tirar da Sophia (31:6).
+- Nomes novos: Pistis Sophia e Sophia, Authades e Ialdabaoth, na tabela pistis-sophia.tsv. A forma Authades, como nome, é proposta do agente, à espera de Walber. Termos novos no GLOSSARIO.md.
+- Leitores: pistis-sophia-leitura.html e pistis-sophia-leitura-fluida.html gerados com os trinta e um capítulos; estante gerada de novo.
+- Pendências para Walber: em REVISAO-PENDENTE, 31:3, com marca no texto; 27:6, 29:3, 29:4 e 31:4, sem marca.
+- Não conferido: Petermann (1851), a tradução alemã de Schmidt e o dicionário de Crum, que não estão na pasta; a imagem do códice; MacDermot só pela camada de texto.
+- Tempo real do lote: cerca de 35 minutos (das 8:41 às 9:15). Plano atualizado. Nada enviado ao GitHub: a ordem da F134 valeu só para o envio até o capítulo 26.
+
+## 25/12/2026: Pistis Sophia, lote 8, capítulos 32 a 36
+
+- Unidades: 32:1 a 36:16; 16, 18, 2, 7 e 16 frases (59), 1.512 palavras, 78 notas. Arquivos: pistis-sophia-032.md a pistis-sophia-036.md e, em _trabalho, rascunho, cabeçalho, dados, análise, avisos e ficha de conferência de cada capítulo. O montar.py termina com 0 avisos nos cinco.
+- Fonte: texto digital do Coptic Scriptorium, conferido na imagem de Schmidt (Brill), p. 46, l. 22, a p. 60, l. 4 / PDF 112 a 140, com o aparato. Dezesseis trocas de leitura (F37): seis no capítulo 32, cinco no 33, uma no 34 e quatro no 35. Os cinco capítulos foram lidos inteiros contra o impresso, palavra por palavra, antes da tradução.
+- Consultas: Azevedo em imagem, com a página de cada verbete na análise e nas notas; Abbott-Smith em imagem para Davi, Pedro, Sião, Judeia e Israel; Strong pela camada de texto; LSJ por arquivo e identificador (fonte/lsj-032-036.txt).
+- Salmos: os capítulos 33 e 36 trazem em copta os salmos 68 e 70 da Bíblia grega (69 e 71 nas Bíblias que seguem o hebraico). A tradução segue o copta do manuscrito e não foi acertada com a Septuaginta nem com Almeida; algumas notas apontam onde o copta se afasta da forma conhecida, sem comparação sistemática.
+- Conferência palavra por palavra: 56, 17, 0, 16 e 7 ⲁⲩⲱ (96), cada um com o seu "e". As remissões foram tiradas por script e lidas pelo sentido: cerca de quinze apontavam para a frase errada e foram corrigidas (L153).
+- Apoio inglês (MacDermot pela camada de texto e o inglês da fonte digital), lido depois do português: nenhuma omissão.
+- Leitor independente (um agente, cerca de 9 minutos): 22 propostas em pistis-sophia-032-036-leitor-independente.md, todas conferidas e aceitas, uma com outra redação. No texto mudaram catorze frases; as que pesam no sentido: 35:4, tirar toda a minha luz de mim (e não a luz que está em mim) e ela abandonou o seu mistério; 33:13, és tu que conheces; 33:7, senhor das forças passa a abrir o pedido seguinte; 36:9, profetizou a respeito dela. O leitor conferiu de novo na imagem as 16 trocas e não achou outra diferença; das páginas do Azevedo citadas, abriu 14, e as glosas conferem.
+- Nomes novos: Daueid, Petros, Israel, Sion e Ioudaia, na tabela pistis-sophia.tsv. Termos novos no GLOSSARIO.md.
+- Leitores: pistis-sophia-leitura.html e pistis-sophia-leitura-fluida.html gerados com os trinta e seis capítulos; estante gerada de novo.
+- Pendências para Walber: Deus com maiúscula ou minúscula na Pistis Sophia (PS32-N27; a F129 decidiu só o Evangelho de Tomé); e, em REVISAO-PENDENTE, 32:10, 33:4, 33:8 e 35:4, com marca no texto; sem marca, 33:17 e 36:9.
+- Não conferido: Petermann (1851), a tradução alemã de Schmidt, o dicionário de Crum e a edição da Septuaginta para os dois salmos; a imagem do códice; MacDermot só pela camada de texto.
+- Tempo real do lote: cerca de 45 minutos (das 9:20 às 10:05). Plano atualizado. Nada enviado ao GitHub: a ordem da F134 valeu só para o envio até o capítulo 26.
+
+## 25/12/2026: Pistis Sophia, Deus com maiúscula (F135)
+
+- Walber escolheu a maiúscula para Deus nos salmos e em 32:16. O texto já estava assim, provisoriamente, e não mudou. Fecha a pendência do lote 8 sobre a PS32-N27.
+- Atualizados: DECISOES.md, a nota PS32-N27, a linha do GLOSSARIO.md e os leitores gerados de novo. As dúvidas do REVISAO-PENDENTE.md continuam abertas. Nada enviado ao GitHub.
+
+## 25/12/2026: Dictionary of Qumran Aramaic (Cook) integrado
+
+- Walber pediu para integrar ao projeto o PDF Dictionary of Qumran Aramaic, de Edward M. Cook (Eisenbrauns, 2015). Cópia feita da pasta Downloads para 03-dicionarios/, com o nome recebido, como os demais arquivos desse tipo. O original continua em Downloads.
+- Conferido: 290 páginas PDF; folha de rosto e dados editoriais nas páginas PDF 5-6; página impressa = PDF menos 24 (PDF 101 = p. 77, PDF 201 = p. 177); camada de texto com hebraico quadrado nos verbetes; SHA-256 registrado no CATALOGO.md, seção 3.5.
+- O PDF fica fora do git pela regra do .gitignore. A obra tem direitos reservados: consultar e citar página, sem copiar verbetes para o texto final.
+- Uso: léxico próprio do aramaico de Qumran, para 1QapGen, 4Q201 e os próximos textos aramaicos, ao lado do Jastrow. Nenhum verbete foi consultado nesta inspeção.
+
+## 24/12/2026: exportação dos livros para o portal (F138)
 
 - gerar.py ganhou o modo --exportar <pasta>. Ele para se houver texto, tabela de nomes ou leitor alterado sem commit, porque o arquivo exportado leva o número do commit.
 - Conferência: o gerador antigo e o novo, rodados numa cópia da pasta, produziram a estante e os cinco leitores iguais byte a byte. A exportação trouxe 3.081 unidades.
 - Nada mudou em 05-traducao.
 
-## 25/12/2026: Regra da Comunidade, correções das auditorias do portal (F112)
+## 25/12/2026: Regra da Comunidade, correções das auditorias do portal (F139)
 
 - Fonte dos achados: auditorias independentes do Codex (24/12) e do Antigravity (25/12) no projeto do portal, avaliadas contra o hebraico de cada linha. Walber aprovou as 13 correções, com antes e depois.
 - Mudaram 19 linhas: I,10; III,4.9.18.19; IV,15.21.22; V,12.18; VI,27; VII,16; VIII,17.22; IX,1; X,21.22; XI,1.6. O original não mudou.
@@ -1455,3 +1735,9 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Saíram quatro marcas [?]: VIII,17, VIII,22 e IX,1 (mão elevada) e XI,6 (sabedoria oculta). A de VI,27 continua. REVISAO-PENDENTE.md e GLOSSARIO.md atualizados.
 - Nenhum dicionário foi aberto de novo. Em VI,27, o apoio é o paralelo de 1 Samuel 25:26.33; em III,4, o uso de מי נדה como água que purifica.
 - Leitura de estudo, leitor e estante gerados de novo. Nada foi publicado.
+
+## 25/12/2026: junção com o GitHub (F138 e F139)
+
+- A pasta local estava 41 commits atrás do GitHub, que já tinha o Evangelho de Tomé e a Pistis Sophia. Os dois históricos foram juntados sem descartar nada.
+- As decisões do portal tinham recebido os números F111 e F112, já usados no GitHub para o Evangelho de Tomé. Passaram a F138 e F139. As mensagens dos commits 37097b9 e c04676d ainda citam os números antigos.
+- gerar.py --exportar pula os livros em copta, com aviso: o formato do portal ainda não os recebe.

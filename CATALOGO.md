@@ -73,7 +73,7 @@ Todas trazem o texto copta e a tradução inglesa. O inglês sai limpo na extra�
 | Arquivo (em 01-fontes/copta-nag-hammadi, salvo indicação) | Conteúdo |
 |---|---|
 | Nag Hammadi Codex I (The Jung Codex), vol. I (textos) e vol. II (notas) | Oração do Apóstolo Paulo, Apócrifo de Tiago, Evangelho da Verdade, Tratado sobre a Ressurreição, Tratado Tripartite |
-| Nag Hammadi Codex II,2-7, vol. I | Evangelho de Tomé, Evangelho de Filipe, Hipóstase dos Arcontes |
+| Nag Hammadi Codex II,2-7, vol. I | Evangelho de Tomé, Evangelho de Filipe, Hipóstase dos Arcontes. O Tomé tem também copta digital em 01-fontes/copta-nag-hammadi/coptic-scriptorium-tome/ (F112) |
 | Nag Hammadi Codex II,2-7, vol. II | Sobre a Origem do Mundo, Exegese da Alma, Livro de Tomé o Atleta |
 | Nag Hammadi Codices III,2 and IV,2 | Evangelho dos Egípcios |
 | Nag Hammadi Codices III,3-4 and V,1 | Eugnostos e Sofia de Jesus Cristo |
@@ -83,6 +83,7 @@ Todas trazem o texto copta e a tradução inglesa. O inglês sai limpo na extra�
 | Nag Hammadi Codices IX and X | Melquisedeque, Pensamento de Norea, Testemunho da Verdade, Marsanes |
 | Nag Hammadi Codices XI, XII, XIII | Interpretação do Conhecimento, Exposição Valentiniana, Alógenes, Hipsifrone, Sentenças de Sexto (copta), Protenoia Trimórfica |
 | 01-fontes/copta-outros/Pistis Sophia.pdf | Códice Askew, texto de Schmidt com tradução de MacDermot, 826 páginas |
+| 01-fontes/copta-outros/coptic-scriptorium-pistis-sophia/ | Pistis Sophia, texto copta digital: Coptic SCRIPTORIUM sobre o texto do Projeto Marcion (edição de Petermann, 1851), livros 1 a 4 e pós-escrito, 148 capítulos, 28 arquivos TEI XML, 119.506 palavras, CC-BY 4.0; baixado em 24/12/2026 (F114); origem, conferência de amostra e limites em FONTE.md |
 | 01-fontes/copta-outros/The Books of Jeu and the Untitled Text in the Bruce Codex.pdf | Códice Bruce, mesma série, 371 páginas |
 
 Faltam na coleção os volumes dos códices IV, V (restante), VI e VII (restante), além do Apócrifo de João (II,1).
@@ -104,8 +105,11 @@ Faltam na coleção os volumes dos códices IV, V (restante), VI e VII (restante
 | Arquivo | Língua | Observação |
 |---|---|---|
 | 03-dicionarios/Ernest Klein - etymological dictionary of the hebrew language.pdf | Hebraico | Referência de consulta para o hebraico, sujeita a erros e limites (F28). Texto pesquisável, com OCR irregular nas letras hebraicas. |
+| 03-dicionarios/Dictionary of Qumran Aramaic (Edward C. Cook) (z-library.sk, 1lib.sk, z-lib.sk).pdf | Aramaico de Qumran | Edward M. Cook, Dictionary of Qumran Aramaic, Winona Lake, Eisenbrauns, 2015, direitos reservados. Recebido de Walber em 25/12/2026; 290 páginas PDF, 3.920.259 bytes, SHA-256 56d499c2e2cc8576c53d70bedb119514f953f3b0f672684a73c7bea6b6b82f1f, fora do git. Folha de rosto e dados editoriais conferidos nas páginas PDF 5-6. Página impressa = PDF menos 24 (conferido nas páginas PDF 101 e 201). Camada de texto com hebraico quadrado nos verbetes, útil para localizar; conferir o aramaico na imagem antes de citar. É o léxico próprio do corpus de Qumran (1QapGen, 4Q201 e demais textos aramaicos), complementar ao Jastrow, cujo corpus é targúmico e talmúdico. Nenhum verbete consultado nesta inspeção. |
 | 03-dicionarios/Koine Greek Dictionary - Abbott-Smith Lexicon.pdf | Grego do Novo Testamento | Indica os equivalentes hebraicos usados na Septuaginta. |
 | 03-dicionarios/1997-1997,_Strong_James,_Greek_Dictionary_of_the_New_Testament,_GR.pdf | Grego do Novo Testamento | Numeração de Strong. Texto limpo. |
+| 03-dicionarios/lsj-perseus/ (27 arquivos XML e FONTE.md) | Grego antigo, fora do Novo Testamento | Liddell-Scott-Jones, A Greek-English Lexicon, 9ª edição, Oxford, 1940, texto digital do Perseus Digital Library, CC BY-SA 4.0, baixado em 24/12/2026 (F120). 283.628.944 bytes, fora do git. Busca por ferramentas/lsj_achar.py; citar arquivo e identificador do verbete. |
+| 03-dicionarios/steindorff-koptische-grammatik-1904/ (PDF, texto extraído e FONTE.md) | Copta saídico, gramática | Georg Steindorff, Koptische Grammatik, 2ª edição, Berlim, 1904, em alemão; exemplar de Princeton no Archive.org, domínio público, baixado em 24/12/2026 (F123). 376 páginas PDF; página impressa = PDF − 26. Copta legível só na imagem; citar parágrafo e página. Folha de rosto conferida (PDF 9). |
 | 03-dicionarios/Coptict Dictionary - Azevedo J. - A Simplified Coptic Dictionary. Sahidic Dialect.pdf | Copta saídico | Referência para Nag Hammadi. OCR ruim; consultar pela imagem. |
 | 03-dicionarios/coptict dictionary - English Simplified.pdf | Copta boáirico | Apoio. Texto limpo em transliteração. |
 
@@ -174,8 +178,8 @@ Walber decidiu ordenar pela idade do manuscrito, do mais antigo para o mais rece
 | 2 | Manuscritos do Mar Morto, rolos bíblicos | século III a.C. ao I d.C. | por exemplo o Grande Rolo de Isaías (1QIsa-a) | não está na pasta | Buscar edição digital (F14) |
 | 3 | Codex Vaticanus | século IV | Novo Testamento grego, de Mateus a Hebreus 9:14 (volume que está na pasta) | 01-fontes/grego-vaticanus/Codex Vaticanus.pdf | Só imagem; buscar edição digital (F14) |
 | 4 | Codex Sinaiticus | século IV | Antigo Testamento grego (parcial, com Tobias, Judite, Sabedoria, Sirácida e Macabeus), Novo Testamento completo, Epístola de Barnabé, Pastor de Hermas | Tischendorf vol. 2, 3 e 4 | Só imagem; buscar edição digital (F14) |
-| 5 | Códices de Nag Hammadi | século IV | os tratados listados na seção 3.3 | edições Brill | Copta só em imagem; buscar edição digital (F14) |
-| 6 | Códice Askew e Códice Bruce | datação discutida, entre os séculos IV e VI | Pistis Sophia; Livros de Jeú e o Texto sem Título | edições Brill | Copta só em imagem; buscar edição digital (F14) |
+| 5 | Códices de Nag Hammadi | século IV | os tratados listados na seção 3.3 | edições Brill; Evangelho de Tomé também em 01-fontes/copta-nag-hammadi/coptic-scriptorium-tome/ | Evangelho de Tomé (II,2): escolhido por Walber (F111), copta digital de Dilley baixado (F112), em tradução por página do códice (F113); páginas 32 a 51, o tratado inteiro, em rascunho conferido, com balanço, aprovado por Walber em 25/12/2026 (F132). Demais tratados: copta só em imagem; nenhuma edição digital livre encontrada em 24/12/2026 (F14) |
+| 6 | Códice Askew e Códice Bruce | datação discutida, entre os séculos IV e VI | Pistis Sophia; Livros de Jeú e o Texto sem Título | edições Brill; Pistis Sophia também em 01-fontes/copta-outros/coptic-scriptorium-pistis-sophia/ | Pistis Sophia: copta digital baixado em 24/12/2026 (F114), amostra conferida contra a imagem da Brill; em tradução desde 24/12/2026 (F115): capítulos 1 a 36 de 148 em rascunho (445 frases), estilo aprovado por Walber (F118); lotes de até cinco capítulos a seguir. Códice Bruce: copta só em imagem; buscar edição digital (F14) |
 | 7 | Manuscritos gregos das Sentenças de Sexto | séculos X e XIV (Patmiensis 263 e Vaticanus Graecus 742) | Sentenças de Sexto | Chadwick | OCR do grego a conferir |
 | 8 | Códice de Leningrado | 1008 ou 1009 d.C. | Tanakh completo, 39 livros | UXLC (Tanach.txt.zip) | Pronto |
 | 9 | Obras com fontes ainda a completar | variável | 1 Enoque completo, 2 Enoque, 3 Enoque, Sefer haYashar, Talmud Babilônico; Jubileus em preparação comparada (F33) | Jubileus: Dillmann 1859 em ge'ez e fragmentos hebraicos; demais obras conforme levantamento | Jubileus: prólogo e capítulos 1-50 traduzidos de 07 a 09/12/2026 e revistos de 09 a 10/12/2026 (F49), estado rascunho revisto, [balanço](05-traducao/jubileus/01-edicao-comparada/balanco.md); demais originais a buscar (F15) |
@@ -186,11 +190,11 @@ Consequência da ordem escolhida: o trabalho começa pelos textos não bíblicos
 
 Texto grego digital do Antigo e do Novo Testamento. Ler unciais direto da imagem, página por página, é lento e sujeito a erro. Existem transcrições digitais do Sinaiticus e edições gregas em domínio público que resolvem isso.
 
-Texto copta digital de Nag Hammadi, pelo mesmo motivo.
+Texto copta digital de Nag Hammadi, pelo mesmo motivo. Achado em 24/12/2026 só para o Evangelho de Tomé (F112).
 
 Texto em ge'ez de 1 Enoque e um dicionário de ge'ez. Jubileus agora tem a edição etíope de Dillmann, 1859, em imagem, recebida em 07/12/2026; falta uma transcrição confiável e o léxico. As traduções inglesas continuam sendo apoio, nunca a origem do português.
 
-Um léxico grego que cubra a Septuaginta. Jastrow I-II foi recebido em 06/12/2026; ver atualização abaixo. O Abbott-Smith e o Strong cobrem só o vocabulário do Novo Testamento.
+Um léxico grego que cubra a Septuaginta. Jastrow I-II foi recebido em 06/12/2026; ver atualização abaixo. O Abbott-Smith e o Strong cobrem só o vocabulário do Novo Testamento. Atualização de 24/12/2026 (F120): o Liddell-Scott-Jones do Perseus está em 03-dicionarios/lsj-perseus/; é léxico do grego antigo em geral e cita a Septuaginta nos verbetes (sigla LXX, 5.565 vezes no texto), mas não é um léxico próprio da Septuaginta.
 
 Os manuscritos bíblicos do Mar Morto (por exemplo o Grande Rolo de Isaías) não estão na Study Edition, que traz só os textos não bíblicos.
 
@@ -208,7 +212,7 @@ Escrituras/
     grego-vaticanus/      Codex Vaticanus.pdf
     grego-outros/         Chadwick H. - The Sentences of Sextus.pdf
     copta-nag-hammadi/    os dez volumes de Nag Hammadi e o Apocalipse de Pedro
-    copta-outros/         Pistis Sophia.pdf, The Books of Jeu...pdf
+    copta-outros/         Pistis Sophia.pdf, The Books of Jeu...pdf, coptic-scriptorium-pistis-sophia/ (28 arquivos TEI XML e FONTE.md)
   02-apoio-ingles/        KJV, os três Enoque, Jubileus, Jasher, Talmud
   03-dicionarios/         Klein (hebraico), Abbott-Smith, Strong, Azevedo (saídico), Takla (boáirico)
   04-referencia/          Asimov, Klein (inglês)
@@ -238,6 +242,7 @@ Os nomes dos arquivos foram preservados. Esta relação fornece os caminhos exat
 ### 01-fontes/copta-outros
 
 - 01-fontes/copta-outros/Pistis Sophia.pdf
+- 01-fontes/copta-outros/coptic-scriptorium-pistis-sophia/ (FONTE.md e 28 arquivos pistis.sophia_*.xml)
 - 01-fontes/copta-outros/The Books of Jeu and the Untitled Text in the Bruce Codex.pdf
 
 ### 01-fontes/grego-outros
@@ -501,15 +506,17 @@ Levantamento de 15/12/2026, a pedido de Walber, a partir dos balanços de cada m
 
 | Obra | Arquivo | Para quê |
 |---|---|---|
-| Abbott-Smith, Manual Greek Lexicon | `03-dicionarios/Koine Greek Dictionary - Abbott-Smith Lexicon.pdf` | grego (Vaticanus, Sinaiticus) |
+| Abbott-Smith, Manual Greek Lexicon | `03-dicionarios/Koine Greek Dictionary - Abbott-Smith Lexicon.pdf` | grego (Vaticanus, Sinaiticus); palavras gregas do copta: já usado no Evangelho de Tomé, 24 e 25/12/2026; PDF = p + 14 |
 | Strong, Greek Dictionary of the New Testament | `03-dicionarios/1997-1997,_Strong_James,_Greek_Dictionary...pdf` | grego, apoio |
-| Azevedo, A Simplified Coptic Dictionary (saídico) | `03-dicionarios/Coptict Dictionary - Azevedo J. ...pdf` | copta saídico e licopolitano (Nag Hammadi) |
-| Takla, Coptic Dictionary (boáirico) | `03-dicionarios/coptict dictionary - English Simplified.pdf` | copta, só apoio (dialeto diferente do de Nag Hammadi) |
+| Liddell-Scott-Jones, A Greek-English Lexicon, 9ª ed., texto digital do Perseus (F120, acrescentado em 24/12/2026) | `03-dicionarios/lsj-perseus/` | grego fora do Novo Testamento: palavras gregas dentro do copta (Pistis Sophia, Nag Hammadi) e livros gregos |
+| Steindorff, Koptische Grammatik, 1904 (F123, acrescentado em 24/12/2026) | `03-dicionarios/steindorff-koptische-grammatik-1904/` | copta saídico, gramática (em alemão): Pistis Sophia e Nag Hammadi; PDF = p + 26 |
+| Azevedo, A Simplified Coptic Dictionary (saídico) | `03-dicionarios/Coptict Dictionary - Azevedo J. ...pdf` | copta saídico e licopolitano (Nag Hammadi): já usado no Evangelho de Tomé, 24 e 25/12/2026; PDF = p + 46 |
+| Takla, Coptic Dictionary (boáirico) | `03-dicionarios/coptict dictionary - English Simplified.pdf` | copta, só apoio (dialeto diferente do de Nag Hammadi): já usado no Evangelho de Tomé, 24 e 25/12/2026, em três notas |
 | DCH IV (Yodh-Lamedh) | `03-dicionarios/The Dictionary of Classical Hebrew Yodh-Lamedh (...).pdf` | hebraico |
 | La Sor, Hebrew Handbook; Biblical Lexicology (BZAW 443); Gesenius em djvu | `03-dicionarios/` | hebraico, método |
 | Glossário aramaico-grego-etíope de Milik (p. 367-407) | arquivo de Milik | 1 Enoque aramaico e ge'ez |
 | Groom, Sources for the investigation of meaning in the Hebrew Bible (tese, Open University, 2000) | `03-dicionarios/hebrew reference.pdf` | hebraico, método de sentido (não é dicionário) |
-| Índices das edições Brill de Nag Hammadi (o volume I do Codex I traz "Indices" no título; nos demais volumes, conferir) | `01-fontes/copta-nag-hammadi/` | copta: concordância do próprio corpus, junto com o Azevedo |
+| Índices das edições Brill de Nag Hammadi (Codex I: volume I, com "Indices" no título; Codex II,2-7: no fim do volume I, PDF 265 em diante; nos demais volumes, conferir) | `01-fontes/copta-nag-hammadi/` | copta: concordância do próprio corpus, junto com o Azevedo |
 | Cópia do Jastrow vol. I | `01-fontes/jubileus-diversos/14906.pdf` | igual ao de `03-dicionarios`; usar o de lá |
 | Traduções de apoio: KJV, Talmud, Jasher, Schodde (Jubileus), Nag Hammadi Library, Jay Winter, Schodde (Enoque) | `02-apoio-ingles/` | conferência de omissões |
 | Klein do inglês; Asimov | `04-referencia/` | não servem para o hebraico |

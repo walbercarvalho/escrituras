@@ -300,7 +300,7 @@ A citação corresponde a Yeshayahu 40,3, mas o texto seguido continua sendo 1QS
 
 Passagem: VIII,16-19.
 
-Por sua ruach de santidade mantém o possessivo da fonte sem resolver doutrina. Com mão elevada, ביד רמה, é expressão figurada de ação deliberada ou desafiadora; רום, elevar-se, Klein p. 611 / PDF 627. A imagem foi mantida, com o sentido no texto, [em desafio], e o [?] saiu (revisto em 25/12/2026, F112); não confundir רמה com רמיה, engano, de 22.
+Por sua ruach de santidade mantém o possessivo da fonte sem resolver doutrina. Com mão elevada, ביד רמה, é expressão figurada de ação deliberada ou desafiadora; רום, elevar-se, Klein p. 611 / PDF 627. A imagem foi mantida, com o sentido no texto, [em desafio], e o [?] saiu (revisto em 25/12/2026, F139); não confundir רמה com רמיה, engano, de 22.
 
 ### N22
 

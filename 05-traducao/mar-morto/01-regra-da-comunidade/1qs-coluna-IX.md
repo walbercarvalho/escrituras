@@ -172,7 +172,7 @@ e em todo seu domínio, conforme ordenou. E tudo o que se fizer com ele, aceitar
 
 Passagem: IX,1-2.
 
-A seção continua VIII,24-27: dois anos por inadvertência; ausência de retorno para a ação com mão elevada [em desafio] (revisto em 25/12/2026, F112). A expressão ביד רמה retoma VIII N21, com רום, Klein p. 611 / PDF 627. O complemento dias está escrito em 2, não em 1; não acrescentei dias nem completos à linha 1. שוגג é particípio, o que age por inadvertência.
+A seção continua VIII,24-27: dois anos por inadvertência; ausência de retorno para a ação com mão elevada [em desafio] (revisto em 25/12/2026, F139). A expressão ביד רמה retoma VIII N21, com רום, Klein p. 611 / PDF 627. O complemento dias está escrito em 2, não em 1; não acrescentei dias nem completos à linha 1. שוגג é particípio, o que age por inadvertência.
 
 ### N2
 

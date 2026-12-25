@@ -358,7 +358,7 @@ A imagem PDF 121 conserva ש supralinear em שחת e substitui טור באף ל�
 
 Passagem: X,20.
 
-Retirar a cólera dos injustos e não guardar cólera contra os que voltam são enunciados distintos. ארצה fica aceitarei, sem objeto inventado; a referência pessoal e o sentido de favor são discutíveis. Consulta anterior רצה, Klein p. 626-627 / PDF 642-643. Não suavizei a recusa de misericórdia. A negação com כול, no começo de 21, é total: de nenhum dos que se desviam, no lugar de todos os que se desviam (revisto em 25/12/2026, F112).
+Retirar a cólera dos injustos e não guardar cólera contra os que voltam são enunciados distintos. ארצה fica aceitarei, sem objeto inventado; a referência pessoal e o sentido de favor são discutíveis. Consulta anterior רצה, Klein p. 626-627 / PDF 642-643. Não suavizei a recusa de misericórdia. A negação com כול, no começo de 21, é total: de nenhum dos que se desviam, no lugar de todos os que se desviam (revisto em 25/12/2026, F139).
 
 ### N23
 

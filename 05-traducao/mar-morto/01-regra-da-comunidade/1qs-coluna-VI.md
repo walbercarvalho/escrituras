@@ -292,7 +292,7 @@ Rebelando-se [?] para באמרות: proposta de ligação a מרה, com grafia/f
 
 ### N20: VI,27
 
-[E] sua própria mão lhe fizer justiça [?]: ישע Hiphil salvar/ajudar, Klein p. 266 / PDF 282; יד mão/poder, p. 254 / PDF 270. O literal é sua mão trouxer salvação para ele, sem sentido claro numa lista de penas. O mesmo verbo com mão, em 1 Samuel 25:26.33, é fazer justiça por conta própria, como entende o apoio (revisto em 25/12/2026, F112). Esta proposta lê לוא como dativo לו com grafia plena. Alternativa importante: לוא negativo, sua mão não o salvar. A forma irregular ונ{א}נעש foi conservada no original, traduzida penalizado pelo contexto e pela consulta de ענש. [Um] traduz אח[ת], numeral parcialmente restaurado; [...] continua lacuna. [E a]quele e [e] correspondem a restaurações, não certeza sobre letras perdidas. O nome honrado continua em VII,1; o rolo não escreve YHWH aqui.
+[E] sua própria mão lhe fizer justiça [?]: ישע Hiphil salvar/ajudar, Klein p. 266 / PDF 282; יד mão/poder, p. 254 / PDF 270. O literal é sua mão trouxer salvação para ele, sem sentido claro numa lista de penas. O mesmo verbo com mão, em 1 Samuel 25:26.33, é fazer justiça por conta própria, como entende o apoio (revisto em 25/12/2026, F139). Esta proposta lê לוא como dativo לו com grafia plena. Alternativa importante: לוא negativo, sua mão não o salvar. A forma irregular ונ{א}נעש foi conservada no original, traduzida penalizado pelo contexto e pela consulta de ענש. [Um] traduz אח[ת], numeral parcialmente restaurado; [...] continua lacuna. [E a]quele e [e] correspondem a restaurações, não certeza sobre letras perdidas. O nome honrado continua em VII,1; o rolo não escreve YHWH aqui.
 
 ## Termos enviados ao glossário
 

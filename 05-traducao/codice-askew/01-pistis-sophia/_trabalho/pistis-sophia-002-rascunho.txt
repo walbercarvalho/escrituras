@@ -1,0 +1,176 @@
+# Pistis Sophia, capítulo 2: rascunho de trabalho (português, análise, notas, trocas).
+# O copta de cada frase vem de fonte/cap-002.txt; montar.py junta tudo em pistis-sophia-002-dados.json.
+# Marcas: "=== ref" abre a frase; "PT:" português; "AN:" análise; "%%%" troca F37; "+++" diferença não trocada;
+# "### id | frases | texto" nota; "***" termo novo.
+
+=== 2:1
+PT: Aconteceu, pois, estando os discípulos sentados uns com os outros sobre o monte das Oliveiras, dizendo estas palavras e alegrando-se em uma grande alegria e exultando muito,
+AN: Ⲍ: sinal de parágrafo da fonte digital, sem tradução (PS2-N01). ⲁⲥϣⲱⲡⲉ: perfeito I impessoal de ϣⲱⲡⲉ: aconteceu, como em 1:1. ϭⲉ: partícula posposta, pois (Azevedo p. 178 / PDF 224, aberta no capítulo 1). ⲉⲣⲉⲙ̅ⲙⲁⲑⲏⲧⲏⲥ ϩⲙⲟⲟⲥ: circunstancial com sujeito nominal (ⲉⲣⲉ), artigo plural ⲙ̅ e μαθητής, e ϩⲙⲟⲟⲥ, sentar-se, estar sentado (Azevedo p. 156 / PDF 202: to sit, be seated, dwell): estando os discípulos sentados. ⲙⲛ̅ⲛⲉⲩⲉⲣⲏⲩ: ⲙⲛ̅, com, e ⲛⲉⲩⲉⲣⲏⲩ, os seus companheiros; ⲉⲣⲏⲩ com possessivo é o pronome recíproco (Azevedo p. 20 / PDF 66: fellow, companion; each other, together, mutually): uns com os outros. ϩⲓϫⲙ̅: sobre (Azevedo p. 155 / PDF 201: upon, over). ⲡⲧⲟⲟⲩ: o monte (Azevedo p. 105 / PDF 151: mountain). ⲛ̅ⲛ̅ϫⲟⲉⲓⲧ: genitivo ⲛ̅, artigo plural ⲛ̅ e ϫⲟⲉⲓⲧ, oliveira, azeitonas (Azevedo p. 172 / PDF 218, que dá ⲡⲧⲟⲟⲩ ⲛ̅ ϫⲟⲉⲓⲧ, the Mt. of Olives): das oliveiras (PS2-N02). ⲉⲩϫⲱ: circunstancial, 3ª pl., de ϫⲱ, dizer: dizendo. ⲛ̅ⲛⲉⲓ̈ϣⲁϫⲉ: marca de objeto, demonstrativo plural ⲛⲉⲓ̈ e ϣⲁϫⲉ, palavra (forma fixada no Evangelho de Tomé, Azevedo p. 130 / PDF 176, não reaberta): estas palavras. ⲁⲩⲱ: e. ⲉⲩⲣⲁϣⲉ: circunstancial de ⲣⲁϣⲉ, alegrar-se (Azevedo p. 78 / PDF 124: to rejoice, exult; como nome, joy): alegrando-se. ϩⲛ̅ⲟⲩⲛⲟϭ ⲛ̅ⲣⲁϣⲉ: ϩⲛ̅, em, artigo indefinido ⲟⲩ, ⲛⲟϭ, grande (Azevedo p. 61 / PDF 107: big, great, large), e o nome ⲣⲁϣⲉ, alegria: em uma grande alegria. ⲁⲩⲱ: e. ⲉⲩⲧⲉⲗⲏⲗ: circunstancial de ⲧⲉⲗⲏⲗ (Azevedo p. 101 / PDF 147: to rejoice; como nome, joy): exultando, para separar de ⲣⲁϣⲉ (PS2-N03). ⲉⲙⲁϣⲟ: advérbio, muito (Azevedo p. 46 / PDF 92, em ⲙⲁϣⲟ: very, greatly).
+
+=== 2:2
+PT: e dizendo uns aos outros: Nós [somos] bem-aventurados, nós, mais do que todos os homens que [estão] sobre a terra,
+AN: ⲁⲩⲱ: e. ⲉⲩϫⲱ ⲙ̅ⲙⲟⲥ: circunstancial de ϫⲱ com o ⲙ̅ⲙⲟⲥ que só anuncia a fala (PS1-N11): dizendo. ⲛ̅ⲛⲉⲩⲉⲣⲏⲩ: dativo ⲛ̅ e o recíproco: uns aos outros. ϫⲉ: abre a fala: dois-pontos. ⲁⲛⲟⲛ ϩⲉⲛⲙⲁⲕⲁⲣⲓⲟⲥ ⲁⲛⲟⲛ: frase nominal: ⲁⲛⲟⲛ, nós; ϩⲉⲛ, artigo indefinido plural; o grego μακάριος (Strong 3107, PDF 291: supremely blest, fortunate; LSJ, arquivo 13, n64586: blessed, happy; bem-aventurado é a forma fixada no Evangelho de Tomé); e ⲁⲛⲟⲛ repetido no fim: nós [somos] bem-aventurados, nós. A frase nominal copta não tem verbo; o [somos] é da tradução. ⲡⲁⲣⲁ: grego παρά (Azevedo p. 70 / PDF 116: more than, usado no lugar de ⲉ na comparação; Strong 3844, PDF 354: beyond): mais do que (PS2-N04). ⲛ̅ⲣⲱⲙⲉ ⲧⲏⲣⲟⲩ: artigo plural, ⲣⲱⲙⲉ, homem (forma do Evangelho de Tomé, Azevedo p. 81 / PDF 127), e ⲧⲏⲣⲟⲩ, todos eles: todos os homens. ⲉⲧϩⲓϫⲙ̅ⲡⲕⲁϩ: relativo ⲉⲧ, ϩⲓϫⲙ̅, sobre, e ⲡⲕⲁϩ, a terra (forma do Evangelho de Tomé, Azevedo p. 31 / PDF 77): que [estão] sobre a terra; relativa sem verbo, como em 1:5.
+
+=== 2:3
+PT: porque o salvador nos revelou estas [coisas],
+AN: ϫⲉ: aqui causal: porque. ⲁⲡⲥⲱⲧⲏⲣ: perfeito I com sujeito nominal, artigo ⲡ e σωτήρ: o salvador (minúscula, como no capítulo 1). ϭⲗ̅ⲡ̅ ... ⲉⲃⲟⲗ: forma presa de ϭⲱⲗⲡ ⲉⲃⲟⲗ, descobrir, revelar (Azevedo p. 184 / PDF 230: to uncover, reveal, disclose; manifest): revelou, a forma fixada no Evangelho de Tomé. ⲛⲁⲓ̈: demonstrativo plural, objeto: estas [coisas]. ⲛⲁⲛ: dativo da 1ª pl.: nos.
+
+=== 2:4
+PT: e recebemos a plenitude e a consumação toda.
+AN: ⲁⲩⲱ: e. ⲁⲛϫⲓ: perfeito I, 1ª pl., de ϫⲓ (Azevedo p. 169 / PDF 215: to seize, take; to receive, accept): recebemos. ⲙ̅ⲡⲉⲡⲗⲏⲣⲱⲙⲁ: marca de objeto, artigo ⲡⲉ e πλήρωμα: a plenitude (capítulo 1). ⲙⲛ̅ⲡϫⲱⲕ: ⲙⲛ̅ entre nomes, e; ⲡϫⲱⲕ, a consumação (Azevedo p. 174 / PDF 220, aberta no capítulo 1). ⲧⲏⲣϥ̅: todo ele, no masculino singular; concorda com ⲡϫⲱⲕ e pode cobrir os dois nomes: a consumação toda (PS2-N05).
+
+=== 2:5
+PT: Estas [coisas], diziam-nas uns aos outros, estando Iesous sentado, afastado deles um pouco.
+AN: ⲛⲁⲓ̈: estas [coisas], objeto posto na frente. ⲉⲩϫⲱ ⲙ̅ⲙⲟⲟⲩ ... ⲡⲉ: ⲉⲩϫⲱ, 3ª pl. de ϫⲱ, com ⲙ̅ⲙⲟⲟⲩ, a elas, que retoma o objeto (as), e ⲡⲉ no fim, que costuma fechar o imperfeito (ⲛⲉⲩϫⲱ ... ⲡⲉ; Steindorff § 319 a 321, p. 150 e 151 / PDF 176 e 177, abertos no capítulo 1): diziam-nas. A forma do manuscrito é ⲉⲩϫⲱ, sem ⲛ na frente (PS2-N06). ⲉⲛⲉⲩⲉⲣⲏⲩ: preposição ⲉ e o recíproco: uns aos outros. ⲉⲣⲉⲓ̅ⲥ̅ ϩⲙⲟⲟⲥ: circunstancial com sujeito nominal: estando Iesous sentado. ⲉϥⲟⲩⲏⲩ: circunstancial, 3ª m. sing., de ⲟⲩⲏⲩ, qualitativo de ⲟⲩⲉ (Azevedo p. 114 / PDF 160: to become distant, far; ⲟⲩⲉ ⲉ, to be distant from): estando afastado. ⲉⲃⲟⲗ ⲙ̅ⲙⲟⲟⲩ: para fora deles, deles. ⲛ̅ⲟⲩϣⲏⲙ: advérbio (Azevedo p. 132 / PDF 178: ⲛ̅ ⲟⲩϣⲏⲙ, a little): um pouco.
+
+=== 2:6
+PT: Ora, aconteceu, no quinze da lua do mês de Tobe (ⲧⲱⲃⲉ, quinto mês do ano copta),
+AN: ⲁⲥϣⲱⲡⲉ ⲇⲉ: aconteceu, com a partícula δέ, que abre assunto novo: ora, aconteceu, como em 1:1. ϩⲙ̅: em. ⲡⲙⲛ̅ⲧⲏ: artigo m. sing. e ⲙⲛ̅ⲧⲏ, quinze (Azevedo p. 103 / PDF 149, em ϯⲟⲩ: a forma -ⲧⲏ faz as dezenas, ⲙⲛ̅ⲧⲏ fifteen; remissão na p. 51 / PDF 97): no quinze. ⲙ̅ⲡⲟⲟϩ: genitivo, artigo e ⲟⲟϩ (Azevedo p. 69 / PDF 115: moon): da lua. ⲙ̅ⲡⲉⲃⲟⲧ: genitivo, artigo e ⲉⲃⲟⲧ (Azevedo p. 17 / PDF 63: month): do mês. ⲛ̅ⲧⲱⲃⲉ: genitivo e o nome do mês (Azevedo p. 107 / PDF 153: the fifth month of the Coptic year): de Tobe; nome preservado, com o sentido entre parênteses na primeira ocorrência (PS2-N07).
+
+=== 2:7
+PT: que é o dia em que a lua costuma consumar-se,
+AN: ⲉⲧⲉⲛ̅ⲧⲟϥ ⲡⲉ: relativa de frase nominal: que é (PS1-N08). ⲡⲉϩⲟⲟⲩ: artigo e ϩⲟⲟⲩ (Azevedo p. 159 / PDF 205: day): o dia. ⲉϣⲁⲣⲉⲡⲟⲟϩ ϫⲱⲕ: relativo ⲉ com o hábito ϣⲁⲣⲉ e sujeito nominal (Steindorff § 301 e 302, p. 143 e 144 / PDF 169 e 170, abertos no capítulo 1; em 1:45 a mesma forma deu costumava dizer), ⲡⲟⲟϩ, a lua, e o verbo ϫⲱⲕ (Azevedo p. 174 / PDF 220: to finish, complete, end): em que a lua costuma consumar-se, isto é, ficar cheia (PS2-N07). ⲛ̅ϩⲏⲧϥ̅: nele; retoma o dia e fica dentro de em que.
+
+=== 2:8
+PT: naquele dia, pois, quando o sol saiu da sua base,
+AN: ⲙ̅ⲡⲉϩⲟⲟⲩ ... ⲉⲧⲙ̅ⲙⲁⲩ: ⲙ̅, em, o dia, e ⲉⲧⲙ̅ⲙⲁⲩ, aquele: naquele dia. ϭⲉ: pois; a análise da fonte digital dá aqui ⲕⲉ, mas a palavra é a partícula ϭⲉ. ⲛ̅ⲧⲉⲣⲉⲡⲣⲏ ⲉⲓ̅ ⲉⲃⲟⲗ: oração de tempo ⲛ̅ⲧⲉⲣⲉ com sujeito nominal (Steindorff § 496, p. 217 / PDF 243: a oração com ⲛ̅ⲧⲉⲣⲉ vem antes da principal e se traduz por als, quando), ⲡⲣⲏ, o sol (Azevedo p. 78 / PDF 124: sun), e ⲉⲓ ⲉⲃⲟⲗ, vir para fora, sair (Azevedo p. 25 / PDF 71: ⲉⲓ, to come, go): quando o sol saiu. ϩⲛ̅ⲧⲉϥⲃⲁⲥⲓⲥ: ϩⲛ̅, em, de dentro de, possessivo f. da 3ª m. sing. e o grego βάσις (Azevedo p. 10 / PDF 56: human foot; course; Strong 939, PDF 88: a pace, the foot; LSJ, arquivo 2, n19563: stepping, step; that with which one steps, a foot; that whereon one stands, base, pedestal; foundation; e, em astrologia, o mesmo que ὡροσκόπος): da sua base (PS2-N08).
+
+=== 2:9
+PT: saiu depois dele um grande poder de luz, luzindo muito, muito,
+AN: ⲁⲥⲉⲓ̅ ⲉⲃⲟⲗ: perfeito I, 3ª f. sing., de ⲉⲓ ⲉⲃⲟⲗ: saiu; é a oração principal depois da oração de tempo. ⲙⲛ̅ⲛ̅ⲥⲱϥ: ⲙⲛ̅ⲛ̅ⲥⲁ, depois de (Azevedo p. 50 / PDF 96: after, of time), com sufixo da 3ª m. sing., que retoma o sol: depois dele. ⲛ̅ϭⲓ: introduz o sujeito posto depois do verbo (Azevedo p. 65 / PDF 111). ⲟⲩⲛⲟϭ ⲛ̅ⲇⲩⲛⲁⲙⲓⲥ: artigo indefinido, ⲛⲟϭ, grande, e o grego δύναμις (Strong 1411, PDF 132: force, miraculous power; LSJ, arquivo 4, n28569: power, might, strength): um grande poder; poder é a palavra do capítulo 1 em de tríplice poder. ⲛ̅ⲟⲩⲟⲉⲓⲛ: de luz. ⲉⲥⲣ̅ⲟⲩⲟⲉⲓⲛ: circunstancial, 3ª f. sing., de ⲣ̅-ⲟⲩⲟⲉⲓⲛ, fazer luz (Azevedo p. 116 / PDF 162: to shine, make light): luzindo (PS2-N09). ⲉⲙⲁϣⲟ ⲉⲙⲁϣⲟ: muito, duas vezes, como no copta.
+
+=== 2:10
+PT: não havendo medida para a luz que ele é,
+AN: ⲉⲙⲛ̅ϣⲓ: circunstancial ⲉ, ⲙⲛ̅, não há (Azevedo p. 50 / PDF 96: there is/are not), e ϣⲓ, medida (Azevedo p. 133 / PDF 179: to measure, weigh; como nome, measure, weight, extent): não havendo medida. ⲉⲡⲟⲩⲟⲉⲓⲛ: preposição ⲉ, para, e a luz. ⲉⲧⲥ̅ⲟ ⲙ̅ⲙⲟϥ: relativo ⲉⲧ, sujeito ⲥ̅ (ela, o poder, feminino em copta), ⲟ, qualitativo de ⲉⲓⲣⲉ, ser (Azevedo p. 68 / PDF 114: ⲟ ⲛ̅, qualitativo de ⲉⲓⲣⲉ), e ⲙ̅ⲙⲟϥ, que retoma a luz: que ele é; em português o pronome concorda com poder (PS2-N10).
+
+=== 2:11
+PT: pois foi da luz das luzes que ele saiu,
+AN: ⲛ̅ⲧⲁⲥⲉⲓ ... ⲉⲃⲟⲗ: perfeito II (tempo segundo), 3ª f. sing., de ⲉⲓ ⲉⲃⲟⲗ; o peso da frase está no complemento: foi ... que ele saiu (PS1-N12; F124). ⲅⲁⲣ: partícula grega γάρ (Strong 1063, PDF 99: assigning a reason; for, because): pois, no começo da oração (PS2-N11). ϩⲙ̅ⲡⲟⲩⲟⲉⲓⲛ: de dentro da luz, da luz. ⲛ̅ⲧⲉⲛ̅ⲟⲩⲟⲉⲓⲛ: ⲛ̅ⲧⲉ, de, artigo plural e ⲟⲩⲟⲉⲓⲛ: das luzes.
+
+=== 2:12
+PT: e foi do último mistério que ele saiu,
+AN: ⲁⲩⲱ: e. ⲛ̅ⲧⲁⲥⲉⲓ ⲉⲃⲟⲗ: outra vez o perfeito II: foi ... que ele saiu. ϩⲙ̅ⲫⲁⲉ: ϩⲙ̅, de dentro de, e ⲫⲁⲉ, escrita de ⲡϩⲁⲉ, o último (Azevedo p. 145 / PDF 191, aberta no capítulo 1). ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ: mistério: do último mistério, como em 1:11.
+
+=== 2:13
+PT: que é o vigésimo quarto mistério, desde dentro até fora,
+AN: ⲉⲧⲉⲛ̅ⲧⲟϥ ⲡⲉ: que é. ⲡⲙⲉϩϫⲟⲩⲧⲁϥⲧⲉ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ: o vigésimo quarto mistério, como em 1:6. ϫⲓⲛⲛ̅ϩⲟⲩⲛ: ϫⲓⲛ, desde (Azevedo p. 170 / PDF 216: from, since, starting from), e ⲛ̅ϩⲟⲩⲛ, dentro (Azevedo p. 163 / PDF 209: within, inside): desde dentro. ϣⲁⲃⲟⲗ: ϣⲁ, até, e ⲃⲟⲗ, o lado de fora (ϩⲟⲩⲛ e ⲃⲟⲗ são o interior e o exterior do Evangelho de Tomé): até fora (PS2-N12). A fonte digital tem ϣⲁⲉⲃⲟⲗ; troca registrada.
+
+=== 2:14
+PT: estes que existem nas ordens do segundo espaço do primeiro mistério.
+AN: ⲛⲁⲓ̈ ⲉⲧϣⲟⲟⲡ: estes que existem, como em 1:7. ϩⲛ̅ⲛ̅ⲧⲁⲝⲓⲥ: ϩⲛ̅, em, artigo plural e τάξις: nas ordens. ⲛ̅ⲧⲉⲡⲙⲉϩⲥⲛⲁⲩ ⲛ̅ⲭⲱⲣⲏⲙⲁ: do segundo espaço. ⲛ̅ⲧⲉⲡⲓϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ: do primeiro mistério. Em 1:7 a frase não tinha as ordens.
+
+=== 2:15
+PT: Ora, ela, aquela força de luz, veio sobre Iesous e o rodeou todo,
+AN: ⲛ̅ⲧⲟⲥ: pronome independente, 3ª f. sing.: ela. ⲇⲉ: retoma a narração depois do parêntese sobre a origem do poder: ora. ⲧϭⲟⲙ ⲉⲧⲙ̅ⲙⲁⲩ: artigo f., ϭⲟⲙ (Azevedo p. 181 / PDF 227: power, strength, authority) e ⲉⲧⲙ̅ⲙⲁⲩ: aquela força; força separa ϭⲟⲙ de δύναμις, poder (PS2-N09). ⲛ̅ⲟⲩⲟⲉⲓⲛ: de luz. ⲁⲥⲉⲓ̅ ⲉϩⲣⲁⲓ̈ ⲉϫⲛ̅ⲓ̅ⲥ̅: perfeito I de ⲉⲓ, vir, com ⲉϩⲣⲁⲓ̈ ⲉϫⲛ̅, sobre (Azevedo p. 160 / PDF 206, dois verbetes ϩⲣⲁⲓ: parte de cima, que reforça outra preposição, com ⲉϩⲣⲁⲓ, up to, up onto; e parte de baixo, com ⲉϩⲣⲁⲓ ⲉϫⲛ̅, down onto; p. 25 / PDF 71: ⲉⲓ ⲉϩⲣⲁⲓ ⲉϫⲛ̅, to befall), e Iesous: veio sobre Iesous (PS2-N13). ⲁⲩⲱ: e. ⲁⲥⲕⲱⲧⲉ ⲉⲣⲟϥ: perfeito I de ⲕⲱⲧⲉ ⲉ, rodear (capítulo 1): o rodeou. ⲧⲏⲣϥ̅: todo ele: todo.
+
+=== 2:16
+PT: estando ele sentado, afastado dos seus discípulos,
+AN: ⲉϥϩⲙⲟⲟⲥ: circunstancial, 3ª m. sing., de ϩⲙⲟⲟⲥ: estando ele sentado. ⲉϥⲟⲩⲏⲩ ⲉⲃⲟⲗ: circunstancial de ⲟⲩⲏⲩ, estar afastado, com ⲉⲃⲟⲗ: afastado. ⲛ̅ⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ: ⲛ̅ (de, depois de ⲉⲃⲟⲗ) e os seus discípulos.
+
+=== 2:17
+PT: e ele tinha luzido muito, muito,
+AN: ⲁⲩⲱ: e. ⲛⲉⲁϥⲣ̅ⲟⲩⲟⲉⲓⲛ ⲡⲉ: ⲛⲉ diante do perfeito I, 3ª m. sing., de ⲣ̅-ⲟⲩⲟⲉⲓⲛ, com ⲡⲉ no fim: mais-que-perfeito (Steindorff § 319 a 321, p. 150 e 151 / PDF 176 e 177): tinha luzido, isto é, tinha passado a luzir (PS2-N14). ⲉⲙⲁϣⲟ ⲉⲙⲁϣⲟ: muito, muito.
+
+=== 2:18
+PT: não havendo medida para a luz que ele era.
+AN: ⲉⲙⲛ̅ϣⲓ ⲉⲡⲟⲩⲟⲉⲓⲛ: não havendo medida para a luz, como em 2:10. ⲉⲛⲉϥϣⲟⲟⲡ ⲙ̅ⲙⲟϥ: relativo ⲉ diante do imperfeito ⲛⲉϥ, ϣⲟⲟⲡ, qualitativo de ϣⲱⲡⲉ, existir, e ⲙ̅ⲙⲟϥ, que retoma a luz: que ele era, ao pé da letra como a qual ele existia; a outra leitura é em que ele existia (PS2-N10). A análise da fonte digital separa ⲉ-ⲛ-ⲉϥ como negação; a forma é o imperfeito ⲛⲉϥ.
+
+=== 2:19
+PT: E os discípulos não tinham visto Iesous em razão da grande luz em que ele existia, ou que ele era,
+AN: ⲁⲩⲱ: e. ⲉⲛⲉⲙ̅ⲡⲉⲙ̅ⲙⲁⲑⲏⲧⲏⲥ ⲛⲁⲩ: ⲉⲛⲉ (forma de ⲛⲉ; Steindorff § 319 a 321) diante do perfeito negativo ⲙ̅ⲡⲉ com sujeito nominal, e ⲛⲁⲩ, ver (Azevedo p. 58 / PDF 104: to look at, see, behold): os discípulos não tinham visto. ⲉⲓ̅ⲥ̅: preposição ⲉ, que marca o objeto de ⲛⲁⲩ, e Iesous. ⲉⲃⲟⲗ ⲙ̅ⲡⲛⲟϭ ⲛ̅ⲟⲩⲟⲉⲓⲛ: ⲉⲃⲟⲗ ⲛ̅, para fora de, a partir de (Azevedo p. 57 / PDF 103: ⲉⲃⲟⲗ ⲛ̅, out of, from within of), aqui com valor de causa: em razão da grande luz (PS2-N15). ⲉⲛⲉϥϣⲟⲟⲡ ⲛ̅ϩⲏⲧϥ̅: relativo com imperfeito, ϣⲟⲟⲡ e ⲛ̅ϩⲏⲧϥ̅, nela: em que ele existia. ⲏ̅: grego ἤ (Strong 2228, PDF 210: or): ou. ⲉⲛⲉϥϣⲟⲟⲡ ⲙ̅ⲙⲟϥ: que ele era, como em 2:18.
+
+=== 2:20
+PT: pois os seus olhos tinham escurecido em razão da grande luz em que ele existia.
+AN: ⲛⲉⲁⲛⲉⲩⲃⲁⲗ ... ϩⲧⲟⲙⲧⲙ̅ ⲡⲉ: ⲛⲉ diante do perfeito I com sujeito nominal, ⲛⲉⲩⲃⲁⲗ, os seus olhos (Azevedo p. 10 / PDF 56: eye), ϩⲧⲟⲙⲧⲙ̅ (Azevedo p. 162 / PDF 208: to be dark, be darkened) e ⲡⲉ: os seus olhos tinham escurecido. ⲅⲁⲣ: pois. ⲉⲃⲟⲗ ⲙ̅ⲡⲛⲟϭ ⲛ̅ⲟⲩⲟⲉⲓⲛ ⲉⲛⲉϥϣⲟⲟⲡ ⲛ̅ϩⲏⲧϥ̅: em razão da grande luz em que ele existia, como em 2:19.
+
+=== 2:21
+PT: Mas viam somente a luz, lançando para fora muitos raios de luz.
+AN: ⲁⲗⲗⲁ: mas. ⲛⲉⲩⲛⲁⲩ ... ⲡⲉ: imperfeito, 3ª pl., de ⲛⲁⲩ: viam. ⲙ̅ⲙⲁⲧⲉ: somente (capítulo 1). ⲉⲡⲟⲩⲟⲉⲓⲛ: a luz, objeto com ⲉ. ⲉϥⲛⲟⲩϫⲉ ⲉⲃⲟⲗ: circunstancial, 3ª m. sing., de ⲛⲟⲩϫⲉ (Azevedo p. 65 / PDF 111: to throw, cast, hurl), com ⲉⲃⲟⲗ, para fora: lançando para fora; o sujeito ϥ pode ser a luz, masculina em copta, ou Iesous (PS2-N16). ⲛ̅ϩⲉⲛⲁⲕⲧⲓⲛ: marca de objeto, artigo indefinido plural e o grego ἀκτίς, pela forma ἀκτίν (LSJ, arquivo 1, n3751: ray, beam; nominativo ἀκτίν em gramático antigo; sem verbete no Strong): raios. ⲛ̅ⲟⲩⲟⲉⲓⲛ: de luz. ⲉⲛⲁϣⲱⲟⲩ: circunstancial de ⲛⲁϣⲉ-, ⲛⲁϣⲱ= (Azevedo p. 58 / PDF 104: to be many, much, numerous), com sufixo da 3ª pl.: sendo eles muitos: muitos.
+
+=== 2:22
+PT: E os raios de luz não eram iguais uns com os outros,
+AN: ⲁⲩⲱ: e. ⲛⲉⲩϣⲏϣ ⲁⲛ ⲡⲉ: imperfeito, 3ª pl., de ϣⲏϣ, qualitativo de ϣⲱϣ (Azevedo p. 142 / PDF 188: to make equal; qualitativo, to be equal), com a negação ⲁⲛ: não eram iguais. ⲙⲛ̅ⲛⲉⲩⲉⲣⲏⲩ: uns com os outros. ⲛ̅ϭⲓⲛ̅ⲁⲕⲧⲓⲛ ⲛ̅ⲟⲩⲟⲉⲓⲛ: sujeito posto depois: os raios de luz.
+
+=== 2:23
+PT: e a luz era de várias espécies
+AN: ⲁⲩⲱ: e. ⲛⲉⲣⲉⲡⲟⲩⲟⲉⲓⲛ ⲛⲉϥⲟ ... ⲡⲉ: imperfeito com sujeito nominal (ⲛⲉⲣⲉ), retomado por outro imperfeito com pronome (ⲛⲉϥ), e ⲟ ⲛ̅, ser: a luz, ela era; o português diz uma vez só. ⲙ̅ⲙⲓⲛⲉ ⲙⲓⲛⲉ: ⲙⲓⲛⲉ (Azevedo p. 49 / PDF 95: kind, sort, species, quality, manner) repetido: de espécie espécie, isto é, de várias espécies (PS2-N17).
+
+=== 2:24
+PT: e era de vários tipos, desde baixo para cima,
+AN: ⲁⲩⲱ: e. ⲛⲉϥⲟ̅ ⲛ̅ⲧⲩⲡⲟⲥ ⲧⲩⲡⲟⲥ ⲡⲉ: imperfeito de ⲟ ⲛ̅ e o grego τύπος repetido (tipo, no capítulo 1): era de tipo tipo: de vários tipos. ϫⲓⲛⲙ̅ⲡⲉⲥⲏⲧ: ϫⲓⲛ, desde, e ⲙ̅ⲡⲉⲥⲏⲧ, embaixo (Azevedo p. 20 / PDF 66: ⲙ̅ ⲡⲉⲥⲏⲧ, below, down below): desde baixo. ⲉⲧⲡⲉ: advérbio de direção (Azevedo p. 105 / PDF 151: ⲉⲧⲡⲉ, upward): para cima; ao pé da letra, para o céu (PS2-N17).
+
+=== 2:25
+PT: sendo um mais excelente do que outro muitas vezes, em uma grande glória de luz sem medida.
+AN: ⲉⲣⲉⲟⲩⲁ ⲥⲟⲧⲡ̅: circunstancial com sujeito ⲟⲩⲁ, um, e ⲥⲟⲧⲡ̅, qualitativo de ⲥⲱⲧⲡ (Azevedo p. 95 / PDF 141: to select, choose; qualitativo, to be chosen, excellent; com ⲉ, comparativo: to be better): sendo um mais excelente. ⲉⲟⲩⲁ: ⲉ da comparação e ⲟⲩⲁ: do que outro. ⲧⲙ̅ⲡⲥⲟⲡ: locução de ⲥⲟⲡ, vez (Azevedo p. 91 / PDF 137, fim do verbete ⲥⲟⲡ: ⲧⲙ̅ⲡⲥⲟⲡ, many times; remissão na p. 103 / PDF 149): muitas vezes (PS2-N18). ϩⲛ̅ⲟⲩⲛⲟϭ ⲛ̅ⲉⲟⲟⲩ: em uma grande glória (ⲉⲟⲟⲩ: Azevedo p. 19 / PDF 65: honor, glory). ⲛⲟⲩⲉⲓⲛ: forma do manuscrito para ⲛ̅ⲟⲩⲟⲉⲓⲛ: de luz. ⲛ̅ⲁⲧϯϣⲓ ⲉⲣⲟϥ: ⲛ̅ atributivo, ⲁⲧ, prefixo de negação (Azevedo p. 7 / PDF 53), ϯ-ϣⲓ, dar medida (Azevedo p. 133 / PDF 179: ⲁⲧϯ-ϣⲓ, unmeasured, unrestricted), e ⲉⲣⲟϥ, a ele: a que não se dá medida: sem medida. A fonte digital traz um ϥ anulado depois de ⲥⲟⲧⲡ̅ (PS2-N18).
+
+=== 2:26
+PT: Alcançava desde a parte de baixo da terra até os céus.
+AN: ⲛⲉϥϫⲓ: imperfeito, 3ª m. sing., sem ⲡⲉ, de ϫⲓ (Azevedo p. 169 / PDF 215: to seize, take; to receive; to strike, reach): alcançava; o sujeito é a luz (ⲟⲩⲟⲉⲓⲛ, masculino) e não aparece em português. ϫⲓⲛⲡⲉⲥⲏⲧ: desde, e ⲡⲉⲥⲏⲧ, com artigo, a parte de baixo (Azevedo p. 20 / PDF 66: ⲉⲥⲏⲧ, ground, bottom, lower part). ⲙ̅ⲡⲕⲁϩ: da terra. ϣⲁϩⲣⲁⲓ̈ ⲉ: até (Azevedo p. 160 / PDF 206: ϣⲁ ϩⲣⲁⲓ ⲉ, up to, even to). ⲙ̅ⲡⲏⲩⲉ: artigo plural e ⲡⲏⲩⲉ, plural de ⲡⲉ, céu (forma do Evangelho de Tomé, Azevedo p. 72 / PDF 118): os céus (PS2-N19).
+
+=== 2:27
+PT: E quando os discípulos viram aquela luz, ficaram em um grande medo e em uma grande perturbação.
+AN: Ⲍ: sinal de parágrafo. ⲁⲩⲱ: e. ⲛ̅ⲧⲉⲣⲉⲙ̅ⲙⲁⲑⲏⲧⲏⲥ ⲛⲁⲩ: oração de tempo com sujeito nominal: quando os discípulos viram. ⲉⲡⲟⲩⲟⲉⲓⲛ ⲉⲧⲙ̅ⲙⲁⲩ: aquela luz. ⲁⲩϣⲱⲡⲉ ϩⲛ̅: perfeito I, 3ª pl., de ϣⲱⲡⲉ, vir a estar, com ϩⲛ̅, em: ficaram em. ⲟⲩⲛⲟϭ ⲛ̅ϩⲟⲧⲉ: um grande medo (ϩⲟⲧⲉ: Azevedo p. 159 / PDF 205: fear). ⲁⲩⲱ: e. ϩ̅ⲛ̅ⲟⲩⲛⲟϭ ⲛ̅ϣⲧⲟⲣⲧⲣ̅: em uma grande perturbação (ϣⲧⲟⲣⲧⲣ̅: perturbar, ser perturbado, forma do Evangelho de Tomé, Azevedo p. 138 / PDF 184, não reaberta; aqui como nome).
+
+# Trocas F37: ref | esqueleto da forma recebida (letras sem traços) | forma de trabalho | onde está no impresso | motivo
+%%% 2:13 | ϣⲁⲉⲃⲟⲗ | ϣⲁⲃⲟⲗ | Schmidt p. 5, l. 3 (PDF 30), ampliada a 400 dpi | O impresso tem ϣⲁ ⲃⲟⲗ, sem ⲉ; por cima da linha, depois de ϣⲁ, fica a marca do começo da página ⲉ do códice. A mesma expressão aparece como ϣⲁⲃⲟⲗ na fonte digital em 6:11. Sem lema no aparato. O terceiro passo da F37 (dicionário para a forma recebida) não se aplica: ϣⲁ, ⲉⲃⲟⲗ e ⲃⲟⲗ têm verbete e a diferença é só de escrita. Não muda o sentido.
+
+# Diferenças entre a fonte digital e Schmidt que não viraram troca
++++ 2:25: a fonte digital tem ⲥⲟⲧⲡ̅ϥ̇̅, com um ϥ anulado por ponto; Schmidt imprime ⲥⲟⲧⲡ̅ (p. 5, l. 17, ampliada) e anota no aparato da linha 17 que o manuscrito tinha ⲥⲟⲧⲡ̅ϥ e que o ϥ foi anulado. A mesma palavra.
++++ 2:25: a fonte digital tem ⲛ̅ⲉⲟⲟⲩ; o aparato da linha 17 diz que o manuscrito tinha ⲛ̅ⲟⲟⲩ e que o ⲉ foi posto por cima. A fonte digital e o impresso dão a forma corrigida.
++++ 2:25: a fonte digital tem ⲛⲟⲩⲉⲓⲛ, sem traço e sem o segundo ⲟ; o aparato da linha 18 dá ⲛ̅ⲟⲩⲉⲓⲛ como leitura do manuscrito e Schmidt imprime ⲛ̅ⲟⲩ⟨ⲟ⟩ⲉⲓⲛ, com o ⲟ suprido (p. 5, l. 18, ampliada). Fica a forma do manuscrito; é a mesma palavra, luz (PS2-N18).
++++ 2:27: a fonte digital tem ϩ̅ⲛ̅ⲟⲩⲛⲟϭ, com traço também no ϩ; o impresso tem ϩⲛ̅ ⲟⲩⲛⲟϭ (p. 5, l. 21 e 22: ϩⲛ̅ ⲟⲩ- fecha a linha 21 e ⲛⲟϭ abre a 22). Só o sinal muda.
++++ 2:24-25: o impresso tem um ponto entre as linhas 16 e 17 da p. 5, por baixo do ϫ de ϫⲓⲛ (l. 16) e por cima do fim de ⲧⲙ̅ⲡⲥⲟⲡ (l. 17), que a fonte digital não tem; não é seguro a qual das duas linhas ele pertence, e a lista de sinais da edição (PDF 20) não explica o ponto.
++++ Pontos, apóstrofos, traços por cima das letras e divisão das palavras: diferem como no capítulo 1 (convenções de edição); fica a fonte digital. A pontuação do português é da tradução.
++++ Marcas de página do códice: pelo impresso, a segunda coluna de ⲇ começa dentro de 2:3, antes de ⲡⲥⲱⲧⲏⲣ (p. 4, l. 17; a marca vem na margem entre colchetes, [ⲇ b]), a página ⲉ começa dentro de 2:13, depois de ϣⲁ (p. 5, l. 3), e a segunda coluna de ⲉ dentro de 2:22, no meio de ⲙⲛ̅ⲛⲉⲩⲉⲣⲏⲩ (p. 5, l. 14). As marcas {AQ} da fonte digital ficam em 2:13 e 2:22 e são aproximadas.
++++ Não conferido: se cada diferença vem da edição de Petermann (1851), da cópia do Marcion Project ou de emenda de Schmidt. Petermann não foi aberto.
+
+# Notas
+### PS2-N01 | 2:1 | Aconteceu, pois. O capítulo abre com ⲁⲥϣⲱⲡⲉ ϭⲉ: aconteceu, e a partícula ϭⲉ, pois, que liga ao que veio antes (os discípulos pensavam que nada havia além daquele mistério). Em 1:1 e em 2:6 a partícula é outra, ⲇⲉ, traduzida por ora. O sinal Ⲍ, que a fonte digital põe no começo de 2:1 e de 2:27, marca parágrafo e não se traduz; o impresso de Schmidt abre parágrafo nos mesmos lugares. A divisão em capítulos é dos editores.
+### PS2-N02 | 2:1 | Monte das Oliveiras. O copta diz o monte das oliveiras (ⲡⲧⲟⲟⲩ ⲛ̅ⲛ̅ϫⲟⲉⲓⲧ), com as duas palavras comuns da língua; o Azevedo (p. 172 / PDF 218) registra a expressão como o nome do monte. Por ser nome de lugar feito de palavras traduzíveis, vai traduzido, com maiúscula em Oliveiras. Volta em 6:11 e 6:13.
+### PS2-N03 | 2:1 | Alegrando-se, exultando. O copta usa dois verbos, ⲣⲁϣⲉ e ⲧⲉⲗⲏⲗ, que o Azevedo traduz pela mesma palavra inglesa (to rejoice; p. 78 / PDF 124 e p. 101 / PDF 147). A tradução guarda dois verbos: alegrar-se para ⲣⲁϣⲉ, que também é o nome alegria, e exultar para ⲧⲉⲗⲏⲗ. Em uma grande alegria traduz ϩⲛ̅ⲟⲩⲛⲟϭ ⲛ̅ⲣⲁϣⲉ palavra por palavra (em, uma, grande, alegria); o copta repete a raiz do verbo no complemento e o português faz o mesmo. Os dois verbos voltam juntos em 6:6.
+### PS2-N04 | 2:2 | Nós [somos] bem-aventurados, nós; mais do que. O copta põe o pronome ⲁⲛⲟⲛ antes e depois do predicado e não tem verbo; o [somos] fecha a frase em português. μακάριος é bem-aventurado, como no Evangelho de Tomé. ⲡⲁⲣⲁ é a preposição grega παρά, que o copta usa na comparação (Azevedo p. 70 / PDF 116: more than); ao pé da letra, bem-aventurados para além de todos os homens. Os homens (ⲣⲱⲙⲉ) são os seres humanos.
+### PS2-N05 | 2:3-4 | Revelou; a plenitude e a consumação toda. ϭⲱⲗⲡ ⲉⲃⲟⲗ é descobrir, tirar a cobertura; revelar é a forma fixada no Evangelho de Tomé. Estas [coisas] traduz o demonstrativo plural ⲛⲁⲓ̈, sem nome. ⲧⲏⲣϥ̅ (todo, no singular masculino) vem depois dos dois nomes e concorda com consumação (ϫⲱⲕ, masculino em copta); a tradução deixa o toda no fim, onde pode valer para os dois. Plenitude e consumação são as palavras do capítulo 1 (1:15, 1:46, 1:48).
+### PS2-N06 | 2:5 | Estas [coisas], diziam-nas. O manuscrito tem ⲛⲁⲓ̈ ⲉⲩϫⲱ ⲙ̅ⲙⲟⲟⲩ ... ⲡⲉ. O ⲡⲉ no fim é o que fecha o imperfeito (ⲛⲉⲩϫⲱ ... ⲡⲉ, diziam), mas a forma do verbo é ⲉⲩϫⲱ, sem ⲛ. Há três leituras: imperfeito escrito sem o ⲛ depois do ⲓ̈ de ⲛⲁⲓ̈; oração de circunstância (dizendo eles estas coisas), como em 4:5 e 6:13, que não têm ⲡⲉ; ou tempo segundo (era isto que diziam). A tradução segue o ⲡⲉ e lê imperfeito; não muda a forma do manuscrito. O sentido da frase não depende da escolha. Schmidt imprime a mesma forma e não anota nada. Um pouco traduz ⲛ̅ⲟⲩϣⲏⲙ; em 6:11 a mesma frase diz ⲛ̅ⲟⲩⲕⲟⲩⲓ̈, com outra palavra, e a tradução é a mesma (o Azevedo dá a little para as duas, p. 132 / PDF 178 e p. 36 / PDF 82).
+### PS2-N07 | 2:6-7 | No quinze da lua do mês de Tobe; consumar-se. O copta diz o quinze da lua, com o número e o artigo, como o português diz o dia quinze. Tobe (ⲧⲱⲃⲉ) é o quinto mês do ano copta (Azevedo p. 107 / PDF 153); fica na forma em que foi registrado, com o sentido entre parênteses na primeira ocorrência. A que dias do nosso calendário ele corresponde não está em livro da pasta e não foi conferido. Consumar-se traduz ϫⲱⲕ, o verbo do nome consumação (1:15): o dia em que a lua se completa, isto é, o dia de lua cheia. Costuma traduz a forma do hábito (ϣⲁⲣⲉ), como em 1:45. A frase volta em 3:6-7. O parêntese de Tobe dá uma descrição do nome, não a tradução de uma palavra, e por isso vem sem aspas; ele se repete na primeira ocorrência de cada capítulo (F11).
+### PS2-N08 | 2:8 | Da sua base. βάσις é, nos dicionários da pasta, passo, andar; pé; e aquilo sobre que se está de pé: base, pedestal, fundamento (LSJ, arquivo 2, n19563; o Azevedo, p. 10 / PDF 56, dá human foot; course; o Strong 939, a pace, the foot). O LSJ registra ainda um uso de astrologia, em que βάσις é o mesmo que ὡροσκόπος, o ponto do céu que nasce no horizonte. O copta diz que o sol saiu (ⲉⲓ ⲉⲃⲟⲗ) de dentro da sua βάσις: base, o lugar onde ele se firma e de onde sai, é o sentido que cabe com o verbo. A outra leitura é saiu no seu curso (course, do Azevedo), que pede outra preposição em português. Fica base, sem marca de dúvida, porque o sentido está no dicionário; a escolha entre base e curso vai para a revisão.
+### PS2-N09 | 2:9, 2:15 | Poder e força; luzindo. O texto chama a mesma coisa de δύναμις (2:9) e de ϭⲟⲙ (2:15). A tradução guarda as duas palavras: poder para a grega, como em de tríplice poder (1:19), e força para a copta (Azevedo p. 181 / PDF 227: power, strength, authority). ⲣ̅-ⲟⲩⲟⲉⲓⲛ é, ao pé da letra, fazer luz (Azevedo p. 116 / PDF 162: to shine, make light); luzir guarda a palavra luz dentro do verbo. Muito, muito repete ⲉⲙⲁϣⲟ ⲉⲙⲁϣⲟ. Em português o pronome que retoma poder é ele (2:10 a 2:12); o copta usa o feminino, porque δύναμις é feminino.
+### PS2-N10 | 2:10, 2:18-19 | Não havendo medida; a luz que ele é, que ele era, em que ele existia. ϣⲓ é medida (Azevedo p. 133 / PDF 179); ⲉⲙⲛ̅ϣⲓ ⲉ é, ao pé da letra, não havendo medida para. Em 2:10 o copta diz ⲉⲧⲥ̅ⲟ ⲙ̅ⲙⲟϥ, com ⲟ, ser: a luz que ele é. Em 2:18 e no fim de 2:19 diz ⲉⲛⲉϥϣⲟⲟⲡ ⲙ̅ⲙⲟϥ, com ϣⲟⲟⲡ, existir, e a mesma palavra ⲙ̅ⲙⲟϥ; pela frase paralela de 2:10 a tradução lê a luz que ele era (existir como). ⲙ̅ⲙⲟϥ também pode dizer nele, e a leitura seria a luz em que ele existia, igual à de ⲛ̅ϩⲏⲧϥ̅. O próprio texto põe as duas formas lado a lado em 2:19, ligadas por ou (ⲏ̅): em que ele existia, ou que ele era. Esse ou pode separar duas coisas (a luz em volta dele e a luz que ele é) ou dar duas maneiras de dizer a mesma. A tradução guarda as duas formas e o ou.
+### PS2-N11 | 2:11-12 | Pois; foi ... que ele saiu. ⲅⲁⲣ é a partícula grega γάρ, que dá a razão do que se disse (Strong 1063). Vai como pois no começo da oração. ϭⲉ, que tira consequência ou retoma, vai como pois depois da primeira palavra, entre vírgulas (2:1, 2:8). A posição separa as duas em português, como separa o pois explicativo do conclusivo. ⲛ̅ⲧⲁⲥⲉⲓ é tempo segundo (perfeito II), traduzido por foi ... que no livro inteiro (F124; PS1-N12): o peso está em de onde o poder saiu. Luz das luzes: ⲡⲟⲩⲟⲉⲓⲛ ⲛ̅ⲧⲉⲛ̅ⲟⲩⲟⲉⲓⲛ, com o segundo nome no plural.
+### PS2-N12 | 2:13 | Desde dentro até fora. ϫⲓⲛ ⲛ̅ϩⲟⲩⲛ ϣⲁ ⲃⲟⲗ: ϩⲟⲩⲛ e ⲃⲟⲗ são as palavras de interior e exterior (Evangelho de Tomé; 1:5), aqui em uso de advérbio, e por isso dentro e fora. Em 1:6 a mesma conta do vigésimo quarto mistério vinha com para fora e para baixo. Volta em 6:10 e 6:11. Texto: a fonte digital tem ϣⲁⲉⲃⲟⲗ; o impresso tem ϣⲁ ⲃⲟⲗ e a tradução segue o impresso (troca registrada, F37); o sentido é o mesmo.
+### PS2-N13 | 2:15 | Ora, ela; veio sobre Iesous. ⲇⲉ retoma a narração depois de 2:10-14, que explicam de onde o poder saiu; vai como ora, a mesma palavra de 1:1 e 2:6. ⲉⲓ ⲉϩⲣⲁⲓ̈ ⲉϫⲛ̅: ⲉⲓ é vir, ⲉϫⲛ̅ é sobre, e ⲉϩⲣⲁⲓ̈ reforça a preposição; o Azevedo (p. 160 / PDF 206) tem dois ϩⲣⲁⲓ, parte de cima e parte de baixo, e dá ⲉϩⲣⲁⲓ ⲉϫⲛ̅ tanto por para cima sobre como por para baixo sobre. O copta não diz se a força subiu ou desceu até Iesous; a tradução diz veio sobre e não escolhe. A mesma expressão volta em 3:1; em 4:17 o texto diz só ⲉⲓ ⲉϫⲛ̅.
+### PS2-N14 | 2:17 | Tinha luzido. ⲛⲉⲁϥⲣ̅ⲟⲩⲟⲉⲓⲛ ⲡⲉ é o perfeito com ⲛⲉ na frente, que põe a ação antes do ponto da narração (Steindorff § 319 a 321). Com um verbo de fazer luz, o sentido é que ele tinha passado a luzir e estava luzindo quando os discípulos olharam. A tradução guarda a forma do verbo (tinha luzido) e o sentido fica nesta nota.
+### PS2-N15 | 2:19-20 | Em razão da grande luz; tinham escurecido. ⲉⲃⲟⲗ ⲛ̅ é para fora de, a partir de; aqui dá a causa de os discípulos não verem. Vai como em razão de, para não se confundir com ⲉⲧⲃⲉ, por causa de (capítulo 1). Volta em 6:2. ϩⲧⲟⲙⲧⲙ̅ é ficar escuro (Azevedo p. 162 / PDF 208). Os seus olhos são os dos discípulos. ⲉⲛⲉ em 2:19 é a forma de ⲛⲉ que Steindorff registra junto com ela (§ 319 a 321); a frase também pode ser lida como oração de circunstância (não tendo os discípulos visto).
+### PS2-N16 | 2:21 | Lançando para fora muitos raios de luz. ⲛⲟⲩϫⲉ ⲉⲃⲟⲗ é lançar para fora (Azevedo p. 65 / PDF 111). O sujeito do verbo é ϥ, ele: pode ser a luz (ⲟⲩⲟⲉⲓⲛ é masculino em copta) ou Iesous. O gerúndio português fica junto de luz e não fecha a outra leitura. ⲁⲕⲧⲓⲛ é o grego ἀκτίς, raio, na forma ἀκτίν (LSJ, arquivo 1, n3751). Muitos traduz ⲉⲛⲁϣⲱⲟⲩ, sendo eles muitos. O copta diz luz duas vezes na frase e a tradução também.
+### PS2-N17 | 2:23-24 | De várias espécies, de vários tipos; desde baixo para cima. O copta repete o nome para dizer variedade: ⲙ̅ⲙⲓⲛⲉ ⲙⲓⲛⲉ, de espécie espécie, e ⲛ̅ⲧⲩⲡⲟⲥ ⲧⲩⲡⲟⲥ, de tipo tipo. Ao pé da letra o português não se entende; por isso o sentido vai no texto (várias) e o literal fica aqui. ⲙⲓⲛⲉ é espécie, sorte, qualidade (Azevedo p. 49 / PDF 95); τύπος é tipo, como em 1:37. Em 2:23 o copta diz a luz, ela era, com a marca do imperfeito duas vezes (ⲛⲉⲣⲉ e ⲛⲉϥ). ⲉⲧⲡⲉ é, ao pé da letra, para o céu; o Azevedo (p. 105 / PDF 151) o registra como advérbio, para cima, e é assim que responde a desde baixo. As frases voltam em 4:12 e 4:18.
+### PS2-N18 | 2:25 | Mais excelente do que outro muitas vezes; glória de luz sem medida. O copta diz um ... do que um (ⲟⲩⲁ ... ⲉⲟⲩⲁ; Azevedo p. 113 / PDF 159: ⲟⲩⲁ ... ⲟⲩⲁ, one ... and the other): um mais excelente do que outro. ⲥⲟⲧⲡ̅ é escolhido, excelente, e com ⲉ faz a comparação (Azevedo p. 95 / PDF 141). ⲧⲙ̅ⲡⲥⲟⲡ: o Azevedo dá many times (p. 91 / PDF 137, no fim do verbete ⲥⲟⲡ, vez, com remissão na p. 103 / PDF 149); a análise automática da fonte digital lê ⲧⲙ̅ como negação, o que não dá sentido aqui. A formação da locução não está explicada no dicionário e o sentido se apoia só nesse registro. ⲁⲧϯϣⲓ ⲉⲣⲟϥ é a que não se dá medida. Texto: o manuscrito escreve ⲛⲟⲩⲉⲓⲛ, que Schmidt corrige para ⲛ̅ⲟⲩ⟨ⲟ⟩ⲉⲓⲛ; é a palavra luz, e a linha copta fica com a forma do manuscrito. O ϥ depois de ⲥⲟⲧⲡ̅ foi anulado no próprio manuscrito (aparato de Schmidt, p. 5, linha 17).
+### PS2-N19 | 2:26 | Alcançava desde a parte de baixo da terra até os céus. ϫⲓ é tomar, receber, e também atingir, alcançar (Azevedo p. 169 / PDF 215: to strike, reach); o verbo é o mesmo de recebemos, em 2:4, com outro sentido, registrado no glossário. O sujeito é a luz. ⲡⲉⲥⲏⲧ ⲙ̅ⲡⲕⲁϩ é a parte de baixo da terra, o fundo, e não o que está debaixo dela (Azevedo p. 20 / PDF 66: ground, bottom, lower part). Os céus está no plural, como no copta.
+### PS2-N20 | 2:27 | Ficaram em um grande medo e em uma grande perturbação. ⲁⲩϣⲱⲡⲉ ϩⲛ̅ é vieram a estar em. ϩⲟⲧⲉ é medo (Azevedo p. 159 / PDF 205); ϣⲧⲟⲣⲧⲣ̅ é a perturbação do Evangelho de Tomé (32,17), aqui como nome. A preposição e o artigo estão repetidos no copta e na tradução.
+### PS2-N21 | 2:1-27 | Maiúsculas e pontuação. Valem as convenções do capítulo 1 (PS1-N36): o copta não distingue maiúsculas; os nomes das realidades ficam em minúscula (o salvador, o primeiro mistério, a luz das luzes), só o Todo com maiúscula; a pontuação é da tradução. As frases são as da fonte digital, que corta os períodos em pedaços; por isso há frases que começam no meio de um período.
+
+# Termos novos
+*** monte das Oliveiras (ⲡⲧⲟⲟⲩ ⲛ̅ⲛ̅ϫⲟⲉⲓⲧ)
+*** alegrar-se, alegria (ⲣⲁϣⲉ)
+*** exultar (ⲧⲉⲗⲏⲗ)
+*** bem-aventurado (ⲙⲁⲕⲁⲣⲓⲟⲥ): forma já fixada no Evangelho de Tomé
+*** revelar (ϭⲱⲗⲡ ⲉⲃⲟⲗ): forma já fixada no Evangelho de Tomé
+*** receber; alcançar (ϫⲓ)
+*** Tobe (ⲧⲱⲃⲉ, quinto mês do ano copta): nome preservado
+*** lua (ⲟⲟϩ)
+*** consumar-se (ϫⲱⲕ, verbo)
+*** sol (ⲣⲏ)
+*** base (ⲃⲁⲥⲓⲥ)
+*** poder (ⲇⲩⲛⲁⲙⲓⲥ)
+*** força (ϭⲟⲙ)
+*** luzir (ⲣ̅-ⲟⲩⲟⲉⲓⲛ)
+*** medida (ϣⲓ); sem medida (ⲁⲧϯϣⲓ ⲉⲣⲟϥ)
+*** luz das luzes (ⲡⲟⲩⲟⲉⲓⲛ ⲛ̅ⲧⲉⲛ̅ⲟⲩⲟⲉⲓⲛ)
+*** em razão de (ⲉⲃⲟⲗ ⲛ̅, com valor de causa)
+*** escurecer (ϩⲧⲟⲙⲧⲙ̅)
+*** raios (ⲁⲕⲧⲓⲛ)
+*** igual (ϣⲏϣ)
+*** espécie (ⲙⲓⲛⲉ)
+*** mais excelente do que (ⲥⲟⲧⲡ̅ ⲉ)
+*** muitas vezes (ⲧⲙ̅ⲡⲥⲟⲡ)
+*** glória (ⲉⲟⲟⲩ)
+*** medo (ϩⲟⲧⲉ)
+*** perturbação (ϣⲧⲟⲣⲧⲣ̅): forma já fixada no Evangelho de Tomé

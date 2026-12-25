@@ -1,0 +1,228 @@
+{
+ "material": "Evangelho de Tomé",
+ "testemunho": "Nag Hammadi, Códice II, tratado 2 (NHC II,2)",
+ "coluna": "32",
+ "pagina": "32",
+ "linhas_codice": "32,10-27",
+ "ditos": "prólogo, 1, 2 e início do 3 (o dito 3 continua em 33,1)",
+ "fonte": "01-fontes/copta-nag-hammadi/coptic-scriptorium-tome/thomas_gospel.xml (Paul Dilley, Coptic Scriptorium 6.2.0, CC-BY 4.0; F112). Na página 32 o arquivo numera as linhas de 1 a 18; aqui elas levam o número do códice, 10 a 27.",
+ "conferencia": "Layton, em Nag Hammadi Codex II,2-7, vol. I (Brill), p. 52 / PDF 57 (copta de 32,10-26 e aparato) e p. 54 / PDF 59 (fim de 32,26 e 32,27); introdução, p. 10-11 / PDF 15-16; grego de P. Oxy. 654 por Attridge, mesmo volume, p. 113-114 / PDF 118-119, só as letras conservadas (L102).",
+ "data": "24/12/2026",
+ "estado": "rascunho conferido, aprovado por Walber (F132), com as propostas do leitor independente já conferidas na fonte",
+ "linhas": [
+  {
+   "numero": "10",
+   "ditos": [
+    "prólogo"
+   ],
+   "original": "ⲛⲁⲉⲓ ⲛⲉ ⲛ̄ϣⲁϫⲉ ⲉⲑⲏⲡ⳿ ⲉⲛⲧⲁⲓ︤ⲥ︥ ⲉⲧⲟⲛϩ",
+   "analise": "ⲛⲁⲉⲓ: demonstrativo plural (lema ⲡⲁⲓ), estes, estas. ⲛⲉ: cópula plural (lema ⲡⲉ); ⲛⲁⲉⲓ ⲛⲉ, estas são. ⲛ̄ϣⲁϫⲉ: artigo plural ⲛ̄ e ϣⲁϫⲉ, palavra, dito (Azevedo p. 130 / PDF 176: word, saying, thing); o grego conservado tem οἱ λόγοι. ⲉⲑⲏⲡ⳿: relativo ⲉⲧ e o estativo ϩⲏⲡ de ϩⲱⲡ, esconder (Azevedo p. 164 / PDF 210: Q ϩⲏⲡ); ⲧ e ϩ se escrevem ⲑ; que estão ocultas, estado e não ação. ⲉⲛⲧⲁ: conversor relativo do perfeito; o objeto volta como pronome em ϫⲟⲟⲩ (32,11). ⲓ︤ⲥ︥: abreviatura com traço (nomen sacrum) de ⲓⲏⲥⲟⲩⲥ, lema de Dilley; grego Ἰησοῦς (Abbott-Smith p. 215 / PDF 229). ⲉⲧⲟⲛϩ: relativo ⲉⲧ e estativo ⲟⲛϩ de ⲱⲛϩ, viver (Azevedo p. 126 / PDF 172); que vive, o vivente; grego conservado ὁ ζῶν.",
+   "portugues": "(Prólogo) Estas são as palavras ocultas que Iesous (ⲓ︤ⲥ︥, Jesus), o vivente,"
+  },
+  {
+   "numero": "11",
+   "original": "ϫⲟⲟⲩ ⲁⲩⲱ ⲁϥⲥϩⲁⲓ̈ⲥⲟⲩ ⲛ̄ϭⲓⲇⲓⲇⲩⲙⲟⲥ",
+   "analise": "ϫⲟⲟⲩ: ϫⲟⲟ=, forma com sufixo de ϫⲱ, dizer (Azevedo p. 174 / PDF 220: ϫⲱ, ϫⲉ-, ϫⲟⲟ=), e o sufixo ⲟⲩ, as, que retoma ⲛ̄ϣⲁϫⲉ dentro da relativa; o português não repete o pronome depois de que (nota T32-N01). ⲁⲩⲱ: e. ⲁϥⲥϩⲁⲓ̈ⲥⲟⲩ: perfeito ⲁ, sujeito ϥ, ⲥϩⲁⲓ, escrever (Azevedo p. 96 / PDF 142), e ⲥⲟⲩ, as; o ϥ anuncia o sujeito que vem depois. ⲛ̄ϭⲓ: partícula que introduz o sujeito posposto; não tem palavra própria em português. ⲇⲓⲇⲩⲙⲟⲥ: nome grego Δίδυμος, gêmeo (Abbott-Smith p. 114 / PDF 128).",
+   "portugues": "disse; e as escreveu Didymos (ⲇⲓⲇⲩⲙⲟⲥ, Dídimo)"
+  },
+  {
+   "numero": "12",
+   "ditos": [
+    "1"
+   ],
+   "original": "ⲓ̈ⲟⲩⲇⲁⲥ ⲑⲱⲙⲁⲥ ⲁⲩⲱ ⲡⲉϫⲁϥ ϫⲉⲡⲉ",
+   "analise": "ⲓ̈ⲟⲩⲇⲁⲥ: nome grego Ἰούδας (Abbott-Smith p. 218 / PDF 232). ⲑⲱⲙⲁⲥ: nome grego Θωμᾶς, do hebraico, gêmeo (Abbott-Smith p. 211 / PDF 225). Os três nomes vêm juntos, sem chamado nem que é. ⲁⲩⲱ: e. ⲡⲉϫⲁϥ: ⲡⲉϫⲁ=, disse (Azevedo p. 72 / PDF 118), com sufixo ϥ, ele; o sujeito não é nomeado (nota T32-N04). ϫⲉ: conjunção que abre a fala (Azevedo p. 168 / PDF 214); em português, dois-pontos. ⲡⲉ: artigo ⲡ e relativo ⲉⲧ, que continuam em 32,13 (ⲡⲉ|ⲧⲁϩⲉ).",
+   "portugues": "Ioudas (ⲓ̈ⲟⲩⲇⲁⲥ, Judas) Thomas (ⲑⲱⲙⲁⲥ, Tomé). (1) E ele disse: Aquele que"
+  },
+  {
+   "numero": "13",
+   "original": "ⲧⲁϩⲉ ⲉⲑⲉⲣⲙⲏⲛⲉⲓⲁ ⲛ̄ⲛⲉⲉⲓϣⲁϫⲉ ϥⲛⲁ",
+   "analise": "ⲡⲉ|ⲧⲁϩⲉ: artigo ⲡ, relativo ⲉⲧ, ⲁ por ⲛⲁ do futuro (Dilley: lema ⲛⲁ; Layton, nota auxiliar a 32,12-13: saídico ⲡⲉⲧⲛⲁ-; introdução, item 9, p. 10 / PDF 15, que cita 32,13) e ϩⲉ, cair, com ⲉ- achar, dar com (Azevedo p. 149 / PDF 195); aquele que achar. ⲉⲑⲉⲣⲙⲏⲛⲉⲓⲁ: preposição ⲉ e ⲧ-ϩⲉⲣⲙⲏⲛⲉⲓⲁ, a interpretação; palavra grega ἑρμηνεία, interpretação (Abbott-Smith p. 180 / PDF 194). ⲛ̄ⲛⲉⲉⲓϣⲁϫⲉ: ⲛ̄, de, e ⲛⲉⲉⲓ, demonstrativo plural (lema ⲡⲉⲓ), destas palavras; ϣⲁϫⲉ como em 32,10. ϥⲛⲁ: sujeito ϥ e futuro ⲛⲁ, completa-se em 32,14.",
+   "portugues": "achar a interpretação destas palavras"
+  },
+  {
+   "numero": "14",
+   "ditos": [
+    "2"
+   ],
+   "original": "ϫⲓϯⲡⲉ ⲁⲛ ⲙ̄ⲡⲙⲟⲩ · ⲡⲉϫⲉⲓ︤ⲥ︥ ⲙⲛ̄ⲧⲣⲉϥ⳿",
+   "analise": "ϥⲛⲁ|ϫⲓϯⲡⲉ ⲁⲛ: futuro com a negação ⲁⲛ, não provará; ϫⲓ-ϯⲡⲉ, provar (Azevedo p. 108 / PDF 154, em ⲧⲱⲡⲉ). ⲙ̄ⲡⲙⲟⲩ: ⲙ̄ e ⲡ-ⲙⲟⲩ, a morte (Azevedo p. 54 / PDF 100); provar da morte. O grego conservado tem οὐ μὴ γεύσηται, não provará. ·: ponto do arquivo de Dilley; Layton tem apóstrofo. ⲡⲉϫⲉ: disse (Azevedo p. 72 / PDF 118), sujeito ⲓ︤ⲥ︥, sem ϫⲉ depois. ⲙⲛ̄ⲧⲣⲉϥ⳿: imperativo negativo causativo (Dilley ANEGJUS; Layton, nota auxiliar a 32,14: saídico ⲙⲡⲣ̄ⲧⲣⲉϥ; introdução, item 10, p. 10 / PDF 15, que cita 32,14), não faças que ele, que ele não; completa-se em 32,15.",
+   "portugues": "não provará da morte. (2) Disse Iesous: Que não"
+  },
+  {
+   "numero": "15",
+   "original": "ⲗⲟ ⲛ̄ϭⲓⲡⲉⲧ⳿ϣⲓⲛⲉ ⲉϥ⳿ϣⲓⲛⲉ ϣⲁⲛⲧⲉϥ⳿",
+   "analise": "ⲗⲟ: cessar, parar; com o circunstancial, parar de fazer (Azevedo p. 42 / PDF 88). ⲛ̄ϭⲓ: introduz o sujeito posposto. ⲡⲉⲧ⳿ϣⲓⲛⲉ: artigo ⲡ, relativo ⲉⲧ e ϣⲓⲛⲉ, buscar (Azevedo p. 133 / PDF 179); aquele que busca. ⲉϥ⳿ϣⲓⲛⲉ: circumstancial, buscando; com ⲗⲟ, de buscar. ϣⲁⲛⲧⲉϥ⳿: limitativo ϣⲁⲛⲧⲉ com ϥ, até que ele; completa-se em 32,16. O grego conservado tem μὴ παυσάσθω ὁ ζη[...], não cesse o que bus[ca].",
+   "portugues": "cesse aquele que busca de buscar, até que"
+  },
+  {
+   "numero": "16",
+   "original": "ϭⲓⲛⲉ ⲁⲩⲱ ϩⲟⲧⲁⲛ⳿ ⲉϥϣⲁⲛϭⲓⲛⲉ ϥⲛⲁ",
+   "analise": "ϭⲓⲛⲉ: achar (Azevedo p. 180 / PDF 226). ⲁⲩⲱ: e. ϩⲟⲧⲁⲛ⳿: conjunção grega ὅταν, quando, aqui com o condicional. ⲉϥϣⲁⲛϭⲓⲛⲉ: condicional ⲉϥϣⲁⲛ-, se ou quando ele, e ϭⲓⲛⲉ; quando achar. ϥⲛⲁ: futuro, completa-se em 32,17. O grego conservado tem εὕρῃ, καὶ ὅταν εὕρῃ, ache, e quando achar.",
+   "portugues": "ache; e, quando achar,"
+  },
+  {
+   "numero": "17",
+   "original": "ϣⲧⲣ̄ⲧⲣ̄ ⲁⲩⲱ ⲉϥϣⲁⲛϣⲧⲟⲣⲧⲣ̄ ϥⲛⲁⲣ̄",
+   "analise": "ϣⲧⲣ̄ⲧⲣ̄: ϣⲧⲟⲣⲧⲣ̄, forma ϣⲧⲣ̄ⲧⲣ̄-, perturbar, agitar (Azevedo p. 138 / PDF 184: to disturb, agitate, trouble); aqui sem objeto, ficar perturbado. ⲁⲩⲱ: e. ⲉϥϣⲁⲛϣⲧⲟⲣⲧⲣ̄: condicional sem ϩⲟⲧⲁⲛ, se ele ficar perturbado; mesmo verbo, mesma palavra portuguesa. ϥⲛⲁⲣ̄: futuro de ⲣ̄ (ⲉⲓⲣⲉ), fazer, tornar-se; completa-se em 32,18. Depois de ϥⲛⲁⲣ̄ Layton registra meia linha não escrita por defeito do papiro (nota T32-N08).",
+   "portugues": "ficará perturbado; e, se ficar perturbado,"
+  },
+  {
+   "numero": "18",
+   "original": "ϣⲡⲏⲣⲉ ⲁⲩⲱ ϥⲛⲁⲣ̄",
+   "analise": "ϥⲛⲁⲣ̄|ϣⲡⲏⲣⲉ: ⲣ̄-ϣⲡⲏⲣⲉ, ficar maravilhado, maravilhar-se (Azevedo p. 137 / PDF 183; também p. 27 / PDF 73, no verbete ⲉⲓⲣⲉ). ⲁⲩⲱ: e. ϥⲛⲁⲣ̄: futuro de ⲣ̄, completa-se em 32,19. Dilley marca o espaço não escrito na palavra ϣⲡⲏⲣⲉ, no começo desta linha (rend 9_space_left (vacat)); Layton o anota em 32,17, entre ϥⲛⲁⲣ̄ e ϣⲡⲏⲣⲉ: é o mesmo lugar (nota T32-N08).",
+   "portugues": "ficará maravilhado, e"
+  },
+  {
+   "numero": "19",
+   "ditos": [
+    "3"
+   ],
+   "original": "ⲣ̄ⲣ̄ⲟ ⲉϫⲙ̄ⲡⲧⲏⲣϥ ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉⲉⲩϣⲁ",
+   "analise": "ϥⲛⲁⲣ̄|ⲣ̄ⲣⲟ: ⲣ̄-ⲣ̄ⲣⲟ, tornar-se rei, reinar (Azevedo p. 80 / PDF 126; p. 27 / PDF 73); reinará. Layton escreve ⲣ̄ⲣⲟ; Dilley, ⲣ̄ⲣ̄ⲟ. ⲉϫⲙ̄: preposição ⲉϫⲛ̄, sobre. ⲡⲧⲏⲣϥ: artigo ⲡ e ⲧⲏⲣ=, todo, com sufixo ϥ; ⲡⲧⲏⲣϥ, o todo, tudo; termo gnóstico (Azevedo p. 102 / PDF 148: the whole, everything, the wholenesses). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ϫⲉ: abre a fala. ⲉⲩϣⲁ: condicional ⲉⲩϣⲁⲛ-, se eles; o sujeito é ⲛ̄ϭⲓ ⲛⲉⲧⲥⲱⲕ ϩⲏⲧ ⲧⲏⲩⲧⲛ̄, em 32,20.",
+   "portugues": "reinará sobre o Todo. (3) Disse Iesous: Se"
+  },
+  {
+   "numero": "20",
+   "original": "ϫⲟⲟⲥ ⲛⲏⲧⲛ̄ ⲛ̄ϭⲓⲛⲉⲧ⳿ⲥⲱⲕ ϩⲏⲧ⳿ⲧⲏⲩⲧⲛ̄",
+   "analise": "ϫⲟⲟⲥ: ϫⲟⲟ= com o sufixo ⲥ, dizê-lo (Azevedo p. 174 / PDF 220); com o condicional, se disserem. O ⲥ antecipa a fala citada e não tem palavra no português (nota T32-N04). ⲛⲏⲧⲛ̄: preposição ⲛⲁ= com sufixo de segunda pessoa do plural, a vós. ⲛ̄ϭⲓ: sujeito posposto. ⲛⲉⲧ⳿ⲥⲱⲕ: artigo plural, relativo e ⲥⲱⲕ, puxar, arrastar, conduzir (Azevedo p. 94 / PDF 140). ϩⲏⲧ⳿ⲧⲏⲩⲧⲛ̄: ϩⲏⲧ=, diante de (Azevedo p. 150 / PDF 196), com ⲧⲏⲩⲧⲛ̄, vós (Azevedo p. 102 / PDF 148); os que puxam diante de vós, os que vos conduzem (nota T32-N09).",
+   "portugues": "vos disserem os que vos conduzem:"
+  },
+  {
+   "numero": "21",
+   "original": "ϫⲉⲉⲓⲥϩⲏⲏⲧⲉ ⲉⲧ⳿ⲙⲛⲧⲉⲣⲟ ϩⲛ̄ⲧⲡⲉ ⲉⲉⲓⲉ",
+   "analise": "ϫⲉ: abre a fala. ⲉⲓⲥ ϩⲏⲏⲧⲉ: eis (Azevedo p. 27 / PDF 73: behold, lo). ⲉⲧ⳿ⲙⲛⲧⲉⲣⲟ: ⲉ, que Dilley etiqueta como preposição e que pode ser também o conversor ⲉ = ⲉⲣⲉ, usado no dialeto do códice no circunstancial e no segundo tempo (Layton, introdução, item 13, p. 10 / PDF 15); nas duas leituras o sentido é eis que o reino [está] no céu; artigo ⲧ e ⲙⲛⲧⲉⲣⲟ, reino (Azevedo p. 80 / PDF 126, em ⲣⲣⲟ; lema de Dilley ⲙⲛⲧⲣⲣⲟ); Layton escreve ⲙⲛ̄ⲧⲉⲣⲟ. A frase não tem verbo: o reino no céu; [está] é acrescentado. ϩⲛ̄ⲧⲡⲉ: em, o céu (Azevedo p. 72 / PDF 118, ⲡⲉ, céu, feminino). ⲉⲉⲓⲉ: partícula que abre a consequência, então (Azevedo p. 25 / PDF 71).",
+   "portugues": "Eis que o reino [está] no céu, então"
+  },
+  {
+   "numero": "22",
+   "original": "ⲛ̄ϩⲁⲗⲏⲧ⳿ ⲛⲁ ⲣϣⲟⲣⲡ⳿ ⲉⲣⲱⲧⲛ̄ ⲛ̄ⲧⲉ",
+   "analise": "ⲛ̄ϩⲁⲗⲏⲧ⳿: artigo plural e ϩⲁⲗⲏⲧ, ave (Azevedo p. 146 / PDF 192). ⲛⲁ ⲣϣⲟⲣⲡ⳿: futuro (Dilley ⲛⲁ FUT) e ⲣ̄-ϣⲟⲣⲡ, ser primeiro, ir adiante (Azevedo p. 141 / PDF 187); Layton escreve ⲛⲁⲣ̄. ⲉⲣⲱⲧⲛ̄: ⲉ- com sufixo de vós; vos precederão. ⲛ̄ⲧⲉ: de, liga ⲛ̄ϩⲁⲗⲏⲧ a ⲧⲡⲉ, na linha seguinte, depois do verbo (nota T32-N11).",
+   "portugues": "as aves do céu vos precederão."
+  },
+  {
+   "numero": "23",
+   "original": "ⲧⲡⲉ ⲉⲩϣⲁⲛϫⲟⲟⲥ ⲛⲏⲧⲛ ϫⲉⲥϩⲛ̄ⲑ",
+   "analise": "ⲧⲡⲉ: o céu, fim do genitivo ⲛ̄ⲧⲉ ⲧⲡⲉ, já posto em 32,22. ⲉⲩϣⲁⲛϫⲟⲟⲥ: condicional, se disserem; aqui sem sujeito nomeado. ⲛⲏⲧⲛ: a vós; Dilley sem traço, Layton ⲛⲏⲧⲛ̄; o grego não tem este a vós (Layton, aparato a 32,23). ϫⲉ: abre a fala. ⲥ: ela, o reino (feminino em copta, masculino em português). ϩⲛ̄: em. ⲑ: artigo ⲧ fundido com o início da palavra seguinte; Layton quebra a linha em ⲑⲁ|ⲗⲁⲥⲥⲁ, Dilley em ⲑ|ⲁⲗⲁⲥⲥⲁ. Frase sem verbo: [está] acrescentado.",
+   "portugues": "Se vos disserem: Ele [está] no"
+  },
+  {
+   "numero": "24",
+   "original": "ⲁⲗⲁⲥⲥⲁ ⲉⲉⲓⲉ ⲛ̄ⲧⲃⲧ⳿ ⲛⲁ ⲣ̄ϣⲟⲣⲡ⳿ ⲉⲣⲱⲧⲛ̄",
+   "analise": "ⲑ|ⲁⲗⲁⲥⲥⲁ: palavra grega θάλασσα, mar (Abbott-Smith p. 201-202 / PDF 215-216). ⲉⲉⲓⲉ: então, como em 32,21. ⲛ̄ⲧⲃⲧ⳿: artigo plural e ⲧⲃⲧ, peixe (Azevedo p. 100 / PDF 146). ⲛⲁ ⲣ̄ϣⲟⲣⲡ⳿ ⲉⲣⲱⲧⲛ̄: vos precederão, como em 32,22.",
+   "portugues": "mar, então os peixes vos precederão."
+  },
+  {
+   "numero": "25",
+   "original": "ⲁⲗⲗⲁ ⲧⲙⲛ̄ⲧⲉⲣⲟ ⲥⲙ̄ⲡⲉⲧⲛ̄ϩⲟⲩⲛ⳿ ⲁⲩⲱ",
+   "analise": "ⲁⲗⲗⲁ: conjunção grega ἀλλά, mas. ⲧⲙⲛ̄ⲧⲉⲣⲟ: o reino. ⲥⲙ̄ⲡⲉⲧⲛ̄ϩⲟⲩⲛ⳿: ⲥ, ela (retoma o reino), ⲙ̄, em, ⲡⲉⲧⲛ̄, o vosso, e ϩⲟⲩⲛ, a parte de dentro; ela no vosso interior. O Azevedo dá como exemplo, sem dizer de onde, as mesmas duas frases: ⲥⲙ̄ⲡⲉⲧⲛ̄ϩⲟⲩⲛ, it is in you, e ⲥⲙ̄ⲡⲉⲧⲛ̄ⲃⲁⲗ, it is without you (p. 163 / PDF 209). Frase sem verbo: [está] acrescentado. O ⲥ retoma o reino, já nomeado na frase, e o português não repete o sujeito (nota T32-N13). ⲁⲩⲱ: e.",
+   "portugues": "Mas o reino [está] no vosso interior, e"
+  },
+  {
+   "numero": "26",
+   "original": "ⲥⲙ̄ⲡⲉⲧⲛ̄ⲃⲁⲗ ϩⲟⲧⲁⲛ ⲉⲧⲉⲧⲛ̄ϣⲁⲛ",
+   "analise": "ⲥⲙ̄ⲡⲉⲧⲛ̄ⲃⲁⲗ: ela, no vosso exterior; ⲥ é o único sujeito da frase e fica ele. ⲃⲁⲗ, forma do dialeto do códice por ⲃⲟⲗ, a parte de fora (Layton, introdução, item 17, p. 11 / PDF 16; nota auxiliar a 32,26: saídico ⲡⲉⲧⲛ̄ⲃⲟⲗ; ⲃⲟⲗ no Azevedo p. 12 / PDF 58). Layton escreve ⲃⲁⲗ' com apóstrofo, já na p. 54 / PDF 59. Frase sem verbo: [está] acrescentado. ϩⲟⲧⲁⲛ: quando. ⲉⲧⲉⲧⲛ̄ϣⲁⲛ: condicional de segunda pessoa do plural, se vós; completa-se em 32,27.",
+   "portugues": "ele [está] no vosso exterior. Quando"
+  },
+  {
+   "numero": "27",
+   "original": "ⲥⲟⲩⲱⲛⲧⲏⲩⲧⲛ̄ ⲧⲟⲧⲉ ⲥⲉⲛⲁⲥⲟⲩⲱ⳯",
+   "analise": "ⲥⲟⲩⲱⲛ: ⲥⲟⲟⲩⲛ, conhecer (Azevedo p. 91 / PDF 137), forma ⲥⲟⲩⲱⲛ= diante de objeto. ⲧⲏⲩⲧⲛ̄: vós, objeto; conhecerdes a vós, reflexivo; [mesmos] acrescentado. ⲧⲟⲧⲉ: advérbio grego τότε, então. ⲥⲉⲛⲁⲥⲟⲩⲱ⳯: ⲥⲉ, eles, sujeito indefinido, ⲛⲁ futuro e ⲥⲟⲩⲱⲛ; o sinal ⳯ do arquivo corresponde ao (ⲛ) de Layton. O objeto, ⲧⲏⲛⲉ, vos, está em 33,1 e foi posto aqui no português (nota T32-N14).",
+   "portugues": "conhecerdes a vós [mesmos], então vos conhecerão"
+  }
+ ],
+ "diferencas_layton": [
+  "32,14: Dilley tem o ponto · depois de ⲙⲟⲩ; Layton tem apóstrofo.",
+  "32,16: Layton ϥⲛⲁ' com apóstrofo.",
+  "32,17: Layton ⲉϥϣⲁⲛ' com apóstrofo; Layton anota ali, entre ϥⲛⲁⲣ̄ e ϣⲡⲏⲣⲉ, a meia linha não escrita, que Dilley marca na palavra ϣⲡⲏⲣⲉ, no começo de 32,18 (mesmo lugar).",
+  "32,19: Layton ⲣ̄ⲣⲟ; Dilley ⲣ̄ⲣ̄ⲟ.",
+  "32,21: Layton ⲙⲛ̄ⲧⲉⲣⲟ; Dilley ⲙⲛⲧⲉⲣⲟ, sem traço. Quebra de linha: Layton ⲉ|ⲉⲓⲉ (21/22); Dilley põe ⲉⲉⲓⲉ inteiro na 21.",
+  "32,22: Layton ⲛⲁⲣ̄; Dilley ⲛⲁ ⲣϣⲟⲣⲡ, sem traço.",
+  "32,23: Layton ⲛⲏⲧⲛ̄; Dilley ⲛⲏⲧⲛ, sem traço. Quebra de linha: Layton ⲑⲁ|ⲗⲁⲥⲥⲁ (23/24); Dilley ⲑ|ⲁⲗⲁⲥⲥⲁ.",
+  "32,26: Layton ⲃⲁⲗ' com apóstrofo (p. 54 / PDF 59); Dilley sem.",
+  "32,27: o ⳯ final de Dilley em ⲥⲉⲛⲁⲥⲟⲩⲱ⳯ corresponde a ⲥⲉⲛⲁⲥⲟⲩⲱ(ⲛ) de Layton."
+ ],
+ "notas": [
+  {
+   "id": "T32-N01",
+   "linhas": "32,10-11",
+   "texto": "Palavras ocultas. ϣⲁϫⲉ é palavra, dito, coisa (Azevedo p. 130 / PDF 176); o grego de P. Oxy. 654 tem οἱ λόγοι. A mesma palavra volta em 32,13 e recebe a mesma tradução. ⲉⲑⲏⲡ é estativo: as palavras estão ocultas, não foram escondidas por alguém. O copta repete o objeto depois do verbo da relativa (que Iesous disse-as, ϫⲟⲟ-ⲩ); o português não comporta o pronome repetido e ele cai sem colchetes, como pede a gramática da relativa."
+  },
+  {
+   "id": "T32-N02",
+   "linhas": "32,10",
+   "texto": "Iesous. O códice escreve ⲓ︤ⲥ︥, abreviatura com traço por cima (nomen sacrum) do nome grego Ἰησοῦς (Abbott-Smith p. 215 / PDF 229); o lema de Dilley é ⲓⲏⲥⲟⲩⲥ. Pela F13, o nome fica na forma grega transliterada, Iesous; no leitor fluido entra Jesus, com o original entre parênteses na primeira vez da página (F44). O vivente, ⲉⲧⲟⲛϩ: estativo de ⲱⲛϩ, viver (Azevedo p. 126 / PDF 172); o grego conservado tem ὁ ζῶν. ⲉⲧⲟⲛϩ é relativa, o que vive; o vivente diz o mesmo com um nome. A alternativa mais literal é que vive; o vivente ficou com o estilo aprovado por Walber (F116). A forma volta em 33,2-3."
+  },
+  {
+   "id": "T32-N03",
+   "linhas": "32,11-12",
+   "texto": "Didymos Ioudas Thomas. Os três nomes vêm em sequência, sem chamado nem que é, e assim ficam. Didymos é o grego Δίδυμος, gêmeo; o Abbott-Smith o registra como sobrenome do apóstolo Thomas (p. 114 / PDF 128). Thomas vem do hebraico, gêmeo (Abbott-Smith p. 211 / PDF 225, que dá o hebraico תְּאוֹם). Os dois nomes dizem a mesma coisa em duas línguas. Ioudas é o grego Ἰούδας (Abbott-Smith p. 218 / PDF 232). No grego de P. Oxy. 654 a linha conservada tem só καὶ Θωμᾶ; o que vem antes é lacuna, que a edição restaura como [Ἰούδα ὁ], e por isso não se sabe se o grego tinha Didymos (Layton, aparato a 32,11-12)."
+  },
+  {
+   "id": "T32-N04",
+   "linhas": "32,12",
+   "texto": "E ele disse. ⲡⲉϫⲁϥ é disse ele, sem nome. O texto não diz se quem fala é Iesous ou Didymos Ioudas Thomas; o português guarda o pronome e a ambiguidade. O grego conservado tem καὶ εἶπεν, e disse. Em toda a página a conjunção ϫⲉ, que abre a fala, vira dois-pontos; em 32,14 o copta não tem ϫⲉ e o português tem os dois-pontos pela pontuação. Em ϫⲟⲟⲥ (32,20 e 32,23) o sufixo ⲥ, o, antecipa a fala citada; o português não tem pronome para isso e ele cai."
+  },
+  {
+   "id": "T32-N05",
+   "linhas": "32,12-14",
+   "texto": "Aquele que achar. Em ⲡⲉⲧⲁϩⲉ o ⲁ é o futuro ⲛⲁ sem o ⲛ: Dilley analisa assim e Layton anota o saídico ⲡⲉⲧⲛⲁ- (nota auxiliar a 32,12-13; introdução, item 9, p. 10 / PDF 15, que cita 32,13 entre os exemplos). ϩⲉ ⲉ- é cair sobre, achar (Azevedo p. 149 / PDF 195). Interpretação traduz ϩⲉⲣⲙⲏⲛⲉⲓⲁ, palavra grega ἑρμηνεία (Abbott-Smith p. 180 / PDF 194). Provar da morte, ϫⲓϯⲡⲉ ⲙ̄ⲡⲙⲟⲩ: ϫⲓ-ϯⲡⲉ é provar, tomar o gosto (Azevedo p. 108 / PDF 154). O grego conservado tem οὐ μὴ γεύσηται, não provará."
+  },
+  {
+   "id": "T32-N06",
+   "linhas": "32,14-19",
+   "texto": "Dito 2. ⲙⲛ̄ⲧⲣⲉϥⲗⲟ é imperativo negativo causativo, literalmente não faças que ele cesse; o português usa o subjuntivo, que não cesse. ⲙⲛ̄ por ⲙⲡⲣ̄ é traço do dialeto do códice (Layton, introdução, item 10, p. 10 / PDF 15, que cita 32,14). ⲗⲟ com o circunstancial é parar de fazer (Azevedo p. 42 / PDF 88). O copta distingue ϩⲟⲧⲁⲛ ⲉϥϣⲁⲛ-, quando, e ⲉϥϣⲁⲛ- sozinho, se; a tradução mantém a diferença. Perturbado traduz as duas formas de ϣⲧⲟⲣⲧⲣ̄ (Azevedo p. 138 / PDF 184). O grego de P. Oxy. 654 é diferente nesta parte (Layton, aparato a 32,17-19): conserva μὴ παυσάσθω ὁ ζη[...], não cesse o que bus[ca], εὕρῃ, καὶ ὅταν εὕρῃ, ache, e quando achar, depois [...]βηθεὶς βασιλεύσῃ, κα[...], um particípio que termina em -βηθείς e reinará, e por fim um verbo em -ήσεται. O que a edição restaura nas lacunas não entra aqui (L102). O grego conservado não tem perturbado nem sobre o Todo."
+  },
+  {
+   "id": "T32-N07",
+   "linhas": "32,19",
+   "texto": "O Todo. ⲡⲧⲏⲣϥ é o todo, tudo; o Azevedo registra o uso gnóstico, the wholenesses (p. 102 / PDF 148). A maiúscula marca o termo, como nas traduções correntes, e ficou com o estilo aprovado por Walber (F116)."
+  },
+  {
+   "id": "T32-N08",
+   "linhas": "32,17-18",
+   "texto": "Espaço não escrito. Layton anota meia linha não escrita em 32,17, entre ϥⲛⲁⲣ̄ e ϣⲡⲏⲣⲉ, por defeito original do papiro (notas de crítica textual, p. 52 / PDF 57). O arquivo de Dilley marca o mesmo espaço na palavra ϣⲡⲏⲣⲉ, no começo de 32,18. Não é pausa do texto: a frase continua, e o leitor fluido não abre parágrafo ali."
+  },
+  {
+   "id": "T32-N09",
+   "linhas": "32,20",
+   "texto": "Os que vos conduzem. Literalmente os que puxam diante de vós: ⲥⲱⲕ é puxar, arrastar, conduzir (Azevedo p. 94 / PDF 140) e ϩⲏⲧ= é diante de (Azevedo p. 150 / PDF 196). O grego conservado tem οἱ ἕλκοντες ἡμᾶς, os que nos puxam, com nós no lugar de vós."
+  },
+  {
+   "id": "T32-N10",
+   "linhas": "32,21; 32,25",
+   "texto": "O reino. ⲙⲛ̄ⲧⲉⲣⲟ é reino (Azevedo p. 80 / PDF 126, em ⲣⲣⲟ); o grego conservado tem ἡ βασιλεία ἐν οὐρα[...], o reino no céu. Em 32,25 o grego conserva καὶ ἡ βασ[...], e o reino, com e onde o copta tem ⲁⲗⲗⲁ, mas; a edição restaura ἡ βασ[ιλεία τοῦ θεοῦ], o reino de Deus, e a restauração não entra na tradução (L102). As frases de lugar do copta não têm verbo (o reino no céu, ele no mar, ele no vosso interior); o está vai entre colchetes."
+  },
+  {
+   "id": "T32-N11",
+   "linhas": "32,22-23",
+   "texto": "As aves do céu. No copta o genitivo vem depois do verbo: as aves vos precederão, as do céu (ⲛ̄ϩⲁⲗⲏⲧ ⲛⲁⲣ̄ϣⲟⲣⲡ ⲉⲣⲱⲧⲛ̄ ⲛ̄ⲧⲉ ⲧⲡⲉ). O sentido não muda e o português junta as aves do céu na linha 22; a palavra céu está no fim da 22 e no começo da 23 do códice. Haenchen propõe pôr ⲛ̄ⲧⲉ ⲧⲡⲉ junto de ⲛ̄ϩⲁⲗⲏⲧ; Layton mantém o texto do códice (notas de crítica textual), e aqui também. Precederão traduz ⲣ̄ϣⲟⲣⲡ ⲉ-, ser primeiro, ir adiante (Azevedo p. 141 / PDF 187). O grego conservado tem τὰ πετεινὰ τοῦ οὐρ[...], as aves do céu."
+  },
+  {
+   "id": "T32-N12",
+   "linhas": "32,23-24",
+   "texto": "No mar. O copta tem ϩⲛ̄ ⲑⲁⲗⲁⲥⲥⲁ, no mar; o grego conservado tem τι ὑπὸ τὴν γῆν ἐστ[...], está debaixo da terra (Layton, aparato a 32,23). Para os peixes o grego conserva οἱ ἰχθύες τῆς θαλά[...], os peixes do mar, e Layton registra que o grego acrescenta do mar. Layton registra também que o grego não tem o a vós de 32,23 (ⲛⲏⲧⲛ). O pronome ⲥ é feminino porque reino é feminino em copta; em português fica ele."
+  },
+  {
+   "id": "T32-N13",
+   "linhas": "32,25-26",
+   "texto": "No vosso interior e no vosso exterior. Literalmente ela no vosso dentro e ela no vosso fora: ϩⲟⲩⲛ e ⲃⲟⲗ são nomes, a parte de dentro e a parte de fora. O Azevedo dá como exemplo, sem indicar a origem, as mesmas duas frases, it is in you e it is without you (p. 163 / PDF 209). ⲃⲁⲗ é a forma do dialeto do códice por ⲃⲟⲗ (Layton, introdução, item 17, p. 11 / PDF 16, e nota auxiliar a 32,26). Em 32,25 o pronome ⲥ retoma o reino, já nomeado, e o português não o repete; em 32,26 ele é o único sujeito e fica ele. O grego conservado tem ἐντὸς ὑμῶν [ἐσ]τι, está dentro de vós."
+  },
+  {
+   "id": "T32-N14",
+   "linhas": "32,26-27; 33,1",
+   "texto": "Conhecer a si mesmos. ⲥⲟⲩⲱⲛ ⲧⲏⲩⲧⲛ̄ é conhecer-vos, com vós por objeto: reflexivo, e mesmos vai entre colchetes. O grego conservado tem ἑαυτοὺς γνώσεσθα[...], conhecereis a vós mesmos. Em ⲥⲉⲛⲁⲥⲟⲩⲱⲛ o sujeito ⲥⲉ, eles, é indefinido e equivale muitas vezes a uma passiva (sereis conhecidos, como no apoio inglês); fica o literal, vos conhecerão. O objeto de vos conhecerão, ⲧⲏⲛⲉ, está na primeira linha da página 33; o português o põe aqui para a frase fechar, e a página 33 dirá isso na linha 1. O grego conserva ainda [...]γνῷ, ταύτην εὑρή[...], conhecer, esta acha[rá], que o copta não tem (Attridge p. 114 / PDF 119). Layton registra que o grego não tem então vos conhecerão e o e que segue (ⲧⲟⲧⲉ ⲥⲉⲛⲁⲥⲟⲩⲱⲛ ⲧⲏⲛⲉ ⲁⲩⲱ). Então traduz duas palavras na página: ⲉⲉⲓⲉ, que abre a consequência (Azevedo p. 25 / PDF 71), e o grego ⲧⲟⲧⲉ, τότε."
+  }
+ ],
+ "termos_novos": [
+  "Iesous (ⲓ︤ⲥ︥, Jesus)",
+  "Didymos (ⲇⲓⲇⲩⲙⲟⲥ, Dídimo)",
+  "Ioudas (ⲓ̈ⲟⲩⲇⲁⲥ, Judas)",
+  "Thomas (ⲑⲱⲙⲁⲥ, Tomé)",
+  "ϣⲁϫⲉ, palavras",
+  "ϩⲉⲣⲙⲏⲛⲉⲓⲁ, interpretação",
+  "ⲙⲛ̄ⲧⲉⲣⲟ, reino",
+  "ⲡⲧⲏⲣϥ, o Todo",
+  "ⲡⲉ, céu"
+ ]
+}

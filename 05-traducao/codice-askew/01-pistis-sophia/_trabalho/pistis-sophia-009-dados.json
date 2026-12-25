@@ -1,0 +1,83 @@
+{
+ "material": "Pistis Sophia",
+ "testemunho": "Códice Askew (Londres, British Library, Add MS 5114)",
+ "livro": "Pistis Sophia (nome tradicional do tratado), Livro I. O manuscrito não põe título no começo do Livro I; a divisão em capítulos é dos editores.",
+ "trecho": "capítulo 9, frases 9:1 a 9:2 (numeração da fonte digital). Em Schmidt: p. 15, l. 19, a p. 16, l. 12. Páginas do códice ⲓⲉ e ⲓⲋ; as mudanças de página e de coluna, pelo impresso ampliado, estão na lista de diferenças.",
+ "fonte": "01-fontes/copta-outros/coptic-scriptorium-pistis-sophia/ (Coptic Scriptorium, corpus pistis.sophia 6.2.0, CC-BY 4.0; texto do Marcion Project sobre a edição de Petermann, 1851; F114), arquivo do capítulo 9. Extração: _trabalho/extrair.py, 2 frases; 87 palavras como a fonte as escreve e 16 sinais de pontuação (202 unidades na análise morfológica da fonte).",
+ "conferencia": "Schmidt e MacDermot, Pistis Sophia (Brill, Nag Hammadi Studies 9), copta de Schmidt p. 15 e 16 / PDF 50 e 52, lido em imagem, palavra por palavra, com o aparato; linhas das diferenças ampliadas a 400 dpi (F37). Traduções de apoio, só depois do português pronto: a inglesa antiga embutida na fonte digital e a de MacDermot (PDF 51 e 53). Dicionários abertos em imagem: Azevedo (página impressa = PDF menos 46); Abbott-Smith (página impressa = PDF menos 14); Strong pela camada de texto; léxico Liddell-Scott-Jones (03-dicionarios/lsj-perseus/; F120), citado com o número do arquivo e o identificador do verbete. Gramática: Steindorff, Koptische Grammatik, 2ª edição, 1904 (F123), aberta em imagem; página impressa = PDF menos 26.",
+ "data": "24/12/2026",
+ "estado": "rascunho conferido contra o impresso e relido por leitor independente; aprovação de Walber pendente.",
+ "capitulo": 9,
+ "registros": [
+  {
+   "unidade": "9:1",
+   "original": "Ⲍ ⲁⲥϣⲱⲡⲉ ϭⲉ ⲛ̅ⲧⲉⲣⲉⲓ̅ⲥ̅ ⲟⲩⲱ ⲉϥϫⲱ ⲛ̅ⲛⲉⲓ̈ϣⲁϫⲉ ⲉⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ · ⲁϥⲟⲩⲱϩ ⲟⲛ ⲉⲧⲟⲟⲧϥ̅ ϩⲙ̅ⲡϣⲁϫⲉ ⲡⲉϫⲁϥ ⲛⲁⲩ · ϫⲉⲉⲓⲥϩⲏⲏⲧⲉ ϭⲉ ⲁⲓ̈ⲫⲟⲣⲓ ⲙ̅ⲡⲁⲉⲛⲇⲩⲙⲁ · ⲁⲩⲱ ⲁⲩϯ ⲛⲁⲓ̈ ⲛ̅ⲉⲝⲟⲩⲥⲓⲁ ⲛⲓⲙ ϩⲓⲧⲙ̅ⲡϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ · ⲉⲧⲓ ⲕⲉⲕⲟⲩⲓ̈ ⲛ̅ⲟⲩⲟⲉⲓϣ ⲡⲉ ⲁⲩⲱ ϯⲛⲁϫⲱ ⲉⲣⲱⲧⲛ̅ ⲙ̅ⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲙ̅ⲡⲧⲏⲣϥ̅ · ⲙⲛ̅ⲡⲉⲡⲗⲏⲣⲱⲙⲁ ⲙ̅ⲡⲧⲏⲣϥ̅ · ⲁⲩⲱ ϯⲛⲁϩⲉⲡⲗⲁⲁⲩ ⲉⲣⲱⲧⲛ̅ ⲁⲛ ϫⲓⲛⲙ̅ⲡⲉⲓ̈ⲛⲁⲩ · ⲁⲗⲗⲁ ϩⲛ̅ⲟⲩϫⲱⲕ ϯⲛⲁϫⲉⲕⲧⲏⲩⲧⲛ̅ ⲉⲃⲟⲗ ϩⲙ̅ⲡⲗⲏⲣⲱⲙⲁ ⲛⲓⲙ · ⲁⲩⲱ ϩⲛ̅ϫⲱⲕ ⲛⲓⲙ ⲁⲩⲱ ϩⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲛⲓⲙ ⲉⲧⲉⲛ̅ⲧⲟⲟⲩ ⲛⲉ ⲡϫⲱⲕ ⲛ̅ⲛ̅ϫⲱⲕ ⲧⲏⲣⲟⲩ . ⲁⲩⲱ ⲡⲉⲡⲗⲏⲣⲱⲙⲁ ⲛ̅ⲛⲉⲡⲗⲏⲣⲱⲙⲁ ⲧⲏⲣⲟⲩ · ⲁⲩⲱ ⲧⲉⲅⲛⲱⲥⲓⲥ ⲛ̅ⲛⲉⲅⲛⲱⲥⲓⲥ ⲧⲏⲣⲟⲩ . ⲛⲁⲓ̈ ⲉⲧϣⲟⲟⲡ ϩⲙ̅ⲡⲁⲉⲛⲇⲩⲙⲁ · ϯⲛⲁϫⲱ ⲉⲣ̅ⲱⲧⲛ̅ⲛ̅ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲧⲏⲣⲟⲩ ϫⲓⲛⲡⲥⲁ ⲛⲃⲟⲗ ⲛ̅ⲧⲉⲛⲓⲥⲁ ⲛⲃⲟⲗ ϣⲁⲡⲥⲁ ⲛϩⲟⲩⲛ ⲛ̅ⲧⲉⲛⲓⲥⲁ ⲛϩⲟⲩⲛ :",
+   "analise": "Ⲍ: sinal de parágrafo, sem tradução. ⲁⲥϣⲱⲡⲉ ϭⲉ: aconteceu, pois. ⲛ̅ⲧⲉⲣⲉⲓ̅ⲥ̅ ⲟⲩⲱ ⲉϥϫⲱ: oração de tempo com sujeito nominal, de ⲟⲩⲱ com circunstancial (8:5): quando Iesous acabou de dizer. ⲛ̅ⲛⲉⲓ̈ϣⲁϫⲉ ⲉⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ: estas palavras aos seus discípulos. ⲁϥⲟⲩⲱϩ ⲟⲛ ⲉⲧⲟⲟⲧϥ̅ ϩⲙ̅ⲡϣⲁϫⲉ: continuou ainda na palavra (8:1). ⲡⲉϫⲁϥ ⲛⲁⲩ ϫⲉ: disse-lhes, e os dois-pontos. ⲉⲓⲥϩⲏⲏⲧⲉ ϭⲉ: eis, pois (Azevedo p. 27 / PDF 73: behold). ⲁⲓ̈ⲫⲟⲣⲓ ⲙ̅ⲡⲁⲉⲛⲇⲩⲙⲁ: perfeito I, 1ª sing., de φορέω (8:2): que me revesti da minha vestimenta. ⲁⲩⲱ ⲁⲩϯ ⲛⲁⲓ̈ ⲛ̅ⲉⲝⲟⲩⲥⲓⲁ ⲛⲓⲙ: e, perfeito I, 3ª pl. sem sujeito: e deram-me toda autoridade (6:10). ϩⲓⲧⲙ̅ⲡϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ: por meio do primeiro mistério. ⲉⲧⲓ ⲕⲉⲕⲟⲩⲓ̈ ⲛ̅ⲟⲩⲟⲉⲓϣ ⲡⲉ: o grego ἔτι, ainda (Strong 2089, PDF 196), ⲕⲉⲕⲟⲩⲓ̈, outro pouco, mais um pouco (Azevedo p. 36 / PDF 82), de tempo, com ⲡⲉ, é: ainda é mais um pouco de tempo. ⲁⲩⲱ ϯⲛⲁϫⲱ ⲉⲣⲱⲧⲛ̅: e, futuro I, 1ª sing.: e eu vos direi. ⲙ̅ⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲙ̅ⲡⲧⲏⲣϥ̅ ⲙⲛ̅ⲡⲉⲡⲗⲏⲣⲱⲙⲁ ⲙ̅ⲡⲧⲏⲣϥ̅: o mistério do Todo e a plenitude do Todo. ⲁⲩⲱ ϯⲛⲁϩⲉⲡⲗⲁⲁⲩ ⲉⲣⲱⲧⲛ̅ ⲁⲛ ϫⲓⲛⲙ̅ⲡⲉⲓ̈ⲛⲁⲩ: e não esconderei de vós nada desde este momento (6:9); aqui a negação é só ⲁⲛ. ⲁⲗⲗⲁ: mas. ϩⲛ̅ⲟⲩϫⲱⲕ: em, artigo indefinido e ϫⲱⲕ, advérbio, como com franqueza em 6:7: em consumação, completamente; a fonte digital tem ϩⲛ̅ⲟⲩϫⲱⲕⲙ; troca registrada. ϯⲛⲁϫⲉⲕⲧⲏⲩⲧⲛ̅ ⲉⲃⲟⲗ: futuro I, 1ª sing., de ϫⲱⲕ ⲉⲃⲟⲗ (Azevedo p. 174 / PDF 220: to finish, complete, fulfill, accomplish), com objeto da 2ª pl.: eu vos consumarei. ϩⲙ̅ⲡⲗⲏⲣⲱⲙⲁ ⲛⲓⲙ: em toda plenitude. ⲁⲩⲱ ϩⲛ̅ϫⲱⲕ ⲛⲓⲙ ⲁⲩⲱ ϩⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲛⲓⲙ: e em toda consumação e em todo mistério. ⲉⲧⲉⲛ̅ⲧⲟⲟⲩ ⲛⲉ: relativo com frase nominal, 3ª pl.: que são. ⲡϫⲱⲕ ⲛ̅ⲛ̅ϫⲱⲕ ⲧⲏⲣⲟⲩ: a consumação de todas as consumações (1:15). ⲁⲩⲱ ⲡⲉⲡⲗⲏⲣⲱⲙⲁ ⲛ̅ⲛⲉⲡⲗⲏⲣⲱⲙⲁ ⲧⲏⲣⲟⲩ: e a plenitude de todas as plenitudes. ⲁⲩⲱ ⲧⲉⲅⲛⲱⲥⲓⲥ ⲛ̅ⲛⲉⲅⲛⲱⲥⲓⲥ ⲧⲏⲣⲟⲩ: e o grego γνῶσις (Strong 1108, PDF 104: knowing, knowledge; LSJ, arquivo 3, n22535; forma do Evangelho de Tomé): e o conhecimento de todos os conhecimentos. ⲛⲁⲓ̈ ⲉⲧϣⲟⲟⲡ ϩⲙ̅ⲡⲁⲉⲛⲇⲩⲙⲁ: estes que existem na minha vestimenta. ϯⲛⲁϫⲱ ⲉⲣ̅ⲱⲧⲛ̅ⲛ̅ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲧⲏⲣⲟⲩ: eu vos direi todos os mistérios. ϫⲓⲛⲡⲥⲁ ⲛⲃⲟⲗ ⲛ̅ⲧⲉⲛⲓⲥⲁ ⲛⲃⲟⲗ ϣⲁⲡⲥⲁ ⲛϩⲟⲩⲛ ⲛ̅ⲧⲉⲛⲓⲥⲁ ⲛϩⲟⲩⲛ: desde o exterior dos exteriores até o interior dos interiores (7:3).",
+   "portugues": "Aconteceu, pois, quando Iesous (ⲓ̅ⲥ̅, Jesus) acabou de dizer estas palavras aos seus discípulos, continuou ainda na palavra; disse-lhes: Eis, pois, que me revesti da minha vestimenta, e deram-me toda autoridade por meio do primeiro mistério. Ainda é mais um pouco de tempo, e eu vos direi o mistério do Todo e a plenitude do Todo; e não esconderei de vós nada desde este momento, mas em consumação eu vos consumarei em toda plenitude e em toda consumação e em todo mistério, que são a consumação de todas as consumações, e a plenitude de todas as plenitudes, e o conhecimento de todos os conhecimentos, estes que existem na minha vestimenta. Eu vos direi todos os mistérios, desde o exterior dos exteriores até o interior dos interiores."
+  },
+  {
+   "unidade": "9:2",
+   "original": "Ⲍ ⲡⲗⲏⲛ ⲥⲱⲧⲙ̅ ⲧⲁϫⲱ ⲉⲣⲱⲧⲛ̅ ⲛ̅ϩⲱⲃ ⲛⲓⲙ ⲉⲛⲧⲁⲩϣⲱⲡⲉ ⲙ̅ⲙⲟⲓ̈ :",
+   "analise": "Ⲍ: sinal de parágrafo. ⲡⲗⲏⲛ: o grego πλήν (Strong 4133, PDF 383: moreover, albeit, save that, rather; LSJ, arquivo 17, n83818): contudo. ⲥⲱⲧⲙ̅: imperativo: ouvi. ⲧⲁϫⲱ ⲉⲣⲱⲧⲛ̅: conjuntivo, 1ª sing.: e eu vos direi (6:10). ⲛ̅ϩⲱⲃ ⲛⲓⲙ: toda coisa. ⲉⲛⲧⲁⲩϣⲱⲡⲉ ⲙ̅ⲙⲟⲓ̈: relativo do perfeito, 3ª pl. (pelo sentido de toda coisa), de ϣⲱⲡⲉ, acontecer, com ⲙ̅ⲙⲟⲓ̈, a mim: que me aconteceu.",
+   "portugues": "Contudo, ouvi, e eu vos direi toda coisa que me aconteceu."
+  }
+ ],
+ "trocas": [
+  {
+   "ref": "9:1",
+   "esqueleto": "ϩⲛⲟⲩϫⲱⲕⲙ",
+   "trabalho": "ϩⲛ̅ⲟⲩϫⲱⲕ",
+   "onde": "Schmidt p. 16, l. 3 (PDF 52), ampliada a 400 dpi",
+   "motivo": "O impresso tem ϩⲛ̅ ⲟⲩϫⲱⲕ. Aparato da linha 3: o manuscrito tinha ⲟⲩϫⲱⲙ; ⲙ foi riscado e ⲕ escrito por cima. A fonte digital junta a letra riscada e a corrigida e forma ϫⲱⲕⲙ, que é outra palavra (Azevedo p. 174 / PDF 220: lavar, lavagem).",
+   "recebida": "ϩⲛ̅ⲟⲩϫⲱⲕⲙ"
+  }
+ ],
+ "diferencas": [
+  "9:1: a fonte digital junta ⲉⲣ̅ⲱⲧⲛ̅ⲛ̅ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ; o impresso separa ⲉⲣⲱⲧⲛ̅ ⲛ̅ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ. Só a divisão e o traço mudam.",
+  "Pontos, apóstrofos, traços por cima das letras e divisão das palavras: diferem como no capítulo 1 (convenções de edição); fica a fonte digital. A pontuação do português é da tradução.",
+  "Marcas de página do códice: pelo impresso, a página ⲓⲋ começa dentro de 9:1, antes de ⲡⲉⲡⲗⲏⲣⲱⲙⲁ em a plenitude de todas as plenitudes (p. 16, l. 6). As marcas {AQ} da fonte digital são aproximadas.",
+  "Não conferido: se cada diferença vem da edição de Petermann (1851), da cópia do Marcion Project ou de emenda de Schmidt. Petermann não foi aberto."
+ ],
+ "notas": [
+  {
+   "id": "PS9-N01",
+   "frases": "9:1",
+   "texto": "Eis, pois, que me revesti; deram-me toda autoridade. Aqui Iesous já está com a vestimenta; em 8:6 se consumaram os tempos de a vestir. O que se passou entre as duas coisas é contado a partir do capítulo 10. Deram-me: 3ª pessoa do plural sem sujeito, como em 6:10."
+  },
+  {
+   "id": "PS9-N02",
+   "frases": "9:1",
+   "texto": "Ainda é mais um pouco de tempo. ⲕⲉⲕⲟⲩⲓ̈ é outro pouco: falta só mais um pouco de tempo. A mesma expressão está em 10:24."
+  },
+  {
+   "id": "PS9-N03",
+   "frases": "9:1",
+   "texto": "Em consumação eu vos consumarei. O copta repete a raiz: ϩⲛ̅ⲟⲩϫⲱⲕ, em uma consumação, isto é, completamente, e ϫⲱⲕ ⲉⲃⲟⲗ com pessoa por objeto, levar alguém ao acabamento: completar, aperfeiçoar (Azevedo p. 174 / PDF 220). A tradução guarda a palavra do livro (PS1-N15). Texto: a fonte digital tem ϫⲱⲕⲙ, lavar, porque copiou junto a letra riscada no manuscrito; com ela a frase diria em uma lavagem, mas (troca registrada, F37). A correção do copista e a repetição da raiz sustentam ϫⲱⲕ."
+  },
+  {
+   "id": "PS9-N04",
+   "frases": "9:1",
+   "texto": "Que são a consumação; o conhecimento de todos os conhecimentos; estes que existem. O relativo está no plural e retoma toda plenitude, toda consumação e todo mistério. γνῶσις é o ato de conhecer e o conhecimento; vai traduzida, como no Evangelho de Tomé. Estes, no masculino, pode retomar os mistérios ou o conjunto."
+  },
+  {
+   "id": "PS9-N05",
+   "frases": "9:2",
+   "texto": "Contudo; toda coisa que me aconteceu. πλήν marca uma restrição: porém, contudo, só que. O verbo está no plural no copta, pelo sentido de toda coisa."
+  }
+ ],
+ "termos_novos": [
+  "eis (ⲉⲓⲥϩⲏⲏⲧⲉ)",
+  "ainda (ⲉⲧⲓ)",
+  "consumar alguém (ϫⲱⲕ ⲉⲃⲟⲗ)",
+  "conhecimento (ⲅⲛⲱⲥⲓⲥ)",
+  "contudo (ⲡⲗⲏⲛ)"
+ ],
+ "contagem": {
+  "ⲁⲩⲱ": 7,
+  "ⲟⲩⲇⲉ": 0,
+  "ⲁⲗⲗⲁ": 1,
+  "e": 9,
+  "nem": 0,
+  "mas": 1
+ }
+}

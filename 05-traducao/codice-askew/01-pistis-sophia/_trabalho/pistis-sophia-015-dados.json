@@ -1,0 +1,195 @@
+{
+ "material": "Pistis Sophia",
+ "testemunho": "Códice Askew (Londres, British Library, Add MS 5114)",
+ "livro": "Pistis Sophia (nome tradicional do tratado), Livro I. O manuscrito não põe título no começo do Livro I; a divisão em capítulos é dos editores.",
+ "trecho": "capítulo 15, frases 15:1 a 15:12 (numeração da fonte digital). Em Schmidt: p. 24, l. 19, a p. 26, l. 1. Páginas do códice ⲕⲅ e ⲕⲇ; as mudanças de página e de coluna, pelo impresso ampliado, estão na lista de diferenças.",
+ "fonte": "01-fontes/copta-outros/coptic-scriptorium-pistis-sophia/ (Coptic Scriptorium, corpus pistis.sophia 6.2.0, CC-BY 4.0; texto do Marcion Project sobre a edição de Petermann, 1851; F114), arquivo do capítulo 15. Extração: _trabalho/extrair.py, 12 frases; 162 palavras como a fonte as escreve e 23 sinais de pontuação (409 unidades na análise morfológica da fonte).",
+ "conferencia": "Schmidt e MacDermot, Pistis Sophia (Brill, Nag Hammadi Studies 9), copta de Schmidt p. 24 a 26 / PDF 68, 70 e 72, lido em imagem, palavra por palavra, com o aparato; linhas das diferenças ampliadas a 400 dpi (F37). Traduções de apoio, só depois do português pronto: a inglesa antiga embutida na fonte digital e a de MacDermot (PDF 69, 71 e 73). Dicionários abertos em imagem: Azevedo (página impressa = PDF menos 46); Abbott-Smith (página impressa = PDF menos 14); Strong pela camada de texto; léxico Liddell-Scott-Jones (03-dicionarios/lsj-perseus/; F120), citado com o número do arquivo e o identificador do verbete. Gramática: Steindorff, Koptische Grammatik, 2ª edição, 1904 (F123), aberta em imagem; página impressa = PDF menos 26.",
+ "data": "25/12/2026",
+ "estado": "rascunho conferido contra o impresso e relido por leitor independente; aprovação de Walber pendente.",
+ "capitulo": 15,
+ "registros": [
+  {
+   "unidade": "15:1",
+   "original": "Ⲍ ⲁⲥϣⲱⲡⲉ ϭⲉ ⲛ̅ⲧⲉⲣⲉⲛⲉⲧϣⲟⲟⲡ ⲧⲏⲣⲟⲩ ϩⲙ̅ⲡⲙⲛ̅ⲧⲥⲛⲟⲟⲩⲥ ⲛ̅ⲁⲓⲱⲛ · ⲛ̅ⲧⲉⲣⲟⲩⲛⲁⲩ ⲉⲡⲛⲟϭ ⲛ̅ⲟⲩⲟⲉⲓⲛ ⲉⲛⲉϥϣⲟⲟⲡ ⲙ̅ⲙⲟⲓ̈ .",
+   "analise": "Ⲍ: sinal de parágrafo, sem tradução. ⲁⲥϣⲱⲡⲉ ϭⲉ: aconteceu, pois. ⲛ̅ⲧⲉⲣⲉⲛⲉⲧϣⲟⲟⲡ ⲧⲏⲣⲟⲩ ϩⲙ̅ⲡⲙⲛ̅ⲧⲥⲛⲟⲟⲩⲥ ⲛ̅ⲁⲓⲱⲛ: oração de tempo com sujeito nominal: quando todos os que existem nos doze éons (10:17). ⲛ̅ⲧⲉⲣⲟⲩⲛⲁⲩ ⲉⲡⲛⲟϭ ⲛ̅ⲟⲩⲟⲉⲓⲛ: a oração de tempo recomeça, 3ª pl.: quando viram a grande luz. ⲉⲛⲉϥϣⲟⲟⲡ ⲙ̅ⲙⲟⲓ̈: que existia em mim (14:5).",
+   "portugues": "Aconteceu, pois, quando todos os que existem nos doze éons (ⲁⲓⲱⲛ, \"eras, mundos\"), quando viram a grande luz que existia em mim,"
+  },
+  {
+   "unidade": "15:2",
+   "original": "ⲁⲩϣⲧⲟⲣⲧⲣ̅ ⲧⲏⲣⲟⲩ ⲉϫⲛ̅ⲛⲉⲩⲉⲣⲏⲩ ⲁⲩⲱ ⲁⲩⲡⲱⲧ ⲉⲡⲓⲥⲁ ⲙⲛ̅ⲡⲁⲓ̈ ϩⲣⲁⲓ̈ ϩⲛ̅ⲛⲁⲓⲱⲛ . ⲁⲩⲱ ⲁⲩⲕⲓⲙ ⲉϫⲛ̅ⲛⲉⲩⲉⲣⲏⲩ ⲛ̅ϭⲓⲛⲁⲓⲱⲛ ⲧⲏⲣⲟⲩ ⲙⲛ̅ⲙ̅ⲡⲏⲩⲉ ⲧⲏⲣⲟⲩ ⲙⲛ̅ⲧⲉⲩⲕⲟⲥⲙⲏⲥⲓⲥ ⲧⲏⲣⲥ̅ ⲉⲧⲃⲉⲧⲛⲟϭ ⲛ̅ϩⲟⲧⲉ ⲉⲛⲧⲁⲥϣⲱⲡⲉ ⲙ̅ⲙⲟⲟⲩ ⲉⲃⲟⲗ ϫⲉⲙ̅ⲡⲟⲩⲉⲓⲙⲉ ⲉⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲉⲛⲧⲁϥϣⲱⲡⲉ",
+   "analise": "ⲁⲩϣⲧⲟⲣⲧⲣ̅ ⲧⲏⲣⲟⲩ ⲉϫⲛ̅ⲛⲉⲩⲉⲣⲏⲩ: ficaram todos perturbados uns sobre os outros (11:2). ⲁⲩⲱ ⲁⲩⲡⲱⲧ ⲉⲡⲓⲥⲁ ⲙⲛ̅ⲡⲁⲓ̈: e, perfeito I, 3ª pl., de ⲡⲱⲧ (14:7): e correram para este lado e aquele. ϩⲣⲁⲓ̈ ϩⲛ̅ⲛⲁⲓⲱⲛ: nos éons. ⲁⲩⲱ ⲁⲩⲕⲓⲙ ⲉϫⲛ̅ⲛⲉⲩⲉⲣⲏⲩ: e moveram-se uns sobre os outros (3:11). ⲛ̅ϭⲓⲛⲁⲓⲱⲛ ⲧⲏⲣⲟⲩ ⲙⲛ̅ⲙ̅ⲡⲏⲩⲉ ⲧⲏⲣⲟⲩ ⲙⲛ̅ⲧⲉⲩⲕⲟⲥⲙⲏⲥⲓⲥ ⲧⲏⲣⲥ̅: sujeito depois: todos os éons e todos os céus e todo o seu arranjo (14:7), aqui no singular. ⲉⲧⲃⲉⲧⲛⲟϭ ⲛ̅ϩⲟⲧⲉ ⲉⲛⲧⲁⲥϣⲱⲡⲉ ⲙ̅ⲙⲟⲟⲩ: por causa do grande medo, relativo do perfeito, 3ª f. sing., de ϣⲱⲡⲉ ⲙ̅ⲙⲟ=, acontecer a (9:2): que lhes aconteceu. ⲉⲃⲟⲗ ϫⲉⲙ̅ⲡⲟⲩⲉⲓⲙⲉ ⲉ: porque, perfeito I negativo, 3ª pl., de ⲉⲓⲙⲉ ⲉ, saber de: porque não souberam do. ⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲉⲛⲧⲁϥϣⲱⲡⲉ: mistério que aconteceu.",
+   "portugues": "ficaram todos perturbados uns sobre os outros e correram para este lado e aquele nos éons. E moveram-se uns sobre os outros todos os éons e todos os céus e todo o seu arranjo por causa do grande medo que lhes aconteceu, porque não souberam do mistério que aconteceu."
+  },
+  {
+   "unidade": "15:3",
+   "original": "ⲁⲩⲱ ⲡⲁⲇⲁⲙⲁⲥ ⲡⲛⲟϭ ⲛ̅ⲧⲩⲣⲁⲛⲛⲟⲥ ⲙⲛ̅ⲛ̅ⲧⲩⲣⲁⲛⲛⲟⲥ ⲧⲏⲣⲟⲩ ⲉⲧϣⲟⲟⲡ ϩⲛ̅ⲛⲁⲓⲱ̄ⲛ ⲧⲏⲣⲟⲩ ⲁⲩϩⲓⲧⲟⲟⲧⲟⲩ ⲉⲡⲟⲗⲉⲙⲓ ⲉⲡϫⲓⲛϫⲏ ϩⲣⲁⲓ̈ ϩⲙ̅ⲡⲟⲩⲟⲉⲓⲛ · ⲁⲩⲱ ⲙ̅ⲡⲟⲩⲉⲓⲙⲉ ϫⲉⲉⲩⲡⲟⲗⲉⲙⲉⲓ ⲙⲛ̅ⲛⲓⲙ · ⲉⲃⲟⲗ ϫⲉⲛⲉⲩⲛⲁⲩ ⲁⲛ ⲉⲗⲁⲁⲩ · ⲛ̅ⲥⲁⲡⲟⲩⲟⲓ̈ⲛ ⲉⲧⲟⲩⲟⲧⲃ̅ ⲉⲙⲁϣⲟ .",
+   "analise": "ⲁⲩⲱ ⲡⲁⲇⲁⲙⲁⲥ: e o Adamas, nome com artigo masculino. ⲡⲛⲟϭ ⲛ̅ⲧⲩⲣⲁⲛⲛⲟⲥ: o grande tirano (14:4). ⲙⲛ̅ⲛ̅ⲧⲩⲣⲁⲛⲛⲟⲥ ⲧⲏⲣⲟⲩ ⲉⲧϣⲟⲟⲡ ϩⲛ̅ⲛⲁⲓⲱ̄ⲛ ⲧⲏⲣⲟⲩ: e todos os tiranos que existem em todos os éons. ⲁⲩϩⲓⲧⲟⲟⲧⲟⲩ ⲉ: perfeito I, 3ª pl., de ϩⲓ-ⲧⲟⲟⲧ=, ao pé da letra pôr a mão (Azevedo p. 155 / PDF 201: to begin, undertake, to place one's hand): puseram-se a. ⲡⲟⲗⲉⲙⲓ: grego πολεμέω, fazer guerra, combater (Strong 4170, PDF 387; LSJ arquivo 17, n84410): guerrear. ⲉⲡϫⲓⲛϫⲏ: em vão (Azevedo p. 170 / PDF 216: in vain, for no reason). ϩⲣⲁⲓ̈ ϩⲙ̅ⲡⲟⲩⲟⲉⲓⲛ: na luz. ⲁⲩⲱ ⲙ̅ⲡⲟⲩⲉⲓⲙⲉ ϫⲉ: e não souberam. ⲉⲩⲡⲟⲗⲉⲙⲉⲓ ⲙⲛ̅ⲛⲓⲙ: presente II, 3ª pl., com quem: com quem guerreavam. ⲉⲃⲟⲗ ϫⲉⲛⲉⲩⲛⲁⲩ ⲁⲛ ⲉⲗⲁⲁⲩ: porque, imperfeito negado: não viam nada. ⲛ̅ⲥⲁⲡⲟⲩⲟⲓ̈ⲛ: a não ser a luz (Azevedo p. 82 / PDF 128: ⲛ̅ⲥⲁ pode dizer except, except for, other than). ⲉⲧⲟⲩⲟⲧⲃ̅ ⲉⲙⲁϣⲟ: relativo do presente, qualitativo de ⲟⲩⲱⲧⲃ̅ (4:12): que supera muito.",
+   "portugues": "E o Adamas, o grande tirano, e todos os tiranos que existem em todos os éons, puseram-se a guerrear em vão na luz. E não souberam com quem guerreavam, porque não viam nada senão a luz que supera muito."
+  },
+  {
+   "unidade": "15:4",
+   "original": "ⲁⲥϣⲱⲡⲉ ϭⲉ ⲛ̅ⲧⲉⲣⲟⲩⲡⲟⲗⲉⲙⲓ ϩⲙ̅ⲡⲟⲩⲟⲓ̈ⲛ ⲁⲩⲥⲱϣⲙ̅ ⲧⲏⲣⲟⲩ ϩⲓⲛⲉⲩⲉⲣⲏⲩ ⲁⲩⲱ ⲁⲩϩⲉ ⲉⲡⲉⲥⲏⲧ ϩⲣⲁⲓ̈ ϩⲛ̅ⲛⲁⲓⲱⲛ ⲁⲩϣⲱⲡⲉ ⲛ̅ⲑⲉ ⲛ̅ⲛⲓⲣⲙ̅ⲛ̅ⲕⲁϩ ⲉⲧⲙⲟⲟⲩⲧ . ⲉⲙⲛ̅ⲛⲓϥⲉ ⲛ̅ϩⲏⲧⲟⲩ .",
+   "analise": "ⲁⲥϣⲱⲡⲉ ϭⲉ ⲛ̅ⲧⲉⲣⲟⲩⲡⲟⲗⲉⲙⲓ ϩⲙ̅ⲡⲟⲩⲟⲓ̈ⲛ: aconteceu, pois, oração de tempo, 3ª pl.: quando guerrearam na luz. ⲁⲩⲥⲱϣⲙ̅ ⲧⲏⲣⲟⲩ: perfeito I, 3ª pl., de ⲥⲱϣⲙ̅ (Azevedo p. 96 / PDF 142: to be faint, discouraged; as noun, faintness): desfaleceram todos. ϩⲓⲛⲉⲩⲉⲣⲏⲩ, forma de trabalho: uns junto dos outros (3:8). ⲁⲩⲱ ⲁⲩϩⲉ ⲉⲡⲉⲥⲏⲧ ϩⲣⲁⲓ̈ ϩⲛ̅ⲛⲁⲓⲱⲛ: e caíram (13:4) para baixo nos éons. ⲁⲩϣⲱⲡⲉ ⲛ̅ⲑⲉ ⲛ̅ⲛⲓⲣⲙ̅ⲛ̅ⲕⲁϩ: ficaram na maneira dos homens da terra, com ⲛⲓ-, demonstrativo enfraquecido em artigo (Steindorff § 95, p. 46 / PDF 72; Azevedo p. 31 / PDF 77: ⲣⲙ̅ⲛ̅ⲕⲁϩ, a man of the earth). ⲉⲧⲙⲟⲟⲩⲧ: relativo com o qualitativo de ⲙⲟⲩ, morrer: que estão mortos (1:1). ⲉⲙⲛ̅ⲛⲓϥⲉ ⲛ̅ϩⲏⲧⲟⲩ: não havendo sopro neles (ⲛⲓϥⲉ, 8:4).",
+   "portugues": "Aconteceu, pois, quando guerrearam na luz, desfaleceram todos uns junto dos outros e caíram para baixo nos éons; ficaram na maneira dos homens da terra que estão mortos, não havendo sopro neles."
+  },
+  {
+   "unidade": "15:5",
+   "original": "ⲁⲩⲱ ⲁⲓ̈ϥⲓ ⲛ̅ⲟⲩ ⲟⲩⲱⲛ ⲛ̅ϣⲟⲙⲛ̅ⲧ ϩⲛ̅ⲧⲉⲩϭⲟⲙ ⲧⲏⲣⲟⲩ ϫⲉⲕⲁⲥ ⲛ̅ⲛⲉⲩⲉⲛⲉⲣⲅⲓ ϩⲛ̅ⲛⲉⲩⲡⲣⲁⲝⲓⲥ ⲉⲑⲟⲟⲩ ·",
+   "analise": "ⲁⲩⲱ ⲁⲓ̈ϥⲓ: e, perfeito I, 1ª sing., de ϥⲓ, levar, tirar (Azevedo p. 144 / PDF 190: to carry, bear, take): e tirei. ⲛ̅ⲟⲩ ⲟⲩⲱⲛ ⲛ̅ϣⲟⲙⲛ̅ⲧ: uma parte de três (Azevedo p. 118 / PDF 164: ⲟⲩⲱⲛ, part, portion; a fração 1/3 vem ali com o número na frente): uma terça parte. ϩⲛ̅ⲧⲉⲩϭⲟⲙ ⲧⲏⲣⲟⲩ: em, de dentro de, a força deles, com ⲧⲏⲣⲟⲩ no plural, que se liga a eles: da força de todos eles. ϫⲉⲕⲁⲥ ⲛ̅ⲛⲉⲩⲉⲛⲉⲣⲅⲓ: para que, futuro III negativo, 3ª pl. (Steindorff § 312 e 408, p. 148 e 184 / PDF 174 e 210), do grego ἐνεργέω, estar em ação, operar (Strong 1754, PDF 164; LSJ arquivo 5, n35419): para que não operem. ϩⲛ̅ⲛⲉⲩⲡⲣⲁⲝⲓⲥ ⲉⲑⲟⲟⲩ: nas suas práticas (πρᾶξις; Strong 4234, PDF 393: practice, an act) ruins (Azevedo p. 159 e 160 / PDF 205 e 206: ϩⲟⲟⲩ, so bad, wicked).",
+   "portugues": "E tirei uma terça parte da força de todos eles, para que não operem nas suas práticas ruins,"
+  },
+  {
+   "unidade": "15:6",
+   "original": "ⲁⲩⲱ ϫⲉⲕⲁⲥ ⲉⲣϣⲁⲛⲛ̅ⲣⲱⲙⲉ ⲉⲧϩⲙ̅ⲡⲕⲟⲥⲙⲟⲥ ⲉⲩϣⲁⲛⲉⲡⲓⲕⲁⲗⲉⲓ ⲙ̅ⲙⲟⲟⲩ ϩⲛ̅ⲛⲉⲩⲙⲩⲥⲧⲏⲣⲓⲟⲛ .",
+   "analise": "ⲁⲩⲱ ϫⲉⲕⲁⲥ: e para que. ⲉⲣϣⲁⲛⲛ̅ⲣⲱⲙⲉ ⲉⲧϩⲙ̅ⲡⲕⲟⲥⲙⲟⲥ: condicional com ϣⲁⲛ e sujeito nominal (Steindorff § 485, p. 212 / PDF 238): se os homens que [estão] no mundo. ⲉⲩϣⲁⲛⲉⲡⲓⲕⲁⲗⲉⲓ ⲙ̅ⲙⲟⲟⲩ: a condicional recomeça, 3ª pl., do grego ἐπικαλέω, invocar (Strong 1941, PDF 181; LSJ arquivo 5, n39550): se os invocarem. ϩⲛ̅ⲛⲉⲩⲙⲩⲥⲧⲏⲣⲓⲟⲛ: nos seus mistérios.",
+   "portugues": "e para que, se os homens que [estão] no mundo, se os invocarem nos seus mistérios,"
+  },
+  {
+   "unidade": "15:7",
+   "original": "ⲛⲁⲓ̈ ⲉⲛⲧⲁⲩⲛ̅ⲧⲟⲩ ⲉⲡⲉⲥⲏⲧ ⲛ̅ϭⲓⲛ̅ⲁⲅⲅⲉⲗⲟⲥ ⲉⲛⲧⲁⲩⲡⲁⲣⲁⲃⲁ ⲛⲁⲓ̈ ⲉⲧⲉⲛⲉⲩⲙⲁⲅⲓⲁ ⲛⲉ .",
+   "analise": "ⲛⲁⲓ̈ ⲉⲛⲧⲁⲩⲛ̅ⲧⲟⲩ ⲉⲡⲉⲥⲏⲧ: demonstrativo plural com relativo do perfeito, 3ª pl., de ⲉⲓⲛⲉ, trazer (1:37), com o objeto os: estes que trouxeram para baixo. ⲛ̅ϭⲓⲛ̅ⲁⲅⲅⲉⲗⲟⲥ: sujeito depois: os anjos. ⲉⲛⲧⲁⲩⲡⲁⲣⲁⲃⲁ: relativo do perfeito, 3ª pl., do grego παραβαίνω, transgredir (Strong 3845, PDF 354; LSJ arquivo 17, n77764): que transgrediram. ⲛⲁⲓ̈ ⲉⲧⲉⲛⲉⲩⲙⲁⲅⲓⲁ ⲛⲉ: estes que são as suas magias (μαγεία; Strong 3095, PDF 290; LSJ arquivo 13, n64415: magic).",
+   "portugues": "estes que os anjos que transgrediram trouxeram para baixo, estes que são as suas magias,"
+  },
+  {
+   "unidade": "15:8",
+   "original": "ϫⲉⲕⲁⲥ ϭⲉ ⲉⲩϣⲁⲛⲉⲡⲓⲕⲁⲗⲉⲓ ⲙ̅ⲙⲟⲟⲩ ϩⲛ̅ⲛⲉⲩⲡⲣⲁⲝⲓⲥ ⲉⲑⲟⲟⲩ ⲛ̅ⲛⲉⲩⲉϣϫⲟⲕⲟⲩ ⲉⲃⲟⲗ ·",
+   "analise": "ϫⲉⲕⲁⲥ ϭⲉ: para que, pois, retomando 15:6. ⲉⲩϣⲁⲛⲉⲡⲓⲕⲁⲗⲉⲓ ⲙ̅ⲙⲟⲟⲩ: se os invocarem. ϩⲛ̅ⲛⲉⲩⲡⲣⲁⲝⲓⲥ ⲉⲑⲟⲟⲩ: nas suas práticas ruins. ⲛ̅ⲛⲉⲩⲉϣϫⲟⲕⲟⲩ ⲉⲃⲟⲗ: futuro III negativo, 3ª pl., com ϣ, poder, e ϫⲱⲕ ⲉⲃⲟⲗ, consumar (6:11), com objeto da 3ª pl.: não possam consumá-las.",
+   "portugues": "para que, pois, se os invocarem nas suas práticas ruins, não possam consumá-las."
+  },
+  {
+   "unidade": "15:9",
+   "original": "ⲁⲩⲱ ⲑⲓⲙⲁⲣⲙⲉⲛⲏ ⲙⲛ̅ⲧⲉⲥⲫⲁⲓⲣⲁ ⲉⲧⲟⲩⲟ̅ ⲛ̅ϫⲟⲉⲓⲥ ⲉⲣⲟⲟⲩ . ⲁⲓ̈ⲡⲟⲟⲛⲟⲩ ⲁⲩⲱ ⲁⲓ̈ⲧⲣⲉⲩⲣ̅ⲥⲟⲟⲩ ⲛ̅ⲉⲃⲟⲧ ⲉⲩⲕⲏⲧ ⲉϩⲃⲟⲩⲣ · ⲁⲩⲱ ⲁⲩϫⲱⲕ ⲉⲃⲟⲗ ⲛ̅ⲛⲉⲩⲁⲡⲟⲧⲉⲗⲉⲥⲙⲁ ·",
+   "analise": "ⲁⲩⲱ ⲑⲓⲙⲁⲣⲙⲉⲛⲏ ⲙⲛ̅ⲧⲉⲥⲫⲁⲓⲣⲁ: e o destino e a esfera, objeto posto na frente. ⲉⲧⲟⲩⲟ̅ ⲛ̅ϫⲟⲉⲓⲥ ⲉⲣⲟⲟⲩ: relativo, 3ª pl., ser senhor sobre: sobre os quais eles são senhores. ⲁⲓ̈ⲡⲟⲟⲛⲟⲩ, forma de trabalho: perfeito I, 1ª sing., de ⲡⲱⲱⲛⲉ, virar, mudar (Azevedo p. 75 / PDF 121: to turn; to transfer, change), com objeto da 3ª pl.: virei-os. ⲁⲩⲱ ⲁⲓ̈ⲧⲣⲉⲩⲣ̅ⲥⲟⲟⲩ ⲛ̅ⲉⲃⲟⲧ: e, causativo, 1ª sing., fazer que eles, com ⲣ̅ e o número (como ⲣ̅-ϩⲟⲟⲩ, Azevedo p. 159 / PDF 205: spend a day): e fiz que passassem seis meses. ⲉⲩⲕⲏⲧ: circunstancial, qualitativo de ⲕⲱⲧⲉ, virar (Azevedo p. 38 / PDF 84: to turn, direct): voltados. ⲉϩⲃⲟⲩⲣ: para a esquerda (p. 149 / PDF 195). ⲁⲩⲱ ⲁⲩϫⲱⲕ ⲉⲃⲟⲗ ⲛ̅ⲛⲉⲩⲁⲡⲟⲧⲉⲗⲉⲥⲙⲁ: e, perfeito I, 3ª pl.: e consumaram os seus efeitos (LSJ arquivo 2, n14014, ἀποτέλεσμα: na astrologia, result of certain positions of the stars on human destiny).",
+   "portugues": "E o destino e a esfera, sobre os quais eles são senhores, virei-os, e fiz que passassem seis meses voltados para a esquerda, e consumaram os seus efeitos,"
+  },
+  {
+   "unidade": "15:10",
+   "original": "ⲁⲩⲱ ⲥⲟⲟⲩ ⲛ̅ⲉⲃⲟⲧ . ⲉⲩϭⲱϣⲧ̅ ⲉⲟⲩⲛⲁⲙ ⲉⲩϫⲱⲕ ⲉⲃⲟⲗ ⲛ̅ⲛⲉⲩⲁⲡⲟⲧⲉⲗⲉⲥⲙⲁ ·",
+   "analise": "ⲁⲩⲱ ⲥⲟⲟⲩ ⲛ̅ⲉⲃⲟⲧ: e seis meses. ⲉⲩϭⲱϣⲧ̅ ⲉⲟⲩⲛⲁⲙ: circunstancial, 3ª pl.: olhando para a direita (Azevedo p. 115 / PDF 161). ⲉⲩϫⲱⲕ ⲉⲃⲟⲗ ⲛ̅ⲛⲉⲩⲁⲡⲟⲧⲉⲗⲉⲥⲙⲁ: circunstancial, 3ª pl.: consumando os seus efeitos.",
+   "portugues": "e seis meses olhando para a direita, consumando os seus efeitos."
+  },
+  {
+   "unidade": "15:11",
+   "original": "ⲉⲃⲟⲗ ⲇⲉ ϩⲓⲧⲛ̅ⲧⲕⲉⲗⲉⲩⲥⲓⲥ ⲙ̅ⲡϣⲟⲣⲡ̅ ⲛ̅ⲧⲱϣ · ⲁⲩⲱ ⲉⲃⲟⲗ ϩⲓⲧⲛ̅ⲧⲕⲉⲗⲉⲩⲥⲓⲥ ⲙ̅ⲡϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ .",
+   "analise": "ⲉⲃⲟⲗ ⲇⲉ ϩⲓⲧⲛ̅ⲧⲕⲉⲗⲉⲩⲥⲓⲥ ⲙ̅ⲡϣⲟⲣⲡ̅ ⲛ̅ⲧⲱϣ: ora, por meio do comando (7:18) da primeira ordenança (1:3). ⲁⲩⲱ ⲉⲃⲟⲗ ϩⲓⲧⲛ̅ⲧⲕⲉⲗⲉⲩⲥⲓⲥ ⲙ̅ⲡϣⲟⲣⲡ̅ ⲙ̅ⲙⲩⲥⲧⲏⲣⲓⲟⲛ: e por meio do comando do primeiro mistério. O foi vem do tempo segundo do verbo de 15:12 (F124).",
+   "portugues": "Ora, foi por meio do comando da primeira ordenança e por meio do comando do primeiro mistério"
+  },
+  {
+   "unidade": "15:12",
+   "original": "ⲛⲉⲛⲧⲁϥⲕⲁⲁⲩ ⲡⲉ ⲉⲩϭⲱϣⲧ̅ ⲉϩⲃⲟⲩⲣ ⲛ̅ⲛⲁⲩ ⲛⲓⲙ ⲛ̅ϭⲓⲓ̅ⲉ̅ⲟ̅ⲩ̅ ⲡⲉⲡⲓⲥⲕⲟⲡⲟⲥ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ ⲉⲩϫⲱⲕ ⲉⲃⲟⲗ ⲛ̅ⲛⲉⲩⲁⲡⲟⲧⲉⲗⲉⲥⲙⲁ · ⲁⲩⲱ ⲙⲛ̅ⲛⲉⲩⲡⲣⲁⲝⲓⲥ ·",
+   "analise": "ⲛⲉⲛⲧⲁϥⲕⲁⲁⲩ ⲡⲉ: perfeito II com ⲛⲉ na frente e ⲡⲉ depois (Steindorff § 319 e 320, p. 150 e 151 / PDF 176 e 177), 3ª m. sing., de ⲕⲱ, deixar (6:12), com objeto da 3ª pl.: foi ... que os tinha deixado. ⲉⲩϭⲱϣⲧ̅ ⲉϩⲃⲟⲩⲣ: olhando para a esquerda. ⲛ̅ⲛⲁⲩ ⲛⲓⲙ: em todo momento (Azevedo p. 58 / PDF 104: always). ⲛ̅ϭⲓⲓ̅ⲉ̅ⲟ̅ⲩ̅: sujeito depois, nome próprio com traço: Ieou, posto antes do verbo na tradução (PS15-N10). ⲡⲉⲡⲓⲥⲕⲟⲡⲟⲥ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ: aposto: grego ἐπίσκοπος, o que vigia sobre (Strong 1985, PDF 186: superintendent; LSJ arquivo 5, n40888: overseer, guardian; supervisor): o supervisor da luz. ⲉⲩϫⲱⲕ ⲉⲃⲟⲗ ⲛ̅ⲛⲉⲩⲁⲡⲟⲧⲉⲗⲉⲥⲙⲁ: consumando os seus efeitos. ⲁⲩⲱ ⲙⲛ̅ⲛⲉⲩⲡⲣⲁⲝⲓⲥ: e mais as suas práticas.",
+   "portugues": "que Ieou, o supervisor da luz, os tinha deixado olhando para a esquerda em todo momento, consumando os seus efeitos, e mais as suas práticas."
+  }
+ ],
+ "trocas": [
+  {
+   "ref": "15:4",
+   "esqueleto": "ϩⲛⲛⲉⲩⲉⲣⲏⲩ",
+   "trabalho": "ϩⲓⲛⲉⲩⲉⲣⲏⲩ",
+   "onde": "Schmidt p. 25, l. 7 (PDF 70), linha ampliada, e aparato da mesma linha",
+   "motivo": "O copista escreveu primeiro ϩⲛ ⲛⲉⲩⲉⲣⲏⲩ e apagou parte do ⲛ, deixando ϩⲓ ⲛⲉⲩⲉⲣⲏⲩ, que é a forma impressa. A fonte digital tem a forma de antes da correção.",
+   "recebida": "ϩⲛ̅ⲛⲉⲩⲉⲣⲏⲩ"
+  },
+  {
+   "ref": "15:9",
+   "esqueleto": "ⲁⲓⲩⲡⲟⲟⲛⲟⲩ",
+   "trabalho": "ⲁⲓ̈ⲡⲟⲟⲛⲟⲩ",
+   "onde": "Schmidt p. 25, l. 17 (PDF 70), linha ampliada, e aparato da mesma linha",
+   "motivo": "O copista escreveu primeiro ⲁⲩⲡⲟⲟⲛⲟⲩ, riscou o ⲩ e pôs ⲓ̈: ⲁⲓ̈ⲡⲟⲟⲛⲟⲩ. A fonte digital junta a letra riscada e a que ficou no lugar dela.",
+   "recebida": "ⲁⲓ̈ⲩⲡⲟⲟⲛⲟⲩ"
+  }
+ ],
+ "diferencas": [
+  "15:8: aparato da linha 15 da p. 25: o manuscrito tem ⲛⲉⲩⲛⲉⲩⲡⲣⲁⲝⲓⲥ, com o segundo ⲛⲉⲩ anulado; a fonte digital tem um só.",
+  "15:9: o manuscrito e a fonte digital têm ⲁⲩϫⲱⲕ, consumaram; Schmidt imprime a mesma forma e manda ler ⲉⲩϫⲱⲕ, consumando (p. 25, l. 18, aparato), como em 15:10 e 16:3. Fica a forma do manuscrito (PS15-N08).",
+  "15:12: aparato da linha 23 da p. 25: o ⲡⲉ depois de ⲛⲉⲛⲧⲁϥⲕⲁⲁⲩ era só ⲡ e virou ⲡⲉ depois de uma rasura. A fonte digital tem ⲡⲉ.",
+  "Pontos, apóstrofos, traços por cima das letras e divisão das palavras: diferem como no capítulo 1 (convenções de edição); fica a fonte digital. A pontuação do português é da tradução.",
+  "Marcas de página do códice: pelo impresso, a página ⲕⲇ começa dentro de 15:3, antes de ⲉⲩⲡⲟⲗⲉⲙⲉⲓ (p. 25, l. 4); a sua segunda coluna, em 15:9, depois de ⲁⲓ̈ⲡⲟⲟⲛⲟⲩ (p. 25, l. 17). As marcas {AQ} da fonte digital são aproximadas.",
+  "Não conferido: se cada diferença vem da edição de Petermann (1851), da cópia do Marcion Project ou de emenda de Schmidt. Petermann não foi aberto."
+ ],
+ "notas": [
+  {
+   "id": "PS15-N01",
+   "frases": "15:1",
+   "texto": "Quando todos os que existem nos doze éons, quando viram. A oração de tempo começa com o sujeito e recomeça com o pronome; o copta repete a marca de tempo, e a tradução repete quando."
+  },
+  {
+   "id": "PS15-N02",
+   "frases": "15:2",
+   "texto": "Todo o seu arranjo; que lhes aconteceu; não souberam do mistério. Arranjo está aqui no singular e em 14:7 no plural (PS14-N06). O grande medo que lhes aconteceu: ϣⲱⲡⲉ ⲙ̅ⲙⲟ=, como em 9:2. ⲉⲓⲙⲉ ⲉ é saber de, compreender: as duas ideias cabem."
+  },
+  {
+   "id": "PS15-N03",
+   "frases": "15:3",
+   "texto": "O Adamas, o grande tirano. O nome traz artigo no copta, e a tradução o guarda. ἀδάμας é, em grego, o que não se doma, e dá nome ao metal mais duro (LSJ arquivo 1, n1144). A fonte digital classifica o nome como hebraico. O texto não o explica, e a tradução não escolhe a origem."
+  },
+  {
+   "id": "PS15-N04",
+   "frases": "15:3-4",
+   "texto": "Guerrear na luz. ϩⲣⲁⲓ̈ ϩⲙ̅ⲡⲟⲩⲟⲉⲓⲛ é, ao pé da letra, na luz, dentro da luz. A frase pode dizer contra a luz, e é isso o que 16:1 diz com outra preposição (ⲉϩⲏⲧϥ̅, contra). O Azevedo dá para ϩⲛ̅ em, dentro de, e com, por meio de, mas não contra (p. 157 / PDF 203); ϩⲣⲁⲓ̈ só reforça a preposição (p. 160 / PDF 206). As duas traduções de apoio leem contra. A tradução guarda na luz. A dúvida vai para a revisão, sem marca no texto. Em vão: o Azevedo (p. 170 / PDF 216) dá em vão e sem motivo."
+  },
+  {
+   "id": "PS15-N05",
+   "frases": "15:4",
+   "texto": "Desfaleceram todos uns junto dos outros; na maneira dos homens da terra que estão mortos. ⲥⲱϣⲙ̅ é perder as forças, desanimar (Azevedo p. 96 / PDF 142). Homens da terra (ⲣⲙ̅ⲛ̅ⲕⲁϩ) é o que o dicionário dá, os habitantes da terra, em contraste com os dos éons. Sopro é ⲛⲓϥⲉ, a palavra de soprar em 8:4: respiração. Texto: troca registrada (o copista corrigiu ϩⲛ̅ para ϩⲓ)."
+  },
+  {
+   "id": "PS15-N06",
+   "frases": "15:5-8",
+   "texto": "Uma terça parte; não operem; práticas. ⲟⲩⲱⲛ é parte; o Azevedo (p. 118 / PDF 164) dá um terço como ϣⲟⲙⲛ̅ⲧ ⲛ̅ⲟⲩⲱⲛ, e o texto tem os mesmos dois elementos na ordem contrária, com o artigo indefinido. Da força de todos eles: ⲧⲏⲣⲟⲩ está no plural e se liga a eles; em 15:2, com o singular ⲧⲏⲣⲥ̅, é todo o seu arranjo. πρᾶξις é ato, prática, e nos papiros mágicos também operação mágica, encantamento (LSJ arquivo 17, n86184); práticas serve para os dois usos, e a frase fala de magias. Não operem: o futuro III negativo diz a finalidade."
+  },
+  {
+   "id": "PS15-N07",
+   "frases": "15:6-8",
+   "texto": "Se os invocarem. São invocados os que perderam a terça parte da força, os tiranos e os outros dos éons. A frase começa em 15:6, é interrompida por estes que, em 15:7, e recomeça em 15:8 com para que, pois; os dois se de 15:6 também estão no copta. Os seus mistérios, as suas magias, as suas práticas: o possessivo é da 3ª pessoa do plural e pode ser dos homens, dos anjos ou dos invocados; o copta não decide. Em 16:2, quem não pode consumar as suas práticas ruins são os que perderam a terça parte da força, e isso favorece a mesma leitura em 15:5 e 15:8. Quem não pode consumar, em 15:8, podem ser eles ou os homens. Consumá-las: as práticas, que é a palavra mais próxima e a de 16:2; o pronome copta pode retomar também os mistérios."
+  },
+  {
+   "id": "PS15-N08",
+   "frases": "15:9-10",
+   "texto": "Virei-os; voltados para a esquerda; e consumaram os seus efeitos. ⲡⲱⲱⲛⲉ é virar, e também transferir e mudar (Azevedo p. 75 / PDF 121); aqui é virar, porque a frase seguinte diz para que lado. Voltados é ⲕⲏⲧ, de ⲕⲱⲧⲉ, girar, dar a volta (em 1:16, rodear). O manuscrito tem e consumaram; Schmidt manda ler consumando, com seis meses à esquerda e seis à direita em paralelo. Os que se voltam são o destino e a esfera. Eles, em sobre os quais eles são senhores: pela sequência, os tiranos e os outros dos éons; o copta tem só a 3ª pessoa do plural."
+  },
+  {
+   "id": "PS15-N09",
+   "frases": "15:9-12",
+   "texto": "Os seus efeitos. ἀποτέλεσμα é resultado, efeito, e na astrologia o efeito das posições dos astros sobre o destino dos homens (LSJ arquivo 2, n14014). Esse é o sentido do texto, que fala da esfera, do destino e do lado para onde eles olham. Efeitos é a palavra larga; influências seria a leitura astrológica explicada. Consumar os efeitos: levá-los até o fim (ϫⲱⲕ ⲉⲃⲟⲗ, 6:11)."
+  },
+  {
+   "id": "PS15-N10",
+   "frases": "15:11-12",
+   "texto": "Foi por meio do comando [...] que os tinha deixado. ⲛⲉⲛⲧⲁϥⲕⲁⲁⲩ é o perfeito II, que põe o peso no que vem antes (F124), com o ⲛⲉ que o recua para o passado. A situação é a de antes: antes de Iesous virar o destino e a esfera, eles olhavam sempre para a esquerda. A gramática de Steindorff (§ 319 e 320, p. 150 e 151 / PDF 176 e 177) descreve a forma e lhe dá o sentido de pretérito ou mais-que-perfeito, sem falar de peso no que vem antes: é a divergência já dita em PS1-N12. O copta põe o sujeito, Ieou, depois do verbo; a tradução o põe antes, para que consumando não pareça dito dele: no copta esse verbo está no plural, e quem consuma são o destino e a esfera. As suas práticas liga-se a consumando, como os seus efeitos."
+  },
+  {
+   "id": "PS15-N11",
+   "frases": "15:12",
+   "texto": "Ieou, o supervisor da luz. O nome está em letras com traço por cima, como os nomes sagrados: ⲓ̅ⲉ̅ⲟ̅ⲩ̅. A tradução o passa para letras latinas; o Azevedo (p. 29 / PDF 75) e o LSJ (busca por script) não registram o nome, e a fonte digital o classifica como hebraico. ἐπίσκοπος é o que olha por cima, o que vigia; é a palavra de que vem bispo, mas o sentido eclesiástico não cabe a um ser da luz."
+  }
+ ],
+ "termos_novos": [
+  "Adamas (ⲁⲇⲁⲙⲁⲥ)",
+  "Ieou (ⲓ̅ⲉ̅ⲟ̅ⲩ̅)",
+  "supervisor (ⲉⲡⲓⲥⲕⲟⲡⲟⲥ)",
+  "guerrear (ⲡⲟⲗⲉⲙⲉⲓ)",
+  "pôr-se a (ϩⲓⲧⲟⲟⲧ=)",
+  "em vão (ⲉⲡϫⲓⲛϫⲏ)",
+  "desfalecer (ⲥⲱϣⲙ̅)",
+  "homem da terra (ⲣⲙ̅ⲛ̅ⲕⲁϩ)",
+  "terça parte (ⲟⲩⲱⲛ ⲛ̅ϣⲟⲙⲛ̅ⲧ)",
+  "operar (ⲉⲛⲉⲣⲅⲉⲓ)",
+  "prática (ⲡⲣⲁⲝⲓⲥ)",
+  "invocar (ⲉⲡⲓⲕⲁⲗⲉⲓ)",
+  "transgredir (ⲡⲁⲣⲁⲃⲁ)",
+  "magia (ⲙⲁⲅⲓⲁ)",
+  "virar (ⲡⲱⲱⲛⲉ)",
+  "voltado (ⲕⲏⲧ)",
+  "efeito (ⲁⲡⲟⲧⲉⲗⲉⲥⲙⲁ)"
+ ],
+ "contagem": {
+  "ⲁⲩⲱ": 13,
+  "ⲟⲩⲇⲉ": 0,
+  "ⲁⲗⲗⲁ": 0,
+  "e": 18,
+  "nem": 0,
+  "mas": 0
+ }
+}

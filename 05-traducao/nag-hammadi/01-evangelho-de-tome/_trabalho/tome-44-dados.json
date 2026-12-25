@@ -1,0 +1,329 @@
+{
+ "material": "Evangelho de Tomé",
+ "testemunho": "Nag Hammadi, Códice II, tratado 2 (NHC II,2)",
+ "coluna": "44",
+ "pagina": "44",
+ "linhas_codice": "44,1-35",
+ "ditos": "fim do 62 e 63 e 64 (o dito 62 começa em 43,34; o dito 64 termina em 44,35)",
+ "fonte": "01-fontes/copta-nag-hammadi/coptic-scriptorium-tome/thomas_gospel.xml (Paul Dilley, Coptic Scriptorium 6.2.0, CC-BY 4.0; F112).",
+ "conferencia": "Layton, em Nag Hammadi Codex II,2-7, vol. I (Brill), p. 76 e 78 / PDF 81 e 83 (copta de 44,1-35 e aparato); introdução, p. 10-13 / PDF 15-18. Os ditos desta página não têm fragmento grego em Oxirrinco.",
+ "data": "24/12/2026",
+ "estado": "rascunho conferido, aprovado por Walber (F132), com as propostas do leitor independente já conferidas na fonte",
+ "linhas": [
+  {
+   "numero": "1",
+   "original": "[ⲛⲁ]ⲙ̣ⲩⲥⲧⲏⲣⲓⲟⲛ̣ ⲡ̣ⲉ̣[ⲧ]ⲉ̣̣ⲧ̣ⲉ̣ⲕ̣⳿ⲟⲩⲛⲁⲙ ⲛⲁⲁϥ",
+   "analise": "[ⲛⲁ]ⲙ̣ⲩⲥⲧⲏⲣⲓⲟⲛ̣: os meus mistérios (Abbott-Smith p. 298 / PDF 312), com o começo restaurado por editor. ⲡ̣ⲉ̣[ⲧ]ⲉ̣ⲧ̣ⲉ̣ⲕ̣⳿ⲟⲩⲛⲁⲙ ⲛⲁⲁϥ|: relativo de futuro, o que a tua mão direita (Azevedo p. 115 / PDF 161) fizer (Azevedo p. 27 / PDF 73); Layton, i.e. ⲛⲁⲁⲁϥ.",
+   "portugues": "[meus] mistérios. O que a tua direita fizer,"
+  },
+  {
+   "numero": "2",
+   "ditos": [
+    "63"
+   ],
+   "original": "ⲙⲛ̄ⲧⲣⲉⲧⲉⲕϩⲃⲟⲩⲣ̂ ⲉⲓⲙⲉ ϫⲉⲉⲥⲣⲟⲩ ⲡⲉϫⲉⲓ︤ⲥ︥",
+   "analise": "ⲙⲛ̄ⲧⲣⲉⲧⲉⲕϩⲃⲟⲩⲣ̂ ⲉⲓⲙⲉ: imperativo negativo, não deixes a tua mão esquerda (Azevedo p. 149 / PDF 195) saber (Azevedo p. 26 / PDF 72); Layton, em saídico ⲙ̄ⲡⲣ̄ⲧⲣⲉ. ϫⲉⲉⲥⲣⲟⲩ: que ela faz (Azevedo p. 27 / PDF 73) o quê (Azevedo p. 113 / PDF 159). ⲡⲉϫⲉⲓ︤ⲥ︥|: disse Iesous.",
+   "portugues": "não saiba a tua esquerda o que ela faz. (63) Disse Iesous:"
+  },
+  {
+   "numero": "3",
+   "original": "ϫⲉⲛⲉⲩⲛ̄ⲟⲩⲣⲱⲙⲉ ⲙ̄ⲡⲗⲟⲩⲥⲓⲟⲥ ⲉⲩⲛ̄ⲧⲁϥ ⲙ̄",
+   "analise": "ϫⲉⲛⲉⲩⲛ̄ⲟⲩⲣⲱⲙⲉ: abre a fala; pretérito, havia (Azevedo p. 115 / PDF 161) um homem (Azevedo p. 81 / PDF 127). ⲙ̄ⲡⲗⲟⲩⲥⲓⲟⲥ: rico, grego πλούσιος (Abbott-Smith p. 366 / PDF 380). ⲉⲩⲛ̄ⲧⲁϥ ⲙ̄|ⲙⲁⲩ: circunstancial, tendo ele (Azevedo p. 115 / PDF 161).",
+   "portugues": "Havia um homem rico que tinha"
+  },
+  {
+   "numero": "4",
+   "original": "ⲙⲁⲩ ⲛ̄ϩⲁϩ ⲛ̄ⲭⲣⲏⲙⲁ ⲡⲉϫⲁϥ ϫⲉϯⲛⲁⲣ̄ⲭⲣⲱ ⲛ̄",
+   "analise": "ⲙ̄|ⲙⲁⲩ: ali, parte de ter. ⲛ̄ϩⲁϩ ⲛ̄ⲭⲣⲏⲙⲁ: muitas (Azevedo p. 148 / PDF 194) posses, bens, dinheiro, grego χρῆμα (Abbott-Smith p. 483 / PDF 497). ⲡⲉϫⲁϥ: disse. ϫⲉϯⲛⲁⲣ̄ⲭⲣⲱ ⲛ̄|-: futuro, usarei, grego χράομαι (Abbott-Smith p. 483 / PDF 497), com ⲣ̄ auxiliar (Layton, introdução, item 7, p. 10 / PDF 15).",
+   "portugues": "muitas posses. Disse: Usarei as"
+  },
+  {
+   "numero": "5",
+   "original": "ⲛⲁⲭⲣⲏⲙⲁ ϫⲉⲕⲁⲁⲥ ⲉⲉⲓⲛⲁϫⲟ ⲛ̄ⲧⲁⲱ[[ϩ]]ⲥϩ",
+   "analise": "ⲛⲁⲭⲣⲏⲙⲁ: as minhas posses (Abbott-Smith p. 483 / PDF 497). ϫⲉⲕⲁⲁⲥ ⲉⲉⲓⲛⲁϫⲟ: para que (Azevedo p. 168 / PDF 214) eu semeie (Azevedo p. 171 / PDF 217). ⲛ̄ⲧⲁⲱ[[ϩ]]ⲥϩ|: conjuntivo, e ceife (Azevedo p. 127 / PDF 173); o copista escreveu ϩ e o cancelou.",
+   "portugues": "minhas posses para que eu semeie e ceife"
+  },
+  {
+   "numero": "6",
+   "original": "ⲛ̄ⲧⲁⲧⲱϭⲉ ⲛ̄ⲧⲁⲙⲟⲩϩ ⲛ̄ⲛⲁⲉϩⲱⲣ ⲛ̄ⲕⲁⲣ",
+   "analise": "ⲛ̄ⲧⲁⲧⲱϭⲉ: conjuntivo, e plante (Azevedo p. 110 / PDF 156). ⲛ̄ⲧⲁⲙⲟⲩϩ: conjuntivo, e encha (Azevedo p. 56 / PDF 102). ⲛ̄ⲛⲁⲉϩⲱⲣ: os meus tesouros, depósitos, plural de ⲁϩⲟ (Azevedo p. 9 / PDF 55) (nota T44-N03). ⲛ̄ⲕⲁⲣ|-: de.",
+   "portugues": "e plante e encha os meus depósitos de"
+  },
+  {
+   "numero": "7",
+   "original": "ⲡⲟⲥ ϣⲓⲛⲁ ϫⲉⲛⲓⲣ̄ϭⲣⲱϩ ⲗ̄ⲗⲁⲁⲩ ⲛⲁⲉⲓ ⲛⲉ",
+   "analise": "ⲕⲁⲣ|ⲡⲟⲥ: fruto (Abbott-Smith p. 231 / PDF 245). ϣⲓⲛⲁ ϫⲉⲛⲓⲣ̄ϭⲣⲱϩ: grego ἵνα, para que; optativo negativo, não tenha falta (Azevedo p. 183 / PDF 229); Layton, em saídico ⲛ̄ⲛⲁⲣ̄. ⲗ̄ⲗⲁⲁⲩ: de nada (Azevedo p. 40 / PDF 86). ⲛⲁⲉⲓ: estas. ⲛⲉ|-: começo de pensava.",
+   "portugues": "fruto, para que eu não tenha falta de nada. Estas [coisas]"
+  },
+  {
+   "numero": "8",
+   "original": "ⲛⲉϥⲙⲉⲉⲩⲉ ⲉⲣⲟⲟⲩ ϩⲙ̄ⲡⲉϥϩⲏⲧ⳿ ⲁⲩⲱ ϩⲛ̄",
+   "analise": "ⲛⲉ|ⲛⲉϥⲙⲉⲉⲩⲉ ⲉⲣⲟⲟⲩ: pretérito, ele pensava (Azevedo p. 47 / PDF 93) nelas (nota T44-N04). ϩⲙ̄ⲡⲉϥϩⲏⲧ⳿: no seu coração (Azevedo p. 151 / PDF 197). ⲁⲩⲱ: e. ϩⲛ̄|: em.",
+   "portugues": "ele pensava no seu coração; e"
+  },
+  {
+   "numero": "9",
+   "original": "ⲧⲟⲩϣⲏ ⲉⲧⲙ̄ⲙⲁⲩ ⲁϥⲙⲟⲩ ⲡⲉⲧⲉⲩⲙ̄ⲙⲁϫⲉ",
+   "analise": "ⲧⲟⲩϣⲏ ⲉⲧⲙ̄ⲙⲁⲩ: aquela noite (Azevedo p. 121 / PDF 167). ⲁϥⲙⲟⲩ: perfeito, morreu (Azevedo p. 54 / PDF 100). ⲡⲉⲧⲉⲩⲙ̄ⲙⲁϫⲉ|: aquele a quem há ouvido (Azevedo p. 44 / PDF 90).",
+   "portugues": "naquela noite morreu. Aquele que tem ouvidos,"
+  },
+  {
+   "numero": "10",
+   "ditos": [
+    "64"
+   ],
+   "original": "ⲙ̄ⲙⲟϥ⳿ ⲙⲁⲣⲉϥ⳿ⲥⲱⲧⲙ ⲡⲉϫⲉⲓ︤ⲥ︥ ϫⲉⲟⲩⲣⲱ",
+   "analise": "ⲙ̄ⲙⲟϥ⳿: nele, parte de ter. ⲙⲁⲣⲉϥ⳿ⲥⲱⲧⲙ: optativo, que ouça (Azevedo p. 95 / PDF 141). ⲡⲉϫⲉⲓ︤ⲥ︥: disse Iesous. ϫⲉⲟⲩⲣⲱ|ⲙⲉ: abre a fala; um homem (Azevedo p. 81 / PDF 127).",
+   "portugues": "que ouça. (64) Disse Iesous: Um homem"
+  },
+  {
+   "numero": "11",
+   "original": "ⲙⲉ ⲛⲉⲩⲛ̄ⲧⲁϥ̣ ϩⲛ̄ϣⲙ̄ⲙⲟ ⲁⲩⲱ ⲛ̄ⲧⲁⲣⲉϥⲥⲟⲃ",
+   "analise": "ⲛⲉⲩⲛ̄ⲧⲁϥ̣: pretérito, tinha (Azevedo p. 115 / PDF 161). ϩⲛ̄ϣⲙ̄ⲙⲟ: uns estranhos, estrangeiros (Azevedo p. 135 / PDF 181) (nota T44-N06). ⲁⲩⲱ: e. ⲛ̄ⲧⲁⲣⲉϥⲥⲟⲃ|ⲧⲉ: temporal, quando preparou (Azevedo p. 89 / PDF 135).",
+   "portugues": "tinha hóspedes; e, quando preparou"
+  },
+  {
+   "numero": "12",
+   "original": "ⲧⲉ ⲙ̄ⲡⲇⲓⲡⲛⲟⲛ ⲁϥϫⲟⲟⲩ ⲙ̄ⲡⲉϥϩⲙϩ︤ⲁ︥︤ⲗ︥ ϣⲓ",
+   "analise": "ⲙ̄ⲡⲇⲓⲡⲛⲟⲛ: o jantar, grego δεῖπνον (Abbott-Smith p. 100 / PDF 114). ⲁϥϫⲟⲟⲩ: perfeito, enviou (Azevedo p. 173 / PDF 219). ⲙ̄ⲡⲉϥϩⲙϩ︤ⲁ︥︤ⲗ︥: o seu servo (Azevedo p. 146 / PDF 192). ϣⲓ|ⲛⲁ: grego ἵνα, para que.",
+   "portugues": "o jantar, enviou o seu servo para que"
+  },
+  {
+   "numero": "13",
+   "original": "ⲛⲁ ⲉϥⲛⲁⲧⲱϩⲙ ⲛ̄ⲛ̄ϣⲙ̄ⲙⲟⲉⲓ ⲁϥⲃⲱⲕ⳿ ⲙ̄",
+   "analise": "ⲉϥⲛⲁⲧⲱϩⲙ: futuro, chamasse, convidasse (Azevedo p. 110 / PDF 156). ⲛ̄ⲛ̄ϣⲙ̄ⲙⲟⲉⲓ: os estranhos (Azevedo p. 135 / PDF 181). ⲁϥⲃⲱⲕ⳿: perfeito, foi (Azevedo p. 13 / PDF 59). ⲙ̄|-: a.",
+   "portugues": "convidasse os hóspedes. Foi ao"
+  },
+  {
+   "numero": "14",
+   "original": "ⲡϣⲟⲣⲡ⳿ · ⲡⲉϫⲁϥ ⲛⲁϥ⳿ ϫⲉⲡⲁϫⲟⲉⲓⲥ ⲧⲱϩⲙ̄",
+   "analise": "ⲡϣⲟⲣⲡ⳿: o primeiro (Azevedo p. 141 / PDF 187). ⲡⲉϫⲁϥ ⲛⲁϥ⳿: disse-lhe. ϫⲉⲡⲁϫⲟⲉⲓⲥ: abre a fala; o meu senhor (Azevedo p. 172 / PDF 218). ⲧⲱϩⲙ̄| ⲙ̄ⲙⲟⲕ⳿: presente, te chama, te convida (Azevedo p. 110 / PDF 156).",
+   "portugues": "primeiro, disse-lhe: O meu senhor te convida."
+  },
+  {
+   "numero": "15",
+   "original": "ⲙ̄ⲙⲟⲕ⳿ ⲡⲉϫⲁϥ ϫⲉⲟⲩⲛ̄ⲧⲁⲉⲓ ϩⲛ̄ϩⲟⲙⲧ⳿",
+   "analise": "ⲡⲉϫⲁϥ: disse. ϫⲉⲟⲩⲛ̄ⲧⲁⲉⲓ: abre a fala; tenho (Azevedo p. 115 / PDF 161). ϩⲛ̄ϩⲟⲙⲧ⳿|: dinheiros, moedas, cobre (Azevedo p. 158 / PDF 204).",
+   "portugues": "Disse: Tenho dinheiro"
+  },
+  {
+   "numero": "16",
+   "original": "ⲁϩⲉⲛⲉⲙⲡⲟⲣⲟⲥ ⲥⲉⲛ̄ⲛⲏⲩ ϣⲁⲣⲟⲉⲓ ⲉⲣⲟⲩϩⲉ",
+   "analise": "ⲁϩⲉⲛⲉⲙⲡⲟⲣⲟⲥ: com uns comerciantes, grego ἔμπορος (Abbott-Smith p. 149 / PDF 163), com ⲁ por ⲉ (Layton, introdução, item 18, p. 11 / PDF 16) (nota T44-N08). ⲥⲉⲛ̄ⲛⲏⲩ: presente, vêm (Azevedo p. 60 / PDF 106). ϣⲁⲣⲟⲉⲓ: a mim. ⲉⲣⲟⲩϩⲉ|: à tarde, ao anoitecer (Azevedo p. 81 / PDF 127).",
+   "portugues": "com comerciantes; vêm a mim à tarde;"
+  },
+  {
+   "numero": "17",
+   "original": "ϯⲛⲁⲃⲱⲕ⳿ ⲛ̄ⲧⲁⲟⲩⲉϩⲥⲁϩⲛⲉ ⲛⲁⲩ ϯⲣ̄ⲡⲁⲣⲁⲓ",
+   "analise": "ϯⲛⲁⲃⲱⲕ⳿: futuro, irei (Azevedo p. 13 / PDF 59). ⲛ̄ⲧⲁⲟⲩⲉϩⲥⲁϩⲛⲉ: conjuntivo, e darei ordem, mandarei (Azevedo p. 84 / PDF 130). ⲛⲁⲩ: a eles. ϯⲣ̄ⲡⲁⲣⲁⲓ|ⲧⲉⲓ: presente, peço dispensa, grego παραιτέομαι (Abbott-Smith p. 340 / PDF 354), com ⲣ̄ auxiliar (Layton, introdução, item 7, p. 10 / PDF 15).",
+   "portugues": "irei e lhes darei ordens. Peço dispensa"
+  },
+  {
+   "numero": "18",
+   "original": "ⲧⲉⲓ ⲙ̄ⲡⲇⲓⲡⲛⲟⲛ ⲁϥⲃⲱⲕ⳿ ϣⲁⲕⲉⲟⲩⲁ ⲡⲉ",
+   "analise": "ⲙ̄ⲡⲇⲓⲡⲛⲟⲛ: do jantar (Abbott-Smith p. 100 / PDF 114). ⲁϥⲃⲱⲕ⳿: perfeito, foi (Azevedo p. 13 / PDF 59). ϣⲁⲕⲉⲟⲩⲁ: a outro (Azevedo p. 32 / PDF 78). ⲡⲉ|ϫⲁϥ: disse.",
+   "portugues": "do jantar. Foi a outro,"
+  },
+  {
+   "numero": "19",
+   "original": "ϫⲁϥ ⲛⲁϥ⳿ ϫⲉⲁⲡⲁϫⲟⲉⲓⲥ ⲧⲱϩⲙ̄ ⲙ̄ⲙⲟⲕ⳿",
+   "analise": "ϫⲁϥ ⲛⲁϥ⳿: ele a ele. ϫⲉⲁⲡⲁϫⲟⲉⲓⲥ ⲧⲱϩⲙ̄: abre a fala; perfeito, o meu senhor (Azevedo p. 172 / PDF 218) convidou (Azevedo p. 110 / PDF 156). ⲙ̄ⲙⲟⲕ⳿|: a ti.",
+   "portugues": "disse-lhe: O meu senhor te convidou."
+  },
+  {
+   "numero": "20",
+   "original": "ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉⲁⲉⲓⲧⲟⲟⲩⲟⲩⲏⲉⲓ ⲁⲩⲱ ⲥⲉ",
+   "analise": "ⲡⲉϫⲁϥ ⲛⲁϥ: disse-lhe. ϫⲉⲁⲉⲓⲧⲟⲟⲩⲟⲩⲏⲉⲓ: abre a fala; perfeito, comprei (Azevedo p. 105 / PDF 151) uma casa (Azevedo p. 24 / PDF 70). ⲁⲩⲱ: e. ⲥⲉ|-: eles.",
+   "portugues": "Disse-lhe: Comprei uma casa, e"
+  },
+  {
+   "numero": "21",
+   "original": "ⲣ̄ⲁⲓⲧⲉⲓ ⲙ̄ⲙⲟⲉⲓ ⲛ̄ⲟⲩϩⲏⲙⲉⲣⲁ ϯⲛⲁⲥⲣ̄ϥⲉ ⲁ(ⲛ)",
+   "analise": "ⲣ̄ⲁⲓⲧⲉⲓ ⲙ̄ⲙⲟⲉⲓ: presente, pedem a mim, grego αἰτέω (Abbott-Smith p. 14 / PDF 28), com ⲣ̄ auxiliar (Layton, introdução, item 7, p. 10 / PDF 15). ⲛ̄ⲟⲩϩⲏⲙⲉⲣⲁ: um dia, ou por um dia, grego ἡμέρα (Abbott-Smith p. 199 / PDF 213). ϯⲛⲁⲥⲣ̄ϥⲉ ⲁ(ⲛ)|: futuro negativo, não terei tempo livre (Azevedo p. 92 / PDF 138).",
+   "portugues": "pedem-me um dia; não terei tempo."
+  },
+  {
+   "numero": "22",
+   "original": "ⲁϥⲉⲓ ϣⲁⲕⲉⲟⲩⲁ ⲡⲉϫⲁϥ ⲛⲁϥ⳿ ϫⲉⲡⲁϫⲟ",
+   "analise": "ⲁϥⲉⲓ ϣⲁⲕⲉⲟⲩⲁ: perfeito, veio (Azevedo p. 25 / PDF 71) a outro (Azevedo p. 32 / PDF 78). ⲡⲉϫⲁϥ ⲛⲁϥ⳿: disse-lhe. ϫⲉⲡⲁϫⲟ|ⲉⲓⲥ: abre a fala; o meu senhor (Azevedo p. 172 / PDF 218).",
+   "portugues": "Veio a outro, disse-lhe: O meu senhor"
+  },
+  {
+   "numero": "23",
+   "original": "ⲉⲓⲥ ⲧⲱϩⲙ̄ ⲙ̄ⲙⲟⲕ⳿ ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉⲡⲁϣⲃⲏⲣ⳿",
+   "analise": "ⲧⲱϩⲙ̄ ⲙ̄ⲙⲟⲕ⳿: presente, te convida (Azevedo p. 110 / PDF 156). ⲡⲉϫⲁϥ ⲛⲁϥ: disse-lhe. ϫⲉⲡⲁϣⲃⲏⲣ⳿|: abre a fala; o meu amigo, companheiro (Azevedo p. 130 / PDF 176).",
+   "portugues": "te convida. Disse-lhe: O meu amigo"
+  },
+  {
+   "numero": "24",
+   "original": "ⲛⲁⲣ̄ϣⲉⲗⲉⲉⲧ ⲁⲩⲱ ⲁⲛⲟⲕ⳿ ⲉⲧⲛⲁⲣ̄ⲇⲓⲡⲛⲟⲛ",
+   "analise": "ⲛⲁⲣ̄ϣⲉⲗⲉⲉⲧ: futuro, fará casamento (Azevedo p. 131 / PDF 177). ⲁⲩⲱ: e. ⲁⲛⲟⲕ⳿ ⲉⲧⲛⲁⲣ̄ⲇⲓⲡⲛⲟⲛ|: eu, o que fará jantar (Azevedo p. 27 / PDF 73) (Abbott-Smith p. 100 / PDF 114) (nota T44-N10).",
+   "portugues": "vai casar-se, e eu farei jantar;"
+  },
+  {
+   "numero": "25",
+   "original": "ϯⲛⲁϣⲓ ⲁⲛ ϯⲣ̄ⲡⲁⲣⲁⲓⲧⲉⲓ ⲙ̄ⲡⲇⲓⲡⲛⲟⲛ⳿ ⲁϥ⳿",
+   "analise": "ϯⲛⲁϣⲓ ⲁⲛ: futuro com ϣ, não poderei vir (Azevedo p. 25 / PDF 71); Layton, i.e. ϯⲛⲁϣⲉⲓ. ϯⲣ̄ⲡⲁⲣⲁⲓⲧⲉⲓ: presente, peço dispensa (Abbott-Smith p. 340 / PDF 354). ⲙ̄ⲡⲇⲓⲡⲛⲟⲛ⳿: do jantar (Abbott-Smith p. 100 / PDF 114). ⲁϥ⳿|-: ele.",
+   "portugues": "não poderei vir. Peço dispensa do jantar."
+  },
+  {
+   "numero": "26",
+   "original": "ⲃⲱⲕ⳿ ϣⲁⲕⲉⲟⲩⲁ ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉⲡⲁϫⲟⲉⲓⲥ",
+   "analise": "ⲃⲱⲕ⳿: perfeito, foi (Azevedo p. 13 / PDF 59). ϣⲁⲕⲉⲟⲩⲁ: a outro (Azevedo p. 32 / PDF 78). ⲡⲉϫⲁϥ ⲛⲁϥ: disse-lhe. ϫⲉⲡⲁϫⲟⲉⲓⲥ|: abre a fala; o meu senhor (Azevedo p. 172 / PDF 218).",
+   "portugues": "Foi a outro, disse-lhe: O meu senhor"
+  },
+  {
+   "numero": "27",
+   "original": "ⲧⲱϩⲙ ⲙ̄ⲙⲟⲕ⳿ ⲡⲉϫⲁϥ ⲛⲁϥ⳿ ϫⲉⲁⲉⲓⲧⲟⲟⲩ ⲛ̄",
+   "analise": "ⲧⲱϩⲙ ⲙ̄ⲙⲟⲕ⳿: presente, te convida (Azevedo p. 110 / PDF 156). ⲡⲉϫⲁϥ ⲛⲁϥ⳿: disse-lhe. ϫⲉⲁⲉⲓⲧⲟⲟⲩ ⲛ̄|-: abre a fala; perfeito, comprei (Azevedo p. 105 / PDF 151).",
+   "portugues": "te convida. Disse-lhe: Comprei"
+  },
+  {
+   "numero": "28",
+   "original_recebido": "ⲟⲩⲕⲱⲙⲏ ⲉⲉⲓⲃⲏⲕ⳿ ⲁϫⲓⲛ̄ϣⲱⲙ ϯⲛⲁϣⲓⲓ",
+   "original": "ⲟⲩⲕⲱⲙⲏ ⲉⲉⲓⲃⲏⲕ⳿ ⲁϫⲓⲛ̄ϣⲱⲙ ϯⲛⲁϣⲓ",
+   "analise": "ⲟⲩⲕⲱⲙⲏ: uma aldeia, grego κώμη (Abbott-Smith p. 262 / PDF 276). ⲉⲉⲓⲃⲏⲕ⳿: circunstancial do estativo, indo eu (Azevedo p. 13 / PDF 59). ⲁϫⲓⲛ̄ϣⲱⲙ: a tomar, receber (Azevedo p. 169 / PDF 215) tributo (Azevedo p. 140 / PDF 186), com ⲁ por ⲉ (Layton, introdução, item 18, p. 11 / PDF 16). ϯⲛⲁϣⲓ| ⲁⲛ: futuro com ϣ, não poderei vir (Azevedo p. 25 / PDF 71).",
+   "portugues": "uma aldeia; vou receber tributo, não poderei"
+  },
+  {
+   "numero": "29",
+   "original": "ⲁⲛ ϯⲣ̄ⲡⲁⲣⲁⲓⲧⲉⲓ ⲁϥⲉⲓ ⲛ̄ϭⲓⲡϩⲙϩ︤ⲁ︥︤ⲗ︥ ⲁϥϫⲟ",
+   "analise": "ⲁⲛ: não. ϯⲣ̄ⲡⲁⲣⲁⲓⲧⲉⲓ: presente, peço dispensa (Abbott-Smith p. 340 / PDF 354), sem do jantar. ⲁϥⲉⲓ ⲛ̄ϭⲓⲡϩⲙϩ︤ⲁ︥︤ⲗ︥: perfeito, veio (Azevedo p. 25 / PDF 71) o servo (Azevedo p. 146 / PDF 192), sujeito posposto (Azevedo p. 65 / PDF 111). ⲁϥϫⲟ|ⲟⲥ: perfeito, disse.",
+   "portugues": "vir. Peço dispensa. Veio o servo, disse"
+  },
+  {
+   "numero": "30",
+   "original": "ⲟⲥ ⲁⲡⲉϥϫⲟⲉⲓⲥ ϫⲉⲛⲉⲛⲧⲁⲕ⳿ⲧⲁϩⲙⲟⲩ ⲁ",
+   "analise": "ⲟⲥ: disse (Azevedo p. 174 / PDF 220). ⲁⲡⲉϥϫⲟⲉⲓⲥ: ao seu senhor (Azevedo p. 172 / PDF 218), com ⲁ por ⲉ (Layton, introdução, item 18, p. 11 / PDF 16). ϫⲉⲛⲉⲛⲧⲁⲕ⳿ⲧⲁϩⲙⲟⲩ: abre a fala; perfeito relativo, os que convidaste (Azevedo p. 110 / PDF 156). ⲁ|-: para.",
+   "portugues": "ao seu senhor: Os que convidaste para"
+  },
+  {
+   "numero": "31",
+   "original": "ⲡⲇⲓⲡⲛⲟⲛ ⲁⲩⲡⲁⲣⲁⲓⲧⲉⲓ ⲡⲉϫⲉⲡϫⲟⲉⲓⲥ ⲙ̄",
+   "analise": "ⲡⲇⲓⲡⲛⲟⲛ: o jantar (Abbott-Smith p. 100 / PDF 114). ⲁⲩⲡⲁⲣⲁⲓⲧⲉⲓ: perfeito, pediram dispensa (Abbott-Smith p. 340 / PDF 354), aqui sem ⲣ̄. ⲡⲉϫⲉⲡϫⲟⲉⲓⲥ: disse o senhor (Azevedo p. 172 / PDF 218). ⲙ̄|-: a.",
+   "portugues": "o jantar pediram dispensa. Disse o senhor"
+  },
+  {
+   "numero": "32",
+   "original": "ⲡⲉϥϩⲙϩⲁ︤ⲗ︥ ϫⲉⲃⲱⲕ⳿ ⲉⲡⲥⲁ ⲛⲃⲟⲗ ⲁⲛϩⲓⲟ",
+   "analise": "ⲡⲉϥϩⲙϩⲁ︤ⲗ︥: o seu servo (Azevedo p. 146 / PDF 192). ϫⲉⲃⲱⲕ⳿: imperativo, vai (Azevedo p. 13 / PDF 59). ⲉⲡⲥⲁ ⲛⲃⲟⲗ: ao lado (Azevedo p. 82 / PDF 128) de fora (Azevedo p. 12 / PDF 58). ⲁⲛϩⲓⲟ|ⲟⲩⲉ: aos caminhos, plural de ϩⲓⲏ (Azevedo p. 153 / PDF 199), com ⲁ por ⲉ (Layton, introdução, item 18, p. 11 / PDF 16).",
+   "portugues": "ao seu servo: Vai para o lado de fora, aos caminhos;"
+  },
+  {
+   "numero": "33",
+   "original": "ⲟⲩⲉ ⲛⲉⲧⲕⲛⲁϩⲉ ⲉⲣⲟⲟⲩ ⲉⲛⲓⲟⲩ ϫⲉⲕⲁⲁⲥ",
+   "analise": "ⲛⲉⲧⲕⲛⲁϩⲉ ⲉⲣⲟⲟⲩ: relativo de futuro, os que achares, com que deres (Azevedo p. 149 / PDF 195). ⲉⲛⲓⲟⲩ: imperativo, traze-os (Azevedo p. 26 / PDF 72). ϫⲉⲕⲁⲁⲥ|: para que (Azevedo p. 168 / PDF 214).",
+   "portugues": "os que achares, traze-os, para que"
+  },
+  {
+   "numero": "34",
+   "original": "ⲉⲩⲛⲁ̣ⲣ̣̄ⲇ̣ⲓ̣ⲡ̣ⲛⲉⲓ ⲛ̄ⲣⲉϥⲧⲟⲟⲩ ⲙⲛ̄ⲛⲉϣⲟ",
+   "analise": "ⲉⲩⲛⲁ̣ⲣ̣̄ⲇ̣ⲓ̣ⲡ̣ⲛⲉⲓ: futuro, jantem, grego δειπνέω (Abbott-Smith p. 100 / PDF 114), com ⲣ̄ auxiliar (Layton, introdução, item 7, p. 10 / PDF 15). ⲛ̄ⲣⲉϥⲧⲟⲟⲩ: os que compram, os compradores (Azevedo p. 105 / PDF 151). ⲙⲛ̄ⲛⲉϣⲟ|ⲧⲉ: com, e (Azevedo p. 50 / PDF 96) os mercadores.",
+   "portugues": "jantem. Os compradores e os mercadores"
+  },
+  {
+   "numero": "35",
+   "original": "ⲧ̣[ⲉ ⲥⲉⲛⲁⲃ]ⲱ̣ⲕ̣ ⲁⲛ⳿ ⲉϩⲟⲩⲛ⳿ ⲉⲛⲧⲟⲡⲟⲥ ⲙⲡⲁⲓ̈ⲱⲧ⳿",
+   "analise": "ⲧ̣[ⲉ: mercadores, plural de ⲉϣⲱⲧ (Azevedo p. 141 / PDF 187). ⲥⲉⲛⲁⲃ]ⲱ̣ⲕ̣ ⲁⲛ⳿ ⲉϩⲟⲩⲛ⳿: futuro negativo, não entrarão (Azevedo p. 13 / PDF 59), com o começo restaurado por editor. ⲉⲛⲧⲟⲡⲟⲥ: nos lugares (Abbott-Smith p. 448 / PDF 462). ⲙⲡⲁⲓ̈ⲱⲧ⳿: do meu pai (Azevedo p. 28 / PDF 74); Pai, com maiúscula (F119).",
+   "portugues": "não [entrar]ão nos lugares do meu Pai."
+  }
+ ],
+ "diferencas_layton": [
+  "44,28: Dilley ϯⲛⲁϣⲓⲓ; Layton ϯⲛⲁϣⲓ. Conferido na imagem; o copta mostrado é o de Layton.",
+  "44,22: Layton anota que ϫⲟ foi escrito sobre uma rasura de ϣⲃⲏⲣ; Dilley não anota.",
+  "44,5: os dois editores marcam o ϩ cancelado pelo copista.",
+  "44,32: Layton ⲛⲃⲟⲗ sem traço, como Dilley; em 44,34 e 44,35 Layton põe menos letras com ponto e anota que leu parte delas em fotografias antigas.",
+  "Em várias linhas, diferença só de sinal: o ⲛ final escrito por traço, traços sobre letras e apóstrofos."
+ ],
+ "fecho_diferencas": "Nenhuma muda o sentido. Em 44,28 fica a letra de Layton (F121); nas outras, o texto de Dilley.",
+ "notas": [
+  {
+   "id": "T44-N01",
+   "linhas": "44,1-2",
+   "texto": "A tua direita, a tua esquerda. ⲟⲩⲛⲁⲙ e ϩⲃⲟⲩⲣ são a mão direita e a mão esquerda (Azevedo p. 115 e 149 / PDF 161 e 195); o português deixa mão subentendida, como o copta. As letras do meio de 44,1 estão danificadas."
+  },
+  {
+   "id": "T44-N02",
+   "linhas": "44,3-5",
+   "texto": "Posses e usarei. χρῆμα é a coisa que se usa ou de que se precisa, e no plural bens, riquezas, dinheiro (Abbott-Smith p. 483 / PDF 497). O verbo usar, χράομαι, é da mesma raiz: usarei as minhas coisas de uso. O português não consegue guardar o jogo. Riqueza fica para ⲙⲛ̄ⲧⲣⲙ̄ⲙⲁⲟ (39,1 e 47,31)."
+  },
+  {
+   "id": "T44-N03",
+   "linhas": "44,5-7",
+   "texto": "Semeie e ceife e plante e encha. O copta liga os verbos pelo conjuntivo, sem a palavra ⲁⲩⲱ; o português põe um e para cada um. ϫⲟ é semear e plantar (Azevedo p. 171 / PDF 217), outro verbo que o ⲥⲓⲧⲉ de 43,1. Depósitos é o plural de ⲁϩⲟ, tesouro, casa do tesouro, armazém (Azevedo p. 9 / PDF 55), a palavra de 41,1 e 46,20; aqui guarda fruto, e por isso muda em português."
+  },
+  {
+   "id": "T44-N04",
+   "linhas": "44,7-9",
+   "texto": "Estas coisas ele pensava. A divisão das letras permite também ler estes eram os seus pensamentos a respeito delas; o sentido é o mesmo. No seu coração é, em copta, o lugar do pensamento."
+  },
+  {
+   "id": "T44-N05",
+   "linhas": "44,9-10",
+   "texto": "Aquele que tem ouvidos. O códice escreve ⲙⲁϫⲉ com um ⲁ só; o sentido é o de 34,2-3 e 37,18-19."
+  },
+  {
+   "id": "T44-N06",
+   "linhas": "44,10-13",
+   "texto": "Hóspedes. ϣⲙ̄ⲙⲟ é o estranho, o estrangeiro; o Azevedo registra hospitaleiro para quem ama os ϣⲙ̄ⲙⲟ (p. 135 / PDF 181). O homem que tem estranhos em casa e lhes prepara jantar recebe hóspedes, e o contexto decide."
+  },
+  {
+   "id": "T44-N07",
+   "linhas": "44,12-31",
+   "texto": "Convidar e jantar. ⲧⲱϩⲙ̄ é chamar, convocar, convidar (Azevedo p. 110 / PDF 156). δεῖπνον é a refeição principal do dia, no fim da tarde (Abbott-Smith p. 100 / PDF 114). Em 44,14, 44,23 e 44,27 o servo diz convida, no presente; em 44,19 o códice tem um ⲁ a mais, que faz o perfeito, convidou. O português guarda a diferença."
+  },
+  {
+   "id": "T44-N08",
+   "linhas": "44,15-18",
+   "texto": "Tenho dinheiro com comerciantes. À letra, tenho moedas para uns comerciantes: a preposição marca quem deve; eles lhe devem dinheiro. ἔμπορος é o que viaja, o mercador (Abbott-Smith p. 149 / PDF 163); a palavra copta para mercador vem em 44,34. Pedir dispensa é παραιτέομαι, pedir para ser escusado (Abbott-Smith p. 340 / PDF 354), repetido quatro vezes: 44,17, 44,25, 44,29 e 44,31, com a mesma tradução."
+  },
+  {
+   "id": "T44-N09",
+   "linhas": "44,20-21",
+   "texto": "Pedem-me um dia. ⲛ̄ⲟⲩϩⲏⲙⲉⲣⲁ pode ser o que pedem, um dia, ou por quanto tempo o chamam, por um dia. Dia aqui é a palavra grega ἡμέρα; nos outros lugares é a copta ϩⲟⲟⲩ. Layton pergunta se casa não deveria ter ⲛ̄ antes, sem mudar o sentido."
+  },
+  {
+   "id": "T44-N10",
+   "linhas": "44,23-25",
+   "texto": "Eu farei jantar. Aqui jantar não tem artigo em copta. O copta realça eu com pronome e relativo, eu, o que fará jantar. O português fica simples; o realce está nesta nota (T38-N12). ϣⲃⲏⲣ é amigo, companheiro (Azevedo p. 130 / PDF 176): em 35,9 é companheiros; aqui o meu companheiro vai casar-se diria outra coisa em português, e fica amigo. Kasser emendava para farei jantar com o verbo ⲇⲓⲡⲛⲉⲓ. Em 44,22 o copista escreveu o começo de senhor sobre letras raspadas de amigo."
+  },
+  {
+   "id": "T44-N11",
+   "linhas": "44,27-29",
+   "texto": "Uma aldeia. κώμη é aldeia, povoado sem muros (Abbott-Smith p. 262 / PDF 276); em 39,6 aldeia traduz a palavra copta ϯⲙⲉ. ϣⲱⲙ é tributo, imposto; há outra palavra igual que é verão, a de 36,23 (Azevedo p. 140 / PDF 186). Receber é ϫⲓ, tomar. Vou é, à letra, indo eu."
+  },
+  {
+   "id": "T44-N12",
+   "linhas": "44,32-34",
+   "texto": "Para o lado de fora. É a expressão do lado exterior de 37,26-27."
+  },
+  {
+   "id": "T44-N13",
+   "linhas": "44,34-35",
+   "texto": "Os compradores e os mercadores. ⲣⲉϥⲧⲟⲟⲩ é o que compra, do verbo de 44,20 e 44,27. O códice está danificado em 44,34 e 44,35; Emmel restaura [ⲥⲉⲛⲁⲃ]ⲱⲕ, entrarão, e outros editores (Doresse, Guillaumont) põem o verbo no circunstancial, [ⲉⲩⲛⲁⲃ]ⲱⲕ, e deixam um espaço em branco antes dele. Nos lugares guarda o plural do códice. O texto não diz se esta frase é do senhor da parábola ou de Iesous."
+  }
+ ],
+ "termos_novos": [
+  "ⲟⲩⲛⲁⲙ; ϩⲃⲟⲩⲣ, direita; esquerda",
+  "ⲡⲗⲟⲩⲥⲓⲟⲥ, rico",
+  "ⲭⲣⲏⲙⲁ, posses",
+  "ⲣ̄ⲭⲣⲱ, usar",
+  "ϫⲟ, semear",
+  "ⲣ̄ϭⲣⲱϩ, ter falta",
+  "ϣⲙ̄ⲙⲟ, hóspede",
+  "ⲥⲟⲃⲧⲉ, preparar",
+  "ⲇⲉⲓⲡⲛⲟⲛ, jantar",
+  "ϫⲟⲟⲩ, enviar",
+  "ⲧⲱϩⲙ̄, convidar",
+  "ϩⲟⲙⲛ̄ⲧ, dinheiro",
+  "ⲉⲙⲡⲟⲣⲟⲥ, comerciante",
+  "ⲟⲩⲉϩⲥⲁϩⲛⲉ, dar ordem",
+  "ⲡⲁⲣⲁⲓⲧⲉⲓ, pedir dispensa",
+  "ⲧⲟⲟⲩ, comprar",
+  "ⲥⲣ̄ϥⲉ, ter tempo",
+  "ⲣ̄ϣⲉⲗⲉⲉⲧ, casar-se",
+  "ⲕⲱⲙⲏ, aldeia",
+  "ϣⲱⲙ, tributo",
+  "ⲉϣⲱⲧ, mercador"
+ ]
+}

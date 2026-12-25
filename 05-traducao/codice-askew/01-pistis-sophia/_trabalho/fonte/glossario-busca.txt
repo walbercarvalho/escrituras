@@ -1,0 +1,28 @@
+### ϭⲱⲗⲡ: 1
+  2206: | ϭⲱⲗⲡ ⲉⲃⲟⲗ | revelar; descobrir | descobrir, revelar | 33,12 | Azevedo p. 184 / PDF 230 | Descobrir em 36,11, com os discípulos por sujeito (T36-N04). |
+### ⲕⲟⲥⲙⲟⲥ: 1
+  2217: | ⲕⲟⲥⲙⲟⲥ | mundo | mundo | 34,15 | Abbott-Smith p. 255 / PDF 269 |  |
+### ⲡⲉ: 1
+  2178: | ⲡⲉ | céu | céu | 32,21 | Azevedo p. 72 / PDF 118 | Singular no copta, singular no português. |
+### ϣⲧⲟⲣⲧⲣ: 1
+  2180: | ϣⲧⲟⲣⲧⲣ̄ | ficar perturbado | perturbar, ser perturbado | 32,17 | Azevedo p. 138 / PDF 184 | As duas formas da linha 17 com a mesma tradução. |
+### ⲙⲁⲕⲁⲣⲓⲟⲥ: 1
+  2210: | ⲙⲁⲕⲁⲣⲓⲟⲥ | bem-aventurado | bem-aventurado, feliz | 33,23-24 | Abbott-Smith p. 275 / PDF 289 | Também 36,14 e 36,17. |
+### ⲟⲩⲱϣⲧ: 1
+  2228: | ⲟⲩⲱϣⲧ | adorar | saudar, adorar | 35,30 | Azevedo p. 120 / PDF 166 |  |
+### ϫⲟⲉⲓⲥ: 1
+  2236: | ϫⲟⲉⲓⲥ | dono | senhor, dono | 37,2 | Azevedo p. 172 / PDF 218 | Donos de um campo e de uma casa, não título (T37-N02). |
+### ϣⲏⲙ: 1
+  2202: | ϣⲏⲣⲉ ϣⲏⲙ | criancinha | criança pequena | 33,7 | Azevedo p. 132 / PDF 178 | Também 37,1. |
+### ϩⲏⲧ: 1
+  2231: | ϩⲏⲧ | coração | coração, mente | 36,8 | Azevedo p. 151 / PDF 197 |  |
+### ϣⲁϫⲉ: 1
+  2174: | ϣⲁϫⲉ | palavras | palavra, dito, coisa | 32,10 | Azevedo p. 130 / PDF 176 | Grego λόγοι. Também 32,13. |
+### ⲟⲩⲁ: 1
+  2205: | ⲟⲩⲁ ⲟⲩⲱⲧ | um só | um único, um e o mesmo | 33,10 | Azevedo p. 118 / PDF 164 | Também 37,29-30, onde tem artigo, explicado em nota (F122; T37-N12). |
+### ⲙⲁ: 1
+  2204: | ⲧⲟⲡⲟⲥ; ⲙⲁ | lugar | lugar | 33,8; 34,28 | Abbott-Smith p. 448 / PDF 462 (τόπος); Azevedo p. 44 / PDF 90 (ⲙⲁ) | Duas palavras com a mesma tradução, registrado. |
+### ⲧⲟⲧⲉ: 1
+  2179: | ⲉⲉⲓⲉ e ⲧⲟⲧⲉ | então | conjunção da consequência; o grego τότε | 32,21; 32,27 | Azevedo p. 25 / PDF 71 (ⲉⲉⲓⲉ) | Duas palavras com a mesma tradução, registrado (T32-N14). |
+### ⲱϩⲉ: 1
+  2230: | ⲱϩⲉ ⲉⲣⲁⲧ= | ficar de pé | pôr-se de pé, permanecer | 36,4 | Azevedo p. 127 / PDF 173 | Também 36,15. |

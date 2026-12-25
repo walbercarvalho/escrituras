@@ -1,0 +1,62 @@
+# Pistis Sophia, capítulo 31: rascunho de trabalho (português, análise, notas, trocas).
+# O copta de cada frase vem de fonte/cap-031.txt; montar.py junta tudo em pistis-sophia-031-dados.json.
+# Marcas: "=== ref" abre a frase; "PT:" português; "AN:" análise; "%%%" troca F37; "+++" diferença não trocada;
+# "### id | frases | texto" nota; "***" termo novo.
+
+=== 31:1
+PT: Aconteceu, pois, depois destas [coisas],
+AN: ⲁⲥϣⲱⲡⲉ ϭⲉ ⲙⲛ̅ⲛ̅ⲥⲁⲛⲁⲓ̈: aconteceu, pois, depois destas [coisas] (29:1).
+
+=== 31:2
+PT: ela olhou para baixo; viu a força de luz dele nas partes de baixo, e não tinha sabido que é a do Authades de tríplice poder, mas pensava sobre ela que é da luz, a que viu desde o início na altura,
+AN: ⲁⲥϭⲱϣⲧ̅ ⲉⲡⲉⲥⲏⲧ: perfeito I, 3ª f. sing.: ela olhou para baixo. ⲁⲥⲛⲁⲩ ⲉⲧⲉϥϭⲟⲙ ⲛ̅ⲟⲩⲟⲉⲓⲛ ϩⲛ̅ⲙ̅ⲙⲉⲣⲟⲥ ⲙ̅ⲡⲉⲥⲏⲧ: viu a força de luz dele nas partes de baixo (30:10). ⲁⲩⲱ ⲛⲉⲙ̅ⲡⲥ̅ⲉⲓⲙⲉ ⲡⲉ: e, mais-que-perfeito negativo, 3ª f. sing., de ⲉⲓⲙⲉ: não tinha sabido. ϫⲉⲧⲁⲡⲓⲧⲣⲓⲇⲩⲛⲁⲙⲟⲥ ⲛ̅ⲁⲩⲑⲁⲧⲏⲥ ⲧⲉ: ⲧⲁ-, a que pertence a, com ⲡⲓ-, forma do artigo com leve valor demonstrativo (PS1-N09): que é a do Authades de tríplice poder. ⲁⲗⲗⲁ ⲛⲉⲥⲙⲉⲉⲩⲉ ⲉⲣⲟⲥ: mas, imperfeito, 3ª f. sing., de ⲙⲉⲉⲩⲉ ⲉ (1:13): pensava sobre ela. ϫⲉⲟⲩⲉⲃⲟⲗ ϩⲙ̅ⲡⲟⲩⲟⲉⲓⲛ ⲧⲉ: que é da luz. ⲡⲉⲛⲧⲁⲥⲛⲁⲩ ⲉⲣⲟϥ ϫⲓⲛⲛ̅ϣⲟⲣⲡ̅ ϩⲙ̅ⲡϫⲓⲥⲉ: relativo do perfeito com artigo: a que viu desde o início na altura.
+
+=== 31:3
+PT: esta que é do véu do tesouro da luz. E pensou em si: Irei àquele lugar sem o meu consorte, e tomarei a luz, e a farei para mim éons (ⲁⲓⲱⲛ, "eras, mundos") de luz, para que eu possa ir à luz das luzes, esta que [está] na altura das alturas. Estas [coisas], pois, pensando ela sobre elas, saiu do seu lugar d[o] décimo terceiro éon, e veio para baixo, ao décimo segundo éon. Os arcontes (ⲁⲣⲭⲱⲛ, "governantes") dos éons perseguiram-na, e iraram-se contra ela, porque pensou em uma grandeza [?].
+AN: ⲡⲁⲓ̈ ⲉⲩⲉⲃⲟⲗ ⲡⲉ ϩⲙ̅ⲡⲕⲁⲧⲁⲡⲉⲧⲁⲥⲙⲁ ⲙ̅ⲡⲉⲑⲏⲥⲁⲩⲣⲟⲥ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ: circunstancial da oração nominal: esta que é do véu do tesouro da luz. ⲁⲩⲱ ⲁⲥⲙⲉⲉⲩⲉ ⲛ̅ϩⲏⲧⲥ̅: e pensou em si. ϫⲉⲉⲓⲛⲁⲃⲱⲕ ⲉⲡⲧⲟⲡⲟⲥ ⲉⲧⲙ̅ⲙⲁⲩ: futuro, 1ª sing.: irei àquele lugar. ⲭⲱⲣⲓⲥ ⲡⲁⲥⲩⲛⲍⲩⲅⲟⲥ: grego χωρίς (LSJ arquivo 25, n115213; Strong 5565, PDF 531): sem o meu consorte (29:6). ⲛ̅ⲧⲁϥⲓ ⲙ̅ⲡⲟⲩⲟⲉⲓⲛ: conjuntivo, 1ª sing., que continua o futuro, de ϥⲓ (Azevedo p. 144 / PDF 190: to carry, take): e tomarei a luz. ⲛ̅ⲧⲁⲧⲁⲙⲓⲟϥ ⲛⲁⲓ̈ ⲛ̅ϩⲉⲛⲁⲓⲱⲛ ⲛ̅ⲟⲩⲟⲉⲓⲛ: conjuntivo, 1ª sing., de ⲧⲁⲙⲓⲟ (Azevedo p. 98 / PDF 144: to create, make), com objeto do masculino: e a farei para mim éons de luz. ϫⲉⲉⲓ̈ⲉϣϭⲙ̅ϭⲟⲙ ⲛ̅ⲃⲱⲕ: ϫⲉ com futuro III, 1ª sing.: para que eu possa ir. ⲉⲡⲟⲩⲟⲉⲓⲛ ⲛ̅ⲧⲉⲛⲓⲟⲩⲟⲉⲓⲛ: à luz das luzes. ⲡⲁⲓ̈ ⲉⲧϩⲙ̅ⲡϫⲓⲥⲉ ⲛ̅ⲛ̅ϫⲓⲥⲉ: esta que [está] na altura das alturas. ⲛⲁⲓ̈ ϭⲉ ⲉⲥⲙⲉⲉⲩⲉ ⲉⲣⲟⲟⲩ: estas [coisas], pois, pensando ela sobre elas (6:13). ⲁⲥⲉⲓ̅ ⲉⲃⲟⲗ ϩⲙ̅ⲡⲉⲥⲧⲟⲡⲟⲥ ⲙ̅ⲙⲉϩⲙ̅ⲛ̅ⲧ̅ϣⲟⲙⲧⲉ ⲛ̅ⲁⲓⲱⲛ: saiu do seu lugar d[o] décimo terceiro éon. ⲁⲩⲱ ⲁⲥⲉⲓ̅ ⲉϩⲣⲁⲓ̈ ⲉⲡⲙⲉϩⲙ̅ⲛ̅ⲧ̅ⲥⲛⲟⲟⲩⲥ ⲛ̅ⲁⲓⲱⲛ: ⲉϩⲣⲁⲓ̈, para baixo ou para cima (Azevedo p. 160 / PDF 206), com o ordinal: e veio para baixo, ao décimo segundo éon. ⲁⲩⲇⲓⲱⲕⲉ ⲙ̅ⲙⲟⲥ ⲛ̅ϭⲓⲛ̅ⲁⲣⲭⲱⲛ ⲛ̅ⲛⲁⲓⲱⲛ: perseguiram-na (30:10) os arcontes dos éons. ⲁⲩⲱ ⲁⲩϭⲱⲛⲧ̅ ⲉⲣⲟⲥ: e iraram-se contra ela (30:5). ϫⲉⲁⲥⲙⲉⲉⲩⲉ ⲉϩⲉⲩⲙⲛ̅ⲧⲛⲟϭ: lido ⲉⲩⲙⲛ̅ⲧⲛⲟϭ, com Schmidt: porque pensou em uma grandeza [?] (27:13; PS31-N05).
+
+=== 31:4
+PT: Ora, saiu ainda do décimo segundo éon; veio aos lugares do caos, e avançou para a força de luz de face de leão, para a engolir. Ora, todas as emissões materiais do Authades a rodearam, e a grande força de luz de face de leão engoliu os poderes de luz [que estavam] na Sophia, e purificou a luz dela, engoliu-a; e a matéria dela, lançaram-na para fora, para o caos. Tornou-se um arconte de face de leão no caos, cuja metade é fogo e cuja outra metade é escuridão, que é Ialdabaoth, este que eu vos disse muitas vezes.
+AN: ⲁⲥⲉⲓ̅ ⲇⲉ ⲟⲛ ⲉⲃⲟⲗ ϩⲙ̅ⲡⲙⲉϩⲙ̅ⲛ̅ⲧ̅ⲥⲛⲟⲟⲩⲥ ⲛ̅ⲁⲓⲱⲛ: perfeito I, 3ª f. sing., com o ordinal do impresso: ora, saiu ainda do décimo segundo éon. ⲁⲥⲉⲓ̅ ⲉⲛⲧⲟⲡⲟⲥ ⲙ̅ⲡⲉⲭⲁⲟⲥ: veio aos lugares do caos (30:9). ⲁⲩⲱ ⲁⲥϯⲡⲉⲥⲟⲩⲟⲉⲓ ⲉϯϭⲟⲙ: e, de ϯ-ⲡ⸗ⲟⲩⲟⲉⲓ (Azevedo p. 115 / PDF 161: to advance, proceed), com ϯ-, artigo de leve valor demonstrativo: avançou para a força. ⲛ̅ⲟⲩⲟⲉⲓⲛ ⲛ̅ϩⲟ ⲙ̅ⲙⲟⲩⲓ̈: de luz, de face de leão (30:8). ϫⲉⲉⲥⲉⲟⲙⲉⲕⲥ̅: ϫⲉ com futuro III, 3ª f. sing., de ⲱⲙⲕ̅ (27:7), com objeto da 3ª f. sing.: para a engolir. ⲁⲩⲕⲱⲧⲉ ⲇⲉ ⲉⲣⲟⲥ: perfeito I, 3ª pl., de ⲕⲱⲧⲉ ⲉ (Azevedo p. 38 / PDF 84: to surround): ora, rodearam-na. ⲛ̅ϭⲓⲛⲉⲡⲣⲟⲃⲟⲗⲟⲟⲩⲉ ⲧⲏⲣⲟⲩ ⲛ̅ϩⲩⲗⲓⲕⲟⲛ ⲙ̅ⲡⲁⲩⲑⲁⲧⲏⲥ: sujeito depois: todas as emissões materiais do Authades. ⲁⲩⲱ ϯⲛⲟϭ ⲛ̅ϭⲟⲙ: e, sujeito na frente, com ϯ-: a grande força. ⲁⲥⲱⲙⲕ̅ ⲛ̅ⲛⲇⲩⲛⲁⲙⲓⲥ ⲛ̅ⲟⲩⲟⲉⲓⲛ ϩⲛ̅ⲧⲥⲟⲫⲓⲁ: perfeito I, 3ª f. sing.: engoliu os poderes de luz [que estavam] na Sophia. ⲁⲩⲱ ⲁⲥⲥⲱⲧϥ̅ ⲙ̅ⲡⲉⲥⲟⲩⲟⲉⲓⲛ: e purificou (27:8) a luz dela. ⲁⲥⲟⲙⲉⲕϥ̅: engoliu-a, a luz. ⲁⲩⲱ ⲧⲉⲥϩⲩⲗⲏ ⲁⲩⲛⲟϫⲥ̅ ⲉⲃⲟⲗ ⲉⲡⲉⲭⲁⲟⲥ: e, objeto na frente, de ⲛⲟⲩϫⲉ (25:10; Azevedo p. 65 / PDF 111: to throw, cast), 3ª pl.: a matéria dela, lançaram-na para fora, para o caos. ⲁⲥϣⲱⲡⲉ ⲛ̅ⲟⲩⲁⲣⲭⲱⲛ ⲛ̅ϩⲟ ⲙ̅ⲙⲟⲩⲓ̈ ϩⲙ̅ⲡⲉⲭⲁⲟⲥ: 3ª f. sing.: tornou-se um arconte de face de leão no caos. ⲉⲣⲉⲧⲉϥⲡⲁϣⲉ ⲟ ⲛ̅ⲕⲱϩⲧ̅: circunstancial, com ⲡⲁϣⲉ (Azevedo p. 76 / PDF 122: half) e o qualitativo ⲟ ⲛ̅: cuja metade é fogo (27:10). ⲁⲩⲱ ⲉⲣⲉⲧⲉϥⲕⲉⲡⲁϣⲉ ⲟ̅ ⲛ̅ⲕⲁⲕⲉ: e cuja outra metade é escuridão (Azevedo p. 30 / PDF 76: darkness). ⲉⲧⲉⲛ̅ⲧⲟϥ ⲡⲉ ⲓ̈ⲁⲗⲇⲁⲃⲁⲱⲑ: que é Ialdabaoth. ⲡⲁⲓ̈ ⲉⲛⲧⲁⲓ̈ϫⲟⲟϥ ⲉⲣⲱⲧⲛ̅ ⲛ̅ⲟⲩⲙⲏⲏϣⲉ ⲛ̅ⲥⲟⲡ: relativo do perfeito, 1ª sing.: este que eu vos disse muitas vezes (24:2).
+
+=== 31:5
+PT: Quando, pois, estas [coisas] aconteceram, a Sophia enfraqueceu muito, muito.
+AN: ⲛⲁⲓ̈ ϭⲉ ⲛ̅ⲧⲉⲣⲟⲩϣⲱⲡⲉ: temporal, 3ª pl., com o sujeito na frente: quando, pois, estas [coisas] aconteceram. ⲁⲥⲣ̅ϭⲱⲃ ⲛ̅ϭⲓⲧⲥⲟⲫⲓⲁ ⲉⲙⲁϣⲟ ⲉⲙⲁϣⲟ: perfeito I, 3ª f. sing., de ⲣ̅-ϭⲱⲃ (26:2), com o sujeito depois: a Sophia enfraqueceu muito, muito.
+
+=== 31:6
+PT: E ainda aquela força de luz de face de leão pôs-se a tirar da Sophia todas as forças de luz, e todas as forças materiais do Authades rodearam a Sophia de uma vez, oprimiram-na.
+AN: ⲁⲩⲱ ⲟⲛ ⲁⲥϩⲓⲧⲟⲟⲧⲥ̅: e ainda, perfeito I, 3ª f. sing., de ϩⲓⲧⲟⲟⲧ⸗ (28:5): pôs-se a. ⲛ̅ϭⲓϯϭⲟⲙ ⲛ̅ⲟⲩⲟⲉⲓⲛ ⲛ̅ϩⲟ ⲙ̅ⲙⲟⲩⲓ̈ ⲉⲧⲙ̅ⲙⲁⲩ: sujeito depois: aquela força de luz de face de leão. ⲉⲧⲣⲉⲥϥⲓ ⲛ̅ⲛ̅ϭⲟⲙ ⲧⲏⲣⲟⲩ ⲛ̅ⲟⲩⲟⲉⲓⲛ ϩⲛ̅ⲧⲥⲟⲫⲓⲁ: ⲉ com infinitivo causativo, 3ª f. sing., de ϥⲓ (31:3): tirar, com ϩⲛ̅, de (30:9): tirar da Sophia todas as forças de luz. ⲁⲩⲱ ⲛ̅ϭⲟⲙ ⲧⲏⲣⲟⲩ ⲛ̅ϩⲩⲗⲓⲕⲟⲛ ⲛ̅ⲧⲉⲡⲁⲩⲑⲁⲇⲏⲥ: e todas as forças materiais do Authades. ⲁⲩⲕⲱⲧⲉ ⲉⲧⲥⲟⲫⲓⲁ ϩⲓⲟⲩⲥⲟⲡ: rodearam a Sophia de uma vez. ⲁⲩϩⲱϫ ⲙ̅ⲙⲟⲥ: perfeito I, 3ª pl., de ϩⲱϫ (Azevedo p. 166 / PDF 212: to distress, torment, oppress): oprimiram-na.
+
+# Trocas F37: ref | esqueleto da forma recebida (letras sem traços) | forma de trabalho | onde está no impresso | motivo
+%%% 31:2 | ⲛⲉⲡⲥⲉⲓⲙⲉ | ⲛⲉⲙ̅ⲡⲥ̅ⲉⲓⲙⲉ | Schmidt p. 45, l. 16 (PDF 110), ampliada | O impresso tem ⲛⲉ⟨ⲙ̅⟩ⲡⲥ̅ⲉⲓⲙⲉ. Aparato da linha 16: o manuscrito tem ⲛⲉⲡⲥ̅ⲉⲓⲙⲉ; ler ⲛⲉⲙ̅ⲡⲥ̅ⲉⲓⲙⲉ, não tinha sabido. A forma recebida não é conjugação regular, e o mas que segue pede a negação.
+%%% 31:4 | ϩⲙⲡⲙⲛⲧⲥⲛⲟⲟⲩⲥ | ϩⲙ̅ⲡⲙⲉϩⲙ̅ⲛ̅ⲧ̅ⲥⲛⲟⲟⲩⲥ | Schmidt p. 46, l. 6-7 (PDF 112), ampliada | O impresso tem ⲡⲙⲉϩ-, que faz o ordinal: do décimo segundo éon. A fonte digital perdeu ⲙⲉϩ e diria dos doze éons. Sem lema no aparato.
+
+# Diferenças entre a fonte digital e Schmidt que não viraram troca
++++ 31:2: a fonte digital tem ⲁⲩⲑⲁⲧⲏⲥ, com ⲧ; o impresso, ⲁⲩⲑⲁⲇⲏⲥ (p. 45, l. 16). Em 31:4, a fonte digital e o impresso têm ⲧ (p. 46, l. 10). É o mesmo nome.
++++ 31:2: aparato da linha 17 da p. 45: o manuscrito tem o número três no alto da margem direita, no fim de um caderno. Aparato da linha 21 da p. 46 (31:6): o número quatro no alto da margem esquerda, no começo do caderno seguinte.
++++ 31:3: aparato da linha 3 da p. 46: o manuscrito e a fonte digital têm ⲙ̅ⲙⲉϩⲙ̅ⲛ̅ⲧ̅ϣⲟⲙⲧⲉ; Schmidt manda ler ⲙ̅ⲡⲙⲉϩⲙ̅ⲛ̅ⲧ̅ϣⲟⲙⲧⲉ. O artigo está entre colchetes no português.
++++ 31:3: aparato da linha 6 da p. 46: o manuscrito, o corpo do impresso e a fonte digital têm ⲉϩⲉⲩⲙⲛ̅ⲧⲛⲟϭ; ϩⲉ parece ter sido apagado; Schmidt manda ler ⲉⲩⲙⲛ̅ⲧⲛⲟϭ, em uma grandeza, em vez de ⲉϩⲉ ⲉⲩⲙⲛ̅ⲧⲛⲟϭ. A tradução o segue, com [?]; como a dúvida continua, a forma recebida não foi trocada (F37). Ver PS31-N05.
++++ Pontos, apóstrofos, traços por cima das letras e divisão das palavras: diferem como no capítulo 1 (convenções de edição); fica a fonte digital. A pontuação do português é da tradução.
++++ Marcas de página do códice: pelo impresso, a página ⲙⲇ começa em 31:2, dentro de ⲛⲉⲥⲙⲉⲉⲩⲉ (p. 45, l. 17); a sua segunda coluna, em 31:4, dentro de ⲡⲉⲥⲟⲩⲟⲉⲓ (p. 46, l. 8); a página ⲙⲉ, em 31:6, antes de ⲧⲏⲣⲟⲩ (p. 46, l. 21). As marcas {AQ} da fonte digital são aproximadas.
++++ Não conferido: se cada diferença vem da edição de Petermann (1851), da cópia do Marcion Project ou de emenda de Schmidt. Petermann não foi aberto.
+
+# Notas
+### PS31-N01 | 31:2 | A força de luz dele. Dele, no masculino: do Authades. É a força de face de leão de 30:8, que em 30:10 a fonte chama de poder de luz.
+### PS31-N02 | 31:2 | Pensava sobre ela que é da luz. Ela é a força. A Pistis Sophia se engana: toma a força do Authades por uma parte da luz que tinha visto no alto. O tempo presente (é) está na fonte, que repete o pensamento dela sem o passar para o passado.
+### PS31-N03 | 31:3 | Sem o meu consorte. Aqui consorte está sozinho, com a preposição grega χωρίς; nos seres sem consorte (1:23) as mesmas duas palavras formam um nome só.
+### PS31-N04 | 31:3 | E a farei para mim éons de luz. O verbo é fazer, criar, com dois complementos: fazer da luz éons. O plano dela é ter com que subir à luz das luzes.
+### PS31-N05 | 31:3 | Pensou em uma grandeza. No manuscrito há duas letras a mais, ϩⲉ, que parecem apagadas. Sem elas lê-se em uma grandeza: quis ser grande, ou pensou na grandeza do alto. Com as duas letras, e outra divisão, lê-se pensou em encontrar uma grandeza (ϩⲉ ⲉ, encontrar, 29:1), leitura que Schmidt afasta no aparato. A tradução segue Schmidt; a dúvida fica marcada com [?] (REVISAO-PENDENTE.md).
+### PS31-N06 | 31:3 | Veio para baixo, ao décimo segundo éon. ⲉϩⲣⲁⲓ̈ é para cima ou para baixo. Ela sai do décimo terceiro para o décimo segundo e segue até o caos: o movimento é de descida. Perseguiram-na: o texto não diz se os arcontes a seguiram para fora do éon.
+### PS31-N07 | 31:4 | Avançou para. A fonte diz deu o seu avanço para, expressão copta de ir ao encontro. Para a engolir: ela quer engolir a força, que lhe parece luz, e é a força que engole os poderes dela. A rodearam: a Sophia, como diz 31:6; o copta tem só o pronome feminino, que serve também para a força.
+### PS31-N08 | 31:4 | Engoliu os poderes de luz [que estavam] na Sophia; purificou a luz dela, engoliu-a. O verbo purificar é o de 27:8, coar: a força separa a luz da matéria. Engoliu-a é a luz, no masculino em copta. Lançaram-na está no plural sem sujeito dito: as emissões, ou uma forma de passiva.
+### PS31-N09 | 31:4 | Tornou-se um arconte. O verbo está no feminino e a palavra feminina mais próxima é matéria: a matéria dela, lançada no caos, tornou-se o arconte de face de leão. A força de face de leão também é feminina em copta, e a frase pode ser dela.
+### PS31-N10 | 31:4 | Ialdabaoth. Nome de um arconte do caos, na forma da fonte. O texto não explica o nome, e a nota não propõe origem. Este que eu vos disse muitas vezes: este de quem vos falei.
+### PS31-N11 | 31:6 | Oprimiram-na. ϩⲱϫ é apertar, afligir, oprimir. Em 26:5 ficar apertado é o verbo grego θλίβω; são duas palavras.
+
+# Termos novos
+*** Ialdabaoth (ⲓ̈ⲁⲗⲇⲁⲃⲁⲱⲑ)
+*** luz das luzes (ⲟⲩⲟⲉⲓⲛ ⲛ̅ⲧⲉⲛⲓⲟⲩⲟⲉⲓⲛ)
+*** avançar (ϯ-ⲡ⸗ⲟⲩⲟⲉⲓ)
+*** metade (ⲡⲁϣⲉ)
+*** escuridão (ⲕⲁⲕⲉ)
+*** oprimir (ϩⲱϫ)
