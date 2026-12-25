@@ -1,0 +1,63 @@
+ERROS: 0
+
+
+DADOS
+32: 18 linhas, 14 notas, 9 diferenças; 24/12/2026; rascunho conferido, com as propostas do leitor independente já conferidas na fonte
+33: 35 linhas, 15 notas, 12 diferenças; 24/12/2026; rascunho conferido, com as propostas do leitor independente já conferidas na fonte
+34: 34 linhas, 14 notas, 12 diferenças; 24/12/2026; rascunho conferido, com as propostas do leitor independente já conferidas na fonte
+34,15: copta trocado | fonte ⲡⲕⲟⲥⲙⲟⲥ ⲁⲩⲱ ⲉⲓⲥϩⲏⲏⲧⲉ ϯϩⲁⲣⲉϩ ⲉⲣⲟϥ⳿ | mostrado ⲡⲕⲟⲥⲙⲟⲥ ⲁⲩⲱ ⲉⲓⲥϩⲏⲏⲧⲉ ϯⲁⲣⲉϩ ⲉⲣⲟϥ⳿
+34,24: copta trocado | fonte ⲉⲧⲉⲧⲛ̄ϣⲁϣⲱⲡⲉ ⲛ̄ⲥⲛⲁⲩ · ⲟⲩ ⲡⲉⲧ | mostrado ⲉⲧⲉⲧⲛ̄ϣⲁϣⲱⲡⲉ ⲛ̄ⲥⲛⲁⲩ · ⲟⲩ ⲡⲉ ⲉⲧⲉ
+34,25: copta trocado | fonte ⲉⲧⲛ̄ⲛⲁⲁϥ · ⲡⲉϫⲉⲙ̄ⲙⲁⲑⲏⲧⲏⲥ ⲛ̄ⲓ︤ⲥ︥ ϫⲉⲧⲛ̄ | mostrado ⲧⲛ̄ⲛⲁⲁϥ · ⲡⲉϫⲉⲙ̄ⲙⲁⲑⲏⲧⲏⲥ ⲛ̄ⲓ︤ⲥ︥ ϫⲉⲧⲛ̄
+35: 36 linhas, 12 notas, 8 diferenças; 24/12/2026; rascunho conferido, com as propostas do leitor independente já conferidas na fonte
+35,2: copta trocado | fonte ⲫⲟⲥ ⲛ̄ⲣⲛ̄ⲛ̄ϩⲏⲧ⳿ ⲡⲉϫⲁϥ ⲛⲁϥ ⲛ̄ϭⲓⲑⲱⲙⲁⲥ | mostrado ⲫⲟⲥ ⲛ̄ⲣⲙ̄ⲛ̄ϩⲏⲧ⳿ ⲡⲉϫⲁϥ ⲛⲁϥ ⲛ̄ϭⲓⲑⲱⲙⲁⲥ
+36: 35 linhas, 11 notas, 7 diferenças; 24/12/2026; rascunho conferido, com as propostas do leitor independente já conferidas na fonte
+36,15: copta trocado | fonte ⲡⲉⲧⲛⲁϩⲱϩⲉ ⲉⲣⲁⲧϥ̅ ϩⲛ̄ⲧⲁⲣⲭⲏ ⲁⲩⲱ | mostrado ⲡⲉⲧⲛⲁ⟦ϩ⟧ⲱϩⲉ ⲉⲣⲁⲧϥ̅ ϩⲛ̄ⲧⲁⲣⲭⲏ ⲁⲩⲱ
+37: 35 linhas, 14 notas, 8 diferenças; 24/12/2026; rascunho conferido, com as propostas do leitor independente já conferidas na fonte
+38: 34 linhas, 15 notas, 6 diferenças; 24/12/2026; rascunho conferido, com as propostas do leitor independente já conferidas na fonte
+38,13: copta trocado | fonte ⲉⲧϩⲙ̄ⲡⲃⲁⲗ ⲙ̄ⲡⲉⲕ⳿ⲥⲟⲛ ⲕⲛⲁⲩ ⲉⲣⲟϥ̂ ⲡⲥⲟⲓ | mostrado ⲉⲧϩⲙ̄ⲡⲃⲁⲗ ⲙ̄ⲡⲉⲕ⳿ⲥⲟⲛ ⲕⲛⲁⲩ ⲉⲣⲟϥ̂ ⲡⲥⲟⲉⲓ
+39: 34 linhas, 18 notas, 6 diferenças; 24/12/2026; rascunho conferido, com as propostas do leitor independente já conferidas na fonte
+40: 34 linhas, 14 notas, 4 diferenças; 24/12/2026; rascunho conferido, com as propostas do leitor independente já conferidas na fonte
+41: 35 linhas, 15 notas, 9 diferenças; 24/12/2026; rascunho conferido, com as propostas do leitor independente já conferidas na fonte
+41,13: copta trocado | fonte ϫⲉⲙⲛ̄ϭⲟⲙ ⲛ̄ⲧⲉⲟⲩⲣⲱⲙⲉ ⲧⲉⲗⲟ ⲁϩⲧo | mostrado ϫⲉⲙⲛ̄ϭⲟⲙ ⲛ̄ⲧⲉⲟⲩⲣⲱⲙⲉ ⲧⲉⲗⲟ ⲁϩⲧⲟ
+41,19: copta trocado | fonte ⲃ︦ⲃⲣⲣⲉ ⲁⲩⲱ ⲙⲁⲩⲛⲟⲩϫ⳿ⲏⲣⲡ⳿ ⲛ̄ⲃⲣ̄ⲣⲉ ⲉⲁⲥ | mostrado ⲃ︦ⲃⲣⲣⲉ ⲁⲩⲱ ⲙⲁⲩⲛⲟⲩϫ⳿ⲏⲣⲡ⳿ ⲃ︦ⲃⲣ̄ⲣⲉ ⲉⲁⲥ
+41,21: copta trocado | fonte ⲛⲉϫ⳿ⲏⲣⲡ⳿ ⲛ̄ⲁⲥ ⲉⲁⲥⲕⲟⲥ ⲛ̄ⲃⲣ̄ⲣⲉ ϣⲓⲛⲁ ϫⲉ | mostrado ⲛⲉϫ⳿ⲏⲣⲡ⳿ ⲛ̄ⲁⲥ ⲉⲁⲥⲕⲟⲥ ⲃ︦ⲃⲣ̄ⲣⲉ ϣⲓⲛⲁ ϫⲉ
+41,23: copta trocado | fonte ⲛ̄ϣⲁⲓ ⲉⲡⲉⲓⲟⲩⲛⲟⲩⲡⲱϩ ⲛⲁϣⲱⲡⲉ | mostrado ⲛ̄ϣⲁⲉⲓ ⲉⲡⲉⲓⲟⲩⲛⲟⲩⲡⲱϩ ⲛⲁϣⲱⲡⲉ
+42: 35 linhas, 14 notas, 7 diferenças; 24/12/2026; rascunho conferido, com as propostas do leitor independente já conferidas na fonte
+43: 35 linhas, 17 notas, 6 diferenças; 24/12/2026; rascunho conferido, com as propostas do leitor independente já conferidas na fonte
+43,11: copta trocado | fonte ⲁⲩⲱ ⲛ̄ⲧⲉⲧⲛ̄ϣⲓⲛⲉ ⲉⲛⲁⲩ ⲉⲣⲟϥ ⲁⲩⲱ ⲧⲉⲧⲛⲛⲁϣ | mostrado ⲁⲩⲱ ⲛ̄ⲧⲉⲧⲛ̄ϣⲓⲛⲉ ⲉⲛⲁⲩ ⲉⲣⲟϥ ⲁⲩⲱ ⲧⲉⲧⲛⲁϣ
+44: 35 linhas, 13 notas, 5 diferenças; 24/12/2026; rascunho conferido, com as propostas do leitor independente já conferidas na fonte
+44,28: copta trocado | fonte ⲟⲩⲕⲱⲙⲏ ⲉⲉⲓⲃⲏⲕ⳿ ⲁϫⲓⲛ̄ϣⲱⲙ ϯⲛⲁϣⲓⲓ | mostrado ⲟⲩⲕⲱⲙⲏ ⲉⲉⲓⲃⲏⲕ⳿ ⲁϫⲓⲛ̄ϣⲱⲙ ϯⲛⲁϣⲓ
+45: 35 linhas, 13 notas, 5 diferenças; 24/12/2026; rascunho conferido, com as propostas do leitor independente já conferidas na fonte
+45,32: copta trocado | fonte ⲡⲉ ⲙⲛ̄ⲧⲛ̄ ⲡⲏ ϩⲛ̄ⲧ[ⲏ]ⲩⲧⲛ ⲡⲁⲉⲓ ⲉⲧⲉ | mostrado ⲡⲉ ⲙⲛ̄ⲧⲏⲧⲛ̄ ⲡⲏ ϩⲛ̄ⲧ[ⲏ]ⲩⲧⲛ ⲡⲁⲉⲓ ⲉⲧⲉ
+45,33: copta trocado | fonte ⲙⲛ̄ⲧⲛ︤ϥ̅ ϩⲛ̄ⲧⲏⲛⲉ ϥ̣[ⲛⲁⲙ]ⲟ̣ⲩ̣ⲧ̣⳿ⲧⲏⲛⲉ | mostrado ⲙⲛ̄ⲧⲏⲧⲛ︤ϥ ϩⲛ̄ⲧⲏⲛⲉ ϥ̣[ⲛⲁⲙ]ⲟ̣ⲩ̣ⲧ̣⳿ⲧⲏⲛⲉ
+46: 32 linhas, 14 notas, 6 diferenças; 24/12/2026; rascunho conferido, com as propostas do leitor independente já conferidas na fonte
+46,20: copta trocado | fonte ⲥⲁⲡⲉ{ϥ}\bⲉ/ϩⲟ ⲉⲙⲁϥⲱϫⲛ̄ ⲉϥⲙⲏⲛ⳿ ⲉⲃⲟⲗ | mostrado ⲥⲁⲡ{ⲉϥ}ⲉϩⲟ ⲉⲙⲁϥⲱϫⲛ̄ ⲉϥⲙⲏⲛ⳿ ⲉⲃⲟⲗ
+47: 34 linhas, 15 notas, 6 diferenças; 24/12/2026; rascunho conferido, com as propostas do leitor independente já conferidas na fonte
+47,2: copta trocado | fonte ϭⲏⲛ ϩⲓⲱⲟⲩ ⲁⲩⲱ ⲥⲉⲛ̣[ⲁ]ϣ̣ⲥⲟⲩⲛ | mostrado ϭⲏⲛ ϩⲓⲱⲟⲩ ⲁⲩⲱ ⲥⲉⲛ̣[ⲁ]ϣⲥ̄ⲥⲟⲩⲛ
+47,10: copta trocado | fonte ⲛ̄ⲧⲉⲧⲛ̄ϫⲟⲟⲥ ϫⲉⲛⲉⲉⲓⲁⲧϥ︦ ⲛ̄ⲑϩⲏ ⲧⲁⲉⲓ | mostrado ⲛ̄ⲧⲉⲧⲛ̄ϫⲟⲟⲥ ϫⲉⲛⲉⲉⲓⲁⲧⲥ̄ ⲛ̄ⲑϩⲏ ⲧⲁⲉⲓ
+48: 35 linhas, 14 notas, 5 diferenças; 25/12/2026; rascunho conferido, com as propostas do leitor independente já conferidas na fonte
+48,30: copta trocado | fonte ⲟⲩ ϫⲉⲙ̄ⲡⲣ̄ϯⲡⲉⲧⲟⲩⲁⲁⲃ ⲛ̄ⲛⲟⲩϩⲟⲟⲣ⳿ ϫⲉⲕⲁⲥ | mostrado ⲟⲩ ⲙ̄ⲡⲣ̄ϯⲡⲉⲧⲟⲩⲁⲁⲃ ⲛ̄ⲛⲟⲩϩⲟⲟⲣ⳿ ϫⲉⲕⲁⲥ
+49: 36 linhas, 14 notas, 7 diferenças; 25/12/2026; rascunho conferido, com as propostas do leitor independente já conferidas na fonte
+49,3: copta trocado | fonte ⲧⲉⲣⲟ ⲙ̄ⲡⲉⲓⲱⲧ̂ ⲉⲥⲧⲛ̄ⲧⲱ[ⲛ ⲉⲩ]ⲥϩⲓⲙⲉ | mostrado ⲧⲉⲣⲟ ⲙ̄ⲡⲉⲓⲱⲧ̂ ⲉⲥⲧⲛ̄ⲧⲱ[ⲛ ⲁⲩ]ⲥϩⲓⲙⲉ
+49,20: copta trocado | fonte ⲉϩⲟⲩⲛ ⲧⲟⲧⲉ ⲁϥϩⲱⲧⲙ̄ ⲙ̄ⲡⲙⲉⲅⲓⲥⲧⲁⲛⲟⲥ | mostrado ⲉϩⲟⲩⲛ ⲧⲟⲧⲉ ⲁϥϩⲱⲧⲃ̄ ⲙ̄ⲡⲙⲉⲅⲓⲥⲧⲁⲛⲟⲥ
+50: 35 linhas, 12 notas, 6 diferenças; 25/12/2026; rascunho conferido, com as propostas do leitor independente já conferidas na fonte
+50,3: copta trocado | fonte ⲉⲩⲉⲓⲛⲉ̣ [ⲛⲛ̄]ⲟ̣ⲩⲟⲩϩⲟⲣ ⲉϥⲛ̄ⲛⲕⲟⲧⲕ⳿ ϩⲓϫⲛⲡ | mostrado ⲉⲩⲉⲓⲛⲉ̣ [ⲛⲛ̄]ⲟ̣ⲩⲟⲩϩⲟⲣ ⲉϥⲛ̄ⲕⲟⲧⲕ ϩⲓϫⲛⲡ
+50,8: copta trocado | fonte ϣⲓⲛⲁ̣ [ⲉϥ]ⲛ̣ⲁⲧⲱⲟⲩⲛ/ ⲛϥⲥⲱϩⲟⲩϩ ⲛ̄ⲧⲉϥ⳿ | mostrado ϣⲓⲛⲁ̣ [ⲉϥ]ⲛ̣ⲁⲧⲱⲟⲩⲛ/ ⲛϥⲥⲱ⟦ϩ⟧ⲟⲩϩ ⲛ̄ⲧⲉϥ⳿
+51: 28 linhas, 13 notas, 4 diferenças; 25/12/2026; rascunho conferido, com as propostas do leitor independente já conferidas na fonte
+51,3: copta trocado | fonte ⲁⲣⲭⲉⲓ ⲛ̄ϯϩⲟⲙⲧ⳿ ⲉⲧⲙⲏⲥⲉ ⲛ̣[ⲛⲉⲧ]ⲟⲩⲟϣⲟⲩ | mostrado ⲁⲣⲭⲉⲓ ⲛ̄ϯϩⲟⲙⲧ⳿ ⲉⲧⲙⲏⲥⲉ ⲛ̄[ⲛⲉ]ⲧϥ̄ⲟⲩⲟϣⲟⲩ
+linhas 670; notas 281; ditos 114; [?] no texto: 34,13, 39,34, 41,9, 43,14, 43,26, 43,32, 45,9, 45,24, 46,11, 49,4, 51,8
+nome Iesous: 105 linhas, primeira 32,10
+nome Didymos: 1 linhas, primeira 32,11
+nome Ioudas: 1 linhas, primeira 32,12
+nome Thomas: 5 linhas, primeira 32,12
+nome Iakobos: 1 linhas, primeira 34,29
+nome Simon Petros: 2 linhas, primeira 34,33
+nome Simon: 2 linhas, primeira 34,33
+nome Petros: 2 linhas, primeira 34,33
+nome Matthaios: 1 linhas, primeira 35,1
+nome Mariham: 2 linhas, primeira 36,34
+nome Iohannes: 3 linhas, primeira 41,6
+nome Adam: 2 linhas, primeira 41,6
+nome Salome: 1 linhas, primeira 43,25
+nome Ioudaia: 1 linhas, primeira 43,13
+nome Kaisar: 3 linhas, primeira 49,28

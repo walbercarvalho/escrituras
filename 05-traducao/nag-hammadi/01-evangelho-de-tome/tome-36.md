@@ -177,7 +177,7 @@ O reino dos céus, a quem
 
 ⲧⲛ̄ⲧⲱⲛ ⲉⲛⲓⲙ ⲡⲉϫⲁϥ ⲛⲁⲩ ϫⲉⲉⲥⲧⲛ̄
 
-é semelhante? Ele lhes disse: É semelhante
+é semelhante? Disse-lhes: É semelhante
 
 **36,29**
 
@@ -219,7 +219,7 @@ Mariham (ⲙⲁⲣⲓϩⲁⲙ, Maria) a Iesous: Os teus
 
 ⲧⲏⲥ ⲉⲓⲛⲉ ⲛ̄ⲛⲓⲙ⳿ ⲡⲉϫⲁϥ⳿ ϫⲉⲉⲩⲉⲓⲛⲉ
 
-discípulos com quem se parecem? Ele disse: Parecem-se
+discípulos com quem se parecem? Disse: Parecem-se
 
 ## Diferenças de sinal e de quebra de linha entre Dilley e Layton
 

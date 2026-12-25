@@ -1626,3 +1626,13 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - Pendências para Walber: em REVISAO-PENDENTE, 18:22, 20:4 e 21:19, com marca no texto; 18:15 e 18:21, sem marca.
 - Não conferido: o texto de Isaías a que o capítulo 18 se refere; Petermann (1851), a tradução alemã de Schmidt e o dicionário de Crum, que não estão na pasta; a imagem do códice; MacDermot só pela camada de texto.
 - Tempo real do lote: cerca de 30 minutos (das 1:11 às 1:40). Plano atualizado. Nada enviado ao GitHub.
+
+## 25/12/2026: Evangelho de Tomé, conferência final das 20 páginas (etapa 10)
+
+- Unidades: 32,10 a 51,28 inteiro; 670 linhas, 281 notas, 114 ditos. Relatório em 05-traducao/nag-hammadi/01-evangelho-de-tome/_trabalho/conferencia-final/RELATORIO.md, com o script conferir-forma.py e o resultado dele, 0 erros.
+- Conferências: forma por script; Dilley contra a imagem de Layton, palavra por palavra, nas páginas 32 a 47 (PDF 57 a 89), sem palavra a mais ou a menos fora dos registros; português contra a glosa da análise nas mesmas páginas; concordância de 707 lemas no tratado inteiro; cabeçalhos dos 20 arquivos.
+- Texto mudado em quatro linhas: Disse-lhes (36,28) e Disse (36,35), como nas outras ocorrências; recolhem no lugar de apanham (40,32), o verbo de 34,6, com o Azevedo p. 38 / PDF 84 aberto em imagem; ponto final em 42,35. Nota T41-N09 completada; estado da página 32 atualizado.
+- Glossário: 16 linhas novas, com 18 termos; dezessete estavam nas listas das páginas e não tinham chegado ao glossário.
+- Leitores: tome-leitura.html e tome-leitura-fluida.html gerados. O gerador tocou também no leitor da Pistis Sophia e na estante, por causa dos capítulos novos da outra sessão; esses dois arquivos ficaram fora deste commit.
+- Não refeito: os verbetes já citados nas análises. Os 11 [?] continuam em REVISAO-PENDENTE.
+- Tempo real: cerca de 15 minutos, contra 45 previstos. Plano atualizado. Nada enviado ao GitHub.

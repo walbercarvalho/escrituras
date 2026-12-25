@@ -253,7 +253,7 @@ Nenhuma muda o sentido. Em 41,13, 41,19, 41,21 e 41,23 fica a letra de Layton (F
 
 <a id="t41-n08"></a>**T41-N08** (41,16-17). Ou honrará a um. O copta diz ou, e depois põe uma só alternativa; não há a segunda, ou insultará a um e honrará o outro. A tradução guarda a frase como está. Layton nada acrescenta.
 
-<a id="t41-n09"></a>**T41-N09** (41,17-18). Homem nenhum. ⲣⲱⲙⲉ sem artigo, com verbo negativo, é ninguém; o português guarda homem.
+<a id="t41-n09"></a>**T41-N09** (41,17-18). Homem nenhum. ⲣⲱⲙⲉ sem artigo, com verbo negativo, é ninguém; o português guarda homem. Na mesma hora traduz ⲛ̄ⲧⲉⲩⲛⲟⲩ, na hora, logo (Azevedo p. 115 / PDF 161); mesma não é palavra à parte no copta.
 
 <a id="t41-n10"></a>**T41-N10** (41,19-21). Lançam vinho. O verbo é ⲛⲟⲩϫⲉ, lançar (Azevedo p. 65 / PDF 111), o mesmo de 38,15; aqui, pôr o vinho no odre. O códice escreve ⲃ︦ⲃⲣ̄ⲣⲉ, com ⲃ duas vezes, também em 42,10; o arquivo de Dilley tem ⲛ̄ⲃⲣ̄ⲣⲉ em 41,19 e 41,21, e fica a letra de Layton (F121).
 

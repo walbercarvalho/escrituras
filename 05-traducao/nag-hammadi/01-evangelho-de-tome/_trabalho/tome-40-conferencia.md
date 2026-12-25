@@ -36,7 +36,7 @@ Contagem por script.
 - Futuros: temereis, haverá, achareis, arrancarão, darão, tirarão, blasfemar (três vezes), perdoarão (três vezes, uma negada).
 - Perfeitos: desejastes, tomaram, ocultaram, não entraram, não deixaram, plantaram, tornastes.
 - Conjuntivos: e me buscareis; e ela perecerá. Imperativos: tornai-vos (duas vezes).
-- Habituais: não colhem, não apanham, não dão, traz.
+- Habituais: não colhem, não recolhem, não dão, traz.
 - Presentes: digo (duas vezes), não tendes, tem (duas vezes), não tem, dizes, não sabeis, amam (duas vezes), odeiam (duas vezes); queriam, em copta querem (T40-N05). Circunstanciais: não estando firmada, passantes.
 
 ## 5. Colchetes

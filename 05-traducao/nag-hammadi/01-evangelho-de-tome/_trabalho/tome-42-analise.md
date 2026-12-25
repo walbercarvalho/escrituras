@@ -281,4 +281,4 @@ Português: a um homem que tinha uma semente
 
 ⲉⲛ[ⲁⲛⲟ]ⲩϥ⳿: que é boa (Azevedo p. 58 / PDF 104), com letras restauradas por editor. ⲁⲡⲉϥϫⲁϫⲉ ⲉⲓ: perfeito, o seu inimigo (Azevedo p. 168 / PDF 214) veio (Azevedo p. 25 / PDF 71). ⲛ̄ⲧⲟⲩϣⲏ⳿: de noite (Azevedo p. 121 / PDF 167).
 
-Português: [bo]a. O seu inimigo veio de noite
+Português: [bo]a. O seu inimigo veio de noite.

@@ -219,7 +219,7 @@ a um homem que tinha uma semente
 
 ⲉ̣ⲛ̣[ⲁⲛⲟ]ⲩϥ⳿ ⲁⲡⲉϥϫⲁϫⲉ ⲉⲓ ⲛ̄ⲧⲟⲩϣⲏ⳿
 
-[bo]a. O seu inimigo veio de noite
+[bo]a. O seu inimigo veio de noite.
 
 ## Diferenças de sinal e de quebra de linha entre Dilley e Layton
 

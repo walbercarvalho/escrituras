@@ -201,7 +201,7 @@ nem no céu. (45) Disse Iesous: Não colhem
 
 ⲉⲗⲟⲟⲗⲉ ⲉⲃⲟⲗ ϩⲛ̄ϣⲟⲛⲧⲉ ⲟⲩⲧⲉ ⲙⲁⲩⲕⲱⲧϥ⳿
 
-uvas de espinhos, nem apanham
+uvas de espinhos, nem recolhem
 
 **40,33**
 

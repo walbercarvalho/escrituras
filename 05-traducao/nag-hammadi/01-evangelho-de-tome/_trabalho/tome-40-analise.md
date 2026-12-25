@@ -255,9 +255,9 @@ Português: nem no céu. (45) Disse Iesous: Não colhem
 
 ⲉⲗⲟⲟⲗⲉ ⲉⲃⲟⲗ ϩⲛ̄ϣⲟⲛⲧⲉ ⲟⲩⲧⲉ ⲙⲁⲩⲕⲱⲧϥ⳿
 
-ⲉⲗⲟⲟⲗⲉ: uvas (Azevedo p. 18 / PDF 64). ⲉⲃⲟⲗ ϩⲛ̄ϣⲟⲛⲧⲉ: de espinhos (Azevedo p. 136 / PDF 182). ⲟⲩⲧⲉ: nem. ⲙⲁⲩⲕⲱⲧϥ⳿|: habitual negativo, não apanham, não juntam (Azevedo p. 38 / PDF 84).
+ⲉⲗⲟⲟⲗⲉ: uvas (Azevedo p. 18 / PDF 64). ⲉⲃⲟⲗ ϩⲛ̄ϣⲟⲛⲧⲉ: de espinhos (Azevedo p. 136 / PDF 182). ⲟⲩⲧⲉ: nem. ⲙⲁⲩⲕⲱⲧϥ⳿|: habitual negativo, não recolhem, não juntam, o verbo de 34,6 (Azevedo p. 38 / PDF 84).
 
-Português: uvas de espinhos, nem apanham
+Português: uvas de espinhos, nem recolhem
 
 ## 40,33
 

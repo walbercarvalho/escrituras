@@ -225,7 +225,7 @@ Português: O reino dos céus, a quem
 
 ⲧⲛ̄ⲧⲱⲛ: estativo de ⲧⲟⲛⲧⲛ̄, comparar (Azevedo p. 104 / PDF 150). ⲉⲛⲓⲙ: a quem; o copta usa o interrogativo de pessoa. ⲡⲉϫⲁϥ ⲛⲁⲩ: ele lhes disse. ϫⲉⲉⲥⲧⲛ̄|ⲧⲱⲛ: abre a fala; é semelhante.
 
-Português: é semelhante? Ele lhes disse: É semelhante
+Português: é semelhante? Disse-lhes: É semelhante
 
 ## 36,29
 
@@ -281,4 +281,4 @@ Português: Mariham (ⲙⲁⲣⲓϩⲁⲙ, Maria) a Iesous: Os teus
 
 ⲙⲁⲑⲏ|ⲧⲏⲥ: discípulos (Abbott-Smith p. 275 / PDF 289). ⲉⲓⲛⲉ ⲛ̄ⲛⲓⲙ⳿: parecer-se (Azevedo p. 26 / PDF 72) com quem, como em 34,32. ⲡⲉϫⲁϥ⳿: ele disse. ϫⲉⲉⲩⲉⲓⲛⲉ: abre a fala; eles se parecem.
 
-Português: discípulos com quem se parecem? Ele disse: Parecem-se
+Português: discípulos com quem se parecem? Disse: Parecem-se

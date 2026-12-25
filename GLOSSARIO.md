@@ -2775,6 +2775,29 @@ Termos:
 | ⲥⲱⲕ | conduzir | puxar, conduzir | 51,21 | Azevedo p. 94 / PDF 140 | Puxar em 33,31 (T51-N12). |
 | ⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲡⲕⲁⲧⲁ | evangelho segundo | boa notícia; segundo | 51,27 | Abbott-Smith p. 184 / PDF 198 (εὐαγγέλιον); Abbott-Smith p. 232 / PDF 246 (κατά) | T51-N13. |
 
+### Termos do Tomé acrescentados na conferência final, 25/12/2026
+
+Estavam listados nas páginas e ainda não tinham linha aqui. As páginas de dicionário são as já consultadas na análise de cada linha.
+
+| Original | Forma no texto | Sentido | Primeira ocorrência | Consulta | Observação |
+|---|---|---|---|---|---|
+| ⲡⲁⲣⲁⲧⲏⲣⲉⲓ | observar | observar com escrúpulo | 33,17 | Abbott-Smith p. 343 / PDF 357 (παρατηρέω) |  |
+| ⲕⲱⲧϥ | recolher | recolher, juntar | 34,6 | Azevedo p. 38 / PDF 84 | Também 40,32, antes traduzido por apanhar; igualado na conferência final. |
+| ⲕⲁⲣⲡⲟⲥ | fruto | fruto | 34,12 | Abbott-Smith p. 231 / PDF 245 | Também 37,17, 40,25, 40,33, 44,6-7, 45,3-4 e 45,5. |
+| ϭⲣⲟϭ; ⲃⲗ̄ⲃⲓⲗⲉ | semente; grão | semente; grão | 34,10; 36,29 | Azevedo p. 183 / PDF 229; Azevedo p. 12 / PDF 58 | Semente também em 36,30, 42,34 e 43,1. |
+| ⲡⲏⲅⲏ | fonte | fonte | 35,6 | Abbott-Smith p. 359 / PDF 373 |  |
+| ⲕⲁⲧⲁⲕⲣⲓⲛⲉ | condenar | condenar | 35,17 | Abbott-Smith p. 234 / PDF 248 |  |
+| ⲡⲱⲣϫ | divisão | divisão | 35,35 | Azevedo p. 75 / PDF 121 |  |
+| ⲡⲟⲗⲉⲙⲟⲥ | guerra | guerra | 35,36 | Abbott-Smith p. 370 / PDF 384 |  |
+| ⲇⲓⲁⲕⲟⲛⲉⲓ | servir | servir | 36,21 | Abbott-Smith p. 107 / PDF 121 |  |
+| ⲥⲕⲉⲩⲟⲥ | bens | utensílio; no plural, bens | 37,10 | Abbott-Smith p. 408 / PDF 422 (σκεῦος) | Mesmo português de ϩⲛⲁⲁⲩ, 46,2, registrado. |
+| ϣⲟ; ⲧⲃⲁ | mil; dez mil | mil; dez mil | 38,2 | Azevedo p. 136 / PDF 182; Azevedo p. 100 / PDF 146 |  |
+| ⲟⲩⲱϩ | habitar | habitar | 39,2 | Azevedo p. 120 / PDF 166 |  |
+| ⲡⲁⲗⲓⲛ | de novo | de novo | 41,30 | Abbott-Smith p. 335 / PDF 349 (πάλιν) |  |
+| ϩⲏⲕⲉ | pobre | pobre | 42,23-24 | Azevedo p. 155 / PDF 201 | Pobreza é ⲙⲛ̄ⲧϩⲏⲕⲉ, 33,4. |
+| ⲙ̄ⲡⲕⲱⲧⲉ | em volta | em volta, ao redor | 43,14 | Azevedo p. 38 / PDF 84 | Com [?] em 43,14 (T43-N08); também 46,10. |
+| ⲡⲥⲧⲉⲯⲓⲧ | noventa e nove | noventa e nove | 50,25 | Azevedo p. 124 / PDF 170 | Também 50,27. |
+
 ## Pistis Sophia (Códice Askew), capítulos 17 a 21: propostas, 25/12/2026
 
 Mesmas fontes e convenções das seções anteriores do livro. Azevedo: página impressa = PDF − 46, em imagem; Strong pela camada de texto; LSJ pelo arquivo e identificador. As formas dos capítulos 1 a 16 valem sem repetição aqui.
