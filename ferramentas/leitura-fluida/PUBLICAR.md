@@ -11,6 +11,13 @@ Decisões F99 a F102 de DECISOES.md, de 12/12/2026.
 - A pasta `site/` não entra no git (`.gitignore`); ela é montada de novo a cada publicação.
 - O script para com erro se um leitor não tiver o link ou o botão do estudo (sinal de que o modelo mudou) ou se a estante não tiver link para algum livro. Nesses casos a Vercel mantém no ar a versão anterior.
 
+## Desvio para o portal (F141)
+
+Desde a F141, `vercel.json` leva todos os endereços do site a https://biblia-sagrada.org: cada um dos cinco livros do portal ao seu leitor, e o resto à página Biblioteca. A Vercel continua montando `site/`, mas o visitante não chega a essas páginas. Para os textos novos aparecerem no portal, é preciso exportar (`gerar.py --exportar`) e importar no projeto do portal.
+
+- Quando Tomé ou Pistis Sophia entrarem no portal, acrescente em `vercel.json` uma regra com o endereço do livro, antes da última, que pega tudo.
+- Para desfazer o desvio, tire o bloco `redirects` de `vercel.json` e envie ao GitHub. Quem já passou por um desvio definitivo pode continuar sendo levado ao portal, porque o navegador guarda essa resposta.
+
 ## Republicar depois de gerar os leitores de novo
 
 1. Gere os leitores e a estante, como no passo 9 do método (AGENTS.md):
@@ -35,7 +42,7 @@ Decisões F99 a F102 de DECISOES.md, de 12/12/2026.
    git push origin master
    ```
 
-5. A Vercel publica sozinha em um ou dois minutos. Abra https://escrituras-alpha.vercel.app, entre na estante e em cada livro que mudou.
+5. A Vercel publica sozinha em um ou dois minutos. Abra https://escrituras-alpha.vercel.app e confira se ele leva ao portal. O texto se confere antes, na pasta `site/` do computador.
 
 ## Livro novo
 

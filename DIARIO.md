@@ -1747,3 +1747,11 @@ HTML de estudo e leitura fluida regenerados; estante atualizada. A conferência 
 - gerar.py --exportar <pasta> passou a gravar também modelo/modelo.html, modelo/leitor.css e modelo/leitor.js, cópias das três peças do leitor. A exportação para se uma delas estiver alterada sem commit.
 - Conferência: os cinco leitores exportados saíram iguais, byte a byte, aos que o portal já tinha; as três peças exportadas são iguais às desta pasta, com quebra de linha simples. Rodar gerar.py sem o modo de exportação não foi alterado.
 - Nenhum texto mudou. Nada foi enviado ao GitHub.
+
+## 26/12/2026: desvio do leitor da Vercel para o portal (F141)
+
+- vercel.json ganhou nove regras de desvio: uma para cada um dos cinco livros que estão no portal, três para a estante e uma para todo o resto, que cobre Tomé e Pistis Sophia.
+- As oito primeiras são definitivas. A última é temporária, porque o navegador guarda o desvio definitivo, e Tomé e Pistis Sophia devem ganhar página própria no portal.
+- Conferência no computador, com o interpretador de regras da própria Vercel: os 13 endereços testados foram para o lugar esperado, e os seis destinos existem no portal. O link que aponta para um capítulo continua abrindo o mesmo capítulo.
+- Marcadores e posição de leitura guardados no endereço da Vercel não passam para o portal.
+- Nada mudou em 05-traducao. Walber autorizou o envio ao GitHub no mesmo dia ("Pode enviar").

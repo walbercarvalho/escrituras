@@ -2,5 +2,52 @@
   "framework": null,
   "installCommand": "",
   "buildCommand": "node ferramentas/leitura-fluida/publicar.mjs",
-  "outputDirectory": "site"
+  "outputDirectory": "site",
+  "redirects": [
+    {
+      "source": "/jubileus/01-edicao-comparada/jubileus-leitura-fluida.html",
+      "destination": "https://biblia-sagrada.org/ler/jubileus/",
+      "permanent": true
+    },
+    {
+      "source": "/mar-morto/01-regra-da-comunidade/1qs-leitura-fluida.html",
+      "destination": "https://biblia-sagrada.org/ler/regra-da-comunidade/",
+      "permanent": true
+    },
+    {
+      "source": "/mar-morto/02-genesis-apocrifo/1qapgen-leitura-fluida.html",
+      "destination": "https://biblia-sagrada.org/ler/genesis-apocrifo/",
+      "permanent": true
+    },
+    {
+      "source": "/mar-morto/03-enoque-aramaico/4q201-leitura-fluida.html",
+      "destination": "https://biblia-sagrada.org/ler/1-enoque/4q201/",
+      "permanent": true
+    },
+    {
+      "source": "/enoque/01-geez-dillmann/enoque-leitura-fluida.html",
+      "destination": "https://biblia-sagrada.org/ler/1-enoque/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "destination": "https://biblia-sagrada.org/biblioteca/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "https://biblia-sagrada.org/biblioteca/",
+      "permanent": true
+    },
+    {
+      "source": "/estante.html",
+      "destination": "https://biblia-sagrada.org/biblioteca/",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "destination": "https://biblia-sagrada.org/biblioteca/",
+      "permanent": false
+    }
+  ]
 }

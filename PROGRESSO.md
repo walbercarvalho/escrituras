@@ -509,7 +509,7 @@ Escopo A+B+C+D decidido por Walber (F49). [Plano da revisão](PLANO-REVISAO-JUBI
 
 ## Publicação do leitor, 12/12/2026
 
-Estante e leitores no ar em https://escrituras-alpha.vercel.app; repositório público em https://github.com/walbercarvalho/escrituras (F99 a F102). Cada envio ao GitHub republica o site; passo a passo em ferramentas/leitura-fluida/PUBLICAR.md.
+Estante e leitores no ar em https://escrituras-alpha.vercel.app; repositório público em https://github.com/walbercarvalho/escrituras (F99 a F102). Cada envio ao GitHub republica o site; passo a passo em ferramentas/leitura-fluida/PUBLICAR.md. Desde a F141 (26/12/2026), vercel.json desvia esse endereço para https://biblia-sagrada.org.
 
 ## Evangelho de Tomé (NHC II,2)
 
